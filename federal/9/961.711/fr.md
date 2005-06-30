@@ -5,22 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2620_2620_2620"
 title: "Ordonnance du 8 septembre 1993 sur l'assurance directe autre que l'assurance sur la vie (Ordonnance sur l'assurance dommages, OAD)"
 short: "OAD"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2620_2620_2620/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2620_2620_2620-20040101-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2620_2620_2620/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2620_2620_2620-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-sur l’assurance directe autre que l’assurance
-sur la vie
-
 961.711
-
+Ordonnance
+sur l’assurance directe autre que l’assurance sur la vie
 (Ordonnance sur l’assurance dommages, OAD)
-du 8 septembre 1993 (Etat le 22 décembre 2003)
+du 8 septembre 1993 (Etat le 21 juin 2005)
 
 Le Conseil fédéral suisse,
-vu l’art. 31, al. 1, de la loi du 20 mars 1992 sur l’assurance dommages1;
+vu l’art. 31, al. 1, de la loi du 20 mars 1992 sur l’assurance dommages1,
 vu l’art. 9, al. 2, de la loi du 23 juin 1978 sur la surveillance des assurances2,
 arrête:
 
@@ -31,14 +28,11 @@ Conditions de l’activité
 Etendue de l’agrément
 
 Art. 1
-1
+1 Le Département fédéral de justice et police (département) accorde l’agrément pour
 
-Le Département fédéral de justice et police (département) accorde l’agrément pour
 une ou plusieurs branches d’assurance mentionnées à l’annexe 1.
+2 Une institution d’assurance, qui est autorisée à exercer son activité dans certaines
 
-2
-
-Une institution d’assurance, qui est autorisée à exercer son activité dans certaines
 branches d’assurance, peut également couvrir des risques qui relèvent d’une autre
 branche sans agrément particulier, dans la mesure où ces risques:
 a.
@@ -53,19 +47,15 @@ c.
 
 sont garantis par le même contrat que le risque principal.
 
-3
+3 Toutefois, les risques compris dans les branches d’assurance 14, 15 et 17 ne peu-
 
-Toutefois, les risques compris dans les branches d’assurance 14, 15 et 17 ne peuvent être considérés comme risques accessoires d’autres branches d’assurance.
+vent être considérés comme risques accessoires d’autres branches d’assurance.
+4 Néanmoins, le risque compris dans la branche d’assurance 17 peut être considéré
 
-4
-
-Néanmoins, le risque compris dans la branche d’assurance 17 peut être considéré
 comme risque accessoire de la branche d’assurance 18 si les conditions de l’al. 2 sont
 remplies.
+5 Si les conditions de l’al. 2 sont remplies, la branche d’assurance 17 peut également
 
-5
-
-Si les conditions de l’al. 2 sont remplies, la branche d’assurance 17 peut également
 être considérée comme risque accessoire lorsqu’elle concerne des litiges ou des risques qui résultent de l’utilisation de navires de mer ou qui sont en rapport avec cette
 utilisation.
 
@@ -89,9 +79,9 @@ Art. 2
 
 Capital minimum
 
-1
+1 L’Office fédéral des assurances privées (OFAP) fixe le montant du capital mini-
 
-L’Office fédéral des assurances privées (OFAP) fixe le montant du capital minimum qui doit être versé pour chaque branche d’assurance dans les limites suivantes:
+mum qui doit être versé pour chaque branche d’assurance dans les limites suivantes:
 a.
 
 de 8 à 10 millions de francs pour les branches d’assurance 1 à 8 et 10 à 15;
@@ -104,18 +94,17 @@ c.
 
 de 0,6 à 2 millions de francs pour les branches d’assurance 17 et 18.
 
-2
+2 Lorsque l’activité d’une institution d’assurance s’étend à plusieurs branches ou à
 
-Lorsque l’activité d’une institution d’assurance s’étend à plusieurs branches ou à
 plusieurs risques, n’est pris en considération pour la fixation du capital minimum à
 verser que la branche ou le risque exigeant le montant le plus élevé.
 Art. 34
 
 Calcul de la marge de solvabilité exigée
 
-1 La marge de solvabilité exigée est calculée à partir des primes annuelles brutes (in-
+1 La marge de solvabilité exigée est calculée à partir des primes annuelles brutes
 
-dice des primes visé à l’art. 4) ou de la charge moyenne des sinistres pour les trois
+(indice des primes visé à l’art. 4) ou de la charge moyenne des sinistres pour les trois
 derniers exercices (indice des sinistres visé à l’art. 5), le plus élevé des deux montants étant déterminant.
 2 Lorsqu’une institution d’assurance ne couvre essentiellement que les risques de
 
@@ -252,7 +241,8 @@ d’un montant approprié;
 
 d.
 
-l’assureur ne peut dénoncer le contrat qu’avant l’échéance de la troisième année d’assurance au plus tard; et que
+l’assureur ne peut dénoncer le contrat qu’avant l’échéance de la troisième
+année d’assurance au plus tard; et que
 
 e.
 
@@ -301,7 +291,7 @@ Adaptation des montants
 1 Les montants visés aux art. 4, al. 3, let. b, 5, al. 3, let. b, et 8, al. 2, sont adaptés à
 
 l’augmentation de l’indice suisse des prix à la consommation au début de l’année
-suivante si cet indice a augmenté de 5 % ou plus depuis la dernière adaptation .
+suivante si cet indice a augmenté de 5 % ou plus depuis la dernière adaptation.
 2 Ils sont augmentés du pourcentage de variation de l’indice suisse des prix à la
 
 consommation et arrondis au multiple de 100 000 francs supérieur.
@@ -395,11 +385,12 @@ les titres à durée indéterminée et autres instruments, pour autant que les c
 4 Pour les institutions d’assurance qui escomptent ou qui réduisent leurs provisions
 
 techniques pour tenir compte du produit de leurs placements, la marge de solvabilité
-disponible sera diminuée de la différence entre les provisions techniques avant escompte ou déduction et les provisions techniques après escompte ou déduction. Cet
-ajustement sera effectué pour tous les risques, à l’exception des risques des branches 1 et 2.
-5 Les fonds propres pouvant être pris en compte pour la couverture du fonds de ga-
+disponible sera diminuée de la différence entre les provisions techniques avant
+escompte ou déduction et les provisions techniques après escompte ou déduction.
+Cet ajustement sera effectué pour tous les risques, à l’exception des risques des branches 1 et 2.
+5 Les fonds propres pouvant être pris en compte pour la couverture du fonds de
 
-rantie minimum sont les fonds propres visés aux al. 2, 4 et, avec l’accord de
+garantie minimum sont les fonds propres visés aux al. 2, 4 et, avec l’accord de
 l’autorité de surveillance, les fonds propres visés à l’al. 3, let. c à f.
 Art. 9a12
 
@@ -525,7 +516,8 @@ des engagements et de la marge de solvabilité exigée,
 
 b.
 
-augmenter la marge de solvabilité exigée de l’institution d’assurance lorsqu’elle peut s’attendre à ce que le minimum de fonds propres requis devienne rapidement insuffisant eu égard à la situation particulière de
+augmenter la marge de solvabilité exigée de l’institution d’assurance lorsqu’elle peut s’attendre à ce que le minimum de fonds propres requis
+devienne rapidement insuffisant eu égard à la situation particulière de
 l’institution d’assurance concernée. Le niveau de la nouvelle marge de solvabilité exigée dépendra des éléments du plan de rétablissement financier
 décrits à la let. a;
 
@@ -563,24 +555,17 @@ Art. 10
 
 Fonds d’organisation
 
-1
+1 L’OFAP fixe le montant du fonds d’organisation entre 20 et 50 % du capital mini-
 
-L’OFAP fixe le montant du fonds d’organisation entre 20 et 50 pour cent du capital
-minimum. Il tient compte des conditions d’exploitation de l’institution d’assurance.
+mum. Il tient compte des conditions d’exploitation de l’institution d’assurance.
+2 Le fonds d’organisation doit être constitué par des actifs réalisables à court terme.
+3 Le fonds d’organisation peut être affecté à des fins autres que celles prévues par la
 
-2
-
-Le fonds d’organisation doit être constitué par des actifs réalisables à court terme.
-
-3
-
-Le fonds d’organisation peut être affecté à des fins autres que celles prévues par la
 loi au plus tôt trois ans après avoir été constitué ou reconstitué, et seulement avec
 l’accord de l’OFAP.
+4 L’OFAP
 
-4
-
-L’OFAP peut, si une perte s’avère probable pour un exercice, exiger
+peut, si une perte s’avère probable pour un exercice, exiger
 l’augmentation du fonds d’organisation ou sa reconstitution.
 
 Section 3
@@ -599,16 +584,12 @@ Art. 12
 
 Cautionnement
 
-1
+1 Le cautionnement qui doit être constitué par les institutions d’assurance de pays
 
-Le cautionnement qui doit être constitué par les institutions d’assurance de pays
 tiers doit correspondre au moins à la moitié des primes encaissées en Suisse au cours
 du dernier exercice, mais au moins au huitième du fonds de garantie minimum visé à
 l’art. 8, al. 2.
-
-2
-
-Cette disposition n’est pas applicable aux branches d’assurance 4, 6 et 7. Pour ces
+2 Cette disposition n’est pas applicable aux branches d’assurance 4, 6 et 7. Pour ces
 branches, le cautionnement se monte au quart des primes encaissées en Suisse au
 cours du dernier exercice, mais au moins au huitième du fonds de garantie minimum
 visé à l’art. 8, al. 2.
@@ -623,13 +604,12 @@ Art. 13
 
 Preuve de la couverture du débit
 
-1
+1 L’institution d’assurance doit tenir en permanence un inventaire des biens affectés
 
-L’institution d’assurance doit tenir en permanence un inventaire des biens affectés
 à la fortune liée, distinct de celui du reste de sa fortune. Les biens doivent être distingués dans la comptabilité, de façon à faire apparaître lesquels appartiennent à la fortune liée.
-2
+2 L’institution d’assurance doit fournir à l’OFAP, dans les trois mois suivant la clô-
 
-L’institution d’assurance doit fournir à l’OFAP, dans les trois mois suivant la clôture des comptes, la preuve de la couverture par une liste sur laquelle sont énumérés
+ture des comptes, la preuve de la couverture par une liste sur laquelle sont énumérés
 le débit de la fortune liée et chacun des biens qui lui sont affectés, avec l’indication
 de sa valeur. L’OFAP peut en outre exiger cette preuve en tout temps.
 9
@@ -638,9 +618,10 @@ de sa valeur. L’OFAP peut en outre exiger cette preuve en tout temps.
 
 Assurance privée
 
-3
+3 L’OFAP
 
-L’OFAP vérifie la couverture du débit en règle générale une fois par année, exhaustivement ou par sondages. A cette occasion, il peut également prendre en considération les résultats d’un contrôle effectué par des organes internes de la société
+vérifie la couverture du débit en règle générale une fois par année,
+exhaustivement ou par sondages. A cette occasion, il peut également prendre en considération les résultats d’un contrôle effectué par des organes internes de la société
 ou par des tiers qu’il a mandatés.
 Art. 14
 
@@ -662,13 +643,14 @@ Les biens suivants peuvent être affectés à la fortune liée:
 a.
 
 les créances dont le montant est fixe, notamment les obligations d’emprunts,
-y compris les obligations convertibles ou assorties d’un droit d’option, et autres reconnaissances de dette, y compris les dépôts à terme;
+y compris les obligations convertibles ou assorties d’un droit d’option, et
+autres reconnaissances de dette, y compris les dépôts à terme;
 
 b.
 
 les immeubles qui sont la propriété directe de l’institution d’assurance, ainsi
 que les droits réels sur des immeubles (droits de superficie), les participations dans des sociétés dont le but social vise uniquement l’acquisition et la
-vente, la location et l’affermage de leurs propres immeubles (sociétés immobilières), dans la mesure où ces participations dépassent 50 pour cent;
+vente, la location et l’affermage de leurs propres immeubles (sociétés immobilières), dans la mesure où ces participations dépassent 50 %;
 
 c.
 
@@ -684,56 +666,53 @@ Art. 16
 
 Limites
 
-1
+1 Les biens mentionnés à l’art. 15 peuvent être affectés à la fortune liée dans les
 
-Les biens mentionnés à l’art. 15 peuvent être affectés à la fortune liée dans les limites suivantes:
+limites suivantes:
+a.15 les créances contre des débiteurs ayant leur siège ou leur domicile à l’étranger: 50 % du débit, mais au maximum 5 % par débiteur; les créances qui
+excèdent 30 % du débit doivent être cotées en bourse;
+b.
+
+15
 
 10
 
-a.
+les créances libellées en monnaies étrangères, y compris les créances convertibles et celles qui sont libellées en ECU: 20 % du débit, mais au maximum
+5 % par débiteur;
 
-les créances contre des débiteurs ayant leur siège ou leur domicile à l’étranger: 30 pour cent du débit, mais au maximum 5 pour cent par débiteur;
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2005, en vigueur depuis le 1er juillet 2005
+(RO 2005 2389).
 
-b.
+Assurance dommages – O
 
-les créances libellées en monnaies étrangères, y compris les créances convertibles et celles qui sont libellées en ECU: 20 pour cent du débit, mais au
-maximum 5 pour cent par débiteur;
+961.711
 
 c.
 
 les papiers-valeurs suisses visés à l’art. 15, let. c, et les participations dans
-des entreprises suisses: 30 pour cent du débit, mais au maximum 10 pour
-cent par entreprise;
+des entreprises suisses: 30 % du débit, mais au maximum 10 % par entreprise;
 
 d.
 
 les papiers-valeurs étrangers visés à l’art. 15, let. c, et les participations dans
-des entreprises étrangères: 25 pour cent du débit, mais au maximum 5 pour
-cent par entreprise;
-
-Assurance dommages – O
+des entreprises étrangères: 25 % du débit, mais au maximum 5 % par entreprise;
 
 e.
 
-2
+les immeubles sis à l’étranger ainsi que les sociétés étrangères dont le but
+social vise uniquement l’acquisition et la vente, la location et l’affermage de
+leurs propres immeubles (sociétés immobilières): 5 % du débit.
 
-961.711
+2 Les limites globales suivantes sont en outre applicables:
 
-les immeubles sis à l’étranger ainsi que les sociétés étrangères dont le but social vise uniquement l’acquisition et la vente, la location et l’affermage de
-leurs propres immeubles (sociétés immobilières): 5 pour cent du débit.
-
-Les limites globales suivantes sont en outre applicables:
-a.
-
-placements visés à l’al. 1, let. a et b: 30 pour cent du débit;
-
+a.16 placements visés à l’al. 1, let. a et b: 50 % du débit;
 b.
 
-placements visés à l’al. 1 let. c et d: 50 pour cent du débit;
+placements visés à l’al. 1 let. c et d: 50 % du débit;
 
 c.
 
-placements visés à l’al. 1, let. b et d: 30 pour cent du débit.
+placements visés à l’al. 1, let. b et d: 30 % du débit.
 
 3 Pour les assurances libellées en monnaie étrangère, la fortune liée doit être consti-
 
@@ -743,20 +722,16 @@ Art. 17
 
 Exceptions
 
-1
+1 L’OFAP peut fixer des limites inférieures à celles qui sont prévues à l’art. 16, si
 
-L’OFAP peut fixer des limites inférieures à celles qui sont prévues à l’art. 16, si
 cela est nécessaire pour garantir les prétentions des assurés.
+2 Il peut également autoriser l’affectation à la fortune liée d’autres biens que ceux qui
 
-2
-
-Il peut également autoriser l’affectation à la fortune liée d’autres biens que ceux qui
 sont mentionnés à l’art. 15, à condition qu’ils soient équivalents du point de vue du
 risque, du rendement et de la liquidité.
+3 Il peut assortir sa décision de conditions. Il tiendra compte notamment des connais-
 
-3
-
-Il peut assortir sa décision de conditions. Il tiendra compte notamment des connaissances professionnelles du personnel et de l’organisation de l’entreprise.
+sances professionnelles du personnel et de l’organisation de l’entreprise.
 
 Section 3
 
@@ -766,40 +741,37 @@ Art. 18
 
 Papiers-valeurs à intérêt fixe
 
-1
+1 L’institution d’assurance détermine, d’après la méthode scientifique ou d’après la
 
-L’institution d’assurance détermine, d’après la méthode scientifique ou d’après la
 méthode linéaire de l’Amortized Cost (méthode d’amortissement des coûts, art. 24),
 la valeur maximale d’estimation des papiers-valeurs libellés dans une monnaie donnée, portant un intérêt fixe et remboursables à une date déterminée ou selon un plan
 d’amortissement. Les titres garantis par gage immobilier sont exceptés (art. 20).
 
-2
+16
 
-L’institution d’assurance peut évaluer à leur valeur vénale les papiers-valeurs convertibles portant un intérêt fixe. Le cas échéant, elle tient compte de façon appropriée
-du caractère incertain d’une créance.
-
-3
-
-Elle évalue les créances inscrites dans le livre de la dette de la Confédération selon
-la loi fédérale du 21 septembre 193915 sur le livre de la dette de la Confédération.
-
-15
-
-RS 612.1
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2005, en vigueur depuis le 1er juillet 2005
+(RO 2005 2389).
 
 11
 
 961.711
-Art. 19
 
 Assurance privée
 
+2 L’institution d’assurance peut évaluer à leur valeur vénale les papiers-valeurs con-
+
+vertibles portant un intérêt fixe. Le cas échéant, elle tient compte de façon appropriée
+du caractère incertain d’une créance.
+3 Elle évalue les créances inscrites dans le livre de la dette de la Confédération selon
+la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération17.
+
+Art. 19
+
 Actions et papiers-valeurs similaires
 
-1
+1 L’institution d’assurance peut affecter les actions, bons de jouissance et de partici-
 
-L’institution d’assurance peut affecter les actions, bons de jouissance et de participation, les certificats d’option ainsi que les parts sociales et les parts de fonds de placements jusqu’à concurrence de 90 pour cent de leur valeur au cours de la bourse.
-
+pation, les certificats d’option ainsi que les parts sociales et les parts de fonds de placements jusqu’à concurrence de 90 % de leur valeur au cours de la bourse.
 2 A défaut d’une valeur au cours de la bourse, l’OFAP détermine la valeur d’affecta-
 
 tion.
@@ -822,53 +794,54 @@ Art. 22
 
 Immeubles et sociétés immobilières
 
-1
+1 L’institution d’assurance affecte les immeubles qui sont sa propriété jusqu’à con-
 
-L’institution d’assurance affecte les immeubles qui sont sa propriété jusqu’à concurrence de 90 pour cent de leur valeur estimative. En règle générale, la valeur estimative doit correspondre à la moyenne pondérée entre le double de la valeur de
-rendement et la valeur réelle.
+currence de 90 % de leur valeur estimative. En règle générale, la valeur estimative
+doit correspondre à la moyenne pondérée entre le double de la valeur de rendement
+et la valeur réelle.
+2 L’OFAP fixe la valeur d’affectation des sociétés immobilières dont plus de 50 %
 
-2
-
-L’OFAP fixe la valeur d’affectation des sociétés immobilières dont plus de 50 pour
-cent des actions appartiennent à l’institution d’assurance. Il se fonde sur la valeur
+des actions appartiennent à l’institution d’assurance. Il se fonde sur la valeur
 d’estimation des immeubles existants et tient compte d’éventuels engagements.
+
+17
+
+12
+
+[RS 6 10. RO 2004 1985 annexe ch I 1]. Voir actuellement la loi du 3 oct. 2003 sur la
+Banque nationale (RS 951.11).
+
+Assurance dommages – O
+
 Art. 23
+
+961.711
 
 Participations dans des institutions d’assurance soumises
 à la surveillance
 
-1
+1 L’institution d’assurance peut affecter une participation dans une institution d’assu-
 
-L’institution d’assurance peut affecter une participation dans une institution d’assurance soumise à la surveillance au maximum à sa valeur intrinsèque.
+rance soumise à la surveillance au maximum à sa valeur intrinsèque.
+2 Si l’institution d’assurance contrôlée a son siège en Suisse ou dans un Etat de la
 
-2
-
-Si l’institution d’assurance contrôlée a son siège en Suisse ou dans un Etat de la
 Communauté économique européenne, on déduit de sa valeur intrinsèque la marge
 de solvabilité dans la proportion de la participation.
 Art. 24
 
-1
-
 Méthode d’amortissement des coûts
 
-Pour la méthode scientifique d’amortissement des coûts, la différence entre le prix
+1 Pour la méthode scientifique d’amortissement des coûts, la différence entre le prix
+
 d’acquisition et la valeur de remboursement doit être comptabilisée à chaque bouclement du bilan, sous forme d’amortissement ou de réévaluation, de manière à ce
 que le titre conserve jusqu’à son échéance le rendement de la valeur d’acquisition
 («yield to maturity»).
+2 Pour la méthode linéaire d’amortissement des coûts, la différence entre le prix d’ac-
 
-12
-
-Assurance dommages – O
-
-961.711
-
-2
-
-Pour la méthode linéaire d’amortissement des coûts, la différence entre le prix d’acquisition et la valeur de remboursement doit être répartie sur la période qui reste à
+quisition et la valeur de remboursement doit être répartie sur la période qui reste à
 courir en sommes égales, à comptabiliser comme amortissement ou réévaluation à
 chaque bouclement du bilan.
-Art. 24a16
+Art. 24a18
 
 Instruments financiers dérivés
 
@@ -879,43 +852,45 @@ Section 4
 Conservation des biens
 
 Art. 25
-1
+1 Les biens affectés à la fortune liée doivent, dans la mesure où cela est conforme à
 
-Les biens affectés à la fortune liée doivent, dans la mesure où cela est conforme à
-leur nature, être conservés soit au siège de l’institution d’assurance, soit au siège entretenu en Suisse pour l’ensemble de ses affaires suisses (conservation par l’institution d’assurance), soit encore par un dépositaire.
+leur nature, être conservés soit au siège de l’institution d’assurance, soit au siège
+entretenu en Suisse pour l’ensemble de ses affaires suisses (conservation par
+l’institution d’assurance), soit encore par un dépositaire.
+2 Les biens affectés à la fortune liée conservés par l’institution d’assurance elle-
 
-2
+même doivent être séparés des autres biens et marqués comme tels. En cas de conservation dans un trésor, il suffit de les placer dans des compartiments différents.
+3 Les biens conservés par un dépositaire doivent être marqués par celui-ci, selon les
 
-Les biens affectés à la fortune liée conservés par l’institution d’assurance ellemême doivent être séparés des autres biens et marqués comme tels. En cas de conservation dans un trésor, il suffit de les placer dans des compartiments différents.
-
-3
-
-Les biens conservés par un dépositaire doivent être marqués par celui-ci, selon les
 directives de l’institution d’assurance, comme éléments de la fortune liée et figurer
 comme tels sur les relevés de dépôts.
 
+18
+
+Introduit par le ch. 3 de l’annexe à l’O du 19 nov. 1997 sur l’utilisation des instruments
+financiers dérivés, en vigueur depuis le 1er janv. 1998 (RS 961.015).
+
+13
+
+961.711
+
 Chapitre 3
+
+Assurance privée
 
 Partie du plan d’exploitation soumise à approbation
 
 Art. 26
-1
+1 Tous les éléments mentionnés à l’art. 8, al. 1, let. a à e et g, de la loi du 23 juin
 
-Tous les éléments mentionnés à l’art. 8, al. 1, let. a à e et g, de la loi du 23 juin
 1978 sur la surveillance des assurances appartiennent à la partie du plan
 d’exploitation soumise à approbation.
+2 Les tarifs et conditions générales d’assurance utilisés en Suisse sont également
 
-2
-
-Les tarifs et conditions générales d’assurance utilisés en Suisse sont également
 soumis à approbation s’ils concernent:
-
-16
-17
-
 a.
 
-l’ensemble des risques relatifs à l’assurance sur la vie selon l’annexe de l’ordonnance du 29 novembre 199317 sur l’assurance-vie;
+l’ensemble des risques relatifs à l’assurance sur la vie selon l’annexe de l’ordonnance du 29 novembre 1993 sur l’assurance-vie19;
 
 b.
 
@@ -923,24 +898,13 @@ l’ensemble des risques relatifs à l’assurance-maladie et à l’assurance-m
 complémentaire y compris l’assurance en cas d’invalidité au sens de la let. A
 ch. 2 de l’annexe 1;
 
-Introduit par le ch. 3 de l’annexe à l’O du 19 nov. 1997 sur l’utilisation des instruments
-financiers dérivés, en vigueur depuis le 1er janv. 1998 (RS 961.015).
-RS 961.611
-
-13
-
-961.711
 c.
 
-3
-
-Assurance privée
-
 les risques relatifs aux dommages dus à des événements naturels qui doivent
-être assurés en vertu de l’ordonnance du 18 novembre 199218 sur l’assurance
-des dommages dus à des événements naturels.19
+être assurés en vertu de l’ordonnance du 18 novembre 1992 sur l’assurance
+des dommages dus à des événements naturels20.21
 
-...20
+3 ...22
 
 Chapitre 4
 
@@ -950,7 +914,8 @@ Art. 27
 
 Disposition transitoire
 
-Les agréments accordés avant l’entrée en vigueur de la présente ordonnance sont valables pour l’exploitation des branches correspondantes mentionnées à l’annexe 1.
+Les agréments accordés avant l’entrée en vigueur de la présente ordonnance sont
+valables pour l’exploitation des branches correspondantes mentionnées à l’annexe 1.
 L’attribution des branches se fait conformément à l’annexe 2.
 Art. 28
 
@@ -958,19 +923,21 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1993.
 
-Dispositions transitoires de la modification du 26 novembre 200321
+Dispositions transitoires de la modification du 26 novembre 200323
 L’autorité de surveillance peut, sur demande justifiée, accorder aux institutions
 d’assurance un délai de deux ans à compter de l’entrée en vigueur de la modification
 du 26 novembre 2003 relative à la marge de solvabilité et au fonds de garantie pour
 qu’elles s’adaptent aux nouvelles exigences (art. 4 à 9).
 
-18
 19
 20
 21
+22
+23
 
 14
 
+RS 961.611
 RS 961.27
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5690).
@@ -981,34 +948,58 @@ RO 2003 4999
 
 Assurance dommages – O
 
-Annexe 122
-(art. 1er, 1er al., et 27)
+Annexe 124
+(art. 1, al. 1, et 27)
 
 Classification des branches d’assurance soumises à la loi
 sur l’assurance dommages
 A. Classification des risques par branches
 1
 
-Accidents (y compris les accidents de travail et les maladies
-professionnelles)
-– prestations forfaitaires
-– prestations indemnitaires
-– combinaisons
-– personnes transportées
-
 2
-
-Maladie
-– prestations forfaitaires
-– prestations indemnitaires
-– combinaisons
 
 3
 
+Accidents (y compris les accidents de travail et les maladies
+professionnelles)
+–
+
+prestations forfaitaires
+
+–
+
+prestations indemnitaires
+
+–
+
+combinaisons
+
+–
+
+personnes transportées
+
+Maladie
+–
+
+prestations forfaitaires
+
+–
+
+prestations indemnitaires
+
+–
+
+combinaisons
+
 Corps de véhicules terrestres (autres que ferroviaires)
 Tout dommage subi par:
-– les véhicules terrestres automoteurs
-– les véhicules terrestres non automoteurs
+–
+
+les véhicules terrestres automoteurs
+
+–
+
+les véhicules terrestres non automoteurs
 
 4
 
@@ -1024,26 +1015,27 @@ Tout dommage subi par les véhicules aériens
 
 Corps de véhicules maritimes, lacustres et fluviaux
 Tout dommage subi par:
-– les véhicules fluviaux
-– les véhicules lacustres
-– les véhicules maritimes
 
 7
 
+24
+
+–
+
+les véhicules fluviaux
+
+–
+
+les véhicules lacustres
+
+–
+
+les véhicules maritimes
+
 Marchandises transportées (y compris les marchandises, bagages et tous
 autres biens)
-Tout dommage subi par les marchandises transportées ou bagages, quel que
-soit le moyen de transport
-
-8
-
-Incendie et éléments naturels
-Tout dommage subi par des biens (autres que les biens compris dans les
-branches 3, 4, 5, 6 et 7) lorsqu’il est causé par:
-– un incendie
-– une explosion
-
-22
+Tout dommage subi par les marchandises transportées ou bagages,
+quel que soit le moyen de transport
 
 Mise à jour selon le ch. II de l’O du 9 mars 2001 (RO 2001 1286).
 
@@ -1051,36 +1043,62 @@ Mise à jour selon le ch. II de l’O du 9 mars 2001 (RO 2001 1286).
 
 961.711
 
+8
+
 Assurance privée
 
-– une tempête
-– des éléments naturels autres que la tempête
-– l’énergie nucléaire
-– un affaissement ou un glissement de terrain
+Incendie et éléments naturels
+Tout dommage subi par des biens (autres que les biens compris dans les
+branches 3, 4, 5, 6 et 7) lorsqu’il est causé par:
+–
+
+un incendie
+
+–
+
+une explosion
+
+–
+
+une tempête
+
+–
+
+des éléments naturels autres que la tempête
+
+–
+
+l’énergie nucléaire
+
+–
+
+un affaissement ou un glissement de terrain
+
 9
 
 Autres dommages aux biens
 Tout dommage subi par les biens (autres que les biens compris dans les
 branches 3, 4, 5, 6 et 7) lorsque ce dommage est causé par la grêle, la gelée
-ou par tout autre événement qui n’est pas compris dans la branche 8, tel le
-vol.
+ou par tout autre événement qui n’est pas compris dans la branche 8,
+tel le vol.
 
 10
 
 Responsabilité civile pour véhicules terrestres automoteurs
-Toute responsabilité résultant de l’emploi de véhicules terrestres automoteurs (y compris la responsabilité du transporteur)
+Toute responsabilité résultant de l’emploi de véhicules terrestres
+automoteurs (y compris la responsabilité du transporteur)
 
 11
 
 Responsabilité civile pour véhicules aériens
-Toute responsabilité résultant de l’emploi de véhicules aériens (y compris
-la responsabilité du transporteur)
+Toute responsabilité résultant de l’emploi de véhicules aériens
+(y compris la responsabilité du transporteur)
 
 12
 
 Responsabilité civile pour véhicules maritimes, lacustres et fluviaux
-Toute responsabilité résultant de l’emploi de véhicules fluviaux, lacustres
-et maritimes (y compris la responsabilité du transporteur)
+Toute responsabilité résultant de l’emploi de véhicules fluviaux,
+lacustres et maritimes (y compris la responsabilité du transporteur)
 
 13
 
@@ -1091,46 +1109,98 @@ et 12
 14
 
 Crédit
-– insolvabilité générale
-– crédit à l’exportation
-– vente à tempérament
-– crédit hypothécaire
-– crédit agricole
 
 15
 
+16
+
+–
+
+insolvabilité générale
+
+–
+
+crédit à l’exportation
+
+–
+
+vente à tempérament
+
+–
+
+crédit hypothécaire
+
+–
+
+crédit agricole
+
 Caution
-– caution directe
-– caution indirecte
+–
 
-16
+caution directe
 
-Pertes pécuniaires diverses
-– risques d’emploi
-– insuffisance de recettes (générale)
-– mauvais temps
-– pertes de bénéfices
-– persistance de frais généraux
-– dépenses commerciales imprévues
-– perte de la valeur vénale
-– pertes de loyers ou de revenus
-– pertes commerciales indirectes autres que celles mentionnées
-précédemment
+–
 
-16
+caution indirecte
 
 Assurance dommages – O
 
+16
+
 961.711
 
-– pertes pécuniaires non commerciales
-– autres pertes pécuniaires
+Pertes pécuniaires diverses
+–
+
+risques d’emploi
+
+–
+
+insuffisance de recettes (générale)
+
+–
+
+mauvais temps
+
+–
+
+pertes de bénéfices
+
+–
+
+persistance de frais généraux
+
+–
+
+dépenses commerciales imprévues
+
+–
+
+perte de la valeur vénale
+
+–
+
+pertes de loyers ou de revenus
+
+–
+
+pertes commerciales indirectes autres que celles mentionnées
+précédemment
+
+–
+
+pertes pécuniaires non commerciales
+
+–
+
+autres pertes pécuniaires
+
 17
 
 Protection juridique
 Protection juridique
 
-18
+17
 
 Assistance
 Assistance aux personnes en difficulté au cours de déplacements ou
