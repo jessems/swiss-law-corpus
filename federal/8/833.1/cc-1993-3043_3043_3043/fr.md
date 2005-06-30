@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043"
 title: "Loi fédérale du 19 juin 1992 sur l'assurance militaire (LAM)"
 short: "LAM"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20040101-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance militaire
 833.1
 
 (LAM)
-du 19 juin 1992 (Etat le 4 novembre 2003)
+du 19 juin 1992 (Etat le 12 juillet 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 18, al. 2, 20, 22bis, al. 61, et 34bis de la constitution fédérale2;3
@@ -53,7 +53,7 @@ Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl
 art. 59, al. 5, 60, al. 1 et 2, 61, al. 5, 68, al. 3, et 117 de la Constitution du 18 avril 1999
 (RS 101).
 3
-Nouvelle teneur selon le ch. 6 de l'annexe à la LF du 21 mars 2003, en vigueur depuis le
+Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
 4
 FF 1990 III 189
@@ -106,7 +106,6 @@ recrutement;
 
 10
 11
-12
 
 2
 
@@ -128,22 +127,18 @@ volontaire de protection civile hors du service,
 défense générale organisés par la Confédération,
 6. ...11;
 
+Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
+l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
+Abrogé par le ch. II de la LF du 17 déc. 1993 (RO 1994 1390; FF 1993 II 577).
+
+Loi fédérale
+
+833.1
+
 h.
 
 quiconque prête son aide lors de l’intervention d’un organisme de protection
 conformément à la loi fédérale du 23 mars 1962 sur la protection civile12;
-
-Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Abrogé par le ch. II de la LF du 17 déc. 1993 (RO 1994 1390; FF 1993 II 577).
-[RO 1962 1127, 1964 483 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III, 1971
-751 1461 ch. II art. 6 ch. 10, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992
-288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]. Voir actuellement la
-LF du 17 juin 1994 (RS 520.1).
-
-833.1
-
-Loi fédérale
 
 i.
 
@@ -154,7 +149,8 @@ k.
 
 quiconque, astreint au service militaire:
 1. purge une peine d’arrêts,
-2. se trouve en détention préventive militaire ou a été provisoirement arrêté;
+2. se trouve en détention préventive militaire ou a été provisoirement
+arrêté;
 
 l.
 
@@ -172,10 +168,34 @@ p.15 quiconque prend part, sur convocation ou invitation, à des visites sanitai
 du service civil ou du Corps suisse d’aide en cas de catastrophe, ou à celles
 requises pour les actions de maintien de la paix ou de bons offices de la
 Confédération.
-2 Le Conseil fédéral peut, par voie d’ordonnance, déterminer de manière plus dé-
+2 Le
 
-taillée le cercle des personnes assurées et les conditions de la couverture d’assurance.
+Conseil fédéral peut, par voie d’ordonnance, déterminer de manière plus
+détaillée le cercle des personnes assurées et les conditions de la couverture d’assurance.
+
+12
+
+13
+14
+15
+
+[RO 1962 1127, 1964 483 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III,
+1971 751 1461 ch. II art. 6 ch. 10, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7,
+1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71].
+Voir actuellement la LF du 4 octobre 2002 sur la protection de la population et sur la protection civile (RS 520.1).
+Introduite par le ch. 11 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur
+depuis le 1er oct. 1996 (RS 824.0).
+Introduite par le ch. 11 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur
+depuis le 1er oct. 1996 (RS 824.0).
+Introduite par le ch. 11 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur
+depuis le 1er oct. 1996 (RS 824.0).
+
+3
+
+833.1
 Art. 2
+
+Assurance militaire
 
 Assurance facultative
 
@@ -184,28 +204,8 @@ Assurance facultative
 vent adhérer à l’assurance facultative de l’assurance militaire pour la couverture de
 leurs affections.16 Quiconque désire bénéficier de cette possibilité doit souscrire à
 l’assurance facultative immédiatement après la cessation de son engagement auprès
-de la Confédération. L’assuré a en tout temps le droit de renoncer à l’assurance facultative; une nouvelle adhésion est exclue.
-
-13
-14
-15
-16
-
-Introduite par le ch. 11 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur
-depuis le 1er oct. 1996 (RS 824.0).
-Introduite par le ch. 11 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur
-depuis le 1er oct. 1996 (RS 824.0).
-Introduite par le ch. 11 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur
-depuis le 1er oct. 1996 (RS 824.0).
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-
-3
-
-833.1
-
-Assurance militaire
-
+de la Confédération. L’assuré a en tout temps le droit de renoncer à l’assurance
+facultative; une nouvelle adhésion est exclue.
 2 Les assurés volontaires ont droit aux prestations conformément aux art. 16 et 19 à
 
 21.17
@@ -236,20 +236,13 @@ Objet de l’assurance militaire
 1 L’assurance militaire répond de toutes les affections physiques, mentales ou psy-
 
 chiques de l’assuré ainsi que de leurs conséquences économiques directes, conformément à la présente loi.21 Elle répond également des dommages matériels à certaines conditions (art. 57).
-2 L’assurance militaire répond en outre des affections découlant de mesures médica-
 
-les préventives (art. 63, al. 3).22
-3 Lorsque l’assurance militaire répond totalement ou partiellement de la lésion d’un
-
-organe pair, sa responsabilité s’étend dans la même mesure à tout le dommage si,
-ultérieurement, le second organe nécessite un traitement ou est atteint.
-
+16
 17
 18
 19
 20
 21
-22
 
 4
 
@@ -257,17 +250,25 @@ Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la par
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 RS 832.20
 Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Nouvelle teneur selon le ch. 6 de l'annexe à la LF du 21 mars 2003 (4e révision AI),
+Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
 en vigueur depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er oct. 1996 (RS 824.0).
 
 833.1
 
 Loi fédérale
+
+2 L’assurance militaire répond en outre des affections découlant de mesures médica-
+
+les préventives (art. 63, al. 3).22
+3 Lorsque l’assurance militaire répond totalement ou partiellement de la lésion d’un
+
+organe pair, sa responsabilité s’étend dans la même mesure à tout le dommage si,
+ultérieurement, le second organe nécessite un traitement ou est atteint.
 
 Section 2
 
@@ -316,6 +317,17 @@ une année dès le licenciement du service. Ensuite, la responsabilité de l’a
 militaire est régie par les dispositions concernant les affections constatées pendant le
 service (art. 5).
 
+22
+
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
+en vigueur depuis le 1er oct. 1996 (RS 824.0).
+
+5
+
+833.1
+
+Assurance militaire
+
 Chapitre 2
 Section 1
 
@@ -338,11 +350,6 @@ la prise en charge des frais de voyage et de sauvetage (art. 19);
 c.
 
 les indemnités supplémentaires pour les soins à domicile ou les cures et allocation pour impotent (art. 20);
-5
-
-833.1
-
-Assurance militaire
 
 d.
 
@@ -366,7 +373,7 @@ les prestations de réadaptation (art. 33 à 39);
 
 i.
 
-l’aide sociale ultérieure (art. 34, 2e al.);
+l’aide sociale ultérieure (art. 34, al. 2);
 
 k.
 
@@ -419,32 +426,26 @@ Début de l’obligation d’accorder des prestations
 
 constatée, le cas échéant où le préjudice pécuniaire s’est produit, même si l’annonce
 n’a été faite que tardivement.
-2 En dérogation à l’art. 26, al. 2, LPGA24, un intérêt n’est dû qu’en cas de compor-
-
-tement dilatoire ou illicite de l’assurance militaire.25
-3 Le Conseil fédéral édicte des prescriptions applicables aux cas particuliers, no-
-
-tamment lorsqu’il s’agit d’établir une délimitation entre la durée des prestations de
-l’assurance militaire et celle des prestations fournies par la troupe, la protection civile, le service civil et le régime des allocations pour perte de gain.26
-
 23
-24
-25
-26
 
 6
 
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er oct. 1996 (RS 824.0).
-RS 830.1
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
 en vigueur depuis le 1er oct. 1996 (RS 824.0).
 
 833.1
 
 Loi fédérale
+
+2 En dérogation à l’art. 26, al. 2, LPGA24, un intérêt n’est dû qu’en cas de compor-
+
+tement dilatoire ou illicite de l’assurance militaire.25
+3 Le
+
+Conseil fédéral édicte des prescriptions applicables aux cas particuliers,
+notamment lorsqu’il s’agit d’établir une délimitation entre la durée des prestations
+de l’assurance militaire et celle des prestations fournies par la troupe, la protection
+civile, le service civil et le régime des allocations pour perte de gain.26
 
 Art. 10
 
@@ -476,26 +477,21 @@ poursuite pour dettes et la faillite.
 l’AI, de l’assurance-accidents, de l’assurance-chômage et de l’assurance-maladie,
 ainsi que de prestations complémentaires de l’AVS/AI peuvent être compensées par
 des prestations échues.31
-Art. 12
 
-Garantie des prestations
-
-1 ...32
-2 En dérogation à l’art. 20, al. 1, LPGA33, l’assurance militaire peut, même si
-l’assuré ne bénéficie pas d’une assistance sociale, prendre des mesures afin que ses
-prestations en espèces soient en premier lieu affectées à l’entretien de l’assuré ou des
-personnes dont il a la charge.34
-3 ...35
+24
+25
+26
 27
 28
 29
 30
 31
-32
-33
-34
-35
 
+RS 830.1
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
+en vigueur depuis le 1er oct. 1996 (RS 824.0).
 RS 830.1
 Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
@@ -505,23 +501,29 @@ Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie géné
 assurances sociales (RS 830.1).
 Introduit par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
 des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-RS 830.1
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
 
 7
 
 833.1
+Art. 12
 
 Assurance militaire
 
-4 La Confédération, les cantons et les communes ne peuvent grever d’un impôt di-
+Garantie des prestations
 
-rect sur le revenu ni les rentes pour atteinte à l’intégrité ni l’indemnité à titre de réparation morale en tant que telles.
+1 ...32
+2 En
+
+dérogation à l’art. 20, al. 1, LPGA33, l’assurance militaire peut, même si
+l’assuré ne bénéficie pas d’une assistance sociale, prendre des mesures afin que ses
+prestations en espèces soient en premier lieu affectées à l’entretien de l’assuré ou des
+personnes dont il a la charge.34
+
+3 ...35
+4 La Confédération, les cantons et les communes ne peuvent grever d’un impôt
+
+direct sur le revenu ni les rentes pour atteinte à l’intégrité ni l’indemnité à titre de
+réparation morale en tant que telles.
 Art. 1336
 
 Prestations en espèces en cas de privation de liberté
@@ -548,10 +550,38 @@ Traitement
 
 les soins, lesquels peuvent être administrés ambulatoirement, à domicile, en milieu
 hospitalier ou semi-hospitalier, y compris les analyses, les médicaments et les autres
-moyens et appareils servant à la thérapie. L’examen et le traitement doivent être entrepris à l’aide de moyens et de méthodes dont l’efficacité est prouvée.
-3 Si l’assurance militaire autorise, en faveur d’un assuré, la transplantation d’un or-
+moyens et appareils servant à la thérapie. L’examen et le traitement doivent être
+entrepris à l’aide de moyens et de méthodes dont l’efficacité est prouvée.
+32
+33
+34
+35
+36
+37
+38
 
-gane d’un donneur vivant, celui-ci a droit au traitement et à l’indemnisation de sa
+8
+
+Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+RS 830.1
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
+Abrogés par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+
+833.1
+
+Loi fédérale
+
+3 Si l’assurance militaire autorise, en faveur d’un assuré, la transplantation d’un
+
+organe d’un donneur vivant, celui-ci a droit au traitement et à l’indemnisation de sa
 perte de gain selon les dispositions de la présente loi.
 4 L’assurance militaire pourvoit au traitement. Elle en ordonne la reprise si celui-ci
 
@@ -568,36 +598,23 @@ et de l’établissement hospitalier.
 
 nel médical approprié qui exerce au lieu où il séjourne ou dans les environs. Les cas
 urgents sont réservés.
-36
-37
-38
-
-8
-
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
-Abrogés par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-
-833.1
-
-Loi fédérale
-
 3 En cas de traitement hospitalier ou semi-hospitalier, l’assuré a droit au traitement, à
 
-la nourriture et au logement dans la division commune d’une institution avec laquelle l’assurance militaire a conclu une convention sur la collaboration et les tarifs.
-En règle générale, l’établissement approprié le plus proche doit être choisi. Les cas
-urgents sont réservés.
+la nourriture et au logement dans la division commune d’une institution avec
+laquelle l’assurance militaire a conclu une convention sur la collaboration et les
+tarifs. En règle générale, l’établissement approprié le plus proche doit être choisi.
+Les cas urgents sont réservés.
 4 Lorsque l’assuré a eu recours, sans autorisation de l’assurance militaire, à un autre
 
 établissement que celui qui est le plus proche, à une autre division que celle qui lui
-est attribuée ou à un autre personnel médical que celui qui exerce au lieu où il séjourne ou dans les environs, il doit supporter les frais supplémentaires découlant du
-traitement, des voyages et de la perte de gain. Les cas urgents sont réservés.
-5 Les séjours en établissement de cure et l’envoi d’un patient dans un centre de dé-
+est attribuée ou à un autre personnel médical que celui qui exerce au lieu où il
+séjourne ou dans les environs, il doit supporter les frais supplémentaires découlant
+du traitement, des voyages et de la perte de gain. Les cas urgents sont réservés.
+5 Les séjours en établissement de cure et l’envoi d’un patient dans un centre de
 
-pistage font l’objet d’une décision de l’assurance militaire. Dans ses décisions, elle
-tient équitablement compte des désirs de l’assuré, de ses proches, ainsi que des propositions du médecin traitant, du dentiste ou du chiropraticien.
+dépistage font l’objet d’une décision de l’assurance militaire. Dans ses décisions,
+elle tient équitablement compte des désirs de l’assuré, de ses proches, ainsi que des
+propositions du médecin traitant, du dentiste ou du chiropraticien.
 Art. 18
 
 Obligation de se soumettre à un traitement
@@ -610,11 +627,28 @@ amélioration notable.41
 3 En cas de refus de mesures médicales raisonnablement exigibles destinées à établir
 
 le diagnostic, l’assurance militaire n’est responsable que s’il est prouvé au degré de
+39
+40
+41
+
+Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+RS 830.1
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+
+9
+
+833.1
+
+Assurance militaire
+
 vraisemblance prépondérante que l’affection a été causée ou aggravée pendant le
 service (art. 6).
 4 L’assuré qui refuse de se soumettre à des mesures thérapeutiques médicales raison-
 
-nablement exigibles n’a droit qu’aux prestations qui lui seraient revenues si ces mesures avaient été appliquées.
+nablement exigibles n’a droit qu’aux prestations qui lui seraient revenues si ces
+mesures avaient été appliquées.
 5 ...42
 6 L’assurance militaire supporte le risque de toutes les mesures médicales.
 
@@ -629,25 +663,7 @@ de sauvetage dans la mesure où ils sont nécessaires.
 
 peut exceptionnellement participer aux frais de visite des proches de
 l’assuré.
-39
-40
-41
-42
-
-Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-RS 830.1
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-
-9
-
-833.1
 Art. 20
-
-Assurance militaire
 
 Indemnités supplémentaires pour les soins à domicile
 ou les cures et allocation pour impotent
@@ -666,6 +682,12 @@ Art. 21
 Moyens auxiliaires
 
 1 L’assuré a droit aux moyens auxiliaires dans le but:
+
+42
+43
+44
+
+10
 
 a.
 
@@ -695,10 +717,21 @@ g.
 
 d’établir des contacts avec son entourage.
 
+Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+RS 830.1
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+
+833.1
+
+Loi fédérale
+
 2 Les moyens auxiliaires d’un modèle simple et adéquat sont remis en propriété ou
 
 en prêt ou sont financés par des contributions au titre d’amortissement. L’assuré supporte le surplus des frais. Lorsqu’un moyen auxiliaire lui est remis en remplacement
-d’objets qui auraient dû être également acquis même sans l’affection dont il est atteint, l’assuré peut être tenu de participer aux frais.
+d’objets qui auraient dû être également acquis même sans l’affection dont il est
+atteint, l’assuré peut être tenu de participer aux frais.
 3 Si l’assuré acquiert, à ses frais, un moyen auxiliaire auquel il a droit, l’assurance
 
 militaire lui verse une contribution.
@@ -712,19 +745,6 @@ adaptation en vue de développer l’autonomie personnelle de l’assuré ou de 
 6 Si l’emploi, l’entraînement à l’utilisation, les réparations d’un moyen auxiliaire ou
 
 d’une installation, selon l’al. 5, occasionnent d’importantes dépenses à l’assuré, celles-ci sont alors prises en charge par l’assurance militaire.
-
-43
-44
-
-10
-
-RS 830.1
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-
-833.1
-
-Loi fédérale
 
 Section 3
 
@@ -745,7 +765,8 @@ tificat de capacité reconnu par le Conseil fédéral peuvent, dans les limites 
 autorisation, pratiquer aux frais de l’assurance militaire.
 3 Le Conseil fédéral établit, par voie d’ordonnance, les conditions auxquelles les éta-
 
-blissements hospitaliers, de cure ou de soins et les institutions de séjours semi-hospitaliers, les centres de dépistage ainsi que le personnel paramédical et les laboratoires sont autorisés à exercer une activité indépendante à la charge de l’assurance militaire.
+blissements hospitaliers, de cure ou de soins et les institutions de séjours semi-hospitaliers, les centres de dépistage ainsi que le personnel paramédical et les laboratoires sont autorisés à exercer une activité indépendante à la charge de l’assurance
+militaire.
 Art. 23
 
 Exclusion d’un membre du personnel médical ou d’un établissement
@@ -754,7 +775,12 @@ Si, pour des motifs graves, l’assurance militaire conteste à une personne exe
 une activité dans le domaine médical, à un établissement, à un centre de dépistage ou
 à un laboratoire, le droit d’ordonner ou d’exécuter des mesures à des fins thérapeutiques ou diagnostiques, de prescrire ou de fournir des médicaments ou encore de procéder à des analyses, il appartient au tribunal arbitral institué en vertu de l’art. 27 de
 prononcer l’exclusion et d’en fixer la durée.
+11
+
+833.1
 Art. 24
+
+Assurance militaire
 
 Action directe du personnel médical et des établissements
 
@@ -771,13 +797,7 @@ nostiques, ou encore lorsqu’ils prescrivent ou fournissent des médicaments ou
 2 L’assurance militaire peut réduire, voire refuser à ces personnes ou à ces institu-
 
 tions les sommes versées au titre de prestations qui dépassent cette limite ou en exiger d’elles la restitution.
-
-11
-
-833.1
 Art. 26
-
-Assurance militaire
 
 Collaboration et tarifs
 
@@ -812,6 +832,13 @@ manente d’une de ces personnes ou d’un de ces établissements.
 
 se compose d’un président neutre et d’une représentation paritaire des parties. A
 moins que le cas n’ait déjà été soumis à un organisme de conciliation prévu par convention, le tribunal arbitral ne peut être saisi sans procédure de conciliation préalable.
+
+12
+
+833.1
+
+Loi fédérale
+
 4 Les jugements doivent être motivés, indiquer les voies de droit et être communiqués par écrit aux parties.
 
 Section 4
@@ -827,17 +854,12 @@ Droit et calcul
 il a droit à une indemnité journalière.
 2 En cas d’incapacité totale de travail, l’indemnité journalière correspond à 95 % du
 
-gain assuré. En cas d’incapacité partielle de travail, l’indemnité journalière est réduite d’autant.
-
-12
-
-833.1
-
-Loi fédérale
-
+gain assuré. En cas d’incapacité partielle de travail, l’indemnité journalière est
+réduite d’autant.
 3 En dérogation à l’art. 6 LPGA45, le taux de l’incapacité de travail est en règle générale déterminé par le rapport entre le gain que l’assuré peut raisonnablement obtenir
 et le gain qu’il aurait réalisé dans sa profession ou dans son secteur d’activité, sans
-l’affection dont il est atteint.46 Si une personne accomplit exclusivement ou partiellement des tâches ménagères ou éducatives, le taux d’incapacité est également déterminé en fonction de l’empêchement d’accomplir ces travaux.
+l’affection dont il est atteint.46 Si une personne accomplit exclusivement ou partiellement des tâches ménagères ou éducatives, le taux d’incapacité est également
+déterminé en fonction de l’empêchement d’accomplir ces travaux.
 4 Est assuré le gain que l’assuré aurait pu réaliser sans l’affection assurée pendant la
 
 durée de son incapacité de travail. Lors de la fixation du montant annuel maximum
@@ -854,8 +876,27 @@ estimée.
 rance-chômage.
 7 Si l’assuré majeur se trouve en période de formation ou de perfectionnement, il y a
 
-lieu de prendre en considération un gain d’au moins 20 pour cent du montant maximum du gain assuré. Lorsque la formation professionnelle est retardée par une affection assurée et qu’une incapacité de travail subsiste après l’écoulement de la durée habituelle des études ou de l’apprentissage, l’assuré a droit à une indemnité journalière correspondant au gain qu’il aurait réalisé après avoir terminé sa formation.
+lieu de prendre en considération un gain d’au moins 20 pour cent du montant maximum du gain assuré. Lorsque la formation professionnelle est retardée par une
+affection assurée et qu’une incapacité de travail subsiste après l’écoulement de la
+durée habituelle des études ou de l’apprentissage, l’assuré a droit à une indemnité
+journalière correspondant au gain qu’il aurait réalisé après avoir terminé sa formation.
+
+45
+46
+47
+
+RS 830.1
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+
+13
+
+833.1
 Art. 29
+
+Assurance militaire
 
 Versement et cotisations aux assurances sociales
 
@@ -869,32 +910,11 @@ chômeurs.
 survivants, aux branches des assurances sociales qui lui sont liées et, le cas échéant,
 à l’assurance-chômage. Ces cotisations doivent être supportées à parts égales par
 l’assuré et par l’assurance militaire.
-
-45
-46
-47
-48
-49
-
-RS 830.1
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-
-13
-
-833.1
-
-Assurance militaire
-
 4 Le Conseil fédéral règle, par voie d’ordonnance, les détails et la procédure de per-
 
 ception des cotisations aux assurances sociales. Il peut exempter certaines catégories
-de personnes de l’obligation de payer des cotisations et prévoir que celles-ci ne seront pas dues pour de courtes périodes. Il peut prévoir une réglementation particulière pour la procédure de versement des indemnités journalières aux agents de la
+de personnes de l’obligation de payer des cotisations et prévoir que celles-ci ne
+seront pas dues pour de courtes périodes. Il peut prévoir une réglementation particulière pour la procédure de versement des indemnités journalières aux agents de la
 Confédération.
 Art. 30
 
@@ -921,6 +941,23 @@ Indemnités pour indépendants
 
 dant la durée de son incapacité de travail les frais fixes de l’entreprise qui continuent
 de courir, il doit être équitablement indemnisé de ce dommage supplémentaire lorsqu’il est inévitable malgré une gestion diligente de l’entreprise.
+
+48
+49
+50
+
+14
+
+RS 830.1
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+
+833.1
+
+Loi fédérale
+
 2 Lorsque, par suite de son affection, un indépendant ne peut maintenir son exploi-
 
 tation à l’aide de l’indemnité journalière et des prestations éventuelles selon l’al. 1, il
@@ -932,17 +969,6 @@ peut être mis au bénéfice d’indemnités supplémentaires.
 l’assuré a pris toutes les mesures qu’on pouvait attendre de lui pour maintenir son
 entreprise et que s’il peut poursuivre son exploitation par ses propres moyens dans
 un délai convenable.
-
-50
-
-14
-
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-
-833.1
-
-Loi fédérale
 
 Section 5
 
@@ -975,21 +1001,7 @@ que le remboursement d’une perte éventuelle de gain par le versement d’une 
 une aide sociale ultérieure lui est accordée, notamment sous forme de prestations
 supplémentaires en espèces jusqu’à concurrence du montant d’une indemnité journalière de six mois selon l’art. 28. Les prestations versées en vertu de la loi du
 25 juin 1982 sur l’assurance-chômage54 seront déduites.
-Art. 35
 
-Orientation dans le choix d’une profession, d’un reclassement ou
-d’un perfectionnement professionnels
-
-Lorsque l’assuré, du fait de son invalidité, éprouve des difficultés à choisir une profession ou à exercer son activité antérieure, il a droit à une orientation professionnelle en vue de choisir une activité, de se reclasser ou de se perfectionner.
-Art. 36
-
-Formation professionnelle initiale
-
-1 L’assuré qui n’a pas encore exercé d’activité lucrative et à qui sa formation profes-
-
-sionnelle initiale occasionne, du fait de son affection, des frais supplémentaires
-beaucoup plus élevés qu’à une personne valide a droit au remboursement de ces frais
-si cette formation répond à ses aptitudes.
 51
 52
 53
@@ -1005,9 +1017,23 @@ RS 837.0
 15
 
 833.1
+Art. 35
 
 Assurance militaire
 
+Orientation dans le choix d’une profession, d’un reclassement ou
+d’un perfectionnement professionnels
+
+Lorsque l’assuré, du fait de son invalidité, éprouve des difficultés à choisir une profession ou à exercer son activité antérieure, il a droit à une orientation professionnelle en vue de choisir une activité, de se reclasser ou de se perfectionner.
+Art. 36
+
+Formation professionnelle initiale
+
+1 L’assuré qui n’a pas encore exercé d’activité lucrative et à qui sa formation profes-
+
+sionnelle initiale occasionne, du fait de son affection, des frais supplémentaires
+beaucoup plus élevés qu’à une personne valide a droit au remboursement de ces frais
+si cette formation répond à ses aptitudes.
 2 Sont assimilés à la formation professionnelle initiale:
 
 a.
@@ -1048,6 +1074,9 @@ Aide en capital
 
 lui permettre d’entreprendre ou de déployer une activité indépendante, ainsi que de
 financer les adaptations de l’entreprise dues à l’invalidité, à condition:
+
+16
+
 a.
 
 qu’il ait les connaissances professionnelles et les qualités personnelles
@@ -1062,27 +1091,25 @@ c.
 
 que les bases financières soient saines.
 
-2 L’aide en capital peut être accordée sans obligation de rembourser ou sous forme
+833.1
 
+Loi fédérale
+
+2 L’aide en capital peut être accordée sans obligation de rembourser ou sous forme
 de prêt, à titre gratuit ou onéreux. Elle peut aussi être accordée sous forme d’installations ou de garanties.
+
 Art. 39
 
 Remboursement d’autres frais
 
-1 Des contributions peuvent être accordées à l’assuré qui commence une activité lu-
+1 Des contributions peuvent être accordées à l’assuré qui commence une activité
 
-crative dépendante et qui, pour ce faire, a besoin de vêtements de travail et d’outils
+lucrative dépendante et qui, pour ce faire, a besoin de vêtements de travail et d’outils
 personnels.
 2 Si, du fait d’un changement du lieu de travail dû à son invalidité, l’assuré doit
 
 transférer son domicile, l’assurance militaire prend en charge les frais de transport
 liés au déménagement.
-16
-
-833.1
-
-Loi fédérale
-
 3 Sous réserve de la remise de moyens auxiliaires (art. 21), l’assuré a droit au rem-
 
 boursement des frais supplémentaires dus à son invalidité, pour se rendre au travail
@@ -1101,7 +1128,7 @@ Droit et calcul
 lioration de l’état de santé de l’assuré et si l’affection, au terme de la réadaptation
 exigible, est suivie d’une atteinte de longue durée ou présumée permanente de la
 capacité de gain (invalidité au sens de l’art. 8 LPGA55), l’indemnité journalière est
-remplacée par une rente d’invalidité. 56
+remplacée par une rente d’invalidité.56
 2 En cas d’invalidité totale, la rente annuelle d’invalidité correspond à 95 % du gain
 
 annuel assuré. En cas d’invalidité partielle, la rente est réduite d’autant.
@@ -1112,24 +1139,7 @@ moment de l’entrée en vigueur de la présente loi et l’adapte, en même tem
 rentes (art. 43), à l’évolution de l’indice des salaires nominaux déterminé par l’office
 compétent.57
 4 ...58
-5 Le Conseil fédéral édicte, par voie d’ordonnance, des prescriptions plus précises
 
-sur l’évaluation du gain annuel présumable dont l’assuré se trouve privé, lorsque la
-valeur pécuniaire du travail ne peut qu’être estimée.
-Art. 41
-
-Fixation
-
-1 La rente est allouée pour une durée déterminée ou indéterminée. Le Conseil fédéral
-
-désigne, par voie d’ordonnance, les cas dans lesquels l’octroi d’une rente permanente est exclu, notamment lorsque l’assuré a atteint l’âge de bénéficier de l’AVS.
-2 Pour l’assuré qui, lorsqu’il commence à percevoir sa rente, n’a pas encore atteint le
-
-gain d’un travailleur pleinement compétent de la même catégorie professionnelle, la
-rente se calcule sur ce gain plus élevé dès l’époque où il l’aurait probablement obtenu s’il n’avait pas été victime de son affection.
-3 Lorsque la rente est fixée rétroactivement, les conditions de gain durant cette pé-
-
-riode intermédiaire sont déterminantes.
 55
 56
 57
@@ -1149,6 +1159,24 @@ assurances sociales (RS 830.1).
 
 Assurance militaire
 
+5 Le Conseil fédéral édicte, par voie d’ordonnance, des prescriptions plus précises
+
+sur l’évaluation du gain annuel présumable dont l’assuré se trouve privé, lorsque la
+valeur pécuniaire du travail ne peut qu’être estimée.
+Art. 41
+
+Fixation
+
+1 La rente est allouée pour une durée déterminée ou indéterminée. Le Conseil fédéral
+
+désigne, par voie d’ordonnance, les cas dans lesquels l’octroi d’une rente permanente est exclu, notamment lorsque l’assuré a atteint l’âge de bénéficier de l’AVS.
+2 Pour l’assuré qui, lorsqu’il commence à percevoir sa rente, n’a pas encore atteint le
+
+gain d’un travailleur pleinement compétent de la même catégorie professionnelle, la
+rente se calcule sur ce gain plus élevé dès l’époque où il l’aurait probablement obtenu s’il n’avait pas été victime de son affection.
+3 Lorsque la rente est fixée rétroactivement, les conditions de gain durant cette
+
+période intermédiaire sont déterminantes.
 4 Sous réserve de l’adaptation à l’évolution des salaires et des prix (art. 43), la rente
 
 reste, jusqu’à expiration, fondée sur le montant du gain annuel présumable dont l’assuré se trouve privé. De nouvelles possibilités de gain ne peuvent être prises en considération dans le cadre d’une révision de la rente (art. 17 LPGA59) que si elles sont
@@ -1174,6 +1202,24 @@ les rentes du conjoint et des orphelins des assurés décédés n’ayant pas at
 de bénéficier de l’AVS au moment de l’adaptation.
 2 Toutes les autres rentes allouées pour une durée indéterminée doivent être adaptées
 pleinement à l’indice suisse des prix à la consommation.
+
+59
+60
+
+61
+
+18
+
+RS 830.1
+Nouvelle teneur de la phrase selon le ch. 13 de l’annexe à la LF du 6 oct. 2000
+sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003
+(RS 830.1).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+
+833.1
+
+Loi fédérale
+
 3 L’adaptation des prestations s’opère en augmentant ou en diminuant le gain annuel
 
 servant de base à la rente. Elle a lieu en même temps que l’adaptation des rentes de
@@ -1190,29 +1236,9 @@ Rachat
 1 Une rente d’invalidité peut être rachetée en tout temps à sa valeur actuelle lorsque
 
 l’invalidité ne dépasse pas 10 %.
-2 Dans les autres cas, la rente n’est rachetée totalement ou partiellement qu’à la de-
+2 Dans les autres cas, la rente n’est rachetée totalement ou partiellement qu’à la
 
-mande de l’assuré. S’il ressort de l’appréciation médicale et de la situation personnelle, pécuniaire et sociale de l’assuré que le rachat est indiqué, il est donné suite à la
-59
-60
-
-61
-62
-
-18
-
-RS 830.1
-Nouvelle teneur de la phrase selon le ch. 13 de l’annexe à la LF du 6 oct. 2000
-sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003
-(RS 830.1).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Abrogés par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-
-833.1
-
-Loi fédérale
-
+demande de l’assuré. S’il ressort de l’appréciation médicale et de la situation personnelle, pécuniaire et sociale de l’assuré que le rachat est indiqué, il est donné suite à la
 demande. Une rente peut notamment être rachetée pour acquérir un bien immobilier
 servant de logement à l’assuré.
 3 L’assuré dont la rente a été rachetée peut demander l’octroi d’une rente complé-
@@ -1234,6 +1260,22 @@ qui lui était allouée pour une période indéterminée est transformée en ren
 rente (art. 28, al. 4).
 2 En dérogation à l’art. 17, al. 1, LPGA63, la révision de la rente de vieillesse en raison d’une modification du taux d’invalidité est exclue.64
 
+62
+63
+64
+
+Abrogés par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+RS 830.1
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+
+19
+
+833.1
+
+Assurance militaire
+
 Section 7
 
 Rente pour atteinte à l’intégrité
@@ -1245,10 +1287,9 @@ Conditions et naissance du droit
 1 Si l’assuré souffre d’une atteinte notable et durable à son intégrité physique, men-
 
 tale ou psychique, il a droit à une rente pour atteinte à l’intégrité.65
-2 La rente pour atteinte à l’intégrité est due dès la fin du traitement médical ou lors-
-
-que la poursuite du traitement ne laisse plus prévoir d’amélioration notable de l’état
+2 La rente pour atteinte à l’intégrité est due dès la fin du traitement médical ou lorsque la poursuite du traitement ne laisse plus prévoir d’amélioration notable de l’état
 de santé de l’assuré.
+
 Art. 49
 
 Principes de calcul et adaptation
@@ -1264,23 +1305,6 @@ cas de perte totale d’une fonction vitale comme l’ouïe ou la vue.
 3 La rente pour atteinte à l’intégrité est octroyée pour une durée indéterminée. En
 
 règle générale, elle est rachetée.
-
-63
-64
-65
-
-RS 830.1
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Nouvelle teneur selon le ch. 6 de l'annexe à la LF du 21 mars 2003 (4e révision AI),
-en vigueur depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
-
-19
-
-833.1
-
-Assurance militaire
-
 4 Le Conseil fédéral détermine, par voie d’ordonnance, le montant annuel qui sert de
 
 base au calcul de toutes les rentes pour atteinte à l’intégrité. Il part du montant valable au début de l’entrée en vigueur de la présente loi et l’adapte périodiquement au
@@ -1307,6 +1331,18 @@ s’élevant à une partie du gain annuel assuré du défunt.
 
 mum assuré calculé selon l’art. 40, al. 3, est applicable. Le Conseil fédéral adapte ce
 montant à l’évolution des salaires et des prix, conformément à l’art. 43.
+
+65
+
+20
+
+Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
+en vigueur depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+
+833.1
+
+Loi fédérale
+
 3 Si le défunt n’avait pas pu atteindre le gain d’un travailleur pleinement compétent
 
 de la même catégorie professionnelle, la rente se calcule dès le début sur ce gain plus
@@ -1333,16 +1369,10 @@ décès de l’assuré. La rente est versée à vie, sous réserve de l’al. 2.
 
 riage.
 3 La rente du conjoint s’élève à 40 % du gain annuel assuré du défunt.
-
-20
-
-833.1
-
-Loi fédérale
-
 4 Le conjoint divorcé n’a droit à une rente que si le défunt était tenu, au moment du
 décès, de lui fournir des aliments. La rente correspond aux aliments dont il est de ce
-fait privé et s’élève à 20 % au plus du gain annuel assuré du défunt. Elle n’est allouée que pour la période pendant laquelle le défunt aurait été tenu de verser des
+fait privé et s’élève à 20 % au plus du gain annuel assuré du défunt. Elle n’est
+allouée que pour la période pendant laquelle le défunt aurait été tenu de verser des
 aliments.
 
 Art. 53
@@ -1353,9 +1383,9 @@ Rentes d’orphelins
 
 décès du parent assuré. Il s’éteint à l’âge de 18 ans révolus. Pour les enfants qui suivent une formation, le droit à la rente dure jusqu’au terme de cette formation, mais
 au plus tard jusqu’à l’âge de 25 ans révolus.
-2 Sont assimilés aux orphelins les enfants du conjoint de l’assuré et les enfants re-
+2 Sont assimilés aux orphelins les enfants du conjoint de l’assuré et les enfants
 
-cueillis dont l’assuré assumait gratuitement et de manière durable les frais d’entretien et d’éducation.
+recueillis dont l’assuré assumait gratuitement et de manière durable les frais d’entretien et d’éducation.
 3 L’orphelin ayant droit à une rente au sens de l’al. 1 et souffrant d’une invalidité
 
 d’au moins 50 % au moment du décès de l’assuré ou à l’expiration de sa rente a droit
@@ -1364,7 +1394,13 @@ plus tard jusqu’à l’âge de 25 ans révolus.
 4 Les rentes d’orphelins s’élèvent pour les orphelins de père ou de mère à 15 %, pour
 
 les orphelins de père et de mère à 25 % du gain annuel assuré du défunt.
+
+21
+
+833.1
 Art. 54
+
+Assurance militaire
 
 Rentes du conjoint et des orphelins en cas de prestations
 de prévoyance insuffisantes
@@ -1392,19 +1428,15 @@ chacun des deux parents.
 3 Si la situation matérielle de l’ayant droit subit une modification notable, la rente
 
 peut être, d’office ou sur requête, déterminée à nouveau ou supprimée.
-
-21
-
-833.1
 Art. 56
-
-Assurance militaire
 
 Concours de rentes de survivants
 
-1 Les rentes de survivants sont proportionnellement réduites lorsque leur total dé-
+1 Les
 
-passe le montant du gain annuel assuré du défunt.
+rentes de survivants sont proportionnellement réduites lorsque leur total
+dépasse le montant du gain annuel assuré du défunt.
+
 2 Si, plus tard, un droit à une rente expire, les rentes qui subsistent s’élèvent toutes
 
 proportionnellement jusqu’à concurrence de leur montant maximum.
@@ -1424,6 +1456,13 @@ Liquidation des droits
 
 Exceptionnellement, un cas d’assurance peut être liquidé par une indemnité conventionnelle. Celle-ci doit être confirmée par une décision ou, en cours de procès, par le
 tribunal.
+
+22
+
+833.1
+
+Loi fédérale
+
 Art. 59
 
 Réparation morale
@@ -1453,13 +1492,6 @@ Indemnité pour frais de formation professionnelle
 Lorsque les père et mère ou le conjoint de l’assuré ont assumé des frais importants
 pour la formation professionnelle de l’assuré et que ce dernier est décédé avant
 d’avoir terminé cette formation ou au cours des trois ans suivant la fin de sa formation professionnelle, un montant équitable peut leur être accordé.
-
-22
-
-833.1
-
-Loi fédérale
-
 Art. 62
 
 Prévention des affections
@@ -1485,6 +1517,20 @@ recrutement dans la mesure où l’état de santé d’un conscrit semble le jus
 rité compétente en vue de déterminer l’aptitude au service des personnes astreintes
 au service de protection civile ou au service civil ainsi que de celles qui seront engagées dans des actions de maintien de la paix ou de bons offices de la Confédération
 ou dans des actions du Corps suisse d’aide en cas de catastrophe.
+66
+67
+
+Nouvelle teneur selon le ch. II de la LF du 17 déc. 1993, en vigueur depuis le
+1er juillet 1994 (RO 1994 1390 1391; FF 1993 II 577).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
+en vigueur depuis le 1er oct. 1996 (RS 824.0).
+
+23
+
+833.1
+
+Assurance militaire
+
 3 Les mesures médicales préventives exécutées sur recommandation du médecin en
 
 chef de l’armée ou sur ordre du Conseil fédéral ou de l’autorité compétente selon le
@@ -1510,38 +1556,27 @@ par l’assuré68
 journalière ainsi que les rentes d’invalidité et de survivants ne peuvent être réduites,
 en dérogation à l’art. 21, al. 1 à 3, LPGA, que d’un tiers au maximum lorsque et
 aussi longtemps que le conjoint ou les enfants ont droit à l’entretien.70
-66
-67
-68
-69
-70
-
-Nouvelle teneur selon le ch. II de la LF du 17 déc. 1993, en vigueur depuis le
-1er juillet 1994 (RO 1994 1390 1391; FF 1993 II 577).
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er oct. 1996 (RS 824.0).
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-
-23
-
-833.1
-
-Assurance militaire
-
 2 ...71
 3 La décision portant sur la réduction ou le refus de prestations doit prendre en con-
 
-sidération toutes les circonstances du cas, en particulier le degré de la faute et la situation pécuniaire de l’ayant droit.
+sidération toutes les circonstances du cas, en particulier le degré de la faute et la
+situation pécuniaire de l’ayant droit.
 Art. 66
 
 Prestations soumises à réduction
 
 La réduction des prestations d’assurance prévue dans la présente loi et à l’art. 21
 LPGA72 concerne:73
+
+68
+69
+70
+71
+72
+73
+
+24
+
 a.
 
 l’indemnité journalière (art. 28);
@@ -1561,6 +1596,20 @@ la rente d’invalidité (art. 40 à 42);
 e.
 
 la rente de vieillesse pour assurés invalides (art. 47);
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+RS 830.1
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+
+833.1
+
+Loi fédérale
 
 f.
 
@@ -1607,28 +1656,6 @@ LPGA74.75
 
 par des membres du personnel de la Confédération ou par des personnes astreintes
 au service de protection civile ou au service civil, le recours d’autres organes de la
-
-71
-72
-73
-74
-75
-
-24
-
-Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-RS 830.1
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-
-833.1
-
-Loi fédérale
-
 Confédération, en dérogation aux art. 72 à 75 LPGA, est réservé conformément aux
 dispositions spéciales.76
 Art. 68 et 6977
@@ -1641,6 +1668,31 @@ qui découlent, pour l’assuré et ses survivants, d’une assurance-accidents 
 assurance-maladie pour la lésion du second organe. La réglementation prévue aux
 art. 72 à 75 LPGA78 concernant le recours contre des tiers est réservée.79
 
+74
+75
+76
+77
+78
+79
+
+RS 830.1
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+Abrogés par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+RS 830.1
+Nouvelle teneur de la phrase selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la
+partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003
+(RS 830.1).
+
+25
+
+833.1
+
+Assurance militaire
+
 Section 2
 
 Rapports avec d’autres assurances
@@ -1652,50 +1704,20 @@ Coordination
 1 Lorsqu’une affection concerne plusieurs assurances sociales, le traitement ambu-
 
 latoire, hospitalier et semi-hospitalier est à la charge de l’assurance militaire si celleci, conformément aux dispositions de la présente loi, est tenue immédiatement à
-prestations à cause d’une maladie ou d’un accident survenus pendant un service assuré (art. 3, al. 1).
+prestations à cause d’une maladie ou d’un accident survenus pendant un service
+assuré (art. 3, al. 1).
 2 Cette règle s’applique également aux moyens auxiliaires, aux mesures de réadapta-
 
 tion et au droit aux indemnités journalières en cas d’incapacité de travail.
 Art. 72 à 7481
-Art. 75 82
+Art. 7582
 
 Assurance-maladie
 
 En cas de concours d’indemnités journalières prévues par la présente loi avec celles
 prévues par la loi fédérale du 18 mars 1994 sur l’assurance-maladie83, les indemnités
 journalières de l’assurance militaire priment.
-76
-77
-78
-79
-
-80
-81
-82
-83
-
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-Abrogés par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-RS 830.1
-Nouvelle teneur de la phrase selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la
-partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003
-(RS 830.1).
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogés par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 832.10
-
-25
-
-833.1
 Art. 7684
-
-Assurance militaire
 
 Assurance-accidents
 
@@ -1711,6 +1733,35 @@ Assurance-vieillesse et survivants
 En cas de concours d’une rente de vieillesse pour assurés invalides (art. 47) avec une
 rente de l’AVS, il n’est pas opéré, en dérogation à l’art. 69 LPGA87, de réduction
 pour cause de surindemnisation.
+80
+81
+82
+83
+84
+85
+86
+87
+
+26
+
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Abrogés par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 832.10
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
+
+833.1
+
+Loi fédérale
+
 Art. 78
 
 Assurance-chômage
@@ -1731,32 +1782,6 @@ Assurance-maladie et assurance-accidents privées
 
 privées a versé des prestations indues et a, de ce fait, déchargé à tort l’autre assurance, cette dernière doit rembourser le montant dont elle a été déchargée, jusqu’à
 concurrence toutefois du montant de ses obligations contractuelles ou légales.
-
-84
-85
-86
-87
-88
-89
-90
-
-26
-
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
-RS 837.0
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 831.40
-
-833.1
-
-Loi fédérale
-
 2 En cas de responsabilité seulement partielle de l’assurance militaire ou de l’assurance-maladie ou de l’assurance-accidents privées, l’assurance déchargée à tort qui
 avait pris intégralement à sa charge le traitement de l’affection effectué en vertu du
 contrat ou de la loi, doit rembourser sa part du traitement, jusqu’à concurrence toutefois de ses obligations contractuelles ou légales.
@@ -1774,38 +1799,18 @@ Organisation et administration
 1 Les tâches de l’assurance militaire sont exécutées par l’Office fédéral de l’assu-
 
 rance militaire.
-2 L’organisation et l’administration de l’Office fédéral de l’assurance militaire sont
 
-réglées par la loi sur l’organisation de l’administration92.
-Art. 82
-
-Ressources financières
-
-La Confédération assume toutes les dépenses résultant de l’assurance militaire.
-Art. 82a93
-
-Responsabilité pour les dommages
-
-Les demandes en réparation selon l’art. 78 LPGA94 sont présentées à l’assurance
-militaire, qui statue par décision.
-
+88
+89
+90
 91
-92
 
-93
-94
-
+RS 837.0
 Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-[RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
-1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510
-581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1er 5050 annexe
-ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63].
-Voir actuellement «la LF du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration» (RS 172.010).
-Introduit par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
+RS 831.40
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 
 27
 
@@ -1813,10 +1818,38 @@ RS 830.1
 
 Assurance militaire
 
+2 Le Conseil fédéral peut transférer la gestion de l’assurance militaire à la Caisse
+
+nationale suisse d’assurance en cas d’accidents (CNA).92
+Art. 8293
+
+Financement
+
+1 La Confédération prend à sa charge les frais de l’assurance militaire, pour autant
+
+qu’ils ne soient pas couverts par les primes des assurés ou par les recettes provenant
+d’actions récursoires.
+2 Si l’assurance militaire est gérée par la CNA, la Confédération rembourse à celle-ci
+
+les prestations d’assurance et les frais administratifs qui ne sont pas couverts par les
+primes des assurés ou par les recettes provenant d’actions récursoires.
+3 Les montants remboursés à la CNA ne sont pas soumis à la TVA.
+
+Art. 82a94
+
+Responsabilité pour les dommages
+
+1 Les demandes en réparation selon l’art. 78 LPGA95 sont présentées à l’assurance
+
+militaire, qui statue par décision.
+2 Si l’assurance militaire est gérée par la CNA, les demandes en réparation fondées
+
+sur l’art. 78 LPGA sont présentées à la CNA, qui statue par décision.96
+
 Chapitre 5
-Dispositions particulières concernant la procédure et les voies de droit95
+Dispositions particulières concernant la procédure et les voies de droit97
 Section 1
-Déclarations obligatoires particulières96
+Déclarations obligatoires particulières98
 Art. 83
 
 Déclarations obligatoires des ayants droit
@@ -1826,6 +1859,40 @@ Déclarations obligatoires des ayants droit
 celui-ci, de déclarer toute affection dont il aurait connaissance au médecin de troupe
 ou du cours. Lorsque sa déclaration ne peut être faite au médecin de troupe ou du
 cours, il doit annoncer son affection à un supérieur à l’attention du médecin de
+92
+
+93
+
+94
+95
+96
+
+97
+98
+
+28
+
+Nouvelle teneur selon le ch. I 1 de la LF du 18 mars 2005 sur le transfert à la CNA de la
+gestion de l'assurance militaire, en vigueur depuis le 1er juillet 2005 (RO 2005 2881 2883;
+FF 2004 2659).
+Nouvelle teneur selon le ch. I 1 de la LF du 18 mars 2005 sur le transfert à la CNA de la
+gestion de l'assurance militaire, en vigueur depuis le 1er juillet 2005 (RO 2005 2881 2883;
+FF 2004 2659).
+Introduit par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
+des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
+Introduit par le ch. I 1 de la LF du 18 mars 2005 sur le transfert à la CNA de la gestion de
+l'assurance militaire, en vigueur depuis le 1er juillet 2005 (RO 2005 2881 2883;
+FF 2004 2659).
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+
+833.1
+
+Loi fédérale
+
 troupe ou du cours. Si l’assuré contrevient à ces obligations sans raison plausible,
 l’assurance militaire n’est responsable que s’il est prouvé au degré de vraisemblance
 prépondérante que l’affection a été causée ou aggravée pendant le service (art. 6).
@@ -1833,11 +1900,11 @@ prépondérante que l’affection a été causée ou aggravée pendant le servic
 le service à un médecin, à un dentiste ou à un chiropraticien. Aussi longtemps
 qu’elle n’a pas reçu cette annonce, l’assurance militaire n’est pas tenue d’entrer en
 matière sur une demande de prestations.
-3 ...97
+3 ...99
 4 Dans la mesure où l’assurance militaire encourt des frais supplémentaires du fait de
 
 l’inobservation intentionnelle des obligations prévues aux al. 1 et 2 et à l’art. 31
-LPGA98, elle peut réduire ses prestations en conséquence.99
+LPGA100, elle peut réduire ses prestations en conséquence.101
 Art. 84
 
 Déclarations obligatoires du médecin, du dentiste
@@ -1847,42 +1914,50 @@ Le médecin, le dentiste ou le chiropraticien consulté est tenu d’annoncer im
 ses proches le demandent. Le médecin, le dentiste ou le chiropraticien répond des
 conséquences d’une contravention à l’obligation d’annoncer le cas.
 
-95
-96
-97
-98
+Section 2
+
+Particularités concernant la procédure102
+
+Art. 85 à 87103
+Art. 88104
+
+Audition de témoins
+
+L’assurance militaire peut obliger les tiers tenus de fournir des renseignements à
+déposer un témoignage formel. Cette règle est également applicable lorsque le
+requérant a refusé de donner l’autorisation prévue à l’art. 28, al. 3, LPGA105.
+
 99
+100
+101
+102
+103
+104
+105
 
-28
-
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
 assurances sociales (RS 830.1).
 RS 830.1
 Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Abrogés par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
+
+29
 
 833.1
 
-Loi fédérale
+Assurance militaire
 
-Section 2
+Art. 89 à 92106
+Art. 93107
 
-Particularités concernant la procédure100
-
-Art. 85 à 87101
-Art. 88102
-
-Audition de témoins
-
-L’assurance militaire peut obliger les tiers tenus de fournir des renseignements à déposer un témoignage formel. Cette règle est également applicable lorsque le requérant a refusé de donner l’autorisation prévue à l’art. 28, al. 3, LPGA103.
-Art. 89 à 92104
-Art. 93105
-
-Expertise (art. 44 LPGA106)
+Expertise (art. 44 LPGA108)
 
 Si l’assurance militaire et le requérant ou ses proches ne peuvent s’accorder sur le
 choix de l’expert, l’assurance militaire rend une décision incidente, sujette à recours.
@@ -1894,22 +1969,12 @@ L’assurance militaire prend, jusqu’à la fin de l’instruction, les mesures
 nécessaires au traitement approprié, à l’observation et au contrôle du requérant. Ce
 faisant, elle tiendra compte dans une mesure raisonnable des désirs de celui-ci, le cas
 échéant de ses proches, ainsi que de la proposition du médecin traitant.
-Art. 94a107
+Art. 94a109
 
 Traitement de données personnelles
 
 L’assurance militaire est habilitée à traiter et à faire traiter les données personnelles,
 y compris les données sensibles et les profils de la personnalité, qui lui sont nécessaires pour accomplir les tâches que lui assigne la présente loi, notamment pour:
-
-100
-101
-102
-103
-104
-105
-106
-107
-
 a.
 
 établir le droit aux prestations, les calculer, les allouer et les coordonner avec
@@ -1927,13 +1992,18 @@ d.
 
 établir des statistiques.
 
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogés par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
+Art. 94b110
+Art. 95111
+
+106
+107
+108
+109
+110
+111
+
+30
+
 Abrogés par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
 assurances sociales (RS 830.1).
 Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
@@ -1941,31 +2011,28 @@ du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1)
 RS 830.1
 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2765; FF 2000 219).
-
-29
+Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2765; FF 2000 219). Abrogé par
+le ch. I de l’O de l’Ass. féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
+Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
 
 833.1
 
-Assurance militaire
+Loi fédérale
 
-Art. 94b108
-Art. 95109
-Art. 95a110
+Art. 95a112
 
 Communication de données
 
 1 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, les organes
 
-chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA111:
+chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA113:
 
-108
-109
-110
-111
 112
 113
-
-30
+114
+115
+116
 
 a.
 
@@ -1975,13 +2042,13 @@ al. 2, LPGA, l’obligation de les communiquer résulte d’une loi fédérale;
 b.
 
 aux autorités chargées d’appliquer la loi fédérale du 12 juin 1959 sur la taxe
-d’exemption de l’obligation de servir112, conformément à l’art. 24 de ladite
+d’exemption de l’obligation de servir114, conformément à l’art. 24 de ladite
 loi;
 
 c.
 
 aux organes de la statistique fédérale, conformément à la loi du 9 octobre
-1992 sur la statistique fédérale113;
+1992 sur la statistique fédérale115;
 
 d.
 
@@ -1991,19 +2058,20 @@ sanitaire;
 
 e.
 
-aux médecins-conseils de la protection civile et du Corps suisse d’aide humanitaire, lorsqu’elles leur sont nécessaires pour apprécier l’aptitude au service;
+aux médecins-conseils de la protection civile et du Corps suisse d’aide
+humanitaire, lorsqu’elles leur sont nécessaires pour apprécier l’aptitude au
+service;
 
 f.
 
 au Service médical de l’administration générale de la Confédération et à
-l’Institut de médecine aéronautique, lorsqu’elles sont nécessaires à leurs enquêtes concernant les assurés à titre professionnel (art. 1a, al. 1, let. b) ou les
-pilotes militaires;
+l’Institut de médecine aéronautique, lorsqu’elles sont nécessaires à leurs
+enquêtes concernant les assurés à titre professionnel (art. 1a, al. 1, let. b) ou
+les pilotes militaires;
 
 g.
 
-à des organismes d’entraide en faveur des militaires et de leur famille,
-lorsqu’elles leur sont nécessaires pour se déterminer sur les demandes
-d’aide;
+à des organismes d’entraide en faveur des militaires et de leur famille, lorsqu’elles leur sont nécessaires pour se déterminer sur les demandes d’aide;
 
 h.
 
@@ -2015,52 +2083,49 @@ i.
 dans des cas d’espèce et sur demande écrite et motivée:
 1. aux autorités compétentes en matière d’aide sociale, lorsqu’elles leur
 sont nécessaires pour fixer ou modifier des prestations, en exiger la restitution ou prévenir des versements indus;
-Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2765; FF 2000 219). Abrogé par
-le ch. I de l’O de l’Ass. féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
-Abrogé par le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
+2. aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un
+litige relevant du droit de la famille ou des successions;
+3. aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles
+leur sont nécessaires pour établir les faits en cas de crime ou de délit;
+4. aux tribunaux militaires, conformément à l’art. 18 de la procédure
+pénale militaire du 23 mars 1979116;
 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2765; FF 2000 219).
 RS 830.1
 RS 661
 RS 431.01
+RS 322.1
 
-Loi fédérale
+31
 
 833.1
 
-2.
+Assurance militaire
 
-aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un litige relevant du droit de la famille ou des successions;
-aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles
-leur sont nécessaires pour établir les faits en cas de crime ou de délit;
-aux tribunaux militaires, conformément à l’art. 18 de la procédure pénale militaire du 23 mars 1979114;
-aux offices des poursuites, conformément aux art. 91, 163 et 222 de la
-loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite115;
-aux autorités fiscales, lorsqu’elles sont nécessaires à l’application des
-lois fiscales.116
-
-3.
-4.
 5.
 6.
-2 ...117
 
+aux offices des poursuites, conformément aux art. 91, 163 et 222 de la
+loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite117;
+aux autorités fiscales, lorsqu’elles sont nécessaires à l’application des
+lois fiscales.118
+
+2 ...119
 3 En dérogation à l’art. 33 LPGA, des données peuvent également être communi-
 
 quées à l’autorité fiscale compétente dans le cadre de la procédure de déclaration
-prévue à l’art. 19 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé118.119
+prévue à l’art. 19 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé120.121
 4 En dérogation à l’art. 33 LPGA, les données d’intérêt général qui se rapportent à
 
 l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit
-être garanti.120
+être garanti.122
 5 Des données personnelles se rapportant à des affections survenues pendant le ser-
 
 vice peuvent exceptionnellement être communiquées à des tiers, en dérogation à
-l’art. 33 LPGA, lorsqu’il s’agit d’écarter un danger pour la vie ou la santé. Les intérêts privés prépondérants doivent être sauvegardés.121
+l’art. 33 LPGA, lorsqu’il s’agit d’écarter un danger pour la vie ou la santé. Les intérêts privés prépondérants doivent être sauvegardés.123
 6 Dans les autres cas, des données peuvent être communiquées à des tiers, en déro-
 
-gation à l’art. 33 LPGA:122
+gation à l’art. 33 LPGA:124
 a.
 
 s’agissant de données non personnelles, lorsqu’un intérêt prépondérant le
@@ -2075,17 +2140,24 @@ l’intérêt de l’assuré.
 7 Seules les données qui sont nécessaires au but en question peuvent être communi-
 
 quées.
-114
-115
-116
+8 Le Conseil fédéral règle les modalités de la communication et l’information de la
+
+personne concernée.
+9 Les données sont communiquées en principe par écrit et gratuitement. Le Conseil
+
+fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux
+particulièrement importants.
 117
 118
 119
 120
 121
 122
+123
+124
 
-RS 322.1
+32
+
 RS 281.1
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
@@ -2100,55 +2172,50 @@ Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vi
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
 
-31
-
 833.1
 
-Assurance militaire
+Loi fédérale
 
-8 Le Conseil fédéral règle les modalités de la communication et l’information de la
-
-personne concernée.
-9 Les données sont communiquées en principe par écrit et gratuitement. Le Conseil
-
-fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux
-particulièrement importants.
-Art. 95b123
+Art. 95b125
 
 Accès au système d’information du personnel de l’armée
 
 L’assurance militaire peut accéder par procédure d’appel au système d’information
 du personnel de l’armée prévu à l’art. 146, al. 3, de la loi fédérale du 3 février 1995
-sur l’armée et l’administration militaire124, pour les données nécessaires à l’accomplissement de ses tâches légales, notamment pour vérifier le droit aux prestations.
-Art. 96 à 103125
+sur l’armée et l’administration militaire126, pour les données nécessaires à l’accomplissement de ses tâches légales, notamment pour vérifier le droit aux prestations.
+Art. 96 à 103127
 
-Section 3126 Dispositions particulières relatives aux voies de droit
+Section 3128 Dispositions particulières relatives aux voies de droit
 Art. 104
 
 Délai
 
 Le recours contre les décisions sur opposition fondées sur la présente loi est ouvert
-dans un délai de trois mois, en dérogation à l’art. 60, al. 1, LPGA127, auprès du tribunal cantonal des assurances compétent. Le délai de recours contre les décisions
+dans un délai de trois mois, en dérogation à l’art. 60, al. 1, LPGA129, auprès du tribunal cantonal des assurances compétent. Le délai de recours contre les décisions
 incidentes est de dix jours.
 Art. 105
 
 Compétence en cas de domicile à l’étranger
 
 Si le recourant est domicilié à l’étranger, le tribunal des assurances compétent est, en
-dérogation à l’art. 58, al. 2, LPGA128, celui de son canton d’origine ou du canton
+dérogation à l’art. 58, al. 2, LPGA130, celui de son canton d’origine ou du canton
 dans lequel il a eu son dernier domicile en Suisse, ou encore, par convention entre
 les parties, celui d’un autre canton.
 Art. 106
 Abrogé
 
-123
-124
+Art. 107
+
+Recours au Tribunal fédéral des assurances
+
+Un recours de droit administratif peut être interjeté au Tribunal fédéral des assurances dans les 30 jours qui suivent la notification du jugement écrit et motivé d’un tribunal arbitral.
+
 125
 126
 127
 128
-
-32
+129
+130
 
 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2765; FF 2000 219).
@@ -2160,18 +2227,14 @@ du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1)
 RS 830.1
 RS 830.1
 
+33
+
 833.1
-
-Loi fédérale
-
-Art. 107
-
-Recours au Tribunal fédéral des assurances
-
-Un recours de droit administratif peut être interjeté au Tribunal fédéral des assurances dans les 30 jours qui suivent la notification du jugement écrit et motivé d’un tribunal arbitral.
 
 Chapitre 6
 Section 1
+
+Assurance militaire
 
 Dispositions finales
 Exécution
@@ -2216,25 +2279,25 @@ Rentes d’invalidité fixées selon l’ancien droit
 1 Les rentes d’invalidité en cours au moment de l’entrée en vigueur de la présente loi
 
 continuent à être allouées selon l’ancien droit. La révision en vertu de l’art. 17
-LPGA129 est réservée.130
+LPGA131 est réservée.132
+2 La conversion, au moment de l’entrée en vigueur de la présente loi, d’une rente
 
-129
-130
+d’invalidité en cours en une rente de vieillesse selon l’art. 47 s’applique à l’assuré
+qui n’a pas 55 ans révolus au moment de l’entrée en vigueur de la présente loi.
+
+131
+132
+
+34
 
 RS 830.1
 Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 
-33
-
 833.1
 
-Assurance militaire
+Loi fédérale
 
-2 La conversion, au moment de l’entrée en vigueur de la présente loi, d’une rente
-
-d’invalidité en cours en une rente de vieillesse selon l’art. 47 s’applique à l’assuré
-qui n’a pas 55 ans révolus au moment de l’entrée en vigueur de la présente loi.
 Art. 113
 
 Rentes pour atteinte à l’intégrité fixées selon l’ancien droit
@@ -2253,7 +2316,7 @@ Rentes de survivants fixées selon l’ancien droit
 
 Les rentes de survivants en cours au moment de l’entrée en vigueur de la présente loi
 continuent à être allouées selon l’ancien droit.
-Art. 114a131
+Art. 114a133
 
 Cas d’assurance Jeunesse + Sport
 
@@ -2264,7 +2327,8 @@ Art. 115
 Suppression de la réduction en cas de négligence grave
 
 Dans les cas de rentes d’invalidité ou de survivants ayant été réduites suite à une
-faute de l’assuré qui n’est plus prise en considération dans la nouvelle loi, cette réduction est supprimée dès l’entrée en vigueur de la présente loi.
+faute de l’assuré qui n’est plus prise en considération dans la nouvelle loi, cette
+réduction est supprimée dès l’entrée en vigueur de la présente loi.
 Art. 116
 
 Exonération d’impôts
@@ -2278,24 +2342,27 @@ Art. 117
 
 Recours contre des décisions
 
-Le recours contre les décisions de l’assurance militaire, dont le délai court au moment de l’entrée en vigueur de la présente loi, est régi par l’ancien droit quant au délai et à la compétence.
+Le recours contre les décisions de l’assurance militaire, dont le délai court au
+moment de l’entrée en vigueur de la présente loi, est régi par l’ancien droit quant au
+délai et à la compétence.
 Art. 118
 
 Fonds des invalides
 
 Le Fonds des invalides est supprimé.
-131
 
-34
+133
 
 Introduit par le ch. II de la LF du 17 déc. 1993, en vigueur depuis le 1er juillet 1994
 (RO 1994 1390 1391; FF 1993 II 577).
 
+35
+
 833.1
 
-Loi fédérale
-
 Section 3
+
+Assurance militaire
 
 Entrée en vigueur
 
@@ -2303,91 +2370,85 @@ Art. 119
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 1994132
+Date de l’entrée en vigueur: 1er janvier 1994134
 
-132
-
-ACF du 11 nov. 1993 (RO 1993 3077)
-
-35
-
-833.1
-
-Assurance militaire
-
-Annexe
-
-Abrogation et modification du droit en vigueur
-1. Loi fédérale du 20 septembre 1949 sur l’assurance militaire133
-Abrogée
-
-2. Loi fédérale sur l’organisation militaire (OM)134
-Art. 21
-...
-
-3. Loi fédérale du 23 mars 1962 sur la protection civile135
-Art. 48
-...
-
-4. Loi fédérale du 19 décembre 1958 sur la circulation routière136
-Art. 81
-...
-
-133
-
-[RO 1949 1775, 1956 815, 1959 316, 1964 245 ch. I, II, 1968 588, 1979 909 art. 15 ch. 1,
-1982 1676 annexe ch. 5 2184 art. 116, 1990 1882 appendice ch. 9, 1991 362 ch. II 414]
-134 [RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2, 1959 2097
-art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3, 1975 11,
-1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10, 1992 288
-annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5, 1994 1622 art. 22 al.
-2. RO 1995 4093 annexe ch. 7].
-135 [RO 1962 1127, 1964 483 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III,
-1971 751 1461 ch. II art. 6 ch. 10, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7,
-1992 288 annexe ch. 22. RO 1994 2626 art. 71]. Voir actuellement la LF du 17 juin 1994
-(RS 520.1).
-136 RS 741.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
+134
 
 36
+
+ACF du 11 nov. 1993 (RO 1993 3077)
 
 Loi fédérale
 
 833.1
+Annexe
 
-5. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité137 (AI)
-Art. 42, al. 1, première phrase
+Abrogation et modification du droit en vigueur
+1. Loi fédérale du 20 septembre 1949 sur l’assurance militaire135
+Abrogée
+
+2. Loi fédérale sur l’organisation militaire (OM)136
+Art. 21
 ...
 
-6. Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité138 (LPP)
-Art. 34, al. 2
+3. Loi fédérale du 23 mars 1962 sur la protection civile137
+Art. 48
 ...
 
-7. Loi fédérale du 20 mars 1981 sur l’assurance-accidents139 (LAA)
-Art. 103, al. 1 et 3
+4. Loi fédérale du 19 décembre 1958 sur la circulation routière138
+Art. 81
 ...
 
-8. Loi fédérale du 25 juin 1982 sur l’assurance-chômage obligatoire
-et l’indemnité en cas d’insolvabilité140 (LACI)
-Art. 28, al. 2
-...
-Art. 98a
-...
+135
 
-137
-138
-139
-140
-
-RS 831.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 831.40. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 832.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 837.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[RO 1949 1775, 1956 815, 1959 316, 1964 245 ch. I, II, 1968 588, 1979 909 art. 15 ch. 1,
+1982 1676 annexe ch. 5 2184 art. 116, 1990 1882 appendice ch. 9, 1991 362 ch. II 414]
+[RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2,
+1959 2097 art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3,
+1975 11, 1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10,
+1992 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5,
+1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7].
+137 [RO 1962 1127, 1964 483 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III,
+1971 751 1461 ch. II art. 6 ch. 10, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7,
+1992 288 annexe ch. 22. RO 1994 2626 art. 71]. Voir actuellement la LF du 17 juin 1994
+(RS 520.1).
+138 RS 741.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
+136
 
 37
 
 833.1
 
+Assurance militaire
+
+5. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité139 (AI)
+Art. 42, al. 1, première phrase
+...
+
+6. Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
+vieillesse, survivants et invalidité140 (LPP)
+Art. 34, al. 2
+...
+
+7. Loi fédérale du 20 mars 1981 sur l’assurance-accidents141 (LAA)
+Art. 103, al. 1 et 3
+...
+
+8. Loi fédérale du 25 juin 1982 sur l’assurance-chômage obligatoire
+et l’indemnité en cas d’insolvabilité142 (LACI)
+Art. 28, al. 2
+...
+Art. 98a
+...
+
+139
+140
+141
+142
+
 38
 
-Assurance militaire
+RS 831.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 831.40. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 832.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 837.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
