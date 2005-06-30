@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Ordinanza del 7 dicembre 1998 concernente i contributi di superficie e di trasformazione nella campicoltura (Ordinanza sui contributi nella campicoltura, OCCamp)"
 short: "OCCamp"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20040101-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e di trasformazione nella campicoltura
 910.17
 
 (Ordinanza sui contributi nella campicoltura, OCCamp)
-del 7 dicembre 1998 (Stato 30 dicembre 2003)
+del 7 dicembre 1998 (Stato 28 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 177 capoverso 1 e 180 capoverso 3 della legge del 29 aprile 19981
@@ -65,14 +65,14 @@ RS 910.1
 Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2507).
 3
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-5345).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5345).
 4
 Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2507).
 5
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-5345).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5345).
 6
 Abrogata dal n. I dell’O del 10 gen. 2001 (RU 2001 250).
 7
@@ -101,7 +101,8 @@ a.
 b.
 
 il gestore fornisce la prova che le esigenze ecologiche sono rispettate di cui
-al titolo 1 capitolo 3 dell’ordinanza del 7 dicembre 19989 sui pagamenti diretti;
+al titolo 1 capitolo 3 dell’ordinanza del 7 dicembre 19989 sui pagamenti
+diretti;
 
 c.10 nell’azienda sussiste un fabbisogno di almeno 0,25 unità standard di manodopera;
 d.11 almeno il 50 per cento dei lavori necessari alla gestione dell’azienda devono
@@ -147,8 +148,8 @@ della loro maturazione;
 
 Abrogata dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5345).
 RS 910.13
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-5345).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5345).
 Nuovo testo giusta il n. I dell’O del 10 gen. 2001 (RU 2001 250).
 RS 916.151.1
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5345).
@@ -189,7 +190,8 @@ aventi diritto ai contributi di coltivazione.
 
 a.
 
-entro la data di cui al capoverso 2 stabilire un termine per inoltrare la domanda;
+entro la data di cui al capoverso 2 stabilire un termine per inoltrare la
+domanda;
 
 b.
 
@@ -233,10 +235,13 @@ Agricoltura
 delle autorità comunali.
 4 Se l’autorità comunale o cantonale competente constata inesattezze nell’indica-
 
-zione delle superfici, uno stato insoddisfacente delle colture oppure la mancata osservanza del tipo di gestione o di utilizzazione notificato, o se gli acquirenti le segnalano tali fatti, lo comunica senza indugio al gestore.
+zione delle superfici, uno stato insoddisfacente delle colture oppure la mancata
+osservanza del tipo di gestione o di utilizzazione notificato, o se gli acquirenti le
+segnalano tali fatti, lo comunica senza indugio al gestore.
 5 Se il gestore contesta i risultati del controllo può chiedere, entro i tre giorni feriali
 
-seguenti, che il Cantone effettui, nel giro di 48 ore, un ulteriore controllo dell’azienda e dei campi. Il raccolto del campo oggetto della contestazione non può essere effettuato prima del nuovo controllo.
+seguenti, che il Cantone effettui, nel giro di 48 ore, un ulteriore controllo dell’azienda e dei campi. Il raccolto del campo oggetto della contestazione non può
+essere effettuato prima del nuovo controllo.
 6 I Cantoni allestiscono ogni anno, in base alle indicazioni dell’Ufficio federale
 
 dell’agricoltura (Ufficio federale), un rapporto sulla loro attività di controllo e sulle
@@ -350,8 +355,8 @@ fini industriali per l’estrazione di oli commestibili.
 21
 
 RS 916.151
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-5345).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5345).
 Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2507).
 Introdotto dal n. I dell’O del 10 gen. 2001 (RU 2001 250).
@@ -393,11 +398,10 @@ a.
 
 il contributo massimo è di 35 fr./100 kg di semi oleosi trasformati;
 
-b.
-
-il contributo per la trasformazione di materie prime rinnovabili negli impianti pilota e negli impianti di trasformazione ammonta almeno a 20 fr./100
-kg di semi oleosi;
-
+b.23 per la colza importata nel quadro della compensazione del raccolto il contributo per la trasformazione di materie prime rinnovabili negli impianti pilota
+e negli impianti di dimostrazione va calcolato in modo che, di norma, il
+prezzo di costo della merce d’importazione non superi quello della colza
+indigena a prezzo ridotto;
 c.
 
 tutti i richiedenti devono essere trattati nello stesso modo; le domande di
@@ -410,7 +414,7 @@ l’organizzazione incaricata può riscuotere emolumenti adeguati per coprire
 le spese occasionate dall’esecuzione dell’accordo di prestazioni; questi emolumenti devono essere previamente approvati dal Dipartimento federale
 dell’economia.
 
-Art. 1323
+Art. 1324
 
 Domande
 
@@ -424,15 +428,15 @@ verso 4 devono essere presentate all’organizzazione incaricata al più tardi q
 mesi dopo la trasformazione dei semi oleosi. Le aziende di trasformazione devono
 comunicare entro il 1° aprile all’organizzazione incaricata la quantità probabile del
 prossimo raccolto che intendono trasformare.
-3 Le domande di contributi di cui all’articolo 10 capoverso 5 devono essere presen-
-
-tate all’Ufficio federale al più tardi quattro mesi dopo la trasformazione delle materie prime rinnovabili.
 22
 23
+24
 
 6
 
 Introdotto dal n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002 (RU 2001 2507).
+Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° lug. 2005
+(RU 2004 5471).
 Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2507).
 
@@ -440,6 +444,9 @@ Contributi nella campicoltura
 
 910.17
 
+3 Le domande di contributi di cui all’articolo 10 capoverso 5 devono essere presen-
+
+tate all’Ufficio federale al più tardi quattro mesi dopo la trasformazione delle materie prime rinnovabili.
 4 Se la domanda è incompleta o non è compilata correttamente, l’autorità competente
 
 accorda un termine supplementare di tre giorni lavorativi per la rettifica.
@@ -469,7 +476,8 @@ non annuncia tempestivamente i provvedimenti ai quali intende ricorrere;
 
 d.
 
-non osserva le condizioni e gli oneri postigli dalla presente ordinanza o altrimenti;
+non osserva le condizioni e gli oneri postigli dalla presente ordinanza o
+altrimenti;
 
 e.
 
@@ -479,7 +487,7 @@ sulla protezione della natura e del paesaggio; la mancata osservanza di queste d
 2 In caso di violazione intenzionale e ripetuta delle prescrizioni i Cantoni possono
 rifiutare di versare contributi per due fino a cinque anni al massimo.
 
-Art. 1524
+Art. 1525
 
 Notifica delle decisioni
 
@@ -488,21 +496,8 @@ Notifica delle decisioni
 su domanda.
 2 I Cantoni notificano all’Ufficio federale le decisioni su ricorso.
 
-Capitolo 4: Disposizioni finali
-Art. 1625
-
-Esecuzione
-
-1 L’Ufficio federale esegue la presente ordinanza nella misura in cui tale competenza
-
-non sia affidata ai Cantoni o all’organizzazione incaricata.
-2 Esso vigila sull’esecuzione da parte dei Cantoni e dell’organizzazione incaricata.
-
-24
 25
 
-Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
-(RU 2001 2507).
 Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2507).
 
@@ -512,7 +507,17 @@ Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 200
 
 Agricoltura
 
-Art. 1726
+Capitolo 4: Disposizioni finali
+Art. 1626
+
+Esecuzione
+
+1 L’Ufficio federale esegue la presente ordinanza nella misura in cui tale competenza
+
+non sia affidata ai Cantoni o all’organizzazione incaricata.
+2 Esso vigila sull’esecuzione da parte dei Cantoni e dell’organizzazione incaricata.
+
+Art. 1727
 Art. 18
 
 Entrata in vigore
@@ -520,7 +525,10 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
 26
+27
 
 8
 
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2507).
 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5345).
