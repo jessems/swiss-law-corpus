@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordonnance du 24 novembre 2004 concernant l'appréciation médicale de l'aptitude au service militaire et de l'aptitude à faire du service militaire (OAMAS)"
 short: "OAMAS"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20050101-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ au service et de l’aptitude à faire service
 511.12
 
 (OAMAS)
-du 24 novembre 2004 (Etat le 14 décembre 2004)
+du 24 novembre 2004 (Etat le 12 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 3, 148h et 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée
@@ -538,14 +538,18 @@ et engagée que dans des fonctions particulières.
 Désignation selon l’art. 4 de l’O du 19 nov. 2003 concernant les obligations militaires
 (RS 512.21).
 
+511.12
+
 Appréciation médicale de l'aptitude au service et à faire service
 
-511.12
-Annexe 2
+Annexe 27
 (art. 12, al. 2)
 
 Traitement des données au moyen du MEDISA (art. 12, al. 2)
 A. Origine des données
+
+7
+
 1.
 
 Pour les conscrits:
@@ -586,7 +590,7 @@ au service militaire:
 
 7.
 
-Pour l’Office fédéral de l’assurance militaire (OFAM):
+Pour l’assurance militaire:
 – la correspondance officielle,
 – les documents médicaux (rapports de sortie de clinique, avis du médecin de famille et des médecins spécialistes).
 
@@ -595,6 +599,9 @@ Pour l’Office fédéral de l’assurance militaire (OFAM):
 Pour l’Office fédéral de la protection civile (OFPC):
 – la correspondance officielle,
 – les documents médicaux (rapports de sortie de clinique, avis du médecin de famille et des médecins spécialistes).
+
+Mise à jour selon le ch. 5 de l'annexe à l'O du 27 avril 2005, en vigueur depuis le
+1er juillet 2005 (RO 2005 2885).
 
 9
 
@@ -725,7 +732,7 @@ Annexe 3
 (art. 17, al. 2)
 
 Modifications du droit en vigueur
-L’ordonnance du 10 avril 2002 sur le recrutement7 est modifiée comme suit:
+L’ordonnance du 10 avril 2002 sur le recrutement8 est modifiée comme suit:
 Art. 12
 ...
 Art. 12a
@@ -737,7 +744,7 @@ Art. 27, titre
 Art. 27a
 ...
 
-7
+8
 
 12
 
