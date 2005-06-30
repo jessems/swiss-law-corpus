@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3230_3230_3230"
 title: "Ordinanza del 29 novembre 1993 sull'assicurazione diretta sulla vita (Ordinanza sull'assicurazione vita, OAssV)"
 short: "OAssV"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3230_3230_3230/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3230_3230_3230-20040401-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3230_3230_3230/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3230_3230_3230-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione diretta sulla vita
 961.611
 
 (Ordinanza sull’assicurazione vita, OAssV1)
-del 29 novembre 1993 (Stato 30 marzo 2004)
+del 29 novembre 1993 (Stato 21 giugno 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6a capoversi 3 e 4 e 18 capoverso 1 della legge federale del
@@ -24,8 +24,8 @@ visti gli articoli 6a capoversi 3 e 4 e 18 capoverso 1 della legge federale del
 visto l’articolo 42 capoverso 1 della legge federale del 23 giugno 19783 sulla
 sorveglianza degli istituti d’assicurazione privati (legge sulla sorveglianza delle
 assicurazioni);
-visto l’articolo 42 della legge del 25 giugno 19304 sulla garanzia degli obblighi
-derivanti da assicurazione sulla vita,5
+visto l’articolo 42 della legge federale del 25 giugno 19304 sulla garanzia degli
+obblighi derivanti da assicurazione sulla vita,5
 ordina:
 
 Capitolo 1: Condizioni d’esercizio
@@ -39,13 +39,10 @@ Art. 2
 
 Capitale minimo
 
-1 L’Ufficio
+1 L’Ufficio federale delle assicurazioni private (UFAP) fissa il capitale minimo ver-
 
-federale delle assicurazioni private (UFAP) fissa il capitale minimo
-versato per un istituto assicurativo sulla vita ad un importo compreso fra i 5 e i 10
-milioni di franchi, secondo il volume d’affari prevedibile ed i rami d’assicurazione
+sato per un istituto assicurativo sulla vita ad un importo compreso fra i 5 e i 10 milioni di franchi, secondo il volume d’affari prevedibile ed i rami d’assicurazione
 esercitati.
-
 2 L’UFAP può, in circostanze particolari, ammettere deroghe a quanto definito nel
 
 capoverso 1; il capitale versato deve tuttavia ammontare almeno ad 1 milione di
@@ -102,8 +99,7 @@ definito nella lettera a.
 
 d.
 
-Per le altre assicurazioni, il capitale a rischio è moltiplicato per un tasso
-dello 0,3 per cento e successivamente per il fattore di riassicurazione definito
+Per le altre assicurazioni, il capitale a rischio è moltiplicato per un tasso dello 0,3 per cento e successivamente per il fattore di riassicurazione definito
 nella lettera a.
 
 e.
@@ -170,10 +166,8 @@ margine di solvibilità richiesto corrisponde alla somma del primo risultato
 a.
 
 il 4 per cento delle riserve matematiche per le assicurazioni per le quali
-l’assicuratore assume un rischio d’investimento, è moltiplicato per il rapporto esistente tra queste riserve matematiche, dedotta la quota destinata a
-riassicurazione e retrocessione, e le riserve matematiche complessive per le
-assicurazioni con rischio d’investimento. Tale rapporto deve essere almeno
-pari a 0,85;
+l’assicuratore assume un rischio d’investimento, è moltiplicato per il rapporto esistente tra queste riserve matematiche, dedotta la quota destinata a riassicurazione e retrocessione, e le riserve matematiche complessive per le assicurazioni con rischio d’investimento. Tale rapporto deve essere almeno pari
+a 0,85;
 
 b.
 
@@ -358,8 +352,7 @@ margine di solvibilità disponibile e il margine di solvibilità richiesto;
 c.
 
 l’importo degli utili futuri è ottenuto moltiplicando la stima dell’utile annuo
-per il fattore che corrisponde alla durata residua media dei contratti. Tale
-fattore non deve essere superiore a 6;
+per il fattore che corrisponde alla durata residua media dei contratti. Tale fattore non deve essere superiore a 6;
 
 d.
 
@@ -400,9 +393,10 @@ del 25 per cento del totale dei prestiti subordinati computabili.
 4 La scadenza iniziale dei prestiti subordinati a scadenza fissa dev’essere di almeno
 
 cinque anni. Salvo che l’importo a concorrenza del quale il prestito può essere
-incluso nelle componenti del margine di solvibilità disponibile non sia stato
-gradualmente ridotto nel corso degli ultimi cinque anni almeno precedenti la scadenza, l’istituto assicurativo sottopone per approvazione all’autorità di sorveglianza, al
-più tardi un anno prima della scadenza, un piano che precisa le modalità per mantenere o portare al livello richiesto alla scadenza il margine di solvibilità disponibile.
+incluso nelle componenti del margine di solvibilità disponibile non sia stato gradualmente ridotto nel corso degli ultimi cinque anni almeno precedenti la scadenza,
+l’istituto assicurativo sottopone per approvazione all’autorità di sorveglianza, al più
+tardi un anno prima della scadenza, un piano che precisa le modalità per mantenere o
+portare al livello richiesto alla scadenza il margine di solvibilità disponibile.
 L’autorità di sorveglianza può autorizzare il rimborso anticipato di tali prestiti a
 condizione che la richiesta sia stata fatta dall’istituto assicurativo emittente e che il
 margine di solvibilità disponibile dello stesso non scenda al di sotto del livello
@@ -495,7 +489,7 @@ b.
 
 aumentare il margine di solvibilità richiesto dell’istituto assicurativo, se
 l’autorità di sorveglianza si aspetta che l’importo minimo dei fondi propri
-richiesti divenga rapidamente insufficiente, considerata la situazione specifica dell’istituto assicurativo interessato. Il livello del nuovo margine di
+richiesti divenga rapidamente insufficiente, considerata la situazione specifica dell’istituto assicurativo interessato. Il livello del nuovo margine di sol-
 
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4991).
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4991).
@@ -506,8 +500,8 @@ Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2
 
 Assicurazione privata
 
-solvibilità richiesto è determinato dagli elementi del piano di risanamento di
-cui alla lettera a;
+vibilità richiesto è determinato dagli elementi del piano di risanamento di cui
+alla lettera a;
 c.
 
 deprezzare tutti i fondi propri computabili ai fini del calcolo del margine di
@@ -567,8 +561,8 @@ Art. 12
 
 Cauzione
 
-Gli istituti assicurativi di Paesi terzi devono costituire una cauzione calcolata
-secondo l’articolo 3 della legge sulla garanzia e l’articolo 15 della presente ordinanza. La cauzione deve ammontare perlomeno a 750 000 franchi svizzeri.
+Gli istituti assicurativi di Paesi terzi devono costituire una cauzione calcolata secondo l’articolo 3 della legge sulla garanzia e l’articolo 15 della presente ordinanza. La
+cauzione deve ammontare perlomeno a 750 000 franchi svizzeri.
 
 Capitolo 2: Il fondo di garanzia
 Sezione 1: Disposizioni generali
@@ -604,27 +598,7 @@ Custodia all’estero
 all’estero elementi concernenti un portafoglio estero.
 2 Per quanto concerne il modo di custodia di questi elementi, l’istituto assicurativo
 
-deve consegnare all’UFAFP una dichiarazione facente parte del suo piano d’esercizio (art. 8 cpv. 1 della L del 23 giugno 197823 sulla sorveglianza degli assicuratori).
-
-20
-21
-22
-
-23
-
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1615).
-Nuova espr. giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1615). Di detta modifica é
-stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I 39 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
-competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
-(RU 1996 2243).
-RS 961.01
-
-9
-
-961.611
-
-Assicurazione privata
+deve consegnare all’UFAFP una dichiarazione facente parte del suo piano d’esercizio (art. 8 cpv. 1 della legge sulla sorveglianza delle assicurazioni).
 
 Sezione 2: Importo legale
 Art. 15
@@ -634,7 +608,24 @@ Versamento suppletivo
 Il versamento suppletivo secondo l’articolo 3 capoverso 1 numero 4 della legge del
 25 giugno 1930 sulla garanzia ammonta all’1 per cento dell’importo calcolato giusta
 il numero 1 del capoverso citato, ma almeno a 100 000 franchi.
+
+20
+21
+22
+
+Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1615).
+Nuova espr. giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1615). Di detta modifica é
+stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I 39 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
+competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
+(RU 1996 2243).
+
+9
+
+961.611
 Art. 16
+
+Assicurazione privata
 
 Ammontare minimo del fondo di garanzia
 
@@ -644,7 +635,7 @@ Ammontare minimo del fondo di garanzia
 tale fondo deve ammontare almeno a 100 000 franchi.
 2 Se l’istituto assicurativo costituisce parecchi fondi, l’UFAFP fissa l’importo mini-
 
-mo da accantonare per ciascuno di essi.24
+mo da accantonare per ciascuno di essi.23
 Art. 17
 
 Determinazione dell’importo legale
@@ -656,21 +647,35 @@ istituti assicurativi sottoposti alla sorveglianza semplificata tale termine è 
 mesi.
 2 Negli anni in cui non procedono a un calcolo delle riserve matematiche, gli istituti
 
-assicurativi sottoposti alla sorveglianza semplificata devono, per determinare l’importo legale, aggiungere alle riserve matematiche dell’anno precedente una percentuale adeguata dell’eccedenza d’entrate dell’ultimo esercizio. Tale percentuale è
-calcolata in base al rapporto tra le riserve matematiche ed il totale degli attivi al
+assicurativi sottoposti alla sorveglianza semplificata devono, per determinare l’importo legale, aggiungere alle riserve matematiche dell’anno precedente una percentuale adeguata dell’eccedenza d’entrate dell’ultimo esercizio. Tale percentuale è calcolata in base al rapporto tra le riserve matematiche ed il totale degli attivi al
 momento dell’ultimo calcolo esatto. In circostanze particolari, segnatamente nei casi
 di conteggi annui con eccedenza di uscite, l’istituto assicurativo calcola le riserve
 matematiche d’intesa con l’UFAP.
 3 Per ragioni speciali, l’UFAFP può ordinare che l’importo legale sia determinato
 
-durante l’anno finanziario prendendo come base una data da esso stabilita.25
-4 Gli istituti assicurativi devono inoltre stimare l’importo legale alla successiva chiusura dei conti. Detta disposizione non è applicabile agli istituti assicurativi sottoposti
+durante l’anno finanziario prendendo come base una data da esso stabilita.24
+4 Gli istituti assicurativi devono inoltre stimare l’importo legale alla successiva chiu-
+
+sura dei conti. Detta disposizione non è applicabile agli istituti assicurativi sottoposti
 alla sorveglianza semplificata.
 5 L’UFAP può ordinare in ogni tempo una stima di questo importo.
 
-24
+Art. 18
 
-25
+Comunicazione dell’importo legale
+
+1 L’istituto assicurativo deve comunicare all’UFAP nel termine di un mese l’importo
+
+legale determinato secondo l’articolo 17 capoversi 1 e 2. Il responsabile del competente servizio dell’istituto assicurativo certifica l’esattezza di questo calcolo.
+2 L’istituto
+
+assicurativo deve comunicare immediatamente all’UFAP l’importo
+legale determinato secondo l’articolo 17 capoverso 3 oppure stimato secondo
+l’articolo 17 capoversi 4 e 5.
+
+23
+
+24
 
 10
 
@@ -683,21 +688,9 @@ competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1
 
 O sull'assicurazione vita
 
-Art. 18
+Art. 19
 
 961.611
-
-Comunicazione dell’importo legale
-
-1 L’istituto assicurativo deve comunicare all’UFAP nel termine di un mese l’importo
-
-legale determinato secondo l’articolo 17 capoversi 1 e 2. Il responsabile del competente servizio dell’istituto assicurativo certifica l’esattezza di questo calcolo.
-2 L’istituto
-
-assicurativo deve comunicare immediatamente all’UFAP l’importo
-legale determinato secondo l’articolo 17 capoverso 3 oppure stimato secondo
-l’articolo 17 capoversi 4 e 5.
-Art. 19
 
 Presentazione separata delle componenti dell’importo legale
 
@@ -726,10 +719,10 @@ Art. 22
 
 Eccedenza del fondo di garanzia
 
-1 Se, nel determinare l’importo legale, secondo l’articolo 17 capoversi 1 e 2, si
+1 Se, nel determinare l’importo legale, secondo l’articolo 17 capoversi 1 e 2, si con-
 
-constata un’eccedenza del fondo di garanzia, l’UFAP autorizza l’istituto assicurativo
-a svincolare degli elementi fino all’importo di questa eccedenza.
+stata un’eccedenza del fondo di garanzia, l’UFAP autorizza l’istituto assicurativo a
+svincolare degli elementi fino all’importo di questa eccedenza.
 2 L’UFAP può autorizzare lo svincolo fino all’importo dell’eccedenza del fondo
 
 quando tale eccedenza risulti dalla determinazione secondo l’articolo 17 capoverso 3
@@ -742,13 +735,6 @@ Disposizioni generali
 
 Gli elementi del fondo di garanzia sono scelti innanzitutto secondo il criterio della
 sicurezza. Per il rimanente deve essere perseguito un reddito sufficiente e a tal fine si
-
-11
-
-961.611
-
-Assicurazione privata
-
 deve provvedere affinché i rischi siano ripartiti adeguatamente e il fabbisogno prevedibile di liquidità possa essere coperto.
 Art. 24
 
@@ -762,17 +748,23 @@ i crediti con importi fissi segnatamente le obbligazioni, comprese quelle con
 diritto di conversione o di opzione, e altri riconoscimenti di debito, compresi
 i depositi a termine;
 
+11
+
+961.611
+
+Assicurazione privata
+
 b.
 
 i beni fondiari di proprietà dell’istituto assicurativo situati in Svizzera come
 anche le società svizzere il cui scopo sociale sia esclusivamente l’acquisto e
-la vendita nonché la locazione e l’affitto di beni fondiari propri (società immobiliari), se più del 50 per cento è di proprietà dell’istituto assicurativo.
+la vendita nonché la locazione e l’affitto di beni fondiari propri (società
+immobiliari), se più del 50 per cento è di proprietà dell’istituto assicurativo.
 
 c.
 
 le azioni, i buoni di godimento e di partecipazione, i certificati d’opzione, le
-quote di società cooperative e di fondi d’investimento come altri titoli e
-partecipazioni analoghi;
+quote di società cooperative e di fondi d’investimento come altri titoli e partecipazioni analoghi;
 
 d.
 
@@ -789,13 +781,13 @@ i beni fondiari situati all’estero, di proprietà dell’istituto assicurativo
 anche le società immobiliari estere, se più del 50 per cento è di proprietà
 dell’istituto assicurativo;
 
-g.26 liquidità su un conto corrente postale o su un conto bancario assegnato al
+g.25 liquidità su un conto corrente postale o su un conto bancario assegnato al
 fondo di garanzia.
 2 Il fondo di garanzia per le assicurazioni sulla vita vincolate a partecipazioni può
 
 essere costituito unicamente mediante quote di fondi d’investimento, assoggettati
-alla legge federale del 1 luglio 196627 sui fondi d’investimento o all’ordinanza del
-13 gennaio 197128 sui fondi d’investimento stranieri.
+alla legge federale del 1 luglio 196626 sui fondi d’investimento o all’ordinanza del
+13 gennaio 197127 sui fondi d’investimento stranieri.
 Art. 25
 
 Limitazioni
@@ -803,17 +795,17 @@ Limitazioni
 1 Per gli elementi devoluti al fondo di garanzia in virtù dell’articolo 24 si applicano
 
 le seguenti limitazioni:
+a.28 per crediti nei confronti di debitori con sede o domicilio all’estero, 50 per
+cento dell’importo legale, ma al massimo 5 per cento per ciascun debitore;
+gli elementi che eccedono il 30 per cento dell’importo legale devono essere
+quotati in borsa;
 
+25
 26
 27
 28
 
 12
-
-a.
-
-per crediti nei confronti di debitori con sede o domicilio all’estero, 30 per
-cento dell’importo legale ma al massimo 5 per cento per ciascun debitore;
 
 b.
 
@@ -824,13 +816,6 @@ c.
 
 per partecipazioni di cui all’articolo 24 capoverso 1 lettera c, 30 per cento
 dell’importo legale ma al massimo 10 per cento per ciascuna impresa;
-Introdotta dal n. I dell’O del 24 mar. 2004 (RU 2004 1615).
-[RU 1967 117, 1971 809 n. III 3; RS 313.0 all. n. 21. RU 1994 2523].
-[RU 1967 139, 1971 145 art. 16 cpv. 2, 1985 1769. RU 1994 2523].
-
-O sull'assicurazione vita
-
-961.611
 
 d.
 
@@ -839,8 +824,17 @@ dell’importo legale ma al massimo 5 per cento per ciascuna impresa;
 
 e.
 
-per investimenti di cui all’articolo 24 capoverso 1 lettera f, 5 per cento
-dell’importo legale.
+per investimenti di cui all’articolo 24 capoverso 1 lettera f, 5 per cento dell’importo legale.
+
+Introdotta dal n. I dell’O del 24 mar. 2004 (RU 2004 1615).
+[RU 1967 117, 1971 809 n. III 3; RS 313.0 all. n. 21. RU 1994 2523].
+[RU 1967 139, 1971 145 art. 16 cpv. 2, 1985 1769. RU 1994 2523].
+Nuovo testo giusta il n. I dell’O del 18 mag. 2005, in vigore dal 1° lug. 2005
+(RU 2005 2387).
+
+O sull'assicurazione vita
+
+961.611
 
 2 Per gli impegni espressi in valuta estera, l’istituto assicurativo deve costituire il
 
@@ -849,10 +843,8 @@ motivi particolari, l’UFAP può ammettere deroghe.
 3 Per la costituzione del fondo di garanzia si applicano inoltre le seguenti limitazioni
 
 globali:
-a.
-
-per gli investimenti di cui al capoverso 1 lettere a e b, 30 per cento dell’importo legale;
-
+a.29 per gli investimenti di cui al capoverso 1 lettere a e b, 50 per cento
+dell’importo globale;
 b.
 
 per gli investimenti di cui al capoverso 1 lettere c e d, 50 per cento dell’importo legale;
@@ -873,7 +865,7 @@ pazioni vale unicamente il limite di cui all’articolo 25 capoverso 2.
 per cento dell’importo di ogni fondo di garanzia destinato alla garanzia del portafoglio svizzero in valuta estera; inoltre, a questi fondi sono applicabili solo i limiti di
 cui all’articolo 25 capoversi 2 e 3 lettera b.
 3 Per il rimanente, le limitazioni di cui all’articolo 25 sono applicabili separatamente
-per ogni fondo di garanzia speciale.29
+per ogni fondo di garanzia speciale.30
 
 Art. 27
 
@@ -896,8 +888,15 @@ Congruenza
 
 conversione fisso di contratti d’assicurazione che devono essere garantiti dal fondo
 di garanzia.
-29
+2 I contratti del portafoglio svizzero di assicurazione possono essere conclusi in
 
+valuta estera se i premi e le prestazioni assicurative sono espressi nella medesima
+valuta.
+29
+30
+
+Nuovo testo giusta il n. I dell’O del 18 mag. 2005, in vigore dal 1° lug. 2005
+(RU 2005 2387).
 Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1615).
 
 13
@@ -905,11 +904,6 @@ Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1615).
 961.611
 
 Assicurazione privata
-
-2 I contratti del portafoglio svizzero di assicurazione possono essere conclusi in
-
-valuta estera se i premi e le prestazioni assicurative sono espressi nella medesima
-valuta.
 
 Sezione 4: Valutazione per il fondo di garanzia
 Art. 29
@@ -926,15 +920,14 @@ il metodo matematico (art. 36) o
 
 b.
 
-il metodo scientifico o lineare dell’ammortamento dei costi (metodo
-dell’Amortized Cost, art. 37).
+il metodo scientifico o lineare dell’ammortamento dei costi (metodo dell’Amortized Cost, art. 37).
 
 2 L’istituto assicurativo valuta i titoli convertibili che fruttano un interesse fisso al
 massimo al valore venale. Se del caso, tiene adeguatamente conto dell’eventuale
 rischio legato ad un credito.
 3 Valuta i crediti iscritti nel libro del debito della Confederazione conformemente
 
-alla legge federale del 21 settembre 193930 che istituisce un libro del debito della
+alla legge federale del 21 settembre 193931 che istituisce un libro del debito della
 Confederazione.
 4 Gli istituti assicurativi sottoposti a sorveglianza semplificata possono computare i
 
@@ -963,18 +956,18 @@ sicurezza e del loro reddito, al massimo però al valore nominale.
 2 Esso valuta secondo le norme del capoverso 1 i titoli con interesse variabile, nella
 
 misura in cui il saggio attuale dell’interesse produca un reddito superiore almeno di
-30
+un mezzo per cento alla media ponderata dei saggi d’interesse tecnici che sono serviti, l’anno precedente, al calcolo delle riserve matematiche; altrimenti, la valutazione avviene in modo che tale reddito minimo sia raggiunto per il resto della decorrenza.
+31
 
 14
 
-RS 612.1
+[CS 6 13. RU 2004 1985 all. n. I 1]. Ora la L del 3 ott. 2003 sulla Banca nazionale
+(RS 951.11).
 
 O sull'assicurazione vita
 
 961.611
 
-un mezzo per cento alla media ponderata dei saggi d’interesse tecnici che sono
-serviti, l’anno precedente, al calcolo delle riserve matematiche; altrimenti, la valutazione avviene in modo che tale reddito minimo sia raggiunto per il resto della decorrenza.
 3 Gli istituti assicurativi sottoposti alla sorveglianza semplificata possono valutare i
 titoli di credito di cui al capoverso 2 al massimo al loro valore nominale. Se capitale
 o interessi sono compromessi, sono necessari adeguati ammortamenti.
@@ -995,7 +988,7 @@ del loro valore di stima.
 
 pazione di oltre il 50 per cento, l’UFAP fissa il valore computabile. Esso si fonda a
 tal fine sul valore di stima degli immobili esistenti e tiene conto di eventuali impegni.
-Art. 33a31
+Art. 33a32
 
 Strumenti finanziari derivati
 
@@ -1010,17 +1003,24 @@ sulla vita vincolate a partecipazioni
 vincolate a partecipazioni sono devoluti al fondo di garanzia al valore di bilancio.
 2 Il valore di bilancio dei titoli è stimato secondo l’articolo 46a capoverso 4 dell’or-
 
-dinanza dell’11 settembre 193132 sulla sorveglianza.
-Art. 34a33
+dinanza dell’11 settembre 193133 sulla sorveglianza.
+Art. 34a34
 
 Fondo di garanzia speciale per l’esercizio della previdenza
 professionale
 
 La limitazione del valore computabile di cui agli articoli 30 capoverso 1 e 33 capoverso 1 non si applica agli elementi del fondo di garanzia per l’esercizio della previdenza professionale.
+Art. 35
 
-31
+Scelta del metodo di valutazione
+
+1 Per la valutazione dei titoli di cui all’articolo 29 capoverso 1, l’istituto assicurativo
+
+deve optare per la valutazione matematica o per la valutazione secondo il metodo di
+ammortamento dei costi.
 32
 33
+34
 
 Introdotto dal n. 3 dell’all. all’O del 19 nov. 1997 sull’impiego di strumenti finanziari
 derivati da parte degli istituti d’assicurazione, in vigore dal 1° gen. 1998 (RS 961.015).
@@ -1030,16 +1030,9 @@ Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1615).
 15
 
 961.611
-Art. 35
 
 Assicurazione privata
 
-Scelta del metodo di valutazione
-
-1 Per la valutazione dei titoli di cui all’articolo 29 capoverso 1, l’istituto assicurativo
-
-deve optare per la valutazione matematica o per la valutazione secondo il metodo di
-ammortamento dei costi.
 2 Il metodo scelto può essere cambiato solo previa autorizzazione dell’UFAP.
 3 Se l’istituto assicurativo passa dalla valutazione secondo il metodo matematico a
 quella dell’ammortamento dei costi, l’ultima valutazione del bilancio dei titoli prima
@@ -1086,14 +1079,7 @@ Ammissione di beni fondiari
 Per la costituzione del fondo di garanzia possono essere utilizzati beni fondiari solo
 previa autorizzazione dell’UFAP. L’istituto assicurativo deve fornire a quest’ultimo
 certificati ufficiali e perizie d’esperti indipendenti riguardanti il valore di stima.
-
-16
-
-O sull'assicurazione vita
-
 Art. 39
-
-961.611
 
 Ammissione degli elementi
 
@@ -1104,7 +1090,14 @@ necessarie a tale scopo e consultare esperti.
 2 Gli elementi che non si prestano ad essere devoluti al fondo devono essere sosti-
 
 tuiti entro il termine fissato dall’UFAP.
+
+16
+
+O sull'assicurazione vita
+
 Art. 40
+
+961.611
 
 Valutazione ordinata dall’UFAP
 
@@ -1124,9 +1117,9 @@ Iscrizione e cancellazione
 1 Gli elementi sono devoluti al fondo di garanzia iscrivendoli in un apposito registro,
 
 chiamato «Registro del fondo di garanzia».
-2 Se esistono parecchi fondi, l’istituto assicurativo tiene un registro speciale per
+2 Se esistono parecchi fondi, l’istituto assicurativo tiene un registro speciale per cia-
 
-ciascuno di essi.
+scuno di essi.
 3 Il ritiro di elementi si fa annullando la loro iscrizione nel registro.
 
 Art. 42
@@ -1137,24 +1130,23 @@ Tenuta del registro
 
 un supporto d’immagini, dev’essere approvata dall’UFAP.
 2 L’UFAP emana istruzioni sulle varie categorie di elementi del fondo di garanzia.
-3 Se esistono più fondi, deve essere designato il fondo al quale è devoluto
-l’elemento. Gli elementi sono numerati separatamente, per ogni fondo e per ogni
-categoria di elementi.
+3 Se esistono più fondi, deve essere designato il fondo al quale è devoluto l’ele-
+
+mento. Gli elementi sono numerati separatamente, per ogni fondo e per ogni categoria di elementi.
 4 L’UFAP fissa le indicazioni richieste per il controllo delle diverse categorie di
 
 elementi. Tali indicazioni devono figurare nel registro.
 5 Le iscrizioni nel registro e le cancellazioni d’iscrizioni sono datate.
+
+Sezione 6: Elenco degli elementi
+Art. 43
+Nel comunicare l’importo limite secondo l’articolo 18, la società deve unire un elenco degli elementi patrimoniali allestito nella forma prescritta dall’UFAP.
 
 17
 
 961.611
 
 Assicurazione privata
-
-Sezione 6: Elenco degli elementi
-Art. 43
-Nel comunicare l’importo limite secondo l’articolo 18, la società deve unire un
-elenco degli elementi patrimoniali allestito nella forma prescritta dall’UFAP.
 
 Sezione 7: Verifiche
 Art. 44
@@ -1204,8 +1196,6 @@ Approvazione del luogo di custodia
 
 1 All’UFAP sono sottoposti per approvazione:
 
-18
-
 a.
 
 in caso di custodia in proprio, il luogo di custodia;
@@ -1217,16 +1207,18 @@ in caso di custodia presso un depositario:
 2. un’eventuale custodia presso terzi o un deposito collettivo;
 3. un’eventuale custodia all’estero.
 
-O sull'assicurazione vita
-
-961.611
-
 2 L’approvazione è data se sono salvaguardati gli interessi degli assicurati.
 3 Per la custodia presso terzi o per il deposito collettivo in Svizzera, gli interessi
 degli assicurati sono ritenuti salvaguardati quando il depositario risponde verso la
 società per l’adempimento degli obblighi di custodia.
 4 Per motivi importanti, l’UFAP può disporre, in ogni tempo, che sia mutato il luogo
 di custodia, il depositario o il tipo di custodia.
+
+18
+
+O sull'assicurazione vita
+
+961.611
 
 Sezione 8: Ritiro di elementi
 Art. 47
@@ -1252,7 +1244,7 @@ l’UFAP, ritirare elementi dal posto dove sono custoditi, ma soltanto per il te
 necessario al compimento delle operazioni amministrative.
 
 Capitolo 3:
-Disposizioni speciali per l’esercizio della previdenza professionale34
+Disposizioni speciali per l’esercizio della previdenza professionale35
 Sezione 1: Conto d’esercizio annuo e obbligo d’informare
 Art. 49
 
@@ -1269,22 +1261,22 @@ trasferimento di valori patrimoniali dal conto d’esercizio per la previdenza
 professionale a quello per il rimanente esercizio e viceversa avviene al valore contabile. La differenza rispetto al valore di mercato è contabilizzata nel conto d’esercizio
 per la previdenza professionale quale profitto o perdita. Se manca il valore di mercato, l’istituto assicurativo determina la valutazione conforme al mercato. Il metodo di
 valutazione deve essere approvato dall’UFAP.
+Art. 49a
 
-34
+Obbligo d’informare
+
+Entro cinque mesi dal giorno di chiusura del bilancio, gli istituti assicurativi trasmettono agli assicurati il conto d’esercizio per la previdenza professionale, le indicazioni sul calcolo e la distribuzione della partecipazione alle eccedenze e tutte le altre
+informazioni necessarie agli assicurati per adempiere gli obblighi legali di informare.
+
+35
 
 Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1615).
 
 19
 
 961.611
-Art. 49a
 
 Assicurazione privata
-
-Obbligo d’informare
-
-Entro cinque mesi dal giorno di chiusura del bilancio, gli istituti assicurativi trasmettono agli assicurati il conto d’esercizio per la previdenza professionale, le indicazioni sul calcolo e la distribuzione della partecipazione alle eccedenze e tutte le altre
-informazioni necessarie agli assicurati per adempiere gli obblighi legali di informare.
 
 Sezione 2: Partecipazione alle eccedenze
 Art. 49b
@@ -1333,14 +1325,7 @@ vedovi e per orfani nonché il pagamento di prestazioni di invalidità e la loro
 
 rischio scaduti, aggiunto l’utile della liquidazione delle rendite per superstiti e di
 invalidità in corso (reddito di capitale netto).
-
-20
-
-O sull'assicurazione vita
-
 Art. 49f
-
-961.611
 
 Processo di costo
 
@@ -1351,7 +1336,14 @@ assicurative della previdenza professionale. La liquidazione delle rendite di ve
 
 scaduti, esclusi i costi di investimento e di gestione di capitali, di versamento delle
 rendite e di liquidazione delle rendite in corso.
+
+20
+
+O sull'assicurazione vita
+
 Art. 49g
+
+961.611
 
 Casi particolari
 
@@ -1404,12 +1396,6 @@ b.
 la parte degli investitori è sproporzionata rispetto alla distribuzione delle
 eccedenze agli assicurati.
 
-21
-
-961.611
-
-Assicurazione privata
-
 4 L’impiego delle parti eccedenti la quota minima delle singole componenti di cui
 
 agli articoli 49d–49f deve essere sottoposto per approvazione all’UFAP con
@@ -1420,6 +1406,13 @@ Impiego delle singole componenti
 
 Le singole componenti di cui agli articoli 49d–49f sono impiegati, per l’ammontare
 della quota minima di cui all’articolo 49h, come segue:
+
+21
+
+961.611
+
+Assicurazione privata
+
 a.
 
 componente risparmio: per gli interessi tecnici creditori al tasso d’interesse
@@ -1467,14 +1460,7 @@ l’alimentazione del fondo eccedenze.
 2 Gli accantonamenti non più necessari costituiti conformemente al capoverso 1
 
 lettera a vanno attribuiti al fondo eccedenze.
-
-22
-
-O sull'assicurazione vita
-
 Art. 49k
-
-961.611
 
 Procedura in caso di saldo totale negativo
 
@@ -1489,6 +1475,13 @@ singole componenti di cui agli articoli 49d–49f.
 
 l’importo mancante può essere riportato, tuttavia al massimo per un ammontare pari
 al fondo eccedenze disponibile.
+
+22
+
+O sull'assicurazione vita
+
+961.611
+
 4 Se anche la misura di cui al capoverso 3 non è sufficiente, il disavanzo viene
 
 coperto mediante i fondi propri liberi.
@@ -1526,25 +1519,16 @@ del fondo eccedenze.
 
 luogo conformemente alla proporzione della riserva matematica, all’andamento dei
 danni legati ai rischi assicurati e ai costi amministrativi causati nonché tenendo
-conto dell’articolo 68a della legge federale del 25 giugno 198235 sulla previdenza
+conto dell’articolo 68a della legge federale del 25 giugno 198236 sulla previdenza
 professionale per la vecchiaia, i superstiti e l’invalidità.
 3 Il DFF può emanare prescrizioni concernenti:
 
 a.
 
-35
-
 la scelta dei criteri e dei metodi per la ripartizione della partecipazione alle
 eccedenze;
 
-RS 831.40
-
-23
-
-961.611
 b.
-
-Assicurazione privata
 
 i presupposti secondo i quali l’UFAP può decidere una deroga alla regola dei
 due terzi di cui al capoverso 1.
@@ -1554,6 +1538,16 @@ Art. 49o
 Gli istituti assicurativi svizzeri o esteri non autorizzati a praticare l’assicurazione
 sulla vita possono riassicurare i rischi assunti dagli istituti assicurativi in favore del
 personale o delle associazioni non sottoposti a sorveglianza, se:
+36
+
+RS 831.40
+
+23
+
+961.611
+
+Assicurazione privata
+
 a.
 
 la copertura è concessa sotto forma globale, non proporzionale;
@@ -1589,25 +1583,20 @@ applicabili alla gestione del ramo assicurativo 4.
 
 verso 2 e capoverso 4 secondo periodo, 29 capoverso 4 e 31 capoverso 3 sono applicabili fino al 31 dicembre 2003, data in cui scade il termine transitorio accordato agli
 istituti assicurativi sottoposti alla sorveglianza semplificata secondo l’articolo 53
-capoverso 3 della legge del 23 giugno 197836 sulla sorveglianza degli assicuratori.
-
-36
-
-24
-
-RS 961.01
-
-O sull'assicurazione vita
-
-Art. 51a37
-
-961.611
+capoverso 3 della legge del 23 giugno 197837 sulla sorveglianza degli assicuratori.
+Art. 51a38
 
 Disposizioni transitorie della modifica del 24 marzo 2004
 
 1 L’istituto assicurativo attivo nel settore della previdenza professionale deve sotto-
 
 porre all’UFAP per approvazione entro il 30 giugno 2004:
+
+37
+38
+
+24
+
 a.
 
 il piano di suddivisione del conto per l’insieme dell’esercizio tra il conto
@@ -1618,7 +1607,14 @@ b.
 il piano di suddivisione del fondo di garanzia tra il fondo di garanzia della
 previdenza professionale e quello per le rimanenti assicurazioni sulla vita;
 
+RS 961.01
+Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1615).
+
+O sull'assicurazione vita
+
 c.
+
+961.611
 
 il piano di alimentazione dell’accantonamento per le fluttuazioni di valore
 degli investimenti di capitali e degli accantonamenti destinati ad ammortizzare il rischio di cambiamento delle basi biometriche, del tasso d’interesse
@@ -1649,15 +1645,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1994.
 
-Disposizione transitoria della modifica del 26 novembre 200338
+Disposizione transitoria della modifica del 26 novembre 200339
 L’autorità di sorveglianza può, su richiesta motivata, concedere agli istituti assicurativi un termine di due anni a contare dall’entrata in vigore della modifica del
 26 novembre 2003 relativa al margine di solvibilità e al fondo di garanzia per
 adeguarsi alle nuove esigenze (art. 4–9).
 
-37
-38
+39
 
-Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1615).
 RU 2003 4991
 
 25
@@ -1670,20 +1664,15 @@ Allegato
 (art. 1)
 
 Classificazione dei rami assicurativi
+
+26
+
 1
 
 Assicurazione sulla vita
-–
-
-assicurazione del capitale per il caso di sopravvivenza e di morte
-
-–
-
-assicurazione di rendita
-
-–
-
-assicurazione complementare per il caso di morte a seguito di incidente,
+– assicurazione del capitale per il caso di sopravvivenza e di morte
+– assicurazione di rendita
+– assicurazione complementare per il caso di morte a seguito di incidente,
 di malattia o di invalidità
 
 2
@@ -1697,5 +1686,3 @@ Assicurazione sulla vita vincolata a partecipazioni
 4
 
 Assicurazione contro le malattie (compresa l’assicurazione contro l’invalidità)
-
-26
