@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft (FLG)"
 short: "FLG"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20030101-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 836.1
 
 (FLG)1
-vom 20. Juni 1952 (Stand am 5. November 2002)
+vom 20. Juni 1952 (Stand am 22. März 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 3 Buchstabe b und 64bis
@@ -33,8 +33,8 @@ Abweichung vom ATSG vorsieht.
 AS 1952 823
 1
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
-(AS 1980 276 279; BBl 1979 II 769). Gemäss derselben Bestimmung wurden die
-Randtit. in Sachüberschriften umgewandelt.
+(AS 1980 276 279; BBl 1979 II 769). Gemäss derselben Bestimmung wurden die Randtit.
+in Sachüberschriften umgewandelt.
 2
 [BS 1 3; AS 1996 2502]. Den genannten Bestimmungen entsprechen heute Art. 104 und
 123 der BV vom 18. April 1999 (SR 101).
@@ -67,8 +67,9 @@ Bezugsberechtigte Personen
 
 nen, die in einem landwirtschaftlichen Betriebe gegen Entgelt in unselbstständiger
 Stellung tätig sind.
-2 Die Familienmitglieder des Betriebsleiters, die im Betrieb mitarbeiten, haben ebenfalls Anspruch auf Familienzulagen; ausgenommen sind:
+2 Die Familienmitglieder des Betriebsleiters, die im Betrieb mitarbeiten, haben eben-
 
+falls Anspruch auf Familienzulagen; ausgenommen sind:
 a.
 
 die Verwandten des Betriebsleiters in auf- und absteigender Linie;
@@ -77,12 +78,14 @@ b.
 
 die Schwiegersöhne und Schwiegertöchter des Betriebsleiters, die voraussichtlich den Betrieb zur Selbstbewirtschaftung übernehmen werden.
 
-3 Ausländische landwirtschaftliche Arbeitnehmer haben nur Anspruch auf Familienzulagen, wenn sie sich mit ihrer Familie in der Schweiz aufhalten (Art. 13 Abs. 2
+3 Ausländische landwirtschaftliche Arbeitnehmer haben nur Anspruch auf Familien-
+
+zulagen, wenn sie sich mit ihrer Familie in der Schweiz aufhalten (Art. 13 Abs. 2
 ATSG9). Der Bundesrat kann jedoch die Ausrichtung von Kinderzulagen auch für
 Kinder im Ausland vorschreiben und dabei das Gegenrecht vorbehalten.
-4 Der Bundesrat erlässt nähere Vorschriften über den Begriff des landwirtschaftli-
+4 Der Bundesrat erlässt nähere Vorschriften über den Begriff des landwirtschaft-
 
-chen Betriebes und des landwirtschaftlichen Arbeitnehmers.
+lichen Betriebes und des landwirtschaftlichen Arbeitnehmers.
 Art. 2
 
 Arten der Zulagen; Ansätze10
@@ -117,7 +120,7 @@ Gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980 wurden die
 in Sachüberschriften umgewandelt (AS 1980 276 279; BBl 1979 II 769).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1973, in Kraft seit 1. April 1975
 (AS 1974 689; BBl 1973 I 1426).
-Heute: 165 und 185 bzw. 170 und 190 Franken (Art. 2 der V vom 30. Nov. 2001 –
+Heute: 170 und 190 bzw. 175 und 195 Franken (Art. 2 der V vom 26. Nov. 2003 –
 SR 836.13).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. April 1984
 (AS 1984 350 352; BBl 1983 IV 205).
@@ -127,9 +130,9 @@ In der Landwirtschaft – BG
 836.1
 
 4 Der Bundesrat passt die Ansätze der Kinderzulagen periodisch der wirtschaftlichen
+
 Entwicklung sowie der Entwicklung der Ansätze nach den kantonalen Gesetzen über
 Familienzulagen an.14
-
 Art. 3
 
 Haushaltungszulage
@@ -195,14 +198,18 @@ Bezugsberechtigte Personen
 
 auf Familienzulagen für Kleinbauern haben die hauptberuflich oder
 nebenberuflich selbständigerwerbenden Landwirte und die selbständigen Älpler.
-2 Die haupt- und nebenberuflichen Landwirte haben nur Anspruch auf Familienzulagen, wenn ihr reines Einkommen 22 000 Franken19 im Jahr nicht übersteigt. Die
+
+2 Die haupt- und nebenberuflichen Landwirte haben nur Anspruch auf Familien-
+
+zulagen, wenn ihr reines Einkommen 22 000 Franken19 im Jahr nicht übersteigt. Die
 Einkommensgrenze erhöht sich um 3000 Franken20 je Kind nach Artikel 9. Der
 Bundesrat passt die Einkommensgrenze in der Regel alle zwei Jahre der Entwicklung der Einkommen in der Landwirtschaft und in der übrigen Wirtschaft an.
 3 Der Bundesrat bestimmt die Begriffe der haupt- und nebenberuflichen Tätigkeit
 
 und des Älplers sowie die Art der Bewertung und Ermittlung des Einkommens; er
-kann kantonale Behörden mit der Ermittlung des Einkommens beauftragen und diese verpflichten, das Einkommen der Kleinbauern den kantonalen Ausgleichskassen
-zu melden.
+kann kantonale Behörden mit der Ermittlung des Einkommens beauftragen und diese
+verpflichten, das Einkommen der Kleinbauern den kantonalen Ausgleichskassen zu
+melden.
 4 Um Härtefälle zu vermeiden, gestaltet er die Einkommensgrenze flexibel oder stuft
 
 die Zulagen ab. Dabei ist auf die wirtschaftliche Entwicklung und die finanziellen
@@ -215,10 +222,12 @@ Abgrenzung des Berggebietes
 
 landwirtschaftlichen Produktionskatasters richtunggebend.
 2 Betriebe, die teilweise im Talgebiet22, teilweise im Berggebiet liegen, sind in das
+
 Berggebiet einzureihen, wenn ihr wirtschaftliches Schwergewicht im Berggebiet
 gelegen ist.
-3 Die Einreihung getrennter Betriebe erfolgt durch das Bundesamt für Sozialversicherung im Einvernehmen mit dem Bundesamt für Landwirtschaft23 nach
-Anhörung der zuständigen Kantone.
+3 Die Einreihung getrennter Betriebe erfolgt durch das Bundesamt für Sozialver-
+
+sicherung im Einvernehmen mit dem Bundesamt für Landwirtschaft23 nach Anhörung der zuständigen Kantone.
 4 Verfügungen
 
 des Bundesamtes für Sozialversicherung über die Einreihung
@@ -241,8 +250,8 @@ Ausdruck gemäss Ziff. II des BG vom 16. März 1962 (AS 1962 761; BBl 1961 II 46
 Diese Änderung ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
 (AS 1980 276 279; BBl 1979 II 769).
-Heute: 30 000 Franken (Art. 1 der V vom 30. Nov. 2001 – SR 836.13).
-Heute: 5000 Franken (Art. 1 der V vom 30. Nov. 2001 – SR 836.13).
+Heute: 30 000 Franken (Art. 1 der V vom 26. Nov. 2003 – SR 836.13).
+Heute: 5000 Franken (Art. 1 der V vom 26. Nov. 2003 – SR 836.13).
 Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. April 1984
 (AS 1984 350 352; BBl 1983 IV 205).
 Ausdruck gemäss Ziff. I des BG vom 14. Dez. 1979 (AS 1980 276; BBl 1979 II 769).
@@ -263,16 +272,17 @@ im Sinne von Artikel 9. Sie beträgt für die ersten beiden Kinder im Talgebiet
 80 Franken und im Berggebiet 100 Franken, für das dritte und jedes weitere Kind im
 Talgebiet 90 Franken und im Berggebiet 110 Franken im Monat.26 Für die Abstufung ist die Zahl der Kinder massgebend, für die der Kleinbauer Anspruch auf Kinderzulagen hat.
 2 Der Bundesrat passt die Ansätze der Kinderzulagen periodisch der wirtschaftlichen
+
 Entwicklung sowie der Entwicklung der Ansätze nach den kantonalen Gesetzen über
 Familienzulagen an.
-
 Art. 8
 
 Verrechnung
 
 Die Familienzulagen für Kleinbauern können mit den Beiträgen, die diese gemäss
 Bundesgesetz über die Alters- und Hinterlassenenversicherung27 (im folgenden
-AHVG genannt) sowie gemäss Artikel 18 dieses Gesetzes schulden, verrechnet werden.
+AHVG genannt) sowie gemäss Artikel 18 dieses Gesetzes schulden, verrechnet
+werden.
 
 3. Gemeinsame Bestimmungen
 Art. 928
@@ -315,7 +325,7 @@ dem Inhaber der elterlichen Gewalt;
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. April 1984
 (AS 1984 350 352; BBl 1983 IV 205).
-Heute: 165 und 185 bzw. 170 und 190 Franken (Art. 2 der V vom 30. Nov. 2001 –
+Heute: 170 und 190 bzw. 175 und 195 Franken (Art. 2 der V vom 26. Nov. 2003 –
 SR 836.13).
 SR 831.10
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
@@ -332,6 +342,7 @@ c.
 der Person, die in überwiegendem Mass für den Unterhalt des Kindes aufkommt.
 
 5 Sind zwei im gleichen Haushalt lebende Ehegatten anspruchsberechtigt, so steht
+
 der Anspruch jedem Ehegatten zur Hälfte zu. Die Auszahlung erfolgt in der Regel
 gemeinsam.29
 6 ...30
@@ -345,7 +356,9 @@ Verbot des Doppelbezugs; Dauer des Anspruchs
 1 Niemand darf gleichzeitig Familienzulagen als landwirtschaftlicher Arbeitnehmer
 
 und als Kleinbauer beziehen.
-2 Hauptberufliche Kleinbauern, die zeitweise im Nebenberuf eine andere Erwerbstätigkeit ausüben, haben auch während dieser Zeit Anspruch auf Familienzulagen,
+2 Hauptberufliche Kleinbauern, die zeitweise im Nebenberuf eine andere Erwerbs-
+
+tätigkeit ausüben, haben auch während dieser Zeit Anspruch auf Familienzulagen,
 wenn sie nicht schon eine andere Familienzulage beziehen. Sind sie zeitweise als
 landwirtschaftliche Arbeitnehmer tätig, so können sie für diese Zeit zwischen den
 beiden Arten von Familienzulagen wählen.
@@ -354,22 +367,17 @@ beiden Arten von Familienzulagen wählen.
 landwirtschaftlichen Betrieb oder auf der Alp Anspruch auf Familienzulagen. Sie
 haben keinen Anspruch auf Kinderzulagen für ein Kind, für das sie gleichzeitig
 andere Familienzulagen beziehen.
-Art. 11–1232
+4 Während des Mutterschaftsurlaubs nach Artikel 329f des Obligationenrechts32
+besteht weiterhin Anspruch auf die Familienzulagen.33
 
-II. Die Organisation
-Art. 13
-
-Aufgaben der Ausgleichskassen
-
-Die Festsetzung und die Ausrichtung der Familienzulagen sowie die Erhebung des
-Arbeitgeberbeitrages gemäss Artikel 18 obliegen den kantonalen Ausgleichskassen
-im Sinne von Artikel 61 AHVG33 (im folgenden Ausgleichskassen genannt).
+Art. 11–1234
 
 29
 30
 31
 32
 33
+34
 
 6
 
@@ -378,29 +386,39 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. April 1984
 Aufgehoben durch Ziff. I des BG vom 16. Dez. 1983 (AS 1984 350; BBl 1983 IV 205).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
 (AS 1980 276 279; BBl 1979 II 769).
+SR 220
+Eingefügt durch Anhang Ziff. 4 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
+(AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
 Aufgehoben durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
-SR 831.10
 
 In der Landwirtschaft – BG
 
-Art. 14
-
 836.1
+
+II. Die Organisation
+Art. 13
+
+Aufgaben der Ausgleichskassen
+
+Die Festsetzung und die Ausrichtung der Familienzulagen sowie die Erhebung des
+Arbeitgeberbeitrages gemäss Artikel 18 obliegen den kantonalen Ausgleichskassen
+im Sinne von Artikel 61 AHVG35 (im folgenden Ausgleichskassen genannt).
+Art. 14
 
 Geltendmachung des Anspruchs; Ausrichtung der Familienzulagen
 
 1 Der Anspruch auf Familienzulagen ist bei der zuständigen Ausgleichskasse geltend
 
 zu machen.
-2 In Abweichung von Artikel 19 Absatz 1 ATSG34 sind die Familienzulagen den
+2 In Abweichung von Artikel 19 Absatz 1 ATSG36 sind die Familienzulagen den
 
 hauptberuflichen Kleinbauern vierteljährlich, den nebenberuflichen Kleinbauern und
-den Älplern am Ende des Jahres auszurichten.35
+den Älplern am Ende des Jahres auszurichten.37
 3 Werden die Familienzulagen nicht für die Bedürfnisse der Personen verwendet, für
 
 welche sie bestimmt sind, so können diese oder deren gesetzliche Vertreter verlangen, dass ihnen die Familienzulagen in Abweichung von Artikel 20 Absatz 1 ATSG
-auch ohne Fürsorgeabhängigkeit ausgerichtet werden.36
+auch ohne Fürsorgeabhängigkeit ausgerichtet werden.38
 Art. 15
 
 Zahlungs- und Abrechnungsverkehr
@@ -409,27 +427,17 @@ Zahlungs- und Abrechnungsverkehr
 
 geber und über die ausgerichteten Familienzulagen je eine besondere Rechnung zu
 führen und darüber mit der Zentralen Ausgleichsstelle der Alters- und Hinterlassenenversicherung abzurechnen.
-2 Für den Zahlungs- und Abrechnungsverkehr sind die Bestimmungen des AHVG37
-
+2 Für den Zahlungs- und Abrechnungsverkehr sind die Bestimmungen des AHVG39
 sinngemäss anwendbar.
+
 Art. 16
 
 Kassenrevision und Arbeitgeberkontrolle
 
 Die Kassenrevisionen sowie allfällige Arbeitgeberkontrollen gemäss Artikel 68
-AHVG38 haben sich auch auf die Durchführung dieses Gesetzes zu erstrecken.
-Art. 1739
+AHVG40 haben sich auch auf die Durchführung dieses Gesetzes zu erstrecken.
+Art. 1741
 
-III. Die Finanzierung
-Art. 18
-
-Familienzulagen für landwirtschaftliche Arbeitnehmer
-
-1 Die Arbeitgeber in der Landwirtschaft haben einen Beitrag von 2 Prozent der im
-
-landwirtschaftlichen Betrieb ausgerichteten Bar- und Naturallöhne zu leisten, soweit
-diese der Beitragspflicht nach AHVG40 unterliegen.41
-34
 35
 36
 37
@@ -438,6 +446,7 @@ diese der Beitragspflicht nach AHVG40 unterliegen.41
 40
 41
 
+SR 831.10
 SR 830.1
 Fassung gemäss Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
@@ -447,9 +456,6 @@ SR 831.10
 SR 831.10
 Aufgehoben durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
-SR 831.10
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
-(AS 1980 276 279; BBl 1979 II 769).
 
 7
 
@@ -457,15 +463,27 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
 
 Familienzulagen
 
-2 Die Verwaltungskostenbeiträge gemäss Artikel 69 AHVG sind auch auf den Beiträgen der Arbeitgeber gemäss Absatz 1 zu erheben.
+III. Die Finanzierung
+Art. 18
+
+Familienzulagen für landwirtschaftliche Arbeitnehmer
+
+1 Die Arbeitgeber in der Landwirtschaft haben einen Beitrag von 2 Prozent der im
+
+landwirtschaftlichen Betrieb ausgerichteten Bar- und Naturallöhne zu leisten, soweit
+diese der Beitragspflicht nach AHVG42 unterliegen.43
+2 Die Verwaltungskostenbeiträge gemäss Artikel 69 AHVG sind auch auf den Bei-
+
+trägen der Arbeitgeber gemäss Absatz 1 zu erheben.
 3 Auf die Nachzahlung geschuldeter Beiträge finden die Bestimmungen des AHVG
 
-mit ihren jeweiligen Abweichungen zum ATSG42 Anwendung.43
-4 Die durch die Beiträge der Arbeitgeber nicht gedeckten Aufwendungen mit Einschluss der Verwaltungskosten, die den Ausgleichskassen aus der Ausrichtung der
-Familienzulagen entstehen, gehen zu zwei Dritteln zu Lasten des Bundes und zu
-einem Drittel zu Lasten der Kantone. Diese können die Gemeinden zur Beitragsleistung heranziehen.44
+mit ihren jeweiligen Abweichungen zum ATSG44 Anwendung.45
+4 Die durch die Beiträge der Arbeitgeber nicht gedeckten Aufwendungen mit Ein-
 
-Art. 1945
+schluss der Verwaltungskosten, die den Ausgleichskassen aus der Ausrichtung der
+Familienzulagen entstehen, gehen zu zwei Dritteln zu Lasten des Bundes und zu
+einem Drittel zu Lasten der Kantone. Diese können die Gemeinden zur Beitragsleistung heranziehen.46
+Art. 1947
 
 Familienzulagen für Kleinbauern
 
@@ -481,33 +499,27 @@ Arbeitnehmer und Kleinbauern
 1 Zur Bildung einer Rückstellung für die Familienzulagen an landwirtschaftliche
 
 Arbeitnehmer und Kleinbauern wird ein Drittel des Fonds gemäss Artikel 1 Absatz 1
-Buchstabe c des Bundesbeschlusses vom 24. März 194746 über die Errichtung von
+Buchstabe c des Bundesbeschlusses vom 24. März 194748 über die Errichtung von
 besonderen Fonds aus den Einnahmen der zentralen Ausgleichsfonds der Lohn- und
 Verdienstersatzordnung ausgeschieden.
 2 Die Rückstellung wird durch eine jährliche Einlage geäufnet, die durch den Bun-
 
 desrat festgesetzt wird, mindestens aber 4 Prozent des Bestandes am Jahresanfang
-beträgt.47
-3 Die jährliche Einlage ist zur Herabsetzung der kantonalen Beiträge gemäss Artikel 21 zu verwenden.
-
-Art. 21
-
-Beiträge der Kantone
-
-1 Die Beiträge der einzelnen Kantone werden nach Massgabe der im Kanton aus-
-
-bezahlten Familienzulagen berechnet; sie sind in Berücksichtigung der finanziellen
-Leistungsfähigkeit des Kantons sowie der Anzahl der im Kanton gelegenen Landwirtschaftsbetriebe herabzusetzen.
-2 Der Bundesrat ordnet nach Anhörung der Kantone die Einzelheiten.
+beträgt.49
 42
 43
 44
 45
 46
 47
+48
+49
 
 8
 
+SR 831.10
+Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
+(AS 1980 276 279; BBl 1979 II 769).
 SR 830.1
 Fassung gemäss Anhang Ziff. 4 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
@@ -521,53 +533,91 @@ In der Landwirtschaft – BG
 
 836.1
 
+3 Die jährliche Einlage ist zur Herabsetzung der kantonalen Beiträge gemäss Arti-
+
+kel 21 zu verwenden.
+Art. 21
+
+Beiträge der Kantone
+
+1 Die Beiträge der einzelnen Kantone werden nach Massgabe der im Kanton aus-
+
+bezahlten Familienzulagen berechnet; sie sind in Berücksichtigung der finanziellen
+Leistungsfähigkeit des Kantons sowie der Anzahl der im Kanton gelegenen Landwirtschaftsbetriebe herabzusetzen.
+2 Der Bundesrat ordnet nach Anhörung der Kantone die Einzelheiten.
+
 IV. Rechtspflege und Strafbestimmungen
-Art. 2248
+Art. 2250
 
 Besonderheiten der Rechtspflege
 
-1 Über Beschwerden entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG49
+1 Über Beschwerden entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG51
 
 das Versicherungsgericht am Ort der Ausgleichskasse.
-2 Über
+2 Über Beschwerden von Personen im Ausland entscheidet in Abweichung von Arti-
 
-Beschwerden von Personen im Ausland entscheidet in Abweichung von
-Artikel 58 Absatz 2 ATSG die Eidgenössische Rekurskommission der Alters-, Hinterlassenen- und Invalidenversicherung für die im Ausland wohnenden Personen.
-Der Bundesrat kann die Zuständigkeit abweichend ordnen. Artikel 85bis Absatz 3
-und Artikel 86 AHVG50 gelten sinngemäss.
+kel 58 Absatz 2 ATSG die Eidgenössische Rekurskommission der Alters-, Hinterlassenen- und Invalidenversicherung für die im Ausland wohnenden Personen. Der
+Bundesrat kann die Zuständigkeit abweichend ordnen. Artikel 85bis Absatz 3 und
+Artikel 86 AHVG52 gelten sinngemäss.
 Art. 23
 
 Strafbestimmungen
 
-Die Artikel 87–91 AHVG51 finden Anwendung auf Personen, die in einer in diesen
+Die Artikel 87–91 AHVG53 finden Anwendung auf Personen, die in einer in diesen
 Bestimmungen umschriebenen Weise die Vorschriften dieses Gesetzes verletzen.
 
-V.52 Verhältnis zum europäischen Recht
-Art. 23a53
-Für die in Artikel 2 der Verordnung Nr. 1408/7154 bezeichneten Personen und in
-Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
-im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
-a.
-
-48
-49
 50
 51
 52
-
 53
-
-54
-
-55
-
-das Abkommen vom 21. Juni 199955 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren
 
 Fassung gemäss Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
 SR 831.10
 SR 831.10
+
+9
+
+836.1
+
+Familienzulagen
+
+V.54 Verhältnis zum europäischen Recht
+Art. 23a55
+Für die in Artikel 2 der Verordnung Nr. 1408/7156 bezeichneten Personen und in
+Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
+im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
+
+54
+
+55
+
+56
+
+57
+58
+
+59
+
+60
+61
+
+10
+
+a.
+
+das Abkommen vom 21. Juni 199957 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren
+Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die
+Verordnungen Nr. 1408/71 und Nr. 574/7258 in ihrer angepassten Fassung59;
+
+b.
+
+das Abkommen vom 21. Juni 200160 zur Änderung des Übereinkommens
+zur Errichtung der Europäischen Freihandelsassoziation, sein Anhang O und
+Anlage 2 zu Anhang O sowie die Verordnungen Nr. 1408/71 und Nr. 574/72
+in ihrer angepassten Fassung61.
+
 Eingefügt durch Ziff. I 11 des BG vom 8. Okt. 1999 zum Abk. zwischen der
 Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
 andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722;
@@ -582,24 +632,26 @@ durch Verordnung [EG] Nr. 118/97 des Rates vom 2. Dezember 1996, ABl Nr. L 28 vo
 30. Januar 1997, S. 1); zuletzt geändert durch die Verordnung (EG) Nr. 307/1999 des
 Rates vom 8. Februar 1999 (ABl Nr. L 38 vom 12. Februar 1999, S. 1).
 SR 0.142.112.681
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
+Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
+kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dezember 1996,
+ABl Nr. L 28 vom 30. Januar 1997, S. 1); zuletzt geändert durch Verordnung (EG)
+Nr. 307/1999 des Rates vom 8. Februar 1999, ABl Nr. L 38 vom 12. Februar 1999, S. 1.
+SR 0.831.109.268.1/.11. SR 0.831.109.268.11 ist in der AS noch nicht veröffentlicht.
+Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG)
+Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG) des Rates
+Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherung,
+3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG
+publizierte Fassung.
+SR 0.632.31; BBl 2001 5028
+SR 0.831.106.1/.11; in der AS noch nicht veröffentlicht.
 
-9
+In der Landwirtschaft – BG
 
 836.1
 
-Familienzulagen
-
-Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die
-Verordnungen Nr. 1408/71 und Nr. 574/7256 in ihrer angepassten Fassung57;
-b.
-
-das Abkommen vom 21. Juni 200158 zur Änderung des Übereinkommens
-zur Errichtung der Europäischen Freihandelsassoziation, sein Anhang O und
-Anlage 2 zu Anhang O sowie die Verordnungen Nr. 1408/71 und Nr. 574/72
-in ihrer angepassten Fassung59.
-
-VI.60 Ausführungs- und Schlussbestimmungen61
-Art. 2462
+VI.62 Ausführungs- und Schlussbestimmungen63
+Art. 2464
 
 Verhältnis zum kantonalen Recht
 
@@ -620,49 +672,12 @@ bäuerliche Existenzverbesserung der Bezugsberechtigten ausgerichtet sind.
 betreffenden Kanton als nicht anwendbar erklären, sofern die landwirtschaftlichen
 Arbeitnehmer und Kleinbauern auf Grund der kantonalen Vorschriften im Genusse
 von Familienzulagen in der Mindesthöhe dieses Gesetzes stehen.
+Art. 2565
 
-56
+Anwendbarkeit des AHVG66
 
-57
-
-58
-59
-60
-61
-
-62
-
-10
-
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
-kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dezember 1996,
-ABl Nr. L 28 vom 30. Januar 1997, S. 1); zuletzt geändert durch Verordnung (EG)
-Nr. 307/1999 des Rates vom 8. Februar 1999, ABl Nr. L 38 vom 12. Februar 1999, S. 1.
-SR 0.831.109.268.1/.11
-Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG)
-Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG) des Rates
-Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherung,
-3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG
-publizierte Fassung.
-SR 0.632.31; BBl 2001 5028
-SR 0.831.106.1/.11
-Ursprünglich V. Abschn.
-Fassung gemäss Ziff. I 10 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
-die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
-in Kraft seit 1. Juni 2002 (AS 2002 685 700; BBl 2001 4963).
-Fassung gemäss Ziff. I des BG vom 16. März 1962, in Kraft seit 1. Juli 1962
-(AS 1962 761 763; BBl 1961 II 461).
-
-In der Landwirtschaft – BG
-
-Art. 2563
-
-836.1
-
-Anwendbarkeit des AHVG64
-
-1 Soweit dieses Bundesgesetz und das ATSG65 den Vollzug nicht abschliessend regeln, finden die Bestimmungen des AHVG sinngemäss Anwendung.
+1 Soweit dieses Bundesgesetz und das ATSG67 den Vollzug nicht abschliessend
+regeln, finden die Bestimmungen des AHVG sinngemäss Anwendung.
 2 Für das Bearbeiten von Personendaten gilt sinngemäss Artikel 49a AHVG, für die
 
 Datenbekanntgabe gilt Artikel 50a AHVG mit den Abweichungen vom ATSG.
@@ -674,14 +689,26 @@ Art. 26
 Inkrafttreten und Vollzug
 
 1 Dieses Bundesgesetz tritt am 1. Januar 1953 in Kraft.
-2 Der Bundesrat wird mit dem Vollzug beauftragt; er erlässt die Ausführungsbestimmungen.
+2 Der
 
+Bundesrat wird mit dem Vollzug beauftragt; er erlässt die Ausführungsbestimmungen.
+
+62
 63
+
 64
 65
+66
+67
 
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS
-2002 3453 3471; BBl 2002 803).
+Ursprünglich V. Abschn.
+Fassung gemäss Ziff. I 10 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
+die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
+in Kraft seit 1. Juni 2002 (AS 2002 685 700; BBl 2001 4963).
+Fassung gemäss Ziff. I des BG vom 16. März 1962, in Kraft seit 1. Juli 1962
+(AS 1962 761 763; BBl 1961 II 461).
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453 3471; BBl 2002 803).
 SR 831.10
 SR 830.1
 
