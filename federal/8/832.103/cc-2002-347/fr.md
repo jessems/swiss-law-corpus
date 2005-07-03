@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Ordonnance du 3 juillet 2002 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF)"
 short: "OLAF"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20030101-fr-pdf-a.pdf"
+version: "2005-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20050704/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20050704-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,11 @@ de l’assurance-maladie obligatoire
 
 832.103
 
-du 3 juillet 2002 (Etat le 24 décembre 2002)
+du 3 juillet 2002 (Etat le 21 juin 2005)
 
 Le Conseil fédéral suisse,
-vu l’art. 55a, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie1,
+vu l’art. 55a, al. 1 et 4, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie1,2
 arrête:
-
 Art. 1
 
 Nombre limite de fournisseurs de prestations
@@ -37,7 +36,7 @@ Aménagement du régime par les cantons
 
 a.
 
-le nombre limite fixé à l’annexe 1 ne vaut pas pour une ou plusieurs catégories;
+le nombre limite fixé à l’art. 1 ne vaut pas pour une ou plusieurs catégories;
 
 b.
 
@@ -58,85 +57,124 @@ fixé à l’annexe 1 lorsque la couverture sanitaire est insuffisante dans cett
 RO 2002 2549
 1
 RS 832.10
+2
+Nouvelle teneur selon le ch. I de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+(RO 2005 2353).
 
 1
 
 832.103
-
-Art. 4
+Art. 3a3
 
 Assurance-maladie
+
+Expiration des admissions
+
+1 L’admission est caduque lorsque le fournisseur de prestations n’en fait pas usage
+
+dans un délai de six mois après sa délivrance en pratiquant à la charge de l’assurance
+obligatoire des soins.
+2 Les cantons peuvent prolonger le délai fixé à l’al. 1. de six mois au maximum.
+3 Si, dans des cas particuliers, le délai ne peut être respecté pour de justes motifs, en
+
+particulier en raison de maladie, de maternité ou de formation postgraduée, les cantons peuvent, sur demande, prolonger ce délai.
+Art. 4
 
 Obligation de communication
 
 Les cantons communiquent :
 a.
 
-à l’Office fédéral des assurances sociales les réglementations édictées conformément à l’art. 2;
+à l’Office fédéral de la santé publique4 les réglementations édictées conformément à l’art. 2;
 
 b.
 
 à l’organisation des assureurs, santé-suisse, régulièrement toutes les acceptations et tous les refus d’admission selon la présente ordonnance.
 
-Art. 5
+Art. 55
 
-Disposition transitoire
+Dispositions transitoires
 
-Les fournisseurs de prestations ayant présenté une demande d’autorisation de pratique d’après le droit cantonal avant la limitation de l’admission à pratiquer à la
-charge de l’assurance-maladie dans ce canton, ne tombent pas sous le coup de la
-présente ordonnance.
+1 Les fournisseurs de prestations ayant présenté une demande d’autorisation de pra-
+
+tiquer d’après le droit cantonal avant le 4 juillet 2002 ne tombent pas sous le coup de
+la présente ordonnance, s’ils ont pratiqué à la charge de l’assurance obligatoire des
+soins au plus tard jusqu’à l’expiration du délai selon l’art. 3a dès l’entrée en vigueur
+de la modification du 25 mai 2005. Une prolongation du délai en vertu de l’art. 3a,
+al. 3, est réservée.
+2 L’art. 3a s’applique également aux fournisseurs de prestations qui ont obtenu une
+
+admission avant l’entrée en vigueur de la modification du 25 mai 2005. Le délai
+commence à courir à l’entrée en vigueur de la modification du 25 mai 2005.
 Art. 6
 
-Entrée en vigueur
+Entrée en vigueur et durée de validité6
 
-La présente ordonnance entre en vigueur le 4 juillet 2002 et a effet jusqu’à l’entrée
+1 La présente ordonnance entre en vigueur le 4 juillet 2002 et a effet jusqu’à l’entrée
+
 en vigueur d’une réglementation en matière d’admission des fournisseurs de prestations à pratiquer à la charge de l’assurance-maladie obligatoire la remplaçant mais
 au plus jusqu’au 3 juillet 2005.
+2 La durée de validité est prolongée jusqu’au 3 juillet 2008 au plus tard.7
+3
+4
+5
+6
+7
 
 2
+
+Introduit par le ch. I de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+(RO 2005 2353).
+La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 3 de l'O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Nouvelle teneur selon le ch. I de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+(RO 2005 2353).
+Nouvelle teneur selon le ch. I de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+(RO 2005 2353).
+Introduit par le ch. I de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+(RO 2005 2353).
 
 832.103
 
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
 
-Annexe 12
-(art. 1 à 3)
+Annexe 18
 
 Nombre maximum de fournisseurs de prestations
 Population
-résidente en 1000
+résidente
+en 1000
 
-Médecine générale
+Allergologie et im- Médecine générale
+munologie clinique
 
 Anesthésiologie
-
-Chirurgie
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-1310.5
-408.3
-272.9
-629.3
+1360.0
+427.9
+283.6
+648.5
 
-1088
-335
-179
-574
+13
+7
+1
+5
 
-141
-52
-23
-66
+628
+211
+127
+290
 
-222
-93
-33
-96
+111
+51
+5
+55
 
 Espace Mittelland
 Berne
@@ -145,123 +183,111 @@ Jura
 Neuchâtel
 Soleure
 
-1665.7
-952.4
-237.3
-67.2
-166.3
-242.5
+1688.9
+958.6
+248.5
+67.9
+168.2
+245.7
 
-1192
-736
-123
-34
-103
-196
+5
+2
+2
+0
+1
+0
 
-97
-55
-17
-6
-12
-7
+839
+507
+98
+33
+75
+126
 
-256
-186
-21
-6
-20
-23
+75
+41
+22
+0
+10
+2
 
-Suisse du Nord-Ouest
+Suisse du Nord-Ouest 1012.5
+558.9
 Argovie
 Bâle-Campagne
+262.9
 Bâle-Ville
+190.7
 
-989.1
-541.3
-257.4
-190.4
+1
+1
+0
+0
 
-638
-281
-175
-182
+446
+222
+133
+91
 
-39
-24
-6
-9
-
-100
-42
-11
-47
+33
+25
+4
+4
 
 Zurich
 
-1222.9
+1271.0
 
-1059
+1
 
-60
+740
 
-173
+66
 
 Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
+Appenzell Rh.-Ext.
+Appenzell Rh.-I.
 Glaris
 Grisons
 St-Gall
 Schaffhouse
 Thurgovie
 
-1042.8
-53.3
-
-719
-40
-
-10
-1
-
-78
-2
-
-14.6
-
-6
-
-0
-
-2
-
+1060.4
+52.7
+14.7
 38.3
-187.7
-448.3
-73.0
-227.6
+191.2
+457.9
+74.2
+231.5
 
-27
-157
-292
-53
-144
+3
+0
+0
+0
+0
+3
+0
+0
 
-0
-2
-5
-0
-2
-
-0
-28
-33
+548
+32
 6
-7
+23
+111
+220
+45
+111
+
+19
+3
+0
+0
+10
+4
+0
+2
 
 Suisse centrale
 Lucerne
@@ -271,105 +297,100 @@ Schwyz
 Uri
 Zoug
 
-675.9
-345.4
-36.9
-32.2
-128.3
-34.5
-98.6
+695.7
+352.7
+38.4
+33.0
+133.7
+34.7
+103.2
 
-416
-213
-20
-25
-80
-23
-55
+0
+0
+0
+0
+0
+0
+0
+
+344
+175
+14
+22
+63
+14
+56
 
 24
-19
+18
 0
 0
 2
 0
-3
-
-39
-16
-0
-1
-10
-0
-12
+4
 
 Tessin
 
-303.2
+316.5
 
-238
+0
 
-23
+120
 
-42
+21
 
 Total Suisse
 
-7210.1
+7405.1
 
-5350
+23
 
-394
+3665
 
-910
+349
 
-2
+8
 
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 2002 (RO 2002 4234).
+Nouvelle teneur selon le ch. II de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+(RO 2005 2353).
 
 3
 
 832.103
 
 Assurance-maladie
+
+Angiologie
+
+Médecine du travail Chirurgie
 
 Dermatologie et
 vénéréologie
 
-Gynécologie et
-obstétrique
-
-Médecine interne
-générale
-
-Médecine
-interne spéc.
-endocrinologie
-
 Région lémanique
 Genève
 Valais
 Vaud
 
-87
-44
-7
-36
+8
+4
+0
+4
 
-222
-101
-28
-93
-
-652
-341
-79
-232
-
-41
-27
 2
-12
+1
+1
+0
+
+132
+52
+20
+60
+
+91
+43
+7
+41
 
 Espace Mittelland
 Berne
@@ -378,123 +399,113 @@ Jura
 Neuchâtel
 Soleure
 
-64
-41
+3
+2
+1
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+
+163
+112
+20
+6
+15
+10
+
+63
+39
 7
 2
-8
-6
-
-226
-150
-24
-6
-23
-23
-
-904
-657
-61
-15
-98
-73
-
-25
-12
+10
 5
-0
-5
-3
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-45
-12
-11
-22
-
-142
-53
-28
-61
-
-381
-113
-77
-191
-
-18
+7
 1
+0
+6
+
+7
 3
-14
+0
+4
+
+64
+36
+9
+19
+
+38
+12
+13
+13
 
 Zurich
 
-62
+13
 
-192
+1
 
-402
+130
 
-9
+72
 
 Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
 Glaris
 Grisons
 St-Gall
 Schaffhouse
 Thurgovie
 
-24
-0
-
-103
-5
-
-239
-7
-
 3
 0
-
+0
+0
+1
+2
+0
 0
 
 1
-
-4
-
+0
+0
+0
+0
+1
+0
 0
 
-2
+65
 3
-12
 3
+0
+22
+28
 4
-
 5
-17
-54
-7
-14
 
+27
+0
+0
+2
 6
-54
-111
-16
-41
-
-0
-1
+13
 2
-0
-0
+4
 
 Suisse centrale
 Lucerne
@@ -504,100 +515,96 @@ Schwyz
 Uri
 Zoug
 
-14
-10
-0
-0
-1
-0
-3
-
-59
-26
-3
 2
+2
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+
+32
 13
-1
-14
+0
+0
+11
+0
+8
 
-150
-78
-10
+20
+11
+0
+0
+3
+0
 6
-23
-6
-27
-
-1
-1
-0
-0
-0
-0
-0
 
 Tessin
 
-20
-
-44
-
-160
-
 4
+
+0
+
+31
+
+19
 
 Total Suisse
 
-316
+40
 
-988
+11
 
-2888
+617
 
-101
+330
 
 4
+
+832.103
 
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
 
-832.103
+Endocrinologiediabétologie
 
-Médecine interne
-spéc. maladies
-respiratoires
+Gastro-entérologie
 
-Neurochirurgie
-
-Neurologie
-
-Psychiatrie et
-psychothérapie
+Gynécologie et obs- Hématologie
+tétrique
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-51
-25
-12
-14
+33
+15
+3
+15
 
-18
-8
-2
-8
-
-58
-29
+52
+22
 9
-20
+21
 
-492
-287
-29
-176
+245
+107
+28
+110
+
+21
+12
+2
+7
 
 Espace Mittelland
 Berne
@@ -606,123 +613,111 @@ Jura
 Neuchâtel
 Soleure
 
-42
-29
-4
-2
-5
-2
-
 20
-12
-2
-1
+11
+4
 0
-5
+4
+1
 
 43
-27
-5
-1
-5
-5
-
-436
-317
-36
-8
-40
-35
-
-Suisse du Nord-Ouest
-Argovie
-Bâle-Campagne
-Bâle-Ville
-
-23
+22
+4
+2
 6
-8
 9
 
-4
-1
-1
-2
-
-33
-10
-4
+207
+131
+27
+7
+23
 19
 
-314
-82
-65
-167
+13
+9
+2
+0
+2
+0
+
+Suisse du Nord-Ouest 18
+2
+Argovie
+Bâle-Campagne
+3
+Bâle-Ville
+13
+
+32
+14
+5
+13
+
+143
+58
+32
+53
+
+7
+5
+0
+2
 
 Zurich
 
-30
+15
 
-13
+41
 
-42
+216
 
-441
+7
 
 Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
 Glaris
 Grisons
 St-Gall
 Schaffhouse
 Thurgovie
 
-20
-1
-
-7
+3
 0
-
-22
-2
-
-148
-10
-
 0
-
-0
-
-1
-
-0
-
-0
-7
-9
-2
-1
-
-0
-2
-4
 0
 1
-
+2
 0
-2
-14
-1
-2
+0
 
-2
 27
-61
-20
-28
+3
+0
+1
+4
+14
+2
+3
+
+106
+5
+1
+4
+15
+59
+8
+14
+
+3
+0
+0
+0
+0
+2
+1
+0
 
 Suisse centrale
 Lucerne
@@ -732,100 +727,313 @@ Schwyz
 Uri
 Zoug
 
-7
-5
-0
-0
-0
 1
 1
-
-2
-2
 0
 0
 0
 0
 0
 
-6
-4
-0
-0
-1
-0
-1
-
-73
-50
-2
-2
-4
-1
 14
+8
+0
+0
+4
+0
+2
+
+69
+33
+4
+2
+13
+1
+16
+
+2
+1
+0
+0
+1
+0
+0
 
 Tessin
 
-9
+8
+
+12
+
+48
 
 4
 
-11
-
-64
-
-182
-
-68
-
-215
-
-1968
-
 Total Suisse
+
+98
+
+221
+
+1034
+
+57
 
 5
 
 832.103
 
 Assurance-maladie
+
+Chirurgie cardiaque Infectiologie
+et vasculaire thoracique
+
+Médecine interne
+
+Soins intensifs
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+8
+5
+1
+2
+
+1
+0
+0
+1
+
+586
+285
+73
+228
+
+5
+0
+0
+5
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+2
+2
+0
+0
+0
+0
+
+5
+2
+1
+1
+1
+0
+
+534
+341
+52
+17
+61
+63
+
+2
+2
+0
+0
+0
+0
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+2
+2
+0
+0
+
+0
+0
+0
+0
+
+301
+103
+82
+116
+
+2
+2
+0
+0
+
+Zurich
+
+2
+
+3
+
+367
+
+4
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+0
+0
+0
+0
+0
+0
+0
+0
+
+2
+1
+0
+0
+0
+1
+0
+0
+
+225
+7
+5
+4
+61
+90
+16
+42
+
+2
+0
+0
+0
+1
+1
+0
+0
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+0
+0
+0
+0
+0
+0
+0
+
+1
+0
+0
+0
+0
+0
+1
+
+146
+78
+11
+5
+23
+6
+23
+
+0
+0
+0
+0
+0
+0
+0
+
+Tessin
+
+1
+
+2
+
+130
+
+0
+
+Total Suisse
+
+15
+
+14
+
+2289
+
+15
+
+6
+
+832.103
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
+Cardiologie
+
+Chirurgie maxillofaciale
+
+Pédiatrie
 
 Psychiatrie et
 psychothérapie
 d’enfants et
 d’adolescents
 
-Ophthalmologie
-
-Chirurgie
-orthopédique
-
-Otorhinolaryngologie
-
 Région lémanique
 Genève
 Valais
 Vaud
 
-81
-36
-7
-38
-
-158
-74
-15
-69
-
-128
-63
-19
-46
-
-81
-39
+109
+47
 11
-31
+51
+
+10
+5
+1
+4
+
+220
+100
+26
+94
+
+84
+32
+5
+47
 
 Espace Mittelland
 Berne
@@ -834,123 +1042,113 @@ Jura
 Neuchâtel
 Soleure
 
-64
-42
-2
-4
+74
+46
 9
+4
+8
 7
 
-137
-79
-11
-5
-16
-26
+4
+2
+1
+0
+1
+0
 
-143
-94
-19
-3
-12
-15
-
-79
-48
+156
+81
+17
 8
+26
+24
+
+60
+36
+6
 3
-10
-10
+7
+8
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-54
-11
-15
-28
-
-83
-29
-22
-32
-
-56
-18
+33
+16
+5
 12
-26
 
-36
-12
+8
+3
+1
 4
-20
+
+108
+45
+33
+30
+
+58
+14
+18
+26
 
 Zurich
 
-57
+73
 
-115
+11
 
-84
+153
 
-55
+72
 
 Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
 Glaris
 Grisons
 St-Gall
 Schaffhouse
 Thurgovie
 
-33
+23
 1
+0
+0
+4
+14
+0
+4
 
-62
+6
+0
+0
+0
+0
+5
+1
+0
+
+79
 3
-
-56
-1
-
-38
 0
+2
+13
+43
+6
+12
 
+36
+3
 0
-
-1
-
-0
-
-0
-
 1
 5
 18
-3
-5
-
 2
-13
-33
-4
-6
-
-2
-8
-36
-5
-4
-
-1
-6
-23
-4
-4
+7
 
 Suisse centrale
 Lucerne
@@ -960,98 +1158,98 @@ Schwyz
 Uri
 Zoug
 
-13
-9
-0
-0
-1
-0
-3
-
-47
-27
-2
-1
-5
-2
-10
-
-25
-10
-1
-0
+17
 8
-0
-6
-
-20
-9
 1
 0
 4
+0
+4
+
+4
+3
+0
+0
 1
-5
+0
+0
+
+52
+19
+3
+1
+12
+4
+13
+
+15
+10
+0
+0
+2
+0
+3
 
 Tessin
 
-1
+15
 
-20
+2
 
-22
+40
 
-14
-
-303
-
-622
-
-514
-
-323
+5
 
 Total Suisse
 
-6
+344
+
+45
+
+808
+
+330
+
+7
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
-Pédiatrie
+Chirurgie
+pédiatrique
 
-Radiologie et
-médecine nucléaire
+Pharmacologie clini- Génétique
+que et
+médicale
+toxicologie
 
-Médecine tropicale
-
-Urologie
+Oncologie médicale
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-222
-116
-24
-82
+5
+3
+1
+1
 
-104
-56
-25
-23
-
-4
 1
 0
-3
+0
+1
 
-39
-16
+1
+0
+0
+1
+
+22
 8
-15
+3
+11
 
 Espace Mittelland
 Berne
@@ -1060,350 +1258,1401 @@ Jura
 Neuchâtel
 Soleure
 
-167
-101
-18
+5
+5
+0
+0
+0
+0
+
+1
+1
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+
+28
+20
+2
+1
+1
+4
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+4
+2
+1
+1
+
+0
+0
+0
+0
+
+0
+0
+0
+0
+
+14
 7
-22
+3
+4
+
+Zurich
+
+3
+
+0
+
+1
+
+26
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+1
+0
+0
+0
+0
+1
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+0
+
+16
+0
+1
+1
+1
+12
+1
+0
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+1
+1
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+
+2
+1
+0
+0
+1
+0
+0
+
+Tessin
+
+1
+
+0
+
+0
+
+11
+
+Total Suisse
+
+20
+
+2
+
+2
+
+119
+
+8
+
+832.103
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
+Néphrologie
+
+Neurochirurgie
+
+Neurologie
+
+Médecine nucléaire
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+8
+2
+3
+3
+
+18
+8
+2
+8
+
+44
+17
+6
+21
+
+2
+0
+0
+2
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+4
+2
+0
+0
+1
+1
+
+15
+11
+4
+0
+0
+0
+
+37
+21
+5
+1
+5
+5
+
+2
+2
+0
+0
+0
+0
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+2
+1
+1
+0
+
+4
+2
+1
+1
+
+32
+12
+5
+15
+
+0
+0
+0
+0
+
+Zurich
+
+11
+
+12
+
+51
+
+3
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+7
+0
+0
+0
+4
+3
+0
+0
+
+8
+0
+0
+0
+2
+5
+0
+1
+
+29
+2
+0
+0
+5
+17
+1
+4
+
+2
+0
+0
+0
+1
+1
+0
+0
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+1
+1
+0
+0
+0
+0
+0
+
+4
+3
+0
+0
+0
+0
+1
+
+11
+8
+1
+0
+1
+0
+1
+
+1
+1
+0
+0
+0
+0
+0
+
+Tessin
+
+1
+
+4
+
+11
+
+1
+
+Total Suisse
+
+34
+
+65
+
+215
+
+11
+
+9
+
+832.103
+
+Assurance-maladie
+
+Ophtalmologie
+
+Chirurgie
+orthopédique et
+traumatologie de
+l’appareil
+locomoteur
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+153
+60
+15
+78
+
+112
+46
+15
+51
+
+74
+31
+11
+32
+
+4
+3
+1
+0
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+124
+72
+14
+5
+19
+14
+
+124
+73
+21
+3
+16
+11
+
+83
+52
+11
+4
+8
+8
+
+10
+10
+0
+0
+0
+0
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+77
+27
+24
+26
+
+51
+21
+11
 19
 
-84
-58
-9
-6
+40
+16
+5
+19
+
+4
+1
+1
+2
+
+Zurich
+
+146
+
+85
+
+57
+
+5
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+66
+4
+1
+2
+14
+34
 4
 7
 
+58
+0
+1
+2
+11
+30
+6
+8
+
+39
+0
+0
+2
+6
+23
+3
+5
+
+2
+0
+0
+0
+0
+1
+0
+1
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+54
+29
+3
+1
+9
+3
+9
+
+28
+11
+1
+0
+8
+0
+8
+
+25
+12
+1
+0
+4
+1
+7
+
+0
+0
+0
+0
+0
+0
+0
+
+Tessin
+
+23
+
+23
+
+12
+
+1
+
+Total Suisse
+
+643
+
+481
+
+330
+
+26
+
+10
+
+Oto-rhinolaryngologie
+
+Pathologie
+
+832.103
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
+Médecine
+pharmaceutique
+
+Médecine physique Chirurgie plastique, Pneumologie
+et réadaptation
+reconstructive et
+esthétique
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+0
+0
+0
+0
+
+20
+7
+6
+7
+
+46
+20
+3
+23
+
+52
+18
+12
+22
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+2
+2
+0
+0
+0
+0
+
+7
+6
+0
+1
+0
+0
+
+16
+10
+1
+1
+2
+2
+
+36
+22
+5
+2
+4
+3
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+1
+0
+0
+1
+
+12
+6
+1
+5
+
+13
+5
+3
+5
+
+21
 9
 7
+5
+
+Zurich
+
+1
+
+10
+
+19
+
+26
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+0
+0
+0
+0
+0
+0
+0
+0
+
+8
+0
+0
+0
+1
+4
+0
+3
+
+7
+0
+0
+0
+2
+4
+1
+0
+
+17
+0
+0
+0
+5
+10
+1
+1
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+0
+0
+0
+0
+0
+0
+0
+
+2
+2
+0
+0
+0
+0
+0
+
+5
+3
+0
+0
+0
+0
+2
+
+8
+5
+0
+0
+0
+1
+2
+
+Tessin
+
+0
+
+4
+
+5
+
+9
+
+Total Suisse
+
+4
+
+63
+
+111
+
+169
+
+11
+
+832.103
+
+Assurance-maladie
+
+Médecins praticiens Prévention et santé
+publique
+
+Psychiatrie et psychothérapie
+
+Radiologie
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+317
+116
+48
+153
+
+3
+0
+1
+2
+
+534
+278
+32
+224
+
+80
+38
+18
+24
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+204
+108
+29
+7
+32
+28
+
+4
+3
 1
 0
 0
+0
+
+421
+293
+39
+9
+41
+39
+
+39
+22
+7
+2
+4
+4
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+104
+45
+27
+32
+
+0
+0
+0
+0
+
+319
+83
+79
+157
+
+13
+7
 1
+5
+
+Zurich
+
+226
+
+2
+
+487
+
+29
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+128
+3
+1
+4
+27
+62
+6
+25
+
+0
+0
+0
+0
+0
+0
+0
+0
+
+170
+10
+0
+4
+33
+74
+19
+30
+
+18
+0
+0
+0
+2
+13
+1
+2
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+65
+31
+2
+5
+13
+4
+10
+
+0
+0
+0
+0
+0
+0
+0
+
+87
+50
+2
+2
+9
+1
+23
+
+9
+7
+0
+0
+1
+0
+1
+
+Tessin
+
+66
+
+2
+
+53
+
+7
+
+1110
+
+11
+
+2071
+
+195
+
+Total Suisse
+
+12
+
+832.103
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
+Radio-oncologie/
+radiothérapie
+
+Médecine légale
+
+Rhumatologie
+
+Médecine tropicale et médecine
+des voyages
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+3
+1
+0
+2
+
+0
+0
+0
+0
+
+56
+31
+10
+15
+
+2
+1
+0
+1
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+1
+0
+1
+0
+0
+0
+
+1
+0
+0
+0
+1
+0
+
+55
+30
+10
+1
+7
+7
+
+5
+4
+1
+0
+0
+0
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+1
+0
+1
+0
+
+0
+0
+0
+0
+
+46
+16
+8
+22
+
+4
+2
+0
+2
+
+Zurich
+
+2
+
+0
+
+74
+
+7
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+1
+0
+0
+0
+1
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+0
+
+36
+1
+0
+1
+7
+18
+4
+5
+
+3
+0
+0
+0
+0
+3
+0
+0
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+0
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+
+19
+9
+1
+2
+1
+2
+4
+
+0
+0
+0
+0
+0
+0
+0
+
+Tessin
+
+0
+
+0
+
+17
+
+0
+
+Total Suisse
+
+8
+
+1
+
+303
+
+21
+
+13
+
+832.103
+
+Assurance-maladie
+
+Urologie
+
+Dentistes
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+44
+18
+7
+19
+
+776
+293
+128
+355
+
+73
+31
+10
+32
+
+543
+172
+113
+258
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
 
 34
 23
 4
 1
-2
 4
-
-Suisse du Nord-Ouest 114
-Argovie
-39
-Bâle-Campagne
-31
-Bâle-Ville
-44
-
-23
-2
-1
-20
-
-3
-1
-0
 2
 
-14
-5
-2
-7
-
-Zurich
-
-149
-
-36
-
-7
-
-32
-
-Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
-Glaris
-Grisons
-St-Gall
-Schaffhouse
-Thurgovie
-
-77
-3
-
-19
-0
-
-4
-0
-
-15
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-13
-42
-5
-12
-
-0
-3
-13
-1
-2
-
-0
-0
-3
-1
-0
-
-0
-2
-9
-2
-2
-
-Suisse centrale
-Lucerne
-Nidwald
-Obwald
-Schwyz
-Uri
-Zoug
-
-47
-21
-2
-1
-8
-3
-12
-
-9
-6
-0
-0
-1
-0
-2
-
-1
-1
-0
-0
-0
-0
-0
-
-6
-3
-1
-0
-0
-0
-2
-
-Tessin
-
-38
-
-10
-
-1
-
-8
-
-Total Suisse
-
-814
-
-285
-
-29
-
-148
-
-7
-
-832.103
-
-Assurance-maladie
-
-Médecine physique Médecine interne
-et rhumatologie
-spéc. maladies
-cardiovasculaires
-
-Médecine interne
-spéc. hématologie
-
-Médecine
-interne spéc.
-maladies du
-tube digestif
-
-Région lémanique
-Genève
-Valais
-Vaud
-
-104
-55
-20
-29
-
-108
-60
-12
-36
-
-30
-17
-6
-7
-
-56
-30
-9
-17
-
-Espace Mittelland
-Berne
-Fribourg
-Jura
-Neuchâtel
-Soleure
-
-82
-51
-12
-3
-8
-8
+893
+568
+106
+18
+88
+113
 
 73
-48
-8
+45
+10
+1
+12
 5
-6
-6
 
-46
-40
-1
-2
-2
-1
-
-49
+357
+184
+67
+20
+57
 29
-3
-3
-5
-9
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-47
-23
-10
-14
-
-30
-10
-6
-14
-
-14
+16
 8
 3
-3
+5
 
-32
+507
+229
+131
+147
+
+27
+12
+5
 10
-7
-15
+
+222
+112
+37
+73
 
 Zurich
 
-77
+29
 
-56
+765
 
-33
+40
 
-39
+226
 
 Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
+Appenzell Rh.- Ext.
+Appenzell Rh.-I.
 Glaris
 Grisons
 St-Gall
 Schaffhouse
 Thurgovie
 
-38
-1
-
-24
-1
-
-15
-0
-
-24
-2
-
-0
-
-0
-
-1
-
-0
-
-0
-9
 17
-5
-6
-
 0
-6
-14
+0
 0
 3
+10
+2
+2
 
+455
+31
+4
+14
+93
+194
+38
+81
+
+26
+1
+0
+0
+7
+10
+4
+4
+
+133
+5
 1
 2
-7
-4
-0
-
-0
-5
-11
-3
-3
+38
+49
+14
+24
 
 Suisse centrale
 Lucerne
@@ -1413,97 +2662,101 @@ Schwyz
 Uri
 Zoug
 
-18
-10
-1
-1
-1
-2
-3
-
-19
-10
-1
-0
-4
-0
-4
-
-4
-3
-0
-0
-1
-0
-0
-
-15
 8
-0
-0
-5
+3
+1
+1
+1
 0
 2
+
+334
+176
+18
+14
+62
+11
+53
+
+23
+15
+1
+0
+3
+0
+4
+
+69
+36
+2
+2
+12
+3
+14
 
 Tessin
 
-12
+7
 
-6
+190
 
-4
+7
 
-13
+174
+
+155
+
+3920
+
+269
+
+1724
 
 Total Suisse
 
-378
-
-316
-
-146
-
-228
-
-8
-
-832.103
-
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
-
-Dentistes
+14
 
 Chiropraticiens
 
 Pharmaciens
 
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
 Laboratoires
+
+Physiothérapeutes
+
+Infirmiers et infirmières
+
+832.103
+
+Sages-femmes
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-751
-288
-122
-341
-
-69
+61
+22
+7
 32
-9
-28
 
-539
-179
-109
-251
+1128
+452
+162
+514
 
-60
-21
-6
-33
+302
+136
+51
+115
+
+167
+62
+36
+69
 
 Espace Mittelland
 Berne
@@ -1512,123 +2765,113 @@ Jura
 Neuchâtel
 Soleure
 
-857
-539
-93
-17
-86
-122
-
-64
-41
-9
-1
-9
-4
-
-422
-186
-73
-18
-57
-88
-
-46
-24
+45
+21
 7
 1
-11
-3
+12
+4
+
+1065
+669
+119
+29
+117
+131
+
+318
+122
+80
+18
+73
+25
+
+341
+238
+38
+7
+26
+32
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-495
-212
-123
-160
-
-22
-9
-4
-9
-
-219
-114
-36
-69
-
-20
+21
 6
 3
-11
+12
+
+810
+295
+286
+229
+
+114
+62
+35
+17
+
+129
+68
+39
+22
 
 Zurich
 
-696
+27
 
-33
+787
 
-232
+142
 
-24
+170
 
 Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
 Glaris
 Grisons
 St-Gall
 Schaffhouse
 Thurgovie
 
-400
-22
-
-22
-0
-
-134
-5
-
 16
 0
-
-6
-
 0
-
-1
-
-0
-
-14
-84
-172
-32
-70
-
-0
-6
-8
-4
-4
-
-3
-37
-49
-14
-25
-
 0
 5
 7
 1
 3
+
+620
+26
+8
+26
+150
+219
+67
+124
+
+148
+7
+0
+2
+32
+44
+12
+51
+
+177
+8
+5
+4
+52
+73
+7
+28
 
 Suisse centrale
 Lucerne
@@ -1638,287 +2881,68 @@ Schwyz
 Uri
 Zoug
 
-320
-169
-17
-14
-61
-9
-50
-
-21
-14
+5
+2
+0
+0
 1
 0
 2
-0
-4
 
-69
-37
+383
+198
+25
+25
+57
+12
+66
+
+32
+20
+1
+1
+7
+1
 2
-2
-11
+
+94
+43
 3
-14
-
-4
-2
-0
-0
-1
-0
-1
+7
+16
+9
+16
 
 Tessin
 
-177
+14
 
-7
+277
 
-176
+201
 
-13
+42
 
 Total Suisse
 
-3696
+189
 
-238
+5070
 
-1791
+1257
 
-183
+1120
 
-9
+15
 
 832.103
 
 Assurance-maladie
 
-Physiothérapeutes
-
-Infirmiers et
-infirmières
-
-Sages-femmes
-
 Ergothérapeutes
 
-Région lémanique
-Genève
-Valais
-Vaud
-
-1056
-435
-144
-477
-
-258
-123
-40
-95
-
-137
-57
-25
-55
-
-78
-18
-11
-49
-
-Espace Mittelland
-Berne
-Fribourg
-Jura
-Neuchâtel
-Soleure
-
-949
-585
-102
-30
-102
-130
-
-262
-79
-65
-18
-56
-44
-
-330
-217
-26
-7
-21
-59
-
-91
-70
-9
-2
-6
-4
-
-Suisse du Nord-Ouest
-Argovie
-Bâle-Campagne
-Bâle-Ville
-
-811
-269
-246
-296
-
-67
-47
-20
-0
-
-133
-59
-38
-36
-
-62
-30
-14
-18
-
-Zurich
-
-670
-
-89
-
-149
-
-114
-
-Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
-Glaris
-Grisons
-St-Gall
-Schaffhouse
-Thurgovie
-
-532
-21
-
-105
-5
-
-161
-7
-
-79
-4
-
-6
-
-0
-
-5
-
-1
-
-24
-132
-195
-62
-92
-
-2
-25
-31
-9
-33
-
-4
-45
-69
-8
-23
-
-4
-13
-32
-7
-18
-
-Suisse centrale
-Lucerne
-Nidwald
-Obwald
-Schwyz
-Uri
-Zoug
-
-358
-186
-23
-23
-50
-11
-65
-
-19
-15
-0
-0
-2
-1
-1
-
-92
-40
-4
-7
-16
-9
-16
-
-36
-18
-1
-2
-11
-1
-3
-
-Tessin
-
-233
-
-173
-
-40
-
-30
-
-Total Suisse
-
-4609
-
-973
-
-1042
-
-490
-
-10
-
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Organisations
+d’ergothérapie
 
 Logopédistes
 
@@ -1926,6 +2950,211 @@ Organisations de
 soins et d’aide à
 domicile (Spitex)
 
+Région lémanique
+Genève
+Valais
+Vaud
+
+67
+13
+13
+41
+
+33
+9
+3
+21
+
+125
+48
+24
+53
+
+82
+8
+9
+65
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+86
+62
+10
+2
+7
+5
+
+25
+11
+3
+0
+5
+6
+
+126
+55
+17
+15
+35
+4
+
+250
+149
+23
+3
+24
+51
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+65
+37
+13
+15
+
+12
+5
+4
+3
+
+52
+20
+10
+22
+
+159
+102
+32
+25
+
+Zurich
+
+106
+
+38
+
+46
+
+161
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+78
+4
+1
+5
+10
+30
+9
+19
+
+22
+1
+0
+1
+8
+8
+0
+4
+
+59
+4
+1
+1
+15
+27
+3
+8
+
+226
+14
+2
+16
+29
+95
+25
+45
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+22
+16
+0
+0
+5
+0
+1
+
+17
+3
+1
+2
+7
+2
+2
+
+42
+19
+1
+1
+7
+2
+12
+
+101
+55
+3
+7
+16
+3
+17
+
+Tessin
+
+36
+
+5
+
+17
+
+22
+
+Total Suisse
+
+460
+
+152
+
+467
+
+1001
+
+16
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
 832.103
 
 Diététiciens
@@ -1935,335 +3164,56 @@ Genève
 Valais
 Vaud
 
-119
-42
-25
-52
+102
+35
+14
+53
 
-29
-8
-8
-13
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
 
-89
-31
-12
+90
 46
-
-Espace Mittelland
-Berne
-Fribourg
-Jura
-Neuchâtel
-Soleure
-
-122
-47
-17
-15
-34
-9
-
-268
-150
-22
-3
-23
-70
-
-80
-42
-9
-5
-14
-10
-
-Suisse du Nord-Ouest 126
-Argovie
-20
-Bâle-Campagne
-13
-Bâle-Ville
-93
-
-187
-112
-38
-37
-
-39
-19
-8
 12
-
-Zurich
-
-51
-
-174
-
-57
-
-Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
-Glaris
-Grisons
-St-Gall
-Schaffhouse
-Thurgovie
-
-59
-3
-
-249
-14
-
-37
-2
-
-1
-
-2
-
-0
-
-1
-15
-27
-4
-8
-
-17
-29
-112
-27
-48
-
-1
-8
-15
 5
-6
-
-Suisse centrale
-Lucerne
-Nidwald
-Obwald
-Schwyz
-Uri
-Zoug
-
-38
-17
-1
-1
-6
-2
-11
-
-104
-57
-3
-8
 18
-3
-15
-
-24
-11
-1
-2
-4
-0
-6
-
-Tessin
-
-15
-
-12
-
-16
-
-Total Suisse
-
-530
-
-1023
-
-342
-
-11
-
-832.103
-
-Assurance-maladie
-
-Annexe 23
-(art. 2)
-
-Densité pour 100 000 habitants
-Médecine générale
-
-Anesthésiologie
-
-Chirurgie
-
-Dermatologie et
-vénéréologie
-
-Région lémanique
-Genève
-Valais
-Vaud
-
-83.0
-82.0
-65.6
-91.2
-
-10.8
-12.7
-8.4
-10.5
-
-16.9
-22.8
-12.1
-15.3
-
-6.6
-10.8
-2.6
-5.7
-
-Espace Mittelland
-Berne
-Fribourg
-Jura
-Neuchâtel
-Soleure
-
-71.6
-77.3
-51.8
-50.6
-61.9
-80.8
-
-5.8
-5.8
-7.2
-8.9
-7.2
-2.9
-
-15.4
-19.5
-8.8
-8.9
-12.0
-9.5
-
-3.8
-4.3
-2.9
-3.0
-4.8
-2.5
+9
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-64.5
-51.9
-68.0
-95.6
-
-3.9
-4.4
-2.3
-4.7
-
-10.1
-7.8
-4.3
-24.7
-
-4.5
-2.2
-4.3
-11.6
+42
+20
+9
+13
 
 Zurich
 
-86.6
-
-4.9
-
-14.1
-
-5.1
+58
 
 Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
 Glaris
 Grisons
 St-Gall
 Schaffhouse
 Thurgovie
 
-68.9
-75.0
-
-1.0
-1.9
-
-7.5
-3.8
-
-2.3
-0.0
-
-41.1
-
-0.0
-
-13.7
-
-0.0
-
-70.5
-83.6
-65.1
-72.6
-63.3
-
-0.0
-1.1
-1.1
-0.0
-0.9
-
-0.0
-14.9
-7.4
-8.2
-3.1
-
-5.2
-1.6
-2.7
-4.1
-1.8
+41
+2
+0
+1
+7
+19
+6
+6
 
 Suisse centrale
 Lucerne
@@ -2273,108 +3223,62 @@ Schwyz
 Uri
 Zoug
 
-61.5
-61.7
-54.2
-77.6
-62.4
-66.7
-55.8
-
-3.6
-5.5
-0.0
-0.0
-1.6
-0.0
-3.0
-
-5.8
-4.6
-0.0
-3.1
-7.8
-0.0
-12.2
-
-2.1
-2.9
-0.0
-0.0
-0.8
-0.0
-3.0
+23
+11
+0
+2
+3
+0
+7
 
 Tessin
 
-78.5
-
-7.6
-
-13.9
-
-6.6
+17
 
 Total Suisse
 
-74.2
+373
 
-5.5
-
-12.6
-
-4.4
-
-3
-
-12
-
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 2002 (RO 2002 4234).
+17
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
-Gynécologie et
-obstétrique
+Annexe 29
 
-Médecine
-interne générale
+Densité pour 100 000 habitants
+Allergologie et im- Médecine
+munologie clinique générale
 
-Médecine
-interne spéc.
-endocrinologie
+Anesthésiologie
 
-Médecine
-interne spéc.
-maladies
-respiratoires
+Angiologie
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-16.9
-24.7
-10.3
-14.8
+1.0
+1.6
+0.4
+0.8
 
-49.8
-83.5
-28.9
-36.9
+46.2
+49.3
+44.8
+44.7
 
-3.1
-6.6
-0.7
-1.9
+8.2
+11.9
+1.8
+8.5
 
-3.9
-6.1
-4.4
-2.2
+0.6
+0.9
+0.0
+0.6
 
 Espace Mittelland
 Berne
@@ -2383,121 +3287,113 @@ Jura
 Neuchâtel
 Soleure
 
-13.6
-15.7
-10.1
-8.9
-13.8
-9.5
-
-54.3
-69.0
-25.7
-22.3
-58.9
-30.1
-
-1.5
-1.3
-2.1
+0.3
+0.2
+0.8
 0.0
-3.0
-1.2
+0.6
+0.0
 
-2.5
-3.0
-1.7
-3.0
-3.0
+49.7
+52.9
+39.4
+48.6
+44.6
+51.3
+
+4.4
+4.3
+8.9
+0.0
+5.9
 0.8
 
-Suisse du Nord-Ouest 14.4
-Argovie
-9.8
-Bâle-Campagne
-10.9
-Bâle-Ville
-32.0
-
-38.5
-20.9
-29.9
-100.3
-
-1.8
 0.2
-1.2
-7.4
+0.2
+0.4
+0.0
+0.0
+0.0
 
-2.3
-1.1
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+0.1
+0.2
+0.0
+0.0
+
+44.0
+39.7
+50.6
+47.7
+
+3.3
+4.5
+1.5
+2.1
+
+0.7
+0.2
+0.0
 3.1
-4.7
 
 Zurich
 
-15.7
+0.1
 
-32.9
+58.2
 
-0.7
+5.2
 
-2.5
+1.0
 
 Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
+Appenzell Rh.-Ext.
+Appenzell Rh.-I.
 Glaris
 Grisons
 St-Gall
 Schaffhouse
 Thurgovie
 
-9.9
-9.4
+0.3
+0.0
+0.0
+0.0
+0.0
+0.7
+0.0
+0.0
 
-22.9
-13.1
+51.7
+60.7
+40.9
+60.1
+58.1
+48.0
+60.7
+48.0
+
+1.8
+5.7
+0.0
+0.0
+5.2
+0.9
+0.0
+0.9
 
 0.3
 0.0
-
-1.9
-1.9
-
-6.8
-
-27.4
-
 0.0
-
-0.0
-
-13.1
-9.1
-12.0
-9.6
-6.2
-
-15.7
-28.8
-24.8
-21.9
-18.0
-
 0.0
 0.5
 0.4
 0.0
 0.0
-
-0.0
-3.7
-2.0
-2.7
-0.4
 
 Suisse centrale
 Lucerne
@@ -2507,21 +3403,251 @@ Schwyz
 Uri
 Zoug
 
-8.7
-7.5
-8.1
-6.2
-10.1
-2.9
-14.2
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
 
-22.2
-22.6
-27.1
-18.6
-17.9
-17.4
-27.4
+49.4
+49.6
+36.5
+66.6
+47.1
+40.3
+54.3
+
+3.4
+5.1
+0.0
+0.0
+1.5
+0.0
+3.9
+
+0.3
+0.6
+0.0
+0.0
+0.0
+0.0
+0.0
+
+Tessin
+
+0.0
+
+37.9
+
+6.6
+
+1.3
+
+Total Suisse
+
+0.3
+
+49.5
+
+4.7
+
+0.5
+
+9
+
+18
+
+Nouvelle teneur selon le ch. II de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+(RO 2005 2353).
+
+832.103
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
+Médecine du
+travail
+
+Chirurgie
+
+Dermatologie et
+vénérologie
+
+Endocrinologiediabétologie
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+0.1
+0.2
+0.4
+0.0
+
+9.7
+12.2
+7.1
+9.3
+
+6.7
+10.0
+2.5
+6.3
+
+2.4
+3.5
+1.1
+2.3
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+9.7
+11.7
+8.0
+8.8
+8.9
+4.1
+
+3.7
+4.1
+2.8
+2.9
+5.9
+2.0
+
+1.2
+1.1
+1.6
+0.0
+2.4
+0.4
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+0.7
+0.5
+0.0
+2.1
+
+6.3
+6.4
+3.4
+10.0
+
+3.8
+2.1
+4.9
+6.8
+
+1.8
+0.4
+1.1
+6.8
+
+Zurich
+
+0.1
+
+10.2
+
+5.7
+
+1.2
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+0.1
+0.0
+0.0
+0.0
+0.0
+0.2
+0.0
+0.0
+
+6.1
+5.7
+20.4
+0.0
+11.5
+6.1
+5.4
+2.2
+
+2.5
+0.0
+0.0
+5.2
+3.1
+2.8
+2.7
+1.7
+
+0.3
+0.0
+0.0
+0.0
+0.5
+0.4
+0.0
+0.0
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+4.6
+3.7
+0.0
+0.0
+8.2
+0.0
+7.8
+
+2.9
+3.1
+0.0
+0.0
+2.2
+0.0
+5.8
 
 0.1
 0.3
@@ -2531,35 +3657,887 @@ Zoug
 0.0
 0.0
 
-1.0
-1.4
-0.0
-0.0
-0.0
-2.9
-1.0
-
 Tessin
 
-14.5
+0.0
 
-52.8
+9.8
 
-1.3
-
-3.0
-
-Total Suisse
-
-13.7
-
-40.1
-
-1.4
+6.0
 
 2.5
 
-13
+Total Suisse
+
+0.1
+
+8.3
+
+4.5
+
+1.3
+
+19
+
+832.103
+
+Assurance-maladie
+
+Gastro-entérologie
+
+Gynécologie et obs- Hématologie
+tétrique
+
+Chirurgie cardiaque et vasculaire thoracique
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+3.8
+5.1
+3.2
+3.2
+
+18.0
+25.0
+9.9
+17.0
+
+1.5
+2.8
+0.7
+1.1
+
+0.6
+1.2
+0.4
+0.3
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+2.5
+2.3
+1.6
+2.9
+3.6
+3.7
+
+12.3
+13.7
+10.9
+10.3
+13.7
+7.7
+
+0.8
+0.9
+0.8
+0.0
+1.2
+0.0
+
+0.1
+0.2
+0.0
+0.0
+0.0
+0.0
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+3.2
+2.5
+1.9
+6.8
+
+14.1
+10.4
+12.2
+27.8
+
+0.7
+0.9
+0.0
+1.0
+
+0.2
+0.4
+0.0
+0.0
+
+Zurich
+
+3.2
+
+17.0
+
+0.6
+
+0.2
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+2.5
+5.7
+0.0
+2.6
+2.1
+3.1
+2.7
+1.3
+
+10.0
+9.5
+6.8
+10.4
+7.8
+12.9
+10.8
+6.0
+
+0.3
+0.0
+0.0
+0.0
+0.0
+0.4
+1.3
+0.0
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+2.0
+2.3
+0.0
+0.0
+3.0
+0.0
+1.9
+
+9.9
+9.4
+10.4
+6.1
+9.7
+2.9
+15.5
+
+0.3
+0.3
+0.0
+0.0
+0.7
+0.0
+0.0
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+Tessin
+
+3.8
+
+15.2
+
+1.3
+
+0.3
+
+Total Suisse
+
+3.0
+
+14.0
+
+0.8
+
+0.2
+
+20
+
+832.103
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
+Infectiologie
+
+Médecine interne
+
+Soins intensifs
+
+Cardiologie
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+0.1
+0.0
+0.0
+0.2
+
+43.1
+66.6
+25.7
+35.2
+
+0.4
+0.0
+0.0
+0.8
+
+8.0
+11.0
+3.9
+7.9
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+0.3
+0.2
+0.4
+1.5
+0.6
+0.0
+
+31.6
+35.6
+20.9
+25.0
+36.3
+25.6
+
+0.1
+0.2
+0.0
+0.0
+0.0
+0.0
+
+4.4
+4.8
+3.6
+5.9
+4.8
+2.8
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+0.0
+0.0
+0.0
+0.0
+
+29.7
+18.4
+31.2
+60.8
+
+0.2
+0.4
+0.0
+0.0
+
+3.3
+2.9
+1.9
+6.3
+
+Zurich
+
+0.2
+
+28.9
+
+0.3
+
+5.7
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+0.2
+1.9
+0.0
+0.0
+0.0
+0.2
+0.0
+0.0
+
+21.2
+13.3
+34.1
+10.4
+31.9
+19.7
+21.6
+18.1
+
+0.2
+0.0
+0.0
+0.0
+0.5
+0.2
+0.0
+0.0
+
+2.2
+1.9
+0.0
+0.0
+2.1
+3.1
+0.0
+1.7
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+0.1
+0.0
+0.0
+0.0
+0.0
+0.0
+1.0
+
+21.0
+22.1
+28.7
+15.1
+17.2
+17.3
+22.3
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+2.4
+2.3
+2.6
+0.0
+3.0
+0.0
+3.9
+
+Tessin
+
+0.6
+
+41.1
+
+0.0
+
+4.7
+
+Total Suisse
+
+0.2
+
+30.9
+
+0.2
+
+4.6
+
+21
+
+832.103
+
+Assurance-maladie
+
+Chirurgie
+maxillo-faciale
+
+Pédiatrie
+
+Psychiatrie et psy- Chirurgie pédiachothérapie d’enfants trique
+et
+d’adolescents
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+0.7
+1.2
+0.4
+0.6
+
+16.2
+23.4
+9.2
+14.5
+
+6.2
+7.5
+1.8
+7.2
+
+0.4
+0.7
+0.4
+0.2
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+0.2
+0.2
+0.4
+0.0
+0.6
+0.0
+
+9.2
+8.4
+6.8
+11.8
+15.5
+9.8
+
+3.6
+3.8
+2.4
+4.4
+4.2
+3.3
+
+0.3
+0.5
+0.0
+0.0
+0.0
+0.0
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+0.8
+0.5
+0.4
+2.1
+
+10.7
+8.1
+12.6
+15.7
+
+5.7
+2.5
+6.8
+13.6
+
+0.4
+0.4
+0.4
+0.5
+
+Zurich
+
+0.9
+
+12.0
+
+5.7
+
+0.2
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+0.6
+0.0
+0.0
+0.0
+0.0
+1.1
+1.3
+0.0
+
+7.5
+5.7
+0.0
+5.2
+6.8
+9.4
+8.1
+5.2
+
+3.4
+5.7
+0.0
+2.6
+2.6
+3.9
+2.7
+3.0
+
+0.1
+0.0
+0.0
+0.0
+0.0
+0.2
+0.0
+0.0
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+0.6
+0.9
+0.0
+0.0
+0.7
+0.0
+0.0
+
+7.5
+5.4
+7.8
+3.0
+9.0
+11.5
+12.6
+
+2.2
+2.8
+0.0
+0.0
+1.5
+0.0
+2.9
+
+0.1
+0.3
+0.0
+0.0
+0.0
+0.0
+0.0
+
+Tessin
+
+0.6
+
+12.6
+
+1.6
+
+0.3
+
+Total Suisse
+
+0.6
+
+10.9
+
+4.5
+
+0.3
+
+22
+
+832.103
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
+Pharmacologie clini- Génétique
+que et
+médicale
+toxicologie
+
+Oncologie
+médicale
+
+Néphrologie
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+0.1
+0.0
+0.0
+0.2
+
+0.1
+0.0
+0.0
+0.2
+
+1.6
+1.9
+1.1
+1.7
+
+0.6
+0.5
+1.1
+0.5
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+0.1
+0.1
+0.0
+0.0
+0.0
+0.0
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+1.7
+2.1
+0.8
+1.5
+0.6
+1.6
+
+0.2
+0.2
+0.0
+0.0
+0.6
+0.4
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+0.0
+0.0
+0.0
+0.0
+
+0.0
+0.0
+0.0
+0.0
+
+1.4
+1.3
+1.1
+2.1
+
+0.2
+0.2
+0.4
+0.0
+
+Zurich
+
+0.0
+
+0.1
+
+2.0
+
+0.9
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+1.5
+0.0
+6.8
+2.6
+0.5
+2.6
+1.3
+0.0
+
+0.7
+0.0
+0.0
+0.0
+2.1
+0.7
+0.0
+0.0
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+0.3
+0.3
+0.0
+0.0
+0.7
+0.0
+0.0
+
+0.1
+0.3
+0.0
+0.0
+0.0
+0.0
+0.0
+
+Tessin
+
+0.0
+
+0.0
+
+3.5
+
+0.3
+
+Total Suisse
+
+0.0
+
+0.0
+
+1.6
+
+0.5
+
+23
 
 832.103
 
@@ -2569,38 +4547,32 @@ Neurochirurgie
 
 Neurologie
 
-Psychiatrie et
-psychothérapie
-
-Psychiatrie et
-psychothérapie
-d’enfants et
-d’adolescents
+Médecine nucléaire Ophtalmologie
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-1.4
-2.0
-0.7
 1.3
+1.9
+0.7
+1.2
 
-4.4
-7.1
-3.3
+3.2
+4.0
+2.1
 3.2
 
-37.5
-70.3
-10.6
-28.0
+0.1
+0.0
+0.0
+0.3
 
-6.2
-8.8
-2.6
-6.0
+11.2
+14.0
+5.3
+12.0
 
 Espace Mittelland
 Berne
@@ -2609,33 +4581,33 @@ Jura
 Neuchâtel
 Soleure
 
-1.2
-1.3
-0.8
-1.5
+0.9
+1.1
+1.6
 0.0
-2.1
+0.0
+0.0
 
-2.6
-2.8
-2.1
+2.2
+2.2
+2.0
 1.5
 3.0
-2.1
+2.0
 
-26.2
-33.3
-15.2
-11.9
-24.1
-14.4
+0.1
+0.2
+0.0
+0.0
+0.0
+0.0
 
-3.8
-4.4
-0.8
-6.0
-5.4
-2.9
+7.3
+7.5
+5.6
+7.4
+11.3
+5.7
 
 Suisse du Nord-Ouest
 Argovie
@@ -2643,89 +4615,79 @@ Bâle-Campagne
 Bâle-Ville
 
 0.4
-0.2
 0.4
-1.1
+0.4
+0.5
 
-3.3
-1.8
-1.6
-10.0
+3.2
+2.1
+1.9
+7.9
 
-31.7
-15.1
-25.3
-87.7
+0.0
+0.0
+0.0
+0.0
 
-5.5
-2.0
-5.8
-14.7
+7.6
+4.8
+9.1
+13.6
 
 Zurich
 
-1.1
+0.9
 
-3.4
+4.0
 
-36.1
+0.2
 
-4.7
+11.5
 
 Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
 Glaris
 Grisons
 St-Gall
 Schaffhouse
 Thurgovie
 
-0.7
+0.8
 0.0
-
-2.1
-3.8
-
-14.2
-18.8
-
-3.2
-1.9
-
 0.0
-
-6.8
-
 0.0
-
-0.0
-
-0.0
+1.0
 1.1
-0.9
 0.0
 0.4
 
-0.0
-1.1
-3.1
-1.4
-0.9
-
-5.2
-14.4
-13.6
-27.4
-12.3
-
-2.6
 2.7
-4.0
-4.1
-2.2
+3.8
+0.0
+0.0
+2.6
+3.7
+1.3
+1.7
+
+0.2
+0.0
+0.0
+0.0
+0.5
+0.2
+0.0
+0.0
+
+6.2
+7.6
+6.8
+5.2
+7.3
+7.4
+5.4
+3.0
 
 Suisse centrale
 Lucerne
@@ -2735,462 +4697,21 @@ Schwyz
 Uri
 Zoug
 
-0.3
 0.6
-0.0
-0.0
-0.0
-0.0
-0.0
-
 0.9
-1.2
 0.0
 0.0
-0.8
+0.0
 0.0
 1.0
 
-10.8
-14.5
-5.4
-6.2
-3.1
-2.9
-14.2
-
-1.9
-2.6
-0.0
-0.0
-0.8
-0.0
-3.0
-
-Tessin
-
-1.3
-
-3.6
-
-21.1
-
-0.3
-
-Total Suisse
-
-0.9
-
-3.0
-
-27.3
-
-4.2
-
-14
-
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
-
-832.103
-
-Ophthalmologie
-
-Chirurgie
-orthopédique
-
-Otorhinolaryngologie
-
-Pédiatrie
-
-Région lémanique
-Genève
-Valais
-Vaud
-
-12.1
-18.1
-5.5
-11.0
-
-9.8
-15.4
-7.0
-7.3
-
-6.2
-9.6
-4.0
-4.9
-
-16.9
-28.4
-8.8
-13.0
-
-Espace Mittelland
-Berne
-Fribourg
-Jura
-Neuchâtel
-Soleure
-
-8.2
-8.3
-4.6
-7.4
-9.6
-10.7
-
-8.6
-9.9
-8.0
-4.5
-7.2
-6.2
-
-4.7
-5.0
-3.4
-4.5
-6.0
-4.1
-
-10.0
-10.6
-7.6
-10.4
-13.2
-7.8
-
-Suisse du Nord-Ouest 8.4
-Argovie
-5.4
-Bâle-Campagne
-8.5
-Bâle-Ville
-16.8
-
-5.7
-3.3
-4.7
-13.7
-
-3.6
-2.2
 1.6
-10.5
-
-11.5
-7.2
-12.0
-23.1
-
-Zurich
-
-9.4
-
-6.9
-
-4.5
-
-12.2
-
-Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
-Glaris
-Grisons
-St-Gall
-Schaffhouse
-Thurgovie
-
-5.9
-5.6
-
-5.4
-1.9
-
-3.6
-0.0
-
-7.4
-5.6
-
-6.8
-
-0.0
-
-0.0
-
-0.0
-
-5.2
-6.9
-7.4
-5.5
+2.3
 2.6
-
-5.2
-4.3
-8.0
-6.8
-1.8
-
-2.6
-3.2
-5.1
-5.5
-1.8
-
-5.2
-6.9
-9.4
-6.8
-5.3
-
-Suisse centrale
-Lucerne
-Nidwald
-Obwald
-Schwyz
-Uri
-Zoug
-
-7.0
-7.8
-5.4
-3.1
-3.9
-5.8
-10.1
-
-3.7
-2.9
-2.7
-0.0
-6.2
-0.0
-6.1
-
-3.0
-2.6
-2.7
-0.0
-3.1
-2.9
-5.1
-
-7.0
-6.1
-5.4
-3.1
-6.2
-8.7
-12.2
-
-Tessin
-
-6.6
-
-7.3
-
-4.6
-
-12.5
-
-Total Suisse
-
-8.6
-
-7.1
-
-4.5
-
-11.3
-
-15
-
-832.103
-
-Assurance-maladie
-
-Radiologie et
-médecine nucléaire
-
-Médecine tropicale
-
-Urologie
-
-Médecine
-physique
-et rhumatologie
-
-Région lémanique
-Genève
-Valais
-Vaud
-
-7.9
-13.7
-9.2
-3.7
-
-0.3
-0.2
-0.0
-0.5
-
-3.0
-3.9
-2.9
-2.4
-
-7.9
-13.5
-7.3
-4.6
-
-Espace Mittelland
-Berne
-Fribourg
-Jura
-Neuchâtel
-Soleure
-
-5.0
-6.1
-3.8
-8.9
-2.4
-2.9
-
-0.5
-0.7
-0.4
-0.0
-0.0
-0.4
-
-2.0
-2.4
-1.7
-1.5
-1.2
-1.6
-
-4.9
-5.4
-5.1
-4.5
-4.8
-3.3
-
-Suisse du Nord-Ouest 2.3
-Argovie
-0.4
-Bâle-Campagne
-0.4
-Bâle-Ville
-10.5
-
-0.3
-0.2
-0.0
-1.1
-
-1.4
-0.9
-0.8
-3.7
-
-4.8
-4.2
-3.9
-7.4
-
-Zurich
-
-2.9
-
-0.6
-
-2.6
-
-6.3
-
-Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
-Glaris
-Grisons
-St-Gall
-Schaffhouse
-Thurgovie
-
-1.8
-0.0
-
-0.4
-0.0
-
-1.4
-0.0
-
-3.6
-1.9
-
-0.0
-
-0.0
-
-0.0
-
-0.0
-
-0.0
-1.6
-2.9
-1.4
-0.9
-
-0.0
 0.0
 0.7
-1.4
 0.0
-
-0.0
-1.1
-2.0
-2.7
-0.9
-
-0.0
-4.8
-3.8
-6.8
-2.6
-
-Suisse centrale
-Lucerne
-Nidwald
-Obwald
-Schwyz
-Uri
-Zoug
-
-1.3
-1.7
-0.0
-0.0
-0.8
-0.0
-2.0
+1.0
 
 0.1
 0.3
@@ -3200,61 +4721,50 @@ Zoug
 0.0
 0.0
 
-0.9
-0.9
-2.7
-0.0
-0.0
-0.0
-2.0
-
-2.7
-2.9
-2.7
-3.1
-0.8
-5.8
+7.8
+8.2
+7.8
 3.0
+6.7
+8.6
+8.7
 
 Tessin
 
-3.3
+1.3
+
+3.5
 
 0.3
 
-2.6
-
-4.0
+7.3
 
 Total Suisse
 
-4.0
+0.9
 
-0.4
+2.9
 
-2.1
+0.1
 
-5.2
+8.7
 
-16
+24
+
+832.103
 
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
 
-832.103
+Chirurgie
+Oto-rhinoorthopédique et
+laryngologie
+traumatologie
+de l’appareil locomoteur
 
-Médecine interne
-spéc. maladies
-cardiovasculaires
+Pathologie
 
-Médecine interne
-spéc. hématologie
-
-Médecine interne
-spéc. maladies
-du tube digestif
-
-Dentistes
+Médecine pharmaceutique
 
 Région lémanique
 Genève
@@ -3262,24 +4772,24 @@ Valais
 Vaud
 
 8.2
-14.7
-4.4
-5.7
+10.7
+5.3
+7.9
 
-2.3
-4.2
-2.2
-1.1
+5.4
+7.2
+3.9
+4.9
 
-4.3
-7.3
-3.3
-2.7
+0.3
+0.7
+0.4
+0.0
 
-57.3
-70.5
-44.7
-54.2
+0.0
+0.0
+0.0
+0.0
 
 Espace Mittelland
 Berne
@@ -3288,123 +4798,111 @@ Jura
 Neuchâtel
 Soleure
 
+7.3
+7.6
+8.5
 4.4
-5.0
-3.4
-7.4
-3.6
-2.5
-
-2.8
-4.2
-0.4
-3.0
-1.2
-0.4
-
-2.9
-3.0
-1.3
+9.5
 4.5
-3.0
-3.7
 
-51.4
-56.6
-39.2
-25.3
-51.7
-50.3
+4.9
+5.4
+4.4
+5.9
+4.8
+3.3
 
-Suisse du Nord-Ouest
+0.6
+1.0
+0.0
+0.0
+0.0
+0.0
+
+0.1
+0.2
+0.0
+0.0
+0.0
+0.0
+
+Suisse du Nord-Ouest 5.0
+3.8
 Argovie
 Bâle-Campagne
+4.2
 Bâle-Ville
+10.0
 
-3.0
-1.8
-2.3
-7.4
+4.0
+2.9
+1.9
+10.0
 
-1.4
-1.5
-1.2
-1.6
+0.4
+0.2
+0.4
+1.0
 
-3.2
-1.8
-2.7
-7.9
-
-50.0
-39.2
-47.8
-84.0
+0.1
+0.0
+0.0
+0.5
 
 Zurich
 
-4.6
+6.7
 
-2.7
+4.5
 
-3.2
+0.4
 
-56.9
+0.1
 
 Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
 Glaris
 Grisons
 St-Gall
 Schaffhouse
 Thurgovie
 
-2.3
-1.9
-
-1.4
-0.0
-
-2.3
-3.8
-
-38.4
-41.3
-
-0.0
-
-6.8
-
-0.0
-
-41.1
-
-0.0
-3.2
-3.1
-0.0
-1.3
-
-2.6
-1.1
-1.6
 5.5
 0.0
+6.8
+5.2
+5.8
+6.6
+8.1
+3.5
+
+3.7
+0.0
+0.0
+5.2
+3.1
+5.0
+4.0
+2.2
+
+0.2
+0.0
+0.0
+0.0
+0.0
+0.2
+0.0
+0.4
 
 0.0
-2.7
-2.5
-4.1
-1.3
-
-36.6
-44.8
-38.4
-43.8
-30.8
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
 
 Suisse centrale
 Lucerne
@@ -3414,63 +4912,708 @@ Schwyz
 Uri
 Zoug
 
-2.8
-2.9
-2.7
-0.0
+4.0
 3.1
+2.6
 0.0
-4.1
+6.0
+0.0
+7.8
 
-0.6
-0.9
+3.6
+3.4
+2.6
+0.0
+3.0
+2.9
+6.8
+
 0.0
 0.0
-0.8
+0.0
+0.0
+0.0
 0.0
 0.0
 
-2.2
-2.3
 0.0
 0.0
-3.9
 0.0
-2.0
-
-47.3
-48.9
-46.1
-43.5
-47.5
-26.1
-50.7
+0.0
+0.0
+0.0
+0.0
 
 Tessin
 
-2.0
+7.3
 
-1.3
+3.8
 
-4.3
+0.3
 
-58.4
+0.0
 
 Total Suisse
 
-4.4
+6.5
 
-2.0
+4.5
 
-3.2
+0.4
 
-51.3
+0.1
 
-17
+25
 
 832.103
 
 Assurance-maladie
+
+Médecine physique Chirurgie plastique, Pneumologie
+et réadaptation
+reconstructive et
+esthétique
+
+Médecins praticiens
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+1.5
+1.6
+2.1
+1.1
+
+3.4
+4.7
+1.1
+3.5
+
+3.8
+4.2
+4.2
+3.4
+
+23.3
+27.1
+16.9
+23.6
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+0.4
+0.6
+0.0
+1.5
+0.0
+0.0
+
+0.9
+1.0
+0.4
+1.5
+1.2
+0.8
+
+2.1
+2.3
+2.0
+2.9
+2.4
+1.2
+
+12.1
+11.3
+11.7
+10.3
+19.0
+11.4
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+1.2
+1.1
+0.4
+2.6
+
+1.3
+0.9
+1.1
+2.6
+
+2.1
+1.6
+2.7
+2.6
+
+10.3
+8.1
+10.3
+16.8
+
+Zurich
+
+0.8
+
+1.5
+
+2.0
+
+17.8
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+0.8
+0.0
+0.0
+0.0
+0.5
+0.9
+0.0
+1.3
+
+0.7
+0.0
+0.0
+0.0
+1.0
+0.9
+1.3
+0.0
+
+1.6
+0.0
+0.0
+0.0
+2.6
+2.2
+1.3
+0.4
+
+12.1
+5.7
+6.8
+10.4
+14.1
+13.5
+8.1
+10.8
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+0.3
+0.6
+0.0
+0.0
+0.0
+0.0
+0.0
+
+0.7
+0.9
+0.0
+0.0
+0.0
+0.0
+1.9
+
+1.1
+1.4
+0.0
+0.0
+0.0
+2.9
+1.9
+
+9.3
+8.8
+5.2
+15.1
+9.7
+11.5
+9.7
+
+Tessin
+
+1.3
+
+1.6
+
+2.8
+
+20.9
+
+Total Suisse
+
+0.9
+
+1.5
+
+2.3
+
+15.0
+
+26
+
+832.103
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
+Prévention et
+santé publique
+
+Psychiatrie et psychothérapie
+
+Radiologie
+
+Radiooncologie/ radiothérapie
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+0.2
+0.0
+0.4
+0.3
+
+39.3
+65.0
+11.3
+34.5
+
+5.9
+8.9
+6.3
+3.7
+
+0.2
+0.2
+0.0
+0.3
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+0.2
+0.3
+0.4
+0.0
+0.0
+0.0
+
+24.9
+30.6
+15.7
+13.3
+24.4
+15.9
+
+2.3
+2.3
+2.8
+2.9
+2.4
+1.6
+
+0.1
+0.0
+0.4
+0.0
+0.0
+0.0
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+0.0
+0.0
+0.0
+0.0
+
+31.5
+14.9
+30.0
+82.3
+
+1.3
+1.3
+0.4
+2.6
+
+0.1
+0.0
+0.4
+0.0
+
+Zurich
+
+0.2
+
+38.3
+
+2.3
+
+0.2
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+16.0
+19.0
+0.0
+10.4
+17.3
+16.2
+25.6
+13.0
+
+1.7
+0.0
+0.0
+0.0
+1.0
+2.8
+1.3
+0.9
+
+0.1
+0.0
+0.0
+0.0
+0.5
+0.0
+0.0
+0.0
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+12.5
+14.2
+5.2
+6.1
+6.7
+2.9
+22.3
+
+1.3
+2.0
+0.0
+0.0
+0.7
+0.0
+1.0
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+Tessin
+
+0.6
+
+16.7
+
+2.2
+
+0.0
+
+Total Suisse
+
+0.1
+
+28.0
+
+2.6
+
+0.1
+
+27
+
+832.103
+
+Assurance-maladie
+
+Médecine légale
+
+Rhumatologie
+
+Médecine tropicale et Urologie
+médecine des voyages
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+0.0
+0.0
+0.0
+0.0
+
+4.1
+7.2
+3.5
+2.3
+
+0.1
+0.2
+0.0
+0.2
+
+3.2
+4.2
+2.5
+2.9
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+0.1
+0.0
+0.0
+0.0
+0.6
+0.0
+
+3.3
+3.1
+4.0
+1.5
+4.2
+2.8
+
+0.3
+0.4
+0.4
+0.0
+0.0
+0.0
+
+2.0
+2.4
+1.6
+1.5
+2.4
+0.8
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+0.0
+0.0
+0.0
+0.0
+
+4.5
+2.9
+3.0
+11.5
+
+0.4
+0.4
+0.0
+1.0
+
+1.6
+1.4
+1.1
+2.6
+
+Zurich
+
+0.0
+
+5.8
+
+0.6
+
+2.3
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+3.4
+1.9
+0.0
+2.6
+3.7
+3.9
+5.4
+2.2
+
+0.3
+0.0
+0.0
+0.0
+0.0
+0.7
+0.0
+0.0
+
+1.6
+0.0
+0.0
+0.0
+1.6
+2.2
+2.7
+0.9
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+2.7
+2.6
+2.6
+6.1
+0.7
+5.8
+3.9
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+
+1.1
+0.9
+2.6
+3.0
+0.7
+0.0
+1.9
+
+Tessin
+
+0.0
+
+5.4
+
+0.0
+
+2.2
+
+Total Suisse
+
+0.0
+
+4.1
+
+0.3
+
+2.1
+
+28
+
+832.103
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
+Dentistes
 
 Chiropraticiens
 
@@ -3478,452 +5621,432 @@ Pharmaciens
 
 Laboratoires
 
-Physiothérapeutes
-
 Région lémanique
 Genève
 Valais
 Vaud
-
-5.3
-7.8
-3.3
-4.4
-
-41.1
-43.8
-39.9
-39.9
-
-4.6
-5.1
-2.2
-5.2
-
-80.6
-106.5
-52.8
-75.8
-
-Espace Mittelland
-Berne
-Fribourg
-Jura
-Neuchâtel
-Soleure
-
-3.8
-4.3
-3.8
-1.5
-5.4
-1.6
-
-25.3
-19.5
-30.8
-26.8
-34.3
-36.3
-
-2.8
-2.5
-2.9
-1.5
-6.6
-1.2
-
-57.0
-61.4
-43.0
-44.6
-61.3
-53.6
-
-Suisse du Nord-Ouest
-Argovie
-Bâle-Campagne
-Bâle-Ville
-
-2.2
-1.7
-1.6
-4.7
-
-22.1
-21.1
-14.0
-36.2
-
-2.0
-1.1
-1.2
-5.8
-
-82.0
-49.7
-95.6
-155.5
-
-Zurich
-
-2.7
-
-19.0
-
-2.0
-
-54.8
-
-Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
-Glaris
-Grisons
-St-Gall
-Schaffhouse
-Thurgovie
-
-2.1
-0.0
-
-12.9
-9.4
-
-1.5
-0.0
-
-51.0
-39.4
-
-0.0
-
-6.8
-
-0.0
-
-41.1
-
-0.0
-3.2
-1.8
-5.5
-1.8
-
-7.8
-19.7
-10.9
-19.2
-11.0
-
-0.0
-2.7
-1.6
-1.4
-1.3
-
-62.7
-70.3
-43.5
-84.9
-40.4
-
-Suisse centrale
-Lucerne
-Nidwald
-Obwald
-Schwyz
-Uri
-Zoug
-
-3.1
-4.1
-2.7
-0.0
-1.6
-0.0
-4.1
-
-10.2
-10.7
-5.4
-6.2
-8.6
-8.7
-14.2
-
-0.6
-0.6
-0.0
-0.0
-0.8
-0.0
-1.0
-
-53.0
-53.9
-62.3
-71.4
-39.0
-31.9
-65.9
-
-Tessin
-
-2.3
-
-58.0
-
-4.3
-
-76.8
-
-Total Suisse
-
-3.3
-
-24.8
-
-2.5
-
-63.9
-
-18
-
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
-
-832.103
-
-Infirmiers et
-infirmières
-
-Sages-femmes
-
-Ergothérapeutes
-
-Logopédistes
-
-Région lémanique
-Genève
-Valais
-Vaud
-
-19.7
-30.1
-14.7
-15.1
-
-10.5
-14.0
-9.2
-8.7
-
-6.0
-4.4
-4.0
-7.8
-
-9.1
-10.3
-9.2
-8.3
-
-Espace Mittelland
-Berne
-Fribourg
-Jura
-Neuchâtel
-Soleure
-
-15.7
-8.3
-27.4
-26.8
-33.7
-18.1
-
-19.8
-22.8
-11.0
-10.4
-12.6
-24.3
-
-5.5
-7.3
-3.8
-3.0
-3.6
-1.6
-
-7.3
-4.9
-7.2
-22.3
-20.4
-3.7
-
-Suisse du Nord-Ouest
-Argovie
-Bâle-Campagne
-Bâle-Ville
-
-6.8
-8.7
-7.8
-0.0
-
-13.4
-10.9
-14.8
-18.9
-
-6.3
-5.5
-5.4
-9.5
-
-12.7
-3.7
-5.1
-48.8
-
-Zurich
-
-7.3
-
-12.2
-
-9.3
-
-4.2
-
-Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
-Glaris
-Grisons
-St-Gall
-Schaffhouse
-Thurgovie
-
-10.1
-9.4
-
-15.4
-13.1
-
-7.6
-7.5
-
-5.7
-5.6
-
-0.0
-
-34.2
-
-6.8
-
-6.8
-
-5.2
-13.3
-6.9
-12.3
-14.5
-
-10.4
-24.0
-15.4
-11.0
-10.1
-
-10.4
-6.9
-7.1
-9.6
-7.9
-
-2.6
-8.0
-6.0
-5.5
-3.5
-
-Suisse centrale
-Lucerne
-Nidwald
-Obwald
-Schwyz
-Uri
-Zoug
-
-2.8
-4.3
-0.0
-0.0
-1.6
-2.9
-1.0
-
-13.6
-11.6
-10.8
-21.7
-12.5
-26.1
-16.2
-
-5.3
-5.2
-2.7
-6.2
-8.6
-2.9
-3.0
-
-5.6
-4.9
-2.7
-3.1
-4.7
-5.8
-11.2
-
-Tessin
 
 57.1
+68.5
+45.1
+54.7
 
-13.2
+5.4
+7.2
+3.5
+4.9
+
+39.9
+40.2
+39.8
+39.8
+
+4.5
+5.1
+2.5
+4.9
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+52.9
+59.3
+42.7
+26.5
+52.3
+46.0
+
+4.3
+4.7
+4.0
+1.5
+7.1
+2.0
+
+21.1
+19.2
+27.0
+29.4
+33.9
+11.8
+
+2.7
+2.2
+2.8
+1.5
+7.1
+1.6
+
+Suisse du Nord-Ouest
+Argovie
+Bâle-Campagne
+Bâle-Ville
+
+50.1
+41.0
+49.8
+77.1
+
+2.7
+2.1
+1.9
+5.2
+
+21.9
+20.0
+14.1
+38.3
+
+2.1
+1.1
+1.1
+6.3
+
+Zurich
+
+60.2
+
+3.1
+
+17.8
+
+2.1
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+42.9
+58.8
+27.3
+36.6
+48.6
+42.4
+51.2
+35.0
+
+2.5
+1.9
+0.0
+0.0
+3.7
+2.2
+5.4
+1.7
+
+12.5
+9.5
+6.8
+5.2
+19.9
+10.7
+18.9
+10.4
+
+1.5
+0.0
+0.0
+0.0
+2.6
+1.5
+1.3
+1.3
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+48.0
+49.9
+46.9
+42.4
+46.4
+31.7
+51.4
+
+3.3
+4.3
+2.6
+0.0
+2.2
+0.0
+3.9
 
 9.9
+10.2
+5.2
+6.1
+9.0
+8.6
+13.6
 
-4.9
+0.7
+0.6
+0.0
+0.0
+0.7
+0.0
+1.9
+
+Tessin
+
+60.0
+
+2.2
+
+55.0
+
+4.4
 
 Total Suisse
 
-13.5
+52.9
 
-14.5
+3.6
 
-6.8
+23.3
 
-7.4
+2.6
 
-19
+29
 
 832.103
 
 Assurance-maladie
 
+Physiothérapeutes
+
+Infirmiers et infirmières
+
+Sages-femmes
+
+Ergothérapeutes
+
+Région lémanique
+Genève
+Valais
+Vaud
+
+82.9
+105.6
+57.1
+79.3
+
+22.2
+31.8
+18.0
+17.7
+
+12.3
+14.5
+12.7
+10.6
+
+4.9
+3.0
+4.6
+6.3
+
+Espace Mittelland
+Berne
+Fribourg
+Jura
+Neuchâtel
+Soleure
+
+63.1
+69.8
+47.9
+42.7
+69.6
+53.3
+
+18.8
+12.7
+32.2
+26.5
+43.4
+10.2
+
+20.2
+24.8
+15.3
+10.3
+15.5
+13.0
+
+5.1
+6.5
+4.0
+2.9
+4.2
+2.0
+
+Suisse du Nord-Ouest 80.0
+52.8
+Argovie
+Bâle-Campagne
+108.8
+Bâle-Ville
+120.1
+
+11.3
+11.1
+13.3
+8.9
+
+12.7
+12.2
+14.8
+11.5
+
+6.4
+6.6
+4.9
+7.9
+
+Zurich
+
+61.9
+
+11.2
+
+13.4
+
+8.3
+
+Suisse orientale
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
+Glaris
+Grisons
+St-Gall
+Schaffhouse
+Thurgovie
+
+58.5
+49.3
+54.5
+67.9
+78.5
+47.8
+90.3
+53.6
+
+14.0
+13.3
+0.0
+5.2
+16.7
+9.6
+16.2
+22.0
+
+16.7
+15.2
+34.1
+10.4
+27.2
+15.9
+9.4
+12.1
+
+7.4
+7.6
+6.8
+13.1
+5.2
+6.6
+12.1
+8.2
+
+Suisse centrale
+Lucerne
+Nidwald
+Obwald
+Schwyz
+Uri
+Zoug
+
+55.1
+56.1
+65.1
+75.7
+42.6
+34.5
+64.0
+
+4.6
+5.7
+2.6
+3.0
+5.2
+2.9
+1.9
+
+13.5
+12.2
+7.8
+21.2
+12.0
+25.9
+15.5
+
+3.2
+4.5
+0.0
+0.0
+3.7
+0.0
+1.0
+
+Tessin
+
+87.5
+
+63.5
+
+13.3
+
+11.4
+
+Total Suisse
+
+68.5
+
+17.0
+
+15.1
+
+6.2
+
+30
+
+832.103
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
+
 Organisations
-de soins et d’aide à
+d’ergothérapie
+
+Logopédistes
+
+Organisations de
+soins et d’aide à
 domicile (Spitex)
 
 Diététiciens
@@ -3933,15 +6056,25 @@ Genève
 Valais
 Vaud
 
-2.2
-2.0
-2.9
+2.4
 2.1
+1.1
+3.2
 
-6.8
-7.6
-4.4
-7.3
+9.2
+11.2
+8.5
+8.2
+
+6.0
+1.9
+3.2
+10.0
+
+7.5
+8.2
+4.9
+8.2
 
 Espace Mittelland
 Berne
@@ -3950,72 +6083,112 @@ Jura
 Neuchâtel
 Soleure
 
-16.1
-15.7
-9.3
-4.5
-13.8
-28.9
+1.5
+1.1
+1.2
+0.0
+3.0
+2.4
 
-4.8
+7.5
+5.7
+6.8
+22.1
+20.8
+1.6
+
+14.8
+15.5
+9.3
 4.4
-3.8
+14.3
+20.8
+
+5.3
+4.8
+4.8
 7.4
-8.4
-4.1
+10.7
+3.7
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-18.9
-20.7
-14.8
-19.4
+1.2
+0.9
+1.5
+1.6
 
-3.9
-3.5
-3.1
-6.3
+5.1
+3.6
+3.8
+11.5
+
+15.7
+18.3
+12.2
+13.1
+
+4.1
+3.6
+3.4
+6.8
 
 Zurich
 
-14.2
+3.0
 
-4.7
+3.6
+
+12.7
+
+4.6
 
 Suisse orientale
-Appenzell
-Rhodes-extérieures
-Appenzell
-Rhodes-intérieures
+Appenzell Rh.- Ext.
+Appenzell Rh.- I.
 Glaris
 Grisons
-St Gall
+St-Gall
 Schaffhouse
 Thurgovie
 
-23.9
-26.3
-
-3.5
-3.8
-
-13.7
-
+2.1
+1.9
 0.0
-
-44.4
-15.5
-25.0
-37.0
-21.1
-
 2.6
-4.3
-3.3
+4.2
+1.7
+0.0
+1.7
+
+5.6
+7.6
 6.8
+2.6
+7.8
+5.9
+4.0
+3.5
+
+21.3
+26.6
+13.6
+41.8
+15.2
+20.7
+33.7
+19.4
+
+3.9
+3.8
+0.0
+2.6
+3.7
+4.1
+8.1
 2.6
 
 Suisse centrale
@@ -4026,32 +6199,62 @@ Schwyz
 Uri
 Zoug
 
-15.4
-16.5
-8.1
-24.8
-14.0
-8.7
-15.2
+2.4
+0.9
+2.6
+6.1
+5.2
+5.8
+1.9
 
-3.6
-3.2
-2.7
-6.2
+6.0
+5.4
+2.6
+3.0
+5.2
+5.8
+11.6
+
+14.5
+15.6
+7.8
+21.2
+12.0
+8.6
+16.5
+
+3.3
 3.1
 0.0
 6.1
+2.2
+0.0
+6.8
 
 Tessin
 
-4.0
+1.6
 
-5.3
+5.4
+
+7.0
+
+5.4
 
 Total Suisse
 
-14.2
+2.1
 
-4.7
+6.3
 
-20
+13.5
+
+5.0
+
+31
+
+832.103
+
+32
+
+Assurance-maladie
