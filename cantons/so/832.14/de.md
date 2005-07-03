@@ -1,0 +1,141 @@
+---
+jurisdiction: "SO"
+number: "832.14"
+title: "Vollzugsverordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
+lang: "de"
+version: "2005-07-04"
+source: "https://www.lexfind.ch/tolv/80136/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16189"
+format: "pdf"
+---
+
+832.14
+Vollzugsverordnung über die
+Einschränkung der Zulassung von
+Leistungserbringern zur Tätigkeit zu
+Lasten der obligatorischen
+Krankenpflegeversicherung
+RRB Nr. 2005/1312 vom 21. Juni 2005
+
+Der Regierungsrat des Kantons Solothurn
+gestützt auf die Verordnung des Bundesrates über die Einschränkung der
+Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatori1
+schen Krankenpflegeversicherung vom 3. Juli 2002 ) sowie auf § 26 der
+Verordnung zum Bundesgesetz über die Krankenversicherung, KRB vom
+2
+3. April 1996 )
+beschliesst:
+§ 1.
+Geltungsbereich
+Diese Verordnung gilt für alle Ärzte und Ärztinnen unbesehen ihrer
+Spezialisierung oder der Fachausrichtung ihrer Leistungserbringung, sofern sie die Voraussetzungen zur selbständigen Berufsausübung vor dem
+3. Juli 2002 nicht erfüllt haben oder das Zulassungsgesuch nach diesem
+Datum gestellt haben oder stellen werden.
+2
+Für die übrigen in der eidgenössischen Verordnung aufgeführten Kategorien von Leistungserbringern gilt der Zulassungsstopp nicht. Die Angehörigen dieser Berufsgruppen benötigen zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung keine persönliche Bewilligung.
+1
+
+§ 2.
+Ausnahmezulassungen
+1
+Unbesehen der festgelegten Höchstzahl kann das Departement des Innern im begründeten Einzelfall Ausnahmen bewilligen.
+2
+Als begründeter Einzelfall gilt:
+a) die Übernahme einer bestehenden Praxis;
+b) das Vorliegen eines unter Berücksichtigung der lokalen oder regionalen Versorgungslage ausgewiesenen Bedarfs an weiteren Leistungserbringern der entsprechenden Fachrichtung;
+c) die privatärztliche Tätigkeit von Chefärzten und Chefärztinnen sowie
+Leitenden Ärzten und Ärztinnen im Anstellungsverhältnis von Spitälern
+für die Dauer ihrer Anstellung.
+3
+Die Ausnahmezulassung kann mit Auflagen und Beschränkungen erteilt
+werden, wenn die konkreten Umstände dies erfordern. Sie ist in jedem Fall
+
+________________
+1
+
+)
+)
+
+2
+
+SR 832.103.
+BGS 832.13.
+
+1
+
+832.14
+unter der Bedingung zu erteilen, dass der Ort der zugelassenen Tätigkeit
+nicht gewechselt wird.
+§ 3.
+Praxisübernahmen
+Eine Praxisübernahme im Sinne von § 2 Abs. 2 Bst. a liegt dann vor, wenn
+a) die bisherige Inhaberin oder der bisherige Inhaber verstorben ist oder
+auf die Zulassung zu Gunsten der Nachfolgerin oder des Nachfolgers
+verzichtet;
+b) die bisherige Inhaberin oder der bisherige Inhaber belegt, dass die
+Praxis in den letzten zwölf Monaten vor Übernahme an mindestens
+fünf Halbtagen pro Woche tatsächlich betrieben wurde;
+c) die Nachfolgerin oder der Nachfolger sich verpflichtet, die Praxis in
+ihrer bisherigen fachlichen Ausrichtung zu führen und über einen dazu
+geeigneten Weiterbildungs- oder Facharzttitel verfügt;
+d) die Nachfolgerin oder der Nachfolger alle übrigen Bewilligungsvoraussetzungen des Bundes- oder des kantonalen Rechts erfüllt.
+§ 4.
+Verfahren
+1
+Das Gesuch um Erteilung einer Zulassung zu Lasten der obligatorischen
+Krankenpflegeversicherung ist schriftlich und begründet beim Gesundheitsamt einzureichen.
+2
+Das Gesundheitsamt kann bei der Gesellschaft der Ärztinnen und Ärzte
+des Kantons Solothurn und/oder einzelnen Unterorganisationen dieser
+Gesellschaft sowie vom Verband der Krankenversicherer (santésuisse) eine
+Stellungnahme zum Gesuch einholen.
+3
+Über die Zulassung bzw. Nicht-Zulassung entscheidet das Departement
+des Innern. Gegen den Entscheid kann innert 10 Tagen beim Verwaltungsgericht des Kantons Solothurn Beschwerde erhoben werden.
+4
+Die Gebühr für den Entscheid über die Zulassung bzw. Nicht-Zulassung
+beträgt 100 Franken.
+5
+Der Entscheid des Departementes des Innern wird der Gesellschaft der
+Ärztinnen und Ärzte des Kantons Solothurn und santésuisse zur Kenntnis
+gebracht. Diesen Organisationen steht kein Beschwerderecht zu.
+§ 5.
+Verfall der Zulassungen
+1
+Die Zulassung verfällt, wenn der Leistungserbringer nicht innert 12 Monaten nach ihrer Erteilung Gebrauch macht, indem er zu Lasten der obligatorischen Krankenpflegeversicherung tätig wird.
+2
+Die Zulassungsbehörde kann im Einzelfall aus wichtigen Gründen, insbesondere wegen Krankheit, Mutterschaft oder Weiterbildung, auf Antrag
+die Frist verlängern.
+§ 6.
+Gesundheitspolizeiliche Bewilligung
+1
+Die Erteilung einer Berufsausübungsbewilligung im Sinne einer gesundheitspolizeilichen Bewilligung erfolgt gemäss den massgebenden eidgenössischen und kantonalen Vorschriften unabhängig von der Zulassung
+bzw. Nicht-Zulassung zur obligatorischen Krankenpflegeversicherung.
+2
+Die Berufsausübungsbewilligung gibt keinen Anspruch auf Zulassung zur
+Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung.
+
+2
+
+832.14
+§ 7.
+Übergangsbestimmungen
+1
+Leistungserbringer, die vor dem 4. Juli 2002 ein Gesuch um eine Berufsausübungsbewilligung gestellt haben, fallen nicht unter die Einschränkung
+dieser Verordnung, wenn sie spätestens 12 Monate nach dem 4. Juli 2005
+zu Lasten der obligatorischen Krankenversicherung tätig geworden sind.
+Eine Verlängerung nach § 5 Abs. 2 bleibt vorbehalten.
+2
+§ 5 gilt auch für Leistungserbringer, welche vor dem 4. Juli 2005 eine
+Zulassung erhalten haben. Die Frist beginnt ab diesem Zeitpunkt zu laufen.
+§ 8.
+Inkrafttreten
+Diese Verordnung tritt am 4. Juli 2005 in Kraft und gilt bis zur Ausserkraftsetzung der Verordnung des Bundesrates. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+Im Namen des Regierungsrates
+Walter Straumann Dr. Konrad Schwaller
+Landammann
+Staatsschreiber
+Die Einspruchsfrist ist am 15. September 2005 unbenutzt abgelaufen.
+Publiziert im Amtsblatt vom 23. September 2005.
+
+3
