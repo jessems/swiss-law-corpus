@@ -4,24 +4,23 @@ sr: "0.456"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/919_919_919"
 title: "Europäisches Übereinkommen vom 13. November 1987 zum Schutz von Heimtieren"
 lang: "de"
-version: "2002-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20020225/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20020225-de-pdf-a.pdf"
+version: "2005-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20050707/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20050707-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
-Europäisches Übereinkommen
-zum Schutz von Heimtieren
-
 0.456
 
+Europäisches Übereinkommen
+zum Schutz von Heimtieren
 Abgeschlossen in Strassburg am 13. November 1987
 Von der Bundesversammlung genehmigt am 17. Juni 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 3. November 1993
 Inkrafttreten für die Schweiz am 1. Juni 1994
 
-(Stand am 12. November 2002)
+(Stand am 2. August 2005)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen –
@@ -45,7 +44,6 @@ und Umgang, die zu einem verantwortungsvollen Verhalten der Eigentümer von
 Heimtieren führt, ein nicht nur wünschenswertes, sondern auch realistisches Ziel
 ist –
 sind wie folgt übereingekommen:
-
 AS 1994 919; BBl 1992 V 1003
 1
 Der französische Originaltext findet sich unter der gleichen Nummer
@@ -65,27 +63,31 @@ Art. 1
 
 Definitionen
 
-1. Der Ausdruck Heimtier bezeichnet ein Tier, das der Mensch insbesondere in seinem Haushalt zu seiner eigenen Freude und als Gefährten hält oder das für diesen
+1. Der Ausdruck Heimtier bezeichnet ein Tier, das der Mensch insbesondere in
+seinem Haushalt zu seiner eigenen Freude und als Gefährten hält oder das für diesen
 Zweck bestimmt ist.
-2. Der Ausdruck Handel mit Heimtieren bezeichnet alle in grösserem Umfang getätigten, auf Gewinnerzielung gerichteten ordentlichen Handelsgeschäfte, die mit einem Wechsel des Eigentums an Heimtieren verbunden sind.
+2. Der Ausdruck Handel mit Heimtieren bezeichnet alle in grösserem Umfang
+getätigten, auf Gewinnerzielung gerichteten ordentlichen Handelsgeschäfte, die mit
+einem Wechsel des Eigentums an Heimtieren verbunden sind.
 3. Der Ausdruck gewerbsmässige Zucht und Haltung bezeichnet die überwiegend
 auf Gewinnerzielung gerichtete Zucht oder Haltung in grösserem Umfang.
 4. Der Ausdruck Tierheim bezeichnet eine nicht auf Gewinnerzielung gerichtete
 Einrichtung, in der Heimtiere in grösserer Anzahl gehalten werden können. Soweit
 es die innerstaatlichen Rechtsvorschriften und/oder Verwaltungsmassnahmen zulassen, kann eine solche Einrichtung auch streunende Tiere aufnehmen.
-5. Der Ausdruck streunendes Tier bezeichnet ein Heimtier, das entweder kein Zuhause hat oder sich ausserhalb der Grenzen des Haushalts seines Eigentümers oder
-Halters aufhält und nicht unter der Kontrolle oder unmittelbaren Aufsicht eines Eigentümers oder Halters befindet.
+5. Der Ausdruck streunendes Tier bezeichnet ein Heimtier, das entweder kein
+Zuhause hat oder sich ausserhalb der Grenzen des Haushalts seines Eigentümers
+oder Halters aufhält und nicht unter der Kontrolle oder unmittelbaren Aufsicht eines
+Eigentümers oder Halters befindet.
 6. Der Ausdruck zuständige Behörde bezeichnet die vom Mitgliedstaat benannte
 Behörde.
 Art. 2
 
 Geltungsbereich und Durchführung
 
-1. Jede Vertragspartei verpflichtet sich, die erforderlichen Massnahmen zur Durchführung der Bestimmungen dieses Übereinkommens zu treffen in bezug auf:
+1. Jede Vertragspartei verpflichtet sich, die erforderlichen Massnahmen zur Durchführung der Bestimmungen dieses Übereinkommens zu treffen in Bezug auf:
 a.
 
-Heimtiere, die von einer natürlichen oder juristischen Person in einem
-Haushalt oder in einer Einrichtung für den Handel oder die gewerbsmässige
+Heimtiere, die von einer natürlichen oder juristischen Person in einem Haushalt oder in einer Einrichtung für den Handel oder die gewerbsmässige
 Zucht und Haltung sowie in Tierheimen gehalten werden;
 
 b.
@@ -117,7 +119,8 @@ Art. 4
 
 Haltung
 
-1. Wer ein Heimtier hält oder sich bereit erklärt, es zu betreuen, ist für dessen Gesundheit und Wohlbefinden verantwortlich.
+1. Wer ein Heimtier hält oder sich bereit erklärt, es zu betreuen, ist für dessen
+Gesundheit und Wohlbefinden verantwortlich.
 2. Wer ein Heimtier hält oder betreut, sorgt für Unterkunft, Pflege und Zuwendung,
 die den ethologischen Bedürfnissen des Tieres entsprechend seiner Art und Rasse
 Rechnung tragen; insbesondere:
@@ -152,7 +155,8 @@ Art. 6
 Altersgrenze für den Erwerb
 
 Ein Heimtier darf nicht ohne ausdrückliche Zustimmung der Eltern oder anderer
-Personen, welche die elterliche Gewalt innehaben, an Personen unter 16 Jahren verkauft werden.
+Personen, welche die elterliche Gewalt innehaben, an Personen unter 16 Jahren
+verkauft werden.
 Art. 7
 
 Abrichtung
@@ -166,7 +170,6 @@ oder Ängste verursachen.
 3
 
 0.456
-
 Art. 8
 
 Natur- und Heimatschutz
@@ -241,7 +244,8 @@ Art. 10
 
 0.456
 
-zu jeder anderen Zeit, wenn dadurch Gesundheit und Wohlbefinden des betreffenden Tieres gefährdet würden.
+zu jeder anderen Zeit, wenn dadurch Gesundheit und Wohlbefinden des
+betreffenden Tieres gefährdet würden.
 Chirurgische Eingriffe
 
 1. Chirurgische Eingriffe zur Veränderung der äusseren Erscheinung eines Heimtiers oder zu anderen nicht der Heilung dienenden Zwecken sind verboten, insbesondere:
@@ -264,20 +268,23 @@ das Entfernen der Krallen und Zähne.
 2. Ausnahmen von diesen Verboten sind nur gestattet:
 a.
 
-b.
-
 wenn ein Tierarzt nicht der Heilung dienende Verfahren entweder aus veterinärmedizinischen Gründen oder zum Wohl eines bestimmten Tieres für
 notwendig hält,
+
+b.
+
 zur Verhütung der Fortpflanzung.
 
 3. a.
 
-Eingriffe, bei denen das Tier erhebliche Schmerzen erleiden wird oder erleiden könnte, dürfen nur unter Betäubung von einem Tierarzt oder unter seiner Aufsicht vorgenommen werden.
+Eingriffe, bei denen das Tier erhebliche Schmerzen erleiden wird oder
+erleiden könnte, dürfen nur unter Betäubung von einem Tierarzt oder unter
+seiner Aufsicht vorgenommen werden.
 
 b.
 
-Eingriffe, bei denen keine Betäubung erforderlich ist, können von einer Person vorgenommen werden, die nach den innerstaatlichen Rechtsvorschriften
-sachkundig ist.
+Eingriffe, bei denen keine Betäubung erforderlich ist, können von einer
+Person vorgenommen werden, die nach den innerstaatlichen Rechtsvorschriften sachkundig ist.
 
 Art. 11
 
@@ -286,8 +293,9 @@ Töten
 1. Nur ein Tierarzt oder eine andere sachkundige Person darf ein Heimtier töten,
 ausser in einem Notfall, wenn ein Tier von seinen Leiden erlöst werden muss und
 die Hilfe eines Tierarztes oder einer anderen sachkundigen Person nicht umgehend
-erlangt werden kann, oder in einem anderen in den innerstaatlichen Rechtsvorschriften vorgesehenen Notfall. Das Töten muss mit einem in Anbetracht der Umstände möglichst geringen Mass an physischen und psychischen Leiden erfolgen.
-Die gewählte Methode muss ausser in einem Notfall:
+erlangt werden kann, oder in einem anderen in den innerstaatlichen Rechtsvorschriften vorgesehenen Notfall. Das Töten muss mit einem in Anbetracht der Umstände
+möglichst geringen Mass an physischen und psychischen Leiden erfolgen. Die
+gewählte Methode muss ausser in einem Notfall:
 a.
 
 entweder zu sofortiger Bewusstlosigkeit und zum Tod führen oder
@@ -334,7 +342,8 @@ a.
 Solche Massnahmen müssen folgende Anforderungen einschliessen:
 i) Müssen solche Tiere gefangen werden, so hat dies mit einem in Anbetracht der Natur des Tieres möglichst geringen Mass an physischen und
 psychischen Leiden zu geschehen;
-ii) Sowohl die Haltung als auch das Töten gefangener Tiere hat in Übereinstimmung mit den in diesem Übereinkommen niedergelegten Grundsätzen zu geschehen.
+ii) Sowohl die Haltung als auch das Töten gefangener Tiere hat in Übereinstimmung mit den in diesem Übereinkommen niedergelegten
+Grundsätzen zu geschehen.
 
 b.
 
@@ -367,7 +376,9 @@ Art. 14
 Informations- und Erziehungsprogramme
 
 Die Vertragsparteien verpflichten sich, die Erarbeitung von Informations- und Erziehungsprogrammen anzuregen, um bei Organisationen und Einzelpersonen, die
-mit der Haltung, Zucht, Abrichtung und Betreuung von Heimtieren sowie dem Handel damit befasst sind, das Bewusstsein für die Bestimmungen und Grundsätze dieses Übereinkommens und die Kenntnis dieser Bestimmungen und Grundsätze zu
+mit der Haltung, Zucht, Abrichtung und Betreuung von Heimtieren sowie dem
+Handel damit befasst sind, das Bewusstsein für die Bestimmungen und Grundsätze
+dieses Übereinkommens und die Kenntnis dieser Bestimmungen und Grundsätze zu
 fördern. In diesen Programmen ist insbesondere auf folgende Punkte hinzuweisen:
 a.
 
@@ -400,9 +411,14 @@ Multilaterale Konsultationen
 1. Die Vertragsparteien halten innerhalb von fünf Jahren nach Inkrafttreten des
 Übereinkommens und danach alle fünf Jahre sowie jederzeit auf Antrag der Mehrheit der Vertreter der Vertragsparteien multilaterale Konsultationen im Rahmen des
 Europarats ab mit dem Ziel, die Anwendung des Übereinkommens sowie die
-Zweckmässigkeit einer Revision des Übereinkommens oder einer Erweiterung einzelner Bestimmungen desselben zu prüfen. Diese Konsultationen finden auf Sitzungen statt, die vom Generalsekretär des Europarats anberaumt werden.
-2. Jede Vertragspartei hat das Recht, einen Vertreter zur Teilnahme an diesen Konsultationen zu benennen. Jeder Mitgliedstaat des Europarats, der nicht Vertragspartei des Übereinkommens ist, hat das Recht, sich bei diesen Konsultationen durch einen Beobachter vertreten zu lassen.
-3. Nach jeder Konsultation legen die Vertragsparteien dem Ministerkomitee des Europarats einen Bericht über die Konsultationen sowie über die Wirkungsweise des
+Zweckmässigkeit einer Revision des Übereinkommens oder einer Erweiterung
+einzelner Bestimmungen desselben zu prüfen. Diese Konsultationen finden auf
+Sitzungen statt, die vom Generalsekretär des Europarats anberaumt werden.
+2. Jede Vertragspartei hat das Recht, einen Vertreter zur Teilnahme an diesen Konsultationen zu benennen. Jeder Mitgliedstaat des Europarats, der nicht Vertragspartei
+des Übereinkommens ist, hat das Recht, sich bei diesen Konsultationen durch einen
+Beobachter vertreten zu lassen.
+3. Nach jeder Konsultation legen die Vertragsparteien dem Ministerkomitee des
+Europarats einen Bericht über die Konsultationen sowie über die Wirkungsweise des
 
 7
 
@@ -429,7 +445,8 @@ dem Tag, an dem sie vom Generalsekretär weitergeleitet wurde, im Rahmen einer
 multilateralen Konsultation geprüft, auf der sie von einer Zweidrittelmehrheit der
 Vertragsparteien angenommen werden kann. Der angenommene Wortlaut wird den
 Vertragsparteien zugeleitet.
-3. Eine Änderung tritt zwölf Monate nach ihrer Annahme im Rahmen einer multilateralen Konsultation in Kraft, sofern nicht eine der Vertragsparteien Einwände notifiziert hat.
+3. Eine Änderung tritt zwölf Monate nach ihrer Annahme im Rahmen einer multilateralen Konsultation in Kraft, sofern nicht eine der Vertragsparteien Einwände
+notifiziert hat.
 
 Kapitel VII
 Schlussbestimmungen
@@ -463,7 +480,8 @@ Beitritt von Nichtmitgliedstaaten
 vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Ministerkomitee haben, gefassten Beschluss
 jeden Nichtmitgliedstaat des Europarats einladen, dem Übereinkommen beizutreten.
 2. Für jeden beitretenden Staat tritt das Übereinkommen am ersten Tag des Monats
-in Kraft, der auf einen Zeitabschnitt von sechs Monaten nach Hinterlegung der Beitrittsurkunde beim Generalsekretär des Europarats folgt.
+in Kraft, der auf einen Zeitabschnitt von sechs Monaten nach Hinterlegung der
+Beitrittsurkunde beim Generalsekretär des Europarats folgt.
 Art. 20
 
 Geltungsbereichsklausel
@@ -475,20 +493,21 @@ Europarats gerichtete Erklärung die Anwendung dieses Übereinkommens auf jedes
 weitere in der Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Übereinkommen
 tritt für dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Erklärung beim Generalsekretär
 folgt.
-3. Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in bezug auf jedes
+3. Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats
 wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
 Art. 21
 
 Vorbehalte
 
-1. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklären, dass er von einem oder mehreren Vorbehalten zu Artikel 6 und zu Artikel 10 Absatz 1 Buchstabe
-a Gebrauch macht. Weitere Vorbehalte sind nicht zulässig.
+1. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklären, dass er von
+einem oder mehreren Vorbehalten zu Artikel 6 und zu Artikel 10 Absatz 1 Buchstabe a Gebrauch macht. Weitere Vorbehalte sind nicht zulässig.
 2. Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 angebracht hat, kann ihn
 durch eine an den Generalsekretär des Europarats gerichtete Notifikation ganz oder
 teilweise zurücknehmen. Die Rücknahme wird mit dem Eingang der Notifikation
 beim Generalsekretär wirksam.
-3. Eine Vertragspartei, die einen Vorbehalt zu einer Bestimmung dieses Übereinkommens angebracht hat, kann nicht verlangen, dass eine andere Vertragspartei diese Bestimmung anwendet; sie kann jedoch, wenn es sich um einen Teilvorbehalt
+3. Eine Vertragspartei, die einen Vorbehalt zu einer Bestimmung dieses Übereinkommens angebracht hat, kann nicht verlangen, dass eine andere Vertragspartei
+diese Bestimmung anwendet; sie kann jedoch, wenn es sich um einen Teilvorbehalt
 oder einen bedingten Vorbehalt handelt, die Anwendung der betreffenden Bestimmung insoweit verlangen, als sie selbst sie angenommen hat.
 
 3
@@ -498,14 +517,14 @@ SR 0.192.030
 9
 
 0.456
-
 Art. 22
 
 Natur- und Heimatschutz
 
 Kündigung
 
-1. Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den Generalsekretär des Europarats gerichtete Notifikation kündigen.
+1. Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den
+Generalsekretär des Europarats gerichtete Notifikation kündigen.
 2. Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär
 folgt.
 Art. 23
@@ -520,8 +539,7 @@ jede Unterzeichnung;
 
 b.
 
-jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder
-Beitrittsurkunde;
+jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
 
 c.
 
@@ -544,127 +562,110 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 Schutz von Heimtieren – Europäisches Übereink.
 
-Geltungsbereich des Übereinkommens am 25. Februar 2002
+Geltungsbereich am 7. Juli 2005
 Vertragsstaaten
 
 Ratifikation
 
-Belgien*
+In-Kraft-Treten
+
+Belgien
+Bulgarien
 Dänemark*
 Deutschland*
-Finnland*
+Finnland
+Frankreich* a
 Griechenland
+Litauen
 Luxemburg
 Norwegen
 Österreich
 Portugal*
+Rumänien
 Schweden
 Schweiz
 Tschechische Republik*
+Türkei
 Zypern
 
-20. Dezember
+20. Dezember 1991
+20. Juli
+2004
 20. Oktober
+1992
 27. Mai
-2. Dezember
+1991
+2. Dezember 1991
+3. Oktober
+2003
 29. April
+1992
+19. Mai
+2004
 25. Oktober
+1991
 3. Februar
-10. August
-28. Juni
-14. März
-3. November
-23. September
-9. Dezember
-
-*
-
-In-Kraft-Treten
-
-1991
-1992
-1991
-1991
-1992
-1991
 1987
+10. August
 1999
+28. Juni
 1993
+6. August
+2004
+14. März
 1989
-1993
-1998
-1993
+3. November 1993
+23. September 1998
+28. November 2003
+9. Dezember 1993
 
 1. Juli
+1992
+1. Februar
+2005
 1. Mai
+1993
 1. Mai
+1992
 1. Juli
-1. November
+1992
 1. Mai
+2004
+1. November 1992
+1. Dezember 2004
 1. Mai
+1992
+1. Mai
+1992
 1. März
-1. Januar
-1. Mai
-1. Juni
-24. März
-1. Juli
-
-1992
-1993
-1992
-1992
-1992
-1992
-1992
 2000
+1. Januar
 1994
+1. März
+2005
+1. Mai
 1992
+1. Juni
 1994
+24. März
 1999
+1. Juni
+2004
+1. Juli
 1994
 
-Vorbehalte und Erklärungen siehe hiernach.
-
-Vorbehalte und Erklärungen
-Belgien
-Die belgische Regierung macht hinsichtlich des Artikels 10 Absatz 1 Buchstabe a
-vom Vorbehalt Gebrauch:
-«1. Chirurgische Eingriffe zur Veränderung der äusseren Erscheinung eines
-Heimtiers oder zu anderen nicht der Heilung dienenden Zwecken sind verboten, insbesondere:
-a. Das Kupieren des Schwanzes.»
-Dänemark
-Dänemark bringt zu Artikel 10 Absatz 1 Buchstabe a betreffend das Kupieren des
-Schwanzes einen Vorbehalt an.
-Das Übereinkommen wird weder auf die Färöer-Inseln noch auf Grönland anwendbar sein.
-Deutschland
-Die Bundesrepublik Deutschland erklärt, gestützt auf Artikel 21 Absatz 1 des Übereinkommens, dass sich die Vertragsbeziehungen zwischen ihr und den übrigen Vertragsparteien dieses Übereinkommens nicht auf die Artikel 6 (Altersgrenze für den
-Erwerb von Heimtieren) und Artikel 10 Absatz 1 Buchstabe a (Verbot des Kupierens des Schwanzes) dieses Übereinkommens erstrecken werden.
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
+der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite des
+Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Übereink. gilt für das Hoheitsgebiet der Französischen Republik mit Ausnahme von
+Neukaledonien, Französisch-Polynesien und die Französischen Süd- und Antarktis-Gebiete.
 
 11
 
 0.456
 
-Natur- und Heimatschutz
-
-Finnland
-Gestützt auf die Bestimmungen von Artikel 21 des Übereinkommens und unter Vorbehalt der in diesem Artikel enthaltenen Bedingungen erklärt die Regierung Finnlands, dass sie hinsichtlich des Artikels 6 und des Artikels 10 Absatz 1 Buchstabe a
-des Übereinkommens von Vorbehalten Gebrauch macht.
-Portugal
-Gemäss Artikel 21 Absatz 1 des Übereinkommens erklärt Portugal, dass es Artikel
-10 Absatz 1 Buchstabe a des Übereinkommens nicht annimmt.
-Tschechische Republik
-Nach Artikel 21 Absatz 1 des Übereinkommens bringt die Regierung der Tschechischen Republik die folgenden Vorbehalte an:
-
 12
 
-a.
-
-In bezug auf Artikel 6 liegt in der Tschechischen Republik die Altergrenze
-für Personen, an welche ein Heimtier ohne ausdrückliche Zustimmung der
-Eltern oder anderer Personen, welche die elterliche Gewalt innehaben, verkauft werden darf, bei 15 Jahren;
-
-b.
-
-In bezug auf Artikel 10 Absatz 1 Buchstabe a ist das Kupieren des Schwanzes ohne Betäbung in der Tschechischen Republik bei Ferkeln, Lärmmern
-und Welpen im Alter von weniger als 8 Tagen gestattet, sofern der Eingriff
-von einer sachkundigen Person im vorgeschriebenen Zeitnahmen vorgenommen wird.
+Natur- und Heimatschutz
