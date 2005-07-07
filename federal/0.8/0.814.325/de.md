@@ -4,8 +4,8 @@ sr: "0.814.325"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/664"
 title: "Protokoll vom 24. Juni 1998 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung, betreffend persistente organische Schadstoffe (mit Anhängen)"
 lang: "de"
-version: "2003-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20031023/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20031023-de-pdf-a.pdf"
+version: "2005-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20050708/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20050708-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. September 20002
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. November 2000
 In Kraft getreten für die Schweiz am 23. Oktober 2003
 
-(Stand am 16. Dezember 2003)
+(Stand am 6. September 2005)
 
 Die Vertragsparteien,
 entschlossen, das Übereinkommen vom 13. November 19793 über weiträumige
@@ -172,14 +172,12 @@ Schutz des ökologischen Gleichgewichts
 8.
 
 bedeutet «Stoff» ein einzelner chemischer Stoff oder eine Reihe von chemischen Stoffen, die eine spezielle Gruppe bilden, da sie
-a) ähnliche Eigenschaften aufweisen und zusammen in die Umgebung
-emittiert werden oder
+a) ähnliche Eigenschaften aufweisen und zusammen in die Umgebung emittiert werden oder
 b) ein normalerweise als ein einzelner Artikel vermarktetes Gemisch bilden;
 
 9.
 
-bedeutet «Emission» die Freisetzung eines Stoffes aus einer Punktquelle
-oder einer diffusen Quelle in die Atmosphäre;
+bedeutet «Emission» die Freisetzung eines Stoffes aus einer Punktquelle oder einer diffusen Quelle in die Atmosphäre;
 
 10. bedeutet «ortsfeste Quelle» jedes feste Gebäude oder Bauwerk, jede feste
 Einrichtung, Anlage oder Ausrüstung, das bzw. die einen persistenten organischen Schadstoff direkt oder indirekt in die Atmosphäre freisetzt oder freisetzen kann;
@@ -353,8 +351,7 @@ ii) sie die Ausnahme nicht bereits vorher im Rahmen dieses Artikels
 gewährt hat;
 iii) für die vorgeschlagene Verwendung keine geeigneten Alternativen
 bestehen;
-iv) die Vertragspartei die sich aus der Ausnahmeregelung ergebenden
-Emissionen des Stoffes und ihren Beitrag zu den Gesamtemissionen des
+iv) die Vertragspartei die sich aus der Ausnahmeregelung ergebenden Emissionen des Stoffes und ihren Beitrag zu den Gesamtemissionen des
 Stoffes durch die Vertragsparteien geschätzt hat;
 v) geeignete Vorkehrungen im Hinblick darauf getroffen werden, dass die
 Emissionen in die Umgebung minimiert werden; und
@@ -462,8 +459,7 @@ Schadstoffe oder einer Verringerung ihrer Verwendung, gegebenenfalls einschliess
 d)
 
 Informationen über Alternativen zu persistenten organischen Schadstoffen
-sowie eine Bewertung der Risiken, die diese Alternativen für die menschliche Gesundheit und die Umwelt mit sich bringen, sowie Informationen
-über die wirtschaftlichen und sozialen Auswirkungen solcher Alternativen.
+sowie eine Bewertung der Risiken, die diese Alternativen für die menschliche Gesundheit und die Umwelt mit sich bringen, sowie Informationen über die wirtschaftlichen und sozialen Auswirkungen solcher Alternativen.
 
 Art. 7
 
@@ -1011,8 +1007,8 @@ von Dicofol.
 Inkrafttretens dieses Protokolls einer
 Neubeurteilung unterzogen.
 Der Einsatz von technischem
-HCH (d.h. HCH-Isomerengemischen) wird auf die Verwendung als Zwischenprodukt in
-der Chemieproduktion
+HCH (d.h. HCH-Isomerengemischen) wird auf die Verwendung als Zwischenprodukt in der
+Chemieproduktion
 beschränkt.
 Der Einsatz von Produkten, bei Alle eingeschränkten Verwendungen
 denen mindestens 99 % des
@@ -1236,8 +1232,6 @@ Kenntnissen und Erkenntnissen;
 
 Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
 
-0.814.325
-
 –
 
 Art, Auswirkungen und Umfang der betreffenden Emissionen;
@@ -1245,6 +1239,8 @@ Art, Auswirkungen und Umfang der betreffenden Emissionen;
 –
 
 Inbetriebnahmetermine für neue oder bestehende Anlagen;
+
+0.814.325
 
 –
 
@@ -1518,8 +1514,9 @@ f)
 Katalytische Verbrennungsverfahren unter Verwendung verschiedener Katalysatorarten (d.h. Pt/Al2O3 oder Kupfer-Chromit-Katalysatoren mit unterschiedlichen Aktivatoren zur Stabilisierung der Oberfläche und Verlangsamung des Alterungsprozesses der Katalysatoren).
 
 19. Mit den genannten Verfahren können Emissionsniveaus von 0,1 ng TEQ/m3
-PCDD/F im Abgas erreicht werden. Bei Systemen mit Aktivkohle- oder Aktivkoksadsorbern/-filtern muss jedoch sichergestellt werden, dass sich die PCDD/FEmissionen nicht im Nachhinein durch entweichenden Kohlestaub erhöhen. Ausserdem ist zu beachten, dass Absorber und Entstaubungsanlagen, welche vor dem Katalysator (SCR-Technik) angeordnet sind, zu PCDD/F-belasteten Rückständen führen,
-die nachbehandelt bzw. ordnungsgemäss entsorgt werden müssen.
+PCDD/F im Abgas erreicht werden. Bei Systemen mit Aktivkohle- oder Aktivkoksadsorbern/-filtern muss jedoch sichergestellt werden, dass sich die PCDD/FEmissionen nicht im Nachhinein durch entweichenden Kohlestaub erhöhen. Ausserdem ist zu beachten, dass Absorber und Entstaubungsanlagen, welche vor dem
+Katalysator (SCR-Technik) angeordnet sind, zu PCDD/F-belasteten Rückständen
+führen, die nachbehandelt bzw. ordnungsgemäss entsorgt werden müssen.
 20. Ein Vergleich zwischen den verschiedenen Massnahmen zur Verringerung der
 PCDD/F-Konzentration im Abgas ist sehr kompliziert. Die entstehende Matrix zeigt
 einen breiten Bereich von Industrieanlagen mit unterschiedlicher Kapazität und
@@ -1531,7 +1528,7 @@ der PCDD/F-Emissionen
 Tabelle 1
 Mögliche Massnahmen
 
-Emissionsniveau (%)a
+Emissionsniveau (%)a Geschätzte Kosten Risiken
 
 Primärmassnahmen durch
 Modifikation der Einsatzmaterialien:
@@ -1546,8 +1543,6 @@ der Menge des
 Einsatzmaterials.
 – Management der Abfall- –
 ströme.
-
-Geschätzte Kosten Risiken
 
 Vorsortierung des Einsatzmaterials nicht effektiv; Sammlung nur teilweise möglich;
 anderes chlorhaltiges Material
@@ -1571,9 +1566,7 @@ Mögliche Massnahmen
 
 Schutz des ökologischen Gleichgewichts
 
-Emissionsniveau (%)a
-
-Geschätzte Kosten Risiken
+Emissionsniveau (%)a Geschätzte Kosten Risiken
 
 Modifikation der
 Prozesstechnologie:
@@ -1656,11 +1649,9 @@ Mögliche Massnahmen
 SCR (Selektive Katalytische
 Reduktion)
 
-Emissionsniveau (%)a
-
 0.814.325
 
-Geschätzte Kosten Risiken
+Emissionsniveau (%)a Geschätzte Kosten Risiken
 
 Hohe Investi- NOx Eindämmung, wenn
 tions- und
@@ -1680,22 +1671,21 @@ Nass- und Trockenadsorptions-Verfahren mit
 Gemischen aus Aktivkohle,
 Herdofenkoks, Kalk und
 Kalksteinlösungen in Festbett-, Fliessbett- und Wirbelschichtreaktoren:
-– Festbettreaktor, Adsorp- < 2
 Hohe Investi- Entfernung von Rückständen;
+– Festbettreaktor, Adsorp- < 2
 tion mit Aktivkohle oder (0,1 ng TEQ/m3) tions-, mittlere hoher Raumbedarf.
+Betriebskosten
 Herdofenkoks; und
-Betriebskosten
-– Flugstrom- oder zirkulie- < 10
 Niedrige Inves- Entfernung von Rückständen.
-3
-render Wirbelschicht(0,1 ng TEQ/m ) titions-, mittlere
-reaktor mit Zusatz von
+– Flugstrom- oder zirkulie- < 10
+render Wirbelschicht(0,1 ng TEQ/m3) titions-, mittlere
 Betriebskosten
+reaktor mit Zusatz von
 Aktivkoks/ Kalk oder
 Kalksteinlösungen und
 darauffolgendem Gewebefilter.
-2–5
 Niedrige InvesZusatz von H2O2.
+2–5
 (0,1 ng TEQ/m3) titions-, niedrige Betriebskosten
 a
 
@@ -1711,6 +1701,7 @@ den gleichen Anforderungen hinsichtlich der PCDD/F-Reduktion gerecht werden
 wie andere Abfallverbrennungsanlagen.
 22. Die Vertragsparteien mögen in Erwägung ziehen, die Verbrennung kommunaler
 und medizinischer Abfälle in grossen regionalen Anlagen statt in kleineren durchzuführen. Dadurch kann sich die Anwendung bester verfügbarer Technologien kostengünstiger gestalten.
+
 29
 
 0.814.325
@@ -1771,7 +1762,8 @@ Verringerung der Emission von PCDD/F in der metallurgischen Industrie
 Tabelle 2
 Mögliche Massnahmen
 
-Emissionsniveau (%)a
+Emissionsniveau
+(%)a
 
 Geschätzte Kosten Risiken
 
@@ -1820,15 +1812,14 @@ Primärmassnahmen:
 – Schrottvorsortierung, VermeiNiedrig
 dung von Einsatzmaterial wie
 Schrott mit Kunststoff- und
-PVC-Anteil, Ablösen von
-Überzügen und Verwendung
+PVC-Anteil, Ablösen von Überzügen und Verwendung
 chlorfreier Isoliermaterialien;
 Sekundärmassnahmen:
 – Kühlen der heissen Abgase;
 Hohe Effizienz Niedrig
+Hoch
 – Zufuhr von Sauerstoff oder
 5–7
-Hoch
 sauerstoffangereicherter Luft (1,5–2ng
 zum Brenner, Sauerstoffeindü- TEQ/m3)
 sung in den Schachtofen
@@ -1846,11 +1837,10 @@ Herdofenkoksstaub;
 
 Schutz des ökologischen Gleichgewichts
 
-Geschätzte Kosten Risiken
-
 Mögliche Massnahmen
 
-Emissionsniveau (%)a
+Emissionsniveau
+(%)a
 
 – Katalytische Oxidation; und
 – Verringerung der Verweilzeit
@@ -1877,6 +1867,8 @@ beim Ein- und Austrag; und
 – Gewebefilter kombiniert mit
 <1
 Kokseindüsung.
+
+Geschätzte Kosten Risiken
 
 Niedrig
 Niedrig
@@ -1931,7 +1923,8 @@ durch Schwimm-Sink- und
 Wirbelstrom-Trennverfahren.
 a
 
-Emissionsniveau (%)a
+Emissionsniveau
+(%)a
 
 0.814.325
 
@@ -2124,17 +2117,19 @@ und Kohle mit PCDD/F-Emissionskonzentrationen im Bereich von 0,1 bis 0,7 ng
 TEQ/m3.
 45. Das Verbrennen von Verpackungsmaterial zusammen mit festen Brennstoffen
 bewirkt eine Erhöhung der PCDD/F-Emissionen. Obwohl die Verbrennung von
-Abfall und Verpackungsmaterial in einigen Ländern verboten ist, kann sie in privaten Haushalten gelegentlich praktiziert werden. Auf Grund steigender Entsorgungsgebühren ist davon auszugehen, dass Abfälle in Feuerungsanlagen in privaten Haushalten verbrannt werden. Die Verwendung von Holz zusammen mit Verpackungsmüll kann zu einem Anstieg der PCDD/F-Emissionen von 0,06 ng TEQ/m3
-(ausschliesslich Holz) auf 8 ng TEQ/m3 (bezogen auf 11 Vol.% O2) führen. Diese
-Resultate wurden anhand von Untersuchungen in verschiedenen Ländern bestätigt;
+Abfall und Verpackungsmaterial in einigen Ländern verboten ist, kann sie in privaten Haushalten gelegentlich praktiziert werden. Auf Grund steigender Entsorgungsgebühren ist davon auszugehen, dass Abfälle in Feuerungsanlagen in privaten Haushalten verbrannt werden. Die Verwendung von Holz zusammen mit
+Verpackungsmüll kann zu einem Anstieg der PCDD/F-Emissionen von
+0,06 ng TEQ/m3 (ausschliesslich Holz) auf 8 ng TEQ/m3 (bezogen auf 11 Vol.% O2)
+führen. Diese Resultate wurden anhand von Untersuchungen in verschiedenen
 36
 
 Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
 
 0.814.325
 
-in Abgasen von Kleinfeuerungsanlagen, in denen Abfallstoffe verbrannt wurden,
-wurden Werte bis zu 114 ng TEQ/m3 (bezogen auf 13 Vol.% Sauerstoff) gemessen.
+Ländern bestätigt; in Abgasen von Kleinfeuerungsanlagen, in denen Abfallstoffe
+verbrannt wurden, wurden Werte bis zu 114 ng TEQ/m3 (bezogen auf 13 Vol.%
+Sauerstoff) gemessen.
 46. Die Emissionen von Kleinfeuerungsanlagen lassen sich verringern, wenn der
 Brennstoff von guter Qualität ist und keine Abfälle, halogenierte Kunststoffe und
 andere Materialien verbrannt werden. Zur Erreichung dieses Ziels können sich
@@ -2240,8 +2235,7 @@ b)
 
 Die an den Füllochdeckeln während der Verkokung auftretenden Emissionen sollten vermieden werden durch:
 – Verwendung hocheffizienter Abdichtungen an den Füllochdeckeln;
-– Verschmieren der Fülllochdeckel nach jedem Füllvorgang mit Ton
-(oder einem gleichermassen wirksamen Material);
+– Verschmieren der Fülllochdeckel nach jedem Füllvorgang mit Ton (oder einem gleichermassen wirksamen Material);
 – Säuberung der Fülllochdeckel und -rahmen vor dem Verschliessen der
 Fülllöcher;
 – Freihalten der Ofendecken von Kohlerückständen;
@@ -2332,28 +2326,30 @@ Kokereianlagen zusammengefasst.
 Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
 
 Begrenzung der PAK-Emissionen bei der Kokserzeugung
+Tabelle 4
 Mögliche Massnahmen
 
-Emissionsniveau (%)a
+Emissionsniveau
+(%)a
 
-Gesamt < 10
 Die Nachrüstung alter Anlagen auf die
+Gesamt < 10
 Kondensation emittierter Abgase aus allen (ohne
-Abwasser)
 Quellen umfasst folgende Massnahmen:
-5
+Abwasser)
 – Absaugen und Nachverbrennen der
+5
 Füllgase während des Füllens des Ofens
 oder – so weit wie möglich – Leiten der
 Gase in den benachbarten Ofen;
-<5
 – Emissionen an den Fülllochdeckeln
+<5
 sollten möglichst vermieden werden,
 z. B. durch Spezial-Deckelkonstruktionen und hochwirksame Abdichtungsmethoden. Es sollten Koksofentüren
 mit hochwirksamen Abdichtungen eingesetzt werden. Säuberung der Fülllochdeckel und -rahmen vor dem Schliessen
 der Fülllöcher;
-<5
-– Abgase von den Koks-Ausdrückvorgängen sollten gesammelt und einem
+– Abgase von den Koks-Ausdrückvor<5
+gängen sollten gesammelt und einem
 Entstauber zugeführt werden;
 – Anwendung von Nasslöschmethoden
 während der Kokskühlung nur dann,
@@ -2374,30 +2370,30 @@ a
 
 Geschätzte Kosten
 
-Tabelle 4
 Risiken
+
+Hoch
 
 Durch das
 Nasslöschen
 gelangen sehr
-hohe Emissionen
-(Die Investiin das Abwasser.
+(Die Investihohe Emissionen
 tionskosten
+in das Abwasser.
 können sich bei Dieses Verfahren
-sollte nur zum
-Berücksichtigung der Rück- Einsatz kommen,
+Berücksichtisollte nur zum
+gung der Rück- Einsatz kommen,
 gewinnung von wenn das Wasser
-in einem geEnergie, von
-heissem Wasser, schlossenen
-Kreislauf
+Energie, von
+in einem geheissem Wasser, schlossenen
 Gas für die
-wiederverwendet
+Kreislauf
 Synthese und
+wiederverwendet
 von eingespar- wird.
 tem Kühlwasser
 innerhalb von
 5 Jahren amortisieren.)
-Hoch
 
 Höhere Investitionskosten als
 bei der Nasskühlung (aber
@@ -2450,9 +2446,11 @@ Trockenwäsche mit Kalkstein/Petrolkoks oder Aluminiumoxid (Al2O3).
 autotherme Verfahrensweise verringern, wenn die Konzentration der Kohlenstoffverbindungen im Abgas hoch genug ist. Tabelle 5 ist eine Zusammenfassung der
 Massnahmen zur Begrenzung der PAK-Emissionen bei der Anodenherstellung.
 Begrenzung der PAK-Emissionen bei der Anodenproduktion
+Tabelle 5
 Mögliche Massnahmen
 
-Emissionsniveau (%)a
+Emissionsniveau
+(%)a
 
 Modernisierung von Altanlagen 3–10
 durch Minderung diffuser Emissionen mittels folgender Massnahmen:
@@ -2480,15 +2478,14 @@ Hoch
 
 Risiken
 
-Tabelle 5
-
 0.814.325
 
 Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
 
 Mögliche Massnahmen
 
-Emissionsniveau (%)a
+Emissionsniveau
+(%)a
 
 Eingeführte Technologien für die 40–50
 Anodenproduktion in den Niederlanden:
@@ -2517,8 +2514,8 @@ Aluminium.
 Regelmässige Reinigung
 von Teer erforderlich.
 Niedrigere
-Anwendung der autoBetriebskosten thermen Betriebsweise
-bei der autother- nur bei hoher PAKmen Methode. Konzen-tration im Abgas.
+Anwendung der autotherBetriebskosten men Betriebsweise nur
+bei der autother- bei hoher PAK-Konzenmen Methode. tration im Abgas.
 
 Verbleibende Emissionen im Vergleich zum Betrieb ohne Reduktion.
 
@@ -2552,8 +2549,8 @@ Mögliche Massnahmen
 Emissionsniveau
 (%)a
 
-Austausch von Söderberg-Elekt- 3–30
-roden durch:
+Austausch von Söderberg-Elektro- 3–30
+den durch:
 – Vorgebrannte Elektroden
 (Vermeidung von Pechbindemitteln);
 – Inerte Anoden.
@@ -2569,7 +2566,7 @@ stattung der Wanne mit vertikalen
 Kontaktbolzen und Abgassammelsystemen.
 
 Sumitomo-Technologie
-(Anodenbriketts für das VSSVerfahren).
+(Anodenbriketts für das VSS-Verfahren).
 Gasreinigung:
 – Elektrostatische Teerfilter;
 – Kombination herkömmlicher 2–5
@@ -2581,7 +2578,7 @@ Hoch
 höherem Schmelzpunkt
 (HSS+VSS).
 Anwendung der Trockenwäsche
-bei bestehenden HSS-+VSSAnlagen.
+bei bestehenden HSS-+VSS-Anlagen.
 a
 
 44
@@ -2607,8 +2604,8 @@ entstehen.
 Nachrüstung
 Diffuse Emissionen treten
 der Söderberg- auf während der ZuTechnologie
-führung, beim Krustendurch Kapsebrechen und beim Heben
-lung und
+führung, beim Krustendurch Kapselung brechen und beim Heben
+und
 der Eisenkontaktbolzen in
 Modifikation
 eine höhere Position.
@@ -2668,13 +2665,13 @@ wesentlich teurer ist als die Messung von CO, ist es kostengünstiger, einen Gre
 Schutz des ökologischen Gleichgewichts
 
 Entwurf für CEN-Normen 1997
+Tabelle 7
 Klasse
 
 3
 
 2
 
-Tabelle 7
 1
 
 Leistung CO
@@ -2831,6 +2828,7 @@ gemäss CEN-Normenentwurf (und gleichwertigen Produktnormen der Vereinigten Staa
 Haushalte und der Energieeinsparung, beispielsweise durch verbesserte Wärmedämmung zur Senkung des Energieverbrauchs.
 72. Tabelle 8 enthält zusammenfassende Angaben hierzu.
 Begrenzung der PAK-Emissionen bei Kleinfeuerungsanlagen
+Tabelle 8
 Mögliche Massnahmen
 
 Emissionsniveau (%)a
@@ -2851,8 +2849,6 @@ Geschätzte
 Kosten
 
 Risiken
-
-Tabelle 8
 
 Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
 
@@ -3080,7 +3076,8 @@ P ≥ 130
 50
 
 Einheitliche Bestimmungen für die Genehmigung der Motoren mit Selbstzündung für
-land- und forstwirtschaftliche Zugmaschinen hinsichtlich der Emissionen von Schadstoffen aus dem Motor. Die ECE-Regelung trat am 15. Dezember 1995 und ihre
+land- und forstwirtschaftliche Zugmaschinen hinsichtlich der Emissionen von
+Schadstoffen aus dem Motor. Die ECE-Regelung trat am 15. Dezember 1995 und ihre
 Änderung am 5. März 1997 in Kraft.
 
 0.814.325
@@ -3174,23 +3171,23 @@ Kraftstoff erforderlich. Der Zusatz von Scavangern und anderen Halogenverbindung
 
 Schutz des ökologischen Gleichgewichts
 
-Begrenzung der in den Kraftfahrzeugabgasen enthaltenen PCDD/FEmissionen
+Begrenzung der in den Kraftfahrzeugabgasen enthaltenen PCDD/F-Emissionen
 Tabelle 1
 Mögliche Massnahmen
 
 Risiken
 
 Vermeidung des Zusatzes von Halogenver- Die Verwendung halogenierter
-bindungen zu Kraftstoffen
 Scavanger läuft in dem Masse aus, wie
-– 1,2-Dichlormethan
+bindungen zu Kraftstoffen
 der Markt für verbleiten Ottokraftstoff
-– 1,2-Dichlormethan und entsprechende
+– 1,2-Dichlormethan
 auf Grund des zunehmenden Einsatzes
-Bromverbindungen als Scavanger für
-von mit Lambdasonde geregelten Dreiden Bleizusatz in verbleiten Kraftstoffen Wege-Katalysatoren bei Ottomotoren
-für Ottomotoren
+– 1,2-Dichlormethan und entsprechende
+von mit Lambdasonde geregelten DreiBromverbindungen als Scavanger für
+den Bleizusatz in verbleiten Kraftstoffen Wege-Katalysatoren bei Ottomotoren
 kleiner wird.
+für Ottomotoren
 (Bromverbindungen können zur Bildung
 bromierter Dioxine oder Furane führen.)
 Vermeidung halogenierter Additive in Kraftund Schmierstoffen.
@@ -3407,18 +3404,26 @@ Kategorie bei einer Vertragspartei nicht signifikant zu den PAK-Gesamtemissionen
 
 Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
 
-Geltungsbereich des Protokolls am 7. Oktober 2003
+Geltungsbereich am 8. Juli 2005
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
 
 Bulgarien
 Dänemark
 Deutschland
+Estland*
+Europäische Gemeinschaft
+(EG/EU/EWG)
 Finnland*
 Frankreich
 Island
 Kanada
+Lettland
+Liechtenstein*
 Luxemburg*
 Moldau
 Niederlande
@@ -3427,88 +3432,105 @@ Norwegen*
 Rumänien*
 Schweden
 Schweiz
-Slowakei
+Slowakei*
 Tschechische Republik
+Ungarn
+Zypern
 
-5. Dezember
+5. Dezember 2001
 6. Juli
+2001
 25. April
-3. September
+2002
+11. Mai
+2005 B
+
+23. Oktober
+23. Oktober
+23. Oktober
+9. August
+
+30. April
+2004
+3. September 2002
 25. Juli
+2003
 29. Mai
-18. Dezember
+2003
+18. Dezember 1998
+28. Oktober
+2004
+23. Dezember 2003
 1. Mai
+2000
 1. Oktober
+2002
 23. Juni
-16. Dezember
+2000
+16. Dezember 1999
 27. August
-5. September
+2002
+5. September 2003
 19. Januar
-14. November
-30. Dezember
+2000
+14. November 2000
+30. Dezember 2002
 6. August
+2002
+7. Januar
+2004
+2. September 2004
+
+29. Juli
+2004
+23. Oktober
+2003
+23. Oktober
+2003
+23. Oktober
+2003
+23. Oktober
+2003
+26. Januar
+2005
+22. März
+2004
+23. Oktober
+2003
+23. Oktober
+2003
+23. Oktober
+2003
+23. Oktober
+2003
+23. Oktober
+2003
+23. Oktober
+2003
+23. Oktober
+2003
+23. Oktober
+2003
+23. Oktober
+2003
+23. Oktober
+2003
+6. April
+2004
+1. Dezember 2004
 
 *
 
-In-Kraft-Treten
+2003
+2003
+2003
+2005
 
-2001
-2001
-2002
-2002
-2003
-2003
-1998
-2000
-2002
-2000
-1999
-2002
-2003
-2000
-2000
-2002
-2002
-
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-23. Oktober
-
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
 
 57
 
