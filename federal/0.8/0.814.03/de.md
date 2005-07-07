@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2004-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20040803/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20040803-de-pdf-a.pdf"
+version: "2005-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20050708/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20050708-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 12. Oktober 2004)
+(Stand am 6. September 2005)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass persistente organische Schadstoffe toxische Eigenschaften
@@ -403,10 +403,11 @@ f.
 8
 
 im Sinne dieses Absatzes und der Anlage C
-i) bedeutet «beste verfügbare Techniken» die wirksamste und am weitesten fortgeschrittene Stufe der Entwicklung von Tätigkeiten und entsprechenden Verfahren, welche die praktische Eignung bestimmter Techniken für eine grundsätzliche Schaffung der Grundlage für Freisetzungsbegrenzungen anzeigen, mit denen die Freisetzung von Chemikalien,
-die in Anlage C Teil I aufgenommen sind, sowie deren Auswirkungen
-auf die Umwelt als Ganzes verhindert oder, wo dies nicht praktikabel
-ist, allgemein verringert werden sollen. In dieser Hinsicht
+i) bedeutet «beste verfügbare Techniken» die wirksamste und am
+weitesten fortgeschrittene Stufe der Entwicklung von Tätigkeiten und
+entsprechenden Verfahren, welche die praktische Eignung bestimmter
+Techniken für eine grundsätzliche Schaffung der Grundlage für Freisetzungsbegrenzungen anzeigen, mit denen die Freisetzung von Chemikalien, die in Anlage C Teil I aufgenommen sind, sowie deren Auswirkungen auf die Umwelt als Ganzes verhindert oder, wo dies nicht
+praktikabel ist, allgemein verringert werden sollen. In dieser Hinsicht
 ii) umfasst «Techniken» sowohl die eingesetzte Technologie als auch die
 Art und Weise, in der die Anlage geplant, gebaut, instand gehalten,
 betrieben und ausser Betrieb genommen wird;
@@ -1728,9 +1729,8 @@ e.
 entschlossene Anstrengungen mit dem Ziel einer in Übereinstimmung mit
 Artikel 6 Absatz 1 und so früh wie möglich, spätestens jedoch bis 2028
 durchzuführenden und unter dem Vorbehalt der Überprüfung durch die
-Konferenz der Vertragsparteien stehenden umweltgerechten Abfallbehandlung von Flüssigkeiten zu unternehmen, die polychlorierte Biphenyle enthalten, sowie von technischen Einrichtungen, die mit polychlorierten
-Biphenylen verunreinigt sind, wenn der Gehalt polychlorierter Biphenyle
-über 0,005 v.H. liegt;
+Konferenz der Vertragsparteien stehenden umweltgerechten Abfallbehandlung von Flüssigkeiten zu unternehmen, die polychlorierte Biphenyle enthalten, sowie von technischen Einrichtungen, die mit polychlorierten Biphenylen verunreinigt sind, wenn der Gehalt polychlorierter Biphenyle über
+0,005 v.H. liegt;
 
 f.
 
@@ -2384,14 +2384,18 @@ etwaige nationale oder regionale Kontrollmassnahmen, darunter Informationen zu A
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich des Übereinkommens am 3. August 2004
+Geltungsbereich am 8. Juli 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
 Ägypten
+Albanien
 Antigua und Barbuda
+Argentinien*
 Armenien
 Aserbaidschan
 Äthiopien
@@ -2402,6 +2406,12 @@ Benin
 Bolivien
 Botsuana*
 Brasilien
+Bulgarien
+Burkina Faso
+Chile
+China*
+Hongkong
+Macau
 Cook-Inseln
 Côte d'Ivoire
 Dänemarka
@@ -2409,210 +2419,173 @@ Deutschland
 Dominica
 Dschibuti
 Ecuador
+Eritrea
+Europäische Gemeinschaft
+(EG/EU/EWG)*
 Fidschi
 Finnland
 Frankreich
 Ghana
+Honduras
 Island
 Japan
 Jemen
+Jordanien
 Kanada*
-Korea (Nord-)
-Lesotho
-Libanon
-Liberia
-Luxemburg
-Mali
-Marokko
-Marshallinseln
-Mauritius*
-Mazedonien
-Mexiko
-Moldau*
-Mongolei
-Myanmar
-Nauru
-Niederlande
+Katar
+Kenia
 
 2. Mai
-10. September
-26. November
+2003
+4. Oktober
+2004
+10. September 2003
+25. Januar
+2005
+26. November 2003
 13. Januar
+2004 B
 9. Januar
+2003
 20. Mai
+2004
 7. Juni
+2004 B
 3. Februar
+2004 B
 5. Januar
+2004
 3. Juni
+2003
 28. Oktober
+2002 B
 16. Juni
-29. Juni
+2004
+20. Dezember 2004
+31. Dezember 2004
 20. Januar
-17. Dezember
+2005
+13. August
+2004
+13. August
+2004
+13. August
+2004
+29. Juni
+2004 B
+20. Januar
+2004
+17. Dezember 2003
 25. April
+2002
 8. August
+2003 B
 11. März
+2004
 7. Juni
+2004
+10. März
+2005 B
+
+17. Mai
+2004
+2. Januar
+2005
+17. Mai
+2004
+25. April
+2005
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+18. August
+2004
+5. September 2004
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+14. September 2004
+20. März
+2005
+31. März
+2005
+20. April
+2005
+11. November 2004
+11. November 2004
+11. November 2004
+27. September 2004
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+9. Juni
+2004
+5. September 2004
+8. Juni
+2005
+
+16. November 2004
 20. Juni
-3. September
+2001
+3. September 2002
 17. Februar
+2004
 30. Mai
+2003
+23. Mai
+2005
 29. Mai
+2002
 30. August
+2002 B
 9. Januar
+2004
+8. November 2004
 23. Mai
-26. August
-23. Januar
-3. Januar
-23. Mai
-7. Februar
-5. September
-15. Juni
-27. Januar
-13. Juli
-27. Mai
-10. Februar
-7. April
-30. April
-19. April
-9. Mai
-28. Januar
+2001
+10. Dezember 2004 B
+24. September 2004
+
+14. Februar
+2005
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+21. August
+2005
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+6. Februar
+2005
+17. Mai
+2004
+10. März
+2005
+23. Dezember 2004
 
 46
-
-In-Kraft-Treten
-
-2003
-2003
-2003
-2004 B
-2003
-2004
-2004 B
-2004 B
-2004
-2003
-2002 B
-2004
-2004 B
-2004
-2003
-2002
-2003 B
-2004
-2004
-2001
-2002
-2004
-2003
-2002
-2002 B
-2004
-2001
-2002 B
-2002
-2003
-2002 B
-2003
-2003
-2004
-2003 B
-2004
-2004
-2003
-2004
-2004
-2004 B
-2002
-2002
-
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-18. August
-5. September
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-14. September
-27. September
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-9. Juni
-5. September
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-13. September
-17. Mai
-11. Oktober
-25. August
-17. Mai
-6. Juli
-29. Juli
-18. Juli
-17. Mai
-17. Mai
-
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
 
 0.814.03
 
@@ -2623,8 +2596,35 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Kiribati
+Kongo (Kinshasa)
+Korea (Nord-)
+Lesotho
+Lettland
+Libanon
+Liberia
+Libyen
+Liechtenstein*
+Luxemburg
+Mali
+Marokko
+Marshallinseln
+Mauritius*
+Mazedonien
+Mexiko
+Moldau*
+Monaco
+Mongolei
+Myanmar
+Namibia
+Nauru
+Neuseelandb
+Niederlande
 Nigeria
 Norwegen
+Oman
 Österreich*
 Panama
 Papua-Neuguinea
@@ -2632,19 +2632,207 @@ Paraguay
 Philippinen
 Portugal
 Ruanda
-Salomoninseln
-Samoa
+Rumänien
 St. Kitts und Nevis
 St. Lucia
+Salomoninseln
+Samoa
 Schweden
 Schweiz
 Senegal
 Sierra Leone
+Singapur
 Slowakei*
+
+7. September 2004
+23. März
+2005 B
+26. August
+2002 B
+23. Januar
+2002
+28. Oktober
+2004
+3. Januar
+2003
+23. Mai
+2002 B
+14. Juni
+2005 B
+3. Dezember 2004
+7. Februar
+2003
+5. September 2003
+15. Juni
+2004
+27. Januar
+2003 B
+13. Juli
+2004
+27. Mai
+2004
+10. Februar
+2003
+7. April
+2004
+20. Oktober
+2004
+30. April
+2004
+19. April
+2004 B
+24. Juni
+2005 B
+9. Mai
+2002
+24. September 2004
+28. Januar
+2002
+24. Mai
+2004
+11. Juli
+2002
+19. Januar
+2005
+27. August
+2002
+5. März
+2003
+7. Oktober
+2003
+1. April
+2004
+27. Februar
+2004
+15. Juli
+2004
+5. Juni
+2002 B
+28. Oktober
+2004
+21. Mai
+2004 B
+4. Oktober
+2002 B
+28. Juli
+2004 B
+4. Februar
+2002
+8. Mai
+2002
+30. Juli
+2003
+8. Oktober
+2003
+26. September 2003 B
+24. Mai
+2005
+5. August
+2002
+
+6. Dezember 2004
+21. Juni
+2005
+17. Mai
+2004
+17. Mai
+2004
+26. Januar
+2005
+17. Mai
+2004
+17. Mai
+2004
+12. September 2005
+3. März
+2005
+17. Mai
+2004
+17. Mai
+2004
+13. September 2004
+17. Mai
+2004
+11. Oktober
+2004
+25. August
+2004
+17. Mai
+2004
+6. Juli
+2004
+18. Januar
+2005
+29. Juli
+2004
+18. Juli
+2004
+22. September 2005
+17. Mai
+2004
+23. Dezember 2004
+17. Mai
+2004
+22. August
+2004
+17. Mai
+2004
+19. April
+2005
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+30. Juni
+2004
+27. Mai
+2004
+13. Oktober
+2004
+17. Mai
+2004
+26. Januar
+2005
+19. August
+2004
+17. Mai
+2004
+26. Oktober
+2004
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+22. August
+2005
+17. Mai
+2004
+47
+
+0.814.03
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
+
 Slowenien*
 Spanien
 Südafrika
 Tansania
+Thailand
 Togo
 Trinidad und Tobago
 Tschad
@@ -2653,158 +2841,94 @@ Tunesien
 Tuvalu
 Uganda
 Uruguay
+Venezuela*
 Vereinigte Arabische Emirate
+Vereinigtes Königreich
 Vietnam
+Zypern
 
-24. Mai
-11. Juli
-27. August
-5. März
-7. Oktober
-1. April
-27. Februar
-15. Juli
-5. Juni
-28. Juli
-4. Februar
-21. Mai
-4. Oktober
-8. Mai
-30. Juli
-8. Oktober
-26. September
-5. August
 4. Mai
+2004
 28. Mai
-4. September
+2004
+4. September 2002
 30. April
+2004
+31. Januar
+2005
 22. Juli
-13. Dezember
+2004
+13. Dezember 2002 B
 10. März
+2004
 6. August
+2002
 17. Juni
+2004
 19. Januar
+2004 B
 20. Juli
+2004 B
 9. Februar
+2004
+19. April
+2005
 11. Juli
+2002
+17. Januar
+2005
 22. Juli
+2002
+7. März
+2005 B
+
+2. August
+2004
+26. August
+2004
+17. Mai
+2004
+29. Juli
+2004
+1. Mai
+2005
+20. Oktober
+2004
+17. Mai
+2004
+8. Juni
+2004
+17. Mai
+2004
+15. September 2004
+17. Mai
+2004
+18. Oktober
+2004
+17. Mai
+2004
+18. Juli
+2005
+17. Mai
+2004
+17. April
+2005
+17. Mai
+2004
+5. Juni
+2005
 
 *
 
 a
-
-In-Kraft-Treten
-
-2004
-2002
-2002
-2003
-2003
-2004
-2004
-2004
-2002 B
-2004 B
-2002
-2004 B
-2002 B
-2002
-2003
-2003
-2003 B
-2002
-2004
-2004
-2002
-2004
-2004
-2002 B
-2004
-2002
-2004
-2004 B
-2004 B
-2004
-2002
-2002
-
-22. August
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-30. Juni
-27. Mai
-13. Oktober
-17. Mai
-26. Oktober
-17. Mai
-19. August
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-2. August
-26. August
-17. Mai
-29. Juli
-20. Oktober
-17. Mai
-8. Juni
-17. Mai
-15. September
-17. Mai
-18. Oktober
-17. Mai
-17. Mai
-17. Mai
-
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-
-Erklärungen siehe hiernach.
-Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
-Das Übereink. ist nicht auf die Färöerinsel und Grönland anwendbar.
-
-47
-
-0.814.03
+b
 
 48
 
-Schutz des ökologischen Gleichgewichts
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereink. ist nicht auf die Färöerinsel und Grönland anwendbar.
+Das Übereinkommen gilt nicht für Tokelau.
