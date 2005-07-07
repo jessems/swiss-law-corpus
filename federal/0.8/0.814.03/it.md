@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2004-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20040803/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20040803-it-pdf-a.pdf"
+version: "2005-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20050708/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20050708-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003
 Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 12 ottobre 2004)
+(Stato 6 settembre 2005)
 
 Le Parti alla presente Convenzione,
 riconoscendo che gli inquinanti organici persistenti possiedono proprietà tossiche,
@@ -40,8 +40,7 @@ memori della decisione 19/13 C del 7 febbraio 1997 del Consiglio d’amministraz
 internazionale volta a proteggere la salute umana e l’ambiente attraverso misure atte
 a ridurre e/o eliminare le emissioni e gli scarichi di inquinanti organici persistenti;
 rammentando le disposizioni delle pertinenti convenzioni internazionali sull’ambiente, segnatamente la Convenzione di Rotterdam concernente la procedura di
-assenso preliminare in conoscenza di causa per taluni prodotti chimici e antiparassitari pericolosi nel commercio internazionale3 e la Convenzione di Basilea sul
-controllo dei movimenti transfrontalieri di rifiuti pericolosi e del loro smaltimento4,
+assenso preliminare in conoscenza di causa per taluni prodotti chimici e antiparassitari pericolosi nel commercio internazionale3 e la Convenzione di Basilea sul controllo dei movimenti transfrontalieri di rifiuti pericolosi e del loro smaltimento4,
 compresi gli accordi regionali conclusi ai sensi del suo articolo 11;
 
 RU 2004 2797; FF 2002 6475
@@ -103,9 +102,8 @@ Inquinanti organici persistenti
 
 0.814.03
 
-incoraggiando le Parti che non dispongono di sistemi di regolamentazione e
-di valutazione dei pesticidi e delle sostanze chimiche industriali a dotarsi di tali
-sistemi;
+incoraggiando le Parti che non dispongono di sistemi di regolamentazione e di
+valutazione dei pesticidi e delle sostanze chimiche industriali a dotarsi di tali sistemi;
 riconoscendo l’importanza di sviluppare e utilizzare sostanze chimiche e processi
 alternativi rispettosi dell’ambiente;
 decise a proteggere la salute umana e l’ambiente contro gli effetti nocivi degli inquinanti organici persistenti,
@@ -195,8 +193,10 @@ La certificazione include anche qualsiasi documento giustificativo adeguato, com
 
 c)
 
-le sostanze chimiche elencate nell’allegato A, per le quali nessuna Parte beneficia più di una deroga specifica riguardante la produzione o l’uso, non
-siano esportate, salvo ai fini di uno smaltimento rispettoso dell’ambiente come stabilito nell’articolo 6 paragrafo 1 (d);
+le sostanze chimiche elencate nell’allegato A, per le quali nessuna Parte
+beneficia più di una deroga specifica riguardante la produzione o l’uso, non
+siano esportate, salvo ai fini di uno smaltimento rispettoso dell’ambiente
+come stabilito nell’articolo 6 paragrafo 1 (d);
 
 d)
 
@@ -307,7 +307,8 @@ del piano d’attuazione previsto nell’articolo 7, allo scopo di identificare,
 caratterizzare e gestire le emissioni di sostanze chimiche elencate nell’allegato C e di facilitare l’attuazione delle lettere b)–e). Il piano d’azione comprende i seguenti elementi:
 i) una valutazione delle emissioni attuali e prevedibili, compresa l’elaborazione e la tenuta di inventari delle fonti e di stime delle emissioni,
 tenendo conto delle categorie di fonti nell’allegato C,
-ii) una valutazione dell’efficacia delle leggi e delle politiche applicate dalla Parte per gestire tali emissioni,
+ii) una valutazione dell’efficacia delle leggi e delle politiche applicate
+dalla Parte per gestire tali emissioni,
 iii) strategie per adempiere agli obblighi del presente paragrafo, tenendo
 conto delle valutazioni di cui in i) e ii),
 iv) misure volte a promuovere l’educazione, la formazione e la consapevolezza in relazione a dette strategie,
@@ -498,7 +499,8 @@ sensi della presente Convenzione;
 b)
 
 trasmette il proprio piano d’attuazione alla Conferenza delle Parti entro due
-anni dalla data di entrata in vigore della presente Convenzione nei suoi confronti;
+anni dalla data di entrata in vigore della presente Convenzione nei suoi
+confronti;
 
 c)
 
@@ -961,7 +963,8 @@ disposizioni:
 a)
 
 dovrebbero essere attuate dalle Parti a livello regionale al momento opportuno, conformemente alle loro possibilità tecniche e finanziarie, utilizzando,
-nella misura del possibile, i programmi e i meccanismi di monitoraggio esistenti e promuovendo l’armonizzazione dei metodi;
+nella misura del possibile, i programmi e i meccanismi di monitoraggio
+esistenti e promuovendo l’armonizzazione dei metodi;
 
 b)
 
@@ -1025,10 +1028,12 @@ b)
 
 il deferimento della controversia alla Corte internazionale di giustizia.
 
-3 Una Parte che è un’organizzazione regionale di integrazione economica può for-
+3 Una
 
-mulare una dichiarazione analoga per quanto concerne l’arbitrato, in conformità con
-le procedure di cui al paragrafo 2 a).
+Parte che è un’organizzazione regionale di integrazione economica può
+formulare una dichiarazione analoga per quanto concerne l’arbitrato, in conformità
+con le procedure di cui al paragrafo 2 a).
+
 4 Una dichiarazione effettuata in applicazione del paragrafo 2 o del paragrafo 3
 
 rimane in vigore fino alla scadenza in essa stabilita o fino allo scadere di un termine
@@ -1100,9 +1105,9 @@ particolare:
 a)
 
 i membri del Comitato di esame degli inquinanti organici persistenti sono
-nominati dalla Conferenza delle Parti. Il Comitato è composto di esperti nella valutazione o gestione delle sostanze chimiche, designati dai governi delle
-Parti. La nomina dei membri del Comitato è basata su un’equa distribuzione
-geografica;
+nominati dalla Conferenza delle Parti. Il Comitato è composto di esperti
+nella valutazione o gestione delle sostanze chimiche, designati dai governi
+delle Parti. La nomina dei membri del Comitato è basata su un’equa distribuzione geografica;
 
 b)
 
@@ -1702,8 +1707,11 @@ D paragrafo 1, non presentano le caratteristiche degli inquinanti organici
 persistenti. Detta notifica deve includere informazioni sulla produzione totale e sull’uso della sostanza chimica, o una stima realistica di tali dati, e
 informazioni concernenti la natura del processo in sistema chiuso limitato a
 un sito, compresa la quantità di qualsiasi inquinante organico persistente utilizzato come materiale di partenza non trasformato e presente non intenzionalmente sotto forma di contaminante traccia nel prodotto finale. Questa
-procedura si applica salvo diversa disposizione nel presente allegato. Il Segretariato mette queste notifiche a disposizione della Conferenza delle Parti
-e del pubblico. Questa produzione o utilizzazione non è considerata una deroga specifica riguardante la produzione e l’uso e va sospesa dopo un periodo di dieci anni, a meno che la Parte interessata non presenti una nuova
+procedura si applica salvo diversa disposizione nel presente allegato. Il
+Segretariato mette queste notifiche a disposizione della Conferenza delle
+Parti e del pubblico. Questa produzione o utilizzazione non è considerata
+una deroga specifica riguardante la produzione e l’uso e va sospesa dopo un
+periodo di dieci anni, a meno che la Parte interessata non presenti una nuova
 notifica al Segretariato, nel qual caso il termine sarà prorogato di altri dieci
 anni, a meno che la Conferenza delle Parti non decida diversamente, dopo
 aver esaminato la produzione e l’uso. La procedura di notifica può essere
@@ -1816,7 +1824,8 @@ chimiche:
 
 a)
 
-l’incenerimento dei rifiuti, compreso il coincenerimento di rifiuti urbani, pericolosi o sanitari o di fanghi di depurazione;
+l’incenerimento dei rifiuti, compreso il coincenerimento di rifiuti urbani,
+pericolosi o sanitari o di fanghi di depurazione;
 
 b)
 
@@ -1928,9 +1937,9 @@ tossica relativa di tipo diossina di vari congeneri di policlorodibenzo-p-diossi
 dibenzofurani e dei bifenili policlorurati coplanari rispetto alla 2,3,7,8-tetraclorodibenzo-p-diossina. I fattori di equivalenza tossica da utilizzare ai fini della presente
 Convenzione devono essere conformi alle norme internazionali riconosciute, a
 cominciare dai fattori d’equivalenza tossica per i mammiferi adottati nel 1998
-dall’Organizzazione mondiale della sanità per le policlorodibenzo-p-diossine,
-i dibenzofurani e i bifenili policlorurati coplanari. Le concentrazioni sono espresse
-in equivalenza tossica.
+dall’Organizzazione mondiale della sanità per le policlorodibenzo-p-diossine, i
+dibenzofurani e i bifenili policlorurati coplanari. Le concentrazioni sono espresse in
+equivalenza tossica.
 
 Parte V
 Indicazioni generali sulle migliori tecniche disponibili e sulle migliori
@@ -1986,7 +1995,8 @@ forma di contaminanti;
 
 h)
 
-rinuncia al cloro elementare o alle sostanze chimiche che generano cloro elementare per lo sbiancamento.
+rinuncia al cloro elementare o alle sostanze chimiche che generano cloro
+elementare per lo sbiancamento.
 
 B. Migliori tecniche disponibili
 Il concetto di migliori tecniche disponibili non mira a prescrivere una particolare
@@ -2249,13 +2259,15 @@ gestione dei rischi.
 
 Inquinanti organici persistenti
 
-Campo d’applicazione della convenzione il 3 agosto 2004
+Campo d’applicazione dell'8 luglio 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
 Antigua e Barbuda
+Argentina*
 Armenia
 Australia*
 Austria*
@@ -2266,8 +2278,17 @@ Bielorussia
 Bolivia
 Botswana*
 Brasile
+Bulgaria
+Burkina Faso
 Canada*
 Ciad
+Cile
+Cina*
+Hong Kong
+Macao
+Cipro
+Comunità europea (CE/UE/CEE)*
+Congo (Kinshasa)
 Corea (Nord)
 Costa d’Avorio
 Danimarcaa
@@ -2275,6 +2296,7 @@ Dominica
 Ecuador
 Egitto
 Emirati Arabi Uniti
+Eritrea
 Etiopia
 Figi
 Filippine
@@ -2284,22 +2306,12 @@ Germania
 Ghana
 Giappone
 Gibuti
-Islanda
-Isole Cook
-Isole Salomone
-Lesotho
-Libano
-Liberia
-Lussemburgo
-Macedonia
-Mali
-Marocco
-Marshall, Isole
-Maurizio*
-Messico
-Moldova*
+Giordania
+Honduras
 
+4 ottobre
 10 settembre
+25 gennaio
 26 novembre
 20 maggio
 27 agosto
@@ -2310,8 +2322,17 @@ Moldova*
 3 giugno
 28 ottobre
 16 giugno
+20 dicembre
+31 dicembre
 23 maggio
 10 marzo
+20 gennaio
+13 agosto
+13 agosto
+13 agosto
+7 marzo
+16 novembre
+23 marzo
 26 agosto
 20 gennaio
 17 dicembre
@@ -2319,6 +2340,7 @@ Moldova*
 7 giugno
 2 maggio
 11 luglio
+10 marzo
 9 gennaio
 20 giugno
 27 febbraio
@@ -2328,24 +2350,14 @@ Moldova*
 30 maggio
 30 agosto
 11 marzo
-29 maggio
-29 giugno
-28 luglio
-23 gennaio
-3 gennaio
+8 novembre
 23 maggio
-7 febbraio
-27 maggio
-5 settembre
-15 giugno
-27 gennaio
-13 luglio
-10 febbraio
-7 aprile
 
 Entrata in vigore
 
+2004
 2003
+2005
 2003
 2004
 2002
@@ -2356,8 +2368,17 @@ Entrata in vigore
 2003
 2002 A
 2004
+2004
+2004
 2001
 2004
+2005
+2004
+2004
+2004
+2005 A
+2004
+2005 A
 2002 A
 2004
 2003
@@ -2365,6 +2386,7 @@ Entrata in vigore
 2004
 2003
 2002
+2005 A
 2003
 2001
 2004
@@ -2374,22 +2396,12 @@ Entrata in vigore
 2003
 2002 A
 2004
-2002
-2004 A
-2004 A
-2002
-2003
-2002 A
-2003
 2004
-2003
-2004
-2003 A
-2004
-2003
-2004
+2005
 
+2 gennaio
 17 maggio
+25 aprile
 17 maggio
 18 agosto
 17 maggio
@@ -2400,8 +2412,17 @@ Entrata in vigore
 17 maggio
 17 maggio
 14 settembre
+20 marzo
+31 marzo
 17 maggio
 8 giugno
+20 aprile
+11 novembre
+11 novembre
+11 novembre
+5 giugno
+14 febbraio
+21 giugno
 17 maggio
 17 maggio
 17 maggio
@@ -2409,6 +2430,7 @@ Entrata in vigore
 5 settembre
 17 maggio
 17 maggio
+8 giugno
 17 maggio
 17 maggio
 27 maggio
@@ -2418,21 +2440,12 @@ Entrata in vigore
 17 maggio
 17 maggio
 9 giugno
-17 maggio
-27 settembre
-26 ottobre
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-25 agosto
-17 maggio
-13 settembre
-17 maggio
-11 ottobre
-17 maggio
-6 luglio
+6 febbraio
+21 agosto
 
+2005
+2004
+2005
 2004
 2004
 2004
@@ -2443,6 +2456,25 @@ Entrata in vigore
 2004
 2004
 2004
+2005
+2005
+2004
+2004
+2005
+2004
+2004
+2004
+2005
+2005
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2005
 2004
 2004
 2004
@@ -2452,30 +2484,8 @@ Entrata in vigore
 2004
 2004
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
+2005
+2005
 41
 
 0.814.03
@@ -2487,143 +2497,321 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Islanda
+Isole Cook
+Isole Salomone
+Kenya
+Kiribati
+Lesotho
+Lettonia
+Libano
+Liberia
+Libia
+Liechtenstein*
+Lussemburgo
+Macedonia
+Mali
+Marocco
+Marshall, Isole
+Maurizio*
+Messico
+Moldova*
+Monaco
 Mongolia
 Myanmar
+Namibia
 Nauru
 Nigeria
 Norvegia
+Nuova Zelandab
+Oman
 Paesi Bassi
 Panama
 Papua Nuova Guinea
 Paraguay
 Portogallo
+Qatar
+Regno Unito
 Repubblica Ceca
+Romania
 Ruanda
 Saint Kitts e Nevis
 Saint Lucia
 Samoa
 Senegal
 Sierra Leone
+Singapore
 Slovacchia*
-Slovenia*
-Spagna
-Sudafrica
-Svezia
-Svizzera
-Tanzania
-Togo
-Trinidad e Tobago
-Tunisia
-Tuvalu
-Uganda
-Uruguay
-Vietnam
-Yemen
 
+29 maggio
+29 giugno
+28 luglio
+24 settembre
+7 settembre
+23 gennaio
+28 ottobre
+3 gennaio
+23 maggio
+14 giugno
+3 dicembre
+7 febbraio
+27 maggio
+5 settembre
+15 giugno
+27 gennaio
+13 luglio
+10 febbraio
+7 aprile
+20 ottobre
 30 aprile
 19 aprile
+24 giugno
 9 maggio
 24 maggio
 11 luglio
+24 settembre
+19 gennaio
 28 gennaio
 5 marzo
 7 ottobre
 1° aprile
 15 luglio
+10 dicembre
+17 gennaio
 6 agosto
+28 ottobre
 5 giugno
 21 maggio
 4 ottobre
 4 febbraio
 8 ottobre
 26 settembre
+24 maggio
 5 agosto
-4 maggio
-28 maggio
-4 settembre
-8 maggio
-30 luglio
-30 aprile
-22 luglio
-13 dicembre
-17 giugno
-19 gennaio
-20 luglio
-9 febbraio
-22 luglio
-9 gennaio
-
-*
-
-a
 
 42
 
 Entrata in vigore
 
+2002
+2004 A
+2004 A
+2004
+2004
+2002
+2004
+2003
+2002 A
+2005 A
+2004
+2003
+2004
+2003
+2004
+2003 A
+2004
+2003
+2004
+2004
 2004
 2004 A
+2005 A
 2002
 2004
 2002
+2004
+2005
 2002
 2003
 2003
 2004
 2004
+2004 A
+2005
 2002
+2004
 2002 A
 2004 A
 2002 A
 2002
 2003
 2003 A
+2005
 2002
-2004
-2004
-2002
-2002
-2003
-2004
-2004
-2002 A
-2004
-2004 A
-2004 A
-2004
-2002
-2004
 
+17 maggio
+27 settembre
+26 ottobre
+23 dicembre
+6 dicembre
+17 maggio
+26 gennaio
+17 maggio
+17 maggio
+12 settembre
+3 marzo
+17 maggio
+25 agosto
+17 maggio
+13 settembre
+17 maggio
+11 ottobre
+17 maggio
+6 luglio
+18 gennaio
 29 luglio
 18 luglio
+22 settembre
 17 maggio
 22 agosto
 17 maggio
+23 dicembre
+19 aprile
 17 maggio
 17 maggio
 17 maggio
 30 giugno
 13 ottobre
+10 marzo
+17 aprile
 17 maggio
+26 gennaio
 17 maggio
 19 agosto
 17 maggio
 17 maggio
 17 maggio
 17 maggio
+22 agosto
 17 maggio
+
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2005
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2005
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2005
+2005
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+
+0.814.03
+
+Inquinanti organici persistenti
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Slovenia*
+Spagna
+Sudafrica
+Svezia
+Svizzera
+Tanzania
+Thailandia
+Togo
+Trinidad e Tobago
+Tunisia
+Tuvalu
+Uganda
+Uruguay
+Venezuela*
+Vietnam
+Yemen
+
+4 maggio
+28 maggio
+4 settembre
+8 maggio
+30 luglio
+30 aprile
+31 gennaio
+22 luglio
+13 dicembre
+17 giugno
+19 gennaio
+20 luglio
+9 febbraio
+19 aprile
+22 luglio
+9 gennaio
+
+*
+
+a
+b
+
+Entrata in vigore
+
+2004
+2004
+2002
+2002
+2003
+2004
+2005
+2004
+2002 A
+2004
+2004 A
+2004 A
+2004
+2005
+2002
+2004
+
 2 agosto
 26 agosto
 17 maggio
 17 maggio
 17 maggio
 29 luglio
+1° maggio
 20 ottobre
 17 maggio
 15 settembre
 17 maggio
 18 ottobre
 17 maggio
+18 luglio
 17 maggio
 17 maggio
 
@@ -2633,36 +2821,29 @@ Entrata in vigore
 2004
 2004
 2004
+2005
 2004
 2004
 2004
 2004
 2004
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
+2005
 2004
 2004
 
-Dichiarazioni, vedi qui appresso.
-Le dichiarazioni non sono pubblicate nella RU. I testi in francese e inglese possono essere
-consultati nel sito Internet dell’Organizzazione delle Nazioni Unite http://untreaty.un.org/
-oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
-La Conv. non si applica alle Isole Färöer e alla Groenlandia.
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si
+possono consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
+La Conv. non s'applica alle Isole Färöer ed alla Groenlandia.
+La Conv. non s'applica a Tokelau.
+
+43
+
+0.814.03
+
+44
+
+Protezione dell'equilibrio ecologico
