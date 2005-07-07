@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2004-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20040803/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20040803-fr-pdf-a.pdf"
+version: "2005-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20050708/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20050708-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 30 juillet 2003
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 12 octobre 2004)
+(Etat le 6 septembre 2005)
 
 Les Parties à la présente Convention,
 reconnaissant que les polluants organiques persistants possèdent des propriétés toxiques, résistent à la dégradation, s’accumulent dans les organismes vivants et sont
@@ -155,26 +155,25 @@ b.
 limite la production et l’utilisation des substances chimiques inscrites à
 l’annexe B, conformément aux dispositions de ladite annexe.
 
-2 Chaque Partie prend des mesures pour s’assurer:
-
-a.
-
-que toute substance chimique inscrite à l’annexe A ou à l’annexe B est
-importée uniquement:
 3
 
 0.814.03
 
 Protection de l'équilibre écologique
 
-i)
+2 Chaque Partie prend des mesures pour s’assurer:
 
-en vue d’une élimination écologiquement rationnelle telle que prévue à
+4
+
+a.
+
+que toute substance chimique inscrite à l’annexe A ou à l’annexe B est
+importée uniquement:
+i) en vue d’une élimination écologiquement rationnelle telle que prévue à
 l’al. d) du par. 1 de l’art. 6; ou
-en vue d’une utilisation ou dans un but autorisés pour cette Partie en
+ii) en vue d’une utilisation ou dans un but autorisés pour cette Partie en
 vertu de l’annexe A ou de l’annexe B;
 
-ii)
 b.
 
 que toute substance chimique inscrite à l’annexe A bénéficiant d’une dérogation spécifique concernant la production ou l’utilisation, ou toute substance chimique inscrite à l’annexe B bénéficiant d’une dérogation spécifique
@@ -211,6 +210,10 @@ Convention» comprend, s’agissant d’une substance chimique donnée, tout
 Etat ou organisation régionale d’intégration économique qui n’a pas accepté
 d’être tenu par les dispositions de la Convention pour cette substance chimique.
 
+Polluants organiques persistants
+
+0.814.03
+
 3 Chaque Partie qui applique un ou des régimes de réglementation et d’évaluation
 
 des nouveaux pesticides ou des nouvelles substances chimiques industrielles prend
@@ -218,13 +221,6 @@ des mesures de réglementation visant à prévenir la production et l’utilisat
 nouveaux pesticides ou de nouvelles substances chimiques industrielles qui, compte
 tenu des critères énoncés au par. 1 de l’Annexe D, présentent les caractéristiques de
 polluants organiques persistants.
-
-4
-
-Polluants organiques persistants
-
-0.814.03
-
 4 Chaque Partie qui applique un ou des régimes de réglementation et d’évaluation
 
 des pesticides ou des substances chimiques industrielles prend, s’il y a lieu, en
@@ -273,6 +269,13 @@ une liste des dates d’expiration pour chaque dérogation spécifique enregistr
 
 tariat, faire enregistrer un ou plusieurs types de dérogations spécifiques prévues à
 l’annexe A ou à l’annexe B.
+
+5
+
+0.814.03
+
+Protection de l'équilibre écologique
+
 4 A moins qu’une date antérieure ne soit indiquée dans le registre par une Partie, ou
 
 qu’une prorogation ne soit accordée conformément au par. 7, toutes les dérogations
@@ -282,14 +285,9 @@ spécifiques enregistrées expirent cinq ans après la date d’entrée en vigue
 inscriptions au registre.
 6 Préalablement à l’examen d’une inscription au registre, la Partie concernée soumet
 
-au Secrétariat un rapport attestant que l’enregistrement de cette dérogation reste nécessaire. Le Secrétariat distribue ce rapport à toutes les Parties. L’examen de la
-5
-
-0.814.03
-
-Protection de l'équilibre écologique
-
-dérogation s’effectue sur la base de toutes les informations disponibles. La Conférence des Parties peut faire à ce sujet toute recommandation qu’elle estime appropriée à la Partie concernée.
+au Secrétariat un rapport attestant que l’enregistrement de cette dérogation reste nécessaire. Le Secrétariat distribue ce rapport à toutes les Parties. L’examen de la dérogation s’effectue sur la base de toutes les informations disponibles. La Conférence
+des Parties peut faire à ce sujet toute recommandation qu’elle estime appropriée à la
+Partie concernée.
 7 Sur demande de la Partie concernée, la Conférence des Parties peut décider de pro-
 
 roger une dérogation spécifique pour une période pouvant aller jusqu’à cinq ans. En
@@ -326,6 +324,11 @@ ii) une évaluation de l’efficacité des législations et politiques appliqué
 par la Partie pour gérer ces rejets;
 iii) des stratégies visant à assurer le respect des obligations au titre du présent paragraphe, compte tenu des évaluations prévues aux points i) et
 ii);
+
+Polluants organiques persistants
+
+0.814.03
+
 iv) des mesures visant à faire connaître les stratégies susmentionnées et à
 promouvoir l’éducation et la formation en la matière;
 v) un examen de ces stratégies tous les cinq ans, pour déterminer dans
@@ -333,11 +336,6 @@ quelle mesure elles ont permis à la Partie de s’acquitter des obligations
 au titre du présent paragraphe; les résultats de ces examens figureront
 dans les rapports présentés en application de l’art. 15;
 vi) un calendrier de mise en œuvre du plan d’action, y compris des stratégies et mesures qui y sont énoncées;
-
-Polluants organiques persistants
-
-0.814.03
-
 b.
 
 encourager l’application de mesures matériellement possibles et pratiques
@@ -361,8 +359,7 @@ recensées comme justifiant ce traitement dans le cadre de son plan d’action,
 en se concentrant initialement sur les catégories de sources énumérées dans
 la partie II de l’annexe C. En tout état de cause, l’utilisation des meilleures
 techniques disponibles pour les sources nouvelles à l’intérieur des catégories
-énumérées dans la partie II de ladite annexe sera introduite aussitôt que possible et au plus tard quatre ans après l’entrée en vigueur de la présente Convention pour cette Partie. Pour les catégories ainsi recensées, les Parties
-encourageront le recours aux meilleures pratiques environnementales. Pour
+énumérées dans la partie II de ladite annexe sera introduite aussitôt que possible et au plus tard quatre ans après l’entrée en vigueur de la présente Convention pour cette Partie. Pour les catégories ainsi recensées, les Parties encourageront le recours aux meilleures pratiques environnementales. Pour
 l’application des meilleures techniques disponibles et des meilleures pratiques environnementales, les Parties devraient tenir compte des directives
 générales sur les mesures de prévention et de réduction des rejets figurant à
 l’annexe C ainsi que des directives sur les meilleures techniques disponibles
@@ -379,21 +376,20 @@ que celles énumérées à la partie III de l’annexe C pour lesquelles cette
 Partie ne l’a pas fait en vertu de l’al. d).
 Dans l’application des meilleures techniques disponibles et des meilleures
 pratiques environnementales, les Parties devraient tenir compte des directives générales sur les mesures de prévention et de réduction des rejets
-figurant à l’annexe C ainsi que des directives sur les meilleures techniques
-disponibles et les meilleures pratiques environnementales qui seront
-adoptées par décision de la Conférence des Parties;
-
-f.
-
-aux fins du présent paragraphe et de l’annexe C:
-i) par «meilleures techniques disponibles», on entend le stade de développement le plus efficace et avancé des activités et de leurs modes
-d’exploitation, démontrant l’aptitude pratique de techniques particulières à constituer, en principe, la base de limitations des rejets visant à
 7
 
 0.814.03
 
 Protection de l'équilibre écologique
 
+figurant à l’annexe C ainsi que des directives sur les meilleures techniques
+disponibles et les meilleures pratiques environnementales qui seront
+adoptées par décision de la Conférence des Parties;
+f.
+
+aux fins du présent paragraphe et de l’annexe C:
+i) par «meilleures techniques disponibles», on entend le stade de développement le plus efficace et avancé des activités et de leurs modes
+d’exploitation, démontrant l’aptitude pratique de techniques particulières à constituer, en principe, la base de limitations des rejets visant à
 prévenir et, lorsque cela s’avère impossible, à réduire de manière générale les rejets des substances chimiques énumérées à la partie I de
 l’annexe C et leur impact sur l’environnement dans son ensemble. A cet
 égard,
@@ -416,13 +412,15 @@ moins un an après la date d’entrée en vigueur:
 a. de la présente Convention à l’égard de la Partie concernée, ou
 b. d’un amendement à l’annexe C pour la Partie concernée, lorsque la
 source est soumise aux dispositions de la présente Convention uniquement en vertu de cet amendement.
-g.
 
-Art. 6
+g.
 
 des valeurs limites de rejets ou des normes de fonctionnement peuvent être
 utilisées par une Partie pour s’acquitter de ses obligations en matière de
 meilleures techniques disponibles en vertu du présent paragraphe.
+
+Art. 6
+
 Mesures propres à réduire ou éliminer les rejets émanant de stocks
 et déchets
 
@@ -432,9 +430,14 @@ l’annexe A ou à l’annexe B, ou en contenant, et les déchets, y compris les
 articles réduits à l’état de déchets, constitués de substances chimiques inscrites à
 l’annexe A, B ou C, en contenant, ou contaminés par ces substances soient gérés de
 manière à protéger la santé humaine et l’environnement, chaque Partie:
-a.
 
 8
+
+Polluants organiques persistants
+
+0.814.03
+
+a.
 
 élabore des stratégies appropriées pour identifier:
 i) les stocks constitués de substances chimiques inscrites à l’annexe A ou
@@ -442,10 +445,6 @@ i) les stocks constitués de substances chimiques inscrites à l’annexe A ou
 ii) les produits et articles en circulation et les déchets constitués d’une
 substance chimique inscrite à l’annexe A, B ou C, en contenant, ou
 contaminés par cette substance;
-
-Polluants organiques persistants
-
-0.814.03
 
 b.
 
@@ -488,6 +487,13 @@ manière écologiquement rationnelle.
 2 La Conférence des Parties coopère étroitement avec les organes appropriés de la
 
 Convention de Bâle sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination pour, notamment:
+
+9
+
+0.814.03
+
+Protection de l'équilibre écologique
+
 a.
 
 établir les niveaux de destruction et de transformation irréversible nécessaires pour garantir que les caractéristiques des polluants organiques persistants
@@ -497,18 +503,14 @@ b.
 
 déterminer les méthodes dont ils considèrent qu’elles constituent l’élimination écologiquement rationnelle visée ci-dessus;
 
-9
-
-0.814.03
 c.
-
-Art. 7
-
-Protection de l'équilibre écologique
 
 s’employer à établir, le cas échéant, les niveaux de concentration des substances chimiques inscrites aux annexes A, B et C afin de définir la faible
 teneur en polluants organiques persistants mentionnée au point ii) de l’al. d)
 du par. 1.
+
+Art. 7
+
 Plans de mise en œuvre
 
 1 Chaque Partie:
@@ -555,21 +557,22 @@ l’annexe D. Si le Secrétariat estime que la proposition comporte bien ces inf
 
 l’annexe D d’une manière souple et transparente, en tenant compte de façon intégrée
 et équilibrée de toutes les informations fournies.
+
+10
+
+Polluants organiques persistants
+
+0.814.03
+
 4 Si le Comité décide que:
 
 a.
-
-10
 
 la proposition répond aux critères de sélection, il communique, par l’intermédiaire du Secrétariat, la proposition et l’évaluation du Comité à toutes les
 Parties et aux observateurs et les invite à présenter les informations requises
 à l’Annexe E;
 
-Polluants organiques persistants
-
 b.
-
-0.814.03
 
 la proposition ne répond pas aux critères de sélection, il en informe, par
 l’intermédiaire du Secrétariat, toutes les Parties et les observateurs et communique la proposition et l’évaluation du Comité à toutes les Parties et la
@@ -609,6 +612,12 @@ b.
 qu’il ne doit pas être donné suite à la proposition, il communique, par l’intermédiaire du Secrétariat, le descriptif des risques à toutes les Parties et aux
 observateurs et rejette la proposition.
 
+11
+
+0.814.03
+
+Protection de l'équilibre écologique
+
 8 Pour toute proposition rejetée conformément à l’al. b) du par. 7, une Partie peut
 
 demander à la Conférence des Parties d’examiner la possibilité de charger le Comité
@@ -616,12 +625,6 @@ de demander des informations supplémentaires à la Partie ayant présenté la p
 période écoulée, et sur la base de toutes informations reçues, le Comité réexamine la
 proposition conformément au par. 6 avec un rang de priorité à décider par la Conférence des Parties. Si, à la suite de cette procédure, le Comité rejette à nouveau la
 proposition, la Partie peut contester la décision du Comité, et la Conférence des Parties examine la question à sa session suivante. La Conférence des Parties peut décider, sur la base du descriptif des risques établi conformément à l’annexe E et compte
-11
-
-0.814.03
-
-Protection de l'équilibre écologique
-
 tenu de l’évaluation du Comité et de toute information supplémentaire fournie par
 une Partie ou un observateur, qu’il doit être donné suite à la proposition. Si la Conférence des Parties décide qu’il doit être donné suite à la proposition, le Comité établit
 l’évaluation de la gestion des risques.
@@ -663,13 +666,18 @@ des organisations intergouvernementales et non gouvernementales.
 
 rité des personnes ainsi que la salubrité et la protection de l’environnement ne sont
 pas considérées comme confidentielles. Les Parties qui échangent d’autres informations en application de la Convention respectent le caractère confidentiel des informations comme mutuellement convenu.
+
+12
+
+Polluants organiques persistants
+
 Art. 10
+
+0.814.03
 
 Information, sensibilisation et éducation du public
 
 1 Chaque Partie, dans la mesure de ses moyens, favorise et facilite:
-
-12
 
 a.
 
@@ -679,10 +687,6 @@ b.
 
 la fourniture au public de toutes les informations disponibles sur les polluants organiques persistants, compte tenu des dispositions du par. 5 de
 l’art. 9;
-
-Polluants organiques persistants
-
-0.814.03
 
 c.
 
@@ -733,6 +737,12 @@ Recherche-développement et surveillance
 
 niveaux national et international, des activités appropriées de recherche-développement, de surveillance et de coopération concernant les polluants organiques persistants et, le cas échéant, les solutions de remplacement et les polluants organiques
 persistants potentiels, portant notamment sur les points suivants:
+13
+
+0.814.03
+
+Protection de l'équilibre écologique
+
 a.
 
 sources et rejets dans l’environnement;
@@ -752,11 +762,6 @@ effets sur la santé humaine et l’environnement;
 e.
 
 impacts socio-économiques et culturels;
-13
-
-0.814.03
-
-Protection de l'équilibre écologique
 
 f.
 
@@ -814,19 +819,18 @@ que appropriée à la demande de Parties qui sont des pays en développement ou 
 
 priée aux Parties qui sont des pays en développement ou à économie en transition
 afin de les aider, compte tenu de leurs besoins particuliers, à développer et à renforcer leurs moyens de s’acquitter de leurs obligations au titre de la Convention.
-3 A cet égard, l’assistance technique devant être fournie par les pays développés
-
-Parties, et d’autres Parties dans la mesure de leurs moyens, comprend, selon qu’il
-convient et comme convenu d’un commun accord, la fourniture d’une assistance
-technique pour le renforcement des capacités aux fins d’exécution des obligations au
-titre de la Convention. La Conférence des Parties donnera des directives supplémentaires en la matière.
-
 14
 
 Polluants organiques persistants
 
 0.814.03
 
+3 A cet égard, l’assistance technique devant être fournie par les pays développés
+
+Parties, et d’autres Parties dans la mesure de leurs moyens, comprend, selon qu’il
+convient et comme convenu d’un commun accord, la fourniture d’une assistance
+technique pour le renforcement des capacités aux fins d’exécution des obligations au
+titre de la Convention. La Conférence des Parties donnera des directives supplémentaires en la matière.
 4 Les Parties prennent, le cas échéant, des dispositions pour fournir une assistance
 
 technique et favoriser le transfert de technologie aux Parties qui sont des pays en
@@ -868,18 +872,18 @@ Convention par d’autres sources et voies bilatérales, régionales ou multilat
 vement de leurs engagements au titre de la Convention dépendra de la mesure dans
 laquelle les pays développés Parties s’acquitteront effectivement de leurs engagements au titre de la Convention en ce qui concerne les ressources financières,
 l’assistance technique et le transfert de technologie. Il sera pleinement tenu compte
-du fait qu’un développement économique et social durable et l’élimination de la
-pauvreté sont, pour les pays en développement Parties, la priorité absolue, compte
-dûment tenu de la nécessité de protéger la santé humaine et l’environnement.
-5 Les Parties tiennent pleinement compte des besoins spécifiques et de la situation
-
-particulière des pays les moins avancés et des petits Etats insulaires en développement lorsqu’elles prennent des décisions concernant le financement.
 15
 
 0.814.03
 
 Protection de l'équilibre écologique
 
+du fait qu’un développement économique et social durable et l’élimination de la
+pauvreté sont, pour les pays en développement Parties, la priorité absolue, compte
+dûment tenu de la nécessité de protéger la santé humaine et l’environnement.
+5 Les Parties tiennent pleinement compte des besoins spécifiques et de la situation
+
+particulière des pays les moins avancés et des petits Etats insulaires en développement lorsqu’elles prennent des décisions concernant le financement.
 6 Il est défini par les présentes un mécanisme pour la fourniture aux Parties qui sont
 
 des pays en développement ou à économie en transition de ressources financières
@@ -924,19 +928,19 @@ entre elles.
 8 La Conférence des Parties examine, au plus tard à sa deuxième réunion et par la
 
 suite périodiquement, l’efficacité du mécanisme institué en vertu du présent article,
-sa capacité à faire face aux besoins en évolution des Parties qui sont des pays en développement ou à économie en transition, les critères et directives visés au par. 7, le
+sa capacité à faire face aux besoins en évolution des Parties qui sont des pays en dé16
+
+Polluants organiques persistants
+
+0.814.03
+
+veloppement ou à économie en transition, les critères et directives visés au par. 7, le
 niveau de financement ainsi que l’efficacité des organismes institutionnels chargés
 de gérer le mécanisme de financement. Sur la base de cet examen, elle prend des
 mesures appropriées, le cas échéant, pour améliorer l’efficacité du mécanisme, notamment en formulant des recommandations et directives sur les mesures à prendre
 pour garantir des ressources financières adéquates et régulières afin de répondre aux
 besoins des Parties.
-16
-
-Polluants organiques persistants
-
 Art. 14
-
-0.814.03
 
 Arrangements financiers provisoires
 
@@ -985,6 +989,12 @@ quement par la suite à des intervalles dont elle décidera, la Conférence des 
 décide de la mise en place d’arrangements lui permettant de disposer de données de
 surveillance comparables sur la présence des substances chimiques inscrites aux annexes A, B et C, ainsi que sur leur propagation dans l’environnement aux niveaux
 régional et mondial. Ces arrangements:
+17
+
+0.814.03
+
+Protection de l'équilibre écologique
+
 a.
 
 devraient être mis en œuvre par les Parties sur une base régionale, s’il y a
@@ -997,12 +1007,7 @@ b.
 peuvent être complétés si nécessaire, compte tenu des différences entre
 régions et de leurs capacités à réaliser des activités de surveillance;
 
-17
-
-0.814.03
 c.
-
-Protection de l'équilibre écologique
 
 prévoient l’établissement de rapports à la Conférence des Parties sur les
 résultats des activités de surveillance aux niveaux régional et mondial, à des
@@ -1062,19 +1067,18 @@ visée à l’al. a) du par. 2.
 4 Toute déclaration faite en application du par. 2 ou 3 reste en vigueur jusqu’à
 
 l’expiration du délai stipulé dans cette déclaration ou jusqu’à l’expiration d’un délai
-de trois mois à compter du dépôt de la notification écrite de sa révocation auprès du
-dépositaire.
-5 L’expiration d’une déclaration, la notification de la révocation d’une déclaration ou
-
-le dépôt d’une nouvelle déclaration n’affecte en rien la procédure engagée devant un
-tribunal arbitral ou la Cour internationale de Justice, à moins que les parties au différend n’en conviennent autrement.
-
 18
 
 Polluants organiques persistants
 
 0.814.03
 
+de trois mois à compter du dépôt de la notification écrite de sa révocation auprès du
+dépositaire.
+5 L’expiration d’une déclaration, la notification de la révocation d’une déclaration ou
+
+le dépôt d’une nouvelle déclaration n’affecte en rien la procédure engagée devant un
+tribunal arbitral ou la Cour internationale de Justice, à moins que les parties au différend n’en conviennent autrement.
 6 Si les parties à un différend n’ont pas accepté le même moyen de règlement ou
 
 l’une des procédures prévues au par. 2, et si elles ne sont pas parvenues à régler leur
@@ -1124,6 +1128,12 @@ d.
 examine et prend toute autre mesure nécessaire à la réalisation des objectifs
 de la Convention.
 
+19
+
+0.814.03
+
+Protection de l'équilibre écologique
+
 6 La
 
 Conférence des Parties crée, à sa première réunion, un organe subsidiaire
@@ -1134,11 +1144,6 @@ les membres du Comité d’étude des polluants organiques persistants sont
 nommés par la Conférence des Parties. Le Comité est composé de spécialistes de l’évaluation ou de la gestion des substances chimiques désignés par
 les gouvernements. Les membres du Comité sont nommés sur la base d’une
 répartition géographique équitable;
-19
-
-0.814.03
-
-Protection de l'équilibre écologique
 
 b.
 
@@ -1191,6 +1196,10 @@ d.
 établir et transmettre aux Parties des rapports périodiques fondés sur les
 informations reçues en vertu de l’art. 15 et d’autres informations disponibles;
 
+Polluants organiques persistants
+
+0.814.03
+
 e.
 
 conclure, sous la supervision de la Conférence des Parties, les arrangements
@@ -1202,10 +1211,6 @@ f.
 s’acquitter des autres tâches de secrétariat spécifiées dans la Convention et
 de toutes autres fonctions qui pourraient lui être confiées par la Conférence
 des Parties.
-
-Polluants organiques persistants
-
-0.814.03
 
 3 Les fonctions de secrétariat de la présente Convention sont assurées par le Direc-
 
@@ -1250,16 +1255,17 @@ questions à caractère scientifique, technique ou administratif.
 3 La proposition, l’adoption et l’entrée en vigueur d’annexes supplémentaires à la
 
 Convention sont régies par la procédure suivante:
-a.
-
-les annexes supplémentaires sont proposées et adoptées selon la procédure
-énoncée aux par. 1, 2 et 3 de l’art. 21;
 
 21
 
 0.814.03
 
 Protection de l'équilibre écologique
+
+a.
+
+les annexes supplémentaires sont proposées et adoptées selon la procédure
+énoncée aux par. 1, 2 et 3 de l’art. 21;
 
 b.
 
@@ -1321,7 +1327,6 @@ droit de vote dans les domaines qui relèvent de leur compétence, d’un nombre
 voix égal au nombre de leurs Etats membres qui sont Parties à la Convention. Elles
 n’exercent pas leur droit de vote si l’un quelconque de leurs Etats membres exerce le
 sien, et inversement.
-
 22
 
 Polluants organiques persistants
@@ -2293,15 +2298,19 @@ informations sur les solutions de remplacement et autres informations pertinente
 
 Polluants organiques persistants
 
-Champ d’application de la convention le 3 août 2004
+Champ d’application le 8 juillet 2005
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
 Afrique du Sud
+Albanie
 Allemagne
 Antigua-et-Barbuda
+Argentine*
 Arménie
 Australie*
 Autriche*
@@ -2312,40 +2321,38 @@ Bénin
 Bolivie
 Botswana*
 Brésil
+Bulgarie
+Burkina Faso
 Canada*
+Chili
+Chine*
+Hong Kong
+Macao
+Chypre
+Communauté européenne
+(CE/UE/CEE)*
+Congo (Kinshasa)
 Corée (Nord)
-Côte d’Ivoire
+Côte d'Ivoire
 Danemarka
 Djibouti
 Dominique
 Egypte
 Emirats arabes unis
 Equateur
+Erythrée
 Espagne
 Ethiopie
 Fidji
 Finlande
 France
 Ghana
-Iles Cook
-Iles Salomon
-Islande
-Japon
-Lesotho
-Liban
-Libéria
-Luxembourg
-Macédoine
-Mali
-Maroc
-Marshall, Iles
-Maurice*
-Mexique
-Moldova*
 
 4 septembre
+4 octobre
 25 avril
 10 septembre
+25 janvier
 26 novembre
 20 mai
 27 août
@@ -2356,42 +2363,20 @@ Moldova*
 3 juin
 28 octobre
 16 juin
+20 décembre
+31 décembre
 23 mai
-26 août
 20 janvier
-17 décembre
-11 mars
-8 août
-2 mai
-11 juillet
-7 juin
-28 mai
-9 janvier
-20 juin
-3 septembre
-17 février
-30 mai
-29 juin
-28 juillet
-29 mai
-30 août
-23 janvier
-3 janvier
-23 mai
-7 février
-27 mai
-5 septembre
-15 juin
-27 janvier
-13 juillet
-10 février
-7 avril
-
-Entrée en vigueur
+13 août
+13 août
+13 août
+7 mars
 
 2002
+2004
 2002
 2003
+2005
 2003
 2004
 2002
@@ -2401,41 +2386,21 @@ Entrée en vigueur
 2004
 2003
 2002 A
+2004
+2004
 2004
 2001
-2002 A
-2004
-2003
-2004
-2003 A
-2003
-2002
+2005
 2004
 2004
-2003
-2001
-2002
 2004
-2003
-2004 A
-2004 A
-2002
-2002 A
-2002
-2003
-2002 A
-2003
-2004
-2003
-2004
-2003 A
-2004
-2003
-2004
+2005 A
 
 17 mai
+2 janvier
 17 mai
 17 mai
+25 avril
 17 mai
 18 août
 17 mai
@@ -2446,7 +2411,77 @@ Entrée en vigueur
 17 mai
 17 mai
 14 septembre
+20 mars
+31 mars
 17 mai
+20 avril
+11 novembre
+11 novembre
+11 novembre
+5 juin
+
+2004
+2005
+2004
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2005
+2004
+2005
+2004
+2004
+2004
+2005
+
+16 novembre
+23 mars
+26 août
+20 janvier
+17 décembre
+11 mars
+8 août
+2 mai
+11 juillet
+7 juin
+10 mars
+28 mai
+9 janvier
+20 juin
+3 septembre
+17 février
+30 mai
+
+2004
+2005 A
+2002 A
+2004
+2003
+2004
+2003 A
+2003
+2002
+2004
+2005 A
+2004
+2003
+2001
+2002
+2004
+2003
+
+14 février
+21 juin
 17 mai
 17 mai
 17 mai
@@ -2455,28 +2490,16 @@ Entrée en vigueur
 17 mai
 17 mai
 5 septembre
+8 juin
 26 août
 17 mai
 17 mai
 17 mai
 17 mai
 17 mai
-27 septembre
-26 octobre
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-25 août
-17 mai
-13 septembre
-17 mai
-11 octobre
-17 mai
-6 juillet
 
+2005
+2005
 2004
 2004
 2004
@@ -2485,35 +2508,7 @@ Entrée en vigueur
 2004
 2004
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
+2005
 2004
 2004
 2004
@@ -2531,11 +2526,37 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Honduras
+Iles Cook
+Iles Marshall
+Iles Salomon
+Islande
+Japon
+Jordanie
+Kenya
+Kiribati
+Lesotho
+Lettonie
+Liban
+Libéria
+Libye
+Liechtenstein*
+Luxembourg
+Macédoine
+Mali
+Maroc
+Maurice*
+Mexique
+Moldova*
+Monaco
 Mongolie
 Myanmar
+Namibie
 Nauru
 Nigéria
 Norvège
+Nouvelle-Zélandeb
+Oman
 Ouganda
 Panama
 Papouasie-Nouvelle-Guinée
@@ -2543,32 +2564,45 @@ Paraguay
 Pays-Bas
 Philippines
 Portugal
+Qatar
 République tchèque
+Roumanie
+Royaume-Uni
 Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
-Samoa
-Sénégal
-Sierra Leone
-Slovaquie*
-Slovénie*
-Suède
-Suisse
-Tanzanie
-Tchad
-Togo
-Trinité-et-Tobago
-Tunisie
-Tuvalu
-Uruguay
-Vietnam
-Yémen
 
+23 mai
+29 juin
+27 janvier
+28 juillet
+29 mai
+30 août
+8 novembre
+24 septembre
+7 septembre
+23 janvier
+28 octobre
+3 janvier
+23 mai
+14 juin
+3 décembre
+7 février
+27 mai
+5 septembre
+15 juin
+13 juillet
+10 février
+7 avril
+20 octobre
 30 avril
 19 avril
+24 juin
 9 mai
 24 mai
 11 juillet
+24 septembre
+19 janvier
 20 juillet
 5 mars
 7 octobre
@@ -2576,73 +2610,95 @@ Yémen
 28 janvier
 27 février
 15 juillet
+10 décembre
 6 août
+28 octobre
+17 janvier
 5 juin
 4 octobre
 21 mai
-4 février
-8 octobre
-26 septembre
-5 août
-4 mai
-8 mai
-30 juillet
-30 avril
-10 mars
-22 juillet
-13 décembre
-17 juin
-19 janvier
-9 février
-22 juillet
-9 janvier
-
-*
-
-a
 
 42
 
 Entrée en vigueur
 
-2004
+2005
 2004 A
-2002
-2004
-2002
-2004 A
-2003
-2003
-2004
-2002
-2004
-2004
-2002
-2002 A
-2002 A
-2004 A
-2002
-2003
 2003 A
+2004 A
 2002
+2002 A
+2004
+2004
 2004
 2002
+2004
+2003
+2002 A
+2005 A
+2004
+2003
+2004
+2003
+2004
+2004
 2003
 2004
 2004
 2004
-2002 A
-2004
 2004 A
+2005 A
+2002
 2004
 2002
 2004
+2005
+2004 A
+2003
+2003
+2004
+2002
+2004
+2004
+2004 A
+2002
+2004
+2005
+2002 A
+2002 A
+2004 A
 
+21 août
+27 septembre
+17 mai
+26 octobre
+17 mai
+17 mai
+6 février
+23 décembre
+6 décembre
+17 mai
+26 janvier
+17 mai
+17 mai
+12 septembre
+3 mars
+17 mai
+25 août
+17 mai
+13 septembre
+11 octobre
+17 mai
+6 juillet
+18 janvier
 29 juillet
 18 juillet
+22 septembre
 17 mai
 22 août
 17 mai
+23 décembre
+19 avril
 18 octobre
 17 mai
 17 mai
@@ -2650,63 +2706,188 @@ Entrée en vigueur
 17 mai
 27 mai
 13 octobre
+10 mars
 17 mai
+26 janvier
+17 avril
 17 mai
 17 mai
 19 août
+
+2005
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2004
+2005
+2004
+2004
+2005
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2005
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2005
+2005
+2004
+2004
+2004
+
+0.814.03
+
+Polluants organiques persistants
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Samoa
+Sénégal
+Sierra Leone
+Singapour
+Slovaquie*
+Slovénie*
+Suède
+Suisse
+Tanzanie
+Tchad
+Thaïlande
+Togo
+Trinité-et-Tobago
+Tunisie
+Tuvalu
+Uruguay
+Venezuela*
+Vietnam
+Yémen
+
+4 février
+8 octobre
+26 septembre
+24 mai
+5 août
+4 mai
+8 mai
+30 juillet
+30 avril
+10 mars
+31 janvier
+22 juillet
+13 décembre
+17 juin
+19 janvier
+9 février
+19 avril
+22 juillet
+9 janvier
+
+*
+
+a
+b
+
+Entrée en vigueur
+
+2002
+2003
+2003 A
+2005
+2002
+2004
+2002
+2003
+2004
+2004
+2005
+2004
+2002 A
+2004
+2004 A
+2004
+2005
+2002
+2004
+
 17 mai
 17 mai
 17 mai
+22 août
 17 mai
 2 août
 17 mai
 17 mai
 29 juillet
 8 juin
+1er mai
 20 octobre
 17 mai
 15 septembre
 17 mai
 17 mai
+18 juillet
 17 mai
 17 mai
 
 2004
 2004
 2004
+2005
 2004
 2004
 2004
 2004
 2004
 2004
+2005
 2004
 2004
 2004
 2004
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
+2005
 2004
 2004
 
-Déclarations, voir ci-après.
-Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
-être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
-ou obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne.
-La convention n’est pas applicable aux îles Féroé et Groenland.
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+Exclusion territoriale à l'égard des îles Féroés et du Groenland.
+La Convention ne s’applique pas aux Tokélaou.
+
+43
+
+0.814.03
+
+44
+
+Protection de l'équilibre écologique
