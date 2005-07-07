@@ -4,8 +4,8 @@ sr: "0.814.325"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/664"
 title: "Protocollo del 24 giugno 1998 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo agli inquinanti organici persistenti (con Allegati)"
 lang: "it"
-version: "2003-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20031023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20031023-it-pdf-a.pdf"
+version: "2005-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20050708/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20050708-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 19 settembre 20002
 Ratificato con strumenti depositati dalla Svizzera il 14 novembre 2000
 Entrato in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 16 dicembre 2003)
+(Stato 6 settembre 2005)
 
 Le Parti,
 determinate ad applicare la Convenzione del 13 novembre 19793 sull’inquinamento
@@ -48,7 +48,7 @@ sviluppo;
 
 RU 2003 4425; FF 2000 2789
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell'ediz. franc. della
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
 RU 2003 4423
@@ -238,9 +238,7 @@ c)
 
 0.814.325
 
-riservare le materie enumerate all’annesso II esclusivamente agli usi
-descritti, in conformità al regime di applicazione specificato nel presente
-annesso.
+riservare le materie enumerate all’annesso II esclusivamente agli usi descritti, in conformità al regime di applicazione specificato nel presente annesso.
 
 2. Le disposizioni del capoverso b) del paragrafo 1 qui sopra entrano in vigore per
 ciascuna materia alla data in cui è posto fine alla sua produzione, o alla data in cui la
@@ -251,7 +249,7 @@ che contengono queste materie, e prendere misure appropriate affinché questi ri
 e tali articoli, quando diverranno rifiuti, siano distrutti o eliminati in modo ecologicamente razionale.
 4. Ai fini dei paragrafi 1 a 3 qui sopra, l’interpretazione dei termini «rifiuti» ed
 «eliminazione» e dell’espressione «in modo ecologicamente razionale» deve essere
-compatibile con quella fornita nella Convenzione di Basilea sul controllo dei movimenti transfrontalieri di rifuti pericolosi e loro eliminazione.
+compatibile con quella fornita nella Convenzione di Basilea sul controllo dei movimenti transfrontalieri di rifiuti pericolosi e loro eliminazione.
 5. Ciascuna Parte:
 a)
 
@@ -277,17 +275,16 @@ riduzione delle emissioni, che producono nell’insieme decurtazioni
 equivalenti delle emissioni;
 iv) valori limite almeno altrettanto rigorosi di quelli specificati nell’annesso IV riguardo a ciascuna fonte fissa esistente che entra a far parte di
 una categoria citata nel presente annesso, nella misura in cui ciò è
-
+tecnicamente ed economicamente possibile, in considerazione
+dell’annesso V. Oppure, ogni Parte può applicare altre strategie di riduzione delle emissioni, che producono, nell’insieme, equivalenti decurtazioni delle emissioni;
 5
 
 0.814.325
 
-v)
-
 Protezione dell'equilibrio ecologico
 
-tecnicamente ed economicamente possibile, in considerazione
-dell’annesso V. Oppure, ogni Parte può applicare altre strategie di riduzione delle emissioni, che producono, nell’insieme, equivalenti decurtazioni delle emissioni;
+v)
+
 misure efficaci per lottare contro le emissioni provenienti da fonti
 mobili in considerazione dell’annesso VII.
 
@@ -313,9 +310,10 @@ destinati ad essere utilizzati per ricerche di laboratorio o come campioni di ri
 dell’articolo 3 per una determinata materia; la deroga tuttavia non deve essere
 concessa o utilizzata in maniera opposta agli obiettivi del presente Protocollo ma
 unicamente ai fini ed alle condizioni di seguito enunciate:
-a)
 
 6
+
+a)
 
 se si tratta di ricerche diverse da quelle di cui al paragrafo 1 qui sopra, con le
 seguenti condizioni:
@@ -330,17 +328,20 @@ prese, se del caso, misure per attenuare gli effetti dello scarico e che
 siano riesaminate le misure di confinamento prima di riprendere le
 ricerche;
 
-Inquinanti organici persistenti – Prot. del 1998
-
-0.814.325
-
 b)
 
 ai fini della gestione di una situazione d’emergenza che minaccia la sanità
 pubblica, a condizione:
 i) che la Parte interessata non disponga di nessun altro mezzo appropriato
 per far fronte alla situazione,
-ii) che le misure adottate siano proporzionali all’ampiezza ed alla gravità
+
+Inquinanti organici persistenti – Prot. del 1998
+
+0.814.325
+
+ii)
+
+che le misure adottate siano proporzionali all’ampiezza ed alla gravità
 della situazione d’emergenza,
 iii) che siano prese tutte le precauzioni richieste per proteggere la salute e
 l’ambiente, accertando che la materia non sia utilizzata al di fuori della
@@ -395,6 +396,7 @@ deroga, ed una valutazione del loro contributo al volume totale di emissioni
 di detta materia in provenienza dal territorio delle parti.
 
 4. Il segretariato comunica a tutte le Parti le informazioni ricevute a titolo del paragrafo 3 qui sopra.
+
 7
 
 0.814.325
@@ -437,8 +439,7 @@ Art. 6
 Sensibilizzazione del pubblico
 
 Le Parti, in conformità alle loro leggi, regolamentazioni e prassi, prendono cura di
-promuovere la diffusione d’informazioni presso il grande pubblico, compresi i
-privati che utilizzano direttamente inquinanti organici persistenti, in particolare:
+promuovere la diffusione d’informazioni presso il grande pubblico, compresi i privati che utilizzano direttamente inquinanti organici persistenti, in particolare:
 a)
 
 informazioni, comunicate fra l’altro per mezzo dell’etichettatura, sulla valutazione dei rischi ed i pericoli;
@@ -579,9 +580,7 @@ Informazioni da comunicare
 a)
 
 ciascuna Parte, per il tramite del Segretario esecutivo della Commissione,
-comunica all’Organo esecutivo, ad intervalli regolari fissati dalle Parti
-riunite in seno all’Organo esecutivo, le misure che ha preso per applicare il
-presente Protocollo;
+comunica all’Organo esecutivo, ad intervalli regolari fissati dalle Parti riunite in seno all’Organo esecutivo, le misure che ha preso per applicare il presente Protocollo;
 
 b)
 
@@ -618,10 +617,9 @@ del Comitato d’applicazione di cui all’articolo 11 del presente Protocollo.
 2. Nelle sessioni dell’Organo esecutivo, le Parti verificano regolarmente l’avanzamento compiuto nell’esecuzione degli obblighi enunciati nel presente Protocollo.
 3. Nelle sessioni dell’Organo esecutivo, le Parti esaminano in che misura gli obblighi enunciati nel presente Protocollo sono sufficienti ed hanno l’efficienza richiesta.
 Per tali verifiche si terrà conto delle migliori informazioni scientifiche disponibili
-sugli effetti dei depositi di inquinanti organici persistenti, delle valutazioni dei
-progressi tecnologici, dell’evoluzione della situazione economica e della misura in
-cui gli obblighi relativi al livello delle emissioni sono rispettati. Le modalità, il
-metodo ed il calendario di queste verifiche sono stabiliti dalle Parti in una sessione
+sugli effetti dei depositi di inquinanti organici persistenti, delle valutazioni dei progressi tecnologici, dell’evoluzione della situazione economica e della misura in cui
+gli obblighi relativi al livello delle emissioni sono rispettati. Le modalità, il metodo
+ed il calendario di queste verifiche sono stabiliti dalle Parti in una sessione
 dell’Organo esecutivo. La prima verifica di questo tipo deve essere completata non
 oltre tre anni dopo l’entrata in vigore del presente Protocollo.
 Art. 11
@@ -670,8 +668,7 @@ di tale dichiarazione è stata presentata al Depositario.
 4. Il deposito di una nuova dichiarazione, la notifica di revoca di una dichiarazione,
 oppure lo scadere di una dichiarazione non pregiudicano in alcun modo la procedura
 intentata dinanzi alla Corte internazionale di Giustizia o al tribunale arbitrale, a
-meno che le Parti alla controversia non stabiliscano diversamente di comune
-accordo.
+meno che le Parti alla controversia non stabiliscano diversamente di comune accordo.
 5. Salvo nel caso in cui le Parti ad una controversia abbiano accettato lo stesso
 mezzo di soluzione di cui al paragrafo 2, se allo scadere di un termine di dodici mesi
 a decorrere dalla data in cui una Parte ha notificato all’altra l’esistenza di una
@@ -1236,10 +1233,9 @@ Al fine di determinare le migliori tecnologie disponibili, conviene tenere conto
 generale, o nei casi particolari, dei fattori di seguito enumerati in considerazione dei
 costi e vantaggi probabili della misura considerata e dei princìpi di precauzione e di
 prevenzione:
+–
 
 22
-
-–
 
 uso di una tecnologia poco inquinante;
 
@@ -1750,8 +1746,8 @@ colante con aggiunta di
 coke attivo/calce o soluzione di calcare, seguita
 da un passaggio in un
 filtro di tessuto.
-Aggiunta di H2O2
 2-5
+Aggiunta di H2O2
 (0,1 ng ET/m3)
 a
 
@@ -1803,6 +1799,7 @@ d’incenerimento.
 22. Le Parti possono considerare di adottare politiche che incentivano l’incenerimento dei rifiuti urbani e dei rifiuti d’ospedale in grandi impianti regionali invece
 che in piccoli inceneritori, rendendo così più economica l’applicazione delle migliori
 tecnologie disponibili.
+
 29
 
 0.814.325
@@ -1886,8 +1883,8 @@ Queste misure non
 sono realizzabili al
 100%
 
-– riciclaggio dei gas residuali (procedi- 40
 Bassi
+– riciclaggio dei gas residuali (procedi- 40
 mento di agglomeramento con deboli
 emissioni) e riduzione di circa il 35%
 dello scorrimento di gas residuali (ciò
@@ -1900,13 +1897,13 @@ molecolare
 – aggiunta di miscele calcare /carbone Efficacia elevata
 attivo
 (0,1 ng ET/m3) Medi
-– depuratori lavatori potenti. Impianto Forte tasso di
 Medi
+– depuratori lavatori potenti. Impianto Forte tasso di
 in servizio: AIRFINE (Voest Apline riduzione delle
-Stahl Linz) dal 1993 per 600 000
 emissioni
-Nm3/h; secondo impianto previsto
+Stahl Linz) dal 1993 per 600 000
 (0,2-0,4 ng
+Nm3/h; secondo impianto previsto
 nei Paesi Bassi (Hoogoven) nel 1998. ET/m3)
 
 Potrebbe essere ottenuto un tasso di 0,1 ng
@@ -2493,8 +2490,8 @@ infissi prima della chiusura del portellone.
 nei gas residuali provenienti da operazioni di scarico.
 – Procedimento di spegnimento del Nessuna
 coke ad emissioni ridotte (a secco, emissione
-nell’acqua
 ad es.).
+nell’acqua
 – Uso crescente di forni a grande vo- Considerevole
 lume, per ridurre il numero di aperture e la superficie delle zone da
 rendere stagne.
@@ -2528,14 +2525,14 @@ circuito
 chiuso.
 
 Costi d’investimento più È richiesto il
-più delle
-elevati che per il raffreddamento ad umido (ilvolte un adeguamento
-preriscaldamento del
+elevati che per il rafpiù delle
+freddamento ad umido (ilvolte un adepreriscaldamento del
+guamento
 coke e lo sfruttamento totale
 del calore residuo con- dell’impianto
 sentono di ridurre i costi. o la costruCosti d’investimento di zione di una
-oltre il 10% superiori a nuova cokeria.
-quelli degli impianti
+oltre il 10% superiori a nuova cokequelli degli impianti
+ria.
 classici.
 
 Rimanenti emissioni rispetto alle emissioni ottenute in mancanza di misure di riduzione.
@@ -2577,8 +2574,8 @@ Misure
 Livello delle emissioni
 (%) a
 
-3–10
 Ammodernamento dei
+3–10
 vecchi impianti mediante l’applicazione
 delle seguenti misure
 che consentono di ridurre le emissioni diffuse:
@@ -2618,8 +2615,8 @@ Livello delle emissioni
 
 – Evacuazione ed estrazione delle emissioni
 di particelle provenienti dal coke.
-40–50
 Tecniche collaudate di
+40–50
 produzione di anodi nei
 Paesi Bassi:
 – Forno di tipo nuovo
@@ -2694,8 +2691,8 @@ consentono di evitare
 l’uso di leganti a
 base di pece di
 catrame)
-1–5
 – anodi inerti.
+1–5
 Sistemi di precottura
 chiusi, con regolare alimentazione ad alluminio
 ed efficace regolazione
@@ -2717,10 +2714,6 @@ dispositivi elettrici di
 pulizia dei gas a
 umido
 – post-combustione termica
-
-Uso di pece con alto
-Elevato
-punto di fusione (impianti
 
 44
 
@@ -2748,7 +2741,7 @@ Un funzionamento difettoso
 può dare luogo ad importanti emissioni diffuse.
 
 Adeguamento Emissioni diffuse al
-momento dell’alimentadella tecnologia Soeder- zione, della rottura della
+della tecnomomento dell’alimentalogia Soeder- zione, della rottura della
 berg mediante crosta e del risollevamento
 contenimento dei punti di contatto metale modifica del lici.
 punto di alimentazione:
@@ -2759,8 +2752,6 @@ Bassi a medi
 
 Bassi
 Medi
-
-Bassi-medi
 
 Frequenti scintille ed archi
 elettrici. La pulizia dei gas
@@ -2776,6 +2767,9 @@ Misure
 Livello delle emissioni
 (%) a
 
+Uso di pece con alto
+Elevato
+punto di fusione (impianti
 HSS+VSS)
 – depurazione a secco
 negli impianti
@@ -2787,6 +2781,7 @@ preventivati
 
 Inconvenienti /osservazioni
 
+Bassi-medi
 Medi-elevati
 
 Rimanenti emissioni rispetto alle emissioni ottenute in mancanza di misure di riduzione.
@@ -2821,8 +2816,6 @@ HAP. Quando le emissioni di CO e d’idrocarburi totali sono deboli, quelle di H
 lo sono pure. Poiché la misurazione degli HAP e ben più costosa di quella del
 monossido di carbonio conviene, dal punto di vista economico, stabilire dei limiti
 alle emissioni di questo gas, nonché a quelle degli idrocarburi totali. Un progetto di
-norma per le caldaie a carbone o a legna con potenza massima di 300 kW è all’
-esame del Comitato europeo di normalizzazione (CEN) (vedere tabella 7).
 
 45
 
@@ -2830,6 +2823,8 @@ esame del Comitato europeo di normalizzazione (CEN) (vedere tabella 7).
 
 Protezione dell'equilibrio ecologico
 
+norma per le caldaie a carbone o a legna con potenza massima di 300 kW è all’
+esame del Comitato europeo di normalizzazione (CEN) (vedere tabella 7).
 Progetti di norme CEN nel 1997
 Tabella 7
 Categoria
@@ -2908,11 +2903,6 @@ Automatica
 
 1750
 
-> 50– 2500
-150
-> 150– 1200
-300
-
 4500
 
 12 500
@@ -2932,6 +2922,11 @@ Automatica
 150
 
 1250
+
+> 50– 2500
+150
+> 150– 1200
+300
 
 3
 
@@ -3016,8 +3011,8 @@ Livello delle emissioni
 
 Utilizzazione di carbone Elevata efficacia
 seccato e di legno seccato (vale a dire legno immagazzinato come minimo da 18 a 24 mesi).
-Elevata efficacia
-Utilizzazione di carbone essiccato.
+Utilizzazione di carElevata efficacia
+bone essiccato.
 Apparecchi di riscalda- 55
 mento funzionanti con
 combustibili solidi, progettati in modo da favorire una completa combustione mediante:
@@ -3594,7 +3589,7 @@ delle emissioni di HAP (come definiti all’annesso III).
 
 Protezione dell'equilibrio ecologico
 
-Campo d’applicazione del protocollo il 7 ottobre 2003
+Campo d’applicazione del protocollo il 8 luglio 2005
 Stati Parte
 
 Ratifica
@@ -3602,29 +3597,57 @@ Ratifica
 Austria*
 Bulgaria
 Canada
+Cipro
+Comunità europea
+(CE/UE/CEE)
 Danimarca
+Estonia*
 Finlandia*
 Francia
 Germania
 Islanda
-Lussemburgo
+Lettonia
+Liechtenstein*
+Lussemburgo*
 Moldova
-Norvegia
-Paesi-Bassi
-Repubblica ceca
+Norvegia*
+Paesi Bassi
+Repubblica Ceca
 Romania*
-Slovacchia
+Slovacchia*
 Svezia
 Svizzera
+Ungheria
 
 27 agosto
 5 dicembre
 18 dicembre
+2 settembre
+
+2002
+2001
+1998
+2004
+
+23 ottobre
+23 ottobre
+23 ottobre
+1° dicembre
+
+2003
+2003
+2003
+2004
+
+30 aprile
 6 luglio
+11 maggio
 3 settembre
 25 luglio
 25 aprile
 29 maggio
+28 ottobre
+23 dicembre
 1° maggio
 1° ottobre
 16 dicembre
@@ -3634,20 +3657,16 @@ Svizzera
 30 dicembre
 19 gennaio
 14 novembre
+7 gennaio
 
-*
-
-58
-
-Entrata in vigore
-
-2002
+2004
 2001
-1998
-2001
+2005 A
 2002
 2003
 2002
+2003
+2004
 2003
 2000
 2002
@@ -3658,7 +3677,17 @@ Entrata in vigore
 2002
 2000
 2000
+2004
 
+29 luglio
+23 ottobre
+9 agosto
+23 ottobre
+23 ottobre
+23 ottobre
+23 ottobre
+26 gennaio
+22 marzo
 23 ottobre
 23 ottobre
 23 ottobre
@@ -3668,15 +3697,17 @@ Entrata in vigore
 23 ottobre
 23 ottobre
 23 ottobre
-23 ottobre
-23 ottobre
-23 ottobre
-23 ottobre
-23 ottobre
-23 ottobre
-23 ottobre
-23 ottobre
+6 aprile
 
+2004
+2003
+2005
+2003
+2003
+2003
+2003
+2005
+2004
 2003
 2003
 2003
@@ -3686,16 +3717,16 @@ Entrata in vigore
 2003
 2003
 2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
+2004
 
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi possono
-essere consultati nel sito internet delle Nazioni Unite: http://untreaty.un.org/ oppure
-ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione dei
-trattati internazionali, 3003 Berna.
+*
+
+58
+
+Entrata in vigore
+
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU I testi francese e inglese si
+possono consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
