@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2005-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20050418/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20050418-it-pdf-a.pdf"
+version: "2005-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20050711/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20050711-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 1946
 Ratificazione depositata dalla Svizzera il 6 febbraio 1947
 Entrata in vigore per la Svizzera il 4 aprile 1947
 
-(Stato 19 luglio 2005)
+(Stato 14 marzo 2008)
 
 Preambolo
 Considerato che lo sviluppo della navigazione aerea civile internazionale può validamente contribuire a suscitare e mantenere l’amicizia e la comprensione tra le
@@ -1225,6 +1225,12 @@ esso ha nominato a rappresentarlo nel Consiglio e delle persone ch’esso propon
 come membri o designa come rappresentanti nei comitati o nelle sottocommissioni
 dell’Organizzazione.
 
+Capo XIII: Altri accordi internazionali
+Art. 64
+
+Accordi in materia di sicurezza
+
+Mediante un voto dell’Assemblea, l’Organizzazione può, per le questioni aeronautiche di sua competenza riferentisi direttamente alla sicurezza universale, concludere
 11
 
 20
@@ -1237,12 +1243,6 @@ Aviazione civile internazionale
 
 0.748.0
 
-Capo XIII: Altri accordi internazionali
-Art. 64
-
-Accordi in materia di sicurezza
-
-Mediante un voto dell’Assemblea, l’Organizzazione può, per le questioni aeronautiche di sua competenza riferentisi direttamente alla sicurezza universale, concludere
 accordi appropriati con qualsiasi organizzazione generale costituita dalle nazioni del
 mondo intero per preservare la pace.
 Art. 65
@@ -1280,6 +1280,14 @@ presentino al Consiglio, alle condizioni poste da quest’ultimo, dei rapporti s
 traffico e sui loro prezzi di costo, come pure dei rapporti sulla loro situazione finanziaria, con l’indicazione, segnatamente, dell’importo e dell’origine di tutte le loro
 entrate.
 
+Capo XV: Aeroporti e altri impianti e servizi di navigazione aerea
+Art. 68
+
+Designazione delle rotte e degli aeroporti
+
+Ogni Stato contraente può, con riserva delle disposizioni della presente Convenzione, designare la rotta da seguire sul suo territorio da qualsiasi servizio aereo
+internazionale, come pure gli aeroporti utilizzabili da detto servizio.
+
 12
 
 RS 0.748.111.2
@@ -1290,13 +1298,6 @@ RS 0.748.111.2
 
 Aviazione civile internazionale
 
-Capo XV: Aeroporti e altri impianti e servizi di navigazione aerea
-Art. 68
-
-Designazione delle rotte e degli aeroporti
-
-Ogni Stato contraente può, con riserva delle disposizioni della presente Convenzione, designare la rotta da seguire sul suo territorio da qualsiasi servizio aereo
-internazionale, come pure gli aeroporti utilizzabili da detto servizio.
 Art. 69
 Miglioramento degli impianti e dei servizi di navigazione aerea
 Il Consiglio, se reputa che gli aeroporti o altri impianti e servizi di navigazione aerea
@@ -1331,14 +1332,7 @@ parte delle spese sono sopportate dal Consiglio a domanda di uno Stato contraent
 quest’ultimo deve o fornire esso stesso tali terreni, conservandone, se lo desidera, la
 proprietà, oppure facilitarne l’utilizzazione da parte del Consiglio a condizioni eque
 e ragionevoli e conformemente alle proprie leggi interne.
-
-22
-
-Aviazione civile internazionale
-
 Art. 73
-
-0.748.0
 
 Spese e ripartizione dei fondi
 
@@ -1349,7 +1343,14 @@ necessari alle operazioni previste nel presente Capo nelle proporzioni precedent
 che vi consentono e le cui imprese di trasporti aerei utilizzano gli impianti e i servizi
 in causa. Il Consiglio può inoltre stabilire contributi ai fondi d’esercizio necessari,
 per gli Stati che vi consentono.
+
+22
+
+Aviazione civile internazionale
+
 Art. 74
+
+0.748.0
 
 Assistenza tecnica e utilizzazione delle entrate
 
@@ -1388,12 +1389,6 @@ costituiscano per il trasporto aereo, delle organizzazioni d’esercizio in comu
 degli organismi internazionali d’esercizio, né di cumulare i loro servizi aerei lungo
 qualsiasi rotta o in qualsiasi regione. Tuttavia, tali organizzazioni o organismi e tali
 servizi cumulativi saranno sottoposti a tutte le disposizioni della presente Convenzione, comprese quelle che si riferiscono alla registrazione presso il Consiglio degli
-23
-
-0.748.0
-
-Aviazione civile internazionale
-
 accordi di cui si tratta. Il Consiglio fissa il modo in cui le disposizioni della presente
 Convenzione sulla nazionalità degli aeromobili saranno applicate agli aeromobili
 esercitati da organismi internazionali d’esercizio.
@@ -1403,7 +1398,13 @@ Atteggiamento del Consiglio
 
 Il Consiglio può raccomandare agli Stati contraenti interessati di costituire organizzazioni in comune per l’esercizio dei servizi aerei lungo qualsiasi rotta o in qualsiasi
 regione.
+
+23
+
+0.748.0
 Art. 79
+
+Aviazione civile internazionale
 
 Partecipazione alle organizzazioni d’esercizio
 
@@ -1442,12 +1443,6 @@ intese. Ogni Stato contraente che, prima di diventare membro dell’Organizzazio
 ha assunto verso uno Stato non contraente o un cittadino di uno Stato contraente o
 d’uno Stato non contraente degli obblighi incompatibili con le disposizioni della
 presente Convenzione, deve prendere senza indugio i provvedimenti necessari per
-24
-
-Aviazione civile internazionale
-
-0.748.0
-
 svincolarsene. Qualora un’impresa di trasporti aerei appartenente ad uno Stato contraente abbia assunto tali obblighi incompatibili, lo Stato di cui ha la nazionalità si
 adopererà per ottenere immediatamente la cessazione di questi obblighi e, in ogni
 caso, li farà cessare non appena sarà giuridicamente possibile, dopo l’entrata in
@@ -1458,6 +1453,12 @@ Registrazione dei nuovi accordi
 
 Con riserva delle disposizioni dell’articolo precedente, ogni Stato contraente ha il
 diritto di concludere qualsiasi accordo compatibile con le disposizioni della presente
+24
+
+Aviazione civile internazionale
+
+0.748.0
+
 Convenzione. Tali accordi saranno immediatamente registrati presso il Consiglio,
 che li pubblicherà non appena possibile.
 Art. 83bis13
@@ -1494,23 +1495,26 @@ In caso di dissenso tra due o più Stati contraenti, relativamente all’interpr
 all’applicazione della presente Convenzione e dei suoi Allegati, che non potesse essere regolato mediante trattative, decide il Consiglio, a richiesta di qualsiasi Stato
 implicato. Nessun membro del Consiglio può votare quando il Consiglio esamina
 una controversia di cui esso è parte in causa. Con riserva dell’articolo 85, ogni Stato
-13
-
-Introdotto dal Prot. del 6 ott. 1980, approvato dall’AF il 26 nov. 1984 e in vigore per la
-Svizzera dal 20 giu. 1997 (RU 2004 3999 3995; FF 1984 I 498).
-
-25
-
-0.748.0
-
-Aviazione civile internazionale
-
 contraente può, contro la decisione del Consiglio, appellarsi ad un tribunale arbitrale
 ad hoc istituito d’intesa con le altre parti contendenti, o alla Corte permanente di
 Giustizia internazionale14. Qualsiasi appello dei genere deve essere notificato al
 Consiglio entro sessanta giorni dalla data alla quale è stata ricevuta la notificazione
 della decisione del Consiglio.
+
+13
+14
+
+Introdotto dal Prot. del 6 ott. 1980, approvato dall’AF il 26 nov. 1984 e in vigore per la
+Svizzera dal 20 giu. 1997 (RU 2004 3999 3995; FF 1984 I 498).
+Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di
+giustizia - RS 0.193.501).
+
+25
+
+0.748.0
 Art. 85
+
+Aviazione civile internazionale
 
 Procedura d’arbitrato
 
@@ -1544,7 +1548,14 @@ alle disposizioni previste
 Ogni Stato contraente s’impegna a vietare, nello spazio aereo sopra al suo territorio,
 l’esercizio di un’impresa di trasporti aerei appartenente ad uno Stato contraente,
 qualora il Consiglio giudichi che l’impresa di cui si tratta non si conformi a una decisione inappellabile presa conformemente alle disposizioni dell’articolo precedente.
-14
+Art. 88
+
+Sanzioni contro uno Stato che non si conforma
+alle disposizioni previste
+
+L’Assemblea sospende dal diritto di voto in seno all’Assemblea stessa o al Consiglio
+qualsiasi Stato contraente che contravviene alle disposizioni del presente Capo.
+
 15
 16
 
@@ -1554,20 +1565,10 @@ Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte intern
 giustizia - RS 0.193.501).
 Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di
 giustizia - RS 0.193.501).
-Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di
-giustizia - RS 0.193.501).
 
 Aviazione civile internazionale
 
-Art. 88
-
 0.748.0
-
-Sanzioni contro uno Stato che non si conforma
-alle disposizioni previste
-
-L’Assemblea sospende dal diritto di voto in seno all’Assemblea stessa o al Consiglio
-qualsiasi Stato contraente che contravviene alle disposizioni del presente Capo.
 
 Capo XIX: Guerra
 Art. 89
@@ -1599,28 +1600,17 @@ vigore di ogni Allegato o di ogni emendamento.
 
 Capo XXI: Ratificazioni, adesioni, emendamenti e denunce
 Art. 91
-a)
 
 17
 
 Ratificazione della Convenzione
+
+a)
+
 La presente Convenzione è sottoposta alla ratificazione degli Stati firmatari.
 Gli strumenti di ratificazione saranno depositati negli archivi del Governo
 degli Stati Uniti d’America, il quale notificherà la data di tale deposito ad
 ogni Stato firmatario e aderente.
-
-Non pubblicati nella RU. Questi allegati non figurano nella presente Raccolta. Il loro testo
-e quello delle loro modificazioni possono essere consultati presso l’Ufficio federale
-dell’aviazione civile oppure ottenuti presso l’Organizzazione dell’aviazione civile internazionale:
-Organisation de l’aviation civile internationale, Groupe de la vente des documents
-999, rue de l’Université Montréal, Québec, Canada H3C 5H7 (vedi RU 1999 2691 2692,
-2002 2604 2726).
-
-27
-
-0.748.0
-
-Aviazione civile internazionale
 
 b)
 
@@ -1628,13 +1618,24 @@ Non appena la presente Convenzione avrà raccolto le ratificazioni o adesioni di
 ventisei Stati, essa entrerà in vigore tra questi Stati trenta giorni dopo il deposito del ventiseiesimo strumento. Per ogni Stato che la ratificherà successivamente, essa entrerà in vigore trenta giorni dopo il deposito dello strumento di
 ratificazione di detto Stato.
 
-c)
+Non pubblicati nella RU. Questi all. non figurano nella presente Raccolta. Il loro testo e
+quello delle loro modificazioni possono essere consultati presso l’Ufficio federale
+dell’aviazione civile oppure ottenuti presso l’Organizzazione dell’aviazione civile
+internazionale: Organisation de l’aviation civile internationale, Groupe de la vente des
+documents 999, rue de l’Université Montréal, Québec, Canada H3C 5H7 (vedi RU 1999
+2691 2692, 2002 2604 2726, 2006 87, 2008 2941).
 
-Spetterà al Governo degli Stati Uniti d’America di comunicare al Governo di
-ciascuno Stato firmatario e aderente la data dell’entrata in vigore della presente Convenzione.
+27
+
+0.748.0
+c)
 
 Art. 92
 
+Aviazione civile internazionale
+
+Spetterà al Governo degli Stati Uniti d’America di comunicare al Governo di
+ciascuno Stato firmatario e aderente la data dell’entrata in vigore della presente Convenzione.
 Adesione alla Convenzione
 
 a)
@@ -1658,7 +1659,6 @@ ed alle condizioni che quest’ultima potrà prescrivere, purché per ogni singo
 ogni Stato invaso od aggredito durante la guerra attuale dallo Stato richiedente,
 abbia dato il suo consenso.
 Art. 94
-a)
 
 Ogni proposta d’emendamento alla presente Convenzione deve essere approvata dai due terzi dell’Assemblea ed entra in vigore, per gli Stati che
 hanno ratificato l’emendamento, dopo ratificazione da parte di un numero di
@@ -1674,25 +1674,29 @@ sua entrata in vigore, cesserà di essere membro dell’Organizzazione e parte
 della Convenzione.
 
 Art. 95
-a)
 
 28
 
 Emendamento alla Convenzione
 
+a)
+
 Denuncia della Convenzione
+
+a)
+
 Ogni Stato contraente può denunziare la presente Convenzione tre anni dopo
 la sua entrata in vigore, mediante notificazione al Governo degli Stati Uniti
 d’America, che ne avvertirà immediatamente tutti gli altri Stati contraenti.
 
-Aviazione civile internazionale
-
 b)
-
-0.748.0
 
 Tale denuncia ha effetto un anno dopo il ricevimento della notificazione ed
 ha effetto soltanto per lo Stato che l’ha data.
+
+Aviazione civile internazionale
+
+0.748.0
 
 Capo XXII: Definizioni
 Art. 96
@@ -1739,10 +1743,10 @@ Svizzera dal 17 ago. 1999 (RU 2004 3999 3993; FF 1979 II 1).
 
 Aviazione civile internazionale
 
-Campo d'applicazione il 26 marzo 2004
+Campo d’applicazione il 14 marzo 200819
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 
 Afghanistan
@@ -1761,11 +1765,11 @@ Bahamas
 Bahrein
 Bangladesh
 Barbados
+Belarus
 Belgio
 Belize
 Benin
 Bhutan
-Belarus
 Bolivia
 Bosnia e Erzegovina
 Botswana
@@ -1778,16 +1782,13 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
-Cina
+Cina*
 Hong Konga
 Macaob
 Cipro
-Colombia
-Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 4 aprile
 28 marzo
@@ -1798,18 +1799,18 @@ Congo (Kinshasa)
 19 febbraio
 4 giugno
 18 giugno
-1o marzo
+1° marzo
 26 agosto
 9 ottobre
 27 maggio
 20 agosto
 22 dicembre
 21 marzo
+4 giugno
 5 maggio
 7 dicembre
 29 maggio
 17 maggio
-4 giugno
 4 aprile
 13 gennaio
 28 dicembre
@@ -1822,16 +1823,15 @@ Congo (Kinshasa)
 15 gennaio
 13 febbraio
 19 agosto
+4 marzo
 3 luglio
 11 marzo
 20 febbraio
 3 giugno
 6 ottobre
 17 gennaio
-31 ottobre
-15 gennaio
-26 aprile
-27 luglio
+
+19
 
 30
 
@@ -1853,11 +1853,11 @@ Entrata in vigore
 1971 A
 1972 A
 1967 A
+1993 A
 1947
 1990 A
 1961 A
 1989 A
-1993 A
 1947
 1993 A
 1978 A
@@ -1870,15 +1870,12 @@ Entrata in vigore
 1960 A
 1946
 1976 A
+1993 A
 1962 A
 1947
 1946
 1997
 1999
-1961 A
-1947
-1985 A
-1962 A
 1961 A
 
 4 maggio
@@ -1897,11 +1894,11 @@ Entrata in vigore
 19 settembre
 21 gennaio
 20 aprile
+4 luglio
 4 giugno
 6 gennaio
 28 giugno
 16 giugno
-4 luglio
 4 maggio
 12 febbraio
 27 gennaio
@@ -1914,16 +1911,16 @@ Entrata in vigore
 14 febbraio
 4 aprile
 18 settembre
+3 aprile
 2 agosto
 10 aprile
 4 aprile
 1° luglio
 20 dicembre
 16 febbraio
-30 novembre
-14 febbraio
-26 maggio
-26 agosto
+
+Una versione del campo di applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1947
 1991
@@ -1941,14 +1938,14 @@ Entrata in vigore
 1971
 1973
 1967
+1993
 1947
 1991
 1961
 1989
-1993
 1947
 1993
-1978
+1979
 1947
 1985
 1967
@@ -1958,15 +1955,12 @@ Entrata in vigore
 1960
 1947
 1976
+1993
 1962
 1947
 1947
 1997
 1999
-1961
-1947
-1985
-1962
 1961
 
 0.748.0
@@ -1975,9 +1969,13 @@ Aviazione civile internazionale
 
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 
+Colombia
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
@@ -1985,14 +1983,15 @@ Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
-Emirati arabi uniti
+Emirati Arabi Uniti
 Eritrea
 Estonia
 Etiopia
-Isole Figi
+Figi
 Filippine
 Finlandia
 Francia
@@ -2009,8 +2008,8 @@ Grecia
 Grenada
 Guatemala
 Guinea
-Guinea Bissau
 Guinea equatoriale
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
@@ -2018,28 +2017,28 @@ India
 Indonesia
 Iran
 Iraq
-Irlanda
-Islanda
-Israele
-Italia
-Kazakistan
 
+31 ottobre
+15 gennaio
+26 aprile
+27 luglio
 16 agosto
 11 novembre
-1o maggio
+1° maggio
 31 ottobre
 9 aprile
 11 maggio
 28 febbraio
+25 gennaio
 20 agosto
 13 marzo
 11 giugno
 25 aprile
 17 settembre
 24 gennaio
-1o marzo
+1° marzo
 5 marzo
-1o marzo
+1° marzo
 30 marzo
 25 marzo
 18 gennaio
@@ -2055,23 +2054,22 @@ Kazakistan
 31 agosto
 28 aprile
 27 marzo
-15 dicembre
 22 febbraio
+15 dicembre
 3 febbraio
 25 marzo
 7 maggio
-1o marzo
+1° marzo
 27 aprile
 19 aprile
 2 giugno
-31 ottobre
-21 marzo
-24 maggio
-31 ottobre
-21 agosto
 
 Entrata in vigore
 
+1947
+1985 A
+1962 A
+1961 A
 1977 A
 1952 A
 1958
@@ -2079,6 +2077,7 @@ Entrata in vigore
 1992 A
 1949
 1947
+1946
 1954
 1947
 1947
@@ -2093,8 +2092,8 @@ Entrata in vigore
 1962 A
 1977 A
 1994 A
-1956
-157 A
+1956 A
+1957 A
 1963 A
 1953 A
 1978 A
@@ -2103,8 +2102,8 @@ Entrata in vigore
 1981 A
 1947
 1959 A
-1977 A
 1972 A
+1977 A
 1967 A
 1948
 1953
@@ -2112,18 +2111,18 @@ Entrata in vigore
 1950 A
 1950
 1947
-1946
-1947
-1949 A
-1947 A
-1992 A
 
+30 novembre
+14 febbraio
+26 maggio
+26 agosto
 15 settembre
 11 dicembre
 31 maggio
 30 novembre
 9 maggio
 10 giugno
+4 aprile
 4 aprile
 19 settembre
 12 aprile
@@ -2141,7 +2140,7 @@ Entrata in vigore
 20 febbraio
 8 giugno
 8 giugno
-26 aprile
+25 aprile
 8 ottobre
 30 luglio
 17 aprile
@@ -2149,8 +2148,8 @@ Entrata in vigore
 30 settembre
 28 maggio
 26 aprile
-14 gennaio
 23 marzo
+14 gennaio
 5 marzo
 24 aprile
 6 giugno
@@ -2158,18 +2157,18 @@ Entrata in vigore
 27 maggio
 19 maggio
 2 luglio
-4 aprile
-20 aprile
-23 giugno
-30 novembre
-20 settembre
 
+1947
+1985
+1962
+1961
 1977
 1952
 1958
 1960
 1992
 1949
+1947
 1947
 1954
 1947
@@ -2195,8 +2194,8 @@ Entrata in vigore
 1981
 1947
 1959
-1978
 1972
+1978
 1967
 1948
 1953
@@ -2204,11 +2203,6 @@ Entrata in vigore
 1950
 1950
 1947
-1947
-1947
-1949
-1947
-1992
 31
 
 0.748.0
@@ -2217,10 +2211,17 @@ Aviazione civile internazionale
 
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 
-Kenia
+Irlanda
+Islanda
+Isole Cook
+Isole Marshall
+Israele
+Italia
+Kazakstan
+Kenya
 Kirghizistan
 Kiribati
 Kuwait
@@ -2234,13 +2235,12 @@ Lituania
 Lussemburgo
 Macedonia
 Madagascar
-Malaysia
 Malawi
+Malaysia
 Maldive
 Mali
 Malta
 Marocco
-Isole Marshall
 Mauritania
 Maurizio
 Messico
@@ -2248,6 +2248,7 @@ Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -2257,36 +2258,35 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelanda
-Isole Cook
-Oman
-Paesi Bassi
-Aruba
-Pakistan
-Palau
-Panama*
+Nuova Zelanda*
 
-1o maggio
+31 ottobre
+21 marzo
+29 agosto
+18 marzo
+24 maggio
+31 ottobre
+21 agosto
+1° maggio
 25 febbraio
 14 aprile
 18 maggio
 13 giugno
 19 maggio
 13 luglio
-19 settembre
+19 giugno
 11 febbraio
 29 gennaio
 8 gennaio
 28 aprile
 10 dicembre
 14 aprile
-7 aprile
 11 settembre
+7 aprile
 12 marzo
 8 novembre
 5 gennaio
 13 novembre
-18 marzo
 13 gennaio
 30 gennaio
 25 giugno
@@ -2294,6 +2294,7 @@ Panama*
 1° giugno
 4 gennaio
 7 settembre
+12 febbraio
 5 gennaio
 8 luglio
 30 aprile
@@ -2304,18 +2305,18 @@ Panama*
 14 novembre
 5 maggio
 7 marzo
-20 agosto
-23 febbraio
-26 marzo
-9 gennaio
-6 novembre
-4 ottobre
-18 gennaio
 
 32
 
 Entrata in vigore
 
+1946
+1947
+2005 A
+1988 A
+1949 A
+1947 A
+1992 A
 1964 A
 1993 A
 1981 A
@@ -2330,13 +2331,12 @@ Entrata in vigore
 1948
 1992 A
 1962 A
-1958 A
 1964 A
+1958 A
 1974 A
 1960 A
 1965 A
 1956 A
-1988 A
 1962 A
 1970 A
 1946
@@ -2344,6 +2344,7 @@ Entrata in vigore
 1992 A
 1980 A
 1989 A
+2007 A
 1977 A
 1948 A
 1991 A
@@ -2354,14 +2355,14 @@ Entrata in vigore
 1960 A
 1947
 1947
-1986 A
-1973 A
-1947
-1986
-1947 A
-1995 A
-1960 A
 
+4 aprile
+20 aprile
+28 settembre
+17 aprile
+23 giugno
+30 novembre
+20 settembre
 31 maggio
 27 marzo
 14 maggio
@@ -2376,20 +2377,20 @@ Entrata in vigore
 28 maggio
 9 gennaio
 14 maggio
-7 maggio
 11 ottobre
+7 maggio
 11 aprile
 8 dicembre
 4 febbraio
 13 dicembre
-17 aprile
 12 febbraio
-1o marzo
+1° marzo
 4 aprile
 27 ottobre
 1° luglio
 3 febbraio
 7 ottobre
+14 marzo
 4 febbraio
 7 agosto
 30 maggio
@@ -2400,14 +2401,14 @@ Entrata in vigore
 14 dicembre
 4 giugno
 6 aprile
-19 settembre
-23 febbraio
-25 aprile
-1° gennaio
-6 dicembre
-3 novembre
-17 febbraio
 
+1947
+1947
+2005
+1988
+1949
+1947
+1992
 1964
 1993
 1981
@@ -2422,13 +2423,12 @@ Entrata in vigore
 1948
 1993
 1962
-1958
 1964
+1958
 1974
 1960
 1965
 1956
-1988
 1962
 1970
 1947
@@ -2436,6 +2436,7 @@ Entrata in vigore
 1992
 1980
 1989
+2007
 1977
 1948
 1991
@@ -2446,13 +2447,6 @@ Entrata in vigore
 1960
 1947
 1947
-1986
-1973
-1947
-1986
-1947
-1995
-1960
 
 0.748.0
 
@@ -2460,43 +2454,44 @@ Aviazione civile internazionale
 
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 
-Entrata in vigore
-
-Papua-Nuova Guinea
+Oman
+Paesi Bassi
+Aruba
+Pakistan
+Palau
+Panama*
+Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
 Portogallo
 Qatar
-Regno Unito
-Repubblica cecac
-Rep. centrafricana
-Rep. Dominicana
+Regno Unito*
+Rep. Centrafricana
 Romania
 Ruanda
 Russia
-Samoa
 Saint Kitts e Nevis
 Saint Lucia
-Saint Vincent e
-Grenadine
-Isole Salomone
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
 San Marino
-Sao Tomé e Principe
+São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegrod
-Singapore
+Serbia
 Sierra Leone
+Singapore
 Siria
 Slovacchiac
 Slovenia
 Somalia
 Spagna
-Srilanka
+Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
@@ -2507,10 +2502,13 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia
-Togo
-Tonga
-Trinidad e Tobago
 
+24 gennaio
+26 marzo
+9 gennaio
+6 novembre
+4 ottobre
+18 gennaio
 15 dicembre
 21 gennaio
 8 aprile
@@ -2518,87 +2516,30 @@ Trinidad e Tobago
 27 febbraio
 5 settembre
 1o marzo
-4 marzo
 28 giugno
-25 gennaio
 30 aprile
 3 febbraio
 15 ottobre
-21 novembre
 21 maggio
 20 novembre
 15 novembre
-
-1975 A
-1946
-1946
-1945
-1947
-1971 A
-1947
-1993 A
-1961 A
-1946
-1965 A
-1964 A
-1970 A
-1996 A
-2002 A
-1979 A
-1983 A
-
-14 gennaio
-4 aprile
-4 aprile
-4 aprile
-4 aprile
-5 ottobre
-4 aprile
-3 aprile
-28 luglio
-4 aprile
-30 maggio
-4 marzo
-14 novembre
-21 dicembre
-20 giugno
-20 dicembre
-15 dicembre
-
-1976
-1947
-1947
-1947
-1947
-1971
-1947
-1993
-1961
-1947
-1965
-1964
-1970
-1996
-2002
-1979
-1983
-
 11 aprile
+21 novembre
 13 maggio
 28 febbraio
 25 aprile
 11 novembre
 14 dicembre
-20 maggio
 22 novembre
+20 maggio
 21 dicembre
 15 marzo
 9 aprile
 2 marzo
 5 marzo
-1o giugno
+1° giugno
 9 agosto
-1o marzo
+1° marzo
 29 giugno
 5 marzo
 7 novembre
@@ -2607,18 +2548,38 @@ Trinidad e Tobago
 3 settembre
 23 aprile
 4 aprile
-18 maggio
-2 novembre
-14 marzo
 
+Entrata in vigore
+
+1973 A
+1947
+1986
+1947 A
+1995 A
+1960 A
+1975 A
+1946
+1946
+1945
+1947
+1971 A
+1947
+1961 A
+1965 A
+1964 A
+1970 A
+2002 A
+1979 A
+1983 A
 1985 A
+1996 A
 1988 A
 1977 A
 1977 A
 1960 A
-2000 A
-1966 A
+2000
 1961 A
+1966 A
 1949
 1993 A
 1992 A
@@ -2635,24 +2596,42 @@ Trinidad e Tobago
 1993 A
 1962 A
 1947
-1965 A
-1984 A
-1963 A
 
+23 febbraio
+25 aprile
+1° gennaio
+6 dicembre
+3 novembre
+17 febbraio
+14 gennaio
+4 aprile
+4 aprile
+4 aprile
+4 aprile
+5 ottobre
+4 aprile
+28 luglio
+30 maggio
+4 marzo
+14 novembre
+20 giugno
+20 dicembre
+15 dicembre
 11 maggio
+21 dicembre
 12 giugno
 30 marzo
 25 maggio
 11 dicembre
 13 gennaio
-19 giugno
 22 dicembre
+19 giugno
 20 gennaio
 14 aprile
 9 maggio
-1o aprile
+1° aprile
 4 aprile
-1o luglio
+1° luglio
 4 aprile
 4 aprile
 29 luglio
@@ -2663,18 +2642,36 @@ Trinidad e Tobago
 3 ottobre
 23 maggio
 4 maggio
-17 giugno
-2 dicembre
-13 aprile
 
+1973
+1947
+1986
+1947
+1995
+1960
+1976
+1947
+1947
+1947
+1947
+1971
+1947
+1961
+1965
+1964
+1970
+2002
+1979
+1983
 1985
+1996
 1988
 1977
 1977
 1960
 2001
-1966
 1961
+1966
 1950
 1993
 1992
@@ -2691,9 +2688,6 @@ Trinidad e Tobago
 1993
 1962
 1947
-1965
-1984
-1963
 33
 
 0.748.0
@@ -2702,9 +2696,13 @@ Aviazione civile internazionale
 
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 
+Timor-Leste
+Togo
+Tonga
+Trinidad e Tobago
 Tunisia
 Turchia
 Turkmenistan
@@ -2720,6 +2718,10 @@ Yemen
 Zambia
 Zimbabwe
 
+4 agosto
+18 maggio
+2 novembre
+14 marzo
 18 novembre
 20 dicembre
 15 marzo
@@ -2729,7 +2731,7 @@ Zimbabwe
 14 gennaio
 13 ottobre
 17 agosto
-1o aprile
+1° aprile
 13 marzo
 17 aprile
 30 ottobre
@@ -2740,11 +2742,13 @@ Zimbabwe
 a
 
 b
-c
-d
 
 Entrata in vigore
 
+2005 A
+1965 A
+1984 A
+1963 A
 1957 A
 1945
 1993 A
@@ -2760,6 +2764,10 @@ Entrata in vigore
 1964 A
 1981 A
 
+3 settembre
+17 giugno
+2 dicembre
+13 aprile
 18 dicembre
 4 aprile
 14 aprile
@@ -2769,12 +2777,16 @@ Entrata in vigore
 13 febbraio
 12 novembre
 16 settembre
-1o maggio
+1° maggio
 12 aprile
 17 maggio
 29 novembre
 13 marzo
 
+2005
+1965
+1984
+1963
 1957
 1947
 1993
@@ -2790,9 +2802,9 @@ Entrata in vigore
 1964
 1981
 
-Riserve e dichiarazioni..
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. Il testo inglese può essere consultato sul sito internet degli Stati Uniti d’America,
+RU. Il testo inglese può essere consultato sul sito Internet degli Stati Uniti d’America,
 depositari di questa convenzione, http://www.state.gov/s/l/c9841.htm oppure ottenuto
 presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 4 apr. 1947 al 30 giu. 1997, la Conv. era applicabile a Hong Kong che faceva parte del
@@ -2800,19 +2812,16 @@ territorio del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Region
 cinese del 3 giu. 1997, dal 1° lug. 1997 la Conv. è applicabile anche alla RAS Hong Kong.
 In base a una dichiarazione della Repubblica Popolare Cinese dell’8 dic. 1999, dal
 20 dic. 1999 la Conv. è applicabile alla Regione amministrativa speciale (RAS) di Macao.
-Cecoslovacchia: 18 apr. 1945: firma; 1° mar. 1947: ratifica; 1° apr. 1947: entrata in vigore.
-9 mar. 1960: ratifica della Repubblica socialista federale di Jugoslavia.
-4 feb. 2003: la Repubblica federativa di Jugoslavia diventa Serbia e Montenegro.
 
 Riserve e dichiarazioni
-Svizzera. All’atto del deposito dello strumento di ratificazione, il 6 febbraio 1947, la
-Svizzera ha fatto la seguente dichiarazione:
+Svizzera
+All’atto del deposito dello strumento di ratificazione, il 6 febbraio 1947, la Svizzera
+ha fatto la seguente dichiarazione:
 «Il mio Governo mi ha incaricato di notificarvi che le autorità svizzere hanno
 convenuto con le autorità del Principato del Liechtenstein che la convenzione
 s’applicherà parimenti a detto Principato fintanto che vigerà il trattato di unione
-doganale conchiuso il 29 marzo 192319 tra la Confederazione Svizzera e il Principato del Liechtenstein».
-
-19
+doganale conchiuso il 29 marzo 192320 tra la Confederazione Svizzera e il Principato del Liechtenstein».
+20
 
 34
 

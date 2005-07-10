@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2005-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20050418/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20050418-de-pdf-a.pdf"
+version: "2005-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20050711/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20050711-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 1946
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 19. Juli 2005)
+(Stand am 14. März 2008)
 
 Einleitung
 In der Erwägung, dass die künftige Entwicklung der internationalen Zivilluftfahrt in
@@ -197,9 +197,8 @@ Art. 8
 
 Luftfahrzeuge ohne Pilot
 
-Ein Luftfahrzeug, das ohne Pilot geflogen werden kann, darf ohne Pilot das Hoheitsgebiet eines Vertragsstaates nur mit besonderer Bewilligung dieses Staates und
-gemäss den Bedingungen dieser Bewilligung überfliegen. Jeder Vertragsstaat verpflichtet sich, dafür zu sorgen, dass der Flug eines solchen Luftfahrzeuges ohne Pilot
-in Gebieten, die Privatluftfahrzeugen offenstehen, so überwacht wird, dass eine
+Ein Luftfahrzeug, das ohne Pilot geflogen werden kann, darf ohne Pilot das Hoheitsgebiet eines Vertragsstaates nur mit besonderer Bewilligung dieses Staates und gemäss den Bedingungen dieser Bewilligung überfliegen. Jeder Vertragsstaat verpflichtet sich, dafür zu sorgen, dass der Flug eines solchen Luftfahrzeuges ohne Pilot
+in Gebieten, die Privatluftfahrzeugen offen stehen, so überwacht wird, dass eine
 Gefährdung von Privatluftfahrzeugen vermieden wird.
 Art. 9
 
@@ -285,17 +284,16 @@ Jeder Vertragsstaat erklärt sich einverstanden, wirksame Massnahmen zu treffen,
 durch die Luftfahrt die Verbreitung von Cholera, Typhus (epidemisch), Pocken,
 Gelbfieber, Pest und allen anderen ansteckenden Krankheiten, welche die Vertragsstaaten jeweils zu bezeichnen beschliessen, zu verhüten; zu diesem Zweck werden
 die Vertragsstaaten enge Fühlung mit den Stellen nehmen, die mit internationalen
-Vorschriften für die auf Luftfahrzeuge anzuwendenden sanitären Massnahmen
-befasst sind. Durch diese Fühlungnahme wird die Anwendung eines auf diesem
-Gebiet bestehenden internationalen Übereinkommens, falls die Vertragsstaaten
-Partei sind, in keiner Weise beeinträchtigt.
+Vorschriften für die auf Luftfahrzeuge anzuwendenden sanitären Massnahmen befasst sind. Durch diese Fühlungnahme wird die Anwendung eines auf diesem Gebiet
+bestehenden internationalen Übereinkommens, falls die Vertragsstaaten Partei sind,
+in keiner Weise beeinträchtigt.
 Art. 15
 
 Flughafengebühren und ähnliche Gebühren
 
 Jeder Flughafen in einem Vertragsstaat, der den inländischen Luftfahrzeugen zur
 öffentlichen Benutzung offensteht, hat vorbehaltlich der Bestimmungen des Artikels
-68 auch den Luftfahrzeugen aller anderen Vertragsstaaten unter einheitlichen Bedingungen offenzustehen. Die gleichen einheitlichen Bedingungen gelten auch für die
+68 auch den Luftfahrzeugen aller anderen Vertragsstaaten unter einheitlichen Bedingungen offen zu stehen. Die gleichen einheitlichen Bedingungen gelten auch für die
 Benutzung aller der Öffentlichkeit für die Sicherheit und rasche Abwicklung des
 Luftverkehrs zur Verfügung stehenden Luftfahrteinrichtungen, einschliesslich des
 Funk- und Wetterdienstes, durch die Luftfahrzeuge jedes Vertragsstaates.
@@ -515,7 +513,7 @@ Luftfahrtkarten gemäss den Normen zu gewährleisten, die auf Grund dieses
 Übereinkommens jeweils empfohlen oder festgelegt werden.
 
 Kapitel V
-Bedingungen, die in bezug auf Luftfahrzeuge zu erfüllen sind
+Bedingungen, die in Bezug auf Luftfahrzeuge zu erfüllen sind
 Art. 29
 
 In Luftfahrzeugen mitzuführende Papiere
@@ -879,9 +877,9 @@ Die Versammlung tritt mindestens einmal innerhalb von drei Jahren zusammen und i
 
 Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956,
 für die Schweiz in Kraft seit 16. Mai 1958 (AS 1958 283; BBl 1955 II 495).
-Bereinigt durch das Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März
-1956 (AS 1957 202; BBl 1955 II 495) und vom 15. Sept. 1962, genehmigt durch die
-BVers am 19. Juli 1963, für die Schweiz in Kraft seit 11. Sept. 1975 (AS 1976 496,
+Bereinigt durch das Prot. vom 14. Juni 1954, genehmigt durch die BVers am
+12. März 1956 (AS 1957 202; BBl 1955 II 495) und vom 15. Sept. 1962, genehmigt durch
+die BVers am 19. Juli 1963, für die Schweiz in Kraft seit 11. Sept. 1975 (AS 1976 496,
 BBl 1963 II 192).
 
 15
@@ -925,7 +923,7 @@ d)
 
 Bestimmung ihrer eigenen Geschäftsordnung und Bildung der Unterkommissionen, die ihr allenfalls notwendig oder wünschenswert erscheinen;
 
-e)8 Abstimmung über die jähr1ichen Haushaltpläne und Festlegung der Finanzgebarung der Organisation gemäss den Bestimmungen des Kapitels XII;
+e)8 Abstimmung über die jährlichen Haushaltpläne und Festlegung der Finanzgebarung der Organisation gemäss den Bestimmungen des Kapitels XII;
 
 8
 
@@ -1055,7 +1053,8 @@ der Versammlung jährliche Berichte vorzulegen;
 
 b)
 
-die Weisungen der Versammlung auszuführen und die ihm durch dieses Übereinkommen auferlegten Aufgaben und Obliegenheiten zu erfüllen;
+die Weisungen der Versammlung auszuführen und die ihm durch dieses
+Übereinkommen auferlegten Aufgaben und Obliegenheiten zu erfüllen;
 
 c)
 
@@ -1099,7 +1098,7 @@ k)
 
 der Versammlung jede Verletzung dieses Übereinkommens zu berichten,
 wenn es ein Vertragsstaat unterlassen hat, innerhalb einer angemessenen Zeit
-nach Bekanntwerden der Verletzung entsprechende Massnahmen zu treffen;
+nach Bekannt werden der Verletzung entsprechende Massnahmen zu treffen;
 
 Internationale Zivilluftfahrt
 
@@ -1281,7 +1280,7 @@ Der Rat kann im Namen der Organisation mit anderen internationalen Körperschaft
 Organisation erleichtern.
 Art. 66
 
-Tätigkeiten in bezug auf andere Abkommen
+Tätigkeiten in Bezug auf andere Abkommen
 
 a)
 
@@ -1310,7 +1309,7 @@ Kostenstatistiken und finanzielle Aufstellungen übermitteln, aus denen unter an
 
 22
 
-RS 0.748.111.2
+SR 0.748.111.2
 
 Internationale Zivilluftfahrt
 
@@ -1349,7 +1348,7 @@ Bereitstellung und Instandhaltung von Einrichtungen durch den Rat
 Auf Ersuchen eines Vertragsstaates kann sich der Rat einverstanden erklären, alle
 oder einen Teil der Flughäfen und anderen Luftfahrteinrichtungen einschliesslich
 des Funk- und Wetterdienstes, die in dessen Hoheitsgebiet für den sicheren, regelmässigen, leistungsfähigen und wirtschaftlichen Betrieb des internationalen Fluglinienverkehrs der anderen Vertragsstaaten erforderlich sind, bereitzustellen, mit
-Personal zu besetzen, instandzuhalten und zu verwalten; er kann für die Benutzung
+Personal zu besetzen, instand zu halten und zu verwalten; er kann für die Benutzung
 bereitgestellter Einrichtungen gerechte und angemessene Gebühren festsetzen.
 Art. 72
 
@@ -1369,7 +1368,7 @@ Ausgaben und Beiträge
 
 Der Rat kann im Rahmen der ihm von der Versammlung nach Kapitel XII zur Verfügung gestellten Geldmittel laufende Ausgaben für die Zwecke dieses Kapitels aus
 dem allgemeinen Fonds der Organisation bestreiten. Der Rat hat Beiträge zu den für
-die Zwecke dieses Kapitels erforderlichen Geldmitteln nach einem im voraus vereinbarten Verhältnis über einen angemessenen Zeitraum den damit einverstandenen
+die Zwecke dieses Kapitels erforderlichen Geldmitteln nach einem im Voraus vereinbarten Verhältnis über einen angemessenen Zeitraum den damit einverstandenen
 Vertragsstaaten aufzuerlegen, deren Fluglinienunternehmen die Einrichtungen
 benutzen. Der Rat kann auch Beiträge zu erforderlichen Arbeitsfonds den damit
 einverstandenen Staaten auferlegen.
@@ -1420,7 +1419,7 @@ Art. 78
 
 Tätigkeit des Rates
 
-Der Rat kann den in Betracht kommenden Vertragsstaaten nahelegen, Gemeinschaften für den Betrieb von Fluglinien auf beliebigen Strecken oder in beliebigen
+Der Rat kann den in Betracht kommenden Vertragsstaaten nahe legen, Gemeinschaften für den Betrieb von Fluglinien auf beliebigen Strecken oder in beliebigen
 Gebieten zu bilden.
 Art. 79
 
@@ -1608,7 +1607,8 @@ Rat ihre Ablehnung mitgeteilt hat.
 Die Anhänge und ihre Änd. sind in der AS nicht veröffentlicht. Die Texte dieser Anhänge
 und der Änd. können beim Bundesamt für Zivilluftfahrt eingesehen oder bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale,
 Groupe de la vente des documents, 999, rue de l’Université Montréal, Québec, Canada
-H3C 5H7) bezogen werden (siehe AS 1999 2691 2692, 2002 2604 2726).
+H3C 5H7) bezogen werden (siehe AS 1999 2691 2692, 2002 2604 2726, 2006 87, 2008
+2941).
 
 Internationale Zivilluftfahrt
 
@@ -1759,13 +1759,13 @@ für die Schweiz in Kraft seit 17. Aug. 1999 (AS 2004 3999 3993; BBl 1979 II 1).
 
 Luftfahrt
 
-Geltungsbereich am 26. März 2004
+Geltungsbereich am 14. März 200818
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -1798,18 +1798,15 @@ Bulgarien
 Burkina Faso
 Burundi
 Chile
-China
-Hong-Konga
-Macaub
+China*
+Hong-Konga*
+Macaub*
+Cook-Inseln
 Costa Rica
 Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador
-Eritrea
 
 4. April
 1947
@@ -1874,6 +1871,8 @@ Eritrea
 1997
 6. Oktober
 1999
+29. August
+2005 B
 1. Mai
 1958
 31. Oktober
@@ -1884,13 +1883,6 @@ Eritrea
 1956 B
 25. Januar
 1946
-30. Juni
-1978 B
-20. August
-1954
-11. Juni
-1947
-17. September 1993 B
 
 4. Mai
 1947
@@ -1956,6 +1948,7 @@ Eritrea
 1. Juli
 1997
 20. Dezember 1999
+28. September 2005
 31. Mai
 1958
 30. November 1960
@@ -1965,15 +1958,13 @@ Eritrea
 1956
 4. April
 1947
-30. Juli
-1978
-19. September 1954
-11. Juli
-1947
-17. Oktober
-1993
+
+18
 
 32
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.748.0
 
@@ -1984,8 +1975,12 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Dschibuti
+Ecuador
+El Salvador
+Eritrea
 Estland
 Fidschi
 Finnland
@@ -2027,11 +2022,14 @@ Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
-Korea (Nord-)
-Korea (Süd-)
-Kroatien
-Kuba
 
+30. Juni
+1978 B
+20. August
+1954
+11. Juni
+1947
+17. September 1993 B
 24. Januar
 1992 B
 5. März
@@ -2111,14 +2109,14 @@ Kuba
 1962 B
 27. Juli
 1961 B
-16. August
-1977 B
-11. November 1952 B
-9. April
-1992 B
-11. Mai
-1949
 
+30. Juli
+1978
+19. September 1954
+11. Juli
+1947
+17. Oktober
+1993
 23. Februar
 1992
 4. April
@@ -2196,12 +2194,6 @@ Kuba
 1962
 26. August
 1961
-15. September 1977
-11. Dezember 1952
-9. Mai
-1992
-10. Juni
-1949
 33
 
 0.748.0
@@ -2213,8 +2205,12 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Korea (Nord-)
+Korea (Süd-)
+Kroatien
+Kuba
 Kuwait
 Laos
 Lesotho
@@ -2240,13 +2236,13 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
 Nauru
 Nepal
-Neuseeland
-Cook-Inseln
+Neuseeland*
 Nicaragua
 Niederlande
 Aruba
@@ -2256,11 +2252,14 @@ Norwegen
 Oman
 Österreich
 Pakistan
-Palau
-Panama*
-Papua-Neuguinea
-Paraguay
 
+16. August
+1977 B
+11. November 1952 B
+9. April
+1992 B
+11. Mai
+1949
 18. Mai
 1960 B
 13. Juni
@@ -2305,6 +2304,8 @@ Paraguay
 4. Januar
 1980 B
 7. September 1989 B
+12. Februar
+2007 B
 5. Januar
 1977 B
 8. Juli
@@ -2317,8 +2318,6 @@ Paraguay
 1960 B
 7. März
 1947
-20. August
-1986 B
 28. Dezember 1945
 26. März
 1947
@@ -2334,14 +2333,13 @@ Paraguay
 26. August
 1948 B
 6. November 1947 B
-4. Oktober
-1995 B
-18. Januar
-1960 B
-15. Dezember 1975 B
-21. Januar
-1946
 
+15. September 1977
+11. Dezember 1952
+9. Mai
+1992
+10. Juni
+1949
 17. Juni
 1960
 13. Juli
@@ -2390,6 +2388,8 @@ Paraguay
 1980
 7. Oktober
 1989
+14. März
+2007
 4. Februar
 1977
 7. August
@@ -2401,7 +2401,6 @@ Paraguay
 1960
 6. April
 1947
-19. September 1986
 4. April
 1947
 25. April
@@ -2417,13 +2416,6 @@ Paraguay
 1973
 25. September 1948
 6. Dezember 1947
-3. November 1995
-17. Februar
-1960
-14. Januar
-1976
-4. April
-1947
 
 34
 
@@ -2436,8 +2428,12 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Palau
+Panama*
+Papua-Neuguinea
+Paraguay
 Peru
 Philippinen
 Polen
@@ -2457,12 +2453,12 @@ Saudi-Arabien
 Schweden
 Schweiz*
 Senegal
-Serbien und Montenegroc
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
 Singapur
-Slowakeid
+Slowakei
 Slowenien
 Somalia
 Spanien
@@ -2475,15 +2471,18 @@ Syrien
 Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Tonga
 Trinidad und Tobago
-Tschad
-Tschechische Republikd
-Tunesien
-Türkei
-Turkmenistan
 
+4. Oktober
+1995 B
+18. Januar
+1960 B
+15. Dezember 1975 B
+21. Januar
+1946
 8. April
 1946
 1. März
@@ -2549,20 +2548,21 @@ Turkmenistan
 1962 B
 4. April
 1947
+4. August
+2005 B
 18. Mai
 1965 B
 2. November 1984 B
 14. März
 1963 B
-3. Juli
-1962 B
-4. März
-1993 B
-18. November 1957 B
-20. Dezember 1945
-15. März
-1993 B
 
+3. November 1995
+17. Februar
+1960
+14. Januar
+1976
+4. April
+1947
 4. April
 1947
 4. April
@@ -2630,20 +2630,12 @@ Turkmenistan
 1962
 4. Mai
 1947
+3. September 2005
 17. Juni
 1965
 2. Dezember 1984
 13. April
 1963
-2. August
-1962
-3. April
-1993
-18. Dezember 1957
-4. April
-1947
-14. April
-1993
 35
 
 0.748.0
@@ -2655,8 +2647,13 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
 Uganda
 Ukraine
 Ungarn
@@ -2666,11 +2663,19 @@ Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
-Vereinigtes Königreich
+Vereinigtes Königreich*
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+3. Juli
+1962 B
+4. März
+1993 B
+18. November 1957 B
+20. Dezember 1945
+15. März
+1993 B
 10. April
 1967 B
 10. August
@@ -2697,6 +2702,15 @@ Zypern
 17. Januar
 1961 B
 
+2. August
+1962
+3. April
+1993
+18. Dezember 1957
+4. April
+1947
+14. April
+1993
 10. Mai
 1967
 9. September 1992
@@ -2726,15 +2740,13 @@ Zypern
 a
 
 b
-c
-d
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Vereinigten
-Staaten von Amerika, Depositar für dieses Übereinkommen:
-http://www.state.gov/s/l/c9841.htm eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Staaten von Amerika, Depositar für dieses Übereink.: http://www.state.gov/s/l/c9841.htm
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden.
 Vom 4. April 1947 bis zum 30. Juni 1997 war das Übereink. auf Grund der Zugehörigkeit
 zum Hoheitsgebiet des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
@@ -2742,10 +2754,6 @@ Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist 
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 1. März 1947: In-Kraft-Treten. Auf Grund der chinesischen Erklärung vom 8. Dez. 1999
 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.
-9.März 1960: Ratifikation durch die Sozialistische Föderative Republik Jugoslawien.
-4. Febr. 2003: Die Bundesrepublik Jugoslawien wird zu Serbien und Montenegro.
-Tschechoslowakei: 18. April 1945: Unterzeichnung; 1. März 1947: Ratifikation;
-1. April 1947: In-Kraft-Treten.
 
 Vorbehalte und Erklärungen
 Schweiz
@@ -2753,10 +2761,9 @@ Bei der Hinterlegung der Ratifikationsurkunde am 6. Februar 1947 gab die Schweiz
 die folgende Erklärung ab:
 Meine Regierung hat mich beauftragt, Ihnen bekanntzugeben dass die schweizerischen Behörden mit den Behörden des Fürstentums Liechtenstein vereinbart haben,
 dass das Abkommen ebenfalls auf das Fürstentum Liechtenstein Anwendung findet,
-solange der Vertrag vom 29. März 192318 über den Anschluss des Fürstentums
+solange der Vertrag vom 29. März 192319 über den Anschluss des Fürstentums
 Liechtenstein an das schweizerische Zollgebiet in Kraft steht.
-
-18
+19
 
 36
 
