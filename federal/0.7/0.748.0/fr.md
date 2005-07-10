@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2005-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20050418/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20050418-fr-pdf-a.pdf"
+version: "2005-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20050711/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20050711-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19462
 Instruments de ratification déposés par la Suisse le 6 février 1947
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(Etat le 19 juillet 2005)
+(Etat le 14 mars 2008)
 
 Préambule
 Considérant que le développement futur de l’aviation civile internationale peut
@@ -1568,8 +1568,6 @@ b)
 Dès que la présente Convention aura réuni les ratifications ou adhésions de
 vingt-six Etats, elle entrera en vigueur entre ces Etats le trentième jour après
 le dépôt du vingt-sixième instrument. Elle entrera en vigueur, à l’égard de
-chaque Etat qui la ratifiera par la suite, le trentième jour après le dépôt de
-son instrument de ratification.
 
 17
 
@@ -1577,19 +1575,23 @@ Non publiées au RO, ces annexes et leurs modifications ne figurent pas dans le 
 recueil. La teneur de ces annexes ainsi que leurs modifications peuvent être consultées
 auprès de l’Office fédéral de l’aviation civile ou obtenues auprès de l’Organisation de
 l’aviation civile internationale:
-Organisation de l’aviation civile internationale
+Organisation de l’aviation civile internationale,
 Groupe de la vente des documents,
 999, rue de l’Université
-Montréal, Québec, Canada H3C 5H7 (voir RO 1999 2691 2692, 2002 2604 2726)
+Montréal, Québec, Canada H3C 5H7
+(voir RO 1999 2691 2692, 2002 2604 2726, 2006 87, 2008 2941).
 
 27
 
 0.748.0
+
+Aviation
+
+chaque Etat qui la ratifiera par la suite, le trentième jour après le dépôt de
+son instrument de ratification.
 c)
 
 Art. 92
-
-Aviation
 
 Il incombe au Gouvernement des Etats-Unis d’Amérique de notifier au Gouvernement de chacun des Etats signataires et adhérents la date d’entrée en vigueur de la présente Convention.
 Adhésion à la Convention
@@ -1701,7 +1703,7 @@ vigueur pour la Suisse depuis le 17 août 1999 (RO 2004 3999 3993; FF 1979 II 1)
 
 Aviation
 
-Champ d’application le 26 mars 2004
+Champ d’application le 14 mars 200819
 Etats parties
 
 Ratification
@@ -1747,9 +1749,6 @@ Chine
 Hong Kong* a
 Macao* b
 Chypre
-Colombie
-Comores
-Congo (Brazzaville)
 
 4 avril
 1er mars
@@ -1791,9 +1790,8 @@ Congo (Brazzaville)
 3 juin
 6 octobre
 17 janvier
-31 octobre
-15 janvier
-26 avril
+
+19
 
 30
 
@@ -1801,7 +1799,7 @@ Entrée en vigueur
 
 1947
 1947
-1991 A
+1991
 1963 A
 1956 A
 2001 A
@@ -1817,7 +1815,7 @@ Entrée en vigueur
 1971 A
 1972 A
 1967 A
-1993 A
+1993
 1947
 1990 A
 1961 A
@@ -1839,9 +1837,6 @@ Entrée en vigueur
 1997
 1999
 1961 A
-1947
-1985 A
-1962 A
 
 4 mai
 4 avril
@@ -1883,9 +1878,6 @@ Entrée en vigueur
 1er juillet
 20 décembre
 16 février
-30 novembre
-14 février
-26 mai
 
 1947
 1947
@@ -1927,9 +1919,9 @@ Entrée en vigueur
 1997
 1999
 1961
-1947
-1985
-1962
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.748.0
 
@@ -1940,6 +1932,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Colombie
+Comores
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
@@ -1969,23 +1964,23 @@ Grèce
 Grenade
 Guatemala
 Guinée
-Guinée-Bissau
 Guinée équatoriale
+Guinée-Bissau
 Guyana
 Haïti
 Honduras
 Hongrie
+Iles Cook
 Iles Marshall
 Inde
 Indonésie
 Iran
 Iraq
 Irlande
-Islande
-Israël
-Italie
-Jamaïque
 
+31 octobre
+15 janvier
+26 avril
 27 juillet
 16 août
 11 novembre
@@ -2015,25 +2010,25 @@ Jamaïque
 31 août
 28 avril
 27 mars
-15 décembre
 22 février
+15 décembre
 3 février
 25 mars
 7 mai
 30 septembre
+29 août
 18 mars
 1er mars
 27 avril
 19 avril
 2 juin
 31 octobre
-21 mars
-24 mai
-31 octobre
-26 mars
 
 Entrée en vigueur
 
+1947
+1985 A
+1962 A
 1961 A
 1977 A
 1952 A
@@ -2063,23 +2058,23 @@ Entrée en vigueur
 1981 A
 1947
 1959 A
-1977 A
 1972 A
+1977 A
 1967 A
 1948
 1953
 1969 A
+2005 A
 1988 A
 1947
 1950 A
 1950
 1947
 1946
-1947
-1949 A
-1947 A
-1963 A
 
+30 novembre
+14 février
+26 mai
 26 août
 15 septembre
 11 décembre
@@ -2109,23 +2104,23 @@ Entrée en vigueur
 30 septembre
 28 mai
 26 avril
-14 janvier
 23 mars
+14 janvier
 5 mars
 24 avril
 6 juin
 30 octobre
+28 septembre
 17 avril
 4 avril
 27 mai
 19 mai
 2 juillet
 4 avril
-20 avril
-23 juin
-30 novembre
-25 avril
 
+1947
+1985
+1962
 1961
 1977
 1952
@@ -2155,22 +2150,19 @@ Entrée en vigueur
 1981
 1947
 1959
-1978
 1972
+1978
 1967
 1948
 1953
 1969
+2005
 1988
 1947
 1950
 1950
 1947
 1947
-1947
-1949
-1947
-1963
 31
 
 0.748.0
@@ -2182,6 +2174,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Islande
+Israël
+Italie
+Jamaïque
 Japon
 Jordanie
 Kazakhstan
@@ -2212,6 +2208,7 @@ Micronésie
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
@@ -2221,13 +2218,11 @@ Nicaragua
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélande
-Iles Cook
-Oman
-Ouganda
-Ouzbékistan
-Pakistan
 
+21 mars
+24 mai
+31 octobre
+26 mars
 8 septembre
 18 mars
 21 août
@@ -2258,6 +2253,7 @@ Pakistan
 1er juin
 4 janvier
 7 septembre
+12 février
 5 janvier
 8 juillet
 30 avril
@@ -2267,22 +2263,20 @@ Pakistan
 29 mai
 14 novembre
 5 mai
-7 mars
-20 août
-24 janvier
-10 avril
-13 octobre
-6 novembre
 
 32
 
 Entrée en vigueur
 
+1947
+1949 A
+1947 A
+1963 A
 1953 A
 1947 A
 1992 A
 1964 A
-1993 A
+1993
 1981 A
 1960 A
 1955 A
@@ -2308,6 +2302,7 @@ Entrée en vigueur
 1992 A
 1980 A
 1989 A
+2007 A
 1977 A
 1948 A
 1991 A
@@ -2317,13 +2312,11 @@ Entrée en vigueur
 1961 A
 1960 A
 1947
-1947
-1986 A
-1973 A
-1967 A
-1992 A
-1947 A
 
+20 avril
+23 juin
+30 novembre
+25 avril
 8 octobre
 17 avril
 20 septembre
@@ -2354,6 +2347,7 @@ Entrée en vigueur
 1er juillet
 3 février
 7 octobre
+14 mars
 4 février
 7 août
 30 mai
@@ -2363,13 +2357,11 @@ Entrée en vigueur
 28 juin
 14 décembre
 4 juin
-6 avril
-19 septembre
-23 février
-10 mai
-12 novembre
-6 décembre
 
+1947
+1949
+1947
+1963
 1953
 1947
 1992
@@ -2400,6 +2392,7 @@ Entrée en vigueur
 1992
 1980
 1989
+2007
 1977
 1948
 1991
@@ -2408,12 +2401,6 @@ Entrée en vigueur
 1947
 1961
 1960
-1947
-1947
-1986
-1973
-1967
-1992
 1947
 
 0.748.0
@@ -2425,98 +2412,106 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Nouvelle-Zélande*
+Iles Cook
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
 Palaos
-4 octobre
-18 janvier
 Panama*
 Papouasie-Nouvelle-Guinée
-15 décembre
 Paraguay
-21 janvier
 Pays-Bas
-26 mars
 Aruba
-9 janvier
 Pérou
-8 avril
 Philippines
-1er mars
 Pologne
-6 avril
 Portugal
-27 février
 Qatar
-5 septembre
 République centrafricaine
-28 juin
 République dominicaine
-25 janvier
 République tchèquec
-4 mars
 Roumanie
-30 avril
 Royaume-Uni
-1er mars
 Russie
-15 octobre
 Rwanda
-3 février
-Sainte-Lucie
-20 novembre
 Saint-Kitts-et-Nevis
-21 mai
+Sainte-Lucie
 Saint-Marin
-13 mai
-Saint-Vincent-et-les Grenadines15 novembre
+Saint-Vincent-et-les Grenadines
 Salomon, Iles
-11 avril
 Samoa
-21 novembre
 Sao Tomé-et-Principe
-28 février
 Sénégal
-11 novembre
-Serbie-et-Monténégrod
-14 décembre
+Serbie
 Seychelles
-25 avril
 Sierra Leone
-22 novembre
 Singapour
-20 mai
 Slovaquiec
-15 mars
 Slovénie
-9 avril
 Somalie
-2 mars
 Soudan
-29 juin
 Sri Lanka
-1er juin
 Suède
-7 novembre
 Suisse*
-6 février
 Suriname
-5 mars
 Swaziland
+
+7 mars
+20 août
+24 janvier
+10 avril
+13 octobre
+6 novembre
+4 octobre
+18 janvier
+15 décembre
+21 janvier
+26 mars
+9 janvier
+8 avril
+1er mars
+6 avril
+27 février
+5 septembre
+28 juin
+25 janvier
+4 mars
+30 avril
+1er mars
+15 octobre
+3 février
+21 mai
+20 novembre
+13 mai
+15 novembre
+11 avril
+21 novembre
+28 février
+11 novembre
+14 décembre
+25 avril
+22 novembre
+20 mai
+15 mars
+9 avril
+2 mars
+29 juin
+1er juin
+7 novembre
+6 février
+5 mars
 14 février
-Syrie
-21 décembre
-Tadjikistan
-3 septembre
-Tanzanie
-23 avril
-Tchad
-3 juillet
-Thaïlande
-4 avril
-Togo
-18 mai
 
 Entrée en vigueur
 
+1947
+1986 A
+1973 A
+1967 A
+1992 A
+1947 A
 1995 A
 1960 A
 1975 A
@@ -2535,15 +2530,15 @@ Entrée en vigueur
 1947
 1970 A
 1964 A
-1979 A
 2002 A
+1979 A
 1988 A
 1983 A
 1985 A
 1996 A
 1977 A
 1960 A
-2000 A
+2000
 1977 A
 1961 A
 1966 A
@@ -2556,13 +2551,13 @@ Entrée en vigueur
 1947
 1976 A
 1973 A
-1949
-1993 A
-1962 A
-1962 A
-1947
-1965 A
 
+6 avril
+19 septembre
+23 février
+10 mai
+12 novembre
+6 décembre
 3 novembre
 17 février
 14 janvier
@@ -2581,8 +2576,8 @@ Entrée en vigueur
 4 avril
 14 novembre
 4 mars
-20 décembre
 20 juin
+20 décembre
 12 juin
 15 décembre
 11 mai
@@ -2602,13 +2597,13 @@ Entrée en vigueur
 4 avril
 4 avril
 16 mars
-20 janvier
-3 octobre
-23 mai
-2 août
-4 mai
-17 juin
 
+1947
+1986
+1973
+1967
+1992
+1947
 1995
 1960
 1976
@@ -2627,8 +2622,8 @@ Entrée en vigueur
 1947
 1970
 1964
-1979
 2002
+1979
 1988
 1983
 1985
@@ -2648,12 +2643,6 @@ Entrée en vigueur
 1947
 1976
 1973
-1950
-1993
-1962
-1962
-1947
-1965
 33
 
 0.748.0
@@ -2665,6 +2654,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Syrie
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Timor-Leste
+Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
@@ -2679,6 +2675,13 @@ Yémen
 Zambie
 Zimbabwe
 
+21 décembre
+3 septembre
+23 avril
+3 juillet
+4 avril
+4 août
+18 mai
 2 novembre
 14 mars
 18 novembre
@@ -2699,13 +2702,15 @@ a
 
 b
 
-c
-d
-
-34
-
 Entrée en vigueur
 
+1949
+1993 A
+1962 A
+1962 A
+1947
+2005 A
+1965 A
 1984 A
 1963 A
 1957 A
@@ -2720,6 +2725,13 @@ Entrée en vigueur
 1964 A
 1981 A
 
+20 janvier
+3 octobre
+23 mai
+2 août
+4 mai
+3 septembre
+17 juin
 2 décembre
 13 avril
 18 décembre
@@ -2734,6 +2746,13 @@ Entrée en vigueur
 29 novembre
 13 mars
 
+1950
+1993
+1962
+1962
+1947
+2005
+1965
 1984
 1963
 1957
@@ -2761,24 +2780,22 @@ En vertu de la déclaration chinoise du 3 juin 1997, la convention est égalemen
 1er avril 1947: Entrée en vigueur. En vertu d’une déclaration de la République populaire
 de Chine du 8 déc. 1999, la Convention est applicable à la Région administrative spéciale
 (RAS) de Macao à partir du 20 déc. 1999.
-Tchécoslovaquie: 18 avril 1945: Signature; 1er mars 1947: Ratification;
-1er avril 1947: Entrée en vigueur.
-9 mars 1960: Ratification par la République fédérative socialiste de Yougoslavie.
-4 fév. 2003: La République fédérative de Yougoslavie devient la Serbie et
-Monténégro.
-
-Aviation civile international - conv.
-
-0.748.0
 
 Réserves et déclarations
 Suisse
 Lors du dépôt de son instrument de ratification, le 6 février 1947, la Suisse a fait la
 déclaration suivante:
-«Mon gouvernement m’a chargé de vous notifier que les autorités suisses ont convenu avec les autorités de la Principauté de Liechtenstein que la convention s’appliquera également à la Principauté de Liechtenstein aussi longtemps que le traité
-du 29 mars 1923 concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse19 sera en vigueur.»
 
-19
+34
+
+Aviation civile international - conv.
+
+0.748.0
+
+«Mon gouvernement m’a chargé de vous notifier que les autorités suisses ont convenu avec les autorités de la Principauté de Liechtenstein que la convention s’appliquera également à la Principauté de Liechtenstein aussi longtemps que le traité
+du 29 mars 1923 concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse20 sera en vigueur.»
+
+20
 
 RS 0.631.112.514
 
