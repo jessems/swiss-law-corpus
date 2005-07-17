@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Konvention vom 15. Dezember 1950 betreffend die Gründung eines Rates für die Zusammenarbeit auf dem Gebiete des Zollwesens (mit Anhang und Prot.)"
 lang: "de"
-version: "2003-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20031002/de/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20031002-de-pdf-a.pdf"
+version: "2005-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20050718/de/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20050718-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 19522
 Schweizerische Beitrittsurkunde hinterlegt am 19. Dezember 1952
 In Kraft getreten für die Schweiz am 19. Dezember 1952
 
-(Stand am 10. Februar 2004)
+(Stand am 16. August 2005)
 
 Die Signatarstaaten vorliegender Konvention,
 in Erwägung, dass es zweckmässig sei, in ihren Zollsystemen eine höchstmögliche
@@ -121,8 +121,9 @@ mit den andern zwischenstaatlichen Organisationen in Fragen zusammenzuarbeiten, 
 
 2
 
-AS 1960 295. Die Schweiz hat dieses Abk. mit Wirkung per 31. Dez. 1988 gekündigt (AS
-1988 1299). Siehe heute das Internationale Übereink. vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (SR 0.632.11).
+AS 1960 295. Die Schweiz hat dieses Abk. mit Wirkung per 31. Dez. 1988 gekündigt
+(AS 1988 1299). Siehe heute das Internationale Übereink. vom 14. Juni 1983 über das
+Harmonisierte System zur Bezeichnung und Codierung der Waren (SR 0.632.11).
 Die Schweiz ist dieser Vereinbarung nicht beigetreten.
 
 Gründung eines Rates für die Zusammenarbeit
@@ -181,8 +182,9 @@ Zollrates tagen, sofern der Zollrat dies bestimmt;
 
 6
 
-AS 1960 295. Die Schweiz hat dieses Abk. mit Wirkung per 31. Dez. 1988 gekündigt (AS
-1988 1299). Siehe heute das Internationale Übereink. vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (SR 0.632.11).
+AS 1960 295. Die Schweiz hat dieses Abk. mit Wirkung per 31. Dez. 1988 gekündigt
+(AS 1988 1299). Siehe heute das Internationale Übereink. vom 14. Juni 1983 über das
+Harmonisierte System zur Bezeichnung und Codierung der Waren (SR 0.632.11).
 Die Schweiz ist dieser Vereinbarung nicht beigetreten.
 
 3
@@ -295,17 +297,19 @@ Konvention zur Unterzeichnung in Brüssel aufliegt. Bei der Festlegung des in Ar
 seiner Mitglieder in der Studiengruppe berücksichtigen.
 Art. XV
 Die vorliegende Konvention liegt bis zum 31. März 1951 zur Unterzeichnung auf.
+
+5
+
+0.631.121.2
+
+Zollordnung im allgemeinen
+
 Art. XVI
 a. –
 
 Die vorliegende Konvention bedarf der Ratifizierung;
 
-5
-
-0.631.121.2
 b. –
-
-Zollordnung im allgemeinen
 
 die Ratifikationsurkunden sind beim Belgischen Ministerium für auswärtige
 Angelegenheiten zu hinterlegen, welches die Deponierung allen Signatarund Beitrittsstaaten, sowie dem Generalsekretär zur Kenntnis bringen wird.
@@ -358,8 +362,6 @@ c. –
 
 eine Änderung tritt drei Monate nach Eingang der Zustimmungserklärungen
 aller Vertragsparteien beim Belgischen Ministerium für auswärtige Angelegenheiten in Kraft. Sobald alle Vertragsparteien einer Änderung zugestimmt
-haben, wird das Belgische Ministerium für auswärtige Angelegenheiten alle
-Signatar- und Beitrittsstaaten sowie den Generalsekretär hiervon in Kenntnis
 
 6
 
@@ -368,6 +370,8 @@ auf dem Gebiet des Zollwesens
 
 0.631.121.2
 
+haben, wird das Belgische Ministerium für auswärtige Angelegenheiten alle
+Signatar- und Beitrittsstaaten sowie den Generalsekretär hiervon in Kenntnis
 setzen, indem es ihnen gleichzeitig das Datum des Inkrafttretens der Änderung bekannt gibt;
 d. –
 
@@ -675,11 +679,10 @@ Abschnitt 22
 Die Vertreter der Mitgliedstaaten, sowie die in den Abschnitten 16 und 20 erwähnten Beamten, können bei Anlass von Tagungen des Zollrates, des Ständigen Technischen Komitees und der Komitees des Zollrates während der Ausübung ihrer Amtsgeschäfte und während ihrer Hin- und Rückreise zum bzw. vom Tagungsort durch
 die örtlichen Behörden nicht gezwungen werden, das Land zu verlassen, in welchem
 sie ihre Amtsgeschäfte auf Grund der in ihrer offiziellen Eigenschaft ausgeübten
-Tätigkeit vollziehen. Sollte jedoch eine solche Person das Gastrecht dadurch
-missbrauchen, dass sie in diesem Lande eine Tätigkeit ausübt, die mit ihren
-amtlichen Aufgaben in keinem Zusammenhang steht, so kann sie durch die
-Regierung dieses Landes gezwungen werden, das Land zu verlassen, wobei folgende
-Bestimmungen vorbehalten bleiben:
+Tätigkeit vollziehen. Sollte jedoch eine solche Person das Gastrecht dadurch missbrauchen, dass sie in diesem Lande eine Tätigkeit ausübt, die mit ihren amtlichen
+Aufgaben in keinem Zusammenhang steht, so kann sie durch die Regierung dieses
+Landes gezwungen werden, das Land zu verlassen, wobei folgende Bestimmungen
+vorbehalten bleiben:
 i.
 
 Die Vertreter der Mitgliedstaaten des Zollrates oder die Personen, welche die
@@ -713,8 +716,7 @@ Abschnitt 24
 Der Zollrat soll geeignete Verfahren zur Beilegung folgender Streitfälle vorsehen:
 a.
 
-Streitfälle in Vertragsangelegenheiten und anderen privatrechtlichen
-Streitigkeiten, in welchen der Zollrat Partei sein könnte;
+Streitfälle in Vertragsangelegenheiten und anderen privatrechtlichen Streitigkeiten, in welchen der Zollrat Partei sein könnte;
 
 b.
 
@@ -786,12 +788,15 @@ wird, welche davon beglaubigte Abschriften an alle Signatar- und Beitrittsstaate
 Gründung eines Rates für die Zusammenarbeit
 auf dem Gebiet des Zollwesens
 
-Geltungsbereich der Konvention am 2. Oktober 2003
+Geltungsbereich der Konvention am 18. Juli 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Afghanistan
 Ägypten
 Albanien
 Algerien
@@ -809,7 +814,7 @@ Barbados
 Belarus
 Belgien
 Benin
-Bermudaa
+Bermuda
 Bhutan
 Bolivien
 Botsuana
@@ -826,188 +831,161 @@ Costa Rica
 Côte d'Ivoire
 Dänemark
 Deutschland
+Dominikanische Republik
 Ecuador
 Eritrea
 Estland
 Fidschi
 Finnland
 Frankreich
-Gabun
-Gambia
 
+10. August
+2004 B
 26. Oktober
-31. August
-19. Dezember
-3. September
-26. September
-1. Juli
-30. Juni
-17. Juni
-6. August
-5. Januar
-16. August
-18. April
-1. Juli
-7. Januar
-16. Dezember
-11. Dezember
-9. November
-13. Juli
-12. Februar
-14. August
-25. August
-19. Januar
-1. Juli
-1. August
-16. September
-20. Oktober
-1. Juli
-18. Juli
-1. Juli
-7. Juli
-29. August
-2. September
-19. Oktober
-4. November
-16. Dezember
-8. August
-18. Juni
-1. Juli
-27. Januar
-6. Oktober
-18. Februar
-14. Oktober
-
-In-Kraft-Treten
-
 1956 B
-1992 B
-1966 B
-1998 B
-1990 B
-1968 B
-1992 B
-1992 B
-1973 B
-1961 B
-1974 B
-2001 B
-1978 B
-1999 B
-1993 B
-1952
-1998 B
-1990
-2002 B
-1997 B
-1978 B
-1981 B
-1996 B
-1973 B
-1966 B
-1964 B
-1966 B
-1983 B
-1987
-1993
-2001 B
-1963 B
-1951
-1952
-1997 B
-1995 B
-1992 B
-1997 B
-1961 B
-1952
-1965 B
-1987 B
-
-26. Oktober
 31. August
-19. Dezember
-3. September
-26. September
+1992 B
+19. Dezember 1966 B
+3. September 1998 B
+26. September 1990 B
 1. Juli
+1968 B
 30. Juni
+1992 B
 17. Juni
+1992 B
 6. August
+1973 B
 5. Januar
+1961 B
 16. August
+1974 B
 18. April
+2001 B
 1. Juli
+1978 B
 7. Januar
-16. Dezember
-11. Dezember
-9. November
+1999 B
+16. Dezember 1993 B
+11. Dezember 1952
+9. November 1998 B
 13. Juli
+1990
 12. Februar
+2002 B
 14. August
+1997 B
 25. August
+1978 B
 19. Januar
+1981 B
 1. Juli
+1996 B
 1. August
-16. September
+1973 B
+16. September 1966 B
 20. Oktober
+1964 B
 1. Juli
+1966 B
 18. Juli
+1983 B
 1. Juli
+1987
 7. Juli
+1993
 29. August
-2. September
-4. November
-4. November
-16. Dezember
+2001 B
+2. September 1963 B
+19. Oktober
+1951
+4. November 1952
+28. Juli
+2004 B
+16. Dezember 1997 B
 8. August
+1995 B
 18. Juni
+1992 B
 1. Juli
+1997 B
 27. Januar
-4. November
-18. Februar
-14. Oktober
+1961 B
+6. Oktober
+1952
 
+10. August
+2004
+26. Oktober
 1956
+31. August
 1992
-1966
-1998
-1990
+19. Dezember 1966
+3. September 1998
+26. September 1990
+1. Juli
 1968
+30. Juni
 1992
+17. Juni
 1992
+6. August
 1973
+5. Januar
 1961
+16. August
 1974
+18. April
 2001
+1. Juli
 1978
+7. Januar
 1999
-1993
-1952
-1998
+16. Dezember 1993
+11. Dezember 1952
+9. November 1998
+13. Juli
 1990
+12. Februar
 2002
+14. August
 1997
+25. August
 1978
+19. Januar
 1981
+1. Juli
 1996
+1. August
 1973
-1966
+16. September 1966
+20. Oktober
 1964
+1. Juli
 1966
+18. Juli
 1983
+1. Juli
 1987
+7. Juli
 1993
+29. August
 2001
-1963
-1952
-1952
-1997
+2. September 1963
+4. November 1952
+4. November 1952
+28. Juli
+2004
+16. Dezember 1997
+8. August
 1995
+18. Juni
 1992
+1. Juli
 1997
+27. Januar
 1961
-1952
-1965
-1987
+4. November 1952
 17
 
 0.631.121.2
@@ -1019,6 +997,10 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Gabun
+Gambia
 Georgien
 Ghana
 Griechenland
@@ -1062,207 +1044,197 @@ Libyen
 Litauen
 Luxemburg
 Madagaskar
-Malawi
-Malaysia
 
-26. Oktober
-1. August
-10. Dezember
-22. Februar
-30. Oktober
-29. Juli
-31. Januar
-15. Februar
-30. April
-6. Juni
-16. Oktober
-23. September
-15. Februar
-23. Mai
-20. November
-29. März
-15. Juni
-1. Juli
-1. Januar
-3. April
-9. April
-12. Oktober
-1. Juli
-30. Juni
-4. Mai
-24. Mai
-10. Februar
-1. Juli
-1. Juli
-2. September
-26. Juli
-2. Juli
-1. Juli
-11. Juli
-4. Oktober
-2. August
-22. Juni
-20. Mai
-7. Januar
-11. Januar
-18. Juni
-23. Januar
 18. Februar
+1965 B
+14. Oktober
+1987 B
+26. Oktober
+1993 B
+1. August
+1968 B
+10. Dezember 1951
+22. Februar
+1985 B
+30. Oktober
+1991 B
+29. Juli
+1976 B
+31. Januar
+1958 B
+15. Februar
+1971 B
+30. April
+1957 B
 6. Juni
+1990 B
+16. Oktober
+1959 B
+23. September 1952 B
+15. Februar
+1971
+23. Mai
+1958 B
+20. November 1952
+29. März
+1963 B
+15. Juni
+1964 B
+1. Juli
+1993 B
+1. Januar
+1964 B
+3. April
+2001 B
+9. April
+1965 B
+12. Oktober
+1971 B
+1. Juli
+1992 B
 30. Juni
+1992 B
+4. Mai
+1992 B
+24. Mai
+1965 B
+10. Februar
+2000 B
+1. Juli
+1993 B
+1. Juli
+1993 B
+2. September 1975 B
+26. Juli
+1972 B
+2. Juli
+1968 B
+1. Juli
+1993 B
+11. Juli
+1988 B
+4. Oktober
+1993 B
+2. August
+1978 B
+22. Juni
+1992 B
+20. Mai
+1960 B
+7. Januar
+1975 B
+11. Januar
+1983 B
+18. Juni
+1992 B
+23. Januar
+1953
+18. Februar
+1964 B
+
+18. Februar
+1965
+14. Oktober
+1987
+26. Oktober
+1993
+1. August
+1968
+4. November 1952
+22. Februar
+1985
+30. Oktober
+1991
+29. Juli
+1976
+31. Januar
+1958
+15. Februar
+1971
+30. April
+1957
+6. Juni
+1990
+16. Oktober
+1959
+4. November 1952
+15. Februar
+1971
+23. Mai
+1958
+20. November 1952
+29. März
+1963
+15. Juni
+1964
+1. Juli
+1993
+1. Januar
+1964
+3. April
+2001
+9. April
+1965
+12. Oktober
+1971
+1. Juli
+1992
+30. Juni
+1992
+4. Mai
+1992
+24. Mai
+1965
+10. Februar
+2000
+1. Juli
+1993
+1. Juli
+1993
+2. September 1975
+26. Juli
+1972
+2. Juli
+1968
+1. Juli
+1993
+11. Juli
+1988
+4. Oktober
+1993
+2. August
+1978
+22. Juni
+1992
+20. Mai
+1960
+7. Januar
+1975
+11. Januar
+1983
+18. Juni
+1992
+23. Januar
+1953
+18. Februar
+1964
 
 18
 
-In-Kraft-Treten
-
-1993 B
-1968 B
-1951
-1985 B
-1991 B
-1976 B
-1958 B
-1971 B
-1957 B
-1990 B
-1959 B
-1952 B
-1971
-1958 B
-1952
-1963 B
-1964 B
-1993 B
-1964 B
-2001 B
-1965 B
-1971 B
-1992 B
-1992 B
-1992 B
-1965 B
-2000 B
-1993 B
-1993 B
-1975 B
-1972 B
-1968 B
-1993 B
-1988 B
-1993 B
-1978 B
-1992 B
-1960 B
-1975 B
-1983 B
-1992 B
-1953
-1964 B
-1966 B
-1964 B
-
-26. Oktober
-1. August
-4. November
-22. Februar
-30. Oktober
-29. Juli
-31. Januar
-15. Februar
-30. April
-6. Juni
-16. Oktober
-4. November
-15. Februar
-23. Mai
-20. November
-29. März
-15. Juni
-1. Juli
-1. Januar
-3. April
-9. April
-12. Oktober
-1. Juli
-30. Juni
-4. Mai
-24. Mai
-10. Februar
-1. Juli
-1. Juli
-2. September
-26. Juli
-2. Juli
-1. Juli
-11. Juli
-4. Oktober
-2. August
-22. Juni
-20. Mai
-7. Januar
-11. Januar
-18. Juni
-23. Januar
-18. Februar
-6. Juni
-30. Juni
-
-1993
-1968
-1952
-1985
-1991
-1976
-1958
-1971
-1957
-1990
-1959
-1952
-1971
-1958
-1952
-1963
-1964
-1993
-1964
-2001
-1965
-1971
-1992
-1992
-1992
-1965
-2000
-1993
-1993
-1975
-1972
-1968
-1993
-1988
-1993
-1978
-1992
-1960
-1975
-1983
-1992
-1953
-1964
-1966
-1964
-
-0.631.121.2
-
 Gründung eines Rates für die Zusammenarbeit
 auf dem Gebiet des Zollwesens
+
+0.631.121.2
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Malawi
+Malaysia
 Malediven
 Mali
 Malta
@@ -1292,11 +1264,12 @@ Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
-Polen
 Portugal
+Polen
 Ruanda
 Rumänien
 Russland
+St. Lucia
 Sambia
 Samoa
 Saudi-Arabien
@@ -1304,191 +1277,168 @@ Schweden
 Schweiz
 Senegal
 Serbien und Montenegro
-Seychellen
-Sierra Leone
-Simbabwe
 
-8. September
-7. August
-6. Juli
-1. Juli
-2. Oktober
-29. März
-1. Juli
-8. Februar
-28. Oktober
-17. September
-1. Juli
-25. März
+6. Juni
+1966 B
 30. Juni
-22. Juli
-16. Mai
-24. September
-23. Januar
-1. Juli
-1. Juli
-21. August
-6. August
-11. September
-21. Januar
-16. November
-8. März
-18. März
-3. Oktober
-27. Januar
-1. Oktober
-17. Juli
-26. Januar
-3. März
-15. Januar
-8. Juli
-27. September
-1. Oktober
-8. Mai
-17. Oktober
-19. Dezember
-10. März
-27. März
-25. Juli
-6. November
-19. März
-
-In-Kraft-Treten
-
-1995 B
-1987 B
-1968 B
-1968 B
-1979 B
-1973 B
-1994 B
-1988 B
-1994 B
-1991 B
-1987 B
-1991 B
-1992 B
-1985 B
-1963 B
-1998 B
-1953
-2001
-1981 B
-1963 B
-1951
-2000 B
-1953 B
-1955 B
-1996 B
-2002 B
-1969 B
-1970 B
-1980 B
-1974 B
-1953
 1964 B
-1969 B
-1991 B
-1978 B
-2001 B
-1973 B
-1952
-1952 B
-1976 B
-2001 B
-2000 B
-1975 B
-1981 B
-
-8. September
+8. September 1995 B
 7. August
+1987 B
 6. Juli
+1968 B
 1. Juli
+1968 B
 2. Oktober
+1979 B
 29. März
+1973 B
 1. Juli
+1994 B
 8. Februar
+1988 B
 28. Oktober
-17. September
+1994 B
+17. September 1991 B
 1. Juli
+1987 B
 25. März
+1991 B
 30. Juni
+1992 B
 22. Juli
+1985 B
 16. Mai
-24. September
+1963 B
+24. September 1998 B
 23. Januar
+1953
 1. Juli
+2001
 1. Juli
+1981 B
 21. August
-4. November
-11. September
+1963 B
+6. August
+1951
+11. September 2000 B
 21. Januar
-16. November
+1953 B
+16. November 1955 B
 8. März
+1996 B
 18. März
+2002 B
 3. Oktober
+1969 B
 27. Januar
+1970 B
 1. Oktober
-17. Juli
+1980 B
 26. Januar
+1953
+17. Juli
+1974 B
 3. März
+1964 B
 15. Januar
+1969 B
 8. Juli
-27. September
+1991 B
+12. Mai
+2005 B
+27. September 1978 B
 1. Oktober
+2001 B
 8. Mai
-4. November
-19. Dezember
+1973 B
+17. Oktober
+1952
+19. Dezember 1952 B
 10. März
+1976 B
 27. März
-25. Juli
-6. November
-19. März
+2001 B
 
-1995
-1987
-1968
-1968
-1979
-1973
-1994
-1988
-1994
-1991
-1987
-1991
-1992
-1985
-1963
-1998
-1953
-2001
-1981
-1963
-1952
-2000
-1953
-1955
-1996
-2002
-1969
-1970
-1980
-1974
-1953
+6. Juni
+1966
+30. Juni
 1964
-1969
-1991
-1978
-2001
+8. September 1995
+7. August
+1987
+6. Juli
+1968
+1. Juli
+1968
+2. Oktober
+1979
+29. März
 1973
-1952
-1952
-1976
+1. Juli
+1994
+8. Februar
+1988
+28. Oktober
+1994
+17. September 1991
+1. Juli
+1987
+25. März
+1991
+30. Juni
+1992
+22. Juli
+1985
+16. Mai
+1963
+24. September 1998
+23. Januar
+1953
+1. Juli
 2001
-2000
-1975
+1. Juli
 1981
+21. August
+1963
+4. November 1952
+11. September 2000
+21. Januar
+1953
+16. November 1955
+8. März
+1996
+18. März
+2002
+3. Oktober
+1969
+27. Januar
+1970
+1. Oktober
+1980
+26. Januar
+1953
+17. Juli
+1974
+3. März
+1964
+15. Januar
+1969
+8. Juli
+1991
+12. Mai
+2005
+27. September 1978
+1. Oktober
+2001
+8. Mai
+1973
+4. November 1952
+19. Dezember 1952
+10. März
+1976
+27. März
+2001
 19
 
 0.631.121.2
@@ -1500,6 +1450,11 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Seychellen
+Sierra Leone
+Simbabwe
 Singapur
 Slowakei
 Slowenien
@@ -1512,6 +1467,7 @@ Syrien
 Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Trinidad und Tobago
 Tschechische Republik
@@ -1531,146 +1487,139 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+25. Juli
+2000 B
+6. November 1975 B
+19. März
+1981 B
 9. Juli
+1975 B
 1. Januar
-7. September
+1993 B
+7. September 1992 B
 13. Juli
+1952 B
 29. Mai
+1967 B
 24. März
+1964 B
 8. Juni
+1960 B
 15. Mai
-3. November
+1981 B
+3. November 1959 B
 1. Juli
-17. November
+1997 B
+17. November 1964 B
 4. Februar
+1972 B
+19. September 2003 B
 12. Februar
+1990 B
 15. Oktober
+1973 B
 1. Januar
+1993 B
 20. Juli
+1966 B
 6. Juni
+1951 B
 17. Mai
-3. November
+1993 B
+3. November 1964 B
 26. Juni
-16. September
-16. September
+1992 B
+16. September 1968 B
+16. September 1977 B
 28. Juli
+1992 B
 1. Juli
+1996 B
 7. Februar
-5. November
-12. September
+1979 B
+5. November 1970 B
+12. September 1952
 1. Juli
+1993 B
 28. Juli
+1986 B
 31. August
+1967 B
+
+25. Juli
+2000
+6. November 1975
+19. März
+1981
+9. Juli
+1975
+1. Januar
+1993
+7. September 1992
+4. November 1952
+29. Mai
+1967
+24. März
+1964
+8. Juni
+1960
+15. Mai
+1981
+3. November 1959
+1. Juli
+1997
+17. November 1964
+4. Februar
+1972
+19. September 2003
+12. Februar
+1990
+15. Oktober
+1973
+1. Januar
+1993
+20. Juli
+1966
+4. November 1952
+17. Mai
+1993
+3. November 1964
+26. Juni
+1992
+16. September 1968
+16. September 1977
+28. Juli
+1992
+1. Juli
+1996
+7. Februar
+1979
+5. November 1970
+4. November 1952
+1. Juli
+1993
+28. Juli
+1986
+31. August
+1967
 
 *
+a
+b
 
-In-Kraft-Treten
+c
 
-1975 B
-1993 B
-1992 B
-1952 B
-1967 B
-1964 B
-1960 B
-1981 B
-1959 B
-1997 B
-1964 B
-1972 B
-1990 B
-1973 B
-1993 B
-1966 B
-1951 B
-1993 B
-1964 B
-1992 B
-1968 B
-1977 B
-1992 B
-1996 B
-1979 B
-1970 B
-1952
-1993 B
-1986 B
-1967 B
-
-9. Juli
-1. Januar
-7. September
-4. November
-29. Mai
-24. März
-8. Juni
-15. Mai
-3. November
-1. Juli
-17. November
-4. Februar
-12. Februar
-15. Oktober
-1. Januar
-20. Juli
-4. November
-17. Mai
-3. November
-26. Juni
-16. September
-16. September
-28. Juli
-1. Juli
-7. Februar
-5. November
-4. November
-1. Juli
-28. Juli
-31. August
-
-1975
-1993
-1992
-1952
-1967
-1964
-1960
-1981
-1959
-1997
-1964
-1972
-1990
-1973
-1993
-1966
-1952
-1993
-1964
-1992
-1968
-1977
-1992
-1996
-1979
-1970
-1952
-1993
-1986
-1967
+20
 
 Vorbehalte und Erklärungen siehe hiernach.
 Zulassung gemäss Art. II a) ii) der Konv.
-b Vom 13. Juli 1987 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
-1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
-Auf Grund der chinesischen.
-c Vom 7. Juli 1993 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet
+Vom 13. Juli 1987 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
+Volksrepublik China.
+Vom 7. Juli 1993 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
+Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
 Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
-
-a
-
-20
 
 Gründung eines Rates für die Zusammenarbeit
 auf dem Gebiet des Zollwesens
@@ -1695,10 +1644,9 @@ Rechtslage in Australien nicht in der Lage, eine Reihe von Bestimmungen
 der Artikel III, V, VI und VII der Anlage zu der Konvention, insbesondere
 diejenigen betreffend die Befreiung von der Gerichtsbarkeit, anzuwenden.
 
-Vereinigte Staaten von Amerika
-Die Vereinigten Staaten von Amerika nehmen die Verpflichtungen von Artikel XIII
-der Konvention und der Anlage zur Konvention nur in dem Umfang an, wie die
-Vereinigten Staaten Vorrechte und Immunitäten bestimmten öffentlichen internationalen Organisationen nach ihrem Recht im Allgemeinen gewähren.
+Vereinigte Staaten
+Die Vereinigten Staaten nehmen die Verpflichtungen von Artikel XIII der Konvention und der Anlage zur Konvention nur in dem Umfang an, wie die Vereinigten
+Staaten Vorrechte und Immunitäten bestimmten öffentlichen internationalen Organisationen nach ihrem Recht im Allgemeinen gewähren.
 
 21
 

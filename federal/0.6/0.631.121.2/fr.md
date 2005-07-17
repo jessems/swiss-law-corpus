@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Convention du 15 décembre 1950 portant création d'un conseil de coopération douanière (avec annexe et protocole)"
 lang: "fr"
-version: "2003-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20031002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20031002-fr-pdf-a.pdf"
+version: "2005-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20050718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20050718-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 juin 19521
 Instrument d’adhésion déposé par la Suisse le 19 décembre 1952
 Entrée en vigueur pour la Suisse le 19 décembre 1952
 
-(Etat le 10 février 2004)
+(Etat le 16 août 2005)
 
 Les Gouvernements signataires de la présente Convention,
 Considérant qu’il convient d’assurer à leurs régimes douaniers le plus haut degré
@@ -266,8 +266,8 @@ Pour l’application de la présente Annexe:
 Aux fins de l’article III, les mots «biens et avoirs» s’appliquent également
 aux biens et fonds administrés par le Conseil dans l’exercice de ses attributions organiques;
 
-(ii) Aux fins de l’article V, l’expression «représentants des membres» est
-considérée comme comprenant tous les représentants, représentants suppléants, conseillers, experts techniques et secrétaires de délégations.
+(ii) Aux fins de l’article V, l’expression «représentants des membres» est considérée comme comprenant tous les représentants, représentants suppléants,
+conseillers, experts techniques et secrétaires de délégations.
 Art. II. – Personnalité juridique
 Section 2
 Le Conseil possède la personnalité juridique. Il a la capacité:
@@ -380,8 +380,7 @@ Inviolabilité de tous papiers et documents;
 
 c.
 
-Droit de faire usage de codes et de recevoir des documents ou de la
-correspondance par courriers ou par valises scellées;
+Droit de faire usage de codes et de recevoir des documents ou de la correspondance par courriers ou par valises scellées;
 
 d.
 
@@ -403,12 +402,10 @@ que celles qui sont accordées aux Membres de missions diplomatiques d’un
 rang comparable.
 
 Section 13
-En vue d’assurer aux représentants des membres du Conseil aux réunions du
-Conseil, du Comité technique permanent et des Comités du Conseil une complète
-liberté de parole et une complète indépendance dans l’accomplissement de leurs
-fonctions, l’immunité de juridiction en ce qui concerne les paroles, les écrits ou les
-actes émanant d’eux dans l’accomplissement de leurs fonctions continuera à leur
-être accordée même après que le mandat de ces personnes aura pris fin.
+En vue d’assurer aux représentants des membres du Conseil aux réunions du Conseil, du Comité technique permanent et des Comités du Conseil une complète liberté
+de parole et une complète indépendance dans l’accomplissement de leurs fonctions,
+l’immunité de juridiction en ce qui concerne les paroles, les écrits ou les actes émanant d’eux dans l’accomplissement de leurs fonctions continuera à leur être accordée
+même après que le mandat de ces personnes aura pris fin.
 
 9
 
@@ -606,16 +603,16 @@ Régime général
 
 Fait à Bruxelles, le 15 décembre 1950 en langue française et en langue anglaise, les
 deux textes faisant également foi, en un seul original qui sera déposé dans les archives du Gouvernement belge qui en délivrera des copies certifiées conformes à tous
-les Gouvernements signataires et à tous les Gouvernements qui signeront la
-Convention ou y adhéreront.
+les Gouvernements signataires et à tous les Gouvernements qui signeront la Convention ou y adhéreront.
 (Suivent les signatures)
 
-Champ d’application de la convention le 2 octobre 2003
+Champ d’application le 18 juillet 2005
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
 Afrique du Sud
 Albanie
 Algérie
@@ -646,9 +643,8 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada
-Cap-Vert
 
+10 août
 24 mars
 31 août
 19 décembre
@@ -679,13 +675,12 @@ Cap-Vert
 20 octobre
 3 avril
 9 avril
-12 octobre
-1er juillet
 
 14
 
 Entrée en vigueur
 
+2004 A
 1964 A
 1992 A
 1966 A
@@ -716,9 +711,8 @@ Entrée en vigueur
 1964 A
 2001 A
 1965 A
-1971 A
-1992 A
 
+10 août
 24 mars
 31 août
 19 décembre
@@ -749,9 +743,8 @@ Entrée en vigueur
 20 octobre
 3 avril
 9 avril
-12 octobre
-1er juillet
 
+2004
 1964
 1992
 1966
@@ -782,8 +775,6 @@ Entrée en vigueur
 1964
 2001
 1965
-1971
-1992
 
 0.631.121.2
 
@@ -796,6 +787,8 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Canada
+Cap-Vert
 Chili
 Chine
 Hong Konga b
@@ -807,7 +800,7 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
@@ -839,9 +832,9 @@ Indonésie
 Iran
 Iraq
 Irlande
-Islande
-Israël
 
+12 octobre
+1er juillet
 1er juillet
 18 juillet
 1er juillet
@@ -863,6 +856,8 @@ Israël
 8 août
 13 juillet
 
+1971 A
+1992 A
 1966 A
 1983 A
 1987
@@ -884,6 +879,8 @@ Israël
 1995 A
 1952 A
 
+12 octobre
+1er juillet
 1er juillet
 18 juillet
 1er juillet
@@ -905,6 +902,8 @@ Israël
 8 août
 4 novembre
 
+1971
+1992
 1966
 1983
 1987
@@ -948,8 +947,6 @@ Israël
 16 octobre
 6 juin
 23 septembre
-15 février
-23 mai
 
 1952 A
 1992 A
@@ -973,8 +970,6 @@ Israël
 1959 A
 1990 A
 1952 A
-1971
-1958 A
 
 4 novembre
 18 juin
@@ -998,8 +993,6 @@ Israël
 16 octobre
 6 juin
 4 novembre
-15 février
-23 mai
 
 1952
 1992
@@ -1023,8 +1016,6 @@ Israël
 1959
 1990
 1952
-1971
-1958
 15
 
 0.631.121.2
@@ -1036,6 +1027,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Islande
+Israël
 Italie
 Jamaïque
 Japon
@@ -1079,8 +1072,9 @@ Ouzbékistan
 Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
-Paraguay
 
+15 février
+23 mai
 20 novembre
 29 mars
 15 juin
@@ -1124,12 +1118,13 @@ Paraguay
 16 novembre
 8 mars
 18 mars
-3 octobre
 
 16
 
 Entrée en vigueur
 
+1971
+1958 A
 1952
 1963 A
 1964 A
@@ -1173,8 +1168,9 @@ Entrée en vigueur
 1955 A
 1996 A
 2002 A
-1969 A
 
+15 février
+23 mai
 20 novembre
 29 mars
 15 juin
@@ -1218,8 +1214,9 @@ Entrée en vigueur
 16 novembre
 8 mars
 18 mars
-3 octobre
 
+1971
+1958
 1952
 1963
 1964
@@ -1263,7 +1260,6 @@ Entrée en vigueur
 1955
 1996
 2002
-1969
 
 0.631.121.2
 
@@ -1274,6 +1270,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Paraguay
 Pays-Bas
 Antilles néerlandaises
 Pérou
@@ -1282,11 +1279,13 @@ Pologne
 Portugal
 Qatar
 République centrafricaine
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
 Russie
 Rwanda
+Sainte-Lucie
 Samoa
 Sénégal
 Serbie-et-Monténégro
@@ -1304,6 +1303,7 @@ Syrie
 Tadjikistan
 Tanzanie
 Thaïlande
+Timor-Leste
 Togo
 Trinité-et-Tobago
 Tunisie
@@ -1313,10 +1313,8 @@ Ukraine
 Uruguay
 Venezuela
 Vietnam
-Yémen
-Zambie
-Zimbabwe
 
+3 octobre
 23 janvier
 1er juillet
 27 janvier
@@ -1325,11 +1323,13 @@ Zimbabwe
 26 janvier
 4 mai
 28 juillet
+28 juillet
 1er janvier
 15 janvier
 12 septembre
 8 juillet
 3 mars
+12 mai
 1er octobre
 10 mars
 27 mars
@@ -1347,6 +1347,7 @@ Zimbabwe
 1er juillet
 17 novembre
 4 février
+19 septembre
 12 février
 15 octobre
 20 juillet
@@ -1356,12 +1357,10 @@ Zimbabwe
 16 septembre
 1er juillet
 1er juillet
-1er juillet
-27 septembre
-19 mars
 
 Entrée en vigueur
 
+1969 A
 1953
 2001
 1970 A
@@ -1370,11 +1369,13 @@ Entrée en vigueur
 1953
 1992 A
 1986 A
+2004 A
 1993 A
 1969 A
 1952
 1991 A
 1964 A
+2005 A
 2001 A
 1976 A
 2001 A
@@ -1392,6 +1393,7 @@ Entrée en vigueur
 1997 A
 1964 A
 1972 A
+2003 A
 1990 A
 1973 A
 1966 A
@@ -1401,10 +1403,8 @@ Entrée en vigueur
 1977 A
 1996 A
 1993 A
-1993 A
-1978 A
-1981 A
 
+3 octobre
 23 janvier
 1er juillet
 27 janvier
@@ -1413,11 +1413,13 @@ Entrée en vigueur
 26 janvier
 4 mai
 28 juillet
+28 juillet
 1er janvier
 15 janvier
 4 novembre
 8 juillet
 3 mars
+12 mai
 1er octobre
 10 mars
 27 mars
@@ -1435,6 +1437,7 @@ Entrée en vigueur
 1er juillet
 17 novembre
 4 février
+19 septembre
 12 février
 15 octobre
 20 juillet
@@ -1444,10 +1447,8 @@ Entrée en vigueur
 16 septembre
 1er juillet
 1er juillet
-1er juillet
-27 septembre
-19 mars
 
+1969
 1953
 2001
 1970
@@ -1456,11 +1457,13 @@ Entrée en vigueur
 1953
 1992
 1986
+2004
 1993
 1969
 1952
 1991
 1964
+2005
 2001
 1976
 2001
@@ -1478,6 +1481,7 @@ Entrée en vigueur
 1997
 1964
 1972
+2003
 1990
 1973
 1966
@@ -1487,38 +1491,52 @@ Entrée en vigueur
 1977
 1996
 1993
-1993
-1978
-1981
 
 17
 
 0.631.121.2
 
-Etats parties
-
-*
-
 Régime général
+
+Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
+Yémen
+Zambie
+Zimbabwe
 
-Réserves et déclarations, voir ci-après.
-Admission selon l’art. II a) ii) de la convention.
-Du 13 juillet 1987 au 30 juin 1997, la Convention était applicable à Hong Kong sur la
-base d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet
-1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
-République populaire de Chine.
-Du 7 juillet 1993 au 19 déc. 1999, la Convention était applicable à Macao sur la base
-d'une déclaration d'extension territoriale du Portugal. A partir du 20 déc. 1999, Macao
-est devenue une Région administrative spéciale (RAS) de la République populaire de
-Chine.
+1er juillet
+27 septembre
+19 mars
 
+*
 a
 b
+
+Entrée en vigueur
+
+1993 A
+1978 A
+1981 A
+
+1er juillet
+27 septembre
+19 mars
+
+1993
+1978
+1981
+
+Réserves et déclarations, voir ci-après.
+Admission selon l’art. II a) ii) de la conv.
+Du 13 juillet 1987 au 30 juin 1997, la conv était applicable à Hong Kong sur la base d’une
+déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
+Kong est devenue une Région administrative spéciale (RAS) de la République populaire de
+Chine.
+Du 7 juillet 1993 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
 
 c
 
