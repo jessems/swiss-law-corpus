@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Convenzione del 15 dicembre 1950 che istituisce un consiglio di cooperazione doganale (con All. e Protocollo)"
 lang: "it"
-version: "2003-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20031002/it/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20031002-it-pdf-a.pdf"
+version: "2005-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20050718/it/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20050718-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,13 +21,14 @@ Approvata dall’Assemblea federale il 18 giugno 19522
 Istrumento d’adesione depositato dalla Svizzera il 19 dicembre 1952
 Entrata in vigore per la Svizzera il 19 dicembre 1952
 
-(Stato 10 febbraio 2004)
+(Stato 16 agosto 2005)
 
 I Governi firmatari della presente Convenzione,
 considerando l’opportunità di assicurare ai loro regimi doganali la massima concordanza e uniformità e, sopra tutto di studiare i problemi inerenti allo sviluppo e al
-progresso della tecnica doganale, nonchè la legislazione che vi si riferisce,
+progresso della tecnica doganale, nonché la legislazione che vi si riferisce,
 convinti che il promovimento tra i Governi della cooperazione in queste materie,
-tenuto conto dei fattori economici e della tecnica doganale che essa comporta, sarebbe vantaggioso per il commercio internazionale,
+tenuto conto dei fattori economici e della tecnica doganale che essa comporta,
+sarebbe vantaggioso per il commercio internazionale,
 hanno convenuto quanto segue:
 Art. I
 È istituito un Consiglio di cooperazione doganale, qui di seguito chiamato «Consiglio».
@@ -37,11 +38,11 @@ a. –
 Sono Membri del Consiglio:
 (i) le Parti Contraenti della presente Convenzione;
 (ii) il Governo di qualsiasi territorio doganale autonomo per quanto concerne le sue relazioni commerciali estere, proposto dalla Parte Contraente che ha la responsabilità ufficiale dei suoi rapporti diplomatici, la
-cui ammissione come membro a sè sia accetta al Consiglio.
+cui ammissione come membro a sé sia accetta al Consiglio.
 
 b. –
 
-Il Governo di un territorio doganale autonomo, che sia Membro a sè del
+Il Governo di un territorio doganale autonomo, che sia Membro a sé del
 Consiglio in virtù del precedente paragrafo a (ii), cesserà di esserlo dal momento in cui la Parte Contraente che assume la responsabilità ufficiale delle
 sue relazioni diplomatiche ne avrà notificato il recesso.
 
@@ -152,7 +153,8 @@ c. –
 
 istituisce un Comitato per la Nomenclatura conformemente alle disposizioni
 della Convenzione concernente la Nomenclatura per la classificazione delle
-Merci nelle Tariffe doganali5 e un Comitato per il Valore conformemente alle disposizioni della Convenzione sul Valore doganale delle Merci6. Esso
+Merci nelle Tariffe doganali5 e un Comitato per il Valore conformemente
+alle disposizioni della Convenzione sul Valore doganale delle Merci6. Esso
 può inoltre istituire quegli altri comitati che stima necessari per l’esecuzione
 delle Convenzioni indicate nell’articolo III, lettera d, o per qualsiasi altro
 scopo che rientra nelle sue competenze;
@@ -178,7 +180,8 @@ il Consiglio, il Comitato tecnico permanente e i Comitati istituiti dal Consigli
 
 c. –
 
-il Consiglio si riunisce almeno due volte l’anno; esso terrà la sua prima riunione al più tardi tre mesi dopo l’entrata in vigore della presente Convenzione.
+il Consiglio si riunisce almeno due volte l’anno; esso terrà la sua prima
+riunione al più tardi tre mesi dopo l’entrata in vigore della presente Convenzione.
 
 Art. VIII
 a. –
@@ -190,7 +193,7 @@ a. –
 Ogni Membro del Consiglio dispone di un voto, tuttavia nessun Membro può
 partecipare alla votazione sulle questioni concernenti l’interpretazione e
 l’applicazione delle Convenzioni in vigore, indicate nell’articolo III, lettera
-d, che precede, se queste non gli sono applicabili, nè sugli emendamenti a tali convenzioni;
+d, che precede, se queste non gli sono applicabili, né sugli emendamenti a tali convenzioni;
 
 RU 1960 307. La Svizzera ha denunciato questa conv. con effetto dal 31 dic. 1988
 (RU 1988 1299). Vedi ora la conv. internazionale del 14 giu. 1983 sul sistema armonizzato di designazione e di codificazione delle merci (RS 0.632.11).
@@ -204,13 +207,15 @@ b. –
 Ordinamento generale
 
 con riserva dell’articolo VI, lettera b, le decisioni del Consiglio sono prese a
-maggioranza dei due terzi dei membri presenti che dispongono del voto deliberativo. Il Consiglio può validamente pronunciarsi su una questione soltanto se sono rappresentati più della metà dei membri con voto deliberativo
+maggioranza dei due terzi dei membri presenti che dispongono del voto
+deliberativo. Il Consiglio può validamente pronunciarsi su una questione soltanto se sono rappresentati più della metà dei membri con voto deliberativo
 in materia.
 
 Art. IX
 a. –
 
-Il Consiglio allaccia con le Nazioni Unite, con i loro organi principali e sussidiari, con le loro istituzioni specializzate e con tutti gli altri organismi intergovernativi, le relazioni atte ad assicurare la collaborazione nel proseguimento delle loro rispettive missioni;
+Il Consiglio allaccia con le Nazioni Unite, con i loro organi principali e sussidiari, con le loro istituzioni specializzate e con tutti gli altri organismi
+intergovernativi, le relazioni atte ad assicurare la collaborazione nel proseguimento delle loro rispettive missioni;
 
 b. –
 
@@ -239,7 +244,8 @@ durata delle loro funzioni;
 b. –
 
 il segretario generale nomina il personale amministrativo del Segretariato
-generale. L’effettivo e l’ordinamento di questo personale devono essere approvati dal Consiglio.
+generale. L’effettivo e l’ordinamento di questo personale devono essere
+approvati dal Consiglio.
 
 Art. XII
 a. –
@@ -351,7 +357,8 @@ Il Consiglio può raccomandare emendamenti alla presente Convenzione;
 b. –
 
 la Parte Contraente che accetta un emendamento notificherà l’accettazione al
-Ministero degli Affari Esteri del Belgio il quale informerà dell’avvenuta notificazione i Governi firmatari o aderenti, e il Segretario generale;
+Ministero degli Affari Esteri del Belgio il quale informerà dell’avvenuta
+notificazione i Governi firmatari o aderenti, e il Segretario generale;
 
 c. –
 
@@ -368,7 +375,8 @@ entrato in vigore un emendamento, nessun Governo potrà ratificare la presente C
 In fede di che, i Sottoscritti, debitamente autorizzati dai loro rispettivi Governi,
 hanno firmato la presente Convenzione.
 Fatto a Bruxelles, il 15 dicembre 1950, in un solo esemplare nelle lingue francese e
-inglese. I due testi originali, che fanno parimente fede, saranno depositati nell’archivio del Governo belga, il quale ne trasmetterà copia certificata conforme a
+inglese. I due testi originali, che fanno parimente fede, saranno depositati
+nell’archivio del Governo belga, il quale ne trasmetterà copia certificata conforme a
 tutti i Governi firmatari e aderenti.
 (Seguono le firme)
 
@@ -432,7 +440,8 @@ b.
 Ordinamento generale
 
 il Consiglio è libero di trasferire i suoi fondi da un paese a un altro oppure
-nell’interno di qualsiasi paese e di convertire in qualunque moneta tutti i valori in suo possesso.
+nell’interno di qualsiasi paese e di convertire in qualunque moneta tutti i
+valori in suo possesso.
 
 Sezione 7
 Nell’esercizio dei diritti che gli sono conferiti in virtù della precedente sezione il
@@ -514,7 +523,7 @@ nell’esercizio delle loro funzioni, essi continueranno a fruire, anche dopo ce
 del loro mandato, dell’immunità giurisdizionale per quanto concerne le parole, gli
 scritti o gli atti emanati da essi nell’esercizio delle loro funzioni.
 Sezione 14
-I privilegi e le immunità son concessi ai rappresentanti dei Membri non per il loro
+I privilegi e le immunità sono concessi ai rappresentanti dei Membri non per il loro
 personale profitto ma allo scopo di garantire l’esercizio, in completa indipendenza,
 delle loro funzioni relative al Consiglio. Ne consegue, che un Membro non ha solamente il diritto ma altresì il dovere di togliere l’immunità al suo rappresentante in
 tutti i casi in cui, a suo parere, questa impedisce che sia fatta giustizia e quando
@@ -544,11 +553,13 @@ che compiono nell’esercizio delle loro funzioni e nel limite delle loro attrib
 
 b.
 
-sono esentuati da qualsiasi imposta sullo stipendio e sugli emolumenti versati loro dal Consiglio;
+sono esentati da qualsiasi imposta sullo stipendio e sugli emolumenti versati
+loro dal Consiglio;
 
 c.
 
-non sono sottoposti, e neppure il loro coniuge e i membri della famiglia viventi a loro carico, alle restrizioni relative all’immigrazione, nè alle formalità di controllo degli stranieri;
+non sono sottoposti, e neppure il loro coniuge e i membri della famiglia
+viventi a loro carico, alle restrizioni relative all’immigrazione, né alle formalità di controllo degli stranieri;
 
 d.
 
@@ -562,7 +573,8 @@ rimpatrio che i membri delle missioni diplomatiche di grado corrispondente;
 
 f.
 
-godono del diritto d’importare in franchigia il loro mobilio e i loro effetti allorchè per la prima volta assumono le funzioni nel paese interessato e di riesportarli parimente in franchigia nel paese di domicilio al cessare delle loro
+godono del diritto d’importare in franchigia il loro mobilio e i loro effetti
+allorchè per la prima volta assumono le funzioni nel paese interessato e di riesportarli parimente in franchigia nel paese di domicilio al cessare delle loro
 funzioni.
 
 Sezione 18
@@ -583,7 +595,9 @@ Consiglio di cooperazione doganale
 
 Art. VII – Periti in missione per il Consiglio
 Sezione 20
-I periti (che non siano i funzionari previsti nell’articolo VI) in missione per il Consiglio e durante detta missione, compreso il viaggio, godono dei privilegi, delle immunità e delle facilitazioni necessari al libero esercizio delle loro funzioni; in particolare, essi godono:
+I periti (che non siano i funzionari previsti nell’articolo VI) in missione per il Consiglio e durante detta missione, compreso il viaggio, godono dei privilegi, delle
+immunità e delle facilitazioni necessari al libero esercizio delle loro funzioni; in
+particolare, essi godono:
 a.
 
 dell’immunità dall’arresto personale o dalla detenzione e dal sequestro sul
@@ -639,12 +653,13 @@ Sezione 24
 Il Consiglio dovrà prevedere procedure appropriate per il componimento
 a.
 
-delle controversie di carattere contrattuale e, in genere, di diritto privato, nelle quali fosse parte;
+delle controversie di carattere contrattuale e, in genere, di diritto privato,
+nelle quali fosse parte;
 
 b.
 
 delle controversie in cui fosse coinvolto un funzionario del Consiglio, che in
-virtù della sua posizione ufficiale gode dell’immunità, allorchè questa non
+virtù della sua posizione ufficiale gode dell’immunità, allorché questa non
 sia stata levata conformemente alle disposizioni delle Sezioni 19 e 21.
 
 Art. X. – Accordi complementari
@@ -670,7 +685,7 @@ Hanno convenuto quanto segue:
 1. Con riserva delle disposizioni del seguente paragrafo 2, le spese del Gruppo di
 Studi a decorrere dal 1° gennaio 1951 saranno conteggiate a carico del Consiglio di
 Cooperazione Doganale istituito in virtù della Convenzione.
-Il Consiglio prenderà le disposizioni necessarie affinchè queste spese siano ripartite
+Il Consiglio prenderà le disposizioni necessarie affinché queste spese siano ripartite
 tra i suoi Membri e, qualora lo ritenga desiderabile, tra tutti gli altri Governi interessati.
 2. Se la Convenzione non fosse ancora in vigore il 1° gennaio 1951 i Governi firmatari si impegnano a prendere immediatamente e insieme le necessarie disposizioni
 perchè sia provveduto alle spese del Gruppo di Studi a contare dal 1° gennaio 1951
@@ -682,8 +697,9 @@ Studi.
 stesso della firma per i Governi che l’hanno firmato senza riserva di ratificazione, ed
 entra in vigore il giorno del deposito degli strumenti di ratificazione presso il Ministero degli Affari Esteri del Belgio per i Governi che l’hanno firmato con riserva di
 ratificazione.
-5. Il presente Protocollo diventa caduco se il Gruppo di Studi o il Consiglio di Cooperazione Doganale è sciolto oppure se la condizione giuridica del Gruppo di Studi,
-in seguito a fusione con altra organizzazione o per qualsiasi altra causa, mutasse.
+5. Il presente Protocollo diventa caduco se il Gruppo di Studi o il Consiglio di
+Cooperazione Doganale è sciolto oppure se la condizione giuridica del Gruppo di
+Studi, in seguito a fusione con altra organizzazione o per qualsiasi altra causa, mutasse.
 
 13
 
@@ -704,12 +720,13 @@ Governi firmatari e a tutti i Governi che firmeranno la Convenzione oppure vi ad
 
 Consiglio di cooperazione doganale
 
-Campo di applicazione della convenzione il 2 ottobre 2003
+Campo d'applicazione della convenzione il 18 luglio 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Albania
 Algeria
 Andorra
@@ -752,8 +769,8 @@ Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
 Croazia
-Cuba
 
+10 agosto
 31 agosto
 19 dicembre
 3 settembre
@@ -796,10 +813,10 @@ Cuba
 2 luglio
 29 agosto
 1° luglio
-11 luglio
 
 Entrata in vigore
 
+2004 A
 1992 A
 1966 A
 1998 A
@@ -842,8 +859,8 @@ Entrata in vigore
 1968 A
 2001 A
 1993 A
-1988 A
 
+10 agosto
 31 agosto
 19 dicembre
 3 settembre
@@ -886,8 +903,8 @@ Entrata in vigore
 2 luglio
 29 agosto
 1° luglio
-11 luglio
 
+2004
 1992
 1966
 1998
@@ -930,7 +947,6 @@ Entrata in vigore
 1968
 2001
 1993
-1988
 15
 
 0.631.121.2
@@ -942,7 +958,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Côte d'Ivoire
+Cuba
+Côte d’Ivoire
 Danimarca
 Ecuador
 Egitto
@@ -986,8 +1003,8 @@ Liberia
 Libia
 Lituania
 Lussemburgo
-Macedonia
 
+11 luglio
 2 settembre
 19 ottobre
 16 dicembre
@@ -1032,12 +1049,12 @@ Macedonia
 11 gennaio
 18 giugno
 23 gennaio
-1° luglio
 
 16
 
 Entrata in vigore
 
+1988 A
 1963 A
 1951
 1997 A
@@ -1082,8 +1099,8 @@ Entrata in vigore
 1983 A
 1992 A
 1953
-1994 A
 
+11 luglio
 2 settembre
 4 novembre
 16 dicembre
@@ -1128,8 +1145,8 @@ Entrata in vigore
 11 gennaio
 18 giugno
 23 gennaio
-1° luglio
 
+1988
 1963
 1952
 1997
@@ -1174,7 +1191,6 @@ Entrata in vigore
 1983
 1992
 1953
-1994
 
 0.631.121.2
 
@@ -1185,6 +1201,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Macedonia
 Madagascar
 Malawi
 Malaysia
@@ -1220,17 +1237,17 @@ Qatar
 Regno Unito
 Rep. Centrafricana
 Repubblica Ceca
+Repubblica Dominicana
 Romania
 Ruanda
 Russia
+Saint Lucia
 Samoa
 Seicelle
 Senegal
 Serbia e Montenegro
-Sierra Leone
-Singapore
-Siria
 
+1° luglio
 18 febbraio
 6 giugno
 30 giugno
@@ -1266,19 +1283,19 @@ Siria
 12 settembre
 28 luglio
 1° gennaio
+28 luglio
 15 gennaio
 3 marzo
 8 luglio
+12 maggio
 1° ottobre
 25 luglio
 10 marzo
 27 marzo
-6 novembre
-9 luglio
-3 novembre
 
 Entrata in vigore
 
+1994 A
 1964 A
 1966 A
 1964 A
@@ -1314,17 +1331,17 @@ Entrata in vigore
 1952
 1986 A
 1993 A
+2004 A
 1969 A
 1964 A
 1991 A
+2005 A
 2001 A
 2000 A
 1976 A
 2001 A
-1975 A
-1975 A
-1959 A
 
+1° luglio
 18 febbraio
 6 giugno
 30 giugno
@@ -1360,17 +1377,17 @@ Entrata in vigore
 4 novembre
 28 luglio
 1° gennaio
+28 luglio
 15 gennaio
 3 marzo
 8 luglio
+12 maggio
 1° ottobre
 25 luglio
 10 marzo
 27 marzo
-6 novembre
-9 luglio
-3 novembre
 
+1994
 1964
 1966
 1964
@@ -1406,16 +1423,15 @@ Entrata in vigore
 1952
 1986
 1993
+2004
 1969
 1964
 1991
+2005
 2001
 2000
 1976
 2001
-1975
-1975
-1959
 17
 
 0.631.121.2
@@ -1427,11 +1443,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Sierra Leone
+Singapore
+Siria
 Slovacchia
 Slovenia
 Spagna
-Complesso dei colonie
-spagnuole
 Sri Lanka
 Stati Uniti*
 Sudafrica
@@ -1442,6 +1459,7 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia
+Timor-Leste
 Togo
 Trinidad e Tobago
 Tunisia
@@ -1458,22 +1476,11 @@ Yemen
 Zambia
 Zimbabwe
 
+6 novembre
+9 luglio
+3 novembre
 1° gennaio
 7 settembre
-13 luglio
-
-1993 A
-1992 A
-1952 A
-
-1° gennaio
-7 settembre
-4 novembre
-
-1993
-1992
-1952
-
 13 luglio
 29 maggio
 5 novembre
@@ -1485,6 +1492,7 @@ Zimbabwe
 1° luglio
 17 novembre
 4 febbraio
+19 settembre
 12 febbraio
 15 ottobre
 20 luglio
@@ -1501,6 +1509,13 @@ Zimbabwe
 27 settembre
 19 marzo
 
+Entrata in vigore
+
+1975 A
+1975 A
+1959 A
+1993 A
+1992 A
 1952 A
 1967 A
 1970 A
@@ -1512,6 +1527,7 @@ Zimbabwe
 1997 A
 1964 A
 1972 A
+2003 A
 1990 A
 1973 A
 1966 A
@@ -1528,6 +1544,11 @@ Zimbabwe
 1978 A
 1981 A
 
+6 novembre
+9 luglio
+3 novembre
+1° gennaio
+7 settembre
 4 novembre
 29 maggio
 5 novembre
@@ -1539,6 +1560,7 @@ Zimbabwe
 1° luglio
 17 novembre
 4 febbraio
+19 settembre
 12 febbraio
 15 ottobre
 20 luglio
@@ -1555,6 +1577,11 @@ Zimbabwe
 27 settembre
 19 marzo
 
+1975
+1975
+1959
+1993
+1992
 1952
 1967
 1970
@@ -1566,6 +1593,7 @@ Zimbabwe
 1997
 1964
 1972
+2003
 1990
 1973
 1966
@@ -1582,22 +1610,13 @@ Zimbabwe
 1978
 1981
 
+Riserve e dichiarazioni, vedi qui appresso.
+Ammissione giusta l’art. IIa)ii) della Conv.
+b Dal 13 lug. 1987 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+c Dal 7 lug. 1993 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione
+d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 *
 a
-b
-
-Entrata in vigore
-
-Riserve e dichiarazioni vedi qui appresso
-Ammissione giusta l’art. IIa)ii) della Convenzione.
-Dal 13 luglio 1987 al 30 giugno 1997, la Convenzione era applicabile a Hong Kong in
-base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio 1997,
-Hong Kong è una Regione amministrativa speciale (RAS) della Repubblica Popolare
-Cinese.
-c
-Dal 7 luglio 1993 al 19 dicembre 1999, la Convenzione era applicabile a Macao in base a
-una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dicembre 1999, Macao
-è una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 
 18
 
@@ -1610,17 +1629,18 @@ Australia
 L’Australia ha dichiarato che:
 a.
 
-b.
-
 Per quanto concerne l’articolo VI sezione 17b dell’allegato alla convenzione,
 il Governo del Commonwealth d’Australia, giusta la pratica vigente, non è
 in misura d’esentare i funzionari del Consiglio ivi residenti, ai sensi della
 legislazione australiana in materia d’imposta sul reddito, dall’assoggettamento all’imposta australiana sui salari ed emolumenti versati loro dal
 Consiglio;
-il
-Governo del Commonwealth d’Australia non è neppure in grado, nello stato attuale della legge australiana, di dare effetto ad un certo numero di disposizioni contemplate negli articoli III, V, VI e VII dell’allegato alla convenzione e, più particolarmente, a quelle concernenti l’immunità di giurisdizione.
 
-Stati Uniti d’America
+b.
+
+il Governo del Commonwealth d’Australia non è neppure in grado, nello stato attuale della legge australiana, di dare effetto ad un certo numero di
+disposizioni contemplate negli articoli III, V, VI e VII dell’allegato alla convenzione e, più particolarmente, a quelle concernenti l’immunità di giurisdizione.
+
+Stati Uniti
 Gli Stati Uniti d’America accettano gli obblighi contemplati nell’articolo XIII della
 convenzione e del suo allegato solamente nella misura in cui gli Stati Uniti
 d’America accordano generalmente privilegi e immunità alle organizzazioni pubbliche internazionali designate in virtù della propria legislazione.
