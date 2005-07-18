@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2005-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20050517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20050517-it-pdf-a.pdf"
+version: "2005-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20050719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20050719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 10 maggio 2005)
+del 2 ottobre 2000 (Stato 19 luglio 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -287,23 +287,23 @@ disponibili quattro campi separati, per tener conto delle regole di designazione
 dell’identità per i nomi arabi. Laddove sono indicati quattro nomi si applica la regola
 seguente: il Nome 1 corrisponde al nome della persona, il Nome 2 corrisponde al
 nome del padre, il nome 3 corrisponde al nome del nonno e il Nome 4 corrisponde al
-cognome. Spesso una persona è identificata mediante meno di quattro nomi. Per
 28
 
 6
 
 Nuovo testo giusta il n. I dell’O del DFE del 19 apr. 2005 (RU 2005 1989).
-L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo dell’all.
-2 nella sua ultima versione aggiornata e le modifiche successive possono essere ottenuti
-presso il Segretariato di Stato dell’economia (seco), Settore Politica dei controlli
-all’esportazione e sanzioni, Effingerstrasse 27, 3003 Berna. L’all. 2 e le sue modifiche
-possono essere consultati anche all’indirizzo Internet: http://www.seco.admin.ch, accessibile tramite: Politica economica esterna, Sanzioni/Embarghi, Sanzioni della Svizzera.
+L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU(vedi RU 2005 3331).
+Il testo completo dell’all. 2 nella sua ultima versione aggiornata e le modifiche successive
+possono essere ottenuti presso il Segretariato di Stato dell’economia (seco), Settore Politica dei controlli all’esportazione e sanzioni, Effingerstrasse 27, 3003 Berna. L’all. 2 e le
+sue modifiche possono essere consultati anche all’indirizzo Internet:
+http://www.seco.admin.ch, accessibile tramite: Politica economica esterna, Sanzioni/Embarghi, Sanzioni della Svizzera.
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
+cognome. Spesso una persona è identificata mediante meno di quattro nomi. Per
 quanto possibile, il cognome è indicato in grassetto, a prescindere dal campo in cui è
 riportato. Vi sono diverse possibili spiegazioni del fatto che certe persone hanno
 meno di quattro nomi: a) non si hanno informazioni riguardo a certi elementi del
@@ -361,7 +361,6 @@ Adress
 Indirizzo: indirizzo o indirizzi presso cui l’ente è domiciliato o possiede delle antenne.
 On the list since
 Iscritto dal: data d’iscrizione dell’ente nell’elenco dell’ONU.
-
 Other information
 Altre informazioni: dati supplementari, in aggiunta a quelli riportati nelle altre
 categorie.
