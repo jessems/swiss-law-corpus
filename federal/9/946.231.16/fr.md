@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria"
 lang: "fr"
-version: "2005-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20050517/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20050517-fr-pdf-a.pdf"
+version: "2005-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20050719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20050719-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Libéria
 
 946.231.16
 
-du 19 janvier 2005 (Etat le 10 mai 2005)
+du 19 janvier 2005 (Etat le 12 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -129,19 +129,19 @@ c.
 
 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
 
-d.
-
-gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
-que ce soit, y compris par leur vente, leur location ou leur hypothèque.
-
 RS 946.202
 RS 514.51
 
 Mesures à l'encontre du Libéria
 
-Art. 4
+d.
 
 946.231.16
+
+gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
+que ce soit, y compris par leur vente, leur location ou leur hypothèque.
+
+Art. 4
 
 Interdiction d’importation et de transit de diamants bruts
 
@@ -194,10 +194,6 @@ Déclaration obligatoire
 
 connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
 coup du gel selon l’art. 2, al. 1, doivent le déclarer sans délai au seco.
-2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
-
-avoirs et des ressources économiques gelés.
-
 5
 
 RS 632.10 annexe
@@ -205,9 +201,13 @@ RS 632.10 annexe
 3
 
 946.231.16
-Art. 9
 
 Commerce extérieur
+
+2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
+
+avoirs et des ressources économiques gelés.
+Art. 9
 
 Dispositions pénales
 
@@ -241,37 +241,25 @@ La présente ordonnance entre en vigueur le 20 janvier 2005.
 
 [RO 2001 1686, 2002 3964, 2003 2185 2186]
 
+5
+
+7
+
 Cyril
 
 Viktor Anatoljevitch
 
 Charles R.
-
 M. Moussa
-
-Randolph
-
-Jenkins
 
 ALLEN
 
 BOUT
 
 BRIGHT
-
 CISSE
-
-COOPER
-
-DUNBAR
-
-5
-
-First Name
-
-Last Name
-
-Mamadee KAMARA
+Mamadee
+KAMARA
 
 BUTT,
 BONT,
@@ -280,63 +268,75 @@ BOUTOV,
 SERGITOV
 Vitali
 
-Alias
-
-10 JAN 1947
-
-28 OCT 1950
-
-24 DEC 1946
-(26 JUN 1944)
+ALIAS
 
 29 AUG 1948
+24 DEC 1946
+(14 DEC 1957)
+(26 JUN 1944)
+(26 JUL 1946)
+(24 DEC 1944)
 
 13 JAN 1967
 (13 JAN 1970)
 
 26 JUL 1952
 
-Date of birth
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
-Liberian Diplomatic Passport
-D001548-99
-Liberian ordinary passport
+Nouvelle teneur selon le ch. I de l'O du DFE du 24 juin 2005 (RO 2005 2893).
+
+FIRST NAME
+
+LAST NAME
+
+Liberian Ordinary Passport:
 0058070
+valid 10/01/00-09/01/05
+Name: Mamadee KAMARA
+
+Liberian Diplomatic Passport:
+D001548-99
 
 21N0532664
 29N0006765
 21N0557148
 44N3570350
 
-Nationality/Passport Number
+PASSPORT /IDENTIFYING
+INFORMATION
 
-Personnes, entreprises et entités visées par le gel des avoirs et des ressources économiques
+Personnes physiques, entreprises et entités visées par les mesures prévues à l’art. 2
 
 Mesures à l'encontre du Libéria
 
-Ex-Minister of Lands, Mines,
-Energy.
-
-Former Managing Director of
-Robertsfield International
-Airport.
-
+Former Minister of Finance.
 Former Chief of Presidential
-Protocol; Chairman of
-Mohammad Group of
-Companies.
-
-Ex-Minister of Finance.
+Protocol.
+Chairman of Mohammad
+Group of Companies.
 
 Former Chairman, National
 Patriotic Party.
+Businessman.
 
-Other Information
+DESIGNATION/JUSTIFICATION
 
-Annexe 1
+Annexe 17
 (art. 2, al. 1)
 
 946.231.16
+
+6
+
+FIRST NAME
+
+Randolph
+(Randolf)
+
+Jenkins
 
 Martin
 
@@ -345,314 +345,498 @@ Myrtle
 Reginald B.
 (Senior)
 
-Baba
+LAST NAME
 
-Ali
+COOPER
 
-Joseph Wong
-
-Gus
+DUNBAR
 
 GEORGE
 
 GIBSON
 
 GOODRIDGE
-
-JOBE
-
-KLEILAT
-
-KIIA TAI
-
-KOUWENHOVEN
-(KOUVENHOVEN)
-(KOUENHOVEN)
-(KOUENHAVEN)
-
-6
-
-First Name
-
-Last Name
+(GOODRICH)
 
 Commerce extérieur
 
-Alias
-
-15 SEPT 1942
-
-10 JULY 1970
-in Beirut
+ALIAS
 
 11 NOV 1952
 
 03 NOV 1952
 
-Date of birth
+10 JAN 1947
+(10 JUN 1947)
 
-Lebanon
+28 OCT 1950
 
-The Gambia
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
-Nationality/Passport Number
+Liberian Diplomatic Passport:
+D/000953-98
 
-Owner of Hotel Africa and
-President of the Oriental
-Timber Company.
+DOB: 26 JUL 1946
+POB: Gbarnga, Bound County
+Liberian Diplomatic Passport:
+001546
+valid 01/08/99-30/08/01
+DOB: 24 DEC 1944
+POB: Ganta, Nimba County
 
-Executive of the Oriental
-Timber Company.
-
-Former Director of Gambia
-New Millenium Air Company.
-Former member of Parliament
-of the Gambia.
-
-Ex-Minister for Culture,
-Information, Tourism.
-
-Ex-Senator, Advisor to Charles
-Taylor.
+PASSPORT /IDENTIFYING
+INFORMATION
 
 Ambassador of Liberia to the
 Federal Republic of Nigeria.
+Ex-Senator. Advisor to
+former Liberian
+President Charles
+Taylor.
+Former Minister for Culture,
+Information and Tourism.
 
-Other Information
+Former Managing Director
+of Robertsfield International
+Airport.
+Former Minister of Lands,
+Mines, and Energy.
+
+DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Leonid
-
-Grace Beatrice
-
-Samir, M.
-
-Mohamed Ahmad
-
-Emmanuel (II)
-
-Edwin
-
-MININ
-
-MINOR
-
-NASR
-
-SALAMI
-(SALAME)
-
-SHAW
-
-SNOWE
-
 7
 
-First Name
+14 DEC 1947 in
+Odessa, USSR
 
-Last Name
+Ali
 
-Mesures à l'encontre du Libéria
+Gus
 
-RUPRAH, Sanjivan
+Leonid Yukhimovich
 
-KERLER, Vladimir
-Abramovich
-POPILOVESKI
-(POPELA/POPELO)
-Vladimir Abramovich
-BRESLAN, Wulf
-OSOLS, Igor
+KLEILAT
 
+KOUWENHOVEN
+(KOUVENHOVEN)
+(KOUENHOVEN)
+(KOUENHAVEN)
+MININ
 BLAVSTEIN,
 BLYUVSHTEIN,
 BLYAFSHTEIN,
 BLUVSHTEIN,
 BLYUFSHTEIN
 
-Alias
+10 JULY 1970
+in Beirut
+15 SEPT 1942
 
-26 JUL 1956
+Joseph Wong
 
-22 SEP 1961
+KIIA TAI
+
+(14 DEC 1947)
+
+(10 JUL NK)
+
+(18 OCT 1946)
+
+1959
+
+Baba
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+JOBE
+
+ALIAS
+
+FIRST NAME
+
+LAST NAME
+
+Mesures à l'encontre du Libéria
+
+Greek Passport: no details
+
+Forged German Passports:
+5280007248D
+18106739D
+(MININ)
+
+Bolivian Passport: 65118
+
+Nationality: Israel
+
+Nationality: Lebanon
+
+Nationality: The Gambia
+
+PASSPORT /IDENTIFYING
+INFORMATION
+
+Owner of Exotic Tropical
+Timber Enterprises.
+
+Owner of Hotel Africa and
+President of the Oriental
+Timber Company.
+
+Former Director of the
+Gambia New Millenium Air
+Company. Former member
+of Parliament of the Gambia.
+In prison in the Gambia.
+Executive of the Oriental
+Timber Company.
+Businessman.
+
+DESIGNATION/JUSTIFICATION
+
+946.231.16
+
+8
+
+FIRST NAME
+
+Grace Beatrice
+
+Sanjivan
+
+LAST NAME
+
+MINOR
+
+RUPRAH
+
+Commerce extérieur
+
+Samir NASR
+
+OSOLS, Igor
+(DOB: 14 DEC 1947)
+
+BRESLAN, Wulf
+(DOB: 10 JUL NK)
+
+KERLER, Vladamir
+(Vladimir) Abramovich
+(DOB: 18 OCT 1946)
+POPILO-VESKI
+POPILOVESKI
+(POPELA/POPELO)
+Vladimir Abramovich
+(DOB: 18 OCT 1946)
+
+ALIAS
 
 09 AUG 1966
 
 31 MAY 1942
 
-Lebanon
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+D-001829-00
+D-002081-00
 
 Israeli Passports:
-6019832 (6/11/94-5/11/99)
-9001689 (23/1/97-22/1/02)
-90109052 (26/11/97)
+6019832
+valid 06/11/94-05/11/99
+9001689
+valid 23/01/97-22/01/02
+90109052
+issued on 26/11/97
 Russian Passport: KI0861177
 
-Managing Director of the
-Liberian Petroleum and
+PASSPORT /IDENTIFYING
+INFORMATION
 
-Owner, Mohamed and
-Company Logging Company.
+Advisor to former
+President Charles Taylor.
+Businessman. Former Deputy Commissioner of the
+Bureau of Maritime Affairs.
 
-Businessman, Ex-Deputy
-Commissioner of the Bureau of
-Maritime Affairs.
-
-Owner of Exotic Tropical
-Timber Enterprises.
-
-Israel
-Bolivian Passport: 65118
-Forged German Passports:
-5280007248D
-18106739D
-(MININ)
-Greek Passport: no details
-
-14 DEC 1947
-
-18 OCT 1946
-18 OCT 1946
-10 JUL NK
-14 DEC 1947
-
-Other Information
-
-Nationality/Passport Number
-
-Date of birth
+DESIGNATION/JUSTIFICATION
 
 946.231.16
 
+9
+
+Ameri AL JAWAD
+
+Mohamed
+Ahmad
+
+SALAME
+(SALAMI)
+
+Moustapha A SALAMI
+
+Moustapha SALAMI
+
+Jawad AL AMERI
+
+ALIAS
+
+FIRST NAME
+
+LAST NAME
+
+Mesures à l'encontre du Libéria
+
+Nationality: Lebanon
+
+22 SEP 1961
+{POB: Abengourou, Côte
+d’Ivoire}
+{(18 OCT
+1963)}
+
+Liberian Diplomatic Passport:
+D/001217
+
+Ivorian Passport: no details
+available
+
+2nd Liberian Diplomatic Passport: 002414
+valid 20/06/01-19/06/03
+Name: Ameri AL JAWAD
+DOB: 18 OCT 1963
+POB: Ganta, Nimba County
+
+Liberian Diplomatic Passport:
+000275
+valid 11/01/98-10/01/00
+
+Togolese Diplomatic Passport:
+004296/00409/00 valid
+21/08/02-23/08/07
+
+Ordinary Lebanese Passport:
+1622263
+valid 24/04/01-23/04/06
+
+PASSPORT /IDENTIFYING
+INFORMATION
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+Owner, Mohamed and
+Company Logging Company.
+Informal diplomatic representative of former Liberian
+President Charles Taylor.
+Ambassador Plenipotentiary
+to Chairman G. Bryant of
+Liberia since 2003, having
+previously held the same
+post under former President
+Taylor.
+
+DESIGNATION/JUSTIFICATION
+
+946.231.16
+
+Emmanuel (II)
+
+Edwin M., Jr.
+
 Agnes Reeves
 
-Charles «Chuckie»
+Charles
+«Chuckie»
 (Junior)
+Charles
+Ghankay
+(Charles
+MacArthur)
+Jewel Howard
 
-Charles Ghankay
-(Charles MacArthur)
+SHAW
 
-Jewell Howard
+SNOWE
+
+TAYLOR
+
+TAYLOR
+
+10
+
+TAYLOR
+(HOWARD
+TAYLOR)
+
+TAYLOR
+
+FIRST NAME
+
+LAST NAME
+
+Commerce extérieur
+
+Chuckie
+
+REEVES-TAYLOR
+
+ALIAS
+
+17 JAN 1963
+
+01 SEP 1947
+(28 JAN 1948)
+
+27 SEP 1965
+
+26 JUL 1946
+(26 JUL 1956)
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+D/003835-04
+valid 04/6/04-03/6/06
+
+Nationality: Liberia
+
+Nationality: Liberia
+OR/0056672-01
+
+PASSPORT /IDENTIFYING
+INFORMATION
+
+Spouse of former Liberian
+President Charles Taylor.
+
+Director of Lonestar Airways. Associated with Lone
+Star Communications Cooperation. Former economic
+adviser to ex-President
+Taylor.
+Managing Director of the
+Liberian Petroleum and
+Refining Corporation
+(LPRC).
+Former Liberian Permanent
+Representative to the International Maritime Organization. Former Senior Member
+of the Liberian Government.
+Ex-wife of former Liberian
+President Charles Taylor.
+Adviser and son of former
+Liberian President Charles
+Taylor.
+Former President of Liberia.
+
+DESIGNATION/JUSTIFICATION
+
+946.231.16
 
 Tupee Enid
 
 Benoni
 
-Benjamin
-
-TAYLOR
-
-TAYLOR
-
-TAYLOR
-
-TAYLOR
+Benjamin D.
 
 TAYLOR
 
 UREY
 
-YEATON
+YEATEN
+(YEATON)
 
-8
+11
 
-First Name
+FIRST NAME
 
-Last Name
+LAST NAME
 
-Commerce extérieur
+Mesures à l'encontre du Libéria
 
-REEVES-TAYLOR
+ALIAS
 
-Alias
+(29 FEB 1969)
 
+28 FEB 1969
+
+17 DEC 1960
+(17 DEC 1962)
 22 JUN 1957
 
-17 DEC 1962
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
-17 JAN 1963
-
-01 SEP 1947
-
-27 SEP 1965
-
-Date of birth
-
-Liberian Diplomatic Passport
+Liberian Diplomatic Passport:
+D-00148399
+Commissioner of Maritime
+Passport:
+D/002356
+Liberian Diplomatic Passport:
 D00123299
+valid 10/02/99-09/02/01
+DOB: 29 FEB 1969
+POB: Tiaplay, Nimba County
 
-D/003835-04
-(4/6/04-3/6/06)
+Liberian Diplomatic Passport:
+D/002216
 
-Liberia
+PASSPORT /IDENTIFYING
+INFORMATION
 
-Nationality/Passport Number
-
-Ex-Director, Special Security
+Former head of the Special
+Security Unit in Liberia. ExDirector, Special Security
 Services.
 
-Ex-Commissioner of Maritime
-Affairs.
+Ex-Commissioner of Maritime Affairs of Liberia. He
+was the direct superior of
+Mr. Ruprah.
 
-Ex-wife of former president
-Taylor.
+Ex-wife of former Liberian
+President Charles Taylor.
 
-Wife of former president
-Taylor.
-
-Former President of Liberia.
-
-Son of former president Taylor.
-
-Ex-wife of former president
-Taylor; ex-Permanent Representative to the International
-Maritime Organization.
-
-Refining Corporation (LPRC).
-
-Other Information
+DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Viktor
-Anatoljevitch
+12
 
-Charles
+8
 
+29 AUG 1948
+24 DEC 1946
+(14 DEC 1957)
+(26 JUN 1944)
+(26 JUL 1946)
+
+C1950
+(15 JUL 1969)
+13 JAN 1967
+(13 JAN 1970)
+
+26 JUL 1952
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 24 juin 2005 (RO 2005 2893).
+
+Mamadee
+KAMARA
+
+Viktor Anatoljevitch
+
+Charles R.
 M. Moussa
-
-Gerald
-
-Maurice
-Randolph
-(Randolf)
-Raphael
-
-BOUT
-
-BRIGHT
-
-CISSE
-
-COOPER
-
-COOPER
-COOPER
-
-9
-
-7
-
-Cyril
-Ibrahim
-
-ALLEN
-BAH (BALDE)
-(BA)
-
-Alexander
-GALLEY
 
 BUTT,
 BONT,
@@ -661,7 +845,85 @@ BOUTOV,
 SERGITOV
 Vitali
 
+Ibrahim
+
+BAH (BALDE)
+(BA)
+BOUT
+
+BRIGHT
+CISSE
+
 BALDE
+
+Cyril
+
+ALLEN
+
+ALIAS
+
+FIRST NAME
+
+LAST NAME
+
+Liberian Diplomatic
+Passport:
+D001548-99
+
+21N0532664
+29N0006765
+21N0557148
+44N3570350
+
+PASSPORT /
+IDENTIFYING INFORMATION
+
+Personnes visées par l’interdiction d’entrée en Suisse et de transit par la Suisse
+
+Commerce extérieur
+
+Former Minister of Finance.
+Former Chief of Presidential
+Protocol. Chairman of
+Mohammad Group of Companies.
+
+Businessman.
+
+Former Chairman, National
+Patriotic Party.
+
+DESIGNATION/JUSTIFICATION
+
+Annexe 28
+(art. 6, al. 1)
+
+946.231.16
+
+Gerald
+
+Maurice
+Randolph
+(Randolf)
+
+Raphael
+
+COOPER
+
+COOPER
+COOPER
+
+DAGO GNADRE
+
+13
+
+FIRST NAME
+
+LAST NAME
+
+Mesures à l'encontre du Libéria
+
+Alexander
+GALLEY
 
 ALIAS
 
@@ -669,109 +931,86 @@ ALIAS
 
 28 OCT 1950
 
-24 DEC 1946
-(14 DEC 1957)
 10 JUN 1949
 
-29 AUG 1948
+Liberian Ordinary Passport:
+0058070
+valid 10/01/00-09/01/05
+Name: Mamadee
+KAMARA
+DOB: 26 JUL 1946
+POB: Gbarnga, Bound
+County
 
-13 JAN 1967
-(13 JAN 1970)
+(24 DEC 1944)
 
-26 JUL 1952
-C1950
-(15 JUL 1969)
+Liberian Diplomatic
+Passport: D/000953-98
 
-DATE OF BIRTH
+Liberian Diplomatic
+Passport: 001546
+valid 01/08/99-30/08/01
+DOB: 24 DEC 1944
+POB: Ganta, Nimba
+County
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 26 avril 2005 (RO 2005 2055).
+PASSPORT /
+IDENTIFYING INFORMATION
 
-DAGO GNADRE
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
-FIRST NAME
+Former Managing Director of
+Robertsfield International
+Airport.
 
-LAST NAME
+Former Liberian Maritime
+Registry Liaison to International
+Maritime Organization.
 
-Liberian DPL PPT #
-D00154899
-
-21N0532664
-29N0006765
-21N0557148
-44N3570350
-
-PASSPORT
-NUMBER
-
-Annexe 27
-(art. 6, al. 1)
+DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Former director of Robertsfield airport.
-
-Former Liberian Maritime Registry Liaison to
-International Maritime Organization.
-
-Former Chief of Presidential Protocol.
-
-Former Minister of Finance.
-
-Former Chairman, National Patriotic Party.
-
-OTHER INFORMATION
-
-Personnes visées par l’interdiction d’entrée en Suisse et de transit par la Suisse
-
-Mesures à l'encontre du Libéria
-
-James(Willie
-Adolphus)
-«Sumo»
-Wesseh
+James
+(Willie Adolphus)
 
 DENNIS
 
-Duane
-Talal
-Khalid
-
-Kia
-
-Martin
-
-EGLI
-ELDINE
-ELDINE
-
-FARLEY
-
-GEORGE
-
-10
-
-DOLO
-DRAGAS
-DUNBAR
-DUNBAR
-DWEH
+Wesseh
 
 Gerard
+
 Gabriel
 Adolphus Saye
 (General)
 Montgomery
 Orhan
+
 Belle
 Jenkins
-George
+
+DENNIS
 
 DESNOES
+
 DOE
 DOLO
 
+DOLO
+DRAGAS
+
+DUNBAR
+DUNBAR
+
+14
+
+«Sumo»
+
 DENNIS
-DENNIS
+
+(Coo Coo)
 
 FIRST NAME
 
@@ -779,121 +1018,253 @@ LAST NAME
 
 Commerce extérieur
 
-White Flower
-B-50
-
 General Peanut
 Butter
 
 General Mark-1
 
-«Coco» DENNIS
+Dennis COUCOO
+
+’Coco’ DENNIS
 
 ALIAS
 
-14 APR 1955
-
-20 DEC 1972
 27 OCT 1963
 10 JAN 1947
-6 MAR 1959
+(10 JUN 1947)
+
+20 DEC 1972
 
 16 JUL 1941
+in Saint George
+Fléchard, France
 
 21 DEC 1953
 
 15 MAR 1948
+(15 MAR 1941)
 
-DATE OF BIRTH
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
-Nationality: Liberia
+Diplomatic Passport of
+Burkina Faso: D1004883
+issued on 03/10/2002
 
-Nationality: Liberia
+POB: Gbondoi, Bong
+County
+Nationality:
+Liberia
 
-Nationality: Liberia
+Liberian Official Passport:
+000086
+valid 09/10/97-08/10/99
+DOB: 15 MAR 1941
 
-PASSPORT
-NUMBER
+PASSPORT /
+IDENTIFYING INFORMATION
 
-Former Minister of Lands, Mines, and Energy.
-Suspended Speaker of the National Transitional
-Legislative Assembly (NTLA). Founding
-member of LURD.
-Chief Executive Officer of Ducor World Airlines.
-Lebanese businessman.
-Informal Advisor to former Liberian President
-Charles Taylor.
-MODEL’s former Commanding «General» in
-Buchanan and Inspector General in the Ministry
-of Commerce and Industry.
-Ambassador of Liberia to the Federal Republic of
-Nigeria..
+Former Minister of Lands,
+Mines, and Energy.
 
-Business partner of Slobodan TESIC
+Business partner of Slobodan
+TESIC.
 
-«General» for the former LURD armed faction.
-Former Consultant to Commissioner of the
-Bureau of Maritime Affairs.
+Former Consultant to Commissioner of the Bureau of Maritime
+Affairs.
 
-OTHER INFORMATION
+«General» for the former LURD
+armed faction.
+
+DESIGNATION/JUSTIFICATION
 
 946.231.16
+
+George
+
+Duane
+
+Khalid
+
+Talal
+Kia
+
+Martin
+
+Myrtle
+
+Reginald B.
+(Senior)
+
+Sampson
+
+Macifierran
+Momo
+
+DWEH
+
+EGLI
+
+ELDINE
+
+ELDINE
+FARLEY
+
+GEORGE
+
+GIBSON
+
+GOODRIDGE
+(GOODRICH)
+GWEN
+
+JIBBA
+(JEBBA)
+
+15
+
+FIRST NAME
+
+LAST NAME
+
+Mesures à l'encontre du Libéria
+
+Momoh GIBBA
+
+White Flower
+B-50
+
+ALIAS
+
+4 MAY 1972
+
+11 NOV 1952
+
+03 NOV 1952
+
+14 APR 1955
+
+6 MAR 1959
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+Nationality:
+Liberia
+
+Nationality:
+Liberia
+
+Nationality:
+Liberia
+
+PASSPORT /
+IDENTIFYING INFORMATION
+
+Former Senior Aide-de-Camp to
+ex-President Taylor.
+
+Former LURD «General».
+
+Suspended Speaker of the
+National Transitional Legislative
+Assembly (NTLA). Founding
+member of LURD.
+Chief Executive Officer of
+Ducor World Airlines.
+Informal Advisor to former
+Liberian President Charles
+Taylor.
+Lebanese businessman.
+MODEL’s former Commanding
+«General» in Buchanan and
+Inspector General in the Ministry
+of Commerce and Industry.
+Ambassador of Liberia to the
+Federal Republic of Nigeria.
+Ex-Senator. Advisor to former
+Liberian President Charles
+Taylor.
+Former Minister for Culture,
+Information and Tourism.
+
+DESIGNATION/JUSTIFICATION
+
+946.231.16
+
+Bolivian Passport:
+65118
+(18 OCT 1946)
 
 Zarr (Zack)
 (General)
 Gus
 
+Leonid Yukhimovich
+
 KOFFI
 (KOFI)
-
-11
-
 KOUWENHOVEN
+(KOUVENHOVEN)
 (KOUENHOVEN)
 (KOUENHAVEN)
+MININ
 
-Aleksic
-Pasti
-Joseph Wong
-ALI
+16
 
-JOVAN
-KADIMA
-KIIA TAI
+Nationality: Israel
+
+14 DEC 1947 in
+Odessa, USSR
+
+Ali
+
 KLEILAT
 
+BLAVSTEIN,
+BLYUVSHTEIN,
+BLYAFSHTEIN,
+BLUVSHTEIN,
+BLYUFSHTEIN
+
 15 SEPT 1942
+
+Pasti
+Joseph Wong
+
+KADIMA
+KIIA TAI
+
+(10 JUL NK)
 
 10 JULY 1970
 in Beirut
 
 6 DEC 1950
 
+Nationality: Lebanon
+
+D001993-00
+
+Nationality: The Gambia
+
+Aleksic
+
 1959
 
-4 MAY 1972
+JOVAN
 
-Sampson
-Macifierran
-Momo
+PASSPORT /
+IDENTIFYING INFORMATION
+
 Baba
 
-Momoh GIBBA
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
-03 NOV 1952
-11 NOV 1952
-
-Myrtle
-Reginal B. (Sr.)
-
-DATE OF BIRTH
-
-GIBSON
-GOODRIDGE
-(GOODRICH)
-GWEN
-JIBBA
-(JEBBA)
 JOBE
 
 ALIAS
@@ -902,43 +1273,110 @@ FIRST NAME
 
 LAST NAME
 
-Mesures à l'encontre du Libéria
+Commerce extérieur
 
-D001993-00
+Owner of Exotic Tropical
+Timber Enterprises.
 
-Nationality: Liberia
+Owner of Hotel Africa and
+President of the Oriental Timber
+Company.
 
-PASSPORT
-NUMBER
+Executive of the Oriental Timber
+Company.
+Businessman.
 
-Owner of Hotel Africa and President of the
-Oriental Timber Company.
-
-Lebanese National.
-
-Former Minister for Culture, Information and
-Tourism.
-Former LURD «General».
-Former Senior Aide-de-Camp to ex-President
-Taylor.
-Former Director of the Gambia New Millenium
-Air company. Former member of Parliament of
-the Gambia.
+Former Director of the Gambia
+New Millenium Air company.
+Former member of Parliament of
+the Gambia. In prison in the
+Gambia.
 Employee of the Serbian company Aviogenex.
 
-OTHER INFORMATION
+DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Grace Beatrice
-Aziz
+17
+
+LAST NAME
+
+FIRST NAME
+
+Mesures à l'encontre du Libéria
+
+BRESLAN, Wulf
+(DOB:10 JUL NK)
+
+KERLER, Vladamir (Vladimir)
+Abramovich
+(DOB: 18 OCT
+1946)
+POPILO-VESKI
+POPILOVESKI
+(POPELA/
+POPELO)
+Vladimir
+Abramovich
+(DOB:18 OCT
+1946)
+
+ALIAS
+
+Forged German Passports:
+5280007248D
+18106739D (MININ)
+
+(14 DEC 1947)
+
+Russian Passport:
+KI0861177
+
+Israeli Passports:
+6019832
+valid 06/11/94-05/11/99
+9001689
+valid 23/01/97-22/01/02
+90109052
+issued on 26/11/97
+
+Greek Passport: no details
+
+PASSPORT /
+IDENTIFYING INFORMATION
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+DESIGNATION/JUSTIFICATION
+
+946.231.16
+
+Ameri AL JAWAD
 
 John T.
 
 Simon
+
 Sanjivan
 
-MINOR
+Mohamed
+Ahmad
+
+ROSENBLUM
+
+RUPRAH
+
+SALAME
+(SALAMI)
+
+18
+
+Samir NASR
+
+Aziz
+
 NASSOUR
 (NASR)
 OSSAILY
@@ -946,17 +1384,24 @@ REFELL
 (REFFEL)
 RICHARDSON
 
-ROSENBLUM
-RUPRAH
-
-12
-
-Leonid
-
-MININ
-
 Samih
 Victoria
+
+Grace Beatrice
+
+Jawad AL AMERI
+
+Simão
+
+Samir HUSSEINI
+
+OSOLS, Igor
+(DOB: 14 DEC
+1947)
+
+MINOR
+
+ALIAS
 
 FIRST NAME
 
@@ -964,144 +1409,64 @@ LAST NAME
 
 Commerce extérieur
 
-Samir NASR
+22 SEP 1961
+POB: Abengourou,
+Côte d’Ivoire
+(18 OCT 1963)
 
-Samir HUSSEINI
-
-BLAVSTEIN,
-BLYUVSHTEIN,
-BLYAFSHTEIN,
-BLUVSHTEIN,
-BLYUFSHTEIN
-KERLER, Vladamir (Vladimir)
-Abramovich
-POPILO-VESKI
-(POPELA/
-POPELO)
-Vladimir
-Abramovich
-BRESLAN, Wulf
-OSOLS, Igor
-
-ALIAS
+09 AUG 1966
 
 10 DEC 1949
 (01 DEC 1949)
 21 SEP 1943
-09 AUG 1966
 
-31 MAY 1942
 1961
 
-10 JUL NK
-14 DEC 1947
+31 MAY 1942
 
-18 OCT 1946
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
-18 OCT 1946
+Ordinary Lebanese Passport: 1622263
 
-14 DEC 1947
+Nationality: Lebanon
 
-DATE OF BIRTH
-
+Brazilian Passport:
+CL 937 936
+issued on 16/01/04
+valid for 5 years
+reported lost
 D-001829-00
+D-002081-00
 
-Nationality:
-Israeli
-Bolivian Passport:
-65118
-Forged German Passports:
-5280007248D
-18106739D (MININ)
-Greek: no details
-Israeli Passports:
-6019832 (6/11/945/11/99)
-9001689 (23/1/9722/1/02)
-90109052 (26/11/97)
-Russian Passport:
-KI0861177
+PASSPORT /
+IDENTIFYING INFORMATION
 
-PASSPORT
-NUMBER
+Businessman.
+Former Deputy Commissioner of
+the Bureau of Maritime Affairs.
+Owner, Mohamed and Company
+Logging company. Informal
+diplomatic representative of
+former Liberian President
+Charles Taylor. Ambassador
 
-Businessman
-Former Deputy Commissioner of the Bureau of
-Maritime Affairs.
+Former National Security
+Advisor.
 
-Former National Security Advisor.
+Advisor to former President
+Charles Taylor.
 
-OTHER INFORMATION
+DESIGNATION/JUSTIFICATION
 
 946.231.16
-
-17 DEC 1960
-
-Charles (Jr.)
-Charles Ghankay
-D. Benjamin
-(Jr.)
-
-Jewell Howard
-
-Tupee Enid
-Slobodan
-
-TAYLOR
-TAYLOR
-
-TAYLOR
-(HOWARD
-TAYLOR)
-TAYLOR
-TESIC
-(TEZIC)
-
-13
-
-TUAH
-(TOUAH)
-
-Joseph
-(Joachim)
-
-17 JAN 1963
-
-Agnes Reeves
-
-TAYLOR
-
-TAYLOR
-
-Edwin
-
-SNOWE
-
-Chuckie
-
-REEVESTAYLOR
 
 Emmanuel (II)
 
 SHAW
 
-01 SEP 1947
-(28 JAN 1948)
-
-27 SEP 1965
-
-26 JUL 1946
-
-22 SEP 1961
-
-Mohamed
-Ahmad
-
-DATE OF BIRTH
-
-SALAMI
-(SALAME)
-
-ALIAS
+19
 
 FIRST NAME
 
@@ -1110,58 +1475,92 @@ LAST NAME
 Mesures à l'encontre du Libéria
 
 Liberian Diplomatic
-passport #D00353
+Passport: D/001217
 
-D/003835-04
-(4/6/04-3/6/06)
+2nd Liberian Diplomatic
+Passport: 002414
+valid 20/06/01-19/06/03
+Name: Ameri AL JAWAD
+DOB: 18 OCT 1963
+POB: Ganta, Nimba
+County
+Ivorian Passport: no details
+available
 
-Nationality: Liberia
-
-Nationality: Liberia
-
-Nationality: Lebanese
-
-PASSPORT
-NUMBER
-
-Former deputy of Benjamen Yeaten.
-
-Serbian national, director of the society
-«TEMEX».
-
-Director of Passports and Visas at the Ministry of
-Foreign Affairs in Liberia. MODEL’s former
-Chief of Staff.
-Spouse of ex-President Taylor
-
-Former economic adviser to ex-President Taylor.
 Director of Lonestar airways.
-Managing Director of the Liberian Petroleum and
-Refining Corporation (LPRC).
-Representative to the
-International Maritime Organization/
-Former Senior Member of the Liberian
-Government.
-Son of ex-President Taylor.
-Ex-President of Liberia.
+Associated with Lone Star
+Communications Cooperation
+Former economic adviser to exPresident Taylor.
 
-Owner, Mohamed and Company Logging
-company.
+Togolese Diplomatic
+Passport: 004296/00409/00
+valid 21/08/02-23/08/07
 
-OTHER INFORMATION
+Moustapha A
+SALAMI
+
+26 JUL 1946
+(26 JUL 1956)
+
+Plenipotentiary to Chairman G.
+Bryant of Liberia since 2003,
+having previously held the same
+post under former President
+Taylor.
+
+valid 24/04/01-23/04/06
+
+Moustapha
+SALAMI
+
+Liberian Diplomatic
+Passport: 000275
+valid 11/01/98-10/01/00
+
+DESIGNATION/JUSTIFICATION
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+PASSPORT /
+IDENTIFYING INFORMATION
+
+ALIAS
 
 946.231.16
 
-Benoni
+Edwin M., Jr.
 
-Benjamin
+Agnes Reeves
 
-UREY
+Charles
+«Chuckie»
+(Junior)
+Charles Ghankay
+(Charles MacArthur)
+D. Benjamin (Jr.)
 
-YEATEN
-(YEATON)
+Jewel Howard
 
-14
+Tupee Enid
+
+SNOWE
+
+TAYLOR
+
+TAYLOR
+
+TAYLOR
+
+(HOWARD TAYLOR)
+TAYLOR
+
+20
+
+TAYLOR
+
+TAYLOR
 
 FIRST NAME
 
@@ -1169,28 +1568,151 @@ LAST NAME
 
 Commerce extérieur
 
+Chuckie
+
+REEVESTAYLOR
+
 ALIAS
+
+17 DEC 1960
+(17 DEC 1962)
+
+17 JAN 1963
+
+01 SEP 1947
+(28 JAN 1948)
+
+27 SEP 1965
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+Liberian Diplomatic
+Passport: D/002216
+
+D/003835-04
+valid 04/6/04-03/6/06
+
+Nationality:
+Liberia
+
+Nationality: Liberia
+
+Nationality: Liberia
+OR/0056672-01
+
+PASSPORT /
+IDENTIFYING INFORMATION
+
+Ex-wife of former Liberian
+President Charles Taylor.
+
+Director of Passports and Visas
+at the Ministry of Foreign
+Affairs in Liberia. MODEL’s
+former Chief of Staff.
+Spouse of former Liberian
+President Charles Taylor.
+
+Former President of Liberia.
+
+Managing Director of the Liberian Petroleum and Refining
+Corporation (LPRC).
+Former Liberian Permanent
+Representative to the International Maritime Organization.
+Former Senior Member of the
+Liberian Government. Ex-wife
+of former Liberian President
+Charles Taylor.
+Adviser and son of former
+Liberian President Charles
+Taylor.
+
+DESIGNATION/JUSTIFICATION
+
+946.231.16
+
+21
+
+Benjamin D.
+(29 FEB 1969)
+
+28 FEB 1969
+
+Liberian Diplomatic
+Passport:
+D-00148399
+Commissioner of Maritime
+Passport:
+D/002356
+Liberian Diplomatic
+Passport:
+D00123299
+valid 10/02/99-09/02/01
+DOB: 29 FEB 1969
+POB: Tiaplay, Nimba
+County
+
+Former head of the Special
+Security Unit in Liberia. ExDirector, Special Security
+Services.
+
+Ex-Commissioner of Maritime
+Affairs of Liberia. He was the
+direct superior of Mr. Ruprah.
+
+YEATEN
+(YEATON)
 
 22 JUN 1957
 
-DATE OF BIRTH
+(Joachim)
+Benoni
+
+(TOUAH)
+UREY
 
 Liberian Diplomatic
-passport
-D00123299
+Passport: #D00353
 
-D-00148399
-Liberian Diplomatic
-passport
+Former deputy of Benjamin
+Yeaten.
+Former Assistent Director of
+Special Security Service.
 
-PASSPORT
-NUMBER
+Joseph
 
-Former head of the Special Security Unit in
-Liberia.
+DESIGNATION/JUSTIFICATION
 
-Ex-Commissioner Maritime Affairs of Liberia.
+Serbian national, director of the
+society «TEMEX», Belgrade.
 
-OTHER INFORMATION
+PASSPORT /
+IDENTIFYING INFORMATION
+
+Slobodan
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+TESIC
+(TEZIC)
+TUAH
+
+ALIAS
+
+FIRST NAME
+
+946.231.16
+
+LAST NAME
+
+Mesures à l'encontre du Libéria
+
+22
+
+Commerce extérieur
 
 946.231.16
