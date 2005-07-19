@@ -4,8 +4,8 @@ sr: "0.413.454.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/109"
 title: "Briefwechsel vom 22. August/6. September 1996 zwischen der Schweiz und Italien über die gegenseitige Anerkennung der Maturitätszeugnisse, die von den Schweizer Schulen in Italien und von den italienischen Schulen in der Schweiz ausgestellt werden (mit Anhängen)"
 lang: "de"
-version: "1999-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/109/19990205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-109-19990205-de-pdf-a.pdf"
+version: "2005-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/109/20050720/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-109-20050720-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,11 @@ vom 22. August/6. September 1996
 
 zwischen der Schweiz und Italien
 über die gegenseitige Anerkennung der Maturitätszeugnisse,
-die von der Schweizer Schulen in Italien
+die von den Schweizer Schulen in Italien
 und von den italienischen Schulen in der Schweiz ausgestellt werden
-In Kraft getreten am 5. Februar 1999 (Stand am 2. April 2002)
+In Kraft getreten am 5. Februar 1999
+
+(Stand am 20. Juli 2005)
 
 Übersetzung1
 Ministerium für Auswärtige Angelegenheiten
@@ -26,23 +28,26 @@ Ministerialdirektor
 Kulturelle Beziehungen
 
 Rom, den 6. September 1996
+
 An Seine Exzellenz
 Herrn Dante Martinelli
 Schweizerischer Botschafter
 Rom
-
 Exzellenz,
 Ich habe die Ehre, den Empfang Ihres Briefes vom 22. August 1996 zu bestätigen,
 der folgenden Wortlaut hat:
 «Herr Ministerialdirektor,
-Mit Bezug auf die Ergebnisse der XVI. Sitzung der schweizerisch-italienischen beratenden Kommission für kulturelle Fragen am 1. Dezember 1995 in Ascona und
+Mit Bezug auf die Ergebnisse der XVI. Sitzung der schweizerisch-italienischen
+beratenden Kommission für kulturelle Fragen am 1. Dezember 1995 in Ascona und
 unter Berücksichtigung der Ergebnisse der Zusammenkunft der gemischten Expertengruppe zur Anerkennung der Studientitel vom 4. April 1996 in Bern haben die
-italienische und die schweizerische Seite den Entwurf eines Briefwechsels zur gegenseitigen Anerkennung der Maturitätszeugnisse, die von den Schweizer Schulen
-in Italien und von den italienischen Schulen in der Schweiz ausgestellt werden, erarbeitet, zum alleinigen Zweck der Zulassung zu den Hochschulen der beiden Länder (Universitäten und Technische Hochschulen in der Schweiz; Universitäten,
+italienische und die schweizerische Seite den Entwurf eines Briefwechsels zur
+gegenseitigen Anerkennung der Maturitätszeugnisse, die von den Schweizer Schulen
+in Italien und von den italienischen Schulen in der Schweiz ausgestellt werden,
+erarbeitet, zum alleinigen Zweck der Zulassung zu den Hochschulen der beiden
+Länder (Universitäten und Technische Hochschulen in der Schweiz; Universitäten,
 Technische Hochschulen und höhere Lehranstalten in Italien). Ich habe die Ehre,
-Ihnen mitzuteilen, dass das schweizerische Bundesamt für Bildung und Wissenschaft, nachdem es die schweizerischen Hochschulbehörden und die kantonalen Erziehungsdepartemente konsultiert hat, bereit ist, die Bestimmungen des erwähnten
-Entwurfs anzunehmen. Ich habe somit die Ehre, Ihnen das folgende Abkommen
-vorzuschlagen, das die untenstehenden acht Artikel umfasst.
+Ihnen mitzuteilen, dass das schweizerische Bundesamt für Bildung und Wissenschaft, nachdem es die schweizerischen Hochschulbehörden und die kantonalen
+Erziehungsdepartemente konsultiert hat, bereit ist, die Bestimmungen des erwähnten
 
 AS 2002 467
 1
@@ -55,6 +60,8 @@ dieser Sammlung.
 
 Mittelschule
 
+Entwurfs anzunehmen. Ich habe somit die Ehre, Ihnen das folgende Abkommen
+vorzuschlagen, das die untenstehenden acht Artikel umfasst.
 Art. 1
 Zum alleinigen Zweck der Immatrikulation an den schweizerischen Universitäten
 und Technischen Hochschulen sind die Maturitätszeugnisse, die von den vom italienischen Staat anerkannten und im Anhang aufgeführten Mittelschulen ausgestellt
@@ -71,6 +78,9 @@ Die Vorrechte nach Artikel 1 und 2 können unter Anwendung von Artikel 6 Buchsta
 Italien ausgedehnt werden.
 Art. 4
 Die Schweizer Schulen nach Artikel 2 erfüllen die folgenden Bedingungen:
+
+2
+
 –
 
 Der Unterricht der italienischen Sprache und Kultur beruht auf Lehrplänen,
@@ -83,9 +93,7 @@ ernannt werden. Die Lohnkosten werden von den Schulen übernommen.
 
 –
 
-Ein Vertreter der italienischen Regierung nimmt als Kommissar an den
-Prüfungen in italienischer Sprache und Kultur teil; die daraus entstehenden
-Kosten tragen die Schweizer Schulen.
+Ein Vertreter der italienischen Regierung nimmt als Kommissar an den Prüfungen in italienischer Sprache und Kultur teil; die daraus entstehenden Kosten tragen die Schweizer Schulen.
 
 –
 
@@ -97,16 +105,14 @@ den Prüfungen von 1999 der Stoff der letzten drei Jahre geprüft.
 
 Die italienische Seite führt in den Schweizer Schulen nach Artikel 2 periodische Inspektionen durch, um sich von der Umsetzung der Lehrpläne für italienische Sprache und Kultur zu überzeugen.
 
-Art. 5
-Die italienische Seite ist bereit, allfällige analoge Bedingungen zu berücksichtigen,die die schweizerische Seite auf kantonaler oder Bundesebene in Zukunft für die
-italienischen Schulen nach Artikel 1 beschliessen könnte.
-
-2
-
 Gegenseitige Anerkennung der Maturitätszeugnisse - Briefwechsel mit Italien
 
 0.413.454.1
 
+Art. 5
+Die italienische Seite ist bereit, allfällige analoge Bedingungen zu berücksichtigen,
+die die schweizerische Seite auf kantonaler oder Bundesebene in Zukunft für die
+italienischen Schulen nach Artikel 1 beschliessen könnte.
 Art. 6
 a)
 
@@ -118,10 +124,11 @@ in den entsprechenden Zeugnissen werden von einem besonderen gemischten Fachauss
 b)
 
 Der gemischte Fachausschuss wird ausserdem alle zwei Jahre auf diplomatischem Weg einberufen, um:
-– eine Ausweitung der vorliegenden Vereinbarung auf weitere Schulen
-zu prüfen, die die hier vorgesehenen Bedingungen erfüllen;
-– allfällige Änderungen der Rechtsstellung oder der Zahl der in den Anhängen aufgeführten Schulen zur Kenntnis zu nehmen, Änderungen,
-die der anderen Seite auf diplomatischem Weg bereits mitgeteilt wurden, als sie auftraten;
+– eine Ausweitung der vorliegenden Vereinbarung auf weitere Schulen zu
+prüfen, die die hier vorgesehenen Bedingungen erfüllen;
+– allfällige Änderungen der Rechtsstellung oder der Zahl der in den Anhängen aufgeführten Schulen zur Kenntnis zu nehmen, Änderungen, die
+der anderen Seite auf diplomatischem Weg bereits mitgeteilt wurden,
+als sie auftraten;
 – Vorschläge für die Aktualisierung der unter a) genannten Punkte und
 im Hinblick auf Artikel 5 zu unterbreiten, wie sie zur Anpassung an
 Änderungen in der Organisation des Schulwesens der beiden Länder
@@ -133,8 +140,8 @@ Die Vorschläge des gemischten Fachausschusses nach Punkt b) werden
 durch einen formellen Briefwechsel rechtskräftig.
 
 Art. 7
-Schüler und Schülerinnen der Schweizer Schulen nach Artikel 2 können ihre Studien nach den von Artikel 192 Absatz 3 des Decreto Legislativo 16/4/94 Nr. 297
-vorgesehenen Modalitäten an den italienischen Mittelschulen fortsetzen.
+Schüler und Schülerinnen der Schweizer Schulen nach Artikel 2 können ihre Studien
+nach den von Artikel 192 Absatz 3 des Decreto Legislativo 16/4/94 Nr. 297 vorgesehenen Modalitäten an den italienischen Mittelschulen fortsetzen.
 Art. 8
 In Erwartung der Zustimmung der Legislative zum vorliegenden Briefwechsel treffen die beiden Parteien geeignete Massnahmen, um ab dem akademischen Jahr
 1996/97 Schülern und Schülerinnen der betreffenden Schulen nach Artikel 1 und 2,
@@ -142,17 +149,18 @@ die ihre Zeugnisse zu den in dieser Vereinbarung festgelegten Bedingungen erhalt
 haben, die Zulassung zu Universitäten, Technischen Hochschulen und höheren
 Lehranstalten der beiden Länder zu ermöglichen.
 Wenn Ihre Regierung zu den oben erwähnten Bestimmungen ihre Zustimmung gibt,
-habe ich die Ehre, Ihnen vorzuschlagen, dass dieser Brief und Ihre Antwort ein Abkommen zwischen unseren beiden Regierungen bilden, das in Kraft tritt, sobald sich
-die Vertragsparteien den Abschluss der von der innerstaatlichen Gesetzgebung vorgesehenen Verfahren gegenseitig mitgeteilt haben.
-Das vorliegende Abkommen kann jederzeit unter Einhaltung einer Frist von einem
-Jahr gekündigt werden.»
-
+habe ich die Ehre, Ihnen vorzuschlagen, dass dieser Brief und Ihre Antwort ein
+Abkommen zwischen unseren beiden Regierungen bilden, das in Kraft tritt, sobald
 3
 
 0.413.454.1
 
 Mittelschule
 
+sich die Vertragsparteien den Abschluss der von der innerstaatlichen Gesetzgebung
+vorgesehenen Verfahren gegenseitig mitgeteilt haben.
+Das vorliegende Abkommen kann jederzeit unter Einhaltung einer Frist von einem
+Jahr gekündigt werden.»
 Ich habe die Ehre zu bestätigen, dass die oben stehenden Bestimmungen die Zustimmung der italienischen Regierung finden und dass diese somit Ihren Brief und
 die vorliegende Antwort als Vereinbarung zwischen unseren beiden Ländern betrachtet.
 Ich bitte Sie, Exzellenz, die Versicherung meiner ausgezeichneten Hochachtung zu
@@ -166,8 +174,8 @@ Michelangelo Jacobucci
 Gegenseitige Anerkennung der Maturitätszeugnisse - Briefwechsel mit Italien
 
 0.413.454.1
+Anhänge2
 
-Anhänge
 Anhang zu Artikel 1
 1.
 
@@ -189,7 +197,7 @@ Istituto Tecnico Commerciale «Istituto sul Rosenberg», St. Gallen
 
 5.
 
-Liceo Tecnico per il Turismo «Scalabrini Gmur», St. Gallen
+gestrichen
 
 6.
 
@@ -201,7 +209,7 @@ Liceo Linguistico «Pier Martire Vermigli», Zürich
 
 8.
 
-Istituto Elvetico, Lugano2
+Istituto Elvetico, Lugano
 
 Anhang zu Artikel 2
 1.
@@ -214,7 +222,8 @@ Schweizer Schule, Rom
 
 2
 
-Ergänzt durch Briefwechsel vom 4./10. Nov. 1999 (in der AS nicht veröffentlicht).
+Bereinigt gemäss Briefwechsel vom 4./10. Nov. 1999 (in der AS nicht veröffentlicht) der
+Note vom 11. März 2009, in Kraft seit 20. Juli 2005 (AS 2009 4347).
 
 5
 
