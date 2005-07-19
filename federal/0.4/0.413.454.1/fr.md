@@ -4,8 +4,8 @@ sr: "0.413.454.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/109"
 title: "Échange de lettres des 22 août/6 septembre 1996 entre la Suisse et l'Italie concernant la reconnaissance mutuelle des titres de maturités obtenus dans les écoles suisses en Italie et dans les écoles italiennes en Suisse (avec annexes)"
 lang: "fr"
-version: "1999-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/109/19990205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-109-19990205-fr-pdf-a.pdf"
+version: "2005-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/109/20050720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-109-20050720-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,11 @@ des 22 août/6 septembre 1996
 entre la Suisse et l’Italie
 concernant la reconnaissance mutuelle des titres de maturités obtenus
 dans les écoles suisses en Italie et dans les écoles italiennes en Suisse
-Entré en vigueur le 5 février 1999 (Etat le 2 avril 2002)
+Entré en vigueur le 5 février 1999
+
+(Etat le 20
+
+juillet 2005)
 
 Traduction1
 Ministère des affaires étrangères
@@ -25,14 +29,14 @@ Directeur général
 des relations culturelles
 
 Rome, le 6 septembre 1996
+
 Son Excellence
 Monsieur Dante Martinelli
 Ambassadeur de Suisse
 Rome
-
 Votre Excellence,
-J’ai l’honneur d’accuser réception de votre lettre du 22 août 1996, dont le texte est
-le suivant:
+J’ai l’honneur d’accuser réception de votre lettre du 22 août 1996, dont le texte est le
+suivant:
 «Monsieur le Directeur général,
 Se référant aux conclusions de la XVIe session de la Commission culturelle consultative italo-suisse qui s’est tenue le 1er décembre 1995 à Ascona, et aux résultats de
 la réunion du groupe mixte d’experts portant sur la reconnaissance des titres
@@ -45,7 +49,7 @@ exposé en huit points tels qu’ils figurent ci-dessous.
 
 RO 2002 467
 1
-Le texte original italien est publié, sous le même chiffre, dans l'édition italienne du
+Le texte original italien est publié, sous le même chiffre, dans l’édition italienne du
 présent recueil.
 
 1
@@ -63,7 +67,8 @@ En vue de l’immatriculation aux universités, écoles polytechniques et établ
 d’enseignement supérieur italiens, les certificats terminaux délivrés par les autorités
 cantonales ou fédérales compétentes et obtenus sur la base d’un examen de maturité
 par les élèves des écoles suisses figurant dans la liste en annexe sont assimilés au
-certificats italiens délivrés au terme de l’enseignement secondaire du deuxième degré, d’une durée de cinq ans.
+certificats italiens délivrés au terme de l’enseignement secondaire du deuxième
+degré, d’une durée de cinq ans.
 Art. 3
 Les équivalences mentionnées dans les art. 1 et 2 pourront être étendues à d’autres
 établissements scolaires italiens en Suisse et à d’autres établissements scolaires suisses en Italie, conformément aux termes de l’art. 6, let. b.
@@ -119,12 +124,9 @@ b)
 Le comité technique mixte est convoqué tous les deux ans par la voie diplomatique, avec pour tâche, également:
 – d’examiner la possibilité d’étendre le présent accord à d’autres établissements scolaires satisfaisant aux conditions prévues par ce dernier;
 – de prendre acte des éventuels changements de position juridique ou de
-consistance numérique des établissements scolaires figurant dans la
-liste en annexe, changements déjà notifiés à l’autre partie par la voie
-diplomatique au moment où ils se produisent;
+consistance numérique des établissements scolaires figurant dans la liste en annexe, changements déjà notifiés à l’autre partie par la voie diplomatique au moment où ils se produisent;
 – de proposer des mises à jour de ce qui est arrêté sous a) et en relation
-avec l’art. 5, dans le but de l’ajustement nécessaire aux changements
-intervenus dans les systèmes scolaires des deux pays.
+avec l’art. 5, dans le but de l’ajustement nécessaire aux changements intervenus dans les systèmes scolaires des deux pays.
 
 c)
 
@@ -134,8 +136,8 @@ ci-dessus seront rendues exécutoires par un échange de lettres formel.
 Art. 7
 Les élèves issus des écoles suisses mentionnées dans l’art. 2 peuvent poursuivre
 leurs études dans les établissements italiens d’enseignement secondaire du deuxième
-degré selon les modalités définies dans l’art. 192, al. 3, du Décret législatif no 297
-du 16/4/94.
+degré selon les modalités définies dans l’art. 192, al. 3, du Décret législatif no 297 du
+16/4/94.
 Art. 8
 Les deux parties adopteront, dans les dispositions moratoires de la ratification législative du présent échange de lettres, des mesures spéciales pour permettre, dès
 l’année académique 1996/97, l’admission aux universités, écoles polytechniques et
@@ -164,7 +166,8 @@ Michelangelo Jacobucci
 Reconnaissance mutuelle des titres de maturités - Echange de lettres avec l'Italie 0.413.454.1
 
 Annexes
-Annexe à l’art. 1
+
+Annexe à l’art. 12
 1.
 
 Liceo Linguistico Moderno, Bâle
@@ -185,7 +188,7 @@ Istituto Tecnico Commerciale «Istituto sul Rosenberg», Saint-Gall
 
 5.
 
-Liceo Tecnico per il Turismo «Scalabrini Gmur», Saint-Gall
+...
 
 6.
 
@@ -197,7 +200,7 @@ Liceo Linguistico «Pier Martire Vermigli», Zurich
 
 8.
 
-Istituto Elvetico, Lugano2
+Istituto Elvetico, Lugano
 
 Annexe à l’art. 2
 1.
@@ -210,7 +213,8 @@ Ecole suisse, Rome.
 
 2
 
-Complété par échange de lettres des 4/10 nov. 1999 (non publié au RO).
+Mise à jour selon l'échange de lettres des 4/10 nov. 1999 (non publié au RO) et la note
+verbale du 11 mars 2009, en vigueur depuis le 20 juillet 2005 (RO 2009 4347).
 
 5
 
