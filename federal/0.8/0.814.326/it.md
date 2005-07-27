@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protocollo del 24 giugno 1998 della Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo ai metalli pesanti (con annessi)"
 lang: "it"
-version: "2003-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20031229/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20031229-it-pdf-a.pdf"
+version: "2005-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20050728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20050728-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 19 settembre 20002
 Strumento di ratifica depositato dalla Svizzera il 14 novembre 2000
 Entrato in vigore per la Svizzera il 29 dicembre 2003
 
-(Stato 2 marzo 2004)
+(Stato 25 ottobre 2005)
 
 Le Parti,
 determinate ad applicare la Convenzione sull’inquinamento atmosferico attraverso le
@@ -48,7 +48,7 @@ ribadendo che gli Stati, in conformità allo Statuto delle Nazioni Unite4 ed ai 
 del diritto internazionale, hanno il diritto sovrano di sfruttare le loro risorse secondo
 RU 2004 1191; FF 2000 2733
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell'ediz. franc. della
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
 RU 2004 1189
@@ -177,7 +177,8 @@ c)
 
 le migliori tecnologie disponibili, in considerazione dell’annesso III, per
 ogni fonte fissa esistente che entra a far parte di una categoria di grandi fonti
-fisse, per la quale le migliori tecnologie disponibili sono definite all’annesso III. Oppure, ogni Parte può applicare altre strategie di riduzione delle emissioni, che producono nell’insieme equivalenti decurtazioni delle emissioni;
+fisse, per la quale le migliori tecnologie disponibili sono definite all’annesso III. Oppure, ogni Parte può applicare altre strategie di riduzione delle
+emissioni, che producono nell’insieme equivalenti decurtazioni delle emissioni;
 
 d)
 
@@ -228,7 +229,8 @@ lo scambio commerciale di tecnologie disponibili;
 
 b)
 
-i contatti diretti e la cooperazione nel settore industriale, ivi incluse le coimprese;
+i contatti diretti e la cooperazione nel settore industriale, ivi incluse le
+coimprese;
 
 c)
 
@@ -319,7 +321,8 @@ la raccolta, il riciclaggio, e, ove necessario, l’eliminazione di prodotti e r
 
 f)
 
-i metodi che consentono di tenere conto di fattori socioeconomici ai fini della valutazione delle varie strategie di lotta;
+i metodi che consentono di tenere conto di fattori socioeconomici ai fini
+della valutazione delle varie strategie di lotta;
 
 g)
 
@@ -468,9 +471,8 @@ un termine di tre mesi a decorrere dalla data in cui una notifica scritta recant
 di tale dichiarazione è stata presentata al Depositario.
 4. Il deposito di una nuova dichiarazione, la notifica di revoca di una dichiarazione,
 oppure lo scadere di una dichiarazione non pregiudicano in alcun modo la procedura
-intentata dinanzi alla Corte internazionale di Giustizia o al tribunale arbitrale,
-a meno che le Parti alla controversia non stabiliscano diversamente di comune
-accordo.
+intentata dinanzi alla Corte internazionale di Giustizia o al tribunale arbitrale, a
+meno che le Parti alla controversia non stabiliscano diversamente di comune accordo.
 5. Salvo nel caso in cui le parti ad una controversia abbiano accettato lo stesso
 mezzo di soluzione di cui al paragrafo 2, se allo scadere di un termine di dodici mesi
 a decorrere dalla data in cui una Parte ha notificato all’altra l’esistenza di una con8
@@ -1411,7 +1413,8 @@ minerale greggio non sono particolarmente diffuse, anche se il metodo di flottag
 è in uso in alcuni impianti che trattano minerale greggio a basso tenore. Il minerale
 frantumato viene poi riscaldato sia in ampolle, se si tratta di piccole operazioni, sia
 in forni in caso di operazioni importanti e portato alle temperature alle quali avviene
-la sublimazione del solfuro di mercurio. Il vapore di mercurio che ne risulta è condensato in un sistema di raffreddamento e raccolto sotto forma di mercurio metalli-
+la sublimazione del solfuro di mercurio. Il vapore di mercurio che ne risulta è
+condensato in un sistema di raffreddamento e raccolto sotto forma di mercurio
 
 24
 
@@ -1420,8 +1423,8 @@ relativo ai metalli pesanti - Prot.
 
 0.814.326
 
-co. La fuliggine che si forma nei condensatori e nei bacini di decantazione dovrebbe
-essere rimossa, trattata con calce e rimessa nell’ampolla o nel forno.
+metallico. La fuliggine che si forma nei condensatori e nei bacini di decantazione
+dovrebbe essere rimossa, trattata con calce e rimessa nell’ampolla o nel forno.
 38. Vari metodi possono essere utilizzati per un ricupero ottimale del mercurio. È
 possibile:
 –
@@ -1963,7 +1966,10 @@ per le nuove fonti fisse: due anni dopo la data di entrata in vigore del present
 
 b)
 
-per le fonti fisse esistenti: otto anni dopo la data di entrata in vigore del presente Protocollo. Se del caso, questo termine potrà essere prorogato per particolari fonti fisse esistenti in conformità al termine di ammortamento previsto al riguardo dalla legislazione nazionale.
+per le fonti fisse esistenti: otto anni dopo la data di entrata in vigore del
+presente Protocollo. Se del caso, questo termine potrà essere prorogato per
+particolari fonti fisse esistenti in conformità al termine di ammortamento
+previsto al riguardo dalla legislazione nazionale.
 
 33
 
@@ -2216,8 +2222,9 @@ a)
 
 38
 
-componenti elettrici contenenti mercurio, vale a dire i dispositivi che comportano uno o più interruttori/dispositivi di scatto per il trasferimento di corrente elettrica come relè, termostati, contattori a livello, contatti manuali ed
-altri interruttori (le misure adottate includono l’interdizione della maggior
+componenti elettrici contenenti mercurio, vale a dire i dispositivi che comportano uno o più interruttori/dispositivi di scatto per il trasferimento di
+corrente elettrica come relè, termostati, contattori a livello, contatti manuali
+ed altri interruttori (le misure adottate includono l’interdizione della maggior
 parte dei componenti elettrici contenenti mercurio; programmi volontari per
 
 Inquinamento atmosferico attraverso le frontiere a lunga distanza,
@@ -2270,100 +2277,67 @@ tasse e dazi ambientali, e programmi volontari di riciclaggio).
 
 Protezione dell'equilibrio ecologico
 
-Campo d’applicazione del protocollo il 24 novembre 2003
-Stati Parte
+Campo d'applicazione il 28 luglio 2005
+Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Austria*
+Belgio
+Bulgaria
 Canada*
-Comunità europea
-(CE/UE/CEE)
+Cipro
+Comunità europea (CE/UE/CEE)
 Danimarca
 Finlandia*
 Francia
 Germania
+Lettonia
+Liechtenstein*
+Lituania
 Lussemburgo*
 Moldova
+Monaco*
 Norvegia*
-Paesi-Bassi
+Paesi Bassi
+Regno Unito
 Repubblica Ceca
 Romania*
 Slovacchia*
+Slovenia
 Stati Uniti
 Svezia
 Svizzera
+Ungheria
 
+17 dicembre
+8 giugno
+28 ottobre
 18 dicembre
-
-1998
-
-29 dicembre
-
-2003
-
+2 settembre
 3 maggio
 12 luglio
 20 giugno
 26 luglio
 30 settembre
+9 giugno
+23 dicembre
+28 ottobre
 1° maggio
 1° ottobre
+13 novembre
 16 dicembre
 23 giugno
+6 luglio
 6 agosto
 5 settembre
 30 dicembre
+9 febbraio
 10 gennaio
 19 gennaio
 14 novembre
-
-2001
-2001
-2000
-2002
-2003
-2000
-2002
-1999
-2000
-2002
-2003
-2002
-2001
-2000
-2000
-
-29 dicembre
-29 dicembre
-29 dicembre
-29 dicembre
-29 dicembre
-29 dicembre
-29 dicembre
-29 dicembre
-29 dicembre
-29 dicembre
-29 dicembre
-29 dicembre
-29 dicembre
-29 dicembre
-29 dicembre
-
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
+19 aprile
 
 *
 
@@ -2371,8 +2345,92 @@ Svizzera
 
 Entrata in vigore
 
+2003
+2005
+2003
+1998
+2004
+2001
+2001
+2000
+2002
+2003
+2005
+2003
+2004
+2000
+2002
+2003 A
+1999
+2000
+2005
+2002
+2003
+2002
+2004
+2001
+2000
+2000
+2005
+
+16 marzo
+6 settembre
+26 gennaio
+29 dicembre
+1° dicembre
+29 dicembre
+29 dicembre
+29 dicembre
+29 dicembre
+29 dicembre
+7 settembre
+22 marzo
+26 gennaio
+29 dicembre
+29 dicembre
+11 febbraio
+29 dicembre
+29 dicembre
+4 ottobre
+29 dicembre
+29 dicembre
+29 dicembre
+9 maggio
+29 dicembre
+29 dicembre
+29 dicembre
+18 luglio
+
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in francese e inglese
-possono essere consultati nel sito Internet delle Nazioni Unite: http://untreaty.un.org/
-o ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi
+possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+2004
+2005
+2004
+2003
+2004
+2003
+2003
+2003
+2003
+2003
+2005
+2004
+2005
+2003
+2003
+2004
+2003
+2003
+2005
+2003
+2003
+2003
+2004
+2003
+2003
+2003
+2005
