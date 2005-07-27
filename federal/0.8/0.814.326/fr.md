@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protocole du 24 juin 1998 à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif aux métaux lourds (avec annexes)"
 lang: "fr"
-version: "2003-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20031229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20031229-fr-pdf-a.pdf"
+version: "2005-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20050728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20050728-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 19 septembre 20001
 Instrument de ratification déposé par la Suisse le 14 novembre 2000
 Entré en vigueur pour la Suisse le 29 décembre 2003
 
-(Etat le 2 mars 2004)
+(Etat le 25 octobre 2005)
 
 Les Parties,
 déterminées à appliquer la Convention sur la pollution atmosphérique transfrontière
@@ -122,8 +122,7 @@ du présent Protocole, ou
 ii)
 
 d’un amendement à l’annexe I ou II, si la source fixe ne tombe sous le coup
-des dispositions du présent Protocole qu’en vertu de cet amendement. Il
-appartient aux autorités nationales compétentes de déterminer si une modification est substantielle ou non, en tenant compte de facteurs tels que les
+des dispositions du présent Protocole qu’en vertu de cet amendement. Il appartient aux autorités nationales compétentes de déterminer si une modification est substantielle ou non, en tenant compte de facteurs tels que les
 avantages que cette modification présente pour l’environnement;
 
 11. On entend par «catégorie de grandes sources fixes» toute catégorie de sources
@@ -177,8 +176,7 @@ Les meilleures techniques disponibles, en prenant en considération l’annexe
 III, à l’égard de chaque source fixe existante entrant dans une catégorie de
 grandes sources fixes pour laquelle les meilleures techniques disponibles
 sont définies à l’annexe III. Toute Partie peut, sinon, appliquer des stratégies
-de réduction des émissions différentes qui aboutissent globalement à des
-réductions des émissions équivalentes;
+de réduction des émissions différentes qui aboutissent globalement à des réductions des émissions équivalentes;
 
 d)
 
@@ -250,9 +248,7 @@ Stratégies, politiques, programmes et mesures
 2. Toute Partie peut, en outre:
 a)
 
-Appliquer des instruments économiques pour encourager l’adoption de
-méthodes de réduction des émissions de métaux lourds d’un bon rapport
-coût-efficacité;
+Appliquer des instruments économiques pour encourager l’adoption de méthodes de réduction des émissions de métaux lourds d’un bon rapport coûtefficacité;
 
 b)
 
@@ -316,8 +312,7 @@ Les meilleures techniques et pratiques disponibles et les techniques antiémissi
 
 e)
 
-La collecte, le recyclage et, au besoin, l’élimination des produits et des
-déchets contenant un ou plusieurs métaux lourds;
+La collecte, le recyclage et, au besoin, l’élimination des produits et des déchets contenant un ou plusieurs métaux lourds;
 
 f)
 
@@ -334,13 +329,11 @@ qui tiennent compte également des facteurs économiques et technologiques;
 
 h)
 
-Les solutions de remplacement permettant de renoncer à l’utilisation de
-métaux lourds dans les produits énumérés aux annexes VI et VII;
+Les solutions de remplacement permettant de renoncer à l’utilisation de métaux lourds dans les produits énumérés aux annexes VI et VII;
 
 i)
 
-La collecte d’informations sur les concentrations de métaux lourds dans certains produits, le risque d’émissions de ces métaux durant les phases de
-fabrication, de transformation, de commercialisation, d’utilisation et d’élimination du produit, et les techniques applicables pour réduire ces émissions.
+La collecte d’informations sur les concentrations de métaux lourds dans certains produits, le risque d’émissions de ces métaux durant les phases de fabrication, de transformation, de commercialisation, d’utilisation et d’élimination du produit, et les techniques applicables pour réduire ces émissions.
 
 Art. 7
 
@@ -422,12 +415,10 @@ des progrès technologiques et de l’évolution de la situation économique;
 
 b)
 
-Il s’agira, dans le cadre de ces examens et compte tenu des activités de
-recherche-développement, de surveillance et de coopération entreprises dans
-le cadre du présent Protocole:
+Il s’agira, dans le cadre de ces examens et compte tenu des activités de recherche-développement, de surveillance et de coopération entreprises dans le
+cadre du présent Protocole:
 i) D’évaluer les progrès accomplis pour se rapprocher de l’objectif du présent Protocole;
-ii) D’évaluer si des réductions supplémentaires des émissions allant audelà des niveaux requis par le présent Protocole se justifient pour
-réduire davantage les effets nocifs sur la santé ou l’environnement; et
+ii) D’évaluer si des réductions supplémentaires des émissions allant audelà des niveaux requis par le présent Protocole se justifient pour réduire davantage les effets nocifs sur la santé ou l’environnement; et
 iii) De tenir compte de la mesure dans laquelle une base satisfaisante existe
 pour l’application d’une approche fondée sur les effets;
 
@@ -536,8 +527,7 @@ y relatif; et
 b)
 
 Les Parties évaluent la proposition conformément aux procédures définies
-dans la décision 1998/1 de l’Organe exécutif et dans tout amendement y
-relatif.
+dans la décision 1998/1 de l’Organe exécutif et dans tout amendement y relatif.
 
 7. Toute décision visant à modifier la décision 1998/1 de l’Organe exécutif est
 adoptée par consensus par les Parties réunies au sein de l’Organe exécutif et prend
@@ -891,8 +881,7 @@ notamment de filtres, d’épurateurs-laveurs ou d’absorbeurs;
 c)
 
 Modification ou préparation des matières premières, des combustibles et/ou
-des autres produits de départ (utilisation de matières premières à faible
-teneur en métaux lourds, p. ex.);
+des autres produits de départ (utilisation de matières premières à faible teneur en métaux lourds, p. ex.);
 
 d)
 
@@ -926,9 +915,7 @@ provenant des sources pertinentes par des techniques appropriées;
 
 d)
 
-Faire en sorte que les organismes de réglementation effectuent un audit
-périodique des mesures de réduction appliquées afin de veiller à leur bon
-fonctionnement dans la durée.
+Faire en sorte que les organismes de réglementation effectuent un audit périodique des mesures de réduction appliquées afin de veiller à leur bon fonctionnement dans la durée.
 
 10. Les mesures de réduction des émissions devraient être d’un bon rapport coûtefficacité. Le rapport coût-efficacité devrait être déterminé en fonction du montant
 total annuel des coûts unitaires de réduction (dépenses d’équipement et coûts
@@ -953,10 +940,9 @@ cas, des mesures de lutte pouvaient réduire d’au moins 90 % les émissions gl
 13. Dans le cas des émissions de cadmium, de plomb et de mercure fixés sur des
 particules, les métaux peuvent être captés par des dépoussiéreurs. Le tableau 1 indique les concentrations caractéristiques de poussières après épuration des gaz au
 moyen de certaines techniques. La plupart de ces mesures ont été généralement appliquées dans différents secteurs. Le tableau 2 donne des informations concernant
-l’efficacité minimale théorique de certaines techniques de captage du mercure
-gazeux. L’application de ces mesures dépend de chaque procédé particulier; leur
-utilité est optimale lorsque les concentrations de mercure dans les gaz de combustion
-sont élevées.
+l’efficacité minimale théorique de certaines techniques de captage du mercure gazeux. L’application de ces mesures dépend de chaque procédé particulier; leur utilité
+est optimale lorsque les concentrations de mercure dans les gaz de combustion sont
+élevées.
 Performance des dispositifs de dépoussiérage exprimée
 en concentrations moyennes horaires de poussières
 Tableau 1
@@ -1043,8 +1029,7 @@ les tableaux se rapportent aux émissions directes de gaz de cheminée.
 Combustion de combustibles fossiles dans les chaudières de centrales électriques et
 de chauffage et les chaudières industrielles (annexe II, catégorie 1)
 20. La combustion de charbon dans les chaudières de centrales et de chauffage et
-dans les chaudières industrielles est l’une des principales sources d’émissions
-anthropiques de mercure. La teneur du charbon en métaux lourds est en général très
+dans les chaudières industrielles est l’une des principales sources d’émissions anthropiques de mercure. La teneur du charbon en métaux lourds est en général très
 largement supérieure à celle du pétrole ou du gaz naturel.
 21. L’amélioration du rendement de conversion et les mesures d’économie
 d’énergie se traduiront par une diminution des émissions de métaux lourds du fait
@@ -1296,8 +1281,7 @@ commande appropriés.
 Sidérurgie secondaire (annexe II, catégorie 3)
 31. Il est très important de capter toutes les émissions aussi efficacement que possible. L’on y parvient en installant des niches ou des hottes amovibles ou en assurant
 l’évacuation complète du bâtiment. Les émissions captées doivent être épurées. Pour
-l’ensemble des procédés générateurs de poussières utilisés dans la sidérurgie
-secondaire, le dépoussiérage au moyen de filtres en tissu, qui permet de ramener la
+l’ensemble des procédés générateurs de poussières utilisés dans la sidérurgie secondaire, le dépoussiérage au moyen de filtres en tissu, qui permet de ramener la
 teneur en poussières à moins de 20 mg/m3, sera considéré comme la MTD. Lorsque
 la MTD est aussi utilisée pour réduire au minimum les émissions fugaces, les quantités spécifiques de poussières émises (y compris les émissions fugaces directement
 liées au procédé) seront comprises dans un intervalle de 0,1 à 0,35 kg/Mg acier.
@@ -2027,7 +2011,7 @@ Annexe V
 Valeurs limites aux fins de la lutte contre les émissions
 provenant de grandes sources fixes
 I. Introduction
-1. Deux types de valeur limite sont importantes aux fins de la lutte contre les émissions de métaux lourds:
+1. Deux types de valeur limite sont importants aux fins de la lutte contre les émissions de métaux lourds:
 –
 
 Les valeurs applicables à des métaux lourds ou groupes de métaux lourds
@@ -2243,21 +2227,18 @@ Le remplacement des produits contenant un ou plusieurs des métaux lourds
 b)
 
 La réduction au minimum de la concentration ou le remplacement, dans les
-produits, d’un ou de plusieurs des métaux lourds énumérés à l’annexe I,
-introduits intentionnellement;
+produits, d’un ou de plusieurs des métaux lourds énumérés à l’annexe I, introduits intentionnellement;
 
 c)
 
 La fourniture d’informations sur les produits, y compris leur étiquetage, pour
 faire en sorte que les utilisateurs soient informés de la présence dans ces
-produits d’un ou de plusieurs des métaux lourds énumérés à l’annexe I,
-introduits intentionnellement, et de la nécessité d’utiliser ces produits et de
+produits d’un ou de plusieurs des métaux lourds énumérés à l’annexe I, introduits intentionnellement, et de la nécessité d’utiliser ces produits et de
 manipuler les déchets avec précaution;
 
 d)
 
-L’utilisation d’incitations économiques ou d’accords volontaires pour
-réduire la concentration, dans les produits, des métaux lourds énumérés à
+L’utilisation d’incitations économiques ou d’accords volontaires pour réduire la concentration, dans les produits, des métaux lourds énumérés à
 l’annexe I, ou les éliminer; et
 
 e)
@@ -2288,8 +2269,7 @@ a)
 
 Composants électriques contenant du mercure, c’est-à-dire les dispositifs
 comprenant un ou plusieurs interrupteurs/déclencheurs pour le transfert du
-courant électrique tels que les relais, thermostats, contacteurs de niveau,
-manocontacts et autres interrupteurs (les mesures prises comprennent l’interdiction de la plupart des composants électriques contenant du mercure; des
+courant électrique tels que les relais, thermostats, contacteurs de niveau, manocontacts et autres interrupteurs (les mesures prises comprennent l’interdiction de la plupart des composants électriques contenant du mercure; des
 programmes volontaires visant à remplacer certains interrupteurs contenant
 du mercure par des interrupteurs électroniques ou spéciaux; des programmes
 volontaires de recyclage pour les interrupteurs; et des programmes volontaires de recyclage pour les thermostats);
@@ -2338,53 +2318,87 @@ mercure grâce à des programmes tant volontaires que réglementaires, la percep
 Pollution atmosphérique transfrontière à longue distance relatif
 aux métaux lourds - Prot.
 
-Champ d’application du protocole le 24 novembre 2003
+Champ d’application le 28 juillet 2005
 Etats parties
 
 Ratification
 
 Allemagne
+Autriche*
+Belgique
+Bulgarie
 Canada*
+Chypre
 Communauté européenne
 (CE/UE/CEE)
 Danemark
 Etats-Unis
 Finlande*
 France
+Hongrie
+Lettonie
+Liechtenstein*
+Lituanie
 Luxembourg*
 Moldova
+Monaco*
 Norvège*
 Pays-Bas
 République tchèque
 Roumanie*
+Royaume-Uni
 Slovaquie*
+Slovénie
 Suède
 Suisse
 
 30 septembre
+17 décembre
+8 juin
+28 octobre
 18 décembre
+2 septembre
 
+2003
+2003
+2005
 2003
 1998
+2004
 
 29 décembre
+16 mars
+6 septembre
+26 janvier
 29 décembre
+1er décembre
 
 2003
+2004
+2005
+2004
 2003
+2004
 
 3 mai
 12 juillet
 10 janvier
 20 juin
 26 juillet
+19 avril
+9 juin
+23 décembre
+28 octobre
 1er mai
 1er octobre
+13 novembre
 16 décembre
 23 juin
 6 août
 5 septembre
+6 juillet
 30 décembre
+9 février
 19 janvier
 14 novembre
 
@@ -2393,13 +2407,20 @@ Suisse
 2001
 2000
 2002
+2005
+2005
+2003
+2004
 2000
 2002
+2003 A
 1999
 2000
 2002
 2003
+2005
 2002
+2004
 2000
 2000
 
@@ -2408,13 +2429,20 @@ Suisse
 29 décembre
 29 décembre
 29 décembre
+18 juillet
+7 septembre
+22 mars
+26 janvier
+29 décembre
+29 décembre
+11 février
 29 décembre
 29 décembre
 29 décembre
 29 décembre
+4 octobre
 29 décembre
-29 décembre
-29 décembre
+9 mai
 29 décembre
 29 décembre
 
@@ -2423,13 +2451,20 @@ Suisse
 2003
 2003
 2003
+2005
+2005
+2004
+2005
+2003
+2003
+2004
 2003
 2003
 2003
 2003
+2005
 2003
-2003
-2003
+2004
 2003
 2003
 
@@ -2437,7 +2472,7 @@ Suisse
 
 Entrée en vigueur
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),

@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protokoll vom 24. Juni 1998 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend Schwermetalle"
 lang: "de"
-version: "2003-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20031229/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20031229-de-pdf-a.pdf"
+version: "2005-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20050728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20050728-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. September 20002
 Schweizerische Ratifikationsurkunde hinterlegt am 14. November 2000
 In Kraft getreten für die Schweiz am 29. Dezember 2003
 
-(Stand am 2. März 2004)
+(Stand am 25. Oktober 2005)
 
 Die Vertragsparteien,
 entschlossen, das Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung3 durchzuführen;
@@ -202,8 +202,7 @@ Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung an
 d)
 
 die Grenzwerte, die in Anhang V für jede bestehende ortsfeste Quelle innerhalb einer Kategorie grösserer ortsfester Quellen festgelegt sind, sofern dies
-technisch und wirtschaftlich machbar ist. Als Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung anwenden, die zu
-äquivalenten Gesamtemissionsminderungen führen.
+technisch und wirtschaftlich machbar ist. Als Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung anwenden, die zu äquivalenten Gesamtemissionsminderungen führen.
 
 3. Jede Vertragspartei wendet gemäss den in Anhang VI festgelegten Bedingungen
 und Fristen Produktkontrollmassnahmen an.
@@ -2193,11 +2192,13 @@ Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
 0.814.326
 
-Geltungsbereich des Protokolls am 24. November 2003
+Geltungsbereich am 28. Juli 2005
 Vertragsstaaten
 
 Ratifikation
 
+Belgien
+Bulgarien
 Dänemark
 Deutschland
 Europäische Gemeinschaft
@@ -2205,26 +2206,43 @@ Europäische Gemeinschaft
 Finnland*
 Frankreich
 Kanada*
+Lettland
+Liechtenstein*
+Litauen
 Luxemburg*
 Moldau
+Monaco*
 Niederlande
 Norwegen*
+Österreich*
 Rumänien*
 Schweden
 Schweiz
 Slowakei*
+Slowenien
 Tschechische Republik
+Ungarn
 Vereinigte Staaten
+Vereinigtes Königreich
+Zypern
 
+8. Juni
+28. Oktober
 12. Juli
 30. September
 
+2005
+2003
 2001
 2003
 
+6. September
+26. Januar
 29. Dezember
 29. Dezember
 
+2005
+2004
 2003
 2003
 
@@ -2232,67 +2250,103 @@ Vereinigte Staaten
 20. Juni
 26. Juli
 18. Dezember
+9. Juni
+23. Dezember
+28. Oktober
 1. Mai
 1. Oktober
+13. November
 23. Juni
 16. Dezember
+17. Dezember
 5. September
 19. Januar
 14. November
 30. Dezember
+9. Februar
 6. August
+19. April
 10. Januar
+6. Juli
+2. September
 
 2001
 2000
 2002
 1998
+2005
+2003
+2004
 2000
 2002
+2003 B
 2000
 1999
 2003
+2003
 2000
 2000
 2002
+2004
 2002
+2005
 2001
+2005
+2004
 
 29. Dezember
 29. Dezember
 29. Dezember
 29. Dezember
+7. September
+22. März
+26. Januar
+29. Dezember
+29. Dezember
+11. Februar
+29. Dezember
+29. Dezember
+16. März
 29. Dezember
 29. Dezember
 29. Dezember
 29. Dezember
+9. Mai
 29. Dezember
+18. Juli
 29. Dezember
-29. Dezember
-29. Dezember
-29. Dezember
-29. Dezember
+4. Oktober
+1. Dezember
 
 2003
 2003
 2003
 2003
+2005
+2004
+2005
+2003
+2003
+2004
+2003
+2003
+2004
 2003
 2003
 2003
 2003
+2004
 2003
+2005
 2003
-2003
-2003
-2003
-2003
+2005
+2004
 
 *
 
 In-Kraft-Treten
 
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
