@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV)"
 short: "StFV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20000301-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.012
 
 (Störfallverordnung, StFV)
-vom 27. Februar 1991 (Stand am 28. März 2000)
+vom 27. Februar 1991 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 4 und 39 Absatz 1 des Bundesgesetzes vom
@@ -35,41 +35,35 @@ Zweck und Geltungsbereich
 gen infolge von Störfällen schützen.
 2 Sie gilt für:
 
-a.
-
-Betriebe, in denen die Mengenschwellen für Stoffe, Erzeugnisse oder Sonderabfälle nach Anhang 1.1 überschritten werden;
-
-b.4 Betriebe, in denen mit gentechnisch veränderten oder pathogenen Mikroorganismen eine Tätigkeit durchgeführt wird, die nach der Einschliessungsverordnung vom 25. August 19995 der Klasse 3 oder 4 zuzuordnen ist;
-c.
-
-Eisenbahnanlagen, auf denen gefährliche Güter nach der Anlage 1 (Ordnung
-für die schweizerische Eisenbahnbeförderung gefährlicher Güter, RSD) zur
-Verordnung vom 5. November 19866 über den Transport im öffentlichen
-Verkehr oder den entsprechenden internationalen Übereinkommen transportiert oder umgeschlagen werden;
-
-d.
-
-Durchgangsstrassen nach der Verordnung vom 6. Juni 19837 über die
-Durchgangsstrassen, auf denen gefährliche Güter nach der Verordnung vom
-
+a.4 Betriebe, in denen die Mengenschwellen für Stoffe, Zubereitungen oder
+Sonderabfälle nach Anhang 1.1 überschritten werden;
+b.5 Betriebe, in denen mit gentechnisch veränderten oder pathogenen Mikroorganismen eine Tätigkeit durchgeführt wird, die nach der Einschliessungsverordnung vom 25. August 19996 der Klasse 3 oder 4 zuzuordnen ist;
+c.7 Eisenbahnanlagen, auf denen gefährliche Güter nach der Verordnung vom
+3. Dezember 19968 über die Beförderung gefährlicher Güter mit der Eisenbahn (RSD) oder den entsprechenden internationalen Übereinkommen
+transportiert oder umgeschlagen werden;
 AS 1991 748
 1
 SR 814.01
 2
 SR 814.20
 3
-Fassung des zweiten Teiles gemäss Ziff. IV 2 der V vom 27. Okt. 1993, in Kraft seit 1.
-Dez. 1993 (AS 1993 3022).
+Fassung des zweiten Teiles gemäss Ziff. IV 2 der V vom 27. Okt. 1993, in Kraft seit
+1. Dez. 1993 (AS 1993 3022).
 4
-Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999, in
-Kraft seit 1. Nov. 1999 (SR 814.912).
+Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 5
-SR 814.912
+Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
+in Kraft seit 1. Nov. 1999 (SR 814.912).
 6
-SR 742.401
+SR 814.912
 7
-[AS 1983 678. SR 741.272 Art. 7]. Heute: der Durchgangsstrassenverordnung vom 18.
-Dez. 1991 (SR 741.272).
+Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+8
+SR 742.401.6
 
 1
 
@@ -77,21 +71,23 @@ Dez. 1991 (SR 741.272).
 
 Schutz des ökologischen Gleichgewichts
 
-17. April 19858 über die Beförderung gefährlicher Güter auf der Strasse
+d.
+
+Durchgangsstrassen nach der Verordnung vom 6. Juni 19839 über die
+Durchgangsstrassen, auf denen gefährliche Güter nach der Verordnung vom
+17. April 198510 über die Beförderung gefährlicher Güter auf der Strasse
 (SDR) oder den entsprechenden internationalen Übereinkommen transportiert oder umgeschlagen werden;
+
 e.
 
 den Rhein, auf dem gefährliche Güter nach der Verordnung vom 29. April
-19709 über die Beförderung gefährlicher Güter auf dem Rhein (ADNR)
+197011 über die Beförderung gefährlicher Güter auf dem Rhein (ADNR)
 transportiert oder umgeschlagen werden.
 
 3 Die Vollzugsbehörde kann folgende Betriebe oder Verkehrswege im Einzelfall der
 
-Verordnung unterstellen, wenn sie auf Grund ihres Gefahrenpotentials die Bevölkerung oder die Umwelt schwer schädigen könnten:
-a.
-
-Betriebe mit Stoffen, Erzeugnissen oder Sonderabfällen;
-
+Verordnung unterstellen, wenn sie auf Grund ihres Gefahrenpotenzials die Bevölkerung oder die Umwelt schwer schädigen könnten:
+a.12 Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen;
 b.
 
 Betriebe, in denen mit gentechnisch veränderten oder pathogenen Mikroorganismen eine Tätigkeit durchgeführt wird, die nach der Einschliessungsverordnung der Klasse 2 zuzuordnen ist, nach Anhörung der Eidgenössischen Fachkommission für biologische Sicherheit;
@@ -99,13 +95,13 @@ Betriebe, in denen mit gentechnisch veränderten oder pathogenen Mikroorganismen
 c.
 
 Verkehrswege ausserhalb von Betrieben, auf denen gefährliche Güter nach
-Absatz 2 transportiert oder umgeschlagen werden.10
+Absatz 2 transportiert oder umgeschlagen werden.13
 
 4 Diese Verordnung gilt nicht für:
 
 a.
 
-Rohrleitungsanlagen, die dem Bundesgesetz vom 4. Oktober 196311 über
+Rohrleitungsanlagen, die dem Bundesgesetz vom 4. Oktober 196314 über
 Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brennoder Treibstoffe unterstellt sind;
 
 b.
@@ -117,9 +113,44 @@ aufgrund ihrer Strahlung schädigen könnten.
 
 Betriebe oder Verkehrswege, die bei ausserordentlichen Ereignissen die
 Bevölkerung oder die Umwelt auf eine andere Weise als auf Grund ihrer Stoffe,
-Erzeugnisse, Sonderabfälle, gefährlichen Güter oder auf Grund gentechnisch veränderter oder pathogener Mikroorganismen schwer schädigen könnten, sind die Vorschriften von Artikel 10 USG direkt anwendbar.12
+Zubereitungen, Sonderabfälle, gefährlichen Güter oder auf Grund gentechnisch
+veränderter oder pathogener Mikroorganismen schwer schädigen könnten, sind die
+Vorschriften von Artikel 10 USG direkt anwendbar.15
+
+9
+10
+
+11
+12
+
+13
+14
+15
+
+2
+
+[AS 1983 678. SR 741.272 Art. 7]. Heute: die Durchgangsstrassenverordnung vom
+18. Dez. 1991 (SR 741.272).
+[AS 1985 620, 1989 2482, 1994 3006, 1995 4425 Anhang 1 Ziff. II 11 4866,
+1997 422 Ziff. II, 1998 1796 Art. 1 Ziff. 18 und Art. 6, 1999 751 Ziff. II, 2002 419 1183.
+AS 2002 4212 Art. 29 Abs. 1]. Heute: die V vom 29. Nov. 2002 (SR 741.621).
+[AS 1971 1957, 1977 768, 1983 486, 1987 1454, 1990 1356]. Heute: die V vom
+29. Nov. 2001 (SR 747.224.141).
+Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
+in Kraft seit 1. Nov. 1999 (SR 814.912).
+SR 746.1
+Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+
+Störfallverordnung
 
 Art. 2
+
+814.012
 
 Begriffe
 
@@ -128,35 +159,13 @@ Begriffe
 räumlichen und betrieblichen Zusammenhang zueinander stehen (Betriebsareal).
 2 Als Eisenbahnanlagen gelten Bauten und andere ortsfeste Anlagen, die unmittelbar
 
-dem Transport oder dem Umschlag gefährlicher Güter dienen. Dazu gehören insbe8
-9
-
-10
-11
-12
-
-2
-
-SR 741.621
-[AS 1971 1965, 1983 486, 1987 1454, 1990 1356]. Siehe heute die V vom 15. Febr.
-1994
-(ADNR) (SR 747.224.141).
-Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999, in
-Kraft seit 1. Nov. 1999 (SR 814.912).
-SR 746.1
-Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999, in
-Kraft seit 1. Nov. 1999 (SR 814.912).
-
-Störfallverordnung
-
-814.012
-
-sondere die Geleise auf offener Strecke und in den Stationen, die Anschlussgeleise
+dem Transport oder dem Umschlag gefährlicher Güter dienen. Dazu gehören insbesondere die Geleise auf offener Strecke und in den Stationen, die Anschlussgeleise
 ausserhalb eines Betriebsareals sowie die Umschlagplätze; nicht dazu gehören insbesondere die Lagerhäuser.
-3 Als Gefahrenpotential gilt die Gesamtheit der Einwirkungen, die infolge der Men-
+3 Als
 
-gen und Eigenschaften der Stoffe, Erzeugnisse, Sonderabfälle, Mikroorganismen
-oder gefährlichen Güter entstehen können.
+Gefahrenpotenzial gilt die Gesamtheit der Einwirkungen, die infolge der
+Mengen und Eigenschaften der Stoffe, Zubereitungen, Sonderabfälle, Mikroorganismen oder gefährlichen Güter entstehen können.16
+
 4 Als Störfall gilt ein ausserordentliches Ereignis in einem Betrieb oder auf einem
 
 Verkehrsweg, bei dem erhebliche Einwirkungen auftreten:
@@ -196,6 +205,19 @@ Besondere Sicherheitsmassnahmen für Betriebe
 
 Muss der Inhaber aufgrund der Art des Betriebs sowie dessen Gefahrenpotentials
 und dessen Umgebung offensichtlich erwarten, dass er eine Risikoermittlung durchführen muss oder steht dies nach Artikel 6 fest, so muss er neben den allgemeinen
+
+16
+
+Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+
+3
+
+814.012
+
+Schutz des ökologischen Gleichgewichts
+
 Sicherheitsmassnahmen auch die im Anhang 3 festgelegten besonderen Sicherheitsmassnahmen treffen.
 Art. 5
 
@@ -209,19 +231,10 @@ a.
 eine knappe Beschreibung des Betriebs mit Übersichtsplan und Angaben zur
 Umgebung;
 
-3
-
-814.012
-
-b.
-
-Schutz des ökologischen Gleichgewichts
-
-eine Liste der Höchstmengen der im Betrieb vorhandenen Stoffe, Erzeugnisse oder Sonderabfälle, welche nach Anhang 1.1 die Mengenschwellen
-überschreiten sowie die anwendbaren Mengenschwellen;
-
-c.13 die Risikobewertung nach Artikel 8 der Einschliessungsverordnung vom 25.
-August 199914;
+b.17 eine Liste der Höchstmengen der im Betrieb vorhandenen Stoffe, Zubereitungen oder Sonderabfälle, welche nach Anhang 1.1 die Mengenschwellen
+überschreiten, sowie die anwendbaren Mengenschwellen;
+c.18 die Risikobewertung nach Artikel 8 der Einschliessungsverordnung vom
+25. August 199919;
 d.
 
 die Grundlagen allfälliger Sach- und Betriebshaftpflichtversicherungsverträge;
@@ -244,7 +257,8 @@ Verkehrswegs mit Übersichtsplan und Angaben zur Umgebung;
 
 b.
 
-Angaben über das Verkehrsaufkommen, die Verkehrsstruktur und das Unfallgeschehen auf dem Verkehrsweg;
+Angaben über das Verkehrsaufkommen, die Verkehrsstruktur und das
+Unfallgeschehen auf dem Verkehrsweg;
 
 c.
 
@@ -255,14 +269,33 @@ d.
 eine Einschätzung der Wahrscheinlichkeit eines Störfalls mit schweren
 Schädigungen der Bevölkerung oder der Umwelt.
 
-3 Der Inhaber muss den Kurzbericht ergänzen, wenn sich die Verhältnisse wesentlich geändert haben oder relevante neue Erkenntnisse vorliegen.
+3 Der Inhaber muss den Kurzbericht ergänzen, wenn sich die Verhältnisse wesent-
 
+lich geändert haben oder relevante neue Erkenntnisse vorliegen.
 Art. 6
 
 Beurteilung des Kurzberichts, Risikoermittlung
 
 1 Die Vollzugsbehörde prüft, ob der Kurzbericht vollständig und richtig ist.
 2 Insbesondere prüft sie:
+
+17
+
+18
+19
+
+4
+
+Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
+in Kraft seit 1. Nov. 1999 (SR 814.912).
+SR 814.912
+
+Störfallverordnung
+
+814.012
 
 a.
 
@@ -275,12 +308,6 @@ bei Verkehrswegen, ob die Einschätzung der Wahrscheinlichkeit eines Störfalls 
 3 Sie beurteilt, nach einer allfälligen Besichtigung vor Ort, ob die Annahme zulässig
 
 ist, dass:
-
-13
-14
-
-4
-
 a.
 
 bei Betrieben schwere Schädigungen für die Bevölkerung oder die Umwelt
@@ -290,17 +317,9 @@ b.
 
 bei Verkehrswegen die Wahrscheinlichkeit, mit der ein Störfall mit schweren Schädigungen eintritt, hinreichend klein ist.
 
-Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999, in
-Kraft seit 1. Nov. 1999 (SR 814.912).
-SR 814.912
+4 Ist diese Annahme nicht zulässig, so verfügt sie, dass der Inhaber eine Risiko-
 
-Störfallverordnung
-
-814.012
-
-4 Ist diese Annahme nicht zulässig, so verfügt sie, dass der Inhaber eine Risikoer-
-
-mittlung nach Anhang 4 erstellen muss.
+ermittlung nach Anhang 4 erstellen muss.
 Art. 7
 
 Beurteilung der Risikoermittlung
@@ -327,9 +346,10 @@ Art. 8
 
 Zusätzliche Sicherheitsmassnahmen
 
-1 Ist das Risiko nicht tragbar, so ordnet die Vollzugsbehörde die erforderlichen zu-
+1 Ist das Risiko nicht tragbar, so ordnet die Vollzugsbehörde die erforderlichen
 
-sätzlichen Massnahmen an. Zu diesen gehören nötigenfalls auch Betriebs- und Verkehrsbeschränkungen sowie Betriebs- und Verkehrsverbote.
+zusätzlichen Massnahmen an. Zu diesen gehören nötigenfalls auch Betriebs- und
+Verkehrsbeschränkungen sowie Betriebs- und Verkehrsverbote.
 2 Bei Massnahmen, die in die Zuständigkeit eines anderen Gemeinwesens fallen,
 
 stellt die Vollzugsbehörde der zuständigen Behörde die entsprechenden Anträge.
@@ -340,49 +360,42 @@ Information über die Kontrollergebnisse
 
 Die Vollzugsbehörde gibt auf Anfrage die Zusammenfassung der Risikoermittlung
 nach Anhang 4 und den Kontrollbericht bekannt. Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
-Art. 10
-
-Angaben zum Transport gefährlicher Güter
-
-Inhaber von Eisenbahnanlagen, auf denen gefährliche Güter nach RSD15
-transportiert werden, muss zu den durchgeführten Transporten alle zur Ermittlung
-und Beurteilung des Risikos erforderlichen Angaben wie Zeitpunkt, Klassierung und
-Masse sowie Abgangs- und Bestimmungsort periodisch erheben und der Vollzugsbehörde in aufbereiteter Form mitteilen.
-1 Der
-
-2 Der Transportunternehmer, der gefährliche Güter nach SDR16 transportiert, muss
-der Vollzugsbehörde des Kantons, in dem er seinen Wohnsitz oder seine Geschäftsniederlassung hat, mitteilen:
-
-a.
-
-15
-16
-
-seinen Namen und seine Adresse;
-
-SR 742.401
-SR 741.621
 
 5
 
 814.012
-
-b.
+Art. 10
 
 Schutz des ökologischen Gleichgewichts
+
+Angaben zum Transport gefährlicher Güter
+
+1 Der
+
+Inhaber von Eisenbahnanlagen, auf denen gefährliche Güter nach RSD20
+transportiert werden, muss zu den durchgeführten Transporten alle zur Ermittlung
+und Beurteilung des Risikos erforderlichen Angaben wie Zeitpunkt, Klassierung und
+Masse sowie Abgangs- und Bestimmungsort periodisch erheben und der Vollzugsbehörde in aufbereiteter Form mitteilen.21
+
+2 Der Transportunternehmer, der gefährliche Güter nach SDR22 transportiert, muss
+
+der Vollzugsbehörde des Kantons, in dem er seinen Wohnsitz oder seine Geschäftsniederlassung hat, mitteilen:
+a.
+
+seinen Namen und seine Adresse;
+
+b.
 
 auf Ersuchen alle weiteren zur Ermittlung und Beurteilung des Risikos erforderlichen Angaben zu den durchgeführten Transporten wie Zeitpunkt, Klassierung und Masse sowie Abgangs- und Bestimmungsort.
 
 3 Bei
 
 den Dienststellen des Eidgenössischen Departementes für Verteidigung,
-Bevölkerungsschutz und Sport17, die gefährliche Güter nach SDR oder nach der
-Verordnung vom 1. Juni 198318 über den militärischen Strassenverkehr
-transportieren, sorgt die Direktion der Eidgenössischen Militärverwaltung auf
-Ersuchen des Bundesamtes für Umwelt, Wald und Landschaft (Bundesamt) für die
-Erhebung der Angaben nach Absatz 2.
-
-4 Der Transportunternehmer, der gefährliche Güter nach ADNR19 transportiert, muss
+Bevölkerungsschutz und Sport23, die gefährliche Güter nach SDR oder nach der
+Verordnung vom 1. Juni 198324 über den militärischen Strassenverkehr transportieren, sorgt die Direktion der Eidgenössischen Militärverwaltung auf Ersuchen des
+Bundesamtes für Umwelt, Wald und Landschaft (Bundesamt) für die Erhebung der
+Angaben nach Absatz 2.
+4 Der Transportunternehmer, der gefährliche Güter nach ADNR25 transportiert, muss
 der Vollzugsbehörde mitteilen:
 
 a.
@@ -396,6 +409,32 @@ auf Ersuchen alle weiteren zur Ermittlung und Beurteilung des Risikos erforderli
 3. Abschnitt: Bewältigung von Störfällen
 Art. 11
 1 Der Inhaber muss alle Anstrengungen unternehmen, um Störfälle zu bewältigen.
+
+20
+21
+
+22
+23
+24
+25
+
+6
+
+SR 742.401.6
+Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+SR 741.621
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+[AS 1983 627, 1985 890, 1986 22, 1991 95, 1992 1737. AS 1994 2211 Art. 63 Ziff. 1]
+Siehe heute die V vom 11. Febr. 2004 (SR 510.710).
+[AS 1971 1957, 1977 768, 1983 486, 1987 1454, 1990 1356]. Heute: die V vom
+29. Nov. 2001 (SR 747.224.141).
+
+Störfallverordnung
+
+814.012
+
 2 Er muss insbesondere:
 
 a.
@@ -431,21 +470,6 @@ eine Auswertung des Störfalls.
 behörde ein begründetes Gesuch um Fristverlängerung und einen Zwischenbericht
 über den Stand der Abklärungen einreichen.
 
-17
-18
-19
-
-6
-
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-[AS 1983 627, 1985 890, 1986 22, 1991 95, 1992 1737. AS 1994 2211 Art. 63 Ziff. 1]
-Siehe heute die V vom 17. Aug. 1994 (SR 510.710).
-SR 747.224.141
-
-Störfallverordnung
-
-814.012
-
 4. Abschnitt: Aufgaben der Kantone
 Art. 12
 
@@ -463,11 +487,9 @@ Art. 13
 
 Information und Alarmierung
 
-1 Die Kantone sorgen
+1 Die Kantone sorgen dafür, dass die betroffene Bevölkerung bei einem Störfall
 
-dafür, dass die betroffene Bevölkerung bei einem Störfall
 rechtzeitig informiert und gegebenenfalls alarmiert wird sowie Verhaltensanweisungen erhält.
-
 2 Sie sorgen zudem dafür, dass die Nachbarkantone und die Nachbarstaaten recht-
 
 zeitig informiert und gegebenenfalls alarmiert werden, wenn Störfälle erhebliche
@@ -483,7 +505,13 @@ Koordination der Betriebskontrollen
 
 Die Kantone koordinieren soweit möglich die Betriebskontrollen, die sie aufgrund
 dieses und anderer Erlasse durchführen müssen.
+
+7
+
+814.012
 Art. 16
+
+Schutz des ökologischen Gleichgewichts
 
 Information des Bundesamtes
 
@@ -491,7 +519,9 @@ Information des Bundesamtes
 
 die auf ihrem Gebiet vorhandenen Gefahrenpotentiale und Risiken (Risikokataster)
 sowie über die getroffenen Massnahmen.
-2 Zu diesem Zweck stellen ihnen die zuständigen Stellen des Bundes und der Kantone auf Anfrage die erforderlichen Angaben zur Verfügung.
+2 Zu diesem Zweck stellen ihnen die zuständigen Stellen des Bundes und der Kan-
+
+tone auf Anfrage die erforderlichen Angaben zur Verfügung.
 3 Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
 
 5. Abschnitt: Aufgaben des Bundes
@@ -502,16 +532,10 @@ Datensammlung des Bundesamtes
 1 Die zuständigen Stellen des Bundes und der Kantone teilen dem Bundesamt auf
 
 Anfrage die Angaben mit, die sie in Anwendung dieser Verordnung erhoben haben.
-
-7
-
-814.012
-
-Schutz des ökologischen Gleichgewichts
-
 2 Das Bundesamt sorgt für die Verarbeitung der Angaben und stellt sie den zustän-
 
-digen Stellen zur Verfügung, soweit dies für die Anwendung dieser Verordnung erforderlich ist.
+digen Stellen zur Verfügung, soweit dies für die Anwendung dieser Verordnung
+erforderlich ist.
 3 Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
 
 Art. 18
@@ -534,57 +558,74 @@ Information
 
 Bei Störfällen, die erhebliche Einwirkungen über die Landesgrenze hinaus haben
 können, informieren die zuständigen Stellen des Bundes die interessierten schweizerischen Vertretungen im Ausland und die betroffenen ausländischen Behörden.
+
+8
+
+Störfallverordnung
+
 Art. 21
+
+814.012
 
 Fachkommissionen
 
-1 Das Eidgenössische Departement des Innern kann zur Beratung des Bundesamtes
+1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-Fachkommissionen einsetzen, in welchen die interessierten Kreise angemessen vertreten sind.
+tion26 kann zur Beratung des Bundesamtes Fachkommissionen einsetzen, in welchen
+die interessierten Kreise angemessen vertreten sind.
 2 Beratungsstelle für Betriebe, in denen eine Tätigkeit mit gentechnisch veränderten
 
-oder pathogenen Mikroorganismen durchgeführt wird, ist die Eidgenössische Fachkommission für biologische Sicherheit.20
+oder pathogenen Mikroorganismen durchgeführt wird, ist die Eidgenössische Fachkommission für biologische Sicherheit.27
 Art. 22
 
 Richtlinien
 
-Das Bundesamt veröffentlicht bei Bedarf Richtlinien, welche die wesentlichen Bestimmungen der Verordnung erläutern; dazu gehören insbesondere die Bestimmungen über den Geltungsbereich, die Sicherheitsmassnahmen, die Erstellung des Kurzberichts und der Risikoermittlung sowie deren Prüfung und Beurteilung.
-
-20
-
-8
-
-Eingefügt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999, in
-Kraft seit 1. Nov. 1999 (SR 814.912).
-
-Störfallverordnung
-
-814.012
+Das Bundesamt veröffentlicht bei Bedarf Richtlinien, welche die wesentlichen
+Bestimmungen der Verordnung erläutern; dazu gehören insbesondere die Bestimmungen über den Geltungsbereich, die Sicherheitsmassnahmen, die Erstellung des
+Kurzberichts und der Risikoermittlung sowie deren Prüfung und Beurteilung.
 
 6. Abschnitt: Schlussbestimmungen
-Art. 2321
+Art. 2328
 
 Vollzug
 
 1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
 
 Bund überträgt.
-2
+2 Wenden
 
-Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche
-Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen,
-so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des
-Bundesamtes und der Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche
-Geheimhaltungspflichten bleiben vorbehalten.
+Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so
+vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes
+und der Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten bleiben vorbehalten.
 Art. 24
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 19. Dezember 198322 über die Verhütung von Unfällen und
+1. Die Verordnung vom 19. Dezember 198329 über die Verhütung von Unfällen und
 Berufskrankheiten wird wie folgt geändert:
 Art. 101 Abs. 2 Bst. e
 ...
-2. Die Rohrleitungsverordnung vom 11. September 196823 wird wie folgt geändert:
+
+26
+27
+28
+29
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Eingefügt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
+in Kraft seit 1. Nov. 1999 (SR 814.912).
+Fassung gemäss Ziff. II 8 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+SR 832.30. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+
+9
+
+814.012
+
+Schutz des ökologischen Gleichgewichts
+
+2. Die Rohrleitungsverordnung vom 11. September 196830 wird wie folgt geändert:
 Art. 14 Ziff. 16
 ...
 Art. 26 Abs. 1 Ziff. 9 und Abs. 3
@@ -595,36 +636,18 @@ Art. 25
 
 1 Der Inhaber muss der Vollzugsbehörde den Kurzbericht (Art. 5) einreichen:
 
-21
-22
-23
-24
-
 a.
 
 für Betriebe bis 1. April 1993;
 
 b.
 
-für Eisenbahnanlagen, die dem inländischen und internationalen Durchgangsverkehr dienen wie Hauptbahnen nach Artikel 2 des Eisenbahngesetzes
-vom 20. Dezember 195724 bis 1. April 1993; für die übrigen Eisenbahnanlagen bis 1. April 1994;
-
-Fassung gemäss Ziff. II 8 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 832.30. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 746.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 742.101
-
-9
-
-814.012
-
-Schutz des ökologischen Gleichgewichts
+für Eisenbahnanlagen, die dem inländischen und internationalen Durchgangsverkehr dienen wie Hauptbahnen nach Artikel 2 des Eisenbahngesetzes vom 20. Dezember 195731 bis 1. April 1993; für die übrigen Eisenbahnanlagen bis 1. April 1994;
 
 c.
 
 für Europastrassen, Autobahnen und Autostrassen nach der Verordnung vom
-6. Juni 198325 über die Durchgangsstrassen bis 1. April 1993; für die übrigen Durchgangsstrassen bis 1. April 1994;
+6. Juni 198332 über die Durchgangsstrassen bis 1. April 1993; für die übrigen Durchgangsstrassen bis 1. April 1994;
 
 d.
 
@@ -632,7 +655,8 @@ für den Rhein bis 1. April 1993.
 
 2 Die Angaben nach Artikel 10 Absatz 1 sind der Vollzugsbehörde erstmals für das
 
-Jahr 1991 mitzuteilen; die Angaben nach Artikel 10 Absatz 2 Buchstabe a und Absatz 4 Buchstabe a sind der Vollzugsbehörde bis 1. Oktober 1991 mitzuteilen.
+Jahr 1991 mitzuteilen; die Angaben nach Artikel 10 Absatz 2 Buchstabe a und
+Absatz 4 Buchstabe a sind der Vollzugsbehörde bis 1. Oktober 1991 mitzuteilen.
 3 Die Vollzugsbehörde befreit die Auskunftspflichtigen von ihren Pflichten nach den
 
 Absätzen 1 und 2, wenn sie bereits über entsprechende Angaben verfügt.
@@ -642,77 +666,53 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1991 in Kraft.
 
-25
+30
+31
+32
 
 10
 
+[AS 1968 1120, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 Art. 24
+Ziff. 2, 1993 879 Anhang 3 Ziff. 15 2609, 1996 2418. AS 2000 746 Art. 37]
+SR 742.101
 Heute: der Durchgangsstrassenverordnung vom 18. Dez. 1991 (SR 741.272).
 
 Störfallverordnung
 
 814.012
-
 Anhang 1
 
 Geltungsbereich und Kurzbericht
-Anhang 1.1
+Anhang 1.133
 (Art. 1 und 5)
 
-Mengenschwellen für Stoffe, Erzeugnisse oder Sonderabfälle
+Mengenschwellen für Stoffe, Zubereitungen oder Sonderabfälle
 1
 
-Begriffe
-
-1 Stoffe sind:
-
-a.
-
-Grundstoffe (Rohstoffe und andere unveränderte Naturstoffe, chemisch einheitliche Stoffe), die aufgrund ihrer chemischen Eigenschaften direkt oder
-indirekt eine biologische Wirkung hervorrufen, oder
-
-b.
-
-einfache Stoffgemische, die nicht im Hinblick auf bestimmte Verwendungen
-zusammengesetzt worden sind und die aufgrund ihrer chemischen Eigenschaften direkt oder indirekt eine biologische Wirkung hervorrufen.
-
-2 Erzeugnisse sind:
+...
 
 2
 21
 
-a.
-
-Stoffe oder Stoffgemische, die im Hinblick auf bestimmte Verwendungen
-verändert oder zusammengesetzt worden sind;
-
-b.
-
-Stoffe, die unter einem Phantasienamen, das heisst nicht unter ihrem chemischen Namen oder ihrer handelsüblichen Bezeichnung, abgegeben werden.
-
 Ermittlung der Mengenschwellen
-Stoffe oder Erzeugnisse
+Stoffe oder Zubereitungen
 
-1 Für Stoffe oder Erzeugnisse, die in der Tabelle von Ziffer 3 aufgeführt sind, gelten
+1 Für Stoffe oder Zubereitungen, die in der Tabelle von Ziffer 3 aufgeführt sind, gel-
 
-die dort festgelegten Mengenschwellen.
-2 Für die übrigen Stoffe oder Erzeugnisse ermittelt der Inhaber die Mengenschwelle
+ten die dort festgelegten Mengenschwellen.
+2 Für
 
-nach den in Ziffer 4 festgelegten Kriterien.
+die übrigen Stoffe oder Zubereitungen ermittelt der Inhaber die Mengenschwelle nach den in Ziffer 4 festgelegten Kriterien.
+
 3 Die Kriterien sind in drei Bereiche zusammengefasst (Ziff. 41: Giftigkeit; Ziff. 42:
 
-Brand- und Explosionseigenschaften; Ziff. 43: Ökotoxizität). Innerhalb eines Bereichs darf nur eine Mengenschwelle ermittelt werden, wobei in der Reihenfolge der
-Kriterien (Buchstaben) vorgegangen werden muss. Ist in einem Bereich die Mengenschwelle bestimmt, so muss zum nächsten Bereich übergegangen werden. Massgebend ist die tiefste der so ermittelten Mengenschwellen.
+Brand- und Explosionseigenschaften; Ziff. 43: Ökotoxizität). Innerhalb eines Bereichs
+darf nur eine Mengenschwelle ermittelt werden, wobei in der Reihenfolge der Kriterien (Buchstaben) vorgegangen werden muss. Ist in einem Bereich die Mengenschwelle bestimmt, so muss zum nächsten Bereich übergegangen werden. Massgebend ist die tiefste der so ermittelten Mengenschwellen.
 4 Die Mengenschwelle für ein Kriterium oder für einen Bereich muss nicht ermittelt
 
 werden, wenn der Inhaber glaubhaft darlegen kann, dass die Daten nur mit unverhältnismässigem Aufwand beschafft werden können.
 
-11
-
-814.012
-
 22
-
-Schutz des ökologischen Gleichgewichts
 
 Sonderabfälle
 
@@ -721,16 +721,35 @@ Sonderabfälle
 festgelegten Mengenschwellen.
 2 Der in der Tabelle verwendete Code entspricht dem Kategorien-Code nach Anhang
 
-3 der Verordnung vom 12. November 198626 über den Verkehr mit Sonderabfällen
+3 der Verordnung vom 12. November 198634 über den Verkehr mit Sonderabfällen
+
+33
+
+34
+
+Bereinigt gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+SR 814.610
+
+11
+
+814.012
 
 3
 
-Stoffe und Erzeugnisse mit festgelegten Mengenschwellen
-(Ausnahmeliste)
+Schutz des ökologischen Gleichgewichts
+
+Stoffe und Zubereitungen mit festgelegten
+Mengenschwellen (Ausnahmeliste)
 
 Nr.
 
 Stoffbezeichnung
+
+CAS Nr.1
+
+MS (kg)2
 
 1
 2
@@ -747,341 +766,164 @@ Stoffbezeichnung
 13
 14
 15
+
+74-86-2
+
+5 000
+1
+100
+1 000
+1
+200 000
+1
+200
+1
+1
+1
+500 000
+1
+200 000
+10
+
+22
+23
+24
+
+Acetylen
+4-Aminodiphenyl und seine Salze
+Arsen(III)oxid, Arsen(III)säure und ihre Salze
+Arsen(V)oxid, Arsen(V)säure und/oder ihre Salze
+Benzidin und seine Salze
+Benzin (Normalbenzin, Superbenzin)
+Bis(chlormethyl)ether
+Chlor
+Chlormethyl-methylether
+Dimethylcarbamoylchlorid
+Dimethylnitrosamin
+Heizöl, Dieselöl
+Hexamethylphosphortriamid
+Kerosin
+4,4’’-Methylen-bis (2-chloranilin) und seine Salze,
+pulverförmig
+2-Naphthylamin und seine Salze
+Atemgängige pulverförmige Nickelverbindungen
+(Nickelmonoxid, Nickeldioxide, Nickelsulfide,
+Trinickelsulfid, Dinickeltrioxid)
+4-Nitrodiphenyl
+Methylisocyanat
+Polychlordibenzofurane, in TCDD-Äquivalenten
+berechnet
+Polychlordibenzodioxine (einschliesslich TCDD),
+in TCDD-Äquivalenten berechnet
+1,3-Propansulton
+Schwefeldichlorid
+Wasserstoff
+
+1
+2
+
+Identifikationsnummer eines Stoffes im Chemical Abstract System
+MS(kg) = Mengenschwelle in kg
+
 16
 17
 18
 19
 20
 21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-
-Acetylen
-4-Amino-diphenyl
-Amiton
-Arsenwasserstoff (Arsin)
-Azinphos-ethyl
-Benzidin
-Benzidinsalze
-Benzin (Normalbenzin, Superbenzin)
-Beryllium (Pulver und/oder Verbindungen)
-Bis(2-chlorethyl)-(sulfid)
-Bis(chlormethyl)ether
-Carbophenothion
-Chlorphenvinphos
-N-Chlorformyl-morpholin
-Chlormethyl-methylether
-Cyanphosphorsäuredimethylamid
-Dialiphos
-0,0-Diethyl-S-(ethylthiomethyl)-thiophosphat
-N,N-Dimethylcarbamoylchlorid
-N,N-Dimethylnitrosamin
-EPN
-Ethion
-4-Fluorbuttersäure
-4-Fluorbuttersäure: Salze, Ester, Amide
-4-Fluorcrotonsäure
-4-Fluorcrotonsäure: Salze, Ester, Amide
-Fluoressigsäure
-Fluoressigsäure: Salze, Ester, Amide
-4-Fluor-2-hydroxybuttersäure
-4-Fluor-2-hydroxybuttersäure: Salze, Ester,
-Amide
-
-26
-27
-28
 
 12
 
-CAS Nr.27
+542-88-1
+7782-50-5
+107-30-2
+79-44-7
+62-75-9
+680-31-9
 
-MS (kg)28
-
-74-86-2
-92-67-1
-78-53-5
-7784-42-1
-2642-71-9
-92-87-5
-
-5 000
-1
-1
-10
-100
-1
-1
-200 000
-10
-1
-1
-100
-100
-1
 1
 1 000
-100
-100
-
-505-60-2
-542-88-1
-786-19-6
-470-90-6
-15159-40-7
-107-30-2
-63917-41-9
-10311-84-9
-2600-69-3
-79-44-71
-62-75-9
-2104-64-5
-563-12-2
-462-23-7
-37759-72-1
-144-49-0
-
-SR 814.610
-Identifikationsnummer eins Stoffes im Chemical Abstract System
-MS(kg) = Mengenschwelle in kg
+92-93-3
+624-83-9
 
 1
-100
-100
+150
 1
 1
+
+1120-71-4
+10545-99-0
+1333-74-0
+
 1
-1
-1
-1
-1
-1
+1 000
+5 000
 
 814.012
 
 Störfallverordnung
 
-Nr.
-
-Stoffbezeichnung
-
-CAS Nr.29
-
-MS (kg)30
-
-31
-32
-33
-34
-35
-36
-37
-38
-
-Formaldehyd
-Heizöl
-Hexamethylphosphorsäuretriamid
-Hydroxyacetonitril
-Isodrin
-Juglon
-Kerosin
-Kobaltmetall, Oxide, Karbonate, Sulfide, als
-Pulver
-4,4-Methylen-bis-(2-chloranilin)
-2-Naphthylamin
-Nickelmetall, Oxide, Karbonate, Sulfide, als
-Pulver
-Nickeltetracarbonyl
-Phosazetim
-Phosphamidon
-1,3-Propansulton
-1-Propen-2-chlor-l,3-diol-diacetat
-Sauerstoffdifluorid
-Selenhexafluorid
-Selenwasserstoff
-2,3,7,8-Tetrachlordibenzo-p-dioxin(TCDD)
-Tetramethylendisulfotetramin
-Thionazin
-Tricyclohexylstannyl-lH-1,2,4-triazol
-Triethylenmelamin
-Warfarin
-Wasserstoff
-
-50-00-0
-
-5 000
-500 000
-l
-100
-100
-100
-200 000
-1 000
-
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-
-29
-30
-
-680-31-9
-107-16-4
-465-73-6
-481-39-0
-
-101-14-4
-91-59-8
-
-10
-1
-1 000
-
-13463-39-3
-4104-14-7
-13171-21-6
-1120-71-4
-10118-72-6
-7783-41-7
-7783-79-1
-7783-07-5
-1746-01-6
-80-12-6
-297-97-2
-41083-11-8
-51-18-3
-81-81-2
-1333-74-0
-
-10
-100
-100
-1
-10
-10
-10
-10
-1
-1
-100
-100
-10
-100
-5 000
-
-Identifikationsnummer eins Stoffes im Chemical Abstract System
-MS(kg) = Mengenschwelle in kg
-
-13
-
-814.012
-
 4
 41
-
-Schutz des ökologischen Gleichgewichts
 
 Kriterien zur Ermittlung der Mengenschwellen
 Giftigkeit
 
 Kriterien
 
-a. Giftklasse
-b. EG-Klassierung
-– akut
-– spezielle Wirkungen
-– ätzend/
-reizend
-c. akute Toxizität
-– oral (mg/kg)
-– dermal (mg/kg)
-– inhalativ
-(mg/l 4 h)
-d. SDR2-Klassierung
-– Kl. 8
-– Kl. 6.1
-1
-2
-3
-
-14
-
 Werte für Kriterien
 MS1 = 200 kg
 
-MS1 = 2000 kg
+a. EU-KlassieT+
+rung
+b. akute Toxizität
+– oral(mg/kg) < 25
+– dermal
+(mg/kg)
+< 50
+– inhalativ
+(mg/l 4h)
+< 0,5
+c. SDR2 Klassierung
+– Kl. 8
+– Kl. 6.1
+VG3 I
+1
+2
+3
 
 MS1 = 20 000 kg
 
 MS1 = 200 000 kg
 
-1*/1
+T, C
 
-2
+Xn
 
-3
+Xi
 
-4
-
-T, R23, 24, 25
-
-Xn, R20, 21, 22
-
-T+, R26, 27, 28
-k, t, m, R40, 45,
-46, R47
-C, R34, 35
-≤ 25
-≤ 50
-≤ 0,5
-
-VG3 I
-
-MS = Mengenschwelle
-SR 741.621
-Verpackungsgruppe
-
-Xi, R36, 37, 38,
-R41, 43
 25 bis ≤ 200
+
+200 bis ≤ 2000
+
 50 bis ≤ 400
+
+400 bis ≤ 2000
+
 0,5 bis ≤ 2
+
+2 bis ≤ 20
 
 VG3 I, II
 VG3 II
 
-200 bis ≤ 2000
-400 bis ≤ 2000
-2 bis ≤ 20
 VG3 III
 
 VG3 III
 
-814.012
-
-Störfallverordnung
+MS = Mengenschwelle
+SR 741.621
+Verpackungsgruppe
 
 42
 
@@ -1092,24 +934,19 @@ Kriterien
 Werte für Kriterien
 MS1 = 200 kg
 
-a. Brandgefährlichkeitsgrad nach BVD2
-b. EG-Klassierung
-– leichtentzündliche
-und entzündliche
-Stoffe
-– explosionsgefährliche Stoffe inkl. exgefährliche Peroxide,
-– oxidierende, brandfördernde Stoffe
-– Stoffe, die mit Wasser brennbare Gase
-entwickeln
-– selbstentzündliche
-Stoffe
-c. Flammpunkt ( °C)
-d. SDR3-Klassierung
-– Kl.3
+a. Brandgefährlichkeitsgrad nach SI2
+b. EU-Klassierung
+c. Flammpunkt (oC)
+d. SDR3 Klassierung
+– Kl. 3
 1
 2
 3
 4
+
+MS1 = 2000 kg
+
+MS1 = 2000 kg
 
 MS1 = 20 000 kg
 
@@ -1117,33 +954,33 @@ MS1 = 200 000 kg
 
 E1
 
-E2, AF, HF, F1, F3, F4, O4
+E2, AF, HF, F1,
 F2, O1, O2
-F+, R12, 13 F,
-R11
-
-E, R2, 3
-O, R8/9
-F, R14/15
-F, R17
+F+, F, O, R10
 ≤ 55
 
-> 55
+F3, F4, O3
+
+>55
 
 VG4 I, II
 
 VG4 III
 
-MS1 = 20 000 kg
-
-MS1 = 200 000 kg
+E
 
 MS = Mengenschwelle
-Brand-Verhütungs-Dienst für Industrie und Gewerbe
+Sicherheitsinstitut
 SR 741.621
 Verpackungsgruppe
 
+13
+
+814.012
+
 43
+
+Schutz des ökologischen Gleichgewichts
 
 Ökotoxizität
 
@@ -1152,39 +989,37 @@ Kriterien
 Werte für Kriterien
 MS1 = 200 kg
 
+MS1 = 2000 kg
+
 a. akute Toxizität
 für Daphnien:
 EC502 (mg/l) nach
 einem Tag
+
+≤ 10
+
 b. akute Toxizität für
 Fische3:
 LC504 (mg/l) nach zwei
 bis vier Tagen
+
+≤ 10
+
 1
 2
 3
 4
 
-MS1 = 2000 kg
+MS1 = 20 000 kg
 
-MS1 = 2000 kg
-
-≤ 10
-
-≤ 10
+MS1 = 200 000 kg
 
 MS = Mengenschwelle
-Mittlere effektive Konzentration der Schwimmunfähigkeit für 50% der Daphnien
+Mittlere effektive Konzentration der Schwimmunfähigkeit für 50 % der Daphnien
 Die Bestimmungen der Tierschutzgesetzgebung sind zu beachten
 Mittlere letale Konzentration
 
-15
-
-814.012
-
 5
-
-Schutz des ökologischen Gleichgewichts
 
 Mengenschwellen für Sonderabfälle
 
@@ -1192,6 +1027,9 @@ Code
 
 Beschreibung des Sonderabfalls
 
+MS (kg)35
+
+a. Anorganische Abfälle mit gelösten Metallen
 1010
 1011
 1012
@@ -1200,6 +1038,8 @@ Beschreibung des Sonderabfalls
 1015
 1016
 1020
+
+1052
 
 Saure und chromfreie Abwässer, Bäder, Schlämme
 Säuren, metallfrei oder nur eisenhaltig
@@ -1216,20 +1056,18 @@ Ammoniakalische Kupferbäder
 Cadmiumcyanidhaltige Abwässer, Bäder, Schlämme
 Cadmiumhaltige, cyanidfreie Abwässer, Bäder, Schlämme
 Saure, chromhaltige Abwässer, Bäder, Schlämme
-Reinigungsbäder für Entwicklungsautomaten, mit Dichromat
+Reinigungsbäder für Entwicklungsautomaten,
+mit Dichromat
 Säuren, Chrom VI-haltig
+
+20 000
+200
+
+1060
+
 Säurefreie, chromhaltige Abwässer, Bäder, Schlämme
-Metallhydroxidschlämme mit Chrom VI
-Chromhaltige Gerbereischlämme
-Cyanidhaltige Abwässer, Bäder, Schlämme
-Cyanidhaltige Metallhydroxidschlämme
-Quecksilberhaltige Abwässer, Bäder, Schlämme
-Arsenhaltige Abwässer, Bäder, Schlämme
-Selenhaltige Abwässer, Bäder, Schlämme
 
-MS (kg)31
-
-a. Anorganische Abfälle mit gelösten Metallen
+2 000
 
 1021
 1022
@@ -1238,15 +1076,12 @@ a. Anorganische Abfälle mit gelösten Metallen
 1040
 1050
 1051
-1052
-1060
-1061
-1062
-1070
-1071
-1081
-1082
-1083
+
+35
+
+14
+
+MS(kg) = Mengenschwellen in kg
 
 2 000
 2 000
@@ -1262,9 +1097,33 @@ a. Anorganische Abfälle mit gelösten Metallen
 200
 200
 2 000
-20 000
-200
-2 000
+
+Störfallverordnung
+
+Code
+
+Beschreibung des Sonderabfalls
+
+1061
+1062
+1070
+1071
+1081
+1082
+1083
+
+Metallhydroxidschlämme mit Chrom VI
+Chromhaltige Gerbereischlämme
+Cyanidhaltige Abwässer, Bäder, Schlämme
+Cyanidhaltige Metallhydroxidschlämme
+Quecksilberhaltige Abwässer, Bäder, Schlämme
+Arsenhaltige Abwässer, Bäder, Schlämme
+Selenhaltige Abwässer, Bäder, Schlämme
+
+814.012
+
+MS (kg)35
+
 200
 2 000
 200
@@ -1281,51 +1140,31 @@ b. Lösungsmittel und lösungsmittelhaltige Abfälle
 1221
 1222
 1230
-
-31
-
-16
+1250
+1260
 
 Halogenierte Lösungsmittel (Chlorgehalt > 2%)
 Chlorhaltige, leichtentzündliche Lösungsmittelgemische,
 auch stark verschmutzt
 Chlorhaltige, nicht leichtentzündliche Lösungsmittelgemische, auch stark verschmutzt
 Schwach halogenierte Lösungsmittel (Chlorgehalt ≤ 2%)
-Nicht od. schwach halogenierte Lösungsmittel (Chlorgehalt
-≤ 1%)
+Nicht od. schwach halogenierte Lösungsmittel
+(Chlorgehalt ≤ 1%)
 Chlorfreie Lösungsmittelgemische, auch stark verschmutzt
 Wässrige, mit halogenierten Lösungsmitteln verunreinigte
 Abfälle
-
-MS(kg) = Mengenschwellen in kg
-
-2 000
-2 000
-2 000
-20 000
-20 000
-20 000
-20 000
-
-Störfallverordnung
-
-Code
-
-Beschreibung des Sonderabfalls
-
-1250
-
 Nicht wässrige, halogenierte Destillationsrückstände aus der
 Aufbereitung von Lösungsmitteln
 Nicht wässrige, nicht halogenierte Destillationsrückstände
 aus der Aufbereitung von Lösungsmitteln
 
-1260
-
-814.012
-
-MS (kg)32
-
+2 000
+2 000
+2 000
+20 000
+20 000
+20 000
+20 000
 2000
 20 000
 
@@ -1344,7 +1183,9 @@ c. Flüssige, ölige Abfälle
 1480
 1491
 1510
-1511
+
+36
+37
 
 Ölemulsionen, aus Mineralölen
 Ölemulsionen, nitrithaltig
@@ -1353,16 +1194,15 @@ Chlorierte Schneid- und Bearbeitungsöle
 Hydrauliköle
 Chlorierte Isolieröle
 Nicht chlorierte Isolieröle
-Motoren- und Getriebeöle (weniger als 50 ppm PCB33 enthaltend)
+Motoren- und Getriebeöle (weniger als 50 ppm PCB36
+enthaltend)
 Schmieröle, enthaltend max. 10 ppm PCB, 0,5% Cl und
 1,0% H2 O
 Ölabscheider- und Benzinabscheiderabfälle
 Tankreinigungs- und Ölschlämme
 Mineralölgemische
 Alkalische Entfettungsbäder
-Öle, PCB oder PCT34 haltig (mehr als 50 ppm PCB
-enthaltend)
-PCB- und PCT-haltige Isolieröle (mehr als 50 ppm PCB
+Öle, PCB oder PCT37 haltig (mehr als 50 ppm PCB
 enthaltend)
 
 200 000
@@ -1379,6 +1219,27 @@ enthaltend)
 200 000
 200 000
 200
+
+Polychlorierte Biphenyle
+Polychlorierte Terphenyle
+
+15
+
+814.012
+
+Schutz des ökologischen Gleichgewichts
+
+Code
+
+Beschreibung des Sonderabfalls
+
+1511
+
+PCB- und PCT-haltige Isolieröle (mehr als 50 ppm PCB
+enthaltend)
+
+MS (kg)35
+
 200
 
 d. Mal-, Lack-, Kleb-, Kitt- und Druckabfälle
@@ -1387,26 +1248,25 @@ d. Mal-, Lack-, Kleb-, Kitt- und Druckabfälle
 
 Malerei-, Lack- und Klebstoffabfälle mit organischer Phase
 (mit Lösungsmittel)
-Abfälle von Druckfarben oder von Farbstoffen mit organischer Phase (mit Lösungsmittel)
+Abfälle von Druckfarben oder von Farbstoffen mit
+organischer Phase (mit Lösungsmittel)
 
 20 000
 20 000
 
-e. Abfälle und Schlämme aus der Herstellung, Zubereitung
-und Bearbeitung von Materialien (Metalle, Glas usw.)
+e. Abfälle und Schlämme aus der Herstellung, Zubereitung und Bearbeitung von
+Materialien (Metalle, Glas usw.)
 1711
 1730
 1740
 1741
 
-32
-33
-34
-
 Schlämme, die Chrom, Kobalt, Kupfer, Molybdän, Nickel,
 andere Schwermetalle oder Beryllium enthalten
-Fette, Fettstoffe, Schmiermittel oder Filmbildner anorganischer Herkunft
-Seifen, Fettstoffe, Schmiermittel oder Filmbildner pflanzlicher oder tierischer Herkunft
+Fette, Fettstoffe, Schmiermittel oder Filmbildner
+anorganischer Herkunft
+Seifen, Fettstoffe, Schmiermittel oder Filmbildner
+pflanzlicher oder tierischer Herkunft
 Speiseöl-, Speisefettabfälle, Abfälle aus Fettabscheidern
 
 20 000
@@ -1414,24 +1274,8 @@ Speiseöl-, Speisefettabfälle, Abfälle aus Fettabscheidern
 200 000
 200 000
 
-MS(kg) = Mengenschwellen in kg
-Polychlorierte Biphenyle
-Polychlorierte Terphenyle
-
-17
-
-814.012
-
-Code
-
-Schutz des ökologischen Gleichgewichts
-
-Beschreibung des Sonderabfalls
-
-MS (kg)35
-
-f. Feste anorganische Abfälle von mechanischen oder
-thermischen Bearbeitungen und Behandlungen
+f. Feste anorganische Abfälle von mechanischen oder thermischen Bearbeitungen
+und Behandlungen
 1810
 1830
 1831
@@ -1452,12 +1296,6 @@ Härtereischlamm, nitrithaltig, cyanidfrei
 Nitritbäder
 Brüniersalzabfälle
 
-2031
-2033
-
-Tiegelausbruch und Salzschmelzen, cyanid- oder nitrithaltig
-Leichtmetallkrätze, magnesiumhaltig
-
 2 000
 200
 200
@@ -1469,27 +1307,32 @@ Leichtmetallkrätze, magnesiumhaltig
 2 000
 
 g. Siede-, Schmelz- und Verbrennungsrückstände
+2031
+2033
+
+Tiegelausbruch und Salzschmelzen, cyanid- oder nitrithaltig
+Leichtmetallkrätze, magnesiumhaltig
+
 2 000
 2 000
 
-h. Abfälle von Synthesen und anderen Verfahren der
-organischen Chemie
+h. Abfälle von Synthesen und anderen Verfahren der organischen Chemie
 2230
 2231
 
-Flüssige Destillationsrückstände aus der Synthese organischer Produkte
+Flüssige Destillationsrückstände aus der Synthese
+organischer Produkte
 Feste Destillationsrückstände
-i.
 
+2 000
+2 000
+
+i. Feste anorganische Abfälle von chemischen Behandlungen
 2630
 2650
 2660
 
-2 000
-2 000
-
-Feste anorganische Abfälle von chemischen
-Behandlungen
+16
 
 Feste anorganische Salzrückstände, cyanidhaltig
 Verbrauchte Katalysatoren aus chemischen Prozessen
@@ -1499,6 +1342,16 @@ Schwefelrückstände
 200
 200 000
 
+Störfallverordnung
+
+Code
+
+Beschreibung des Sonderabfalls
+
+814.012
+
+MS (kg)35
+
 k. Abfälle der Abwasserreinigung und der Wasseraufbereitung
 2810
 2811
@@ -1507,9 +1360,6 @@ k. Abfälle der Abwasserreinigung und der Wasseraufbereitung
 2871
 2880
 2890
-35
-
-18
 
 Entwässerte Metallhydroxidschlämme (mit Cyanid oder
 Chrom VI)
@@ -1523,8 +1373,6 @@ Säureteer
 Schlämme der Gaswaschung
 Schlämme der Entkarbonisierung
 
-MS(kg) = Mengenschwellen in kg
-
 200
 20 000
 200
@@ -1533,30 +1381,17 @@ MS(kg) = Mengenschwellen in kg
 20 000
 20 000
 
-814.012
-
-Störfallverordnung
-
-Code
-
-Beschreibung des Sonderabfalls
-
-l.
+l. Verunreinigte Materialien und Geräte
 3061
 3063
 
-MS (kg)36
-
-Verunreinigte Materialien und Geräte
-
-Geräte, die PCB37 enthalten
+Geräte, die PCB38 enthalten
 PCB-haltige Schlämme
 
 200
 200
 
-m. Fehlchargen, Ausschusswaren sowie verbrauchte
-Waren, Geräte und Stoffe
+m. Fehlchargen, Ausschusswaren sowie verbrauchte Waren, Geräte und Stoffe
 3230
 3240
 3241
@@ -1565,15 +1400,13 @@ Waren, Geräte und Stoffe
 3253
 3262
 
-36
-37
+38
 
-Sprengstoffabfälle und Abfälle mit explosiven
-Eigenschaften
+Sprengstoffabfälle und Abfälle mit explosiven Eigenschaften
 Pestizidrückstände
-Pflanzenschutzmittel, einschliesslich Herbizide und
-Wachstumsregulatoren
-Holzschutzmittelreste, sofern Kresole oder Pentachlorphenol enthaltend
+Pflanzenschutzmittel, einschliesslich Herbizide und Wachstumsregulatoren
+Holzschutzmittelreste, sofern Kresole oder
+Pentachlorphenol enthaltend
 Schlämme mit organischen Holzschutzmitteln, das heisst
 mit Kresolen oder Pentachlorphenol
 Schlämme mit anorganischen Holzschutzmitteln
@@ -1587,46 +1420,48 @@ Chemikalienreste unbekannter Zusammensetzung
 2 000
 200
 
-MS(kg) = Mengenschwellen in kg
 Polychlorierte Biphenyle
 
-19
+17
 
 814.012
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 1.238
+Anhang 1.239
 (Art. 1 und 5)
 
-38
+39
 
-20
+18
 
 Aufgehoben durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999
 (SR 814.912).
 
-Störfallverordnung
-
 814.012
+
+Störfallverordnung
 
 Anhang 2
 
 Grundsätze beim Treffen allgemeiner Sicherheitsmassnahmen
-Anhang 2.1
+Anhang 2.140
 (Art. 3)
 
-Betriebe mit Stoffen, Erzeugnissen oder Sonderabfällen
-Der Inhaber eines Betriebs mit Stoffen, Erzeugnissen oder Sonderabfällen muss
+Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
+Der Inhaber eines Betriebs mit Stoffen, Zubereitungen oder Sonderabfällen muss
 beim Treffen der allgemeinen Sicherheitsmassnahmen insbesondere die folgenden
 Grundsätze berücksichtigen; er muss:
+
+40
+
 a.
 
 einen geeigneten Standort auswählen und die erforderlichen Sicherheitsabstände einhalten;
 
 b.
 
-gefährliche Stoffe oder Erzeugnisse soweit möglich durch weniger gefährliche ersetzen oder ihre Mengen beschränken;
+gefährliche Stoffe oder Zubereitungen soweit möglich durch weniger gefährliche ersetzen oder ihre Mengen beschränken;
 
 c.
 
@@ -1634,11 +1469,13 @@ gefährliche Prozesse, Verfahren oder Betriebsabläufe soweit möglich vermeiden
 
 d.
 
-tragende Gebäudeteile so gestalten, dass durch die bei einem Störfall zu erwartenden Beanspruchungen keine weiteren schwerwiegenden Einwirkungen entstehen;
+tragende Gebäudeteile so gestalten, dass durch die bei einem Störfall zu
+erwartenden Beanspruchungen keine weiteren schwerwiegenden Einwirkungen entstehen;
 
 e.
 
-Stoffe, Erzeugnisse oder Sonderabfälle unter Berücksichtigung ihrer Eigenschaften geordnet lagern und in einem Verzeichnis erfassen;
+Stoffe, Zubereitungen oder Sonderabfälle unter Berücksichtigung ihrer
+Eigenschaften geordnet lagern und in einem Verzeichnis erfassen;
 
 f.
 
@@ -1669,7 +1506,20 @@ l.
 die verfügbaren Informationen über risikoreiche Verfahren und Prozesse im
 Betrieb sammeln, auswerten und an das betroffene Personal weitergeben;
 
+Bereinigt gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+
+19
+
+814.012
+
+Schutz des ökologischen Gleichgewichts
+
 m. genügend und geeignetes Personal einsetzen und es im Hinblick auf die Verhinderung, Begrenzung und Bewältigung von Störfällen ausbilden;
+
+20
+
 n.
 
 den Zutritt zum Betrieb regeln;
@@ -1679,22 +1529,18 @@ o.
 die zur Bewältigung von Störfällen erforderlichen Einsatzmittel bereitstellen
 und sich mit den Ereignisdiensten absprechen.
 
-21
+Störfallverordnung
 
 814.012
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 2.239
+Anhang 2.241
 (Art. 3)
+
 Betriebe mit Mikroorganismen
 Der Inhaber eines Betriebs, in dem eine Tätigkeit mit gentechnisch veränderten oder
 pathogenen Mikroorganismen durchgeführt wird, muss:
 
-39
-40
-
-22
+41
+42
 
 a.
 
@@ -1708,7 +1554,7 @@ ersetzen;
 c.
 
 die Sicherheitsmassnahmen nach Anhang 4 der Einschliessungsverordnung
-vom 25. August 199940 ergreifen;
+vom 25. August 199942 ergreifen;
 
 d.
 
@@ -1724,19 +1570,24 @@ f.
 die verfügbaren Informationen über risikoreiche Verfahren und Prozesse im
 Betrieb sammeln, auswerten und an das Personal weiterleiten.
 
-Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999, in
-Kraft seit 1. Nov. 1999 (SR 814.912).
+Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
+in Kraft seit 1. Nov. 1999 (SR 814.912).
 SR 814.912
 
-Störfallverordnung
+21
 
 814.012
+
+Schutz des ökologischen Gleichgewichts
 
 Anhang 2.3
 (Art. 3)
 
 Verkehrswege
 Der Inhaber eines Verkehrswegs muss beim Treffen der allgemeinen Sicherheitsmassnahmen insbesondere die folgenden Grundsätze berücksichtigen; er muss:
+
+22
+
 a.
 
 eine geeignete Linienführung und einen angemessenen Ausbaustandard
@@ -1773,31 +1624,30 @@ h.
 
 zusammen mit den Ereignisdiensten eine Einsatzplanung für Störfälle erarbeiten und auf der Basis dieser Einsatzplanung periodisch Übungen durchführen.
 
-23
-
 814.012
 
-Schutz des ökologischen Gleichgewichts
+Störfallverordnung
 
 Anhang 3
 
 Besondere Sicherheitsmassnahmen
-Anhang 3.1
+Anhang 3.143
 (Art. 4)
 
-Betriebe mit Stoffen, Erzeugnissen oder Sonderabfällen
-Der Inhaber eines Betriebs mit Stoffen, Erzeugnissen oder Sonderabfällen muss:
+Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
+Der Inhaber eines Betriebs mit Stoffen, Zubereitungen oder Sonderabfällen muss:
 
-24
+43
 
 a.
 
-die Menge und die Standorte der im Betrieb vorhandenen Stoffe, Erzeugnisse oder Sonderabfälle, welche nach Anhang 1.1 die Mengenschwellen
-überschreiten, in einem Verzeichnis erfassen, das bei wesentlichen Änderungen sofort und im übrigen wöchentlich fortzuschreiben ist;
+die Menge und die Standorte der im Betrieb vorhandenen Stoffe, Zubereitungen oder Sonderabfälle, welche nach Anhang 1.1 die Mengenschwellen
+überschreiten, in einem Verzeichnis erfassen; dieses ist bei wesentlichen
+Änderungen sofort und im Übrigen wöchentlich fortzuschreiben;
 
 b.
 
-die sicherheitstechnisch relevanten Eigenschaften der Stoffe oder Erzeugnisse nach Buchstaben a schriftlich festhalten;
+die sicherheitstechnisch relevanten Eigenschaften der Stoffe oder Zubereitungen nach Buchstabe a schriftlich festhalten;
 
 c.
 
@@ -1822,22 +1672,31 @@ g.
 
 das Personal über die Ergebnisse der Risikoermittlung informieren.
 
-Störfallverordnung
+Bereinigt gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+
+23
 
 814.012
 
-Anhang 3.241
+Schutz des ökologischen Gleichgewichts
+
+Anhang 3.244
 (Art. 4)
 
 Betriebe mit Mikroorganismen
 Der Inhaber eines Betriebs, in dem eine Tätigkeit mit gentechnisch veränderten oder
 pathogenen Mikroorganismen durchgeführt wird, muss:
 
-41
+44
+
+24
 
 a.
 
-eine Liste der im Betrieb verwendeten Mikroorganismen mit Angabe der Arbeits- und Aufbewahrungsorte führen;
+eine Liste der im Betrieb verwendeten Mikroorganismen mit Angabe der
+Arbeits- und Aufbewahrungsorte führen;
 
 b.
 
@@ -1860,41 +1719,47 @@ das Personal über die Ergebnisse der Risikoermittlung und die Einsatzplanung f�
 f.
 
 die Bevölkerung, die von einem Störfall betroffen sein könnte, periodisch in
-geeigneter Weise über die Einsatzplanung und das Verhalten bei einem
-Störfall informieren.
+geeigneter Weise über die Einsatzplanung und das Verhalten bei einem Störfall informieren.
 
-Bereinigt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999, in
-Kraft seit 1. Nov. 1999 (SR 814.912).
-
-25
+Bereinigt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
+in Kraft seit 1. Nov. 1999 (SR 814.912).
 
 814.012
 
-Schutz des ökologischen Gleichgewichts
+Störfallverordnung
 
 Anhang 4
 
 Risikoermittlung
-Anhang 4.1
+Anhang 4.145
 (Art. 6)
 
-Betriebe mit Stoffen, Erzeugnissen oder Sonderabfällen
+Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
 1
 
 Grundsätze
 
 1 Die Risikoermittlung muss alle Angaben enthalten, welche die Vollzugsbehörde
 
-benötigt, um das vom Betrieb ausgehende Risiko für die Bevölkerung oder die Umwelt gemäss Artikel 7 prüfen und beurteilen zu können. Dazu gehören insbesondere
-alle Angaben, die in den Ziffern 2–5 aufgeführt sind.
+benötigt, um das vom Betrieb ausgehende Risiko für die Bevölkerung oder die
+Umwelt gemäss Artikel 7 prüfen und beurteilen zu können. Dazu gehören insbesondere alle Angaben, die in den Ziffern 2–5 aufgeführt sind.
 2 In begründeten Fällen können einzelne Angaben weggelassen oder durch andere,
+
 gleich gute oder besser geeignete ersetzt werden.
-3 Umfang und Detaillierungsgrad der einzelnen Angaben richten sich nach den jeweiligen Umständen, insbesondere sind die Art des Betriebs, dessen Gefahrenpotential und dessen Umgebung sowie die Sicherheitsmassnahmen zu berücksichtigen.
-4 Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfahrungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind
+3 Umfang
+
+und Detaillierungsgrad der einzelnen Angaben richten sich nach den
+jeweiligen Umständen, insbesondere sind die Art des Betriebs, dessen Gefahrenpotential und dessen Umgebung sowie die Sicherheitsmassnahmen zu berücksichtigen.
+
+4 Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfah-
+
+rungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind
 für die Vollzugsbehörde bereitzuhalten.
 
 2
 21
+
+45
 
 Grunddaten
 Betrieb und Umgebung
@@ -1916,11 +1781,17 @@ Angaben zur Umgebung mit Übersichtsplan,
 
 Einteilung des Betriebs in Untersuchungseinheiten und deren Begründung.
 
+Bereinigt gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+
+25
+
+814.012
+
 22
 
-26
-
-Liste der vorhandenen Stoffe, Erzeugnisse oder
+Liste der vorhandenen Stoffe, Zubereitungen oder
 Sonderabfälle pro Untersuchungseinheit
 –
 
@@ -1938,11 +1809,7 @@ Ortsangabe,
 
 Angaben zu den physikalisch-chemischen Eigenschaften.
 
-Störfallverordnung
-
 23
-
-814.012
 
 Beschreibung der Anlagen pro Untersuchungseinheit
 –
@@ -2002,14 +1869,24 @@ Beschreibung der verwendeten Methoden.
 Gefahrenpotentiale
 –
 
-33
-331
-–
+26
+
+Schutz des ökologischen Gleichgewichts
 
 Übersicht über die wesentlichen Gefahrenpotentiale und deren Charakterisierung.
 
+Störfallverordnung
+
+33
+331
+
+814.012
+
 Wesentliche Störfallszenarien
 Freisetzungsvorgänge
+
+–
+
 mögliche Ursachen,
 
 –
@@ -2034,10 +1911,6 @@ Darstellung der Wirkungen anhand von Ausbreitungsüberlegungen,
 Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der
 Sicherheitsmassnahmen.
 
-27
-
-814.012
-
 333
 
 Folgen für Bevölkerung und Umwelt
@@ -2052,6 +1925,9 @@ oder der Umwelt,
 Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der
 Sicherheitsmassnahmen.
 
+4
+
+Schlussfolgerungen
 –
 
 Darlegung des Risikos pro Untersuchungseinheit unter Berücksichtigung der
@@ -2061,15 +1937,7 @@ Sicherheitsmassnahmen,
 
 Einschätzung des vom gesamten Betrieb ausgehenden Risikos.
 
-4
-
-Schlussfolgerungen
-
 5
-
-28
-
-Schutz des ökologischen Gleichgewichts
 
 Zusammenfassung der Risikoermittlung
 –
@@ -2088,11 +1956,13 @@ Beschreibung der wesentlichen Störfallszenarien,
 
 Einschätzung des vom gesamten Betrieb ausgehenden Risikos.
 
-Störfallverordnung
+27
 
 814.012
 
-Anhang 4.242
+Schutz des ökologischen Gleichgewichts
+
+Anhang 4.246
 (Art. 6)
 
 Betriebe mit Mikroorganismen
@@ -2102,13 +1972,20 @@ Grundsätze
 
 1 Die Risikoermittlung muss alle Angaben enthalten, welche die Vollzugsbehörde
 
-benötigt, um das vom Betrieb ausgehende Risiko für die Bevölkerung oder die Umwelt gemäss Artikel 7 prüfen und beurteilen zu können. Dazu gehören insbesondere
-alle Angaben, die in den Ziffern 2–5 aufgeführt sind.
+benötigt, um das vom Betrieb ausgehende Risiko für die Bevölkerung oder die
+Umwelt gemäss Artikel 7 prüfen und beurteilen zu können. Dazu gehören insbesondere alle Angaben, die in den Ziffern 2–5 aufgeführt sind.
 2 In begründeten Fällen können einzelne Angaben weggelassen oder durch andere,
+
 gleich gute oder besser geeignete ersetzt werden.
-3 Umfang und Detaillierungsgrad der einzelnen Angaben richten sich nach den jeweiligen Umständen, insbesondere sind die Art des Betriebs, dessen Gefahrenpotentials und dessen Umgebung sowie die Sicherheitsmassnahmen zu berücksichtigen.
-Angaben, die mit einem Stern (*) bezeichnet sind, gelten in der Regel nur für Produktionsanlagen.
-4 Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfahrungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind
+3 Umfang
+
+und Detaillierungsgrad der einzelnen Angaben richten sich nach den
+jeweiligen Umständen, insbesondere sind die Art des Betriebs, dessen Gefahrenpotentials und dessen Umgebung sowie die Sicherheitsmassnahmen zu berücksichtigen. Angaben, die mit einem Stern (*) bezeichnet sind, gelten in der Regel nur für
+Produktionsanlagen.
+
+4 Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfah-
+
+rungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind
 für die Vollzugsbehörde bereitzuhalten.
 
 2
@@ -2117,10 +1994,6 @@ für die Vollzugsbehörde bereitzuhalten.
 Grunddaten
 Betrieb und Umgebung
 –
-
-Bezeichnung des Betriebs mit Situationsplan, einschliesslich vorhandener
-Bewilligungen oder Plangenehmigungen,
-
 –
 
 Charakterisierung des Betriebs,
@@ -2138,26 +2011,27 @@ Angaben zur Umgebung mit Übersichtsplan.
 Tätigkeiten mit Mikroorganismen
 –
 
-42
-43
+46
+47
 
-Risikobewertung nach Artikel 8 der Einschliessungsverordnung vom 25.
-August 199943, insbesondere Identität und Eigenschaften der Mikroorganismen sowie Art und Umfang der Tätigkeit:
-a. die verwendeten Ausgangsorganismen oder gegebenenfalls verwendetes
-Empfängervektorsystem,
+28
 
-Bereinigt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999, in
-Kraft seit 1. Nov. 1999 (SR 814.912).
+Bezeichnung des Betriebs mit Situationsplan, einschliesslich vorhandener
+Bewilligungen oder Plangenehmigungen,
+
+Risikobewertung nach Artikel 8 der Einschliessungsverordnung vom
+25. August 199947, insbesondere Identität und Eigenschaften der Mikroorganismen sowie Art und Umfang der Tätigkeit:
+
+Bereinigt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
+in Kraft seit 1. Nov. 1999 (SR 814.912).
 SR 814.912
 
-29
+Störfallverordnung
 
-814.012
-
-Schutz des ökologischen Gleichgewichts
-
+a.
 b.
 
+die verwendeten Ausgangsorganismen oder gegebenenfalls verwendetes Empfängervektorsystem,
 die Herkunft und beabsichtigte Funktion(en) des genetischen Materials,
 das für die Veränderung in Frage kommt,
 
@@ -2173,6 +2047,9 @@ Kulturvolumina,
 
 Art des angestrebten Produkts sowie der Nebenprodukte, die bei der Tätigkeit erzeugt werden oder werden können.
 
+23
+
+Anlagen
 –
 
 Beschreibung der Teile der Anlagen,
@@ -2189,10 +2066,6 @@ Beschreibung der Teile der Anlagen,
 
 Höchstzahl der Personen, die in der Anlage arbeiten, und der Personen, die
 unmittelbar mit den Mikroorganismen arbeiten.
-
-23
-
-Anlagen
 
 24
 
@@ -2215,7 +2088,7 @@ Sicherheitsmassnahmen
 –
 
 Klasse der Tätigkeit nach der Einschliessungsverordnung vom 25. August
-199944
+199948
 
 –
 
@@ -2236,25 +2109,27 @@ Analyse
 Methoden
 –
 
-44
-
-30
-
-Beschreibung der verwendeten Methoden.
-
-SR 814.912
-
-Störfallverordnung
-
-32
+48
 
 814.012
+
+Beschreibung der verwendeten Methoden.
+SR 814.912
+
+29
+
+814.012
+
+32
 
 Gefahrenpotentiale
 –
 
+33
+
 Übersicht über die wesentlichen Gefahrenpotentiale und deren Charakterisierung.
 
+Wesentliche Störfallszenarien
 –
 
 mögliche Ursachen für Störfälle,
@@ -2274,6 +2149,9 @@ oder der Umwelt,
 Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der
 Sicherheitsmassnahmen.
 
+4
+
+Schlussfolgerungen
 –
 
 Darlegung des Risikos unter Berücksichtigung der Sicherheitsmassnahmen,
@@ -2282,6 +2160,13 @@ Darlegung des Risikos unter Berücksichtigung der Sicherheitsmassnahmen,
 
 Einschätzung des vom Betrieb ausgehenden Risikos.
 
+5
+
+30
+
+Schutz des ökologischen Gleichgewichts
+
+Zusammenfassung der Risikoermittlung
 –
 
 Charakterisierung des Betriebs und der wesentlichen Gefahrenpotentiale,
@@ -2298,24 +2183,9 @@ Beschreibung der wesentlichen Störfallszenarien,
 
 Einschätzung des vom Betrieb ausgehenden Risikos.
 
-33
-
-Wesentliche Störfallszenarien
-
-4
-
-Schlussfolgerungen
-
-5
-
-Zusammenfassung der Risikoermittlung
-
-31
+Störfallverordnung
 
 814.012
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 4.3
 (Art. 6)
 
@@ -2331,9 +2201,16 @@ Umwelt gemäss Artikel 7 prüfen und beurteilen zu können. Dazu gehören insbes
 2 In begründeten Fällen können einzelne Angaben weggelassen oder durch andere,
 
 gleich gute oder besser geeignete ersetzt werden.
-3 Umfang und Detaillierungsgrad der einzelnen Angaben richten sich nach den jeweiligen Umständen, insbesondere sind die Besonderheiten, die Lage und die Umgebung des Verkehrswegs, das Verkehrsaufkommen, die Verkehrsstruktur und das
-Unfallgeschehen sowie die Sicherheitsmassnahmen zu berücksichtigen.
-4 Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfahrungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind
+3 Umfang
+
+und Detaillierungsgrad der einzelnen Angaben richten sich nach den
+jeweiligen Umständen, insbesondere sind die Besonderheiten, die Lage und die
+Umgebung des Verkehrswegs, das Verkehrsaufkommen, die Verkehrsstruktur und
+das Unfallgeschehen sowie die Sicherheitsmassnahmen zu berücksichtigen.
+
+4 Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfah-
+
+rungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind
 für die Vollzugsbehörde bereitzuhalten.
 
 2
@@ -2360,8 +2237,6 @@ Angaben zur Umgebung mit Übersichtsplan.
 
 22
 
-32
-
 Verkehrsaufkommen, Verkehrsstruktur
 und Unfallgeschehen
 –
@@ -2376,7 +2251,9 @@ Angaben über Anteil des Transports gefährlicher Güter am gesamten Güterschwe
 
 Angaben über Unfallrate, Unfallschwerpunkte und generelles Unfallgeschehen.
 
-Störfallverordnung
+31
+
+814.012
 
 23
 
@@ -2439,6 +2316,13 @@ oder der Umwelt,
 Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der
 Sicherheitsmassnahmen.
 
+4
+
+32
+
+Schutz des ökologischen Gleichgewichts
+
+Schlussfolgerungen
 –
 
 Darlegung des Risikos unter Berücksichtigung der Sicherheitsmassnahmen,
@@ -2447,6 +2331,13 @@ Darlegung des Risikos unter Berücksichtigung der Sicherheitsmassnahmen,
 
 Einschätzung des vom Verkehrsweg ausgehenden Risikos.
 
+Störfallverordnung
+
+5
+
+814.012
+
+Zusammenfassung der Risikoermittlung
 –
 
 Charakterisierung des Betriebs und der wesentlichen Gefahrenpotentiale,
@@ -2459,17 +2350,7 @@ Beschreibung der Sicherheitsmassnahmen,
 
 Beschreibung der wesentlichen Störfallszenarien,
 
-4
-
-Schlussfolgerungen
-
-5
-
 –
-
-814.012
-
-Zusammenfassung der Risikoermittlung
 
 Einschätzung des vom Verkehrsweg ausgehenden Risikos.
 
