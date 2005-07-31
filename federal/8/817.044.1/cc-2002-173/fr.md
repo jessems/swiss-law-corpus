@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Ordonnance du DFI du 27 mars 2002 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo)"
 short: "OSJo"
 lang: "fr"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20031101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20031101-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité des jouets
 817.044.1
 
 (Ordonnance sur les jouets, OSJo)
-du 27 mars 2002 (Etat le 21 octobre 2003)
+du 27 mars 2002 (Etat le 26 juillet 2005)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 27, al. 3, de l’ordonnance du 1er mars 1995 sur les objets usuels (OUs)1,
@@ -40,9 +40,9 @@ Art. 2
 Principe
 
 Les jouets ne doivent compromettre ni la sécurité ni la santé de l’utilisateur ou de
-tiers lorsqu’ils sont utilisés conformément à l’usage auquel ils sont destinés ou
-qu’ils sont affectés à un usage prévisible. Il y a lieu de tenir compte de la durée de
-leur utilisation et du comportement habituel des enfants.
+tiers lorsqu’ils sont utilisés conformément à l’usage auquel ils sont destinés ou qu’ils
+sont affectés à un usage prévisible. Il y a lieu de tenir compte de la durée de leur
+utilisation et du comportement habituel des enfants.
 
 Chapitre 2
 
@@ -52,14 +52,7 @@ Art. 3
 Exigences essentielles
 Les jouets doivent satisfaire aux exigences essentielles de sécurité visées à l’annexe
 2 et aux prescriptions d’étiquetage visées à l’annexe 3.
-Art. 4
 
-Normes techniques
-
-1 L’Office fédéral de la santé publique (office) publie une liste des normes techni-
-
-ques à observer pour répondre aux exigences essentielles de sécurité. La Feuille fédérale publie le titre de ces normes ainsi que la référence ou l’indication de
-l’organisme auprès duquel le texte peut être obtenu.
 RO 2002 1082
 1
 RS 817.04
@@ -69,12 +62,19 @@ RS 946.51
 1
 
 817.044.1
+Art. 4
 
 Police des denrées alimentaires et de divers objets usuels
 
-2 Dans la mesure du possible, l’office tient compte autant que possible des normes
-harmonisées au niveau international.
+Normes techniques
 
+1 L’Office fédéral de la santé publique (office) publie une liste des normes techni-
+
+ques à observer pour répondre aux exigences essentielles de sécurité. La Feuille fédérale publie le titre de ces normes ainsi que la référence ou l’indication de
+l’organisme auprès duquel le texte peut être obtenu.
+2 Dans la mesure du possible, l’office tient compte autant que possible des normes
+
+harmonisées au niveau international.
 Art. 5
 
 Déclaration de conformité
@@ -83,7 +83,9 @@ Déclaration de conformité
 
 conformité attestant que le jouet satisfait aux exigences essentielles de sécurité et, le
 cas échéant, qu’il a été examiné conformément à la procédure visée à l’art. 7.
-2 Lorsque le jouet tombe sous le coup de plusieurs réglementations exigeant une déclaration de conformité, le fabricant peut présenter une déclaration énumérant les
+2 Lorsque le jouet tombe sous le coup de plusieurs réglementations exigeant une dé-
+
+claration de conformité, le fabricant peut présenter une déclaration énumérant les
 réglementations prises en considération.
 3 A des fins de contrôle, le fabricant tient à disposition les informations suivantes:
 
@@ -101,8 +103,9 @@ c.
 
 une description détaillée du modèle et de sa fabrication.
 
-4 La déclaration de conformité doit être rédigée dans une langue officielle ou en anglais, et comprendre les indications suivantes:
+4 La déclaration de conformité doit être rédigée dans une langue officielle ou en an-
 
+glais, et comprendre les indications suivantes:
 a.
 
 une description du jouet;
@@ -120,6 +123,13 @@ est conservée l’attestation de type.
 
 de la fabrication du jouet. En cas de fabrication en série, le délai court à partir de la
 fabrication du dernier exemplaire.
+
+2
+
+817.044.1
+
+Jouets
+
 Art. 6
 
 Examen selon les normes
@@ -130,9 +140,6 @@ posé satisfaire aux exigences essentielles de sécurité.
 2 Si ces normes ne sont que partiellement ou pas du tout appliquées, le fabricant ou
 
 l’importateur doit pouvoir attester:
-
-2
-
 a.
 
 que le jouet est conforme au modèle examiné selon la procédure visée à
@@ -143,10 +150,6 @@ b.
 qu’un organisme d’évaluation de la conformité a attesté que le modèle en
 question répond aux exigences essentielles de sécurité.
 
-817.044.1
-
-Jouets
-
 Art. 7
 
 Examen de type et attestation de type
@@ -155,8 +158,10 @@ Examen de type et attestation de type
 
 de type est la procédure au terme de laquelle un organisme agréé
 d’évaluation de la conformité atteste que le modèle de jouet est conforme aux exigences essentielles de sécurité visées à l’annexe 2.
-2 L’examen de type doit être demandé par le fabricant à l’organisme agréé. La demande doit comporter:
 
+2 L’examen de type doit être demandé par le fabricant à l’organisme agréé. La de-
+
+mande doit comporter:
 a.
 
 une description du jouet;
@@ -167,9 +172,9 @@ le nom et l’adresse du fabricant ainsi que le lieu de fabrication du jouet;
 
 c.
 
-un descriptif détaillé de la conception et de la fabrication; la demande doit
-en outre être accompagnée d’un nombre suffisant d’exemplaires du jouet
-dont la production est envisagée.
+un descriptif détaillé de la conception et de la fabrication; la demande doit en
+outre être accompagnée d’un nombre suffisant d’exemplaires du jouet dont
+la production est envisagée.
 
 3 L’organisme agréé examine si les documents fournis par le demandeur sont com-
 
@@ -181,10 +186,17 @@ l’art. 4.
 5 Il peut demander des exemplaires supplémentaires du modèle.
 6 Si le modèle répond aux exigences essentielles visées à l’annexe 2, l’organisme
 agréé établit une attestation de type et la notifie au demandeur. L’attestation comporte les conclusions de l’examen, les conditions dont elle est éventuellement assortie et le descriptif ainsi que les plans du jouet examiné.
-7 L’organisme agréé qui refuse de délivrer une attestation de type en informe le demandeur en indiquant les motifs de son refus. Il en informe également l’office et les
+7 L’organisme agréé qui refuse de délivrer une attestation de type en informe le de-
+
+mandeur en indiquant les motifs de son refus. Il en informe également l’office et les
 organes d’exécution compétents.
 
+3
+
+817.044.1
 Art. 8
+
+Police des denrées alimentaires et de divers objets usuels
 
 Organismes d’évaluation de la conformité
 
@@ -208,16 +220,6 @@ habilités à quelque autre titre par le droit suisse.
 aux critères de l’al. 1 doit rendre vraisemblable que les qualifications et les procédures d’évaluation dudit organisme satisfont aux exigences suisses conformément à
 l’art. 18, al. 2, LETC.
 
-3
-
-RS 946.512
-
-3
-
-817.044.1
-
-Police des denrées alimentaires et de divers objets usuels
-
 Chapitre 3
 
 Dispositions finales
@@ -238,10 +240,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2002.
 
+3
 4
 
 4
 
+RS 946.512
 [RO 1995 3427]
 
 817.044.1
@@ -331,8 +335,7 @@ qui sont liés à la conception, à la construction et à l’assemblage du joue
 
 b.
 
-qui sont inhérents à l’utilisation du jouet et que l’on ne peut éviter sans
-modifier les caractéristiques essentielles de celui-ci.
+qui sont inhérents à l’utilisation du jouet et que l’on ne peut éviter sans modifier les caractéristiques essentielles de celui-ci.
 
 2. Le degré du risque lié à l’utilisation d’un jouet doit être en relation avec la capacité des utilisateurs et, le cas échéant, de leurs surveillants, à faire face audit risque.
 C’est particulièrement le cas pour les jouets qui, en vertu de leurs fonctions, dimensions et caractéristiques, sont destinés aux enfants de moins de 36 mois.
@@ -366,15 +369,18 @@ la mesure du possible tout risque de blessure.
 c.
 
 Les jouets destinés aux enfants de moins de 36 mois, de même que leurs
-composants et leurs éléments amovibles, doivent être conçus de manière à ne
-pas pouvoir être avalés ou inhalés.
+composants et leurs éléments amovibles, doivent être conçus de manière à
+ne pas pouvoir être avalés ou inhalés.
 
 d.
 
 Les jouets, leurs parties et les emballages dans lesquels ils sont contenus ne
 doivent présenter aucun risque d’étranglement ou de suffocation.
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 2 oct. 2003 (RO 2003 3733).
+Nouvelle teneur selon le ch. I de l’O du DFI du 2 oct. 2003 (RO 2003 3733). Mise à jour
+selon le ch. II 4 de l'O du DFI du 28 juin 2005 sur l’abrogation et la modification
+d’ordonnances en lien avec l’entrée en vigueur de la loi sur les produits chimiques,
+en vigueur depuis le 1er août 2005 (RO 2005 3389).
 
 Jouets
 
@@ -393,8 +399,7 @@ Les jouets qui constituent un espace clos doivent posséder une sortie pouvant �
 
 g.
 
-Les jouets conférant la mobilité doivent, dans la mesure du possible, comporter un système de freinage sûr et facile à actionner, adapté à l’énergie
-cinétique du jouet. Ce système doit être conçu de façon à pouvoir être facilement utilisé et ne pas présenter de risque d’éjection.
+Les jouets conférant la mobilité doivent, dans la mesure du possible, comporter un système de freinage sûr et facile à actionner, adapté à l’énergie cinétique du jouet. Ce système doit être conçu de façon à pouvoir être facilement utilisé et ne pas présenter de risque d’éjection.
 
 h.
 
@@ -439,7 +444,6 @@ les amorces à percussion conçues spécialement pour des jouets.
 7
 
 817.044.1
-
 d.
 
 Police des denrées alimentaires et de divers objets usuels
@@ -456,6 +460,8 @@ former des mélanges gaz/air inflammables ou explosifs.
 
 8
 
+8
+
 a.
 
 Les jouets doivent être conçus et fabriqués de manière à ne pas présenter de
@@ -467,27 +473,27 @@ b.
 Lors de leur utilisation, les jouets ne doivent pas libérer les substances mentionnées ci-après au-delà des valeurs limites quotidiennes suivantes:
 –
 0,2
-µg antimoine;
+μg antimoine;
 –
 0,1
-µg arsenic;
+μg arsenic;
 – 25,0
-µg baryum;
+μg baryum;
 –
 0,6
-µg cadmium;
+μg cadmium;
 –
 0,3
-µg chrome;
+μg chrome;
 –
 0,7
-µg plomb;
+μg plomb;
 –
 0,5
-µg mercure;
+μg mercure;
 –
 5,0
-µg sélénium.
+μg sélénium.
 
 c.
 
@@ -505,32 +511,32 @@ de benzène libre.
 
 e.
 
-Les jouets ne doivent pas contenir les fibres d’amiante suivantes:
-– crocydolite, CAS7 no 12001-28-4;
-– amosite, CAS no 12172-73-5;
-– anthophyllite, CAS no 77536-67-5;
-– actinolite, CAS no 77536-66-4;
-– trémolite, CAS no 77536-68-6;
-– chrysotile, CAS no 12001-29-5.
-
-CAS = Chemical Abstract System Number
-
-Jouets
-
-817.044.1
+...
 
 f.
 
-Les jouets ne doivent pas contenir de substances ou de préparations dangereuses au sens de l’art. 2, al. 2, de la directive 67/548/CEE du 27 juin 19678
-et de l’art. 3 de la directive 99/45/CE du 31 mai 19999 en quantités risquant
-de nuire à la santé des enfants. L’office peut autoriser l’emploi de plus grandes quantités de ces substances ou de ces préparations lorsqu’elles sont
-indispensables au fonctionnement du jouet. L’autorisation est temporaire et
-est publiée dans la Feuille officielle suisse du commerce.
+Les jouets ne doivent pas contenir de substances ou de préparations dangereuses au sens de l’art. 2, al. 2, de la directive 67/548/CEE du 27 juin 19677
+et de l’art. 3 de la directive 99/45/CE du 31 mai 19998 en quantités risquant
+J.O. L 196 du 16 août 1967, p. 1, modifiée par la Directive 2001/59/CE du
+6 août 2001 (J.O. L 225 du 21 août 2001, p. 1). Le texte de cette directive peut être
+consulté à l’Office fédéral de la santé publique, 3003 Berne, ou commandé auprès de
+l’OFCL, vente des publications fédérales, 3003 Berne, ou auprès du Centre suisse
+d’information pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour.
+J.O. L 200 du 30 juillet 1999, p. 1, modifiée par la Directive 2001/60/CE du 7 août 2001
+(J.O. L 226 du 22 août 2001, p. 5). Le texte de cette directive peut être consulté à l’Office
+fédéral de la santé publique, 3003 Berne, ou commandé auprès de l’OFCL, vente des
+publications fédérales, 3003 Berne, ou auprès du Centre suisse d’information pour les
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthour.
 
+817.044.1
+
+Jouets
+
+de nuire à la santé des enfants. L’office peut autoriser l’emploi de plus grandes quantités de ces substances ou de ces préparations lorsqu’elles sont indispensables au fonctionnement du jouet. L’autorisation est temporaire et est
+publiée dans la Feuille officielle suisse du commerce.
 g.
 
-Les prescriptions de l’ordonnance du 9 juin 1986 sur les substances10 sont
-réservées.
+Les prescriptions de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques9 sont réservées.
 
 4. Propriétés électriques et thermiques
 a.
@@ -552,35 +558,21 @@ directement accessibles ne causent pas de brûlures lors d’un contact.
 
 d.
 
-Pour le reste, les dispositions de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension11 sont applicables.
+Pour le reste, les dispositions de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension10 sont applicables.
 
 5. Hygiène
 Les jouets doivent être conçus et fabriqués de façon à ce que les risques d’infection,
 de maladie et de contamination puissent être évités.
 6. Radioactivité
 Les jouets ne doivent contenir ni éléments ni substances radioactives sous des formes ou dans des proportions susceptibles de nuire à la santé des enfants. Pour le
-reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection12 sont
+reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection11 sont
 applicables.
 
-8
-
 9
-
 10
 11
-12
 
-J.O. L 196 du 16 août 1967, p. 1, modifiée par la Directive 2001/59/CE du
-6 août 2001 (J.O. L 225 du 21 août 2001, p. 1). Le texte de cette directive peut être
-consulté à l’Office fédéral de la santé publique, 3003 Berne, ou commandé auprès de
-l’OFCL, Diffusion des publications, 3003 Berne, ou auprès du Centre suisse
-d’information pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour.
-J.O. L 200 du 30 juillet 1999, p. 1, modifiée par la Directive 2001/60/CE du 7 août 2001
-(J.O. L 226 du 22 août 2001, p. 5). Le texte de cette directive peut être consulté à l’Office
-fédéral de la santé publique, 3003 Berne, ou commandé auprès de l’OFCL, Diffusion des
-publications, 3003 Berne, ou auprès du Centre suisse d’information pour les règles
-techniques (switec), Bürglistrasse 29, 8400 Winterthour.
-RS 814.013
+RS 814.81
 RS 734.26
 RS 814.501
 
@@ -590,7 +582,7 @@ RS 814.501
 
 Police des denrées alimentaires et de divers objets usuels
 
-Annexe 3
+Annexe 312
 (art. 3)
 
 Etiquetage
@@ -633,6 +625,8 @@ langues officielles. Ils peuvent être remplacés par des pictogrammes internati
 
 2. Jouets non destinés aux enfants de moins de 36 mois
 
+12
+
 10
 
 a.
@@ -648,13 +642,17 @@ La mention visée à la let. a doit être complétée par une indication sur les
 dangers motivant cette restriction. Cette indication peut également figurer
 dans le mode d’emploi.
 
-c.
+Mise à jour selon le ch. II 4 de l'O du DFI du 28 juin 2005 sur l’abrogation et la
+modification d’ordonnances en lien avec l’entrée en vigueur de la loi sur les produits
+chimiques, en vigueur depuis le 1er août 2005 (RO 2005 3389).
 
-La let. a ne s’applique pas aux jouets qui, en raison de leurs fonctions, dimensions, caractéristiques, propriétés ou autres éléments, ne sont manifestement pas destinés aux enfants de moins de 36 mois.
+Jouets
 
 817.044.1
 
-Jouets
+c.
+
+La let. a ne s’applique pas aux jouets qui, en raison de leurs fonctions, dimensions, caractéristiques, propriétés ou autres éléments, ne sont manifestement pas destinés aux enfants de moins de 36 mois.
 
 3. Jouets montés sur portique
 Le mode d’emploi de jouets tels que toboggans, balançoires suspendues, anneaux,
@@ -708,21 +706,20 @@ Sur le mode d’emploi des jouets contenant des substances ou des préparations 
 – une mention indiquant que le jouet doit être maintenu hors de la portée
 des très jeunes enfants.
 
+11
+
+817.044.1
+
+Police des denrées alimentaires et de divers objets usuels
+
 b.
 
 Les jouets chimiques doivent être munis sur l’emballage, en sus des indications visées à la let. a, de la mention suivante: «Attention! Convient uniquement aux enfants de plus de ... ans. A utiliser sous la surveillance d’un
 adulte». L’âge est fixé par le fabricant.
 
-11
-
-817.044.1
-
 c.
 
-Police des denrées alimentaires et de divers objets usuels
-
-Les dispositions de la législation sur les toxiques et de la législation sur la
-protection de l’environnement sont réservées.
+Les dispositions de la législation sur les produits chimiques et de la législation sur la protection de l’environnement sont réservées.
 
 6. Planches et patins à roulettes
 a.
