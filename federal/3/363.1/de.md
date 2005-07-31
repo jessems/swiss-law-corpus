@@ -4,8 +4,8 @@ sr: "363.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/812"
 title: "Verordnung vom 3. Dezember 2004 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung)"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-812-20050101-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-812-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von unbekannten oder vermissten Personen
 363.1
 
 (DNA-Profil-Verordnung)
-vom 3. Dezember 2004 (Stand am 28. Dezember 2004)
+vom 3. Dezember 2004 (Stand am 26. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22 des Bundesgesetzes vom 20. Juni 20031
@@ -40,31 +40,36 @@ b.
 welche Qualitätsanforderungen bei der Abnahme der Proben zu erfüllen
 sind.
 
-Art. 2
+Art. 22
 
 Analyselabors und ihre Anerkennung
 
 1 Die forensischen DNA-Analysen dürfen nur von anerkannten Prüflaboratorien für
 
 forensische Genetik (Labors) erstellt werden.
-2 Das Departement kann Labors anerkennen, wenn sie:
+2 Das Departement kann Labors auf Gesuch hin anerkennen, wenn:
 
 a.
 
-auf dem Gebiet der forensischen Genetik gemäss der Akkreditierungs- und
-Bezeichnungsverordnung vom 17. Juni 19962 durch die Schweizerische
+sie auf dem Gebiet der forensischen Genetik gemäss der Akkreditierungsund Bezeichnungsverordnung vom 17. Juni 19963 durch die Schweizerische
 Akkreditierungsstelle (SAS) akkreditiert sind;
 
 b.
 
-jederzeit die im Zusammenhang mit forensischen DNA-Analysen vom Bund
-vorgegebenen und in einer Vereinbarung festgehaltenen Leistungs- und
-Qualitätsanforderungen erfüllen; und
+sie jederzeit die Leistungs- und Qualitätsanforderungen erfüllen;
+
+c.
+
+sie innerhalb der letzten zwölf Monate erfolgreich an mindestens vier Eignungsprüfungen (Ringversuchen) teilgenommen haben; das Departement
+legt die Voraussetzungen für die Anerkennung dieser Ringversuche fest;
 
 AS 2004 5279
 1
 SR 363
 2
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3337).
+3
 SR 946.512
 
 1
@@ -73,25 +78,116 @@ SR 946.512
 
 Polizeikoordination und Dienstleistungen
 
+d.
+
+sie in der fachlichen Führung des Labors über eine Fachperson verfügen,
+welche die Auszeichnung «Forensischer Genetiker/Forensische Genetikerin
+SGRM» der Schweizerischen Gesellschaft für Rechtsmedizin erworben hat
+oder eine gleichwertige Qualifikation nachweisen kann;
+
+e.
+
+die mit der Geschäftsführung des Labors betrauten Personen einen guten Ruf
+geniessen und Gewähr für eine einwandfreie Geschäftstätigkeit bieten; und
+
+f.
+
+die mit der Geschäftsführung des Labors betrauten Personen die Geschäftsleitung am Sitz des Labors tatsächlich und verantwortlich ausüben können.
+
+3 Es legt die Leistungs- und Qualitätsanforderungen nach Absatz 2 Buchstabe b fest.
+
+Art. 2a4
+
+Dem Anerkennungsgesuch beizulegende Unterlagen
+
+Dem Gesuch um Anerkennung sind folgende Unterlagen beizulegen:
+a.
+
+Akkreditierung nach Artikel 2 Absatz 2 Buchstabe a;
+
+b.
+
+Bescheinigung der erfolgreichen Teilnahme an mindestens vier Eignungsprüfungen nach Artikel 2 Absatz 2 Buchstabe c;
+
 c.
 
-in der fachlichen Führung des Labors über eine Fachperson verfügen, welche die Auszeichnung «Forensischer Genetiker/Forensische Genetikerin
-SGRM» der Schweizerischen Gesellschaft für Rechtsmedizin erworben hat
-oder eine gleichwertige Qualifikation nachweisen kann.
+Nachweis der Qualifikation nach Artikel 2 Absatz 2 Buchstabe d;
 
-Art. 3
+d.
 
-Überprüfung der Anerkennung
+Auszug aus dem Zentralstrafregister sowie aus dem Schuldbetreibungs- und
+Konkursregister der mit der Geschäftsführung betrauten Personen;
 
-Das Bundesamt für Polizei (Bundesamt) überprüft mindestens alle drei Jahre, ob die
-Vereinbarung nach Artikel 2 Absatz 2 Buchstabe b eingehalten wird, und erstattet
-dem Departement Bericht.
-Art. 4
+e.
+
+Liste aller Strafuntersuchungen sowie straf- und zivilrechtlichen Prozesse
+der letzten zehn Jahre der mit der Geschäftsführung betrauten Personen;
+
+f.
+
+Auszug aus dem Handelsregister;
+
+g.
+
+Geschäftsbericht oder Rechenschaftsbericht des vergangenen Jahres;
+
+h.
+
+Bestätigung, dass alle im Bereich forensische Genetik beschäftigten Personen ihre Geheimhaltungspflicht zur Kenntnis genommen haben;
+
+i.
+
+Angaben über die personellen Ressourcen des Labors, einschliesslich der
+fachlichen Kompetenzen und Leistungsausweise der Mitarbeiterinnen und
+Mitarbeiter;
+
+j.
+
+Angaben über die technischen Ressourcen, die für die Analyse von forensischen DNA-Proben permanent zur Verfügung stehen;
+
+k.
+
+Nachweis der Sicherstellung der Datensicherheit.
+
+Art. 35
+
+Kontrolle
+
+1 Das Bundesamt für Polizei (Bundesamt) prüft, ob die Labors die Vorschriften im
+
+Zusammenhang mit forensischen DNA-Analysen sowie die Datenschutz- und
+Datensicherheitsvorschriften einhalten. Es kann hierzu Kontrollen und angemeldete
+oder unangemeldete Inspektionen vor Ort durchführen.
+4
+5
+
+2
+
+Eingefügt durch Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3337).
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3337).
+
+DNA-Profil-Verordnung
+
+363.1
+
+2 Es kann unentgeltlich die erforderlichen Auskünfte oder Unterlagen verlangen und
+jede andere erforderliche Unterstützung anfordern. Insbesondere kann es allfällige
+Auflagen der Akkreditierung und der Folgeüberprüfungen sowie Begründungen für
+einen Entzug der Akkreditierung verlangen.
+3 Es kann zur Erfüllung seiner Aufgaben Grundstücke, Betriebe und Räume betre-
+
+ten.
+4 Es prüft mindestens alle drei Jahre, ob die Leistungs- und Qualitätsanforderungen
+
+eingehalten werden, und erstattet dem Departement Bericht.
+Art. 46
 
 Entzug der Anerkennung
 
 Das Departement kann die Anerkennung jederzeit entziehen, falls das Labor die
-Voraussetzungen dafür nicht mehr erfüllt oder die Vereinbarung nicht mehr einhält.
+Voraussetzungen nicht mehr erfüllt.
 Art. 5
 
 Meldepflicht
@@ -109,7 +205,9 @@ Profil-Gesetzes auch die aus der Probe extrahierte DNA und die Zwischenprodukte
 der Profilerstellung.
 2 Sie senden das Basismaterial einer Spur, das für die Erstellung des forensischen
 
-DNA-Profils (Profil) nicht benötigt wurde, umgehend an die auftraggebende Behörde zurück. Sie bewahren die aus der Spur extrahierte DNA und die Zwischenprodukte der Profilerstellung als Beweismittel während fünf Jahren auf, sofern das zuständige Gericht keine längere Aufbewahrungsfrist anordnet.
+DNA-Profils (Profil) nicht benötigt wurde, umgehend an die auftraggebende Behörde zurück. Sie bewahren die aus der Spur extrahierte, bei der DNA-Analyse nicht
+verbrauchte DNA als Beweismittel während fünf Jahren auf, sofern das zuständige
+Gericht keine längere Aufbewahrungsfrist anordnet.7
 Art. 7
 
 Koordinationsstelle
@@ -117,7 +215,8 @@ Koordinationsstelle
 1 Das Departement bestimmt eines der anerkannten Labors als Koordinationsstelle.
 2 Die Koordinationsstelle hat folgende Aufgaben:
 
-2
+6
+7
 
 a.
 
@@ -128,9 +227,20 @@ b.
 
 Sie gibt die Profile in das DNA-Profil-Informationssystem (Informationssystem) ein und prüft sie auf Übereinstimmung mit den im Informationssystem
 vorhandenen Profilen (Profilvergleich). Das Ergebnis leitet sie an den Dienst
+
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3337).
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3337).
+
+3
+
+363.1
+
+Polizeikoordination und Dienstleistungen
+
 für das Automatisierte Fingerabdruck-Identifizierungssystem (AFIS DNA
 Services) des Bundesamtes weiter.
-
 c.
 
 Sie arbeitet bei internationalen Ersuchen mit dem Bundesamt zusammen.
@@ -138,10 +248,6 @@ Sie arbeitet bei internationalen Ersuchen mit dem Bundesamt zusammen.
 d.
 
 Sie vertritt die Interessen der anerkannten Labors gegenüber dem Bund.
-
-DNA-Profil-Verordnung
-
-363.1
 
 3 Die
 
@@ -153,7 +259,7 @@ Art. 8
 
 Grundsatz
 
-1 Inhaber des Informationssystems im Sinne des Bundesgesetzes vom 19. Juni 19923
+1 Inhaber des Informationssystems im Sinne des Bundesgesetzes vom 19. Juni 19928
 
 über den Datenschutz ist das Bundesamt.
 2 Die AFIS DNA Services des Bundesamtes betreiben das Informationssystem.
@@ -213,23 +319,24 @@ Labor zur Analyse zu.
 
 oder Spurendaten und die Tatortangaben im informatisierten Personennachweis-,
 Aktennachweis- und Verwaltungssystem (IPAS).
-3 Das Labor erstellt das Profil und leitet es mit der Prozesskontrollnummer an die
 
-Koordinationsstelle zur Eingabe in das Informationssystem und zum Profilvergleich
-weiter.
-4 Die Koordinationsstelle leitet das Ergebnis des Profilvergleichs den AFIS DNA
+8
 
-Services weiter.
-3
+4
 
 SR 235.1
 
-3
+DNA-Profil-Verordnung
 
 363.1
 
-Polizeikoordination und Dienstleistungen
+3 Das Labor erstellt das Profil und leitet es mit der Prozesskontrollnummer aus-
 
+schliesslich an die Koordinationsstelle zur Eingabe in das Informationssystem und
+zum Profilvergleich weiter.9
+4 Die Koordinationsstelle leitet das Ergebnis des Profilvergleichs den AFIS DNA
+
+Services weiter.
 5 Die AFIS DNA Services verknüpfen mittels der Prozesskontrollnummer die von
 
 der Koordinationsstelle mitgeteilten Profil- oder Spurentreffer mit den im IPAS
@@ -274,14 +381,22 @@ Voraussetzungen für die Löschung von Profilen nach den Artikeln 16–19 des DN
 Meldung hat elektronisch und innert 30 Tagen nach Eintritt des für die
 Löschung massgeblichen Ereignisses zu erfolgen.
 
+9
+
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3337).
+
+5
+
+363.1
+
+Polizeikoordination und Dienstleistungen
+
 3 Folgende
 
 Bundesbehörden melden den AFIS DNA Services das Eintreten der
 gesetzlichen Voraussetzungen für die Löschung von Profilen nach den Artikeln 16–
 19 des DNA-Profil-Gesetzes:
-
-4
-
 a.
 
 die Bundeskriminalpolizei und die Bundesanwaltschaft;
@@ -298,24 +413,20 @@ d.
 
 das Bundesstrafgericht und das Bundesgericht.
 
-DNA-Profil-Verordnung
-
 Art. 13
-
-363.1
 
 Bearbeitung der Löschungsmeldungen
 
 Sind die gesetzlichen Voraussetzungen für die Löschung erfüllt, so löschen die
 AFIS DNA Services auf Grund der Meldung die Daten im IPAS gemäss Artikel 16
-Absatz 2 der IPAS-Verordnung vom 21. November 20014. Gleichzeitig lösen sie die
-Löschung des Profils im Informationssystem aus.
-Art. 14
+Absatz 2 der IPAS-Verordnung vom 21. November 200110. Gleichzeitig lösen sie
+die Löschung des Profils im Informationssystem aus.
+Art. 1411
 
 Fristenlauf
 
 Die Frist zur Löschung nach Artikel 16 Absatz 3 des DNA-Profil-Gesetzes läuft ab
-der Eingabe des Profils in das Informationssystem.
+der Erfassung der Daten im IPAS.
 Art. 15
 
 Zustimmungsbedürftige Löschungen
@@ -338,20 +449,34 @@ anordnende Behörde nach Artikel 7 des DNA-Profil-Gesetzes.
 
 vermerkt.
 
+10
+11
+
+6
+
+SR 361.2
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3337).
+
+DNA-Profil-Verordnung
+
+363.1
+
 4. Abschnitt: Datenschutz und Datensicherheit
 Art. 17
 
-Datenschutz und Amtsgeheimnis
+Datenschutz und Geheimhaltung der Informationen12
 
 1 Die Datenbearbeitung im Rahmen dieser Verordnung richtet sich nach dem Bun-
 
-desgesetz vom 19. Juni 19925 über den Datenschutz.
+desgesetz vom 19. Juni 199213 über den Datenschutz.
 2 Jede Person, die im Informationssystem Daten bearbeitet, vergewissert sich über
 
 deren Richtigkeit.
-3 Die Mitarbeiterinnen und Mitarbeiter der Labors unterstehen dem Amtsgeheimnis
+3 Die Mitarbeiterinnen und Mitarbeiter der Labors sind zur Verschwiegenheit nach
 
-nach Artikel 320 des Strafgesetzbuches6.
+Artikel 35 des Bundesgesetzes vom 19. Juni 1992 über den Datenschutz verpflichtet.
+Sind sie in amtlicher Funktion tätig, so unterstehen sie zusätzlich dem Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches14.15
 Art. 18
 
 Planung und Statistik
@@ -359,21 +484,6 @@ Planung und Statistik
 1 Für die Geschäftsplanung und für interne Geschäftskontrollen dürfen nur anonymi-
 
 sierte Daten bearbeitet werden.
-
-4
-5
-6
-
-SR 361.2
-SR 235.1
-SR 311.0
-
-5
-
-363.1
-
-Polizeikoordination und Dienstleistungen
-
 2 Daten, die zu statistischen Zwecken benötigt und veröffentlicht werden, müssen
 
 anonymisiert werden.
@@ -386,7 +496,7 @@ Datensicherheit
 
 1 Die Datensicherheit richtet sich nach den Artikeln 20–23 der Verordnung vom
 
-14. Juni 19937 zum Bundesgesetz über den Datenschutz, nach der Bundesinformatikverordnung vom 26. September 20038 und nach den Empfehlungen des Informatikstrategieorgans des Bundes.
+14. Juni 199316 zum Bundesgesetz über den Datenschutz, nach der Bundesinformatikverordnung vom 26. September 200317 und nach den Empfehlungen des Informatikstrategieorgans des Bundes.
 2 Die
 
 Kantone gewährleisten die Datensicherheit in ihrem Bereich gemäss den
@@ -396,6 +506,28 @@ Vorgaben nach Absatz 1. Weitergehende kantonale Bestimmungen zur Datensicherheit
 
 erforderlichen organisatorischen und technischen Massnahmen zur Sicherung der
 Personendaten.
+
+12
+13
+14
+15
+16
+17
+
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3337).
+SR 235.1
+SR 311.0
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3337).
+SR 235.11
+SR 172.010.58
+
+7
+
+363.1
+
+Polizeikoordination und Dienstleistungen
 
 5. Abschnitt: Schlussbestimmungen
 Art. 20
@@ -408,33 +540,18 @@ Art. 21
 
 Änderung bisherigen Rechts
 
-Die IPAS-Verordnung vom 21. November 20019 wird wie folgt geändert:
+Die IPAS-Verordnung vom 21. November 200118 wird wie folgt geändert:
 Art. 16 Abs. 1
 ...
 Der Anhang 1 wird wie folgt geändert:
 ...
-
-7
-8
-9
-
-6
-
-SR 235.11
-SR 172.010.58
-SR 361.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-DNA-Profil-Verordnung
-
 Art. 22
-
-363.1
 
 Übergangsbestimmungen
 
 1 Die Kantone melden dem Bundesamt bis zum 31. Dezember 2009 das Datum der
 
-Löschung für jedes DNA-Profil im Informationssystem, das gestützt auf die EDNAVerordnung vom 31. Mai 200010 erstellt worden ist.
+Löschung für jedes DNA-Profil im Informationssystem, das gestützt auf die EDNAVerordnung vom 31. Mai 200019 erstellt worden ist.
 2 In begründeten Fällen kann das Departement eine Fristverlängerung gewähren.
 
 Art. 23
@@ -443,14 +560,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-10
-
-SR 361.1
-
-7
-
-363.1
+18
+19
 
 8
 
-Polizeikoordination und Dienstleistungen
+SR 361.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[AS 2000 1715, 2002 111 Art. 19 Ziff. 1]

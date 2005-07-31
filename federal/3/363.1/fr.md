@@ -4,8 +4,8 @@ sr: "363.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/812"
 title: "Ordonnance du 3 décembre 2004 sur l'utilisation de profils d'ADN dans les procédures pénales et sur l'identification de personnes inconnues ou disparues (Ordonnance sur les profils d'ADN)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-812-20050101-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-812-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ inconnues ou disparues
 363.1
 
 (Ordonnance sur les profils d’ADN)
-du 3 décembre 2004 (Etat le 28 décembre 2004)
+du 3 décembre 2004 (Etat le 26 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 22 de la loi fédérale du 20 juin 2003 sur l’utilisation de profils d’ADN dans
@@ -44,30 +44,36 @@ b.
 quels critères de qualité doivent être respectés lors du prélèvement des
 échantillons.
 
-Art. 2
+Art. 22
 
 Laboratoires d’analyse et reconnaissance
 
 1 Les analyses forensiques d’ADN ne peuvent être effectuées que par des laboratoi-
 
 res d’essais en génétique forensique (laboratoires) reconnus.
-2 Le département peut reconnaître des laboratoires:
+2 Le département peut, sur demande, reconnaître des laboratoires:
 
 a.
 
-s’ils sont accrédités par le Service d’accréditation (SAS) dans le domaine de
-la génétique médico-légale, conformément à l’ordonnance du 17 juin 1996
-sur l’accréditation et la désignation2;
+s’ils sont accrédités par le Service d’accréditation suisse (SAS) dans le domaine de la génétique médico-légale, conformément à l’ordonnance du
+17 juin 1996 sur l’accréditation et la désignation3;
 
 b.
 
-s’ils répondent à tout moment aux exigences de prestation et de qualité relatives aux analyses forensiques d’ADN prescrites par la Confédération et
-fixées dans un accord et
+s’ils répondent à tout moment aux exigences de prestation et de qualité;
+
+c.
+
+s’ils ont participé avec succès au cours des douze derniers mois à au moins
+quatre contrôles de qualité externes; le département définit les conditions relatives à la reconnaissance de ces contrôles de qualité externes;
 
 RO 2004 5279
 1
 RS 363
 2
+Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3337).
+3
 RS 946.512
 
 1
@@ -76,30 +82,119 @@ RS 946.512
 
 Coordination et prestation de service de la police
 
-c.
+d.
 
 s’ils disposent, au sein de la direction scientifique du laboratoire, d’un spécialiste ayant obtenu le titre de «généticien forensique SSML» délivré par la
-Société suisse de médecine légale ou justifiant d’une qualification équivalente.
+Société suisse de médecine légale ou justifiant d’une qualification équivalente;
 
-Art. 3
+e.
 
-Vérification de la reconnaissance
+si les membres de la direction du laboratoire jouissent d’une bonne réputation et offrent la garantie d’une activité irréprochable; et
 
-L’Office fédéral de la police (office) contrôle, tous les trois ans au moins, si l’accord
-au sens de l’art. 2, al. 2, let. b, est respecté, et livre un rapport au département.
-Art. 4
+f.
+
+si les membres de la direction du laboratoire peuvent exercer la gestion effective du laboratoire en son siège et en assumer la responsabilité.
+
+3 Il détermine les exigences de prestation et de qualité visées à l’al. 2, let. b.
+
+Art. 2a4
+
+Documents à joindre à la demande de reconnaissance
+
+Les documents suivants doivent être joints à la demande de reconnaissance:
+a.
+
+l’accréditation selon l’art. 2, al. 2, let. a;
+
+b.
+
+le certificat de participation réussie à au moins quatre contrôles de qualité
+externes selon l’art. 2, al. 2, let. c;
+
+c.
+
+la preuve de la qualification selon l’art. 2, al. 2, let. d;
+
+d.
+
+l’extrait du casier judiciaire ainsi que du registre des poursuites pour dettes
+et faillites des membres de la direction;
+
+e.
+
+la liste complète des enquêtes pénales ainsi que des procédures pénales et
+civiles des dix dernières années des membres de la direction;
+
+f.
+
+l’extrait du registre du commerce;
+
+g.
+
+le rapport d’activité ou le rapport de gestion de l’année précédente;
+
+h.
+
+la confirmation que toutes les personnes travaillant dans le domaine de la génétique forensique ont pris acte de leur devoir de confidentialité;
+
+i.
+
+les indications concernant le personnel du laboratoire, comprenant les compétences professionnelles et les certificats de prestations des collaborateurs;
+
+j.
+
+les indications concernant les ressources techniques disponibles en permanence pour l’analyse des échantillons forensiques d’ADN;
+
+k.
+
+la garantie de la sécurité des données.
+
+Art. 35
+
+Contrôle
+
+1 L’Office fédéral de la police (office) vérifie si les laboratoires respectent les pres-
+
+criptions relatives aux analyses forensiques d’ADN et les dispositions concernant la
+protection des données et la sécurité des données. A cet effet, il peut procéder à des
+contrôles et à des inspections annoncées à l’avance ou inopinées sur place.
+
+4
+5
+
+2
+
+Introduit par le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3337).
+Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3337).
+
+Ordonnance sur les profils d'ADN
+
+363.1
+
+2 Il peut demander au laboratoire de lui fournir gratuitement les renseignements ou
+
+les documents dont il a besoin et réclamer tout autre soutien du laboratoire pour accomplir sa tâche de contrôle. Il peut notamment exiger les éventuelles charges dont
+l’accréditation et les contrôles ultérieurs sont assortis, ainsi que les motifs de retrait
+de l’accréditation.
+3 Il peut, pour accomplir les tâches qui lui incombent, se rendre sur des terrains et
+
+pénétrer dans des entreprises ou dans des locaux.
+4 Il vérifie, tous les trois ans au moins, si les exigences de prestation et de qualité
+
+sont respectées, et livre un rapport au département.
+Art. 46
 
 Retrait de la reconnaissance
 
-Le département peut en tout temps retirer la reconnaissance du laboratoire s’il ne
-répond plus aux conditions requises ou ne respecte plus l’accord.
+Le département peut en tout temps retirer la reconnaissance si le laboratoire ne répond plus aux exigences.
 Art. 5
 
 Obligation de communication
 
 Les laboratoires communiquent au département dans les 30 jours toute modification
-des données qu’ils ont transmises pour remplir les conditions nécessaires à leur
-reconnaissance.
+des données qu’ils ont transmises pour remplir les conditions nécessaires à leur reconnaissance.
 Art. 6
 
 Conservation et destruction des échantillons
@@ -109,25 +204,36 @@ Conservation et destruction des échantillons
 toires détruisent l’ADN extrait de l’échantillon et les produits dérivés du profil établi.
 2 Ils renvoient immédiatement à l’autorité requérante le support de traces indiciaires
 dont ils n’ont pas eu besoin pour établir le profil d’ADN. Ils conservent pendant cinq
-ans comme preuve l’ADN extrait de la trace et les produits dérivés du profil établi,
-dans la mesure où le tribunal compétent n’a pas ordonné un délai de conservation
-plus long.
+ans comme preuve l’ADN extrait de la trace qui n’a pas été utilisé lors de l’analyse
+d’ADN, dans la mesure où le tribunal compétent n’a pas ordonné un délai de conservation plus long. 7
 
 Art. 7
 
 Service de coordination
 
-1 Le département désigne un service de coordination parmi l’un des laboratoires
+1 Le département désigne un service de coordination parmi l’un des laboratoires re-
 
-reconnus.
+connus.
 2 Le Service de coordination exerce les fonctions suivantes:
-
-2
 
 a.
 
+6
+7
+
 il vérifie que les profils établis par les laboratoires répondent aux critères de
 qualité et à toute autre exigence de l’office;
+
+Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3337).
+Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3337).
+
+3
+
+363.1
+
+Coordination et prestation de service de la police
 
 b.
 
@@ -141,11 +247,7 @@ c.
 
 il collabore avec l’office dans les cas de requêtes internationales;
 
-Ordonnance sur les profils d'ADN
-
 d.
-
-363.1
 
 il représente les intérêts des laboratoires reconnus auprès de la Confédération.
 
@@ -163,7 +265,7 @@ Principe
 
 1 L’office est le maître du système d’information au sens de la loi fédérale du 19 juin
 
-1992 sur la protection des données3.
+1992 sur la protection des données8.
 2 Les Services AFIS ADN de l’office gèrent le système d’information.
 3 L’office édicte un règlement de traitement.
 
@@ -216,26 +318,24 @@ Procédures
 
 processus accompagné des données d’identité connues ou des données relatives aux
 lieux de l’infraction. Elle transmet l’échantillon avec le numéro de contrôle de processus pour analyse à un laboratoire reconnu.
+8
+
+4
+
+RS 235.1
+
+Ordonnance sur les profils d'ADN
+
+363.1
+
 2 Les Services AFIS ADN traitent le numéro de contrôle de processus, les données
 
 relatives à une personne ou à une trace biologique et celles relatives aux lieux de
 l’infraction dans le Système informatisé de gestion et d’indexation de dossiers et de
 personnes (IPAS).
-
-3
-
-RS 235.1
-
-3
-
-363.1
-
-Coordination et prestation de service de la police
-
 3 Le laboratoire établit le profil et le transmet avec le numéro de contrôle de proces-
 
-sus au Service de coordination, qui le saisit dans le système d’information afin de
-procéder à la comparaison des profils.
+sus au Service de coordination exclusivement, qui le saisit dans le système d’information afin de procéder à la comparaison des profils. 9
 4 Le Service de coordination transmet le résultat de la comparaison des profils aux
 Services AFIS ADN.
 5 Les Services AFIS ADN relient, à l’aide du numéro de contrôle de processus, les
@@ -252,8 +352,7 @@ d’une infraction dans le cadre d’une procédure pénale
 
 1 Les autorités cantonales et fédérales peuvent mettre à la disposition du Service de
 
-coordination, pour le contrôle de la qualité, les profils d’ADN des personnes qui
-accomplissent des tâches dans les domaines de l’identification, de la collecte des éléments de preuve et de l’établissement de profils.
+coordination, pour le contrôle de la qualité, les profils d’ADN des personnes qui accomplissent des tâches dans les domaines de l’identification, de la collecte des éléments de preuve et de l’établissement de profils.
 2 Elles transmettent au Service de coordination le profil des personnes, accompagné
 
 d’un numéro d’identification. Les données personnelles ne sont pas transmises.
@@ -264,6 +363,17 @@ l’index.
 4 Les autorités ordonnent que le profil d’une personne soit effacé de l’index dès que
 
 son activité ne nécessite plus qu’il y soit enregistré.
+
+9
+
+Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3337).
+
+5
+
+363.1
+
+Coordination et prestation de service de la police
 
 Section 3
 
@@ -284,12 +394,6 @@ vant l’apparition de l’événement justifiant l’effacement.
 
 conditions légales sont remplies pour l’effacement de profils au sens des art. 16 à 19
 de la loi sur les profils d’ADN:
-4
-
-Ordonnance sur les profils d'ADN
-
-363.1
-
 a.
 
 la Police judiciaire fédérale et le Ministère public de la Confédération;
@@ -313,14 +417,14 @@ Traitement des communications d’effacement
 
 Lorsque les conditions légales pour un effacement sont remplies, les Services AFIS
 ADN effacent les données dans le système IPAS sur la base de la communication,
-conformément à l’art. 16, al. 2, de l’ordonnance IPAS du 21 novembre 20014.
+conformément à l’art. 16, al. 2, de l’ordonnance IPAS du 21 novembre 200110.
 Parallèlement, ils font effacer le profil du système d’information.
-Art. 14
+Art. 1411
 
 Délais
 
 Le délai d’effacement prévu à l’art. 16, al. 3, de la loi sur les profils d’ADN court
-dès le moment où le profil est enregistré dans le système d’information.
+dès le moment de la saisie des données dans le système IPAS.
 Art. 15
 
 Effacements soumis à autorisation
@@ -328,7 +432,21 @@ Effacements soumis à autorisation
 Pour les effacements soumis à autorisation au sens de l’art. 17 de la loi sur les profils
 d’ADN, l’autorité requérante ne communique la demande d’effacement aux Services
 AFIS ADN que lorsqu’elle a obtenu l’autorisation requise du juge.
+
+10
+11
+
+6
+
+RS 361.2
+Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3337).
+
+Ordonnance sur les profils d'ADN
+
 Art. 16
+
+363.1
 
 Effacement de profils étrangers dans le cadre de la coopération
 internationale
@@ -347,30 +465,18 @@ Protection et sécurité des données
 
 Art. 17
 
-Protection des données et secret de fonction
+Protection des données et confidentialité des informations12
 
-1 Le traitement de données relevant de la présente ordonnance est régi par la loi
+1 Le traitement de données relevant de la présente ordonnance est régi par la loi fé-
 
-fédérale du 19 juin 1992 sur la protection des données5.
+dérale du 19 juin 1992 sur la protection des données13.
 2 Toutes les personnes qui traitent des données dans le système d’information doi-
 
 vent s’assurer qu’elles sont correctes.
+3 Les collaborateurs des laboratoires sont tenus de garder le secret en vertu de
 
-4
-5
-
-RS 361.2
-RS 235.1
-
-5
-
-363.1
-
-Coordination et prestation de service de la police
-
-3 Les collaborateurs des laboratoires sont soumis au secret de fonction au sens de
-
-l’art. 320 du code pénal6.
+l’art. 35 de la loi fédérale du 19 juin 1992 sur la protection des données. S’ils occupent une fonction officielle, ils sont en outre soumis au secret de fonction au sens
+de l’art. 320 du code pénal14.15
 Art. 18
 
 Planification et statistique
@@ -391,13 +497,33 @@ Sécurité des données
 
 1 La sécurité des données est régie par les art. 20 à 23 de l’ordonnance du 14 juin
 
-1993 relative à la loi fédérale sur la protection des données7, par l’ordonnance du
-26 septembre 2003 sur l’informatique dans l’administration fédérale8 et par les
-recommandations de l’Unité de stratégie informatique de la Confédération.
+1993 relative à la loi fédérale sur la protection des données16, par l’ordonnance du
+26 septembre 2003 sur l’informatique dans l’administration fédérale17 et par les recommandations de l’Unité de stratégie informatique de la Confédération.
+12
+13
+14
+15
+16
+17
+
+Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3337).
+RS 235.1
+RS 311.0
+Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3337).
+RS 235.11
+RS 172.010.58
+
+7
+
+363.1
+
+Coordination et prestation de service de la police
+
 2 Les cantons garantissent la sécurité des données dans leur domaine conformément
 
-aux règles visées à l’al. 1. Les dispositions cantonales plus strictes relatives à la
-sécurité des données sont réservées.
+aux règles visées à l’al. 1. Les dispositions cantonales plus strictes relatives à la sécurité des données sont réservées.
 3 Les Services AFIS ADN et le Service de coordination prennent, dans leurs domai-
 
 nes d’activité respectifs, les mesures organisationnelles et techniques nécessaires
@@ -413,26 +539,11 @@ Exécution
 
 Le département et les cantons exécutent la présente ordonnance dans leurs domaines
 d’activité respectifs.
-
-6
-7
-8
-
-6
-
-RS 311.0
-RS 235.11
-RS 172.010.58
-
-Ordonnance sur les profils d'ADN
-
 Art. 21
-
-363.1
 
 Modification du droit en vigueur
 
-L’ordonnance IPAS du 21 novembre 20019 est modifiée comme suit:
+L’ordonnance IPAS du 21 novembre 200118 est modifiée comme suit:
 Art. 16, al. 1
 ...
 L’annexe 1 est modifiée comme suit:
@@ -445,7 +556,7 @@ Dispositions transitoires
 
 cantons indiquent à l’office le 31 décembre 2009 au plus tard, la date
 d’effacement de chaque profil d’ADN figurant dans le système d’information qui a
-été établi conformément à l’ordonnance ADNS du 31 mai 200010.
+été établi conformément à l’ordonnance ADNS du 31 mai 200019.
 
 2 Dans les cas motivés, le département peut accorder une prolongation de délai.
 
@@ -455,17 +566,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-9
-10
-
-RS 361.2. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 361.1
-
-7
-
-363.1
+18
+19
 
 8
 
-Coordination et prestation de service de la police
+RS 361.2. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+[RO 2000 1715, 2002 111 art. 19 ch. 1]
