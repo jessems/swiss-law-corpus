@@ -4,8 +4,8 @@ sr: "451.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092"
 title: "Ordinanza del 7 settembre 1994 sulla protezione delle paludi d'importanza nazionale (Ordinanza sulle paludi)"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20040501-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ sulla protezione delle paludi d’importanza nazionale
 451.33
 
 (Ordinanza sulle paludi)
-del 7 settembre 1994 (Stato 13 aprile 2004)
+del 7 settembre 1994 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
-visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661 sulla
-protezione della natura e del paesaggio (LPN),
+visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661
+sulla protezione della natura e del paesaggio (LPN),
 ordina:
 Art. 1
 
@@ -69,10 +69,9 @@ all’art. 18a LPN (RU 2003 249).
 1
 
 451.33
+Art. 4
 
 Protezione della natura e del paesaggio
-
-Art. 4
 
 Finalità della protezione
 
@@ -89,23 +88,25 @@ provvedimenti di protezione e di manutenzione per conservare intatti gli oggetti
 rivolgendo attenzione particolare alla conservazione e all’incremento di un’utilizzazione agricola adatta.
 2 I Cantoni vigilano in particolare affinché:
 
-4
-5
-
-2
-
 a.
 
 i piani e le prescrizioni che regolano le modalità di utilizzazione del suolo, ai
-sensi della legislazione in materia di pianificazione del territorio, siano conformi alla presente ordinanza;
+sensi della legislazione in materia di pianificazione del territorio, siano
+conformi alla presente ordinanza;
 
-b.
+b.4 siano vietati gli impianti o le costruzioni e qualsiasi modificazione del terreno, in particolare prosciugamenti, l’aratura del suolo paludoso e l’apporto di
+sostanze o preparati ai sensi dell’ordinanza del 18 maggio 20055 sui prodotti
+chimici o di biocidi ai sensi dell’ordinanza del 18 maggio 20056 sui biocidi;
+fanno eccezione, fatte salve le lettere d ed e, unicamente le costruzioni, gli
+impianti e le modificazioni del terreno destinati a preservare la finalità della
+protezione;
 
-siano vietate le costruzioni o gli impianti e qualsiasi modificazione del terreno, in particolare prosciugamenti, l’aratura del suolo paludoso e l’apporto
-di sostanze o prodotti ai sensi dell’ordinanza del 9 giugno 19864 sulle
-sostanze pericolose per l’ambiente; fanno eccezione, fatte salve le lettere d e
-e, unicamente le costruzioni, gli impianti e le modificazioni del terreno
-destinati a preservare la finalità della protezione;
+4
+
+5
+6
+
+2
 
 c.
 
@@ -119,23 +120,29 @@ della protezione;
 
 e.
 
-provvedimenti direttamente legati all’ubicazione presi per far fronte a catastrofi naturali vengano eseguiti nel pieno rispetto della natura ed esclusivamente per proteggere gli esseri umani; sono vietati i provvedimenti per proteggere costruzioni ed impianti attuati dopo il 1° giugno 1983 in zone delimitate quali pericolose o in regioni notoriamente pericolose;
+provvedimenti direttamente legati all’ubicazione presi per far fronte a
+catastrofi naturali vengano eseguiti nel pieno rispetto della natura ed esclusivamente per proteggere gli esseri umani; sono vietati i provvedimenti per
+proteggere costruzioni ed impianti attuati dopo il 1° giugno 1983 in zone
+delimitate quali pericolose o in regioni notoriamente pericolose;
 
 f.
 
 siano demoliti le costruzioni e gli impianti attuati dopo il 1° giugno 1983 e
 rimosso il terreno modificato dopo tale data, a spese di chi li ha eseguiti e
-causati, qualora dette opere o modifiche siano in contrasto con la finalità della protezione e non siano state autorizzate con decisione passata in giudicato
-in base a zone di utilizzazione conformi alla legge federale 5 sulla pianificazione del territorio; ove non fosse possibile ripristinare lo stato originario del 1° giugno 1983 o il ripristino non sia proporzionato alla finalità della
-
-RS 814.013
-RS 700
+causati, qualora dette opere o modifiche siano in contrasto con la finalità
+della protezione e non siano state autorizzate con decisione passata in giudiNuovo testo giusta il n. II 3 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
+RS 813.11
+RS 813.12
 
 451.33
 
 O sulle paludi
 
-protezione occorrerà provvedere ad una sostituzione o ad una compensazione confacente;
+cato in base a zone di utilizzazione conformi alla legge federale del 22 giugno 1979 7 sulla pianificazione del territorio; ove non fosse possibile ripristinare lo stato originario del 1° giugno 1983 o il ripristino non sia
+proporzionato alla finalità della protezione occorrerà provvedere ad una
+sostituzione o ad una compensazione confacente;
 g.
 
 sia mantenuto, e all’occorrenza migliorato, il regime idrico locale ove favorisse la rigenerazione della palude;
@@ -175,7 +182,7 @@ presi entro tre anni.
 
 paludi costituisce un onere considerevole, sarà concesso un termine di sei anni al
 massimo qualora si tratti di oggetti la cui conservazione non sia minacciata. Il
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni6 designa questi Cantoni.
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni8 designa questi Cantoni.
 Art. 7
 
 Protezione cautelare
@@ -189,24 +196,26 @@ Rimozione dei danni
 
 I Cantoni provvedono affinché in ogni occasione che si presenti siano rimossi per
 quanto possibile i danni esistenti agli oggetti.
+
+7
+8
+
+RS 700
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+
+3
+
+451.33
 Art. 9
+
+Protezione della natura e del paesaggio
 
 Obblighi della Confederazione
 
 1 Nell’ambito della loro attività, le autorità, i servizi, gli istituti e gli stabilimenti
 
 federali sono tenuti a conservare intatti gli oggetti.
-6
-
-La designazione del’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficali (RS 170.512.1).
-
-3
-
-451.33
-
-Protezione della natura e del paesaggio
-
 2 Essi adottano i provvedimenti di cui agli articoli 5, 7 e 8 nell’ambito delle loro
 
 competenze in virtù della pertinente legislazione federale speciale.
@@ -228,8 +237,8 @@ previsti dalla presente ordinanza.
 2 Le indennità della Confederazione per i provvedimenti previsti giusta gli articoli 3,
 
 5 e 8 della presente ordinanza sono retti dagli articoli 17 e 19 dell’ordinanza del
-16 gennaio 19917 sulla protezione della natura e del paesaggio (OPN).8
-Art. 129
+16 gennaio 19919 sulla protezione della natura e del paesaggio (OPN).10
+Art. 1211
 Art. 13
 
 Entrata in vigore
@@ -239,13 +248,13 @@ Entrata in vigore
 capoverso 2 lettera f.
 2 L’articolo 5 capoverso 2 lettera f entra in vigore simultaneamente alla modifica-
 
-zione della LPN10, proposta con messaggio del 26 giugno 199111.
+zione della LPN12, proposta con messaggio del 26 giugno 199113.
 
-7
-8
 9
 10
 11
+12
+13
 
 4
 
@@ -259,7 +268,7 @@ FF 1991 III 897
 
 O sulle paludi
 
-Allegato 112
+Allegato 114
 (Art. 1)
 
 Elenco delle paludi di importanza nazionale
@@ -378,7 +387,7 @@ Canton Zurigo
 58
 65
 68
-12
+14
 
 Langnauer Berg
 Gmeimatt
@@ -515,7 +524,7 @@ Klotener Riet
 862
 865
 868
-13
+15
 
 6
 
@@ -540,7 +549,7 @@ Hombrechtikon
 Fischenthal
 Rüti
 Rüti, Wald
-Turbenthal13
+Turbenthal15
 Gossau
 Bäretswil
 Bäretswil
@@ -744,7 +753,7 @@ Schönenberg
 1994
 Schönenberg
 1994
-Hütten14
+Hütten16
 1994
 Höri, Neerach, Niederglatt
 1994
@@ -756,7 +765,7 @@ Ossingen
 1994
 Truttikon
 1996
-Waltalingen15
+Waltalingen17
 1996
 Hettlingen
 1994
@@ -810,8 +819,8 @@ Hittnau
 Seegräben, Pfäffikon
 1994
 
-14
-15
+16
+17
 
 Iscrizione Revisioni
 
@@ -844,11 +853,11 @@ Comune(i)
 2212 Robenhauserriet/Pfäffikersee Seegräben, Wetzikon,
 Pfäffikon
 2334 Weberzopf
-Richterswil16
+Richterswil18
 2616 Gubelried
 Schönenberg
 2779 Rüss-Spitz/Wannhüseren
-Maschwanden17
+Maschwanden19
 3848 Hagenholz
 Kappel am Albis
 3849 Chrutzelen
@@ -907,8 +916,8 @@ Ueschisee
 1511
 1597
 1599
-16
-17
+18
+19
 
 8
 
@@ -1077,14 +1086,14 @@ Lenk
 1778 Lauenensee
 Lauenen
 2294 Le Fanel
-Gampelen, Ins18
+Gampelen, Ins20
 2376 Am See
 Mörigen, Täuffelen
 2377 Täuffeler Riet
 Täuffelen
 2383 Heidenweg
 Erlach, Twann
-2486 Wilermoos/Fräschelsweiher Kallnach19
+2486 Wilermoos/Fräschelsweiher Kallnach21
 2489 Wengi Moos
 Wengi
 2620 Chänelegg
@@ -1104,8 +1113,8 @@ Zweisimmen
 Zweisimmen
 3034 Schwarzesee
 Zweisimmen
-18
-19
+20
+21
 
 Iscrizione Revisioni
 
@@ -1263,7 +1272,7 @@ Rüschegg
 Hengst
 Schönisei/Harzisboden
 Habkern, Oberried am
-Brienzersee20
+Brienzersee22
 Schöriz
 Horrenbach-Buchen,
 Sigriswil
@@ -1297,7 +1306,7 @@ Sigriswil
 3460
 3463
 3464
-20
+22
 
 10
 
@@ -1599,9 +1608,10 @@ Schangnau
 1998
 3663 Gustiweidli/Obere Mastweid Schangnau
 1996
-3667 SchwanSchangnau
+3667 Schwandweid/
+Schangnau
 1996
-dweid/Büelmeschwand
+Büelmeschwand
 3671 Weissenau
 Unterseen
 1994
@@ -1760,7 +1770,7 @@ Nottwil
 Menznau
 Aesch, Mosen
 Schwarzenberg
-Kriens, Schwarzenberg21
+Kriens, Schwarzenberg23
 Schwarzenberg
 Schwarzenberg
 Kriens
@@ -1781,9 +1791,9 @@ Schofberg
 Mülimäs
 Breitried/Cholhütten/
 Hohrüti
-Rischigenmatt/Chrüzliegg Entlebuch22
+Rischigenmatt/Chrüzliegg Entlebuch24
 Weiherried
-Udligenswil23
+Udligenswil25
 Hefti/Salzboden
 Escholzmatt, Flühli
 Tällenmoos im Hilferental Flühli
@@ -1797,8 +1807,8 @@ Ahornenweid
 Flühli
 Bleikenboden/Schüfilimoos Flühli
 Trogenwald
-Entlebuch24
-Glaubenberg/Hinter RotEntlebuch25
+Entlebuch26
+Glaubenberg/Hinter RotEntlebuch27
 bach
 Junkholz
 Flühli
@@ -1826,11 +1836,11 @@ Ochsenweid/Schwand/Gwün Flühli
 3283
 3285
 3286
-21
-22
 23
 24
 25
+26
+27
 
 1996
 
@@ -1899,11 +1909,11 @@ Flühli
 Laubersmadghack/Bärsel
 Flühli
 Totmoos
-Flühli26
+Flühli28
 Egghütten
 Flühli
 Schaftelenmoos/Stäldili/
-Flühli27
+Flühli29
 Sattelpass
 Guggenen
 Flühli
@@ -1919,7 +1929,7 @@ Arnibergli
 Flühli
 Schöniseischwand/Spierweid Flühli
 Schönisei/Harzisboden
-Flühli28
+Flühli30
 Chadhus
 Marbach
 NesslenbrunnenboEntlebuch
@@ -2003,9 +2013,9 @@ Entlebuch
 3424
 3426
 3427
-26
-27
 28
+29
+30
 
 14
 
@@ -2094,7 +2104,7 @@ Hinter Rohren
 
 Entlebuch
 Hasle
-Entlebuch29
+Entlebuch31
 Marbach
 Marbach
 Marbach
@@ -2112,7 +2122,7 @@ Schwarzenberg
 1994
 1994
 
-Andermatt30
+Andermatt32
 Spiringen
 Spiringen
 Göschenen
@@ -2152,7 +2162,7 @@ Einsiedeln
 Einsiedeln
 Einsiedeln
 Einsiedeln
-Wollerau31
+Wollerau33
 Arth
 Gersau
 Vorderthal
@@ -2241,9 +2251,9 @@ Gnossenweid/Mutzenwald
 
 Canton Svitto
 
-29
-30
 31
+32
+33
 
 1996
 
@@ -2264,7 +2274,7 @@ Località
 Comune(i)
 
 1550 Lachen
-Schübelbach, Reichenburg32
+Schübelbach, Reichenburg34
 1551 Rossweid
 Schübelbach
 1552 Schwarzeneggehöchi/Hinter Innerthal
@@ -2280,15 +2290,15 @@ Muotathal
 1832 Rüschenzopf
 Tuggen
 1838 Scheidegg
-Innerthal33
+Innerthal35
 1844 Nuoler Ried
 Wangen
 1951 Altmatt/Ägeriried
-Rothenthurm34
+Rothenthurm36
 2295 Obermoos
 Feusisberg
 2334 Weberzopf
-Wollerau35
+Wollerau37
 2335 Itlimoosweiher/Schöni
 Feusisberg, Wollerau
 2336 Schwantenau
@@ -2343,10 +2353,10 @@ Ingenbohl
 Ingenbohl
 3001 Schlittenried
 Küssnacht am Rigi
-32
-33
 34
 35
+36
+37
 
 16
 
@@ -2411,7 +2421,7 @@ Località
 Comune(i)
 
 3002 Weiherried
-Küssnacht am Rigi36
+Küssnacht am Rigi38
 3017 Langerli/Riedhütte/
 Lauerz
 Rohrboden
@@ -2494,7 +2504,7 @@ Alpthal
 Alpthal
 3229 Bueffen
 Oberiberg
-36
+38
 
 Iscrizione Revisioni
 
@@ -2606,7 +2616,7 @@ Sachseln
 Engelberg
 Alpnach
 Alpnach
-Alpnach37
+Alpnach39
 Alpnach
 Alpnach
 Alpnach
@@ -2697,7 +2707,7 @@ Canton Obvaldo
 3266
 3267
 3269
-37
+39
 
 18
 
@@ -2783,21 +2793,21 @@ Sarnen
 Ober Sewen
 Sarnen
 Trogenwald
-Sarnen38
-Glaubenberg/Hinter Rotbach Sarnen39
+Sarnen40
+Glaubenberg/Hinter Rotbach Sarnen41
 Chli Trogen
 Giswil, Sarnen
 Münchenboden/Ochsenalp Giswil, Sarnen
 Rormettlen
 Giswil
 Totmoos
-Giswil40
+Giswil42
 Emmen
 Giswil
 Alpoglen
 Giswil
 Schaftelenmoos/Stäldili/
-Giswil41
+Giswil43
 Sattelpass
 Heustettli/Bösen-Ritzenmatt Sarnen
 Glatt-Allmend
@@ -2825,7 +2835,7 @@ Sarnen
 Lengenschwand
 Sarnen
 Riedboden
-Alpnach42
+Alpnach44
 
 1957
 2583
@@ -2886,11 +2896,11 @@ Iscrizione Revisioni
 
 Canton Nidvaldo
 
-38
-39
 40
 41
 42
+43
+44
 
 Stans
 Wolfenschiessen
@@ -2902,7 +2912,7 @@ Emmetten
 Emmetten
 Wolfenschiessen
 Wolfenschiessen
-Hergiswil43
+Hergiswil45
 
 1994
 1994
@@ -2982,11 +2992,11 @@ Dallenwil
 Meur bei Britteren
 Mollis
 Lachen
-Bilten44
+Bilten46
 Niderriet
 Bilten
 Scheidegg
-Oberurnen45
+Oberurnen47
 Gross Moos im Schwendital Oberurnen
 Boggenberg
 Näfels, Oberurnen
@@ -3049,11 +3059,11 @@ Canton Zugo
 2795
 2800
 2803
-43
-44
 45
 46
 47
+48
+49
 
 20
 
@@ -3077,8 +3087,8 @@ Walchwil
 Unterägeri
 Unterägeri
 Oberägeri
-Oberägeri46
-Cham, Hünenberg47
+Oberägeri48
+Cham, Hünenberg49
 Baar
 Baar, Steinhausen
 Menzingen, Neuheim
@@ -3245,10 +3255,10 @@ Oberägeri
 1994
 1994
 
-Delley48
-Gletterens, Portalban49
+Delley50
+Gletterens, Portalban51
 Autavaux
-Forel50
+Forel52
 Châbles, Cheyres, Font
 Estavayer-le-Lac
 Galmiz, Muntelier
@@ -3278,9 +3288,9 @@ Canton Friburgo
 1094
 1102
 1104
-48
-49
 50
+51
+52
 
 Grèves du lac
 Grèves du lac
@@ -3314,10 +3324,6 @@ N.
 
 Località
 
-Comune(i)
-
-Iscrizione Revisioni
-
 1105
 1112
 1114
@@ -3327,89 +3333,51 @@ Iscrizione Revisioni
 1164
 
 Les Tourbières
-Grèves du lac
-Lac de Seedorf
-Düdingermoos
-Fragnière-Moos
-Rohrmoos
-La Spielmannda/Untertierliberg
-Im Roten Herd
-Grattavache
-La Tourbière d’Echarlens
-Lac de Lussy
-Les Mosses de la Rogivue
-Les Alpettes
-Rathevi
-La Léchire
-Gros Mont
-Fessu Derrière
-Le Penny
-Torry d’Arau
-Moore am Schwyberg
-Wilermoos/Fräschelsweiher
-Chablais-Nord
-Niremont, arête nord
-Gros Niremont
-
 Fiaugères, Porsel
-Cheyres51
+Grèves du lac
+Cheyres53
+Lac de Seedorf
 Corjolens, Noréaz
+Düdingermoos
 Düdingen
+Fragnière-Moos
 Schmitten
+Rohrmoos
 Plaffeien
-Cerniat
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-
+La Spielmannda/Untertierli- Cerniat
+berg
+Im Roten Herd
 Jaun
+Grattavache
 Charmey
+La Tourbière d’Echarlens
 Echarlens
+Lac de Lussy
 Châtel-Saint-Denis
-Saint-Martin52
+Les Mosses de la Rogivue Saint-Martin54
+Les Alpettes
 Semsales
+Rathevi
 Châtel-Saint-Denis
+La Léchire
 Enney
+Gros Mont
 Charmey
-Charmey53
+Fessu Derrière
+Charmey55
+Le Penny
 Gruyères
+Torry d’Arau
 Cerniat
+Moore am Schwyberg
 Plaffeien
-Fräschels54
+Wilermoos/Fräschelsweiher Fräschels56
+Chablais-Nord
 Galmiz
+Niremont, arête nord
 Semsales
+Gros Niremont
 Semsales
-
-1996
-1994
-1994
-1994
-1996
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1996
-1996
-
-Thayngen, Schaffhausen
-Thayngen
-Ramsen
-
-1994
-1994
-1994
 
 1203
 1292
@@ -3429,6 +3397,35 @@ Ramsen
 3711
 3712
 
+Comune(i)
+
+Iscrizione Revisioni
+
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+1996
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1996
+1994
+1994
+1996
+1996
+
 Canton Soletta
 Senza oggetti
 Canton Basilea Città
@@ -3440,10 +3437,10 @@ Canton Sciaffusa
 397
 408
 
-51
-52
 53
 54
+55
+56
 
 22
 
@@ -3451,10 +3448,18 @@ Weierwisen/Moos
 Alteweier
 Ramser Moos
 
+Thayngen, Schaffhausen
+Thayngen
+Ramsen
+
 La palude è situata nei Comuni di Cheyres FR/Yvonand VD.
 La palude è situata nei Comuni di Saint-Martin FR/La Rogivue VD.
 La palude è situata nei Comuni di Charmey FR/Rougemont VD.
 La palude è situata nei Comuni di Fräschels FR/Kallnach BE.
+
+1994
+1994
+1994
 
 1996
 
@@ -3474,12 +3479,12 @@ Comune(i)
 
 Iscrizione Revisioni
 
-Gais55
+Gais57
 Gais
 Gais
 Gais
 Urnäsch
-Hundwil56
+Hundwil58
 Urnäsch
 Urnäsch
 
@@ -3507,14 +3512,14 @@ Urnäsch
 1996
 
 Urnäsch
-Hundwil, Urnäsch57
+Hundwil, Urnäsch59
 Hundwil, Urnäsch
 
 1994
 1994
 1994
 
-Appenzell, Rüte58
+Appenzell, Rüte60
 Gonten
 Gonten
 Gonten
@@ -3525,7 +3530,7 @@ Schwende
 Gonten
 Gonten
 Schwende
-Schwende59
+Schwende61
 Schwende
 
 1996
@@ -3629,11 +3634,11 @@ Potersalp
 Canton San Gallo
 94
 158
-55
-56
 57
 58
 59
+60
+61
 
 Busskircher Riet
 Mattliriet
@@ -3779,7 +3784,7 @@ Benken, Kaltbrunn, Uznach
 1994
 
 Gommiswald
-Bronschhofen60
+Bronschhofen62
 Muolen
 Niederhelfenschwil
 Zuzwil
@@ -3837,7 +3842,7 @@ Sennwald
 431
 536
 537
-60
+62
 
 24
 
@@ -3864,6 +3869,10 @@ O sulle paludi
 N.
 
 Località
+
+Comune(i)
+
+Iscrizione Revisioni
 
 540
 545
@@ -3933,16 +3942,54 @@ Engenriet
 Steinacher
 Salomonstempel
 
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1996
+1994
+1996
+1994
+1996
+1996
+1994
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1996
+1996
+1996
+
 874
 879
 901
 905
-906
-908
-909
-910
 
-Comune(i)
+Unter-Schlatt
+Ober Bad
+Müslen
+Moore bei Steig und
+Schartegg
+Unterloch/Grundlosen
+Ruchweid
+Chellen/Allmeindswald
+ChlosterwaldMoore/Ampferenbödeli
 
 Sennwald
 Wildhaus
@@ -3978,58 +4025,24 @@ Walenstadt
 Walenstadt
 Ebnat-Kappel, Hemberg,
 Wattwil
-Unter-Schlatt
 Hemberg
-Ober Bad
 Hemberg
-Müslen
 Ebnat-Kappel
-Moore bei Steig und Schar- Krummenau
-tegg
-Unterloch/Grundlosen
 Krummenau
-Ruchweid
+Krummenau
 Ebnat-Kappel
-Chellen/Allmeindswald
 Ebnat-Kappel, Hemberg
-ChlosterwaldKrummenau
-Moore/Ampferenbödeli
-
-Iscrizione Revisioni
+Krummenau
 
 1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1996
-1994
 1996
 1996
 1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1996
-1996
-1996
+
+906
+908
+909
+910
 
 1996
 
@@ -4044,10 +4057,6 @@ Iscrizione Revisioni
 1996
 
 1996
-1996
-1996
-1994
-1994
 1996
 1996
 1994
@@ -4128,7 +4137,7 @@ Naserina
 Tobelwald/Guetental
 Nüchenstöck
 
-Krummenau61
+Krummenau63
 Ebnat-Kappel
 Ebnat-Kappel
 Nesslau
@@ -4225,7 +4234,7 @@ Canton Grigioni
 470
 471
 472
-61
+63
 
 26
 
@@ -4571,7 +4580,7 @@ Castrisch
 Sagogn, Schluein
 Mesocco
 Mesocco
-Tujetsch62
+Tujetsch64
 Tujetsch
 
 1998
@@ -4635,7 +4644,7 @@ Tujetsch
 1640
 1643
 1644
-62
+64
 
 28
 
@@ -4676,7 +4685,7 @@ Obersaxen
 1704 Stavels Veders
 Medel (Lucmagn)
 1715 Crap la Crusch
-Vrin63
+Vrin65
 1946 Alp Sura
 Innerferrera
 1954 Gletti/Hubelboda
@@ -4736,7 +4745,7 @@ Bivio
 2156 Passo del Maloja/Aira da
 Stampa
 la Palza
-63
+65
 
 Iscrizione Revisioni
 
@@ -5017,9 +5026,9 @@ Boniswil, Seengen
 Alterswilen
 Kreuzlingen
 Sulgen, Hessenreuti
-Wuppenau64
+Wuppenau66
 Aadorf
-Bichelsee65
+Bichelsee67
 Fischingen
 Fischingen, Wiezikon
 Wilen bei Wil, Busswil
@@ -5048,7 +5057,7 @@ Friltschen
 Eschenz
 Tägerwilen
 Ermatingen, Gottlieben
-Oberneunforn66
+Oberneunforn68
 Egnach, Salmsach
 
 1994
@@ -5064,7 +5073,7 @@ Quinto
 Dalpe
 Chironico
 Fusio
-Aquila67
+Aquila69
 
 1994
 1994
@@ -5132,10 +5141,10 @@ Canton Ticino
 357
 1258
 1715
-64
-65
 66
 67
+68
+69
 
 Alpe Gana
 Campo Solario
@@ -5396,15 +5405,15 @@ Le Chenit
 Le Chenit
 Ballens, Yens
 Chabrey, Champmartin,
-Cudrefin68
-Chevroux69
-Chevroux70
+Cudrefin70
+Chevroux71
+Chevroux72
 Cudrefin
 Chavornay
 Cheseaux-Noréaz,
 Yverdon-les-Bains
 Yvonand
-Yvonand71
+Yvonand73
 Bettens, Bournens
 Ormont-Dessous
 Ormont-Dessus
@@ -5498,20 +5507,20 @@ Les Tenasses
 
 1424 Les Chapelles
 1425 Fessu Derrière
-68
-69
 70
 71
 72
 73
+74
+75
 
 Noville
 Noville
 Noville
-La Rogivue72
+La Rogivue74
 Blonay, Saint-LégierLa Chiésaz
 Rougemont
-Rougemont73
+Rougemont75
 
 1998
 1994
@@ -5613,7 +5622,8 @@ Le Chenit
 Arzier
 Burtigny
 Burtigny
-Ormont-Dessous, Châteaud’Oex
+Ormont-Dessous,
+Château-d’Oex
 Château-d’Oex
 
 1994
@@ -5831,7 +5841,7 @@ La Brévine
 La Sagnette/Les Tourbières Les Verrières
 Le Bied des Ponts-de-Martel Les Ponts-de-Martel
 Le Fanel
-Marin-Epagnier74
+Marin-Epagnier76
 
 1994
 1994
@@ -5891,7 +5901,7 @@ Canton Giura
 1309
 1310
 
-74
+76
 
 Tourbières de Chanteraine
 Neuf Etang
@@ -5912,12 +5922,12 @@ La palude è situata nei Comuni di Marin-Epagnier NE/Gampelen, Ins BE.
 
 Protezione della natura e del paesaggio
 
-Allegato 275
+Allegato 277
 (art. 2)
 
 Elenco delle paludi d’importanza nazionale
 
-75
+77
 
 36
 
@@ -5930,9 +5940,9 @@ dell’ambiente, delle foreste e del paesaggio e presso i Cantoni.
 
 O sulle paludi
 
-Allegato 376
+Allegato 378
 
-76
+78
 
 Abrogato dal n. II cpv. 3 dell’O del 25 feb. 2004, con effetto dal 1° mag. 2004
 (RU 2004 1799).
