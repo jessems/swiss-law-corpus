@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "787.350"
 title: "Dekret zum Schutze der Hallwilerseelandschaft"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/3581/de"
+version: "2005-08-01"
+source: "https://www.lexfind.ch/tolv/3586/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1072"
 format: "pdf"
 ---
@@ -45,6 +45,7 @@ Für die Zonenabgrenzung gilt der Schutzplan Hallwilersee im Massstab
 
 des Baugesetzes vom 19. Januar 1993, in Kraft seit 14. Juli 1993 (SAR
 713.100).
+29 – 1.4.2010
 
 1
 
@@ -61,7 +62,6 @@ Reservatszone
 Sperrzone
 
 § 3
-1
 In der Wasserzone sind Bauten und Anlagen jeder Art, einschliesslich
 Terrainveränderungen wie Abgrabungen, Aufschüttungen und Ablagerungen, untersagt. Ausgenommen sind Bauten und Anlagen des Gewässerschutzes und zur Ufersicherung sowie in dem im Schutzplan bezeichneten
 Bereich der Spezialzone bauliche Anlagen für den Wassersport und die
@@ -78,6 +78,8 @@ Vorschriften.
 4
 Im Übrigen ist der Gemeingebrauch im Rahmen der Gesetzgebung über
 die Schifffahrt gestattet.
+1
+
 § 4
 Die Reservatszone dient der Erhaltung und Förderung der einheimischen
 Pflanzen und Tiere, vor allem der gefährdeten Arten.
@@ -106,6 +108,8 @@ Terrainveränderungen wie Abgrabungen, Aufschüttungen und Ablage-
 3) SAR 785.110
 
 2
+
+29 – 1.4.2010
 
 Hallwilerseeschutzdekret
 
@@ -155,6 +159,7 @@ zulässig. Sie und ihre Installationen müssen dem Schenkungsvertrag über
 2) Eingefügt durch Dekret vom 22. März 2005, in Kraft seit 1. Mai 2005 (AGS
 
 2005 S. 132).
+29 – 1.4.2010
 
 3
 
@@ -207,6 +212,8 @@ Abteilung Kultur, eingesehen werden.
 
 4
 
+29 – 1.4.2010
+
 Hallwilerseeschutzdekret
 
 787.350
@@ -256,6 +263,8 @@ durch § 32 lit. c des Dekrets über die Rechnungslegung und
 Vermögensverwaltung (DRV) vom 11. Januar 2005, in Kraft seit 1. August
 2005 (AGS 2005 S. 242).
 
+29 – 1.4.2010
+
 5
 
 787.350
@@ -268,11 +277,11 @@ Zonen dürfen nur unterhalten werden.
 Inkrafttreten
 
 § 13
-1
 Dieses Dekret tritt 8 Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
 2
 Die Verordnung über den Schutz des Hallwilersees und seiner Ufer vom
 27. Juli 1956 1) ist aufgehoben.
+1
 
 Veröffentlichung: 19. Juli 1986
 
@@ -281,7 +290,10 @@ AGS 1996 S. 1, 181
 AGS 2002 S. 23, 177
 AGS 2004 S. 86
 AGS 2005 S. 134
+AGS 2007 S. 222
 
 1) AGS Bd. 4 S. 459
 
 6
+
+29 – 1.4.2010
