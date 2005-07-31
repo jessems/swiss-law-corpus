@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/174"
 title: "Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (OPV)"
 short: "OPV"
 lang: "it"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20050401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20050401-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dei vegetali
 916.20
 
 (OPV)
-del 28 febbraio 2001 (Stato 22 marzo 2005)
+del 28 febbraio 2001 (Stato 5 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 149 capoverso 2, 152, 153, 168, 177 e 180 capoverso 3 della legge
@@ -72,7 +72,7 @@ RS 172.010
 6
 RS 946.51
 7
-Nuovo testo giusta il n. I dell'O dell'11 mar. 2005 (RU 2005 1443).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
 
 1
 
@@ -141,11 +141,11 @@ parti vive di piante:
 9.12 polline vivo,
 10.13gemme, talee, marze,
 
-Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
@@ -221,7 +221,7 @@ piattaforme di carico, spalliere di palette, paglioli ed accessori.
 
 Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Introdotta dal n. I dell'O dell'11 mar. 2005 (RU 2005 1443).
+Introdotta dal n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
 
 3
 
@@ -294,12 +294,12 @@ a.
 soddisfano le esigenze di cui al capoverso 1 e all’allegato 4, parte B;
 
 Nuovo testo giusta il n. I dell’O del 16 giu. 2003 (RU 2003 1858).
-Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta il n. I dell'O dell'11 mar. 2005 (RU 2005 1443).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
 Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 Protezione dei vegetali
@@ -387,7 +387,7 @@ di importazione.23
 
 Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 Nuovo testo giusta il n. I dell’O del 16 giu. 2003 (RU 2003 1858).
 
@@ -511,19 +511,17 @@ campioni e analizzarli o farli analizzare.
 4 Le operazioni di scarico e ricarico, di apertura e richiusura dei colli nonché gli altri
 
 maneggi necessari per il controllo incombono al vettore.
-5 Se il controllo dura più di 24 ore, l’invio deve essere posto in quarantena, in un
 
-luogo adeguato, fino al momento in cui sia noto l’esito dell’esame. Le disposizioni
 26
 27
 28
 29
 
-Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 RS 631.242.04
-Nuovo testo giusta il n. I dell'O dell'11 mar. 2005 (RU 2005 1443).
-Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 7
@@ -532,6 +530,9 @@ Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 200
 
 Agricoltura
 
+5 Se il controllo dura più di 24 ore, l’invio deve essere posto in quarantena, in un
+
+luogo adeguato, fino al momento in cui sia noto l’esito dell’esame. Le disposizioni
 dell’articolo 31 capoverso 2 si applicano per analogia. Le spese per il trasporto e
 l’immagazzinamento sono a carico del vettore.
 Art. 11
@@ -590,7 +591,7 @@ b.
 non sono state oggetto di una dichiarazione doganale o tale dichiarazione
 contiene indicazioni false.
 
-Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 Protezione dei vegetali
@@ -649,8 +650,8 @@ durante il transito di merci, l’ufficio competente può vincolare il transito 
 31
 32
 
-Nuovo testo giusta il n. I dell'O dell'11 mar. 2005 (RU 2005 1443).
-Introdotto dal n. I dell'O dell'11 mar. 2005 (RU 2005 1443).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
+Introdotto dal n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
 
 9
 
@@ -812,9 +813,9 @@ controllo di cui al capoverso 1 verte inoltre:
 35
 
 RS 814.911
-Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 11
@@ -881,9 +882,9 @@ pericolosi menzionati negli allegati 1 e 2.
 
 12
 
-Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 Protezione dei vegetali
@@ -956,7 +957,7 @@ d.
 
 applicano le istruzioni emanate dall’ufficio competente in virtù dell’articolo 19 e le misure di lotta di cui all’articolo 29;
 
-Introdotta dal n. I dell'O dell'11 mar.2005 (RU 2005 1443).
+Introdotta dal n. I dell’O dell’11 mar.2005 (RU 2005 1443).
 
 13
 
@@ -974,7 +975,8 @@ dipartimenti competenti emanano le prescrizioni di esecuzione concernenti
 l’obbligo di tenere il registro di cui al capoverso 1 lettera b.
 
 Sezione 2:39
-Omologazione per il trattamento e la marchiatura di materiali da imballaggio in legno non lavorato
+Omologazione per il trattamento e la marchiatura di materiali
+da imballaggio in legno non lavorato
 Art. 24a
 
 Omologazione
@@ -1020,7 +1022,7 @@ e.
 
 designano una persona responsabile del rispetto delle esigenze di cui all’allegato 8a.
 
-Introdotta dal n. I dell'O dell'11 mar.2005 (RU 2005 1443).
+Introdotta dal n. I dell’O dell’11 mar.2005 (RU 2005 1443).
 
 Protezione dei vegetali
 
@@ -1082,8 +1084,8 @@ la presenza di un organismo determinato nelle colture.
 40
 41
 
-Introdotta dal n. I dell'O dell'11 mar.2005 (RU 2005 1443).
-Abrogata dal n. I dell'O dell'11 mar.2005 (RU 2005 1443).
+Introdotta dal n. I dell’O dell’11 mar.2005 (RU 2005 1443).
+Abrogata dal n. I dell’O dell’11 mar.2005 (RU 2005 1443).
 
 15
 
@@ -1135,8 +1137,7 @@ sempreché sia esclusa la diffusione di organismi nocivi particolarmente pericol
 
 c.
 
-vietare la coltivazione o la piantagione di vegetali ospiti in una parcella
-contaminata da un organismo nocivo particolarmente pericoloso o da un suo
+vietare la coltivazione o la piantagione di vegetali ospiti in una parcella contaminata da un organismo nocivo particolarmente pericoloso o da un suo
 vettore, fino a che sia terminato il rischio di contaminazione;
 
 d.
@@ -1345,8 +1346,7 @@ per le misure di lotta che vanno oltre quelle previste nelle direttive dell’uf
 
 d.
 
-per le spese causate da misure di lotta adottate dai Cantoni nelle zone
-contaminate, come la distruzione e l’eliminazione dei vegetali e delle parti di
+per le spese causate da misure di lotta adottate dai Cantoni nelle zone contaminate, come la distruzione e l’eliminazione dei vegetali e delle parti di
 vegetali contaminate; sono salve le misure di lotta riconosciute dall’UFAG,
 adottate per far fronte a un pericolo di diffusione particolarmente elevato,
 nonché le misure di cui all’articolo 17 capoverso 3;
@@ -1445,8 +1445,8 @@ produttrice.
 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004
 (RU 2003 4925).
 RS 921.01
-Nuovo testo giusta in n. I dell’O dell'11 mar. 2005 (RU 2005 1443).
-Nuovo testo giusta in n. I dell’O dell'11 mar. 2005 (RU 2005 1443).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
 
 Protezione dei vegetali
 
@@ -1498,8 +1498,7 @@ piante richiesti per la messa in commercio delle merci all’interno del Paese;
 d.
 
 eseguono le misure fitosanitarie necessarie durante la produzione di sementi
-e di tuberi-seme, d’intesa con i servizi incaricati dell’esecuzione delle disposizioni concernenti la messa in commercio di sementi e di tuberi-seme e
-delle organizzazioni professionali interessate;
+e di tuberi-seme, d’intesa con i servizi incaricati dell’esecuzione delle disposizioni concernenti la messa in commercio di sementi e di tuberi-seme e delle organizzazioni professionali interessate;
 
 e.
 
@@ -1670,8 +1669,8 @@ e.
 
 per il rilascio del passaporto sostitutivo di cui all’articolo 22;
 
-Nuovo testo giusta in n. I dell’O dell'11 mar. 2005 (RU 2005 1443).
-Nuovo testo giusta in n. I dell’O dell'11 mar. 2005 (RU 2005 1443).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
 
 23
 
@@ -1699,14 +1698,39 @@ re le tasse di cui al capoverso 1.
 
 controlli supplementari, per la concessione dell’autorizzazione di importazione di
 cui all’articolo 5.
-6 Del rimanente, all’ambito agricolo si applica l’ordinanza del 18 ottobre 200054
+6 Per il resto si applicano:
 
-sulle tasse UFAG.
+a.
+
+l’ordinanza del 18 ottobre 200054 concernente le tasse dell’Ufficio federale
+dell’agricoltura, negli ambiti di esecuzione di detto Ufficio (art. 41 cpv. 1);
+
+b.
+
+l’ordinanza del 3 giugno 200555 sugli emolumenti dell’UFAFP, negli ambiti
+di esecuzione di detto Ufficio (art. 41 cpv. 2).56
 
 Capitolo 8: Procedura di opposizione
 Art. 49
 Contro le decisioni prese in base all’articolo 41 capoversi 1 e 3 può essere mossa
 opposizione presso l’UFAG entro il termine di dieci giorni.
+
+53
+54
+55
+56
+
+24
+
+Introdotta dal n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
+RS 910.11
+RS 814.014
+Nuovo testo giusta l’art. 8 n. 2 dell’O del 3 giu. 2005 sugli emolumenti dell’UFAFP,
+in vigore dal 1° ago. 2005 (RS 814.014).
+
+Protezione dei vegetali
+
+916.20
 
 Capitolo 9: Disposizioni finali
 Art. 50
@@ -1714,78 +1738,49 @@ Art. 50
 Diritto previgente: abrogazione
 
 Sono abrogati i seguenti atti normativi:
-
-53
-54
-55
-
-56
-57
-
-24
-
 1.
 
-l’ordinanza del 5 marzo 196255 sulla protezione dei vegetali;
+l’ordinanza del 5 marzo 196257 sulla protezione dei vegetali;
 
 2.
 
-l’ordinanza del DFE del 25 gennaio 198256 concernente l’obbligo di segnalare i fitofagi e le malattie di pericolo generale;
+l’ordinanza del DFE del 25 gennaio 198258 concernente l’obbligo di segnalare i fitofagi e le malattie di pericolo generale;
 
 3.
 
-il decreto del Consiglio federale del 5 marzo 196257 concernente la lotta
+il decreto del Consiglio federale del 5 marzo 196259 concernente la lotta
 contro la rogna nera e il nematode delle patate;
-
-Introdotta dal n. I dell’O dell'11 mar. 2005 (RU 2005 1443).
-RS 910.11
-[RU 1962 202 801, 1968 1453 n. II cpv. 2 n. 9, 1972 2700, 1974 1227, 1977 931,
-1979 750, 1982 1508, 1984 298, 1985 670 n. I 9, 1986 1420, 1989 86 300, 1990 770,
-1993 104 art. 43 n. 1, 1995 2006 4932 art. 3 n. 16 5627, 1997 1219, 1999 303 n. I 15,
-2000 312 n. I art. 24]
-[RU 1982 151, 1983 1333, 1989 346, 1996 101, 1999 407 n. I 3]
-[RU 1962 242, 1968 1453 n. II cpv. 2 n. 11, 1972 2700 n. II, 1999 303 n. I 16]
-
-Protezione dei vegetali
-
-916.20
 
 4.
 
-l’ordinanza del 28 aprile 198258 sulla lotta contro la cocciniglia di San José,
+l’ordinanza del 28 aprile 198260 sulla lotta contro la cocciniglia di San José,
 la necrosi batterica e le virosi degli alberi da frutta, di generale pericolo;
 
 5.
 
-l’ordinanza del DFE del 17 giugno 198759 che stabilisce la tolleranza e la
+l’ordinanza del DFE del 17 giugno 198761 che stabilisce la tolleranza e la
 campionatura applicabili al momento del controllo fitosanitario di lotti di
 frutta importata dall’Italia, ai fini di scoprire l’eventuale contaminazione da
 cocciniglia di San José;
 
 6.
 
-l’ordinanza del 30 novembre 199260 sulla protezione delle essenze forestali.
+l’ordinanza del 30 novembre 199262 sulla protezione delle essenze forestali.
 
 Art. 51
 
 Diritto vigente: modifiche
 
 Gli atti normativi seguenti sono modificati come segue:
-1. Ordinanza del 19 agosto 1981 61 sulla conservazione delle specie
+1. Ordinanza del 19 agosto 1981 63 sulla conservazione delle specie
 Art. 2 cpv. 1
 ...
-2. Ordinanza del 25 agosto 1999 62 sull’emissione deliberata nell’ambiente
+2. Ordinanza del 25 agosto 1999 64 sull’emissione deliberata nell’ambiente
 Art. 2 cpv. 5
 ...
 Art. 13 cpv. 2 lett. c, i e j
 ...
-Art. 28 cpv. 1 lett. c e i
-...
-3. Ordinanza del 30 novembre 1992 63 sulle foreste
-Art. 22 cpv. 2 bis
-...
-Art. 30 cpv. 4
-...
+57
 
 58
 59
@@ -1793,13 +1788,19 @@ Art. 30 cpv. 4
 61
 62
 63
+64
 
+[RU 1962 202 801, 1968 1453 n. II cpv. 2 n. 9, 1972 2700, 1974 1227, 1977 931,
+1979 750, 1982 1508, 1984 298, 1985 670 n. I 9, 1986 1420, 1989 86 300, 1990 770,
+1993 104 art. 43 n. 1, 1995 2006 4932 art. 3 n. 16 5627, 1997 1219, 1999 303 n. I 15,
+2000 312 n. I art. 24]
+[RU 1982 151, 1983 1333, 1989 346, 1996 101, 1999 407 n. I 3]
+[RU 1962 242, 1968 1453 n. II cpv. 2 n. 11, 1972 2700 n. II, 1999 303 n. I 16]
 [RU 1982 707, 1991 1066, 1995 5630, 1996 1036, 1997 1223, 1999 303 n. I 17]
 [RU 1987 918, 1996 102]
 [RU 1993 104 706, 1995 4932 art. 3 n. 19, 2000 703 n. II 18]
 RS 453. La modificazione qui appresso è inserita nell’O menzionata.
 RS 814.911. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 921.01. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 25
 
@@ -1807,12 +1808,19 @@ RS 921.01. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Agricoltura
 
-4. Ordinanza del 6 dicembre 1994 64 sulle indennità nell’agricoltura
+Art. 28 cpv. 1 lett. c e i
+...
+3. Ordinanza del 30 novembre 1992 65 sulle foreste
+Art. 22 cpv. 2 bis
+...
+Art. 30 cpv. 4
+...
+4. Ordinanza del 6 dicembre 1994 66 sulle indennità nell’agricoltura
 Art. 1 lett. d
 ...
 Art. 13 cpv. 1 bis
 ...
-5. Ordinanza del 18 ottobre 2000 65 concernente le tasse dell’Ufficio federale
+5. Ordinanza del 18 ottobre 2000 67 concernente le tasse dell’Ufficio federale
 dell’agricoltura
 Art. 2 cpv. 2 bis
 ...
@@ -1833,33 +1841,44 @@ che necessita di un passaporto delle piante conformemente all’articolo 17 capo
 in commercio senza tale passaporto sino al 15 settembre 2001. Le aziende che
 mettono in commercio tali merci inoltrano la domanda di omologazione entro il
 15 luglio 2001.
+
+65
+66
+67
+
+26
+
+RS 921.01. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 916.013. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 910.11. La modificazione qui appresso è inserita nell’O menzionata.
+
+Protezione dei vegetali
+
 Art. 53
+
+916.20
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2001.
 
-Disposizione finali della modifica del 20 aprile 200466
+Disposizione finali della modifica del 20 aprile 200468
 I vegetali di cui al punto 21 parte B dell’allegato 4, che erano prodotti e mantenuti in
 campi situati in una zona ufficialmente dichiarata «zona di sicurezza» giusta il
 diritto previgente possono essere introdotti e messi in commercio nelle zone protette
 definite al punto 21 parte B del suddetto allegato fino al 1° aprile 2005.
 
-64
-65
-66
+68
 
-26
-
-RS 916.013. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 910.11. La modificazione qui appresso è inserita nell’O menzionata.
 RU 2004 2201
+
+27
 
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
-Allegato 167
+Allegato 169
 (art. 1, 3–5, 16, 17, 20, 22, 24, 26–30, 34, 40, 41 e 46)
 
 Parte A
@@ -1941,15 +1960,15 @@ Diabrotica virgifera Le Conte
 
 Heliothis zea (Boddie)
 
-67
+69
+
+28
 
 Aggiornato giusta il n. II dell’O del 16 giu. 2003 (RU 2003 1858).
 
-27
+Protezione dei vegetali
 
 916.20
-
-Agricoltura
 
 11.1
 
@@ -2053,14 +2072,14 @@ Rhagoletis fausta (Osten-Sacken)
 Rhagoletis mendax Curran
 (u) Rhagoletis pomonella (Walsh)
 
-28
+29
 
-Protezione dei vegetali
+916.20
+
+Agricoltura
 
 (v)
 (w)
-
-916.20
 
 Rhagoletis ribicola Doane
 Rhagoletis suavis (Loew)
@@ -2175,17 +2194,18 @@ Virus, ed organismi patogeni virus-simili, della patata, quali:
 (a) Andean potato latent virus
 (b) Andean potato mottle virus
 (c) Arracacha virus B, oca strain
-29
 
-916.20
+30
 
-Agricoltura
+Protezione dei vegetali
 
 (d)
 (e)
 (f)
 (g)
 3.
+
+916.20
 
 Potato black ringspot virus
 Potato spindle tuber viroid
@@ -2255,12 +2275,11 @@ Globodera rostochiensis (Wollenweber) Behrens
 3.
 
 Heliothis armigera (Hübner)
-
-30
+31
 
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
 4.– 6.2 ...
 7.
@@ -2308,17 +2327,17 @@ Organismi nocivi particolarmente pericolosi di cui deve essere
 vietata l’introduzione e la diffusione in alcune zone protette
 Specie
 
-Zona(e) protetta(e)
-
 ...
 
-31
+32
+
+Zona(e) protetta(e)
 
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
-Allegato 268
+Allegato 270
 (art. 1, 3–5, 16, 17, 20, 22, 24, 26–30, 34, 40, 41 e 46)
 
 Parte A
@@ -2407,18 +2426,16 @@ Sementi di Cruciferae, Graminae e Trifolium spp.,
 originarie di Argentina, Australia, Bolivia, Cile,
 Nuova Zelanda e Uruguay
 
-68
-
-32
+70
 
 Aggiornato giusta il n. I dell’O del DFE del 15 apr. 2002 (RU 2002 945), il n. I cpv. 1
-dell’O del DFE del 13 mar. 2003 (RU 2003 548), il n. II dell’O del 16 giu. 2003 (RU
-2003 1858), il n. I dell’O del DFE del 20 apr. 2004 (RU 2004 2201) ed il n. I dell’O del
-DFE del 14 feb. 2004 (RU 2005 1103).
+dell’O del DFE del 13 mar. 2003 (RU 2003 548), il n. II dell’O del 16 giu. 2003
+(RU 2003 1858), il n. I dell’O del DFE del 20 apr. 2004 (RU 2004 2201) ed il n. I dell’O
+del DFE del 14 feb. 2004 (RU 2005 1103).
+
+33
 
 916.20
-
-Protezione dei vegetali
 
 19.
 
@@ -2430,6 +2447,8 @@ Protezione dei vegetali
 28.
 
 29.
+
+Agricoltura
 
 Specie
 
@@ -2502,12 +2521,14 @@ Specie
 2.
 3.
 
-Oggetto della contaminazione
+34
 
 Alternaria alternata (Fr.)
 Keissler (isolati patogeni extraeuropei)
 Anisogramma anomala (Peck)
 E. Müller
+
+Oggetto della contaminazione
 
 Vegetali di Cydonia Mill., Malus Mill. e Pyrus L.,
 destinati alla piantagione, ad eccezione delle
@@ -2523,11 +2544,9 @@ Vegetali di Pinus L., ad eccezione dei frutti e delle
 sementi, corteccia separata dal tronco e legname di
 Pinus L.
 
-33
-
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
 Specie
 
@@ -2636,11 +2655,11 @@ virus (*)
 In Svizzera Cherry leafroll virus non si trova su Rubus L.
 In Svizzera Prunus necrotic ringsport virus non si trova su Rubus L.
 
-34
+35
 
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
 Sezione II
 Organismi nocivi particolarmente pericolosi di cui sia nota la presenza
@@ -2717,6 +2736,8 @@ b. Batteri
 
 1.
 
+36
+
 Specie
 
 Oggetto della contaminazione
@@ -2727,9 +2748,9 @@ Davis et al.
 
 Sementi di Medicago sativa L.
 
-35
-
 916.20
+
+Protezione dei vegetali
 
 Specie
 
@@ -2743,8 +2764,6 @@ Specie
 8.
 9.
 10.
-
-Agricoltura
 
 Oggetto della contaminazione
 
@@ -2836,8 +2855,6 @@ Sementi di Helianthus annuus L.
 7.
 8.
 
-36
-
 Phialophora cinerescens
 (Wollenweber) van Beyma
 Phytophthora fragariae
@@ -2845,9 +2862,11 @@ Hickman var. fragariae
 Plasmopara halstedii
 (Farlow) Berl. & de Toni
 
+37
+
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
 Specie
 
@@ -2961,11 +2980,11 @@ delle sementi
 
 13.
 
-37
+38
 
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
 Parte B
 Organismi nocivi particolarmente pericolosi di cui deve essere
@@ -3009,13 +3028,13 @@ b. Batteri
 
 2.
 
-38
+39
 
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
-Allegato 369
+Allegato 371
 (art. 4 e 40)
 
 Parte A
@@ -3036,7 +3055,9 @@ Merci di cui è vietata l’importazione
 
 9.2
 
-69
+71
+
+40
 
 Descrizione
 
@@ -3093,11 +3114,9 @@ Aggiornato giusta i n. I delle O del DFE del 15 apr. 2002 (RU 2002 945), del
 cpv. 1 dell’O del DFE del 20 apr. 2004 (RU 2004 2201) e dal n. I dell’O del DFE del
 14 feb. 2004 (RU 2005 1103).
 
-39
-
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
 Descrizione
 
@@ -3142,8 +3161,6 @@ Lituania
 
 15.
 18.
-
-40
 
 Vegetali di Solanaceae destinati alla
 piantagione, ad eccezione delle sementi e
@@ -3193,11 +3210,15 @@ Nuova Zelanda, del Canada e degli
 stati continentali degli Stati Uniti
 d’America.
 
+41
+
 916.20
 
-Protezione dei vegetali
-
 19.
+
+42
+
+Agricoltura
 
 Descrizione
 
@@ -3216,19 +3237,15 @@ piantagione, ad eccezione delle sementi
 Tutti i Paesi, ad eccezione dei Paesi
 europei e mediterranei
 
-41
-
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
 Parte B
 Merci di cui è vietata l’introduzione in alcune zone protette
 Descrizione
 
 1.
-
-42
 
 Zone protette
 
@@ -3268,11 +3285,13 @@ essere introdotti nelle zone protette da
 Erwinia amylovora (Burr.) Winsl. et al.
 dei Paesi membri della Comunità europea.
 
+43
+
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
-Allegato 470
+Allegato 472
 (art. 5, 8, 11, 17, 20 e 40)
 
 Parte A
@@ -3341,19 +3360,19 @@ all’articolo 8 della presente ordinanza, del
 principio attivo, della pressione (psi o kPa) e
 della concentrazione (%).
 
-70
+72
 
 Aggiornato giusta i n. I delle O del DFE del 15 apr. 2002 (RU 2002 945), del
 13 mar. 2003 (RU 2003 548), i n. II delle O del 16 giu. 2003 (RU 2003 1858), del
-16 giu. 2003 (RU 2004 1435), il n. I cpv. 1 dell’O del DFE del 20 apr. 2004 (RU 2004
-2201) ed n. I dell’O del DFE del 14 feb. 2004 (RU 2005 1103). Vedi anche le disp. fin.
-della modificazione del 20 apr. 2004 qui avanti.
+16 giu. 2003 (RU 2004 1435), il n. I cpv. 1 dell’O del DFE del 20 apr. 2004
+(RU 2004 2201) ed n. I dell’O del DFE del 14 feb. 2004 (RU 2005 1103). Vedi anche le
+disp. fin. della modificazione del 20 apr. 2004 qui avanti.
 
-43
+44
 
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
 Merci
 
@@ -3408,7 +3427,8 @@ presente ordinanza,
 oppure
 b) adeguata fumigazione secondo una specifica
 approvata dall’UFAFP. Constatazione,
-comprovata da relativa indicazione, sui certificati di cui all’articolo 8 della presente
+comprovata da relativa indicazione, sui
+certificati di cui all’articolo 8 della presente
 ordinanza, del principio attivo, della temperatura minima del legname, del dosaggio
 (g/m3) e del tempo d’esposizione (ore).
 Constatazione ufficiale che il legname:
@@ -3440,16 +3460,19 @@ principio attivo, della temperatura minima
 del legname, del dosaggio (g/m3) e del tempo d’esposizione (ore),
 oppure
 e) è stato sottoposto a una adeguata impregnazione chimica sotto pressione con un prodotto approvato dall’UFAFP. Constatazione,
-comprovata da relativa indicazione, sui certificati di cui all’articolo 8 della presente
-ordinanza, del principio attivo, della pres-
+comprovata da relativa indicazione, sui
+certificati di cui all’articolo 8 della presente
+ordinanza, del principio attivo, della pressione (psi o kPa) e della concentrazione (%).
 
-44
+45
 
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
 Merci
+
+Esigenze particolari
 
 1.4
 
@@ -3485,9 +3508,6 @@ ma compreso quello che non ha
 conservato la superficie rotonda
 naturale, originario di Russia, Kazakistan e Turchia.
 
-Esigenze particolari
-
-sione (psi o kPa) e della concentrazione (%).
 Constatazione ufficiale che il legname:
 a) è ottenuto da legname rotondo scortecciato
 oppure
@@ -3534,18 +3554,18 @@ marchio «kiln-dried» o «K.D.» o da un altro
 marchio internazionalmente riconosciuto,
 apposto sul legno o sul suo imballaggio conformemente agli usi commerciali correnti,
 oppure
-d) è stato sottoposto a un adeguato trattamento
-termico durante il quale la parte più interna
 
-45
+46
 
 916.20
 
-Merci
+Protezione dei vegetali
 
 1.6
 
-46
+Merci
+
+Esigenze particolari
 
 A prescindere dalla sua inclusione nei
 codici NC elencati nell’allegato 5,
@@ -3572,10 +3592,8 @@ diversi da:
 Stati Uniti d’America, in cui Bursaphelenchus xylophilus (Steiner e
 Bührer) Nickle et al. è notoriamente presente.
 
-Agricoltura
-
-Esigenze particolari
-
+d) è stato sottoposto a un adeguato trattamento
+termico durante il quale la parte più interna
 del legname è stata mantenuta per almeno
 30 minuti a una temperatura minima di 56
 °C. Constatazione, comprovata da relativo
@@ -3618,11 +3636,10 @@ del legname, del dosaggio (g/m3) e del tempo d’esposizione (ore),
 oppure
 d) è stato sottoposto a una adeguata impregnazione chimica sotto pressione con un prodotto approvato dall’UFAFP. Constatazione,
 comprovata da relativa indicazione, sui certificati di cui all’articolo 8 della presente
-ordinanza, del principio attivo, della pressione (psi o kPa) e della concentrazione (%).
+
+47
 
 916.20
-
-Protezione dei vegetali
 
 Merci
 
@@ -3649,11 +3666,14 @@ piattaforme di carico, spalliere di
 palette, correntemente utilizzati per il
 trasporto di oggetti di qualsiasi tipo,
 ad eccezione del legno grezzo di
-spessore uguale o inferiore a 6 mm e
-del legno trasformato mediante colla,
+
+48
+
+Agricoltura
 
 Esigenze particolari
 
+ordinanza, del principio attivo, della pressione (psi o kPa) e della concentrazione (%).
 oppure
 e) è stato sottoposto a un adeguato trattamento
 termico durante il quale la parte più interna
@@ -3697,12 +3717,11 @@ Il materiale da imballaggio in legno deve:
 – essere ottenuto da legname rotondo scortecciato,
 e
 – essere soggetto ad una delle misure approvate di cui all’allegato I della Norma internazionale FAO per le misure fitosanitarie
-n. 15 sugli Orientamenti per la regolamentazione del materiale da imballaggio in
-legno negli scambi internazionali,
-
-47
+n. 15 sugli Orientamenti per la regolamen-
 
 916.20
+
+Protezione dei vegetali
 
 2.1
 
@@ -3710,18 +3729,18 @@ legno negli scambi internazionali,
 
 3.
 
-48
-
-Agricoltura
-
 Merci
 
 Esigenze particolari
 
+spessore uguale o inferiore a 6 mm e
+del legno trasformato mediante colla,
 calore e pressione, o una combinazione di questi fattori, originario di Paesi
 diversi dagli Stati membri della
 Comunità europea.
 
+tazione del materiale da imballaggio in
+legno negli scambi internazionali,
 e
 – essere contrassegnato con:
 a) il codice ISO a due lettere del Paese, un
@@ -3765,8 +3784,6 @@ c) è stato scortecciato e disinfettato mediante
 un adeguato trattamento termico ad aria o
 ad acqua,
 oppure
-d) nel caso di legname segato, con o senza
-residui di corteccia attaccati, è stato essiccato al forno al fine di portare il suo tenore
 
 Legname di Acer saccharum Marsh.,
 compreso quello che non ha conservato la superficie rotonda naturale, ad
@@ -3790,17 +3807,28 @@ legno, comprese le doghe, ove esistano prove documentate che il legname è stato
 mediante un trattamento termico
 con raggiungimento di una temperatura minima di 176 °C per
 20 minuti,
-ma compreso quello che non ha
-conservato la superficie rotonda
+
+49
 
 916.20
 
-Protezione dei vegetali
-
 Merci
 
+Esigenze particolari
+
+ma compreso quello che non ha
+conservato la superficie rotonda
 originale, originario degli Stati Uniti
 d’America.
+
+d) nel caso di legname segato, con o senza
+residui di corteccia attaccati, è stato essiccato al forno al fine di portare il suo tenore
+di acqua, espresso in percentuale della materia secca, al di sotto del 20 % nel corso del
+trattamento, effettuato secondo norme adeguate in materia di tempo e temperatura.
+Constatazione, comprovata dal marchio
+«kiln-dried» o «K.D.» o da un altro marchio
+internazionalmente riconosciuto, apposto
+sul legno o sul suo imballaggio conformemente agli usi commerciali correnti.
 
 4.
 5.
@@ -3841,14 +3869,10 @@ Canada,
 Uniti d’America o dell’Armenia,
 – Populus L., originario del continente americano.
 
-Esigenze particolari
+50
 
-di acqua, espresso in percentuale della materia secca, al di sotto del 20 % nel corso del
-trattamento, effettuato secondo norme adeguate in materia di tempo e temperatura.
-Constatazione, comprovata dal marchio
-«kiln-dried» o «K.D.» o da un altro marchio
-internazionalmente riconosciuto, apposto
-sul legno o sul suo imballaggio conformemente agli usi commerciali correnti.
+Agricoltura
+
 Constatazione ufficiale che il legname è stato
 essiccato al forno al fine di portare il suo tenore
 di acqua, espresso in percentuale della materia
@@ -3883,12 +3907,10 @@ dall’UFAFP. Constatazione, comprovata da
 relativa indicazione, sui certificati di cui
 all’articolo 8 della presente ordinanza, del
 principio attivo, della temperatura minima
-del legname, del dosaggio (g/m3) e del tempo d’esposizione (ore),
-oppure
-
-49
 
 916.20
+
+Protezione dei vegetali
 
 Merci
 
@@ -3911,16 +3933,11 @@ Paesi non europei.
 Legname utilizzato per fissare o
 sostenere un carico diverso dal legname, compreso quello che non ha
 conservato la superficie rotonda
-naturale, ad eccezione del legno
-grezzo di spessore uguale o inferiore a
-6 mm e del legno trasformato median-
-
-50
-
-Agricoltura
 
 Esigenze particolari
 
+del legname, del dosaggio (g/m3) e del tempo d’esposizione (ore),
+oppure
 d) è stato sottoposto a un adeguato trattamento
 termico durante il quale la parte più interna
 del legname è stata mantenuta per almeno
@@ -3961,21 +3978,24 @@ del legname è stata mantenuta per almeno
 Il legname:
 a) è ottenuto da legno rotondo scortecciato, ed:
 – è soggetto ad una delle misure approvate
-di cui all’allegato I della Norma internazionale FAO per le misure fitosanitarie n.
-15 sugli Orientamenti per la regolamentazione del materiale da imballaggio in
+di cui all’allegato I della Norma interna-
+
+51
 
 916.20
-
-Protezione dei vegetali
 
 Merci
 
 Esigenze particolari
 
-te colla, calore e pressione, o una
+naturale, ad eccezione del legno
+grezzo di spessore uguale o inferiore a
+6 mm e del legno trasformato mediante colla, calore e pressione, o una
 combinazione di questi fattori, originario di Paesi diversi dagli Stati
 membri della Comunità europea.
 
+zionale FAO per le misure fitosanitarie n.
+15 sugli Orientamenti per la regolamentazione del materiale da imballaggio in
 legno negli scambi internazionali,
 e
 – è contrassegnato almeno con il codice
@@ -4020,11 +4040,6 @@ seconda dei casi, constatazione ufficiale che
 nessun sintomo di Melampsora medusae
 Thümen è stato osservato nel luogo di produzione o nelle immediate vicinanze dall’inizio
 dell’ultimo ciclo vegetativo completo.
-Ferme restando le disposizioni applicabili ai
-vegetali di cui all’allegato 3, parte A, punto 2,
-constatazione ufficiale che i vegetali sono
-originari di zone riconosciute indenni da
-Ceratocystis fagacearum (Bretz) Hunt.
 
 8.1
 
@@ -4054,16 +4069,19 @@ Pseudotsuga Carr. e Tsuga Carr.,
 destinati alla piantagione,
 ad eccezione delle sementi
 
-11.01 Vegetali di Quercus L., ad eccezione
-dei frutti e delle sementi, originari
-degli Stati Uniti d’America
+52
 
-51
+Agricoltura
 
 916.20
 
+Protezione dei vegetali
+
 Merci
 
+11.01 Vegetali di Quercus L., ad eccezione
+dei frutti e delle sementi, originari
+degli Stati Uniti d’America
 11.1 Vegetali di Castanea Mill. e Quercus
 L., ad eccezione dei frutti e delle
 sementi, originari di Paesi non europei
@@ -4076,19 +4094,13 @@ alla piantagione, ad eccezione
 delle sementi, originari del Canada
 e degli Stati Uniti d’America
 
-12.
-
-52
-
-Vegetali di Platanus L., destinati alla
-piantagione, ad eccezione delle
-sementi, originari degli Stati Uniti
-d’America o dell’Armenia.
-
-Agricoltura
-
 Esigenze particolari
 
+Ferme restando le disposizioni applicabili ai
+vegetali di cui all’allegato 3, parte A, punto 2,
+constatazione ufficiale che i vegetali sono
+originari di zone riconosciute indenni da
+Ceratocystis fagacearum (Bretz) Hunt.
 Fermi restando i divieti applicabili ai vegetali
 di cui all’allegato 3, parte A, punto 2 e
 all’allegato 4, parte A, sezione I, punto 11.01,
@@ -4130,60 +4142,27 @@ menzionato sui certificati di cui all’articolo 8 della presente ordinanza alla
 «Dichiarazione supplementare» e dichiarato
 indenne da Anisogramma anomala (Peck)
 E. Müller.
+
+53
+
+916.20
+
+12.
+
+Merci
+
+Esigenze particolari
+
+Vegetali di Platanus L., destinati alla
+piantagione, ad eccezione delle
+sementi, originari degli Stati Uniti
+d’America o dell’Armenia.
+
 Constatazione ufficiale che nessun sintomo di
 Ceratocystis fimbriata f.sp. platani Walter è
 stato osservato nel luogo di produzione o nelle
 sue immediate vicinanze dall’inizio dell’ultimo
 ciclo vegetativo completo.
-
-916.20
-
-Protezione dei vegetali
-
-Merci
-
-13.1 Vegetali di Populus L., destinati
-alla piantagione, ad eccezione
-delle sementi originari di Paesi
-terzi
-
-13.2 Vegetali di Populus L., ad eccezione dei frutti e delle sementi,
-originari di Paesi d’America
-
-14.
-
-Vegetali di Ulmus L., destinati alla
-piantagione, ad eccezione delle
-sementi, originari di Paesi
-dell’America settentrionale
-
-15.
-
-Vegetali di Chaenomeles Lindl.,
-Crataegus L., Cydonia Mill.
-Eriobotrya Lindl., Malus Mill.,
-Prunus L., Pyrus L., destinati alla
-piantagione, ad eccezione delle
-sementi, originari di Paesi non
-europei
-
-16.
-
-Dal 15 febbraio al 30 settembre,
-frutti di Prunus L., originari di
-Paesi non europei
-
-17.
-
-Vegetali di Amelanchier Med.,
-Chaenomeles Lindl., Crataegus L.,
-Cydonia Mill., Eriobotrya Lindl.,
-Malus Mill., Mespilus L., Pyracantha Roem., Pyrus L. e Sorbus L.,
-destinati alla piantagione, ad
-eccezione delle sementi
-
-Esigenze particolari
-
 Fermi restando i divieti applicabili ai vegetali
 di cui al punto 3 parte A allegato 3, constatazione ufficiale che nessun sintomo di
 Melampsora medusae Thümen è stato osservato nel luogo di produzione o nelle immediate
@@ -4225,19 +4204,99 @@ seconda dei casi, ai vegetali di cui all’allegato 3
 parte A punti 9, 9.1, 9.2 e 18, all’allegato 3
 parte B punti 1 o all’allegato 4 parte A sezione
 I punto 15, constatazione ufficiale:
-a) che i vegetali sono originari di Paesi riconosciuti dall’UFAG come indenni da Erwinia
+a) che i vegetali sono originari di Paesi ricono-
+
+13.1 Vegetali di Populus L., destinati
+alla piantagione, ad eccezione
+delle sementi originari di Paesi
+terzi
+
+13.2 Vegetali di Populus L., ad eccezione dei frutti e delle sementi,
+originari di Paesi d’America
+
+14.
+
+Vegetali di Ulmus L., destinati alla
+piantagione, ad eccezione delle
+sementi, originari di Paesi
+dell’America settentrionale
+
+15.
+
+Vegetali di Chaenomeles Lindl.,
+Crataegus L., Cydonia Mill.
+Eriobotrya Lindl., Malus Mill.,
+Prunus L., Pyrus L., destinati alla
+piantagione, ad eccezione delle
+sementi, originari di Paesi non
+europei
+
+16.
+
+Dal 15 febbraio al 30 settembre,
+frutti di Prunus L., originari di
+Paesi non europei
+
+17.
+
+Vegetali di Amelanchier Med.,
+Chaenomeles Lindl., Crataegus L.,
+Cydonia Mill., Eriobotrya Lindl.,
+Malus Mill., Mespilus L., Pyracantha Roem., Pyrus L. e Sorbus L.,
+destinati alla piantagione, ad
+
+54
+
+Agricoltura
+
+916.20
+
+Protezione dei vegetali
+
+18.
+
+Merci
+
+Esigenze particolari
+
+eccezione delle sementi
+
+sciuti dall’UFAG come indenni da Erwinia
 amylovora (Burr.) Winsl. et al.,
 oppure
 b) che i vegetali sono originari di zone indenni
 da Erwinia amylovora (Burr.) Winsl. et al.
-
-53
-
-916.20
-
-Merci
-
-18.
+stabilite in applicazione delle misure fitosanitarie pertinenti conformi alle norme internazionali e riconosciute come tali
+dall’UFAG,
+oppure
+c) che sono stati estirpati i vegetali presenti
+sul campo di produzione e nelle immediate
+vicinanze che presentavano sintomi di
+Erwinia amylovora (Burr.) Winsl. et al.
+Constatazione ufficiale:
+a) che i vegetali sono originari di Paesi notoriamente indenni da Radopholus similis
+(Cobb) Thorne, oppure
+b) che campioni rappresentativi di terra e di
+radici prelevati dal luogo di produzione
+sono stati sottoposti, dall’inizio dell’ultimo
+ciclo vegetativo completo, a prove nematologiche ufficiali almeno per quanto riguarda
+Radopholus similis (Cobb) Thorne, e all’atto
+di dette prove sono risultati indenni da tali
+organismi nocivi.
+Ferme restando le disposizioni applicabili ai
+vegetali di cui al punto 9 parte A allegato 3 e ai
+punti 15 e 17 parte A sezione I allegato 4,
+constatazione ufficiale che nessun sintomo di
+Phyllosticta solitaria Ell. et Ev. è stato osservato su vegetali nel luogo di produzione dall’inizio dell’ultimo ciclo vegetativo completo.
+Ferme festando le disposizioni applicabili, a
+seconda dei casi, ai vegetali di cui ai punti 9 e
+18 parte A allegato 3 o ai punti 15 e 17 parte A
+sezione I allegato 4, constatazione ufficiale che
+nessun sintomo di malattie provocate dagli
+organismi nocivi particolarmente pericolosi in
+questione è stato osservato sui vegetali del
+luogo di produzione dall’inizio dell’ultimo
+ciclo vegetativo completo.
 
 Vegetali di Araceae, Marantaceae,
 Musaceae, Persea spp. e
@@ -4271,58 +4330,20 @@ virus,
 – Tomato black ring virus,
 – Xanthomonas fragariae
 Kennedy & King;
-– per Malus Mill.:
-– Phyllosticta solitaria
-Ell. & Ev.;
-– per Prunus L.:
-– Apricot chlorotic leafroll
 
-54
-
-Agricoltura
-
-Esigenze particolari
-
-stabilite in applicazione delle misure fitosanitarie pertinenti conformi alle norme internazionali e riconosciute come tali
-dall’UFAG,
-oppure
-c) che sono stati estirpati i vegetali presenti
-sul campo di produzione e nelle immediate
-vicinanze che presentavano sintomi di
-Erwinia amylovora (Burr.) Winsl. et al.
-Constatazione ufficiale:
-a) che i vegetali sono originari di Paesi notoriamente indenni da Radopholus similis
-(Cobb) Thorne, oppure
-b) che campioni rappresentativi di terra e di
-radici prelevati dal luogo di produzione
-sono stati sottoposti, dall’inizio dell’ultimo
-ciclo vegetativo completo, a prove nematologiche ufficiali almeno per quanto riguarda
-Radopholus similis (Cobb) Thorne, e all’atto
-di dette prove sono risultati indenni da tali
-organismi nocivi.
-Ferme restando le disposizioni applicabili ai
-vegetali di cui al punto 9 parte A allegato 3 e ai
-punti 15 e 17 parte A sezione I allegato 4,
-constatazione ufficiale che nessun sintomo di
-Phyllosticta solitaria Ell. et Ev. è stato osservato su vegetali nel luogo di produzione dall’inizio dell’ultimo ciclo vegetativo completo.
-Ferme festando le disposizioni applicabili, a
-seconda dei casi, ai vegetali di cui ai punti 9 e
-18 parte A allegato 3 o ai punti 15 e 17 parte A
-sezione I allegato 4, constatazione ufficiale che
-nessun sintomo di malattie provocate dagli
-organismi nocivi particolarmente pericolosi in
-questione è stato osservato sui vegetali del
-luogo di produzione dall’inizio dell’ultimo
-ciclo vegetativo completo.
+55
 
 916.20
-
-Protezione dei vegetali
 
 Merci
 
 20.
 
+– per Malus Mill.:
+– Phyllosticta solitaria
+Ell. & Ev.;
+– per Prunus L.:
+– Apricot chlorotic leafroll
 mycoplasm,
 – Xanthomonas campestris pv.
 pruni (Smith) Dye;
@@ -4363,6 +4384,10 @@ pericolosi di cui sopra sono i seguenti:
 streghe della fragola (Strawberry
 witches’ broom mycoplasm)
 
+56
+
+Agricoltura
+
 Esigenze particolari
 
 Ferme restando le disposizioni applicabili ai
@@ -4381,8 +4406,8 @@ constatazione ufficiale:
 a) che i vegetali, ad eccezione delle piantine
 germogliate da semi
 – hanno ottenuto certificati ufficiali nell’ambito di un sistema di certificazione che
-richieda che essi provengono in linea diretta da materiali conservati in condizioni adeguate e sottoposti a prove ufficiali riguardanti almeno gli organismi nocivi
-particolarmente pericolosi in questione
+richieda che essi provengono in linea diretta da materiali conservati in condizioni
+adeguate e sottoposti a prove ufficiali riguardanti almeno gli organismi nocivi particolarmente pericolosi in questione
 mediante indicatori appropriati o metodi
 equivalenti e rivelatisi esenti dai suddetti
 organismi nocivi all’atto di dette prove,
@@ -4393,13 +4418,10 @@ sottoposti negli ultimi tre cicli vegetativi
 completi ad almeno una prova ufficiale
 riguardante almeno gli organismi nocivi
 particolarmente pericolosi in questione
-mediante indicatori appropriati o metodi
-equivalenti e rivelatisi esenti dai suddetti
-organismi nocivi all’atto di tale prova,
-
-55
 
 916.20
+
+Protezione dei vegetali
 
 Merci
 
@@ -4426,12 +4448,11 @@ pericolosi di cui sopra sono i seguenti:
 (American),
 – Tomato ringspot virus
 
-56
-
-Agricoltura
-
 Esigenze particolari
 
+mediante indicatori appropriati o metodi
+equivalenti e rivelatisi esenti dai suddetti
+organismi nocivi all’atto di tale prova,
 b) che dall’inizio dell’ultimo ciclo vegetativo
 completo nessun sintomo di malattie provocate dagli organismi nocivi particolarmente
 pericolosi in questione è stato osservato né
@@ -4449,7 +4470,8 @@ oppure
 b) che, in caso di coltura tissutale, i vegetali
 sono derivati da altri vegetali che soddisfano
 le condizioni di cui alla lettera a) del presente punto o sono stati sottoposti a
-prove ufficiali con metodi nematologici adeguati e sono risultati indenni da
+prove ufficiali con metodi nematologici
+adeguati e sono risultati indenni da
 Aphelenchoides besseyi Christie.
 Ferme restando le disposizioni applicabili ai
 vegetali di cui al punto 18 parte A allegato 3 e
@@ -4477,12 +4499,10 @@ completi ad almeno una prova ufficiale
 riguardante almeno gli organismi nocivi
 particolarmente pericolosi in questione
 mediante indicatori appropriati o metodi
-equivalenti e rivelatisi esenti dai suddetti
-organismi nocivi all’atto di tale prova,
+
+57
 
 916.20
-
-Protezione dei vegetali
 
 Merci
 
@@ -4501,11 +4521,15 @@ virus:
 – Prunus armeniaca L.
 – Prunus blireiana André
 – Prunus brigantina Vill.
-– Prunus cerasifera Ehrh.
-– Prunus cistena Hansen
+
+58
+
+Agricoltura
 
 Esigenze particolari
 
+equivalenti e rivelatisi esenti dai suddetti
+organismi nocivi all’atto di tale prova,
 b) che dall’inizio dei tre ultimi cicli vegetativi
 completi nessun sintomo di malattie provocate dagli organismi nocivi particolarmente
 pericolosi in questione è stato osservato né
@@ -4550,14 +4574,16 @@ a) che i vegetali, escluse le piantine generate
 da semi
 – hanno ottenuto certificati ufficiali nell’ambito di un sistema di certificazione
 che richieda che essi provengano in linea
-diretta da materiali conservati in condizioni adeguate, sottoposti a prove ufficiali riguardanti almeno il Plum pox virus
-
-57
+diretta da materiali conservati in condi-
 
 916.20
 
+Protezione dei vegetali
+
 Merci
 
+– Prunus cerasifera Ehrh.
+– Prunus cistena Hansen
 – Prunus curdica Fenzl. & Fritsch.
 – Prunus domestica ssp. domestica L.
 – Prunus domestica ssp. insititia (L.)
@@ -4608,15 +4634,10 @@ di cui alla lettera b):
 – Peach phony rickettsia
 – Peach rosette mycoplasm
 – Peach yellows mycoplasm
-– Plum line pattern virus
-(americano),
-
-58
-
-Agricoltura
 
 Esigenze particolari
 
+zioni adeguate, sottoposti a prove ufficiali riguardanti almeno il Plum pox virus
 mediante indicatori appropriati o metodi
 equivalenti e rivelatisi esenti dal suddetto
 organismo nocivo all’atto di tali prove,
@@ -4655,18 +4676,17 @@ equivalenti e rivelatisi esenti dai suddetti
 organismi nocivi all’atto di tale prova,
 b) che dall’inizio dei tre ultimi cicli vegetativi
 completi nessun sintomo di malattie provocate dagli organismi nocivi particolarmente
-pericolosi in questione è stato osservato né
-sui vegetali del luogo di produzione, né sui
-vegetali sensibili delle immediate vicinanze.
+
+59
 
 916.20
-
-Protezione dei vegetali
 
 Merci
 
 24.
 
+– Plum line pattern virus
+(americano),
 – Peach X-disease mycoplasm
 – per il caso
 di cui alla lettera c):
@@ -4697,7 +4717,15 @@ note manifestazioni di Synchytrium
 endobioticum (Schilbersky)
 Percival
 
+60
+
+Agricoltura
+
 Esigenze particolari
+
+pericolosi in questione è stato osservato né
+sui vegetali del luogo di produzione, né sui
+vegetali sensibili delle immediate vicinanze.
 
 Fermi restando i requisiti applicabili ai vegetali
 di cui al punto 19.2 parte A sezione I allegato
@@ -4736,9 +4764,9 @@ produzione, né nelle immediate vicinanze,
 per tutta la durata di un periodo adeguato,
 oppure
 
-59
-
 916.20
+
+Protezione dei vegetali
 
 Merci
 
@@ -4751,10 +4779,6 @@ quali siano note manifestazioni del
 Potato spindle tuber viroid
 25.4 Tuberi di Solanum tuberosum L.,
 destinati alla piantagione
-
-60
-
-Agricoltura
 
 Esigenze particolari
 
@@ -4798,16 +4822,19 @@ b) che i tuberi sono originari di zone nelle quali
 non è nota la presenza di Meloidogyne chitwoodi Golden et al. (tutte le popolazioni) e Meloidogyne fallax Karssen,
 oppure
 nelle zone in cui è nota la presenza di
-Meloidogyne chitwoodi Golden et al. e Meloidogyne fallax Karssen:
+Meloidogyne chitwoodi Golden et al. e
+Meloidogyne fallax Karssen:
 – che i tuberi sono originari di un luogo di
 produzione risultato indenne da Meloidogyne chitwoodi Golden et al. (tutte le popolazioni) e Meloidogyne fallax Karssen
 in base a un’indagine annuale della coltu-
 
+61
+
 916.20
 
-Protezione dei vegetali
-
 Merci
+
+Agricoltura
 
 Esigenze particolari
 
@@ -4847,6 +4874,8 @@ di Paesi nei quali siano note manifestazioni di Pseudomonas solanacearum (Smith)
 ad eccezione di quelli destinati alla
 piantagione
 
+62
+
 Ferme restando le disposizioni applicabili ai
 tuberi di cui ai punti 10, 11, 12 e 13 parte A
 allegato 3 e ai punti 25.1, 25.2, 25.3 e 25.4 parte
@@ -4878,9 +4907,9 @@ allegato 4, constatazione ufficiale che i tuberi
 sono originari di zone notoriamente indenni da
 Pseudomonas solanacearum (Smith) Smith.
 
-61
-
 916.20
+
+Protezione dei vegetali
 
 26.
 
@@ -4936,7 +4965,8 @@ non si siano manifestati sintomi di Puccinia horiana Hennings durante i tre mesi
 precedenti l’esportazione, oppure,
 – sono stati sottoposti ad idoneo trattamento contro Puccinia horiana Hennings,
 c) che, nel caso di talee senza radici, nessun
-sintomo di Didymella ligulicola (Baker, Dimock et Davis) v. Arx è stato osservato né
+sintomo di Didymella ligulicola (Baker,
+Dimock et Davis) v. Arx è stato osservato né
 sulle talee stesse, né sui vegetali da cui provengono, oppure che nel caso di talee con
 
 27.1 Vegetali di Dendranthema (DC.)
@@ -4949,16 +4979,12 @@ Des Moul., Dianthus L. et Pelargonium l’Herit. ex Ait., ad eccezione delle sem
 
 28.
 
-62
-
-Agricoltura
-
 Vegetali di Dendranthema (DC.)
 Des Moul., destinati alla piantagione, ad eccezione delle sementi
 
-916.20
+63
 
-Protezione dei vegetali
+916.20
 
 Merci
 
@@ -5000,6 +5026,10 @@ alla piantagione, diversi da:
 – cormi,
 – vegetali della famiglia Gramineae,
 – rizomi,
+
+64
+
+Agricoltura
 
 Esigenze particolari
 
@@ -5051,9 +5081,9 @@ allegato 4, constatazione ufficiale che i
 vegetali sono stati coltivati in vivaio e:
 a) sono originari di una zona che il servizio
 
-63
-
 916.20
+
+Protezione dei vegetali
 
 Merci
 
@@ -5079,7 +5109,8 @@ vegetali del Paese di esportazione ha riconosciuto indenne da Liriomyza sativae 
 conformemente alle pertinenti norme internazionali per le misure fitosanitarie, luogo
 che è menzionato sui certificati di cui
 all’articolo 8 della presente ordinanza alla
-voce «Dichiarazione supplementare» e dichiarato indenne da Liriomyza sativae
+voce «Dichiarazione supplementare» e
+dichiarato indenne da Liriomyza sativae
 (Blanchard) e Amauromyza maculosa
 (Malloch) all’atto di ispezioni ufficiali
 eseguite almeno mensilmente nei tre mesi
@@ -5096,6 +5127,21 @@ ortaggi a foglia:
 – sono originari di un Paese indenne da
 Liriomyza sativae (Blanchard) e
 Amauromyza maculosa (Malloch), oppure
+– immediatamente prima dell’esportazione
+sono stati sottoposti a ispezione ufficiale e
+risultati indenni da Liriomyza sativae (Blanchard) e Amauromyza maculosa (Malloch).
+Ferme restando le disposizioni applicabili, a
+seconda dei casi, ai punti 27.1, 27.2, 28, 29 e
+32.1 parte A sezione I allegato 4, constatazione
+ufficiale:
+a) che i vegetali sono originari di una zona
+notoriamente indenne da Liriomyza
+huidobrensis (Blanchard) e Liriomyza
+trifolii (Burgess), oppure
+b) che nessun sintomo di Liriomyza
+huidobrensis (Blanchard) e Liriomyza
+trifolii (Burgess) è stato osservato nel luogo
+di produzione all’atto di ispezioni ufficiali
 
 32.2 Fiori recisi di Dendranthema (DC)
 Des. Moul., Dianthus L., Gypsophila L. e Solidago L., e ortaggi a
@@ -5111,28 +5157,9 @@ alla piantagione, ad eccezione di:
 – sementi,
 – tubercoli
 
-64
-
-Agricoltura
-
-– immediatamente prima dell’esportazione
-sono stati sottoposti a ispezione ufficiale e
-risultati indenni da Liriomyza sativae (Blanchard) e Amauromyza maculosa (Malloch).
-Ferme restando le disposizioni applicabili, a
-seconda dei casi, ai punti 27.1, 27.2, 28, 29 e
-32.1 parte A sezione I allegato 4, constatazione
-ufficiale:
-a) che i vegetali sono originari di una zona
-notoriamente indenne da Liriomyza
-huidobrensis (Blanchard) e Liriomyza
-trifolii (Burgess), oppure
-b) che nessun sintomo di Liriomyza
-huidobrensis (Blanchard) e Liriomyza
-trifolii (Burgess) è stato osservato nel luogo
+65
 
 916.20
-
-Protezione dei vegetali
 
 Merci
 
@@ -5157,9 +5184,12 @@ Russia e Ucraina,
 di Algeria, Egitto, Israele, Libia,
 Marocco e Tunisia
 
+66
+
+Agricoltura
+
 Esigenze particolari
 
-di produzione all’atto di ispezioni ufficiali
 eseguite mensilmente almeno nei tre mesi
 precedenti il raccolto, oppure
 c) che immediatamente prima
@@ -5205,12 +5235,13 @@ atto a eliminare gli organismi nocivi,
 e che
 b) dopo la piantagione:
 – sono state prese adeguate misure per far
-sì che il terreno di coltura rimanesse esente da organismi nocivi,
+sì che il terreno di coltura rimanesse
+esente da organismi nocivi,
 oppure
 
-65
-
 916.20
+
+Protezione dei vegetali
 
 Merci
 
@@ -5231,10 +5262,6 @@ eccezione di:
 – rizomi,
 – sementi,
 – tubercoli
-
-66
-
-Agricoltura
 
 Esigenze particolari
 
@@ -5288,9 +5315,9 @@ contro Thrips palmi Karny e sono stati
 sottoposti a ispezione ufficiale e risultati
 indenni da Thrips palmi Karny. Nei certifi-
 
-916.20
+67
 
-Protezione dei vegetali
+916.20
 
 Merci
 
@@ -5322,6 +5349,10 @@ eccezione delle sementi e dei
 vegetali in coltura tessutale,
 originari di Paesi diversi dai Paesi
 europei e mediterranei
+
+68
+
+Agricoltura
 
 Esigenze particolari
 
@@ -5376,11 +5407,9 @@ parte B allegato 3 e ai punti 11.1, 11.2, 11.3,
 39 e 45.1 parte A sezione I allegato 4 constatazione ufficiale che i vegetali sono in riposo
 vegetativo e privi di foglie.
 
-67
-
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
 Merci
 
@@ -5468,19 +5497,19 @@ registrati e soggetti a controlli ufficiali;
 b) che i vegetali dei vivai di cui alla lettera a):
 aa) almeno durante il periodo menzionato
 alla lettera a):
-– sono stati posti in vasi collocati su
-scaffalature distanti almeno 50 cm da
 
-68
+69
 
 916.20
 
-Protezione dei vegetali
-
 Merci
+
+Agricoltura
 
 Esigenze particolari
 
+– sono stati posti in vasi collocati su
+scaffalature distanti almeno 50 cm da
 terra,
 – sono stati sottoposti a idonei trattamenti atti a garantire l’assenza di ruggini non europee; la sostanza attiva, la
 concentrazione e la data di applicazione di tali trattamenti vanno indicati sul
@@ -5522,20 +5551,38 @@ garantire che il substrato di coltura
 rimanesse esente da organismi nocivi
 e nelle due settimane precedenti la
 spedizione sono stati:
-– scossi e sciacquati in acqua pulita
-per liberarli dal substrato di coltura
-originario e conservati a radice
 
-69
+70
 
 916.20
 
+Protezione dei vegetali
+
 Merci
 
-Agricoltura
+44.
+
+Vegetali di erbacee perenni destinati alla piantagione, ad eccezione
+delle sementi, delle famiglie
+Caryophyllaceae (tranne Dianthus
+L.), Compositae (tranne Dendranthema [DC.] Des Moul.), Cruciferae, Leguminosae und Rosaceae
+(tranne Fragaria L.), originari di
+Paesi diversi dai Paesi europei e
+mediterranei
+
+45. ...
+45.1 Vegetali di specie erbacee e
+vegetali di Ficus L. e d’Hibiscus
+L., destinati alla piantagione, ad
+eccezione di bulbi, cormi, rizomi,
+sementi e tuberi, originari di Paesi
+non europei
 
 Esigenze particolari
 
+– scossi e sciacquati in acqua pulita
+per liberarli dal substrato di coltura
+originario e conservati a radice
 nuda, oppure
 – scossi e sciacquati in acqua pulita
 per liberarli dal substrato di coltura
@@ -5555,26 +5602,6 @@ apposto il numero di registrazione del
 vivaio, che deve essere riprodotto sul
 certificato fitosanitario di cui all’articolo
 8 della presente ordinanza alla voce «dichiarazione supplementare» per consentire l’identificazione della partita.
-44.
-
-Vegetali di erbacee perenni destinati alla piantagione, ad eccezione
-delle sementi, delle famiglie
-Caryophyllaceae (tranne Dianthus
-L.), Compositae (tranne Dendranthema [DC.] Des Moul.), Cruciferae, Leguminosae und Rosaceae
-(tranne Fragaria L.), originari di
-Paesi diversi dai Paesi europei e
-mediterranei
-
-45. ...
-45.1 Vegetali di specie erbacee e
-vegetali di Ficus L. e d’Hibiscus
-L., destinati alla piantagione, ad
-eccezione di bulbi, cormi, rizomi,
-sementi e tuberi, originari di Paesi
-non europei
-
-70
-
 Fermi restando i requisiti applicabili, a seconda
 dei casi, ai vegetali di cui ai punti 32.1, 32.2,
 32.3, 33 e 34 parte A sezione I allegato 4,
@@ -5599,12 +5626,10 @@ competente per la protezione dei vegetali del
 Paese di esportazione ha riconosciuto indenne da Bemisia tabaci Genn. (popolazioni
 non europee) conformemente alle pertinenti
 norme internazionali per le misure fitosanitarie, zona che è menzionata sui certificati di
-cui all’articolo 8 della presente ordinanza
-alla voce «Dichiarazione supplementare»,
+
+71
 
 916.20
-
-Protezione dei vegetali
 
 Merci
 
@@ -5622,10 +5647,15 @@ Yellow Leaf Curl Virus:
 a) dove non è nota la presenza
 di Bemisia tabaci Genn
 b) dove è nota la presenza
-di Bemisa tabaci Genn
+
+72
+
+Agricoltura
 
 Esigenze particolari
 
+cui all’articolo 8 della presente ordinanza
+alla voce «Dichiarazione supplementare»,
 oppure
 b) sono originari di una zona che il servizio
 competente per la protezione dei vegetali
@@ -5668,19 +5698,16 @@ constatazione ufficiale che nessun sintomo di
 Tomato yellow leaf curl virus è stato osservato
 sui vegetali;
 constatazione ufficiale:
-a) che nessun sintomo di Tomato yellow leaf
-
-71
 
 916.20
 
+Protezione dei vegetali
+
 Merci
 
+di Bemisa tabaci Genn
+
 46.
-
-47.
-
-72
 
 Vegetali destinati alla piantagione, ad
 eccezione delle sementi, dei bulbi, dei
@@ -5704,12 +5731,9 @@ pericolosi di cui trattasi
 b) dove è nota la presenza di Bemisia
 tabaci Genn. (popolazioni non europee) o di altri vettori degli organismi nocivi particolarmente pericolosi
 
-Sementi di Helianthus annuus L.
-
-Agricoltura
-
 Esigenze particolari
 
+a) che nessun sintomo di Tomato yellow leaf
 curl virus è stato osservato sui vegetali e:
 aa) che i vegetali sono originari di zone notoriamente indenni da Bemisia tabaci
 Genn, oppure
@@ -5743,30 +5767,28 @@ opportuni, oppure
 c) che i vegetali sono sottoposti a idoneo
 trattamento atto a eradicare Bemisia tabaci
 Genn.
-Constatazione ufficiale:
-a) che le sementi sono originarie di zone
-notoriamente indenni da Plasmopara halstedii (Farlow) Berl. & de Toni, oppure
+
+73
 
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
 Merci
+
+Esigenze particolari
+
+47.
+
+Sementi di Helianthus annuus L.
 
 48.
 
 Sementi di Lycopersicon lycopersicum (L.) Karsten ex Farw.
 
-49.1 Sementi di Medicago sativa L.
-
-49.2 Sementi di Medicago sativa L.,
-originarie di Paesi nei quali siano
-note manifestazioni di Clavibacter
-michiganensis ssp. insidiosus
-Davis et al.
-
-Esigenze particolari
-
+Constatazione ufficiale:
+a) che le sementi sono originarie di zone
+notoriamente indenni da Plasmopara halstedii (Farlow) Berl. & de Toni, oppure
 b) che le sementi, ad eccezione di quelle
 prodotte da varietà resistenti a tutte le razze
 di Plasmopara halstedii (Farlow) Berl. & de
@@ -5815,12 +5837,20 @@ riconosciuta, molto resistente a Clavibacter michiganensis ssp. insidiosus
 Davis et al., oppure
 – che al momento del raccolto delle
 sementi la coltura non aveva ancora
-iniziato il quarto ciclo vegetativo completo dalla semina e vi era stato un solo raccolto di sementi precedente, oppure
-– che il contenuto di materie inerti non
 
-73
+49.1 Sementi di Medicago sativa L.
+
+49.2 Sementi di Medicago sativa L.,
+originarie di Paesi nei quali siano
+note manifestazioni di Clavibacter
+michiganensis ssp. insidiosus
+Davis et al.
+
+74
 
 916.20
+
+Protezione dei vegetali
 
 Merci
 
@@ -5851,12 +5881,10 @@ presenza di Tilletia indica Mitra.
 
 54.
 
-74
-
-Agricoltura
-
 Esigenze particolari
 
+iniziato il quarto ciclo vegetativo completo dalla semina e vi era stato un solo raccolto di sementi precedente, oppure
+– che il contenuto di materie inerti non
 supera, in peso lo 0,1 %,
 c) che nessun sintomo di Clavibacter michiganensis ssp. insidiosus Davis et al. è stato
 osservato nel luogo di produzione o in
@@ -5869,11 +5897,8 @@ sativa L. durante i tre anni precedenti la
 semina.
 Constatazione ufficiale:
 a) che le sementi sono originarie di zone
-notoriamente indenni da Xanthomonas
-campestris pv. phaseoli (Smith) Dye,
-b) che
-oppure
-un campione rappresentativo delle
+notoriamente indenni da Xanthomonas campestris pv. phaseoli (Smith) Dye, oppure
+b) che un campione rappresentativo delle
 sementi è stato esaminato e, all’atto di tali
 esami, è risultato esente da Xanthomonas
 campestris pv. phaseoli (Smith) Dye.
@@ -5900,9 +5925,11 @@ raccolta e prima della spedizione e trovati
 esenti da Tilletia indica Mitra all’atto di tali
 prove.
 
+75
+
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
 Sezione II
 Merci di origine svizzera o provenienti da Paesi membri
@@ -5948,6 +5975,8 @@ delle sementi
 Vegetali di Castanea Mill. E
 Quercus L., destinati alla piantagione, ad eccezione delle sementi
 
+76
+
 Esigenze particolari
 
 a) Constatazione ufficiale che il legname è
@@ -5985,11 +6014,9 @@ parasitica (Murrill) Barr è stato osservato
 nel luogo di produzione o nelle immediate
 vicinanze dall’inizio dell’ultimo ciclo vegetativo completo.
 
-75
-
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
 Merci
 
@@ -6060,17 +6087,17 @@ dagli organismi nocivi particolarmente pericolosi in questione è stato osservat
 vegetali sul luogo di produzione dall’inizio
 dell’ultimo ciclo vegetativo completo.
 
-76
+77
 
 916.20
-
-Protezione dei vegetali
 
 Merci
 
 13.
 
 14.
+
+78
 
 – Raspberry ringspot virus,
 – Strawberry crinkle virus,
@@ -6100,6 +6127,8 @@ Vegetali di Fragaria L., destinati
 alla piantagione, ad eccezione
 delle sementi
 
+Agricoltura
+
 Esigenze particolari
 
 Fermi restando i requisiti applicabili ai vegetali
@@ -6127,11 +6156,9 @@ ufficiali con metodi nematologici adeguati e
 sono risultati indenni da Aphelenchoides
 besseyi Christie.
 
-77
-
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
 Merci
 
@@ -6205,11 +6232,9 @@ almento il Plum pox virus mediante
 indicatori appropriati o metodi equivalenti e rivelatisi esenti dal suddetto organismo nocivo all’atto di dette prove,
 oppure
 
-78
+79
 
 916.20
-
-Protezione dei vegetali
 
 17.
 
@@ -6240,15 +6265,16 @@ sottoposti negli ultimi tre cicli
 vegetativi completi ad almeno una
 prova ufficiale riguardante almeno il
 Plum pox virus mediante indicatori
-appropriati o metodi equivalenti e rivelatisi esenti dal suddetto organismo
-nocivo all’atto di tali prove,
+appropriati o metodi equivalenti e
+rivelatisi esenti dal suddetto organismo nocivo all’atto di tali prove,
 bb) che dall’inizio degli ultimi tre cicli
 vegetativi completi non sono stati osservati sintomi di malattie provocate dal
 Plum pox virus, né sui vegetali del luogo
 di produzione, né sui vegetali sensibili
 delle immediate vicinanze,
 cc) che si è provveduto ad estirpare i vegetali del luogo di produzione che abbiano
-mostrato sintomi di malattie dovute ad altri virus od agenti patogeni virus-simili.
+mostrato sintomi di malattie dovute ad
+altri virus od agenti patogeni virus-simili.
 Constatazione ufficiale che nessun sintomo di
 Flavescence dorée e di Xylophilus ampelinus
 (Panagopoulos) Willems et al. è stato osservato
@@ -6283,9 +6309,13 @@ dei frutti e delle sementi
 18.1 Tuberi di Solanum tuberosum L.,
 destinati alla piantagione.
 
-79
+80
+
+Agricoltura
 
 916.20
+
+Protezione dei vegetali
 
 Merci
 
@@ -6294,13 +6324,7 @@ destinati alla piantagione, ad
 eccezione di quelli delle varietà
 ufficialmente ammesse
 
-71
-
-80
-
-RS 916.151.1
-
-Agricoltura
+73
 
 Esigenze particolari
 
@@ -6308,8 +6332,9 @@ e) che i tuberi sono originari di zone nelle quali
 non è nota la presenza di Meloidogyne chitwoodi Golden et al. (tutte le popolazioni) e
 di Meloidogyne fallax Karssen,
 oppure
-nelle zone in cui è nota la presenza di Meloidogyne chitwoodi Golden et al. (tutte le
-popolazioni) e di Meloidogyne fallax
+nelle zone in cui è nota la presenza di
+Meloidogyne chitwoodi Golden et al. (tutte
+le popolazioni) e di Meloidogyne fallax
 Karssen:
 – che i tuberi sono originari di un luogo di
 produzione risultato indenne da Meloidogyne chitwoodi Golden et al. (tutte le
@@ -6325,7 +6350,7 @@ della superficie esterna e di tuberi sezionati, in periodi appropriati e comunqu
 all’atto della chiusura delle confezioni o
 dei contenitori prima della commercializzazione, conformemente alle disposizioni
 in materia di chiusura dell’ordinanza del
-DFE del 7 dicembre 199871 sulle sementi
+DFE del 7 dicembre 199873 sulle sementi
 e i tuberi-seme, e che non è stato osservato nessun indizio di Meloidogyne chitwoodi Golden et al. (tutte le popolazioni) e
 di Meloidogyne fallax Karssen.
 Fermi restando i requisiti particolari applicabili
@@ -6342,9 +6367,11 @@ metodi appropriati e sono risultati esenti,
 all’atto di tali controlli, da organismi nocivi
 particolarmente pericolosi.
 
-916.20
+RS 916.151.1
 
-Protezione dei vegetali
+81
+
+916.20
 
 Merci
 
@@ -6357,6 +6384,10 @@ tuberosum L. di cui al punto 18.1 o
 nonché del materiale per la salvaguardia delle varietà colturali
 conservato in banche di geni o in
 collezioni di materiali genetici
+
+82
+
+Agricoltura
 
 Esigenze particolari
 
@@ -6374,7 +6405,8 @@ conservare gli organismi nocivi particolarmente pericolosi e per mantenere il
 materiale, ivi compresi i vegetaliindicatori, in modo da eliminare qualsiasi
 rischio di propagazione di tali organismi
 nocivi;
-cc) vengono effettuati su ogni unità del materiale,
+cc) vengono effettuati su ogni unità del
+materiale,
 – mediante esame visivo per la ricerca di
 sintomi causati da organismi nocivi
 particolarmente pericolosi, condotto
@@ -6382,7 +6414,8 @@ ad intervalli regolari per tutta la durata
 di almeno un ciclo vegetativo, tenendo
 conto del tipo di materiale e dello stadio di sviluppo da esso raggiunto
 durante il programma di controllo,
-– mediante esame condotto secondo metodi adeguati;
+– mediante esame condotto secondo
+metodi adeguati;
 – nel caso di tutto il materiale di patate,
 almeno a:
 – Andean potato latent virus
@@ -6408,9 +6441,9 @@ dell’esame visivo, al fine di identificare
 gli organismi nocivi particolarmente
 pericolosi che hanno causato tali sintomi.
 
-81
-
 916.20
+
+Protezione dei vegetali
 
 Merci
 
@@ -6436,10 +6469,6 @@ Karsten ex Farw., Musa L., Nicotiana
 L., e Solanum melongena L., destinati
 alla piantagione, ad eccezione delle
 sementi
-
-82
-
-Agricoltura
 
 Esigenze particolari
 
@@ -6483,9 +6512,11 @@ b) che nessun indizio di Pseudomonas solanacearum (Smith) Smith è stato osserva
 vegetali nel luogo di produzione dall’inizio
 dell’ultimo ciclo vegetativo completo.
 
+83
+
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
 Merci
 
@@ -6550,9 +6581,11 @@ né nel luogo di radicazione.
 Moul. destinati alla piantagione, ad
 eccezione delle sementi
 
-83
+84
 
 916.20
+
+Protezione dei vegetali
 
 Merci
 
@@ -6565,8 +6598,6 @@ sementi
 23.
 
 24.
-
-84
 
 Bulbi di Tulipa L. e Narcissus L.,
 ad eccezione di quelli per i quali
@@ -6587,8 +6618,6 @@ alla piantagione, ad eccezione di:
 Vegetali con radici, piantati o
 destinati alla piantagione, coltivati
 all’aperto
-
-Agricoltura
 
 Esigenze particolari
 
@@ -6634,9 +6663,11 @@ rostochiensis (Wollenweber) Behrens e
 Synchytrium endobioticum (Schilbersky)
 Percival.
 
+85
+
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
 Merci
 
@@ -6708,11 +6739,13 @@ sementi
 
 27.
 
+86
+
 Sementi di Lycopersicon lycopersicum (L.) Karsten ex Farw.
 
-85
-
 916.20
+
+Protezione dei vegetali
 
 Merci
 
@@ -6720,16 +6753,11 @@ Merci
 
 28.2 Sementi di Medicago sativa L.
 
-86
-
-Agricoltura
-
 Esigenze particolari
 
 b) che nessun sintomo di malattie causate dai
-summenzionati organismi nocivi è stato osservato sui vegetali nel luogo di produzione
-durante l’ultimo ciclo vegetativo completo,
-oppure
+summenzionati organismi nocivi è stato
+osservato sui vegetali nel luogo di produzione durante l’ultimo ciclo vegetativo completo, oppure
 c) che le sementi sono state sottoposte a una
 prova ufficiale riguardante almeno gli organismi nocivi summenzionati, effettuata su
 un campione rappresentativo ed in base a
@@ -6773,11 +6801,15 @@ cc) che la coltivazione è stata effettuata su
 un campo non utilizzato per la produzione di Medicago sativa L. durante i tre
 anni precedenti la semina.
 
+87
+
 916.20
 
-Protezione dei vegetali
-
 29.
+
+88
+
+Agricoltura
 
 Merci
 
@@ -6793,11 +6825,9 @@ sementi è stato esaminato e, all’atto di tali
 esami, è risultato indenne da Xanthomonas
 campestris pv. phaseoli (Smith) Dye.
 
-87
-
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
 Parte B
 Esigenze particolari per l’introduzione e la commercializzazione
@@ -6805,8 +6835,6 @@ di merci in alcune zone protette
 Merce
 
 21.
-
-88
 
 Vegetali e polline vivo
 per l’impollinazione di
@@ -6866,14 +6894,18 @@ di vegetazione, al momento più
 opportuno, nella zona che non comprende il campo e la zona circostante
 avente un raggio di 500 metri, e tutte
 
+89
+
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
 b) di origine estera
 
 – Paesi membri della
 Comunità europea
+
+90
 
 le piante ospiti con sintomi di
 Erwinia amylovora (Burr.) Winsl. et
@@ -6925,19 +6957,15 @@ regime di lotta ufficialmente approvato
 e controllato con lo scopo di minimizzare il rischio di diffusione di Erwinia
 amylovora (Burr.) Winsl. et al. dai
 
-89
-
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
 – altri Paesi
 
 ...
 21.3 Dal 15 marzo al 30
 giugno, alveari
-
-90
 
 vegetali ivi coltivati e da dove i vegetali
 sono autorizzati ad essere introdotti nelle zone protette per ciò che concerne
@@ -6975,11 +7003,13 @@ Signau e
 Trachselwald)
 e GR
 
+91
+
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
-Allegato 572
+Allegato 574
 (art. 5, 9, 17, 23, 24 e 40)
 
 Parte A
@@ -7027,7 +7057,9 @@ Codice NC
 ex 4401.30 00
 4403.10 00
 
-72
+74
+
+92
 
 Descrizione
 
@@ -7047,11 +7079,9 @@ delle O del 16 giu. 2003 (RU 2003 1858), del 16 giu. 2003 (RU 2004 1435), giusta
 cpv. 1 dell’O del DFE del 20 apr. 2004 (RU 2004 2201) e I dell’O del DFE del
 14 feb. 2004 (RU 2005 1103).
 
-91
-
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
 Codice NC
 
@@ -7093,8 +7123,9 @@ da quella degli altri prodotti.
 2.1
 
 Vegetali destinati alla piantagione, ad eccezione delle sementi di Abies Mill.,
-Apium graveolens L. Argyranthemum spp., Aster spp., Brassica spp., Castanea Mill., Cucumis spp., Dendranthema (DC) Des Moul., Dianthus L. e
-ibridi, Exacum spp., Fragaria L., Gerbera Cass., Gypsophila L., tutte le
+Apium graveolens L. Argyranthemum spp., Aster spp., Brassica spp.,
+Castanea Mill., Cucumis spp., Dendranthema (DC) Des Moul., Dianthus L.
+e ibridi, Exacum spp., Fragaria L., Gerbera Cass., Gypsophila L., tutte le
 varietà di ibridi della Nuova Guinea di Impatiens L., Lactuca spp., Larix
 Mill., Leucanthemum L., Lupinus L., Pelargonium l’Hérit. ex Ait., Picea A.
 Dietr., Pinus L., Platanus L., Populus L., Prunus laurocerasus L., Prunus
@@ -7114,28 +7145,30 @@ con le radici o con un terreno di coltura aderente o associato.
 
 2.4
 
-Sementi e bulbi di Allium ascolanicum, Allium cepa L. et Allium schoenoprasum L. destinati alla piantagione e vegetali di Allium porrum L. destinati
-alla piantagione.
+Sementi e bulbi di Allium ascolanicum, Allium cepa L. et Allium
+schoenoprasum L. destinati alla piantagione e vegetali di Allium porrum L.
+destinati alla piantagione.
 
 3.
 
 Bulbi e rizomi bulbosi di Camassia Lindl., Chionodoxa Boiss., Crocus
 flavus Weston «Golden Yellow», Galanthus L., Galtonia candicans (Baker)
-Decne, Gladiolus Tourn. ex L., quali Gladiolus callianthus Marais, Gladiolus colvillei Sweet, Gladiolus nanus hort., Gladiolus ramosus hort. et Gla-
-
-92
-
-Protezione dei vegetali
+Decne, Gladiolus Tourn. ex L., quali Gladiolus callianthus Marais,
+Gladiolus colvillei Sweet, Gladiolus nanus hort., Gladiolus ramosus hort. et
+93
 
 916.20
 
-diolus tubergenii hort., Hyacinthus L., Iris L., Ismene Herbert, Muscari
-Miller, Narcissus L., Ornithogalum L., Puschkinia Adams, Scilla L., Tigridia Juss et Tulipa L. destinati alla piantagione prodotti da produttori la cui
-produzione e vendita è autorizzata nei confronti di persone che si occupano
-professionalmente della produzione di vegetali diversi dai vegetali, prodotti
-vegetali e altre voci preparate e pronte per la vendita al consumatore finale e
-per cui è garantito che la relativa produzione è chiaramente separata da
-quella degli altri prodotti.
+Agricoltura
+
+Gladiolus tubergenii hort., Hyacinthus L., Iris L., Ismene Herbert, Muscari
+Miller, Narcissus L., Ornithogalum L., Puschkinia Adams, Scilla L.,
+Tigridia Juss et Tulipa L. destinati alla piantagione prodotti da produttori la
+cui produzione e vendita è autorizzata nei confronti di persone che si
+occupano professionalmente della produzione di vegetali diversi dai
+vegetali, prodotti vegetali e altre voci preparate e pronte per la vendita al
+consumatore finale e per cui è garantito che la relativa produzione è
+chiaramente separata da quella degli altri prodotti.
 
 Sezione II
 Merci potenzialmente portatrici di organismi nocivi particolarmente
@@ -7160,11 +7193,11 @@ Polline vivo per l’impollinazione di Amelanchier Med., Chaenomeles Lindl.,
 Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L.,
 Pyracantha Roem., Pyrus L. e Sorbus L.
 
-93
+94
+
+Protezione dei vegetali
 
 916.20
-
-Agricoltura
 
 Parte B
 Merci di origine estera provenienti da Paesi non membri
@@ -7202,7 +7235,8 @@ Rosa L. e Trachelium L., originari di Paesi extraeuropei,
 Frutti di:
 – Momordica L. e Solanum melongena L
 – Annona L., Cydonia Mill., Diospyros L., Malus Mill., Mangifera L.,
-Passiflora L., Prunus L., Psidium L., Pyrus L., Ribes L., Syzygium Gaertn. et Vaccinium L., originari di Paesi extraeuropei..
+Passiflora L., Prunus L., Psidium L., Pyrus L., Ribes L., Syzygium
+Gaertn. et Vaccinium L., originari di Paesi extraeuropei..
 
 4.
 
@@ -7214,13 +7248,13 @@ Corteccia, separata dal tronco, di:
 – conifere (Coniferales), originarie di Paesi extraeuropei,
 – Acer saccharum Marsh., Populus L. e Quercus L., esclusa la specie Quercus suber L.
 
-94
+95
 
 916.20
 
-Protezione dei vegetali
-
 6.
+
+Agricoltura
 
 Legname che:
 a) è stato ottenuto interamente o parzialmente da uno dei seguenti ordini,
@@ -7230,8 +7264,8 @@ cui all’allegato 4, parte A, sezione I, punto 2:
 rotonda naturale, originario degli Stati Uniti d’America, escluso il
 legname conforme alla descrizione di cui alla parte b) del codice NC
 4416.00 00 o laddove vi sia debita documentazione secondo la quale
-il legname è stato trattato o trasformato mediante trattamento termico durante il quale è stata raggiunta una temperatura minima di 176
-°C per 20 minuti,
+il legname è stato trattato o trasformato mediante trattamento termico durante il quale è stata raggiunta una temperatura minima di
+176 °C per 20 minuti,
 – Platanus L.,compreso il legname che non ha conservato la superficie
 rotonda naturale, originario degli Stati Uniti d’America o
 dell’Armenia,
@@ -7262,6 +7296,8 @@ ex
 4403.20
 4403.91
 
+96
+
 Descrizione
 
 Legna da ardere in tondelli, ceppi, ramaglie, fascine o in
@@ -7282,11 +7318,9 @@ Legno di quercia (Quercus spp.) grezzo, non trattato con
 tinte, creosoto o altri agenti di conservazione, anche
 scortecciato, privato dell’alburno o squadrato
 
-95
-
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
 Codice NC
 
@@ -7311,8 +7345,8 @@ segati per il lungo
 Traversine di legno per strade ferrate o simili
 Legno di conifere (Coniferales) segato o tagliato per il
 lungo, tranciato o sfogliato, anche piallato, levigato o
-incollato con giunture di testa, di spessore superiore a 6
-mm
+incollato con giunture di testa, di spessore superiore a
+6 mm
 Legno di quercia (Quercus spp.) segato o tagliato per il
 lungo, tranciato o sfogliato, anche piallato, levigato o
 incollato con giunture di testa, di spessore superiore a
@@ -7362,18 +7396,19 @@ destinate a mantenere la vitalità dei vegetali, originari:
 – della Turchia,
 – della Bielorussia, della Georgia, della Moldavia, della Russia e
 dell’Ucraina,
-– di Paesi extraeuropei ad eccezione dell’Algeria, dell’Egitto, di Israele, della Libia del Marocco e della Tunisia.
+– di Paesi extraeuropei ad eccezione dell’Algeria, dell’Egitto,
+di Israele, della Libia del Marocco e della Tunisia.
 
 8.
-
-96
 
 Semi dei generi Triticum, Secale e X Triticosecale originari dell’Afghanistan, dell’Africa del Sud, dell’India, dell’Iraq, dell’Iran, del Messico, del
 Nepal, del Pakistan e degli Stati Uniti d’America.
 
-Protezione dei vegetali
+97
 
 916.20
+
+Agricoltura
 
 Sezione II
 Merci potenzialmente portatrici di organismi nocivi particolarmente
@@ -7390,13 +7425,13 @@ Pyracantha Roem., Pyrus L. e Sorbus L.
 Parti di vegetali, esclusi i frutti e le sementi di Amelanchier Med., Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill.,
 Mespilus L., Pyracantha Roem., Pyrus L. e Sorbus L.
 
-97
+98
 
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
-Allegato 673
+Allegato 675
 (art. 8)
 
 Certificato fitosanitario (modello)
@@ -7452,17 +7487,17 @@ dell’Organizzazione
 
 17 Informazioni supplementari
 
-73
-
-98
+75
 
 Nuovo testo giusta il n. I cpv. 2 dell’O del DFE del 20 apr. 2004 (RU 2004 2201).
 
+99
+
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
-Allegato 774
+Allegato 776
 (art. 8)
 
 Certificato fitosanitario di riesportazione (modello)
@@ -7530,17 +7565,16 @@ dell’Organizzazione
 
 17 Informazioni supplementari
 
-74
+76
+
+100
 
 Nuovo testo giusta n. I cpv. 2 dell’O del DFE del 20 apr. 2004 (RU 2004 2201).
 
-99
+Protezione dei vegetali
 
 916.20
-
-Agricoltura
-
-Allegato 875
+Allegato 877
 (art. 10, 17, 21, 22 e 40)
 
 Passaporto delle piante
@@ -7568,23 +7602,23 @@ caso, il numero del produttore o dell’importatore originariamente registrato
 10. Per le merci provenienti da Paesi non membri della Comunità europea, il
 nome del Paese d’origine o del Paese di provenienza
 
-75
+77
 
-100
-
-Nuovo testo giusta in n. II cpv. 1 dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta il n. II cpv. 1 dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
+
+101
 
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
-Allegato 8a76
+Allegato 8a78
 (art. 5, 10, 14, 14a, 24a e 24b)
 
 Esigenze per il trattamento e la marchiatura dei materiali
 da imballaggio in legno non lavorato
-(secondo lo standard internazionale per le misure fitosanitarie n. 15 della FAO77)
+(secondo lo standard internazionale per le misure fitosanitarie n. 15 della FAO79)
 
 1
 
@@ -7631,32 +7665,32 @@ Deve essere apposta in maniera chiaramente visibile.
 
 Non deve contenere i colori rosso ed arancione.
 
-76
-77
+78
+79
 
-Introdotto dal n. II dell'O dell'11 mar. 2005 (RU 2005 1443).
+102
+
+Introdotto dal n. II dell’O dell’11 mar. 2005 (RU 2005 1443).
 Guidelines for regulating wood packaging material in international trade (Linee guida
 per la regolamentazione dei materiali da imballaggio in legno nel commercio
 internazionale), cfr. www.ippc.int
 
-101
-
 916.20
 
-2.4
+Protezione dei vegetali
 
-Agricoltura
+2.4
 
 Forma della marchiatura:
 
 CH - XXXXX
 HT - DB
 
-102
+103
 
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
 Allegato 9
 (art. 3)
@@ -7718,6 +7752,9 @@ tiglio
 olmo
 
 I generi e le specie seguenti fanno parte degli alberi e degli arbusti forestali, sempreché siano piantati nella foresta:
+
+104
+
 Designazione botanica
 
 Designazione italiana
@@ -7729,11 +7766,3 @@ Prunus
 noce reale
 noce nero
 ciliegio
-
-103
-
-916.20
-
-104
-
-Agricoltura

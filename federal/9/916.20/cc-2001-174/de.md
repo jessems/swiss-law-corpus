@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/174"
 title: "Verordnung vom 28. Februar 2001 über Pflanzenschutz (Pflanzenschutzverordnung, PSV)"
 short: "PSV"
 lang: "de"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20050401-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.20
 
 (Pflanzenschutzverordnung, PSV)
-vom 28. Februar 2001 (Stand am 22. März 2005)
+vom 28. Februar 2001 (Stand am 5. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 149 Absatz 2, 152, 153, 168, 177 und 180 Absatz 3 des
@@ -469,13 +469,10 @@ Durchführung der Kontrolle
 
 a.28 die eingeführte Ware vom Pflanzenschutzzeugnis oder, für die Mitgliedstaaten der Europäischen Gemeinschaft, vom Pflanzenpass nach Anhang 8
 begleitet ist oder, soweit es sich um Verpackungsmaterialien aus unverarbeitetem Holz handelt, nach Anhang 8a gekennzeichnet ist;
-b.
 
 26
 27
 28
-
-sie der Zolldeklaration und dem Pflanzenschutzzeugnis oder, für die Mitgliedstaaten der Europäischen Gemeinschaft, dem Pflanzenpass entspricht;
 
 Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
 (AS 2004 1435).
@@ -485,9 +482,14 @@ Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1443).
 7
 
 916.20
-c.
 
 Landwirtschaft
+
+b.
+
+sie der Zolldeklaration und dem Pflanzenschutzzeugnis oder, für die Mitgliedstaaten der Europäischen Gemeinschaft, dem Pflanzenpass entspricht;
+
+c.
 
 sie die Pflanzenschutzanforderungen nach Artikel 5 erfüllt.29
 
@@ -1051,9 +1053,6 @@ den Schutzgebieten verboten.
 Organismen nach Absatz 1 befallen sind, ist verboten. In den Schutzgebieten gilt
 diese Bestimmung sinngemäss für Pflanzen, die von Organismen nach Absatz 2
 befallen sind.
-4 Das zuständige Departement kann den Anbau und das Inverkehrbringen von Pflan-
-
-zen und Pflanzenteilen verbieten, die gegenüber einem besonders gefährlichen
 
 40
 41
@@ -1067,6 +1066,9 @@ Aufgehoben durch Ziff. I der V vom 11. März 2005 (AS 2005 1443).
 
 Landwirtschaft
 
+4 Das zuständige Departement kann den Anbau und das Inverkehrbringen von Pflan-
+
+zen und Pflanzenteilen verbieten, die gegenüber einem besonders gefährlichen
 Schadorganismus stark anfällig sind oder dessen Verbreitung offensichtlich begünstigen.
 5 Das zuständige Bundesamt kann für Forschungs- und Diagnosezwecke Ausnah-
 
@@ -1669,9 +1671,7 @@ g.53 die Anforderungen an die Zulassung der Betriebe nach Artikel 24a kontrollie
 2 Wenn eine Untersuchung nach Artikel 10 Absatz 3 angeordnet wird, gehen die
 
 gesamten Kosten zu Lasten des Importeurs.
-3 Für die Ausstellung des Pflanzenschutzzeugnisses für die Ausfuhr werden eine
 
-Gebühr von 20 Franken sowie eine Gebühr von 50 Rappen pro Kilometer für die
 51
 52
 53
@@ -1686,6 +1686,9 @@ Pflanzenschutzverordnung
 
 916.20
 
+3 Für die Ausstellung des Pflanzenschutzzeugnisses für die Ausfuhr werden eine
+
+Gebühr von 20 Franken sowie eine Gebühr von 50 Rappen pro Kilometer für die
 Transportkosten erhoben. Wenn die Arbeitsdauer mehr als eine Stunde beträgt,
 berechnet sich die Gebühr nach Absatz 1.
 4 Für die im Rahmen der Einfuhr durchgeführte Tätigkeit kann das Zollamt die in
@@ -1694,9 +1697,16 @@ Absatz 1 erwähnten Gebühren erheben.
 5 Eine Gebühr von 20 Franken wird unter Vorbehalt der Bestimmungen einer zusätz-
 
 lichen Kontrolle für die Erteilung der Einfuhrbewilligung nach Artikel 5 erhoben.
-6 Im Übrigen gilt für den Landwirtschaftsbereich die Verordnung vom 18. Oktober
+6 Im Übrigen gelten:
 
-200054 über Gebühren des Bundesamtes für Landwirtschaft.
+a.
+
+die Verordnung vom 18. Oktober 200054 über Gebühren des Bundesamtes
+für Landwirtschaft in den Vollzugsbereichen des BLW (Art. 41 Abs. 1);
+
+b.
+
+die Gebührenverordnung BUWAL vom 3. Juni 200555 in den Vollzugsbereichen des BUWAL (Art. 41 Abs. 2).56
 
 8. Kapitel: Einspracheverfahren
 Art. 49
@@ -1712,70 +1722,72 @@ Folgende Erlasse werden aufgehoben:
 
 54
 55
-
 56
 57
+
 58
 59
 
 1.
 
-die Verordnung vom 5. März 196255 über Pflanzenschutz;
+die Verordnung vom 5. März 196257 über Pflanzenschutz;
 
 2.
 
-die Verordnung des EVD vom 25. Januar 198256 über die Meldung von
+die Verordnung des EVD vom 25. Januar 198258 über die Meldung von
 gemeingefährlichen Schädlingen und Krankheiten;
 
 3.
 
-der Bundesratsbeschluss vom 5. März 196257 über die Bekämpfung des Kartoffelkrebses und des Kartoffelnematoden;
+der Bundesratsbeschluss vom 5. März 196259 über die Bekämpfung des Kartoffelkrebses und des Kartoffelnematoden;
 
 4.
 
-die Verordnung vom 28. April 198258 über die Bekämpfung der San-JoséSchildlaus, des Feuerbrandes und der gemeingefährlichen Obstvirosen;
-
-5.
-
-die Verordnung des EVD vom 17. Juni 198759 über die Festsetzung eines
-Schwellenwertes und eines Stichprobeverfahrens, die bei der Kontrolle
-importierter Früchtepartien in Bezug auf einen allfälligen Befall mit SanJosé-Schildlaus angewendet werden.
+die Verordnung vom 28. April 198260 über die Bekämpfung der San-JoséSchildlaus, des Feuerbrandes und der gemeingefährlichen Obstvirosen;
 
 SR 910.11
+SR 814.014
+Fassung gemäss Art. 8 Ziff. 2 der Gebührenverordnung BUWAL vom 3. Juni 2005, in
+Kraft seit 1. Aug. 2005 (SR 814.014).
 [AS 1962 205 760, 1968 1485 Ziff. II Abs. 2 Ziff. 9, 1972 2868, 1974 1227, 1977 931,
 1979 750, 1982 1508, 1984 298, 1985 670 Ziff. I 9,1986 1420, 1989 86 300, 1990 770,
 1993 104 Art. 43 Ziff. 1, 1995 2006 4932 Art. 3 Ziff. 16 5627, 1997 1219,
 1999 303 Ziff. I 15, 2000 312 Ziff. I Art. 24]
 [AS 1982 151, 1983 1333, 1989 346, 1996 101, 1999 407 Ziff. I 3]
 [AS 1962 235, 1968 1485 Ziff. II Abs. 2 Ziff. 11, 1972 2919 Ziff. II, 1999 303 Ziff. I 16]
-[AS 1982 707, 1991 1066, 1995 5630, 1996 1036, 1997 1223, 1999 303 Ziff. I 17]
-[AS 1987 918, 1996 102]
 
 25
 
 916.20
-6.
 
 Landwirtschaft
 
-die Verordnung vom 30. November 199260 über den forstlichen Pflanzenschutz im Zusammenhang mit dem grenzüberschreitenden Warenverkehr;
+5.
+
+die Verordnung des EVD vom 17. Juni 198761 über die Festsetzung eines
+Schwellenwertes und eines Stichprobeverfahrens, die bei der Kontrolle
+importierter Früchtepartien in Bezug auf einen allfälligen Befall mit SanJosé-Schildlaus angewendet werden.
+
+6.
+
+die Verordnung vom 30. November 199262 über den forstlichen Pflanzenschutz im Zusammenhang mit dem grenzüberschreitenden Warenverkehr;
 
 Art. 51
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Artenschutzverordnung vom 19. August 198161
+1. Artenschutzverordnung vom 19. August 198163
 Art. 2 Abs. 1
 ...
-2. Freisetzungsverordnung vom 25. August 199962
+2. Freisetzungsverordnung vom 25. August 199964
 Art. 2 Abs. 5
 ...
 Art. 13 Abs. 2 Bst. c, i sowie j
 ...
 Art. 28 Abs. 1 Bst. c und i
 ...
-3. Waldverordnung vom 30. November 199263
+3. Waldverordnung vom 30. November 199265
 Art. 22 Abs. 2bis
 ...
 Art. 30 Abs. 4
@@ -1785,9 +1797,13 @@ Art. 30 Abs. 4
 61
 62
 63
+64
+65
 
 26
 
+[AS 1982 707, 1991 1066, 1995 5630, 1996 1036, 1997 1223, 1999 303 Ziff. I 17]
+[AS 1987 918, 1996 102]
 [AS 1993 104, 1995 4932 Art. 3 Ziff. 19, 2000 703 Ziff. II 18]
 SR 453. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 814.911. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -1797,12 +1813,12 @@ Pflanzenschutzverordnung
 
 916.20
 
-4. Landwirtschaftliche Vergütungsverordnung vom 6. Dezember 199464
+4. Landwirtschaftliche Vergütungsverordnung vom 6. Dezember 199466
 Art. 1 Bst. d
 ...
 Art. 13 Abs. 1bis
 ...
-5. Verordnung vom 18. Oktober 200065 über Gebühren des Bundesamtes
+5. Verordnung vom 18. Oktober 200067 über Gebühren des Bundesamtes
 für Landwirtschaft
 Art. 2 Abs. 2bis
 ...
@@ -1827,15 +1843,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2001 in Kraft.
 
-Schlussbestimmung zur Änderung vom 20. April 200466
+Schlussbestimmung zur Änderung vom 20. April 200468
 Pflanzen nach Punkt 21 Teil B des Anhangs 4, die auf Feldern erzeugt und erhalten
 wurden, die sich in nach altem Recht amtlich ausgewiesenen Sicherheitszonen
 befinden, können in die in Punkt 21 Teil B dieses Anhangs definierten Schutzgebiete
 bis 1. April 2005 eingeführt und in Verkehr gebracht werden.
 
-64
-65
 66
+67
+68
 
 SR 916.013. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 910.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
@@ -1847,7 +1863,7 @@ AS 2004 2201
 
 Landwirtschaft
 
-Anhang 167
+Anhang 169
 (Art. 1, 3–5, 16, 17, 20, 22, 24, 26–30, 34, 40, 41 und 46)
 
 Teil A
@@ -1927,7 +1943,7 @@ Diabrotica undecimpunctata howardi Barber
 
 Diabrotica undecimpunctata undecimpunctata Mannerheim
 
-67
+69
 
 28
 
@@ -2315,7 +2331,7 @@ Schutzgebiete
 
 Pflanzenschutzverordnung
 
-Anhang 268
+Anhang 270
 (Art. 1, 3–5, 16, 17, 20, 22, 24, 26–30, 34, 40, 41 und 46)
 
 Teil A
@@ -2396,7 +2412,7 @@ Pflanzen von Cydonia Mill., Malus Mill., Prunus L.
 und Pyrus L., ausser Samen, mit Ursprung in
 aussereuropäischen Ländern
 
-68
+70
 
 Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945),
 vom 13. März 2003 (AS 2003 548), Ziff. II der V vom 16. Juni 2003 (AS 2003 1858),
@@ -2999,7 +3015,7 @@ b. Bakterien
 
 Landwirtschaft
 
-Anhang 369
+Anhang 371
 (Art. 4 und 40)
 
 Teil A
@@ -3020,7 +3036,7 @@ Waren, deren Einfuhr verboten ist
 9.2
 10.
 
-69
+71
 
 40
 
@@ -3078,10 +3094,10 @@ Anwendung von Pflanzenschutzmassnahmen gegen Synchytrium endobioticum (Schilbers
 BLW anerkannt sind und den einschlägigen internationalen Normen für
 Pflanzenschutzmassnahmen entsprechen, als frei von Synchytrium endobioticum (Schilbersky) Percival gelten
 
-Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945), vom 13. März
-2003 (AS 2003 548), Ziff. II der V vom 16. Juni 2003 (AS 2003 1858), Ziff. I Abs. 1 der
-V des EVD vom 20. April 2004 (AS 2004 2201) und Ziff. I der V des EVD vom 14. Febr.
-2005 (AS 2005 1103).
+Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945), vom
+13. März 2003 (AS 2003 548), Ziff. II der V vom 16. Juni 2003 (AS 2003 1858), Ziff. I
+Abs. 1 der V des EVD vom 20. April 2004 (AS 2004 2201) und Ziff. I der V des EVD
+vom 14. Febr. 2005 (AS 2005 1103).
 
 916.20
 
@@ -3206,9 +3222,9 @@ Wirtspflanzen seit einem geeigneten Zeitpunkt einem amtlich zugelassenen und
 überwachten Bekämpfungssystem unterliegen, das mit dem Ziel eingerichtet wurde,
 das Risiko der Ausbreitung von Erwinia
 amylovora (Burr.) Winsl. et al. von den dort
-angebauten Pflanzen zu minimieren, aus
-welcher die betreffenden Pflanzen zur Einfuhr in Schutzgebiete in Bezug auf Erwinia
-amylovora (Burr.) Winsl. et al. der Mitgliedstaaten der Europäischen Gemeinschaft
+angebauten Pflanzen zu minimieren, aus welcher die betreffenden Pflanzen zur Einfuhr in
+Schutzgebiete in Bezug auf Erwinia amylovora (Burr.) Winsl. et al. der Mitgliedstaaten
+der Europäischen Gemeinschaft
 zugelassen sind.
 
 Kantone VD, VS, FR, BE (ausgenommen die Bezirke Signau und
@@ -3218,7 +3234,7 @@ Trachselwald) und GR
 
 Pflanzenschutzverordnung
 
-Anhang 470
+Anhang 472
 (Art. 5, 8, 11, 17, 20 und 40)
 
 Teil A
@@ -3284,7 +3300,7 @@ dass in dem Pflanzenschutzzeugnis ach
 Artikel 8 dieser Verordnung der Wirkstoff,
 der Druck (psi oder kPa) und die Konzentration (%) angegeben werden.
 
-70
+72
 
 Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945),
 vom 13. März 2003 (AS 2003 548), Ziff. II der V vom 16. Juni 2003 (AS 2003 1858),
@@ -4121,9 +4137,11 @@ Anbaufläche oder in deren unmittelbarer
 Umgebung seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von
 Mycosphaerella populorum G. E. Thompson
 festgestellt wurden.
-Amtliche Feststellung, dass auf der Anbaufläche oder in deren unmittelbarer Umgebung seit
-Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Elm phloem
-necrosis mycoplasm festgestellt wurden.
+Amtliche Feststellung, dass auf der Anbaufläche oder in deren unmittelbarer Umgebung
+seit Beginn der letzten abgeschlossenen
+Vegetationsperiode keine Anzeichen von Elm
+phloem necrosis mycoplasm festgestellt
+wurden.
 Unbeschadet der Verbote, die für die Pflanzen
 gemäss Anhang 3 Teil A Nummern 9 und 18
 und Anhang 3 Teil B Nummer 1 gelten, gegebenenfalls amtliche Feststellung, dass
@@ -4272,8 +4290,8 @@ Ell. & Ev. festgestellt wurden.
 Unbeschadet der Bestimmungen, die für die
 Pflanzen gemäss Anhang 3 Teil A Nummern 9
 und 18 oder Anhang 4 Teil A Abschnitt I
-Nummern 15 und 17 gelten, amtliche Feststellung, dass auf der Anbaufläche seit Beginn der
-letzten abgeschlossenen Vegetationsperiode
+Nummern 15 und 17 gelten, amtliche Feststellung, dass auf der Anbaufläche seit Beginn
+der letzten abgeschlossenen Vegetationsperiode
 keine Anzeichen von Krankheiten festgestellt
 
 916.20
@@ -4343,8 +4361,8 @@ Unbeschadet der Bestimmungen, die für die
 Pflanzen gemäss Anhang 3 Teil A Nummern 9
 und 18 und Anhang 4 Teil A Abschnitt I
 Nummern 15, 17 und 19.2 gelten, amtliche
-Feststellung, dass Pflanzen auf der Anbaufläche und in deren unmittelbarer Umgebung, die
-im Verdacht standen, mit Pear decline
+Feststellung, dass Pflanzen auf der Anbaufläche und in deren unmittelbarer Umgebung,
+die im Verdacht standen, mit Pear decline
 mycoplasm befallen zu sein, während der drei
 letzten abgeschlossenen Vegetationsperioden an diesem Ort gerodet wurden.
 Unbeschadet der Bestimmungen, die für die
@@ -4399,10 +4417,8 @@ Pflanzen gemäss Anhang 3 Teil A Nummer 18
 und Anhang 4 Teil A Abschnitt I Nummern
 19.2 und 21.1 gelten, amtliche Feststellung,
 dass
-a) entweder an den Pflanzen auf der Anbaufläche seit Beginn der letzten abgeschlossenen
-Vegetationsperiode keine Anzeichen von
-Aphelenchoides besseyi Christie festgestellt
-wurden
+a) entweder an den Pflanzen auf der Anbaufläche seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen
+von Aphelenchoides besseyi Christie festgestellt wurden
 oder
 b) bei Gewebekulturen die Pflanzen von
 Material stammen, das den Bedingungen
@@ -4534,7 +4550,8 @@ auf zumindest Apple proliferation
 mycoplasm unter Verwendung von
 geeigneten Indikatorpflanzen oder
 gleichwertigen Verfahren unterzogen
-wurde und sich dabei als frei von diesem besonders gefährlichen Schadorganismus erwiesen hat,
+wurde und sich dabei als frei von
+diesem besonders gefährlichen Schadorganismus erwiesen hat,
 oder
 – in direkter Linie von Material stammen, das unter geeigneten Bedingungen gehalten wird und während der
 letzten sechs abgeschlossenen Vegetationsperioden mindestens einmal
@@ -4708,8 +4725,7 @@ sind:
 virus
 – für den unter Buchstabe b)
 genannten Fall:
-– Raspberry leaf curl virus
-(amerikanische Erreger)
+– Raspberry leaf curl virus (amerikanische Erreger)
 – Cherry rasp leaf virus
 (amerikanische Erreger)
 
@@ -4876,7 +4892,8 @@ Symptomen auf das Auftreten von Symptomen untersucht oder Laboruntersuchungen so
 sowohl äusserlich als auch durch Aufschneiden der Knollen zu angemessenen
 Zeitpunkten und auf jeden Fall bei der
 Verschliessung der Verpackungen oder
-Behälter vor dem Inverkehrbringen unterzogen wurden und keine Anzeichen
+Behälter vor dem Inverkehrbringen
+unterzogen wurden und keine Anzeichen
 von Meloidogyne chitwoodi Golden et al.
 (alle Populationen) und Meloidogyne
 fallax Karssen festgestellt wurden.
@@ -5121,7 +5138,8 @@ b) höchstens die F2-Generation von Mutterpflanzen sind, die sich bei amtlich an
 virus erwiesen haben.
 Unbeschadet der Bestimmungen, die für die
 Pflanzen in Anhang 4 Teil A Abschnitt I
-Nummern 27.1, 27.2, 28 und 29 gelten, gegebenenfalls amtliche Feststellung, dass die
+Nummern 27.1, 27.2, 28 und 29 gelten,
+gegebenenfalls amtliche Feststellung, dass die
 Pflanzen in Baumschulen
 angezogen wurden und
 a) ihren Ursprung in einem Gebiet haben, das
@@ -5170,8 +5188,10 @@ Landwirtschaft
 
 Besondere Anforderungen
 
-wurde und in den Zeugnissen gemäss Artikel 8 dieser Verordnung in der Rubrik «Zusätzliche Erklärung» aufgeführt ist und bei
-amtlichen Kontrollen, die in den drei Monaten
+wurde und in den Zeugnissen gemäss Artikel 8 dieser Verordnung in der Rubrik
+«Zusätzliche Erklärung» aufgeführt ist und
+bei amtlichen Kontrollen, die in den drei
+Monaten
 vor der Ausfuhr mindestens einmal monatlich durchgeführt wurden, als frei von Liriomyza sativae (Blanchard) und Amauromyza
 maculosa (Malloch) befunden wurde,
 oder
@@ -5337,7 +5357,8 @@ im Ausfuhrland vom nationalen Pflanzenschutzdienst dieses Landes gemäss den ein
 Pflanzenschutzmassnahmen als frei von
 Thrips palmi Karny befunden wurde und in
 den Zeugnissen gemäss Artikel 8 dieser
-Verordnung in der Rubrik «Zusätzliche Erklärung» aufgeführt ist,
+Verordnung in der Rubrik «Zusätzliche
+Erklärung» aufgeführt ist,
 oder
 b) ihren Ursprung an einem Erzeugungsort
 haben, der im Ausfuhrland vom nationalen
@@ -5382,14 +5403,16 @@ Pflanzenschutzverordnung
 
 Waren
 
-38.2 Pflanzen von Fuchsia L., zum Anpflanzen bestimmt, ausser
+38.2 Pflanzen von Fuchsia L., zum
+Anpflanzen bestimmt, ausser
 Samen, mit Ursprung in den
 USA oder Brasilien
 39.
 
 Bäume und Sträucher, zum Anpflanzen bestimmt, ausser Samen und
-Pflanzen in Gewebekultur, mit Ursprung in Ländern ausserhalb Europas
-und des Mittelmeerraums
+Pflanzen in Gewebekultur, mit
+Ursprung in Ländern ausserhalb
+Europas und des Mittelmeerraums
 
 40.
 
@@ -5548,9 +5571,9 @@ Waren
 
 Besondere Anforderungen
 
-– mindestens sechsmal jährlich in geeigneten Zeitabständen amtlich auf die
-in den Anhängen 1 und 2 genannten
-besonders gefährlichen Schadorganismen untersucht wurden. Diese
+– mindestens sechsmal jährlich in
+geeigneten Zeitabständen amtlich auf
+die in den Anhängen 1 und 2 genannten besonders gefährlichen Schadorganismen untersucht wurden. Diese
 Untersuchungen, die auch an Pflanzen
 in unmittelbarer Nachbarschaft der
 unter Buchstabe a) genannten Baumschulen vorzunehmen sind, umfassen
@@ -5578,7 +5601,8 @@ einer anschliessenden Untersuchung
 als frei von Schadorganismen befunden wurde;
 – unter Bedingungen gehalten wurden,
 die gewährleisten, dass das Kultursubstrat weiterhin von Schadorganismen
-frei bleibt; ausserdem wurden sie innerhalb von zwei Wochen vor dem
+frei bleibt; ausserdem wurden sie
+innerhalb von zwei Wochen vor dem
 Versand
 – geschüttelt und mit sauberem
 Wasser gewaschen, um das
@@ -5628,7 +5652,8 @@ Bedingungen unter Buchstabe aa)
 fünfter Gedankenstrich entspricht,
 oder
 – geeigneten Behandlungen unterzogen, um sicherzustellen, dass das
-Kultursubstrat frei von Schadorganismen ist; Wirkstoff, Konzentration und Datum der Anwendung dieser Behandlungen sind in dem in
+Kultursubstrat frei von Schadorganismen ist; Wirkstoff, Konzentration und Datum der Anwendung
+dieser Behandlungen sind in dem in
 Artikel 8 dieser Verordnung
 genannten Pflanzenschutzzeugnis
 unter der Rubrik «Entseuchung
@@ -5877,7 +5902,8 @@ c) die Samen einem amtlichen Test zumindest
 auf diese besonders gefährlichen Schadorganismen an einer repräsentativen Probe und
 unter Verwendung geeigneter Methoden
 unterzogen wurden und sich dabei als frei
-von den betreffenden Schadorganismen erwiesen hat.
+von den betreffenden Schadorganismen
+erwiesen hat.
 Amtliche Feststellung, dass
 a) auf der Anbaufläche seit Beginn der letzten
 abgeschlossenen Vegetationsperiode keine
@@ -6119,8 +6145,7 @@ platani Walter festgestellt wurden.
 Amtliche Feststellung, dass
 a) die Pflanzen aus Gebieten stammen, die
 nach den Bestimmungen gemäss Anhang 4
-Teil B Nummer 21 als frei von Erwinia
-amylovora (Burr.) Winsl. et al. anerkannt
+Teil B Nummer 21 als frei von Erwinia amylovora (Burr.) Winsl. et al. anerkannt
 sind,
 oder
 b) die Pflanzen auf ihrer Anbaufläche und in
@@ -6221,8 +6246,6 @@ Ort gerodet wurden.
 Unbeschadet der Anforderungen, die für die
 Pflanzen gemäss Anhang 4 Teil A Abschnitt II
 Nummer 12 gelten, amtliche Feststellung, dass
-a) die Pflanzen ihren Ursprung in Gebieten
-haben, die als frei von Aphelenchoides
 
 79
 
@@ -6242,6 +6265,8 @@ Landwirtschaft
 
 Besondere Anforderungen
 
+a) die Pflanzen ihren Ursprung in Gebieten
+haben, die als frei von Aphelenchoides
 besseyi Christie bekannt sind,
 oder
 b) an den Pflanzen auf der Anbaufläche seit
@@ -6272,7 +6297,9 @@ sechs abgeschlossenen Vegetationsperioden mindestens einem amtlichen
 Test, zumindest auf Apple proliferation mycoplasm, unter Verwendung von
 geeigneten Indikatorpflanzen oder
 gleichwertigen Verfahren unterzogen
-wurde und sich dabei als frei von diesem Schadorganismus erwiesen hat;
+wurde und sich dabei als frei von
+diesem Schadorganismus erwiesen
+hat;
 bb) an Pflanzen auf der Anbaufläche oder an
 anfälligen Pflanzen in der unmittelbaren
 Umgebung seit Beginn der letzten drei
@@ -6313,7 +6340,8 @@ Unbeschadet der Anforderungen, die für die
 Pflanzen in Anhang 4 Teil A Abschnitt II
 Nummer 12 gelten, amtliche Feststellung, dass
 a) die Pflanzen ihren Ursprung in Gebieten
-haben, die als frei von Plum pox virus bekannt sind,
+haben, die als frei von Plum pox virus
+bekannt sind,
 oder
 b) aa) die Pflanzen, ausser aus Samen erwachsenes Pflanzgut,
 – entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt wurden, das voraussetzt, dass sie in direkter Linie von Material stammen, das
@@ -6346,7 +6374,9 @@ keine Anzeichen von Grapevine Flavescense
 dorée MLO und Xylophilus ampelinus (Panagopoulos) Willems et al. festgestellt wurden.
 Amtliche Feststellung, dass
 a) die Bestimmungen des Bundesamtes für
-Landwirtschaft zur Bekämpfung von Synchytrium endobioticum (Schilbersky) Percival eingehalten wurden
+Landwirtschaft zur Bekämpfung von
+Synchytrium endobioticum (Schilbersky)
+Percival eingehalten wurden
 
 – Prunus japonica Thunb.
 – Prunus mandshurica
@@ -6450,7 +6480,7 @@ oder 18.2 genannten Knollen von
 Solanum tuberosum L. sowie Erhaltungszüchtungsmaterial in Genbanken
 oder Genmaterialsammlungen
 
-71
+73
 
 Besondere Anforderungen
 
@@ -6461,7 +6491,7 @@ Zeitpunkten und auf jeden Fall bei der
 Verschliessung der Verpackungen oder
 Behälter vor dem Inverkehrbringen
 gemäss den Bestimmungen über das Verschliessen in der Saat- und PflanzgutVerordnung des EVD vom 7. Dezember
-199871 unterzogen wurden und keine
+199873 unterzogen wurden und keine
 Anzeichen von Meloidogyne chitwoodi
 Golden et al. (alle Populationen) und
 Meloidogyne fallax Karssen festgestellt
@@ -6632,7 +6662,8 @@ Abschnitt II Nummer 18.6 gelten, amtliche
 Feststellung, dass
 a) die Pflanzen ihren Ursprung in Gebieten
 haben, die sich als frei von Pseudomonas
-solanacearum (Smith) Smith erwiesen haben,
+solanacearum (Smith) Smith erwiesen
+haben,
 oder
 b) auf den Pflanzen der Anbaufläche seit
 Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Pseudomonas solanacearum (Smith) Smith festgestellt wurden.
@@ -6647,7 +6678,8 @@ Anzeichen von Heliothis armigera Hübner
 oder Spodoptera littoralis (Boisd.) festgestellt wurden
 oder
 b) die Pflanzen einer geeigneten Behandlung
-gegen diese Organismen unterzogen wurden.
+gegen diese Organismen unterzogen
+wurden.
 
 85
 
@@ -6786,7 +6818,8 @@ sein von Clavibacter michiganensis ssp.
 sepedonicus (Spieckermann & Kotthoff) Davis
 et al., Globodera pallida (Stone) Behrens,
 Globodera rostochiensis (Wollenweber)
-Behrens und Synchytrium endobioticum (Schilbersky) Percival.
+Behrens und Synchytrium endobioticum
+(Schilbersky) Percival.
 Amtliche Feststellung, dass
 a) die Pflanzen ihren Ursprung in Gebieten
 haben, die als frei von Beet leaf curl virus
@@ -6926,8 +6959,8 @@ Zertifizierung von Saatgut gelten,
 bb) während der letzten abgeschlossenen
 Vegetationsperiode oder gegebenenfalls
 den letzten beiden dieser Perioden weder
-auf der Anbaufläche noch auf einer benachbarten Kultur von Medicago sativa
-L. Anzeichen von Clavibacter michiganensis ssp. insidiosus Davis et al. festgestellt wurden,
+auf der Anbaufläche noch auf einer
+benachbarten Kultur von Medicago sativa L. Anzeichen von Clavibacter michiganensis ssp. insidiosus Davis et al. festgestellt wurden,
 
 89
 
@@ -7147,7 +7180,7 @@ und GR
 
 Landwirtschaft
 
-Anhang 572
+Anhang 574
 (Art. 5, 9, 17, 23, 24 und 40)
 
 Teil A
@@ -7197,7 +7230,7 @@ HS-Code
 ex 4401.30 00
 4403.10 00
 
-72
+74
 
 94
 
@@ -7213,9 +7246,9 @@ Rohholz, mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt,
 oder zwei- oder vierseitig grob zugerichtet
 
 Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945), Ziff. II der V
-vom 16. Juni 2003 (AS 2003 1858), Ziff. II Abs. 1 der V vom 16. Juni 2003 (AS 2004
-1435), Ziff. I Abs. 1 der V des EVD vom 20. April 2004 (AS 2004 2201) und Ziff. I der
-V des EVD vom 14. Febr. 2005 (AS 2005 1103).
+vom 16. Juni 2003 (AS 2003 1858), Ziff. II Abs. 1 der V vom 16. Juni 2003
+(AS 2004 1435), Ziff. I Abs. 1 der V des EVD vom 20. April 2004 (AS 2004 2201) und
+Ziff. I der V des EVD vom 14. Febr. 2005 (AS 2005 1103).
 
 916.20
 
@@ -7323,12 +7356,14 @@ Pflanzen und Pflanzenerzeugnisse
 1.3
 
 Pflanzen, ausser Samen und Früchte, von Amelanchier Med., Chaenomeles
-Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
+Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill.,
+Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
 
 1.4
 
-Befruchtungsfähiger Pollen zur Bestäubung von Amelanchier Med., Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill.,
-Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
+Befruchtungsfähiger Pollen zur Bestäubung von Amelanchier Med.,
+Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
+Mill., Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
 
 96
 
@@ -7350,9 +7385,11 @@ Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen, jedoch
 einschliesslich Samen von Cruciferae, Gramineae, Trifolium spp., mit
 Ursprung in Argentinien, Australien, Bolivien, Chile, Neuseeland oder
 Uruguay, Gattungen Triticum, Secale und X Triticosecale aus Afghanistan,
-Indien, Irak, Iran, Mexiko, Nepal, Pakistan, Südafrika und den USA, Capsicum spp., Helianthus annuus L., Lycopersicon lycopersicum (L.) Karsten ex
-Farw., Medicago sativa L., Prunus L., Rubus L., Zea mays L., Allium ascalonicum L., Allium cepa L., Allium porrum L., Allium schoenoprasum L. und
-Phaseolus L.
+Indien, Irak, Iran, Mexiko, Nepal, Pakistan, Südafrika und den USA,
+Capsicum spp., Helianthus annuus L., Lycopersicon lycopersicum (L.)
+Karsten ex Farw., Medicago sativa L., Prunus L., Rubus L., Zea mays L.,
+Allium ascalonicum L., Allium cepa L., Allium porrum L., Allium
+schoenoprasum L. und Phaseolus L.
 
 2.
 
@@ -7385,19 +7422,17 @@ Lose Rinde von:
 – Acer saccharum Marsh., Populus L. und Quercus L., ausser Quercus
 suber L.
 
-6.
-
-Holz, das
-a) ganz oder teilweise aus einer der folgenden Gattungen und Arten
-gewonnen wurde, ausgenommen Verpackungsmaterial aus Holz
 97
 
 916.20
 
+6.
+
 Landwirtschaft
 
-b)
-
+Holz, das
+a) ganz oder teilweise aus einer der folgenden Gattungen und Arten
+gewonnen wurde, ausgenommen Verpackungsmaterial aus Holz
 gemäss der Begriffsbestimmung von Anhang 4 Teil A Abschnitt I
 Ziffer 2:
 – Quercus L., auch ohne seine natürliche Oberflächenrundung, mit
@@ -7414,7 +7449,7 @@ Ursprung in Ländern des amerikanischen Kontinents,
 Oberflächenrundung, mit Ursprung in aussereuropäischen Ländern,
 Kasachstan, Russland und der Türkei
 und
-einer der folgenden Warenbezeichnungen entspricht:
+b) einer der folgenden Warenbezeichnungen entspricht:
 HS-Code
 
 4401.10 00
@@ -7433,11 +7468,7 @@ ex
 
 4403.91
 
-ex
-
 98
-
-4403.99
 
 Warenbezeichnung
 
@@ -7445,7 +7476,8 @@ Brennholz in Form von Rundlingen, Scheiten, Zweigen,
 Reisigbündeln oder ähnlichen Formen
 Holz von Nadelbäumen, in Form von Plättchen oder
 Schnitzeln
-Holz von anderen als Nadelbäumen, in Form von Plättchen oder Schnitzeln
+Holz von anderen als Nadelbäumen, in Form von
+Plättchen oder Schnitzeln
 Sägespäne
 Andere Holzabfälle und Holzausschuss als Sägespäne,
 nicht zu Pellets, Briketts, Scheiten oder ähnlichen Formen
@@ -7456,11 +7488,6 @@ Holz von Nadelbäumen, roh, auch entrindet, vom Splint
 befreit oder zwei- oder vierseitig grob zugerichtet, nicht
 mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt
 Eichenholz (Quercus spp.), roh, auch entrindet, vom Splint
-befreit oder zwei- oder vierseitig grob zugerichtet, nicht
-mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt
-Holz von anderen als Nadelbäumen (ausser in der Unterpositions-Anmerkung 1 zu Kapitel 44 genannte tropische
-Hölzer oder andere tropische Hölzer, Eiche [Quercus spp.]
-oder Buche [Fagus spp.]), roh, auch entrindet, vom Splint
 befreit oder zwei- oder vierseitig grob zugerichtet, nicht
 mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt
 
@@ -7474,6 +7501,17 @@ Warenbezeichnung
 
 ex
 
+4403.99
+
+ex
+
+4404
+
+Holz von anderen als Nadelbäumen (ausser in der Unterpositions-Anmerkung 1 zu Kapitel 44 genannte tropische
+Hölzer oder andere tropische Hölzer, Eiche [Quercus spp.]
+oder Buche [Fagus spp.]), roh, auch entrindet, vom Splint
+befreit oder zwei- oder vierseitig grob zugerichtet, nicht
+mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt
 Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz,
 gespitzt, nicht in der Längsrichtung gesägt
 Bahnschwellen (Querstreben) aus Holz
@@ -7498,7 +7536,6 @@ Fässer, Tröge, Bottiche, Kübel und andere Böttcherwaren
 und Teile davon, aus Holz, einschliesslich Fassstäbe
 Vorgefertigte Gebäude aus Holz
 
-4404
 4406
 4407.10
 
@@ -7549,8 +7586,9 @@ Schadorganismen tragen
 Unbeschadet der in Abschnitt I genannten Waren:
 3.
 
-Befruchtungsfähiger Pollen zur Bestäubung von Amelanchier Med., Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill.,
-Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
+Befruchtungsfähiger Pollen zur Bestäubung von Amelanchier Med.,
+Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
+Mill., Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
 
 4.
 
@@ -7564,7 +7602,7 @@ Mill., Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
 
 Pflanzenschutzverordnung
 
-Anhang 673
+Anhang 675
 (Art. 8)
 
 Muster für Pflanzenschutzzeugnis
@@ -7616,7 +7654,7 @@ Dienstsiegel
 
 17 Sonstige Angaben
 
-73
+75
 
 Fassung gemäss Ziff. II der V vom 16. Juni 2003 (AS 2003 1858).
 
@@ -7626,7 +7664,7 @@ Fassung gemäss Ziff. II der V vom 16. Juni 2003 (AS 2003 1858).
 
 Landwirtschaft
 
-Anhang 774
+Anhang 776
 (Art. 8)
 
 Muster für Pflanzenschutzzeugnis für die Wiederausfuhr
@@ -7686,7 +7724,7 @@ amtlichen Beauftragten
 
 17 Sonstige Angaben
 
-74
+76
 
 102
 
@@ -7697,7 +7735,7 @@ Dienstsiegel
 Pflanzenschutzverordnung
 
 916.20
-Anhang 875
+Anhang 877
 (Art. 10, 17, 21, 22 und 40)
 
 Pflanzenpass
@@ -7725,7 +7763,7 @@ Bei Austausch eines Pflanzenpasses die Kennzeichnung «RP» und gegebenenfalls d
 10. Bei ausländischen Waren mit Herkunft aus Nichtmitgliedstaaten der
 Europäischen Gemeinschaft, Name des Ursprungs- oder des Absenderlandes
 
-75
+77
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 16. Juni 2003, in Kraft seit 1. April 2004
 (AS 2004 1435).
@@ -7736,12 +7774,12 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 16. Juni 2003, in Kraft seit 1. April 
 
 Landwirtschaft
 
-Anhang 8a76
+Anhang 8a78
 (Art. 5, 10, 14, 14a, 24a und 24b)
 
 Anforderungen an die Behandlung und Kennzeichnung
 von Verpackungsmaterialien aus unverarbeitetem Holz
-(gemäss Internationalem Standard für Phytosanitäre Massnahmen Nr. 15 der FAO77)
+(gemäss Internationalem Standard für Phytosanitäre Massnahmen Nr. 15 der FAO79)
 
 1
 
@@ -7784,8 +7822,8 @@ Sie ist deutlich sichtbar anzubringen.
 
 Als Farben dürfen weder Rot noch Orange verwendet werden.
 
-76
-77
+78
+79
 
 104
 
