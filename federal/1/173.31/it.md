@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Ordinanza del 3 febbraio 1993 concernente l'organizzazione e la procedura delle commissioni federali di ricorso e di arbitrato"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20050101-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ delle commissioni federali di ricorso e di arbitrato
 
 173.31
 
-del 3 febbraio 1993 (Stato 28 dicembre 2004)
+del 3 febbraio 1993 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 71a–71c della legge federale del 20 dicembre 19681 sulla procedura
 amministrativa (PA);
 visti il numero 1 capoverso 3 lettera a e il numero 2 capoverso 3 delle disposizioni
-finali relative alla modifica del 4 ottobre 1991 della legge federale del 16 dicembre
-19432 sull’organizzazione giudiziaria (OG),
+finali relative alla modifica del 4 ottobre 1991 della legge federale del
+16 dicembre 19432 sull’organizzazione giudiziaria (OG),
 ordina:
 
 Sezione 1: Campo d’applicazione
@@ -77,9 +77,9 @@ Art. 4
 
 Incompatibilità
 
-1 La funzione di giudice di una commissione è incompatibile con un rapporto di
+1 La funzione di giudice di una commissione è incompatibile con un rapporto di ser-
 
-servizio retto dal diritto federale.
+vizio retto dal diritto federale.
 2 I giudici supplenti e il personale amministrativo del Tribunale federale e del Tribu-
 
 nale federale delle assicurazioni non possono far parte di una commissione che delibera in prima istanza. Possono far parte di un’altra commissione solo con il consenso
@@ -185,9 +185,9 @@ Autorità giudiziarie federali
 4 Se un giudice a tempo pieno si dimette e viene nominato giudice a tempo parziale,
 
 la durata della carica a tempo pieno non è computata sul nuovo periodo amministrativo.
-5 Il Consiglio federale emana in istanza unica o in prima istanza le disposizioni
+5 Il Consiglio federale emana in istanza unica o in prima istanza le disposizioni con-
 
-concernenti il rapporto di servizio dei giudici.
+cernenti il rapporto di servizio dei giudici.
 Art. 9
 
 Camere
@@ -254,8 +254,7 @@ Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
 
-interessata, indennizzare secondo le necessità un segretario giurista nonché altre
-persone della segreteria, nella misura in cui non sia possibile riunire la segreteria con
+interessata, indennizzare secondo le necessità un segretario giurista nonché altre persone della segreteria, nella misura in cui non sia possibile riunire la segreteria con
 quella di un’altra commissione.9
 Art. 12
 
@@ -276,11 +275,9 @@ c.
 gestione della documentazione, informazione dei giudici e trascrizione redazionale delle decisioni destinate alla pubblicazione.
 
 2 Nella fase istruttoria i giudici istruttori possono far capo ai segretari giuristi.
-3I
+3 I segretari giuristi hanno voto consultivo nelle deliberazioni di cui tengono il pro-
 
-segretari giuristi hanno voto consultivo nelle deliberazioni di cui tengono il
-processo verbale.
-
+cesso verbale.
 4 I segretari giuristi non possono far parte contemporaneamente di un’unità ammini-
 
 strativa della Confederazione la cui attività riguardi il campo di azione della commissione. È applicabile per analogia l’articolo 4 capoverso 4.
@@ -452,8 +449,7 @@ Autorità giudiziarie federali
 
 2 Se la commissione giudica nella composizione di tre o cinque giudici, il presidente
 
-designa i giudici che partecipano alla decisione e tra questi il giudice incaricato
-dell’istruzione.
+designa i giudici che partecipano alla decisione e tra questi il giudice incaricato dell’istruzione.
 3 Il presidente comunica la composizione alle parti. Impartisce loro un breve termine,
 
 entro il quale presentare un’eventuale domanda di ricusazione. La decisione in
@@ -493,9 +489,8 @@ Art. 24
 
 Avviso di dibattimento
 
-Le parti, le persone chiamate a fornire informazioni, i testimoni e i periti sono
-convocati per tempo e per scritto, sotto comminatoria delle conseguenze di
-un’assenza ingiustificata.
+Le parti, le persone chiamate a fornire informazioni, i testimoni e i periti sono convocati per tempo e per scritto, sotto comminatoria delle conseguenze di un’assenza
+ingiustificata.
 
 15
 
@@ -607,13 +602,11 @@ malattia
 Commissione di ricorso in materia di assicurazione contro gli infortuni
 Commissione di ricorso in materia di agenti terapeutici
 Commissione federale di ricorso per la formazione medica e il perfezionamento
+Commissione di ricorso per i prodotti chimici
 Dipartimento federale di giustizia e polizia
 Commissione di ricorso in materia di proprietà intellettuale
 Commissione di ricorso delle case da gioco
 Commissione di ricorso in materia di collocamento in vista d’adozione
-Dipartimento federale della difesa, della protezione della popolazione e dello sport
-Commissione di ricorso DDPS
-Commissione di ricorso in materia di protezione civile
 
 19
 
@@ -625,8 +618,10 @@ Aggiornato giusta l’art. 72 n. 1 dell’O dell’11 dic. 1995 sugli acquisti p
 responsabilità (RU 2000 2847), il n. I dell’O del 24 ott. 2001(RU 2001 2747), il n. II 1
 dell’O del 17 ott. 2001 (RU 2001 3294), il n. I dell’O dell’11 set. 2002 (RU 2002 3635),
 l’art. 25 dell’O del 29 nov. 2002 sul collocamento in vista d’adozione (RS 211.221.36),
-il n. II 3 dell’O del 25 giu. 2003 (RU 2003 2122), i n. I dell’O del 5 mar. 2004 (RU 2004
-2155) e del 3 dic. 2004 (RU 2004 5267).
+il n. II 3 dell’O del 25 giu. 2003 (RU 2003 2122), i n. I dell’O del 5 mar. 2004
+(RU 2004 2155), del 3 dic. 2004 (RU 2004 5267) ed il n. II 1 dell’O del 18 mag. 2005
+sull’abro-gazione e la modifica di ordinanze in relazione con l’entrata in vigore della
+legge sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005 2695).
 
 11
 
@@ -634,6 +629,9 @@ il n. II 3 dell’O del 25 giu. 2003 (RU 2003 2122), i n. I dell’O del 5 mar. 
 
 Autorità giudiziarie federali
 
+Dipartimento federale della difesa, della protezione della popolazione e dello sport
+Commissione di ricorso DDPS
+Commissione di ricorso in materia di protezione civile
 Dipartimento federale delle finanze
 Commissione di ricorso in materia di personale federale
 Commissione di ricorso in materia di contribuzioni
@@ -654,36 +652,40 @@ Commissione federale della protezione dei dati
 
 12
 
-173.31
-
 Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
+173.31
 Allegato 2
 
 Abrogazione di altri atti legislativi
-1. Ordinanza del 1° aprile 198720 sulla Commissione federale di ricorso in
-materia di affitto
+1. Ordinanza del 1° aprile 198720 sulla Commissione federale di ricorso
+in materia di affitto.
 2. Ordinanza del 1° ottobre 198421 concernente la Commissione federale
 di ricorso in materia di promovimento della ricerca
 3. Ordinanza del 15 giugno 198122 concernente la Commissione federale
-di ricorso per la Fondazione Pro Helvetia
-4. Ordinanza del 26 gennaio 197223 concernente la Commissione di ricorso
-dell’amministrazione militare federale
-5. Ordinanza del 12 novembre 198024 concernente la Commissione di ricorso in
-materia di protezione civile
+di ricorso per la Fondazione Pro Helvetia.
+4. Ordinanza del 26 gennaio 197223 concernente la Commissione di
+ricorso dell’amministrazione militare federale.
+5. Ordinanza del 12 novembre 198024 concernente la Commissione di
+ricorso in materia di protezione civile.
 6. Ordinanza del 6 luglio 198325 su l’organizzazione e la procedura della
-Commissione delle scorte obbligatorie
-7. Regolamento dell’11 gennaio 195526 della Commissione di ricorso in materia
-di riserve di crisi
-8. Ordinanza del 3 settembre 197527 concernente diverse commissioni di ricorso
-(ODCR; Commissione federale di ricorso in materia d’assicurazione per
-la vecchiaia, i superstiti e l’invalidità per le persone residenti all’estero,
-Commissione federale di ricorso dell’alcool, Commissione federale di ricorso dei
-cereali e Commissione federale di ricorso in materia doganale)
-9. Ordinanza del 12 novembre 198428 concernente la Commissione federale di
-ricorso in materia di previdenza professionale per la vecchiaia i superstiti e
-l’invalidità
-
+Commissione delle scorte obbligatorie.
+7. Regolamento dell’11 gennaio 195526 della Commissione di ricorso in
+materia di riserve di crisi.
+8. Ordinanza del 3 settembre 197527 concernente diverse commissioni di
+ricorso (ODCR; Commissione federale di ricorso in materia
+d’assicurazione per la vecchiaia, i superstiti e l’invalidità per le persone
+residenti all’estero, Commissione federale di ricorso dell’alcool,
+Commissione federale di ricorso dei cereali e Commissione federale di
+ricorso in materia doganale).
+9. Ordinanza del 12 novembre 198428 concernente la Commissione
+federale di ricorso in materia di previdenza professionale per la
+vecchiaia i superstiti e l’invalidità.
+10. Ordinanza del 20 settembre 198229 concernente la Commissione
+federale di ricorso per la determinazione della regione di montagna e
+della zona prealpina collinare.
+11. Ordinanza del 17 marzo 198030 sulla Commissione superiore di
+ricorso in materia di contingentamento lattiero
 20
 21
 22
@@ -693,6 +695,8 @@ l’invalidità
 26
 27
 28
+29
+30
 
 [RU 1987 614]
 [RU 1984 1097]
@@ -703,6 +707,8 @@ l’invalidità
 [RU 1955 51]
 [RU 1975 1642, 1976 991, 1978 447 2053 n. II, 1992 2351, 1993 208 1055 art. 13]
 [RU 1984 1444, 1990 604]
+[RU 1982 1729, 1991 1116 art. 12 n. 2]
+[RU 1980 263]
 
 13
 
@@ -710,23 +716,6 @@ l’invalidità
 
 Autorità giudiziarie federali
 
-10. Ordinanza del 20 settembre 198229 concernente la Commissione federale di
-ricorso per la determinazione della regione di montagna e della zona prealpina
-collinare.
-11. Ordinanza del 17 marzo 198030 sulla Commissione superiore di ricorso in
-materia di contingentamento lattiero
-
-29
-30
-
-14
-
-[RU 1982 1729, 1991 1116 art. 12 n. 2]
-[RU 1980 263]
-
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
-
-173.31
 Allegato 3
 
 Modificazione di altri atti legislativi
@@ -758,16 +747,16 @@ Abrogati
 33
 34
 
+14
+
 RS 172.021. Le modificazioni qui appresso sono inserite nella L menzionata.
 RS 172.041.0. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 173.110.1. Le modificazioni qui appresso sono inserite nel DF menzionato.
 RS 232.141. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
-15
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
-
-Autorità giudiziarie federali
 
 5. Ordinanza dell’11 maggio 197735 sulla protezione delle varietà
 Art. 47 cpv. 1
@@ -796,16 +785,16 @@ Abrogato
 37
 38
 
-16
-
 RS 232.161. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 412.104.7. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 412.105.7. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 414.110
 
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+15
 
 173.31
+
+Autorità giudiziarie federali
 
 9. Legge del 7 ottobre 198339 sulla ricerca (LR)
 Art. 14 cpv. 3
@@ -835,16 +824,16 @@ Art. 124
 41
 42
 
+16
+
 RS 420.1
 RS 447.1
 RS 453. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 510.30. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
-17
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
-
-Autorità giudiziarie federali
 
 13. Ordinanza del 3 dicembre 197343 concernente le tasse di bollo (OTB)
 Art. 6 cpv. 3
@@ -876,8 +865,6 @@ Abrogato
 46
 47
 
-18
-
 RS 641.101
 RS 642.211
 [RU 1968 1079, 1970 969, 1972 532, 1976 789, 1983 600, 1986 1436, 1991 748
@@ -885,9 +872,11 @@ art. 24 n. 2, 1993 879 all. 3 n. 15, 2609, 1996 2418. RU 2000 746 art. 37]
 RS 823.331
 RS 832.202
 
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+17
 
 173.31
+
+Autorità giudiziarie federali
 
 18. Ordinanza del 2 dicembre 199148 concernente l’orientamento della
 produzione vegetale e lo sfruttamento estensivo
@@ -919,6 +908,8 @@ Art. 68 cpv. 2
 51
 52
 
+18
+
 [RU 1991 2614, 1993 1591, 1994 682 1688 all. 2 n. 5, 1995 920 5518 art. 1 n. 2,
 1996 770. RU 1999 295 art. 4 lett. a]
 [RU 1990 24, 1991 1063, 1992 478, 1993 1598 all. 2 n. 1. RU 1994 772 art. 25]
@@ -928,11 +919,9 @@ Art. 68 cpv. 2
 1985 685, 1987 916, 1993 879 all. 3 n. 22 , 1994 10 n. I 2, 1997 2779 n. II 60.
 RU 1999 295 art. 7 lett. b]
 
-19
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
-
-Autorità giudiziarie federali
 
 23. Decreto del Consiglio federale del 28 dicembre 195653 concernente
 la produzione e l’importazione di patate da semina
@@ -964,8 +953,6 @@ Art. 44 cpv. 1
 55
 56
 
-20
-
 [RU 1956 1778, 1968 1453 n. II cpv. 2 n. 3, 1980 355 n. I 1, 1993 323 n. I 2 879
 all. 3 n. 23, 1995 1978, 1996 2556, 1997 430 779. RU 1999 295 art. 4 lett. d]
 [RU 1973 895, 1987 2495. RU 1995 2017 art. 20 lett. b]
@@ -973,9 +960,11 @@ all. 3 n. 23, 1995 1978, 1996 2556, 1997 430 779. RU 1999 295 art. 4 lett. d]
 [RU 1972 56 220, 1976 2042, 1980 355 n. i 2, 1981 362, 1987 2497, 1993 1462,
 1995 2002, 1996 3087, 1997 1182 art. 15. RU 1999 295 art. 5 lett. a]
 
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+19
 
 173.31
+
+Autorità giudiziarie federali
 
 27. Ordinanza del 18 giugno 197957 sulla vendita di bestiame
 Art. 33 cpv. 2
@@ -1007,6 +996,8 @@ Art. 31
 60
 61
 
+20
+
 [RU 1979 861, 1983 738, 1984 759, 1987 741 883, 1992 1547, 1993 879 all. 3 n. 27 2950,
 1995 139. RU 1999 295 art. 3 lett. a]
 [RU 1988 662, 1989 2240 art. 16, 1991 429 n. I, II, 1992 483]
@@ -1017,11 +1008,9 @@ Art. 31
 [RU 1962 1474, 1974 146 art. 5 n. 12, 1980 1998, 1985 685 n. I 5, 1991 297,
 1993 879 all. 3 n. 31. RU 1999 295 art. 3 lett. i]
 
-21
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
-
-Autorità giudiziarie federali
 
 32. Ordinanza del 22 marzo 198962 sul pollame
 Art. 6 cpv. 1
@@ -1053,8 +1042,6 @@ Art. 17 cpv.
 65
 66
 
-22
-
 [RU 1989 461, 1990 799, 1995 2047 4926 5639. RU 1995 5246 art. 16]
 [RU 1990 286 1059, 1991 1125, 1992 946 2049. RU 1993 1631 art. 47]
 [RU 1990 303 1061, 1991 1128, 1992 949 2051. RU 1993 1649 art. 44]
@@ -1062,9 +1049,11 @@ Art. 17 cpv.
 RU 1999 295 art. 6 lett. d]
 [RU 1979 590, 1980 850. RU 1995 681]
 
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+21
 
 173.31
+
+Autorità giudiziarie federali
 
 37. Ordinanza del 22 novembre 197267 concernente il servizio
 di controllo e consulenza per l’economia lattiera
@@ -1098,17 +1087,17 @@ Art. 10 cpv. 1 primo periodo
 70
 71
 
+22
+
 [RU 1972 2837. RU 1995 4656 art. 24 cpv. 2]
 [RU 1988 734, 1993 879 all. 3 n. 38. RU 1999 295 art. 2 lett. o]
 RS 916.443.11. Le modificazioni qui appresso sono inserite nell’O menzionata.
 [RU 1974 915, 1988 800 art. 89 n. 5. RU 1995 3805 art. 32]
 RS 916.472. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
-23
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
-
-Autorità giudiziarie federali
 
 42. Ordinanza del 15 gennaio 196972 sulla garanzia dei rischi
 delle esportazioni
@@ -1140,17 +1129,17 @@ Art. 16
 74
 75
 
-24
-
 [RU 1969 68, 1973 1024, 1981 59, 1985 356 586, 1989 628, 1991 2645, 1993 879
 all. 3 n. 42, 1994 1509, 1996 1743 2446. RU 1998 1624 art. 34]
 [RU 1983 2763, 1987 2542, 1989 1922, 1992 1312. RU 1993 2763 art. 5 cpv. 1]
 [RU 1987 270 2551, 1990 1169. RU 1994 424 art. 5 cpv. 1]
 RS 981.1. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+23
 
 173.31
+
+Autorità giudiziarie federali
 
 Art. 17 cpv. 1
 ...
@@ -1164,15 +1153,8 @@ Regolamento interno
 
 ...
 Art. 22
-
-Rapporto
-
 ...
 
-25
+24
 
-173.31
-
-26
-
-Autorità giudiziarie federali
+Rapporto
