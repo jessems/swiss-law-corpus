@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/827_827_827"
 title: "Ordinanza del 14 gennaio 1998 concernente la restituzione, la ripresa e lo smaltimento degli apparecchi elettrici ed elettronici (ORSAE)"
 short: "ORSAE"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/827_827_827/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-827_827_827-20050101-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/827_827_827/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-827_827_827-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente la restituzione, la ripresa e
 lo smaltimento degli apparecchi elettrici ed elettronici
 (ORSAE)
-del 14 gennaio 1998 (Stato 27 luglio 2004)
+del 14 gennaio 1998 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30b, 30c capoverso 3, 30d lettera a, 30f, 30g, 30h, 39 capoverso 1
@@ -51,16 +51,8 @@ b.
 l’esportazione degli apparecchi elettrici ed elettronici destinati allo smaltimento.
 
 3 Sono salve le disposizioni dell’ordinanza del 12 novembre 19864 sul traffico dei
-rifiuti speciali e dell’ordinanza del 9 giugno 19865 sulle sostanze pericolose per
-l’ambiente.
+rifiuti speciali e dell’ordinanza del 18 maggio 20055 sulla riduzione dei rischi inerenti ai prodotti chimici.6
 
-Art. 2
-
-Definizioni
-
-1 Sono considerati apparecchi ai sensi della presente ordinanza i seguenti apparecchi
-
-funzionanti a energia elettrica:
 RU 1998 827
 1
 RS 814.01
@@ -70,16 +62,26 @@ RS 0.814.05
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 in vigore dal 1° gen. 2005
 (RU 2004 3529).
 4
-RS 814.014
+RS 814.610
 5
-RS 814.013
+RS 814.81
+6
+Nuovo testo giusta il n. II 13 dell'O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
 
 1
 
 814.620
+Art. 2
 
 Protezione dell’equilibrio ecologico
 
+Definizioni
+
+1 Sono considerati apparecchi ai sensi della presente ordinanza i seguenti apparecchi
+
+funzionanti a energia elettrica:
 a.
 
 gli apparecchi dell’elettronica d’intrattenimento;
@@ -92,20 +94,22 @@ c.
 
 gli elettrodomestici;
 
-d.6 i dispositivi d’illuminazione;
-e.7 le lampade (salvo le lampade a incandescenza);
+d.7
+
+i dispositivi d’illuminazione;
+
+e.8 le lampade (salvo le lampade a incandescenza);
 f.
 
 gli strumenti (salvo gli utensili industriali fissi di grandi dimensioni);
 
 g.
 
-le apparecchiature per lo sport e il tempo libero nonché i giocattoli.8
+le apparecchiature per lo sport e il tempo libero nonché i giocattoli.9
 
 2 Le disposizioni della presente ordinanza valgono anche per gli elementi elettronici
 
-degli apparecchi di cui al capoverso 1 e per gli alimentatori per dispositivi
-d’illuminazione contenenti PCB9.10
+degli apparecchi di cui al capoverso 1 e per gli alimentatori per dispositivi d’illuminazione contenenti PCB10.11
 3 L’Ufficio federale dell’ambiente, delle foreste e del paesaggio (Ufficio federale)
 
 può, sentiti i settori economici interessati, emanare una direttiva che contiene l’elenco degli apparecchi.
@@ -124,16 +128,12 @@ Obbligo di ripresa
 1 I commercianti devono riprendere gratuitamente gli apparecchi appartenenti al
 
 genere che figura nel loro assortimento. Per i commercianti al dettaglio l’obbligo di
-ripresa gratuita sussiste solo nei confronti degli utenti finali.11
+ripresa gratuita sussiste solo nei confronti degli utenti finali.12
 2I
 
 fabbricanti e gli importatori devono riprendere gratuitamente gli apparecchi
-appartenenti alle marche da loro fabbricate o importate.12
+appartenenti alle marche da loro fabbricate o importate.13
 
-3 I commercianti che consegnano apparecchi soltanto ad altri commercianti, come
-
-pure i fabbricanti e gli importatori possono affidare la ripresa a terzi.
-6
 7
 8
 9
@@ -152,19 +152,20 @@ Nuovo testo giusta il n. I dell’O del 23 giu. 2004 in vigore dal 1° gen. 2005
 (RU 2004 3529).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 in vigore dal 1° gen. 2005
 (RU 2004 3529).
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004 in vigore dal 1° gen. 2005
-(RU 2004 3529).
 
 Restituzione, ripresa e smaltimento degli apparecchi elettrici ed elettronici
 
 814.620
 
+3 I commercianti che consegnano apparecchi soltanto ad altri commercianti, come
+
+pure i fabbricanti e gli importatori possono affidare la ripresa a terzi.
 4 L’obbligo di ripresa giusta i capoversi 1 e 2 non vale per gli elementi elettronici di
 
 apparecchi.
 5 I commercianti al dettaglio devono riprendere gli apparecchi in tutti i punti di
 
-vendita e durante l’intero orario di apertura.13
+vendita e durante l’intero orario di apertura.14
 Art. 5
 
 Obbligo di smaltimento
@@ -172,7 +173,7 @@ Obbligo di smaltimento
 1 Chi è soggetto all’obbligo di ripresa deve provvedere allo smaltimento degli appa-
 
 recchi che non riutilizza o che non consegna ad altri parimenti soggetti all’obbligo di
-ripresa. Può conferire l’incarico a terzi.14
+ripresa. Può conferire l’incarico a terzi.15
 Chi è soggetto all’obbligo di ripresa degli apparecchi e non ne assicura lo smaltimento versando contributi finanziari a un’organizzazione privata, deve:
 
 2
@@ -191,7 +192,7 @@ c.
 registrare la quantità di apparecchi venduti e ripresi e conservare i documenti
 comprovanti la consegna degli apparecchi in vista dello smaltimento; su
 richiesta, l’Ufficio federale e i Cantoni devono poter consultare i documenti
-degli ultimi cinque anni.15
+degli ultimi cinque anni.16
 
 Art. 6
 
@@ -200,6 +201,12 @@ Esigenze poste allo smaltimento
 Chi si occupa dello smaltimento di apparecchi deve assicurare che esso avvenga in
 modo rispettoso dell’ambiente e segnatamente secondo lo stato della tecnica; a tale
 scopo è necessario che:
+
+13
+14
+15
+16
+
 a.
 
 gli elementi contenenti sostanze particolarmente nocive, come accumulatori
@@ -216,18 +223,8 @@ c.
 gli elementi contenenti sostanze chimiche organiche che non vengono riciclati, come involucri sintetici, isolazioni di cavi o piastre in resina sintetica
 siano bruciati in impianti idonei.
 
-Art. 7
-
-Autorizzazione allo smaltimento
-
-1 Chi ritira apparecchi per smaltirli dev’essere titolare di un’autorizzazione canto-
-
-nale. L’autorizzazione non è necessaria per chi:
-
-13
-14
-15
-
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 in vigore dal 1° gen. 2005
+(RU 2004 3529).
 Introdotto dal n. I dell’O del 23 giu. 2004 in vigore dal 1° gen. 2005 (RU 2004 3529).
 RU 1999 1408
 Introdotto dal n. I dell’O del 23 giu. 2004 in vigore dal 1° gen. 2005 (RU 2004 3529).
@@ -235,9 +232,15 @@ Introdotto dal n. I dell’O del 23 giu. 2004 in vigore dal 1° gen. 2005 (RU 20
 3
 
 814.620
+Art. 7
 
 Protezione dell’equilibrio ecologico
 
+Autorizzazione allo smaltimento
+
+1 Chi ritira apparecchi per smaltirli dev’essere titolare di un’autorizzazione canto-
+
+nale. L’autorizzazione non è necessaria per chi:
 a.
 
 si limita alla raccolta o al trasporto degli apparecchi;
@@ -295,6 +298,8 @@ dell’Ufficio federale.
 
 2 Nella domanda d’autorizzazione devono figurare:
 
+4
+
 a.
 
 il genere e la quantità degli apparecchi;
@@ -302,6 +307,10 @@ il genere e la quantità degli apparecchi;
 b.
 
 il nome e l’indirizzo dell’azienda di smaltimento;
+
+Restituzione, ripresa e smaltimento degli apparecchi elettrici ed elettronici
+
+814.620
 
 c.
 
@@ -316,12 +325,6 @@ Stati di transito.
 3 L’Ufficio federale emana al più presto una decisione, di regola entro 40 giorni
 
 dalla data di ricezione della domanda. Autorizza l’esportazione se:
-4
-
-Restituzione, ripresa e smaltimento degli apparecchi elettrici ed elettronici
-
-814.620
-
 a.
 
 la domanda soddisfa le condizioni di cui al capoverso 2;
@@ -349,7 +352,7 @@ Bollette di scorta
 1 Per le esportazioni di apparecchi destinati allo smaltimento negli Stati membri
 
 dell’OCSE, l’esportatore deve utilizzare le bollette di scorta dell’OCSE per la spedizione transfrontaliera di rifiuti; per le esportazioni negli Stati dell’UE deve utilizzare
-le relative bollette di scorta dell’UE.16 L’Ufficio federale comunica quali bollette
+le relative bollette di scorta dell’UE.17 L’Ufficio federale comunica quali bollette
 debbano essere utilizzate per le esportazioni in altri Stati.
 2 Nelle autorizzazioni per le esportazioni negli Stati membri dell’OSCE, l’Ufficio
 
@@ -371,6 +374,9 @@ Compiti degli uffici doganali
 1 Gli uffici doganali rifiutano l’esportazione di apparecchi destinati allo smaltimento
 
 se:
+
+17
+
 a.
 
 manca l’autorizzazione dell’Ufficio federale;
@@ -378,10 +384,6 @@ manca l’autorizzazione dell’Ufficio federale;
 b.
 
 non sono allegate le bollette di scorta necessarie o in esse mancano indicazioni importanti.
-
-2 Inviano all’Ufficio federale una copia delle bollette di scorta.
-
-16
 
 Ottenibili presso l’Ufficio federale dell’ambiente, delle foreste e del paesaggio,
 CH-3003 Berna.
@@ -392,7 +394,9 @@ CH-3003 Berna.
 
 Protezione dell’equilibrio ecologico
 
-Sezione 3a:17 Esecuzione
+2 Inviano all’Ufficio federale una copia delle bollette di scorta.
+
+Sezione 3a:18 Esecuzione
 Art. 11a
 1 I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attri-
 
@@ -421,7 +425,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1998.
 
-17
+18
 
 6
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/827_827_827"
 title: "Ordonnance du 14 janvier 1998 sur la restitution, la reprise et l'élimination des appareils électriques et électroniques (OREA)"
 short: "OREA"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/827_827_827/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-827_827_827-20050101-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/827_827_827/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-827_827_827-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des appareils électriques et électroniques
 814.620
 
 (OREA)
-du 14 janvier 1998 (Etat le 27 juillet 2004)
+du 14 janvier 1998 (Etat le 12 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 30b, 30c, al. 3, 30d, let. a, 30f, 30g, 30h, 39, al. 1, et 46, al. 2, de la loi
@@ -57,21 +57,25 @@ l’exportation des appareils électriques et électroniques, en vue de leur él
 
 3 Les prescriptions de l’ordonnance du 12 novembre 1986 sur les mouvements de
 
-déchets spéciaux4 et de l’ordonnance du 9 juin 1986 sur les substances dangereuses
-pour l’environnement5 sont réservées.
+déchets spéciaux4 et de l’ordonnance du 18 mai 2005 sur la réduction des risques
+liés aux produits chimiques5 sont réservées.6
 
+RO 1998 827
 1
-2
-3
-4
-5
-
 RS 814.01
+2
 RS 0.814.05
+3
 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 3529).
+4
 RS 814.610
-RS 814.013
+5
+RS 814.81
+6
+Nouvelle teneur selon le ch. II 13 de l'O du 18 mai 2005 sur l’abrogation et la
+modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur
+depuis le 1er août 2005 (RO 2005 2695).
 
 1
 
@@ -96,11 +100,11 @@ c.
 
 les appareils électroménagers;
 
-d.6
+d.7
 
 les luminaires;
 
-e.7 les sources lumineuses (sauf les lampes à incandescence);
+e.8 les sources lumineuses (sauf les lampes à incandescence);
 f.
 
 les outils (à l’exception des gros outils industriels fixes);
@@ -109,10 +113,10 @@ g.
 
 les équipements de loisir et de sport et les jouets;
 
-qui fonctionnent à l’énergie électrique.8
+qui fonctionnent à l’énergie électrique.9
 2 Les prescriptions de la présente ordonnance s’appliquent également aux compo-
 
-sants électroniques provenant d’appareils au sens de l’al. 1, et aux ballasts de luminaires qui contiennent des PCB9.10
+sants électroniques provenant d’appareils au sens de l’al. 1, et aux ballasts de luminaires qui contiennent des PCB10.11
 3 L’Office fédéral de l’environnement, des forêts et du paysage (office fédéral) peut
 
 édicter, après consultation des branches économiques concernées, une directive
@@ -136,14 +140,14 @@ Reprise obligatoire
 1 Les commerçants sont tenus de reprendre gratuitement les appareils de la sorte
 
 qu’ils proposent dans leur assortiment. Les détaillants ne sont soumis à la reprise
-obligatoire et gratuite qu’envers les consommateurs finaux.11
+obligatoire et gratuite qu’envers les consommateurs finaux.12
 
-6
 7
 8
 9
 10
 11
+12
 
 2
 
@@ -163,7 +167,7 @@ Restitution, reprise et élimination des appareils électriques et électronique
 
 2 Les fabricants et les importateurs sont tenus de reprendre gratuitement les appareils
 
-de leurs propres marques ou des marques qu’ils importent.12
+de leurs propres marques ou des marques qu’ils importent.13
 3 Les commerçants qui ne remettent des appareils qu’à d’autres commerçants, de
 
 même que les fabricants et les importateurs, peuvent en confier la reprise à des tiers.
@@ -172,7 +176,7 @@ même que les fabricants et les importateurs, peuvent en confier la reprise à d
 électroniques d’appareils.
 5 Les détaillants sont tenus de reprendre les appareils à tous les points de vente et à
 
-tout moment durant les heures d’ouverture.13
+tout moment durant les heures d’ouverture.14
 Art. 5
 
 Elimination obligatoire
@@ -197,7 +201,7 @@ c.
 
 de conserver un relevé du nombre d’appareils vendus et repris ainsi que les
 documents prouvant l’acheminement des appareils repris en vue de leur élimination; sur demande, ces documents doivent pouvoir être consultés par
-l’office fédéral et les cantons pendant cinq ans.14
+l’office fédéral et les cantons pendant cinq ans.15
 
 Art. 6
 
@@ -207,9 +211,9 @@ Quiconque élimine des appareils doit garantir que l’élimination sera effectu
 manière respectueuse de l’environnement, en particulier conformément à l’état de la
 technique; il doit veiller en particulier à ce que:
 
-12
 13
 14
+15
 
 a.
 
@@ -261,11 +265,10 @@ c.
 
 reprend des appareils qu’il a fabriqués lui-même et ne fait que les démonter.
 
-2 L’autorité
+2 L’autorité cantonale délivre l’autorisation lorsque la demande atteste que l’équipe-
 
-cantonale délivre l’autorisation lorsque la demande atteste que
-l’équipement et les spécialistes nécessaires pour une élimination des appareils respectueuse de l’environnement sont disponibles.
-
+ment et les spécialistes nécessaires pour une élimination des appareils respectueuse
+de l’environnement sont disponibles.
 3 Elle fixe en particulier dans l’autorisation d’éliminer:
 
 a.
@@ -306,14 +309,9 @@ Autorisation d’exporter
 1 Quiconque exporte des appareils destinés à être éliminés doit disposer d’une auto-
 
 risation accordée par l’office fédéral.
+2 La demande d’autorisation comportera:
 
 4
-
-Restitution, reprise et élimination des appareils électriques et électroniques
-
-814.620
-
-2 La demande d’autorisation comportera:
 
 a.
 
@@ -322,6 +320,10 @@ la sorte et la quantité d’appareils;
 b.
 
 le nom et l’adresse de l’entreprise d’élimination;
+
+Restitution, reprise et élimination des appareils électriques et électroniques
+
+814.620
 
 c.
 
@@ -369,13 +371,10 @@ Documents de suivi
 l’OCDE, l’exportateur est tenu d’utiliser les documents de suivi de l’OCDE pour les
 mouvements transfrontières de déchets; pour les exportations vers des pays membres
 de l’UE, les documents de suivi de l’UE. Pour les exportations vers d’autres pays,
-l’office fédéral indiquera quels documents de suivi doivent être utilisés.15
+l’office fédéral indiquera quels documents de suivi doivent être utilisés.16
 2 Dans l’autorisation d’exporter vers des pays membres de l’OCDE, l’office fédéral
 
 peut fixer que l’exportateur n’est pas tenu d’utiliser des documents de suivi lorsque:
-
-15
-
 a.
 
 des décisions ou des accords internationaux, de même que les prescriptions
@@ -386,15 +385,8 @@ b.
 
 l’utilisation de documents de suivi implique une procédure disproportionnée.
 
-Indication de la source: Office fédéral de l’environnement, des forêts et du paysage,
-CH-3003 Berne
-
-5
-
-814.620
 Art. 11
 
-Protection de l’équilibre écologique
 Tâches des bureaux de douane
 
 1 Les bureaux de douane refusent l’exportation d’appareils destinés à être éliminés
@@ -402,16 +394,26 @@ Tâches des bureaux de douane
 lorsque:
 a.
 
+16
+
 l’autorisation de l’office fédéral fait défaut;
 
+Indication de la source: Office fédéral de l’environnement, des forêts et du paysage,
+CH-3003 Berne
+
+5
+
+814.620
 b.
+
+Protection de l’équilibre écologique
 
 les documents de suivi requis ne sont pas joints ou que des indications
 importantes n’y figurent pas.
 
 2 Ils font parvenir une copie des documents de suivi à l’office fédéral.
 
-Section 3a16 Exécution
+Section 3a17 Exécution
 Art. 11a
 1 Les cantons exécutent la présente ordonnance, à moins que celle-ci ne confie
 l’exécution à la Confédération.
@@ -443,7 +445,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1998.
 
-16
+17
 
 6
 

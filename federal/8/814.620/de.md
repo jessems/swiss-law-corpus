@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/827_827_827"
 title: "Verordnung vom 14. Januar 1998 über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte (VREG)"
 short: "VREG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/827_827_827/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-827_827_827-20050101-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/827_827_827/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-827_827_827-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Rückgabe, die Rücknahme und
 die Entsorgung elektrischer und elektronischer Geräte
 (VREG)
-vom 14. Januar 1998 (Stand am 27. Juli 2004)
+vom 14. Januar 1998 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30b, 30c Absatz 3, 30d Buchstabe a, 30f, 30g, 30h, 39
@@ -52,8 +52,32 @@ den Export zur Entsorgung elektrischer und elektronischer Geräte.
 
 3 Die Vorschriften der Verordnung vom 12. November 19864 über den Verkehr mit
 
-Sonderabfällen und der Stoffverordnung vom 9. Juni 19865 bleiben vorbehalten.
+Sonderabfällen und der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai
+20055 bleiben vorbehalten.6
+
+AS 1998 827
+1
+SR 814.01
+2
+SR 0.814.05
+3
+Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3529).
+4
+SR 814.610
+5
+SR 814.81
+6
+Fassung gemäss Ziff. II 13 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, in
+Kraft seit 1. Aug. 2005 (AS 2005 2695).
+
+1
+
+814.620
 Art. 2
+
+Schutz des ökologischen Gleichgewichts
 
 Begriff
 
@@ -67,41 +91,24 @@ b.
 
 Geräte der Büro-, Informations- und Kommunikationstechnik;
 
-AS 1998 827
-1
-SR 814.01
-2
-SR 0.814.05
-3
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3529).
-4
-SR 814.014
-5
-SR 814.013
-
-1
-
-814.620
 c.
-
-Schutz des ökologischen Gleichgewichts
 
 Haushaltgeräte;
 
-d.6 Leuchten;
-e.7 Leuchtmittel (ohne Glühlampen);
+d.7 Leuchten;
+e.8 Leuchtmittel (ohne Glühlampen);
 f.
 
 Werkzeuge (ohne ortsfeste industrielle Grosswerkzeuge);
 
 g.
 
-Sport- und Freizeitgeräte sowie Spielzeug.8
+Sport- und Freizeitgeräte sowie Spielzeug.9
 
 2 Die Vorschriften dieser Verordnung gelten auch für die elektronischen Bestand-
 
-teile von Geräten nach Absatz 1 sowie für PCB9-haltige Vorschaltgeräte von Leuchten.10
+teile von Geräten nach Absatz 1 sowie für PCB10-haltige Vorschaltgeräte von
+Leuchten.11
 3 Das Bundesamt für Umwelt, Wald und Landschaft (Bundesamt) kann nach Anhö-
 
 rung der betroffenen Wirtschaftsbranchen eine Richtlinie mit einer Liste der Geräte
@@ -120,24 +127,18 @@ Rücknahmepflicht
 1 Händler müssen Geräte der Art, die sie im Sortiment führen, kostenlos zurückneh-
 
 men. Für Detailhändler gilt die Pflicht zur kostenlosen Rücknahme nur gegenüber
-den Endverbrauchern und Endverbraucherinnen.11
+den Endverbrauchern und Endverbraucherinnen.12
 2 Hersteller und Importeure müssen Geräte der von ihnen hergestellten oder impor-
 
-tierten Marken kostenlos zurücknehmen.12
-3 Händler, die Geräte nur an Händler abgeben, sowie Hersteller und Importeure kön-
+tierten Marken kostenlos zurücknehmen.13
 
-nen Dritte mit der Rücknahme beauftragen.
-4 Die Rücknahmepflicht nach den Absätzen 1 und 2 gilt nicht für elektronische
-
-Bestandteile von Geräten.
-
-6
 7
 8
 9
 10
 11
 12
+13
 
 2
 
@@ -157,9 +158,15 @@ Rückgabe, Rücknahme und Entsorgung elektrischer und elektronischer Geräte
 
 814.620
 
+3 Händler, die Geräte nur an Händler abgeben, sowie Hersteller und Importeure kön-
+
+nen Dritte mit der Rücknahme beauftragen.
+4 Die Rücknahmepflicht nach den Absätzen 1 und 2 gilt nicht für elektronische
+
+Bestandteile von Geräten.
 5 Detailhändler müssen die Geräte in allen Verkaufsstellen während den gesamten
 
-Öffnungszeiten zurücknehmen.13
+Öffnungszeiten zurücknehmen.14
 Art. 5
 
 Entsorgungspflicht
@@ -185,7 +192,7 @@ c.
 ein Verzeichnis über die Anzahl der verkauften und der zurückgenommenen
 Geräte führen sowie Belege aufbewahren, die dokumentieren, dass sie die
 zurückgenommenen Geräte zur Entsorgung weitergeleitet haben; dem Bundesamt und den Kantonen ist auf Verlangen jeweils für die letzten fünf Jahre
-Einsicht in diese Unterlagen zu gewähren.14
+Einsicht in diese Unterlagen zu gewähren.15
 
 Art. 6
 
@@ -193,6 +200,10 @@ Anforderungen an die Entsorgung
 
 Wer Geräte entsorgt, muss sicherstellen, dass die Entsorgung umweltverträglich,
 insbesondere nach dem Stand der Technik, erfolgt; namentlich müssen:
+
+14
+15
+
 a.
 
 besonders schadstoffhaltige Bestandteile wie Nickel-Cadmium-Akkumulatoren, quecksilberhaltige Schalter, PCB-haltige Kondensatoren und FCKWhaltige Wärmeisolationen getrennt entsorgt werden;
@@ -209,17 +220,6 @@ nicht verwertete organisch-chemische Bestandteile wie Kunststoffgehäuse,
 Kabelisolationen oder Kunstharzplatten in geeigneten Anlagen verbrannt
 werden.
 
-Art. 7
-
-Entsorgungsbewilligung
-
-1 Wer Geräte zur Entsorgung entgegennimmt, braucht eine Bewilligung des Kan-
-
-tons. Keine Bewilligung braucht, wer:
-
-13
-14
-
 Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 3529).
 Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
@@ -228,9 +228,15 @@ Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
 3
 
 814.620
+Art. 7
 
 Schutz des ökologischen Gleichgewichts
 
+Entsorgungsbewilligung
+
+1 Wer Geräte zur Entsorgung entgegennimmt, braucht eine Bewilligung des Kan-
+
+tons. Keine Bewilligung braucht, wer:
 a.
 
 Geräte lediglich sammelt oder befördert;
@@ -285,6 +291,8 @@ Exportbewilligung
 1 Wer Geräte zur Entsorgung exportiert, braucht eine Bewilligung des Bundesamtes.
 2 Das Gesuch für die Bewilligung muss enthalten:
 
+4
+
 a.
 
 Art und Menge der Geräte;
@@ -302,16 +310,13 @@ d.
 
 den Nachweis, dass der Export dem Importstaat und den Transitstaaten notifiziert worden ist.
 
-3 Das Bundesamt erlässt so bald als möglich, in der Regel spätestens 40 Tage nach
-
-Eingang des Gesuches, eine Verfügung. Es bewilligt den Export, wenn:
-
-4
-
 Rückgabe, Rücknahme und Entsorgung elektrischer und elektronischer Geräte
 
 814.620
 
+3 Das Bundesamt erlässt so bald als möglich, in der Regel spätestens 40 Tage nach
+
+Eingang des Gesuches, eine Verfügung. Es bewilligt den Export, wenn:
 a.
 
 das Gesuch die Anforderungen von Absatz 2 erfüllt;
@@ -341,7 +346,7 @@ Begleitscheine
 Begleitscheine der OECD für die grenzüberschreitende Verbringung von Abfällen
 zu verwenden, für Exporte in die Mitgliedstaaten der EU die entsprechenden
 Begleitscheine der EU. Für Exporte in andere Staaten gibt das Bundesamt bekannt,
-welche Begleitscheine zu verwenden sind15.
+welche Begleitscheine zu verwenden sind16.
 2 Das Bundesamt kann in der Bewilligung für Exporte in die Mitgliedstaaten der
 
 OECD festhalten, dass keine Begleitscheine verwendet werden müssen, wenn:
@@ -372,17 +377,9 @@ die erforderlichen Begleitscheine nicht beiliegen oder darin wichtige Angaben fe
 
 2 Sie senden dem Bundesamt Kopien der Begleitscheine.
 
-3a. Abschnitt:16 Vollzug
-Art. 11a
-1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
-
-Bund überträgt.
-15
 16
 
 Bezugsquellennachweis: Bundesamt für Umwelt, Wald und Landschaft, CH-3003 Bern
-Eingefügt durch Ziff. II 10 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 5
 
@@ -390,6 +387,11 @@ Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 Schutz des ökologischen Gleichgewichts
 
+3a. Abschnitt:17 Vollzug
+Art. 11a
+1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
+
+Bund überträgt.
 2 Wenden
 
 Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so
@@ -416,4 +418,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1998 in Kraft.
 
+17
+
 6
+
+Eingefügt durch Ziff. II 10 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
