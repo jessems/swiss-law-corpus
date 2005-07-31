@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/175"
 title: "Verordnung vom 29. März 2000 über Sömmerungsbeiträge (Sömmerungsbeitragsverordnung, SöBV)"
 short: "SöBV"
 lang: "de"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/175/20030501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-175-20030501-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/175/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-175-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.133
 
 (Sömmerungsbeitragsverordnung, SöBV)
-vom 29. März 2000 (Stand am 6. Mai 2003)
+vom 29. März 2000 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 77 Absätze 2 und 3, 168 und 177
@@ -67,7 +67,6 @@ SR 910.1
 1
 
 910.133
-
 Art. 4
 
 Landwirtschaft
@@ -97,15 +96,15 @@ Art. 5
 Kürzung der Beiträge bei grösseren Abweichungen
 vom Normalbesatz
 
-1 Die Beiträge werden um 25 Prozent gekürzt, wenn die Bestossung den Normal-
+1 Die Beiträge werden um 25 Prozent gekürzt, wenn die Bestossung den Normalbe-
 
-besatz um 10–15 Prozent, mindestens aber um zwei Normalstösse, übersteigt.
+satz um 10–15 Prozent, mindestens aber um zwei Normalstösse, übersteigt.
 2 Kein Beitrag wird ausgerichtet, wenn die Bestossung den Normalbesatz um mehr
 
 als 15 Prozent, mindestens aber um drei Normalstösse, übersteigt.
 3 Liegt die Bestossung um mehr als 25 Prozent unter dem Normalbesatz, so werden
-die Sömmerungsbeiträge nach dem tatsächlichen Besatz berechnet.
 
+die Sömmerungsbeiträge nach dem tatsächlichen Besatz berechnet.
 Art. 6
 
 Festsetzung des Normalbesatzes
@@ -168,7 +167,9 @@ b.
 
 Tiere, die weniger als 20 Tage gesömmert werden.
 
-2 Beträgt die Nettoweidefläche weniger als 50 Aren pro RGVE, so wird der Normalbesatz entsprechend gekürzt. Zur Nettoweidefläche gehören die mit Futterpflanzen
+2 Beträgt die Nettoweidefläche weniger als 50 Aren pro RGVE, so wird der Normal-
+
+besatz entsprechend gekürzt. Zur Nettoweidefläche gehören die mit Futterpflanzen
 bewachsenen eigenen, gepachteten oder mit schriftlicher Vereinbarung zur Nutzung
 überlassenen Flächen, soweit sie beweidet werden dürfen.
 3 Das Bundesamt umschreibt die nicht oder nur beschränkt beweidbaren Flächen.
@@ -192,9 +193,12 @@ c.
 
 Flächenmutationen dies erfordern.
 
-2 Erhöht der Kanton den Normalbesatz aufgrund eines Bewirtschaftungsplanes, be-
+2 Erhöht
 
-rechnet sich der Beitrag nach Artikel 4 Absatz 1 Buchstaben a und c. War der Beitrag vorher höher, wird er jedoch nicht herabgesetzt.
+der Kanton den Normalbesatz aufgrund eines Bewirtschaftungsplanes,
+berechnet sich der Beitrag nach Artikel 4 Absatz 1 Buchstaben a und c. War der
+Beitrag vorher höher, wird er jedoch nicht herabgesetzt.
+
 3 Der Kanton setzt den Normalbesatz eines Sömmerungs-, Hirten- oder Gemein-
 
 schaftsweidebetriebs unter Berücksichtigung der Stellungnahmen der kantonalen
@@ -214,7 +218,6 @@ sich die Weidefläche, insbesondere durch Verwaldung oder Verbuschung,
 wesentlich reduziert hat.
 
 4 Der Bewirtschafter oder die Bewirtschafterin kann gegen die Neufestsetzung des
-
 Normalbesatzes nach Absatz 3 innerhalb von 30 Tagen Einsprache erheben und die
 
 3
@@ -233,12 +236,13 @@ Bewirtschaftungsplan
 
 Normalbesatzes erforderlich sind, der einer nachhaltigen Bewirtschaftung entspricht.
 Das Bundesamt legt die Anforderungen fest, denen ein Bewirtschaftungsplan genügen muss.
-2 Der Bewirtschaftungsplan muss von Fachleuten erstellt werden, die vom Bewirtschafter oder von der Bewirtschafterin unabhängig sind.
+2 Der Bewirtschaftungsplan muss von Fachleuten erstellt werden, die vom Bewirt-
+
+schafter oder von der Bewirtschafterin unabhängig sind.
 
 3. Abschnitt: Anforderungen an die Bewirtschaftung
 Art. 10
 1 Die Sömmerungs-, Hirten- und Gemeinschaftsweidebetriebe müssen sachgerecht
-
 und umweltschonend bewirtschaftet werden. Insbesondere sind folgende Anforderungen zu erfüllen:
 
 7
@@ -268,8 +272,7 @@ zu verwenden. Stickstoffhaltige Mineraldünger, Klärschlamm und alpfremde
 flüssige Dünger, dürfen nicht ausgebracht werden. Für Rückstände aus
 nichtlandwirtschaftlichen Abwasserreinigungsanlagen mit höchstens 200
 Einwohnerwerten und aus nichtlandwirtschaftlichen Abwassergruben ohne
-Abfluss bleibt Anhang 4.5 Ziffer 323 der Stoffverordnung vom 9. Juni
-19867 vorbehalten.8
+Abfluss bleibt Anhang 2.6 Ziffer 3.2.3 der Chemikalien-RisikoreduktionsVerordnung vom 18. Mai 20057 vorbehalten.8
 
 e.
 
@@ -279,10 +282,10 @@ werden. Sie bedürfen einer Bewilligung der zuständigen kantonalen Fachstelle.
 f.
 
 Raufutter darf nur zur Überbrückung witterungsbedingter Ausnahmesituationen zugeführt werden.
-
-SR 814.013
-Fassung des vierten Satz gemäss Anhang Ziff. 2 der V vom 26. März 2003, in Kraft seit
-1. Mai 2003 (AS 2003 940).
+SR 814.81
+Fassung des vierten Satzes gemäss Ziff. II 17 der V vom 18. Mai 2005 über die
+Aufhebung und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten
+des Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
 Sömmerungsbeitragsverordnung
 
@@ -375,9 +378,10 @@ Landwirtschaft
 
 Beiträge an öffentlich-rechtliche Körperschaften (Gemeinden, Bürgergemeinden) ausgerichtet, so haben die Viehhalter mit den entsprechenden Sömmerungsrechten Anspruch auf mindestens 80 Prozent der Beiträge.
 
-4 Beiträge, die nicht zugestellt werden können, verfallen nach fünf Jahren. Der
-Kanton muss sie dem Bundesamt zurückerstatten.
+4 Beiträge,
 
+die nicht zugestellt werden können, verfallen nach fünf Jahren. Der
+Kanton muss sie dem Bundesamt zurückerstatten.
 Art. 14
 
 Auszahlungsdaten
@@ -386,12 +390,17 @@ Auszahlungsdaten
 
 auf elektronischen Datenträgern sowie die Sammellisten auf Papier zu. Das Bundesamt setzt in Zusammenarbeit mit den Kantonen die technische und die organisatorische Ausgestaltung der Datenübernahme fest.
 2 Das Bundesamt überweist dem Kanton den Gesamtbetrag auf Grund der Sammelliste.
-3 Der Kanton erstellt ein nach Gemeinden geordnetes Verzeichnis, woraus der
-Standort der Betriebe, die Bewirtschafter, die Normalstösse, aufgegliedert nach gemolkenen Tieren, übrigen Tieren, Schafen und der entsprechenden Sömmerungsdauer hervorgehen.
+3 Der
+
+Kanton erstellt ein nach Gemeinden geordnetes Verzeichnis, woraus der
+Standort der Betriebe, die Bewirtschafter, die Normalstösse, aufgegliedert nach
+gemolkenen Tieren, übrigen Tieren, Schafen und der entsprechenden Sömmerungsdauer hervorgehen.
 
 5. Abschnitt: Kontrolle
 Art. 15
-1 Der Kanton kann für den Vollzug Organisationen beiziehen, die für eine sachgemässe und unabhängige Kontrolle Gewähr bieten. Die Kontrolltätigkeit der beigezogenen Organisationen wird vom Kanton stichprobeweise überprüft.
+1 Der Kanton kann für den Vollzug Organisationen beiziehen, die für eine sach-
+
+gemässe und unabhängige Kontrolle Gewähr bieten. Die Kontrolltätigkeit der beigezogenen Organisationen wird vom Kanton stichprobeweise überprüft.
 2 Der Kanton oder die Organisation überprüft die vom Bewirtschafter oder von der
 
 Bewirtschafterin eingereichten Angaben, die Beitragsberechtigung und die Einhaltung der Anforderungen.
@@ -462,8 +471,8 @@ f.
 allfällige kantonale oder kommunale Vorschriften für eine nachhaltige Bewirtschaftung verletzt.
 
 2 Bei vorsätzlicher oder wiederholter Verletzung von Vorschriften kann der Kanton
-die Gewährung von Beiträgen während höchstens fünf Jahren verweigern.
 
+die Gewährung von Beiträgen während höchstens fünf Jahren verweigern.
 Art. 17
 
 Eröffnung von Verfügungen
@@ -475,9 +484,9 @@ Art. 18
 
 Vollzug
 
-1 Das Bundesamt vollzieht diese Verordnung, soweit nicht die Kantone damit be-
+1 Das Bundesamt vollzieht diese Verordnung, soweit nicht die Kantone damit beauf-
 
-auftragt sind.
+tragt sind.
 2 Das Bundesamt beaufsichtigt den Vollzug in den Kantonen.
 
 9
@@ -495,7 +504,6 @@ SR 455
 7
 
 910.133
-
 Art. 19
 
 Landwirtschaft
@@ -524,6 +532,7 @@ Art. 21
 führung und die Ausscheidung nicht beweidbarer Flächen bis spätestens am 30. September 2003. Gegebenenfalls korrigiert er den nach Artikel 6 festgelegten Normalbesatz.
 2 Im Jahre 2000 erfolgt keine Kürzung der Beiträge nach Artikel 5 Absätze 1 und 2.
 3 Bis zur definitiven Festsetzung des Normalbesatzes durch die Kantone werden die
+
 Sömmerungsbeiträge 1999 ausbezahlt. Allfällige Differenzen werden mit der Auszahlung ausgeglichen, die der definitiven Festsetzung folgt.
 4 In den Jahren 2000 und 2001 kann der Kanton bestimmen, dass bei Sömmerungs-
 

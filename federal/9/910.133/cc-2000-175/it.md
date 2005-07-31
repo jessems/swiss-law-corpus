@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/175"
 title: "Ordinanza del 29 marzo 2000 concernente i contributi d'estivazione (Ordinanza sui contributi d'estivazione, OCEst)"
 short: "OCEst"
 lang: "it"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/175/20030501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-175-20030501-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/175/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-175-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente i contributi d’estivazione
 910.133
 
 (Ordinanza sui contributi d’estivazione, OCEst)1
-del 29 marzo 2000 (Stato 6 maggio 2003)
+del 29 marzo 2000 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 77 capoversi 2 e 3, 168 e 177 della legge del 29 aprile 19982
@@ -58,6 +58,7 @@ Calcolo dei contributi
 
 l’articolo 4 per il carico usuale.
 2 Per gli ovini, eccettuate le pecore lattifere e per gli altri animali sono determinati
+
 separatamente.
 
 RU 2000 1105
@@ -69,7 +70,6 @@ RS 910.1
 1
 
 910.133
-
 Art. 4
 
 Agricoltura
@@ -91,8 +91,11 @@ dell’estivazione è di 56–100 giorni;
 c.5 300 franchi per carico normale per gli altri animali che consumano foraggio
 grezzo.
 2 Se vacche munte, pecore lattifere e capre lattifere sono estivate per meno di 56 o
+
 più di 100 giorni, il contributo è calcolato secondo il capoverso 1 lettera c.6
-3 L’Ufficio federale dell’agricoltura (Ufficio federale) fissa le esigenze poste ai
+3 L’Ufficio
+
+federale dell’agricoltura (Ufficio federale) fissa le esigenze poste ai
 sistemi di pascolo.7
 
 Art. 5
@@ -101,13 +104,14 @@ Riduzione dei contributi nel caso di divergenze rilevanti
 rispetto al carico usuale
 
 1 I contributi sono ridotti del 25 per cento se il carico supera il carico usuale del
+
 10–15 per cento, almeno però di due carichi normali.
 2 Non è versato alcun contributo se il carico supera il carico usuale di più del 15 per
 
 cento, almeno però di 3 carichi normali.
-3 Se il
+3 Se
 
-carico è inferiore di più del 25 per cento al carico usuale, i contributi
+il carico è inferiore di più del 25 per cento al carico usuale, i contributi
 d’estivazione sono calcolati secondo la densità effettiva di animali.
 Art. 6
 
@@ -118,6 +122,7 @@ Determinazione del carico usuale
 bile convertito in carichi normali
 2 Un carico normale corrisponde all’estivazione di una UBGFG durante 100 giorni.
 3 Il Cantone stabilisce il carico usuale per ogni azienda d’estivazione, per ogni
+
 azienda pastorizia o azienda con pascoli comunitari per:
 
 3
@@ -147,7 +152,7 @@ Ordinanza sui contributi d’estivazione
 
 910.133
 
-4 Sono determinanti le densità medie di animali negli anni 1996-1998. Se la densità
+4 Sono determinanti le densità medie di animali negli anni 1996–1998. Se la densità
 
 di animali in un’azienda negli anni di base è stata influenzata da circostanze straordinarie o mancano i dati, decide il Cantone. Può in particolare prendere in considerazione le indicazioni del catasto dell’economia alpestre.
 5 L’Ufficio federale stabilisce una densità massima di animali secondo l’ubicazione,
@@ -172,12 +177,12 @@ degli animali estivati durante meno di 20 giorni.
 
 2 Se la superficie netta del pascolo è inferiore a 50 are per UBGFG, il carico usuale è
 
-corrispondentemente ridotto. Fanno parte della superficie netta del pascolo le superfici coperte di piante foraggere di proprietà dell’azienda, prese in affitto o sfruttate
-in base a un contratto scritto, a condizione tuttavia che su queste superfici possano
+corrispondentemente ridotto. Fanno parte della superficie netta del pascolo le superfici coperte di piante foraggere di proprietà dell’azienda, prese in affitto o sfruttate in
+base a un contratto scritto, a condizione tuttavia che su queste superfici possano
 pascolare gli animali.
 3 L’Ufficio federale definisce le superfici su cui non possono pascolare gli animali o
-su cui possono pascolare soltanto limitatamente.
 
+su cui possono pascolare soltanto limitatamente.
 Art. 8
 
 Adeguamento del carico usuale
@@ -187,8 +192,7 @@ Adeguamento del carico usuale
 un’azienda pastorizia o di un’azienda con pascoli comunitari, se:
 a.
 
-conformemente al piano di gestione è possibile una densità superiore di
-animali;
+conformemente al piano di gestione è possibile una densità superiore di animali;
 
 b.
 
@@ -218,7 +222,6 @@ di eliminare i danni ecologici;
 3
 
 910.133
-
 c.
 
 Agricoltura
@@ -226,10 +229,10 @@ Agricoltura
 se la superficie del pascolo si è sensibilmente ridotta segnatamente in seguito
 alla trasformazione naturale in bosco o sottobosco.
 
-4 Il gestore può fare opposizione entro 30 giorni contro la riduzione del carico
-usuale di cui nel capoverso 3 ed esigere un riesame della decisione presentando un
-piano di gestione entro 12 mesi.
+4 Il gestore può fare opposizione entro 30 giorni contro la riduzione del carico usuale
 
+di cui nel capoverso 3 ed esigere un riesame della decisione presentando un piano di
+gestione entro 12 mesi.
 Art. 9
 
 Piano di gestione
@@ -243,7 +246,6 @@ quali un piano di gestione deve soddisfare.
 Sezione 3: Esigenze poste alla gestione
 Art. 10
 1 Le aziende d’estivazione, le aziende pastorizie e le aziende con pascoli comunitari
-
 devono essere gestite in modo razionale e rispettoso dell’ambiente. In particolare
 devono essere adempiute le esigenze seguenti:
 
@@ -270,23 +272,21 @@ d.
 
 all’atto della concimazione dei pascoli si mira a una composizione botanica
 equilibrata e ricca di specie nonché a un’utilizzazione moderata e graduata.
-Devono essere utilizzati in primo luogo i concimi prodotti sull’alpe.
-L’impiego di concimi minerali azotati, di fanghi di depurazione e di concimi
+Devono essere utilizzati in primo luogo i concimi prodotti sull’alpe. L’impiego di concimi minerali azotati, di fanghi di depurazione e di concimi
 liquidi non prodotti sull’alpe è vietato. Per i residui provenienti da impianti
-di depurazione non agricoli delle acque di rifiuti con un massimo di 200
-abitanti-equivalenti e dai pozzi neri non agricoli senza scarico è fatto salvo il
-numero 323 dell’allegato 4.5 dell’ordinanza del 9 giugno 19868 sulle
-sostanze;9
+di depurazione non agricoli delle acque di rifiuti con un massimo di 200 abitanti-equivalenti e dai pozzi neri non agricoli senza scarico è fatto salvo il
+numero 3.2.3 dell’allegato 2.6 dell’ordinanza del 18 maggio 20058 sulla
+riduzione dei rischi inerenti ai prodotti;9
 
 e.
 
-l’impiego di erbicidi è autorizzato per il trattamento pianta per pianta.
-Applicazioni su intere superfici sono ammesse soltanto nel quadro di un
-piano di risanamento. Esse necessitano un’autorizzazione dell’autorità cantonale competente;
-
-RS 814.013
-Nuovo testo del per. giusta il n. 2 dell’all. all’O del 9 giu. 1986, in vigore dal
-1° mag. 2003 (RU 2003 940).
+l’impiego di erbicidi è autorizzato per il trattamento pianta per pianta. Applicazioni su intere superfici sono ammesse soltanto nel quadro di un piano
+di risanamento. Esse necessitano un’autorizzazione dell’autorità cantonale
+competente;
+RS 814.81
+Nuovo testo del per. giusta il n. II 17 dell'O del 18 mag. 2005 sull’abrogazione e la
+modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici,
+in vigore dal 1° ago. 2005 (RU 2005 2695).
 
 Ordinanza sui contributi d’estivazione
 
@@ -323,6 +323,7 @@ Domanda
 
 contributi d’estivazione sono pagati su domanda. La domanda deve essere
 inoltrata all’autorità designata dal Cantone di domicilio, ogni anno entro il 31 luglio.
+
 2 La domanda deve contenere i dati seguenti:
 
 a.
@@ -379,9 +380,12 @@ in questo modo si ottiene un’essenziale agevolazione amministrativa.
 Agricoltura
 
 3 Se vengono versati contributi a enti di diritto pubblico (Comuni, patriziati), i
-detentori di bestiame con diritti d’estivazione corrispondenti hanno diritto ad almeno l’80 per cento dei contributi.
-4 I contributi che non hanno potuto essere versati cadono in prescrizione dopo cinque anni. Il Cantone deve rimborsarli all’Ufficio federale.
 
+detentori di bestiame con diritti d’estivazione corrispondenti hanno diritto ad almeno
+l’80 per cento dei contributi.
+4 I contributi che non hanno potuto essere versati cadono in prescrizione dopo cin-
+
+que anni. Il Cantone deve rimborsarli all’Ufficio federale.
 Art. 14
 
 Dati richiesti per il versamento dei contributi
@@ -393,13 +397,15 @@ carta. L’Ufficio federale, in collaborazione con i Cantoni, stabilisce le moda
 tecniche e organizzative della trasmissione dei dati.
 2 L’Ufficio federale accredita al Cantone l’importo totale in base alla lista ricapitolativa.
 3 Il Cantone allestisce un registro per Comune che indica l’ubicazione delle aziende,
+
 i gestori, o i carichi normali suddiviso secondo gli animali munti, gli altri animali,
 gli ovini nonché la durata di estivazione rispettiva.
 
 Sezione 5: Controlli
 Art. 15
-1 Per l’esecuzione dei controlli, il Cantone può ricorrere a organizzazioni che
-offrono la garanzia di competenza e d’indipendenza. Esamina per sondaggio la loro
+1 Per l’esecuzione dei controlli, il Cantone può ricorrere a organizzazioni che offro-
+
+no la garanzia di competenza e d’indipendenza. Esamina per sondaggio la loro
 attività di controllo.
 2 Il Cantone o l’organizzazione controlla i dati forniti dal gestore, il diritto ai contri-
 
@@ -459,8 +465,7 @@ non rispetta prescrizioni rilevanti per l’agricoltura della legge federale del
 sulla protezione delle acque, della legge federale del 7 ottobre 198312 sulla
 protezione dell’ambiente, della legge federale del 1° luglio 196613 sulla
 protezione della natura e del paesaggio o della legge federale del 9 marzo
-197814 sulla protezione degli animali; dette violazioni devono essere
-constatate con una decisione esecutiva;
+197814 sulla protezione degli animali; dette violazioni devono essere constatate con una decisione esecutiva;
 
 f.
 
@@ -538,14 +543,18 @@ aziende che detengono più di 100 ovini, il Cantone controlla fino al
 30 settembre 2003 al più tardi l’uso dei pascoli e la classificazione delle superfici su
 cui non possono pascolare gli animali. Se occorre, corregge il carico usuale di cui
 nell’articolo 6.
+
 2 Nel 2000, non è effettuata alcuna riduzione dei contributi secondo l’articolo 5
+
 capoversi 1 e 2.
-3 Fino alla definitiva determinazione del carico usuale da parte dei Cantoni, l’importo versato corrisponde ai contributi d’estivazione concessi nel 1999. Eventuali
+3 Fino alla definitiva determinazione del carico usuale da parte dei Cantoni, l’im-
+
+porto versato corrisponde ai contributi d’estivazione concessi nel 1999. Eventuali
 differenze sono compensate all’atto del versamento che segue la determinazione
 definitiva.
-4 Negli anni 2000 e 2001, il
+4 Negli
 
-Cantone può decidere che nel caso delle aziende
+anni 2000 e 2001, il Cantone può decidere che nel caso delle aziende
 d’estivazione non gestite dai proprietari stessi una parte dei contributi d’estivazione
 sia versata ai proprietari, ma a concorrenza di un quarto al massimo, se prendono a
 loro carico le spese dell’infrastruttura e procedono alle necessarie migliorie alpestri.
