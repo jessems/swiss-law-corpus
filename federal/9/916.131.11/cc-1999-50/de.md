@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/50"
 title: "Verordnung vom 7. Dezember 1998 über Massnahmen zu Gunsten des Obst- und Gemüsemarktes (Obst- und Gemüseverordnung)"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20050101-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Obst- und Gemüsemarktes
 916.131.11
 
 (Obst- und Gemüseverordnung)1
-vom 7. Dezember 1998 (Stand am 7. Dezember 2004)
+vom 7. Dezember 1998 (Stand am 28. Juni 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 177 Absatz 1 und 185 Absatz 3 des Landwirtschaftsgesetzes vom 29. April 19982 (LwG)3
@@ -110,7 +110,7 @@ Export von Apfel- und Birnensaftkonzentrat, soweit das Konzentrat aus Übermenge
 die Marktreserve übersteigt.
 3 Der Bund kann Beiträge ausrichten an den Export von anderen als in Absatz 1
 
-erwähnten Apfel- und Birnenprodukten.
+erwähnten Apfel- und Birnenprodukten. Die Beiträge dürfen höchstens den Beiträgen an den Export für Apfel- oder Birnensaftkonzentrat entsprechen.7
 4 Die Beiträge werden vom Bundesamt durch Verfügung gewährt.
 
 Art. 6
@@ -122,36 +122,41 @@ Berechnung der Beiträge an die Lager- und Kapitalzinskosten
 zentrat werden berechnet auf Grund einer unter betriebswirtschaftlichen Gesichtspunkten erstellten neutralen Berechnung des Einstandspreises für Apfel- und Birnensaftkonzentrat.
 2 Die Beiträge werden vom Bundesamt durch Verfügung gewährt.
 
-Art. 7
+7
 
-Berechnung der Beiträge an den Export
-
-1 Die Beiträge an den Export von Apfel- und Birnensaftkonzentrat werden festgelegt
-
-auf Grund:
 2
+
+Satz eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 2539).
 
 Massnahmen zu Gunsten des Obst- und Gemüsemarktes
 
+Art. 78
+
 916.131.11
 
+Berechnung der Beiträge an den Export
+
+1 Die Beiträge an den Export von Apfel- und Birnensaftkonzentrat werden nach
+
+einheitlichen Ansätzen ausgerichtet. Die Ansätze werden pro Exportphase im Voraus berechnet auf Grund:
 a.
 
-einer unter betriebswirtschaftlichen Gesichtspunkten vorgenommenen neutralen Berechnung des Einstandspreises für Apfel- und Birnensaftkonzentrat;
+einer unter betriebswirtschaftlichen Gesichtspunkten vorgenommenen
+Berechnung des Einstandspreises für Apfel- und Birnensaftkonzentrat;
 
 b.
 
-betriebsbezogener, effektiv bezahlter Produzentenpreise für Mostäpfel und
-Mostbirnen; es werden aber höchstens die von den zuständigen Branchengremien festgelegten Richtpreise berücksichtigt; und
+der Produzentenpreise für gewöhnliche Mostäpfel und Mostbirnen, soweit
+sich diese an den Richtpreisen der Branche orientieren; und
 
 c.
 
-der Differenz zwischen dem Einstandspreis von Apfel- oder Birnensaftkonzentrat und dem erzielten ausländischen Preis.
+der Differenz zwischen dem Einstandspreis von Apfel- oder Birnensaftkonzentrat und dem voraussichtlich zu erzielenden ausländischen Preis; bei
+der Feststellung des ausländischen Preises ist die Branche anzuhören.
 
-2 Das Bundesamt legt die Beiträge an den Export von Produkten nach Artikel 5
+2 Die Beiträge werden vom Bundesamt durch Verfügung gewährt.
 
-Absatz 3 fest und gewährt diese durch Verfügung. Diese Beiträge dürfen höchstens
-den Beiträgen an den Export für Apfel- oder Birnensaftkonzentrat entsprechen.
 Art. 8
 
 Beitragsberechtigte Betriebe
@@ -167,7 +172,7 @@ sowie die Verwendung und die Vorratshaltung von Obstprodukten innert der von
 ihm festgelegten Frist zu melden. Dies gilt sinngemäss auch für Handelsfirmen, die
 Exportbeiträge beanspruchen.
 
-Abschnitt 3a:7
+Abschnitt 3a:9
 Beiträge für im Rahmen von Produzentengruppen koordinierte
 Massnahmen in den Jahren 2004–2011
 Art. 9a
@@ -176,27 +181,28 @@ Beitragsberechtigte
 
 1 Beiträge erhalten Bewirtschafterinnen oder Bewirtschafter, die:
 
-7
-
 a.
+
+8
+9
 
 gemäss Artikel 9b Kulturen umstellen oder gemäss Artikel 9c innovative
 Kulturen pflanzen und diese Umstellungen und Pflanzungen im Rahmen von
 Produzentengruppen koordinieren; und
-
-b.
-
-sich individuell verpflichten, bei einer Umstellung während der drei darauf
-folgenden Jahre die Fläche von Apfel- und Birnenkulturen nicht zu vergrössern; bestehende Kulturen können sie jedoch übernehmen.
-
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 2539).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft vom 1. Jan. 2004 bis
 31. Dez. 2011 (AS 2003 4909).
 
 3
 
 916.131.11
+b.
 
 Landwirtschaft
+
+sich individuell verpflichten, bei einer Umstellung während der drei darauf
+folgenden Jahre die Fläche von Apfel- und Birnenkulturen nicht zu vergrössern; bestehende Kulturen können sie jedoch übernehmen.
 
 2 Reichen Bewirtschafterinnen oder Bewirtschafter ein Gesuch für Flächen ein, die
 
@@ -209,7 +215,7 @@ Umstellungsbeiträge
 
 können gewährt werden für die Umstellung von Apfel-, Birnen-,
 Zwetschgen- und Kirschenkulturen, die mindestens die in Artikel 22 Absatz 2 der
-landwirtschaftlichen Begriffsverordnung vom 7. Dezember 19988 vorgesehene
+landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199810 vorgesehene
 Anzahl Bäume umfassen.
 2 Als Umstellung gilt die Rodung einer Apfel-, Birnen-, Zwetschgen- oder Kir-
 
@@ -246,19 +252,25 @@ Beiträge für innovative Kulturen
 sekulturen, deren Vermarktung geplant wurde.
 2 Als innovative Kulturen gelten:
 
-8
+10
 
 4
 
 a.
 
-für maschinelles Pflücken geeignete Kulturen von Konservenkirschen, Pfirsich- und Nektarinenkulturen sowie Pflaumenkulturen der Art Prunus salicina (amerikanisch-japanische Pflaumen) und der Unterarten Prunus domestica syriaca (Mirabellen) und Italica (Reineclauden), die mindestens 300
-Bäume pro ha umfassen;
+für maschinelles Pflücken geeignete Kulturen von Konservenkirschen, Pfirsich- und Nektarinenkulturen sowie Pflaumenkulturen der Art Prunus salicina (amerikanisch-japanische Pflaumen) und der Unterarten Prunus domestica syriaca (Mirabellen) und Italica (Reineclauden), die mindestens
+300 Bäume pro ha umfassen;
 
 b.
 
 Reben für die Produktion von Tafeltrauben, die mindestens 2300 Rebstöcke
 pro ha umfassen;
+
+SR 910.91
+
+916.131.11
+
+Massnahmen zu Gunsten des Obst- und Gemüsemarktes
 
 c.
 
@@ -268,15 +280,9 @@ d.
 
 jede andere Dauerkultur von Tafelobst oder -gemüse, für die kein Grenzschutz besteht.
 
-SR 910.91
-
-Massnahmen zu Gunsten des Obst- und Gemüsemarktes
-
-916.131.11
-
 3 Die Pflanzung muss innerhalb von höchstens 18 Monaten nach Einreichung des
 
-Gesuchs erfolgen.9
+Gesuchs erfolgen.11
 4 Keine Beiträge werden gewährt, wenn das Gesuch einer Produzentengruppe für
 
 Umstellungsflächen von weniger als 1 ha gestellt wurde.
@@ -290,23 +296,24 @@ Fr./ha
 Umstellung:
 Kirschenkulturen
 Zwetschgenkulturen
+
+14 000
+14 000
+
 Innovative Kulturen:
 Kulturen von Konservenkirschen
 Pfirsich- und Nektarinenkulturen
 Mirabellen- und Reineclaudenkulturen
-Kulturen von amerikanisch-japanischen
-Pflaumen
+Kulturen von amerikanisch-japanischen Pflaumen
 Reben für Tafeltrauben
 Spargelkulturen
 
 14 000
 14 000
 14 000
-14 000
-14 000
 22 000
 37 000
-12 000.10
+12 000.12
 
 2 Für innovative Kulturen nach Artikel 9c Absatz 2 Buchstabe d wird die Höhe der
 Beiträge auf Grund von 30 % des Standardobstanlagewertes festgesetzt.
@@ -316,6 +323,9 @@ Art. 9e
 Gesuche
 
 1 Das Beitragsgesuch muss die folgenden Angaben enthalten:
+
+11
+12
 
 a.
 
@@ -338,6 +348,17 @@ e.
 
 zu bepflanzende und gegebenenfalls zu rodende Fläche in m2;
 
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4909).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4909).
+
+5
+
+916.131.11
+
+Landwirtschaft
+
 f.
 
 einfacher Geschäftsplan gemäss den Vorgaben des Bundesamts.
@@ -348,20 +369,7 @@ Verpflichtungserklärung gemäss Artikel 9a Buchstabe b;
 
 2 Kollektive Gesuche sind zulässig.
 
-9
-10
-
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4909).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4909).
-
-5
-
-916.131.11
 Art. 9f
-
-Landwirtschaft
 
 Berücksichtigung und Behandlung der Gesuche
 
@@ -395,18 +403,9 @@ Art. 11
 Statistische Erhebungen
 
 Das Bundesamt leistet Beiträge an statistische Erhebungen im Obstbereich nach der
-Verordnung vom 30. Juni 199311 über die Durchführung von statistischen Erhebungen des Bundes.
+Verordnung vom 30. Juni 199313 über die Durchführung von statistischen Erhebungen des Bundes.
 
-5. Abschnitt: Organisationen
-Art. 12
-
-Beizug
-
-1 Das Bundesamt zieht Organisationen für die Durchführung der Marktentlastungs-
-
-und Verwertungsmassnahmen bei.
-
-11
+13
 
 6
 
@@ -416,6 +415,14 @@ Massnahmen zu Gunsten des Obst- und Gemüsemarktes
 
 916.131.11
 
+5. Abschnitt: Organisationen
+Art. 12
+
+Beizug
+
+1 Das Bundesamt zieht Organisationen für die Durchführung der Marktentlastungs-
+
+und Verwertungsmassnahmen bei.
 2 Die beigezogenen Organisationen müssen Gewähr dafür bieten, dass sie:
 
 a.
@@ -456,22 +463,16 @@ erforderlichen betriebsspezifischen Daten und wertet diese aus.
 Birnensaftkonzentraten hört das Bundesamt die beigezogene Organisation an.
 
 6. Abschnitt: Schlussbestimmungen
-Art. 1612
-Art. 16a13
+Art. 1614
+Art. 16a15
 
 Übergangsbestimmungen zur Änderung vom 26. November 2003
 
 Obstkulturen nach Artikel 9b Absatz 1, die zwischen der Ernte 2003 und der
 Gesuchseinreichung gerodet werden, können in den Gesuchen um Umstellungsbeiträge berücksichtigt werden, wenn diese bis zum 30. April 2004 beim Bundesamt
 eingehen.
-Art. 17
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1999 in Kraft.
-
-12
-13
+14
+15
 
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 4909).
@@ -481,7 +482,12 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 7
 
 916.131.11
-
-8
+Art. 17
 
 Landwirtschaft
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1999 in Kraft.
+
+8
