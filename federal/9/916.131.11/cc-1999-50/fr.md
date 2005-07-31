@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/50"
 title: "Ordonnance du 7 décembre 1998 sur les mesures en faveur du marché des fruits et des légumes (Ordonnance sur les fruits et les légumes)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20050101-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et des légumes
 916.131.11
 
 (Ordonnance sur les fruits et les légumes)1
-du 7 décembre 1998 (Etat le 7 décembre 2004)
+du 7 décembre 1998 (Etat le 28 juin 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 177, al. 1, et 185, al. 3, de la loi du 29 avril 1998 sur l’agriculture
@@ -25,18 +25,7 @@ arrête:
 
 Section 1
 Contributions pour les mesures d’allégement du marché des cerises3
-Art. 1
-
-Contributions pour des mesures internes
-
-1 La Confédération peut allouer des contributions pour des mesures d’allégement du
-
-marché des cerises et des pruneaux de table, notamment pour les livraisons aux
-régions de montagne.
-2 Les contributions allouées par voie de décision par l’Office fédéral de l’agriculture
-
-(office) se calculent en fonction des frais d’emballage, de transport et de mise en
-œuvre.
+Art. 14
 Art. 2
 
 Contributions à l’exportation
@@ -44,13 +33,18 @@ Contributions à l’exportation
 1 La
 
 Confédération peut allouer des contributions à l’exportation de cerises à
-conserve transformées.4
+conserve transformées.5
 
-2 ...5
+2 ...6
 3 Les contributions à l’exportation des cerises noires à conserve transformées ne sont
 
 versées que si les récoltes de cerises à conserve sont prises en charge. Ces contributions sont allouées en fonction de la prise en charge de la récolte du pays par les
 entreprises.
+4 Les contributions à l’exportation octroyées par l’Office fédéral de l’agriculture
+
+(office) par voie de décision sont fixées uniformément en fonction de la différence
+entre le prix suisse et le prix étranger.
+
 RO 1999 415
 1
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
@@ -64,21 +58,19 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4909).
 4
+Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2006 (RO 2003 4909).
+5
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4909).
-5
+6
 Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 4909).
 
 1
 
 916.131.11
+Art. 3
 
 Agriculture
-
-4 Les contributions à l’exportation octroyées par l’office par voie de décision sont
-
-fixées uniformément en fonction de la différence entre le prix suisse et le prix étranger.
-Art. 3
 
 Prix de prise en charge
 
@@ -114,7 +106,9 @@ de poires à cidre.
 2 Est considérée comme excédent la quantité de transformation qui dépasse l’approvisionnement ordinaire et la réserve du marché.
 3 La Confédération peut allouer des contributions à l’exportation de produits de
 
-pommes et de poires autres que ceux mentionnés à l’al. 1.
+pommes et de poires autres que ceux mentionnés à l’al. 1. Ces contributions peuvent
+tout au plus correspondre à celles qui sont allouées pour l’exportation de concentré
+de jus de pommes ou de poires.7
 4 L’office accorde les contributions par voie de décision.
 
 Art. 6
@@ -126,40 +120,45 @@ du capital
 
 jus de pommes et de poires sont définies sur la base d’un calcul neutre, établi sous
 l’angle de l’économie d’entreprise, du prix de revient du concentré de jus de pommes et de poires.
-2 L’office accorde les contributions par voie de décision.
+7
 
 2
 
-Fruits et les légumes
-
-Art. 7
+Phrase introduite par le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 2539).
 
 916.131.11
+
+Fruits et légumes
+
+2 L’office accorde les contributions par voie de décision.
+
+Art. 78
 
 Calcul des contributions à l’exportation
 
 1 Les contributions à l’exportation de concentré de jus de pommes et de poires sont
 
-fixées sur la base:
+allouées selon des taux uniformes. Ceux-ci sont calculés d’avance par période
+d’exportation, sur la base:
 a.
 
-d’un calcul neutre, établi sous l’angle de l’économie d’entreprise, du prix de
-revient du concentré de jus de pommes et de poires;
+d’un calcul du prix de revient du concentré de jus de pommes et de poires
+établi sous l’angle de l’économie d’entreprise;
 
 b.
 
-des prix à la production effectivement payés par l’entreprise pour les pommes et les poires à cidre; on tiendra tout au plus compte des prix indicatifs
-fixés par les organes responsables de la branche, et
+des prix à la production des pommes et des poires à cidre ordinaires, dans la
+mesure où ils se fondent sur les prix indicatifs de la branche, et
 
 c.
 
-de la différence entre le prix de revient de concentré de jus de pommes ou de
-poires et le prix atteint à l’étranger.
+de la différence entre le prix de revient de concentré de jus de pommes et de
+poires, d’une part, et le prix qui sera probablement atteint à l’étranger,
+d’autre part; la branche est consultée pour la fixation de ce dernier.
 
-2 L’office fixe les contributions à l’exportation de produits aux termes de l’art. 5,
+2 L’office accorde les contributions par voie de décision.
 
-al. 3, et les octroie par voie de décision. Ces contributions peuvent tout au plus correspondre aux contributions à l’exportation de concentré de jus de pommes ou de
-poires.
 Art. 8
 
 Entreprises ayant droit aux contributions
@@ -180,13 +179,18 @@ et la transformation de fruits ainsi que sur l’utilisation et l’entretien de
 produits de fruits. Ce principe s’applique également aux maisons de commerce qui
 sollicitent des contributions à l’exportation.
 
+8
+
+Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 2539).
+
 3
 
 916.131.11
 
 Agriculture
 
-Section 3a6
+Section 3a9
 Contributions pour des mesures coordonnées au sein de groupes
 de producteurs pour les années 2004 à 2011
 Art. 9a
@@ -217,7 +221,7 @@ Contributions à la reconversion
 
 1 Des contributions peuvent être allouées en faveur de la reconversion de cultures de
 
-pommiers, de poiriers, de pruniers et de cerisiers qui comprennent au moins le nombre d’arbres prévus à l’art. 22, al. 2, de l’ordonnance du 7 décembre 1998 sur la terminologie agricole7.
+pommiers, de poiriers, de pruniers et de cerisiers qui comprennent au moins le nombre d’arbres prévus à l’art. 22, al. 2, de l’ordonnance du 7 décembre 1998 sur la terminologie agricole10.
 2 Par reconversion, on entend l’arrachage d’une culture de pommiers, de poiriers, de
 
 pruniers ou de cerisiers et la plantation, la même année ou au cours de l’année suivante, sur une surface équivalente, d’une culture de pruniers ou de cerisiers. Des
@@ -242,8 +246,8 @@ requête.
 
 porte sur des surfaces reconverties inférieures à 1,5 ha.
 
-6
-7
+9
+10
 
 4
 
@@ -253,7 +257,7 @@ RS 910.91
 
 916.131.11
 
-Fruits et les légumes
+Fruits et légumes
 
 Art. 9c
 
@@ -288,7 +292,7 @@ pas d’une protection à la frontière.
 
 3 La plantation doit avoir lieu dans un délai maximal de 18 mois à compter du jour
 
-du dépôt de la requête.8
+du dépôt de la requête.11
 4 Aucune contribution n’est versée lorsque la requête d’un groupe de producteurs
 
 porte sur des surfaces reconverties inférieures à 1 ha.
@@ -319,14 +323,14 @@ Cultures d’asperges
 14 000
 22 000
 37 000
-12 000.9
+12 000. 12
 
 2 Pour les cultures novatrices au sens de l’art. 9c, al. 2, let d, le montant des contri-
 
 butions est fixé sur la base de 30 % de la valeur standard du capital plantes.
 
-8
-9
+11
+12
 
 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4909).
@@ -411,17 +415,17 @@ ou sur les normes de qualité internationales.
 
 6
 
-Fruits et les légumes
+916.131.11
+
+Fruits et légumes
 
 Art. 11
-
-916.131.11
 
 Relevés statistiques
 
 L’office alloue des contributions pour les relevés statistiques réalisés dans le
 domaine des fruits au sens de l’ordonnance du 30 juin 1993 concernant l’exécution
-des relevés statistiques fédéraux10.
+des relevés statistiques fédéraux13.
 
 Section 5
 
@@ -473,7 +477,7 @@ d’allégement du marché et de mise en valeur.
 
 centré de jus de pommes et de poires, l’office consulte les organisations associées.
 
-10
+13
 
 RS 431.012.1
 
@@ -487,8 +491,8 @@ Agriculture
 
 Dispositions finales
 
-Art. 1611
-Art. 16a12
+Art. 1614
+Art. 16a15
 
 Dispositions transitoires de la modification du 26 novembre 2003
 
@@ -501,8 +505,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-11
-12
+14
+15
 
 8
 
