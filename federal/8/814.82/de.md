@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2005-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20050510/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20050510-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Rotterdamer Übereinkommen über das Verfahren
 der vorherigen Zustimmung nach Inkenntnissetzung
 für bestimmte Chemikalien im internationalen Handel
 (PIC-Verordnung, ChemPICV)
-vom 10. November 2004 (Stand am 3. Mai 2005)
+vom 10. November 2004 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absatz 2 Buchstaben a und d sowie 38
@@ -173,10 +173,10 @@ i.
 
 das voraussichtliche Ausfuhrdatum;
 
-j.
+j.4
 
-das Sicherheitsdatenblatt nach Artikel 38 Absatz 4 der Stoffverordnung vom
-9. Juni 19864 (StoV).
+das Sicherheitsdatenblatt nach Artikel 53 der Chemikalienverordnung vom
+18. Mai 20055.
 
 2 Keine Ausfuhrmeldung ist nötig, wenn:
 
@@ -232,8 +232,20 @@ Begleitinformationen
 
 unter Berücksichtigung der einschlägigen internationalen Normen mindestens mit
 folgenden Angaben kennzeichnen:
-
 4
+
+5
+
+Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+SR 813.11
+
+3
+
+814.82
+
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -243,14 +255,7 @@ b.
 
 chemische Bezeichnung oder Handelsnamen;
 
-SR 814.013
-
-3
-
-814.82
 c.
-
-Schutz des ökologischen Gleichgewichts
 
 Aufschriften über die Gefahren für Mensch und Umwelt und über die entsprechenden Schutzmassnahmen.
 
@@ -263,7 +268,7 @@ destens einer Amtssprache des Einfuhrlandes verfasst sein, soweit dies mit zumut
 weitesten verbreitete Fremdsprache zu wählen.
 4 Wer einen Stoff oder eine Zubereitung als «bewilligungsfrei» im Sinne von Arti-
 
-kel 20 der Güterkontrollverordnung vom 25. Juni 19975 (GKV) deklariert, bestätigt
+kel 20 der Güterkontrollverordnung vom 25. Juni 19976 (GKV) deklariert, bestätigt
 damit gleichzeitig Folgendes:
 a.
 
@@ -298,15 +303,7 @@ Einfuhrbeschränkungen
 
 Die Importeure müssen die Einfuhrentscheide der Schweiz nach Artikel 14 einhalten.
 
-3. Abschnitt: Aufgaben der Behörden
-Art. 8
-
-Bezeichnete nationale Behörde der Schweiz
-
-Die bezeichnete nationale Behörde nach Artikel 4 der PIC-Konvention ist für die
-Schweiz das BUWAL.
-
-5
+6
 
 4
 
@@ -316,6 +313,13 @@ SR 946.202.1
 
 PIC-Verordnung
 
+3. Abschnitt: Aufgaben der Behörden
+Art. 8
+
+Bezeichnete nationale Behörde der Schweiz
+
+Die bezeichnete nationale Behörde nach Artikel 4 der PIC-Konvention ist für die
+Schweiz das BUWAL.
 Art. 9
 
 Zusammenarbeit der Behörden
@@ -372,16 +376,15 @@ b.
 bei späteren Ausfuhren: spätestens 15 Tage vor der ersten Ausfuhr eines
 jeden Kalenderjahres.
 
-3 Trifft innert 30 Tagen nach Absendung der Ausfuhrnotifikation keine Bestätigung
-
-durch die bezeichnete Behörde der einführenden PIC-Vertragspartei ein, so wiederholt das BUWAL die Notifikation.
-
 5
 
 814.82
 
 Schutz des ökologischen Gleichgewichts
 
+3 Trifft innert 30 Tagen nach Absendung der Ausfuhrnotifikation keine Bestätigung
+
+durch die bezeichnete Behörde der einführenden PIC-Vertragspartei ein, so wiederholt das BUWAL die Notifikation.
 Art. 13
 
 Empfangsbestätigung
@@ -415,7 +418,7 @@ b.
 
 halbjährlich die dem PIC-Sekretariat übermittelten Antworten der PIC-Vertragsparteien.
 
-2 Es führt die Liste der PIC-Vertragsparteien6 nach und stellt sie auf Anfrage zur
+2 Es führt die Liste der PIC-Vertragsparteien7 nach und stellt sie auf Anfrage zur
 
 Verfügung.
 3 Es passt Anhang 2 den Änderungen der Anlage III der PIC-Konvention an und
@@ -434,8 +437,7 @@ gungen erlassen.
 
 ganz oder teilweise geeigneten öffentlich-rechtlichen Körperschaften oder Privaten
 übertragen.
-
-6
+7
 
 6
 
@@ -466,16 +468,20 @@ Art. 18
 Gebühren
 
 Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen des
-BUWAL nach dieser Verordnung richten sich nach Anhang 5 StoV7.
+BUWAL nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 20058.9
 Art. 19
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-7
+8
+9
 
-SR 814.013
+SR 813.153.1
+Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
 7
 
@@ -483,7 +489,7 @@ SR 814.013
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 18
+Anhang 110
 (Art. 2 Abs. 1 Bst a)
 
 In der Schweiz verbotene oder strengen Beschränkungen
@@ -493,8 +499,7 @@ sind, sind zugleich Stoffe und Zubereitungen, die dem PIC-Verfahren unterliegen
 (Anhang 2).
 Stoff/Zubereitung
 
-Relevante
-CAS-Nummer(n)
+Relevante CASNummer(n)
 
 Kategorie
 
@@ -520,8 +525,8 @@ Pestizid
 
 Industriechemikalie
 
-2,4,5-Trichlorphenoxyessigsäure und ihre
-Salze #
+2,4,5-Trichlorphenoxyessigsäure und
+ihre Salze #
 
 93-76-5
 
@@ -549,26 +554,62 @@ Arsen
 
 7440-38-2
 
+2,4,5-Trichlorphenoxyacetylverbindungen
+2-(2,4,5-Trichlorphenoxy)-propionsäure
+und ihre Salze
+2-(2,4,5-Trichlorphenoxy)-propionylverbindungen
+
 Asbest:
-– Aktinolith #
-– Anthophyllith #
-– Amosit #
-– Krokydolit #
-– Tremolit #
-– Chrysotil
+
+Industriechemikalie
+
+Aktinolith #
 
 77536-66-4
+
+Anthophyllith #
+
 77536-67-5
+
+Amosit #
+
 12172-73-5
+
+Krokydolith #
+
 12001-28-4
+
+Tremolit #
+
 77536-68-6
+
+Chrysotil
+
 12001-29-5
 
 Benzidin und seine Salze
 
 92-87-5
 
+10
+
+8
+
 Industriechemikalie
+
+Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+
+814.82
+
+PIC-Verordnung
+
+Stoff/Zubereitung
+
+Relevante CASNummer(n)
+
+Kategorie
 
 Benzol
 
@@ -581,30 +622,6 @@ Binapacryl #
 485-31-4
 
 Pestizid
-
-2,4,5-Trichlorphenoxyacetylverbindungen
-2-(2,4,5-Trichlorphenoxy)-propionsäure und
-ihre Salze
-2-(2,4,5-Trichlorphenoxy)-propionylverbindungen
-
-8
-
-8
-
-Industriechemikalie
-
-Fassung gemäss Ziff. I der V des BUWAL vom 10. Mai 2005 (AS 2005 1893).
-
-814.82
-
-PIC-Verordnung
-
-Stoff/Zubereitung
-
-Relevante
-CAS-Nummer(n)
-
-Kategorie
 
 Brommethan
 
@@ -628,6 +645,16 @@ Chlordecon (Kepon)
 
 Pestizid
 
+Chloroform
+
+67-66-3
+
+Industriechemikalie
+
+Cholinchlorid
+
+Pestizid
+
 DDD
 
 72-54-8
@@ -636,17 +663,24 @@ DDE
 
 72-55-9
 
-Pestizid
-
 DDT #
 
 50-29-3
 
 Pestizid
 
-Dicofol mit DDT Verunreinigung9
+Di-μ-oxo-di-n-butyl-stannylhydroxoboran
+(DBB)
+
+75113-37-0
+
+Industriechemikalie
+
+Dicofol
 
 115-32-2
+
+Pestizid
 
 Pestizid
 
@@ -687,8 +721,8 @@ Ethylenoxid #
 Pestizid
 
 FCKW: Alle vollständig halogenierten
-Fluorchlorkohlenwasserstoffe mit bis zu
-3 C-Atomen
+Fluorchlorkohlenwasserstoffe mit
+bis zu 3 C-Atomen
 
 Industriechemikalie
 
@@ -697,8 +731,9 @@ X=Halogen und 0 ≤ n ≤ 7)
 
 Industriechemikalie
 
-Halone: Alle vollständig halogenierten bromhaltigen Fluorkohlenwasserstoffe mit bis zu
-3 C-Atomen
+Halone: Alle vollständig halogenierten
+bromhaltigen Fluorkohlenwasserstoffe
+mit bis zu 3 C-Atomen
 
 Industriechemikalie
 
@@ -726,23 +761,9 @@ Hexachlorbenzol #
 
 Pestizid
 
-HFBKW: Alle teilweise halogenierten bromhaltigen Fluorkohlenwasserstoffe mit bis zu
-3 C-Atomen
+HFBKW: Alle teilweise halogenierten
 
 Industriechemikalie
-
-HFCKW: Alle teilweise halogenierten
-
-Industriechemikalie
-
-9
-
-Sofern der DDT-Gehalt den Wert übersteigt, der im «Manual on Development and Use
-of FAO Specifications for Plant Protection Products» spezifiziert ist. Der Text dieses
-Dokumentes kann beim BUWAL, 3003 Bern, gegen Verrechnung bezogen, kostenlos
-eingesehen oder unter der Internetadresse http://www.fao.org/ag/agp/agpp/pesticid/
-abgerufen werden.
-
 9
 
 814.82
@@ -751,10 +772,17 @@ Stoff/Zubereitung
 
 Schutz des ökologischen Gleichgewichts
 
-Relevante
-CAS-Nummer(n)
+Relevante CASNummer(n)
 
 Kategorie
+
+bromhaltigen Fluorkohlenwasserstoffe
+mit bis zu 3 C-Atomen
+HFCKW: Alle teilweise halogenierten
+Fluorchlorkohlenwasserstoffe mit
+bis zu 3 C-Atomen
+
+Industriechemikalie
 
 Isodrin
 
@@ -767,9 +795,6 @@ Kelevan
 4234-79-1
 
 Pestizid
-
-Fluorchlorkohlenwasserstoffe mit bis zu
-3 C-Atomen
 
 Lindan #
 
@@ -796,23 +821,51 @@ Monomethyldibromdiphenylmethan
 
 Industriechemikalie
 
-Monomethyldichlordiphenylmethan
-
-Industriechemikalie
-
-Monomethyltetrachlordiphenylmethan
-
 76253-60-6
 
 Industriechemikalie
+
+Monomethyldichlordiphenylmethan
+Monomethyltetrachlordiphenylmethan
+
+Industriechemikalie
+
+Nonylphenol
+
+Pestizid,
+Industriechemikalie
+
+Nonylphenolethoxylate
+
+Pestizid,
+Industriechemikalie
+
+Octabromdiphenylether
+
+Industriechemikalie
+
+Octylphenol
+
+Pestizid,
+Industriechemikalie
+
+Octylphenolethoxylate
+
+Pestizid,
+Industriechemikalie
+
+Parathion #
+
+56-38-2
+
+Pestizid
 
 Pentachlorphenol und seine Salze sowie
 Pentachlorphenoxyverbindungen #
 
 87-86-5
 
-Pestizid,
-Industriechemikalie
+Pestizid, Industriechemikalie
 
 Perthane
 
@@ -843,13 +896,29 @@ Polychlorierte Terphenyle (PCT) #
 
 Industriechemikalie
 
+Pentabromdiphenylether
+
+10
+
+Industriechemikalie
+
+814.82
+
+PIC-Verordnung
+
+Stoff/Zubereitung
+
+Relevante CASNummer(n)
+
+Kategorie
+
+Pestizid
+
 Quecksilberverbindungen, einschliesslich
 anorganischer Quecksilberverbindungen,
 Alkyl-Quecksilberverbindungen und
 Alkyloxyalkyl- und Arylquecksilberverbindungen #
 Quintozen
-
-Pestizid
 
 82-68-8
 
@@ -860,6 +929,20 @@ Strobane
 8001-50-1
 
 Pestizid
+
+Teeröle
+
+8001-58-9,
+61789-28-4,
+84650-04-4,
+90640-84-9,
+65996-91-0,
+90640-80-5,
+65996-85-2,
+8021-39-4,
+122384-78-5
+
+Industriechemikalie
 
 Telodrin
 
@@ -873,6 +956,8 @@ Tetrachlorkohlenstoff
 
 Industriechemikalie
 
+Tetrachlorphenol und seine Salze sowie
+Tetrachlorphenoxyverbindungen
 Toxaphen (Camphechlor) #
 
 8001-35-2
@@ -891,16 +976,13 @@ Tris-azidirinyl-phosphinoxid
 
 Industriechemikalie
 
-Tetrachlorphenol und seine Salze sowie
-Tetrachlorphenoxyverbindungen
-
-10
+11
 
 814.82
 
-PIC-Verordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 210
+Anhang 211
 (Art. 2 Abs. 1 Bst b)
 
 Dem PIC-Verfahren unterliegende Stoffe und Zubereitungen
@@ -1031,18 +1113,18 @@ Quecksilberverbindungen, einschliesslich
 anorganischer Quecksilberverbindungen,
 Alkyl-Quecksilberverbindungen und
 Alkyloxyalkyl- und Arylquecksilberverbindungen
-10
+11
+
+12
 
 Pestizid
 Pestizid
 
 Fassung gemäss Ziff. I der V des BUWAL vom 10. Mai 2005 (AS 2005 1893).
 
-11
-
 814.82
 
-Schutz des ökologischen Gleichgewichts
+PIC-Verordnung
 
 Stoff/Zubereitung
 
@@ -1075,20 +1157,21 @@ Toxaphen
 
 Pestizid
 
-Staubformulierungen (DP), die eine Kombination enthalten von:
+Staubformulierungen (DP), die eine
+Kombination enthalten von:
 – Benomyl 7 % oder mehr
-17804-35-2
 – Carbofuran 10 % oder mehr
-1563-66-2
 – Thiram 15 % oder mehr
-137-26-8
 
 sehr gefährliche
 Pestizidformulierung
+17804-35-2
+1563-66-2
+137-26-8
 
 Monocrotophos (lösliche flüssige Formulie- 6923-22-4
 rungen des Stoffes,deren Wirkstoffgehalt
-600 g/l übersteigt)11
+600 g/l übersteigt)12
 
 sehr gefährliche
 Pestizidformulierung
@@ -1133,8 +1216,6 @@ Asbest:
 
 Industriechemikalie
 
-11
-
 12
 
 77536-66-4
@@ -1145,11 +1226,13 @@ Industriechemikalie
 
 Dieser Eintrag gilt ab 1. Jan. 2006 als gelöscht.
 
+13
+
 814.82
 
-PIC-Verordnung
-
 Stoff/Zubereitung
+
+Schutz des ökologischen Gleichgewichts
 
 Relevante
 CAS-Nummer(n)
@@ -1162,7 +1245,7 @@ Parathion
 Emulsionskonzentrat [EC], Granulat [GR]
 und wasserdispergierbares Pulver [WP] –
 dieses Stoffes sind eingeschlossen, jedoch
-keine Kapselsuspensionen [CS])12
+keine Kapselsuspensionen [CS])13
 
 sehr gefährliche
 Pestizidformulierung
@@ -1213,20 +1296,14 @@ Industriechemikalie
 Nur die CAS-Nummern der Ausgangsverbindungen sind angezeigt. Um eine Liste der
 entsprechenden CAS-Nummern zu erhalten, konsultieren Sie bitte das jeweilige
 Dokument zur Unterstützung des Entscheidungsprozesses (Decision Guidance Document,
-DGD)13.
+DGD)14.
 
-12
 13
+14
 
 Dieser Eintrag gilt ab 1. Jan. 2006 als gelöscht.
 Die Texte dieser Dokumente können beim BUWAL, 3003 Bern, gegen Verrechnung
 bezogen, kostenlos eingesehen oder unter der Internetadresse
 http://www.pic.int/en/Table7.htm abgerufen werden.
 
-13
-
-814.82
-
 14
-
-Schutz des ökologischen Gleichgewichts
