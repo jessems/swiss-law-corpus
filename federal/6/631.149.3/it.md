@@ -4,8 +4,8 @@ sr: "631.149.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206"
 title: "Ordinanza del DFF del 19 giugno 1995 concernente la concessione di agevolazioni doganali sui prodotti agricoli di base nel traffico di perfezionamento attivo"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050201-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di perfezionamento attivo1
 
 631.149.3
 
-del 19 giugno 1995 (Stato 22 febbraio 2005)
+del 19 giugno 1995 (Stato 2 agosto 2005)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 39 capoversi 2, 4 e 5 dell’ordinanza del 10 luglio 19262 della legge
@@ -72,15 +72,15 @@ dazio applicata all’importazione al momento dell’ultima esportazione. Se le 
 di dazio sono state modificate durante il periodo di domanda, la restituzione del
 RU 1995 3206
 1
-Nuovo testo giusta il n. I dell'O del DFF del 27 gen. 2005 (RU 2005 1043).
+Nuovo testo giusta il n. I dell’O del DFF del 27 gen. 2005 (RU 2005 1043).
 2
 RS 631.01
 3
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 4
-Nuovo testo giusta il n. I dell'O del DFF del 27 gen. 2005 (RU 2005 1043).
+Nuovo testo giusta il n. I dell’O del DFF del 27 gen. 2005 (RU 2005 1043).
 5
-Nuovo testo giusta il n. I dell'O del DFF del 27 gen. 2005 (RU 2005 1043).
+Nuovo testo giusta il n. I dell’O del DFF del 27 gen. 2005 (RU 2005 1043).
 
 1
 
@@ -137,7 +137,7 @@ La presente ordinanza entra in vigore il 1° luglio 1995.
 2
 
 RS 0.632.401.2
-Introdotto dal n. I dell'O del DFF del 27 gen. 2005 (RU 2005 1043).
+Introdotto dal n. I dell’O del DFF del 27 gen. 2005 (RU 2005 1043).
 
 Concessione di agevolazioni doganali su prodotti agricoli di base
 nel traffico di perfezionamento attivo
@@ -158,11 +158,29 @@ Crema di latte, fresca, per la fabbricazione di gelati
 Grano tenero
 Semi e frutti oleosi
 Uova
+Latte scremato in polvere
+Latte intero in polvere
+Farina di grano tenero
+Prosciutto di maiale, fresco, con osso, con cotenna, con codino e con geretto o senza
+osso, senza cotenna, senza codino e senza geretto, per la fabbricazione di prosciutto
+di coscia (con osso)
+Carne di maiale, fresca o congelata, tagliata, proveniente esclusivamente dal prosciutto di coscia (destinata ad essere massaggiata), per la fabbricazione di prodotti a
+base di prosciutto
+Pancetta di maiale, fresca o congelata, senza osso, con o senza cotenna, non trattata,
+per la fabbricazione di pancetta affumicata o piana
+Prosciutto di maiale, fresco o congelato, con osso, con cotenna, con codino e con
+geretto o senza osso, con o senza cotenna, senza codino e senza geretto, tagliato, per
+la fabbricazione di prosciutto crudo
+Carne in lavorazione di animali delle specie bovina e suina, macinata grossolanamente, congelata in blocchi, per la fabbricazione di insaccati scottati
+Carne e lardo in lavorazione di animali delle specie bovina e suina, in cubi non
+eccedenti 1 kg, freschi o congelati in blocchi, per la fabbricazione di insaccati crudi
+(secchi e/o affumicati)
 
 8
 
-Nuovo testo giusta il n. I dell’O del DFF del 22 set. 2000 (RU 2000 2667). Aggiornato dal
-n. I dell’O del DFF del 12 mar. 2002 (RU 2002 411) e dell’8 dic. 2004 (RU 2004 5049).
+Nuovo testo giusta il n. I dell’O del DFF del 22 set. 2000 (RU 2000 2667). Aggiornato dai
+n. I delle O del DFF del 12 mar. 2002 (RU 2002 411), dell’8 dic. 2004 (RU 2004 5049) e
+del 18 lug. 2005 (RU 2005 3553).
 
 3
 
