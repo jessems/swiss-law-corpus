@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 short: "LRV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20050101-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Luftreinhalte-Verordnung
 814.318.142.1
 
 (LRV)
-vom 16. Dezember 1985 (Stand am 3. August 2004)
+vom 16. Dezember 1985 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12, 13, 16 und 39 des Bundesgesetzes vom 7. Oktober 19831
@@ -781,9 +781,16 @@ b.
 
 Schutz des ökologischen Gleichgewichts
 
-bei Verkehrsanlagen: bauliche, betriebliche, verkehrslenkende oder -beschränkende Massnahmen.
+bei Verkehrsanlagen: bauliche,
+-beschränkende Massnahmen.
 
 Art. 3318
+
+betriebliche,
+
+verkehrslenkende
+
+oder
 
 Verwirklichung des Massnahmenplanes
 
@@ -897,7 +904,8 @@ einführt, welche die Qualitätsanforderungen nicht erfüllen, so teilt es dies 
 
 Fassung gemäss Ziff. II 13 der V vom 2. Febr. 2000 zum BG über die Koordination und
 Vereinfachung von Entscheidverfahren (AS 2000 703).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 3561).
 Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
@@ -955,7 +963,6 @@ beim Inkrafttreten dieser Verordnung noch nicht rechtskräftig entschieden wurde
 2 Die Behörde erlässt die Sanierungsverfügung nach den Artikeln 8 und 9 innert
 
 zweier Jahre nach dem Inkrafttreten dieser Verordnung wenn möglich für alle, mindestens aber für die dringlichsten Sanierungsfälle.
-
 26
 27
 28
@@ -1134,21 +1141,24 @@ verarbeiteten Produkte (z. B. in Kilogramm pro Tonne [kg/t]);
 
 d.
 
-Emissionsgrad:
-Verhältnis der emittierten Masse eines luftverunreinigenden Stoffes zur Masse dieses Stoffes, welche der Anlage mit den Brenn- und Einsatzstoffen
-zugeführt wird (in Prozent [% Masse]);
-
 39
 
+Emissionsgrad:
+
 Bereinigt gemäss Ziff. II der V vom 20. Nov. 1991 (AS 1992 124), 15. Dez. 1997
-(AS 1998 223) und 23. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3561).
+(AS 1998 223), 23. Juni 2004 (AS 2004 3561) und Ziff. II 10 der V vom 18. Mai 2005
+über die Aufhebung und Änderung von Verordnungen im Zusammenhang mit dem
+Inkrafttreten des Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
 17
 
 814.318.142.1
-e.
 
 Schutz des ökologischen Gleichgewichts
+
+Verhältnis der emittierten Masse eines luftverunreinigenden Stoffes zur Masse dieses Stoffes, welche der Anlage mit den Brenn- und Einsatzstoffen
+zugeführt wird (in Prozent [% Masse]);
+e.
 
 Russzahl:
 Der durch Abgase erzeugte Grad der Schwärzung auf einem Filterpapier. Die
@@ -1211,7 +1221,6 @@ für krebserzeugende Stoffe: Ziffer 8.
 net, mit denen sie in ihrer Einwirkung auf die Umwelt vergleichbar sind. Dabei sind
 insbesondere die Abbaubarkeit und Anreicherbarkeit, die Toxizität, die Auswirkungen von Abbauvorgängen und deren Folgeprodukten sowie die Geruchsintensität zu
 berücksichtigen.
-
 18
 
 Luftreinhalte-Verordnung
@@ -1675,12 +1684,12 @@ Luftreinhalte-Verordnung
 
 besteht und die nicht in der Tabelle Ziffer 72 als Stoffe der Klasse 1 klassiert sind,
 müssen die Emissionen nach Absatz 1 Buchstabe a begrenzt werden.
-6 Für Stoffe, die nach Anhang 3.4 der Verordnung vom 9. Juni 198641 über umwelt-
+6 Für Stoffe, die nach Anhang 1.4 der Chemikalien-Risikoreduktions-Verordnung
 
-gefährdende Stoffe zu einem Abbau der Ozonschicht führen und die nicht in der
-Tabelle Ziffer 72 als Stoffe der Klasse 1 klassiert sind, müssen die Emissionen nach
-Absatz 1 Buchstabe a begrenzt werden. Vorbehalten bleiben die Bestimmungen von
-Ziffer 8.
+vom 18. Mai 200541 zu einem Abbau der Ozonschicht führen und die nicht in der
+Tabelle unter Ziffer 72 als Stoffe der Klasse 1 klassiert sind, müssen die Emissionen
+nach Absatz 1 Buchstabe a begrenzt werden. Vorbehalten bleiben die Bestimmungen
+von Ziffer 8.
 
 72
 
@@ -1764,12 +1773,13 @@ Benzoesäuremethylester (s. Methylbenzoat)
 
 41
 
-Als Stoffe mit begründetem Verdacht auf eine krebserzeugende Wirkung gelten insbesondere die in Abschnitt III (Stoffe, die wegen möglicher krebserzeugender Wirkung beim
-Menschen Anlass zu Besorgnis geben, aber aufgrund unzureichender Informationen nicht
-endgültig beurteilt werden können) der «MAK- und BAT-Werte-Liste» der Deutschen
-Forschungsgemeinschaft aufgeführten Stoffe. Bezugsquelle: VCH Verlags-AG, Postfach,
-4020 Basel.
-SR 814.013
+Als Stoffe mit begründetem Verdacht auf eine krebserzeugende Wirkung gelten
+insbesondere die in Abschnitt III (Stoffe, die wegen möglicher krebserzeugender Wirkung
+beim Menschen Anlass zu Besorgnis geben, aber aufgrund unzureichender Informationen
+nicht endgültig beurteilt werden können) der «MAK- und BAT-Werte-Liste»
+der Deutschen Forschungsgemeinschaft aufgeführten Stoffe. Bezugsquelle:
+VCH Verlags-AG, Postfach, 4020 Basel.
+SR 814.81
 
 23
 
@@ -2427,10 +2437,10 @@ Emissionsbegrenzung
 
 durch sie verursachten krebserzeugenden Belastung so weit zu begrenzen, als dies
 technisch und betrieblich möglich und wirtschaftlich tragbar ist.
-2 Die Emissionen der in Ziffer 83 aufgeführten krebserzeugenden Stoffe sind minde-
+2 Die Emissionen der in Ziffer 83 aufgeführten krebserzeugenden Stoffe sind min-
 
-stens so weit zu begrenzen, dass die Emissionskonzentrationen die folgenden Werte
-nicht übersteigen:
+destens so weit zu begrenzen, dass die Emissionskonzentrationen die folgenden
+Werte nicht übersteigen:
 
 42
 
@@ -2525,10 +2535,6 @@ C2H7Br
 
 3
 
-Buchenholzstaub in atembarer Form
-
-3
-
 1,3 Butadien
 
 C4H6
@@ -2543,6 +2549,10 @@ Form), angegeben als Cd
 Cd
 
 1
+
+Buchenholzstaub in atembarer Form
+
+3
 
 2-Chlor-1,3-butadien
 
@@ -3250,6 +3260,7 @@ Begriff und Geltungsbereich
 Die Bestimmungen dieser Ziffer gelten für Anlagen zur Destillation oder Raffination
 von Erdöl und Erdölerzeugnissen sowie für andere Anlagen zur Herstellung von
 Kohlenwasserstoffen.
+
 37
 
 814.318.142.1
@@ -4872,7 +4883,8 @@ Hinweis: Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit Entstickung
 
 2 Die Emissionen von Schwefeloxiden sind durch den Grenzwert für den Schwefel-
 
-gehalt nach Anhang 5 Ziffer 11 begrenzt. Die Emissionsbegrenzungen nach Anhang 1 Ziffer 6 für Schwefeloxide gelten nicht.
+gehalt nach Anhang 5 Ziffer 11 begrenzt. Die Emissionsbegrenzungen nach
+Anhang 1 Ziffer 6 für Schwefeloxide gelten nicht.
 
 412
 
@@ -5205,7 +5217,8 @@ von Bedeutung.
 wiegend staubförmige Stoffe sowie für Chlor- und Fluorverbindungen nach Artikel 4
 fest; Anhang 1 Ziffer 5 sowie die Emissionsbegrenzungen für Chlor- und Fluorverbindungen nach Anhang 1 Ziffer 6 gelten nicht.
 3 Der Emissionsgrenzwert für Schwefeloxide von 2000 mg/m3 gilt als eingehalten,
-wenn die Feuerung mit Kohle, Kohlebriketts oder Koks der Qualität A nach Anhang 5 betrieben wird.
+wenn die Feuerung mit Kohle, Kohlebriketts oder Koks der Qualität A nach
+Anhang 5 betrieben wird.
 
 512
 
@@ -5287,7 +5300,7 @@ bis
 1 MW
 
 über
-10 MW
+1 MW
 bis
 5 MW
 
@@ -5410,7 +5423,7 @@ bis
 –
 
 über
-10 MW
+1 MW
 bis
 5 MW
 
@@ -5604,29 +5617,30 @@ Misch-Feuerungen
 1 Werden in einer Einzelfeuerung gleichzeitig verschiedene Brennstoffe verbrannt,
 
 so dürfen die Emissionskonzentrationen den Mischgrenzwert nicht überschreiten.
-2 Der Mischgrenzwert wird nach der folgenden Formel berechnet:
-
-GM = G1 ×
 
 68
-
-E1
-E ( 21 − B1 )
-E ( 21 − B1 )
-+ G2 × 2
-+ .... + Gn × n
-Etot
-Etot ( 21 − B2 )
-Etot ( 21 − Bn )
 
 Luftreinhalte-Verordnung
 
 814.318.142.1
 
-Dabei bedeuten:
-= Mischgrenzwert, bezogen auf einen Sauerstoffgehalt B1
+2 Der Mischgrenzwert wird nach der folgenden Formel berechnet:
 
+GM = G1 ×
+
+E1
+E ( 21 − B1 )
+E ( 21 − B1 )
++ .... + Gn × n
++ G2 × 2
+Etot
+Etot ( 21 − B2 )
+Etot ( 21 − Bn )
+
+Dabei bedeuten:
 Gm
+
+= Mischgrenzwert, bezogen auf einen Sauerstoffgehalt B1
 
 G1, G2 ... Gn = Emissionsgrenzwert für die verschiedenen Brennstoffe49
 E1, E2 ... En
@@ -5929,6 +5943,8 @@ Holzbrennstoffe
 
 1 Als Holzbrennstoffe gelten:
 
+54
+
 a.
 
 naturbelassenes stückiges Holz einschliesslich anhaftender Rinde, z. B. in
@@ -5945,10 +5961,6 @@ Restholz aus der holzverarbeitenden Industrie und dem holzverarbeitenden
 Gewerbe sowie von Baustellen, soweit das Holz nicht druckimprägniert ist
 und keine Beschichtungen aus halogenorganischen Verbindungen enthält.
 
-2 Nicht als Holzbrennstoffe gelten:
-
-54
-
 Heute: Ziff. 132.
 
 73
@@ -5956,6 +5968,8 @@ Heute: Ziff. 132.
 814.318.142.1
 
 Schutz des ökologischen Gleichgewichts
+
+2 Nicht als Holzbrennstoffe gelten:
 
 a.
 
@@ -6029,7 +6043,7 @@ Merkmal
 
 Einheit
 
-Mindestwert1 Höchstwert1 Messverfahren2
+Mindestwert1 Höchstwert1
 
 Motorenbenzin
 – Research-Oktanzahl (ROZ)
@@ -6090,6 +6104,8 @@ g/l
 –
 –
 60,04
+
+Messverfahren2
 
 EN 25164
 EN 25163
@@ -6397,9 +6413,9 @@ Rn (m3/h) = Volumenstrom des Abgases im Normzustand (0 °C, 1013 mbar)
 t
 (°C)
 = Abgastemperatur an der Kaminmündung
-∆t (°C)
+Δt (°C)
 = t–10 °C
-F (m4/s3) = Auftriebsflux; F = 3,18 × 10–6 × Rn × ∆t
+F (m4/s3) = Auftriebsflux; F = 3,18 × 10–6 × Rn × Δt
 S (µg/m3) = S-Wert (vgl. Ziff. 3 und 9)
 
 9
@@ -6454,18 +6470,18 @@ Stoffe nach Anhang 1 Ziffer 5:
 
 5
 
-Stoffe nach Anhang l Ziffer 7:
 79
 
 814.318.142.1
 
 Schadstoff
 
-– Klasse l
-
 Schutz des ökologischen Gleichgewichts
 
 S (µg/m3)
+
+Stoffe nach Anhang l Ziffer 7:
+– Klasse l
 
 50
 
