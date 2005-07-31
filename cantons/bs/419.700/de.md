@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "419.700"
 title: "Grossratsbeschluss betreffend Genehmigung des Regionalen Schulabkommens 2000 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich über die gegenseitige Aufnahme von Auszubildenden"
 lang: "de"
-version: "2000-08-01"
-source: "https://www.lexfind.ch/tolv/14748/de"
+version: "2005-08-01"
+source: "https://www.lexfind.ch/tolv/14755/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3517"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ ohne Nachteile zu ermöglichen;
 Wirksam seit 2. 7. 2000
 
 1
-1. 9. 2000 56
+1. 10. 2006 74
 
 419.700
 
@@ -97,14 +97,15 @@ Standortskanton subventionierte Schulen, ohne die Universitäten.
 Ausgenommen sind auch die Schulen im medizinischen und landwirtschaftlichen Bereich.
 2
 Das RSA 2000 regelt die Höhe der Kantonsbeiträge für den Besuch
-von ausserkantonalen Berufsschulen, Fachschulen und Fachhochschulen. Für diese Bereiche gelten im übrigen die Bestimmungen der Interkantonalen Fachhochschulvereinbarung (FHV) vom 4. Juni 1998, der
+von ausserkantonalen Berufsschulen, Fachschulen und Fachhochschulen. Für diese Bereiche gelten im übrigen die Bestimmungen der Interkantonalen Fachhochschulvereinbarung (FHV) vom 12. Juni 2003, der
 Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998
-und der Interkantonalen Schulgeldvereinbarung (Berufsschulvereinbarung BSV) vom 21. Februar 1991 sinngemäss.
+und der Interkantonalen Schulgeldvereinbarung (Berufsschulvereinbarung BSV) vom 21. Februar 1991 sinngemäss.2)
 Liste der beitragsberechtigten Schulen
 Art. 5. In der Liste der beitragsberechtigten Schulen wird von den
-Abkommenskantonen festgelegt, für welche Schulen und Ausbildungsgänge und für welche Einzugsgebiete das Abkommen im Einzelnen gilt. Allfällige Einschränkungen werden in einem Code vereinbart.
-In die Liste werden die Ausbildungsgänge der Fachhochschulen gemäss Anhang FHV aufgenommen. Nachdiplomstudiengänge der Fachund Höheren Fachschulen sowie der Fachhochschulen können in die
-Liste aufgenommen werden.
+Abkommenskantonen festgelegt, für welche Schulen und Ausbildungsgänge und für welche Einzugsgebiete das Abkommen im Einzelnen
+gilt. Allfällige Einschränkungen werden in einem Code vereinbart. In
+die Liste werden die Ausbildungsgänge der Fachhochschulen gemäss
+Anhang FHV aufgenommen.3)
 2
 Die Liste der beitragsberechtigten Schulen und Ausbildungsgänge
 wird als Anhang zum Abkommen geführt.
@@ -119,8 +120,16 @@ Die Auszubildenden, mit Ausnahme der Auszubildenden in Diplomstudiengängen an F
 Kantons auf der Liste der beitragsberechtigten Schulen aufgeführt
 sind.
 
+2)
+
+Art. 4 Abs. 2 in der Fassung des Beschlusses der Plenarkonferenz NW EDK
+vom 19. 11. 2004 (wirksam seit 1. 8. 2005).
+3)
+Art. 5 Abs. 1 in der Fassung des Beschlusses der Plenarkonferenz NW EDK
+vom 19. 11. 2004 (wirksam seit 1. 8. 2005).
+
 3
-1. 9. 2000 56
+1. 10. 2006 74
 
 419.700
 
@@ -133,8 +142,8 @@ werden die nach Anzahl der Auszubildenden gewichteten, durchschnittlichen Ausbil
 Jahr ermittelt. Massgebend für die Berechnung sind die Bruttobetriebskosten (inkl. 20 % Infrastrukturkostenanteil), abzüglich der individuellen Schul- bzw. Studiengebühren, allfälliger Bundesbeiträge und
 des Standortvorteils (20% der Bruttobetriebskosten).
 2
-Für die Berechnung der Kantonsbeiträge im Bereich der Fachhochschulen gelten die Bestimmungen der Interkantonalen Fachhochschulvereinbarung FHV. Zur Abgeltung der Infrastrukturkosten wird, zusätzlich zu den Beiträgen gemäss FHV, noch ein Zuschlag von 20% in
-Rechnung gestellt.
+Für die Berechnung der Kantonsbeiträge im Bereich der Fachhochschulen gelten die Bestimmungen der Interkantonalen Fachhochschulvereinbarung FHV. Zur Abgeltung der Infrastrukturkosten wird, zusätzlich zu den Beiträgen gemäss FHV, noch ein Zuschlag von 6% im
+RSA erhoben.4)
 3
 Die Schulen und Ausbildungsgänge werden aufgrund gleichartiger
 Ausbildungsformen und Kostenstrukturen in der Liste der beitragsberechtigten Schulen durch Beschluss der Konferenz der Abkommenskantone in pauschalierte Beitragsstufen eingereiht.
@@ -145,14 +154,19 @@ aufnehmenden Schule durch Beschluss der Konferenz der Abkommenskantone.
 b) Bei den Fachschulen erfolgt die Einreihung auf Antrag des Standortkantons der aufnehmenden Schule durch Beschluss der Konferenz der Abkommenskantone. Angebote mit weniger als 30 Jahreswochenlektionen gelten als Teilzeitangebote. Der Beitrag pro
 Jahreswochenlektion beträgt 1/30 des Beitrags für das entsprechende Vollzeitangebot.
 
+4)
+
 4
+
+Art. 6 Abs. 2 in der Fassung des Beschlusses der Plenarkonferenz NW EDK
+vom 19. 11. 2004 (wirksam seit 1. 8. 2005).
 
 Regionales Schulabkommen
 
 419.700
 
 Kantonsbeiträge pro Schuljahr
-Art. 7. Die Kantonsbeiträge werden pro Auszubildende/n und Schuljahr jeweils für die Dauer von zwei Schuljahren festgelegt. Vom 1. August 2000 bis am 31. Juli 2002 gelten folgende Kantonsbeiträge:
+Art. 7. Die Kantonsbeiträge werden pro Auszubildende/n und Schuljahr jeweils für die Dauer von zwei Schuljahren festgelegt. Vom 1. August 2000 bis am 31. Juli 2002 gelten folgende Kantonsbeiträge:5)
 Beitrags- Schulstufen, -typen und Ausbildungsgänge
 stufen
 
@@ -192,6 +206,8 @@ Sekundarstufe II
 
 7.6
 
+5)
+
 Berufsschulen/Vorlehren (duales System) . . .
 – Zuschlag für lehrbegleitenden BMS-Unterricht . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 – je Jahreswochenlektion (einzelne Lektionen) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -221,8 +237,11 @@ Lehre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 17 000.–
 600.–
 
+Art. 7: Vom 1. 8. 2006–31. 7. 2008 gelten gemäss Beschluss der Plenarkonferenz
+NW EDK vom 18. 9. 2003 folgende Kantonsbeiträge: siehe Anhang.
+
 5
-1. 9. 2000 56
+1. 10. 2006 74
 
 419.700
 
@@ -244,33 +263,28 @@ Tertiärstufe
 Höheren Fachschulen, pro Jahreswochenlektion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 7.8
 
+6)
+
 7.9
 
-– Fachhochschulen Diplomstudiengänge . .
-
+9 250.−
 Tarifstufe
-1. 5 000.–
-2. 9 000.–
-3. 11 000.–
-4. 14 000.–
-5. 18 000.–
-200.–
-Tarifstufe
-1. 6 000.–
-2. 10 200.–
-3. 14 400.–
-4. 21 600.–
-5. 30 000.–
+1. 5 000.−
+2. 9 000.−
+3. 11 000.−
+4. 14 000.−
+5. 18 000.−
+200.−
 
-– Nachdiplomstudien (NDS) der Fachhochschulen, pro Jahreswochenlektion . . . . . . .
-
-200.–
-
+– Fachhochschulen Diplomstudiengänge
+Tarife gemäss FHV, mit einem Zuschlag
+von 6% im RSA.
 Lehrerinnen- und Lehrerbildungsstätten . . .
 
 22 000.–
 
 * In den Kantonsbeiträgen inbegriffen sind die Beiträge gemäss Berufsschulvereinbarung BSV an die Kosten des beruflichen Unterrichts.
+6)
 
 iii. auszubildende
 Behandlung von Auszubildenden
@@ -281,7 +295,12 @@ Liste der beitragsberechtigten Schulen belegen, das vom Wohnsitzkanton nicht als
 Anspruch auf Gleichbehandlung. Sie können zu einem Ausbildungsgang zugelassen werden, wenn die Auszubildenden gemäss Absatz 1
 Aufnahme gefunden haben
 
+6)
+
 6
+
+Art. 7 Ziff. 7.8 in der Fassung des Beschlusses der Plenarkonferenz NW EDK
+vom 19. 11. 2004 (wirksam seit 1. 8. 2005).
 
 Regionales Schulabkommen
 
@@ -313,7 +332,7 @@ Art. 12. Der Standortskanton regelt die Zuständigkeit für die Rechnungstellung
 ist innert 30 Tagen zu begleichen.
 
 7
-1. 9. 2000 56
+1. 10. 2006 74
 
 419.700
 
@@ -357,13 +376,9 @@ Regionales Schulabkommen
 419.700
 
 Inkrafttreten
-Art. 17. Das RSA 2000 tritt durch Beschluss der Konferenz der Abkommenskantone auf Beginn eines Schuljahres in Kraft, frühestens auf
-den 1. August 2000. Bedingung für das Inkrafttreten ist, dass mindestens fünf Kantone den Beitritt erklärt haben.2)
+Art. 17.7) Das RSA 2000 tritt durch Beschluss der Konferenz der Abkommenskantone auf Beginn eines Schuljahres in Kraft, frühestens auf
+den 1. August 2000. Bedingung für das Inkrafttreten ist, dass mindestens fünf Kantone den Beitritt erklärt haben.8)
 2
-Soweit die Kommission FHV die Studiengänge gemäss Anhang II
-FHV nicht auf den 1. August 2000 festlegt und als beitragsberechtigt erklärt, kann die Konferenz der Abkommenskantone, gestützt auf Art. 7
-des Abkommens, die entsprechenden Beiträge beschliessen.
-3
 Für die dem RSA 2000 beigetretenen Kantone wird das Regionale
 Schulabkommen 1993, mit dem Anhang vom 1. August 1999, durch Beschluss der Konferenz der Abkommenskantone aufgehoben.
 Revision
@@ -390,12 +405,16 @@ Art. 19. Das Abkommen kann unter Einhaltung einer Frist von zwei
 Jahren jeweils auf den 31. Juli durch schriftliche Erklärung an die Konferenz der Abkommenskantone gekündigt werden, erstmals jedoch auf
 den 31. Juli 2004.
 
-2)
+7)
 
+Art. 17 Abs. 2 aufgehoben durch Beschluss der Plenarkonferenz NW EDK
+vom 19. 11. 2004 (wirksam seit 1. 8. 2005); dadurch wurde der bisherige Abs. 3
+zu Abs. 2.
+8)
 Wirksam seit 1. 8. 2000.
 
 9
-1. 9. 2000 56
+1. 10. 2006 74
 
 419.700
 
@@ -475,4 +494,160 @@ Der Staatsschreiber: Beat Husi
 Vom Kantonsrat des Kantons Zürich genehmigt am 6. November 2000.
 
 11
-1. 9. 2000 56
+1. 10. 2006 74
+
+419.700
+
+Schulgeld / Schulabkommen / Anerkennungsabkommen
+
+Anhang
+(Kantonsbeiträge für die Zeit vom 1. 8. 2006–31. 7. 2008)*
+Beitrags- Schulstufen, -typen und Ausbildungsgänge
+stufen
+
+Kantonsbeiträge pro
+Schuljahr
+Basis:
+KI Mai 2005
+= 104,9 Pkte.
+
+7.1
+
+Kindergärten
+Fr.
+Kindergärten . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+5 770.–
+
+Volksschule
+7.2
+
+Primarschulen bis zur 1. Selektion . . . . . . . . .
+Zuschlag Sonderschulen . . . . . . . . . . . . . . . .
+
+7.3
+
+Sekundarstufe I
+– Real- und Sekundarstufe I . . . . . . . . . . . . .
+– Gymnasialer Unterricht (innerhalb Schulpflicht) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Zuschlag Sonderschulen . . . . . . . . . . . . . . . .
+
+9 440.–
++ 4 725.–
+12 590.–
+12 590.–
++ 6 295.–
+
+Sekundarstufe II
+7.4
+
+Berufsschulen/Vorlehren . . . . . . . . . . . . . . . .
+– Lehrbegleitender BMS-Unterricht . . . . . .
+– Jahreswochenlektion (Berufsschulunterricht) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+7.5
+
+Vollzeitberufsschulen
+– 10. Schuljahr / BVS . . . . . . . . . . . . . . . . . . .
+– Vollzeitberufsschulen, Lehrwerkstätten,
+Fachklassen . . . . . . . . . . . . . . . . . . . . . . . . .
+– Verkehrsschulen . . . . . . . . . . . . . . . . . . . . .
+– Handelsmittelschulen (ordentliche Dauer
+3 Jahre) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+– Sportklasse Dauer 4 Jahre . . . . . . . . . . . . .
+– Berufsmaturitätsschulen (BMS2) nach der
+Lehre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+– Dauer 2 Semester (Beitrag pro Semester)
+– Dauer 3 Semester (Beitrag pro Semester)
+– Dauer 4 Semester (Beitrag pro Semester)
+
+4 195.–
+6 295.–
+285.–
+16 100.–
+16 100.–
+16 100.–
+16 100.–
+12 075.–
+16 100.–
+8 050.–
+5 365.–
+4 025.–
+
+* Sofern das neue RSA der NW EDK (wie geplant) bereits auf den Schul- bzw.
+Studienjahresbeginn 2007/08 in Kraft gesetzt werden kann, haben die Tarife im
+RSA 2000 nur Gültigkeit bis zum Ende des Schul- und Studienjahres 2006/07.
+
+12
+
+419.700
+
+Regionales Schulabkommen
+
+Beitrags- Schulstufen, -typen und Ausbildungsgänge
+stufen
+7.6
+
+Kantonsbeiträge pro
+Schuljahr
+
+– Gymnasien/Maturitätsschulen . . . . . . . . .
+Sportklassen mit verlängerter Ausbildung
+– ordentliche Dauer 3 Jahre, Sportklasse
+4 Jahre . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+– ordentliche Dauer 3,5 Jahre, Sportklasse
+4,5 Jahre . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+– ordentliche Dauer 4 Jahre, Sportklasse
+5 Jahre . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+– Diplommittelschulen/Fachmittelschulen .
+– Maturitätsschulen für Erwachsene (VZ) .
+– Maturitätsschulen für Erwachsene (TZ) .
+– Vorbereitungslehrgang Passerelle Berufsmatura . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+19 200.–
+14 400.–
+14 930.–
+15 360.–
+19 200.–
+19 200.–
+700.–
+700.–
+
+Tertiärstufe
+7.7
+
+– Schulen der beruflichen Weiterbildung
+(VZ) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+– Fach- und Höhere Fachschulen . . . . . . . . .
+– Berufsbegleitend (pro Jahreswochenlektion) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+– Modulare Studiengänge, pro Lektion . . . .
+
+7.8
+
+– Fachhochschulen Diplomstudiengänge . .
+
+7.9
+
+Lehrerinnen- und Lehrerbildung . . . . . . . . .
+
+9 440.−
+9 440.−
+315.−
+9.−
+1)
+
+Tarife
+gem. FHV
+2005
++ 6%
+2)
+
+1)
+
+Reduktion Tarifzuschlag von 20% auf 6% (s. Beschluss Plenarversammlung
+NW EDK vom 19. 11. 2004).
+2)
+Tarifposition 7.9 entfällt (Aufhebung Lehrerinnen- und Lehrerseminare).
+
+13
+1. 10. 2006 74
