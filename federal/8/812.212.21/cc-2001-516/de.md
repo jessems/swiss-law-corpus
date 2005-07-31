@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/516"
 title: "Verordnung vom 17. Oktober 2001 über die Arzneimittel (Arzneimittelverordnung, VAM)"
 short: "VAM"
 lang: "de"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20040901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20040901-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.212.21
 
 (Arzneimittelverordnung, VAM)
-vom 17. Oktober 2001 (Stand am 7. September 2004)
+vom 17. Oktober 2001 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Heilmittelgesetz vom 15. Dezember 20001 (HMG),
@@ -54,13 +54,10 @@ f.
 
 die Marktüberwachung und die Vigilance;
 
-g.
-
-die Grundsätze der Guten Laborpraxis.
-
+g.6 ...
 2 Die Begriffe richten sich nach Artikel 2 der Arzneimittel-Bewilligungsverordnung
 
-vom 17. Oktober 20016.
+vom 17. Oktober 20017.
 
 AS 2001 3420
 1
@@ -74,6 +71,10 @@ SR 946.51
 5
 Fassung gemäss Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
 6
+Aufgehoben durch Ziff. II 6 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+mit Wirkung seit 1. Aug. 2005 (AS 2005 2695).
+7
 SR 812.212.1
 
 1
@@ -122,7 +123,7 @@ mit gentechnisch veränderten Organismen
 
 Gesuch für die Zulassung zum Inverkehrbringen eines Arzneimittels mit
 gentechnisch veränderten Organismen (GVO) muss zusätzlich zu den Anforderungen nach dem HMG auch diejenigen nach Artikel 14 der Freisetzungsverordnung
-vom 25. August 19997 erfüllen.
+vom 25. August 19998 erfüllen.
 
 2 Unter
 
@@ -136,7 +137,7 @@ Eine Gesuchstellerin kann beim Institut für ein Arzneimittel der Humanmedizin o
 für dessen Änderung die Durchführung eines beschleunigten Zulassungsverfahrens
 beantragen, wenn:
 
-7
+8
 
 2
 
@@ -168,14 +169,14 @@ Voranzeige
 2 Es räumt der Gesuchstellerin eine angemessene Frist für die Einreichung allfällig
 
 noch notwendiger Unterlagen ein.
-Art. 78
+Art. 79
 
 Zulassung
 
 1 Das Institut erteilt die Zulassung, wenn das Arzneimittel die Anforderungen der
 
 Heilmittelgesetzgebung erfüllt; Artikel 44 bleibt vorbehalten. Enthält das Arzneimittel gentechnisch veränderte Organismen, müssen für eine Zulassung zum Inverkehrbringen zusätzlich die Voraussetzungen der Freisetzungsverordnung vom
-25. August 19999 erfüllt sein.
+25. August 199910 erfüllt sein.
 2 Das Institut erteilt für Tierarzneimittel, die zur Behandlung von der Lebensmittelgewinnung dienenden Tieren bestimmt sind, die Zulassung nur, wenn diese Arzneimittel so beschaffen sind, dass die gewonnenen Lebensmittel die Gesundheit nicht
 gefährden. Er konsultiert das Bundesamt für Gesundheit, falls für die betreffenden
 Wirkstoffe noch keine Rückstandsregelung besteht.
@@ -208,8 +209,8 @@ spätestens sechs Monate vor Ablauf der Zulassungsdauer einzureichen.
 3 Das Institut widerruft oder sistiert die Zulassung, wenn die Voraussetzungen des
 
 HMG nicht mehr erfüllt sind.
-8
 9
+10
 
 Fassung gemäss Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
 SR 814.911
@@ -321,17 +322,18 @@ Deklaration von gentechnisch veränderten Organismen
 
 1 Arzneimittel, die aus gentechnisch veränderten Organismen (GVO) bestehen oder
 
-solche Organismen enthalten, müssen mit einer entsprechenden Bezeichnung gekennzeichnet sein.
+solche Organismen enthalten, müssen mit einer entsprechenden Bezeichnung
+gekennzeichnet sein.
 2 Auf dem für die Abgabe bestimmten Behälter, auf der äusseren Packung sowie in
 
 der Packungsbeilage (Patienteninformation) ist der Hinweis «enthält gentechnisch
 verändertes X», «enthält genetisch verändertes X», «besteht aus gentechnisch verändertem X» oder «besteht aus genetisch verändertem X» anzubringen. In der Arzneimittel-Fachinformation muss die Art des GVO und der gentechnischen Veränderung
-angegeben werden.10
+angegeben werden.11
 3 Für
 
 die Kennzeichnung von Stoffen und Stoffgemischen, die Bestandteil von
 Arzneimitteln und von Lebensmitteln sein können, gelten die Bestimmungen der
-Lebensmittelverordnung vom 1. März 199511.
+Lebensmittelverordnung vom 1. März 199512.
 Art. 16
 
 Anpassung der Arzneimittelinformation
@@ -340,8 +342,8 @@ Die Zulassungsinhaberin ist verpflichtet, die Arzneimittelinformation dem aktuel
 Stand von Wissenschaft und Technik sowie neuen Ereignissen und Bewertungen
 anzupassen. Sie hat die Änderungen vorgängig dem Institut vorzulegen. Das Verfahren richtet sich nach den Artikeln 10 und 11.
 
-10
 11
+12
 
 Fassung gemäss Ziff. I 1 der V vom 19. Nov. 2003 über die Änderung von Verordnungen
 im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 4793).
@@ -350,7 +352,7 @@ SR 817.02
 5
 
 812.212.21
-Art. 16a12
+Art. 16a13
 
 Heilmittel
 
@@ -403,7 +405,7 @@ neue Darreichungsform, die neue Dosierung oder die Anwendung auf eine neue
 Zieltierart eine bedeutende therapeutische Verbesserung erzielt wird.
 4 Die Schutzdauer wird mit der Zulassung verfügt.
 
-12
+13
 
 6
 
@@ -433,9 +435,10 @@ Gesuch um vereinfachte Zulassung ab.
 
 reichten Unterlagen einen bestehenden Patentschutz für das Originalpräparat glaubhaft zu machen, so stellt das Institut dies in einer anfechtbaren Zwischenverfügung
 fest.
-4 Hat sich die Zulassungsinhaberin des Originalpräparates innerhalb der nach Ab-
+4 Hat
 
-satz 1 angesetzten Frist von 30 Tagen nicht geäussert, so wird das Zulassungsverfahren zu Ende geführt und die Instanz abschliessende Verfügung nur der Gesuchstellerin eröffnet.
+sich die Zulassungsinhaberin des Originalpräparates innerhalb der nach
+Absatz 1 angesetzten Frist von 30 Tagen nicht geäussert, so wird das Zulassungsverfahren zu Ende geführt und die Instanz abschliessende Verfügung nur der Gesuchstellerin eröffnet.
 
 5. Abschnitt: Zulassung von Verfahren
 Art. 19
@@ -495,13 +498,13 @@ die Notwendigkeit einer ärztlichen oder tierärztlichen Diagnose oder Überwach
 
 3 Das Institut publiziert die Stofflisten und passt diese kontinuierlich dem Stand von
 
-Wissenschaft und Technik an.13
+Wissenschaft und Technik an.14
 Art. 21
 
 Betäubungsmittel und psychotrope Stoffe
 
 Für Betäubungsmittel und psychotrope Stoffe gelten die besonderen Bestimmungen
-der Betäubungsmittelverordnung vom 29. Mai 199614.
+der Betäubungsmittelverordnung vom 29. Mai 199615.
 
 2. Abschnitt: Einteilung der Arzneimittel in Abgabekategorien
 Art. 22
@@ -520,8 +523,8 @@ Einmalige Abgabe auf ärztliche oder tierärztliche Verschreibung
 Ein Arzneimittel wird in die Kategorie der verschärft verschreibungspflichtigen
 Arzneimittel (Abgabekategorie A) eingeteilt, wenn:
 
-13
 14
+15
 
 8
 
@@ -607,7 +610,7 @@ wenn wesentliche Anwendungseinschränkungen oder wichtige unerwünschte Arzneimi
 3 Diese Arzneimittel können von Medizinalpersonen ohne ärztliche oder tierärztliche
 Verschreibung abgegeben werden.
 
-Art. 25a15
+Art. 25a16
 
 Abgabe durch Fachleute der Komplementärmedizin
 
@@ -615,14 +618,14 @@ Neben den Personen nach Artikel 25 Absatz 1 HMG dürfen Personen mit einem
 Diplom einer eidgenössisch anerkannten Ausbildung in einem Bereich der Komplementärmedizin bei der Ausübung ihres Berufs durch das Institut bezeichnete, nicht
 verschreibungspflichtige Arzneimittel selbstständig abgeben.
 
-15
+16
 
 Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
 
 9
 
 812.212.21
-Art. 25b16
+Art. 25b17
 
 Heilmittel
 
@@ -639,7 +642,7 @@ erneuert werden.
 3 Sind die Voraussetzungen nach Absatz 1 nicht mehr gegeben, ist die Ermächtigung
 
 zu widerrufen. Den Betroffenen ist eine angemessene Anpassungsfrist zu gewähren.
-Art. 25c17
+Art. 25c18
 
 Familienplanungsstellen
 
@@ -659,7 +662,7 @@ es einen Wirkstoff enthält, der in der Stoffliste D aufgeführt ist;
 
 b.
 
-es nicht unter die Kategorien A–C fällt ; und
+es nicht unter die Kategorien A–C fällt; und
 
 c.
 
@@ -691,8 +694,8 @@ seine Anwendung keine Fachberatung erfordert.
 
 allen Personen abgegeben werden.
 
-16
 17
+18
 
 10
 
@@ -703,7 +706,7 @@ Arzneimittelverordnung
 
 812.212.21
 
-3a. Kapitel:18 Anwendung verschreibungspflichtiger Arzneimittel
+3a. Kapitel:19 Anwendung verschreibungspflichtiger Arzneimittel
 Art. 27a
 
 Fachleute mit eidgenössisch anerkannter Ausbildung
@@ -765,7 +768,7 @@ Voraussetzungen für die Erteilung der Bewilligung
 
 Besitz einer kantonalen Detailhandelsbewilligung zur Führung einer öffentlichen
 Apotheke sein.
-18
+19
 
 Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
 
@@ -801,7 +804,8 @@ und mit einer spezifischen Gebrauchsanweisung ausgeliefert wird;
 
 e.
 
-das versandte Arzneimittel nur derjenigen Person, auf die das ärztliche Rezept ausgestellt ist, oder an von ihr schriftlich bevollmächtigte Dritte ausgeliefert wird;
+das versandte Arzneimittel nur derjenigen Person, auf die das ärztliche
+Rezept ausgestellt ist, oder an von ihr schriftlich bevollmächtigte Dritte ausgeliefert wird;
 
 f.
 
@@ -815,8 +819,8 @@ die sachgemässe Beratung durch eine Fachperson wahrgenommen wird.
 
 3 Die für die Verschreibung, Abgabe und Anwendung von Tierarzneimitteln gelten-
 
-den Anforderungen nach der Tierarzneimittelverordnung vom 18. August 200419
-müssen eingehalten werden.20
+den Anforderungen nach der Tierarzneimittelverordnung vom 18. August 200420
+müssen eingehalten werden.21
 Art. 30
 
 Informationspflicht der kantonalen Behörden
@@ -838,18 +842,23 @@ in Verkehr gebrachten Arzneimittel obliegt den Kantonen.
 2 Sie kontrollieren an den Abgabestellen anhand von Stichproben oder auf Ersuchen
 
 des Instituts insbesondere, ob:
-a.
-19
+
 20
+21
 
 12
 
-die Vorschriften über die Abgabeberechtigungen eingehalten werden;
 SR 812.212.27
 Eingefügt durch Anhang 3 Ziff. 1 der Tierarzneimittelverordnung vom 18. Aug. 2004
 (SR 812.212.27).
 
 Arzneimittelverordnung
+
+812.212.21
+
+a.
+
+die Vorschriften über die Abgabeberechtigungen eingehalten werden;
 
 b.
 
@@ -857,9 +866,7 @@ die Vorschriften über die Arzneimittelwerbung befolgt werden;
 
 c.
 
-die Arzneimittel richtig gekennzeichnet sind.21
-
-812.212.21
+die Arzneimittel richtig gekennzeichnet sind.22
 
 3 Ergibt
 
@@ -925,10 +932,10 @@ dies für erforderlich erachtet.
 2 Die Durchführung von Inspektionen im Ausland sowie die Befugnisse der Ins-
 
 pektorinnen und Inspektoren richten sich nach den Artikeln 42 Absätze 2 und 3 und
-43 der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200122.
+43 der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200123.
 
-21
 22
+23
 
 Fassung gemäss Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
 SR 812.212.1
@@ -981,12 +988,12 @@ ist und ob risikomindernde Massnahmen vorgesehen sind.
 3 Die Meldung von Qualitätsmängeln (Art. 35 Abs. 1 Bst. d) richtet sich bei labi-
 
 len Blutprodukten nach Artikel 25 der Arzneimittel-Bewilligungsverordnung vom
-17. Oktober 200123.
+17. Oktober 200124.
 4 Von Arzneimittelrisiken, die im Ausland festgestellt werden, müssen die Herstel-
 
 lerin oder die Zulassungsinhaberin dem Institut melden:
 
-23
+24
 
 14
 
@@ -1129,14 +1136,14 @@ Risiken des Arzneimittels verantwortlich.
 te Person, die für die Erfüllung der Meldepflicht für unerwünschte Arzneimittelwirkungen verantwortlich ist. Sie kann diese Pflicht einer geeigneten dritten Person
 übertragen. Die Anforderungen an die fachkompetente Person sind in Artikel 7
 Absatz 3 Buchstabe f der Arzneimittel-Bewilligungsverordnung vom 17. Oktober
-200124 festgelegt.
+200125 festgelegt.
 4 Institutionen, die labile Blutprodukte anwenden, richten ein System der Qualitäts-
 
 sicherung für die Anwendung von labilen Blutprodukten nach dem aktuellen Stand
 der medizinischen Wissenschaft und Technik ein. Sie bezeichnen eine Person, die
 für die Erfüllung der Meldepflichten verantwortlich ist.
 
-24
+25
 
 16
 
@@ -1149,26 +1156,16 @@ Arzneimittelverordnung
 7. Kapitel: Grundsätze der Guten Laborpraxis
 Art. 40
 
-Anforderungen an nicht-klinische Prüfungen
+...26
 
 1 Die Gesuchstellerin muss sicherstellen, dass die Prüfprogramme, die Durchführung
 
 der einzelnen Prüfungen und die angewendeten Methoden sowie die Beurteilung der
 Prüfergebnisse dem Stand von Wissenschaft und Technik entsprechen.
-2 Wer dem Institut im Rahmen des Zulassungsverfahrens Ergebnisse von nicht-
+2 Nichtklinische Prüfungen zur Bestimmung der Eigenschaften oder der Sicherheit
 
-klinischen Prüfungen vorlegt, die unter Laborbedingungen durchgeführt wurden, um
-Daten über die Eigenschaften oder die Sicherheit von Prüfgegenständen zu gewinnen, muss:
-a.
-
-den Ergebnissen eine schriftliche Erklärung der für die Leitung der Prüfungen verantwortlichen Person beilegen, wonach die Prüfungen nach den
-Grundsätzen der Guten Laborpraxis durchgeführt worden sind; und
-
-b.
-
-ein Verzeichnis oder eine Bescheinigung der zuständigen in- oder ausländischen Behörden vorlegen, worin festgehalten wird, dass die Prüfeinrichtungen, in welchen die Prüfungen durchgeführt worden sind, die Grundsätze der
-Guten Laborpraxis einhalten.
-
+von Prüfgegenständen sind unter Einhaltung der Grundsätze der Guten Laborpraxis
+nach der Verordnung vom 18. Mai 200527 über die Gute Laborpraxis durchzuführen.28
 3 Absatz 2 gilt nicht für Untersuchungen zur Wirkungsweise (primäre und sekundäre
 
 Pharmakodynamik).
@@ -1178,65 +1175,7 @@ nicht oder nicht vollständig einhalten, so begründet sie das gegenüber dem In
 In begründeten Fällen bewertet das Institut die Qualität und Zuverlässigkeit der
 Prüfung sowie die Einhaltung der Anforderungen nach Absatz 1 und entscheidet
 über den Einbezug der entsprechenden nicht-klinischen Prüfungen zur Begutachtung.
-Art. 41
-
-Anforderungen an die Prüfeinrichtungen
-
-1 Ein Unternehmen in der Schweiz mit Prüfeinrichtungen, in welchen Prüfungen
-
-nach den Grundsätzen der Guten Laborpraxis durchgeführt werden, muss beim
-Institut ein Gesuch stellen, wenn es mit seinen Prüfeinrichtungen in das nationale
-Verzeichnis eingetragen werden und eine Bescheinigung erhalten will. Die Eintragung und die Bescheinigung erfolgen, nachdem das Institut die Einhaltung der
-Grundsätze der Guten Laborpraxis kontrolliert und bestätigt hat.
-2 Es muss das Institut unverzüglich benachrichtigen, wenn:
-
-a.
-
-die Verhältnisse in der Prüfeinrichtung wesentlich ändern; oder
-
-b.
-
-die Prüfeinrichtung die Grundsätze der Guten Laborpraxis nicht mehr einhalten will.
-
-3 Das Departement des Innern regelt im Einvernehmen mit dem Departement für
-
-Umwelt, Verkehr, Energie und Kommunikation unter Berücksichtigung international harmonisierter Vorschriften:
-a.
-
-die Grundsätze der Guten Laborpraxis;
-
-17
-
-812.212.21
-
-Heilmittel
-
-b.
-
-die Verfahren zur Kontrolle der Einhaltung dieser Grundsätze;
-
-c.
-
-die Information über die Kontrollergebnisse, namentlich deren Zusammenfassung in einem nationalen, öffentlich zugänglichen Verzeichnis, welches
-keine vertraulichen Angaben enthalten darf, sowie das Ausstellen der Bescheinigung.
-
-4 Das Institut stimmt seine Tätigkeit im Bereich der Guten Laborpraxis auf die
-
-entsprechenden Tätigkeiten des Bundesamtes für Gesundheit sowie des Bundesamtes für Umwelt, Wald und Landschaft (BUWAL) ab.
-Art. 42
-
-Überprüfung der Durchführung der nicht-klinischen Untersuchungen
-
-In begründeten Fällen, namentlich wenn die Prüfdaten von besonderer Wichtigkeit
-sind oder Zweifel an der Einhaltung der Grundsätze der Guten Laborpraxis bestehen:
-a.
-
-kann das Institut von der zuständigen in- oder ausländischen Behörde die
-Durchführung eines Prüfungsaudits (Überprüfung der Prüfung) bei der Prüfeinrichtung verlangen;
-
-b.
-
-führt das Institut von sich aus oder auf Gesuch der zuständigen in- oder ausländischen Behörde ein Prüfungsaudit durch.
+Art. 41-4229
 
 8. Kapitel: Vollzug
 Art. 43
@@ -1252,38 +1191,50 @@ Zuständige Behörde
 Das Bundesamt für Veterinärwesen:
 a.
 
+26
+
+27
+28
+
+29
+
 ist zuständig für den Vollzug der Bestimmungen dieser Verordnung über die
 Zulassung zum Inverkehrbringen von immunologischen Arzneimitteln für
 den tierärztlichen Gebrauch;
 
+Aufgehoben durch Ziff. II 6 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+mit Wirkung seit 1. Aug. 2005 (AS 2005 2695).
+SR 813.112.1
+Fassung gemäss Ziff. II 6 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+Aufgehoben durch Ziff. II 6 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+mit Wirkung seit 1. Aug. 2005 (AS 2005 2695).
+
+17
+
+812.212.21
 b.
+
+Heilmittel
 
 erteilt die behördliche Chargenfreigabe für immunologische Arzneimittel für
 den tierärztlichen Gebrauch nach Artikel 17 HMG.
 
-Art. 44a25
+Art. 44a30
 
 Mitwirkung des BUWAL
 
 1 Bevor ein Wirkstoff zum ersten Mal als Bestandteil eines Tierarzneimittels zuge-
 
 lassen wird, ist die Zustimmung des BUWAL einzuholen.
-
-25
-
-18
-
-Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-Arzneimittelverordnung
-
-812.212.21
-
 2 Beim übrigen Vollzug ist das BUWAL in Zweifelsfällen oder auf dessen Antrag
 
 anzuhören; Differenzen sind im Verfahren nach Artikel 62b des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 199726 zu bereinigen.
-Art. 44b27
+Verwaltungsorganisationsgesetzes vom 21. März 199731 zu bereinigen.
+Art. 44b32
 
 Bearbeiten von Personendaten
 
@@ -1301,12 +1252,11 @@ Daten über administrative und strafrechtliche Verfolgungen und Sanktionen,
 die für die Beurteilung von Bewilligungsgesuchen, namentlich bei der Beurteilung, ob eine fachtechnisch verantwortliche Person für diese Aufgabe
 geeignet ist, wesentlich sind.
 
-2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199228 über
-
+2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199233 über
 den Datenschutz.
 
-9. Kapitel: Schlussbestimmungen29
-Art. 44c30
+9. Kapitel: Schlussbestimmungen34
+Art. 44c35
 
 Drogistinnen und Drogisten ohne eidgenössisches Diplom
 
@@ -1314,6 +1264,16 @@ Drogistinnen und Drogisten ohne eidgenössisches Diplom
 
 geführt hat und nicht im Besitz eines eidgenössischen Diploms ist, kann weiterhin
 Arzneimittel der Abgabekategorie D abgeben, wenn sie oder er:
+
+30
+31
+32
+33
+34
+35
+
+18
+
 a.
 
 an der Ecole supérieure de droguerie die höhere Fachausbildung erfolgreich
@@ -1325,6 +1285,18 @@ seit mindestens 15 Jahren selbstständig eine Drogerie geführt hat und von
 der Kantonsapothekerin oder vom Kantonsapotheker zur Abgabe ermächtigt
 worden ist.
 
+Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
+SR 172.010
+Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
+SR 235.1
+Ursprünglich vor Art. 45. Fassung gemäss Ziff. I 3 der V vom 18. Aug. 2004
+(AS 2004 4037).
+Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
+
+Arzneimittelverordnung
+
+812.212.21
+
 2 Im Einzelfall kann die Ermächtigung von Personen, die die Voraussetzung nach
 
 Absatz 1 Buchstabe b erfüllen, von einer Weiterbildung und einer Prüfung über
@@ -1334,33 +1306,20 @@ Pharmakotherapie abhängig gemacht werden.
 lichen Übergangsfrist (Art. 95 Abs. 6 HMG) Arzneimittel nach Artikel 26 nur noch
 abgeben, wenn sie oder er eine vom Kanton festgelegte Weiterbildung und Prüfung
 über Pharmakotherapie absolviert hat.
+Art. 45
 
-26
-27
-28
-29
-30
+Inkrafttreten36
 
-SR 172.010
-Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
-SR 235.1
-Ursprünglich vor Art. 45. Fassung gemäss Ziff. I 3 der V vom 18. Aug. 2004
-(AS 2004 4037).
+Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+
+36
+
 Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
 
 19
 
 812.212.21
-Art. 45
-
-Heilmittel
-
-Inkrafttreten31
-
-Diese Verordnung tritt am 1. Januar 2002 in Kraft.
-
-31
 
 20
 
-Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
+Heilmittel
