@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050701-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 5 juillet 2005)
+du 7 décembre 1998 (Etat le 2 août 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du
@@ -711,15 +711,14 @@ Nouvelle teneur selon le ch. II de l’O du 17 nov. 1999 (RO 1999 3628). Mise à
 le ch. I de l’O du 13 déc. 1999 (RO 1999 3622), le ch. II, al. 1 de l’O du 1er nov. 2000
 (RO 2000 2838), le ch. 14 de l’annexe à l’O du 3 juillet 2001 (RO 2001 2091), le ch. I des
 O du 8 mars 2002 (RO 2002 1482), du 26 juin 2002 (RO 2002 2506), le ch. I de l’O de
-l’OFAG du 23 sept. 2002 (RO 2002 3122), le ch. II de l’O du 16 oct. 2002
-(RO 2002 3486), le ch. 6 de l’annexe à l’O du 26 fév. 2003 (RO 2003 529), le ch. II al. 1
-des O du 26 nov. 2003 (RO 2003 5397), du 23 juin 2004 (RO 2004 3055), le ch. I 1 de
-l’O du 10 nov. 2004, en vigueur depuis le 1er juillet 2005 (RO 2004 5473), le ch. 5 de
-l’annexe à l’O du 22 déc. 2004 sur la modification du tarif des douanes annexé à la loi sur
-le tarif des douanes ainsi que d’autres actes législatifs en relation avec l’accord du
-26 octobre 2004 entre la Suisse et la CE sur les produits agricoles transformés
-(RO 2005 503), le ch. I des O de l’OFAG du 24 mai 2005 (RO 2005 2295) et du 22 juin
-2005 (RO 2005 2611).
+l’OFAG du 23 sept. 2002 (RO 2002 3122), le ch. II de l’O du 16 oct. 2002 (RO 2002
+3486), le ch. 6 de l’annexe à l’O du 26 fév. 2003 (RO 2003 529), le ch. II al. 1 des O du
+26 nov. 2003 (RO 2003 5397), du 23 juin 2004 (RO 2004 3055), le ch. I 1 de l’O du 10
+nov. 2004, en vigueur depuis le 1er juillet 2005 (RO 2004 5473), le ch. 5 de l’annexe à
+l’O du 22 déc. 2004 sur la modification du tarif des douanes annexé à la loi sur le tarif des
+douanes ainsi que d’autres actes législatifs en relation avec l’accord du 26 oct. 2004 entre
+la Suisse et la CE sur les produits agricoles transformés (RO 2005 503), et le ch. I de l'O
+de l’OFAG du 22 juillet 2005 (RO 2005 3557).
 
 916.01
 
@@ -1940,7 +1939,6 @@ du tarif
 1104.3039
 1104.3093
 1106.2010
-1107.1091
 
 22
 
@@ -1962,10 +1960,10 @@ douane
 2.10
 22.00
 4.85
-9.00 *
-9.00 *
-7.00 *
-7.00 *
+9.00
+9.00
+7.00
+7.00
 3.35
 28.35
 28.35
@@ -1975,29 +1973,28 @@ douane
 3.25
 45.90
 7.00
-14.00 *
+14.00
 15.00
 0.35
 0.95
 28.35
 25.00
-35.00
+33.00 *
 13.00
 30.00
 28.00
-36.00
+34.00 *
 14.00
 28.00
 33.00
 28.00
 37.00
-25.00 *
+23.00 *
 8.00
 33.00
 96.65
 23.00
-22.00 *
-0.00
+22.00
 
 Numéro
 du tarif
@@ -2051,7 +2048,6 @@ du tarif
 1104.3070
 1105.1021
 1106.3010
-1107.1094
 
 Droit de
 douane
@@ -2070,19 +2066,19 @@ douane
 21.00
 0.35
 2.20
-19.00 *
-9.65 *
-6.90 *
-7.00 *
-14.00 *
+19.00
+9.65
+6.90
+7.00
+14.00
 23.00
 23.00
-30.00
+28.00 *
 11.00
 22.00
 2.35
 49.00
-20.00 *
+18.00 *
 0.95
 3.35
 0.45
@@ -2090,7 +2086,7 @@ douane
 16.00
 28.00
 0.75
-32.00
+30.00 *
 13.00
 4.85
 4.85
@@ -2104,9 +2100,8 @@ douane
 10.35
 80.25
 31.00
-14.00 *
-19.00 *
-18.00
+14.00
+19.00
 
 Numéro
 du tarif
@@ -2160,14 +2155,13 @@ du tarif
 1104.3081
 1105.2021
 1107.1011
-1107.2011
 
 Droit de
 douane
 [1]
 
 0.00
-20.00 *
+18.00 *
 1.25
 2.20
 21.00
@@ -2179,19 +2173,19 @@ douane
 4.85
 21.00
 0.35
-18.00 *
-12.00 *
-12.00 *
-14.00 *
+18.00
+12.00
+12.00
+14.00
 1.00
 2.30
 2.30
-3.00
+2.80 *
 0.65
 3.30
 45.90
 0.85
-2.00 *
+1.80 *
 8.00
 10.00
 0.95
@@ -2199,13 +2193,13 @@ douane
 0.50
 2.80
 28.00
-22.00 *
+20.00 *
 31.00
 28.00
-25.00 *
+23.00 *
 26.00
 33.00
-36.00
+34.00 *
 29.00
 30.00
 29.00
@@ -2213,8 +2207,7 @@ douane
 30.00
 74.10
 33.00
-16.00 *
-0.00
+16.00
 0.00
 
 Numéro
@@ -2269,14 +2262,13 @@ du tarif
 1104.3091
 1106.1010
 1107.1013
-1107.2013
 
 Droit de
 douane
 [1]
 
 15.00
-20.00 *
+18.00 *
 22.00
 0.35
 2.10
@@ -2288,10 +2280,10 @@ douane
 21.00
 4.85
 22.00
-16.00 *
-9.65 *
-6.90 *
-14.00 *
+16.00
+9.65
+6.90
+14.00
 11.90
 46.00
 61.00
@@ -2299,7 +2291,7 @@ douane
 5.05
 48.00
 13.00
-5.00 *
+4.50 *
 0.95
 3.35
 0.95
@@ -2308,7 +2300,7 @@ douane
 62.00
 0.95
 25.00
-22.00 *
+20.00 *
 30.00
 38.00
 38.00
@@ -2323,8 +2315,7 @@ douane
 42.85
 10.35
 24.00
-17.00
-19.00
+23.00 *
 
 916.01
 
@@ -2333,6 +2324,7 @@ Importations agricoles
 Numéro
 du tarif
 
+1107.1091
 1107.2091
 1108.1210
 1108.1410
@@ -2388,17 +2380,17 @@ du tarif
 1515.9021
 1517.1010
 1518.0093
-1702.6022
 
 Droit de
 douane
 [1]
 
 0.00
+0.00
 10.35
 10.35
 10.35
-13.00 *
+13.00
 0.10
 0.10
 0.10
@@ -2415,8 +2407,8 @@ douane
 1.10
 1.10
 60.20
-1.25 *
-1.25 *
+1.25
+1.25
 21.80
 0.10
 0.10
@@ -2429,31 +2421,31 @@ douane
 43.45
 0.10
 0.10
-12.00 *
-23.00 *
-16.00 *
+12.00
+23.00
+16.00
 13.00
-0.00 *
-1.25 *
 0.00
-17.00 *
-0.00 *
-41.00 *
+1.25
+0.00
+17.00
+0.00
+41.00
 0.00
 0.00
-15.00 *
+15.00
 0.00
 16.00
-37.00 *
+37.00
 0.00
 0.00
 9.00
-19.00 *
-0.00
+12.00 *
 
 Numéro
 du tarif
 
+1107.1094
 1107.2094
 1108.1220
 1108.1420
@@ -2509,72 +2501,72 @@ du tarif
 1515.9091
 1517.9010
 1702.3021
-1702.9011
 
 Droit de
 douane
 [1]
 
-20.00
-5.00 *
+24.00 *
+26.00 *
+0.00 *
 3.00
 5.00
 0.10
 0.10
 51.70
-18.00 *
+18.00
 0.10
 83.95
 0.00
 0.10
 53.60
-13.00 *
+13.00
 0.10
 53.60
-13.00 *
+13.00
 0.10
 60.00
-9.00 *
+9.00
 1.10
-62.20 *
-5.00 *
+62.20
+5.00
 0.10
 65.15
-14.00 *
+14.00
 0.10
 29.00
-5.00 *
+5.00
 0.10
 57.90
-12.00 *
+12.00
 0.10
 72.80
-15.00 *
-1.20 *
+15.00
+1.20
 4.00
-17.00 *
+17.00
 9.00
-19.00 *
-2.00 *
+19.00
+2.00
 0.00
-7.50 *
-41.00 *
-19.00 *
-1.00 *
+7.50
+41.00
+19.00
+1.00
 26.00
 0.00
-27.00 *
+27.00
 0.00
 0.00
 0.00
 21.00
 16.00
 0.00
-0.00
 
 Numéro
 du tarif
 
+1107.2011
 1108.1110
 1108.1310
 1108.1911
@@ -2630,18 +2622,18 @@ du tarif
 1516.1010
 1518.0011
 1702.3033
-1703.9091
 
 Droit de
 douane
 [1]
 
+0.00
 10.35
 6.35
 6.35
 10.35
 24.70
-1.30 *
+1.30
 44.35
 0.10
 0.10
@@ -2657,7 +2649,7 @@ douane
 51.25
 1.20
 1.20
-55.05 *
+55.05
 0.10
 0.10
 57.90
@@ -2670,32 +2662,32 @@ douane
 0.10
 0.10
 65.55
-15.00 *
+15.00
 22.00
 8.00
 0.00
 9.00
-0.00 *
-21.00 *
 0.00
-12.00 *
-19.00 *
+21.00
 0.00
-22.00 *
+12.00
+19.00
+0.00
+22.00
 2.00
-27.00 *
-15.00 *
+27.00
+15.00
 16.00
-37.00 *
-37.00 *
+37.00
+37.00
 17.00
-27.00 *
+17.00 *
 0.00
-8.00
 
 Numéro
 du tarif
 
+1107.2013
 1108.1120
 1108.1320
 1108.1912
@@ -2751,67 +2743,66 @@ du tarif
 1516.2010
 1518.0081
 1702.4011
-1802.0010
 
 Droit de
 douane
 [1]
 
-0.00
+25.00 *
+3.00 *
 0.00
 5.00
 6.00
 18.90
-16.00 *
+16.00
 0.10
 62.65
-14.00 *
+14.00
 0.10
 50.70
-5.00 *
+5.00
 0.10
 60.80
-5.00 *
+5.00
 0.10
 60.80
-3.00 *
+3.00
 1.00
 67.45
-8.00 *
-1.15 *
+8.00
+1.15
 29.00
-16.00 *
+16.00
 0.10
 72.40
-3.00 *
+3.00
 0.10
 36.25
-12.00 *
+12.00
 0.10
 50.70
-18.00 *
+18.00
 0.10
-8.00 *
+8.00
 2.20
-12.00 *
+12.00
 6.00
-6.00 *
-19.00 *
-19.00 *
+6.00
+19.00
+19.00
 0.00
-31.00 *
-0.00 *
-19.00 *
-8.00 *
+31.00
 0.00
-15.00 *
+19.00
+8.00
 0.00
-0.00
+15.00
 0.00
 0.00
-26.00 *
-15.00 *
 0.00
+0.00
+26.00
+15.00
 0.00
 
 23
@@ -2823,6 +2814,14 @@ Agriculture
 Numéro
 du tarif
 
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+1702.6022
 1905.9021
 2103.3011
 2302.1010
@@ -2836,26 +2835,21 @@ du tarif
 2309.9082
 3809.1010
 
-Droit de
-douane
-[1]
-
 0.00
-17.00 *
-17.00 *
-17.00 *
+0.00
+17.00
+17.00
+17.00
 0.00
 12.00
 4.00
-8.00 *
-16.00 *
+8.00
+16.00
 11.00
 20.00
-28.00 *
+28.00
 
-Numéro
-du tarif
-
+1702.9011
 2102.1091
 2301.1011
 2302.2011
@@ -2874,13 +2868,14 @@ douane
 [1]
 
 0.00
+0.00
 27.00
 17.00
-17.00 *
-19.00 *
-11.00 *
+17.00
+21.00 *
+11.00
 15.00
-15.00 *
+15.00
 9.00
 20.00
 20.00
@@ -2893,6 +2888,10 @@ Droit de
 douane
 [1]
 
+Numéro
+du tarif
+
+1703.9091
 2102.2011
 2301.1019
 2302.2019
@@ -2906,22 +2905,21 @@ douane
 3505.1010
 3823.1210
 
+8.00
 0.00
 27.00
 17.00
-17.00 *
+17.00
 0.00
 10.00
 12.00
 16.00
-13.00 *
+13.00
 0.00
 0.00
 17.00
 
-Numéro
-du tarif
-
+1802.0010
 2102.2021
 2301.2010
 2302.3021
@@ -2941,15 +2939,16 @@ douane
 
 0.00
 0.00
-17.00 *
-17.00 *
-14.00 *
+0.00
+17.00
+17.00
+14.00
 1.00
 12.00
 2.00
-12.00 *
+10.00 *
 172.00
-22.00 *
+22.00
 14.00
 
 [1] Les droits de douane modifiés sont signalés par un «*»
@@ -5340,11 +5339,11 @@ le ch. I de l’O du DFE du 18 mai 2001 (RO 2001 1474), le ch. 14 de l’annexe 
 le ch. I de l’O du 8 mars 2002 (RO 2002 1482), le ch. II de l’O du 26 juin 2002
 (RO 2002 1789), le ch. I de l’O du DFE du 14 oct. 2002 (RO 2002 3353), le ch. II de l’O
 du 16 oct. 2002 (RO 2002 3486), le ch. II al. 1 de l’O du 26 nov. 2003 (RO 2003 5397),
-le ch. I de l’O du DFE du 2 nov. 2004 (RO 2004 4573) et le ch. 5 de l’annexe à l’O du
+le ch. I de l’O du DFE du 2 nov. 2004 (RO 2004 4573), le ch. 5 de l’annexe à l’O du
 22 déc. 2004 sur la modification du tarif des douanes annexé à la loi sur le tarif des
 douanes ainsi que d’autres actes législatifs en relation avec l’accord du 26 octobre 2004
-entre la Suisse et la CE sur les produits agricoles transformés, en vigueur depuis le
-1er fév. 2005 (RO 2005 503).
+entre la Suisse et la CE sur les produits agricoles transformés (RO 2005 503) et le ch. I de
+l’O du 10 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 2533).
 
 41
 
@@ -5901,7 +5900,6 @@ Divers produits laitiers
 9041
 9051
 9091
-0404. 9081
 
 200
 [5]
@@ -5938,6 +5936,7 @@ contingent
 tarifaire (t)
 [1]
 
+0404. 9081
 0405. 2010
 07.4
 07.41
@@ -6020,7 +6019,6 @@ ex
 4089
 9011
 9019
-9021
 
 [8]
 
@@ -6057,6 +6055,7 @@ contingent
 tarifaire (t)
 [1]
 
+9021
 9031
 9039
 9051
@@ -6078,12 +6077,22 @@ l’exportation de produits agricoles transformés34)
 [8] Le dépassement du contingent tarifaire est possible
 
 5. Organisation de marché: œufs et produits à base d’œufs
-Numéro du
-contingent
-tarifaire
-[1]
+Numéro du contingent tarifaire
 
 Désignation de la marchandise
+
+Numéro du tarif
+
+Contingent tarifaire
+(tonnes, brut)
+
+[1]
+
+[1]
+
+[1]
+
+[1]
 
 09
 09.1
@@ -6099,8 +6108,8 @@ l’industrie alimentaire
 0407. 0010
 
 33 735
-19 428
-14 307
+16 428
+17 307
 
 10
 
@@ -6122,16 +6131,8 @@ Produits d’œufs autrement que séchés
 
 6 866
 
-[1]
-
-Numéro du tarif Contingent
-tarifaire
-(tonnes, brut)
-[1]
-[1]
-
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
+[1] Les indications qui s’écartent du tarif général sont imprimées en caractères
+italiques gras
 
 34
 
