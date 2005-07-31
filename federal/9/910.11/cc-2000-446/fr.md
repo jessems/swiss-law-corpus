@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/446"
 title: "Ordonnance du 18 octobre 2000 sur les émoluments perçus par l'Office fédéral de l'agriculture (OEmol OFAG)"
 short: "OEmol OFAG"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20040101-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’agriculture
 910.11
 
 (OEmol OFAG)
-du 18 octobre 2000 (Etat le 30 décembre 2003)
+du 18 octobre 2000 (Etat le 19 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture1,
@@ -93,8 +93,7 @@ Exemption d’émoluments
 
 1 Les autorités et, en cas de réciprocité, les institutions de la Confédération, des
 
-cantons et des communes sont exemptées des émoluments et des débours
-lorsqu’elles sont elles-mêmes concernées par la prestation de services ou par la décision.
+cantons et des communes sont exemptées des émoluments et des débours lorsqu’elles sont elles-mêmes concernées par la prestation de services ou par la décision.
 2 Il n’est pas perçu d’émoluments pour les prestations de services et les décisions de
 
 l’office portant sur des aides financières ou des indemnités.
@@ -321,8 +320,9 @@ de l’O du DFE du 22 sept. 1997 sur l’agriculture biologique11)
 
 300
 
-Mise à jour selon le ch. II de l’O du 18 déc. 2002 (RO 2003 152) et le ch. I de l'O du DFE
-du 15 déc. 2003 (RO 2003 5319).
+Mise à jour selon le ch. II de l’O du 18 déc. 2002 (RO 2003 152), le ch. I de l’O du DFE
+du 15 déc. 2003 (RO 2003 5319) et l'art. 69 ch. 1 de l'O du 18 mai 2005 sur les produits
+phytosanitaires, en vigueur depuis le 1er août 2005 (RS 916.161).
 RS 910.18
 RS 910.181
 RS 912.1
@@ -453,43 +453,60 @@ Francs
 
 7
 
-Ordonnance du 23 juin 1999 sur les produits
-phytosanitaires 16:
+Ordonnance du 18 mai 2005 sur les produits
+phytosanitaires16
 
 7.1
 
 Emolument de base pour le traitement d’une demande
-d’homologation d’un produit phytosanitaire (art. 4)
-
-1400
-
-Octroi d’une deuxième autorisation avec l’assentiment du
-titulaire de la première autorisation (art. 14)
-
-700
-
-7.3
-
-Emolument de base pour le traitement d’une demande pour
-une deuxième autorisation sans l’assentiment du titulaire de
-la première autorisation (art. 14)
-
-1400
-
-7.4
-
-Examen de produits phytosanitaires (art. 8):
-a. examens chimiques et physico-chimiques
-b. examens biologiques
+d’autorisation d’un produit phytosanitaire pour laquelle
+les documents visés aux annexes 2 et 3 doivent être
+produits (art. 11, al. 4)
 
 7.2
 
-30 à 500
-1900 à 11 000
+7.3
+
+7.4
+
+Emolument de base pour le traitement d’une demande
+d’autorisation d’un produit phytosanitaire pour laquelle
+aucun des documents visés à l’annexe 2 ne doit être
+produit
+Octroi d’une autorisation pour laquelle des informations
+concernant un produit phytosanitaire identique provenant
+de l’auteur d’une demande antérieure ont pu être utilisées:
+a. avec l’accord de l’auteur de la demande antérieure
+(art. 26, al. 2, let. a)
+b. sans l’accord de l’auteur de la demande antérieure
+(art. 26, al. 2, let. b et al. 4)
+Essais dans le cadre de l’examen d’une demande
+d’autorisation (art. 13, al. 3) et analyses de contrôle (art.
+64, al. 1):
+a. analyses chimiques et analyses physico-chimiques
+b. analyses biologiques
+
+2500
+
+1400
+
+700
+1400
+
+30–500
+1900–11 000
 
 7.5
 
-Etablissement de certificats d’exportation (art. 9, al. 5)
+Etablissement d’un certificat d’exportation (art. 18)
+
+60
+
+7.6
+
+Etablissement d’une autorisation de vente (art. 30)
+
+200
 
 8
 
@@ -503,38 +520,46 @@ d’inscription d’un type d’engrais dans la liste des engrais
 
 100
 
-8.2
-
 Emolument de base pour le traitement d’une demande
 d’autorisation d’un engrais (art. 10)
 
 200
-
-8.3
 
 Emolument de base pour le traitement de l’inscription d’un
 engrais (art. 19)
 
 100
 
+8.2
+8.3
 8.4
 
 Analyses de contrôle (art. 29):
 Analyse du compost MS, MO, conductibilité, N, P, K,
 Ca, Mg, Cd, Cr, Cu, Hg, Ni, Pb, Zn
-Analyse des boues
-d’épuration
-
-60
 
 570
 
-+
-
-MS, MO, N, NH4 , P, Ca, Mg, Cd,
+MS, MO, N, NH4+, P, Ca, Mg, Cd,
 Co, Cr, Cu, Hg, Mo, Ni, Pb, Zn
 
 590
+
+Analyse des boues
+d’épuration
+16
+17
+
+RS 916.161
+RS 916.171
+
+7
+
+910.11
+
+Agriculture
+
+Francs
 
 9
 
@@ -550,29 +575,13 @@ la liste des additifs et des aliments diététiques homologués
 
 100
 
+9.2
+
 Emolument de base pour le traitement d’une demande
 d’inscription sur la liste des aliments OGM pour animaux
 (art. 6)
 
 1400
-
-9.2
-
-16
-17
-18
-
-RS 916.161
-RS 916.171
-RS 916.307
-
-7
-
-910.11
-
-Agriculture
-
-Francs
 
 9.3
 
@@ -580,6 +589,8 @@ Emolument de base pour le traitement d’une demande
 d’autorisation d’un aliment pour animaux (art. 8)
 
 1400
+
+9.4
 
 Octroi d’une deuxième autorisation avec l’assentiment du
 titulaire de la première autorisation (art. 9)
@@ -594,8 +605,6 @@ première autorisation (art. 9)
 
 1400
 
-9.6
-
 Emolument de base pour le contrôle des aliments pour
 animaux (art. 25), pour autant que le produit soit conforme
 sinon, l’émolument est calculé en fonction du travail
@@ -603,7 +612,7 @@ nécessaire
 
 70
 
-9.4
+9.6
 
 10
 
@@ -626,16 +635,37 @@ e. moyens de lutte contre les mouches à base d’insecticides
 (art. 10, al. 3)
 
 10.2
+11
+
+18
+19
+
+8
 
 Octroi d’une deuxième reconnaissance avec l’assentiment
 du titulaire de la première reconnaissance
-
-11
-
 Ordonnance du DFE du 13 avril 1999 réglant l’assurance
 de la qualité pour la transformation artisanale du lait 20:
+RS 916.307
+RS 916.351.021.1
+
+650
+500
+650
+750
+500
+330
+
+Emoluments perçus par l'OFAG
+
+910.11
+
+Francs
 
 11.1
+
+11.2
+12
 
 Emolument de base pour le traitement d’une demande de
 reconnaissance des
@@ -646,47 +676,28 @@ b. produits chimiques de nettoyage
 c. produits chimiques de désinfection
 (art. 29, al. 1, 64, al. 1, et 92, al. 1)
 
-19
-20
-
-8
-
-RS 916.351.021.1
-RS 916.351.021.3
-
 650
-500
-650
-750
-500
-330
-
-650
-500
-650
-
-Emoluments perçus par l'OFAG
-
-910.11
-
-Francs
-
-11.2
-12
 
 Octroi d’une deuxième reconnaissance avec l’assentiment
 du titulaire de la première reconnaissance
+
+330
+
+500
+
 Ordonnance du 7 décembre 1998 sur le contingentement
 laitier21:
 Emolument de traitement pour une annonce a posteriori
 (art. 11, al. 2bis)
 
+20
 21
 
-330
+650
 
 25
 
+RS 916.351.021.3
 RS 916.350.1
 
 9

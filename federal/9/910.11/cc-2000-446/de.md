@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/446"
 title: "Verordnung vom 18. Oktober 2000 über Gebühren des Bundesamtes für Landwirtschaft (GebV BLW)"
 short: "GebV BLW"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20040101-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.11
 
 (GebV BLW)
-vom 18. Oktober 2000 (Stand am 30. Dezember 2003)
+vom 18. Oktober 2000 (Stand am 19. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19981
@@ -45,6 +45,9 @@ Entschädigungen im Verwaltungsverfahren.
 nisse mit Generaleinfuhrbewilligung (GEB) sind im Anhang 7 der Agrareinfuhrverordnung vom 7. Dezember 19984 geregelt.
 2bis Die Gebühren für Kontrollen im Zusammenhang mit der Ausstellung eines Austauschpflanzenpasses oder eines Pflanzenschutzzeugnisses für die Ausfuhr sowie die
 Gebühren für Pflanzenschutzkontrollen an der Grenze sind in Artikel 48 der Pflanzenschutzverordnung vom 28. Februar 20015 geregelt.6
+3 Diese Verordnung gilt nicht für Dienstleistungen für Dritte, welche deren Ergeb-
+
+nisse gewerblich nutzen wollen. Für solche Dienstleistungen wird ein Entgelt auf der
 
 AS 2000 2698
 1
@@ -67,9 +70,6 @@ in Kraft seit 1. Juli 2001 (SR 916.20).
 
 Landwirtschaft
 
-3 Diese Verordnung gilt nicht für Dienstleistungen für Dritte, welche deren Ergeb-
-
-nisse gewerblich nutzen wollen. Für solche Dienstleistungen wird ein Entgelt auf der
 Grundlage des Vollkostendeckungsprinzips und nach den Bedingungen des Markts
 vereinbart.
 Art. 3
@@ -132,10 +132,6 @@ b.
 
 Reise- und Transportkosten;
 
-Gebühren des BLW
-
-910.11
-
 c.
 
 Kosten für Arbeiten, welche durch Dritte, Experten oder sonstige Beauftragte erstellt werden;;
@@ -144,7 +140,11 @@ d.
 
 Übersetzungskosten.
 
+Gebühren des BLW
+
 Art. 8
+
+910.11
 
 Gebührenermässigung oder -erlass
 
@@ -205,12 +205,12 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 17. Juni 19965 über die Gebühren der eidgenössischen
+Verordnung vom 17. Juni 19967 über die Gebühren der eidgenössischen
 landwirtschaftlichen Forschungsanstalten
 
 2.
 
-Verordnung vom 7. Dezember 19986 über Gebühren des Bundesamtes für
+Verordnung vom 7. Dezember 19988 über Gebühren des Bundesamtes für
 Landwirtschaft
 
 Art. 15
@@ -225,8 +225,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-5
-6
+7
+8
 
 4
 
@@ -236,7 +236,7 @@ Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 Gebühren des BLW
 
 910.11
-Anhang7
+Anhang9
 
 Gebühren für Dienstleistungen und Verfügungen
 in Anwendung folgender Verordnungen:
@@ -248,7 +248,7 @@ Franken
 
 2
 
-Bio-Verordnung vom 22. September 19978:
+Bio-Verordnung vom 22. September 199710:
 
 2.1
 
@@ -289,8 +289,8 @@ Bewilligungen
 2.5
 
 Prüfung von Gesuchen betreffend die Bienenhaltung (Art. 8
-Abs. 3 der Verordnung des EVD vom 22. September 19979 über
-die biologische Landwirtschaft)
+Abs. 3 der Verordnung des EVD vom 22. September 199711
+über die biologische Landwirtschaft)
 
 30
 
@@ -310,7 +310,7 @@ b. Asche allein, Gravimetrie
 
 3
 
-Zonenverordnung vom 7. Dezember 19989:
+Zonenverordnung vom 7. Dezember 199812:
 
 3.1
 
@@ -326,13 +326,15 @@ nach Umfang
 
 200–1500
 
-7
-8
-9
 9
 
-Bereinigt durch Ziff. II der V vom 18. Dez. 2002 (AS 2003 152) und Ziff. I der V des
-EVD vom 15. Dez. 2003 (AS 2003 5319).
+10
+11
+12
+
+Bereinigt durch Ziff. II der V vom 18. Dez. 2002 (AS 2003 152), I der V des EVD vom
+15. Dez. 2003 (AS 2003 5319) und Art. 69 Ziff. 1 der Pflanzenschutzmittelverordnung
+vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (SR 916.161).
 SR 910.18
 SR 910.181
 SR 912.1
@@ -347,7 +349,7 @@ Franken
 
 4
 
-Verordnung des BLW vom 7. Dezember 199810 über die
+Verordnung des BLW vom 7. Dezember 199813 über die
 Kontrolle von Traubenmost, Traubensäften und Weinen für die
 Ausfuhr:
 
@@ -376,7 +378,7 @@ b. Asche allein, Gravimetrie
 
 5
 
-Saatgutverordnung vom 7. Dezember 199811:
+Saatgutverordnung vom 7. Dezember 199814:
 
 5.1
 
@@ -406,7 +408,7 @@ b. Klee- und Gräserarten
 6
 
 Saat- und Pflanzgut-Verordnung des EVD
-vom 7. Dezember 199812:
+vom 7. Dezember 199815:
 
 6.1
 
@@ -437,9 +439,9 @@ Nachkontrollanbau pro Probe
 
 40
 
-10
-11
-12
+13
+14
+15
 
 6
 
@@ -455,45 +457,61 @@ Franken
 
 7
 
-Pflanzenschutzmittel-Verordnung vom 23. Juni 199913:
+Pflanzenschutzmittelverordnung vom 18. Mai 200516:
 
 7.1
 
-Grundgebühr für die Behandlung eines Gesuchs für die
-Bewilligung eines Pflanzenschutzmittels (Art. 4)
+Grundgebühr für die Behandlung eines Gesuchs um Bewilligung
+eines Pflanzenschutzmittels, für welches Unterlagen nach den
+Anhängen 2 und 3 eingereicht werden müssen (Art. 11 Abs. 4)
 
-1400
+2500
 
 7.2
 
-Erteilung einer Zweitbewilligung mit Einwilligung der
-Inhaberin oder des Inhabers der Erstbewilligung (Art. 14)
-
-700
-
-7.3
-
-Grundgebühr für die Behandlung eines Gesuchs für eine Zweitbewilligung ohne Einwilligung der Inhaberin oder des Inhabers
-der Erstbewilligung (Art. 14)
+Grundgebühr für die Behandlung eines Gesuchs um Bewilligung
+eines Pflanzenschutzmittels, für welches keine Unterlagen nach
+Anhang 2 eingereicht werden müssen
 
 1400
 
+7.3
+
+Erteilung einer Bewilligung unter Verwendung von Daten einer
+früheren Gesuchstellerin für ein identisches Pflanzenschutzmittel:
+a. mit Zustimmung der früheren Gesuchstellerin
+(Art. 26 Abs. 2 Bst. a)
+b. ohne Zustimmung der früheren Gesuchstellerin
+(Art. 26 Abs. 2 Bst. b und Abs. 4)
+
 7.4
 
-Prüfung von Pflanzenschutzmitteln (Art. 8):
-a. chemische und physikalisch-chemische Prüfungen
-b. biologische Prüfungen
+Versuche im Rahmen der Prüfung eines Gesuchs
+(Art 13 Abs. 3) und Kontrollanalysen (Art. 64 Abs. 1):
+a. chemische und physikalisch-chemische Analysen
+b. biologische Analysen
+
+700
+1400
 
 30–500
-1900–11000
+1900–11 000
 
 7.5
 
-Ausstellung von Exportzertifikaten (Art. 9 Abs. 5)
+Ausstellung von Exportzertifikaten (Art. 18)
+
+60
+
+7.6
+
+Erteilung einer Verkaufserlaubnis (Art. 30)
+
+200
 
 8
 
-Dünger-Verordnung vom 10. Januar 200110
+Dünger-Verordnung vom 10. Januar 200117:
 
 8.1
 
@@ -529,14 +547,26 @@ Klärschlammanalyse
 TS, OS, N, NH4+, P, Ca, Mg, Cd,
 Co, Cr, Cu, Hg, Mo, Ni, Pb, Zn
 
-60
+16
+17
 
 570
 590
 
+SR 916.161
+SR 916.171
+
+7
+
+910.11
+
+Landwirtschaft
+
+Franken
+
 9
 
-Futtermittel-Verordnung vom 26. Mai 199915:
+Futtermittel-Verordnung vom 26. Mai 199918:
 
 9.1
 
@@ -559,26 +589,6 @@ Inhaberin oder des Inhabers der Erstbewilligung (Art. 9)
 
 700
 
-9.2
-9.3
-9.4
-
-13
-10
-15
-
-SR 916.161
-SR 916.171
-SR 916.307
-
-7
-
-910.11
-
-Landwirtschaft
-
-Franken
-
 9.5
 
 Grundgebühr für die Behandlung eines Gesuchs für eine Zweitbewilligung ohne Einwilligung der Inhaberin oder des Inhabers
@@ -593,9 +603,13 @@ Produkt in Ordnung ist; andernfalls wird die Gebühr nach Aufwand berechnet
 
 70
 
+9.2
+9.3
+9.4
+
 10
 
-Verordnung vom 13. April 199916 über die Qualitätssicherung
+Verordnung vom 13. April 199919 über die Qualitätssicherung
 bei der Milchproduktion:
 
 10.1
@@ -604,6 +618,11 @@ Grundgebühr für die Behandlung eines Gesuchs für die
 Anerkennung von
 
 10.2
+
+18
+19
+
+8
 
 a. chemischen Mitteln für die kombinierte Reinigung und
 Entkeimung (Art. 22 Abs. 1 und 25 Abs. 3)
@@ -635,21 +654,27 @@ Inhaberin oder des Inhabers der Erstanerkennung
 
 330
 
+SR 916.307
+SR 916.351.021.1
+
+Gebühren des BLW
+
+910.11
+
+Franken
+
 11
 
-Verordnung vom 13. April 199917 über die Qualitätssicherung
+Verordnung vom 13. April 199920 über die Qualitätssicherung
 bei der gewerblichen Milchverarbeitung:
 
 11.1
 
+11.2
+12
+
 Grundgebühr für die Behandlung eines Gesuchs für die
 Anerkennung von
-
-16
-17
-
-8
-
 a. chemischen Mitteln für die kombinierte Reinigung und
 Entkeimung (Art. 29 Abs. 1, 64 Abs. 1 und 92 Abs. 1)
 
@@ -665,28 +690,20 @@ Abs. 1 und 92 Abs. 1)
 
 650
 
-SR 916.351.021.1
-SR 916.351.021.3
-
-Gebühren des BLW
-
-910.11
-
-Franken
-
-11.2
-12
-
 Erteilung einer Zweitanerkennung mit Einwilligung der
 Inhaberin oder des Inhabers der Erstanerkennung
-Milchkontingentierungsverordnung vom 7. Dezember 199811:
-Bearbeitungsgebühr für eine Nachmeldung (Art. 11 Abs. 2bis)
-
-11
 
 330
+
+Milchkontingentierungsverordnung vom 7. Dezember 199821:
+Bearbeitungsgebühr für eine Nachmeldung (Art. 11 Abs. 2bis)
+
+20
+21
+
 25
 
+SR 916.351.021.3
 SR 916.350.1
 
 9

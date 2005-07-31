@@ -4,8 +4,8 @@ sr: "910.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/446"
 title: "Ordinanza del 18 ottobre 2000 concernente le tasse dell'Ufficio federale dell'agricoltura (Ordinanza sulle tasse UFAG)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20040101-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente le tasse dell’Ufficio federale dell’agricoltura
 (Ordinanza sulle tasse UFAG)
-del 18 ottobre 2000 (Stato 30 dicembre 2003)
+del 18 ottobre 2000 (Stato 19 luglio 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge federale del 29 aprile 19981 sull’agricoltura;
@@ -193,28 +193,26 @@ Art. 14
 Diritto previgente: abrogazione
 
 Sono abrogate:
+1.
 
 7
 
-1.
-
 l’ordinanza del 17 giugno 19967 concernente gli emolumenti delle stazioni
 federali di ricerche agrarie;
-
-2.
-
-l’ordinanza del 7 dicembre 19988 concernente le tasse dell’Ufficio federale
-dell’agricoltura.
 
 [RU 1996 1808]
 
 3
 
 910.11
+2.
+
 Art. 15
 
 Agricoltura
 
+l’ordinanza del 7 dicembre 19988 concernente le tasse dell’Ufficio federale
+dell’agricoltura.
 Disposizione transitoria
 
 Per le prestazioni e le procedure ancora pendenti al momento dell’entrata in vigore
@@ -313,14 +311,16 @@ del limite delle zone (art. 6)
 2.4.
 
 9
+
 10
 11
 12
 
 300
 
-Aggiornato dal n. II dell'O del 18 dic. 2002 (RU 2003 152) e dal n. I dell'O del DFE del
-15 dic. 2003 (RU 2003 5319).
+Aggiornato dal n. II dell’O del 18 dic. 2002 (RU 2003 152), dal n. I dell’O del DFE del
+15 dic. 2003 (RU 2003 5319) e dall’art. 69 n. 1 dell’O del 18 mag. 2005 concernente
+l’immissione sul mercato di prodotti fitosanitari, in vigore dal 1° ago. 2005 (RS 916.161).
 RS 910.18
 RS 910.181
 RS 912.1
@@ -450,44 +450,58 @@ Ordinanza sulle tasse UFAG
 
 Fr.
 
-7
+7.
 
-Ordinanza del 23 giugno 199916 sui prodotti fitosanitari:
+Ordinanza del 18 maggio 200516 sui prodotti fitosanitari:
 
 7.1
 
-Tassa di base per il trattamento di una domanda
-d’omologazione di un prodotto fitosanitario (art. 4)
+Tassa di base per il trattamento di una domanda di autorizzazione di un prodotto fitosanitario per il quale devono
+essere presentati documenti secondo gli allegati 2
+e 3 (art. 11 cpv. 4)
 
-1400
+2500
 
 7.2
 
-Concessione di una seconda autorizzazione con il consenso
-del titolare della prima autorizzazione (art. 14)
-
-700
-
-7.3
-
-Tassa di base per il trattamento di una domanda per la
-seconda autorizzazione senza il consenso del titolare della
-prima autorizzazione (art. 14)
+Tassa di base per il trattamento di una domanda di autorizzazione di un prodotto fitosanitario per il quale non devono
+essere presentati documenti secondo l’allegato 2
 
 1400
 
+7.3
+
 7.4
 
-Esame dei prodotti fitosanitari (art. 8)
-a. esami chimici e fisicochimici
-b. esami biologici
+Concessione di un’autorizzazione con l’impiego di dati di
+un precedente richiedente per un prodotto fitosanitario
+identico:
+a. con il consenso del precedente richiedente
+(art. 26 cpv. 2 lett. a)
+b. senza il consenso del precedente richiedente
+(art. 26 cpv. 2 lett. b e cpv. 4)
+Esperimenti nell’ambito dell’esame di una domanda
+(art. 13 cpv. 3) e analisi di controllo (art. 64 cpv. 1):
+a. analisi chimiche e fisico-chimiche
+b. analisi biologiche
+
+700
+1400
 
 30–500
 1900–11 000
 
 7.5
 
-Rilascio di certificati d’esportazione (art. 9 cpv. 5)
+Rilascio di certificati d’esportazione (art. 18)
+
+60
+
+7.6
+
+Concessione di un permesso di vendita (art. 30)
+
+200
 
 8
 
@@ -518,19 +532,30 @@ Tassa di base per il trattamento di una notifica di un concime (art. 19)
 Analisi di controllo (art. 29):
 Analisi della composta MS, MO, conduttività, N, P, K, Ca,
 Mg, Cd, Cr, Cu, Hg, Ni, Pb, Zn
-Analisi dei fanghi
-di depurazione
-
-60
 
 570
 
-+
-
-MS, MO, N, NH4 , P, Ca, Mg, Cd,
+MS, MO, N, NH4+, P, Ca, Mg, Cd,
 Co, Cr, Cu, Hg, Mo, Ni, Pb, Zn
 
 590
+
+Analisi dei fanghi
+di depurazione
+
+16
+17
+
+RS 916.161
+RS 916.171
+
+7
+
+910.11
+
+Agricoltura
+
+Fr.
 
 9
 
@@ -553,22 +578,6 @@ d’iscrizione nella lista degli alimenti OGM per animali
 (art. 6)
 
 1400
-
-16
-17
-18
-
-RS 916.161
-RS 916.171
-RS 916.307
-
-7
-
-910.11
-
-Agricoltura
-
-Fr.
 
 9.3
 
@@ -620,8 +629,29 @@ e. mezzi di lotta contro le mosche a base di insetticidi
 
 10.2
 
+18
+19
+
+8
+
 Concessione di un secondo riconoscimento con il consenso
 del titolare del primo riconoscimento
+
+RS 916.307
+RS 916.351.021.1
+
+650
+500
+650
+750
+500
+330
+
+Ordinanza sulle tasse UFAG
+
+910.11
+
+Fr.
 
 11
 
@@ -641,44 +671,27 @@ c. prodotti chimici di disinfezione
 (art. 29 cpv. 1, 64 cpv. 1 e 92 cpv. 1)
 
 11.2
-19
-20
-
-8
 
 Concessione di un secondo riconoscimento con il consenso
-RS 916.351.021.1
-RS 916.351.021.3
-
-650
-500
-650
-750
-500
-330
-
-650
-500
-650
-330
-
-Ordinanza sulle tasse UFAG
-
-910.11
-
-Fr.
-
 del titolare del primo riconoscimento
+
 12
 
 Ordinanza del 7 dicembre 199821 sul contingentamento lattiero:
 Tassa per lavori amministrativi in relazione a una notifica
 tardiva (art. 11 cpv. 2bis)
 
+20
 21
+
+650
+500
+650
+330
 
 25
 
+RS 916.351.021.3
 RS 916.350.1
 
 9
