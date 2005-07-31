@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050701-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 28 juin 2005)
+du 20 septembre 1999 (Etat le 30 août 2005)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -57,7 +57,7 @@ Abréviation introduite par le ch. I de l’O du DFF du 5 déc. 2000 (RO 2001 12
 2
 RS 631.146.3
 3
-Abrogé par le ch. I de l'O du DFF du 21 juin 2005 (RO 2005 2509).
+Abrogé par le ch. I de l’O du DFF du 21 juin 2005 (RO 2005 2509).
 4
 [RO 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912,
 1994 396 808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 1409 2415 2553 2757,
@@ -76,7 +76,7 @@ Annexe6
 (art. 1)
 
 Allégements douaniers
-No du tarif
+No du tarif7
 
 Désignation de la marchandise
 
@@ -148,6 +148,8 @@ Viandes et abats comestibles des
 
 6
 
+7
+
 2
 
 Taux du droit
@@ -162,8 +164,10 @@ selon le ch. I des O du DFF du 14 janv. 2004 (RO 2004 453), du 31 mars 2004
 du 30 juin 2004 (RO 2004 3381), du 30 août 2004 (RO 2004 4127), du 30 sept. 2004
 (RO 2004 4349), du 28 oct. 2004 (RO 2004 4563), du 30 nov. 2004 (RO 2004 4969), du
 20 janv. 2005 (RO 2005 501), du 28 janv. 2005 (RO 2005 727), du 28 fév. 2005
-(RO 2005 1247), du 6 avril 2005 (RO 2005 1827), du 29 avril 2005 (RO 2005 2125) et le
-ch. II de l'O du DFF du 21 juin 2005 (RO 2005 2509).
+(RO 2005 1247), du 6 avril 2005 (RO 2005 1827), du 29 avril 2005 (RO 2005 2125), le
+ch. II de l’O du DFF du 21 juin 2005 (RO 2005 2509) et le ch. I de l’O du DFF du
+18 août 2005 (RO 2005 4237).
+RS 632.10 annexe
 
 631.146.31
 
@@ -556,8 +560,8 @@ l’affouragement
 
 exempt
 2.—
-31.—
-28.––
+28.—
+29.––
 1.85
 —.50
 7.50
@@ -694,7 +698,7 @@ pour usages techniques
 
 10.—
 40.—
-33.––
+31.––
 
 1102.
 
@@ -1052,9 +1056,9 @@ denrées alimentaires
 
 1.50
 10.—
-6.90
+10.10
 
-7.95
+11.15
 
 1.85
 
@@ -1873,7 +1877,7 @@ de préférences selon l’ordonnance
 du 27 juin 1995 sur les droits de douane
 applicables aux marchandises dans
 le trafic avec les Etats ayant conclu des
-accords de libre-échange7: Fr. 4.80.
+accords de libre-échange8: Fr. 4.80.
 2001.
 Cornichons, en récipients
 pour la mise en œuvre
@@ -1887,7 +1891,7 @@ brut
 20 98 réestérifiées ou élaïdinisées, même
 raffinées, mais non autrement préparées
 
-7
+8
 
 148.––
 
@@ -2200,7 +2204,7 @@ Indiquer dans la déclaration
 d’importation le nom du produit selon
 l’autorisation de la station fédérale de
 recherches en production animale et
-laitière8.
+laitière9.
 2309.
 Chloroforme (trichlorométhane),
 13 00 technique
@@ -2236,7 +2240,7 @@ support
 4104.
 4105.
 
-8
+9
 
 20
 
