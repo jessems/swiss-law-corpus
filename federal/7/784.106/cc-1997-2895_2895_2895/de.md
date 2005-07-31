@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895"
 title: "Verordnung vom 6. Oktober 1997 über Gebühren im Fernmeldebereich (GFV)"
 short: "GFV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2895_2895_2895-20040101-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2895_2895_2895-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 784.106
 
 (GFV)
-vom 6. Oktober 1997 (Stand am 22. Dezember 2003)
+vom 6. Oktober 1997 (Stand am 26. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 39 Absatz 4, 41 Absatz 1, 56 Absatz 4 und Artikel 62
@@ -43,7 +43,7 @@ Erhebung
 
 1 Das Bundesamt für Kommunikation (Bundesamt) erhebt wiederkehrende Konzes-
 
-sions- und Verwaltungsgebühren jährlich im voraus.
+sions- und Verwaltungsgebühren jährlich im Voraus.
 2 Sind für die Gebührenberechnung Angaben der Konzessionärin erforderlich, so
 
 können wiederkehrende Konzessions- und Verwaltungsgebühren jährlich im nachhinein erhoben werden. Die Konzessionärin hat die notwendigen Angaben bis spätestens 30 Tage nach Ablauf der Abrechnungsperiode dem Bundesamt zuzustellen.
@@ -512,24 +512,18 @@ Für das Digital European Cordless Telecommunications System (DECT) im Frequenzb
 pro Basisstation.
 Art. 15a23
 
-Drahtloser lokaler Teilnehmeranschluss
+Drahtloser Breitbandanschluss24
 
-1 Für einen Dienst des drahtlosen lokalen Teilnehmeranschlusses (Wireless Local
+1 Für einen Dienst des drahtlosen Breitbandanschlusses auf Exklusivfrequenzen wird
 
-Loop, WLL) auf Exklusivfrequenzen wird jährlich eine Konzessionsgebühr erhoben.
-Sie wird ermittelt, indem man den Frequenzgrundpreis von 0,036 Franken mit den
-Faktoren für den Frequenzbereich, die Bandbreite und den Raum multipliziert.
-2 Der Frequenzbereichsfaktor beträgt:
-
-a.
-
+jährlich eine Konzessionsgebühr erhoben. Sie wird ermittelt, indem der Frequenzgrundpreis von 0,018 Franken mit den Faktoren für den Frequenzbereich, die Bandbreite und den Raum multipliziert wird.25
 19
 20
 21
 22
 23
-
-im 3,5-GHz-Band: 0,5;
+24
+25
 
 Fassung gemäss Ziff. I der V vom 19. Dez. 2001, in Kraft seit 1. Febr. 2002
 (AS 2002 152).
@@ -539,12 +533,22 @@ Aufgehoben durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
 (AS 1999 381).
 Eingefügt durch Ziff. I der V vom 5. Mai 1999 (AS 1999 1695).
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3387).
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3387).
 
 7
 
 784.106
 
 Fernmeldeverkehr
+
+2 Der Frequenzbereichsfaktor beträgt:
+
+a.
+
+im 3,5-GHz-Band: 0,5;
 
 b.
 
@@ -554,12 +558,14 @@ c.
 
 in Bändern über 26 GHz: 0,2.
 
-3 Der Bandbreitenfaktor entspricht der zugeteilten Bandbreite, geteilt durch 25 kHz,
+3 Der Bandbreitenfaktor entspricht der zugeteilten Hochfrequenzbandbreite, geteilt
 
-aufgerundet auf die nächste ganze Zahl.
+durch 25 kHz, aufgerundet auf die nächste ganze Zahl.26
 4 Der Raumfaktor beträgt für nationale Konzessionen 42 000. Für regionale Konzes-
 
 sionen wird er durch das Produkt von Flächenfaktor und Attraktivitätsfaktor bestimmt:
+
+26
 
 8
 
@@ -601,8 +607,6 @@ Attraktivitätsfaktor
 4200– 4399
 4400– 4599
 4600– 4799
-4800– 4999
-5000 und grösser
 
 1,0
 1,1
@@ -629,12 +633,23 @@ Attraktivitätsfaktor
 58,5
 63,2
 68,1
-73,1
-80,0
+
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3387).
 
 784.106
 
 Gebühren im Fernmeldebereich
+
+Anzahl Einwohner/innen im Konzessionsgebiet pro km2
+
+Attraktivitätsfaktor
+
+4800–4999
+5000 und grösser
+
+73,1
+80,0
 
 4. Kapitel:
 Konzessionsgebühren für Frequenznutzungen ohne Anbieten
@@ -683,7 +698,7 @@ Fr.
 15.20
 
 5.40
-5.40. 24
+5.40. 27
 
 7.35
 7.60
@@ -741,12 +756,24 @@ mehr als 125 000fach
 13,4
 15,9
 18,8
-22,4.25
+22,4.28
 
 3 Für einen einzelnen Sender oder Empfänger beträgt die Konzessionsgebühr die
 
 Hälfte der Gebühren nach den Absätzen 1 und 2.
+
+27
+28
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4777).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
+
+9
+
+784.106
 Art. 17
+
+Fernmeldeverkehr
 
 Verkehrsarten
 
@@ -757,19 +784,7 @@ und Empfangen benutzt.
 2 Sie schuldet die Gebühren für den Duplex-Betrieb, wenn die Funkanlage für eine
 
 Funkverbindung verschiedene Frequenzen zum Senden und Empfangen benutzt.
-
-24
-25
-
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4777).
-Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
-
-9
-
-784.106
 Art. 18
-
-Fernmeldeverkehr
 
 Nah- und Fernbereich
 
@@ -793,13 +808,13 @@ ERP über 25 Watt
 2 Für eine Funkanlage mit einer ERP von 0,25 Watt oder weniger schuldet die Kon-
 
 zessionärin die Hälfte der Gebühren für den Nahbereich.
-Art. 18a26
+Art. 18a29
 
 Feste Satellitenverbindungen (FSS)
 
 Für feste Satellitenverbindungen, die nicht dem Angebot von Fernmeldediensten
 dienen, werden die Gebühren nach Artikel 11 berechnet.
-Art. 18b27
+Art. 18b30
 
 Richtfunkverbindungen (FS)
 
@@ -808,24 +823,33 @@ werden die Gebühren nach Artikel 12 berechnet.
 Art. 19
 
 Flug-, See- oder Rheinfunkanlagen sowie Funkortungsanlagen
-auf Binnenschiffen28
+auf Binnenschiffen31
 
 Die Konzessionsgebühr für eine Betriebsfunkkonzession für Frequenznutzungen mit
 beweglichen Flug-, See- oder Rheinfunkanlagen sowie für Funkortungsanlagen auf
 Binnenschiffen beträgt monatlich 4 Franken.
-Art. 2029
+Art. 2032
 
 Personenrufanlagen
 
 Die Konzessionsgebühr für eine Betriebsfunkkonzession für Frequenznutzungen mit
 Personenrufanlagen beträgt monatlich:
 
-26
-27
-28
 29
+30
+31
+32
 
 10
+
+Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
+Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
+Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1097).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
+
+Gebühren im Fernmeldebereich
+
+784.106
 
 a.
 
@@ -842,16 +866,7 @@ für einen Sender, der unabhängig von einem Anruf betrieben werden kann
 (Rückrufsender), und einen entsprechenden Empfänger (Rückrufempfänger):
 je 65 Rappen.
 
-Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
-Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
-Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1097).
-Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
-
-Gebühren im Fernmeldebereich
-
-784.106
-
-Art. 2130
+Art. 2133
 
 2. Abschnitt: Andere Frequenznutzungen
 Art. 22
@@ -887,22 +902,15 @@ Jedermannsfunk
 Die Konzessionsgebühr beträgt monatlich 1 Franken.
 
 3. Abschnitt: Gebührenbefreiung
-Art. 2631
+Art. 2634
 
 Behörden und private Körperschaften
 
 1 Behörden sowie öffentlichrechtliche Körperschaften und Anstalten des Bundes, der
 
 Kantone und der Gemeinden sind von den Konzessionsgebühren befreit, sofern sie
-das Frequenzspektrum nur für Aufgaben nutzen, die ausschliesslich ihnen zur Erfüllung übertragen wurden.
-2 Private
-
-Körperschaften sind von den Konzessionsgebühren befreit, soweit sie
-öffentliche Interessen im Auftrag von Bund, Kantonen oder Gemeinden wahrnehmen und das Frequenzspektrum nur für Aufgaben nutzen, die ausschliesslich ihnen
-zur Erfüllung übertragen wurden.
-
-30
-31
+33
+34
 
 Aufgehoben durch Ziff. I der V vom 5. April 2000 (AS 2000 1097).
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
@@ -910,9 +918,16 @@ Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
 11
 
 784.106
-Art. 27
 
 Fernmeldeverkehr
+
+das Frequenzspektrum nur für Aufgaben nutzen, die ausschliesslich ihnen zur Erfüllung übertragen wurden.
+2 Private
+
+Körperschaften sind von den Konzessionsgebühren befreit, soweit sie
+öffentliche Interessen im Auftrag von Bund, Kantonen oder Gemeinden wahrnehmen und das Frequenzspektrum nur für Aufgaben nutzen, die ausschliesslich ihnen
+zur Erfüllung übertragen wurden.
+Art. 27
 
 Unternehmen des öffentlichen Verkehrs
 
@@ -921,9 +936,9 @@ Unternehmen des öffentlichen Verkehrs
 freit.
 2 Als Unternehmen des öffentlichen Verkehrs gelten Transportunternehmen, die dem
 
-Bundesgesetz vom 18. Juni 199332 über die Personenbeförderung und die Zulassung
+Bundesgesetz vom 18. Juni 199335 über die Personenbeförderung und die Zulassung
 als Strassentransportunternehmung unterstehen und mit einer eidgenössischen Konzession oder kantonalen Bewilligung Personen befördern sowie die Luftfahrtunternehmen, die über eine Betriebsbewilligung nach Artikel 27 des Luftfahrtgesetzes
-vom 21. Dezember 194833 verfügen.34
+vom 21. Dezember 194836 verfügen.37
 Art. 28
 
 Diplomatische Vertretungen
@@ -946,9 +961,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-32
-33
-34
+35
+36
+37
 
 12
 

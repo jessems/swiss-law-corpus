@@ -5,23 +5,27 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895"
 title: "Ordonnance du 6 octobre 1997 sur les redevances dans le domaine des télécommunications (ORDT)"
 short: "ORDT"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2895_2895_2895-20040101-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2895_2895_2895-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 784.106
 Ordonnance
-sur les redevances dans le domaine des télécommunications
+sur les redevances
+dans le domaine des télécommunications
 (ORDT)
-du 6 octobre 1997 (Etat le 22 décembre 2003)
+du 6 octobre 1997 (Etat le 26 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 39, al. 4, 41, al. 1, 56, al. 4, et 62 de la loi du 30 avril 1997
 sur les télécommunications1,
 arrête:
 
-Chapitre premier: Objet
+Chapitre 1
+
+Objet
+
 Art. 1
 1 La présente ordonnance règle la perception des redevances de concession et des
 
@@ -33,7 +37,10 @@ et de l’ordonnance du 31 octobre 2001 sur les services de télécommunication2
 
 nement, des transports, de l’énergie et de la communication (département).
 
-Chapitre 2: Perception des redevances
+Chapitre 2
+
+Perception des redevances
+
 Art. 2
 
 Perception
@@ -41,12 +48,6 @@ Perception
 1 L’Office fédéral de la communication (office) perçoit les émoluments et les rede-
 
 vances de concession périodiques à l’avance et sur une base annuelle.
-2 Lorsque les redevances de concession et les émoluments sont calculés sur la base
-
-des indications fournies par le concessionnaire, ils peuvent être perçus annuellement
-et rétroactivement. Le concessionnaire fournit les indications requises à l’office dans
-les 30 jours qui suivent l’expiration de la période de perception des redevances.
-3 Le délai de paiement est de 30 jours après réception de la facture.
 
 RO 1997 2895
 1
@@ -59,9 +60,17 @@ Nouvelle teneur selon l’art. 84 de l’O du 31 oct. 2001 sur les services de t
 1
 
 784.106
-Art. 3
 
 Télécommunications
+
+2 Lorsque les redevances de concession et les émoluments sont calculés sur la base
+
+des indications fournies par le concessionnaire, ils peuvent être perçus annuellement
+et rétroactivement. Le concessionnaire fournit les indications requises à l’office dans
+les 30 jours qui suivent l’expiration de la période de perception des redevances.
+3 Le délai de paiement est de 30 jours après réception de la facture.
+
+Art. 3
 
 Indications non fournies par le concessionnaire
 
@@ -91,7 +100,7 @@ quinzaine, elle est due dès le début du mois suivant;
 
 c.
 
-4
+...4
 
 2 La redevance mensuelle relative à une concession valable pendant moins d’un
 
@@ -118,13 +127,6 @@ Modification
 Lorsque la modification d’une concession a des effets sur les redevances,
 l’assujettissement aux nouvelles redevances prend effet le premier jour du mois qui
 suit la modification.
-Art. 6
-
-Recouvrement et restitution
-
-Lorsque l’office néglige de facturer une redevance, la facture indûment ou commet
-une erreur de calcul, il procède au remboursement ou au recouvrement de la somme
-due.
 
 4
 5
@@ -140,6 +142,13 @@ Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1097).
 
 Redevances
 
+Art. 6
+
+Recouvrement et restitution
+
+Lorsque l’office néglige de facturer une redevance, la facture indûment ou commet
+une erreur de calcul, il procède au remboursement ou au recouvrement de la somme
+due.
 Art. 7
 
 Prescription
@@ -156,7 +165,7 @@ Emoluments de la Commission de la communication
 vrir ses frais ainsi que les activités correspondantes de l’office.
 2 L’office encaisse les émoluments.
 
-Chapitre 3:
+Chapitre 3
 Redevances de concession pour les services de télécommunication
 utilisant le spectre des fréquences
 Art. 97
@@ -184,17 +193,6 @@ vance de concession annuelle s’élève à 312 francs par largeur de bande haut
 2 Lorsque la largeur de bande haute fréquence assignée est un multiple de 25 kHz, la
 
 redevance de concession indiquée à l’al. 1 est multipliée par le même facteur.
-Art. 10
-
-Services de radiomessagerie
-
-1 Pour un service national, la redevance de concession annuelle s’élève à 5000 francs
-
-par canal attribué qui opère dans une largeur de bande haute fréquence inférieure ou
-égale à 25 kHz.
-2 Pour un service régional, elle s’élève à 1000 francs par région et par canal attribué
-
-opérant dans une largeur de bande haute fréquence inférieure ou égale à 25 kHz.
 
 7
 8
@@ -205,9 +203,19 @@ Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 4777).
 3
 
 784.106
+Art. 10
 
 Télécommunications
 
+Services de radiomessagerie
+
+1 Pour un service national, la redevance de concession annuelle s’élève à 5000 francs
+
+par canal attribué qui opère dans une largeur de bande haute fréquence inférieure ou
+égale à 25 kHz.
+2 Pour un service régional, elle s’élève à 1000 francs par région et par canal attribué
+
+opérant dans une largeur de bande haute fréquence inférieure ou égale à 25 kHz.
 3 Lorsqu’un canal opère dans une largeur de bande haute fréquence qui est un multi-
 
 ple de 25 kHz, les redevances de concession indiquées aux al. 1 et 2 sont multipliées
@@ -281,13 +289,13 @@ Cœfficient de classe de fréquences
 2 Pour un service mobile par satellite, le taux unitaire annuel s’élève à 15 francs.12
 3 Cœfficients utilisés pour le calcul de la redevance de concession:
 
-a.13 Cœfficient de largeur de bande:
-Lorsque la largeur de bande haute fréquence assignée est un multiple de
+a.13 cœfficient de largeur de bande:
+lorsque la largeur de bande haute fréquence assignée est un multiple de
 25 kHz, le cœfficient de largeur de bande correspond à ce multiple.
 b.
 
-Coefficient de gamme de fréquences:
-Le coefficient de bande de fréquences à introduire dans la formule de l’al. 1
+coefficient de gamme de fréquences:
+le coefficient de bande de fréquences à introduire dans la formule de l’al. 1
 est établi d’après le tableau ci-dessous selon la bande de fréquences utilisée
 par le réseau de satellites:
 Gamme de fréquences
@@ -312,8 +320,8 @@ c.
 
 d.
 
-Coefficient de classe de fréquences:
-Le coefficient de classe de fréquences à introduire dans la formule de l’al. 1
+coefficient de classe de fréquences:
+le coefficient de classe de fréquences à introduire dans la formule de l’al. 1
 est établi sur la base du tableau ci-dessous selon la classe de fréquences du
 réseau de satellites:
 Classe de fréquences
@@ -366,8 +374,8 @@ fréquence de 1 kHz au maximum.
 2 Pour les services qui travaillent avec un canal dont la largeur de bande haute fré-
 
 quence est supérieure à 1 kHz, ou qui travaillent avec plusieurs canaux dont la
-somme est supérieure à 1 kHz, la redevance prévue au 1er alinéa est multipliée par
-un coefficient de la façon suivante:
+somme est supérieure à 1 kHz, la redevance prévue à l’al. 1 est multipliée par un
+coefficient de la façon suivante:
 Multiple de la largeur de bande haute
 fréquence ordinaire
 
@@ -523,12 +531,13 @@ Art. 15a22
 
 Télécommunications
 
-Boucle locale sans fil
+Raccordement sans fil à large bande23
 
-1 Pour un service de boucle locale sans fil (Wireless Local Loop, WLL) sur des fré-
+1 Pour un service de raccordement sans fil à large bande sur des fréquences exclusi-
 
-quences exclusives, une redevance de concession est perçue annuellement, déterminée de la manière suivante: le prix de base pour les fréquences, de 0,036 francs, est
-multiplié par les coefficients de gamme de fréquences, de largeur de bande et de territoire.
+ves, une redevance de concession est perçue annuellement. Elle est calculée de la
+manière suivante: le prix de base pour les fréquences, de 0,018 franc, est multiplié
+par les coefficients de gamme de fréquences, de largeur de bande et de territoire.24
 2 Le coefficient de gamme de fréquences est le suivant:
 
 a.
@@ -543,15 +552,18 @@ c.
 
 sur les bandes de plus de 26 GHz: 0,2.
 
-3 Le coefficient de largeur de bande correspond à la largeur de bande attribuée, divi-
+3 Le coefficient de largeur de bande correspond à la largeur de bande à haute fré-
 
-sée par 25 kHz, arrondie au nombre entier supérieur.
+quence radio attribuée, divisée par 25 kHz, arrondie au nombre entier supérieur.25
 4 Le coefficient de territoire pour les concessions nationales est 42 000. Pour les
 
 concessions régionales, il correspond au produit du coefficient de superficie et du
 coefficient d’attraction:
 
 22
+23
+24
+25
 
 8
 
@@ -583,10 +595,6 @@ Coefficient d’attraction
 2200
 2400
 2600
-2800
-3000
-3200
-3400
 
 1,0
 1,1
@@ -603,15 +611,7 @@ Coefficient d’attraction
 20,1
 23,2
 26,4
-29,9
-33,4
-37,2
-41,1
 
-–
-–
-–
-–
 –
 –
 –
@@ -643,12 +643,14 @@ Coefficient d’attraction
 2399
 2599
 2799
-2999
-3199
-3399
-3599
 
 Introduit par le ch. I de l’O du 5 mai 1999 (RO 1999 1695).
+Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3387).
+Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3387).
+Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3387).
 
 784.106
 
@@ -658,6 +660,10 @@ Nombre d’habitants dans la zone de concession au km2
 
 Coefficient d’attraction
 
+2800
+3000
+3200
+3400
 3600
 3800
 4000
@@ -667,6 +673,10 @@ Coefficient d’attraction
 4800
 5000
 
+29,9
+33,4
+37,2
+41,1
 45,2
 49,5
 53,9
@@ -683,7 +693,15 @@ Coefficient d’attraction
 –
 –
 –
+–
+–
+–
+–
 
+2999
+3199
+3399
+3599
 3799
 3999
 4199
@@ -693,11 +711,12 @@ Coefficient d’attraction
 4999
 et plus
 
-Chapitre 4:
+Chapitre 4
 Redevances de concession pour l’utilisation du spectre des fréquences
 sans fourniture de services de télécommunication
-Section 1:
-Redevances des concessions de radiocommunication à usage professionnel
+Section 1
+Redevances des concessions de radiocommunication à usage
+professionnel
 Art. 16
 
 Redevances ordinaires
@@ -722,22 +741,19 @@ Trafic local
 Trafic local
 Fr.
 
-Trafic
-interurbain
+Trafic interurbain
 Fr.
 
 Trafic local
 
 Fr.
 
-Trafic
-interurbain
+Trafic interurbain
 Fr.
 
 Fr.
 
-Trafic
-interurbain
+Trafic interurbain
 Fr.
 
 9.55
@@ -756,47 +772,14 @@ Fr.
 2.70
 
 5.40
-5.40
-
-23
+5.40. 26
 
 2 Lorsqu’un émetteur-récepteur opère dans une largeur de bande haute fréquence qui
 
 est un multiple de la largeur de bande ordinaire, les redevances prévues à l’al. 1 sont
 multipliées par un coefficient, de la manière suivante:
-Multiple
 
-Coefficient
-
-Multiple
-
-Coefficient
-
-jusqu’à 2 fois
-jusqu’à 4 fois
-jusqu’à 8 fois
-jusqu’à 16 fois
-jusqu’à 32 fois
-
-1,2
-1,4
-1,7
-2,0
-2,4
-
-jusqu’à 1000 fois
-jusqu’à 2000 fois
-jusqu’à 4000 fois
-jusqu’à 8000 fois
-jusqu’à 16 000 fois
-
-5,6
-6,7
-8,0
-9,5
-11,2
-
-23
+26
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 4777).
 
@@ -814,25 +797,45 @@ Multiple
 
 Coefficient
 
+jusqu’à 2 fois
+jusqu’à 4 fois
+jusqu’à 8 fois
+jusqu’à 16 fois
+jusqu’à 32 fois
 jusqu’à 64 fois
 jusqu’à 125 fois
 jusqu’à 250 fois
 jusqu’à 500 fois
 
+1,2
+1,4
+1,7
+2,0
+2,4
 2,8
 3,3
 4,0
 4,7
 
+jusqu’à 1000 fois
+jusqu’à 2000 fois
+jusqu’à 4000 fois
+jusqu’à 8000 fois
+jusqu’à 16 000 fois
 jusqu’à 32 000 fois
 jusqu’à 64 000 fois
 jusqu’à 125 000 fois
 plus de 125 000 fois
 
+5,6
+6,7
+8,0
+9,5
+11,2
 13,4
 15,9
 18,8
-22,424
+22,4. 27
 
 3 Pour un émetteur ou un récepteur seul, la redevance de concession s’élève à la
 
@@ -851,7 +854,7 @@ Art. 18
 
 Trafic local et trafic interurbain
 
-1 Les redevances prévues à l’article 16 pour les trafics local et interurbain se diffé-
+1 Les redevances prévues à l’art. 16 pour les trafics local et interurbain se diffé-
 
 rencient en fonction de la puissance apparente rayonnée (PAR) de l’émetteur, de la
 manière suivante:
@@ -877,40 +880,38 @@ PAR de plus de 25 watts
 
 0,25 watt, le concessionnaire acquitte la moitié du montant des redevances dues pour
 le trafic local.
-Art. 18a25
+Art. 18a28
 
 Liaisons fixes par satellite (FSS)
 
 Pour une liaison fixe par satellite qui ne sert pas à fournir des services de télécommunication, la redevance est calculée selon l’art. 11.
-Art. 18b26
 
-Liaisons par faisceau hertzien (FS)
-
-Pour une liaison par faisceau hertzien qui ne sert pas à fournir des services de télécommunication, la redevance est calculée selon l’art. 12.
-
-24
-25
-26
+27
+28
 
 10
 
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
-Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
 Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
 
 784.106
 
 Redevances
 
+Art. 18b29
+
+Liaisons par faisceau hertzien (FS)
+
+Pour une liaison par faisceau hertzien qui ne sert pas à fournir des services de télécommunication, la redevance est calculée selon l’art. 12.
 Art. 19
 
 Installations aéronautiques, maritimes ou rhénanes et installations
-radiogoniométriques sur des bateaux de la navigation intérieure27
+radiogoniométriques sur des bateaux de la navigation intérieure30
 
 La redevance s’élève à 4 francs par mois pour les concessions de radiocommunication à usage professionnel autorisant l’utilisation des fréquences au moyen d’installations de radiocommunication mobiles aéronautiques, maritimes ou rhénanes ou au
 moyen d’installations de radiolocalisation à bord de bateaux servant à la navigation
 intérieure.
-Art. 2028
+Art. 2031
 
 Installations de recherche de personnes
 
@@ -931,9 +932,12 @@ c.
 
 65 centimes par émetteur et par récepteur pouvant être exploités indépendamment d’un appel (émetteur et récepteur de rappel).
 
-Art. 2129
+Art. 2132
 
-Section 2: Autres utilisations des fréquences
+Section 2
+
+Autres utilisations des fréquences
+
 Art. 22
 
 Radioamateurs
@@ -942,7 +946,23 @@ Radioamateurs
 2 Une redevance forfaitaire unique est perçue pour les concessions limitées à trois
 
 mois au plus.
+
+29
+30
+31
+32
+
+Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
+Nouvelle teneur du titre selon le ch. I de l’O du 5 avril 2000 (RO 2000 1097).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
+Abrogé par le ch. I de l’O du 5 avril 2000 (RO 2000 1097).
+
+11
+
+784.106
 Art. 23
+
+Télécommunications
 
 Essai de radiocommunication
 
@@ -955,21 +975,7 @@ les essais de radiocommunication, la redevance de concession s’élève à
 
 seule la redevance correspondante pour un service de télécommunication utilisant le
 spectre des fréquences est due.
-
-27
-28
-29
-
-Nouvelle teneur du titre selon le ch. I de l’O du 5 avril 2000 (RO 2000 1097).
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
-Abrogé par le ch. I de l’O du 5 avril 2000 (RO 2000 1097).
-
-11
-
-784.106
 Art. 24
-
-Télécommunications
 
 Concession pour des présentations
 
@@ -981,8 +987,11 @@ Radiocommunications à usage général
 Pour des radiocommunications à usage général, la redevance de concession s’élève à
 1 franc par mois.
 
-Section 3: Exonération
-Art. 2630
+Section 3
+
+Exonération
+
+Art. 2633
 
 Autorités et collectivités de droit privé
 
@@ -1004,20 +1013,14 @@ Entreprises de transports publics
 2 Sont considérées comme des entreprises de transports publics les entreprises qui
 
 relèvent de la loi du 18 juin 1993 sur le transport de voyageurs et les entreprises de
-transport par routes31 et qui, au bénéfice d’une autorisation cantonale ou fédérale,
+transport par routes34 et qui, au bénéfice d’une autorisation cantonale ou fédérale,
 transportent des personnes, ainsi que les entreprises de transport aérien qui sont au
-bénéfice d’une autorisation d’exploitation selon l’art. 27 de la loi fédérale du 21 décembre 1948 sur l’aviation32.33
-Art. 28
+bénéfice d’une autorisation d’exploitation selon l’art. 27 de la loi fédérale du 21 décembre 1948 sur l’aviation35.36
 
-Représentations diplomatiques
-
-Les représentations diplomatiques, les missions permanentes, les postes consulaires
-et les organisations intergouvernementales sont exonérés des redevances de concession.
-
-30
-31
-32
 33
+34
+35
+36
 
 12
 
@@ -1030,7 +1033,17 @@ Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
 
 Redevances
 
-Chapitre 5: Dispositions finales
+Art. 28
+
+Représentations diplomatiques
+
+Les représentations diplomatiques, les missions permanentes, les postes consulaires
+et les organisations intergouvernementales sont exonérés des redevances de concession.
+
+Chapitre 5
+
+Dispositions finales
+
 Art. 29
 
 Exécution
