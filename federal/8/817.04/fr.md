@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643"
 title: "Ordonnance du 1<sup>er</sup> mars 1995 sur les objets usuels (OUs)"
 short: "OUs"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1643_1643_1643-20040501-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1643_1643_1643-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les objets usuels
 817.04
 
 (OUs)
-du 1er mars 1995 (Etat le 2 mars 2004)
+du 1er mars 1995 (Etat le 12 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 37 et 38 de la loi du 9 octobre 1992 sur les denrées alimentaires1;
@@ -143,7 +143,7 @@ a.
 une mention indiquant l’usage auquel ils sont destinés (p. ex. la mention
 «convient pour aliments» ou un pictogramme approprié);
 
-Nouvelle teneur selon le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 669).
 
 817.04
@@ -276,7 +276,7 @@ les revêtements obtenus à partir de:
 que les cires microcristallines,
 2. mélanges de cires énumérées au chiffre 1 entre elles ou avec des matières plastiques.
 
-Nouvelle teneur selon le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 669).
 
 817.04
@@ -395,7 +395,7 @@ ustensiles de cuisson, de cuisson au four, emballages et récipients de stockage
 surface interne du couvercle sont examinés dans les mêmes conditions. La somme
 des deux taux de cession de plomb et/ou de cadmium ainsi obtenue est rapportée,
 selon le cas, à la surface (al. 1, let. a) ou au volume (al. 1, let. b et c) du seul récipient. Pour l’appréciation, il y a lieu de tenir compte de la valeur limite exprimée en
-mg/dm2 ou en mg/l, telle que fixée à l'al. 1 pour le récipient en question.10
+mg/dm2 ou en mg/l, telle que fixée à l’al. 1 pour le récipient en question.10
 
 8
 9
@@ -469,7 +469,7 @@ e.
 le cuivre et les alliages de cuivre.
 
 Actuellement «9e édition». Non publiée au RO; peut être obtenue auprès de l’OFCL,
-Diffusion des publications, 3003 Berne.
+Vente des publications fédérales, 3003 Berne.
 
 7
 
@@ -535,7 +535,7 @@ sommateur, les indications suivantes:14
 
 Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
 Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
-Nouvelle teneur selon le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 669).
 
 817.04
@@ -606,7 +606,7 @@ dents, cure-dents, fils dentaires, couverts, langes, etc.) ne doivent pas céder
 
 15
 
-Abrogé par le ch. I de l'O du 27 mars 2002 (RO 2002 669).
+Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 669).
 
 9
 
@@ -649,15 +649,11 @@ tapis, rideaux, voilages, etc.).
 
 2 Le DFI arrête par voie d’ordonnance (annexe 1) les exigences auxquelles doivent
 
-satisfaire les objets visés à l'al. 1, détermine les critères d’inflammabilité et de combustibilité et édicte des prescriptions sur les inscriptions devant figurer sur ces
+satisfaire les objets visés à l’al. 1, détermine les critères d’inflammabilité et de combustibilité et édicte des prescriptions sur les inscriptions devant figurer sur ces
 objets.
-Art. 26a18
+3 Pour le traitement des produits textiles visés à l’al. 1, let. a, on ne doit pas utiliser
 
-Colorants azoïques
-
-Les objets usuels visés à l’annexe 3, liste A, ne doivent pas contenir de colorants
-azoïques pouvant libérer, par réduction d’un ou de plusieurs groupements azoïques,
-les amines aromatiques énumérées à l’annexe 3, liste B, en concentrations supérieures à 30 mg par kilogramme d’article fini (valeur limite).
+les substances suivantes:
 
 16
 17
@@ -665,18 +661,43 @@ les amines aromatiques énumérées à l’annexe 3, liste B, en concentrations 
 
 10
 
+a.
+
+l’arsenic et ses composés;
+
+b.
+
+le plomb et ses composés;
+
+c.
+
+la paraphénylène-diamine;
+
+d.
+
+l’acide picrique. 18
+
 Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 669).
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 669).
+Introduit par le ch. II 16 de l'O du 18 mai 2005 sur l’abrogation et la modification du droit
+en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le 1er août 2005
+(RO 2005 2695).
 
 817.04
 
 Objets usuels
 
+Art. 26a19
+
+Colorants azoïques
+
+Les objets usuels visés à l’annexe 3, liste A, ne doivent pas contenir de colorants
+azoïques pouvant libérer, par réduction d’un ou de plusieurs groupements azoïques,
+les amines aromatiques énumérées à l’annexe 3, liste B, en concentrations supérieures à 30 mg par kilogramme d’article fini (valeur limite).
+
 Chapitre 5
-...19
+...20
 
 Objets usuels destinés aux enfants
 
@@ -687,7 +708,7 @@ Jouets
 1 Sont réputés jouets tous les objets usuels conçus ou manifestement destinés à être
 
 utilisés à des fins de jeux par des enfants d’un âge inférieur à 14 ans.
-2 ...20
+2 ...21
 3 Le DFI arrête par voie d’ordonnance (annexe 1):
 
 a.
@@ -698,7 +719,7 @@ b.
 
 les inscriptions devant figurer sur les jouets;
 
-c.21 la délimitation par rapport aux objets qui ne sont pas considérés comme des
+c.22 la délimitation par rapport aux objets qui ne sont pas considérés comme des
 objets.
 Art. 28
 
@@ -716,32 +737,28 @@ b.
 0,1 mg de substances N-nitrosifiables par kg des parties en élastomères ou
 en caoutchouc.
 
-2 La teneur en zinc des objets visés à l'al. 1 ne doit pas dépasser 0,5 % masse (valeur
+2 La teneur en zinc des objets visés à l’al. 1 ne doit pas dépasser 0,5 % masse (valeur
+
 limite).
 3 Les bouteilles-biberons pour nourrissons et enfants en bas âge doivent porter une
 
 inscription mettant en garde contre les lésions dentaires causées par l’absorption
 permanente (succion permanente) de boissons sucrées ou acidulées. L’inscription
-doit figurer dans les trois langues officielles.22
-4 Les sucettes de puériculture («lolettes»), les tétines de biberon, les anneaux de
-
-dentition, les jouets en matière plastique destinés à être mis à la bouche ou susceptibles de l’être ne doivent pas contenir plus de 0,1 % masse d’ester d’acide phtalique
-(valeur limite).23
-
+doit figurer dans les trois langues officielles.23
 19
 20
 21
 22
 23
 
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 669).
 Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 669).
 Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 669).
 Introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 669).
 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 669).
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 669). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
 
 11
 
@@ -749,7 +766,12 @@ Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 20
 
 Police des denrées alimentaires et de divers objets usuels
 
-Chapitre 624
+4 Les sucettes de puériculture («lolettes»), les tétines de biberon, les anneaux de
+
+dentition, les jouets en matière plastique destinés à être mis à la bouche ou susceptibles de l’être ne doivent pas contenir plus de 0,1 % masse d’ester d’acide phtalique
+(valeur limite).24
+
+Chapitre 625
 Couleurs pour la peinture, matériel de dessin et de peinture
 Art. 29
 
@@ -757,7 +779,7 @@ Champ d’application
 
 Les dispositions du présent chapitre s’appliquent au matériel de peinture et de dessin, tels que crayons graphite et crayons de couleur, stylos à fibre et stylos à bille,
 peinture à l’eau, craies à peindre (craie à la cire, à l’huile, au plâtre) et gommes à
-effacer.25 Elles ne s’appliquent pas aux encres, à l’encre de Chine, aux vernis correcteurs, aux colles et aux diluants.
+effacer.26 Elles ne s’appliquent pas aux encres, à l’encre de Chine, aux vernis correcteurs, aux colles et aux diluants.
 Art. 30
 
 Exigences particulières
@@ -765,7 +787,8 @@ Exigences particulières
 1 Pour la fabrication des objets visés à l’art. 29, on ne doit pas utiliser de substances
 
 (colorants, pigments, solvants, plastifiants, matières de charge ou agents de conservation) en quantité ou d’une manière pouvant présenter un danger pour la santé. La
-dose létale aiguë par voie orale (art. 4, al. 4, de l’O du 19 sept. 1983 sur les toxiques26) de la formule totale ne doit pas être inférieure à 2000 mg par kg.27
+dose létale aiguë par voie orale de la formule totale ne doit pas être inférieure à
+2000 mg par kg de poids corporel. 27
 2 L’addition d’un arôme d’un parfum n’est admise que pour masquer des odeurs
 
 gênantes. Il n’est pas permis d’utiliser à cette fin des arômes rappelant une denrée
@@ -781,20 +804,33 @@ Les revêtements des crayons graphite, crayons de couleur, stylos à fibre, styl
 bille, stylos à feutre, pinceaux et objets semblables doivent être résistants à la salive;
 au cours d’un test standard de migration, ils peuvent céder les quantités maximales
 suivantes de substances toxiques (valeurs limites):28
-
+–
 24
 25
 26
 27
+
 28
 
 12
 
-–
-
 antimoine
 
 60 mg/kg de revêtement
+
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 669). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
+Anciennement section 2 du chap. 5.
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 669).
+Nouvelle teneur selon le ch. II 16 de l'O du 18 mai 2005 sur l’abrogation et la
+modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur
+depuis le 1er août 2005 (RO 2005 2695).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
+
+817.04
+
+Objets usuels
 
 –
 
@@ -831,18 +867,6 @@ chrome
 mercure
 
 60 mg/kg de revêtement
-
-Anciennement section 2 du chap. 5.
-Nouvelle teneur selon le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 669).
-RS 813.01
-Nouvelle teneur selon le ch. I de l'O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
-(RO 2004 1111).
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
-
-817.04
-
-Objets usuels
 
 –
 
@@ -932,15 +956,11 @@ Mines, craies
 
 Les mines de crayons graphite, de crayons de couleur et de crayons plastiques, les
 craies, les encres de stylos à bille, les liquides pour stylos à fibre et autres objets
-semblables ne doivent pas céder plus de substances toxiques solubles que les quantités maximales indiquées à l’art. 32, rapportées au poids de l’échantillon non traité
-(le cas échéant, avant l’extraction de la graisse, de l’huile ou d’autres substances
-semblables).
-
 29
 30
 
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
-Nouvelle teneur selon le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 669).
 
 13
@@ -948,6 +968,10 @@ Nouvelle teneur selon le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er 
 817.04
 
 Police des denrées alimentaires et de divers objets usuels
+
+semblables ne doivent pas céder plus de substances toxiques solubles que les quantités maximales indiquées à l’art. 32, rapportées au poids de l’échantillon non traité
+(le cas échéant, avant l’extraction de la graisse, de l’huile ou d’autres substances
+semblables).
 
 Chapitre 731 Autres objets usuels
 Art. 34
@@ -991,15 +1015,19 @@ Attrapes
 
 ces en quantités telles qu’elles présentent un danger pour la santé. Est notamment
 interdit l’emploi de:
-
+a.
 31
 32
 
 14
 
-a.
-
 parties métalliques;
+Anciennement chap. 6.
+RS 742.401
+
+817.04
+
+Objets usuels
 
 b.
 
@@ -1009,13 +1037,6 @@ c.
 
 poudre de racine de l’ellébore vert (Helleborus viridis) et de l’ellébore noir
 (Helleborus niger);
-
-Anciennement chap. 6.
-RS 742.401
-
-817.04
-
-Objets usuels
 
 d.
 
@@ -1065,19 +1086,9 @@ Disposition transitoire
 
 formément aux anciennes dispositions jusqu’au 30 juin 1997. Ils peuvent être remis
 aux consommateurs jusqu’au 30 juin 1998.
-2 En dérogation de l'al. 1, les dispositions transitoires arrêtées par le DFI sont appli-
-
-cables aux teneurs maximales des objets usuels en micro-organismes (art. 2, al. 2),
+2 En dérogation de l’al. 1, les dispositions transitoires arrêtées par le DFI sont applicables aux teneurs maximales des objets usuels en micro-organismes (art. 2, al. 2),
 fixées par le DFI.
-3 Les autorisations de durée non limitée qui ont été délivrées selon l’ancien droit
 
-doivent être renouvelées jusqu’au 30 juin 1998. Passé ce délai, les autorisations non
-renouvelées seront considérées comme nulles.
-Art. 40
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juillet 1995.
 33
 34
 
@@ -1089,6 +1100,16 @@ Anciennement chap. 8.
 817.04
 
 Police des denrées alimentaires et de divers objets usuels
+
+3 Les autorisations de durée non limitée qui ont été délivrées selon l’ancien droit
+
+doivent être renouvelées jusqu’au 30 juin 1998. Passé ce délai, les autorisations non
+renouvelées seront considérées comme nulles.
+Art. 40
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er juillet 1995.
 
 Disposition finale de la modification du 19 décembre 199735
 Les objets usuels peuvent être remis aux consommateurs conformément au droit en
@@ -1272,8 +1293,10 @@ Produits pour les soins et le maquillage des ongles
 
 Produits pour soins intimes externes
 
-Nouvelle teneur selon le ch. II de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 669).
+Nouvelle teneur selon le ch. II de l’O du 27 mars 2002 (RO 2002 669). Mise à jour
+selon le ch. II 16 de l'O du 18 mai 2005 sur l’abrogation et la modification du droit
+en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le 1er août 2005
+(RO 2005 2695).
 
 Objets usuels
 
@@ -1292,10 +1315,6 @@ Produits permettant de blanchir la peau
 –
 
 Produits antirides
-
-–
-
-Produits répulsifs pour les insectes
 
 817.04
 
@@ -1448,7 +1467,7 @@ o-dianisidine
 
 612-137-00-9
 
-Nouvelle teneur selon le ch. II de l'O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+Nouvelle teneur selon le ch. II de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
 (RO 2004 1111).
 
 817.04
