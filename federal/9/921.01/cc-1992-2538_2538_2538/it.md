@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Ordinanza del 30 novembre 1992 sulle foreste (Ofo)"
 short: "OFo"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20050101-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle foreste
 921.01
 
 (OFo)
-del 30 novembre 1992 (Stato 20 luglio 2004)
+del 30 novembre 1992 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti l’articolo 49 della legge federale del 4 ottobre 19911 sulle foreste (LFo)
@@ -220,7 +220,8 @@ fici agricole di valore equivalente.
 
 a.
 
-i biotopi ai sensi dell’articolo 18 capoverso 1bis della legge federale del 1° luglio 19669 sulla protezione della natura e del paesaggio (LPN);
+i biotopi ai sensi dell’articolo 18 capoverso 1bis della legge federale del
+1° luglio 19669 sulla protezione della natura e del paesaggio (LPN);
 
 b.
 
@@ -245,7 +246,8 @@ gli oggetti d’importanza nazionale ai sensi dell’ordinanza del 10 agosto
 
 b.
 
-le zone palustri di particolare bellezza e d’importanza nazionale ai sensi dell’articolo 24sexies capoverso 5 della Costituzione federale11;
+le zone palustri di particolare bellezza e d’importanza nazionale ai sensi
+dell’articolo 24sexies capoverso 5 della Costituzione federale11;
 
 c.
 
@@ -636,189 +638,35 @@ della presente sezione.
 riale di riproduzione forestale le cui idoneità e provenienza non sono comprovate.
 
 Sezione 3: Impiego di Sostanze pericolose per l’ambiente
-Art. 25
+Art. 2517
+L’impiego eccezionale di sostanze pericolose per l’ambiente nelle foreste è retto
+dall’ordinanza del 18 maggio 200518 sulla riduzione dei rischi inerenti ai prodotti
+chimici.
 
-Autorizzazione
-(art. 18)
-
-1 L’autorità cantonale competente autorizza l’uso in foresta di sostanze pericolose
-
-per l’ambiente per quanto gli articoli 26 e 27 lo consentano.
-2 L’autorizzazione è limitata nel tempo e a determinate regioni. I servizi specializzati
-
-del Cantone sono sentiti prima del suo rilascio.
-3 Per l’impiego di prodotti fitosanitari contro i roditori nonché per lo spargimento e
-
-lo spruzzamento di sostanze, prodotti od oggetti dall’aria, è necessaria unicamente
-l’autorizzazione ai sensi dell’articolo 46 dell’ordinanza sulle sostanze del 9 giugno
-198617 (Osost).
 14
 15
 16
 17
 
+18
+
 RS 814.911
 Introdotto dall’art. 51 n. 3 dell’O del 28 feb. 2001 sulla protezione dei vegetali,
 in vigore dal 1° lug. 2001 (RS 916.20).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
-RS 814.013
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Nuovo testo giusta il n. II 21 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
+RS 814.81
 
 9
 
 921.01
-Art. 26
 
 Foreste
 
-Prodotti fitosanitari18
-(art. 18)
-
-1 Se i prodotti e gli oggetti che proteggono le piante e il loro materiale di moltiplica-
-
-zione da malattie, organismi nocivi eccetera e i regolatori per lo sviluppo delle piante
-secondo l’allegato 4.3 dell’ordinanza sulle sostanze del 9 giugno 198619 non possono
-essere sostituiti da misure meno gravose per l’ambiente, se ne autorizza l’impiego:20
-a.
-
-per il trattamento del legno in foresta, che può essere all’origine di danni alla
-foresta in seguito a catastrofi naturali nonché contro gli agenti nocivi medesimi, se indispensabile alla conservazione della foresta;
-
-b.
-
-per il trattamento, in luoghi idonei, del legno abbattuto che non può essere
-evacuato per tempo, se tali luoghi non si trovano nella zona di captazione
-(zona S1 delle zone di protezione delle acque sotterranee) o nella zona di
-protezione adiacente21 alle prese d’acqua sotterranee (zona S2 delle zone di
-protezione delle acque sotterranee);
-
-c.
-
-per i vivai forestali fuori delle zone S1 e S2 delle zone di protezione delle
-acque sotterranee;
-
-d.
-
-per l’eliminazione dei danni causati dalla selvaggina a ringiovanimenti spontanei, se indispensabile alla conservazione della foresta.
-
-2 L’impiego di diserbanti secondo l’allegato 4.3 Osost è vietato in foresta. È autoriz-
-
-zato però nei vivai forestali fuori delle zone S1 e S2 delle zone di protezione delle
-acque sotterranee.
-3 Non è rilasciata alcuna autorizzazione ai sensi dei capoversi 1 e 2 per l’uso di pro-
-
-dotti fitosanitari:22
-a.
-
-nelle zone classificate come riserve naturali in virtù del diritto federale o cantonale, se le relative prescrizioni o convenzioni non dispongono altrimenti;
-
-b.23 nelle praterie a carice e nelle paludi;
-c.24 nelle acque superficiali e in una striscia di tre metri di larghezza lungo le rive
-delle stesse;
-
-18
-19
-20
-21
-22
-23
-24
-25
-
-10
-
-d.
-
-nella zona S1 delle zone di protezione delle acque sotterranee;
-
-e.25
-
-nella zona di protezione delle acque sotterranee S2, se l’autorità preposta al
-rilascio dell’autorizzazione per i prodotti fitosanitari (art. 22 dell’ordinanza
-
-Nuovo testo giusta l’all. 2 n. 8 dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
-(RS 916.161).
-RS 814.013
-Nuovo testo giusta l’all. 2 n. 8 dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
-(RS 916.161).
-RU 1993 706
-Nuovo testo giusta l’all. 2 n. 8 dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
-(RS 916.161).
-Nuovo testo giusta il n. II dell’O del 15 giu. 2001, in vigore dal 1° ott. 2001
-(RU 2001 1758).
-Nuovo testo giusta il n. II dell’O del 15 giu. 2001, in vigore dal 1° ott. 2001
-(RU 2001 1758).
-Introdotta dal n. II dell’O del 15 giu. 2001, in vigore dal 1° ott. 2001 (RU 2001 1758).
-
-921.01
-
-O sulle foreste
-
-del 9 giugno 1986 sulle sostanze), che - in virtù della loro mobilità e biodegradabilità - possono raggiungere un punto di captazione dell’acqua potabile,
-non ha disposto un onere corrispondente.
-4 Le zone di protezione delle acque sotterranee S1 e S2 sono descritte nell’allegato 4
-
-cifre 122 e 123 dell’ordinanza del 28 ottobre 199826 sulla protezione delle acque.27
-Art. 27
-
-Fertilizzanti
-(art. 18)
-
-1 L’impiego di concimi28, secondo l’allegato 4.5 Osost, è vietato in foresta.
-2 È tuttavia autorizzato:
-
-a.
-
-l’uso di composto e di concimi minerali:
-1. nei vivai forestali;
-2. per la ricostituzione di foreste e imboschimenti, nonché per la semina;
-3. per sviluppare la vegetazione sugli argini delle strade forestali e per la
-stabilizzazione vegetale;
-4. su piccole superfici nell’ambito di esperimenti scientifici;
-
-b.
-
-lo spandimento di concime di fattoria, composto e concimi minerali non contenenti azoto sui pascoli alberati.
-
-3 Non è rilasciata alcuna autorizzazione per l’impiego di fertilizzanti ai sensi del
-
-capoverso 2:
-
-26
-27
-28
-29
-
-a.
-
-in zone classificate come riserve naturali in virtù del diritto federale o cantonale, se le relative prescrizioni o convenzioni non dispongono altrimenti;
-
-b.
-
-nelle praterie a carice e nelle paludi;
-
-c.29
-
-nelle acque superficiali e in una striscia di tre metri di larghezza lungo le rive
-delle stesse;
-
-d.
-
-nelle zone S1 e S2 delle zone di protezione delle acque sotterranee.
-
-RS 814.201
-Nuovo testo giusta il n. II dell’O del 15 giu. 2001, in vigore dal 1° ott. 2001
-(RU 2001 1758).
-Nuova espressione giusta il n. 6 dell’all. all’O del 10 gen. 2001 sui concimi, in vigore dal
-1° mar. 2001 (RS 916.171).
-Nuovo testo giusta il n. II dell’O del 15 giu. 2001, in vigore dal 1° ott. 2001
-(RU 2001 1758).
-
-11
-
-921.01
-
-Foreste
+Art. 26 e 2719
 
 Sezione 4: Prevenzione e riparazione dei danni alla foresta
 Art. 28
@@ -856,12 +704,18 @@ a.
 
 il riassetto e, se necessario l’esbosco di alberi danneggiati;
 
-b.
-
-lo scortecciamento o il trattamento del legno che presenta un particolare
+b.20 lo scortecciamento o il trattamento del legno che presenta un particolare
 rischio di propagazione di parassiti o malattie, eseguiti sul posto con prodotti
-fitosanitari ai sensi dell’articolo 26, qualora, in via d’eccezione, il legname
-non possa essere trasportato in posti appropriati;
+fitosanitari ai sensi dell’ordinanza del 18 maggio 200521 sui prodotti fitosanitari, qualora, in via d’eccezione, il legname non possa essere trasportato in
+posti appropriati;
+
+19
+
+20
+
+21
+
+10
 
 c.
 
@@ -871,6 +725,18 @@ d.
 
 lo sgombero di popolamenti giovani danneggiati.
 
+Abrogati dal n. II 21 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
+in relazione con l’entrata in vigore della legge sui prodotti chimici, con effetto dal
+1° ago. 2005 (RU 2005 2695).
+Nuovo testo giusta il n. II 21 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
+RS 916.161
+
+921.01
+
+O sulle foreste
+
 Art. 30
 
 Coordinazione, informazione e consulenza
@@ -879,33 +745,19 @@ Coordinazione, informazione e consulenza
 1 L’Ufficio federale coordina i provvedimenti dei Cantoni per la prevenzione e la
 
 riparazione dei danni alla foresta nei boschi di protezione e in caso di catastrofi
-forestali.30
+forestali.22
 2 L’Istituto federale di ricerca per la foresta, la neve e il paesaggio (FNP) adempie i
 
 seguenti compiti:
-
-30
-31
-
-12
-
 a.
 
 organizza, insieme con i servizi forestali cantonali, il rilevamento di dati
-importanti ai fini della protezione della foresta31;
+importanti ai fini della protezione della foresta23;
 
 b.
 
 informa sulla comparsa di organismi o di altri fattori che possono nuocere
 alla foresta;
-
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
-(RU 2004 3447).
-RU 1993 706
-
-921.01
-
-O sulle foreste
 
 c.
 
@@ -913,7 +765,7 @@ presta consulenza ai servizi forestali cantonali in materia di protezione della
 foresta.
 
 3 L’FNP collabora con il servizio fitosanitario federale.
-4 Valgono inoltre le disposizioni dell’ordinanza del 28 febbraio 200132 sulla protezione dei vegetali.33
+4 Valgono inoltre le disposizioni dell’ordinanza del 28 febbraio 200124 sulla protezione dei vegetali.25
 
 Sezione 5: Danni causati dalla selvaggina
 (art. 27 cpv. 2)
@@ -928,6 +780,24 @@ vitali (cura dei biotopi), la protezione della selvaggina da molestie, l’abbat
 capi di selvaggina dannosi, nonché il controllo dell’efficacia dei provvedimenti
 assunti.
 3 Il piano di prevenzione costituisce parte integrante della pianificazione forestale.
+
+22
+23
+24
+25
+
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
+(RU 2004 3447).
+RU 1993 706
+RS 916.20
+Nuovo testo giusta l’art. 51 n. 3 dell’O del 28 feb. 2001 sulla protezione dei vegetali,
+in vigore dal 1° lug. 2001 (RS 916.20).
+
+11
+
+921.01
+
+Foreste
 
 Capitolo 5: Formazione professionale
 Sezione 1: Formazione di base e perfezionamento
@@ -944,21 +814,7 @@ alla formazione di base, coronati da diploma (perfezionamento).
 2 L’Ufficio federale, in collaborazione con i Politecnici federali, i Cantoni e le orga-
 
 nizzazioni, istituzioni e associazioni professionali forestali, provvede al mantenimento delle conoscenze ed attitudini acquisite durante gli studi, come pure all’introduzione d’innovamenti teorici e pratici (perfezionamento professionale).
-
-32
-33
-
-RS 916.20
-Nuovo testo giusta l’art. 51 n. 3 dell’O del 28 feb. 2001 sulla protezione dei vegetali,
-in vigore dal 1° lug. 2001 (RS 916.20).
-
-13
-
-921.01
-
-Foreste
-
-Art. 3334
+Art. 3326
 
 Personale forestale
 (art. 29 cpv. 4 e 51 cpv. 2)
@@ -976,7 +832,7 @@ la formazione professionale continua del personale forestale in collaborazione c
 2 Prima dell’emanazione o dell’approvazione di prescrizioni sulla formazione dei
 
 forestali ai sensi degli articoli 19 capoverso 1, 28 capoverso 2 e 29 capoverso 3 della
-legge del 13 dicembre 200235 sulla formazione professionale è consultato l’Ufficio
+legge del 13 dicembre 200227 sulla formazione professionale è consultato l’Ufficio
 federale.
 Art. 34
 
@@ -1000,28 +856,10 @@ tale ambito. Il Dipartimento emana il regolamento della commissione.
 2 L’Ufficio federale gestisce un servizio centrale di coordinazione e documentazione
 
 per la formazione forestale.
+26
+27
 
-Sezione 2:
-Eleggibilità a funzioni superiori nel servizio forestale pubblico
-Art. 36
-
-Condizioni
-(art. 29 cpv. 3 e 51 cpv. 2)
-
-Può essere nominato a capo di un Ufficio di circondario forestale o a un’altra funzione superiore del servizio forestale della Confederazione o di un Cantone chi comprova di aver compiuto con successo:
-
-34
-35
-
-14
-
-a.
-
-gli studi di ingegnere forestale presso i politecnici federali o presso un istituto universitario estero riconosciuto dal Dipartimento;
-
-b.
-
-una pratica forestale.
+12
 
 Nuovo testo giusta il n. II 2 dell’all. all’O del 19 nov. 2003 sulla formazione
 professionale, in vigore dal 1° gen. 2004 (RS 412.101).
@@ -1030,6 +868,24 @@ RS 412.10
 921.01
 
 O sulle foreste
+
+Sezione 2:
+Eleggibilità a funzioni superiori nel servizio forestale pubblico
+Art. 36
+
+Condizioni
+(art. 29 cpv. 3 e 51 cpv. 2)
+
+Può essere nominato a capo di un Ufficio di circondario forestale o a un’altra
+funzione superiore del servizio forestale della Confederazione o di un Cantone chi
+comprova di aver compiuto con successo:
+a.
+
+gli studi di ingegnere forestale presso i politecnici federali o presso un istituto universitario estero riconosciuto dal Dipartimento;
+
+b.
+
+una pratica forestale.
 
 Art. 37
 
@@ -1081,6 +937,12 @@ b.
 
 allestimento di materiale didattico destinato al personale forestale;
 
+13
+
+921.01
+
+Foreste
+
 c.
 
 associazioni d’importanza nazionale;
@@ -1109,16 +971,9 @@ la manutenzione successiva sia garantita.
 2 Le indennità sono versate solo se il provvedimento è stato disposto dal Cantone e
 
 l’Ufficio federale ha approvato provvisoriamente una partecipazione della Confederazione.
-
-15
-
-921.01
-
-Foreste
-
 3 L’Ufficio federale emana direttive in merito ai requisiti tecnici, economici ed eco-
 
-logici che progetti e provvedimenti devono adempiere.36
+logici che progetti e provvedimenti devono adempiere.28
 Art. 40
 
 Calcolo dei sussidi
@@ -1160,7 +1015,19 @@ aiuti finanziari e indennità.
 verso 1 lettera a, 19 e 29 comprendono:
 a.
 
+28
+
+14
+
 i costi diretti;
+
+Nuovo testo giusta il n. I 27 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
+competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
+(RU 1996 2243).
+
+921.01
+
+O sulle foreste
 
 b.
 
@@ -1180,20 +1047,8 @@ dell’articolo 17 capoverso 1 sono indennizzati sulla base della tabella 1 dell
 L’indennità è assegnata se:
 a.
 
-36
-
-16
-
 da un catasto dei pericoli, da una carta dei pericoli o da una zona di pericolo
 risulta che in un determinato territorio la vita umana o beni materiali considerevoli sono minacciati;
-
-Nuovo testo giusta il n. I 27 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
-competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
-(RU 1996 2243).
-
-921.01
-
-O sulle foreste
 
 b.
 
@@ -1234,6 +1089,13 @@ secondo la tabella 1 dell’allegato.
 
 delle stazioni di misurazione e dei sistemi d’informazione siano messi a disposizione
 dell’Ufficio federale, se quest’ultimo lo chiede.
+
+15
+
+921.01
+
+Foreste
+
 Art. 44
 
 Prevenzione dei danni alla foresta
@@ -1243,22 +1105,11 @@ Prevenzione dei danni alla foresta
 
 provvedimenti per la prevenzione di danni straordinari alle foreste secondo
 l’articolo 28 lettere a–c, finalizzati alla conservazione dei boschi di protezione, sono
-indennizzati secondo la tabella 2 dell’allegato.37
+indennizzati secondo la tabella 2 dell’allegato.29
 
 2 L’indennità per l’istallazione di impianti tecnici permanenti di prevenzione d’incendi è assegnata se è stato presentato un progetto approvato dal Cantone, corredato
 di preventivo e di garanzia di finanziamento.
 3 I sussidi federali sono versati al Cantone sulla base dei costi attestati annualmente.
-
-37
-
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
-(RU 2004 3447).
-
-17
-
-921.01
-
-Foreste
 
 Art. 45
 
@@ -1268,11 +1119,11 @@ Riparazione dei danni alla foresta, utilizzazioni forzate
 1 La riparazione dei danni verificatisi su vaste superfici forestali secondo l’artico-
 
 lo 29 e le conseguenti utilizzazioni forzate finalizzate alla conservazione dei boschi
-di protezione sono indennizzate secondo la tabella 2 dell’allegato.38
+di protezione sono indennizzate secondo la tabella 2 dell’allegato.30
 2 L’indennità è calcolata sulla base dei costi complessivi (art. 41 cpv. 2). Il valore di
 
 mercato del legno dev’essere dedotto dai costi complessivi.
-Art. 4639
+Art. 4631
 
 Elaborazione delle basi per la pianificazione forestale
 (art. 38 cpv. 2 lett. a)
@@ -1289,40 +1140,20 @@ Provvedimenti selvicolturali
 
 diradamento e ringiovanimento di popolamenti ai sensi degli articoli 17 capoverso 1
 lettera a e 19 se:
-a.40 i provvedimenti sono raggruppati e definiti per una durata di cinque anni,
+a.32 i provvedimenti sono raggruppati e definiti per una durata di cinque anni,
 corredati di preventivo e di garanzia di finanziamento;
 b.
+
+29
+30
+31
+32
+
+16
 
 il valore di mercato del legno e le prestazioni di terzi non coprono i costi
 complessivi dei provvedimenti (art. 41 cpv. 2).
 
-2 L’aiuto
-
-finanziario per provvedimenti selvicolturali limitati nel tempo secondo
-l’articolo 19 capoversi 2 e 3 è accordato secondo la tabella 2 dell’allegato a condizione che:
-a.
-
-il beneficiario si sia impegnato a partecipare a misure d’autosostegno
-dell’economia forestale e del legno;
-
-b.
-
-i provvedimenti secondo l’articolo 19 capoverso 3 finalizzati alla protezione
-della diversità biologica richiedano spese particolari.41
-
-3 È accordata un’indennità, secondo la tabella 1 dell’allegato:
-
-a.42 per provvedimenti di cure minime secondo l’articolo 19 capoverso 4, necessari per conservare e promuovere la stabilità dei boschi di protezione;
-38
-39
-40
-41
-42
-
-18
-
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
-(RU 2004 3447).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 3447).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
@@ -1336,6 +1167,23 @@ Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 200
 
 O sulle foreste
 
+2 L’aiuto
+
+finanziario per provvedimenti selvicolturali limitati nel tempo secondo
+l’articolo 19 capoversi 2 e 3 è accordato secondo la tabella 2 dell’allegato a condizione che:
+a.
+
+il beneficiario si sia impegnato a partecipare a misure d’autosostegno
+dell’economia forestale e del legno;
+
+b.
+
+i provvedimenti secondo l’articolo 19 capoverso 3 finalizzati alla protezione
+della diversità biologica richiedano spese particolari.33
+
+3 È accordata un’indennità, secondo la tabella 1 dell’allegato:
+
+a.34 per provvedimenti di cure minime secondo l’articolo 19 capoverso 4, necessari per conservare e promuovere la stabilità dei boschi di protezione;
 b.
 
 per provvedimenti selvicolturali ai sensi degli articoli 17 capoverso 1 lettera a e 19 capoversi 2 e 3, necessari per conservare la foresta con particolare
@@ -1346,13 +1194,13 @@ funzione protettrice (art. 42 cpv. 2).
 Art. 48
 
 Strutture di raccordo, miglioramento delle condizioni di gestione
-(art. 38 cpv. 2 lett. d, dbis e e)43
+(art. 38 cpv. 2 lett. d, dbis e e)35
 
 1 Un aiuto finanziario è accordato secondo la tabella 2 dell’allegato per i seguenti
 provvedimenti:
 
-a.44 la costruzione di strutture di raccordo fisse e di deposito del legname necessarie all’economia forestale per le foreste con particolare funzione protettrice;
-abis.45 l’acquisto di strutture di raccordo mobili, l’adeguamento di strutture di raccordo a metodi moderni di raccolta del legno nonché il ripristino di tali strutture;
+a.36 la costruzione di strutture di raccordo fisse e di deposito del legname necessarie all’economia forestale per le foreste con particolare funzione protettrice;
+abis.37 l’acquisto di strutture di raccordo mobili, l’adeguamento di strutture di raccordo a metodi moderni di raccolta del legno nonché il ripristino di tali strutture;
 b.
 
 costruzione di sedi logistiche forestali;
@@ -1372,6 +1220,28 @@ la regolazione del percorso del bestiame.
 finanziario è subordinato all’impegno del beneficiario di partecipare a
 misure d’autosostegno dell’economia forestale e del legno.
 
+33
+34
+35
+36
+37
+
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
+(RU 2004 3447).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
+(RU 2004 3447).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
+(RU 2004 3447).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
+(RU 2004 3447).
+Introdotta dal n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3447).
+
+17
+
+921.01
+
+Foreste
+
 3 L’aiuto finanziario è assegnato se è stato presentato un progetto approvato dal
 
 Cantone, corredato di preventivo e di garanzia di finanziamento.
@@ -1386,23 +1256,7 @@ menti di protezione e di manutenzione delle riserve forestali, la cui esistenza 
 2 Per i provvedimenti selvicolturali valgono le disposizioni dell’articolo 47 capo-
 
 verso 2.
-
-43
-44
-45
-
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
-(RU 2004 3447).
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
-(RU 2004 3447).
-Introdotta dal n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3447).
-
-19
-
-921.01
 Art. 50
-
-Foreste
 
 Produzione di materiale di riproduzione forestale
 (art. 38 cpv. 2 lett. c)
@@ -1441,32 +1295,29 @@ Promovimento della formazione professionale
 
 zione e l’indennizzo degli insegnanti responsabili della pratica forestale ai sensi
 dell’articolo 37 nonché per i corsi collaterali.
-2 ...46
+2 ...38
 3 A titolo di compensazione per i costi professionali della formazione pratica in loco
 
 del personale forestale, la Confederazione versa un aiuto finanziario sottoforma di un
-forfait del 10 per cento dei costi di formazione delle scuole forestali e dei corsi.47
+forfait del 10 per cento dei costi di formazione delle scuole forestali e dei corsi.39
+
+38
+
+18
+
+Abrogato dal n. II 2 dell’all. all’O del 19 nov. 2003 sulla formazione professionale,
+con effetto dal 1° gen. 2004 (RS 412.101).
+
+921.01
+
+O sulle foreste
+
 4 La Confederazione accorda un aiuto finanziario sino ad un massimo del 50 per
 
 cento dei costi riconosciuti per l’allestimento di materiale didattico destinato al personale forestale.
 5 La Confederazione accorda un aiuto finanziario secondo la tabella 2 dell’allegato
 
 per i corsi, il materiale di corso e l’impiego di unità mobili per la formazione di operai forestali.
-
-46
-47
-
-20
-
-Abrogato dal n. II 2 dell’all. all’O del 19 nov. 2003 sulla formazione professionale,
-con effetto dal 1° gen. 2004 (RS 412.101).
-Nuovo testo giusta il n. II 2 dell’all. all’O del 19 nov. 2003 sulla formazione
-professionale, in vigore dal 1° gen. 2004 (RS 412.101).
-
-921.01
-
-O sulle foreste
-
 Art. 52
 
 Ricerca e sviluppo
@@ -1513,13 +1364,18 @@ finanziari o di indennità con la partecipazione del Cantone.
 riduce la propria quota proporzionalmente.
 5 I sussidi federali inferiori al 10 per cento dei costi riconosciuti non sono versati.
 
-21
+39
+
+Nuovo testo giusta il n. II 2 dell’all. all’O del 19 nov. 2003 sulla formazione
+professionale, in vigore dal 1° gen. 2004 (RS 412.101).
+
+19
 
 921.01
 
 Foreste
 
-Art. 5548
+Art. 5540
 
 Competenza per la concessione di sussidi
 
@@ -1564,7 +1420,7 @@ scopo
 
 dempienza dei compiti, nonché quelle della sottrazione allo scopo dell’importo da
 parte del beneficiario, sono regolate dalle disposizioni della legge sui sussidi del
-5 ottobre 199049 (LSu).
+5 ottobre 199041 (LSu).
 2 Se provvedimenti per i quali sono accordate indennità non sono eseguiti o sono
 
 eseguiti in modo insufficiente, l’Ufficio federale può esigerne la corretta esecuzione
@@ -1575,11 +1431,11 @@ cambiamento di scopo o il suo annullamento.
 4 La restituzione delle indennità è regolata dalle disposizioni applicabili agli aiuti
 finanziari.
 
-48
+40
 
-49
+41
 
-22
+20
 
 Nuovo testo giusta il n. I 27 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
 competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
@@ -1600,7 +1456,7 @@ sensi degli articoli 43, 46 e 49, nonché del fabbisogno finanziario presunto.
 2 Dopo aver sentito i Cantoni, l’Ufficio federale stabilisce le modalità di ripartizione
 
 dei mezzi finanziari tra i Cantoni. Tiene conto segnatamente della superficie, delle
-condizioni stazionali50 e dell’importanza della foresta, delle catastrofi naturali di
+condizioni stazionali42 e dell’importanza della foresta, delle catastrofi naturali di
 importanza regionale e soprarregionale verificatesi, dei documenti di base in materia
 di pianificazione del territorio e della capacità finanziaria dei Cantoni.
 3 L’Ufficio federale assegna ogni anno ai Cantoni, mediante decisione formale, i
@@ -1636,13 +1492,15 @@ la situazione finanziaria del richiedente lo esige.
 zioni ricevute da terzi.
 4 I crediti d’investimento non devono essere cumulati con crediti secondo la legge
 
-federale del 23 marzo 196251 sui crediti agricoli d’investimento e gli aiuti per la conduzione aziendale agricola o secondo la legge federale del 28 giugno 197452 sull’aiuto agli investimenti nelle regioni montane.
+federale del 23 marzo 196243 sui crediti agricoli d’investimento e gli aiuti per la
+conduzione aziendale agricola o secondo la legge federale del 28 giugno 197444
+sull’aiuto agli investimenti nelle regioni montane.
 5 I Cantoni non ricevono alcun credito per i propri investimenti.
 6 Gli articoli 39 capoverso 3 e 41 capoverso 1 sono applicabili.
 
-50
-51
-52
+42
+43
+44
 
 RU 1993 706
 [RU 1962 1323, 1967 806, 1972 2532, 1977 2249 n. I 961, 1991 362 n. II 52 857
@@ -1651,7 +1509,7 @@ all. n. 27, 1992 288 all. n. 47 2104. RU 1998 3033 all. lett. f]
 RU 1997 2995 art. 25]. Vedi ora: la LF del 21 mar. 1997 sull’aiuto agli investimenti nelle
 regioni montane (RS 901.1)
 
-23
+21
 
 921.01
 Art. 61
@@ -1727,7 +1585,7 @@ dell’80 per cento dei costi.
 lora l’onere totale del richiedente lo consenta, si stabilisce un tasso d’interesse idoneo.
 3 Non si concedono mutui inferiori a franchi 10.000.–.
 
-24
+22
 
 921.01
 
@@ -1780,7 +1638,7 @@ l’esecuzione della LFo.
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e
 dei Cantoni è retta dall’articolo 49 capoverso 2 LFo; sono salve le disposizioni legali
-sull’obbligo di tutela del segreto.53
+sull’obbligo di tutela del segreto.45
 Art. 66
 
 Esecuzione da parte dei Cantoni
@@ -1790,12 +1648,12 @@ Esecuzione da parte dei Cantoni
 
 nanza entro cinque anni dall’entrata in vigore della legge.
 
-53
+45
 
 Introdotto dal n. II 17 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
 e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 
-25
+23
 
 921.01
 
@@ -1803,7 +1661,7 @@ Foreste
 
 2 Essi comunicano all’Ufficio federale le disposizioni e le decisioni in merito ai dis-
 
-sodamenti.54
+sodamenti.46
 
 Sezione 2:
 
@@ -1816,51 +1674,54 @@ Abrogazioni
 Sono abrogati:
 a.
 
-l’ordinanza del 1° ottobre 196555 concernente l’alta vigilanza della Confederazione sulla polizia delle foreste;
+l’ordinanza del 1° ottobre 196547 concernente l’alta vigilanza della Confederazione sulla polizia delle foreste;
 
 b.
 
-l’ordinanza del 23 maggio 197356 concernente l’eleggibilità dei funzionari
+l’ordinanza del 23 maggio 197348 concernente l’eleggibilità dei funzionari
 forestali superiori;
 
 c.
 
-l’ordinanza del 28 novembre 198857 sui provvedimenti straordinari per la
+l’ordinanza del 28 novembre 198849 sui provvedimenti straordinari per la
 conservazione della foresta;
 
 d.
 
-gli articoli 2–5 dell’ordinanza del 16 ottobre 195658 sulla protezione delle
+gli articoli 2–5 dell’ordinanza del 16 ottobre 195650 sulla protezione delle
 foreste;
 
 e.
 
-il decreto del Consiglio federale del 16 ottobre 195659 concernente la provenienza e l’utilizzazione delle sementi forestali e delle piante forestali;
+il decreto del Consiglio federale del 16 ottobre 195651 concernente la provenienza e l’utilizzazione delle sementi forestali e delle piante forestali;
 
 f.
 
-l’ordinanza del 22 giugno 197060 sui crediti forestali d’investimento nelle
+l’ordinanza del 22 giugno 197052 sui crediti forestali d’investimento nelle
 regioni di montagna.
 
 Art. 68
 
 Modificazioni
 
-1. L’ordinanza del 28 marzo 199061 sulla delega di competenze
-è modificata come segue:
+1. L’ordinanza del 28 marzo 199053 sulla delega di competenze è modificata come
+segue:
 Art. 5 lett. a
 Abrogata
-
+2. L’ordinanza del 1° novembre 198954 sulla comunicazione è modificata come segue:
+Art. 3 n. 24
+...
+46
+47
+48
+49
+50
+51
+52
+53
 54
-55
-56
-57
-58
-59
-60
-61
 
-26
+24
 
 Introdotto dal n. II 17 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
 e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
@@ -1873,20 +1734,17 @@ e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 [RU 1970 764, 1978 1819]
 [RU 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 cpv. 3, 2000 243 all. n. 4 291
 all. n. II 3 1239 art. 12 n. 2 1837 art. 19 n. 2. RU 2001 267 art. 32 lett. c]
+[RU 1989 2328, 1990 574 art. 5 cpv. 2, 1992 23 art. 16, 1993 2045 art. 9]
 
 O sulle foreste
 
 921.01
 
-2. L’ordinanza del 1° novembre 198962 sulla comunicazione è modificata
-come segue:
-Art. 3 n. 24
-...
-3. L’ordinanza del 19 ottobre 198863 concernente l’esame dell’impatto
-sull’ambiente è modificata come segue:
+3. L’ordinanza del 19 ottobre 198855 concernente l’esame dell’impatto sull’ambiente
+è modificata come segue:
 Art. 21 cpv. 1 lett. a
 ...
-4. L’ordinanza sulle sostanze del 9 giugno 198664 è modificata come segue:
+4. L’ordinanza sulle sostanze del 9 giugno 198656 è modificata come segue:
 Allegato 4.3, cifra 3 cpv. 3
 ...
 Allegato 4.5, cifra 33 cpv. 3
@@ -1899,21 +1757,23 @@ Art. 69
 60 a 64 e 67 lettera f.
 2 Gli articoli 60 a 64 e 67 lettera f entrano in vigore il 1° gennaio 1994.
 
-Disposizione finale della modificazione del 2 febbraio 200065
+Disposizione finale della modificazione del 2 febbraio 200057
 Le domande di dissodamento per le opere di competenza cantonale, pendenti il
 1° gennaio 2000, sono giudicate in base al diritto previgente.
 
-62
-63
-64
-65
+55
+56
 
-[RU 1989 2328, 1990 574 art. 5 cpv. 2, 1992 23 art. 16, 1993 2045 art. 9]
+57
+
 RS 814.011. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 814.013. Le modificazioni qui appresso sono inserite nell’O menzionata.
+[RU 1986 1254, 1988 911, 1989 270 1214 2420, 1991 1981 2653, 1992 364 1749, 1994
+678, 1995 1491 art. 440 n. 2 4425 all. 1 n. II 14 5505, 1997 697, 1998 2009 2863 all. 5 n.
+3, 1999 39 1362 2045 all. 2 n. 3, 2000 703 II 9 1949 art. 22 cpv. 2, 2001 522 all. n. 2 1758
+3294 II 6, 2003 940 1345 5421 II 2, 2004 3209 4037 I 7. RU 2005 2695 I 1].
 RU 2000 703
 
-27
+25
 
 921.01
 
@@ -2010,7 +1870,7 @@ Tali tabelle costituiscono la base per determinare l’aliquota dei sussidi fede
 secondo la capacità finanziaria del Cantone.
 I valori di riferimento indicati in queste tabelle significano:
 
-28
+26
 
 a.
 
