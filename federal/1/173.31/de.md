@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Verordnung vom 3. Februar 1993 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20050101-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Rekurs- und Schiedskommissionen
 
 173.31
 
-vom 3. Februar 1993 (Stand am 28. Dezember 2004)
+vom 3. Februar 1993 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 71a–71c des Verwaltungsverfahrensgesetzes vom
@@ -61,7 +61,6 @@ SR 173.110
 1
 
 173.31
-
 Art. 3
 
 Eidgenössische richterliche Behörden
@@ -179,7 +178,8 @@ oder erste Instanz.
 SR 172.220.1
 Fassung gemäss Anhang Ziff. II 4 der Inkraftsetzungsverordnung BPG für die
 Bundesverwaltung vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.111.2).
-[AS 1977 549, 1983 842. AS 1996 1651 Art. 21 Bst. a]. Siehe heute die Kommissionenverordnung vom 3. Juni 1996 (SR 172.31).
+[AS 1977 549, 1983 842. AS 1996 1651 Art. 21 Bst. a]. Siehe heute die
+Kommissionenverordnung vom 3. Juni 1996 (SR 172.31).
 [AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b].
 Siehe heute die V vom 12. Dez. 1996 über die Taggelder und Vergütungen der Mitglieder
 ausserparlamentarischer Kommissionen (SR 172.311).
@@ -247,6 +247,7 @@ Sekretariat.
 und den Ausführungsbestimmungen.9 Hat eine Kommission in einer Amtssprache so
 wenige Beschwerden pro Jahr zu behandeln, dass sich die Anstellung von Sekretariatspersonal für einen festen Teil der wöchentlichen Arbeitszeit nicht rechtfertigt, so
 kann das Departement für die betreffende Sprache einen juristischen Sekretär sowie
+das übrige Sekretariatspersonal nach Aufwand entschädigen, sofern keine Möglich-
 
 8
 9
@@ -254,14 +255,15 @@ kann das Departement für die betreffende Sprache einen juristischen Sekretär s
 4
 
 SR 172.220.1
-Fassung gemäss Anhang Ziff. II 4 der Inkraftsetzungsverordnung BPG für die Bundesverwaltung vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.111.2;
+Fassung gemäss Anhang Ziff. II 4 der Inkraftsetzungsverordnung BPG für die
+Bundesverwaltung vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.111.2;
 AS 2001 3597).
 
 Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
 173.31
 
-das übrige Sekretariatspersonal nach Aufwand entschädigen, sofern keine Möglichkeit besteht, das Sekretariat mit demjenigen einer anderen Kommission zusammenzulegen.10
+keit besteht, das Sekretariat mit demjenigen einer anderen Kommission zusammenzulegen.10
 Art. 12
 
 Juristische Sekretäre
@@ -414,8 +416,7 @@ Beschwerde schriftlich bestätigt und, wenn die Kommission sich in Kammern glied
 2 Erachtet der Präsident der Kommission oder der Kammer die Beschwerde nicht
 
 zum vornherein als unzulässig, so holt er die Vernehmlassungen der Vorinstanz und
-der Gegenparteien ein (Art. 57 Abs. 1 VwVG). Hat die Vorinstanz ein Bereinigungsverfahren nach Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199714 durchgeführt, so holt der Präsident die Vernehmlassung
-der am Bereinigungsverfahren beteiligten Fachbehörden ein.15
+der Gegenparteien ein (Art. 57 Abs. 1 VwVG). Hat die Vorinstanz ein Bereinigungsverfahren nach Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199714 durchgeführt, so holt der Präsident die Vernehmlassung der am Bereinigungsverfahren beteiligten Fachbehörden ein.15
 3 Erachtet er die Kommission als unzuständig, so überweist er die Sache der zustän-
 
 digen Behörde (Art. 8 Abs. 1 VwVG).
@@ -587,6 +588,7 @@ Rekurskommission für die Spezialitätenliste in der Krankenversicherung
 Rekurskommission für die Unfallversicherung
 Rekurskommission für Heilmittel
 Rekurskommission für medizinsche Aus- und Weiterbildung
+Rekurskommission für Chemikalien
 Eidgenössisches Justiz- und Polizeidepartement
 Rekurskommission für geistiges Eigentum
 Rekurskommission für Spielbanken
@@ -607,8 +609,10 @@ Eisenbahn-Netzzugangsverordnung vom 25. Nov. 1998 (SR 742.122), Ziff. I der V vo
 Ziff. I der V vom 24. Okt. 2001 (AS 2001 2747), Ziff. II 1 der V vom 17. Okt. 2001
 (AS 2001 3294), Ziff. I der V vom 11. Sept. 2002 (AS 2002 3635), Art. 25 der V vom
 29. Nov. 2002 über die Adoptionsvermittlung (SR 211.221.36), Ziff. II 3 der V vom
-25. Juni 2003 (AS 2003 2122), Ziff. I der V vom 5. März 2004 (AS 2004 2155) und vom
-3. Dez. 2004 (AS 2004 5267).
+25. Juni 2003 (AS 2003 2122), Ziff. I der V vom 5. März 2004 (AS 2004 2155), Ziff. I der
+V vom 3. Dez. 2004 (AS 2004 5267) und Ziff. II 1 der V vom 18. Mai 2005 über die
+Aufhebung und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten
+des Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
 Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
@@ -640,20 +644,32 @@ Eidgenössische richterliche Behörden
 Anhang 2
 
 Aufhebung anderer Erlasse
-1. Verordnung vom 1. April 198721 über die Eidgenössische Pachtrekurskommission
+1. Verordnung vom 1. April 198721 über die Eidgenössische
+Pachtrekurskommission
 2. Verordnung vom 1. Oktober 198422 über die Eidgenössische Rekurskommission für Forschungsförderung
-3. Verordnung vom 15. Juni 198123 über die Eidgenössische Rekurskommission
-für die Stiftung Pro Helvetia
+3. Verordnung vom 15. Juni 198123 über die Eidgenössische
+Rekurskommission für die Stiftung Pro Helvetia
 4. Verordnung vom 26. Januar 197224 über die Rekurskommission der
 Eidgenössischen Militärverwaltung
-5. Verordnung vom 12. November 198025 über die Rekurskommission für Zivilschutzangelegenheiten
-6. Verordnung vom 6. Juli 198326 über Organisation und Verfahren der Pflichtlagerkommission
-7. Reglement vom 11. Januar 195527 der Rekurskommission für Arbeitsbeschaffungsreserven
-8. Verordnung vom 3. September 197528 über verschiedene Rekurskommissionen (VVRK; Eidgenössische Rekurskommission der Alters-, Hinterlassenen- und Invalidenversicherung für die im Ausland wohnenden Personen,
-Eidgenössische Alkoholrekurskommission, Eidgenössische Getreiderekurskommission, Eidgenössische Zollrekurskommission)
-9. Verordnung vom 12. November 198429 über die Eidgenössische Beschwerdekommission der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
-10. Verordnung vom 20. September 198230 über die Eidgenössische Rekurskommission für die Abgrenzung der Zonen
-11. Verordnung vom 17. März 198031 über die Oberrekurskommission Milchkontingentierung
+5. Verordnung vom 12. November 198025 über die Rekurskommission
+für Zivilschutzangelegenheiten
+6. Verordnung vom 6. Juli 198326 über Organisation und Verfahren
+der Pflichtlagerkommission
+7. Reglement vom 11. Januar 195527 der Rekurskommission für
+Arbeitsbeschaffungsreserven
+8. Verordnung vom 3. September 197528 über verschiedene Rekurskommissionen (VVRK; Eidgenössische Rekurskommission der Alters-,
+Hinterlassenen- und Invalidenversicherung für die im Ausland
+wohnenden Personen, Eidgenössische Alkoholrekurskommission,
+Eidgenössische Getreiderekurskommission, Eidgenössische
+Zollrekurskommission)
+9. Verordnung vom 12. November 198429 über die Eidgenössische
+Beschwerdekommission der beruflichen Alters-, Hinterlassenen- und
+Invalidenvorsorge
+10. Verordnung vom 20. September 198230 über die Eidgenössische
+Rekurs-kommission für die Abgrenzung der Zonen
+11. Verordnung vom 17. März 198031 über die Oberrekurskommission
+Milchkontingentierung
+
 21
 22
 23
@@ -710,7 +726,6 @@ Art. 82
 ...
 Art. 83, 84 und 86–88
 Aufgehoben
-
 32
 33
 34
@@ -1083,8 +1098,7 @@ des Internationalen Kakao-Übereinkommens von 1986
 Art. 9 Abs. 2
 ...
 
-45. Verordnung vom 1. Dezember 198076 über ntschädigungsansprüche
-gegenüber dem Ausland
+45. Verordnung vom 1. Dezember 198076 über Entschädigungsansprüche gegenüber dem Ausland
 2. Kapitel (Art. 13–15)
 Aufgehoben
 
