@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Bundesgesetz vom 15. Dezember 2000 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG)"
 short: "ChemG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-724-20050101-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-724-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Legge federale del 15 dicembre 2000 sulla protezione contro le sostanze e i preparati pericolosi (Legge sui prodotti chimici, LPChim)"
 short: "LPChim"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-724-20050101-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-724-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
