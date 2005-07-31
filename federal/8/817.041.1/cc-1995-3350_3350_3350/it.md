@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3350_3350_3350"
 title: "Ordinanza del DFI del 26 giugno 1995 sui materiali e oggetti di materia plastica (Ordinanza sulle materie plastiche, OPla)"
 short: "OPla"
 lang: "it"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3350_3350_3350/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3350_3350_3350-20040201-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3350_3350_3350/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3350_3350_3350-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui materiali e oggetti di materia plastica
 817.041.1
 
 (Ordinanza sulle materie plastiche, OPla)1
-del 26 giugno 1995 (Stato 27 gennaio 2004)
+del 26 giugno 1995 (Stato 26 luglio 2005)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 11 capoverso 1 dell’ordinanza del 1° marzo 19952 sugli oggetti d’uso
@@ -30,7 +30,8 @@ Campo d’applicazione
 
 destinazione, possono venire in contatto con le derrate alimentari e fissa i requisiti
 che queste sostanze e i loro componenti devono possedere.
-2 Sono riservate le disposizioni dell’ordinanza sulle sostanze del 9 giugno 19863.
+2 Sono fatte salve le disposizioni dell’ordinanza del 18 maggio 20053 sulla riduzione
+dei rischi inerenti ai prodotti chimici.4
 
 Art. 2
 
@@ -40,7 +41,7 @@ I monomeri e le altre sostanze di partenza, gli additivi e i coadiuvanti tecnolo
 la fabbricazione (sostanze) contenuti negli oggetti d’uso in materia plastica possono
 venir trasmessi alle derrate alimentari unicamente in quantità innocue per la salute e
 tecnicamente inevitabili.
-Art. 34
+Art. 35
 
 Sostanze di partenza e additivi
 
@@ -51,30 +52,32 @@ sostanze di partenza elencate nella lista 1 allegata alla presente ordinanza.
 2 Le sostanze di partenza conformemente al capoverso 1 non possono superare i
 
 valori limite riportati nella lista 1 allegata all’ordinanza e devono soddisfare i requisiti particolari conformemente alla lista 3.
-3 Gli additivi riportati nella lista 2 dell’allegato non possono superare i valori limite
-
-ivi stabiliti e devono soddisfare i requisiti particolari conformemente alla lista 3.5
 
 RU 1995 3350
 1
-Nuovo testo giusta il n. I dell'O del DFI del 15 dic. 2003, in vigore dal 1° feb. 2004
+Nuovo testo giusta il n. I dell’O del DFI del 15 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 503).
 2
 RS 817.04
 3
-RS 814.013
+RS 814.81
 4
-Nuovo testo giusta il n. I dell’O del DFI del 30 gen. 1998 (RU 1998 613).
+Nuovo testo giusta il n. II 1 dell’O del DFI del 28 giu. 2005 concernente l’abrogazione
+e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti
+chimici, in vigore dal 1° ago. 2005 (RU 2005 3389).
 5
-Nuovo testo giusta il n. I dell'O del DFI del 15 dic. 2003, in vigore dal 1° feb. 2004
-(RU 2004 503).
+Nuovo testo giusta il n. I dell’O del DFI del 30 gen. 1998 (RU 1998 613).
 
 1
 
 817.041.1
-Art. 4
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
+
+3 Gli additivi riportati nella lista 2 dell’allegato non possono superare i valori limite
+
+ivi stabiliti e devono soddisfare i requisiti particolari conformemente alla lista 3.6
+Art. 4
 
 Istruzioni alle autorità esecutive cantonali
 
@@ -121,7 +124,7 @@ Art. 7
 
 Disposizioni finali
 
-1 L’ordinanza del 16 giugno 19786 sul cloruro di vinile monomero è abrogata.
+1 L’ordinanza del 16 giugno 19787 sul cloruro di vinile monomero è abrogata.
 2 Materiali
 
 e oggetti di materia plastica possono essere fabbricati ed importati
@@ -130,30 +133,33 @@ consumatori fino al 30 giugno 1998.
 
 3 La presente ordinanza entra in vigore il 1° luglio 1995.
 
-Disposizione finale della modificazione del 30 gennaio 19987
-I materiali e gli oggetti di materia plastica possono essere fabbricati, importati o
-consegnati in virtù del diritto anteriore fino al 31 dicembre 1999.
-
 6
 7
 
 2
 
+Nuovo testo giusta il n. I dell’O del DFI del 15 dic. 2003, in vigore dal 1° feb. 2004
+(RU 2004 503).
 [RU 1978 1039]
-RU 1998 613
 
 Materiali e oggetti di materia plastica
 
 817.041.1
 
-Disposizioni finali della modificazione del 15 dicembre 20038
+Disposizione finale della modificazione del 30 gennaio 19988
+I materiali e gli oggetti di materia plastica possono essere fabbricati, importati o
+consegnati in virtù del diritto anteriore fino al 31 dicembre 1999.
+
+Disposizioni finali della modificazione del 15 dicembre 20039
 1 I materiali e gli oggetti in materia plastica possono essere fabbricati, importati e
 
 consegnati secondo il diritto anteriore fino al 31 dicembre 2005.
 2 Nessun termine transitorio è applicabile ai numeri 5 e 16 della lista 3 dell’allegato.
 
 8
+9
 
+RU 1998 613
 RU 2004 503
 
 3
@@ -162,7 +168,7 @@ RU 2004 503
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
-Allegato9
+Allegato10
 (art. 3)
 
 Definizioni e spiegazioni delle liste
@@ -219,11 +225,11 @@ limite riportati nella lista 2 dell’allegato. Per quanto concerne i criteri di
 purezza essi devono essere di buona qualità tecnica e soddisfare i requisiti
 particolari conformemente alla lista 3.
 
-9
+10
 
 4
 
-Nuovo testo giusta il n. II dell'O del DFI del 15 dic. 2003, in vigore dal 1° feb. 2004
+Nuovo testo giusta il n. II dell’O del DFI del 15 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 503). Vedi anche disp. fin. qui avanti.
 
 Materiali e oggetti di materia plastica
@@ -311,7 +317,7 @@ essere determinato.
 
 Il controllo dell’osservanza dei limiti di migrazione si effettua secondo le
 regole fissate nel capitolo 48 «Oggetti d’uso nelle materie plastiche» del
-Manuale svizzero delle derrate alimentari (edizione 2002)10. Può anche
+Manuale svizzero delle derrate alimentari (edizione 2002)11. Può anche
 essere determinato con l’applicazione dei modelli di diffusione generali
 riconosciuti, fondati su dati scientifici Per dimostrare la non conformità di un
 materiale o di un oggetto, è obbligatorio confermare per via sperimentale il
@@ -356,12 +362,12 @@ n.d.
 a.t.i.
 = tolleranza analitica compresa
 
-10
+11
 
 6
 
-Non pubblicato nella RU; può essere richiesto presso l’Ufficio federale delle costruzioni e
-della logistica, Diffusione pubblicazioni, 3003 Berna.
+Non pubblicato nella RU; può essere richiesto presso l'Ufficio federale delle costruzioni e
+della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
 
 N. CAS
 
@@ -1154,7 +1160,6 @@ N. CAS
 000563-45-1
 106246-33-7
 000505-65-7
-000924-42-5
 
 Nome, rispettivamente designazione chimica della sostanza
 
@@ -1181,7 +1186,6 @@ Methanol
 
 4,4’-Methylenebis(3-chloro-2,6-diethylaniline)
 1,4-(Methylenedioxy)butane
-N-Methylolacrylamide
 
 15
 
@@ -1190,8 +1194,6 @@ N-Methylolacrylamide
 1
 
 Materiali e oggetti di materia plastica
-
-n.d. (DL = 0.01, e.a.
 
 n.d. (DL = 0.02, a.t.i.)
 
@@ -1243,36 +1245,11 @@ QM (T) = 1 mg/kg (e.a. NCO)
 000115-77-5
 000071-41-0
 000109-67-1
-001623-05-8
 
 QMA = 5 mg/6 dm2
 
-5
-0.05
-
-15
-
-5
-0.05
-
-Acrylamide)
-0.05
-
-QMA = 0.05 mg/6 dm2
-
-s. Bicyclo[2.2.1]hept-2-ene
-QM = 1 mg/kg in FP (e.a. NCO)
-
-s. 2,2-Dimethyl-1,3-propanediol
-
-QM = 1 mg/kg in FP (e.a. NCO)
-
-Osservazioni
-
 000691-37-2
 025513-64-8
-
-4
 
 4-Methyl-1-pentene
 Mixture (40:60 % w/w) of 1,6-Diamino-2,2,4-trimethylhexane and of 1,6-Diamino-2,4,4-trimethylhexane
@@ -1294,7 +1271,33 @@ Palmitic acid
 Pentaerythritol
 1-Pentanol
 1-Pentene
-Perfluoropropylperfluorovinyl ether
+5
+
+15
+
+5
+0.05
+
+n.d. (DL = 0.01, e.a.
+Acrylamide)
+0.05
+
+QMA = 0.05 mg/6 dm2
+
+s. Bicyclo[2.2.1]hept-2-ene
+QM = 1 mg/kg in FP (e.a. NCO)
+
+s. 2,2-Dimethyl-1,3-propanediol
+
+QM = 1 mg/kg in FP (e.a. NCO)
+
+Osservazioni
+
+000924-42-5
+
+4
+
+N-Methylolacrylamide
 
 Valore limite di migrazione nelle
 derrate alimentari (mg/kg)
@@ -1315,6 +1318,7 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 
 N. CAS
 
+001623-05-8
 000108-95-2
 000108-45-2
 000075-44-5
@@ -1338,10 +1342,10 @@ N. CAS
 000079-09-4
 000105-38-4
 000123-62-6
-000115-07-1
 
 Nome, rispettivamente designazione chimica della sostanza
 
+Perfluoropropylperfluorovinyl ether
 Phenol
 1,3-Phenylenediamine
 Phosgene
@@ -1367,7 +1371,6 @@ Propionaldehyde
 Propionic acid
 Propionic acid, vinyl ester
 Propionic anhydride
-Propylene
 
 2
 
@@ -1382,6 +1385,8 @@ Materiali e oggetti di materia plastica
 n.d. (DL = 0.01)
 
 n.d. (DL = 0.02, a.t.i.)
+
+0.05
 
 Valore limite di migrazione nelle
 derrate alimentari (mg/kg)
@@ -1403,6 +1408,7 @@ Osservazioni
 
 N. CAS
 
+000115-07-1
 000075-56-9
 000120-80-9
 000089-32-7
@@ -1425,10 +1431,10 @@ N. CAS
 000100-42-5
 026914-43-2
 000110-15-6
-000108-30-5
 
 Nome, rispettivamente designazione chimica della sostanza
 
+Propylene
 Propylene oxide
 Pyrocatechol
 Pyromellitic anhydride
@@ -1451,7 +1457,6 @@ Stearic acid
 Styrene
 Styrenesulphonic acid
 Succinic acid
-Succinic anhydride
 
 18
 
@@ -1484,6 +1489,7 @@ Osservazioni
 
 817.041.1
 
+000108-30-5
 000057-50-1
 006362-79-4
 003965-55-7
@@ -1499,6 +1505,7 @@ Osservazioni
 000091-08-7
 026747-90-0
 
+Succinic anhydride
 Sucrose
 5-Sulphoisophthalic acid, monosodium salt
 5-Sulphoisophthalic acid, monosodium salt, dimethyl ester
@@ -1522,7 +1529,6 @@ Tricyclodecanedimethanol
 Triethyleneglycol
 1,1,1-Trimethylolpropane
 1,1,1-Trimethylolpropane trimethylacrylate
-Trioxane
 
 19
 
@@ -1536,7 +1542,6 @@ Nome, rispettivamente designazione chimica della sostanza
 000112-27-6
 000077-99-6
 003290-92-4
-000110-88-3
 
 2
 
@@ -1545,7 +1550,6 @@ Nome, rispettivamente designazione chimica della sostanza
 Materiali e oggetti di materia plastica
 
 6
-0.05
 0.05
 
 30
@@ -1582,6 +1586,7 @@ Osservazioni
 
 N. CAS
 
+000110-88-3
 024800-44-0
 027955-94-8
 000057-13-6
@@ -1595,6 +1600,7 @@ N. CAS
 
 Nome, rispettivamente designazione chimica della sostanza
 
+Trioxane
 Tripropyleneglycol
 1,1,1-Tris(4-hydroxyphenyl)ethane
 
@@ -1618,6 +1624,8 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 n.d.
 n.d. (DL = 0.05)
 5
+
+0.05
 
 Valore limite di migrazione nelle
 derrate alimentari (mg/kg)
@@ -3017,8 +3025,8 @@ Materiali e oggetti di materia plastica
 
 È vietato l’uso del NOGE nella fabbricazione di rivestimenti per scatole di
 conserva. L’utilizzazione di NOGE per gli altri usi non sottostà a restrizioni
-a condizione che le esigenze generali stabilite nell’articolo 6 dell’ordinanza
-del 1° marzo 199511 sugli oggetti d’uso siano rispettate
+a condizione che le esigenze generali stabilite nell’articolo 6 dell’OUso sugli
+oggetti d’uso siano rispettate
 
 6
 
@@ -3094,10 +3102,6 @@ b. Arsenico
 0,01 per cento di massa
 c. Bario
 0,01 per cento di massa
-
-11
-
-RS 817.04
 
 39
 
@@ -3199,7 +3203,7 @@ Tenore di idrocarburi contenenti un numero di atomi di carbonio
 inferiore a 25: non più del 5 % di massa
 
 Vedi punto 9.6.
-È proibito utilizzare pigmenti a base di cromo(VI).
+È proibito utilizzare pigmenti a base di cromo (VI).
 
 Materiali e oggetti di materia plastica
 
@@ -3238,12 +3242,12 @@ Pellicole plastificati PVC e
 
 16.1.1 Pellicole destinate all’imballaggio manuale
 Il tenore in plastificanti monomerico non deve superare il 10 % di massa. Lo
-spessore della pellicola non deve superare gli 11 µm.
+spessore della pellicola non deve superare gli 11 μm.
 16.1.2 Pellicole destinate alle macchine per l’imballaggio automatico
 Il tenore in plastificante monomerico delle pellicole PVC destinate a
 imballare le derrate alimentari grasse o a contatto grasso non deve superare il
 10 % di massa. Se il condizionamento si fa in barchetta, il tenore può essere
-del 15 % al massimo purché lo spessore della pellicola non superi 14 µm
+del 15 % al massimo purché lo spessore della pellicola non superi 14 μm
 prima della stiratura a freddo e che il rapporto «superficie di contatto della
 pellicola/volume della derrata alimentare» non superi 0,4 cm–1.
 Il tenore in plastificante monomerico delle pellicole in PVC destinate a

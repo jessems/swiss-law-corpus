@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3350_3350_3350"
 title: "Verordnung des EDI vom 26. Juni 1995 über Materialien und Gegenstände aus Kunststoff (Kunststoffverordnung, KsV)"
 short: "KsV"
 lang: "de"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3350_3350_3350/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3350_3350_3350-20040201-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3350_3350_3350/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3350_3350_3350-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ aus Kunststoff 1
 817.041.1
 
 (Kunststoffverordnung, KsV)
-vom 26. Juni 1995 (Stand am 27. Januar 2004)
+vom 26. Juni 1995 (Stand am 26. Juli 2005)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 11 Absatz 1 der Verordnung vom 1. März 19952
@@ -30,15 +30,16 @@ Geltungsbereich
 1 Diese Verordnung legt fest, welche Kunststoffe bestimmungsgemäss mit Lebens-
 
 mitteln in Berührung kommen dürfen und regelt die Anforderungen an diese Kunststoffe und ihre Bestandteile.
-2 Die Bestimmungen der Stoffverordnung vom 9. Juni 19863 bleiben vorbehalten.
+2 Die Bestimmungen der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai
 
+20053 bleiben vorbehalten.4
 Art. 2
 
 Grundsatz
 
 Monomere und sonstige Ausgangsstoffe, Additive und Fabrikationshilfsstoffe (Stoffe) dürfen nur in gesundheitlich unbedenklichen und technisch unvermeidbaren
 Mengen von Bedarfsgegenständen aus Kunststoff auf Lebensmittel übergehen.
-Art. 34
+Art. 35
 
 Ausgangsstoffe und Additive
 
@@ -50,10 +51,6 @@ Liste 1 des Anhangs aufgeführten Ausgangsstoffe verwendet werden.
 
 Grenzwerte nicht überschreiten und müssen den besonderen Anforderungen nach
 Liste 3 des Anhangs genügen.
-3 Die in Liste 2 des Anhangs aufgeführten Additive dürfen die dort festgelegten
-
-Grenzwerte nicht überschreiten und müssen den besonderen Anforderungen nach
-Liste 3 des Anhangs genügen.
 
 AS 1995 3350
 1
@@ -62,22 +59,30 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Dez. 2003, in Kraft seit 1. Febr. 
 2
 SR 817.04
 3
-SR 814.013
+SR 814.81
 4
+Fassung gemäss Ziff. II 1 der V des EDI vom 28. Juni 2005 über die Aufhebung und
+Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 3389).
+5
 Fassung gemäss Ziff. I der V des EDI vom 30. Jan. 1998 (AS 1998 613).
 
 1
 
 817.041.1
-Art. 4
 
 Lebensmittelpolizei und Gebrauchsgegenstände
+
+3 Die in Liste 2 des Anhangs aufgeführten Additive dürfen die dort festgelegten
+
+Grenzwerte nicht überschreiten und müssen den besonderen Anforderungen nach
+Liste 3 des Anhangs genügen.
+Art. 4
 
 Weisungen an die kantonalen Vollzugsbehörden
 
 Ergibt sich aus der Verwendung von Additiven oder Fabrikationshilfsstoffen eine
 Gefahr für die Gesundheit und sind sofortige Massnahmen erforderlich, so kann das
-Bundesamt für Gesundheit5 (Bundesamt) den kantonalen Vollzugsbehörden befristete Weisungen erteilen. Diese sind im Schweizerischen Handelsamtsblatt zu publizieren.
+Bundesamt für Gesundheit6 (Bundesamt) den kantonalen Vollzugsbehörden befristete Weisungen erteilen. Diese sind im Schweizerischen Handelsamtsblatt zu publizieren.
 Art. 5
 
 Neue Stoffe
@@ -118,15 +123,15 @@ Art. 7
 
 Schlussbestimmungen
 
-1 Die Verordnung vom 16. Juni 19786 über Vinylchloridmonomer wird aufgehoben.
+1 Die Verordnung vom 16. Juni 19787 über Vinylchloridmonomer wird aufgehoben.
 2 Materialien und Gegenstände aus Kunststoff dürfen noch bis zum 30. Juni 1997
 
 nach altem Recht hergestellt oder importiert und noch bis zum 30. Juni 1998 nach
 altem Recht abgegeben werden.
 3 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
-5
 6
+7
 
 2
 
@@ -137,18 +142,18 @@ Kunststoffverordnung
 
 817.041.1
 
-Schlussbestimmung der Änderung vom 30. Januar 19987
+Schlussbestimmung der Änderung vom 30. Januar 19988
 Materialien und Gegenstände aus Kunststoff dürfen noch bis zum 31. Dezember
 1999 nach altem Recht hergestellt, importiert oder abgegeben werden.
 
-Schlussbestimmungen der Änderung vom 15. Dezember 20038
+Schlussbestimmungen der Änderung vom 15. Dezember 20039
 1 Materialien und Gegenstände aus Kunststoff dürfen noch bis zum 31. Dezember
 
 2005 nach altem Recht hergestellt, importiert oder abgegeben werden.
 2 Keine Übergangsfrist gilt für Liste 3 Ziffern 5 und 16 des Anhangs.
 
-7
 8
+9
 
 AS 1998 613
 AS 2004 503
@@ -159,7 +164,7 @@ AS 2004 503
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang9
+Anhang10
 (Art. 3)
 
 Begriffsbestimmungen und Erläuterungen zu den Listen
@@ -210,7 +215,7 @@ bedeutet der Begriff «Salze» «Salze des Aluminiums, Ammoniums, Calciums, Eise
 Die Additive nach Ziffer 2.1 dürfen die in Liste 2 des Anhangs aufgeführten
 Grenzwerte nicht überschreiten. Sie müssen hinsichtlich Reinheitskriterien
 
-9
+10
 
 4
 
@@ -299,7 +304,7 @@ bestimmt werden kann.
 
 Die Kontrolle der Einhaltung der Migrationsgrenzwerte erfolgt gemäss den
 im Kapitel 48 «Bedarfsgegenstände aus Kunststoff» des Schweizerischen
-Lebensmittelbuches (Ausgabe 2002)10 aufgeführten Verfahren. Die Migrationswerte können auch mittels Anwendung allgemein anerkannter, auf
+Lebensmittelbuches (Ausgabe 2002)11 aufgeführten Verfahren. Die Migrationswerte können auch mittels Anwendung allgemein anerkannter, auf
 wissenschaftlichen Daten beruhenden Diffusionsmodellen bestimmt werden.
 Der Nachweis einer Nicht-Konformität eines Materials oder eines Gegenstands muss experimentell bestätigt werden.
 
@@ -332,7 +337,7 @@ s.
 n.d.
 a.t.i
 
-10
+11
 
 6
 
@@ -364,7 +369,8 @@ siehe
 nicht nachweisbar
 analytische Toleranz eingeschlossen
 
-In der AS nicht veröffentlicht; zu beziehen beim BBL, Vertrieb Publikationen, 3003 Bern.
+In der AS nicht veröffentlicht; zu beziehen beim BBL, Verkauf Bundespublikationen,
+3003 Bern.
 
 CAS Nr.
 
@@ -3041,7 +3047,7 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 
 Die Verwendung von NOGE für die Herstellung von Konserveninnenbeschichtungen ist verboten. Der Einsatz von NOGE bei anderen
 Verwendungen unterliegt keinen Einschränkungen, sofern die allgemeinen
-Anforderungen nach Artikel 6 der Verordnung vom 1. März 199511 über
+Anforderungen nach Artikel 6 der Verordnung vom 1. März 1995 über
 Gebrauchsgegenstände eingehalten werden.
 
 6
@@ -3113,30 +3119,29 @@ b. Arsen
 0,01 Massenprozent
 c. Barium
 0,01 Massenprozent
+d. Cadmium12
+0,01 Massenprozent
 
-11
+12
 
 40
 
-SR 817.04
+Siehe Ziff. 9.6.
 
 817.041.1
 
 Kunststoffverordnung
 
-d.
 e.
 f.
 g.
 h.
 
-Cadmium12
 Chrom(III)13
 Blei
 Quecksilber
 Selen
 
-0,01 Massenprozent
 0,10 Massenprozent
 0,01 Massenprozent
 0,005 Massenprozent
@@ -3200,10 +3205,8 @@ Triallylamin
 pro 1 kg Lebensmittel. Nur für Hydrogele geeignet, die nicht in direkten
 Kontakt mit Lebensmitteln gelangen.
 
-12
 13
 
-Siehe Ziff. 9.6.
 Chrom(VI)-Pigmente dürfen nicht verwendet werden.
 
 41

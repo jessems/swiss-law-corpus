@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3350_3350_3350"
 title: "Ordonnance du DFI du 26 juin 1995 sur les matériaux et objets en matière plastique (Ordonnance sur les matières plastiques, OPla)"
 short: "OPla"
 lang: "fr"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3350_3350_3350/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3350_3350_3350-20040201-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3350_3350_3350/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3350_3350_3350-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur les matériaux et objets en matière plastique
 817.041.1
 
 (Ordonnance sur les matières plastiques, OPla)1
-du 26 juin 1995 (Etat le 27 janvier 2004)
+du 26 juin 1995 (Etat le 26 juillet 2005)
 
 Le Département fédéral de l’intérieur,
-vu l’art. 11, al. 1, de l’ordonnance du 1er mars 19952 sur les objets usuels (OUs),
+vu l’art. 11, al. 1, de l’ordonnance du 1er mars 1995 sur les objets usuels (OUs) 2,
 arrête:
 Art. 1
 
@@ -29,8 +29,8 @@ Champ d’application
 
 formément à leur destination, être mises en contact avec les denrées alimentaires, et
 fixe les exigences auxquelles doivent satisfaire ces matières plastiques et leurs constituants.
-2 Les dispositions de l’ordonnance du 9 juin 19863 sur les substances sont réservées.
-
+2 Les dispositions de l’ordonnance du 18 mai 2005 sur la réduction des risques liés
+aux produits chimiques3 sont réservées.4
 Art. 2
 
 Principe
@@ -38,7 +38,7 @@ Principe
 Les matériaux et objets en matière plastique ne peuvent céder leurs constituants
 (monomères et autres substances de départ, additifs et agents de fabrication; ci-après
 dénommés substances) aux denrées alimentaires qu’en quantités techniquement inévitables et ne présentant pas de danger pour la santé.
-Art. 34
+Art. 35
 
 Substances de départ admises
 
@@ -49,16 +49,19 @@ dans la composition de matériaux et objets ne peuvent être utilisées que les 
 2 Les substances de départ visées à l’al. 1 ne peuvent dépasser les valeurs limites
 
 mentionnées dans la liste 1 de l’annexe et doivent satisfaire aux exigences particulières de la liste 3 de l’annexe.
-
 RO 1995 3350
 1
-Nouvelle teneur selon le ch. I de l'O du DFI du 15 déc. 2003, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 déc. 2003, en vigueur depuis le
 1er fév. 2004 (RO 2004 503).
 2
 RS 817.04
 3
-RS 814.013
+RS 814.81
 4
+Nouvelle teneur selon le ch. II 1 de l'O du DFI du 28 juin 2005 sur l’abrogation et la
+modification d’ordonnances en lien avec l’entrée en vigueur de la loi sur les produits
+chimiques, en vigueur depuis le 1er août 2005 (RO 2005 3389).
+5
 Nouvelle teneur selon le ch. I de l’O du DFI du 30 janv. 1998 (RO 1998 613).
 
 1
@@ -70,7 +73,7 @@ Police des denrées alimentaires et de divers objets usuels
 3 Les additifs mentionnés dans la liste 2 de l’annexe ne peuvent pas dépasser les va-
 
 leurs limites qui y sont fixées et doivent satisfaire aux exigences particulières de la
-liste 3 de l’annexe.5
+liste 3 de l’annexe.6
 Art. 4
 
 Instructions à l’intention des autorités cantonales d’exécution
@@ -118,18 +121,18 @@ Art. 7
 
 Dispositions finales
 
-1 L’ordonnance du 16 juin 19786 sur le chlorure de vinyle monomère est abrogée.
+1 L’ordonnance du 16 juin 19787 sur le chlorure de vinyle monomère est abrogée.
 2 Les matériaux et objets en matière plastique peuvent être fabriqués ou importés
 
 selon l’ancien droit jusqu’au 30 juin 1997 et remis à l’utilisateur ou au consommateur selon l’ancien droit jusqu’au 30 juin 1998.
 3 La présente ordonnance entre en vigueur le 1er juillet 1995.
 
-5
 6
+7
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 15 déc. 2003, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 déc. 2003, en vigueur depuis le
 1er fév. 2004 (RO 2004 503).
 [RO 1978 1039]
 
@@ -137,16 +140,16 @@ Matières plastiques
 
 817.041.1
 
-Disposition finale de la modification du 30 janvier 19987
+Disposition finale de la modification du 30 janvier 19988
 Les matériaux et objets en matière plastique peuvent être fabriqués, importés et remis selon l’ancien droit jusqu’au 31 décembre 1999.
 
-Dispositions finales de la modification du 15 décembre 20038
+Dispositions finales de la modification du 15 décembre 20039
 1 Les matériaux et objets en matière plastique peuvent être fabriqués, importés et
 remis selon l’ancien droit jusqu’au 31 décembre 2005.
 2 Aucun délai transitoire n’est applicable aux ch. 5 et 16 de la liste 3 de l’annexe.
 
-7
 8
+9
 
 RO 1998 613
 RO 2004 503
@@ -157,7 +160,7 @@ RO 2004 503
 
 Police des denrées alimentaires et de divers objets usuels
 
-Annexe9
+Annexe10
 (art. 3)
 
 Définitions et explications concernant les listes
@@ -201,7 +204,7 @@ libre(s) correspondant(s) n’y figure(nt) pas. Dans ces cas, le terme «sels»
 signifie «sels d’aluminium, d’ammonium, de calcium, de fer, de magnésium,
 de potassium, de sodium et de zinc».
 
-9
+10
 
 4
 
@@ -298,7 +301,7 @@ SML ne peut pas être déterminée.
 
 Le contrôle du respect des limites de migration s’effectue selon les règles
 fixées dans le chapitre 48 «Objets usuels en matières plastiques» du Manuel
-suisse des denrées alimentaires (édition 2002)10. Les valeurs de migration
+suisse des denrées alimentaires (édition 2002)11. Les valeurs de migration
 peuvent également être déterminées par l’application de modèles de diffusion généralement reconnus, fondés sur des données scientifiques. La nonconformité d’un matériau ou objet doit être démontrée par voie expérimentale.
 
 4
@@ -307,7 +310,7 @@ Signification des abréviations utilisées
 
 Les abréviations utilisées dans les listes signifient:
 
-10
+11
 
 6
 
@@ -371,7 +374,7 @@ non décelable
 tolérance analytique incluse
 
 Non publié au RO; il peut être obtenu à l’Office fédéral des constructions et
-de la logistique, Diffusion des publications, 3003 Berne.
+de la logistique, Vente des publications fédérales, 3003 Berne.
 
 2
 CAS nº
@@ -3013,7 +3016,8 @@ Dérivés époxydiques
 
 5.1
 
-Limite de migration spécifique du 2,2-Bis(4-hydroxyphényl)propane bis(2,3époxypropyl) éther (BADGE) et de certains de ses dérivés
+Limite de migration spécifique du 2,2-Bis(4-hydroxyphényl)propane bis
+(2,3-époxypropyl) éther (BADGE) et de certains de ses dérivés
 
 5.1.1
 
@@ -3025,23 +3029,22 @@ analytique incluse). Lors de tests de migration avec un simulant alimentaire
 aqueux, la concentration du dérivé BADGE.2H2O doit être comprise dans ce
 chiffre.
 
-5.2
-
-Novolac glycidyl éthers (NOGE), y compris le 2,2-Bis(4hydroxyphényl)méthane bis(2,3-époxypropyl) éther (BFDGE)
-
 38
 
 817.041.1
 
 Matières plastiques
 
+5.2
+
+Novolac glycidyl éthers (NOGE), y compris le 2,2-Bis(4hydroxyphényl)méthane bis(2,3-époxypropyl) éther (BFDGE)
+
 5.2.1
 
 L’utilisation du NOGE dans la fabrication de revêtements pour boîtes de
 conserve est interdite. L’utilisation du NOGE à d’autres fins n’est pas
 soumise à restriction pour autant que les exigences générales fixées dans
-l’art. 6 de l’ordonnance du 1er mars 1995 sur les objets usuels11 soient
-respectées.
+l’art. 6 OUs soient respectées.
 
 6
 
@@ -3058,11 +3061,11 @@ b. Acide montanique libre
 c. Monoesters des acides
 montaniques
 
+8
+
 maximum 0,3 % masse
 maximum 10 % masse
 maximum 0,5 % masse
-
-8
 
 Stabilisants organo-étains
 
@@ -3103,6 +3106,12 @@ Mono-n-octylétain tris(thioglycollate C10–C16) et di-n-octylétain
 bis(thioglycollate C10–C16) dans le rapport 2:1
 Mêmes spécifications que pour 8.1
 
+39
+
+817.041.1
+
+Police des denrées alimentaires et de divers objets usuels
+
 9
 
 Pigments et matières colorantes
@@ -3112,41 +3121,21 @@ Pigments et matières colorantes
 La teneur en métaux et en métalloïdes, solubles dans l’acide chlorhydrique
 0,1 M, déterminée en pourcentage du pigment ou du colorant, ne doit pas
 dépasser les valeurs suivantes:
-
-11
-
-RS 817.04
-
-39
-
-817.041.1
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-
-Police des denrées alimentaires et de divers objets usuels
-
-Antimoine
-Arsenic
-Baryum
-Cadmium12
-Chrome(III)13
-Plomb
-Mercure
-Sélénium
-
+a. Antimoine
 0,05 % masse
+b. Arsenic
 0,01 % masse
+c. Baryum
 0,01 % masse
+d. Cadmium12
 0,01 % masse
 0,10 % masse
+e. Chrome(III)13
+f. Plomb
 0,01 % masse
+g. Mercure
 0,005 % masse
+h. Sélénium
 0,01 % masse
 
 9.2
@@ -3201,13 +3190,6 @@ utilisé qu’en contact indirect, derrière une couche de PET.
 Huile de soja époxydée
 Oxirane < 8 %, indice d’iode < 6
 
-13
-
-Triallylamine
-40 mg/kg d’hydrogel, utilisé dans un rapport de 1,5 g d’hydrogel au
-maximum pour 1 kg d’aliment. Convient uniquement pour les hydrogels
-destinés à des usages sans contact direct avec les aliments.
-
 12
 13
 
@@ -3218,7 +3200,14 @@ Il est interdit d’utiliser des pigments à base de chrome(VI).
 
 Matières plastiques
 
+13
+
 817.041.1
+
+Triallylamine
+40 mg/kg d’hydrogel, utilisé dans un rapport de 1,5 g d’hydrogel au
+maximum pour 1 kg d’aliment. Convient uniquement pour les hydrogels
+destinés à des usages sans contact direct avec les aliments.
 
 14
 
@@ -3270,6 +3259,13 @@ que le rapport «surface de contact du film /volume de l’aliment» ne dépasse
 pas 0,4 cm–1.
 La teneur en plastifiant monomérique des films PVC destinés à emballer des
 denrées alimentaires de type non gras ne doit pas dépasser 22 % masse.
+
+41
+
+817.041.1
+
+Police des denrées alimentaires et de divers objets usuels
+
 16.1.3 Etiquetage
 Les films doivent porter sur leur emballage, sur le noyau du rouleau ainsi
 que sur les documents d’accompagnement une mention indiquant la
@@ -3279,10 +3275,4 @@ restriction d’utilisation.
 Films plastifiés PVDC
 La teneur en plastifiant monomérique ne doit pas dépasser 5 % masse.
 
-41
-
-817.041.1
-
 42
-
-Police des denrées alimentaires et de divers objets usuels
