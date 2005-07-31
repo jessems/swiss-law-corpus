@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050701-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 5 luglio 2005)
+del 7 dicembre 1998 (Stato 2 agosto 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -701,8 +701,8 @@ dell’O del 26 nov. 2003 (RU 2003 5397), il n. II cpv. 1 dell’O del 23 giu. 2
 (RU 2004 3055), il n. I dell’O dell’UFAG del 22 dic. 2004 (RU 2005 25), il n. 5 dell’all.
 all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata alla L sulla
 tariffa delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la
-Svizzera e la CE concernenti i prodotti agricoli trasformati (RU 2005 503), dai n. I delle
-O dell’UFAG del 24 mag. 2005 (RU 2005 2295) e del 22 giu. 2005 (RU 2005 2611).
+Svizzera e la CE concernenti i prodotti agricoli trasformati (RU 2005 503) ed n. I dell’O
+dell’UFAG del 22 lug. 2005 (RU 2005 3557).
 
 Importazione di prodotti agricoli
 
@@ -1827,6 +1827,20 @@ e semi oleosi
 Voce di
 tariffa
 
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
 0505.9011
 0511.9919
 0713.1011
@@ -1845,10 +1859,6 @@ tariffa
 0802.3110
 0813.4081
 
-Aliquota
-di dazio
-[1]
-
 16.00
 15.00
 22.00
@@ -1863,12 +1873,9 @@ di dazio
 2.10
 22.00
 4.85
-9.00 *
-9.00 *
-7.00 *
-
-Voce di
-tariffa
+9.00
+9.00
+7.00
 
 0508.0091
 0708.9010
@@ -1888,10 +1895,6 @@ tariffa
 0802.3120
 0813.4092
 
-Aliquota
-di dazio
-[1]
-
 14.00
 22.00
 2.20
@@ -1905,13 +1908,10 @@ di dazio
 21.00
 0.35
 2.20
-19.00 *
-9.65 *
-6.90 *
-7.00 *
-
-Voce di
-tariffa
+19.00
+9.65
+6.90
+7.00
 
 0511.9110
 0709.9091
@@ -1936,7 +1936,7 @@ di dazio
 [1]
 
 0.00
-20.00 *
+18.00 *
 1.25
 2.20
 21.00
@@ -1948,10 +1948,10 @@ di dazio
 4.85
 21.00
 0.35
-18.00 *
-12.00 *
-12.00 *
-14.00 *
+18.00
+12.00
+12.00
+14.00
 
 Voce di
 tariffa
@@ -1979,7 +1979,7 @@ di dazio
 [1]
 
 15.00
-20.00 *
+18.00 *
 22.00
 0.35
 2.10
@@ -1991,10 +1991,10 @@ di dazio
 21.00
 4.85
 22.00
-16.00 *
-9.65 *
-6.90 *
-14.00 *
+16.00
+9.65
+6.90
+14.00
 
 21
 
@@ -2068,7 +2068,7 @@ Aliquota
 di dazio
 [1]
 
-7.00 *
+7.00
 3.35
 28.35
 28.35
@@ -2078,34 +2078,34 @@ di dazio
 3.25
 45.90
 7.00
-14.00 *
+14.00
 15.00
 0.35
 0.95
 28.35
 25.00
-35.00
+33.00 *
 13.00
 30.00
 28.00
-36.00
+34.00 *
 14.00
 28.00
 33.00
 28.00
 37.00
-25.00 *
+23.00 *
 8.00
 33.00
 96.65
 23.00
-22.00 *
+22.00
 0.00
 0.00
 10.35
 10.35
 10.35
-13.00 *
+13.00
 0.10
 0.10
 0.10
@@ -2122,8 +2122,8 @@ di dazio
 1.10
 1.10
 60.20
-1.25 *
-1.25 *
+1.25
+1.25
 
 Voce di
 tariffa
@@ -2189,15 +2189,15 @@ Aliquota
 di dazio
 [1]
 
-14.00 *
+14.00
 23.00
 23.00
-30.00
+28.00 *
 11.00
 22.00
 2.35
 49.00
-20.00 *
+18.00 *
 0.95
 3.35
 0.45
@@ -2205,7 +2205,7 @@ di dazio
 16.00
 28.00
 0.75
-32.00
+30.00 *
 13.00
 4.85
 4.85
@@ -2219,32 +2219,32 @@ di dazio
 10.35
 80.25
 31.00
-14.00 *
-19.00 *
-18.00
-20.00
-5.00 *
+14.00
+19.00
+24.00 *
+26.00 *
+0.00 *
 3.00
 5.00
 0.10
 0.10
 51.70
-18.00 *
+18.00
 0.10
 83.95
 0.00
 0.10
 53.60
-13.00 *
+13.00
 0.10
 53.60
-13.00 *
+13.00
 0.10
 60.00
-9.00 *
+9.00
 1.10
-62.20 *
-5.00 *
+62.20
+5.00
 
 Voce di
 tariffa
@@ -2313,12 +2313,12 @@ di dazio
 1.00
 2.30
 2.30
-3.00
+2.80 *
 0.65
 3.30
 45.90
 0.85
-2.00 *
+1.80 *
 8.00
 10.00
 0.95
@@ -2326,13 +2326,13 @@ di dazio
 0.50
 2.80
 28.00
-22.00 *
+20.00 *
 31.00
 28.00
-25.00 *
+23.00 *
 26.00
 33.00
-36.00
+34.00 *
 29.00
 30.00
 29.00
@@ -2340,7 +2340,7 @@ di dazio
 30.00
 74.10
 33.00
-16.00 *
+16.00
 0.00
 0.00
 10.35
@@ -2348,7 +2348,7 @@ di dazio
 6.35
 10.35
 24.70
-1.30 *
+1.30
 44.35
 0.10
 0.10
@@ -2364,7 +2364,7 @@ di dazio
 51.25
 1.20
 1.20
-55.05 *
+55.05
 0.10
 
 Voce di
@@ -2438,7 +2438,7 @@ di dazio
 5.05
 48.00
 13.00
-5.00 *
+4.50 *
 0.95
 3.35
 0.95
@@ -2447,7 +2447,7 @@ di dazio
 62.00
 0.95
 25.00
-22.00 *
+20.00 *
 30.00
 38.00
 38.00
@@ -2462,30 +2462,30 @@ di dazio
 42.85
 10.35
 24.00
-17.00
-19.00
-0.00
+23.00 *
+25.00 *
+3.00 *
 0.00
 5.00
 6.00
 18.90
-16.00 *
+16.00
 0.10
 62.65
-14.00 *
+14.00
 0.10
 50.70
-5.00 *
+5.00
 0.10
 60.80
-5.00 *
+5.00
 0.10
 60.80
-3.00 *
+3.00
 1.00
 67.45
-8.00 *
-1.15 *
+8.00
+1.15
 29.00
 
 916.01
@@ -2557,39 +2557,39 @@ di dazio
 43.45
 0.10
 0.10
-12.00 *
-23.00 *
-16.00 *
+12.00
+23.00
+16.00
 13.00
-0.00 *
-1.25 *
 0.00
-17.00 *
-0.00 *
-41.00 *
+1.25
+0.00
+17.00
+0.00
+41.00
 0.00
 0.00
-15.00 *
+15.00
 0.00
 16.00
-37.00 *
+37.00
 0.00
 0.00
 9.00
-19.00 *
+12.00 *
 0.00
 0.00
-17.00 *
-17.00 *
-17.00 *
+17.00
+17.00
+17.00
 0.00
 12.00
 4.00
-8.00 *
-16.00 *
+8.00
+16.00
 11.00
 20.00
-28.00 *
+28.00
 
 Voce di
 tariffa
@@ -2646,30 +2646,30 @@ di dazio
 
 0.10
 65.15
-14.00 *
+14.00
 0.10
 29.00
-5.00 *
+5.00
 0.10
 57.90
-12.00 *
+12.00
 0.10
 72.80
-15.00 *
-1.20 *
+15.00
+1.20
 4.00
-17.00 *
+17.00
 9.00
-19.00 *
-2.00 *
+19.00
+2.00
 0.00
-7.50 *
-41.00 *
-19.00 *
-1.00 *
+7.50
+41.00
+19.00
+1.00
 26.00
 0.00
-27.00 *
+27.00
 0.00
 0.00
 0.00
@@ -2680,11 +2680,11 @@ di dazio
 0.00
 27.00
 17.00
-17.00 *
-19.00 *
-11.00 *
+17.00
+21.00 *
+11.00
 15.00
-15.00 *
+15.00
 9.00
 20.00
 20.00
@@ -2754,37 +2754,37 @@ di dazio
 0.10
 0.10
 65.55
-15.00 *
+15.00
 22.00
 8.00
 0.00
 9.00
-0.00 *
-21.00 *
 0.00
-12.00 *
-19.00 *
+21.00
 0.00
-22.00 *
+12.00
+19.00
+0.00
+22.00
 2.00
-27.00 *
-15.00 *
+27.00
+15.00
 16.00
-37.00 *
-37.00 *
+37.00
+37.00
 17.00
-27.00 *
+17.00 *
 0.00
 8.00
 0.00
 27.00
 17.00
-17.00 *
+17.00
 0.00
 10.00
 12.00
 16.00
-13.00 *
+13.00
 0.00
 0.00
 17.00
@@ -2842,50 +2842,50 @@ Aliquota
 di dazio
 [1]
 
-16.00 *
+16.00
 0.10
 72.40
-3.00 *
+3.00
 0.10
 36.25
-12.00 *
+12.00
 0.10
 50.70
-18.00 *
+18.00
 0.10
-8.00 *
+8.00
 2.20
-12.00 *
+12.00
 6.00
-6.00 *
-19.00 *
-19.00 *
+6.00
+19.00
+19.00
 0.00
-31.00 *
-0.00 *
-19.00 *
-8.00 *
+31.00
 0.00
-15.00 *
+19.00
+8.00
 0.00
-0.00
-0.00
-0.00
-26.00 *
-15.00 *
+15.00
 0.00
 0.00
 0.00
 0.00
-17.00 *
-17.00 *
-14.00 *
+26.00
+15.00
+0.00
+0.00
+0.00
+0.00
+17.00
+17.00
+14.00
 1.00
 12.00
 2.00
-12.00 *
+10.00 *
 172.00
-22.00 *
+22.00
 14.00
 
 [1] Le nuove aliquote di dazio sono contrassegnate con «*»
@@ -5279,11 +5279,11 @@ il n. I dell’O dell’UFAG del 18 set. 2000 (RU 2000 2378), il n. I dell’O d
 n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. II cpv. 1 dell’O del 21 set. 2001
 (RU 2001 2583), il n. I dell’O dell’8 marzo 2002 (RU 2002 1482), il n. II dell’O del
 26 giu. 2002 (RU 2002 1789), del 16 ott. 2002 (RU 2002 3486), il n. II cpv. 1 dell’O del
-26 nov. 2003 (RU 2003 5397), il n. I dell’O del DFE del 2 nov. 2004 (RU 2004 4573) e il
+26 nov. 2003 (RU 2003 5397), il n. I dell’O del DFE del 2 nov. 2004 (RU 2004 4573), il
 n. 5 dell’all. all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata
 alla L sulla tariffa delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004
-fra la Svizzera e la CE concernenti i prodotti agricoli trasformati, in vigore dal
-1° feb. 2005 (RU 2005 503).
+fra la Svizzera e la CE concernenti i prodotti agricoli trasformati (RU 2005 503) ed il n. I
+dell’O del 10 giu. 2005, in vigore dal 1° ago. 2005 (RU 2005 2533).
 
 916.01
 
@@ -6051,29 +6051,21 @@ doganale
 [1]
 
 09
-
-Uova di volatili, in guscio
-
-0407. 0010
-
-33 735
-
 09.1
-
-Uova destinate al consumo
-
-0407. 0010
-
-19 428
-
 09.2
 
+Uova di volatili, in guscio
+Uova destinate al consumo
 Uova di trasformazione per l’industria
 alimentare
 
 0407. 0010
+0407. 0010
+0407. 0010
 
-14 307
+33 735
+16 428
+17 307
 
 10
 
@@ -6090,12 +6082,12 @@ Prodotti di uova, essiccati
 Altri prodotti di uova
 
 0408. 1910
+9910
+3502. 1910
 
 6 866
 
-9910
-3502. 1910
-[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale.
+[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
 47
 
@@ -6214,9 +6206,9 @@ Prodotti a base di patate
 
 48
 
-valido dal 22 gennaio 2004
-valido dal 5 maggio 2004
-valido dal 4 novembre 2004
+valido dal 22 gen. 2004
+valido dal 5 mag. 2004
+valido dal 4 nov. 2004
 
 916.01
 
