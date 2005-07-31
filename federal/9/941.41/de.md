@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1980/522_522_522"
 title: "Bundesgesetz vom 25. März 1977 über Sprengstoffe (Sprengstoffgesetz, SprstG)"
 short: "SprstG"
 lang: "de"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20020301-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 941.41
 
 (Sprengstoffgesetz)
-vom 25. März 1977 (Stand am 19. Februar 2002)
+vom 25. März 1977 (Stand am 7. Juni 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 20 Absatz 1, 31bis Absatz 2, 32 Absatz 3, 34ter, 40bis, 64bis,
@@ -29,36 +29,37 @@ Art. 1
 
 Geltungsbereich
 
-1
+1 Dieses Gesetz regelt den Verkehr mit Sprengmitteln, pyrotechnischen Gegenstän-
 
-Dieses Gesetz regelt den Verkehr mit Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver. Seine Bestimmungen über pyrotechnische Gegenstände gelten auch für Schiesspulver, mit Ausnahme der Artikel 12 Absatz 5, 14 sowie 24 Absatz 3 und soweit dafür keine besonderen Vorschriften bestehen.4
-
+den und Schiesspulver. Seine Bestimmungen über pyrotechnische Gegenstände gelten auch für Schiesspulver, mit Ausnahme der Artikel 12 Absatz 5, 14 sowie 24
+Absatz 3 und soweit dafür keine besonderen Vorschriften bestehen.4
 2 Bei pyrotechnischen Gegenständen für Vergnügungszwecke ist das Gesetz nur auf
 
 den Hersteller, den Importeur und den Verkäufer sowie auf deren Angestellte und
 Hilfspersonen anwendbar.
-3 Die eidgenössischen Bestimmungen über den Verkehr mit Giften bleiben vorbe-
+3 Die eidgenössischen Bestimmungen über das Kriegsmaterial und über den Schutz
 
-halten, soweit dieses Gesetz oder eine Ausführungsverordnung keine besonderen
-Vorschriften aufstellen.5
+vor gefährlichen Stoffen und Zubereitungen bleiben vorbehalten, soweit dieses
+Gesetz oder eine Ausführungsverordnung keine besonderen Vorschriften aufstellt.5
 4 Das gleiche gilt für bau- und feuerpolizeiliche Vorschriften des kantonalen Rechts.
 
 AS 1980 522
 1
-[BS 1 3; AS 1976 2001, 1985 659, 1993 3040] Diesen Bestimmungen entsprechen die
-Artikel 60 Absatz 1, 95 Absatz 1, 107, 110, 118, 123 Absatz 1 und 173 Absatz 1
-Buchstabe b der Bundesverfassung vom 18. April 1999 (SR 101).
+[BS 1 3; AS 1976 2001, 1985 659, 1993 3040]. Diesen Bestimmungen entsprechen die
+Art. 60 Abs. 1, 95 Abs. 1, 107, 110, 118, 123 Abs. 1 und 173 Abs.1 Bst. b der BV vom
+18. April 1999 (SR 101).
 2
-Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001 über die Straffung der
+Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
+verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
 3
 BBl 1975 II 1289
 4
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998 (AS 1998
-990 992; BBl 1996 II 1042).
+Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998
+(AS 1998 990 992; BBl 1996 II 1042).
 5
-Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Fassung gemäss Anhang Ziff. II 5 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft
+seit 1. Aug. 2005 (SR 813.1; AS 2005 2293).
 
 1
 
@@ -70,14 +71,18 @@ Art. 2
 
 Armee und Militärverwaltungen
 
-1 Die Armee, die eidgenössischen und kantonalen Militärverwaltungen und ihre Be-
+1 Die
 
-triebe unterstehen diesem Gesetz nur, wenn sie Sprengmittel an zivile Stellen oder
+Armee, die eidgenössischen und kantonalen Militärverwaltungen und ihre
+Betriebe unterstehen diesem Gesetz nur, wenn sie Sprengmittel an zivile Stellen oder
 Private abgeben.
-2 Der Bundesrat erlässt Vorschriften für den Verkehr mit Sprengmitteln in der Ar-
 
-mee, den Militärverwaltungen und ihren Betrieben. Er darf von diesem Gesetz nur
+2 Der
+
+Bundesrat erlässt Vorschriften für den Verkehr mit Sprengmitteln in der
+Armee, den Militärverwaltungen und ihren Betrieben. Er darf von diesem Gesetz nur
 abweichen, wenn die Interessen der Landesverteidigung es erfordern.
+
 3 Der Bundesrat kann diese Befugnis dem Eidgenössischen Departement für Vertei-
 
 digung, Bevölkerungsschutz und Sport6 und dessen Abteilungen übertragen.
@@ -89,9 +94,11 @@ Verkehr
 
 den, insbesondere das Herstellen, Lagern, Besitzen, Einführen, Abgeben, Beziehen,
 Verwenden und Vernichten.
-2 Die Beförderung im Post-, Eisenbahn-, Strassen-, Luft- und Schiffsverkehr des In-
+2 Die
 
-landes gilt nicht als Verkehr im Sinne dieses Gesetzes; sie richtet sich nach den besonderen Vorschriften der Bundesgesetzgebung und internationaler Abkommen.
+Beförderung im Post-, Eisenbahn-, Strassen-, Luft- und Schiffsverkehr des
+Inlandes gilt nicht als Verkehr im Sinne dieses Gesetzes; sie richtet sich nach den
+besonderen Vorschriften der Bundesgesetzgebung und internationaler Abkommen.
 Art. 4
 
 Sprengmittel
@@ -106,7 +113,8 @@ Sprengstoffe
 sind einheitliche chemische Verbindungen oder Gemische solcher
 Verbindungen, die durch Zündung, mechanische Einwirkung oder auf andere Weise
 zur Explosion gebracht werden können und die wegen ihrer zerstörenden Kraft, sei
-es in freier oder verdämmter Ladung, schon in verhältnismässig geringer Menge gefährlich sind.
+es in freier oder verdämmter Ladung, schon in verhältnismässig geringer Menge
+gefährlich sind.
 
 2 Nicht als Sprengstoffe gelten:
 
@@ -136,11 +144,11 @@ Zündmittel enthalten explosive Stoffe und dienen zur Zündung eines Sprengstoff
 
 Bereinigung gemäss nicht veröffentlichtem BRB vom 19. Dez 1997.
 
+941.41
+
 Sprengstoffgesetz
 
 Art. 7
-
-941.41
 
 Pyrotechnische Gegenstände
 
@@ -155,13 +163,11 @@ b.
 bloss dem Vergnügen dienen, wie die Feuerwerkskörper.
 
 Art. 7a7
-1
-
-2
 
 Schiesspulver
 
-Als Schiesspulver gelten:
+1 Als Schiesspulver gelten:
+
 a.
 
 jedes für Geschosse verwendbare Treibmittel, auch wenn es Bestandteil von
@@ -172,10 +178,14 @@ b.
 jedes für pyrotechnische Gegenstände verwendbare Treibmittel, auch wenn
 es Bestandteil von Halb- oder Fertigfabrikaten ist.
 
-Der Bundesrat kann Treibmittel, die auch andern Zwecken dienen, ausnehmen.
+2 Der Bundesrat kann Treibmittel, die auch andern Zwecken dienen, ausnehmen.
 
-2. Abschnitt:8 ...
+2. Abschnitt:8
+
+...
+
 Art. 8
+Aufgehoben
 
 3. Abschnitt:
 Berechtigung zum Verkehr mit Sprengmitteln und
@@ -186,7 +196,9 @@ Grundsatz
 
 Sprengmittel und pyrotechnische Gegenstände dürfen nur in Verkehr gebracht werden, wenn sie bei bestimmungsgemässer und sorgfältiger Verwendung das Leben
 und die Gesundheit der Benützer und Dritter nicht gefährden. Der Bundesrat legt die
-grundlegenden Sicherheitsanforderungen fest und regelt die Konformitäts- und Bewilligungsverfahren; er berücksichtigt dabei das entsprechende internationale Recht.
+grundlegenden Sicherheitsanforderungen fest und regelt die Konformitäts- und
+Bewilligungsverfahren; er berücksichtigt dabei das entsprechende internationale
+Recht.
 
 7
 8
@@ -202,16 +214,16 @@ Eingefügt durch Ziff. I 3 des BG vom 13 Dez. 1996, in Kraft seit 1. April 1998
 3
 
 941.41
-
 Art. 9
 
 Sprengstoffe
 
 Herstellung sowie Ein-, Aus- und Durchfuhr10
 
-1 Sprengmittel und Schiesspulver dürfen nur mit einer Bewilligung des Bundes in
+1 Sprengmittel und Schiesspulver dürfen nur mit einer Bewilligung des Bundes in der
 
-der Schweiz hergestellt oder eingeführt werden. Wer die Bewilligung erhält, Sprengmittel und Schiesspulver herzustellen, darf sie auch im Inland verkaufen. Eine Bewilligung nach der Waffengesetzgebung für die Einfuhr von Schiesspulver gilt als
+Schweiz hergestellt oder eingeführt werden. Wer die Bewilligung erhält, Sprengmittel und Schiesspulver herzustellen, darf sie auch im Inland verkaufen. Eine
+Bewilligung nach der Waffengesetzgebung für die Einfuhr von Schiesspulver gilt als
 Einfuhrbewilligung nach diesem Gesetz.11
 1bis Die Aus- und die Durchfuhr von Sprengmitteln und Schiesspulver richten sich:
 
@@ -225,30 +237,28 @@ b.
 nach der Güterkontrollgesetzgebung, wenn das Sprengmittel oder das
 Schiesspulver nicht auch von der Kriegsmaterialgesetzgebung erfasst ist.12
 
-2
+2 Pyrotechnische Gegenstände dürfen nur mit einer Bewilligung des Bundes herge-
 
-Pyrotechnische Gegenstände dürfen nur mit einer Bewilligung des Bundes hergestellt oder eingeführt werden. Der Bundesrat regelt Erteilung, Entzug und Erlöschen
+stellt oder eingeführt werden. Der Bundesrat regelt Erteilung, Entzug und Erlöschen
 der Bewilligungen. Er kann von der Bewilligungspflicht für einzelne Produkte oder
 Produktegruppen absehen, sofern die Sicherheit durch andere Vorkehren gewährleistet ist.13
-
-3
-
-...14
+3 ...14
 
 Art. 10
 
 Bewilligung zum Verkauf im Inland
 
-1
+1 Wer
 
-Wer im Inland mit Sprengmitteln oder pyrotechnischen Gegenständen handelt, bedarf einer Bewilligung. Der Bundesrat regelt Erteilung, Entzug und Erlöschen der
+im Inland mit Sprengmitteln oder pyrotechnischen Gegenständen handelt,
+bedarf einer Bewilligung. Der Bundesrat regelt Erteilung, Entzug und Erlöschen der
 Bewilligungen. Er kann von der Bewilligungspflicht für einzelne Produkte oder Produktegruppen absehen, sofern die Sicherheit durch andere Vorkehren gewährleistet
 ist.15
 
-2 Die Bewilligung wird von dem Kanton erteilt, in welchem der Verkäufer seine ge-
+2 Die Bewilligung wird von dem Kanton erteilt, in welchem der Verkäufer seine
 
-schäftliche Niederlassung hat; bei Niederlassungen in mehreren Kantonen haben sich
-diese vorher zu verständigen.
+geschäftliche Niederlassung hat; bei Niederlassungen in mehreren Kantonen haben
+sich diese vorher zu verständigen.
 3 Die Bewilligung gilt für den Verkauf in der ganzen Schweiz. Im Detailhandel mit
 
 pyrotechnischen Gegenständen für Vergnügungszwecke gilt sie nur im Kanton, der
@@ -265,18 +275,21 @@ sie ausgestellt hat.
 
 4
 
-Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
-Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
-Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998 (AS 1998
-990 992; BBl 1996 II 1042).
+Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001über die Straffung der
+Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
+verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
+Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001über die Straffung der
+Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
+verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
+Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001über die Straffung der
+Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
+verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
+Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998
+(AS 1998 990 992; BBl 1996 II 1042).
 Aufgehoben durch Ziff. I 3 des BG vom 22. Juni 2001, in Kraft seit 1. März 2002
 (AS 2002 258).
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998 (AS 1998
-990 992; BBl 1996 II 1042).
+Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998
+(AS 1998 990 992; BBl 1996 II 1042).
 
 Sprengstoffgesetz
 
@@ -304,12 +317,12 @@ Art. 12
 
 Erwerbsschein
 
-1 Wer als Verbraucher Sprengmittel beziehen will,
+1 Wer als Verbraucher Sprengmittel beziehen will, bedarf eines Erwerbsscheines;
 
-bedarf eines Erwerbsscheines;
 dieser ist dem Verkäufer vor dem Bezug der Ware zu übergeben und von ihm aufzubewahren.
+2 Der Erwerbsschein nennt Name, Vorname, Geburtsdatum und Wohnort des Käu-
 
-2 Der Erwerbsschein nennt Name, Vorname, Geburtsdatum und Wohnort des Käufers, Art und Menge der Sprengmittel sowie Zweck und Ort der Verwendung. Bei
+fers, Art und Menge der Sprengmittel sowie Zweck und Ort der Verwendung. Bei
 Unternehmen und Amtsstellen sind der Sitz sowie die Personalien der für sie handelnden Personen anzugeben.
 3 Der Erwerbsschein wird vom Kanton ausgestellt, in dem der Käufer wohnt oder
 
@@ -320,11 +333,11 @@ besteht.
 
 will, hat der zuständigen Behörde des Verwendungsortes die Angaben nach Absatz 2
 zu machen.
-5
-Der Bundesrat erlässt Vorschriften über den Bezug von pyrotechnischen Gegenständen, die für industrielle, technische oder landwirtschaftliche Zwecke verwendet
+5 Der Bundesrat erlässt Vorschriften über den Bezug von pyrotechnischen Gegen-
+
+ständen, die für industrielle, technische oder landwirtschaftliche Zwecke verwendet
 werden. Er kann die Voraussetzungen zum Bezug erleichtern oder von Auflagen
 ganz befreien, wenn die Sicherheit durch andere Vorkehren gewährleistet ist.16
-
 Art. 13
 
 Kleinverbraucher
@@ -335,8 +348,8 @@ Mengen benötigt.
 
 16
 
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998 (AS 1998
-990 992; BBl 1996 II 1042).
+Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998
+(AS 1998 990 992; BBl 1996 II 1042).
 
 5
 
@@ -357,13 +370,14 @@ Sprengausweis
 1 Sprengladungen dürfen nur von Personen oder unter der Aufsicht von Personen
 
 vorbereitet und gezündet werden, die einen Sprengausweis besitzen.
-2 Das gilt auch für die Verwendung pyrotechnischer Gegenstände, die für industri-
+2 Das gilt auch für die Verwendung pyrotechnischer Gegenstände, die für indus-
 
-elle, technische oder landwirtschaftliche Zwecke bestimmt sind. Der Bundesrat kann
-dieses Erfordernis auf bestimmte Arten beschränken.
-3 Der Bundesrat erlässt nach Anhören der Kantone, der Schweizerischen Unfallversicherungsanstalt sowie der interessierten Wirtschaftskreise und Berufsverbände
+trielle, technische oder landwirtschaftliche Zwecke bestimmt sind. Der Bundesrat
+kann dieses Erfordernis auf bestimmte Arten beschränken.
+3 Der Bundesrat erlässt nach Anhören der Kantone, der Schweizerischen Unfallver-
+
+sicherungsanstalt sowie der interessierten Wirtschaftskreise und Berufsverbände
 Vorschriften über:
-
 a.
 
 die Kategorien von Ausweisen;
@@ -405,7 +419,9 @@ Gewähr besteht.
 
 6
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Erlass vorgenommen.
 
 Sprengstoffgesetz
 
@@ -433,8 +449,8 @@ Verantwortung in Fabrikationsbetrieben
 
 1 Betriebe, die Sprengmittel oder pyrotechnische Gegenstände herstellen, haben die
 
-für die Herstellung, das Lagern und den Versand verantwortlichen Personen zu bezeichnen. Sie dürfen dafür nur Personen einsetzen, welche die nötigen persönlichen
-und fachlichen Voraussetzungen erfüllen.
+für die Herstellung, das Lagern und den Versand verantwortlichen Personen zu
+bezeichnen. Sie dürfen dafür nur Personen einsetzen, welche die nötigen persönlichen und fachlichen Voraussetzungen erfüllen.
 2 Dies gilt auch für Betriebe, die Munition herstellen, soweit sie Sprengmittel ver-
 
 wenden.
@@ -447,9 +463,10 @@ Verpackung
 müssen so beschaffen und bezeichnet sein, dass eine Gefährdung von Leben und Gut
 ausgeschlossen ist.
 2 Zündmittel dürfen nicht zusammen mit Sprengstoffen verpackt werden.
-3 Auf den Verpackungen und Behältern, in denen Sprengstoffe oder Zündmittel ab-
+3 Auf
 
-gegeben werden, sind anzugeben:
+den Verpackungen und Behältern, in denen Sprengstoffe oder Zündmittel
+abgegeben werden, sind anzugeben:
 a.
 
 die Art und Menge des Sprengstoffes oder der Zündmittel;
@@ -479,10 +496,13 @@ teln getrennt zu lagern.
 
 Sprengstoffe
 
-2 Die Sprengmittellager der Hersteller, Importeure und Verkäufer sind nach den an-
+2 Die
 
-erkannten Regeln der Sicherheitstechnik einzurichten und zu unterhalten; sie müssen
-insbesondere gegenüber Wohnsiedlungen, öffentlichen Verkehrswegen und Betrieben, die der Allgemeinheit dienen, einen ausreichenden Sicherheitsabstand aufweisen.
+Sprengmittellager der Hersteller, Importeure und Verkäufer sind nach den
+anerkannten Regeln der Sicherheitstechnik einzurichten und zu unterhalten; sie müssen insbesondere gegenüber Wohnsiedlungen, öffentlichen Verkehrswegen und
+Betrieben, die der Allgemeinheit dienen, einen ausreichenden Sicherheitsabstand
+aufweisen.
+
 3 Der Bundesrat bestimmt, welchen Sicherheitsanforderungen Verbrauchermagazine
 
 mit Bezug auf den Standort, die Bauweise und die Einrichtung genügen müssen und
@@ -491,7 +511,10 @@ Art. 21
 
 Lagern und Aufbewahren von pyrotechnischen Gegenständen
 
-Der Bundesrat kann das Lagern und Aufbewahren von pyrotechnischen Gegenständen, insbesondere wenn sie gegen äussere Einwirkungen unempfindlich sind, an erleichterte Voraussetzungen knüpfen. Er kann ferner das Aufbewahren solcher Gegenstände in Verkaufsräumen verbieten, beschränken oder von Bedingungen abhängig machen.
+Der Bundesrat kann das Lagern und Aufbewahren von pyrotechnischen Gegenständen, insbesondere wenn sie gegen äussere Einwirkungen unempfindlich sind, an
+erleichterte Voraussetzungen knüpfen. Er kann ferner das Aufbewahren solcher
+Gegenstände in Verkaufsräumen verbieten, beschränken oder von Bedingungen
+abhängig machen.
 Art. 22
 
 Sicherung
@@ -510,7 +533,8 @@ Massnahmen zum Schutze der Arbeitnehmer
 
 technischen Gegenständen umgehen, müssen ausserdem alle anderen Massnahmen
 zum Schutze der Arbeitnehmer treffen, die nach den Erfahrungen notwendig, nach
-dem Stande der Technik anwendbar und den Verhältnissen des Betriebes oder Unternehmens angemessen sind.
+dem Stande der Technik anwendbar und den Verhältnissen des Betriebes oder
+Unternehmens angemessen sind.
 2 Die
 
 Bestimmungen über die Unfallverhütung nach dem Bundesgesetz vom
@@ -524,26 +548,29 @@ Beförderung
 
 dem Weg nach und von den Verwendungsorten nur von Personen befördert werden,
 die darin unterrichtet sind.
-2 Sprengstoffe und detonierende Zündmittel dürfen nur in getrennten Behältern be-
+2 Sprengstoffe
 
-fördert werden. Dies gilt auch für den Transport vom Verbrauchermagazin zum
+und detonierende Zündmittel dürfen nur in getrennten Behältern
+befördert werden. Dies gilt auch für den Transport vom Verbrauchermagazin zum
 Verwendungsort.
+
 18
 19
 
 8
 
 SR 832.20
-Fassung gemäss Ziff. 14 des Anhangs zum BG vom 20. März 1981 über die Unfallversicherung, in Kraft seit 1. Jan. 1984 (SR 832.20, 832.201 Art. 1 Abs. 1).
+Fassung gemäss Ziff. 14 des Anhangs zum BG vom 20. März 1981 über die
+Unfallversicherung, in Kraft seit 1. Jan. 1984 (SR 832.20, 832.201 Art. 1 Abs. 1).
 
 Sprengstoffgesetz
 
 941.41
 
-3 Der Bundesrat erlässt Vorschriften über die Beförderung von pyrotechnischen Ge-
+3 Der
 
-genständen, wobei er von den für Sprengmittel geltenden Bestimmungen abweichen
-darf.
+Bundesrat erlässt Vorschriften über die Beförderung von pyrotechnischen
+Gegenständen, wobei er von den für Sprengmittel geltenden Bestimmungen abweichen darf.
 Art. 25
 
 Verwendung zum Sprengen
@@ -571,10 +598,11 @@ technische Gegenstände hergestellt, gelagert oder verwendet werden, haftet für
 Schaden, der durch die Explosion solcher Mittel oder Gegenstände verursacht wird.
 Im übrigen gelten die allgemeinen Bestimmungen des Obligationenrechts20 über die
 unerlaubten Handlungen.
-2 Von der Haftpflicht wird befreit, wer beweist, dass der Schaden durch höhere Ge-
+2 Von
 
-walt oder durch grobes Verschulden des Geschädigten oder eines Dritten verursacht
-worden ist.
+der Haftpflicht wird befreit, wer beweist, dass der Schaden durch höhere
+Gewalt oder durch grobes Verschulden des Geschädigten oder eines Dritten verursacht worden ist.
+
 3 Bund, Kantone und Gemeinden haften ebenfalls nach diesen Bestimmungen.
 
 6. Abschnitt:
@@ -584,9 +612,11 @@ Art. 28
 
 Zuständigkeit
 
-1 Die Kantone überwachen den Verkehr mit Sprengmitteln und pyrotechnischen Ge-
+1 Die
 
-genständen.
+Kantone überwachen den Verkehr mit Sprengmitteln und pyrotechnischen
+Gegenständen.
+
 2 Die Zollverwaltung überwacht die Einfuhr von pyrotechnischen Gegenständen.
 
 20
@@ -669,9 +699,10 @@ Zentralstelle, Sprengstoffliste
 1 Zur Bekämpfung von Sprengstoffdelikten wird bei der vom Bundesrat bezeichne-
 
 ten Verwaltungseinheit eine Zentralstelle errichtet.
-2 Die Zentralstelle führt eine Liste der Sprengmittel. Diese hat informatorischen Charakter und wird den Kantonen und der Schweizerischen Unfallversicherungsanstalt
-periodisch mitgeteilt.
+2 Die Zentralstelle führt eine Liste der Sprengmittel. Diese hat informatorischen Cha-
 
+rakter und wird den Kantonen und der Schweizerischen Unfallversicherungsanstalt
+periodisch mitgeteilt.
 Art. 3424
 
 Unfallversicherungsgesetz
@@ -701,9 +732,11 @@ Art. 36
 
 Rechtsschutz
 
-1 Verfügungen über Spreng- und andere Verwendungsausweise unterliegen der Be-
+1 Verfügungen
 
-schwerde an die vom Bundesrat als zuständig bezeichnete Verwaltungseinheit.27
+über Spreng- und andere Verwendungsausweise unterliegen der
+Beschwerde an die vom Bundesrat als zuständig bezeichnete Verwaltungseinheit.27
+
 23
 
 24
@@ -711,15 +744,17 @@ schwerde an die vom Bundesrat als zuständig bezeichnete Verwaltungseinheit.27
 26
 27
 
-Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
+Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001über die Straffung der
+Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
+verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
 Fassung gemäss Anhang Ziff. 14 des Unfallversicherungsgesetzes, in Kraft seit
 1. Jan. 1984 (SR 832.20, 832.201 Art. 1 Abs. 1).
 SR 832.20
 Eingefügt durch Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998
 (AS 1998 990 992; BBl 1996 II 1042).
-Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
+Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001 über die Straffung der
+Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
+verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
 
 11
 
@@ -741,7 +776,8 @@ Unbefugter Verkehr
 1. Wer ohne Bewilligung oder entgegen Verboten dieses Gesetzes mit Sprengmitteln
 oder pyrotechnischen Gegenständen verkehrt, insbesondere solche herstellt, lagert,
 besitzt, einführt, abgibt, bezieht, verwendet oder vernichtet,
-wer unrichtige oder unvollständige Angaben macht, die für die Erteilung einer Bewilligung gemäss diesem Gesetz von Bedeutung sind,
+wer unrichtige oder unvollständige Angaben macht, die für die Erteilung einer
+Bewilligung gemäss diesem Gesetz von Bedeutung sind,
 wer eine mit solchen Angaben erwirkte Bewilligung verwendet,
 wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bestraft. Handelt
 der Täter fahrlässig, so ist die Strafe Haft oder Busse.
@@ -764,15 +800,16 @@ Widerhandlungen in Geschäftsbetrieben, durch Beauftragte u. dgl.
 
 1 Wird eine Widerhandlung beim Besorgen der Angelegenheiten einer juristischen
 
-Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung geschäftlicher oder dienstlicher Verrichtungen für einen andern begangen, so finden die Strafbestimmungen auf
-diejenigen natürlichen Personen Anwendung, welche die Tat verübt haben.
+Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung geschäftlicher oder dienstlicher Verrichtungen für einen andern begangen, so finden die Strafbestimmungen
+auf diejenigen natürlichen Personen Anwendung, welche die Tat verübt haben.
 
 28
 
 12
 
-Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
+Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001 über die Straffung der
+Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
+verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
 
 Sprengstoffgesetz
 
@@ -791,14 +828,16 @@ Art. 40
 
 Verhältnis zu anderen Strafgesetzen
 
-1 Die Artikel 224–226 des Strafgesetzbuches29 schliessen Strafen nach diesem Ge-
+1 Die
 
-setz nur aus, wenn sie die Tat nach dem Unrechtsgehalt und dem Verschulden allseitig abgelten.
+Artikel 224–226 des Strafgesetzbuches29 schliessen Strafen nach diesem
+Gesetz nur aus, wenn sie die Tat nach dem Unrechtsgehalt und dem Verschulden allseitig abgelten.
+
 2 und 3 ...30
-4 Die Strafbestimmungen dieses Gesetzes gehen den Artikeln 32 und 33 des Bundes-
 
-gesetzes vom 21. März 196931 über den Verkehr mit Giften und den Artikeln 112
-und 113 des Unfallversicherungsgesetzes32 vor.33
+4 Die Strafbestimmungen dieses Gesetzes gehen den Artikeln 49 und 50 des Chemi-
+
+kaliengesetzes vom 15. Dezember 200031 und den Artikeln 112 und 113 des Unfallversicherungsgesetzes vom 20. März 198132 vor.33
 Art. 41
 
 Strafverfolgung
@@ -826,12 +865,14 @@ nisatorischen Bestimmungen; ...35
 
 SR 311.0
 Aufgehoben durch Art. 45 des Kriegsmaterialgesetzes vom 13. Dez. 1996 (SR 514.51).
-SR 813.0
+SR 813.1
 SR 832.20
-Fassung gemäss Ziff. 14 des Anhangs zum BG vom 20. März 1981 über die Unfallversicherung, in Kraft seit 1. Jan. 1984 (SR 832.20, 832.201 Art. 1 Abs. 1).
-Aufgehoben durch Ziff. I des BG vom 13. Dez. 1996 (AS 1998 990 992; BBl 1996 II
-1042).
-Zweiter Halbsatz aufgehoben durch Ziff. II 54 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991
+Fassung gemäss Anhang Ziff. II 5 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft
+seit 1. Aug. 2005 (SR 813.1; AS 2005 2293).
+Aufgehoben durch Ziff. I des BG vom 13. Dez. 1996 (AS 1998 990 992;
+BBl 1996 II 1042).
+Zweiter Halbsatz aufgehoben durch Ziff. II 54 des BG vom 15. Dez. 1989 über die
+Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991
 (AS 1991 362 369; BBl 1988 II 1333).
 
 13
@@ -862,7 +903,8 @@ kantonalen Behörde um eine Bewilligung nachzusuchen.
 dass ihr Inhaber spätestens ein Jahr nach Erteilung der Bewilligung über die vorgeschriebenen Sprengmittellager verfügt.
 3 Kleinverbraucher haben innert sechs Monaten nach Inkrafttreten des Gesetzes alle
 
-noch vorrätigen Sprengmittel der Bezugsstelle gegen angemessene Vergütung zurückzugeben oder dafür einen Erwerbsschein einzuholen.
+noch vorrätigen Sprengmittel der Bezugsstelle gegen angemessene Vergütung
+zurückzugeben oder dafür einen Erwerbsschein einzuholen.
 4 Zur Rückgabe der Sprengmittel an die Bezugsstelle sind auch Verkäufer verpflich-
 
 tet, die das Geschäft aufgeben oder keine Bewilligung mehr erhalten.
