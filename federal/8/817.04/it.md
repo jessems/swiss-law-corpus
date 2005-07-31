@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643"
 title: "Ordinanza del 1° marzo 1995 sugli oggetti d'uso (OUso)"
 short: "OUso"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1643_1643_1643-20040501-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1643_1643_1643-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli oggetti d’uso
 817.04
 
 (OUso)
-del 1° marzo 1995 (Stato 2 marzo 2004)
+del 1° marzo 1995 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 37 e 38 della legge del 9 ottobre 19921 sulle derrate alimentari,
@@ -383,7 +383,7 @@ utensili per cottura o cottura al forno, contenitori e recipienti di conservazio
 2 Se un oggetto si compone di recipiente e coperchio, entrambi sono esaminati alle
 
 medesime condizioni. La somma dei due valori di rilascio per il piombo e per il
-cadmio viene riferita alla superficie (cpv.1 lett. a) oppure al volume (cpv. 1 lett. b e
+cadmio viene riferita alla superficie (cpv. 1 lett. a) oppure al volume (cpv. 1 lett. b e
 c) del solo recipiente. Per la valutazione valgono i valori limite in mg/dm2 o mg/l
 stabiliti nel capoverso 1 per il recipiente corrispondente.10
 
@@ -454,7 +454,8 @@ Definizione
 
 1 I cosmetici sono sostanze o preparazioni, che sono destinate a venire a contatto
 
-esterno con diverse parti del corpo umano (epidermide, capelli, sistema pilifero, unghie, labbra, regioni genitali esterne) oppure con i denti o le mucose della cavità
+esterno con diverse parti del corpo umano (epidermide, capelli, sistema pilifero,
+unghie, labbra, regioni genitali esterne) oppure con i denti o le mucose della cavità
 orale. Essi servono esclusivamente o soprattutto a proteggerle, a mantenerle in
 buono stato, a pulirle, a profumarle od a deodorarle oppure a modificarne l’aspetto.
 2 Essi agiscono localmente sulla pelle sana ed i suoi organi, sulle mucose della bocca
@@ -474,8 +475,8 @@ inoltre fissare le esigenze di purezza dei cosmetici.
 
 11
 
-Ora: nona edizione. Non pubblicata nella RU; ottenibile presso l’UFCL, Distribuzione
-pubblicazioni, 3003 Berna.
+Ora: nona edizione. Non pubblicata nella RU; ottenibile presso l’UFCL, Vendita di
+pubblicazioni federali, 3003 Berna
 
 7
 
@@ -621,8 +622,28 @@ gli oggetti tessili destinati all’arredamento od al rivestimento di locali (bi
 
 2 Il DFI fissa in un’ordinanza (allegato 1) le esigenze valevoli per gli oggetti secon-
 
-do il capoverso 1, ne regola l’apprezzamento dell’infiammabilità e della combustibilità ed emana prescrizioni sulle diciture che devono figurare su tali oggetti.
-Art. 26a18
+do il capoverso 1, ne regola l’apprezzamento dell’infiammabilità e della
+combustibilità ed emana prescrizioni sulle diciture che devono figurare su tali oggetti.
+3 Per il trattamento di materiali tessili secondo il capoverso 1 lettera a non possono
+
+essere utilizzate le seguenti sostanze:
+a.
+
+arsenio e suoi composti;
+
+b.
+
+piombo e suoi composti;
+
+c.
+
+parafenilendiamina;
+
+d.
+
+acido picrico.18
+
+Art. 26a19
 
 Coloranti azoici
 
@@ -632,7 +653,7 @@ chilogrammo di prodotto più di 30 mg di ammini aromatici secondo l’allegato 3
 lista B (valore limite).
 
 Capitolo 5: Oggetti d’uso per bambini
-...19
+...20
 Art. 27
 
 Giocattoli
@@ -640,7 +661,7 @@ Giocattoli
 1 Per giocattoli si intendono tutti gli oggetti d’uso che sono concepiti o devono chia-
 
 ramente servire per essere adoperati per giocare dai bambini di età fino ai 14 anni.
-2 ...20
+2 ...21
 3 Il DFI regola in un’ordinanza (allegato 1):
 
 a.
@@ -651,7 +672,29 @@ b.
 
 le iscrizioni sui giocattoli;
 
-c.21 la delimitazione rispetto agli oggetti che non sono considerati giocattoli.
+c.22 la delimitazione rispetto agli oggetti che non sono considerati giocattoli.
+
+18
+
+19
+20
+21
+22
+
+10
+
+Introdotto dal n. II 16 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1°
+ago. 2005 (RU 2005 2695).
+Introdotto dal n. I dell’O del 27 mar. 2002 (RU 2002 669). Nuovo testo giusta il n. I
+dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 1111).
+Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 669).
+Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 669).
+Introdotta dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 669).
+
+817.04
+
+Oggetti d'uso
+
 Art. 28
 
 Oggetti per poppanti e bambini piccoli
@@ -670,42 +713,24 @@ b.
 2 Il contenuto di zinco degli oggetti menzionati nel capoverso 1 può essere al mas-
 
 simo di 0,5 per cento in massa (valore limite).
-
-18
-19
-20
-21
-
-10
-
-Introdotto dal n. I dell’O del 27 mar. 2002 (RU 2002 669). Nuovo testo giusta il n. I
-dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 1111).
-Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 669).
-Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 669).
-Introdotta dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 669).
-
-817.04
-
-Oggetti d'uso
-
 3 I biberon per poppanti e bambini piccoli devono recare un’avvertenza che metta in
 
 guardia dai danni ai denti dovuti al consumo prolungato di bevande zuccherate o
-agrodolci (suzione continua). L’avvertenza deve figurare nelle tre lingue ufficiali.22
+agrodolci (suzione continua). L’avvertenza deve figurare nelle tre lingue ufficiali.23
 4 I succhiotti e le tettarelle, gli anelli di dentizione, i giocattoli in materiale plastico
 
 con parti destinate a essere messe in bocca o che potrebbero verosimilmente esserlo,
 possono contenere al massimo lo 0,1 per cento in massa di esteri dell’acido ftalico
-(valore limite).23
+(valore limite).24
 
-Capitolo 6:24 Colori per dipingere, articoli per disegno e pittura25
+Capitolo 6:25 Colori per dipingere, articoli per disegno e pittura26
 Art. 29
 
 Campo d’applicazione
 
 Le disposizioni di questo capitolo sono applicabili agli articoli per pittura e disegno,
 come matite a grafite e a colori, penne di fibre e a biglia, colori ad acquarello e
-gessetti per colorare (gessetti a cera, a olio e asciutti) e gomme per cancellare.26 Esse
+gessetti per colorare (gessetti a cera, a olio e asciutti) e gomme per cancellare.27 Esse
 non sono applicabili agli inchiostri, all’inchiostro di China, alle vernici correttrici,
 alle colle ed ai diluenti.
 Art. 30
@@ -715,23 +740,10 @@ Esigenze particolari
 1 Per la fabbricazione di oggetti secondo l’articolo 29 non devono essere impiegate
 
 sostanze (coloranti, pigmenti, solventi, plastificanti, sostanze di carica e conservanti)
-in quantitativi od in modo tali da mettere in pericolo la salute. La dose letale acuta
-per via orale (art. 4 cpv. 4 dell’O del 19 set. 198327 sui veleni) della formulazione
-totale non dev’essere inferiore a 2000 mg/kg di peso corporeo.
-2 È permesso aromatizzare o profumare tali oggetti unicamente per coprire odori
+in quantitativi o in modo tale da mettere in pericolo la salute. La dose letale acuta
+per via orale della formulazione totale non dev’essere inferiore a 2000 mg/kg di peso
+corporeo.28
 
-sgradevoli. A tale scopo non devono essere usate sostanze che richiamino delle derrate alimentari, per esempio aroma di mela.
-3 Le allusioni come «non tossico» o «esente da veleni» non sono ammesse.
-
-Art. 31
-
-Rivestimenti di colori per dipingere e di articoli per disegno o pittura
-
-I rivestimenti delle matite a grafite, delle matite a colori, delle penne a fibre, delle
-penne a biglia e a feltro, dei pennelli e di oggetti simili devono essere resistenti alla
-saliva e, nei test standardizzati, possono cedere al massimo le seguenti quantità di
-sostanze tossiche (valori limite):28
-22
 23
 24
 25
@@ -747,8 +759,9 @@ Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 200
 (RU 2002 669).
 Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 669).
-RS 813.01
-Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 144).
+Nuovo testo giusta il n. II 16 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
 
 11
 
@@ -756,6 +769,20 @@ Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 144).
 
 Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
+2 È permesso aromatizzare o profumare tali oggetti unicamente per coprire odori
+
+sgradevoli. A tale scopo non devono essere usate sostanze che richiamino delle
+derrate alimentari, per esempio aroma di mela.
+3 Le allusioni come «non tossico» o «esente da veleni» non sono ammesse.
+
+Art. 31
+
+Rivestimenti di colori per dipingere e di articoli per disegno o pittura
+
+I rivestimenti delle matite a grafite, delle matite a colori, delle penne a fibre, delle
+penne a biglia e a feltro, dei pennelli e di oggetti simili devono essere resistenti alla
+saliva e, nei test standardizzati, possono cedere al massimo le seguenti quantità di
+sostanze tossiche (valori limite):29
 –
 
 antimonio
@@ -819,7 +846,13 @@ Art. 32
 Colori ad acquarello
 
 In riferimento al peso del campione non trattato (prima di una eventuale estrazione
-di grasso, olio o sostanze simili), nei test standardizzati i colori ad acquarello possono cedere al massimo le seguenti quantità di sostanze tossiche (valori limite):29
+di grasso, olio o sostanze simili), nei test standardizzati i colori ad acquarello possono cedere al massimo le seguenti quantità di sostanze tossiche (valori limite):30
+
+29
+30
+
+12
+
 –
 
 antimonio
@@ -862,6 +895,13 @@ mercurio
 
 60 mg/kg
 
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 144).
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 144).
+
+817.04
+
+Oggetti d'uso
+
 –
 
 somma delle amine aromatiche, dosate come
@@ -878,29 +918,16 @@ stessa azione biologica
 
 5 mg/kg
 
-Art. 3330
+Art. 3331
 
 Mine, gessetti
 
 Le mine di matite a grafite e di matite a colori, le matite per le materie plastiche, i
 gessetti, gli inchiostri per penne a biglia e per matite di fibra nonché gli articoli
-29
-30
-
-12
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 144).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 669).
-
-817.04
-
-Oggetti d'uso
-
 simili possono cedere i quantitativi massimi di sostanze tossiche solubili indicate
 nell’articolo 32, riferite al peso del campione non trattato (prima di eventuale estrazione di grasso, olio e sostanze simili).
 
-Capitolo 7:31 Altri oggetti d’uso
+Capitolo 7:32 Altri oggetti d’uso
 Art. 34
 
 Generatori aerosol
@@ -932,10 +959,23 @@ Fiammiferi
 2 I fiammiferi possono essere venduti unicamente in imballaggi, pacchetti e scatole
 
 recanti la ditta del fabbricante o la sua marca depositata.
-3 L’imballaggio posto a diretto contatto con i fiammiferi (scatola, bustine di fiammi-
 
-feri da staccare ecc.) dev’essere di materiale resistente e tale da garantire un’adeguata protezione. Sono riservate le prescrizioni dell’allegato 1 dell’ordinanza del
-5 novembre 198632 sul trasporto pubblico.
+31
+32
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 669).
+Originario cap. 6.
+
+13
+
+817.04
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+3 L’imballaggio posto a diretto contatto con i fiammiferi (scatola, bustine di fiammiferi da staccare ecc.) dev’essere di materiale resistente e tale da garantire un’adeguata protezione. Sono riservate le prescrizioni dell’allegato 1 dell’ordinanza del
+5 novembre 198633 sul trasporto pubblico.
+
 Art. 37
 
 Articolo per scherzi
@@ -943,10 +983,6 @@ Articolo per scherzi
 1 Gli articoli per scherzi e gli oggetti destinati a scopi simili non devono contenere
 
 sostanze pericolose per la salute. Sono segnatamente vietate le seguenti sostanze:
-
-31
-32
-
 a.
 
 le parti metalliche;
@@ -955,15 +991,6 @@ b.
 
 la polvere della corteccia di Panama (Quillaja saponaria) ed i suoi derivati
 contenenti saponine;
-
-Originario cap. 6.
-RS 742.401
-
-13
-
-817.04
-
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 c.
 
@@ -997,19 +1024,33 @@ loro aspetto ecc., è prevedibile che essi possano venir confusi, in particolar 
 bambini, con delle derrate alimentari, e quindi possono essere succhiati od ingeriti,
 mettendo in tal modo in pericolo la salute.
 
-Capitolo 8:33 Informazione
+Capitolo 8:34 Informazione
 Art. 38
 Le autorità cantonali di esecuzione informano l’Ufficio federale sulle contestazioni
 di oggetti d’uso da esse intimate, quando:
+
+33
+34
+
+14
+
 a.
 
 esiste un pericolo acuto per la salute;
 
 b.
 
-gli oggetti contestati sono stati consegnati ad un numero imprecisato di consumatori ed è minacciata la popolazione di parecchi Cantoni.
+gli oggetti contestati sono stati consegnati ad un numero imprecisato di
+consumatori ed è minacciata la popolazione di parecchi Cantoni.
 
-Capitolo 9:34 Disposizioni finali
+RS 742.401
+Originario cap. 7.
+
+817.04
+
+Oggetti d'uso
+
+Capitolo 9:35 Disposizioni finali
 Art. 39
 
 Disposizioni transitorie
@@ -1027,45 +1068,35 @@ valgono, in deroga al capoverso 1, le disposizioni transitorie fissate dal DFI.
 
 essere rinnovate entro il 30 giugno 1998. Le autorizzazioni non rinnovate entro tale
 termine sono considerate scadute.
-
-33
-34
-
-14
-
-Originario cap. 7.
-Originario cap. 8.
-
-817.04
-
-Oggetti d'uso
-
 Art. 40
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
-Disposizioni finali della modificazione del 19 dicembre 199735
+Disposizioni finali della modificazione del 19 dicembre 199736
 Gli oggetti d’uso possono ancora essere consegnati al consumatore secondo il diritto
-anteriore (versione del 1° marzo 199536) sino al 31 dicembre 1999.
+anteriore (versione del 1° marzo 199537) sino al 31 dicembre 1999.
 
-Disposizioni finali della modificazione del 27 marzo 200237
+Disposizioni finali della modificazione del 27 marzo 200238
 1 Gli oggetti d’uso possono essere ancora fabbricati, imballati, caratterizzati, impor-
 
 tati e consegnati ai consumatori secondo il vecchio diritto fino al 30 aprile 2004.
 2 Il termine transitorio non è applicabile all’art. 28 cpv. 4.
 
-Disposizioni finali della modificazione del 15 dicembre 200338
+Disposizioni finali della modificazione del 15 dicembre 200339
 I prodotti tessili che contengono fibre riciclate e possono emettere ammini aromatici
-provenienti dalla tintura di tali fibre possono essere consegnati ai consumatori soltanto fino al 31 dicembre 2004, sempre che il prodotto tessile non contenga più di
+provenienti dalla tintura di tali fibre possono essere consegnati ai consumatori
+soltanto fino al 31 dicembre 2004, sempre che il prodotto tessile non contenga più di
 70 mg di ammini aromatici per chilogrammo (valore limite).
 
 35
 36
 37
 38
+39
 
+Originario cap. 8.
 RU 1998 144
 RU 1995 1643
 RU 2002 669
@@ -1082,70 +1113,54 @@ Allegato 1
 Lista delle ordinanze del Dipartimento, promulgate in virtù delle
 disposizioni di delega della presente ordinanza
 
-39
-40
-41
-42
-43
-44
-45
-
 16
 
 a.
 
 ad articolo 2, capoverso 2:
 Ordinanza sui requisiti igienico-microbiologici delle derrate alimentari, degli
-oggetti d’uso, dei locali, degli impianti e del personale39
+oggetti d’uso, dei locali, degli impianti e del personale
 
 b.
 
 ad articolo 11 capoverso 1:
-Ordinanza sui materiali ed oggetti di plastica40
+Ordinanza sui materiali ed oggetti di plastica
 
 c.
 
 ad articolo 15 capoverso 1:
-Ordinanza sulle pellicole di cellulosa rigenerata41
+Ordinanza sulle pellicole di cellulosa rigenerata
 
 d.
 
 ad articolo 22:
-Ordinanza sui cosmetici42
+Ordinanza sui cosmetici
 
 e.
 
 ad articolo 26 capoverso 2:
-Ordinanza sulla combustibilità dei materiali tessili43
+Ordinanza sulla combustibilità dei materiali tessili
 
 f.
 
 ad articolo 27 capoverso 3:
-Ordinanza sulla sicurezza dei giocattoli44
+Ordinanza sulla sicurezza dei giocattoli
 
 g.
 
 ad articolo 34 capoverso 2:
-Ordinanza sui generatori aerosol45
-
-RS 817.051
-RS 817.041.1
-RS 817.041.5
-RS 817.042.1
-RS 817.043.1
-RS 817.044.1
-RS 817.045.1
+Ordinanza sui generatori aerosol
 
 817.04
 
 Oggetti d'uso
 
-Allegato 246
+Allegato 240
 (art. 21 cpv. 3)
 
 Lista indicativa per categorie di cosmetici
 
-46
+40
 
 –
 
@@ -1222,8 +1237,18 @@ Prodotti per la cura e il trucco delle unghie
 
 Prodotti per le cure intime esterne
 
-Nuovo testo giusta il n. II dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 669).
+–
+
+Prodotti solari
+
+–
+
+Prodotti per abbronzamento senza sole
+
+Nuovo testo giusta il n. II dell’O del 27 mar. 2002 (RU 2002 669). Aggiornato dal n. II 16
+dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con
+l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005
+2695).
 
 17
 
@@ -1235,29 +1260,17 @@ Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 –
 
-Prodotti solari
-
-–
-
-Prodotti per abbronzamento senza sole
-
-–
-
 Prodotti per schiarire la pelle
 
 –
 
 Prodotti antirughe
 
-–
-
-Sostanze repellenti per gli insetti
-
 817.04
 
 Oggetti d'uso
 
-Allegato 347
+Allegato 341
 (art. 26a)
 
 A. Oggetti d’uso che non possono contenere coloranti azoici ai sensi
@@ -1394,7 +1407,7 @@ p-cresidina
 212-658-8
 204-419-1
 
-47
+41
 
 612-137-00-9
 
