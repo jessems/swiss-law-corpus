@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491"
 title: "Ordonnance du 1<sup>er</sup> mars 1995 sur les denrées alimentaires (ODAI)"
 short: "ODAl"
 lang: "fr"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1491_1491_1491-20050301-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1491_1491_1491-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les denrées alimentaires
 817.02
 
 (ODAl)
-du 1er mars 1995 (Etat le 22 février 2005)
+du 1er mars 1995 (Etat le 12 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu la loi du 9 octobre 1992 sur les denrées alimentaires (LDAl)1,
@@ -4886,7 +4886,7 @@ le fin finot: semoule moulue fine et nettoyée;
 
 g.
 
-la farine: grains finement moulus dont la plupart des particules ont une grosseur inférieure à 180 µm;
+la farine: grains finement moulus dont la plupart des particules ont une grosseur inférieure à 180 μm;
 
 h.
 
@@ -6572,7 +6572,7 @@ de la portée des enfants;
 
 c.
 
-dans le cas des compléments alimentaires contenant du sélénium, une indication selon laquelle l’apport journalier de 50 µg sélénium ne doit pas être
+dans le cas des compléments alimentaires contenant du sélénium, une indication selon laquelle l’apport journalier de 50 μg sélénium ne doit pas être
 dépassée.
 
 6 L’étiquetage doit mentionner la teneur en vitamines au terme du délai de conservation.
@@ -9019,19 +9019,9 @@ Police des denrées alimentaires et de divers objets usuels
 
 destinée à la consommation humaine ne peuvent être exploités que si l’eau traitée
 répond en tout temps aux critères fixés à l’art. 275a.344
-4 Doivent être autorisés par l’office:
+4 Les procédés servant au traitement et à la désinfection de l’eau potable sont soumis
 
-a.
-
-les moyens et les procédés utilisés pour la désinfection de l’eau;
-
-b.
-
-les substances chimiques ajoutées à l’eau lors de son traitement;
-
-c.
-
-les procédés servant au traitement de l’eau.345
+à l’autorisation de l’office.345
 
 Section 2
 
@@ -9068,6 +9058,7 @@ l’eau de source. La dénomination «eau de source avec adjonction de gaz carbo
 
 344
 345
+
 346
 347
 348
@@ -9077,8 +9068,9 @@ l’eau de source. La dénomination «eau de source avec adjonction de gaz carbo
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+Nouvelle teneur selon le ch. II 15 de l'O du 18 mai 2005 sur l’abrogation et la
+modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur
+depuis le 1er août 2005 (RO 2005 2695).
 Tit. introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
@@ -9135,12 +9127,6 @@ microbiologiques.
 expertises à effectuer.
 3 Les résultats des analyses doivent être présentés à l’autorité cantonale compétente.
 
-Art. 281
-
-Traitements admis et exigences de pureté
-
-1 L’eau minérale naturelle ne doit subir aucun traitement ni aucune adjonction.
-
 350
 351
 
@@ -9154,6 +9140,11 @@ Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1e
 
 Police des denrées alimentaires et de divers objets usuels
 
+Art. 281
+
+Traitements admis et exigences de pureté
+
+1 L’eau minérale naturelle ne doit subir aucun traitement ni aucune adjonction.
 2 En dérogation à l’al. 1, sont permis:
 
 a.
@@ -9214,7 +9205,13 @@ la dénomination spécifique doit être complétée par la mention «totalement 
 
 a.
 
+130
+
 «faiblement minéralisée» si la teneur en sels minéraux, calculée comme résidu fixe, ne dépasse pas 500 mg par litre;
+
+Ordonnance sur les denrées alimentaires
+
+817.02
 
 b.
 
@@ -9224,12 +9221,6 @@ résidu fixe, ne dépasse pas 50 mg par litre;
 c.
 
 «riche en sels minéraux» si la teneur en sels minéraux, calculée comme résidu fixe, dépasse 1500 mg par litre;
-
-130
-
-Ordonnance sur les denrées alimentaires
-
-817.02
 
 d.
 
@@ -9302,7 +9293,6 @@ par la mention: «composition conforme aux résultats de l’analyse officiellem
 4 Lorsque de l’eau minérale naturelle présentant des différences importantes dans la
 
 minéralisation totale ou dans le type de minéralisation est exploitée à plusieurs sources d’un même lieu et mise sur le marché, on indiquera en plus le nom de la source.
-5 L’eau minérale naturelle provenant d’une même source ne doit pas être commercialisée sous plusieurs marques ou dénominations de fantaisie.
 
 352
 
@@ -9315,6 +9305,7 @@ Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1e
 
 Police des denrées alimentaires et de divers objets usuels
 
+5 L’eau minérale naturelle provenant d’une même source ne doit pas être commercialisée sous plusieurs marques ou dénominations de fantaisie.
 6 Si les étiquettes ou les inscriptions sur les récipients de vente contenant de l’eau
 
 minérale portent une dénomination de fantaisie, le lieu ou le nom de la source doit
@@ -14185,11 +14176,6 @@ Maximum
 50
 50
 25
-
-60
-145
-125
-
 5
 0,5
 0,5
@@ -14197,6 +14183,9 @@ Maximum
 5
 –
 
+60
+145
+125
 –
 90
 15
@@ -14264,6 +14253,8 @@ Maximum
 
 Minimum
 
+Maximum
+
 14
 0,25
 10
@@ -14276,10 +14267,7 @@ Minimum
 1
 40
 
-Maximum
-
 180
-
 2,5
 –
 
@@ -14294,25 +14282,25 @@ Ordonnance sur les denrées alimentaires
 
 pour 100 kJ
 
+7
+
 pour 100 kcal
 
 Minimum
 
-7
-
 Maximum
 
 Minimum
 
 Maximum
 
-60
-
-–
-
 Riboflavine (µg)
 
 14
+
+–
+
+60
 
 –
 
@@ -14327,14 +14315,23 @@ Vitamine K (µg)
 Vitamine E (mg-α-ET)544
 
 0,2
+–
 70
+–
 9
+–
 0,4
+–
 1
+–
 0,025
+–
 1,9
+–
 1
+–
 0,5/g
+–
 0,5/g d’acides
 polyinsaturés
 exprimés en
@@ -14344,16 +14341,6 @@ inférieur à
 0,1 mg pour
 100 kJ
 disponibles
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
 0,8
 300
@@ -14848,7 +14835,7 @@ totale en glucides
 par 100 kJ
 
 Fer (mg)
-Iode (µg)
+Iode (μg)
 
 par 100 kcal
 
@@ -14919,7 +14906,7 @@ Chlorure (mg)
 Calcium (mg)
 Phosphore (mg)
 Magnésium (mg)
-Cuivre (µg)
+Cuivre (μg)
 
 550
 1680
@@ -14947,8 +14934,8 @@ Vitamines
 par 100 kJ
 Minimum
 
-Vitamine A (µg-ER)549
-Vitamine D (µg)550
+Vitamine A (μg-ER)549
+Vitamine D (μg)550
 
 Vitamine C (mg)
 Vitamine E (mg-α-ET)551
@@ -15184,20 +15171,20 @@ Iode
 Sélénium
 Cuivre
 
-(µg)
-(µg)
+(μg)
+(μg)
 (mg)
 (mg)
 (mg)
 (mg)
 (mg)
-(µg)
-(µg)
+(μg)
+(μg)
 (mg)
 (mg)
 (mg)
-(µg)
-(µg)
+(μg)
+(μg)
 (mg)
 
 556
@@ -15366,7 +15353,7 @@ Thiamine
 Riboflavine
 
 (µg équivalent rétinol)
-(µg)
+(μg)
 (mg équivalent tocophérol)
 (mg)
 (mg)
@@ -15406,9 +15393,9 @@ Manganèse
 
 (mg équivalent nicotinamide)
 (mg)
-(µg)
-(µg)
-(µg)
+(μg)
+(μg)
+(μg)
 (mg)
 (mg)
 (mg)
@@ -15416,8 +15403,8 @@ Manganèse
 (mg)
 (mg)
 (mg)
-(µg)
-(µg)
+(μg)
+(μg)
 (mg)
 (mg)
 (mg)
@@ -15625,7 +15612,7 @@ Vitamines
 61
 
 Pour les préparations à base de céréales, la quantité de thiamine ne doit pas
-être inférieure à 25 µg/100 kJ (100 µg/100 kcal).
+être inférieure à 25 μg/100 kJ (100 μg/100 kcal).
 
 62
 
@@ -15633,8 +15620,8 @@ Pour les produits visés à l’art. 183, al. 2, let. b, les teneurs suivantes s
 applicables:
 par 100 kJ
 
-Vitamine A (µg ER)a
-Vitamine D (µg)b
+Vitamine A (μg ER)a
+Vitamine D (μg)b
 a
 b
 
@@ -15665,7 +15652,7 @@ max.
 3
 
 ER = tous les équivalents trans rétinol
-sous forme de cholécalciférol, dont 10 µg = 400 UI de vitamine D
+sous forme de cholécalciférol, dont 10 μg = 400 UI de vitamine D
 
 Les valeurs fixées au ch. 62 s’appliquent également si des vitamines A et D
 sont ajoutées à d’autres préparations à base de céréales.
@@ -15839,7 +15826,7 @@ vitamine C du produit fini ne doit pas être inférieure à 6 mg/100 kJ
 
 Vitamine A
 Dans les jus de légumes, la teneur en vitamine A du produit fini ne doit pas
-être inférieure à 25 µg ER/100 kJ (100 µg ER/100 kcal)562. La vitamine A ne
+être inférieure à 25 μg ER/100 kJ (100 μg ER/100 kcal)562. La vitamine A ne
 doit pas être ajoutée aux autres aliments pour bébés.
 
 53
@@ -16046,25 +16033,25 @@ Substances nutritives
 
 Teneur maximale pour 100 kcal
 
-Vitamine A (µg ER)
-Vitamine D (µg)
+Vitamine A (μg ER)
+Vitamine D (μg)
 Vitamine E (mg a-ET)
 Vitamine C (mg)
 Vitamine B1 (thiamine) (mg)
 Vitamine B2 (riboflavine) (mg)
 Niacine (mg EN)
 Vitamine B6 (mg)
-Acide folique (µg)
-Vitamine B12 (µg)
+Acide folique (μg)
+Vitamine B12 (μg)
 Acide pantothénique (mg)
-Biotine (µg)
+Biotine (μg)
 Potassium (mg)
 Calcium (mg)
 Magnésium (mg)
 Fer (mg)
 Zinc (mg)
-Cuivre (µg)
-Iode (µg)
+Cuivre (μg)
+Iode (μg)
 Manganèse (mg)
 
 180a
@@ -16206,7 +16193,7 @@ et par ration journalière
 
 Etiquetage
 
-en µg par ration
+en μg par ration
 journalière
 
 en mg par ration
@@ -16235,10 +16222,10 @@ L-ornithine
 
 Taurine
 
-en µg par ration
+en μg par ration
 journalière
 
-Sélénite ou levure en µg par ration
+Sélénite ou levure en μg par ration
 au sélénium
 journalière
 
@@ -16264,11 +16251,11 @@ jusqu’à 2 g/jour
 
 2 à 5 mg/jour
 
-50 à 100 µg/jour
+50 à 100 μg/jour
 
-30 à 100 µg/jour
+30 à 100 μg/jour
 
-50 µg/jour
+50 μg/jour
 
 conformément à l’apport
 journalier recommandé
@@ -16366,9 +16353,9 @@ Sodium
 Potassium
 Chlore
 
-800 µg
+800 μg
 4,8 mg
-5 µg
+5 μg
 10 mg
 60 mg
 0,1 mg
@@ -16376,21 +16363,21 @@ Chlore
 1,6 mg
 18 mg
 2 mg
-200 µg
-1 µg
-150 µg
+200 μg
+1 μg
+150 μg
 6 mg
 800 mg
 800 mg
 14 mg
 300 mg
 15 mg
-150 µg
-50 µg
+150 μg
+50 μg
 1,5 mg
 5 mg
-100 µg
-100 µg
+100 μg
+100 μg
 2500 mg
 4000 mg
 3500 mg
