@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1980/522_522_522"
 title: "Legge federale del 25 marzo 1977 sugli esplosivi (LEspl)"
 short: "LEspl"
 lang: "it"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20020301-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli esplosivi
 
 941.41
 
-del 25 marzo 1977 (Stato 19 febbraio 2002)
+del 25 marzo 1977 (Stato 7 giugno 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 20 capoverso 1, 31bis capoverso 2, 32 capoverso 3, 34ter, 40bis, 64bis,
@@ -28,18 +28,18 @@ Art. 1
 
 Campo d’applicazione
 
-1 La presente legge disciplina il commercio di esplosivi, pezzi pirotecnici e polvere
+1 La presente legge disciplina il commercio di esplosivi, pezzi pirotecnici e polvere da
 
-da fuoco. Le sue disposizioni concernenti i pezzi pirotecnici valgono anche per la
-polvere da fuoco, fatti salvi gli articoli 12 capoverso 5, 14 nonché 24 capoverso 3 e
-nella misura in cui non sia oggetto di prescrizioni particolari.4
+fuoco. Le sue disposizioni concernenti i pezzi pirotecnici valgono anche per la polvere
+da fuoco, fatti salvi gli articoli 12 capoverso 5, 14 nonché 24 capoverso 3 e nella
+misura in cui non sia oggetto di prescrizioni particolari.4
 2 Riguardo ai pezzi pirotecnici da spettacolo, la legge è applicabile unicamente al
 
 fabbricante, all’importatore, al venditore e ai loro impiegati e ausiliari.
-3 Sono fatte salve le disposizioni federali concernenti il commercio dei veleni, in
+3 Restano riservate le disposizioni federali concernenti il materiale bellico e la prote-
 
-quanto la presente legge o un’ordinanza d’esecuzione non contengano prescrizioni
-speciali.5
+zione contro le sostanze e i preparati pericolosi, in quanto la presente legge o
+un’ordinanza d’esecuzione non contengano prescrizioni speciali.5
 4 Analogamente dicasi per quanto concerne le prescrizioni del diritto cantonale in
 
 materia di polizia del fuoco e dell’edilizia.
@@ -47,10 +47,11 @@ Art. 2
 
 Esercito e amministrazioni militari
 
-1 L’esercito, le amministrazioni militari federali e cantonali e le loro regie sottostan-
+1 L’esercito, le amministrazioni militari federali e cantonali e le loro regie sottostanno
 
-no alle disposizioni della presente legge soltanto in quanto forniscano esplosivi a
-uffici civili o a privati.
+alle disposizioni della presente legge soltanto in quanto forniscano esplosivi a uffici
+civili o a privati.
+
 RU 1980 522
 1
 [CS 1 3; RU 1976 2001, 1985 659, 1993 3040]. A queste disposizioni corrispondono gli
@@ -58,17 +59,16 @@ art. 60 cpv. 1, 95 cpv. 1, 107, 110, 118, 123 cpv. 1 e 173 cpv. 1 lett. b della 
 18 apr. 1999 (RS 101).
 2
 Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili
-a fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a
+fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
 3
 FF 1975 II 1261
 4
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998
-990 992; FF 1996 II 922).
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998
+(RU 1998 990 992; FF 1996 II 922).
 5
-Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili
-a fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
+Nuovo testo giusta il n. II 5 dell’all. alla L del 15 dic. 2000 sui prodotti chimici, in vigore dal
+1° ago. 2005 (RS 813.1; RU 2005 2293).
 
 1
 
@@ -77,19 +77,19 @@ a fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000
 Commercio
 
 2 Il Consiglio federale emana prescrizioni sul commercio di esplosivi nell’esercito,
-nelle amministrazioni militari e nelle loro regìe. Esso può derogare alla presente
-legge soltanto se gli interessi della difesa nazionale lo esigono.
-3 Il
 
-Consiglio federale può delegare questa competenza al Dipartimento federale
-della difesa, della protezione della popolazione e dello sport6 e ai servizi che ne dipendono.
+nelle amministrazioni militari e nelle loro regìe. Esso può derogare alla presente legge
+soltanto se gli interessi della difesa nazionale lo esigono.
+3 Il Consiglio federale può delegare questa competenza al Dipartimento federale della
+
+difesa, della protezione della popolazione e dello sport6 e ai servizi che ne dipendono.
 Art. 3
 
 Commercio
 
-1 Per commercio va intesa qualsiasi operazione con esplosivi e pezzi pirotecnici, se-
+1 Per commercio va intesa qualsiasi operazione con esplosivi e pezzi pirotecnici,
 
-gnatamente la fabbricazione, il deposito, la detenzione, l’importazione, la fornitura,
+segnatamente la fabbricazione, il deposito, la detenzione, l’importazione, la fornitura,
 l’acquisto, l’impiego e la distruzione.
 2 Il trasporto all’interno del Paese nel traffico postale, ferroviario, stradale, aereo,
 
@@ -116,7 +116,8 @@ i gas esplosivi, i vapori di combustibili liquidi e le altre sostanze che esplod
 
 b.
 
-gli additivi impiegati nella fabbricazione di prodotti chimici o i prodotti intermedi di tale fabbricazione presentanti rischio d’esplosione eliminato però
+gli additivi impiegati nella fabbricazione di prodotti chimici o i prodotti
+intermedi di tale fabbricazione presentanti rischio d’esplosione eliminato però
 prima che sia terminato il processo di fabbricazione;
 
 c.
@@ -129,6 +130,12 @@ Art. 6
 Mezzi d’innesco
 
 I mezzi d’innesco contengono sostanze esplosive e servono al brillamento.
+Art. 7
+
+Pezzi pirotecnici
+
+I pezzi pirotecnici sono prodotti pronti all’uso, comprendenti un elemento esplosivo o
+un dispositivo d’innesco che
 
 6
 
@@ -140,16 +147,10 @@ Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
 Esplosivi – LF
 
-Art. 7
-
-Pezzi pirotecnici
-
-I pezzi pirotecnici sono prodotti pronti all’uso, comprendenti un elemento esplosivo
-o un dispositivo d’innesco che
 a.
 
-non servono al brillamento ma ad altri fini industriali, tecnici o agricoli come
-i mezzi di segnaletica, i razzi meteorologici, i candelotti per la saldatura o la
+non servono al brillamento ma ad altri fini industriali, tecnici o agricoli come i
+mezzi di segnaletica, i razzi meteorologici, i candelotti per la saldatura o la
 tempera dei metalli, oppure
 
 b.
@@ -183,30 +184,35 @@ Principio
 
 Gli esplosivi e i pezzi pirotecnici possono essere commercializzati solo se non mettono in pericolo la vita e la salute degli utenti e di terzi quando sono utilizzati conformemente alle prescrizioni e con le dovute precauzioni. Il Consiglio federale stabilisce le esigenze in materia di sicurezza e disciplina le procedure in materia di
 conformità e di autorizzazione; tiene conto al riguardo del diritto internazionale.
-
-7
-8
-9
-
-Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990
-992; FF 1996 II 922).
-Abrogata dal n. I della LF del 13 dic. 1996 (RU 1998 990; FF 1996 II 922).
-Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990
-992; FF 1996 II 922).
-
-3
-
-941.41
-
 Art. 9
-
-Commercio
 
 Fabbricazione nonché importazione, esportazione e transito10
 
 1 Esplosivi e polvere da fuoco possono essere fabbricati o importati in Svizzera solo
 
-con un’autorizzazione della Confederazione. Chi ottiene l’autorizzazione di fabbricare esplosivi e polvere da fuoco, può venderli anche in Svizzera. Un’autorizzazione
+con un’autorizzazione della Confederazione. Chi ottiene l’autorizzazione di fabbricare
+esplosivi e polvere da fuoco, può venderli anche in Svizzera. Un’autorizzazione
+
+7
+8
+9
+10
+
+Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998
+(RU 1998 990 992; FF 1996 II 922).
+Abrogata dal n. I della LF del 13 dic. 1996 (RU 1998 990; FF 1996 II 922).
+Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998
+(RU 1998 990 992; FF 1996 II 922).
+Nuovo titolo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a
+fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
+
+3
+
+941.41
+
+Commercio
+
 secondo la legislazione sulle armi per l’importazione di polvere da fuoco vale quale
 autorizzazione d’importazione conformemente alla presente legge.11
 1bis L’esportazione e il transito di esplosivi e polvere da fuoco sono disciplinati:
@@ -224,7 +230,7 @@ sul materiale bellico non contempla anche tali esplosivi e polvere da fuoco.12
 
 della Confederazione. Il Consiglio federale disciplina il rilascio, la revoca e la scadenza
 delle autorizzazioni. Può dispensare taluni prodotti o gruppi di prodotti dall’obbligo
-dell’autorizzazione, sempreché la sicurezza sia garantita da altre misure. 13
+dell’autorizzazione, sempreché la sicurezza sia garantita da altre misure.13
 3 ...14
 
 Art. 10
@@ -233,15 +239,23 @@ Autorizzazione di vendita in Svizzera
 
 1 Chiunque, in Svizzera, commercia esplosivi o pezzi pirotecnici deve essere titolare
 
-di un’autorizzazione. Il Consiglio federale disciplina il rilascio, la revoca e la scadenza delle autorizzazioni. Può dispensare taluni prodotti o gruppi di prodotti
-dall’obbligo dell’autorizzazione, a condizione che la sicurezza sia garantita da altre
-misure.15
+di un’autorizzazione. Il Consiglio federale disciplina il rilascio, la revoca e la scadenza
+delle autorizzazioni. Può dispensare taluni prodotti o gruppi di prodotti dall’obbligo
+dell’autorizzazione, a condizione che la sicurezza sia garantita da altre misure.15
 2 L’autorizzazione è rilasciata dal Cantone in cui il venditore ha il proprio domicilio
-d’affari; nel caso di domicili in più Cantoni, quest’ultimi devono dapprima accordarsi.
-3 L’autorizzazione vale per la vendita in tutta la Svizzera. Per il commercio al dettaglio di pezzi pirotecnici da spettacolo essa vale unicamente nel Cantone che l’ha
-rilasciata.
 
-10
+d’affari; nel caso di domicili in più Cantoni, quest’ultimi devono dapprima accordarsi.
+3 L’autorizzazione vale per la vendita in tutta la Svizzera. Per il commercio al dettaglio
+
+di pezzi pirotecnici da spettacolo essa vale unicamente nel Cantone che l’ha rilasciata.
+4 L’autorizzazione è accordata soltanto alle imprese degne di fiducia e alle persone di
+
+buona reputazione che dispongono delle conoscenze tecniche necessarie e dei depositi
+prescritti.
+5 Spetta alla Confederazione il diritto di autorizzare l’esercito, le amministrazioni
+
+militari federali e cantonali e le loro regie a fornire ordigni esplosivi a uffici civili e a
+privati.
 
 11
 
@@ -254,33 +268,24 @@ rilasciata.
 
 4
 
-Nuovo titolo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili
-a fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
 Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili
-a fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a
+fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
 Introdotto dal n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili
-a fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998
-990 992; FF 1996 II 922).
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a
+fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998
+(RU 1998 990 992; FF 1996 II 922).
 Introdotto dal n. I della LF del 13 dic. 1996 (RU 1998 990; FF 1996 II 922). Abrogato
 dal n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della legislazione
-federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili
-e militari (RU 2002 248; FF 2000 2971).
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998
-990 992; FF 1996 II 922).
+federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e
+militari (RU 2002 248; FF 2000 2971).
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998
+(RU 1998 990 992; FF 1996 II 922).
 
 941.41
 
 Esplosivi – LF
-
-4 L’autorizzazione è accordata soltanto alle imprese degne di fiducia e alle persone di
-buona reputazione che dispongono delle conoscenze tecniche necessarie e dei depositi prescritti.
-5 Spetta alla Confederazione il diritto di autorizzare l’esercito, le amministrazioni
-militari federali e cantonali e le loro regie a fornire ordigni esplosivi a uffici civili e a
-privati.
 
 Art. 11
 
@@ -301,13 +306,16 @@ Permesso d’acquisto
 
 d’acquisto che va consegnato al venditore prima di ritirare la merce e che deve essere
 da quest’ultimo conservato.
-2 Il permesso deve indicare cognome, nome, data di nascita e domicilio dell’acquirente, natura e quantità degli esplosivi nonché finalità e luogo dell’uso. Per le imprese e gli organismi ufficiali deve essere indicata la sede come anche l’identità delle
+2 Il permesso deve indicare cognome, nome, data di nascita e domicilio dell’acquirente, natura e quantità degli esplosivi nonché finalità e luogo dell’uso. Per le imprese
+e gli organismi ufficiali deve essere indicata la sede come anche l’identità delle
 persone che agiscono per loro conto.
-3 Il permesso è rilasciato dal Cantone in cui l’acquirente ha eletto domicilio o stabilito la propria sede sociale. È dato soltanto se le indicazioni dell’acquirente sono
-degne di fede e se è garantito un uso lecito e a regola d’arte degli esplosivi.
-4 Chiunque voglia utilizzare per sè ordigni esplosivi da lui fabbricati o importati
-deve dare alle autorità competenti del luogo d’uso le indicazioni di cui al capoverso 2.
+3 Il permesso è rilasciato dal Cantone in cui l’acquirente ha eletto domicilio o stabilito
 
+la propria sede sociale. È dato soltanto se le indicazioni dell’acquirente sono degne di
+fede e se è garantito un uso lecito e a regola d’arte degli esplosivi.
+4 Chiunque voglia utilizzare per sé ordigni esplosivi da lui fabbricati o importati deve
+
+dare alle autorità competenti del luogo d’uso le indicazioni di cui al capoverso 2.
 5 Il Consiglio federale emana prescrizioni concernenti l’acquisto di pezzi pirotecnici
 
 destinati a fini industriali, tecnici o agricoli. Può agevolarne le modalità oppure liberalizzarlo completamente, sempreché la sicurezza sia garantita da altre misure.16
@@ -318,22 +326,13 @@ Piccolo utilizzatore
 1 È piccolo utilizzatore chiunque abbia soltanto occasionalmente bisogno di esplosivi
 
 e unicamente in piccole quantità.
-2 Il piccolo utilizzatore non può tenere scorte di esplosivi per una durata superiore
-a tre mesi. Trascorso questo termine deve restituire al venditore gli esplosivi inutilizzati oppure ottenere un nuovo permesso d’acquisto.
+2 Il piccolo utilizzatore non può tenere scorte di esplosivi per una durata superiore a tre
 
-16
+mesi. Trascorso questo termine deve restituire al venditore gli esplosivi inutilizzati
+oppure ottenere un nuovo permesso d’acquisto.
+3 Il venditore è obbligato a riprendersi tali esplosivi e a risarcire adeguatamente l’ac-
 
-Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998
-990 992; FF 1996 II 922).
-
-5
-
-941.41
-
-Commercio
-
-3 Il venditore è obbligato a riprendersi tali esplosivi e a risarcire adeguatamente l’acquirente.
-
+quirente.
 Art. 14
 
 Permessi d’uso
@@ -344,10 +343,21 @@ persone titolari di un permesso d’uso o sotto la loro sorveglianza.
 2 La stessa norma s’applica all’impiego di pezzi pirotecnici che servono a fini indu-
 
 striali, tecnici o agricoli. Il Consiglio federale può limitare tale esigenza a pezzi pirotecnici di un determinato genere.
+16
+
+Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998
+(RU 1998 990 992; FF 1996 II 922).
+
+5
+
+941.41
+
+Commercio
+
 3 Il Consiglio federale, uditi i Cantoni, l’Istituto nazionale svizzero d’assicurazione
+
 contro gli infortuni, le cerchie economiche e le associazioni professionali interessate,
 emana prescrizioni concernenti:
-
 a.
 
 le categorie di permesso,
@@ -356,22 +366,22 @@ b.
 
 le esigenze in materia di formazione e di esami.
 
-4 I Cantoni organizzano gli esami se le cerchie economiche non possono provve-
-
-dervi.
+4 I Cantoni organizzano gli esami se le cerchie economiche non possono provvedervi.
 5 Il Dipartimento federale dell’economia17 esercita la vigilanza sugli esami.
 
 Art. 15
 
 Commercio vietato
 
-1 Gli esplosivi e i pezzi pirotecnici poco stabili o particolarmente sensibili alle in-
+1 Gli
 
-fluenze esterne non possono essere né fabbricati né importati. Nei casi dubbi deve
+esplosivi e i pezzi pirotecnici poco stabili o particolarmente sensibili alle
+influenze esterne non possono essere né fabbricati né importati. Nei casi dubbi deve
 essere dapprima presentato un campione all’ufficio centrale dell’Ufficio federale di
 polizia18.
 2 La vendita, ambulante o su mercati, di esplosivi o pezzi pirotecnici è vietata.
 3 È vietato consegnare esplosivi e fuochi d’artificio pericolosi a persone minori di
+
 18 anni.
 4 Chiunque acquisti esplosivi per proprio uso non ha diritto di consegnarli a terzi.
 5 È vietato l’uso al fine di spettacolo di esplosivi e pezzi pirotecnici destinati ad altri
@@ -386,20 +396,6 @@ Il Consiglio federale può agevolare il commercio di esplosivi e, nel caso di qu
 esigue, esentarlo dall’obbligo d’autorizzazione, se detti esplosivi servono in Svizzera
 a scopi scientifici, di ricerca o di formazione.
 
-17
-18
-
-6
-
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
-tenuto conto in tutto il presente testo.
-
-941.41
-
-Esplosivi – LF
-
 Sezione 4: Prescrizioni di protezione e di sicurezza
 Art. 17
 
@@ -407,29 +403,45 @@ Principio
 
 Chiunque commercia con esplosivi o pezzi pirotecnici deve, per la sicurezza di
 quest’ultimi nonché per la protezione della vita e dei beni, adottare tutti i provvedimenti che, secondo le circostanze, si possono ragionevolmente pretendere.
+
+17
+18
+
+6
+
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modificazione è stato tenuto
+conto in tutto il presente testo.
+
+941.41
+
+Esplosivi – LF
+
 Art. 18
 
 Responsabilità nelle aziende di fabbricazione
 
-1 Le aziende che fabbricano esplosivi o pezzi pirotecnici designano le persone re-
+1 Le
 
-sponsabili della fabbricazione, del deposito e della spedizione. Per tale scopo esse
+aziende che fabbricano esplosivi o pezzi pirotecnici designano le persone
+responsabili della fabbricazione, del deposito e della spedizione. Per tale scopo esse
 possono impiegare soltanto persone aventi le qualità e le conoscenze tecniche necessarie.
 2 Queste prescrizioni si applicano anche alle aziende che utilizzano esplosivi per
-
 produrre munizioni.
+
 Art. 19
 
 Imballaggio
 
-1 Gli imballaggi e i contenitori di esplosivi e di pezzi pirotecnici devono essere co-
+1 Gli imballaggi e i contenitori di esplosivi e di pezzi pirotecnici devono essere
 
-struiti e contrassegnati in modo da escludere qualsiasi messa in pericolo della vita e
+costruiti e contrassegnati in modo da escludere qualsiasi messa in pericolo della vita e
 dei beni.
 2 I mezzi d’innesco e le materie esplosive devono essere imballati separatamente.
-3 Gli imballaggi e i contenitori utilizzati per la fornitura di materie esplosive o di
+3 Gli imballaggi e i contenitori utilizzati per la fornitura di materie esplosive o di mezzi
 
-mezzi d’innesco devono recare le indicazioni seguenti:
+d’innesco devono recare le indicazioni seguenti:
 a.
 
 natura e quantità delle materie esplosive o dei mezzi d’innesco;
@@ -442,9 +454,9 @@ c.
 
 data di fabbricazione e data limite di utilizzazione.
 
-4 Il
+4 Il Consiglio federale può emanare disposizioni completive concernenti l’imballaggio
 
-Consiglio federale può emanare disposizioni completive concernenti l’imballaggio e l’etichettatura e prevedere agevolazioni per i pezzi pirotecnici.
+e l’etichettatura e prevedere agevolazioni per i pezzi pirotecnici.
 Art. 20
 
 Deposito di esplosivi
@@ -458,43 +470,42 @@ mantenuti secondo collaudate tecniche di sicurezza; essi devono segnatamente ess
 situati a sufficiente distanza da agglomerati, vie pubbliche e servizi d’interesse generale.
 3 Il Consiglio federale stabilisce le condizioni di sicurezza cui devono soddisfare
 
-i magazzini degli utilizzatori per quanto concerne l’ubicazione, il modo di costruzione e di istallazione nonché i provvedimenti di sicurezza da osservare per la conservazione degli esplosivi fuori di un deposito.
+i magazzini degli utilizzatori per quanto concerne l’ubicazione, il modo di costruzione
+e di istallazione nonché i provvedimenti di sicurezza da osservare per la conservazione
+degli esplosivi fuori di un deposito.
+Art. 21
+
+Deposito e custodia di pezzi pirotecnici
+
+Il Consiglio federale può agevolare le condizioni relative al deposito e alla custodia di
+pezzi pirotecnici segnatamente di quelli non soggetti a influenze esterne. Esso può
+inoltre vietare, limitare o subordinare a condizioni, la custodia di taluni pezzi nei locali
+di vendita.
 
 7
 
 941.41
-
-Art. 21
+Art. 22
 
 Commercio
-
-Deposito e custodia di pezzi pirotecnici
-
-Il Consiglio federale può agevolare le condizioni relative al deposito e alla custodia
-di pezzi pirotecnici segnatamente di quelli non soggetti a influenze esterne. Esso può
-inoltre vietare, limitare o subordinare a condizioni, la custodia di taluni pezzi nei
-locali di vendita.
-Art. 22
 
 Sicurezza
 
 1 Gli esplosivi e i pezzi pirotecnici devono essere messi al sicuro segnatamente dal
 
 fuoco, dalle intemperie, dal furto e dalla manomissione di terzi non autorizzati.
-2 Ciò vale anche per le aziende che fabbricano munizioni,
-
-in quanto impieghino
+2 Ciò vale anche per le aziende che fabbricano munizioni, in quanto impieghino
 
 esplosivi.
 Art. 23
 
 Protezione dei lavoratori
 
-1 I proprietari di aziende e imprese che commerciano con esplosivi o pezzi pirotec-
+1 I proprietari di aziende e imprese che commerciano con esplosivi o pezzi pirotecnici
 
-nici sono inoltre tenuti a prendere, a favore dei lavoratori, tutti i provvedimenti protettivi dettati dall’esperienza, applicabili secondo l’evoluzione tecnologica e adeguati
-alle condizioni dell’azienda o dell’impresa.
-
+sono inoltre tenuti a prendere, a favore dei lavoratori, tutti i provvedimenti protettivi
+dettati dall’esperienza, applicabili secondo l’evoluzione tecnologica e adeguati alle
+condizioni dell’azienda o dell’impresa.
 2 Sono riservate le disposizioni sulla prevenzione degli infortuni giusta la legge fede-
 
 rale del 20 marzo 198119 sull’assicurazione contro gli infortuni.20
@@ -502,14 +513,15 @@ Art. 24
 
 Trasporto
 
-1 Il trasporto di esplosivi nelle aziende di fabbricazione, sui cantieri come anche
+1 Il trasporto di esplosivi nelle aziende di fabbricazione, sui cantieri come anche verso
 
-verso o dal luogo d’uso, può essere effettuato soltanto da persone appositamente
-istruite.
-2 Le materie esplosive e i mezzi d’innesco detonanti possono essere trasportati si-
+o dal luogo d’uso, può essere effettuato soltanto da persone appositamente istruite.
+2 Le
 
-multaneamente soltanto in contenitori separati. Ciò vale anche per il trasporto dal
+materie esplosive e i mezzi d’innesco detonanti possono essere trasportati
+simultaneamente soltanto in contenitori separati. Ciò vale anche per il trasporto dal
 magazzino dell’utilizzatore fino al luogo d’uso.
+
 3 Per il trasporto di pezzi pirotecnici, il Consiglio federale emana prescrizioni che
 
 possono derogare a quelle vigenti per il trasporto di esplosivi.
@@ -518,7 +530,16 @@ Art. 25
 Uso in brillamenti
 
 Il Consiglio federale, uditi i Cantoni, l’Istituto nazionale svizzero d’assicurazione
-contro gli infortuni nonché le cerchie economiche e le associazioni professionali interessate, stabilisce le prescrizioni speciali di protezione e di sicurezza per la preparazione e l’esecuzione di brillamenti.
+contro gli infortuni nonché le cerchie economiche e le associazioni professionali
+interessate, stabilisce le prescrizioni speciali di protezione e di sicurezza per la preparazione e l’esecuzione di brillamenti.
+Art. 26
+
+Restituzione, distruzione
+
+1 Gli esplosivi la cui azione, efficacia o stabilità risultano insufficienti rispetto allo
+
+stato della tecnica devono essere restituiti al venditore oppure distrutti da specialisti.
+2 Tale norma s’applica per analogia ai pezzi pirotecnici.
 
 19
 20
@@ -533,15 +554,6 @@ infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
 
 Esplosivi – LF
 
-Art. 26
-
-Restituzione, distruzione
-
-1 Gli esplosivi la cui azione, efficacia o stabilità risultano insufficienti rispetto allo
-
-stato della tecnica devono essere restituiti al venditore oppure distrutti da specialisti.
-2 Tale norma s’applica per analogia ai pezzi pirotecnici.
-
 Sezione 5: Disposizioni concernenti la responsabilità civile
 Art. 27
 
@@ -550,7 +562,8 @@ Responsabilità civile
 1 Il proprietario di un’azienda o di un impianto in cui sono fabbricati, depositati o
 
 impiegati esplosivi o pezzi pirotecnici è responsabile del danno provocato dalla loro
-esplosione. Per il resto sono applicabili le disposizioni generali del codice delle obbligazioni21, concernenti gli atti illeciti.
+esplosione. Per il resto sono applicabili le disposizioni generali del codice delle
+obbligazioni21, concernenti gli atti illeciti.
 2 È liberato dalla responsabilità chi prova che il danno è dovuto a forza maggiore,
 
 colpa grave della parte lesa o di un terzo.
@@ -563,17 +576,18 @@ Competenza
 
 1 I Cantoni sorvegliano il commercio di esplosivi e pezzi pirotecnici.
 2 L’Amministrazione delle dogane vigila sull’importazione di pezzi pirotecnici.
-3 La vigilanza sul commercio con esplosivi nell’esercito e nelle amministrazioni mi-
+3 La vigilanza sul commercio con esplosivi nell’esercito e nelle amministrazioni
 
-litari federali e cantonali spetta alla Confederazione.
+militari federali e cantonali spetta alla Confederazione.
 Art. 29
 
 Inventari
 
-1 I titolari d’autorizzazioni di fabbricazione, importazione e vendita di esplosivi de-
+1I
 
-vono tenere inventari distinti circa le loro operazioni riguardanti le materie esplosive
-e i mezzi di innesco.
+titolari d’autorizzazioni di fabbricazione, importazione e vendita di esplosivi
+devono tenere inventari distinti circa le loro operazioni riguardanti le materie esplosive e i mezzi di innesco.
+
 2 I grossi utilizzatori di esplosivi hanno pure l’obbligo di tenere l’inventario.
 3 Negli inventari devono essere indicati esattamente il tipo e la quantità degli esplo-
 
@@ -584,7 +598,17 @@ con i rispettivi giustificativi.
 5 Il Consiglio federale disciplina la tenuta degli inventari dei pezzi pirotecnici. Esso
 
 può restringerla a determinati tipi.
+Art. 30
 
+Perdita, infortuni
+
+1 Chiunque cui vengano a mancare esplosivi o pezzi pirotecnici deve immediatamente
+
+segnalarne la scomparsa alla polizia.
+2 Se in un’impresa che commercia esplosivi o pezzi pirotecnici avviene un’esplosione
+
+provocante pregiudizio all’integrità delle persone o danno considerevole alle cose, i
+superiori responsabili devono avvisare senza indugio la polizia.
 21
 
 RS 220
@@ -593,36 +617,27 @@ RS 220
 
 941.41
 
-Art. 30
-
 Commercio
 
-Perdita, infortuni
-
-1 Chiunque cui vengano a mancare esplosivi o pezzi pirotecnici deve immediata-
-
-mente segnalarne la scomparsa alla polizia.
-2 Se in un’impresa che commercia esplosivi o pezzi pirotecnici avviene un’esplo-
-
-sione provocante pregiudizio all’integrità delle persone o danno considerevole alle
-cose, i superiori responsabili devono avvisare senza indugio la polizia.
 3 È riservato l’obbligo di annunciare l’infortunio conformemente all’articolo 45 della
-legge federale del 20 marzo 198122 sull’assicurazione contro gli infortuni.23
 
+legge federale del 20 marzo 198122 sull’assicurazione contro gli infortuni.23
 Art. 31
 
 Obbligo d’informare
 
-Chiunque commercia con esplosivi o pezzi pirotecnici deve informare gli organi incaricati dell’esecuzione della legge e consentire loro la consultazione dei documenti,
+Chiunque commercia con esplosivi o pezzi pirotecnici deve informare gli organi
+incaricati dell’esecuzione della legge e consentire loro la consultazione dei documenti,
 per quanto richiesto dall’applicazione della legge e delle sue disposizioni
 d’esecuzione; è fatto salvo il diritto legale di non deporre.
 Art. 32
 
 Organi d’esecuzione
 
-Gli organi d’esecuzione possono, durante le ore di lavoro, entrare senza preavviso
-nei locali di aziende e depositi per ispezionarli, esaminare inventari e rispettivi documenti nonché chiedere o prelevare campioni. Essi mettono al sicuro il materiale
-che può servire come mezzo di prova.
+Gli organi d’esecuzione possono, durante le ore di lavoro, entrare senza preavviso nei
+locali di aziende e depositi per ispezionarli, esaminare inventari e rispettivi documenti
+nonché chiedere o prelevare campioni. Essi mettono al sicuro il materiale che può
+servire come mezzo di prova.
 Art. 3324
 
 Ufficio centrale, elenco delle materie esplosive
@@ -641,12 +656,18 @@ Legge sull’assicurazione contro gli infortuni
 I provvedimenti intesi a garantire protezione ai lavoratori sono eseguiti secondo la
 legge federale del 20 marzo 198126 sull’assicurazione contro gli infortuni.
 
+Sezione 6a: 27 Tasse
+Art. 34a
+Per le autorizzazioni previste nella presente legge sono riscosse tasse. Il Consiglio
+federale ne stabilisce gli importi.
+
 22
 23
 24
 
 25
 26
+27
 
 10
 
@@ -654,20 +675,17 @@ RS 832.20
 Nuovo testo giusta il n. 14 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
 infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
 Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili
-a fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a
+fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
 Nuovo testo giusta il n. 14 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
 infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
 RS 832.20
+Introdotta dal n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998
+(RU 1998 990 992; FF 1996 II 922).
 
 941.41
 
 Esplosivi – LF
-
-Sezione 6a: 27 Tasse
-Art. 34a
-Per le autorizzazioni previste nella presente legge sono riscosse tasse. Il Consiglio
-federale ne stabilisce gli importi.
 
 Sezione 7: Decisioni amministrative e protezione giuridica
 Art. 35
@@ -677,11 +695,11 @@ Decisioni
 1 Se una persona non si conforma agli obblighi imposti in virtù della presente legge o
 
 delle sue disposizioni d’esecuzione, l’autorità competente prende le decisioni necessarie.
-2 L’autorità può segnatamente ordinare provvedimenti a protezione di terzi nonché,
-
-in caso di violazione grave delle prescrizioni di protezione o di sicurezza, mettere al
+2 L’autorità può segnatamente ordinare provvedimenti a protezione di terzi nonché, in
+caso di violazione grave delle prescrizioni di protezione o di sicurezza, mettere al
 sicuro gli esplosivi e i pezzi pirotecnici, revocare le autorizzazioni e far sospendere
 l’attività delle aziende di fabbricazione.
+
 Art. 36
 
 Protezione giuridica
@@ -690,9 +708,11 @@ Protezione giuridica
 
 impugnate mediante ricorso all’unità amministrativa competente designata dal Consiglio federale.28
 2 Le decisioni cantonali d’ultima istanza concernenti i permessi d’acquisto possono
+
 essere impugnate davanti al Dipartimento federale di giustizia e polizia che decide
 definitivamente.
 3 Del rimanente, sono applicabili le disposizioni generali sull’amministrazione della
+
 giustizia federale.
 
 Sezione 8: Disposizioni penali
@@ -700,38 +720,39 @@ Art. 37
 
 Commercio non autorizzato
 
-1. Chiunque, senza essere autorizzato o in violazione della presente legge, commercia con esplosivi o pezzi pirotecnici segnatamente fabbricandoli, depositandoli, detenendoli, importandoli, fornendoli, acquistandoli, usandoli o distruggendoli,
-chiunque fornisce indicazioni errate o incomplete, importanti per il rilascio di un’au-
+1. Chiunque, senza essere autorizzato o in violazione della presente legge, commercia
+con esplosivi o pezzi pirotecnici segnatamente fabbricandoli, depositandoli, detenendoli, importandoli, fornendoli, acquistandoli, usandoli o distruggendoli,
+chiunque fornisce indicazioni errate o incomplete, importanti per il rilascio di un’autorizzazione prevista nella presente legge,
+chiunque fa uso di un’autorizzazione ottenuta mediante siffatte indicazioni,
+è punito, se ha agito intenzionalmente, con la detenzione o con la multa. Se l’autore ha
+agito per negligenza, la pena è dell’arresto o della multa.
+2.29 Chiunque, senza autorizzazione, fabbrica, importa o commercia polvere da fuoco
+oppure semifabbricati o prodotti finiti che la contengono è punito con la multa.
 
-27
 28
 
-Introdotta dal n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990
-992; FF 1996 II 922).
+29
+
 Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili
-a fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a
+fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
+Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a
+fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
 
 11
 
 941.41
+Art. 38
 
 Commercio
-
-torizzazione prevista nella presente legge,
-chiunque fa uso di un’autorizzazione ottenuta mediante siffatte indicazioni,
-è punito, se ha agito intenzionalmente, con la detenzione o con la multa. Se l’autore
-ha agito per negligenza, la pena è dell’arresto o della multa.
-2.29 Chiunque, senza autorizzazione, fabbrica, importa o commercia polvere da
-fuoco oppure semifabbricati o prodotti finiti che la contengono è punito con la
-multa.
-Art. 38
 
 Altre infrazioni
 
 1. Chiunque disattende i provvedimenti di protezione o di sicurezza prescritti dalla
 presente legge (art. 17 a 26) o da una ordinanza d’esecuzione,
-chiunque viola gli obblighi di tenere gli inventari, di annunciare o di informare impostigli dalla presente legge o dalle disposizioni esecutive,
+chiunque viola gli obblighi di tenere gli inventari, di annunciare o di informare
+impostigli dalla presente legge o dalle disposizioni esecutive,
 chiunque in altro modo contravviene intenzionalmente alla presente legge, alle disposizioni esecutive o ad una singola decisione (art. 35) notificatagli sotto comminatoria della pena prevista nel presente articolo è punito con l’arresto o con la multa.
 2. Se il colpevole ha agito per negligenza, la pena è della multa.
 Art. 39
@@ -743,16 +764,18 @@ Infrazioni commesse nell’azienda, da mandatari e simili
 una società in nome collettivo o in accomandita, di una ditta individuale o di una
 comunità di persone senza personalità giuridica, o altrimenti nell’esercizio di incombenze d’affari o di servizio per terze persone, le disposizioni penali si applicano alle
 persone fisiche che l’hanno commessa.
-2 Il padrone d’azienda, il datore di lavoro, il mandante o la persona rappresentata
-che, intenzionalmente o per negligenza, in violazione di un obbligo giuridico, omette
-di impedire un’infrazione del subordinato, mandatario o rappresentante ovvero di
+2 Il padrone d’azienda, il datore di lavoro, il mandante o la persona rappresentata che,
+
+intenzionalmente o per negligenza, in violazione di un obbligo giuridico, omette di
+impedire un’infrazione del subordinato, mandatario o rappresentante ovvero di
 paralizzarne gli effetti, soggiace alle disposizioni penali che valgono per l’autore che
 agisce intenzionalmente o per negligenza.
-3 Se il padrone d’azienda, il datore di lavoro, il mandante o la persona rappresentata
-è una persona giuridica, una società in nome collettivo o in accomandita, una ditta
-individuale o una comunità di persone senza personalità giuridica, il capoverso 2 si
-applica agli organi, ai membri degli organi, ai soci preposti alla gestione, alle persone effettivamente dirigenti o ai liquidatori colpevoli.
+3 Se il padrone d’azienda, il datore di lavoro, il mandante o la persona rappresentata è
 
+una persona giuridica, una società in nome collettivo o in accomandita, una ditta
+individuale o una comunità di persone senza personalità giuridica, il capoverso 2 si
+applica agli organi, ai membri degli organi, ai soci preposti alla gestione, alle persone
+effettivamente dirigenti o ai liquidatori colpevoli.
 Art. 40
 
 Rapporto con altre leggi penali
@@ -760,32 +783,37 @@ Rapporto con altre leggi penali
 1 Gli articoli 224 a 226 del Codice penale30 escludono l’irrogazione di pene giusta la
 
 presente legge soltanto se ricoprono l’atto in tutti i suoi aspetti, sia sul piano dell’illecito sia su quello della colpa.
-29
+2 e 3 ... 31
+4 Le disposizioni penali della presente legge prevalgono sugli articoli 49 e 50 della
+
+legge del 15 dicembre 200032 sui prodotti chimici e sugli articoli 112 e 113 della legge
+del 20 marzo 198133 sull’assicurazione contro gli infortuni.34
 
 30
+31
+32
+33
+34
 
 12
 
-Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili
-a fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
 RS 311.0
+Abrogati dall’art. 45 della LF del 13 dic. 1996 sul materiale bellico (RS 514.51).
+RS 813.1
+RS 832.20
+Nuovo testo giusta il n. II 5 dell’all. alla L del 15 dic. 2000 sui prodotti chimici, in vigore dal
+1° ago. 2005 (RS 813.1; RU 2005 2293).
 
 941.41
 
 Esplosivi – LF
 
-2 e 3 ... 31
-4 Le disposizioni penali della presente legge prevalgono sugli articoli 32 e 33 della
-
-legge federale del 21 marzo 196932 sui veleni e sugli articoli 112 e 113 della legge
-federale del 20 marzo 198133 sull’assicurazione contro gli infortuni.34
 Art. 41
 
 Perseguimento penale
 
 1 Il perseguimento penale incombe ai Cantoni.
-2 ... 35
+2 ...35
 
 Sezione 9: Disposizioni finali
 Art. 42
@@ -793,10 +821,14 @@ Art. 42
 Esecuzione
 
 1 Il Consiglio federale emana le disposizioni d’esecuzione.
-2 I Cantoni designano le competenti autorità esecutive e emanano le necessarie disposizioni organizzative.36
-3 Nella misura in cui non è espressamente attribuita alla Confederazione, l’esecuzione della presente legge compete ai Cantoni. Quest’ultimi possono, entro i limiti
-stabiliti dal Consiglio federale, riscuotere tasse per il rilascio delle autorizzazioni e
-per i controlli speciali.
+2 I Cantoni designano le competenti autorità esecutive e emanano le necessarie dis-
+
+posizioni organizzative.36
+3 Nella misura in cui non è espressamente attribuita alla Confederazione, l’esecuzione
+
+della presente legge compete ai Cantoni. Quest’ultimi possono, entro i limiti stabiliti
+dal Consiglio federale, riscuotere tasse per il rilascio delle autorizzazioni e per i
+controlli speciali.
 4 La Confederazione esercita l’alta vigilanza sull’esecuzione della legge.
 
 Art. 43
@@ -807,25 +839,30 @@ Disposizioni transitorie
 
 attività deve rivolgersi all’autorità cantonale incaricata del rilascio delle autorizzazioni, entro tre mesi a contare dall’entrata in vigore della presente legge.
 2 L’autorizzazione per la vendita di esplosivi è subordinata alla condizione che il
-titolare disponga dei depositi prescritti, entro un anno a contare dal rilascio dell’autorizzazione.
-3 Nei sei mesi successivi all’entrata in vigore della presente legge i piccoli utilizzatori devono consegnare le loro scorte di esplosivi ai fornitori, contro adeguato risarcimento oppure sollecitare un permesso d’acquisto.
 
-31
-32
-33
-34
+titolare disponga dei depositi prescritti, entro un anno a contare dal rilascio dell’autorizzazione.
+3 Nei sei mesi successivi all’entrata in vigore della presente legge i piccoli utilizzatori
+
+devono consegnare le loro scorte di esplosivi ai fornitori, contro adeguato risarcimento
+oppure sollecitare un permesso d’acquisto.
+4 I venditori che cessano l’attività o che non ottengono più l’autorizzazione sono
+
+parimente tenuti a restituire le loro scorte ai fornitori.
+5 I piccoli utilizzatori che intendono eseguire brillamenti senza vigilanza devono
+
+ottenere il permesso richiesto, entro tre anni a contare dall’entrata in vigore della presente legge.
+6 Per i grandi utilizzatori, tale termine è stabilito a cinque anni. Successivamente,
+
+l’effettivo degli operai titolari di un permesso d’uso dovrà corrispondere, in tali
+aziende, alle ordinazioni da eseguire.
+
 35
 36
 
-Abrogati dall’art. 45 della LF del 13 dic. 1996 sul materiale bellico (RS 514.51).
-RS 813.0
-RS 832.20
-Nuovo testo giusta il n. 14 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
 Abrogato dal n. I della LF del 13 dic. 1996 (RU 1998 990; FF 1996 II 922).
 Nuovo testo giusta il n. II 54 della LF del 15 dic. 1989 concernente l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991
-362 369; FF 1988 II 1149).
+legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
+(RU 1991 362 369; FF 1988 II 1149).
 
 13
 
@@ -833,26 +870,18 @@ legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 19
 
 Commercio
 
-4 I venditori che cessano l’attività o che non ottengono più l’autorizzazione sono pa-
-
-rimente tenuti a restituire le loro scorte ai fornitori.
-5 I piccoli utilizzatori che intendono eseguire brillamenti senza vigilanza devono ot-
-
-tenere il permesso richiesto, entro tre anni a contare dall’entrata in vigore della presente legge.
-6 Per i grandi utilizzatori, tale termine è stabilito a cinque anni. Successivamente,
-
-l’effettivo degli operai titolari di un permesso d’uso dovrà corrispondere, in tali
-aziende, alle ordinazioni da eseguire.
 7 Fino all’entrata in vigore della legislazione della Confederazione sulle armi, gli
-articoli 9, 10, 15, 17, 27-32 e 34-41 sono applicabili anche per munizioni che non
-sottostanno alla legge del 13 dic. 1996 sul materiale bellico37; il Consiglio federale
-disciplina i particolari.38
 
+articoli 9, 10, 15, 17, 27–32 e 34–41 sono applicabili anche per munizioni che non
+sottostanno alla legge del 13 dicembre 1996 37 sul materiale bellico; il Consiglio
+federale disciplina i particolari.38
 Art. 44
 
 Riserva in favore dei Cantoni
 
-I Cantoni possono limitare il commercio al dettaglio di pezzi pirotecnici da spettacolo, temporaneamente, a determinate occasioni, vincolarlo a altre condizioni e vietare la vendita di determinati fuochi d’artificio.
+I Cantoni possono limitare il commercio al dettaglio di pezzi pirotecnici da spettacolo,
+temporaneamente, a determinate occasioni, vincolarlo a altre condizioni e vietare la
+vendita di determinati fuochi d’artificio.
 Art. 45
 
 Abrogazione
@@ -876,7 +905,7 @@ Data dell’entrata in vigore: 1° giugno 198040
 14
 
 RS 514.51
-Introdotto dal il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990
-992; FF 1996 II 922).
+Introdotto dal il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998
+(RU 1998 990 992; FF 1996 II 922).
 [CS 5 658; RU 1974 1857 all. n. 5]
 DCF del 26 mar. 1980 (RU 1980 535).
