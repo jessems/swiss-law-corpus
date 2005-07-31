@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2005-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20050510/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20050510-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,16 @@ relativa alla Convenzione di Rotterdam sulla procedura di
 assenso preliminare in conoscenza di causa per taluni
 prodotti chimici nel commercio internazionale
 (Ordinanza PIC, OPICChim)
-del 10 novembre 2004 (Stato 3 maggio 2005)
+del 10 novembre 2004 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoverso 2 lettere a e d nonché 38 della legge del
 15 dicembre 20001 sui prodotti chimici (LPChim);
-visti gli articoli 29 e 39 capoverso 1bis della legge del 7 ottobre 19832 sulla
-protezione dell’ambiente (LPAmb);
-in esecuzione della Convenzione di Rotterdam del 10 settembre 19983 concernente
-la procedura di assenso preliminare in conoscenza di causa per taluni prodotti
-chimici e antiparassitari pericolosi nel commercio internazionale
+visti gli articoli 29 e 39 capoverso 1bis della legge del 7 ottobre 19832
+sulla protezione dell’ambiente (LPAmb);
+in esecuzione della Convenzione di Rotterdam del 10 settembre 19983
+concernente la procedura di assenso preliminare in conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale
 (Convenzione PIC),
 ordina:
 
@@ -171,9 +171,10 @@ i.
 
 la data prevista dell’esportazione;
 
-j.
+j.4
 
-la scheda di dati di sicurezza secondo l’articolo 38 capoverso 4 dell’ordinanza del 9 giugno 19864 sulle sostanze (Osost).
+la scheda di dati di sicurezza secondo l’articolo 53 dell’ordinanza del
+18 maggio 20055 sui prodotti chimici.
 
 2 Non è necessario un annuncio di esportazione se:
 
@@ -234,7 +235,12 @@ seguenti:
 
 4
 
-RS 814.013
+5
+
+Nuovo testo giusta il n. II 7 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
+RS 813.11
 
 3
 
@@ -265,7 +271,7 @@ fattibile con un onere ragionevole. In caso contrario, occorre scegliere la ling
 straniera più diffusa nel Paese importatore.
 4 Chi dichiara una sostanza o un preparato «esente da permesso» ai sensi dell’arti-
 
-colo 20 dell’ordinanza del 25 giugno 19975 sul controllo dei beni a duplice impiego
+colo 20 dell’ordinanza del 25 giugno 19976 sul controllo dei beni a duplice impiego
 (OBDI) conferma nel contempo quanto segue:
 a.
 
@@ -302,7 +308,7 @@ Restrizioni di importazione
 Gli importatori devono attenersi alle decisioni d’importazione della Svizzera ai sensi
 dell’articolo 14.
 
-5
+6
 
 4
 
@@ -379,15 +385,17 @@ per le esportazioni successive: al più tardi 15 giorni prima della prima esport
 
 Protezione dell’equilibrio ecologico
 
-3 Se entro 30 giorni dall’invio della notifica d’esportazione non perviene una con-
+3 Se
 
-ferma da parte dell’autorità nazionale designata a tal fine dalla Parte PIC importatrice, l’UFAFP ritrasmette la notifica.
+entro 30 giorni dall’invio della notifica d’esportazione non perviene una
+conferma da parte dell’autorità nazionale designata a tal fine dalla Parte PIC importatrice, l’UFAFP ritrasmette la notifica.
 Art. 13
 
 Conferma di ricezione
 
 L’UFAFP conferma entro 30 giorni la ricezione di una notifica d’esportazione di
-una Parte alla Convenzione PIC all’autorità nazionale designata dalla Parte in questione.
+una Parte alla Convenzione PIC all’autorità nazionale designata dalla Parte in
+questione.
 Art. 14
 
 Decisione d’importazione, risposta provvisoria
@@ -417,7 +425,7 @@ b.
 semestralmente, le risposte delle Parti alla Convenzione PIC trasmesse al
 Segretariato PIC.
 
-2 L’UFAFP tiene l’elenco delle Parti alla Convenzione PIC6 e, su richiesta, lo mette
+2 L’UFAFP tiene l’elenco delle Parti alla Convenzione PIC7 e, su richiesta, lo mette
 
 a disposizione.
 3 L’UFAFP adegua l’appendice 2 alle modifiche dell’allegato III della Convenzione
@@ -435,7 +443,7 @@ nanza.
 2 L’UFAFP può delegare, totalmente o parzialmente, i compiti e le competenze ad
 
 esso conferiti dalla presente ordinanza a enti di diritto pubblico o a privati competenti.
-6
+7
 
 6
 
@@ -464,18 +472,21 @@ Art. 18
 
 Emolumenti
 
-1 L’obbligo di pagare emolumenti e il calcolo degli stessi per gli atti amministrativi
-
-dell’UFAFP ai sensi della presente ordinanza sono retti dall’allegato 5 Osost7.
+L’obbligo di pagare emolumenti e il calcolo degli stessi per gli atti legislativi
+dell’UFAFP ai sensi della presente ordinanza sono retti dall’ordinanza del 18 maggio 20058 sugli emolumenti in materia di prodotti chimici.9
 Art. 19
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
-7
+8
+9
 
-RS 814.013
+RS 813.153.1
+Nuovo testo giusta il n. II 7 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
 
 7
 
@@ -483,11 +494,11 @@ RS 814.013
 
 Protezione dell’equilibrio ecologico
 
-Appendice 18
+Appendice 110
 (art. 2 cpv. 1 lett. a)
 
-Sostanze e preparati vietati o soggetti a rigorose restrizioni
-in Svizzera
+Sostanze e preparati vietati o soggetti a rigorose restrizioni in
+Svizzera
 Le sostanze e i preparati che nella presente appendice sono contrassegnati con il
 simbolo # sottostanno anche alla procedura PIC (appendice 2).
 Sostanza/preparato
@@ -497,20 +508,20 @@ rilevante/i
 
 Categoria
 
-1,1,1-tricloretano
+1,1,1-Tricloretano
 
 71-55-6
 
 Prodotto chimico
 industriale
 
-1,2-dibrometano #
+1,2-Dibrometano #
 
 106-93-4
 
 Pesticida
 
-1,2-dicloretano #
+1,2-Dicloretano #
 
 107-06-2
 
@@ -521,22 +532,13 @@ Pesticida
 Prodotto chimico
 industriale
 
-2,4,5-acido tricloro-fenossiacetilico e i
-suoi sali #
+2,4,5-acido tricloro-fenossiacetilico e i suoi
+sali #
 
 93-76-5
 
 Pesticida
 
-Composti 2,4,5-acido tricloro-fenossiacetilici
-Aloni: tutti i clorofluorocarburi bromati completamente alogenati con fino a 3 atomi di C
-
-Prodotto chimico
-industriale
-
-Acido 2-tricloro 2,4,5 fenossipropionico e
-i suoi sali
-Composti 2-tricloro 2,4,5 fenossipropionici
 4-aminobifenile e i suoi sali
 
 92-67-1
@@ -544,7 +546,7 @@ Composti 2-tricloro 2,4,5 fenossipropionici
 Prodotto chimico
 industriale
 
-4-nitrodifenile
+4-nitrobifenile
 
 92-93-3
 
@@ -557,29 +559,46 @@ Aldrina #
 
 Pesticida
 
-Amianto:
-– Actinolite #
-– Antofillite #
-– Amosite #
-– Crocidolite #
-– Tremolite #
-– Chrysotil
+Arsenico
+
+7440-38-2
+
+Composti tricloro-2,4,5 fenossiacetilici
+Acido 2-tricloro 2,4,5 fenossi-propionico e i
+suoi sali
+Composti 2-tricloro 2,4,5 fenossi-propionici
+
+Asbesto:
+Actinolite #
 
 77536-66-4
-77536-67-5
-12172-73-5
-12001-28-4
-77536-68-6
-12001-29-5
 
-8
+Antofillite #
+
+77536-67-5
+
+Amosite #
+
+12172-73-5
+
+Crocidolite #
+
+12001-28-4
+
+Tremolite #
+
+77536-68-6
+
+10
 
 8
 
 Prodotto chimico
 industriale
 
-Nuovo testo giusta il n. I dell’OPICChim del 10 mag. 2005 (RU 2005 1893).
+Nuovo testo giusta il n. II 7 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
 
 814.82
 
@@ -590,9 +609,11 @@ Sostanza/preparato
 Numero/i CAS
 rilevante/i
 
-Arsenico
+Categoria
 
-7440-38-2
+Crisotilo
+
+12001-29-5
 
 Benzidina e i suoi sali
 
@@ -604,25 +625,6 @@ industriale
 Benzolo
 
 71-43-2
-
-Prodotto chimico
-industriale
-
-Bifenili polibromurati (PBB) #
-
-36355-01-8
-(hexa-)
-27858-07-7
-(octa-)
-13654-09-6
-(deca-)
-
-Prodotto chimico
-industriale
-
-Bifenili policlorurati (PCB) #
-
-1336-36-3
 
 Prodotto chimico
 industriale
@@ -644,13 +646,8 @@ Cadmio
 
 7440-43-9
 
-CFC: tutti i clorofluorocarburi completamente alogenati con fino a 3 atomi di C
 Clordano #
 
-Categoria
-
-Prodotto chimico
-industriale
 57-74-9
 
 Pesticida
@@ -658,6 +655,17 @@ Pesticida
 Clordecone (Kepon)
 
 143-50-0
+
+Pesticida
+
+Cloroformio
+
+67-66-3
+
+Prodotto chimico
+industriale
+
+Cloruro di carbonio
 
 Pesticida
 
@@ -669,21 +677,28 @@ DDE
 
 72-55-9
 
-Pesticida
-
 DDT #
 
 50-29-3
 
 Pesticida
 
-Dicofol con impurezze DDT9
+DBB (Di-μ-ossi-di-n-butilstannioidrossiborano)
+
+75113-37-0
+
+Prodotto chimico
+industriale
+
+Dicofol
 
 115-32-2
 
 Pesticida
 
-Dinoseb, suoi acetati e sali #
+Pesticida
+
+Dinoseb e i suoi acetati e sali #
 
 88-85-7
 
@@ -713,20 +728,42 @@ Endrina
 
 Pesticida
 
+Ossido di etilene #
+
+75-21-8
+
+Pesticida
+
+CFC: tutti i clorofluorocarburi completamente
+alogenati con fino a 3 atomi di C
+
+Prodotto chimico
+industriale
+
+Naftaline alogenate (con formula C10HnX8-n
+in cui X=alogeno e 0 ≤ n ≤ 7)
+
+Prodotto chimico
+industriale
+
+Aloni: tutti i clorofluorocarburi bromati
+completamente alogenati con fino a 3 atomi
+di C
+
+Prodotto chimico
+industriale
+
+HCH (isomeri misti) #
+
+608-73-1
+
+Pesticida
+
 Eptacloro #
 
 76-44-8
 
 Pesticida
-
-9
-
-Se la concentrazione di DDT è al di sopra del valore dato nel «Manual on Development
-and Use of FAO Specifications for Plant Protection Products». Il testo di questo
-documento può essere richiesto sotto pagamento presso l’Ufficio federale dell’ambiente,
-della foresta e del paesaggio oppure essere visionato gratuitamente o letto sul sito internet
-http://www.fao.org/ag/agp/agpp/pesticid/Fussnotentext
-
 9
 
 814.82
@@ -752,24 +789,19 @@ Esaclorobenzolo #
 
 Pesticida
 
-HBFC: tutti i clorofluorocarburi bromati
-parzialmente alogenati con fino a 3 atomi
-di C
+HCFC: tutti i clorofluorocarburi bromati
+parzialmente alogenati con fino a
+3 atomi di C
 
 Prodotto chimico
 industriale
 
 HCFC: tutti i clorofluorocarburi parzialmente
-alogenati con fino a 3 atomi di C
+alogenati con fino a
+3 atomi di C
 
 Prodotto chimico
 industriale
-
-HCH (isomeri misti) #
-
-608-73-1
-
-Pesticida
 
 Isodrina
 
@@ -788,12 +820,7 @@ Lindano #
 58-89-9
 
 Pesticida
-Pesticida
 
-Mercurio: composti del mercurio, compresi
-i composti inorganici di mercurio, i composti
-alchilmercurici e i composti alchilossiachilici
-e arilmercurici #
 Metossicloro
 
 72-43-5
@@ -804,8 +831,9 @@ Mirex
 
 2385-85-5
 
-Pesticida, Prodotto
-chimico industriale
+Pesticida,
+Prodotto chimico
+industriale
 
 Monometildibromodifenilmetano
 
@@ -814,60 +842,45 @@ Monometildibromodifenilmetano
 Prodotto chimico
 industriale
 
-Monometildiclorodifenilmetano
+Monometildiclordifenilmetano
+
 Monometiltetraclorodifenilmetano
 
 Prodotto chimico
 industriale
 76253-60-6
 
-Naftaline alogenate (con formula C10HnX8-n
-in cui X=alogeno e 0 ≤ n ≤ 7)
-
-Prodotto chimico
-industriale
 Prodotto chimico
 industriale
 
-Ossido di etilene #
+Nonilfenolo
 
-75-21-8
+Pesticida,
+Prodotto chimico
+industriale
 
-Pesticida
+Nonilfenolo etossilato
 
-Quintocene
+Pesticida,
+Prodotto chimico
+industriale
 
-82-68-8
+Ottabromodifenil etere
 
-Pesticida
+Prodotto chimico
+industriale
 
-Pentaclorofenolo e i suoi sali nonché i composti di pentaclorofenossici #
+Octilfenolo
 
-87-86-5
+Pesticida,
+Prodotto chimico
+industriale
 
-Pesticida, Prodotto
-chimico industriale
+Octilfenolo e prodotti di etossilazione
 
-Pertano
-
-72-56-0
-
-Pesticida
-
-Strobano
-
-8001-50-1
-
-Pesticida
-
-Telodrina
-
-297-78-9
-
-Pesticida
-
-Tetraclorofenolo e i suoi sali nonché i
-composti tetraclorofenossici
+Pesticida,
+Prodotto chimico
+industriale
 
 10
 
@@ -882,18 +895,48 @@ rilevante/i
 
 Categoria
 
-Tetracloruro di carbonio
+Paratione #
 
-56-23-5
+56-38-2
+
+Pesticida
+
+Pentabromodifenil etere
 
 Prodotto chimico
 industriale
 
-Tossafene (camfecloro) #
+Pentaclorofenolo e i suoi sali nonché i composti di pentaclorofenossici #
 
-8001-35-2
+87-86-5
+
+Pesticida, Prodotto
+chimico industriale
+
+Pertano
+
+72-56-0
 
 Pesticida
+
+Bifenili polibromurati (PBB) #
+
+36355-01-8
+(hexa-)
+27858-07-7
+(octa-)
+13654-09-6
+(deca-)
+
+Prodotto chimico
+industriale
+
+Bifenili policlorurati (PCB) #
+
+1336-36-3
+
+Prodotto chimico
+industriale
 
 Trifenili policlorurati (PCT) #
 
@@ -901,28 +944,92 @@ Trifenili policlorurati (PCT) #
 
 Prodotto chimico
 industriale
+Pesticida
 
-Tris(2,3-dibrompropile)-fosfato #
+Composti del mercurio, compresi i composti
+inorganici di mercurio, i composti alchilmercurici e i composti alchilossialchilici e
+arilmercurici #
+Quintocene
+
+82-68-8
+
+Pesticida
+
+Strobano
+
+8001-50-1
+
+Pesticida
+
+Oli di catrame
+
+8001-58-9,
+61789-28-4,
+84650-04-4,
+90640-84-9,
+65996-91-0,
+90640-80-5,
+65996-85-2,
+8021-39-4,
+122384-78-5
+
+Prodotto chimico
+industriale
+
+Telodrina
+
+297-78-9
+
+Pesticida
+
+Tetracloruro di carbonio
+
+56-23-5
+
+Prodotto chimico
+industriale
+
+Tetraclorofenolo e i suoi sali nonché i
+composti di pentaclorofenossici
+Tossafene (camfecloro) #
+
+8001-35-2
+
+Pesticida
+
+Fosfato di tri (2,3-dibromopropile) #
 
 126-72-7
 
 Prodotto chimico
 industriale
-
-Tris-aziridinile-fosfinossido
-
-545-55-1
-
-Prodotto chimico
-industriale
-
 11
 
 814.82
 
 Protezione dell’equilibrio ecologico
 
-Appendice 210
+Sostanza/preparato
+
+Numero/i CAS
+rilevante/i
+
+Categoria
+
+Tris-azidirinil-fosfinossido
+
+545-55-1
+
+Prodotto chimico
+industriale
+
+12
+
+814.82
+
+Ordinanza PIC
+
+Appendice 211
 (art. 2 cpv. 1 lett. b)
 
 Sostanze e preparati soggeti alla procedura PIC
@@ -1052,14 +1159,14 @@ Lindano
 58-89-9
 
 Pesticida
-Pesticida
 
 Composti del mercurio, compresi i composti
-inorganici di mercurio, i composti alchilmercurici e i composti alchilossiachilici e arilmercurici
+inorganici di mercurio, i composti alchilmercurici e i composti alchilossiachilici e
+arilmercurici
 Monocrotophos
-10
+11
 
-12
+Pesticida
 
 6923-22-4
 
@@ -1067,9 +1174,11 @@ Pesticida
 
 Nuovo testo giusta il n. I dell’OPICChim del 10 mag. 2005 (RU 2005 1893).
 
+13
+
 814.82
 
-Ordinanza PIC
+Protezione dell’equilibrio ecologico
 
 Sostanza/preparato
 
@@ -1109,7 +1218,7 @@ o superiore a 15 %
 Formulato pesticida
 altamente pericoloso
 
-Monocrotophos11
+Monocrotophos12
 6923-22-4
 (formulati liquidi solubili della sostanza con
 oltre 600 g/l di ingrediente attivo)
@@ -1159,7 +1268,9 @@ Amianto:
 Prodotto chimico
 industriale
 
-11
+12
+
+14
 
 77536-66-4
 77536-67-5
@@ -1169,13 +1280,11 @@ industriale
 
 Questo elemento sarà tolto a partire dal 1° gen. 2006.
 
-13
-
 814.82
 
-Sostanza/preparato
+Ordinanza PIC
 
-Protezione dell’equilibrio ecologico
+Sostanza/preparato
 
 Numero/i CAS
 rilevante/i
@@ -1183,10 +1292,12 @@ rilevante/i
 Categoria
 
 56-38-2
-Parathion12
+Parathion13
 (sono inclusi tutti i formulati della sostanza –
-aerosol, polvere per aspersione [DP], concentrato emulsionabile [EC], granuli [GR] e
-polveri bagnabili [WP] –, escluse le sospensioni in capsule [CS])
+aerosol, polvere per aspersione [DP],
+concentrato emulsionabile [EC], granuli [GR]
+e polveri bagnabili [WP] –, escluse le
+sospensioni in capsule [CS])
 
 Formulato pesticida
 altamente pericoloso
@@ -1242,14 +1353,20 @@ industriale
 
 Solo i numeri CAS dei composti d’origine sono indicati. Per ottenere un elenco degli
 altri numeri CAS adeguati, ci si potrà riferire al documento d’orientamento di decisione
-pertinente (Decision Guidance Document, DGD)13.
+pertinente (Decision Guidance Document, DGD)14.
 
-12
 13
+14
 
 Questo elemento sarà tolto a partire dal 1° gen. 2006.
 I testi di questi documenti sono ottenibili a pagamento presso l’Ufficio federale
 dell’ambiente, della foresta e del paesaggio, 3003 Berna, oppure possono essere visionati
 gratuitamente o letti sul sito internet http://www.pic.int/en/Table7.htm.
 
-14
+15
+
+814.82
+
+16
+
+Protezione dell’equilibrio ecologico
