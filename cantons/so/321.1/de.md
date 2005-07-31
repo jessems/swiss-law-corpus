@@ -1,0 +1,4660 @@
+---
+jurisdiction: "SO"
+number: "321.1"
+title: "Strafprozessordnung"
+lang: "de"
+version: "2005-08-01"
+source: "https://www.lexfind.ch/tolv/78812/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/15837"
+format: "pdf"
+---
+
+321.1
+Strafprozessordnung
+Vom 7. Juni 1970 (Stand 1. August 2005)
+
+Der Kantonsrat von Solothurn
+gestützt auf Artikel 17 Ziffer 1 und Artikel 40 ff. der Kantonsverfassung
+1
+vom 23. Oktober 1887 )
+beschliesst:
+Erster Teil
+
+Allgemeine Regeln
+Erster Abschnitt
+
+2
+
+Grundregeln )
+§ 1.
+Achtung der Menschenwürde
+Im ganzen Verfahren ist der Beschuldigte als Mensch zu achten. Die Umstände, die für und wider ihn sprechen, sind mit gleicher Sorgfalt abzuklären.
+bis 3
+
+§ 1 . ) Strafverfolgung
+1
+Straftaten werden verfolgt und beurteilt, wenn nicht das Gesetz etwas
+anderes vorsieht.
+2
+Der Staatsanwalt und das urteilende Gericht können von der Verfolgung
+4
+und Beurteilung absehen, wenn: )
+a) die Tat für die zu erwartende Gesamtstrafe oder Massnahme nicht
+beträchtlich ins Gewicht fällt;
+b) auf eine Zusatzstrafe nach Artikel 68 Ziffer 2 des Schweizerischen
+Strafgesetzbuches (StGB) verzichtet werden kann;
+c) in sehr umfangreichen Strafverfahren ein kantonal letztinstanzliches
+Urteil innerhalb der Verjährungsfrist nicht gefällt werden könnte, falls
+alle Taten verfolgt würden;
+d) die Tat von einer Behörde des Auslandes verfolgt wird oder diese sich
+bereit erklärt hat, die Verfolgung einzuleiten;
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+Aufgehoben. Es gilt die KV am 8. Juni 1986.
+Titel Fassung vom 2. November 1999.
+bis
+§ 1 eingefügt am 2. November 1999.
+bis
+§ 1 Absatz 2 Ingress Fassung vom 5. November 2003.
+
+1
+
+321.1
+e) eine im Ausland verbüsste Strafe anzurechnen wäre, die der für die
+untersuchte Tat zu erwartenden Strafe mindestens gleichkommt;
+f) das Bundesrecht dies vorsieht.
+3
+Der Entscheid nach Absatz 2 ist kurz schriftlich zu begründen. Der Staatsanwalt erlässt den Entscheid als Verfügung. Verfügungen des Staatsanwalts über Verbrechen oder Vergehen, die von Amtes wegen zu verfolgen
+1
+sind, unterliegen der Genehmigung des Oberstaatsanwalts. )
+4
+Der Entscheid nach Absatz 2 wird dem Beschuldigten und dem Opfer
+eröffnet. Er wird auch dem Verletzten eröffnet, wenn dieser Strafanzeige
+oder Strafantrag eingereicht oder einen privatrechtlichen Anspruch gel2
+tend gemacht hat. Der Entscheid wird zudem der Polizei mitgeteilt. )
+5
+Gegen den Entscheid des Staatsanwalts oder eines erstinstanzlichen Gerichts kann Beschwerde bei der Beschwerdekammer des Obergerichts
+erhoben werden. Gegen Verfügungen, die nicht seiner Genehmigung
+unterlagen, kann auch der Oberstaatsanwalt innerhalb der für den Beschuldigten laufenden Frist Beschwerde führen. Verfügungen, welche die
+Rückgabe sichergestellter oder beschlagnahmter Waffen betreffen, sind
+3
+auch der Kantonspolizei mit einer Beschwerdemöglichkeit zu eröffnen. )
+6
+4
+Der rechtskräftige Entscheid hat die Wirkung eines Urteils. )
+Zweiter Abschnitt
+
+Zuständigkeit
+§ 2.
+Prüfung
+1
+Die Strafgerichts- und die Strafverfolgungsbehörden haben von Amtes
+wegen zu prüfen, ob sie zur Untersuchung und Beurteilung einer Tat zuständig sind. Bei fehlender Zuständigkeit haben sie die Akten der zuständigen Behörde zu überweisen; der Staatsanwalt kann Strafanzeige oder
+Strafantrag an den Anzeiger oder Antragsteller zurückweisen, wenn er
+selber nicht zuständig und wenn unklar ist, welche andere Untersu5
+chungsbehörde zuständig ist. )
+2
+Bei fehlender sachlicher Zuständigkeit ist die Strafsache nach Eröffnung
+der Hauptverhandlung nur an einen andern Richter zu weisen, wenn der
+Straffall die Zuständigkeit des Gerichts übersteigt.
+§ 3.
+Örtliche Zuständigkeit innerhalb des Kantons
+1
+Die örtliche Zuständigkeit innerhalb des Kantons bestimmt sich auch für
+die Handlungen, die nach kantonalem Recht strafbar sind, nach den Regeln der Artikel 346-350 des Schweizerischen Strafgesetzbuches sowie
+nach Artikel 1 der Verordnung (1) zum Schweizerischen Strafgesetzbuch
+6
+vom 13. November 1973. )
+________________
+1
+
+)
+)
+3
+)
+4
+)
+5
+)
+6
+)
+2
+
+2
+
+bis
+
+§ 1 Absatz 3 Fassung vom 5. November 2003.
+bis
+§ 1 Absatz 4 angefügt am 5. November 2003.
+bis
+§ 1 Absatz 5 angefügt am 5. November 2003.
+bis
+§ 1 Absatz 6 angefügt am 5. November 2003.
+§ 2 Absatz 1 Fassung vom 5. November 2003.
+§ 3 Absatz 1 Fassung nach § 119 Ziff. 1 GO vom 13. März 1977. GS 87, 195;
+
+321.1
+2
+
+Wird im Zusammenhang mit einem vor dem Amtsgerichtspräsidenten
+oder dem Amtsgericht geführten Zivil- oder Strafprozess eine Ehrverletzung oder eine Straftat gegen die Rechtspflege verübt, gilt innerkantonal
+die Tat als im Gerichtskreis des Richters begangen, vor dem der Zivil- oder
+Strafprozess geführt wird oder geführt wurde.
+1
+
+§ 4. ) Streitige Zuständigkeit
+Die Beschwerdekammer des Obergerichts entscheidet Streitigkeiten über
+die örtliche und sachliche Zuständigkeit in Strafsachen zwischen Behörden
+des Kantons.
+Dritter Abschnitt
+
+Rechtshilfe
+2
+
+§ 5. ) Pflicht; Einvernahmen im Rechtshilfeverfahren
+1
+Die Strafgerichts- und Strafverfolgungsbehörden des Kantons sind zu
+gegenseitiger Rechtshilfe verpflichtet.
+2
+Im Rechtshilfeverfahren sind Einvernahmen durch den Staatsanwalt oder
+in seinem Auftrag durch den Untersuchungsbeamten vorzunehmen. Wenn
+die Rechtshilfe in einer Untersuchung wegen eines Vergehens oder einer
+Übertretung verlangt wird oder in andern Fällen blosse Nebenpunkte
+abzuklären sind, kann der Staatsanwalt die Einvernahme einem Angestellten der Kanzlei oder einem Polizeibeamten übertragen, sofern die ersuchende Behörde nicht verlangt, dass die Person gerichtlich oder als Zeuge
+einvernommen werde.
+bis 3
+
+§ 5 . ) Zuständigkeit bei der internationalen Rechtshilfe
+1
+Ausführende Behörde im Sinne von Artikel 16 und ersuchende Behörde
+im Sinne von Artikel 30 Absatz 2 des Bundesgesetzes über die internatio4
+nale Rechtshilfe in Strafsachen vom 20. März 1981 (IRSG ) ist der Oberstaatsanwalt, soweit nach Gesetz nicht der leitende Jugendanwalt zustän5
+dig ist. Vorbehalten bleibt der direkte polizeiliche Rechtshilfeverkehr. )
+1bis
+Der Oberstaatsanwalt kann einen Staatsanwalt, der leitende Jugendanwalt kann einen andern Jugendanwalt mit der Ausführung von
+6
+Rechtshilfegesuchen beauftragen. )
+2
+Zuständige Bewilligungsbehörde nach Artikel 99 IRSG ist das Departe7
+ment des Innern ).
+3
+Zuständig für die Vollstreckbarerklärung von ausländischen Strafentscheiden ist der Amtsgerichtspräsident.
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+2
+3
+
+§ 4 Fassung vom 5. November 2003.
+§ 5 Fassung vom 5. November 2003.
+bis
+§ 5 eingefügt am 26. September 1982; GS 89, 197.
+SR 351.1.
+bis
+§ 5 Fassung vom 5. November 2003.
+bis
+bis
+§ 5 Absatz 1 eingefügt am 5. November 2003.
+neue Departementsbezeichnung ab 1. August 2000.
+
+3
+
+321.1
+Vierter Abschnitt
+
+1
+
+Prozessbeteiligte )
+A. Parteien
+§ 6.
+Parteistellung
+1
+Parteien im Strafverfahren sind:
+- der Beschuldigte;
+- der Oberstaatsanwalt und der Staatsanwalt im Verfahren vor Gerich2
+ten; )
+- der Verletzte, wenn er im Strafpunkt Antrag stellen kann oder einen
+privatrechtlichen Anspruch geltend macht (Zivilpartei).
+2
+Für den Schutz und die Rechte des Opfers gelten die Bestimmungen der
+3
+Artikel 5-7, 8 Absatz 2 und 10 des Bundesgesetzes vom 4. Oktober 1991 )
+4
+über die Hilfe an Opfer von Straftaten (Opferhilfegesetz). )
+B. Verteidigung
+5
+
+§ 7. ) Privater Verteidiger
+1
+Der Beschuldigte kann in jedem Stadium des Verfahrens einen Verteidiger beiziehen. Auf dieses Recht ist er vor der ersten Einvernahme hinzuweisen. Auf die Verschiebung von Terminen hat der Verteidiger in der
+Regel keinen Anspruch.
+2
+Das Recht, einen Verteidiger beizuziehen, besteht auch im polizeilichen
+Ermittlungsverfahren. Über den Ausschluss des Verteidigers nach § 95
+6
+entscheidet der Staatsanwalt ).
+3
+Privater Verteidiger kann sein, wer handlungsfähig ist. Vorbehalten
+7
+bleibt die Spezialgesetzgebung. )
+§ 8.
+Vollmacht
+1
+Der private Verteidiger hat sich durch schriftliche Vollmacht auszuweisen.
+Als solche gilt auch eine entsprechende Erklärung, die der Beschuldigte zu
+8
+Protokoll gibt. ... )
+2
+Der zur Berufsausübung zugelassene Anwalt und der gesetzliche Vertreter des Beschuldigten können ohne schriftlichen Vollmachtsausweis als
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+5
+
+)
+)
+)
+8
+)
+6
+7
+
+4
+
+Titel Fassung vom 22. September 1996; GS 93, 1122.
+§ 6 Absatz 1 Lemma 2 Fassung vom 5. November 2003.
+SR 312.5.
+§ 6 Absatz 2 eingefügt durch § 29 Vo Einführung OHG vom 17. März 1993; GS
+92, 730.
+§ 7 Fassung vom 2. Dezember 1990; GS 91, 854.
+Bezeichnung Fassung vom 5. November 2003.
+§ 7 Absatz 3 Fassung vom 10. Mai 2000 Anwaltsgesetz.
+§ 8 Absatz 1 Satz 3 aufgehoben am 12. Juni 1994 GS 93, 116.
+
+321.1
+Verteidiger handeln. Die zuständige Behörde ist berechtigt, eine schriftli1
+che Vollmacht zu verlangen. )
+2
+
+§ 9. ) Amtliche Verteidigung
+1
+Dem Beschuldigten, der nicht selbst einen zur Parteivertretung berechtigten Rechtsanwalt als privaten Verteidiger bestimmt hat, ist ein amtlicher
+3
+Verteidiger zu bestellen, )
+a) wenn der Oberstaatsanwalt oder der Staatsanwalt die Anklage vor
+4
+Gericht vertritt; )
+b) wenn er sich seit mehr als zehn Tagen in Untersuchungshaft befindet
+5
+und diese aufrecht erhalten wird; )
+c) wenn eine Freiheitsstrafe von mehr als 18 Monaten oder eine freiheitsbis
+entziehende Massnahme im Sinne der Artikel 42-45 oder 100 des
+Strafgesetzbuches zu erwarten ist;
+d) wenn der Beschuldigte sich wegen eines geistigen oder körperlichen
+Gebrechens nicht genügend verteidigen kann;
+e) in andern Fällen, wenn besondere Umstände, wie die Bedeutung des
+Falles oder die Schwierigkeit der tatsächlichen oder rechtlichen Verhältnisse, es rechtfertigen und der Beschuldigte nicht in der Lage ist,
+sich selbst hinreichend zu verteidigen.
+2
+Die zweite Instanz prüft nach Eingang der Rechtsmittelerklärung nach
+freiem Ermessen, ob die amtliche Verteidigung aufrechtzuerhalten sei.
+6
+
+§ 10. ) Kostentragung
+Der Richter entscheidet, wer die Kosten der amtlichen Verteidigung trägt,
+nach § 35 bei Beendigung des Verfahrens.
+§ 11. Bezeichnung des amtlichen Verteidigers
+Der Beschuldigte ist zu Beginn des Verfahrens zu fragen, ob er einen
+privaten Verteidiger beiziehen wolle. Sind die Voraussetzungen zur Bestellung eines amtlichen Verteidigers erfüllt, so ist der Beschuldigte dar7
+über zu unterrichten. )
+2
+Ist ein amtlicher Verteidiger zu bestellen, bezeichnet ihn der Präsident
+des urteilenden Gerichtes nach Eingang der Akten. Sind die in § 9 genannten Voraussetzungen bereits in der Untersuchung gegeben, bezeichnet ihn
+8
+der Staatsanwalt. )
+3
+Bei der Bezeichnung des amtlichen Verteidigers sind Wünsche des Beschuldigten in angemessener Weise zu berücksichtigen. Mehreren Beschuldigten kann ein einziger amtlicher Verteidiger bestellt werden, wenn
+keine widerstreitenden Interessen bestehen.
+1
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+8
+)
+2
+3
+
+§ 8 Absatz 2 eingefügt am 2. Dezember 1990.
+§ 9 Fassung vom 2. Dezember 1990; GS 91, 854.
+§ 9 Absatz 1 Ingress Fassung vom 5. November 2003.
+§ 9 Absatz 1 litera a Fassung vom 5. November 2003.
+§ 9 Absatz 1 litera b Fassung vom 5. November 2003.
+§ 10 Fassung vom 2. Dezember 1990.
+§ 11 Absatz 1 Fassung vom 2. Dezember 1990.
+§ 11 Absatz 2 Fassung vom 5. November 2003.
+
+5
+
+321.1
+§ 12. Übernahme der amtlichen Verteidigung
+1
+Als amtlicher Verteidiger ist ein Anwalt zu bezeichnen, der im kantonalen Anwaltsregister eingetragen ist, ausnahmsweise auf Wunsch des Beschuldigten ein im Anwaltsregister eines andern Kantons eingetragener
+1
+Anwalt. )
+2
+Der im kantonalen Anwaltsregister eingetragene Anwalt ist gehalten, die
+amtliche Verteidigung zu übernehmen. Er kann im Einzelfall aus wichtigen
+2
+Gründen von der Pflicht entbunden werden. )
+3
+Der amtliche Verteidiger wird aus der Staatskasse entschädigt und darf
+über die vom Gericht zugesprochene Entschädigung hinaus kein Honorar
+verlangen.
+C. Staatsanwalt
+§ 13. Aufgabe
+1
+Der Staatsanwalt stellt seine Anträge vor Gericht nach eigenem Ermessen. Er hat die den Beschuldigten belastenden und entlastenden Umstände
+zu berücksichtigen.
+2
+3
+... )
+D. Verletzter
+1. Partei im Strafpunkt
+4
+
+§ 14. ) Parteirechte
+Wer durch die Straftat unmittelbar geschädigt bzw. gefährdet wurde,
+kann Untersuchungshandlungen beantragen; das gleiche Recht steht dem
+5
+Opfer im Sinne des Opferhilfegesetzes ) zu. Der Verletzte kann im Strafpunkt Antrag stellen, wenn der Staatsanwalt die Anklage vor Gericht nicht
+vertritt.
+2
+Für die unentgeltliche Rechtspflege und den unentgeltlichen Rechtsbeistand gelten die Bestimmungen der Zivilprozessordnung sinngemäss.
+1
+
+2. Partei im Zivilpunkt
+§ 15. Zulässigkeit der Zivilklage
+Der Verletzte kann privatrechtliche Ansprüche, welche durch die den Gegenstand des Strafverfahrens bildende Tat entstanden sind, beim
+Strafrichter geltend machen.
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+6
+
+§ 12 Absatz 1 Fassung vom 10. Mai 2000 Anwaltsgesetz.
+§ 12 Absatz 2 Fassung vom 10. Mai 2000 Anwaltsgesetz.
+§ 13 Absatz 2 aufgehoben am 5. November 2003.
+§ 14 Fassung vom 5. November 2003.
+SR 312.5.
+
+321.1
+§ 16. Anhebung der Zivilklage
+Die Zivilklage kann mit der Strafanzeige verbunden oder im Lauf des
+Verfahrens bis zur erstinstanzlichen Hauptverhandlung schriftlich oder
+mündlich angehoben werden. Der Kläger hat die Beweismittel anzugeben
+und, soweit möglich, einzulegen. Er kann in der Hauptverhandlung die
+Klage mündlich begründen.
+2
+Für die unentgeltliche Rechtspflege und den unentgeltlichen Rechtsbei1
+stand gelten die Bestimmungen der Zivilprozessordnung sinngemäss. )
+1
+
+§ 17. Beurteilung der Zivilklage
+Der Strafrichter lehnt die Beurteilung des Zivilanspruchs ab und weist den
+Kläger an den Zivilrichter, wenn der Sachverhalt nicht genügend abgeklärt
+ist oder die Beurteilung des Anspruchs das Strafverfahren erheblich erschweren oder verzögern würde. Bei Freispruch des Beschuldigten ist die
+Beurteilung des Zivilanspruchs durch den Strafrichter ausgeschlossen.
+2
+Ist der Einzelrichter zur Beurteilung des Straffalles zuständig, kann er die
+Zivilklage nur mitbeurteilen, wenn er ihrem Streitwert nach zu ihrer Beurteilung als Zivilrichter zuständig wäre. Im Fall von Artikel 9 des Opferhilfe2
+gesetzes entscheidet er über die Zivilklage dem Grundsatz nach. )
+1
+
+3
+
+E. Drittansprecher )
+bis 4
+
+§ 17 . ) Verfahrensrechte
+Wer einen Anspruch nach Artikel 58 und 59 (Einziehung) des Schweizerischen Strafgesetzbuches (StGB) erhebt, hat alle Verfahrensrechte, die zur
+Durchsetzung des Anspruches nötig sind.
+Fünfter Abschnitt
+
+Prozessdisziplin
+§ 18. Disziplinarverstoss
+1
+Wer sich in einem Strafverfahren gegenüber dem Oberstaatsanwalt, dem
+Staatsanwalt oder dem Untersuchungsbeamten, gegenüber einem Richter,
+einer Prozesspartei oder einem Dritten ungebührlich verhält, wer in grober Art die Ordnung stört oder richterliche Anordnungen missachtet, kann
+bestraft werden:
+a) durch das Gericht mit Busse bis zu 500 Franken, im Wiederholungsfall
+mit Busse bis zu 1000 Franken;
+b) durch den Amtsgerichtspräsidenten, den Oberstaatsanwalt, den
+Staatsanwalt und den Untersuchungsbeamten mit Busse bis zu 250
+Franken, im Wiederholungsfall mit Busse bis zu 500 Franken;
+________________
+1
+
+)
+)
+
+2
+
+3
+
+)
+)
+
+4
+
+§ 16 Absatz 2 Fassung vom 12. Juni 1994; GS 93, 116.
+§ 17 Absatz 2 Satz 2 eingefügt durch § 29 Vo zur Einführung des OHG vom
+17 März 1993; GS 92, 730.
+Titel eingefügt am 22. September 1996; GS 93, 1122.
+bis
+§ 17 eingefügt am 22. September 1996.
+
+7
+
+321.1
+1
+
+c) durch den Friedensrichter mit Busse bis zu 100 Franken. )
+2
+In leichten Fällen kann ein Verweis ausgesprochen werden.
+3
+Bezahlt der Verurteilte eine nach § 18 Absatz 1 ausgesprochene Busse
+2
+nicht, so wird sie durch den Richter in Haft umgewandelt. )
+§ 19. Sitzungspolizei
+Der Präsident sorgt für Ruhe und Ordnung in der Gerichtsverhandlung. Er
+kann Personen aus dem Sitzungssaal entfernen lassen, welche die Ruhe
+stören oder seinen Anordnungen nicht Folge leisten. Sie können zudem
+durch das Gericht nach § 18 bestraft werden. Der Präsident kann die Öffentlichkeit zeitweise ausschliessen, wenn es unumgänglich ist, um Ruhe
+und Ordnung aufrechtzuerhalten.
+2
+Entsprechende Befugnisse stehen dem Einzelrichter und während der
+3
+Untersuchung dem Staatsanwalt und dem Untersuchungsbeamten zu. )
+1
+
+Sechster Abschnitt
+
+4
+
+Frist, Zustellung, Vorladung, Ausbleiben )
+A. Frist
+§ 20. Berechnung
+1
+Bei Berechnung der Frist wird der Tag, an dem sie zu laufen beginnt,
+nicht mitgezählt. Die Frist endigt um 24 Uhr des letzten Tages.
+2
+Ist der letzte Tag der Frist ein Samstag, Sonntag oder staatlich anerkannter Feiertag, endigt sie am nachfolgenden Werktag. Diesen Tagen sind der
+2. Januar (Berchtoldstag), der Oster- und Pfingstmontag gleichgestellt.
+3
+Schriftliche Eingaben müssen spätestens am letzten Tag der Frist der
+Stelle, der sie einzureichen sind, oder einer andern solothurnischen Amtsstelle zukommen oder der schweizerischen Post übergeben werden. Hält
+sich ein Beschuldigter in einer Anstalt auf, ist die Eingabe rechtzeitig,
+wenn sie innerhalb der Frist der Anstaltsleitung übergeben wird.
+bis
+
+5
+
+A . Zustellung )
+bis 6
+
+§ 20 . ) Im Allgemeinen
+1
+Mitteilungen der Strafgerichts- und Strafverfolgungsbehörden werden in
+der Regel schriftlich und per Post zugestellt; sie sind wenn möglich dem
+Adressaten persönlich zu übergeben. Ist dieser bei der Zustellung nicht
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+8
+
+§ 18 Absatz 1 Fassung vom 5. November 2003.
+§ 18 Absatz 3 angefügt am 5. November 2003.
+§ 19 Absatz 2 Fassung vom 5. November 2003.
+Titel Fassung vom 5. November 2003.
+Titel eingefügt am 5. November 2003.
+bis
+§ 20 eingefügt am 5. November 2003.
+
+321.1
+anwesend, so kann die Mitteilung verschlossen einem volljährigen Angehörigen oder Hausgenossen übergeben werden.
+Wird keine empfangsberechtigte Person angetroffen, so kann die Mitteilung verschlossen und adressiert in den Briefkasten gelegt werden.
+3
+Eine Mitteilung gilt auch dann als rechtmässig zugestellt, wenn der
+Adressat die Zustellung schuldhaft verhindert, namentlich die Annahme
+verweigert oder Abholungsaufforderungen nicht beachtet.
+2
+
+ter 1
+
+§ 20 . ) Öffentliche Zustellung
+1
+Kann ein Urteil, eine Strafverfügung oder ein anderer verfahrenserledigender Entscheid einer Partei trotz geeigneter Nachforschungen nicht
+bis
+nach § 20 Absatz 1 zugestellt werden, so erfolgt die Mitteilung rechtsgültig durch einmalige Veröffentlichung im Amtsblatt. Veröffentlicht wird
+nur das Dispositiv; Geschädigte werden darin nur mit ihrem Einverständnis
+genannt.
+2
+Nichteintretens- und Einstellungsverfügungen werden nicht veröffentlicht.
+3
+Die mit der Veröffentlichung der Mitteilung ausgelösten Fristen beginnen mit dem Erscheinungsdatum des Amtsblatts zu laufen.
+B. Vorladung
+§ 21. Inhalt
+1
+Die Vorladung enthält:
+a) Bezeichnung der vorgeladenen Person nach Name, Beruf und Wohnort;
+b) Zeit und Ort des Erscheinens;
+c) Angabe, in welcher Eigenschaft der Vorgeladene zu erscheinen hat;
+d) Angabe des Grundes der Vorladung, sofern dies der Untersuchungszweck nicht verbietet;
+e) Hinweis auf die Folgen unentschuldigten Ausbleibens oder verspäteten
+Erscheinens.
+2
+Die Vorladung ist zu datieren und von der Behörde, welche sie erlässt, zu
+unterzeichnen; Faksimileunterschrift genügt.
+§ 22. Vorladungsfrist
+Wenn nicht wichtige Gründe eine Abkürzung rechtfertigen, soll die Frist
+zwischen Zustellung der Vorladung und Zeitpunkt des Erscheinens mindestens 3 Tage betragen.
+§ 23. Zustellung
+1
+bis
+2
+Vorladungen werden nach § 20 zugestellt. )
+2
+3
+... )
+
+________________
+1
+
+)
+)
+3
+)
+2
+
+ter
+
+§ 20 eingefügt am 5. November 2003.
+§ 23 Absatz 1 Fassung vom 5. November 2003.
+§ 23 Absatz 2 aufgehoben am 5. November 2003.
+
+9
+
+321.1
+3
+
+In dringenden Fällen kann die Vorladung telefonisch, telegrafisch oder
+durch Vermittlung der Polizei mündlich ergehen.
+4
+Ausserhalb des Kantons wohnenden Personen sind Vorladungen in der
+1
+Regel durch Gerichtsurkunde ) zuzustellen.
+2
+
+§ 24. ) Ausschreibung
+Bei unbekanntem Wohn- oder Aufenthaltsort der vorzuladenden Person
+kann die Ausschreibung angeordnet werden. Sie muss angeordnet werden, wenn die vorzuladende Person Beschuldigter ist; vor der Rechtsmittelinstanz kann sie jedoch unterbleiben, wenn der Beschuldigte das Rechtsmittel eingelegt hat.
+C. Ausbleiben
+§ 25. Entschuldigtes Ausbleiben
+Hindern den Vorgeladenen wichtige Gründe, der Vorladung Folge zu
+leisten, ist die Gerichtsstelle unverzüglich zu benachrichtigen. Der Hinderungsgrund ist sofort glaubhaft zu machen.
+§ 26. Unentschuldigtes Ausbleiben
+Bleibt ein Vorgeladener unentschuldigt aus, kann er nach § 18 bestraft
+werden. Überdies kann ihn die Behörde polizeilich vorführen lassen und
+ihm die durch sein Ausbleiben verursachten Kosten auferlegen. Vorbehalten sind die Fälle, in denen das Gesetz die Folgen unentschuldigten Ausbleibens besonders regelt.
+2
+Erscheint ein Vorgeladener unentschuldigt zu spät, kann er mit Busse bis
+zu 200 Franken, durch den Friedensrichter mit Busse bis zu 20 Franken
+bestraft werden.
+1
+
+§ 27. Aufhebung der Säumnisfolgen
+1
+Die wegen unentschuldigten Ausbleibens eingetretenen nachteiligen
+Folgen werden aufgehoben, wenn der Säumige glaubhaft macht:
+a) dass er von der Vorladung keine Kenntnis oder so spät Kenntnis erhielt, dass er sie nicht befolgen konnte;
+b) oder dass ihn wichtige Gründe am Erscheinen hinderten und eine
+rechtzeitige Entschuldigung ohne seine Schuld unterblieb.
+2
+Das Gesuch um Aufhebung der Säumnisfolgen ist innert 10 Tagen seit
+Empfang der Mitteilung einzureichen. Kann das Gesuch aus wichtigen
+Gründen nicht innert dieser Frist gestellt werden, ist es innert 10 Tagen
+seit Wegfall des Hindernisses einzureichen.
+3
+Die wegen verspäteten Erscheinens ausgesprochenen Säumnisfolgen
+werden aufgehoben, wenn der Säumige glaubhaft macht, dass ihn wichtige Gründe am rechtzeitigen Erscheinen hinderten.
+4
+Die Behörde, welche die Säumnisfolgen aussprach, entscheidet über das
+Gesuch nach ihrem Ermessen.
+________________
+1
+
+)
+)
+
+2
+
+10
+
+Fassung vom 2. Dezember 1990; GS 91, 854.
+§ 24 Fassung vom 5. November 2003.
+
+321.1
+Siebenter Abschnitt
+
+1
+
+Protokoll, Akten und Informationen )
+2
+
+§ 28. ) Protokoll
+In den Akten sind die Behörde, die das Verfahren führt, Ort und Zeit aller
+Prozesshandlungen und Akteneingänge, Personalien der Anwesenden,
+gestellte Parteianträge, Eröffnung und Abschluss eines Verfahrensabschnitts und die Entscheide der Behörde festzuhalten.
+§ 29. Aktenherausgabe
+Gerichtsakten werden in der Regel nur an die in einem Anwaltsregister
+eingetragenen Rechtsanwälte herausgegeben. Über Ausnahmen entschei3
+det der Staatsanwalt oder der Präsident des Gerichts. )
+2
+Gibt jemand Akten wiederholt verspätet oder ungeordnet zurück, kann
+ihm die Herausgabe künftig verweigert werden.
+1
+
+§ 30.
+
+Orientierung der Öffentlichkeit;
+Auskunftsrecht und Akteneinsicht Dritter
+1
+Der Staatsanwalt oder die von ihm ermächtigte Polizei kann die Vertreter
+der Presse und der elektronischen Medien in geeigneter Form über den
+Sachverhalt und die getroffenen Massnahmen orientieren, wenn ein Interesse an der öffentlichen Bekanntgabe besteht, das schützenswerten Inter4
+essen an der Geheimhaltung vorgeht. )
+2
+Dritte, die nicht Prozessparteien oder deren Anwälte sind, und Verwaltungsbehörden können nur Einsicht in die Akten und Auskunft über ein
+Strafverfahren erhalten, wenn sie ein berechtigtes Interesse nachweisen
+und die Bekanntgabe nicht schützenswerten Interessen von Privaten oder
+dem Zweck der Strafrechtspflege zuwiderläuft. Vorbehalten bleibt eine
+5
+abweichende Gesetzgebung . . . )
+3
+Ist ein Verbrechen oder Vergehen gegen den Staat oder die Landesver6
+teidigung Gegenstand des Verfahrens, kann der Regierungsrat ) jederzeit
+über dessen Stand und Ergebnis Aufschluss verlangen.
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+6
+
+)
+
+Titel: Fassung vom 2. Dezember 1990; GS 91, 854.
+§ 28 Fassung vom 2. Dezember 1990.
+§ 29 Absatz 1 Fassung vom 5. November 2003.
+§ 30 Absatz 1 Fassung vom 5. November 2003.
+§ 30 Absatz 2 war Absatz 1 a.F. Satz 3 aufgehoben am 2. Dezember 1990; GS
+91, 854.
+Fassung vom 2. Dezember 1990.
+
+11
+
+321.1
+Achter Abschnitt
+
+Kosten und Entschädigung
+§ 31. Prozesskosten
+Zu den Prozesskosten gehören die durch den Gebührentarif bestimmten
+staatlichen Gebühren, Auslagen und Kosten des Strafverfahrens, die Ko1
+sten der amtlichen Verteidigung nach § 9, ) die staatliche Entschädigung
+für Nachteile nach § 36 und die Parteientschädigung, die einem Beschuldigten nach § 37 Absatz 1 zugesprochen wird.
+§ 32. Kostenauflage bei Freispruch und bei Einstellung des Verfahrens
+Wird der Beschuldigte freigesprochen oder wird das gegen ihn geführte
+Verfahren eingestellt, dürfen ihm keine Kosten auferlegt werden. Ausnahmsweise können sie ihm ganz oder teilweise auferlegt werden, wenn
+er durch verwerfliches oder leichtfertiges Verhalten die Untersuchung
+schuldhaft veranlasst oder erschwert hat. Einem zurechnungsunfähigen
+Beschuldigten können Kosten auferlegt werden, wenn es nach den Umständen der Billigkeit entspricht, ebenso einem Beschuldigten, wenn der
+bis
+Staatsanwalt oder der Richter nach Artikel 66 StGB von der Strafverfol2
+gung, von der Überweisung oder von der Bestrafung absieht. )
+2
+Sie können ganz oder teilweise dem Anzeiger auferlegt werden, wenn er
+schuldhaft eine wahrheitswidrige oder übertriebene Anzeige erhoben hat.
+3
+War die den Gegenstand des Verfahrens bildende Tat nur auf Antrag zu
+verfolgen, erliegen die Kosten in der Regel auf dem Antragsteller. Sie
+können ganz oder teilweise dem Beschuldigten auferlegt werden, wenn
+dieser dem Antragsteller durch verwerfliches oder leichtfertiges Verhalten
+schuldhaft begründeten Anlass gab, Strafantrag zu stellen, oder wenn er
+in gleicher Weise die Untersuchung erschwert hat. Die Kosten können
+ausnahmsweise ganz oder teilweise dem Staat auferlegt werden, wenn
+der Antragsteller nach sorgfältiger Prüfung des Sachverhaltes begründeten Anlass hatte, Strafantrag zu stellen, und dem Beschuldigten kein verwerfliches oder leichtfertiges schuldhaftes Verhalten zur Last gelegt wer3
+den kann. )
+4
+4
+... )
+1
+
+§ 33. Kostenauflage bei Verurteilung
+Wird der Beschuldigte verurteilt, trägt er in der Regel die Prozesskosten.
+Ausnahmsweise können sie zum Teil dem Staat auferlegt werden.
+§ 34. Kostenauflage bei mehreren Beschuldigten
+Wird ein Strafverfahren gegen mehrere Beschuldigte geführt, befindet die
+Behörde, welche das Verfahren abschliesst, über die Kostenanteile und die
+Frage der solidarischen Haftung.
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+12
+
+Fassung vom 2. Dezember 1990.
+§ 32 Absatz 1 Satz 3 Fassung vom 5. November 2003.
+§ 32 Absatz 3 Fassung vom 2. Dezember 1990; GS 91, 854.
+§ 32 Absatz 4 aufgehoben am 2. Dezember 1990.
+
+321.1
+§ 35.
+
+Kosten der amtlichen Verteidigung eines unbemittelten
+Beschuldigten
+Die Kosten der amtlichen Verteidigung nach § 9 trägt der Staat unter
+folgendem Vorbehalt: Hat der Beschuldigte nach § 32 Absatz 1 oder nach
+§ 33 Prozesskosten zu tragen, so sind ihm die Kosten der amtlichen Verteidigung ganz oder teilweise aufzuerlegen, soweit er sie übernehmen
+1
+kann. )
+2
+Dem Anzeiger können die Kosten der amtlichen Verteidigung nach § 32
+2
+Absatz 2 auferlegt werden. )
+3
+Der Beschuldigte oder Anzeiger hat in diesem Falle dem Staat die entsprechenden Kosten zu erstatten.
+1
+
+§ 36. Entschädigung für Nachteile
+Wird der Beschuldigte freigesprochen oder das gegen ihn geführte Verfahren eingestellt, ist ihm auf sein Begehren eine durch den Staat auszurichtende Entschädigung für Nachteile (Schadenersatz, Genugtuung) zuzusprechen, die er durch Untersuchungsmassnahmen erlitten hat. Die Entschädigung kann verweigert oder herabgesetzt werden, wenn er durch
+verwerfliches oder leichtfertiges Verhalten die Untersuchung schuldhaft
+3
+veranlasst oder erschwert hat. )
+§ 37. Parteientschädigung
+1
+Dem Beschuldigten ist auf sein Begehren unter den Voraussetzungen des
+§ 36 eine durch den Staat auszurichtende Parteientschädigung zuzusprechen.
+2
+Hat der Verletzte nach § 14 im Strafpunkt Antrag gestellt und ist der
+Beschuldigte verurteilt oder ist die Zivilklage ganz oder teilweise gutgeheissen worden, kann der Richter dem Verletzten auf sein Begehren eine
+Parteientschädigung zusprechen, die der Beschuldigte zu bezahlen hat.
+Wird das Verfahren eingestellt oder mit Strafverfügung abgeschlossen,
+kann der Staatsanwalt dem Verletzten auf sein Begehren eine Parteient4
+schädigung zusprechen, die der Beschuldigte zu bezahlen hat. )
+§ 38. Hinweis auf Entschädigungsbegehren
+Wird das Strafverfahren eingestellt oder spricht das Gericht den Beschuldigten frei und hat dieser kein Entschädigungsbegehren im Sinne der §§
+36 und 37 Absatz 1 gestellt, ist ihm Gelegenheit zu geben, ein solches
+Begehren zu stellen.
+
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+§ 35 Absatz 1 Fassung vom 2. Dezember 1990.
+§ 35 Absatz 2 Fassung vom 2. Dezember 1990.
+§ 36 Satz 2 Fassung vom 2. Dezember 1990.
+§ 37 Absatz 2 Fassung vom 5. November 2003.
+
+13
+
+321.1
+Neunter Abschnitt
+
+Zwangsmassnahmen
+A. Allgemeine Regel
+§ 39. Art des Vollzugs
+Zwangsmassnahmen sind möglichst schonend zu vollziehen. Unnötige
+Gewalt und unangemessene Strenge sind zu vermeiden.
+B. Vorläufige Festnahme und Untersuchungshaft
+1. Vorläufige Festnahme
+§ 40. Allgemeine Befugnis, Staatshaftung
+1
+Jedermann ist befugt, eine Person vorläufig festzunehmen, die er bei
+Ausführung eines Verbrechens oder Vergehens betrifft oder die nach einer
+solchen Tat die Flucht ergriffen hat. Privatpersonen haben unverzüglich
+die Polizei von der Festnahme zu benachrichtigen.
+2
+Der Staat haftet für Schäden, den Privatpersonen erleiden, die einen
+Verdächtigen verfolgen oder festnehmen oder dabei mithelfen.
+§ 41. Befugnis der Polizei
+1
+Die Polizeiorgane können jede Person festnehmen, die sie bei Verübung
+eines Verbrechens oder Vergehens betreffen oder die nach ihrer eigenen
+Wahrnehmung oder nach glaubwürdiger Mitteilung Dritter einer solchen
+1
+Tat verdächtig ist, sofern ein Haftgrund nach § 43 vorliegt. )
+2
+Wenn jemand bei Verübung einer Übertretung betroffen wird oder einer
+solchen Tat verdächtig ist, darf er nur festgenommen werden, sofern er
+keinen Wohnsitz in der Schweiz hat, seine Personalien nicht festgestellt
+werden können oder die Gefahr besteht, dass er seine strafbare Tätigkeit
+fortsetzen werde. Auf eine Festnahme, die nur wegen ausländischen
+Wohnsitzes zulässig wäre, ist zu verzichten, wenn der Täter eine hinreichende Sicherheit für eine allenfalls zu erwartende Busse leistet.
+3
+Die Polizeiorgane haben jede Person, die sie selbst oder die Dritte festgenommen haben, unverzüglich entweder einzuvernehmen oder dem
+Staatsanwalt zuzuführen. In jedem Fall benachrichtigen sie die Staatsanwaltschaft sofort über die Festnahme. Nach der polizeilichen Einvernahme
+ist die festgenommene Person entweder freizulassen oder spätestens 24
+2
+Stunden nach der Festnahme dem Staatsanwalt zuzuführen. )
+
+________________
+1
+
+)
+)
+
+2
+
+14
+
+§ 41 Absatz 1 Fassung vom 5. November 2003.
+§ 41 Absatz 3 Fassung vom 5. November 2003.
+
+321.1
+bis 1
+
+§ 41 . ) Fahndung bei unbekanntem Aufenthalt des zu Verhaftenden
+1
+Ist der Aufenthalt des zu Verhaftenden unbekannt, lässt ihn der Staatsanwalt oder das Gericht zur Verhaftung ausschreiben; nötigenfalls erlassen sie einen Steckbrief. In dringenden Fällen steht die gleiche Befugnis
+dem Kommando der Kantonspolizei zu, das von seiner Massnahme unverzüglich den Staatsanwalt oder das Gericht benachrichtigt.
+2
+Bei schweren Straftaten kann eine Bekanntgabe durch Presse, Radio oder
+Fernsehen angeordnet werden; zudem kann mit Zustimmung des Regierungsrates eine Belohnung für Angaben ausgesetzt werden, die zur Festnahme des zu Verhaftenden führen.
+ter 2
+
+§ 41 . ) Vorführung
+1
+Der Staatsanwalt oder das Gericht können mit einem schriftlichen, fernschriftlichen oder, in dringenden Fällen, mündlichen Vorführungsbefehl
+Personen polizeilich vorführen lassen,
+a) die eine Vorladung nicht beachteten,
+b) von denen anzunehmen ist, dass sie eine Vorladung nicht beachten,
+c) deren sofortiges Erscheinen im Interesse des Verfahrens unerlässlich ist
+oder
+d) die dringend eines Verbrechens oder Vergehens verdächtig sind und
+bei denen Haftgründe zu vermuten sind.
+2
+Der vorzuführenden Person ist vom Inhalt des Vorführungsbefehls
+Kenntnis zu geben. Die festgenommene Person ist unverzüglich der Behörde, welche die Vorführung verlangte, zuzuführen.
+3
+Der Staatsanwalt oder das Gericht befragen die vorgeführte Person sofort und entlassen sie hernach unverzüglich. Vorbehalten bleibt ein Haftquinquies
+befehl nach Massgabe von § 44 Absatz 2 oder § 47
+Absatz 2 oder die
+sexies
+Anordnung der Sicherheitshaft durch das Obergericht nach § 47 .
+quater 3
+
+§ 41
+. ) Vorgehen bei vorläufiger Festnahme
+Kann der vorläufig Festgenommene wegen Krankheit oder aus andern
+erheblichen Gründen nicht in das Untersuchungsgefängnis verbracht werden, ist er unter Anwendung der gebotenen Sicherungsmassnahmen in
+einer geeigneten Anstalt unterzubringen. Der Anstaltsleitung sind für die
+Behandlung des Festgenommenen die nötigen Weisungen zu geben.
+2
+Der Staatsanwalt oder das Gericht sind dafür besorgt, dass die Angehörigen des Festgenommenen, allenfalls auch dessen Arbeitgeber, von der
+Festnahme umgehend benachrichtigt werden, sofern es nicht berechtigte
+Interessen des Festgenommenen oder der Untersuchungszweck verbieten.
+Geraten Personen, für die der Festgenommene zu sorgen hat, in eine bedrängte Lage, ist die zuständige Sozialbehörde zu benachrichtigen.
+1
+
+________________
+1
+
+)
+)
+3
+)
+2
+
+bis
+
+§ 41 eingefügt am 5. November 2003.
+ter
+§ 41 eingefügt am 5. November 2003.
+quater
+§ 41
+eingefügt am 5. November 2003.
+
+15
+
+321.1
+2. Untersuchungshaft
+1
+
+§ 42. ) Begriff
+Die Untersuchungshaft beginnt mit ihrer Anordnung durch den Haftrichter und endet mit dem Eingang der Anklage beim erstinstanzlichen Gericht oder mit der Entlassung des Beschuldigten während der Strafuntersuchung.
+2
+
+§ 43. ) Voraussetzung der Untersuchungs- und der Sicherheitshaft
+Die Untersuchungs- und die Sicherheitshaft dürfen nur aufgrund eines
+von der zuständigen Behörde ausgestellten und vom Haftrichter bestätigten Haftbefehls angeordnet werden.
+2
+Untersuchungs- und Sicherheitshaft sind gegen eine Person zulässig,
+wenn diese einer mit Freiheitsstrafe bedrohten Tat dringend verdächtig
+und zudem eine der folgenden Voraussetzungen gegeben ist:
+a) Der Verdächtige ist flüchtig, oder es besteht die ernstliche Gefahr, dass
+er sich der Strafverfolgung durch Flucht entziehen würde;
+b) es besteht die ernstliche Gefahr, dass der Verdächtige, in Freiheit belassen, Spuren der Tat vernichten, Beweismittel beiseite schaffen oder
+verändern, Zeugen oder Mitschuldige zu falschen Aussagen verleiten
+oder andere Personen zu einem solchen Verhalten veranlassen würde;
+c) es besteht Verdacht eines Verbrechens oder schweren Vergehens und
+die ernstliche Gefahr, dass der Verdächtige, in Freiheit belassen, seine
+strafbare Tätigkeit fortsetzen würde.
+3
+Die Untersuchungs- und die Sicherheitshaft dürfen nicht angeordnet
+werden, wenn sich ihr Zweck durch mildere Massnahmen erreichen lässt.
+1
+
+3
+
+§ 44. ) Haftverfahren vor dem Staatsanwalt
+1
+Der Staatsanwalt befragt die festgenommene Person und gibt ihr Gelegenheit, sich zum Tatverdacht und zu den Haftgründen zu äussern. Er
+nimmt die sofort zugänglichen Beweise ab, die für den Haftentscheid
+wesentlich sind.
+2
+Bestätigen sich der Tatverdacht und die Haftgründe, so stellt der Staatsanwalt unverzüglich den kurz begründeten Haftbefehl aus und beantragt
+unter Beilage der erheblichen Akten spätestens innert 48 Stunden seit der
+Festnahme beim Haftrichter die Anordnung der Untersuchungshaft.
+3
+Verzichtet der Staatsanwalt auf einen Haftbefehl nach Absatz 2, verfügt
+er die unverzügliche Freilassung des Beschuldigten.
+4
+Beantragt der Staatsanwalt eine Ersatzmassnahme (§ 53), so trifft er die
+erforderlichen sichernden Vorkehren. Er kann den Beschuldigten mit einem Haftbefehl in Haft behalten und dem Haftrichter zuführen lassen.
+4
+
+§ 45. ) Verfahren vor dem Haftrichter
+1
+Der Haftrichter setzt, wenn der Haftbefehl und die Akten des Staatsanwalts eingegangen sind, unverzüglich eine mündliche, nicht öffentliche
+Verhandlung an.
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+16
+
+§ 42 Fassung vom 5. November 2003.
+§ 43 Fassung vom 5. November 2003.
+§ 44 Fassung vom 5. November 2003.
+§ 45 Fassung vom 5. November 2003.
+
+321.1
+2
+
+Wenn der Beschuldigte ausdrücklich auf eine mündliche Verhandlung
+verzichtet, so kann der Haftrichter in einem schriftlichen Verfahren auf
+Grund des Haftbefehls, der Akten des Staatsanwalts und der Äusserungen
+und Eingaben des Beschuldigten entscheiden.
+3
+Der Haftrichter gewährt dem Beschuldigten und der Verteidigung auf
+Verlangen vorgängig Einsicht in die ihm vorliegenden Akten.
+4
+Der Haftrichter nimmt nur sofort zugängliche Beweise ab, die geeignet
+sind, den Tatverdacht oder die Haftgründe zu bestätigen oder zu widerlegen.
+1
+
+§ 46. ) Entscheid des Haftrichters
+1
+Der Haftrichter entscheidet unverzüglich, spätestens aber innert 96 Stunden nach der Festnahme, auf Grund der Akten, der Vorbringen des Staatsanwalts und der in Untersuchungshaft zu setzenden Person und ihrer
+Verteidigung sowie der abgenommenen Beweise.
+2
+Er kann die Dauer der Untersuchungshaft begrenzen und überdies den
+Staatsanwalt verpflichten, innert dieser Frist bestimmte Untersuchungshandlungen vorzunehmen. Die Untersuchungshaft dauert ohne erneute
+bis
+Prüfung (§ 47 ) längstens drei Monate.
+3
+Der Haftrichter kann in allen Haftentscheiden eine Frist bis zu einem
+Monat, ausnahmsweise längstens von drei Monaten, setzen, innerhalb
+derer der verhaftete Beschuldigte kein Gesuch um Haftentlassung stellen
+kann.
+4
+Der Haftrichter eröffnet seinen Entscheid sofort mündlich und teilt ihn
+anschliessend dem Staatsanwalt, dem Beschuldigten, der Verteidigung
+sowie auf Begehren dem Opfer schriftlich und mit kurzer Begründung mit.
+5
+Ordnet der Haftrichter die Untersuchungshaft nicht an, lässt er den Beschuldigten unverzüglich frei.
+6
+ter
+Gegen die Entscheide des Haftrichters ist unter Vorbehalt von § 47 und
+quinquies
+§ 47
+Absatz 4 kein kantonales Rechtsmittel gegeben.
+2
+
+§ 47. ) Haftentlassungsgesuch
+Der Haftrichter weist in seinem Entscheid den in Untersuchungshaft
+gesetzten Beschuldigten darauf hin, dass er jederzeit ein Haftentlassungsgesuch stellen kann.
+2
+Gesuche um Haftentlassung können unter Vorbehalt von § 46 Absatz 3
+jederzeit beim Staatsanwalt schriftlich eingereicht oder mündlich zu Protokoll erklärt werden; sie sind nach Möglichkeit kurz zu begründen.
+3
+Will der Staatsanwalt dem Gesuch nicht entsprechen, so leitet er es zusammen mit den Akten unverzüglich, spätestens aber innert 24 Stunden
+nach dem Eingang, mit einer begründeten Stellungnahme an den Haftrichter weiter.
+4
+Der Haftrichter entscheidet unverzüglich, spätestens aber innert fünf
+Tagen nach Eingang des Gesuchs. Das Verfahren ist in der Regel schriftlich;
+der Haftrichter kann eine mündliche Verhandlung anordnen.
+5
+Der Entscheid des Haftrichters ergeht in sinngemässer Anwendung von
+§ 46.
+1
+
+________________
+1
+
+)
+)
+
+2
+
+§ 46 Fassung vom 5. November 2003.
+§ 47 Fassung vom 5. November 2003.
+
+17
+
+321.1
+bis 1
+
+§ 47 . ) Haftverlängerungsgesuch
+1
+Der Staatsanwalt kann ein Gesuch um Haftverlängerung stellen.
+2
+Der Staatsanwalt reicht dem Haftrichter das schriftliche und begründete
+Gesuch spätestens vier Arbeitstage vor Ablauf der Haftdauer ein und legt
+ihm die wesentlichen Akten vor. Das Gesuch wird gleichzeitig dem Verteidiger zur Stellungnahme übermittelt. Der Staatsanwalt kann das Gesuch
+mit seiner Stellungnahme zu einem Haftentlassungsgesuch verbinden.
+3
+Das Verfahren vor dem Haftrichter ist schriftlich; der Haftrichter kann
+eine mündliche Verhandlung anordnen. Der Entscheid des Haftrichters
+ergeht in sinngemässer Anwendung von § 46.
+4
+Die Verlängerung der Untersuchungshaft wird für längstens drei Monate,
+in Ausnahmefällen für längstens sechs Monate bewilligt; nach Ablauf
+dieser Frist kann der Staatsanwalt ein weiteres Haftverlängerungsgesuch
+stellen.
+ter 2
+
+§ 47 . ) Rechtsmittel
+Hat die Untersuchungshaft drei Monate gedauert, kann der Verhaftete
+gegen die Abweisung eines Haftentlassungsgesuchs oder die Bewilligung
+einer Haftverlängerung bei der Beschwerdekammer des Obergerichts
+Beschwerde führen.
+3. Sicherheitshaft
+quater 3
+
+§ 47
+. ) Begriff
+Die Sicherheitshaft ist der Freiheitsentzug nach Eingang der Anklageschrift
+beim Amtsgericht oder beim Amtsgerichtspräsidenten. Sie endet mit der
+Rechtskraft des Urteils, mit dem Antritt der freiheitsentziehenden Strafe
+oder Massnahme oder mit der Entlassung.
+quinquies 4
+
+§ 47
+
+. ) Anordnung der Sicherheitshaft während des erstinstanzlichen
+Verfahrens
+1
+Befindet sich der Beschuldigte im Zeitpunkt der Anklageerhebung in
+Untersuchungshaft, so stellt der Staatsanwalt gleichzeitig mit der Anklageerhebung dem Haftrichter ein kurz begründetes Gesuch um Anordnung
+der Sicherheitshaft, selbst wenn die Dauer der bewilligten Untersuchungshaft noch nicht abgelaufen ist.
+2
+Ergeben sich Haftgründe erst während des erstinstanzlichen Verfahrens,
+so kann der Staatsanwalt oder der Amtsgerichtspräsident einen Haftbefehl
+ausstellen und den Haftrichter um Bestätigung ersuchen.
+3
+bis
+Das Verfahren richtet sich im Falle von Absatz 1 sinngemäss nach § 47 ,
+im Falle von Absatz 2 sinngemäss nach §§ 44 - 46. Für das Haftentlassungsgesuch gilt § 47 sinngemäss.
+4
+Die Sicherheitshaft kann frühestens nach einer Dauer von drei Monaten
+mit Beschwerde bei der Beschwerdekammer des Obergerichts angefochten
+werden.
+________________
+1
+
+)
+)
+3
+)
+4
+)
+2
+
+18
+
+bis
+
+§ 47 Fassung vom 5. November 2003.
+ter
+§ 47 Fassung vom 5. November 2003.
+quater
+§ 47
+Fassung vom 5. November 2003.
+quinquies
+§ 47
+Fassung vom 5. November 2003.
+
+321.1
+sexies 1
+
+§ 47 . ) Sicherheitshaft im Appellationsverfahren
+1
+Über die Fortsetzung einer bereits im erstinstanzlichen Verfahren angeordneten Sicherheitshaft und über spätere Haftentlassungsgesuche entscheidet der Präsident der Beschwerdekammer des Obergerichts endgültig. Die Akten werden ihm nach Eingang bei der Strafkammer umgehend
+zugestellt. Haftentlassungsgesuche sind direkt an den Präsidenten der
+Beschwerdekammer zu richten; dieser entscheidet innert 5 Tagen. Für das
+Haftentlassungsgesuch gilt § 47 sinngemäss.
+2
+Ergeben sich Haftgründe erst während des Appellationsverfahrens, so
+entscheidet der Präsident der Beschwerdekammer in sinngemässer Anquinquies
+wendung von § 47
+und §§ 44 - 46 endgültig über die Anordnung der
+Sicherheitshaft.
+4. Vollzug der Untersuchungs- und der Sicherheitshaft; Sicherheitsleistung
+2
+und Ersatzmassnahmen )
+§ 48. Vollzug
+Der Untersuchungsgefangene darf während der Haft keinen stärkeren
+Beschränkungen unterworfen werden, als es der Zweck der Haft und die
+Gefängnisordnung erheischen.
+2
+Der Besuch eines Untersuchungsgefangenen ist nur mit Bewilligung des
+Staatsanwalts oder des Gerichts erlaubt. Unterredungen mit einem Besucher erfolgen unter Aufsicht, wenn die zuständige Behörde nicht unbeauf3
+sichtigte Besprechung gestattet. )
+3
+Mit seinem Verteidiger darf sich der Verhaftete unbeaufsichtigt bespre4
+chen. Der Staatsanwalt oder das Gericht ) kann den mündlichen Verkehr
+mit dem Verteidiger, der nicht ein zur Berufsausübung zugelassener Anwalt ist, ausnahmsweise durch Kontrollmassnahmen beschränken oder
+5
+ausschliessen, wenn es der Untersuchungszweck erfordert. )
+4
+Ein- und ausgehende Post unterliegt der Kontrolle durch den Staatsan6
+walt oder das Gericht. ) Briefe an das Obergericht und an den Regierungsrat unterliegen dieser Beschränkung nicht. Die Korrespondenz mit dem
+Verteidiger unterliegt der Kontrolle nur, soweit es der Untersuchungszweck erfordert. Ist der Verteidiger ein zur Berufsausübung zugelassener
+Anwalt, unterliegt die Korrespondenz des Beschuldigten mit ihm keiner
+7
+Kontrolle. )
+5
+Die vom Regierungsrat bezeichneten Anstaltsgeistlichen dürfen den
+Untersuchungsgefangenen in ihrer Seelsorgetätigkeit im Rahmen der
+Gefängnisordnung jederzeit besuchen und sich mit ihm unbeaufsichtigt
+besprechen.
+1
+
+§ 49. Vorzeitiger Vollzug und Aufenthalt in einer Krankenanstalt
+1
+Mit Zustimmung des Staatsanwalts oder des Gerichts kann der Untersuchungsgefangene auf sein Verlangen den vorzeitigen Straf- oder Mass________________
+1
+
+)
+)
+3
+)
+4
+)
+5
+)
+6
+)
+7
+)
+2
+
+sexies
+
+§ 47
+Fassung vom 5. November 2003.
+Titel eingefügt am 5. November 2003.
+§ 48 Absatz 2 Fassung vom 5. November 2003.
+§ 48 Absatz 3 Beginn Satz 2 Fassung vom 5. November 2003.
+§ 48 Absatz 3 Fassung vom 2. Dezember 1990.
+§ 48 Absatz 4 Satz 1 Fassung vom 5. November 2003.
+§ 48 Absatz 4 Fassung vom 2. Dezember 1990.
+
+19
+
+321.1
+1
+
+nahmenvollzug antreten. ) Er bleibt bis zur rechtskräftigen Beurteilung
+Untersuchungsgefangener, untersteht aber der Hausordnung der Anstalt,
+2
+soweit der Untersuchungszweck nicht Einschränkungen erfordert. )
+2
+Muss der Untersuchungsgefangene aus medizinischen Gründen in ein
+Krankenhaus verbracht werden, ist dort die Haft nach den Weisungen des
+3
+Staatsanwalts oder des Gerichts zu vollziehen. )
+§ 50. Haftentlassung
+Der Untersuchungsgefangene ist unverzüglich aus der Haft zu entlassen,
+wenn kein Haftgrund mehr besteht.
+2
+Die Untersuchungshaft darf nicht länger dauern als die zu erwartende
+4
+Strafe oder Massnahme. )
+1
+
+§ 51. Freilassung gegen Sicherheitsleistung
+Wer wegen Fluchtverdachts (§ 43 Abs. 2 lit. a) verhaftet ist oder zu verhaften wäre, kann, sofern es der Untersuchungszweck erlaubt, in Freiheit
+gelassen werden gegen Bestellung einer Sicherheit dafür, dass er sich
+jederzeit auf Aufforderung hin beim zuständigen Staatsanwalt oder Gericht einfinden oder zum Vollzug einer Strafe oder Massnahme stellen
+5
+werde. )
+2
+Betrag und Art der Sicherheitsleistung bestimmt der Haftrichter und im
+Appellationsverfahren der Präsident der Beschwerdekammer des Obergerichts nach der Schwere der Beschuldigung und nach den Vermögensver6
+hältnissen des Beschuldigten. )
+3
+Trifft der Beschuldigte Anstalten zur Flucht, bleibt er auf Vorladung ohne
+genügende Entschuldigung aus oder erfordern neue Umstände seine Verhaftung, wird er trotz der Sicherheitsleistung verhaftet.
+1
+
+§ 52. Freigabe und Verfall der Sicherheitsleistung
+1
+Die Sicherheit wird frei, wenn der Beschuldigte die damit verbundenen
+Auflagen erfüllt hat oder nach § 51 Absatz 3 verhaftet wird, ferner wenn
+kein Haftgrund mehr besteht.
+2
+Verfällt die Sicherheit, wird sie zunächst zur Deckung der Verfahrenskosten, dann auf Verlangen des Zivilklägers zur Deckung der zugesprochenen Zivilforderung und schliesslich zur Bezahlung einer allfälligen Busse
+verwendet. Ein Überschuss fällt in die Staatskasse, ist aber zurückzuerstatten, wenn sich der Verurteilte vor Ablauf der Verjährungsfrist zum Vollzug
+der Strafe oder Massnahme stellt.
+3
+Über Freigabe, Verfall und Verwendung der Sicherheit entscheidet bei
+7
+Einstellung der Haftrichter, in den übrigen Fällen das urteilende Gericht. )
+§ 53. Ersatzmassnahmen
+Wenn sich der Zweck der Untersuchungshaft durch eine mildere Massnahme, wie Schriftensperre, Anordnung, sich regelmässig bei einer Amts1
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+2
+3
+
+20
+
+§ 49 Absatz 1 Satz 1 Fassung vom 5. November 2003.
+§ 49 Absatz 1 Fassung vom 2. Dezember 1990.
+§ 49 Absatz 2 Fassung vom 5. November 2003.
+§ 50 Absatz 2 eingefügt am 2. Dezember 1990; GS 91, 854.
+§ 51 Absatz 1 Fassung vom 5. November 2003.
+§ 51 Absatz 2 Fassung vom 5. November 2003.
+§ 52 Absatz 3 Fassung vom 5. November 2003.
+
+321.1
+stelle zu melden oder einen bestimmten Ort nicht zu verlassen, erreichen
+lässt, ordnet der Haftrichter und im Appellationsverfahren der Präsident
+1
+der Beschwerdekammer des Obergerichts diese Massnahme an. )
+2
+Die Ersatzmassnahme kann mit Sicherheitsleistung verbunden werden.
+C. Beschlagnahme, Durchsuchung, andere Zwangsmassnahmen
+1. Zuständigkeit
+§ 54. Zuständige Behörde
+1
+Zur Anordnung der in den §§ 55 – 61 genannten Massnahmen ist der
+2
+Staatsanwalt und nach Anklageerhebung das zuständige Gericht befugt. )
+2
+Erträgt die Massnahme keinen Aufschub, sind die Polizeiorgane befugt,
+von sich aus Gegenstände vorläufig zu beschlagnahmen und bei Verdacht
+eines Verbrechens oder Vergehens eine Hausdurchsuchung vorzunehmen
+3
+oder Informationsträger ) in schweren Straffällen zu durchsuchen. Sie
+haben dabei die für Beschlagnahme und Hausdurchsuchung geltenden
+4
+Regeln sowie die §§ 55 und 58 zu beachten. ) In dringenden Fällen können
+die Polizeiorgane ferner anordnen, dass die einer Straftat verdächtige
+Person durch einen Arzt untersucht und ihr eine Blutprobe entnommen
+wird.
+3
+Genehmigungsbehörde im Sinne von Artikel 7 Absatz 1 litera c des Bundesgesetzes betreffend die Überwachung des Post- und Telefonverkehrs
+5
+6
+vom 6. Oktober 2000 ) ist der Haftrichter. )
+4
+Die Triage im Sinne von Artikel 4 Absatz 6 dieses Bundesgesetzes erfolgt
+unter der Aufsicht des Amtsgerichtspräsidenten durch die von ihm zu
+7
+bestimmende Behörde. )
+2. Beschlagnahme
+§ 55. Gegenstand und Verfahren
+1
+Gegenstände und Vermögenswerte, die als Beweismittel dienen oder die
+als dem Staat verfallen erklärt werden können oder deren Einziehung in
+Frage kommt, können mit Beschlag belegt und verwahrt werden. Der
+Besitzer solcher Gegenstände und Vermögenswerte ist verpflichtet, sie auf
+Aufforderung hin der zuständigen Behörde auszuhändigen. Verweigert er
+die Herausgabe, sind sie ihm wegzunehmen. Macht er berechtigte Geheimhaltungsinteressen geltend, so findet § 58 Absatz 3 sinngemäss Anwendung. Wenn es der Untersuchungszweck erheischt, kann die Wegnahme ohne vorherige Aufforderung zur Herausgabe geschehen. Den
+Akten ist ein Verzeichnis der beschlagnahmten Gegenstände und Vermö________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+2
+3
+
+§ 53 Absatz 1 Fassung vom 5. November 2003.
+§ 54 Absatz 1 Fassung vom 5. November 2003.
+Fassung vom 2. Dezember 1990; GS 91, 854.
+§ 54 Absatz 2 Satz 2 Fassung vom 2. Dezember 1990.
+SR 780.11; AS 2001, 3096.
+§ 54 Absatz 3 Fassung vom 5. November 2003.
+§ 54 Absatz 4 angefügt am 5. November 2003.
+
+21
+
+321.1
+genswerte beizufügen; ein Doppel ist dem Besitzer auszuhändigen oder
+1
+zuzustellen, sobald es der Stand der Untersuchung erlaubt. )
+2
+Ausweisschriften können beschlagnahmt werden, um die Flucht eines
+Beschuldigten zu erschweren.
+3
+Zur Sicherstellung von Bussen und Verfahrenskosten können bei Personen ohne Wohnsitz in der Schweiz Gegenstände und Vermögenswerte
+2
+beschlagnahmt werden. )
+3
+
+§ 56. ) Rückgabe beschlagnahmter Gegenstände
+1
+Beschlagnahmte Gegenstände und Vermögenswerte, die für das Strafverfahren nicht mehr benötigt werden und weder der Einziehung unterliegen
+noch dem Staat verfallen, sind dem Berechtigten zurückzugeben. Ist er
+nicht bekannt und rechtfertigt es der Wert der Gegenstände und Vermögenswerte, erfolgt eine öffentliche Ausschreibung.
+2
+Erheben mehrere Personen auf einen Gegenstand oder Vermögenswert
+Anspruch, trifft der Richter oder der Staatsanwalt die ihm gut scheinende
+Verfügung und setzt jedem abgewiesenen Ansprecher eine Frist zur zivil4
+rechtlichen Klage an. ) Verstreicht die Frist unbenützt, wird der Gegenstand oder Vermögenswert dem durch die Verfügung bezeichneten Ansprecher ausgehändigt.
+3
+Bleibt der Berechtigte unbekannt oder lehnt er die Rücknahme des Gegenstandes oder Vermögenswertes ab, findet die Verordnung des Regierungsrats über Aufbewahrung und Verwendung beschlagnahmter und
+eingezogener Gegenstände (§ 221) Anwendung.
+3. Durchsuchung
+5
+
+§ 57. ) Hausdurchsuchung
+1
+Ist anzunehmen, dass sich der Beschuldigte oder Verdächtige in einer
+Wohnung oder in andern Räumlichkeiten verborgen hält oder sich darin
+Beweisgegenstände oder Spuren der strafbaren Tat oder des Täters vorfinden, so können diese Räume durchsucht werden. Mit Ausnahme dringender Fälle darf die Hausdurchsuchung nur aufgrund eines schriftlichen
+Befehls des Staatsanwalts oder des zuständigen Gerichts vorgenommen
+werden, der bei Durchführung der Massnahme vorzuweisen ist. Die Hausdurchsuchung führt der Staatsanwalt, der Untersuchungsbeamte, das
+zuständige Gericht oder die Polizei durch.
+2
+Wenn es der Untersuchungszweck nicht verbietet, ist der Inhaber der
+Räumlichkeiten oder ein von diesem bezeichneter Vertreter beizuziehen.
+Ist er nicht erreichbar, darf die Durchsuchung mit Ausnahme dringender
+Fälle nur in Anwesenheit des Staatsanwalts oder des Präsidenten des zuständigen Gerichts geschehen. Es sind die nötigen Vorsichtsmassnahmen
+zu treffen, damit der Zweck der Hausdurchsuchung nicht vereitelt wird.
+Über die Durchsuchung ist ein Protokoll aufzunehmen.
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+22
+
+§ 55 Absatz 1 Fassung vom 22. September 1996; GS 93, 1122.
+§ 55 Absatz 3 Fassung vom 22. September 1996.
+§ 56 Fassung vom 22. September 1996.
+§ 56 Absatz 2 Satz 1 Fassung vom 5. November 2003.
+§ 57 Fassung vom 5. November 2003.
+
+321.1
+1
+
+§ 58. ) Durchsuchung von Informationsträgern
+1
+Besteht die begründete Vermutung, dass sich unter Schriftstücken oder
+anderen Informationsträgern solche befinden, die der Beschlagnahme
+unterliegen, sind sie zu durchsuchen.
+2
+Die Durchsuchung ist mit grösster Schonung der Privatgeheimnisse und
+unter Beachtung der Berufsgeheimnisse durchzuführen.
+3
+Erhebt der Besitzer oder ein Dritter, der ein Geheimhaltungsinteresse
+geltend macht, gegen die angeordnete Durchsuchung Einsprache, sind die
+Informationsträger vorläufig zu versiegeln und zu verwahren. Der Einsprecher ist darauf hinzuweisen, dass er gegen die Anordnung der Durchsuchung bei der Beschwerdekammer des Obergerichts Beschwerde erheben
+kann. Die Durchsuchung darf in diesem Fall erst erfolgen, wenn die Beschwerdefrist unbenützt verstrichen oder die Beschwerde abgewiesen
+worden ist. In schweren Straffällen können die Informationsträger trotz
+Einsprache unverzüglich durchsucht werden, wenn es der Untersuchungs2
+zweck erheischt. )
+4
+Informationsträger von Personen, denen zur Wahrung eines Berufsgeheimnisses ein Zeugnisverweigerungsrecht zusteht, dürfen ohne deren
+Einwilligung weder durchsucht noch beschlagnahmt werden.
+4. Andere Zwangsmassnahmen
+3
+
+§ 59. ) Überwachung des Post- und Fernmeldeverkehrs
+1
+Die Überwachung des Post- und Fernmeldeverkehrs richtet sich nach dem
+Bundesgesetz betreffend die Überwachung des Post- und Fernmeldever4
+kehrs vom 6. Oktober 2000 ).
+2
+Nachträgliche Beschwerden im Sinne von Artikel 10 Absatz 5 litera c
+dieses Bundesgesetzes werden von der Beschwerdekammer des Obergerichts beurteilt. Das Verfahren richtet sich nach §§ 204 - 207.
+bis 5
+
+§ 59 . ) Einsatz von technischen Überwachungsgeräten
+1
+bis
+Der Einsatz von technischen Überwachungsgeräten (Art. 179 ff. StGB)
+ist unter den gleichen materiellen und formellen Voraussetzungen wie die
+Überwachung des Post- und Fernmeldeverkehrs zulässig.
+2
+Für die Verwendung der Überwachungsergebnisse und der Zufallsfunde
+sowie für die nachträgliche Mitteilung sind sinngemäss die Bestimmungen
+des Bundesgesetzes betreffend die Überwachung des Post- und Fernmel6
+deverkehrs vom 6. Oktober 2000 ) anwendbar.
+ter
+
+quinquies
+
+§§ 59 - 59
+
+7
+
+. ... )
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+2
+3
+
+§ 58 Fassung vom 2. Dezember 1990; GS 91, 854.
+§ 58 Absatz 3 Fassung vom 5. November 2003.
+§ 59 Fassung vom 5. November 2003.
+SR 780.11; AS 2001, 3096.
+bis
+§ 59 Fassung vom 5. November 2003.
+SR 780.11; AS 2001, 3096.
+ter quinquies
+§§ 59 59
+aufgehoben am 5. November 2003.
+
+23
+
+321.1
+§ 60. Körperliche Untersuchung
+1
+Wenn es zur Abklärung einer Straftat erforderlich ist, können eine körperliche Untersuchung des Beschuldigten oder Verdächtigen, die Entnahme einer Blutprobe oder ein Wangenschleimhautabstrich angeordnet
+1
+werden. )
+2
+Gegenüber einem Dritten kann eine solche Massnahme ohne seine Einwilligung nur angeordnet werden, um allfällige Spuren oder Folgen eines
+schweren Verbrechens oder schweren Vergehens festzustellen.
+3
+Körperliche Untersuchung und Blutentnahme erfolgen durch einen Arzt.
+4
+bis
+Für die DNA-Analyse gilt § 33 Absatz 2 und 3 des Kantonspolizeigeset2
+zes. )
+§ 61.
+
+Leichenschau, Untersuchung, Sektion und Exhumierung eines
+Leichnams
+1
+Wenn ein Leichnam an einem ungewöhnlichen Ort aufgefunden wird,
+die Identität des Toten unbekannt ist, die Umstände des Todes aussergewöhnlich sind oder die Person dem Anschein nach nicht eines natürlichen
+Todes gestorben ist, ist der Staatsanwalt unverzüglich zu benachrichtigen.
+Er ordnet eine Leichenschau unter Beizug eines Arztes an. Diese wird vom
+Staatsanwalt oder auf seine Anordnung hin von der Polizei vorgenommen.
+Besteht der Verdacht einer strafbaren Handlung, ordnet der Staatsanwalt
+3
+die nötigen Beweismassnahmen an. )
+2
+Wenn es zur Abklärung einer Straftat erforderlich ist, ordnet der Staatsanwalt an, dass der Leichnam durch einen Facharzt untersucht und seziert
+4
+wird. )
+3
+Besteht Verdacht, dass der Tod eines Menschen Folge einer schweren
+Straftat war, kann die Exhumierung des Leichnams, die unter Aufsicht des
+Staatsanwalts zu geschehen hat, angeordnet werden. In gleicher Weise
+5
+kann die Öffnung einer Aschenurne angeordnet werden. )
+4
+Der Regierungsrat kann für Leichenschauen nach Absatz 1 einen besonderen ärztlichen Pikettdienst einrichten.
+
+________________
+1
+
+)
+
+2
+
+)
+
+3
+
+)
+)
+)
+
+4
+5
+
+24
+
+§ 60 Absatz 1 Fassung vom 21. Februar 2001 Informations- und Datenschutzgesetz.
+§ 60 Absatz 4 angefügt am 21. Februar 2001 Informations- und Datenschutzgesetz.
+§ 61 Absatz 1 Fassung vom 5. November 2003.
+§ 61 Absatz 2 Fassung vom 5. November 2003.
+§ 61 Absatz 3 Fassung vom 5. November 2003.
+
+321.1
+Zehnter Abschnitt
+
+Beweismittel
+A. Zeugen und Auskunftspersonen
+1
+
+§ 62. ) Zeugenpflicht
+Jedermann ist verpflichtet, als Zeuge vor dem Staatsanwalt, vor dem Untersuchungsbeamten oder vor dem Gericht zu erscheinen und unter Vorbehalt der nachfolgenden Vorschriften Zeugnis abzulegen.
+§ 63. Zeugnisverweigerungsrecht von Verwandten
+2
+Das Zeugnis können verweigern: )
+a) Verwandte und Verschwägerte des Beschuldigten in gerader Linie,
+seine Geschwister und Schwäger;
+b) Ehegatte, Verlobter oder Lebenspartner des Beschuldigten;
+c) Stiefeltern, Stiefkinder und Stiefgeschwister, Pflegeeltern und Pflegekinder des Beschuldigten.
+2
+Das Zeugnisverweigerungsrecht besteht auch dann, wenn die Ehe aufgelöst ist, die das Verwandtschaftsverhältnis begründet hat.
+1
+
+§ 64.
+
+Zeugnisverweigerungsrecht zur Wahrung eines Amts- und
+Berufsgeheimnisses
+Das Zeugnis können verweigern:
+a) Geistliche, Anwälte, Notare, Ärzte, Zahnärzte, Chiropraktoren, Apotheker, Hebammen sowie ihre Hilfspersonen über Geheimnisse, die ihnen infolge ihres Berufes anvertraut worden sind oder die sie in dessen
+Ausübung wahrgenommen haben. Für Geistliche, Anwälte, Ärzte und
+Chiropraktoren besteht das Zeugnisverweigerungsrecht auch dann,
+wenn sie der Berechtigte oder eine Aufsichtsbehörde von der Geheimhaltungspflicht entbindet. Kein Zeugnisverweigerungsrecht besteht für
+die nach Obligationenrecht zur Verschwiegenheit verpflichteten Revi3
+soren. )
+b) Mitglieder von Behörden und Beamte über Geheimnisse, die sie in
+ihrer amtlichen oder dienstlichen Stellung wahrgenommen haben, sofern sie nicht die vorgesetzte Behörde von der Geheimhaltungspflicht
+entbindet.
+§ 65. Zeugnisverweigerungsrecht zum Schutz gegen Nachteile
+Kein Zeuge ist zu Aussagen verpflichtet, die nach glaubwürdiger Angabe
+ihn oder einen der in § 63 genannten Verwandten der Gefahr strafrechtlicher Verfolgung wegen eines Verbrechens oder Vergehens oder der ernst-
+
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+§ 62 Fassung vom 5. November 2003.
+§ 63 Absatz 1 Fassung vom 2. Dezember 1990.
+§ 64 litera a Fassung vom 2. November 1999.
+
+25
+
+321.1
+lichen Gefahr eines schweren Nachteils, insbesondere für Ehre oder Vermögen, aussetzen würden.
+bis 1
+
+§ 65 . ) Berücksichtigung weiterer Geheimhaltungsinteressen
+1
+Macht ein zur Aussage verpflichteter Zeuge geltend, er habe ein Geheimnis zu wahren, das ihm aufgrund seines Berufes anvertraut oder bekannt geworden ist, so kann ihn der Staatsanwalt oder das Gericht von der
+Aussagepflicht befreien, wenn das berechtigte Geheimhaltungsinteresse
+2
+im Einzelfall das Interesse an der Wahrheitsfindung überwiegt. )
+2
+Absatz 1 gilt auch für die Durchsuchung von Informationsträgern, die im
+Besitz von dort genannten Personen sind.
+3
+Absatz 1 gilt nicht in Verfahren, die ein Verbrechen zum Gegenstand
+haben.
+§ 66. Mehrheit von Zeugen
+Die Zeugen sind einzeln und in Abwesenheit noch nicht angehörter Zeugen einzuvernehmen. Zur Behebung von Widersprüchen kann jeder Zeuge
+einem andern Zeugen, dem Beschuldigten oder einer Auskunftsperson
+gegenübergestellt werden.
+§ 67. Unbegründete Zeugnisverweigerung
+Der Zeuge, der die Aussage ohne gesetzlichen Grund verweigert, kann
+nach § 18 bestraft werden. Wird Haft ausgesprochen, hört sie auf, sobald
+der Zeuge nachträglich aussagt. Wer die Aussage verweigert, hat in jedem
+Fall die aus der Weigerung entstehenden Kosten zu bezahlen.
+§ 68. Einvernahme der Zeugen
+1
+Die Einvernahme beginnt mit der Feststellung der Personalien des Zeugen und seiner Beziehungen zu den am Verfahren beteiligten Personen.
+2
+Zeugen, die nach §§ 63 und 64 die Aussage verweigern können, sind auf
+dieses Recht hinzuweisen. Unterbleibt der Hinweis, ist die Aussage ungültig.
+3
+Ist dem Einvernehmenden bekannt, dass ein Zeugnisverweigerungsrecht
+nach § 65 in Frage kommt, ist der Zeuge auf das Recht hinzuweisen, bevor
+eine Frage gestellt wird, deren Beantwortung die in § 65 genannten Nachteile zeitigen kann.
+4
+Wird auf ein Zeugnisverweigerungsrecht verzichtet, kann der Verzicht
+während des Verfahrens widerrufen werden. Die vor dem Widerruf gemachten Aussagen bleiben gültig.
+5
+Die Zeugen, denen kein Zeugnisverweigerungsrecht zusteht oder die auf
+ein bestehendes Verweigerungsrecht verzichten, sind zur Wahrheit zu
+ermahnen und auf die Straffolgen eines falschen Zeugnisses aufmerksam
+zu machen.
+§ 69. Auskunftspersonen
+1
+Personen, die als Täter oder Teilnehmer in Frage kommen, Kinder unter
+14 Jahren und urteilsunfähige Personen sind als Auskunftspersonen abzuhören.
+________________
+1
+
+)
+)
+
+2
+
+26
+
+bis
+
+§ 65 eingefügt am 2. Dezember 1990. GS 91, 854.
+bis
+§ 65 Absatz 1 Fassung vom 5. November 2003.
+
+321.1
+2
+
+Für die Einvernahme der Auskunftspersonen gelten sinngemäss die Regeln über die Einvernahme des Beschuldigten.
+§ 70. Einvernahme des Verletzten
+1
+Wer durch die Straftat unmittelbar geschädigt oder gefährdet wurde,
+kann im Strafpunkt als Zeuge oder Auskunftsperson abgehört werden. Er
+ist in der Regel als Auskunftsperson abzuhören, wenn er im Verfahren als
+Zivilpartei auftritt.
+2
+Der einvernehmende Staatsanwalt oder das Gericht entscheiden nach
+Ermessen und endgültig darüber, in welcher Eigenschaft der Verletzte
+1
+abgehört wird. )
+3
+Wird die Einvernahme eines Kindes nach Artikel 10c des Opferhilfegeset2
+zes ) aufgenommen, so ersetzt diese Aufnahme das Protokoll einer Einver3
+nahme. )
+B. Augenschein
+§ 71. Vornahme
+1
+Kann es zur Aufklärung des Sachverhalts beitragen, ist ein Augenschein
+vorzunehmen. Sind dabei geschlossene Räumlichkeiten zu betreten, kann
+der Zutritt erzwungen werden, wenn trotz Aufforderung nicht geöffnet
+wird; § 57 ist sinngemäss anzuwenden.
+2
+Die Ergebnisse des Augenscheins sind in einem Protokoll oder in den
+Urteilserwägungen festzuhalten. Nötigenfalls sind Pläne, Fotografien und
+Zeichnungen beizufügen; soweit erforderlich, ist zu vermerken, wer sie
+erstellte.
+C. Sachverständige
+§ 72. Ernennung und Aufgabe
+1
+Wenn es besonderer Fachkenntnis bedarf, um einen Sachverhalt abzuklären, ist ein Sachverständiger beizuziehen. Aufgabe und zu beantwortende
+Fragen sind ihm klar zu umschreiben. Nötigenfalls werden ihm Akten und
+Beweisgegenstände ausgehändigt; er kann zu Prozesshandlungen (Augenschein, Einvernahmen) beigezogen werden.
+2
+Für den Sachverständigen gelten sinngemäss die Ausstandsbestimmungen des Gesetzes über die Gerichtsorganisation.
+3
+Der Staatsanwalt oder das Gericht, welches den Sachverständigen ernennt, macht ihn auf die Straffolgen wissentlich falscher Begutachtung
+aufmerksam, sofern diese Kenntnis nicht vorauszusetzen ist. Das Gutachten ist in der Regel schriftlich zu erstatten; in einfachen Fällen kann es
+4
+mündlich erstattet werden. )
+
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+§ 70 Absatz 2 Fassung vom 5. November 2003.
+SR 312.5; BBl 2001 1341 f.
+§ 70 Absatz 3 angefügt am 5. November 2003.
+§ 72 Absatz 3 Fassung vom 5. November 2003.
+
+27
+
+321.1
+Elfter Abschnitt
+
+Dolmetscher
+§ 73. Beizug
+1
+Sind Personen einzuvernehmen, die der deutschen Sprache nicht mächtig
+sind, ist ein Dolmetscher beizuziehen, wenn der Einvernehmende die
+fremde Sprache nicht genügend beherrscht.
+2
+Zur Einvernahme tauber oder stummer Personen ist ein Dolmetscher
+beizuziehen, wenn sonst eine genügende Verständigung nicht möglich ist.
+3
+Als Dolmetscher können nicht beigezogen werden Privatpersonen, die in
+anderer Eigenschaft am Strafverfahren beteiligt sind, und Personen, die als
+Sachverständige abgelehnt werden könnten.
+4
+Der Dolmetscher ist auf die Straffolgen wissentlich falscher Übersetzung
+aufmerksam zu machen.
+Zweiter Teil
+
+Verfahren
+Erster Abschnitt
+
+Einleitung
+A. Strafanzeige
+§ 74. Anzeigerecht
+Jedermann ist zur Anzeige einer Straftat berechtigt, die von Amtes wegen
+zu verfolgen ist.
+§ 75. Anzeigepflicht und Ermittlungen der Polizei
+1
+Die Polizeiorgane sind verpflichtet, von Amtes wegen zu verfolgende
+Straftaten, die ihnen in ihrer dienstlichen Stellung bekannt werden, anzuzeigen; bei schweren Verbrechen und schweren Vergehen ist die Staats1
+anwaltschaft unverzüglich zu benachrichtigen. )
+1bis
+In leichten Fällen von Übertretungen durch Kinder und Jugendliche
+können die Polizeiorgane, anstatt eine Strafanzeige einzureichen, eine
+2
+Belehrung erteilen. )
+
+________________
+1
+
+)
+)
+
+2
+
+28
+
+§ 75 Absatz 1 Fassung vom 5. November 2003.
+bis
+§ 75 Absatz 1 eingefügt am 2. Dezember 1990; GS 91, 854.
+
+321.1
+2
+
+Bietet das Ergebnis der polizeilichen Ermittlungen eine genügende
+Grundlage für eine Strafanzeige, ist diese einzureichen. Weitere Ermittlungen hat die Polizei unter Vorbehalt unaufschiebbarer Massnahmen nur
+1
+vorzunehmen, wenn der Staatsanwalt dazu Auftrag gibt. )
+3
+Die Polizeiorgane können Personen anhalten und von ihnen Auskünfte
+verlangen. Bei der polizeilichen Befragung sind Personen, denen im Strafverfahren ein Zeugnisverweigerungsrecht zusteht, darauf aufmerksam zu
+machen, dass sie die Aussage verweigern können.
+§ 76. Inhalt der Anzeige und Weiterleitung
+1
+Die Anzeige soll die Personalien der einer Straftat verdächtigen Person,
+eine kurze Darstellung des Sachverhalts und die Angabe der Beweismittel
+2
+enthalten und ist bei der Staatsanwaltschaft einzureichen. )
+2
+Die Polizeiorgane haben die Anzeige, gegebenenfalls unter Beilage der
+Beweisstücke und Einvernahmeprotokolle, unter Angabe der ihnen bekannten Beweismittel, unverzüglich der Staatsanwaltschaft zu übermitteln. Anzeigen, die bei einer unzuständigen solothurnischen Amtsstelle
+eingehen, sind ebenfalls unverzüglich an die Staatsanwaltschaft weiter3
+zuleiten. )
+3
+Werden Einvernahmeprotokolle erstellt, so ist den befragten Personen
+4
+Gelegenheit einzuräumen, diese zu unterzeichnen. )
+B. Strafantrag
+§ 77. Antragsrecht
+1
+Ist eine Tat nur auf Antrag zu verfolgen, können die nach dem Strafgesetzbuch berechtigten Personen die Bestrafung beantragen.
+2
+Bei Vernachlässigung von Unterstützungspflichten können im Sinne von
+Artikel 217 Ziffer 2 StGB Antrag stellen: das Departement des Innern, die
+Oberamtmänner, die Fürsorgekommissionen und die Vormundschaftsbe5
+hörden. )
+6
+
+§ 78. ) Einreichen des Antrags und Aussöhnungsversuch
+1
+Der Strafantrag ist der Staatsanwaltschaft oder der Polizei einzureichen.
+Er muss die Unterschrift des Antragstellers oder seines Bevollmächtigten
+tragen. Wird der Antrag der Polizei eingereicht, ist dafür zu sorgen, dass
+der Antragsteller unterzeichnet und der Antrag unverzüglich an die
+Staatsanwaltschaft weitergeleitet wird.
+2
+Der Staatsanwalt kann die Parteien zu einem Aussöhnungsversuch vorladen. Ein Vergleich ist zu protokollieren und von den Beteiligten zu unterzeichnen. Bleibt eine Partei beim Aussöhnungsversuch aus, bezahlt sie die
+Kosten der Verhandlung und eine Entschädigung an die erschienene Partei. Weitere Folgen hat das Ausbleiben nicht. Misslingt der Aussöhnungsversuch, nimmt das Verfahren seinen Fortgang.
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+§ 75 Absatz 3 Fassung vom 5. November 2003.
+§ 76 Absatz 1 Fassung vom 5. November 2003.
+§ 76 Absatz 2 Fassung vom 5. November 2003.
+§ 76 Absatz 3 eingefügt am 2. Dezember 1990.
+§ 77 Absatz 2 Fassung vom 2. Dezember 1990.
+§ 78 Fassung vom 5. November 2003.
+
+29
+
+321.1
+3
+
+Ist gegen einen Beschuldigten bereits ein Strafverfahren im Gang, kann
+der Verletzte vor dem Staatsanwalt oder dem Gericht mündlich Strafantrag stellen. Die Erklärung ist zu protokollieren und vom Antragsteller zu
+unterzeichnen.
+§ 79. Ehrverletzungen und Tätlichkeiten
+1
+1
+Bei Ehrverletzungen und Tätlichkeiten muss der Beschuldigte ) zum Sühneversuch vor den Friedensrichter geladen werden, wenn er am gleichen
+Ort wie der Antragsteller wohnt. Im Falle des Ausbleibens einer Partei ist
+2
+§ 78 Absatz 2 Satz 3 sinngemäss anwendbar. )
+2
+In solchen Fällen ist der Strafantrag nur gültig, wenn innert der in Artikel
+29 StGB genannten Frist eine Bescheinigung darüber eingereicht wird, dass
+3
+der Sühneversuch stattfand oder verlangt wurde. )
+3
+Werden nachträglich neue Ehrverletzungen oder Tätlichkeiten bekannt
+4
+oder erhebt der Beschuldigte ) wegen solcher Handlungen Gegenklage
+gegen den Antragsteller, findet kein zweiter Sühneversuch statt.
+4
+Ein Sühneversuch kann auch dann unterbleiben, wenn wegen Ehrverletzung oder Tätlichkeiten Strafantrag gestellt wird gegen einen Beschuldig5
+ten, ) gegen den beim gleichen Gericht bereits ein Strafverfahren wegen
+einer von Amtes wegen zu verfolgenden Tat hängig ist.
+C. Prüfung von Anzeige und Antrag
+6
+
+§ 80. ) Nichteintreten
+1
+Der Staatsanwalt erlässt eine Nichteintretensverfügung, wenn die Strafanzeige oder der Strafantrag nach Prüfung als offensichtlich grundlos
+erscheint.
+2
+Inhalt, Genehmigung und Eröffnung der Nichteintretensverfügung sowie
+bis
+die Rechtsmittel dagegen richten sich nach § 1 Absatz 3 - 5. Die Verfügung schliesst nicht aus, dass später wegen der gleichen Sache ein Strafverfahren eröffnet wird.
+7
+
+§ 81. ... )
+8
+
+§ 82. ) Kostenvorschuss bei Antragsdelikten
+Bei Straftaten, die nur auf Antrag zu verfolgen sind, kann der Staatsanwalt den Antragsteller verhalten, für die Prozesskosten Sicherheit zu leisten. Er setzt ihm für die Leistung der Sicherheit eine angemessene Frist
+und eröffnet ihm, dass bei Unterlassung auf den Antrag nicht eingetreten
+werde. Der unbemittelte Antragsteller kann auf Gesuch hin von der Vorschusspflicht befreit werden.
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+8
+)
+2
+3
+
+30
+
+Fassung vom 2. Dezember 1990.
+§ 79 Absatz 1 Satz 2 Fassung vom 2. Dezember 1990; GS 91, 854.
+§ 79 Absatz 2 Fassung vom 2. Dezember 1990.
+Fassung vom 2. Dezember 1990.
+Fassung vom 2. Dezember 1990.
+§ 80 Fassung vom 5. November 2003.
+§ 81 aufgehoben am 5. November 2003.
+§ 82 Fassung vom 5. November 2003.
+
+321.1
+Zweiter Abschnitt
+bis
+
+1
+
+... §§ 83 - 85 ... )
+2
+
+Strafuntersuchung )
+A. Allgemeine Regeln
+3
+
+§ 86. ) Eröffnung
+Tritt der Staatsanwalt auf die Strafanzeige oder den Strafantrag ein, so
+eröffnet er eine Strafuntersuchung. Davon kann er nur absehen, wenn er
+ter
+sofort eine Strafverfügung (§§ 103 - 103 ) erlässt.
+§ 87. Eröffnungsverfügung
+Die Verfügung, mit der die Strafuntersuchung eröffnet wird, ist im Protokoll festzuhalten. Sie muss enthalten:
+4
+1. Angabe der Person, gegen welche die Untersuchung geführt wird; )
+2. summarische Angabe des Sachverhalts (soweit möglich: Ort, Zeit, Umstände der Tat, Verletzter);
+3. gesetzliche Bezeichnung der Straftat.
+5
+
+§ 88. ) Zweck und Umfang der Strafuntersuchung
+In der Untersuchung sind die Umstände der Tat abzuklären, die für das
+richterliche Urteil oder für die Einstellung des Verfahrens von Bedeutung
+sein können.
+6
+
+§ 89. ) Ausdehnung
+Ergibt sich in der Strafuntersuchung hinreichender Verdacht, dass der
+Beschuldigte ausser der Gegenstand der Eröffnungsverfügung bildenden
+Tat eine weitere Straftat begangen hat, ist die Untersuchung auf diese
+auszudehnen. Sie ist auch auf Personen auszudehnen, die an der Straftat
+des Beschuldigten teilgenommen haben. Für die Ausdehnungsverfügung
+bis
+gilt § 87. Vorbehalten ist § 1 Absätze 2 – 6.
+§ 90. Vereinigung und Trennung
+Mehrere Untersuchungen gegen denselben Beschuldigten wegen mehrerer Straftaten oder gegen Täter und Teilnehmer sind in einem einzigen
+Verfahren durchzuführen, wenn nicht wichtige Gründe getrennte Verfahren rechtfertigen.
+2
+Im übrigen können Untersuchungen getrennt oder vereinigt werden,
+wenn dadurch die Strafverfolgung vereinfacht und kein berechtigtes Interesse einer Partei verletzt wird.
+1
+
+________________
+1
+
+)
+)
+3
+)
+4
+)
+5
+)
+6
+)
+2
+
+bis
+
+Titel und §§ 83-85 aufgehoben am 5. November 2003.
+Titel Fassung vom 5. November 2003.
+§ 86 Fassung vom 5. November 2003.
+§ 87 Ingress und Ziffer 1 Fassung vom 5. November 2003.
+§ 88 Fassung vom 5. November 2003.
+§ 89 Fassung vom 5. November 2003.
+
+31
+
+321.1
+1
+
+§ 91. ) Sistierung
+Der Staatsanwalt kann die Untersuchung sistieren, wenn der Ausgang
+eines andern Verfahrens oder andere künftige Ereignisse auf den Entscheid in der Strafsache Einfluss haben können. Die Sistierung ist in jedem
+Fall aufzuheben, wenn die Gefahr der Verjährung entsteht.
+§ 92. Einvernahmen
+2
+Der Staatsanwalt führt die Einvernahmen durch. )
+2
+Die Aussagen abgehörter Personen sind ihrem wesentlichen Inhalt nach
+zu protokollieren, desgleichen wichtige Fragen und Vorhalte des Staatsanwalts. Änderungen und Streichungen, die den Sinn der Aussage beein3
+flussen, sind durch den Protokollführer zu bestätigen. )
+3
+Am Schluss der Einvernahme ist das Protokoll von der abgehörten Person
+zu lesen oder ihr vorzulesen. Es ist von den Beteiligten zu unterzeichnen.
+Unterzeichnet die abgehörte Person nicht, ist der Grund anzugeben, wenn
+er bekannt ist.
+4
+Die Aussagen einer abgehörten Person sind neben dem Protokoll durch
+ein Aufnahmegerät festzuhalten, wenn der Staatsanwalt es anordnet. Der
+Beschuldigte kann die Anordnung beantragen. Die Anordnung ist vor der
+Einvernahme allen Beteiligten bekannt zu geben. Die Aufzeichnungen
+4
+werden zu den Akten genommen. )
+1
+
+bis
+
+5
+
+§ 92 . ... )
+B. Stellung des Beschuldigten
+§ 93. Einvernahme des Beschuldigten
+1
+Zu Beginn der ersten Einvernahme sind die genauen Personalien des
+Beschuldigten festzustellen. Hierauf ist ihm die Eröffnungsverfügung
+6
+bekanntzugeben. Die Bekanntgabe ist im Protokoll festzuhalten. )
+2
+Die Einvernahme soll dem Beschuldigten Gelegenheit geben, die gegen
+ihn vorliegenden Verdachtsgründe zu beseitigen und die zu seinen Gunsten sprechenden Tatsachen geltend zu machen.
+3
+Zugleich ist auf die gründliche Ermittlung der persönlichen Verhältnisse
+Bedacht zu nehmen; der Beschuldigte kann aufgefordert werden, eigenhändig einen Lebenslauf zu schreiben.
+4
+Wird die Untersuchung ausgedehnt, ist dem Beschuldigten die Ausdehnungsverfügung in gleicher Weise wie die Eröffnungsverfügung bekannt
+7
+zu geben; die Bekanntgabe ist im Protokoll festzuhalten. )
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+6
+
+)
+)
+
+7
+
+32
+
+§ 91 Fassung vom 5. November 2003.
+§ 92 Absatz 1 Fassung vom 5. November 2003.
+§ 92 Absatz 2 Fassung vom 5. November 2003.
+§ 92 Absatz 4 Fassung vom 5. November 2003.
+bis
+§ 92 (eingefügt durch § 119 Ziff. 10 GO vom 13. März 1977) aufgehoben am
+2. Dezember 1990.
+§ 93 Absatz 1 Fassung vom 2. Dezember 1990.
+§ 93 Absatz 4 Fassung vom 5. November 2003.
+
+321.1
+§ 94. Verbotene Einwirkungen
+Die Willensfreiheit des Beschuldigten darf nicht durch Misshandlung,
+Drohung oder Ermüdung beeinträchtigt werden. Massnahmen, die das
+Erinnerungsvermögen oder die Einsichtsfähigkeit eines Beschuldigten
+beeinträchtigen, sowie Vorspiegelungen von Tatsachen sind nicht gestattet. Es darf namentlich nicht versucht werden, durch verbotene Mittel ein
+Geständnis zu erwirken. Aussagen des Beschuldigten, die durch verbotene
+Einwirkung zustandekamen, sind nicht zu berücksichtigen.
+1
+
+§ 95. ) Beweisanträge und Anwesenheit bei Beweisaufnahmen
+1
+Der Beschuldigte kann Untersuchungshandlungen beantragen.
+2
+Er und sein Verteidiger können an Beweisaufnahmen teilnehmen, wenn
+es der Untersuchungszweck nicht verbietet. Sie können sich zur Person
+eines Sachverständigen äussern und diesem und den Zeugen Fragen stellen
+oder stellen lassen.
+3
+Der Verteidiger kann an der Einvernahme des Beschuldigten teilnehmen,
+wenn es der Untersuchungszweck nicht verbietet. Von Einvernahme- und
+Beweisaufnahme-Terminen ist ihm Kenntnis zu geben. Auf Verschiebung
+des Termins hat er in der Regel keinen Anspruch.
+§ 96. Akteneinsicht
+1
+Dem Verteidiger und dem Verletzten ist auf Begehren Akteneinsicht zu
+gewähren. Diese kann ganz oder teilweise verweigert werden, soweit der
+Untersuchungszweck oder schützenswerte öffentliche oder private Ge2
+heimhaltungsinteressen es erfordern. )
+2
+Dem Beschuldigten, der ohne Verteidiger ist, gestattet der Staatsanwalt
+auf Begehren unter den gleichen Voraussetzungen, die Akten unter Auf3
+sicht einzusehen. )
+4
+
+C. Abschluss der Strafuntersuchung )
+bis 5
+
+§ 96 . ) Beweisergänzungen
+Hält der Staatsanwalt die Untersuchung für vollständig, kündigt er dem
+Beschuldigten und den Verletzten mit bekanntem Wohnsitz schriftlich den
+bevorstehenden Abschluss der Untersuchung an und teilt ihnen mit, ob er
+Anklage zu erheben oder das Verfahren einzustellen gedenkt.
+2
+Zugleich gibt er ihnen Gelegenheit, innert zehn Tagen Beweisergänzungsbegehren zu stellen. In der Regel wird dem Beschuldigten im Fall
+einer vorgesehenen Einstellung die gleiche Frist gesetzt, um Entschädigungsforderungen anzumelden (§§ 36 - 38).
+3
+Der Staatsanwalt kann darauf verzichten, wenn gegen den Beschuldigten
+keine Untersuchungshandlungen vorgenommen wurden.
+1
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+§ 95 Fassung vom 2. Dezember 1990; GS 91, 854.
+§ 96 Absatz l Fassung vom 2. Dezember 1990.
+§ 96 Absatz 2 Fassung vom 5. November 2003.
+Titel eingefügt am 5. November 2003.
+bis
+§ 96 eingefügt am 5. November 2003.
+
+33
+
+321.1
+4
+
+Der Staatsanwalt entscheidet über Beweisergänzungsbegehren schriftlich. Abgelehnte Beweisergänzungsbegehren können im Hauptverfahren
+wieder gestellt werden.
+5
+Gegen Mitteilungen nach Absatz 1 ist kein Rechtsmittel gegeben, gegen
+Entscheide nach Absatz 4 nur, wenn Gefahr droht, dass Beweismittel später nicht mehr beschafft werden können.
+Dritter Abschnitt
+
+1
+
+Zwischenverfahren )
+2
+
+A. Einstellung )
+3
+
+§ 97. ) Einstellungsverfügung
+Der Staatsanwalt stellt das Verfahren ganz oder teilweise ein, wenn kein
+Anlass zu einer weiteren Strafverfolgung besteht.
+2
+Die Einstellungsverfügung enthält je nach Bedeutung des Falles kürzere
+oder einlässlichere Angaben über den Sachverhalt (Ort, Zeit, Umstände der
+Tat, Verletzter) und eine Begründung.
+3
+Für den Entscheid über Kosten und Entschädigung gelten die §§ 31 - 38.
+Wird das Verfahren nur teilweise eingestellt, kann der Entscheid über
+Kosten und Entschädigung im späteren Urteil getroffen werden.
+4
+Über Zivilansprüche wird nicht entschieden.
+5
+Genehmigung und Eröffnung der Einstellungsverfügung sowie die
+bis
+Rechtsmittel dagegen richten sich nach § 1 Absätzen 3 bis 5. Die Verfügung schliesst nicht aus, dass später wegen der gleichen Sache ein Strafverfahren eröffnet wird.
+1
+
+bis
+
+4
+
+§ 97 . ... )
+5
+
+§ 98. ) Einziehung
+Wird das Verfahren eingestellt, so entscheidet der Staatsanwalt oder, bei
+Übertretungen, der Untersuchungsbeamte in der gleichen Verfügung auch
+über eine Einziehung nach Artikel 58 - 60 StGB. Für das weitere Vorgehen,
+bis
+quater
+namentlich die Einsprache, sind §§ 103 - 103
+sinngemäss anwendbar.
+6
+
+§ 99. ) Aufhebung von Amtes wegen
+Der Staatsanwalt hat die Einstellungsverfügung von Amtes wegen aufzuheben, wenn neue erhebliche Verdachtsgründe bekannt werden, welche
+die gerichtliche Beurteilung der Strafsache rechtfertigen. Dem Beschuldigten ist die Aufhebung unverzüglich zu eröffnen.
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+34
+
+Titel Fassung vom 5. November 2003.
+Titel Fassung vom 5. November 2003.
+§ 97 Fassung vom 5. November 2003.
+bis
+§ 97 aufgehoben am 5. November 2003.
+§ 98 Fassung vom 5. November 2003.
+§ 99 Fassung vom 5. November 2003.
+
+321.1
+1
+
+B. Anklageerhebung )
+2
+
+§ 100. ) Anklageerhebung; Inhalt der Anklageschrift
+1
+Der Staatsanwalt erhebt beim zuständigen Gericht Anklage, wenn er
+gestützt auf die Untersuchung die Verdachtsgründe als hinreichend erachtet und keine Strafverfügung erlassen kann. Er erhebt auch dann Anklage,
+wenn sich das Verfahren nicht zur Erledigung mit Strafverfügung eignet.
+2
+Die Anklageschrift bezeichnet möglichst kurz, aber genau die dem Beschuldigten vorgeworfenen Straftaten mit Beschreibung von Ort und Zeit
+der Tatausführung, der Verletzten sowie des täterischen Vorgehens. Sie
+führt die nach Auffassung des Staatsanwalts erfüllten Straftatbestände
+und die Beweisanträge des Staatsanwalts an.
+3
+Die Anklageschrift enthält weder Ausführungen zu Tat-, Schuld- und
+Rechtsfragen noch einen Antrag zu den vom Gericht zu verhängenden
+Strafen oder Massnahmen.
+4
+bis
+Vertritt der Staatsanwalt die Anklage nicht vor Gericht (§ 110 ), so enthält die Anklageschrift den Antrag. In diesem Falle kann der Staatsanwalt
+in einem Begleitbericht Ausführungen zu den Tat-, Schuld- und Rechtsfragen und zum Antrag machen.
+3
+
+§ 101. ) Zustellung
+1
+Der Staatsanwalt stellt die Anklageschrift zusammen mit den Untersuchungsakten unverzüglich dem zuständigen Gericht zu.
+2
+Dem Beschuldigten wird gleichzeitig ein Exemplar der Anklageschrift
+zugestellt.
+3
+Dem Verletzten wird auf sein Gesuch hin die Anklageschrift mindestens
+soweit zugestellt, als sie die zu seinem Nachteil begangenen Straftaten
+betrifft.
+4
+
+§ 102. ) Rechtsmittel
+Gegen die Anklageerhebung ist kein Rechtsmittel gegeben.
+5
+
+C. Strafverfügung )
+6
+
+§ 103. ) Strafverfügung
+1
+Sind die Voraussetzungen nach § 75 Absatz 3 GO erfüllt, so erlässt der
+Staatsanwalt eine Strafverfügung.
+2
+Will der Staatsanwalt mit Strafverfügung eine zu vollziehende Freiheitsstrafe aussprechen, so muss er den Beschuldigten einvernehmen.
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+Titel Fassung vom 5. November 2003.
+§ 100 Fassung vom 5. November 2003.
+§ 101 Fassung vom 5. November 2003.
+§ 102 Fassung vom 5. November 2003.
+Titel eingefügt am 5. November 2003.
+§ 103 Fassung vom 5. November 2003.
+
+35
+
+321.1
+bis 1
+
+§ 103 . )Form und Inhalt der Strafverfügung
+1
+Die Strafverfügung wird schriftlich erlassen und enthält:
+a) die Personalien des Beschuldigten;
+b) die Straftat (Ort und Zeit);
+c) die angewendeten Strafbestimmungen;
+d) die Strafe (allenfalls Strafloserklärung), bei Busse verbunden mit dem
+Hinweis, dass die Busse bei Nichtbezahlung in Haft umgewandelt werden kann; den Entscheid über die Gewährung des bedingten Strafvollzuges bei einer Freiheitsstrafe bzw. der bedingten Löschbarkeit einer
+Busse mit Angabe der Probezeit;
+e) allfällige Massnahmen nach Artikel 58 oder 59 StGB;
+f) falls bei einer früheren Verurteilung der bedingte Strafvollzug gewährt
+oder die vorzeitige Löschung einer Busse im Strafregister angeordnet
+worden ist: den Entscheid nach Artikel 41 Ziffer 3 oder Artikel 49 Ziffer
+3 StGB;
+g) den Entscheid über die Kosten;
+h) den Hinweis, dass die Strafverfügung in Rechtskraft erwachse, wenn
+ter
+nicht Einsprache nach § 103 Absatz 1 erhoben wird.
+2
+Die Strafverfügung nimmt Vormerk von anerkannten Zivilansprüchen.
+Nicht anerkannte Zivilansprüche sind auf dem Zivilweg weiterzuverfolgen.
+ter 2
+
+§ 103 . )Anerkennung der Strafverfügung und Einsprache
+1
+Gegen die Strafverfügung kann nur Einsprache erhoben werden. Diese ist
+innert 10 Tagen beim Staatsanwalt schriftlich oder mündlich zu erklären.
+Mündliche Erklärungen sind zu protokollieren. §§ 166 - 169 sind sinngemäss anwendbar. Zur Einsprache berechtigt sind der Beschuldigte und der
+Verletzte.
+2
+Die Strafverfügung wird zu einem rechtskräftigen Strafurteil, wenn dagegen nicht Einsprache erhoben wird.
+3
+Ist die Einsprache gültig erhoben, so führt der Staatsanwalt, soweit erforderlich, eine ergänzende Untersuchung durch. Gestützt auf die
+Einsprache und diese Untersuchung entscheidet er, ob das Verfahren einzustellen, Anklage zu erheben oder eine veränderte neue Strafverfügung
+zu erlassen ist oder ob an der Strafverfügung festgehalten wird. Hält der
+Staatsanwalt an der angefochtenen Strafverfügung fest, so überweist er
+die Einsprache mit den Akten dem Amtsgerichtspräsidenten zum Entscheid.
+4
+Die Strafsache wird hierauf in einer mündlichen Verhandlung beurteilt.
+Der Amtsgerichtspräsident kann indessen den Einsprecher davon befreien,
+zu einer Verhandlung zu erscheinen, wenn die Darstellung des Einsprechers aus der Einsprachebegründung genügend klar hervorgeht.
+5
+Die Strafverfügung tritt wieder in Kraft und wird zu einem rechtskräftigen Urteil, wenn die Einsprache zurückgezogen wird; über die Kosten, die
+durch die Einsprache entstanden sind, entscheidet der Amtsgerichtspräsident nach § 170. Die Einsprache gilt auch als zurückgezogen, wenn der
+Beschuldigte einer Vorladung des Amtsgerichtspräsidenten unentschuldigt
+keine Folge leistet. § 27 ist anwendbar.
+________________
+1
+
+)
+)
+
+2
+
+36
+
+bis
+
+§ 103 eingefügt am 5. November 2003.
+ter
+§ 103 eingefügt am 5. November 2003.
+
+321.1
+quater 1
+
+. ) Einziehungsverfügung
+§ 103
+1
+Ist eine Einziehung von Gegenständen und Vermögenswerten nach Artikel 58 und 59 StGB zu verfügen, ohne dass ein Strafverfahren gegen eine
+bestimmte Person geführt wurde (selbstständige Einziehung), so erlässt
+der Staatsanwalt oder, bei Übertretungen, der Untersuchungsbeamte eine
+Einziehungsverfügung.
+2
+Diese Einziehungsverfügung wie auch die nach § 98 mit einer Einstellung
+verfügte Einziehung werden zu einem rechtskräftigen Entscheid, wenn
+nicht innert 10 Tagen Einsprache erhoben wird. Zur Einsprache berechtigt
+sind der Beschuldigte, der Oberstaatsanwalt und der Drittansprecher. Im
+ter
+Übrigen gilt § 103 sinngemäss.
+Vierter Abschnitt
+
+2
+
+Erstinstanzliches Hauptverfahren )
+A. Vorbereitung der Hauptverhandlung
+§ 104. Geständnis
+Der Präsident kann den Beschuldigten befragen, ob und wieweit er ein
+Geständnis ablege, wenn sich je nach der Antwort ein Beweisverfahren in
+3
+der Hauptverhandlung ganz oder teilweise erübrigt. )
+bis 4
+
+§ 104 . )Prüfung von Anklageschrift und Strafakten
+1
+Nach Eingang der Anklage prüft der Präsident, ob die Anklageschrift und
+die Akten ordnungsgemäss erstellt und ob die Prozessvoraussetzungen
+erfüllt sind oder Verfahrenshindernisse bestehen.
+2
+Ergibt diese Prüfung, dass ein Sachurteil zur Zeit nicht ergehen kann,
+sistiert der Präsident das Verfahren und weist Anklage und Akten, falls
+erforderlich, zur Ergänzung und Berichtigung an den Staatsanwalt zurück.
+3
+Kann ein Sachurteil definitiv nicht ergehen, so stellt das Gericht das Verfahren ein, nachdem es den dadurch beschwerten Parteien das rechtliche
+Gehör gewährt hat.
+§ 105. Beweisanträge
+1
+Der Präsident setzt dem Beschuldigten eine angemessene Frist, innert
+welcher er die Akten einsehen und Beweisanträge stellen kann. Von einer
+solchen Fristansetzung kann in einfachen Fällen sowie dann abgesehen
+werden, wenn der Beschuldigte vor Abschluss der Untersuchung darauf
+5
+verzichtet hat. Nachträgliche Beweisanträge bleiben vorbehalten. )
+2
+Er kann auch dem Verletzten eine solche Frist setzen, wenn der Staatsanwalt die Anklage nicht vor Gericht vertritt; tritt der Staatsanwalt auf,
+________________
+1
+
+)
+)
+3
+)
+4
+)
+5
+)
+2
+
+quater
+
+§ 103
+eingefügt am 5. November 2003.
+Titel Fassung vom 5. November 2003.
+§ 104 Fassung vom 2. Dezember 1990; GS 91, 854.
+bis
+§ 104 Fassung vom 5. November 2003.
+§ 105 Absatz 1 Fassung vom 5. November 2003.
+
+37
+
+321.1
+kann der Verletzte nur im Zivilpunkt Anträge stellen. Von einem Beweisantrag des Staatsanwalts oder des Verletzten ist dem Beschuldigten
+Kenntnis zu geben, von einem Beweisantrag des Beschuldigten dem
+1
+Staatsanwalt, wenn er die Anklage vor Gericht vertritt. )
+2bis
+Bei Antragsdelikten gelten die Bestimmungen von Absatz 2 für den
+2
+Strafantragsteller. )
+3
+Werden Beweisanträge verspätet gestellt und muss deswegen die Hauptverhandlung verschoben werden, kann das Gericht bei Verschulden dem
+Säumigen die durch die Verschiebung entstehenden Kosten auferlegen.
+Bei grobem Verschulden kann es ihn zudem mit einer Busse bis 400 Franken bestrafen.
+4
+Werden neue Beweismittel beantragt, sind die Tatsachen anzugeben, die
+damit bewiesen werden sollen.
+5
+Der Präsident entscheidet über die Beweisanträge; abgelehnte Anträge
+können in der Hauptverhandlung wiederholt werden. Der Präsident kann
+von Amtes wegen den Beizug von Beweismitteln für die Hauptverhandlung anordnen.
+6
+Die Parteien werden über den Eingang von Akten und Belegen orien3
+tiert. )
+bis 4
+
+§ 105 . )Beschlagnahmte Gegenstände und Vermögenswerte
+Ist nicht bekannt, wer an beschlagnahmten Gegenständen und Vermögenswerten berechtigt ist, geht der Präsident nach § 56 vor.
+§ 106. Aktenzirkulation, Festsetzung des Gerichtstages, vorgängige
+Beweisaufnahme
+1
+Der Präsident lässt die Akten in Amtsgerichtsfällen bei den Richtern zirkulieren, wenn er sie nicht zu Beginn der Hauptverhandlung verlesen
+5
+will. )
+2
+Er bestimmt den Zeitpunkt der Hauptverhandlung; über Verschiebungsgesuche, die vor dem Gerichtstag eintreffen, entscheidet er nach Ermessen.
+3
+Sind Zeugen oder Sachverständige aus wichtigen Gründen verhindert, vor
+Gericht zu erscheinen, ordnet der Präsident nötigenfalls ihre vorgängige
+Einvernahme an. Sie erfolgt durch ihn oder eine Delegation des Gerichts.
+6
+Die Parteien können an der Einvernahme teilnehmen. )
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+38
+
+§ 105 Absatz 2 Fassung vom 5. November 2003.
+bis
+§ 105 Absatz 2 eingefügt am 5. November 2003.
+§ 105 Absatz 6 angefügt am 2. Dezember 1990; GS 91, 854.
+bis
+§ 105 eingefügt am 22. September 1996; GS 93, 1122.
+§ 106 Absatz 1 Fassung vom 5. November 2003.
+§ 106 Absatz 3 Satz 3 Fassung vom 2. Dezember 1990.
+
+321.1
+B. Durchführung der Hauptverhandlung
+1. Allgemeine Regeln
+§ 107. Öffentliche Verhandlung
+1
+Die Gerichtsverhandlungen sind mit Ausnahme der Beratung und Abstimmung öffentlich. In der Regel haben nur volljährige Personen Zutritt.
+2
+Das Gericht schliesst die Öffentlichkeit ausnahmsweise ganz oder teilweise von den Verhandlungen aus, wenn eine Gefährdung der öffentlichen
+Ordnung oder Sittlichkeit zu befürchten ist oder wenn überwiegende
+schutzwürdige private Interessen es erfordern; Personen, die ein berech1
+tigtes Interesse nachweisen, können zugelassen werden. )
+§ 108. Bild und Tonaufnahmen
+Ohne Bewilligung des Gerichts sind Bild- und Tonaufnahmen untersagt.
+2
+
+§ 109. ) Verhinderung eines Richters
+Wird ein Amtsrichter verhindert, der Gerichtsverhandlung bis zum Schluss
+zu folgen, ist ein Ersatzrichter beizuziehen und die Verhandlung, soweit
+nötig, zu wiederholen.
+§ 110. Anwesenheit des Beschuldigten und des Verletzten
+Der Beschuldigte hat persönlich zu erscheinen. Er kann auf Gesuch hin
+von dieser Pflicht befreit werden, wenn er nachweist, dass ihn Alter,
+Krankheit oder andere erhebliche Gründe am Erscheinen hindern. Besteht
+ein solcher Hinderungsgrund und ist die Anwesenheit des Beschuldigten
+für die Beurteilung des Straffalls unerlässlich, ist das Verfahren zu sistieren.
+1bis
+Erscheint der Beschuldigte trotz gehöriger Vorladung nicht zur Verhandlung und verzichtet das Gericht auf eine polizeiliche Zuführung oder
+ist diese nicht möglich, so kann die Hauptverhandlung in Abwesenheit des
+Beschuldigten durchgeführt werden, wenn der Sachverhalt genügend
+abgeklärt ist und der Beschuldigte Gelegenheit gehabt hat, sich zu den
+3
+Anschuldigungen zu äussern. )
+2
+Der Verletzte hat persönlich zu erscheinen, wenn er als Zeuge oder Auskunftsperson vorgeladen ist. Im übrigen braucht er weder persönlich zu
+erscheinen noch sich vertreten zu lassen. Wenn indessen die Tat von Amtes
+wegen zu verfolgen ist und der Verletzte, der im Strafpunkt Parteirechte
+ausüben könnte (§ 14), weder selbst vor Gericht erscheint, noch sich vertreten lässt, kann später das Urteil im Strafpunkt durch den Verletzten
+nicht mehr angefochten werden. Auf diese Rechtsfolge ist der Verletzte in
+der Einladung zur Gerichtsverhandlung hinzuweisen. § 27 ist sinngemäss
+anwendbar.
+1
+
+bis 4
+
+§ 110 . )Anwesenheit des Staatsanwalts
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+§ 107 Absatz 2 Fassung vom 2. Dezember 1990.
+§ 109 Fassung vom 5. November 2003.
+bis
+§ 110 Absatz 1 eingefügt am 2. Dezember 1990.
+bis
+§ 110 eingefügt am 5. November 2003.
+
+39
+
+321.1
+1
+
+Erhebt der Staatsanwalt Anklage vor Amtsgericht oder überweist der
+Amtsgerichtspräsident den Fall nach § 12 Absatz 2 GO dem Amtsgericht,
+so hat der Staatsanwalt die Anklage vor Gericht zu vertreten.
+2
+Der Staatsanwalt kann auch bei Zuständigkeit des Amtsgerichtspräsidenten von diesem zur Teilnahme verpflichtet werden, wenn seine Anwesenheit namentlich wegen der Durchführung eines Beweisverfahrens erforderlich ist.
+3
+Ist in Fällen nach Absatz 1 die Anwesenheit des Staatsanwalts nicht nötig,
+so kann der Präsident im Einverständnis mit dem Beschuldigten den
+Staatsanwalt von der Teilnahmepflicht entbinden.
+2. Eröffnung der Verhandlung, Beweisaufnahme, Parteivorträge
+§ 111. Eröffnung, Vorfragen
+1
+Der Präsident eröffnet die Verhandlung, gibt die Namen der Richter und
+des Gerichtsschreibers bekannt und stellt die Personalien des Beschuldig1
+ten fest. )
+2
+Die Parteien können hernach gegen die Besetzung des Gerichts Einspruch
+erheben und Vorfragen aufwerfen. Das Gericht kann von sich aus beschliessen, dass die Verhandlung zunächst auf eine Vorfrage beschränkt wird,
+wenn sich das Verfahren dadurch vereinfachen lässt.
+§ 112. Besprechung unter Beschuldigten und Zeugen
+Der Präsident ist dafür besorgt, dass sich Beschuldigte, Zeugen und Auskunftspersonen nicht untereinander über die Prozessache besprechen
+können. Zeugen und Auskunftspersonen bleiben in der Regel nach der
+Einvernahme im Verhandlungsraum, bis sie entlassen werden.
+2
+
+§ 113. ) Einvernahmen
+1
+Der Präsident führt die Einvernahmen durch. Hernach können, in Amtsgerichtsfällen, die übrigen Richter sowie in allen Fällen die Parteien Fragen
+stellen, wobei der Präsident über die Bewilligung der von den Parteien
+gestellten Fragen entscheidet.
+2
+Ist der Staatsanwalt anwesend, kann der Verletzte nur Fragen stellen,
+wenn er Zivilpartei ist und soweit sie sich auf die Abklärung des Zivilanspruchs beziehen.
+§ 114. Protokoll der Einvernahmen
+1
+Die Aussagen abgehörter Personen sind ihrem wesentlichen Inhalt nach
+zu protokollieren; stenografische Aufzeichnung ist zulässig.
+2
+Besteht Verdacht eines falschen Zeugnisses, sind auf Beschluss des Gerichts hin die Aussagen des Zeugen ihrem wesentlichen Inhalt nach in
+einem besonderen Protokoll festzuhalten, das vom Zeugen gelesen oder
+ihm vorgelesen wird und das er zu unterzeichnen hat.
+3
+3
+§ 92 Absatz 4 ist sinngemäss anwendbar. )
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+40
+
+§ 111 Absatz 1 Fassung vom 2. Dezember 1990; GS 91, 854.
+§ 113 Fassung vom 5. November 2003.
+§ 114 Absatz 3 Fassung vom 2. Dezember 1990.
+
+321.1
+1
+
+§ 115. ) Ausdehnung des Verfahrens
+1
+Gelangt das Gericht zur Auffassung, dass zwar eine strafbare Handlung
+vorliege, die Anklageschrift aber den gesetzlichen Erfordernissen (§ 100)
+nicht genüge, so setzt es den Entscheid aus und gibt dem Staatsanwalt
+Gelegenheit, die Anklageschrift zu ändern oder zu ergänzen.
+2
+Ergibt sich in der Hauptverhandlung hinreichender Verdacht, dass der
+Beschuldigte eine Straftat begangen hat, die nicht Gegenstand der Anklageschrift ist, dehnt das Gericht das Verfahren aus, wenn der Sachverhalt
+genügend abgeklärt und der Beschuldigte mit der Ausdehnung des Verbis
+fahrens ausdrücklich einverstanden ist. Vorbehalten ist § 1 Absätze 2 - 6.
+3
+Dem Beschuldigten ist hinreichend Gelegenheit zu geben, zur geänderten oder ergänzten Anklageschrift (Abs. 1) oder zum neu bekannt gewordenen Verdacht (Abs. 2) Stellung zu nehmen.
+2
+
+§ 116. ) Abweichung in der rechtlichen Beurteilung
+Hält das Gericht dafür, dass auf die Tat andere als die in der Anklageschrift
+genannten Strafbestimmungen zur Anwendung kommen können, gibt es
+dem Beschuldigten davon Kenntnis, soweit es zu dessen Verteidigung
+erforderlich ist.
+3
+
+§ 117. ) Parteivorträge
+Nach Schluss der Beweisaufnahme erhalten die Parteien das Wort, um ihre
+Anträge zu stellen und zu begründen. Vertritt der Staatsanwalt vor Gericht die Anklage, erhält die Zivilpartei das Wort nur zur Begründung des
+Zivilanspruchs. Ausnahmsweise kann das Gericht den Parteien einen zweiten Vortrag gestatten. Der Beschuldigte hat stets Anspruch auf den letzten
+Vortrag. Sind mehrere Beschuldigte oder Verletzte am Verfahren beteiligt,
+bestimmt der Präsident die Reihenfolge, in der sie zum Wort kommen.
+3. Urteil
+§ 118. Beratung und Abstimmung
+In Amtsgerichtsfällen kommt das Urteil mit einfacher Stimmenmehrheit
+zustande. Die Richter sind verpflichtet, ihr Stimmrecht auszuüben; bei
+4
+Stimmengleichheit gibt der Präsident den Stichentscheid. )
+2
+Der Gerichtsschreiber hat beratende Stimme.
+1
+
+§ 119. Urteilseröffnung
+1
+Der Präsident teilt den anwesenden Parteien das Urteil mit und fügt eine
+kurze mündliche Begründung bei, sofern sie nach den Parteivorträgen auf
+Anfrage nicht den Verzicht erklärt haben. Anschliessend wird das Urteil im
+5
+Dispositiv allen Parteien schriftlich eröffnet. )
+2
+Kann das schriftliche Urteil dem abwesenden Verurteilten nicht zugestellt werden, wird es durch Publikation im Amtsblatt eröffnet; kann es
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+§ 115 Fassung vom 5. November 2003.
+§ 116 Fassung vom 5. November 2003.
+§ 117 Fassung vom 5. November 2003.
+§ 118 Absatz 1 Fassung vom 5. November 2003.
+§ 119 Absatz 1 Fassung vom 5. November 2003.
+
+41
+
+321.1
+einer andern Partei nicht zugestellt werden, gilt es ohne diese Publikation
+als eröffnet.
+3
+Die Parteien sind bei der Urteilseröffnung über Frist und Form des zulässigen ordentlichen Rechtsmittels zu belehren.
+§ 120. Ausfertigung des Urteils
+1
+Das Urteil ist innert Monatsfrist durch den Gerichtsschreiber auszufertigen und von ihm und dem Präsidenten zu unterzeichnen.
+2
+Das schriftliche Urteil muss die Namen der Richter, das Datum der Verhandlung, die Personalien der Parteien, ihre Anträge und die Entscheide
+des Gerichts über Vor- und Zwischenfragen enthalten, ferner
+a) im Fall der Verurteilung: Angabe der Tatsachen, die das Gericht für
+erwiesen hielt, und der Gründe, die dazu führten; Erwägungen über
+die Anwendung der Strafbestimmungen auf den Sachverhalt, über die
+Strafzumessung und den Kostenentscheid; allenfalls Erwägungen über
+den Entscheid im Zivilpunkt; Angabe der angewandten Gesetzesbestimmungen; Urteil;
+b) im Fall des Freispruchs: Angabe der Handlung, die dem Beschuldigten
+zur Last gelegt war; Gründe des Freispruchs; Erwägungen zum Entscheid über Kosten und Entschädigung; Urteil.
+bis 1
+
+§ 120 . )Verzicht auf Urteilsbegründung
+Ist das Urteil mündlich mitgeteilt und begründet worden, verzichtet der
+Amtsgerichtspräsident auf eine nachfolgende schriftliche Begründung seines Urteils, wenn keine Partei gegen das Urteil ein Rechtsmittel ergreift
+oder innert 10 Tagen seit Zustellung des Dispositivs eine schriftliche Begründung ausdrücklich verlangt.
+2
+
+... )
+3
+
+§§ 121-128. ... )
+4
+
+§§ 129–133. ... )
+5
+
+§§ 134-137 ... )
+
+________________
+1
+
+)
+)
+3
+)
+4
+)
+5
+)
+2
+
+42
+
+bis
+
+§ 120 Fassung vom 5. November 2003.
+Titel aufgehoben am 5. November 2003.
+§§ 121-128 aufgehoben am 5. November 2003.
+§§ 129–133 aufgehoben am 2. Dezember 1990.
+§§ 134-137 aufgehoben am 5. November 2003.
+
+321.1
+Fünfter Abschnitt
+
+1
+
+Verfahren vor dem Friedensrichter )
+2
+
+§ 138. ) Verfahren
+1
+Für Strafverfügungen gelten sinngemäss die §§ 134–136. Ist Einsprache
+erhoben worden, amtet der Stellvertreter des Friedensrichters.
+2
+Ist die Strafsache nicht durch Strafverfügung beurteilt worden, findet
+eine Verhandlung vor dem Friedensrichter statt.
+3
+Das Urteil ist im Verhandlungsprotokoll festzuhalten und kurz zu bebis
+3
+gründen. Im übrigen gelten die §§ 103-120 sinngemäss. )
+Sechster Abschnitt
+
+Verfahren gegen Abwesende; freies Geleite
+4
+
+... )
+5
+
+§ 139. Untersuchung und Urteil im Abwesenheitsverfahren )
+1
+Konnte dem Beschuldigten unbekannten Aufenthaltes in der Strafuntersuchung das rechtliche Gehör ausreichend gewährt werden, so kann das
+Verfahren in seiner Abwesenheit weitergeführt und abgeschlossen werden. Der Staatsanwalt oder das Gericht können aber auch nach § 141 Ab6
+satz 1 vorgehen. )
+2
+Die Untersuchung ist, soweit möglich, mit der gleichen Gründlichkeit wie
+gegen einen anwesenden Beschuldigten zu führen; insbesondere sind die
+Beweise zu erheben, die später nicht mehr oder nur mehr mit Schwierigkeit erhoben werden können. Nur wenn ein Verteidiger mitwirkt, ist nach
+bis
+7
+§ 96 Absatz 1 und 2 Frist zu setzen. )
+3
+Sind die in Absatz 1 genannten Voraussetzungen zu Beginn des Hauptverfahrens erfüllt, wird der Beschuldigte durch das Gericht beurteilt, wenn
+Schuld oder Unschuld erwiesen sind. Bestehen Zweifel, sistiert das Gericht
+das Verfahren, bis der Beschuldigte verhaftet wird oder sich dem Gericht
+8
+stellt. ) In den Fällen, in welchen dem anwesenden Beschuldigten ein amtlicher Verteidiger zu bestellen wäre, entscheidet der Präsident des Ge9
+richts, ob dem Abwesenden ein solcher zu bestellen ist. ... )
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+8
+)
+9
+)
+2
+3
+
+Titel Fassung vom 5. November 2003.
+§ 138 Fassung vom 2. Dezember 1990.
+§ 138 Absatz 3 Fassung vom 5. November 2003.
+Titel aufgehoben am 5. November 2003.
+§ 139 Marginalie Fassung vom 5. November 2003.
+§ 139 Absatz 1 Fassung vom 5. November 2003.
+§ 139 Absatz 2 Fassung vom 5. November 2003.
+§ 139 Absatz 3 Satz 2 Fassung vom 2. Dezember 1990.
+§ 139 Absatz 3 Satz 4 aufgehoben am 2. Dezember 1990.
+
+43
+
+321.1
+§ 140. Annahme und Nichtannahme des Urteils
+1
+Stellt sich ein in Abwesenheit Verurteilter dem Gericht oder wird er verhaftet, ist ihm das Urteil durch eine Gerichtsperson zu eröffnen. Er ist zu
+befragen, ob er es annehme. Nimmt er es nicht an, fällt es dahin, sofern er
+sich nicht vor der neuen Hauptverhandlung doch zur Annahme entschliesst. Der Präsident des Gerichts kann die Strafuntersuchung durch den
+Staatsanwalt ergänzen lassen. Der Staatsanwalt kann, wenn die Akten
+ergänzt wurden, die Anklageschrift ändern oder ergänzen. Die Neubeur1
+teilung geschieht im ordentlichen Hauptverfahren. )
+2
+Die Kosten des Abwesenheitsverfahrens können dem Beschuldigten bei
+schuldhaftem Verhalten selbst dann auferlegt werden, wenn er im neuen
+Verfahren freigesprochen wird.
+2
+
+... )
+3
+
+§ 141. Sistierung )
+1
+Konnte einem Beschuldigten unbekannten Aufenthaltes in der Strafuntersuchung das rechtliche Gehör nicht in ausreichendem Masse gewährt
+werden, kann der Staatsanwalt das Verfahren nach Sicherung der wesentlichen Beweise und Ausschreibung des Beschuldigten zur Fahndung sistie4
+ren. )
+2
+5
+... )
+3
+Der Friedensrichter lässt Strafanzeige oder Strafantrag bei unbekanntem
+Aufenthaltsort des Beschuldigten auf sich beruhen, bis dieser vorgeladen
+werden kann.
+6
+
+... )
+7
+
+§ 142. ) Freies Geleite
+1
+Der Staatsanwalt oder der Präsident des zuständigen Gerichts kann einem landesabwesenden Beschuldigten oder in Abwesenheit Verurteilten
+für eine bestimmte Zeit und unter bestimmten Bedingungen freies Geleite
+zusichern. Die Zusicherung erlischt mit Ablauf der Frist oder wenn der
+Beschuldigte oder Verurteilte die gestellten Bedingungen nicht erfüllt.
+2
+Das freie Geleite gewährt Befreiung von der Untersuchungshaft, jedoch
+nur wegen der strafbaren Handlung, für die es erteilt ist.
+3
+Die Zusicherung erlischt mit Ablauf der Frist, wenn eine vollziehbare
+Freiheitsstrafe ausgesprochen wird und wenn der Beschuldigte oder Verurteilte Anstalten zur Flucht trifft oder die gestellten Bedingungen nicht
+erfüllt.
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+2
+3
+
+44
+
+§ 140 Absatz 1 Fassung vom 5. November 2003.
+Titel aufgehoben am 5. November 2003.
+§ 141 Marginalie Fassung vom 5. November 2003.
+§ 141 Absatz 1 Fassung vom 5. November 2003.
+§ 141 Absatz 2 aufgehoben am 5. November 2003.
+Titel
+§ 142 Fassung vom 5. November 2003.
+
+321.1
+1
+
+Siebenter Abschnitt )
+
+Jugendstrafverfahren
+A. Allgemeine Regeln
+2
+
+§ 143. ) Anwendbares Recht
+1
+Soweit dieser Abschnitt nicht abweichende Vorschriften enthält, sind im
+Jugendstrafverfahren die Regeln dieses Gesetzes, die für das Verfahren
+gegen Erwachsene gelten, sinngemäss anzuwenden.
+2
+Im Einverständnis der Kinder und Jugendlichen sowie von deren Vertretern können der Jugendanwalt, der Jugendgerichtspräsident und das
+Jugendgericht in einfachen Fällen auf die Protokollierung von Verhandlungen verzichten.
+3
+Die Polizei, der Jugendanwalt, der Jugendgerichtspräsident und das
+Jugendgericht können Einvernahmen von Kindern und Jugendlichen als
+Beschuldigte, Zeugen oder Auskunftspersonen audiovisuell aufnehmen.
+Diese Aufnahmen ersetzen das Protokoll einer Einvernahme.
+3
+
+§ 144. ) Strafanzeige
+Strafanzeigen gegen Kinder und Jugendliche sind der Jugendanwaltschaft
+oder der Polizei einzureichen. Die Polizei hat solche Anzeigen unverzüglich an die Jugendanwaltschaft weiterzuleiten.
+§ 145. Getrennte Verfahren
+Strafverfahren gegen Kinder und Jugendliche sind von Verfahren gegen
+Erwachsene getrennt zu führen.
+2
+Vorbehalten ist der Aussöhnungsversuch nach §§ 78 Absatz 2 und 79,
+wenn Erwachsene und Kinder oder Jugendliche an der nämlichen Tat
+beteiligt sind.
+1
+
+§ 146. Vorladung, Vorführung
+1
+An Kinder und Jugendliche gerichtete Vorladungen werden den gesetzlichen Vertretern zugestellt; die Zustellung erfolgt in der Regel durch die
+4
+Post. )
+2
+Anstelle der Vorladung kann der Jugendanwalt ein Kind oder einen Jugendlichen vorführen lassen, wenn es der Untersuchungszweck verlangt.
+Besorgt die Vorführung ein Polizist, soll es nicht in Uniform geschehen; das
+gleiche gilt für die Verhaftung.
+
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+Abschnitt und Titel Fassung vom 5. November 2003.
+§ 143 Fassung vom 5. November 2003.
+§ 144 Fassung vom 5. November 2003.
+§ 146 Absatz 1 Fassung vom 2. November 1999.
+
+45
+
+321.1
+1
+
+§ 147. ) Untersuchungs- und Sicherheitshaft
+1
+Die Anordnung der Untersuchungs- und der Sicherheitshaft ist nur zulässig, wenn der Haftzweck nicht durch andere Mittel (Einweisung in ein
+Heim oder in eine andere Familie) erreicht werden kann.
+2
+Für die vorläufige Festnahme, die Ausstellung des Haftbefehls, die Anordnung der Untersuchungshaft durch den Haftrichter, die Haftentlassung, die Haftverlängerung, die Sicherheitshaft im Gerichtsverfahren sowie für die Ersatzmassnahmen sind sinngemäss die §§ 41 - 53 anwendbar.
+Der Jugendanwalt nimmt im Haftverfahren die Aufgaben des Staatsanwalts wahr.
+3
+In der Untersuchungs- und Sicherheitshaft sind Kinder und Jugendliche
+von Erwachsenen getrennt zu halten.
+bis 2
+
+§ 147 . )Vorsorgliche Massnahmen; Sicherung des Massnahmenvollzugs
+1
+Ist gegen ein Kind oder einen Jugendlichen ein Strafverfahren eröffnet
+und verlangt das Wohl des Kindes oder Jugendlichen die unverzügliche
+Entfernung aus der bisherigen Umgebung, kann der Jugendanwalt die
+vorsorgliche Einweisung in ein Heim, eine Klinik oder in eine vertrauenswürdige Familie anordnen. Gegen solche Einweisungen ist die Beschwerde
+an die Beschwerdekammer des Obergerichts zulässig.
+2
+Zur Sicherung einer rechtskräftig angeordneten stationären Massnahme
+kann der Jugendanwalt Jugendliche für längstens 14 Tage in Haft setzen.
+Dauert die Haft länger als 14 Tage, so ist die Zustimmung des Haftrichters
+erforderlich.
+3
+
+§ 148. ) Verteidigung
+In schweren oder verwickelten Fällen, die durch das Jugendgericht zu
+beurteilen sind, bestellt der Jugendgerichtspräsident dem Jugendlichen
+einen amtlichen Verteidiger, wenn der gesetzliche Vertreter auf Anfrage
+hin nicht einen privaten Verteidiger beizieht. Aus besonderen Gründen
+kann in solchen Fällen der Jugendanwalt bereits in der Untersuchung
+einen amtlichen Verteidiger bestellen.
+4
+
+§ 149. ... )
+§ 150. Privatrechtliche Ansprüche
+Privatrechtliche Ansprüche können im Jugendstrafverfahren nicht geltend
+gemacht werden. Wenn es das Strafverfahren nicht erheblich erschwert
+oder verzögert, sollen indessen die Behörden danach trachten, dass über
+privatrechtliche Ansprüche ein Vergleich geschlossen wird.
+§ 151. Gerichtskosten
+5
+Für die Gerichtskosten können die Eltern ) eines Kindes oder Jugendlichen,
+soweit diesem Kosten auferlegt werden, solidarisch haftbar erklärt werden.
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+46
+
+§ 147 Fassung vom 5. November 2003.
+bis
+§ 147 eingefügt am 5. November 2003.
+§ 148 Fassung vom 5. November 2003.
+§ 149 aufgehoben am 2. Dezember 1990.
+Fassung vom 2. Dezember 1990; GS 91, 854.
+
+321.1
+1
+
+§ 152. ) Massnahmekosten
+1
+Die Behörde, welche Massnahmen anordnet, entscheidet auch über die
+Kostentragung.
+2
+Die Kosten von Massnahmen sind nach den Regeln des Zivilgesetzbuches
+über die Unterhaltspflicht der Eltern (Art. 276 ff. ZGB), über das Kindesvermögen (Art. 318 ff. ZGB) und über die Unterstützungspflicht, soweit sie
+die Eltern trifft, (Art. 328 ff. ZGB) zu verlegen.
+3
+Kosten, die ungedeckt bleiben, werden nach den Regeln der Sozialhilfegesetzgebung getragen.
+4
+Personen und Gemeinwesen, die mit Massnahmekosten belastet werden
+sollen, ist vor dem Entscheid Gelegenheit zur Stellungnahme zu geben.
+§ 153. Akteneinsicht
+Das Recht auf Akteneinsicht kann gegenüber dem Jugendlichen und gegenüber dem Inhaber der elterlichen Gewalt eingeschränkt werden, wenn
+und soweit zu befürchten ist, dass die Einsicht in die Akten für sie von
+erheblichem Nachteil wäre.
+2
+
+§ 154. ) Antrag und Mitteilungen an Behörden
+1
+Der Jugendanwalt stellt der Vormundschaftsbehörde Antrag, wenn sich
+in einem von ihm durchgeführten Verfahren zeigt, dass Anlass zu Kindesschutzmassnahmen nach dem Zivilgesetzbuch bestehen kann.
+2
+Der Jugendanwalt kann bei Schulen Erkundigungen einziehen und diese
+über den Ausgang von Verfahren orientieren.
+3
+
+§ 155. ) Presseberichte
+Presseberichte über Jugendstrafverfahren sind nur zulässig, wenn die
+Behörde, welche die Strafsache zu beurteilen hat, oder während der Untersuchung der Jugendanwalt, im öffentlichen Interesse die Berichterstattung erlaubt.
+B. Verfahren
+1. Verfahren gegen Kinder
+4
+
+§ 156. ) Entscheid des Jugendanwalts; Eröffnung
+Hat ein Kind eine Übertretung begangen und sind die Voraussetzungen
+des Artikels 87 Absatz 1 StGB gegeben, erlässt der Jugendanwalt eine
+Verfügung; mit Verfügung kann er auch von Massnahmen oder Disziplinarstrafen absehen (Art. 88 StGB).
+2
+In den andern Fällen entscheidet der Jugendanwalt nach durchgeführter
+Untersuchung. Die Verfügung ist den gesetzlichen Vertretern des Kindes
+schriftlich zu eröffnen und zu begründen, wenn sie angefochten wird.
+Entscheide über Massnahmen müssen in jedem Fall schriftlich begründet
+1
+
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+§ 152 Fassung vom 2. November 1999.
+§ 154 Fassung vom 5. November 2003.
+§ 155 Fassung vom 5. November 2003.
+§ 156 Fassung vom 5. November 2003.
+
+47
+
+321.1
+werden. Personen und Gemeinwesen, die mit Massnahmekosten belastet
+werden, ist der Entscheid unter Hinweis auf das Appellationsrecht nach
+§ 161 zu eröffnen.
+3
+Die Einsprache gegen solche Verfügungen ist bei der Jugendanwaltschaft
+einzureichen. Der Jugendanwalt führt, soweit erforderlich, eine ergänzende Untersuchung durch.
+4
+Über Einsprachen gegen Verfügungen des Jugendanwalts oder des Untersuchungsbeamten entscheidet hernach der Jugendgerichtspräsident.
+5
+bis
+ter
+Die §§ 103 und 103 sind sinngemäss anwendbar.
+1
+
+2. Verfahren gegen Jugendliche )
+2
+
+§ 157. ) Information der Eltern
+Der Jugendanwalt kann die Eltern eines mündig gewordenen Jugendlichen informieren.
+3
+
+§ 158. ) Untersuchung, Einstellung, Verfügung, Überweisung
+Der Jugendanwalt führt in sinngemässer Anwendung von §§ 86 - 96 eine
+Strafuntersuchung durch.
+2
+Will er das Verfahren einstellen, so erlässt er in Anwendung von §§ 97 99 eine Einstellungsverfügung; diese ist dem Jugendlichen und dessen
+gesetzlichen Vertretern sowie dem Opfer zu eröffnen.
+3
+Ist ein Fall nach § 16 Absatz 2 GO mit Verfügung zu erledigen, so erlässt
+bis
+ter
+sie der Jugendanwalt in sinngemässer Anwendung von § 103 , § 103
+sowie § 156.
+4
+Auf die Einsprache gegen Verfügungen nach Absatz 2 und 3 ist § 156
+Absatz 3 - 5 anwendbar.
+5
+Will der Jugendanwalt das Verfahren dem Jugendgericht überweisen, so
+erlässt er in sinngemässer Anwendung von §§ 100 und 101 eine Überweisungsverfügung. Diese kann eine Begründung zur Schuldfrage wie auch zu
+den auszusprechenden Massnahmen oder Strafen enthalten.
+6
+Sind die Eltern eines mündig gewordenen Jugendlichen nach § 157 informiert worden, so sind die Verfügungen nach Absatz 2, 3 und 5 auch
+ihnen mitzuteilen.
+1
+
+§ 159. Hauptverhandlung
+1
+Die Hauptverhandlung ist nicht öffentlich. Die Inhaber der elterlichen
+Sorge, Vertreter der Vormundschaftsbehörde und der Schutzaufsicht sowie andere Personen, die ein berechtigtes Interesse nachweisen, haben
+4
+Zutritt. )
+2
+Der Jugendanwalt kann den Fall vor Gericht vertreten. Er hat die glei5
+chen Befugnisse wie der Staatsanwalt, wenn dieser vor Gericht auftritt. )
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+48
+
+Titel: Fassung vom 2. Dezember 1990.
+§ 157 Fassung vom 2. November 1999.
+§ 158 Fassung vom 5. November 2003.
+§ 159 Absatz 1 Fassung vom 5. November 2003.
+§ 159 Absatz 2 Fassung vom 5. November 2003.
+
+321.1
+3
+
+Der Jugendliche soll der Einvernahme eines Sachverständigen sowie den
+1
+Parteivorträgen in der Regel beiwohnen. )
+4
+Das Urteil ist dem Jugendanwalt, dem Jugendlichen und seinen gesetzlichen Vertretern zu eröffnen, ebenso Personen und Gemeinwesen, die mit
+2
+Massnahmekosten belastet werden. )
+C. Rechtsmittel
+§ 160. Zulässige Rechtsmittel
+1
+Gegen den Jugendanwalt, den Untersuchungsbeamten, den Jugendgerichtspräsidenten und das Jugendgericht kann in sinngemässer Anwendung von § 204 Beschwerde bei der Beschwerdekammer des Obergerichts
+3
+erhoben werden. )
+2
+Gegen Einstellungsverfügungen (§ 158 Abs. 2) kann Beschwerde bei der
+4
+Beschwerdekammer des Obergerichts geführt werden. )
+3
+Gegen Einspracheentscheide des Jugendgerichtspräsidenten, mit denen
+entweder Busse, Verweis oder Arbeitsleistung ausgesprochen oder von
+Massnahmen und Strafen abgesehen wurde, ist die Kassationsbeschwerde
+5
+nach §§ 190 ff. zulässig. )
+4
+Gegen folgende Entscheide ist die Appellation zulässig:
+a) Einspracheentscheide des Jugendgerichtspräsidenten, mit denen Einschliessungsstrafen oder Massnahmen verhängt wurden;
+b) Urteile des Jugendgerichts;
+6
+c) Änderung von Massnahmen (Art. 86 und 93 StGB). )
+5
+Wiederaufnahme und Rekurs sind unter den dem ordentlichen Verfahren
+7
+entsprechenden Voraussetzungen zulässig. )
+8
+
+§ 161. ) Appellation gegen Entscheid über Massnahmekosten
+Die Appellation kann auf den Entscheid über die Tragung von Massnahmekosten beschränkt werden. In diesem Fall kann das Obergericht von
+einer mündlichen Verhandlung absehen und den Beteiligten Gelegenheit
+geben, ihre Anträge schriftlich zu begründen.
+§ 162. Legitimation
+Die Legitimation, ein Rechtsmittel einzulegen, bestimmt sich nach den
+allgemeinen Regeln mit folgenden Ergänzungen:
+a) Ein Jugendlicher kann ein Rechtsmittel einlegen, wenn er urteilsfähig
+ist.
+b) Der gesetzliche Vertreter eines Kindes oder Jugendlichen kann selbständig ein Rechtsmittel einlegen.
+1
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+8
+)
+2
+3
+
+§ 159 Absatz 3 Fassung vom 5. November 2003.
+§ 159 Absatz 4 Fassung vom 2. November 1999.
+§ 160 Absatz 1 Fassung vom 5. November 2003.
+§ 160 Absatz 2 Fassung vom 5. November 2003.
+§ 160 Absatz 3 Fassung vom 5. November 2003.
+§ 160 Absatz 4 Fassung vom 5. November 2003.
+§ 160 Absatz 5 Fassung nach § 119 Ziff. 24 GO vom 13. März 1977.
+§ 161 Fassung vom 5. November 2003.
+
+49
+
+321.1
+c) Der leitende Jugendanwalt ist in gleicher Weise legitimiert, ein
+Rechtsmittel einzulegen, wie der Oberstaatsanwalt im ordentlichen
+1
+Verfahren. )
+d) Personen und Gemeinwesen, die zur Tragung von Massnahmekosten
+2
+verurteilt wurden, steht das Appellationsrecht im Sinne von § 161 zu. )
+2
+Der Verletzte ist nicht legitimiert, ein Rechtsmittel einzulegen. Vorbehalten ist die Beschwerde an die Beschwerdekammer des Obergerichts gegen
+3
+eine Einstellung nach § 160 Absatz 2. )
+4
+
+§ 163. ) Mitwirkung des leitenden Jugendanwalts
+Der leitende Jugendanwalt kann zu den Verhandlungen des Obergerichts
+vorgeladen werden.
+5
+
+§ 164. ... )
+6
+
+Achter Abschnitt )
+
+Rechtsmittel
+A. Allgemeine Regeln
+7
+
+§ 165. ) Abänderung des Entscheids zu Gunsten und zu Ungunsten des
+Beschuldigten oder Verurteilten
+Legt der Oberstaatsanwalt ein Rechtsmittel ein, kann der angefochtene
+Entscheid in jedem Fall auch zu Gunsten des Beschuldigten oder Verurteilten aufgehoben oder abgeändert werden. Legt der Beschuldigte oder
+Verurteilte allein ein Rechtsmittel ein, kann der angefochtene Entscheid
+nicht zu seinen Ungunsten aufgehoben oder abgeändert werden.
+§ 166. Legitimation des gesetzlichen Vertreters
+Der gesetzliche Vertreter einer Person, der ein Rechtsmittel zusteht, kann
+es innert der Frist, die für die vertretene Person gilt, selbständig einlegen.
+§ 167. Irrtum des Einlegers
+Eine Rechtsmittelerklärung, die irrtümlich nicht der zuständigen Behörde,
+sondern einer andern solothurnischen Amtsstelle innert der gesetzlichen
+Frist zugestellt oder übergeben wird, gilt als rechtzeitig eingereicht. Die
+betreffende Amtsstelle hat die Erklärung unverzüglich an die zuständige
+Behörde weiterzuleiten.
+1
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+6
+
+)
+)
+
+7
+
+50
+
+§ 162 Absatz 1 litera c Fassung vom 5. November 2003.
+§ 162 Absatz 1 litera d Fassung vom 2. November 1999.
+§ 162 Absatz 2 Fassung vom 5. November 2003.
+§ 163 Fassung vom 5. November 2003.
+§ 164 aufgehoben durch § 45 G über den Vollzug von Freiheitsstrafen und
+sichernden Massnahmen vom 3. März 1991; GS 92, 854.
+Abschnittnummer Fassung vom 5. November 2003.
+§ 165 Fassung vom 5. November 2003.
+
+321.1
+2
+
+Die irrtümliche Bezeichnung des Rechtsmittels schadet nicht, wenn es im
+übrigen den gesetzlichen Formvorschriften entspricht.
+§ 168. Aufhebung von Säumnisfolgen
+1
+Wird ein Rechtsmittel nach Ablauf einer gesetzlichen Frist eingereicht,
+wird die Säumnisfolge aufgehoben, wenn:
+a) glaubhaft gemacht wird, dass es der Partei, ihrem Verteidiger oder
+ihrem Vertreter unverschuldete Umstände verunmöglichten, das
+Rechtsmittel innert der Frist einzulegen;
+b) innert 10 Tagen seit Wegfall des Hinderungsgrundes das schriftliche
+Begehren um Aufhebung der Säumnisfolgen gestellt wird.
+2
+Die Rechtsmittelinstanz entscheidet über das Begehren nach Aufnahme
+der Beweise; sie kann eine mündliche Verhandlung durchführen.
+§ 169. Prüfung der formellen Erfordernisse
+Der Präsident der Rechtsmittelinstanz prüft, ob das Rechtsmittel rechtzeitig eingereicht wurde und den gesetzlichen Formvorschriften entspricht.
+Er kann die Akten dem Gericht unterbreiten, das über solche Fragen ohne
+mündliche Verhandlung entscheidet.
+bis 1
+
+§ 169 . )Kostenvorschuss
+Wer ein Rechtsmittel einlegt, kann von der Rechtsmittelinstanz zur Leistung eines Kostenvorschusses verpflichtet werden. Wird der Vorschuss
+nicht geleistet, fällt das Rechtsmittel dahin. Der Präsident kann die bedürftige Partei auf Gesuch hin von der Vorschusspflicht befreien.
+§ 170. Kosten bei Rückzug, Verwirkung, Nichteintreten
+Wird ein Rechtsmittel zurückgezogen, als verwirkt erklärt oder darauf
+nicht eingetreten, trägt die Kosten des Rechtsmittelverfahrens in der Regel
+die Person, welche das Rechtsmittel einlegte, wenn es der Oberstaatsan2
+walt einlegte, der Staat. )
+2
+Bei Anschlussappellation entscheidet das Gericht nach Ermessen über die
+Kostenauflage.
+1
+
+3
+
+§ 171. ) Eintritt der Rechtskraft
+1
+Ein Rechtsmittel hemmt die Rechtskraft eines Urteils nur, soweit dies
+vorgesehen ist (ordentliches Rechtsmittel).
+2
+Urteile, gegen die ein ordentliches Rechtsmittel ergriffen werden kann,
+werden rechtskräftig am Tage
+a) des unbenutzten Ablaufs der Rechtsmittelfrist;
+b) des Verzichts auf das Rechtsmittel.
+
+________________
+1
+
+)
+)
+3
+)
+2
+
+bis
+
+§ 169 Fassung vom 5. November 2003.
+§ 170 Absatz 1 Fassung vom 5. November 2003.
+§ 171 Fassung vom 2. Dezember 1990; GS 91, 854.
+
+51
+
+321.1
+3
+
+Wird ein zulässiges ordentliches Rechtsmittel ergriffen, so tritt die
+Rechtskraft ein am Tage
+a) des Endentscheides;
+b) des Nichteintretensentscheides;
+c) der Verwirkung des Rechtsmittels;
+d) des Rückzuges des Rechtsmittels.
+1
+
+§ 172. ... )
+B. Appellation
+§ 173. Zulässigkeit und Wirkung
+Die Appellation an das Obergericht ist zulässig gegen Urteile des Amtsgerichts und des Amtsgerichtspräsidenten, soweit dieser Verbrechen oder
+2
+Vergehen allein oder zusammen mit Übertretungen beurteilt hat. )
+2
+Das Obergericht hat die Strafsache in tatsächlicher und rechtlicher Hinsicht neu zu beurteilen.
+3
+Die Appellation kann auf selbständige Teile des Urteils beschränkt werden; will ausschliesslich der Entscheid über einen privatrechtlichen Anspruch oder über Kosten und Entschädigung angefochten werden, ist nur
+der Rekurs zulässig (§§ 198 ff.).
+4
+Die Appellation hemmt Rechtskraft und Vollzug des angefochtenen
+Urteils.
+1
+
+3
+
+§ 174. ) Legitimation
+1
+Das Appellationsrecht steht zu:
+a) bei Verurteilung dem Beschuldigten;
+b) bei Freispruch dem Verletzten
+1. wenn die Tat auf Antrag hin verfolgt wird;
+2. wenn er bei einer von Amtes wegen zu verfolgenden Tat im Strafpunkt Parteirechte ausübte;
+bis
+b )dem Opfer, wenn es sich bereits vorher am Verfahren beteiligt hat und
+soweit der Entscheid seine Zivilansprüche betrifft oder sich auf deren
+Beurteilung auswirken kann.
+c) dem Oberstaatsanwalt, wenn die Tat von Amtes wegen zu verfolgen
+4
+ist. )
+2
+Die Appellation des Opfers ist auch zulässig, wenn das Amtsgericht oder
+der Amtsgerichtspräsident nach Artikel 9 Absatz 2 des Opferhilfegesetzes
+vorerst nur im Strafpunkt geurteilt hat. Die Zivilklage bleibt in diesem
+Falle beim erstinstanzlichen Richter hängig, bis über den Strafpunkt
+rechtskräftig entschieden ist.
+
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+4
+
+)
+
+52
+
+§ 172 aufgehoben am 2. Dezember 1990; GS 91, 854.
+§ 173 Absatz 1 Fassung nach § 119 Ziff. 27 GO vom 13. März 1977; GS 87, 195.
+§ 174 Fassung nach § 29 Vo zur Einführung des OHG vom 17. März 1993;
+GS 92, 730;
+§ 174 Absatz 1 litera c Fassung vom 5. November 2003.
+
+321.1
+§ 175. Anschlussappellation
+1
+Hat der Beschuldigte appelliert, kann der Oberstaatsanwalt die Anschlussappellation erklären, wenn die Tat von Amtes wegen zu verfolgen
+1
+ist. )
+2
+Hat der Oberstaatsanwalt appelliert, kann der Beschuldigte die An2
+schlussappellation erklären. )
+3
+Die Anschlussappellation fällt dahin, wenn die Appellation zurückgezogen oder darauf nicht eingetreten wird.
+§ 176. Frist
+1
+Das Rechtsmittel ist innert 10 Tagen seit der schriftlichen Eröffnung des
+Urteils schriftlich oder mündlich zu Protokoll beim urteilenden Gericht
+3
+oder seiner Kanzlei zu erklären. ) Die Appellationserklärung ist den übrigen Parteien zur Kenntnis zu bringen, gegebenenfalls unter Hinweis auf
+das Recht der Anschlussappellation.
+2
+Die Anschlussappellation des Beschuldigten ist in der in Absatz 1 genannten Form innert 10 Tagen seit Mitteilung der Appellationserklärung des
+Oberstaatsanwalts zu erklären. Von einer Anschlussappellation ist den
+4
+übrigen Parteien Kenntnis zu geben. )
+3
+5
+Für den Oberstaatsanwalt gilt § 177. )
+6
+
+§ 177. Weiterleitung; Appellation durch Oberstaatsanwalt )
+1
+Der Gerichtsschreiber übermittelt die Akten nach Ausfertigung des Urteils dem Obergericht.
+2
+Steht das Appellationsrecht dem Oberstaatsanwalt zu und war er bei den
+erstinstanzlichen Verhandlungen nicht anwesend, hat ihm der Gerichtsschreiber die Akten zuzustellen; die Zustellung soll innert 30 Tagen seit
+Erlass des Urteils geschehen. Für den Oberstaatsanwalt beginnt in diesen
+Fällen die Appellationsfrist in dem Zeitpunkt, in dem ihm die Akten zu7
+kommen. )
+3
+Die Frist für die Anschlussappellation beginnt ebenfalls im Zeitpunkt, in
+welchem dem Oberstaatsanwalt die Akten zukommen, sofern ihm eine
+Appellationserklärung des Beschuldigten schon vorher mitgeteilt worden
+ist. Wird dem Oberstaatsanwalt die Appellationserklärung des Beschuldigten nach Erhalt der Akten mitgeteilt, beginnt die Frist für die An8
+schlussappellation im Zeitpunkt der Mitteilung. )
+4
+Hat der Oberstaatsanwalt die Anklage vor dem Amtsgerichtspräsidenten
+9
+oder vor Amtsgericht vertreten, gilt § 176 auch für ihn. )
+§ 178. Ausbleiben
+Hat der Beschuldigte appelliert und kann er an der dem Gericht zuletzt
+angegebenen Adresse nicht vorgeladen werden oder bleibt er trotz gehö1
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+8
+)
+9
+)
+2
+3
+
+§ 175 Absatz 1 Fassung vom 5. November 2003.
+§ 175 Absatz 2 Fassung vom 5. November 2003.
+§ 176 Absatz 1 Satz 1 Fassung vom 2. Dezember 1990; GS 91, 854.
+§ 176 Absatz 2 Fassung vom 5. November 2003.
+§ 176 Absatz 3 Fassung vom 5. November 2003.
+§ 177 Marginalie Fassung vom 5. November 2003.
+§ 177 Absatz 2 Fassung vom 5. November 2003.
+§ 177 Absatz 3 Fassung vom 5. November 2003.
+§ 177 Absatz 4 Fassung vom 5. November 2003.
+
+53
+
+321.1
+riger Vorladung in der Hauptverhandlung des Obergerichts aus, gilt die
+Appellation eine halbe Stunde nach dem Verhandlungstermin als verwirkt,
+ausser wenn das Obergericht den Beschuldigten auf Gesuch hin aus wichtigen Gründen vom Erscheinen dispensiert hat.
+2
+Der Verletzte wird zur Hauptverhandlung vorgeladen, wenn er appelliert
+hat; in den andern Fällen werden ihm der Verhandlungstermin mitgeteilt
+und das Erscheinen freigestellt. Hat der Verletzte appelliert und ist eine
+Vorladung nicht möglich oder erscheint zur Hauptverhandlung vor
+Obergericht trotz gehöriger Vorladung weder er selbst noch sein
+Vertreter, gilt die Appellation eine halbe Stunde nach dem
+Verhandlungstermin als verwirkt, ausser wenn das Obergericht den
+Verletzten und seinen Vertreter auf Gesuch hin vom Erscheinen dispensiert
+1
+hat. Dieser Absatz gilt für das Opfer im Sinne des Opferhilfegesetzes. )
+3
+Vorbehalten bleibt die Aufhebung der Säumnisfolgen nach § 27.
+bis 2
+
+§ 178 . )Anwesenheit des Oberstaatsanwalts
+1
+Der Oberstaatsanwalt kann in der obergerichtlichen Hauptverhandlung
+die Anklage in allen Fällen persönlich vertreten oder aber schriftliche
+Anträge stellen.
+2
+Hat der Oberstaatsanwalt appelliert und lautete das erstinstanzliche
+Urteil auf eine Freiheitsstrafe von mehr als 18 Monaten oder eine freiheitsentziehende Massnahme, oder will er mit seiner Appellation eine
+solche Strafe oder Massnahme erreichen, so hat er die Anklage vor Obergericht zu vertreten.
+3
+Das Obergericht kann den Oberstaatsanwalt in jedem Fall zur Teilnahme
+verpflichten.
+3
+
+§ 179. ) Stellung des Verletzten
+Vertritt der Oberstaatsanwalt in der obergerichtlichen Hauptverhandlung
+die Anklage, hat der Verletzte nur noch die Stellung einer Prozesspartei,
+soweit er einen privatrechtlichen Anspruch geltend macht.
+4
+
+§ 180. ) Kosten
+Hat die Appellation ganz oder teilweise Erfolg, entscheidet das Obergericht nach Ermessen, wer die Kosten des Appellationsverfahrens zu tragen
+hat; dem Staat können auch dann Kosten überbunden werden, wenn die
+Appellation des Oberstaatsanwalts Erfolg hat. In den andern Fällen trägt
+die Kosten in der Regel der Appellant, wenn der Oberstaatsanwalt appelliert hat, der Staat.
+5
+
+§ 181. ... )
+
+________________
+1
+
+)
+
+2
+
+)
+)
+)
+5
+)
+3
+4
+
+54
+
+§ 178 Absatz 2 Satz 3 eingefügt durch § 29 Vo zur Einführung des OHG vom
+17. März 1993; GS 92, 730.
+bis
+§ 178 eingefügt am 5. November 2003.
+§ 179 Fassung vom 5. November 2003.
+§ 180 Fassung vom 5. November 2003.
+§ 181 aufgehoben am 5. November 2003.
+
+321.1
+C. Kassationsbeschwerde
+1
+
+§§ 182-189. ... )
+§ 190. Zulässigkeit
+Gegen Urteile des Friedensrichters sowie des Amtsgerichtspräsidenten
+und des Jugendgerichtspräsidenten, soweit sie ausschliesslich Übertretungen beurteilten, kann beim Obergericht Kassationsbeschwerde erhoben
+2
+werden, wenn )
+a) ein wesentlicher Verfahrensgrundsatz verletzt,
+b) der Sachverhalt willkürlich festgestellt oder
+3
+c) das Recht unrichtig angewendet worden ist. )
+2
+Will ausschliesslich oder für den Fall der Abweisung der Kassationsbeschwerde der Entscheid über einen privatrechtlichen Anspruch oder über
+Kosten und Entschädigung angefochten werden, ist nur der Rekurs zulässig (§§ 198 ff.).
+1
+
+§ 191. Wirkung, Beschränkung
+Die Kassationsbeschwerde hemmt den Vollzug des angefochtenen Urteils.
+Sie kann auf selbständige Teile des Urteils beschränkt werden.
+§ 192. Legitimation
+Kassationsbeschwerde können erheben:
+a) bei Verurteilung der Beschuldigte;
+b) bei Freispruch der Verletzte
+1. wenn die Tat auf Antrag hin verfolgt wird;
+2. wenn er bei einer von Amtes wegen zu verfolgenden Übertretung
+4
+im Strafpunkt Parteirechte ausübte; )
+bis
+b )das Opfer, wenn es sich bereits vorher am Verfahren beteiligt hat und
+soweit der Entscheid seine Zivilansprüche betrifft oder sich auf deren
+5
+Beurteilung auswirken kann. )
+c) der Oberstaatsanwalt gegen freisprechende Urteile des Amtsge6
+richtspräsidenten, wenn die Tat von Amtes wegen zu verfolgen ist. )
+§ 193. Frist und Form
+Die Kassationsbeschwerde ist innert 10 Tagen seit der schriftlichen Eröffnung des Urteils schriftlich bei der Gerichtsstelle einzulegen, deren Urteil
+7
+angefochten wird. )
+2
+Die Beschwerdeschrift soll enthalten:
+a) Antrag, inwieweit das angefochtene Urteil aufzuheben ist; fehlt ein
+Antrag, wird angenommen, der Beschwerdeführer verlange die gänzliche Aufhebung des Urteils;
+1
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+2
+3
+
+§§ 182-189 aufgehoben am 5. November 2003.
+§ 190 Absatz 1 Ingress Fassung vom 5. November 2003.
+§ 190 Absatz 1 Fassung vom 2. Dezember 1990; GS 91, 854.
+Fassung nach § 29 Vo zur Einführung des OHG vom 17. März 1993; GS 92, 730.
+bis
+Litera b eingefügt am 17. März 1993.
+§ 192 litera c Fassung vom 5. November 2003.
+§ 193 Absatz 1 Fassung vom 2. Dezember 1990.
+
+55
+
+321.1
+b) Angabe des Kassationsgrundes, auf welchen sich der Beschwerdeführer
+stützt; fehlt die Angabe, so wird angenommen, er stütze sich auf einen
+1
+der in § 190 Absatz 1 litera b oder c genannten Gründe. )
+3
+Stützt sich der Beschwerdeführer auf den in § 190 Absatz 1 litera a genannten Kassationsgrund, muss in der Beschwerdeschrift angegeben wer2
+den, worin die behauptete Rechtswidrigkeit besteht. )
+§ 194. Überweisung der Akten. Kassationsbeschwerde des
+3
+Oberstaatsanwalts )
+1
+Die Gerichtsstelle, deren Urteil angefochten ist, übermittelt die Beschwerdeschrift und die Akten mit dem begründeten Urteil der Obergerichtskanzlei. Der Amtsgerichtspräsident, der Jugendgerichtspräsident
+oder der Friedensrichter hat zu behaupteten Rechtswidrigkeiten im Sinne
+des § 190 Absatz 1 litera a schriftlich Stellung zu nehmen, soweit die nöti4
+gen Angaben nicht den Urteilserwägungen zu entnehmen sind. )
+2
+Wenn der Oberstaatsanwalt Kassationsbeschwerde erheben kann, hat
+ihm der Gerichtsschreiber innert 30 Tagen seit Erlass des Urteils die Akten
+zuzustellen. Für den Oberstaatsanwalt beginnt in diesen Fällen die
+5
+Rechtsmittelfrist in dem Zeitpunkt, in dem ihm die Akten zukommen. )
+3
+Von der Einreichung einer Kassationsbeschwerde ist den übrigen Parteien
+Kenntnis zu geben.
+bis 6
+
+§ 194 . )Mündliches und schriftliches Verfahren
+1
+Eine mündliche Kassationsverhandlung findet statt, wenn der Beschwerdeführer es verlangt oder wenn es vom Obergericht angeordnet wird.
+Andernfalls ist das Verfahren schriftlich.
+2
+Ist das Kassationsverfahren schriftlich, so wird den andern Parteien Frist
+angesetzt, damit sie zur Kassationsbeschwerde schriftlich Stellung nehmen
+können. Falls erforderlich, ordnet das Obergericht einen zweiten Schriftenwechsel an.
+7
+
+§ 195. Anwesenheit der Parteien bei mündlichem Verfahren )
+1
+Findet eine mündliche Kassationsverhandlung statt, so sind zu dieser
+vorzuladen:
+a) der Beschuldigte;
+b) der Oberstaatsanwalt;
+c) der Verletzte, wenn er Beschwerdeführer ist; in den andern Fällen wird
+ihm der Verhandlungstermin mitgeteilt und das Erscheinen freige8
+stellt. )
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+8
+)
+2
+3
+
+56
+
+§ 193 Absatz 2 litera b Fassung vom 12. Juni 1994; GS 93, 117.
+§ 193 Absatz 3 Fassung vom 12. Juni 1994.
+§ 194 Marginalie Fassung vom 5. November 2003.
+§ 194 Absatz 1 Fassung vom 5. November 2003.
+§ 194 Absatz 2 Fassung vom 5. November 2003.
+bis
+§ 194 Fassung vom 5. November 2003.
+§ 195 Marginalie Fassung vom 5. November 2003.
+§ 195 Absatz 1 Fassung vom 5. November 2003.
+
+321.1
+2
+
+Der Beschwerdeführer hat zur Kassationsverhandlung zu erscheinen,
+kann sich aber vertreten lassen. Den übrigen Parteien ist ohne anderslau1
+tende Anordnung des Obergerichts das Erscheinen freigestellt. )
+3
+Ist weder eine Vorladung des Beschwerdeführers noch seines Vertreters
+möglich oder erscheint trotz gehöriger Vorladung keiner von ihnen zur
+Verhandlung, gilt die Kassationsbeschwerde eine halbe Stunde nach dem
+Verhandlungstermin als verwirkt. Vorbehalten bleibt die Aufhebung der
+Säumnisfolgen nach § 27.
+4
+Ist der Beschuldigte nicht Beschwerdeführer und erscheint trotz gehöriger Vorladung weder er selber noch sein Verteidiger zur Verhandlung,
+wird eine halbe Stunde nach dem Verhandlungstermin über das Kassationsbegehren in seiner Abwesenheit entschieden.
+§ 196. Entscheid
+1
+Das Obergericht kann Erhebungen über den Verlauf des erstinstanzlichen
+Hauptverfahrens anstellen.
+2
+Wird die Kassationsbeschwerde gutgeheissen, hebt das Obergericht das
+angefochtene Urteil auf und entscheidet in der Sache selbst. Der Abspruch
+wird verschoben, wenn Beweiserhebungen nötig sind. Ausnahmsweise
+kann das Gericht die Sache zu neuer Entscheidung an die Vorinstanz zu2
+rückweisen. )
+3
+Für die Neubeurteilung durch das Obergericht sind die §§ 121–125 sinn3
+gemäss anwendbar. )
+4
+
+§ 197. ) Kosten
+Wird die Kassationsbeschwerde gutgeheissen, trägt die Kosten des Kassationsverfahrens der Beschwerdegegner oder der Staat. Wird die Kassationsbeschwerde abgewiesen, trägt die Kosten des Kassationsverfahrens in
+der Regel der Beschwerdeführer, wenn der Oberstaatsanwalt das Rechtsmittel einlegte, der Staat.
+D. Rekurs
+§ 198. Zulässigkeit und Wirkung
+Der Rekurs an das Obergericht ist zulässig, wenn der Entscheid über
+einen privatrechtlichen Anspruch oder über Kosten und Entschädigung
+(§§ 36 und 37) angefochten werden will, der in einem Strafverfahren getroffen und nicht durch das Obergericht gefällt wurde (§§ 173 Abs. 3, 182
+Abs. 3 und 190 Abs. 2).
+2
+Der Rekurs hemmt Rechtskraft und Vollzug des Urteils im Strafpunkt
+nicht; im übrigen hemmt er die Rechtskraft und den Vollzug, soweit das
+5
+Urteil durch Rekurs angefochten ist. )
+1
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+§ 195 Absatz 2 Fassung vom 5. November 2003.
+§ 196 Absatz 2 Fassung vom 2. Dezember 1990. GS 91, 854.
+§ 196 Absatz 3 Fassung vom 2. Dezember 1990.
+§ 197 Fassung vom 5. November 2003.
+§ 198 Absatz 2 Fassung vom 2. Dezember 1990.
+
+57
+
+321.1
+§ 199. Legitimation
+1
+Gegen den Entscheid über einen privatrechtlichen Anspruch können
+Rekurs erheben: der Beschuldigte bei gänzlicher oder teilweiser Gutheissung der Zivilklage, die Zivilpartei bei gänzlicher oder teilweiser Abweisung der Zivilklage sowie das Opfer im Falle von Artikel 9 des Opferhilfe1
+gesetzes. )
+1bis
+Gegen den Entscheid über die Einziehung von Gegenständen oder Vermögenswerten nach Artikel 58 - 60 StGB können Rekurs erheben: der
+2
+Beschuldigte, der Oberstaatsanwalt und der Drittansprecher. )
+2
+Gegen den Entscheid über Kosten und Entschädigung kann eine Partei
+Rekurs erheben, deren Entschädigungsforderung ganz oder teilweise
+abgewiesen wurde oder welcher Kosten auferlegt wurden. Soweit der
+Staat Kosten zu tragen hat, besteht kein Rekursrecht.
+§ 200. Frist und Form
+Der Rekurs ist innert 10 Tagen seit der schriftlichen Eröffnung des angefochtenen Entscheids mit schriftlicher Begründung dem Obergericht ein3
+zureichen. ) Bei fehlender oder mangelhafter Begründung kann der Präsident des Obergerichts dem Rekurrenten eine kurze Frist zur Verbesserung
+setzen unter der Androhung, dass bei Nichtbefolgen auf den Rekurs nicht
+eingetreten werde.
+§ 201. Verfahren
+1
+Das Obergericht zieht die Akten bei; richtet sich der Rekurs gegen ein
+Urteil, sind die Akten nach dessen Ausfertigung einzusenden.
+2
+Richtet sich der Rekurs nicht gegen ein Urteil, stellt der Obergerichtspräsident die Rekursschrift der Behörde zur Vernehmlassung zu, die den angefochtenen Entscheid getroffen hat. Nötigenfalls gibt er andern Parteien
+Gelegenheit, zum Rekurs Stellung zu nehmen.
+3
+Richtet sich der Rekurs gegen den Entscheid über einen privatrechtlichen
+Anspruch, setzt der Obergerichtspräsident dem Rekurrenten Frist, um die
+Rekursschrift nach Kenntnis des begründeten Urteils zu ergänzen. Der
+Gegenpartei ist Gelegenheit einzuräumen, sich schriftlich zu äussern.
+§ 202. Entscheid
+1
+Das Obergericht entscheidet in der Regel in Abwesenheit der Parteien. Es
+kann eine mündliche Verhandlung durchführen, namentlich wenn sich der
+Rekurs gegen den Entscheid über einen privatrechtlichen Anspruch richtet
+4
+und der Streitwert den Betrag von 3000 ) Franken übersteigt.
+2
+Das Obergericht ist an den Entscheid im Strafpunkt gebunden; im übrigen entscheidet es frei.
+
+________________
+1
+
+)
+
+2
+
+)
+)
+)
+
+3
+4
+
+58
+
+§ 199 Absatz 1 Fassung nach § 29 Vo zur Einführung des OHG vom 17. März
+1993; GS 92, 730;
+bis
+§ 199 Absatz 1 Fassung vom 5. November 2003.
+§ 200 Satz 1 Fassung vom 2. Dezember 1990; GS 91, 854.
+Fassung nach § 119 Ziff. 33 GO vom 13. März 1977; GS 87, 195.
+
+321.1
+3
+
+Wenn sich der Rekurs gegen den Entscheid über einen privatrechtlichen
+Anspruch richtet, kann es den Kläger auf den Zivilweg verweisen.
+§ 203. Kosten
+1
+Wird ein gegen den Entscheid über einen privatrechtlichen Anspruch
+erhobener Rekurs abgewiesen, trägt der Rekurrent die Kosten des Rekursverfahrens. In den übrigen Fällen der Abweisung trägt sie in der Regel der
+Rekurrent, ausnahmsweise ganz oder teilweise der Staat.
+2
+Wird ein gegen den Entscheid über einen privatrechtlichen Anspruch
+erhobener Rekurs gutgeheissen, trägt die Gegenpartei die Kosten des
+Rekursverfahrens. In den übrigen Fällen der Gutheissung trägt sie der
+Staat.
+E. Beschwerde
+1
+
+§ 204. ) Zulässigkeit und Wirkung
+1
+Soweit nicht ein anderes Rechtsmittel gegeben ist und das Gesetz die
+Anfechtung nicht ausschliesst, kann gegen alle Anordnungen und Entscheide oder wegen Säumnis (Rechtsverweigerung oder Rechtsverzögerung) des Präsidenten der Strafkammer und der Beschwerdekammer bei
+der Beschwerdekammer des Obergerichts Beschwerde erhoben werden.
+2
+Im gleichen Sinne kann bei der Beschwerdekammer des Obergerichts
+Beschwerde erhoben werden gegen Anordnungen und Entscheide oder
+wegen Säumnis
+a) des Amtsgerichtspräsidenten und des Jugendgerichtspräsidenten;
+b) des Amtsgerichts und des Jugendgerichts;
+c) des Haftrichters in den gesetzlich vorgesehenen Fällen;
+d) des Oberstaatsanwalts, des Staatsanwalts, des Jugendanwalts, des
+Untersuchungsbeamten und des Friedensrichters.
+3
+Die Beschwerde ist nicht zulässig gegen
+a) die Ablehnung von Beweisanträgen durch den Staatsanwalt, den Jugendanwalt oder den Untersuchungsbeamten, wenn der Antrag ohne
+Rechtsnachteil vor dem erstinstanzlichen Gericht wiederholt werden
+kann;
+b) verfahrensleitende Entscheide der erstinstanzlichen Gerichte während
+der Hauptverhandlung.
+4
+Die Beschwerde hemmt den Vollzug der angefochtenen Anordnung oder
+des Entscheids nur, wenn der Präsident der Beschwerdekammer oder ein
+anderes Mitglied es anordnet.
+§ 205. Legitimation
+Es kann Beschwerde erheben, wer durch den angefochtenen Entscheid
+oder die Säumnis unmittelbar beschwert ist.
+
+________________
+1
+
+)
+
+§ 204 Fassung vom 5. November 2003.
+
+59
+
+321.1
+1
+
+§ 206. ) Frist und Form
+Die Beschwerde ist innert 10 Tagen seit der schriftlichen Eröffnung des
+angefochtenen Entscheids mit schriftlicher Begründung der Obergerichtskanzlei zuhanden der Beschwerdekammer einzureichen. Wegen Säumnis
+kann jederzeit Beschwerde erhoben werden.
+§ 207. Verfahren, Entscheid, Kosten
+Wenn die Beschwerde nicht offensichtlich unzulässig oder unbegründet
+ist, ist der Vorinstanz, und, wenn deren Interessen es erfordern, andern
+Prozessparteien Gelegenheit zur Vernehmlassung zu geben.
+2
+Das Obergericht zieht die Akten bei. Es kann den Sachverhalt durch eigene Erhebungen abklären. Es entscheidet in der Regel ohne Parteiverhandlung aufgrund der Akten. Wird die Beschwerde gutgeheissen, kann das
+Obergericht, soweit nötig, selber entscheiden oder die Sache zum Entscheid an die Vorinstanz zurückweisen.
+3
+Mutwillige Beschwerdeführer kann das Obergericht mit Busse bis 200
+Franken bestrafen.
+4
+Für den Kostenentscheid gilt § 180 sinngemäss.
+1
+
+F. Wiederaufnahmebegehren
+§ 208. Zulässigkeit
+Gegen rechtskräftige Urteile mit Ausnahme der vom Friedensrichter ausgesprochenen kann jederzeit die Wiederaufnahme des Verfahrens verlangt werden:
+a) wenn Tatsachen oder Beweismittel vorliegen, die dem Richter oder, bei
+Strafverfügungen, dem Staatsanwalt im früheren Verfahren nicht bekannt waren und die allein oder zusammen mit den früher festgestellten Tatsachen geeignet sind, Freispruch oder erheblich geringere Bestrafung des Verurteilten oder Verurteilung des Freigesprochenen zu
+2
+bewirken; )
+b) wenn durch eine Straftat auf das Ergebnis des früheren Verfahrens
+eingewirkt wurde;
+c) wenn seit Erlass des früheren Urteils ein neues Strafurteil ausgesprochen wurde, das mit dem früheren unvereinbar ist;
+d) wenn der Freigesprochene nach Erlass des Urteils ein glaubwürdiges
+Geständnis abgelegt hat;
+e) wenn ein in der Sache ergangener Entscheid einer internationalen
+3
+Behörde es erfordert. )
+bis 4
+
+§ 208 . ) Wiederaufnahme zugunsten des Geschädigten
+(Art. 60 Abs. 3 StGB)
+Der Geschädigte, dem die Verwendung zu seinen Gunsten nach Artikel 60
+Absatz 1 StGB nicht schon im Strafurteil zugesprochen werden konnte,
+kann dies auf dem Wege der Wiederaufnahme verlangen.
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+60
+
+§206 Fassung vom 5. November 2003.
+§ 208 litera a Fassung vom 5. November 2003.
+§ 208 litera e angefügt am 2. Dezember 1990; GS 91, 854.
+bis
+§ 208 eingefügt am 22. September 1996; GS 93, 1122.
+
+321.1
+§ 209. Wirkung
+1
+Das Wiederaufnahmebegehren hemmt den Vollzug des Urteils nur, wenn
+dies der Präsident der zuständigen Rechtsmittelinstanz anordnet.
+2
+Für die Revision eines in einem Strafverfahren getroffenen Entscheides
+über einen privatrechtlichen Anspruch gelten sinngemäss die §§ 311 ff.
+ZPO.
+§ 210. Legitimation
+1
+Die Wiederaufnahme können verlangen:
+a) der Verurteilte;
+b) nach seinem Tod die Angehörigen im Sinne des Artikels 110 Ziffer 2
+StGB;
+c) der Verletzte gegen freisprechende Urteile des Amtsgerichtspräsidenten, soweit er Verbrechen oder Vergehen beurteilte, des Amtsgerichts
+1
+und des Obergerichts, sofern die Tat auf Antrag zu verfolgen war. )
+bis
+c ) das Opfer, wenn es sich bereits vorher am Verfahren beteiligt hatte
+und soweit der Entscheid seine Zivilansprüche betrifft oder sich auf de2
+ren Beurteilung auswirken kann; )
+d) der Oberstaatsanwalt, wenn die Tat von Amtes wegen zu verfolgen
+3
+war. )
+e) wer an einem Gegenstand oder Vermögenswert berechtigt ist, dessen
+Einziehung verfügt wurde, wenn der Anspruch im Verfahren nicht gel4
+tend gemacht werden konnte; )
+f) der Geschädigte für Verwendungen zu seinen Gunsten nach Artikel 60
+5
+StGB, wenn die Zusprechung nicht schon im Strafurteil möglich war. )
+2
+Gegen ein Urteil, das in Abwesenheit des Beschuldigten ausgesprochen
+wurde, kann die Wiederaufnahme nur nach dessen Tod verlangt werden.
+6
+
+§ 211. ) Form des Begehrens
+Das Wiederaufnahmebegehren ist schriftlich unter genauer Angabe der
+Gründe und Beweismittel der Obergerichtskanzlei zuhanden der Wiederaufnahmeinstanz einzureichen.
+§ 212. Verfahren
+Ein Wiederaufnahmebegehren ist den übrigen Parteien zur Vernehmlassung zuzustellen.
+2
+Findet der Präsident der Wiederaufnahmeinstanz, dass für den Entscheid
+über das Begehren vorläufige Beweiserhebungen nötig sind, nimmt er sie
+selber vor oder lässt sie durch den Staatsanwalt vornehmen; er kann auch
+anordnen, dass die Erhebungen in der Gerichtsverhandlung vorgenommen
+7
+werden. )
+1
+
+________________
+1
+
+)
+
+2
+
+)
+
+3
+
+)
+)
+)
+6
+)
+7
+)
+4
+5
+
+§ 210 Absatz 1 litera c Fassung nach § 119 Ziff. 34 GO vom 13. März 1977; GS
+87, 195;
+bis
+Litera c eingefügt durch § 29 Vo zur Einführung des OHG vom 17. März 1993;
+GS 92, 730;
+§ 210 Absatz 1 litera d Fassung vom 5. November 2003.
+§ 210 Absatz 1 litera e eingefügt am 22. September 1996; GS 93, 1122.
+§ 210 Absatz 1 litera f eingefügt am 22. September 1996.
+§ 211 Fassung vom 5. November 2003.
+§ 212 Absatz 2 Fassung vom 5. November 2003.
+
+61
+
+321.1
+§ 213. Entscheid
+1
+Die Wiederaufnahmeinstanz kann ausnahmsweise beschliessen, dass über
+das Wiederaufnahmebegehren ohne mündliche Verhandlung entschieden
+wird. In den andern Fällen werden die Parteien zu einer Verhandlung
+vorgeladen, wobei der Oberstaatsanwalt stets vorzuladen, ihm das Erscheinen aber freizustellen ist, wenn die Tat von Amtes wegen zu verfolgen war. Es wird in der Regel trotz Ausbleiben des Gesuchstellers oder
+einer andern Partei die Verhandlung durchgeführt und über das Begehren
+1
+entschieden. )
+2
+Wird das Begehren gutgeheissen, hebt die Wiederaufnahmeinstanz das
+frühere Urteil auf und weist den Fall an die Behörde zurück, die den erstinstanzlichen Entscheid fällte. Sind umfangreichere neue Beweise zu
+erheben, kann die Wiederaufnahmeinstanz die Strafsache zur Ergänzung
+der Untersuchung und anschliessendem neuen Zwischenverfahren an die
+2
+Staatsanwaltschaft zurückweisen. )
+3
+Die Wiederaufnahmeinstanz kann die Strafsache auch selbst neu beurteilen, nötigenfalls nach Beweisergänzung. Für das Verfahren der Neube3
+urteilung sind die §§ 103 – 119 sinngemäss anwendbar. )
+4
+4
+... )
+5
+Ist der Beschuldigte verstorben, wird das Verfahren nach Aufhebung des
+früheren Urteils ohne weitere Beweismassnahmen eingestellt.
+§ 214. Erneuerung des Begehrens
+Ist ein Wiederaufnahmebegehren abgewiesen worden, kann es aufgrund
+der gleichen Tatsachen und Beweismittel nicht wieder angebracht werden.
+§ 215. Ausserordentliches Wiederaufnahmebegehren
+1
+Der Oberstaatsanwalt kann aus wichtigen Gründen zu Gunsten des Verurteilten die Wiederaufnahme des Verfahrens verlangen, ohne dass eine
+5
+der in § 208 genannten Voraussetzungen gegeben ist, wenn )
+a) im Verfahren prozessrechtliche Vorschriften, insbesondere solche über
+die Partei- und Verteidigungsrechte, verletzt wurden, sofern dadurch
+das Urteil wesentlich beeinflusst wurde, und
+b) die Verletzung der prozessrechtlichen Vorschriften ohne Verschulden
+des Verurteilten nicht auf dem Rechtsmittelweg gerügt wurde.
+2
+Die Rechtsmittelinstanz entscheidet über das Gesuch nach ihrem Ermessen. Im übrigen gelten sinngemäss die allgemeinen Verfahrensregeln.
+§ 216. Entschädigung
+1
+Wird der Verurteilte im neuen Verfahren freigesprochen oder erheblich
+geringer bestraft, spricht ihm das Gericht auf sein Begehren für Nachteile,
+die er durch die Verurteilung oder zu strenge Verurteilung, allenfalls
+durch den Strafvollzug, erlitten hat, in sinngemässer Anwendung der §§
+36 und 37 eine Entschädigung zu; es lässt das Urteil auf sein Verlangen auf
+Kosten des Staates im Amtsblatt, nach Ermessen in weiteren Zeitungen
+veröffentlichen.
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+62
+
+§ 213 Absatz 1 Fassung vom 5. November 2003.
+§ 213 Absatz 2 Fassung vom 5. November 2003.
+§ 213 Absatz 3 Fassung vom 5. November 2003.
+§ 213 Absatz 4 aufgehoben am 5. November 2003.
+§ 215 Absatz 1 Ingress Fassung vom 5. November 2003.
+
+321.1
+2
+
+Ist der Verurteilte gestorben, kann das Gericht den Personen, denen
+gegenüber er zur Unterstützung verpflichtet war oder die durch die Verurteilung eine besondere Unbill erlitten haben, auf ihr Begehren nach
+Ermessen eine Entschädigung zusprechen.
+§ 217. Kosten
+1
+Wird die Wiederaufnahme bewilligt, wird bei der nachfolgenden Neubeurteilung oder mit dem Einstellungsbeschluss entschieden, wer die Kosten
+zu tragen hat. Die §§ 31 ff. sind sinngemäss anwendbar.
+2
+Wird das Wiederaufnahmebegehren abgewiesen, trägt die Kosten des
+Rechtsmittelverfahrens in der Regel der Gesuchsteller, wenn der Staatsanwalt das Begehren stellte, der Staat.
+Dritter Teil
+
+Vollzug, Begnadigung, Amnestie
+Erster Abschnitt
+
+Vollzug
+1
+
+§ 218. ) Mitteilung der Urteile
+Vollziehbare Urteile eines Gerichts sowie Strafverfügungen des Staatsanwalts sind der Vollzugsbehörde im Dispositiv mitzuteilen. Der Friedensrichter hat vollziehbare Urteile innert 10 Tagen der Vollzugsbehörde mitzuteilen.
+§ 219. Sicherheitshaft
+Das Gericht, welches das Urteil erlassen hat, kann einen Verurteilten zur
+Sicherung des Vollzugs in Haft nehmen, wenn eine unbedingte Freiheitsstrafe von mehr als 6 Monaten ausgesprochen oder eine Massnahme im
+bis
+2
+Sinne der Artikel 42–45 und 100 StGB ) angeordnet wurde.
+3
+
+§ 220. ) Vollzug
+Der Vollzug von Freiheitsstrafen und sichernden Massnahmen richtet sich
+nach der Spezialgesetzgebung.
+
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+§ 218 Fassung vom 5. November 2003.
+Fassung nach § 119 Ziff. 36 GO vom 13. März 1977.
+§ 220 Fassung nach § 44 G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
+
+63
+
+321.1
+1
+
+§ 221. ) Verordnungsrecht des Regierungsrates
+Der Regierungsrat bestimmt durch besondere Verordnung:
+a) in welchen Fällen, wie und wie lange beschlagnahmte und eingezogene Gegenstände im Hinblick auf ein allfälliges Wiederaufnahmeverfahren oder sonstwie zur Sicherung eines Beweises aufzubewahren sind;
+b) durch wen und wie über Gegenstände zu verfügen ist, die nicht mehr
+aufzubewahren sind, dem Berechtigten nicht mehr zurückerstattet
+werden können und über deren Verwendung oder Vernichtung nicht
+gerichtlich entschieden wurde.
+Zweiter Abschnitt
+
+Begnadigung und Amnestie
+A. Begnadigung
+§ 222. Begnadigungsbehörde
+Gegenüber Urteilen und Strafverfügungen steht das Recht der Begnadi2
+gung zu: )
+a) dem Kantonsrat gegen Urteile, durch die eine 18 Monate übersteigende Freiheitsstrafe ausgesprochen oder eine Massnahme im Sinne der
+bis
+3
+Artikel 42 und 100 StGB angeordnet wurde; )
+b) dem Regierungsrat in allen übrigen Fällen.
+§ 223. Legitimation
+Das Begnadigungsgesuch kann vom Verurteilten, von seinem gesetzlichen Vertreter und, mit Einwilligung des Verurteilten, von seinem Verteidiger oder von seinem Ehegatten gestellt werden.
+2
+Der Richter, welcher das Strafurteil ausgesprochen hat, kann ausnahmsweise die Begnadigung von sich aus empfehlen, wenn die aufgrund des
+Gesetzes ausgesprochene Strafe den Verurteilten besonderer Verhältnisse
+4
+wegen aussergewöhnlich hart trifft. )
+1
+
+§ 224. Gesuch
+Das Begnadigungsgesuch ist schriftlich dem Regierungsrat einzureichen.
+Ein Verurteilter, der sich in einer Anstalt aufhält, kann das Gesuch mündlich an den Anstaltsleiter richten, der es schriftlich abfasst und durch den
+Verurteilten unterzeichnen lässt.
+1
+
+________________
+1
+
+)
+
+2
+
+)
+)
+)
+
+3
+4
+
+64
+
+§ 221 Fassung nach § 44 G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991.
+§ 222 Ingress Fassung vom 5. November 2003.
+§ 222 litera a Fassung vom 5. November 2003.
+§ 223 Absatz 2 Fassung vom 2. Dezember 1990; GS 91, 854.
+
+321.1
+2
+
+Das Gesuch hemmt den Vollzug nur, wenn dies der Vorsteher Bau- und
+1
+Justizdepartementes ) anordnet. Vorbehalten bleibt der Rekurs an das
+Kantonale Verwaltungsgericht.
+§ 225. Verfahren und Entscheid
+1
+Der Regierungsrat lässt in allen Fällen die nötigen Erhebungen durchführen.
+2
+In den Fällen, die er nicht selber zu entscheiden hat, überweist er das
+Gesuch mit seinem Bericht und Antrag dem Kantonsrat.
+3
+Die Begnadigung kann sich nicht auf den Entscheid über einen privatrechtlichen Anspruch beziehen, der in einem Strafurteil getroffen wurde.
+4
+Im übrigen regelt der Regierungsrat das Begnadigungsverfahren durch
+Verordnung.
+B. Amnestie
+§ 226. Zuständigkeit, Verfahren, Entscheid
+1
+Bei politischen Verbrechen und Vergehen, die gegen den Kanton gerichtet waren, kann der Kantonsrat von sich aus oder auf Antrag des Regierungsrats einzelnen oder allen Beteiligten Amnestie gewähren. Eines Gesuches bedarf es nicht.
+2
+Personen, denen Amnestie gewährt ist, werden strafrechtlich nicht verfolgt. Für bereits ausgesprochene Strafurteile hat die Amnestie die Wirkung einer Begnadigung.
+
+Übergangs- und Schlussbestimmungen
+§ 227. Abänderung bestehender Gesetze
+1
+2
+... )
+2
+Das Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches vom 14. September 1941 wird wie folgt geändert:
+bis
+a) Als § 39 wird eingefügt:
+Zum Entscheid über die probeweise Ausübung eines Berufes, Gewerbes
+oder Handelsgeschäfts (Art. 54 Abs. 2 StGB) und zum Entscheid über den
+probeweisen Aufschub des Vollzuges der Landesverweisung bei bedingter
+3
+Entlassung (Art. 55 Abs. 2 StGB) ist das Departement des Innern ) zuständig.
+4
+Marginale: Zuständigkeit des Departement des Innern )
+5
+b–e) ... )
+________________
+1
+
+)
+)
+
+2
+
+3
+
+)
+)
+)
+
+4
+5
+
+neue Departementsbezeichnung ab 1. August 2000.
+§ 227 Absatz 1 aufgehoben durch § 119 Ziff. 38 GO vom 13. März 1977;
+GS 87, 195.
+neue Departementsbezeichnung ab 1. August 2000.
+neue Departementsbezeichnung ab 1. August 2000.
+§ 227 Absatz 2 litera b-e aufgehoben durch § 119 Ziff. 38 GO vom 13. März
+1977.
+
+65
+
+321.1
+f) Die §§ 56 Absatz 5 und 57–82 sind aufgehoben.
+§ 228. Aufhebung des bisherigen Rechts
+1
+Mit dem Inkrafttreten dieses Gesetzes sind alle damit in Widerspruch
+stehenden früheren Erlasse aufgehoben.
+2
+Insbesondere sind aufgehoben:
+a) die Strafprozessordnung vom 25. Oktober 1885 mit den späteren Abänderungen;
+b) die Rechtsverordnung des Obergerichts vom 18. Dezember 1961 über
+die Anpassung der Zivil- und Strafprozessordnung an das Gesetz über
+die Gerichtsorganisation, soweit sie noch in Kraft ist;
+c) die §§ 9–26 und 29–30 der Verordnung über die Jugendrechtspflege
+vom 27. Januar 1942 (§§ 27, 28 und 31 bereits aufgehoben durch Verordnung des Regierungsrates vom 14. Oktober 1958).
+1
+
+§ 229. ) Übergangsrecht bei hängigen Ermittlungsverfahren und
+Voruntersuchungen
+1
+Ist bei Inkrafttreten dieses Gesetzes ein Ermittlungsverfahren nach alt §§
+83 und 84 hängig, so erlässt der Staatsanwalt eine Nichteintretensverfügung nach neu § 80 oder eine Eröffnungsverfügung nach neu § 86 und
+führt die Untersuchung nach neuem Recht weiter.
+2
+War bei Inkrafttreten dieses Gesetzes bereits vom Untersuchungsrichter
+eine Voruntersuchung nach alt § 86 eröffnet, wird die Strafuntersuchung
+vom Staatsanwalt nach neuem Recht weitergeführt.
+3
+Nach altem Recht angeordnete Zwangsmassnahmen gelten weiter, befristete bis zum Ablauf der nach bisherigem Recht dafür vorgesehenen gesetzlichen oder richterlichen Fristen. Allfällige Verlängerungen richten sich
+nach neuem Recht.
+4
+Die Absätze 1 - 3 gelten sinngemäss für Fälle, die bei Inkrafttreten des
+neuen Rechts beim Jugendanwalt hängig waren.
+5
+Fälle, die bei Inkrafttreten des neuen Gesetzes in Anwendung von alt §
+100 dem Staatsanwalt überwiesen waren, werden vom Oberstaatsanwalt
+in Anwendung von neu § 97 eingestellt oder aber nach neu §§ 101-103
+beim zuständigen Amtsgericht zur Anklage gebracht. Der Oberstaatsanwalt kann diese Fälle zur Anklageerhebung, zum Erlass einer Strafverfügung oder zur Einstellung einem Staatsanwalt überweisen.
+bis 2
+
+§ 229 . )Übergangsrecht bei hängigen Gerichtsverfahren
+1
+Strafprozesse, die bei Inkrafttreten dieses Gesetzes erstinstanzlich beim
+Amtsgerichtspräsidenten oder beim Amtsgericht hängig sind, werden in
+bis
+der ersten Instanz nach altem Recht weitergeführt. Im Falle von alt § 97
+geht der Amtsgerichtspräsident nach neu § 12 Absatz 2 GO vor. Das Gleiche gilt sinngemäss für die bei den Jugendgerichtspräsidenten und den
+Jugendgerichten anhängigen Fälle.
+2
+Strafprozesse, die bei Inkrafttreten dieses Gesetzes erstinstanzlich beim
+Obergericht oder beim Kriminalgericht hängig sind, werden dem zuständigen Amtsgericht zur Beurteilung überwiesen, wenn die Hauptverhandlung noch nicht stattgefunden hat.
+________________
+1
+
+)
+)
+
+2
+
+66
+
+§ 229 Fassung vom 5. November 2003.
+bis
+§ 229 eingefügt am 5. November 2003.
+
+321.1
+3
+
+Wird nach Inkrafttreten dieses Gesetzes erstinstanzlich ein Entscheid
+getroffen, richten sich Rechtsmittel und Rechtsmittelverfahren nach dem
+neuen Recht, auch wenn der Prozess bei Inkrafttreten dieses Gesetzes
+schon hängig war. Wurde vor Inkrafttreten dieses Gesetzes ein Entscheid
+getroffen, richten sich Rechtsmittel und Rechtsmittelverfahren stets nach
+altem Recht.
+4
+Für die Wiederaufnahme (§§ 208-217) gilt das neue Recht, auch wenn das
+angefochtene Urteil vor dem Inkrafttreten dieses Gesetzes rechtskräftig
+wurde. Hätten die mit dem neuen Recht aufgehobenen Instanzen Kriminalgericht, Jugendgerichtskammer oder Kassationsgericht nach Inkrafttreten dieses Gesetzes einen neuen Entscheid zu fällen, so bestimmt das
+Obergericht die Kammer, die diesen zu fällen hat.
+5
+Verfahren, die bei Inkrafttreten dieses Gesetzes bei der Anklagekammer
+oder beim Kassationsgericht hängig sind, werden der Beschwerdekammer
+überwiesen, Verfahren, die bei der Jugendgerichtskammer hängig sind,
+der Strafkammer des Obergerichts.
+6
+Nicht geregelte Fragen des Übergangsrechts werden vom Obergericht
+entschieden.
+§ 230. Weisungen des Obergerichts
+Das Obergericht ist ermächtigt, die zur Anwendung dieses Gesetzes erforderlichen Weisungen zu erlassen.
+§ 231. Inkrafttreten
+Dieses Gesetz tritt nach Annahme durch das Volk in dem vom Regierungs1
+rat zu bestimmenden Zeitpunkt in Kraft. )
+
+________________
+1
+
+)
+
+Inkrafttreten der Änderungen vom:
+- 5. Dezember 1976 am 1. Juli 1977,
+- 13. März 1977 am 1. Juli 1978,
+bis
+- 26. September 1982 am 1. Oktober 1982; § 5 am 1. Januar 1983,
+- 2. Dezember 1990 am 1. April 1991; §§ 134 und 136 am 1. August 1991;
+- 12. Juni 1994 am 1. August 1994;
+- 22. September 1996 am 11. Oktober 1996;
+- 2. November 1999 am 15. März 2000;
+- 10. Mai 2000 am 1. Januar 2001;
+- 21. Februar 2001 am 1. Januar 2003;
+- 5. November 2003 am 1. August 2005.
+
+67
