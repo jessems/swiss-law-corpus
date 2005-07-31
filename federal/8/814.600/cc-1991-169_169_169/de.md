@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/169_169_169"
 title: "Technische Verordnung vom 10. Dezember 1990 über Abfälle (TVA)"
 short: "TVA"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20040701-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ Technische Verordnung
 814.600
 
 (TVA)
-vom 10. Dezember 1990 (Stand am 29. Juni 2004)
+vom 10. Dezember 1990 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29, 30b, 30c, 30d, 30h Absatz 1, 39 Absatz 1, 45 und 46
 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 19831 (USG),2
-und die Artikel 9 Absatz 2 Buchstabe c, 16 Buchstabe c und 47 Absatz 1 des
-Gewässerschutzgesetzes vom 24. Januar 19913,4
+und die Artikel 9 Absatz 2 Buchstabe c, 16 Buchstabe c und 47 Absatz 1
+des Gewässerschutzgesetzes vom 24. Januar 19913,4
 verordnet:
 
 1. Kapitel: Zweck und Begriffe
@@ -50,9 +50,9 @@ Art. 3
 
 Begriffe
 
-1 Siedlungsabfälle sind die aus Haushalten stammenden Abfälle sowie andere Ab-
+1 Siedlungsabfälle sind die aus Haushalten stammenden Abfälle sowie andere Abfäl-
 
-fälle vergleichbarer Zusammensetzung.
+le vergleichbarer Zusammensetzung.
 2 Sonderabfälle sind die in der Verordnung vom 12. November 19865 über den Ver-
 
 kehr mit Sonderabfällen (VVS) aufgeführten Abfälle.
@@ -77,14 +77,12 @@ SR 814.610
 
 Schutz des ökologischen Gleichgewichts
 
-3 Als Behandeln von Abfällen gilt deren Verwerten, Unschädlichmachen oder Be-
+3 Als Behandeln von Abfällen gilt deren Verwerten, Unschädlichmachen oder Besei-
 
-seitigen. Dem Behandeln gleichgestellt ist das Zwischenlagern; nicht als Behandeln
+tigen. Dem Behandeln gleichgestellt ist das Zwischenlagern; nicht als Behandeln
 gelten das Sammeln und Transportieren.
 4 Abfallanlagen sind Anlagen, in denen Abfälle behandelt werden.
-5 Deponien sind Abfallanlagen, in denen Abfälle endgültig und kontrolliert abge-
-
-lagert werden.
+5 Deponien sind Abfallanlagen, in denen Abfälle endgültig und kontrolliert abgelagert werden.
 6 Zwischenlager sind Abfallanlagen, in denen Abfälle abgelagert werden, die später
 
 auf andere Weise behandelt werden müssen.
@@ -172,7 +170,8 @@ Art. 10
 
 Vermischungsverbot
 
-Inhaber von Abfällen dürfen diese nicht mit andern Abfällen oder mit Zuschlagstoffen vermischen, wenn dies in erster Linie dazu dient, den Schadstoffgehalt der Abfälle durch Verdünnen herabzusetzen, um Vorschriften über die Abgabe, die Verwertung oder die Ablagerung einzuhalten.
+Inhaber von Abfällen dürfen diese nicht mit andern Abfällen oder mit Zuschlagstoffen vermischen, wenn dies in erster Linie dazu dient, den Schadstoffgehalt der
+Abfälle durch Verdünnen herabzusetzen, um Vorschriften über die Abgabe, die Verwertung oder die Ablagerung einzuhalten.
 Art. 1111
 
 Verbrennungspflicht
@@ -187,16 +186,16 @@ können, in geeigneten Anlagen verbrannt werden. Zulässig ist auch eine umweltv
 10
 11
 
-Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996 (AS 1996
-905).
-Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996 (AS 1996
-905).
-Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996 (AS 1996
-905).
-Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996 (AS 1996
-905).
-Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996 (AS 1996
-905).
+Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
+Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
+Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
+Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
+Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
 
 3
 
@@ -209,9 +208,9 @@ Art. 12
 
 Verwertungspflicht
 
-1 Die Behörde kann von Inhabern von Industrie-, Gewerbe- oder Dienstleistungsbe-
+1 Die Behörde kann von Inhabern von Industrie-, Gewerbe- oder Dienstleistungs-
 
-trieben verlangen, dass sie:
+betrieben verlangen, dass sie:
 a.
 
 abklären, ob für ihre Abfälle Möglichkeiten zur Verwertung bestehen oder
@@ -224,9 +223,10 @@ die Behörde über die Ergebnisse der Abklärungen orientieren.
 2 Sie kann die Pflichten nach Absatz 1 den Inhabern von Abfallanlagen auferlegen,
 
 die zahlreiche kleine Mengen gleicher Abfälle annehmen.
-3 Sie kann von Inhabern von Abfällen verlangen, dass sie für die Verwertung be-
+3 Sie
 
-stimmter Abfälle sorgen, wenn:
+kann von Inhabern von Abfällen verlangen, dass sie für die Verwertung
+bestimmter Abfälle sorgen, wenn:
 a.
 
 die Verwertung technisch möglich und wirtschaftlich tragbar ist;
@@ -397,15 +397,16 @@ Prioritäten, Massnahmen und Fristen für die Verwirklichung der Abfallplanung.1
 
 a.
 
-Abfälle sollen soweit wie möglich verwertet werden, wenn dadurch die Umwelt weniger belastet wird als durch die Beseitigung und Neuproduktion.
+Abfälle sollen soweit wie möglich verwertet werden, wenn dadurch die
+Umwelt weniger belastet wird als durch die Beseitigung und Neuproduktion.
 
 b.
 
 Nicht verwertete Abfälle sollen soweit wie möglich so behandelt werden,
 dass sie auf Inert- oder Reststoffdeponien abgelagert werden dürfen.
 
-c.13 Siedlungsabfälle, Klärschlamm, brennbare Anteile von Bauabfällen und andere brennbare Abfälle, die nicht verwertet werden, sollen verbrannt werden
-(Art. 11).
+c.13 Siedlungsabfälle, Klärschlamm, brennbare Anteile von Bauabfällen und
+andere brennbare Abfälle, die nicht verwertet werden, sollen verbrannt werden (Art. 11).
 d.
 
 Unverschmutztes Aushub- und Abraummaterial soll für Rekultivierungen
@@ -413,7 +414,8 @@ verwertet werden.
 
 e.
 
-Der Transport der Abfälle soll mit der Bahn erfolgen, wenn dies wirtschaftlich tragbar ist und die Umwelt dadurch weniger belastet wird als durch andere Transportmittel.
+Der Transport der Abfälle soll mit der Bahn erfolgen, wenn dies wirtschaftlich tragbar ist und die Umwelt dadurch weniger belastet wird als durch
+andere Transportmittel.
 
 4 Die Kantone unterbreiten die Abfallplanung dem Departement.
 
@@ -442,8 +444,8 @@ delt werden.
 
 Fassung gemäss Art. 43 Abs. 2 Ziff. 2 der V vom 23. Juni 2004 über die Entsorgung von
 tierischen Nebenprodukten (SR 916.441.22).
-Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996 (AS 1996
-905).
+Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
 
 Technische Verordnung über Abfälle
 
@@ -455,16 +457,18 @@ Art. 19
 
 Beurteilungsgrundlagen
 
-1 Wer um die Bewilligung für eine Abfallanlage nachsucht, muss der Behörde An-
+1 Wer
 
-gaben machen über:
+um die Bewilligung für eine Abfallanlage nachsucht, muss der Behörde
+Angaben machen über:
 a.
 
 Menge und stoffliche Zusammensetzung der behandelten Abfälle;
 
 b.
 
-voraussichtliche Schwankungen der stofflichen Zusammensetzung der behandelten Abfälle;
+voraussichtliche Schwankungen der stofflichen Zusammensetzung der
+behandelten Abfälle;
 
 c.
 
@@ -544,9 +548,10 @@ c.
 
 Reaktordeponien.
 
-2 Der Deponietyp ergibt sich aus den zur Ablagerung vorgesehenen Abfällen (An-
+2 Der
 
-hang 1).
+Deponietyp ergibt sich aus den zur Ablagerung vorgesehenen Abfällen
+(Anhang 1).
 Art. 23
 
 Deponieverzeichnis
@@ -760,12 +765,20 @@ die vorgeschriebenen Anlagen (Anhang 2).
 2 Nach dem Abschluss von Deponien sorgt die Behörde dafür, dass die vorgeschrie-
 
 benen Anlagen und das Grundwasser, das Abwasser und die Deponiegase so lange
-kontrolliert werden, bis schädliche oder lästige Einwirkungen auf die Umwelt unwahrscheinlich erscheinen, mindestens aber während:
+kontrolliert werden, bis schädliche oder lästige Einwirkungen auf die Umwelt
+unwahrscheinlich erscheinen, mindestens aber während:
 
 19
 20
 
 10
+
+Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
+Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
+
+Technische Verordnung über Abfälle
 
 a.
 
@@ -775,22 +788,15 @@ b.
 
 10 Jahren bei Reststoffdeponien;
 
-Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996 (AS 1996
-905).
-Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996 (AS 1996
-905).
-
-Technische Verordnung über Abfälle
-
 c.
-
-814.600
 
 15 Jahren bei Reaktordeponien.
 
-3 Nach dem Abschluss von Deponien sorgt die Behörde überdies dafür, dass die Bo-
+814.600
 
-denfruchtbarkeit der rekultivierbaren Deckschicht überwacht wird.
+3 Nach dem Abschluss von Deponien sorgt die Behörde überdies dafür, dass die
+
+Bodenfruchtbarkeit der rekultivierbaren Deckschicht überwacht wird.
 Art. 29
 
 Vorgehen bei Mängeln
@@ -825,21 +831,14 @@ b.
 
 Reaktordeponien: 500 000 m3.
 
-2 Die Kantone können die Errichtung von Inertstoff- und Reaktordeponien mit ge-
+2 Die
 
-ringeren Volumen bewilligen, wenn dies aufgrund der geografischen Gegebenheiten
-sinnvoll ist.
+Kantone können die Errichtung von Inertstoff- und Reaktordeponien mit
+geringeren Volumen bewilligen, wenn dies aufgrund der geografischen Gegebenheiten sinnvoll ist.
+
 3 Sie können die Errichtung von Reststoffdeponien mit geringeren Volumen bewilli-
 
 gen, wenn darauf nur ein bestimmter Abfall abgelagert wird.
-Art. 32
-
-Zulassung von Abfällen
-
-1 Auf Deponien dürfen nur Abfälle abgelagert werden, welche die Anforderungen
-
-nach Anhang 1 erfüllen. Vorbehalten sind Beschränkungen in der Errichtungs- oder
-Betriebsbewilligung.
 
 21
 22
@@ -851,9 +850,16 @@ SR 916.441.22
 11
 
 814.600
+Art. 32
 
 Schutz des ökologischen Gleichgewichts
 
+Zulassung von Abfällen
+
+1 Auf Deponien dürfen nur Abfälle abgelagert werden, welche die Anforderungen
+
+nach Anhang 1 erfüllen. Vorbehalten sind Beschränkungen in der Errichtungs- oder
+Betriebsbewilligung.
 2 Folgende Abfälle dürfen auf Deponien nicht abgelagert werden:
 
 a.
@@ -889,14 +895,16 @@ Nachweis der Zulassung
 1 Der Inhaber von Abfällen muss bei der Abgabe nachweisen, dass seine Abfälle auf
 
 der vorgesehenen Deponie zugelassen sind. Bei Inert- und Reststoffen sowie bei
-Sonderabfällen ist der Nachweis auf die entsprechenden Untersuchungen nach Anhang 1 abzustützen.
-2 Gibt ein Inhaber Reststoffe oder Sonderabfälle ab, muss er diese voranmelden, da-
+Sonderabfällen ist der Nachweis auf die entsprechenden Untersuchungen nach
+Anhang 1 abzustützen.
+2 Gibt ein Inhaber Reststoffe oder Sonderabfälle ab, muss er diese voranmelden,
 
-bei den Nachweis nach Absatz 1 erbringen und Abfallproben zur Verfügung stellen.
-3 Ein Inhaber, der regelmässig gleiche Abfälle abgibt, kann mit dem Inhaber der De-
+dabei den Nachweis nach Absatz 1 erbringen und Abfallproben zur Verfügung
+stellen.
+3 Ein Inhaber, der regelmässig gleiche Abfälle abgibt, kann mit dem Inhaber der
 
-ponie vereinbaren, wie häufig er den Nachweis, die Untersuchungen, die Voranmeldung und die Abfallproben nach den Absätzen 1 und 2 vorlegt. Vorbehalten bleiben
-die besonderen Anforderungen in der Betriebsbewilligung.
+Deponie vereinbaren, wie häufig er den Nachweis, die Untersuchungen, die Voranmeldung und die Abfallproben nach den Absätzen 1 und 2 vorlegt. Vorbehalten
+bleiben die besonderen Anforderungen in der Betriebsbewilligung.
 Art. 34
 
 Betrieb
@@ -926,6 +934,16 @@ d.
 ein Verzeichnis über das Gewicht der verschiedenen abgelagerten Abfälle
 führen und der Behörde mindestens einmal jährlich eine Kopie zustellen;
 
+Fassung gemäss Art. 43 Abs. 2 Ziff. 2 der V vom 23. Juni 2004 über die Entsorgung von
+tierischen Nebenprodukten (SR 916.441.22).
+SR 916.441.22
+Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
+
+Technische Verordnung über Abfälle
+
+814.600
+
 e.
 
 dafür sorgen, dass ausserhalb der Öffnungszeiten keine Abfälle abgelagert
@@ -939,16 +957,6 @@ g.
 
 das Auffüllen und den Ausbau der Deponie dokumentieren und die Unterlagen aufbewahren;
 
-Fassung gemäss Art. 43 Abs. 2 Ziff. 2 der V vom 23. Juni 2004 über die Entsorgung von
-tierischen Nebenprodukten (SR 916.441.22).
-SR 916.441.22
-Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996 (AS 1996
-905).
-
-Technische Verordnung über Abfälle
-
-814.600
-
 h.
 
 die vorgeschriebenen Anlagen, insbesondere diejenigen zur Entwässerung
@@ -961,7 +969,8 @@ Entnahmestellen untersuchen lassen und der Behörde die Resultate mitteilen;
 
 k.
 
-mindestens zweimal jährlich das eingeleitete Abwasser auf seine Übereinstimmung mit den Einleitungsbedingungen untersuchen lassen und der Behörde die Resultate mitteilen;
+mindestens zweimal jährlich das eingeleitete Abwasser auf seine Übereinstimmung mit den Einleitungsbedingungen untersuchen lassen und der
+Behörde die Resultate mitteilen;
 
 l.
 
@@ -998,6 +1007,12 @@ ein Stoffaustausch mit anderen Abfällen ausgeschlossen ist.
 
 gelten zusätzlich die Anforderungen nach Artikel 35.
 
+13
+
+814.600
+
+Schutz des ökologischen Gleichgewichts
+
 4. Kapitel: Zwischenlager
 Art. 37
 1 Der Inhaber eines Zwischenlagers muss dafür sorgen, dass keine schädlichen oder
@@ -1011,15 +1026,10 @@ b.
 
 die Abfälle jederzeit zugänglich sind, kontrolliert und einer anderen Behandlung zugeführt werden können;
 
-13
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
-
 c.
 
-die Abfälle regelmässig, spätestens aber nach zehn Jahren, einer andern Behandlung zugeführt werden;
+die Abfälle regelmässig, spätestens aber nach zehn Jahren, einer andern
+Behandlung zugeführt werden;
 
 d.
 
@@ -1039,9 +1049,9 @@ Art. 38
 Errichtung und Betrieb von Verbrennungsanlagen
 für Siedlungsabfälle
 
-1 Der Inhaber einer Verbrennungsanlage für Siedlungsabfälle muss die Anlage so er-
+1 Der Inhaber einer Verbrennungsanlage für Siedlungsabfälle muss die Anlage so
 
-richten und betreiben, dass:
+errichten und betreiben, dass:
 a.
 
 die bei der Verbrennung anfallende Wärme genutzt wird;
@@ -1058,6 +1068,8 @@ der Inhaber nachweist, dass die in Kesselstaub, Filterstaub und Rauchgasreinigun
 
 2 Er muss überdies:
 
+14
+
 a.
 
 über das nötige qualifizierte Personal verfügen;
@@ -1070,6 +1082,10 @@ c.
 
 ein Verzeichnis über das Gewicht der verschiedenen angenommenen, verbrannten und anders behandelten Abfälle sowie der Schlacke, des Kesselstaubs, des Filterstaubs und der Rauchgasreinigungsrückstände führen; er
 muss der Behörde mindestens einmal jährlich eine Kopie zustellen;
+
+Technische Verordnung über Abfälle
+
+814.600
 
 d.
 
@@ -1085,12 +1101,6 @@ Art. 39
 Abgabe von Schlacke zur Verwertung
 
 Der Inhaber einer Verbrennungsanlage für Siedlungsabfälle darf Schlacke zur Verwertung (Art. 13) nur abgeben, wenn diese:
-14
-
-Technische Verordnung über Abfälle
-
-814.600
-
 a.
 
 die Anforderungen von Artikel 38 Absatz 1 Buchstaben b und c erfüllt;
@@ -1113,12 +1123,8 @@ für Siedlungsabfälle
 1 Sonderabfälle dürfen in Verbrennungsanlagen für Siedlungsabfälle nur verbrannt
 
 werden, wenn sie:
-a.
-
-weniger als 50 ppm der im Anhang 3.1 der Verordnung vom 9. Juni 198626
-über umweltgefährdende Stoffe (StoV) genannten halogenierten organischen
-Verbindungen enthalten;
-
+a.26 weniger als 50 ppm der in Anhang 1.1 der Chemikalien-RisikoreduktionsVerordnung vom 18. Mai 200527 (ChemRRV) genannten halogenierten
+organischen Verbindungen enthalten;
 b.
 
 weniger als 1 Gewichtsprozent an organisch gebundenen Halogenen enthalten, wobei halogenierte organische Polymere nicht berücksichtigt werden;
@@ -1128,10 +1134,10 @@ c.
 die Rauchgasreinigung sowie die Aufbereitung von Kesselstaub, Filterstaub
 und Rauchgasreinigungsrückständen nicht wesentlich erschweren.
 
-2 Flüssige
+2 Flüssige Sonderabfälle, die nicht mittels spezieller technischer Einrichtungen (z. B.
 
-Sonderabfälle, die nicht mittels spezieller technischer Einrichtungen
-(z. B. Düsen) getrennt von den übrigen Abfällen in den Verbrennungsraum eingebracht werden, dürfen nur verbrannt werden, wenn:
+Düsen) getrennt von den übrigen Abfällen in den Verbrennungsraum eingebracht
+werden, dürfen nur verbrannt werden, wenn:
 a.
 
 ihr Flammpunkt über 55 °C liegt;
@@ -1142,16 +1148,28 @@ ihr Gewichtsanteil höchstens 5 Gewichtsprozent der gesamthaft pro Tag verbrannt
 
 3 Für die Annahme von Sonderabfällen gilt Artikel 41 Absatz 3.
 
+26
+
+27
+
+Fassung gemäss Ziff. II 11 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+SR 814.81
+
+15
+
+814.600
+
+Schutz des ökologischen Gleichgewichts
+
 Art. 41
 
 Errichtung und Betrieb von Verbrennungsanlagen für Sonderabfälle
 
-1 Der Inhaber einer Verbrennungsanlage für Sonderabfälle muss seine Anlage so er-
+1 Der Inhaber einer Verbrennungsanlage für Sonderabfälle muss seine Anlage so
 
-richten und betreiben, dass:
-
-26
-
+errichten und betreiben, dass:
 a.
 
 die Schlacke höchstens 2 Gewichtsprozent unverbrannte Anteile, gemessen
@@ -1173,16 +1191,11 @@ d.
 beim Beschicken der Anlage keine Abgase austreten und keine Rückbrände
 entstehen;
 
-SR 814.013
-
-15
-
-814.600
 e.
 
-Schutz des ökologischen Gleichgewichts
-
-Notsysteme gewährleisten, dass alle Abfälle, die sich bei Eintritt einer Betriebsstörung im Verbrennungsraum befinden, verbrannt und die Abgase gereinigt werden.
+Notsysteme gewährleisten, dass alle Abfälle, die sich bei Eintritt einer
+Betriebsstörung im Verbrennungsraum befinden, verbrannt und die Abgase
+gereinigt werden.
 
 2 Er muss überdies:
 
@@ -1198,7 +1211,9 @@ zustellen;
 
 c.
 
-sicherstellen, dass der Verbrennungsraum erst dann mit Sonderabfällen beschickt wird, wenn die für die korrekte Behandlung erforderlichen Betriebsbedingungen erreicht sind;
+sicherstellen, dass der Verbrennungsraum erst dann mit Sonderabfällen
+beschickt wird, wenn die für die korrekte Behandlung erforderlichen
+Betriebsbedingungen erreicht sind;
 
 d.
 
@@ -1230,6 +1245,12 @@ Art. 42
 1 Die Behörde kontrolliert mindestens zweimal jährlich die Abfallverbrennungsanla-
 
 gen und deren Betrieb.
+16
+
+Technische Verordnung über Abfälle
+
+814.600
+
 2 Stellt sie Mängel fest, fordert sie den Inhaber auf, diese innert angemessener Frist
 
 zu beheben.
@@ -1239,12 +1260,6 @@ auf dessen Kosten beheben. In dringenden Fällen ordnet sie die nötigen Massnah
 4 Ist die umweltgerechte Behandlung der Abfälle nicht mehr gewährleistet, verfügt
 
 sie die Einstellung der Abfallverbrennung.
-
-16
-
-Technische Verordnung über Abfälle
-
-814.600
 
 6. Kapitel: Kompostierungsanlagen
 Art. 43
@@ -1263,7 +1278,8 @@ Sie sind einzuzäunen, und die Zugänge müssen abschliessbar sein.
 
 c.
 
-Die baulichen Einrichtungen müssen gewährleisten, dass das Abwasser gesammelt, abgeleitet, nötigenfalls behandelt sowie in eine Abwasserreinigungsanlage oder einen Vorfluter eingeleitet werden kann.
+Die baulichen Einrichtungen müssen gewährleisten, dass das Abwasser
+gesammelt, abgeleitet, nötigenfalls behandelt sowie in eine Abwasserreinigungsanlage oder einen Vorfluter eingeleitet werden kann.
 
 Art. 44
 
@@ -1284,7 +1300,8 @@ c.
 mindestens einmal jährlich den Gehalt des Kompostes an Schwermetallen
 und an Nährstoffen feststellen lassen.
 
-2 Darf der Kompost nach Anhang 4.5 StoV27 nicht abgegeben werden, muss der Inhaber die Behörde informieren.
+2 Darf der Kompost nach Anhang 2.6 der ChemRRV28 nicht abgegeben werden, so
+muss der Inhaber die Behörde informieren.29
 3 Bei Vorliegen besonderer Umstände verlangt die Behörde häufigere Untersuchun-
 
 gen nach Absatz 1 Buchstabe c.
@@ -1292,20 +1309,18 @@ Art. 45
 
 Überwachung
 
-1 Die Behörde kontrolliert regelmässig die Kompostierungsanlagen und deren Be-
+1 Die
 
-trieb.
-2 Stellt sie Mängel fest, fordert sie den Inhaber auf, diese innert angemessener Frist
+Behörde kontrolliert regelmässig die Kompostierungsanlagen und deren
+Betrieb.
 
-zu beheben.
-3 Werden erhebliche Mängel nicht innert spätestens zweier Jahre behoben, so verfügt
+28
+29
 
-die Behörde die Schliessung der Anlage. In dringenden Fällen verfügt sie die
-Schliessung sofort.
-
-27
-
-SR 814.013
+SR 814.81
+Fassung gemäss Ziff. II 11 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
 17
 
@@ -1313,20 +1328,29 @@ SR 814.013
 
 Schutz des ökologischen Gleichgewichts
 
+2 Stellt sie Mängel fest, fordert sie den Inhaber auf, diese innert angemessener Frist
+
+zu beheben.
+3 Werden erhebliche Mängel nicht innert spätestens zweier Jahre behoben, so ver-
+
+fügt die Behörde die Schliessung der Anlage. In dringenden Fällen verfügt sie die
+Schliessung sofort.
+
 7. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
-Art. 4628
+Art. 4630
 1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
 
 Bund überträgt.
-2 Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinba-
+2 Wenden
 
-rungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes und
+Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes und
 der Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten bleiben vorbehalten.
 
 2. Abschnitt: Änderung bisherigen Rechts
 Art. 47
-1. Die VVS29 wird wie folgt geändert:
+1. Die Verordnung vom 12. November 198631 über den Verkehr mit Sonderabfällen
+(VVS) wird wie folgt geändert:
 Ersatz eines Ausdrucks
 In den Artikeln 1 Absätze 1 und 3 sowie 30 Absatz 1 wird «Anhang 3» durch ...2)
 ersetzt.
@@ -1336,12 +1360,8 @@ Art. 2 Abs. 1 Bst. a und g
 ...
 Art. 6 Abs. 2 Bst. c
 ...
-Art. 23
-...
-Art. 30 Abs. 4 und 5
-...
-28
-29
+30
+31
 
 18
 
@@ -1353,6 +1373,10 @@ Technische Verordnung über Abfälle
 
 814.600
 
+Art. 23
+...
+Art. 30 Abs. 4 und 5
+...
 Anhang 1 Ziff. 45 Abs. 3
 ...
 Anhang 2
@@ -1374,15 +1398,6 @@ Aufgehoben
 Anhang 3 Ziff. 21 Kategorie 13, Code 3210, 3212 und 3250
 ...
 Anhang 3 wird zu Anhang 2
-2. Die StoV30 wird wie folgt geändert:
-Anhang 4.3 Ziff. 3 Abs. 2 Bst. c
-Betrifft nur den französischen Text.
-Anhang 4.10 Ziff. 32 Abs. 2 und 3
-...
-
-30
-
-SR 814.013 Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 19
 
@@ -1390,8 +1405,12 @@ SR 814.013 Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Schutz des ökologischen Gleichgewichts
 
-3. Die Verordnung vom 19. Oktober 198831 über die Umweltverträglichkeitsprüfung
-(UVPV) wird wie folgt geändert:
+2. Die Stoffverordnung vom 9. Juni 198632 wird wie folgt geändert:
+Anhang 4.3 Ziff. 3 Abs. 2 Bst. c
+Betrifft nur den französischen Text.
+Anhang 4.10 Ziff. 32 Abs. 2 und 3
+...
+3. Die Verordnung vom 19. Oktober 198833 über die Umweltverträglichkeitsprüfung (UVPV) wird wie folgt geändert:
 Anhang Nr. 40.4, 40.5 und 40.6
 ...
 
@@ -1420,12 +1439,31 @@ Meldungen
 
 Inhaber von Abfallanlagen müssen die nach dieser Verordnung vorgeschriebenen
 Meldungen an die Behörden erstmals für das Jahr 1991 machen.
+
+32
+
+33
+
+20
+
+[AS 1986 1254, 1988 911, 1989 270 2420, 1991 1981, 1992 1749, 1994 678,
+1995 1491 Art. 440 Ziff. 2 4425 Anhang 1 Ziff. II 14 5505, 1997 697, 1998 2009 2863
+Anhang 5 Ziff. 3, 1999 39 1362 2045 Anhang 2 Ziff. 3, 2000 703 Ziff. II 9 1949 Art. 22
+Abs. 2, 2001 522 Anhang Ziff. 2 1758 3294 Ziff. II 6, 2003 940 1345 5421 Ziff. II 2,
+2004 3209 4037 Ziff. I 7. AS 2005 2695 Ziff. I 1]
+SR 814.011. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+Technische Verordnung über Abfälle
+
 Art. 51
+
+814.600
 
 Neue Deponien
 
 Sobald eine Abfallplanung besteht, spätestens aber ab 1. Februar 1996, dürfen die
-Kantone die Errichtung neuer Deponien nur noch bewilligen, wenn diese in der Abfallplanung ausgewiesen sind.
+Kantone die Errichtung neuer Deponien nur noch bewilligen, wenn diese in der
+Abfallplanung ausgewiesen sind.
 Art. 52
 
 Weiterbetrieb bestehender Deponien
@@ -1434,11 +1472,6 @@ Weiterbetrieb bestehender Deponien
 
 der Behörde bis am 1. Februar 1994 ein Gesuch nach Artikel 26 um die Erteilung
 einer Betriebsbewilligung einreichen. Dieses muss zusätzlich enthalten:
-
-31
-
-20
-
 a.
 
 den Bedarfsnachweis;
@@ -1447,12 +1480,6 @@ b.
 
 Untersuchungen über die hydrogeologischen und geologischen Verhältnisse
 am Standort;
-
-SR 814.011. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Technische Verordnung über Abfälle
-
-814.600
 
 c.
 
@@ -1512,17 +1539,20 @@ für den bestehenden Deponieteil die Anforderungen nach Anhang 2 Ziffer
 2 Sind lediglich die Anforderungen nach Absatz 1 Buchstaben a–e erfüllt, kann sie
 
 die Betriebsbewilligung erteilen und setzt dem Inhaber für die Erfüllung der Anforderungen nach Absatz 1 Buchstabe f eine Frist von längstens drei Jahren.
-Art. 53a32
+21
+
+814.600
+Art. 53a34
+
+Schutz des ökologischen Gleichgewichts
 
 Ablagerung von Siedlungsabfällen, Klärschlamm und anderen
 brennbaren Abfällen
 
 1 Die Behörde kann dem Inhaber einer Reaktordeponie die Ablagerung von Sied-
 
-lungsabfällen, Klärschlamm, brennbaren Bauabfällen oder anderen brennbaren Abfällen noch bis am 31. Dezember 1999 bewilligen, wenn:
-
-32
-
+lungsabfällen, Klärschlamm, brennbaren Bauabfällen oder anderen brennbaren
+Abfällen noch bis am 31. Dezember 1999 bewilligen, wenn:
 a.
 
 die am 1. April 1996 geltende Betriebsbewilligung die Ablagerung dieser
@@ -1531,15 +1561,6 @@ Abfälle zulässt; und
 b.
 
 die kantonale Abfallplanung die Ablagerung solcher Abfälle auf Reaktordeponien vorsieht.
-
-Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996 (AS 1996
-905).
-
-21
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
 
 2 Sie kann die Ablagerung von Rückständen aus der biologischen Behandlung von
 
@@ -1550,11 +1571,13 @@ die Voraussetzungen nach Absatz 1 erfüllt sind;
 
 b.
 
-die Siedlungsabfälle in einer am 1. April 1996 bestehenden Abfallanlage getrennt werden;
+die Siedlungsabfälle in einer am 1. April 1996 bestehenden Abfallanlage
+getrennt werden;
 
 c.
 
-mindestens 50 Gewichtsprozent der Siedlungsabfälle einer Verbrennung zugeführt werden; und
+mindestens 50 Gewichtsprozent der Siedlungsabfälle einer Verbrennung
+zugeführt werden; und
 
 d.
 
@@ -1586,32 +1609,37 @@ Art. 56
 Bestehende Verbrennungsanlagen für Sonderabfälle
 
 Der Inhaber einer bei Inkrafttreten dieser Verordnung bestehenden Verbrennungsanlage für Sonderabfälle muss diese, soweit dafür wesentliche technische Änderungen
-erforderlich sind, bis spätestens am 1. Februar 1994 an die Anforderungen nach Artikel 41 anpassen.
-Art. 57
-
-Bestehende Kompostierungsanlagen
-
-1 Der
-
-Inhaber einer bei Inkrafttreten dieser Verordnung bestehenden Kompostierungsanlage muss diese bis spätestens am 1. Februar 1993 an die Anforderungen
-nach Artikel 43 Buchstaben b und c anpassen.
-
-2 Er darf eine Kompostierungsanlage, die sich in der Grundwasserschutzzone S 333
-befindet, noch bis am 1. Februar 1996 betreiben.
-
-33
+erforderlich sind, bis spätestens am 1. Februar 1994 an die Anforderungen nach
+Artikel 41 anpassen.
+34
 
 22
 
-AS 1991 628
+Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
 
 Technische Verordnung über Abfälle
 
+Art. 57
+
 814.600
+
+Bestehende Kompostierungsanlagen
+
+1 Der Inhaber einer bei Inkrafttreten dieser Verordnung bestehenden Kompostie-
+
+rungsanlage muss diese bis spätestens am 1. Februar 1993 an die Anforderungen
+nach Artikel 43 Buchstaben b und c anpassen.
+2 Er darf eine Kompostierungsanlage, die sich in der Grundwasserschutzzone S 335
+befindet, noch bis am 1. Februar 1996 betreiben.
 
 4. Abschnitt: Inkrafttreten
 Art. 58
 Diese Verordnung tritt am 1. Februar 1991 in Kraft.
+
+35
+
+AS 1991 628
 
 23
 
@@ -1619,7 +1647,7 @@ Diese Verordnung tritt am 1. Februar 1991 in Kraft.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 134
+Anhang 136
 (Art. 32)
 
 Auf Deponien zugelassene Abfälle
@@ -1643,7 +1671,7 @@ Inertstoffe
 Abfälle gelten als Inertstoffe, wenn mit chemischen Analysen nachgewiesen wird,
 dass:
 
-34
+36
 
 24
 
@@ -1687,15 +1715,15 @@ nicht überschritten werden. Dazu sind zwei Tests durchzuführen. Für Test 1
 ist als Elutionsmittel kontinuierlich mit Kohlendioxid gesättigtes Wasser, für
 Test 2 destilliertes Wasser zu verwenden. Die Einhaltung einzelner Grenzwerte muss nicht geprüft werden, wenn aufgrund der Zusammensetzung und
 Herkunft der Abfälle nachgewiesen ist, dass diese nicht überschritten werden
-können. Das Bundesamt erlässt Richtlinien über die Durchführung der Eluattests.
 
-Bereinigt gemäss Ziff. II der V vom 14. Febr. 1996, in Kraft seit 1. April 1996 (AS 1996
-905).
+Bereinigt gemäss Ziff. II der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
 
 814.600
 
 Technische Verordnung über Abfälle
 
+können. Das Bundesamt erlässt Richtlinien über die Durchführung der Eluattests.
 Test 1
 Stoff
 
@@ -1766,9 +1794,17 @@ pH-Wert
 
 Bauabfälle
 
-1 Auf Inertstoffdeponien dürfen Bauabfälle abgelagert werden, wenn folgende An-
+1 Auf
 
-forderungen erfüllt sind:
+Inertstoffdeponien dürfen Bauabfälle abgelagert werden, wenn folgende
+Anforderungen erfüllt sind:
+
+25
+
+814.600
+
+Schutz des ökologischen Gleichgewichts
+
 a.
 
 Die Abfälle dürfen nicht mit Sonderabfällen vermischt sein.
@@ -1778,12 +1814,7 @@ b.
 Sie müssen zu mindestens 95 Gewichtsprozent aus Steinen oder gesteinsähnlichen Bestandteilen wie Beton, Ziegel, Asbestzement, Glas, Mauerabbruch,
 Strassenaufbruch bestehen.
 
-25
-
-814.600
 c.
-
-Schutz des ökologischen Gleichgewichts
 
 Metalle, Kunststoffe, Papier, Holz und Textilien müssen vorgängig soweit
 entfernt werden, als dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.
@@ -1800,9 +1831,12 @@ Reststoffdeponien
 
 lagert werden. Als Reststoffe gelten Abfälle, für welche die Anforderungen nach den
 Absätzen 2–6 erfüllt sind.
-2 Die chemische Zusammensetzung von mindestens 95 Gewichtsprozent des Abfalls,
+2 Die
 
-bezogen auf das Trockengewicht, muss, nötigenfalls gestützt auf chemische Untersuchungen, bekannt sein.
+chemische Zusammensetzung von mindestens 95 Gewichtsprozent des
+Abfalls, bezogen auf das Trockengewicht, muss, nötigenfalls gestützt auf chemische
+Untersuchungen, bekannt sein.
+
 3 Mit chemischen Analysen ist nachzuweisen, dass:
 
 a.
@@ -1811,9 +1845,8 @@ die Abfälle, bezogen auf 1 kg Trockensubstanz, nicht mehr als 50 g organischen 
 
 b.
 
-sich beim Extrahieren einer zerkleinerten Abfallprobe (maximale
-Korngrösse 5 mm) mit der zehnfachen Gewichtsmenge an destilliertem
-Wasser nicht mehr als 50 g Abfallanteile pro kg Trockensubstanz auflösen;
+sich beim Extrahieren einer zerkleinerten Abfallprobe (maximale Korngrösse 5 mm) mit der zehnfachen Gewichtsmenge an destilliertem Wasser
+nicht mehr als 50 g Abfallanteile pro kg Trockensubstanz auflösen;
 
 c.
 
@@ -1893,17 +1926,30 @@ Chlorverbindungen
 chlorierte Lösungsmittel
 pH-Wert
 
-5,0 mg N/l
-0,1 mg CN/l
-0,1 mg/l
-10,0 mg/l
-1,0 mg/l
-1,0 mg/l
-0,1 mg/l
-10,0 mg P/l
-50,0 mg C/l
-10,0 mg 02/l
-5,0 mg/l
+5,0
+0,1
+0,1
+10,0
+1,0
+1,0
+0,1
+10,0
+50,0
+10,0
+5,0
+
+mg N/l
+mg CN/l
+mg/l
+mg/l
+mg/l
+mg/l
+mg/l
+mg P/l
+mg C/l
+mg 02/l
+mg/l
+
 0,05 mg C1/l
 0,1 mg C1/l
 6–12
@@ -1912,7 +1958,8 @@ pH-Wert
 
 a.
 
-die Eluate nach Absatz 4 in einem bakteriellen Toxizitätstest (z.B. Atmungstest, Belebtschlammtest) nicht toxisch wirken, oder
+die Eluate nach Absatz 4 in einem bakteriellen Toxizitätstest (z. B.
+Atmungstest, Belebtschlammtest) nicht toxisch wirken, oder
 
 b.
 
@@ -1921,22 +1968,25 @@ die Zusammensetzung und Herkunft des Abfalls eine toxische Wirkung ausschliesst.
 6 Die Behörde kann die Grenzwerte nach Absatz 3 Buchstaben a und b für gleich-
 
 artige Abfälle eines Inhabers herabsetzen, wenn:
-a.
 
-der Inhaber mehr als 500 t gleichartige Abfälle pro Jahr abgibt;
 27
 
 814.600
-b.
 
 Schutz des ökologischen Gleichgewichts
+
+a.
+
+der Inhaber mehr als 500 t gleichartige Abfälle pro Jahr abgibt;
+
+b.
 
 dies für den Inhaber technisch und betrieblich möglich und wirtschaftlich
 tragbar ist.
 
-7 Die Behörde kann dem Inhaber einer Reststoffdeponie gestatten, nach Ziffer 3 Ab-
+7 Die Behörde kann dem Inhaber einer Reststoffdeponie gestatten, nach Ziffer 3
 
-satz 1 auf Reaktordeponien zugelassene Abfälle abzulagern, wenn:
+Absatz 1 auf Reaktordeponien zugelassene Abfälle abzulagern, wenn:
 a.
 
 er sie in getrennten Abteilen so ablagert, dass ein Stoffaustausch mit anderen
@@ -1974,11 +2024,10 @@ Sonderabfälle sind.
 
 2 Die Behörde kann dem Inhaber einer Reaktordeponie gestatten, Reststoffe nach
 
-Ziffer 2 abzulagern, wenn er sie in abgetrennten Abteilen so ablagert, dass ein
-Stoffaustausch mit anderen Abfällen ausgeschlossen ist.
-3 Die Behörde kann dem Inhaber einer Reaktordeponie ausnahmsweise gestatten, ei-
+Ziffer 2 abzulagern, wenn er sie in abgetrennten Abteilen so ablagert, dass ein Stoffaustausch mit anderen Abfällen ausgeschlossen ist.
+3 Die Behörde kann dem Inhaber einer Reaktordeponie ausnahmsweise gestatten,
 
-nen bestimmten Sonderabfall in einer begrenzten Menge abzulagern, wenn:
+einen bestimmten Sonderabfall in einer begrenzten Menge abzulagern, wenn:
 
 28
 
@@ -2038,13 +2087,13 @@ c.
 
 Gebiet, das Lockergesteins- und Spaltengrundwasser aufweist und im Einzugsgebiet von Quellen liegt, an deren Nutzung für die Trinkwassergewinnung ein öffentliches Interesse besteht.
 
-5 Es
+5 Es ist nachzuweisen, dass die Eigenschaften des Untergrundes es als unwahr-
 
-ist nachzuweisen, dass die Eigenschaften des Untergrundes es als unwahrscheinlich erscheinen lassen, dass Abwasser versickern kann. Dieser Nachweis ist in
-der Regel erbracht, wenn natürliche, weitgehend homogene Schichten vorliegen, deren Mächtigkeit mindestens 7 m und deren Durchlässigkeitsbeiwert k höchstens
+scheinlich erscheinen lassen, dass Abwasser versickern kann. Dieser Nachweis ist in
+der Regel erbracht, wenn natürliche, weitgehend homogene Schichten vorliegen,
+deren Mächtigkeit mindestens 7 m und deren Durchlässigkeitsbeiwert k höchstens
 1 × 10-7 m/s beträgt. Weisen die natürlichen Schichten eine Mächtigkeit von weniger
 als 7 m auf, so können nach den Regeln des Erdbaus geschüttete Schichten zusätzlich mitberücksichtigt werden.
-
 6 Die Nachweise nach den Absätzen 3–5 sind mit geologischen und hydrogeologi-
 
 schen Untersuchungen zu erbringen. Für Inertstoffdeponien muss von diesen Nachweisen lediglich derjenige nach Absatz 4 oder 5 erbracht werden.
@@ -2083,7 +2132,8 @@ so ist jede Etappe einzeln abzudichten. Dies gilt auch für Reststoffabteile auf
 3 Die Abdichtung muss langfristig verhindern, dass Abwasser versickern kann; die
 
 Untergrundbeschaffenheit, die Neigung von Deponiebasis und -flanken sowie die
-Beschaffenheit der Entwässerungsschicht sind zu berücksichtigen. In der Regel genügt eine der folgenden Abdichtungen:
+Beschaffenheit der Entwässerungsschicht sind zu berücksichtigen. In der Regel
+genügt eine der folgenden Abdichtungen:
 a.
 
 Mineralische Abdichtung: Sie muss eine Mindestdicke von 80 cm und einen
@@ -2111,20 +2161,19 @@ dass diese den Abdichtungen nach den Buchstaben a–c mindestens gleichwertig si
 
 decken geprüft und dokumentiert werden.
 
-23
-
-Entwässerung
-
-1 Deponien müssen so errichtet werden, dass das Abwasser in freiem Gefälle ab-
-
-fliessen kann und weder über der Abdichtung noch hinter Abschlussdämmen gestaut
-
 30
 
 Technische Verordnung über Abfälle
 
+23
+
 814.600
 
+Entwässerung
+
+1 Deponien müssen so errichtet werden, dass das Abwasser in freiem Gefälle abflies-
+
+sen kann und weder über der Abdichtung noch hinter Abschlussdämmen gestaut
 werden kann. Zu diesem Zweck muss insbesondere die Deponiebasis ein entsprechendes Gefälle aufweisen.
 2 Deponien, für die eine Abdichtung erforderlich ist, müssen über Anlagen zur Ent-
 
@@ -2151,16 +2200,19 @@ Abs. 2).
 4 Entwässerungsleitungen sind so anzulegen, dass sie nach Abschluss der Setzungen
 
 ein Gefälle von mindestens 2 Prozent aufweisen.
-5 Bei Hauptleitungen und anderen wesentlichen Anlagenteilen müssen jederzeit Zu-
+5 Bei
 
-standskontrollen und Unterhaltsarbeiten ausgeführt werden können.
+Hauptleitungen und anderen wesentlichen Anlagenteilen müssen jederzeit
+Zustandskontrollen und Unterhaltsarbeiten ausgeführt werden können.
+
 6 Das in den Entwässerungsanlagen gesammelte und abgeleitete Abwasser muss,
 
 nötigenfalls nach entsprechender Behandlung, in einen Vorfluter oder eine Abwasserreinigungsanlage eingeleitet werden. Das innerhalb des Deponiekörpers gesammelte Abwasser muss getrennt von anderem gesammeltem Abwasser eingeleitet
 werden. Die Anlagen müssen sicherstellen, dass bei sämtlichen Einleitungen Probenahmen und Mengenmessungen möglich sind.
-7 Wird Abwasser in einen Vorfluter eingeleitet, ist durch bauliche Massnahmen si-
+7 Wird Abwasser in einen Vorfluter eingeleitet, ist durch bauliche Massnahmen
 
-cherzustellen, dass das Abwasser nötigenfalls jederzeit behandelt oder in eine Abwasserreinigungsanlage eingeleitet werden kann.
+sicherzustellen, dass das Abwasser nötigenfalls jederzeit behandelt oder in eine
+Abwasserreinigungsanlage eingeleitet werden kann.
 8 Bachläufe im Bereich der Deponie sind zu fassen und, spätestens nach Abschluss
 
 der Deponie, an der Erdoberfläche um diese herumzuleiten.
@@ -2172,18 +2224,17 @@ von Grundwasserproben zu schaffen, und zwar an mindestens drei Stellen im Unters
 
 Entgasung
 
-1 Reaktordeponien müssen über Anlagen verfügen, mit denen die Gase aus allen Be-
+1 Reaktordeponien müssen über Anlagen verfügen, mit denen die Gase aus allen
 
-reichen der Deponie so erfasst, abgeleitet, verwertet oder sonstwie behandelt werden
-können, dass die Emissionsgrenzwerte eingehalten werden. Wird die Deponie etappenweise errichtet, sind Entgasungsanlagen einzurichten, die einzeln reguliert und
-kontrolliert werden können.
-
-31
+Bereichen der Deponie so erfasst, abgeleitet, verwertet oder sonstwie behandelt wer31
 
 814.600
 
 Schutz des ökologischen Gleichgewichts
 
+den können, dass die Emissionsgrenzwerte eingehalten werden. Wird die Deponie
+etappenweise errichtet, sind Entgasungsanlagen einzurichten, die einzeln reguliert
+und kontrolliert werden können.
 2 Reststoffdeponien sowie Reststoffabteile auf Reaktordeponien (Anhang 1 Ziff. 3
 
 Abs. 2) müssen über Anlagen wie Sammelleitungen oder Siphons an Entwässerungsleitungen verfügen, welche gewährleisten, dass die Abluft nötigenfalls erfasst
@@ -2201,7 +2252,9 @@ allfälligen Etappen abzudecken. Die Oberfläche muss für die Entwässerung ein
 derschlagswasser in die Deponie einsickern kann, so ist die Oberfläche abzudichten,
 sobald sich der Deponieinhalt gesetzt hat. Die Oberflächenabdichtung ist zudem mit
 einer geeigneten Entwässerungsschicht zu überdecken.
-3 Sobald sich der Deponieinhalt gesetzt hat, ist die Oberfläche überdies mit einer rekultivierbaren Deckschicht zu versehen. Diese soll sicherstellen, dass die vorgesehene Nutzung die Oberflächenabdichtung auch langfristig nicht beschädigen kann.
+3 Sobald sich der Deponieinhalt gesetzt hat, ist die Oberfläche überdies mit einer
+
+rekultivierbaren Deckschicht zu versehen. Diese soll sicherstellen, dass die vorgesehene Nutzung die Oberflächenabdichtung auch langfristig nicht beschädigen kann.
 4 Die Oberfläche von abgeschlossenen Deponien ist naturnah zu gestalten und, wenn
 
 sie nicht landwirtschaftlich genutzt wird, standortgerecht zu bepflanzen.
