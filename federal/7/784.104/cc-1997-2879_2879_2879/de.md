@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Verordnung vom 6. Oktober 1997 über die Adressierungselemente im Fernmeldebereich (AEFV)"
 short: "AEFV"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20050201-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ im Fernmeldebereich
 784.104
 
 (AEFV)
-vom 6. Oktober 1997 (Stand am 1. Februar 2005)
+vom 6. Oktober 1997 (Stand am 26. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 Absatz 2, 62 und 64 Absatz 2 des Fernmeldegesetzes
@@ -33,20 +33,20 @@ im Anhang erklärt.
 2. Abschnitt: Verwaltung und Zuteilung der Adressierungselemente
 Art. 2
 
-Numerierungspläne und Vorschriften über die Verwaltung
+Nummerierungspläne und Vorschriften über die Verwaltung
 der Kommunikationsparameter
 
-1 Das Bundesamt für Kommunikation (Bundesamt) erstellt die Numerierungspläne
+1 Das Bundesamt für Kommunikation (Bundesamt) erstellt die Nummerierungspläne
 
 und erlässt die Vorschriften über die Verwaltung der Kommunikationsparameter.
 Dabei berücksichtigt es die Interessen der Dienstbenutzerinnen und -anbieterinnen.
 2 Das Bundesamt kann zur Sicherstellung von genügend Adressierungselementen
 
-oder aufgrund internationaler Normen und Empfehlungen die Numerierungspläne
+oder aufgrund internationaler Normen und Empfehlungen die Nummerierungspläne
 und die Vorschriften über die Verwaltung der Kommunikationsparameter ändern. Es
 berücksichtigt dabei die Auswirkungen, welche die Änderung für die Inhaberinnen
 der Adressierungselemente zur Folge haben wird. Es unterbreitet die Änderung der
-nationalen Numerierungspläne der Eidgenössischen Kommunikationskommission
+nationalen Nummerierungspläne der Eidgenössischen Kommunikationskommission
 (Kommission) zur Genehmigung.
 
 AS 1997 2879
@@ -65,26 +65,27 @@ Fernmeldeverkehr
 3 Es
 
 benachrichtigt die Inhaberinnen der Adressierungselemente mindestens
-24 Monate vor einer wichtigen Änderung der Numerierungspläne und mindestens
+24 Monate vor einer wichtigen Änderung der Nummerierungspläne und mindestens
 sechs Monate vor einer wichtigen Änderung der Vorschriften über die Verwaltung
 der Kommunikationsparameter. In dringenden Fällen oder für weniger wichtige
 Änderungen sind kürzere Fristen zulässig.
 
-4 Vor der Festlegung oder vor wichtigen Änderungen der Numerierungspläne kon-
+4 Vor der Festlegung oder vor wichtigen Änderungen der Nummerierungspläne kon-
 
 sultiert das Bundesamt die interessierten Kreise.
 5 Das Bundesamt erlässt die technischen und administrativen Vorschriften für die
 
-Umsetzung von Änderungen der Numerierungspläne.3
+Umsetzung von Änderungen der Nummerierungspläne.3
 6 Inhaberinnen von Nummernblöcken müssen ihre Kundinnen und Kunden, denen
 
 sie eine oder mehrere Nummern zugeteilt haben, vor wichtigen Änderungen der
-Numerierungspläne in geeigneter Weise informieren. Sie beginnen mit dieser Informationstätigkeit mindestens sechs Monate vorher.4
+Nummerierungspläne in geeigneter Weise informieren. Sie beginnen mit dieser
+Informationstätigkeit mindestens sechs Monate vorher.4
 Art. 3
 
 Öffentlichkeit
 
-Die Numerierungspläne und die Vorschriften über die Verwaltung der Kommunikationsparameter sind der Öffentlichkeit zugänglich zu machen.
+Die Nummerierungspläne und die Vorschriften über die Verwaltung der Kommunikationsparameter sind der Öffentlichkeit zugänglich zu machen.
 Art. 4
 
 Zuteilung
@@ -209,7 +210,7 @@ Bundesamt kann die Zuteilung von Adressierungselementen widerrufen,
 wenn:
 a.
 
-eine Änderung der Numerierungspläne oder der Vorschriften über die Verwaltung der Kommunikationsparameter dies erfordert;
+eine Änderung der Nummerierungspläne oder der Vorschriften über die Verwaltung der Kommunikationsparameter dies erfordert;
 
 b.10 die Inhaberin der Adressierungselemente das anwendbare Recht, insbesondere die Bestimmungen dieser Verordnung, die Vorschriften des Bundesamtes oder die Bestimmungen der Zuteilungsverfügung, missachtet;
 c.11 die Inhaberin alle oder einen Teil der ihr zugeteilten Adressierungselemente
@@ -230,13 +231,11 @@ Art. 12
 
 Wirkung des Widerrufs
 
-1 Der
+1 Der Widerruf von Nummerierungselementen tritt 18 Monate, der Widerruf von
 
-Widerruf von Numerierungselementen tritt 18 Monate, der Widerruf von
 Kommunikationsparametern drei Monate nach der Eröffnung der Widerrufsverfügung in Kraft. Sind durch den Widerruf keine Benutzerinnen und Benutzer betroffen
 oder erfolgt dieser nach Artikel 11 Absatz 1 Buchstaben b–e oder Artikel 24g, so
 können diese Fristen verkürzt oder es kann auf deren Ansetzung verzichtet werden.12
-
 2 Mit dem Widerruf der Adressierungselemente werden auch die untergeordneten
 
 Adressierungselemente widerrufen.
@@ -365,9 +364,10 @@ von Adressierungselementen nach eigenem Ermessen fest, sofern auf dem betreffend
 2 Die Preise für einzelne Dienste können der Genehmigungspflicht durch das Bun-
 
 desamt unterstellt werden, insbesondere wenn für ein Diensteangebot kein Wettbewerb vorhanden ist.
-3 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
+3 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommuni-
 
-tion (Departement) kann Preisobergrenzen festlegen, insbesondere wenn das Preisniveau auf einem bestimmten Markt auf Missbräuche schliessen lässt.
+kation (Departement) kann Preisobergrenzen festlegen, insbesondere wenn das
+Preisniveau auf einem bestimmten Markt auf Missbräuche schliessen lässt.
 Art. 13i
 
 Aufsicht
@@ -475,12 +475,10 @@ Art. 13m
 
 Technische und administrative Vorschriften
 
-1 Das Bundesamt kann den Beauftragten vorschreiben, Vorschläge für Numerie-
+1 Das Bundesamt kann den Beauftragten vorschreiben, Vorschläge für Nummerie-
 
 rungspläne oder für Vorschriften über die Verwaltung der Kommunikationsparameter zu machen oder bei deren Ausarbeitung mitzuwirken.
-2 Es legt die Numerierungspläne fest und erlässt die von den Beauftragten vorge-
-
-schlagenen Vorschriften über die Verwaltung der Kommunikationsparameter. Es
+2 Es legt die Nummerierungspläne fest und erlässt die von den Beauftragten vorgeschlagenen Vorschriften über die Verwaltung der Kommunikationsparameter. Es
 veröffentlicht sie.
 
 2. Abschnitt: Der Domain «.ch» untergeordnete Domain-Namen
@@ -712,23 +710,17 @@ Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 11
 
 784.104
+d.
 
 Fernmeldeverkehr
 
-d.
-
 wenn es sich bei der Inhaberin um eine juristische Person, eine Kollektivoder eine Kommanditgesellschaft handelt, die Namen der mit ihrer Vertretung betrauten natürlichen Personen;
 
-e.
-
-E-Mail-Adresse des Inhabers oder der Inhaberin;
-
-f.
-
-Name, E-Mail-Adresse und Postadresse der technisch verantwortlichen Person, mit Angabe des Strassennamens oder einer Postfachnummer, des Ortes,
-der Postleitzahl, des Bundesstaates oder der Provinz (des Kantons für die
-Schweiz) und des Landes;
-
+e.22 die massgebende Sprache für den Zuteilungsvertrag zwischen der Registerbetreiberin und dem Inhaber;
+f.23 Name und Postadresse der technisch verantwortlichen Person, mit Angabe
+des Strassennamens oder einer Postfachnummer, des Ortes, der Postleitzahl,
+des Bundesstaates oder der Provinz (des Kantons für die Schweiz) und des
+Landes;
 g.
 
 die Daten der Zuteilung des betreffenden Domain-Namens und der letzten
@@ -749,8 +741,8 @@ und dem Stand der Technik entspricht.
 Art. 15
 Aufgehoben
 
-3. Abschnitt: Kurznummern für SMS- und MMS-Dienste22
-Art. 15a 23
+3. Abschnitt:24 Kurznummern für SMS- und MMS-Dienste
+Art. 15a
 
 Geltungsbereich
 
@@ -761,26 +753,27 @@ für SMS- und MMS-Dienste).
 2 Das
 
 Bundesamt kann Ausführungsbestimmungen zu untergeordneten Adressierungselementen erlassen, insbesondere über die im Zusammenhang mit den Kurznummern für SMS- und MMS-Dienste verwendeten Schlüsselwörter.
-Art. 15b 24
+Art. 15b
 
 Format
 
 Die Kurznummern für SMS- und MMS-Dienste bestehen aus drei bis fünf Ziffern,
 wobei die erste Ziffer eine solche von 1 bis 9 sein muss.
-
 22
 23
 24
 
 12
 
-Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
-Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
+Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 691).
+Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 691).
 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 
 Adressierungselemente im Fernmeldebereich
 
-Art. 15c 25
+Art. 15c
 
 784.104
 
@@ -794,7 +787,7 @@ die Einhaltung ihrer Pflichten bietet, eine Bewilligung.
 3 Das Bundesamt publiziert die Liste der Anbieterinnen, denen eine Bewilligung
 
 erteilt wurde.
-Art. 15d 26
+Art. 15d 25
 
 Pflichten
 
@@ -826,7 +819,7 @@ ermöglichen ihren Teilnehmerinnen und Teilnehmern unentgeltlich, den
 Zugang zu den von ihnen zugeteilten Kurznummern für alle kostenpflichtigen SMSund MMS-Dienste oder nur für die SMS- und MMS-Dienste zur Unterhaltung von
 Erwachsenen zu sperren. Diese Möglichkeit muss auch die Sperrung des Empfangs
 der entsprechenden SMS- und MMS-Dienste umfassen.
-Art. 15e 27
+Art. 15e 26
 
 Zuteilung
 
@@ -844,16 +837,14 @@ allen Anbieterinnen die gleiche Nummer zugeteilt werden kann.
 
 25
 26
-27
 
-Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 In Kraft seit 1. Okt. 2005.
 In Kraft seit 1. Okt. 2005.
 
 13
 
 784.104
-Art. 15f 28
+Art. 15f 27
 
 Fernmeldeverkehr
 
@@ -888,7 +879,7 @@ die Übertragung von mehreren Informationseinheiten beinhalten können
 2 Diese Daten müssen durch Abrufverfahren zugänglich sein.
 
 2. Kapitel:
-Adressierungselemente des Numerierungsplans E.16429
+Adressierungselemente des Nummerierungsplans E.16428
 1. Abschnitt: Kennzahlen
 Art. 16
 
@@ -917,11 +908,11 @@ c.
 
 die Sicherstellung des internen Netzbetriebs durch die Dienstanbieterin;
 
-d.30 Verbindungssteuerungsadressen (routing numbers).
+d.29 Verbindungssteuerungsadressen (routing numbers).
 
+27
 28
 29
-30
 
 14
 
@@ -945,30 +936,29 @@ Verwendung von Kennzahlen ohne formelle Zuteilung
 
 1 Das Bundesamt bestimmt die Kennzahlen, welche die Anbieterinnen von Fernmel-
 
-dediensten ohne formelle Zuteilung verwenden können oder müssen.31
+dediensten ohne formelle Zuteilung verwenden können oder müssen.30
 2 Die Anbieterinnen von Fernmeldediensten müssen dem Bundesamt jährlich dieje-
 
 nigen Dienste melden, die sie unter Benutzung von Kennzahlen ohne formelle
 Zuteilung anbieten.
 
-2. Abschnitt: Zuteilung von Rufnummern in Blöcken32
+2. Abschnitt: Zuteilung von Rufnummern in Blöcken31
 Art. 19
 
 Nummernblöcke
 
 1 Rufnummern für Teilnehmerinnen werden in Blöcken von 10 000 einzelnen auf-
 
-einanderfolgenden Nummern zugeteilt.
-2 Rufnummern für Dienstidentifikation werden in Blöcken von 1000 einzelnen auf-
+einander folgenden Nummern zugeteilt.
+2 ...32
 
-einanderfolgenden Nummern zugeteilt.
 Art. 20
 
 Primärzuteilung
 
-1 Das Bundesamt teilt jeder Anbieterin, die in der Schweiz mittels Adressierungse-
+1 Das Bundesamt teilt jeder Anbieterin, die in der Schweiz mittels Adressierungs-
 
-lementen des Numerierungsplans E.164 Fernmeldedienste anbieten will, einen
+elementen des Nummerierungsplans E.164 Fernmeldedienste anbieten will, einen
 Nummernblock zu.
 2 Es
 
@@ -990,26 +980,27 @@ Art. 21
 Inhalt des Gesuchs
 
 Im Gesuch sind anzugeben:
+a.
 
+30
 31
 32
 
-a.
-
 die Art des Fernmeldedienstes, den die Gesuchstellerin anbieten will;
-
-b.
-
-der Name, unter dem der Dienst angeboten werden wird und die Beschreibung des Angebots;
 
 Fassung gemäss Ziff. I der V vom 31. Okt. 2001 (AS 2001 2726).
 Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
+Aufgehoben durch Ziff. I der V vom 22. Juni 2005, mit Wirkung seit 1. Aug. 2005
+(AS 2005 3385).
 
 15
 
 784.104
+b.
 
 Fernmeldeverkehr
+
+der Name, unter dem der Dienst angeboten werden wird und die Beschreibung des Angebots;
 
 c.
 
@@ -1047,9 +1038,10 @@ d.
 
 Anzahl Nummern, die frei sind.
 
-1bis Das Bundesamt kann weitere Informationen zu den in Absatz 1 erwähnten An-
+1bis Das
 
-gaben verlangen.33
+Bundesamt kann weitere Informationen zu den in Absatz 1 erwähnten
+Angaben verlangen.33
 2 Diese Informationen müssen auf den 20. November jedes Jahres oder auf den letz-
 
 ten Arbeitstag vor diesem Datum hin ermittelt werden.
@@ -1057,9 +1049,11 @@ Art. 23
 
 Untergeordnete Zuteilungen
 
-1 Jede Inhaberin eines Nummernblocks kann Nummern daraus ihrerseits weiter zu-
+1 Jede
 
-teilen.
+Inhaberin eines Nummernblocks kann Nummern daraus ihrerseits weiter
+zuteilen.
+
 2 Sie muss dafür sorgen, dass die Empfängerinnen der Nummern:
 
 a.
@@ -1099,11 +1093,11 @@ Art. 24
 Widerruf
 
 Das Bundesamt kann die Zuteilung von Nummernblöcken widerrufen, wenn über
-einen Zeitraum von zwei aufeinanderfolgenden Kalenderjahren weniger als 5 Prozent der zugeteilten Nummern von der Kundschaft der Fernmeldedienstanbieterin
+einen Zeitraum von zwei aufeinander folgenden Kalenderjahren weniger als 5 Prozent der zugeteilten Nummern von der Kundschaft der Fernmeldedienstanbieterin
 verwendet worden sind.
 
-2a. Abschnitt: Verwendung von Rufnummern ohne formelle
-Zuteilung35
+2a. Abschnitt:
+Verwendung von Rufnummern ohne formelle Zuteilung35
 Art. 24a36
 
 ...37
@@ -1121,9 +1115,9 @@ Art. 24b 39
 
 Allgemeine Bestimmungen
 
-1 Rufnummern für Dienstidentifikation und persönliche Nummern können einzeln
+1 Rufnummern für Dienstidentifikation und persönliche Nummern werden einzeln
 
-zugeteilt werden.
+zugeteilt.40
 2 Das
 
 Bundesamt bestimmt die Nummernbereiche, aus denen Nummern einzeln
@@ -1131,17 +1125,8 @@ zugeteilt werden, und legt die Nutzung fest.
 
 3 Es führt eine Liste der einzeln zugeteilten Nummern. Im Weiteren müssen die
 
-Fernmeldedienstanbieterinnen über die Informationen verfügen, bei welcher Fernmeldedienstanbieterin eine zugeteilte Nummer in Betrieb steht und welche Modalitäten für die zugehörigen Verbindungen zu beachten sind. Das Bundesamt erlässt die
-entsprechenden technischen und administrativen Vorschriften.
-Art. 24c 40
-
-Zuteilung
-
-1 Das
-
-Bundesamt teilt juristischen und natürlichen Personen eine oder mehrere
-Nummern zu, wenn sie diese für den dafür festgelegten Dienst nutzen wollen. Die
-Zuteilungsgesuche werden in der Reihenfolge ihres Eingangs behandelt.
+Fernmeldedienstanbieterinnen über die Informationen verfügen, bei welcher Fernmeldedienstanbieterin eine zugeteilte Nummer in Betrieb steht und welche Modalitäten für die zugehörigen Verbindungen zu beachten sind. Das Bundesamt erlässt
+die entsprechenden technischen und administrativen Vorschriften.
 
 35
 36
@@ -1156,14 +1141,23 @@ Aufgehoben durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1093). Fassung gemäss Ziff. I
 der V vom 19. Jan. 2005 (AS 2005 691).
-Eingefügt durch Ziff. I der V vom 31. Okt. 2001 (AS 2001 2726). Fassung gemäss Ziff. I
-der V vom 19. Jan. 2005 (AS 2005 691).
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3385).
 
 17
 
 784.104
+Art. 24c 41
 
 Fernmeldeverkehr
+
+Zuteilung
+
+1 Das
+
+Bundesamt teilt juristischen und natürlichen Personen eine oder mehrere
+Nummern zu, wenn sie diese für den dafür festgelegten Dienst nutzen wollen. Die
+Zuteilungsgesuche werden in der Reihenfolge ihres Eingangs behandelt.
 
 2 Das Zuteilungsgesuch muss mindestens enthalten:
 
@@ -1179,13 +1173,13 @@ c.
 
 die gewünschte Nummer.
 
-Art. 24d 41
+Art. 24d 42
 
 Alphanumerische Bezeichnung
 
 1 Gesuchstellerinnen und Gesuchsteller können für die letzten sechs Ziffern einer
 
-beantragten Nummer eine alphanumerische Bezeichnung gemäss ITU-T Empfehlung E.16142 melden. Sie müssen selber sicherstellen, dass sie die alphanumerische
+beantragten Nummer eine alphanumerische Bezeichnung gemäss ITU-T Empfehlung E.16143 melden. Sie müssen selber sicherstellen, dass sie die alphanumerische
 Bezeichnung einer Nummer nutzen dürfen. Das Bundesamt überprüft nicht, ob sie
 berechtigt sind, die alphanumerische Bezeichnung einer Nummer zu verwenden. Die
 Behandlung von Verletzungen privater Rechte Dritter an einer alphanumerischen
@@ -1195,25 +1189,45 @@ Bezeichnung einer Nummer richtet sich nach den zivilrechtlichen Bestimmungen.
 die bei deren Zuteilung gemeldete alphanumerische Bezeichnung nutzen. Für die
 Bekanntgabe der Nummer kann sie oder er diese Bezeichnung am Ende mit weiteren
 alphanumerischen Zeichen ergänzen. Die Fernmeldedienstanbieterinnen sind verpflichtet, die ergänzten Zeichen beim Verbindungsaufbau zu ignorieren.
-Art. 24e 43
+Art. 24e 44
 
 Nutzungsbedingungen
 
-1 Der
+1 Mit Programmen des Typs Web-Dialer oder PC-Dialer oder mit ähnlichen Pro-
 
-Betrieb von Programmen des Typs PC-Dialer oder Web-Dialer oder von
-ähnlichen Programmen, die über eine Rufnummer eine Internetverbindung herstellen, um Leistungen, Waren oder Programme in Rechnung zu stellen, ist im Zusammenhang mit den 090x-Nummern verboten.
+grammen dürfen keine Verbindungen zu 090x-Nummern hergestellt werden, um
+Waren und Dienstleistungen in Rechnung zu stellen.45
+2 Die Verbindungen zu den nationalen Nummern des Typs 0800 und den interna-
 
-2 Die Verbindungen zu den nationalen Nummern des Typs 0800 und den internatio-
-
-nalen Nummern des Typs 00800 müssen für die Anrufenden kostenlos sein. Vorbehalten bleiben allfällige Gebühren für die Benutzung eines Anschlusses ohne
+tionalen Nummern des Typs 00800 müssen für die Anrufenden kostenlos sein. Vorbehalten bleiben allfällige Gebühren für die Benutzung eines Anschlusses ohne
 Abonnementsvertrag, beispielsweise einer öffentlichen Sprechstelle oder eines
 Mobilanschlusses mit vorausbezahlten Gesprächskosten.
 3 Das Bundesamt legt die weiteren Bedingungen für die Nutzung der einzeln zuge-
 
 teilten Nummern fest und erlässt gegebenenfalls die notwendigen technischen und
 administrativen Vorschriften.
-Art. 24f 44
+41
+42
+43
+44
+45
+
+18
+
+Eingefügt durch Ziff. I der V vom 31. Okt. 2001 (AS 2001 2726). Fassung gemäss Ziff. I
+der V vom 19. Jan. 2005 (AS 2005 691).
+Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
+Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
+1211 Genève, bezogen werden.
+Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3385).
+
+Adressierungselemente im Fernmeldebereich
+
+Art. 24f 46
+
+784.104
 
 In- und Ausserbetriebnahme
 
@@ -1221,23 +1235,6 @@ In- und Ausserbetriebnahme
 
 genommen wird, muss dem Bundesamt das Datum der Inbetriebnahme melden.
 Wird eine einzeln zugeteilte Nummer nicht spätestens 180 Tage nach der Zuteilung
-41
-42
-43
-44
-
-18
-
-Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
-Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève, bezogen werden.
-Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
-Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
-
-Adressierungselemente im Fernmeldebereich
-
-784.104
-
 in Betrieb genommen, so gilt sie als widerrufen und kann vom Bundesamt sofort neu
 zugeteilt werden. Auf begründetes Gesuch hin kann das Bundesamt diese Frist
 erstrecken.
@@ -1248,19 +1245,19 @@ Betrieb genommen wird, muss dem Bundesamt das Datum der Ausserbetriebnahme
 melden. Wird eine einzeln zugeteilte Nummer nicht spätestens 30 Tage nach einer
 Ausserbetriebnahme wieder durch eine Fernmeldedienstanbieterin in Betrieb
 genommen, so gilt sie als widerrufen und kann vom Bundesamt neu zugeteilt werden. Diese Bestimmung ist nicht anwendbar auf Ausserbetriebnahmen nach Artikel 11 Absatz 2.
-Art. 24g 45
+Art. 24g 47
 
 Widerruf
 
-1 Einzeln zugeteilte Nummern werden widerrufen, wenn eine zuständige Behörde
+1 Das Bundesamt widerruft einzeln zugeteilte Nummern, wenn eine andere Behörde
 
-die Verletzung von Bundesrecht feststellt.
+gestützt auf ihre Zuständigkeit die Verletzung von Bundesrecht feststellt.48
 2 Das Bundesamt kann eine einzeln zugeteilte Nummer widerrufen, wenn der Ver-
 
 dacht besteht, dass die Inhaberin oder der Inhaber sie zu einem rechtswidrigen
 Zweck oder in rechtswidriger Weise missbraucht oder sich die Nummer in der
 Absicht zuteilen liess, sie der Zuteilung an andere Interessierte zu entziehen.
-Art. 24h 46
+Art. 24h 49
 
 Sperrung durch die Fernmeldedienstanbieterinnen
 
@@ -1275,25 +1272,28 @@ Fernmeldedienstanbieterinnen können auch den Zugang zu internationalen
 Nummern, die automatisch mittels PC- oder Web-Dialer gewählt werden, sperren.
 Sie müssen mindestens alle 30 Tage überprüfen, ob die Sperrung noch gerechtfertigt
 ist.
-Art. 24i 47
 
-Neuzuteilung
-
-Einzeln zugeteilte Nummern können mit Zustimmung der gegenwärtigen Inhaberinnen und Inhaber sofort anderen Inhaberinnen und Inhabern neu zugeteilt werden.
-
-45
 46
 47
+48
+49
 
 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3385).
 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 
 19
 
 784.104
+Art. 24i 50
 
 Fernmeldeverkehr
+
+Neuzuteilung
+
+Einzeln zugeteilte Nummern können mit Zustimmung der gegenwärtigen Inhaberinnen und Inhaber sofort anderen Inhaberinnen und Inhabern neu zugeteilt werden.
 
 3. Abschnitt: Kurznummern
 Art. 25
@@ -1303,7 +1303,7 @@ Zuteilungsbedingungen
 1 Das Bundesamt kann für einen der in den Artikeln 28–31b aufgeführten Dienste
 
 eine Kurznummer zuteilen, wenn der entsprechende Dienst jederzeit in der gesamten
-Schweiz und in den drei Amtssprachen zur Verfügung steht.48
+Schweiz und in den drei Amtssprachen zur Verfügung steht.51
 2 Wollen mehrere Dienstanbieterinnen einen ähnlichen Dienst anbieten, müssen sie
 
 die gleiche Kurznummer gemeinsam nutzen.
@@ -1313,14 +1313,14 @@ gen, landesweiten Verfügbarkeit oder die Verwendung der gleichen Kurznummer
 eine unverhältnismässige Härte darstellen würde.
 4 Es kann für die Inbetriebnahme der Kurznummer eine Frist vorsehen. Diese Frist
 
-wird in der Zuteilungsverfügung festgelegt.49
+wird in der Zuteilungsverfügung festgelegt.52
 Art. 26
 
 Format und technische Anforderungen
 
 Die Kurznummern bestehen grundsätzlich aus drei Ziffern, von denen die erste eine
 1 ist (Format=1xx). Das Bundesamt kann sie um eine oder zwei Zusatzziffern erweitern.
-Art. 2750
+Art. 2753
 
 Kommunikationsfähigkeit und Bereitstellung für die
 Teilnehmerinnen und Teilnehmer
@@ -1341,14 +1341,22 @@ Notrufdienste
 1 Für die Notrufdienste stehen die folgenden Kurznummern zur Verfügung; sie sind
 
 von Organisationen zu betreiben, die von den zuständigen Behörden anerkannt
-sind:51
-
-48
-49
+sind:54
 50
 51
+52
+53
+54
 
 20
+
+Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
+Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
+Eingefügt durch Ziff. I der V vom 19. Febr. 2003 (AS 2003 397).
+Fassung gemäss Ziff. I der V vom 19. Febr. 2003 (AS 2003 397).
+Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1093).
+
+Adressierungselemente im Fernmeldebereich
 
 a.
 
@@ -1366,24 +1374,17 @@ d.
 
 143: Dargebotene Hand;
 
-Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
-Eingefügt durch Ziff. I der V vom 19. Febr. 2003 (AS 2003 397).
-Fassung gemäss Ziff. I der V vom 19. Febr. 2003 (AS 2003 397).
-Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1093).
-
-Adressierungselemente im Fernmeldebereich
-
 e.
-
-784.104
 
 144: Sanitätsnotruf;
 
-f.52 147: Telefonhilfe für Kinder und Jugendliche.
+784.104
+
+f.55 147: Telefonhilfe für Kinder und Jugendliche.
 2 Für die Zuteilung und Verwaltung dieser Kurznummern werden keine Verwal-
 
 tungsgebühren erhoben.
-Art. 2953
+Art. 2956
 
 Rettungsdienste und Pannendienste
 
@@ -1402,15 +1403,15 @@ Informationsdienste für die öffentliche Sicherheit anbieten will.
 dass ihr Dienst pro Jahr mindestens 1 Million Male angerufen wird.
 3 Wird
 
-die erforderliche Anzahl Anrufe während zweier aufeinanderfolgender
+die erforderliche Anzahl Anrufe während zweier aufeinander folgender
 Kalenderjahre nicht erreicht, so wird die Kurznummer widerrufen.
 
 4 In Ausnahmefällen und unter der Voraussetzung, dass am vorgesehenen Dienst ein
 
 besonderes Interesse für die öffentliche Sicherheit besteht, kann das Bundesamt eine
 geringere Anzahl Anrufe zulassen.
-Art. 3154
-Art. 31a 55
+Art. 3157
+Art. 31a 58
 
 Auskunftsdienste über die Verzeichnisse
 
@@ -1423,17 +1424,13 @@ dass ihr Dienst pro Jahr mindestens 3 Millionen Male angerufen wird.
 3 Wird
 
 die erforderliche Anzahl Anrufe während zweier aufeinander folgender
-Kalenderjahre nicht erreicht, so kann die Kurznummer widerrufen werden.56
+Kalenderjahre nicht erreicht, so kann die Kurznummer widerrufen werden.59
 
-4 Das
-
-Bundesamt erlässt die notwendigen administrativen und technischen Vorschriften.
-
-52
-53
-54
 55
 56
+57
+58
+59
 
 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1093).
 Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1093).
@@ -1444,9 +1441,13 @@ Fassung gemäss Ziff. I der V vom 19. Febr. 2003 (AS 2003 397).
 21
 
 784.104
-Art. 31b 57
 
 Fernmeldeverkehr
+
+4 Das
+
+Bundesamt erlässt die notwendigen administrativen und technischen Vorschriften.
+Art. 31b 60
 
 Kurznummern für europäisch harmonisierte Dienste
 
@@ -1474,18 +1475,18 @@ Verwendung von Kurznummern ohne formelle Zuteilung
 1 Das Bundesamt bestimmt die Kurznummern, die ohne formelle Zuteilung von
 
 allen Anbieterinnen des öffentlichen Telefondienstes verwendet werden können oder
-müssen.58
-2 und 3 ...59
+müssen.61
+2 und 3 ...62
 4 Für die Verwaltung der Kurznummern ohne formelle Zuteilung wird keine Gebühr
 
 erhoben.
 5 Das
 
-Bundesamt erlässt die notwendigen technischen und administrativen Vorschriften.60
+Bundesamt erlässt die notwendigen technischen und administrativen Vorschriften.63
 Art. 33
 
-Freie Wahl der Dienstanbieterin für nationale und internationale
-Verbindungen
+Freie Wahl der Dienstanbieterin für nationale und
+internationale Verbindungen
 
 Das Bundesamt kann nach den von der Kommission vorgesehenen Modalitäten
 Kurznummern zuteilen, um die freie Wahl der Dienstanbieterin für nationale und
@@ -1496,17 +1497,13 @@ Informationspflicht
 
 1 Die Inhaberinnen von Kurznummern, ausgenommen die Inhaberinnen von Kurz-
 
-nummern zur Identifikation der Anbieterin (Auswahlcodes), müssen dem Bundesamt auf Ende jedes Kalenderjahres die Anzahl Anrufe pro Jahr bekannt geben.61
-2 Das Bundesamt kann von der Anbieterin von Fernmeldediensten, mit deren Unter-
+nummern zur Identifikation der Anbieterin (Auswahlcodes), müssen dem Bundesamt auf Ende jedes Kalenderjahres die Anzahl Anrufe pro Jahr bekannt geben.64
 
-stützung die Inhaberin der Kurznummer ihren Dienst betreibt, verlangen, die Anzahl
-Anrufe pro Jahr zu bescheinigen.
-
-57
-58
-59
 60
 61
+62
+63
+64
 
 22
 
@@ -1520,8 +1517,13 @@ Adressierungselemente im Fernmeldebereich
 
 784.104
 
+2 Das Bundesamt kann von der Anbieterin von Fernmeldediensten, mit deren Unter-
+
+stützung die Inhaberin der Kurznummer ihren Dienst betreibt, verlangen, die Anzahl
+Anrufe pro Jahr zu bescheinigen.
+
 3. Kapitel:
-Adressierungselemente des Numerierungsplans X.12162 (DNIC)
+Adressierungselemente des Nummerierungsplans X.12165 (DNIC)
 Art. 35
 
 Zuteilung
@@ -1534,7 +1536,7 @@ anbietet und dieser Dienst nach der ITU-T-Empfehlung X.753 mit den entsprechende
 
 a.
 
-den Numerierungsplan des Datennetzes;
+den Nummerierungsplan des Datennetzes;
 
 b.
 
@@ -1556,7 +1558,7 @@ im Prinzip für jene der Inhaberin des ersten zugeteilten Zehntel-DNIC.
 teilen, sobald 75 Prozent der für die Schweiz zugeteilten DNIC belegt sind.
 5 Es bearbeitet die Gesuche für die Zuteilung eines Zehntel-DNIC in der Reihen-
 
-folge ihres Eingangs und solange für die Schweiz zugeteilte DNIC vorhanden sind.63
+folge ihres Eingangs und solange für die Schweiz zugeteilte DNIC vorhanden sind.66
 Art. 36
 
 Neuzuteilung
@@ -1572,14 +1574,8 @@ Zuteilung eines ADMD-Namens
 1 Das Bundesamt teilt der Gesuchstellerin den beantragten ADMD-Namen zu, sofern
 
 dieser Name noch keiner anderen Fernmeldedienstanbieterin in der Schweiz zugeteilt wurde.
-2 Es überprüft nicht, ob die Gesuchstellerin berechtigt ist, den beantragten Namen zu
-
-verwenden.
-3 Die Inhaberin eines ADMD-Namens muss vor dem Anschluss eines PRMD über-
-
-prüfen, ob dieses vom Bundesamt zugeteilt wurde.
-62
-63
+65
+66
 
 Empfehlung der ITU-T. Diese Empfehlung kann bei der Internationalen Fernmeldeunion,
 Place des Nations, 1211 Genève 20, bezogen werden.
@@ -1591,6 +1587,12 @@ Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1093).
 
 Fernmeldeverkehr
 
+2 Es überprüft nicht, ob die Gesuchstellerin berechtigt ist, den beantragten Namen zu
+
+verwenden.
+3 Die Inhaberin eines ADMD-Namens muss vor dem Anschluss eines PRMD über-
+
+prüfen, ob dieses vom Bundesamt zugeteilt wurde.
 4 Sie muss dem Bundesamt bis spätestens auf Ende jedes Kalenderjahres die Liste
 
 mit den PRMD-Namen übergeben, die an ihr System angeschlossen sind.
@@ -1644,32 +1646,30 @@ Zuteilung von NSAP-Adressen
 
 1 Das Bundesamt kann einer Gesuchstellerin eine NSAP-Adresse nach dem Format
 
-ISO-DCC oder ISO-ICD zuteilen, wie sie in der ITU-T-Empfehlung X.21364
-ISO/IEC-Norm 834865 definiert ist.
-2 Grundlage für die Zuteilung von ISO-DCC NSAP-Adressen bildet die Schweizer
+ISO-DCC oder ISO-ICD zuteilen, wie sie in der ITU-T-Empfehlung X.21367
+ISO/IEC-Norm 834868 definiert ist.
 
-Norm SN 074 02066.
-3 Grundlage für die Zuteilung von ISO-ICD NSAP-Adressen bilden die technischen
-
-und administrativen Vorschriften des Bundesamtes.
-64
-65
-66
+67
+68
 
 24
 
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
 1211 Genève 20, bezogen werden.
-Diese Norm kann beim Zentralsekretariat der internationalen Normierungsorganisation, 1,
-rue de Varembé, 1211 Genève 20, bezogen werden.
-Diese Norm kann bei der Schweizerischen Normenvereinigung, Mühlebachstrasse 54,
-8008 Zürich, bezogen werden.
+Diese Norm kann beim Zentralsekretariat der internationalen Normierungsorganisation,
+1, rue de Varembé, 1211 Genève 20, bezogen werden.
 
 Adressierungselemente im Fernmeldebereich
 
-Art. 41
-
 784.104
+
+2 Grundlage für die Zuteilung von ISO-DCC NSAP-Adressen bildet die Schweizer
+
+Norm SN 074 02069.
+3 Grundlagen für die Zuteilung von ISO-ICD NSAP-Adressen bilden die techni-
+
+schen und administrativen Vorschriften des Bundesamtes.
+Art. 41
 
 Gebrauch und Weitervergabe von NSAP-Adressbereichen
 
@@ -1683,14 +1683,14 @@ Adressen eindeutig sind.
 3 Sie kann nur mit Systemen kommunizieren, deren NSAP-Adressen vorschrifts-
 
 mässig innerhalb der Hierarchie von NSAP-Adressen zugeteilt wurden, die in der
-ITU-T-Empfehlung X.21367 ISO/IEC-Norm 834868, Anhang A, erwähnt ist.69
+ITU-T-Empfehlung X.21370 ISO/IEC-Norm 834871, Anhang A, erwähnt ist.72
 Art. 42
 
 Zuteilung eines ICD
 
-1 Wer einen ICD-Code nach der ISO/IEC-Norm 652370 benutzen will, muss diesen
+1 Wer einen ICD-Code nach der ISO/IEC-Norm 652373 benutzen will, muss diesen
 
-beim Bundesamt beantragen.71
+beim Bundesamt beantragen.74
 2 Erfüllt das Gesuch die erforderlichen Bedingungen, leitet es das Bundesamt an die
 
 für die Zuteilung zuständige internationale Stelle weiter.
@@ -1708,16 +1708,11 @@ dieser nach den internationalen Normen benutzt wird;
 b.
 
 der Gesuchstellerin nicht bereits ein anderer Schweizer Objektbezeichner
-des gleichen Typs zugeteilt worden ist.72
+des gleichen Typs zugeteilt worden ist.75
 
 2 Es definiert die Struktur der Objektbezeichner, die von den der Schweiz zugeteilten
 
-Knoten abhängen.73
-3 Die Grundlagen betreffend die Zuteilung von Objektbezeichnern bilden die ITU-T-
-
-Empfehlung X.68074 ISO/IEC-Norm 882475 und die Vorschriften des Bundesamtes.76
-67
-68
+Knoten abhängen.76
 69
 70
 71
@@ -1727,40 +1722,41 @@ Empfehlung X.68074 ISO/IEC-Norm 882475 und die Vorschriften des Bundesamtes.76
 75
 76
 
+Diese Norm kann bei der Schweizerischen Normenvereinigung, Mühlebachstrasse 54,
+8008 Zürich, bezogen werden.
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
 1211 Genève 20, bezogen werden.
-Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation, 1,
-rue de Varembé, 1211 Genève 20, bezogen werden.
+Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation,
+1, rue de Varembé, 1211 Genève 20, bezogen werden.
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
 (AS 1999 378).
-Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation, 1,
-rue de Varembé, 1211 Genève 20, bezogen werden.
+Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation,
+1, rue de Varembé, 1211 Genève 20, bezogen werden.
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
 (AS 1999 378).
 Fassung gemäss Ziff. I der V vom 31. Okt. 2001 (AS 2001 2726).
 Fassung gemäss Ziff. I der V vom 31. Okt. 2001 (AS 2001 2726).
-Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève 20, bezogen werden.
-Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation, 1,
-rue de Varembé, 1211 Genève 20, bezogen werden.
-Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 
 25
 
 784.104
-Art. 44
 
 Fernmeldeverkehr
 
+3 Die Grundlagen betreffend die Zuteilung von Objektbezeichnern bilden die ITU-T-
+
+Empfehlung X.68077 ISO/IEC-Norm 882478 und die Vorschriften des Bundesamtes.79
+Art. 44
+
 Zuteilung einer IIN
 
-1 Wer einen IIN-Code nach der ITU-T-Empfehlung E.11877 benutzen will, muss
+1 Wer einen IIN-Code nach der ITU-T-Empfehlung E.11880 benutzen will, muss die-
 
-diesen beim Bundesamt beantragen.78
+sen beim Bundesamt beantragen.81
 2 Erfüllt das Gesuch die erforderlichen Bedingungen, so leitet es das Bundesamt an
 
 die für die Zuteilung zuständige internationale Stelle weiter.
-Art. 4579
+Art. 4582
 
 Zuteilung eines ISPC
 
@@ -1768,11 +1764,11 @@ Zuteilung eines ISPC
 
 Fernmeldedienstes, der seinerseits mit andern gleichwertigen internationalen Diensten verbunden ist, einen ISPC zu.
 1bis Es kann der Betreiberin eines privaten GSM-R-Funknetzes einen ISPC zuteilen,
-wenn diese keinen internationalen öffentlichen Fernmeldedienst anbietet.80
+wenn diese keinen internationalen öffentlichen Fernmeldedienst anbietet.83
 2 Es bearbeitet die Gesuche für die Zuteilung eines ISPC in der Reihenfolge ihres
 
 Eingangs und solange für die Schweiz zugeteilte ISPC vorhanden sind.
-3 Die Zuteilung erfolgt nach der ITU-T-Empfehlung Q.70881.
+3 Die Zuteilung erfolgt nach der ITU-T-Empfehlung Q.70884.
 
 Art. 46
 
@@ -1783,17 +1779,7 @@ Zuteilung eines NSPC
 Zwischennetzes (NI=11) zu.
 2 Die Betreiberin einer Fernmeldeanlage verwaltet die Signalisierungspunkt-Codes
 
-ihres eigenen Netzes (NI=10) nach der ITU-T-Empfehlung Q.70582.
-Art. 4783
-
-Zuteilung eines MNC
-
-1 Auf Antrag teilt das Bundesamt einer Anbieterin von Fernmeldediensten einen
-
-Mobile Network Code nach der ITU-T-Empfehlung E.21284 zu.
-2 Es kann einer Betreiberin eines privaten Funknetzes GSM-R einen MNC zuteilen,
-
-wenn diese keine Fernmeldedienste anbietet.85
+ihres eigenen Netzes (NI=10) nach der ITU-T-Empfehlung Q.70585.
 
 77
 78
@@ -1809,6 +1795,11 @@ wenn diese keine Fernmeldedienste anbietet.85
 
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
 1211 Genève 20, bezogen werden.
+Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation,
+1, rue de Varembé, 1211 Genève 20, bezogen werden.
+Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
+Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
+1211 Genève 20, bezogen werden.
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
 (AS 1999 378).
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
@@ -1818,37 +1809,42 @@ Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
 1211 Genève 20, bezogen werden.
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
 1211 Genève 20, bezogen werden.
-Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
-(AS 1999 378).
-Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève 20, bezogen werden.
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4775).
 
 Adressierungselemente im Fernmeldebereich
 
+Art. 4786
+
 784.104
 
+Zuteilung eines MNC
+
+1 Auf Antrag teilt das Bundesamt einer Anbieterin von Fernmeldediensten einen
+
+Mobile Network Code nach der ITU-T-Empfehlung E.21287 zu.
+2 Es kann einer Betreiberin eines privaten Funknetzes GSM-R einen MNC zuteilen,
+
+wenn diese keine Fernmeldedienste anbietet.88
 3 Es bearbeitet die Gesuche um Zuteilung eines MNC in der Reihenfolge ihres
 
-Eingangs und solange für die Schweiz zugeteilte MNC vorhanden sind.86
-Art. 47a87
+Eingangs und solange für die Schweiz zugeteilte MNC vorhanden sind.89
+Art. 47a90
 
 Zuteilung eines Sechzehntel-CUG Interlock Codes
 
 1 Auf Antrag teilt das Bundesamt einer Anbieterin von Fernmeldediensten Sech-
 
-zehntel-CUG Interlock Codes nach der ITU-T-Empfehlung Q.76388 zu.
+zehntel-CUG Interlock Codes nach der ITU-T-Empfehlung Q.76391 zu.
 2 Es bearbeitet die Gesuche für die Zuteilung von Sechzehntel-CUG Interlock Codes
 
 in der Reihenfolge ihres Eingangs und solange für die Schweiz zugeteilte CUG
 Interlock Codes vorhanden sind.
-Art. 47b89
+Art. 47b92
 
 Zuteilung eines T-MNC für die PMR/PAMR-Funknetze
 
 1 Auf Antrag teilt das Bundesamt einer Anbieterin von Fernmeldediensten einen
 
-Tetra Mobile Network Code nach der ETS-Norm 300 392-1 des ETSI90 zu.
+Tetra Mobile Network Code nach der ETS-Norm 300 392-1 des ETSI93 zu.
 2 Es bearbeitet die Gesuche für die Zuteilung eines T-MNC in der Reihenfolge ihres
 
 Eingangs und solange für die Schweiz zugeteilte T-MNC vorhanden sind.
@@ -1857,23 +1853,14 @@ Art. 48
 Zuteilung eines Hersteller-Codes
 
 Auf Antrag teilt das Bundesamt einen Hersteller-Code nach der ITU-T-Empfehlung
-T.3591 zu.
-Art. 4992
+T.3594 zu.
+Art. 4995
 
 Zuteilung eines Unternehmer-Codes
 
-1 Wer einen Unternehmer-Code nach der ITU-T Empfehlung M.140093 benutzen
+1 Wer einen Unternehmer-Code nach der ITU-T Empfehlung M.140096 benutzen
 
 will, muss diesen beim Bundesamt beantragen.
-2 Erfüllt das Gesuch die erforderlichen Bedingungen, leitet es das Bundesamt an die
-
-für die Zuteilung zuständige internationale Stelle weiter.
-Art. 50
-
-Neuzuteilung
-
-Jeder zugeteilte Kommunikationsparameter kann vom Bundesamt unter Zustimmung der bisherigen Inhaberin sofort einer neuen Inhaberin zugeteilt werden.
-
 86
 87
 88
@@ -1882,7 +1869,14 @@ Jeder zugeteilte Kommunikationsparameter kann vom Bundesamt unter Zustimmung der
 91
 92
 93
+94
+95
 
+Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
+(AS 1999 378).
+Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
+1211 Genève 20, bezogen werden.
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4775).
 Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4775).
 Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
 (AS 1999 378).
@@ -1894,15 +1888,22 @@ Diese Norm kann beim Europäischen Institut für Telekommunikationsnormen,
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
 1211 Genève 20, bezogen werden.
 Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1093).
-Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève, bezogen werden.
 
 27
 
 784.104
-Art. 51
 
 Fernmeldeverkehr
+
+2 Erfüllt das Gesuch die erforderlichen Bedingungen, leitet es das Bundesamt an die
+
+für die Zuteilung zuständige internationale Stelle weiter.
+Art. 50
+
+Neuzuteilung
+
+Jeder zugeteilte Kommunikationsparameter kann vom Bundesamt unter Zustimmung der bisherigen Inhaberin sofort einer neuen Inhaberin zugeteilt werden.
+Art. 51
 
 Meldepflicht
 
@@ -1935,40 +1936,39 @@ Kennzahlen und Nummernblöcke
 1 Bis zum 31. Dezember 1998 stellt die Telekommunikationsunternehmung des Bun-
 
 des den Betrieb der Fernkennzahlen 040, 047, 085 und 048, mit Ausnahme der
-Nummern 048 50x xxxx, ein.94
-2 ...95
+Nummern 048 50x xxxx, ein.97
+2 ...98
 3 Bis zum 31. Dezember 2000 stellt die Telekommunikationsunternehmung des Bun-
 
-des den Betrieb der Fernkennzahlen 020, 046, 049, 050, 059 und 077 ein.96
+des den Betrieb der Fernkennzahlen 020, 046, 049, 050, 059 und 077 ein.99
+96
+97
+98
+99
+
+28
+
+Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
+1211 Genève, bezogen werden.
+Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 378).
+Aufgehoben durch Ziff. I der V vom 5. April 2000 (AS 2000 1093).
+Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1093).
+
+Adressierungselemente im Fernmeldebereich
+
+784.104
+
 4 Bis
 
 zum 31. Dezember 2000 stellt die Telekommunikationsunternehmung des
 Bundes den Betrieb der Nummern 077 5555, 079 5555 und 089 5555 ein.
 
 4bis Bis zum 30. September 1999 stellt die Telekommunikationsunternehmung des
-Bundes den Betrieb des COMBOX-Zuganges 0790 ein.97
-
-94
-95
-96
-97
-
-28
-
-Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 378).
-Aufgehoben durch Ziff. I der V vom 5. April 2000 (AS 2000 1093).
-Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1093).
-Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
-(AS 1999 378).
-
-Adressierungselemente im Fernmeldebereich
-
-784.104
-
+Bundes den Betrieb des COMBOX-Zuganges 0790 ein.100
 5 Sobald der Betrieb der in den Absätzen 1 und 3 aufgeführten Kennzahlen einge-
 
 stellt worden ist, kann sie das Bundesamt zusammen mit den dazugehörenden
-Nummernblöcken sofort neu zuteilen.98
+Nummernblöcken sofort neu zuteilen.101
 Art. 54
 
 Kurznummern
@@ -1992,38 +1992,37 @@ bis spätestens zum 31. Dezember 2000 weiterhin nutzen.
 zum 31. Dezember 1999 weiterhin benutzt werden.
 5 Bis zum 31. Dezember 1998 muss der Betrieb der Nummer 144 an die Zuteilungs-
 
-bedingungen der Nummern für Notrufdienste angepasst werden, insbesondere bezüglich der landesweiten Verfügbarkeit der Dienstleistungen. Ist dies nicht der Fall,
-wird der Betrieb dieser Nummer mit diesem Datum eingestellt.
+bedingungen der Nummern für Notrufdienste angepasst werden, insbesondere
+bezüglich der landesweiten Verfügbarkeit der Dienstleistungen. Ist dies nicht der
+Fall, wird der Betrieb dieser Nummer mit diesem Datum eingestellt.
 6 Bis zum 31. Dezember 2006 stellen die Anbieterinnen von Fernmeldediensten den
 
-Betrieb der Nummer 111 und der Nummern 115x ein.99
+Betrieb der Nummer 111 und der Nummern 115x ein.102
 7 Die Nummern 1600, 161, 162 und 164 können so lange in Betrieb bleiben, bis die
 
 Inhaberinnen auf den Betrieb verzichten. Während dieser Dauer sind sie entsprechend der Zuteilungsverfügung zu verwenden. Wird innerhalb eines Kalenderjahres
 die Zahl von 500 000 Anrufen nicht erreicht, so wird die betreffende Nummer innert
-Jahresfrist endgültig ausser Betrieb gesetzt. Die Nummern dürfen weder übernommen noch auf andere Inhaberinnen übertragen werden.100
-Art. 54a101
+Jahresfrist endgültig ausser Betrieb gesetzt. Die Nummern dürfen weder übernommen noch auf andere Inhaberinnen übertragen werden.103
+Art. 54a104
 
 Einzelnummern
 
 1 Den Fernmeldedienstanbieterinnen zugeteilte Nummernblöcke in denjenigen Num-
 
 mernbereichen, welche nach Artikel 24b Absatz 2 bestimmt wurden, gelten auf den
-Zeitpunkt des Inkrafttretens der Einzelnummerzuteilung als widerrufen und fallen
-ohne Vergütung an das Bundesamt zurück.
-2 Die zum Zeitpunkt des Inkrafttretens der Einzelnummerzuteilung nach Artikel 24b
-genutzten Nummern gelten denjenigen Endbenutzerinnen zugeteilt, welche sie zum
-Zeitpunkt des Inkrafttretens nutzen.
-
-98
-99
 100
+101
+102
+103
+104
 
+Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
+(AS 1999 378).
 Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1093).
 Fassung gemäss Ziff. I der V vom 31. Okt. 2001 (AS 2001 2726).
 Eingefügt durch Ziff. I der V vom 31. Okt. 2001 (AS 2001 2726). Fassung gemäss Ziff. I
 der V vom 5. Dez. 2003 (AS 2003 4775).
-101 Eingefügt durch Ziff. I der V vom 5. April 2000, in Kraft seit 1. Sept. 2001
+Eingefügt durch Ziff. I der V vom 5. April 2000, in Kraft seit 1. Sept. 2001
 (AS 2000 1093). Das Bundesamt kann das Inkrafttretensdatum aufgrund begründeter
 Verzögerungen bei der Anpassung der Netzinfrastruktur ändern.
 
@@ -2033,10 +2032,15 @@ Verzögerungen bei der Anpassung der Netzinfrastruktur ändern.
 
 Fernmeldeverkehr
 
+Zeitpunkt des Inkrafttretens der Einzelnummerzuteilung als widerrufen und fallen
+ohne Vergütung an das Bundesamt zurück.
+2 Die zum Zeitpunkt des Inkrafttretens der Einzelnummerzuteilung nach Artikel 24b
+genutzten Nummern gelten denjenigen Endbenutzerinnen zugeteilt, welche sie zum
+Zeitpunkt des Inkrafttretens nutzen.
 3 Für die Einzelnummerzuteilung bestimmte Nummernbereiche sind von der Zutei-
 
 lung nach Artikel 19 ausgeschlossen.
-Art. 55102
+Art. 55105
 
 Kommunikationsparameter
 
@@ -2050,14 +2054,14 @@ Art. 56
 DNIC
 
 Die vor dem Inkrafttreten dieser Verordnung zugeteilten vollständigen DNIC können noch während fünf Jahren benutzt werden.
-Art. 56a 103
+Art. 56a 106
 
 Verwaltung und Zuteilung der Domain-Namen
 
 1 Die
 
 Registerbetreiberin unterbreitet dem Bundesamt innerhalb einer Frist von
-sechs Monaten seit Inkrafttreten der Artikel 14ff. einen Entwurf für einen Streitbeilegungsdienst im Sinne von Artikel 14g zur Genehmigung. Der Dienst muss innerhalb von zwölf Monaten seit diesem Datum funktionsfähig sein. In begründeten
+sechs Monaten seit Inkrafttreten der Artikel 14 ff. einen Entwurf für einen Streitbeilegungsdienst im Sinne von Artikel 14g zur Genehmigung. Der Dienst muss innerhalb von zwölf Monaten seit diesem Datum funktionsfähig sein. In begründeten
 Fällen kann das Bundesamt eine Verlängerung dieser Fristen gewähren.
 
 2 Die allgemeinen Geschäftsbedingungen des Diensteangebotes der Registerbetrei-
@@ -2071,45 +2075,47 @@ nach Artikel 14c Absatz 2 bei Ablauf der Vereinbarung. Die übrigen am 1. April
 2002 verlangten Preise der Registerbetreiberin gelten ohne vorherige Genehmigung
 im Sinne von Artikel 14c Absatz 2. Sie sind dem Bundesamt zur nachträglichen
 Genehmigung zu unterbreiten.
-Art. 56b 104
 
-Korrespondenzadresse in der Schweiz
-
-Die Inhaberinnen und Inhaber von Adressierungselementen, die zum Zeitpunkt des
-Inkrafttretens der Änderung vom 19. Januar 2005105 dieser Verordnung ihren Sitz im
-Ausland hatten, müssen innerhalb von drei Monaten eine Korrespondenzadresse
-102
+105
 
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
 (AS 1999 378).
-103 Eingefügt durch Ziff. I der V vom 19. Dez. 2001, in Kraft seit 1. April 2002
+106 Eingefügt durch Ziff. I der V vom 19. Dez. 2001, in Kraft seit 1. April 2002
 (AS 2002 273).
-104 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
-105 In Kraft getreten am 1. Okt. 2005.
 
 30
 
 Adressierungselemente im Fernmeldebereich
 
+Art. 56b 107
+
 784.104
 
+Korrespondenzadresse in der Schweiz
+
+Die Inhaberinnen und Inhaber von Adressierungselementen, die zum Zeitpunkt des
+Inkrafttretens der Änderung vom 19. Januar 2005108 dieser Verordnung ihren Sitz im
+Ausland hatten, müssen innerhalb von drei Monaten eine Korrespondenzadresse
 nach Artikel 4 Absatz 4 bezeichnen. Andernfalls kann das Bundesamt die Adressierungselemente widerrufen.
-Art. 56c 106
+Art. 56c 109
 
 Bewilligung für SMS- und MMS-Dienste
 
 Fernmeldedienstanbieterinnen, die zum Zeitpunkt des Inkrafttretens der Änderung
-vom 19. Januar 2005107 dieser Verordnung Kurznummern für SMS- und MMSDienste zur Verfügung stellen, müssen innerhalb von drei Monaten ein Gesuch um
-Bewilligung zur Verwaltung und Zuteilung dieser Nummern im Sinne von Artikel
-15c Absatz 1 einreichen.
+vom 19. Januar 2005110 dieser Verordnung Kurznummern für SMS- und MMSDienste zur Verfügung stellen, müssen innerhalb von drei Monaten ein Gesuch um
+Bewilligung zur Verwaltung und Zuteilung dieser Nummern im Sinne von Artikel 15c Absatz 1 einreichen.
 
 3. Abschnitt: Inkrafttreten
 Art. 57
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-106
 107
+108
+109
+110
 
+Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
+In Kraft getreten am 1. Okt. 2005.
 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 In Kraft getreten am 1. Okt. 2005.
 
@@ -2119,7 +2125,7 @@ In Kraft getreten am 1. Okt. 2005.
 
 Fernmeldeverkehr
 
-Anhang108
+Anhang111
 (Art. 1)
 
 Begriffe und Abkürzungen
@@ -2138,26 +2144,6 @@ DNIC (Data Network Identification Code): Code zur Identifikation eines Datenübe
 Domain-Name: Alphanumerischer Kommunikationsparameter, der in Verbindung
 mit einer IP-Adresse die Identifikation einer insbesondere aus Netzrechnern oder
 -servern bestehenden Internet-Domain sowie der Benutzerrechner, die an den Verbindungen in diesem Netz beteiligt sind, ermöglicht.
-
-a
-b
-
-108
-
-32
-
-Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève 20, bezogen werden.
-Diese Norm kann beim Zentralsekretariat der internationalen Normierungsorganisation, 1,
-rue Varembé, 1211 Genève bezogen werden.
-
-Fassung gemäss Ziff. II der V vom 19. Febr. 2003 (AS 2003 397). Bereinigt durch Ziff. II
-der V vom 5. Dez. 2003 (AS 2003 4775) und vom 19. Jan. 2005 (AS 2005 691).
-
-Adressierungselemente im Fernmeldebereich
-
-784.104
-
 DSA (Directory System Agent)
 –
 
@@ -2171,6 +2157,17 @@ ETSI (European Telecommunications Standard Institute): Europäisches Institut f�
 Telekommunikationsnormen.
 GSM-R (Global System for Mobile Communication Railway): Auf der GSM-Norm
 basierendes privates Mobilfunksystem für Eisenbahnunternehmen.
+111
+
+32
+
+Fassung gemäss Ziff. II der V vom 19. Febr. 2003 (AS 2003 397). Bereinigt durch Ziff. II
+der V vom 5. Dez. 2003 (AS 2003 4775) und vom 19. Jan. 2005 (AS 2005 691).
+
+Adressierungselemente im Fernmeldebereich
+
+784.104
+
 Herstellercode (code de prestataire, ...): Code, der von den Kontrollverfahren der
 Telefax-Geräte der Gruppe 3 (keine normalisierten Mittel) verwendet wird und
 dessen Struktur in der ITU-T-Empfehlung T.35a spezifiziert ist.
@@ -2184,27 +2181,11 @@ ist.
 Internet- oder IP-Adresse (Internetworking Protocol Addresses): Numerischer Kommunikationsparameter, der die Identifikation einer insbesondere aus Netzrechnern
 oder -servern bestehenden Internet-Domain sowie der Benutzerrechner, die an den
 Verbindungen in diesem Netz beteiligt sind, ermöglicht.
-ISO (International Organisation for Standardization): Name der internationalen
-Normierungsorganisation.
+ISO (International Organisation for Standardization): Name der internationalen Normierungsorganisation.
 ISPC (International Signalling Point Code): Code für den internationalen Signalisierungspunkt nach der ITU-T-Empfehlung Q.708a.
 ITU-T: Normierungsbereich der ITU (Internationale Fernmeldeunion).
 MMS (Multimedia Messaging Service): Dienst, der den Nutzerinnen und Nutzern
 erlaubt, im Allgemeinen mittels eines Mobilfunk-Endgeräts Nachrichten auszutauschen, die Text, Bild und Ton enthalten können.
-
-a
-b
-
-Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève 20, bezogen werden.
-Diese Norm kann beim Zentralsekretariat der internationalen Normierungsorganisation, 1,
-rue Varembé, 1211 Genève bezogen werden.
-
-33
-
-784.104
-
-Fernmeldeverkehr
-
 MNC (Mobile Network Code): Identifikationscode für ein öffentliches, terrestrisches Mobiltelefonienetz nach der ITU-T-Empfehlung E.212a.
 NI (Network Indicator): Netzkennzeichnungsnummer zur Unterscheidung der verschiedenen Signalisierungsnetze.
 NSAP (Network Service Access Point). NSAP-Adresse: Information, die der Identifizierung eines OSI-Netzwerk-Zugangspunktes dient.
@@ -2215,6 +2196,12 @@ Identifikation eines Informationselements im Rahmen eines Kommunikationsprozesse
 Echtzeit-Zugang zu Angaben über die Inhaber und Inhaberinnen von DomainNamen ermöglicht.
 OSI (Open Systems Interconnection): Gesamtheit von Normen und Modell für die
 Interkonnektion von offenen Systemen.
+33
+
+784.104
+
+Fernmeldeverkehr
+
 PAMR (Public Access Mobile Radio): Öffentliches Mobilfunksystem, wie TETRA
 (Terrestrial Trunked Radio), das einer vom ETSI festgelegten Norm entspricht.
 PMR (Private Mobile Radio): Privates Mobilfunksystem.
@@ -2227,7 +2214,6 @@ Allgemeinen mittels eines Mobilfunk-Endgeräts Kurztexte auszutauschen.
 T-MNC (Tetra Mobile Network Code): Identifikationscode für ein PMR/PAMRFunknetz nach der ETS-Norm 300 392-1 des ETSI.
 Zwischennetz (réseau intermédiaire, ...): Netz für die Entkopplung von Signalisierungsnetzen SS7 (Signalling System Number 7) nach den ITU-T-Empfehlungen der
 Reihe Q.700a.
-
 a
 b
 
@@ -2235,5 +2221,5 @@ b
 
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
 1211 Genève 20, bezogen werden.
-Diese Norm kann beim Zentralsekretariat der internationalen Normierungsorganisation, 1,
-rue Varembé, 1211 Genève bezogen werden.
+Diese Norm kann beim Zentralsekretariat der internationalen Normierungsorganisation,
+1, rue Varembé, 1211 Genève bezogen werden.
