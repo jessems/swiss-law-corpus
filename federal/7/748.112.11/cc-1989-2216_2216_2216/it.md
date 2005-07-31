@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1989/2216_2216_2216"
 title: "Ordinanza del 25 settembre 1989 sulle tasse dell'Ufficio federale dell'aviazione civile (OTA)"
 short: "OTA"
 lang: "it"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2216_2216_2216/20030601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2216_2216_2216-20030601-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2216_2216_2216/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2216_2216_2216-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulle tasse dell’Ufficio federale dell’aviazione civile
 (OTA)
-del 25 settembre 1989 (Stato 27 maggio 2003)
+del 25 settembre 1989 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 capoverso 3 della legge federale del 21 dicembre 19481
@@ -47,12 +47,7 @@ mente ripetuto.
 
 si le spese che ne risultano, ma soltanto sino a concorrenza dell’importo della tassa
 d’esame.
-Art. 3
 
-Delega a terzi
-
-Per le funzioni di sorveglianza delegate a terzi sono parimenti riscosse tasse secondo
-la presente ordinanza.
 RU 1989 2216
 1
 RS 748.0
@@ -68,10 +63,15 @@ RS 748.217.1
 1
 
 748.112.11
-
-Art. 4
+Art. 3
 
 Aviazione
+
+Delega a terzi
+
+Per le funzioni di sorveglianza delegate a terzi sono parimenti riscosse tasse secondo
+la presente ordinanza.
+Art. 4
 
 Esenzione dalle tasse
 
@@ -97,9 +97,9 @@ Art. 7
 Riduzione e condono della tassa
 
 1 Per gli esami parziali o completivi, la tassa è ridotta della metà.
-2 Se, in un unico procedimento, sono svolti diversi esami, è fatturato solo la tassa
+2 Se, in un unico procedimento, sono svolti diversi esami, è fatturato solo la tassa più
 
-più elevata di un singolo esame.
+elevata di un singolo esame.
 3 In
 
 casi eccezionali l’Ufficio può, consultata l’Amministrazione federale delle
@@ -109,6 +109,12 @@ Art. 8
 Spese
 
 Sono considerati spese i costi supplementari per una determinata prestazione, segnatamente:
+
+6
+7
+
+2
+
 a.
 
 onorari giusta l’ordinanza del 1° ottobre 19737 sulle indennità ai membri
@@ -129,26 +135,18 @@ d.
 spese di porto, spese telefoniche, telegrafiche, e quelle di telescrivente e di
 telefax ecc.;
 
+Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5219).
+[RU 1973 1559, 1989 50, 1996 518 art. 72 n. 2. RU 1996 1651 art. 21 lett. b]. Vedi ora
+l’O del del 12 dic. 1996 sulle diarie e indennità dei membri delle commissioni,
+extraparlamentari (RS 172.311).
+
+Tasse dell'Ufficio federale dell'aviazione civile
+
+748.112.11
+
 e.8 le spese di viaggio in Svizzera, fatturate se la tassa è calcolata secondo il
 tempo impiegato. In tal caso, si fattura una somma forfettaria di 100 franchi.
-
-6
-7
-
-8
-
-2
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5219).
-[RU 1952 78, 1957 875, 1970 1 932. RU 1973 1559 art. 12 cpv. 1]. Ora: sono stabilite
-secondo l’O del del 12 dic. 1996 sulle diarie e indennità dei membri delle commissioni,
-extraparlamentari (RS 172.311).
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5219).
-
-Tasse dell’Ufficio federale dell’aviazione civile
-
 f.
 
 spese di viaggio e di trasporto all’estero;
@@ -158,8 +156,6 @@ g.
 spese per lavori che l’Ufficio affida a terzi.
 
 Art. 9
-
-748.112.11
 
 Preventivo
 
@@ -175,7 +171,8 @@ Decisione e rimedi giuridici
 
 1 In linea di massima l’Ufficio decide la tassa appena ha fornito la prestazione.
 2 Entro 30 giorni può essere inoltrato ricorso contro la decisione al Dipartimento
-federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni9. Sono applicabili le disposizioni della procedura amministrativa federale.
+federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni9. Sono
+applicabili le disposizioni della procedura amministrativa federale.
 
 Art. 12
 
@@ -208,15 +205,16 @@ Art. 14
 Informazioni
 
 Per informazioni scritte dettagliate è riscossa una tassa secondo il tempo impiegato.
-
+8
 9
 
+Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5219).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
 3
 
 748.112.11
-
 Art. 15
 
 Aviazione
@@ -231,6 +229,7 @@ operazioni di volo (NOTAM), le circolari d’informazione aeronautica (AIC) e le
 comunicazioni tecniche. I manuali e le altre pubblicazioni dell’Ufficio possono essere
 ottenuti presso l’Ufficio centrale federale degli stampati e del materiale.
 2 Le carte aeronautiche 1:500 000, 1:300 000 come pure l’edizione civile della carta
+
 nazionale 1 : 100 000 con sovrastampa degli ostacoli alla navigazione aerea possono
 essere ottenute presso i punti di vendita ufficiali di carte dell’Ufficio federale di
 topografia, che ne fissa il prezzo.
@@ -269,7 +268,7 @@ i nuovi atti di diritto aereo o gli emendamenti per gli esperti designati dall�
 
 748.112.11
 
-Tasse dell’Ufficio federale dell’aviazione civile
+Tasse dell'Ufficio federale dell'aviazione civile
 
 Sezione 3: Apparecchi aeronautici
 Art. 16
@@ -281,16 +280,15 @@ Esame di prototipo ed esame parziale di prototipo
 di base, una tassa supplementare secondo il tempo impiegato, fino a concorrenza del
 massimo prescritto. Sono calcolate in funzione del tempo impiegato le ore d’esame
 della documentazione, l’esecuzione di collaudi e l’esame per le prese in consegna.
-2 Per
+2 Per gli esami di prototipo degli aeromobili della categoria standard vengono riscos-
 
-gli esami di prototipo degli aeromobili della categoria standard vengono
-riscosse le tasse seguenti:
+se le tasse seguenti:
+
+a.10 Grandi aeromobili (esigenze di navigabilità
+per aeromobili da trasporto)
+
 Tassa di base
 Fr.
-
-a.10 Grandi aeromobili (esigenze di navigabilità per
-aeromobili da trasporto)
-27 500. —
 
 Tassa supplementare secondo il
 tempo impiegato
@@ -298,20 +296,26 @@ tempo impiegato
 massimo)
 Fr.
 
-700 000. —
+27 500.–
 
-b.11 Piccoli aeromobili (esigenze di navigabilità
+700 000.–
+
+b.11
+
+Piccoli aeromobili (esigenze di navigabilità
 per gli aeromobili della categoria normale,
 utilitaria e per l’acrobazia)
 
-13 750. —
+13 750.–
 
-700 000.—
+700 000.–
 
 c.
 
 Aeromobili delle categorie menzionate sotto
-la lettera b, ma di una massa massima ammissibile al decollo di 2000 kg
+la lettera b, ma di una massa massima
+ammissibile al decollo di 2000 kg
+
 13 750.—
 
 62 500.—
@@ -346,25 +350,15 @@ Aerostati
 
 6 875.—
 
-12 500.—12
+12 500.—.12
 
 3 Per gli esami di prototipo degli aeromobili della categoria speciale vengono riscos-
 
 se le tasse seguenti:
-a.
 
 10
 11
 12
-
-Per gli aeromobili a motore costruiti da
-1 375.—
-dilettanti
-Per l’esame dei documenti di costruzione,
-la sorveglianza dell’esecuzione e la preparazione dei documenti per l’esame finale, eseguiti da un’organizzazione designata dall’ufficio,
-la tassa è dimezzata.
-
-5 000.—
 
 Nuovo testo giusta il n. I dell’O del 14 mag. 2003 (RU 2003 1195).
 Nuovo testo giusta il n. I dell’O del 14 mag. 2003 (RU 2003 1195).
@@ -375,18 +369,22 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 199
 
 748.112.11
 
-Aviazione
+a.
+
+Per gli aeromobili a motore costruiti da
+dilettanti
+Per l’esame dei documenti di costruzione,
+la sorveglianza dell’esecuzione e la preparazione dei documenti per l’esame finale,
+eseguiti da un’organizzazione designata
+dall’ufficio, la tassa è dimezzata.
 
 b.
 
 Per gli alianti costruiti da dilettanti
-690.—
-Per l’esame di documenti di costruzione, la sorveglianza dell’esecuzione e la preparazione dei
-documenti dell’esame finale, eseguito da
-un’organizzazione designata dall’ufficio, la tassa
-è dimezzata.
-
-2 500.—
+Per l’esame di documenti di costruzione, la
+sorveglianza dell’esecuzione e la preparazione dei documenti dell’esame finale, eseguito
+da un’organizzazione designata dall’ufficio, la
+tassa è dimezzata.
 
 c.
 
@@ -394,53 +392,54 @@ Per gli esami di prototipo di altri aeromobili
 della categoria speciale (Restricted, Antique,
 Limited)
 
-12 500.—13
-
-1375.—
-
-4 Per gli esami parziali di prototipo di aeromobili è riscossa una tassa corrispondente
-
-al tempo impiegato che non superi però la tassa supplementare stabilita nel capoverso 2:
-5 Per
-
-gli esami di prototipo e gli esami parziali di prototipo di altri apparecchi
-aeronautici e parti d’aeromobili vengono riscosse le tasse seguenti:
-
-Art. 1715
+Aviazione
 
 Tassa di base
+Fr.
 
 Tassa supplementare secondo il
 tempo impiegato
 (ammontare
 massimo)
-
 Fr.
 
+1375.—
+
+5 000.—
+
+690.—
+
+2 500.—
+
+1375.—
+
+12 500.—.13
+
+4 Per gli esami parziali di prototipo di aeromobili è riscossa una tassa corrispondente
+
+al tempo impiegato che non superi però la tassa supplementare stabilita nel capoverso 2:
+5 Per gli esami di prototipo e gli esami parziali di prototipo di altri apparecchi aero-
+
+nautici e parti d’aeromobili vengono riscosse le tasse seguenti:
+
+13
+14
+
+6
+
+Tassa di base
+Fr.
+
+Tassa supplementare secondo il
+tempo impiegato
+(ammontare
+massimo)
 Fr.
 
 690.—
 
-12 500.—14
+12 500.—.14
 
-Esami di riproduzione ed esami parziali di riproduzione
-
-1 Per gli esami di riproduzione d’aeromobili è riscossa una tassa di 2065 franchi.
-2 Per gli esami parziali di riproduzione d’aeromobili e per gli esami di riproduzione
-e gli esami parziali di riproduzione di altri apparecchi aeronautici è riscossa una
-tassa corrispondente al tempo impiegato, ma al massimo di 2065 franchi.
-3 Per gli esami di riproduzione semplificati è riscossa una tassa corrispondente al
-
-tempo impiegato, ma al massimo di 2065 franchi.
-
-13
-14
-15
-
-6
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5219).
 Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5219).
 Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
@@ -448,13 +447,26 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 199
 
 748.112.11
 
-Tasse dell’Ufficio federale dell’aviazione civile
+Tasse dell'Ufficio federale dell'aviazione civile
 
+Art. 1715
+
+Esami di riproduzione ed esami parziali di riproduzione
+
+1 Per gli esami di riproduzione d’aeromobili è riscossa una tassa di 2065 franchi.
+2 Per gli esami parziali di riproduzione d’aeromobili e per gli esami di riproduzione
+
+e gli esami parziali di riproduzione di altri apparecchi aeronautici è riscossa una
+tassa corrispondente al tempo impiegato, ma al massimo di 2065 franchi.
+3 Per gli esami di riproduzione semplificati è riscossa una tassa corrispondente al
+
+tempo impiegato, ma al massimo di 2065 franchi.
 Art. 18
 
 Esami d’entrata
 
 1 Per gli esami d’entrata d’aeromobili sono riscosse le tasse seguenti:
+Fr.
 
 a.
 
@@ -462,22 +474,17 @@ b.
 
 Per gli aeromobili, esclusi gli aerostati per kg di massa
 massima al decollo
-
-Fr.
-
 ma al massimo
 
-11 000.—
-
 1.55
+11 000.—
 
 Per gli aerostati per kg di massa massima ammissibile al
 decollo
+ma al massimo
 
 1.55
 1 375.—16
-
-ma al massimo
 
 2 Per gli esami d’entrata di altri apparecchi aeronautici è riscossa una tassa corri-
 
@@ -491,52 +498,31 @@ Misurazioni del rumore
 
 L’Ufficio, se procede esso stesso a misurazioni del rumore, fattura al richiedente le
 tasse seguenti:
-a.17 Per gli aerei a elica il cui peso massimo ammissibile al
-decollo non supera 9000 kg
-b.
-Art. 20
-
 Fr.
 
-1240.—
+a.17
+b.
 
-Per gli altri aeromobili, una tassa secondo il tempo impiegato.
+Art. 20
+
+Per gli aerei a elica il cui peso massimo ammissibile al
+decollo non supera 9000 kg
+
+1240.—.
+
+Per gli altri aeromobili, una tassa secondo il tempo
+impiegato.
 Tassa di sorveglianza
 
 1 Per la sorveglianza tecnica, compresi gli esami ulteriori, sono riscosse dall’eser-
 
 cente il 1° gennaio di ogni anno le tasse seguenti:
-a.
-
-b.
-
-Per gli aeromobili a motore equipaggiati per il volo strumentale, per kg di massa massima ammissibile al decollo
-
-Fr.
-
-ma per ogni aeromobile al massimo
-
-8250.—
-
-Per gli aeromobili a motore equipaggiati per il volo a vista,
-compresi i motoveleggiatori, per kg di massa massima ammissibile al decollo
-ma per ogni aeromobile al massimo
-
-c.
-
+15
 16
 17
 
-–.85
-
-–.45
-2065.—
-
-Per gli alianti
-per kg di massa massima ammissibile al decollo
-
-–.45
-
+Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5219).
 Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5219).
 Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
@@ -546,23 +532,51 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 199
 
 748.112.11
 
-d.
-
 Aviazione
+
+Fr.
+
+a.
+
+b.
+
+Per gli aeromobili a motore equipaggiati per il volo
+strumentale, per kg di massa massima ammissibile al decollo
+ma per ogni aeromobile al massimo
+
+–.85
+8250.—
+
+Per gli aeromobili a motore equipaggiati per il volo a vista,
+compresi i motoveleggiatori, per kg di massa massima
+ammissibile al decollo
+ma per ogni aeromobile al massimo
+
+–.45
+2065.—
+
+c.
+
+Per gli alianti
+per kg di massa massima ammissibile al decollo
+
+–.45
+
+d.
 
 Per gli aerostati
 per kg di massa massima ammissibile al decollo
 ma al massimo
 
-Fr.
-
 –.40
-500.—18
+500.—.18
 
 2 Per gli esami ulteriori di altri aeromobili, motori non montati, eliche e altri oggetti
+
 d’equipaggiamento, è riscossa una tassa corrispondente al tempo impiegato, ma al
 massimo di 550 franchi.19
 3 Se un esame stabilito nell’ambito della sorveglianza tecnica corrente può essere
+
 eseguito per motivi di cui solo l’esercente dell’apparecchio aeronautico è responsabile, per il nuovo esame è riscossa una tassa corrispondente al tempo impiegato.
 4 Se i documenti di bordo di un aeromobile sono rimasti presso l’Ufficio per almeno
 
@@ -571,10 +585,13 @@ per ogni mese intero, alla fine dell’anno civile. Se, nel corso dell’anno, l
 di un aeromobile è cancellata dalla matricola, un tredicesimo della tassa pagata è
 rimborsato per ogni mese intero restante. La tassa annua netta ammonta almeno a
 30 franchi.20
-5 Se nel corso dell’anno, avviene un cambiamento d’esercente in Svizzera, in assenza d’accordo tra gli esercenti e su domanda del vecchio esercente, un tredicesimo
-della tassa sarà rimborsato a quest’ultimo per ogni mese intero restante, rispettivamente addebitato al nuovo esercente.
-6 Quando riprende i documenti di bordo che erano rimasti presso l’Ufficio, l’esercente versa una tassa di 100 franchi.21
+5 Se nel corso dell’anno, avviene un cambiamento d’esercente in Svizzera, in assen-
 
+za d’accordo tra gli esercenti e su domanda del vecchio esercente, un tredicesimo
+della tassa sarà rimborsato a quest’ultimo per ogni mese intero restante, rispettivamente addebitato al nuovo esercente.
+6 Quando riprende i documenti di bordo che erano rimasti presso l’Ufficio, l’eser-
+
+cente versa una tassa di 100 franchi.21
 Art. 21
 
 Pesature e prova dei materiali
@@ -582,29 +599,10 @@ Pesature e prova dei materiali
 1 Per la pesatura di aeromobili sono riscosse, per quanto siano utilizzate bilance
 
 dell’Ufficio, le tasse seguenti:
-Fr.
-
-a.
-
-pesatura di alianti, compresa la valutazione
-
-b.
-
-pesatura di aeroplani e d’elicotteri, compresa la valutazione
-
-210.—
-415.—22
-
-2 Per la prova dei materiali è riscossa una tassa corrispondente al tempo impiegato.
-3 Se sono utilizzati le bilance del richiedente per la valutazione della pesatura è
-
-riscossa una tassa corrispondente al tempo impiegato.
-
 18
 19
 20
 21
-22
 
 8
 
@@ -615,13 +613,29 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 199
 Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5219).
 Introdotto dal n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5219).
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5219).
 
 748.112.11
 
-Tasse dell’Ufficio federale dell’aviazione civile
+Tasse dell'Ufficio federale dell'aviazione civile
 
+Fr.
+
+a.
+
+pesatura di alianti, compresa la valutazione
+
+210.—
+
+b.
+
+pesatura di aeroplani e d’elicotteri, compresa la valutazione
+
+415.—.22
+
+2 Per la prova dei materiali è riscossa una tassa corrispondente al tempo impiegato.
+3 Se sono utilizzati le bilance del richiedente per la valutazione della pesatura è
+
+riscossa una tassa corrispondente al tempo impiegato.
 Art. 22
 
 Iscrizioni nella matricola e altre prestazioni
@@ -630,10 +644,10 @@ Iscrizioni nella matricola e altre prestazioni
 
 l’allestimento di documenti e per altre prestazioni sono riscosse le tasse
 seguenti:
+Fr.
+
 a.23 prenotazione di un contrassegno d’immatricolazione nella
 matricola
-
-Fr.
 
 85.—
 
@@ -644,28 +658,29 @@ d’esercente
 aeromobili di una massa massima ammissibile al
 decollo inferiore a 5700 kg
 
+85.—
+
 2.
 
 aeromobili di una massa massima ammissibile al
 decollo compresa tra 5700 e 20 000 kg
+
+100.—
 
 3.
 
 aeromobili di una massa massima ammissibile al
 decollo superiore a 20 000 kg
 
-85.—
-100.—
-
 120.—
 
-c.25
-
-dichiarazione di cancellazione dalla matricola
-
+c.25 dichiarazione di cancellazione dalla matricola
 d.
 
-allestimento o modificazione di un manuale di volo dell’aeromobile (AFM):
+85.—
+
+allestimento o modificazione di un manuale di volo
+dell’aeromobile (AFM):
 tassa corrispondente al tempo impiegato
 
 e.26 autorizzazione speciale per l’utilizzazione dello spazio aereo
@@ -673,30 +688,17 @@ svizzero
 
 85.—
 
-85.—
-
 2 Se un aeromobile è cancellato d’ufficio dalla matricola, il proprietario è tenuto a
+
 versare la tassa.
-3 Se l’aeromobile distrutto non è più ricostruito, nessuna tassa è riscossa per la dichiarazione di cancellazione.
-4 Un’autorizzazione speciale per l’uso dello spazio aereo svizzero è accordata gratuitamente agli Stati terzi e alle Nazioni Unite; le imprese estere di trasporti aerei
-beneficiano parimenti di quest’esenzione, se è data la reciprocità.
+3 Se l’aeromobile distrutto non è più ricostruito, nessuna tassa è riscossa per la
 
-Art. 2327
-
-Licenze delle imprese di manutenzione d’aeromobili
-
-1 Per l’esame in vista della concessione della licenza d’impresa di manutenzione di
-
-aeromobili è riscossa, oltre alla tassa di base, una tassa supplementare in funzione
-del tempo impiegato, fino a concorrenza dell’ammontare massimo. Sono calcolate in
-funzione del tempo impiegato le ore d’esame dei documenti e le ore d’esame
-dell’impresa.
-
+dichiarazione di cancellazione.
+22
 23
 24
 25
 26
-27
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5219).
@@ -715,42 +717,68 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 199
 
 Aviazione
 
+4 Un’autorizzazione speciale per l’uso dello spazio aereo svizzero è accordata gratui-
+
+tamente agli Stati terzi e alle Nazioni Unite; le imprese estere di trasporti aerei
+beneficiano parimenti di quest’esenzione, se è data la reciprocità.
+Art. 2327
+
+Licenze delle imprese di manutenzione d’aeromobili
+
+1 Per l’esame in vista della concessione della licenza d’impresa di manutenzione di
+
+aeromobili è riscossa, oltre alla tassa di base, una tassa supplementare in funzione
+del tempo impiegato, fino a concorrenza dell’ammontare massimo. Sono calcolate in
+funzione del tempo impiegato le ore d’esame dei documenti e le ore d’esame
+dell’impresa.
 2 Per la concessione della licenza sono riscosse le tasse seguenti:
-Per un effettivo
+Tassa di base
+Fr.
+
+Tassa supplementare in funzione del
+tempo impiegato
+(ammontare
+massimo)
+Fr.
 
 di 5 persone al massimo
+
+800.—
+
+2 200.—
+
 di 6 a 20 persone
+
+1200.—
+
+2 900.—
+
 di 21 a 48 persone
+
+2200.—
+
+10 400.—
+
 di 49 a 102 persone
+
+4200.—
+
+19 800.—
+
 di 103 a 210 persone
+
+8000.—
+
+32 150.—
+
 di più di 211 persone
 
-Tassa di base
+9600.—
 
-Tassa supplementare in
-funzione del tempo
-impiegato (ammontare
-massimo)
-
-Fr.
-
-Fr.
-
-800
-1200
-2200
-4200
-8000
-9600
-
-2 200
-2 900
-10 400
-19 800
-32 150
-38 600
+38 600.—
 
 3 Per l’estensione della licenza d’impresa di manutenzione di aeromobili, la tassa è
+
 riscossa in funzione del tempo impiegato; essa non deve tuttavia superare l’ammontare massimo della tassa supplementare di cui al capoverso 2.
 4 Per la sorveglianza corrente, compresi gli esami d’impresa, il titolare della licenza
 
@@ -762,6 +790,18 @@ versata è rimborsato per ogni mese restante.
 
 tempo impiegato; essa non deve tuttavia superare l’ammontare massimo della tassa
 supplementare secondo il capoverso 2.
+
+27
+
+10
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5219).
+
+748.112.11
+
+Tasse dell'Ufficio federale dell'aviazione civile
+
 Art. 2428
 
 Licenze e autorizzazioni delle aziende di costruzione
@@ -773,60 +813,62 @@ funzione del tempo impiegato, fino a concorrenza di un ammontare massimo. Sono
 calcolate in funzione del tempo impiegato, le ore d’esame dei documenti e le ore
 d’esame dell’azienda.
 2 Le tasse seguenti sono riscosse per la concessione d’una licenza d’azienda di
+
 costruzione d’aeromobili o di parti d’aeromobili:
+Tassa di base
+Fr.
 
-28
-
-10
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5219).
-
-748.112.11
-
-Tasse dell’Ufficio federale dell’aviazione civile
-
-Per un effettivo
+Tassa supplementare in funzione del
+tempo impiegato
+(ammontare
+massimo)
+Fr.
 
 di 5 persone al massimo
+
+800.—
+
+3 000.—
+
 di 6 a 20 persone
+
+1200.—
+
+4 100.—
+
 di 21 a 48 persone
+
+2200.—
+
+12 600.—
+
 di 49 a 102 persone
+
+4200.—
+
+24 000.—
+
 di 103 a 210 persone
+
+8000.—
+
+40 150.—
+
 di più di 211 persone
 
-Tassa di base
+9600.—
 
-Tassa supplementare in
-funzione del tempo
-impiegato (ammontare
-massimo)
+48 200.—
 
-Fr.
+3 Per il rilascio di un’autorizzazione di costruzione d’aeromobili o di parti d’aero-
 
-Fr.
-
-800
-1200
-2200
-4200
-8000
-9600
-
-3 000
-4 100
-12 600
-24 000
-40 150
-48 200
-
-3 Per il rilascio di un’autorizzazione di costruzione d’aeromobili o di parti
-d’aeromobili senza rilascio di una licenza d’azienda di costruzione, la tassa di base e
+mobili senza rilascio di una licenza d’azienda di costruzione, la tassa di base e
 l’ammontare massimo della tassa supplementare in funzione del tempo impiegato
 ammontano all’80 per cento degli importi indicati nel capoverso 2.
 4 Per l’estensione di una licenza d’azienda di costruzione o di un’autorizzazione per
-la costruzione d’aeromobili o di parti d’aeromobili, la tassa è riscossa in funzione
-del tempo impiegato; non deve tuttavia superare l’ammontare massimo della tassa
+
+la costruzione d’aeromobili o di parti d’aeromobili, la tassa è riscossa in funzione del
+tempo impiegato; non deve tuttavia superare l’ammontare massimo della tassa
 supplementare secondo il capoverso 2.
 5 Per la sorveglianza corrente, compresi gli esami d’azienda, sono riscosse le tasse
 seguenti il 1° gennaio dell’anno in corso:
@@ -842,18 +884,27 @@ una tassa ammontante all’80 per cento della tassa di base secondo il capoverso
 e di parti d’aeromobili.
 
 6 Nessuna tassa di sorveglianza è riscossa durante l’anno civile nel corso del quale la
+
 licenza o l’autorizzazione sono state rilasciate.
-7 Se la licenza o l’autorizzazione si estingue nel corso dell’anno, un tredicesimo
-della tassa versata è rimborsato per ogni mese intiero restante.
-8 Per il rilascio di un’autorizzazione speciale, è riscossa una tassa in funzione del
-tempo impiegato; essa non deve tuttavia superare l’ammontare massimo della tassa
-supplementare secondo il capoverso 2.
+
+28
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5219).
 
 11
 
 748.112.11
 
 Aviazione
+
+7 Se la licenza o l’autorizzazione si estingue nel corso dell’anno, un tredicesimo
+
+della tassa versata è rimborsato per ogni mese intiero restante.
+8 Per il rilascio di un’autorizzazione speciale, è riscossa una tassa in funzione del
+
+tempo impiegato; essa non deve tuttavia superare l’ammontare massimo della tassa
+supplementare secondo il capoverso 2.
 
 Sezione 4: Registro aeronautico
 Art. 2529
@@ -894,16 +945,9 @@ Radiazione o diminuzione dei diritti di pegno
 
 La tassa riscossa per la radiazione di un diritto di pegno o la diminuzione dell’importo del pegno è pari al 10 per cento di quella riscossa per costituire il pegno o
 aumentarne l’importo.
-Art. 3131
-
-Altre iscrizioni
-
-Una tassa di 35 a 305 franchi è riscossa corrispondentemente al tempo impiegato per
-ogni altra iscrizione nel registro aeronautico.
 
 29
 30
-31
 
 12
 
@@ -911,14 +955,18 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 199
 (RU 1995 5219).
 Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5219).
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5219).
 
-Tasse dell’Ufficio federale dell’aviazione civile
+Tasse dell'Ufficio federale dell'aviazione civile
 
-Art. 3232
+Art. 3131
 
 748.112.11
+
+Altre iscrizioni
+
+Una tassa di 35 a 305 franchi è riscossa corrispondentemente al tempo impiegato per
+ogni altra iscrizione nel registro aeronautico.
+Art. 3232
 
 Estratto, attestato
 
@@ -939,6 +987,10 @@ Fr.
 
 a.
 
+licenza di pilota privato
+1. esame teorico
+2. esame di volo
+
 b.
 
 c.
@@ -947,11 +999,9 @@ d.
 
 e.
 
+31
 32
 
-licenza di pilota privato
-1 esame teorico
-2. esame di volo
 licenza ristretta di pilota professionale
 1. esame teorico
 2. esame di volo,
@@ -984,17 +1034,15 @@ esami di transizione
 1. su aeroplano plurimotore con un pilota
 – esame teorico
 – esame di volo
-2. su aeroplano plurimotore con più piloti
-– esame teorico
-– esame di volo
 
 385.—
-
 155.—
 385.—
-235.—
-455.—
 
+385.—
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5219).
 Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5219).
 
@@ -1005,6 +1053,8 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 199
 Aviazione
 
 Fr.
+
+2.
 
 f.
 
@@ -1026,9 +1076,15 @@ i.
 
 14
 
+su aeroplano plurimotore con più piloti
+– esame teorico
+– esame di volo
+
+385.—
+235.—
+455.—
 125.—
 430.—
-
 305.—
 385.—
 
@@ -1051,19 +1107,17 @@ licenza di volovelista
 125.—
 125.—
 
+385.—
+605.—
+385.—
+455.—
+
 estensione della licenza di volovelista
 1. al volo acrobatico (esame di volo)
 2. al volo strumentale (volo nelle nubi)
 – esame teorico
 – esame di volo
 
-385.—
-605.—
-
-385.—
-455.—
-
-125.—
 70.—
 155.—
 
@@ -1083,6 +1137,8 @@ licenza di navigatore
 605.—
 605.—
 
+125.—
+
 m.33 licenza di radiotelefonista di volo esame al suolo
 (compresa la tassa d’esame)
 
@@ -1090,11 +1146,30 @@ m.33 licenza di radiotelefonista di volo esame al suolo
 
 n.
 
-licenza temporanea di meccanico di volo esame teorico
-
 605.—
 
+licenza temporanea di meccanico di volo esame teorico
+
+Nuovo testo giusta il n. II 53 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2779).
+
+Tasse dell'Ufficio federale dell'aviazione civile
+
+748.112.11
+
+Fr.
+
 o.
+
+p.
+
+q.
+
+r.
+
+s.
+
+t.
 
 licenza di meccanico di volo
 1. esame pratico o volo di controllo
@@ -1102,23 +1177,8 @@ licenza di meccanico di volo
 – esame teorico
 – esame pratico
 
-605.—
 305.—
 605.—
-
-Nuovo testo giusta il n. II 53 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2779).
-
-Tasse dell’Ufficio federale dell’aviazione civile
-
-748.112.11
-Fr.
-
-p.
-
-q.
-
-r.
 
 licenza di pilota d’aerostato
 1. esame teorico
@@ -1142,35 +1202,28 @@ licenza di pilota professionale d’elicottero
 3. estensione per decolli con nebbia bassa o nebbia alta
 – esame teorico
 – esame di volo
-
-s.
-
-t.
-
-385.—
-385.—
-155.—
-305.—
-
 permesso speciale di volo strumentale (elicottero)
 1. esame teorico
 2. esame di volo
 3. volo di controllo e rinnovo del permesso speciale
 – su elicottero con un solo pilota
 – su elicottero con più piloti
-
-385.—
-455.—
-
 licenza di pilota di aliante da pendio (cat. delta e parapendio)
 1. esame teorico
 2. esame di volo
 
-125.—
-125.—34
+605.—
 
 385.—
+385.—
+155.—
+305.—
+385.—
 605.—
+385.—
+455.—
+125.—
+125.—.34
 
 2 Il capoverso 1 si applica parimenti a qualsiasi esame di controllo.
 
@@ -1181,20 +1234,9 @@ sicurezza aerea
 
 Per gli esami e gli esami d’estensione del personale di manutenzione e per il rilascio
 delle licenze del personale della sicurezza aerea sono riscosse le tasse seguenti:
-a.
 
 34
 35
-
-personale di manutenzione: meccanici d’aeromobili,
-controllori d’aeromobili e specialisti
-1 esame teorico
-2. esame di volo
-
-Fr.
-
-235.—
-235.—
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5219).
@@ -1209,21 +1251,27 @@ Aviazione
 
 Fr.
 
+a.
+
 b.
 
 Art. 35
 
+personale di manutenzione: meccanici d’aeromobili,
+controllori d’aeromobili e specialisti
+1. esame teorico
+2. esame di volo
+
+235.—
+235.—
+
 personale della sicurezza aerea:
 controllori della circolazione aerea
-
-100.—
-
 assistenti controllori della circolazione aerea
-
-100.—
-
 controllori dell’area di traffico
 
+100.—
+100.—
 100.—
 
 Casi particolari
@@ -1299,6 +1347,21 @@ stabilito mediante ordinatore o rilascio di un duplicato
 
 35.—
 
+h.
+
+36
+
+16
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5219).
+
+Tasse dell'Ufficio federale dell'aviazione civile
+
+748.112.11
+
+Fr.
+
 i.
 
 rilascio di una licenza di membro d’equipaggio
@@ -1312,48 +1375,34 @@ tassa secondo il tempo impiegato ma almeno
 
 36.—
 
-h.
-
-36
-
-16
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5219).
-
-Tasse dell’Ufficio federale dell’aviazione civile
-
-748.112.11
-Fr.
-
 l.
 
 esame di una domanda e rilascio o rinnovo di un riconoscimento
-globale di licenze estere di pilota per l’esercizio di un aeromobile
-immatricolato in Svizzera la cui massa massima ammissibile al
-decollo:
+globale di licenze estere di pilota per l’esercizio di un aeromobile immatricolato in Svizzera la cui massa massima
+ammissibile al decollo:
 1. è inferiore a 5700 kg
 200.—
 2. è inferiore a 20 000 kg
 400.—
 3. è superiore a 20 000 kg
-600.—37
+600.—.37
 
 2 ...38
-3 Se determinate licenze devono essere sostituite in seguito a modifiche della
+3 Se
+
+determinate licenze devono essere sostituite in seguito a modifiche della
 legislazione aerea, l’Ufficio fissa un periodo durante il quale il rilascio è gratuito.
 
 Sezione 6: Autorizzazioni di polizia aerea
 Art. 37
 1 Per il rilascio di autorizzazioni di polizia aerea sono riscosse le tasse seguenti:
+Fr.
 
 a.
 
-b.
-
-38
-
-Fr.
+autorizzazione d’una manifestazione aeronautica pubblica
+1. per la prima giornata
+2. per ogni successiva giornata iniziata
 
 605.—
 275.—
@@ -1366,8 +1415,8 @@ con la partecipazione di aeromobili militari esteri
 1240.—
 455.—
 
-autorizzazione per alianti da pendio, delta, paracaduti ascendenti,
-palloni frenati e aeromobili senza occupante
+autorizzazione per alianti da pendio, delta, paracaduti
+ascendenti, palloni frenati e aeromobili senza occupante
 – una tassa minima di
 – e massima di
 
@@ -1388,27 +1437,12 @@ durata determinata)
 
 155.—
 
-f.
-
-autorizzazione per il lancio di oggetti da aeromobili (una tassa
-per un numero determinato di voli o per una durata determinata)
-
-155.—
-
-g.
-
-autorizzazione per lo spargimento o la diffusione di sostanze,
-prodotti o oggetti da aeromobili
-
-455.—
+b.
 
 c.
 
 37
-
-autorizzazione d’una manifestazione aeronautica pubblica
-1. per la prima giornata
-2. per ogni successiva giornata iniziata
+38
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5219).
@@ -1422,6 +1456,15 @@ Aviazione
 
 Fr.
 
+f.
+
+autorizzazione per il lancio di oggetti da aeromobili (una tassa
+per un numero determinato di voli o per una durata determinata)
+
+g.
+
+...39
+
 h.
 
 autorizzazione di voli al di sotto delle quote minime
@@ -1429,23 +1472,26 @@ regolamentari a scopo commerciale
 
 180.—
 
-i.
-
 autorizzazione di voli al di sotto delle quote minime
 regolamentari a scopo non commerciale
 
 140.—
 
+i.
 k.
 
+l.
+
 autorizzazione di atterraggi esterni, a scopo commerciale
-1. in generale, per un anno (art. 50 cpv. 1 dell’ordinanza
-del 23 novembre 199439 sull’infrastruttura aeronautica,
-OSIA)
+1. in generale, per un anno (art. 50 cpv. 1 dell’O del
+23 nov. 199440 sull’infrastruttura aeronautica, OSIA)
 2. a un’altitudine superiore a 1100 m e fuori delle zone
 d’atterraggio designate, in ogni caso particolare
 (art. 8 cpv. 5 LNA)
 
+155.—
+
+180.—
 305.—
 
 autorizzazione di atterraggi esterni a scopo non commerciale
@@ -1453,14 +1499,10 @@ autorizzazione di atterraggi esterni a scopo non commerciale
 140.—
 
 m. autorizzazioni eccezionali secondo l’articolo 3 dell’ordinanza
-del 23 febbraio 199440 sulle restrizioni d’esercizio degli aerei a
+del 23 febbraio 199441 sulle restrizioni d’esercizio degli aerei a
 reazione al fine di limitare l’inquinamento fonico
 
-140.—41
-
-l.
-
-180.—
+140.—.42
 
 2 Se l’autorizzazione di cui al capoverso 1, lettere a e b non è utilizzata, la tassa è
 
@@ -1469,35 +1511,66 @@ rimborsata, su domanda scritta, al massimo sino alla metà.
 Sezione 7: Voli commerciali e scuole per il personale aeronautico
 Art. 38
 1 Per il rilascio di una concessione di eseguire trasporti professionali di persone e di
+
 cose su linee aeree esercitate regolarmente, per il rilascio di un’autorizzazione ad
 eseguire altri voli commerciali e per l’esercizio di una scuola d’istruzione del personale aeronautico, sono riscosse le tasse seguenti:
+
+39
+
+40
+41
+42
+
+18
+
+Abrogata dal n. II 5 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
+in relazione con l’entrata in vigore della legge sui prodotti chimici, con effetto dal
+1° ago. 2005 (RU 2005 2695).
+RS 748.131.1
+RS 748.121.12
+Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5219).
+
+Tasse dell'Ufficio federale dell'aviazione civile
+
+748.112.11
+
 Fr.
 
 a.
+
+b.
+
+c.
 
 concessione generale d’esercizio:
 1. per il rilascio
 2. per un rinnovo o una modificazione
 3. per una modificazione della tavola delle linee
-
-b.
-
-39
-40
-41
-
-18
-
 concessione individuale
 1. per il conferimento di una rotta
 2. per il conferimento di più rotte
 – per la prima rotta
 – per ogni rotta supplementare
-
-RS 748.131.1
-RS 748.121.12
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5219).
+3. per un rinnovo o una modificazione
+Qualora il rilascio, il rinnovo o la modificazione richiedano un
+importante sovrappiù di lavoro, la tassa supplementare è
+riscossa in funzione del tempo impiegato.
+autorizzazione generale d’esercizio per voli commerciali:
+1. rilascio
+– per aeromobili di una massa massima ammissibile al
+decollo non superiore ai 15 000 kg
+– per aeromobili di una massa massima ammissibile al
+decollo superiore a 15 000 kg
+2. proroga
+– per aeromobili di una massa massima ammissibile
+al decollo non superiore ai 15 000 kg
+– per aeromobili di una massa massima ammissibile al
+decollo superiore ai 15 000 kg
+3. modificazione
+Qualora il rilascio, la proroga o la modificazione esigano un
+importante sovrappiù di lavoro, è riscossa una tassa
+corrispondente al tempo impiegato.
 
 7565.—
 2340.—
@@ -1505,41 +1578,13 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 199
 3850.—
 3500.—
 1000.—
-
-Tasse dell’Ufficio federale dell’aviazione civile
-
-3.
-
-per un rinnovo o una modificazione
-
-748.112.11
-
 2340.—
-Fr.
 
-Qualora il rilascio, il rinnovo o la modificazione richiedano un
-importante sovrappiù di lavoro, la tassa supplementare è riscossa
-in funzione del tempo impiegato.
-c.
-
-autorizzazione generale d’esercizio per voli commerciali:
-1. rilascio
-– per aeromobili di una massa massima ammissibile al
-decollo non superiore ai 15 000 kg
 1240.—
-– per aeromobili di una massa massima ammissibile al
-decollo superiore a 15 000 kg
 3850.—
-2. proroga
-– per aeromobili di una massa massima ammissibile
-al decollo non superiore ai 15 000 kg
 605.—
-– per aeromobili di una massa massima ammissibile al decollo superiore ai 15 000 kg
 2340.—
-3. modificazione
 305.—
-Qualora il rilascio, la proroga o la modificazione esigano un
-importante sovrappiù di lavoro, è riscossa una tassa corrispondente al tempo impiegato.
 
 d.
 
@@ -1561,7 +1606,7 @@ massa massima ammissibile al decollo
 1. non superiore ai 2500 kg
 2. non superiore ai 5700 kg
 3. non superiore ai 20 000 kg
-1. superiore a 20 000 kg
+4. superiore a 20 000 kg
 
 85.—
 125.—
@@ -1570,14 +1615,18 @@ massa massima ammissibile al decollo
 
 f.
 
+19
+
+748.112.11
+
+Aviazione
+
+Fr.
+
 g.
 
-h.
-
-42
-
 rilascio di un’autorizzazione per decolli e atterraggi notturni
-(art. 39 cpv. 2 lett. b n. 1 OSIA42
+(art. 39 cpv. 2 lett. b n. 1 OSIA43)
 1. con aeromobili di una massa massima ammissibile al
 decollo non superiore ai 15 000 kg
 2. con aeromobili di una massa massima ammissibile al
@@ -1585,72 +1634,80 @@ decollo superiore ai 15 000 kg
 
 305.—
 
+h.
+
 rilascio di un’autorizzazione di impiegare personale estero
 (art. 102 cpv. 1 lett. g dell’ordinanza del 14 nov. 1973 sulla
 navigazione aerea, ONA)
 
 320.—
 
-85.—
-
-RS 748.131.1
-
-19
-
-748.112.11
-
 i.
-k.
-l.
-
-Aviazione
 
 rilascio di un’autorizzazione di registrare un aeromobile nella
 matricola (art. 3 cpv. 2 ONA)
 
 500.—
 
+k.
+
 rilascio di un’autorizzazione per l’utilizzazione di aeromobili
 esteri (art. 102 cpv. 5 o 116 ONA)
 
 305.—
+
+l.
 
 rilascio di un’autorizzazione eccezionale secondo l’articolo 102
 capoverso 4 o 115 capoverso 4 ONA
 
 500.—
 
+85.—
+
 m. autorizzazione d’esercizio di una scuola (compresa
 l’approvazione del regolamento della scuola)
 1. per il rilascio a:
 – scuola di volo a motore (aeroplani ed elicotteri)
+3025.—
 – scuola di volo a vela
+1515.—
 – scuola di pilota d’aerostato
+760.—
 2. proroga dell’autorizzazione
+385.—
 3. per una modifica dell’autorizzazione, in quanto questa non
 sia ordinata dall’Ufficio
-4. per un’approvazione di una modificazione del regolamento
-della scuola, in quanto questa non sia ordinata dall’Ufficio
-
-3025.—
-1515.—
-760.—
 385.—
-385.—
-385.—43
+4. per un’approvazione di una modificazione del
+regolamento della scuola, in quanto questa non sia
+385.—.44
+ordinata dall’Ufficio
+1bis Per il rilascio d’autorizzazioni ai sensi dell’ordinanza dell’8 settembre 199745
+concernente l’esercizio di aeromobili nel trasporto aereo commerciale (OJAROPS 1) sono riscosse le tasse seguenti:
 
-1bis Per il rilascio d’autorizzazioni ai sensi dell’ordinanza dell’8 settembre 199744
-
-concernente l’esercizio di aeromobili nel
-(OJAR-OPS 1) sono riscosse le tasse seguenti:
-
+43
 44
+45
 
 20
 
-aereo
+RS 748.131.1
+Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5219).
+RS 748.127.8
 
-commerciale
+748.112.11
+
+Tasse dell'Ufficio federale dell'aviazione civile
+
+a.
+
+b.
+
+c.
+
+d.
 
 Tassa minima
 Fr.
@@ -1664,79 +1721,83 @@ secondo il tempo impiegato
 1. per il rilascio
 2. per un rinnovo o una modifica
 
-600.–
-300.–
+600.—
+300.—
 
-100 000.–
-10 000.–
+100 000.—
+10 000.—
 
-b.
+sorveglianza operativa e autorizzazioni
+speciali ed eccezionali, secondo il tempo
+impiegato
 
-sorveglianza operativa e autorizzazioni speciali ed eccezionali, secondo il tempo impiegato
+300.—
 
-300.–
-
-10 000.–
-
-c.
+10 000.—
 
 autorizzazione supplementare ai sensi
 dell’OJAR-OPS 1 per ogni tipo di aeromobile, secondo il tempo impiegato
 1. per il rilascio
 2. per un rinnovo o una modifica
 
-300.–
-200.–
+300.—
+200.—
 
-1 000.–
-1 000.–
-
-a.
-
-43
-
-trasporto
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5219).
-RS 748.127.8
-
-748.112.11
-
-Tasse dell’Ufficio federale dell’aviazione civile
-
-d.
+1 000.—
+1 000.—
 
 altre autorizzazioni commerciali ed esami
 ai sensi dell’OJAR-OPS 1, secondo il tempo
 impiegato
 
-150.–
+150.—
 
-5 000.–45
+5 000.—.46
 
-2 Queste
+2 Queste somme non comprendono le tasse per autorizzazioni di polizia aerea secon-
 
-somme non comprendono le tasse per autorizzazioni di polizia aerea
-secondo l’articolo 37.
-3 Non è riscossa tassa per il rilascio di concessioni o autorizzazioni a imprese
-straniere di trasporti aerei, se è data la reciprocità.
+do l’articolo 37.
+3 Non è riscossa tassa per il rilascio di concessioni o autorizzazioni a imprese stra-
+
+niere di trasporti aerei, se è data la reciprocità.
 
 Sezione 8: Aerodromi, impianti di sicurezza aerea e aree d’atterraggio
-in montagna46
-Art. 3947
+in montagna47
+Art. 3948
 
 Aeroporti e impianti di sicurezza aerea
 
-1 Nell’ambito della procedura ordinaria prevista nell’OSIA48 per le concessioni di
+1 Nell’ambito della procedura ordinaria prevista nell’OSIA49 per le concessioni di
 
 aeroporti e d’impianti di sicurezza aerea, la tassa è calcolata in funzione del tempo
 impiegato; essa tuttavia non è né inferiore né superiore agli ammontari minimi e
 massimi seguenti:
 
+46
+47
 48
+49
 
+Introdotto dal n. I dell’O del 14 mag. 2003 (RU 2003 1195).
+Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5219).
+Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5219).
+RS 748.131.1
+
+21
+
+748.112.11
+
+Aviazione
+
+Tassa minima
 Fr.
+
+Tassa massima
+Fr.
+
+a.
 
 esame di una domanda di concessione
 
@@ -1776,65 +1837,36 @@ concessione quadro
 4 000.—
 1 000.—
 
-d.
-
-47
-
-Tassa massima
-
-Fr.
-
-a.
-
-c.
-
-45
-46
-
-Tassa minima
-
-e.
-
 approvazione del regolamento d’esercizio
 nell’ambito di una procedura di concessione
 
 400.—
 
-1 000.—
+1000.—
 
-f.
-
-approvazione di una modificazione del regolamento d’esercizio nell’ambito di una procedura
-di concessione
+approvazione di una modificazione del
+regolamento d’esercizio nell’ambito di una
+procedura di concessione
 
 200.—
 
 500.—
 
-Introdotto dal n. I dell’O del 14 mag. 2003 (RU 2003 1195).
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5219).
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5219).
-RS 748.131.1
+c.
 
-21
+d.
 
-748.112.11
+e.
+f.
 
-Aviazione
-
-2 Nell’ambito della procedura semplificata prevista nell’OSIA49 per le concessioni di
-
+2 Nell’ambito della procedura semplificata prevista nell’OSIA50 per le concessioni di
 aeroporti e d’impianti di sicurezza aerea, la tassa è calcolata in funzione del tempo
 impiegato; essa tuttavia non è né inferiore né superiore agli ammontari minimi e
 massimi seguenti:
 Tassa minima
-
-Tassa massima
-
 Fr.
 
+Tassa massima
 Fr.
 
 a.
@@ -1854,13 +1886,13 @@ modificazione di una concessione d’esercizio
 800.—
 
 3 Per la modificazione di un regolamento d’esercizio d’aeroporto, la tassa è calcolata
-in funzione del tempo impiegato; essa tuttavia non è né inferiore agli ammontari minimi né superiore agli ammontari massimi seguenti:
+
+in funzione del tempo impiegato; essa tuttavia non è né inferiore agli ammontari
+minimi né superiore agli ammontari massimi seguenti:
 Tassa minima
-
-Tassa massima
-
 Fr.
 
+Tassa massima
 Fr.
 
 a.
@@ -1880,26 +1912,31 @@ nell’ambito della procedura semplificata
 2000.—
 
 4 Non è riscossa ove trattisi di emendamenti dell’AIP- Svizzera o di modificazioni
-richieste dall’Ufficio.
 
-Art. 4050
+richieste dall’Ufficio.
+50
+
+22
+
+RS 748.131.1
+
+748.112.11
+
+Tasse dell'Ufficio federale dell'aviazione civile
+
+Art. 4051
 
 Campi d’aviazione
 
 1 Nell’ambito
 
-della procedura ordinaria prevista nell’OSIA51 per i campi
+della procedura ordinaria prevista nell’OSIA52 per i campi
 d’aviazione, la tassa è calcolata in funzione del tempo impiegato; essa tuttavia non è
 inferiore né superiore agli ammontari minimi e massimi seguenti:
-
-51
-
-22
-
-Tassa massima
-
+Tassa minima
 Fr.
 
+Tassa massima
 Fr.
 
 a.
@@ -1932,26 +1969,10 @@ rilascio di una concessione d’esercizio
 2000.—
 600.—
 
-c.
-
-49
-50
-
-Tassa minima
-
-RS 748.131.1
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5219).
-RS 748.131.1
-
-748.112.11
-
-Tasse dell’Ufficio federale dell’aviazione civile
-
 d.
 
-approvazione di un regolamento d’esercizio nel
-quadro della procedura d’autorizzazione
+approvazione di un regolamento d’esercizio
+nel quadro della procedura d’autorizzazione
 
 300.—
 
@@ -1959,22 +1980,25 @@ quadro della procedura d’autorizzazione
 
 e.
 
-approvazione di una modificazione del regolamento d’esercizio nel quadro della procedura
-d’autorizzazione
+approvazione di una modificazione del
+regolamento d’esercizio nel quadro della
+procedura d’autorizzazione
 
 150.—
 
 300.—
 
-2 Nell’ambito della procedura semplificata prevista nell’OSIA per i campi
+c.
+
+2 Nell’ambito
+
+della procedura semplificata prevista nell’OSIA per i campi
 d’aviazione, la tassa è calcolata in funzione del tempo impiegato; essa tuttavia non è
 né inferiore né superiore agli ammontari minimi e massimi seguenti:
 Tassa minima
-
-Tassa massima
-
 Fr.
 
+Tassa massima
 Fr.
 
 a.
@@ -1987,20 +2011,24 @@ rilascio di un’autorizzazione di costruire
 
 b.
 
-modificazione di un’autorizzazione d’esercizio
+modificazione di un’autorizzazione
+d’esercizio
 
 300.—
 
 500.—
 
 3 Per la modificazione di un regolamento d’esercizio di campo d’aviazione, la tassa è
+
 calcolata in funzione del tempo impiegato; essa tuttavia non è né inferiore né superiore agli ammontari minimi e massimi seguenti:
+
+51
+52
+
 Tassa minima
-
-Tassa massima
-
 Fr.
 
+Tassa massima
 Fr.
 
 a.
@@ -2019,32 +2047,38 @@ nell’ambito della procedura semplificata
 
 1500.—
 
-4 Non è riscossa alcuna tassa ove trattisi di emendamenti dell’AIP-Svizzera o di modificazioni ordinate dall’Ufficio.
-
-Art. 4152
-
-Aree d’atterraggio in montagna
-
-Per la designazione di una nuova area d’atterraggio in montagna o per lo spostamento di un’area esistente è riscossa una tassa di 700 franchi. La tassa è di 1400
-franchi qualora la domanda verta su parecchie nuove designazioni o sullo spostamento di più aree esistenti. La tassa è riscossa dal Cantone.
-
-Sezione 9: Disposizioni finali
-Art. 42
-1 L’ordinanza del 19 ottobre 198353 sulle tasse dell’Ufficio federale dell’aviazione
-civile è abrogata.
-2 La presente ordinanza entra in vigore il 1° gennaio 1990.
-
-52
-53
-
 Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5219).
-[RU 1983 1526, 1984 798, 1985 1709, 1988 534 n. III cpv. 2]
+RS 748.131.1
 
 23
 
 748.112.11
 
+Aviazione
+
+4 Non è riscossa alcuna tassa ove trattisi di emendamenti dell’AIP-Svizzera o di
+
+modificazioni ordinate dall’Ufficio.
+Art. 4153
+
+Aree d’atterraggio in montagna
+
+Per la designazione di una nuova area d’atterraggio in montagna o per lo spostamento di un’area esistente è riscossa una tassa di 700 franchi. La tassa è di 1400 franchi
+qualora la domanda verta su parecchie nuove designazioni o sullo spostamento di
+più aree esistenti. La tassa è riscossa dal Cantone.
+
+Sezione 9: Disposizioni finali
+Art. 42
+1 L’ordinanza del 19 ottobre 198354 sulle tasse dell’Ufficio federale dell’aviazione
+civile è abrogata.
+2 La presente ordinanza entra in vigore il 1° gennaio 1990.
+
+53
+54
+
 24
 
-Aviazione
+Nuovo testo giusta il n. I dell’O del 15 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5219).
+[RU 1983 1526, 1984 798, 1985 1709, 1988 534 n. III cpv. 2]

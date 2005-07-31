@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1989/2216_2216_2216"
 title: "Verordnung vom 25. September 1989 über die Gebühren des Bundesamtes für Zivilluftfahrt (VGZ)"
 short: "VGZ"
 lang: "de"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2216_2216_2216/20030601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2216_2216_2216-20030601-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2216_2216_2216/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2216_2216_2216-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Bundesamtes für Zivilluftfahrt
 748.112.11
 
 (VGZ)
-vom 25. September 1989 (Stand am 27. Mai 2003)
+vom 25. September 1989 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 Absatz 3 des Bundesgesetzes vom 21. Dezember 19481
@@ -65,7 +65,6 @@ SR 748.217.1
 1
 
 748.112.11
-
 Art. 3
 
 Luftfahrt
@@ -93,7 +92,8 @@ Art. 6
 
 Gebührenzuschlag
 
-Für Dienstleistungen, die dringlich oder ausserhalb der normalen Arbeitszeit erbracht werden, wird ein Zuschlag von 50 Prozent der Grundgebühr entrichtet.
+Für Dienstleistungen, die dringlich oder ausserhalb der normalen Arbeitszeit erbracht
+werden, wird ein Zuschlag von 50 Prozent der Grundgebühr entrichtet.
 Art. 7
 
 Ermässigung oder Erlass von Gebühren
@@ -123,16 +123,17 @@ Honorare nach der Verordnung vom 1. Oktober 19736 über die Entschädigungen fü
 
 b.
 
-Kosten, die durch Beweiserhebung, wissenschaftliche Untersuchungen, besondere Prüfungen oder für die Beschaffung von Unterlagen verursacht werden;
+Kosten, die durch Beweiserhebung, wissenschaftliche Untersuchungen,
+besondere Prüfungen oder für die Beschaffung von Unterlagen verursacht
+werden;
 
 c.
 
 ausserordentliche Kosten für die Ausbildung von Inspektoren des Bundesamtes z. B. im Hinblick auf die Aufnahme neuer Flugzeugmuster ins Luftfahrzeugregister;
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-[AS 1973 1559, 1989 50; SR 172.056.11 Art. 72 Ziff. 2. SR 172.31 Art. 21 Bst. b]. Siehe
-heute die V des EFD vom 12. Dez. 1996 über die Taggelder und Vergütungen der
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+[AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b].
+Siehe heute die V des EFD vom 12. Dez. 1996 über die Taggelder und Vergütungen der
 Mitglieder ausserparlamentarischer Kommissionen (SR 172.311).
 
 Gebühren des Bundesamtes für Zivilluftfahrt
@@ -158,7 +159,8 @@ Art. 9
 
 Kostenvoranschlag
 
-Bei Dienstleistungen, die mit ausserordentlichen Umtrieben verbunden sind, unterrichtet das Bundesamt den Gebührenpflichtigen vorgängig über die voraussichtlichen Gebühren und Auslagen.
+Bei Dienstleistungen, die mit ausserordentlichen Umtrieben verbunden sind, unterrichtet das Bundesamt den Gebührenpflichtigen vorgängig über die voraussichtlichen
+Gebühren und Auslagen.
 Art. 10
 
 Kostenvorschuss
@@ -172,6 +174,7 @@ Verfügung; Rechtsmittel
 
 Bundesamt verfügt die Gebühr in der Regel unmittelbar nachdem es die
 Dienstleistung ausgeführt hat.
+
 2 Gegen die Verfügung kann innert 30 Tagen Beschwerde an das Eidgenössische
 
 Departement für Umwelt, Verkehr, Energie und Kommunikation8 erhoben werden.
@@ -204,8 +207,8 @@ Gebührenforderung beim Pflichtigen geltend gemacht wird.
 7
 8
 
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 
 3
@@ -231,7 +234,9 @@ ab, den die Eidgenössische Drucksachen- und Materialzentrale festgelegt hat. Di
 Handbücher und andere Publikationen dieses Amtes können bei der Eidgenössischen
 Drucksachen- und Materialzentrale bezogen werden.
 2 Die Luftfahrtkarten 1:500000, 1:300000 sowie die zivile Ausgabe der Landeskarte
-1:100000 mit Luftfahrthindernisüberdruck können bei den offiziellen Kartenverkaufsstellen des Bundesamtes für Landestopographie, welches die Preise festlegt, bezogen werden.
+
+1:100000 mit Luftfahrthindernisüberdruck können bei den offiziellen Kartenverkaufsstellen des Bundesamtes für Landestopographie, welches die Preise festlegt,
+bezogen werden.
 3 Unentgeltlich werden abgegeben:
 
 4
@@ -275,13 +280,17 @@ Art. 16
 
 Muster- und Musterteilprüfungen
 
-1 Für Muster- und Musterteilprüfungen wird neben der Grundgebühr eine Zusatzge-
+1 Für Muster- und Musterteilprüfungen wird neben der Grundgebühr eine Zusatz-
 
-bühr nach Zeitaufwand bis höchstens zum Maximalbetrag erhoben. Verrechnet nach
-Zeitaufwand werden die Stunden für die Prüfung der Nachweisberichte, die Durchführung von Versuchen und die Abnahmen am Objekt.
+gebühr nach Zeitaufwand bis höchstens zum Maximalbetrag erhoben. Verrechnet
+nach Zeitaufwand werden die Stunden für die Prüfung der Nachweisberichte, die
+Durchführung von Versuchen und die Abnahmen am Objekt.
 2 Für Musterprüfungen von Luftfahrzeugen der Standardkategorie werden die fol-
 
 genden Gebühren erhoben:
+
+a.9 bei Grossluftfahrzeugen (Lufttüchtigkeitsanforderungen für Transportluftfahrzeuge)
+
 Grundgebühr
 Fr.
 
@@ -290,13 +299,13 @@ nach Zeitaufwand
 (Maximalbetrag)
 Fr.
 
-a.9 bei Grossluftfahrzeugen (Lufttüchtigkeitsanforderungen für Transportluftfahrzeuge)
-
 27 500.–
 
 700 000.–
 
-b.10 bei Kleinluftfahrzeugen (Lufttüchtigkeitsanforderungen für Normal-, Nutz- und Kunstluftfahrzeuge)
+b.10
+
+bei Kleinluftfahrzeugen (Lufttüchtigkeitsanforderungen für Normal-, Nutz- und Kunstluftfahrzeuge)
 
 13 750.–
 
@@ -349,8 +358,16 @@ den Gebühren erhoben:
 
 a.
 
+9
+10
+11
+
 bei Eigenbauflugzeugen mit motorischem
 Antrieb
+Für die Überprüfung der Bauunterlagen,
+Überwachung der Bauausführung und Vorbereitung der Unterlagen zur Schlussprüfung
+durch eine vom Bundesamt bezeichnete
+Organisation wird die halbe Gebühr erhoben;
 
 Grundgebühr
 Fr.
@@ -364,28 +381,27 @@ Fr.
 
 5 000.—
 
-Für die Überprüfung der Bauunterlagen,
-Überwachung der Bauausführung und Vorbereitung der Unterlagen zur Schlussprüfung durch eine vom Bundesamt bezeichnete
-Organisation wird die halbe Gebühr erhoben;
-
-9
-10
-11
-
 Fassung gemäss Ziff. I der V vom 14. Mai 2003 (AS 2003 1195).
 Fassung gemäss Ziff. I der V vom 14. Mai 2003 (AS 2003 1195).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
 
 5
 
 748.112.11
 
-b.
-
 Luftfahrt
 
+b.
+
 bei Eigenbausegelflugzeugen
+Für die Überprüfung der Bauunterlagen,
+Überwachung der Bauausführung und Vorbereitung der Unterlagen zur Schlussprüfung
+durch eine vom Bundesamt bezeichnete Organisation wird die halbe Gebühr erhoben;
+
+c.
+
+für Musterprüfungen von anderen Luftfahrzeugen der Sonderkategorie (Restricted, Antique, Limited)
 
 Grundgebühr
 Fr.
@@ -403,19 +419,9 @@ Fr.
 
 12 500.—.12
 
-Für die Überprüfung der Bauunterlagen,
-Überwachung der Bauausführung und Vorbereitung der Unterlagen zur Schlussprüfung durch eine vom Bundesamt bezeichnete
-Organisation wird die halbe Gebühr erhoben;
-c.
-
-für Musterprüfungen von anderen Luftfahrzeugen der Sonderkategorie (Restricted,
-Antique, Limited)
-
 4 Für Musterteilprüfungen von Luftfahrzeugen wird eine Gebühr nach Zeitaufwand
 
 erhoben, jedoch höchstens eine Zusatzgebühr nach Absatz 2.
-5 Für Musterprüfungen und Musterteilprüfungen an-
-
 Grundgebühr
 Fr.
 
@@ -428,8 +434,11 @@ Fr.
 
 12 500.—.13
 
-derer Luftfahrtgeräte und von Luftfahrzeugteilen
+5 Für Musterprüfungen und Musterteilprüfungen
+
+anderer Luftfahrtgeräte und von Luftfahrzeugteilen
 werden die folgenden Gebühren erhoben:
+
 Art. 1714
 
 Nachbau- und Nachbauteilprüfungen
@@ -454,12 +463,6 @@ Art. 18
 
 Übernahmeprüfungen von Luftfahrzeugen werden die folgenden Gebühren
 erhoben:
-Fr.
-
-a.
-
-für Luftfahrzeuge, ausgenommen Ballone, je 1 kg höchstzulässige Abflugmasse
-jedoch höchstens
 
 12
 13
@@ -467,27 +470,34 @@ jedoch höchstens
 
 6
 
-1.55
-11 000.—
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
 
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
+748.112.11
 
 Gebühren des Bundesamtes für Zivilluftfahrt
 
+Fr.
+
+a.
+
 b.
 
-748.112.11
+für Luftfahrzeuge, ausgenommen Ballone, je 1 kg höchstzulässige Abflugmasse
+jedoch höchstens
+
+1.55
+11 000.—
 
 für Ballone je 1 kg höchstzulässige Abflugmasse
 jedoch höchstens
 
 1.55
-1 375.—.15
+1 375.—15
 
 2 Für Übernahmeprüfungen anderer Luftfahrtgeräte wird die Gebühr nach Zeitauf-
 
@@ -519,22 +529,24 @@ Fr.
 
 a.
 
-für Luftfahrzeuge mit motorischem Antrieb, die für den Instrumentenflug ausgerüstet sind, je 1 kg höchstzulässiger Abflugmasse
+b.
+
+c.
+
+15
+16
+
+für Luftfahrzeuge mit motorischem Antrieb, die für den
+Instrumentenflug ausgerüstet sind, je 1 kg höchstzulässiger
+Abflugmasse
 jedoch höchstens
 
-b.
+–.85
+8250.—
 
 für Luftfahrzeuge mit motorischem Antrieb, die für Sichtflug
 ausgerüstet sind, einschliesslich Motorsegler, je 1 kg höchstzulässiger Abflugmasse
 jedoch höchstens
-
-c.
-d.
-
-16
-17
-
-8250.—
 
 –.45
 2065.—
@@ -544,25 +556,10 @@ je 1 kg höchstzulässiger Abflugmasse
 
 –.45
 
-für Ballone
-je 1 kg höchstzulässiger Abflugmasse
-
-–.40
-
-jedoch höchstens
-
-15
-
-–.85
-
-500.—.17
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
 
 7
 
@@ -570,12 +567,22 @@ Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 
 
 Luftfahrt
 
+Fr.
+
+d.
+
+für Ballone
+je 1 kg höchstzulässiger Abflugmasse
+jedoch höchstens
+
+–.40
+500.—.17
+
 2 Für Nachprüfungen anderer Luftfahrzeuge, nicht eingebauter Motoren, Propeller
 
 und weiterer Ausrüstungsgegenstände wird eine Gebühr nach Zeitaufwand erhoben,
 jedoch höchstens 550 Franken.18
 3 Kann eine angesetzte Prüfung im Rahmen der laufenden technischen Aufsicht aus
-
 Gründen, für die ausschliesslich der Halter des Luftfahrtgerätes verantwortlich ist,
 nicht durchgeführt werden, so wird für die neu anzusetzende Prüfung eine Gebühr
 nach Zeitaufwand erhoben.
@@ -585,9 +592,10 @@ monat beim Bundesamt hinterlegt, so wird nach Ablauf des Kalenderjahres je
 Kalendermonat ein Dreizehntel der nach Absatz 1 entrichteten Gebühr gutgeschrieben. Wird ein Luftfahrzeug im Laufe des Jahres im Luftfahrzeugregister gelöscht, so
 wird für jeden verbleibenden ganzen Monat ein Dreizehntel der entrichteten Gebühr
 zurückerstattet. Die jährliche Nettogebühr beträgt mindestens 30 Franken.19
-5 Erfolgt im Verlaufe des Jahres ein Halterwechsel innerhalb der Schweiz, so wird falls keine Einigung zwischen den Haltern zustande kommt - für jeden verbleibenden
-Monat des Kalenderjahres ein Dreizehntel der entrichteten Gebühr dem alten Halter
-auf sein Verlangen zurückerstattet, beziehungsweise dem neuen Halter belastet.
+5 Erfolgt im Verlaufe des Jahres ein Halterwechsel innerhalb der Schweiz, so wird –
+
+falls keine Einigung zwischen den Haltern zustande kommt – für jeden verbleibenden Monat des Kalenderjahres ein Dreizehntel der entrichteten Gebühr dem alten
+Halter auf sein Verlangen zurückerstattet, beziehungsweise dem neuen Halter belastet.
 6 Nimmt der Halter beim Bundesamt hinterlegte Papiere wieder zurück, wird eine
 
 Gebühr von 100 Franken erhoben.20
@@ -608,22 +616,14 @@ Wägen von Segelflugzeugen, einschliesslich Auswertung
 
 b.
 
-Wägen von Flugzeugen und Helikoptern, einschliesslich Auswertung
+Wägen von Flugzeugen und Helikoptern, einschliesslich
+Auswertung
 
 415.—.21
 
 2 Für Materialprüfungen wird eine Gebühr nach Zeitaufwand erhoben.
-3 Werden Waagen des Gesuchsstellers verwendet, wird für die Auswertung der
-Wägung eine Gebühr nach Zeitaufwand erhoben.
 
-Art. 22
-
-Eintragungen im Luftfahrzeugregister und andere Dienstleistungen
-
-1 Für Eintragungen im Luftfahrzeugregister und für andere Dienstleistungen werden
-
-die folgenden Gebühren erhoben:
-
+17
 18
 19
 20
@@ -631,26 +631,42 @@ die folgenden Gebühren erhoben:
 
 8
 
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Eingefügt durch Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Eingefügt durch Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+
+748.112.11
 
 Gebühren des Bundesamtes für Zivilluftfahrt
 
-748.112.11
+3 Werden
+
+Waagen des Gesuchsstellers verwendet, wird für die Auswertung der
+Wägung eine Gebühr nach Zeitaufwand erhoben.
+Art. 22
+
+Eintragungen im Luftfahrzeugregister und andere Dienstleistungen
+
+1 Für Eintragungen im Luftfahrzeugregister und für andere Dienstleistungen werden
+
+die folgenden Gebühren erhoben:
 Fr.
 
-a.22 für die Reservation eines Eintragungszeichens im Luftfahrzeugregister
+a.22
+b.23
 
-85.—
+für die Reservation eines Eintragungszeichens im Luftfahrzeugregister
+für die Eintragung eines Eigentümer- oder Halterwechsels:
+1.
 
-b.23 für die Eintragung eines Eigentümer- oder Halterwechsels:
-1. für Luftfahrzeuge mit einer höchstzulässigen Abflugmasse bis 5700 kg
+für Luftfahrzeuge mit einer höchstzulässigen Abflugmasse bis 5700 kg
 
 85.—
 
@@ -666,30 +682,50 @@ für Luftfahrzeuge mit einer höchstzulässigen Abflugmasse über 20 000 kg
 
 120.—
 
-c.24
-
-für eine Bescheinigung der Löschung im Luftfahrzeugregister
+c.24 für eine Bescheinigung der Löschung im Luftfahrzeugregister
+d.
 
 85.—
 
-d.
+für das Ausstellen oder Ändern eines LuftfahrzeugFlughandbuches (AFM)
 
-für das Ausstellen oder Ändern eines Luftfahrzeug-Flughandbuches (AFM)
+e.25 für eine Sonderbewilligung zur Benützung des
+schweizerischen Luftraums
 
+85.—
 nach Zeitaufwand
-
-e.25 für eine Sonderbewilligung zur Benützung des schweizerischen Luftraums
-
 85.—
 
 2 Wird ein Luftfahrzeug von Amtes wegen im Luftfahrzeugregister gelöscht, so haf-
 
 tet der Eigentümer.
-3 Wird ein zerstörtes Luftfahrzeug nicht mehr aufgebaut, so wird für die Löschungsbescheinigung keine Gebühr erhoben.
+3 Wird ein zerstörtes Luftfahrzeug nicht mehr aufgebaut, so wird für die Löschungs-
+
+bescheinigung keine Gebühr erhoben.
 4 Für die Sonderbewilligung zur Benützung des schweizerischen Luftraumes wird
 
 von Drittstaaten und von den Vereinten Nationen sowie, bei Gegenrecht, von ausländischen Flugbetriebsunternehmen keine Gebühr erhoben.
+
+22
+23
+24
+25
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+
+9
+
+748.112.11
 Art. 2326
+
+Luftfahrt
 
 Ausweise für Luftfahrzeug-Unterhaltsbetriebe
 
@@ -698,30 +734,6 @@ Ausweise für Luftfahrzeug-Unterhaltsbetriebe
 Unterhaltsbetriebe wird neben der Grundgebühr eine Zusatzgebühr nach Zeitaufwand bis höchstens zum Maximalbetrag erhoben. Verrechnet nach Zeitaufwand
 werden die Stunden für die Prüfung der Unterlagen und die Betriebsprüfung.
 2 Für die Erteilung eines Ausweises werden die folgenden Gebühren erhoben:
-
-22
-23
-24
-25
-26
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-
-9
-
-748.112.11
-
-Luftfahrt
-
 Grundgebühr
 Fr.
 
@@ -778,9 +790,9 @@ erstmals im Kalenderjahr der Ausweiserneuerung, für das laufende Jahr vom Träg
 eines Ausweises eine Grundgebühr nach Absatz 2 erhoben. Erlischt der Ausweis im
 Laufe des Jahres, so wird für jeden verbleibenden ganzen Monat ein Dreizehntel der
 entrichteten Gebühr zurückerstattet.
-5 Für die Erteilung einer Sonderbewilligung wird eine Gebühr nach Zeitaufwand er-
+5 Für die Erteilung einer Sonderbewilligung wird eine Gebühr nach Zeitaufwand
 
-hoben, jedoch höchstens bis zum Maximalbetrag der Zusatzgebühr nach Absatz 2.
+erhoben, jedoch höchstens bis zum Maximalbetrag der Zusatzgebühr nach Absatz 2.
 Art. 2427
 
 Ausweise und Bewilligungen für Herstellerbetriebe
@@ -790,7 +802,23 @@ Ausweise und Bewilligungen für Herstellerbetriebe
 gung für Herstellerbetriebe wird neben der Grundgebühr eine Zusatzgebühr nach
 Zeitaufwand bis höchstens zum Maximalbetrag erhoben. Verrechnet nach Zeitaufwand werden die Stunden für die Prüfung der Unterlagen und die Betriebsprüfung.
 2 Für die Erteilung eines Ausweises für Herstellerbetriebe von Luftfahrzeugen oder
+
 Luftfahrzeugteilen werden die folgenden Gebühren erhoben:
+
+26
+27
+
+10
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+
+748.112.11
+
+Gebühren des Bundesamtes für Zivilluftfahrt
+
 Grundgebühr
 Fr.
 
@@ -823,27 +851,6 @@ von 49 bis 102 Personen
 
 24 000.—
 
-Bei einer Belegschaft:
-
-27
-
-10
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-
-748.112.11
-
-Gebühren des Bundesamtes für Zivilluftfahrt
-
-Grundgebühr
-Fr.
-
-Zusatzgebühr
-nach Zeitaufwand
-(Maximalbetrag)
-Fr.
-
 von 103 bis 210 Personen
 
 8000.—
@@ -856,7 +863,10 @@ ab 211 Personen
 
 48 200.—
 
+Bei einer Belegschaft:
+
 3 Für das Ausstellen einer Bewilligung für die Herstellung von Luftfahrzeugen oder
+
 Luftfahrzeugteilen ohne Erteilung eines Ausweises für Herstellerbetriebe betragen
 die Grundgebühr und der Maximalbetrag der Zusatzgebühr 80 Prozent der Ansätze
 nach Absatz 2.
@@ -882,10 +892,17 @@ Luftfahrzeugteilen 80 Prozent der Grundgebühr nach Absatz 2.
 
 stattgefunden hat, wird keine Aufsichtsgebühr erhoben.
 7 Erlischt der Ausweis oder die Bewilligung im Laufe des Jahres, so wird für jeden
-verbleibenden ganzen Monat ein Dreizehntel der entrichteten Gebühr zurückerstattet.
-8 Für die Erteilung einer Sonderbewilligung wird eine Gebühr nach Zeitaufwand er-
 
-hoben, jedoch höchstens bis zum Maximalbetrag der Zusatzgebühr nach Absatz 2.
+verbleibenden ganzen Monat ein Dreizehntel der entrichteten Gebühr zurückerstattet.
+8 Für die Erteilung einer Sonderbewilligung wird eine Gebühr nach Zeitaufwand
+
+erhoben, jedoch höchstens bis zum Maximalbetrag der Zusatzgebühr nach Absatz 2.
+
+11
+
+748.112.11
+
+Luftfahrt
 
 4. Abschnitt: Luftfahrzeugbuch
 Art. 2528
@@ -901,19 +918,7 @@ Eigentumsübergang
 
 Die Gebühr für die Eintragung eines Eigentumsüberganges beträgt die Hälfte der für
 die Aufnahme erhobenen Gebühr.
-
-28
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-
-11
-
-748.112.11
-
 Art. 27
-
-Luftfahrt
 
 Streichung
 
@@ -924,13 +929,15 @@ Art. 2829
 Begründung und Erhöhung von Pfandrechten
 
 Für die Eintragung eines Pfandrechtes oder die Erhöhung der Pfandsumme wird eine
-Gebühr nach dem Wert erhoben. Sie beträgt 2 Promille bis zu einer Pfandsumme
-von 2 Millionen Franken und 1 Promille von dem diese Summe übersteigenden Betrag, jedoch mindestens 305 Franken und höchstens 13 750 Franken.
+Gebühr nach dem Wert erhoben. Sie beträgt 2 Promille bis zu einer Pfandsumme von
+2 Millionen Franken und 1 Promille von dem diese Summe übersteigenden Betrag,
+jedoch mindestens 305 Franken und höchstens 13 750 Franken.
 Art. 29
 
 Ausdehnung von Pfandrechten
 
-Für die Ausdehnung eines Pfandrechtes auf weitere Luftfahrzeuge oder auf Ersatzteillager beträgt die Gebühr 20 Prozent der für die Begründung des Pfandrechtes erhobenen Gebühr.
+Für die Ausdehnung eines Pfandrechtes auf weitere Luftfahrzeuge oder auf Ersatzteillager beträgt die Gebühr 20 Prozent der für die Begründung des Pfandrechtes
+erhobenen Gebühr.
 Art. 30
 
 Löschung und Herabsetzung von Pfandrechten
@@ -944,7 +951,25 @@ Art. 3130
 
 Für jede andere Eintragung im Luftfahrzeugbuch wird je nach Arbeitsaufwand eine
 Gebühr von 35 bis 305 Franken erhoben.
+
+28
+29
+30
+
+12
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+
+Gebühren des Bundesamtes für Zivilluftfahrt
+
 Art. 3231
+
+748.112.11
 
 Auszug, Bescheinigung
 
@@ -954,23 +979,6 @@ Gebühr von 65 Franken erhoben.
 2 Für eine Bescheinigung über eine aus dem Luftfahrzeugbuch ersichtliche Tatsache
 
 wird eine Gebühr von 35 Franken erhoben.
-
-29
-30
-31
-
-12
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-
-Gebühren des Bundesamtes für Zivilluftfahrt
-
-748.112.11
 
 5. Abschnitt: Luftfahrtpersonal
 Art. 33
@@ -982,111 +990,74 @@ Fr.
 
 a.
 
-b.
-
 Privatpilotenausweis
 1. theoretische Prüfung
+2. Flugprüfung
 
-115.—
-
-2.
-
-175.—
-
-beschränkter Berufspilotenausweis
-1. theoretische Prüfung
-2.
+b.
 
 c.
 
-e.
-
-240.—
-
-auf zweimotorigen Flugzeugen
-
-385.—
-
 Berufspilotenausweis
 1. theoretische Prüfung
-
-385.—
-
-Flugprüfung
-
+2. Flugprüfung
 auf einmotorigen Flugzeugen
-
-305.—
-
 auf zweimotorigen Flugzeugen
 
+d.
+
+e.
+
+f.
+
+31
+
+beschränkter Berufspilotenausweis
+1. theoretische Prüfung
+2. Flugprüfung
+auf einmotorigen Flugzeugen
+auf zweimotorigen Flugzeugen
+
+115.—
+175.—
+130.—
+240.—
+385.—
+385.—
+305.—
 385.—
 
 Linienpilotenausweis
 1. theoretische Prüfung
+2. Flugprüfung
 
 605.—
-
-2.
-
 605.—
-
-Flugprüfung
 
 Prüfungen für die Umschulung auf
 1. mehrmotorige Flugzeuge mit Einmannbesatzung
 – theoretische Prüfung
-–
-2.
+– Flugprüfung
+2. mehrmotorige Flugzeuge mit Mehrmannbesatzung
+– theoretische Prüfung
+– Flugprüfung
 
-f.
-
-130.—
-
-Flugprüfung
-
-auf einmotorigen Flugzeugen
-
-2.
-
-d.
-
-Flugprüfung
-
-Flugprüfung
-
+385.—
 155.—
 385.—
-
-mehrmotorige Flugzeuge mit Mehrmannbesatzung
-– theoretische Prüfung
-
+385.—
 235.—
-
-–
-
 455.—
-
-Flugprüfung
 
 Erweiterung des Motorpilotenausweises
 1. für Kunstflug (Flugprüfung)
+2. für Landungen im Gebirge (Flugprüfung)
 
 125.—
-
-2.
-
-für Landungen im Gebirge (Flugprüfung)
-
 430.—
 
-3.
-
-für die Berechtigung, Umschulungen oder Einweisungen
-zu leiten:
-– Flugprüfung für einmotorige Flugzeuge, einschliesslich Kurs des Bundesamtes
-
-305.—
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
 
 13
 
@@ -1096,76 +1067,47 @@ Luftfahrt
 
 Fr.
 
-–
-g.
-
-Flugprüfung für zweimotorige Flugzeuge
-
-385.—
-
-Sonderbewilligung für Instrumentenflug (Flugzeug)
-1. theoretische Prüfung
-
-385.—
-
-2.
-
-Flugprüfung
-
-605.—
-
 3.
 
-Kontrollflug mit Flugzeugen und Erneuerung der Sonderbewilligung
-– auf Flugzeugen mit Einmannbesatzung
+g.
 
-385.—
-
-–
-
-455.—
-
-4.
 h.
 
 i.
 
-auf Flugzeugen mit Mehrmannbesatzung
+für die Berechtigung, Umschulungen oder Einweisungen
+zu leiten:
+– Flugprüfung für einmotorige Flugzeuge,
+einschliesslich Kurs des Bundesamtes
+– Flugprüfung für zweimotorige Flugzeuge
 
-Prüfung auf Simulator oder entsprechendem Übungsgerät,
+Sonderbewilligung für Instrumentenflug (Flugzeug)
+1. theoretische Prüfung
+2. Flugprüfung
+3. Kontrollflug mit Flugzeugen und Erneuerung der Sonderbewilligung
+– auf Flugzeugen mit Einmannbesatzung
+– auf Flugzeugen mit Mehrmannbesatzung
+4. Prüfung auf Simulator oder entsprechendem Übungsgerät,
 unter Aufsicht eines Sachverständigen des Bundesamtes
-
-305.—
-
 Segelfliegerausweis
 1. theoretische Prüfung
-
-125.—
-
-2.
-
-125.—
-
-Flugprüfung
-
+2. Flugprüfung
 Erweiterung des Segelfliegerausweises
 1. für Kunstflug (Flugprüfung)
-2.
-
-125.—
-
-für Instrumentenflug (Wolkenflug)
+2. für Instrumentenflug (Wolkenflug)
 – theoretische Prüfung
+– Flugprüfung
 
+385.—
+605.—
+385.—
+455.—
+305.—
+125.—
+125.—
+125.—
 70.—
-
-–
-
-Flugprüfung
-
 155.—
-
-k.
 
 provisorischer Navigatorenausweis
 theoretische Prüfung
@@ -1176,57 +1118,48 @@ l.
 
 Navigatorenausweis
 1. praktische Prüfung
+2. Kontrollflug
 
 605.—
-
-2.
-
 605.—
 
-Kontrollflug
-
-m.32 Ausweis
 n.
 o.
 
-oder Erweiterung für Bordradiotelefonisten Prüfung
+14
+
+385.—
+
+k.
+
+m.32 Ausweis oder Erweiterung für Bordradiotelefonisten Prüfung
 am Boden (einschl. Prüfungsgebühr)
-
-125.—
-
-provisorischer Bordtechnikerausweis
-theoretische Prüfung
-
-605.—
-
-Bordtechnikerausweis
-1. praktische Prüfung oder Kontrollflug
-
-605.—
-
-2.
 
 32
 
-14
-
-Eintrag eines weiteren Flugzeugmusters
-– theoretische Prüfung
-
 305.—
 
-–
+provisorischer Bordtechnikerausweis
+theoretische Prüfung
+Bordtechnikerausweis
+1. praktische Prüfung oder Kontrollflug
+2. Eintrag eines weiteren Flugzeugmusters
+– theoretische Prüfung
+– praktische Prüfung
 
+Fassung gemäss Ziff. II 53 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2779).
+
+125.—
 605.—
-
-praktische Prüfung
-
-Fassung gemäss Ziff. II 53 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2779).
+605.—
+305.—
+605.—
 
 Gebühren des Bundesamtes für Zivilluftfahrt
 
 748.112.11
+
 Fr.
 
 p.
@@ -1241,97 +1174,58 @@ t.
 
 Ballonfahrerausweis
 1. theoretische Prüfung
+2. Fahrprüfung
 
 125.—
-
-2.
-
 430.—
-
-Fahrprüfung
 
 Ausweis für Privat-Hubschrauberpiloten
 1. theoretische Prüfung
+2. Flugprüfung
+3. Erweiterung für Landungen im Gebirge (Flugprüfung)
 
 125.—
-
-2.
-
-Flugprüfung
-
 235.—
-
-3.
-
-Erweiterung für Landungen im Gebirge (Flugprüfung)
-
 430.—
 
 Ausweis für Berufs-Hubschrauberpiloten
 1. theoretische Prüfung
-
-385.—
-
-2.
-
-Flugprüfung
-
-385.—
-
-3.
-
-Erweiterung für Abflüge bei Boden- oder Hochnebel
+2. Flugprüfung
+3. Erweiterung für Abflüge bei Boden- oder Hochnebel
 – theoretische Prüfung
+– Flugprüfung
 
+385.—
+385.—
 155.—
-
-–
-
 305.—
-
-Flugprüfung
 
 Sonderbewilligung für Instrumentenflug (Hubschrauber)
 1. theoretische Prüfung
-
-385.—
-
-2.
-
-Flugprüfung
-
-605.—
-
-3.
-
-Kontrollflug und Erneuerung der Sonderbewilligung
+2. Flugprüfung
+3. Kontrollflug und Erneuerung der Sonderbewilligung
 – auf Hubschraubern mit Einmannbesatzung
+– auf Hubschraubern mit Mehrmannbesatzung
 
 385.—
-
-–
-
 455.—
-
-auf Hubschraubern mit Mehrmannbesatzung
 
 Hängegleiter-Pilotenausweis (Kat. Delta und Gleitschirm)
 1. theoretische Prüfung
+2. Flugprüfung
 
 125.—
-
-2.
-
 125.—.33
 
-Flugprüfung
+385.—
+605.—
 
 2 Absatz 1 gilt auch für jede Art von Nachprüfungen.
 
 Art. 3434
 
-Prüfungen des Unterhaltspersonals und Ausweise des
-Flugsicherungspersonals
+Prüfungen des Unterhaltspersonals und Ausweise
+des Flugsicherungspersonals
 
 Für die Prüfungen und die Erweiterungsprüfungen des Unterhaltspersonals und für
 das Ausstellen von Ausweisen des Flugsicherungspersonals werden die folgenden
@@ -1344,11 +1238,16 @@ a.
 34
 
 Unterhaltspersonal: Luftfahrzeugmechaniker, Luftfahrzeugkontrolleure, Fachspezialisten
+1. theoretische Prüfung
+2. praktische Prüfung
 
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
+235.—
+235.—
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
 
 15
 
@@ -1362,29 +1261,13 @@ b.
 
 Art. 35
 
-1.
-
-theoretische Prüfung
-
-235.—
-
-2.
-
-praktische Prüfung
-
-235.—
-
 Flugsicherungspersonal:
 Flugverkehrsleiter
-
-100.—
-
 Flugverkehrsleiter-Assistenten
-
-100.—
-
 Vorfeldflugverkehrsleiter
 
+100.—
+100.—
 100.—
 
 Besondere Fälle
@@ -1393,20 +1276,22 @@ Besondere Fälle
 
 ständigen abgenommen, der in der gleichen Unternehmung wie der Bewerber angestellt ist, so werden keine Gebühren erhoben, und der Sachverständige wird vom
 Bund nicht entschädigt. Diese Bestimmung ist nicht anwendbar auf theoretische Prüfungen zum Erwerb eines Ausweises.
-2 Für eine Prüfung, die in den Artikeln 33 und 34 nicht vorgesehen ist, wird eine Ge-
+2 Für eine Prüfung, die in den Artikeln 33 und 34 nicht vorgesehen ist, wird eine
 
-bühr nach Zeitaufwand erhoben.
-3 Für die vom Bundesamt organisierten oder in seinem Auftrag durchgeführten Kur-
+Gebühr nach Zeitaufwand erhoben.
+3 Für
 
-se wird neben einem angemessenen Kostenanteil eine Einschreibegebühr von 155
-Franken erhoben.35
+die vom Bundesamt organisierten oder in seinem Auftrag durchgeführten
+Kurse wird neben einem angemessenen Kostenanteil eine Einschreibegebühr von
+155 Franken erhoben.35
 Art. 36
 
 Ausstellen von Ausweisen
 
 1 Für das Ausstellen, Erweitern und Erneuern der Ausweise, das Überprüfen der
 
-Erneuerungsgesuche sowie für den Ersatz verlorener Ausweise werden folgende Gebühren erhoben:
+Erneuerungsgesuche sowie für den Ersatz verlorener Ausweise werden folgende
+Gebühren erhoben:
 Fr.
 
 a.
@@ -1423,7 +1308,8 @@ Ausstellen jedes nicht gewerbsmässigen Ausweises
 
 c.
 
-Ausstellen jedes gewerbsmässigen Ausweises oder einer Sonderbewilligung
+Ausstellen jedes gewerbsmässigen Ausweises oder einer
+Sonderbewilligung
 
 100.—
 
@@ -1457,17 +1343,19 @@ e.
 
 16
 
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
 
 Gebühren des Bundesamtes für Zivilluftfahrt
 
 748.112.11
+
 Fr.
 
 h.
 
-Erneuern eines über eine EDV-Anlage ausgestellten gewerbsmässigen Ausweises oder einer Sonderbewilligung oder Erteilung eines Ausweisduplikates
+Erneuern eines über eine EDV-Anlage ausgestellten gewerbsmässigen Ausweises oder einer Sonderbewilligung oder
+Erteilung eines Ausweisduplikates
 
 35.—
 
@@ -1487,31 +1375,24 @@ Zeitaufwand, jedoch mindestens
 l.
 
 Prüfung eines Gesuches und Ausstellung oder Erneuerung einer
-Globalanerkennung von ausländischen Pilotenausweisen für
-den Betrieb eines schweizerisch immatrikulierten Luftfahrzeuges mit einer höchstzulässigen Abflugmasse:
+Globalanerkennung von ausländischen Pilotenausweisen für den
+Betrieb eines schweizerisch immatrikulierten Luftfahrzeuges
+mit einer höchstzulässigen Abflugmasse:
 1. bis 5700 kg
-
 200.—
-
-2.
-
-bis 20 000 kg
-
+2. bis 20 000 kg
 400.—
-
-3.
-
-über 20 000 kg
-
+3. über 20 000 kg
 600.—.36
 
 2 ...37
-3 Ausweise, die wegen Änderungen des Luftfahrtrechts ersetzt werden müssen, werden während einer vom Bundesamt gesetzten Frist unentgeltlich ausgestellt.
+3 Ausweise, die wegen Änderungen des Luftfahrtrechts ersetzt werden müssen, wer-
+
+den während einer vom Bundesamt gesetzten Frist unentgeltlich ausgestellt.
 
 6. Abschnitt: Luftpolizeiliche Bewilligungen
 Art. 37
 1 Für die Erteilung luftpolizeilicher Bewilligungen werden die folgenden Gebühren
-
 erhoben:
 Fr.
 
@@ -1526,35 +1407,29 @@ c.
 
 Bewilligung einer öffentlichen Flugveranstaltung
 1. für den ersten Tag
+2. für jeden weiteren angebrochenen Tag
 
 605.—
-
-2.
-
 275.—
-
-für jeden weiteren angebrochenen Tag
 
 Bewilligung einer öffentlichen Flugveranstaltung mit ausländischen Militärflugzeugen
 1. für den ersten Tag
+2. für jeden weiteren angebrochenen Tag
 
 1240.—
-
-2.
-
 455.—
-
-für jeden weiteren angebrochenen Tag
 
 Bewilligung für Hängegleiter, Drachen, Drachenfallschirme,
 Fesselballone sowie unbemannte Luftfahrzeuge eine Gebühr
 nach Zeitaufwand
 – mindestens
+– aber höchstens
 
 30.—
+605.—
 
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
 Aufgehoben durch Ziff. I der V vom 8. Sept. 1993 (AS 1993 2749).
 
 17
@@ -1565,12 +1440,7 @@ Luftfahrt
 
 Fr.
 
-–
 d.
-
-aber höchstens
-
-605.—
 
 Bewilligung für den Einsatz oder das Abschiessen von Flugkörpern
 
@@ -1586,14 +1456,16 @@ für einen bestimmten Zeitraum)
 
 f.
 
-Bewilligung zum Abwurf von Gegenständen aus Luftfahrzeugen (Gebühr für eine bestimmte Anzahl Flüge oder für einen
-bestimmten Zeitraum)
+Bewilligung zum Abwurf von Gegenständen aus Luftfahrzeugen (Gebühr für eine bestimmte Anzahl Flüge oder für
+einen bestimmten Zeitraum)
 
 155.—
 
-Bewilligung zum Ausstreuen und Versprühen von Stoffen, Erzeugnissen oder Gegenständen aus Luftfahrzeugen
+g.38
 
-455.—
+...
+
+h.
 
 Bewilligung von Flügen mit Unterschreitung der Mindestflughöhe zu gewerbsmässigen Zwecken
 
@@ -1607,20 +1479,15 @@ Bewilligung von Flügen mit Unterschreitung der Mindestflughöhe zu nichtgewerbs
 
 k.
 
-Bewilligung von Aussenlandungen zu gewerbsmässigen Zwekken
-1. generell für ein Jahr (Art. 50 Abs. 1 der V vom 23. Nov.
-199438 über die Infrastruktur der Luftfahrt, VIL)
+Bewilligung von Aussenlandungen zu gewerbsmässigen
+Zwecken
+1. generell für ein Jahr (Art. 50 Abs. 1 der V vom
+23. Nov. 199439 über die Infrastruktur der Luftfahrt, VIL)
+2. über 1100 m ü. M. ausserhalb von bezeichneten Gebirgslandeplätzen, im Einzelfall (Art. 8 Abs. 5 LFG)
 
-180.—
-
-g.
-h.
-
-2.
 l.
 
-über 1100 m ü. M. ausserhalb von bezeichneten Gebirgslandeplätzen, im Einzelfall (Art. 8 Abs. 5 LFG)
-
+180.—
 305.—
 
 Bewilligung von Aussenlandungen zu nichtgewerbsmässigen
@@ -1629,10 +1496,10 @@ Zwecken
 140.—
 
 m. Ausnahmebewilligung nach Artikel 3 der Verordnung vom
-23. Februar 199439 über lärmbedingte Betriebseinschränkungen
+23. Februar 199440 über lärmbedingte Betriebseinschränkungen
 für Strahlflugzeuge
 
-140.—.40
+140.—.41
 
 2 Wird von einer Bewilligung nach Absatz 1 Buchstaben a und b nicht Gebrauch
 
@@ -1645,15 +1512,20 @@ Art. 38
 
 nen und Sachen auf regelmässig beflogenen Luftverkehrslinien, für das Erteilen einer
 38
+
 39
 40
+41
 
 18
 
+Aufgehoben durch II 5 der V vom 18. Mai 2005 über die Aufhebung und Änderung von
+Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+mit Wirkung seit 1. Aug. 2005 (AS 2005 2695).
 SR 748.131.1
 SR 748.121.12
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
 
 Gebühren des Bundesamtes für Zivilluftfahrt
 
@@ -1668,81 +1540,50 @@ a.
 
 b.
 
-Allgemeine Betriebskonzession:
-1. für die Verleihung
-
-7565.—
-
-2.
-
-für eine Erneuerung oder Änderung
-
-2340.—
-
-3.
-
-für eine Änderung des Linienplanes
-
-760.—
-
-Einzelkonzession
-1. für die Verleihung einer Strecke
-2.
-
-3.
-
-3850.—
-
-für die Verleihung mehrerer Strecken
-– für die erste Strecke
-
-3500.—
-
-–
-
-für jede zusätzliche Strecke
-
-1000.—
-
-für eine Erneuerung oder Änderung
-
-2340.—
-
-Ist die Erteilung, die Erneuerung oder Änderung mit ausserordentlichem Arbeitsaufwand verbunden, wird die Gebühr nach
-Zeitaufwand erhoben.
 c.
 
-Allgemeine Betriebsbewilligung für die Durchführung gewerbsmässiger Flüge
+Allgemeine Betriebskonzession:
+1. für die Verleihung
+2. für eine Erneuerung oder Änderung
+3. für eine Änderung des Linienplanes
+Einzelkonzession
+1. für die Verleihung einer Strecke
+2. für die Verleihung mehrerer Strecken
+– für die erste Strecke
+– für jede zusätzliche Strecke
+3. für eine Erneuerung oder Änderung
+Ist die Erteilung, die Erneuerung oder Änderung mit ausserordentlichem Arbeitsaufwand verbunden, wird die Gebühr
+nach Zeitaufwand erhoben.
+Allgemeine Betriebsbewilligung für die Durchführung
+gewerbsmässiger Flüge
 1. für die Erteilung
-– für Luftfahrzeuge bis 15 000 kg höchstzulässiger Abflugmasse
-
-1240.—
-
-für Luftfahrzeuge über 15 000 kg höchstzulässiger
+– für Luftfahrzeuge bis 15 000 kg höchstzulässiger
 Abflugmasse
-
-3850.—
-
-–
-2.
-
-3.
-
-für die Verlängerung
-– für Luftfahrzeuge bis 15 000 kg höchstzulässiger Abflugmasse
 – für Luftfahrzeuge über 15 000 kg höchstzulässiger
 Abflugmasse
+2. für die Verlängerung
+– für Luftfahrzeuge bis 15 000 kg höchstzulässiger
+Abflugmasse
+– für Luftfahrzeuge über 15 000 kg höchstzulässiger
+Abflugmasse
+3. für eine Änderung
+Ist die Erteilung, die Verlängerung oder Änderung mit ausserordentlichem Arbeitsaufwand verbunden, wird die Gebühr
+nach Zeitaufwand erhoben.
 
+7565.—
+2340.—
+760.—
+3850.—
+3500.—
+1000.—
 2340.—
 
-für eine Änderung
-
+1240.—
+3850.—
+605.—
+2340.—
 305.—
 
-605.—
-
-Ist die Erteilung, die Verlängerung oder Änderung mit ausserordentlichem Arbeitsaufwand verbunden, wird die Gebühr nach
-Zeitaufwand erhoben.
 d.
 
 Erteilen einer Einzelbewilligung für gewerbsmässige Flüge
@@ -1753,14 +1594,20 @@ e.
 
 Bewilligung für die Durchführung gewerbsmässiger Ballonfahrten
 1. für die Erteilung
+2. für die Erneuerung
 
 320.—
-
-2.
-
 160.—
 
-für die Erneuerung
+Erteilen einer gewerbsmässigen Zulassung für Luftfahrzeuge
+mit einer höchstzulässigen Abflugmasse
+1. bis 2500 kg
+2. bis 5700 kg
+
+85.—
+125.—
+
+f.
 
 19
 
@@ -1770,45 +1617,30 @@ Luftfahrt
 
 Fr.
 
-f.
-
+3.
+4.
 g.
 
-Erteilen einer gewerbsmässigen Zulassung für Luftfahrzeuge
-mit einer höchstzulässigen Abflugmasse
-1. bis 2500 kg
-
-85.—
-
-2.
-
-bis 5700 kg
-
-125.—
-
-3.
-
 bis 20 000 kg
-
-180.—
-
-4.
-
 über 20 000 kg
 
+180.—
 305.—
 
-Erteilen einer Bewilligung zum Abflug oder zur Landung während der Nachtzeit (Art. 39 Abs. 2 Bst. b Ziff. 1 VIL41)
-1. mit Luftfahrzeugen bis 15 000 kg höchstzulässiger Abflugmasse
-2.
+Erteilen einer Bewilligung zum Abflug oder zur Landung
+während der Nachtzeit (Art. 39 Abs. 2 Bst. b Ziff. 1 VIL42)
+1. mit Luftfahrzeugen bis 15 000 kg höchstzulässiger
+Abflugmasse
+2. mit Luftfahrzeugen über 15 000 kg höchstzulässiger
+Abflugmasse
 
 305.—
 
 h.
 
 Erteilen einer Bewilligung zur Anstellung von ausländischem
-Personal (Art. 102 Abs. 1 Bst. g der Verordnung vom 14. Nov.
-197342 über die Luftfahrt, LFV)
+Personal (Art. 102 Abs. 1 Bst. g der Verordnung vom
+14. Nov. 197343 über die Luftfahrt, LFV)
 
 320.—
 
@@ -1832,64 +1664,46 @@ oder 115 Absatz 4 LFV
 
 500.—
 
-m. Erteilen einer Bewilligung zum Betrieb einer Schule (einschliesslich Genehmigung des Schulreglementes)
+m. Erteilen einer Bewilligung zum Betrieb einer Schule
+(einschliesslich Genehmigung des Schulreglementes)
 1. für die Erteilung an
 – eine Motor- oder Helikopterflugschule
-
-3025.—
-
-20
-
-–
-
-eine Segelflugschule
-
-1515.—
-
-–
-
-eine Ballonfahrschule
-
-760.—
-
-2.
-
-für die Verlängerung der Bewilligung
-
-385.—
-
-3.
-
-für eine Änderung der Bewilligung, sofern diese nicht vom
-Bundesamt veranlasst wird
-für die Genehmigung einer Änderung des Schulreglementes, sofern diese nicht vom Bundesamt veranlasst wird
-
-385.—
-
-4.
-
-41
-42
-43
+– eine Segelflugschule
+– eine Ballonfahrschule
+2. für die Verlängerung der Bewilligung
+3. für eine Änderung der Bewilligung, sofern diese nicht
+vom Bundesamt veranlasst wird
+4. für die Genehmigung einer Änderung des Schulreglementes, sofern diese nicht vom Bundesamt veranlasst
+wird
 
 85.—
 
-mit Luftfahrzeugen über 15 000 kg höchstzulässiger Abflugmasse
+3025.—
+1515.—
+760.—
+385.—
+385.—
+385.—.44
 
-385.—.43
+1bis Für das Erteilen von Bewilligungen gemäss der Verordnung vom 8. September
+199745 über den Betrieb von Flugzeugen im gewerbsmässigen Lufttransport (VJAROPS 1) werden die folgenden Gebühren erhoben:
+
+42
+43
+44
+45
+
+20
 
 SR 748.131.1
 SR 748.01
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+SR 748.127.8
 
 748.112.11
 
 Gebühren des Bundesamtes für Zivilluftfahrt
-
-1bis Für das Erteilen von Bewilligungen gemäss der Verordnung vom 8. September
-
-199744 über den Betrieb von Flugzeugen im gewerbsmässigen Lufttransport (VJAROPS 1) werden die folgenden Gebühren erhoben:
 
 a.
 
@@ -1911,18 +1725,17 @@ nach Zeitaufwand
 1. für die Verleihung
 2. für die Änderung oder Erneuerung
 
-600.–
-300.–
+600.—
+300.—
 
-100 000.–
-10 000.–
+100 000.—
+10 000.—
 
-Für die betriebliche Aufsicht und für Sonder- oder Ausnahmebewilligungen: nach
-Zeitaufwand
+Für die betriebliche Aufsicht und für Sonderoder Ausnahmebewilligungen: nach Zeitaufwand
 
-300.–
+300.—
 
-10 000.–
+10 000.—
 
 Für die Erteilung einer Zusatzbewilligung
 gemäss VJAR-OPS 1 pro Luftfahrzeugtyp:
@@ -1930,17 +1743,19 @@ nach Zeitaufwand
 1. für die Verleihung
 2. für die Änderung oder Erneuerung
 
-300.–
-200.–
+300.—
+200.—
 
-1 000.–
-1 000.–
+1 000.—
+1 000.—
 
-Für alle anderen gewerbsmässigen Bewilligungen oder Prüfungen gemäss VJAROPS 1: nach Zeitaufwand
+Für alle anderen gewerbsmässigen
+Bewilligungen oder Prüfungen gemäss
+VJAR-OPS 1: nach Zeitaufwand
 
-150.–
+150.—
 
-5 000.–.45
+5 000.—.46
 
 2 In diesen Ansätzen sind die Gebühren für luftpolizeiliche Bewilligungen im Sinne
 
@@ -1949,24 +1764,53 @@ von Artikel 37 nicht inbegriffen.
 
 ländische Luftverkehrsunternehmen wird, bei Gegenrecht, keine Gebühr erhoben.
 
-8. Abschnitt:46 Flugplätze, Flugsicherungsanlagen, Gebirgslandeplätze
+8. Abschnitt:47 Flugplätze, Flugsicherungsanlagen, Gebirgslandeplätze
 Art. 39
 
 Flughäfen und Flugsicherungsanlagen
 
 1 Für Konzessionen von Flughäfen und Flugsicherungsanlagen wird im ordentlichen
 
-Verfahren gemäss VIL47 eine Gebühr nach Zeitaufwand berechnet; sie ist jedoch
+Verfahren gemäss VIL48 eine Gebühr nach Zeitaufwand berechnet; sie ist jedoch
 nicht tiefer als die Mindestgebühr und nicht höher als die Maximalgebühr.
 
-a.
-
-44
-45
 46
 47
+48
+
+Eingefügt durch Ziff. I der V vom 14. Mai 2003 (AS 2003 1195).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5219).
+SR 748.131.1
+
+21
+
+748.112.11
+
+a.
+b.
+
+c.
+
+d.
+
+e.
+
+f.
 
 für die Behandlung eines Konzessionsgesuches
+bei einer Baukonzession
+1. für die Verleihung
+2. für eine Änderung oder eine
+Verlängerung
+bei einer Betriebskonzession
+1. für die Verleihung
+2. für eine Änderung
+bei einer Rahmenkonzession
+1. für die Verleihung
+2. für eine Änderung oder eine Verlängerung
+
+Luftfahrt
 
 Mindestgebühr
 Fr.
@@ -1978,24 +1822,6 @@ Fr.
 
 10 000.—
 
-SR 748.127.8
-Eingefügt durch Ziff. I der V vom 14. Mai 2003 (AS 2003 1195).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5219).
-SR 748.131.1
-
-21
-
-748.112.11
-
-b.
-
-Mindestgebühr
-Fr.
-
-Maximalgebühr
-Fr.
-
 1000.—
 
 4 000.—
@@ -2004,41 +1830,15 @@ Fr.
 
 1 000.—
 
-bei einer Betriebskonzession
-1. für die Verleihung
-
 1000.—
-
-4 000.—
-
-2.
-
-für eine Änderung
-
 400.—
 
+4 000.—
 1 000.—
-
-bei einer Rahmenkonzession
-1. für die Verleihung
-
-bei einer Baukonzession
-1. für die Verleihung
-2.
-
-c.
-
-d.
-
-f.
-
-für eine Änderung oder eine Verlängerung
 
 1000.—
 
 4 000.—
-
-für eine Änderung oder eine Verlängerung
 
 400.—
 
@@ -2051,16 +1851,12 @@ für die Genehmigung eines Betriebsreglementes im Rahmen des Konzessionsverfahre
 1000.—
 
 für die Genehmigung einer Änderung eines
-Betriebsreglementes im Rahmen des Konzessionsverfahrens
+Betriebsreglementes im Rahmen des
+Konzessionsverfahrens
 
 200.—
 
 500.—
-
-2.
-e.
-
-Luftfahrt
 
 2 Für Konzessionen von Flughäfen und Flugsicherungsanlagen wird im vereinfach-
 
@@ -2095,6 +1891,8 @@ höher als die Maximalgebühr.
 Mindestgebühr
 Fr.
 
+22
+
 Maximalgebühr
 Fr.
 
@@ -2114,16 +1912,13 @@ im vereinfachten Verfahren
 
 2000.—
 
-4 Für Änderungen des AIP-Schweiz oder für die vom Bundesamt veranlassten Ände-
-
-rungen werden keine Gebühren erhoben.
-
-22
-
 748.112.11
 
 Gebühren des Bundesamtes für Zivilluftfahrt
 
+4 Für Änderungen des AIP-Schweiz oder für die vom Bundesamt veranlassten Ände-
+
+rungen werden keine Gebühren erhoben.
 Art. 40
 
 Flugfelder
@@ -2131,26 +1926,28 @@ Flugfelder
 1 Für
 
 die Bewilligung von Flugfeldern wird im ordentlichen Verfahren gemäss
-VIL48 eine Gebühr nach Zeitaufwand berechnet; sie ist jedoch nicht tiefer als die
+VIL49 eine Gebühr nach Zeitaufwand berechnet; sie ist jedoch nicht tiefer als die
 Mindestgebühr und nicht höher als die Maximalgebühr.
-
-a.
-b.
-
 Mindestgebühr
 Fr.
 
 Maximalgebühr
 Fr.
 
-für die Behandlung eines Bewilligungsgesuches
-
 1500.—
 
 4000.—
 
+a.
+
+für die Behandlung eines Bewilligungsgesuches
+
+b.
+
 bei einer Baubewilligung
 1. für die Verleihung
+2. für eine Änderung oder eine
+Verlängerung
 
 300.—
 
@@ -2162,38 +1959,33 @@ bei einer Baubewilligung
 
 bei einer Betriebsbewilligung
 1. für die Verleihung
+2. für eine Änderung
 
 300.—
-
-2000.—
-
-2.
-
 150.—
 
+2000.—
 600.—
-
-2.
-c.
 
 d.
 
-e.
-
-für eine Änderung oder eine Verlängerung
-
-für eine Änderung
-
 für die Genehmigung eines Betriebsreglementes im Rahmen des Bewilligungsverfahrens
-für die Genehmigung einer Änderung eines
-Betriebsreglementes im Rahmen des Bewilligungsverfahrens
 
 300.—
+
 500.—
+
+e.
+
+für die Genehmigung einer Änderung eines
+Betriebsreglementes im Rahmen des
+Bewilligungsverfahrens
 
 150.—
 
 300.—
+
+c.
 
 2 Für die Bewilligung von Flugfeldern wird im vereinfachten Verfahren gemäss VIL
 
@@ -2224,6 +2016,17 @@ für die Änderung einer Betriebsbewilligung
 
 nach Zeitaufwand berechnet. Sie ist jedoch nicht tiefer als die Mindestgebühr und
 nicht höher als die Maximalgebühr.
+
+49
+
+SR 748.131.1
+
+23
+
+748.112.11
+
+Luftfahrt
+
 Mindestgebühr
 Fr.
 
@@ -2249,32 +2052,20 @@ im vereinfachten Verfahren
 4 Für Änderungen des AIP-Schweiz oder für die vom Bundesamt veranlassten Ände-
 
 rungen werden keine Gebühren erhoben.
-
-48
-
-SR 748.131.1
-
-23
-
-748.112.11
-
 Art. 41
-
-Luftfahrt
 
 Gebirgslandeplätze
 
-Die Gebühr für die Bezeichnung eines neuen oder die Verschiebung eines bestehenden Gebirgslandeplatzes beträgt 700 Franken. Sie beträgt 1400 Franken, wenn
-mehrere Bezeichnungen neuer oder mehrere Verschiebungen bestehender Gebirgslandeplätze verlangt werden. Die Gebühr wird beim Kanton erhoben.
+Die Gebühr für die Bezeichnung eines neuen oder die Verschiebung eines bestehenden Gebirgslandeplatzes beträgt 700 Franken. Sie beträgt 1400 Franken, wenn mehrere Bezeichnungen neuer oder mehrere Verschiebungen bestehender Gebirgslandeplätze verlangt werden. Die Gebühr wird beim Kanton erhoben.
 
 9. Abschnitt: Schlussbestimmungen
 Art. 42
-1 Die Verordnung vom 19. Oktober 198349 über die Gebühren des Bundesamtes für
+1 Die Verordnung vom 19. Oktober 198350 über die Gebühren des Bundesamtes für
 
 Zivilluftfahrt (VGZ) wird aufgehoben.
 2 Diese Verordnung tritt am 1. Januar 1990 in Kraft.
 
-49
+50
 
 24
 
