@@ -4,8 +4,8 @@ sr: "451.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/270_270_270"
 title: "Verordnung vom 21. Januar 1991 über den Schutz der Hoch- und Übergangsmoore von nationaler Bedeutung (Hochmoorverordnung)"
 lang: "de"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/270_270_270/20030501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-270_270_270-20030501-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/270_270_270/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-270_270_270-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ von nationaler Bedeutung
 451.32
 
 (Hochmoorverordnung)
-vom 21. Januar 1991 (Stand am 15. April 2003)
+vom 21. Januar 1991 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
 über den Natur- und Heimatschutz (NHG),
 verordnet:
-
 Art. 1
 
 Bundesinventar
@@ -46,9 +45,9 @@ Art. 3
 
 Abgrenzung der Objekte
 
-1 Die Kantone legen nach Anhören der Grundeigentümer und Bewirtschafter den ge-
+1 Die Kantone legen nach Anhören der Grundeigentümer und Bewirtschafter den
 
-nauen Grenzverlauf der Objekte fest. Sie scheiden ökologisch ausreichende Pufferzonen aus und berücksichtigen dabei insbesondere das Hochmoorumfeld sowie
+genauen Grenzverlauf der Objekte fest. Sie scheiden ökologisch ausreichende Pufferzonen aus und berücksichtigen dabei insbesondere das Hochmoorumfeld sowie
 angrenzende Flachmoore.
 2 Ist der genaue Grenzverlauf noch nicht festgelegt, so trifft die zuständige kantonale
 
@@ -62,12 +61,13 @@ SR 451
 2
 [AS 1988 352]
 3
-Fassung gemäss Ziff. I 2 der V vom 15. Jan. 2003 über die Änderung der Einsichtnahmeregelung in den Biotopverordnungen nach Artikel 18a NHG (AS 2003 249).
+Fassung gemäss Ziff. I 2 der V vom 15. Jan. 2003 über die Änd. der
+Einsichtnahmeregelung in den Biotopverordnungen nach Art. 18a NHG
+(AS 2003 249).
 
 1
 
 451.32
-
 Art. 4
 
 Natur- und Heimatschutz
@@ -90,28 +90,26 @@ a.
 Pläne und Vorschriften, welche die zulässige Nutzung des Bodens im Sinne
 der Raumplanungsgesetzgebung regeln, mit dieser Verordnung übereinstimmen;
 
-b.
-
-keine Bauten und Anlagen errichtet und keine Bodenveränderungen, insbesondere durch den Abbau von Torf, das Pflügen von Moorböden und das
-Ausbringen von Stoffen oder Erzeugnissen im Sinne der Verordnung vom
-9. Juni 19864 über umweltgefährdende Stoffe, vorgenommen werden; ausgenommen sind, unter Vorbehalt von Buchstabe c, einzig solche Bauten, Anlagen und Bodenveränderungen, die der Aufrechterhaltung des Schutzziels
-dienen;
-
+b.4 keine Bauten und Anlagen errichtet und keine Bodenveränderungen vorgenommen werden, insbesondere durch den Abbau von Torf, das Pflügen von
+Moorböden und das Ausbringen von Stoffen oder Zubereitungen im Sinne
+der Chemikalienverordnung vom 18. Mai 20055 oder von Biozidprodukten
+im Sinne der Biozidprodukteverordnung vom 18. Mai 20056; ausgenommen
+sind, unter Vorbehalt von Buchstabe c, Bauten, Anlagen und Bodenveränderungen, die der Aufrechterhaltung des Schutzziels dienen;
 c.
 
 zur Aufrechterhaltung der bisherigen landwirtschaftlichen Nutzung nur solche Bauten und Anlagen errichtet und nur solche Bodenveränderungen vorgenommen werden, die dem Schutzziel nicht widersprechen;
 
-d.5 die nach dem 1. Juni 1983 erstellten Bauten und Anlagen zu Lasten der
+d.7 die nach dem 1. Juni 1983 erstellten Bauten und Anlagen zu Lasten der
 Ersteller abgebrochen und die nach diesem Datum vorgenommenen Bodenveränderungen zu Lasten derjenigen, die sie ausgeführt oder verursacht
-haben, rückgängig gemacht werden, sofern sie dem Schutzziel widersprechen
-und nicht gestützt auf Nutzungszonen, die dem Raumplanungsgesetz vom
-22. Juni 19796 entsprechen, rechtskräftig bewilligt worden sind; ist eine
-Wiederherstellung des Zustands vom 1. Juni 1983 nicht möglich, so ist für
-angemessenen Ersatz oder Ausgleich zu sorgen;
+haben, rückgängig gemacht werden, sofern sie dem Schutzziel widersprechen und nicht gestützt auf Nutzungszonen, die dem Raumplanungsgesetz vom 22. Juni 19798 entsprechen, rechtskräftig bewilligt worden
+sind; ist eine Wiederherstellung des Zustands vom 1. Juni 1983 nicht möglich, so ist für angemessenen Ersatz oder Ausgleich zu sorgen;
 
 4
+
 5
 6
+7
+8
 
 2
 
@@ -124,15 +122,11 @@ f.
 
 die forstliche Bewirtschaftung auf das Schutzziel ausgerichtet wird;
 
-g.
-
-die Verbuschung verhindert und die typische Moorvegetation erhalten werden, sofern es erforderlich ist durch eine angepasste Bewirtschaftung;
-
-h.
-
-Gräben, sofern sie mit dem Schutzziel vereinbar sind, sachgerecht und schonend unterhalten werden;
-
-SR 814.013
+Fassung gemäss Ziff. II 2 der V vom 18. Mai 2005 über die Aufhebung und Änderung von
+Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+SR 813.11
+SR 813.12
 Fassung gemäss Ziff. II 3 der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
 SR 700
@@ -140,6 +134,14 @@ SR 700
 Hochmoorverordnung
 
 451.32
+
+g.
+
+die Verbuschung verhindert und die typische Moorvegetation erhalten werden, sofern es erforderlich ist durch eine angepasste Bewirtschaftung;
+
+h.
+
+Gräben, sofern sie mit dem Schutzziel vereinbar sind, sachgerecht und schonend unterhalten werden;
 
 i.
 
@@ -164,7 +166,7 @@ getroffen werden.
 
 schutz stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer Erhaltung
 nicht gefährdet sind, höchstens sechs Jahre. Das Eidgenössische Departement für
-Umwelt, Verkehr, Energie und Kommunikation7 bezeichnet diese Kantone.
+Umwelt, Verkehr, Energie und Kommunikation9 bezeichnet diese Kantone.
 Art. 7
 
 Vorsorglicher Schutz
@@ -194,34 +196,34 @@ Berichterstattung
 
 Solange die Kantone die nach den Artikeln 3 Absatz 1 und 5 erforderlichen Massnahmen nicht getroffen haben, erstatten sie dem Bundesamt jeweils am Jahresende
 Bericht über den Stand des Hochmoorschutzes auf ihrem Gebiet.
+9
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+3
+
+451.32
 Art. 11
+
+Natur- und Heimatschutz
 
 Leistungen des Bundes
 
 1 Der Bund berät und unterstützt die Kantone bei der Erfüllung ihrer Aufgaben nach
 
 dieser Verordnung.
-7
-
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverord-nung vom 15. Juni 1998 (SR 170.512.1) angepasst.
-
-3
-
-451.32
-
-Natur- und Heimatschutz
-
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8
 
 dieser Verordnung richten sich nach den Artikeln 17 und 19 der Verordnung vom
-16. Januar 19918 über den Natur- und Heimatschutz.
+16. Januar 199110 über den Natur- und Heimatschutz.
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 1991 in Kraft.
 
-8
+10
 
 4
 
@@ -231,7 +233,7 @@ SR 451.1
 
 Hochmoorverordnung
 
-Anhang 19
+Anhang 111
 (Art. 1)
 
 Liste der Hoch- und Übergangsmoore von nationaler Bedeutung
@@ -239,7 +241,7 @@ Nr.
 
 Lokalität
 
-Gemeinde(n)10
+Gemeinde(n)12
 
 Aufnahme
 
@@ -308,9 +310,9 @@ Kanton Zürich
 123
 124
 
-9
-10
 11
+12
+13
 
 Räubrichseen
 Gurisee
@@ -360,7 +362,7 @@ Rifferswil
 Kappel am Albis,
 1991
 Rifferswil
-Kappel am Albis, Knonau11 1991
+Kappel am Albis, Knonau13 1991
 Knonau, Maschwanden
 1991
 Schönenberg
@@ -439,11 +441,10 @@ Kanton Bern
 193
 194
 195
-196
-12
-13
-
 14
+15
+
+16
 
 6
 
@@ -477,11 +478,10 @@ Wachseldornmoos
 Moore nördlich Grünenbergpass
 Moore südwestlich Grünenbergpass
 Trogenmoos
-Moore im Schöpfewald
 
+Tramelan14
 1991
-Tramelan12
-Mont Tramelan, Tramelan13 1991
+Mont Tramelan, Tramelan15 1991
 Saint-Imier, Sonvilier
 
 1991
@@ -508,7 +508,7 @@ Reutigen
 1991
 1991
 
-Niederönz, Oberönz14
+Niederönz, Oberönz16
 Eggiwil
 Eggiwil
 Eggiwil
@@ -539,9 +539,7 @@ Beatenberg, Habkern
 1991
 
 Habkern
-Habkern
 
-1991
 1991
 
 Das Objekt liegt in den Gemeinden Tramelan BE/Le Bémont, Montfaucon,
@@ -567,12 +565,14 @@ Aufnahme
 
 Revision
 
+196
 197
 198
 199
 200
 302
 
+Moore im Schöpfewald
 Luegiboden
 Moore östlich Aellgäuli
 Möser östlich Widegg
@@ -598,32 +598,32 @@ Moor westlich Steinige
 Schöriz
 Gmeine Schöriz
 Stouffe
-Moore westlich Bütlerschwandgraben
+Moore westlich
+Bütlerschwandgraben
 Grüöbiwald
 Harzisboden
 Moore bei Unter
 Hungerschwand
 Moor südlich Möser
-Moor nordöstlich Färrich
-am Bol
-Moore südöstlich Färrich
-am Bol
+Moor nordöstlich Färrich am
+Bol
+Moore südöstlich Färrich am
+Bol
 Moor zwischen Flösch und
 Hälibach
 Moor oberhalb Burgfeldflüe
 Moore östlich Gemmenalp
 Moor im Unterholz/Waldegg
 Moor bei Lombachalp
-Moor zwischen Lombachalp
-und Teufengraben
-Esleren/Gummenalp
 
+Habkern
 Habkern
 Habkern
 Habkern
 Habkern
 Meiringen, Schattenhalb
 
+1991
 1991
 1991
 1991
@@ -703,12 +703,6 @@ Beatenberg
 1991
 
 Habkern
-Habkern
-
-1991
-1991
-
-Hofstetten bei Brienz
 
 1991
 
@@ -739,8 +733,6 @@ Hofstetten bei Brienz
 506
 507
 508
-509
-510
 
 1991
 
@@ -758,12 +750,11 @@ Gemeinde(n)
 
 Aufnahme
 
-Revision
+509
 
-511
-512
-513
-
+Moor zwischen Lombachalp
+und Teufengraben
+Esleren/Gummenalp
 Höhenschwandmoor
 Moore hinder der Egg
 Seelein bei der Mägisalp/
@@ -794,6 +785,11 @@ Moor nördlich Toffelsweid
 Zettenalp
 Moor östlich Unteres Hörnli
 
+Habkern
+
+1991
+
+Hofstetten bei Brienz
 Hasliberg
 Hasliberg
 Hasliberg
@@ -801,8 +797,7 @@ Hasliberg
 1991
 1991
 1991
-
-2003
+1991
 
 Gadmen
 Gadmen
@@ -860,32 +855,10 @@ Oberried am Brienzersee
 1991
 1991
 
-Boltigen
-Zweisimmen
-Boltigen, Zweisimmen
-Saanen
-Lauenen
-Lenk
-Lenk
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Frutigen
-Kandersteg
-Lauterbrunnen
-Innertkirchen
-
-1991
-1991
-1991
-1991
-
+510
+511
+512
+513
 514
 515
 516
@@ -916,8 +889,6 @@ Innertkirchen
 563
 564
 565
-566
-567
 8
 
 Schluchhole
@@ -925,20 +896,38 @@ Horneggwald
 Moore zwischen Mirrenegg
 und Aellgäuli
 Chuchifang
+Boltigen
 Sparemoos/Tots Mädli
-Moore südwestlich Tolmoos
+Zweisimmen
+Moore südwestlich Tolmoos Boltigen, Zweisimmen
 Saanenmöser/Dälweid
+Saanen
 Lauenensee
+Lauenen
 Moore auf Betelberg
-Moore südöstlich Haslerberg
+Lenk
+Moore südöstlich Haslerberg Lenk
 Dälmoos Achseten
+Frutigen
 Filfalle
-Chänelegg
-Träjen
+Kandersteg
 
 1991
 1991
 1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+
+Revision
+
+2003
 
 2003
 
@@ -954,8 +943,12 @@ Gemeinde(n)
 
 Aufnahme
 
+566
+567
 571
 
+Chänelegg
+Träjen
 Moor oberhalb Geilsbüel
 (Hahnenmoospass)
 Bruchsee auf dem Jaunpass
@@ -964,8 +957,12 @@ Station Wengernalp
 Dürrentännli
 Rüwlispass
 
+Lauterbrunnen
+Innertkirchen
 Adelboden
 
+1991
+1991
 1991
 
 Boltigen
@@ -982,7 +979,7 @@ St. Stephan
 
 Schlierbach
 Lieli
-Entlebuch15
+Entlebuch17
 
 1991
 1991
@@ -990,7 +987,7 @@ Entlebuch15
 
 Entlebuch
 Entlebuch
-Entlebuch16
+Entlebuch18
 Hasle
 Entlebuch
 Hasle
@@ -1042,10 +1039,6 @@ Flühli
 Flühli
 
 1991
-1991
-
-Menznau
-
 1991
 
 572
@@ -1085,10 +1078,8 @@ Kanton Luzern
 403
 404
 405
-406
-
-15
-16
+17
+18
 
 Hochmoor bei Etzelwil
 Ballmoos Lieli
@@ -1122,7 +1113,6 @@ Unter Änggenlauenen
 Rüchiwald
 Zwischen Fürsteinwald und
 Blattli
-Tuetenseeli
 
 Das Objekt liegt in den Gemeinden Entlebuch LU/Sarnen OW.
 Das Objekt liegt in den Gemeinden Entlebuch LU/Alpnach OW.
@@ -1141,8 +1131,10 @@ Gemeinde(n)
 
 Aufnahme
 
+406
 407
 
+Tuetenseeli
 Fuchserenmoos/
 Geugelhusenmoos
 Mettilimoos
@@ -1180,8 +1172,10 @@ Bründlen
 Südlich Grön
 Tällenmoos im Hilferental
 
+Menznau
 Entlebuch
 
+1991
 1991
 
 Entlebuch
@@ -1304,7 +1298,6 @@ Kanton Uri
 251
 438
 700
-
 10
 
 Urnerboden
@@ -1327,7 +1320,7 @@ Gemeinde(n)
 
 Aufnahme
 
-Einsiedeln, Rothenthurm17
+Einsiedeln, Rothenthurm19
 Einsiedeln
 Einsiedeln, Unteriberg
 Einsiedeln
@@ -1370,7 +1363,7 @@ Morschach
 Alpnach
 Sarnen
 Sarnen
-Sarnen18
+Sarnen20
 
 2003
 1991
@@ -1471,8 +1464,8 @@ Kanton Obwalden
 270
 271
 272
-17
-18
+19
+20
 
 Aelggäu
 Rischi
@@ -1593,7 +1586,7 @@ Engelberg
 Engelberg
 Giswil
 Giswil
-Alpnach19
+Alpnach21
 Giswil
 Giswil
 Sarnen
@@ -1675,7 +1668,7 @@ Giswil
 936
 937
 
-19
+21
 
 12
 
@@ -1727,7 +1720,7 @@ Engi, Matt
 1991
 2003
 
-Steinhausen20
+Steinhausen22
 Walchwil, Zug
 
 1991
@@ -1760,7 +1753,7 @@ Menzingen, Oberägeri
 1991
 
 Oberägeri
-Oberägeri21
+Oberägeri23
 Oberägeri
 Menzingen
 
@@ -1827,9 +1820,8 @@ Kanton Zug
 369
 530
 531
-
-20
-21
+22
+23
 
 Häglimoos
 Eigenried/Birchried/Kellersforen/Früebüelmoos
@@ -1888,86 +1880,83 @@ Zug
 1991
 1991
 
-Marsens, Sâles
-
-1991
-
-Sâles (Gruyère), Vaulruz
-Saint-Martin22
-Fiaugères, Porsel
-Les Ecasseys
-Le Crêt
-La Tour-de-Trême
-St. Ursen
-Rechthalten, St. Ursen
-Echarlens
-Rechthalten
-Düdingen
-Charmey
-Semsales
-Semsales
-Semsales
-Châtel-Saint-Denis
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Châtel-Saint-Denis
-Châtel-Saint-Denis
-Châtel-Saint-Denis
-
-1991
-1991
-2003
-
-Hauteville
-Plasselb
-Cerniat
-
-2003
-2003
-1991
-
-Hauteville
-
-1991
-
-Hauteville
-Cerniat, Hauteville
-Cerniat
-
-1991
-1991
-1991
-
-Plasselb
-La Roche
-Vaulruz
-Plaffeien
-
-1991
-1991
-1991
-1991
-
 Revision
 
 Kanton Freiburg
 58
+
+555
+556
+570
+
+Les Gurles/Les Communs de Marsens, Sâles
+Maules
+Les Mosses-Rosez
+Sâles (Gruyère), Vaulruz
+Les Mosses de la Rogivue
+Saint-Martin24
+Les Tourbières
+Fiaugères, Porsel
+Les Grands Marais
+Les Ecasseys
+La Mosse d’en Bas
+Le Crêt
+Les Bouleyres
+La Tour-de-Trême
+Schwandholz
+St. Ursen
+Rotmoos
+Rechthalten, St. Ursen
+La Tourbière d’Echarlens
+Echarlens
+Entenmoos
+Rechthalten
+Düdingermoos
+Düdingen
+Gros Mont
+Charmey
+Tourbière des Alpettes
+Semsales
+Niremont, Arête ouest
+Semsales
+Niremont, Arête nord
+Semsales
+Tourbière au sud-est de
+Châtel-Saint-Denis
+Fruence
+Dévin des Dailles
+Châtel-Saint-Denis
+Lac de Lussy
+Châtel-Saint-Denis
+Marais au nord du Petit
+Châtel-Saint-Denis
+Niremont
+Pré aux Oies
+Hauteville
+Wusta
+Plasselb
+Tourbières dans la forêt du
+Cerniat
+Frachy
+Tourbière à l’ouest de la
+Hauteville
+Joux d’Allière
+Tourbière au Pâquier dessus Hauteville
+Pré Colard
+Cerniat, Hauteville
+La Spielmannda/Untertierli- Cerniat
+berg
+Muschenegg
+Plasselb
+Rigeli
+La Roche
+Petit Sauvage
+Vaulruz
+
+24
+
+Das Objekt liegt in den Gemeinden Saint-Martin FR/La Rogivue VD.
+
 59
 60
 61
@@ -1994,57 +1983,41 @@ Kanton Freiburg
 546
 547
 548
-555
-556
-570
-576
-
-22
 
 14
 
-Les Gurles/Les Communs
-de Maules
-Les Mosses-Rosez
-Les Mosses de la Rogivue
-Les Tourbières
-Les Grands Marais
-La Mosse d’en Bas
-Les Bouleyres
-Schwandholz
-Rotmoos
-La Tourbière d’Echarlens
-Entenmoos
-Düdingermoos
-Gros Mont
-Tourbière des Alpettes
-Niremont, Arête ouest
-Niremont, Arête nord
-Tourbière au sud-est de
-Fruence
-Dévin des Dailles
-Lac de Lussy
-Marais au nord du Petit
-Niremont
-Pré aux Oies
-Wusta
-Tourbières dans la forêt du
-Frachy
-Tourbière à l’ouest de la
-Joux d’Allière
-Tourbière au Pâquier dessus
-Pré Colard
-La Spielmannda/Untertierliberg
-Muschenegg
-Rigeli
-Petit Sauvage
-Moore am Schwyberg (Einzugsgebiet des Rotenbaches)
-
-Das Objekt liegt in den Gemeinden Saint-Martin FR/La Rogivue VD.
-
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
 2003
 2003
+2003
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
 
+2003
 2003
 
 451.32
@@ -2059,11 +2032,24 @@ Gemeinde(n)
 
 Aufnahme
 
-Aeschi23
+Revision
+
+576
+
+Moore am Schwyberg
+(Einzugsgebiet des Rotenbaches)
+
+Plaffeien
 
 1991
 
-Hundwil24
+2003
+
+Aeschi25
+
+1991
+
+Hundwil26
 
 1991
 
@@ -2075,10 +2061,10 @@ Urnäsch
 
 Urnäsch
 Urnäsch
-Hundwil25
+Hundwil27
 Trogen
 Gais
-Gais26
+Gais28
 Gais
 Urnäsch
 Schwellbrunn
@@ -2109,12 +2095,6 @@ Urnäsch
 1991
 1991
 
-Urnäsch
-
-1991
-
-Revision
-
 Kanton Solothurn
 76
 
@@ -2144,12 +2124,11 @@ Kanton Appenzell Ausserrhoden
 583
 592
 596
-597
 
-23
-24
 25
 26
+27
+28
 
 Moore auf dem Chräzerenpass
 Cholwald Schwägalp
@@ -2163,7 +2142,8 @@ Hofguetmoor
 Hirschberg
 Forenmoos/Schachenmoos
 Untere Fischeren
-Moor südöstlich Beldschwendi
+Moor südöstlich
+Beldschwendi
 Guggenhalden
 Moor auf dem Schwarzenberg
 Moor nordwestlich
@@ -2171,8 +2151,6 @@ Gisleren/Schönauwald
 Breitmoos
 Moore zwischen Alp Stöck
 und Gschwend
-Moor zwischen Telleren und
-Chli Langboden
 
 2003
 
@@ -2187,22 +2165,48 @@ Das Objekt liegt in den Gemeinden Gais AR/Rüte AI.
 
 451.32
 
-Nr.
-
 Natur- und Heimatschutz
+
+Nr.
 
 Lokalität
 
 Gemeinde(n)
 
+597
+
+Moor zwischen Telleren und Urnäsch
+Chli Langboden
+
 Aufnahme
 
 Revision
 
-Schwende27
+1991
+
+Kanton Appenzell Innerrhoden
+146
+163
+164
+167
+601
+602
+603
+604
+
+Potersalp
+Gontenmoos
+Helchen
+Hirschberg
+Nisplismoos
+Hütten
+Vordere Wartegg
+Löchli
+
+Schwende29
 Gonten
 Appenzell, Schwende
-Rüte28
+Rüte30
 Appenzell, Rüte
 Gonten
 Schwende
@@ -2217,13 +2221,11 @@ Gonten
 1991
 1991
 
-2003
-
 Oberbüren
-Muolen29
+Muolen31
 Ernetschwil
 Ebnat-Kappel, Wattwil
-Krummenau30
+Krummenau32
 
 1991
 1991
@@ -2265,7 +2267,6 @@ Rieden
 Nesslau
 Wildhaus
 Ernetschwil
-Amden
 
 1991
 1991
@@ -2273,26 +2274,8 @@ Amden
 1991
 1991
 1991
-1991
 
-Kanton Appenzell Innerrhoden
-146
-163
-164
-167
-601
-602
-603
-604
-
-Potersalp
-Gontenmoos
-Helchen
-Hirschberg
-Nisplismoos
-Hütten
-Vordere Wartegg
-Löchli
+2003
 
 Kanton St. Gallen
 134
@@ -2315,12 +2298,10 @@ Kanton St. Gallen
 156
 157
 158
-159
-
-27
-28
 29
 30
+31
+32
 
 16
 
@@ -2328,8 +2309,7 @@ Bergwis
 Hudelmoos
 Moore auf dem Rickenpass
 Unter Hüttenbüel
-Moore auf dem Chräzerenpass (Schwarzegg,
-Lauchriet, Witiriet)
+Moore auf dem Chräzerenpass (Schwarzegg, Lauchriet, Witiriet)
 Gruen/Neuhüttli
 Bilchenriet/
 Unterwald/Schiltmoos
@@ -2349,8 +2329,6 @@ Gubelspitz
 Feldmoos
 Dreihütten/Gamplüt
 Eggweid auf dem Ricken
-Hinter Höhi/Bönisriet/
-Stöcklerriet
 
 2003
 
@@ -2371,31 +2349,10 @@ Gemeinde(n)
 
 Aufnahme
 
-160
-161
-162
-169
-244
-252
-375
-423
-424
-425
-426
-428
-440
-442
-456
-459
-536
-538
-539
-578
-579
-584
-585
-586
+159
 
+Hinter Höhi/Bönisriet/
+Stöcklerriet
 Altstofel
 Grossriet/Arvenbüel
 Munzenriet
@@ -2430,6 +2387,10 @@ Moor nördlich Heeg
 Unterloch /Grundlosen
 Moore nördlich Guggeien
 Ober Bad
+
+Amden
+
+1991
 
 Amden
 Amden
@@ -2509,9 +2470,6 @@ Celerina/Schlarigna
 Celerina/Schlarigna
 Celerina/Schlarigna
 Disentis/Mustér
-Medel (Lucmagn)
-Trun
-Trun
 
 1991
 1991
@@ -2519,10 +2477,31 @@ Trun
 1991
 1991
 1991
-1991
-1991
-1991
 
+160
+161
+162
+169
+244
+252
+375
+423
+424
+425
+426
+428
+440
+442
+456
+459
+536
+538
+539
+578
+579
+584
+585
+586
 587
 588
 589
@@ -2543,9 +2522,6 @@ Kanton Graubünden
 92
 93
 216
-217
-218
-219
 
 Grossweid bei Laret
 Mauntschas
@@ -2553,9 +2529,6 @@ Stazer Wald
 Lej da Staz
 Plaun da las Mujas
 Caischavedra
-Palius (Val Mutschnengia)
-Alp Nadels
-Tgiern Grond
 
 17
 
@@ -2571,6 +2544,9 @@ Gemeinde(n)
 
 Aufnahme
 
+217
+218
+219
 220
 221
 222
@@ -2579,6 +2555,9 @@ Aufnahme
 225
 226
 
+Palius (Val Mutschnengia)
+Alp Nadels
+Tgiern Grond
 Ufem Sand
 Riederen
 Affeier/Pifal
@@ -2612,6 +2591,9 @@ Plansena (Val da Camp)
 Kristalloch
 Pascumier See/Bischolsee
 
+Medel (Lucmagn)
+Trun
+Trun
 Vals
 Obersaxen
 Obersaxen
@@ -2620,6 +2602,9 @@ Mesocco
 Mesocco
 Mesocco
 
+1991
+1991
+1991
 1991
 1991
 1991
@@ -2684,15 +2669,15 @@ Buseno, San Vittore
 1991
 2003
 2003
+2003
+2003
+2003
+2003
+2003
+2003
 
 Sur
 Tarasp
-
-1991
-1991
-
-Niederrohrdorf
-Fischbach-Göslikon
 
 1991
 1991
@@ -2728,6 +2713,8 @@ Fischbach-Göslikon
 917
 921
 
+18
+
 Caritsch
 Nursera
 Son Roc
@@ -2737,21 +2724,6 @@ Alp de Mem – Bosch
 Mosghé
 Alp Flix
 Lai Nair
-
-2003
-2003
-2003
-2003
-2003
-2003
-
-Kanton Aargau
-82
-83
-18
-
-Taumoos
-Fischbacher Moos
 
 Revision
 
@@ -2767,9 +2739,15 @@ Gemeinde(n)
 
 Aufnahme
 
+Niederrohrdorf
+Fischbach-Göslikon
+
+1991
+1991
+
 Oberneunforn
 Amriswil, Sitterdorf,
-Zihlschlacht31
+Zihlschlacht33
 
 1991
 1991
@@ -2832,23 +2810,20 @@ Le Chenit
 Le Chenit
 Le Chenit
 Le Chenit
-Le Chenit
-Le Chenit
-Le Chenit
-Le Chenit
-Le Chenit
 
-1991
-1991
-1991
-1991
-1991
 1991
 1991
 1991
 1991
 
 Revision
+
+Kanton Aargau
+82
+83
+
+Taumoos
+Fischbacher Moos
 
 Kanton Thurgau
 133
@@ -2911,11 +2886,6 @@ Kanton Waadt
 31
 32
 33
-34
-35
-36
-37
-31
 
 Mouille de la Vraconne
 Mouille au Sayet
@@ -2929,11 +2899,6 @@ Pontet
 Derrière la Côte, sud-est
 Derrière la Côte, sud-ouest
 La Thomassette
-Les Sagnes du Sentier
-La Sagne du Campe
-La Bursine
-Sagne de Pré Rodet
-Sagnes de la Burtignière
 
 Das Objekt liegt in den Gemeinden Amriswil, Sitterdorf, Zihlschlacht TG/ Muolen SG.
 
@@ -2941,9 +2906,9 @@ Das Objekt liegt in den Gemeinden Amriswil, Sitterdorf, Zihlschlacht TG/ Muolen 
 
 451.32
 
-Nr.
-
 Natur- und Heimatschutz
+
+Nr.
 
 Lokalität
 
@@ -2951,8 +2916,11 @@ Gemeinde(n)
 
 Aufnahme
 
-Revision
-
+33
+34
+35
+36
+37
 38
 39
 40
@@ -2963,6 +2931,11 @@ Revision
 60
 85
 
+Les Sagnes du Sentier
+La Sagne du Campe
+La Bursine
+Sagne de Pré Rodet
+Sagnes de la Burtignière
 Bois du Carre
 Petits Plats
 Bois du Marchairuz
@@ -2982,8 +2955,11 @@ Les Tenasses
 1991
 1991
 1991
-
-2003
+1991
+1991
+1991
+1991
+1991
 
 549
 550
@@ -3000,13 +2976,18 @@ Bois des Cent Toises
 Sèche de Gimel
 
 Le Chenit
+Le Chenit
+Le Chenit
+Le Chenit
+Le Chenit
+Le Chenit
 Arzier
 Le Chenit
 Gingins, Saint-Cergue
 Saint-Cergue
 Arzier
 Arzier
-La Rogivue32
+La Rogivue34
 Blonay,
 Saint-Légier-La Chiésaz
 Ormont-Dessous
@@ -3050,22 +3031,9 @@ Ried bei Mörel
 Le Cerneux-Péquignot
 La Brévine, Le CerneuxPéquignot
 Noiraigue
-Brot-Plamboz, Les Pontsde-Martel, Travers
 
 1991
 1991
-1991
-1991
-
-2003
-
-La Chaux-du-Milieu,
-Le Cerneux-Péquignot
-La Brévine
-
-1991
-
-2003
 
 551
 552
@@ -3074,22 +3042,6 @@ La Brévine
 569
 600
 701
-
-1991
-1991
-
-2003
-
-Kanton Wallis
-86
-87
-88
-357
-419
-420
-431
-439
-941
 
 Gouille Verte
 Lac de Champex
@@ -3109,25 +3061,36 @@ Les Chauchets
 Vers le Maix Rochat
 
 14
-15
 
 Les Sagnes-Rouges
-Vallée des Ponts-de-Martel,
-(Bois des Lattes/Marais
-Rouge)
-Tourbières du Cachot
-(Le Marais/Marais Rouge)
-Marais de la Châtagne
 
-16
-17
-32
+34
 
 20
 
 Das Objekt liegt in den Gemeinden La Rogivue VD/Saint-Martin FR.
 
+2003
+
 1991
+1991
+
+Kanton Wallis
+86
+87
+88
+357
+419
+420
+431
+439
+941
+
+Revision
+
+1991
+
+2003
 
 451.32
 
@@ -3135,6 +3098,50 @@ Hochmoorverordnung
 
 Nr.
 
+Lokalität
+
+Gemeinde(n)
+
+15
+
+Vallée des Ponts-de-Martel,
+(Bois des Lattes/Marais
+Rouge)
+Tourbières du Cachot
+(Le Marais/Marais Rouge)
+Marais de la Châtagne
+Rond Buisson
+Le Marais de la Joux
+du Plâne
+Les Saignolis
+
+Brot-Plamboz, Les Ponts-de-1991
+Martel, Travers
+
+2003
+
+La Chaux-du-Milieu,
+Le Cerneux-Péquignot
+La Brévine
+La Brévine
+Dombresson
+
+1991
+
+2003
+
+1991
+1991
+1991
+
+2003
+
+1991
+
+2003
+
+16
+17
 18
 19
 20
@@ -3146,31 +3153,6 @@ Nr.
 57
 568
 575
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme
-
-Revision
-
-Rond Buisson
-Le Marais de la Joux
-du Plâne
-Les Saignolis
-
-La Brévine
-Dombresson
-
-1991
-1991
-
-2003
-
-1991
-
-2003
 
 La Chaux-de-Fonds,
 Le Locle, Les Brenets,
@@ -3190,6 +3172,8 @@ Marais de Pouillerel/
 La Chaux-de-Fonds
 Marais Jean Colard
 
+Aufnahme
+
 1991
 1991
 1991
@@ -3198,6 +3182,8 @@ Marais Jean Colard
 1991
 1991
 1991
+
+Revision
 
 2003
 
@@ -3222,12 +3208,6 @@ Tourbières de Chanteraine
 Creux de l’Epral
 Tourbière à l’ouest de
 Prédame
-Derrière les Embreux
-Forêt du Péché
-Les Royes
-Tourbière à l’est des Neufs
-Prés
-La Couaye
 
 4
 5
@@ -3237,18 +3217,14 @@ La Couaye
 9
 21
 43
-44
-45
-46
-599
-605
-33
-34
+
+35
+36
 
 Le Bémont, Montfaucon,
-Saignelégier33
+Saignelégier35
 La Chaux-des-Breuleux,
-Saignelégier34
+Saignelégier36
 Les Genevez
 
 1991
@@ -3271,20 +3247,6 @@ Les Genevez
 1991
 1991
 
-Lajoux
-Le Bémont
-Le Bémont, Saignelégier
-Montfaucon
-
-1991
-1991
-1991
-1991
-
-Lajoux
-
-1991
-
 1991
 1991
 
@@ -3299,17 +3261,66 @@ Tramelan, Mont Tramelan BE.
 
 Natur- und Heimatschutz
 
+Nr.
+
+Lokalität
+
+Gemeinde(n)
+
+Aufnahme
+
+44
+45
+46
+599
+
+Derrière les Embreux
+Forêt du Péché
+Les Royes
+Tourbière à l’est des Neufs
+Prés
+La Couaye
+
+Lajoux
+Le Bémont
+Le Bémont, Saignelégier
+Montfaucon
+
+1991
+1991
+1991
+1991
+
+Lajoux
+
+1991
+
+605
+
+22
+
+Revision
+
+Hochmoorverordnung
+
+451.32
 Anhang 2
 (Art. 2)
 
 Umschreibung der Hoch- und Übergangsmoore
-von nationaler Bedeutung35
+von nationaler Bedeutung37
 
-35
-
-22
+37
 
 Der Text dieses Anhangs wird in der Amtlichen Sammlung nicht veröffentlicht. Nach
 Artikel 2 Absatz 2 kann er jederzeit bei der Bundeskanzlei, dem Bundesamt für Umwelt,
 Wald und Landschaft und den Kantonen eingesehen werden (siehe AS 1991 270,
 2003 709 Ziff. I 2).
+
+23
+
+451.32
+
+24
+
+Natur- und Heimatschutz
