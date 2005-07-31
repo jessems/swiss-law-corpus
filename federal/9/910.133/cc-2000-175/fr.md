@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/175"
 title: "Ordonnance du 29 mars 2000 sur les contributions d'estivage (OCest)"
 short: "OCest"
 lang: "fr"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/175/20030501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-175-20030501-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/175/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-175-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contributions d’estivage
 910.133
 
 (OCest)
-du 29 mars 2000 (Etat le 6 mai 2003)
+du 29 mars 2000 (Etat le 12 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 77, al. 2 et 3, 168 et 177 de la loi du 29 avril 1998 sur l’agriculture1,
@@ -63,6 +63,7 @@ Calcul des contributions
 
 qués à l’art. 4 par la charge usuelle en bétail.
 2 Les contributions doivent être fixées séparément pour les moutons, à l’exception
+
 des brebis laitières, et les autres animaux.
 
 RO 2000 1105
@@ -72,7 +73,6 @@ RS 910.1
 1
 
 910.133
-
 Art. 4
 
 Agriculture
@@ -105,12 +105,14 @@ Réduction des contributions en cas d’écart majeur par rapport
 à la charge usuelle en bétail
 
 1 Les contributions sont réduites de 25 % lorsque la charge en bétail dépasse de 10 à
+
 15 %, mais au moins de deux pâquiers normaux, la charge usuelle.
 2 Il n’est pas versé de contribution lorsque la charge en bétail dépasse la charge
+
 usuelle de plus de 15 %, mais de trois pâquiers normaux au moins.
 3 Lorsque la charge en bétail est de plus de 25 % inférieure à la charge usuelle, les
-contributions se calculent en fonction de la charge effective.
 
+contributions se calculent en fonction de la charge effective.
 Art. 6
 
 Fixation de la charge usuelle en bétail
@@ -120,6 +122,7 @@ Fixation de la charge usuelle en bétail
 durable, convertie en pâquiers normaux.
 2 Un pâquier normal correspond à l’estivage d’une UGBFG pendant 100 jours.
 3 Le canton fixe, pour chaque exploitation d’estivage, de pâturage et de pâturages
+
 communautaires, la charge usuelle en:
 
 2
@@ -130,6 +133,15 @@ communautaires, la charge usuelle en:
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er mai 2003
+(RO 2002 1140).
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002 (RO 2002 1140).
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002 (RO 2002 1140).
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002 (RO 2002 1140).
+Introduit par le ch. I de l’O du 24 avril 2002 (RO 2002 1140).
+
+Contributions d'estivage
+
 a.
 
 moutons, brebis laitières exceptées;
@@ -138,27 +150,21 @@ b.
 
 autres animaux.
 
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er mai 2003
-(RO 2002 1140).
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002 (RO 2002 1140).
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002 (RO 2002 1140).
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002 (RO 2002 1140).
-Introduit par le ch. I de l’O du 24 avril 2002 (RO 2002 1140).
-
-Contributions d’estivage
-
 910.133
 
 4 Les charges moyennes enregistrées dans les années 1996 à 1998 font foi. Si, dans
 
-les années de référence, la charge a changé en raison de circonstances extraordinaires ou que les données manquent, il incombe au canton de décider. Ce faisant, il
-peut notamment tenir compte des données du cadastre alpestre.
-5 L’office fixe pour les moutons, à l’exception des brebis laitières, une charge
+les années de référence, la charge a changé en raison de circonstances extraordinaires ou que les données manquent, il incombe au canton de décider. Ce faisant, il peut
+notamment tenir compte des données du cadastre alpestre.
+5 L’office
+
+fixe pour les moutons, à l’exception des brebis laitières, une charge
 maximale par hectare de surface pâturable nette, selon l’endroit, l’organisation du
 pacage et le système de pacage.
-6 S’il existe un plan d’exploitation, le canton se réfère aux chiffres qu’il contient
-pour fixer la charge usuelle.
 
+6 S’il existe un plan d’exploitation, le canton se réfère aux chiffres qu’il contient
+
+pour fixer la charge usuelle.
 Art. 7
 
 Restrictions
@@ -204,8 +210,8 @@ des mutations de surfaces l’exigent.
 d’exploitation, la contribution est calculée selon l’art. 4, al. 1, let. a et c. Elle n’est
 cependant pas réduite si la contribution antérieure était plus élevée.
 3 Le canton réduit la charge usuelle d’une exploitation d’estivage, de pâturage ou de
-pâturages communautaires en tenant compte de l’avis des services cantonaux spécialisés, en particulier du service de la protection de la nature, si:
 
+pâturages communautaires en tenant compte de l’avis des services cantonaux spécialisés, en particulier du service de la protection de la nature, si:
 a.
 
 la charge en bétail ne dépassant pas la charge usuelle a néanmoins conduit à
@@ -215,22 +221,20 @@ b.
 
 les charges cantonales prévues à l’art. 10, al. 2, n’ont pas permis de remédier
 aux dégâts écologiques;
+3
 
+910.133
 c.
+
+Agriculture
 
 la surface pâturable se retrouve sensiblement réduite notamment à la suite
 d’un reboisement ou d’un embuissonnement.
 
-3
-
-910.133
-
-Agriculture
-
 4 L’exploitant peut recourir dans les 30 jours contre la réduction de la charge usuelle
+
 visée à l’al. 3, et exiger un réexamen de la décision en présentant un plan
 d’exploitation dans les douze mois.
-
 Art. 9
 
 Plan d’exploitation
@@ -239,7 +243,9 @@ Plan d’exploitation
 
 conforme à une exploitation durable. L’office fixe les exigences auxquelles un plan
 d’exploitation doit satisfaire.
-2 Le plan d’exploitation doit être établi par des spécialistes indépendants des exploitations.
+2 Le plan d’exploitation doit être établi par des spécialistes indépendants des ex-
+
+ploitations.
 
 Section 3
 
@@ -277,26 +283,27 @@ et riche en espèces et correspondre à une utilisation modérée et échelonné
 des pâturages. Il convient en premier lieu d’utiliser le fumier et le lisier produits sur l’alpage. Il est interdit d’épandre des engrais minéraux azotés, des
 boues d’épuration et des engrais liquides ne provenant pas de l’alpage. Pour
 les résidus provenant de stations d’épuration non agricoles de 200 équivalents-habitants au maximum ainsi que de fosses d’eaux usées non agricoles
-sans écoulement, le ch. 323 de l’annexe 4.5 de l’ordonnance du 9 juin 1986
-sur les substances7 est réservé;8
+sans écoulement, l’annexe 2.6, ch. 3.2.3, de l’ordonnance du 18 mai 2005
+sur la réduction des risques liés aux produits chimiques7 est réservée.8
 
 e.
 
-l’utilisation d’herbicides est autorisée pour le traitement plante par plante.
-Le traitement des surfaces n’est permis que dans le cadre d’un plan d’assainissement. Il exige une autorisation de l’autorité cantonale compétente;
+l’utilisation d’herbicides est autorisée pour le traitement plante par plante. Le
+traitement des surfaces n’est permis que dans le cadre d’un plan d’assainissement. Il exige une autorisation de l’autorité cantonale compétente;
+
+RS 814.81
+Nouvelle teneur de la phrase selon le ch. II 17 de l’O du 18 mai 2005 sur l’abrogation et
+la modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur
+depuis le 1er août 2005 (RO 2005 2695).
+
+Contributions d'estivage
+
+910.133
 
 f.
 
 des fourrages grossiers ne provenant pas de l’alpage ne peuvent être utilisés
 que pour pallier des situations exceptionnelles dues aux conditions météorologiques;
-
-RS 814.013
-Nouvelle teneur de la phrase selon le ch. 2 de l'annexe à l'O du 26 mars 2003, en vigueur
-depuis le 1er mai 2003 (RO 2003 940).
-
-910.133
-
-Contributions d’estivage
 
 g.
 
@@ -348,9 +355,7 @@ e.
 
 confirmation de l’exactitude des données par le service communal mandaté.
 
-3 Pour les exploitations d’estivage et de pâturage, les conditions
-
-enregistrées le
+3 Pour les exploitations d’estivage et de pâturage, les conditions enregistrées le
 
 25 juillet sont déterminantes.
 Art. 12
@@ -369,6 +374,13 @@ l’année de contributions.
 2 Si les bénéficiaires forment un consortage ou une coopérative d’alpage, les contri-
 
 butions peuvent être versées globalement à ces organisations, lorsque:
+
+5
+
+910.133
+
+Agriculture
+
 a.
 
 les organisations précitées exercent des fonctions importantes dans l’exploitation; ou que
@@ -376,12 +388,6 @@ les organisations précitées exercent des fonctions importantes dans l’exploi
 b.
 
 cette formule simplifie considérablement le travail administratif.
-
-5
-
-910.133
-
-Agriculture
 
 3 Lorsque les contributions sont versées à une collectivité de droit public (commune,
 
@@ -399,7 +405,9 @@ données relatives à la charge en bétail et celles qui sont requises pour le v
 des contributions et lui transmettent les listes récapitulatives imprimées sur papier.
 L’office fixe, en collaboration avec les cantons, les modalités techniques et organisationnelles de la remise des données.
 2 L’office crédite le canton du montant total en se fondant sur la liste récapitulative.
-3 Le canton dresse un registre par communes indiquant l’emplacement des exploitations, l’exploitant, le nombre de pâquiers normaux, ventilé selon les animaux traits,
+3 Le canton dresse un registre par communes indiquant l’emplacement des exploita-
+
+tions, l’exploitant, le nombre de pâquiers normaux, ventilé selon les animaux traits,
 les autres animaux et les moutons, ainsi que la durée d’estivage respective.
 
 Section 5
@@ -436,7 +444,7 @@ sanctions qu’ils ont arrêtées.
 
 6
 
-Contributions d’estivage
+Contributions d'estivage
 
 910.133
 
@@ -516,7 +524,6 @@ RS 455
 7
 
 910.133
-
 Art. 19
 
 Agriculture
@@ -552,9 +559,12 @@ sera effectuée.
 
 le montant versé correspondra aux contributions d’estivage allouées en 1999. Le cas
 échéant, les différences seront compensées lors du versement suivant la fixation définitive.
-4 En ce qui concerne les années 2000 et 2001, le canton peut décider que, dans le
+4 En ce qui concerne les années 2000 et 2001, le canton peut décider que, dans le cas
 
-cas des exploitations d’estivage qui ne sont pas gérées par les propriétaires eux-mêmes, une partie des contributions d’estivage soit versée à ces derniers, mais à concurrence d’un quart au plus, s’ils prennent à leur charge les frais d’entretien du bienfonds et procèdent aux améliorations nécessaires des alpages.
+des exploitations d’estivage qui ne sont pas gérées par les propriétaires eux-mêmes,
+une partie des contributions d’estivage soit versée à ces derniers, mais à concurrence
+d’un quart au plus, s’ils prennent à leur charge les frais d’entretien du bien-fonds et
+procèdent aux améliorations nécessaires des alpages.
 
 14
 15
@@ -568,7 +578,7 @@ ordonnance
 RS 910.13. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance
 
-Contributions d’estivage
+Contributions d'estivage
 
 Art. 22
 
