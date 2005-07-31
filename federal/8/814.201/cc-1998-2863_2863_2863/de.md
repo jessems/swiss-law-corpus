@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)"
 short: "GSchV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20040101-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ Gewässerschutzverordnung
 814.201
 
 (GSchV)
-vom 28. Oktober 1998 (Stand am 18. November 2003)
+vom 28. Oktober 1998 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 9, 14 Absatz 7, 16, 19 Absatz 1, 27 Absatz 2, 46 Absatz 2, 47
-Absatz 1, 57 Absatz 4 und 62 Absatz 4 des Gewässerschutzgesetzes vom 24. Januar
-19911 (GSchG),
+gestützt auf die Artikel 9, 14 Absatz 7, 16, 19 Absatz 1, 27 Absatz 2, 46 Absatz 2,
+47 Absatz 1, 57 Absatz 4 und 62 Absatz 4 des Gewässerschutzgesetzes vom
+24. Januar 19911 (GSchG),
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -83,9 +83,8 @@ Stoffe biologische Wirkungen auf Grund ihrer Strahlung zur Folge haben, gelten d
 Strahlenschutz- und die Atomgesetzgebung.
 
 AS 1998 2863
-SR 814.20
-
 1
+SR 814.20
 
 1
 
@@ -131,13 +130,6 @@ im Bereich der Böschungen und der Grünstreifen.
 3 Von bebauten oder befestigten Flächen abfliessendes Niederschlagswasser gilt in
 
 der Regel als nicht verschmutztes Abwasser, wenn es:
-
-2
-3
-4
-
-2
-
 a.
 
 von Dachflächen stammt;
@@ -148,18 +140,19 @@ von Strassen, Wegen und Plätzen stammt, auf denen keine erheblichen Mengen von 
 oder im nicht wassergesättigten Untergrund ausreichend gereinigt wird; bei
 der Beurteilung, ob Stoffmengen erheblich sind, muss das Risiko von Unfällen berücksichtigt werden;
 
-c.
+c.3 von Gleisanlagen stammt, bei denen langfristig sichergestellt ist, dass auf
+den Einsatz von Pflanzenschutzmitteln verzichtet wird, oder wenn Pflanzenschutzmittel bei der Versickerung durch eine mikrobiell aktive Bodenschicht
+ausreichend zurückgehalten und abgebaut werden.
 
-von Gleisanlagen stammt, bei denen langfristig sichergestellt ist, dass auf
-den Einsatz von Pflanzenschutzmittel nach Anhang 4.3 der Stoffverordnung
-vom 9. Juni 19863 (StoV)4 verzichtet wird, oder wenn Pflanzenschutzmittel
-nach Anhang 4.3 StoV bei der Versickerung durch eine mikrobiell aktive
-Bodenschicht ausreichend zurückgehalten und abgebaut werden.
+2
+3
+
+2
 
 SR 814.12
-SR 814.013
-Fassung des Ausdrucks gemäss Anhang 2 Ziff. 4 der Pflanzenschutzmittel-V vom
-23. Juni 1999, in Kraft seit 1. Aug. 1999 (SR 916.161).
+Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
 Gewässerschutzverordnung
 
@@ -170,11 +163,11 @@ Art. 4
 
 Regionale Entwässerungsplanung
 
-Die Kantone sorgen für die Erstellung eines regionalen Entwässerungsplanes
+1 Die
+
+Kantone sorgen für die Erstellung eines regionalen Entwässerungsplanes
 (REP), wenn zur Gewährleistung eines sachgemässen Gewässerschutzes in einem
 begrenzten, hydrologisch zusammenhängenden Gebiet die Gewässerschutzmassnahmen der Gemeinden aufeinander abgestimmt werden müssen.
-
-1
 
 2 Der REP legt insbesondere fest:
 
@@ -193,10 +186,11 @@ c.
 die zentralen Abwasserreinigungsanlagen, bei denen die Anforderungen an
 die Einleitung verschärft oder ergänzt werden müssen.
 
-3 Die Behörde berücksichtigt bei der Erstellung des REP den Raumbedarf der Ge-
+3 Die
 
-wässer, den Hochwasserschutz und andere Massnahmen zum Schutz der Gewässer
-als die Abwasserbehandlung.
+Behörde berücksichtigt bei der Erstellung des REP den Raumbedarf der
+Gewässer, den Hochwasserschutz und andere Massnahmen zum Schutz der Gewässer als die Abwasserbehandlung.
+
 4 Der REP ist für die Planung und Festlegung der Gewässerschutzmassnahmen in
 
 den Gemeinden verbindlich.
@@ -227,11 +221,13 @@ die Gebiete, in denen nicht verschmutztes Abwasser versickern zu lassen ist;
 
 d.
 
-die Gebiete, in denen nicht verschmutztes Abwasser in ein oberirdisches Gewässer einzuleiten ist;
+die Gebiete, in denen nicht verschmutztes Abwasser in ein oberirdisches
+Gewässer einzuleiten ist;
 
 e.
 
-die Massnahmen, mit denen nicht verschmutztes Abwasser, das stetig anfällt, von der zentralen Abwasserreinigungsanlage fernzuhalten ist;
+die Massnahmen, mit denen nicht verschmutztes Abwasser, das stetig
+anfällt, von der zentralen Abwasserreinigungsanlage fernzuhalten ist;
 
 f.
 
@@ -277,7 +273,8 @@ ist; und
 
 b.
 
-auf Grund von Abklärungen (Art. 47) feststeht, dass die ungenügende Wasserqualität zu einem wesentlichen Teil auf die Einleitung des Abwassers zurückzuführen ist und die entsprechenden Massnahmen bei der Abwasserreinigungsanlage nicht unverhältnismässig sind.
+auf Grund von Abklärungen (Art. 47) feststeht, dass die ungenügende Wasserqualität zu einem wesentlichen Teil auf die Einleitung des Abwassers
+zurückzuführen ist und die entsprechenden Massnahmen bei der Abwasserreinigungsanlage nicht unverhältnismässig sind.
 
 3 Sie kann die Anforderungen verschärfen oder ergänzen, wenn die Wasserqualität
 
@@ -291,9 +288,7 @@ Gewässer verunreinigen können, vermindert wird; oder
 
 b.
 
-die Umwelt durch die Einleitung nicht verwertbarer Stoffe in Industrieabwasser gesamthaft weniger belastet wird als durch eine andere Entsorgung;
-die Anforderungen an die Wasserqualität nach Anhang 2 und internationale
-Vereinbarungen oder Beschlüsse müssen eingehalten werden.
+die Umwelt durch die Einleitung nicht verwertbarer Stoffe in Industrieabwasser gesamthaft weniger belastet wird als durch eine andere Entsorgung; die Anforderungen an die Wasserqualität nach Anhang 2 und internationale Vereinbarungen oder Beschlüsse müssen eingehalten werden.
 
 Art. 7
 
@@ -315,20 +310,18 @@ kann;
 
 Gewässerschutzverordnung
 
-814.201
-
 b.
+
+814.201
 
 beim Abwasser der zentralen Abwasserreinigungsanlage die Anforderungen
 an die Einleitung in ein Gewässer nicht oder nur mit unverhältnismässigen
-Massnahmen eingehalten werden können oder der Betrieb der Anlage in anderer Weise erschwert oder gestört werden kann;
+Massnahmen eingehalten werden können oder der Betrieb der Anlage in
+anderer Weise erschwert oder gestört werden kann;
 
-c.
-
-der Klärschlamm der zentralen Abwasserreinigungsanlage, der nach dem
+c.4 der Klärschlamm der zentralen Abwasserreinigungsanlage, der nach dem
 Klärschlamm-Entsorgungsplan (Art. 18) als Dünger verwendet werden soll,
-die Anforderungen nach Anhang 4.5 StoV5 6 nicht erfüllt; oder
-
+die Anforderungen nach Anhang 2.6 der Chemikalien-RisikoreduktionsVerordnung vom 18. Mai 20055 (ChemRRV) nicht erfüllt; oder
 d.
 
 der Betrieb der Anlage, in der Klärschlamm verbrannt wird, erschwert oder
@@ -355,14 +348,15 @@ Art. 8
 Versickerung
 
 1 Das Versickernlassen von verschmutztem Abwasser ist verboten.
-2 Die Behörde kann das Versickernlassen von kommunalem Abwasser oder von an-
+2 Die Behörde kann das Versickernlassen von kommunalem Abwasser oder von
 
-derem verschmutztem Abwasser vergleichbarer Zusammensetzung bewilligen,
+anderem verschmutztem Abwasser vergleichbarer Zusammensetzung bewilligen,
 wenn:
+
+4
 
 5
 6
-7
 
 a.
 
@@ -377,16 +371,17 @@ nach Anhang 2 nach der Versickerung des Abwassers eingehalten werden;
 c.
 
 die Versickerung in einer dafür bestimmten Anlage erfolgt, die Richtwerte
-der VBBo7 auch langfristig nicht überschritten werden oder beim Fehlen von
+der VBBo6 auch langfristig nicht überschritten werden oder beim Fehlen von
 Richtwerten die Bodenfruchtbarkeit auch langfristig gewährleistet ist; und
 
 d.
 
 die Anforderungen eingehalten sind, die für den Betrieb von Abwasseranlagen, die Abwasser in ein Gewässer einleiten, gelten (Art. 13–17).
 
-SR 814.013
-Fassung des Ausdrucks gemäss Anhang 2 Ziff. 4 der Pflanzenschutzmittel-V vom
-23. Juni 1999, in Kraft seit 1. Aug. 1999 (SR 916.161).
+Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+SR 814.81
 SR 814.12
 
 5
@@ -402,14 +397,16 @@ Abwasser besonderer Herkunft
 
 tionen anfällt und für das weder die Einleitung in ein Gewässer, noch die Versickerung, noch die Verwertung zusammen mit Hofdünger (Art. 12 Abs. 4 GSchG) zulässig ist, muss in einer abflusslosen Grube gesammelt und regelmässig einer zentralen
 Abwasserreinigungsanlage oder einer besonderen Behandlung zugeführt werden.
-2 Abwasser aus der Aufbereitung von Hofdüngern, der hors-sol-Produktion und
+2 Abwasser
 
+aus der Aufbereitung von Hofdüngern, der hors-sol-Produktion und
 ähnlichen pflanzenbaulichen Verfahren muss umweltverträglich und entsprechend
 dem Stand der Technik landwirtschaftlich oder gartenbaulich verwertet werden.
+
 3 Abwasser aus beweglichen Sanitäranlagen muss gesammelt werden und darf nur
+
 unter Benutzung der dafür vorgesehenen Einrichtungen in öffentliche Kanalisationen
 eingeleitet werden. Davon ausgenommen sind Sanitäranlagen in:
-
 a.
 
 Eisenbahnfahrzeugen mit eigener Abwasserbehandlung;
@@ -436,7 +433,8 @@ für die Behandlung des Abwassers zweckmässig ist;
 
 b.
 
-Stoffe entgegen den Angaben des Herstellers auf der Etikette oder der Gebrauchsanweisung abzuleiten.
+Stoffe entgegen den Angaben des Herstellers auf der Etikette oder der
+Gebrauchsanweisung abzuleiten.
 
 4. Abschnitt: Bau und Betrieb von Abwasseranlagen
 Art. 11
@@ -474,9 +472,10 @@ Gewässerschutzverordnung
 anfällt, in eine zentrale Abwasserreinigungsanlage nur bewilligen (Art. 12 Abs. 3
 GSchG), wenn die örtlichen Verhältnisse die Versickerung oder die Einleitung in ein
 Gewässer nicht erlauben.
-3 Der Rindvieh- und Schweinebestand eines Landwirtschaftsbetriebes ist für die Be-
+3 Der
 
-freiung vom Kanalisationsanschluss (Art. 12 Abs. 4 GSchG) erheblich, wenn er
+Rindvieh- und Schweinebestand eines Landwirtschaftsbetriebes ist für die
+Befreiung vom Kanalisationsanschluss (Art. 12 Abs. 4 GSchG) erheblich, wenn er
 mindestens acht Düngergrossvieheinheiten umfasst.
 Art. 13
 
@@ -519,7 +518,8 @@ wenn die Bewilligung numerische Anforderungen enthält.
 a.
 
 die abgeleiteten Mengen und Konzentrationen von Stoffen, die auf Grund
-ihrer Eigenschaften, ihrer Menge und ihres zeitlichen Anfalles für die Beschaffenheit des Abwassers und für die Wasserqualität des Gewässers von
+ihrer Eigenschaften, ihrer Menge und ihres zeitlichen Anfalles für die
+Beschaffenheit des Abwassers und für die Wasserqualität des Gewässers von
 Bedeutung sind, auch dann ermitteln, wenn die Bewilligung keine numerischen Anforderungen enthält;
 
 b.
@@ -585,7 +585,8 @@ Anforderungen einhalten;
 
 b.
 
-diese Anforderungen weiterhin einen sachgemässen Gewässerschutz gewährleisten.
+diese Anforderungen weiterhin einen sachgemässen Gewässerschutz
+gewährleisten.
 
 2 Sie berücksichtigt dabei die Ergebnisse der Ermittlungen der Inhaber.
 3 Sie passt die Bewilligungen nötigenfalls an und ordnet die erforderlichen Mass-
@@ -602,12 +603,12 @@ leiten, und die Inhaber von Betrieben, die Industrieabwasser in eine Abwasserrei
 2 Ist das Risiko trotz dieser Massnahmen nicht tragbar, so ordnet die Behörde die
 
 erforderlichen zusätzlichen Massnahmen an.
-3 Weitergehende Vorschriften der Störfallverordnung vom 27. Februar 19918 und
+3 Weitergehende Vorschriften der Störfallverordnung vom 27. Februar 19917 und
 
-der Verordnung vom 20. November 19919 über die Sicherstellung der Trinkwasserversorgung in Notlagen bleiben vorbehalten.
+der Verordnung vom 20. November 19918 über die Sicherstellung der Trinkwasserversorgung in Notlagen bleiben vorbehalten.
 
+7
 8
-9
 
 8
 
@@ -624,9 +625,8 @@ Meldung ausserordentlicher Ereignisse
 
 1 Die Inhaber von Abwasserreinigungsanlagen, die Abwasser in ein Gewässer ein-
 
-leiten, müssen dafür sorgen, dass ausserordentliche Ereignisse unverzüglich der Behörde gemeldet werden, wenn diese dazu führen können, dass die vorschriftgemässe
-Einleitung des Abwassers in ein Gewässer oder die vorgesehene Verwertung oder
-Beseitigung des Klärschlamms nicht mehr möglich ist.
+leiten, müssen dafür sorgen, dass ausserordentliche Ereignisse unverzüglich der
+Behörde gemeldet werden, wenn diese dazu führen können, dass die vorschriftgemässe Einleitung des Abwassers in ein Gewässer oder die vorgesehene Verwertung oder Beseitigung des Klärschlamms nicht mehr möglich ist.
 2 Die Inhaber von Betrieben, die Industrieabwasser ableiten, müssen dafür sorgen,
 
 dass ausserordentliche Ereignisse unverzüglich dem Inhaber der Abwasserreinigungsanlage gemeldet werden, wenn diese dazu führen können, dass der ordnungsgemässe Betrieb der Abwasseranlagen erschwert oder gestört wird.
@@ -634,16 +634,15 @@ dass ausserordentliche Ereignisse unverzüglich dem Inhaber der Abwasserreinigun
 
 nen Gemeinwesen und Privaten rechtzeitig über mögliche nachteilige Einwirkungen
 auf Gewässer informiert werden. Wenn erhebliche Einwirkungen über die Kantonsoder Landesgrenze hinaus erwartet werden, sorgt sie zudem dafür, dass die Alarmstelle des Bundes sowie die betroffenen Nachbarkantone und Nachbarstaaten informiert werden.
-4 Wird der Klärschlamm als Dünger abgegeben und sind auf Grund der ausseror-
+4 Wird der Klärschlamm als Dünger abgegeben und sind auf Grund der ausser-
 
-dentlichen Ereignisse Auswirkungen auf die Qualität des Klärschlamms zu erwarten,
-so müssen die Inhaber von Abwasserreinigungsanlagen zudem das Bundesamt für
-Landwirtschaft (BLW) informieren. Das BLW kann nach Anhörung der kantonalen
-Behörde zusätzliche Schlammuntersuchungen auf Kosten des Inhabers der Abwasserreinigungsanlage anordnen.
-Weitergehende Melde- und Informationspflichten nach der Störfallverordnung
+ordentlichen Ereignisse Auswirkungen auf die Qualität des Klärschlamms zu erwarten, so müssen die Inhaber von Abwasserreinigungsanlagen zudem das Bundesamt
+für Landwirtschaft (BLW) informieren. Das BLW kann nach Anhörung der kantonalen Behörde zusätzliche Schlammuntersuchungen auf Kosten des Inhabers der
+Abwasserreinigungsanlage anordnen.
+5 Weitergehende
+
+Melde- und Informationspflichten nach der Störfallverordnung
 bleiben vorbehalten.
-
-5
 
 3. Kapitel: Entsorgung von Klärschlamm
 Art. 18
@@ -662,7 +661,9 @@ werden soll;
 
 b.
 
-welche Massnahmen, einschliesslich der Erstellung und Änderung von Anlagen, die der Entsorgung des Klärschlamms dienen, bis zu welchem Zeitpunkt erforderlich sind.
+welche Massnahmen, einschliesslich der Erstellung und Änderung von
+Anlagen, die der Entsorgung des Klärschlamms dienen, bis zu welchem
+Zeitpunkt erforderlich sind.
 
 3 Er ist öffentlich zugänglich.
 
@@ -704,11 +705,14 @@ die Qualität des Klärschlammes in den fachlich gebotenen Zeitabständen unters
 wird.
 2 Sie müssen die Ergebnisse der Behörde melden. Diese stellt dem Bundesamt für
 
-Umwelt, Wald und Landschaft (Bundesamt) jährlich eine Zusammenfassung der Ergebnisse zu.
-3 Erfüllt Klärschlamm, der nach dem Klärschlamm-Entsorgungsplan als Dünger
+Umwelt, Wald und Landschaft (Bundesamt) jährlich eine Zusammenfassung der
+Ergebnisse zu.
+3 Erfüllt
 
-verwendet werden soll, die Anforderungen zur Abgabe nach Anhang 4.5 StoV10
-nicht, informiert die Behörde so rasch wie möglich das BLW über die bei den Verursachern getroffenen und vorgesehenen Massnahmen.
+Klärschlamm, der nach dem Klärschlamm-Entsorgungsplan als Dünger
+verwendet werden soll, die Anforderungen zur Abgabe nach Anhang 2.6
+ChemRRV9 nicht, so informiert die Behörde so rasch wie möglich das BLW über
+die bei den Verursachern getroffenen und vorgesehenen Massnahmen.10
 Art. 21
 
 Abgabe
@@ -718,30 +722,37 @@ Abgabe
 von Klärschlamm, die abgegebene Menge, die angegebene Entsorgung und den
 Zeitpunkt der Abgabe Buch führen, diese Angaben während mindestens zehn Jahren
 aufbewahren und der Behörde auf Verlangen zur Verfügung stellen.
-2 Geben sie Klärschlamm als Dünger ab, so gilt Anhang 4.5 StoV11. Muss der Klär-
-
-schlamm hygienisiert sein, müssen sie dafür sorgen, dass der Klärschlamm während
-des ganzen Jahres hygienisiert wird.
-3 Geben sie Klärschlamm ab, der nach der Verordnung vom 12. November 198612
+2 Geben sie Klärschlamm als Dünger ab, so gilt Anhang 2.6 ChemRRV11.12
+3 Geben sie Klärschlamm ab, der nach der Verordnung vom 12. November 198613
 über den Verkehr mit Sonderabfällen (VVS) Sonderabfall ist, gilt die VVS.
 
+9
 10
+
 11
 12
 
+13
+
 10
 
-SR 814.013
-SR 814.013
+SR 814.81
+Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+SR 814.81
+Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 SR 814.610
 
 Gewässerschutzverordnung
 
 814.201
 
-4 Sie dürfen den Klärschlamm nur mit Zustimmung der kantonalen Behörde auf an-
+4 Sie dürfen den Klärschlamm nur mit Zustimmung der kantonalen Behörde auf
 
-dere Weise entsorgen, als dies der kantonale Klärschlamm-Entsorgungsplan vorsieht. Soll der Klärschlamm in einem anderen Kanton entsorgt werden, hört die
+andere Weise entsorgen, als dies der kantonale Klärschlamm-Entsorgungsplan vorsieht. Soll der Klärschlamm in einem anderen Kanton entsorgt werden, hört die
 kantonale Behörde vorgängig die Behörde des Empfängerkantons an.
 
 4. Kapitel: Anforderungen an Betriebe mit Nutztierhaltung
@@ -756,14 +767,17 @@ landwirtschaftliche Betriebe und Betriebsgemeinschaften mit Nutztierhaltung;
 
 b.
 
-übrige Betriebe mit gewerblicher Nutztierhaltung; ausgenommen sind Betriebe mit Zoo- und Zirkustieren sowie mit einzelnen Zug-, Reit- oder Liebhabertieren.
+übrige Betriebe mit gewerblicher Nutztierhaltung; ausgenommen sind
+Betriebe mit Zoo- und Zirkustieren sowie mit einzelnen Zug-, Reit- oder
+Liebhabertieren.
 
 Art. 23
 
 Düngergrossvieheinheit (DGVE)
 
 Für die Umrechnung der Nutztiere eines Betriebs auf DGVE (Art. 14 Abs. 4
-GSchG) ist ihre jährlich ausgeschiedene Nährelementmenge massgebend. Diese beträgt für eine DGVE 105 kg Stickstoff und 15 kg Phosphor.
+GSchG) ist ihre jährlich ausgeschiedene Nährelementmenge massgebend. Diese
+beträgt für eine DGVE 105 kg Stickstoff und 15 kg Phosphor.
 Art. 24
 
 Ortsüblicher Bewirtschaftungsbereich
@@ -771,16 +785,17 @@ Ortsüblicher Bewirtschaftungsbereich
 1 Die vertraglich gesicherte Nutzfläche befindet sich ausserhalb des Bewirtschaf-
 
 tungsbereichs (Art. 14 Abs. 4 GSchG), wenn sie vom Stallgebäude, in dem der Hofdünger anfällt, weiter als 6 km Fahrdistanz entfernt ist.
-2 Die kantonale Behörde kann diese Begrenzung unter Berücksichtigung der ortsüb-
+2 Die kantonale Behörde kann diese Begrenzung unter Berücksichtigung der orts-
 
-lichen Bewirtschaftungsverhältnisse herabsetzen oder um höchstens 2 km erhöhen.
+üblichen Bewirtschaftungsverhältnisse herabsetzen oder um höchstens 2 km erhöhen.
 Art. 25
 
 Ausnahmen von den Anforderungen an die Nutzfläche
 
-1 Betriebe mit Geflügel- oder Pferdehaltung sowie Betriebe, die Aufgaben im öf-
+1 Betriebe mit Geflügel- oder Pferdehaltung sowie Betriebe, die Aufgaben im öffent-
 
-fentlichen Interesse erfüllen, müssen nicht über eine eigene oder gepachtete Nutzfläche verfügen, auf der mindestens die Hälfte des im Betrieb anfallenden Hofdüngers
+lichen Interesse erfüllen, müssen nicht über eine eigene oder gepachtete Nutzfläche
+verfügen, auf der mindestens die Hälfte des im Betrieb anfallenden Hofdüngers
 verwertet werden kann, wenn ihre vertraglich gesicherte Nutzfläche zur Verwertung
 des Hofdüngers ausreicht.
 2 Sie müssen über keine Nutzfläche verfügen, wenn sie ihren Hofdünger auf Grund
@@ -790,27 +805,30 @@ welche die Verwertung des Düngers sicherstellen.
 3 Betriebe, die Aufgaben im öffentlichen Interesse erfüllen (Art. 14 Abs. 7 Bst. b
 
 GSchG), sind:
-a.
 
-Betriebe, die Versuchs-, Forschungs- oder Entwicklungszwecken dienen
-(Forschungsanstalten, Betriebe von Hochschulinstituten, Leistungsprüfungsanstalten, Besamungsstationen usw.);
 11
 
 814.201
 
 Schutz des ökologischen Gleichgewichts
 
+a.
+
+Betriebe, die Versuchs-, Forschungs- oder Entwicklungszwecken dienen
+(Forschungsanstalten, Betriebe von Hochschulinstituten, Leistungsprüfungsanstalten, Besamungsstationen usw.);
+
 b.
 
-Betriebe mit Schweinehaltung, die mindestens 30 Prozent des Energiebedarfs der Schweine mit Nebenprodukten aus der Milchverarbeitung decken;
+Betriebe mit Schweinehaltung, die mindestens 30 Prozent des Energiebedarfs der Schweine mit Nebenprodukten aus der Milchverarbeitung
+decken;
 
 c.
 
 Betriebe mit Schweinehaltung, die mindestens 40 Prozent des Energiebedarfs der Schweine mit Schlacht-, Metzgerei- oder anderen Nahrungsmittelabfällen decken.
 
-4 Bei Betrieben mit gemischter Nutztierhaltung gelten die Ausnahmen nach den Ab-
+4 Bei Betrieben mit gemischter Nutztierhaltung gelten die Ausnahmen nach den
 
-sätzen 1 und 2 nur für denjenigen Teil der Nutztierhaltung, welcher die Voraussetzungen für die Gewährung einer Ausnahme erfüllt.
+Absätzen 1 und 2 nur für denjenigen Teil der Nutztierhaltung, welcher die Voraussetzungen für die Gewährung einer Ausnahme erfüllt.
 5 Die kantonale Behörde gewährt Ausnahmen nach den Absätzen 1 und 2 jeweils für
 
 eine Dauer von höchstens fünf Jahren.
@@ -818,12 +836,12 @@ Art. 26
 
 Düngerabnahmeverträge
 
-1 Wer Hofdünger abgibt, muss seine Düngerabnahmeverträge der kantonalen Be-
+1 Wer Hofdünger abgibt, muss seine Düngerabnahmeverträge der kantonalen Behör-
 
-hörde zur Genehmigung einreichen.
-2 Die Genehmigung wird erteilt, wenn sichergestellt ist, dass auf dem Abnahmebe-
+de zur Genehmigung einreichen.
+2 Die Genehmigung wird erteilt, wenn sichergestellt ist, dass auf dem Abnahme-
 
-trieb die Vorschriften über die Verwendung von Düngern eingehalten werden.
+betrieb die Vorschriften über die Verwendung von Düngern eingehalten werden.
 3 Düngerabnahmeverträge müssen für eine Dauer von mindestens einem Jahr abge-
 
 schlossen werden. Die Kantone können eine längere Mindestdauer vorschreiben.
@@ -892,10 +910,8 @@ geplanten, im öffentlichen Interesse liegenden Grundwasserfassungen, wenn
 das Wasser durch Stoffe verunreinigt ist, die nicht genügend abgebaut oder
 zurückgehalten werden, oder wenn die konkrete Gefahr einer Verunreinigung durch solche Stoffe besteht;
 
-d.
-
-den Zuströmbereich Zo zum Schutz der Wasserqualität oberirdischer Gewässer, wenn das Wasser durch abgeschwemmte Pflanzenschutzmittel nach Anhang 4.3 StoV13 14 oder Nährstoffe verunreinigt ist.
-
+d.14 den Zuströmbereich Zo zum Schutz der Wasserqualität oberirdischer Gewässer, wenn das Wasser durch abgeschwemmte Pflanzenschutzmittel oder
+Nährstoffe verunreinigt ist.
 2 Sie scheiden zum Schutz der im öffentlichen Interesse liegenden Grundwasserfas-
 
 sungen und -anreicherungsanlagen die in Anhang 4 Ziffer 12 umschriebenen
@@ -906,7 +922,8 @@ die in Anhang 4 Ziffer 13 umschriebenen Grundwasserschutzareale (Art. 21 GSchG)
 aus.
 4 Sie stützen sich bei der Bezeichnung von Gewässerschutzbereichen sowie bei der
 
-Ausscheidung von Grundwasserschutzzonen und -arealen auf die vorhandenen hydrogeologischen Kenntnisse; reichen diese nicht aus, sorgen sie für die Durchführung der erforderlichen hydrogeologischen Abklärungen.
+Ausscheidung von Grundwasserschutzzonen und -arealen auf die vorhandenen
+hydrogeologischen Kenntnisse; reichen diese nicht aus, sorgen sie für die Durchführung der erforderlichen hydrogeologischen Abklärungen.
 Art. 30
 
 Gewässerschutzkarten
@@ -915,7 +932,6 @@ Gewässerschutzkarten
 
 Gewässerschutzkarten enthalten mindestens:
 
-13
 14
 
 a.
@@ -926,9 +942,9 @@ b.
 
 die Grundwasserschutzzonen;
 
-SR 814.013
-Ausdruck gemäss Anhang 2 Ziff. 4 der Pflanzenschutzmittel-V vom 23. Juni 1999, in
-Kraft seit 1. Aug. 1999 (SR 916.161). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
 13
 
@@ -964,7 +980,8 @@ die Massnahmen nach Anhang 4 Ziffer 2 treffen;
 
 b.
 
-die erforderlichen Überwachungs-, Alarm- und Bereitschaftsdispositive erstellen.
+die erforderlichen Überwachungs-, Alarm- und Bereitschaftsdispositive
+erstellen.
 
 2 Die Behörde sorgt dafür, dass:
 
@@ -984,10 +1001,12 @@ Art. 32
 Bewilligungen für Anlagen und Tätigkeiten in den besonders
 gefährdeten Bereichen
 
-1 In den besonders gefährdeten Bereichen ist eine Bewilligung nach Artikel 19 Ab-
+1 In
 
-satz 2 GSchG erforderlich für die Erstellung oder Änderung von Anlagen (einschliesslich Lageranlagen für Lebensmittel, Futtermittel oder flüssige Hofdünger),
+den besonders gefährdeten Bereichen ist eine Bewilligung nach Artikel 19
+Absatz 2 GSchG erforderlich für die Erstellung oder Änderung von Anlagen (einschliesslich Lageranlagen für Lebensmittel, Futtermittel oder flüssige Hofdünger),
 die eine Gefahr für die Gewässer darstellen.
+
 2 In den besonders gefährdeten Bereichen Au und Zu ist eine Bewilligung insbesondere erforderlich für:
 
 14
@@ -1002,7 +1021,7 @@ Anlagen, die Deckschichten oder Grundwasserstauer verletzen;
 
 c.
 
-Grundwassernutzungen (einschliesslich Nutzungen zu Heiz- und Kühlzwekken);
+Grundwassernutzungen (einschliesslich Nutzungen zu Heiz- und Kühlzwecken);
 
 d.
 
@@ -1067,7 +1086,8 @@ Konzession für alle verbindlich festgelegt werden sollen.
 
 3 Ausgleichsmassnahmen im Rahmen einer Schutz- und Nutzungsplanung gelten als
 
-geeignet, wenn sie dem Schutz der Gewässer oder der von ihnen abhängigen Lebensräume dienen. Massnahmen, die nach den Vorschriften des Bundes über den
+geeignet, wenn sie dem Schutz der Gewässer oder der von ihnen abhängigen
+Lebensräume dienen. Massnahmen, die nach den Vorschriften des Bundes über den
 Schutz der Umwelt ohnehin erforderlich sind, werden nicht berücksichtigt.
 
 15
@@ -1088,17 +1108,17 @@ Restwasserbericht
 1 Bei Wasserentnahmen für Anlagen, die der Umweltverträglichkeitsprüfung (UVP)
 
 unterliegen, ist der Restwasserbericht (Art. 33 Abs. 4 GSchG) Teil des Umweltverträglichkeitsberichts.
-2 Bei Wasserentnahmen, für die der Bund anzuhören ist und die nicht der UVP un-
+2 Bei Wasserentnahmen, für die der Bund anzuhören ist und die nicht der UVP
 
-terliegen, sorgt die Behörde dafür, dass das Bundesamt über die Stellungnahme der
-kantonalen Fachstelle zum Restwasserbericht oder über einen bereinigten Entwurf
-dieser Stellungnahme verfügt.
+unterliegen, sorgt die Behörde dafür, dass das Bundesamt über die Stellungnahme
+der kantonalen Fachstelle zum Restwasserbericht oder über einen bereinigten Entwurf dieser Stellungnahme verfügt.
 Art. 36
 
 Inventar der bestehenden Wasserentnahmen
 
-1 Für Wasserentnahmen, die der Wasserkraftnutzung dienen, nennt das Inventar
+1 Für
 
+Wasserentnahmen, die der Wasserkraftnutzung dienen, nennt das Inventar
 (Art. 82 Abs. 1 GschG) mindestens:
 a.
 
@@ -1133,7 +1153,9 @@ der Fischerei;
 
 h.
 
-soweit die entsprechenden Daten bereits vorliegen, Angaben über die Abflussmenge Q347, das Abflussregime des Fliessgewässers oberhalb der Wasserentnahme und die dem Gewässer in jedem Monat entnommene Wassermenge in m3/s, gemittelt über mehrere Jahre;
+soweit die entsprechenden Daten bereits vorliegen, Angaben über die
+Abflussmenge Q347, das Abflussregime des Fliessgewässers oberhalb der
+Wasserentnahme und die dem Gewässer in jedem Monat entnommene Wassermenge in m3/s, gemittelt über mehrere Jahre;
 
 i.
 
@@ -1186,7 +1208,8 @@ Angaben über das Abflussregime des Fliessgewässers oberhalb der Wasserentnahme
 
 d.
 
-die dem Gewässer in jedem Monat entnommene Wassermenge in m3/s, gemittelt über mehrere Jahre.
+die dem Gewässer in jedem Monat entnommene Wassermenge in m3/s,
+gemittelt über mehrere Jahre.
 
 3 Für Wasserentnahmen, bei denen eine Sanierung notwendig ist, enthält der Bericht
 
@@ -1216,9 +1239,9 @@ Art. 39
 
 Auskunftspflicht
 
-1 Der Nutzungsberechtigte muss der Behörde die Auskünfte erteilen, die für die Er-
+1 Der Nutzungsberechtigte muss der Behörde die Auskünfte erteilen, die für die
 
-stellung des Inventars und des Sanierungsberichts notwendig sind.
+Erstellung des Inventars und des Sanierungsberichts notwendig sind.
 2 Die Behörde kann vom Nutzungsberechtigten die Durchführung von Abflussmes-
 
 sungen verlangen.
@@ -1273,9 +1296,9 @@ c.
 in welchem Umfang nachgespült werden muss, damit während der Spülung
 oder Entleerung im Fliessgewässer abgelagertes Feinmaterial entfernt wird.
 
-3 Die Absätze 1 und 2 gelten nicht für sofortige Absenkungen aufgrund ausseror-
+3 Die Absätze 1 und 2 gelten nicht für sofortige Absenkungen aufgrund ausser-
 
-dentlicher Ereignisse (Art. 40 Abs. 3 GSchG).
+ordentlicher Ereignisse (Art. 40 Abs. 3 GSchG).
 Art. 43
 
 Ausbeutung von Kies, Sand und anderem Material
@@ -1355,11 +1378,12 @@ Vollzug durch Kantone und Bund
 1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
 
 Bund überträgt.
-2 Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinba-
+2 Wenden
 
-rungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes und
+Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes und
 der Kantone gilt Artikel 48 Absatz 1 GSchG; gesetzliche Geheimhaltungspflichten
 bleiben vorbehalten.
+
 3 Die Bundesbehörden berücksichtigen auf Antrag der Kantone deren Vorschriften
 
 und Massnahmen, soweit dadurch die Erfüllung der Aufgaben des Bundes nicht
@@ -1387,14 +1411,18 @@ Koordination mit der Raumplanung und anderen Anforderungen
 
 den REP und den GEP sowie die Gewässerschutzbereiche, Grundwasserschutzzonen
 und -areale.
-2 Bei der Erstellung der Versorgungsplanung für Trinkwasser erfassen sie die ge-
+2 Bei
 
-nutzten und die zur Nutzung vorgesehenen Grundwasservorkommen und sorgen
-dafür, dass Wasserentnahmen so aufeinander abgestimmt werden, dass keine übermässigen Entnahmen erfolgen und die Grundwasservorkommen haushälterisch genutzt werden.
+der Erstellung der Versorgungsplanung für Trinkwasser erfassen sie die
+genutzten und die zur Nutzung vorgesehenen Grundwasservorkommen und sorgen
+dafür, dass Wasserentnahmen so aufeinander abgestimmt werden, dass keine übermässigen Entnahmen erfolgen und die Grundwasservorkommen haushälterisch
+genutzt werden.
+
 3 Bei der Erteilung von Bewilligungen für Einleitungen und Versickerungen nach
 
 den Artikeln 6–8 berücksichtigt die Behörde auch die Anforderungen des Umweltschutzgesetzes vom 7. Oktober 198318 an den Schutz der Bevölkerung vor Geruchsimmissionen sowie die Anforderungen des Arbeitsgesetzes vom 13. März 196419
-und des Unfallversicherungsgesetzes vom 20. März 198120 an den Schutz der Gesundheit des Personals von Abwasseranlagen.
+und des Unfallversicherungsgesetzes vom 20. März 198120 an den Schutz der
+Gesundheit des Personals von Abwasseranlagen.
 Art. 47
 
 Vorgehen bei verunreinigten Gewässern
@@ -1428,7 +1456,9 @@ Untersuchungen und Ermittlungen
 
 1 Untersuchungen und Ermittlungen richten sich nach den anerkannten Regeln der
 
-Technik; als solche gelten insbesondere die entsprechenden Normen des CEN (Europäisches Komitee für Normung)21 oder andere Normen, die gleichwertige Ergebnisse liefern.
+Technik; als solche gelten insbesondere die entsprechenden Normen des CEN
+(Europäisches Komitee für Normung)21 oder andere Normen, die gleichwertige
+Ergebnisse liefern.
 
 18
 19
@@ -1462,8 +1492,8 @@ stellen ihm die notwendigen Angaben zur Verfügung.
 2 Die Kantone informieren über den Zustand der Gewässer und den Gewässerschutz
 
 in ihrem Kanton; dabei informieren sie auch über die getroffenen Massnahmen und
-über Badeplätze, bei denen die Voraussetzungen für das Baden (Anh. 2 Ziff. 11 Abs.
-1 Bst. e) nicht erfüllt sind.
+über Badeplätze, bei denen die Voraussetzungen für das Baden (Anh. 2 Ziff. 11
+Abs. 1 Bst. e) nicht erfüllt sind.
 Art. 50
 
 Verfahren für die Veröffentlichung und Bekanntgabe
@@ -1480,7 +1510,8 @@ wenn die Verfügung rechtskräftig ist.
 trollen hört sie vorher die Betroffenen an. Sind diese mit der Bekanntgabe nicht einverstanden, erlässt die Behörde eine Verfügung. Sie lehnt Gesuche ab, wenn:
 a.
 
-die Daten in einem noch hängigen Gerichts- oder Verwaltungsverfahren erhoben worden sind;
+die Daten in einem noch hängigen Gerichts- oder Verwaltungsverfahren
+erhoben worden sind;
 
 b.
 
@@ -1594,21 +1625,23 @@ Kommunale und regionale Entwässerungsplanung
 1 Die anrechenbaren Kosten für die regionale Entwässerungsplanung (Art. 61 Abs. 2
 
 GSchG) umfassen die Kosten für die Planungsarbeit ohne die Grundlagenbeschaffung.
-2 Die anrechenbaren Kosten für die kommunale Entwässerungsplanung (Art. 61
+2 Die
 
-Abs. 2 GSchG) werden pauschal nach der Anzahl der Einwohner der Gemeinde berechnet.
+anrechenbaren Kosten für die kommunale Entwässerungsplanung (Art. 61
+Abs. 2 GSchG) werden pauschal nach der Anzahl der Einwohner der Gemeinde
+berechnet.
 Art. 55
 
 Grundlagenbeschaffung
 
-1 Abgeltungen für die Ermittlung der Ursache der ungenügenden Wasserqualität ei-
+1 Abgeltungen für die Ermittlung der Ursache der ungenügenden Wasserqualität
 
-nes wichtigen Gewässers im Hinblick auf die Sanierungsmassnahmen (Art. 64
+eines wichtigen Gewässers im Hinblick auf die Sanierungsmassnahmen (Art. 64
 Abs. 1 Bst. a GSchG) werden geleistet, soweit sie den Zustand des Gewässers und
 dessen Zuflüsse betreffen.
-2 Abgeltungen für die Ermittlung nutzbarer Grundwasservorkommen von wesentli-
+2 Abgeltungen für die Ermittlung nutzbarer Grundwasservorkommen von wesent-
 
-cher Bedeutung (Art. 64 Abs. 1 Bst. b GSchG) werden geleistet:
+licher Bedeutung (Art. 64 Abs. 1 Bst. b GSchG) werden geleistet:
 a.
 
 wenn der qualitative und quantitative Zustand des Grundwasservorkommens
@@ -1637,9 +1670,9 @@ Art. 57
 
 Anrechenbare Kosten
 
-1 Anrechenbar sind die Kosten, die unmittelbar mit der Ausführung des beitragsbe-
+1 Anrechenbar sind die Kosten, die unmittelbar mit der Ausführung des beitrags-
 
-rechtigten Vorhabens zusammenhängen. Dazu gehören auch Kosten für Pilotanlagen.
+berechtigten Vorhabens zusammenhängen. Dazu gehören auch Kosten für Pilotanlagen.
 2 Nicht anrechenbar sind insbesondere:
 
 a.
@@ -1693,9 +1726,9 @@ b.
 bis zu 40 Prozent der Kosten bei Vorhaben, die im Verhältnis zur Anzahl der
 voraussichtlich Teilnehmenden besonders aufwendig sind.
 
-2 Die Finanzhilfen für die Aufklärung der Bevölkerung (Art. 64 Abs. 2 GSchG) be-
+2 Die Finanzhilfen für die Aufklärung der Bevölkerung (Art. 64 Abs. 2 GSchG)
 
-tragen:
+betragen:
 a.
 
 bis zu 40 Prozent der Kosten für die Erstellung von Unterlagen;
@@ -1718,7 +1751,8 @@ werden, soweit Firmengarantien nicht erhältlich sind.
 2 Die Risikogarantie gilt für die Kosten, die für die Behebung von Mängeln oder
 
 nötigenfalls für die Neuerstellung der Anlagen und Einrichtungen in den ersten fünf
-Jahren nach Inbetriebnahme aufgewendet werden müssen, soweit sie nicht vom Inhaber verursacht worden sind.
+Jahren nach Inbetriebnahme aufgewendet werden müssen, soweit sie nicht vom
+Inhaber verursacht worden sind.
 3 Die Risikogarantie beträgt mindestens 20, höchstens jedoch 60 Prozent der Kosten
 
 nach Absatz 2.
@@ -1787,7 +1821,8 @@ nicht oder nur schwach belastete Gewässer des jeweiligen Gewässertyps.
 
 Morphologie sollen naturnahen Verhältnissen entsprechen. Insbesondere sollen sie
 die Selbstreinigungsprozesse, den natürlichen Stoffaustausch zwischen Wasser und
-Gewässersohle sowie die Wechselwirkung mit der Umgebung uneingeschränkt gewährleisten.
+Gewässersohle sowie die Wechselwirkung mit der Umgebung uneingeschränkt
+gewährleisten.
 3 Die Wasserqualität soll so beschaffen sein, dass:
 
 26
@@ -1807,7 +1842,8 @@ andere Stoffe, die Gewässer verunreinigen können und die durch menschliche Tä
 – in Pflanzen, Tieren, Mikroorganismen, Schwebstoffen oder Sedimenten
 nicht angereichert werden,
 – keine nachteiligen Einwirkungen auf die Lebensgemeinschaften von
-Pflanzen, Tieren und Mikroorganismen und auf die Nutzung der Gewässer haben,
+Pflanzen, Tieren und Mikroorganismen und auf die Nutzung der
+Gewässer haben,
 – keine unnatürlich hohe Produktion von Biomasse verursachen,
 – die biologischen Prozesse zur Deckung der physiologischen Grundbedürfnisse von Pflanzen und Tieren, wie Stoffwechselvorgänge, Fortpflanzung und geruchliche Orientierung von Tieren, nicht beeinträchtigen,
 – im Gewässer im Bereich der natürlichen Konzentrationen liegen, wenn
@@ -1864,7 +1900,7 @@ haben.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2
+Anhang 227
 (Art. 6, 8, 13 und 47)
 
 Anforderungen an die Wasserqualität
@@ -1930,7 +1966,20 @@ Zusätzliche Anforderungen an Fliessgewässer
 
 a.
 
+27
+
+28
+
 sich in der Gewässersohle keine von blossem Auge sichtbaren Eisensulfidflecken bilden; besondere natürliche Verhältnisse bleiben vorbehalten;
+
+Bereinigt gemäss Anhang 2 Ziff. 4 der Pflanzenschutzmittel-Verordnung vom
+23. Juni 1999 (SR 916.161) und Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung
+und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des
+Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+
+814.201
+
+Gewässerschutzverordnung
 
 b.
 
@@ -1939,12 +1988,6 @@ die Nitrit- und Ammoniak-Konzentrationen die Fortpflanzung und Entwicklung empfi
 2 Der Sauerstoffgehalt in der Gewässersohle darf nicht nachteilig verändert werden
 
 durch:
-28
-
-814.201
-
-Gewässerschutzverordnung
-
 a.
 
 eine erhöhte Sauerstoffzehrung infolge eines unnatürlichen Überangebotes
@@ -1960,13 +2003,17 @@ Hydrodynamik, die Morphologie und die Temperaturverhältnisse des Gewässers
 nicht derart verändert werden, dass dessen Selbstreinigungsvermögen vermindert
 wird oder die Wasserqualität für das Gedeihen der für das Gewässer typischen
 Lebensgemeinschaften nicht mehr genügt.
-4 Die Temperatur eines Fliessgewässers darf durch Wärmeeintrag oder -entzug ge-
+4 Die
 
-genüber dem möglichst unbeeinflussten Zustand um höchstens 3 °C, in Gewässerabschnitten der Forellenregion um höchstens 1,5 °C, verändert werden; dabei darf die
-Wassertemperatur 25 °C nicht übersteigen. Diese Anforderungen gelten nach weitgehender Durchmischung.
+Temperatur eines Fliessgewässers darf durch Wärmeeintrag oder -entzug
+gegenüber dem möglichst unbeeinflussten Zustand um höchstens 3 °C, in Gewässerabschnitten der Forellenregion um höchstens 1,5 °C, verändert werden; dabei darf
+die Wassertemperatur 25 °C nicht übersteigen. Diese Anforderungen gelten nach
+weitgehender Durchmischung.
+
 5 Die nachfolgenden nummerischen Anforderungen gelten bei jeder Wasserführung
 
-nach weitgehender Durchmischung des eingeleiteten Abwassers im Gewässer; besondere natürliche Verhältnisse wie Wasserzufluss aus Moorgebieten, seltene
+nach weitgehender Durchmischung des eingeleiteten Abwassers im Gewässer;
+besondere natürliche Verhältnisse wie Wasserzufluss aus Moorgebieten, seltene
 Hochwasserspitzen oder seltene Niederwasserereignisse bleiben vorbehalten.
 Nr.
 
@@ -2013,14 +2060,6 @@ Kupfer (Cu)
 
 Nickel (Ni)
 
-10
-
-Quecksilber (Hg)
-
-11
-
-Zink (Zn)
-
 2 bis 4 mg/l O2
 Bei natürlicherweise wenig belasteten Gewässern
 gilt der untere Wert.
@@ -2032,20 +2071,16 @@ Bei Temperaturen:
 – unter 10 °C: 0,4 mg/l N
 Für Fliessgewässer, die der Trinkwassernutzung
 dienen: 5,6 mg/l N (entspricht 25 mg/l Nitrat)
-0,01 mg/l Pb (gesamt)1
+0,01 mg/l Pb (gesamt)a
 0,001 mg/l Pb (gelöst)
-0,2 µg/l Cd (gesamt)1
+0,2 µg/l Cd (gesamt)a
 0,05 µg/l Cd (gelöst)
-0,005 mg/l Cr (gesamt)1
+0,005 mg/l Cr (gesamt)a
 0,002 mg/l Cr (III und VI)
-0,005 mg/l Cu (gesamt)1
+0,005 mg/l Cu (gesamt)a
 0,002 mg/l Cu (gelöst)
-0,01 mg/l Ni (gesamt)1
+0,01 mg/l Ni (gesamt)a
 0,005 mg/l Ni (gelöst)
-0,03 µg/l Hg (gesamt)1
-0,01 µg/l Hg (gelöst)
-0,02 mg/l Zn (gesamt)1
-0,005 mg/l Zn (gelöst)
 
 29
 
@@ -2059,19 +2094,28 @@ Parameter
 
 Anforderungen
 
+10
+
+Quecksilber (Hg)
+
+0,03 µg/l Hg (gesamt)a
+0,01 µg/l Hg (gelöst)
+Zink (Zn)
+0,02 mg/l Zn (gesamt)a
+0,005 mg/l Zn (gelöst)
+Organische Pestizide
+0,1 µg/l je Einzelstoff. Vorbehalten bleiben
+(Biozidprodukte und Pflanzenschutz- andere Werte auf Grund von Einzelstoffbeurteimittel )
+lungen im Rahmen des Zulassungsverfahrens.
+
+11
 12
 
-Organische Pestizide
-(Pflanzenschutzmittel nach Anhang
-4.3 StoV27, Holzschutzmittel, Antifoulings, usw.)
-
-0,1 µg/l je Einzelstoff. Vorbehalten bleiben andere Werte auf Grund von Einzelstoffbeurteilungen im Rahmen des Zulassungsverfahrens.
+a
 
 Massgebend ist der Wert für die gelöste Konzentration. Wird der Wert für die gesamte
 Konzentration eingehalten, ist davon auszugehen, dass auch der Wert für die gelöste
 Konzentration eingehalten ist.
-
-1
 
 13
 
@@ -2089,6 +2133,9 @@ dauernd nachteilig verändert werden.
 sen; besondere natürliche Verhältnisse bleiben vorbehalten.
 3 Für Seen gilt ausserdem:
 
+2
+21
+
 a.
 
 Durch Seeregulierungen, Wassereinleitungen und -entnahmen, Kühlwassernutzung und Wärmeentzug dürfen im Gewässer die natürlichen Temperaturverhältnisse, die Nährstoffverteilung sowie, insbesondere im Uferbereich,
@@ -2101,9 +2148,6 @@ Der Sauerstoffgehalt des Wassers darf zu keiner Zeit und in keiner Seetiefe
 weniger als 4 mg/l O2 betragen; er muss zudem ausreichen, damit wenig
 empfindliche Tiere wie Würmer den Seegrund ganzjährig und in einer möglichst natürlichen Dichte besiedeln können. Besondere natürliche Verhältnisse bleiben vorbehalten.
 
-2
-21
-
 Unterirdische Gewässer
 Allgemeine Anforderungen
 
@@ -2113,11 +2157,8 @@ hält, darf im Grundwasser nicht stetig zunehmen.
 2 Die Qualität des Grundwassers muss so beschaffen sein, dass es bei Exfiltration
 
 oberirdische Gewässer nicht verunreinigt.
-27
 
 30
-
-SR 814.013
 
 814.201
 
@@ -2142,11 +2183,11 @@ c.
 
 keine Trübung und keine Verfärbung ergeben, ausgenommen bei Festgesteinsgrundwasser.
 
-Durch Versickerungsanlagen, Wasserentnahmen und andere bauliche Eingriffe
+5 Durch
+
+Versickerungsanlagen, Wasserentnahmen und andere bauliche Eingriffe
 dürfen die schützende Deckschicht möglichst nicht verletzt und die Hydrodynamik
 nicht derart verändert werden, dass sich nachteilige Auswirkungen auf die Wasserqualität ergeben.
-
-5
 
 22
 
@@ -2157,11 +2198,12 @@ als Trinkwasser genutzt wird oder dafür vorgesehen ist
 
 einfacher Aufbereitungsverfahren die Anforderungen der Lebensmittelgesetzgebung
 einhält.
-2 Es gelten die nachfolgenden numerischen Anforderungen; vorbehalten bleiben be-
+2 Es
 
-sondere natürliche Verhältnisse. Für Stoffe, die von belasteten Standorten stammen,
-gelten diese Anforderungen nicht im Abstrombereich, in dem der grösste Teil dieser
-Stoffe abgebaut oder zurückgehalten wird.
+gelten die nachfolgenden numerischen Anforderungen; vorbehalten bleiben
+besondere natürliche Verhältnisse. Für Stoffe, die von belasteten Standorten stammen, gelten diese Anforderungen nicht im Abstrombereich, in dem der grösste Teil
+dieser Stoffe abgebaut oder zurückgehalten wird.
+
 Nr.
 
 Parameter
@@ -2224,23 +2266,23 @@ Nr.
 
 Parameter
 
-Anforderung
-
 11
 
 Organische Pestizide
-(Pflanzenschutzmittel nach Anhang
-4.3 StoV, Holzschutzmittel, Antifoulings, usw.)
-
 0,1 µg/l je Einzelstoff.
-Vorbehalten bleiben andere Werte auf Grund von
-Einzelstoffbeurteilungen im Rahmen des Zulassungsverfahrens.
+(Biozidprodukte und Pflanzenschutz- Vorbehalten bleiben andere Werte auf Grund von
+mittel )
+Einzelstoffbeurteilungen im Rahmen des
+Zulassungsverfahrens.
 
 32
 
-Gewässerschutzverordnung
+Anforderung
 
 814.201
+
+Gewässerschutzverordnung
+
 Anhang 3
 
 Anforderungen an die Ableitung von verschmutztem
@@ -2269,11 +2311,12 @@ serreinigungsanlagen mit mehr als 200 Einwohnerwerten (EW29). Sie gelten am Ort
 der Einleitung und für den Normalbetrieb der Anlage; vorbehalten sind Ausnahmesituationen wie extrem starke Niederschläge.
 3 Für kommunales Abwasser aus Abwasserreinigungsanlagen mit 200 oder weniger
 
-EW und für Abwasser aus Überläufen von Mischsystemen legt die Behörde die Anforderungen im Einzelfall unter Berücksichtigung der örtlichen Verhältnisse fest.
-4 Wenn das Abwasser einer zentralen Abwasserreinigungsanlage auch Industrieab-
+EW und für Abwasser aus Überläufen von Mischsystemen legt die Behörde die
+Anforderungen im Einzelfall unter Berücksichtigung der örtlichen Verhältnisse fest.
+4 Wenn
 
-wasser (Anh. 3.2) oder anderes verschmutztes Abwasser (Anh. 3.3) enthält, legt die
-Behörde die Anforderungen an die Einleitung ins Gewässer in der Bewilligung,
+das Abwasser einer zentralen Abwasserreinigungsanlage auch Industrieabwasser (Anh. 3.2) oder anderes verschmutztes Abwasser (Anh. 3.3) enthält, legt
+die Behörde die Anforderungen an die Einleitung ins Gewässer in der Bewilligung,
 nötigenfalls in Abweichung von den Anforderungen nach den Ziffern 2 und 3, so
 fest, dass mit dem Abwasser gesamthaft nicht mehr Stoffe eingeleitet werden, die
 Gewässer verunreinigen können, als dies bei getrennter Behandlung und Einhaltung
@@ -2282,8 +2325,8 @@ der Anforderungen der entsprechenden Anhänge der Fall wäre.
 28
 29
 
-Bereinigt gemäss Ziff. I der V vom 31. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3168).
+Bereinigt gemäss Ziff. I der V vom 31. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3168).
 Ein EW entspricht einer organisch-biologisch abbaubaren Belastung mit einem
 biochemischen Sauerstoffbedarf in 5 Tagen von 60 g Sauerstoff pro Tag.
 
@@ -2342,8 +2385,8 @@ und
 mg DOC im gereinigten Abwasser
 )
 100 • (1 –
-mg Totaler organischer Kohlenstoff im
-Rohabwasser
+mg Totaler organischer Kohlenstoff
+im Rohabwasser
 Ist der Wert nicht eingehalten, bewertet die Behörde die
 Stoffe, ermittelt deren Herkunft und legt gegebenenfalls die
 nach den Anhängen 3.2 und 3.3 erforderlichen Massnahmen
@@ -2352,9 +2395,10 @@ Durchsichtigkeit
 30 cm
 (nach Snellen)
 Können die Ammoniumkonzentrationen im Abwasser nachAmmonium
-teilige Auswirkungen auf die Wasserqualität eines Fliessge(Summe von
-NH4+ - N und NH3 - N) wässers haben, gilt für eine Abwassertemperatur von mehr als
-10 °C:
+teilige Auswirkungen auf die Wasserqualität eines Fliess(Summe von
++
+NH4 - N und NH3 - N) gewässers haben, gilt für eine Abwassertemperatur von mehr
+als 10 °C:
 – Abflusskonzentration: 2 mg/l N
 und
 – Wirkungsgrad der Behandlung: 90 %, ausgedrückt in
@@ -2363,8 +2407,9 @@ mg Ammonium - N im gereinigten Abwasser
 100 • (1 –
 mg Kjeldahl - N im Rohabwasser
 In diesen Fällen ist die Nitrifikation ganzjährig durchzuführen.
-Hinweis: Der Kjeldahl-Stickstoff ist die Summe von Ammonium-Stickstoff, Ammoniak-Stickstoff und organischem
-Stickstoff.
+Hinweis: Der Kjeldahl-Stickstoff ist die Summe von
+Ammonium-Stickstoff, Ammoniak-Stickstoff und
+organischem Stickstoff.
 0,3 mg/l N (Richtwert)
 Nitrit (NO2– - N)
 Adsorbierbare
@@ -2410,8 +2455,9 @@ gilt:
 – Abflusskonzentration: 0,8 mg/l P
 und
 – Reinigungseffekt, bezogen auf Rohabwasser: 80 %
-Anlagen, bei denen keine Abflusskonzentration und kein Reinigungseffekt für Gesamtstickstoff festgelegt ist, müssen so
-betrieben werden, dass bei der Abwasserreinigung und der
+Anlagen, bei denen keine Abflusskonzentration und kein
+Reinigungseffekt für Gesamtstickstoff festgelegt ist, müssen
+so betrieben werden, dass bei der Abwasserreinigung und der
 Schlammbehandlung möglichst viel Stickstoff eliminiert wird.
 Bauliche Anpassungen sind so weit vorzunehmen, als dies mit
 geringem Aufwand möglich ist; dies gilt insbesondere für
@@ -2430,9 +2476,9 @@ durchführen.
 Häufigkeit der Probenahme und zulässige Abweichungen
 Häufigkeit der Probenahme
 
-1 Die Anforderungen nach den Ziffern 2 und 3 beziehen sich auf einen Untersu-
+1 Die Anforderungen nach den Ziffern 2 und 3 beziehen sich auf einen Unter-
 
-chungszeitraum von einem Jahr und auf 24-Stunden-Sammelproben, die in regelmässigen zeitlichen Abständen an verschiedenen Wochentagen, entnommen werden.
+suchungszeitraum von einem Jahr und auf 24-Stunden-Sammelproben, die in regelmässigen zeitlichen Abständen an verschiedenen Wochentagen, entnommen werden.
 2 Die Anzahl der jährlichen Probenahmen richtet sich nach der Anlagegrösse:
 
 a.
@@ -2446,7 +2492,8 @@ Im ersten Jahr nach der Inbetriebnahme
 oder einer Erweiterung der Anlage mindestens zwölf Proben. In den nachfolgenden
 Jahren mindestens vier Proben, wenn das
 Abwasser im ersten Jahr die Anforderungen
-eingehalten hat; wird ein Wert überschritten, sind im folgenden Jahr wieder mindestens zwölf Proben zu untersuchen.
+eingehalten hat; wird ein Wert überschritten, sind im folgenden Jahr wieder
+mindestens zwölf Proben zu untersuchen.
 35
 
 814.201
@@ -2586,10 +2633,12 @@ b.
 
 damit vergleichbares Abwasser, wie solches aus Laboratorien und Spitälern.
 
-2 Wer Industrieabwasser ableitet, muss bei Produktionsprozessen und bei der Ab-
+2 Wer
 
-wasserbehandlung die nach dem Stand der Technik notwendigen Massnahmen treffen, um Verunreinigungen der Gewässer zu vermeiden. Insbesondere muss er dafür
-sorgen, dass:
+Industrieabwasser ableitet, muss bei Produktionsprozessen und bei der
+Abwasserbehandlung die nach dem Stand der Technik notwendigen Massnahmen
+treffen, um Verunreinigungen der Gewässer zu vermeiden. Insbesondere muss er
+dafür sorgen, dass:
 a.
 
 so wenig abzuleitendes Abwasser anfällt und so wenig Stoffe, die Gewässer
@@ -2603,10 +2652,7 @@ Abwasser anfällt;
 
 c.
 
-verschmutztes Abwasser weder verdünnt noch mit anderem Abwasser
-vermischt wird, um die Anforderungen einzuhalten; die Verdünnung oder
-Vermischung ist erlaubt, wenn dies für die Behandlung des Abwassers
-zweckmässig ist und dadurch nicht mehr Stoffe, die Gewässer verunreinigen
+verschmutztes Abwasser weder verdünnt noch mit anderem Abwasser vermischt wird, um die Anforderungen einzuhalten; die Verdünnung oder Vermischung ist erlaubt, wenn dies für die Behandlung des Abwassers zweckmässig ist und dadurch nicht mehr Stoffe, die Gewässer verunreinigen
 können, abgeleitet werden als bei getrennter Behandlung.
 
 3 Er muss bei der Einleitung des Abwassers in Gewässer oder in die öffentliche
@@ -2624,15 +2670,17 @@ bestimmte Stoffe nach Ziffer 3.
 4 Wenn der Inhaber des Betriebes nachweist, dass er die nach dem Stand der Tech-
 
 nik erforderlichen Massnahmen nach Absatz 2 getroffen hat und dass die Einhaltung
-der allgemeinen Anforderungen nach Ziffer 2 unverhältnismässig wäre, legt die Behörde weniger strenge Werte fest.
+der allgemeinen Anforderungen nach Ziffer 2 unverhältnismässig wäre, legt die
+Behörde weniger strenge Werte fest.
 5 Wenn die nach dem Stand der Technik nach Absatz 2 erforderlichen Massnahmen
 
 ermöglichen, strengere Anforderungen als diejenigen nach den Ziffern 2 und 3 einzuhalten, kann die Behörde aufgrund der Angaben des Betriebsinhabers und nach
 dessen Anhörung strengere Werte festlegen.
+
 30
 
-Bereinigt gemäss Ziff. I der V vom 22. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4043).
+Bereinigt gemäss Ziff. I der V vom 22. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4043).
 
 37
 
@@ -2704,9 +2752,9 @@ Kanalisation
 
 6,5 bis 9,0; Abweichungen
 sind bei ausreichender Vermischung in der Kanalisation zulässig.
-Höchstens 30 °C. Die Be- Höchstens 60 °C.
-hörde kann kurzfristige,
-Die Temperatur in der
+Höchstens 30 °C. Die
+Höchstens 60 °C.
+Behörde kann kurzfristige, Die Temperatur in der
 geringfügige Überschreitun- Kanalisation darf nach der
 gen im Sommer zulassen. Vermischung höchstens
 40 °C betragen.
@@ -2785,6 +2833,8 @@ international vereinbarten und vom Bundesrat oder vom Departement nach Artikel 5
 31
 Nr.
 
+31
+
 Lebensmittelverarbeitung
 Branche/Prozess
 
@@ -2796,32 +2846,33 @@ an die Einleitung in die öffentliche
 Kanalisation
 
 – Milchverarbeitung
-Es gelten die
-In fett- und ölverarbeitenden
-– Obst- und Gemüseverar- Anforderungen an kommu- Betrieben sind nötigenfalls
-beitung
-nales Abwasser gemäss
-Abscheider einzubauen.
-– Herstellung von Erfri- Anhang 3.1.
-schungsgetränken und Ausgenommen sind die
+– Obst- und Gemüse
+verarbeitung
+– Herstellung von Erfrischungsgetränken und
 Getränkeabfüllung
-Anforderungen an Gesamt– Kartoffelverarbeitung
-phosphor in Fällen, in denen
-– Fleischwarenverarbei- für die biologische Behandtung
-lung des Abwassers in der
+– Kartoffelverarbeitung
+– Fleischwarenverarbeitung
 – Brauereien
-Abwasserreinigungsanlage
 – Herstellung von
-Phosphor zugegeben werden
-Alkohol und alkoholi- muss.
-schen Getränken
+Alkohol und alkoholischen Getränken
 – Herstellung von Tierfutter aus Pflanzenerzeugnissen
 – Herstellung von Hautleim, Gelatine und
 Knochenleim
 – Mälzereien
 – Fischverarbeitung
 
-31
+Es gelten die
+In fett- und ölverarbeitenden
+Anforderungen an kommu- Betrieben sind nötigenfalls
+nales Abwasser gemäss
+Abscheider einzubauen.
+Anhang 3.1.
+Ausgenommen sind die
+Anforderungen an Gesamtphosphor in Fällen, in denen
+für die biologische Behandlung des Abwassers in der
+Abwasserreinigungsanlage
+Phosphor zugegeben werden
+muss.
 
 Bezug beim Bundesamt für Umwelt, Wald und Landschaft, 3003 Bern
 
@@ -2891,7 +2942,8 @@ Säureregeneration:
 ab einem Jahresverbrauch von mehr als 20 Tonnen
 Salpetersäure pro Jahr und Betrieb oder andere gleichwertige Massnahmen
 
-Für Anlagen, die vor dem 1.1.1993 in Betrieb genommen worden sind, legt die Behörde die Anforderungen im Einzelfall fest.
+Für Anlagen, die vor dem 1.1.1993 in Betrieb genommen worden sind, legt die
+Behörde die Anforderungen im Einzelfall fest.
 
 40
 
@@ -2901,13 +2953,13 @@ Gewässerschutzverordnung
 
 33
 
-Oberflächenbehandlung / Galvanik
+Oberflächenbehandlung/Galvanik
 
 Nr.
 
-Branche / Prozess
+Branche/Prozess
 
-Parameter / Anforderungen an die Einleitung in Gewässer und in die
+Parameter/Anforderungen an die Einleitung in Gewässer und in die
 öffentliche Kanalisation
 
 1
@@ -2950,12 +3002,12 @@ Cyanid (CN–):
 – 0,2 mg/l CN– (leicht freisetzbare) im Tagesmittel
 Quecksilber (Hg):
 – 0,05 mg/l Hg im Tagesmittel oder
-– 0,03 kg Hg pro Tonne verwendetes Quecksilber
-im Tagesmittel
+– 0,03 kg Hg pro Tonne verwendetes Quecksilber im
+Tagesmittel
 Cadmium (Cd):
 – 0,2 mg/l Cd im Tagesmittel oder
-– 0,3 kg Cd pro Tonne verwendetes Cadmium
-im Tagesmittel
+– 0,3 kg Cd pro Tonne verwendetes Cadmium im
+Tagesmittel
 Chrom (Cr):
 – 0,1 mg/l Cr-VI im Tagesmittel
 – 0,5 mg/l Cr (gesamt) im Tagesmittel1
@@ -2973,11 +3025,13 @@ Silber (Ag):
 – 0,1 mg/l Ag im Tagesmittel
 Zinn (Sn):
 – 2 mg/l Sn im Tagesmittel
-1 Für Betriebe der Oberflächenbehandlung, die kleine
+1
+
+Für Betriebe der Oberflächenbehandlung, die kleine
 Metallfrachten ableiten (weniger als 200 g der Summe
-Gesamtchrom, Blei, Kupfer, Nickel und Zink pro
-Tag), kann die Behörde höchstens 2 mg/l im
-Monatsmittel zulassen.
+Gesamtchrom, Blei, Kupfer, Nickel und Zink pro Tag),
+kann die Behörde höchstens 2 mg/l im Monatsmittel
+zulassen.
 
 41
 
@@ -3035,7 +3089,7 @@ oder Karton
 
 Gesamte ungelöste Stoffe:
 Die Behörde legt die
-– 1 Kilogramm pro Tonne ProAnforderungen im
+– 1 Kilogramm pro Tonne Pro- Anforderungen im
 duktion an Papier oder Karton Einzelfall fest.
 im Tagesmittel oder 50 mg/l
 im Tagesmittel
@@ -3046,12 +3100,12 @@ Tagesmittel oder 1,5–2,5 Kilogramm DOC pro Tonne Produktion an Papier oder Kar
 im Tagesmittel
 Biochemischer Sauerstoffbedarf
 (BSB5):
-– je nach Papiertyp: 0,5–1 Kilogramm pro Tonne Produktion an
-Papier oder Karton im Tagesmittel; in begründeten Fällen
-kann die Behörde an Stelle der
-vorgenannten Anforderung
-einen Wert von 25 mg/l BSB5 im
-Tagesmittel zulassen.
+– je nach Papiertyp: 0,5–1 Kilogramm pro Tonne Produktion
+an Papier oder Karton im
+Tagesmittel; in begründeten
+Fällen kann die Behörde an
+Stelle der vorgenannten Anforderung einen Wert von 25 mg/l
+BSB5 im Tagesmittel zulassen.
 
 42
 
@@ -3080,21 +3134,23 @@ Zellstoff im Monatsmittel
 Chemischer Sauerstoffbedarf (CSB):
 – 35 Kilogramm pro Tonne Produktion an lufttrockenem
 Zellstoff im Monatsmittel
-70 Kilogramm pro Tonne Produktion an lufttrockenem
+– 70 Kilogramm pro Tonne Produktion an lufttrockenem
 Zellstoff im Monatsmittel für Anlagen, die vor dem
 1.1.1997 in Betrieb genommen wurden
 Anstelle des CSB-Wertes kann die Überwachung anhand
-des TOC-Wertes (Totaler organischer Kohlenstoff) erfolgen, wenn die Korrelation zwischen CSB und TOC gegeben und nachgewiesen ist.
+des TOC-Wertes (Totaler organischer Kohlenstoff)
+erfolgen, wenn die Korrelation zwischen CSB und TOC
+gegeben und nachgewiesen ist.
 Gesamte ungelöste Stoffe:
-– 4,5 Kilogramm pro Tonne Produktion an
-lufttrockenem Zellstoff im Monatsmittel
-8,0 Kilogramm pro Tonne Produktion an lufttrockenem Zellstoff im Monatsmittel ab 1.1.2000 für
-Anlagen, die vor dem 1.1.1997 in Betrieb genommen
-wurden und die ihre Produktionskapazität nach dem
-1.1.1997 um nicht mehr als
-50 Prozent erhöhen
+– 4,5 Kilogramm pro Tonne Produktion an lufttrockenem Zellstoff im Monatsmittel 8,0 Kilogramm
+pro Tonne Produktion an lufttrockenem Zellstoff im
+Monatsmittel ab 1.1.2000 für Anlagen, die vor dem
+1.1.1997 in Betrieb genommen wurden und die ihre
+Produktionskapazität nach dem 1.1.1997 um nicht
+mehr als 50 Prozent erhöhen
 Adsorbierbare organische Halogenverbindungen (AOX),
-für Betriebe, die nicht ausschliesslich chlorfrei gebleichten Zellstoff herstellen:
+für Betriebe, die nicht ausschliesslich chlorfrei
+gebleichten Zellstoff herstellen:
 – 0,5 Kilogramm pro Tonne Produktion an gebleichtem
 lufttrockenem Zellstoff im Monatsmittel
 Molekulares Chlorverhältnis:
@@ -3106,7 +3162,7 @@ Versorgungs- und Entsorgungsbetriebe
 
 Nr.
 
-Branche / Prozess
+Branche/Prozess
 
 Kolonne 1: Anforderungen an die Kolonne 2: Anforderungen
 Einleitung in Gewässer
@@ -3118,11 +3174,8 @@ Kanalisation
 Filterwasser aus der
 Wasseraufbereitung
 
-Gesamte ungelöste Stoffe:
-– 30 mg/l1 im Tagesmittel
-
-Keine besonderen
-Anforderungen
+Gesamte ungelöste Stoffe: Keine besonderen
+– 30 mg/l1 im Tagesmittel Anforderungen
 
 2
 
@@ -3138,6 +3191,8 @@ Kupfer (Cu):
 – 0,1 mg/l Cu1
 Nickel (Ni):
 – 0,1 mg/l Ni1
+Zink (Zn):
+– 0,1 mg/l Zn1
 
 Blei (Pb):
 – 0,1 mg/l Pb1
@@ -3149,6 +3204,8 @@ Kupfer (Cu):
 – 0,1 mg/l Cu1
 Nickel (Ni):
 – 0,1 mg/l Ni1
+Zink (Zn):
+– 0,1 mg/l Zn1
 
 43
 
@@ -3158,23 +3215,19 @@ Nr.
 
 Schutz des ökologischen Gleichgewichts
 
-Branche / Prozess
+Branche/Prozess
 
 Kolonne 1: Anforderungen an die Kolonne 2: Anforderungen
 Einleitung in Gewässer
 an die Einleitung in die öffentliche
 Kanalisation
 
-Zink (Zn):
-– 0,1 mg/l Zn1
 Quecksilber (Hg):
 – 0,001 mg/l Hg1
 Gelöster organischer
 Kohlenstoff (DOC):
 – 10 mg/l DOC1
 
-Zink (Zn):
-– 0,1 mg/l Zn1
 Quecksilber (Hg):
 – 0,001 mg/l Hg1
 Sulfat:
@@ -3188,14 +3241,12 @@ Einzelfall fest.
 Quecksilber (Hg):
 – 0,05 mg/l Hg im
 Monatsmittel
-– 0,1 mg/l Hg im
-Tagesmittel
+– 0,1 mg/l Hg im Tagesmittel
 
 Quecksilber (Hg):
 – 0,05 mg/l Hg im
 Monatsmittel
-– 0,1 mg/l Hg im
-Tagesmittel
+– 0,1 mg/l Hg im Tagesmittel
 
 3
 
@@ -3221,8 +3272,8 @@ auf Grund der Verhältnisse im Einzelfall.
 
 37
 
-Silber (Ag) und Bleichmit- Silber (Ag) und Bleichmittelkomponenten:
-telkomponenten:
+Silber (Ag) und BleichSilber (Ag) und Bleichmittelkomponenten:
+mittelkomponenten:
 Die Behörde legt die Anfor- – 5 mg/l Ag
 derungen im Einzelfall fest. Biologisch schwer abbaubare Bleichmittelkomponenten (insbesondere
 Fe-EDTA-Komplex und
@@ -3235,7 +3286,7 @@ Weitere Branchen
 
 Nr.
 
-Branche / Prozess
+Branche/Prozess
 
 Kolonne 1: Anforderungen
 an die Einleitung in Gewässer
@@ -3253,6 +3304,12 @@ bis 1000 l/a
 einem Fixierbadverbrauch
 über 1000 l/a
 
+2
+
+Herstellung von quecksil- Quecksilber (Hg):
+berhaltigen Primärbatterien – 0,05 mg/l Hg im Monatsmittel
+– 0,1 mg/l Hg im Tagesmittel
+
 44
 
 Kolonne 2: Anforderungen
@@ -3265,7 +3322,7 @@ Gewässerschutzverordnung
 
 Nr.
 
-Branche / Prozess
+Branche/Prozess
 
 Kolonne 1: Anforderungen
 an die Einleitung in Gewässer
@@ -3274,21 +3331,19 @@ Kolonne 2: Anforderungen
 an die Einleitung in die öffentliche
 Kanalisation
 
-2
-
-Herstellung von quecksil- Quecksilber (Hg):
-berhaltigen Primärbatterien – 0,05 mg/l Hg im Monatsmittel
-– 0,1 mg/l Hg im Tagesmittel
 – 0,03 g/kg Hg pro Kilogramm verwendetes Quecksilber
 im Monatsmittel
 – 0,06 g/kg Hg pro Kilogramm verwendetes Quecksilber
 im Tagesmittel
-
 3
 
 Herstellung von anderen
 Primärbatterien und von
 Sekundärbatterien
+
+Cadmium (Cd):
+– 0,2 mg/l Cd im Monatsmittel
+– 0,4 mg/l Cd im Tagesmittel
 
 4
 
@@ -3299,9 +3354,6 @@ mit pathogenen Mikroorganismen umgegangen wird
 
 Zahnarztpraxen und Zahnkliniken
 
-Cadmium (Cd):
-0,2 mg/l Cd im Monatsmittel
-0,4 mg/l Cd im Tagesmittel
 Pathogene
 Mikroorganismen:
 Inaktivierung
@@ -3333,7 +3385,8 @@ Allgemeine Anforderungen
 
 wasser legt die Behörde die Anforderungen an die Einleitung auf Grund der Eigenschaften des Abwassers, des Standes der Technik und des Zustandes des Gewässers
 im Einzelfall fest. Sie berücksichtigt dabei internationale oder nationale Normen,
-vom Bundesamt veröffentlichte Richtlinien oder von der betroffenen Branche in Zusammenarbeit mit dem Bundesamt erarbeitete Normen.
+vom Bundesamt veröffentlichte Richtlinien oder von der betroffenen Branche in
+Zusammenarbeit mit dem Bundesamt erarbeitete Normen.
 2 Als anderes verschmutztes Abwasser gilt auch verschmutztes Niederschlagswasser,
 
 das von bebauten oder befestigten Flächen abfliesst und nicht mit anderem verschmutztem Abwasser vermischt ist.
@@ -3374,21 +3427,23 @@ c.
 
 Das Einlaufbauwerk muss eine rasche Durchmischung gewährleisten.
 
-Gewässerschutzverordnung
-
 d.
-
-814.201
 
 Das Gewässer darf nur so schnell aufgewärmt werden, dass keine nachteiligen Auswirkungen für Lebensgemeinschaften von Pflanzen, Tieren und
 Mikroorganismen entstehen.
+
+Gewässerschutzverordnung
+
+814.201
 
 5 Für Einleitungen in Seen sind zusätzlich zu den Anforderungen nach den Absät-
 
 zen 1–3 die Einleitungsbedingungen, insbesondere die Temperatur des Kühlwassers,
 die Einleitungstiefe und die Einleitungsart, entsprechend den örtlichen Verhältnissen
 im Einzelfall festzulegen.
-6 Bei Einleitungen in die öffentliche Kanalisation gilt zusätzlich zu den Anforderungen nach den Absätzen 1–3, dass die Temperatur des eingeleiteten Abwassers höchstens 60 °C und die Temperatur in der Kanalisation nach Vermischung höchstens
+6 Bei Einleitungen in die öffentliche Kanalisation gilt zusätzlich zu den Anforderun-
+
+gen nach den Absätzen 1–3, dass die Temperatur des eingeleiteten Abwassers höchstens 60 °C und die Temperatur in der Kanalisation nach Vermischung höchstens
 40 °C betragen darf.
 
 22
@@ -3441,19 +3496,18 @@ Fassaden- und Tunnelreinigung
 1 Abwasser aus der Fassaden- oder Tunnelreinigung darf nur in ein Gewässer ein-
 
 geleitet werden, wenn es keine Reinigungsmittel enthält und in einer Anlage ausreichend gereinigt wird.
-
-47
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
-
 2 Es darf in die öffentliche Kanalisation eingeleitet werden, wenn dadurch die Ver-
 
 wertung des Klärschlamms nicht erschwert wird und die Reinigungswirkung der
 Anlage ausreicht, um die Stoffe, die Gewässer verunreinigen können, zu eliminieren.
 
+47
+
+814.201
+
 25
+
+Schutz des ökologischen Gleichgewichts
 
 Deponien
 
@@ -3467,7 +3521,8 @@ Ziffer 2 einhält;
 
 b.
 
-der Biochemische Sauerstoffbedarf (BSB5) nicht mehr als 20 mg/l O2 beträgt; und
+der Biochemische Sauerstoffbedarf (BSB5) nicht mehr als 20 mg/l O2
+beträgt; und
 
 c.
 
@@ -3476,9 +3531,9 @@ der gelöste organische Kohlenstoff (DOC) nicht mehr als 10 mg/l C beträgt.
 2 Es darf in eine öffentliche Kanalisation eingeleitet werden, wenn es die allgemei-
 
 nen Anforderungen nach Anhang 3.2 Ziffer 2 einhält.
-3 Die Behörde beurteilt im Einzelfall, ob die Werte nach den Absätzen 1 und 2 an-
+3 Die Behörde beurteilt im Einzelfall, ob die Werte nach den Absätzen 1 und 2
 
-gepasst und zusätzliche Anforderungen auf Grund der Beschaffenheit des Sickerwassers oder des Zustandes des betroffenen Gewässers festgelegt werden müssen.
+angepasst und zusätzliche Anforderungen auf Grund der Beschaffenheit des Sickerwassers oder des Zustandes des betroffenen Gewässers festgelegt werden müssen.
 
 26
 
@@ -3508,34 +3563,28 @@ Fischzuchtanlagen
 gesamte ungelöste Stoffe enthalten.
 4 Müssen, insbesondere zur Erhaltung der Gesundheit der Fische, Therapeutika oder
 
-andere Stoffe, die Gewässer verunreinigen können, verwendet werden, legt die Behörde die zum Schutz der Gewässer erforderlichen Anforderungen im Einzelfall fest.
-
-48
-
-Gewässerschutzverordnung
+andere Stoffe, die Gewässer verunreinigen können, verwendet werden, legt die
+Behörde die zum Schutz der Gewässer erforderlichen Anforderungen im Einzelfall
+fest.
 
 28
-
-814.201
 
 Schwimmbecken
 
 Wasser aus Schwimmbecken darf nur in ein Gewässer eingeleitet werden, wenn es
-höchstens 0,05 mg/l (Richtwert) desinfizierende Wirkstoffe (z.B. Aktivchlor) enthält.
+höchstens 0,05 mg/l (Richtwert) desinfizierende Wirkstoffe (z. B. Aktivchlor) enthält.
 
-49
+48
 
 814.201
 
-Schutz des ökologischen Gleichgewichts
+Gewässerschutzverordnung
+
+Anhang 432
+(Art. 29 und 31)
 
 Planerischer Schutz der Gewässer
 1
-11
-111
-
-Anhang 4
-(Art. 29 und 31)
 
 Bezeichnung der besonders gefährdeten
 Gewässerschutzbereiche sowie Ausscheidung von
@@ -3543,10 +3592,15 @@ Grundwasserschutzzonen und -arealen
 Besonders gefährdete Gewässerschutzbereiche
 Gewässerschutzbereich Au
 
-1 Der Gewässerschutzbereich Au umfasst die nutzbaren unterirdischen Gewässer sowie die zu ihrem Schutz notwendigen Randgebiete.
-2 Ein unterirdisches Gewässer ist nutzbar beziehungsweise für die Wassergewinnung
-geeignet, wenn das Wasser im natürlichen oder angereicherten Zustand:
+11
+111
+1 Der
 
+Gewässerschutzbereich Au umfasst die nutzbaren unterirdischen Gewässer
+sowie die zu ihrem Schutz notwendigen Randgebiete.
+2 Ein unterirdisches Gewässer ist nutzbar beziehungsweise für die Wassergewinnung
+
+geeignet, wenn das Wasser im natürlichen oder angereicherten Zustand:
 a.
 
 in einer Menge vorhanden ist, dass eine Nutzung in Betracht fallen kann;
@@ -3571,21 +3625,28 @@ etwa 90 Prozent des Grundwassers, das bei einer Grundwasserfassung höchstens
 entnommen werden darf, stammt. Kann dieses Gebiet nur mit unverhältnismässigem
 Aufwand bestimmt werden, umfasst der Zuströmbereich Zu das gesamte Einzugsgebiet der Grundwasserfassung.
 
+32
+
+Bereinigt gemäss Anhang 2 Ziff. 4 der Pflanzenschutzmittel-Verordnung vom
+23. Juni 1999 (SR 916.161) und Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung
+und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des
+Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+
+49
+
+814.201
+
 114
+
+Schutz des ökologischen Gleichgewichts
 
 Zuströmbereich Zo
 
 Der Zuströmbereich Zo umfasst das Einzugsgebiet, aus dem der grösste Teil der
 Verunreinigung des oberirdischen Gewässers stammt.
 
-50
-
-Gewässerschutzverordnung
-
 12
 121
-
-814.201
 
 Grundwasserschutzzonen
 Allgemeines
@@ -3598,11 +3659,10 @@ durch die Bezeichnung eines Zuströmbereichs Zu ein gleichwertiger Schutz gewäh
 2 Für die Dimensionierung der Zonen S2 und S3 bei Lockergesteinsgrundwasser ist
 
 von der Wassermenge, die höchstens entnommen werden darf, und von einem niedrigen Wasserstand auszugehen.
-3 Für die Dimensionierung der Grundwasserschutzzonen bei Karst- und Kluftge-
+3 Für
 
-steinsgrundwasser ist die Vulnerabilität im Einzugsgebiet der Grundwasserfassung
-oder -anreicherungsanlage massgebend. Die Vulnerabilität wird auf Grund folgender
-Kriterien bestimmt:
+die Dimensionierung der Grundwasserschutzzonen bei Karst- und Kluftgesteinsgrundwasser ist die Vulnerabilität im Einzugsgebiet der Grundwasserfassung oder -anreicherungsanlage massgebend. Die Vulnerabilität wird auf Grund
+folgender Kriterien bestimmt:
 a.
 
 Ausbildung des oberflächennahen Felsbereichs, wie Epikarst und Auflockerungszone;
@@ -3628,8 +3688,11 @@ Fassungsbereich (Zone S1)
 gen sowie deren unmittelbare Umgebung beschädigt oder verschmutzt werden.
 2 Sie umfasst die Grundwasserfassung oder -anreicherungsanlage, den durch den
 
-Bohr- oder Bauvorgang aufgelockerten Bereich sowie, soweit zweckmässig, die unmittelbare Umgebung der Anlagen.
+Bohr- oder Bauvorgang aufgelockerten Bereich sowie, soweit zweckmässig, die
+unmittelbare Umgebung der Anlagen.
 3 Bei Karst- und Kluftgesteinsgrundwasser umfasst sie auch weitere Gebiete, wenn:
+
+50
 
 a.
 
@@ -3640,13 +3703,11 @@ b.
 
 eine direkte Verbindung dieser Gebiete zur Grundwasserfassung oder -anreicherungsanlage nachgewiesen ist oder angenommen werden muss.
 
-51
-
-814.201
+Gewässerschutzverordnung
 
 123
 
-Schutz des ökologischen Gleichgewichts
+814.201
 
 Engere Schutzzone (Zone S2)
 
@@ -3654,7 +3715,8 @@ Engere Schutzzone (Zone S2)
 
 a.
 
-Keime und Viren in die Grundwasserfassung oder -anreicherungsanlage gelangen;
+Keime und Viren in die Grundwasserfassung oder -anreicherungsanlage
+gelangen;
 
 b.
 
@@ -3670,11 +3732,13 @@ der Grundwasserzufluss durch unterirdische Anlagen behindert wird.
 a.
 
 die Fliessdauer des Grundwassers vom äusseren Rand der Zone S2 bis zur
-Grundwasserfassung oder -anreicherungsanlage mindestens zehn Tage beträgt; und
+Grundwasserfassung oder -anreicherungsanlage mindestens zehn Tage
+beträgt; und
 
 b.
 
-der Abstand von der Zone S1 bis zum äusseren Rand der Zone S2 in Zuströmrichtung mindestens 100 m beträgt; er kann kleiner sein, wenn durch
+der Abstand von der Zone S1 bis zum äusseren Rand der Zone S2 in
+Zuströmrichtung mindestens 100 m beträgt; er kann kleiner sein, wenn durch
 hydrogeologische Untersuchungen nachgewiesen ist, dass die Grundwasserfassung oder -anreicherungsanlage durch wenig durchlässige und nicht
 verletzte Deckschichten gleichwertig geschützt ist.
 
@@ -3687,12 +3751,14 @@ aufweisen.
 
 Weitere Schutzzone (Zone S3)
 
-1 Die Zone S3 soll gewährleisten, dass bei unmittelbar drohenden Gefahren (z.B. bei
+1 Die Zone S3 soll gewährleisten, dass bei unmittelbar drohenden Gefahren (z. B.
 
-Unfällen mit wassergefährdenden Stoffen) ausreichend Zeit und Raum für die erforderlichen Massnahmen zur Verfügung stehen.
+bei Unfällen mit wassergefährdenden Stoffen) ausreichend Zeit und Raum für die
+erforderlichen Massnahmen zur Verfügung stehen.
 2 Bei Lockergesteinsgrundwasser ist der Abstand vom äusseren Rand der Zone S2
 
-bis zum äusseren Rand der Zone S3 in der Regel mindestens so gross wie der Abstand von der Zone S1 bis zum äusseren Rand der Zone S2.
+bis zum äusseren Rand der Zone S3 in der Regel mindestens so gross wie der
+Abstand von der Zone S1 bis zum äusseren Rand der Zone S2.
 3 Die Zone S3 umfasst bei Karst- und Kluftgesteinsgrundwasser die Teile des Ein-
 
 zugsgebiets der Grundwasserfassung oder -anreicherungsanlage, die eine mittlere
@@ -3706,15 +3772,15 @@ Die Grundwasserschutzareale werden so ausgeschieden, dass die Standorte der
 Grundwasserfassungen und -anreicherungsanlagen zweckmässig festgelegt und die
 Grundwasserschutzzonen entsprechend ausgeschieden werden können.
 
-52
+51
 
-Gewässerschutzverordnung
+814.201
 
 2
 21
 211
 
-814.201
+Schutz des ökologischen Gleichgewichts
 
 Massnahmen zum Schutz der Gewässer
 Besonders gefährdete Gewässerschutzbereiche
@@ -3723,12 +3789,14 @@ Gewässerschutzbereiche Au und Ao
 1 In den Gewässerschutzbereichen Au und Ao dürfen keine Anlagen erstellt werden,
 
 die eine besondere Gefahr für ein Gewässer darstellen; für das Erstellen von Grosstanks für die Lagerung wassergefährdender Flüssigkeiten gilt Artikel 9 Absatz 1 der
-Verordnung vom 1. Juli 199832 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten (VWF).
+Verordnung vom 1. Juli 199833 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten (VWF).
 2 Im Gewässerschutzbereich Au dürfen keine Anlagen erstellt werden, die unter dem
-mittleren Grundwasserspiegel liegen. Die Behörde kann Ausnahmen bewilligen, soweit die Durchflusskapazität des Grundwassers gegenüber dem unbeeinflussten Zustand um höchstens 10 Prozent vermindert wird.
-3 Bei der Ausbeutung von Kies, Sand und anderem Material im Gewässerschutzbe-
+mittleren Grundwasserspiegel liegen. Die Behörde kann Ausnahmen bewilligen,
+soweit die Durchflusskapazität des Grundwassers gegenüber dem unbeeinflussten
+Zustand um höchstens 10 Prozent vermindert wird.
+3 Bei der Ausbeutung von Kies, Sand und anderem Material im Gewässerschutz-
 
-reich Au muss:
+bereich Au muss:
 a.
 
 eine schützende Materialschicht von mindestens 2 m über dem natürlichen,
@@ -3748,19 +3816,20 @@ Schutzwirkung der ursprünglichen entspricht.
 
 Zuströmbereiche Zu und Zo
 
-Wenn bei der Bodenbewirtschaftung in den Zuströmbereichen Zu und Zo wegen der
-Abschwemmung und Auswaschung von Stoffen, wie Pflanzenschutzmittel nach Anhang 4.3 StoV33 oder Dünger34, Gewässer verunreinigt werden, legen die Kantone
-die zum Schutz des Wassers erforderlichen Massnahmen fest. Als solche gelten beispielsweise:
+Werden bei der Bodenbewirtschaftung in den Zuströmbereichen Zu und Zo wegen
+der Abschwemmung und Auswaschung von Stoffen wie Pflanzenschutzmitteln oder
+Düngern Gewässer verunreinigt, so legen die Kantone die zum Schutz des Wassers
+erforderlichen Massnahmen fest. Als solche gelten beispielsweise:
 
-32
 33
 34
 
+52
+
 a.
 
-Verwendungseinschränkungen für Pflanzenschutzmittel nach Anhang 4.3
-StoV sowie Dünger, welche die Kantone nach den Anhängen 4.3 Ziffer 3
-Absatz 3 und 4.5 Ziffer 33 Absatz 3 der StoV festlegen;
+Verwendungseinschränkungen für Pflanzenschutzmittel und für Dünger,
+welche die Kantone nach den Anhängen 2.5 Ziffer 1.1 Absatz 4 und 2.6 Ziffer 3.3.1 Absatz 3 ChemRRV34 festlegen;
 
 b.
 
@@ -3769,16 +3838,6 @@ Einschränkung der acker- und gemüsebaulichen Produktionsflächen;
 c.
 
 Einschränkung bei der Kulturwahl, bei der Fruchtfolge und bei Anbauverfahren;
-SR 814.202
-SR 814.013
-Ausdruck gemäss Anhang Ziff. 3 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft seit
-1. März 2001 (SR 916.171). Diese Änd. ist im ganzen Erlass berücksichtigt.
-
-53
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
 
 d.
 
@@ -3791,8 +3850,14 @@ Verzicht auf Umwandlung von Dauergrünland in Ackerland;
 f.
 
 Verpflichtung zu dauernder Bodenbedeckung;
+SR 814.202
+SR 814.81
+
+Gewässerschutzverordnung
 
 g.
+
+814.201
 
 Verpflichtung zur Verwendung besonders geeigneter technischer Hilfsmittel,
 Verfahren, Einrichtungen oder Betriebsmethoden.
@@ -3817,7 +3882,8 @@ Grundwasserleiters verringern;
 
 c.
 
-Versickerung von Abwasser, ausgenommen die Versickerung von nicht verschmutztem Abwasser von Dachflächen (Art. 3 Abs. 3 Bst. a) über eine bewachsene Bodenschicht;
+Versickerung von Abwasser, ausgenommen die Versickerung von nicht verschmutztem Abwasser von Dachflächen (Art. 3 Abs. 3 Bst. a) über eine
+bewachsene Bodenschicht;
 
 d.
 
@@ -3827,10 +3893,9 @@ e.
 
 Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 196335 unterstehen; ausgenommen sind Gasleitungen.
 
-Für die Verwendung von Pflanzenschutzmittel nach Anhang 4.3 StoV, Holzschutzmitteln sowie Düngern gelten die Anhänge 4.3, 4.4 und 4.5 der StoV.
+2 Für die Verwendung von Holzschutzmitteln, Pflanzenschutzmitteln und Düngern
 
-2
-
+gelten die Anhänge 2.4 Ziffer 1, 2.5 und 2.6 ChemRRV.
 3 Für Anlagen mit wassergefährdenden Flüssigkeiten gilt Artikel 9 Absatz 3 VWF.
 
 222
@@ -3840,11 +3905,6 @@ Engere Schutzzone (Zone S2)
 1 In der Zone S2 gelten die Anforderungen nach Ziffer 221; überdies sind unter
 
 Vorbehalt der Absätze 2 und 3 nicht zulässig:
-
-35
-
-54
-
 a.
 
 das Erstellen von Anlagen; die Behörde kann aus wichtigen Gründen Ausnahmen gestatten, wenn eine Gefährdung der Trinkwassernutzung ausgeschlossen werden kann;
@@ -3861,19 +3921,22 @@ d.
 
 andere Tätigkeiten, die das Trinkwasser quantitativ und qualitativ beeinträchtigen können.
 
+2 Für die Verwendung von Holzschutzmitteln, Pflanzenschutzmitteln und Düngern
+
+gelten die Anhänge 2.4 Ziffer 1, 2.5 und 2.6 ChemRRV.
+3 Für Anlagen mit wassergefährdenden Flüssigkeiten gilt Artikel 9 Absatz 2 VWF.
+
+35
+
 SR 746.1
 
-Gewässerschutzverordnung
+53
 
 814.201
 
-Für die Verwendung von Pflanzenschutzmittel nach Anhang 4.3 StoV, Holzschutzmitteln sowie Düngern gelten die Anhänge 4.3, 4.4 und 4.5 der StoV.
-
-2
-
-3 Für Anlagen mit wassergefährdenden Flüssigkeiten gilt Artikel 9 Absatz 2 VWF.
-
 223
+
+Schutz des ökologischen Gleichgewichts
 
 Fassungsbereich (Zone S1)
 
@@ -3887,16 +3950,17 @@ Grundwasserschutzareale
 1 Für bauliche Eingriffe und andere Tätigkeiten in Grundwasserschutzarealen gelten
 
 die Anforderungen nach Ziffer 222 Absätze 1 und 3.
-2 Sind Lage und Ausdehnung der künftigen Weiteren Schutzzone (Zone S3) be-
+2 Sind
 
-kannt, so gelten für die entsprechenden Flächen die Anforderungen nach Ziffer 221
-Absätze 1 und 3.
+Lage und Ausdehnung der künftigen Weiteren Schutzzone (Zone S3)
+bekannt, so gelten für die entsprechenden Flächen die Anforderungen nach Ziffer
+221 Absätze 1 und 3.
 
-55
+54
 
 814.201
 
-Schutz des ökologischen Gleichgewichts
+Gewässerschutzverordnung
 
 Anhang 5
 (Art. 62)
@@ -3913,24 +3977,25 @@ die Verordnung vom 8. Dezember 197537 über Abwassereinleitungen;
 
 c.
 
-die Verordnung vom 22. Oktober 198138 über die Zonenkarten für den Gewässerschutz;
+die Verordnung vom 22. Oktober 198138 über die Zonenkarten für den
+Gewässerschutz;
 
 d.
 
 das Reglement vom 9. August 197239 für die Eidgenössische Gewässerschutzkommission.
 
-2. Die Wasserbauverordnung vom 2. November 199440 wird wie folgt geändert:
+2. Die Wasserbauverordnung vom 2. November 199440
+wird wie folgt geändert:
 Art. 21
 ...
+
 3. Die Stoffverordnung vom 9. Juni 198641 wird wie folgt geändert:
 Ingress zweiter Teil
 ...
 Art. 2 Abs. 3 letzter Teilsatz
 ...
-Art. 21 Abs. 1 Bst. c Einleitung und Pos. ”Meldestelle”
+Art. 21 Abs. 1 Bst. c Einleitung und Pos. «Meldestelle»
 ...
-Art. 36 Abs. 4
-Aufgehoben
 
 36
 37
@@ -3939,20 +4004,22 @@ Aufgehoben
 40
 41
 
-56
-
-[AS 1972 967, 1980 48, 1986 1254 Ziff. II 2, 1991 370 Anhang Ziff. 6, 1993 3022 Ziff. I,
-II]
+[AS 1972 967, 1980 48, 1986 1254 Ziff. II 2, 1991 370 Anhang Ziff. 6,
+1993 3022 Ziff. I, II]
 [AS 1975 2403, 1989 2048, 1993 3022 Ziff. IV 5]
 [AS 1981 1738]
 [AS 1972 1708]
 SR 721.100.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 814.013. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
-Gewässerschutzverordnung
+55
 
 814.201
 
+Schutz des ökologischen Gleichgewichts
+
+Art. 36 Abs. 4
+Aufgehoben
 Anhang 3.1 Ziff. 3 Bst. h
 ...
 Anhang 4.3 Ziff. 3 Abs. 1 Einleitungssatz und Bst. c–e, 2 Einleitungssatz und Bst. c
@@ -3974,27 +4041,35 @@ Anhang 4.5 Ziffer 31 Abs. 1 Bst. a
 ...
 Anhang 4.5 Ziff. 33 Abs. 1 Bst. c und d, 2-4
 ...
-4. Die Verordnung vom 1. Juli 199842 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten wird wie folgt geändert:
-Art. 9 Abs. 1 erster Satz und Abs. 2
-...
-42
 
-SR 814.202. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+56
 
-57
+Gewässerschutzverordnung
 
 814.201
 
-Schutz des ökologischen Gleichgewichts
+4. Die Verordnung vom 1. Juli 199842 über den Schutz der Gewässer
+vor wasser-gefährdenden Flüssigkeiten wird wie folgt geändert:
+Art. 9 Abs. 1 erster Satz und Abs. 2
+...
 
-5. Die Altlastenverordnung vom 26. August 199843 wird wie folgt geändert:
+5. Die Altlastenverordnung vom 26. August 199843
+wird wie folgt geändert:
 Art. 9 Abs. 2 Bst. b und c
 ...
 Art. 15 Abs. 2 Bst. c
 ...
 
+42
 43
+
+SR 814.202. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+SR 814.680. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+57
+
+814.201
 
 58
 
-SR 814.680. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Schutz des ökologischen Gleichgewichts
