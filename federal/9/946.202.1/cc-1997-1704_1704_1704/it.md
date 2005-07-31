@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20050201-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 1° febbraio 2005)
+del 25 giugno 1997 (Stato 26 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge del
@@ -359,8 +359,8 @@ Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999
 (RU 1999 2471).
 RS 946.202
-Nouvo testo giusta il n. 4 dell'all. 7 all'O del 10 dic. 2004 sull'energia nucleare, in vigore dal
-1° feb. 2005 (RS 732.11).
+Nouvo testo giusta il n. 4 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore
+dal 1° feb. 2005 (RS 732.11).
 RS 514.51
 
 5
@@ -867,17 +867,18 @@ Polonia
 Portogallo
 Repubblica ceca
 Spagna
+Stati Uniti d’America
 Svezia
 Turchia
+Ucraina
 Ungheria
-Stati Uniti d’America
 
 51
 
 14
 
-Nuovo testo giusta il n. I dell’O del DFE del 1° dic. 2004, in vigore dal 1° gen. 2005
-(RU 2004 5109).
+Nuovo testo giusta il n. I dell’O del DFE del 1° lug. 2005, in vigore dal 1° ago. 2005
+(RU 2005 3537).
 
 946.202.1
 

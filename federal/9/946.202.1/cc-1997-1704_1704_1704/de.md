@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20050201-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Aus-, Ein- und Durchfuhr zivil und militärisch
 verwendbarer Güter sowie besonderer militärischer Güter
 (Güterkontrollverordnung, GKV)
-vom 25. Juni 1997 (Stand am 1. Februar 2005)
+vom 25. Juni 1997 (Stand am 26. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 11 und 22 Absatz 1 des Güterkontrollgesetzes
@@ -24,7 +24,7 @@ auf Artikel 22a Absatz 1 Buchstabe b des Waffengesetzes vom 20. Juni 19972 und
 auf Artikel 150a Absatz 2 Buchstabe c des Militärgesetzes vom 3. Februar 19953,4
 verordnet:
 
-1. Kapitel:Allgemeine Bestimmungen
+1. Kapitel: Allgemeine Bestimmungen
 Art. 1
 
 Geltungsbereich
@@ -102,8 +102,8 @@ Güterwert: Preis oder Wert gemäss Artikel 9 der Verordnung vom 5. Dezember 198
 
 2 Weitere Begriffe sind in Anhang 1 umschrieben.
 
-2. Kapitel:Ausfuhr
-1. Abschnitt:Einzelbewilligung
+2. Kapitel: Ausfuhr
+1. Abschnitt: Einzelbewilligung
 Art. 3
 
 Bewilligungspflicht
@@ -143,8 +143,7 @@ Güterkontrollverordnung
 
 a.
 
-der Exporteur weiss, dass diese Güter ganz oder teilweise für die Entwicklung, die Herstellung oder die Verwendung von nuklearen, biologischen
-oder chemischen Waffen (ABC-Waffen) oder von Trägersystemen für den
+der Exporteur weiss, dass diese Güter ganz oder teilweise für die Entwicklung, die Herstellung oder die Verwendung von nuklearen, biologischen oder chemischen Waffen (ABC-Waffen) oder von Trägersystemen für den
 Einsatz von ABC-Waffen oder für den Bau von Anlagen für ABC-Waffen
 oder deren Trägersysteme bestimmt sind oder bestimmt sein könnten;
 
@@ -251,7 +250,7 @@ Verbot der Übertragung und Gültigkeitsdauer
 
 werden.
 
-2. Abschnitt:Generalausfuhrbewilligungen
+2. Abschnitt: Generalausfuhrbewilligungen
 Art. 812
 
 Ordentliche Generalausfuhrbewilligung
@@ -844,6 +843,7 @@ Spanien
 Südkorea
 Tschechische Republik
 Türkei
+Ukraine
 Ungarn
 Vereinigte Staaten von Amerika
 
@@ -851,8 +851,8 @@ Vereinigte Staaten von Amerika
 
 14
 
-Fassung gemäss Ziff. I der V des EVD vom 1. Dez. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5109).
+Fassung gemäss Ziff. I der V des EVD vom 1. Juli 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3537).
 
 Güterkontrollverordnung
 
