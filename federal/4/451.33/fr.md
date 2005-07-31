@@ -4,8 +4,8 @@ sr: "451.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092"
 title: "Ordonnance du 7 septembre 1994 sur la protection des bas-marais d'importance nationale (Ordonnance sur les bas-marais)"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20040501-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’importance nationale
 451.33
 
 (Ordonnance sur les bas-marais)
-du 7 septembre 1994 (Etat le 13 avril 2004)
+du 7 septembre 1994 (Etat le 12 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 18a, al. 1 et 3, de la loi fédérale du 1er juillet 19661
@@ -49,11 +49,10 @@ suffisantes du point de vue écologique. Ils prennent l’avis des propriétaire
 et des exploitants, comme des agriculteurs et des sylviculteurs ainsi que des bénéficiaires de concessions et d’autorisations pour des installations et constructions.
 2 Dans le secteur des conceptions et des plans sectoriels de la Confédération qui se
 
-réfèrent à des installations et constructions, les cantons prennent également l’avis des
-services fédéraux compétents.
-3 Lorsque les limites précises n’ont pas encore été fixées, l’autorité cantonale compé-
+réfèrent à des installations et constructions, les cantons prennent également l’avis
+des services fédéraux compétents.
 
-tente prend, sur demande, une décision de constatation de l’appartenance d’un bienRO 1994 2092
+RO 1994 2092
 1
 RS 451
 2
@@ -69,29 +68,29 @@ l’art. 18a LPN (RO 2003 249).
 
 Protection de la nature et du paysage
 
-fonds à un objet. Le requérant doit pouvoir fonder sa demande sur l’existence d’un
-intérêt digne de protection.
+3 Lorsque les limites précises n’ont pas encore été fixées, l’autorité cantonale com-
+
+pétente prend, sur demande, une décision de constatation de l’appartenance d’un
+bien-fonds à un objet. Le requérant doit pouvoir fonder sa demande sur l’existence
+d’un intérêt digne de protection.
 Art. 4
 
 But visé par la protection
 
-Les objets doivent être conservés intacts; dans les zones marécageuses détériorées, la
-régénération sera encouragée dans la mesure où elle est judicieuse. Font notamment
-partie de ce but la conservation et le développement de la flore et de la faune indigènes et des éléments écologiques indispensables à leur existence ainsi que la conservation des particularités géomorphologiques.
+Les objets doivent être conservés intacts; dans les zones marécageuses détériorées,
+la régénération sera encouragée dans la mesure où elle est judicieuse. Font notamment partie de ce but la conservation et le développement de la flore et de la faune
+indigènes et des éléments écologiques indispensables à leur existence ainsi que la
+conservation des particularités géomorphologiques.
 Art. 5
 
 Mesures de protection et d’entretien
 
-1 Les cantons, après avoir pris l’avis des intéressés (art. 3, 1er et 2e al.), prennent les
+1 Les cantons, après avoir pris l’avis des intéressés (art. 3, al. 1 et 2), prennent les
 
 mesures de protection et d’entretien adéquates pour conserver intacts les objets, en
 accordant une importance particulière au maintien et à l’encouragement d’une
 exploitation agricole adaptée.
 2 Ils veillent en particulier à ce que:
-
-4
-
-2
 
 a.
 
@@ -99,10 +98,19 @@ les plans et les prescriptions qui règlent le mode d’utilisation du sol au se
 de la législation en matière d’aménagement du territoire soient conformes à
 la présente ordonnance;
 
-b.
+b.4 soient interdites toute installation ou construction et toute modification de
+terrain, notamment les drainages, le labour et l’apport de substances ou de
+préparations au sens de l’ordonnance du 18 mai 2005 sur les produits chimiques5, ou encore de produits biocides au sens de l’ordonnance du 18 mai
+2005 sur les produits biocides6; font uniquement exception, sous réserve des
+let. d et e, les constructions, installations et modifications de terrain servant à
+assurer la protection conformément au but visé;
 
-soient interdites toute installation ou construction et toute modification de
-terrain, notamment les drainages, le labour et l’apport de substances ou produits au sens de l’ordonnance du 9 juin 19864 sur les substances; font uniquement exception, sous réserve des lettres d et e, les constructions, installations et modifications de terrain servant à assurer la protection conformément au but visé;
+4
+
+5
+6
+
+2
 
 c.
 
@@ -113,6 +121,16 @@ d.
 les installations ou constructions servant à la poursuite de l’exploitation agricole, leur entretien et rénovation, et toute modification de terrain dans le
 même but ne soient autorisées que lorsqu’elles n’entrent pas en contradiction
 avec le but visé par la protection;
+
+Nouvelle teneur selon le ch. II 3 de l’O du 18 mai 2005 sur l’abrogation et la modification
+du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
+1er août 2005 (RO 2005 2695).
+RS 813.11
+RS 813.12
+
+Ordonnance sur les bas-marais
+
+451.33
 
 e.
 
@@ -126,15 +144,10 @@ f.
 soit démantelée toute installation ou construction entreprise après le 1er juin
 1983 et remis dans son état d’origine tout terrain modifié après cette date,
 aux frais du responsable, lorsque ces ouvrages ou modifications sont en contradiction avec le but visé par la protection et n’ont pas été autorisés avec
-RS 814.013
-
-Ordonnance sur les bas-marais
-
-451.33
-
 force de chose jugée sur la base de zones d’affectation conformes à la loi
-fédérale du 22 juin 1979 sur l’aménagement du territoire5. S’il n’est pas possible de rétablir l’état au 1er juin 1983 ou si le rétablissement est disproportionné pour atteindre le but visé par la protection, il y a lieu de fournir un
+fédérale du 22 juin 1979 sur l’aménagement du territoire7. S’il n’est pas possible de rétablir l’état au 1er juin 1983 ou si le rétablissement est disproportionné pour atteindre le but visé par la protection, il y a lieu de fournir un
 remplacement ou une compensation adéquats;
+
 g.
 
 le régime local des eaux soit maintenu, si cela favorise la régénération du
@@ -146,8 +159,7 @@ la gestion forestière soit en accord avec le but visé par la protection;
 
 i.
 
-l’embroussaillement soit évité en toute occasion et la végétation marécageuse
-caractéristique conservée;
+l’embroussaillement soit évité en toute occasion et la végétation marécageuse caractéristique conservée;
 
 k.
 
@@ -162,8 +174,8 @@ inadapté et au piétinement;
 m. l’exploitation à des fins touristiques et récréatives soit en accord avec le but
 visé par la protection.
 3 Les installations, constructions et modifications de terrain sont admissibles dans les
-
 zones-tampon pour autant qu’elles ne portent pas atteinte au but visé par la protection.
+
 Art. 6
 
 Délais
@@ -174,8 +186,22 @@ trois ans.
 2 Pour les cantons à faible et à moyenne capacité financière, pour lesquels la protec-
 
 tion des bas-marais représente une charge considérable, ce délai est de six ans au
-maximum lorsqu’il s’agit d’objets dont la conservation n’est pas menacée. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication6 désigne ces cantons.
+maximum lorsqu’il s’agit d’objets dont la conservation n’est pas menacée. Le
+Département fédéral de l’environnement, des transports, de l’énergie et de la communication8 désigne ces cantons.
+
+7
+8
+
+RS 700
+La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+3
+
+451.33
 Art. 7
+
+Protection de la nature et du paysage
 
 Protection transitoire
 
@@ -188,19 +214,7 @@ Réparation des dommages
 
 Les cantons veillent, chaque fois que l’occasion s’en présente, à la meilleure remise
 en état possible des objets déjà atteints.
-5
-6
-
-RS 700
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1).
-
-3
-
-451.33
 Art. 9
-
-Protection de la nature et du paysage
 
 Devoirs de la Confédération
 
@@ -228,9 +242,9 @@ tâches prévues par la présente ordonnance.
 
 2 Les indemnités de la Confédération pour les mesures prévues aux art. 3, 5 et 8 de la
 présente ordonnance sont régies par les art. 17 et 19 de l’ordonnance du 16 janvier
-19917 sur la protection de la nature et du paysage (OPN).8
+19919 sur la protection de la nature et du paysage (OPN).10
 
-Art. 129
+Art. 1211
 Art. 13
 
 Entrée en vigueur
@@ -239,21 +253,21 @@ Entrée en vigueur
 
 présente ordonnance entre en vigueur le 1er octobre 1994 à l’exception de
 l’art. 5, al. 2, let. f.
+
 2 L’art. 5, al. 2, let. f, entrera en vigueur au moment de l’entrée en vigueur de la
 
-modification de la LPN10 (selon message du 26 juin 199111).
-
-7
-8
+modification de la LPN12 (selon message du 26 juin 199113).
 9
 10
 11
+12
+13
 
 4
 
 RS 451.1
-Nouvelle teneur selon le ch. II 4 de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
-(RO 1996 225).
+Nouvelle teneur selon le ch. II 4 de l’O du 18 déc. 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 225).
 Abrogé par le ch. I de l’O du 25 fév. 2004, avec effet au 1er mai 2004 (RO 2004 1799).
 En vigueur depuis le 1er fév. 1996.
 FF 1991 III 1137
@@ -262,7 +276,7 @@ FF 1991 III 1137
 
 Ordonnance sur les bas-marais
 
-Annexe 112
+Annexe 114
 (art. 1)
 
 Liste des bas-marais d’importance nationale
@@ -309,7 +323,7 @@ Canton de Zurich
 58
 65
 68
-12
+14
 
 Langnauer Berg
 Gmeimatt
@@ -581,7 +595,7 @@ Hombrechtikon
 Fischenthal
 Rüti
 Rüti, Wald
-Turbenthal13
+Turbenthal15
 Gossau
 Bäretswil
 Bäretswil
@@ -607,7 +621,7 @@ Weiningen
 Dietikon
 Wallisellen
 
-13
+15
 
 6
 
@@ -746,7 +760,7 @@ Schönenberg
 1994
 Schönenberg
 1994
-Hütten14
+Hütten16
 1994
 Höri, Neerach, Niederglatt 1994
 Kleinandelfingen
@@ -757,7 +771,7 @@ Ossingen
 1994
 Truttikon
 1996
-Waltalingen15
+Waltalingen17
 1996
 Hettlingen
 1994
@@ -811,8 +825,8 @@ Bäretswil
 Hittnau
 1994
 
-14
-15
+16
+17
 
 Inscription Révisions
 
@@ -850,13 +864,13 @@ Seegräben, Pfäffikon
 1994
 Pfäffikon
 2334 Weberzopf
-Richterswil16
+Richterswil18
 1996
 2616 Gubelried
 Schönenberg
 1994
 2779 Rüss-Spitz/Wannhüseren
-Maschwanden17
+Maschwanden19
 1994
 3848 Hagenholz
 Kappel am Albis
@@ -911,8 +925,8 @@ Ueschisee
 1597
 1599
 1620
-16
-17
+18
+19
 
 8
 
@@ -1067,8 +1081,8 @@ Localité
 3036
 3038
 3040
-18
-19
+20
+21
 
 Au bei Kleinhöchstetten
 Chessibidmer
@@ -1110,11 +1124,11 @@ Lenk
 Lenk
 Lenk
 Lauenen
-Gampelen, Ins18
+Gampelen, Ins20
 Mörigen, Täuffelen
 Täuffelen
 Erlach, Twann
-Kallnach19
+Kallnach21
 Wengi
 Lauterbrunnen
 Golaten
@@ -1193,7 +1207,7 @@ Saanen
 1996
 
 L’objet est situé dans les communes Gampelen, Ins BE/Marin-Epagnier NE.
-L’objet est situé dans les communes Kallnach BE/Fräschels FR.
+L’objet est situé dans les communes Kallnach BE/Fräschels FR
 
 9
 
@@ -1306,7 +1320,7 @@ Rüschegg
 1996
 
 Habkern, Oberried am
-Brienzersee20
+Brienzersee22
 Horrenbach-Buchen,
 Sigriswil
 Horrenbach-Buchen
@@ -1347,7 +1361,7 @@ Hengst
 3469
 3470
 3474
-20
+22
 
 10
 
@@ -1797,7 +1811,7 @@ Aesch, Mosen
 2913 Ärtig/Feldimoos
 Schwarzenberg
 2926 Riede um Boneren
-Kriens, Schwarzenberg21
+Kriens, Schwarzenberg23
 2928 Rotstock/Unter Honegg
 Schwarzenberg
 2931 Schofberg
@@ -1806,9 +1820,9 @@ Schwarzenberg
 Kriens
 2944 Breitried/Cholhütten/Hohrüti Horw
 2950 Rischigenmatt/Chrüzliegg
-Entlebuch22
+Entlebuch24
 3002 Weiherried
-Udligenswil23
+Udligenswil25
 3253 Hefti/Salzboden
 Escholzmatt, Flühli
 3254 Tällenmoos im Hilferental
@@ -1823,8 +1837,8 @@ Flühli
 Flühli
 3261 Bleikenboden/Schüfilimoos Flühli
 3273 Trogenwald
-Entlebuch24
-3274 Glaubenberg/Hinter Rotbach Entlebuch25
+Entlebuch26
+3274 Glaubenberg/Hinter Rotbach Entlebuch27
 3279 Junkholz
 Flühli
 3280 Gloggenmatt
@@ -1841,15 +1855,15 @@ Flühli
 3297 Laubersmadghack/Bärsel
 Flühli
 3300 Totmoos
-Flühli26
+Flühli28
 3317 Egghütten
 Flühli
-21
-22
 23
 24
 25
 26
+27
+28
 
 Inscription Révisions
 
@@ -1901,7 +1915,7 @@ Inscription Révisions
 L’objet est situé dans les communes Kriens, Schwarzenberg LU/Hergiswil NW.
 L’objet est situé dans les communes Entlebuch LU/Alpnach OW.
 L’objet est situé dans les communes Udligenswil LU/Küssnacht am Rigi SZ.
-L’objet est situé dans les communes Entlebuch LU/Sarnen OW.
+L’objet est situé dans les communes Entlebuch LU/Sarnen OW
 L’objet est situé dans les communes Entlebuch LU/Sarnen OW.
 L’objet est situé dans les communes Flühli LU/Giswil OW.
 
@@ -1957,9 +1971,9 @@ Stächtenmösli
 3448 Riedboden
 3646 Marbachegg
 3649 Habchegg
-27
-28
 29
+30
+31
 
 14
 
@@ -1967,7 +1981,7 @@ Communes
 
 Inscription Révisions
 
-Flühli27
+Flühli29
 
 1996
 
@@ -1978,7 +1992,7 @@ Flühli
 Flühli
 Flühli
 Flühli
-Flühli28
+Flühli30
 Marbach
 Entlebuch
 
@@ -2023,7 +2037,7 @@ Entlebuch
 Entlebuch
 Entlebuch
 Hasle
-Entlebuch29
+Entlebuch31
 Marbach
 Marbach
 
@@ -2091,7 +2105,7 @@ Schwarzenberg
 1994
 1994
 
-Andermatt30
+Andermatt32
 Spiringen
 Spiringen
 Göschenen
@@ -2195,9 +2209,9 @@ Schwarzeneggehöchi/Hinter
 Gwürz
 1555 Nöchen
 
-30
-31
 32
+33
+34
 
 Tuggen
 1994
@@ -2215,7 +2229,7 @@ Einsiedeln
 1996
 Einsiedeln
 1996
-Wollerau31
+Wollerau33
 1996
 Arth
 1996
@@ -2227,7 +2241,7 @@ Vorderthal
 1998
 Vorderthal
 1998
-Schübelbach, Reichenburg32 1998
+Schübelbach, Reichenburg34 1998
 Schübelbach
 1996
 Innerthal
@@ -2239,7 +2253,7 @@ Reichenburg
 1996
 
 L’objet est situé dans les communes Andermatt UR/Tujetsch GR.
-L’objet est situé dans les communes Wollerau SZ/Hütten ZH.
+L’objet est situé dans les communes Wollerau SZ/Hütten ZH
 L’objet est situé dans les communes Schübelbach, Reichenburg SZ/Bilten GL.
 
 15
@@ -2303,15 +2317,15 @@ Muotathal
 Rüschenzopf
 Tuggen
 Scheidegg
-Innerthal33
+Innerthal35
 Nuoler Ried
 Wangen
 Altmatt/Ägeriried
-Rothenthurm34
+Rothenthurm36
 Obermoos
 Feusisberg
 Weberzopf
-Wollerau35
+Wollerau37
 Itlimoosweiher/Schöni
 Feusisberg, Wollerau
 Schwantenau
@@ -2367,7 +2381,7 @@ Ingenbohl
 Schlittenried
 Küssnacht am Rigi
 Weiherried
-Küssnacht am Rigi36
+Küssnacht am Rigi38
 Langerli/Riedhütte/Rohrboden Lauerz
 Schornen
 Schwyz
@@ -2376,10 +2390,10 @@ Steinen
 Widen
 Steinen
 
-33
-34
 35
 36
+37
+38
 
 16
 
@@ -2665,7 +2679,7 @@ Sachseln
 Engelberg
 Alpnach
 Alpnach
-Alpnach37
+Alpnach39
 Alpnach
 Alpnach
 Alpnach
@@ -2688,8 +2702,8 @@ Giswil
 Sarnen
 Sarnen
 Sarnen
-Sarnen38
-Sarnen39
+Sarnen40
+Sarnen41
 Giswil, Sarnen
 Giswil, Sarnen
 
@@ -2775,9 +2789,9 @@ Canton d’Obwald
 3274
 3275
 3276
-37
-38
 39
+40
+41
 
 18
 
@@ -2868,10 +2882,10 @@ Lengenschwand
 Riedboden
 
 Giswil
-Giswil40
+Giswil42
 Giswil
 Giswil
-Giswil41
+Giswil43
 
 1996
 1996
@@ -2892,7 +2906,7 @@ Sarnen
 Sarnen
 Sarnen
 Sarnen
-Alpnach42
+Alpnach44
 
 1996
 1996
@@ -2919,7 +2933,7 @@ Emmetten
 Emmetten
 Wolfenschiessen
 Wolfenschiessen
-Hergiswil43
+Hergiswil45
 Hergiswil
 Stansstad
 Dallenwil
@@ -2980,10 +2994,10 @@ Canton de Nidwald
 2987
 2991
 
-40
-41
 42
 43
+44
+45
 
 Grossriet/Gnappiriet
 Eggen Rieter
@@ -3023,8 +3037,8 @@ Inscription Révisions
 
 Mollis
 Bilten
-Bilten44
-Oberurnen45
+Bilten46
+Oberurnen47
 Oberurnen
 Näfels, Oberurnen
 Näfels
@@ -3065,8 +3079,8 @@ Walchwil
 Unterägeri
 Unterägeri
 Oberägeri
-Oberägeri46
-Cham, Hünenberg47
+Oberägeri48
+Cham, Hünenberg49
 Baar
 Baar, Steinhausen
 Menzingen, Neuheim
@@ -3180,10 +3194,10 @@ Golperen/Girenmoos
 
 Canton de Zoug
 
-44
-45
 46
 47
+48
+49
 
 20
 
@@ -3308,10 +3322,10 @@ Oberägeri
 1994
 1994
 
-Delley48
-Gletterens, Portalban49
+Delley50
+Gletterens, Portalban51
 Autavaux
-Forel50
+Forel52
 Châbles, Cheyres, Font
 Estavayer-le-Lac
 Galmiz, Muntelier
@@ -3319,7 +3333,7 @@ Maules
 Villaraboud
 Le Crêt
 Fiaugères, Porsel
-Cheyres51
+Cheyres53
 Corjolens, Noréaz
 Düdingen
 Schmitten
@@ -3356,10 +3370,10 @@ Canton de Fribourg
 1114
 1118
 1122
-48
-49
 50
 51
+52
+53
 
 Grèves du lac
 Grèves du lac
@@ -3387,7 +3401,7 @@ Fragnière-Moos
 
 L’objet est situé dans les communes Delley FR/Chabrey, Champmartin, Cudrefin VD.
 L’objet est situé dans les communes Gletterens, Portalban FR/Chevroux VD.
-L’objet est situé dans les communes Forel FR/Chevroux VD.
+L’objet est situé dans les communes Forel FR/Chevroux VD
 L’objet est situé dans les communes Cheyres FR/YvonandVD.
 
 21
@@ -3434,16 +3448,16 @@ Jaun
 Charmey
 Echarlens
 Châtel-Saint-Denis
-Saint-Martin52
+Saint-Martin54
 Semsales
 Châtel-Saint-Denis
 Enney
 Charmey
-Charmey53
+Charmey55
 Gruyères
 Cerniat
 Plaffeien
-Fräschels54
+Fräschels56
 Galmiz
 Semsales
 Semsales
@@ -3498,10 +3512,10 @@ Canton d’Appenzell Rh.-Extérieures
 111
 112
 115
-52
-53
 54
 55
+56
+57
 
 22
 
@@ -3510,12 +3524,12 @@ Gross Moos/Rietlerwald
 Langmoos/Foren
 Hofguetmoor
 
-Gais55
+Gais57
 Gais
 Gais
 Gais
 
-L’objet est situé dans les communes Saint-Martin FR/La Rogivue VD.
+L’objet est situé dans les communes Saint-Martin FR/La Rogivue VD
 L’objet est situé dans les communes Charmey FR/Rougemont VD.
 L’objet est situé dans les communes Fräschels FR/Kallnach BE.
 L’objet est situé dans les communes Gais AR/Appenzell, Rüte AI.
@@ -3546,7 +3560,7 @@ Inscription Révisions
 885
 
 Urnäsch
-Hundwil56
+Hundwil58
 Urnäsch
 Urnäsch
 
@@ -3590,7 +3604,7 @@ Moore im Trämelloch
 Cholwald Schwägalp
 
 Urnäsch
-Hundwil, Urnäsch57
+Hundwil, Urnäsch59
 Hundwil, Urnäsch
 
 1994
@@ -3657,7 +3671,7 @@ Ottenbach
 1996
 
 Canton d’Appenzell Rh.-Intérieures
-Appenzell, Rüte58
+Appenzell, Rüte60
 Gonten
 Gonten
 Gonten
@@ -3668,7 +3682,7 @@ Schwende
 Gonten
 Gonten
 Schwende
-Schwende59
+Schwende61
 Schwende
 
 1996
@@ -3711,10 +3725,10 @@ Wattwil
 
 Canton de Saint-Gall
 
-56
-57
 58
 59
+60
+61
 
 1996
 1996
@@ -3857,12 +3871,12 @@ Benken, Kaltbrunn, Uznach 1994
 551
 553
 555
-60
+62
 
 24
 
 Gommiswald
-Bronschhofen60
+Bronschhofen62
 Muolen
 Niederhelfenschwil
 Zuzwil
@@ -4089,7 +4103,7 @@ Krummenau
 1996
 1994
 
-Krummenau61
+Krummenau63
 Ebnat-Kappel
 Ebnat-Kappel
 Nesslau
@@ -4116,7 +4130,7 @@ Nesslau
 930
 931
 933
-61
+63
 
 1996
 1996
@@ -4643,7 +4657,7 @@ Mesocco
 Bosch de San Remo
 Mesocco
 Oberalppass
-Tujetsch62
+Tujetsch64
 Tgatlems
 Tujetsch
 Plaun Pardatsch/Crest Darvun Tujetsch
@@ -4667,7 +4681,7 @@ Trun
 Rossbodensee
 Obersaxen
 
-62
+64
 
 28
 
@@ -4812,7 +4826,7 @@ Val Fedoz
 Val Fex, Alp Suot
 
 Medel (Lucmagn)
-Vrin63
+Vrin65
 Innerferrera
 Avers
 Avers
@@ -4912,7 +4926,7 @@ Sils i. E./Segl
 2243
 2250
 2257
-63
+65
 
 L’objet est situé dans les communes Vrin GR/Aquila TI.
 
@@ -5151,12 +5165,12 @@ Inscription Révisions
 
 Sulgen, Hessenreuti
 1994
-Wuppenau64
+Wuppenau66
 1996
 Aadorf
 1998
 1994
-Bichelsee65
+Bichelsee67
 Fischingen
 1994
 Fischingen, Wiezikon
@@ -5176,7 +5190,7 @@ Friltschen
 Eschenz
 Tägerwilen
 Ermatingen, Gottlieben
-Oberneunforn66
+Oberneunforn68
 Egnach, Salmsach
 
 1994
@@ -5192,7 +5206,7 @@ Quinto
 Dalpe
 Chironico
 Fusio
-Aquila67
+Aquila69
 Locarno
 Gudo
 Sementina
@@ -5249,10 +5263,10 @@ Canton du Tessin
 2306
 2310
 2312
-64
-65
 66
 67
+68
+69
 
 Alpe Gana
 Campo Solario
@@ -5558,15 +5572,15 @@ Le Chenit
 Le Chenit
 Ballens, Yens
 Chabrey, Champmartin,
-Cudrefin68
-Chevroux69
-Chevroux70
+Cudrefin70
+Chevroux71
+Chevroux72
 Cudrefin
 Chavornay
 Cheseaux-Noréaz,
 Yverdon-les-Bains
 Yvonand
-Yvonand71
+Yvonand73
 Bettens, Bournens
 Ormont-Dessous
 Ormont-Dessus
@@ -5609,12 +5623,12 @@ Le Bucley
 Grand Bataillard
 Les Cruilles
 
-68
-69
 70
 71
 72
 73
+74
+75
 
 1998
 1994
@@ -5637,13 +5651,13 @@ Noville
 1998
 Noville
 1994
-La Rogivue72
+La Rogivue74
 1994
 Blonay, Saint-Légier1994
 La Chiésaz
 Rougemont
 1994
-Rougemont73
+Rougemont75
 1994
 Rougemont
 1994
@@ -5913,7 +5927,7 @@ La Chaux-de-Fonds
 La Brévine
 Les Verrières
 Les Ponts-de-Martel
-Marin-Epagnier74
+Marin-Epagnier76
 
 1994
 1994
@@ -5979,7 +5993,7 @@ Canton du Jura
 1309
 1310
 
-74
+76
 
 Tourbières de Chanteraine
 Neuf Etang
@@ -6000,12 +6014,12 @@ L’objet est situé dans les communes Marin-Epagnier NE/Gampelen, Ins BE.
 
 Protection de la nature et du paysage
 
-Annexe 275
+Annexe 277
 (art. 2)
 
 Description des bas-marais d’importance nationale
 
-75
+77
 
 36
 
@@ -6017,9 +6031,9 @@ auprès des cantons (voir RO 1997 311, 1998 922, 2001 1891, 2004 1799).
 Ordonnance sur les bas-marais
 
 451.33
-Annexe 376
+Annexe 378
 
-76
+78
 
 Abrogée par le ch. II al. 3 de l’O du 25 fév. 2004, avec effet au 1er mai 2004
 (RO 2004 1799).
