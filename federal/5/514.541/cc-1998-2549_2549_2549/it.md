@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549"
 title: "Ordinanza del 21 settembre 1998 sulle armi, gli accessori di armi e le munizioni (Ordinanza sulle armi, OArm)"
 short: "OArm"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20040101-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle armi, gli accessori di armi e le munizioni
 514.541
 
 (Ordinanza sulle armi, OArm)
-del 21 settembre 1998 (Stato 30 dicembre 2003)
+del 21 settembre 1998 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 19971 sulle armi (LArm, legge);
@@ -45,8 +45,7 @@ Art. 36
 Spray
 (art. 4 cpv. 1 lett. b LArm)
 
-Sono considerati armi gli spray destinati all’autodifesa, contenenti sostanze delle
-classi di tossicità 1 e 2 secondo la legge del 21 marzo 19697 sui veleni.
+Sono considerati armi gli spray destinati all’autodifesa contenenti le sostanze irritanti di cui all’allegato 2.
 
 RU 1998 2549
 1
@@ -62,23 +61,23 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 5
 Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 319).
 6
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
-(RU 2001 1009).
-7
-RS 813.0
+Nuovo testo giusta il n. II 4 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
 
 1
 
 514.541
-Art. 48
+Art. 47
 
 Equipaggiamento
 
 Dispositivi che producono un elettrochoc
 (art. 4 cpv. 1 lett. e LArm)
 
-I dispositivi che producono un elettrochoc sono considerati armi, se non sono conformi alle disposizioni dell’ordinanza del 9 aprile 19979 sui prodotti elettrici a bassa
-tensione. In caso di dubbio decide l’Ufficio centrale Armi.
+I dispositivi che producono un elettrochoc sono considerati armi, se non sono
+conformi alle disposizioni dell’ordinanza del 9 aprile 19978 sui prodotti elettrici a
+bassa tensione. In caso di dubbio decide l’Ufficio centrale Armi.
 Art. 5
 
 Parti essenziali di armi
@@ -92,7 +91,7 @@ nelle pistole:
 2. la culatta,
 3. la canna;
 
-b.10 nelle rivoltelle:
+b.9 nelle rivoltelle:
 1. il telaio,
 2. la canna;
 c.
@@ -102,7 +101,7 @@ nelle armi da fuoco portatili:
 2. la culatta,
 3. la canna.
 
-Art. 5a11
+Art. 5a10
 
 Parti di armi appositamente costruite
 (art. 1 cpv. 2 lett. a LArm)
@@ -113,10 +112,10 @@ possono essere utilizzate anche per altri scopi. Non sono considerate appositame
 costruite le parti di armi quali molle, spine normalizzate, copiglie, viti o parti di
 legno o di plastica del fusto.
 
+7
 8
 9
 10
-11
 
 2
 
@@ -131,8 +130,8 @@ Armi, accessori di armi e munizioni - O
 
 514.541
 
-...12
-Art. 613
+...11
+Art. 612
 
 Coltelli e pugnali
 (art. 4 cpv. 1 lett. c LArm)
@@ -162,7 +161,7 @@ b.
 
 è asimmetrica e presenta un dorso a sega oppure munito di uncini o denti.
 
-Sezione 2:14 Restrizioni e divieti
+Sezione 2:13 Restrizioni e divieti
 Art. 7
 
 Divieti concernenti coltelli e pugnali
@@ -170,7 +169,7 @@ Divieti concernenti coltelli e pugnali
 
 1 Sono vietati l’acquisto, il porto, la mediazione per acquirenti in Svizzera nonché
 
-l’importazione di:15
+l’importazione di:14
 a.
 
 pugnali giusta l’articolo 6 capoverso 2 lettera a;
@@ -186,13 +185,13 @@ coltelli a farfalla.
 
 2 Benché, a titolo non professionale, ne siano consentiti senza permesso l’acquisto,
 
-la mediazione e l’importazione è vietato il porto di:16
+la mediazione e l’importazione è vietato il porto di:15
 
+11
 12
 13
 14
 15
-16
 
 a.
 
@@ -271,7 +270,8 @@ quisto e di porto, in particolare a persone che partecipano a manifestazioni di 
 o sportive oppure che svolgono compiti di protezione di persone o oggetti. L’autorizzazione va limitata nel tempo e può essere vincolata a oneri. È fatto salvo l’articolo 30.
 3 Le persone che chiedono un’autorizzazione eccezionale ai sensi del capoverso 2
 
-devono compilare l’apposito modulo e inviarlo all’Ufficio centrale Armi con i seguenti allegati:
+devono compilare l’apposito modulo e inviarlo all’Ufficio centrale Armi con i
+seguenti allegati:
 a.
 
 estratto del casellario giudiziale centrale, rilasciato da tre mesi al massimo;
@@ -296,8 +296,8 @@ Domanda per il rilascio di un permesso d’acquisto di armi
 1 Chiunque intende ottenere un permesso d’acquisto di armi o di parti essenziali di
 
 armi deve compilare l’apposito modulo e inviarlo alla competente autorità cantonale
-con i seguenti allegati:17
-17
+con i seguenti allegati:16
+16
 
 4
 
@@ -316,11 +316,11 @@ b.
 
 copia di un documento ufficiale di legittimazione.
 
-2 L’autorità controlla che le condizioni per l’acquisto di armi siano adempite.18
+2 L’autorità controlla che le condizioni per l’acquisto di armi siano adempite.17
 3 I cittadini stranieri senza permesso di domicilio devono allegare alla domanda
 
 un’attestazione secondo l’articolo 12 capoverso 3 della legge.
-Art. 1119
+Art. 1118
 
 Acquisto eccezionale di più armi o parti essenziali di armi con un
 solo permesso d’acquisto
@@ -341,7 +341,7 @@ Rinvio del permesso d’acquisto di armi
 Al più tardi un mese dopo l’alienazione, l’alienante deve inviare all’autorità competente una copia del permesso d’acquisto di armi.
 
 Sezione 2: Acquisto senza permesso d’acquisto di armi
-Art. 1320
+Art. 1319
 
 Obbligo di diligenza
 (art. 9, 10 e 15 LArm)
@@ -354,14 +354,14 @@ d’impedimento giusta l’articolo 8 capoverso 2 della legge.
 
 un motivo d’impedimento quando l’acquirente:
 
+17
 18
 19
 20
-21
 
 a.
 
-è un membro della comunione domestica o un congiunto ai sensi dell’articolo 110 numeri 2 e 3 del Codice penale21; oppure
+è un membro della comunione domestica o un congiunto ai sensi dell’articolo 110 numeri 2 e 3 del Codice penale20; oppure
 
 b.
 
@@ -387,9 +387,10 @@ Equipaggiamento
 siano adempite, l’alienante deve esigere un estratto del casellario giudiziale centrale
 dall’acquirente o chiedere, con il consenso di questi, le necessarie informazioni
 presso le autorità o persone competenti.
-4 L’estratto del casellario giudiziale centrale deve essere conservato insieme al con-
+4 L’estratto
 
-tratto scritto.
+del casellario giudiziale centrale deve essere conservato insieme al
+contratto scritto.
 Art. 14
 
 Fucili a ripetizione
@@ -408,10 +409,11 @@ fucili da sport per la munizione di calibro militare usuale in Svizzera e per la
 munizione di calibro sportivo, quali fucili standard con sistema di culatta a
 ripetizione;
 
-c.22 armi da caccia ammesse per la caccia dalla legislazione federale sulla caccia;
+c.21 armi da caccia ammesse per la caccia dalla legislazione federale sulla caccia;
 d.
 
-fucili da sport ammessi per concorsi nazionali e internazionali di tiro di caccia sportiva.
+fucili da sport ammessi per concorsi nazionali e internazionali di tiro di
+caccia sportiva.
 
 2 Chiunque intende acquistare in commercio un fucile con sistema di ripetizione a
 
@@ -432,7 +434,7 @@ dell’arma qualora la parte sostituita rimanga presso l’alienante.
 
 armi non necessita di un permesso d’acquisto per siffatti oggetti.
 
-22
+21
 
 6
 
@@ -453,11 +455,12 @@ da fuoco portatili semiautomatiche
 
 1 Qualora non sia chiaro se un’arma è un’arma vietata giusta l’articolo 5 capoverso 1
 
-lettera a della legge, si deve chiedere all’Ufficio centrale Armi la relativa omologazione.23
+lettera a della legge, si deve chiedere all’Ufficio centrale Armi la relativa omologazione.22
 2 L’Ufficio centrale Armi comunica alle autorità esecutive il deposito di una doman-
 
 da di omologazione per un determinato tipo d’arma; l’importazione, l’acquisto o il
-commercio di armi di tale tipo sono consentiti soltanto dopo che l’esame abbia dimostrato che non si tratta di un’arma per il tiro a raffica vietata.
+commercio di armi di tale tipo sono consentiti soltanto dopo che l’esame abbia
+dimostrato che non si tratta di un’arma per il tiro a raffica vietata.
 3 I risultati dell’esame sono notificati mediante decisione alle persone o ai servizi
 
 che hanno chiesto l’omologazione e resi noti alle autorità esecutive interessate.
@@ -480,11 +483,9 @@ b.
 
 munizioni con proiettili contenenti una carica esplosiva o incendiaria;
 
-c.
-
-munizioni con uno o più proiettili destinati a liberare veleni delle classi di
-tossicità 1 e 2.
-
+c.23 munizioni con uno o più proiettili destinati a liberare sostanze, che alla lunga
+pregiudicano la salute dell’essere umano, in particolare le sostanze irritanti
+di cui all’allegato 2.
 2 Il Dipartimento federale di giustizia e polizia decide a quali altre munizioni speciali
 
 debba inoltre applicarsi il divieto.
@@ -492,11 +493,16 @@ debba inoltre applicarsi il divieto.
 
 industriali o per collezioni. L’autorizzazione va limitata nel tempo e può essere vincolata a oneri.24
 
+22
 23
+
 24
 
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
 (RU 2001 1009).
+Nuovo testo giusta il n. II 4 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
 (RU 2001 1009).
 
@@ -512,9 +518,9 @@ Art. 18
 Domanda per il rilascio di una patente di commercio di armi
 (art. 17 LArm)
 
-1 Chiunque chiede una patente di commercio di armi deve compilare l’apposito mo-
+1 Chiunque chiede una patente di commercio di armi deve compilare l’apposito
 
-dulo e inviarlo alla competente autorità cantonale con i seguenti allegati:25
+modulo e inviarlo alla competente autorità cantonale con i seguenti allegati:25
 a.
 
 copia di un documento ufficiale di legittimazione;
@@ -543,7 +549,8 @@ b.
 
 è titolare di un certificato federale di capacità di armaiolo.
 
-4 Il titolare di una patente di commercio di armi valida all’estero che intende partecipare a mercati pubblici di armi in Svizzera, non necessita, per la durata della manifestazione, di una patente di commercio di armi svizzera.28
+4 Il titolare di una patente di commercio di armi valida all’estero che intende partecipare a mercati pubblici di armi in Svizzera, non necessita, per la durata della
+manifestazione, di una patente di commercio di armi svizzera.28
 
 Art. 19
 
@@ -589,11 +596,13 @@ Armi, accessori di armi e munizioni - O
 
 a.
 
-quantità, tipo, designazione e numero delle armi, parti essenziali di armi, accessori di armi fabbricati, acquistati e alienati nonché data d’acquisto, fabbricazione o alienazione;
+quantità, tipo, designazione e numero delle armi, parti essenziali di armi,
+accessori di armi fabbricati, acquistati e alienati nonché data d’acquisto, fabbricazione o alienazione;
 
 b.
 
-quantità, tipo e designazione delle munizioni ed elementi di munizioni fabbricati, acquistati e alienati nonché data d’acquisto, fabbricazione o alienazione;
+quantità, tipo e designazione delle munizioni ed elementi di munizioni
+fabbricati, acquistati e alienati nonché data d’acquisto, fabbricazione o alienazione;
 
 c.
 
@@ -729,9 +738,12 @@ Art. 25a
 
 Autorizzazione d’importazione per agenti di scorta41
 
-1 Chiunque, nell’ambito dell’attività di scorta a trasporti di valori o a persone, in-
+1 Chiunque,
 
-tende importare e riesportare armi da fuoco portatili con la relativa munizione, necessita unicamente di un’autorizzazione d’importazione.
+nell’ambito dell’attività di scorta a trasporti di valori o a persone,
+intende importare e riesportare armi da fuoco portatili con la relativa munizione,
+necessita unicamente di un’autorizzazione d’importazione.
+
 2 L’autorizzazione d’importazione dà diritto all’importazione e alla riesportazione
 
 ripetute di un’unica arma con la relativa munizione. L’autorizzazione è valida per un
@@ -749,7 +761,8 @@ a.
 i membri stranieri delle missioni diplomatiche, delle missioni permanenti,
 dei posti consolari e delle missioni speciali;
 
-b.44 gli agenti di scorta incaricati da Stati esteri in occasione di visite ufficiali annunciate, se riesportano successivamente le stesse armi;
+b.44 gli agenti di scorta incaricati da Stati esteri in occasione di visite ufficiali
+annunciate, se riesportano successivamente le stesse armi;
 c.45 gli agenti di scorta incaricati dalla Svizzera dopo visite ufficiali annunciate,
 all’estero, se reimportano le stesse armi;
 d.46 le persone che comprovano di impiegare le loro armi, con le relative munizioni, per la caccia, il tiro sportivo o lo sport di combattimento in Svizzera e
@@ -802,10 +815,12 @@ Sono esentati dall’obbligo di denunzia secondo l’articolo 6 della legge del 
 a.
 
 i membri stranieri delle missioni diplomatiche, delle missioni permanenti,
-dei posti consolari e delle missioni speciali, se le armi, parti essenziali di armi, munizioni ed elementi di munizioni sono effetti personali ai sensi della
+dei posti consolari e delle missioni speciali, se le armi, parti essenziali di
+armi, munizioni ed elementi di munizioni sono effetti personali ai sensi della
 Convenzione del 26 giugno 199052 relativa all’ammissione temporanea;
 
-b.53 gli agenti di scorta incaricati da Stati esteri in occasione di visite ufficiali annunciate, se importano le loro armi e le relative munizioni;
+b.53 gli agenti di scorta incaricati da Stati esteri in occasione di visite ufficiali
+annunciate, se importano le loro armi e le relative munizioni;
 c.54 gli agenti di scorta incaricati dalla Svizzera in occasione di visite ufficiali
 annunciate, all’estero, se reimportano le loro armi e le relative munizioni;
 d.55 le persone che comprovano di aver impiegato le loro armi, con le relative
@@ -851,7 +866,7 @@ Armi, accessori di armi e munizioni - O
 
 514.541
 
-Sezione 2: 57 Porto di armi
+Sezione 2:57 Porto di armi
 Art. 29
 
 Permesso di porto di armi
@@ -885,13 +900,15 @@ sulle condizioni legali per l’uso dell’arma.
 Art. 30
 
 Permessi di porto di armi rilasciati a diplomatici, agenti di scorta
-incaricati dallo Stato e al personale di compagnie di navigazione aerea estere
+incaricati dallo Stato e al personale di compagnie di navigazione
+aerea estere
 (art. 27 cpv. 5 LArm)
 
 1 L’Ufficio federale di polizia rilascia il permesso di porto di armi ai membri stra-
 
 nieri delle missioni diplomatiche, delle missioni permanenti, dei posti consolari e
-delle missioni speciali. Prima di rilasciare il permesso, consulta il Dipartimento federale degli affari esteri.
+delle missioni speciali. Prima di rilasciare il permesso, consulta il Dipartimento
+federale degli affari esteri.
 2 In occasione di visite o passaggi ufficiali annunciati, l’Ufficio federale di polizia
 
 rilascia il permesso di porto di armi agli agenti di scorta incaricati dallo Stato.
@@ -1003,7 +1020,9 @@ quisto, il commercio e la mediazione di armi, parti essenziali di armi e parti d
 appositamente costruite, accessori di armi, munizioni ed elementi di munizioni.59
 2 In particolare controlla che i negozianti di armi svolgano la loro attività confor-
 
-memente alle disposizioni della legge, della presente ordinanza e delle esigenze minime in materia di locali di commercio stabilite dal Dipartimento federale di giustizia e polizia nonché alle condizioni e agli oneri relativi all’autorizzazione.
+memente alle disposizioni della legge, della presente ordinanza e delle esigenze
+minime in materia di locali di commercio stabilite dal Dipartimento federale di
+giustizia e polizia nonché alle condizioni e agli oneri relativi all’autorizzazione.
 3 L’Ufficio centrale Armi esercita la sorveglianza sull’importazione di armi, parti
 essenziali di armi, parti di armi appositamente costruite ai sensi dell’articolo 5
 capoverso 1 lettera a della legge, munizioni ed elementi di munizioni.60
@@ -1058,7 +1077,7 @@ Capitolo 8: Emolumenti
 Sezione 1: Tariffe
 Art. 3561
 Per il trattamento di domande di autorizzazione nonché per la custodia delle armi
-sequestrate valgono gli emolumenti secondo l’allegato.
+sequestrate valgono gli emolumenti secondo l’allegato62.
 
 Sezione 2:
 Procedura per la riscossione degli emolumenti da parte delle autorità
@@ -1103,18 +1122,20 @@ Prescrizione
 nei confronti del debitore.
 
 61
+62
 
 16
 
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 319).
+Ora all. 1.
 
 Armi, accessori di armi e munizioni - O
 
 514.541
 
 Capitolo 9: Ufficio centrale Armi
-Art. 4062
+Art. 4063
 
 Compiti
 (art. 39 LArm)
@@ -1142,7 +1163,7 @@ e.
 
 rilascia attestazioni ai sensi dell’articolo 12 capoverso 4 della legge;
 
-f.63
+f.64
 
 rilascia e rinnova le autorizzazioni d’importazione di armi, parti essenziali di
 armi, munizioni nonché parti appositamente costruite e accessori di armi ai
@@ -1177,17 +1198,18 @@ m. emana direttive ed elabora documenti d’esame per la patente di commercio
 di armi e per il permesso di porto di armi;
 n.
 
-62
-
 63
+
+64
 
 mette a disposizione delle autorità cantonali competenti e dell’Ufficio federale delle costruzioni e della logistica, in forma informatizzata, tutti i moduli
 legalmente previsti.
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009). Le disposizioni sulla banca dati DEBBWA, citate al cpv. 1 lett. b, valgono fino
-all’entrata in vigore della revisione della L sulle armi del 20 giu. 1997, ma al più tardi fino
-al 31 dic. 2006 (n. II cpv. 2 di detta modificazione, nel testo del 15 dic. 2003 RU 2003 5143).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009). Le disposizioni sulla banca dati DEBBWA, citate al cpv. 1 lett. b,
+valgono fino all’entrata in vigore della revisione della L sulle armi del 20 giu. 1997,
+ma al più tardi fino al 31 dic. 2006 (n. II cpv. 2 di detta modificazione, nel testo del
+15 dic. 2003 – RU 2003 5143).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 319).
 
@@ -1200,14 +1222,14 @@ Equipaggiamento
 2 L’Ufficio centrale Armi può delegare compiti previsti nel capoverso 1 lettere c, d e
 
 j. Può far capo a periti e stipulare contratti con i rispettivi servizi tecnici.
-Art. 4164
+Art. 4165
 
 Diritto d’accesso ai dati della DEWA e della DEBBWA
 (art. 14 e 39 LArm)
 
 Soltanto l’Ufficio centrale Armi ha il diritto d’accesso ai dati della DEWA e della
 DEBBWA.
-Art. 4265
+Art. 4266
 
 Contenuto della DEWA e della DEBBWA
 (art. 14 e 39 LArm)
@@ -1244,17 +1266,17 @@ altre decisioni in merito alle armi sequestrate.
 
 Art. 43
 
-Comunicazione dei dati della DEWA e della DEBBWA66
+Comunicazione dei dati della DEWA e della DEBBWA67
 (art. 14 e 39 LArm)
 
-I dati della DEWA e della DEBBWA possono essere comunicati alle seguenti autorità per l’adempimento dei loro compiti legali:67
-
-64
+I dati della DEWA e della DEBBWA possono essere comunicati alle seguenti autorità per l’adempimento dei loro compiti legali:68
 
 65
 
 66
+
 67
+68
 
 18
 
@@ -1266,17 +1288,16 @@ b.
 
 ai posti di confine;
 
-c.
-
-ai Servizi esteri dell’Interpol;
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009). Le disposizioni sulla banca dati DEBBWA valgono fino all’entrata in vigore della
-revisione della L sulle armi del 20 giu. 1997, ma al più tardi fino al 31 dic. 2006 (n. II
-cpv. 2 di detta modificazione, nel testo del 15 dic. 2003 - RU 2003 5143).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009). Le disposizioni sulla banca dati DEBBWA valgono fino all’entrata in vigore della
-revisione della L sulle armi del 20 giu. 1997, ma al più tardi fino al 31 dic. 2006 (n. II
-cpv. 2 di detta modificazione, nel testo del 15 dic. 2003 - RU 2003 5143).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009). Le disposizioni sulla banca dati DEBBWA valgono fino all’entrata in
+vigore della revisione della L sulle armi del 20 giu. 1997, ma al più tardi fino al
+31 dic. 2006 (n. II cpv. 2 di detta modificazione, nel testo del 15 dic. 2003 –
+RU 2003 5143).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009). Le disposizioni sulla banca dati DEBBWA valgono fino all’entrata in
+vigore della revisione della L sulle armi del 20 giu. 1997, ma al più tardi fino al
+31 dic. 2006 (n. II cpv. 2 di detta modificazione, nel testo del 15 dic. 2003 –
+RU 2003 5143).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
 (RU 2001 1009).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
@@ -1286,22 +1307,28 @@ vigore della revisione della L sulle armi del 20 giu. 1997, ma al più tardi fin
 
 Armi, accessori di armi e munizioni - O
 
+c.
+
+ai Servizi esteri dell’Interpol;
+
 d.
+
+ad altre autorità giudiziarie e amministrative, polizia compresa.
+
 Art. 44
 
 514.541
 
-ad altre autorità giudiziarie e amministrative, polizia compresa.
 Diritti degli interessati
 (art. 14 e 39 LArm)
 
-I diritti degli interessati sono retti dalle disposizioni della legge federale del 19 giugno 199268 sulla protezione dei dati.
+I diritti degli interessati sono retti dalle disposizioni della legge federale del 19 giugno 199269 sulla protezione dei dati.
 Art. 45
 
 Durata della conservazione dei dati
 (art. 14 e 39 LArm)
 
-Sono cancellati dalla DEWA e dalla DEBBWA i dati riguardanti persone:69
+Sono cancellati dalla DEWA e dalla DEBBWA i dati riguardanti persone:70
 a.
 
 il cui decesso è annunciato da un’autorità;
@@ -1316,33 +1343,34 @@ Art. 46
 Esecuzione da parte delle autorità doganali
 (art. 40 cpv. 4 LArm)
 
-1 Lo sdoganamento è retto dalle disposizioni della legislazione doganale.70
+1 Lo sdoganamento è retto dalle disposizioni della legislazione doganale.71
 2 Le autorità doganali comunicano all’autorità che rilascia autorizzazioni lo scarico
 
 completo delle autorizzazioni d’importazione. Su richiesta, forniscono a tale autorità
-informazioni sull’importazione di armi.71
+informazioni sull’importazione di armi.72
 3 Se nel corso di controlli constatano infrazioni secondo l’articolo 33 della legge, le
 
 autorità doganali negano il proseguimento del viaggio e si rivolgono alla competente
-polizia cantonale.72
-4 Se l’intervento della polizia cantonale non è opportuno o possibile, le autorità do-
+polizia cantonale.73
+4 Se l’intervento della polizia cantonale non è opportuno o possibile, le autorità
 
-ganali, d’intesa con essa, stendono il verbale di accertamento e lo trasmettono, insieme agli oggetti sequestrati, al competente giudice istruttore per l’apertura di un
-procedimento penale.73
-
-68
+doganali, d’intesa con essa, stendono il verbale di accertamento e lo trasmettono,
+insieme agli oggetti sequestrati, al competente giudice istruttore per l’apertura di un
+procedimento penale.74
 69
-
 70
+
 71
 72
 73
+74
 
 RS 235.1
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009). Le disposizioni sulla banca dati DEBBWA valgono fino all’entrata in vigore della
-revisione della L sulle armi del 20 giu. 1997, ma al più tardi fino al 31 dic. 2006 (n. II
-cpv. 2 di detta modificazione, nel testo del 15 dic. 2003 - RU 2003 5143).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009). Le disposizioni sulla banca dati DEBBWA valgono fino all’entrata in
+vigore della revisione della L sulle armi del 20 giu. 1997, ma al più tardi fino al
+31 dic. 2006 (n. II cpv. 2 di detta modificazione, nel testo del 15 dic. 2003 –
+RU 2003 5143).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 319).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
@@ -1361,29 +1389,31 @@ Equipaggiamento
 
 Comunicazioni all’Ufficio centrale Armi
 
-1 Le disposizioni cantonali d’esecuzione vanno comunicate all’Ufficio centrale Ar-
+1 Le
 
-mi.
-2 La revoca di autorizzazioni cantonali e il sequestro di armi vanno comunicati im-
+disposizioni cantonali d’esecuzione vanno comunicate all’Ufficio centrale
+Armi.
 
-mediatamente all’Ufficio centrale Armi.74
-3 Il rilascio e la revoca di una patente di commercio di armi vanno comunicati im-
+2 La revoca di autorizzazioni cantonali e il sequestro di armi vanno comunicati
 
-mediatamente all’Ufficio centrale Armi. Quest’ultimo informa le autorità federali
-preposte all’esecuzione della legislazione sul materiale bellico.75
+immediatamente all’Ufficio centrale Armi.75
+3 Il rilascio e la revoca di una patente di commercio di armi vanno comunicati
+
+immediatamente all’Ufficio centrale Armi. Quest’ultimo informa le autorità federali
+preposte all’esecuzione della legislazione sul materiale bellico.76
 4 Il modulo ufficiale è obbligatorio per le comunicazioni secondo l’articolo 13 della
 
-legge.76
+legge.77
 Art. 48
 
-Permessi eccezionali77
+Permessi eccezionali78
 
 1 I permessi cantonali eccezionali (art. 5 cpv. 3, 19 cpv. 2 e 20 cpv. 2 LArm) posso-
 
 no essere rilasciati soltanto in singoli casi motivati, per una determinata persona e di
 norma per una sola arma, una sola parte essenziale di arma, una sola parte appositamente costruita ai sensi dell’articolo 5 capoverso 1 lettera a della legge o un solo
 accessorio di un determinato tipo di arma. Tali permessi devono essere limitati nel
-tempo e possono essere vincolati a oneri.78
+tempo e possono essere vincolati a oneri.79
 2 In particolare i Cantoni rilasciano permessi eccezionali per:
 
 a.
@@ -1399,15 +1429,15 @@ coltelli vietati utilizzati da invalidi o determinate categorie professionali.
 un’autorizzazione per l’importazione o la mediazione in Svizzera di più di un’arma,
 di più di una parte essenziale di arma, di più di una parte appositamente costruita ai
 sensi dell’articolo 5 capoverso 1 lettera a della legge o di più di un accessorio di
-arma a condizione che:79
+arma a condizione che:80
 
-74
 75
 76
 77
 78
 79
 80
+81
 
 20
 
@@ -1419,7 +1449,7 @@ di armi sono necessarie per coprire il fabbisogno di autorità ai sensi dell’a
 b.
 
 dette persone possano comprovare che coloro che hanno fatto l’ordinazione
-sono in possesso di un’autorizzazione eccezionale per le armi, parti essenziali o accessori di armi in questione.80
+sono in possesso di un’autorizzazione eccezionale per le armi, parti essenziali o accessori di armi in questione.81
 
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
 (RU 2001 1009).
@@ -1445,48 +1475,47 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 30 giugno 199381 concernente l’acquisto e il porto di armi da
+l’ordinanza del 30 giugno 199382 concernente l’acquisto e il porto di armi da
 fuoco da parte di cittadini turchi;
 
 b.
 
-l’ordinanza del 18 dicembre 199182 concernente l’acquisto e il porto di armi
+l’ordinanza del 18 dicembre 199183 concernente l’acquisto e il porto di armi
 da fuoco da parte di cittadini jugoslavi;
 
 c.
 
-l’ordinanza del 3 giugno 199683 concernente l’acquisto e il porto di armi da
+l’ordinanza del 3 giugno 199684 concernente l’acquisto e il porto di armi da
 fuoco da parte di cittadini dello Sri Lanka;
 
 d.
 
-l’ordinanza del 3 marzo 199784 concernente l’acquisto e il porto di armi da
+l’ordinanza del 3 marzo 199785 concernente l’acquisto e il porto di armi da
 fuoco e di munizioni da parte di cittadini algerini.
 
 Art. 50
 
 Modifica del diritto vigente
 
-1. L’ordinanza del 23 dicembre 197185 sul divieto di sostanze tossiche è modificata
-come segue:
+1. L’ordinanza del 23 dicembre 197186 sul divieto di sostanze tossiche
+è modificata come segue:
 Art. 13
 Abrogato
-2. L’ordinanza del 25 febbraio 199886 sul materiale bellico è modificata come segue:
+2. L’ordinanza del 25 febbraio 199887 sul materiale bellico
+è modificata come segue:
 Art. 13 cpv. 1
 ...
-
 Art. 13 cpv. 2bis
 ...
-
 Art. 21
 ...
 
-81
 82
 83
 84
 85
 86
+87
 
 [RU 1993 2045 2410, 1996 3117]
 [RU 1992 23, 1994 2996, 1996 3118]
@@ -1501,22 +1530,22 @@ RS 514.511. Le modificazioni qui appresso sono inserite nel testo menzionato.
 
 Equipaggiamento
 
-3.87 L’ordinanza del 25 febbraio 199888 concernente il materiale bellico è modificata
-come segue:
+3.88 L’ordinanza del 25 febbraio 199889 concernente il materiale bellico
+è modificata come segue:
 Art. 9a
 ...
 Art. 9b
 ...
-Art. 5189
+Art. 5190
 Art. 52
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-87
 88
 89
+90
 
 22
 
@@ -1528,7 +1557,7 @@ Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 319).
 
 Armi, accessori di armi e munizioni - O
 
-Allegato90
+Allegato 191
 (art. 35)
 
 Emolumenti riscossi per il trattamento di domande
@@ -1536,6 +1565,13 @@ di autorizzazione nonché per la custodia delle armi sequestrate
 Per il trattamento di domande di autorizzazione nonché per la custodia delle armi
 sequestrate sono riscossi i seguenti emolumenti:
 a.
+
+b.
+c.
+
+91
+
+Fr.
 
 permesso d’acquisto di armi:
 1. armi a gas e scacciacani con dispositivo di lancio per pezzi
@@ -1545,18 +1581,16 @@ pirotecnici
 4. altre armi
 5. parti essenziali di armi
 
-20.–
-20.–
-50.–
-50.–
-20.–
-
-b.
+20.—
+20.—
+50.—
+50.—
+20.—
 
 proroga dell’autorizzazione d’importazione e del permesso
 d’acquisto di armi
 
-c.
+10.—
 
 autorizzazione eccezionale per acquisto, porto, mediazione
 e importazione di:
@@ -1570,82 +1604,76 @@ capoverso 1 lettera a della legge
 5. armi ai sensi dell’articolo 5 capoverso 1 lettera d della legge
 6. accessori di armi
 
-50.–
-120.–
-100.–
+50.—
+120.—
+100.—
 
 d.
 
 autorizzazione eccezionale per il tiro a raffica (art. 5 cpv. 3 LArm)
 
-100.–
+100.—
 
 e.
 
 autorizzazione eccezionale per la fabbricazione e modifica a titolo
 non professionale (art. 19 LArm)
 
-50.–
+50.—
+
+f.
 
 autorizzazione eccezionale per trasformazioni vietate
 (art. 20 LArm)
 
-50.–
+50.—
 
 g.
-
-attestazione dell’Ufficio centrale Armi (art. 12 cpv. 4 LArm)
-
-50.–
-
 h.
 
+attestazione dell’Ufficio centrale Armi (art. 12 cpv. 4 LArm)
 patente di commercio di armi
 1. esame pratico
 2. esame teorico
 3. rilascio
 
-150.–
-150.–
-350.–
+20.—
+20.—
+50.—
+150.—
 
-f.
+50.—
+150.—
+150.—
+350.—
 
-90
-
-Fr.
-
-10.–
-
-20.–
-20.–
-50.–
-150.–
-
-Introdotto dal n. II dell’O del 21 nov. 2001 (RU 2002 319). Aggiornato dal n. I
-dell’O del 26 giu. 2002, in vigore dal 1 ago. 2002 (RU 2002 2671).
+Originario all. Introdotto dal n. II dell’O del 21 nov. 2001 (RU 2002 319). Aggiornato dal
+n. I dell’O del 26 giu. 2002, in vigore dal 1 ago. 2002 (RU 2002 2671).
 
 23
 
 514.541
-i.
-
-24
 
 Equipaggiamento
+
+Fr.
+
+i.
 
 permesso di porto di armi
 1. esame pratico
 2. esame teorico
 3. rilascio
 
-Fr.
+70.—
+70.—
+50.—
 
 j.
 
 sequestro e custodia di armi
 
-100.–
+100.—
 
 k.
 
@@ -1653,54 +1681,90 @@ autorizzazione d’importazione a titolo professionale di armi
 o munizioni da parte di un titolare di una patente di commercio
 di armi
 
-150.–
-
-l.
+150.—
 
 autorizzazione d’importazione, a titolo non professionale,
 di armi o munizioni
 
-50.–
-
-70.–
-70.–
-50.–
+50.—
 
 m. autorizzazione d’importazione di armi e munizioni per agenti
 di scorta (art. 25a)
 
-50.–
+50.—
 
 n.
 
-esame di omologazione (senza i costi effetivi secondo
-fatturazione dell’organo abilitato a eseguire l’esame)
+200.—
 
-200.–
+l.
+
+24
+
+esame di omologazione (senza i costi effettivi secondo fatturazione
+dell’organo abilitato a eseguire l’esame)
 
 o.
 
 autorizzazione per munizione vietata (art. 17 cpv. 3)
 
-50.–
+50.—
 
 p.
 
-autorizzazione dell’Ufficio centrale Armi a cittadini
-di determinati Stati (art. 9 cpv. 2)
+autorizzazione dell’Ufficio centrale Armi a cittadini di determinati
+Stati (art. 9 cpv. 2)
 
-50.–
+50.—
 
 q.
 
 permesso quadro a compagnie di navigazione aerea estere
 (art. 30 cpv. 3)
 
-500.–
+500.—
 
 r.
 
 permesso di porto di armi al personale di compagnie
 di navigazione aerea estere (art. 30 cpv. 4)
 
-50.–
+50.—
+
+Armi, accessori di armi e munizioni - O
+
+514.541
+Allegato 292
+
+Sostanze irritanti
+Sono considerate sostanze irritanti:
+
+92
+
+a.
+
+CA (cianuro di bromobenzile);
+
+b.
+
+CS (o-clorobenzilidenmalononitrile);
+
+c.
+
+CN (fenil-acil cloruro (cloroacetofenone));
+
+d.
+
+CR (dibenzo (b,f)-1,4-oxazepina).
+
+Introdotto dal n. II 4 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
+in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
+1° ago. 2005 (RU 2005 2695).
+
+25
+
+514.541
+
+26
+
+Equipaggiamento
