@@ -4,8 +4,8 @@ sr: "916.307"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/287"
 title: "Ordinanza del 26 maggio 1999 concernente la produzione e la messa in commercio degli alimenti per animali (Ordinanza sugli alimenti per animali)"
 lang: "it"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20050301-it-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20050801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ degli alimenti per animali
 916.307
 
 (Ordinanza sugli alimenti per animali)
-del 26 maggio 1999 (Stato 15 febbraio 2005)
+del 26 maggio 1999 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 27a capoverso 2, 148a capoverso 3, 158 capoverso 2,
@@ -813,8 +813,9 @@ contengono organismi geneticamente modificati, devono soddisfare, oltre alle esi
 del 25 agosto 199940 sull’emissione deliberata nell’ambiente.41
 2bis I documenti che accompagnano le domande relative agli alimenti per animali
 costituiti, contenenti o prodotti a partire da organismi geneticamente modificati
-devono soddisfare, oltre alle esigenze poste dalla presente ordinanza, quelle dell’allegato dell’ordinanza del 19 novembre 199642 concernente la procedura di autorizzazione per le derrate alimentari OMG, gli additivi OMG e le sostanze ausiliarie
-di lavorazione OMG.43
+devono soddisfare, oltre alle esigenze poste dalla presente ordinanza, quelle
+dell’allegato dell’ordinanza del 19 novembre 199642 concernente la procedura di
+autorizzazione per le derrate alimentari OMG, gli additivi OMG e le sostanze ausiliarie di lavorazione OMG.43
 3 Il richiedente è tenuto a menzionare nella sua domanda o ad allegare alla stessa i
 mezzi di prova come pubblicazioni scientifiche, verbali di esperimenti, perizie,
 comunicazioni ufficiali; queste indicazioni non sono richieste per le domande relative agli alimenti dietetici.
@@ -872,7 +873,8 @@ Art. 20
 Controllo autonomo
 
 Chiunque produce, importa o mette in commercio alimenti per animali deve adottare, nel quadro della propria attività, provvedimenti adeguati affinché gli alimenti
-per animali adempiano le esigenze poste dalla legge e raggiungano una qualità ineccepibile, non pregiudicata da condizioni igieniche o imballaggi inadeguati. Il controllo ufficiale non esonera dall’obbligo del controllo autonomo.
+per animali adempiano le esigenze poste dalla legge e raggiungano una qualità ineccepibile, non pregiudicata da condizioni igieniche o imballaggi inadeguati. Il
+controllo ufficiale non esonera dall’obbligo del controllo autonomo.
 Art. 20a
 
 Obbligo di notifica
@@ -1087,8 +1089,8 @@ l’adeguata formazione delle persone incaricate all’applicazione dei provvedi
 
 f.
 
-la documentazione delle disposizioni e dei provvedimenti giusta le lettere a–
-e.
+la documentazione delle disposizioni e dei provvedimenti giusta le lettere
+a–e.
 
 3 All’Ufficio federale va concessa, su richiesta, la possibilità di prendere visione di
 
@@ -1101,7 +1103,9 @@ Obbligo di informare e di tenere un registro
 
 colo 20a, importa o mette in commercio materie prime, alimenti semplici, coadiuvanti per l’insilamento, alimenti dietetici, additivi o alimenti composti, costituiti o
 contenenti organismi geneticamente modificati nonché materie prime, alimenti
-semplici, coadiuvanti per l’insilamento, alimenti dietetici o alimenti composti prodotti a partire da organismi geneticamente modificati all’atto della messa in commercio è tenuto a:
+semplici, coadiuvanti per l’insilamento, alimenti dietetici o alimenti composti
+prodotti a partire da organismi geneticamente modificati all’atto della messa in
+commercio è tenuto a:
 a.
 
 53
@@ -1336,15 +1340,23 @@ Agricoltura
 Collaborazione tra autorità
 
 1 L’Ufficio può associare gli organi delle dogane alla sua attività di controllo.
-2 ...66
+2 Nell’esecuzione
 
+di disposizioni concernenti alimenti per animali contenenti o
+costituiti di organismi geneticamente modificati, l’Ufficio federale conduce e coordina la procedura in collaborazione con l’Ufficio federale dell’ambiente, delle foreste e del paesaggio (UFAFP) e dell’Ufficio federale per la salute pubblica (UFSP).
+L’Ufficio federale decide con il consenso dell’UFAFP e dell’UFSP. 66
+
+3 Nell’esecuzione di disposizioni concernenti alimenti per animali diversi da quelli
+
+definiti al capoverso 1, la partecipazione dell’UFAFP è retta dagli articoli 62a e 62b
+della legge del 21 marzo 199767 sull’organizzazione del Governo e dell’Amministrazione.68
 Art. 27
 
-Consultazione dell’Istituto svizzero per gli agenti terapeutici67
+Consultazione dell’Istituto svizzero per gli agenti terapeutici69
 
 Nel settore degli additivi giusta l’articolo 2 capoverso 1 lettera d, segnatamente dei
 coccidiostatici, degli istomonostatici e dei probiotici, occorre sentire, come organo
-consultivo, l’Istituto:68
+consultivo, l’Istituto:70
 a.
 
 sulle questioni di principio concernenti le condizioni del rilascio e della
@@ -1355,7 +1367,7 @@ b.
 sulle questioni concernenti la delimitazione tra siffatti additivi e i medicinali
 per animali.
 
-Art. 2869
+Art. 2871
 
 Statistica della cifra d’affari
 
@@ -1363,60 +1375,73 @@ Su domanda dell’Ufficio federale, le ditte e le persone che fabbricano e/o met
 commercio o importano alimenti per animali sono tenute a fornire informazioni sui
 quantitativi da loro messi in commercio.
 
-Capitolo 6: Disposizioni finali
-Art. 29
-
-Diritto previgente: abrogazione
-
-L’ordinanza sugli alimenti per animali del 26 gennaio 199470 è abrogata.
-Art. 3071
-
-Disposizione transitoria della modifica del 19 novembre 2003
-
-Gli alimenti per animali caratterizzati con le indicazioni «X (OMG)», «fabbricato
-con X modificato tramite l’ingegneria genetica» e «fabbricato con X modificato
-geneticamente» possono essere messi in commercio fino al 31 dicembre 2004 ed utilizzati come foraggio fino al 31 dicembre 2005.
-
 66
+
 67
 68
+
 69
 70
 71
 
 20
 
-Abrogato dal n. I dell’O del 26 gen. 2005, con effetto dal 1° marzo 2005 (RU 2005 973).
+Abrogato dal n. I dell’O del 26 gen. 2005 (RU 2005 973). Nuovo testo giusta il n. II 19
+dell'O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con
+l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005
+2695).
+RS 172.010
+Introdotto dal n. II 19 dell'O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
+in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago.
+2005 (RU 2005 2695).
 Nuovo testo giusta il n. II 14 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3294).
 Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4065).
 Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4065).
-[RU 1994 708, 1999 303 n. I 18]
-Abrogato dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I 8
-dell’O del 19 nov. 2003 concernente la modifica di ordinanze in relazione con la legge
-sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4793).
 
 Ordinanza sugli alimenti per animali
 
-Art. 31
-
 916.307
+
+Capitolo 6: Disposizioni finali
+Art. 29
+
+Diritto previgente: abrogazione
+
+L’ordinanza sugli alimenti per animali del 26 gennaio 199472 è abrogata.
+Art. 3073
+
+Disposizione transitoria della modifica del 19 novembre 2003
+
+Gli alimenti per animali caratterizzati con le indicazioni «X (OMG)», «fabbricato
+con X modificato tramite l’ingegneria genetica» e «fabbricato con X modificato
+geneticamente» possono essere messi in commercio fino al 31 dicembre 2004 ed utilizzati come foraggio fino al 31 dicembre 2005.
+Art. 31
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1999.
 
-Disposizione finale della modifica del 26 gennaio 200572
+Disposizione finale della modifica del 26 gennaio 200574
 Gli additivi, gli alimenti dietetici ed i coadiuvanti per l’insilamento, omologati
 secondo il diritto previgente giusta l’articolo 7 capoverso 1 o autorizzati giusta l’articolo 8 capoverso 1 e costituiti, contenenti o prodotti a partire da organismi geneticamente modificati, possono essere prodotti e messi in commercio fino al
 30 giugno 2006. Se per tali alimenti per animali è stata inoltrata all’Ufficio federale
-entro il 1° luglio 2006 la necessaria documentazione supplementare ai sensi dell’articolo 18 capoverso 2 o 2bis, questi possono continuare ad essere messi in commercio anche dopo il 30 giugno 2006, fino alla decisione di omologazione o di
+entro il 1° luglio 2006 la necessaria documentazione supplementare ai sensi
+dell’articolo 18 capoverso 2 o 2bis, questi possono continuare ad essere messi in
+commercio anche dopo il 30 giugno 2006, fino alla decisione di omologazione o di
 autorizzazione.
 
 72
+73
 
+74
+
+[RU 1994 708, 1999 303 n. I 18]
+Abrogato dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I 8
+dell’O del 19 nov. 2003 concernente la modifica di ordinanze in relazione con la legge
+sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4793).
 RU 2005 973
 
 21
