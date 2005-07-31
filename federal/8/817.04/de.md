@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643"
 title: "Verordnung vom 1. März 1995 über Gebrauchsgegenstände (GebrV)"
 short: "GebrV"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1643_1643_1643-20040501-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1643_1643_1643-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 817.04
 
 (GebrV)
-vom 1. März 1995 (Stand am 2. März 2004)
+vom 1. März 1995 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 37 und 38 des Lebensmittelgesetzes vom 9. Oktober 19921,
@@ -456,8 +456,8 @@ Definition
 serlich mit den verschiedenen Teilen des menschlichen Körpers (Haut, Behaarungssystem, Nägel, Lippen und äussere Genitalregionen) oder mit den Zähnen oder den
 11
 
-Heute: 9. Ausgabe. In der AS nicht veröffentlicht; zu beziehen beim BBL, Vertrieb
-Publikationen, 3003 Bern.
+Heute: 9. Ausgabe. In der AS nicht veröffentlicht; zu beziehen beim BBL, Verkauf
+Bundespublikationen, 3003 Bern.
 
 7
 
@@ -632,7 +632,26 @@ Gardinen usw.).
 
 geltenden Anforderungen fest, regelt die Beurteilung der Entflammbarkeit oder
 Brennbarkeit und erlässt Vorschriften über deren Beschriftung.
-Art. 26a18
+3 Für die Behandlung von textilen Materialien nach Absatz 1 Buchstabe a dürfen
+
+folgende Stoffe nicht verwendet werden:
+a.
+
+Arsen und seine Verbindungen;
+
+b.
+
+Blei und seine Verbindungen;
+
+c.
+
+para-Phenylendiamin;
+
+d.
+
+Pikrinsäure.18
+
+Art. 26a19
 
 Azofarbstoffe
 
@@ -640,8 +659,24 @@ Gegenstände nach Anhang 3 Liste A dürfen keine Azofarbstoffe enthalten, die du
 reduktive Spaltung einer oder mehrerer Azogruppen pro Kilogramm Erzeugnis mehr
 als 30 mg aromatische Amine nach Anhang 3 Liste B abgeben können (Grenzwert).
 
+18
+
+19
+
+10
+
+Eingefügt durch Ziff. II 16 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, in
+Kraft seit 1. Aug. 2005 (AS 2005 2695).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 669).
+
+Gebrauchsgegenstände
+
+817.04
+
 5. Kapitel: Gebrauchsgegenstände für Kinder
-...19
+...20
 Art. 27
 
 Spielzeug
@@ -650,23 +685,7 @@ Spielzeug
 
 sichtlich dazu bestimmt sind, von Kindern bis 14 Jahren zum Spielen verwendet zu
 werden.
-2 ...20
-
-18
-19
-20
-
-10
-
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 669).
-Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 669).
-Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 669).
-
-Gebrauchsgegenstände
-
-817.04
-
+2 ...21
 3 Das EDI regelt in einer Verordnung (Anhang 1):
 
 a.
@@ -677,7 +696,7 @@ b.
 
 die Beschriftung von Spielzeug;
 
-c.21 die Abgrenzung gegenüber Gegenständen, die nicht als Spielzeug gelten.
+c.22 die Abgrenzung gegenüber Gegenständen, die nicht als Spielzeug gelten.
 Art. 28
 
 Gegenstände für Säuglinge und Kleinkinder
@@ -700,44 +719,27 @@ Zinkgehalt der unter Absatz 1 aufgeführten Gegenstände darf höchstens
 
 3 Trinkflaschen für Säuglinge und Kleinkinder müssen eine Warnaufschrift tragen,
 
-die vor Zahnschäden durch Dauerkonsum («Dauernuckeln») gezuckerter oder süsssaurer Getränke warnt. Sie muss in den drei Amtssprachen abgefasst sein.22
+die vor Zahnschäden durch Dauerkonsum («Dauernuckeln») gezuckerter oder süsssaurer Getränke warnt. Sie muss in den drei Amtssprachen abgefasst sein.23
 4 Beruhigungs- («Nuggis») und Schoppensauger, Beissringe, Spielzeug aus Kunst-
 
 stoff mit Teilen, die bestimmungsgemäss oder vorhersehbar in den Mund genommen
 werden, dürfen nicht mehr als 0,1 Massenprozent Phthalsäureester enthalten
-(Grenzwert).23
+(Grenzwert).24
 
-6. Kapitel: Malfarben, Schreib-, Zeichen- und Malgeräte24
-Art. 29
-
-Geltungsbereich
-
-Die Bestimmungen dieses Kapitels gelten für Mal- und Zeichengeräte wie Bleistifte,
-Farbstifte, Faserschreiber, Kugelschreiber, Wasserfarben, Malkreiden (Wachs, Öl-,
-Gipskreide) und Radiergummis.25 Sie gelten nicht für Tinte, Tusche, Korrekturlack,
-Kleber und Verdünner.
-Art. 30
-
-Besondere Anforderungen
-
-1 Für die Herstellung von Gegenständen nach Artikel 29 dürfen keine Substanzen
-
-(Farbstoffe, Pigmente, Lösungsmittel, Weichmacher, Füllstoffe oder Konservie21
+20
+21
 22
 23
 24
-25
 
+Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 669).
+Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 669).
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 669).
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 669).
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 669). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-Ursprünglich 2. Abschn. des 6. Kap. Fassung gemäss Ziff. I der V vom 27. März 2002,
-in Kraft seit 1. Mai 2002 (AS 2002 669).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 669).
 
 11
 
@@ -745,8 +747,24 @@ Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-rungsmittel) in einer Menge oder in einer Weise verwendet werden, welche die
-Gesundheit gefährden kann. Die akutorale Letaldosis (Art. 4 Abs. 4 der Giftverordnung vom 19. Sept. 198326) der Gesamtrezeptur darf 2000 mg pro Kilogramm Körpergewicht nicht unterschreiten.
+6. Kapitel: Malfarben, Schreib-, Zeichen- und Malgeräte25
+Art. 29
+
+Geltungsbereich
+
+Die Bestimmungen dieses Kapitels gelten für Mal- und Zeichengeräte wie Bleistifte,
+Farbstifte, Faserschreiber, Kugelschreiber, Wasserfarben, Malkreiden (Wachs, Öl-,
+Gipskreide) und Radiergummis.26 Sie gelten nicht für Tinte, Tusche, Korrekturlack,
+Kleber und Verdünner.
+Art. 30
+
+Besondere Anforderungen
+
+1 Für die Herstellung von Gegenständen nach Artikel 29 dürfen keine Substanzen
+
+(Farbstoffe, Pigmente, Lösungsmittel, Weichmacher, Füllstoffe oder Konservierungsmittel) in einer Menge oder in einer Weise verwendet werden, welche die
+Gesundheit gefährden kann. Die akut-orale Letaldosis der Gesamtrezeptur darf
+2000 mg pro Kilogramm Körpergewicht nicht unterschreiten.27
 2 Eine Aromatisierung oder Parfümierung ist nur zum Überdecken störender Gerü-
 
 che erlaubt. Dabei dürfen keine an Lebensmittel erinnernde Stoffe, z. B. Apfelaroma, verwendet werden.
@@ -757,7 +775,16 @@ Art. 31
 Überzüge von Malfarben, Zeichen- und Malgeräten
 
 Die Überzüge von Bleistiften, Farbstiften, Faserschreibern, Kugelschreibern, Filzstiften, Pinseln und ähnlichen Gegenständen müssen speichelecht sein und dürfen im
-standardisierten Lässigkeitstest höchstens folgende Mengen toxischer Stoffe abgeben (Grenzwerte):27
+standardisierten Lässigkeitstest höchstens folgende Mengen toxischer Stoffe abgeben (Grenzwerte):28
+
+25
+26
+27
+
+28
+
+12
+
 –
 
 Antimon
@@ -800,6 +827,19 @@ Quecksilber
 
 60 mg/kg Überzug
 
+Ursprünglich 2. Abschn. des 6. Kap. Fassung gemäss Ziff. I der V vom 27. März 2002,
+in Kraft seit 1. Mai 2002 (AS 2002 669).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 669).
+Fassung gemäss Ziff. II 16 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, in
+Kraft seit 1. Aug. 2005 (AS 2005 2695).
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 144).
+
+817.04
+
+Gebrauchsgegenstände
+
 –
 
 Summe aromatischer Amine, als Anilin
@@ -820,14 +860,7 @@ Art. 32
 
 Wasserfarben
 
-Wasserfarben dürfen, bezogen auf das Gewicht der unbehandelten Probe (vor allfälliger Extraktion von Fett, Öl oder ähnlichen Substanzen), im standardisierten Lässigkeitstest höchstens folgende Mengen toxischer Stoffe abgeben (Grenzwerte):28
-
-26
-27
-28
-
-12
-
+Wasserfarben dürfen, bezogen auf das Gewicht der unbehandelten Probe (vor allfälliger Extraktion von Fett, Öl oder ähnlichen Substanzen), im standardisierten Lässigkeitstest höchstens folgende Mengen toxischer Stoffe abgeben (Grenzwerte):29
 –
 
 Antimon
@@ -851,14 +884,6 @@ Barium
 Blei
 
 90 mg/kg
-
-SR 813.01
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 144).
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 144).
-
-817.04
-
-Gebrauchsgegenstände
 
 –
 
@@ -894,7 +919,7 @@ wirkende Amine
 
 5 mg/kg
 
-Art. 3329
+Art. 3330
 
 Minen, Kreiden
 
@@ -902,7 +927,20 @@ Minen von Bleistiften und Farbstiften, Kunststoffmalstifte, Kreiden, Kugelschrei
 das Gewicht der unbehandelten Probe (vor allfälliger Extraktion von Fett, Öl oder
 ähnlichen Substanzen), höchstens die in Artikel 32 aufgeführten Mengen an löslichen toxischen Stoffen abgeben.
 
-7. Kapitel:30 Weitere Gebrauchsgegenstände
+29
+30
+
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 144).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 669).
+
+13
+
+817.04
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+7. Kapitel:31 Weitere Gebrauchsgegenstände
 Art. 34
 
 Druckgaspackungen
@@ -925,20 +963,6 @@ Kerzen und ähnliche Gegenstände
 
 Kerzen, Räucherstäbchen und ähnliche Gegenstände dürfen beim Verbrennungsprozess Stoffe oder Stoffgemische nur in Mengen freisetzen, welche die Gesundheit
 nicht gefährden.
-
-29
-30
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 669).
-Ursprünglich Kap. 6.
-
-13
-
-817.04
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Art. 36
 
 Streichhölzchen
@@ -953,7 +977,7 @@ werden, auf welchen die Firma der Herstellerin oder des Herstellers oder ihre ei
 
 mit den Zündhölzchen unmittelbar in Berührung gelangende Verpackung
 (Schachtel, Umschlag der Abreissstreichhölzchen usw.) muss aus widerstandsfähigem Material hergestellt sein und den nötigen Schutz gewährleisten. Die Bestimmungen der Vorschriften der Anlage 1 zur Transportverordnung vom 5. November
-198631 bleiben vorbehalten.
+198632 bleiben vorbehalten.
 
 Art. 37
 
@@ -963,6 +987,12 @@ Scherzartikel
 
 Stoffe in Mengen, welche die Gesundheit gefährden, enthalten. Verboten sind
 namentlich:
+
+31
+32
+
+14
+
 a.
 
 Metallteile;
@@ -971,6 +1001,13 @@ b.
 
 Panamarindenpulver (Quillaja saponaria) und seine Saponine enthaltenden
 Derivate;
+
+Ursprünglich Kap. 6.
+SR 742.401
+
+Gebrauchsgegenstände
+
+817.04
 
 c.
 
@@ -1004,17 +1041,7 @@ Propylbromacetat, Butylbromacetat.
 usw. vorhersehbar ist, dass sie insbesondere von Kindern, mit Lebensmitteln verwechselt werden und deshalb gelutscht oder geschluckt werden und dadurch die
 Gesundheit gefährden können, sind verboten.
 
-31
-
-14
-
-SR 742.401
-
-Gebrauchsgegenstände
-
-817.04
-
-8. Kapitel:32 Meldewesen
+8. Kapitel:33 Meldewesen
 Art. 38
 Die kantonalen Vollzugsbehörden melden dem Bundesamt die von ihnen vorgenommenen Beanstandungen von Gebrauchsgegenständen, wenn:
 a.
@@ -1026,7 +1053,7 @@ b.
 die beanstandeten Gebrauchsgegenstände an eine unbestimmte Zahl von
 Konsumentinnen oder Konsumenten abgegeben worden sind und die Bevölkerung mehrerer Kantone gefährdet ist.
 
-9. Kapitel:33 Schlussbestimmungen
+9. Kapitel:34 Schlussbestimmungen
 Art. 39
 
 Übergangsbestimmungen
@@ -1045,50 +1072,49 @@ festgelegten Übergangsbestimmungen.
 
 bis zum 30. Juni 1998 erneuert werden. Bis zu diesem Zeitpunkt nicht erneuerte
 Bewilligungen erlöschen.
+33
+34
+
+Ursprünglich Kap. 7.
+Ursprünglich Kap. 8.
+
+15
+
+817.04
 Art. 40
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
-Schlussbestimmung der Änderung vom 19. Dezember 199734
+Schlussbestimmung der Änderung vom 19. Dezember 199735
 Gebrauchsgegenstände dürfen noch bis zum 31. Dezember 1999 nach bisherigem
-Recht (Fassung vom 1. März 199535) an Konsumentinnen und Konsumenten abgegeben werden.
+Recht (Fassung vom 1. März 199536) an Konsumentinnen und Konsumenten abgegeben werden.
 
-32
-33
-34
-35
-
-Ursprünglich Kap. 7.
-Ursprünglich Kap. 8.
-AS 1998 144
-AS 1995 1643
-
-15
-
-817.04
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
-Schlussbestimmung der Änderung vom 27. März 200236
+Schlussbestimmung der Änderung vom 27. März 200237
 1 Gebrauchsgegenstände dürfen noch bis zum 30. April 2004 nach bisherigem Recht
 
 hergestellt, abgepackt, gekennzeichnet, importiert und an Konsumentinnen und
 Konsumenten abgegeben werden.
 2 Keine Übergangsfrist gilt für Artikel 28 Absatz 4.
 
-Schlussbestimmung der Änderung vom 15. Dezember 200337
+Schlussbestimmung der Änderung vom 15. Dezember 200338
 Textilerzeugnisse, die Altfasern enthalten und aromatische Amine vom Färben
 dieser Altfasern freisetzen können, dürfen noch bis zum 31. Dezember 2004 an
 Konsumentinnen und Konsumenten abgegeben werden, sofern das Textilerzeugnis
 nicht mehr als 70 mg aromatische Amine pro Kilogramm enthält (Grenzwert).
 
+35
 36
 37
+38
 
 16
 
+AS 1998 144
+AS 1995 1643
 AS 2002 669
 AS 2004 1111
 
@@ -1101,50 +1127,50 @@ Anhang 1
 Liste der Departementsverordnungen, die gestützt auf
 Delegationsbestimmungen in dieser Verordnung erlassen werden
 
-38
 39
 40
 41
 42
 43
 44
+45
 
 a.
 
 Zu Artikel 2 Absatz 2:
 die Verordnung über die hygienisch-mikrobiologischen Anforderungen an
-Lebensmittel, Gebrauchsgegenstände, Räume, Einrichtungen und Personal38
+Lebensmittel, Gebrauchsgegenstände, Räume, Einrichtungen und Personal39
 
 b.
 
 Zu Artikel 11 Absatz 1:
-die Verordnung über Materialien und Gegenstände aus Kunststoff39
+die Verordnung über Materialien und Gegenstände aus Kunststoff40
 
 c.
 
 Zu Artikel 15 Absatz 1:
-die Verordnung über Zellglasfolien40
+die Verordnung über Zellglasfolien41
 
 d.
 
 Zu Artikel 22:
-die Verordnung über kosmetische Mittel41
+die Verordnung über kosmetische Mittel42
 
 e.
 
 Zu Artikel 26 Absatz 2:
 die Verordnung über die Beurteilung und Kennzeichnung der Brennbarkeit
-von textilen Materialien42
+von textilen Materialien43
 
 f.
 
 Zu Artikel 27 Absatz 3:
-die Verordnung über die Sicherheit von Spielzeug43
+die Verordnung über die Sicherheit von Spielzeug44
 
 g.
 
 Zu Artikel 34 Absatz 2:
-die Verordnung über Druckgaspackungen44
+die Verordnung über Druckgaspackungen45
 
 SR 817.051
 SR 817.041.1
@@ -1160,13 +1186,13 @@ SR 817.045.1
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 245
+Anhang 246
 (Art. 21 Abs. 3)
 
 Beispielhafte Liste der nach Gruppen geordneten
 kosmetischen Mittel
 
-45
+46
 
 18
 
@@ -1260,18 +1286,16 @@ Hautbleichmittel
 –
 
 Antifaltenmittel
-
-–
-
-Insektenrepellentien
-Fassung gemäss Ziff. II der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 669).
+Fassung gemäss Ziff. II der V vom 27. März 2002 (AS 2002 669). Bereinigt durch Ziff. II
+16 der V vom 18. Mai 2005 über die Aufhebung und Änderung von Verordnungen im
+Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, in Kraft seit 1. Aug.
+2005 (AS 2005 2695).
 
 817.04
 
 Gebrauchsgegenstände
 
-Anhang 346
+Anhang 347
 (Art. 26a)
 
 A. Gebrauchsgegenstände, die keine Azofarbstoffe nach Art. 26a
@@ -1406,7 +1430,7 @@ o-Dianisidin
 
 212-658-8
 
-46
+47
 
 612-137-00-9
 
