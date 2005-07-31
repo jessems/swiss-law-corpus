@@ -4,8 +4,8 @@ sr: "631.149.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206"
 title: "Verordnung des EFD vom 19. Juni 1995 über die Gewährung von Zollbegünstigungen für landwirtschaftliche Rohstoffe im aktiven Veredlungsverkehr"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050201-de-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Veredlungsverkehr1
 
 631.149.3
 
-vom 19. Juni 1995 (Stand am 22. Februar 2005)
+vom 19. Juni 1995 (Stand am 2. August 2005)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 39 Absätze 2, 4 und 5 der Verordnung vom 10. Juli 19262
@@ -134,7 +134,7 @@ Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
 2
 
-SR 0.632.401.2; BBl 2004 6303
+SR 0.632.401.2
 Eingefügt durch Ziff. I der V vom 27. Jan. 2005 (AS 2005 1043).
 
 Gewährung von Zollbegünstigungen für landwirtschaftliche Rohstoffe im
@@ -154,12 +154,28 @@ Eier
 Weichweizen
 Ölsaaten und ölhaltige Früchte
 Frischer Rahm zur Herstellung von Speiseeis
+Magermilchpulver
+Vollmilchpulver
+Weichweizenmehl
+Schweineschinken, frisch, mit Bein, mit Schwarte, mit Huft und mit Schenkel oder
+ohne Bein, ohne Schwarte, ohne Huft und ohne Schenkel, zur Herstellung von
+Hinter(bein)schinken
+Schweinefleisch, frisch oder gefroren, zugeschnitten, ausschliesslich vom Hinterschinken (Massagefleisch), zur Herstellung von Schinkenprodukten
+Schweinebrust, frisch oder gefroren, ohne Bein, mit oder ohne Schwarte, unbehandelt, zur Herstellung von Rauch- und Rohessspeck
+Schweineschinken, frisch oder gefroren, mit Bein, mit Schwarte, mit Huft und mit
+Schenkel oder ohne Bein, mit oder ohne Schwarte, ohne Huft und ohne Schenkel,
+zugeschnitten, zur Herstellung von Rohschinken
+Verarbeitungsfleisch von Tieren der Rinder- und Schweinegattung, grob gehackt, in
+Blöcken gefroren, zur Herstellung von Brühwurstwaren
+Verarbeitungsfleisch und -speck von Tieren der Rinder- und Schweinegattung, in
+Würfeln von höchstens 1 kg, frisch oder in Blöcken gefroren, zur Herstellung von
+Rohwurstwaren (getrocknet und/oder geräuchert)
 
 7
 
 Fassung gemäss Ziff. I der V des EFD vom 22. Sept. 2000 (AS 2000 2667). Bereinigt
-gemäss Ziff. I der V des EFD vom 12. März 2002 (AS 2002 411) und vom 8. Dez. 2004
-(AS 2004 5049).
+gemäss Ziff. I der V des EFD vom 12. März 2002 (AS 2002 411), 8. Dez. 2004
+(AS 2004 5049) und 18. Juli 2005 (AS 2005 3553).
 
 3
 

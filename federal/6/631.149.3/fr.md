@@ -4,8 +4,8 @@ sr: "631.149.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206"
 title: "Ordonnance du DFF du 19 juin 1995 réglant l'octroi d'allégements douaniers pour des produits agricoles de base dans le trafic de perfectionnement actif"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050201-fr-pdf-a.pdf"
+version: "2005-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de perfectionnement actif1
 
 631.149.3
 
-du 19 juin 1995 (Etat le 22 février 2005)
+du 19 juin 1995 (Etat le 2 août 2005)
 
 Le Département fédéral des finances,
 vu l’art. 39, al. 2, 4 et 5, de l’ordonnance du 10 juillet 19262 relative à la loi
@@ -73,15 +73,15 @@ pour l’importation au moment de la dernière exportation. Si les taux de droit
 changé durant la période de demande, le remboursement des droits est calculé sur le
 RO 1995 3206
 1
-Nouvelle teneur selon le ch. I de l'O du DFF du 27 janv. 2005 (RO 2005 1043).
+Nouvelle teneur selon le ch. I de l’O du DFF du 27 janv. 2005 (RO 2005 1043).
 2
 RS 631.01
 3
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 4
-Nouvelle teneur selon le ch. I de l'O du DFF du 27 janv. 2005 (RO 2005 1043).
+Nouvelle teneur selon le ch. I de l’O du DFF du 27 janv. 2005 (RO 2005 1043).
 5
-Nouvelle teneur selon le ch. I de l'O du DFF du 27 janv. 2005 (RO 2005 1043).
+Nouvelle teneur selon le ch. I de l’O du DFF du 27 janv. 2005 (RO 2005 1043).
 
 1
 
@@ -137,7 +137,7 @@ La présente ordonnance entre en vigueur le 1er juillet 1995.
 2
 
 RS 0.632.401.2
-Introduit par le ch. I de l'O du DFF du 27 janv. 2005 (RO 2005 1043).
+Introduit par le ch. I de l’O du DFF du 27 janv. 2005 (RO 2005 1043).
 
 Allégements douaniers dans le trafic de perfectionnement actif
 
@@ -145,7 +145,7 @@ Allégements douaniers dans le trafic de perfectionnement actif
 Annexe8
 
 Liste
-des marchandises suisses au sens de l’article 39, al. 2, OLD
+des marchandises suisses au sens de l’art. 39, al. 2, OLD
 Désignation des marchandises
 Café brut
 Viande destinée aux cuisines du service de bord de compagnies aériennes
@@ -155,12 +155,27 @@ Oeufs
 Blé tendre
 Graines et fruits oléagineux
 Crème de lait, fraîche, pour la fabrication de glaces de consommation
+Poudre de lait écrémé
+Poudre de lait entier
+Farine de blé tendre
+Jambon de porc, frais, avec os, avec couenne, avec quasi et avec jarret ou sans os,
+sans couenne, sans quasi et sans jarret, pour la fabrication de jambon (à l’os) de derrière
+Viande de porc, fraîche ou congelée, parée, provenant uniquement des jambons de
+derrière (destinée à être massée), pour la fabrication de produits de jambon
+Poitrine de porc, fraîche ou congelée, sans os, avec ou sans couenne, non traitée,
+pour la fabrication de lard fumé ou de lard à manger cru
+Jambon de porc, frais ou congelé, avec os, avec couenne, avec quasi et avec jarret ou
+sans os, avec ou sans couenne, sans quasi et sans jarret, pour la fabrication de jambon cru
+Viande de fabrication issue d’animaux des espèces bovine et porcine, hachée grossièrement, congelée en blocs, pour la fabrication de saucisses échaudées
+Viande et lard de fabrication issus d’animaux des espèces bovine et porcine, coupés
+en cubes de 1 kg au maximum, frais ou congelés en blocs, pour la fabrication de
+saucisses séchées et/ou fumées
 
 8
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 22 sept. 2000 (RO 2000 2667). Mise à
-jour selon le ch. I des O du DFF du 12 mars 2002 (RO 2002 411) et du 8 déc. 2004
-(RO 2004 5049).
+jour selon le ch. I des O du DFF du 12 mars 2002 (RO 2002 411), du 8 déc. 2004
+(RO 2004 5049) et du 18 juillet 2005 (RO 2005 3553).
 
 3
 
