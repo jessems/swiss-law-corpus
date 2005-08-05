@@ -1,0 +1,350 @@
+---
+jurisdiction: "GE"
+number: "F 1 50.04"
+title: "Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées"
+lang: "fr"
+version: "2005-08-06"
+source: "https://www.lexfind.ch/tolv/170190/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/30920"
+format: "pdf"
+---
+
+Règlement sur le régime intérieur de la prison et
+le statut des personnes incarcérées
+(RRIP)
+
+F 1 50.04
+
+Tableau historique
+du 30 septembre 1985
+(Entrée en vigueur : 15 octobre 1985)
+
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu les articles 37, 37bis, 39, 42, 46, 320 et 321 du code pénal suisse, du 21 décembre 1937;
+vu les articles 38, 39, 40 et 150 du code de procédure pénale, du 29 septembre 1977;
+vu les articles 1 et 14 de la loi sur l’exécution des peines, la libération conditionnelle et le patronage des détenus libérés, du 22 novembre 1941;
+vu l’article 1, alinéas 3 et 4, de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
+vu l’article 3 du règlement du service de patronage, du 13 mars 1964;
+vu les articles 11 et 12 du règlement de l’institut universitaire de médecine légale, du 18 juillet 1984,
+arrête :
+
+Titre I Dispositions générales
+Art. 1 Affectation
+1 La prison de Champ-Dollon est un établissement réservé aux prévenus, soit aux personnes placées en détention préventive.
+2 Elle reçoit également les personnes :
+a) condamnées en application du droit pénal ordinaire ou du droit pénal militaire à une peine d’arrêts ou d’emprisonnement de 3 mois au plus, ou qui doivent subir un solde de
+peine d’une durée inférieure à 3 mois, pour autant qu’elles ne puissent être placées dans un établissement pour des condamnés à de courtes peines;
+b) détenues en application du droit pénal administratif;
+c) détenues à titre extraditionnel;
+d) détenues sur ordre des autorités fédérales.
+3 Exceptionnellement, elle peut accueillir :
+a) des adolescents à la demande du Tribunal de la jeunesse;
+b) des condamnés autres que les personnes mentionnées à l’alinéa 2, lettre a.
+c) des détenus à la demande de l’autorité d’un autre canton et avec l’accord du directeur.
+4 Demeurent réservées les dispositions sur l’exécution des arrêts répressifs, sur l’exécution des peines d’arrêts et d’emprisonnement par journées séparées et sous forme de semidétention.
+Art. 2 Mandat et ordre d’écrou
+Nul ne peut être incarcéré, s’il ne fait l’objet d’un mandat ou d’un ordre d’écrou délivré par un magistrat ou un fonctionnaire cantonal ou fédéral compétent.
+Art. 3 Registre d’écrou
+1 Le directeur de l’établissement (ci-après : directeur) tient à jour un registre d’écrou.
+2 Avant de confier la garde de la personne arrêtée au greffe de l’établissement, l’exécuteur du mandat ou de l’ordre d’écrou fait inscrire sur le registre d’écrou le mandat ou l’ordre dont
+il est porteur et y appose sa signature. Le fonctionnaire de la prison qui reçoit la personne arrêtée signe également.
+3 L’original ou une copie du mandat ou de l’ordre d’écrou est remis au greffe de l’établissement.
+4 La validité du mandat ou de l’ordre d’écrou court, selon les cas, dès sa délivrance ou dès l’arrivée du détenu à la prison.
+Art. 4 Libération
+1 A l’expiration de la validité du mandat ou de l’ordre d’écrou, le directeur a l’obligation de libérer le détenu, à moins que ce dernier ne soit retenu pour une autre cause.
+2 En dehors des cas prévus à l’alinéa 1, la libération d’un détenu ne peut avoir lieu que sur l’ordre écrit et signé du magistrat ou du fonctionnaire compétent.
+Art. 5 Accès aux différents quartiers
+1 L’accès du quartier des femmes est interdit aux hommes et celui des hommes interdit aux femmes.
+2 Sont réservés les besoins de la sécurité et les nécessités du service.
+Art. 6 Personnes étrangères à l’établissement
+1 Sous réserve des visites officielles et des cas prévus par le présent règlement, l'accès de la prison est interdit aux personnes qui lui sont étrangères. Le directeur de l'office
+pénitentiaire ou le directeur de la prison peuvent autoriser une personne en mesure de justifier d'un intérêt légitime à visiter l'établissement.(3)
+2 Les visites ont lieu sous la conduite d’un fonctionnaire de la prison désigné par le directeur. Aucun contact avec les détenus n’est permis.
+Art. 7 Respect des règles en vigueur dans l’établissement
+1 Les personnes admises à pénétrer dans l’établissement, notamment les visiteurs et les avocats, justifient de leur identité.
+2 Elles se conforment au présent règlement, aux prescriptions en vigueur dans l’établissement, en particulier quant au comportement à l’égard des détenus, et aux ordres de la
+direction.
+Art. 8 Secret de fonction et secret professionnel
+1 Les aumôniers et leurs auxiliaires, les membres du service social, du service médical et le personnel de la bibliothèque respectent la règle énoncée à l’article 7, alinéa 2. (1)
+2 Ils sont tenus au secret.
+Art. 9 Horaires
+Les horaires, notamment les jours et heures des services religieux, des visites, des repas, des promenades et exercices physiques sont fixés par la direction.
+Art. 10 Publicité des règles applicables
+1 Un exemplaire du présent règlement est affiché dans chaque secteur de la prison. (1)
+2 Les ordres de service, horaires, normes et barèmes sont également portés à la connaissance des détenus et des personnes intéressées de façon appropriée.
+
+Titre II Régime normal de la détention
+Chapitre I Conditions d’incarcération
+Art. 11 Fouille
+Lors de son incarcération, le détenu est soumis à une fouille complète et prend une douche.
+Art. 12 Inventaire
+1 Les espèces, valeurs, papiers et autres objets qui ne peuvent être laissés au détenu sont déposés au greffe de l’établissement qui en assure la garde. L’inventaire dressé est signé
+par le détenu qui, à sa demande, en reçoit une copie. (1)
+2 L’établissement est responsable uniquement des objets et espèces déposés au greffe.
+Art. 13 Répartition des détenus
+1 Les détenus sont séparés en raison de leur sexe.
+2 Sont, dans la mesure du possible, placés dans des cellules distinctes :
+a) les prévenus;
+b) les condamnés;
+c) les adolescents.
+Art. 14 Classement
+1 La direction donne au personnel les ordres relatifs au classement des détenus. Demeurent réservées les instructions spéciales émanant de la direction de l'office pénitentiaire ou de
+
+l'autorité judiciaire.(3)
+2 En règle générale et indépendamment des dispositions de l’article 13, le classement s’effectue d’après l’âge des détenus, la gravité et la nature des actes qui leur sont imputés.
+Art. 15 Locaux de détention
+1 Chaque cellule est équipée de manière à permettre une vie décente et conforme aux exigences de la salubrité.
+2 Le détenu est responsable du bon entretien de la cellule et de l’équipement mis à sa disposition.
+3 En cas de dommage causé volontairement ou par négligence grave, le détenu doit rembourser les frais de réparation ou de remplacement. Une somme appropriée aux circonstances
+peut être prélevée à cette fin sur son dépôt. Est réservé le droit de déposer plainte pour dommage à la propriété.
+
+Chapitre II Hygiène et exercices physiques
+Art. 16 Hygiène personnelle
+Les détenus doivent être propres. Ils peuvent se doucher régulièrement.
+Art. 17 Coiffure
+Ils disposent des services d’un coiffeur.
+Art. 18 Promenade et exercices physiques
+1 En règle générale, les détenus bénéficient d’une heure de promenade par jour dans les cours réservées à cet usage.
+2 Dans les limites déterminées, ils peuvent se livrer à des exercices physiques.
+
+Chapitre III Nourriture
+Art. 19 Repas
+1 Les repas sont préparés par la cuisine de l’établissement.
+2 Il est interdit de faire venir des repas de l’extérieur, ainsi que de cuisiner en cellule.
+Art. 20 Alcool
+Les boissons et aliments alcoolisés sont interdits.
+Art. 21 Régime alimentaire
+Un médecin prescrit, s’il y a lieu, le régime alimentaire des détenus malades.
+
+Chapitre IV Assistance spirituelle
+Art. 22 Aumôniers
+Les aumôniers sont chargés de l’assistance spirituelle des détenus.
+Art. 23 Désignation
+1 Les aumôniers et leurs auxiliaires sont désignés par les autorités religieuses et agréés par le chef du département.
+2 La direction fournit aux aumôniers les renseignements dont ils ont besoin pour remplir leur ministère.
+Art. 24 Mission
+1 Les aumôniers effectuent des visites et organisent des offices religieux.
+2 Ils peuvent rendre visite aux familles des détenus, à condition de ne rien entreprendre qui puisse compromettre l’action de la justice ou le fonctionnement de la prison.
+Art. 25 Autorisations spéciales
+1 Les aumôniers doivent être au bénéfice d’une autorisation spéciale pour visiter les détenus qui dépendent d’une autorité fédérale.
+2 Avec l’accord de la direction, les aumôniers peuvent visiter tous les autres détenus.
+Art. 26 Entretiens et offices religieux
+1 Le détenu peut s’entretenir avec un aumônier, librement et sans témoin.
+2 Dans la mesure du possible, il est pourvu aux besoins spirituels des détenus appartenant à des confessions différentes.
+3 Sauf ordre contraire de l’autorité dont il dépend ou de la direction, le détenu a la faculté d’assister aux services religieux.
+4 Les détenus mis au secret ou en régime d’isolement ne peuvent assister ni aux services religieux, ni aux autres réunions. (1)
+
+Chapitre V Assistance sociale
+Art. 27(3) Service social et éducatif
+Le service social et éducatif de la prison est assuré par le service de probation et d'insertion.
+Art. 28(3) Aide et entretien
+1 Le détenu peut solliciter l'aide du service socio-éducatif.
+2 Il peut s'entretenir avec un membre du service socio-éducatif, librement et sans témoin.
+
+Chapitre VI Service médical
+Art. 29 Fonctionnement et responsabilité du service médical
+1 Le service médical est assuré par la division de médecine pénitentiaire. (3)
+2 Il prodigue des soins en permanence.
+Art. 30 Contrôle médical et hospitalisation
+1 Le détenu est soumis à un examen médical :
+a) à sa demande;
+b) lorsque son état de santé est susceptible de présenter un danger pour lui-même ou pour autrui.
+2 En cas d’urgence ou de nécessité, le détenu peut être transféré au quartier cellulaire de l’hôpital cantonal universitaire ou au quartier carcéral psychiatrique. (1)
+
+Chapitre VII Formation et loisirs
+Art. 31(3) Formation
+1 La formation des personnes détenues à la prison est assurée par le service de probation et d'insertion.
+2 Un enseignant est à la disposition des détenus et examine avec eux leurs demandes.
+Art. 32 Bibliothèque
+1 Les détenus bénéficient des services de la bibliothèque de l’établissement.
+2 La distribution des livres a lieu une fois par semaine. Les prêts sont nominatifs.
+3 Les détenus doivent prendre soin des livres qui leur sont confiés et les rendre dans l’état où ils les ont reçus. Ils n’y font aucune inscription.
+4 Tout livre détérioré est réparé ou remplacé aux frais du détenu fautif.
+Art. 33 Journaux
+Sauf ordre contraire de l’autorité dont ils dépendent, les détenus peuvent s’abonner aux journaux et périodiques de leur choix ou les commander par l’intermédiaire du service d’achat
+de la prison.
+Art. 34 Radio et autres moyens audiovisuels
+
+Les détenus peuvent disposer des moyens audiovisuels autorisés par la direction.
+Art. 35 Animation
+La direction est responsable de l’animation et des loisirs.
+
+Chapitre VIII Avocats
+Art. 36 Entretiens et visites
+1 Les avocats et les avocats-stagiaires inscrits au tableau officiel dressé par le procureur général sont autorisés à conférer librement et sans témoin avec les détenus pour lesquels ils
+sont constitués et qui ont déjà été interrogés par le juge d’instruction.
+2 Ils peuvent rendre visite à leurs clients du lundi au vendredi.
+
+Chapitre IX Contacts avec l’extérieur
+Art. 37 Visites
+1 Les détenus ont droit à un parloir une fois par semaine; le nombre des visiteurs est limité à 2.
+2 Les visites ont lieu en présence d’un fonctionnaire de la prison; leur durée est d’une heure au maximum. (3)
+3 Les visiteurs doivent être munis d’une autorisation délivrée par l’autorité dont ils dépendent, soit selon les cas, le juge d’instruction, le Parquet, le Tribunal de la jeunesse, le service de
+l’application des peines et mesures, l’autorité fédérale ou le directeur.
+4 Dans les cas urgents ou exceptionnels, la direction peut autoriser des visites en dehors des jours et heures fixés, ainsi que des visites supplémentaires.
+Art. 38 Parloirs
+Les visites ont lieu aux parloirs et sont interdites en tout autre endroit. Pendant leur durée, elles sont contrôlées par un fonctionnaire de la prison qui ne doit en aucun cas s’absenter.
+Les autorisations sont conservées aux archives.
+Art. 39 Visites interdites
+1 Les visites sont interdites pour tous les prévenus au secret.
+2 Est réservé l’article 56, alinéa 2.
+Art. 40 Correspondance
+1 Sous réserve de dispositions particulières de l’autorité compétente, la correspondance des détenus n’est, en règle générale, pas limitée.
+2 L’utilisation de papier à lettre personnel est autorisée. L’établissement fournit papier et enveloppes aux détenus qui en font la demande.
+3 Le courrier expédié et reçu par les détenus est contrôle par l'autorité dont ils dépendent. Il peut également être contrôlé par le directeur de la prison. Le courrier partant doit être remis
+ouvert. Demeure réservé le droit du détenu de correspondre librement avec son avocat de même que de s'adresser au directeur de la prison, au directeur de l'office pénitentiaire, au
+service médical, au magistrat dont il dépend, au conseil supérieur de la magistrature, au département ou à la commission des visiteurs officiels du Grand Conseil.(3)
+4 Les lettres contenant des appréciations ou des indications inconvenantes sur l’établissement et le personnel ne sont ni expédiées, ni délivrées.
+5 En principe, la correspondance entre personnes détenues à Champ-Dollon n’est pas autorisée.
+6 L’autorité compétente apprécie s’il y a lieu de transmettre la correspondance échangée entre détenus et personnes libérées ou détenues ailleurs.
+Art. 41 Marchandises
+1 Les détenus peuvent acheter ou recevoir sous contrôle les produits et objets autorisés par la direction.
+2 Les colis doivent être remis ou adressés à l’établissement avec l’indication de l’expéditeur, sous peine d’être refusés.
+
+Chapitre X Discipline et sanctions
+Art. 42(3) Devoir général
+Les détenus doivent observer les dispositions du présent règlement, les instructions du directeur de l'office pénitentiaire, les ordres du directeur et des fonctionnaires de la prison.
+Art. 43 Permission de fumer
+Les détenus ont la permission de fumer, sauf dans les lieux ou locaux désignés par la direction.
+Art. 44 Attitude des détenus
+En toute circonstance, les détenus doivent observer une attitude correcte à l’égard du personnel de la prison, des autres personnes incarcérées et des tiers.
+Art. 45 Actes prohibés
+Il est interdit aux détenus notamment :
+a) de faire du bruit;
+b) de communiquer sans droit avec d’autres détenus ou avec l’extérieur;
+c) de jeter par les fenêtres ou d’y suspendre un objet quelconque;
+d) de faire des inscriptions sur les murs, les meubles, les ustensiles ou de fixer des images ailleurs qu’à l’emplacement prévu à cet effet;
+e) de détenir d’autres objets que ceux qui leur sont remis;
+f) d’introduire ou de faire introduire dans l’établissement d’autres objets que ceux autorisés par le directeur;
+g) de sortir des locaux de travail des outils, des ustensiles, des matériaux ou des marchandises;
+h) d’une façon générale, de troubler l’ordre et la tranquillité de l’établissement.
+Art. 46 Fouilles et inspection
+En tout temps, la direction peut ordonner des fouilles corporelles et une inspection des locaux.
+Art. 47 Sanctions
+1 Si un détenu enfreint le présent règlement, une sanction proportionnée à sa faute, ainsi qu’à la nature et à la gravité de l’infraction, lui est infligée.
+2 Avant le prononcé de la sanction, le détenu doit être informé des faits qui lui sont reprochés et être entendu.
+3 Le directeur est compétent pour prononcer les sanctions suivantes :
+a) suppression de visite pour 15 jours au plus;
+b) suppression des promenades collectives;
+c) suppression d’achat pour 15 jours au plus;
+d) suppression de l’usage des moyens audiovisuels pour 15 jours au plus;
+e) privation de travail;
+f) placement en cellule forte pour 5 jours au plus.
+4 Les sanctions prévues à l’alinéa 3, lettres a à f, peuvent être cumulées. (4)
+5 Le directeur de l'office pénitentiaire peut ordonner, sur proposition du directeur de la prison, le placement en cellule forte pour 10 jours au plus. Le détenu placé en cellule forte peut
+en tout temps faire appel au service médical.(3)
+6 La direction tient un registre des placements en cellule forte.
+7 Demeure réservée l’application des lois pénales en cas de crime, délit ou contravention.
+
+Titre III Règles particulières
+Chapitre I Prévenus
+Art. 48 Isolement
+Tant que le prévenu n‘a pas été entendu par le juge d’instruction, et sauf ordre contraire de ce magistrat, il reste isolé en cellule.
+Art. 49 Régime normal
+Après avoir été entendu par le juge d’instruction et sauf ordre contraire de celui-ci, le prévenu est soumis au régime normal de la détention.
+Art. 50(1) Sécurité renforcée
+1 Le procureur général, le juge d'instruction, le directeur de l'office pénitentiaire et le directeur de la prison sont compétents pour interdire la détention en commun si elle présente des
+
+inconvénients ou des risques, notamment pour ce qui concerne la sauvegarde de la sécurité collective.(3)
+2 La décision de placement en régime de sécurité renforcée peut être ordonnée pour une durée de 6 mois au maximum; elle peut être renouvelée aux mêmes conditions.
+Art. 51 Travail et rémunération
+1 Sauf ordre contraire de l’autorité compétente, le prévenu peut, sur demande, être affecté à un travail dans les ateliers ou les services généraux de l’établissement ou en cellule, sous
+réserve des possibilités existantes.
+2 Le produit de son travail est acquis à l’Etat. Toutefois, la direction de la prison verse au prévenu un pécule. Ce pécule est inscrit sur le compte du prévenu. Le montant du pécule et
+son utilisation sont régis par les directives adoptées par la Conférence des autorités cantonales compétentes en matière pénitentiaire, applicables par analogie.(2)
+Art. 51A(5)
+De 18 heures à 7 heures, les violons du Palais de Justice sont une annexe de la prison de Champ-Dollon, sous le régime de la détention préventive.
+
+Chapitre II Condamnés
+Art. 52(1) Régime
+1 Les condamnés sont soumis au régime normal de la détention et bénéficient, sous réserve de la place disponible, d’une cellule individuelle.
+2 Le directeur de l'office pénitentiaire ou le directeur de la prison sont compétents pour ordonner le placement du condamné en régime de sécurité renforcée lorsque le régime normal
+de la détention présente des inconvénients ou des risques, notamment pour ce qui concerne la sauvegarde de la sécurité collective.(3)
+3 La décision de placement en régime de sécurité renforcée peut être ordonnée pour une durée de 6 mois au maximum; elle peut être renouvelée aux mêmes conditions.
+Art. 53 Travail et rémunération
+1 Dans la mesure des places disponibles, les condamnés sont astreints au travail.
+2 L’article 51, alinéa 2, est applicable par analogie.
+
+Chapitre III Adolescents
+Art. 54 Généralités
+1 Le présent règlement est applicable aux adolescents, sous réserve des dispositions spéciales prises à leur égard par le Tribunal de la jeunesse.
+2 Les visites sont autorisées par le Tribunal de la jeunesse.
+
+Chapitre IV Autres détenus
+Art. 55 Dispositions applicables aux autres catégories de détenus
+Les détenus d’autres catégories sont soumis au présent règlement, sous réserve des dispositions spéciales de l’autorité dont ils dépendent.
+
+Chapitre V Secret
+Art. 56 Effet
+1 Le détenu mis au secret ne peut communiquer avec aucune personne étrangère à l’administration de l’établissement, sauf autorisation expresse du juge d’instruction.
+2 Il peut toutefois conférer avec son avocat.
+
+Titre IV Droit de plainte et recours
+Art. 57 Appel d’urgence
+1 En cas d’urgence, le détenu peut, de jour ou de nuit, appeler les fonctionnaires préposés à la surveillance, en utilisant l’appel électrique placé dans chaque cellule.
+2 Tout abus est sanctionné.
+Art. 58 Requêtes
+1 Lorsqu’un détenu a une requête ou une remarque à formuler, il s’adresse au personnel.
+2 Si un différend subsiste, la direction en est saisie.
+Art. 59(3) Pétitions, plaintes et dénonciations
+En tout temps, le détenu peut adresser sous pli fermé une pétition, une plainte ou une dénonciation au directeur de l'office pénitentiaire, au directeur de la prison, au magistrat dont il
+dépend, au procureur général, au chef du département ou à la commission des visiteurs officiels du Grand Conseil.
+Art. 60(3) Recours
+Un recours peut être formé auprès du Tribunal administratif contre toute sanction prononcée par le directeur de l'office pénitentiaire ou le directeur de la prison.
+
+Titre V Grâce et libération conditionnelle
+Art. 61 Recours en grâce
+1 Si le condamné veut recourir en grâce, il en informe la direction ou le service de l’application des peines et mesures qui lui donne tous les renseignements utiles.
+2 Le directeur transmet sans retard le recours en grâce au président du Grand Conseil.
+Art. 62 Libération conditionnelle
+1 Si le condamné veut solliciter sa libération conditionnelle, il en informe le service de l’application des peines et mesures.
+2 Le département veille à ce que tout condamné qui remplit les conditions légales présente sa demande à la commission compétente. A cet effet, un fonctionnaire du département
+s’entretient avec chaque condamné et prépare le dossier nécessaire à l’examen du cas.
+3 Le directeur est tenu de signaler au chef du département tout cas qui n’aurait pas été examiné dans le délai prescrit par le code pénal suisse.
+
+Titre VI Dispositions finales et transitoires
+Art. 63(3) Instructions complémentaires
+Le directeur de l'office pénitentiaire et le directeur de la prison édictent, sur la base du présent règlement, les instructions complémentaires nécessaires. Les ordres de service du
+directeur de la prison sont transmis au directeur de l'office pénitentiaire.
+Art. 64 Clause abrogatoire
+Le règlement sur le régime intérieur de la prison de Champ-Dollon, du 28 novembre 1977, est abrogé.
+Art. 65 Entrée en vigueur
+Le présent règlement entre en vigueur le 15 octobre 1985.
+
+RSG
+
+Intitulé
+
+F 1 50.04
+
+R sur le régime intérieur de la prison et le statut des personnes incarcérées
+
+Date d'adoption
+
+Entrée en vigueur
+
+30.09.1985
+
+15.10.1985
+
+31.07.1996
+
+08.08.1996
+
+19.04.2000
+30.04.2002
+20.10.2004
+29.07.2005
+
+27.04.2000
+09.05.2002
+28.10.2004
+06.08.2005
+
+Modifications :
+1. n.t. : 8/1, 10/1, 12/1, 26/4, 28, 30/2, 50, 52;
+a. : 27/2
+2. n.t. : 51/2
+3. n.t. : 6/1, 14/1, 27-28, 29/1, 31, 37/2, 40/3, 42, 47/5, 50/1, 52/2, 59-60, 63
+4. n.t. : 47/4
+5. n. : 51A
