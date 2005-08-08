@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convention du 14 décembre 1973 sur la prévention et la répression des infractions contre les personnes jouissant d'une protection internationale, y compris les agents diplomatiques"
 lang: "fr"
-version: "2004-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20040305/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20040305-fr-pdf-a.pdf"
+version: "2005-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20050809/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20050809-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 29 novembre 19841
 Instrument d’adhésion déposé par la Suisse le 5 mars 1985
 Entrée en vigueur pour la Suisse le 4 avril 1985
 
-(Etat le 22 juin 2004)
+(Etat le 15 novembre 2005)
 
 Les Etats parties à la présente Convention,
 Ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2
@@ -45,13 +45,6 @@ de tout chef d’Etat, y compris chaque membre d’un organe collégial rempliss
 d’Etat; de tout chef de gouvernement ou de tout ministre des affaires étrangères, lorsqu’une telle personne se trouve dans un Etat étranger, ainsi que
 des membres de sa famille qui l’accompagnent;
 
-b)
-
-de tout représentant, fonctionnaire ou personnalité officielle d’un Etat et de
-tout fonctionnaire, personnalité officielle ou autre agent d’une organisation
-intergouvernementale, qui, à la date et au lieu où une infraction est commise
-contre sa personne, ses locaux officiels, son domicile privé ou ses moyens de
-
 RO 1985 439; FF 1984 I 689
 1
 RO 1985 438
@@ -61,11 +54,17 @@ RS 0.120
 1
 
 0.351.5
+b)
 
 Entraide judiciaire
 
+de tout représentant, fonctionnaire ou personnalité officielle d’un Etat et de
+tout fonctionnaire, personnalité officielle ou autre agent d’une organisation
+intergouvernementale, qui, à la date et au lieu où une infraction est commise
+contre sa personne, ses locaux officiels, son domicile privé ou ses moyens de
 transport, a droit conformément au droit international à une protection spéciale contre toute atteinte à sa personne, sa liberté ou sa dignité, ainsi que des
 membres de sa famille qui font partie de son ménage;
+
 2. L’expression «auteur présumé de l’infraction» s’entend de toute personne contre
 qui il y a des éléments de preuve suffisants pour établir de prime abord qu’elle a
 commis une ou plusieurs des infractions prévues à l’article 2 ou qu’elle y a participé.
@@ -101,6 +100,9 @@ ou la dignité d’une personne jouissant d’une protection internationale.
 Art. 3
 1. Tout Etat partie prend les mesures nécessaires pour établir sa compétence aux
 fins de connaître des infractions prévues à l’article 2 dans les cas ci-après:
+
+2
+
 a)
 
 lorsque l’infraction est commise sur le territoire dudit Etat ou à bord d’un
@@ -115,17 +117,14 @@ c)
 lorsque l’infraction est commise contre une personne jouissant d’une protection internationale au sens de l’article premier, qui jouit de ce statut en vertu
 même des fonctions qu’elle exerce au nom dudit Etat.
 
-2. Tout Etat partie prend également les mesures nécessaires pour établir sa compétence aux fins de connaître de ces infractions dans le cas où l’auteur présumé de
-l’infraction se trouve sur son territoire et où il ne l’extrade pas, conformément à
-l’article 8, vers l’un quelconque des Etats visés au paragraphe 1 du présent article.
-
-2
-
 Prévention et répression des infractions
 contre les personnes jouissant d’une protection internationale
 
 0.351.5
 
+2. Tout Etat partie prend également les mesures nécessaires pour établir sa compétence aux fins de connaître de ces infractions dans le cas où l’auteur présumé de
+l’infraction se trouve sur son territoire et où il ne l’extrade pas, conformément à
+l’article 8, vers l’un quelconque des Etats visés au paragraphe 1 du présent article.
 3. La présente Convention n’exclut pas une compétence pénale exercée en vertu de
 la législation interne.
 Art. 4
@@ -163,16 +162,15 @@ b)
 
 à l’Etat ou aux Etats dont l’auteur présumé de l’infraction a la nationalité ou,
 si celui-ci est apatride, à l’Etat sur le territoire duquel il réside en permanence;
-
-c)
-
-à l’Etat ou aux Etats dont la personne jouissant d’une protection internationale a la nationalité ou au nom duquel ou desquels elle exerçait ses fonctions;
-
 3
 
 0.351.5
 
 Entraide judiciaire
+
+c)
+
+à l’Etat ou aux Etats dont la personne jouissant d’une protection internationale a la nationalité ou au nom duquel ou desquels elle exerçait ses fonctions;
 
 d)
 
@@ -216,9 +214,7 @@ requis.
 4. Entre Etats parties, ces infractions sont considérées aux fins d’extradition comme
 ayant été commises tant au lieu de leur perpétration que sur le territoire des Etats
 tenus d’établir leur compétence en vertu du paragraphe 1 de l’article 3.
-Art. 9
-Toute personne contre laquelle une procédure est engagée en raison d’une des infractions prévues à l’article 2 jouit de la garantie d’un traitement équitable à tous les
-stades de la procédure.
+
 4
 
 Prévention et répression des infractions
@@ -226,6 +222,9 @@ contre les personnes jouissant d’une protection internationale
 
 0.351.5
 
+Art. 9
+Toute personne contre laquelle une procédure est engagée en raison d’une des infractions prévues à l’article 2 jouit de la garantie d’un traitement équitable à tous les
+stades de la procédure.
 Art. 10
 1. Les Etats parties s’accordent l’entraide judiciaire la plus large possible dans toute
 procédure pénale relative aux infractions prévues à l’article 2, y compris en ce qui
@@ -254,8 +253,6 @@ conformément au Statut de la Cour.
 dispositions envers un Etat partie qui aura formulé une telle réserve.
 3. Tout Etat partie qui aura formulé une réserve conformément aux dispositions du
 paragraphe 2 du présent article pourra à tout moment lever cette réserve par une notification adressée au Secrétaire général de l’Organisation des Nations Unies.
-Art. 14
-La présente Convention sera ouverte à la signature à tous les Etats, jusqu’au 31 décembre 1974, au Siège de l’Organisation des Nations Unies, à New York.
 
 5
 
@@ -263,6 +260,8 @@ La présente Convention sera ouverte à la signature à tous les Etats, jusqu’
 
 Entraide judiciaire
 
+Art. 14
+La présente Convention sera ouverte à la signature à tous les Etats, jusqu’au 31 décembre 1974, au Siège de l’Organisation des Nations Unies, à New York.
 Art. 15
 La présente Convention sera ratifiée. Les instruments de ratification seront déposés
 auprès du Secrétaire général de l’Organisation des Nations Unies.
@@ -283,6 +282,9 @@ Art. 18
 Art. 19
 Le Secrétaire général de l’Organisation des Nations Unies notifie à tous les Etats,
 entre autres:
+
+6
+
 a)
 
 les signatures apposées à la présente Convention et le dépôt des instruments
@@ -294,25 +296,22 @@ b)
 la date à laquelle la présente Convention entrera en vigueur, conformément à
 l’article 17.
 
-Art. 20
-L’original de la présente Convention, dont les textes anglais, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général de
-l’Organisation des Nations Unies, qui en fera tenir copie certifiée conforme à tous
-les Etats.
-
-6
-
 0.351.5
 
 Prévention et répression des infractions
 contre les personnes jouissant d’une protection internationale
 
-En foi de quoi les soussignés, dûment autorisés par leurs gouvernements respectifs,
+Art. 20
+L’original de la présente Convention, dont les textes anglais, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général de
+l’Organisation des Nations Unies, qui en fera tenir copie certifiée conforme à tous
+les Etats.
+En foi de quoi, les soussignés, dûment autorisés par leurs gouvernements respectifs,
 ont signé la présente Convention ouverte à la signature à New York le 14 décembre
 1973.
 
 (Suivent les signatures)
 
-Champ d’application de la convention le 5 mars 2004
+Champ d'application le 9 août 2005
 Etats parties
 
 Ratification
@@ -325,38 +324,31 @@ Afrique du Sud
 Albanie
 Algérie*
 Allemagne* **
+Andorre*
 Antigua-et-Barbuda
-Arabie Saoudite
+Arabie Saoudite*
 Argentine*
 Arménie
 Australie
 Autriche
 Azerbaïdjan
 Bahamas
+Bahreïn
+Bangladesh
 Barbade
 Bélarus*
+Belgique
 Belize
 Bénin
 Bhoutan
 Bolivie
-Bosnie et Herzégovine
-Botswana
-Brésil*
-Brunéi
-Bulgarie
-Burkina Faso
-Burundi*
-Cameroun
-Canada
-Cap-Vert
-Chili
-Chine*
 
 24 septembre
 23 septembre
 22 janvier
 7 novembre
 25 janvier
+23 septembre
 19 juillet
 1er mars
 18 mars
@@ -365,23 +357,15 @@ Chine*
 3 août
 2 avril
 22 juillet
+16 septembre
+20 mai
 26 octobre
 5 février
+19 mai
 14 novembre
 31 juillet
 16 janvier
 22 janvier
-1er septembre
-25 octobre
-7 juin
-13 novembre
-18 juillet
-1er octobre
-17 décembre
-8 juin
-4 août
-10 septembre
-21 janvier
 
 Entrée en vigueur
 
@@ -390,6 +374,7 @@ Entrée en vigueur
 2002 A
 2000 A
 1977
+2004 A
 1993 A
 2004 A
 1982 A
@@ -398,29 +383,22 @@ Entrée en vigueur
 1977 A
 2001 A
 1986 A
+2005 A
+2005 A
 1979 A
 1976
+2004 A
 2001 A
 2003 A
 1989 A
 2002 A
-1993 S
-2000 A
-1999 A
-1997 A
-1974
-2003 A
-1980 A
-1992 A
-1976
-2002 A
-1977 A
 
 24 octobre
 23 octobre
 21 février
 7 décembre
 24 février
+23 octobre
 18 août
 31 mars
 17 avril
@@ -429,29 +407,22 @@ Entrée en vigueur
 2 septembre
 2 mai
 21 août
+16 octobre
+19 juin
 25 novembre
 20 février
+18 juin
 14 décembre
 30 août
 15 février
 21 février
-6 mars
-24 novembre
-7 juillet
-13 décembre
-20 février
-31 octobre
-16 janvier
-8 juillet
-20 février
-10 octobre
-20 février
 
 2003
 2003
 2002
 2000
 1977
+2004
 1993
 2004
 1982
@@ -460,24 +431,15 @@ Entrée en vigueur
 1977
 2001
 1986
+2005
+2005
 1979
 1977
+2004
 2001
 2003
 1989
 2002
-1992
-2000
-1999
-1997
-1977
-2003
-1981
-1992
-1977
-2002
-1977
-
 7
 
 0.351.5
@@ -491,18 +453,35 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Bosnie et Herzégovine
+Botswana
+Brésil*
+Brunéi
+Bulgarie
+Burkina Faso
+Burundi*
+Cameroun
+Canada
+Cap-Vert
+Chili
+Chine*
 Hong Kong
+Macao
 Chypre
 Colombie*
 Comores
-Congo (Kinshasa)*
-Corée (Nord)*
+Congo (Kinshasa) *
+Corée (Nord) *
 Corée (Sud)
 Costa Rica
 Côte d'Ivoire
 Croatie
 Cuba*
 Danemark
+Djibouti
+Dominique
 Egypte
 El Salvador*
 Emirats arabes unis
@@ -519,118 +498,98 @@ Ghana*
 Grèce
 Grenade
 Guatemala
-Guinée équatoriale
-Haïti
-Honduras
-Hongrie*
-Inde*
-Iran
-Iraq*
-Islande
-Israël* **
-Italie**
-Jamaïque*
-Japon
-Jordanie
-Kazakhstan
-Kenya
-Kirghizistan
+Guinée
 
-6 juin
-24 décembre
-16 janvier
-25 septembre
-25 juillet
-1er décembre
-25 mai
-2 novembre
-13 mars
-12 octobre
-10 juin
-1er juillet
-25 juin
-8 août
-25 février
-12 mars
-8 août
-21 octobre
-26 octobre
-16 avril
-31 octobre
-26 août
-14 octobre
-18 février
-25 avril
-3 juillet
-13 décembre
-18 janvier
-7 février
-25 août
-29 janvier
-26 mars
-11 avril
-12 juillet
-28 février
-2 août
-31 juillet
-30 août
-21 septembre
+1er septembre 1993 S
+25 octobre
+2000 A
+7 juin
+1999 A
+13 novembre 1997 A
+18 août
+1974
+1er octobre 2003 A
+17 décembre 1980 A
 8 juin
-18 décembre
-21 février
-16 novembre
-2 octobre
-
-8
-
-Entrée en vigueur
-
-1997
-1975 A
-1996 A
-2003 A
-1977 A
-1982 A
-1983 A
-1977 A
-2002 A
-1992 S
-1998 A
-1975
-1986 A
-1980 A
-2003 A
-1975
-1985 A
-1991 A
+1992 A
+4 août
 1976
-2003 A
-1978
-2003 A
-1981 A
-2004 A
-1975 A
-1984 A
-2001 A
-1983
-2003 A
-1980 A
-2003 A
-1975
-1978 A
-1978 A
-1978 A
-1977
-1980 A
-1985
-1978 A
-1987 A
-1984 A
+10 septembre 2002 A
+21 janvier
+1977 A
+5 août
+1987
+6 juin
+1997
+13 décembre 1999
+24 décembre 1975 A
+16 janvier
 1996 A
-2001 A
-2003 A
-
+25 septembre 2003 A
+25 juillet
+1977 A
+1er décembre 1982 A
+25 mai
+1983 A
+2 novembre 1977 A
+13 mars
+2002 A
+12 octobre
+1992 S
+10 juin
+1998 A
 1er juillet
+1975
+1er juin
+2004 A
+24 septembre 2004 A
+25 juin
+1986 A
+8 août
+1980 A
+25 février
+2003 A
+12 mars
+1975
+8 août
+1985 A
+21 octobre
+1991 A
+26 octobre
+1976
+16 avril
+2003 A
+31 octobre
+1978
+26 août
+2003 A
+14 octobre
+1981 A
+18 février
+2004 A
+25 avril
+1975 A
+3 juillet
+1984 A
+13 décembre 2001 A
+18 janvier
+1983
+22 décembre 2004 A
+
+6 mars
+24 novembre
+7 juillet
+13 décembre
+20 février
+31 octobre
+16 janvier
+8 juillet
+20 février
+10 octobre
+20 février
+4 septembre
+1er juillet
+20 décembre
 20 février
 15 février
 25 octobre
@@ -642,6 +601,8 @@ Entrée en vigueur
 8 octobre
 10 juillet
 20 février
+1er juillet
+24 octobre
 25 juillet
 7 septembre
 27 mars
@@ -658,24 +619,24 @@ Entrée en vigueur
 2 août
 12 janvier
 17 février
-9 mars
-24 septembre
-28 février
-20 février
-11 mai
-11 août
-30 mars
-1er septembre
-30 août
-29 septembre
-21 octobre
-8 juillet
-17 janvier
-22 mars
-16 décembre
-1er novembre
+21 janvier
 
+8
+
+1992
+2000
+1999
 1997
+1977
+2003
+1981
+1992
+1977
+2002
+1977
+1987
+1997
+1999
 1977
 1996
 2003
@@ -687,6 +648,8 @@ Entrée en vigueur
 1991
 1998
 1977
+2004
+2004
 1986
 1980
 2003
@@ -703,22 +666,7 @@ Entrée en vigueur
 1984
 2002
 1983
-2003
-1980
-2003
-1977
-1978
-1978
-1978
-1977
-1980
-1985
-1978
-1987
-1985
-1996
-2001
-2003
+2005
 
 0.351.5
 
@@ -732,12 +680,31 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Guinée équatoriale
+Haïti
+Honduras
+Hongrie
+Iles Marshall
+Inde*
+Iran
+Iraq*
+Irlande
+Islande
+Israël* **
+Italie**
+Jamaïque*
+Japon
+Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
+Kiribati
 Koweït
 Laos*
 Lettonie
 Liban
-Libye
 Libéria
+Libye
 Liechtenstein*
 Lituanie*
 Macédoine
@@ -748,40 +715,40 @@ Maldives
 Mali
 Malte
 Maroc
-Marshall, Iles
 Maurice*
 Mauritanie
 Mexique
+Micronésie
 Moldova
 Monaco
 Mongolie*
 Mozambique*
-Népal
-Nicaragua
-Niger
-Norvège
-Nouvelle-Zélande*
-Oman
-Ouganda
-Ouzbékistan
-Pakistan*
-Palaos
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas*
-Pérou*
-Philippines
-Pologne*
-Portugal*
-Qatar
 
+7 février
+25 août
+29 janvier
+26 mars
+27 janvier
+11 avril
+12 juillet
+28 février
+30 juin
+2 août
+31 juillet
+30 août
+21 septembre
+8 juin
+18 décembre
+21 février
+16 novembre
+2 octobre
+15 septembre
 1er mars
 22 août
 14 avril
 3 juin
-25 septembre
 30 septembre
+25 septembre
 28 novembre
 23 octobre
 12 mars
@@ -792,42 +759,42 @@ Qatar
 12 avril
 11 novembre
 9 janvier
-27 janvier
 24 septembre
 9 février
 22 avril
+6 juillet
 8 septembre
 27 novembre
 8 août
 14 janvier
-9 mars
-10 mars
-17 juin
-28 avril
-12 novembre
-22 mars
-5 novembre
-19 janvier
-29 mars
-14 novembre
-17 juin
-30 septembre
-24 novembre
-6 décembre
-25 avril
-26 novembre
-14 décembre
-11 septembre
-3 mars
 
 Entrée en vigueur
 
+2003 A
+1980 A
+2003 A
+1975
+2003 A
+1978 A
+1978 A
+1978 A
+2005 A
+1977
+1980 A
+1985
+1978 A
+1987 A
+1984 A
+1996 A
+2001 A
+2003 A
+2005 A
 1989 A
 2002 A
 1992 A
 1997 A
-2000 A
 1975 A
+2000 A
 1994 A
 2002 A
 1998 S
@@ -839,17 +806,191 @@ Entrée en vigueur
 2001 A
 2002 A
 2003 A
-2003 A
 1998 A
 1980 A
+2004 A
 1997 A
 2002 A
 1975
 2003 A
+
+9 mars
+2003
+24 septembre 1980
+28 février
+2003
+20 février
+1977
+26 février
+2003
+11 mai
+1978
+11 août
+1978
+30 mars
+1978
+30 juillet
+2005
+1er septembre 1977
+30 août
+1980
+29 septembre 1985
+21 octobre
+1978
+8 juillet
+1987
+17 janvier
+1985
+22 mars
+1996
+16 décembre 2001
+1er novembre 2003
+15 octobre
+2005
+31 mars
+1989
+21 septembre 2002
+14 mai
+1992
+3 juillet
+1997
+20 février
+1977
+25 octobre
+2000
+28 décembre 1994
+22 novembre 2002
+17 novembre 1991
+24 octobre
+2003
+24 octobre
+2003
+13 avril
+1977
+20 septembre 1990
+12 mai
+2002
+11 décembre 2001
+8 février
+2002
+24 octobre
+2003
+11 mars
+1998
+22 mai
+1980
+5 août
+2004
+8 octobre
+1997
+27 décembre 2002
+20 février
+1977
+13 février
+2003
+9
+
+0.351.5
+
+Entraide judiciaire
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Myanmar*
+Nauru
+Népal
+Nicaragua
+Niger
+Norvège
+Nouvelle-Zélande*
+Iles Cook
+Nioué
+Oman
+Ouganda
+Ouzbékistan
+Pakistan*
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas* **
+Antilles néerlandaises
+Aruba
+Pérou*
+Philippines
+Pologne
+Portugal*
+Qatar
+République dominicaine
+République tchèque
+Roumanie*
+Royaume-Uni**
+Akrotiri et Dhekelia
+Anguilla
+Bermudes
+Gibraltar
+Guernesey
+Ile de Man
+Iles Cayman
+Iles Falkland et dépendances
+(Géorgie du Sud et îles
+Sandwich du Sud)
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+Iles Turques et Caïques
+Iles Vierges britanniques
+Jersey
+
+4 juin
+2 août
+9 mars
+10 mars
+17 juin
+28 avril
+12 novembre
+12 novembre
+12 novembre
+22 mars
+5 novembre
+19 janvier
+29 mars
+14 novembre
+17 juin
+30 septembre
+24 novembre
+6 décembre
+6 décembre
+6 décembre
+25 avril
+26 novembre
+14 décembre
+11 septembre
+3 mars
+8 juillet
+22 février
+15 août
+2 mai
+2 mai
+16 novembre
+2 mai
+2 mai
+2 mai
+2 mai
+2 mai
+
+2004 A
+2005 A
 1990 A
 1975
 1985 A
 1980
+1985 A
+1985 A
 1985 A
 1988 A
 2003 A
@@ -860,167 +1001,150 @@ Entrée en vigueur
 2003 A
 1975
 1988 A
+1988 A
+1988 A
 1978 A
 1976 A
 1982
 1995 A
 1997 A
-
-31 mars
-21 septembre
-14 mai
-3 juillet
-25 octobre
-20 février
-28 décembre
-22 novembre
-17 novembre
-24 octobre
-24 octobre
-13 avril
-20 septembre
-12 mai
-11 décembre
-8 février
-26 février
-24 octobre
-11 mars
-22 mai
-8 octobre
-27 décembre
-20 février
-13 février
-8 avril
-20 février
-17 juillet
-28 mai
-12 décembre
-21 avril
-5 décembre
-18 février
-20 février
-14 décembre
-17 juillet
-30 octobre
-20 février
-5 janvier
-25 mai
-20 février
-13 janvier
-11 octobre
-2 avril
-
-1989
-2002
-1992
-1997
-2000
-1977
-1994
-2002
-1991
-2003
-2003
-1977
-1990
-2002
-2001
-2002
-2003
-2003
-1998
-1980
-1997
-2002
-1977
-2003
-1990
-1977
-1985
-1980
-1985
-1988
-2003
-1998
-1977
-2001
-1980
-2003
-1977
-1989
+1977 A
+1993 S
 1978
+1979
+1979
+1989
+1979
+1979
+1979
+1979
+1979
+
+4 juillet
+2004
+1er septembre 2005
+8 avril
+1990
+20 février
 1977
+17 juillet
+1985
+28 mai
+1980
+12 décembre 1985
+12 décembre 1985
+12 décembre 1985
+21 avril
+1988
+5 décembre 2003
+18 février
+1998
+20 février
+1977
+14 décembre 2001
+17 juillet
+1980
+30 octobre
+2003
+20 février
+1977
+5 janvier
+1989
+5 janvier
+1989
+5 janvier
+1989
+25 mai
+1978
+20 février
+1977
+13 janvier
 1983
+11 octobre
 1995
+2 avril
 1997
-9
+7 août
+1977
+1er janvier
+1993
+14 septembre 1978
+1er juin
+1979
+1er juin
+1979
+26 mars
+1987
+1er juin
+1979
+1er juin
+1979
+1er juin
+1979
+1er juin
+1979
+1er juin
+1979
+
+2 mai
+
+1979
+
+1er juin
+
+1979
+
+2 mai
+2 mai
+2 mai
+2 mai
+
+1979
+1979
+1979
+1979
+
+1er juin
+1er juin
+1er juin
+1er juin
+
+1979
+1979
+1979
+1979
+
+10
+
+Entrée en vigueur
 
 0.351.5
 
-Etats parties
+Prévention et répression des infractions
+contre les personnes jouissant d’une protection internationale
 
-Entraide judiciaire
+Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-République dominicaine
-8 juillet
-République tchèque*
-22 février
-Roumanie*
-15 août
-Royaume-Uni**
-Akrotiri et Dhekelia
-2 mai
-Anguilla
-16 novembre
-Bermudes
-2 mai
-Gibraltar
-2 mai
-Guernesey
-2 mai
-Honduras britannique
-2 mai
-Ile de Man
-2 mai
-Iles Cayman
-2 mai
-Iles Falkland et dépendances
-(Géorgie du Sud et îles
-Sandwich du Sud)
-2 mai
-Iles Gilbert et Ellice (Tuvalu) 2 mai
-Iles Pitcairn (Ducie, Oeno,
-2 mai
-Henderson et Pitcairn)
-Iles Turques et Caïques
-2 mai
-Iles Vierges britanniques
-2 mai
-Jersey
-2 mai
 Montserrat
 2 mai
-Sainte-Hélène et dépendances (Ascension et Tristan
-da Cunha)
+Sainte-Hélène et dépendances
+(Ascension et Tristan da
+Cunha)
 2 mai
-Territoire antarctique
-2 mai
-britannique
-Territoire britannique de
-l'Océan Indien
+Territoire antarctique britannique 2 mai
+Territoire britannique de l'Océan
+Indien
 2 mai
 Russie*
 15 janvier
 Rwanda
 29 novembre
-Saint-Vincent-et-les
-12 septembre
-Grenadines*
+Saint-Vincent-et-les Grenadines* 12 septembre
 Serbie-et-Monténégro
 12 mars
 Seychelles
@@ -1043,47 +1167,40 @@ Swaziland
 4 avril
 Syrie*
 25 avril
-10
+Tadjikistan
+19 octobre
+Togo
+30 décembre
+Tonga
+9 décembre
+Trinité-et-Tobago*
+15 juin
+Tunisie*
+21 janvier
+Turkménistan
+25 juin
+Turquie
+11 juin
+Ukraine*
+20 janvier
+Uruguay
+13 juin
+Venezuela*
+19 avril
+Vietnam*
+2 mai
+Yémen*
+9 février
+*
+**
+*
 
 Entrée en vigueur
 
-1977 A
-1993 S
-1978
-
-7 août
-1er janvier
-14 septembre
-
-1977
-1993
-1978
-
-1979
-1989
-1979
-1979
-1979
-1979
-1979
 1979
 
 1er juin
-26 mars
-1er juin
-1er juin
-1er juin
-1er juin
-1er juin
-1er juin
 
-1979
-1987
-1979
-1979
-1979
-1979
-1979
 1979
 
 1979
@@ -1093,50 +1210,11 @@ Entrée en vigueur
 1er juin
 
 1979
-1979
-
-1979
-1979
-1979
-1979
-1979
-
-1er juin
-1er juin
-1er juin
-1er juin
-1er juin
-
-1979
-1979
-1979
-1979
-1979
-
-1979
-
-1er juin
-
-1979
-
-1979
-
-1er juin
-
 1979
 
 1979
 1976
 1977
-
-1er juin
-20 février
-29 décembre
-
-1979
-1977
-1977
-
 2000 A
 2001 S
 1980 A
@@ -1149,7 +1227,22 @@ Entrée en vigueur
 1985 A
 2003 A
 1988 A
+2001 A
+1980 A
+2002 A
+1979 A
+1977
+1999 A
+1981 A
+1976
+1978 A
+2005 A
+2002 A
+1987 A
 
+1er juin
+20 février
+29 décembre
 12 octobre
 27 avril
 28 juin
@@ -1162,7 +1255,22 @@ Entrée en vigueur
 4 avril
 4 mai
 25 mai
+18 novembre
+29 janvier
+8 janvier
+15 juillet
+20 février
+25 juillet
+11 juillet
+20 février
+13 juillet
+19 mai
+1er juin
+11 mars
 
+1979
+1977
+1977
 2000
 1992
 1980
@@ -1175,73 +1283,6 @@ Entrée en vigueur
 1985
 2003
 1988
-
-0.351.5
-
-Prévention et répression des infractions
-contre les personnes jouissant d’une protection internationale
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Tadjikistan
-Togo
-Tonga
-Trinité-et-Tobago*
-Tunisie*
-Turkménistan
-Turquie
-Ukraine*
-Uruguay
-Vietnam*
-Yémen (Aden)*
-
-19 octobre
-30 décembre
-9 décembre
-15 juin
-21 janvier
-25 juin
-11 juin
-20 janvier
-13 juin
-2 mai
-9 février
-
-*
-**
-*
-
-Entrée en vigueur
-
-2001 A
-1980 A
-2002 A
-1979 A
-1977
-1999 A
-1981 A
-1976
-1978 A
-2002 A
-1987 A
-
-18 novembre
-29 janvier
-8 janvier
-15 juillet
-20 février
-25 juillet
-11 juillet
-20 février
-13 juillet
-1er juin
-11 mars
-
 2001
 1981
 2003
@@ -1251,14 +1292,23 @@ Entrée en vigueur
 1981
 1977
 1978
+2005
 2002
 1987
 
-Réserves et déclarations, voir ci-après.
-Objections, voir ci-après.
-Les réserves, déclarations et objections, à l'exception de la déclaration de la Suisse, ne
-sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à
-l’adresse du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections, à l’exception de la déclaration de la Suisse,
+ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés
+à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+
+11
+
+0.351.5
+
+Entraide judiciaire
 
 Déclaration
 Suisse3
@@ -1268,12 +1318,6 @@ les conditions prévues par sa législation interne.
 
 3
 
-Art. 1 al. 1 de l’AF du 29 nov. 1984 (RO 1985 438)
-
-11
-
-0.351.5
-
 12
 
-Entraide judiciaire
+Art. 1 al. 1 de l’AF du 29 nov. 1984 (RO 1985 438)
