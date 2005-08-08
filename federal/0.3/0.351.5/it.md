@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convenzione del 14 dicembre 1973 sulla prevenzione e la repressione dei reati contro le persone che godono di una protezione internazionale, ivi compresi gli agenti diplomatici"
 lang: "it"
-version: "2004-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20040305/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20040305-it-pdf-a.pdf"
+version: "2005-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20050809/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20050809-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 29 novembre 19842
 Istrumento d’adesione depositato dalla Svizzera il 5 marzo 1985
 Entrata in vigore per la Svizzera il 4 aprile 1985
 
-(Stato 22 giugno 2004)
+(Stato 15 novembre 2005)
 
 Gli Stati contraenti la presente Convenzione,
 Avendo presenti gli scopi e i principi della Carta delle Nazioni Unite3 concernenti il
@@ -63,10 +63,10 @@ RS 0.120
 
 Assistenza giudiziaria
 
-zione intergovernativa che, al momento e nel luogo in cui un reato viene commesso contro la sua persona, i suoi locali ufficiali, il suo domicilio privato o i suoi mezzi di trasporto, Può pretendere conformemente al diritto internazionale una protezione speciale contro ogni
-pregiudizio alla sua persona, alla sua libertà o alla sua dignità, come
-pure i membri della sua famiglia che fanno parte della sua comunità
-domestica;
+zione intergovernativa che, al momento e nel luogo in cui un reato
+viene commesso contro la sua persona, i suoi locali ufficiali, il suo
+domicilio privato o i suoi mezzi di trasporto, Può pretendere conformemente al diritto internazionale una protezione speciale contro ogni pregiudizio alla sua persona, alla sua libertà o alla sua dignità, come pure i
+membri della sua famiglia che fanno parte della sua comunità domestica;
 2.
 
 l’espressione «presunto autore del reato» comprende ogni persona contro la
@@ -323,7 +323,7 @@ firmato la presente Convenzione, aperta alla firma a Nuova York il 14 dicembre
 
 Assistenza giudiziaria
 
-Campo d'applicazione della convenzione il 5 marzo 2004
+Campo d’applicazione il 9 agosto 2005
 Stati partecipanti
 
 Ratifica
@@ -334,16 +334,20 @@ successione (S)
 Afghanistan
 Albania
 Algeria*
+Andorra*
 Antigua e Barbuda
-Arabia Saudita
+Arabia Saudita*
 Argentina*
 Armenia
 Australia
 Austria
 Azerbaigian
+Bahrein
 Bahamas
+Bangladesh
 Barbados
 Belarus*
+Belgio
 Belize
 Benin
 Bhutan
@@ -361,19 +365,18 @@ Capo Verde
 Cile
 Cina*
 Hong Kong
+Macao
 Cipro
 Colombia*
 Comore
-Congo (Kinshasa)*
-Corea (Nord)*
+Congo (Kinshasa) *
+Corea (Nord) *
 Corea (Sud)
-Costa Rica
-Croazia
-Cuba*
 
 24 settembre
 22 gennaio
 7 novembre
+23 settembre
 19 luglio
 1° marzo
 18 marzo
@@ -381,9 +384,12 @@ Cuba*
 20 giugno
 3 agosto
 2 aprile
+16 settembre
 22 luglio
+20 maggio
 26 ottobre
 5 febbraio
+19 maggio
 14 novembre
 31 luglio
 16 gennaio
@@ -399,10 +405,24 @@ Cuba*
 4 agosto
 10 settembre
 21 gennaio
+5 agosto
+6 giugno
+13 dicembre
+24 dicembre
+16 gennaio
+25 settembre
+25 luglio
+1° dicembre
+25 maggio
+
+8
+
+Entrata in vigore
 
 2003 A
 2002 A
 2000 A
+2004 A
 1993 A
 2004 A
 1982 A
@@ -410,9 +430,12 @@ Cuba*
 1977
 1977 A
 2001 A
+2005 A
 1986 A
+2005 A
 1979 A
 1976
+2004 A
 2001 A
 2003 A
 1989 A
@@ -428,10 +451,20 @@ Cuba*
 1976
 2002 A
 1977 A
+1987 A
+1997
+1999
+1975 A
+1996 A
+2003 A
+1977 A
+1982 A
+1983 A
 
 24 ottobre
 21 febbraio
 7 dicembre
+23 ottobre
 18 agosto
 31 marzo
 17 aprile
@@ -439,9 +472,12 @@ Cuba*
 20 luglio
 2 settembre
 2 maggio
+16 ottobre
 21 agosto
+19 giugno
 25 novembre
 20 febbraio
+18 giugno
 14 dicembre
 30 agosto
 15 febbraio
@@ -457,10 +493,20 @@ Cuba*
 20 febbraio
 10 ottobre
 20 febbraio
+4 settembre
+1° luglio
+20 dicembre
+20 febbraio
+15 febbraio
+25 ottobre
+24 agosto
+31 dicembre
+24 giugno
 
 2003
 2002
 2000
+2004
 1993
 2004
 1982
@@ -468,9 +514,12 @@ Cuba*
 1977
 1977
 2001
+2005
 1986
+2005
 1979
 1977
+2004
 2001
 2003
 1989
@@ -486,54 +535,15 @@ Cuba*
 1977
 2002
 1977
-
-6 giugno
-24 dicembre
-16 gennaio
-25 settembre
-25 luglio
-1° dicembre
-25 maggio
-2 novembre
-12 ottobre
-10 giugno
-
+1987
 1997
-1975 A
-1996 A
-2003 A
-1977 A
-1982 A
-1983 A
-1977 A
-1992 S
-1998 A
-
-1° luglio
-20 febbraio
-15 febbraio
-25 ottobre
-24 agosto
-31 dicembre
-24 giugno
-2 dicembre
-8 ottobre
-10 luglio
-
-1997
+1999
 1977
 1996
 2003
 1977
 1982
 1983
-1977
-1991
-1998
-
-8
-
-Entrata in vigore
 
 0.351.5
 
@@ -547,8 +557,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Côte d'Ivoire
+Costa Rica
+Côte d’Ivoire
+Croazia
+Cuba*
 Danimarca
+Dominica
 Ecuador
 Egitto
 El Salvador*
@@ -564,33 +578,35 @@ Germania* **
 Ghana*
 Giamaica*
 Giappone
+Gibuti
 Giordania
 Grecia
 Grenada
 Guatemala
+Guinea
 Guinea equatoriale
 Haiti
 Honduras
 India*
 Iran
 Iraq*
+Irlanda
 Islanda
 Isole Marshall
 Israele* **
-Italia* **
+Italia**
 Kazakstan
 Kenya
 Kirghizistan
+Kiribati
 Kuwait
-Laos*
-Lettonia
-Libano
-Liberia
-Libia
-Liechtenstein*
 
+2 novembre
 13 marzo
+12 ottobre
+10 giugno
 1° luglio
+24 settembre
 12 marzo
 25 giugno
 8 agosto
@@ -606,16 +622,19 @@ Liechtenstein*
 25 aprile
 21 settembre
 8 giugno
+1° giugno
 18 dicembre
 3 luglio
 13 dicembre
 18 gennaio
+22 dicembre
 7 febbraio
 25 agosto
 29 gennaio
 11 aprile
 12 luglio
 28 febbraio
+30 giugno
 2 agosto
 27 gennaio
 31 luglio
@@ -623,18 +642,17 @@ Liechtenstein*
 21 febbraio
 16 novembre
 2 ottobre
+15 settembre
 1° marzo
-22 agosto
-14 aprile
-3 giugno
-30 settembre
-25 settembre
-28 novembre
 
 Entrata in vigore
 
+1977 A
 2002 A
+1992 S
+1998 A
 1975
+2004 A
 1975
 1986 A
 1980 A
@@ -650,16 +668,19 @@ Entrata in vigore
 1975 A
 1978 A
 1987 A
+2004 A
 1984 A
 1984 A
 2001 A
 1983
+2004 A
 2003 A
 1980 A
 2003 A
 1978 A
 1978 A
 1978 A
+2005 A
 1977
 2003 A
 1980 A
@@ -667,16 +688,15 @@ Entrata in vigore
 1996 A
 2001 A
 2003 A
+2005 A
 1989 A
-2002 A
-1992 A
-1997 A
-1975 A
-2000 A
-1994 A
 
+2 dicembre
 12 aprile
+8 ottobre
+10 luglio
 20 febbraio
+24 ottobre
 20 febbraio
 25 luglio
 7 settembre
@@ -692,16 +712,19 @@ Entrata in vigore
 20 febbraio
 21 ottobre
 8 luglio
+1° luglio
 17 gennaio
 2 agosto
 12 gennaio
 17 febbraio
+21 gennaio
 9 marzo
 24 settembre
 28 febbraio
 11 maggio
 11 agosto
 30 marzo
+30 luglio
 1° settembre
 26 febbraio
 30 agosto
@@ -709,16 +732,15 @@ Entrata in vigore
 22 marzo
 16 dicembre
 1° novembre
+15 ottobre
 31 marzo
-21 settembre
-14 maggio
-3 luglio
-20 febbraio
-25 ottobre
-28 dicembre
 
-2002
 1977
+2002
+1991
+1998
+1977
+2004
 1977
 1986
 1980
@@ -734,16 +756,19 @@ Entrata in vigore
 1977
 1978
 1987
+2004
 1985
 1984
 2002
 1983
+2005
 2003
 1980
 2003
 1978
 1978
 1978
+2005
 1977
 2003
 1980
@@ -751,14 +776,8 @@ Entrata in vigore
 1996
 2001
 2003
+2005
 1989
-2002
-1992
-1997
-1977
-2000
-1994
-
 9
 
 0.351.5
@@ -772,6 +791,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Laos*
+Lettonia
+Libano
+Liberia
+Libia
+Liechtenstein*
 Lituania*
 Macedonia
 Madagascar
@@ -784,36 +809,39 @@ Marocco
 Mauritania
 Maurizio*
 Messico
+Micronesia
 Moldova
 Monaco
 Mongolia*
 Mozambico*
+Myanmar*
+Nauru
 Nepal
 Nicaragua
 Niger
 Norvegia
 Nuova Zelanda*
+Cook, Isole
+Niue
 Oman
-Paesi Bassi*
+Paesi Bassi* **
+Antille Olandesi
+Aruba
 Pakistan*
 Palau
 Panama
 Papua Nuova Guinea
 Paraguay
 Perù*
-Polonia*
+Polonia
 Portogallo*
-Qatar
-Regno Unito**
-Akrotiri e Dhekelia
-Anguilla
-Bermuda
-Gibilterra
-Guernesey
-Honduras britannico
-Isola di Man
-Isole Caimane
 
+22 agosto
+14 aprile
+3 giugno
+30 settembre
+25 settembre
+28 novembre
 23 ottobre
 12 marzo
 24 settembre
@@ -826,16 +854,23 @@ Isole Caimane
 9 febbraio
 24 settembre
 22 aprile
+6 luglio
 8 settembre
 27 novembre
 8 agosto
 14 gennaio
+4 giugno
+2 agosto
 9 marzo
 10 marzo
 17 giugno
 28 aprile
 12 novembre
+12 novembre
+12 novembre
 22 marzo
+6 dicembre
+6 dicembre
 6 dicembre
 29 marzo
 14 novembre
@@ -845,8 +880,17 @@ Isole Caimane
 25 aprile
 14 dicembre
 11 settembre
-3 marzo
 
+10
+
+Entrata in vigore
+
+2002 A
+1992 A
+1997 A
+1975 A
+2000 A
+1994 A
 2002 A
 1998 S
 2003 A
@@ -859,15 +903,22 @@ Isole Caimane
 1998 A
 2003 A
 1980 A
+2004 A
 1997 A
 2002 A
 1975
 2003 A
+2004 A
+2005 A
 1990 A
 1975
 1985 A
 1980
 1985 A
+1985 A
+1985 A
+1988 A
+1988 A
 1988 A
 1988 A
 1976 A
@@ -878,8 +929,13 @@ Isole Caimane
 1978 A
 1982
 1995 A
-1997 A
 
+21 settembre
+14 maggio
+3 luglio
+20 febbraio
+25 ottobre
+28 dicembre
 22 novembre
 17 novembre
 24 ottobre
@@ -892,16 +948,23 @@ Isole Caimane
 11 marzo
 24 ottobre
 22 maggio
+5 agosto
 8 ottobre
 27 dicembre
 20 febbraio
 13 febbraio
+4 luglio
+1° settembre
 8 aprile
 20 febbraio
 17 luglio
 28 maggio
 12 dicembre
+12 dicembre
+12 dicembre
 21 aprile
+5 gennaio
+5 gennaio
 5 gennaio
 20 febbraio
 14 dicembre
@@ -911,8 +974,13 @@ Isole Caimane
 25 maggio
 13 gennaio
 11 ottobre
-2 aprile
 
+2002
+1992
+1997
+1977
+2000
+1994
 2002
 1991
 2003
@@ -925,16 +993,23 @@ Isole Caimane
 1998
 2003
 1980
+2004
 1997
 2002
 1977
 2003
+2004
+2005
 1990
 1977
 1985
 1980
 1985
+1985
+1985
 1988
+1989
+1989
 1989
 1977
 2001
@@ -944,47 +1019,6 @@ Isole Caimane
 1978
 1983
 1995
-1997
-
-2 maggio
-16 novembre
-2 maggio
-2 maggio
-2 maggio
-2 maggio
-2 maggio
-2 maggio
-
-1979
-1989
-1979
-1979
-1979
-1979
-1979
-1979
-
-1° giugno
-26 marzo
-1° giugno
-1° giugno
-1° giugno
-1° giugno
-1° giugno
-1° giugno
-
-1979
-1987
-1979
-1979
-1979
-1979
-1979
-1979
-
-10
-
-Entrata in vigore
 
 0.351.5
 
@@ -998,11 +1032,26 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Qatar
+3 marzo
+Regno Unito**
+Akrotiri e Dhekelia
+2 maggio
+Anguilla
+16 novembre
+Bermuda
+2 maggio
+Gibilterra
+2 maggio
+Guernesey
+2 maggio
+Isola di Man
+2 maggio
+Isole Caimane
+2 maggio
 Isole Falkland e dipendenze
 (Georgia del Sud e Isole
 Sandwich del Sud)
-2 maggio
-Isole Gilbert e Ellice (Tuvalu)
 2 maggio
 Isole Turche e Caicos
 2 maggio
@@ -1012,14 +1061,20 @@ Jersey
 2 maggio
 Montserrat
 2 maggio
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+Sant’Elena e dipendenze
+(Ascension e Tristan da
+Cunha)
 2 maggio
 Terra antartica britannica
 2 maggio
-Territorio britannico dell'O2 maggio
-ceano Indiano
-gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) 2 maggio
-Repubblica Ceca*
+Territorio britannico
+dell’Oceano Indiano
+2 maggio
+gruppo Pitcairn (Ducie,
+Oeno, Henderson e
+Pitcairn)
+2 maggio
+Repubblica Ceca
 22 febbraio
 Repubblica Dominicana
 8 luglio
@@ -1055,25 +1110,37 @@ Sudan
 10 ottobre
 Svezia
 1° luglio
-Svizzera*
-5 marzo
-Swaziland
-4 aprile
-Tagikistan
-19 ottobre
-Togo
-30 dicembre
-Tonga
-9 dicembre
-Trinidad e Tobago*
-15 giugno
 
 Entrata in vigore
 
+1997 A
+
+2 aprile
+
+1997
+
+1979
+1989
+1979
+1979
+1979
+1979
 1979
 
 1° giugno
+26 marzo
+1° giugno
+1° giugno
+1° giugno
+1° giugno
+1° giugno
 
+1979
+1987
+1979
+1979
+1979
+1979
 1979
 
 1979
@@ -1128,12 +1195,6 @@ Entrata in vigore
 2003 A
 1994 A
 1975
-1985 A
-2003 A
-2001 A
-1980 A
-2002 A
-1979 A
 
 1° giugno
 1° gennaio
@@ -1154,12 +1215,6 @@ Entrata in vigore
 23 ottobre
 9 novembre
 20 febbraio
-4 aprile
-4 maggio
-18 novembre
-29 gennaio
-8 gennaio
-15 luglio
 
 1979
 1993
@@ -1180,13 +1235,6 @@ Entrata in vigore
 2003
 1994
 1977
-1985
-2003
-2001
-1981
-2003
-1979
-
 11
 
 0.351.5
@@ -1200,17 +1248,30 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svizzera*
+Swaziland
+Tagikistan
+Togo
+Tonga
+Trinidad e Tobago*
 Tunisia*
 Turchia
 Turkmenistan
 Ucraina*
 Uganda
-Ungheria*
+Ungheria
 Uruguay
 Uzbekistan
+Venezuela*
 Vietnam*
-Yemen (Aden)*
+Yemen*
 
+5 marzo
+4 aprile
+19 ottobre
+30 dicembre
+9 dicembre
+15 giugno
 21 gennaio
 11 giugno
 25 giugno
@@ -1219,6 +1280,7 @@ Yemen (Aden)*
 26 marzo
 13 giugno
 19 gennaio
+19 aprile
 2 maggio
 9 febbraio
 
@@ -1227,6 +1289,12 @@ Yemen (Aden)*
 
 Entrata in vigore
 
+1985 A
+2003 A
+2001 A
+1980 A
+2002 A
+1979 A
 1977
 1981 A
 1999 A
@@ -1235,9 +1303,16 @@ Entrata in vigore
 1975
 1978 A
 1998 A
+2005 A
 2002 A
 1987 A
 
+4 aprile
+4 maggio
+18 novembre
+29 gennaio
+8 gennaio
+15 luglio
 20 febbraio
 11 luglio
 25 luglio
@@ -1246,9 +1321,16 @@ Entrata in vigore
 20 febbraio
 13 luglio
 18 febbraio
+19 maggio
 1° giugno
 11 marzo
 
+1985
+2003
+2001
+1981
+2003
+1979
 1977
 1981
 1999
@@ -1257,15 +1339,17 @@ Entrata in vigore
 1977
 1978
 1998
+2005
 2002
 1987
 
 Riserve e dichiarazioni, vedi qui appresso.
 Obiezioni, vedi qui appresso.
-Riserve, dichiarazioni ed obiezioni, ad eccezione della dichiarazione della Svizzera, non
-sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito
-internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
+pubblicate nella RU. I testi francesi e inglesi possono essere consultati sul sito internet
+dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
 
 Dichiarazione
 Svizzera4
