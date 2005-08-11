@@ -4,8 +4,8 @@ sr: "916.443.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/305"
 title: "Ordonnance de l'OVF (1/05) du 20 avril 2005 instituant des mesures temporaires à la frontière pour lutter contre la peste aviaire classique"
 lang: "fr"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/305/20050501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-305-20050501-fr-pdf-a.pdf"
+version: "2005-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/305/20050812/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-305-20050812-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ pour lutter contre la peste aviaire classique
 
 916.443.40
 
-du 20 avril 2005 (Etat le 26 avril 2005)
+du 20 avril 2005 (Etat le 23 août 2005)
 
 L’Office vétérinaire fédéral (OVF),
 vu l’art. 24, al. 2 de la loi du 1er juillet 1966 sur les épizooties1,
@@ -26,12 +26,11 @@ Art. 1
 
 Interdiction d’importation et de transit
 
-1 Sont interdits l’importation et le transit d’animaux de la classe zoologique des
+1 Sont interdits l’importation et le transit d’animaux de la classe zoologique des oi-
 
-oiseaux et de produits animaux qui en sont issus en provenance de la République
-populaire et démocratique de Corée, d’Indonésie, du Cambodge, du Laos, de
-Malaisie, du Pakistan, de Thaïlande, du Vietnam et de la République populaire de
-Chine, y compris la région sous administration spéciale de Hong Kong.
+seaux et de produits animaux qui en sont issus en provenance de la République populaire et démocratique de Corée, d’Indonésie, du Cambodge, du Kazakhstan, du
+Laos, de Malaisie, du Pakistan, de la Russie, de Thaïlande, du Vietnam et de la République populaire de Chine, y compris la région sous administration spéciale de
+Hong Kong.3
 2 Par produits animaux on entend:
 
 a.
@@ -73,6 +72,8 @@ RO 2005 1833
 RS 916.40
 2
 RS 916.443.11
+3
+Nouvelle teneur selon le ch. I de l'O de l'OVF du 11 août 2005 (RO 2005 4227).
 
 1
 
@@ -83,14 +84,14 @@ Agriculture
 
 Abrogation du droit en vigueur
 
-L’ordonnance de l’OVF (2/04) du 16 février 2004 instituant des mesures temporaires à la frontière pour lutter contre la peste aviaire classique3 est abrogée.
+L’ordonnance de l’OVF (2/04) du 16 février 2004 instituant des mesures temporaires à la frontière pour lutter contre la peste aviaire classique4 est abrogée.
 Art. 4
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2005.
 
-3
+4
 
 2
 
