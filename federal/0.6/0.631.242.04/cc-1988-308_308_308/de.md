@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Übereinkommen vom 20. Mai 1987 über ein gemeinsames Versandverfahren (mit Anlagen und Zusatzprotokoll)"
 lang: "de"
-version: "2005-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20050617/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20050617-de-pdf-a.pdf"
+version: "2005-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20050815/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20050815-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -761,8 +761,9 @@ Fassung gemäss Art. 2 des Beschlusses Nr. 1/2000 des Gemischten Ausschusses vom
 20. Dez. 2000 (SR 0.631.242.049). Siehe auch Art. 7 des genannten Beschlusses.
 Bereinigt gemäss Art. 1 des Beschlusses Nr. 1/2001 des Gemischten Ausschusses vom
 7. Juni 2001 (AS 2002 3505), Art. 1 des Beschlusses Nr. 2/2002 des Gemischten
-Ausschusses vom 27. Nov. 2002 (AS 2005 2623) sowie Art. 1 Ziff. 1 des Beschlusses
-Nr. 1/2005 des Gemischten Ausschusses vom 17. Juni 2005 (AS 2005 4859).
+Ausschusses vom 27. Nov. 2002 (AS 2005 2623), Art. 1 des Beschlusses Nr. 4/2005 des
+Gemischten Ausschusses vom 15. August 2005 (AS 2005 4855) sowie Art. 1 Ziff. 1 des
+Beschlusses Nr. 1/2005 des Gemischten Ausschusses vom 17. Juni 2005 (AS 2005 4859).
 
 15
 
@@ -831,36 +832,38 @@ numerischer Code für die Positionen und Unterpositionen der Nomenklatur
 des Harmonisierten Systems zur Bezeichnung und Codierung der Waren, die
 mit dem Übereinkommen vom 14. Juni 1983 festgelegt wurde;
 
-l)
 16
-
-«Schuld»
 
 Gemeinsame Versandverfahren
 
+l)
+
 0.631.242.04
 
+«Schuld»
 die Einfuhr- oder Ausfuhrabgaben und anderen Abgaben für die in das
 gemeinsame Versandverfahren überführten Waren;
+
 m) «Schuldner»:
 eine zur Erfüllung der Schuld verpflichtete natürliche oder juristische Person;
 n)
 
 «Kommission»:
+die Kommission der Europäischen Gemeinschaften;
 
 o)
 
 «Überlassung einer Ware»:
-
-die Kommission der Europäischen Gemeinschaften;
 die Handlung, mit der die Zollbehörden die Durchführung eines gemeinsamen Versandverfahrens für eine Ware gestatten;
+
 p)
 
 «in einer Vertragspartei ansässige Person»:
 – im Fall einer natürlichen Person: eine Person, die dort ihren normalen
 Wohnsitz hat,
 – im Fall einer juristischen Person oder einer Personenvereinigung: eine
-Person, die dort ihren satzungsmässigen Sitz, ihre Hauptverwaltung oder eine dauernde Niederlassung hat.
+Person, die dort ihren satzungsmässigen Sitz, ihre Hauptverwaltung
+oder eine dauernde Niederlassung hat.
 
 q)
 
@@ -886,7 +889,8 @@ Daten;
 t)
 
 «personenbezogene Daten»
-alle Auskünfte, die sich auf eine bestimmte oder bestimmbare natürliche oder juristische Person beziehen.
+alle Auskünfte, die sich auf eine bestimmte oder bestimmbare natürliche
+oder juristische Person beziehen.
 
 17
 
@@ -1283,45 +1287,69 @@ verladen worden sind.
 
 (2) Ein einziges Beförderungsmittel kann verwendet werden, um Waren bei verschiedenen Abgangsstellen zu laden und bei verschiedenen Bestimmungsstellen zu
 entladen.
-Art. 17
+Art. 1749
 
 Schriftliche Versandanmeldung
 
-(1) Um in das gemeinsame Versandverfahren überführt werden zu können, müssen
-die Waren in einer Versandanmeldung auf einem Vordruck entsprechend einem der
-Muster in Anlage III aufgeführt werden.
-(2) Der Vordruck der Versandanmeldung kann gegebenenfalls durch einen oder
-mehrere Ergänzungsvordrucke nach einem der Muster in Anlage III ergänzt werden,
-die Bestandteil der Anmeldung sind.
-(3) An Stelle von Ergänzungsvordrucken können als beschreibender Teil der Versandanmeldung Ladelisten verwendet werden, die nach dem Muster in Anlage III zu
-erstellen und Bestandteil der Anmeldung sind.
-(4) Die in den Absätzen 1 bis 3 genannten Vordrucke sind gemäss Anlage III auszufüllen. Sie sind in einer von den zuständigen Behörden des Abgangslandes zugelassenen Amtssprache der Vertragsparteien zu drucken und auszufüllen. Erforderlichenfalls können die zuständigen Behörden eines durch ein gemeinsames Versandverfahren berührten Landes die Übersetzung in die Amtssprache oder eine der
-Amtssprachen dieses Landes verlangen.
-(5) Schliesst das gemeinsame Versandverfahren im Abgangsland an eine andere
-zollrechtliche Bestimmung an, so ist in der Versandanmeldung auf diese Bestimmung oder auf die entsprechenden Zollpapiere hinzuweisen. Gegebenenfalls kann
-die Abgangsstelle die Vorlage dieser Papiere verlangen.
-(6) Der Versandanmeldung ist das Beförderungspapier beizufügen.
-Die Abgangsstelle kann bei der Erfüllung der Zollförmlichkeiten von der Vorlage
-dieses Papiers absehen; es muss jedoch zu ihrer Verfügung gehalten werden.
-Art. 18
+(1) Versandanmeldungen werden bei der Abgangsstelle unter Verwendung von
+Datenverarbeitungstechnologie abgegeben.
+(2) Eine durch Austausch von EDI-Standardnachrichten abgegebene Versandanmeldung hat der Struktur und den Angaben in Anlage III zu entsprechen.
+(3) Wird die Versandanmeldung durch Eingabe der zur Erledigung der Förmlichkeiten erforderlichen Angaben in das EDV-System der zuständigen Behörden abgegeben, so werden den zu diesem Zweck bezeichneten zuständigen Behörden für die
+EDV-gestützte Bearbeitung anstelle der Angaben der schriftlichen Anmeldung nach
+Anlage III Daten in Form von Codes oder in einer anderen von den zuständigen
+Behörden festgelegten Form übermittelt, die den für die schriftlichen Anmeldungen
+erforderlichen Angaben entsprechen.
+(4) Schliesst das gemeinsame Versandverfahren im Abgangsland an eine andere
+zollrechtlich anerkannte Behandlung an, so kann die Abgangsstelle die Vorlage
+dieser Papiere verlangen.
+(5) Die Waren sind mit dem Beförderungspapier vorzuführen. Die Abgangsstelle
+kann bei der Erfüllung der Zollförmlichkeiten von der Vorlage dieses Papiers unter
+der Voraussetzung absehen dass es zu ihrer Verfügung gehalten wird.
 
-Sonstige Versandanmeldungen
+49
 
-(1) Eine durch Austausch von EDI-Standardnachrichten abgegebene Versandanmeldung muss der Struktur und den Angaben in Anlage III entsprechen.
-(2) Wird die Versandanmeldung durch Eingabe der zur Erledigung der Förmlichkeiten erforderlichen Angaben in das EDV-System der zuständigen Behörden abge23
+Siehe auch Art. 2 Ziff. 2 und 3 des Beschlusses Nr. 4/2005 des Gemischten Ausschusses
+(AS 2005 4855):
+2. Die zuständigen Behörden können schriftliche Versandanmeldungen jedoch bis
+spätestens zum 31. Dezember 2006 annehmen.
+3. Entscheiden sich die zuständigen Behörden für die Annahme von schriftlichen
+Versandanmeldungen über den 1. Juli 2005 hinaus, so unterrichten sie die Kommission
+vorab schriftlich darüber. In diesem Fall stellen die betroffenen Länder sicher, dass die
+Versanddaten zwischen den zuständigen Behörden unter Einsatz von Informationstechnologie und Datennetzen ausgetauscht werden.
+
+23
 
 0.631.242.04
+Art. 1850
 
 Zollordnung im allgemeinen
 
-geben, so werden den zu diesem Zweck bezeichneten zuständigen Behörden für die
-EDV-gestützte Bearbeitung an Stelle der Angaben der schriftlichen Anmeldung
-nach Anlage III Daten in Form von Codes oder in einer anderen von den zuständigen
-Behörden festgelegten Form übermittelt, die den für die schriftlichen Anmeldungen
-erforderlichen Angaben entsprechen.
-(3) Die zuständigen Behörden können unter den von ihnen festzulegenden Voraussetzungen und Modalitäten und unter Berücksichtigung der Grundsätze des Zollrechts zulassen, dass die Anmeldung oder einige ihrer Angaben unter Verwendung
-von Disketten oder Magnetbändern oder durch ähnliche Mittel des Datenaustauschs,
-gegebenenfalls in Form von Codes, übermittelt werden.
+Sonstige Versandanmeldungen
+
+(1) Waren können mit einer Versandanmeldung auf einem Vordruck entsprechend
+dem Muster in Anlage III und nach Massgabe des von den Vertragsparteien in
+gegenseitigem Einvernehmen festgelegten Verfahrens in das gemeinsame Versandverfahren überführt werden,
+(a) wenn das System des EDV-gestützten Versandverfahrens der zuständigen
+Behörden nicht funktioniert oder
+(b) die Anwendung des Hauptverpflichteten nicht funktioniert.
+(2) Die Verwendung einer schriftlichen Versandanmeldung nach Absatz 1 Buchstabe b bedarf der Genehmigung der zuständigen Behörden.
+(3) Die Bestimmungen des Absatzes 1 gelten auch,
+(a) wenn eine Vertragspartei eine entsprechende Entscheidung trifft,
+(b) wenn die Waren von Reisenden befördert werden, die keinen unmittelbaren
+Zugang zum EDV-gestützten System der zuständigen Behörden haben und
+damit die Versandanmeldung nicht unter Verwendung von Datenverarbeitungstechnologie bei der Abgangsstelle abgeben können. Die zuständigen
+Behörden genehmigen die Überführung der Waren in das gemeinsame Versandverfahren mittels einer schriftlichen Versandanmeldung auf einem Vordruck nach einem der Muster in Anlage III.
+In diesen Fällen stellen die zuständigen Behörden sicher, dass die Versanddaten
+zwischen den zuständigen Behörden unter Einsatz von Informationstechnologie und
+Datennetzen ausgetauscht werden.
+(4) Die Versandanmeldung kann durch einen oder mehrere Ergänzungsvordrucke
+nach einem der Muster in Anlage III ergänzt werden. Die Vordrucke sind Bestandteil der Anmeldung.
+(5) Nach dem Muster in Anlage III erstellte Ladelisten können anstelle von Ergänzungsvordrucken als beschreibender Teil der Versandanmeldung verwendet werden,
+deren Bestandteil sie sind.
+(6) Die in den Absätzen 1, 3–5 genannten Vordrucke sind gemäss Anlage III auszufüllen. Sie sind in einer von den zuständigen Behörden des Abgangslandes zugelassenen Amtssprache der Vertragsparteien zu drucken und auszufüllen. Erforderlichenfalls können die zuständigen Behörden eines durch ein gemeinsames
+Versandverfahren berührten Landes die Übersetzung in die Amtssprache oder eine
+der Amtssprachen dieses Landes verlangen.
+(7) Artikel 17 Absätze 4 und 5 gilt entsprechend.
 Art. 19
 
 Gemischte Sendungen
@@ -1329,6 +1357,16 @@ Gemischte Sendungen
 Enthalten Sendungen gleichzeitig Waren, die im T1-Verfahren befördert werden
 sollen, und Waren, die im T2-Verfahren befördert werden sollen, so können dem
 Vordruck für die Versandanmeldung mit der Kurzbezeichnung T
+50
+
+24
+
+Siehe Fussnote zu Art. 17
+
+Gemeinsame Versandverfahren
+
+0.631.242.04
+
 a)
 
 Ergänzungsvordrucke mit den Kurzbezeichnungen «T1bis», «T2bis» oder
@@ -1364,13 +1402,7 @@ und
 
 c)
 
-24
-
 die Einhaltung aller Verpflichtungen im Zusammenhang mit der Überführung der betreffenden Waren in das gemeinsame Versandverfahren.
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
 
 Kapitel III: Förmlichkeiten bei der Abgangsstelle
 Art. 22
@@ -1392,7 +1424,13 @@ wirtschaftlich sinnvolle Strecke zur Bestimmungsstelle zu befördern.
 Anhang I oder in Fällen, in denen die zuständigen Behörden oder der Hauptverpflichtete dies für notwendig erachten, unter Berücksichtigung der Angaben des
 Hauptverpflichteten eine verbindliche Beförderungsroute fest, wobei sie in Feld 44
 der Versandanmeldung zumindest die Durchfuhrländer vermerkt.
+
+25
+
+0.631.242.04
 Art. 24
+
+Zollordnung im allgemeinen
 
 Annahme und Eintragung der Versandanmeldung
 
@@ -1432,12 +1470,8 @@ festgestellt haben, dass die betreffenden Angaben unrichtig sind oder
 c)
 
 die Waren bereits überlassen haben.
-25
 
-0.631.242.04
 Art. 26
-
-Zollordnung im allgemeinen
 
 Frist für die Gestellung bei der Bestimmungsstelle
 
@@ -1456,6 +1490,13 @@ Prüfung der Versandanmeldung
 
 (1) Zur Prüfung der angenommenen Versandanmeldungen können die zuständigen
 Behörden des Abgangslandes auf der Grundlage einer Risikoanalyse oder stichprobenweise:
+
+26
+
+Gemeinsame Versandverfahren
+
+0.631.242.04
+
 a)
 
 eine Prüfung der Versandanmeldung und der ihr beigefügten Unterlagen,
@@ -1482,12 +1523,6 @@ eine Beförderung unter Verschluss.
 Absatz 2 Buchstabe a) des Übereinkommens gelten Strassenfahrzeuge, Anhänger,
 Sattelanhänger und Behälter, wenn sie auf Grund eines internationalen Übereinkommens, dem die Europäische Gemeinschaft oder ihre Mitgliedstaaten sowie die
 EFTA-Länder als Vertragsparteien angehören, zur Warenbeförderung unter Zollverschluss zugelassen sind.
-26
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
-
 (5) Verschlüsse müssen die in Anhang II aufgeführten Eigenschaften aufweisen.
 (6) Ein Verschluss darf nicht ohne Genehmigung der zuständigen Behörden abgenommen oder verletzt werden.
 (7) Die Warenbezeichnung gilt als zur Feststellung der Nämlichkeit der Waren im
@@ -1536,6 +1571,11 @@ Dispensa
 FR
 
 Dispense
+27
+
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 –
 
@@ -1634,13 +1674,6 @@ der Waren
 
 (1) Die Abgangsstelle vermerkt die Ergebnisse ihrer Prüfung auf den Exemplaren
 der Versandanmeldung.
-
-27
-
-0.631.242.04
-
-Zollordnung im allgemeinen
-
 Stimmen die Ergebnisse der Prüfung mit der Anmeldung überein, so überlässt die
 Abgangsstelle die Waren und vermerkt das Datum der Überlassung auf den Exemplaren der Versandanmeldung.
 (2) Die dem Hauptverpflichteten von der Abgangsstelle ausgehändigten Exemplare
@@ -1656,6 +1689,13 @@ werden die Exemplare Nrn. 4 und 5 der Versandanmeldung durch das Versandbegleitd
 gemäss dem Muster in Anlage III beigefügt, die Bestandteil des Versandbegleitdokuments ist.
 (3) In dem Fall nach Absatz 1 behält die Abgangsstelle die Versandanmeldung ein
 und überlässt dem Hauptverpflichteten die Waren, indem sie ihm das Versandbegleitdokument übergibt.
+
+28
+
+Gemeinsame Versandverfahren
+
+0.631.242.04
+
 (4) Bei entsprechender Bewilligung kann das Versandbegleitdokument auch durch
 das EDV-System des Hauptverpflichteten ausgedruckt werden.
 (5) Die Bestimmungen dieses Übereinkommens, die sich auf die die Sendung
@@ -1679,13 +1719,6 @@ auf einem Vordruck nach dem Muster in Anlage III abzugeben, der von der Durchgan
 vorzulegen.
 (3) Die Durchgangszollstellen beschauen die Waren, sofern sie es für notwendig
 erachten.
-
-28
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
-
 (4) Erfolgt die Beförderung über eine andere als die in den Exemplaren Nrn. 4 und
 5 der Versandanmeldung angegebene Durchgangszollstelle, so sendet die tatsächlich
 benutzte Durchgangszollstelle den Grenzübergangsschein unverzüglich an die
@@ -1711,8 +1744,14 @@ c)
 
 wenn die Waren auf ein anderes Beförderungsmittel umgeladen werden. Die
 Umladung muss unter Aufsicht der zuständigen Behörden erfolgen; diese
-kann jedoch auch zulassen, dass die Umladung ohne ihre Aufsicht vorgenommen wird;
 
+29
+
+0.631.242.04
+
+Zollordnung im allgemeinen
+
+kann jedoch auch zulassen, dass die Umladung ohne ihre Aufsicht vorgenommen wird;
 d)
 
 wenn eine unmittelbar drohende Gefahr zum sofortigen, teilweisen oder
@@ -1738,16 +1777,12 @@ Bestimmungsstelle kann jedoch auf Antrag und Kosten des Beteiligten eine Gestell
 des Beteiligten zulassen, dass die Gestellung der Waren unter Vorlage der Exemplare Nrn. 4 und 5 der Versandanmeldung an einem anderen Ort erfolgt.
 (2) Die Bestimmungsstelle trägt die Exemplare Nrn. 4 und 5 der Versandanmeldung
 ein und vermerkt darauf das Ankunftsdatum und das Ergebnis ihrer Prüfung.
-
-29
-
-0.631.242.04
-
-Zollordnung im allgemeinen
-
 (3) Zum Nachweis der Beendigung des Versandverfahrens gemäss Artikel 39
 Absatz 2 versieht die Bestimmungsstelle auf Antrag des Hauptverpflichteten ein
 zusätzliches Exemplar Nr. 5 oder eine Kopie des Exemplars Nr. 5 der Versandanmeldung, auf dem einer der folgenden Vermerke angebracht wurde, mit ihrem Sichtvermerk:
+
+30
+
 –
 
 CS
@@ -1813,6 +1848,8 @@ Alternatyvusis įrodymas
 HU
 
 Alternatív igazolás
+
+Gemeinsame Versandverfahren
 
 –
 
@@ -1880,6 +1917,8 @@ NO
 
 Alternativt bevis
 
+0.631.242.04
+
 (4) Das Versandverfahren kann bei einer anderen als der auf der Versandanmeldung
 angegebenen Stelle beendet werden. Diese Zollstelle wird damit zur Bestimmungsstelle.
 Gehört die neue Bestimmungsstelle zu einer anderen Vertragspartei als die ursprünglich vorgesehene Bestimmungsstelle, so bringt die neue Bestimmungsstelle im Feld
@@ -1887,16 +1926,10 @@ Gehört die neue Bestimmungsstelle zu einer anderen Vertragspartei als die urspr
 Vermerke an:
 –
 
-30
-
 CS
 
 Nesrovnalosti: úřad, kterému bylo zboží předloženo ……. (název a
 země)
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
 
 –
 
@@ -1963,6 +1996,12 @@ HU
 
 Eltérések: hivatal, ahol az áruk bemutatása megtörtént …… (név és
 ország)
+
+31
+
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 –
 
@@ -2040,13 +2079,7 @@ der nachstehenden Vermerke, so bleiben die Waren unter der Überwachung der
 neuen Bestimmungsstelle und können ohne ausdrückliche Genehmigung der
 Abgangsstelle nicht einer anderen Bestimmung zugeführt werden, als der Beförderung in die Vertragspartei, zu der die Abgangsstelle gehört:
 
-31
-
-0.631.242.04
-
 32
-
-Zollordnung im allgemeinen
 
 –
 
@@ -2101,6 +2134,10 @@ IT
 
 Uscita dalla ………………… soggetta a restrizioni o ad imposizioni
 a norma del(la) regolamento/direttiva/decisione n. ...
+
+Gemeinsame Versandverfahren
+
+0.631.242.04
 
 –
 
@@ -2176,10 +2213,6 @@ SV
 
 Utförsel från ………………… underkastad restriktioner eller avgifter i enlighet med förordning/direktiv/beslut nr …
 
-Gemeinsame Versandverfahren
-
-0.631.242.04
-
 –
 
 EN
@@ -2212,6 +2245,13 @@ Eingangsbescheinigung
 Versandanmeldung vorlegt, auf Antrag eine Eingangsbescheinigung aus.
 (2) Der Vordruck für die Eingangsbescheinigung muss dem Muster in Anlage III
 entsprechen. Die Eingangsbescheinigung kann jedoch auch unter Verwendung des
+
+33
+
+0.631.242.04
+
+Zollordnung im allgemeinen
+
 Feldes unten auf der Rückseite des Exemplars Nr. 5 der Versandanmeldung ausgestellt werden.
 (3) Die Eingangsbescheinigung ist vorher vom Beteiligten auszufüllen. Sie darf
 neben dem der Bestimmungsstelle vorbehaltenen Teil auch andere, die Warensendung betreffende Angaben enthalten. Die Eingangsbescheinigung kann nicht als
@@ -2238,13 +2278,6 @@ Art. 38
 Beendigung und Erledigung des Verfahrens
 
 (1) Das gemeinsame Versandverfahren ist beendet und die Pflichten des Hauptverpflichteten sind erfüllt, wenn die in das Versandverfahren überführten Waren
-
-33
-
-0.631.242.04
-
-Zollordnung im allgemeinen
-
 gemäss den hierfür geltenden Bestimmungen unter Vorlage der erforderlichen
 Papiere der Bestimmungsstelle gestellt werden.
 (2) Die zuständigen Behörden erledigen das gemeinsame Versandverfahren, wenn
@@ -2261,6 +2294,13 @@ Abgangslandes ein, so benachrichtigen diese den Hauptverpflichteten und fordern
 ihn auf, den Nachweis für die Beendigung des Verfahrens zu erbringen.
 (1a) Finden die Bestimmungen des Titels II Kapitel VII Anwendung und ist die
 ‹Eingangsbestätigung› nicht innerhalb der Frist, in der die Waren der Bestimmungsstelle gestellt werden müssen, bei den zuständigen Behörden des Abgangslandes
+
+34
+
+Gemeinsame Versandverfahren
+
+0.631.242.04
+
 eingegangen, so setzen diese den Hauptverpflichteten davon in Kenntnis und fordern
 ihn auf, einen Nachweis für die Beendigung des Verfahrens zu erbringen.
 (2) Der in Absatz 1 genannte Nachweis kann durch Vorlage einer von den zuständigen Behörden anerkannten Bescheinigung der zuständigen Behörden des Bestimmungslandes erbracht werden, die Angaben zur Identifizierung der betreffenden
@@ -2281,9 +2321,6 @@ Suchverfahren
 Versandverfahrens eingegangen, so leiten sie unverzüglich ein Suchverfahren ein,
 um alle zur Erledigung des Verfahrens erforderlichen Informationen zu sammeln
 oder, sofern dies nicht möglich ist, um
-
-34
-
 –
 
 die Umstände des Entstehens der Schuld festzustellen,
@@ -2295,10 +2332,6 @@ den Schuldner zu ermitteln,
 –
 
 die für die Erhebung zuständigen Behörden zu ermitteln.
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
 
 Dieses Verfahren wird unverzüglich eingeleitet, wenn die zuständigen Behörden
 frühzeitig unterrichtet werden oder wenn sie den Verdacht haben, dass das Verfahren nicht beendet wurde.
@@ -2313,6 +2346,13 @@ erforderlich ist.
 (3) Zur Einleitung eines Suchverfahrens richten die zuständigen Behörden des
 Abgangslandes ein entsprechendes Ersuchen mit den erforderlichen Angaben an die
 zuständigen Behörden des Bestimmungslandes.
+
+35
+
+0.631.242.04
+
+Zollordnung im allgemeinen
+
 (4) Die zuständigen Behörden des Bestimmungslandes und die Durchgangszollstellen, die gegebenenfalls aufgefordert werden, sich an dem Suchverfahren zu beteiligen, leisten diesem Ersuchen unverzüglich Folge.
 (5) Ergibt das Suchverfahren, dass das Versandverfahren ordnungsgemäss beendet
 wurde, so teilen die zuständigen Behörden des Abgangslandes dies unverzüglich
@@ -2332,12 +2372,6 @@ diesem unverzüglich Folge.
 oder bei Betrugsverdacht die Nachprüfung des Exemplars Nr. 5 einer Versandanmeldung, so gelten die Voraussetzungen des Artikels 38 Absatz 2 so lange als nicht
 erfüllt, bis die Echtheit und die Richtigkeit der Angaben, auf die sich die Nachprüfung bezieht, nicht bestätigt worden sind.
 
-35
-
-0.631.242.04
-
-Zollordnung im allgemeinen
-
 Kapitel VII:
 Zusätzliche Bestimmungen über den Austausch
 von Versanddaten zwischen den zuständigen Behörden unter Einsatz
@@ -2356,7 +2390,13 @@ und andere damit zusammenhängende Fragen werden zwischen der Gemeinschaft
 und jedem EFTA-Land vereinbart.
 (3) Die Bestimmungen dieses Kapitels gelten nicht für die in Artikel 48 Absatz 1
 Buchstabe g) aufgeführten vereinfachten Verfahren für bestimmte Beförderungsarten.
+36
+
+Gemeinsame Versandverfahren
+
 Art. 43
+
+0.631.242.04
 
 Sicherheit
 
@@ -2382,13 +2422,7 @@ Schutz personenbezogener Daten
 (1) Die Vertragsparteien dürfen die im Rahmen dieses Übereinkommens ausgetauschten personenbezogenen Daten nur für die Zwecke dieses Übereinkommens
 sowie für die Zwecke einer zollrechtlichen Bestimmung verwenden, die an das
 gemeinsame Versandverfahren anschliesst. Diese Einschränkung darf jedoch nicht
-eine Verwendung dieser Daten zum Zweck von Ermittlungen oder Gerichtsverfah36
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
-
-ren im Anschluss an das gemeinsame Versandverfahren verhindern. In diesem Fall
+eine Verwendung dieser Daten zum Zweck von Ermittlungen oder Gerichtsverfahren im Anschluss an das gemeinsame Versandverfahren verhindern. In diesem Fall
 sind die zuständigen Behörden, welche die Daten zur Verfügung gestellt haben,
 umgehend über deren Verwendung zu unterrichten.
 (2) Die Vertragsparteien verpflichten sich, alle notwendigen Massnahmen zu ergreifen, um im Fall des Austauschs personenbezogener Daten im Rahmen dieses Übereinkommens sicherzustellen, dass solche Daten zumindest in gleichem Umfang wie
@@ -2404,7 +2438,13 @@ Sicherheitsleistung
 Liegen die Stelle der Bürgschaftsleistung und die Abgangsstelle in unterschiedlichen
 Ländern, so entsprechen die für den Austausch der Daten der Sicherheitsleistung
 verwendeten Nachrichten der Struktur und den Angaben, die von den Vertragsparteien im gegenseitigen Einvernehmen festgelegt werden.
+
+37
+
+0.631.242.04
 Art. 45
+
+Zollordnung im allgemeinen
 
 Vorab-Ankunftsanzeige und Vorab-Durchgangsanzeige
 
@@ -2428,13 +2468,6 @@ Abgangsstelle am Tag der Gestellung der Waren bei der Bestimmungsstelle durch
 die «Eingangsbestätigung» über deren Ankunft in Kenntnis. Diese Nachricht kann
 nicht als Nachweis für die Beendigung des Versandverfahrens im Sinne des Artikels
 39 Absatz 2 verwendet werden.
-
-37
-
-0.631.242.04
-
-Zollordnung im allgemeinen
-
 (2) Die Bestimmungsstelle übermittelt der Abgangsstelle die «KontrollergebnisNachricht» spätestens an dem auf die Gestellung der Waren bei der Bestimmungsstelle folgenden Arbeitstag, es sei denn, es liegen rechtfertigende Umstände vor.
 (3) Die vorgenannten Nachrichten müssen der Struktur und den Angaben entsprechen, die von den Vertragsparteien in gegenseitigem Einvernehmen festgelegt werden.
 Art. 47
@@ -2452,6 +2485,13 @@ Geltungsbereich
 
 (1) Die zuständigen Behörden können auf Antrag des Hauptverpflichteten oder des
 Empfängers die folgenden Vereinfachungen bewilligen:
+
+38
+
+Gemeinsame Versandverfahren
+
+0.631.242.04
+
 a)
 
 Inanspruchnahme einer Gesamtbürgschaft oder Befreiung von der Sicherheitsleistung,
@@ -2493,14 +2533,7 @@ Bewilligung gelten die gemäss Absatz 1 Buchstaben a), b) und g) bewilligten Ver
 Vereinfachungen gelten nur für gemeinsame Versandverfahren, die in dem Land
 beginnen, in dem die Bewilligung erteilt wurde. Eine gemäss Absatz 1 Buchstabe f)
 bewilligte Vereinfachung gilt nur in dem Land, in dem die Bewilligung erteilt wurde.
-
-38
-
-Gemeinsame Versandverfahren
-
 Art. 49
-
-0.631.242.04
 
 Allgemeine Vorschriften über die Bewilligungserteilung
 
@@ -2535,7 +2568,12 @@ b)
 die Personen Aufzeichnungen führen, die den zuständigen Behörden die
 Durchführung wirksamer Kontrollen ermöglichen.
 
+39
+
+0.631.242.04
 Art. 50
+
+Zollordnung im allgemeinen
 
 Inhalt des Bewilligungsantrags
 
@@ -2566,13 +2604,6 @@ Zuständige Behörden
 Antragsteller ansässig ist.
 (2) Die Erteilung der Bewilligung oder die Ablehnung des Antrags erfolgt nach den
 in den Vertragsparteien geltenden Bestimmungen.
-
-39
-
-0.631.242.04
-
-Zollordnung im allgemeinen
-
 (3) Der Ablehnungsbescheid erfolgt schriftlich. Er muss eine Begründung enthalten.
 Art. 53
 
@@ -2598,7 +2629,13 @@ eine oder mehrere Voraussetzungen für ihre Erteilung nicht erfüllt waren
 oder nicht mehr erfüllt sind;
 oder
 
+40
+
+Gemeinsame Versandverfahren
+
 b)
+
+0.631.242.04
 
 nach ihrer Erteilung ein Ereignis eintritt, das Auswirkungen auf die Aufrechterhaltung der Bewilligung oder ihren Inhalt hat
 oder
@@ -2623,12 +2660,6 @@ Aufbewahrung der Unterlagen durch die zuständigen Behörden
 Antrag sowie der Ablehnungsbescheid oder der Widerruf zusammen mit den beigefügten Unterlagen nach Ablauf des Kalenderjahrs, in dem der Antrag abgelehnt oder
 die Bewilligung widerrufen wurde, mindestens drei Jahre lang aufbewahrt.
 
-40
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
-
 Kapitel II:
 Gesamtbürgschaft und Befreiung von der Sicherheitsleistung
 Art. 56
@@ -2648,10 +2679,17 @@ mit dem Beteiligten
 a)
 
 auf der Grundlage der Angaben über die in der Vergangenheit beförderten
-Waren und einer, insbesondere auf den Handels- und Buchhaltungsunterlagen des Beteiligten beruhenden Schätzung des voraussichtlichen Umfangs
+Waren und einer, insbesondere auf den Handels- und Buchhaltungsunter-
+
+41
+
+0.631.242.04
+
+Zollordnung im allgemeinen
+
+lagen des Beteiligten beruhenden Schätzung des voraussichtlichen Umfangs
 der gemeinsamen Versandverfahren
 und
-
 b)
 
 unter Berücksichtigung der höchsten Abgabensätze, die in dem Land der
@@ -2668,15 +2706,7 @@ von der Sicherheitsleistung
 (1) Der von der Gesamtbürgschaft abzudeckende Betrag entspricht dem in Artikel
 56 genannten Referenzbetrag.
 (2) Personen, die den zuständigen Behörden nachweisen, dass ihre finanzielle Lage
-gesund ist und dass sie die in den Absätzen 3 und 4 genannten Zuverlässigkeitsnor-
-
-41
-
-0.631.242.04
-
-Zollordnung im allgemeinen
-
-men erfüllen, kann die Leistung einer Gesamtbürgschaft für einen reduzierten Betrag
+gesund ist und dass sie die in den Absätzen 3 und 4 genannten Zuverlässigkeitsnormen erfüllen, kann die Leistung einer Gesamtbürgschaft für einen reduzierten Betrag
 oder die Befreiung von der Sicherheitsleistung bewilligt werden.
 (3) Der Betrag der Gesamtbürgschaft kann reduziert werden:
 a)
@@ -2695,7 +2725,14 @@ Versandverfahrens verfügt und eng mit den zuständigen Behörden zusammenarbeit
 Hauptverpflichtete nachweislich über eine ausreichende Erfahrung bei der Anwendung des gemeinsamen Versandverfahrens verfügt, eng mit den zuständigen Behörden zusammenarbeitet, die Beförderungen unter Kontrolle hat und über eine ausreichende finanzielle Leistungsfähigkeit verfügt, um seinen Verpflichtungen nachkommen zu können.
 (5) Bei Anwendung der Absätze 3 und 4 tragen die Länder den Vorschriften in
 Anhang III Rechnung.
+
+42
+
+Gemeinsame Versandverfahren
+
 Art. 58
+
+0.631.242.04
 
 Besondere Vorschriften für Waren mit erhöhtem Risiko
 
@@ -2722,12 +2759,6 @@ Anhang III Rechnung.
 (5) Unter Berücksichtigung der für die Bewilligung der Gesamtbürgschaft sowie der
 für die Reduzierung des Bürgschaftsbetrags geltenden Grundsätze kann die Inanspruchnahme der Gesamtbürgschaft für einen reduzierten Betrag unter besonderen
 Umständen ausnahmsweise vorübergehend untersagt werden.
-42
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
-
 (6) Unter Berücksichtigung der für die Bewilligung der Gesamtbürgschaft sowie der
 für die Reduzierung des Bürgschaftsbetrags geltenden Grundsätze kann die Inanspruchnahme der Gesamtbürgschaft für diejenigen Waren vorübergehend untersagt
 werden, bei denen es im Rahmen der Gesamtbürgschaft nachweislich zu umfangreichen Betrügereien gekommen ist.
@@ -2748,6 +2779,13 @@ von der Sicherheitsleistung
 
 (1) Auf der Grundlage der Bewilligung erhält der Hauptverpflichtete von den
 zuständigen Behörden eine oder mehrere Bürgschaftsbescheinigungen oder
+
+43
+
+0.631.242.04
+
+Zollordnung im allgemeinen
+
 Bescheinigungen über die Befreiung von der Sicherheitsleistung, nachfolgend
 «Bescheinigung» genannt, die gemäss Anlage III ausgestellt werden und anhand
 derer er die Leistung einer Gesamtbürgschaft oder die Befreiung von der Sicherheitsleistung nachweisen kann.
@@ -2766,13 +2804,6 @@ Kündigung der Bürgschaft und Widerruf der Bewilligung
 Behörden oder der Kündigung der Bürgschaft durch die Stelle der Bürgschaftsleistung oder durch den Bürgen können vorher ausgestellte Bescheinigungen nicht
 mehr zur Überführung von Waren in das gemeinsame Versandverfahren verwendet
 werden; der Hauptverpflichtete hat sie der Stelle der Bürgschaftsleistung unverzüglich zurückzugeben.
-
-43
-
-0.631.242.04
-
-Zollordnung im allgemeinen
-
 (3) Jedes Land teilt der Kommission die näheren Angaben zur Identifizierung der
 nicht zurückgegebenen noch gültigen Bescheinigungen mit. Die Kommission setzt
 die übrigen Länder hiervon in Kenntnis.
@@ -2785,6 +2816,9 @@ Art. 62
 Ladelisten Listen zu verwenden, die nicht alle Voraussetzungen der Anlage III
 erfüllen.
 Solche Listen dürfen nur bewilligt werden, wenn sie
+
+44
+
 a)
 
 von Unternehmen ausgestellt werden, deren Geschäftsunterlagen im Wege
@@ -2794,7 +2828,11 @@ b)
 
 so gestaltet sind und ausgefüllt werden, dass sie von den zuständigen Behörden ohne Schwierigkeiten ausgewertet werden können;
 
+Gemeinsame Versandverfahren
+
 c)
+
+0.631.242.04
 
 für jede Warenposition die Angaben gemäss Anhang A11 der Anlage III
 enthalten.
@@ -2813,13 +2851,6 @@ Art. 63
 (1) Die zuständigen Behörden können dem Hauptverpflichteten bewilligen, besondere Verschlüsse für Beförderungsmittel oder Packstücke zu verwenden, sofern
 diese Verschlüsse von den zuständigen Behörden als den Bedingungen des Anhangs
 II entsprechend zugelassen worden sind.
-
-44
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
-
 (2) Der Hauptverpflichtete vermerkt in Feld «D. Überprüfung durch die Abgangsstelle» der Versandanmeldung unter «Angebrachte Verschlüsse» Art, Anzahl und
 Zeichen der verwendeten Verschlüsse.
 Er bringt die Verschlüsse spätestens bei der Überlassung der Waren an.
@@ -2854,6 +2885,12 @@ Befreiung von der verbindlichen Beförderungsroute
 ET
 
 Ettenähtud marsruudist loobutud
+
+45
+
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 –
 
@@ -2962,11 +2999,6 @@ Undanþága frá bindandi flutningsleið
 NO
 
 Fritak for bindende reiserute
-45
-
-0.631.242.04
-
-Zollordnung im allgemeinen
 
 Kapitel VI: Status eines zugelassenen Versenders
 Art. 65
@@ -2983,6 +3015,9 @@ Art. 66
 Inhalt der Bewilligung
 
 In der Bewilligung wird insbesondere Folgendes festgelegt:
+
+46
+
 a)
 
 die für die gemeinsamen Versandverfahren zuständige(n) Abgangsstelle(n);
@@ -2993,6 +3028,10 @@ die Frist sowie die sonstigen Einzelheiten der Anzeige der im gemeinsamen
 Versandverfahren vorgesehenen Beförderungen durch den zugelassenen
 Versender bei der Abgangsstelle, damit diese gegebenenfalls vor Abgang der
 Waren eine Kontrolle vornehmen kann;
+
+Gemeinsame Versandverfahren
+
+0.631.242.04
 
 c)
 
@@ -3026,14 +3065,7 @@ Der zugelassene Versender hat dieses Feld durch die Angabe des Versandtages zu
 vervollständigen und die Versandanmeldung gemäss den hierfür in der Bewilligung
 enthaltenen Vorschriften mit einer Nummer zu versehen.
 (2) Die zuständigen Behörden können die Verwendung von Vordrucken vorschreiben, die mit einem Unterscheidungszeichen versehen sind.
-
-46
-
-Gemeinsame Versandverfahren
-
 Art. 68
-
-0.631.242.04
 
 Sichere Aufbewahrung der Stempel
 
@@ -3054,6 +3086,12 @@ Art. 69
 Anzubringende Vermerke
 
 (1) Spätestens zum Zeitpunkt des Versands der Waren vervollständigt der zugelassene Versender die Versandanmeldung, indem er gegebenenfalls in Feld 44 die verbindliche Beförderungsroute nach Artikel 23 Absatz 2 und in Feld «D. Prüfung
+47
+
+0.631.242.04
+
+Zollordnung im allgemeinen
+
 durch die Abgangsstelle» die gemäss Artikel 26 festgelegte Frist, innerhalb derer die
 Waren bei der Bestimmungsstelle gestellt werden müssen, die zur Nämlichkeitssicherung getroffenen Massnahmen sowie einen der nachstehenden Vermerke einträgt:
 –
@@ -3151,11 +3189,6 @@ Expedidor autorizado
 SL
 
 Pooblaščeni pošiljatelj
-47
-
-0.631.242.04
-
-Zollordnung im allgemeinen
 
 –
 
@@ -3196,7 +3229,14 @@ Autorisert avsender
 (2) Nehmen die zuständigen Behörden des Abgangslandes bei Abgang einer Sendung eine Kontrolle vor, so bringen sie auf der Versandanmeldung in Feld « D. Prüfung durch die Abgangsstelle» ihren Sichtvermerk an.
 (3) Nach dem Versand wird das Exemplar Nr. 1 der Versandanmeldung unverzüglich der Abgangsstelle übersandt. Die zuständigen Behörden können in der Bewilligung vorsehen, dass das Exemplar Nr. 1 den zuständigen Behörden des Abgangslandes übersandt wird, sobald die Versandanmeldung ausgefüllt ist. Die anderen
 Exemplare begleiten die Waren nach Massgabe des Artikels 29.
+
+48
+
+Gemeinsame Versandverfahren
+
 Art. 70
+
+0.631.242.04
 
 Freistellung von der Unterschriftsleistung
 
@@ -3210,9 +3250,6 @@ Versandanmeldungen durchgeführt werden, die mit dem Abdruck des Sonderstempels 
 (2) Die gemäss Absatz 1 erstellten Versandanmeldungen müssen in dem für die
 Unterschrift des Hauptverpflichteten vorgesehenen Feld einen der nachstehenden
 Vermerke tragen:
-
-48
-
 –
 
 CS
@@ -3278,8 +3315,6 @@ Leista nepasirašyti
 HU
 
 Aláírás alól mentesítve
-
-Gemeinsame Versandverfahren
 
 –
 
@@ -3347,9 +3382,12 @@ NO
 
 Fritatt for underskrift
 
-Art. 71
+49
 
 0.631.242.04
+Art. 71
+
+Zollordnung im allgemeinen
 
 Zugelassener Versender im Falle der Anwendung
 des Titels II Kapitel VII
@@ -3375,12 +3413,6 @@ Versandanmeldung vorgelegt werden, kann der Status eines zugelassenen Empfänger
 erfüllt, und das gemeinsame Versandverfahren ist beendet, sobald die Waren
 zusammen mit den Exemplaren 4 und 5 der Versandanmeldung, die die Sendung
 begleitet haben, dem zugelassenen Empfänger innerhalb der vorgeschriebenen Frist
-49
-
-0.631.242.04
-
-Zollordnung im allgemeinen
-
 unverändert in seinem Betrieb oder an dem in der Bewilligung näher bestimmten Ort
 übergeben und die zur Nämlichkeitssicherung getroffenen Massnahmen beachtet
 worden sind.
@@ -3393,7 +3425,13 @@ Inhalt der Bewilligung
 (1) In der Bewilligung wird insbesondere Folgendes festgelegt:
 a)
 
+50
+
 die zuständige(n) Bestimmungsstelle(n) für die beim zugelassenen Empfänger eingehenden Waren;
+
+Gemeinsame Versandverfahren
+
+0.631.242.04
 
 b)
 
@@ -3436,16 +3474,15 @@ kann einer Person der Status eines zugelassenen Empfängers gewährt werden, wen
 sie die Voraussetzungen des Artikels 49 erfüllt und ausserdem für den Datenaustausch mit den zuständigen Behörden Informatikverfahren einsetzt.
 2. Der zugelassene Empfänger setzt die Bestimmungsstelle vor dem Entladen von
 der Ankunft der Waren in Kenntnis.
-
-50
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
-
 3. In der Bewilligung wird insbesondere festgelegt, wie und bis zu welchem Zeitpunkt der zugelassene Empfänger die Daten der ‹Vorab-Ankunftsanzeige› von der
 Bestimmungsstelle erhalten muss, damit Artikel 47 sinngemäss angewendet werden
 kann.
+
+51
+
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 Kapitel VIII:
 Vereinfachte Verfahren für Warenbeförderungen
@@ -3489,16 +3526,17 @@ gekennzeichnet werden, dessen Muster in Anhang C2 der Anlage III abgebildet ist.
 Die Aufkleber werden auf dem Frachtbrief CIM sowie – bei einer vollständigen
 Ladung – an dem Waggon, in den übrigen Fällen aber an dem (den) Packstück(en)
 angebracht.
-51
-
-0.631.242.04
-
-Zollordnung im allgemeinen
-
 Der im ersten Absatz genannte Aufkleber kann durch den Abdruck eines Stempels in
 grüner Farbe mit dem in Anhang C2 der Anlage III abgebildeten Piktogramm ersetzt
 werden.
+
+52
+
+Gemeinsame Versandverfahren
+
 Art. 80
+
+0.631.242.04
 
 Änderung des Frachtvertrags
 
@@ -3548,15 +3586,16 @@ Waren im T1-Verfahren befördert werden.
 (4) Ausser in den Fällen gemäss den Absätzen 2 und 3 werden Waren, die zwischen
 zwei in der Gemeinschaft gelegenen Orten über das Gebiet eines oder mehrerer
 EFTA-Länder befördert oder von der Gemeinschaft in ein EFTA-Land verbracht
-werden, nach den von jedem Mitgliedstaat der Gemeinschaft festzulegenden Moda52
+werden, nach den von jedem Mitgliedstaat der Gemeinschaft festzulegenden Modalitäten für die gesamte Strecke vom Abgangsbahnhof bis zum Bestimmungsbahnhof
+in das T2-Verfahren überführt, ohne dass der Abgangsstelle der Frachtbrief CIM für
+diese Waren vorgelegt werden muss.
 
-Gemeinsame Versandverfahren
+53
 
 0.631.242.04
 
-litäten für die gesamte Strecke vom Abgangsbahnhof bis zum Bestimmungsbahnhof
-in das T2-Verfahren überführt, ohne dass der Abgangsstelle der Frachtbrief CIM für
-diese Waren vorgelegt werden muss.
+Zollordnung im allgemeinen
+
 Bei Waren, die zwischen zwei in der Gemeinschaft gelegenen Orten über das Gebiet
 eines oder mehrerer EFTA-Länder befördert werden, müssen die in Artikel 79
 genannten Aufkleber nicht angebracht werden.
@@ -3598,11 +3637,11 @@ gehört, dieser die Exemplare Nrn. 2 und 3 des Frachtbriefs CIM vor.
 unverzüglich zurück, nachdem sie es mit ihrem Sichtvermerk versehen hat, und
 behält das Exemplar Nr. 3.
 
-53
+54
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Beförderungen nach oder aus Drittländern
 Art. 84
@@ -3647,11 +3686,11 @@ Weise befördert werden, gelten als im T1-Verfahren befördert, es sei denn, das
 Gemeinschaftscharakter dieser Waren nach Massgabe der Anlage II nachgewiesen
 wird.
 
-54
-
-Gemeinsame Versandverfahren
+55
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Abschnitt 2:
 Bestimmungen für die Beförderung von Waren in Grossbehältern
@@ -3703,11 +3742,11 @@ Nr. 2: Exemplar für den nationalen Vertreter des Beförderungsunternehmens im
 Bestimmungsbahnhof,
 Nr. 3A: Exemplar für den Zoll,
 Nr. 3 B: Exemplar für den Empfänger,
-55
+56
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Nr. 4: Exemplar für die Generaldirektion des Beförderungsunternehmens,
 Nr. 5: Exemplar für den nationalen Vertreter des Beförderungsunternehmens im
@@ -3742,28 +3781,24 @@ laufenden Sendungen in Verbindung stehen und von denen diese Behörden ihres
 Erachtens Kenntnis nehmen müssen.
 (3) In den Fällen, in denen die Übergabescheine TR gemäss Artikel 90 als Versandanmeldungen gelten, unterrichtet das Beförderungsunternehmen oder sein oder
 seine nationalen Vertreter
-
-56
-
 a)
 
 die Bestimmungsstelle, wenn ihm ein Exemplar Nr. 1 eines Übergabescheins
 TR ohne zollamtlichen Sichtvermerk zugeht;
 
+57
+
+0.631.242.04
 b)
+
+Art. 92
+
+Zollordnung im allgemeinen
 
 die Abgangsstelle, wenn ihm ein Exemplar Nr. 1 eines Übergabescheins TR
 nicht zurückgesandt wird und wenn das Beförderungsunternehmen nicht
-feststellen kann, ob die betreffende Sendung der Bestimmungsstelle ord-
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
-
-nungsgemäss gestellt oder ob die Sendung nach Artikel 101 aus dem Gebiet
+feststellen kann, ob die betreffende Sendung der Bestimmungsstelle ordnungsgemäss gestellt oder ob die Sendung nach Artikel 101 aus dem Gebiet
 der Vertragsparteien in ein Drittland ausgeführt worden ist.
-Art. 92
-
 Hauptverpflichteter
 
 (1) Die Eisenbahngesellschaft des Landes, in dem eine Beförderung der in Artikel
@@ -3808,13 +3843,14 @@ Gebiets dieser Vertragspartei endet,
 
 darf das Beförderungsunternehmen den geänderten Frachtvertrag nur mit vorheriger
 Genehmigung der Abgangsstelle erfüllen.
-In allen anderen Fällen kann das Beförderungsunternehmen den geänderten Frachtvertrag erfüllen; es unterrichtet die Abgangsstelle unverzüglich über die vorgenommene Änderung.
 
-57
+58
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+In allen anderen Fällen kann das Beförderungsunternehmen den geänderten Frachtvertrag erfüllen; es unterrichtet die Abgangsstelle unverzüglich über die vorgenommene Änderung.
 
 Warenverkehr zwischen den Vertragsparteien
 Art. 96
@@ -3860,17 +3896,16 @@ Waren, auf die sich der Übergabeschein bezieht, im T2-Verfahren befördert werd
 zu diesem Zweck ist in dem Feld für zollamtliche Vermerke des Exemplars Nr. 3A
 des Übergabescheins TR deutlich sichtbar je nach Fall die Kurzbezeichnung «T2»
 oder «T2F» einzutragen, der der Stempel der Abgangsstelle und die Unterschrift des
+59
+
+0.631.242.04
+
+Zollordnung im allgemeinen
+
 zuständigen Beamten beizusetzen sind. Für im T1-Verfahren beförderte Waren
 braucht die Kurzbezeichnung «T1» nicht in den Frachtbrief eingetragen zu werden.
 (6) Betrifft ein Übergabeschein TR gleichzeitig Grossbehälter mit Waren, die im
 T1-Verfahren befördert werden, und Grossbehälter mit Waren, die im T2-Verfahren
-
-58
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
-
 befördert werden, so trägt die Abgangsstelle in dem für den Zoll bestimmten Feld
 der Exemplare Nrn. 1, 2, 3A und 3B des Übergabescheins TR für den oder die
 betreffenden Grossbehälter je nach Warenart getrennte Hinweise ein und bringt je
@@ -3908,12 +3943,11 @@ gelegenen Orten über das Gebiet eines oder mehrerer EFTA-Länder befördert wer
 Nrn. 1, 2 und 3A des Übergabescheins TR vor.
 (2) Die Bestimmungsstelle gibt dem Beförderungsunternehmen die Exemplare
 Nrn. 1 und 2 unverzüglich zurück, nachdem sie diese mit ihrem Sichtvermerk versehen hat, und behält das Exemplar Nr. 3A.
+60
 
-59
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Warenbeförderungen nach und aus Drittländern
 Art. 99
@@ -3955,11 +3989,11 @@ Zollrechtlicher Status der Waren
 Waren, die in der in Artikel 100 Absatz 1 oder in Artikel 101 Absatz 1 beschriebenen Weise befördert werden, gelten als im T1-Verfahren befördert, es sei denn, dass
 der Gemeinschaftscharakter dieser Waren nach Massgabe der Anlage II nachgewiesen wird.
 
-60
-
-Gemeinsame Versandverfahren
+61
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Abschnitt 3: Sonstige Vorschriften
 Art. 103
@@ -3993,11 +4027,11 @@ Das Exemplar Nr. 2 des Frachtbriefs CIM oder die Exemplare Nrn. 1 und 2 des
 Übergabescheins TR sind ferner mit dem Sichtvermerk der Eisenbahngesellschaft zu
 versehen, in deren Bezirk der letzte mit der Durchführung des gemeinsamen Versandverfahrens befasste Bahnhof liegt. Diese Gesellschaft bringt darauf ihren Sicht-
 
-61
+62
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 vermerk an, nachdem sie sich vergewissert hat, dass die Warenbeförderung mit dem
 (den) darauf vermerkten Versandpapier(en) erfolgt.
@@ -4030,11 +4064,11 @@ Artikeln 72 Absatz 2 und 74 Absatz 1 Buchstabe b) vorsehen, dass die Exemplare
 Nrn. 2 und 3 des Frachtbriefs CIM oder die Exemplare Nrn. 1, 2 und 3A des Übergabescheins TR von der Eisenbahngesellschaft oder von dem Beförderungsunternehmen der Bestimmungsstelle unmittelbar vorgelegt werden.
 (Artikel 106 bis 110 frei)
 
-62
-
-Gemeinsame Versandverfahren
+63
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Kapitel IX:
 Vereinfachte Verfahren für Warenbeförderungen auf dem Luftweg
@@ -4098,14 +4132,15 @@ Rohmasse.
 Bei Sammelladungen wird die Warenbezeichnung gegebenenfalls durch den Vermerk «Consolidation», auch in abgekürzter Form, ersetzt. In diesem Fall müssen die
 Luftfrachtbriefe, die sich auf die in dem Manifest aufgeführten Warensendungen
 beziehen, die handelsübliche Bezeichnung der Waren mit den für ihre Identifizierung notwendigen Angaben enthalten.
-(5) Das Manifest ist den zuständigen Behörden des Abgangsflughafens mindestens
-in zweifacher Ausfertigung vorzulegen; ein Exemplar wird von ihnen aufbewahrt.
-63
+
+64
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
 
-Zollordnung im allgemeinen
-
+(5) Das Manifest ist den zuständigen Behörden des Abgangsflughafens mindestens
+in zweifacher Ausfertigung vorzulegen; ein Exemplar wird von ihnen aufbewahrt.
 Diese Behörden können sich zu Kontrollzwecken alle Luftfrachtbriefe vorlegen lassen, die sich auf die in den Manifesten aufgeführten Warensendungen beziehen.
 (6) Ein Exemplar des Manifests ist den zuständigen Behörden des Bestimmungsflughafens vorzulegen; diese Behörden behalten das Exemplar ein.
 Die zuständigen Behörden des Bestimmungsflughafens können sich ferner die
@@ -4153,14 +4188,14 @@ Regionalbüro verfügen.
 übrigen Länder, auf deren Gebiet sich der Abgangs- und der Bestimmungsflughafen
 befindet und die durch Datenaustauschsysteme miteinander verbunden sind, von
 diesem Antrag in Kenntnis.
-Sind innerhalb von 60 Tagen, vom Datum der Mitteilung an gerechnet, keine Einwände eingegangen, so erteilen die zuständigen Behörden die Bewilligung.
 
-64
-
-Gemeinsame Versandverfahren
+65
 
 0.631.242.04
 
+Zollordnung im allgemeinen
+
+Sind innerhalb von 60 Tagen, vom Datum der Mitteilung an gerechnet, keine Einwände eingegangen, so erteilen die zuständigen Behörden die Bewilligung.
 Diese Bewilligung gilt in allen betroffenen Ländern, jedoch nur für Beförderungen
 im gemeinsamen Versandverfahren, die zwischen den in der Bewilligung genannten
 Flughäfen durchgeführt werden.
@@ -4175,7 +4210,7 @@ Die Luftverkehrsgesellschaft macht auf dem Manifest zu jeder aufgeführten
 Warenposition folgende Angaben:
 – die Kurzbezeichnung «T1», wenn die Waren im T1-Verfahren befördert
 werden,
-– die Kurzbezeichnung «T2» oder «TF», wenn die Waren im T2-Verfahren befördert werden,
+– die Kurzbezeichnung «T2» oder «TF», wenn die Waren im T2-Verfahren befördert werden
 – die Kurzbezeichnung «TD» für bereits in ein Versandverfahren überführte Waren. In diesem Fall vermerkt sie die Kurzbezeichnung «TD»
 auch auf dem entsprechenden Luftfrachtbrief und gibt das angewandte
 Verfahren, die Referenznummer und das Datum sowie den Namen der
@@ -4185,6 +4220,8 @@ Abgangsstelle an, die die Versandanmeldung ausgestellt hat;
 nicht in ein Versandverfahren überführt wurden.
 Das Manifest muss ausserdem die in Artikel 111 Absatz 4 vorgesehenen
 Angaben enthalten.
+
+66
 
 c)
 
@@ -4210,11 +4247,9 @@ g)
 
 Die zuständigen Behörden des Bestimmungsflughafens führen mittels Buchprüfung Kontrollen auf der Grundlage einer Risikoanalyse durch und übermitteln erforderlichenfalls die Einzelheiten der mittels elektronischen Datenaustausches erhaltener Manifeste den zuständigen Behörden des Abgangsflughafens zur Nachprüfung.
 
-65
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 (4) Unbeschadet des Titels II Kapitel VI und des Titels IV
 –
@@ -4255,11 +4290,11 @@ wenn die durch Rohrleitungen beförderten Waren in den Einrichtungen der Empfän
 einer Vertragspartei berührt, in der dieses Verfahren für Beförderungen durch Rohrleitungen nicht angewendet wird, so wird das Verfahren auf der Strecke durch dieses
 Gebiet ausgesetzt.
 
-66
-
-Gemeinsame Versandverfahren
+67
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 (7) Werden Waren von einer Vertragspartei, in der das gemeinsame Versandverfahren für Beförderungen durch Rohrleitungen nicht angewendet wird, durch Rohrleitungen in eine Vertragspartei befördert, in der dieses Verfahren Anwendung findet,
 so gilt dieses Verfahren als in dem Zeitpunkt begonnen, in dem die Waren in das
@@ -4305,12 +4340,13 @@ in dem Zeitpunkt, in dem die Waren dem gemeinsamen Versandverfahren
 entzogen werden
 oder
 
-67
+68
 
-0.631.242.04
+Gemeinsame Versandverfahren
+
 b)
 
-Zollordnung im allgemeinen
+0.631.242.04
 
 entweder in dem Zeitpunkt, in dem die Pflicht, deren Nichterfüllung die
 Schuld entstehen lässt, nicht mehr erfüllt wird, oder in dem Zeitpunkt, in
@@ -4360,9 +4396,6 @@ Art. 116
 Bestimmung des Ortes der Entstehung der Schuld
 
 (1) Die Schuld entsteht:
-
-68
-
 a)
 
 an dem Ort, an dem der Sachverhalt eingetreten ist, der die Schuld entstehen
@@ -4374,11 +4407,12 @@ oder, falls dieser Ort nicht bestimmt werden kann, an dem Ort, an dem die
 Zollbehörden feststellen, dass sich die Ware in einer Lage befindet, die eine
 Schuld hat entstehen lassen;
 
-Gemeinsame Versandverfahren
-
-c)
+69
 
 0.631.242.04
+c)
+
+Zollordnung im allgemeinen
 
 oder, falls dieser Ort nach Ablauf von zehn Monaten nach Annahme der
 Versandanmeldung nicht gemäss den Buchstaben a) oder b) bestimmt werden kann, in dem Land, zu dem die letzte Durchgangszollstelle beim Eingang gehört, bei der ein Grenzübergangsschein abgegeben wurde, oder,
@@ -4426,12 +4460,13 @@ Sobald die ersuchten Behörden nachweisen, dass sie die Erhebung vorgenommen
 haben, erstatten die ersuchenden Behörden die bereits vereinnahmten Beträge oder
 stellen das Erhebungsverfahren ein.
 
-69
+70
 
-0.631.242.04
+Gemeinsame Versandverfahren
+
 Art. 118
 
-Zollordnung im allgemeinen
+0.631.242.04
 
 Inanspruchnahme des Bürgen
 
@@ -4465,11 +4500,11 @@ Diese Behörden unterrichten die Abgangsstelle und die Stelle der Bürgschaftsle
 angenommenen Versandanmeldungen entstanden ist, sowie über alle gegenüber dem
 Schuldner eingeleiteten Erhebungsmassnahmen.
 
-70
+71
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
 
 Anhang I
 
@@ -4490,7 +4525,7 @@ Warenbezeichnung
 
 Mindestmengen
 
-Code der empfindlichen Ware49
+Code der empfindlichen Ware51
 
 Mindestsatz der
 Einzelsicherheit
@@ -4569,7 +4604,9 @@ chemisch reine Saccharose, fest
 ex 2208.90
 2402.20
 
-49
+51
+
+72
 
 8 000 kg
 
@@ -4611,12 +4648,9 @@ Bei Anwendung des Titels II Kapitel VII wird der Code der empfindlichen Ware in
 Spalte 4 zusätzlich zu dem in Spalte 1 angegebenen HS-Code verwendet, sofern
 mit letzterem die Waren der Spalte 2 nicht zweifelsfrei beschrieben werden können.
 
-71
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
-
 Anhang II
 
 Anforderungen an Verschlüsse
@@ -4635,8 +4669,6 @@ durch ein einziges Zeichen kenntlich gemacht werden kann;
 
 b)
 
-72
-
 Technische Merkmale:
 1) Form und Ausmasse der Verschlüsse können je nach Verschlussart
 unterschiedlich ausfallen; die Verschlüsse müssen jedoch so bemessen
@@ -4645,9 +4677,12 @@ sein, dass die Kennzeichen gut lesbar sind.
 3) Das Material muss so beschaffen sein, dass die Verschlüsse nicht versehentlich zerbrochen oder unbemerkt gefälscht oder wiederverwendet
 werden können.
 
-Gemeinsame Versandverfahren
+73
 
 0.631.242.04
+
+Zollordnung im allgemeinen
+
 Anhang III
 
 Kriterien gemäss den Artikeln 57 und 58
@@ -4687,11 +4722,11 @@ die Überführung der Waren in das Versandverfahren
 (insbesondere Abgabe der Versandanmeldung bei nur
 einer Zollstelle).
 
-73
+74
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Kriterien
 
@@ -4725,11 +4760,12 @@ aus denen hervorgeht, dass er über ausreichende Mittel zur
 Begleichung der Schuld verfügt, die für die betreffenden
 Waren entstehen kann.
 
-74
-
-Gemeinsame Versandverfahren
+75
 
 0.631.242.04
+
+Zollordnung im allgemeinen
+
 Anhang IV
 
 Durchführungsvorschriften zu Artikel 58 Absatz 7
@@ -4767,11 +4803,11 @@ werden.
 2.3 Wird ein solcher Antrag gestellt, so unterrichten sich die Vertragsparteien
 gegenseitig über die von ihnen gemachten Feststellungen und prüfen, ob die unter
 1.1 oder 1.2 genannten Voraussetzungen gegeben sind.
-75
+76
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 2.4 Sind die Vertragsparteien der Auffassung, dass diese Voraussetzungen erfüllt
 sind, so wird dem Gemischten Ausschuss im Wege des unter 2.5 beschriebenen
@@ -4788,14 +4824,13 @@ Gehen innerhalb der vorgesehenen Frist Einwände einer oder mehrerer Vertragspar
 einer erneuten Prüfung durch die Vertragsparteien kann der Gemischte Ausschuss
 jedoch eine Verlängerung seiner Geltungsdauer oder seine Aufhebung beschliessen.
 2.8 Für Versandverfahren mit Waren, die von einem Beschluss über die Untersagung der Inanspruchnahme der Gesamtbürgschaft betroffen sind, gilt Folgendes:
-
-76
-
 –
 
 auf den Exemplaren der Versandanmeldung ist in einem Format von mindestens 100×10 mm einer der folgenden Vermerke diagonal in roter Schrift
 in Grossbuchstaben anzubringen:
-
+–
+–
+–
 –
 –
 –
@@ -4835,6 +4870,9 @@ SL
 SK
 FI
 SV
+EN
+IS
+NO
 
 ZÁKAZ SOUBORNÉ JISTOTY
 FORBUD MOD SAMLET KAUTION
@@ -4855,24 +4893,16 @@ PREPOVEDANO SKUPNO ZAVAROVANJE
 ZÁKAZ CELKOVEJ ZÁRUKY
 YLEISVAKUUDEN KÄYTTÖ KIELLETTY
 SAMLAD SÄKERHET FÖRBJUDEN
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
-
-–
-–
-–
-
-EN
-IS
-NO
-
 COMPREHENSIVE GUARANTEE PROHIBITED
 ALLSHERJARTRYGGING BÖNNUÐ
 FORBUD MOT BRUK AV UNIVERSALGARANTI
 
+77
+
+0.631.242.04
 –
+
+Zollordnung im allgemeinen
 
 abweichend von Artikel 36 ist das mit diesem Vermerk versehene Exemplar
 Nr. 5 der Versandanmeldung spätestens einen Werktag nach dem Tag, an
@@ -4918,15 +4948,15 @@ der Gesamtbürgschaft
 sind, die Inanspruchnahme der Gesamtbürgschaft für einen reduzierten Betrag oder
 der Gesamtbürgschaft bewilligt werden, sofern er nachweist, dass für die von ihm in
 den zwei letzten Jahren vor diesem Beschluss durchgeführten gemeinsamen Versandverfahren mit diesen Waren keine Schuld entstanden ist oder, wenn eine Schuld
+entstanden ist, dass diese von dem Schuldner oder dem Bürgen fristgerecht erfüllt
+wurde.
 
-77
+78
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
 
-Zollordnung im allgemeinen
-
-entstanden ist, dass diese von dem Schuldner oder dem Bürgen fristgerecht erfüllt
-wurde.
 Um die vorübergehend untersagte Gesamtbürgschaft in Anspruch nehmen zu können, muss der Hauptverpflichtete ausserdem die in Artikel 58 Absatz 2 Buchstabe b)
 festgelegten Bedingungen erfüllen.
 4.2 Für den Antrag auf Bewilligung von Ausnahmen nach Punkt 4.1 und deren
@@ -4934,8 +4964,6 @@ Erteilung gelten die Artikel 50 bis 55 sinngemäss.
 4.3. Wird die Ausnahme von den zuständigen Behörden bewilligt, so bringen sie in
 Feld 8 der Bürgschaftsbescheinigung einen der nachstehenden Vermerke an:
 –
-
-78
 
 «CS
 
@@ -5067,10 +5095,13 @@ NO
 
 UBEGRENSET BRUK»
 
-Gemeinsame Versandverfahren
+79
 
 0.631.242.04
-Anlage II50
+
+Zollordnung im allgemeinen
+
+Anlage II52
 
 Gemeinschaftscharakter der Waren und Vorschriften
 über den EURO
@@ -5116,17 +5147,17 @@ oder
 (3) Dieser Titel gilt für Postsendungen (einschliesslich Postpakete), die von einem
 Postamt einer Vertragspartei nach einem Postamt einer anderen Vertragspartei
 versandt werden.
-50
+52
+
+80
 
 Fassung gemäss Art. 3 des Beschlusses Nr. 1/2000 des Gemischten Ausschusses vom
 20. Dez. 2000 (SR 0.631.242.049). Bereinigt gemäss Art. 1 Ziff. 2 des Beschlusses
 Nr. 1/2005 des Gemischten Ausschusses vom 17. Juni 2005 (AS 2005 4859).
 
-79
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Kapitel II: Nachweis des Gemeinschaftscharakters
 Art. 3
@@ -5144,9 +5175,6 @@ Papiere erbracht werden.
 Nachweis des Gemeinschaftscharakters der Waren auch nachträglich ausgestellt
 werden. In diesem Fall wird es mit einem der nachstehenden Vermerke in roter
 Schrift versehen:
-
-80
-
 –
 
 CS
@@ -5278,10 +5306,11 @@ IS
 NO
 
 Utstedt i etterhånd
-
-Gemeinsame Versandverfahren
+81
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Abschnitt 1: Versandpapier T2L
 Art. 5
@@ -5320,17 +5349,18 @@ ihrem Sichtvermerk. Der Sichtvermerk muss folgende Angaben enthalten, die nach
 Möglichkeit in Feld C «Abgangsstelle» dieser Papiere einzutragen sind:
 a)
 
+82
+
 auf dem Versandpapier T2L: die Bezeichnung und den Stempelabdruck der
 zuständigen Stelle, die Unterschrift eines zuständigen Beamten dieser Stelle,
 das Datum des Sichtvermerks und entweder eine Registriernummer oder die
 Nummer der Anmeldung zur Versendung oder zur Ausfuhr, sofern eine solche erforderlich ist;
 
-81
+Gemeinsame Versandverfahren
 
-0.631.242.04
 b)
 
-Zollordnung im allgemeinen
+0.631.242.04
 
 auf dem Ergänzungsvordruck oder der Ladeliste: die auf dem Versandpapier
 T2L eingetragene Nummer. Diese Nummer ist entweder mittels eines Stempels, der auch die Bezeichnung der zuständigen Stelle enthält, oder handschriftlich einzutragen. Im letzteren Fall ist ihr Dienststempelabdruck beizusetzen.
@@ -5365,11 +5395,11 @@ Sichtvermerks und entweder eine Registriernummer oder die Nummer der Anmeldung z
 5 entsprechen und deren Förmlichkeiten erfüllen, gelten als Versandpapiere T2L im
 Sinne dieses Übereinkommens.
 
-82
-
-Gemeinsame Versandverfahren
+83
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 (7) Zur Anwendung von Artikel 9 Absatz 4 des Übereinkommens kann die Zollstelle eines EFTA-Landes für Waren, die in dessen Zollgebiet mit einer/einem als
 Versandpapier T2L geltenden Rechnung oder Beförderungspapier gelangt sind, den
@@ -5438,11 +5468,11 @@ Bei Anwendung eines vereinfachten gemeinsamen Versandverfahrens gemäss
 Artikel 112 der Anlage I wird der Gemeinschaftscharakter der Waren durch Anbringen der Kurzbezeichnung «C» (entspricht «T2L») oder der Kurzbezeichnung «F»
 (entspricht «T2LF») neben jeder Warenposition nachgewiesen.
 
-83
+84
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Abschnitt 3: Andere Nachweise im Falle bestimmter Verfahren
 Art. 12
@@ -5490,13 +5520,12 @@ dieser Papiere bewilligen, ohne dass sie der zuständigen Stelle zum Anbringen e
 Sichtvermerks vorgelegt werden müssen.
 (2) Für die Bewilligung nach Absatz 1 gelten die Artikel 50 bis 55 der Anlage I
 sinngemäss.
-84
-
-Gemeinsame Versandverfahren
-
-Art. 15
+85
 
 0.631.242.04
+Art. 15
+
+Zollordnung im allgemeinen
 
 Inhalt der Bewilligung
 
@@ -5543,6 +5572,9 @@ Artikel 68 der Anlage 1 gilt sinngemäss.
 (2) Der zugelassene Versender hat den Vordruck spätestens zum Zeitpunkt des
 Versands der Waren auszufüllen und zu unterzeichnen. Er hat dabei in dem Feld «D.
 Prüfung durch die Abgangsstelle» des Versandpapiers T2L oder an einer gut sichtbaren Stelle des verwendeten Handelspapiers die zuständige Stelle, das Ausstellungsdatum sowie einen der nachstehenden Vermerke einzutragen:
+
+86
+
 –
 
 CS
@@ -5585,11 +5617,7 @@ FR
 
 Expéditeur agréé
 
-85
-
-0.631.242.04
-
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 –
 
@@ -5683,6 +5711,8 @@ Autorisert avsender
 
 Art. 17
 
+0.631.242.04
+
 Freistellung von der Unterschriftsleistung
 
 (1) Dem zugelassenen Versender kann bewilligt werden, die im Wege der elektronischen oder automatischen Datenverarbeitung erstellten und mit dem Abdruck des in
@@ -5694,9 +5724,6 @@ aller Versandpapiere T2L oder Handelspapiere einzutreten, die den Abdruck des
 Sonderstempels enthalten.
 (2) Die gemäss Absatz 1 erstellten Versandpapiere T2L oder Handelspapiere müssen an Stelle der Unterschrift des zugelassenen Versenders einen der nachstehenden
 Vermerke tragen:
-
-86
-
 –
 
 CS
@@ -5750,8 +5777,11 @@ Dispensa dalla firma
 LV
 
 Derīgs bez paraksta
+87
 
-Gemeinsame Versandverfahren
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 –
 
@@ -5833,8 +5863,6 @@ Fritatt for underskrift
 
 Art. 18
 
-0.631.242.04
-
 Nachträglich ausgestelltes Manifest einer Schifffahrtsgesellschaft
 
 (1) Die zuständigen Behörden der Länder können den Schifffahrtsgesellschaften
@@ -5865,11 +5893,11 @@ Gebiet sich die vorgesehenen Abgangs- und Bestimmungshäfen befinden.
 Sind innerhalb von 60 Tagen, vom Zeitpunkt der Übermittlung an gerechnet, keine
 Einwände eingegangen, so erteilen die zuständigen Behörden die Bewilligung für
 das in Absatz 4 genannte vereinfachte Verfahren.
-87
+88
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Diese Bewilligung gilt in den betroffenen Ländern, jedoch nur für Beförderungen,
 die zwischen den in der Bewilligung genannten Häfen durchgeführt werden.
@@ -5933,11 +5961,11 @@ Die zuständigen Behörden können bei den zugelassenen Versendern jede Kontroll
 vornehmen, die sie für erforderlich halten. Letztere sind gehalten, die Behörden bei
 diesen Kontrollen zu unterstützen und ihnen die erforderlichen Auskünfte zu erteilen.
 
-88
-
-Gemeinsame Versandverfahren
+89
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Kapitel III: Amtshilfe
 Art. 21
@@ -5953,13 +5981,12 @@ ersten Tages, für den ein Kurs nach dem ersten Werktag des Monats Oktober verö
 veröffentlicht worden, so ist der Kurs des letzten Tages vor diesem Zeitpunkt anzuwenden, an dem ein Kurs veröffentlicht wurde.
 (2) Für die Anwendung des Absatzes 1 ist derjenige Gegenwert des Euro massgebend, der zum Zeitpunkt der Eintragung der Anmeldung zum gemeinsamen Versandverfahren gilt, für welchen ein oder mehrere Einzelsicherheitstitel nach Artikel 14 Absatz 4 der Anlage I vorgelegt werden.
 
-89
+90
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
-
-Anlage III51
+Anlage III53
 
 Versandanmeldungen und sonstige Papiere
 Art. 1
@@ -5992,27 +6019,26 @@ als Papier zur Bescheinigung des Gemeinschaftscharakters der Waren entsprechend 
 
 In beiden Fällen sind gegebenenfalls die Codes in Anhang A9 zu verwenden.
 
-51
-
-90
+53
 
 Bereinigt gemäss Art. 4 des Beschlusses Nr. 1/89 des Gemischten Ausschusses vom
 3. Mai 1989 (AS 1989 1591), Art. 1 des Beschlusses Nr. 2/95 des Gemischten
 Ausschusses vom 26. Okt. 1995 (AS 1996 1068), Art. 4 des Beschlusses Nr. 4/96 des
 Gemischten Ausschusses vom 5. Dez. 1996 (AS 1997 1492), Art. 4 und 5 des Beschlusses
-Nr. 1/2000 des Gemischten Ausschusses vom 20. Dez. 2000 (SR 0.631.242.049), Art. 2
-des Beschlusses Nr. 1/2001 des Gemischten Ausschusses vom 7. Juni 2001
-(AS 2002 3505), Art. 2 des Beschlusses 2/2002 des Gemischten Ausschusses vom
-27. Nov. 2002 (AS 2005 2623), Art. 1 Ziff. 3 des Beschlusses Nr. 1/2005 des Gemischten
-Ausschusses vom 17. Juni 2005 (AS 2005 4859), Art. 1 des Beschlusses Nr. 2/2005 des
-Gemischten Ausschusses vom 17. Juni 2005 (AS 2005 4891) sowie Art. 1 des
+Nr. 1/2000 des Gemischten Ausschusses vom 20. Dez. 2000 (SR 0.631.242.049). Siehe
+auch Art. 7 des Beschlusses Nr. 1/2000 des Gemischten Ausschusses vom 20. Dez. 2000.
+Bereinigt gemäss Art. 2 des Beschlusses Nr. 1/2001 des Gemischten Ausschusses vom
+7. Juni 2001 (AS 2002 3505), Art. 2 des Beschlusses 2/2002 des Gemischten Ausschusses
+vom 27. Nov. 2002 (AS 2005 2623), Art. 1 Ziff. 3 des Beschlusses Nr. 1/2005 des
+Gemischten Ausschusses vom 17. Juni 2005 (AS 2005 4859), Art. 1 des Beschlusses Nr.
+2/2005 des Gemischten Ausschusses vom 17. Juni 2005 (AS 2005 4891) sowie Art. 1 des
 Beschlusses Nr. 3/2005 des Gemischten Ausschusses vom 17. Juni 2005 (AS 2005 4895).
-Siehe auch Art. 7 des Beschlusses Nr. 1/2000 des Gemischten Ausschusses vom
-20. Dez. 2000.
 
-Gemeinsame Versandverfahren
+91
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Art. 3
 (1) Für die Vordrucke ist selbstdurchschreibendes geleimtes Schreibpapier mit
@@ -6053,11 +6079,11 @@ dass die Beteiligten die handschriftliche Unterzeichnung durch ein anderes techn
 eines Codes beruht und dieselben Rechtswirkungen hat wie die handschriftliche
 Unterzeichnung. Diese Vereinfachung wird nur zugelassen, wenn die von den
 zuständigen Behörden geforderten technischen und administrativen Voraussetzungen erfüllt sind.
-91
+92
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 (2) Werden für die Erfüllung der Förmlichkeiten öffentliche oder private Datenverarbeitungssysteme eingesetzt, die die Anmeldungen auch ausdrucken, so können
 die zuständigen Behörden zulassen, dass statt des manuellen oder mechanischen
@@ -6102,11 +6128,11 @@ Einzelsicherheitstitel
 (1) Der für die Einzelsicherheitstitel zu verwendende Vordruck entspricht dem
 Muster in Anhang B 3.
 
-92
-
-Gemeinsame Versandverfahren
+93
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 (2) Für die Vordrucke der Einzelsicherheitstitel ist holzfreies geleimtes Schreibpapier mit einem Quadratmetergewicht von mindestens 55 g zu verwenden. Das
 Papier ist mit einem roten guillochierten Überdruck zu versehen, auf dem jede auf
@@ -6151,11 +6177,11 @@ für die Einzelsicherheitstitel.
 (3) Soweit erforderlich, können die zuständigen Behörden eines anderen Landes, in
 dem der Vordruck vorzulegen ist, eine Übersetzung in die oder eine Amtssprache
 dieses Landes verlangen.
-93
+94
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 (4) Bei der Bürgschaftsbescheinigung oder der Bescheinigung über die Befreiung
 von der Sicherheitsleistung wird die zu verwendende Sprache von den zuständigen
@@ -6187,38 +6213,20 @@ Liste der Positionen
 Die Liste der Positionen entspricht der Struktur und den Angaben in Anhang D 5.
 Sie ist gemäss den Erläuterungen in Anhang D 6 zu erstellen und zu verwenden.
 
-94
-
-Gemeinsame Versandverfahren
-
-0.631.242.04
-Anhang A 152
-
-Muster des Vordrucks für die Versandanmeldungen
-Hinweis:
-In dem Raum unterhalb der Felder 15 und 17 des Exemplars Nr. 5 kann die finnische, isländische, norwegische und schwedische Übersetzung von «Zurücksenden
-an» eingedruckt werden.
-
-52
-
-Diese in der AS 1989 1591, 1996 1068 publizierten Formulare werden in der SR nicht
-mehr wiedergegeben.
-
 95
 
 0.631.242.04
 
 Zollordnung im allgemeinen
 
-Anhang A 253
+Anhang A 154
 
-Muster des fakultativ zu verwendenden Vordrucks für die
-Versandanmeldungen
+Muster des Vordrucks für die Versandanmeldungen
 Hinweis:
-In dem Raum unterhalb der Felder 15 und 17 des Exemplars Nr. 4/5 kann die finnische, isländische, norwegische und schwedische Übersetzung von «Zurücksenden
+In dem Raum unterhalb der Felder 15 und 17 des Exemplars Nr. 5 kann die finnische, isländische, norwegische und schwedische Übersetzung von «Zurücksenden
 an» eingedruckt werden.
 
-53
+54
 
 96
 
@@ -6228,12 +6236,15 @@ mehr wiedergegeben.
 Gemeinsame Versandverfahren
 
 0.631.242.04
-Anhang A 354
+Anhang A 255
 
-Muster des Ergänzungsvordrucks zu dem Vordruckmuster in
-Anhang A1
+Muster des fakultativ zu verwendenden Vordrucks für die
+Versandanmeldungen
+Hinweis:
+In dem Raum unterhalb der Felder 15 und 17 des Exemplars Nr. 4/5 kann die finnische, isländische, norwegische und schwedische Übersetzung von «Zurücksenden
+an» eingedruckt werden.
 
-54
+55
 
 Diese in der AS 1989 1591, 1996 1068 publizierten Formulare werden in der SR nicht
 mehr wiedergegeben.
@@ -6244,21 +6255,36 @@ mehr wiedergegeben.
 
 Zollordnung im allgemeinen
 
-Anhang A 455
+Anhang A 356
 
 Muster des Ergänzungsvordrucks zu dem Vordruckmuster in
-Anhang A2
+Anhang A1
 
-55
+56
 
 98
 
 Diese in der AS 1989 1591, 1996 1068 publizierten Formulare werden in der SR nicht
 mehr wiedergegeben.
 
+Gemeinsame Versandverfahren
+
+0.631.242.04
+Anhang A 457
+
+Muster des Ergänzungsvordrucks zu dem Vordruckmuster in
+Anhang A2
+
+57
+
+Diese in der AS 1989 1591, 1996 1068 publizierten Formulare werden in der SR nicht
+mehr wiedergegeben.
+
+99
+
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
 
 Anhang A 5
 
@@ -6362,7 +6388,7 @@ D/J
 E/J
 F
 
-1 bis 856
+1 bis 858
 1 bis 4
 –
 –
@@ -6375,16 +6401,16 @@ I
 –
 –
 
-56
+58
+
+100
 
 Das Abgangsland bestimmt, auf welchen der genannten Exemplare diese Angabe
 erscheint.
 
-99
-
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Anhang A 6
 
@@ -6497,11 +6523,12 @@ I
 –
 –
 
-100
-
-Gemeinsame Versandverfahren
+101
 
 0.631.242.04
+
+Zollordnung im allgemeinen
+
 Anhang A 7
 
 Merkblatt zu den Vordrucken für die Ausstellung
@@ -6546,11 +6573,11 @@ verlangt werden können. Einige Felder müssen immer ausgefüllt werden, währen
 andere nur dann auszufüllen sind, wenn das Land, in dem die Förmlichkeiten erfüllt
 werden, dies verlangt. Daher ist in diesem Merkblatt der Teil über die Verwendung
 
-101
+102
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 der einzelnen Felder besonders zu beachten. In jedem Fall sieht die Maximalliste der
 Felder, die auszufüllen sind, wie folgt aus:
@@ -6588,11 +6615,11 @@ werden. Unbeschadet der in den Rechtsvorschriften vorgesehenen besonderen Vermer
 – sofern diese Qualität und Lesbarkeit als zufriedenstellend erachten – wie die
 Originalpapiere angenommen.
 
-102
-
-Gemeinsame Versandverfahren
+103
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Titel II: In den einzelnen Feldern zu machende Angaben
 I. Förmlichkeiten im Abgangsland
@@ -6708,11 +6735,9 @@ SL
 
 Razno
 
-103
+104
 
-0.631.242.04
-
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 –
 
@@ -6750,6 +6775,8 @@ NO
 
 Diverse
 
+0.631.242.04
+
 in dieses Feld einzutragen und dass der Versandanmeldung ein Verzeichnis der
 Versender beizufügen ist.
 Feld 3: Vordrucke
@@ -6779,11 +6806,11 @@ Feld 2 vorgesehenen Vermerke einzutragen und der Versandanmeldung ein Verzeichni
 Die Vertragsparteien können zulassen, dass dieses Feld nicht ausgefüllt wird, wenn
 der Empfänger ausserhalb des Gebiets der Vertragsparteien ansässig ist.
 Die Angabe der Kennnummer ist in diesem Stadium freigestellt.
-104
-
-Gemeinsame Versandverfahren
+105
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Feld 15: Versendungs-/Ausfuhrland
 Anzugeben ist das Land, aus dem die Waren versendet/ausgeführt werden.
@@ -6817,11 +6844,11 @@ Hinsichtlich der Angabe des Kennzeichens ist die Benutzung des Feldes den Vertra
 Die Angabe der Staatszugehörigkeit ist obligatorisch.
 Die Angabe des Kennzeichens und der Staatszugehörigkeit entfällt jedoch bei Beförderungen im Eisenbahnverkehr oder durch festinstallierte Transporteinrichtungen.
 
-105
+106
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Anzugeben sind die Art (Lastkraftwagen, Schiff, Waggon, Flugzeug) und das Kennzeichen (zum Beispiel durch Angabe der Zulassungsnummer oder des Namens) des
 aktiven (d.h. des ziehenden oder schiebenden) Beförderungsmittels, das voraussichtlich beim Überschreiten der Grenze der Vertragspartei benutzt wird, in der die
@@ -6898,9 +6925,11 @@ LV
 
 Berams
 
-106
+107
 
-Gemeinsame Versandverfahren
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 –
 
@@ -6980,8 +7009,6 @@ NO
 
 Bulk
 
-0.631.242.04
-
 Auf jeden Fall ist die handelsübliche Bezeichnung der Waren anzugeben. Diese
 muss die zu ihrer Identifizierung erforderlichen Angaben enthalten. Ist das Feld 33
 «Warennummer» auszufüllen, so muss diese Bezeichnung so genau sein, dass eine
@@ -7009,11 +7036,11 @@ bezieht.
 
 Anzugeben ist der Code für die betreffenden Waren.
 
-107
+108
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Auf in einem EFTA-Land erstellten Versandanmeldungen T2 und T2F muss dieses
 Feld nur ausgefüllt werden, wenn die vorausgehende Versandanmeldung die Warennummer enthält.
@@ -7117,10 +7144,11 @@ Diverse
 PL
 
 Różne
+109
 
-108
+0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
 
 –
 
@@ -7170,8 +7198,6 @@ NO
 
 Diverse
 
-0.631.242.04
-
 Feld 44: Besondere Vermerke – Vorgelegte Unterlagen – Bescheinigungen und
 Genehmigungen
 Einzutragen sind Angaben, die im Versendungs-/Ausfuhrland gegebenenfalls auf
@@ -7194,11 +7220,11 @@ Versandverfahren zuständigen Zollstellen aufgeführt. Nach der Zollstelle ist d
 entsprechende Ländercode einzutragen.
 Feld 52: Sicherheit
 Anzugeben ist die Art der Sicherheitsleistung oder die Befreiung von der Sicherheitsleistung für das betreffende Versandverfahren nach dem hierfür vorgesehenen
-Code; ferner sind gegebenenfalls anzugeben die Nummer der Bürgschaftsbescheini109
+Code; ferner sind gegebenenfalls anzugeben die Nummer der Bürgschaftsbescheini110
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 gung, der Bescheinigung über die Befreiung von der Sicherheitsleistung oder des
 Einzelsicherheitstitels sowie die Stelle der Bürgschaftsleistung.
@@ -7235,11 +7261,11 @@ Feld 56: Andere Ereignisse während der Beförderung – Sachverhalt und getroff
 Massnahmen
 Dieses Feld ist nach Massgabe der Verpflichtungen im Rahmen des Versandverfahrens auszufüllen.
 
-110
-
-Gemeinsame Versandverfahren
+111
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Wurden die Waren auf einen Auflieger verladen und wird während der Beförderung
 die Zugmaschine ohne Behandlung oder Umladung der Waren ausgewechselt, so
@@ -7280,12 +7306,11 @@ die Kurzbezeichnung der verschiedenen Ergänzungsvordrucke sind in Feld
 31 «Packstücke und Warenbezeichnung» des verwendeten Vordrucks für die
 Versandanmeldung oder das Versandpapier T2L zu vermerken.
 
-111
+112
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
-
 Anhang A 8
 
 Merkblatt zu den Vordrucken für die Ausstellung
@@ -7315,9 +7340,11 @@ Die Benutzung dieses Feldes ist den Vertragsparteien freigestellt. Anzugeben sin
 Name und Vorname oder Firma und vollständige Anschrift des Beteiligten. Bezüglich der Kennnummer (dem Beteiligten von den zuständigen Behörden für steuerliche, statistische oder sonstige Zwecke zugeteilte Nummer) kann das Merkblatt von
 den Vertragsparteien ergänzt werden. Bei Sammelsendungen können die Vertragsparteien vorsehen, dass einer der nachstehenden Vermerke
 
-112
+113
 
-Gemeinsame Versandverfahren
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 –
 
@@ -7451,8 +7478,6 @@ NO
 
 Diverse
 
-0.631.242.04
-
 in dieses Feld einzutragen und dass der Versandanmeldung ein Verzeichnis der
 Versender beizufügen ist.
 Feld 3: Vordrucke
@@ -7467,11 +7492,11 @@ mit 2/3 und der zweite Vordruck T2L bis mit 3/3 zu bezeichnen.
 Feld 4: Ladelisten
 Anzugeben ist die Anzahl der beigefügten Ladelisten.
 
-113
+114
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Feld 5: Positionen
 Anzugeben ist die Gesamtanzahl der auf dem Versandpapier T2L aufgeführten
@@ -7616,11 +7641,11 @@ Avsender
 Bezüglich der Kennnummer (dem Beteiligten von den zuständigen Behörden für
 steuerliche, statistische oder sonstige Zwecke zugeteilte Nummer) kann das Merkblatt von den betreffenden Ländern ergänzt werden.
 
-114
-
-Gemeinsame Versandverfahren
+115
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Feld 31: Packstücke und Warenbezeichnung; Zeichen und Nummern –
 Container Nr. – Anzahl und Art
@@ -7766,11 +7791,11 @@ Einreihung der Waren möglich ist. Dieses Feld muss ausserdem die auf Grund
 etwaiger spezifischer Regelungen (Verbrauchsteuern usw.) verlangten Angaben
 enthalten. Werden die Waren in Containern befördert, so sind in diesem Feld ausserdem die Nummern der Container anzugeben.
 
-115
+116
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Feld 32: Positionsnummer
 Anzugeben ist die laufende Nummer der betreffenden Warenposition im Verhältnis
@@ -7807,11 +7832,12 @@ Vorbehaltlich etwaiger besonderer Vorschriften über den Einsatz von Datenverarb
 des Beteiligten sowie sein Name und Vorname erscheinen. Handelt es sich bei dem
 Beteiligten um eine juristische Person, so hat der Unterzeichner neben seiner Unterschrift und seinem Namen auch seine Stellung innerhalb der Firma anzugeben.
 
-116
-
-Gemeinsame Versandverfahren
+117
 
 0.631.242.04
+
+Zollordnung im allgemeinen
+
 Anhang A 9
 
 In den Vordrucken zur Ausstellung der Versandanmeldung
@@ -7878,11 +7904,11 @@ Anzugeben ist der Warencode, der mindestens aus dem sechsstelligen Code des Harm
 der Gemeinschaft ist jedoch der achtstellige Code der Kombinierten Nomenklatur
 anzugeben, wenn eine Gemeinschaftsbestimmung dies vorschreibt.
 
-117
+118
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Übrige Teilfelder
 Gegebenenfalls unter Verwendung anderer spezifischer Codes der Vertragsparteien
@@ -7920,8 +7946,6 @@ Island
 Norwegen
 Schweiz
 
-118
-
 BE
 CZ
 DK
@@ -7951,9 +7975,11 @@ IS
 NO
 CH
 
+119
+
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
 
 Feld 52: Sicherheit
 Angabe der Art der Sicherheitsleistung
@@ -8021,11 +8047,11 @@ Es sind die für Feld 51 vorgesehenen Codes zu verwenden.
 Feld 53: Bestimmungsstelle (und Land)
 Es sind die für Feld 51 vorgesehenen Codes zu verwenden.
 
-119
+120
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Anhang A 10
 
@@ -8047,11 +8073,12 @@ Eintragungen
 
 (Unterschrift)
 
-120
-
-Gemeinsame Versandverfahren
+121
 
 0.631.242.04
+
+Zollordnung im allgemeinen
+
 Anhang A 11
 
 Merkblatt zur Ladeliste
@@ -8095,11 +8122,11 @@ Titel II: Bemerkungen zu den einzelnen Flächen
 Wird die Ladeliste einer Versandanmeldung beigefügt, so trägt der Hauptverpflichtete in den oberen Teil die Kurzbezeichnung «T1», «T2» oder «T2F» ein.
 Wird die Ladeliste einem Versandpapier T2L beigefügt, so trägt der Beteiligte in
 den oberen Teil die Kurzbezeichnung «T2L» oder «T2LF» ein.
-121
+122
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 1.2 Unterer Teil
 In diesen Teil sind die in nachstehendem Titel III Absatz 4 genannten Angaben
@@ -8131,11 +8158,11 @@ Warenbezeichnung verwendet werden. Die laufende Nummer und die Kurzbezeichnung d
 (3) Die Ladeliste ist in gleicher Stückzahl vorzulegen wie der Vordruck, zu dem sie
 gehört.
 
-122
-
-Gemeinsame Versandverfahren
+123
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 (4) Bei der Eintragung der Versandanmeldung wird die Ladeliste mit derselben (4)
 Eintragungsnummer versehen wie der Vordruck, auf den sie sich bezieht. Diese
@@ -8151,11 +8178,11 @@ dieses Vordrucks zu vermerken.
 (6) Wird die Ladeliste einem Versandpapier T2L beigefügt, so gelten die Absätze 1
 bis 5 sinngemäss.
 
-123
+124
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Anhang A 12
 TC 10 – Grenzübergangsschein
@@ -8179,13 +8206,13 @@ Stempel
 der
 Behörden
 
-124
-
-Gemeinsame Versandverfahren
+125
 
 0.631.242.04
-Anhang A 13
 
+Zollordnung im allgemeinen
+
+Anhang A 13
 TC 11 – Eingangsbescheinigung
 
 Die Bestimmungsstelle ...................... bescheinigt, dass ihr das am .....................
@@ -8203,22 +8230,21 @@ Behörde
 
 1 Nichtzutreffendes streichen
 
-125
+126
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
-
 Anhang B 1
 
 Gemeinsames/Gemeinschaftliches Versandverfahren
 Bürgschaftsurkunde
 Einzelsicherheit
 I. Bürgschaftserklärung
-1. Der (die) Unterzeichnete57 .......................................................................................
-mit Wohnsitz (Sitz) in58 ................................................................................................
+1. Der (die) Unterzeichnete59 .......................................................................................
+mit Wohnsitz (Sitz) in60 ................................................................................................
 leistet hiermit bei der Stelle der Bürgschaftsleistung ...................................................
-bis zum Höchstbetrag von .............................................................................................
+bis zum Höchstbetrag von ............................................................................................
 selbstschuldnerische Bürgschaft gegenüber der Europäischen Gemeinschaft, bestehend aus dem Königreich Belgien, der Tschechischen Republik, dem Königreich
 Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen
 Republik, dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen,
@@ -8227,7 +8253,7 @@ Königreich der Niederlande, der Republik Österreich, der Republik Polen, der
 Portugiesischen Republik, der Republik Slowenien, der Slowakischen Republik, der
 Republik Finnland, dem Königreich Schweden, dem Vereinigten Königreich Grossbritannien und Nordirland sowie gegenüber der Republik Island, dem Königreich
 Norwegen, der Schweizerischen Eidgenossenschaft, dem Fürstentum Andorra und
-der Republik San Marino59 für die Beträge, die der Hauptverpflichtete60 ...................
+der Republik San Marino61 für die Beträge, die der Hauptverpflichtete62 ...................
 .......................................................................................................................................
 den genannten Ländern an Zöllen und anderen Abgaben sowohl bezüglich der
 Haupt- und Nebenverbindlichkeiten als auch der Kosten und der Zuschläge für die
@@ -8236,13 +8262,11 @@ nachstehend bezeichneten Waren, die in das gemeinschaftliche/gemeinsame Versandv
 .......................................................................................................................................
 .......................................................................................................................................
 zu der Bestimmungsstelle .............................................................................................
-57
-58
 59
-
 60
+61
 
-126
+62
 
 Name und Vorname oder Firmenbezeichnung.
 Vollständige Anschrift.
@@ -8253,9 +8277,11 @@ Versandverfahren.
 Name und Vorname oder Firmenbezeichnung und vollständige Anschrift des
 Hauptverpflichteten.
 
-Gemeinsame Versandverfahren
+127
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 überführt werden, mit Ausnahme von Geldstrafen oder Bussgeldern schuldet oder
 schulden wird.
@@ -8272,7 +8298,7 @@ entsprechen, der hierfür auf dem jeweiligen einzelstaatlichen Geld- und Kapital
 3. Diese Bürgschaftserklärung ist vom Tag ihrer Annahme durch die Zollstelle der
 Bürgschaftsleistung an verbindlich. Der (die) Unterzeichnete haftet weiter für die
 Erfüllung der Schuld, die im Verlauf des gemeinschaftlichen/gemeinsamen Versandverfahrens im Rahmen dieser Verpflichtung entstanden ist, wenn dieses Verfahren vor dem Zeitpunkt des Wirksamwerdens einer Kündigung der Bürgschaftsurkunde begonnen hat; dies gilt auch dann, wenn die Zahlung später gefordert wird.
-4. Für diese Bürgschaftserklärung begründet der (die) Unterzeichnete ein Wahldomizil61 in allen in Absatz 1 genannten Ländern:
+4. Für diese Bürgschaftserklärung begründet der (die) Unterzeichnete ein Wahldomizil63 in allen in Absatz 1 genannten Ländern:
 Land
 
 Name und Vorname oder Firma und vollständige Anschrift
@@ -8301,7 +8327,9 @@ Der (die) Unterzeichnete erkennt an, dass alle Förmlichkeiten oder Verfahrensma
 schriftlich vorgenommen werden, insbesondere Postsendungen und Zustellungen,
 für ihn (sie) verbindlich sind.
 
-61
+63
+
+128
 
 Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der
 Bürge in diesem Land einen Zustellungsbevollmächtigten zu benennen; die in Punkt 4
@@ -8309,11 +8337,9 @@ Unterabsätze 2 und 4 vorgesehenen Verpflichtungen sind entsprechend zu vereinba
 Für Rechtsstreitigkeiten aus dieser Bürgschaft ist das Gericht zuständig, in dessen Bezirk
 sich das Wahldomizil oder der Wohnsitz (Sitz) des Zustellungsbevollmächtigten befindet.
 
-127
-
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Der (die) Unterzeichnete erkennt als Gerichtsstand den Ort der Gerichte der Wahldomizile an.
 Der (die) Unterzeichnete verpflichtet sich, die Wahldomizile beizubehalten oder
@@ -8321,38 +8347,39 @@ eines oder mehrere dieser Wahldomizile nur nach vorheriger Unterrichtung der
 Stelle der Bürgschaftsleistung zu ändern.
 (Ort) ....................................................... ,
 
-den .........................................................
+den ..........................................................
 
-(Unterschrift)62 .............................................................................................................
+(Unterschrift)64 .............................................................................................................
 II. Annahme durch die Stelle der Bürgschaftsleistung
 Stelle der Bürgschaftsleistung ......................................................................................
 Bürgschaftserklärung angenommen am ............................ für das gemeinschaftliche/
 gemeinsame Versandverfahren mit der Versandanmeldung Nr. ..................................
-vom ............................................ 63
+vom .............................................65
 (Stempel und Unterschrift) ...........................................................................................
 
-62
+64
 
-63
-
-128
+65
 
 Vor seiner Unterschrift muss der Unterzeichner handschriftlich vermerken: «Für die
 Übernahme der Bürgschaft in Höhe von …», wobei er den Betrag in Worten anzugeben
 hat.
 Von der Abgangsstelle auszufüllen.
 
-Gemeinsame Versandverfahren
+129
 
 0.631.242.04
+
+Zollordnung im allgemeinen
+
 Anhang B 2
 
 Gemeinsames/Gemeinschaftliches Versandverfahren
 Bürgschaftsurkunde
 Einzelsicherheit
 I. Bürgschaftserklärung mit Sicherheitstiteln
-1. Der (die) Unterzeichnete64 .......................................................................................
-mit Wohnsitz (Sitz) in65 ................................................................................................
+1. Der (die) Unterzeichnete66 .......................................................................................
+mit Wohnsitz (Sitz) in67 ................................................................................................
 leistet hiermit bei der Stelle der Bürgschaftsleistung ...................................................
 selbstschuldnerische Bürgschaft gegenüber der Europäischen Gemeinschaft, bestehend aus dem Königreich Belgien, der Tschechischen Republik, dem Königreich
 Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen
@@ -8361,8 +8388,8 @@ dem Grossherzogtum Luxemburg, der Republik Ungarn, der Republik Malta, dem
 Königreich der Niederlande, der Republik Österreich, der Republik Polen, der
 Portugiesischen Republik, der Republik Slowenien, der Slowakischen Republik, der
 Republik Finnland, dem Königreich Schweden, dem Vereinigten Königreich Grossbritannien und Nordirland sowie gegenüber der Republik Island, dem Königreich
-Norwegen, der Schweizerischen Eidgenossenschaft, dem Fürstentum Andorra66 und
-der Republik San Marino67 ...........................................................................................
+Norwegen, der Schweizerischen Eidgenossenschaft, dem Fürstentum Andorra68 und
+der Republik San Marino69 ...........................................................................................
 
 ..........................................................................................................................
 für die Beträge, die der Hauptverpflichtete den genannten Ländern an Zöllen und
@@ -8376,21 +8403,21 @@ Punkt 1 genannten Staaten die geforderten Beträge bis zu dem angeführten Höch
 oder ein anderer Beteiligter vor Ablauf dieser Frist nicht den zuständigen Behörden
 gegenüber nachgewiesen hat, dass das betreffende Verfahren beendet wurde.
 
-64
-65
 66
 67
+68
+69
+
+130
 
 Name und Vorname oder Firmenbezeichnung.
 Vollständige Anschrift.
 Nur für Beförderungen im gemeinschaftlichen Versandverfahren.
 Nur für Beförderungen im gemeinschaftlichen Versandverfahren.
 
-129
-
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Die zuständigen Behörden können aus für stichhaltig erachteten Gründen auf Antrag
 des (der) Beteiligten die Frist von dreissig Tagen nach der ersten schriftlichen Aufforderung, innerhalb welcher der (die) Unterzeichnete die geforderten Beträge zu
@@ -8402,7 +8429,7 @@ Erfüllung der aufgrund von gemeinschaftlichen/gemeinsamen Versandverfahren im
 Rahmen dieser Verpflichtung entstandenen Schuld, wenn diese Verfahren vor dem
 Zeitpunkt des Wirksamwerdens einer Kündigung begonnen haben; dies gilt auch
 dann, wenn die Zahlung später gefordert wird.
-4. Für diese Bürgschaftserklärung begründet der (die) Unterzeichnete ein Wahldomizil68 in allen in Absatz 1 genannten Ländern:
+4. Für diese Bürgschaftserklärung begründet der (die) Unterzeichnete ein Wahldomizil70 in allen in Absatz 1 genannten Ländern:
 Land
 
 Name und Vorname oder Firma und vollständige Anschrift
@@ -8436,14 +8463,12 @@ eines oder mehrere dieser Wahldomizile nur nach vorheriger Unterrichtung der
 Stelle der Bürgschaftsleistung zu ändern.
 (Ort) ....................................................... ,
 
-den .........................................................
+den ..........................................................
 
-(Unterschrift)69 .............................................................................................................
-68
+(Unterschrift)71 .............................................................................................................
+70
 
-69
-
-130
+71
 
 Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der
 Bürge in diesem Land einen Zustellungsbevollmächtigten zu benennen; die in Punkt 4
@@ -8453,20 +8478,22 @@ sich das Wahldomizil oder der Wohnsitz (Sitz) des Zustellungsbevollmächtigten b
 Vor seiner Unterschrift muss der Unterzeichner handschriftlich vermerken: «Für die
 Übernahme der Bürgschaft».
 
-Gemeinsame Versandverfahren
-
-0.631.242.04
-
-II. Annahme durch die Stelle der Bürgschaftsleistung
-Stelle der Bürgschaftsleistung ......................................................................................
-Bürgschaftserklärung angenommen am .......................................................................
-(Stempel und Unterschrift) ...........................................................................................
-
 131
 
 0.631.242.04
 
 Zollordnung im allgemeinen
+
+II. Annahme durch die Stelle der Bürgschaftsleistung
+Stelle der Bürgschaftsleistung ......................................................................................
+Bürgschaftserklärung angenommen am ........................................................................
+(Stempel und Unterschrift) ...........................................................................................
+
+132
+
+0.631.242.04
+
+Gemeinsame Versandverfahren
 
 Anhang B 3
 (Vorderseite)
@@ -8504,26 +8531,28 @@ eingetragen am ..................................... unter der Nr. .............
 bei der Stelle: .......................................................................................................
 
 Stempel
-1 Nichtzutreffendes streichen
-
-132
 
 Unterschrift
 
-Gemeinsame Versandverfahren
+1 Nichtzutreffendes streichen
+
+133
 
 0.631.242.04
+
+Zollordnung im allgemeinen
+
 Anhang B 4
 
 Gemeinsames/Gemeinschaftliches Versandverfahren
 Bürgschaftsurkunde
 Gesamtbürgschaft
 I. Bürgschaftserklärung
-1. Der (die) Unterzeichnete70 .......................................................................................
-mit Wohnsitz (Sitz) in71 ................................................................................................
+1. Der (die) Unterzeichnete72 .......................................................................................
+mit Wohnsitz (Sitz) in73 ................................................................................................
 leistet hiermit bei der Stelle der Bürgschaftsleistung ...................................................
-bis zum Höchstbetrag von ............................................................................................
-der 100 %/50 %/30 %72 des Referenzbetrags entspricht ..............................................
+bis zum Höchstbetrag von .............................................................................................
+der 100 %/50 %/30 %74 des Referenzbetrags entspricht ..............................................
 selbstschuldnerische Bürgschaft gegenüber der Europäischen Gemeinschaft, bestehend aus dem Königreich Belgien, der Tschechischen Republik, dem Königreich
 Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen
 Republik, dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen,
@@ -8532,19 +8561,21 @@ Königreich der Niederlande, der Republik Österreich, der Republik Polen, der
 Portugiesischen Republik, der Republik Slowenien, der Slowakischen Republik, der
 Republik Finnland, dem Königreich Schweden, dem Vereinigten Königreich Grossbritannien und Nordirland sowie gegenüber der Republik Island, dem Königreich
 Norwegen, der Schweizerischen Eidgenossenschaft, dem Fürstentum Andorra und
-der Republik San Marino73 für die Beträge, die der Hauptverpflichtete74 ...................
+der Republik San Marino75 für die Beträge, die der Hauptverpflichtete76 ...................
 .......................................................................................................................................
 den genannten Ländern an Zöllen und anderen Abgaben für die in das gemeinschaftliche/gemeinsame Versandverfahren überführten Waren - mit Ausnahme von Geldstrafen oder Bussgeldern – schuldet oder schulden wird, und zwar sowohl bezüglich
 der Haupt- und Nebenverbindlichkeiten als auch der Kosten und der Zuschläge.
 2. Der (die) Unterzeichnete verpflichtet sich, binnen einer Frist von dreissig Tagen
 nach der ersten schriftlichen Aufforderung durch die zuständigen Behörden der in
 Punkt 1 genannten Länder die geforderten Beträge bis zu dem angeführten Höchstbetrag ohne Aufschub zu zahlen, sofern er (sie) oder ein anderer Beteiligter vor
-70
-71
 72
 73
-
 74
+75
+
+76
+
+134
 
 Name und Vorname oder Firmenbezeichnung.
 Vollständige Anschrift.
@@ -8556,11 +8587,9 @@ Versandverfahren.
 Name und Vorname oder Firmenbezeichnung und vollständige Anschrift des
 Hauptverpflichteten.
 
-133
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Ablauf dieser Frist nicht den zuständigen Behörden gegenüber nachgewiesen hat,
 dass das betreffende Verfahren ordnungsgemäss beendet wurde.
@@ -8577,7 +8606,7 @@ Bürgschaftsleistung an verbindlich. Der (die) Unterzeichnete haftet weiter für
 Erfüllung der Schuld, die im Verlauf von gemeinschaftlichen/gemeinsamen Versandverfahren im Rahmen dieser Verpflichtung entstanden ist, wenn diese Verfahren
 vor dem Zeitpunkt des Wirksamwerdens einer Kündigung begonnen haben; dies gilt
 auch dann, wenn die Zahlung später gefordert wird.
-4. Für diese Bürgschaftserklärung begründet der (die) Unterzeichnete ein Wahldomizil75 in allen in Absatz 1 genannten Ländern:
+4. Für diese Bürgschaftserklärung begründet der (die) Unterzeichnete ein Wahldomizil77 in allen in Absatz 1 genannten Ländern:
 Land
 
 Name und Vorname oder Firma und vollständige Anschrift
@@ -8606,9 +8635,7 @@ Der (die) Unterzeichnete erkennt an, dass alle Förmlichkeiten oder Verfahrensma
 schriftlich vorgenommen werden, insbesondere Postsendungen und Zustellungen,
 für ihn (sie) verbindlich sind.
 Der (die) Unterzeichnete erkennt als Gerichtsstand den Ort der Gerichte der Wahldomizile an.
-75
-
-134
+77
 
 Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der
 Bürge in diesem Land einen Zustellungsbevollmächtigten zu benennen; die in Punkt 4
@@ -8616,34 +8643,36 @@ Unterabsätze 2 und 4 vorgesehenen Verpflichtungen sind entsprechend zu vereinba
 Für Rechtsstreitigkeiten aus dieser Bürgschaft ist das Gericht zuständig, in dessen Bezirk
 sich das Wahldomizil oder der Wohnsitz (Sitz) des Zustellungsbevollmächtigten befindet.
 
+135
+
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
 
 Der (die) Unterzeichnete verpflichtet sich, die Wahldomizile beizubehalten oder
 eines oder mehrere dieser Wahldomizile nur nach vorheriger Unterrichtung der
 Stelle der Bürgschaftsleistung zu ändern.
 (Ort) ....................................................... ,
 
-den ..........................................................
+den .........................................................
 
-(Unterschrift)76 .............................................................................................................
+(Unterschrift)78 .............................................................................................................
 II. Annahme durch die Stelle der Bürgschaftsleistung
 Stelle der Bürgschaftsleistung ......................................................................................
-Bürgschaftserklärung angenommen am .......................................................................
+Bürgschaftserklärung angenommen am ........................................................................
 (Stempel und Unterschrift) ...........................................................................................
 
-76
+78
+
+136
 
 Vor seiner Unterschrift muss der Unterzeichner handschriftlich vermerken: «Für die
 Übernahme der Bürgschaft in Höhe von …», wobei er den Betrag in Worten anzugeben
 hat.
 
-135
-
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Anhang B 5
 (Vorderseite)
@@ -8691,11 +8720,11 @@ Bürgschaftsleistung)
 
 (*) nur für gemeinschaftliche Versandverfahren
 
-136
+137
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
 
 Anhang B 5
 (Rückseite)
@@ -8704,6 +8733,8 @@ Anhang B 5
 und Unterschriftsprobe der ermächtigten Person
 
 1
+
+138
 
 12. Unterschrift des
 Hauptverpflichteten1
@@ -8717,11 +8748,9 @@ Hauptverpflichteten1
 Handelt es sich beim Hauptverpflichteten um eine juristische Person, so hat der Unterzeichner in Feld 12 nach seiner Unterschrift seinen Namen, seinen Vornamen und seine
 Stellung innerhalb der Firma anzugeben.
 
-137
-
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Anhang B 6
 (Vorderseite)
@@ -8766,11 +8795,11 @@ Bürgschaftsleistung)
 
 (*) nur für gemeinschaftliche Versandverfahren
 
-138
+139
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
 
 Anhang B 6
 (Rückseite)
@@ -8779,6 +8808,8 @@ Anhang B 6
 und Unterschriftsprobe der ermächtigten Person
 
 1
+
+140
 
 11. Unterschrift des
 Hauptverpflichteten1
@@ -8792,12 +8823,9 @@ Hauptverpflichteten1
 Handelt es sich beim Hauptverpflichteten um eine juristische Person, so hat der Unterzeichner in Feld 11 nach seiner Unterschrift seinen Namen, seinen Vornamen und seine
 Stellung innerhalb der Firma anzugeben.
 
-139
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
-
 Anhang B 7
 
 Merkblatt zur Bürgschaftsbescheinigung und zur
@@ -8928,9 +8956,11 @@ SV
 
 Begränsad giltighet
 
-140
+141
 
-Gemeinsame Versandverfahren
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 –
 
@@ -8949,8 +8979,6 @@ Takmarkað gildissvið
 NO
 
 Begrenset gyldighet
-
-0.631.242.04
 
 1.2.2 Hat sich der Hauptverpflichtete verpflichtet, die Versandanmeldung nur bei
 einer einzigen Abgangsstelle abzugeben, so ist die Bezeichnung dieser Stelle in
@@ -8974,12 +9002,11 @@ von der Untersagung der Gesamtbürgschaft
 Die entsprechenden Modalitäten und Vermerke sind unter Nummer 4 des
 Anhangs IV der Anlage I aufgeführt.
 
-141
+142
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
-
 Anhang C 1
 
 Sonderstempel
@@ -8991,11 +9018,12 @@ Sonderstempel
 5. Zugelassener Versender
 6. Bewilligung
 
-142
-
-Gemeinsame Versandverfahren
+143
 
 0.631.242.04
+
+Zollordnung im allgemeinen
+
 Anhang C 2
 
 Aufkleber
@@ -9003,12 +9031,11 @@ Aufkleber
 
 Farben: schwarz auf grün.
 
-143
+144
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
-
 Anhang D 1
 
 Merkblatt zur Verwendung von Versandanmeldungen
@@ -9048,11 +9075,11 @@ Die fakultativen zwei Punkte vor der Längenkennung zeigen an, dass die Daten
 keine festgelegte, jedoch höchstens die in der Längenkennung angegebene Zahl von
 Ziffern haben. Ein Komma in der Längenkennung (z.B. 8,6) bedeutet, dass das
 
-144
-
-Gemeinsame Versandverfahren
+145
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Attribut eine Dezimalzahl beinhalten kann, wobei die Ziffer vor dem Komma die
 Gesamtlänge des Attributs und die Ziffer nach dem Komma die Gesamtzahl der
@@ -9111,15 +9138,15 @@ Verschluss-Kennung
 Sicherheit
 –
 
+146
+
 Zeichen der Sicherheit
 – Gültigkeitsbeschränkung EG
 – Gültigkeitsbeschränkung nicht EG
 
-145
-
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 B. Bemerkungen zu den einzelnen Daten der Versandanmeldung
 Versandvorgang
@@ -9181,14 +9208,14 @@ Attribut «Bestimmungsland» der Datengruppe «WARE» nicht zu verwenden. Wird
 mehr als ein Bestimmungsland angemeldet, ist dieses Attribut der Datengruppe
 «VERSANDVORGANG» nicht zu verwenden, sondern das Attribut «Bestimmungsland» der Datengruppe «WARE».
 
-146
+147
 
-Gemeinsame Versandverfahren
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 Kennzeichen beim Abgang
 Art/Länge:
-
-0.631.242.04
 
 (Feld 18)
 
@@ -9259,11 +9286,11 @@ n ..2
 Die Verwendung des Attributs ist den Vertragsparteien nach Massgabe des Anhangs
 A7 freigestellt.
 
-147
+148
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 inländischer Verkehrszweig
 Art/Länge:
@@ -9326,14 +9353,14 @@ Attribut nicht verwendet werden. Die Attribute «vereinbarter Warenort»/«Code 
 vereinbarten Ort», «bewilligter Warenort» und «Abfertigungsstelle» können nicht
 gleichzeitig verwendet werden.
 
-148
+149
 
-Gemeinsame Versandverfahren
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 Abfertigungsstelle
 Art/Länge:
-
-0.631.242.04
 
 (Feld 30)
 an ..17
@@ -9395,11 +9422,11 @@ Die Datengruppe wird verwendet, wenn nur ein Versender angemeldet wird. In
 diesem Fall kann die Datengruppe «BETEILIGTER Versender» der Datengruppe
 «WARE» nicht verwendet werden.
 
-149
+150
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Name
 
@@ -9474,11 +9501,11 @@ an ..35
 
 Das Attribut ist zu verwenden.
 
-150
+151
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
 
 Strasse und Hausnummer
 Art/Länge:
@@ -9553,11 +9580,11 @@ Das Attribut ist zu verwenden, wenn mehr als ein Versendungsland angemeldet
 wird. Hierbei sind die Ländercodes in Anhang D2 zu verwenden. Das Attribut
 «Versendungsland» der Datengruppe «VERSANDVORGANG» kann nicht verwendet werden. Wird nur ein Versendungsland angemeldet, ist das entsprechende Attribut der Datengruppe «VERSANDVORGANG» zu verwenden.
 
-151
+152
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Bestimmungsland
 Art/Länge:
@@ -9616,11 +9643,11 @@ n ..11,3
 
 Die Verwendung dieses Attributs ist den Vertragsparteien freigestellt.
 
-152
+153
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
 
 – Beteiligter Versender
 Zahl:
@@ -9700,11 +9727,11 @@ Die Datengruppe ist zu verwenden, wenn mehr als ein Empfänger angemeldet wird
 und das Attribut «Bestimmungsland» der Datengruppe «WARE» ein «Land» im
 Sinne des Übereinkommens enthält. Wird nur ein Empfänger angemeldet, kann die
 Datengruppe «BETEILIGTER Empfänger» der Datengruppe «WARE» nicht verwendet werden.
-153
+154
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Name
 
@@ -9789,14 +9816,14 @@ Zahl:
 
 Die Datengruppe ist zu verwenden, wenn die Versandanmeldung Waren des
 Anhangs I der Anlage I betrifft.
-154
+155
 
-Gemeinsame Versandverfahren
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 Code der empfindlichen Ware
 Art/Länge:
-
-0.631.242.04
 
 (Feld 31)
 
@@ -9865,11 +9892,11 @@ Das Attribut ist zu verwenden, wenn das Attribut «Art der Packstücke» den Cod
 «lose» (NE) gemäss Anhang D2 enthält. Andernfalls kann dieses Attribut nicht
 verwendet werden.
 
-155
+156
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 – Hinweis auf Vorpapiere
 Zahl:
@@ -9937,15 +9964,15 @@ Es ist der Code in Anhang D2 zu verwenden.
 Zeichen der Unterlage
 Art/Länge:
 
-156
+(Feld 44)
 
 an ..20
 
-(Feld 44)
-
-Gemeinsame Versandverfahren
+157
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Zeichen der Unterlage SPR
 Art/Länge:
@@ -10008,13 +10035,13 @@ Land» zu verwenden. Diese beiden Attribute können nicht gleichzeitig verwendet
 werden. In anderen Fällen kann das Attribut nicht verwendet werden. Wird das
 Attribut verwendet, ist der Ländercode gemäss Anhang D2 zu verwenden.
 
-157
+158
 
-0.631.242.04
-
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Text
+
+0.631.242.04
 
 (Feld 44)
 
@@ -10089,13 +10116,13 @@ a2
 Die Ländercodes in Anhang D2 sind zu verwenden, wenn das Attribut «Kennnummer des Beteiligten» verwendet wird und die anderen Attribute dieser Datengruppe
 dem System noch nicht bekannt sind.
 
-158
-
-Gemeinsame Versandverfahren
-
-PLZ
+159
 
 0.631.242.04
+
+Zollordnung im allgemeinen
+
+PLZ
 
 (Feld 50)
 
@@ -10166,18 +10193,16 @@ Zahl:
 Die Datengruppe ist mindestens einmal zu verwenden, wenn als Abgangsort und als
 Bestimmungsort Orte in verschiedenen Vertragsparteien angemeldet werden.
 
-159
+160
+
+Gemeinsame Versandverfahren
+
+Kennnummer
+Art/Länge:
 
 0.631.242.04
 
-Zollordnung im allgemeinen
-
-Kennnummer
-
 (Feld 51)
-
-Art/Länge:
-
 an8
 
 Es ist der Code in Anhang D2 zu verwenden.
@@ -10249,14 +10274,14 @@ Zahl:
 Die Datengruppe ist zu verwenden, wenn die Anmeldung von einem zugelassenen
 Versender abgegeben wird, sofern die ihm erteilte Bewilligung dafür die Verwendung von Verschlüssen vorsieht, oder wenn dem Hauptverpflichteten eine Bewilligung zur Verwendung von besonderen Verschlüssen erteilt worden ist.
 
-160
+161
 
-Gemeinsame Versandverfahren
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 Verschluss-Anzahl
 Art/Länge:
-
-0.631.242.04
 
 (Feld D)
 n ..4
@@ -10317,11 +10342,11 @@ diesem Fall kann das Attribut ‹andere Zeichen der Sicherheit› nicht verwende
 werden.
 Die ‹Nummer der Sicherheit› wird von der Stelle der Bürgschaftsleistung zur Kennzeichnung der einzelnen Sicherheitsleistungen vergeben und ist wie folgt strukturiert:
 
-161
+162
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Feld
 
@@ -10402,11 +10427,11 @@ an4
 Das Attribut ist zu verwenden, wenn das Attribut ‹Nummer der Sicherheit› verwendet wird; andernfalls ist den Ländern die Verwendung dieses Attributs freigestellt. Je
 nach Art der Sicherheitsleistung wird die Nummer von der Stelle der Bürgschafts-
 
-162
-
-Gemeinsame Versandverfahren
+163
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 leistung, dem Sicherungsgeber oder dem Hauptverpflichteten vergeben, um eine
 bestimmte Sicherheitsleistung zu schützen.
@@ -10440,11 +10465,11 @@ Es sind die Ländercodes in Anhang D2 zur Angabe der betroffenen Vertragspartei
 zu verwenden. Der Code eines Mitgliedstaates der Europäischen Gemeinschaft kann
 nicht verwendet werden.
 
-163
+164
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Anhang D 2
 
@@ -10508,7 +10533,6 @@ Ballon, ungeschützt
 Bandspule
 Barren
 Barren, im Bündel/Bund
-164
 
 AE
 AP
@@ -10522,8 +10546,11 @@ BF
 SO
 IN
 IZ
+165
 
-Gemeinsame Versandverfahren
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 Becher
 Behälter
@@ -10573,7 +10600,8 @@ Dose, zylindrisch
 Eimer
 Einmachglas
 
-0.631.242.04
+166
+
 CU
 BI
 MW
@@ -10622,9 +10650,8 @@ CX
 BJ
 JR
 
-165
+Gemeinsame Versandverfahren
 
-0.631.242.04
 Einzelabpackung
 Fass («Barrel»)
 Fass («Butt»)
@@ -10673,10 +10700,7 @@ Hülse
 Jutesack
 Käfig
 
-166
-
-Zollordnung im allgemeinen
-
+0.631.242.04
 ZZ
 BA
 BU
@@ -10725,7 +10749,11 @@ SY
 JT
 CG
 
-Gemeinsame Versandverfahren
+167
+
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 Käfig, Commonwealth Handling Equipment Pool (CHEP)
 Käfig, Rolle
@@ -10775,7 +10803,8 @@ Kiste, Stahl
 Koffer
 Konservendose
 
-0.631.242.04
+168
+
 DG
 CW
 CI
@@ -10824,11 +10853,7 @@ SS
 TR
 TN
 
-167
-
-0.631.242.04
-
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Korb
 Korb, mit Henkel, Holz
@@ -10878,8 +10903,7 @@ Massengutbehälter, mittelgross, Stahl, beaufschlagt mit mehr als 10 kpa
 Massengutbehälter, mittelgross, Stahl, Flüssigkeit
 Massengutbehälter, mittelgross, starrer Kunststoff
 
-168
-
+0.631.242.04
 BK
 HB
 HC
@@ -10926,9 +10950,11 @@ WG
 WK
 AA
 
-Gemeinsame Versandverfahren
+169
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Massengutbehälter, mittelgross, starrer Kunststoff, frei stehend, Feststoffe
 Massengutbehälter, mittelgross, starrer Kunststoff, frei stehend, Flüssigkeiten
@@ -10975,6 +11001,8 @@ Oxhoft
 Päckchen
 Packung, Schlauch
 
+170
+
 ZF
 ZK
 ZH
@@ -11010,9 +11038,8 @@ HG
 PA
 IF
 
-169
+Gemeinsame Versandverfahren
 
-0.631.242.04
 Packung, Display, Holz
 Packung, Display, Kunststoff
 Packung, Display, Metall
@@ -11061,10 +11088,7 @@ Stämme, im Bündel/Bund
 Steige (crate, shallowed)
 Stiege (crate, framed)
 
-170
-
-Zollordnung im allgemeinen
-
+0.631.242.04
 IA
 IC
 ID
@@ -11113,7 +11137,11 @@ LZ
 SC
 FD
 
-Gemeinsame Versandverfahren
+171
+
+0.631.242.04
+
+Zollordnung im allgemeinen
 
 Tiertransportbox
 Streichholzschachtel
@@ -11162,7 +11190,8 @@ Zusammengesetzte Verpackung, Glasbehälter in Stahlkiste
 Zusammengesetzte Verpackung, Glasbehälter in Stahltrommel
 Zusammengesetzte Verpackung, Kunststoffbehälter
 
-0.631.242.04
+172
+
 PF
 MX
 TI
@@ -11209,11 +11238,9 @@ YP
 YN
 6H
 
-171
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Zusammengesetzte Verpackung, Kunststoffbehälter in Aluminiumkiste
 Zusammengesetzte Verpackung, Kunststoffbehälter in Aluminiumtrommel
@@ -11297,15 +11324,17 @@ Anwendung finden.
 7. Codes der vorgelegten Unterlagen/Bescheinigungen
 (Numerische Codes aus dem UN-Handbuch für den elektronischen Datenaustausch
 für Verwaltung, Handel und Verkehr (EDIFACT): Liste der Codes für die Datenelemente 1001, Dokumenten-/Nachrichtenname, codiert)
+Konformitätsbescheinigung
+Qualitätszeugnis
 
-172
-
-Gemeinsame Versandverfahren
+2
+3
+173
 
 0.631.242.04
 
-Konformitätsbescheinigung
-Qualitätszeugnis
+Zollordnung im allgemeinen
+
 Warenverkehrsbescheinigung A.TR.1
 Containerliste
 Packliste
@@ -11343,9 +11372,10 @@ TIF-Vordruck
 Carnet TIR
 Warenverkehrsbescheinigung EUR 1
 Carnet ATA
+Sonstige
 
-2
-3
+174
+
 18
 235
 271
@@ -11383,16 +11413,11 @@ Carnet ATA
 952
 954
 955
-
-173
+zzz
 
 0.631.242.04
 
-Zollordnung im allgemeinen
-
-Sonstige
-
-zzz
+Gemeinsame Versandverfahren
 
 8. Code für zusätzliche Angaben/besondere Vermerke
 Es sind folgende Codes zu verwenden:
@@ -11416,7 +11441,6 @@ DG2
 Ausfuhr
 
 Zusätzliche Codes für besondere Vermerke können auch auf nationaler Ebene festgelegt werden.
-
 9. Kennnummer der Zollstelle
 Feld
 
@@ -11446,11 +11470,11 @@ In Feld 2 ist ein sechsstelliger alphanumerischer Code einzugeben. Mit diesen se
 Stellen können die nationalen Verwaltungen gegebenenfalls auch eine Hierarchie
 der Zollstellen festlegen.
 
-174
+175
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
 
 Anhang D 3
 
@@ -11583,13 +11607,13 @@ Bemerkungen:
 Nr.
 Unterschrift:
 
-Stempel:
+176
 
-175
+Stempel:
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 1
 2 Versender/Ausführer
@@ -11647,14 +11671,13 @@ Ort und Land:
 Ort und Land:
 
 Kennz. und Staatsz. d. n. Bef.mittels:
+Ctr.
 
 Kennz. und Staatsz. d. n. Bef.mittels:
 
-Ctr.
-
-Ctr.
-
 (1) Kennz. d. neuen Containers:
+
+Ctr.
 
 (1) Einzutragen ist 1 wenn JA oder 0 wenn NEIN.
 F SICHTVER- Neue Verschlüsse: Anzahl:
@@ -11720,13 +11743,13 @@ Bemerkungen:
 Nr.
 Unterschrift:
 
-176
-
 Stempel:
+
+177
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
 
 Anhang D 4
 
@@ -11805,11 +11828,11 @@ Liste der Positionen)
 
 wird bei nur einer Warenposition nicht verwendet.
 
-177
+178
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 3. Feld rechts neben Feld 8:
 Name und Anschrift der Zollstelle, der der Rückschein des Versandbegleitdokuments zu übersenden ist.
@@ -11870,14 +11893,14 @@ Die Kontrollergebnisse sind der Abgangsstelle elektronisch zu übermitteln;
 2. Die tatsächliche Bestimmungsstelle entspricht der angemeldeten Bestimmungsstelle und ist nicht an das EDV-gestützte Versandverfahren angeschlossen:
 –
 
-178
-
 Die Kontrollergebnisse sind der Abgangsstelle durch Rücksendung des Exemplars B des Versandbegleitdokuments (gegebenenfalls einschliesslich der
 Liste der Positionen) zu übermitteln.
 
-Gemeinsame Versandverfahren
+179
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 3. Die angemeldete Bestimmungsstelle ist an das EDV-gestützte Versandverfahren
 angeschlossen, die tatsächliche Bestimmungsstelle jedoch nicht (Wechsel der Bestimmungsstelle):
@@ -11888,13 +11911,13 @@ Die Kontrollergebnisse sind der Abgangsstelle durch Übersendung einer Fotokopie
 4. Die angemeldete Bestimmungsstelle ist nicht an das EDV-gestützte Versandverfahren angeschlossen, die tatsächliche Bestimmungsstelle ist jedoch angeschlossen (Wechsel der Bestimmungsstelle):
 –
 
-Die Kontrollergebnisse sind der Abgangsstelle elektronisch zu übermitteln.
+180
 
-179
+Die Kontrollergebnisse sind der Abgangsstelle elektronisch zu übermitteln.
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Anhang D 5
 
@@ -11976,14 +11999,14 @@ Genehmigungen
 Versender / Ausführer
 (2)
 
-180
-
 Empfänger
 (8)
 
+181
+
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
 
 Liste der Positionen
 
@@ -12060,15 +12083,14 @@ Genehmigungen
 Versender / Ausführer
 (2)
 
+182
+
 Empfänger
 (8)
 
-181
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
-
 Anhang D 6
 
 Erläuterungen zur Liste der Positionen und
@@ -12117,12 +12139,13 @@ d)
 
 die übrigen Felder sind gemäss Anhang A7 gegebenenfalls unter Verwendung von Codes auszufüllen.
 
-182
-
-Gemeinsame Versandverfahren
+183
 
 0.631.242.04
-Anlage IV77
+
+Zollordnung im allgemeinen
+
+Anlage IV79
 
 Amtshilfe bei der Vollstreckung von Forderungen
 Ziel
@@ -12145,9 +12168,6 @@ Im Sinne dieser Anlage gelten als
 Geltungsbereich
 Art. 3
 Diese Anlage findet Anwendung auf
-
-77
-
 a)
 
 alle fälligen Forderungen im Zusammenhang mit einer Schuld im Sinne von
@@ -12158,16 +12178,18 @@ b)
 
 Zinsen und Kosten im Zusammenhang mit der Vollstreckung der vorgenannten Forderungen.
 
+79
+
+184
+
 Eingefügt durch Abk. vom 22. Nov. 1996, von der BVers genehmigt am 7. Dez. 1995 und
 in Kraft getreten mit Wirkung ab 1. Juli 1996 (AS 1997 1055 1054; BBl 1995 III 337).
 Bereinigt gemäss Art. 6 des Beschlusses Nr. 1/2000 des Gemischten Ausschusses vom
 20. Dez. 2000 (SR 0.631.242.049).
 
-183
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Erteilung und Verwendung von Auskünften
 Art. 4
@@ -12210,11 +12232,11 @@ Art. 5
 Land, in dem sie ihren Sitz hat, die Zustellung aller, mit einer Forderung und/oder
 mit deren Vollstreckung zusammenhängenden und von dem Land, in dem die ersuchende Behörde ihren Sitz hat, ausgehenden Verfügungen und Entscheidungen, einschliesslich der gerichtlichen, an den Empfänger vor.
 2. Das Ersuchen um Zustellung enthält den Namen und die Anschrift des Empfängers, Angaben über die Art und den Gegenstand der zuzustellenden Verfügung oder
-184
-
-Gemeinsame Versandverfahren
+185
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Entscheidung und gegebenenfalls den Namen und die Anschrift des Schuldners und
 die in der Verfügung oder Entscheidung genannte Forderung sowie alle sonstigen
@@ -12257,11 +12279,11 @@ des Artikels 22 der Anlage II in nationale Währungen umgerechnet.
 auf die sich das Ersuchen bezieht, Angaben über die Art der Forderung, den Betrag
 der geschuldeten Hauptforderung, Zinsen und Kosten sowie alle sonstigen sachdienlichen Angaben.
 
-185
+186
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 4. Der Antrag auf Vollstreckung enthält ferner eine Erklärung der ersuchenden
 Behörde mit der Angabe des Tages, von dem an die Vollstreckung nach dem Recht
@@ -12296,11 +12318,11 @@ Behörde ihren Sitz hat, keinerlei Vorrechte.
 Art. 11
 Die ersuchte Behörde teilt der ersuchenden Behörde unverzüglich die Massnahmen
 mit, die sie im Hinblick auf den Antrag auf Vollstreckung veranlasst hat.
-186
-
-Gemeinsame Versandverfahren
+187
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Anfechtung von Forderungen
 Art. 12
@@ -12334,11 +12356,11 @@ des Artikels 7 Absätze 1, 3 und 5 sowie der Artikel 8, 11, 12 und 14 entspreche
 Anwendung.
 3. Der Antrag wird nach dem Muster in Anhang IV zu dieser Anlage gestellt.
 
-187
+188
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Ausnahmen
 Art. 14
@@ -12388,11 +12410,11 @@ c)
 den mit den Rechtsstreitigkeiten über die Vollstreckung der Forderungen
 befassten Justizbehörden.
 
-188
-
-Gemeinsame Versandverfahren
+189
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Sprachen
 Art. 17
@@ -12424,12 +12446,11 @@ bestehenden oder künftigen Abkommen oder Absprachen vereinbarte weitergehende
 Unterstützung zwischen einzelnen Ländern unberührt; dies gilt auch für die Zustellung gerichtlicher oder sonstiger Rechtsakte.
 Art. 24–26
 (Diese Anlage enthält keine Artikel 24–26).
-189
+190
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
-
 Anhang I
 
 Durchführungsvorschriften
@@ -12465,11 +12486,11 @@ Die ersuchte Behörde bestätigt alsbald schriftlich (z. B. Fernschreiben oder F
 Empfang des Auskunftsersuchens, spätestens jedoch innerhalb von sieben Tagen
 nach dessen Eingang.
 
-190
-
-Gemeinsame Versandverfahren
+191
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Art. 5
 1. Sobald die ersuchte Behörde eine der beantragten Auskünfte eingeholt hat, übermittelt sie diese der ersuchenden Behörde.
@@ -12501,11 +12522,11 @@ solchen Ersuchens berechtigten Bediensteten dieser Behörde zu unterzeichnen.
 Dem in Absatz 1 bezeichneten Ersuchen ist die Verfügung (oder Entscheidung) in
 doppelter Ausfertigung beizufügen, um deren Zustellung ersucht wird.
 
-191
+192
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Art. 9
 Das Zustellungsersuchen kann sich auf jede natürliche oder juristische Person beziehen, die von einer sie betreffenden Verfügung oder Entscheidung nach Massgabe der
@@ -12542,11 +12563,11 @@ b)
 jede andere Person, die nach den Rechtsvorschriften des Landes, in dem die
 ersuchende Behörde ihren Sitz hat, für die Erfüllung der Forderung haftet.
 
-192
-
-Gemeinsame Versandverfahren
+193
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 2. Die ersuchende Behörde gibt der ersuchten Behörde gegebenenfalls auch solche
 Vermögenswerte der in Absatz 1 bezeichneten Personen an, die sich nach ihrer
@@ -12577,11 +12598,11 @@ Jeder in dem Land, in dem die ersuchende Behörde ihren Sitz hat, gegen die Ford
 Behörde von der ersuchenden Behörde, sobald diese hiervon Kenntnis erlangt hat,
 unverzüglich schriftlich (z. B. Fernschreiben oder Fax) mitgeteilt.
 
-193
+194
+
+Gemeinsame Versandverfahren
 
 0.631.242.04
-
-Zollordnung im allgemeinen
 
 Art. 17
 1. Wird das Ersuchen um Vollstreckung und/oder um Erlass von Sicherungsmassnahmen infolge der Erfüllung oder infolge des Erlöschens der Forderung oder aus
@@ -12621,11 +12642,11 @@ Absatz 2 der Anlage IV als Zinsen erhobenen Beträge gilt die Forderung als in H
 des Betrags vollstreckt, der sich unter Zugrundelegung des in Artikel 13 Absatz 2
 bezeichneten Umrechnungskurses aus der Umrechnung des vollstreckten Betrages in
 der Währung des Landes ergibt, in dem die ersuchte Behörde ihren Sitz hat.
-194
-
-Gemeinsame Versandverfahren
+195
 
 0.631.242.04
+
+Zollordnung im allgemeinen
 
 Titel V
 Allgemeine Bestimmungen und Schlussbestimmungen
@@ -12640,11 +12661,11 @@ Die Auskünfte und sonstigen Mitteilungen der ersuchten Behörde an die ersuchen
 Behörde werden in der oder einer der Amtssprachen des Landes abgefasst, in der die
 ersuchte Behörde ihren Sitz hat.»
 
-195
+196
 
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Anhang II zu Anlage IV
 (Art. 4 der Anlage IV)
@@ -12708,25 +12729,25 @@ Weitere ersuchte Behörden
 1
 2
 
-196
-
 Natürliche oder juristische Person
 Nichtzutreffendes streichen
 
+197
+
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
+
+Übereinkommen vom 20. Mai 1987
+über ein gemeinsames Versandverfahren
 
 Anhang III zu Anlage IV
 (Art. 5 der Anlage IV)
 (Vorderseite)
 
-Übereinkommen vom 20. Mai 1987
-über ein gemeinsames Versandverfahren
 (Name und Anschrift der ersuchenden
 Behörde, Telefonnummer, Telex,
 Bankverbindungen usw.)
-
 (Ort und Absendedatum des Ersuchens)
 (Gesch.-Z. der ersuchenden Behörde)
 
@@ -12788,44 +12809,44 @@ Forderung(en)
 1
 2
 
+198
+
 Nichtzutreffendes streichen
 Natürliche oder juristische Person
 
-197
-
 0.631.242.04
 
-Zollordnung im allgemeinen
+Gemeinsame Versandverfahren
 
 Anhang III zu Anlage IV
 (Rückseite)
 Zustellungsbescheinigung
 Der unterzeichnete Beamte bescheinigt hiermit,
-– dass die dem umseitig bezeichneten Ersuchen beigefügte Verfügung/Entscheidung78
+– dass die dem umseitig bezeichneten Ersuchen beigefügte Verfügung/Entscheidung80
 am
 an den in diesem Ersuchen genannten Empfänger zugestellt
-worden ist. Die Zustellung ist wie folgt vorgenommen worden79:
-– dass die dem umseitig bezeichneten Ersuchen beigefügte Verfügung/Entscheidung80
+worden ist. Die Zustellung ist wie folgt vorgenommen worden81:
+– dass die dem umseitig bezeichneten Ersuchen beigefügte Verfügung/Entscheidung82
 aus folgenden Gründen nicht an den in diesem Ersuchen genannten Empfänger zugestellt werden konnte.
 (Datum)
 (Unterschrift)
 
 (Dienststempel)
 
-78
-79
 80
-
-198
+81
+82
 
 Nichtzutreffendes streichen
 Genaue Angabe, ob an den Empfänger persönlich oder gemäss einem anderen Verfahren
 zugestellt worden ist.
 Nichtzutreffendes streichen
 
+199
+
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Zollordnung im allgemeinen
 
 Anhang IV zu Anlage IV
 (Art. 6 bis 13 der Anlage IV)
@@ -12865,12 +12886,7 @@ Forderung(en)
 
 {
 
-Angewandter
-Umrechnungskurs
-
 Sonstige Angaben
-
-Vollstreckbarkeitstermin
 
 Sonstige sachdienliche
 Angaben:
@@ -12895,13 +12911,21 @@ Insgesamt
 
 (Unterschrift)1
 
+b)
+
+Nähere Angaben über die beigefügten Unterlagen
+
+200
+
+Angewandter
+Umrechnungskurs
+
+Vollstreckbarkeitstermin
+
 Name
 und
 Anschrift
 
-b)
-
-Nähere Angaben über die beigefügten Unterlagen
 1
 2
 3
@@ -12929,11 +12953,3 @@ Nichtzutreffendes streichen
 Natürliche oder juristische Person
 Sofern es sich um einen globalen Vollstreckungstitel handelt, sind die Forderungsbeträge getrennt nach Forderungen
 aufzuführen.
-
-199
-
-0.631.242.04
-
-200
-
-Zollordnung im allgemeinen
