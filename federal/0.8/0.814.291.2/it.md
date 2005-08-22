@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protocollo del 1992 del 27 novembre 1992 che modifica la Convenzione internazionale del 1969 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi (con allegato)"
 lang: "it"
-version: "2004-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20040825/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20040825-it-pdf-a.pdf"
+version: "2005-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20050823/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20050823-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale l’11 dicembre 19952
 Ratificato dalla Svizzera con strumento depositato il 4 luglio 1996
 Entrato in vigore per la Svizzera il 4 luglio 1997
 
-(Stato 12 aprile 2005)
+(Stato 15 novembre 2005)
 
 Le Parti del presente Protocollo,
 avendo esaminato la Convenzione internazionale del 19693 sulla responsabilità
@@ -37,7 +37,7 @@ del Protocollo del 1984,
 riconoscendo la necessità di adottare disposizioni speciali per introdurre emendamenti relativi alla Convenzione internazionale del 19714 sull’istituzione di un Fondo
 internazionale per l’indennizzo dei danni derivanti da inquinamento da idrocarburi,
 hanno convenuto quanto segue:
-Articolo 1
+Art. 1
 La Convenzione modificata dalle disposizioni del presente Protocollo è la Convenzione internazionale del 19695 sulla responsabilità civile per i danni derivanti da
 inquinamento da idrocarburi, qui di seguito denominata «Convenzione del 1969
 sulla responsabilità». Per gli Stati parte del Protocollo del 19766 della Convenzione
@@ -64,32 +64,32 @@ RS 0.814.291
 
 Protezione dell’equilibrio ecologico
 
-Articolo 2
+Art. 2
 L’articolo I della Convenzione del 1969 sulla responsabilità è modificato come
-segue: 7
-1 Il paragrafo 1 è sostituito dal testo seguente:
+segue:7
+1. Il paragrafo 1 è sostituito dal testo seguente:
 ...
-2 Il paragrafo 5 è sostituito dal testo seguente:
+2. Il paragrafo 5 è sostituito dal testo seguente:
 ...
 3. Il paragrafo 6 è sostituito dal testo seguente:
 ...
-4 Il paragrafo 8 è sostituito dal testo seguente:
+4. Il paragrafo 8 è sostituito dal testo seguente:
 ...
 5. Il paragrafo 9 è sostituito dal testo seguente:
 ...
 6. Dopo il paragrafo 9 è inserito il seguente nuovo paragrafo:
 ...
-Articolo 3
+Art. 3
 L’articolo II della Convenzione del 1969 sulla responsabilità è sostituito dal testo
 seguente:
 ...
-Articolo 4
+Art. 4
 L’articolo III della Convenzione del 1969 è modificato come segue:
 1. Il paragrafo 1 è sostituito dal testo seguente:
 ...
 2. Il paragrafo 4 è sostituito dal testo seguente:
 ...
-Articolo 5
+Art. 5
 L’articolo IV della Convenzione del 1969 sulla responsabilità è sostituito dal testo
 seguente:
 ...
@@ -104,7 +104,7 @@ Inquinamento da idrocarburi. Responsabilità civile Prot. del 1992
 
 0.814.291.2
 
-Articolo 6
+Art. 6
 L’articolo V della Convenzione del 1969 sulla responsabilità è modificato come
 segue:
 1. Il paragrafo 1 è sostituito dal testo seguente:
@@ -119,7 +119,7 @@ segue:
 ...
 6. Il secondo periodo del paragrafo 11 è sostituito dal testo seguente:
 ...
-Articolo 7
+Art. 7
 L’articolo VII della Convenzione del 1969 sulla responsabilità è modificato come
 segue:
 1. I primi due periodi del paragrafo 2 sono sostituiti dal testo seguente:
@@ -139,21 +139,21 @@ sono sostituite da «allo Stato che ha rilasciato o autenticato il certificato»
 
 Protezione dell’equilibrio ecologico
 
-Articolo 8
+Art. 8
 L’articolo IX della Convenzione del 1969 sulla responsabilità è modificato come
 segue:
 Il paragrafo 1 è sostituito dal testo seguente:
 ...
-Articolo 9
+Art. 9
 Dopo l’articolo XII della Convenzione del 1969 sulla responsabilità, due nuovi articoli sono inseriti come segue:
 Articolo XIIbis
 ...
 Articolo XIIter
 ...
-Articolo 10
+Art. 10
 Il modello di certificato in allegato alla Convenzione del 1969 sulla responsabilità è
 sostituito dal modello in allegato al presente Protocollo.
-Articolo 11
+Art. 11
 1. La Convenzione del 1969 sulla responsabilità e il presente Protocollo sono, tra le
 Parti del presente Protocollo, considerati e interpretati come un solo strumento.
 2. Gli articoli I–XIIter, ivi compreso il modello di certificato, della Convenzione del
@@ -169,14 +169,13 @@ Inquinamento da idrocarburi. Responsabilità civile Prot. del 1992
 0.814.291.2
 
 Clausole finali
-Articolo 12
+Art. 12
 
 Firma, ratifica, accettazione, approvazione e adesione
 
 1. Il presente Protocollo è aperto alla firma di tutti gli Stati a Londra dal 15 gennaio
 1993 al 14 gennaio 1994.
-2. Fatte salve le disposizioni del paragrafo 4, ogni Stato può diventare Parte del
-presente Protocollo mediante:
+2. Fatte salve le disposizioni del paragrafo 4, ogni Stato può diventare Parte del presente Protocollo mediante:
 a)
 
 firma con riserva di ratifica, accettazione o approvazione, seguita da ratifica,
@@ -192,8 +191,8 @@ dell’Organizzazione.
 4. Ogni Stato contraente della Convenzione internazionale del 1971 sull’istituzione
 di un Fondo internazionale per l’indennizzo dei danni derivanti da inquinamento da
 idrocarburi, qui di seguito denominata «Convenzione del 1971 che istituisce il
-Fondo», può ratificare, accettare, approvare il presente Protocollo, o aderirvi,
-soltanto se ratifica, accetta o approva nel contempo il Protocollo del 1992 che modifica detta Convenzione o se vi aderisce, salvo che denunci la Convenzione del 1971
+Fondo», può ratificare, accettare, approvare il presente Protocollo, o aderirvi, soltanto se ratifica, accetta o approva nel contempo il Protocollo del 1992 che modifica
+detta Convenzione o se vi aderisce, salvo che denunci la Convenzione del 1971
 sull’istituzione del Fondo, con effetto dalla data di entrata in vigore del presente
 Protocollo per tale Stato.
 5. Uno Stato che è Parte del presente Protocollo ma non è Parte della Convenzione
@@ -202,16 +201,17 @@ del 1969 sulla responsabilità è vincolato dalle disposizioni della Convenzione
 confronti degli altri Stati parte del Protocollo, ma non è vincolato dalle disposizioni
 della Convenzione del 1969 sulla responsabilità nei confronti degli Stati parte di tale
 Convenzione.
-6. Ogni strumento di ratifica, accettazione, approvazione o adesione, depositato dopo
-l’entrata in vigore di un emendamento della Convenzione del 1969 sulla
+6. Ogni strumento di ratifica, accettazione, approvazione o adesione, depositato
+dopo l’entrata in vigore di un emendamento della Convenzione del 1969 sulla
 responsabilità, nella versione modificata dal presente Protocollo, si intende riferito
 alla Convenzione così modificata e come modificata da detto emendamento.
-Articolo 13
+Art. 13
 
 Entrata in vigore
 
 1. Il presente Protocollo entra in vigore dodici mesi dopo che dieci Stati, tra cui
-quattro che abbiano ciascuno almeno un milione di unità di stazza lorda in navi-cisterna, hanno depositato uno strumento di ratifica, accettazione, approvazione o adesione presso il Segretario generale dell’Organizzazione.
+quattro che abbiano ciascuno almeno un milione di unità di stazza lorda in navicisterna, hanno depositato uno strumento di ratifica, accettazione, approvazione o
+adesione presso il Segretario generale dell’Organizzazione.
 2. Tuttavia, ogni Stato contraente della Convenzione del 1971 sull’istituzione del
 Fondo può, al momento del deposito del proprio strumento di ratifica, accettazione,
 approvazione o adesione relativo al presente Protocollo, dichiarare che tale strumento è ritenuto senza effetto ai fini del presente articolo fino alla scadenza del
@@ -222,9 +222,9 @@ termine di sei mesi previsto dall’articolo 31 del Protocollo del 1992 che modi
 
 Protezione dell’equilibrio ecologico
 
-Convenzione del 1971 sull’istituzione del Fondo. Uno Stato, che non è Stato
-contraente della Convenzione del 1971 sull’istituzione del Fondo ma che deposita
-uno strumento di ratifica, accettazione, approvazione o adesione relativo al Protocollo del 1992 che modifica la Convenzione del 1971 sull’istituzione del Fondo, può
+Convenzione del 1971 sull’istituzione del Fondo. Uno Stato, che non è Stato contraente della Convenzione del 1971 sull’istituzione del Fondo ma che deposita uno
+strumento di ratifica, accettazione, approvazione o adesione relativo al Protocollo
+del 1992 che modifica la Convenzione del 1971 sull’istituzione del Fondo, può
 anche emettere nel contempo una dichiarazione conformemente al presente paragrafo.
 3. Ogni Stato che abbia fatto una dichiarazione conformemente al paragrafo precedente può ritirarla in qualsiasi momento mediante notificazione al Segretario generale dell’Organizzazione. Ogni revoca così attuata ha effetto dalla data in cui la
 notificazione è stata ricevuta, a condizione che risulti che detto Stato abbia depositato a tale data il proprio strumento di ratifica, accettazione, approvazione o adesione
@@ -233,7 +233,7 @@ relativo al presente Protocollo.
 state adempiute le condizioni di entrata in vigore previste nel paragrafo 1, il presente
 Protocollo entra in vigore dodici mesi dopo che tale Stato ha depositato lo strumento
 corrispondente.
-Articolo 14
+Art. 14
 
 Revisione e modifica
 
@@ -242,7 +242,7 @@ della Convenzione del 1992 sulla responsabilità.
 2. L’Organizzazione convoca una conferenza degli Stati contraenti per rivedere o
 modificare la Convenzione de 1992 sulla responsabilità, su richiesta di almeno un
 terzo degli Stati contraenti.
-Articolo 15
+Art. 15
 
 Modifica dei limiti di responsabilità
 
@@ -257,26 +257,26 @@ o non lo siano, sono autorizzati a partecipare alle deliberazioni del Comitato g
 4. Gli emendamenti sono adottati alla maggioranza dei due terzi degli Stati contraenti presenti e votanti in seno al Comitato giuridico ampliato conformemente al
 paragrafo 3, a condizione che al momento del voto sia presente almeno la metà degli
 Stati contraenti.
-5. Nel pronunciarsi su una proposta tendente a modificare i limiti di responsabilità, il
-Comitato giuridico tiene conto dell’esperienza acquisita in materia di incidenti e, in
+5. Nel pronunciarsi su una proposta tendente a modificare i limiti di responsabilità,
+il Comitato giuridico tiene conto dell’esperienza acquisita in materia di incidenti e,
 6
 
 Inquinamento da idrocarburi. Responsabilità civile Prot. del 1992
 
 0.814.291.2
 
-particolare, dell’ammontare dei danni che ne risultano, delle fluttuazioni del valore
-delle monete e dell’influenza dell’emendamento proposto sul costo delle assicurazioni. Esso tiene altresì conto delle relazioni esistenti tra i limiti previsti
+in particolare, dell’ammontare dei danni che ne risultano, delle fluttuazioni del
+valore delle monete e dell’influenza dell’emendamento proposto sul costo delle
+assicurazioni. Esso tiene altresì conto delle relazioni esistenti tra i limiti previsti
 nell’articolo V paragrafo 1 della Convenzione del 1969 sulla responsabilità, nella
 versione modificata dal presente Protocollo, e i limiti previsti nell’articolo 4 paragrafo 4 della Convenzione internazionale del 1992 sull’istituzione di un Fondo
 internazionale di indennizzo per i danni derivanti da inquinamento da idrocarburi.
 6. a)
 
 Un emendamento tendente a modificare i limiti di responsabilità in virtù del
-presente articolo non può essere esaminato prima del 15 gennaio 1998 o della
-scadenza di un termine di cinque anni dalla data di entrata in vigore di un
-emendamento anteriore adottato in virtù del presente articolo. Un emen
-damento previsto in virtù del presente articolo non può essere esaminato
+presente articolo non può essere esaminato prima del 15 gennaio 1998 o
+della scadenza di un termine di cinque anni dalla data di entrata in vigore di
+un emendamento anteriore adottato in virtù del presente articolo. Un emendamento previsto in virtù del presente articolo non può essere esaminato
 prima dell’entrata in vigore del presente Protocollo;
 
 b)
@@ -307,21 +307,23 @@ presente Protocollo, conformemente all’articolo 16 paragrafi 1 e 2, almeno sei
 prima dell’entrata in vigore di tale emendamento. La denuncia ha effetto nel
 momento in cui l’emendamento entra in vigore.
 10. Se un emendamento è stato adottato dal Comitato giuridico ma il termine di
-accettazione di diciotto mesi non è ancora scaduto, ogni Stato che diventa Stato
-contraente durante detto periodo è vincolato da tale emendamento se questo entra in
+accettazione di diciotto mesi non è ancora scaduto, ogni Stato che diventa Stato contraente durante detto periodo è vincolato da tale emendamento se questo entra in
 vigore. Uno Stato che diventa Stato contraente allo spirare di questo termine è vincolato da ogni emendamento che sia stato accettato conformemente al paragrafo 7.
-Nei casi contemplati dal presente paragrafo, uno Stato è vincolato da un emendamento dalla data di entrata in vigore dell’emendamento o dalla data di entrata in vigore del presente Protocollo per tale Stato, se quest’ultima data è posteriore.
+Nei casi contemplati dal presente paragrafo, uno Stato è vincolato da un emendamento dalla data di entrata in vigore dell’emendamento o dalla data di entrata in
+vigore del presente Protocollo per tale Stato, se quest’ultima data è posteriore.
 
 7
 
 0.814.291.2
-Articolo 16
+Art. 16
 
 Protezione dell’equilibrio ecologico
 
 Denuncia
 
-1. Il presente Protocollo può essere denunciato da qualunque Parte in qualsiasi momento a partire dalla data in cui esso è entrato in vigore nei confronti di tale Parte.
+1. Il presente Protocollo può essere denunciato da qualunque Parte in qualsiasi
+momento a partire dalla data in cui esso è entrato in vigore nei confronti di tale
+Parte.
 2. La denuncia si effettua mediante il deposito di uno strumento presso il Segretario
 generale dell’Organizzazione.
 3. La denuncia ha effetto dodici mesi dopo la data di deposito dello strumento di
@@ -334,7 +336,7 @@ del 1969 sulla responsabilità, nella versione modificata dal presente Protocoll
 sull’istituzione del Fondo, effettuata da uno Stato che rimane Parte della Convenzione del 1971 sull’istituzione del Fondo, è considerata denuncia del presente
 Protocollo. Essa ha effetto dalla data in cui la denuncia del Protocollo del 1992 che
 modifica la Convenzione del 1971 sull’istituzione del Fondo ha effetto conformemente all’articolo 34 di tale Protocollo.
-Articolo 17
+Art. 17
 
 Deposito
 
@@ -353,13 +355,11 @@ ii) di ogni dichiarazione e notificazione effettuate in virtù dell’articolo 1
 di ogni dichiarazione e comunicazione effettuate in virtù dell’articolo V
 paragrafo 9 della Convenzione del 1992 sulla responsabilità;
 iii) della data di entrata in vigore del presente Protocollo;
-iv) di ogni proposta tendente a modificare i limiti di responsabilità,
-presentata conformemente all’articolo 15 paragrafo 1;
+iv) di ogni proposta tendente a modificare i limiti di responsabilità, presentata conformemente all’articolo 15 paragrafo 1;
 v) di ogni emendamento adottato conformemente all’articolo 15 paragrafo
 4;
-vi) di ogni emendamento che si ritiene accettato in virtù dell’articolo
-15 paragrafo 7 nonché della data in cui l’emendamento entra in vigore
-conformemente ai paragrafi 8 e 9 di tale articolo;
+vi) di ogni emendamento che si ritiene accettato in virtù dell’articolo 15
+paragrafo 7 nonché della data in cui l’emendamento entra in vigore conformemente ai paragrafi 8 e 9 di tale articolo;
 vii) del deposito di ogni strumento di denuncia del presente Protocollo nonché della data in cui tale deposito ha avuto luogo e della data in cui la
 denuncia ha effetto;
 
@@ -377,15 +377,15 @@ che l’hanno firmato o che vi hanno aderito.
 3. All’entrata in vigore del presente Protocollo, il Segretario generale dell’Organizzazione ne trasmette una copia al Segretariato dell’Organizzazione delle Nazioni
 Unite per la sua registrazione e pubblicazione, conformemente all’articolo 102 dello
 Statuto delle Nazioni Unite8.
-Articolo 18
+Art. 18
 
 Lingue
 
-Il presente Protocollo è fatto in un unico esemplare originale nelle lingue araba, cinese, francese, inglese, russa e spagnola, ognuno di questi testi facente ugualmente
+Il presente Protocollo è fatto in un unico esemplare originale nelle lingue araba,
+cinese, francese, inglese, russa e spagnola, ognuno di questi testi facente ugualmente
 fede.
 In fede di che, i sottoscritti, debitamente autorizzati a tale scopo dai rispettivi Governi, hanno firmato il presente Protocollo.
 Fatto a Londra, il 27 novembre 1992.
-
 (Seguono le firme)
 
 8
@@ -398,15 +398,18 @@ RS 0.120
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 25 agosto 2004
+Campo d’applicazione del Protocollo e della Convenzione
+il 23 agosto 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
 Algeria
 Angola
 Antigua e Barbuda
+Arabia Saudita
 Argentina**
 Australia
 Azerbaigian
@@ -442,15 +445,12 @@ Francia
 Gabon
 Georgia
 Germania*
-Ghana
-Giamaica
-Giappone
-Gibuti
-Grecia**
 
+30 giugno
 11 giugno
 4 ottobre
 14 giugno
+23 maggio
 13 ottobre
 9 ottobre
 16 luglio
@@ -486,19 +486,16 @@ Grecia**
 31 maggio
 18 aprile
 29 settembre
-3 febbraio
-6 giugno
-24 agosto
-8 gennaio
-9 ottobre
 
 10
 
 Entrata in vigore
 
+2005 A
 1998 A
 2001 A
 2000 A
+2005 A
 2000 A
 1995 A
 2004 A
@@ -534,15 +531,12 @@ Entrata in vigore
 2002 A
 2000 A
 1994
-2003 A
-1997 A
-1994 A
-2001 A
-1995
 
+30 giugno
 11 giugno
 4 ottobre
 14 giugno
+23 maggio
 13 ottobre
 9 ottobre
 16 luglio
@@ -578,15 +572,12 @@ Entrata in vigore
 31 maggio
 18 aprile
 30 maggio
-3 febbraio
-6 giugno
-30 maggio
-8 gennaio
-9 ottobre
 
+2006
 1999
 2002
 2001
+2006
 2001
 1996
 2005
@@ -622,11 +613,6 @@ Entrata in vigore
 2003
 2001
 1996
-2004
-1998
-1996
-2002
-1996
 
 0.814.291.2
 
@@ -637,8 +623,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Entrata in vigore
-
+Ghana
+Giamaica
+Giappone
+Gibuti
+Grecia**
 Grenada
 Guinea
 India
@@ -646,13 +635,17 @@ Indonesia
 Irlanda*
 Islanda
 Isole Marshall
+Israele
 Italia
 Kenya
+Kuwait
 Lettonia
+Libano
 Liberia
 Lituania
 Madagascar
 Malaysia
+Maldive
 Malta
 Marocco
 Maurizio**
@@ -665,24 +658,18 @@ Norvegia
 Nuova Zelanda*
 Oman
 Paesi Bassi
+Pakistan
 Panama
 Papua Nuova Guinea
 Polonia
 Portogallo
 Qatar
-Regno Unito*
-Isola di Man
-Isole Falkland e dipendenze
-(Georgia del Sud e Isole Sandwich del Sud)
-Jersey
-Montserrat
-Repubblica Dominicana
-Romania
-Russia*
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
 
+3 febbraio
+6 giugno
+24 agosto
+8 gennaio
+9 ottobre
 7 gennaio
 2 ottobre
 15 novembre
@@ -690,13 +677,17 @@ Samoa
 15 maggio
 13 novembre
 16 ottobre
+21 ottobre
 16 settembre
 2 febbraio
+16 aprile
 9 marzo
+30 marzo
 5 ottobre
 27 giugno
 21 maggio
 9 giugno
+20 maggio
 6 gennaio
 22 agosto
 6 dicembre
@@ -709,14 +700,20 @@ Samoa
 25 giugno
 8 luglio
 15 novembre
+2 marzo
 18 marzo
 23 gennaio
 21 dicembre
 13 novembre
 20 novembre
-29 settembre
-29 settembre
 
+Entrata in vigore
+
+2003 A
+1997 A
+1994 A
+2001 A
+1995
 1998 A
 2002 A
 1999 A
@@ -724,13 +721,17 @@ Samoa
 1997 A
 1998 A
 1995 A
+2004 A
 1999 A
 2000 A
+2004 A
 1998 A
+2005 A
 1995 A
 2000 A
 2002 A
 2004 A
+2005 A
 2000 A
 2000
 1999 A
@@ -743,14 +744,18 @@ Samoa
 1998 A
 1994 A
 1996 A
+2005
 1999 A
 2001 A
 1999
 2001 A
 2001 A
-1994 A
-1994
 
+3 febbraio
+6 giugno
+30 maggio
+8 gennaio
+9 ottobre
 7 gennaio
 2 ottobre
 15 novembre
@@ -758,13 +763,17 @@ Samoa
 16 maggio
 13 novembre
 16 ottobre
+21 ottobre
 16 settembre
 2 febbraio
+16 aprile
 9 marzo
+30 marzo
 5 ottobre
 27 giugno
 21 maggio
 9 giugno
+20 maggio
 6 gennaio
 22 agosto
 6 dicembre
@@ -777,14 +786,18 @@ Samoa
 25 giugno
 30 maggio
 15 novembre
+2 marzo
 18 marzo
 23 gennaio
 21 dicembre
 13 novembre
 20 novembre
-30 maggio
-30 maggio
 
+2004
+1998
+1996
+2002
+1996
 1999
 2003
 2000
@@ -792,13 +805,17 @@ Samoa
 1998
 1999
 1996
+2005
 2000
 2001
+2005
 1999
+2006
 1996
 2001
 2003
 2005
+2006
 2001
 2001
 2000
@@ -811,75 +828,241 @@ Samoa
 1999
 1996
 1997
+2006
 2000
 2002
 2000
 2002
 2002
-1996
-1996
 
-29 settembre
-29 settembre
-29 settembre
-24 giugno
-27 novembre
-20 marzo
-20 maggio
-9 ottobre
-1° febbraio
-
-1994
-1994
-1994
-1999 A
-2000 A
-2000 A
-2004 A
-2001 A
-2002 A
-
-30 maggio
-30 maggio
-30 maggio
-24 giugno
-27 novembre
-20 marzo
-20 maggio
-9 ottobre
-1° febbraio
-
-1996
-1996
-1996
-2000
-2001
-2001
-2005
-2002
-2003
 11
 
 0.814.291.2
 
+Stati partecipanti
+
 Protezione dell’equilibrio ecologico
+
+Ratifica
+Adesione (A)
+
+Regno Unito*
+29 settembre
+Akrotiri e Dhekelia
+20 febbraio
+Anguilla
+20 febbraio
+Bermuda
+20 febbraio
+Gibilterra
+Guernesey
+20 febbraio
+Isola di Man
+29 settembre
+Isole Caimane
+15 maggio
+Isole Falkland e dipendenze
+(Georgia del Sud e Isole
+Sandwich del Sud)
+29 settembre
+Isole Turche e Caicos
+20 febbraio
+Isole Vergini britanniche
+20 febbraio
+Jersey
+29 settembre
+Montserrat
+29 settembre
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+15 maggio
+Terra antartica britannica
+20 febbraio
+Territorio britannico dell'Oceano
+Indiano
+20 febbraio
+Gruppo Pitcairn (Ducie, Oeno,
+20 febbraio
+Henderson e Pitcairn)
+Repubblica Dominicana
+24 giugno
+Romania
+27 novembre
+Russia*
+20 marzo
+Saint Kitts e Nevis
+7 ottobre
+Saint Lucia
+20 maggio
+Saint Vincent e Grenadine
+9 ottobre
+Salomone, Isole
+30 giugno
+Samoa
+1° febbraio
+Seicelle
+23 luglio
+Sierra Leone
+4 giugno
+Singapore
+18 settembre
+Siria
+22 febbraio
+Slovenia
+19 luglio
+Spagna
+6 luglio
+Sri Lanka
+22 gennaio
+Sudafrica
+1° ottobre
+Svezia
+25 maggio
+Svizzera
+4 luglio
+Tanzania
+19 novembre
+Tonga
+10 dicembre
+
+12
+
+Entrata in vigore
+
+1994 A
+1998
+1998
+1998
+
+30 maggio
+20 febbraio
+20 febbraio
+20 febbraio
+
+1996
+1998
+1998
+1998
+
+1998
+1994
+1998
+
+20 febbraio
+30 maggio
+15 maggio
+
+1998
+1996
+1998
+
+1994
+1998
+1998
+1994
+1994
+
+30 maggio
+20 febbraio
+20 febbraio
+30 maggio
+30 maggio
+
+1996
+1998
+1998
+1996
+1996
+
+1998
+1998
+
+15 maggio
+20 febbraio
+
+1998
+1998
+
+1998
+
+20 febbraio
+
+1998
+
+1998
+1999 A
+2000 A
+2000 A
+2004 A
+2004 A
+2001 A
+2004 A
+2002 A
+1999 A
+2001 A
+1997 A
+2005 A
+2000 A
+1995 A
+1999 A
+2004 A
+1995
+1996 A
+2002 A
+1999 A
+
+20 febbraio
+24 giugno
+27 novembre
+20 marzo
+7 ottobre
+20 maggio
+9 ottobre
+30 giugno
+1° febbraio
+23 luglio
+4 giugno
+18 settembre
+22 febbraio
+19 luglio
+6 luglio
+22 gennaio
+1° ottobre
+30 maggio
+4 luglio
+19 novembre
+10 dicembre
+
+1998
+2000
+2001
+2001
+2005
+2005
+2002
+2005
+2003
+2000
+2002
+1998
+2006
+2001
+1996
+2000
+2005
+1996
+1997
+2003
+2000
+
+0.814.291.2
+
+Inquinamento da idrocarburi. Responsabilità civile Prot. del 1992
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Salomone, Isole
-Seicelle
-Sierra Leone
-Singapore
-Slovenia
-Spagna
-Sri Lanka
-Svezia
-Svizzera
-Tanzania
-Tonga
 Trinidad e Tobago
 Tunisia
 Turchia* **
@@ -888,17 +1071,6 @@ Uruguay
 Vanuatu
 Venezuela
 
-30 giugno
-23 luglio
-4 giugno
-18 settembre
-19 luglio
-6 luglio
-22 gennaio
-25 maggio
-4 luglio
-19 novembre
-10 dicembre
 6 marzo
 29 gennaio
 17 agosto
@@ -909,17 +1081,6 @@ Venezuela
 
 Entrata in vigore
 
-2004 A
-1999 A
-2001 A
-1997 A
-2000 A
-1995 A
-1999 A
-1995
-1996 A
-2002 A
-1999 A
 2000 A
 1997 A
 2001 A
@@ -928,17 +1089,6 @@ Entrata in vigore
 1999 A
 1998 A
 
-30 giugno
-23 luglio
-4 giugno
-18 settembre
-19 luglio
-6 luglio
-22 gennaio
-30 maggio
-4 luglio
-19 novembre
-10 dicembre
 6 marzo
 29 gennaio
 17 agosto
@@ -947,17 +1097,6 @@ Entrata in vigore
 18 febbraio
 22 luglio
 
-2005
-2000
-2002
-1998
-2001
-1996
-2000
-1996
-1997
-2003
-2000
 2001
 1998
 2002
@@ -966,17 +1105,20 @@ Entrata in vigore
 2000
 1999
 
-Riserve e dichiarazioni.
-
-*
-
+* Riserve e dichiarazioni.
 ** Obiezioni.
 
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi si possono
-consultare sul Sito Internet dell’Organizzazione internazionale per la navigazione marittima
-(IMO): www.imo.org/Conventions/mainframe.asp?topic_id=248 e
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi si
+possono consultare sul Sito Internet dell’Organizzazione internazionale per la navigazione
+marittima (IMO): www.imo.org/Conventions/mainframe.asp?topic_id=248 e
 http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf od ottenere
 presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
 internazionali, 3003 Berna.
 
-12
+13
+
+0.814.291.2
+
+14
+
+Protezione dell’equilibrio ecologico
