@@ -4,8 +4,8 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Convention n<sup>o</sup> 29 du 28 juin 1930 concernant le travail forcé ou obligatoire"
 lang: "fr"
-version: "2002-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20020702/fr/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20020702-fr-pdf-a.pdf"
+version: "2005-08-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20050824/fr/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20050824-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Instrument de ratification déposé par la Suisse le 23 mai 1940
 Entrée en vigueur pour la Suisse le 23 mai 1941
 Amendée par les conventions nos 803 et 1164
 
-(Etat le 17 septembre 2002)
+(Etat le 15 novembre 2005)
 
 La Conférence générale de l’Organisation internationale du Travail, Convoquée à
 Genève par le Conseil d’administration du Bureau international du Travail, et s’y
@@ -43,11 +43,16 @@ suivent.
 
 RO 56 1002 et RS 14 37; FF 1939 I 761
 1
-La convention fut adoptée dans la quatorzième session de la Conférence internationale du
-Travail et signée par le président de cette session et le Directeur général du Bureau international du Travail. Chaque Etat ne devenait partie à cette convention qu’après avoir déposé son instrument de ratification (art. 28).
-Par suite de la dissolution de la Société des Nations et de l’amendement de la Constitution de l’Organisation internationale du Travail, certaines modifications de la présente
-convention sont devenues nécessaires en vue d’assurer l’exercice des fonctions de chancellerie qui étaient confiées précédemment au secrétaire général de la Société des Nations. On a tenu compte dans le présent texte de ces modifications apportées par la conv.
-du 9 oct. 1946 (RS 0.822.719.0).
+La convention fut adoptée dans la quatorzième session de la Conférence internationale
+du Travail et signée par le président de cette session et le Directeur général du Bureau
+international du Travail. Chaque Etat ne devenait partie à cette convention qu’après avoir
+déposé son instrument de ratification (art. 28).
+Par suite de la dissolution de la Société des Nations et de l’amendement de la Constitution
+de l’Organisation internationale du Travail, certaines modifications de la présente
+convention sont devenues nécessaires en vue d’assurer l’exercice des fonctions de
+chancellerie qui étaient confiées précédemment au secrétaire général de la Société des
+Nations. On a tenu compte dans le présent texte de ces modifications apportées par la
+conv. du 9 oct. 1946 (RS 0.822.719.0).
 2
 RO 56 998
 3
@@ -140,11 +145,9 @@ recours au travail forcé ou obligatoire.
 2. Les chefs exerçant des fonctions administratives pourront, avec l’autorisation
 expresse des autorités compétentes, avoir recours au travail forcé ou obligatoire dans
 les conditions visées à l’article 10 de la présente convention.
-3. Les chefs légalement reconnus et ne recevant pas une rémunération adéquate
-sous d’autres formes pourront bénéficier de la jouissance de services personnels
-dûment réglementés, toutes mesures utiles devant être prises pour prévenir les abus.
-Art. 8
-1. La responsabilité de toute décision de recourir au travail forcé ou obligatoire incombera aux autorités civiles supérieures du territoire intéressé.
+3. Les chefs légalement reconnus et ne recevant pas une rémunération adéquate sous
+d’autres formes pourront bénéficier de la jouissance de services personnels dûment
+réglementés, toutes mesures utiles devant être prises pour prévenir les abus.
 
 3
 
@@ -152,6 +155,8 @@ Art. 8
 
 Protection des travailleurs
 
+Art. 8
+1. La responsabilité de toute décision de recourir au travail forcé ou obligatoire incombera aux autorités civiles supérieures du territoire intéressé.
 2. Toutefois, ces autorités pourront déléguer aux autorités locales supérieures le
 pouvoir d’imposer du travail forcé ou obligatoire dans les cas où ce travail n’aura
 pas pour effet d’éloigner les travailleurs de leur résidence habituelle. Ces autorités
@@ -187,9 +192,9 @@ entreprendre le travail en question.
 
 Art. 10
 Le travail forcé ou obligatoire demandé à titre d’impôt et le travail forcé ou obligatoire imposé, pour des travaux d’intérêt public, par des chefs qui exercent des fonctions administratives devront être progressivement supprimés.
-2. En attendant cette abolition, lorsque le travail forcé ou obligatoire sera demandé
-à titre d’impôt et lorsque le travail forcé ou obligatoire sera imposé, par des chefs
-qui exercent des fonctions administratives, en vue de l’exécution de travaux d’intérêt
+2. En attendant cette abolition, lorsque le travail forcé ou obligatoire sera demandé à
+titre d’impôt et lorsque le travail forcé ou obligatoire sera imposé, par des chefs qui
+exercent des fonctions administratives, en vue de l’exécution de travaux d’intérêt
 public, les autorités intéressées devront s’assurer préalablement:
 
 4
@@ -203,6 +208,10 @@ b.
 
 Que ce service ou travail est d’une nécessité actuelle ou imminente;
 
+Le travail forcé ou obligatoire
+
+0.822.713.9
+
 c.
 
 Qu’il ne résultera pas du travail ou service un fardeau trop lourd pour la population actuelle, eu égard à la main-d’œuvre disponible et à son aptitude à
@@ -213,11 +222,7 @@ d.
 Que l’exécution de ce travail ou service n’obligera pas les travailleurs à
 s’éloigner du lieu de leur résidence habituelle;
 
-Le travail forcé ou obligatoire
-
 e.
-
-0.822.713.9
 
 Que l’exécution de ce travail ou service sera dirigée conformément aux exigences de la religion, de la vie sociale et de l’agriculture.
 
@@ -253,12 +258,6 @@ soixante jours par période de douze mois, les jours de voyage nécessaires pour
 au lieu de travail et pour en revenir devant être compris dans ces soixante jours.
 2. Chaque travailleur astreint au travail forcé ou obligatoire devra être muni d’un
 certificat indiquant les périodes de travail forcé ou obligatoire qu’il aura effectuées.
-Art. 13
-1. Les heures normales de travail de toute personne astreinte au travail forcé ou
-obligatoire devront être les mêmes que celles en usage pour le travail libre et les
-heures de travail effectuées en sus de la durée normale devront être rémunérées aux
-mêmes taux que les taux en usage pour les heures supplémentaires des travailleurs
-libres.
 
 5
 
@@ -266,6 +265,12 @@ libres.
 
 Protection des travailleurs
 
+Art. 13
+1. Les heures normales de travail de toute personne astreinte au travail forcé ou
+obligatoire devront être les mêmes que celles en usage pour le travail libre et les
+heures de travail effectuées en sus de la durée normale devront être rémunérées aux
+mêmes taux que les taux en usage pour les heures supplémentaires des travailleurs
+libres.
 2. Un jour de repos hebdomadaire devra être accordé à toutes les personnes soumises à une forme quelconque de travail forcé ou obligatoire et ce jour devra coïncider
 autant que possible avec le jour consacré par la tradition ou les usages du pays ou de
 la région.
@@ -290,6 +295,13 @@ Art. 15
 du travail et toute législation prévoyant l’indemnisation des personnes à la charge de
 travailleurs décédés ou invalides, qui sont ou seront en vigueur sur le territoire intéressé, devront s’appliquer aux personnes assujetties au travail forcé ou obligatoire
 dans les mêmes conditions qu’aux travailleurs libres.
+
+6
+
+Le travail forcé ou obligatoire
+
+0.822.713.9
+
 2. De toute façon, toute autorité employant un travailleur au travail forcé ou obligatoire devra avoir l’obligation d’assurer la subsistance dudit travailleur si un accident ou une maladie résultant de son travail a pour effet de le rendre totalement ou
 partiellement incapable de subvenir à ses besoins. Cette autorité devra également
 avoir l’obligation de prendre des mesures pour assurer l’entretien de toute personne
@@ -297,13 +309,7 @@ effectivement à la charge dudit travailleur en cas d’incapacité ou de décè
 du travail.
 Art. 16
 1. Les personnes soumises au travail forcé ou obligatoire ne devront pas, sauf dans
-les cas de nécessité exceptionnelle, être transférées dans des régions où les condi6
-
-Le travail forcé ou obligatoire
-
-0.822.713.9
-
-tions de nourriture et de climat seraient tellement différentes de celles auxquelles
+les cas de nécessité exceptionnelle, être transférées dans des régions où les conditions de nourriture et de climat seraient tellement différentes de celles auxquelles
 elles ont été accoutumées qu’elles offriraient un danger pour leur santé.
 2. Dans aucun cas, un tel transfert de travailleurs ne sera autorisé sans que toutes les
 mesures d’hygiène et d’habitat qui s’imposent pour leur installation et pour la sauvegarde de leur santé n’aient été strictement appliquées.
@@ -315,14 +321,12 @@ les heures de travail, l’aménagement de repos intercalaires et les améliorat
 accroissements de rations alimentaires qui pourraient être nécessaires.
 Art. 17
 Avant d’autoriser tout recours au travail forcé ou obligatoire pour des travaux de
-construction ou d’entretien qui obligeront les travailleurs à séjourner sur des lieux
-de travail pendant une période prolongée, les autorités compétentes devront
-s’assurer.
+construction ou d’entretien qui obligeront les travailleurs à séjourner sur des lieux de
+travail pendant une période prolongée, les autorités compétentes devront s’assurer.
 1.
 
 Que toutes les mesures nécessaires ont été prises pour assurer l’hygiène des
-travailleurs et leur garantir les soins médicaux indispensables, et que, en
-particulier:
+travailleurs et leur garantir les soins médicaux indispensables, et que, en particulier:
 a) ces travailleurs subissent un examen médical avant de commencer les
 travaux et de nouveaux examens à des intervalles déterminés durant la
 durée de l’emploi;
@@ -332,6 +336,12 @@ besoins; et
 c) la bonne hygiène des lieux de travail, l’approvisionnement des travailleurs en eau, en vivres, en combustibles et matériel de cuisine ont
 été assurés d’une manière satisfaisante et des vêtements et un logement
 satisfaisants ont été prévus s’il est nécessaire;
+
+7
+
+0.822.713.9
+
+Protection des travailleurs
 
 2.
 
@@ -350,13 +360,7 @@ Que, en cas de maladie ou d’accident du travailleur entraînant une incapacit�
 de travail d’une certaine durée, le rapatriement du travailleur sera assuré aux
 frais de l’administration;
 
-7
-
-0.822.713.9
-
 5.
-
-Protection des travailleurs
 
 Que tout travailleur qui désirerait rester sur place comme travailleur libre, à
 l’expiration de sa période de travail forcé ou obligatoire, aura la faculté de le
@@ -369,10 +373,7 @@ délai possible et, en attendant cette suppression, les autorités compétentes 
 édicter des règlements fixant notamment:
 a)
 
-l’obligation de n’utiliser ce travail que pour faciliter le déplacement de
-fonctionnaires de l’administration dans l’exercice de leurs fonctions, ou le
-transport du matériel de l’administration, ou, en cas de nécessité absolument
-urgente, le transport d’autres personnes que des fonctionnaires;
+l’obligation de n’utiliser ce travail que pour faciliter le déplacement de fonctionnaires de l’administration dans l’exercice de leurs fonctions, ou le transport du matériel de l’administration, ou, en cas de nécessité absolument urgente, le transport d’autres personnes que des fonctionnaires;
 
 b)
 
@@ -402,13 +403,7 @@ les personnes qui sont autorisées à faire appel à cette forme de travail forc
 ou obligatoire ainsi que la mesure dans laquelle elles ont le droit d’y recourir.
 
 2. En fixant les maxima dont il est question sous les lettres c), d), e) du paragraphe
-précédent, les autorités compétentes devront tenir compte des divers éléments à considérer, notamment de l’aptitude physique de la population qui devra subir la réquisition, de la nature de l’itinéraire à parcourir, ainsi que des conditions climatériques.
-3. Les autorités compétentes devront, en outre, prendre des dispositions pour que le
-trajet quotidien normal des porteurs ne dépasse pas une distance correspondant à la
-durée moyenne d’une journée de travail de huit heures, étant entendu que, pour la
-déterminer, on devra tenir compte non seulement de la charge à porter et de la distance à parcourir, mais encore de l’état de la route, de l’époque de l’année et de tous
-les autres éléments à considérer; s’il était nécessaire d’imposer aux porteurs des heures de marche supplémentaires, celles-ci devront être rémunérées à des taux plus
-élevés que les taux normaux.
+précédent, les autorités compétentes devront tenir compte des divers éléments à con-
 
 8
 
@@ -416,6 +411,13 @@ Le travail forcé ou obligatoire
 
 0.822.713.9
 
+sidérer, notamment de l’aptitude physique de la population qui devra subir la réquisition, de la nature de l’itinéraire à parcourir, ainsi que des conditions climatériques.
+3. Les autorités compétentes devront, en outre, prendre des dispositions pour que le
+trajet quotidien normal des porteurs ne dépasse pas une distance correspondant à la
+durée moyenne d’une journée de travail de huit heures, étant entendu que, pour la
+déterminer, on devra tenir compte non seulement de la charge à porter et de la distance à parcourir, mais encore de l’état de la route, de l’époque de l’année et de tous
+les autres éléments à considérer; s’il était nécessaire d’imposer aux porteurs des heures de marche supplémentaires, celles-ci devront être rémunérées à des taux plus
+élevés que les taux normaux.
 Art. 19
 1. Les autorités compétentes ne devront autoriser le recours aux cultures obligatoires que dans le but de prévenir la famine ou une disette de produits alimentaires et
 toujours sous la réserve que les denrées ou les produits ainsi obtenus devront rester
@@ -439,11 +441,6 @@ devront contenir des informations aussi complètes que possible, pour chaque ter
 obligatoire dans ce territoire, ainsi que sur les points suivants: fins auxquelles ce travail aura été effectué; taux de morbidité et de mortalité; heures de travail; méthodes
 de paiement des salaires et taux de ces derniers; ainsi que tous autres renseignements
 pertinents.
-Art. 23
-1. Pour donner effet aux dispositions de la présente convention, les autorités compétentes devront promulguer une réglementation complète et précise sur l’emploi du
-travail forcé ou obligatoire.
-2. Cette réglementation devra comporter, notamment, des règles permettant à chaque personne assujettie au travail forcé ou obligatoire de présenter aux autorités
-toutes réclamations relatives aux conditions de travail qui lui sont faites et lui donnant des garanties que ces réclamations seront examinées et prises en considération.
 
 9
 
@@ -451,19 +448,26 @@ toutes réclamations relatives aux conditions de travail qui lui sont faites et 
 
 Protection des travailleurs
 
+Art. 23
+1. Pour donner effet aux dispositions de la présente convention, les autorités compétentes devront promulguer une réglementation complète et précise sur l’emploi du
+travail forcé ou obligatoire.
+2. Cette réglementation devra comporter, notamment, des règles permettant à chaque personne assujettie au travail forcé ou obligatoire de présenter aux autorités
+toutes réclamations relatives aux conditions de travail qui lui sont faites et lui donnant des garanties que ces réclamations seront examinées et prises en considération.
 Art. 24
 Des mesures appropriées devront être prises dans tous les cas pour assurer la stricte
 application des règlements concernant l’emploi du travail forcé ou obligatoire, soit
 par l’extension au travail forcé ou obligatoire des attributions de tout organisme
-d’inspection déjà créé pour la surveillance du travail libre, soit par tout autre système convenable. Des mesures devront également être prises pour que ces règlements soient portés à la connaissance des personnes assujetties au travail forcé ou
-obligatoire.
+d’inspection déjà créé pour la surveillance du travail libre, soit par tout autre système
+convenable. Des mesures devront également être prises pour que ces règlements
+soient portés à la connaissance des personnes assujetties au travail forcé ou obligatoire.
 Art. 25
 Le fait d’exiger illégalement du travail forcé ou obligatoire sera passible de sanctions pénales et tout membre ratifiant la présente convention aura l’obligation de
 s’assurer que les sanctions imposées par la loi sont réellement efficaces et strictement appliquées.
 Art. 26
 1. Tout membre de l’Organisation internationale du Travail qui ratifie la présente
 convention s’engage à l’appliquer aux territoires soumis à sa souveraineté, juridiction, protection, suzeraineté, tutelle ou autorité, dans la mesure où il a le droit de
-souscrire des obligations touchant à des questions de juridiction intérieure. Toutefois, si ce membre veut se prévaloir des dispositions de l’article 35 de la Constitution de l’Organisation internationale du Travail, il devra accompagner sa ratification
+souscrire des obligations touchant à des questions de juridiction intérieure. Toutefois, si ce membre veut se prévaloir des dispositions de l’article 35 de la Constitution
+de l’Organisation internationale du Travail, il devra accompagner sa ratification
 d’une déclaration faisant connaître:
 i.
 
@@ -478,10 +482,6 @@ iii. Les territoires pour lesquels il réserve sa décision.
 portera des effets identiques. Tout membre qui formulera une telle déclaration aura
 la faculté de renoncer, par une nouvelle déclaration, à tout ou partie des réserves
 contenues, en vertu des alinéas ii et iii ci-dessus, dans sa déclaration antérieure.
-Art. 27
-Les ratifications officielles de la présente convention dans les conditions établies par
-la Constitution de l’Organisation internationale du Travail seront communiquées au
-Directeur général du Bureau international du Travail et par lui enregistrées.
 
 10
 
@@ -489,6 +489,10 @@ Le travail forcé ou obligatoire
 
 0.822.713.9
 
+Art. 27
+Les ratifications officielles de la présente convention dans les conditions établies par
+la Constitution de l’Organisation internationale du Travail seront communiquées au
+Directeur général du Bureau international du Travail et par lui enregistrées.
 Art. 28
 1. La présente convention ne liera que les membres de l’Organisation internationale
 du Travail dont la ratification aura été enregistrée au Bureau international du Travail.
@@ -511,15 +515,6 @@ après l’expiration de la période de dix années mentionnée au paragraphe pr
 ne fera pas usage de la faculté de dénonciation prévue par le présent article, sera lié
 pour une nouvelle période de cinq années, et par la suite pourra dénoncer la présente
 convention à l’expiration de chaque période de cinq années dans les conditions prévues au présent article.
-Art. 316
-Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
-de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
-Conférence la question de sa revision totale ou partielle.
-
-6
-
-Nouvelle teneur selon l’art. 1er de la conv. no 116 du 26 juin 1961, approuvée par l’Ass.
-féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RS 0.822.721.6).
 
 11
 
@@ -527,6 +522,10 @@ féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RS 0.82
 
 Protection des travailleurs
 
+Art. 316
+Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
+de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
+Conférence la question de sa revision totale ou partielle.
 Art. 32
 1. Au cas où la Conférence générale adopterait une nouvelle convention portant revision totale ou partielle de la présente convention, la ratification par un membre de
 la nouvelle convention portant revision entraînerait de plein droit dénonciation de la
@@ -539,13 +538,18 @@ Art. 33
 Les textes français et anglais de la présente convention feront foi l’un et l’autre.
 (Suivent les signatures)
 
+6
+
 12
+
+Nouvelle teneur selon l’art. 1 de la conv. no 116 du 26 juin 1961, approuvée par l’Ass.
+féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RS 0.822.721.6).
 
 0.822.713.9
 
 Le travail forcé ou obligatoire
 
-Champ d’application de la convention le 2 juillet 2002
+Champ d’application le 24 août 2005
 Etats parties
 
 Ratification
@@ -561,6 +565,7 @@ Angola
 Antigua et Barbuda
 Arabie Saoudite
 Argentine
+Arménie
 Australie
 Ile Norfolk
 Autriche
@@ -573,6 +578,7 @@ Bélarus
 Belgique
 Belize
 Bénin
+Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
@@ -583,18 +589,16 @@ Cambodge
 Cameroun
 Cap-Vert
 Chili
-Chine*
-Hong Kong
-Macao
+Chine
+Hong Konga
+Macaob
 Chypre
 Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
-Côte d'Ivoire
-Croatie
-Cuba
+Côte d’Ivoire
 
 5 mars
 25 juin
@@ -604,6 +608,7 @@ Cuba
 2 février
 15 juin
 14 mars
+17 décembre
 2 janvier
 2 janvier
 7 juin
@@ -616,6 +621,7 @@ Cuba
 20 janvier
 15 décembre
 12 décembre
+31 mai
 2 juin
 5 juin
 25 avril
@@ -635,6 +641,7 @@ Cuba
 1983 S
 1978
 1950
+2004
 1932
 1932
 1960
@@ -647,6 +654,7 @@ Cuba
 1944
 1983 S
 1960 S
+2005
 1993 S
 1997
 1957
@@ -666,6 +674,7 @@ Cuba
 2 février
 15 juin
 14 mars
+17 décembre
 2 janvier
 2 janvier
 7 juin
@@ -678,6 +687,7 @@ Cuba
 20 janvier
 15 décembre
 12 décembre
+31 mai
 2 juin
 5 juin
 25 avril
@@ -697,6 +707,7 @@ Cuba
 1983
 1979
 1951
+2005
 1933
 1933
 1961
@@ -709,6 +720,7 @@ Cuba
 1945
 1983
 1960
+2006
 1993
 1998
 1958
@@ -729,8 +741,6 @@ Cuba
 20 septembre
 2 juin
 21 novembre
-8 octobre
-20 juillet
 
 1997
 1999
@@ -741,8 +751,6 @@ Cuba
 1960 S
 1960
 1960 S
-1991 S
-1953
 
 1er juillet
 20 décembre
@@ -753,8 +761,6 @@ Cuba
 20 septembre
 2 juin
 21 novembre
-8 octobre
-20 juillet
 
 1997
 1999
@@ -765,8 +771,6 @@ Cuba
 1960
 1961
 1960
-1991
-1954
 13
 
 0.822.713.9
@@ -778,6 +782,8 @@ Etats parties
 Ratification
 Déclaration de succession (S)
 
+Croatie
+Cuba
 Danemark
 Groenland
 Iles Féroé
@@ -790,10 +796,10 @@ Equateur
 Erythrée
 Espagne
 Estonie
+Ethiopie
 Fidji
 Finlande
 France
-Comores
 Guadeloupe
 Guyana (française)
 Martinique
@@ -803,14 +809,15 @@ Réunion
 Saint-Pierre-et-Miquelon
 Gabon
 Gambie
+Géorgie
 Ghana
 Grèce
 Grenade
 Guatemala
 Guinée
 Guinée-Bissau
+Guinée équatoriale
 Guyana
-Géorgie
 Haïti
 Honduras
 Hongrie
@@ -819,11 +826,9 @@ Indonésie
 Iran
 Iraq
 Irlande
-Islande
-Israël
-Italie
-Jamaïque
 
+8 octobre
+20 juillet
 11 février
 11 février
 11 février
@@ -836,10 +841,10 @@ Jamaïque
 22 février
 29 août
 7 février
+2 septembre
 19 avril
 13 janvier
 24 juin
-26 juillet
 24 juin
 24 juin
 24 juin
@@ -849,14 +854,15 @@ Jamaïque
 26 juillet
 14 octobre
 4 septembre
+22 juin
 20 mai
 13 juin
 9 juillet
 13 juin
 21 janvier
 21 février
+13 août
 8 juin
-22 juin
 4 mars
 21 février
 8 juin
@@ -865,15 +871,13 @@ Jamaïque
 10 juin
 27 novembre
 2 mars
-17 février
-7 juin
-18 juin
-26 décembre
 
 14
 
 Entrée en vigueur
 
+1991 S
+1953
 1932
 1932
 1932
@@ -886,10 +890,10 @@ Entrée en vigueur
 2000
 1932
 1996
+2003
 1974 S
 1936
 1937
-1954
 1937
 1937
 1937
@@ -899,14 +903,15 @@ Entrée en vigueur
 1954
 1960 S
 2000
+1993 S
 1957 S
 1952
 1979 S
 1989
 1959 S
 1977
+2001
 1966 S
-1993 S
 1958
 1957
 1956
@@ -915,11 +920,9 @@ Entrée en vigueur
 1957
 1962
 1931
-1958
-1955
-1934
-1962 S
 
+8 octobre
+20 juillet
 11 février
 11 février
 11 février
@@ -932,10 +935,10 @@ Entrée en vigueur
 22 février
 29 août
 7 février
+2 septembre
 19 avril
 13 janvier
 24 juin
-26 juillet
 24 juin
 24 juin
 24 juin
@@ -945,14 +948,15 @@ Entrée en vigueur
 26 juillet
 14 octobre
 4 septembre
+22 juin
 20 mai
 13 juin
 9 juillet
 13 juin
 21 janvier
 21 février
+13 août
 8 juin
-22 juin
 4 mars
 21 février
 8 juin
@@ -961,11 +965,9 @@ Entrée en vigueur
 10 juin
 27 novembre
 1er mai
-17 février
-7 juin
-18 juin
-26 décembre
 
+1991
+1954
 1933
 1933
 1933
@@ -978,10 +980,10 @@ Entrée en vigueur
 2001
 1933
 1997
+2004
 1974
 1937
 1938
-1954
 1938
 1938
 1938
@@ -991,14 +993,15 @@ Entrée en vigueur
 1954
 1960
 2001
+1993
 1957
 1953
 1979
 1990
 1959
 1977
+2002
 1966
-1993
 1959
 1958
 1957
@@ -1007,10 +1010,6 @@ Entrée en vigueur
 1958
 1963
 1932
-1959
-1956
-1935
-1962
 
 0.822.713.9
 
@@ -1021,6 +1020,10 @@ Etats parties
 Ratification
 Déclaration de succession (S)
 
+Islande
+Israël
+Italie
+Jamaïque
 Japon
 Jordanie
 Kazakhstan
@@ -1046,9 +1049,12 @@ Maurice
 Mauritanie
 Mexique
 Moldova
+Mongolie
+Mozambique
 Myanmar
 Namibie
 Nauru
+Népal
 Nicaragua
 Niger
 Nigéria
@@ -1058,13 +1064,11 @@ Iles Cook
 Nioué
 Tokelau
 Oman
-Ouganda
-Ouzbékistan
-Pakistan
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
 
+17 février
+7 juin
+18 juin
+26 décembre
 21 novembre
 6 juin
 18 mai
@@ -1090,9 +1094,12 @@ Paraguay
 20 juin
 12 mai
 23 mars
+15 mars
+16 juin
 4 mars
 15 novembre
 5 septembre
+3 janvier
 12 avril
 27 février
 17 octobre
@@ -1102,18 +1109,16 @@ Paraguay
 4 décembre
 7 juin
 30 octobre
-4 juin
-13 juillet
-23 décembre
-16 mai
-1er mai
-28 août
 
 Entrée en vigueur
 
+1958
+1955
+1934
+1962 S
 1932
 1966
-2001 S
+2001
 1964 S
 1992 S
 2000
@@ -1136,9 +1141,12 @@ Entrée en vigueur
 1961 S
 1934
 2000
+2005
+2003
 1955
 2000
 1968 S
+2002
 1934
 1961 S
 1960 S
@@ -1148,13 +1156,11 @@ Entrée en vigueur
 1946
 1956
 1998
-1963 S
-1992 S
-1957
-1966
-1976 S
-1967
 
+17 février
+7 juin
+18 juin
+26 décembre
 21 novembre
 6 juin
 18 mai
@@ -1180,9 +1186,12 @@ Entrée en vigueur
 20 juin
 12 mai
 23 mars
+15 mars
+16 juin
 4 mars
 15 novembre
 5 septembre
+3 janvier
 12 avril
 27 février
 17 octobre
@@ -1192,13 +1201,11 @@ Entrée en vigueur
 4 décembre
 7 juin
 30 octobre
-9 octobre
-13 juillet
-23 décembre
-16 mai
-16 septembre
-28 août
 
+1959
+1956
+1935
+1962
 1933
 1967
 2002
@@ -1224,9 +1231,12 @@ Entrée en vigueur
 1961
 1935
 2001
+2006
+2004
 1956
 2001
 1968
+2003
 1935
 1961
 1960
@@ -1236,96 +1246,118 @@ Entrée en vigueur
 1946
 1956
 1999
-1962
-1992
-1958
-1967
-1975
-1968
-
 15
 
 0.822.713.9
 
-Protection des travailleurs
-
 Etats parties
+
+Protection des travailleurs
 
 Ratification
 Déclaration de succession (S)
 
+Ouganda
+4 juin
+Ouzbékistan
+13 juillet
+Pakistan
+23 décembre
+Panama
+16 mai
+Papouasie-Nouvelle-Guinée
+1er mai
+Paraguay
+28 août
 Pays-Bas
+31 mars
 Antilles néerlandaises
-Aruba
+31 mars
+Arubac
 Pérou
-Pologne
-Qatar
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni
-Anguilla
-Bermudes
-Brunéi
-Gibraltar
-Guernesey
-Ile de Man
-Iles Falkland
-Iles Gilbert et Ellice (Tuvalu)
-Iles Vierges britanniques
-Jersey
-Montserrat
-Sainte-Hélène
-Russie
-Rwanda*
-Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Vincent-et-les Grenadines
-Sainte-Lucie
-Salomon, Iles
-Sénégal
-Seychelles
-Sierra Leone
-Singapour
-Slovaquie
-Slovénie
-Somalie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
-
-31 mars
-31 mars
-
-1933
-1933
-
 1er février
+Pologne
 30 juillet
+Portugal
+26 juin
+Qatar
 12 mars
+République centrafricaine
 27 octobre
+République dominicaine
 5 décembre
+République tchèque
 1er janvier
+Roumanie
 28 mai
+Royaume-Uni
 3 juin
+Anguilla
 3 juin
+Bermudes
 3 juin
+Gibraltar
 3 juin
+Guernesey
 3 juin
+Ile de Man
 3 juin
+Iles Falkland
 3 juin
+Iles Vierges britanniques
 3 juin
-
+Jersey
+3 juin
+Montserrat
+3 juin
+Sainte-Hélène
+3 juin
+Russie
+23 juin
+Rwanda*
+23 mai
+Saint-Kitts-et-Nevis
+12 octobre
+Saint-Marin
+1er février
+Saint-Vincent-et-les Grenadines21 octobre
+Sainte-Lucie
+14 mai
+Salomon, Iles
+6 août
+Sao Tomé-et-Principe
+4 mai
+Sénégal
+4 novembre
+Serbie-et-Monténégro
+24 novembre
+Seychelles
+6 février
+Sierra Leone
+13 juin
+Singapour
+25 octobre
+Slovaquie
+1er janvier
+Slovénie
+29 mai
+Somalie
+18 novembre
 16
 
 Entrée en vigueur
 
+1963 S
+1992 S
+1957
+1966
+1976 S
+1967
+1933
+1933
 1960
 1958
+1956
 1998
 1960 S
 1956
@@ -1339,12 +1371,38 @@ Entrée en vigueur
 1931
 1931
 1931
+1931
+1931
+1931
+1956
+2001 S
+2000
+1995
+1998 S
+1980 S
+1985 S
+2005
+1960 S
+2000 S
+1978 S
+1961 S
+1965 S
+1993 S
+1992 S
+1960 S
 
+9 octobre
+13 juillet
+23 décembre
+16 mai
+16 septembre
+28 août
 31 mars
 31 mars
 1er janvier
 1er février
 30 juillet
+26 juin
 12 mars
 27 octobre
 5 décembre
@@ -1358,12 +1416,38 @@ Entrée en vigueur
 3 juin
 3 juin
 3 juin
+3 juin
+3 juin
+3 juin
+23 juin
+23 mai
+12 octobre
+1er février
+31 mai
+14 mai
+6 août
+4 mai
+4 novembre
+24 novembre
+6 février
+13 juin
+25 octobre
+1er janvier
+29 mai
+18 novembre
 
+1962
+1992
+1958
+1967
+1975
+1968
 1934
 1934
 1986
 1961
 1959
+1957
 1999
 1960
 1957
@@ -1377,114 +1461,25 @@ Entrée en vigueur
 1932
 1932
 1932
-
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-23 juin
-20 janvier
-12 octobre
-1er février
-
-1931
-1931
-1931
-1931
-1931
-1956
-1944
-2000
-1995
-
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-23 juin
-20 janvier
-12 octobre
-1er février
-
-1932
-1932
 1932
 1932
 1932
 1957
-1945
+2002
 2001
 1996
-
-21 octobre
-14 mai
-6 août
-4 novembre
-6 février
-13 juin
-25 octobre
-1er janvier
-29 mai
-18 novembre
-18 juin
-5 avril
-22 décembre
-23 mai
-15 juin
-26 avril
-
-1998 S
-1980 S
-1985 S
-1960 S
-1978 S
-1961 S
-1965 S
-1993 S
-1992 S
-1960 S
-1957
-1950
-1931
-1940
-1976 S
-1978 S
-
-31 mai
-14 mai
-6 août
-4 novembre
-6 février
-13 juin
-25 octobre
-1er janvier
-29 mai
-18 novembre
-18 juin
-5 avril
-22 décembre
-23 mai
-25 novembre
-26 avril
-
 1995
 1980
 1985
+2006
 1960
+2000
 1978
 1961
 1965
 1993
 1992
 1960
-1958
-1951
-1932
-1941
-1975
-1978
 
 0.822.713.9
 
@@ -1495,6 +1490,12 @@ Etats parties
 Ratification
 Déclaration de succession (S)
 
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
+Swaziland
 Syrie
 Tadjikistan
 Tanzanie
@@ -1508,12 +1509,16 @@ Turquie
 Ukraine
 Uruguay
 Venezuela
-Vietnam
 Yémen
-Yougoslavie
 Zambie
 Zimbabwe
 
+18 juin
+5 avril
+22 décembre
+23 mai
+15 juin
+26 avril
 30 octobre
 26 novembre
 30 janvier
@@ -1527,16 +1532,26 @@ Zimbabwe
 10 août
 6 septembre
 20 novembre
-6 juin
 29 juillet
-24 novembre
 2 décembre
 27 août
 
 *
 
+a
+
+b
+
+c
+
 Entrée en vigueur
 
+1957
+1950
+1931
+1940
+1976 S
+1978 S
 1961 S
 1993 S
 1962 S
@@ -1550,12 +1565,16 @@ Entrée en vigueur
 1956
 1995
 1944
-1953
 1976
-2000 S
 1964 S
 1998
 
+18 juin
+5 avril
+22 décembre
+23 mai
+25 novembre
+26 avril
 30 octobre
 26 novembre
 30 janvier
@@ -1569,12 +1588,16 @@ Entrée en vigueur
 10 août
 6 septembre
 20 novembre
-6 juin
 29 juillet
-24 novembre
 2 décembre
 27 août
 
+1958
+1951
+1932
+1941
+1975
+1978
 1961
 1993
 1962
@@ -1588,78 +1611,32 @@ Entrée en vigueur
 1957
 1996
 1945
-1954
 1977
-2000
 1964
 1999
 
-Réserves et déclarations, voir ci-après.
-
-Réserves et déclarations
-Burundi
-La convention sera appliquée au territoire du Burundi avec les modifications suivantes:
-I. Les textes ci-après sont substitués aux alinéas a) et c) de l’article 2;
-a)
-
-tout travail ou service exigé en vertu des lois sur le service militaire obligatoire et affecté à des travaux d’un caractère purement militaire, ou à des travaux d’intérêt public ensuite d’une décision des autorités compétentes;
-
-c)
-
-tout travail ou service exigé d’un individu comme conséquence d’une décision judiciaire, quelle qu’en soit la nature, ou d’un individu incarcéré en
-vertu d’une décision de l’autorité administrative agissant en vertu de la loi, à
-la condition que le travail ou le service soit exécuté sous la surveillance et le
-contrôle des autorités publiques;
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet de l’Organisation internationale
+du travail: http://www.ilo.org/ilolex/french/convdisp1.htm
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+Du 3 juin 1931 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est
+applicable à la RAS Hong Kong à partir du 1er juillet 1997
+En vertu d’une déclaration de la République populaire de Chine du 13 juillet 1999, la
+convention est applicable à la Région administrative spéciale de Macao, à partir du
+20 déc. 1999.
+Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
+autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
+fonctionnement des relations constitutionnelles internes au sein du Royaume
 
 17
 
 0.822.713.9
 
-Protection des travailleurs
-
-II. Les textes ci-après sont ajoutés à l’article 19: En dérogation aux dispositions du
-paragraphe 1, les autorités compétentes pourront, dans le cas où une telle mesure
-sera justifiée par la paresse ou l’imprévoyance de la population, autoriser le recours
-aux cultures obligatoires, à titre de mesure d’enseignement agricole, mais sous réserve que:
-a)
-
-la contrainte ainsi imposée sera temporaire et cessera dès que les collectivités auxquelles elle s’applique auront pris l’habitude de ces cultures;
-
-b)
-
-la contrainte ne sera appliquée que pour la culture de terres sur lesquelles il
-existe de droits au profit des collectivités ou des individus intéressés;
-
-c)
-
-Les produits des cultures ainsi imposées et tous les bénéfices qui pourront
-provenir de la vente de ces produits resteront la propriété des individus ou
-des collectivités intéressés;
-
-d)
-
-Toutes les mesures nécessaires soient prises pour assurer la vente desdits
-produits aux conditions les plus favorables;
-
-e)
-
-toutes les mesures nécessaires seront prises pour protéger les collectivités et
-les individus intéressés contre toute tromperie de la part des acheteurs des
-produits, notamment grâce à la détermination d’un prix minimum d’achat et
-à des règlements concernant le pesage et le paiement des produits.
-
-En dérogation aux mêmes dispositions, les autorités pourront autoriser le recours
-aux plantations obligatoires d’essences forestières en vue du reboisement.
-Chine
-Du 3 juin 19931 au 30 juin 1997, la convention était applicable à Hong Kong sur la
-base d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er
-juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de
-la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin
-1997, la convention est applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-En vertu d'une déclaration de la République populaire de Chine du 13 juillet 1999,
-la Convention est applicable à la Région administrative spéciale (RAS) de Macao à
-partir du 20 décembre 1999.
-Rwanda
-Même réserve que celle du Burundi.
-
 18
+
+Protection des travailleurs
