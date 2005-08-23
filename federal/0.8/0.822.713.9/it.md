@@ -4,8 +4,8 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Convenzione n. 29 del 28 giugno 1930 concernente il lavoro forzato od obbligatorio"
 lang: "it"
-version: "2002-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20020702/it/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20020702-it-pdf-a.pdf"
+version: "2005-08-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20050824/it/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20050824-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,32 +22,38 @@ Strumenti di ratifica depositati dalla Svizzera il 23 maggio 1940
 Entrata in vigore per la Svizzera il 23 maggio 1941
 Emendata dalle convenzioni n. 804 e 1165
 
-(Stato 17 settembre 2002)
+(Stato 15 novembre 2005)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
 Lavoro, ed ivi riunitasi il 10 giugno 1930 nella sua quattordicesima sessione,
 dopo aver deciso di adottare diverse proposte concernenti il lavoro forzato od obbligatorio, questione compresa nel primo punto dell’ordine del giorno della sessione, e
-dopo aver deciso che queste proposte assumerebbero la forma di Convenzione internazionale,
+dopo aver deciso che queste proposte assumerebbero la forma di Convenzione
+internazionale,
 adotta, in questo ventottesimo giorno di giugno del millenovecentotrenta, la Convenzione seguente che sarà denominata Convenzione sul lavoro forzato, 1930, e che
 dovrà essere ratificata dagli Stati membri della Organizzazione internazionale del
 Lavoro, conformemente alle disposizioni della Costituzione dell’Organizzazione
 internazionale del Lavoro6:
 Art. 1
-1. Ogni membro dell’Organizzazione internazionale del Lavoro che ratifica la presente Convenzione s’impegna a sopprimere l’uso del lavoro forzato od obbligatorio
-sotto qualsiasi forma, nel più breve tempo possibile.
-2. Nell’attesa della soppressione totale, il lavoro forzato od obbligatorio potrà essere permesso, eccezionalmente, alle condizioni e con le garanzie contenute negli articoli seguenti.
+1. Ogni membro dell’Organizzazione internazionale del Lavoro che ratifica la
+presente Convenzione s’impegna a sopprimere l’uso del lavoro forzato od obbligatorio sotto qualsiasi forma, nel più breve tempo possibile.
+2. Nell’attesa della soppressione totale, il lavoro forzato od obbligatorio potrà essere
+permesso, eccezionalmente, alle condizioni e con le garanzie contenute negli articoli
+seguenti.
 RU 56 1256 e CS 14 39
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
-La Convenzione è stata adottata nella quattordicesima sessione della Conferenza internazionale del Lavoro e firmata dal Presidente di questa sessione e dal Direttore generale
-dell’Ufficio internazionale del Lavoro. I singoli Stati sono divenuti parte di questa Convenzione solo con il deposito del rispettivo strumento di ratificazione (art. 28).
+La Conv. è stata adottata nella quattordicesima sessione della Conferenza internazionale
+del Lavoro e firmata dal Presidente di questa sessione e dal Direttore generale dell’Ufficio
+internazionale del Lavoro. I singoli Stati sono divenuti parte di questa Conv. solo con il
+deposito del rispettivo strumento di ratificazione (art. 28).
 In seguito allo scioglimento della Società delle Nazioni e all’emendamento della Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute necessarie alcune
-modificazioni alla presente Convenzione allo scopo di garantire l’esercizio delle funzioni
-di cancelleria affidate in precedenza al Segretario generale della Società delle Nazioni.
-Nel presente testo si è tenuto conto di queste modificazioni, introdotte dalla Convenzione
-del 9 ott. 1946 (RS 0.822.719.0).
+modificazioni alla presente Conv. allo scopo di garantire l’esercizio delle funzioni di
+cancelleria affidate in precedenza al Segretario generale della Società delle Nazioni. Nel
+presente testo si è tenuto conto di queste modificazioni, introdotte dalla Conv. del
+9 ott. 1946 (RS 0.822.719.0).
 3
 RU 56 1260
 4
@@ -61,7 +67,7 @@ RS 0.820.1
 
 0.822.713.9
 
-Tutela del Lavoro
+Tutela del lavoro
 
 3. Allo spirare di un termine di cinque anni a contare dall’entrata in vigore della
 presente Convenzione, e in occasione del rapporto previsto all’art. 31 qui appresso,
@@ -76,9 +82,7 @@ volontà.
 della presente Convenzione:
 a.
 
-qualsiasi lavoro o prestazione che si esige in virtù delle leggi sul servizio
-militare obbligatorio e destinato all’esecuzione di opere che hanno carattere
-puramente militare;
+qualsiasi lavoro o prestazione che si esige in virtù delle leggi sul servizio militare obbligatorio e destinato all’esecuzione di opere che hanno carattere puramente militare;
 
 b.
 
@@ -88,28 +92,33 @@ cittadini di un paese che si governa completamente da sè;
 c.
 
 qualsiasi lavoro o prestazione che si esige da una persona come conseguenza
-di una condanna pronunciata in virtù di una decisione giudiziaria, a condizione che il lavoro o la prestazione sia eseguito sotto la vigilanza ed il controllo delle autorità pubbliche e che la persona non sia ceduta o messa a disposizione di privati, compagnie o persone giuridiche private;
+di una condanna pronunciata in virtù di una decisione giudiziaria, a condizione che il lavoro o la prestazione sia eseguito sotto la vigilanza ed il controllo delle autorità pubbliche e che la persona non sia ceduta o messa a
+disposizione di privati, compagnie o persone giuridiche private;
 
 d.
 
 qualsiasi lavoro o prestazione che si esige nel caso di forza maggiore, come
-in caso di guerra, di sinistri o pericolo di sinistri, quali gli incendi, le inondazioni, le carestie, i terremoti, le epidemie e le epizoozie violente, le invasioni di animali, di insetti o di parassiti nocivi, ed in generale in tutti i casi
-che mettono in pericolo o stanno per mettere in pericolo la vita o le condizioni normali di esistenza di tutta o parte della popolazione;
+in caso di guerra, di sinistri o pericolo di sinistri, quali gli incendi, le inondazioni, le carestie, i terremoti, le epidemie e le epizoozie violente, le invasioni
+di animali, di insetti o di parassiti nocivi, ed in generale in tutti i casi che
+mettono in pericolo o stanno per mettere in pericolo la vita o le condizioni
+normali di esistenza di tutta o parte della popolazione;
 
 e.
 
 i lavori correnti del paese, cioè quelli eseguiti nell’interesse diretto della
 collettività dai membri stessi della popolazione, lavori che per ciò possono
 essere considerati come obblighi civici normali che spettano ai membri della
-collettività, a condizione che la popolazione stessa o i suoi rappresentanti diretti abbiano il diritto di pronunciarsi sulla fondatezza di questi lavori.
+collettività, a condizione che la popolazione stessa o i suoi rappresentanti
+diretti abbiano il diritto di pronunciarsi sulla fondatezza di questi lavori.
 
 Art. 3
 Ai sensi della presente Convenzione, l’espressione «autorità competenti» designerà
-tanto le autorità metropolitane quanto le autorità centrali superiori del territorio interessato.
+tanto le autorità metropolitane quanto le autorità centrali superiori del territorio
+interessato.
 
 2
 
-Lavoro forzato od obbligatorio - Convenzione Nr. 29
+Lavoro forzato od obbligatorio - Conv. Nr. 29
 
 0.822.713.9
 
@@ -123,18 +132,22 @@ detto lavoro forzato od obbligatorio al momento in cui la presente Convenzione
 entra in vigore in suo confronto.
 Art. 5
 1. Nessuna concessione a privati, a compagnie o persone giuridiche private dovrà
-avere per conseguenza l’imposizione di una forma qualsiasi di lavoro forzato od obbligatorio allo scopo di produrre o di raccogliere prodotti che questi privati, compagnie o persone giuridiche private utilizzano o ne fanno oggetto di commercio.
+avere per conseguenza l’imposizione di una forma qualsiasi di lavoro forzato od
+obbligatorio allo scopo di produrre o di raccogliere prodotti che questi privati, compagnie o persone giuridiche private utilizzano o ne fanno oggetto di commercio.
 2. Se concessioni già esistenti implicano disposizioni che hanno per conseguenza
 l’imposizione di simile lavoro forzato od obbligatorio, queste disposizioni dovranno
-essere abrogate il più presto possibile per poter ottemperare alle prescrizioni dell’art.1 della presente Convenzione.
+essere abrogate il più presto possibile per poter ottemperare alle prescrizioni
+dell’art.1 della presente Convenzione.
 Art. 6
 I funzionari amministrativi, anche quando dovranno spingere la popolazione di cui
 hanno cura a dedicarsi ad una forma qualsiasi di lavoro, non dovranno esercitare
 sulla popolazione una pressione collettiva od individuale perchè il lavoro sia fatto a
 profitto di privati, compagnie o persone giuridiche private.
 Art. 7
-1. I capi che non esercitano funzioni amministrative non dovranno ricorrere al lavoro forzato od obbligatorio.
-2. I capi che esercitano funzioni amministrative potranno, con l’espressa autorizzazione delle autorità competenti, ricorrere al lavoro forzato od obbligatorio nelle condizioni poste dall’art. 10 della presente Convenzione.
+1. I capi che non esercitano funzioni amministrative non dovranno ricorrere al
+lavoro forzato od obbligatorio.
+2. I capi che esercitano funzioni amministrative potranno, con l’espressa autorizzazione delle autorità competenti, ricorrere al lavoro forzato od obbligatorio nelle
+condizioni poste dall’art. 10 della presente Convenzione.
 3. I capi legalmente riconosciuti e che non ricevono un compenso adeguato sotto
 altre forme, potranno valersi dei servigi personali, debitamente regolati, restando
 beninteso che dovranno essere presi tutti i provvedimenti atti a prevenire gli abusi.
@@ -147,7 +160,7 @@ per effetto di allontanare i lavoratori dalla loro residenza abituale. Queste au
 
 0.822.713.9
 
-Tutela del Lavoro
+Tutela del lavoro
 
 potranno parimente delegare alle autorità locali superiori, per i periodi e alle condizioni che saranno stipulati dal regolamento previsto all’art. 23 della presente Convenzione, il potere d’imporre un lavoro forzato od obbligatorio per l’esecuzione del
 quale i lavoratori dovranno allontanarsi dalla loro residenza abituale, quando si
@@ -201,20 +214,21 @@ la sua attitudine ad intraprendere il lavoro di cui si tratta;
 
 d.
 
-che l’esecuzione di questo lavoro o servizio non costringe i lavoratori ad allontanarsi dalla loro residenza abituale;
+che l’esecuzione di questo lavoro o servizio non costringe i lavoratori ad
+allontanarsi dalla loro residenza abituale;
 
 e.
 
 che l’esecuzione di questo lavoro o servizio è diretta conformemente alle
 esigenze della religione, della vita sociale e dell’agricoltura.
 
-Lavoro forzato od obbligatorio - Convenzione Nr. 29
+Lavoro forzato od obbligatorio - Conv. Nr. 29
 
 0.822.713.9
 
 Art. 11
 1. Potranno essere adibiti al lavoro forzato od obbligatorio solo gli adulti validi di
-sesso maschile, d’età non presumibilmente inferiore ai 18 anni nè superiore ai 45.
+sesso maschile, d’età non presumibilmente inferiore ai 18 anni né superiore ai 45.
 Salvo per le categorie di lavoro di cui all’art. 10 della presente Convenzione, dovranno essere osservate le limitazioni e condizioni seguenti:
 a.
 
@@ -235,39 +249,44 @@ d.
 
 rispetto dei vincoli coniugali e familiari.
 
-2. Agli scopi indicati dalla lett. c precedente, il regolamento previsto all’art. 23
-della presente Convenzione fisserà la proporzione dei capi di popolazione permanente maschile e valida che potrà formare oggetto d’un determinato prelevamento,
-senza tuttavia che questa proporzione possa, in nessun caso, superare il 25 per cento
-della popolazione stessa. Fissando questa proporzione, le autorità competenti dovranno tener conto della densità della popolazione, dello sviluppo sociale e fisico di
-questa popolazione, dell’epoca dell’anno e dello stato dei lavori da eseguire dagli
-interessati sul posto e per loro conto; in modo generale, esse dovranno rispettare le
-necessità economiche e sociali della vita normale della collettività di cui si tratta.
+2. Agli scopi indicati dalla lett. c precedente, il regolamento previsto all’art. 23 della
+presente Convenzione fisserà la proporzione dei capi di popolazione permanente
+maschile e valida che potrà formare oggetto d’un determinato prelevamento, senza
+tuttavia che questa proporzione possa, in nessun caso, superare il 25 per cento della
+popolazione stessa. Fissando questa proporzione, le autorità competenti dovranno
+tener conto della densità della popolazione, dello sviluppo sociale e fisico di questa
+popolazione, dell’epoca dell’anno e dello stato dei lavori da eseguire dagli interessati
+sul posto e per loro conto; in modo generale, esse dovranno rispettare le necessità
+economiche e sociali della vita normale della collettività di cui si tratta.
 Art. 12
 1. Il periodo massimo durante il quale un individuo qualsiasi potrà essere tenuto al
 lavoro forzato od obbligatorio sotto le sue varie forme non dovrà superare sessanta
-giorni per periodo di dodici mesi, i giorni di viaggio necessari per recarsi sul posto
-di lavoro e per ritornarne restando compresi nei sessanta giorni.
+giorni per periodo di dodici mesi, i giorni di viaggio necessari per recarsi sul posto di
+lavoro e per ritornarne restando compresi nei sessanta giorni.
 2. Ogni lavorante tenuto al lavoro forzato od obbligatorio dovrà essere provvisto
 d’un certificato che indichi i periodi di lavoro forzato od obbligatorio che ha già
 compiuti.
 Art. 13
-1. Le ore normali di lavoro di qualsiasi persona tenuta al lavoro forzato od obbligatorio dovranno essere le stesse che quelle in uso per il lavoro libero e le ore di lavoro compiute in più della durata normale dovranno essere retribuite secondo le
-stesse aliquote che quelle in uso per le ore supplementari dei lavoratori liberi.
+1. Le ore normali di lavoro di qualsiasi persona tenuta al lavoro forzato od obbligatorio dovranno essere le stesse che quelle in uso per il lavoro libero e le ore di lavoro
+compiute in più della durata normale dovranno essere retribuite secondo le stesse
+aliquote che quelle in uso per le ore supplementari dei lavoratori liberi.
 2. Un giorno di riposo settimanale dovrà essere concesso a tutte le persone soggette
-ad una forma qualsiasi di lavoro forzato od obbligatorio e questo giorno dovrà coincidere, per quanto possibile, con quello consacrato al riposo dalla tradizione o dagli
-usi del paese o della regione.
+ad una forma qualsiasi di lavoro forzato od obbligatorio e questo giorno dovrà
+coincidere, per quanto possibile, con quello consacrato al riposo dalla tradizione o
+dagli usi del paese o della regione.
 
 5
 
 0.822.713.9
 
-Tutela del Lavoro
+Tutela del lavoro
 
 Art. 14
-1. Ad eccezione del lavoro previsto dall’art. 10 della presente Convenzione, il lavoro forzato od obbligatorio sotto tutte le sue forme dovrà essere retribuito in denaro e
-secondo aliquote che, per lo stesso genere di lavoro, non dovranno essere inferiori
-nè a quelle in vigore nella regione in cui i lavoratori sono impiegati nè a quelle in
-vigore nella regione in cui i lavoratori sono stati reclutati.
+1. Ad eccezione del lavoro previsto dall’art. 10 della presente Convenzione, il
+lavoro forzato od obbligatorio sotto tutte le sue forme dovrà essere retribuito in
+denaro e secondo aliquote che, per lo stesso genere di lavoro, non dovranno essere
+inferiori né a quelle in vigore nella regione in cui i lavoratori sono impiegati né a
+quelle in vigore nella regione in cui i lavoratori sono stati reclutati.
 2. Nel caso di lavoro imposto dai capi nell’esercizio delle loro funzioni amministrative, il pagamento delle mercedi nelle condizioni previste al capoverso precedente
 dovrà essere introdotto il più presto possibile.
 3. I salari dovranno essere versati ad ogni lavoratore singolarmente e non al suo
@@ -277,13 +296,14 @@ calcolati per pagamento dei salari come giorni di lavoro.
 5. Il presente articolo non avrà per effetto di vietare la fornitura ai lavoratori delle
 solite razioni alimentari calcolate come parte del guadagno; queste razioni dovranno
 però essere equivalenti alle somme di denaro che rappresentano; tuttavia non potrà
-essere fatta alcuna deduzione sul salario nè per il pagamento di imposte, nè per gli
+essere fatta alcuna deduzione sul salario né per il pagamento di imposte, né per gli
 alimenti, il vestiario e l’alloggio speciali che saranno forniti ai lavoratori per mantenerli in istato di continuare il loro lavoro avuto riguardo alle speciali condizioni del
-loro impiego, nè per la fornitura di attrezzi.
+loro impiego, né per la fornitura di attrezzi.
 Art. 15
 1. Qualsiasi legislazione sulla riparazione degli infortuni o delle malattie professionali, come pure qualsiasi legislazione che preveda l’assegnazione di indennità alle
 persone che erano a carico di lavoratori morti o invalidi, che sia o che sarà in vigore
-sul territorio che entra in linea di conto, dovrà applicarsi alle persone tenute al lavoro forzato od obbligatorio alle stesse condizioni che per i lavoratori liberi.
+sul territorio che entra in linea di conto, dovrà applicarsi alle persone tenute al lavoro
+forzato od obbligatorio alle stesse condizioni che per i lavoratori liberi.
 2. In ogni modo, qualsiasi autorità che assume una persona per il lavoro forzato od
 obbligatorio è tenuta ad assicurare la sussistenza di detto lavoratore quando un infortunio od una malattia cagionata dal suo lavoro lo rende totalmente o parzialmente
 incapace a provvedere ai suoi bisogni. Questa autorità sarà parimente tenuta a
@@ -295,12 +315,11 @@ Art. 16
 di necessità eccezionale, essere trasferite nelle regioni in cui le condizioni di alimentazione e di clima fossero talmente diverse da quelle a cui sono stati abituati da
 presentare un pericolo per la loro salute.
 2. In nessun caso, tale trasferimento di lavoratori sarà autorizzato prima che siano
-strettamente applicate tutte le norme igieniche e d’abitazione che s’impongono per
-la loro istallazione e per la tutela della loro salute.
-
+strettamente applicate tutte le norme igieniche e d’abitazione che s’impongono per la
+loro istallazione e per la tutela della loro salute.
 6
 
-Lavoro forzato od obbligatorio - Convenzione Nr. 29
+Lavoro forzato od obbligatorio - Conv. Nr. 29
 
 0.822.713.9
 
@@ -321,12 +340,15 @@ che questi lavoratori subiscono un esame medico prima di cominciare i lavori e a
 
 b.
 
-che è stato previsto un numero sufficiente di medici, come pure di dispensari, infermerie, ospedali con il materiale necessario per far fronte a tutti i bisogni; e
+che è stato previsto un numero sufficiente di medici, come pure di dispensari, infermerie, ospedali con il materiale necessario per far fronte a tutti i
+bisogni; e
 
 c.
 
-che la buona igiene dei luoghi di lavoro, l’approvvigionamento dei lavoratori con acqua, commestibili, combustibili e batteria di cucina sono assicurati in modo soddisfacente, e che si è provveduto al vestiario e all’alloggio
-che potessero occorrere;
+che la buona igiene dei luoghi di lavoro, l’approvvigionamento dei lavoratori
+con acqua, commestibili, combustibili e batteria di cucina sono assicurati in
+modo soddisfacente, e che si è provveduto al vestiario e all’alloggio che
+potessero occorrere;
 
 2. che sono state prese misure adeguate per assicurare la sussistenza della famiglia
 del lavoratore, specialmente per facilitare l’invio d’una parte del salario a quest’ultima, in modo sicuro e con il consenso o a domanda del lavoratore stesso;
@@ -343,7 +365,7 @@ senza decadere, per un periodo di due anni, dai suoi diritti di rimpatrio gratui
 
 0.822.713.9
 
-Tutela del Lavoro
+Tutela del lavoro
 
 Art. 18
 1. Il lavoro forzato od obbligatorio per il trasporto di persone o di merci, come per
@@ -360,7 +382,8 @@ b.
 
 l’obbligo di non adibire a simili trasporti se non uomini riconosciuti fisicamente atti da un esame medico ogni qualvolta sia possibile tale esame; nei
 casi in cui non sia possibile, la persona che assume tale mano d’opera deve
-accertarsi, sotto sua responsabilità, che i lavoratori adibiti ai lavori hanno attitudine fisica voluta e non sono affetti da nessuna malattia contagiosa;
+accertarsi, sotto sua responsabilità, che i lavoratori adibiti ai lavori hanno
+attitudine fisica voluta e non sono affetti da nessuna malattia contagiosa;
 
 c.
 
@@ -384,17 +407,23 @@ od obbligatorio, come pure la misura nella quale esse hanno diritto di ricorrerv
 
 2. Nel fissare i massimi di cui alle lett. c, d ed e del numero precedente, le autorità
 competenti dovranno tener conto dei vari elementi che entrano in considerazione,
-specialmente dell’attitudine fisica della popolazione che dovrà subire la requisizione, della natura dell’itinerario da seguire, come pure delle condizioni climatiche.
-3. Le autorità competenti dovranno, inoltre, prendere disposizioni affinchè il tragitto quotidiano normale dei portatori non sia superiore ad una distanza corrispondente alla durata media di una giornata media di lavoro di otto ore, restando inteso
-che, per determinarla, si dovrà tener conto non solo del carico da portare e della distanza da percorrere, ma anche dello stato della strada, dell’epoca dell’anno e di tutti
-gli altri elementi che entrano in linea di conto; se fosse necessario imporre ai lavoratori ore supplementari di marcia, queste dovranno essere rimunerate secondo aliquote più elevate di quelle normali.
+specialmente dell’attitudine fisica della popolazione che dovrà subire la requisizione,
+della natura dell’itinerario da seguire, come pure delle condizioni climatiche.
+3. Le autorità competenti dovranno, inoltre, prendere disposizioni affinché il tragitto
+quotidiano normale dei portatori non sia superiore ad una distanza corrispondente
+alla durata media di una giornata media di lavoro di otto ore, restando inteso che, per
+determinarla, si dovrà tener conto non solo del carico da portare e della distanza da
+percorrere, ma anche dello stato della strada, dell’epoca dell’anno e di tutti gli altri
+elementi che entrano in linea di conto; se fosse necessario imporre ai lavoratori ore
+supplementari di marcia, queste dovranno essere rimunerate secondo aliquote più
+elevate di quelle normali.
 Art. 19
 1. Le autorità competenti non dovranno permettere che si ricorra alla coltura obbligatoria se non allo scopo di prevenire la carestia o la penuria di generi alimentari e
 sempre con la riserva che le derrate o i prodotti così ottenuti debbano restare proprietà delle persone o delle collettività che li hanno prodotti.
 
 8
 
-Lavoro forzato od obbligatorio - Convenzione Nr. 29
+Lavoro forzato od obbligatorio - Conv. Nr. 29
 
 0.822.713.9
 
@@ -405,7 +434,8 @@ in tal modo imposto.
 Art. 20
 Le legislazioni le quali prevedono una repressione collettiva applicabile ad
 un’interna collettività per delitti commessi da alcuni dei suoi membri, non dovranno
-comprendere tra i metodi di repressione il lavoro forzato od obbligatorio per la collettività.
+comprendere tra i metodi di repressione il lavoro forzato od obbligatorio per la
+collettività.
 Art. 21
 Per i lavori sotterranei da eseguirsi nelle miniere non si ricorrerà al lavoro forzato od
 obbligatorio.
@@ -415,10 +445,9 @@ presentare all’Ufficio internazionale del Lavoro, conformemente alle disposizi
 dell’art. 22 della Costituzione dell’Organizzazione internazionale del Lavoro7, sulle
 misure da essi prese per mettere in esecuzione le disposizioni della presente Convenzione, dovranno contenere dati il più possibile completi, per ciascun territorio
 che entra in linea di conto, sulla misura in cui si sarà ricorso al lavoro forzato od
-obbligatorio in questo territorio, come pure sui punti seguenti: scopi per cui si è
-fatto procedere a tale lavoro; aliquota di morbosità e di mortalità; ore di lavoro;
-metodi di pagamento dei salari e loro aliquote; come pure tutte le altre informazioni
-relative.
+obbligatorio in questo territorio, come pure sui punti seguenti: scopi per cui si è fatto
+procedere a tale lavoro; aliquota di morbosità e di mortalità; ore di lavoro; metodi di
+pagamento dei salari e loro aliquote; come pure tutte le altre informazioni relative.
 Art. 23
 1. Per applicare le disposizioni della presente Convenzione, le autorità competenti
 dovranno promulgare una regolamentazione completa e precisa sull’uso del lavoro
@@ -435,18 +464,21 @@ RS 0.820.1
 
 0.822.713.9
 
-Tutela del Lavoro
+Tutela del lavoro
 
 Art. 24
 In tutti i casi dovranno essere prese misure appropriate per garantire la stretta applicazione dei regolamenti sul lavoro forzato od obbligatorio, sia mediante estensione
-al lavoro forzato od obbligatorio delle attribuzioni di qualsiasi organismo di ispezione già esistente per la vigilanza del lavoro libero, sia mediante altro sistema adeguato allo scopo. Saranno parimente prese misure affinchè questi regolamenti siano
+al lavoro forzato od obbligatorio delle attribuzioni di qualsiasi organismo di ispezione già esistente per la vigilanza del lavoro libero, sia mediante altro sistema adeguato allo scopo. Saranno parimente prese misure affinché questi regolamenti siano
 portati a conoscenza delle persone tenute a prestare il lavoro forzato od obbligatorio.
 Art. 25
-Il fatto di esigere illegalmente lavoro forzato od obbligatorio sarà punibile penalmente ed ogni membro che ratifica la presente Convenzione avrà l’obbligo di assicurarsi che le sanzioni imposte dalla legge siano realmente efficaci e strettamente applicate.
+Il fatto di esigere illegalmente lavoro forzato od obbligatorio sarà punibile penalmente ed ogni membro che ratifica la presente Convenzione avrà l’obbligo di assicurarsi che le sanzioni imposte dalla legge siano realmente efficaci e strettamente
+applicate.
 Art. 26
-1. Ogni membro dell’Organizzazione internazionale del Lavoro che ratifica la presente Convenzione si impegna ad applicarla ai territori soggetti alla sua sovranità,
+1. Ogni membro dell’Organizzazione internazionale del Lavoro che ratifica la
+presente Convenzione si impegna ad applicarla ai territori soggetti alla sua sovranità,
 giurisdizione, protezione, tutela od autorità, nella misura in cui ha diritto di sottoscrivere impegni concernenti questioni di giurisdizione interna. Tuttavia, se questo
-membro intende prevalersi delle disposizioni dell’art. 35 della Costituzione dell’Organizzazione internazionale del Lavoro8, dovrà accompagnare la sua ratificazione d’una dichiarazione la quale faccia conoscere:
+membro intende prevalersi delle disposizioni dell’art. 35 della Costituzione
+dell’Organizzazione internazionale del Lavoro8, dovrà accompagnare la sua ratificazione d’una dichiarazione la quale faccia conoscere:
 i.
 
 i territori in cui intende applicare integralmente le disposizioni della presente
@@ -473,22 +505,25 @@ Direttore generale dell’Ufficio internazionale del Lavoro e da questi registra
 
 RS 0.820.1
 
-Lavoro forzato od obbligatorio - Convenzione Nr. 29
+Lavoro forzato od obbligatorio - Conv. Nr. 29
 
 0.822.713.9
 
 Art. 28
-1. La presente Convenzione non impegnerà che i membri dell’Organizzazione internazionale del Lavoro la cui ratificazione sarà stata registrata all’Ufficio internazionale del Lavoro.
-2. Essa entrerà in vigore dodici mesi dopo che le ratificazioni di almeno due membri saranno state registrate dal Direttore generale.
+1. La presente Convenzione non impegnerà che i membri dell’Organizzazione
+internazionale del Lavoro la cui ratificazione sarà stata registrata all’Ufficio internazionale del Lavoro.
+2. Essa entrerà in vigore dodici mesi dopo che le ratificazioni di almeno due membri
+saranno state registrate dal Direttore generale.
 3. In seguito, la presente Convenzione entrerà in vigore per ciascun membro dodici
 mesi dopo la data in cui è stata registrata la sua ratificazione.
 Art. 29
-Non appena le ratificazioni di almeno due membri dell’Organizzazione internazionale del Lavoro saranno state registrate all’Ufficio internazionale del Lavoro, il Direttore generale dell’Ufficio internazionale del Lavoro notificherà questo fatto a tutti
-i membri dell’Organizzazione internazionale del Lavoro. Egli notificherà pure la
+Non appena le ratificazioni di almeno due membri dell’Organizzazione internazionale del Lavoro saranno state registrate all’Ufficio internazionale del Lavoro, il Direttore generale dell’Ufficio internazionale del Lavoro notificherà questo fatto a tutti i
+membri dell’Organizzazione internazionale del Lavoro. Egli notificherà pure la
 registrazione delle ratificazioni che saranno in seguito comunicate da tutti gli altri
 membri dell’Organizzazione.
 Art. 30
-1. Ogni membro che abbia ratificato la presente Convenzione può disdirla allo spirare di un periodo di dieci anni dopo la data dell’entrata in vigore iniziale della
+1. Ogni membro che abbia ratificato la presente Convenzione può disdirla allo
+spirare di un periodo di dieci anni dopo la data dell’entrata in vigore iniziale della
 Convenzione, mediante un atto comunicato al Direttore generale dell’Ufficio internazionale del Lavoro, e da questi registrato. La disdetta avrà effetto un anno dopo la
 sua registrazione da parte dell’Ufficio internazionale del Lavoro.
 2. Ogni membro che abbia ratificato la presente Convenzione e che, nel termine di
@@ -502,14 +537,14 @@ della conferenza la questione della sua revisione totale o parziale.
 
 9
 
-Nuovo testo giusta l’art. 1° della conv. n. 116 del 26 giugno 1961, approvato dall’Assemblea federale il 2 ott. 1962 e entrato in vigore per la Svizzera dal 5 nov. 1962 (RS
-0.822.721.6).
+Nuovo testo giusta l’art. 1° della conv. n. 116 del 26 giu. 1961, approvato dall’AF il
+2 ott. 1962 e entrato in vigore per la Svizzera dal 5 nov. 1962 (RS 0.822.721.6).
 
 11
 
 0.822.713.9
 
-Tutela del Lavoro
+Tutela del lavoro
 
 Art. 32
 1. Nel caso in cui la Conferenza generale adottasse una nuova Convenzione che
@@ -528,13 +563,14 @@ I testi francese ed inglese della presente Convenzione faranno parimente stato.
 
 0.822.713.9
 
-Lavoro forzato od obbligatorio - Convenzione Nr. 29
+Lavoro forzato od obbligatorio - Conv. Nr. 29
 
-Campo d’applicazione della Convenzione il 2 luglio 2002
+Campo d'applicazione il 24 agosto 2005
 Stati partecipanti
 
 Ratifica
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
 Entrata in vigore
 
@@ -544,6 +580,7 @@ Angola
 Antigua e Barbuda
 Arabia Saudita
 Argentina
+Armenia
 Australia
 Isola di Norfolk
 Austria
@@ -556,6 +593,7 @@ Belarus
 Belgio
 Belize
 Benin
+Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
@@ -567,19 +605,15 @@ Camerun
 Capo Verde
 Ciad
 Cile
-Cina*
-Hong Kong
-Macao
+Cina
+Hong Konga
+Macaob
 Cipro
 Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
-Croazia
-Cuba
-Côte d'Ivoire
-Danimarca
 
 25 giugno
 19 ottobre
@@ -587,6 +621,7 @@ Danimarca
 2 febbraio
 15 giugno
 14 marzo
+17 dicembre
 2 gennaio
 2 gennaio
 7 giugno
@@ -599,6 +634,7 @@ Danimarca
 20 gennaio
 15 dicembre
 12 dicembre
+31 maggio
 2 giugno
 5 giugno
 25 aprile
@@ -617,6 +653,7 @@ Danimarca
 1983 S
 1978
 1950
+2004
 1932
 1932
 1960
@@ -629,6 +666,7 @@ Danimarca
 1944
 1983 S
 1960 S
+2005
 1993 S
 1997
 1957
@@ -647,6 +685,7 @@ Danimarca
 2 febbraio
 15 giugno
 14 marzo
+17 dicembre
 2 gennaio
 2 gennaio
 7 giugno
@@ -659,6 +698,7 @@ Danimarca
 20 gennaio
 15 dicembre
 12 dicembre
+31 maggio
 2 giugno
 5 giugno
 25 aprile
@@ -677,6 +717,7 @@ Danimarca
 1983
 1979
 1951
+2005
 1933
 1933
 1961
@@ -689,6 +730,7 @@ Danimarca
 1945
 1983
 1960
+2006
 1993
 1998
 1958
@@ -709,10 +751,6 @@ Danimarca
 10 novembre
 20 settembre
 2 giugno
-8 ottobre
-20 luglio
-21 novembre
-11 febbraio
 
 1997
 1999
@@ -722,10 +760,6 @@ Danimarca
 1960 S
 1960 S
 1960
-1991 S
-1953
-1960 S
-1932
 
 1° luglio
 20 dicembre
@@ -735,10 +769,6 @@ Danimarca
 10 novembre
 20 settembre
 2 giugno
-8 ottobre
-20 luglio
-21 novembre
-11 febbraio
 
 1997
 1999
@@ -748,21 +778,23 @@ Danimarca
 1960
 1960
 1961
-1991
-1954
-1960
-1933
+
 13
 
 0.822.713.9
 
-Tutela del Lavoro
+Tutela del lavoro
 
 Stati partecipanti
 
 Ratifica
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
+Côte d'Ivoire
+Croazia
+Cuba
+Danimarca
 Groenlandia
 Isole Faeröer
 Dominica
@@ -772,10 +804,10 @@ El Salvador
 Emirati Arabi Uniti
 Eritrea
 Estonia
+Etiopia
 Figi
 Finlandia
 Francia
-Comore
 Guadalupa
 Guayana francese
 Martinica
@@ -797,18 +829,15 @@ Grenada
 Guatemala
 Guinea
 Guinea-Bissau
+Guinea Equatoriale
 Guyana
 Haiti
 Honduras
-India
-Indonesia
-Iran
-Iraq
-Irlanda
-Islanda
-Israele
-Italia
 
+21 novembre
+8 ottobre
+20 luglio
+11 febbraio
 11 febbraio
 11 febbraio
 28 febbraio
@@ -818,10 +847,10 @@ Italia
 27 maggio
 22 febbraio
 7 febbraio
+2 settembre
 19 aprile
 13 gennaio
 24 giugno
-26 luglio
 24 giugno
 24 giugno
 24 giugno
@@ -843,22 +872,19 @@ Italia
 13 giugno
 21 gennaio
 21 febbraio
+13 agosto
 8 giugno
 4 marzo
 21 febbraio
-30 novembre
-12 giugno
-10 giugno
-27 novembre
-2 marzo
-17 febbraio
-7 giugno
-18 giugno
 
 14
 
 Entrata in vigore
 
+1960 S
+1991 S
+1953
+1932
 1932
 1932
 1983 S
@@ -868,10 +894,10 @@ Entrata in vigore
 1982
 2000
 1996
+2003
 1974 S
 1936
 1937
-1954
 1937
 1937
 1937
@@ -893,18 +919,15 @@ Entrata in vigore
 1989
 1959 S
 1977
+2001
 1966 S
 1958
 1957
-1954
-1950 S
-1957
-1962
-1931
-1958
-1955
-1934
 
+21 novembre
+8 ottobre
+20 luglio
+11 febbraio
 11 febbraio
 11 febbraio
 28 febbraio
@@ -914,10 +937,10 @@ Entrata in vigore
 27 maggio
 22 febbraio
 7 febbraio
+2 settembre
 19 aprile
 13 gennaio
 24 giugno
-26 luglio
 24 giugno
 24 giugno
 24 giugno
@@ -939,18 +962,15 @@ Entrata in vigore
 13 giugno
 21 gennaio
 21 febbraio
+13 agosto
 8 giugno
 4 marzo
 21 febbraio
-30 novembre
-12 giugno
-10 giugno
-27 novembre
-1° maggio
-17 febbraio
-7 giugno
-18 giugno
 
+1960
+1991
+1954
+1933
 1933
 1933
 1983
@@ -960,10 +980,10 @@ Entrata in vigore
 1983
 2001
 1997
+2004
 1974
 1937
 1938
-1954
 1938
 1938
 1938
@@ -985,31 +1005,32 @@ Entrata in vigore
 1990
 1959
 1977
+2002
 1966
 1959
 1958
-1955
-1950
-1958
-1963
-1932
-1959
-1956
-1935
+
+Lavoro forzato od obbligatorio - Conv. Nr. 29
 
 0.822.713.9
-
-Lavoro forzato od obbligatorio - Convenzione Nr. 29
 
 Stati partecipanti
 
 Ratifica
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
 Entrata in vigore
 
-Jugoslavia
-Kasakstan
+India
+Indonesia
+Iran
+Iraq
+Irlanda
+Islanda
+Israele
+Italia
+Kazakistan
 Kenya
 Kirghizistan
 Kiribati
@@ -1032,13 +1053,171 @@ Mauritania
 Maurizio
 Messico
 Moldova
+Mongolia
+Mozambico
 Myanmar
 Namibia
 Nauru
+Nepal
 Nicaragua
 Niger
 Nigeria
 Norvegia
+
+30 novembre 1954
+12 giugno
+1950 S
+10 giugno
+1957
+27 novembre 1962
+2 marzo
+1931
+17 febbraio
+1958
+7 giugno
+1955
+18 giugno
+1934
+18 maggio
+2001
+13 gennaio
+1964 S
+31 marzo
+1992 S
+3 febbraio
+2000
+23 settembre 1968
+23 gennaio
+1964 S
+31 ottobre
+1966 S
+1° giugno
+1977
+1° maggio
+1931
+13 giugno
+1961
+26 settembre 1994
+24 luglio
+1964
+17 novembre 1991 S
+1° novembre 1960 S
+19 novembre 1999
+11 novembre 1957 S
+22 settembre 1960 S
+4 gennaio
+1965 S
+20 maggio
+1957
+20 giugno
+1961 S
+2 dicembre 1969
+12 maggio
+1934
+23 marzo
+2000
+15 marzo
+2005
+16 giugno
+2003
+4 marzo
+1955
+15 novembre 2000
+5 settembre 1968 S
+3 gennaio
+2002
+12 aprile
+1934
+27 febbraio
+1961 S
+17 ottobre
+1960 S
+1° luglio
+1932
+
+30 novembre 1955
+12 giugno
+1950
+10 giugno
+1958
+27 novembre 1963
+1° maggio
+1932
+17 febbraio
+1959
+7 giugno
+1956
+18 giugno
+1935
+18 maggio
+2002
+13 gennaio
+1964
+31 marzo
+1992
+3 febbraio
+2001
+23 settembre 1969
+23 gennaio
+1964
+31 ottobre
+1966
+1° giugno
+1978
+1° maggio
+1932
+13 giugno
+1962
+26 settembre 1995
+24 luglio
+1965
+17 novembre 1991
+1° novembre 1960
+19 novembre 2000
+11 novembre 1957
+22 settembre 1960
+4 gennaio
+1965
+20 maggio
+1958
+20 giugno
+1961
+2 dicembre 1970
+12 maggio
+1935
+23 marzo
+2001
+15 marzo
+2006
+16 giugno
+2004
+4 marzo
+1956
+15 novembre 2001
+5 settembre 1968
+3 gennaio
+2003
+12 aprile
+1935
+27 febbraio
+1961
+17 ottobre
+1960
+1° luglio
+1933
+
+15
+
+0.822.713.9
+
+Tutela del lavoro
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
 Nuova Zelanda
 Isole Cook
 Niue
@@ -1046,45 +1225,44 @@ Tokelau
 Oman
 Paesi Bassi
 Antille olandesi
-Aruba
+Arubac
 Pakistan
 Panama
-Papua-Nuova Guinea
+Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
+Portogallo
+Qatar
+Regno Unito
+Anguilla
+Bermuda
+Gibilterra
+Guernesey
+Isola di Man
+Isole Falkland
+Isole Vergini britanniche
+Jersey
+Montserrat
+Sant'Elena
+Rep. Centrafricana
+Repubblica Ceca
+Repubblica Dominicana
+Romania
+Ruanda*
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+San Marino
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia e Montenegro
+Sierra Leone
+Singapore
 
-24 novembre
-18 maggio
-13 gennaio
-31 marzo
-3 febbraio
-23 settembre
-23 gennaio
-31 ottobre
-1° giugno
-1° maggio
-13 giugno
-26 settembre
-24 luglio
-17 novembre
-1° novembre
-19 novembre
-11 novembre
-22 settembre
-4 gennaio
-20 maggio
-20 giugno
-2 dicembre
-12 maggio
-23 marzo
-4 marzo
-15 novembre
-5 settembre
-12 aprile
-27 febbraio
-17 ottobre
-1° luglio
 29 marzo
 4 dicembre
 4 dicembre
@@ -1093,37 +1271,6 @@ Polonia
 31 marzo
 31 marzo
 
-2002 S
-2001 S
-1964 S
-1992 S
-2000
-1968
-1964 S
-1966 S
-1977
-1931
-1961
-1994
-1964
-1991 S
-1960 S
-1999
-1957 S
-1960 S
-1965 S
-1957
-1961 S
-1969
-1934
-2000
-1955
-2000
-1968 S
-1934
-1961 S
-1960 S
-1932
 1938
 1946
 1946
@@ -1138,6 +1285,36 @@ Polonia
 28 agosto
 1° febbraio
 30 luglio
+26 giugno
+12 marzo
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+27 ottobre
+1° gennaio
+5 dicembre
+28 maggio
+23 maggio
+23 giugno
+12 ottobre
+14 maggio
+21 ottobre
+6 agosto
+1° febbraio
+4 maggio
+6 febbraio
+4 novembre
+24 novembre
+13 giugno
+25 ottobre
 
 1957
 1966
@@ -1145,38 +1322,41 @@ Polonia
 1967
 1960
 1958
+1956
+1998
+1931
+1931
+1931
+1931
+1931
+1931
+1931
+1931
+1931
+1931
+1931
+1960 S
+1993 S
+1956
+1957
+2001 S
+1956
+2000
+1980 S
+1998 S
+1985 S
+1995
+2005
+1978 S
+1960 S
+2000 S
+1961 S
+1965 S
 
-24 n0vembre
-18 maggio
-13 gennaio
-31 marzo
-3 febbraio
-23 settembre
-23 gennaio
-31 ottobre
-1° giugno
-1° maggio
-13 giugno
-26 settembre
-24 luglio
-17 novembre
-1° novembre
-19 novembre
-11 novembre
-22 settembre
-4 gennaio
-20 maggio
-20 giugno
-2 dicembre
-12 maggio
-23 marzo
-4 marzo
-15 novembre
-5 settembre
-12 aprile
-27 febbraio
-17 ottobre
-1° luglio
+16
+
+Entrata in vigore
+
 29 marzo
 4 dicembre
 4 dicembre
@@ -1191,38 +1371,37 @@ Polonia
 28 agosto
 1° febbraio
 30 luglio
+26 giugno
+12 marzo
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+3 giugno
+27 ottobre
+1° gennaio
+5 dicembre
+28 maggio
+23 maggio
+23 giugno
+12 ottobre
+14 maggio
+31 maggio
+6 agosto
+1° febbraio
+4 maggio
+6 febbraio
+4 novembre
+24 novembre
+13 giugno
+25 ottobre
 
-2002
-2002
-1964
-1992
-2001
-1969
-1964
-1966
-1978
-1932
-1962
-1995
-1965
-1991
-1960
-2000
-1957
-1960
-1965
-1958
-1961
-1970
-1935
-2001
-1956
-2001
-1968
-1935
-1961
-1960
-1933
 1939
 1946
 1946
@@ -1237,128 +1416,7 @@ Polonia
 1968
 1961
 1959
-15
-
-0.822.713.9
-Stati partecipanti
-
-Tutela del Lavoro
-
-Ratifica
-Dichiarazione di successione (S)
-
-Qatar
-12 marzo
-Regno Unito
-3 giugno
-Anguilla
-3 giugno
-Bermuda
-3 giugno
-Brunei
-3 giugno
-Gibilterra
-3 giugno
-Guernesey
-3 giugno
-Isola di Man
-3 giugno
-Isole Falkland
-3 giugno
-Isole Gilbert e Ellice (Tuvalu)
-3 giugno
-Isole Vergini britanniche
-3 giugno
-Jersey
-3 giugno
-Montserrat
-3 giugno
-Sant’Elena
-3 giugno
-Rep. Centrafricana
-27 ottobre
-Repubblica Ceca
-1° gennaio
-Repubblica Dominicana
-5 dicembre
-Romania
-28 maggio
-20 gennaio
-Ruanda*
-Russia
-23 giugno
-Saint Kitts e Nevis
-12 ottobre
-Salomon, Isole
-6 agosto
-San Marino
-1° febbraio
-San Vincenzo e Grenadine
-21 ottobre
-Santa-Lucia
-14 maggio
-Seicelle
-6 febbraio
-Senegal
-4 novembre
-Sierra Leone
-13 giugno
-Singapore
-25 ottobre
-Siria
-30 ottobre
-Slovacchia
-1° gennaio
-Slovenia
-29 maggio
-Somalia
-18 novembre
-Spagna
-29 agosto
-Sri Lanka
-5 aprile
-Sudafrica
-5 marzo
-Sudan
-18 giugno
-Suriname
-15 giugno
-Svezia
-22 dicembre
-Svizzera
-23 maggio
-Swaziland
-26 aprile
-Tagikistan
-26 novembre
-Tanzania
-30 gennaio
-Thailandia
-26 febbraio
-16
-
-Entrata in vigore
-
-1998
-1931
-1931
-1931
-1931
-1931
-1931
-1931
-1931
-
-12 marzo
-3 giugno
-3 giugno
-3 giugno
-3 giugno
-3 giugno
-3 giugno
-3 giugno
-3 giugno
-
+1957
 1999
 1932
 1932
@@ -1368,27 +1426,99 @@ Entrata in vigore
 1932
 1932
 1932
-
-1931
-1931
-1931
-1931
-1931
-1960 S
-1993 S
-1956
+1932
+1932
+1932
+1960
+1993
 1957
-1944
-1956
-2000
-1985 S
+1958
+2002
+1957
+2001
+1980
 1995
-1998 S
-1980 S
-1978 S
-1960 S
-1961 S
-1965 S
+1985
+1996
+2006
+1978
+1960
+2000
+1961
+1965
+
+0.822.713.9
+
+Lavoro forzato od obbligatorio - Conv. Nr. 29
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Siria
+Slovacchia
+Slovenia
+Somalia
+Spagna
+Sri Lanka
+Sudafrica
+Sudan
+Suriname
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Thailandia
+Togo
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Venezuela
+Yemen
+Zambia
+Zimbabwe
+
+30 ottobre
+1° gennaio
+29 maggio
+18 novembre
+29 agosto
+5 aprile
+5 marzo
+18 giugno
+15 giugno
+22 dicembre
+23 maggio
+26 aprile
+26 novembre
+30 gennaio
+26 febbraio
+7 giugno
+24 maggio
+17 dicembre
+30 ottobre
+15 maggio
+10 agosto
+4 giugno
+8 giugno
+6 settembre
+13 luglio
+20 novembre
+29 luglio
+2 dicembre
+27 agosto
+
+Entrata in vigore
+
 1961 S
 1993 S
 1992 S
@@ -1404,27 +1534,21 @@ Entrata in vigore
 1993 S
 1962 S
 1969
+1960 S
+1963 S
+1962
+1998
+1997
+1956
+1963 S
+1956
+1995
+1992 S
+1944
+1976
+1964 S
+1998
 
-3 giugno
-3 giugno
-3 giugno
-3 giugno
-3 giugno
-27 ottobre
-1° gennaio
-5 dicembre
-28 maggio
-20 gennaio
-23 giugno
-12 ottobre
-6 agosto
-1° febbraio
-31 maggio
-14 maggio
-6 febbraio
-4 novembre
-13 giugno
-25 ottobre
 30 ottobre
 1° gennaio
 29 maggio
@@ -1440,27 +1564,21 @@ Entrata in vigore
 26 novembre
 30 gennaio
 26 febbraio
+7 giugno
+24 maggio
+17 dicembre
+30 ottobre
+15 maggio
+10 agosto
+9 ottobre
+8 giugno
+6 settembre
+13 luglio
+20 novembre
+29 luglio
+2 dicembre
+27 agosto
 
-1932
-1932
-1932
-1932
-1932
-1960
-1993
-1957
-1958
-1945
-1957
-2001
-1985
-1996
-1995
-1980
-1978
-1960
-1961
-1965
 1961
 1993
 1992
@@ -1476,84 +1594,6 @@ Entrata in vigore
 1993
 1962
 1970
-
-0.822.713.9
-
-Lavoro forzato od obbligatorio - Convenzione Nr. 29
-
-Stati partecipanti
-
-Ratifica
-Dichiarazione di successione (S)
-
-Togo
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Ucraina
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Venezuela
-Vietnam
-Yemen
-Zambia
-Zimbabwe
-
-7 giugno
-24 maggio
-17 dicembre
-30 ottobre
-15 maggio
-10 agosto
-4 giugno
-8 giugno
-6 settembre
-13 luglio
-20 novembre
-6 giugno
-29 luglio
-2 dicembre
-27 agosto
-
-*
-
-Entrata in vigore
-
-1960 S
-1963 S
-1962
-1998
-1997
-1956
-1963 S
-1956
-1995
-1992 S
-1944
-1953
-1976
-1964 S
-1998
-
-7 giugno
-24 maggio
-17 dicembre
-30 ottobre
-15 maggio
-10 agosto
-9 ottobre
-8 giugno
-6 settembre
-13 luglio
-20 novembre
-6 giugno
-29 luglio
-2 dicembre
-27 agosto
-
 1960
 1963
 1963
@@ -1565,77 +1605,31 @@ Entrata in vigore
 1996
 1992
 1945
-1954
 1977
 1964
 1999
 
-Riserve e dichiarazioni vedi qui appresso
+*
 
-Riserve e dichiarazioni
-Burundi
-La convenzione sarà applicata al territorio del Burundi con le seguenti modificazioni:
-I. I seguenti testi sostituiscono i capoversi a) e c) dell’articolo 2:
-a)
-
-qualsiasi lavoro o servizio, richiesto in virtù delle leggi sul servizio militare
-obbligatorio e destinato all’esecuzione di opere che hanno carattere puramente militare, o ad opere d’interesse pubblico in seguito a decisione delle
-autorità competenti;
-
-c)
-
-qualsiasi lavoro o servizio, richiesto da una persona come conseguenza di
-una qualunque decisione giudiziaria, o da una persona incarcerata in virtù di
-una decisione legittima dell’autorità amministrativa, a condizione che il lavoro o il servizio venga eseguito sotto la vigilanza e il controllo delle autorità pubbliche;
-
-II. I seguenti testi sono aggiunti all’articolo 19:
-In deroga ai disposti del paragrafo 1, le autorità competenti potranno, ove ciò sia
-giustificato da incuria o imprevidenza della propolazione, autorizzare il ricorso alle
-colture obbligatorie, a titolo di misura d’insegnamento agricolo, tuttavia con riserva
-che:
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi possono
+essere consultati sul sito internet dell’Organizzazione internazionale del lavoro:
+http://www.ilo.org/ilolex/french/convdisp1.htm, oppure ottenuti presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Dal 3 giu. 1931 al 30 giugno 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile alla RAS Hong Kong
+dal 1° lug. 1997.
+b In base a una dichiarazione della Repubblica Popolare Cinese del 13 lug. 1999, la Conv. è
+applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
+C Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente
+sulle relazioni di diritto costituzionale interne al Regno.
 
 17
 
 0.822.713.9
 
-Tutela del Lavoro
-
-a)
-
-l’obbligo così imposto sarà temporaneo e cesserà non appena le collettività
-cui è applicato si saranno abituate a delle colture;
-
-b)
-
-l’obbligo sarà applicato solamente alla coltura delle terre demaniali o delle
-terre degli interessati stessi;
-
-c)
-
-i prodotti delle colture così imposte ed i profitti derivanti dalla loro vendita
-resteranno proprietà delle persone o collettività interessate;
-
-d)
-
-si adotteranno le misure necessarie per assicurare uno smercio quanto più
-vantaggioso dei prodotti;
-
-e)
-
-si adotteranno le misure necessarie per proteggere le collettività e le persone
-interessate contro ogni frode da parte degli acquirenti dei prodotti, segnatamente grazie alla determinazione di un prezzo minimo d’acquisto ed a regolamenti concernenti il peso ed il pagamento.
-
-In deroga a quegli stessi disposti, le autorità potranno autorizzare il ricorso a piantagioni obbligatorie di essenze forestali per rimboschimento.
-Cina
-Dal 3 giugno 1931 al 30 giugno 1997, la convenzione era applicabile a Hong Kong
-in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio
-1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della
-Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giugno 1997,
-la convenzione è applicabile alla RAS Hong Kong dal 1° luglio 1997.
-In base a una dichiarazione della Repubblica Popolare Cinese del 13 luglio 1999, la
-Convenzione è applicabile dal 20 dicembre 1999 alla Regione amministrativa
-speciale (RAS) di Macao.
-Ruanda
-La stessa riserva del Burundi.
-
 18
+
+Tutela del lavoro
