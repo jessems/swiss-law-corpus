@@ -4,8 +4,8 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Übereinkommen Nr. 29 vom 28. Juni 1930 über Zwangs- oder Pflichtarbeit"
 lang: "de"
-version: "2002-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20020702/de/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20020702-de-pdf-a.pdf"
+version: "2005-08-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20050824/de/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20050824-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1940
 In Kraft getreten für die Schweiz am 23. Mai 1941
 Geändert durch die Übereinkommen Nr. 804 und 1165
 
-(Stand am 17. September 2002)
+(Stand am 15. November 2005)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrate des Internationalen Arbeitsamtes nach Genf einberufen
@@ -32,9 +32,12 @@ Pflichtarbeit, eine Frage, die zum ersten Gegenstand ihrer Tagesordnung gehört,
 dabei bestimmt, dass diese Anträge die Form eines internationalen Übereinkommens
 erhalten sollen.
 Die Konferenz nimmt heute, am 28. Juni 1930, folgendes Übereinkommen an, das
-als Übereinkommen über die Zwangsarbeit von 1930 bezeichnet wird, zwecks Ratifikation durch die Mitglieder der Internationalen Arbeitsorganisation, nach den Bestimmungen der Verfassung der Internationalen Arbeitsorganisation6.
+als Übereinkommen über die Zwangsarbeit von 1930 bezeichnet wird, zwecks
+Ratifikation durch die Mitglieder der Internationalen Arbeitsorganisation, nach den
+Bestimmungen der Verfassung der Internationalen Arbeitsorganisation6.
 Art. 1
-1. Jedes Mitglied der Internationalen Arbeitsorganisation, das dieses Übereinkommen ratifiziert, verpflichtet sich, den Gebrauch der Zwangs- oder Pflichtarbeit in allen ihren Formen möglichst bald zu beseitigen.
+1. Jedes Mitglied der Internationalen Arbeitsorganisation, das dieses Übereinkommen ratifiziert, verpflichtet sich, den Gebrauch der Zwangs- oder Pflichtarbeit in
+allen ihren Formen möglichst bald zu beseitigen.
 2. Bis zur völligen Beseitigung darf Zwangs- oder Pflichtarbeit während einer
 Übergangszeit ausschliesslich für öffentliche Zwecke und auch dann nur ausnahmsweise angewandt werden; dabei sind die in den nachstehenden Artikeln vorgesehenen Bedingungen und Sicherungen einzuhalten.
 AS 56 956 und BS 14 38; BBl 1939 I 749
@@ -43,12 +46,13 @@ Der französische Originaltext findet sich unter der gleichen Nummer in der ents
 dem Internationalen Arbeitsamt festgelegt worden.
 2
 Das Übereinkommen wurde von der 14. Allgemeinen Arbeitskonferenz angenommen und
-ist vom Vorsitzenden der Konferenz und vom Generaldirektor des Internationalen Arbeitsamtes unterzeichnet. Die einzelnen Staaten wurden erst verpflichtet mit der Hinterlegung ihrer Ratifikationsurkunde (Art. 28).
+ist vom Vorsitzenden der Konferenz und vom Generaldirektor des Internationalen
+Arbeitsamtes unterzeichnet. Die einzelnen Staaten wurden erst verpflichtet mit der Hinterlegung ihrer Ratifikationsurkunde (Art. 28).
 Infolge Auflösung des Völkerbundes und Abänderung der Verfassung der Internationalen
 Arbeitsorganisation wurden gewisse Abänderungen an diesem Übereinkommen nötig, um
 die Durchführung der Kanzleiaufgaben, die ursprünglich dem Generalsekretär des
-Völkerbundes übertragen waren, sicherzustellen. Diese durch das Übereink. vom 9. Okt.
-1946 (SR 0.822.719.0) vorgenommenen Abänderungen sind im vorliegenden Text
+Völkerbundes übertragen waren, sicherzustellen. Diese durch das Übereink. vom
+9. Okt. 1946 (SR 0.822.719.0) vorgenommenen Abänderungen sind im vorliegenden Text
 berücksichtigt.
 3
 AS 56 953
@@ -73,8 +77,7 @@ Art. 2
 1. Als «Zwangs- oder Pflichtarbeit» im Sinne dieses Übereinkommens gilt jede Art
 von Arbeit oder Dienstleistung, die von einer Person unter Androhung irgendeiner
 Strafe verlangt wird und für die sie sich nicht freiwillig zur Verfügung gestellt hat.
-2. Als «Zwangs- oder Pflichtarbeit» im Sinne dieses Übereinkommens gelten jedoch
-nicht:
+2. Als «Zwangs- oder Pflichtarbeit» im Sinne dieses Übereinkommens gelten jedoch nicht:
 a)
 
 jede Arbeit oder Dienstleistung auf Grund der Gesetze über die Militärdienstpflicht, soweit diese Arbeit oder Dienstleistung rein militärischen
@@ -106,7 +109,8 @@ dies gilt unter der Voraussetzung, dass die Bevölkerung oder ihre unmittelbaren
 äussern.
 
 Art. 3
-Als «zuständige Behörde» im Sinne dieses Übereinkommens gilt entweder eine Behörde des Mutterlandes oder die oberste Zentralbehörde des betreffenden Gebietes.
+Als «zuständige Behörde» im Sinne dieses Übereinkommens gilt entweder eine
+Behörde des Mutterlandes oder die oberste Zentralbehörde des betreffenden Gebietes.
 
 2
 
@@ -118,8 +122,9 @@ Art. 4
 1. Die zuständige Behörde darf Zwangs- oder Pflichtarbeit zum Vorteile von Einzelpersonen oder privaten Gesellschaften und Vereinigungen weder auferlegen noch
 zulassen.
 2. Besteht derartige Zwangs- oder Pflichtarbeit zum Vorteile von Einzelpersonen
-oder privaten Gesellschaften und Vereinigungen zu dem Zeitpunkt, in dem die Ratifikation dieses Übereinkommens durch ein Mitglied vom Generaldirektor des Internationalen Arbeitsamtes eingetragen wird, so hat das Mitglied diese Zwangs- oder
-Pflichtarbeit mit dem Zeitpunkte völlig zu beseitigen, in dem dieses Übereinkommen für das Mitglied in Kraft tritt.
+oder privaten Gesellschaften und Vereinigungen zu dem Zeitpunkt, in dem die
+Ratifikation dieses Übereinkommens durch ein Mitglied vom Generaldirektor des
+Internationalen Arbeitsamtes eingetragen wird, so hat das Mitglied diese Zwangsoder Pflichtarbeit mit dem Zeitpunkte völlig zu beseitigen, in dem dieses Übereinkommen für das Mitglied in Kraft tritt.
 Art. 5
 1. Einzelpersonen oder privaten Gesellschaften und Vereinigungen erteilte Konzessionen dürfen nicht dahin führen, dass Zwangs- oder Pflichtarbeit in irgendeiner
 Form zur Gewinnung, Herstellung oder Sammlung von Erzeugnissen auferlegt wird,
@@ -128,7 +133,8 @@ die diese Einzelpersonen oder privaten Gesellschaften und Vereinigungen verwende
 Pflichtarbeit auferlegt werden kann, so sind diese Bestimmungen sobald als möglich
 aufzuheben, um dem Artikel 1 dieses Übereinkommens zu genügen.
 Art. 6
-Beamte der Verwaltung dürfen, auch wenn es ihre Aufgabe ist, die ihrer Verantwortung unterstellte Bevölkerung zur Annahme von Arbeit irgendeiner Form zu ermuntern, weder auf die Gesamtbevölkerung noch auf einzelne Personen der Gesamtbevölkerung einen Druck ausüben, um sie zur Arbeitsleistung für Einzelpersonen oder private Gesellschaften und Vereinigungen zu veranlassen.
+Beamte der Verwaltung dürfen, auch wenn es ihre Aufgabe ist, die ihrer Verantwortung unterstellte Bevölkerung zur Annahme von Arbeit irgendeiner Form zu ermuntern, weder auf die Gesamtbevölkerung noch auf einzelne Personen der Gesamtbevölkerung einen Druck ausüben, um sie zur Arbeitsleistung für Einzelpersonen oder
+private Gesellschaften und Vereinigungen zu veranlassen.
 Art. 7
 1. Häuptlinge, die keine Verwaltungsbefugnis ausüben, dürfen von Zwangs- oder
 Pflichtarbeit keinen Gebrauch machen.
@@ -138,7 +144,6 @@ sofern diese ordnungsmässig geregelt und die notwendigen Massnahmen zur Vermeid
 Art. 8
 1. Für jede Ermächtigung, Zwangs- oder Pflichtarbeit in Anspruch zu nehmen, ist
 die oberste Zivilbehörde des betreffenden Gebietes verantwortlich.
-
 3
 
 0.822.713.9
@@ -147,8 +152,12 @@ Arbeitnehmerschutz
 
 2. Diese Behörde kann jedoch den örtlichen Oberbehörden die Befugnis übertragen,
 Zwangs- oder Pflichtarbeit in den Fällen aufzuerlegen, in denen die Arbeiter durch
-diese Arbeit nicht von ihrem üblichen Aufenthaltsort entfernt werden. Sie kann ferner den örtlichen Oberbehörden für Zeitabschnitte und unter Bedingungen, wie sie
-Artikel 23 dieses Übereinkommens vorsieht, die Ermächtigung erteilen, Zwangsoder Pflichtarbeit aufzuerlegen, zu deren Ausführung die Arbeitnehmer sich von ihrem üblichen Aufenthaltsort entfernen müssen, wenn es sich darum handelt, Dienstreisen der Verwaltungsbeamten oder die Beförderung von Regierungsgut zu erleichtern.
+diese Arbeit nicht von ihrem üblichen Aufenthaltsort entfernt werden. Sie kann
+ferner den örtlichen Oberbehörden für Zeitabschnitte und unter Bedingungen, wie
+sie Artikel 23 dieses Übereinkommens vorsieht, die Ermächtigung erteilen, Zwangsoder Pflichtarbeit aufzuerlegen, zu deren Ausführung die Arbeitnehmer sich von
+ihrem üblichen Aufenthaltsort entfernen müssen, wenn es sich darum handelt,
+Dienstreisen der Verwaltungsbeamten oder die Beförderung von Regierungsgut zu
+erleichtern.
 Art. 9
 Soweit Artikel 10 dieses Übereinkommens nichts anderes bestimmt, kann die Behörde, der das Recht zusteht, Zwangs- oder Pflichtarbeit aufzuerlegen, die Anwendung dieser Arbeitsform nur gestatten, wenn sie sich zuvor versichert hat, dass:
 a)
@@ -163,8 +172,7 @@ die Arbeit oder Dienstleistung bereits notwendig ist oder diese Notwendigkeit un
 c)
 
 es unmöglich gewesen ist, freiwillige Arbeitskräfte für die Arbeit oder
-Dienstleistung zu erhalten, obgleich die angebotenen Löhne und übrigen
-Arbeitsbedingungen denjenigen wenigstens gleichwertig waren, die in dem
+Dienstleistung zu erhalten, obgleich die angebotenen Löhne und übrigen Arbeitsbedingungen denjenigen wenigstens gleichwertig waren, die in dem
 betreffenden Gebiete für Arbeiten oder Dienstleistungen gleicher Art üblich
 sind;
 
@@ -214,12 +222,14 @@ Art. 11
 1. Nur erwachsene, arbeitsfähige Personen männlichen Geschlechtes, die offenbar
 nicht unter 18 und nicht über 45 Jahre alt sind, dürfen zu Zwangs- oder Pflichtarbeit
 herangezogen werden. Abgesehen von den in Artikel 10 dieses Übereinkommens
-bezeichneten Arten von Arbeiten sind dabei die folgenden Beschränkungen und Bedingungen zu berücksichtigen:
+bezeichneten Arten von Arbeiten sind dabei die folgenden Beschränkungen und
+Bedingungen zu berücksichtigen:
 a)
 
 wenn immer möglich ist durch einen von der Verwaltung hierzu bestimmten
-Arzt vorher festzustellen, dass die betreffenden Personen nicht an anstekkenden Krankheiten leiden und zu der von ihnen verlangten Arbeit unter den
-Verhältnissen, unter denen diese Arbeit zu leisten ist, körperlich fähig sind;
+Arzt vorher festzustellen, dass die betreffenden Personen nicht an ansteckenden Krankheiten leiden und zu der von ihnen verlangten Arbeit unter
+den Verhältnissen, unter denen diese Arbeit zu leisten ist, körperlich fähig
+sind;
 
 b)
 
@@ -240,10 +250,12 @@ Bevölkerung, ihre soziale und körperliche Entwicklungsstufe, die Jahreszeit un
 Arbeiten zu berücksichtigen, welche die betreffenden Personen an ihrem Wohnsitz
 für sich zu verrichten haben; überhaupt ist den üblichen wirtschaftlichen und sozialen Lebensbedürfnissen der betreffenden Gemeinschaft Rechnung zu tragen.
 Art. 12
-1. Die Höchstdauer, für die eine Person zu Zwangs- oder Pflichtarbeit aller Art herangezogen werden kann, darf sechzig Tage innerhalb von zwölf Monaten nicht
+1. Die Höchstdauer, für die eine Person zu Zwangs- oder Pflichtarbeit aller Art
+herangezogen werden kann, darf sechzig Tage innerhalb von zwölf Monaten nicht
 überschreiten, und zwar einschliesslich der Zeit für den Weg zur Arbeitsstätte und
 zurück.
-2. Jeder zur Zwangs- oder Pflichtarbeit herangezogene Arbeiter soll ein Zeugnis erhalten, in dem die Dauer der von ihm geleisteten Zwangs- oder Pflichtarbeit angegeben ist.
+2. Jeder zur Zwangs- oder Pflichtarbeit herangezogene Arbeiter soll ein Zeugnis
+erhalten, in dem die Dauer der von ihm geleisteten Zwangs- oder Pflichtarbeit angegeben ist.
 
 5
 
@@ -253,8 +265,9 @@ Arbeitnehmerschutz
 
 Art. 13
 1. Die regelmässige Arbeitszeit von Personen, die zur Zwangs- oder Pflichtarbeit
-herangezogen werden, muss die gleiche sein wie für freie Arbeit; Arbeitsstunden, die
-über die regelmässige Arbeitszeit hinaus geleistet werden, sind zu den gleichen Sätzen zu vergüten, die für Mehrarbeit freier Arbeiter gelten.
+herangezogen werden, muss die gleiche sein wie für freie Arbeit; Arbeitsstunden,
+die über die regelmässige Arbeitszeit hinaus geleistet werden, sind zu den gleichen
+Sätzen zu vergüten, die für Mehrarbeit freier Arbeiter gelten.
 2. Ein wöchentlicher Ruhetag ist allen Personen zu gewähren, die irgendeiner Form
 von Zwangs- oder Pflichtarbeit unterworfen werden; dieser Ruhetag soll soweit wie
 möglich mit dem Tage zusammenfallen, der durch Überlieferung oder Brauch des
@@ -264,13 +277,15 @@ Art. 14
 Zwangs- oder Pflichtarbeit in allen ihren Formen in Geld zu vergüten, und zwar zu
 Sätzen, die weder niedriger sind als die für gleichartige Arbeit in dem Gebiete der
 Arbeitsverrichtung noch niedriger als die im Anwerbungsgebiet üblichen Sätze.
-2. Wird Arbeit von Häuptlingen in Ausübung von Verwaltungsbefugnissen auferlegt, so ist die Entlöhnung möglichst bald den Bestimmungen des vorstehenden Absatzes anzupassen.
+2. Wird Arbeit von Häuptlingen in Ausübung von Verwaltungsbefugnissen auferlegt, so ist die Entlöhnung möglichst bald den Bestimmungen des vorstehenden
+Absatzes anzupassen.
 3. Die Löhne sind unmittelbar dem einzelnen Arbeiter und nicht ihren Häuptlingen
 oder sonstigen Obrigkeiten auszuzahlen.
 4. Die Reisetage zum Arbeitsort und zurück sind für die Lohnzahlung als Arbeitstage zu rechnen.
 5. Die Bestimmungen dieses Artikels schliessen nicht aus, dass Arbeitern die üblichen Nahrungsmengen in Anrechnung auf den Lohn verabfolgt werden; diese Nahrungsmengen müssen jedoch der Geldsumme, an deren Stelle sie treten, mindestens
-gleichwertig sein. Unzulässig sind dagegen Lohnabzüge für Steuern, besondere Nahrung, Kleidung und Unterkunft, die den Arbeitern gegeben werden, um es ihnen zu
-ermöglichen, die Arbeit unter Berücksichtigung der hierfür geltenden besonderen
+gleichwertig sein. Unzulässig sind dagegen Lohnabzüge für Steuern, besondere
+Nahrung, Kleidung und Unterkunft, die den Arbeitern gegeben werden, um es ihnen
+zu ermöglichen, die Arbeit unter Berücksichtigung der hierfür geltenden besonderen
 Verhältnisse fortzusetzen; das gleiche gilt für die Lieferung von Werkzeug.
 Art. 15
 1. Alle gesetzlichen Bestimmungen über die Entschädigung von Unfällen oder
@@ -285,7 +300,6 @@ heranzieht, die Pflicht, seinen Unterhalt sicherzustellen, wenn ein Unfall oder 
 Krankheit als Folge seiner Arbeitsleistung ihn ganz oder teilweise ausserstand setzt,
 selbst für sich zu sorgen. Diese Behörde ist ferner verpflichtet, Massnahmen zu
 treffen, um für den Fall, dass ein solcher Arbeiter infolge seiner Beschäftigung
-
 6
 
 Zwangs- – oder Pflichtarbeit
@@ -303,7 +317,8 @@ nicht alle Massnahmen in bezug auf Hygiene und Unterbringung, die für ihre Eing
 3. Wenn eine solche Überführung unvermeidlich ist, sind Massnahmen zur allmählichen Gewöhnung an die neuen Ernährungs- und klimatischen Verhältnisse auf
 Grund zuständigen ärztlichen Rates zu ergreifen.
 4. In Fällen, in denen von solchen Arbeitern eine ihnen ungewohnte regelmässige
-Arbeitsleistung verlangt wird, sind Massnahmen zu ergreifen, um sie daran zu gewöhnen. Dabei handelt es sich insbesondere um allmähliche Einübung, Regelung
+Arbeitsleistung verlangt wird, sind Massnahmen zu ergreifen, um sie daran zu
+gewöhnen. Dabei handelt es sich insbesondere um allmähliche Einübung, Regelung
 der Arbeitszeit, Festsetzung von Ruhepausen sowie um die etwa erforderliche Ergänzung und Verbesserung ihrer Ernährung.
 Art. 17
 Bevor die Anwendung von Zwangs- oder Pflichtarbeit für Bau- oder Instandhaltungsarbeiten zugelassen wird, welche die Arbeiter zum Verbleib an den Arbeitsstätten auf längere Zeit zwingt, hat die zuständige Behörde sich davon zu überzeugen:
@@ -316,8 +331,7 @@ b) Personal zur Gesundheitspflege in hinreichendem Masse vorhanden ist
 wie auch Apotheken, Krankenstuben, Hospitäler und Sachbedarf, die
 erforderlich sind, um allen Bedarfsfällen zu genügen, und
 c) die gesundheitlichen Verhältnisse der Arbeitsstätten, die Versorgung
-mit Trinkwasser, Lebensmitteln, Heizstoffen und Kochausrüstungen
-befriedigen und, wo es notwendig ist, Wohnung und Kleidung in ausreichendem Masse zur Verfügung gestellt werden;
+mit Trinkwasser, Lebensmitteln, Heizstoffen und Kochausrüstungen befriedigen und, wo es notwendig ist, Wohnung und Kleidung in ausreichendem Masse zur Verfügung gestellt werden;
 
 2.
 
@@ -334,9 +348,7 @@ Arbeitnehmerschutz
 
 3.
 
-dass die Reise der Arbeiter zum Arbeitsplatz und zurück auf Kosten und
-unter Verantwortung der Verwaltung erfolgt, welche die Reise dadurch erleichtern soll, dass sie weitestgehenden Gebrauch von allen verfügbaren
-Beförderungsmitteln macht;
+dass die Reise der Arbeiter zum Arbeitsplatz und zurück auf Kosten und unter Verantwortung der Verwaltung erfolgt, welche die Reise dadurch erleichtern soll, dass sie weitestgehenden Gebrauch von allen verfügbaren Beförderungsmitteln macht;
 
 4.
 
@@ -347,9 +359,8 @@ Heimat zurückbefördert wird;
 5.
 
 dass Arbeiter, die nach Beendigung der Zwangs- oder Pflichtarbeit als freie
-Arbeiter zu verbleiben wünschen, die Erlaubnis dazu erhalten, ohne vor
-Ablauf von zwei Jahren des Anspruches auf kostenlose Rückbeförderung in
-die Heimat verlustig zu gehen.
+Arbeiter zu verbleiben wünschen, die Erlaubnis dazu erhalten, ohne vor Ablauf von zwei Jahren des Anspruches auf kostenlose Rückbeförderung in die
+Heimat verlustig zu gehen.
 
 Art. 18
 1. Zwangs- oder Pflichtarbeit für die Beförderung von Personen oder Gütern, wie
@@ -389,8 +400,8 @@ f)
 die Personen, die berechtigt sind, diese Art von Zwangs- oder Pflichtarbeit
 in Anspruch zu nehmen, und das für diese Beanspruchung zulässige Höchstausmass.
 
-2. Bei Festsetzung der unter Buchstaben c, d und e des vorigen Absatzes bezeichneten Höchstgrenzen hat die zuständige Behörde auf alle wesentlichen Voraussetzungen Rücksicht zu nehmen einschliesslich des körperlichen Entwicklungsstandes
-der Bevölkerung, aus der die Arbeiter entnommen werden, der Beschaffenheit des
+2. Bei Festsetzung der unter Buchstaben c, d und e des vorigen Absatzes bezeichneten Höchstgrenzen hat die zuständige Behörde auf alle wesentlichen Voraussetzungen Rücksicht zu nehmen einschliesslich des körperlichen Entwicklungsstandes der
+Bevölkerung, aus der die Arbeiter entnommen werden, der Beschaffenheit des
 Gebietes, durch das ihr Weg führt, und der klimatischen Verhältnisse.
 3. Die zuständige Behörde hat ferner dafür zu sorgen, dass die regelmässige Tagesleistung dieser Arbeiter nicht über eine Entfernung hinausgeht, die einer durchschnittlichen achtstündigen Arbeitsleistung entspricht, wobei neben der beförderten
 8
@@ -401,7 +412,8 @@ Zwangs- – oder Pflichtarbeit
 
 Last und der zurückgelegten Entfernung auch der Zustand des Weges, die Jahreszeit
 und alle anderen wesentlichen Voraussetzungen zu berücksichtigen sind, und dass,
-wenn zusätzliche Wegleistungen verlangt werden, für diese ein höheres als das regelmässige Entgelt gezahlt wird.
+wenn zusätzliche Wegleistungen verlangt werden, für diese ein höheres als das
+regelmässige Entgelt gezahlt wird.
 Art. 19
 1. Die zuständige Behörde darf Zwangspflanzungen nur genehmigen, um Hungersnot oder Lebensmittelmangel vorzubeugen, und stets nur unter der Bedingung, dass
 die so gewonnenen Lebensmittel oder Erzeugnisse im Eigentum der Person oder
@@ -422,9 +434,9 @@ gemäss Artikel 22 der Verfassung der Internationalen Arbeitsorganisation7 vorzu
 kommenden Gebieten enthalten über das Mass, in dem dort Zwangs- oder Pflichtarbeit angewandt worden ist, die Zwecke, für die das geschehen ist, die Krankheitsund Sterbeziffern, die Arbeitszeit, die Art der Lohnzahlung, die Lohnsätze und alle
 sonst wesentlichen Angaben.
 Art. 23
-1. Zur wirksamen Durchführung der Bestimmungen dieses Übereinkommens hat die
-zuständige Behörde vollständige und klare Vorschriften über die Anwendung von
-Zwangs- oder Pflichtarbeit zu erlassen.
+1. Zur wirksamen Durchführung der Bestimmungen dieses Übereinkommens hat
+die zuständige Behörde vollständige und klare Vorschriften über die Anwendung
+von Zwangs- oder Pflichtarbeit zu erlassen.
 2. Diese Vorschriften müssen insbesondere Bestimmungen enthalten, die es jeder
 der Zwangs- oder Pflichtarbeit unterworfenen Personen gestatten, alle Beschwerden
 7
@@ -437,7 +449,8 @@ SR 0.820.1
 
 Arbeitnehmerschutz
 
-über die ihr auferlegten Arbeitsbedingungen vor die Behörden zu bringen, und welche die Gewähr bieten, dass diese Beschwerden untersucht und auf ihre Stichhaltigkeit geprüft werden.
+über die ihr auferlegten Arbeitsbedingungen vor die Behörden zu bringen, und
+welche die Gewähr bieten, dass diese Beschwerden untersucht und auf ihre Stichhaltigkeit geprüft werden.
 Art. 24
 In allen Fällen sind geeignete Massnahmen zur strengen Durchführung der Vorschriften über den Gebrauch der Zwangs- oder Pflichtarbeit zu ergreifen, sei es
 durch Ausdehnung der Befugnisse eines etwa bestehenden Aufsichtsdienstes für
@@ -453,7 +466,8 @@ Art. 26
 1. Die Mitglieder der Internationalen Arbeitsorganisation, die dieses Übereinkommen ratifizieren, verpflichten sich, es auf die ihrer Souveränität, ihrer Jurisdiktion,
 ihrem Protektorate, ihrer Oberhoheit, ihrer Tutel oder ihrer Autorität unterworfenen
 Gebiete anzuwenden, soweit ihnen in bezug auf diese Gebiete das Recht zusteht,
-Verpflichtungen einzugehen, welche Angelegenheiten der inneren Verwaltung betreffen. Wollen Mitglieder indessen von den Bestimmungen des Artikels 35 der
+Verpflichtungen einzugehen, welche Angelegenheiten der inneren Verwaltung
+betreffen. Wollen Mitglieder indessen von den Bestimmungen des Artikels 35 der
 Verfassung der Internationalen Arbeitsorganisation8 Gebrauch machen, so haben sie
 ihrer Ratifikation eine Erklärung beizufügen, die bekannt gibt:
 i.
@@ -485,7 +499,8 @@ Zwangs- – oder Pflichtarbeit
 Art. 27
 Die förmlichen Ratifikationen dieses Übereinkommens sind gemäss den Bestimmungen der Verfassung der Internationalen Arbeitsorganisation dem Generaldirektor des Internationalen Arbeitsamtes zur Eintragung mitzuteilen.
 Art. 28
-1. Dieses Übereinkommen bindet nur diejenigen Mitglieder der Internationalen Arbeitsorganisation, deren Ratifikation beim Internationalen Arbeitsamt eingetragen
+1. Dieses Übereinkommen bindet nur diejenigen Mitglieder der Internationalen
+Arbeitsorganisation, deren Ratifikation beim Internationalen Arbeitsamt eingetragen
 ist.
 2. Es tritt in Kraft ein Jahr nachdem die Ratifikationen zweier Mitglieder durch den
 Generaldirektor eingetragen worden sind.
@@ -508,12 +523,11 @@ von dem in diesem Artikel vorgesehenen Kündigungsrechte keinen Gebrauch macht,
 bleibt für weiteren Zeitraum von fünf Jahren gebunden. In der Folge kann es dieses
 Übereinkommen jeweils nach Ablauf eines Zeitraumes von fünf Jahren nach Massgabe dieses Artikels kündigen.
 Art. 319
-Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtete, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses
-Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder
-teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
+Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtete, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
 9
 
-Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers genehmigt am 2. Okt. 1962 (SR 0.822.721.6).
+Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers
+genehmigt am 2. Okt. 1962 (SR 0.822.721.6).
 
 11
 
@@ -541,11 +555,12 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Zwangs- – oder Pflichtarbeit
 
-Geltungsbereich des Übereinkommens am 2. Juli 2002
+Geltungsbereich am 24. August 2005
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
 In-Kraft-Treten
 
@@ -554,8 +569,11 @@ Albanien
 Algerien
 Angola
 Antigua und Barbuda
+Äquatorialguinea
 Argentinien
+Armenien
 Aserbaidschan
+Äthiopien
 Australien
 Norfolk-Insel
 Bahamas
@@ -566,16 +584,17 @@ Belarus
 Belgien
 Belize
 Benin
+Bolivien
 Bosnien und Herzegowina
-Botswana
+Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
 Burundi*
 Chile
-China*
-Hongkong
-Macau
+China
+Hongkonga
+Macaub
 Costa Rica
 Côte d'Ivoire
 Dänemark
@@ -587,187 +606,155 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
-Eritrea
-Estland
-Fidschi
-Finnland
-Frankreich
 
-29. November
+29. November 1955
 25. Juni
-19. Oktober
-4. Juni
-2. Februar
-14. März
-19. Mai
-2. Januar
-2. Januar
-25. Mai
-11. Juni
-22. Juni
-8. Mai
-21. August
-20. Januar
-15. Dezember
-12. Dezember
-2. Juni
-5. Juni
-25. April
-22. September
-21. November
-11. März
-31. Mai
-
-1955
 1957
+19. Oktober
 1962 N
-1976 N
-1983 N
-1950
-1992 N
-1932
-1932
-1976 N
-1981
-1972 N
-1967 N
-1956
-1944
-1983 N
-1960 N
-1993 N
-1997
-1957
-1932
-1960 N
-1963 N
-1933
-
-29. November
-25. Juni
-19. Oktober
 4. Juni
+1976 N
 2. Februar
+1983 N
+13. August
+2001
 14. März
+1950
+17. Dezember 2004
 19. Mai
+1992 N
+2. September 2003
 2. Januar
+1932
 2. Januar
+1932
 25. Mai
+1976 N
 11. Juni
+1981
 22. Juni
+1972 N
 8. Mai
+1967 N
 21. August
-20. Januar
-15. Dezember
-12. Dezember
-2. Juni
-5. Juni
-25. April
-22. September
-21. November
-11. März
-31. Mai
-
 1956
-1958
-1962
-1976
-1983
-1951
-1992
-1933
-1933
-1976
-1982
-1972
-1967
+20. Januar
+1944
+15. Dezember 1983 N
+12. Dezember 1960 N
+31. Mai
+2005
+2. Juni
+1993 N
+5. Juni
+1997
+25. April
 1957
-1945
-1983
-1960
-1993
-1998
-1958
+22. September 1932
+21. November 1960 N
+11. März
+1963 N
+31. Mai
 1933
-1960
+
+29. November 1956
+25. Juni
+1958
+19. Oktober
+1962
+4. Juni
+1976
+2. Februar
+1983
+13. August
+2002
+14. März
+1951
+17. Dezember 2005
+19. Mai
+1992
+2. September 2004
+2. Januar
+1933
+2. Januar
+1933
+25. Mai
+1976
+11. Juni
+1982
+22. Juni
+1972
+8. Mai
+1967
+21. August
+1957
+20. Januar
+1945
+15. Dezember 1983
+12. Dezember 1960
+31. Mai
+2006
+2. Juni
+1993
+5. Juni
+1998
+25. April
+1958
+22. September 1933
+21. November 1960
+11. März
 1963
+31. Mai
 1934
 
 6. Juni
-13. Juli
-2. Juni
-21. November
-11. Februar
-11. Februar
-11. Februar
-13. Juni
-28. Februar
-5. Dezember
-3. August
-6. Juli
-15. Juni
-22. Februar
-7. Februar
-19. April
-13. Januar
-24. Juni
-
 1997
+13. Juli
 1999
+2. Juni
 1960
-1960 N
+21. November 1960 N
+11. Februar
 1932
+11. Februar
 1932
+11. Februar
 1932
+13. Juni
 1956
+28. Februar
 1983 N
-1956
+5. Dezember 1956
+3. August
 1978 N
+6. Juli
 1954
+15. Juni
 1995
-2000
-1996
-1974 N
-1936
-1937
 
 1. Juli
-20. Dezember
+1997
+20. Dezember 1999
 2. Juni
-21. November
-11. Februar
-11. Februar
-11. Februar
-13. Juni
-28. Februar
-5. Dezember
-3. August
-6. Juli
-15. Juni
-22. Februar
-7. Februar
-19. April
-13. Januar
-24. Juni
-
-1997
-1999
 1961
-1960
+21. November 1960
+11. Februar
 1933
+11. Februar
 1933
+11. Februar
 1933
+13. Juni
 1957
+28. Februar
 1983
-1957
+5. Dezember 1957
+3. August
 1978
+6. Juli
 1955
+15. Juni
 1996
-2001
-1997
-1974
-1937
-1938
 13
 
 0.822.713.9
@@ -777,12 +764,19 @@ Arbeitnehmerschutz
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+In-Kraft-Treten
+
+Eritrea
+Estland
+Fidschi
+Finnland
+Frankreich
 Französisch Guyana
 Französisch Polynesien
 Guadeloupe
-Komoren
 Martinique
 Neukaledonien
 Réunion
@@ -811,207 +805,184 @@ Jamaika
 Japan
 Jemen
 Jordanien
-Jugoslawien
 Kambodscha
 Kamerun
-Kapverden
+Kap Verde
 Kasachstan
 Katar
 Kenia
 Kirgisistan
 Kiribati
-Kolumbien
-Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
 
-24. Juni
-26. Juli
-24. Juni
-26. Juli
-24. Juni
-26. Juli
-24. Juni
-26. Juli
-14. Oktober
-4. September
-22. Juni
-20. Mai
-9. Juli
-13. Juni
-13. Juni
-21. Januar
-21. Februar
-8. Juni
-4. März
-21. Februar
-30. November
-12. Juni
-27. November
-10. Juni
-2. März
-17. Februar
-7. Juni
-18. Juni
-26. Dezember
-21. November
-29. Juli
-6. Juni
-24. November
-24. Februar
-7. Juni
-3. April
-18. Mai
-12. März
+22. Februar
+2000
+7. Februar
+1996
+19. April
+1974 N
 13. Januar
-31. März
-3. Februar
+1936
+24. Juni
+1937
+24. Juni
+1937
+26. Juli
+1954
+24. Juni
+1937
+24. Juni
+1937
+26. Juli
+1954
+24. Juni
+1937
+26. Juli
+1954
+14. Oktober
+1960 N
+4. September 2000
+22. Juni
+1993 N
+20. Mai
+1957 N
+9. Juli
+1979 N
+13. Juni
+1952
+13. Juni
+1989
+21. Januar
+1959 N
+21. Februar
+1977
+8. Juni
+1966 N
 4. März
-23. Oktober
-10. November
-20. September
+1958
+21. Februar
+1957
+30. November 1954
+12. Juni
+1950 N
+27. November 1962
+10. Juni
+1957
+2. März
+1931
+17. Februar
+1958
+7. Juni
+1955
+18. Juni
+1934
+26. Dezember 1962 N
+21. November 1932
+29. Juli
+1976
+6. Juni
+1966
+24. Februar
+1969 N
+7. Juni
+1960 N
+3. April
+1979 N
+18. Mai
+2001 N
+12. März
+1998
+13. Januar
+1964 N
+31. März
+1992 N
+3. Februar
+2000
+
+22. Februar
+2001
+7. Februar
+1997
+19. April
+1974
+13. Januar
+1937
+24. Juni
+1938
+24. Juni
+1938
+26. Juli
+1954
+24. Juni
+1938
+24. Juni
+1938
+26. Juli
+1954
+24. Juni
+1938
+26. Juli
+1954
+14. Oktober
+1960
+4. September 2001
+22. Juni
+1993
+20. Mai
+1957
+9. Juli
+1979
+13. Juni
+1953
+13. Juni
+1990
+21. Januar
+1959
+21. Februar
+1977
+8. Juni
+1966
+4. März
+1959
+21. Februar
+1958
+30. November 1955
+12. Juni
+1950
+27. November 1963
+10. Juni
+1958
+1. Mai
+1932
+17. Februar
+1959
+7. Juni
+1956
+18. Juni
+1935
+26. Dezember 1962
+21. November 1933
+29. Juli
+1977
+6. Juni
+1967
+24. Februar
+1969
+7. Juni
+1960
+3. April
+1979
+18. Mai
+2002
+12. März
+1999
+13. Januar
+1964
+31. März
+1992
+3. Februar
+2001
 
 14
-
-In-Kraft-Treten
-
-1937
-1954
-1937
-1954
-1937
-1954
-1937
-1954
-1960 N
-2000
-1993 N
-1957 N
-1979 N
-1952
-1989
-1959 N
-1977
-1966 N
-1958
-1957
-1954
-1950 N
-1962
-1957
-1931
-1958
-1955
-1934
-1962 N
-1932
-1976
-1966
-2000 N
-1969 N
-1960 N
-1979 N
-2001 N
-1998
-1964 N
-1992 N
-2000
-1969
-1978 N
-1960 N
-1960 N
-
-24. Juni
-26. Juli
-24. Juni
-26. Juli
-24. Juni
-26. Juli
-24. Juni
-26. Juli
-14. Oktober
-4. September
-22. Juni
-20. Mai
-9. Juli
-13. Juni
-13. Juni
-21. Januar
-21. Februar
-8. Juni
-4. März
-21. Februar
-30. November
-12. Juni
-27. November
-10. Juni
-1. Mai
-17. Februar
-7. Juni
-18. Juni
-26. Dezember
-21. November
-29. Juli
-6. Juni
-24. November
-24. Februar
-7. Juni
-3. April
-18. Mai
-12. März
-13. Januar
-31. März
-3. Februar
-4. März
-23. Oktober
-10. November
-20. September
-
-1938
-1954
-1938
-1954
-1938
-1954
-1938
-1954
-1960
-2001
-1993
-1957
-1979
-1953
-1990
-1959
-1977
-1966
-1959
-1958
-1955
-1950
-1963
-1958
-1932
-1959
-1956
-1935
-1962
-1933
-1977
-1967
-2000
-1969
-1960
-1979
-2002
-1999
-1964
-1992
-2001
-1970
-1978
-1960
-1960
 
 0.822.713.9
 
@@ -1020,10 +991,15 @@ Zwangs- – oder Pflichtarbeit
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
 In-Kraft-Treten
 
+Kolumbien
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
 Kroatien
 Kuba
 Kuwait
@@ -1044,455 +1020,394 @@ Mauretanien
 Mauritius
 Mazedonien
 Mexiko
-Moldova
+Moldau
+Mongolei
+Mosambik
 Myanmar
 Namibia
 Nauru
+Nepal
 Neuseeland
 Cook-Inseln
 Niue
 Tokelau
 Nicaragua
 Niederlande
-Aruba
+Arubac
 Niederländische Antillen
 Niger
 Nigeria
 Norwegen
 Oman
 Österreich
+
+4. März
+1969
+23. Oktober
+1978 N
+10. November 1960 N
+20. September 1960 N
+8. Oktober
+1991 N
+20. Juli
+1953
+23. September 1968
+23. Januar
+1964 N
+31. Oktober
+1966 N
+1. Juni
+1977
+1. Mai
+1931
+13. Juni
+1961
+26. September 1994
+24. Juli
+1964
+1. November 1960 N
+19. November 1999
+11. November 1957 N
+22. September 1960 N
+4. Januar
+1965 N
+20. Mai
+1957
+20. Juni
+1961 N
+2. Dezember 1969
+17. November 1991 N
+12. Mai
+1934
+23. März
+2000
+15. März
+2005
+16. Juni
+2003
+4. März
+1955
+15. November 2000
+5. September 1968 N
+3. Januar
+2002
+29. März
+1938
+4. Dezember 1946
+4. Dezember 1946
+7. Juni
+1956
+12. April
+1934
+31. März
+1933
+1. Januar
+1986
+31. März
+1933
+27. Februar
+1961 N
+17. Oktober
+1960 N
+1. Juli
+1932
+30. Oktober
+1998
+7. Juni
+1960
+
+4. März
+1970
+23. Oktober
+1978
+10. November 1960
+20. September 1960
+8. Oktober
+1991
+20. Juli
+1954
+23. September 1969
+23. Januar
+1964
+31. Oktober
+1966
+1. Juni
+1978
+1. Mai
+1932
+13. Juni
+1962
+26. September 1995
+24. Juli
+1965
+1. November 1960
+19. November 2000
+11. November 1957
+22. September 1960
+4. Januar
+1965
+20. Mai
+1958
+20. Juni
+1961
+2. Dezember 1970
+17. November 1991
+12. Mai
+1935
+23. März
+2001
+15. März
+2006
+16. Juni
+2004
+4. März
+1956
+15. November 2001
+5. September 1968
+3. Januar
+2003
+29. März
+1939
+4. Dezember 1946
+4. Dezember 1946
+7. Juni
+1956
+12. April
+1935
+31. März
+1934
+1. Januar
+1986
+31. März
+1934
+27. Februar
+1961
+17. Oktober
+1960
+1. Juli
+1933
+30. Oktober
+1999
+7. Juni
+1961
+15
+
+0.822.713.9
+
+Arbeitnehmerschutz
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
+
 Pakistan
 Panama
 Papua-Neuguinea
 Paraguay
 Peru
 Polen
+Portugal
 Ruanda*
 Rumänien
-
-8. Oktober
-20. Juli
-23. September
-23. Januar
-31. Oktober
-1. Juni
-1. Mai
-13. Juni
-26. September
-24. Juli
-1. November
-19. November
-11. November
-22. September
-4. Januar
-20. Mai
-20. Juni
-2. Dezember
-17. November
-12. Mai
-23. März
-4. März
-15. November
-5. September
-29. März
-4. Dezember
-4. Dezember
-7. Juni
-12. April
-31. März
-
-1991 N
-1953
-1968
-1964 N
-1966 N
-1977
-1931
-1961
-1994
-1964
-1960 N
-1999
-1957 N
-1960 N
-1965 N
-1957
-1961 N
-1969
-1991 N
-1934
-2000
-1955
-2000
-1968 N
-1938
-1946
-1946
-1956
-1934
-1933
-
-31. März
-27. Februar
-17. Oktober
-1. Juli
-30. Oktober
-7. Juni
-23. Dezember
-16. Mai
-1. Mai
-28. August
-1. Februar
-30. Juli
-20. Januar
-28. Mai
-
-1933
-1961 N
-1960 N
-1932
-1998
-1960
-1957
-1966
-1976 N
-1967
-1960
-1958
-1944
-1957
-
-8. Oktober
-20. Juli
-23. September
-23. Januar
-31. Oktober
-1. Juni
-1. Mai
-13. Juni
-26. September
-24. Juli
-1. November
-19. November
-11. November
-22. September
-4. Januar
-20. Mai
-20. Juni
-2. Dezember
-17. November
-12. Mai
-23. März
-4. März
-15. November
-5. September
-29. März
-4. Dezember
-4. Dezember
-7. Juni
-12. April
-31. März
-1. Januar
-31. März
-27. Februar
-17. Oktober
-1. Juli
-30. Oktober
-7. Juni
-23. Dezember
-16. Mai
-16. September
-28. August
-1. Februar
-30. Juli
-20. Januar
-28. Mai
-
-1991
-1954
-1969
-1964
-1966
-1978
-1932
-1962
-1995
-1965
-1960
-2000
-1957
-1960
-1965
-1958
-1961
-1970
-1991
-1935
-2001
-1956
-2001
-1968
-1939
-1946
-1946
-1956
-1935
-1934
-1986
-1934
-1961
-1960
-1933
-1999
-1961
-1958
-1967
-1975
-1968
-1961
-1959
-1945
-1958
-15
-
-0.822.713.9
-
-Vertragsstaaten
-
-Arbeitnehmerschutz
-
-Ratifikation
-Nachfolgeerklärung (N)
-
 Russland
-23. Juni
-Salomon-Inseln
-6. August
-Sambia
-2. Dezember
-San Marino
-1. Februar
-Saudi-Arabien
-15. Juni
-Schweden
-22. Dezember
-Schweiz
-23. Mai
-Senegal
-4. November
-Seychellen
-6. Februar
-Sierra Leone
-13. Juni
-Simbabwe
-27. August
-Singapur
-25. Oktober
-Slowakei
-1. Januar
-Slowenien
-29. Mai
-Somalia
-18. November
-Spanien
-29. August
-Sri Lanka
-5. April
 St. Kitts und Nevis
-12. Oktober
 St. Lucia
-14. Mai
-St. Vincent und die Grenadinen 21. Oktober
+St. Vincent und die Grenadinen
+Salomoninseln
+Sambia
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien und Montenegro
+Seychellen
+Sierra Leone
+Simbabwe
+Singapur
+Slowakei
+Slowenien
+Somalia
+Spanien
+Sri Lanka
 Südafrika
-5. März
 Sudan
-18. Juni
 Suriname
-15. Juni
 Swasiland
-26. April
 Syrien
-30. Oktober
 Tadschikistan
-26. November
 Tansania
-30. Januar
 Thailand
-26. Februar
 Togo
-7. Juni
 Trinidad und Tobago
-24. Mai
 Tschad
-10. November
 Tschechische Republik
-1. Januar
 Tunesien
-17. Dezember
-Türkei
-30. Oktober
-Turkmenistan
-15. Mai
-Uganda
-4. Juni
-Ukraine
-10. August
-Ungarn
-8. Juni
-Uruguay
-6. September
-Usbekistan
-13. Juli
-Venezuela
-20. November
-Vereinigte Arabische Emirate 27. Mai
-Vereinigtes Königreich
-3. Juni
-Anguilla
-3. Juni
-Bermudas
-3. Juni
-16
 
-In-Kraft-Treten
-
-1956
-1985 N
-1964 N
-1995
-1978
-1931
-1940
-1960 N
-1978 N
-1961 N
-1998
-1965 N
-1993 N
-1992 N
-1960 N
-1932
-1950
-2000
-1980 N
-1998 N
-1997
-1957
+23. Dezember 1957
+16. Mai
+1966
+1. Mai
 1976 N
-1978 N
-1961 N
-1993 N
-1962 N
-1969
-1960 N
-1963 N
-1960 N
-1993 N
-1962
-1998
-1997
-1963 N
-1956
-1956
-1995
-1992 N
-1944
-1982
-1931
-1931
-1931
-
-23. Juni
-6. August
-2. Dezember
+28. August
+1967
 1. Februar
-15. Juni
-22. Dezember
-23. Mai
-4. November
-6. Februar
-13. Juni
-27. August
-25. Oktober
-1. Januar
-29. Mai
-18. November
-29. August
-5. April
-12. Oktober
-14. Mai
-31. Mai
-5. März
-18. Juni
-25. November
-26. April
-30. Oktober
-26. November
-30. Januar
-26. Februar
-7. Juni
-24. Mai
-10. November
-1. Januar
-17. Dezember
-30. Oktober
-15. Mai
-9. Oktober
-10. August
-8. Juni
-6. September
-13. Juli
-20. November
-27. Mai
-3. Juni
-3. Juni
-3. Juni
-
-1957
-1985
-1964
-1996
-1979
-1932
-1941
 1960
-1978
-1961
-1999
-1965
-1993
-1992
-1960
-1933
-1951
-2001
-1980
-1995
-1998
+30. Juli
 1958
-1975
+26. Juni
+1956
+20. Januar
+1944
+28. Mai
+1957
+23. Juni
+1956
+12. Oktober
+2000
+14. Mai
+1980 N
+21. Oktober
+1998 N
+6. August
+1985 N
+2. Dezember 1964 N
+1. Februar
+1995
+4. Mai
+2005
+15. Juni
 1978
-1961
-1993
-1962
-1970
-1960
-1963
-1960
-1993
-1963
-1999
+22. Dezember 1931
+23. Mai
+1940
+4. November 1960 N
+24. November 2000 N
+6. Februar
+1978 N
+13. Juni
+1961 N
+27. August
 1998
-1962
+25. Oktober
+1965 N
+1. Januar
+1993 N
+29. Mai
+1992 N
+18. November 1960 N
+29. August
+1932
+5. April
+1950
+5. März
+1997
+18. Juni
 1957
+15. Juni
+1976 N
+26. April
+1978 N
+30. Oktober
+1961 N
+26. November 1993 N
+30. Januar
+1962 N
+26. Februar
+1969
+7. Juni
+1960 N
+24. Mai
+1963 N
+10. November 1960 N
+1. Januar
+1993 N
+17. Dezember 1962
+
+23. Dezember 1958
+16. Mai
+1967
+16. September 1975
+28. August
+1968
+1. Februar
+1961
+30. Juli
+1959
+26. Juni
 1957
-1996
-1992
+20. Januar
 1945
-1983
-1932
-1932
-1932
+28. Mai
+1958
+23. Juni
+1957
+12. Oktober
+2001
+14. Mai
+1980
+31. Mai
+1995
+6. August
+1985
+2. Dezember 1964
+1. Februar
+1996
+4. Mai
+2006
+15. Juni
+1979
+22. Dezember 1932
+23. Mai
+1941
+4. November 1960
+24. November 2000
+6. Februar
+1978
+13. Juni
+1961
+27. August
+1999
+25. Oktober
+1965
+1. Januar
+1993
+29. Mai
+1992
+18. November 1960
+29. August
+1933
+5. April
+1951
+5. März
+1998
+18. Juni
+1958
+25. November 1975
+26. April
+1978
+30. Oktober
+1961
+26. November 1993
+30. Januar
+1962
+26. Februar
+1970
+7. Juni
+1960
+24. Mai
+1963
+10. November 1960
+1. Januar
+1993
+17. Dezember 1963
+
+16
 
 0.822.713.9
 
@@ -1501,142 +1416,140 @@ Zwangs- – oder Pflichtarbeit
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+In-Kraft-Treten
+
+Türkei
+Turkmenistan
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigtes Königreich
+Anguilla
+Bermudas
 Britische Jungferninseln
-Brunei
 Falklandinseln
 Gibraltar
-Gilbert- und Ellice-Inseln
 Guernsey
 Insel Man
 Jersey
 Montserrat
 St. Helena
-Vietnam
 Zentralafrikanische Republik
 Zypern
 
+30. Oktober
+1998
+15. Mai
+1997
+4. Juni
+1963 N
+10. August
+1956
+8. Juni
+1956
+6. September 1995
+13. Juli
+1992 N
+20. November 1944
+27. Mai
+1982
 3. Juni
+1931
 3. Juni
+1931
 3. Juni
+1931
 3. Juni
+1931
 3. Juni
+1931
 3. Juni
+1931
 3. Juni
+1931
 3. Juni
+1931
 3. Juni
+1931
 3. Juni
-6. Juni
+1931
+3. Juni
+1931
 27. Oktober
-23. September
+1960 N
+23. September 1960 N
+
+30. Oktober
+1999
+15. Mai
+1998
+9. Oktober
+1962
+10. August
+1957
+8. Juni
+1957
+6. September 1996
+13. Juli
+1992
+20. November 1945
+27. Mai
+1983
+3. Juni
+1932
+3. Juni
+1932
+3. Juni
+1932
+3. Juni
+1932
+3. Juni
+1932
+3. Juni
+1932
+3. Juni
+1932
+3. Juni
+1932
+3. Juni
+1932
+3. Juni
+1932
+3. Juni
+1932
+27. Oktober
+1960
+23. September 1960
 
 *
 
-In-Kraft-Treten
+a
 
-1931
-1931
-1931
-1931
-1931
-1931
-1931
-1931
-1931
-1931
-1953
-1960 N
-1960 N
+b
+c
 
-3. Juni
-3. Juni
-3. Juni
-3. Juni
-3. Juni
-3. Juni
-3. Juni
-3. Juni
-3. Juni
-3. Juni
-6. Juni
-27. Oktober
-23. September
-
-1932
-1932
-1932
-1932
-1932
-1932
-1932
-1932
-1932
-1932
-1954
-1960
-1960
-
-Vorbehalte und Erklärungen siehe hiernach.
-
-Vorbehalte und Erklärungen
-Burundi
-Auf Burundi findet das Übereinkommen mit nachstehenden Änderungen Anwendung:
-I. Artikel 2 Absätze a und c werden durch folgenden Wortlaut ersetzt:
-a)
-
-jede Arbeit oder Dienstleistung auf Grund der Gesetze über die Militärdienstpflicht, soweit diese Arbeit rein militärischen Zwecken dient oder soweit es sich um öffentliche Arbeiten auf Grund eines Beschlusses der zuständigen Behörden handelt;
-
-c)
-
-jede Arbeit oder Dienstleistung, die von einer Person als Folge eines gerichtlichen Beschlusses, welcher Art er auch sein mag, oder die von einer auf
-Grund eines Beschlusses der nach Massgabe der Gesetze handelnden Verwaltungsbehörde eingekerkerten Person, verlangt wird, jedoch unter der Bedingung, dass diese Arbeit oder Dienstleistung unter Überwachung und Aufsicht einer öffentlichen Behörde ausgeführt wird.
-
-II. Dem Artikel 19 werden folgende Bestimmungen hinzugefügt:
-In Abweichung von den Bestimmungen von Absatz 1 können die zuständigen Behörden Zwangsanpflanzungen als Mittel der landwirtschaftlichen Ausbildung zustimmen, wenn sich eine solche Massnahme infolge der Trägheit oder des Leichtsinns der Bevölkerung rechtfertigen lässt, vorausgesetzt jedoch, dass:
-a)
-
-der in dieser Weise auferlegte Zwang nur vorübergehend ist und beendet
-wird, sobald die betroffenen Gemeinschaften sich an diese Anbaumethode
-gewöhnt haben;
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Internationalen Arbeitsorganisation: http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Vom 3. Juni 1931 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das
+Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Auf Grund einer Erklärung der Volksrepublik China vom 13. Juli 1999 ist das Übereink.
+seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
+Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
+die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änd. betrifft nur
+die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
+Niederlande.
 
 17
-
-0.822.713.9
-
-Arbeitnehmerschutz
-
-b)
-
-der Zwang nur auf die Bebauung von Ländereien Anwendung findet, an denen die beteiligten Gemeinschaften oder Personen Nutzungsrechte haben;
-
-c)
-
-der Ertrag des Zwangsanbaus und alle Gewinne aus dem Verkauf der Erzeugnisse im Eigentum der beteiligten Personen oder Gemeinschaften bleiben;
-
-d)
-
-alle erforderlichen Massnahmen getroffen werden, um den Verkauf dieser
-Erzeugnisse unter den günstigsten Bedingungen zu sichern;
-
-e)
-
-alle erforderlichen Massnahmen getroffen werden, um die beteiligten Gemeinschaften und Personen vor Betrug seitens der Käufer der Erzeugnisse
-zu schützen, insbesondere durch Festsetzung von Mindestkaufpreisen und
-durch Regelungen betreffend das Wägen und die Bezahlung der Erzeugnisse.
-
-In Abweichung von den gleichen Bestimmungen können die zuständigen Behörden
-die Zwangsanpflanzung von Bäumen zum Zwecke der Wiederaufforstung genehmigen.
-China
-Vom 3. Juni 1931 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
-dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist
-das Übereinkommen seit dem 1. Juli 1997 in der SAR Hongkong.
-Auf Grund einer Erklärung der Volksrepublik China vom 13. Juli 1999 ist das
-Übereinkommen seit dem 20. Dezember 1999 auf die Besondere Verwaltungsregion
-(SAR) Macau anwendbar.
-Ruanda
-Gleicher Vorbehalt wie Burundi.
 
 18
