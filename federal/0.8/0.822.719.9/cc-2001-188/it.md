@@ -4,14 +4,15 @@ sr: "0.822.719.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/188"
 title: "Convenzione n. 98 del 1° luglio 1949 concernente l'applicazione dei principi del diritto sindacale e di negoziazione collettiva"
 lang: "it"
-version: "2000-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20000817/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20000817-it-pdf-a.pdf"
+version: "2005-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20050826/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20050826-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
 0.822.719.9
+
 Convenzione (n. 98)
 concernente l’applicazione dei principi del diritto sindacale
 e di negoziazione collettiva
@@ -20,14 +21,16 @@ Approvata dall’Assemblea federale il 18 marzo 1999 2
 Strumenti di ratifica depositati dalla Svizzera il 17 agosto 1999
 Entrata in vigore per la Svizzera il 17 agosto 2000
 
-(Stato 15 maggio 2001)
+(Stato 15 novembre 2005)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale
 del lavoro, e riunitasi l’8 giugno 1949, nella sua trentaduesima sessione;
-Dopo aver deciso di adottare diverse proposte concernenti l’applicazione dei principi del diritto sindacale e di negoziazione collettiva, questione che costituisce il
-quarto punto all’ordine del giorno della sessione;
-Dopo avere deciso che tali proposte prenderebbero la forma di una convenzione internazionale,
+Dopo aver deciso di adottare diverse proposte concernenti l’applicazione dei principi
+del diritto sindacale e di negoziazione collettiva, questione che costituisce il quarto
+punto all’ordine del giorno della sessione;
+Dopo avere deciso che tali proposte prenderebbero la forma di una convenzione
+internazionale,
 adotta nel presente giorno di luglio millenovecentoquarantanove, la Convenzione
 seguente, denominata Convenzione sul diritto sindacale e sul diritto di negoziazione
 collettiva, 1949:
@@ -45,12 +48,11 @@ b)
 
 licenziare un lavoratore o arrecargli pregiudizio in qualsiasi altro modo, a
 causa della sua affiliazione sindacale o della sua partecipazione ad attività
-sindacali fuori dalle ore di lavoro o, con il consenso del datore di lavoro, durante le ore di lavoro.
+sindacali fuori dalle ore di lavoro o, con il consenso del datore di lavoro,
+durante le ore di lavoro.
 
 Art. 2
 1. Le associazioni di lavoratori e di datori di lavoro devono beneficiare di una protezione adeguata contro qualsiasi atto di ingerenza delle une nei confronti delle altre,
-sia direttamente, sia mediante loro agenti o membri, nella loro formazione, nel loro
-funzionamento e nella loro amministrazione.
 RU 2001 1360; FF 1999 447
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -64,6 +66,8 @@ RU 2001 1359
 
 Tutela dei lavoratori
 
+sia direttamente, sia mediante loro agenti o membri, nella loro formazione, nel loro
+funzionamento e nella loro amministrazione.
 2. Sono segnatamente parificati agli atti d’ingerenza ai sensi del presente articolo le
 misure intese a provocare l’istituzione di associazioni di lavoratori dominate da un
 datore di lavoro o da un’associazione di datori di lavoro, o a sostenere associazioni
@@ -102,7 +106,8 @@ Principi del diritto sindacale e di negoziazione collettiva - Conv. n. 98
 0.822.719.9
 
 Art. 8
-1. La presente Convenzione vincola unicamente i Membri dell’Organizzazione internazionale del lavoro la cui ratifica è stata registrata dal Direttore generale.
+1. La presente Convenzione vincola unicamente i Membri dell’Organizzazione
+internazionale del lavoro la cui ratifica è stata registrata dal Direttore generale.
 2. Essa entra in vigore dodici mesi dopo la registrazione delle ratifiche di due Membri da parte del Direttore generale.
 3. Di conseguenza, essa entra in vigore per ciascun Membro dodici mesi dopo la
 data in cui è stata registrata la sua ratifica.
@@ -128,9 +133,13 @@ i territori per i quali esso fa salva la propria decisione in attesa di un esame
 più approfondito della situazione concernente siffatti territori.
 
 2. Gli impegni di cui al paragrafo 1 capoversi a) e b) del presente articolo sono considerati parti integranti della ratifica ed esplicano effetti identici.
-3. Ciascun Membro può rinunciare mediante una nuova dichiarazione a tutte le riserve contenute nella sua dichiarazione precedente o a parte di esse, in virtù del paragrafo 1 capoversi b), c) e d) del presente articolo.
+3. Ciascun Membro può rinunciare mediante una nuova dichiarazione a tutte le
+riserve contenute nella sua dichiarazione precedente o a parte di esse, in virtù del
+paragrafo 1 capoversi b), c) e d) del presente articolo.
 4. Ciascun Membro può, durante i periodi in cui la presente Convenzione può essere
-denunciata conformemente alle disposizioni dell’articolo 11, comunicare al Direttore generale una nuova dichiarazione modificante in altro modo i termini di qualsiasi dichiarazione precedente ed esponendo la situazione in determinati territori.
+denunciata conformemente alle disposizioni dell’articolo 11, comunicare al Direttore
+generale una nuova dichiarazione modificante in altro modo i termini di qualsiasi
+dichiarazione precedente ed esponendo la situazione in determinati territori.
 Art. 10
 1. Le dichiarazioni comunicate al Direttore generale dell’Ufficio internazionale del
 lavoro conformemente all’articolo 35 paragrafi 4 e 5 della Costituzione dell’Organizzazione internazionale del lavoro5 devono indicare se le disposizioni della Convenzione sono applicate nel territorio con o senza modifiche; qualora indicasse che
@@ -157,10 +166,13 @@ situazione in merito all’applicazione di tale Convenzione.
 Art. 11
 1. Ciascun Membro che ha ratificato la presente Convenzione può denunciarla scaduto un periodo di dieci anni a decorrere dalla data della sua prima entrata in vigore,
 mediante un atto comunicato al Direttore generale dell’Ufficio internazionale del
-lavoro e da questi registrato. La denuncia prende effetto soltanto un anno dopo la
-sua registrazione.
-2. Ciascun Membro che ha ratificato la presente Convenzione il quale, entro il termine di un anno dopo la scadenza del periodo di dieci anni di cui al paragrafo precedente, non fa uso della facoltà di denuncia prevista dal presente articolo, è vincolato per un nuovo periodo di dieci anni e può in seguito denunciare la presente Convenzione scaduto ciascun periodo di dieci anni nelle condizioni di cui al presente
-articolo.
+lavoro e da questi registrato. La denuncia prende effetto soltanto un anno dopo la sua
+registrazione.
+2. Ciascun Membro che ha ratificato la presente Convenzione il quale, entro il
+termine di un anno dopo la scadenza del periodo di dieci anni di cui al paragrafo
+precedente, non fa uso della facoltà di denuncia prevista dal presente articolo, è
+vincolato per un nuovo periodo di dieci anni e può in seguito denunciare la presente
+Convenzione scaduto ciascun periodo di dieci anni nelle condizioni di cui al presente articolo.
 Art. 12
 1. Il Direttore generale dell’Ufficio internazionale del lavoro notifica a tutti i Membri dell’Organizzazione internazionale del lavoro le registrazioni di tutte le ratifiche,
 dichiarazioni e denuncie che gli sono comunicate dai Membri dell’Organizzazione.
@@ -169,25 +181,30 @@ l’attenzione dei Membri dell’Organizzazione sulla data d’entrata in vigore
 Art. 13
 Il Direttore generale dell’Ufficio internazionale del lavoro comunica al Segretario
 generale delle Nazioni Unite, ai fini di registrazione, conformemente all’articolo 102
-dello Statuto delle Nazioni Unite, informazioni complete concernenti qualsiasi ratifica, dichiarazione e atto di denuncia che egli ha registrato conformemente agli articoli precedenti.
+dello Statuto delle Nazioni Unite6, informazioni complete concernenti qualsiasi ratifica, dichiarazione e atto di denuncia che egli ha registrato conformemente agli articoli precedenti.
 Art. 14
 Scaduto ciascun periodo di dieci anni a decorrere dall’entrata in vigore della presente Convenzione, il Consiglio d’amministrazione dell’Ufficio internazionale del
-lavoro deve presentare alla Conferenza generale un rapporto sull’applicazione della
+6
 
 4
+
+RS 0.120
 
 Principi del diritto sindacale e di negoziazione collettiva - Conv. n. 98
 
 0.822.719.9
 
+lavoro deve presentare alla Conferenza generale un rapporto sull’applicazione della
 presente Convenzione e decide se è il caso di iscrivere all’ordine del giorno della
 Conferenza la questione della sua revisione totale o parziale.
 Art. 15
 1. Qualora la Conferenza adottasse una nuova convenzione modificante in tutto o in
-parte la presente Convenzione, e salvo che la nuova Convenzione non disponga altrimenti:
+parte la presente Convenzione, e salvo che la nuova Convenzione non disponga
+altrimenti:
 a)
 
-la ratifica della nuova convenzione da parte di un Membro comporta, di diritto, nonostante l’articolo 11, la denuncia immediata della presente Convenzione, a condizione che la nuova convenzione sia entrata in vigore;
+la ratifica della nuova convenzione da parte di un Membro comporta, di
+diritto, nonostante l’articolo 11, la denuncia immediata della presente Convenzione, a condizione che la nuova convenzione sia entrata in vigore;
 
 b)
 
@@ -198,7 +215,6 @@ contenuto per i Membri che l’hanno ratificata e che non ratificano la nuova Co
 Art. 16
 Le versioni francese e inglese del testo della presente Convenzione fanno parimenti
 fede.
-
 (Seguono le firme)
 
 5
@@ -207,31 +223,32 @@ fede.
 
 Tutela dei lavoratori
 
-Campo d’applicazione della Convenzione il 1° marzo 2001
+Campo d'applicazione il 26 agosto 2005
 Stati partecipanti
 
-Ratificazione
-Dichiarazione
-di successione (S)
+Ratifica
+Dichiarazione di
+successione (S)
 
 Albania
 Algeria
 Angola
 Antigua e Barbuda
 Argentina
+Armenia
 Australia
-Isola di Norfolk1
+Isola di Norfolka
 Austria
 Azerbaigian
-Bahama
+Bahamas
 Bangladesh
 Barbados
+Belarus
 Belgio
 Belize
 Benin
-Bielorussia
 Bolivia
-Bosnia ed Erzegovina
+Bosnia e Erzegovina
 Botswana
 Brasile
 Bulgaria
@@ -240,28 +257,26 @@ Burundi
 Cambogia
 Camerun
 Capo Verde
-Ceca, Repubblica
-Centrafricana, Repubblica
 Ciad
 Cile
 Cina
-Hong Kong1
-Macao1
+Hong Konga
+Macaoa
 Cipro
 Colombia
 Comore
-Congo, Repubblica del
-Congo (Repubblica democratica)
-Costa d’Avorio
+Congo (Brazzaville)
+Congo (Kinshasa)
 Costa Rica
+Côte d'Ivoire
 Croazia
-Cuba
 
 3 giugno
 19 ottobre
 4 giugno
 2 febbraio
 24 settembre
+12 novembre
 28 febbraio
 15 giugno
 10 novembre
@@ -269,10 +284,10 @@ Cuba
 25 maggio
 22 giugno
 8 maggio
+6 novembre
 10 dicembre
 15 dicembre
 16 maggio
-6 novembre
 15 novembre
 2 giugno
 22 dicembre
@@ -283,8 +298,6 @@ Cuba
 23 agosto
 3 settembre
 3 aprile
-1° gennaio
-9 giugno
 8 giugno
 1° febbraio
 
@@ -293,6 +306,7 @@ Cuba
 1976
 1983
 1956
+2003
 1973
 1973
 1951
@@ -300,10 +314,10 @@ Cuba
 1976
 1972
 1967
+1956
 1953
 1983
 1968
-1956
 1973
 1993
 1997
@@ -314,8 +328,6 @@ Cuba
 1999
 1962
 1979
-1993 S
-1964
 1961
 1999
 
@@ -324,17 +336,18 @@ Cuba
 4 giugno
 2 febbraio
 24 settembre
+12 novembre
 28 febbraio
-28 febbraio
+15 giugno
 10 novembre
 19 maggio
 25 maggio
 22 giugno
 8 maggio
+6 novembre
 10 dicembre
 15 dicembre
 16 maggio
-6 novembre
 15 novembre
 2 giugno
 22 dicembre
@@ -345,8 +358,6 @@ Cuba
 23 agosto
 3 settembre
 3 aprile
-1° gennaio
-9 giugno
 8 giugno
 1° febbraio
 
@@ -355,17 +366,18 @@ Cuba
 1977
 1984
 1957
+2004
 1974
-1974
+1973
 1952
 1993
 1977
 1973
 1968
+1957
 1954
 1984
 1969
-1957
 1974
 1994
 1998
@@ -376,8 +388,6 @@ Cuba
 2000
 1963
 1980
-1993
-1965
 1962
 2000
 
@@ -388,10 +398,9 @@ Cuba
 23 ottobre
 26 novembre
 16 giugno
-5 maggio
 2 giugno
+5 maggio
 8 ottobre
-29 aprile
 
 1997
 1999
@@ -400,10 +409,9 @@ Cuba
 1978
 1999
 1969
-1961
 1960
+1961
 1991 S
-1952
 
 1° luglio
 20 dicembre
@@ -412,10 +420,9 @@ Cuba
 23 ottobre
 26 novembre
 16 giugno
-5 maggio
 2 giugno
+5 maggio
 8 ottobre
-29 aprile
 
 1997
 1999
@@ -424,10 +431,9 @@ Cuba
 1979
 2000
 1970
-1962
 1961
+1962
 1991
-1953
 
 6
 
@@ -439,16 +445,16 @@ Principi del diritto sindacale e di negoziazione collettiva - Conv. n. 98
 
 Stati partecipanti
 
-Ratificazione
-Dichiarazione
-di successione (S)
+Ratifica
+Dichiarazione di
+successione (S)
 
 Entrata in vigore
 
+Cuba
 Danimarca
-Färöer1
+Isole Faeröera
 Dominica
-Dominicana, Repubblica
 Ecuador
 Egitto
 Eritrea
@@ -458,43 +464,40 @@ Figi
 Filippine
 Finlandia
 Francia
-Guadalupa1
-Guayana francese1
-Martinica1
-Nuova Caledonia1
-Polinesia francese1
-Riunione1
-St. Pierre e Miquelon1
-Territori Australi e
-Antartici Francesi1
+Guadalupaa
+Guayana francesea
+Martinicaa
+Nuova Caledoniaa
+Polinesia francesea
+Riunionea
+St. Pierre e Miquelona
+Territori Australi e Antartici
+Francesia
 Gabon
+Gambia
 Georgia
 Germania
 Ghana
-Gibuti
 Giamaica
 Giappone
+Gibuti
 Giordania
-Gran Bretagna
-Anguilla1
-Bermuda1
-Gibilterra1
-Guernesey1
-Isola di Man1
-Isole Falkland1
-Isole vergini britanniche1
-Jersey1
-Montserrat1
-Sant’Elena1
 Grecia
 Grenada
 Guatemala
 Guinea
+Guinea equatoriale
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+Indonesia
+Iraq
 
+29 aprile
 15 agosto
 28 settembre
 28 febbraio
-22 settembre
 28 maggio
 3 luglio
 22 febbraio
@@ -512,10 +515,10 @@ Guinea
 27 aprile
 27 novembre
 
+1952
 1955
 1960
 1983
-1953
 1959
 1954
 2000
@@ -533,10 +536,10 @@ Guinea
 1955
 1974
 
+29 aprile
 15 agosto
 28 settembre
 28 febbraio
-22 settembre
 28 maggio
 3 luglio
 22 febbraio
@@ -554,13 +557,13 @@ Guinea
 27 aprile
 27 novembre
 
+1953
 1956
 1960
 1984
-1954
 1960
 1955
-2001
+2000
 1995
 1964
 1975
@@ -577,103 +580,92 @@ Guinea
 
 13 marzo
 29 maggio
+4 settembre
 22 giugno
 8 giugno
 2 luglio
-3 agosto
 26 dicembre
 20 ottobre
+3 agosto
 12 dicembre
-30 luglio
-4 febbraio
-15 gennaio
-19 giugno
-30 giugno
-30 giugno
-18 febbraio
-12 giugno
-30 giugno
-26 novembre
-17 giugno
 30 marzo
 9 luglio
 13 febbraio
 26 marzo
+13 agosto
+21 febbraio
+8 giugno
+12 aprile
+27 giugno
+15 luglio
+27 novembre
 
 1990
 1961
+2000
 1993
 1956
 1959
-1978
 1962
 1953
+1978
 1968
-1950
-1963
-1963
-1958
-1950
-1950
-1963
-1964
-1950
-1962
-1966
 1962
 1979
 1952
 1959
+2001
+1977
+1966
+1957
+1956
+1957
+1962
 
 13 marzo
 29 maggio
+4 settembre
 22 giugno
 8 giugno
 2 luglio
-3 agosto
 26 dicembre
 20 ottobre
+3 agosto
 12 dicembre
-18 luglio
-4 febbraio
-15 gennaio
-19 giugno
-18 luglio
-18 luglio
-18 febbraio
-12 giugno
-18 luglio
-26 novembre
-17 giugno
 30 marzo
 9 luglio
 13 febbraio
 26 marzo
+13 agosto
+21 febbraio
+8 giugno
+12 aprile
+27 giugno
+15 luglio
+27 novembre
 
 1990
 1962
+2001
 1994
 1957
 1960
-1979
 1963
 1954
+1979
 1969
-1951
-1963
-1963
-1958
-1951
-1951
-1963
-1964
-1951
-1962
-1966
 1963
 1980
 1953
 1960
+2002
+1978
+1967
+1958
+1957
+1958
+1963
+
 7
 
 0.822.719.9
@@ -682,23 +674,18 @@ Tutela dei lavoratori
 
 Stati partecipanti
 
-Ratificazione
-Dichiarazione
-di successione (S)
+Ratifica
+Dichiarazione di
+successione (S)
 
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
-Indonesia
-Iraq
 Irlanda
 Islanda
 Israele
 Italia
-Iugoslavia
+Kazakistan
 Kenya
 Kirghizistan
+Kiribati
 Lesotho
 Lettonia
 Libano
@@ -713,8 +700,9 @@ Malaysia
 Mali
 Malta
 Marocco
+Mauritania
 Maurizio
-Moldavia
+Moldova
 Mongolia
 Mozambico
 Namibia
@@ -723,28 +711,24 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
+Nuova Zelanda
 Paesi Bassi
 Pakistan
 Panama
-Papua-Nuova Guinea
+Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
 Portogallo
 
-21 febbraio
-8 giugno
-12 aprile
-27 giugno
-15 luglio
-27 novembre
 4 giugno
 15 luglio
 28 gennaio
 13 maggio
-23 luglio
+18 maggio
 13 gennaio
 31 marzo
+3 febbraio
 31 ottobre
 27 gennaio
 1° giugno
@@ -759,6 +743,7 @@ Portogallo
 2 marzo
 4 gennaio
 20 maggio
+3 dicembre
 2 dicembre
 12 agosto
 3 giugno
@@ -769,6 +754,7 @@ Portogallo
 23 marzo
 17 ottobre
 17 febbraio
+9 giugno
 22 dicembre
 26 maggio
 16 maggio
@@ -782,19 +768,14 @@ Portogallo
 
 Entrata in vigore
 
-1977
-1966
-1957
-1956
-1957
-1962
 1955
 1952
 1957
 1958
-1958
+2001
 1964
 1992
+2000
 1966
 1992
 1977
@@ -809,6 +790,7 @@ Entrata in vigore
 1964
 1965
 1957
+2001
 1969
 1996
 1969
@@ -819,6 +801,7 @@ Entrata in vigore
 1962
 1960
 1955
+2003
 1993
 1952
 1966
@@ -828,19 +811,14 @@ Entrata in vigore
 1957
 1964
 
-21 febbraio
-8 giugno
-12 aprile
-27 giugno
-15 luglio
-27 novembre
 4 giugno
 15 luglio
 28 gennaio
 13 maggio
-23 luglio
+18 gennaio
 13 gennaio
 31 marzo
+3 febbraio
 31 ottobre
 27 gennaio
 1° giugno
@@ -855,6 +833,7 @@ Entrata in vigore
 2 marzo
 4 gennaio
 20 maggio
+3 dicembre
 2 dicembre
 12 agosto
 3 giugno
@@ -865,6 +844,7 @@ Entrata in vigore
 23 marzo
 17 ottobre
 17 febbraio
+9 giugno
 22 dicembre
 26 maggio
 16 maggio
@@ -874,19 +854,14 @@ Entrata in vigore
 25 febbraio
 1° luglio
 
-1078
-1967
-1958
-1957
-1958
-1963
 1956
 1953
 1958
 1959
-1959
+2002
 1965
 1993
+2001
 1967
 1993
 1978
@@ -901,6 +876,7 @@ Entrata in vigore
 1965
 1966
 1958
+2002
 1970
 1997
 1970
@@ -911,6 +887,7 @@ Entrata in vigore
 1963
 1961
 1956
+2004
 1994
 1953
 1967
@@ -924,19 +901,35 @@ Principi del diritto sindacale e di negoziazione collettiva - Conv. n. 98
 
 Stati partecipanti
 
-Ratificazione
-Dichiarazione
-di successione (S)
+Ratifica
+Dichiarazione di
+successione (S)
 
+Regno Unito
+Anguillaa
+Bermudaa
+Gibilterraa
+Guerneseya
+Isola di Mana
+Isole Falklanda
+Isole Vergini britannichea
+Jerseya
+Montserrata
+Sant'Elenaa
+Rep. Centrafricana
+Repubblica Ceca
+Repubblica Dominicana
 Romania
 Ruanda
 Russia
-San Vincenzo e Grenadine
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
 San Marino
-Santa Lucia
-São Tomé e Principe
+São Tomé e Príncipe
 Seicelle
 Senegal
+Serbia e Montenegro
 Sierra Leone
 Singapore
 Siria
@@ -954,6 +947,195 @@ Tagikistan
 Tanzania
 Togo
 Trinidad e Tobago
+
+30 giugno
+4 febbraio
+15 gennaio
+19 giugno
+30 giugno
+30 giugno
+18 febbraio
+12 giugno
+30 giugno
+26 novembre
+17 giugno
+9 giugno
+1° gennaio
+22 settembre
+26 novembre
+8 novembre
+10 agosto
+4 settembre
+14 maggio
+21 ottobre
+19 dicembre
+17 giugno
+4 ottobre
+28 luglio
+24 novembre
+13 giugno
+25 ottobre
+7 giugno
+1° gennaio
+29 maggio
+20 aprile
+13 dicembre
+19 febbraio
+18 giugno
+5 giugno
+18 luglio
+17 agosto
+26 aprile
+26 novembre
+30 gennaio
+8 novembre
+24 maggio
+
+0.822.719.9
+
+Entrata in vigore
+
+1950
+1963
+1963
+1958
+1950
+1950
+1963
+1964
+1950
+1962
+1966
+1964
+1993 S
+1953
+1958
+1988
+1956
+2000
+1980
+1998 S
+1986
+1992
+1999
+1961
+2000 S
+1961
+1965
+1957
+1993 S
+1992 S
+1977
+1972
+1996
+1957
+1996
+1950
+1999
+1978
+1993
+1962
+1983
+1963
+
+18 luglio
+4 febbraio
+15 gennaio
+19 giugno
+30 giugno
+30 giugno
+18 febbraio
+12 giugno
+30 giugno
+26 novembre
+17 giugno
+9 giugno
+1° gennaio
+22 settembre
+26 novembre
+8 novembre
+10 agosto
+4 settembre
+14 maggio
+31 maggio
+19 dicembre
+17 giugno
+4 ottobre
+28 luglio
+23 luglio
+13 giugno
+25 ottobre
+7 giugno
+1° gennaio
+29 maggio
+20 aprile
+13 dicembre
+19 febbraio
+18 giugno
+5 giugno
+18 luglio
+17 agosto
+26 aprile
+26 novembre
+30 gennaio
+8 novembre
+24 maggio
+
+1951
+1963
+1963
+1958
+1950
+1950
+1963
+1964
+1950
+1962
+1966
+1965
+1993
+1954
+1959
+1989
+1957
+2001
+1981
+1995
+1987
+1993
+2000
+1962
+1959
+1962
+1966
+1958
+1993
+1992
+1978
+1973
+1997
+1958
+1997
+1951
+2000
+1979
+1994
+1963
+1984
+1964
+
+9
+
+0.822.719.9
+
+Tutela dei lavoratori
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
 Tunisia
 Turchia
 Turkmenistan
@@ -967,32 +1149,6 @@ Yemen
 Zambia
 Zimbabwe
 
-26 novembre
-8 novembre
-10 agosto
-21 ottobre
-19 dicembre
-14 maggio
-17 giugno
-4 ottobre
-28 luglio
-13 giugno
-25 ottobre
-7 giugno
-1° gennaio
-29 maggio
-20 aprile
-13 dicembre
-19 febbraio
-18 giugno
-5 giugno
-18 luglio
-17 agosto
-26 aprile
-26 novembre
-30 gennaio
-8 novembre
-24 maggio
 15 maggio
 23 gennaio
 15 maggio
@@ -1006,38 +1162,14 @@ Zimbabwe
 2 settembre
 27 agosto
 
-1
+a
 
-0.822.719.9
+10
+
+Applicazione senza modifiche.
 
 Entrata in vigore
 
-1958
-1988
-1956
-1998 S
-1986
-1980
-1992
-1999
-1961
-1961
-1965
-1957
-1993 S
-1992
-1977
-1972
-1996
-1957
-1996
-1950
-1999
-1978
-1993
-1962
-1983
-1963
 1957
 1952
 1997
@@ -1051,32 +1183,6 @@ Entrata in vigore
 1996
 1998
 
-26 novembre
-8 novembre
-10 agosto
-31 maggio
-19 dicembre
-14 maggio
-17 giugno
-4 ottobre
-28 luglio
-13 giugno
-25 ottobre
-7 giugno
-1° gennaio
-29 maggio
-20 aprile
-13 dicembre
-19 febbraio
-18 giugno
-5 giugno
-18 luglio
-17 agosto
-26 aprile
-26 novembre
-30 gennaio
-8 novembre
-24 maggio
 15 maggio
 23 gennaio
 15 maggio
@@ -1090,32 +1196,6 @@ Entrata in vigore
 2 settembre
 27 agosto
 
-1959
-1989
-1957
-1995
-1987
-1981
-1993
-2000
-1962
-1962
-1966
-1958
-1993
-1993
-1978
-1973
-1997
-1958
-1997
-1951
-2000
-1979
-1994
-1963
-1984
-1964
 1958
 1953
 1998
@@ -1128,13 +1208,3 @@ Entrata in vigore
 1970
 1997
 1999
-
-Applicazione senza modifiche.
-
-9
-
-0.822.719.9
-
-10
-
-Tutela dei lavoratori
