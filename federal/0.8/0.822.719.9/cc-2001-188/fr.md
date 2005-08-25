@@ -4,8 +4,8 @@ sr: "0.822.719.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/188"
 title: "Convention n<sup>o</sup> 98 du 1<sup>er</sup> juillet 1949 concernant l'application des principes du droit d'organisation et de négociation collective"
 lang: "fr"
-version: "2000-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20000817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20000817-fr-pdf-a.pdf"
+version: "2005-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/188/20050826/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-188-20050826-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 18 mars 19991
 Instrument de ratification déposé par la Suisse le 17 août 1999
 Entrée en vigueur pour la Suisse le 17 août 2000
 
-(Etat le 15 mai 2001)
+(Etat le 15 novembre 2005)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -29,8 +29,8 @@ Travail, et s’y étant réunie le 8 juin 1949, en sa trente-deuxième session;
 après avoir décidé d’adopter diverses propositions relatives à l’application des principes du droit d’organisation et de négociation collective, question qui constitue le
 quatrième point à l’ordre du jour de la session;
 après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
-adopte, ce premier jour de juillet mil neuf cent quarante-neuf, la convention ciaprès, qui sera dénommée Convention sur le droit d’organisation et de négociation
-collective, 1949.
+adopte, ce premier jour de juillet mil neuf cent quarante-neuf, la convention ci-après,
+qui sera dénommée Convention sur le droit d’organisation et de négociation collective, 1949.
 
 Art. 1
 1. Les travailleurs doivent bénéficier d’une protection adéquate contre tous actes de
@@ -76,9 +76,9 @@ Art. 5
 1. La mesure dans laquelle les garanties prévues par la présente Convention
 s’appliqueront aux forces armées ou à la police sera déterminée par la législation
 nationale.
-2. Conformément aux principes établis par le par. 8 de l’art. 19 de la Constitution
-de l’Organisation internationale du Travail2, la ratification de cette convention par
-un Membre ne devra pas être considérée comme affectant toute loi, toute sentence,
+2. Conformément aux principes établis par le par. 8 de l’art. 19 de la Constitution de
+l’Organisation internationale du Travail2, la ratification de cette convention par un
+Membre ne devra pas être considérée comme affectant toute loi, toute sentence,
 toute coutume ou tout accord déjà existants qui accordent aux membres des forces
 armées de la police des garanties prévues par la présente Convention.
 Art. 6
@@ -103,8 +103,8 @@ Art. 8
 1. La présente Convention ne liera que les Membres de l’Organisation internationale du Travail dont la ratification aura été enregistrée par le Directeur général.
 2. Elle entrera en vigueur douze mois après que les ratifications de deux Membres
 auront été enregistrées par le Directeur général.
-3. Par la suite, cette convention entrera en vigueur pour chaque Membre douze
-mois après la date où sa ratification aura été enregistrée.
+3. Par la suite, cette convention entrera en vigueur pour chaque Membre douze mois
+après la date où sa ratification aura été enregistrée.
 Art. 9
 1. Les déclarations qui seront communiquées au Directeur général du Bureau international du Travail, conformément au par. 2 de l’art. 35 de la Constitution de
 l’Organisation internationale du Travail3, devront faire connaître:
@@ -146,9 +146,11 @@ Protection des travailleurs
 
 Art. 10
 1. Les déclarations communiquées au Directeur général du Bureau international du
-Travail conformément aux par. 4 et 5 de l’art. 35 de la Constitution de l'Organisation
-internationale du Travail4 doivent indiquer si les dispositions de la convention
-seront appliquées dans le territoire avec ou sans modifications; lorsque la déclaration indique que les dispositions de la convention s’appliquent sous réserve de modifications, elle doit spécifier en quoi consistent lesdites modifications.
+Travail conformément aux par. 4 et 5 de l’art. 35 de la Constitution de
+l’Organisation internationale du Travail4 doivent indiquer si les dispositions de la
+convention seront appliquées dans le territoire avec ou sans modifications; lorsque la
+déclaration indique que les dispositions de la convention s’appliquent sous réserve
+de modifications, elle doit spécifier en quoi consistent lesdites modifications.
 2. Le Membre ou les Membres ou l’autorité internationale intéressés pourront renoncer entièrement ou partiellement, par une déclaration ultérieure, au droit
 d’invoquer une modification indiquée dans une déclaration antérieure.
 3. Le Membre ou les Membres ou l’autorité internationale intéressés pourront, pendant les périodes au cours desquelles la convention peut être dénoncée conformément aux dispositions de l’art. 11, communiquer au Directeur général une nouvelle
@@ -186,7 +188,7 @@ Application des principes du droit d’organisation et de négociation collectiv
 
 Art. 13
 Le Directeur général du Bureau international du Travail communiquera au Secrétaire général des Nations Unies aux fins d’enregistrement, conformément à l’art. 102
-de la Charte des Nations Unies, des renseignements complets au sujet de toutes ratifications, de toutes déclarations et de tous actes de dénonciation qu’il aura enregistrés conformément aux articles précédents.
+de la Charte des Nations Unies5, des renseignements complets au sujet de toutes ratifications, de toutes déclarations et de tous actes de dénonciation qu’il aura enregistrés conformément aux articles précédents.
 Art. 14
 A l’expiration de chaque période de dix années à compter de l’entrée en vigueur de
 la présente Convention, le Conseil d’administration du Bureau international du Travail devra présenter à la Conférence générale un rapport sur l’application de la présente Convention et décidera s’il y a lieu d’inscrire à l’ordre du jour de la Conférence la question de sa révision totale ou partielle.
@@ -213,103 +215,94 @@ foi.
 
 5
 
+RS 0.120
+
+5
+
 0.822.719.9
 
 Protection des travailleurs
 
-Champ d’application de la convention le 1er mars 2001
+Champ d’application le 26 août 2005
 Etats parties
 
 Ratification
-Succession (S)
+Déclaration de
+succession (S)
 
 Afrique du Sud
-19 février
 Albanie
-3 juin
 Algérie
-19 octobre
 Allemagne
-8 juin
 Angola
-4 juin
-Antigua et Barbuda
-2 février
+Antigua-et-Barbuda
 Argentine
-24 septembre
+Arménie
 Australie
-28 février
-Ile Norfolk
-15 juin
+Ile Norfolka
 Autriche
-10 novembre
 Azerbaïdjan
-19 mai
 Bahamas
-25 mai
 Bangladesh
-22 juin
 Barbade
-8 mai
 Bélarus
-6 novembre
 Belgique
-10 décembre
 Belize
-15 décembre
 Bénin
-16 mai
 Bolivie
-15 novembre
 Bosnie et Herzégovine
-2 juin
 Botswana
-22 décembre
 Brésil
-18 novembre
 Bulgarie
-8 juin
 Burkina Faso
-16 avril
 Burundi
-10 octobre
 Cambodge
-23 août
 Cameroun
-3 septembre
 Cap-Vert
-3 avril
 Chili
-1er février
 Chine
-1er juillet
-Hong Kong1
-20 décembre
-Macao1
+Hong Konga
+Macaoa
 Chypre
-24 mai
 Colombie
-16 novembre
 Comores
-23 octobre
-Congo (République)
-26 novembre
-Congo (République démocratique) 16 juin
+Congo (Brazzaville)
+Congo (Kinshasa)
 Costa Rica
-2 juin
 Côte d’Ivoire
-5 mai
 Croatie
-8 octobre
 Cuba
-29 avril
-Danemark
-15 août
-28 septembre
-Iles Féroé1
-6
 
-Entrée en vigueur
+19 février
+3 juin
+19 octobre
+8 juin
+4 juin
+2 février
+24 septembre
+12 novembre
+28 février
+15 juin
+10 novembre
+19 mai
+25 mai
+22 juin
+8 mai
+6 novembre
+10 décembre
+15 décembre
+16 mai
+15 novembre
+2 juin
+22 décembre
+18 novembre
+8 juin
+16 avril
+10 octobre
+23 août
+3 septembre
+3 avril
+1er février
 
 1996
 1957
@@ -318,6 +311,7 @@ Entrée en vigueur
 1976
 1983
 1956
+2003
 1973
 1973
 1951
@@ -348,8 +342,9 @@ Entrée en vigueur
 4 juin
 2 février
 24 septembre
+12 novembre
 28 février
-28 février
+15 juin
 10 novembre
 19 mai
 25 mai
@@ -378,8 +373,9 @@ Entrée en vigueur
 1977
 1984
 1957
+2004
 1974
-1974
+1973
 1952
 1993
 1977
@@ -401,6 +397,18 @@ Entrée en vigueur
 1980
 2000
 
+1er juillet
+20 décembre
+24 mai
+16 novembre
+23 octobre
+26 novembre
+16 juin
+2 juin
+5 mai
+8 octobre
+29 avril
+
 1997
 1999
 1966
@@ -412,8 +420,6 @@ Entrée en vigueur
 1961
 1991 S
 1952
-1955
-1960
 
 1er juillet
 20 décembre
@@ -426,8 +432,6 @@ Entrée en vigueur
 5 mai
 8 octobre
 29 avril
-15 août
-28 septembre
 
 1997
 1999
@@ -440,8 +444,10 @@ Entrée en vigueur
 1962
 1991
 1953
-1956
-1960
+
+6
+
+Entrée en vigueur
 
 Application des principes du droit d’organisation et de négociation collective
 - Conv. n° 98
@@ -451,10 +457,13 @@ Application des principes du droit d’organisation et de négociation collectiv
 Etats parties
 
 Ratification
-Succession (S)
+Déclaration de
+succession (S)
 
 Entrée en vigueur
 
+Danemark
+Iles Féroéa
 Djibouti
 Dominique
 Egypte
@@ -466,16 +475,17 @@ Ethiopie
 Fidji
 Finlande
 France
-Guadeloupe1
-Guyane française1
-Martinique1
-Nouvelle-Calédonie1
-Polynésie française1
-Réunion1
-Saint-Pierre-et-Miquelon1
-Terres australes et
-antarctiques françaises1
+Guadeloupea
+Guyana (française)a
+Martiniquea
+Nouvelle-Calédoniea
+Polynésie françaisea
+Réuniona
+Saint-Pierre-et-Miquelona
+Terres australes et antarctiques
+françaisesa
 Gabon
+Gambie
 Géorgie
 Ghana
 Grèce
@@ -483,6 +493,7 @@ Grenade
 Guatemala
 Guinée
 Guinée-Bissau
+Guinée équatoriale
 Guyana
 Haïti
 Honduras
@@ -494,12 +505,9 @@ Islande
 Israël
 Italie
 Jamaïque
-Japon
-Jordanie
-Kenya
-Kirghizistan
-Lesotho
 
+15 août
+28 septembre
 3 août
 28 février
 3 juillet
@@ -518,8 +526,9 @@ Lesotho
 27 novembre
 27 avril
 27 novembre
-13 mars
 
+1955
+1960
 1978
 1983
 1954
@@ -538,8 +547,9 @@ Lesotho
 1974
 1955
 1974
-1990
 
+15 août
+28 septembre
 3 août
 28 février
 3 juillet
@@ -558,8 +568,9 @@ Lesotho
 27 novembre
 27 avril
 27 novembre
-13 mars
 
+1956
+1960
 1979
 1984
 1955
@@ -578,9 +589,10 @@ Lesotho
 1974
 1955
 1974
-1990
 
+13 mars
 29 mai
+4 septembre
 22 juin
 2 juillet
 30 mars
@@ -588,6 +600,7 @@ Lesotho
 13 février
 26 mars
 21 février
+13 août
 8 juin
 12 avril
 27 juin
@@ -599,13 +612,10 @@ Lesotho
 28 janvier
 13 mai
 26 décembre
-20 octobre
-12 décembre
-13 janvier
-31 mars
-31 octobre
 
+1990
 1961
+2000
 1993
 1959
 1962
@@ -613,6 +623,7 @@ Lesotho
 1952
 1959
 1977
+2001
 1966
 1957
 1956
@@ -624,13 +635,10 @@ Lesotho
 1957
 1958
 1962
-1953
-1968
-1964
-1992
-1966
 
+13 mars
 29 mai
+4 septembre
 22 juin
 2 juillet
 30 mars
@@ -638,6 +646,7 @@ Lesotho
 13 février
 26 mars
 21 février
+13 août
 8 juin
 12 avril
 27 juin
@@ -649,13 +658,10 @@ Lesotho
 28 janvier
 13 mai
 26 décembre
-20 octobre
-12 décembre
-13 janvier
-31 mars
-31 octobre
 
+1990
 1962
+2001
 1994
 1960
 1963
@@ -663,6 +669,7 @@ Lesotho
 1953
 1960
 1978
+2002
 1967
 1958
 1957
@@ -674,12 +681,6 @@ Lesotho
 1958
 1959
 1963
-1954
-1969
-1965
-1993
-1967
-
 7
 
 0.822.719.9
@@ -689,8 +690,16 @@ Protection des travailleurs
 Etats parties
 
 Ratification
-Succession (S)
+Déclaration de
+succession (S)
 
+Japon
+Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
+Kiribati
+Lesotho
 Lettonie
 Liban
 Libéria
@@ -705,6 +714,7 @@ Mali
 Malte
 Maroc
 Maurice
+Mauritanie
 Moldova
 Mongolie
 Mozambique
@@ -714,29 +724,27 @@ Nicaragua
 Niger
 Nigéria
 Norvège
+Nouvelle-Zélande
 Ouganda
 Ouzbékistan
 Pakistan
 Panama
-Papouasie-Nouvelle Guinée
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
 Pérou
 Philippines
 Pologne
-Portugal
+Portugal*
 République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni
-Anguilla1
-Bermudes1
-Gibraltar1
-Guernesey1
-Ile de Man1
-Iles Falkland1
 
+20 octobre
+12 décembre
+18 mai
+13 janvier
+31 mars
+3 février
+31 octobre
 27 janvier
 1er juin
 25 mai
@@ -751,6 +759,7 @@ Iles Falkland1
 4 janvier
 20 mai
 2 décembre
+3 décembre
 12 août
 3 juin
 23 décembre
@@ -760,6 +769,7 @@ Iles Falkland1
 23 mars
 17 octobre
 17 février
+9 juin
 4 juin
 13 juillet
 26 mai
@@ -772,21 +782,18 @@ Iles Falkland1
 25 février
 1er juillet
 9 juin
-22 septembre
-1er janvier
-26 novembre
-30 juin
-4 février
-15 janvier
-19 juin
-30 juin
-30 juin
-18 février
 
 8
 
 Entrée en vigueur
 
+1953
+1968
+2001
+1964
+1992
+2000
+1966
 1992
 1977
 1962
@@ -801,6 +808,7 @@ Entrée en vigueur
 1965
 1957
 1969
+2001
 1996
 1969
 1996
@@ -810,6 +818,7 @@ Entrée en vigueur
 1962
 1960
 1955
+2003
 1963
 1992
 1952
@@ -822,17 +831,14 @@ Entrée en vigueur
 1957
 1964
 1964
-1953
-1993 S
-1958
-1950
-1963
-1963
-1958
-1950
-1950
-1963
 
+20 octobre
+12 décembre
+18 janvier
+13 janvier
+31 mars
+3 février
+31 octobre
 27 janvier
 1er juin
 25 mai
@@ -847,6 +853,7 @@ Entrée en vigueur
 4 janvier
 20 mai
 2 décembre
+3 décembre
 12 août
 3 juin
 23 décembre
@@ -856,6 +863,7 @@ Entrée en vigueur
 23 mars
 17 octobre
 17 février
+9 juin
 4 juin
 13 juillet
 26 mai
@@ -868,17 +876,14 @@ Entrée en vigueur
 25 février
 1er juillet
 9 juin
-22 septembre
-1er janvier
-26 novembre
-30 juin
-4 février
-15 janvier
-19 juin
-30 juin
-30 juin
-18 février
 
+1954
+1969
+2002
+1965
+1993
+2001
+1967
 1993
 1978
 1963
@@ -893,6 +898,7 @@ Entrée en vigueur
 1966
 1958
 1970
+2002
 1997
 1970
 1997
@@ -902,6 +908,7 @@ Entrée en vigueur
 1963
 1961
 1956
+2004
 1964
 1993
 1953
@@ -914,16 +921,6 @@ Entrée en vigueur
 1958
 1965
 1965
-1954
-1993
-1959
-1951
-1963
-1963
-1958
-1951
-1951
-1963
 
 Application des principes du droit d’organisation et de négociation collective
 - Conv. n° 98
@@ -931,19 +928,32 @@ Application des principes du droit d’organisation et de négociation collectiv
 Etats parties
 
 Ratification
-Succession (S)
+Déclaration de
+succession (S)
 
-Iles Vierges britanniques1
-Jersey1
-Montserrat1
-Sainte-Hélène1
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
+Anguillaa
+Bermudesa
+Gibraltara
+Guerneseya
+Ile de Mana
+Iles Falklanda
+Iles Vierges britanniquesa
+Jerseya
+Montserrata
+Sainte-Hélènea
 Russie
 Rwanda
-Saint-Marin
-Saint-Vincent-et-les-Grenadines
+Saint-Kitts-et-Nevis
 Sainte-Lucie
+Saint-Marin
+Saint-Vincent-et-les Grenadines
 Sao Tomé-et-Principe
 Sénégal
+Serbie-et-Monténégro
 Seychelles
 Sierra Leone
 Singapour
@@ -964,25 +974,30 @@ Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
-Ukraine
-Uruguay
-Venezuela
-Yémen
-Yougoslavie
-Zambie
-Zimbabwe
 
+22 septembre
+1er janvier
+26 novembre
+30 juin
+4 février
+15 janvier
+19 juin
+30 juin
+30 juin
+18 février
 12 juin
 30 juin
 26 novembre
 17 juin
 10 août
 8 novembre
+4 septembre
+14 mai
 19 décembre
 21 octobre
-14 mai
 17 juin
 28 juillet
+24 novembre
 4 octobre
 13 juin
 25 octobre
@@ -1003,36 +1018,39 @@ Zimbabwe
 15 mai
 15 mai
 23 janvier
-14 septembre
-18 mars
-19 décembre
-14 avril
-23 juillet
-2 septembre
-27 août
-
-1
 
 0.822.719.9
 
 Entrée en vigueur
 
+1953
+1993 S
+1958
+1950
+1963
+1963
+1958
+1950
+1950
+1963
 1964
 1950
 1962
 1966
 1956
 1988
+2000
+1980
 1986
 1998 S
-1980
 1992
 1961
+2000 S
 1999
 1961
 1965
 1993 S
-1992
+1992 S
 1957
 1972
 1950
@@ -1048,25 +1066,30 @@ Entrée en vigueur
 1957
 1997
 1952
-1956
-1954
-1968
-1969
-1958
-1996
-1998
 
+22 septembre
+1er janvier
+26 novembre
+18 juillet
+4 février
+15 janvier
+19 juin
+30 juin
+30 juin
+18 février
 12 juin
 30 juin
 26 novembre
 17 juin
 10 août
 8 novembre
-19 décembre
-21 octobre
+4 septembre
 14 mai
+19 décembre
+31 mai
 17 juin
 28 juillet
+23 juillet
 4 octobre
 13 juin
 25 octobre
@@ -1087,30 +1110,35 @@ Entrée en vigueur
 15 mai
 15 mai
 23 janvier
-14 septembre
-18 mars
-19 décembre
-14 avril
-23 juillet
-2 septembre
-27 août
 
-1964
+1954
+1993
+1959
 1951
+1963
+1963
+1958
+1950
+1950
+1963
+1964
+1950
 1962
 1966
 1957
 1989
+2001
+1981
 1987
 1995
-1981
 1993
 1962
+1959
 2000
 1962
 1966
 1993
-1993
+1992
 1958
 1973
 1951
@@ -1126,20 +1154,59 @@ Entrée en vigueur
 1958
 1998
 1953
-1957
-1955
-1969
-1970
-1959
-1997
-1999
-
-Applicable sans modification
-
 9
 
 0.822.719.9
 
+Protection des travailleurs
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Ukraine
+Uruguay
+Venezuela
+Yémen
+Zambie
+Zimbabwe
+
+14 septembre
+18 mars
+19 décembre
+14 avril
+2 septembre
+27 août
+
+*
+a
+
 10
 
-Protection des travailleurs
+Réserves et déclarations, voir ci-après.
+Applicable sans modification.
+
+Entrée en vigueur
+
+1956
+1954
+1968
+1969
+1996
+1998
+
+14 septembre
+18 mars
+19 décembre
+14 avril
+2 septembre
+27 août
+
+1957
+1955
+1969
+1970
+1997
+1999
