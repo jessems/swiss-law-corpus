@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protokoll von Kyoto vom 11. Dezember 1997 zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (mit Anhängen)"
 lang: "de"
-version: "2005-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20050503/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20050503-de-pdf-a.pdf"
+version: "2005-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20050826/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20050826-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. Juli 2003
 Inkrafttreten für die Schweiz am 16. Februar 2005
 
-(Stand am 31. Mai 2005)
+(Stand am 25. Oktober 2005)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Rahmenübereinkommens der Vereinten Nationen über
@@ -46,7 +46,8 @@ Vereinten Nationen gemeinsam eingerichtete Zwischenstaatliche Sachverständigeng
 zu einem Abbau der Ozonschicht führen;
 AS 2004 5205; BBl 2002 6385
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 2004 5203
 3
@@ -252,14 +253,15 @@ Verpflichtungen, die nach dieser Änderung beschlossen werden.
 5. Gelingt es den Parteien einer solchen Vereinbarung nicht, ihr zusammengefasstes
 Gesamtniveau der Emissionsreduktionen zu erreichen, so ist jede von ihnen für ihr
 in der Vereinbarung vorgesehenes eigenes Emissionsniveau verantwortlich.
-6. Wenn gemeinsam handelnde Vertragsparteien im Rahmen und zusammen mit
-einer Organisation der regionalen Wirtschaftsintegration handeln, die selbst Ver6
+
+6
 
 Klimaänderungen - Prot. von Kyoto
 
 0.814.011
 
-tragspartei dieses Protokolls ist, ist jeder Mitgliedstaat dieser Organisation der
+6. Wenn gemeinsam handelnde Vertragsparteien im Rahmen und zusammen mit
+einer Organisation der regionalen Wirtschaftsintegration handeln, die selbst Vertragspartei dieses Protokolls ist, ist jeder Mitgliedstaat dieser Organisation der
 regionalen Wirtschaftsintegration einzeln sowie zusammen mit der nach Artikel 24
 handelnden Organisation der regionalen Wirtschaftsintegration im Fall des Nichterreichens des zusammengefassten Gesamtniveaus der Emissionsreduktionen für sein
 in Übereinstimmung mit diesem Artikel notifiziertes Emissionsniveau verantwortlich.
@@ -293,14 +295,13 @@ ihrer dritten Tagung vereinbarten globalen Treibhauspotenziale verwendet. Das
 Treibhauspotenzial jedes dieser Treibhausgase wird von der als Tagung der Vertragsparteien dieses Protokolls dienenden Konferenz der Vertragsparteien auf der
 Grundlage der unter anderem von der Zwischenstaatlichen Sachverständigengruppe
 für Klimaänderungen geleisteten Arbeit und der von dem Nebenorgan für wissenschaftliche und technologische Beratung abgegebenen Empfehlungen unter voller
-Berücksichtigung aller massgeblichen Beschlüsse der Konferenz der Vertragsparteien regelmässig überprüft und gegebenenfalls überarbeitet. Eine Überarbeitung eines
-
-7
+Berücksichtigung aller massgeblichen Beschlüsse der Konferenz der Vertragspartei7
 
 0.814.011
 
 Schutz des ökologischen Gleichgewichts
 
+en regelmässig überprüft und gegebenenfalls überarbeitet. Eine Überarbeitung eines
 globalen Treibhauspotenzials gilt nur für Verpflichtungen nach Artikel 3, die einen
 nach dieser Überarbeitung beschlossenen Verpflichtungszeitraum betreffen.
 Art. 6
@@ -344,13 +345,14 @@ Art. 7
 1. Jede in Anhang I aufgeführte Vertragspartei nimmt in ihr in Übereinstimmung
 mit den massgeblichen Beschlüssen der Konferenz der Vertragsparteien vorgelegtes
 jährliches Verzeichnis der anthropogenen Emissionen von nicht durch das Montrealer Protokoll geregelten Treibhausgasen aus Quellen und des Abbaus solcher Gase
-durch Senken die notwendigen Zusatzinformationen zur Gewährleistung der Einhaltung des Artikels 3 auf, die nach Absatz 4 zu bestimmen sind.
+
 8
 
 Klimaänderungen - Prot. von Kyoto
 
 0.814.011
 
+durch Senken die notwendigen Zusatzinformationen zur Gewährleistung der Einhaltung des Artikels 3 auf, die nach Absatz 4 zu bestimmen sind.
 2. Jede in Anhang I aufgeführte Vertragspartei nimmt in ihre nach Artikel 12 des
 Übereinkommens vorgelegte nationale Mitteilung die zum Nachweis der Erfüllung
 ihrer Verpflichtungen aus diesem Protokoll erforderlichen Zusatzinformationen auf,
@@ -384,14 +386,14 @@ von jeder in Anhang I aufgeführten Vertragspartei nach Artikel 7 Absatz 2 vorge
 setzen sich aus Sachverständigen zusammen, die aus dem Kreis derjenigen ausgewählt worden sind, die nach den von der Konferenz der Vertragsparteien für
 diesen Zweck erteilten Massgaben von den Vertragsparteien des Übereinkommens
 und gegebenenfalls von zwischenstaatlichen Organisationen benannt worden sind.
-3. Durch das Überprüfungsverfahren werden alle Aspekte der Durchführung dieses
-Protokolls durch eine Vertragspartei gründlich und umfassend fachlich beurteilt. Die
 9
 
 0.814.011
 
 Schutz des ökologischen Gleichgewichts
 
+3. Durch das Überprüfungsverfahren werden alle Aspekte der Durchführung dieses
+Protokolls durch eine Vertragspartei gründlich und umfassend fachlich beurteilt. Die
 sachkundigen Überprüfungsgruppen erstellen für die als Tagung der Vertragsparteien des Protokolls dienende Konferenz der Vertragsparteien einen Bericht, in
 dem sie die Erfüllung der Verpflichtungen der Vertragspartei beurteilen und mögliche Probleme sowie massgebliche Faktoren bei der Erfüllung der Verpflichtungen
 aufzeigen. Diese Berichte werden vom Sekretariat an alle Vertragsparteien des
@@ -443,10 +445,9 @@ um eine nachhaltige Entwicklung unter Berücksichtigung des Artikels 4 Absätze 
 5 und 7 des Übereinkommens zu erreichen,
 a)
 
-soweit von Belang und sofern möglich, kostengünstige nationale und gegebenenfalls regionale Programme zur Verbesserung der Qualität lokaler
-Emissionsfaktoren, von Aktivitätsdaten und/oder Modellen, in denen sich
-die sozioökonomischen Bedingungen jeder Vertragspartei widerspiegeln, für
-die Erstellung und regelmässige Aktualisierung nationaler Verzeichnisse der
+soweit von Belang und sofern möglich, kostengünstige nationale und gegebenenfalls regionale Programme zur Verbesserung der Qualität lokaler Emissionsfaktoren, von Aktivitätsdaten und/oder Modellen, in denen sich die
+sozioökonomischen Bedingungen jeder Vertragspartei widerspiegeln, für die
+Erstellung und regelmässige Aktualisierung nationaler Verzeichnisse der
 anthropogenen Emissionen aller nicht durch das Montrealer Protokoll geregelten Treibhausgase aus Quellen und des Abbaus solcher Gase durch Senken unter Anwendung von der Konferenz der Vertragsparteien zu vereinbarender vergleichbarer Methoden und im Einklang mit den von der Konferenz
 der Vertragsparteien angenommenen Leitlinien für die Erstellung nationaler
 Mitteilungen erarbeiten;
@@ -645,8 +646,7 @@ sie prüft im Hinblick auf das Ziel des Übereinkommens, die bei seiner
 Durchführung gewonnenen Erfahrungen und die Weiterentwicklung der
 wissenschaftlichen und technologischen Kenntnisse in regelmässigen
 Abständen die Verpflichtungen der Vertragsparteien auf Grund dieses Protokolls unter gebührender Berücksichtigung aller nach Artikel 4 Absatz 2
-Buchstabe d und Artikel 7 Absatz 2 des Übereinkommens notwendigen
-Überprüfungen und prüft und beschliesst in dieser Hinsicht regelmässige
+Buchstabe d und Artikel 7 Absatz 2 des Übereinkommens notwendigen Überprüfungen und prüft und beschliesst in dieser Hinsicht regelmässige
 Berichte über die Durchführung des Protokolls;
 
 c)
@@ -1149,7 +1149,7 @@ Länder, die sich im Übergang zur Marktwirtschaft befinden.
 
 Klimaänderungen - Prot. von Kyoto
 
-Geltungsbereich am 3. Mai 2005
+Geltungsbereich am 26. August 2005
 Vertragsstaaten
 
 Ratifikation
@@ -1180,17 +1180,18 @@ Bulgarien
 Burkina Faso
 Burundi
 Chile
-China
+Chinaa
 Hongkong
 Cook-Inseln
 Costa Rica
-Dänemark
+Dänemarkb
 Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
+Eritrea
 Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)*
@@ -1217,8 +1218,7 @@ Georgien
 2005 B
 9. April
 1999 B
-22. Oktober
-2001 B
+22. Oktober 2001 B
 7. August
 2000 B
 31. Mai
@@ -1237,8 +1237,7 @@ Georgien
 2002
 31. März
 2005 B
-18. Oktober
-2001 B
+18. Oktober 2001 B
 26. August
 2002
 30. August
@@ -1262,8 +1261,9 @@ Georgien
 13. Januar
 2000
 30. November 1998
-14. Oktober
-2002
+28. Juli
+2005 B
+14. Oktober 2002
 
 12. April
 30. Juni
@@ -1299,8 +1299,10 @@ Georgien
 16. Februar
 16. Februar
 16. Februar
+26. Oktober
 16. Februar
 
+2005
 2005
 2005
 2005
@@ -1362,7 +1364,6 @@ Georgien
 2005
 2005
 2005
-
 27
 
 0.814.011
@@ -1382,9 +1383,11 @@ Griechenland
 Guatemala
 Guinea
 Guyana
+Haiti
 Honduras
 Indien
 Indonesien
+Iran
 Irland
 Island
 Israel
@@ -1402,6 +1405,7 @@ Kirgisistan
 Kiribati*
 Kolumbien
 Kongo (Kinshasa)
+Korea (Nord-)
 Korea (Süd-)
 Kuba
 Kuwait
@@ -1418,9 +1422,6 @@ Malaysia
 Malediven
 Mali
 Malta
-Marokko
-Marshallinseln
-Mauritius
 
 30. Mai
 2003 B
@@ -1428,16 +1429,19 @@ Mauritius
 2002 B
 31. Mai
 2002
-5. Oktober
-1999
+5. Oktober 1999
 7. September 2000 B
 5. August
 2003 B
+6. Juli
+2005 B
 19. Juli
 2000
 26. August
 2002 B
 3. Dezember 2004
+22. August
+2005 B
 31. Mai
 2002
 23. Mai
@@ -1468,6 +1472,8 @@ Mauritius
 30. November 2001 B
 23. März
 2005 B
+27. April
+2005 B
 8. November 2002
 30. April
 2002
@@ -1492,106 +1498,98 @@ Mauritius
 28. März
 2002
 11. November 2001
-25. Januar
-2002 B
-11. August
-2003
-9. Mai
-2001 B
 
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
+4. Oktober
+2005
 16. Februar
+2005
 16. Februar
+2005
 3. März
+2005
+20. November 2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 11. April
+2005
 26. Mai
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 21. Juni
+2005
+26. Juli
+2005
 16. Februar
+2005
 16. Februar
+2005
 9. Juni
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 3. März
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
-16. Februar
-16. Februar
-16. Februar
+2005
 
 28
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
 
 0.814.011
 
@@ -1604,6 +1602,10 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Marokko
+Marshallinseln
+Mauretanien
+Mauritius
 Mazedonien
 Mexiko
 Mikronesien
@@ -1613,9 +1615,9 @@ Mosambik
 Myanmar
 Namibia
 Nauru*
-Neuseeland
+Neuseelandc
 Nicaragua
-Niederlande
+Niederlanded
 Niger
 Nigeria
 Niue
@@ -1645,11 +1647,15 @@ Senegal
 Seychellen
 Slowakei
 Slowenien
-Spanien
-Sri Lanka
-Südafrika
-Sudan
 
+25. Januar
+2002 B
+11. August
+2003
+22. Juli
+2005 B
+9. Mai
+2001 B
 18. November 2004 B
 7. September 2000
 21. Juni
@@ -1717,13 +1723,11 @@ Sudan
 2002
 2. August
 2002
-31. Mai
-2002
-3. September 2002 B
-31. Juli
-2002 B
-2. November 2004 B
 
+16. Februar
+16. Februar
+20. Oktober
+16. Februar
 16. Februar
 16. Februar
 16. Februar
@@ -1759,10 +1763,6 @@ Sudan
 16. Februar
 16. Februar
 1. Mai
-16. Februar
-16. Februar
-16. Februar
-16. Februar
 16. Februar
 16. Februar
 16. Februar
@@ -1828,6 +1828,10 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Spanien
+Sri Lanka
+Sudan
+Südafrika
 Tansania
 Thailand
 Togo
@@ -1848,6 +1852,12 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+31. Mai
+2002
+3. September 2002 B
+2. November 2004 B
+31. Juli
+2002 B
 26. August
 2002 B
 28. August
@@ -1898,6 +1908,10 @@ Zypern
 16. Februar
 16. Februar
 16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
 19. Mai
 26. April
 16. Februar
@@ -1906,6 +1920,11 @@ Zypern
 
 *
 
+a
+b
+c
+d
+
 30
 
 Vorbehalte und Erklärungen.
@@ -1913,7 +1932,16 @@ Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Protokoll gilt nicht für Macao, Besondere Verwaltungsregion (SAR) der
+Volksrepublik China.
+Das Protokoll gilt nicht für die Färöer.
+Das Protokoll gilt nicht für Tokelau.
+Das Protokoll findet Anwendung auf das Königreich in Europa.
 
+2005
+2005
+2005
+2005
 2005
 2005
 2005

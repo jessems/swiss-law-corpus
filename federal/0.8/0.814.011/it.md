@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocollo di Kyoto dell' 11 dicembre 1997 della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (con all.)"
 lang: "it"
-version: "2005-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20050503/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20050503-it-pdf-a.pdf"
+version: "2005-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20050826/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20050826-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 2 giugno 20032
 Ratificato con strumenti depositati dalla Svizzera il 9 luglio 2003
 Entrato in vigore per la Svizzera il 16 febbraio 2005
 
-(Stato 31 maggio 2005)
+(Stato 25 ottobre 2005)
 
 Le Parti del presente Protocollo,
 in qualità di Parti della Convenzione quadro delle Nazioni Unite sui cambiamenti
@@ -660,8 +660,7 @@ Protocollo e tra esse.
 4. La Conferenza delle Parti, nella sua funzione di riunione delle Parti del presente
 Protocollo, esamina regolarmente l’attuazione del presente Protocollo e, conformemente al suo mandato, adotta le decisioni necessarie per promuovere la sua effettiva
 attuazione. La Conferenza delle Parti, nella sua funzione di riunione delle Parti
-del presente Protocollo, esercita le funzioni che le sono conferite dal presente
-Protocollo e:
+del presente Protocollo, esercita le funzioni che le sono conferite dal presente Protocollo e:
 13
 
 0.814.011
@@ -1214,7 +1213,7 @@ Paesi in transizione verso un’economia di mercato.
 
 Cambiamenti climatici - Prot. di Kyoto
 
-Campo d'applicazione il 3 maggio 2005
+Campo d’applicazione il 26 agosto 2005
 Stati partecipanti
 
 Ratifica
@@ -1245,23 +1244,23 @@ Cambogia
 Camerun
 Canada
 Cile
-Cina
+Cinaa
 Hong Kong
 Cipro
 Colombia
 Comunità europea (CE/UE/CEE)*
 Congo (Kinshasa)
 Corea (Sud)
+Corea (Nord)
 Costa Rica
 Cuba
-Danimarca
+Danimarcab
 Dominica
 Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
-Estonia
-Etiopia
+Eritrea
 
 1° aprile
 16 febbraio
@@ -1295,6 +1294,7 @@ Etiopia
 31 maggio
 23 marzo
 8 novembre
+27 aprile
 9 agosto
 30 aprile
 31 maggio
@@ -1303,8 +1303,7 @@ Etiopia
 12 gennaio
 30 novembre
 26 gennaio
-14 ottobre
-14 aprile
+28 luglio
 
 Entrata in vigore
 
@@ -1340,6 +1339,7 @@ Entrata in vigore
 2002
 2005 A
 2002
+2005 A
 2002
 2002
 2002
@@ -1348,7 +1348,6 @@ Entrata in vigore
 2005
 1998
 2005 A
-2002
 2005 A
 
 30 giugno
@@ -1383,6 +1382,7 @@ Entrata in vigore
 16 febbraio
 21 giugno
 16 febbraio
+26 luglio
 16 febbraio
 16 febbraio
 16 febbraio
@@ -1391,8 +1391,7 @@ Entrata in vigore
 12 aprile
 16 febbraio
 26 aprile
-16 febbraio
-31 luglio
+26 ottobre
 
 2005
 2005
@@ -1448,6 +1447,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Estonia
+Etiopia
 Figi
 Filippine
 Finlandia
@@ -1466,9 +1467,11 @@ Guatemala
 Guinea
 Guinea equatoriale
 Guyana
+Haiti
 Honduras
 India
 Indonesia
+Iran
 Irlanda
 Islanda
 Isole Cook
@@ -1489,11 +1492,9 @@ Lussemburgo
 Macedonia
 Madagascar
 Malawi
-Malaysia
-Maldive
-Mali
-Malta
 
+14 ottobre
+14 aprile
 17 settembre
 20 novembre
 31 maggio
@@ -1512,9 +1513,11 @@ Malta
 7 settembre
 16 agosto
 5 agosto
+6 luglio
 19 luglio
 26 agosto
 3 dicembre
+22 agosto
 31 maggio
 23 maggio
 27 agosto
@@ -1535,15 +1538,13 @@ Malta
 18 novembre
 24 settembre
 26 ottobre
-4 settembre
-30 dicembre
-28 marzo
-11 novembre
 
 26
 
 Entrata in vigore
 
+2002
+2005 A
 1998
 2003
 2002
@@ -1562,9 +1563,11 @@ Entrata in vigore
 2000 A
 2000 A
 2003 A
+2005 A
 2000
 2002 A
 2004
+2005 A
 2002
 2002 A
 2001
@@ -1585,12 +1588,9 @@ Entrata in vigore
 2004 A
 2003 A
 2001 A
-2002
-1998
-2002
-2001
 
 16 febbraio
+13 luglio
 16 febbraio
 16 febbraio
 16 febbraio
@@ -1608,9 +1608,12 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
+16 febbraio
+4 ottobre
 16 febbraio
 16 febbraio
 3 marzo
+20 novembre
 16 febbraio
 16 febbraio
 16 febbraio
@@ -1626,10 +1629,6 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 3 marzo
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
 16 febbraio
 16 febbraio
 16 febbraio
@@ -1691,7 +1690,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Malaysia
+Maldive
+Mali
+Malta
 Marocco
+Mauritania
 Maurizio
 Messico
 Micronesia
@@ -1706,9 +1710,9 @@ Niger
 Nigeria
 Niue
 Norvegia
-Nuova Zelanda
+Nuova Zelandac
 Oman
-Paesi Bassi
+Paesi Bassid
 Pakistan
 Palau
 Panama
@@ -1731,13 +1735,13 @@ Samoa
 Seicelle
 Senegal
 Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Sudafrica
-Sudan
 
+4 settembre
+30 dicembre
+28 marzo
+11 novembre
 25 gennaio
+22 luglio
 9 maggio
 7 settembre
 21 giugno
@@ -1777,15 +1781,15 @@ Sudan
 22 luglio
 20 luglio
 31 maggio
-2 agosto
-31 maggio
-3 settembre
-31 luglio
-2 novembre
 
 Entrata in vigore
 
+2002
+1998
+2002
+2001
 2002 A
+2005 A
 2001 A
 2000
 1999
@@ -1825,13 +1829,13 @@ Entrata in vigore
 2002
 2001 A
 2002
-2002
-2002
-2002 A
-2002 A
-2004 A
 
 16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+20 ottobre
 16 febbraio
 16 febbraio
 16 febbraio
@@ -1866,11 +1870,6 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 31 marzo
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
 16 febbraio
 16 febbraio
 16 febbraio
@@ -1933,6 +1932,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Slovenia
+Spagna
+Sri Lanka
+Sudafrica
+Sudan
 Svezia
 Svizzera
 Tanzania
@@ -1952,6 +1956,11 @@ Venezuela
 Vietnam
 Yemen
 
+2 agosto
+31 maggio
+3 settembre
+31 luglio
+2 novembre
 31 maggio
 9 luglio
 26 agosto
@@ -1974,6 +1983,11 @@ Yemen
 Entrata in vigore
 
 2002
+2002
+2002 A
+2002 A
+2004 A
+2002
 2003
 2002 A
 2002
@@ -1992,6 +2006,11 @@ Entrata in vigore
 2002
 2004 A
 
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
 16 febbraio
 16 febbraio
 16 febbraio
@@ -2029,10 +2048,19 @@ Entrata in vigore
 2005
 2005
 2005
+2005
+2005
+2005
+2005
+2005
 
 * Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi possono
 essere consultati sul sito internet delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti
 presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Il Protocollo non s'applica a Macao, Regione amministrativa speciale (RAS) della Repubblica popolare di Cina.
+b Il Protocollo non s'applica alle Isole Färöer.
+c Il Protocollo non s'applica a Tokelau.
+d Il Protocollo s'applica al Regno in Europa.
 
 28
