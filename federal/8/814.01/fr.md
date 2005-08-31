@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Loi fédérale du 7 octobre 1983 sur la protection de l'environnement (Loi sur la protection de l'environnement, LPE)"
 short: "LPE"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20050801-fr-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20050901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de l’environnement
 814.01
 
 (Loi sur la protection de l’environnement, LPE)
-du 7 octobre 1983 (Etat le 5 juillet 2005)
+du 7 octobre 1983 (Etat le 23 août 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24septies et 24novies, al. 1 et 3, de la constitution1,2
@@ -1040,7 +1040,7 @@ transfrontière ainsi que de l’impact sur l’environnement des possibilités 
 
 40
 
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051]
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051]
 
 15
 
@@ -1785,12 +1785,7 @@ e.
 
 la recherche et la formation.
 
-3 Avant d’édicter des prescriptions ou de conclure des accords internationaux, il
-
-consulte les cantons et les milieux intéressés; en ce qui concerne les substances
-dangereuses pour l’environnement, les dispositions générales sur la procédure de
-consultation sont applicables. Le Département fédéral de l’intérieur peut fixer le taux
-de la taxe d’élimination anticipée (art. 32abis) sans procéder à cette consultation.63
+3 ...63
 
 60
 61
@@ -1805,8 +1800,8 @@ Introduite par le ch. II 2 de l’annexe à la loi du 15 déc. 2000 sur les prod
 en vigueur depuis le 1er août 2005 (RS 813.1; RO 2005 2293).
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le
 1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
-Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 15 déc. 2000 sur les produits
-chimiques, en vigueur depuis le 1er août 2005 (RS 813.1; RO 2005 2293).
+Abrogé par l’art. 12 ch. 2 de la loi du 18 mars 2005 sur la consultation, avec effet au
+1er sept. 2005 (RS 172.061).
 
 814.01
 
@@ -2166,7 +2161,7 @@ procédure administrative89 et la loi fédérale du 16 décembre 1943 d’organi
 judiciaire90.
 2 Les règles de procédure visées à l’art. 41, al. 2 et 3, applicables en cas de recours
 
-contre des décisions, sont réservées. Si les décisions concernent l'utilisation de
+contre des décisions, sont réservées. Si les décisions concernent l’utilisation de
 substances (art. 26 à 29), le recours peut être introduit auprès de la Commission de
 recours en matière de produits chimiques.91 92
 3 Les décisions de l’Office concernant des substances dangereuses pour l’environ-
@@ -2202,7 +2197,7 @@ depuis le 1er avril 1991 (RS 616.1).
 Abrogé par le ch. 18 de l’annexe à la loi du 5 oct. 1990 sur les subventions (RS 616.1).
 RS 172.021
 RS 173.110
-Nouvelle teneur de la phrase selon le ch. 4 de l'annexe à la loi du 21 mars 2003 sur le
+Nouvelle teneur de la phrase selon le ch. 4 de l’annexe à la loi du 21 mars 2003 sur le
 génie génétique, en vigueur depuis le 1er août 2005 (RS 814.91; RO 2005 2601 2293).
 Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 15 déc. 2000 sur les produits
 chimiques, en vigueur depuis le 1er août 2005 (RS 813.1; RO 2005 2293).
@@ -2253,10 +2248,6 @@ ral et le droit cantonal contre les décisions rendues par des autorités canton
 application de la présente loi ou de ses dispositions d’exécution.99
 2 Les cantons ont le même droit de recours lorsque des atteintes émanant d’un canton
 voisin affectent leur territoire.
-3 Les
-
-autorités cantonales de dernière instance doivent communiquer à l’Office,
-immédiatement et sans frais, celles de leurs décisions qui peuvent faire l’objet d’un
 
 94
 95
@@ -2284,8 +2275,13 @@ la simplification des procédures de décision, en vigueur depuis le 1er janv. 2
 
 Protection de l'environnement
 
+3 Les
+
+autorités cantonales de dernière instance doivent communiquer à l’Office,
+immédiatement et sans frais, celles de leurs décisions qui peuvent faire l’objet d’un
 recours administratif devant le Conseil fédéral ou d’un recours de droit administratif
 devant le Tribunal fédéral.100
+
 Art. 57
 
 Droit de recours des communes
@@ -2591,7 +2587,8 @@ sans communiquer au preneur les instructions relatives à leur utilisation
 d.
 
 aura utilisé contrairement aux instructions, des substances de manière telle
-qu’elles-mêmes, leurs dérivés ou leurs déchets pouvaient constituer une menace pour l’environnement ou, indirectement pour l’homme (art. 28);
+qu’elles-mêmes, leurs dérivés ou leurs déchets pouvaient constituer une
+menace pour l’environnement ou, indirectement pour l’homme (art. 28);
 
 e.118 aura contrevenu aux prescriptions sur les substances et les organismes (art. 9,
 29b, al. 2, 29f, 30a, let. b, et 34, al. 1);
@@ -2708,8 +2705,8 @@ autorisée (art. 30e, al. 1);
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RS 814.91).
-125 Abrogée par le ch. 4 de l’annexe à la loi du 21 mars 2003 sur le génie génétique, avec
-effet au 1er janv. 2004 (RS 814.91).
+125 Abrogée par le ch. 4 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
+avec effet au 1er janv. 2004 (RS 814.91).
 126 Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le
 1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
 
@@ -2864,16 +2861,16 @@ Art. 66
 
 Modification de lois fédérales
 
-1. La loi fédérale du 1er juillet 1966 sur la protection de la nature et du
-paysage138 est modifiée comme il suit:
+1. La loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage138
+est modifiée comme il suit:
 Art. 18, al. 1bis et 1ter
 ...
 Art. 21
 ...
 Art. 24, al. 1
 ...
-2. L’arrêté fédéral du 23 décembre 1959 concernant l’emploi de la part ou du
-produit des droits d’entrée sur les carburants destinés aux constructions
+2. L’arrêté fédéral du 23 décembre 1959 concernant l’emploi de la part ou
+du produit des droits d’entrée sur les carburants destinés aux constructions
 routières139 est modifié comme il suit:
 Art. 1
 ...
@@ -2883,6 +2880,12 @@ Art. 10
 ...
 Art. 15, al. 1, let. b
 ...
+3. La loi du 8 octobre 1971 sur la protection des eaux contre la pollution140
+est modifiée comme il suit:
+Art 3 al 1bis
+...
+Art. 5, al. 1
+...
 
 137
 
@@ -2890,6 +2893,8 @@ Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 21 mars 2003 sur le g�
 en vigueur depuis le 1er janv. 2004 (RS 814.91).
 138 RS 451. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 139 [RO 1960 396, 1962 7 art. 4, 1972 604, 1977 2249 ch. I 822. RO 1985 834 art. 39 ch. 1]
+140 [RO 1972 958, 1979 1573 art. 38, 1980 1796, 1982 1961, 1985 660 ch. I 51,
+1991 362 ch. II 402 857 appendice ch. 19, 1992 288 annexe ch. 32. RO 1992 1860 art. 74]
 
 42
 
@@ -2897,12 +2902,6 @@ en vigueur depuis le 1er janv. 2004 (RS 814.91).
 
 Loi fédérale
 
-3. La loi du 8 octobre 1971 sur la protection des eaux contre la pollution140
-est modifiée comme il suit:
-Art 3 al 1bis
-...
-Art. 5, al. 1
-...
 Art. 23, al. 3
 ...
 Art. 27, al. 2
@@ -2923,13 +2922,13 @@ Délai référendaire et entrée en vigueur
 
 Date de l’entrée en vigueur: 1er janvier 1985143
 
-140
+141
+142
+143
 
-[RO 1972 958, 1979 1573 art. 38, 1980 1796, 1982 1961, 1985 660 ch. I 51,
-1991 362 ch. II 402 857 appendice ch. 19, 1992 288 annexe ch. 32. RO 1992 1860 art. 74]
-141 RS 813.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-142 RS 822.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-143 ACF du 12 sept. 1984 (RO 1984 1144)
+RS 813.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RS 822.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+ACF du 12 sept. 1984 (RO 1984 1144)
 
 43
 
