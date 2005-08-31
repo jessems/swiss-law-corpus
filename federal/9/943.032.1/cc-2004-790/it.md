@@ -4,8 +4,8 @@ sr: "943.032.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/790"
 title: "Ordinanza dell'UFCOM del 6 dicembre 2004 sui servizi di certificazione nel campo della firma elettronica"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/790/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-790-20050101-it-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/790/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-790-20050901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della firma elettronica
 
 943.032.1
 
-del 6 dicembre 2004 (Stato 21 dicembre 2004)
+del 6 dicembre 2004 (Stato 16 agosto 2005)
 
 L’Ufficio federale delle comunicazioni,
 visti gli articoli 3 capoverso 2, 4 capoverso 1, 8 e 13 dell’ordinanza
@@ -41,8 +41,8 @@ Commercio
 Allegato
 
 Prescrizioni tecniche e amministrative
-concernenti i servizi di certificazione nel campo della firma
-elettronica2
+concernenti i servizi di certificazione
+nel campo della firma elettronica (2a edizione)2
 
 2
 
@@ -50,4 +50,5 @@ elettronica2
 
 Il testo delle prescrizioni tecniche e amministrative non è pubblicato nella RU.
 Può essere ottenuto presso l’Ufficio federale delle comunicazioni, Rue de l’Avenir 44,
-casella postale, 2501 Bienne.
+casella postale, 2501 Bienne, o scaricato dal sito www.ufcom.ch
+(vedi anche RU 2005 3893).
