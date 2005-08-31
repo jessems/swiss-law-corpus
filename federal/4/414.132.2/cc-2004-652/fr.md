@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/652"
 title: "Ordonnance du 14 juin 2004 sur le contrôle des études menant au bachelor et au master à l'Ecole polytechnique fédérale de Lausanne (Ordonnance sur le contrôle des études à l'EPFL)"
 lang: "fr"
-version: "2004-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20041018/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20041018-fr-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20050901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur le contrôle des études menant au bachelor
 et au master à l’Ecole polytechnique fédérale de Lausanne
 (Ordonnance sur le contrôle des études à l’EPFL)
-du 14 juin 2004 (Etat le 12 octobre 2004)
+du 14 juin 2004 (Etat le 30 août 2005)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne (EPFL),
 vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ
@@ -59,10 +59,8 @@ d.
 
 aux examens des programmes pré-doctoraux et doctoraux;
 
-e.
-
-aux examens de la formation continue, à l’exception de l’art. 8;
-
+e.2 aux examens de la formation continue et de la formation approfondie, à
+l’exception de l’art. 8;
 f.
 
 aux examens sanctionnant les études prévues à l’art. 6, al. 1, let. i.
@@ -70,6 +68,9 @@ aux examens sanctionnant les études prévues à l’art. 6, al. 1, let. i.
 RO 2004 4323
 1
 RS 414.110.37
+2
+Nouvelle teneur selon l'art. 19 ch. 2 de l'O de la direction de l'EPFL du 27 juin 2005 sur la
+formation continue à l'EPFL, en vigueur depuis le 1er sept. 2005 (RS 414.134.2).
 
 1
 
@@ -350,7 +351,7 @@ Consultation des épreuves
 de l’enseignant dans les six mois qui suivent l’examen.
 2 La consultation des épreuves est réglée à l’art. 26 de la loi fédérale du 20 décembre
 
-1968 sur la procédure administrative2.
+1968 sur la procédure administrative3.
 Art. 16
 
 Commissions d’examen
@@ -372,7 +373,7 @@ doyen de la formation menant au bachelor et au master, qui la préside, du direc
 de section et du chef du service académique. Le vice-président pour les affaires académiques en est un invité permanent. Les membres de la conférence des notes peuvent se faire représenter par leur suppléant.
 2 Elle statue sur les cas limites.
 
-2
+3
 
 RS 172.021
 
@@ -391,7 +392,7 @@ pour autrui une évaluation non méritée.
 2 En cas de fraude, de participation à la fraude ou de tentative de fraude, le vice-
 
 président pour les affaires académiques peut décider que la branche concernée est
-non acquise et notée NA. Au surplus, l’ordonnance du 17 septembre 1986 sur la discipline à l’Ecole polytechnique fédérale de Lausanne3 s’applique.
+non acquise et notée NA. Au surplus, l’ordonnance du 17 septembre 1986 sur la discipline à l’Ecole polytechnique fédérale de Lausanne4 s’applique.
 Art. 19
 
 Notification des résultats et communications générales
@@ -414,9 +415,9 @@ Demande de nouvelle appréciation et recours administratif
 1 La décision rendue par le vice-président pour les affaires académiques en vertu de
 
 la présente ordonnance ou de l’ordonnance du 14 juin 2004 sur la formation à
-l’EPFL4 peut faire l’objet d’une demande de nouvelle appréciation dans les dix jours
+l’EPFL5 peut faire l’objet d’une demande de nouvelle appréciation dans les dix jours
 qui suivent sa notification. L’art. 63, al. 1, 3 et 4, de la loi fédérale du 20 décembre
-1968 sur la procédure administrative5 est applicable par analogie à la demande de
+1968 sur la procédure administrative6 est applicable par analogie à la demande de
 nouvelle appréciation.
 2 Elle peut également faire l’objet d’un recours administratif auprès de la commis-
 
@@ -438,9 +439,9 @@ d’examen; il doit toutefois avoir présenté l’ensemble des branches d’exa
 l’issue de la session d’automne.
 2 Le fait de ne pas terminer l’examen propédeutique équivaut à un échec.
 
-3
 4
 5
+6
 
 6
 
@@ -562,7 +563,7 @@ mément à la présente ordonnance et au règlement d’application de la sectio
 4 L’étudiant qui n’a pas acquis les crédits requis dans le délai fixé à l’al. 3, soit dans
 
 les délais fixés aux art. 6, al. 2, 7, al. 3, 8, al. 3, 9, al. 2, et 10, al. 2, de l’ordonnance
-du 14 juin 2004 sur la formation à l’EPFL6, a définitivement échoué au cycle, respectivement au bachelor ou au master.
+du 14 juin 2004 sur la formation à l’EPFL7, a définitivement échoué au cycle, respectivement au bachelor ou au master.
 Art. 30
 
 Répétition
@@ -571,7 +572,7 @@ Répétition
 
 sion ordinaire. Au surplus, une session de rattrapage peut être accordée en vertu de
 l’art. 31.
-6
+7
 
 8
 
@@ -680,7 +681,7 @@ Art. 36
 
 Abrogation du droit en vigueur
 
-L’ordonnance générale du 10 août 1999 sur le contrôle des études à l’Ecole polytechnique fédérale de Lausanne7 est abrogée.
+L’ordonnance générale du 10 août 1999 sur le contrôle des études à l’Ecole polytechnique fédérale de Lausanne8 est abrogée.
 Art. 37
 
 Dispositions transitoires
@@ -705,7 +706,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 18 octobre 2004.
 
-7
+8
 
 10
 
