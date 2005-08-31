@@ -1,0 +1,498 @@
+---
+jurisdiction: "AG"
+number: "587.151"
+title: "Kantonaler Höchsttarif für Kaminfegerarbeiten"
+lang: "de"
+version: "2005-09-01"
+source: "https://www.lexfind.ch/tolv/641/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/147"
+format: "pdf"
+---
+
+587.151
+
+Kantonaler Höchsttarif für Kaminfegerarbeiten
+Vom 25. Oktober 1995
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf § 23 Abs. 2 des Brandschutzgesetzes (Gesetz über den vorbeugenden Brandschutz) vom 21. Februar 1989 1),
+beschliesst:
+§ 1 2)
+Der Richttarif für Kaminfegerarbeiten der Vereinigung kantonaler Feuerversicherungen vom 7. Juni 1995 wird als kantonaler Höchsttarif im
+Sinne von § 23 Abs. 2 des Brandschutzgesetzes 3) bestimmt. Der
+Stundenansatz wird auf Fr. 73.80 (zuzüglich MWSt), die Grundtaxe auf
+15 Minuten festgesetzt. 4) Für die Durchführung der Kaminfegerarbeiten
+ist
+der
+von
+der
+VKF
+und
+dem
+Schweizerischen
+Kaminfegermeisterverband geschaffene Arbeitsrapport zu verwenden.
+§ 2
+Das Aargauische Versicherungsamt stellt den Gemeinden den kantonalen
+Höchsttarif für Kaminfegerarbeiten zu. Er kann in den Gemeinden eingesehen werden.
+§ 3
+Der kantonale Höchsttarif für Kaminfegerarbeiten vom 7. Januar 1991 5)
+sowie der Regierungsratsbeschluss über die Gewährung eines Teue-
+
+1) SAR 585.100
+2) Fassung gemäss Änderung vom 16. Dezember 1998, in Kraft seit 1. Februar
+
+1999 (AGS 1999 S. 33).
+3) SAR 585.100
+4) Fassung gemäss Änderung vom 29. Juni 2005, in Kraft seit 1. September 2005
+
+(AGS 2005 S. 320).
+5) AGS Bd. 13 S. 456 (SAR 587.151)
+
+1
+
+587.151
+
+Höchsttarif Kaminfegerarbeiten
+
+rungszuschlages zum kantonalen Höchsttarif für Kaminfegerarbeiten vom
+19. Januar 1994 1) werden aufgehoben.
+§ 4
+Dieser Beschluss ist in der Gesetzessammlung zu publizieren. Er tritt am
+1. Januar 1996 in Kraft.
+
+1) AGS Bd. 14 S. 538, 556 (SAR 587.152)
+
+2
+
+Höchsttarif Kaminfegerarbeiten
+
+587.151
+
+Anhang
+
+Richttarif
+der Vereinigung Kantonaler Feuerversicherungen für
+Kaminfegerarbeiten vom 7. Juni 1995 1)
+1. Allgemeine Bestimmungen
+Art. 1
+Dieser Richttarif bezweckt die Abgeltung der Leistungen des Kamin- Zweck
+fegers für seine Reinigungsarbeiten sowie die Harmonisierung der kantonalen Kaminfegertarife. Er dient der zuständigen Behörde als Unterlage
+für den Erlass des eigenen Kaminfegertarifes.
+Art. 2
+Dieser Richttarif ordnet die Entschädigung für die dem Kaminfeger- Geltungsbereich
+meister von der zuständigen Behörde übertragenen Reinigungsarbeiten,
+einschliesslich der mit dieser Aufgabe verbundenen Meldung von feuerpolizeilichen Mängeln.
+Art. 3
+Der Kaminfeger hat jene Reinigungsmethode anzuwenden, welche unter Reinigungsden gegebenen Umständen eine fachgemässe Reinigung gewährleistet. In methode
+besonderen Fällen kann die zuständige Behörde die Reinigungsmethode
+vorschreiben.
+
+2. Entschädigung
+Art. 4
+1
+Die Entschädigung für Kaminfegerarbeiten bemisst sich nach Vorgabe- Bemessung der
+zeiten und Grundtaxe oder nach effektivem Zeitaufwand und Grundtaxe. Entschädigung
+2
+Der Stundenansatz wird von der kantonalen Behörde für Meister, Gesellen und Lehrlinge festgelegt.
+3
+Bei der Rechnungsstellung nach Vorgabezeit ist es unerheblich, ob die
+Arbeit durch den Meister, den Gesellen oder den Lehrling ausgeführt
+wird.
+1) Dieser Richttarif ist als kantonaler Höchsttarif im Sinne von § 23 Abs. 2 des
+
+Brandschutzgesetzes (SAR 585.100) bestimmt.
+
+3
+
+587.151
+
+Höchsttarif Kaminfegerarbeiten
+
+4
+
+Tarif nach
+Vorgabezeit
+a) Grundsatz
+
+b) Ausnahme
+
+Tarif nach
+Aufwand
+
+Grundtaxe
+
+Hinzu kommen allfällige Sonderkosten gemäss Art. 14.
+
+Art. 5
+1
+Mit der Vorgabezeit werden die objektbezogenen Reinigungskosten einschliesslich der Benützung von Geräten, Werkzeugen und Maschinen
+abgegolten. Die Vorgabezeiten entsprechen einem durchschnittlichen
+Zeitaufwand bei einem normalen Verschmutzungsgrad.
+2
+Beratung, Inkasso sowie allfällige Feuerpolizeimeldungen gemäss Art. 2
+sind darin eingeschlossen.
+Art. 6
+Wird die Vorgabezeit aus Gründen, die in der Anlage liegen, um mehr als
+20 %, mindestens aber 10 Minuten über- oder unterschritten, so ist nach
+effektivem Zeitaufwand und Grundtaxe abzurechnen (Art. 7).
+Art. 7
+1
+Mit dem Tarif nach effektivem Aufwand werden die Reinigungskosten
+nach Zeitaufwand pro Person im Objekt für die Arbeiten an der Feuerungsanlage, einschliesslich Beratung und Inkasso sowie allfälliger Feuerpolizeimeldungen gemäss Art. 2, abgegolten.
+2
+Der Tarif nach Aufwand darf nur für Arbeiten angewendet werden, für
+die keine feste Vorgabezeit vorgesehen ist (Art. 5 und 6).
+Art. 8
+Mit der Grundtaxe wird ein Teil jener Kosten abgegolten, welche dem
+einzelnen Reinigungsobjekt nicht direkt zugerechnet werden können
+(Arbeitsweg, Reinigungsanzeige, Arbeitsvorbereitung und Arbeitsanweisungen, Feuerpolizei-Rapportwesen, Bereitstellen und Versorgen der
+Geräte, Fahrzeuge, Werkzeuge und Maschinen, Abrechnung, Arbeitspausen und persönliche Reinigung des Kaminfegers gemäss Gesamtarbeitsvertrag).
+2
+Die Grundtaxe darf nur ein Mal pro selbstständigen Haushalt verrechnet
+werden. Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen
+Arbeitsgang gereinigt werden, beträgt die Grundtaxe 4 Minuten pro
+Wohnung, mindestens aber 15 Minuten pro Haus. 1)
+1
+
+1) Fassung gemäss Änderung vom 16. Dezember 1998, in Kraft seit 1. Februar
+
+1999 (AGS 1999 S. 33).
+
+4
+
+Höchsttarif Kaminfegerarbeiten
+
+587.151
+
+Art. 9
+Zusatzarbeiten dürfen nur mit dem Einverständnis von Eigentümer, Mie- Zusatzarbeiten
+a) Grundsatz
+ter oder Vertretern ausgeführt werden. Zusatzarbeiten sind freiwillig.
+Art. 10
+Die alkalische Heizkesselreinigung, die aus Umweltschutz- und Energie- b) Alkalische
+spargründen empfohlen wird, erfolgt nur nach Absprache mit dem Anla- Heizkesselreinigung
+genbesitzer.
+Art. 11
+1
+Für Arbeiten ausserhalb des ordentlichen Turnusses oder des zugeteilten Besondere Fälle
+Gebietes kann die Grundtaxe angemessen erhöht werden.
+2
+Bei Reinigungsarbeiten in Siedlungen abseits von mit Motorfahrzeugen
+befahrbaren Strassen kann die entsprechende Fusswegzeit nach Aufwand
+berechnet werden. Die aufgewendete Zeit ist auf die gereinigten Objekte
+im Verhältnis aufzuteilen. Dasselbe gilt auch für allfällige Fahrbewilligungsgebühren und Transportkosten.
+Art. 12
+Kann die ordentlich angekündigte Reinigung aus Verschulden des Eigen- Unmöglichkeit
+tümers oder des Mieters nicht erfolgen, kann die Grundtaxe verrechnet der Reinigung
+werden.
+Art. 13
+Für vom Kunden angeforderte Arbeiten ausserhalb der ordentlichen Überzeit
+Arbeitszeit sind über die tarifmässig berechneten Taxen hinaus folgende
+Zuschläge zu entrichten:
+Überzeit (18.00–20.00, 06.00–07.00 Uhr)
++ 25 %
+Samstags- und Nachtarbeit (20.00–06.00 Uhr)
++ 50 %
+Sonntagsarbeit
++ 100 %
+Art. 14
+1
+Gesamtarbeitsvertraglich vereinbarte und von der zuständigen Behörde Sonderkosten
+anerkannte Sonderentschädigungen für spezielle Arbeiten (wie Einsteigen
+in Kessel) dürfen zusätzlich verrechnet werden.
+2
+Das für die Reinigung benötigte Verbrauchsmaterial ist im Stundenansatz eingeschlossen. Davon ausgenommen sind die objektbezogenen
+Kosten für Gas, Schlämmmaterial, Konservierungsmittel und dergleichen.
+
+5
+
+587.151
+
+Rechnungsstellung
+
+Höchsttarif Kaminfegerarbeiten
+
+Art. 15
+Der Kaminfeger ist verpflichtet, dem Kunden einen detaillierten Arbeitsrapport auszuhändigen. Dieser enthält den Zeitaufwand, den Rechnungsbetrag und Grundsätze des Tarifs. Reklamationen gegen Rechnungsstellung und Arbeitsausführung sind beim zuständigen Kaminfegermeister
+anzubringen.
+
+3. Schlussbestimmungen
+Art. 16
+Vollzug
+
+Rechtspflege
+
+Die zuständige Behörde 1) kann für die Anwendung dieses Tarifes Weisungen erteilen.
+Art. 17
+Beschwerden bezüglich Anwendung dieses Tarifes sind innert 20 Tagen
+seit erfolgter Rechnungsstellung der zuständigen Behörde 2) unter Beilage
+der Rechnung einzureichen.
+Die Zuständigkeit des Zivilrichters bleibt vorbehalten.
+Art. 18
+Diese Änderung ist in der Gesetzessammlung zu publizieren und tritt am
+1. Januar 1996 in Kraft.
+
+1) Gemeinderat
+2) Gemeinderat
+
+6
+
+587.151
+
+Höchsttarif Kaminfegerarbeiten
+
+Vorgabezeiten
+1. Zentralheizungen
+(inklusive Kamin und Verbindungswege bis zu 3 m Länge)
+Leistung in kW
+
+kcal/h (1 kW = 860 kcal/h)
+
+bis 30
+30,1 – 40
+40,1 – '50
+50,1 – '60
+60,1 – '70
+70,1 – '80
+80,1 – '90
+90,1 – '100
+100,1 – '150
+150,1 – '200
+200,1 – '250
+250,1 – '300
+300,1 – '350
+350,1 – '400
+400,1 – '450
+450,1 – '500
+500,1 – '600
+600,1 – '700
+700,1 – '800
+800,1 – 900
+900,1 – 1'000
+
+bis 25'800
+25'801 – 34'400
+34'401 – 43'000
+43'001 – 51'600
+51'601 – 60'200
+60'201 – 68'800
+68'801 – 77'400
+77'401 – 86'000
+86'001 – 129'000
+129'001 – 172'000
+172'001 – 215'000
+215'001 – 258'000
+258'001 – 301'000
+301'001 – 344'000
+344'001 – 387'000
+387'001 – 430'000
+430'001 – 516'000
+516'001 – 602'000
+602'001 – 688'000
+688'001 – 774'000
+774'001 – 860'000
+
+Vorgabezeit
+in Minuten
+50
+60
+65
+70
+75
+80
+85
+90
+110
+125
+140
+155
+170
+180
+190
+200
+210
+220
+230
+240
+250
+
+Anlagen mit einer Leistung von über 1'000 kW
+
+nach Aufwand
+
+1.1 Zuschlag für Verbrennungshilfen und Einbauten
+bis 5
+in der Heizungsvorgabezeit inbegriffen
+1/10 Heizungsvorgabezeit
+ab 6
+1.2 Reinigen von Filteranlagen
+
+nach Aufwand
+
+7
+
+587.151
+
+Höchsttarif Kaminfegerarbeiten
+
+Vorgabezeit
+in Minuten
+
+2. Kochherd-, Kachel- und Backofenzentralheizungen,
+inklusive drei Züge
+bis 20 kW (17'200 kcal/h)
+ab 20,1 kW (17'201 kcal/h)
+Zuschlag für jeden weiteren Zug
+(2 Züge unter je 50 cm gelten als 1 Zug)
+Zuschlag für Bratöfen
+
+40
+50
+4
+4
+
+3. Heiz-, Sitz-, Trag-, Kachel-, Bade-, Backöfen
+und gleichartige Anlagen
+Grundansatz inklusive ein Zug
+Zuschlag für jeden weiteren Zug
+(2 Züge unter je 50 cm gelten als 1 Zug)
+Zuschlag je Aufsatz
+
+10
+4
+6
+
+4. Lochherde
+Grundansatz inklusive 3 Kochlöcher
+Zuschlag für jedes weitere Kochloch
+(als ein Kochloch gelten auch Bratöfen,
+aushebbare und eingebaute Schiffe und Kochplatten)
+Zuschlag für Warmwasser- und Boilereinbauten
+
+10
+4
+
+4
+
+5. Plattenherde
+bis 30 dm2 Herdoberfläche
+Zuschlag für weitere 10 dm2 je
+Zuschlag für Warmwasser- und Boilereinbauten
+Zuschlag für Bratöfen
+
+16
+4
+4
+4
+
+6. Ölöfen
+bis 10 kW (8'600 kcal/h), 1 Brenner
+ab 10,1 kW (8'601 kcal/h), 1 Brenner
+Zuschlag für Ein- und Ausbau elektrische Zündung
+Verbrennungsluftventilator
+
+8
+
+20
+25
+5
+10
+
+587.151
+
+Höchsttarif Kaminfegerarbeiten
+
+Vorgabezeit
+in Minuten
+
+7. Cheminées, Rauchkammern, Rauchküchen
+und gleichartige Anlagen
+
+nach Aufwand
+
+8. Kamine und Verbindungswege
+Bei Zentralheizungen (Ziff. 1) sind Kontrolle und Reinigung der Kamine
+und bis 3 m lange Verbindungswege in der entsprechenden Vorgabezeit
+eingeschlossen. Längere Verbindungswege werden nach Pos. 8.4 verrechnet.
+Bei allen speziellen Zentralheizungen (Ziff. 2) und Einzelfeuerstellen
+(Ziff. 3–7) werden Kontrolle und Reinigung des Kamins und von über
+3 m langen Verbindungswegen separat berechnet.
+8.1 Kamine
+bis 9,00 m
+Länge
+9,01–15,00 m
+Länge
+15,01 m und mehr Länge
+
+12
+16
+20
+
+8.2 Steigbare Kamine
+Kamine, die zur Reinigung innen
+bestiegen werden müssen
+
+nach Aufwand
+
+8.3 Ausbrennen
+
+nach Aufwand
+
+8.4 Verbindungswege
+3,00–5,00 m
+Länge
+5,01–8,00 m
+Länge
+8,01 m und mehr Länge
+(für die Berechnung gelten zwei Winkel als 1 m Länge)
+
+6
+10
+nach Aufwand
+
+9. Gasfeuerungen
+Feuerungs- und Rauchabzugsanlagen
+
+nach Aufwand
+
+9
+
+587.151
+
+Höchsttarif Kaminfegerarbeiten
+
+Vorgabezeit
+in Minuten
+
+10. Gewerbliche Feuerungsanlagen
+Nicht der Raumheizung dienend, in gewerblichen,
+industriellen und gleichartigen Betrieben
+
+nach Aufwand
+
+11. Kontrollarbeiten
+
+nach Aufwand
+
+12. Grundtaxe 1)
+
+15
+
+13. Reinigung mit alkalischen Hilfsmitteln
+Die Mehrkosten dürfen etwa 50 % der Kosten der mechanischen Reinigung ohne Grundtaxe betragen. In den Kosten sind der zeitliche Mehraufwand, das Material und die Entsorgungskosten eingeschlossen.
+
+14. Stundenansatz (ohne Mehrwertsteuer)
+Personen in Meister-/Gesellenfunktion 2)
+Lehrlinge
+
+Fr. 73.80
+Fr. 24.30
+
+1) Fassung gemäss Änderung vom 16. Dezember 1998, in Kraft seit 1. Februar
+
+1999 (AGS 1999 S. 33).
+2) Fassung gemäss Änderung vom 29. Juni 2005, in Kraft seit 1. September 2005
+
+(AGS 2005 S. 320).
+
+10
