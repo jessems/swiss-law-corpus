@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.110"
 title: "Interkantonale Universitätsvereinbarung"
 lang: "de"
-version: "1998-05-05"
-source: "https://www.lexfind.ch/tolv/47027/de"
+version: "2005-09-01"
+source: "https://www.lexfind.ch/tolv/47038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8840"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ beiten und Entscheidungen und gewähren ihnen Einsitz in die gemeinsamen Gremien
 
 1) SR 414.20
 
-1.7.98
+1.07.2010
 
 1
 
@@ -113,14 +113,13 @@ Für beurlaubte Studierende werden keine Beiträge geleistet.
 
 2
 
-1.7.98
+1.07.2010
 
 Interkantonale Universitätsvereinbarung
 
 427.110
 
 Art. 9
-1
 Die Studierendenzahl wird nach den Kriterien des Schweizerischen Ermittlung der
 Studierendenzahl
 Hochschulinformationssystems des Bundesamts für Statistik ermittelt.
@@ -137,6 +136,7 @@ In Zweifelsfällen entscheidet die Kommission Universitätsvereinbarung
 über die Zuordnung von Studiengängen zu einer Fakultätsgruppe.
 4
 Den Vereinbarungskantonen wird Einsicht in die Namenslisten der Studierenden gewährt, für welche sie Beiträge leisten.
+1
 
 III.
 
@@ -165,7 +165,7 @@ Nichtverein2
 Sie werden an eine Universität erst zugelassen, wenn die Studierenden barungskantonen
 aus Vereinbarungskantonen Aufnahme gefunden haben.
 
-1.7.98
+1.07.2010
 
 3
 
@@ -179,6 +179,26 @@ Ihnen werden zusätzliche Gebühren auferlegt, die mindestens den Beiträgen gem
 IV.
 Beitragshöhe
 
+Beiträge
+
+Art. 12
+1
+Die Pauschalbeiträge pro Studierenden belaufen sich auf:
+FakultätsFakultäts
+Fakultäts
+gruppe I
+gruppe II
+gruppe III
+Ab Studienjahr
+Fr. 10 090
+Fr. 24 430
+Fr. 48 860
+2005/2006 1)
+Je die Hälfte der oben erwähnten Beiträge ist für die Studierenden im
+Wintersemester und im Sommersemester zu entrichten.
+
+2
+
 Abzug für hohe
 Wanderungsverluste
 
@@ -188,38 +208,6 @@ Zahlungspflicht
 Abzug bei hohen
 Studiengebühren
 
-4
-
-Beiträge
-
-Art. 12
-1
-Die Pauschalbeiträge pro Studierenden belaufen sich auf:
-Fakultätsgruppe I
-Fakultätsgruppe II Fakultätsgruppe III
-1999
-Fr. 9 500
-Fr. 17 700
-Fr. 22 700
-2000
-Fr. 9 500
-Fr. 19 467
-Fr. 30 467
-2001
-Fr. 9 500
-Fr. 21 233
-Fr. 38 233
-2002
-Fr. 9 500
-Fr. 23 000
-Fr. 46 000
-2003
-Fr. 9 500
-Fr. 23 000
-Fr. 46 000
-2
-Je die Hälfte der oben erwähnten Beiträge ist für die Studierenden im
-Wintersemester und im Sommersemester zu entrichten.
 Art. 13
 Die Beiträge werden für die Kantone Uri, Wallis und Jura um zehn Prozent, für die Kantone Glarus, Graubünden und Tessin um fünf Prozent
 herabgesetzt.
@@ -243,14 +231,22 @@ bei Null. Das Doktorat im gleichen Fach gilt nicht als Zweitstudium.
 
 Art. 15
 Die Universitätskantone können angemessene individuelle Studiengebühren erheben. Übersteigen diese Gebühren eine von der Kommission Universitätsvereinbarung festgelegte Höchstgrenze, werden die in Artikel 12
-festgelegten Beiträge an den betreffenden Universitätskanton entsprechend gekürzt.
-1.7.98
+
+1) Neue Beiträge ab Studienjahr 2005/2006 gemäss Beschluss der Kommission
+
+IUV vom 15. Februar 2005, gestützt auf Artikel 26
+
+4
+
+1.07.2010
 
 Interkantonale Universitätsvereinbarung
 
-V.
-
 427.110
+
+festgelegten Beiträge an den betreffenden Universitätskanton entsprechend gekürzt.
+
+V.
 
 Vollzug
 
@@ -292,17 +288,17 @@ Art. 20
 Die Kosten des Vollzugs der Vereinbarung werden aus dem Zinsertrag Zinsertrag aus
 den Beiträgen
 finanziert.
-2
-Die Kommission Universitätsvereinbarung kann beschliessen, den Zinsertrag für weitere Aufgaben zu verwenden, die sich aus dem Vollzug der
-Vereinbarung ergeben.
 
-1.7.98
+1.07.2010
 
 5
 
 427.110
 
 Interkantonale Universitätsvereinbarung
+2
+Die Kommission Universitätsvereinbarung kann beschliessen, den Zinsertrag für weitere Aufgaben zu verwenden, die sich aus dem Vollzug der
+Vereinbarung ergeben.
 
 VI.
 Schiedsinstanz
@@ -353,26 +349,28 @@ erklärt haben.
 Art. 26
 1
 Die Kommission Universitätsvereinbarung kann
-a) die Höhe der Beiträge nach Massgabe der Entwicklung der Ausbildungskosten anpassen, erstmalig auf den 1. Januar 2004;
-b) die Höhe der Abzüge für hohe Wanderungsverluste anpassen, soweit
-eine massgebliche Situationsveränderung eintritt, erstmalig auf den 1.
-Januar 2004.
+
 1) SR 173.110
 
 6
 
-1.7.98
+1.07.2010
 
 427.110
 
 Interkantonale Universitätsvereinbarung
+a)
+
+die Höhe der Beiträge nach Massgabe der Entwicklung der Ausbildungskosten anpassen, erstmalig auf den 1. Januar 2004;
+b) die Höhe der Abzüge für hohe Wanderungsverluste anpassen, soweit
+eine massgebliche Situationsveränderung eintritt, erstmalig auf den 1.
+Januar 2004.
+2
 Die Anpassung der Beiträge darf die Teuerung nach Massgabe des Landesindexes der Konsumentenpreise nicht überschreiten.
 3
 Dem Beschluss müssen mindestens fünf Mitglieder zustimmen.
 4
 Die Kommission Universitätsvereinbarung hat ihren Beschluss mindestens zweieinhalb Jahre vor dem Inkrafttreten mitzuteilen.
-2
-
 Art. 27
 Kündigt ein Kanton die Vereinbarung, bleiben seine Verpflichtungen aus Weiterdauer der
 dieser Vereinbarung bezüglich der zum Zeitpunkt des Austritts immatri- Verpflichtungen
@@ -390,6 +388,6 @@ Der Sekretär: (Moritz Arnet)
 Der Präsident: (Franz Marty)
 Der Sekretär: (Kurt Stalder)
 
-1.7.98
+1.07.2010
 
 7
