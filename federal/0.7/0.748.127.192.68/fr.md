@@ -4,8 +4,8 @@ sr: "0.748.127.192.68"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (avec annexe et acte final)"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20040601-fr-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20050901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 15 juin 2004)
+(Etat le 18 octobre 2005)
 
 La Confédération suisse, ci-après dénommée «la Suisse»,
 la Communauté européenne, ci-après dénommée «la Communauté»,
@@ -639,9 +639,11 @@ Règlement du 23 juillet 1992 sur les tarifs passagers et de fret aérien.
 
 14
 
-Mise à jour selon les art. 1 à 3 de la D no 1/2004 du Comité des transports aériens communauté/Suisse du 6 avril 2004 (RO 2004 2895) et les art. 1 et 2 de la D no 3/2004 du
-Comité des transports aériens Communauté/Suisse du 22 avril 2004, en vigueur depuis le
-1er juin 2004 (RO 2004 2899).
+Mise à jour selon les art. 1 à 3 de la D no 1/2004 du Comité des transports aériens
+communauté/Suisse du 6 avril 2004 (RO 2004 2895), les art. 1 et 2 des D no 3/2004 du
+Comité des transports aériens Communauté/Suisse du 22 avril 2004 (RO 2004 2899) et
+n° 1/2005 du Comité des transports aériens du 12 juillet 2005, en vigueur pour la Suisse
+depuis le 1er sept. 2005 (RO 2005 4767).
 
 Transport aérien - Ac. avec la CE
 
@@ -757,8 +759,7 @@ poursuites et d’exécution dans les domaines du droit des transports et de la 
 No 3975/87
 Règlement du Conseil du 14 décembre 1987 déterminant les modalités d’application
 des règles de concurrence applicables aux entreprises de transports aériens, tel que
-modifié par le règlement n° 1284/91 du Conseil du 14 mai 1991 (art. 1) et par le
-règlement n° 2410/92 du Conseil du 23 juillet 1992 (art. 1).
+modifié par le règlement n° 1284/91 du Conseil du 14 mai 1991 (art. 1) et par le règlement n° 2410/92 du Conseil du 23 juillet 1992 (art. 1).
 (Art. 1–7, 8, par. 1 et 2, 9–11, 12, par. 2, 4, 5, 13, par. 1, 2, 14–19)
 
 17
@@ -866,7 +867,37 @@ Directive du Conseil du 21 novembre 1994 établissant les principes fondamentaux
 régissant les enquêtes sur les accidents et les incidents dans l’aviation civile.
 (Art. 1–13)
 
-5. Divers
+5. Sûreté aérienne
+N° 2320/2002
+Règlement (CE) du Parlement européen et du Conseil, du 16 décembre 2002, relatif
+à l’instauration de règles communes dans le domaine de la sûreté de l’aviation civile,
+tel que modifié par le règlement (CE) n° 849/2004 du Parlement européen et du
+Conseil, du 29 avril 2004.
+(Art. 1–8, 10–13)
+N° 622/2003
+Règlement (CE) de la Commission, du 4 avril 2003, fixant des mesures pour la mise
+en œuvre des règles communes dans le domaine de la sûreté aérienne, tel que modifié par le règlement (CE) n° 68/2004 de la Commission, du 15 janvier 2004.
+N° 1217/2003
+Règlement (CE) de la Commission, du 4 juillet 2003, arrêtant les spécifications
+communes des programmes nationaux de contrôle de la qualité en matière de sûreté
+de l’aviation civile.
+
+20
+
+Transport aérien - Ac. avec la CE
+
+0.748.127.192.68
+
+N° 1486/2003
+Règlement (CE) de la Commission, du 22 août 2003, définissant les modalités des
+inspections effectuées par la Commission dans le domaine de la sûreté de l’aviation
+civile.
+(Art. 1–13, 15–18)
+N° 1138/2004
+Règlement (CE) de la Commission, du 21 juin 2004, établissant une définition
+commune des parties critiques des zones de sûreté à accès réglementé dans les aéroports.
+
+6. Divers
 No 90/314
 Directive du Conseil du 13 juin 1990 concernant les voyages, vacances et circuits à
 forfait.
@@ -875,11 +906,11 @@ No 93/13
 Directive du Conseil du 5 avril 1993 concernant les clauses abusives dans les contrats conclus avec les consommateurs.
 (Art. 1–11)
 
-20
+21
 
 0.748.127.192.68
 
-Transport aérien - Ac. avec la CE
+Aviation
 
 Acte final
 
@@ -908,11 +939,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-21
+22
+
+Transport aérien - Ac. avec la CE
 
 0.748.127.192.68
-
-Aviation
 
 Déclaration commune
 concernant les Accords avec les pays tiers
@@ -962,14 +993,14 @@ la formule de l’art. 100 de l’accord EEE10.
 9
 10
 
-22
-
 RS 0.632.401.2
 FF 1992 IV 655
 
-Transport aérien - Ac. avec la CE
+23
 
 0.748.127.192.68
+
+Aviation
 
 Déclaration de la Suisse
 relative à une éventuelle modification du statut de la CJCE
@@ -980,10 +1011,4 @@ analogue au présent Accord, de plaider devant la Cour de justice des Communaut�
 européennes, une telle modification prévoie également la possibilité, pour les avocats suisses exerçant devant les tribunaux suisses, de plaider devant la Cour de justice des Communautés européennes pour des questions soumises à cette Cour en
 vertu du présent Accord.
 
-23
-
-0.748.127.192.68
-
 24
-
-Aviation

@@ -4,8 +4,8 @@ sr: "0.748.127.192.68"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (con allegato e atto finale)"
 lang: "it"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20040601-it-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20050901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 15 giugno 2004)
+(Stato 18 ottobre 2005)
 
 La Confederazione Svizzera, in seguito denominata «Svizzera», e
 la Comunità europea, in seguito denominata «Comunità»,
@@ -69,8 +69,8 @@ comunicate alla Svizzera. Su richiesta di una delle parti contraenti, le consegu
 di queste ultime sentenze e decisioni saranno determinate dal Comitato misto al fine
 di assicurare la corretta attuazione del presente Accordo.
 Art. 2
-Le disposizioni del presente Accordo e del suo allegato si applicano solo nella
-misura in cui concernono il trasporto aereo o materie direttamente connesse al trasporto aereo secondo quanto disposto dall’allegato del presente Accordo.
+Le disposizioni del presente Accordo e del suo allegato si applicano solo nella misura in cui concernono il trasporto aereo o materie direttamente connesse al trasporto
+aereo secondo quanto disposto dall’allegato del presente Accordo.
 
 Capo 2
 Disposizioni generali
@@ -78,8 +78,7 @@ Art. 3
 Nel campo di applicazione del presente Accordo e fatte salve disposizioni speciali in
 esso contenute, è vietata ogni discriminazione in base alla nazionalità.
 Art. 4
-Nel campo di applicazione del presente Accordo, fatte salve le disposizioni del
-regolamento (CEE) del Consiglio n. 2407/92, così come richiamato dall’allegato del
+Nel campo di applicazione del presente Accordo, fatte salve le disposizioni del regolamento (CEE) del Consiglio n. 2407/92, così come richiamato dall’allegato del
 presente regolamento, è vietata qualsiasi restrizione alla libertà di stabilimento dei
 cittadini di uno Stato membro della CE o della Svizzera nel territorio di ciascuno di
 tali Stati. Tale principio si applica anche alla costituzione di agenzie, succursali e
@@ -123,8 +122,7 @@ altre condizioni di transazione;
 
 b)
 
-limitare o controllare la produzione, gli sbocchi, lo sviluppo tecnico o gli
-investimenti;
+limitare o controllare la produzione, gli sbocchi, lo sviluppo tecnico o gli investimenti;
 
 c)
 
@@ -436,18 +434,16 @@ a)
 
 sulle questioni di trasporto aereo trattate nell’ambito di organizzazioni internazionali, e
 
-b)
-
-sui vari aspetti dei possibili sviluppi delle relazioni tra le parti contraenti e i
-paesi terzi nel settore del trasporto aereo, nonché sull’applicazione di ele-
-
 9
 
 0.748.127.192.68
+b)
 
 Aviazione
 
-menti significativi di accordi bilaterali o multilaterali conclusi in questo settore.
+sui vari aspetti dei possibili sviluppi delle relazioni tra le parti contraenti e i
+paesi terzi nel settore del trasporto aereo, nonché sull’applicazione di elementi significativi di accordi bilaterali o multilaterali conclusi in questo settore.
+
 Le consultazioni devono tenersi entro un mese dalla data della richiesta o non appena possibile nei casi urgenti.
 Art. 25
 1. I principali obiettivi delle consultazioni previste dall’articolo 24, lettera a) sono i
@@ -643,27 +639,29 @@ in materia di aviazione civile
 n. 2407/92
 Regolamento del Consiglio, del 23 luglio 1992, sul rilascio delle licenze ai vettori
 aerei.
-(Art. 1-18)
+(Art. 1–18)
 (Per quanto riguarda l’applicazione dell’articolo 13, paragrafo 3, il rinvio all’articolo
 169 del trattato CE va inteso come rinvio alle procedure applicabili del presente
 Accordo.)
 n. 2408/92
 Regolamento del Consiglio, del 23 luglio 1992, sull’accesso dei vettori aerei della
 Comunità alle rotte intracomunitarie.
-(Art. 1-10, 12-15)
+(Art. 1–10, 12–15)
 (Gli allegati saranno modificati per includervi gli aeroporti svizzeri.)
 n. 2409/92
 Regolamento del Consiglio, del 23 luglio 1992, sulle tariffe aeree per il trasporto di
 passeggeri e di merci.
-(Art. 1-11)
+(Art. 1–11)
 
 8
 
 14
 
-Aggiornato dagli art. 1a 3 della Dec. n° 1/2004 del Comitato per il trasporto aereo Comunità/Svizzera del 6 apr. 2004 (RU 2004 2895) e dagli art. 1e 2 della Dec. n° 3/2004 del Comitato
-per il trasporto aereo Comunità/Svizzera del 22 apr. 2004, in vigore dal 1° giu. 2004 (RU
-2004 2988).
+Aggiornato dagli art. 1 a 3 della Dec. n° 1/2004 del Comitato per il trasporto aereo
+Comunità/Svizzera del 6 apr. 2004 (RU 2004 2895), dagli art. 1 e 2 della Dec. n° 3/2004 del
+Comitato per il trasporto aereo Comunità/Svizzera del 22 apr. 2004 (RU 2004 2988) e
+n° 1/2005 del Comitato per il trasporto aereo Comunità/Svizzera del 12 lug. 2005,
+in vigore per la Svizzera dal 1° set. 2005 (RU 2005 4767).
 
 Trasporto aereo - Acc. con la CE
 
@@ -671,12 +669,12 @@ Trasporto aereo - Acc. con la CE
 
 n. 295/91
 Regolamento del Consiglio, del 4 febbraio 1991, che stabilisce norme comuni relative ad un sistema di compensazione per negato imbarco nei trasporti aerei di linea.
-(Art. 1-9)
+(Art. 1–9)
 n. 2299/89
 Regolamento del Consiglio, del 24 luglio 1989, relativo ad un codice di comportamento in materia di sistemi telematici di prenotazione, così come modificato dal
 regolamento del Consiglio n. 3089/93 e dal regolamento n. 323/1999 del Consiglio,
 dell’8 febbraio 1999.
-(Art. 1 - 22)
+(Art. 1 – 22)
 2002/30/CE
 Direttiva del Parlamento europeo e del Consiglio, del 26 marzo 2002, che istituisce
 norme e procedure per l’introduzione di restrizioni operative ai fini del contenimento
@@ -704,7 +702,7 @@ periodo di attuazione previsto dalla direttiva per gli Stati membri della Comuni
 n. 80/51
 Direttiva del Consiglio, del 20 dicembre 1979, per la limitazione delle emissioni sonore
 degli aeromobili subsonici, così come modificata dalla direttiva 83/206/CEE.
-(Art. 1-9)
+(Art. 1–9)
 15
 
 0.748.127.192.68
@@ -713,27 +711,27 @@ Aviazione
 
 n. 89/629
 Direttiva del Consiglio, del 4 dicembre 1989, sulla limitazione delle emissioni sonore degli aerei subsonici civili a reazione.
-(Art. 1-8)
+(Art. 1–8)
 n. 92/14
 Direttiva del Consiglio, del 2 marzo 1992, sulla limitazione dell’utilizzazione degli
 aerei disciplinati dell’allegato 16 della convenzione sull’aviazione civile internazionale, volume 1, parte II, capitolo 2, seconda edizione (1988).
-(Art. 1-11)
+(Art. 1–11)
 n. 91/670
 Direttiva del Consiglio, del 16 dicembre 1991, concernente l’accettazione reciproca
 delle licenze per l’esercizio di funzioni nel settore dell’aviazione civile.
-(Art. 1-8)
+(Art. 1–8)
 n. 95/93
 Regolamento del Consiglio, del 18 gennaio 1993, relativo a norme comuni per
 l’assegnazione di bande orarie negli aeroporti della Comunità.
-(Art. 1-12)
+(Art. 1–12)
 n. 96/67
 Direttiva del Consiglio, del 15 ottobre 1996, relativa all’accesso al mercato dei servizi di
 assistenza a terra negli aeroporti della Comunità.
-(Art. 1-9, 11-23, 25)
+(Art. 1–9, 11–23, 25)
 n. 2027/97
 Regolamento del Consiglio, del 9 ottobre 1997, sulla responsabilità del vettore aereo in
 caso di incidenti.
-(Art. 1-8)
+(Art. 1–8)
 
 2. Regole di concorrenza
 Ogni rinvio contenuto negli atti seguenti agli articoli 81 e 82 del trattato va inteso come
@@ -742,7 +740,7 @@ n. 17/62
 Regolamento del Consiglio del 6 febbraio 1962 di applicazione degli articoli 81 e 82 del
 trattato, così come modificato dal regolamento n. 59, dal regolamento (CEE) n. 118/63,
 dal regolamento (CEE) n. 2822/71 e dal regolamento (CE) n. 1216/1999 del Consiglio, del 10 giugno 1999.
-(Art. 1-9, 10, par. 1- 2, 11-14, 15 par. 1-2, par. 4-6, 16, par. 1-2, 17-24)
+(Art. 1–9, 10, par. 1– 2, 11–14, 15 par. 1–2, par. 4–6, 16, par. 1–2, 17–24)
 
 16
 
@@ -753,33 +751,33 @@ Trasporto aereo - Acc. con la CE
 n. 141/62
 Regolamento del Consiglio, del 26 novembre 1962, relativo alla non applicazione
 del regolamento n. 17 del Consiglio al settore dei trasporti, come modificato dai regolamenti nn. 165/65/CEE e 1002/67/CEE.
-(Art. 1-3)
+(Art. 1–3)
 n. 3385/94
 Regolamento della Commissione, del 21 dicembre 1994, relativo alla forma, al contenuto e alle altre modalità delle domande e delle notificazioni presentate in forza
 del regolamento n. 17 del Consiglio.
-(Art. 1-5)
+(Art. 1–5)
 n. 99/63
 Regolamento della Commissione del 25 luglio 1963 relativo alle audizioni previste
 all’articolo 19, paragrafi 1 e 2, del regolamento n. 17 del Consiglio.
-(Art. 1-11)
+(Art. 1–11)
 n. 2988/74
 Regolamento del Consiglio, del 26 novembre 1974, relativo alla prescrizione in
 materia di azioni e di esecuzione nel settore del diritto dei trasporti e della concorrenza della Comunità economica europea.
-(Art. 1-7)
+(Art. 1–7)
 n. 3975/87
 Regolamento del Consiglio del 14 dicembre 1987 relativo alle modalità di applicazione delle regole di concorrenza alle imprese di trasporti aerei, così come modificato dal regolamento n. 1284/91 del Consiglio, del 14 maggio 1991, (art. 1) e dal
 regolamento n. 2410/92 del Consiglio, del 23 luglio 1992 (art. 1).
-(Art. 1-7, 8, par. 1-2, 9-11, 12 par.1-2, par. 4-5, 13 par. 1-2, 14-19)
+(Art. 1–7, 8, par. 1–2, 9–11, 12 par.1–2, par. 4–5, 13 par. 1–2, 14–19)
 n. 3976/87
 Regolamento del Consiglio, del 14 dicembre 1987, relativo all’applicazione dell’articolo 81, paragrafo 3 del trattato a talune categorie di accordi e pratiche concordate
 nel settore dei trasporti aerei, così come modificato dal regolamento n. 2344/90 del
 Consiglio, del 24 luglio 1990, (art. 1) e dal regolamento n. 2411/92 del Consiglio,
 del 23 luglio 1992 (art. 1).
-(Art. 1-5, 7)
+(Art. 1–5, 7)
 n. 3652/93*
 Regolamento della Commissione, del 22 dicembre 1993, relativo all’applicazione
 dell’articolo 81, paragrafo 3 del trattato CE ad alcune categorie di accordi fra imprese sui sistemi telematici di prenotazione per i servizi di trasporto aereo.
-(Art. 1-15)
+(Art. 1–15)
 *
 
 Scaduto, ma da utilizzare a fini di orientamento politico sino all’adozione del regolamento
@@ -792,26 +790,22 @@ che lo sostituirà.
 Aviazione
 
 n. 1617/93
-Regolamento della Commissione, del 25 giugno 1993, relativo all’applicazione dell’articolo 81, paragrafo 3 del Trattato CEE ad alcune categorie di accordi, decisioni e
-pratiche concordate aventi per oggetto, sui servizi aerei di linea, la programmazione
-congiunta e il coordinamento degli orari, gli esercizi congiunti, le consultazioni sulle
-tariffe per i passeggeri e le merci e l’assegnazione di bande orarie negli aeroporti,
-così come modificato dal regolamento (CE) n. 1523/96 della Commissione, del 24
-luglio 1996, (art. 1 e 2), dal regolamento (CE) n. 1083/99 della Commissione, del
-26 maggio 1999, dal regolamento (CE) n. 1324/2001 della Commissione, del
-29 giugno 2001 e dal regolamento (CE) n. 1105/2002 della Commissione, del 25
+Regolamento della Commissione, del 25 giugno 1993, relativo all’applicazione
+dell’articolo 81, paragrafo 3 del Trattato CEE ad alcune categorie di accordi, decisioni e pratiche concordate aventi per oggetto, sui servizi aerei di linea, la programmazione congiunta e il coordinamento degli orari, gli esercizi congiunti, le consultazioni sulle tariffe per i passeggeri e le merci e l’assegnazione di bande orarie negli
+aeroporti, così come modificato dal regolamento (CE) n. 1523/96 della Commissione, del 24 luglio 1996, (art. 1 e 2), dal regolamento (CE) n. 1083/99 della Commissione, del 26 maggio 1999, dal regolamento (CE) n. 1324/2001 della Commissione,
+del 29 giugno 2001 e dal regolamento (CE) n. 1105/2002 della Commissione, del 25
 giugno 2002.
-(Art. 1-7)
+(Art. 1–7)
 Ai fini dell’accordo le disposizioni del regolamento si intendono adattate come in
 appresso.
 La Svizzera applica il regolamento dopo un periodo di transizione di durata pari
 al periodo di attuazione previsto dal regolamento per gli Stati membri della Comunità.
 n. 4261/88
 Regolamento della Commissione del 16 dicembre 1988 relativo alle denunce, domande e audizioni previste dal regolamento (CEE) n. 3975/87.
-(Art. 1-14)
+(Art. 1–14)
 n. 4064/89
 Regolamento del Consiglio, del 21 dicembre 1989, relativo al controllo delle operazioni di concentrazione tra imprese.
-(Art. 1-8, 9, par. 1-8 , 10-18, 19, par. 1- 2, 20-23)
+(Art. 1–8, 9, par. 1–8 , 10–18, 19, par. 1– 2, 20–23)
 n. 1310/97
 Regolamento del Consiglio, del 30 giugno 1997, che modifica il regolamento (CEE)
 n. 4064/89 relativo al controllo delle operazioni di concentrazione tra imprese.
@@ -819,11 +813,11 @@ n. 4064/89 relativo al controllo delle operazioni di concentrazione tra imprese.
 n. 3384/94
 Regolamento della Commissione, del 21 dicembre 1994, relativo alle notificazioni,
 ai termini e alle audizioni di cui al regolamento (CEE) n. 4064/89 del Consiglio relativo al controllo delle operazioni di concentrazione tra imprese.
-(Art. 1-23)
+(Art. 1–23)
 n. 80/723
 Direttiva della Commissione, del 25 giugno 1980, relativa alla trasparenza delle relazioni finanziarie fra gli Stati membri e le loro imprese pubbliche, modificata dalla
 direttiva n. 85/413 della Commissione, del 24 luglio 1985. (Art. 1–3)
-(Art. 1-9)
+(Art. 1–9)
 
 18
 
@@ -845,11 +839,11 @@ contenuto ed alle altre modalità delle domande e delle notificazioni di cui ai 
 n. 3922/91
 Regolamento del Consiglio, del 16 dicembre 1991, concernente l’armonizzazione di
 regole tecniche e di procedure amministrative nel settore dell’aviazione civile.
-(Art. 1-3, Articolo 4 par. 2, 5-11, 13)
+(Art. 1–3, Articolo 4 par. 2, 5–11, 13)
 n. 93/65
 Direttiva del Consiglio relativa alla definizione e all’utilizzazione di specifiche tecniche compatibili per l’acquisto di apparecchiature e di sistemi per la gestione del
 traffico aereo.
-(Art. 1-5, 7-10)
+(Art. 1–5, 7–10)
 (L’allegato dovrebbe essere adattato in modo da includere «Swisscontrol» ed ogni
 altra organizzazione svizzera coperta dall’art. 5.)
 n. 97/15
@@ -857,27 +851,52 @@ Direttiva della Commissione, del 25 marzo 1997, che adotta le norme Eurocontrol 
 modifica la direttiva del Consiglio 93/65/CEE relativa alla definizione e all’utilizzazione
 di specifiche tecniche compatibili per l’acquisto di apparecchiature e di sistemi per la
 gestione del traffico aereo.
-(Art. 1-4, 6)
+(Art. 1–4, 6)
 
 4. Sicurezza aerea
 n. 94/56/CE
 Direttiva del Consiglio, del 21 novembre 1994, che stabilisce i principi fondamentali
 in materia di inchieste su incidenti e inconvenienti nel settore dell’aviazione civile.
-(Art. 1-13)
+(Art. 1–13)
 19
 
 0.748.127.192.68
 
 Aviazione
 
-5. Altri
+5. Sicurezza dell’aviazione
+n. 2320/2002
+Regolamento (CE) del Parlamento europeo e del Consiglio, del 16 dicembre 2002,
+che istituisce norme comuni per la sicurezza dell’aviazione civile, modificato dal
+regolamento (CE) n. 849/2004 del Parlamento europeo e del Consiglio, del 29 aprile
+2004.
+(Articoli 1–8, 10–13)
+n. 622/2003
+Regolamento (CE) della Commissione, del 4 aprile 2003, che stabilisce talune
+misure di applicazione delle norme di base comuni sulla sicurezza dell’aviazione,
+modificato dal regolamento (CE) n. 68/2004 della Commissione, del 15 gennaio
+2004.
+n. 1217/2003
+Regolamento (CE) della Commissione, del 4 luglio 2003, recante specifiche comuni
+per i programmi nazionali per il controllo di qualità della sicurezza dell’aviazione
+civile.
+n. 1486/2003
+Regolamento (CE) della Commissione, del 22 agosto 2003, che istituisce procedure
+per lo svolgimento di ispezioni della Commissione nel settore della sicurezza
+dell’aviazione civile.
+(Articoli 1–13, 15–18)
+n. 1138/2004
+Regolamento (CE) della Commissione, del 21 giugno 2004, che stabilisce una
+definizione comune delle parti critiche delle aree sterili degli aeroporti.
+
+6. Altri
 n. 90/314
 Direttiva del Consiglio, del 13 giugno 1990, concernente i viaggi, le vacanze ed i
 circuiti tutto compreso.
-(Art. 1-10)
+(Art. 1–10)
 n. 93/13
 Direttiva del Consiglio, del 5 aprile 1993, concernente le clausole abusive nei contratti stipulati con i consumatori.
-(Art. 1-11)
+(Art. 1–11)
 
 20
 
