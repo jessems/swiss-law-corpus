@@ -1,0 +1,232 @@
+---
+jurisdiction: "AG"
+number: "723.112"
+title: "Regulativ zur Vollziehungsverordnung über die Grundbuchvermessung"
+lang: "de"
+version: "2005-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/723.112/versions/875/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/91"
+format: "lexwork"
+---
+
+723.112
+
+Regulativ zur Vollziehungsverordnung über die Grundbuchvermessung
+
+Vom 17.10.1921 (Stand 01.09.2005)
+
+Der Regierungsrat des Kantons Aargau
+
+beschliesst:
+
+# 1. Allgemeines und Organisation
+
+###### § 1
+
+<sup>1</sup> Vor Beginn der Arbeiten einer Grundbuchvermessung sind die Ausführungsorgane durch den Kantonsgeometer und den zuständigen Grundbuchverwalter über die Durchführung der Dienstbarkeitsbereinigung, Vermarkung, Vermessung und Grundbuchanlage eingehend zu instruieren.
+
+<sup>2</sup> Der ausführende Grundbuchgeometer hat sich unmittelbar nach Vertragsabschluss mit den staatlichen Organen (Vermessungsamt, Kreisingenieur, Wasserbauamt, Kreisforstamt) betreffend die Vermessung des öffentlichen Gutes in Verbindung zu setzen und deren Weisungen zu befolgen.
+
+# 2. Vermarkung
+
+###### § 2
+
+<sup>1</sup> Anstände, die sich bei Grenzbereinigungen gemäss § 14 der Grossratsverordnung über die Grundbuchvermessung vom 5. März 1915[^1] ergeben, sind nach den gesetzlichen Bestimmungen über die Grundbuchvermessung zu erledigen. Bei derartigen Regulierungen ist in der Regel eine Stipulation nicht notwendig. Wie bei den Güterregulierungen sollen die Grundstückblätter nachher den neuen Grundbuchplänen angepasst werden. Insofern aber Grenzverschiebungen nicht durch Landaustausch ausgeglichen werden können, sondern Geldentschädigungen eintreten müssen, so dürfen letztere nur mit Zustimmung der Grundpfandgläubiger dem Grundeigentümer ausgehändigt werden.
+
+###### § 3
+
+<sup>1</sup> Bei schwierigen Grenz- und Dienstbarkeitsverhältnissen, wie z.B. bei Stockwerkseigentum usw., ist zur Grenzbestimmung der Grundbuchverwalter beizuziehen.
+
+###### § 4
+
+<sup>1</sup> Wasserläufe sind nur zu vermarken, wenn solche korrigiert sind, und im Übrigen als selbstständige Parzellen im Plan nur auszuscheiden, wenn sie von gewisser Bedeutung sind und eine Breite besitzen, die im Grundbuchplan noch gut dargestellt werden kann. Das kantonale Vermessungsamt und Wasserbauamt haben darüber zu entscheiden. Sie sind vor Beginn der Aufnahme darum anzugehen.
+
+<sup>2</sup> Für den Neueintrag der Parzelle eines unkorrigierten Gewässers im Grundbuch und die Nachführung ihrer Grenzen gilt das rechtskräftige Vermessungswerk als Rechtstitel. \*
+
+###### § 5
+
+<sup>1</sup> Wirtschaftlich einheitliche Grundstücke, die von derartigen Wasserläufen oder von ausgemarkten Wegen bzw. Strassen durchschnitten werden und deshalb im Vermessungswerk mehrere Parzellen-Nummern erhalten, können im Grundbuch auf Kollektivblättern aufgenommen werden.
+
+###### § 6
+
+<sup>1</sup> Parzellierte Privatwaldungen dürfen nicht vermarkt und vermessen werden, bevor die Wirtschaftlichkeit der Vermessung und die Möglichkeit der Zusammenlegung im Sinne von Art. 26 des eidgenössischen Forstgesetzes[^2] und § 30[^3] des Flurgesetzes durch den zuständigen Kreisförster geprüft ist.
+
+<sup>2</sup> Über die Durchführung der Vermessung entscheidet die kantonale Vermessungsbehörde.
+
+###### § 7
+
+<sup>1</sup> Die Bereinigung und Verpflockung der Eigentumsgrenzen soll in der Regel in Regie erfolgen, der Steinsatz dagegen im Akkord unter der direkten Aufsicht der Ausführungskommission und der Oberleitung durch den ausführenden Geometer.
+
+<sup>2</sup> Walddurchhiebe sind, wo sie nicht vermieden werden können, nach Möglichkeit einzuschränken; die Grundbesitzer sind jeweilen vorher davon zu verständigen.
+
+###### § 8
+
+<sup>1</sup> Die Vermarkung soll eine gute und dauerhafte sein. Die Marksteine sind beim Setzen mit steinigem Material gut zu verspannen und sollen in der Regel in Dörfern und der offenen Flur höchstens 10 cm aus dem Boden ragen. Die Marksteine der Land- und Ortsverbindungsstrassen sollen mit dem ganzen behauenen Kopf aus dem Boden ragen. Bei Einfahrten, öffentlichen Plätzen usw. sind die Marksteine bodeneben zu setzen. Die Entfernung der Grenzzeichen soll in der Regel nicht über 100 m betragen. Steine von historischer Bedeutung sind ins Vermessungswerk aufzunehmen, auch wenn sie ihre Bedeutung als Grenzzeichen verloren haben.
+
+###### § 9
+
+<sup>1</sup> Für die Vermarkung der Land- und Ortsverbindungsstrassen sind folgende Weisungen zu beachten:
+
+- a) Für die Landstrassen dürfen nur dauerhafte Steine von mindestens 16–20 cm Querschnitt, 90 cm Länge, stumpfer First und guter Standfläche und für die Ortsverbindungsstrassen solche von 15–18 cm Querschnitt, 80–90 cm Länge, stumpfer First und breiter Standfläche verwendet werden.
+- b) Die Entfernung der Steine soll in Geraden:
+  -  bei Wiesen und schwacher Parzellierung
+  -  bei Ackerland und starker Parzellierung sowie in Dörfern
+- c) Die Strassengräben sind zum Strassengebiet zu vermarken, desgleichen Einschnitts- und Dammböschungen, sofern sie unproduktiv sind oder für den Abtreter keinen Wert haben oder auch zum Unterhalt der Strasse notwendig sind.
+- d) Stützmauern, die die Strasse stützen, sind zum Strassengebiet, Futtermauern dagegen in der Regel zum anstossenden Land zu schlagen.
+- e) Wenn es ohne Nachteile für die Strassenvermarkung geht, so sind die Strassensteine gleichzeitig in die Grundstücksgrenzen zu setzen.
+- f) Kiesbehälter mit rechtwinklig auf die Strasse stossenden Grenzen sind in der Regel nur an den beiden äussern Ecken zu vermarken; in der Planzeichnung sind sie zum Strassengebiet zu schlagen.
+
+###### § 10
+
+<sup>1</sup> Nach durchgeführter Verpflockung sind dem Grundbuchamt die Vermarkungskrokis mit den eingezeichneten Wegrechten zur rechtlichen Prüfung der Vermarkung und der Dienstbarkeiten vorzulegen.
+
+# 3. Aufnahme und Ausarbeitung der Vermessungswerke
+
+###### § 11
+
+<sup>1</sup> Über die Aufnahme und Zeichnung der Wässerungsrechte ist das Kreisschreiben der Justiz- und Baudirektion Nr. 3023 vom 12. Februar 1918 massgebend.
+
+<sup>2</sup> Hinsichtlich der Vermessung und Nachführung von Bundesbahngebiet sind jeweilen vorgängig die Weisungen der SBB bzw. des kantonalen Vermessungsamtes einzuholen.
+
+###### § 12
+
+<sup>1</sup> Bei Kreuzungen von Staats- und Gemeindestrassen mit Gewässern, die öffentliches Gut des Staates sind, sollen die Letzteren im Plan durchgezogen und die Erstern unterbrochen werden.
+
+<sup>2</sup> Da wo Bäche und Kanäle ausnahmsweise im Besitze von Privaten oder der Gemeinde stehen, sind dagegen die öffentlichen Strassen und Wege durchzuzeichnen und die Wasserläufe zu unterbrechen.
+
+###### § 13
+
+<sup>1</sup> In den Grundbuchplänen sind die Wohn- und Ökonomiegebäude auszuschneiden.
+
+###### § 14
+
+<sup>1</sup> Bei der Eintragung in die Pläne der durch die Dienstbarkeitsbereinigung festgestellten Wegrechte ist auf die Terraingestaltung bzw. deren wirkliche Lage gebührend Rücksicht zu nehmen.
+
+###### § 15
+
+<sup>1</sup> In den Übersichtsplan (1:5'000) sind auch die Grenzen der Staats- und Gemeindewaldungen einzutragen. Im Weitern können im Einverständnis der Gemeinden auch die Grenzen der Privatgrundstücke darin eingezeichnet werden (auf dem Originalplan nur in Blei).
+
+###### § 16
+
+<sup>1</sup> Grundstücke, die auf verschiedenen Blättern erscheinen, erhalten doch nur eine Nummer, und zwar bei Privatgrundstücken in der Regel diejenige, die ihnen auf dem Blatte, wo sie mit der grössten Fläche auftreten, zufällt. Strassen, Wege, Flüsse usw. erhalten diejenige Parzellennummer, die ihnen auf dem ersten Grundbuchplan zufällt.
+
+###### § 17
+
+<sup>1</sup> In Waldungen sind Strassen und Wege bei der Flächenberechnung als besondere Kulturart nur zu berechnen, wenn sie entweder einen festen Unterbau oder dann eine Gebietsbreite von wenigstens 6 m besitzen.
+
+<sup>2</sup> Im offenen Kulturland sind sie in der Flächenberechnung nur auszuscheiden, wenn der Boden unabträglich ist.
+
+###### § 18
+
+<sup>1</sup> Bei Feldwegen in Privatbesitz sind, sofern sie nicht den Anstössern zugeschrieben werden können, in der Eigentümerkolonne des Flurbuches die berechtigten Parzellennummern einzutragen und nachzuführen.
+
+###### § 19
+
+<sup>1</sup> Bei der Grundbuchvermessung wie auch bei deren Nachführung und der Grundbuchanlage ist möglichste Übereinstimmung von Parzellen- und Grundbuchnummern anzustreben.
+
+###### § 20
+
+<sup>1</sup> Von den Plänen der Staats- und Gemeindewaldungen sind je zwei Doppel zuhanden der kantonalen Forstbehörden zu erstellen. Diese Plandoppel müssen auch die Höhenkurven enthalten, welche der Topografie des Übersichtsplanes zu entnehmen sind.
+
+###### § 21
+
+<sup>1</sup> Vom Übersichtsplan der Gemeinde sind sechs Abzüge auszuarbeiten, und zwar:
+
+- a) 1 Doppel (aufgezogen) für das Grundbuchamt,
+- b) 2 Doppel (aufgezogen) für die Gemeinde, wovon eines mit Blatteinteilung,
+- c) 1 Doppel (unaufgezogen) für den Kanton (Vermessungsamt),
+- d) 1 Doppel (unaufgezogen) für den Kanton (Oberforstamt),
+- e) 1 Doppel (unaufgezogen) für den Kantonsingenieur.
+
+<sup>2</sup> Auf dem Doppel des Oberforstamtes sind die Staatswaldungen rot, die Gemeindewaldungen grün und die Privatwaldungen gelb anzulegen.
+
+# 4. Auflage, Bereinigung und Kostenverteilung
+
+###### § 22
+
+<sup>1</sup> Für die öffentliche Auflage sind in der Regel Plankopien zu verwenden, welche nachher für die Dienstbarkeitsbereinigung des Grundbuchamtes zu benützen und nach der Vervollständigung des Vermessungswerkes im Planarchiv des Grundbuchamtes aufzubewahren sind.
+
+###### § 23
+
+<sup>1</sup> Bei der öffentlichen Auflage soll in der Regel das Grundbuchamt mitwirken und dabei durch Befragen der vorgeladenen Grundeigentümer die in die Pläne einzutragenden Dienstbarkeiten weitmöglichst bereinigen. Die endgültige Dienstbarkeitsbereinigung kann dann nachher anlässlich der öffentlichen Auflage der Grundstücksblätter erfolgen (Kreisschreiben der Justizdirektion Nr. 893 vom 30. März 1920).
+
+###### § 24
+
+<sup>1</sup> Die Gemeindebehörden sowie die Urkundspersonen sollen darüber wachen, dass die Vermarkungs- und Vermessungskosten bei Handänderungen vor der Kostenverteilung tunlichst dem Käufer überbunden werden (siehe Liegenschaftssteigerungsprotokoll der Konkursämter).
+
+# 5. Nachführung
+
+###### § 25
+
+<sup>1</sup> Das Nummerierungssystem bei Änderungen an Grundstücken wird demjenigen des Grundbuches angepasst, d.h. bei Teilungen verbleibt künftig die Stammnummer der Parzelle und nur der abgetrennte Teil erhält eine neue Parzellennummer, die sich fortlaufend an die letzte der ganzen Gemeinde eventuell Flur anschliesst.
+
+<sup>2</sup> Bei Vereinigung von Grundstücken bzw. Grundstücksteilen kann ebenfalls die Stammnummer belassen werden. Die Nachführungsgeometer und der Grundbuchverwalter haben sich jeweilen über die Nummerierung der veränderten Parzellen zu verständigen.
+
+###### § 26
+
+<sup>1</sup> Im Flurbuch darf nicht radiert werden. Die alte Flächenangabe bleibt bestehen und die neue wird auf die folgende Linie eingetragen. Bei allen Nachtragungen im Flurbuch sind die Mutationsnummern immer vollständig anzumerken.
+
+###### § 27
+
+<sup>1</sup> Die Feldaufnahmen sind auf den beim kantonalen Vermessungsamt zu beziehenden Feldbuchblättern zu verurkunden.
+
+###### § 28
+
+<sup>1</sup> In nicht dringenden Fällen sind die Nachführungsarbeiten periodisch vorzunehmen.
+
+###### § 29 \*
+
+<sup>1</sup> Teilungen in subventionierten Güterregulierungsgebieten dürfen nur mit ausdrücklicher Einwilligung des zuständigen Departements Finanzen und Ressourcen vollzogen werden (Regulativ vom 16. April 1919).
+
+###### § 30
+
+<sup>1</sup> Wenn die Liegenschaftsverzeichnisse der Gemeinden und die Register des Grundbuchamtes den Ergebnissen der Neuvermessung entsprechend bereinigt sind, kann die Nachführung der Besitzstandsregister unterbleiben.
+
+###### § 31
+
+<sup>1</sup> Die Grundlagen für die Nachführung der nach der Anleitung des Bundes vom 27. Dezember 1919 erstellten Originalübersichtspläne sind dem kantonalen Vermessungsamt auf Ende des Kalenderjahres zuhanden der Landestopografie zu übermitteln.
+
+###### § 32
+
+<sup>1</sup> Die Ablieferung der Mutationstabellen und der bezüglichen Kostenrechnungen soll in der Regel an das Grundbuchamt erfolgen, welches sie nach Einsichtnahme an die Urkundspersonen weiterleitet.
+
+###### § 33
+
+<sup>1</sup> Diese Verordnung tritt mit deren Genehmigung durch das Eidgenössische Justiz- und Polizeidepartement in Kraft und ist in die Gesetzessammlung aufzunehmen. Die ihr widersprechenden Bestimmungen der Vollziehungsverordnung betreffend die Grundbuchvermessung vom 17. September 1915[^4] werden dadurch aufgehoben.
+
+Aarau, den 17. Oktober 1921
+
+Im Namen des Regierungsrates
+
+Der Landammann
+
+Stalder
+
+Der Staatsschreiber
+
+Dr. Renold
+
+*Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt und in Kraft getreten am 29. November 1921.*
+
+Bd. 2 S. 258
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 17.10.1921 | 29.11.1921 | Erlass | Erstfassung | Bd. 2 S. 258 |
+| 29.11.1995 | 29.11.1995 | § 4 Abs. 2 | eingefügt | 1995 S. 212 |
+| 10.08.2005 | 01.09.2005 | § 29 | totalrevidiert | 2005 S. 428 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.10.1921 | 29.11.1921 | Erstfassung | Bd. 2 S. 258 |
+| § 4 Abs. 2 | 29.11.1995 | 29.11.1995 | eingefügt | 1995 S. 212 |
+| § 29 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 428 |
+
+[^1]: Heute: Dekret über die Grundbuchvermessung vom 5. März 1915 (SAR 723.110).
+[^2]: Heute: Bundesgesetz über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991 (SR 921.0; AS 1992 2521).
+[^3]: Aufgehoben durch § 44 Abs. 1 lit. l des Gesetzes über die Erhaltung und Förderung der Landwirtschaft (Landwirtschaftsgesetz) vom 11. November 1980, in Kraft seit 1. Januar 1982 (AGS Bd. 10 S. 496).
+[^4]: AGS Bd. 2 S. 90
