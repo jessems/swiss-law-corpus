@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050801-de-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 2. August 2005)
+vom 7. Dezember 1998 (Stand am 6. September 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -228,10 +228,6 @@ Veröffentlichung
 über zolltarifarische Massnahmen veröffentlicht.
 2 Veröffentlicht werden:
 
-11
-
-4
-
 a.
 
 das Zoll- bzw. Teilzollkontingent;
@@ -252,13 +248,6 @@ e.
 
 die Art und Menge der innerhalb des Zollkontingentsanteils tatsächlich eingeführten landwirtschaftlichen Erzeugnisse.
 
-Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2583).
-
-Agrareinfuhrverordnung
-
-916.01
-
 2. Abschnitt: Versteigerung
 Art. 16
 
@@ -266,7 +255,19 @@ Ausschreibung
 
 Das Bundesamt schreibt die Versteigerung im Schweizerischen Handelsamtsblatt
 aus.
+
+11
+
+4
+
+Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2583).
+
+Agrareinfuhrverordnung
+
 Art. 17
+
+916.01
 
 Steigerungsgebote
 
@@ -317,14 +318,22 @@ bezahlt worden ist.14
 3 Die Zahlungsfrist beträgt, vorbehältlich von Absatz 2, 60 Tage nach Rechtskraft
 
 des Zuschlags.
+4 Die Einfuhr zum Kontingentszollansatz (KZA) oder zum Nullzoll ist auch zulässig,
+
+wenn dem Bundesamt vor der Einfuhr eine Bankgarantie oder andere, nach Artikel 43 der Finanzhaushaltverordnung vom 11. Juni 199015 gestattete Garantie zugestellt worden ist. Die Sicherstellung muss dem Zuschlagspreis entsprechen.16
 12
 13
 14
+15
+16
 
 Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 3055).
 SR 632.110.411
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5397).
+SR 611.01
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2005
 (AS 2003 5397).
 
 5
@@ -333,9 +342,6 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 
 Landwirtschaft
 
-4 Die Einfuhr zum Kontingentszollansatz (KZA) oder zum Nullzoll ist auch zulässig,
-
-wenn dem Bundesamt vor der Einfuhr eine Bankgarantie oder andere, nach Artikel 43 der Finanzhaushaltverordnung vom 11. Juni 199015 gestattete Garantie zugestellt worden ist. Die Sicherstellung muss dem Zuschlagspreis entsprechen.16
 5 Ausnahmen sind in den marktordnungsspezifischen Produkteverordnungen gere-
 
 gelt.17
@@ -369,15 +375,10 @@ im Verlauf der Kontingentsperiode erbringen muss, gilt für landwirtschaftliche
 Erzeugnisse bei der Einfuhr stets der KZA, auch wenn das Zollkontingent bereits
 ausgenützt ist.
 
-15
-16
 17
 
 6
 
-SR 611.01
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2005
-(AS 2003 5397).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5397).
 
@@ -663,17 +664,18 @@ und fett gedruckt
 
 30
 
-Fassung gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628). Bereinigt gemäss Ziff.
-I der V vom 13. Dez. 1999 (AS 1999 3622), Ziff. II Abs. 1 der V des BLW vom 1. Nov.
-2000 (AS 2000 2838), Anhang Ziff. 14 der V vom 3. Juli 2001 (AS 2001 2091), Ziff. I
-der V vom 8. März 2002 (AS 2002 1482), vom 26. Juni 2002 (AS 2002 2506), Ziff. I der
-V des BLW vom 23. Sept. 2002 (AS 2002 3122), Ziff. II der V vom 16. Okt. 2002 (AS
-2002 3486), Anhang Ziff. 6 der V vom 26. Febr. 2003 (AS 2003 529), Ziff. II 1 der V
-vom 26. Nov. 2003 (AS 2003 5397), Ziff. II Abs. 1 der V vom 23. Juni 2004 (AS 2004
-3055), Ziff. I 1 der V vom 10. Nov. 2004, in Kraft seit 1. Juli 2005 (AS 2004 5473), Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum
-Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom 26. Okt. 2004
-zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS
-2005 503) und Ziff. I der V des BLW vom 22. Juli 2005 (AS 2005 3557).
+Fassung gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628). Bereinigt gemäss
+Ziff. I der V vom 13. Dez. 1999 (AS 1999 3622), Ziff. II Abs. 1 der V des BLW vom
+1. Nov. 2000 (AS 2000 2838), Anhang Ziff. 14 der V vom 3. Juli 2001 (AS 2001 2091),
+Ziff. I der V vom 8. März 2002 (AS 2002 1482), vom 26. Juni 2002 (AS 2002 2506), Ziff.
+I der V des BLW vom 23. Sept. 2002 (AS 2002 3122), Ziff. II der V vom 16. Okt. 2002
+(AS 2002 3486), Anhang Ziff. 6 der V vom 26. Febr. 2003 (AS 2003 529), Ziff. II 1 der
+V vom 26. Nov. 2003 (AS 2003 5397), Ziff. II Abs. 1 der V vom 23. Juni 2004 (AS 2004
+3055), Ziff. I 1 der V vom 10. Nov. 2004 (AS 2004 5473), Anhang Ziff. 5 der V vom
+22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und
+weitere Erlasse im Zusammenhang mit Abkommen vom 26. Okt. 2004 zwischen der
+Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503)
+und Ziff. I der V des BLW vom 23. Aug. 2005 (AS 2005 4429).
 
 12
 
@@ -1853,13 +1855,13 @@ Tarif-Nr. Zollansatz
 45.90
 7.00
 14.00
-15.00
+17.00 *
 0.35
 0.95
 28.35
 25.00
-33.00 *
-13.00
+31.00 *
+10.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -1920,21 +1922,21 @@ Tarif-Nr. Zollansatz
 14.00
 23.00
 23.00
-28.00 *
+26.00 *
 11.00
 22.00
 2.35
 49.00
-18.00 *
+18.00
 0.95
 3.35
-0.45
+0.50 *
 0.95
 16.00
 28.00
 0.75
-30.00 *
-13.00
+28.00 *
+10.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -1976,7 +1978,7 @@ Tarif-Nr. Zollansatz
 1102.9012
 
 0.00
-18.00 *
+18.00
 1.25
 2.20
 21.00
@@ -1995,20 +1997,20 @@ Tarif-Nr. Zollansatz
 1.00
 2.30
 2.30
-2.80 *
+2.60 *
 0.65
 3.30
 45.90
 0.85
-1.80 *
+1.80
 8.00
-10.00
+7.00 *
 0.95
 3.00
 0.50
 2.80
 28.00
-20.00 *
+20.00
 31.00
 
 Tarif-Nr. Zollansatz
@@ -2051,7 +2053,7 @@ Tarif-Nr. Zollansatz
 1102.9021
 
 15.00
-18.00 *
+18.00
 22.00
 0.35
 2.10
@@ -2074,7 +2076,7 @@ Tarif-Nr. Zollansatz
 5.05
 48.00
 13.00
-4.50 *
+4.50
 0.95
 3.35
 0.95
@@ -2083,7 +2085,7 @@ Tarif-Nr. Zollansatz
 62.00
 0.95
 25.00
-20.00 *
+20.00
 30.00
 
 916.01
@@ -2152,13 +2154,13 @@ Tarif-Nr. Zollansatz
 
 30.00
 28.00
-34.00 *
-14.00
+32.00 *
+11.00 *
 28.00
 33.00
 28.00
 37.00
-23.00 *
+23.00
 8.00
 33.00
 96.65
@@ -2281,9 +2283,9 @@ Tarif-Nr. Zollansatz
 31.00
 14.00
 19.00
-24.00 *
-26.00 *
-0.00 *
+24.00
+26.00
+0.00
 3.00
 5.00
 0.10
@@ -2385,10 +2387,10 @@ Tarif-Nr. Zollansatz
 1502.0019
 
 28.00
-23.00 *
+23.00
 26.00
 33.00
-34.00 *
+32.00 *
 29.00
 30.00
 29.00
@@ -2514,9 +2516,9 @@ Tarif-Nr. Zollansatz
 42.85
 10.35
 24.00
-23.00 *
-25.00 *
-3.00 *
+23.00
+25.00
+1.00 *
 0.00
 5.00
 6.00
@@ -2608,7 +2610,7 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 9.00
-12.00 *
+12.00
 0.00
 0.00
 17.00
@@ -2616,7 +2618,7 @@ Tarif-Nr. Zollansatz
 17.00
 0.00
 12.00
-4.00
+6.00 *
 8.00
 16.00
 11.00
@@ -2673,7 +2675,7 @@ Tarif-Nr. Zollansatz
 27.00
 17.00
 17.00
-21.00 *
+21.00
 11.00
 15.00
 15.00
@@ -2725,7 +2727,7 @@ Tarif-Nr. Zollansatz
 37.00
 37.00
 17.00
-17.00 *
+17.00
 0.00
 8.00
 0.00
@@ -2795,7 +2797,7 @@ Tarif-Nr. Zollansatz
 1.00
 12.00
 2.00
-10.00 *
+13.00 *
 172.00
 22.00
 14.00

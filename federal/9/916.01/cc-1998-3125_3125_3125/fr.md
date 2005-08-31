@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050801-fr-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 2 août 2005)
+du 7 décembre 1998 (Etat le 6 septembre 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du
@@ -714,11 +714,11 @@ O du 8 mars 2002 (RO 2002 1482), du 26 juin 2002 (RO 2002 2506), le ch. I de l�
 l’OFAG du 23 sept. 2002 (RO 2002 3122), le ch. II de l’O du 16 oct. 2002 (RO 2002
 3486), le ch. 6 de l’annexe à l’O du 26 fév. 2003 (RO 2003 529), le ch. II al. 1 des O du
 26 nov. 2003 (RO 2003 5397), du 23 juin 2004 (RO 2004 3055), le ch. I 1 de l’O du 10
-nov. 2004, en vigueur depuis le 1er juillet 2005 (RO 2004 5473), le ch. 5 de l’annexe à
-l’O du 22 déc. 2004 sur la modification du tarif des douanes annexé à la loi sur le tarif des
-douanes ainsi que d’autres actes législatifs en relation avec l’accord du 26 oct. 2004 entre
-la Suisse et la CE sur les produits agricoles transformés (RO 2005 503), et le ch. I de l'O
-de l’OFAG du 22 juillet 2005 (RO 2005 3557).
+nov. 2004 (RO 2004 5473), le ch. 5 de l’annexe à l’O du 22 déc. 2004 sur la modification
+du tarif des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres actes
+législatifs en relation avec l’accord du 26 oct. 2004 entre la Suisse et la CE sur les
+produits agricoles transformés (RO 2005 503) et le ch. I de l’O de l’OFAG du 23 août
+2005 (RO 2005 4429).
 
 916.01
 
@@ -1939,6 +1939,7 @@ du tarif
 1104.3039
 1104.3093
 1106.2010
+1107.1091
 
 22
 
@@ -1974,27 +1975,28 @@ douane
 45.90
 7.00
 14.00
-15.00
+17.00 *
 0.35
 0.95
 28.35
 25.00
-33.00 *
-13.00
+31.00 *
+10.00 *
 30.00
 28.00
-34.00 *
-14.00
+32.00 *
+11.00 *
 28.00
 33.00
 28.00
 37.00
-23.00 *
+23.00
 8.00
 33.00
 96.65
 23.00
 22.00
+0.00
 
 Numéro
 du tarif
@@ -2048,6 +2050,7 @@ du tarif
 1104.3070
 1105.1021
 1106.3010
+1107.1094
 
 Droit de
 douane
@@ -2073,21 +2076,21 @@ douane
 14.00
 23.00
 23.00
-28.00 *
+26.00 *
 11.00
 22.00
 2.35
 49.00
-18.00 *
+18.00
 0.95
 3.35
-0.45
+0.50 *
 0.95
 16.00
 28.00
 0.75
-30.00 *
-13.00
+28.00 *
+10.00 *
 4.85
 4.85
 10.35
@@ -2102,6 +2105,7 @@ douane
 31.00
 14.00
 19.00
+24.00
 
 Numéro
 du tarif
@@ -2155,13 +2159,14 @@ du tarif
 1104.3081
 1105.2021
 1107.1011
+1107.2011
 
 Droit de
 douane
 [1]
 
 0.00
-18.00 *
+18.00
 1.25
 2.20
 21.00
@@ -2180,26 +2185,26 @@ douane
 1.00
 2.30
 2.30
-2.80 *
+2.60 *
 0.65
 3.30
 45.90
 0.85
-1.80 *
+1.80
 8.00
-10.00
+7.00 *
 0.95
 3.00
 0.50
 2.80
 28.00
-20.00 *
+20.00
 31.00
 28.00
-23.00 *
+23.00
 26.00
 33.00
-34.00 *
+32.00 *
 29.00
 30.00
 29.00
@@ -2209,9 +2214,14 @@ douane
 33.00
 16.00
 0.00
+0.00
 
 Numéro
 du tarif
+
+Droit de
+douane
+[1]
 
 0511.9911
 0712.9070
@@ -2262,13 +2272,10 @@ du tarif
 1104.3091
 1106.1010
 1107.1013
-
-Droit de
-douane
-[1]
+1107.2013
 
 15.00
-18.00 *
+18.00
 22.00
 0.35
 2.10
@@ -2291,7 +2298,7 @@ douane
 5.05
 48.00
 13.00
-4.50 *
+4.50
 0.95
 3.35
 0.95
@@ -2300,7 +2307,7 @@ douane
 62.00
 0.95
 25.00
-20.00 *
+20.00
 30.00
 38.00
 38.00
@@ -2315,7 +2322,8 @@ douane
 42.85
 10.35
 24.00
-23.00 *
+23.00
+25.00
 
 916.01
 
@@ -2324,7 +2332,27 @@ Importations agricoles
 Numéro
 du tarif
 
-1107.1091
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
 1107.2091
 1108.1210
 1108.1410
@@ -2380,12 +2408,8 @@ du tarif
 1515.9021
 1517.1010
 1518.0093
+1702.6022
 
-Droit de
-douane
-[1]
-
-0.00
 0.00
 10.35
 10.35
@@ -2440,12 +2464,9 @@ douane
 0.00
 0.00
 9.00
-12.00 *
+12.00
+0.00
 
-Numéro
-du tarif
-
-1107.1094
 1107.2094
 1108.1220
 1108.1420
@@ -2501,14 +2522,10 @@ du tarif
 1515.9091
 1517.9010
 1702.3021
+1702.9011
 
-Droit de
-douane
-[1]
-
-24.00 *
-26.00 *
-0.00 *
+26.00
+0.00
 3.00
 5.00
 0.10
@@ -2562,11 +2579,8 @@ douane
 21.00
 16.00
 0.00
+0.00
 
-Numéro
-du tarif
-
-1107.2011
 1108.1110
 1108.1310
 1108.1911
@@ -2622,12 +2636,8 @@ du tarif
 1516.1010
 1518.0011
 1702.3033
+1703.9091
 
-Droit de
-douane
-[1]
-
-0.00
 10.35
 6.35
 6.35
@@ -2681,13 +2691,10 @@ douane
 37.00
 37.00
 17.00
-17.00 *
+17.00
 0.00
+8.00
 
-Numéro
-du tarif
-
-1107.2013
 1108.1120
 1108.1320
 1108.1912
@@ -2743,13 +2750,13 @@ du tarif
 1516.2010
 1518.0081
 1702.4011
+1802.0010
 
 Droit de
 douane
 [1]
 
-25.00 *
-3.00 *
+1.00 *
 0.00
 5.00
 6.00
@@ -2804,6 +2811,7 @@ douane
 26.00
 15.00
 0.00
+0.00
 
 23
 
@@ -2814,14 +2822,6 @@ Agriculture
 Numéro
 du tarif
 
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-1702.6022
 1905.9021
 2103.3011
 2302.1010
@@ -2835,21 +2835,40 @@ du tarif
 2309.9082
 3809.1010
 
-0.00
+Droit de
+douane
+[1]
+
 0.00
 17.00
 17.00
 17.00
 0.00
 12.00
-4.00
+6.00 *
 8.00
 16.00
 11.00
 20.00
 28.00
 
-1702.9011
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
 2102.1091
 2301.1011
 2302.2011
@@ -2863,16 +2882,11 @@ du tarif
 2309.9089
 3823.1110
 
-Droit de
-douane
-[1]
-
-0.00
 0.00
 27.00
 17.00
 17.00
-21.00 *
+21.00
 11.00
 15.00
 15.00
@@ -2881,17 +2895,6 @@ douane
 20.00
 17.00
 
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-1703.9091
 2102.2011
 2301.1019
 2302.2019
@@ -2905,7 +2908,6 @@ du tarif
 3505.1010
 3823.1210
 
-8.00
 0.00
 27.00
 17.00
@@ -2919,7 +2921,6 @@ du tarif
 0.00
 17.00
 
-1802.0010
 2102.2021
 2301.2010
 2302.3021
@@ -2939,14 +2940,13 @@ douane
 
 0.00
 0.00
-0.00
 17.00
 17.00
 14.00
 1.00
 12.00
 2.00
-10.00 *
+13.00 *
 172.00
 22.00
 14.00
