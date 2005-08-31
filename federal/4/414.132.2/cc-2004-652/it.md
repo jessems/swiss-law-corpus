@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/652"
 title: "Ordinanza del 14 giugno 2004 sulla verifica degli studi che portano al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla verifica degli studi al PFL)"
 lang: "it"
-version: "2004-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20041018/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20041018-it-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20050901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sulla verifica degli studi che portano al bachelor e al master
 presso il Politecnico federale di Losanna
 (Ordinanza sulla verifica degli studi al PFL)
-del 14 giugno 2004 (Stato 12 ottobre 2004)
+del 14 giugno 2004 (Stato 30 agosto 2005)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del 13 novembre 20031 sui
@@ -53,10 +53,8 @@ d.
 
 agli esami dei programmi di predottorato e di dottorato;
 
-e.
-
-agli esami della formazione continua, fatto salvo l’articolo 8;
-
+e.2 agli esami della formazione continua e della formazione approfondita, fatto
+salvo l’articolo 8;
 f.
 
 agli esami finali degli studi di cui all’articolo 6 capoverso 1 lettera i.
@@ -64,6 +62,9 @@ agli esami finali degli studi di cui all’articolo 6 capoverso 1 lettera i.
 RU 2004 4323
 1
 RS 414.110.37
+2
+Nuovo testo giusta l'art. 19 n. 2 dell'O della direzione del PFL del 27 giu. 2005 sulla
+formazione continua al PFL, in vigore dal 1° set. 2005 (RS 414.134.2).
 
 1
 
@@ -337,7 +338,7 @@ Esame delle prove
 l’insegnante le proprie prove per un periodo di sei mesi.
 2 La verifica delle prove è retta dall’articolo 26 della legge federale del 20 dicem-
 
-bre 19682 sulla procedura amministrativa.
+bre 19683 sulla procedura amministrativa.
 Art. 16
 
 Commissioni d’esame
@@ -366,7 +367,7 @@ Frode
 1 Per frode si intende qualsiasi imbroglio volto ad ottenere per se stessi o per altri una
 
 valutazione non meritata.
-2
+3
 
 RS 172.021
 
@@ -379,7 +380,7 @@ Scuola universitaria
 2 In caso di frode, di concorso in frode o di tentativo di frode il vicepresidente per gli
 
 affari accademici può decretare che la disciplina non è stata superata e attribuire il
-voto NA. Si applica inoltre l’ordinanza del 17 settembre 19863 sulla disciplina nel
+voto NA. Si applica inoltre l’ordinanza del 17 settembre 19864 sulla disciplina nel
 Politecnico federale di Losanna.
 Art. 19
 
@@ -401,9 +402,9 @@ Domanda di rivalutazione e ricorso amministrativo
 
 1 Le decisioni prese dal vicepresidente per gli affari accademici in virtù della presente
 
-ordinanza o dell’ordinanza del 14 giugno 2004 4 sulla formazione al PFL possono
+ordinanza o dell’ordinanza del 14 giugno 2004 5 sulla formazione al PFL possono
 essere oggetto di una domanda di rivalutazione entro dieci giorni dalla notifica.
-L’articolo 63 capoversi 1, 3 e 4 della legge federale del 20 dicembre 19685 sulla
+L’articolo 63 capoversi 1, 3 e 4 della legge federale del 20 dicembre 19686 sulla
 procedura amministrativa si applica per analogia in caso di domanda di rivalutazione.
 2 Contro le decisioni può inoltre essere interposto ricorso amministrativo presso la
 
@@ -427,9 +428,9 @@ motivi giustificati per l’interruzione della sessione ai sensi dell’articolo
 4 I voti delle discipline per cui è già stato sostenuto l’esame sono considerati acquisiti
 
 se il vicepresidente per gli affari accademici reputa giustificata l’interruzione.
-3
 4
 5
+6
 
 6
 
@@ -542,7 +543,7 @@ formità alla presente ordinanza e al regolamento di applicazione della sezione 
 3 Nel ciclo bachelor devono essere acquisiti almeno 60 crediti ECTS in due anni.
 4 Gli studenti che non acquisiscono i crediti ECTS richiesti entro il termine fissato al
 
-capoverso 3 o nei termini fissati agli articoli 6 capoverso 2, 7 capoverso 3, 8 capoverso 3, 9 capoverso 2 e 10 capoverso 2 dell’ordinanza del 14 giugno 2004 6 sulla
+capoverso 3 o nei termini fissati agli articoli 6 capoverso 2, 7 capoverso 3, 8 capoverso 3, 9 capoverso 2 e 10 capoverso 2 dell’ordinanza del 14 giugno 2004 7 sulla
 formazione al PFL sono definitivamente esclusi dal ciclo bachelor o master.
 Art. 30
 
@@ -557,7 +558,7 @@ dell’articolo 31.
 scuola universitaria in Svizzera o all’estero il vicepresidente per gli affari accademici
 può accordare un solo tentativo d’esame in questa o queste discipline.
 
-6
+7
 
 8
 
@@ -652,7 +653,7 @@ Art. 36
 
 Abrogazione del diritto vigente
 
-L’ordinanza generale del 10 agosto 1999 7 sul riscontro degli studi al Politecnico
+L’ordinanza generale del 10 agosto 1999 8 sul riscontro degli studi al Politecnico
 federale di Losanna è abrogata.
 Art. 37
 
@@ -677,7 +678,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 18 ottobre 2004.
 
-7
+8
 
 10
 
