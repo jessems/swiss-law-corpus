@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.110"
 title: "Interkantonale Universitätsvereinbarung"
 lang: "rm"
-version: "1998-05-05"
-source: "https://www.lexfind.ch/tolv/47027/rm"
+version: "2005-09-01"
+source: "https://www.lexfind.ch/tolv/47038/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8840"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ lavurs ed a lur decisiuns ed als concedan da far part dals gremis
 cuminaivels.
 1) CS 414.20
 
-1-7-2008
+1-1-2011
 
 1
 
@@ -64,8 +64,8 @@ cuminaivels.
 
 Cunvegna interchantunala davart las universitads
 Ils chantuns universitars collavuran cun la confederaziun ed
-accordeschan lur politica cun la politica da scola auta dals chantuns e da la
-confederaziun.
+accordeschan lur politica cun la politica da scola auta spezialisada dals
+chantuns e da la confederaziun.
 3
 Cunvegnas sin plaun naziunal tranter ils chantuns universitars en
 execuziun da l'alinea 1 ston vegnir suttamessas ordavant a la conferenza
@@ -110,7 +110,7 @@ segund studi (cumenzament dal semester).
 
 2
 
-1-7-2008
+1-1-2011
 
 Cunvegna interchantunala davart las universitads
 
@@ -175,7 +175,7 @@ aspirants da studi, las studentas ed ils students da tut ils chantuns da en
 restricziuns
 cunvegna la medema posiziun giuridica sco talas e tals dal chantun d'admissiun
 universitar.
-1-7-2008
+1-1-2011
 
 3
 
@@ -221,34 +221,22 @@ Deducziun per
 grondas perditas
 da migraziun
 
-4
-
 Contribuziuns
 
 Art. 12
 1
 Las contribuziuns pauschalas per studenta u per student importan:
-gruppa da facultad I gruppa da facultad IIgruppa da facultad III
-1999
-fr. 9 500
-fr. 17 700
-fr. 22 700
-2000
-fr. 9 500
-fr. 19 467
-fr. 30 467
-2001
-fr. 9 500
-fr. 21 233
-fr. 38 233
-2002
-fr. 9 500
-fr. 23 000
-fr. 46 000
-2003
-fr. 9 500
-fr. 23 000
-fr. 46 000
+gruppa da
+gruppa da
+gruppa da
+facultad I
+facultad II
+facultad III
+a partir da l'onn da
+fr. 10 090
+fr. 24 430
+fr. 48 860
+studi 2005/2006 1)
 2
 Mintgamai la mesadad da las contribuziuns menziunadas qua survart sto
 vegnir pajada per las studentas e per ils students en il semester d'enviern
@@ -263,7 +251,14 @@ La deducziun per grondas perditas da migraziun va a donn e cust dals
 chantuns universitars. Decisiva è la relaziun da las contribuziuns ch'els
 survegnan per studentas extrachantunalas e per students extrachantunals.
 
-1-7-2008
+1) novas contribuziuns a partir da l'onn da studi 2005/2006 tenor il conclus da la
+
+cumissiun da la cunvegna interchantunala davart las universitads dals 15 da
+favrer 2005, sa basond sin l'art. 26
+
+4
+
+1-1-2011
 
 Cunvegna interchantunala davart las universitads
 
@@ -324,7 +319,7 @@ la cunvegna;
 dumondas impurtantas; las suprastanzas da la CDEP e da la CDF ston
 per regla vegnir tadladas ordavant.
 
-1-7-2008
+1-1-2011
 
 5
 
@@ -391,7 +386,7 @@ l'artitgel 21.
 
 6
 
-1-7-2008
+1-1-2011
 
 Cunvegna interchantunala davart las universitads
 
@@ -449,7 +444,7 @@ Conferenza svizra da las directuras
 e dals directurs chantunals da
 l'educaziun publica
 
-1-7-2008
+1-1-2011
 
 Conferenza svizra da las directuras
 e dals directurs chantunals da
@@ -475,4 +470,4 @@ Il secretari:
 (Franz Marty)
 (Kurt Stalder)
 
-1-7-2008
+1-1-2011
