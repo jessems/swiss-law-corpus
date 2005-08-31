@@ -1,0 +1,216 @@
+---
+jurisdiction: "NW"
+number: "863.1"
+title: "Gesetz über die Märkte und das Reisendengewerbe"
+lang: "de"
+version: "2005-09-01"
+source: "https://www.lexfind.ch/tolv/63319/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/12067"
+format: "pdf"
+---
+
+863.1 Gesetz über die Märkte und das Reisendengewerbe (Markt- und
+Reisendengesetz)
+vom 1. Juni 2005 1
+Der Landrat von Nidwalden,
+gestützt auf Art. 30 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 23. März 2001 über das
+Gewerbe der Reisenden 2 ,
+beschliesst:
+I.
+
+ALLGEMEINE BESTIMMUNGEN
+
+Art. 1
+
+Gegenstand
+
+Dieses Gesetz regelt das kantonale Marktrecht und den Vollzug der Bundesgesetzgebung über das Gewerbe der
+Reisenden.
+II.
+
+MÄRKTE
+
+Art. 2
+
+Begriff
+
+1 Als Markt im Sinne dieses Gesetzes gilt jede zeitlich und örtlich begrenzte, öffentliche Veranstaltung, an der mehrere
+Personen Waren, Tiere oder Dienstleistungen ausserhalb ständiger Verkaufsräume zur Bestellung oder zum Kauf
+anbieten.
+2 Messen und Ausstellungen im Sinne des Bundesgesetzes 2 gelten als Markt.
+
+Art. 3
+
+Bewilligungspflicht
+
+1 Wer einen Markt durchführen will, benötigt dafür die Bewilligung der Gemeinde.
+2 Die Gemeinde kann Märkte selber durchführen.
+
+Art. 4
+
+Marktaufsicht
+
+Gemeinden, die einen Markt bewilligen oder durchführen, sind auf eigene Kosten zur Ausübung der Marktaufsicht
+verpflichtet, insbesondere zur Aufsicht über den Marktverkehr, die aufgeführten Waren sowie die Anbieterinnen und
+Anbieter.
+Art. 5
+
+Marktreglement, Gebühren
+
+Die Gemeinden können in einem Marktreglement weitere Vorschriften erlassen und die zu leistenden Gebühren
+festsetzen.
+Art. 6
+
+Marktsperrre, Wegweisung
+
+1 Die Gemeinden sind befugt, Anbieterinnen und Anbieter, die den Marktvorschriften wiederholt zuwidergehandelt
+haben, auf unbestimmte Zeit vom Markt auszuschliessen.
+2 Wer sich den Anordnungen der Marktaufsicht nicht fügt, kann von ihr vom Markt weggewiesen werden.
+
+III.
+
+GEWERBE DER REISENDEN
+
+Art. 7
+
+Zuständigkeit
+
+1 Kantonale Behörde für den Vollzug des Bundesgesetzes über das Gewerbe der Reisenden ist das zuständige Amt.
+Es trifft alle Massnahmen und Entscheide, die nicht einer anderen Instanz übertragen sind.
+2 Das Amt informiert die gesuchstellenden Personen über sämtliche weiteren administrativen Auflagen, die sie bei der
+Ausübung ihres Berufes beachten müssen.
+
+Art. 8
+
+Ausübungszeiten
+
+1 An den öffentlichen Ruhetagen ist die Ausübung des bewilligungspflichtigen Reisendengewerbes untersagt; davon
+ausgenommen sind:
+
+1.
+
+Märkte;
+
+2.
+
+das Betreiben eines Schaustellergewerbes oder eines Zirkus;
+
+3.
+
+der Verkauf von Getränken, genussfertigen Speisen und Blumen;
+
+4.
+
+der Verkauf von Waren aller Art in Verbindung mit einem besonderen Anlass.
+
+2 Die Ausübung des Reisendengewerbes durch das ungerufene Aufsuchen privater Haushalte ist an Werktagen von
+9.00 Uhr bis 19.00 Uhr erlaubt.
+
+Art. 9
+
+Benützung öffentlichen oder privaten Grundes
+
+1 Die Bewilligung und die Bewilligungsfreiheit für ein Reisendengewerbe begründen keinen Anspruch, öffentlichen
+Grund über den Gemeingebrauch hinaus oder fremden privaten Grund zu benützen.
+2 Die Bewilligung für den Sondergebrauch an öffentlichen Wegen, Strassen und Plätzen richtet sich nach dem
+
+Baugesetz 4 und dem Strassengesetz 5 .
+Art. 10
+
+Aufsicht
+
+1 Kanton und Gemeinden überwachen das Reisendengewerbe.
+2 Die kontrollierenden Organe sind berechtigt, bewilligungspflichtige oder bewilligungsfreie Reisendengewerbebetriebe
+zu betreten sowie Warenlager und Geschäftsunterlagen zu prüfen.
+3 Die Verantwortlichen sind verpflichtet, über ihr Gewerbe alle erforderlichen Auskünfte zu erteilen.
+
+IV.
+
+RECHTSSCHUTZ
+
+Art. 11
+
+Beschwerde
+
+1 Verfügungen des zuständigen Amtes können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei der
+zuständigen Direktion angefochten werden.
+2 Verfügungen der zuständigen Direktion sowie des Gemeinderates können binnen 20 Tagen nach erfolgter Zustellung
+beim Regierungsrat angefochten werden.
+3 Beschwerdeentscheide der zuständigen Direktion sowie Verfügungen und Beschwerdeentscheide des
+Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht
+angefochten werden.
+
+V.
+
+SCHLUSSBESTIMMUNGEN
+
+Art. 12
+
+Vollzug
+
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
+Art. 13
+
+Aufhebung bisherigen Rechts
+
+Folgende Erlasse werden aufgehoben:
+1.
+
+Gesetz vom 24. April 1938 betreffend den Hausierverkehr, das Verfahren bei Ausverkäufen und die Bekämpfung
+unlauteren Geschäftsgebarens 6 ;
+
+2.
+
+Gesetz vom 25. April 1976 über Handel, Gewerbe und Industrie (Gewerbegesetz) 7 ;
+
+3.
+
+Verordnung vom 26. Februar 1949 betreffend die Ausverkäufe und die Ausnahmeverkäufe 8 ;
+
+4.
+
+Verordnung vom 7. Oktober 1857 über den Marktverkehr 9 .
+
+Art. 14
+
+Inkrafttreten
+
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens 1 fest.
+
+Endnoten
+1
+
+A 2005, 840, 1258; Datum des Inkrafttretens: 1. September 2005
+
+2
+
+SR 943.1
+
+3
+
+NG 921.1
+
+4
+
+NG 611.1
+
+5
+
+NG 622.1
+
+6
+
+A 1938, 328; 1940, 390; 1958, 403
+
+7
+
+A 1976, 556; A 1987, 673 (nicht in Kraft getreten)
+
+8
+
+A 1949, 129
+
+9
+
+A 1857, 259; GB 1890, Bd. 1, 259
