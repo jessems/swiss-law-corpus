@@ -1,0 +1,479 @@
+---
+jurisdiction: "AG"
+number: "122.821"
+title: "Vollziehungsverordnung zur Bundesgesetzgebung zum freien Personenverkehr"
+lang: "de"
+version: "2005-09-01"
+source: "https://www.lexfind.ch/tolv/2599/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/855"
+format: "pdf"
+---
+
+122.821
+
+Vollziehungsverordnung
+zur Bundesgesetzgebung zum freien
+Personenverkehr (VBFP)
+Vom 20. März 2002
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf das Abkommen zwischen der Europäischen Gemeinschaft
+und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit (Freizügigkeitsabkommen,
+FZA) vom 21. Juni 1999 1), die Verordnung über die Einführung des
+freien Personenverkehrs (VEP) vom 23. Mai 2001 2), Art. 25 Abs. 3 des
+Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer
+(ANAG) vom 26. März 1931 3), § 91 Abs. 2 der Kantonsverfassung sowie
+in Vollziehung des Einführungsgesetzes zum Ausländerrecht (EGAR)
+vom 14. Januar 1997 4),
+beschliesst:
+
+A. Allgemeine Bestimmungen
+§ 1
+Der Geltungsbereich dieser Verordnung bestimmt sich nach Art. 2 und 3 Geltungsbereich
+VEP.
+
+1) BBl 1999 S. 7027
+2) SR 142.203
+3) SR 142.20
+4) SAR 122.500
+
+1
+
+122.821
+
+VV BG freier Personenverkehr
+
+Kantonale
+Aufsichtsbehörde
+
+§ 2 1)
+Das Departement Volkswirtschaft und Inneres übt die Aufsicht über die
+Behörden aus, welche die Bundesgesetzgebung zum freien Personenverkehr vollziehen.
+
+Migrationsamt 2)
+
+§ 3
+Kantonale Behörde und Arbeitsmarktbehörde nach VEP ist das Migrationsamt Kanton Aargau (MKA). 3)
+2
+Das Migrationsamt 4)
+– entscheidet in erster Instanz unter Beachtung der Bundesgesetzgebung zum freien Personenverkehr sowie der diesbezüglichen Weisungen der eidgenössischen und kantonalen Behörden;
+– verkehrt mit der Ausländerkontrollführerin oder dem Ausländerkontrollführer direkt;
+– erlässt die für eine reibungslose Zusammenarbeit mit der Ausländerkontrollführerin oder dem Ausländerkontrollführer erforderlichen
+Weisungen;
+– kann die zur Abklärung eines fremdenpolizeilichen Tatbestandes
+erforderlichen Ermittlungen durchführen und zu diesem Zweck Personen zur Auskunftserteilung vorladen;
+– entscheidet als Vollzugsbehörde über den Vollzug der Weg- oder
+Ausweisung einer Ausländerin oder eines Ausländers.
+3
+Das Migrationsamt und die Organe der Kantonspolizei sind in Bezug auf
+die Handhabung der Vorschriften und Weisungen zum freien Personenverkehr berechtigt, sämtliche Ausländerkontrollakten zur Vornahme von
+Nachprüfungen einzusehen. 5)
+1
+
+1) Fassung
+
+gemäss Ziff. 5 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 349).
+2) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+2003 S. 162).
+3) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+2003 S. 162).
+4) Fassung des Einleitungssatzes gemäss Verordnung vom 21. Mai 2003, in Kraft
+seit 1. Juli 2003 (AGS 2003 S. 162).
+5) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+2003 S. 162).
+
+2
+
+VV BG freier Personenverkehr
+
+122.821
+
+§ 4 1)
+Die Gemeinderäte unterstützen das Migrationsamt in seinen Aufgaben Gemeinderäte
+und sorgen für die Durchführung der Ausländerkontrolle im Gemeindegebiet. Sie ernennen eine Ausländerkontrollführerin oder einen Ausländerkontrollführer sowie eine Stellvertretung. Diese sind ihnen für die
+zuverlässige Amtsführung verantwortlich.
+§ 5
+AusländerDie Ausländerkontrollführerin oder der Ausländerkontrollführer
+kontrollführerin
+– überwacht die An- und Abmeldungen der Ausländerinnen und Aus- und -führer
+länder;
+– leitet alle Gesuche um Erteilung von Bewilligungen mit Bericht und
+Antrag an das Migrationsamt; 2)
+– überprüft die Meldepflicht der Gastgeberinnen und Gastgeber;
+– sorgt dafür, dass die Ausländerinnen und Ausländer rechtzeitig Verlängerungsgesuche stellen;
+– führt ein Verzeichnis (Register) der sich in ihrem oder seinem Amtsbereich aufhaltenden Ausländerinnen und Ausländer, die einer fremdenpolizeilichen Bewilligung bedürfen;
+– meldet jede Änderung der Verhältnisse bei einer Ausländerin oder
+einem Ausländer (z.B. Heirat, Geburt von Kindern, Scheidung) dem
+Migrationsamt; 3)
+– überwacht die Befolgung der Anordnungen und Verfügungen des
+Migrationsamts; 4)
+– meldet den Wegzug von Ausländerinnen und Ausländern an das
+Migrationsamt unter Rückgabe des Ausländerausweises, sofern sich
+die Person ins Ausland abmeldet; 5)
+– besorgt den Gebührenbezug für die vom Migrationsamt oder mit
+Zustimmung der Bundesbehörden erteilten Bewilligungen und ist für
+die Überweisung des Kantonsanteils an das Migrationsamt verantwortlich. 6)
+1) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+2) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+3) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+4) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+5) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+6) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+
+3
+
+122.821
+
+Kantonales
+Verfahren
+
+VV BG freier Personenverkehr
+
+§ 6
+Das EGAR und das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 1) sind anwendbar,
+soweit die Bundesgesetzgebung zum freien Personenverkehr keine abweichende Bestimmung enthält, die eine vorteilhaftere Regelung vorsieht.
+
+B. Meldewesen
+
+Meldefristen
+
+Verlängerung der
+Ausweise
+
+Meldepflicht der
+Logisgeberinnen
+und -geber
+
+Meldepflicht der
+Behörden
+
+§ 7
+1
+Erfolgt der Zuzug einer Ausländerin oder eines Ausländers aus dem
+Ausland oder aus einem anderen Kanton, sind die Fristen gemäss Bundesgesetzgebung zum freien Personenverkehr massgebend.
+2
+Bei Wohnortswechsel innerhalb des Kantons hat die Anmeldung gemäss
+§ 1 des Gesetzes über die Niederlassung und den Aufenthalt der Schweizer vom 8. März 1983 2) innert acht Tagen zu erfolgen.
+3
+Für den Domizilwechsel innerhalb der gleichen Gemeinde gelten die
+Gemeindevorschriften.
+§ 8
+Ausländerausweise gemäss Art. 6 VEP sind zwei Wochen vor Ende der
+Laufzeit zusammen mit einem schriftlichen Verlängerungsgesuch auf der
+Einwohnerkontrolle der Wohngemeinde abzugeben. Befindet sich die
+Ausländerin oder der Ausländer in einem Arbeitsverhältnis, muss das
+Gesuch von der Arbeitgeberin oder vom Arbeitgeber gestellt oder bestätigt werden.
+§ 9
+1
+Drittpersonen, die Ausländerinnen und Ausländer beherbergen, unterstehen der Meldepflicht nach der Bundesgesetzgebung und dem kantonalen Gesetz über die Niederlassung und den Aufenthalt der Schweizer.
+2
+Wer Hotels oder Gasthäuser betreibt, erstattet die Meldung über beherbergte Ausländerinnen und Ausländer durch die Anmeldescheine.
+§ 10
+Die Strafbehörden stellen dem Migrationsamt alle rechtskräftigen Urteile
+zu, wenn die Ausländerin oder der Ausländer zu einer Freiheitsstrafe von
+zwei Jahren oder länger verurteilt wurde oder wenn eine Massnahme mit
+1
+
+1) SAR 271.100
+2) SAR 122.100
+
+4
+
+VV BG freier Personenverkehr
+
+122.821
+
+Freiheitsentzug nach Art. 42–44 oder 100bis des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 1) angeordnet wurde. 2)
+2
+Meldepflichtig sind auch Verurteilungen zu Freiheitsstrafen von weniger
+als zwei Jahren, wenn die Täterin oder der Täter rückfällig geworden ist
+und die Summe aller je ausgefällten Freiheitsstrafen mehr als zwei Jahre
+beträgt.
+3
+Die Administrativbehörden melden alle gegenüber Ausländerinnen oder
+Ausländern angeordneten Massnahmen, namentlich Erziehungsmassnahmen, fürsorgerische Freiheitsentzüge sowie Entlassungen aus dem Strafvollzug oder aus stationären Massnahmen.
+
+C. Gebühren
+§ 11
+1
+Während zwei Jahren ab Inkrafttreten des FZA werden arbeitsmarktliche Arbeitsmarktliche
+Gebühren und
+Gebühren erhoben.
+Sanktionen 3)
+2
+Zusätzlich zu allfälligen Gebühren gemäss der Bundesgesetzgebung zum
+freien Personenverkehr werden für die arbeitsmarktliche Begutachtung
+und Bearbeitung pro zugeteilte Bewilligungseinheit folgende Gebühren
+erhoben:
+a) Aufenthaltsbewilligungen/Kurzaufenthaltsbewilligungen
+Fr. 150.–
+b) von den Höchstzahlen ausgenommene Bewilligungen
+gemäss Art. 13 der bundesrätlichen Verordnung über
+die Begrenzung der Zahl der Ausländer (BVO) vom
+6. Oktober 1986 4)
+Fr. 60.–
+c) Bewilligungen für Dienstleistungen gemäss Art. 14 VEP
+Fr. 60.–
+d) Grenzgängerbewilligungen
+Fr. 80.–
+3
+Für besonders aufwändige Gesuche kann die Gebühr angemessen erhöht
+werden.
+3bis
+Für Dienstleistungen, die auf Ersuchen hin dringlich oder ausserhalb
+der normalen Arbeitszeit verrichtet werden, werden Zuschläge bis 50 %
+der ordentlichen Gebühren verrechnet. 5)
+
+1) SR 311.0
+2) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+3) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
+
+2005 S. 140).
+4) SR 823.21
+5) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+
+(AGS 2005 S. 140).
+
+5
+
+122.821
+
+VV BG freier Personenverkehr
+
+In Härtefällen oder bei Rückzug des Gesuchs kann die Gebühr herabgesetzt oder erlassen werden.
+5
+Öffentlichen oder karitativen Institutionen können die Gebühren ganz
+oder teilweise erlassen werden.
+6
+Die Gebühren sind von der Gesuchstellerin oder dem Gesuchsteller zu
+bezahlen. Hat diese oder dieser den Sitz im Ausland, so hat die schweizerische Auftraggeberin oder der schweizerische Auftraggeber die Gebühr
+zu bezahlen.
+7
+Für ablehnende Verfügungen können Gebühren in der Höhe des effektiv
+verursachten Aufwands erhoben werden, wobei die Höchstgebühren
+gemäss Absatz 2 nicht überschritten werden dürfen.
+8
+Für die Androhung oder Anordnung einer administrativen Sanktion
+gemäss Art. 32 VEP wird je nach Aufwand maximal eine Gebühr von
+Fr. 600.– erhoben.
+9
+Das MKA verfügt bei Verstössen gegen die Meldepflicht gemäss Artikel
+6 des Bundesgesetzes über die minimalen Arbeits- und Lohnbedingungen
+für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und
+flankierende Massnahmen (Bundesgesetz über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer) vom 8. Oktober 1999 1)
+Sanktionen gemäss Art. 9 Abs. 2 Bst. a des Gesetzes. 2)
+4
+
+Gebühren und
+Auslagen des
+Kantons 3)
+
+§ 12
+Das Migrationsamt bezieht sämtliche gemäss der Bundesgesetzgebung
+zum freien Personenverkehr und dem kantonalen Recht festgesetzten
+Höchstgebühren sowie folgende Gebühren für 4)
+a) 5) die Ausweisungsverfügung bis
+Fr. 600.–
+Fr. 400.–
+b) 6) die Androhung oder Suspendierung der Ausweisung bis
+c) 7) die Aufhebung der Ausweisung bis
+Fr. 400.–
+d) 1) die Androhung einer Wegweisung oder Verwarnung bis
+Fr. 400.–
+1
+
+1) SR 823.20
+2) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+
+(AGS 2005 S. 140).
+3) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+4) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
+
+2005 S. 140).
+5) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+6) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+7) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+
+6
+
+VV BG freier Personenverkehr
+
+122.821
+
+e)
+f)
+
+schriftliche Auskünfte über Adressen bis
+Fr. 16.–
+Dienstleistungen, die auf Ersuchen hin dringlich oder
+ausserhalb der normalen Arbeitszeit verrichtet werden:
+Zuschläge bis 50 % der Gebühr
+g)
+Mehraufwand, der durch falsche Angaben, namentlich
+durch Verwendung gefälschter Dokumente, entsteht:
+eine Gebühr bis zur Höhe dieses Mehraufwandes
+h) 2) Bestätigungen und Garantieerklärungen
+Fr. 40.–
+2
+Für ablehnende Verfügungen können Gebühren in der Höhe des effektiv
+verursachten Aufwandes verlangt werden, wobei die Gebühren gemäss
+der Bundesgesetzgebung zum freien Personenverkehr nicht überschritten
+werden dürfen.
+3
+Das Migrationsamt kann einer Ausländerin oder einem Ausländer die
+Gebühren herabsetzen oder erlassen, wenn ihr oder ihm die nötigen Mittel
+fehlen. Die Arbeitgeberin oder der Arbeitgeber schuldet jedoch die vollen
+Gebühren für den Stellenantritt und den Stellenwechsel ihrer oder seiner
+ausländischen Arbeitnehmerinnen und -nehmer, ausser bei Beschäftigungsprogrammen im Rahmen des Asylgesetzes. 3)
+4
+Personen, die für eine Ausländerin oder einen Ausländer ein Gesuch
+eingereicht haben, haften mit ihr oder ihm solidarisch für die Bezahlung
+der Gebühren. Eine Gebühr muss bezahlen, wer eine Dienstleistung der
+zuständigen Behörde veranlasst. Auslagen werden gesondert berechnet.
+5
+Gebühren und Auslagen werden bar bezahlt, per Rechnung oder Nachnahme eingefordert. In begründeten Fällen (z.B. Wohnsitz im Ausland;
+Zahlungsrückstände) kann ein angemessener Vorschuss verlangt werden.
+Der erhobene Vorschuss wird mit der nach Abs. 1 lit. g zu beziehenden
+Gebühr verrechnet.
+6
+Als Auslagen, die von der oder dem Gebührenpflichtigen zu zahlen sind,
+gelten auch sämtliche Kosten, die durch entscheidwesentliche und zeitaufwändige Amtshandlungen im fremdenpolizeilichen Verfahren verursacht werden. 4)
+7
+Das Migrationsamt bezieht folgende pauschalisierten Auslagen für 5)
+
+1) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+2) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+
+(AGS 2005 S. 140).
+3) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+4) Eingefügt durch Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+5) Eingefügt durch Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+
+7
+
+122.821
+
+VV BG freier Personenverkehr
+
+a)
+
+zeitaufwändige Abklärungen im In- und Ausland, sofern
+die schweizerische Vertretung keinen Kostenvorschuss
+erhebt oder keine detaillierte Rechnung stellt, bis
+Fr. 600.–
+b) eine Einvernahme, pro Person bis
+Fr. 600.–
+8
+Das Migrationsamt bezieht für Schulungen, Beratungen, Besprechungen
+und andere Dienstleistungen zugunsten Dritter pauschal Fr. 120.– pro
+Stunde und pro Person für Vorbereitung, Durchführung und Anfahrtsweg.
+Öffentlichen oder karitativen Institutionen kann die Gebühr ganz oder
+teilweise erlassen werden. 1)
+
+Gebühren der
+Gemeinden
+
+Gebührenanteil
+der Gemeinden
+
+§ 13
+Die Gemeinde kann eine Gebühr für die Eintragung einer Zivilstandsänderung erheben, soweit sie eine solche auch bei einer Schweizer Bürgerin oder einem Schweizer Bürger erhebt.
+§ 14 2)
+1
+Von den kantonalen Aufenthalts- und Niederlassungsgebühren gemäss
+der Bundesgesetzgebung zum freien Personenverkehr fallen der Aufenthaltsgemeinde der Ausländerin oder des Ausländers abzüglich Fr. 20.–
+(inkl. Bundesgebühren für Datenbearbeitungen im Zentralen Ausländerregister [ZAR-Gebühren], Ausweisherstellungs- und Versandkosten)
+33 1/3 % zu.
+2
+Die Erhebung zusätzlicher kommunaler Gebühren gemäss Dekret über
+Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 3) bleibt im Rahmen des Bundesrechts vorbehalten.
+
+D. Schlussbestimmungen
+
+Änderung
+geltenden Rechts
+
+§ 15
+1
+Die Vollziehungsverordnung zum Bundesgesetz über Aufenthalt und
+Niederlassung der Ausländer (VANAG) vom 29. Dezember 1966 4) wird
+wie folgt geändert:
+1) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+
+(AGS 2005 S. 140).
+2) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+3) SAR 661.710
+4) AGS Bd. 6 S. 557; Bd. 7 S. 444, 801; Bd. 8 S. 475; Bd. 9 S. 280; Bd. 10 S. 128;
+
+Bd. 11 S. 57; Bd. 12 S. 243, 535; 1995 S. 66; 1996 S. 28, 111; 1997 S. 166
+(SAR 122.311)
+
+8
+
+VV BG freier Personenverkehr
+
+122.821
+
+Text im betreffenden Erlass eingefügt.
+Die Verordnung über die Begrenzung der Zahl der erwerbstätigen und
+über die Meldung wegziehender Ausländer vom 27. August 1973 1) wird
+wie folgt geändert:
+2
+
+Text im betreffenden Erlass eingefügt.
+Die Verordnung über den Vollzug der Bundesvorschriften über die
+Begrenzung der Zahl der Ausländer (VBVO) vom 22. Juni 1987 2) wird
+wie folgt geändert:
+3
+
+Text im betreffenden Erlass eingefügt.
+§ 16
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikation;
+gleichzeitig mit dem FZA bzw. mit dem Abkommen zur Änderung des Inkrafttreten
+Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation
+vom 21. Juni 2001 3) in Kraft.
+
+Inkrafttreten: 1. Juni 2002
+
+1) AGS Bd. 8 S. 589, 716; Bd. 10 S. 354; Bd. 12 S. 236; 1997 S. 170 (SAR
+
+122.361)
+2) AGS Bd. 12 S. 231; 1996 S. 376; 1997 S. 172 (SAR 122.363)
+3) SR 0.632.31
+
+9
