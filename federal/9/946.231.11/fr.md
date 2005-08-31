@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2004-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20040719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20040719-fr-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20050901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 13 juillet 2004)
+du 29 novembre 2002 (Etat le 30 août 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -69,7 +69,6 @@ s’il est clairement reconnaissable que le certificat appartient à l’envoi.
 2 Les autorités douanières informent le Secrétariat d’Etat à l’économie (seco) de
 
 toute irrégularité.
-
 RO 2002 4357
 1
 RS 946.231
@@ -177,12 +176,12 @@ Dispositions pénales
 1 Quiconque aura violé les dispositions des art. 3 à 7 sera puni conformément à
 
 l’art. 9 de la loi sur les embargos.
-
 2 Quiconque aura violé les dispositions de l’art. 9 sera puni conformément à l’art. 10
 
 de la loi sur les embargos.
+3 Le seco poursuit et juge les infractions visées aux art. 9 et 10 de la loi sur les em-
 
-3 Le seco poursuit et juge les infractions visées aux art. 9 et 10 de la loi sur les embargos.
+bargos.
 4 Les art. 11, al. 2, et 14, al. 2, de la loi sur les embargos sont réservés.
 
 Art. 12
@@ -236,7 +235,6 @@ Bulgarie
 Canada
 Chine
 Communauté européenne
-Congo
 Corée du Sud
 Côte d’Ivoire
 Croatie
@@ -246,6 +244,7 @@ Ghana
 Guinée
 Guyana
 Inde
+Indonésie
 Israël
 
 Japon
@@ -280,4 +279,5 @@ Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 Nouvelle teneur selon le ch. I de l’O du DFE du 20 mai 2003 (RO 2003 1200). Mise à
 jour selon le ch. I des O du DFE du 28 août 2003 (RO 2003 3260), du 22 sept. 2003
 (RO 2003 3493), du 20 oct. 2003 (RO 2003 3771), du 13 nov. 2003 (RO 2003 4075),
-du 4 mai 2004 (RO 2004 2415) et du 30 juin 2004 (RO 2004 3387).
+du 4 mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387), du 13 juillet 2004
+(RO 2004 3449) et du 15 août 2005 (RO 2005 4389).
