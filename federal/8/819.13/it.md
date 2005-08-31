@@ -4,8 +4,8 @@ sr: "819.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/310"
 title: "Ordinanza del 23 giugno 1999 sulla sicurezza degli ascensori (Ordinanza sugli ascensori)"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/310/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-310-20020501-it-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/310/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-310-20050901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ sulla sicurezza degli ascensori
 819.13
 
 (Ordinanza sugli ascensori)
-del 23 giugno 1999 (Stato 7 maggio 2002)
+del 23 giugno 1999 (Stato 30 agosto 2005)
 
 Il Consiglio federale svizzero,
-visto l’articolo 16 capoverso 2 della legge federale del 19 marzo 19761 sulla sicurezza delle installazioni e degli apparecchi tecnici;
-vista la legge federale del 24 giugno 19022 concernente gli impianti elettrici a corrente forte e a corrente debole (LIE);
-vista la legge federale del 6 ottobre 19953 sugli ostacoli tecnici al commercio
-(LOTC),
+visto l’articolo 16 capoverso 2 della legge federale del 19 marzo 19761 sulla sicurezza
+delle installazioni e degli apparecchi tecnici;
+vista la legge federale del 24 giugno 19022 concernente gli impianti elettrici a corrente
+forte e a corrente debole (LIE);
+vista la legge federale del 6 ottobre 19953 sugli ostacoli tecnici al commercio (LOTC),
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -29,9 +30,9 @@ Art. 1
 
 Campo d’applicazione
 
-1 La presente ordinanza si applica agli ascensori in servizio permanente negli edifici
+1 La presente ordinanza si applica agli ascensori in servizio permanente negli edifici e
 
-e nelle costruzioni. Essa si applica inoltre ai componenti di sicurezza utilizzati in tali
+nelle costruzioni. Essa si applica inoltre ai componenti di sicurezza utilizzati in tali
 ascensori ed elencati nell’allegato 11.
 2 Sono esclusi dal campo d’applicazione della presente ordinanza:
 
@@ -82,9 +83,10 @@ RS 946.51
 
 Prevenzione degli infortuni
 
-3 Per le esigenze relative agli impianti elettrici, alla loro installazione e al loro controllo fanno stato le prescrizioni dell’ordinanza del 6 settembre 19894 sugli impianti
-a bassa tensione.
+3 Per le esigenze relative agli impianti elettrici, alla loro installazione e al loro con-
 
+trollo fanno stato le prescrizioni dell’ordinanza del 7 novembre 20014 sugli impianti a
+bassa tensione.5
 Art. 2
 
 Definizioni
@@ -93,8 +95,9 @@ Definizioni
 
 a.
 
-ascensore: un apparecchio che collega piani definiti mediante una cabina
-che si sposta lungo guide rigide e la cui inclinazione sull’orizzontale è superiore a 15°, destinata al trasporto:
+ascensore: un apparecchio che collega piani definiti mediante una cabina che
+si sposta lungo guide rigide e la cui inclinazione sull’orizzontale è superiore a
+15°, destinata al trasporto:
 1. di persone,
 2. di persone e cose,
 3. soltanto di cose nella misura in cui l’ascensore può parimenti essere
@@ -102,7 +105,9 @@ comandato da una persona situata all’interno della cabina;
 
 b.
 
-installatore dell’ascensore: la persona fisica o giuridica che si assume la responsabilità della progettazione, della fabbricazione, dell’installazione e della commercializzazione dell’ascensore e redige la dichiarazione di conformità;
+installatore dell’ascensore: la persona fisica o giuridica che si assume la
+responsabilità della progettazione, della fabbricazione, dell’installazione e
+della commercializzazione dell’ascensore e redige la dichiarazione di conformità;
 
 c.
 
@@ -113,14 +118,14 @@ d.
 fabbricante dei componenti di sicurezza: la persona fisica o giuridica che si
 assume la responsabilità della progettazione e della fabbricazione dei componenti di sicurezza e redige la dichiarazione di conformità;
 
-e.
+e.6 ascensore modello: un ascensore rappresentativo, definito con l’aiuto di
+parametri oggettivi, la cui documentazione tecnica indichi come saranno
+rispettati i requisiti essenziali di sicurezza negli ascensori derivati
+dall’ascensore modello e che utilizzino componenti di sicurezza identici.
+2 Sono considerati ascensori anche quelli che si spostano lungo un percorso perfet-
 
-ascensore modello: un ascensore rappresentativo la cui documentazione tecnica indichi come saranno rispettati i requisiti essenziali di sicurezza negli
-ascensori derivati dell’ascensore modello, definito in base a parametri oggettivi e che utilizzi componenti di sicurezza identici.
-
-2 Sono considerati ascensori anche quelli che si spostano lungo un percorso perfettamente definito nello spazio, pur non spostandosi lungo guide rigide (per esempio
-gli ascensori a pantografo).
-
+tamente definito nello spazio, pur non spostandosi lungo guide rigide (per esempio gli
+ascensori a pantografo).
 Art. 3
 
 Immissione in commercio
@@ -129,19 +134,43 @@ Immissione in commercio
 
 ascensori e componenti di sicurezza a scopo di esercizio o uso in Svizzera. Un
 ascensore è considerato trasferito all’utilizzatore a partire dal momento in cui l’installatore glielo mette a disposizione per la prima volta.
-2 È equiparata all’immissione in commercio la messa in servizio di ascensori e componenti di sicurezza a scopo professionale in esercizio proprio, nel caso in cui non
+2 È equiparata all’immissione in commercio la messa in servizio di ascensori e
+
+componenti di sicurezza a scopo professionale in esercizio proprio, nel caso in cui non
 sia preceduta da alcuna immissione in commercio ai sensi del capoverso 1.
-3 Non è considerato immissione in commercio il trasferimento di ascensori e componenti di sicurezza volto allo svolgimento di esperimenti, alla trasformazione o all’esportazione.
 
 4
+5
+6
 
 2
 
 RS 734.27
+Nuovo testo giusta il n. I dell'O del 17 ago. 2005 (RU 2005 4265).
+Nuovo testo giusta il n. I dell'O del 17 ago. 2005 (RU 2005 4265).
 
 Sicurezza degli ascensori
 
 819.13
+
+3 Non è considerato immissione in commercio il trasferimento di ascensori e com-
+
+ponenti di sicurezza volto allo svolgimento di esperimenti, alla trasformazione o
+all’esportazione.
+Art. 3a7
+
+Ascensori derivati da un ascensore modello
+
+1 Le
+
+differenze ammissibili tra un ascensore modello e gli ascensori derivati
+dall’ascensore modello devono essere indicate chiaramente nei documenti tecnici con
+valori massimi e minimi.
+
+2 L’equivalenza delle diverse esecuzioni di una serie di costruzioni per quanto con-
+
+cerne il rispetto delle esigenze fondamentali di sicurezza può essere comprovata per
+mezzo di calcoli o per mezzo di disegni di fabbricazione.
 
 Sezione 2:
 Immissione in commercio di ascensori e componenti di sicurezza nuovi
@@ -153,63 +182,61 @@ Sicurezza
 
 a.
 
-se soddisfano i requisiti essenziali di sicurezza e di salute di cui all’allegato
-1 e se, correttamente installati, sottoposti a manutenzione adeguata ed utilizzati secondo la loro destinazione, non mettono a rischio la sicurezza e la salute delle persone e eventualmente la sicurezza dei beni;
+se soddisfano i requisiti essenziali di sicurezza e di salute di cui all’allegato 1
+e se, correttamente installati, sottoposti a manutenzione adeguata ed utilizzati
+secondo la loro destinazione, non mettono a rischio la sicurezza e la salute
+delle persone e eventualmente la sicurezza dei beni;
 
 b.
 
-se la persona responsabile della realizzazione dell’edificio o della costruzione e l’installatore dell’ascensore si comunicano reciprocamente gli elementi
+se la persona responsabile della realizzazione dell’edificio o della costruzione
+e l’installatore dell’ascensore si comunicano reciprocamente gli elementi
 necessari e prendono le misure adeguate per garantire il corretto funzionamento e la sicurezza di utilizzazione dell’ascensore;
 
 c.
 
-se i vani di corsa previsti per gli ascensori non contengono tubazioni o installazioni diverse da quelle necessarie al funzionamento o alla sicurezza
+se i vani di corsa previsti per gli ascensori non contengono tubazioni o
+installazioni diverse da quelle necessarie al funzionamento o alla sicurezza
 dell’ascensore.
 
 2 I componenti di sicurezza possono essere commercializzati solo:
 
+7
+
 a.
 
-se soddisfano i requisiti essenziali di sicurezza e di salute di cui all’allegato
-1 o consentono agli ascensori sui quali verranno installati di soddisfare detti
+se soddisfano i requisiti essenziali di sicurezza e di salute di cui all’allegato 1
+o consentono agli ascensori sui quali verranno installati di soddisfare detti
 requisiti e
 
 b.
 
 se, correttamente installati, sottoposti a manutenzione adeguata ed utilizzati
 secondo la loro destinazione, gli ascensori sui quali verranno installati non
-mettono a rischio la sicurezza e la salute delle persone e eventualmente la sicurezza dei beni.
+mettono a rischio la sicurezza e la salute delle persone e eventualmente la
+sicurezza dei beni.
 
+Introdotto dal n. I dell'O del 17 ago. 2005 (RU 2005 4265).
+
+3
+
+819.13
 Art. 5
+
+Prevenzione degli infortuni
 
 Norme tecniche
 
-1 Il Segretariato di Stato dell’economia (Seco)5 designa le norme tecniche in grado
+1 Il Segretariato di Stato dell’economia (Seco)8 designa le norme tecniche in grado di
 
-di attuare i requisiti essenziali di sicurezza e di salute.
+attuare i requisiti essenziali di sicurezza e di salute.
 2 Per quanto possibile, designa norme armonizzate a livello internazionale.
 3 Può incaricare organizzazioni svizzere di normazione indipendenti di elaborare tali
 norme tecniche.
 4 Le norme tecniche designate sono pubblicate nel Foglio federale con il titolo e
 
-l’indicazione della fonte6.
-
-5
-
-6
-
-Nuova denominazione giusta l’art. 22 cpv. 1 n. 6 dell’O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il
-presente testo.
-Le liste dei titoli delle norme nonché il loro testo può essere richiesto al Centro informativo svizzero per norme tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
-
-3
-
-819.13
-
+l’indicazione della fonte9.
 Art. 6
-
-Prevenzione degli infortuni
 
 Dichiarazione di conformità
 
@@ -218,159 +245,182 @@ Dichiarazione di conformità
 Chi mette in commercio un ascensore o un componente di sicurezza deve essere in
 grado di presentare una dichiarazione di conformità attestante che l’ascensore o il
 componente di sicurezza è conforme ai requisiti essenziali di sicurezza e di salute e
-che una delle procedure di valutazione della conformità prescritte all’articolo 9 è
-stata effettuata.
+che una delle procedure di valutazione della conformità prescritte all’articolo 9 è stata
+effettuata.
 
-2 Per gli ascensori la dichiarazione di conformità è rilasciata dall’installatore al mo-
+2 Per gli ascensori la dichiarazione di conformità è rilasciata dall’installatore al
+momento della consegna al gestore dell’impianto.
+3 Se un ascensore o un componente di sicurezza sottostà a diversi disciplinamenti che
 
-mento della consegna al gestore dell’impianto.
-3 Se un ascensore o un componente di sicurezza sottostà a diversi disciplinamenti
-
-che esigono dichiarazioni di conformità, queste possono essere riassunte in una dichiarazione unica.
+esigono dichiarazioni di conformità, queste possono essere riassunte in una dichiarazione unica.
 4 Una copia della dichiarazione di conformità deve essere conservata per dieci anni a
+decorrere dall’ultima data di fabbricazione del componente di sicurezza rispettivamente dalla data di commercializzazione dell’ascensore. In caso di produzione in
+serie, il termine decorre dal momento della fabbricazione dell’ultimo esemplare.
+5 La dichiarazione di conformità deve essere redatta in una lingua ufficiale svizzera o
 
-decorrere dall’ultima data di fabbricazione del componente di sicurezza rispettivamente dalla data di commercializzazione dell’ascensore. In caso di produzione in serie, il termine decorre dal momento della fabbricazione dell’ultimo esemplare.
-5 La dichiarazione di conformità deve essere redatta in una lingua ufficiale svizzera
+in lingua inglese e deve comprendere le indicazioni seguenti:
+a.
 
-o in lingua inglese e deve comprendere le indicazioni seguenti:
+8
+
+9
 
 4
 
-a.
-
 per gli ascensori:
 1. nome e indirizzo dell’installatore dell’ascensore,
-2. descrizione dell’ascensore, designazione del tipo o della serie, numero
-di serie e indirizzo della località in cui l’ascensore è installato,
+2. descrizione dell’ascensore, designazione del tipo o della serie, numero di
+serie e indirizzo della località in cui l’ascensore è installato,
 3. anno di installazione dell’ascensore,
 4. le prescrizioni tecniche, le norme o altre specifiche applicate,
-5. eventualmente, nome e indirizzo dell’organismo di controllo e di valutazione della conformità di cui all’articolo 10 che ha eseguito il controllo del tipo dell’ascensore modello ai sensi dell’articolo 9 capoverso
-1 lettere a e b,
-6. eventualmente, nome e indirizzo dell’organismo di controllo o di valutazione della conformità di cui all’articolo 10 che ha eseguito il controllo dell’ascensore ai sensi dell’articolo 9 capoverso 1 lettera d,
-7. eventualmente, nome e indirizzo dell’organismo di controllo o di valutazione della conformità di cui all’articolo 10 che ha eseguito il controllo finale dell’ascensore ai sensi dell’articolo 9 capoverso 1, primo
-punto delle lettere a, b e c,
-8. eventualmente, nome e indirizzo dell’organismo di controllo o di valutazione della conformità di cui all’articolo 10 che ha controllato il sistema di garanzia qualità utilizzato dall’installatore ai sensi dell’articolo
-9 capoverso 1, secondo e terzo punto delle lettere a, b e c nonché secondo l’articolo 9 capoverso 1 lettera e,
-9. nome e indirizzo della persona che ha firmato la dichiarazione di conformità per l’installatore;
-
-b.
-
-per i componenti di sicurezza:
+5. eventualmente, nome e indirizzo dell’organismo di controllo e di valutazione della conformità di cui all’articolo 10 che ha eseguito il controllo
+del tipo dell’ascensore modello ai sensi dell’articolo 9 capoverso 1 lettere a e b,
+Nuova denominazione giusta l’art. 22 cpv. 1 n. 6 dell’O del 17 nov. 1999, in vigore dal
+1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il presente
+testo.
+Le liste dei titoli delle norme designate e il loro testo possono essere richiesti
+all’Associazione svizzera di normalizzazione (SNV), Bürglistrasse 29, CH-8400 Winterthur; www.snv.ch (RU 2005 4265).
 
 Sicurezza degli ascensori
 
-1.
-2.
-3.
-4.
-5.
 6.
-
 7.
 
 8.
 
 9.
+b.
 
 Art. 7
 
 819.13
 
-nome e indirizzo del fabbricante dei componenti di sicurezza o del suo
+eventualmente, nome e indirizzo dell’organismo di controllo o di valutazione della conformità di cui all’articolo 10 che ha eseguito il controllo
+dell’ascensore ai sensi dell’articolo 9 capoverso 1 lettera d,
+eventualmente, nome e indirizzo dell’organismo di controllo o di valutazione della conformità di cui all’articolo 10 che ha eseguito il controllo
+finale dell’ascensore ai sensi dell’articolo 9 capoverso 1, primo punto
+delle lettere a, b e c,
+eventualmente, nome e indirizzo dell’organismo di controllo o di valutazione della conformità di cui all’articolo 10 che ha controllato il
+sistema di garanzia qualità utilizzato dall’installatore ai sensi
+dell’articolo 9 capoverso 1, secondo e terzo punto delle lettere a, b e c
+nonché secondo l’articolo 9 capoverso 1 lettera e,
+nome e indirizzo della persona che ha firmato la dichiarazione di conformità per l’installatore;
+
+per i componenti di sicurezza:
+1. nome e indirizzo del fabbricante dei componenti di sicurezza o del suo
 rappresentante domiciliato in Svizzera,
-descrizione del componente di sicurezza, designazione del tipo o della
+2. descrizione del componente di sicurezza, designazione del tipo o della
 serie, eventuale numero di serie,
-funzione di sicurezza esercitata dal componente, qualora essa non risulti evidente dalla descrizione,
-anno di fabbricazione del componente di sicurezza,
-le prescrizioni tecniche, le norme o altre specifiche applicate,
-eventualmente, nome e indirizzo dell’organismo di controllo o di valutazione della conformità di cui all’articolo 10 che ha effettuato il controllo del tipo ai sensi dell’articolo 9 capoverso 3 lettere a e b,
-eventualmente, nome e indirizzo dell’organismo di controllo o di valutazione della conformità di cui all’articolo 10 che ha effettuato il controllo della produzione ai sensi dell’articolo 9 capoverso 3 lettera b,
-eventualmente, nome e indirizzo dell’organismo di controllo o di valutazione della conformità di cui all’articolo 10 che ha controllato il sistema di garanzia qualità applicato dal fabbricante ai sensi dell’articolo
+3. funzione di sicurezza esercitata dal componente, qualora essa non risulti
+evidente dalla descrizione,
+4. anno di fabbricazione del componente di sicurezza,
+5. le prescrizioni tecniche, le norme o altre specifiche applicate,
+6. eventualmente, nome e indirizzo dell’organismo di controllo o di valutazione della conformità di cui all’articolo 10 che ha effettuato il controllo del tipo ai sensi dell’articolo 9 capoverso 3 lettere a e b,
+7. eventualmente, nome e indirizzo dell’organismo di controllo o di valutazione della conformità di cui all’articolo 10 che ha effettuato il controllo della produzione ai sensi dell’articolo 9 capoverso 3 lettera b,
+8. eventualmente, nome e indirizzo dell’organismo di controllo o di valutazione della conformità di cui all’articolo 10 che ha controllato il
+sistema di garanzia qualità applicato dal fabbricante ai sensi dell’articolo
 9 capoverso 3 lettera c,
-nome e indirizzo della persona che ha firmato la dichiarazione di conformità per il fabbricante dei componenti di sicurezza o per il suo rappresentante domiciliato in Svizzera.
+9. nome e indirizzo della persona che ha firmato la dichiarazione di conformità per il fabbricante dei componenti di sicurezza o per il suo rappresentante domiciliato in Svizzera.
 Conformità con i requisiti
 
 1 Se gli ascensori o i componenti di sicurezza sono costruiti conformemente alle
 
-norme tecniche giusta l’articolo 5, si presuppone che i requisiti essenziali di sicurezza e di salute siano soddisfatti.
-2 Se queste norme non sono applicate o lo sono solo in parte, chi mette in commer-
+norme tecniche giusta l’articolo 5, si presuppone che i requisiti essenziali di sicurezza
+e di salute siano soddisfatti.
 
-cio deve essere in grado di garantire che i requisiti essenziali di sicurezza e di salute
-sono rispettati in altro modo.
+5
+
+819.13
+
+Prevenzione degli infortuni
+
+2 Se queste norme non sono applicate o lo sono solo in parte, chi mette in commercio
+
+deve essere in grado di garantire che i requisiti essenziali di sicurezza e di salute sono
+rispettati in altro modo.
 Art. 8
 
 Documentazione tecnica
 
 1 Quale prova dell’adempimento dei requisiti essenziali di sicurezza e di salute di cui
 
-all’articolo 4, chi mette in commercio deve poter esibire in tempo utile, nel corso di
-un decennio a contare dalla fabbricazione, una documentazione tecnica sufficiente.
-Nel caso di prodotti in serie, il termine decorre dalla fabbricazione dell’ultimo
-esemplare.
+all’articolo 4, chi mette in commercio deve poter esibire in tempo utile, nel corso di un
+decennio a contare dalla fabbricazione, una documentazione tecnica sufficiente. Nel
+caso di prodotti in serie, il termine decorre dalla fabbricazione dell’ultimo esemplare.
 2 Agli ascensori e ai componenti di sicurezza si applicano i requisiti speciali riguar-
 
 danti l’approntamento della documentazione tecnica che figurano negli allegati 2 a 10.
-3 La documentazione o le informazioni necessarie alla loro valutazione devono esse-
+3 La documentazione o le informazioni necessarie alla loro valutazione devono essere
 
-re presentate o messe a disposizione degli organi esecutivi in una lingua ufficiale
+presentate o messe a disposizione degli organi di controllo10 in una lingua ufficiale
 svizzera o in inglese.
-
-5
-
-819.13
-
 Art. 9
-
-Prevenzione degli infortuni
 
 Procedura di valutazione della conformità
 
-1 Prima della commercializzazione, l’ascensore deve essere stato oggetto di una del-
+1 Prima della commercializzazione, l’ascensore deve essere stato oggetto di una delle
 
-le seguenti procedure:
+seguenti procedure:
+
+10
+
+6
+
 a.
 
-qualora sia stato progettato in conformità a un ascensore sottoposto all’esame del tipo di cui all’allegato 2 lettera B, esso è costruito, installato e provato attuando le seguenti procedure, fermo restando che le procedure relative
-alle fasi di progettazione e costruzione, da un lato, e quelle di installazione e
-di prova, dall’altro, possono essere compiute sullo stesso ascensore:
+qualora sia stato progettato in conformità a un ascensore sottoposto all’esame
+del tipo (modulo B) di cui all’allegato 2 lettera B, esso è costruito, installato e
+provato attuando una delle seguenti procedure, fermo restando che le procedure relative alle fasi di progettazione e costruzione, da un lato, e quelle di
+istallazione e di prova, dall’altro, possono essere compiute sullo stesso
+ascensore:
 1. il controllo finale di cui all’allegato 3,
-2. il sistema di garanzia qualità di cui all’allegato 8, oppure
-3. il sistema di garanzia qualità di cui all’allegato 10;
+2. il sistema di garanzia qualità di cui all’allegato 8 (modulo E), oppure
+3. il sistema di garanzia qualità di cui all’allegato 10 (modulo D);
 
 b.
 
 qualora sia stato progettato in conformità a un ascensore modello sottoposto
-all’esame del tipo di cui all’allegato 2 lettera B, esso è costruito, installato e
-provato attuando:
+all’esame del tipo (modulo B) di cui all’allegato 2 lettera B, esso è costruito,
+installato e provato attuando:
 1. il controllo finale di cui all’allegato 3,
-2. il sistema di garanzia qualità di cui all’allegato 8, oppure
-3. il sistema di garanzia qualità di cui all’allegato 10;
+2. il sistema di garanzia qualità di cui all’allegato 8 (modulo E), oppure
+3. il sistema di garanzia qualità di cui all’allegato 10 (modulo D);
 
 c.
 
 qualora sia stato progettato in conformità a un ascensore per il quale sia stato
-attuato un sistema di garanzia qualità conforme all’allegato 9, integrato da
-un controllo del progetto ove questo non sia interamente conforme alle norme armonizzate, esso è costruito, installato e provato attuando:
+attuato un sistema di garanzia qualità conforme all’allegato 9 (modulo H),
+integrato da un controllo del progetto ove questo non sia interamente conforme alle norme armonizzate, esso è costruito, installato e provato attuando:
 1. il controllo finale di cui all’allegato 3,
-2. il sistema di garanzia qualità di cui all’allegato 8, oppure
-3. il sistema di garanzia qualità di cui all’allegato 10;
 
+Nuova espr. giusta il n. I dell'O del 17 ago. 2005 (RU 2005 4265). Di detta modifica é stato
+tenuto conto in tutto il presente testo.
+
+Sicurezza degli ascensori
+
+2.
+3.
 d.
 
-negli altri casi si applicano le procedure seguenti:
-1. la procedura di verifica dell’unità di cui all’allegato 6 ad opera di un
-organismo di valutazione della conformità di cui all’articolo 10, oppure
-2. la procedura garanzia di qualità di cui all’allegato 9, integrata da un
-controllo del progetto se quest’ultimo non è interamente conforme alle
-norme armonizzate.
+819.13
+
+il sistema di garanzia qualità di cui all’allegato 8 (modulo E) oppure
+il sistema di garanzia qualità di cui all’allegato 10 (modulo D);
+
+negli altri casi si applica:
+1. la procedura di verifica di un unico prodotto di cui all’allegato 6 (modulo
+G) ad opera di un organismo di valutazione della conformità secondo
+l’articolo 10, oppure
+2. la procedura garanzia qualità di cui all’allegato 9 (modulo H), integrata
+da un controllo del progetto se quest’ultimo non è interamente conforme
+alle norme armonizzate.11
 
 2 Nei casi del capoverso 1 lettere a, b e c, la persona responsabile del progetto deve
+
 fornire alla persona responsabile della costruzione, dell’installazione e delle prove
 tutta la documentazione e le indicazioni necessarie affinché queste operazioni si
 possano svolgere in piena sicurezza.
 3 Prima della commercializzazione dei componenti di sicurezza, il fabbricante deve:
-
-6
 
 a.
 
@@ -385,8 +435,6 @@ presentare il modello del componente di sicurezza per un esame del tipo
 conforme all’allegato 2 lettera A e applicare un sistema di garanzia qualità
 conforme all’allegato 4 per il controllo della produzione; oppure
 
-Sicurezza degli ascensori
-
 c.
 
 applicare un sistema di garanzia qualità totale conforme all’allegato 5.
@@ -395,14 +443,12 @@ Art. 10
 
 Organismi di controllo e di valutazione della conformità
 
-819.13
+1 Gli organismi di valutazione e di controllo della conformità per un settore specifico,
 
-1 Gli organismi di valutazione e di controllo della conformità per un settore specifi-
-
-co, a cui si può ricorrere conformemente all’articolo 9, devono essere:
+a cui si può ricorrere conformemente all’articolo 9, devono essere:
 a.
 
-accreditati ai sensi dell’ordinanza del 17 giugno 19967 sull’accreditamento e
+accreditati ai sensi dell’ordinanza del 17 giugno 199612 sull’accreditamento e
 sulla designazione;
 
 b.
@@ -422,11 +468,24 @@ Art. 11
 
 Manuali
 
-1 I manuali per l’esercizio, l’uso e la manutenzione nonché gli opuscoli informativi
+1 I manuali per l’esercizio, l’uso e la manutenzione prescritti nei requisiti essenziali di
 
-prescritti nei requisiti essenziali di sicurezza e di salute di cui all’articolo 4 devono
-essere redatti nella lingua ufficiale svizzera della regione in cui l’ascensore o il componente di sicurezza sarà presumibilmente utilizzato.
+sicurezza e di salute secondo l’allegato 1 devono essere redatti nella lingua ufficiale
+11
+12
+
+Nuovo testo giusta il n. I dell'O del 17 ago. 2005 (RU 2005 4265).
+RS 946.512
+
+7
+
+819.13
+
+Prevenzione degli infortuni
+
+svizzera della regione in cui l’ascensore o il componente di sicurezza sarà presumibilmente utilizzato.13
 2 Qualora l’installazione e la manutenzione di un ascensore o di un componente di
+
 sicurezza debbano essere eseguite esclusivamente da personale specializzato del
 produttore o da un suo rappresentante domiciliato in Svizzera, il manuale relativo a
 questi lavori può essere redatto nella lingua del personale specializzato. Le informazioni necessarie devono essere fornite agli organi incaricati dell’applicazione in una
@@ -436,26 +495,17 @@ Sezione 3:
 Trasformazioni e rinnovamenti di ascensori e componenti
 di sicurezza usati
 Art. 12
-1 Le trasformazioni o i rinnovamenti che incidono in modo considerevole sulla sicu-
+1 Le
 
-rezza dell’ascensore rispettivamente del componente di sicurezza sottostanno in
+trasformazioni o i rinnovamenti che incidono in modo considerevole sulla
+sicurezza dell’ascensore rispettivamente del componente di sicurezza sottostanno in
 quanto tali ai requisiti di sicurezza tecnica ma non ai requisiti di carattere formale
 relativi all’immissione in commercio di ascensori e componenti di sicurezza nuovi.
-Non è considerato un rinnovamento la sostituzione di componenti nel quadro dei lavori di manutenzione.
+Non è considerato un rinnovamento la sostituzione di componenti nel quadro dei
+lavori di manutenzione.
+
 2 Le caratteristiche tecniche e architettoniche degli ascensori che hanno un valore
-
 storico dal punto di vista della conservazione del patrimonio vanno conservate. Se
-
-7
-
-RS 946.512
-
-7
-
-819.13
-
-Prevenzione degli infortuni
-
 dopo le trasformazioni o i rinnovamenti permangono rischi particolari, è necessario
 adottare le misure appropriate per garantire la sicurezza e la salute degli utilizzatori.
 
@@ -463,104 +513,93 @@ Sezione 4: Esposizioni e presentazioni
 Art. 13
 Ascensori e componenti di sicurezza non confacenti alle condizioni per l’immissione
 in commercio possono essere esposti o presentati se:
+
+13
+
+8
+
 a.
 
-una targhetta indica chiaramente che l’adempimento dei requisiti legali non
-è comprovato e per questa ragione tali ascensori e componenti di sicurezza
-non possono ancora essere messi in circolazione; e
+una targhetta indica chiaramente che l’adempimento dei requisiti legali non è
+comprovato e per questa ragione tali ascensori e componenti di sicurezza non
+possono ancora essere messi in circolazione; e
 
 b.
 
-si sono adottate le misure necessarie per garantire la sicurezza e la salute delle persone nonché eventualmente la sicurezza dei beni.
+si sono adottate le misure necessarie per garantire la sicurezza e la salute delle
+persone nonché eventualmente la sicurezza dei beni.
+
+Nuovo testo giusta il n. I dell'O del 17 ago. 2005 (RU 2005 4265).
+
+Sicurezza degli ascensori
+
+819.13
+
+Sezione 4a:14 Obbligo di notifica
+Art. 13a
+
+Notifica di ascensori immessi in commercio
+
+1 L’installatore dell’ascensore notifica agli organi di controllo designati dal Diparti-
+
+mento federale dell’economia (DFE) i nuovi ascensori che intende commercializzare
+entro 30 giorni dall’immissione in commercio.
+2 Le notifiche devono contenere almeno le seguenti indicazioni:
+
+a.
+
+l’impresa che commercializza gli ascensori;
+
+b.
+
+l’indirizzo del luogo di montaggio;
+
+c.
+
+la data dell’immissione in commercio;
+
+d.
+
+a seconda del tipo di ascensore:
+1. l’ambito di impiego (nell’impresa/fuori dell’impresa);
+2. il tipo di trazione (elettrica, idraulica; con/senza sala macchine);
+3. la corsa massima, il numero delle fermate e il carico nominale.
+
+Art. 13b
+
+Registro degli ascensori
+
+1 Il DFE designa tra gli organi di controllo competenti per gli ascensori un organo che
+
+tiene un registro degli ascensori allo scopo del controllo successivo (organo di
+registrazione).
+2 Il registro degli ascensori contiene i dati necessari all’adempimento dei compiti
+connessi al controllo successivo, ma almeno i dati di cui all’articolo 13a capoverso 2.
+3 L’organo di registrazione trasmette agli altri organi di controllo competenti per gli
+
+ascensori, per gli ascensori che sono di loro competenza, almeno i dati di cui
+all’articolo 13a capoverso 2 di cui essi hanno bisogno per adempiere i loro compiti.
 
 Sezione 5: Controllo ulteriore
 Art. 14
 
 Principio
 
-1 Gli organi esecutivi effettuano controlli a campionatura in merito all’osservanza
+1 Gli organi di controllo effettuano controlli a campionatura in merito all’osservanza
 
 delle prescrizioni di sicurezza per ascensori e componenti di sicurezza. Essi procedono inoltre a un controllo se vi sono indizi giustificati secondo i quali un prodotto
 non corrisponde alle prescrizioni.
 2 Le competenze sono disciplinate dall’articolo 11 dell’ordinanza del 12 giugno
-19958 sulla sicurezza delle installazioni e degli apparecchi tecnici (OSIT). Nel caso
+
+199515 sulla sicurezza delle installazioni e degli apparecchi tecnici (OSIT). Nel caso
 di componenti o impianti elettrici, le competenze sono disciplinate dalla legislazione
 sull’elettricità.
-3 Per un periodo definito gli organi esecutivi possono chiedere all’Amministrazione
-delle dogane informazioni sull’importazione di ascensori e componenti di sicurezza
-designati con precisione.
 
-Art. 15
+14
+15
 
-Competenze degli organi esecutivi
-
-1 Nell’ambito dei controlli a posteriori gli organi esecutivi sono autorizzati a chiede-
-
-re la documentazione e le informazioni necessarie alla prova della conformità di
-ascensori e componenti di sicurezza, a prelevare campioni e a far effettuare collaudi
-come pure ad accedere ai locali commerciali durante il normale orario di lavoro.
-2 Se chi mette in commercio non presenta la documentazione richiesta entro il termine stabilito dagli organi esecutivi o non la fornisce in modo completo, gli organi
-esecutivi possono ordinare una verifica ulteriore. Le spese sono a carico di chi mette
-in commercio.
-
-8
-
-8
-
+Introdotta dal n. I dell'O del 17 ago. 2005 (RU 2005 4265).
 RS 819.11
-
-Sicurezza degli ascensori
-
-819.13
-
-3 Gli organi esecutivi possono ordinare una verifica ulteriore anche nel caso in cui:
-
-a.
-
-dalla dichiarazione di conformità ai sensi dell’articolo 6 non risulta in modo
-sufficiente che un ascensore o un componente di sicurezza è conforme ai requisiti;
-
-b.
-
-esistono dubbi sul fatto che un ascensore o un componente di sicurezza corrisponda alla documentazione inoltrata.
-
-4 Se la verifica ulteriore ai sensi del capoverso 3 appura che l’ascensore o un componente di sicurezza non soddisfa i requisiti, le spese sono a carico di chi mette in
-commercio.
-5 Prima di ordinare una verifica ulteriore, gli organi esecutivi danno a chi mette in
-
-commercio la possibilità di esprimersi in merito.
-Art. 16
-
-Provvedimenti
-
-1 Se il controllo o la verifica ulteriore appurano che sono state violate disposizioni
-
-della presente ordinanza, gli organi esecutivi decidono i provvedimenti adeguati.
-2 Se un ascensore o un componente di sicurezza non corrisponde alle prescrizioni,
-
-l’organo esecutivo informa la persona che intende immetterlo in commercio del risultato della procedura di controllo e la invita ad esprimere le sue osservazioni. In
-seguito, ordina mediante decisione le eventuali misure di sicurezza necessarie accordando un adeguato termine per la loro adozione. In caso di grave pericolo, può ordinare l’arresto dell’impianto, proibire o limitare il proseguimento dell’esercizio come
-pure pubblicare i provvedimenti presi.
-3 Per decisioni di questo genere gli organi esecutivi riscuotono emolumenti confor-
-
-memente all’ordinanza del 30 aprile 19999 sulle tasse per le installazioni e gli apparecchi tecnici e addebitano agli interessati i relativi costi.
-4 Gli organi esecutivi si informano vicendevolmente e informano il Seco e in parti-
-
-colare annunciano al Seco quali ascensori e componenti di sicurezza non soddisfano
-le misure di sicurezza. Se è emessa una decisione secondo il capoverso 2, essi inviano una copia della decisione al Seco.10
-5 La legge sulla procedura amministrativa11 si applica parimenti agli organi esecuti-
-
-vi, alle organizzazioni specializzate o alle istituzioni che non sono rette dal diritto
-pubblico.
-
-9
-10
-11
-
-RS 172.048.191
-Nuovo testo del per. giusta il n. II 2 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 853).
-RS 172.021
 
 9
 
@@ -568,54 +607,146 @@ RS 172.021
 
 Prevenzione degli infortuni
 
+3 Per un periodo definito gli organi di controllo possono chiedere all’Amministrazione
+
+delle dogane informazioni sull’importazione di ascensori e componenti di sicurezza
+designati con precisione.
+Art. 15
+
+Competenze degli organi di controllo
+
+1 Nell’ambito dei controlli a posteriori gli organi di controllo sono autorizzati a
+
+chiedere la documentazione e le informazioni necessarie alla prova della conformità
+di ascensori e componenti di sicurezza, a prelevare campioni e a far effettuare collaudi
+come pure ad accedere ai locali commerciali durante il normale orario di lavoro.
+2 Se chi mette in commercio non presenta la documentazione richiesta entro il termine
+
+stabilito dagli organi di controllo o non la fornisce in modo completo, gli organi di
+controllo possono ordinare una verifica ulteriore. Le spese sono a carico di chi mette
+in commercio.
+3 Gli organi di controllo possono ordinare una verifica ulteriore anche nel caso in cui:
+
+a.
+
+dalla dichiarazione di conformità ai sensi dell’articolo 6 non risulta in modo
+sufficiente che un ascensore o un componente di sicurezza è conforme ai
+requisiti;
+
+b.
+
+esistono dubbi sul fatto che un ascensore o un componente di sicurezza corrisponda alla documentazione inoltrata.
+
+4 Se la verifica ulteriore ai sensi del capoverso 3 appura che l’ascensore o un com-
+
+ponente di sicurezza non soddisfa i requisiti, le spese sono a carico di chi mette in
+commercio.
+5 Prima di ordinare una verifica ulteriore, gli organi di controllo danno a chi mette in
+commercio la possibilità di esprimersi in merito.
+
+Art. 16
+
+Provvedimenti
+
+1 Se il controllo o la verifica ulteriore appurano che sono state violate disposizioni
+
+della presente ordinanza, gli organi di controllo decidono i provvedimenti adeguati.
+2 Se un ascensore o un componente di sicurezza non corrisponde alle prescrizioni,
+
+l’organo di controllo informa la persona che intende immetterlo in commercio del
+risultato della procedura di controllo e la invita ad esprimere le sue osservazioni. In
+seguito, ordina mediante decisione le eventuali misure di sicurezza necessarie
+accordando un adeguato termine per la loro adozione. In caso di grave pericolo, può
+ordinare l’arresto dell’impianto, proibire o limitare il proseguimento dell’esercizio
+come pure pubblicare i provvedimenti presi.
+3 Per decisioni di questo genere gli organi di controllo riscuotono emolumenti con-
+
+formemente all’ordinanza del 30 aprile 199916 sulle tasse per le installazioni e gli
+apparecchi tecnici e addebitano agli interessati i relativi costi.
+4 Gli organi di controllo si informano vicendevolmente e informano il Seco e in
+
+particolare annunciano al Seco quali ascensori e componenti di sicurezza non soddi16
+
+10
+
+RS 172.048.191
+
+Sicurezza degli ascensori
+
+819.13
+
+sfano le misure di sicurezza. Se è emessa una decisione secondo il capoverso 2, essi
+inviano una copia della decisione al Seco.17
+5 La legge del 20 dicembre 196818 sulla procedura amministrativa si applica parimenti
+agli organi di controllo, alle organizzazioni specializzate o alle istituzioni che non
+sono rette dal diritto pubblico.
+
 Sezione 6: Vigilanza e coordinamento
 Art. 17
 1 La vigilanza sull’esecuzione della legge spetta al Seco.
-2 Il Seco si occupa, d’intesa con la Commissione, di coordinare le attività degli or-
+2 Il Seco si occupa, d’intesa con la Commissione, di coordinare le attività degli organi
 
-gani esecutivi e decide in merito a questioni di competenza.
+di controllo e decide in merito a questioni di competenza.
 
 Sezione 7: Disposizioni finali
 Art. 18
 
 Disposizioni transitorie
 
-1 Ascensori e componenti di sicurezza che soddisfano le esigenze del diritto anterio-
+1 Ascensori e componenti di sicurezza che soddisfano le esigenze del diritto anteriore
 
-re possono essere immessi in commercio solo fino al 31 luglio 2001.
+possono essere immessi in commercio solo fino al 31 luglio 2001.
 2 Gli ascensori per i quali un permesso di costruzione definitivo valido è stato rila-
 
-sciato prima del 31 luglio 2000 possono essere immessi in commercio, nell’ambito
-di tale permesso e secondo le prescrizioni del diritto anteriore, fino al 31 luglio
-2002.
+sciato prima del 31 luglio 2000 possono essere immessi in commercio, nell’ambito di
+tale permesso e secondo le prescrizioni del diritto anteriore, fino al 31 luglio 2002.
+Art. 18a19
+
+Disposizione transitoria relativa alla modifica del 17 agosto 2005
+
+Gli installatori di ascensori notificano agli organi di controllo designati dal DFE, entro
+il 1° settembre 2006 (12 mesi dopo l’entrata in vigore della modifica del 17 agosto
+2005 della presente ordinanza), gli ascensori immessi in commercio dal 1° agosto
+2001.
 Art. 19
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 1999.
 
-10
+17
+18
+19
 
-Sicurezza degli ascensori
+Nuovo testo del per. giusta il n. II 2 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 853).
+RS 172.021
+Introdotto dal n. I dell'O del 17 ago. 2005 (RU 2005 4265).
+
+11
 
 819.13
 
-Allegato 1
-(art. 4 cpv. 1 lett. a, cpv. 2 lett. a)
-(allegato 3 punti 4-6, allegato 6 cpv. 1 lett. a, cpv. 2 lett. a, allegato 11 punto 2)
+Prevenzione degli infortuni
 
-Requisiti essenziali di sicurezza e di salute
-relativi alla progettazione e alla costruzione degli ascensori
-e dei componenti di sicurezza
+Allegato 120
+(art. 4 cpv. 1 lett. a e cpv. 2 lett. a)
+(allegato 3 n. 4–6, allegato 6 cpv. 1 lett. a, allegato 11 n. 2)
+
+Requisiti essenziali di sicurezza e di salute relativi alla
+progettazione e alla costruzione degli ascensori e dei componenti
+di sicurezza
 Osservazioni preliminari
 1.
 
 Gli obblighi previsti dai requisiti essenziali di sicurezza e di salute si applicano soltanto se il rischio corrispondente sussiste allorché l’ascensore o il
-componente di sicurezza in questione viene utilizzato alle condizioni previste dall’installatore dell’ascensore o dal fabbricante del componente di sicurezza.
+componente di sicurezza in questione viene utilizzato alle condizioni previste
+dall’installatore dell’ascensore o dal fabbricante del componente di sicurezza.
 
 2.
 
-I requisiti essenziali di sicurezza e di salute elencati nell’ordinanza sono inderogabili. Tuttavia, tenuto conto dello stato della tecnica, gli obiettivi da
+I requisiti essenziali di sicurezza e di salute elencati nell’ordinanza sono
+inderogabili. Tuttavia, tenuto conto dello stato della tecnica, gli obiettivi da
 essi prefissi possono non essere raggiunti. In questo caso e nella misura del
 possibile l’ascensore o il componente di sicurezza deve essere progettato e
 costruito per tendere verso tali obiettivi.
@@ -624,7 +755,8 @@ costruito per tendere verso tali obiettivi.
 
 Il fabbricante del componente di sicurezza e l’installatore dell’ascensore
 hanno l’obbligo di effettuare un’analisi dei rischi per individuare tutti quelli
-che concernono il loro prodotto; devono, inoltre, progettarlo e costruirlo tenendo presente tale analisi.
+che concernono il loro prodotto; devono, inoltre, progettarlo e costruirlo
+tenendo presente tale analisi.
 
 1
 
@@ -632,37 +764,41 @@ Considerazioni generali
 
 1.1
 
-Applicazione dei requisiti essenziali di sicurezza e di salute per macchine
-ai sensi dell’articolo 2 capoverso 1 OSIT
+Applicazione dei requisiti essenziali di sicurezza e di salute per
+macchine ai sensi dell’articolo 2 capoverso 1 OSIT
 Allorquando il rischio corrispondente sussiste e non è trattato nel presente
 allegato, si applicano i requisiti essenziali di sicurezza e di salute di cui
-all’articolo 3 OSIT12 il quale rinvia all’allegato I della direttiva
-89/392/CEE13. Il requisito essenziale di cui al punto 1.1.2 dell’allegato I
-della direttiva 89/392/CEE è in ogni caso applicabile.
+nell’articolo 3 OSIT21 il quale rinvia all’allegato I della direttiva 98/37/CE del
+Parlamento europeo e del Consiglio del 22 giugno 1998 22 concernente il
+ravvicinamento delle legislazioni degli Stati membri relative alle macchine
+(direttiva 98/37/CE). Il requisito essenziale di cui al numero 1.1.2
+dell’allegato I della direttiva 98/37/CE è in ogni caso applicabile.
 
 1.2
 
 Cabina
 La cabina deve essere progettata e costruita in modo da offrire lo spazio e la
-resistenza corrispondenti al numero massimo di persone e al carico nominale dell’ascensore fissati dall’installatore.
+resistenza corrispondenti al numero massimo di persone e al carico nominale
+dell’ascensore fissati dall’installatore.
+
+20
+21
+22
 
 12
-13
 
+Aggiornato dal n.II dell'O del 17 ago. 2005 (RU 2005 4265).
 RS 819.11
-GU L 183/9 del 29.6.1989 modificata dalle Direttive 91/368 del 20.6.1991 (GU L 198/16
-del 22.7.1991), 93/44 del 14.6.1993 (GU L 175/12 del 19.7.1993) e 93/68 del 22.7.1993
-(GU L 220/1 del 30.8.1993). Il testo della direttiva può essere chiesto al Centro informativo svizzero per norme tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
+GU L 207 del 23.7.1998, pag. 1; GU L 331 del 7.12.1998, pag. 1.
 
-11
+Sicurezza degli ascensori
 
 819.13
 
-Prevenzione degli infortuni
-
-Se l’ascensore è destinato al trasporto di persone e le dimensioni lo permettono, la cabina deve essere progettata e costruita in modo da non ostacolare
-o impedire tramite le sue caratteristiche strutturali l’accesso e l’uso da parte
-dei disabili e in modo da permettere tutti gli adeguamenti appropriati destinati a facilitarne l’utilizzazione.
+Se l’ascensore è destinato al trasporto di persone e le dimensioni lo permettono, la cabina deve essere progettata e costruita in modo da non ostacolare o
+impedire tramite le sue caratteristiche strutturali l’accesso e l’uso da parte dei
+disabili e in modo da permettere tutti gli adeguamenti appropriati destinati a
+facilitarne l’utilizzazione.
 1.3
 
 Elementi di sospensione e elementi di sostegno
@@ -671,8 +807,8 @@ garantire un adeguato livello di sicurezza totale e ridurre al minimo il rischio
 di caduta della cabina, tenendo conto delle condizioni di utilizzazione, dei
 materiali impiegati e delle condizioni di fabbricazione.
 Qualora per la sospensione della cabina si utilizzino funi o catene, devono
-esserci almeno due funi o catene indipendenti l’una dall’altra, ciascuna con
-un proprio sistema di attacco. Tali funi o catene non devono comportare né
+esserci almeno due funi o catene indipendenti l’una dall’altra, ciascuna con un
+proprio sistema di attacco. Tali funi o catene non devono comportare né
 raccordi, né impiombature, eccetto quelli necessari al loro fissaggio o al loro
 allacciamento.
 
@@ -682,7 +818,9 @@ Controllo delle sollecitazioni (compresa la velocità eccessiva)
 
 1.4.1
 
-Gli ascensori devono essere progettati, costruiti e installati in modo da rendere senza effetto l’ordine di comando dei movimenti qualora il carico superi il valore nominale.
+Gli ascensori devono essere progettati, costruiti e installati in modo da rendere
+senza effetto l’ordine di comando dei movimenti qualora il carico superi il
+valore nominale.
 
 1.4.2
 
@@ -707,11 +845,14 @@ Motore
 1.5.1
 
 Ciascun ascensore destinato al trasporto di persone deve avere un proprio
-macchinario. Questo requisito non concerne gli ascensori in cui i contrappesi siano sostituiti da una seconda cabina.
+macchinario. Questo requisito non concerne gli ascensori in cui i contrappesi
+siano sostituiti da una seconda cabina.
 
 1.5.2
 
-L’installatore dell’ascensore deve prevedere che il macchinario e i dispositivi associati di un ascensore non siano accessibili tranne che per la manutenzione e per i casi di emergenza.
+L’installatore dell’ascensore deve prevedere che il macchinario e i dispositivi
+associati di un ascensore non siano accessibili tranne che per la manutenzione
+e per i casi di emergenza.
 
 1.6
 
@@ -719,29 +860,31 @@ Comandi
 
 1.6.1
 
-I comandi degli ascensori destinati al trasporto dei disabili non accompagnati devono essere opportunamente progettati e disposti.
+I comandi degli ascensori destinati al trasporto dei disabili non accompagnati
+devono essere opportunamente progettati e disposti.
 
 1.6.2
 
 La funzione dei comandi deve essere chiaramente indicata.
 
-12
-
-Sicurezza degli ascensori
+13
 
 819.13
 
+Prevenzione degli infortuni
+
 1.6.3
 
-I circuiti di azionamento di una batteria di ascensori possono essere comuni
-o interconnessi.
+I circuiti di azionamento di una batteria di ascensori possono essere comuni o
+interconnessi.
 
 1.6.4
 
 Il materiale elettrico deve essere installato e collegato in modo che:
 – sia impossibile fare confusione con circuiti non appartenenti all’ascensore,
 – l’alimentazione di energia possa essere commutata sotto carico,
-– i movimenti dell’ascensore dipendano da meccanismi di sicurezza collocati in un circuito di comando a sicurezza intrinseca,
+– i movimenti dell’ascensore dipendano da meccanismi di sicurezza collocati
+in un circuito di comando a sicurezza intrinseca,
 – un guasto all’impianto elettrico non provochi una situazione pericolosa.
 
 2
@@ -750,7 +893,8 @@ Rischi per le persone al di fuori della cabina
 
 2.1
 
-L’ascensore deve essere progettato e costruito in modo che l’accesso al volume percorso dalla cabina sia impedito, tranne che per la manutenzione e i
+L’ascensore deve essere progettato e costruito in modo che l’accesso al
+volume percorso dalla cabina sia impedito, tranne che per la manutenzione e i
 casi di emergenza. Prima che una persona si trovi in tale volume, l’utilizzo
 normale dell’ascensore deve essere reso impossibile.
 
@@ -758,31 +902,33 @@ normale dell’ascensore deve essere reso impossibile.
 
 L’ascensore deve essere progettato e costruito in modo da impedire il rischio
 di schiacciamento quando la cabina venga a trovarsi in una posizione estrema.
-Si raggiunge questo obiettivo mediante uno spazio libero o un volume di
+Si consegue questo obiettivo mediante uno spazio libero o un volume di
 rifugio oltre le posizioni estreme.
-Tuttavia, in casi eccezionali, in particolare in edifici già esistenti, le autorità
-competenti possono prevedere altri mezzi appropriati per evitare tale rischio
-se la soluzione precedente è irrealizzabile.
+Tuttavia, in casi eccezionali, in particolare in edifici esistenti, se la soluzione
+precedente è irrealizzabile, le autorità competenti possono prevedere altri
+mezzi appropriati per evitare tale rischio, previa la possibilità di consenso da
+parte del Segretariato di Stato dell’economia.
 
 2.3
 
+14
+
 Gli accessi di piano per l’entrata e l’uscita della cabina devono essere muniti
-di porte di piano aventi una resistenza meccanica sufficiente in funzione
-delle condizioni di uso previste.
+di porte di piano aventi una resistenza meccanica sufficiente in funzione delle
+condizioni di uso previste.
 Nel funzionamento normale, un dispositivo di interbloccaggio deve rendere
 impossibile:
 – un movimento della cabina comandato deliberatamente o no se non sono
 chiuse e bloccate tutte le porte di piano;
-– l’apertura di una porta di piano se la cabina non si è fermata ed è al di
-fuori della zona di piano prevista a tal fine.
+– l’apertura di una porta di piano se la cabina non si è fermata ed è al di fuori
+della zona di piano prevista a tal fine.
 Tuttavia, tutti i movimenti di ripristino del livello al piano con porte aperte
-sono ammessi nelle zone definite a condizione che la velocità di tale ripristino sia controllata.
+sono ammessi nelle zone definite a condizione che la velocità di tale ripristino
+sia controllata.
 
-13
+Sicurezza degli ascensori
 
 819.13
-
-Prevenzione degli infortuni
 
 3
 
@@ -790,36 +936,40 @@ Rischi per le persone nella cabina
 
 3.1
 
-Le cabine degli ascensori devono essere completamente chiuse da pareti cieche, compresi pavimenti e soffitti, ad eccezione di aperture di ventilazione, e
-dotate di porte cieche. Le porte delle cabine devono essere progettate ed installate in modo che la cabina non possa effettuare alcun movimento, tranne
+Le cabine degli ascensori devono essere completamente chiuse da pareti
+cieche, compresi pavimenti e soffitti, ad eccezione di aperture di ventilazione,
+e dotate di porte cieche. Le porte delle cabine devono essere progettate ed
+installate in modo che la cabina non possa effettuare alcun movimento, tranne
 quelli di ripristino del livello di cui al punto 2.3, terzo capoverso, se le porte
 non sono chiuse, e si fermi in caso di apertura delle porte.
-Le porte delle cabine devono rimanere chiuse e bloccate in caso di arresto
-tra due livelli se esiste un rischio di caduta tra la cabina e le difese del vano
-o in mancanza di difese del vano.
+Le porte delle cabine devono rimanere chiuse e bloccate in caso di arresto tra
+due livelli se esiste un rischio di caduta tra la cabina e le difese del vano o in
+mancanza di difese del vano.
 
 3.2
 
-In caso di guasto dell’alimentazione di energia o dei componenti, l’ascensore deve essere dotato di dispositivi destinati ad impedire la caduta libera
-della cabina o movimenti ascendenti incontrollati di essa.
+In caso di guasto dell’alimentazione di energia o dei componenti, l’ascensore
+deve essere dotato di dispositivi destinati ad impedire la caduta libera della
+cabina o movimenti ascendenti incontrollati di essa.
 Il dispositivo che impedisce la caduta libera della cabina deve essere indipendente dagli elementi di sospensione della cabina.
 Tale dispositivo deve essere in grado di arrestare la cabina con il suo carico
 nominale ed alla velocità massima prevista dall’installatore dell’ascensore.
-L’arresto dovuto all’azione di detto dispositivo non deve provocare una decelerazione pericolosa per gli occupanti, in tutte le condizioni di carico.
+L’arresto dovuto all’azione di detto dispositivo non deve provocare una
+decelerazione pericolosa per gli occupanti, in tutte le condizioni di carico.
 
 3.3
 
 Devono essere installati ammortizzatori tra il fondo del vano di corsa ed il
 pavimento della cabina.
-In questo caso lo spazio libero previsto al punto 2.2 deve essere misurato
-con gli ammortizzatori completamente compressi.
+In questo caso lo spazio libero previsto al punto 2.2 deve essere misurato con
+gli ammortizzatori completamente compressi.
 Detto requisito non si applica agli ascensori la cui cabina, secondo la progettazione del sistema di azionamento, non può invadere lo spazio libero
 previsto al paragrafo 2.2.
 
 3.4
 
-Quando sono motorizzate, le porte di piano, le porte delle cabine, o l’insieme di esse, devono essere munite di un dispositivo che eviti i rischi di
-schiacciamento durante il loro movimento.
+Quando sono motorizzate, le porte di piano, le porte delle cabine, o l’insieme
+di esse, devono essere munite di un dispositivo che eviti i rischi di schiacciamento durante il loro movimento.
 
 4
 
@@ -827,27 +977,30 @@ Altri rischi
 
 4.1
 
-Le cabine degli ascensori devono essere completamente chiuse da pareti cieche, compresi pavimenti e soffitti, ad eccezione di aperture di ventilazione, e
-dotate di porte cieche. Le porte delle cabine devono essere progettate ed installate in modo che la cabina non possa effettuare alcun movimento, tranne
+Le cabine degli ascensori devono essere completamente chiuse da pareti
+cieche, compresi pavimenti e soffitti, ad eccezione di aperture di ventilazione,
+e dotate di porte cieche. Le porte delle cabine devono essere progettate ed
+installate in modo che la cabina non possa effettuare alcun movimento, tranne
 quelli di ripristino del livello di cui al punto 2.3, terzo capoverso, se le porte
 non sono chiuse, e si fermi in caso di apertura delle porte.
 
 4.2
 
-Quando debbono contribuire alla protezione dell’edificio contro l’incendio,
-le porte di piano, incluse quelle che comprendono parti vetrate, debbono
-presentare un’adeguata resistenza al fuoco, caratterizzata dalla loro integrità
-e dalle loro proprietà relative all’isolamento (non propagazione della fiamma) e alla trasmissione di calore (irraggiamento termico).
+Quando debbono contribuire alla protezione dell’edificio contro l’incendio, le
+porte di piano, incluse quelle che comprendono parti vetrate, debbono presentare un’adeguata resistenza al fuoco, caratterizzata dalla loro integrità e
+dalle loro proprietà relative all’isolamento (non propagazione della fiamma) e
+alla trasmissione di calore (irraggiamento termico).
 
-14
-
-Sicurezza degli ascensori
+15
 
 819.13
 
+Prevenzione degli infortuni
+
 4.3
 
-Gli eventuali contrappesi devono essere installati in modo da evitare qualsiasi rischio di collisione con la cabina o di caduta sulla stessa.
+Gli eventuali contrappesi devono essere installati in modo da evitare qualsiasi
+rischio di collisione con la cabina o di caduta sulla stessa.
 
 4.4
 
@@ -856,13 +1009,14 @@ evacuare le persone imprigionate nella cabina.
 
 4.5
 
-Le cabine devono essere munite di mezzi di comunicazione bidirezionali
-che consentano di ottenere un collegamento permanente con un servizio di
-pronto intervento.
+Le cabine devono essere munite di mezzi di comunicazione bidirezionali che
+consentano di ottenere un collegamento permanente con un servizio di pronto
+intervento.
 
 4.6
 
-Gli ascensori devono essere progettati e costruiti in modo che, se la temperatura nel locale del macchinario supera quella massima prevista dall’installatore dell’ascensore, essi possano terminare i movimenti in corso e non accettino nuovi ordini di manovra.
+Gli ascensori devono essere progettati e costruiti in modo che, se la temperatura nel locale del macchinario supera quella massima prevista dall’installatore dell’ascensore, essi possano terminare i movimenti in corso e non
+accettino nuovi ordini di manovra.
 
 4.7
 
@@ -876,9 +1030,9 @@ quando una porta è aperta; inoltre deve esistere un’illuminazione di emergenz
 4.9
 
 I mezzi di comunicazione di cui al paragrafo 4.5 e l’illuminazione di emergenza di cui al paragrafo 4.8 devono essere progettati e costruiti per poter
-funzionare anche in caso di mancanza di energia normale di alimentazione.
-Il loro tempo di funzionamento deve essere sufficiente per consentire il
-normale svolgimento delle operazioni di soccorso.
+funzionare anche in caso di mancanza di energia normale di alimentazione. Il
+loro tempo di funzionamento deve essere sufficiente per consentire il normale
+svolgimento delle operazioni di soccorso.
 
 4.10
 
@@ -893,25 +1047,17 @@ Marcatura
 
 5.1
 
-Oltre alle indicazioni minime prescritte per qualsiasi macchina conformemente al punto 1.7.3 dell’allegato I della direttiva 89/392/CEE, al quale
-l’articolo 3 capoverso 3 dell’OSIT14 rinvia, ogni cabina deve essere dotata
-di una targa ben visibile nella quale siano chiaramente indicati il carico nominale di esercizio in chilogrammi ed il numero massimo di persone che
-possono prendervi posto.
+Oltre alle indicazioni minime prescritte per qualsiasi macchina conformemente al numero 1.7.3 dell’allegato I della direttiva 98/37/CE, al quale
+l’articolo 3 capoverso 3 dell’OSIT rinvia, ogni cabina deve essere dotata di
+una targa ben visibile nella quale siano chiaramente indicati il carico nominale
+di esercizio in chilogrammi ed il numero massimo di persone che possono
+prendervi posto.
 
 5.2
 
 Se l’ascensore è progettato in modo tale che le persone imprigionate nella
-cabina possano liberarsi senza ricorrere ad aiuto esterno, le istruzioni relative devono essere chiare e visibili nella cabina.
-
-14
-
-RS 819.11
-
-15
-
-819.13
-
-Prevenzione degli infortuni
+cabina possano liberarsi senza ricorrere ad aiuto esterno, le istruzioni relative
+devono essere chiare e visibili nella cabina.
 
 6
 
@@ -919,35 +1065,40 @@ Istruzioni per l’uso
 
 6.1
 
-I componenti di sicurezza di cui all’allegato 11 devono essere corredati di
-un libretto d’istruzioni redatto in una delle lingue ufficiali svizzere di modo
-che:
+I componenti di sicurezza di cui all’allegato 11 devono essere corredati di un
+libretto d’istruzioni redatto in una delle lingue ufficiali svizzere di modo che:
 – il montaggio,
+
+16
+
+Sicurezza degli ascensori
+
+819.13
+
 – i collegamenti,
 – la regolazione,
 – la manutenzione,
 – la manutenzione,
 possano essere effettuati correttamente e senza rischi.
-
 6.2
 
 Ogni ascensore deve essere accompagnato da una documentazione redatta
 nelle lingue ufficiali svizzere del luogo in cui l’ascensore è installato. Detta
 documentazione comprende almeno:
-– un libretto di istruzioni contenente i disegni e gli schemi necessari all’utilizzazione normale, nonché alla manutenzione, all’ispezione, alla riparazione, alle verifiche periodiche ed alla manovra di soccorso di cui al
-punto 4.4;
+– un libretto di istruzioni contenente i disegni e gli schemi necessari all’utilizzazione normale, nonché alla manutenzione, all’ispezione, alla riparazione, alle verifiche periodiche ed alla manovra di soccorso di cui al punto
+4.4;
 – un registro sul quale si possano annotare le riparazioni e, se del caso, le
 verifiche periodiche.
 
-16
+17
 
 819.13
 
-Sicurezza degli ascensori
+Prevenzione degli infortuni
 
-Allegato 2
-(art. 8 cpv. 2, 9 cpv. 1 lett. a e b, cpv. 2 lett. a e b)
-(allegato 3 punto 4 lett. a)
+Allegato 223
+(art. 8 cpv. 2, art. 9 cpv. 1 lett. a e b nonché cpv. 3 lett. a e b)
+(allegato 3 n. 4 lett. a)
 
 Esame del tipo
 A. Esame del tipo per componenti di sicurezza
@@ -969,33 +1120,44 @@ La domanda deve contenere:
 qualora la domanda sia presentata dal suo rappresentante, anche il nome
 e l’indirizzo di quest’ultimo, nonché il luogo di fabbricazione dei componenti di sicurezza,
 – una dichiarazione scritta che la stessa domanda non è stata presentata a
-nessun altro organismo di valutazione della conformità di cui all’articolo 10,
+nessun altro organismo di valutazione della conformità di cui all’articolo
+10,
 – la documentazione tecnica,
-– un esemplare rappresentativo del componente di sicurezza o l’indicazione del luogo in cui può essere esaminato. L’organismo di valutazione della conformità di cui all’articolo 10 può, giustificando la domanda,
+– un esemplare rappresentativo del componente di sicurezza o l’indicazione del luogo in cui può essere esaminato. L’organismo di valutazione
+della conformità di cui all’articolo 10 può, giustificando la domanda,
 richiedere altri esemplari.
 
 3
 
+23
+
+18
+
 La documentazione tecnica deve consentire di valutare la conformità del
 componente di sicurezza e la sua idoneità a far sì che l’ascensore sui cui sarà
 correttamente montato soddisfi le disposizioni dell’ordinanza. La documentazione tecnica riporta i seguenti elementi eventualmente necessari alla valutazione della conformità:
-– una descrizione generale del componente di sicurezza, compresi il campo d’impiego (in particolare gli eventuali limiti di velocità, il carico,
-l’energia) e le condizioni (in particolare ambiente a rischio di espansione, intemperie);
+– una descrizione generale del componente di sicurezza, compresi il
+campo d’impiego (in particolare gli eventuali limiti di velocità, il carico,
+l’energia) e le condizioni (in particolare ambiente a rischio di espansione,
+intemperie);
 – disegni o schemi di progettazione e di fabbricazione;
-– il o i requisiti essenziali considerati e la soluzione adottata per soddisfarli (ad es., norma armonizzata);
-– gli eventuali risultati di prova o di calcolo eseguiti o fatti eseguire dal
-fabbricante;
-17
+– il o i requisiti essenziali considerati e la soluzione adottata per soddisfarli
+(ad es., norma armonizzata);
+Aggiornato dal n. II dell'O del 17 ago. 2005 (RU 2005 4265).
+
+Sicurezza degli ascensori
+
+–
+–
+–
 
 819.13
 
-Prevenzione degli infortuni
-
-–
-–
-
+gli eventuali risultati di prova o di calcolo eseguiti o fatti eseguire dal
+fabbricante;
 un esemplare delle istruzioni per il montaggio dei componenti di sicurezza;
-le disposizioni che saranno adottate durante la fabbricazione per garantire la conformità dei componenti di sicurezza di serie con il componente di sicurezza esaminato.
+le disposizioni che saranno adottate durante la fabbricazione per garantire la conformità dei componenti di sicurezza di serie con il componente
+di sicurezza esaminato.
 
 4
 
@@ -1005,8 +1167,9 @@ voluti,
 – esamina i componenti di sicurezza per verificare la conformità con la
 documentazione tecnica,
 – effettua o fa effettuare gli esami appropriati e le prove necessarie per
-verificare se le soluzioni adottate dal fabbricante del componente di sicurezza soddisfano i requisiti dell’ordinanza e consentono al componente di sicurezza, correttamente montato su un ascensore, di svolgere
-la sua funzione.
+verificare se le soluzioni adottate dal fabbricante del componente di
+sicurezza soddisfano i requisiti dell’ordinanza e consentono al componente di sicurezza, correttamente montato su un ascensore, di svolgere la
+sua funzione.
 
 5
 
@@ -1017,11 +1180,13 @@ del certificato e i dati necessari all’identificazione del tipo approvato.
 
 6
 
-Il fabbricante del componente di sicurezza o il suo rappresentante domiciliato in Svizzera informa l’organismo di valutazione della conformità di cui
-all’articolo 10 di qualsiasi modifica, anche se minima, apportata o prevista
-del componente di sicurezza approvato, comprese eventuali nuove estensioni
-o varianti non precisate nella documentazione tecnica iniziale (cfr. punto 3,
-primo trattino). L’organismo di valutazione della conformità di cui all’articolo 10 esamina tali modifiche e informa il richiedente se l’attestato di esame del tipo rimane valido.15
+Il fabbricante del componente di sicurezza o il suo rappresentante domiciliato
+in Svizzera informa l’organismo di valutazione della conformità di cui
+all’articolo 10 di qualsiasi modifica, anche se minima, apportata o prevista del
+componente di sicurezza approvato, comprese eventuali nuove estensioni o
+varianti non precisate nella documentazione tecnica iniziale (cfr. punto 3,
+primo trattino). L’organismo di valutazione della conformità di cui all’articolo 10 esamina tali modifiche e informa il richiedente se l’attestato di esame
+del tipo rimane valido.24
 
 7
 
@@ -1029,70 +1194,86 @@ Ogni organismo di valutazione della conformità di cui all’articolo 10 comunic
 – gli attestati di esame del tipo rilasciati,
 – gli attestati di esame del tipo ritirati.
 Inoltre, ogni organismo di valutazione della conformità di cui all’articolo 10
-comunica agli altri organismi di valutazione della conformità di cui all’articolo 10 le informazioni utili concernenti gli attestati di esame del tipo da esso ritirati.
+comunica agli altri organismi di valutazione della conformità di cui all’articolo 10 le informazioni utili concernenti gli attestati di esame del tipo da esso
+ritirati.
 
-8
+24
 
-15
+Se lo reputa necessario, l’organismo di valutazione della conformità di cui all’art. 10 può
+rilasciare un complemento dell’attestato iniziale di esame del tipo o richiedere la presentazione di un’altra domanda.
 
-18
-
-L’attestato di esame del tipo, la documentazione e la corrispondenza relativa
-alle procedure di esame del tipo sono redatti in una lingua ufficiale svizzera
-o in inglese.
-Se lo reputa necessario, l’organismo di valutazione della conformità di cui all’articolo 10
-può rilasciare un complemento dell’attestato iniziale di esame del tipo o richiedere la presentazione di un’altra domanda.
-
-Sicurezza degli ascensori
-
-9
-
-819.13
-
-Il fabbricante del componente di sicurezza o il suo rappresentante conserva,
-insieme con la documentazione tecnica, copia degli attestati di esame del tipo e dei loro allegati per 10 anni a decorrere dall’ultima data di fabbricazione del componente di sicurezza.
-Nel caso in cui né il fabbricante di un componente di sicurezza né il suo rappresentante siano domiciliati in Svizzera, l’obbligo di tenere a disposizione
-la documentazione tecnica incombe alla persona responsabile dell’immissione del componente di sicurezza sul mercato svizzero.
-
-B. Esame del tipo di ascensore
-1
-
-L’esame del tipo è la procedura con cui un organismo di valutazione della
-conformità di cui all’articolo 10 accerta e dichiara che un ascensore modello
-o un ascensore per il quale non sia prevista alcuna estensione o variante soddisfa le disposizioni dell’ordinanza.
-
-2
-
-La domanda di esame del tipo deve essere presentata dall’installatore dell’ascensore ad un organismo di valutazione della conformità di cui all’articolo 10 di sua scelta. La domanda deve contenere:
-– il nome e l’indirizzo dell’installatore dell’ascensore,
-– una dichiarazione scritta che la stessa domanda non è stata presentata a nessun altro organismo di valutazione della conformità di cui all’articolo 10,
-– la documentazione tecnica,
-– l’indicazione del luogo in cui il modello di ascensore può essere esaminato. Quest’ultimo deve comprendere le parti terminali e servire almeno
-tre livelli (alto, basso e intermedio).
-
-3
-
-La documentazione tecnica deve consentire di valutare la conformità dell’ascensore ai requisiti dell’ordinanza nonché di comprenderne la progettazione e il funzionamento.
-La documentazione riporta i seguenti elementi eventualmente necessari alla
-valutazione della conformità:
-– una descrizione generale del modello di ascensore. La documentazione
-tecnica deve indicare chiaramente tutte le possibilità di estensione offerte dal modello di ascensore presentato all’esame (cfr. art. 1 cpv. 4
-della direttiva sugli ascensori),
-– disegni o schemi di progettazione e di fabbricazione,
-– i requisiti essenziali considerati e la soluzione adottata per soddisfarli
-(ad es., norma armonizzata),
-– una copia delle dichiarazioni di conformità dei componenti di sicurezza
-utilizzati nella fabbricazione dell’ascensore,
-– gli eventuali risultati di prova o di calcolo eseguiti o fatti eseguire dal
-fabbricante,
-– un esemplare delle istruzioni per l’uso dell’ascensore,
-– le disposizioni che saranno adottate per l’installazione al fine di garantire
-la conformità dell’ascensore di serie alle disposizioni dell’ordinanza.
 19
 
 819.13
 
 Prevenzione degli infortuni
+
+8
+
+L’attestato di esame del tipo, la documentazione e la corrispondenza relativa
+alle procedure di esame del tipo sono redatti in una lingua ufficiale svizzera o
+in inglese.
+
+9
+
+Il fabbricante del componente di sicurezza o il suo rappresentante conserva,
+insieme con la documentazione tecnica, copia degli attestati di esame del tipo
+e dei loro allegati per 10 anni a decorrere dall’ultima data di fabbricazione del
+componente di sicurezza.
+Nel caso in cui né il fabbricante di un componente di sicurezza né il suo rappresentante siano domiciliati in Svizzera, l’obbligo di tenere a disposizione la
+documentazione tecnica incombe alla persona responsabile dell’immissione
+del componente di sicurezza sul mercato svizzero.
+
+B. Esame del tipo di ascensore
+
+20
+
+1
+
+L’esame del tipo è la procedura con cui un organismo di valutazione della
+conformità di cui all’articolo 10 accerta e dichiara che un ascensore modello o
+un ascensore per il quale non sia prevista alcuna estensione o variante soddisfa
+le disposizioni dell’ordinanza.
+
+2
+
+La domanda di esame del tipo deve essere presentata dall’installatore
+dell’ascensore ad un organismo di valutazione della conformità di cui
+all’articolo 10 di sua scelta. La domanda deve contenere:
+– il nome e l’indirizzo dell’installatore dell’ascensore,
+– una dichiarazione scritta che la stessa domanda non è stata presentata a
+nessun altro organismo di valutazione della conformità di cui all’articolo 10,
+– la documentazione tecnica,
+– l’indicazione del luogo in cui il modello di ascensore può essere esaminato. Quest’ultimo deve comprendere le parti terminali e servire almeno tre livelli (alto, basso e intermedio).
+
+3
+
+La documentazione tecnica deve consentire di valutare la conformità
+dell’ascensore ai requisiti dell’ordinanza nonché di comprenderne la progettazione e il funzionamento.
+La documentazione riporta i seguenti elementi eventualmente necessari alla
+valutazione della conformità:
+– una descrizione generale del modello di ascensore; la documentazione
+tecnica deve indicare chiaramente tutte le possibilità di estensione offerte
+dal modello di ascensore presentato all’esame (art. 2 cpv. 1 lett. e nonché
+art. 3a della presente ordinanza),
+– disegni o schemi di progettazione e di fabbricazione,
+– i requisiti essenziali considerati e la soluzione adottata per soddisfarli
+(per es., norma armonizzata),
+– una copia delle dichiarazioni di conformità dei componenti di sicurezza
+utilizzati nella fabbricazione dell’ascensore,
+– gli eventuali risultati di prova e di calcolo eseguiti o fatti eseguire dal
+fabbricante,
+
+Sicurezza degli ascensori
+
+–
+–
+
+819.13
+
+un esemplare delle istruzioni per l’uso dell’ascensore,
+le disposizioni che saranno adottate per l’istallazione al fine di garantire
+la conformità dell’ascensore di serie alle disposizioni dell’ordinanza.
 
 4
 
@@ -1109,12 +1290,15 @@ Se l’ascensore modello è conforme alle disposizioni dell’ordinanza, l’org
 l’indirizzo dell’installatore dell’ascensore, le conclusioni dell’esame, le condizioni di validità del certificato e i dati necessari all’identificazione del tipo
 approvato.
 Se al fabbricante viene negato il rilascio di un attestato di esame del tipo,
-l’organismo di valutazione della conformità di cui all’articolo 10 deve fornire motivi dettagliati per tale rifiuto.
+l’organismo di valutazione della conformità di cui all’articolo 10 deve fornire
+motivi dettagliati per tale rifiuto.
 
 6
 
-L’installatore dell’ascensore informa l’organismo di valutazione della conformità di cui all’articolo 10 di qualsiasi modifica, anche se minima, apportata o prevista dell’ascensore approvato, comprese eventuali nuove estensioni o varianti non precisate nella documentazione tecnica iniziale (cfr. punto
-3, primo trattino). L’organismo di valutazione della conformità di cui all’articolo 10 esamina tali modifiche e informa il richiedente se l’attestato di esame del tipo rimane valido.16
+L’installatore dell’ascensore informa l’organismo di valutazione della conformità di cui all’articolo 10 di qualsiasi modifica, anche se minima, apportata
+o prevista dell’ascensore approvato, comprese eventuali nuove estensioni o
+varianti non precisate nella documentazione tecnica iniziale (cfr. punto 3,
+primo trattino). L’organismo di valutazione della conformità di cui all’articolo 10 esamina tali modifiche e informa il richiedente se l’attestato di esame del tipo rimane valido.25
 
 7
 
@@ -1125,22 +1309,29 @@ Inoltre, ogni organismo di valutazione della conformità di cui all’articolo 1
 comunica agli altri organismi di valutazione della conformità di cui all’articolo 10 le informazioni utili concernenti gli attesati di esame del tipo da esso
 ritirati.
 
-16
-
-20
-
 8
 
-L’attestato di esame del tipo, la documentazione e la corrispondenza relativa
-alle procedure di esame del tipo sono redatti in una lingua ufficiale svizzera
-o in inglese.
+25
 
+L’attestato di esame del tipo, la documentazione e la corrispondenza relativa
+alle procedure di esame del tipo sono redatti in una lingua ufficiale svizzera o
+in inglese.
+
+Se lo reputa necessario, l’organismo di valutazione della conformità di cui all’art. 10 può
+rilasciare un complemento dell’attestato iniziale di esame del tipo o richiedere la presentazione di un’altra domanda.
+
+21
+
+819.13
 9
 
-L’installatore dell’ascensore conserva, insieme con la documentazione tecnica, copia degli attestati di esame del tipo e dei loro allegati per 10 anni a decorrere dall’ultima data di fabbricazione dell’ascensore conforme all’ascensore modello.
+22
 
-Se lo reputa necessario, l’organismo di valutazione della conformità di cui all’articolo 10
-può rilasciare un complemento dell’attestato iniziale di esame del tipo o richiedere la presentazione di un’altra domanda.
+Prevenzione degli infortuni
+
+L’installatore dell’ascensore conserva, insieme con la documentazione tecnica, copia degli attestati di esame del tipo e dei loro allegati per 10 anni a
+decorrere dall’ultima data di fabbricazione dell’ascensore conforme
+all’ascensore modello.
 
 819.13
 
@@ -1163,23 +1354,27 @@ del tipo e soddisfi i requisiti essenziali.
 
 3
 
-L’installatore dell’ascensore conserva una copia della dichiarazione di conformità e dell’attestato di esame finale di cui al punto 6 per 10 anni a decorrere dalla commercializzazione dell’ascensore.
+L’installatore dell’ascensore conserva una copia della dichiarazione di conformità e dell’attestato di esame finale di cui al punto 6 per 10 anni a decorrere
+dalla commercializzazione dell’ascensore.
 
 4
 
 L’organismo di valutazione della conformità di cui all’articolo 10 scelto
-dall’installatore dell’ascensore esegue o fa eseguire l’esame finale dell’ascensore destinato alla commercializzazione. Sono eseguiti l’esame e le prove definiti dalle norme di cui all’articolo 5, o prove equivalenti, per verificare la conformità dell’ascensore ai corrispondenti requisiti dell’ordinanza.
+dall’installatore dell’ascensore esegue o fa eseguire l’esame finale dell’ascensore destinato alla commercializzazione. Sono eseguiti l’esame e le prove
+definiti dalle norme di cui all’articolo 5, o prove equivalenti, per verificare la
+conformità dell’ascensore ai corrispondenti requisiti dell’ordinanza.
 Detti controlli e prove comprendono in particolare:
 a. esame della documentazione tecnica per verificare se l’ascensore è conforme all’ascensore modello approvato di cui all’allegato 2 lettera B;
-b. – funzionamento dell’ascensore a vuoto e a pieno carico nominale
-per assicurarsi del montaggio a regola d’arte e del buon funzionamento dei dispositivi di sicurezza (fine corsa, bloccaggi, ecc.);
-– funzionamento dell’ascensore a pieno carico nominale e a vuoto
-per assicurarsi del buon funzionamento dei dispositivi di sicurezza
-in caso di mancanza di energia;
+b. – funzionamento dell’ascensore a vuoto e a pieno carico nominale per
+assicurarsi del montaggio a regola d’arte e del buon funzionamento
+dei dispositivi di sicurezza (fine corsa, bloccaggi, ecc.);
+– funzionamento dell’ascensore a pieno carico nominale e a vuoto per
+assicurarsi del buon funzionamento dei dispositivi di sicurezza in
+caso di mancanza di energia;
 – prova statica con un carico uguale a 1,25 volte il carico nominale.
 Il carico nominale è quello indicato al punto 5 dell’allegato 1.
-Dopo tali prove, l’organismo di valutazione della conformità di cui all’articolo 10 si accerta che non si siano prodotti deformazioni o deterioramenti
-che possano compromettere l’utilizzazione dell’ascensore.
+Dopo tali prove, l’organismo di valutazione della conformità di cui all’articolo 10 si accerta che non si siano prodotti deformazioni o deterioramenti che
+possano compromettere l’utilizzazione dell’ascensore.
 
 5
 
@@ -1190,55 +1385,66 @@ documentazione comprendente:
 schemi dei circuiti di comando,
 – un esemplare delle istruzioni per l’uso di cui al punto 6.2 dell’allegato 1.
 
-21
+23
 
 819.13
 
 Prevenzione degli infortuni
 
 L’organismo di valutazione della conformità di cui all’articolo 10 non può
-esigere disegni dettagliati o informazioni precise non necessari per la verifica della conformità dell’ascensore da commercializzare con l’ascensore modello descritto nella dichiarazione di esame del tipo.
+esigere disegni dettagliati o informazioni precise non necessari per la verifica
+della conformità dell’ascensore da commercializzare con l’ascensore modello
+descritto nella dichiarazione di esame del tipo.
 6
 
-Se l’ascensore soddisfa le disposizioni dell’ordinanza, l’organismo di valutazione della conformità di cui all’articolo 10 redige un attestato di esame finale che riporta i controlli e le prove eseguiti.
+Se l’ascensore soddisfa le disposizioni dell’ordinanza, l’organismo di valutazione della conformità di cui all’articolo 10 redige un attestato di esame
+finale che riporta i controlli e le prove eseguiti.
 L’organismo di valutazione della conformità di cui all’articolo 10 compila le
 pagine corrispondenti del registro di cui al punto 6.2 dell’allegato 1.
 Se nega il rilascio dell’attestato di esame finale, l’organismo di valutazione
 della conformità di cui all’articolo 10 deve fornire motivi dettagliati per tale
 rifiuto e suggerire i mezzi per ottenere il rilascio. Nel richiedere nuovamente
-l’esame finale, l’installatore dell’ascensore deve rivolgersi al medesimo organismo di valutazione della conformità di cui all’articolo 10.
+l’esame finale, l’installatore dell’ascensore deve rivolgersi al medesimo
+organismo di valutazione della conformità di cui all’articolo 10.
 
 7
 
-22
+24
 
 L’attestato di esame finale, la documentazione e la corrispondenza relativi
-alle procedure di esame sono redatti in una lingua ufficiale svizzera o in inglese.
-
-819.13
+alle procedure di esame sono redatti in una lingua ufficiale svizzera o in
+inglese.
 
 Sicurezza degli ascensori
 
-Allegato 4
+819.13
+Allegato 426
 (art. 9 cpv. 3 lett. b)
 
-Garanzia qualità prodotti componenti di sicurezza
+Garanzia qualità prodotti componenti di sicurezza (modulo E)
 1
 
-La garanzia qualità prodotti componenti di sicurezza è la procedura con cui
-il fabbricante del componente di sicurezza che soddisfa gli obblighi del
-punto 2 accerta e dichiara che i componenti di sicurezza sono conformi al tipo oggetto dell’attestato di esame del tipo, soddisfano i requisiti dell’ordinanza che ad essi si applicano e sono idonei, se correttamente montati sull’ascensore, a consentire a quest’ultimo di ottemperare alle disposizioni dell’ordinanza.
-Il fabbricante del componente di sicurezza o il suo rappresentante domiciliato in Svizzera redige una dichiarazione di conformità.
+La garanzia qualità prodotti componenti di sicurezza è la procedura con cui il
+fabbricante del componente di sicurezza che soddisfa gli obblighi del punto 2
+accerta e dichiara che i componenti di sicurezza sono conformi al tipo oggetto
+dell’attestato di esame del tipo, soddisfano i requisiti dell’ordinanza che ad
+essi si applicano e sono idonei, se correttamente montati sull’ascensore, a
+consentire a quest’ultimo di ottemperare alle disposizioni dell’ordinanza.
+Il fabbricante del componente di sicurezza o il suo rappresentante domiciliato
+in Svizzera redige una dichiarazione di conformità.
 
 2
 
-Il fabbricante applica un sistema di garanzia qualità approvato per il controllo finale e per le prove del componente di sicurezza secondo quanto specificato al punto 3, ed è soggetto alla sorveglianza di cui al punto 4.
+Il fabbricante applica un sistema di garanzia qualità approvato per il controllo
+finale e per le prove del componente di sicurezza secondo quanto specificato
+al punto 3, ed è soggetto alla sorveglianza di cui al punto 4.
 
 3
 
 Sistema di garanzia qualità
 
-3.1 Il fabbricante del componente di sicurezza presenta una domanda per la valutazione del suo sistema di garanzia qualità per i componenti di sicurezza
+3.1 Il fabbricante del componente di sicurezza presenta una domanda per la
+valutazione del suo sistema di garanzia qualità per i componenti di sicurezza
 interessati a un organismo di valutazione della conformità di cui all’articolo
 10 di sua scelta.
 La domanda deve contenere:
@@ -1247,94 +1453,21 @@ La domanda deve contenere:
 – la documentazione tecnica relativa ai componenti di sicurezza approvati
 e una copia degli attestati di esame del tipo.
 3.2 Nel quadro del sistema di garanzia qualità ciascun componente di sicurezza
-viene esaminato e su di esso vengono effettuate opportune prove, fissate
-nelle norme di cui all’articolo 5, o prove equivalenti per verificarne la conformità ai requisiti dell’ordinanza.
+viene esaminato e su di esso vengono effettuate opportune prove, fissate nelle
+norme di cui all’articolo 5, o prove equivalenti per verificarne la conformità ai
+requisiti dell’ordinanza.
 Tutti i criteri, i requisiti e le disposizioni adottati dal fabbricante dei componenti di sicurezza devono essere documentati in modo sistematico e ordinato
 sotto forma di misure, procedure e istruzioni scritte. Questa documentazione
 relativa al sistema di garanzia qualità deve permettere un’interpretazione
 uniforme di programmi, piani, manuali e documenti aventi attinenza con la
-qualità. Detta documentazione deve includere in particolare un’adeguata descrizione:
+qualità. Detta documentazione deve includere in particolare un’adeguata
+descrizione:
 a. degli obiettivi di qualità;
 b. della struttura organizzativa, delle responsabilità di gestione e di qualità
 dei componenti di sicurezza;
-c. degli esami e delle prove che saranno effettuati dopo la fabbricazione;
-23
+26
 
-819.13
-
-Prevenzione degli infortuni
-
-d.
-e.
-
-dei mezzi di controllo del funzionamento del sistema di garanzia qualità;
-della documentazione in materia di qualità, quali i rapporti ispettivi e i
-dati sulle prove, le tarature, le qualifiche del personale, ecc.
-
-3.3 L’organismo di valutazione della conformità di cui all’articolo 10 valuta il
-sistema di garanzia qualità per determinare se soddisfa i requisiti di cui al
-punto 3.2. Esso presume la conformità a tali requisiti dei sistemi di garanzia
-qualità che soddisfano la corrispondente norma armonizzata17.
-Nel gruppo incaricato della valutazione deve essere presente almeno un
-esperto nella tecnologia degli apparecchi di sollevamento. La procedura di
-valutazione deve comprendere una visita presso gli impianti del fabbricante
-dei componenti di sicurezza.
-La decisione viene notificata al fabbricante dei componenti di sicurezza. La
-notifica deve contenere le conclusioni dell’esame e la motivazione della decisione.
-3.4 Il fabbricante del componente di sicurezza si impegna a soddisfare gli obblighi derivanti dal sistema di garanzia qualità approvato e a fare in modo che
-esso rimanga adeguato ed efficace.
-Il fabbricante dei componenti di sicurezza o il suo rappresentante domiciliato in Svizzera tengono informato l’organismo di valutazione della conformità di cui all’articolo 10 che ha approvato il sistema di garanzia qualità
-di qualsiasi previsto miglioramento del sistema.
-L’organismo di valutazione della conformità di cui all’articolo 10 valuta le
-modifiche proposte e decide se il sistema modificato soddisfa ancora i requisiti di cui al punto 3.2 o se è necessaria una seconda valutazione.
-Esso comunica la sua decisione al fabbricante. La comunicazione deve contenere le conclusioni dell’esame e la motivazione della decisione.
-4
-
-Sorveglianza sotto la responsabilità dell’organismo di valutazione della conformità di cui all’articolo 10
-
-4.1 L’obiettivo della sorveglianza è di garantire che il fabbricante del componente di sicurezza soddisfi tutti gli obblighi derivanti dal sistema di garanzia
-qualità approvato.
-4.2 Il fabbricante consente all’organismo di valutazione della conformità di cui
-all’articolo 10 di accedere, a fini ispettivi, ai locali di ispezione, di prova e di
-deposito e fornisce tutte le necessarie informazioni, in particolare:
-– la documentazione relativa al sistema di garanzia qualità;
-– la documentazione tecnica;
-– altra documentazione in materia di qualità, quali i rapporti ispettivi e i
-dati sulle prove, le tarature, le qualifiche del personale, ecc.
-
-17
-
-24
-
-Si tratta della norma armonizzata EN ISO 9003, eventualmente completata per tener
-conto della specificità dei componenti di sicurezza.
-
-Sicurezza degli ascensori
-
-819.13
-
-4.3 L’organismo di valutazione della conformità di cui all’articolo 10 svolge periodicamente controlli per assicurarsi che il fabbricante dei componenti di
-sicurezza mantenga ed utilizzi il sistema di garanzia e fornisce al fabbricante
-dei componenti di sicurezza un rapporto sul controllo effettuato.
-4.4 L’organismo di valutazione della conformità di cui all’articolo 10 può inoltre effettuare visite senza preavviso presso il fabbricante dei componenti di
-sicurezza.
-In tale occasione, esso può effettuare o fare effettuare prove, se necessario,
-per verificare il corretto funzionamento del sistema di garanzia qualità. Fornisce al fabbricante dei componenti di sicurezza un rapporto sulla visita e, se
-sono state effettuate prove, una relazione di prova.
-5
-
-Il fabbricante tiene a disposizione delle autorità per 10 anni dall’ultima data
-di fabbricazione dei componenti di sicurezza:
-– la documentazione di cui al punto 3.1, capoverso 2, terzo trattino;
-– gli adeguamenti di cui al punto 3.4, capoverso 2;
-– le decisioni e le relazioni di cui al punto 3.4, ultimo capoverso nonché
-ai punti 4.3 e 4.4 redatte dall’organismo di valutazione della conformità
-di cui all’articolo 10.
-
-6
-
-Ogni organismo di valutazione della conformità di cui all’articolo 10 comunica agli altri organi di valutazione della conformità di cui all’articolo 10 le
-informazioni riguardanti le approvazioni di sistemi di garanzia qualità rilasciate o ritirate.
+Aggiornato dal n. II dell'O del 17 ago. 2005 (RU 2005 4265).
 
 25
 
@@ -1342,52 +1475,143 @@ informazioni riguardanti le approvazioni di sistemi di garanzia qualità rilasci
 
 Prevenzione degli infortuni
 
-Allegato 5
-(art. 8 cpv. 2, 9 cpv. 3 lett. c)
+c.
+d.
+e.
 
-Garanzia qualità totale
+degli esami e delle prove che saranno effettuati dopo la fabbricazione;
+dei mezzi di controllo del funzionamento del sistema di garanzia qualità;
+della documentazione in materia di qualità, quali i rapporti ispettivi e i
+dati sulle prove, le tarature, le qualifiche del personale, ecc.
+
+3.3 L’organismo di valutazione della conformità di cui all’articolo 10 valuta il
+sistema di garanzia qualità per determinare se soddisfa i requisiti di cui al
+punto 3.2. Esso presume la conformità a tali requisiti dei sistemi di garanzia
+qualità che soddisfano la corrispondente norma armonizzata27.
+Nel gruppo incaricato della valutazione deve essere presente almeno un
+esperto nella tecnologia degli apparecchi di sollevamento. La procedura di
+valutazione deve comprendere una visita presso gli impianti del fabbricante
+dei componenti di sicurezza.
+La decisione viene notificata al fabbricante dei componenti di sicurezza. La
+notifica deve contenere le conclusioni dell’esame e la motivazione della
+decisione.
+3.4 Il fabbricante del componente di sicurezza si impegna a soddisfare gli
+obblighi derivanti dal sistema di garanzia qualità approvato e a fare in modo
+che esso rimanga adeguato ed efficace.
+Il fabbricante dei componenti di sicurezza o il suo rappresentante domiciliato
+in Svizzera tengono informato l’organismo di valutazione della conformità di
+cui all’articolo 10 che ha approvato il sistema di garanzia qualità di qualsiasi
+previsto miglioramento del sistema.
+L’organismo di valutazione della conformità di cui all’articolo 10 valuta le
+modifiche proposte e decide se il sistema modificato soddisfa ancora i requisiti di cui al punto 3.2 o se è necessaria una seconda valutazione.
+Esso comunica la sua decisione al fabbricante. La comunicazione deve contenere le conclusioni dell’esame e la motivazione della decisione.
+4
+
+Sorveglianza sotto la responsabilità dell’organismo di valutazione della conformità di cui all’articolo 10
+
+4.1 L’obiettivo della sorveglianza è di garantire che il fabbricante del componente
+di sicurezza soddisfi tutti gli obblighi derivanti dal sistema di garanzia qualità
+approvato.
+4.2 Il fabbricante consente all’organismo di valutazione della conformità di cui
+all’articolo 10 di accedere, a fini ispettivi, ai locali di ispezione, di prova e di
+deposito e fornisce tutte le necessarie informazioni, in particolare:
+– la documentazione relativa al sistema di garanzia qualità;
+– la documentazione tecnica;
+– altra documentazione in materia di qualità, quali i rapporti ispettivi e i
+dati sulle prove, le tarature, le qualifiche del personale, ecc.
+27
+
+26
+
+Si tratta della norma armonizzata EN ISO 9003, eventualmente completata per tener conto
+della specificità dei componenti di sicurezza.
+
+Sicurezza degli ascensori
+
+819.13
+
+4.3 L’organismo di valutazione della conformità di cui all’articolo 10 svolge
+periodicamente controlli per assicurarsi che il fabbricante dei componenti di
+sicurezza mantenga ed utilizzi il sistema di garanzia e fornisce al fabbricante
+dei componenti di sicurezza un rapporto sul controllo effettuato.
+4.4 L’organismo di valutazione della conformità di cui all’articolo 10 può inoltre
+effettuare visite senza preavviso presso il fabbricante dei componenti di sicurezza.
+In tale occasione, esso può effettuare o fare effettuare prove, se necessario, per
+verificare il corretto funzionamento del sistema di garanzia qualità. Fornisce
+al fabbricante dei componenti di sicurezza un rapporto sulla visita e, se sono
+state effettuate prove, una relazione di prova.
+5
+
+Il fabbricante tiene a disposizione delle autorità per 10 anni dall’ultima data di
+fabbricazione dei componenti di sicurezza:
+– la documentazione di cui al punto 3.1, capoverso 2, terzo trattino;
+– gli adeguamenti di cui al punto 3.4, capoverso 2;
+– le decisioni e le relazioni di cui al punto 3.4, ultimo capoverso nonché ai
+punti 4.3 e 4.4 redatte dall’organismo di valutazione della conformità di
+cui all’articolo 10.
+
+6
+
+Ogni organismo di valutazione della conformità di cui all’articolo 10 comunica agli altri organi di valutazione della conformità di cui all’articolo 10 le
+informazioni riguardanti le approvazioni di sistemi di garanzia qualità rilasciate o ritirate.
+
+27
+
+819.13
+
+Prevenzione degli infortuni
+
+Allegato 528
+(art. 8 cpv. 2 e 9 cpv. 3 lett. c)
+
+Garanzia qualità totale (modulo H)
 1
 
-La garanzia qualità totale è la procedura con cui il fabbricante dei componenti di sicurezza che soddisfa gli obblighi del punto 2 accerta e dichiara che
-i componenti di sicurezza soddisfano i requisiti dell’ordinanza che ad essi si
-applicano e sono idonei, se correttamente montati sull’ascensore, a consentire a quest’ultimo di ottemperare alle disposizioni dell’ordinanza.
-Il fabbricante o il suo rappresentante domiciliato in Svizzera redige una dichiarazione di conformità.
+La garanzia qualità totale è la procedura con cui il fabbricante dei componenti
+di sicurezza che soddisfa gli obblighi del punto 2 accerta e dichiara che i
+componenti di sicurezza soddisfano i requisiti dell’ordinanza che ad essi si
+applicano e sono idonei, se correttamente montati sull’ascensore, a consentire
+a quest’ultimo di ottemperare alle disposizioni dell’ordinanza.
+Il fabbricante o il suo rappresentante domiciliato in Svizzera redige una
+dichiarazione di conformità.
 
 2
 
-Il fabbricante applica un sistema di garanzia qualità approvato per la progettazione, la fabbricazione, l’ispezione finale e il collaudo dei componenti
-di sicurezza secondo quanto specificato al punto 3 ed è soggetto alla sorveglianza di cui al punto 4.
+Il fabbricante applica un sistema di garanzia qualità approvato per la progettazione, la fabbricazione, l’ispezione finale e il collaudo dei componenti di
+sicurezza secondo quanto specificato al punto 3 ed è soggetto alla sorveglianza di cui al punto 4.
 
 3
 
 Sistema di garanzia qualità
 
-3.1 Il fabbricante presenta una domanda di valutazione del suo sistema di garanzia qualità ad un organismo di valutazione della conformità di cui all’articolo 10 di sua scelta. La domanda deve contenere:
+3.1 Il fabbricante presenta una domanda di valutazione del suo sistema di garanzia qualità ad un organismo di valutazione della conformità di cui all’articolo
+10 di sua scelta. La domanda deve contenere:
 – tutte le informazioni utili sui componenti di sicurezza;
 – la documentazione relativa al sistema di garanzia qualità.
 3.2 Il sistema di garanzia qualità deve garantire la conformità dei componenti di
 sicurezza ai requisiti dell’ordinanza ad essi applicabili e consentire agli
-ascensori su cui essi saranno correttamente montati di ottemperare alle disposizioni dell’ordinanza.
+ascensori su cui essi saranno correttamente montati di ottemperare alle
+disposizioni dell’ordinanza.
 Tutti i criteri, i requisiti e le disposizioni adottati dal fabbricante devono essere documentati in modo sistematico e ordinato sotto forma di misure, procedure e istruzioni scritte. Questa documentazione relativa al sistema di garanzia qualità deve permettere un’interpretazione uniforme di programmi,
 schemi, manuali e rapporti riguardanti la qualità.
 Detta documentazione deve includere in particolare un’adeguata descrizione:
 – degli obiettivi di qualità, della struttura organizzativa, delle responsabilità di gestione in materia di qualità di progettazione e di qualità dei
 componenti di sicurezza;
-– delle specifiche tecniche di progettazione, incluse le norme che si intende applicare e, qualora non vengano applicate pienamente le norme
-di cui all’articolo 5, degli strumenti che permetteranno di garantire che
-siano soddisfatti i requisiti essenziali dell’ordinanza che si applicano ai
-componenti di sicurezza;
+– delle specifiche tecniche di progettazione, incluse le norme che si intende
+applicare e, qualora non vengano applicate pienamente le norme di cui
+all’articolo 5, degli strumenti che permetteranno di garantire che siano
+soddisfatti i requisiti essenziali dell’ordinanza che si applicano ai componenti di sicurezza;
+28
 
-26
+28
+
+Aggiornato dal n. II dell'O del 17 ago. 2005 (RU 2005 4265).
 
 Sicurezza degli ascensori
 
 –
-
 –
-
 –
-
 –
 –
 
@@ -1404,21 +1628,24 @@ fabbricazione con indicazione della frequenza con cui si intende effettuarli;
 della documentazione in materia di qualità, quali i rapporti ispettivi e i
 dati sulle prove, le tarature, le qualifiche del personale ecc.;
 dei mezzi di controllo dell’ottenimento della qualità richiesta in materia
-di progettazione e di prodotto, e dell’efficacia di funzionamento del sistema di garanzia qualità.
+di progettazione e di prodotto, e dell’efficacia di funzionamento del
+sistema di garanzia qualità.
 
 3.3 L’organismo di valutazione della conformità di cui all’articolo 10 valuta il
 sistema di garanzia qualità per determinare se soddisfi i requisiti di cui al
 punto 3.2. Esso presume la conformità a tali requisiti dei sistemi di garanzia
-qualità che soddisfano la corrispondente norma armonizzata18.
+qualità che soddisfano la corrispondente norma armonizzata29.
 Nel gruppo incaricato della valutazione deve essere presente almeno un
 esperto nella tecnologia degli ascensori. La procedura di valutazione deve
 comprendere una visita agli impianti del fabbricante.
 La decisione viene notificata al fabbricante dei componenti di sicurezza. La
-notifica deve contenere le conclusioni dell’esame e la motivazione della decisione.
-3.4 Il fabbricante dei componenti di sicurezza si impegna a soddisfare gli obblighi derivanti dal sistema di garanzia qualità approvato, e a fare in modo che
-esso rimanga adeguato ed efficace.
-Il fabbricante o il suo rappresentante domiciliato in Svizzera tengono informato l’organismo di valutazione della conformità di cui all’articolo 10 che
-ha approvato il sistema di garanzia qualità di qualsiasi prevista modifica del
+notifica deve contenere le conclusioni dell’esame e la motivazione della
+decisione.
+3.4 Il fabbricante dei componenti di sicurezza si impegna a soddisfare gli obblighi
+derivanti dal sistema di garanzia qualità approvato, e a fare in modo che esso
+rimanga adeguato ed efficace.
+Il fabbricante o il suo rappresentante domiciliato in Svizzera tengono informato l’organismo di valutazione della conformità di cui all’articolo 10 che ha
+approvato il sistema di garanzia qualità di qualsiasi prevista modifica del
 sistema.
 L’organismo di valutazione della conformità di cui all’articolo 10 valuta le
 modifiche proposte e decide se il sistema modificato continua a soddisfare i
@@ -1431,30 +1658,34 @@ Sorveglianza sotto la responsabilità dell’organismo di valutazione della conf
 
 4.1 La sorveglianza deve garantire che il fabbricante dei componenti di sicurezza
 soddisfi tutti gli obblighi derivanti dal sistema di garanzia qualità approvato.
-18
+29
 
-Si tratta della norma armonizzata EN ISO 9001, eventualmente completata per tener
-conto della specificità dei componenti di sicurezza.
+Si tratta della norma armonizzata EN ISO 9001, eventualmente completata per tener conto
+della specificità dei componenti di sicurezza.
 
-27
+29
 
 819.13
 
 Prevenzione degli infortuni
 
-4.2 Il fabbricante dei componenti di sicurezza consente all’organismo di valutazione della conformità di cui all’articolo 10 di accedere a fini ispettivi ai locali di progettazione, fabbricazione, ispezione, prova e deposito fornendo
-tutte le necessarie informazioni, in particolare:
+4.2 Il fabbricante dei componenti di sicurezza consente all’organismo di valutazione della conformità di cui all’articolo 10 di accedere a fini ispettivi ai locali
+di progettazione, fabbricazione, ispezione, prova e deposito fornendo tutte le
+necessarie informazioni, in particolare:
 – la documentazione relativa al sistema di garanzia qualità;
 – la documentazione prevista dalla sezione «Progettazione» del sistema di
 garanzia qualità, quali il risultato di analisi, calcoli, prove, ecc.;
-– la documentazione prevista dalla sezione «Fabbricazione» del sistema
-di garanzia qualità, quali i rapporti ispettivi e i dati sulle prove, le tarature, le qualifiche del personale, ecc.
-4.3 L’organismo di valutazione della conformità di cui all’articolo 10 svolge periodicamente verifiche ispettive per assicurarsi che il fabbricante dei componenti di sicurezza mantenga ed utilizzi il sistema di garanzia qualità e fornisce al fabbricante dei componenti di sicurezza un rapporto sulle verifiche
+– la documentazione prevista dalla sezione «Fabbricazione» del sistema di
+garanzia qualità, quali i rapporti ispettivi e i dati sulle prove, le tarature,
+le qualifiche del personale, ecc.
+4.3 L’organismo di valutazione della conformità di cui all’articolo 10 svolge
+periodicamente verifiche ispettive per assicurarsi che il fabbricante dei componenti di sicurezza mantenga ed utilizzi il sistema di garanzia qualità e
+fornisce al fabbricante dei componenti di sicurezza un rapporto sulle verifiche
 effettuate.
 4.4 L’organismo di valutazione della conformità di cui all’articolo 10 può anche
 effettuare visite senza preavviso presso il fabbricante dei componenti di sicurezza.
-In tale occasione, può procedere o fare procedere, se necessario, a prove atte
-a verificare il corretto funzionamento del sistema di garanzia qualità. Esso
+In tale occasione, può procedere o fare procedere, se necessario, a prove atte a
+verificare il corretto funzionamento del sistema di garanzia qualità. Esso
 fornisce al fabbricante dei componenti di sicurezza un rapporto sulla visita e,
 se vi è stata prova, un rapporto sulla prova stessa.
 5
@@ -1466,10 +1697,11 @@ anni a decorrere dall’ultima data di fabbricazione del componente di sicurezza
 – le decisioni e i rapporti di cui al punto 3.4, ultimo capoverso e ai punti
 4.3. e 4.4 redatti dall’organismo di valutazione della conformità di cui
 all’articolo 10.
-Nel caso in cui né il fabbricante dei componenti di sicurezza né il suo rappresentante siano domiciliati in Svizzera, l’obbligo di tenere a disposizione
-la documentazione tecnica incombe alla persona responsabile dell’immissione dei componenti di sicurezza sul mercato svizzero.
+Nel caso in cui né il fabbricante dei componenti di sicurezza né il suo rappresentante siano domiciliati in Svizzera, l’obbligo di tenere a disposizione la
+documentazione tecnica incombe alla persona responsabile dell’immissione
+dei componenti di sicurezza sul mercato svizzero.
 
-28
+30
 
 6
 
@@ -1485,25 +1717,25 @@ qualità totale sono redatte in una lingua ufficiale svizzera o in inglese.
 Sicurezza degli ascensori
 
 819.13
+Allegato 630
+(art. 9 cpv. 3 lett. b)
 
-Allegato 6
-(art. 8 cpv. 2 , 9 cpv. 1 lett. d)
-
-Verifica di un unico prodotto
+Verifica di un unico prodotto (modulo G)
 1
 
-La verifica di un unico prodotto è la procedura con cui l’installatore dell’ascensore accerta e dichiara che l’ascensore immesso sul mercato, cui è
+La verifica di un unico prodotto è la procedura con cui l’installatore
+dell’ascensore accerta e dichiara che l’ascensore immesso sul mercato, cui è
 stato rilasciato l’attestato di conformità di cui al punto 4, è conforme ai requisiti dell’ordinanza. L’installatore dell’ascensore redige una dichiarazione
 di conformità.
 
 2
 
-L’installatore dell’ascensore presenta la domanda di verifica di un prodotto
-ad un organismo di valutazione della conformità di cui all’articolo 10 di sua
+L’installatore dell’ascensore presenta la domanda di verifica di un prodotto ad
+un organismo di valutazione della conformità di cui all’articolo 10 di sua
 scelta.
 La domanda deve contenere:
-– il nome e l’indirizzo dell’installatore dell’ascensore, nonché la località
-in cui è installato l’ascensore,
+– il nome e l’indirizzo dell’installatore dell’ascensore, nonché la località in
+cui è installato l’ascensore,
 – una dichiarazione scritta che precisa che la stessa domanda non è stata
 presentata presso un altro organismo di valutazione della conformità di
 cui all’articolo 10,
@@ -1526,27 +1758,31 @@ utilizzati.
 
 4
 
+30
+
 L’organismo di valutazione della conformità ci cui all’articolo 10 esamina la
 documentazione tecnica e l’ascensore ed esegue le prove opportune conformemente alle norme applicabili di cui all’articolo 5, o prove equivalenti, per
 verificarne la conformità ai corrispondenti requisiti dell’ordinanza.
-Se l’ascensore è conforme alle disposizioni dell’ordinanza, l’organismo di
-valutazione della conformità di cui all’articolo 10 redige un attestato di
-conformità relativo alle prove effettuate.
 
-29
+Aggiornato dal n. II dell'O del 17 ago. 2005 (RU 2005 4265).
+
+31
 
 819.13
 
 Prevenzione degli infortuni
 
+Se l’ascensore è conforme alle disposizioni dell’ordinanza, l’organismo di
+valutazione della conformità di cui all’articolo 10 redige un attestato di conformità relativo alle prove effettuate.
 L’organismo di valutazione della conformità di cui all’articolo 10 compila le
 pagine corrispondenti del registro di cui al punto 6.2 dell’allegato 1.
 Se l’organismo di valutazione della conformità di cui all’articolo 10 nega il
 rilascio dell’attestato di conformità, esso deve fornire motivi dettagliati per
-tale rifiuto e suggerire i mezzi per ottenere la conformità. Se chiede una nuova verifica, l’installatore dell’ascensore deve inoltrare la domanda allo stesso
+tale rifiuto e suggerire i mezzi per ottenere la conformità. Se chiede una nuova
+verifica, l’installatore dell’ascensore deve inoltrare la domanda allo stesso
 organismo di valutazione della conformità di cui all’articolo 10.
 
-30
+32
 
 5
 
@@ -1563,103 +1799,122 @@ copia dell’attestato di conformità per dieci anni a decorrere dalla commercia
 
 Sicurezza degli ascensori
 
-Allegato 7
-(art. 8 cpv. 2, 9 cpv. 3 lett. a)
+Allegato 731
+(art. 8 cpv. 2 e 9 cpv. 3 lett. a)
 
-Conformità al tipo con controllo per campione
+Conformità al tipo con controllo per campione (modulo C)
 1
 
 La conformità al tipo descrive la procedura con cui il fabbricante dei componenti di sicurezza o il suo rappresentante domiciliato in Svizzera accerta e
 dichiara che i componenti di sicurezza sono conformi al tipo oggetto dell’attestato di esame del tipo, soddisfano i requisiti dell’ordinanza ad essi applicabili e sono idonei, se correttamente montati sull’ascensore, a consentire a
 quest’ultimo di ottemperare ai requisiti essenziali dell’ordinanza.
-Il fabbricante dei componenti di sicurezza o il suo rappresentante domiciliato in Svizzera redige una dichiarazione di conformità.
+Il fabbricante dei componenti di sicurezza o il suo rappresentante domiciliato
+in Svizzera redige una dichiarazione di conformità.
 
 2
 
 Il fabbricante dei componenti di sicurezza prende tutte le misure necessarie
-affinché il processo di fabbricazione assicuri la conformità dei componenti
-di sicurezza prodotti al tipo oggetto dell’attestato di esame del tipo e ai requisiti della ordinanza ad essi applicabili.
+affinché il processo di fabbricazione assicuri la conformità dei componenti di
+sicurezza prodotti al tipo oggetto dell’attestato di esame del tipo e ai requisiti
+della ordinanza ad essi applicabili.
 
 3
 
 Il fabbricante dei componenti di sicurezza o il suo rappresentante conserva
 copia della dichiarazione di conformità per dieci anni dall’ultima data di
 fabbricazione del componente di sicurezza.
-Nel caso in cui né il fabbricante dei componenti di sicurezza né il suo rappresentante siano domiciliati in Svizzera, l’obbligo di tenere a disposizione
-la documentazione tecnica incombe alla persona responsabile dell’immissione dei componenti di sicurezza sul mercato svizzero.
+Nel caso in cui né il fabbricante dei componenti di sicurezza né il suo rappresentante siano domiciliati in Svizzera, l’obbligo di tenere a disposizione la
+documentazione tecnica incombe alla persona responsabile dell’immissione
+dei componenti di sicurezza sul mercato svizzero.
 
 4
 
-Un organismo di valutazione della conformità di cui all’articolo 10 scelto
-dal fabbricante dei componenti di sicurezza svolge o fa svolgere prove su
-campioni a intervalli casuali. Viene esaminato un adeguato campione di
-componenti di sicurezza finiti, prelevato sul posto dall’organismo di valutazione della conformità di cui all’articolo 10, e su di esso vengono effettuate
+Un organismo di valutazione della conformità di cui all’articolo 10 scelto dal
+fabbricante dei componenti di sicurezza svolge o fa svolgere prove su campioni a intervalli casuali. Viene esaminato un adeguato campione di componenti di sicurezza finiti, prelevato sul posto dall’organismo di valutazione
+della conformità di cui all’articolo 10, e su di esso vengono effettuate
 opportune prove, precisate nelle norme relative di cui all’articolo 5, o prove
-equivalenti, per verificare la conformità della produzione con i corrispondenti requisiti dell’ordinanza. Qualora uno o più esemplari dei componenti
-di sicurezza non risultino conformi, l’organismo di valutazione della conformità di cui all’articolo 10 prende le opportune misure.
-Gli elementi da considerare per il controllo dei componenti di sicurezza saranno decisi di comune accordo da tutti gli organismi di valutazione della
-conformità di cui all’articolo 10 incaricati di questa procedura, tenendo conto delle caratteristiche essenziali dei componenti di sicurezza di cui all’allegato 11.
-
-5
-
-La documentazione e la corrispondenza relative alle procedure di controllo
-per campione di cui al punto 4 sono redatte in una lingua ufficiale svizzera o
-in inglese.
+equivalenti, per verificare la conformità della produzione con i corrispondenti
+requisiti dell’ordinanza. Qualora uno o più esemplari dei componenti di
+sicurezza non risultino conformi, l’organismo di valutazione della conformità
+di cui all’articolo 10 prende le opportune misure.
+Gli elementi da considerare per il controllo dei componenti di sicurezza
+saranno decisi di comune accordo da tutti gli organismi di valutazione della
+conformità di cui all’articolo 10 incaricati di questa procedura, tenendo conto
+delle caratteristiche essenziali dei componenti di sicurezza di cui all’allegato
+11.
 
 31
 
+Aggiornato dal n. II dell'O del 17 ago. 2005 (RU 2005 4265).
+
+33
+
 819.13
+5
+
+34
 
 Prevenzione degli infortuni
 
-Allegato 8
-(art. 8 cpv. 2, 9 cpv. 1 lett. a-c punto 2)
+La documentazione e la corrispondenza relative alle procedure di controllo
+per campione di cui al punto 4 sono redatte in una lingua ufficiale svizzera o in
+inglese.
 
-Garanzia qualità prodotti per gli ascensori
+819.13
+
+Sicurezza degli ascensori
+
+Allegato 832
+(art. 8 cpv. 2 e 9 cpv. 1 lett. a–c n. 2)
+
+Garanzia qualità prodotti per gli ascensori (modulo E)
 1
 
 La garanzia qualità prodotti è la procedura con cui l’installatore dell’ascensore che soddisfa gli obblighi del punto 2 accerta e dichiara che gli ascensori
-installati sono conformi al tipo oggetto dell’attestato di esame del tipo e
-soddisfano i requisiti dell’ordinanza che ad essi si applicano.
+installati sono conformi al tipo oggetto dell’attestato di esame del tipo e soddisfano i requisiti dell’ordinanza che ad essi si applicano.
+L’installatore dell’ascensore redige una dichiarazione di conformità.
 
 2
 
-L’installatore dell’ascensore applica un sistema di garanzia qualità approvato per l’ispezione finale e le prove dell’ascensore, secondo quanto specificato al punto 3, ed è soggetto alla sorveglianza di cui al punto 4.
+L’installatore dell’ascensore applica un sistema di garanzia qualità approvato
+per l’ispezione finale e le prove dell’ascensore, secondo quanto specificato al
+punto 3, ed è soggetto alla sorveglianza di cui al punto 4.
 
 3
 
 Sistema di garanzia qualità
 
-L’installatore dell’ascensore redige una dichiarazione di conformità.
-
-3.1 L’installatore dell’ascensore presenta domanda per la valutazione del suo sistema di garanzia qualità per gli ascensori ad un organismo di valutazione
+3.1 L’installatore dell’ascensore presenta domanda per la valutazione del suo
+sistema di garanzia qualità per gli ascensori ad un organismo di valutazione
 della conformità di cui all’articolo 10 di sua scelta.
 La domanda deve contenere:
 – tutte le informazioni utili sugli ascensori in questione;
 – la documentazione relativa al sistema di garanzia qualità;
 – la documentazione tecnica relativa agli ascensori approvati e una copia
 degli attestati di esame del tipo.
-3.2 Nel quadro del sistema di garanzia qualità ciascun ascensore viene esaminato e su di esso vengono effettuate opportune prove, fissate nelle norme
-relative di cui all’articolo 5, o prove equivalenti, per verificarne la conformità ai corrispondenti requisiti dell’ordinanza.
-Tutti i criteri, i requisiti e le disposizioni adottati dall’installatore dell’ascensore devono essere documentati in modo sistematico e ordinato sotto forma
-di misure, procedure e istruzioni scritte. Questa documentazione relativa al
-sistema di garanzia qualità deve permettere un’interpretazione uniforme di
+3.2 Nel quadro del sistema di garanzia qualità ciascun ascensore viene esaminato
+e su di esso vengono effettuate opportune prove, fissate nelle norme relative di
+cui all’articolo 5, o prove equivalenti, per verificarne la conformità ai corrispondenti requisiti dell’ordinanza.
+Tutti i criteri, i requisiti e le disposizioni adottati dall’installatore dell’ascensore devono essere documentati in modo sistematico e ordinato sotto forma di
+misure, procedure e istruzioni scritte. Questa documentazione relativa al sistema di garanzia qualità deve permettere un’interpretazione uniforme di
 programmi, piani, manuali e documenti aventi attinenza con la qualità.
 Detta documentazione deve includere in particolare un’adeguata descrizione:
 a. degli obiettivi di qualità;
 b. della struttura organizzativa, delle competenze e attribuzioni di gestione
 in materia di qualità degli ascensori;
-c. degli esami e delle prove che saranno effettuati prima della commercializzazione, tra cui almeno le prove previste nell’allegato 3, punto 4,
-lettera b;
+c. degli esami e delle prove che saranno effettuati prima della commercializzazione, tra cui almeno le prove previste nell’allegato 3, punto 4, lettera b;
 d. dei mezzi di controllo del funzionamento del sistema di garanzia qualità;
-
 32
 
-Sicurezza degli ascensori
+Aggiornato dal n. II dell'O del 17 ago. 2005 (RU 2005 4265).
 
-e.
+35
 
 819.13
+
+Prevenzione degli infortuni
+
+e.
 
 della documentazione in materia di qualità, quali i rapporti ispettivi e i
 dati sulle prove, le tarature, le qualifiche del personale, ecc.
@@ -1667,20 +1922,20 @@ dati sulle prove, le tarature, le qualifiche del personale, ecc.
 3.3 L’organismo di valutazione della conformità di cui all’articolo 10 valuta il
 sistema di garanzia qualità per determinare se soddisfa i requisiti di cui al
 punto 3.2. Esso presume la conformità a tali requisiti dei sistemi di garanzia
-qualità che soddisfano la corrispondente norma armonizzata19.
+qualità che soddisfano la corrispondente norma armonizzata33.
 Nel gruppo incaricato della valutazione deve essere presente almeno un
-esperto nella tecnologia degli ascensori. La procedura di valutazione comprende una visita presso gli impianti dell’installatore dell’ascensore e una visita del cantiere.
+esperto nella tecnologia degli ascensori. La procedura di valutazione comprende una visita presso gli impianti dell’installatore dell’ascensore e una
+visita del cantiere.
 La decisione viene notificata all’installatore dell’ascensore. La notifica deve
 contenere le conclusioni dell’esame e la motivazione della decisione.
-3.4 L’installatore dell’ascensore si impegna a soddisfare gli obblighi derivanti
-dal sistema di garanzia qualità approvato e a fare in modo che esso rimanga
+3.4 L’installatore dell’ascensore si impegna a soddisfare gli obblighi derivanti dal
+sistema di garanzia qualità approvato e a fare in modo che esso rimanga
 adeguato ed efficace.
-L’installatore dell’ascensore tiene informato l’organismo di valutazione
-della conformità di cui all’articolo 10 che ha approvato il sistema di garanzia
-qualità di qualsiasi previsto miglioramento del sistema.
+L’installatore dell’ascensore tiene informato l’organismo di valutazione della
+conformità di cui all’articolo 10 che ha approvato il sistema di garanzia qualità di qualsiasi previsto miglioramento del sistema.
 L’organismo di valutazione della conformità di cui all’articolo 10 valuta le
-modifiche proposte e decide se il sistema modificato soddisfa i requisiti di
-cui al punto 3.2 o se è necessaria una seconda valutazione.
+modifiche proposte e decide se il sistema modificato soddisfa i requisiti di cui
+al punto 3.2 o se è necessaria una seconda valutazione.
 Esso comunica la sua decisione all’installatore dell’ascensore. La comunicazione deve contenere le conclusioni dell’esame e la motivazione della decisione.
 4
 
@@ -1694,50 +1949,52 @@ conformità di cui all’articolo 10 di accedere a fini ispettivi ai locali di i
 – la documentazione tecnica;
 – altra documentazione in materia di qualità, quali i rapporti ispettivi e i
 dati sulle prove, le tarature, le qualifiche del personale, ecc.
-4.3 L’organismo di valutazione della conformità di cui all’articolo 10 svolge periodicamente controlli per assicurarsi che l’installatore dell’ascensore mantenga ed utilizzi il sistema di garanzia qualità e fornisce all’installatore stesso un rapporto sul controllo effettuato.
-
-19
-
-Si tratta della norma armonizzata EN ISO 9003, eventualmente completata per tener
-conto della specificità degli ascensori.
-
+4.3 L’organismo di valutazione della conformità di cui all’articolo 10 svolge periodicamente controlli per assicurarsi che l’installatore dell’ascensore mantenga ed utilizzi il sistema di garanzia qualità e fornisce all’installatore stesso
+un rapporto sul controllo effettuato.
 33
+
+36
+
+Si tratta della norma armonizzata EN ISO 9003, eventualmente completata per tener conto
+della specificità degli ascensori.
+
+Sicurezza degli ascensori
 
 819.13
 
-Prevenzione degli infortuni
-
-4.4 L’organismo di valutazione della conformità di cui all’articolo 10 può inoltre effettuare visite senza preavviso presso il cantiere allestito per l’installazione dell’ascensore.
+4.4 L’organismo di valutazione della conformità di cui all’articolo 10 può inoltre
+effettuare visite senza preavviso presso il cantiere allestito per l’installazione
+dell’ascensore.
 In tale occasione, l’organismo di valutazione della conformità di cui all’articolo 10 può effettuare o fare effettuare, se necessario, prove per verificare il
 corretto funzionamento del sistema di garanzia qualità e dell’ascensore; esso
-fornisce all’installatore dell’ascensore un rapporto sulla visita e, se sono
-state effettuate prove, una relazione di prova.
-
-34
-
+fornisce all’installatore dell’ascensore un rapporto sulla visita e, se sono state
+effettuate prove, una relazione di prova.
 5
 
 L’installatore dell’ascensore tiene a disposizione delle autorità per dieci anni
 dall’ultima data di fabbricazione dell’ascensore:
 – la documentazione di cui al punto 3.1, capoverso 2, terzo trattino;
 – gli adeguamenti di cui al punto 3.4, capoverso 2;
-– le decisioni e relazioni dell’organismo di valutazione della conformità
-di cui all’articolo 10, secondo il punto 3.4, ultimo capoverso, e i punti
-4.3 e 4.4.
+– le decisioni e relazioni dell’organismo di valutazione della conformità di
+cui all’articolo 10, secondo il punto 3.4, ultimo capoverso, e i punti 4.3 e
+4.4.
 
 6
 
 Ogni organismo di valutazione della conformità di cui all’articolo 10 comunica agli altri organismi di valutazione della conformità di cui all’articolo 10
-le informazioni riguardanti le approvazioni di sistemi di garanzia qualità rilasciate o ritirate.
+le informazioni riguardanti le approvazioni di sistemi di garanzia qualità
+rilasciate o ritirate.
+
+37
 
 819.13
 
-Sicurezza degli ascensori
+Prevenzione degli infortuni
 
-Allegato 9
-(art. 8 cpv. 2, 9 cpv. 1 lett. c e d)
+Allegato 934
+(art. 8 cpv. 2 e 9 cpv. 1 lett. c e d)
 
-Garanzia qualità totale
+Garanzia qualità totale (modulo H)
 1
 
 La garanzia qualità totale è la procedura con cui l’installatore dell’ascensore
@@ -1747,95 +2004,101 @@ L’installatore dell’ascensore redige una dichiarazione di conformità.
 
 2
 
-L’installatore dell’ascensore applica un sistema di garanzia qualità approvato per la progettazione, la fabbricazione, il montaggio, l’installazione e il
-controllo finale degli ascensori secondo quanto specificato al punto 3 ed è
-soggetto alla sorveglianza di cui al punto 4.
+L’installatore dell’ascensore applica un sistema di garanzia qualità approvato
+per la progettazione, la fabbricazione, il montaggio, l’installazione e il controllo finale degli ascensori secondo quanto specificato al punto 3 ed è soggetto alla sorveglianza di cui al punto 4.
 
 3
 
 Sistema di garanzia qualità
 
 3.1 L’installatore dell’ascensore presenta una domanda di valutazione del suo
-sistema di garanzia qualità ad un organismo di valutazione della conformità
-di cui all’articolo 10 di sua scelta.
+sistema di garanzia qualità ad un organismo di valutazione della conformità di
+cui all’articolo 10 di sua scelta.
 La domanda deve contenere:
 – tutte le informazioni utili sugli ascensori, segnatamente quelle che consentono di comprendere il nesso tra la progettazione e il funzionamento
 dell’ascensore, nonché di valutare la conformità ai requisiti dell’ordinanza;
 – la documentazione relativa al sistema di garanzia qualità.
 3.2 Il sistema di garanzia qualità deve garantire la conformità degli ascensori ai
 requisiti dell’ordinanza ad essi applicabili.
-Tutti i criteri, i requisiti e le disposizioni adottati dall’installatore dell’ascensore devono essere documentati in modo sistematico e ordinato sotto forma
-di misure, procedure e istruzioni scritte. Questa documentazione relativa al
-sistema di garanzia qualità deve permettere un’interpretazione uniforme di
+Tutti i criteri, i requisiti e le disposizioni adottati dall’installatore dell’ascensore devono essere documentati in modo sistematico e ordinato sotto forma di
+misure, procedure e istruzioni scritte. Questa documentazione relativa al sistema di garanzia qualità deve permettere un’interpretazione uniforme di
 programmi, schemi, manuali e rapporti riguardanti la qualità.
 Detta documentazione deve includere in particolare un’adeguata descrizione:
 – degli obiettivi di qualità, della struttura organizzativa, delle competenze
-e attribuzioni di gestione in materia di qualità di progettazione e di
-qualità degli ascensori;
-– delle specifiche tecniche di progettazione, norme incluse, che si intendono applicare e, qualora non vengano applicate pienamente le norme
-di cui all’articolo 5, degli strumenti che permetteranno di garantire che
+e attribuzioni di gestione in materia di qualità di progettazione e di qualità degli ascensori;
+– delle specifiche tecniche di progettazione, norme incluse, che si intendono applicare e, qualora non vengano applicate pienamente le norme di
+cui all’articolo 5, degli strumenti che permetteranno di garantire che
 siano soddisfatti i requisiti dell’ordinanza che si applicano agli ascensori;
-– delle tecniche, dei processi e degli interventi sistematici in materia di
-controllo e verifica della progettazione che verranno applicati nella
-progettazione degli ascensori;
-35
+
+34
+
+38
+
+Aggiornato dal n. II dell'O del 17 ago. 2005 (RU 2005 4265).
+
+Sicurezza degli ascensori
+
+–
+–
+–
+–
+
+–
+–
 
 819.13
 
-Prevenzione degli infortuni
-
-–
-–
-–
-
-–
-–
-
-degli esami e delle prove effettuati all’atto dell’omologazione degli approvvigionamenti di materiali, componenti e parti;
-delle relative tecniche di montaggio e installazione, di controllo qualità
-e dei processi e degli interventi sistematici che saranno utilizzati;
+delle tecniche, dei processi e degli interventi sistematici in materia di
+controllo e verifica della progettazione che verranno applicati nella
+progettazione degli ascensori;
+degli esami e delle prove effettuati all’atto dell’omologazione degli
+approvvigionamenti di materiali, componenti e parti;
+delle relative tecniche di montaggio e installazione, di controllo qualità e
+dei processi e degli interventi sistematici che saranno utilizzati;
 degli esami e delle prove che saranno effettuati prima (controllo delle
-condizioni di installazione: vano, posizionamento del motore, ecc.), durante e dopo l’installazione (tra cui almeno le prove previste nell’allegato 3, punto 4, lettera b);
+condizioni di installazione: vano, posizionamento del motore, ecc.),
+durante e dopo l’installazione (tra cui almeno le prove previste
+nell’allegato 3, punto 4, lettera b);
 della documentazione in materia di qualità, quali i rapporti ispettivi e i
 dati sulle prove, le tarature, le qualifiche del personale, ecc.;
 dei mezzi di controllo dell’ottenimento della qualità richiesta e dell’efficacia di funzionamento del sistema di garanzia qualità.
 
 3.3 Controllo della progettazione
 Se la progettazione non è pienamente conforme alle norme armonizzate,
-l’organismo di valutazione della conformità di cui all’articolo 10 verifica se
-la progettazione è conforme alle disposizioni dell’ordinanza e, in caso affermativo, rilascia un certificato di esame della progettazione all’installatore,
-precisandone i limiti di validità e i dati necessari per identificare la progettazione approvata.
+l’organismo di valutazione della conformità di cui all’articolo 10 verifica se la
+progettazione è conforme alle disposizioni dell’ordinanza e, in caso affermativo, rilascia un certificato di esame della progettazione all’installatore, precisandone i limiti di validità e i dati necessari per identificare la progettazione
+approvata.
 3.4 Controllo del sistema di garanzia qualità
 L’organismo di valutazione della conformità di cui all’articolo 10 valuta il
 sistema di garanzia qualità per determinare se soddisfa i requisiti di cui al
 punto 3.2. Esso presume la conformità a tali requisiti dei sistemi di garanzia
-qualità che soddisfano la corrispondente norma armonizzata20.
+qualità che soddisfano la corrispondente norma armonizzata35.
 Nel gruppo incaricato della valutazione deve essere presente almeno un
 esperto nella tecnologia degli ascensori. La procedura di valutazione deve
-comprendere una visita agli impianti dell’installatore dell’ascensore e la visita di un cantiere.
+comprendere una visita agli impianti dell’installatore dell’ascensore e la visita
+di un cantiere.
 La decisione viene notificata all’installatore dell’ascensore. La notifica deve
 contenere le conclusioni dell’esame e la motivazione della decisione.
-3.5 L’installatore dell’ascensore si impegna a soddisfare gli obblighi derivanti
-dal sistema di garanzia qualità approvato, e a fare in modo che esso rimanga
+3.5 L’installatore dell’ascensore si impegna a soddisfare gli obblighi derivanti dal
+sistema di garanzia qualità approvato, e a fare in modo che esso rimanga
 adeguato ed efficace.
-L’installatore dell’ascensore tiene informato l’organismo di valutazione
-della conformità di cui all’articolo 10 che ha approvato il sistema di garanzia
-qualità di qualsiasi prevista modifica del sistema.
-L’organismo di valutazione della conformità di cui all’articolo 10 valuta le
-modifiche proposte e decide se il sistema modificato continua a soddisfare i
-requisiti di cui al paragrafo 3.2 o se è necessaria una seconda valutazione.
+L’installatore dell’ascensore tiene informato l’organismo di valutazione della
+conformità di cui all’articolo 10 che ha approvato il sistema di garanzia qualità di qualsiasi prevista modifica del sistema.
 
-20
+35
 
-36
+Si tratta della norma armonizzata EN ISO 9001, eventualmente completata per tener conto
+della specificità degli ascensori.
 
-Si tratta della norma armonizzata EN ISO 9001, eventualmente completata per tener
-conto della specificità degli ascensori.
-
-Sicurezza degli ascensori
+39
 
 819.13
 
+Prevenzione degli infortuni
+
+L’organismo di valutazione della conformità di cui all’articolo 10 valuta le
+modifiche proposte e decide se il sistema modificato continua a soddisfare i
+requisiti di cui al paragrafo 3.2 o se è necessaria una seconda valutazione.
 Esso comunica la sua decisione all’installatore dell’ascensore. La notifica
 deve contenere le conclusioni dell’esame e la motivazione della decisione.
 4
@@ -1852,100 +2115,112 @@ conformità di cui all’articolo 10 di accedere a fini ispettivi ai locali di p
 garanzia qualità, quali il risultato di analisi, calcoli, prove, ecc.;
 – la documentazione prevista dalla sezione «Omologazione degli approvvigionamenti e installazione» del sistema di garanzia qualità, quali i
 rapporti ispettivi e i dati sulle prove, le tarature, le qualifiche del personale, ecc.
-4.3 L’organismo di valutazione della conformità di cui all’articolo 10 svolge periodicamente verifiche ispettive per assicurarsi che l’installatore dell’ascensore mantenga e utilizzi il sistema di garanzia qualità e fornisce all’installatore dell’ascensore un rapporto sulle verifiche effettuate.
+4.3 L’organismo di valutazione della conformità di cui all’articolo 10 svolge
+periodicamente verifiche ispettive per assicurarsi che l’installatore
+dell’ascensore mantenga e utilizzi il sistema di garanzia qualità e fornisce
+all’installatore dell’ascensore un rapporto sulle verifiche effettuate.
 4.4 L’organismo di valutazione della conformità di cui all’articolo 10 può anche
-effettuare visite senza preavviso presso l’installatore dell’ascensore o presso
-il cantiere allestito per il montaggio di quest’ultimo. In tale occasione, se necessario, l’organismo di valutazione della conformità di cui all’articolo 10
-può procedere o far procedere a prove atte a verificare il corretto funzionamento del sistema di garanzia qualità. Esso fornisce all’installatore dell’ascensore un rapporto sulla visita e, se vi è stata prova, un rapporto sulla prova stessa.
+effettuare visite senza preavviso presso l’installatore dell’ascensore o presso il
+cantiere allestito per il montaggio di quest’ultimo. In tale occasione, se necessario, l’organismo di valutazione della conformità di cui all’articolo 10
+può procedere o far procedere a prove atte a verificare il corretto funzionamento del sistema di garanzia qualità. Esso fornisce all’installatore dell’ascensore un rapporto sulla visita e, se vi è stata prova, un rapporto sulla prova
+stessa.
 5
 
 L’installatore dell’ascensore, per dieci anni a decorrere dalla data di commercializzazione dell’ascensore, tiene a disposizione delle autorità:
 – la documentazione di cui al punto 3.1, capoverso 2, secondo trattino;
 – le modifiche di cui al punto 3.5, capoverso 2,
-– le decisioni e i rapporti dell’organismo di valutazione della conformità
-di cui all’articolo 10, secondo il punto 3.5, ultimo capoverso, e i punti
-4.3 e 4.4.
+– le decisioni e i rapporti dell’organismo di valutazione della conformità di
+cui all’articolo 10, secondo il punto 3.5, ultimo capoverso, e i punti 4.3 e
+4.4.
 Nel caso in cui l’installatore dell’ascensore non sia domiciliato in Svizzera,
 l’obbligo summenzionato incombe all’organismo di valutazione della conformità di cui all’articolo 10.
+
+40
+
+Sicurezza degli ascensori
+
+819.13
 
 6
 
 Ogni organismo di valutazione della conformità di cui all’articolo 10 comunica agli altri organismi di valutazione della conformità di cui all’articolo 10
 le opportune informazioni riguardanti le approvazioni di sistemi di garanzia
 qualità rilasciate o ritirate.
-37
-
-819.13
 
 7
-
-38
-
-Prevenzione degli infortuni
 
 La documentazione e la corrispondenza relative alle procedure di garanzia
 qualità totale sono redatte in una lingua ufficiale svizzera o in inglese.
 
-Sicurezza degli ascensori
+41
 
 819.13
 
-Allegato 10
-(art. 8 cpv. 2, 9 cpv. 1 lett. a-c punto 3)
+Prevenzione degli infortuni
 
-Garanzia qualità produzione
+Allegato 1036
+(art. 8 cpv. 2 e 9 cpv. 1 lett. a–c n. 3)
+
+Garanzia qualità produzione (modulo D)
 1
 
 La garanzia qualità produzione è la procedura con cui l’installatore di un
 ascensore che soddisfa gli obblighi del punto 2 accerta e dichiara che gli
 ascensori sono conformi al tipo oggetto dell’attestato di esame del tipo e
-soddisfano i requisiti dell’ordinanza che ad essi si applicano. L’installatore
-di un ascensore redige una dichiarazione di conformità.
+soddisfano i requisiti dell’ordinanza che ad essi si applicano. L’installatore di
+un ascensore redige una dichiarazione di conformità.
 
 2
 
 L’installatore di un ascensore deve utilizzare un sistema di garanzia qualità
-approvato per la produzione, l’installazione, l’esame finale e le prove dell’ascensore secondo quanto specificato al punto 3 e deve essere assoggettato
-alla sorveglianza di cui al punto 4.
+approvato per la produzione, l’installazione, l’esame finale e le prove
+dell’ascensore secondo quanto specificato al punto 3 e deve essere assoggettato alla sorveglianza di cui al punto 4.
 
 3
 
 Sistema di garanzia qualità
 
-3.1 L’installatore presenta una domanda di valutazione del suo sistema di garanzia qualità ad un organismo di valutazione della conformità di cui all’articolo 10. La domanda deve contenere:
+3.1 L’installatore presenta una domanda di valutazione del suo sistema di garanzia qualità ad un organismo di valutazione della conformità di cui all’articolo
+10. La domanda deve contenere:
 – tutte le informazioni utili sugli ascensori;
 – la documentazione relativa al sistema di garanzia qualità;
 – la documentazione tecnica relativa al tipo approvato e una copia dell’attestato di esame del tipo.
 3.2 Il sistema di garanzia qualità deve garantire la conformità degli ascensori ai
 requisiti della ordinanza ad essi applicabili.
-Tutti i criteri, i requisiti e le disposizioni adottati dall’installatore devono essere documentati in modo sistematico e ordinato sotto forma di misure, procedure e istruzioni scritte. Questa documentazione relativa al sistema di garanzia qualità deve permettere un’interpretazione uniforme di programmi,
+Tutti i criteri, i requisiti e le disposizioni adottati dall’installatore devono
+essere documentati in modo sistematico e ordinato sotto forma di misure,
+procedure e istruzioni scritte. Questa documentazione relativa al sistema di
+garanzia qualità deve permettere un’interpretazione uniforme di programmi,
 schemi, manuali e rapporti riguardanti la qualità.
 Detta documentazione deve includere, in particolare, un’adeguata descrizione:
 – degli obiettivi di qualità, della struttura organizzativa, delle competenze
 e attribuzioni di gestione in materia di qualità degli ascensori;
-– dei processi di fabbricazione, degli interventi sistematici e delle tecniche di controllo e garanzia della qualità;
+– dei processi di fabbricazione, degli interventi sistematici e delle tecniche
+di controllo e garanzia della qualità;
 – degli esami e delle prove che saranno effettuati prima, durante e dopo
-l’installazione;21
+l’installazione;37
 – della documentazione in materia di qualità, quali i rapporti ispettivi e i
 dati sulle prove, le tarature, le qualifiche del personale, ecc.;
-21
+36
+37
 
-Queste prove comprendono, come minimo, quelle previste all’allegato 3, punto 4, lettera b.
+42
 
-39
+Aggiornato dal n. II dell'O del 17 ago. 2005 (RU 2005 4265).
+Queste prove comprendono, come minimo, quelle previste all’all. 3, n. 4, lett. b.
 
-819.13
-
-Prevenzione degli infortuni
+Sicurezza degli ascensori
 
 –
+
+819.13
 
 dei mezzi di sorveglianza che consentono il controllo della qualità richiesta e dell’efficacia di funzionamento del sistema di garanzia qualità.
 
 3.3 L’organismo di valutazione della conformità di cui all’articolo 10 valuta il
 sistema di garanzia qualità per determinare se soddisfa i requisiti di cui al
 punto 3.2. Esso presume la conformità a tali requisiti dei sistemi di garanzia
-qualità che soddisfano la corrispondente norma armonizzata22.
+qualità che soddisfano la corrispondente norma armonizzata38.
 Nel gruppo incaricato della valutazione deve essere presente almeno un
 esperto nella tecnologia degli ascensori oggetto della valutazione. La procedura di valutazione deve comprendere una visita presso gli impianti dell’installatore.
 La decisione viene notificata all’installatore. La notifica deve contenere le
@@ -1960,8 +2235,8 @@ L’organismo di valutazione della conformità di cui all’articolo 10 valuta l
 modifiche proposte e decide se il sistema modificato continua a soddisfare i
 requisiti di cui al punto 3.2 o se è necessaria una seconda valutazione.
 L’organismo di valutazione della conformità comunica la sua decisione
-all’installatore. La comunicazione deve contenere le conclusioni dell’esame
-e la motivazione della decisione.
+all’installatore. La comunicazione deve contenere le conclusioni dell’esame e
+la motivazione della decisione.
 4
 
 Sorveglianza sotto la responsabilità dell’organismo di valutazione della conformità di cui all’articolo 10
@@ -1969,23 +2244,26 @@ Sorveglianza sotto la responsabilità dell’organismo di valutazione della conf
 4.1 La sorveglianza deve garantire che l’installatore soddisfi tutti gli obblighi
 derivanti dal sistema di garanzia qualità approvato.
 4.2 L’installatore consente all’organismo di valutazione della conformità di cui
-all’articolo 10 di accedere, a fini ispettivi, ai locali di fabbricazione, ispezione, montaggio, installazione, prove e deposito fornendo tutte le necessarie
+all’articolo 10 di accedere, a fini ispettivi, ai locali di fabbricazione, ispezione,
+montaggio, installazione, prove e deposito fornendo tutte le necessarie
 informazioni, in particolare:
 – la documentazione relativa al sistema di garanzia qualità;
-– altra documentazione quali i rapporti ispettivi e i dati sulle prove, le tarature, le qualifiche del personale, ecc.
-4.3 L’organismo di valutazione della conformità di cui all’articolo 10 svolge periodicamente verifiche ispettive per assicurarsi che l’installatore mantenga
-ed utilizzi il sistema di garanzia qualità e fornisce all’installatore un rapporto
+– altra documentazione quali i rapporti ispettivi e i dati sulle prove, le
+tarature, le qualifiche del personale, ecc.
+4.3 L’organismo di valutazione della conformità di cui all’articolo 10 svolge periodicamente verifiche ispettive per assicurarsi che l’installatore mantenga ed
+utilizzi il sistema di garanzia qualità e fornisce all’installatore un rapporto
 sulle verifiche ispettive effettuate.
 
-22
+38
 
-40
+Si tratta della norma armonizzata EN ISO 9002, completata, se necessario, per tener conto
+della specificità degli ascensori.
 
-Si tratta della norma armonizzata EN ISO 9002, completata, se necessario, per tener conto della specificità degli ascensori.
-
-Sicurezza degli ascensori
+43
 
 819.13
+
+Prevenzione degli infortuni
 
 4.4 Inoltre l’organismo di valutazione della conformità di cui all’articolo 10 può
 effettuare visite senza preavviso presso l’installatore di un ascensore. In tale
@@ -1993,32 +2271,32 @@ occasione, l’organismo di valutazione della conformità di cui all’articolo 
 può svolgere o far svolgere prove per verificare il buon funzionamento del
 sistema di garanzia qualità, se necessario. Esso fornisce all’installatore un
 rapporto sulla visita e, se sono state svolte prove, una relazione di prova.
+
+44
+
 5
 
-L’installatore tiene a disposizione delle autorità per dieci anni dall’ultima
-data di fabbricazione dell’ascensore:
+L’installatore tiene a disposizione delle autorità per dieci anni dall’ultima data
+di fabbricazione dell’ascensore:
 – la documentazione di cui al punto 3.1, capoverso 2, secondo trattino;
 – gli adeguamenti di cui al punto 3.4, capoverso 2;
-– le decisioni e relazioni dell’organismo di valutazione della conformità
-di cui all’articolo 10, secondo il punto 3.4, ultimo capoverso e i punti
-4.3 e 4.4.
+– le decisioni e relazioni dell’organismo di valutazione della conformità di
+cui all’articolo 10, secondo il punto 3.4, ultimo capoverso e i punti 4.3 e
+4.4.
 
 6
 
 Ogni organismo di valutazione della conformità di cui all’articolo 10 comunica agli altri organismi di valutazione della conformità di cui all’articolo 10
-le informazioni riguardanti le approvazioni dei sistemi di garanzia qualità
-rilasciate o ritirate.
+le informazioni riguardanti le approvazioni dei sistemi di garanzia qualità rilasciate o ritirate.
 
 7
 
 La documentazione e la corrispondenza relative alle procedure di garanzia
 qualità produzione sono redatte in una lingua ufficiale svizzera o in inglese.
 
-41
-
 819.13
 
-Prevenzione degli infortuni
+Sicurezza degli ascensori
 
 Allegato 11
 (art. 1 cpv. 1, 2 cpv. 2 lett. c)
@@ -2041,10 +2319,7 @@ Dispositivi di limitazione di velocità eccessiva.
 4
 
 a.
-
 b.
-
-42
 
 Ammortizzatori ad accumulazione di energia:
 – o a caratteristica non lineare,
@@ -2060,3 +2335,11 @@ sono utilizzati come dispositivi paracadute.
 
 Dispositivi elettrici di sicurezza con funzione di interruttori di sicurezza con
 componenti elettronici.
+
+45
+
+819.13
+
+46
+
+Prevenzione degli infortuni
