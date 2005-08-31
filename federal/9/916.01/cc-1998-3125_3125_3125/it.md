@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050801-it-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 2 agosto 2005)
+del 7 dicembre 1998 (Stato 6 settembre 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -691,18 +691,15 @@ che divergono dalla tariffa generale
 
 12
 
-Nuovo testo giusta il n. II dell’O del 17 nov. 1999 (RU 1999 3628). Aggiornato giusta
-il n. I dell’O del 13 dic. 1999 (RU 1999 3622), il n. II cpv. 1 dell’O del 1° nov. 2000
-(RU 2000 2838), il n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. I dell’O
-dell’8 mar. 2002 (RU 2002 1482), del 26 giu. 2002 (RU 2002 2506), il n. I dell’O
-dell’UFAG del 23 set. 2002 (RU 2002 3122), il n. II dell’O del 16 ott. 2002
-(RU 2002 3486), il n. 6 dell’all. all’O del 26 feb. 2003 (RU 2003 529), il n. II cpv. 1
-dell’O del 26 nov. 2003 (RU 2003 5397), il n. II cpv. 1 dell’O del 23 giu. 2004
-(RU 2004 3055), il n. I dell’O dell’UFAG del 22 dic. 2004 (RU 2005 25), il n. 5 dell’all.
-all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata alla L sulla
-tariffa delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la
-Svizzera e la CE concernenti i prodotti agricoli trasformati (RU 2005 503) ed n. I dell’O
-dell’UFAG del 22 lug. 2005 (RU 2005 3557).
+Nuovo testo giusta il n. II de l'l’O del 17 nov. 1999 (RU 1999 3628). Aggiornato dal n. I
+dell'O del 13 dic. 1999 (RU 1999 3622), dal n. II, cpv. 1, dell’O del 1° nov. 2000 (RU
+2000 2838), dal n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), da n. I delle O
+dell'8 mar. 2002 (RU 2002 1482), del 26 giu. 2002 (RU 2002 2506), dal n. I dell’O
+dell’UFAG del 23 set. 2002 (RU 2002 3122), dal n. II dell’O del 16 ott. 2002 (RU 2002
+3486), dal n. 6 dell’all. all’O del 26 feb. 2003 (RU 2003 529), dal n. II cpv. 1 delle O del
+26 nov. 2003 (RU 2003 5397), del 23 giu. 2004 (RU 2004 3055), dal n. I 1 dell’O del 10
+nov. 2004 (RU 2004 5473), dal n. 5 dell'all. dell'O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli
+trasformati (RU 2005 503) e dal n. I dell’O dell’UFAG del 23 ago. 2005 (RU 2005 4429).
 
 Importazione di prodotti agricoli
 
@@ -1841,6 +1838,17 @@ di dazio
 Voce di
 tariffa
 
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
 0505.9011
 0511.9919
 0713.1011
@@ -1931,12 +1939,8 @@ tariffa
 0802.3210
 0813.5012
 
-Aliquota
-di dazio
-[1]
-
 0.00
-18.00 *
+18.00
 1.25
 2.20
 21.00
@@ -1952,9 +1956,6 @@ di dazio
 12.00
 12.00
 14.00
-
-Voce di
-tariffa
 
 0511.9911
 0712.9070
@@ -1974,12 +1975,8 @@ tariffa
 0802.3220
 0813.5021
 
-Aliquota
-di dazio
-[1]
-
 15.00
-18.00 *
+18.00
 22.00
 0.35
 2.10
@@ -2079,22 +2076,22 @@ di dazio
 45.90
 7.00
 14.00
-15.00
+17.00 *
 0.35
 0.95
 28.35
 25.00
-33.00 *
-13.00
+31.00 *
+10.00 *
 30.00
 28.00
-34.00 *
-14.00
+32.00 *
+11.00 *
 28.00
 33.00
 28.00
 37.00
-23.00 *
+23.00
 8.00
 33.00
 96.65
@@ -2192,21 +2189,21 @@ di dazio
 14.00
 23.00
 23.00
-28.00 *
+26.00 *
 11.00
 22.00
 2.35
 49.00
-18.00 *
+18.00
 0.95
 3.35
-0.45
+0.50 *
 0.95
 16.00
 28.00
 0.75
-30.00 *
-13.00
+28.00 *
+10.00 *
 4.85
 4.85
 10.35
@@ -2221,9 +2218,9 @@ di dazio
 31.00
 14.00
 19.00
-24.00 *
-26.00 *
-0.00 *
+24.00
+26.00
+0.00
 3.00
 5.00
 0.10
@@ -2313,26 +2310,26 @@ di dazio
 1.00
 2.30
 2.30
-2.80 *
+2.60 *
 0.65
 3.30
 45.90
 0.85
-1.80 *
+1.80
 8.00
-10.00
+7.00 *
 0.95
 3.00
 0.50
 2.80
 28.00
-20.00 *
+20.00
 31.00
 28.00
-23.00 *
+23.00
 26.00
 33.00
-34.00 *
+32.00 *
 29.00
 30.00
 29.00
@@ -2438,7 +2435,7 @@ di dazio
 5.05
 48.00
 13.00
-4.50 *
+4.50
 0.95
 3.35
 0.95
@@ -2447,7 +2444,7 @@ di dazio
 62.00
 0.95
 25.00
-20.00 *
+20.00
 30.00
 38.00
 38.00
@@ -2462,9 +2459,9 @@ di dazio
 42.85
 10.35
 24.00
-23.00 *
-25.00 *
-3.00 *
+23.00
+25.00
+1.00 *
 0.00
 5.00
 6.00
@@ -2576,7 +2573,7 @@ di dazio
 0.00
 0.00
 9.00
-12.00 *
+12.00
 0.00
 0.00
 17.00
@@ -2584,12 +2581,26 @@ di dazio
 17.00
 0.00
 12.00
-4.00
+6.00 *
 8.00
 16.00
 11.00
 20.00
 28.00
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
 
 Voce di
 tariffa
@@ -2640,10 +2651,6 @@ tariffa
 2309.9089
 3823.1110
 
-Aliquota
-di dazio
-[1]
-
 0.10
 65.15
 14.00
@@ -2681,7 +2688,7 @@ di dazio
 27.00
 17.00
 17.00
-21.00 *
+21.00
 11.00
 15.00
 15.00
@@ -2689,9 +2696,6 @@ di dazio
 20.00
 20.00
 17.00
-
-Voce di
-tariffa
 
 1207.2027
 1207.3024
@@ -2739,10 +2743,6 @@ tariffa
 3505.1010
 3823.1210
 
-Aliquota
-di dazio
-[1]
-
 0.10
 57.90
 0.10
@@ -2773,7 +2773,7 @@ di dazio
 37.00
 37.00
 17.00
-17.00 *
+17.00
 0.00
 8.00
 0.00
@@ -2788,9 +2788,6 @@ di dazio
 0.00
 0.00
 17.00
-
-Voce di
-tariffa
 
 1207.3010
 1207.3026
@@ -2883,7 +2880,7 @@ di dazio
 1.00
 12.00
 2.00
-10.00 *
+13.00 *
 172.00
 22.00
 14.00
