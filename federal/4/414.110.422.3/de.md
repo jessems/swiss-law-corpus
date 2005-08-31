@@ -4,8 +4,8 @@ sr: "414.110.422.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/449"
 title: "Verordnung vom 8. Mai 1995 über die Zulassung zur Eidgenössischen Technischen Hochschule Lausanne"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20050101-de-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20050901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20050901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,9 +13,9 @@ format: "pdf"
 Verordnung
 über die Zulassung zur Eidgenössischen Technischen
 Hochschule Lausanne
-vom 8. Mai 1995 (Stand am 12. Oktober 2004)
+vom 8. Mai 1995 (Stand am 30. August 2005)
 
-Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne,
+Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 gestützt auf Artikel 28 Absatz 4 Buchstabe a des ETH-Gesetzes
 vom 4. Oktober 19911,
 verordnet:
@@ -372,8 +372,8 @@ Abkommen geregelt.
 Art. 1232
 
 5. Abschnitt:
-Zulassung von Hörern und Hörerinnen, Zulassung zu
-Nachdiplomstudien und zum Doktorat
+Zulassung von Hörern und Hörerinnen, Zulassung zur Weiterbildung,
+zur Fortbildung und zum Doktorat33
 Art. 13
 
 Zulassung von Hörern und Hörerinnen
@@ -381,12 +381,12 @@ Zulassung von Hörern und Hörerinnen
 1 Der Dekan bzw. die Dekanin für die akademischen Ressourcen kann Personen, die
 
 Lehrveranstaltungen besuchen wollen, ohne einen akademischen Titel zu erwerben,
-als Hörer bzw. als Hörerinnen zulassen.33
-2 Der akademische Dekan bzw. die akademische Dekanin kann Hörer und Hörerin-
+als Hörer bzw. als Hörerinnen zulassen.34
 
-nen von bestimmten Lehrveranstaltungen ausschliessen oder sie nur so weit zulas31
+31
 32
 33
+34
 
 6
 
@@ -394,33 +394,34 @@ Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, in Kraft 
 1. Juli 2004 (AS 2003 3233).
 Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003
 (AS 2003 3233).
+Fassung gemäss Art. 19 Ziff. 3 der Weiterbildungsverordnung ETHL vom 27. Juni 2005,
+in Kraft seit 1. Sept. 2005 (SR 414.134.2).
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003 (AS 2003 3233).
 
 Zulassung zur ETHL
 
 414.110.422.3
 
-sen, als sie sich über entsprechende Vorkenntnisse ausweisen und es die Raum-,
+2 Der akademische Dekan bzw. die akademische Dekanin kann Hörer und Hörerin-
+
+nen von bestimmten Lehrveranstaltungen ausschliessen oder sie nur so weit zulassen, als sie sich über entsprechende Vorkenntnisse ausweisen und es die Raum-,
 Ausrüstungs- und Betreuungsverhältnisse erlauben. Die Zulassungsbeschränkung ist
-in den amtlichen Publikationen anzukündigen.34
+in den amtlichen Publikationen anzukündigen.35
 3 Besteht keine Zulassungsbeschränkung, so gilt als zugelassen, wer die Hörer-
 
 gebühr bezahlt hat.
-Art. 14
-
-Zulassung zu Nachdiplomstudien und zum Doktorat
-
-Die Weiterbildungsverordnung vom 14. September 198835 und die Doktoratsverordnung ETHL vom 26. Januar 199836 legen die Bedingungen für die Zulassung zum
-Nachdiplomstudium und zum Doktorat fest.
+Art. 1436
+Die Weiterbildungsverordnung ETHL vom 27. Juni 200537 und die Doktoratsverordnung ETHL vom 26. Januar 199838 legen die Bedingungen für die Zulassung zur
+Weiterbildung, zur Fortbildung und zum Doktorat fest.
 
 2. Kapitel: Zulassungsverfahren und Zuständigkeiten
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 1537
+Art. 1539
 
 Zeitpunkt des Studienbeginns
 
 Das Bachelor- oder Masterstudium kann nur am Anfang eines Semesters aufgenommen werden. Die Zulassung ins erste Semester ist nur im Herbst möglich.
-Art. 1638
+Art. 1640
 
 Entscheid über die Zulassung
 
@@ -443,24 +444,19 @@ scheidet im Rahmen der Artikel 1–13 und auf Grund der vorgelegten Dokumente
 insbesondere über:
 a.
 
-die Zulassung von Studierenden in höhere Semester einschliesslich Auferlegung von Aufnahmeprüfungen und Festsetzung der Prüfungsfächer;
-
-b.
-
-den Übertritt in eine andere Sektion einschliesslich Anrechnung bisheriger
-Studien und Prüfungen.
-
-3 Über die Zulassung ausländischer, nicht in der Schweiz wohnhafter Kandidaten
-
-und Kandidatinnen, die einen ausländischen Maturitätsausweis besitzen, entscheidet
-34
 35
 36
 37
 38
+39
+40
+
+die Zulassung von Studierenden in höhere Semester einschliesslich Auferlegung von Aufnahmeprüfungen und Festsetzung der Prüfungsfächer;
 
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763).
-SR 414.136
+Fassung gemäss Art. 19 Ziff. 3 der Weiterbildungsverordnung ETHL vom 27. Juni 2005,
+in Kraft seit 1. Sept. 2005 (SR 414.134.2).
+SR 414.134.2
 SR 414.133.2
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003 (AS 2003 3233).
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763).
@@ -468,9 +464,16 @@ Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1
 7
 
 414.110.422.3
+b.
 
 Hochschule
 
+den Übertritt in eine andere Sektion einschliesslich Anrechnung bisheriger
+Studien und Prüfungen.
+
+3 Über die Zulassung ausländischer, nicht in der Schweiz wohnhafter Kandidaten
+
+und Kandidatinnen, die einen ausländischen Maturitätsausweis besitzen, entscheidet
 der akademische Dekan bzw. die akademische Dekanin zudem nach der jeweiligen
 Auslastung, die insbesondere durch die verfügbaren Lehrkräfte und Studienplätze
 bestimmt wird.
@@ -484,7 +487,7 @@ Zeitpunkt der reduzierten Aufnahmeprüfung
 
 Kandidat oder die Kandidatin die reduzierte Aufnahmeprüfung vor Studienantritt,
 nach dem Besuch eines von der ETHL durchgeführten Vorbereitungskurses oder
-spätestens bis zum Ende des ersten Studienjahres ablegt.39
+spätestens bis zum Ende des ersten Studienjahres ablegt.41
 2 Kandidaten und Kandidatinnen, die ihre reduzierte Prüfung im Laufe des ersten
 
 Studienjahres ablegen müssen, haben vor dieser Prüfung die gleichen Rechte und
@@ -498,17 +501,17 @@ An- und Abmeldung
 Fristen für die Anmeldung fest. Er bzw. sie organisiert die Aufnahmeprüfung in
 Zusammenarbeit mit dem Direktor bzw. der Direktorin der Kurse für Spezielle
 Mathematik und der Aufnahmekommission. Die Aufnahmeprüfungen für die Fächer
-der Gruppe 1 finden im Sommer oder im Herbst, die umfassenden Aufnahmeprüfungen und diejenigen der Gruppe 2 im Herbst statt.40
+der Gruppe 1 finden im Sommer oder im Herbst, die umfassenden Aufnahmeprüfungen und diejenigen der Gruppe 2 im Herbst statt.42
 2 Die Anmeldung kann innerhalb der vom akademischen Dekan bzw. der akademi-
 
 schen Dekanin für die akademischen Ressourcen festgesetzten Frist zurückgezogen
-werden. In diesem Fall wird die Prüfungsgebühr zurückerstattet.41
+werden. In diesem Fall wird die Prüfungsgebühr zurückerstattet.43
 3 Bei späterer Abmeldung verfällt die Prüfungsgebühr und die Prüfung gilt als nicht
 
 bestanden, wenn der Kandidat oder die Kandidatin nicht nachweisen kann, dass die
 Termine wegen einer ärztlich attestierten Krankheit oder aus Gründen höherer
 Gewalt versäumt worden sind.
-Art. 1942
+Art. 1944
 
 Ablauf der Prüfungen
 
@@ -516,15 +519,10 @@ Ablauf der Prüfungen
 
 nen geprüft, die vom akademischen Dekan bzw. der akademischen Dekanin für die
 akademischen Ressourcen ernannt werden.
-2 Bei den mündlichen Prüfungen werden die Examinatoren und Examinatorinnen
-
-von Experten und Expertinnen begleitet; diese sehen auch die schriftlichen Arbeiten
-ein. Die Experten und Expertinnen werden vom akademischen Dekan bzw. der
-akademischen Dekanin für die akademischen Ressourcen ernannt.
-39
-40
 41
 42
+43
+44
 
 8
 
@@ -535,9 +533,14 @@ Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1
 
 Zulassung zur ETHL
 
-Art. 20
-
 414.110.422.3
+
+2 Bei den mündlichen Prüfungen werden die Examinatoren und Examinatorinnen
+
+von Experten und Expertinnen begleitet; diese sehen auch die schriftlichen Arbeiten
+ein. Die Experten und Expertinnen werden vom akademischen Dekan bzw. der
+akademischen Dekanin für die akademischen Ressourcen ernannt.
+Art. 20
 
 Hilfsmittel
 
@@ -547,7 +550,7 @@ Rechengeräte usw. werden den Kandidaten und Kandidatinnen schriftlich bekanntge
 2 Wer nicht zugelassene Hilfsmittel verwendet, kann vom akademischen Dekan bzw.
 
 der akademischen Dekanin für die akademischen Ressourcen von der Fortsetzung
-der Prüfung ausgeschlossen werden; in diesem Fall gilt die Prüfung als nicht bestanden.43
+der Prüfung ausgeschlossen werden; in diesem Fall gilt die Prüfung als nicht bestanden.45
 Art. 21
 
 Fernbleiben, Prüfungsabbruch und Prüfungsunterbruch
@@ -563,8 +566,8 @@ Bestehen der Prüfung, Teilerlass bei Wiederholung
 durchschnitt von 4. Es sind nur ganze und halbe Noten zulässig. Note 0 wird erteilt,
 falls der bzw. die Studierende ohne ausreichende Begründung nicht zur Prüfung
 erschienen ist oder an der Prüfung erschienen ist aber ein leeres Blatt abgegeben
-hat.44
-2 ...45
+hat.46
+2 ...47
 3 Bei der Wiederholung einer Aufnahmeprüfung werden die Ergebnisse einer Grup-
 
 pe Prüfungsfächer nach Artikel 8 Absatz 1 angerechnet, wenn beim ersten Versuch
@@ -578,17 +581,10 @@ Prüfungswiederholung
 
 meprüfung abzulegen haben, werden zum zweiten Studienjahr nur zugelassen, wenn
 sie diese Prüfung bestanden haben.
-Art. 24
 
-Entscheid über das Prüfungsergebnis, Eröffnung
-
-1 Das Prüfungsergebnis wird von der Aufnahmekommission im Einvernehmen mit
-
-den Experten und Expertinnen ermittelt.
-
-43
-44
 45
+46
+47
 
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763).
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763).
@@ -598,13 +594,19 @@ Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 1. März 2002
 9
 
 414.110.422.3
+Art. 24
 
 Hochschule
 
+Entscheid über das Prüfungsergebnis, Eröffnung
+
+1 Das Prüfungsergebnis wird von der Aufnahmekommission im Einvernehmen mit
+
+den Experten und Expertinnen ermittelt.
 2 Der akademische Dekan bzw. die akademische Dekanin teilt den Kandidaten und
 
 Kandidatinnen auf Antrag der Aufnahmekommission mittels Verfügung mit, ob sie
-bestanden haben oder nicht.46
+bestanden haben oder nicht.48
 Art. 25
 
 Verhältnis der Kurse für Spezielle Mathematik
@@ -614,21 +616,21 @@ zu den Aufnahmeprüfungen
 
 und Kandidaten, die für die Zulassung ins erste Semester des
 Bachelor-Studiums eine Aufnahmeprüfung ablegen müssen, können zu den Kursen
-für Spezielle Mathematik zugelassen werden.47 Der akademische Dekan bzw. die
+für Spezielle Mathematik zugelassen werden.49 Der akademische Dekan bzw. die
 akademische Dekanin behält sich vor, entsprechend der Anzahl verfügbarer Plätze
 und auf Grund der vorgelegten Ausweise oder der Vortests vor der Aufnahme in die
-Kurse für Spezielle Mathematik eine Auswahl zu treffen.48
+Kurse für Spezielle Mathematik eine Auswahl zu treffen.50
 2 Wer
 
 als Inhaber bzw. Inhaberin eines ausländischen Maturitätsausweises nach
 Artikel 5 Buchstabe c die Abschlussprüfung der Kurse für Spezielle Mathematik
-bestanden hat, ist von den Aufnahmeprüfungen in den mathematisch- naturwissenschaftlichen Fächern befreit.49
+bestanden hat, ist von den Aufnahmeprüfungen in den mathematisch- naturwissenschaftlichen Fächern befreit.51
 
 3 Wer einen anderen Maturitätsausweis oder aber keinen solchen Ausweis besitzt,
 
 hat sich einer Aufnahmeprüfung in den ihm oder ihr auferlegten mathematischnaturwissenschaftlichen Fächern selbst dann zu unterziehen, wenn er oder sie die
 Abschlussprüfung der Kurse für Spezielle Mathematik bestanden hat.
-Art. 2650
+Art. 2652
 
 Aufnahmekommission
 
@@ -646,17 +648,13 @@ Prüfungsgebühr
 
 1 Wer sich für eine Aufnahmeprüfung anmeldet, muss eine Prüfungsgebühr nach der
 
-Gebührenverordnung ETH-Bereich vom 31. Mai 199551 entrichten.
-2 Die Prüfungsgebühren für die Zulassung zu einem höheren Semester des Diplom-
-
-studiums richten sich nach Artikel 2 Absatz 1 Buchstabe c der Gebührenverordnung
-festgesetzt.
-46
-47
+Gebührenverordnung ETH-Bereich vom 31. Mai 199553 entrichten.
 48
 49
 50
 51
+52
+53
 
 10
 
@@ -671,24 +669,28 @@ Zulassung zur ETHL
 
 414.110.422.3
 
+2 Die Prüfungsgebühren für die Zulassung zu einem höheren Semester des Diplom-
+
+studiums richten sich nach Artikel 2 Absatz 1 Buchstabe c der Gebührenverordnung
+festgesetzt.
 3 Für die Wiederholung einer Prüfung ist die betreffende Gebühr erneut zu entrich-
 
 ten.
 4 Der akademische Dekan bzw. die akademische Dekanin kann auf Grund eines
 
 begründeten Gesuchs mittellosen Kandidaten und Kandidatinnen sowie Stipendiaten
-und Stipendiatinnen diese Gebühr erlassen.52
+und Stipendiatinnen diese Gebühr erlassen.54
 Art. 28
 
 Zulassungsgebühr
 
 1 Wer als Studierender bzw. Studierende an der ETHL zugelassen wird, muss eine
 
-Anmeldegebühr nach Gebührenverordnung ETH-Bereich vom 31. Mai 199553 entrichten. Beim Übertritt von einer ETH in die andere ist keine Zulassungsgebühr zu
+Anmeldegebühr nach Gebührenverordnung ETH-Bereich vom 31. Mai 199555 entrichten. Beim Übertritt von einer ETH in die andere ist keine Zulassungsgebühr zu
 entrichten.
 2 Die Zulassungsgebühr kann nicht erlassen werden.
 
-Art. 28a54
+Art. 28a56
 
 Übergangsbestimmungen
 
@@ -712,9 +714,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-52
-53
 54
+55
+56
 
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763).
 SR 414.131.7

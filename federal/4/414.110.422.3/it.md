@@ -4,17 +4,17 @@ sr: "414.110.422.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/449"
 title: "Ordinanza dell' 8 maggio 1995 sull'ammissione al Politecnico federale di Losanna"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20050101-it-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20050901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.110.422.3
 Ordinanza
 sull’ammissione al Politecnico federale di Losanna
-dell’8 maggio 1995 (Stato 12 ottobre 2004)
+dell’8 maggio 1995 (Stato 30 agosto 2005)
 
-La Direzione del Politecnico federale di Losanna,
+La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 28 capoverso 4 lettera a della legge del 4 ottobre 19911 sui PF,
 ordina:
 
@@ -386,15 +386,15 @@ sitaria con cui il PFL ha stipulato un accordo è disciplinata in tale accordo.
 Art. 1231
 
 Sezione 5:
-Ammissione d’uditori, ammissione agli studi di formazione
-post lauream e al dottorato
+Ammissione d’uditori, ammissione alla formazione continua, alla
+formazione approfondita e al dottorato32
 Art. 13
 
 Ammissione d’uditori
 
 1 Il decano delle risorse accademiche può ammettere quali uditori persone che desi-
 
-derano seguire alcuni insegnamenti senza voler ottenere un titolo accademico.32
+derano seguire alcuni insegnamenti senza voler ottenere un titolo accademico.33
 30
 31
 32
@@ -404,8 +404,8 @@ derano seguire alcuni insegnamenti senza voler ottenere un titolo accademico.32
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal
 1° lug. 2004 (RU 2003 3233).
 Abrogato dal n. I dell’O della Direzione del PFL del 23 giu. 2003 (RU 2003 3233).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003
-(RU 2003 3233).
+Nuovo testo giusta l'art. 19 n. 3 dell'O della direzione del PFL del 27 giu. 2005 sulla
+formazione continua al PFL, in vigore dal 1° set. 2005 (RS 414.134.2).
 
 Ammissione al PFL
 
@@ -415,27 +415,25 @@ Ammissione al PFL
 
 menti o ammetterveli solo se provano di possedere conoscenze sufficienti o se i
 locali e le attrezzature a disposizione e le condizioni d’inquadramento lo consentono.
-Deve indicare le restrizioni per l’ammissione nelle pubblicazioni ufficiali.33
+Deve indicare le restrizioni per l’ammissione nelle pubblicazioni ufficiali.34
 3 Se non sono stati posti limiti all’ammissione, gli uditori sono considerati come
 ammessi dopo aver pagato le tasse d’uditore.
 
-Art. 14
-
-Ammissione agli studi di formazione post lauream e al dottorato
-
-L’ordinanza del 14 settembre 198834 sulla formazione post lauream e l’ordinanza del
-26 gennaio 199835 sul dottorato fissano le condizioni di ammissione alla formazione
-post lauream e al dottorato.
+Art. 1435
+L’ordinanza sulla formazione continua al PFL del 27 giugno 200536 e l’ordinanza
+del 26 gennaio 199837 sul dottorato conferito dal Politecnico federale di Losanna
+fissano le condizioni di ammissione alla formazione continua, alla formazione
+approfondita e al dottorato.
 
 Capitolo secondo: Procedura di ammissione e competenze
 Sezione 1: Disposizioni generali
-Art. 1536
+Art. 1538
 
 Periodo di ammissione
 
 Gli studi che si concludono con il diploma di bachelor o il diploma di master possono essere cominciati solo all’inizio di un semestre. L’ammissione al primo semestre
 è possibile solo in autunno.
-Art. 1637
+Art. 1639
 
 Decisioni relative all’ammissione
 
@@ -454,26 +452,24 @@ l’ammissione di uditori a insegnamenti per i quali non vige il libero accesso.
 2 Il vicepresidente per gli affari accademici prende le decisioni nel quadro degli
 
 articoli 1–13 in base ai documenti presentati, in particolare per quanto riguarda:
-
+a.
 33
 34
 35
 36
 37
-
-a.
+38
+39
 
 l’ammissione di studenti a semestri superiori, ivi compreso l’obbligo di
 sostenere esami d’ammissione e la scelta delle discipline d’esame;
-
-b.
-
-il passaggio da una sezione all’altra, ivi compresa la valutazione degli studi e
-degli esami anteriori.
-
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003
+(RU 2003 3233).
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
-RS 414.136
+Nuovo testo giusta l'art. 19 n.3 dell'O della direzione del PFL del 27 giu. 2005 sulla
+formazione continua al PFL, in vigore dal 1° set. 2005 (RS 414.134.2).
+RS 414.134.2
 RS 414.133.2
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003
 (RU 2003 3233).
@@ -483,8 +479,12 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 7
 
 414.110.422.3
+b.
 
 Scuola universitaria
+
+il passaggio da una sezione all’altra, ivi compresa la valutazione degli studi e
+degli esami anteriori.
 
 3 Per quanto riguarda l’ammissione dei candidati stranieri non residenti, titolari di un
 
@@ -499,7 +499,7 @@ Momento di sostenere l’esame d’ammissione ridotto
 1 Il decano delle risorse accademiche può esigere che il candidato passi l’esame
 
 d’ammissione ridotto prima dell’inizio degli studi, dopo aver seguito un corso di
-preparazione organizzato dal PFL o al più tardi alla fine del primo anno di studi.38
+preparazione organizzato dal PFL o al più tardi alla fine del primo anno di studi.40
 2 I candidati che devono passare l’esame nel corso del primo anno di studi, prima di
 
 tale esame hanno gli stessi diritti ed obblighi degli studenti.
@@ -512,16 +512,16 @@ Iscrizione e ritiro dell’iscrizione
 gli esami d’ammissione in collaborazione con il direttore del corso di matematica
 speciale e la Commissione d’ammissione. Gli esami d’ammissione che vertono sulle
 discipline del gruppo 1 si svolgono in estate o in autunno; gli esami d’ammissione
-completi e quelli che vertono sulle discipline del gruppo 2 si svolgono in autunno.39
+completi e quelli che vertono sulle discipline del gruppo 2 si svolgono in autunno.41
 2 L’iscrizione può essere ritirata entro i termini fissati dal decano delle risorse acca-
 
-demiche. In tal caso le tasse d’esame versate sono rimborsate.40
+demiche. In tal caso le tasse d’esame versate sono rimborsate.42
 3 Un ritiro tardivo dell’iscrizione non dà diritto al rimborso delle tasse d’esame ed
 
 equivale a un insuccesso quando il candidato non può provare che non ha potuto
 rispettare il termine a causa di una malattia confermata da un certificato medico o di
 motivi impellenti.
-Art. 1941
+Art. 1943
 
 Svolgimento degli esami
 
@@ -531,11 +531,10 @@ demiche.
 2 Ad ogni prova orale, l’esaminatore è assistito da un esperto che deve valutare
 
 anche i lavori scritti. L’esperto è designato dal decano delle risorse accademiche.
-
-38
-39
 40
 41
+42
+43
 
 8
 
@@ -563,7 +562,7 @@ le, calcolatrici, ecc. sono indicati per iscritto ai candidati.
 
 decano delle risorse accademiche può escludere dall’esame i candidati che
 utilizzano strumenti di lavoro non autorizzati; in questo caso l’esame risulta non
-superato.42
+superato.44
 Art. 21
 
 Assenza, abbandono e interruzione dell’esame
@@ -578,8 +577,8 @@ di ripetizione
 
 1 I lavori sono valutati con voti da 1 a 6; la media richiesta è 4. I voti possono essere
 
-espressi solo in punti interi o mezzi punti. Lo zero è riservato al caso in cui lo studente non si presenta senza un motivo valido alla prova a cui si è iscritto o si presenta alla prova, ma consegna un foglio bianco.43
-2 ...44
+espressi solo in punti interi o mezzi punti. Lo zero è riservato al caso in cui lo studente non si presenta senza un motivo valido alla prova a cui si è iscritto o si presenta alla prova, ma consegna un foglio bianco.45
+2 ...46
 3 Se in caso di insuccesso al primo tentativo, la media di tutti i voti ottenuti in uno
 
 dei gruppi di materie di cui all’articolo 8 capoverso 1 raggiunge la media richiesta,
@@ -605,10 +604,10 @@ missione d’ammissione di comune accordo con gli esperti.
 2 In base al rapporto della Commissione d’ammissione, il decano delle risorse acca-
 
 demiche comunica ai candidati mediante decisione se hanno superato l’esame o
-no.45
-42
-43
+no.47
 44
+45
+46
 
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
@@ -628,18 +627,18 @@ di ammissione
 
 1 I candidati che devono presentarsi a un esame d’ammissione per poter accedere al
 primo semestre della formazione che porta al bachelor possono essere ammessi al
-CMS.46 Il decano delle risorse accademiche si riserva il diritto di fare una selezione
+CMS.48 Il decano delle risorse accademiche si riserva il diritto di fare una selezione
 in funzione del numero di posti disponibili, in base ai certificati presentati o alle
-prove precedenti l’entrata al CMS.47
+prove precedenti l’entrata al CMS.49
 2 I titolari di certificati di maturità stranieri ai sensi dell’articolo 5 lettera c che hanno
 
 superato l’esame annuale di CMS sono dispensati dagli esami di ammissione nelle
-materie matematiche e di scienze naturali.48
+materie matematiche e di scienze naturali.50
 3 I titolari di altri certificati di maturità e i candidati che non posseggono un diploma
 
 di scuola media devono passare un esame d’ammissione nelle materie matematiche e
 di scienze naturali richieste, anche se hanno superato l’esame finale del CMS.
-Art. 2649
+Art. 2651
 
 Commissione d’ammissione
 
@@ -657,19 +656,19 @@ Tasse d’esame
 1 Coloro
 
 che si iscrivono a un esame di ammissione devono pagare una tassa
-d’esame menzionata nell’ordinanza del 31 maggio 199550 sulle tasse riscosse nel
+d’esame menzionata nell’ordinanza del 31 maggio 199552 sulle tasse riscosse nel
 settore dei PF.
 2 Le tasse per gli esami di ammissione a un semestre superiore sono fissate in appli-
 
 cazione del capoverso 1 lettere b e c di detta ordinanza.
 3 Il candidato che si ripresenta a un esame paga di nuovo la tassa corrispondente.
 
-45
-46
 47
 48
 49
 50
+51
+52
 
 10
 
@@ -692,19 +691,19 @@ Ammissione al PFL
 4 Il decano delle risorse accademiche può, dietro domanda motivata, esentare dal
 
 pagamento di tale tassa i candidati bisognosi e quelli che studiano grazie a una borsa
-di studio.51
+di studio.53
 Art. 28
 
 Emolumento d’ammissione
 
 1 Coloro che sono ammessi come studenti al PFL sono tenuti a pagare un emolu-
 
-mento d’ammissione conformemente all’ordinanza del 31 maggio 199552 sulle tasse
+mento d’ammissione conformemente all’ordinanza del 31 maggio 199554 sulle tasse
 riscosse nel settore dei PF. L’emolumento non è versato in caso di passaggio da un
 PF all’altro.
 2 Non si accordano esenzioni dal pagamento dell’emolumento.
 
-Art. 28a53
+Art. 28a55
 
 Disposizioni transitorie
 
@@ -724,9 +723,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-51
-52
 53
+54
+55
 
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
