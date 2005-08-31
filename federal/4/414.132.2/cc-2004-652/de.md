@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/652"
 title: "Verordnung der ETH Lausanne vom 14. Juni 2004 über die Kontrolle des Bachelor- und Masterstudiums (Studienkontrollverordnung ETHL)"
 lang: "de"
-version: "2004-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20041018/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20041018-de-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20050901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20050901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung der ETH Lausanne
 über die Kontrolle des Bachelor- und Masterstudiums
 (Studienkontrollverordnung ETHL)
-vom 14. Juni 2004 (Stand am 12. Oktober 2004)
+vom 14. Juni 2004 (Stand am 30. August 2005)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 gestützt auf Artikel 3 Absatz 1 Buchstabe b der ETHZ-ETHL-Verordnung vom
@@ -53,10 +53,7 @@ d.
 
 die Prüfungen im Rahmen des Vorstudiums zum Doktorat und des Doktoratsstudiums;
 
-e.
-
-die Prüfungen im Rahmen der Weiterbildungen, mit Ausnahme von Artikel 8;
-
+e.2 die Prüfungen im Rahmen der Weiterbildung und der Fortbildung, mit Ausnahme von Artikel 8;
 f.
 
 die Prüfungen im Rahmen der in Artikel 6 Absatz 1 Buchstabe i vorgesehenen Studiengänge.
@@ -64,6 +61,9 @@ die Prüfungen im Rahmen der in Artikel 6 Absatz 1 Buchstabe i vorgesehenen Stud
 AS 2004 4323
 1
 SR 414.110.37
+2
+Fassung gemäss Art. 19 Ziff. 2 der Weiterbildungsverordnung ETHL vom 27. Juni 2005,
+in Kraft seit 1. Sept. 2005 (SR 414.134.2).
 
 1
 
@@ -352,9 +352,9 @@ Einsichtnahme in die Prüfungsarbeiten
 1 Die Studierenden können nach der Zustellung der Ergebnisse innerhalb von sechs
 
 Monaten ab dem Zeitpunkt der Prüfung ihre Prüfungsarbeiten beim Dozenten einsehen.
-2 Die Einsichtnahme in die Prüfungsarbeiten richtet sich nach Artikel 26 des Bundesgesetzes vom 20. Dezember 19682 über das Verwaltungsverfahren.
+2 Die Einsichtnahme in die Prüfungsarbeiten richtet sich nach Artikel 26 des Bundesgesetzes vom 20. Dezember 19683 über das Verwaltungsverfahren.
 
-2
+3
 
 SR 172.021
 
@@ -401,7 +401,7 @@ eine unverdiente Bewertung zu erlangen.
 
 oder die Vizepräsidentin für akademische Angelegenheiten entscheiden, dass das
 betreffende Fach als nicht bestanden gilt und mit NB benotet wird. Überdies ist die
-Disziplinarordnung ETHL vom 17. September 19863 anwendbar.
+Disziplinarordnung ETHL vom 17. September 19864 anwendbar.
 Art. 19
 
 Mitteilung der Prüfungsergebnisse und allgemeine Mitteilungen
@@ -419,7 +419,7 @@ Credit Transfer and Accumulation System, ECTS).
 Studierenden richten, werden jeder betroffenen Person per Post oder auf dem Wege
 der elektronischen Datenübermittlung zugestellt.
 
-3
+4
 
 6
 
@@ -435,9 +435,9 @@ Antrag für eine erneute Beurteilung und Verwaltungsbeschwerde
 
 1 Bei Verfügungen des Vizepräsidenten oder die Vizepräsidentin für akademische
 
-Angelegenheiten, die gestützt auf diese Verordnung oder auf die Ausbildungsverordnung ETHL vom 14. Juni 20044 ergehen, kann innerhalb von zehn Tagen seit
+Angelegenheiten, die gestützt auf diese Verordnung oder auf die Ausbildungsverordnung ETHL vom 14. Juni 20045 ergehen, kann innerhalb von zehn Tagen seit
 ihrer Zustellung eine Neubeurteilung verlangt werden. Auf das Begehren um Neubeurteilung ist Artikel 63 Absätze 1, 3 und 4 des Bundesgesetzes vom 20. Dezember
-19685 über das Verwaltungsverfahren sinngemäss anwendbar.
+19686 über das Verwaltungsverfahren sinngemäss anwendbar.
 2 Gegen die Verfügung kann auch innerhalb von 30 Tagen seit ihrer Eröffnung bei
 
 der ETH-Beschwerdekommission Verwaltungsbeschwerde geführt werden.
@@ -474,8 +474,8 @@ Notendurchschnitt
 
 Die Notendurchschnitte werden berechnet, indem jede Note gemäss den Vollzugsreglementen über die Studienkontrolle anhand ihres Koeffizienten gewichtet wird.
 
-4
 5
+6
 
 SR 414.132.3
 SR 172.021
@@ -582,7 +582,7 @@ tens 60 Kreditpunkte erzielen.
 4 Studierende, welche die notwendigen Kreditpunkte nicht innerhalb der in Absatz 3
 
 beziehungsweise innerhalb der in den Artikel 6 Absatz 2, 7 Absatz 3, 8 Absatz 3, 9
-Absatz 2 und 10 Absatz 2 der Ausbildungsverordnung ETHL vom 14. Juni 20046
+Absatz 2 und 10 Absatz 2 der Ausbildungsverordnung ETHL vom 14. Juni 20047
 festgesetzten Fristen erzielen, haben die Bachelor beziehungsweise Masterstufe
 definitiv nicht bestanden.
 Art. 30
@@ -601,7 +601,7 @@ auf einen einzigen Versuch beschränken.
 
 die Prüfung in einem neuen Wahlfach ablegen.
 
-6
+7
 
 SR 414.132.3
 
@@ -706,7 +706,7 @@ Art. 36
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. August 19997 über die Studienkontrolle an der ETHL wird
+Die Verordnung vom 10. August 19998 über die Studienkontrolle an der ETHL wird
 aufgehoben.
 Art. 37
 
@@ -730,7 +730,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 18. Oktober 2004 in Kraft.
 
-7
+8
 
 [AS 1999 2023, 2000 2857, 2001 2408, 2002 310 2759 3628, 2003 3227]
 
