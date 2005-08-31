@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Legge federale del 13 dicembre 2002 sull'Assemblea federale (Legge sul Parlamento, LParl)"
 short: "LParl"
 lang: "it"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20050501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20050501-it-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20050901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’Assemblea federale
 171.10
 
 (Legge sul Parlamento, LParl)
-del 13 dicembre 2002 (Stato 1° novembre 2005)
+del 13 dicembre 2002 (Stato 23 agosto 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 164 capoverso 1 lettera g della Costituzione federale1;
@@ -2874,25 +2874,6 @@ interrogare persone in veste di testimoni.
 3 La Delegazione delle finanze riceve correntemente e regolarmente tutte le decisio-
 
 ni del Consiglio federale, corapporti inclusi.
-Art. 154a16
-
-Ripercussioni delle inchieste della Delegazione delle Commissioni
-della gestione su altri procedimenti o indagini
-
-1 Inchieste disciplinari o amministrative della Confederazione riguardanti fatti o per-
-
-sone che sono oggetto di un’inchiesta della Delegazione delle Commissioni della
-gestione possono essere avviate o proseguite unicamente con l’autorizzazione di
-quest’ultima.
-2 La Delegazione delle Commissioni della gestione decide sull’autorizzazione dopo
-
-aver sentito il Consiglio federale.
-3 Se è controversa la necessità dell’autorizzazione, decide in merito, a maggioranza
-
-dei due terzi di tutti i membri, la Delegazione delle Commissioni della gestione.
-4 Un’inchiesta della Delegazione delle Commissioni della gestione non impedisce
-
-l’esecuzione di procedimenti giudiziari civili e amministrativi né di istruzioni preparatorie e procedimenti giudiziari in materia penale.
 Art. 155
 
 Interrogatori e esame dei testimoni da parte delle delegazioni
@@ -2911,26 +2892,13 @@ essere interrogata soltanto in veste di persona informata sui fatti.
 
 persone informate sui fatti, sul loro diritto di non rispondere. È fatto salvo il diritto
 di non deporre secondo l’articolo 42 capoverso 1 della legge federale del 4 dicembre
-194717 di procedura civile federale.
+194716 di procedura civile federale.
 5 Gli interrogatori sono registrati su un supporto del suono ai fini della verbalizza-
 
 zione. I verbali sono presentati per firma alle persone interrogate.
 6 Alla procedura e ai diritti degli interessati sono applicabili gli articoli 166–171.
 
-16
-17
-
-44
-
-Introdotto dal I n. I della LF del 17 dic. 2004, in vigore dal 1° mag. 2005
-(RU 2005 4793 4794; FF 2004 1271 1279).
-RS 273
-
-Legge sul Parlamento
-
 Art. 156
-
-171.10
 
 Statuto delle persone al servizio della Confederazione
 
@@ -2939,7 +2907,7 @@ Statuto delle persone al servizio della Confederazione
 zione in maniera veridica e completa, nonché a indicare qualsiasi documento utile.
 2 È applicabile per analogia il diritto di non deporre secondo l’articolo 42 capover-
 
-so 1 della legge federale del 4 dicembre 194718 di procedura civile federale.
+so 1 della legge federale del 4 dicembre 194717 di procedura civile federale.
 3 Alle persone al servizio della Confederazione non può derivare alcun pregiudizio
 
 da quanto abbiano veridicamente dichiarato a una commissione. Possono essere
@@ -2948,7 +2916,20 @@ oggetto di un procedimento in seguito alle dichiarazioni da loro fatte a una com
 
 personale federale nonché le persone direttamente incaricate di compiti federali di
 diritto pubblico. Il rapporto di impiego non è determinante.
+
+16
+17
+
+44
+
+RS 273
+RS 273
+
+Legge sul Parlamento
+
 Art. 157
+
+171.10
 
 Parere dell’autorità interessata
 
@@ -2983,17 +2964,6 @@ per l’oggetto in deliberazione.
 consiglieri federali possono farsi accompagnare da persone al servizio della
 Confederazione o da specialisti. A richiesta del consigliere federale, può essere
 concessa loro la parola su questioni che implicano speciali conoscenze tecniche.
-
-18
-
-RS 273
-
-45
-
-171.10
-
-Assemblea federale
-
 Art. 160
 
 Partecipazione del Consiglio federale alle sedute delle commissioni
@@ -3014,6 +2984,12 @@ Partecipazione del cancelliere della Confederazione
 
 Il cancelliere della Confederazione difende gli affari della Cancelleria federale nelle
 Camere e nelle commissioni.
+
+45
+
+171.10
+
+Assemblea federale
 
 Titolo ottavo:
 Relazioni tra l’Assemblea federale e i tribunali della Confederazione
@@ -3050,12 +3026,6 @@ della Confederazione.
 
 su disegni di atti legislativi da esse esaminati e concernenti le competenze, l’organizzazione o l’amministrazione dei tribunali della Confederazione.
 
-46
-
-Legge sul Parlamento
-
-171.10
-
 Titolo nono: Commissione parlamentare d’inchiesta
 Art. 163
 
@@ -3078,9 +3048,16 @@ Camera.
 2 Per la designazione dei membri e della presidenza si applica per analogia l’artico-
 
 lo 43 capoversi 1–3 e, per la procedura decisionale, l’articolo 92 capoversi 1 e 2.
+
+46
+
+Legge sul Parlamento
+
+171.10
+
 3 La commissione d’inchiesta dispone di una propria segreteria. Il personale necessa-
 
-rio è messo a disposizione dai Servizi del Parlamento. La commissione può assumere altro personale i cui rapporti di lavoro sono retti dal Codice delle obbligazioni19.
+rio è messo a disposizione dai Servizi del Parlamento. La commissione può assumere altro personale i cui rapporti di lavoro sono retti dal Codice delle obbligazioni18.
 Art. 165
 
 Procedura
@@ -3111,20 +3088,9 @@ testimoni.
 4 Le persone interrogate dagli inquirenti hanno il diritto di non rispondere, nonché di
 
 rifiutarsi di consegnare documenti. In questo caso, vengono interrogate dalla commissione d’inchiesta.
-
-19
-
-RS 220
-
-47
-
-171.10
-
-Assemblea federale
-
 5 All’assunzione delle prove si applicano per analogia gli articoli 42–48 e 51–54
 
-della legge federale del 4 dicembre 194720 di procedura civile federale, sempre che
+della legge federale del 4 dicembre 194719 di procedura civile federale, sempre che
 la presente legge non disponga altrimenti.
 Art. 167
 
@@ -3142,7 +3108,19 @@ in un rapporto all’Assemblea federale.
 commissione d’inchiesta. Il rappresentante del Consiglio federale può a sua volta
 incaricare un agente di collegamento idoneo di esercitare i diritti del Consiglio
 federale conformemente al capoverso 1.
+
+18
+19
+
+RS 220
+RS 273
+
+47
+
+171.10
 Art. 168
+
+Assemblea federale
 
 Diritti degli interessati
 
@@ -3177,16 +3155,6 @@ Obbligo del segreto
 1 Tutte le persone partecipanti alle sedute e alle audizioni sono tenute al segreto
 
 fintanto che il rapporto della commissione d’inchiesta all’Assemblea federale non
-20
-
-48
-
-RS 273
-
-Legge sul Parlamento
-
-171.10
-
 sia pubblicato. Le persone interrogate non sono in particolare autorizzate nei confronti dei loro superiori a rilasciare dichiarazioni sulle audizioni o sulle domande di
 documentazione.
 2 Dopo la presentazione del rapporto, si applicano le disposizioni generali sulla
@@ -3194,7 +3162,7 @@ documentazione.
 natura confidenziale delle sedute di commissione.
 3 Sulle domande di consultazione degli atti durante il termine di protezione secondo
 
-gli articoli 9–12 della legge sull’archiviazione del 26 giugno 199821 decidono il
+gli articoli 9–12 della legge sull’archiviazione del 26 giugno 199820 decidono il
 presidente e il vicepresidente della commissione d’inchiesta o, se essi non fanno più
 parte della Camera, il presidente e il vicepresidente della Delegazione delle Commissioni della gestione.
 Art. 170
@@ -3204,7 +3172,19 @@ Falsa testimonianza, falsa perizia
 1 Chiunque, come testimone, fa una falsa deposizione o, come perito, fa un falso
 
 accertamento o fornisce una falsa perizia nella procedura davanti alla commissione
-d’inchiesta è punito in conformità dell’articolo 307 del Codice penale22.
+d’inchiesta è punito in conformità dell’articolo 307 del Codice penale21.
+20
+21
+
+48
+
+RS 152.1
+RS 311.0
+
+Legge sul Parlamento
+
+171.10
+
 2 Chiunque, senza un motivo previsto dalla legge, si rifiuta di fare una dichiarazione
 
 o di consegnare un documento è punito in conformità dell’articolo 292 del Codice
@@ -3234,18 +3214,6 @@ il proseguimento.
 d’inchiesta. Se la commissione d’inchiesta è già stata sciolta, decidono il presidente
 e il vicepresidente della Delegazione delle Commissioni della gestione.
 
-21
-22
-
-RS 152.1
-RS 311.0
-
-49
-
-171.10
-
-Assemblea federale
-
 Titolo decimo: Disposizioni finali
 Art. 172
 
@@ -3269,19 +3237,18 @@ rinnovo integrale del Consiglio nazionale, gli articoli 14 e 15 entrano in vigor
 all’inizio della prima sessione dopo il successivo rinnovo integrale del Consiglio
 nazionale.
 
+49
+
+171.10
+
+Assemblea federale
+
 3. Disposizione transitoria del titolo quinto (Procedura nell’Assemblea federale)
 Agli oggetti in deliberazione pendenti in una Camera al momento dell’entrata in
 vigore della presente legge si applica ancora il diritto anteriore.
 4. Disposizione transitoria del titolo nono (Commissione parlamentare d’inchiesta)
 Gli articoli 163–171 si applicano alle commissioni d’inchiesta istituite dopo l’entrata
 in vigore della presente legge.
-5. 23 Disposizione transitoria dell’art. 40a (Commissione giudiziaria)
-1 Alla Commissione giudiziaria compete la prima costituzione delle corti del Tri-
-
-bunale amministrativo federale.
-2 In occasione della costituzione essa tiene adeguatamente conto della competenza
-
-tecnica dei giudici e delle lingue ufficiali.
 Art. 174
 
 Entrata in vigore
@@ -3291,35 +3258,23 @@ Entrata in vigore
 3 Gli articoli 14, 15 e 61 entrano in vigore all’inizio della prima sessione che segue il
 
 rinnovo integrale del Consiglio nazionale successivo all’entrata in vigore della
+presente legge22. Allo stesso momento è abrogato l’articolo 18 della legge federale
+del 17 dicembre 197623 sui diritti politici (allegato n. II 1).
+Data dell’entrata in vigore: 1° dicembre 200324
+
+22
 23
+24
 
 50
-
-Introdotto dall’art. 5 n. 1 della LF del 18 mar. 2005 sull’istituzione del Tribunale
-amministrativo federale, in vigore dal 1° ott. 2005 e con effetto sino all’entrata in vigore
-della LF del 17 giu. 2005 sul Tribunale amministrativo federale (RS 173.30).
-
-Legge sul Parlamento
-
-171.10
-
-presente legge24. Allo stesso momento è abrogato l’articolo 18 della legge federale
-del 17 dicembre 197625 sui diritti politici (allegato n. II 1).
-Data dell’entrata in vigore: 1° dicembre 200326
-
-24
-25
-26
 
 I° giorno della sessione invernale del 2007.
 RS 161.1
 Dec. della Conferenza di coordinazione dell’AF del 16 set. 2003 (RU 2003 3593).
 
-51
-
 171.10
 
-Assemblea federale
+Legge sul Parlamento
 
 Allegato
 (art. 172)
@@ -3329,40 +3284,38 @@ I
 Sono abrogate:
 1.
 
-la legge federale del 26 marzo 193427 sulle garanzie;
+la legge federale del 26 marzo 193425 sulle garanzie;
 
 2.
 
-la risoluzione federale del 15 novembre 184828 sul giuramento da prestarsi
+la risoluzione federale del 15 novembre 184826 sul giuramento da prestarsi
 dalle supreme autorità federali;
 
 3.
 
-la legge del 23 marzo 196229 sui rapporti fra i Consigli. L’articolo 8septies
+la legge del 23 marzo 196227 sui rapporti fra i Consigli. L’articolo 8septies
 conserva la sua vigenza fino all’entrata in vigore dell’articolo 61 della legge
 sul Parlamento (art. 174 cpv. 3).
 
 II
 Le leggi qui appresso sono modificate come segue:
 
-1. Legge federale del 17 dicembre 1976 30 sui diritti politici
+1. Legge federale del 17 dicembre 1976 28 sui diritti politici
 Art. 18
 Abrogato
 Art. 59
 ...
 
-2. Legge sulla responsabilità del 14 marzo 1958 31
+2. Legge sulla responsabilità del 14 marzo 1958 29
 Art. 1 cpv. 1 lett. a
 Abrogata
 Art. 2 cpv. 2
 ...
+25
+26
 27
 28
 29
-30
-31
-
-52
 
 [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273
 all. n. I 414 , 2003 2133 all. n.3].
@@ -3371,9 +3324,11 @@ RS 171.11
 RS 161.1. La modificazione qui appresso é stata inserita nella legge menzionata.
 RS 170.32. La modificazione qui appresso é stata inserita nella legge menzionata.
 
-Legge sul Parlamento
+51
 
 171.10
+
+Assemblea federale
 
 Art. 14 cpv. 1, 3 e 4
 ...
@@ -3381,7 +3336,7 @@ Art. 14 cpv. 1, 3 e 4
 
 ...
 
-3. Legge federale del 21 marzo 1997 32 sull’organizzazione
+3. Legge federale del 21 marzo 1997 30 sull’organizzazione
 del Governo e dell’Amministrazione
 Art. 7a
 ...
@@ -3402,23 +3357,23 @@ Titolo prima dell’art. 62f
 Art. 62f
 ...
 
-32
+30
+
+52
 
 RS 172.010. Le modificazioni qui appresso sono state inserite nella legge menzionata.
 
-53
+Legge sul Parlamento
 
 171.10
 
-Assemblea federale
-
-4. Legge federale del 16 dicembre 194333 sull’organizzazione
-giudiziaria, legge sul Tribunale federale34 e legge del 4 ottobre 200235
+4. Legge federale del 16 dicembre 194331 sull’organizzazione
+giudiziaria, legge sul Tribunale federale32 e legge del 4 ottobre 200233
 sul Tribunale penale federale
-a. Legge federale del 16 dicembre 194336 sull’organizzazione giudiziaria
+a. Legge federale del 16 dicembre 194334 sull’organizzazione giudiziaria
 Art. 5a
 ...
-b. Se la legge sul Tribunale federale37 prevista nel disegno di revisione totale
+b. Se la legge sul Tribunale federale35 prevista nel disegno di revisione totale
 dell’organizzazione giudiziaria federale sostituisce la legge federale
 del 16 dicembre 1943 sull’organizzazione giudiziaria, la legge sul Tribunale federale
 è completata con un articolo 10a del tenore seguente:
@@ -3433,28 +3388,26 @@ suo consenso scritto o con l’autorizzazione della Corte plenaria.
 2 Rimane salvo l’arresto preventivo in caso di pericolo di fuga o, se si tratta di cri-
 
 mine, in caso di flagrante reato. Entro 24 ore, l’autorità che ha ordinato l’arresto
-deve chiedere direttamente il beneplacito della Corte plenaria, salvo che il magistrato arrestato non lo dia egli stesso per scritto38.
+deve chiedere direttamente il beneplacito della Corte plenaria, salvo che il magistrato arrestato non lo dia egli stesso per scritto36.
 3 Il giudice che, all’atto dell’entrata in funzione, risulta già oggetto di un procedimento penale per un reato menzionato nel capoverso 1 può domandare alla Corte
 plenaria che vengano sospesi sia l’arresto sia le citazioni ad udienze. La domanda
-non ha effetto sospensivo39.
+non ha effetto sospensivo37.
 4 L’immunità non può essere invocata quando si tratta di una pena detentiva pronun-
 
 ciata con sentenza passata in giudicato la cui esecuzione è stata ordinata già prima
-dell’entrata in funzione40.
+dell’entrata in funzione38.
 5 Se il consenso a procedere penalmente contro un giudice è negato, l’autorità inca-
 
 ricata del procedimento penale può, entro dieci giorni, interporre ricorso all’Assemblea federale.
 
+31
+32
 33
 34
 35
 36
 37
 38
-39
-40
-
-54
 
 RS 173.110
 FF 2001 4025
@@ -3468,37 +3421,41 @@ Corrisponde all’art. 5a cpv. 2 della LF del 16 dic. 1943 sull’organizzazione
 Corrisponde all’art. 5a cpv. 2 della LF del 16 dic. 1943 sull’organizzazione giudiziaria
 (RS 173.110).
 
-Legge sul Parlamento
+53
 
 171.10
 
-c. Legge del 4 ottobre 200241 sul Tribunale penale federale
+Assemblea federale
+
+c. Legge del 4 ottobre 200239 sul Tribunale penale federale
 Art. 11a
 ...
 
-5. Codice penale 42
+5. Codice penale 40
 Art. 340 n. 1 comma 1
 ...
 
-6. Procedura penale militare del 23 marzo 1979 43
+6. Procedura penale militare del 23 marzo 1979 41
 Art. 15a
 ...
 
-7. Legge federale del 6 ottobre 198944 sulle finanze della Confederazione
+7. Legge federale del 6 ottobre 198942 sulle finanze della Confederazione
 Art. 23 cpv. 2–4
 Abrogati
 Art. 27
 ...
 
-8. Legge federale sull’alcool del 21 giugno 1932 45
+8. Legge federale sull’alcool del 21 giugno 1932 43
 Art. 71 cpv. 3
 ...
 
+39
+40
 41
 42
 43
-44
-45
+
+54
 
 RS 173.71. La modificazione qui appresso é stata inserita nella legge menzionata.
 RS 311.0. La modificazione qui appresso é stata inserita nella legge menzionata.
@@ -3506,18 +3463,22 @@ RS 322.1. La modificazione qui appresso é stata inserita nella legge menzionata
 RS 611.0. La modificazione qui appresso é stata inserita nella legge menzionata.
 RS 680. La modificazione qui appresso é stata inserita nella legge menzionata.
 
+Legge sul Parlamento
+
+171.10
+
+9. Decreto del 9 ottobre 199144 sul transito alpino
+Art. 20 cpv. 3 secondo periodo
+…
+
+44
+
+RS 742.104. La modificazione qui appresso é stata inserita nella legge menzionata.
+
 55
 
 171.10
 
-Assemblea federale
-
-9. Decreto del 9 ottobre 199146 sul transito alpino
-Art. 20 cpv. 3 secondo periodo
-…
-
-46
-
 56
 
-RS 742.104. La modificazione qui appresso é stata inserita nella legge menzionata.
+Assemblea federale
