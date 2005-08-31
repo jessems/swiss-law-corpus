@@ -4,8 +4,8 @@ sr: "0.748.127.192.68"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr (mit Anhang und Schlussakte)"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20040601-de-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20050901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20050901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 15. Juni 2004)
+(Stand am 18. Oktober 2005)
 
 Die Schweizerische Eidgenossenschaft, nachstehend «Schweiz» genannt,
 die Europäische Gemeinschaft, nachstehend «Gemeinschaft» genannt,
@@ -655,12 +655,13 @@ Nr. 295/91
 Verordnung des Rates vom 4. Februar 1991 über eine gemeinsame Regelung für ein
 System von Ausgleichsleistungen bei Nichtbeförderung im Linienluftverkehr
 (Art. 1–9)
-
 8
 
-Bereinigt durch Art. 1–3 des Beschlusses Nr. 1/2004 vom 6. April 2004 des Luftverkehrsausschusses Gemeinschaft/Schweiz (AS 2004 2895) und Art. 1–2 des Beschlusses
-Nr. 3/2004 des Luftverkehrsausschusses Gemeinschaft/Schweiz vom 22. April 2004, in
-Kraft seit 1. Juni 2004 (AS 2004 2899).
+Bereinigt durch Art. 1–3 des Beschlusses Nr. 1/2004 des Luftverkehrsausschusses
+Gemeinschaft/Schweiz vom 6. April 2004 (AS 2004 2895), Art. 1–2 der Beschlüsse
+Nr. 3/2004 des Luftverkehrsausschusses Gemeinschaft/Schweiz vom 22. April 2004
+(AS 2004 2899) sowie Nr. 1/2005 des Luftverkehrsausschusses Gemeinschaft/Schweiz
+vom 12. Juli 2005, in Kraft für die Schweiz seit 1. Sept. 2005 (AS 2005 4767).
 
 15
 
@@ -856,7 +857,28 @@ Luftverkehr - Abk. mit der EG
 
 0.748.127.192.68
 
-5. Sonstiges
+5. Luftsicherheit
+Nr. 2320/2002
+Verordnung (EG) Nr. 2320/2002 des Europäischen Parlaments und des Rates vom
+16. Dezember 2002 zur Festlegung gemeinsamer Vorschriften für die Sicherheit in
+der Zivilluftfahrt, geändert durch die Verordnung (EG) Nr. 849/2004 des Europäischen Parlaments und des Rates vom 29. April 2004.
+(Artikel 1–8, 10–13)
+Nr. 622/2003
+Verordnung (EG) der Kommission vom 4. April 2003 zur Festlegung von Massnahmen für die Durchführung der gemeinsamen grundlegenden Normen für die
+Luftsicherheit, geändert durch die Verordnung (EG) Nr. 68/2004 der Kommission
+vom 15. Januar 2004.
+Nr. 1217/2003
+Verordnung (EG) der Kommission vom 4. Juli 2003 zur Festlegung gemeinsamer
+Spezifikationen für nationale Qualitätskontrollprogramme für die Sicherheit der
+Zivilluftfahrt.
+Nr. 1486/2003
+Verordnung (EG) der Kommission vom 22. August 2003 zur Festlegung von Verfahren für die Durchführung von Luftsicherheitsinspektionen der Kommission im
+Bereich der Zivilluftfahrt.
+(Artikel 1–13, 15–18)
+Nr. 1138/2004
+Verordnung (EG) der Kommission vom 21. Juni 2004 zur Festlegung einer gemeinsamen Definition der sensiblen Teile der Sicherheitsbereiche auf Flughäfen.
+
+6. Sonstiges
 Nr. 90/314
 Richtlinie des Rates vom 13. Juni 1990 über Pauschalreisen
 (Art. 1–10)
@@ -919,8 +941,7 @@ Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
 
 Erklärung zur Teilnahme der Schweiz an den Ausschüssen
 Der Rat kommt überein, dass die Vertreter der Schweiz für die sie betreffenden
-Fragen als Beobachter an den Sitzungen folgender Ausschüsse und
-Sachverständigengruppen teilnehmen:
+Fragen als Beobachter an den Sitzungen folgender Ausschüsse und Sachverständigengruppen teilnehmen:
 –
 
 Ausschüsse von Forschungsprogrammen einschliesslich des Ausschusses für
