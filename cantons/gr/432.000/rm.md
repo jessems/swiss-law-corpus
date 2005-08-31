@@ -1,0 +1,449 @@
+---
+jurisdiction: "GR"
+number: "432.000"
+title: "Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
+lang: "rm"
+version: "2005-09-01"
+source: "https://www.lexfind.ch/tolv/46466/rm"
+lexfind: "https://www.lexfind.ch/fe/de/tol/8712"
+format: "pdf"
+---
+
+432.000 Lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials (LLSS)
+acceptada dal pievel ils 22 da settember 2002 1
+I.
+Art.
+
+Disposiziuns generalas
+1
+
+Sectur da regulaziun
+
+1 Questa lescha regla la direcziun dal center chantunal da furmaziun per la sanadad ed ils fatgs socials, la subvenziun da
+
+lieus da scolaziun sco er la conclusiun da cunvegnas en quest sectur da scolaziun.
+2 Per fatgs che n'èn betg reglads en questa lescha vegnan applitgadas las disposiziuns da la lescha chantunala davart la
+
+furmaziun professiunala confurm al senn.
+Art.
+
+2
+
+Incumbensas dals lieus da scolaziun
+
+1 Ils lieus da scolaziun porschan scolaziuns en il sectur secundar e terziar che preparan per in'activitad professiunala en
+
+il sectur da la sanadad ed en il sectur social e che mainan per regla ad in diplom renconuschì en Svizra.
+2 Ils lieus da scolaziun pon porscher furmaziuns supplementaras.
+
+Art.
+
+3
+
+Renconuschientscha da lieus da scolaziun
+1. en general
+
+La regenza po renconuscher e sustegnair cun contribuziuns la construcziun e la direcziun da lieus da scolaziun per la
+scolaziun e per la furmaziun supplementara, en spezial er da scolas professiunalas superiuras, sch'i vegn concedì al
+chantun in dretg adequat da cogestiun.
+Art.
+
+4
+
+2. scolas autas professiunalas
+
+1 Il cussegl grond po renconuscher e sustegnair cun contribuziuns en atgna cumpetenza la construcziun e la direcziun da
+
+scolas autas professiunalas per la sanadad ed ils fatgs socials sin il territori dal chantun, sch'i vegn concedì al chantun in
+dretg adequat da cogestiun.
+2 El decida en atgna cumpetenza davart la direcziun d'ina scola auta professiunala en il center chantunal da furmaziun.
+
+Art.
+
+5
+
+Cunvegnas
+
+1 La regenza po sa cunvegnir cun auters chantuns, cun auters stadis e cun autras instituziuns purtadras da scola davart
+
+la collavuraziun per metter a disposiziun las purschidas necessarias da scolaziun e da furmaziun supplementara e
+davart la finanziaziun da quellas.
+2 L'object da la cunvegna po esser en particular:
+
+a)
+
+da concluder cunvegnas da prestaziun cun instituziuns purtadras da lieus da scolaziun entaifer ed ordaifer il
+chantun;
+
+b)
+
+la scolaziun e la furmaziun supplementara d'appartegnentas e d'appartegnents d'auters chantuns u d'auters stadis
+en lieus da scolaziun en il chantun;
+
+c)
+
+la scolaziun e la furmaziun supplementara d'appartegnentas e d'appartegnents dal chantun en in lieu da scolaziun
+ordaifer il chantun;
+
+d)
+
+manar il center chantunal da furmaziun en ina colliaziun.
+
+3 Il cussegl grond decida en atgna cumpetenza davart concordats u davart cunvegnas concernent la participaziun dal
+
+chantun sco conpurtader en lieus da scolaziun per la scolaziun e per la furmaziun supplementara en il sectur da la
+sanadad e dals fatgs socials inclusiv la finanziaziun da quels.
+II.
+Art.
+
+Center da furmaziun per la sanadad ed ils fatgs socials (CSS)
+6
+
+Furma giuridica, sedia
+
+Il "center da furmaziun per la sanadad ed ils fatgs socials" è in institut autonom dal dretg public chantunal cun sedia a
+Cuira.
+Art.
+
+7
+
+Incarica da prestaziun
+
+1 La regenza dat ina incarica da prestaziun al center da furmaziun. Quella regla ils detagls da la purschida da prestaziun,
+
+en spezial tar scolaziuns en ils fatgs da sanadad e socials en il sectur secundar e terziar sco er tar furmaziuns
+supplementaras.
+
+2 L'incarica da prestaziun po vegnir extendida sin scolaziuns e furmaziuns supplementaras en champs da professiun
+
+parentads, sch'il basegn è cumprovà.
+3 Ils interess da las trais linguas chantunalas ston vegnir resguardads adequatamain.
+
+Art.
+
+8
+
+Organisaziun, gestiun e contabilitad
+
+1 Il center da furmaziun è independent en sia organisaziun e liber en la gestiun, uschenavant che quai è cumpatibel cun
+
+l'incarica da prestaziun.
+2 El ha in'atgna contabilitad. Il champ d'applicaziun da la legislaziun davart las finanzas dal chantun Grischun sa
+
+restrenscha sin ils princips da la legalitad, da la spargnusadad, da la rentabilitad e da l'effizienza sco er dal rendaquint
+ordinari.
+Art.
+
+9
+
+Organs
+
+1 Ils organs dal center da furmaziun èn:
+
+a)
+
+il cussegl da scola;
+
+b)
+
+la direcziun;
+
+c)
+
+il post da revisiun.
+
+2 La regenza elegia il post da revisiun sco er il cussegl da scola e designescha ses presidi.
+
+Art.
+
+10
+
+Cussegl da scola
+
+1 Il cussegl da scola è l'organ suprem. El sa cumpona da maximalmain set persunas.
+2 El ha spezialmain las suandantas incumbensas:
+
+a)
+
+decider davart l'orientaziun strategica;
+
+b)
+
+fixar princips da direcziun e da persunal sco er la structura d'organisaziun;
+
+c)
+
+fixar las taxas da scola e da studi;
+
+d)
+
+approvar las finamiras annualas;
+
+e)
+
+approvar la planisaziun da finanzas;
+
+f)
+
+deliberar il preventiv;
+
+g)
+
+deliberar il rapport annual ed il quint annual;
+
+h)
+
+far il controlling e la garanzia da qualitad;
+
+i)
+
+eleger la direcziun e survegliar la gestiun.
+
+Art.
+
+11
+
+Direcziun
+
+La direcziun è responsabla per la direcziun operativa areguard il manaschi e la pedagogia dal center da furmaziun.
+Art.
+
+12
+
+Post da revisiun
+
+Il post da revisiun controlla la contabilitad e fa in rapport per mauns da la regenza e dal cussegl da scola.
+Art.
+
+13
+
+Persunal
+
+Las relaziuns d'engaschament sa drizzan tenor l'ordinaziun davart la relaziun da lavur da las collavuraturas e dals
+collavuraturs dal chantun Grischun.
+Art.
+
+14
+
+Finanziaziun
+
+Ils meds finanzials ch'èn necessaris per ademplir las incumbensas vegnan procurads oravant tut tras:
+a)
+
+daners da studi, taxas da curs ed indemnisaziuns per prestaziuns da servetsch;
+
+b)
+
+contribuziuns dal chantun e da la confederaziun;
+
+c)
+
+contribuziuns e donaziuns da terzas persunas;
+
+d)
+
+emprests e credits.
+
+Art.
+
+15
+
+Contribuziun chantunala
+
+1 Il chantun paja ina contribuziun al deficit da gestiun dal center da furmaziun. La contribuziun po vegnir pajada en il rom
+
+d'in preventiv global.
+2 La regenza relascha directivas davart ils custs ed ils retgavs imputabels, davart la valur da facultad, davart l'utilisaziun
+
+d'eventuals surplis dal retgav, davart la procedura da preventiv sco er davart ils pajaments anticipads.
+Art.
+
+16
+
+Surveglianza
+
+1 Il preventiv, il rapport annual ed il quint annual ston vegnir suttamess a la regenza per l'approvaziun.
+2 Il rapport annual ed il quint annual ston vegnir suttamess al cussegl grond per prender enconuschientscha.
+
+Art.
+
+17
+
+Responsabladad
+
+La responsabladad dal center da furmaziun sa drizza tenor la legislaziun chantunala da responsabladad. La
+responsabladad s'extenda er sin leva negligientscha.
+III.
+Art.
+
+Ulteriurs lieus da scolaziun en il chantun
+18
+
+Contribuziuns
+
+1 Il chantun po conceder a lieus da scolaziun entaifer il chantun contribuziuns proporziunalas da gestiun per mintga
+
+persuna en scolaziun cun domicil en il chantun. En cas da basegn da persunal scolà correspundentamain po la
+contribuziun er vegnir concedida per persunas en scolaziun cun lieu d'emprendissadi respectivamain da scolaziun en il
+chantun.
+2 Il departament fixescha las contribuziuns e regla la procedura.
+3 Il chantun po conceder ina contribuziun proporziunala als custs d'investiziun, sche las instituziuns purtadras prestan
+
+in'atgna contribuziun che po vegnir pretendida.
+IV.
+Art.
+
+Disposiziuns finalas
+19
+
+Execuziun
+
+La regenza regla l'execuziun da questa lescha e relascha las disposiziuns executivas necessarias.
+Art.
+
+20
+
+Scolaziuns vertentas
+
+Scolaziuns e furmaziuns supplementaras cumenzadas avant l'entrada en vigur da questa lescha sa drizzan tenor il dretg
+vertent.
+Art.
+
+21
+
+Construcziun dal center da furmaziun
+
+1 La regenza prenda fin il termin da l'entrada en vigur da questa lescha tut las mesiras necessarias per surpigliar e per
+
+transferir la scola professiunala da sanadad e da tgira da malsauns, la scola interconfessiunala da sanadad e da tgira da
+malsauns dal Grischun, la scola da tgira en il sectur psicosocial dal Grischun sco er da partiziuns betg seminaristicas da
+la scola da dunnas dal Grischun en il center da furmaziun. Ella è autorisada da far tut ils acts giuridics che stattan en
+connex cun quai.
+2 Il lavuratori d'emprendissadi per cusunzas da dunnas vegn integrà en in post da servetsch.
+
+Art.
+
+22
+
+Cuntinuaziun da las activas e da las passivas
+
+1 Il center da furmaziun surpiglia las activas e las passivas sco er ils dretgs e las obligaziuns da la scola professiunala da
+
+sanadad e da tgira da malsauns sco er da la scola interconfessiunala da sanadad e da tgira da malsauns dal Grischun.
+2 Il center da furmaziun surpiglia il mobigliar e las provisiuns da rauba da la scola da tgira en il sectur psicosocial dal
+
+Grischun e da las partiziuns betg seminaristicas da la scola da dunnas dal Grischun che ston vegnir integradas en il
+center da furmaziun.
+Art.
+
+23
+
+Cuntinuaziun ed adattaziun da relaziuns giuridicas
+
+1 Il center da furmaziun surpiglia las relaziuns contractualas che pertutgan las scolas che ston vegnir integradas.
+2 Il center da furmaziun cuntinuescha sco emploiader las relaziuns d'engaschament da las scolas che ston vegnir
+
+integradas. Las relaziuns d'engaschament ston vegnir stabilidas da nov entaifer in onn dapi l'entrada en vigur da questa
+lescha.
+3 Per las disposiziuns relaschadas avant l'entrada en vigur da questa lescha sco er per proceduras pendentas e per
+
+meds legals vegn applitgà il dretg vertent confurm al senn.
+Art.
+
+24
+
+Construcziun nova
+
+1 Il cussegl grond decida en atgna cumpetenza davart il project da construcziun e davart il credit per la construcziun nova
+
+dal center da furmaziun. Il project da construcziun vegn suttamess al cussegl grond cun ina missiva separada.
+2 Il bain immobigliar resta er suenter la construcziun da l'edifizi nov en la proprietad dal chantun e vegn mess a
+
+disposiziun a l'institut cun in contract consensual.
+3 L'institut sa participescha en il rom da sias pussaivladads a la finanziaziun da l'edifizi nov.
+
+Art.
+
+25
+
+Midada dal dretg vertent
+
+Las leschas qua sutvart vegnan midadas sco suonda:
+1.
+
+Lescha davart ils fatgs da sanadad dal chantun Grischun (DG 500.000)
+Art. 6 al. 3 lit. a
+la surveglianza d'ospitals, da clinicas e da bogns da cura, da las purschidas staziunaras per la tgira e l'assistenza da
+pazients da lunga durada e da persunas attempadas, da las instituziuns da la tgira e l'assistenza a chasa, dals
+instituts medicinals, dals laboratoris sco er da l'execuziun da la professiun da persunas che lavuran en
+professiuns dal sectur da la sanadad;
+Art. 27 al. 1 Laboratoris publics
+En cas da basegn po il chantun installar e manar laboratoris.
+Art. 28 al. 1
+L'indriz ed il manaschi da laboratoris privats sco er d'instituts medicinals basegnan ina permissiun dal departament.
+
+2.
+
+Lescha per promover la tgira da malsauns (DG 506.000)
+Art. 3 al. 1 lit. a
+la construcziun, l'indriz ed il manaschi d'ospitals renconuschids sco er da purschidas per la tgira ed assistenza
+staziunara da pazients da lunga durada e da persunas attempadas;
+Art. 7 al. 1 lit. c e d sco er al. 2 lit. b e c
+abolì
+Titel da classificaziun avant l'art. 22
+V. Plazzas da scolaziun per scolas dals fatgs da la sanadad e socials
+Art. 22 Plazzas da scolaziun
+1 Las instituziuns cun dretg da contribuziun dals fatgs da sanadad e socials èn obligadas da metter a disposiziun a
+
+lieus da scolaziun chantunals ed a lieus da scolaziun extrachantunals ch'èn en l'interess dal chantun in tschert
+dumber da plazzas da scolaziun per professiuns dals fatgs da sanadad e socials, e quai en relaziun cun l'effectiv
+da lur collavuraturas e da lur collavuraturs.
+2 La regenza po fixar il dumber da las plazzas da scolaziun per mintga manaschi da scolaziun. Ella fixescha las
+
+pretensiuns a las plazzas da scolaziun.
+Art. 23 Scursanida, refusa e restituziun da contribuziuns
+Ad instituziuns cun dretg da contribuziun dals fatgs da sanadad che n'adempleschan betg las pretensiuns visavi
+plazzas da scolaziun fixadas da la regenza u che na mettan betg a disposiziun il dumber da plazzas da scolaziun
+fixà da la regenza, pon vegnir scursanidas u refusadas las contribuziuns chantunalas da manaschi e d'investiziun.
+Contribuziuns gia pajadas pon vegnir pretendidas enavos.
+Art. 24 Cumpensaziun da la prestaziun da lavur
+
+1 Las prestaziuns da lavur da las persunas en scolaziun ston per regla vegnir cumpensadas.
+2 La regenza po fixar il sistem e l'autezza da la cumpensaziun.
+
+Art. 25 e 25bis
+abolì
+Art.
+
+26 2
+
+Aboliziun dal dretg vertent
+
+La lescha per promover la scolaziun da las dunnas en il chantun Grischun (lescha davart la scolaziun da las dunnas) 3
+vegn abolida.
+Art.
+
+27
+
+Entrada en vigur
+
+La lescha vegn messa en vigur 4 da la regenza suenter ch'ella è vegnida acceptada dal pievel.
+annotaziun finala
+1
+
+missiva dals 5 da favrer 2002, 57; PCG 2002/2003, 116
+
+2
+
+mess en vigur cun CR dals 23 d'avust 2005 per il 1. da settember 2005
+
+3
+
+CUL 1967, 384, CUL 1977, 169 e CUL 1995, 3371
+
+4
+
+cun il CR dals 24 da settember 2002 vegn la lescha messa en vigur per il 1. da schaner 2003 cun excepziun da l'art. 21
+al. 1 e da l'art. 26;
+l'art. 21 al. 1 vegn mess en vigur per ils 22 da settember 2002;
+l'art. 26 vegn mess en vigur pli tard da la regenza
