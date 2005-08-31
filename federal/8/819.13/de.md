@@ -4,8 +4,8 @@ sr: "819.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/310"
 title: "Verordnung vom 23. Juni 1999 über die Sicherheit von Aufzügen (Aufzugsverordnung)"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/310/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-310-20020501-de-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/310/20050901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-310-20050901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 819.13
 
 (Aufzugsverordnung)
-vom 23. Juni 1999 (Stand am 7. Mai 2002)
+vom 23. Juni 1999 (Stand am 30. August 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 16 Absatz 2 des Bundesgesetzes vom 19. März 19761 über die
@@ -40,8 +40,8 @@ seilgeführte Einrichtungen, einschliesslich Seilbahnen;
 
 b.
 
-Aufzüge, die speziell für militärische Zwecke oder zur Aufrechterhaltung der
-öffentlichen Ordnung konzipiert und gebaut sind;
+Aufzüge, die speziell für militärische Zwecke oder zur Aufrechterhaltung
+der öffentlichen Ordnung konzipiert und gebaut sind;
 
 c.
 
@@ -84,8 +84,8 @@ Unfallbekämpfung
 
 3 Für die Anforderungen an die elektrischen Installationen, deren Erstellung und
 
-Kontrolle gelten die Vorschriften der Niederspannungsinstallationsverordnung vom
-6. September 19894.
+Kontrolle gelten die Vorschriften der Niederspannungs-Installationsverordnung vom
+7. November 20014.5
 Art. 2
 
 Begriffe
@@ -97,7 +97,8 @@ a.
 Aufzug: ein Hebezeug, das zwischen festgelegten Ebenen mittels eines Fahrkorbs an starren Führungen entlang mit einer Neigung gegenüber der Horizontalen von mehr als 15° bewegt wird, zur Beförderung von:
 1. Personen,
 2. Personen und Gütern,
-3. Gütern, sofern der Aufzug auch vom Innern des Fahrkorbs aus von einer Person bedient werden kann;
+3. Gütern, sofern der Aufzug auch vom Innern des Fahrkorbs aus von
+einer Person bedient werden kann;
 
 b.
 
@@ -112,13 +113,10 @@ d.
 
 Hersteller der Sicherheitsbauteile: diejenige natürliche oder juristische Person, welche die Verantwortung für den Entwurf und die Fertigung der Sicherheitsbauteile trägt und die Konformitätserklärung ausstellt;
 
-e.
-
-Musteraufzug: ein repräsentativer Aufzug, dessen technische Unterlagen
-verdeutlichen, wie bei den vom — mit Hilfe objektiver Parameter definierten
-— Musteraufzug abgeleiteten Aufzügen, welche identische Sicherheitsbauteile verwenden, die grundlegenden Sicherheitsanforderungen eingehalten
-werden.
-
+e.6 Musteraufzug: ein mit Hilfe objektiver Parameter definierter repräsentativer
+Aufzug, dessen technische Unterlagen verdeutlichen, wie bei den Aufzügen,
+welche vom Musteraufzug abgeleitet sind und identische Sicherheitsbauteile
+verwenden, die grundlegenden Sicherheitsanforderungen eingehalten werden.
 2 Hebezeuge, die nicht an starren Führungen entlang, aber nach einem räumlich
 
 vollständig festgelegten Fahrverlauf fortbewegt werden, (z. B. mit Scherenhubwerk),
@@ -136,19 +134,35 @@ zur Verfügung stellt.
 
 cherheitsbauteilen zum gewerblichen Gebrauch im eigenen Betrieb, falls zuvor kein
 Inverkehrbringen nach Absatz 1 stattgefunden hat.
-3 Nicht als Inverkehrbringen gilt die Übertragung von Aufzügen und Sicherheits-
-
-bauteilen zu Testzwecken, zur Weiterbearbeitung oder zum Export.
 
 4
+5
+6
 
 2
 
 SR 734.27
+Fassung gemäss Ziff. I der V vom 17. Aug. 2005 (AS 2005 4265).
+Fassung gemäss Ziff. I der V vom 17. Aug. 2005 (AS 2005 4265).
 
 Aufzugsverordnung
 
 819.13
+
+3 Nicht als Inverkehrbringen gilt die Übertragung von Aufzügen und Sicherheits-
+
+bauteilen zu Testzwecken, zur Weiterbearbeitung oder zum Export.
+Art. 3a7
+
+Von einem Musteraufzug abgeleitete Aufzüge
+
+1 Die zulässigen Abweichungen zwischen dem Musteraufzug und den vom Muster-
+
+aufzug abgeleiteten Aufzügen müssen in den technischen Unterlagen mit Höchstund Mindestwerten eindeutig angegeben werden.
+2 Die Gleichwertigkeit der unterschiedlichen Ausführungen einer Baureihe hinsicht-
+
+lich der Einhaltung der grundlegenden Sicherheitsanforderungen kann rechnerisch
+oder mittels Konstruktionszeichnungen nachgewiesen werden.
 
 2. Abschnitt:
 Inverkehrbringen neuer Aufzüge und Sicherheitsbauteile
@@ -178,6 +192,8 @@ im Aufzugsschacht verlegt oder installiert sind.
 
 2 Sicherheitsbauteile dürfen nur in Verkehr gebracht werden, wenn:
 
+7
+
 a.
 
 sie den grundlegenden Sicherheits- und Gesundheitsanforderungen des Anhangs 1 entsprechen oder ermöglichen, dass die Aufzüge, in die sie eingebaut werden, diese grundlegenden Anforderungen erfüllen; und
@@ -188,11 +204,18 @@ die Aufzüge, in die sie eingebaut werden, bei sachgemässem Einbau, sachgemäss
 Gesundheit von Personen und gegebenenfalls die Sicherheit von Gütern
 nicht gefährden.
 
+Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4265).
+
+3
+
+819.13
 Art. 5
+
+Unfallbekämpfung
 
 Technische Normen
 
-1 Das Staatssekretariat für Wirtschaft (seco)5 bezeichnet die technischen Normen,
+1 Das Staatssekretariat für Wirtschaft (seco)8 bezeichnet die technischen Normen,
 
 welche geeignet sind, die grundlegenden Sicherheits- und Gesundheitsanforderungen zu konkretisieren.
 2 Soweit möglich bezeichnet es international harmonisierte Normen.
@@ -201,23 +224,8 @@ welche geeignet sind, die grundlegenden Sicherheits- und Gesundheitsanforderunge
 sche Normen zu schaffen.
 4 Die bezeichneten technischen Normen werden mit Titel sowie Fundstelle im Bun-
 
-desblatt veröffentlicht6.
-
-5
-6
-
-Ausdruck gemäss Art. 22 Abs. 1 Ziff. 6 der V vom 17. Nov. 1999, in Kraft seit 1. Juli
-1999 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Die Listen der Titel der bezeichneten Normen und deren Texte können beim Schweizerischen Informationszentrum für technische Regeln (switec), Mühlebachstrasse 54,
-8008 Zürich, bezogen werden.
-
-3
-
-819.13
-
+desblatt veröffentlicht9.
 Art. 6
-
-Unfallbekämpfung
 
 Konformitätserklärung
 
@@ -235,9 +243,12 @@ Konformitätserklärungen verlangen, können diese in einer einzigen Erklärung 
 
 nach Einstellung der Fertigung des Sicherheitsbauteils beziehungsweise nach Inverkehrbringen des Aufzuges vorgelegt werden können. Bei Serienanfertigungen beginnt die Frist mit der Herstellung des letzten Exemplars zu laufen.
 5 Die Konformitätserklärung muss in einer schweizerischen Amtssprache oder in
-Englisch abgefasst sein und folgende Angaben enthalten:
 
+Englisch abgefasst sein und folgende Angaben enthalten:
 a.
+
+8
+9
 
 4
 
@@ -246,29 +257,43 @@ für Aufzüge:
 2. Beschreibung des Aufzuges, Typen- oder Serienbezeichnung, Seriennummer und Einbauort des Aufzuges (Adresse),
 3. Jahr des Einbaus des Aufzuges,
 4. die angewandten technischen Vorschriften, Normen oder Spezifikationen,
-5. gegebenenfalls Name und Adresse der Prüf- oder Konformitätsbewertungsstelle nach Artikel 10, welche die Baumusterprüfung des Musteraufzugs gemäss Artikel 9 Absatz 1 Buchstaben a und b durchgeführt
-hat,
-6. gegebenenfalls Name und Adresse der Prüf- oder Konformitätsbewertungsstelle nach Artikel 10, welche die Prüfung des Aufzuges gemäss
-Artikel 9 Absatz 1 Buchstabe d durchgeführt hat,
-7. gegebenenfalls Name und Adresse der Prüf- oder Konformitätsbewertungsstelle nach Artikel 10, welche die Endabnahme des Aufzuges gemäss Artikel 9 Absatz 1 Ziffer 1 der Buchstaben a, b und c durchgeführt hat,
-8. gegebenenfalls Name und Adresse der Prüf- oder Konformitätsbewertungsstelle nach Artikel 10, die das vom Montagebetrieb angewandte
-Qualitätssicherungssystem gemäss Artikel 9 Absatz 1 Ziffern 2 und 3
-der Buchstaben a, b und c sowie Artikel 9 Absatz 1 Buchstabe e geprüft
-hat,
-9. Name und Adresse der Person, welche die Konformitätserklärung für
-den Montagebetrieb unterzeichnet hat;
+5. gegebenenfalls Name und Adresse der Prüf- oder Konformitätsbewertungsstelle nach Artikel 10, welche die Baumusterprüfung des Muster-
+
+Ausdruck gemäss Art. 22 Abs. 1 Ziff. 6 der V vom 17. Nov. 1999, in Kraft seit 1. Juli
+1999 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Die Listen der Titel der bezeichneten Normen und deren Texte können bezogen werden
+bei: Schweizerische Normen-Vereinigung (SNV), Bürglistrasse 29, CH-8400 Winterthur;
+www.snv.ch (AS 2005 4265).
 
 Aufzugsverordnung
 
+6.
+7.
+
+8.
+
+9.
 b.
 
 Art. 7
 
 819.13
 
+aufzugs gemäss Artikel 9 Absatz 1 Buchstaben a und b durchgeführt
+hat,
+gegebenenfalls Name und Adresse der Prüf- oder Konformitätsbewertungsstelle nach Artikel 10, welche die Prüfung des Aufzuges gemäss
+Artikel 9 Absatz 1 Buchstabe d durchgeführt hat,
+gegebenenfalls Name und Adresse der Prüf- oder Konformitätsbewertungsstelle nach Artikel 10, welche die Endabnahme des Aufzuges gemäss Artikel 9 Absatz 1 Ziffer 1 der Buchstaben a, b und c durchgeführt hat,
+gegebenenfalls Name und Adresse der Prüf- oder Konformitätsbewertungsstelle nach Artikel 10, die das vom Montagebetrieb angewandte
+Qualitätssicherungssystem gemäss Artikel 9 Absatz 1 Ziffern 2 und 3
+der Buchstaben a, b und c sowie Artikel 9 Absatz 1 Buchstabe e geprüft
+hat,
+Name und Adresse der Person, welche die Konformitätserklärung für
+den Montagebetrieb unterzeichnet hat;
+
 für Sicherheitsbauteile:
-1. Name und Adresse des Herstellers der Sicherheitsbauteile oder seines
-in der Schweiz niedergelassenen Vertreters,
+1. Name und Adresse des Herstellers der Sicherheitsbauteile oder seines in
+der Schweiz niedergelassenen Vertreters,
 2. Beschreibung des Sicherheitsbauteils, Typen- oder Serienbezeichnung,
 gegebenenfalls Seriennummer,
 3. Sicherheitsfunktion des Sicherheitsbauteils, sofern sie nicht eindeutig
@@ -285,6 +310,12 @@ Erfüllung der Anforderungen
 1 Werden Aufzüge oder Sicherheitsbauteile nach den technischen Normen nach Ar-
 
 tikel 5 hergestellt, so wird vermutet, dass die grundlegenden Sicherheits- und Gesundheitsanforderungen erfüllt sind.
+5
+
+819.13
+
+Unfallbekämpfung
+
 2 Werden diese Normen nicht oder nur teilweise angewendet, so muss der Inver-
 
 kehrbringer nachweisen können, dass die grundlegenden Sicherheits- und Gesundheitsanforderungen auf andere Weise eingehalten werden.
@@ -301,55 +332,63 @@ Herstellung innert angemessener Frist hinreichende technische Unterlagen beibrin
 ten speziellen Anforderungen an die Bereitstellung der technischen Unterlagen.
 3 Die Unterlagen oder die zu deren Beurteilung erforderlichen Auskünfte sind den
 
-Vollzugsorganen in einer schweizerischen Amtssprache oder in Englisch vorzulegen
-beziehungsweise zu erteilen.
-5
-
-819.13
-
+Kontrollorganen10 in einer schweizerischen Amtssprache oder in Englisch vorzulegen beziehungsweise zu erteilen.
 Art. 9
-
-Unfallbekämpfung
 
 Konformitätsbewertungsverfahren
 
 1 Vor dem Inverkehrbringen eines Aufzuges muss dieser einem der folgenden Ver-
 
 fahren unterzogen werden:
+
+10
+
+6
+
 a.
 
-Wurde er nach einem Aufzug entworfen, der einer Baumusterprüfung nach
-Anhang 2 Buchstabe B unterzogen wurde, so finden bei Bau, Einbau und
-Prüfung folgende Verfahren Anwendung, wobei die Verfahren, die den Phasen des Entwurfs und des Baus einerseits sowie des Einbaus und der Prüfung andererseits entsprechen, denselben Aufzug zum Gegenstand haben
-können:
+Wurde er nach einem Aufzug entworfen, der einer Baumusterprüfung
+(Modul B) nach Anhang 2 Buchstabe B unterzogen wurde, so findet bei Bau,
+Einbau und Prüfung eines der folgenden Verfahren Anwendung, wobei die
+Verfahren, die den Phasen des Entwurfs und des Baus einerseits sowie des
+Einbaus und der Prüfung andererseits entsprechen, denselben Aufzug zum
+Gegenstand haben können:
 1. die Endabnahme nach Anhang 3,
-2. das Qualitätssicherungssystem nach Anhang 8, oder
-3. das Qualitätssicherungssystem nach Anhang 10.
+2. das Qualitätssicherungssystem nach Anhang 8 (Modul E), oder
+3. das Qualitätssicherungssystem nach Anhang 10 (Modul D).
 
 b.
 
 Wurde er nach einem Musteraufzug entworfen, der einer Baumusterpüfung
-nach Anhang 2 Buchstabe B unterzogen wurde, so finden bei Bau, Einbau
-und Prüfung folgende Verfahren Anwendung:
+(Modul B) nach Anhang 2 Buchstabe B unterzogen wurde, so findet bei Bau,
+Einbau und Prüfung eines der folgenden Verfahren Anwendung:
 1. die Endabnahme nach Anhang 3,
-2. das Qualitätssicherungssystem nach Anhang 8, oder
-3. das Qualitätssicherungssystem nach Anhang 10.
+2. das Qualitätssicherungssystem nach Anhang 8 (Modul E), oder
+3. das Qualitätssicherungssystem nach Anhang 10 (Modul D).
 
 c.
 
-Wurde er nach einem Aufzug entworfen, für den ein Qualitätssicherungssystem nach Anhang 9 eingeführt worden ist — ergänzt durch eine Entwurfsprüfung, sofern dieser Entwurf den harmonisierten Normen nicht vollständig entspricht — so finden bei Bau, Einbau und Prüfung folgende Verfahren
-Anwendung:
+Wurde er nach einem Aufzug entworfen, für den ein Qualitätssicherungssystem nach Anhang 9 (Modul H) eingeführt worden ist – ergänzt durch eine
+Entwurfsprüfung, sofern der Entwurf den harmonisierten Normen nicht vollständig entspricht – so findet bei Bau, Einbau und Prüfung eines der folgenden Verfahren Anwendung:
 1. die Endabnahme nach Anhang 3,
-2. das Qualitätssicherungssystem nach Anhang 8, oder
-3. das Qualitätssicherungssystem nach Anhang 10.
+Ausdruck gemäss Ziff. I der V vom 17. Aug. 2005 (AS 2005 4265). Diese Änd. ist im
+ganzen Erlass berücksichtigt.
 
+Aufzugsverordnung
+
+2.
+3.
 d.
 
-In den übrigen Fällen finden folgende Verfahren Anwendung:
-1. die Einzelprüfung nach Anhang 6 durch eine Konformitätsbewertungsstelle nach Artikel 10, oder
-2. das durch eine Entwurfsprüfung ergänzten Qualitätssicherungssystem
-nach Anhang 9, sofern dieser Entwurf den harmonisierten Normen
-nicht vollständig entspricht.
+819.13
+
+das Qualitätssicherungssystem nach Anhang 8 (Modul E), oder
+das Qualitätssicherungssystem nach Anhang 10 (Modul D).
+
+In den übrigen Fällen findet Anwendung:
+1. die Einzelprüfung nach Anhang 6 (Modul G) durch eine Konformitätsbewertungsstelle nach Artikel 10, oder
+2. das Qualitätssicherungssystem nach Anhang 9 (Modul H), das durch
+eine Prüfung des Entwurfs ergänzt wird, sofern der Entwurf den harmonisierten Normen nicht vollständig entspricht.11
 
 2 In den in Absatz 1 Buchstaben a, b und c genannten Fällen muss die für den Ent-
 
@@ -360,16 +399,10 @@ werden können.
 
 a.
 
-6
-
 entweder ein Muster des Sicherheitsbauteils einer Baumusterprüfung nach
 Anhang 2 Buchstabe A unterziehen lassen und die Produktion durch eine
 Konformitätsbewertungsstelle nach Artikel 10 nach Anhang 7 überwachen
 lassen; oder
-
-Aufzugsverordnung
-
-819.13
 
 b.
 
@@ -390,8 +423,8 @@ Prüf- und Konformitätsbewertungsstellen
 müssen für den betreffenden Fachbereich:
 a.
 
-nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19967
-akkreditiert sein;
+nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
+199612 akkreditiert sein;
 
 b.
 
@@ -406,18 +439,32 @@ durch das Bundesrecht anderweitig ermächtigt sein.
 
 beruft, muss glaubhaft darlegen, dass die angewandten Verfahren und die Qualifikation dieser Stelle den schweizerischen Anforderungen genügen (Art. 18 Abs. 2
 THG).
+
+11
+12
+
+Fassung gemäss Ziff. I der V vom 17. Aug. 2005 (AS 2005 4265).
+SR 946.512
+
+7
+
+819.13
 Art. 11
+
+Unfallbekämpfung
 
 Anleitungen
 
-1 Die in den grundlegenden Sicherheits- und Gesundheitsanforderungen nach Arti-
+1 Die
 
-kel 4 vorgeschriebenen Betriebs-, Bedienungs- und Wartungsanleitungen oder Informationsbroschüren müssen in den schweizerischen Amtssprachen der Landesteile
-abgefasst sein, in denen der Aufzug oder das Sicherheitsbauteil voraussichtlich verwendet wird.
+in den grundlegenden Sicherheits- und Gesundheitsanforderungen nach
+Anhang 1 vorgeschriebenen Betriebs-, Bedienungs- und Wartungsanleitungen müssen in den schweizerischen Amtssprachen der Landesteile abgefasst sein, in denen
+der Aufzug oder das Sicherheitsbauteil voraussichtlich verwendet wird.13
+
 2 Soweit die Montage und die Instandhaltung eines Aufzuges oder eines Sicher-
 
 heitsbauteils ausschliesslich von Fachpersonal des Herstellers oder seines in der
-Schweiz niedergelassenen Vertreters ausgeführt werden, kann die Anleitung zu diesen Arbeiten in der Sprache abgefasst sein, die das betreffende Fachpersonal versteht. Die erforderlichen Auskünfte sind den Vollzugsorganen in einer Amtssprache
+Schweiz niedergelassenen Vertreters ausgeführt werden, kann die Anleitung zu diesen Arbeiten in der Sprache abgefasst sein, die das betreffende Fachpersonal versteht. Die erforderlichen Auskünfte sind den Kontrollorganen in einer Amtssprache
 der Schweiz oder in Englisch zu erteilen.
 
 3. Abschnitt:
@@ -428,16 +475,6 @@ Art. 12
 cherheitsbauteils wesentlich betreffen, unterliegen als solche den sicherheitstechnischen, jedoch nicht den formellen Anforderungen an das Inverkehrbringen neuer
 Aufzüge und Sicherheitsbauteile. Nicht als Erneuerung gilt insbesondere der Ersatz
 von Bauteilen im Rahmen von Unterhaltsarbeiten.
-7
-
-SR 946.512
-
-7
-
-819.13
-
-Unfallbekämpfung
-
 2 Bei Aufzügen, denen aus denkmalpflegerischer Sicht historische Bedeutung zu-
 
 kommt, sind die technischen und gestalterischen Merkmale zu wahren. Verbleiben
@@ -447,6 +484,11 @@ nach dem Umbau oder der Erneuerungen besondere Risiken, so sind für die Benütz
 Art. 13
 Aufzüge und Sicherheitsbauteile, die den Voraussetzungen für das Inverkehrbringen
 nicht entsprechen, dürfen ausgestellt oder vorgeführt werden, wenn:
+
+13
+
+8
+
 a.
 
 ein Schild deutlich darauf hinweist, dass die Erfüllung der gesetzlichen Anforderungen nicht nachgewiesen ist und deshalb die Aufzüge und Sicherheitsbauteile noch nicht in Verkehr gebracht werden dürfen; und
@@ -457,46 +499,106 @@ die erforderlichen Massnahmen getroffen sind, um die Sicherheit und die
 Gesundheit von Personen und gegebenenfalls die Sicherheit von Gütern zu
 gewährleisten.
 
-5. Abschnitt: Nachträgliche Kontrolle
-Art. 14
-
-Grundsatz
-
-1 Die Vollzugsorgane führen stichprobenweise Kontrollen über die Einhaltung der
-
-Sicherheitsvorschriften für Aufzüge und Sicherheitsbauteile durch. Sie verfolgen
-begründete Hinweise, wonach ein Aufzug oder ein Sicherheitsbauteil den Vorschriften nicht entspricht.
-2 Die Zuständigkeiten richten sich nach Artikel 11 der Verordnung vom 12. Juni
-
-19958 über die Sicherheit von technischen Einrichtungen und Geräten (STEV).
-Soweit elektrische Bestandteile oder Installationen betroffen sind, richtet sich die
-Zuständigkeit nach der Elektrizitätsgesetzgebung.
-3 Die Vollzugsorgane können von der Zollverwaltung für eine festgesetzte Dauer
-
-Meldungen über die Einfuhr genau bezeichneter Aufzüge und Sicherheitsbauteile
-verlangen.
-Art. 15
-
-Befugnisse der Vollzugsorgane
-
-l Im Rahmen der nachträglichen Kontrolle sind die Vollzugsorgane befugt, die für
-
-den Nachweis der Konformität von Aufzügen und Sicherheitsbauteilen erforderlichen Unterlagen und Informationen zu verlangen, Muster zu erheben und Prüfungen
-zu veranlassen sowie während der üblichen Arbeitszeit die Geschäftsräume zu betreten.
-8
-
-8
-
-SR 819.11
+Fassung gemäss Ziff. I der V vom 17. Aug. 2005 (AS 2005 4265).
 
 Aufzugsverordnung
 
 819.13
 
-2 Bringt der Inverkehrbringer die verlangten Unterlagen innerhalb der von den Voll-
+4a. Abschnitt:14 Meldepflicht
+Art. 13a
 
-zugsorganen festgesetzten Frist nicht oder nicht vollständig bei, so können diese eine Überprüfung anordnen. Der Inverkehrbringer trägt die Kosten.
-3 Die Vollzugsorgane können eine Überprüfung auch anordnen, wenn:
+Meldung neu in Verkehr gebrachter Aufzüge
+
+1 Der Montagebetrieb meldet Aufzüge, die er neu in Verkehr bringt, innerhalb von
+
+30 Tagen ab Inverkehrbringen den vom Eidgenössischen Volkswirtschaftsdepartement (EVD) bezeichneten Kontrollorganen.
+2 Die Meldungen müssen mindestens folgende Angaben enthalten:
+
+a.
+
+Inverkehrbringer;
+
+b.
+
+Adresse des Aufstellungsortes;
+
+c.
+
+Datum des Inverkehrbringens;
+
+d.
+
+Typ des Aufzuges entsprechend:
+1. dem Einsatzbereich (betrieblich/ausserbetrieblich),
+2. der Antriebsart (elektrisch/hydraulisch; mit/ohne Maschinenraum),
+3. der Förderhöhe, der Anzahl Haltestellen und der Nennlast.
+
+Art. 13b
+
+Aufzugsregister
+
+1 Das
+
+EVD bezeichnet unter den für Aufzüge zuständigen Kontrollorganen ein
+Organ, das zum Zweck der nachträglichen Kontrolle ein Register der Aufzüge führt
+(Registrierungsstelle).
+
+2 Das Aufzugsregister enthält die Angaben, die zur Erfüllung der Aufgaben der
+
+nachträglichen Kontrolle erforderlich sind, mindestens die Angaben nach Artikel 13a Absatz 2.
+3 Die Registrierungsstelle stellt den anderen für Aufzüge zuständigen Kontrollorga-
+
+nen für die in ihren Zuständigkeitsbereich fallenden Aufzüge die Angaben zur
+Verfügung, die sie zur Erfüllung ihrer Aufgaben benötigen, mindestens die Angaben
+nach Artikel 13a Absatz 2.
+
+5. Abschnitt: Nachträgliche Kontrolle
+Art. 14
+
+Grundsatz
+
+1 Die Kontrollorgane führen stichprobenweise Kontrollen über die Einhaltung der
+
+Sicherheitsvorschriften für Aufzüge und Sicherheitsbauteile durch. Sie verfolgen
+begründete Hinweise, wonach ein Aufzug oder ein Sicherheitsbauteil den Vorschriften nicht entspricht.
+2 Die Zuständigkeiten richten sich nach Artikel 11 der Verordnung vom 12. Juni
+
+199515 über die Sicherheit von technischen Einrichtungen und Geräten (STEV).
+
+14
+15
+
+Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4265).
+SR 819.11
+
+9
+
+819.13
+
+Unfallbekämpfung
+
+Soweit elektrische Bestandteile oder Installationen betroffen sind, richtet sich die
+Zuständigkeit nach der Elektrizitätsgesetzgebung.
+3 Die Kontrollorgane können von der Zollverwaltung für eine festgesetzte Dauer
+
+Meldungen über die Einfuhr genau bezeichneter Aufzüge und Sicherheitsbauteile
+verlangen.
+Art. 15
+
+Befugnisse der Kontrollorgane
+
+l Im Rahmen der nachträglichen Kontrolle sind die Kontrollorgane befugt, die für
+
+den Nachweis der Konformität von Aufzügen und Sicherheitsbauteilen erforderlichen Unterlagen und Informationen zu verlangen, Muster zu erheben und Prüfungen
+zu veranlassen sowie während der üblichen Arbeitszeit die Geschäftsräume zu betreten.
+Bringt der Inverkehrbringer die verlangten Unterlagen innerhalb der von den
+Kontrollorganen festgesetzten Frist nicht oder nicht vollständig bei, so können diese
+eine Überprüfung anordnen. Der Inverkehrbringer trägt die Kosten.
+
+2
+
+3 Die Kontrollorgane können eine Überprüfung auch anordnen, wenn:
 
 a.
 
@@ -511,7 +613,7 @@ Zweifel bestehen, ob ein Aufzug oder ein Sicherheitsbauteil mit den eingereichte
 
 den Anforderungen nicht entspricht, so trägt der Inverkehrbringer die Kosten der
 Überprüfung.
-5 Vor der Anordnung einer Überprüfung geben die Vollzugsorgane dem Inverkehr-
+5 Vor der Anordnung einer Überprüfung geben die Kontrollorgane dem Inverkehr-
 
 bringer Gelegenheit zur Stellungnahme.
 Art. 16
@@ -520,46 +622,43 @@ Massnahmen
 
 1 Ergibt die Kontrolle oder die Überprüfung, dass Vorschriften dieser Verordnung
 
-verletzt sind, so verfügen die Vollzugsorgane die geeigneten Massnahmen.
+verletzt sind, so verfügen die Kontrollorgane die geeigneten Massnahmen.
 2 Entspricht ein Aufzug oder ein Sicherheitsbauteil den Vorschriften nicht, bringt
 
-das Vollzugsorgan dem Inverkehrbringer das Ergebnis des Kontrollverfahrens zur
+das Kontrollorgan dem Inverkehrbringer das Ergebnis des Kontrollverfahrens zur
 Kenntnis und gibt ihm Gelegenheit zur Stellungnahme. Hierauf ordnet es gegebenenfalls die nötigen Sicherheitsmassnahmen mit einer Verfügung an und räumt für
 deren Befolgung eine angemessene Frist ein. In Fällen schwerwiegender Gefährdung
 können sie deren Stillsetzung verfügen, die Weiterführung des Betriebes untersagen
 oder einschränken, sowie die getroffenen Massnahmen veröffentlichen.
-3 Für solche Verfügungen erheben die Vollzugsorgane eine Gebühr nach der Ver-
+3 Für solche Verfügungen erheben die Kontrollorgane eine Gebühr nach der Ver-
 
-ordnung vom 30. April 19999 über die Gebühren für technische Einrichtungen und
+ordnung vom 30. April 199916 über die Gebühren für technische Einrichtungen und
 Geräte und auferlegen den Betroffenen die erwachsenen Kosten.
-4 Die Vollzugsorgane informieren sich gegenseitig sowie das seco und melden dem
 
-seco jene Aufzüge und Sicherheitsbauteile, die den Sicherheitsvorschriften nicht genügen. Wird eine Verfügung nach Absatz 2 erlassen, so stellen sie ein Doppel dem
-seco zu.10
-5 Das Verwaltungsverfahrensgesetz11 ist auch für Vollzugsorgane wie Fachorganisa-
+16
 
-tionen oder Institutionen, die nicht dem öffentlichen Recht unterstehen, anwendbar.
-
-9
 10
-11
 
 SR 172.048.191
-Fassung des zweiten Satzes gemäss Ziff. II 2 der V vom 27. März 2002, in Kraft seit
-1. Mai 2002 (AS 2002 853).
-SR 172.021
 
-9
+Aufzugsverordnung
 
 819.13
 
-Unfallbekämpfung
+4 Die Kontrollorgane informieren sich gegenseitig sowie das seco und melden dem
+
+seco jene Aufzüge und Sicherheitsbauteile, die den Sicherheitsvorschriften nicht genügen. Wird eine Verfügung nach Absatz 2 erlassen, so stellen sie ein Doppel dem
+seco zu.17
+5 Das Bundesgesetz vom 20. Dezember 196818 über das Verwaltungsverfahren ist
+auch für Kontrollorgane wie Fachorganisationen oder Institutionen, die nicht dem
+öffentlichen Recht unterstehen, anwendbar.
 
 6. Abschnitt: Aufsicht und Koordination
 Art. 17
 1 Die Aufsicht über den Vollzug des Gesetzes obliegt dem seco.
 2 Das seco sorgt im Einvernehmen mit der Kommission für die Koordination der
-Tätigkeit der Vollzugsorgane und entscheidet über Zuständigkeitsfragen.
+
+Tätigkeit der Kontrollorgane und entscheidet über Zuständigkeitsfragen.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 18
@@ -572,31 +671,46 @@ den Vorschriften des bisherigen Rechts in Verkehr gebracht werden.
 2 Aufzüge, für die vor dem 31. Juli 2000 eine rechtsgültige, definitive Baubewilli-
 
 gung vorliegt, dürfen nach den Vorschriften des bisherigen Rechts im Rahmen dieser Baubewilligung bis zum 31. Juli 2002 in Verkehr gebracht werden.
+Art. 18a19
+
+Übergangsbestimmung zur Änderung vom 17. August 2005
+
+Die Montagebetriebe melden bis zum 1. September 2006 (12 Monate nach Inkrafttreten der Änderung vom 17. August 2005 dieser Verordnung) der vom Departement bezeichneten Registrierungsstelle Aufzüge, die sie seit dem 1. August 2001
+neu in Verkehr gebracht haben.
 Art. 19
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 1999 in Kraft.
 
-10
+17
+18
+19
 
-Aufzugsverordnung
+Fassung des zweiten Satzes gemäss Ziff. II 2 der V vom 27. März 2002, in Kraft seit
+1. Mai 2002 (AS 2002 853).
+SR 172.021
+Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4265).
+
+11
 
 819.13
 
-Anhang 1
-(Art. 4 Abs. 1 Bst. a, Abs. 2 Bst. a)
-(Anhang 3 Ziff. 4–6, Anhang 6 Abs. 1 Bst. a, Abs. 2 Bst. a, Anhang 11 Ziff. 2)
+Unfallbekämpfung
+
+Anhang 120
+(Art. 4 Abs. 1 Bst. a und Abs. 2 Bst. a)
+(Anhang 3 Ziff. 4–6, Anhang 6 Abs.1 Bst. a, Anhang 11 Ziff. 2)
 
 Grundlegende Sicherheits- und Gesundheitsanforderungen
-für den Entwurf und den Bau von Aufzügen
-und Sicherheitsbauteilen
+für den Entwurf und den Bau von Aufzügen und
+Sicherheitsbauteilen
 Vorbemerkungen
 1.
 
-Die Verpflichtungen auf Grund der grundlegenden Sicherheits- und Gesundheitsanforderungen finden nur Anwendung, wenn von dem betreffenden Aufzug oder Sicherheitsbauteil bei Verwendung unter den vom
-Montagebetrieb oder vom Hersteller der Sicherheitsbauteile vorgesehenen
-Bedingungen die entsprechende Gefahr ausgeht.
+Die Verpflichtungen auf Grund der grundlegenden Sicherheits- und Gesundheitsanforderungen finden nur Anwendung, wenn von dem betreffenden
+Aufzug oder Sicherheitsbauteil bei Verwendung unter den vom Montagebetrieb oder vom Hersteller der Sicherheitsbauteile vorgesehenen Bedingungen
+die entsprechende Gefahr ausgeht.
 
 2.
 
@@ -618,28 +732,28 @@ Allgemeines
 
 Anwendung der grundlegenden Sicherheits- und Gesundheitsanforderungen für Maschinen im Sinne von Artikel 2 Absatz 1 STEV
 In den Fällen, in denen ein entsprechendes Gefährdungsmerkmal vorliegt,
-das nicht in diesem Anhang erfasst ist, gelten die grundlegenden Gesundheits- und Sicherheitsanforderungen des Artikels 3 STEV12, der auf Anhang
-I der Richtlinie 89/392/EWG13 verweist. Die grundlegende Anforderung
-gemäss Anhang I Ziffer 1.1.2 der Richtlinie 89/392/EWG gilt auf jeden
-Fall.
+das nicht in diesem Anhang erfasst ist, gelten die grundlegenden Gesundheits- und Sicherheitsanforderungen des Artikels 3 STEV21, der auf Anhang
+I der Richtlinie 98/37/EG des Europäischen Parlaments und des Rates vom
+22. Juni 199822 zur Angleichung der Rechts- und Verwaltungsvorschriften
+der Mitgliedstaaten für Maschinen (Richtlinie 98/37/EG) verweist. Die
+grundlegende Anforderung gemäss Anhang I Ziffer 1.1.2 der Richtlinie
+98/37/EG gilt auf jeden Fall.
+
+20
+21
+22
 
 12
-13
 
+Bereinigt gemäss Ziff. II der V vom 17. Aug. 2005 (AS 2005 4265).
 SR 819.11
-ABl. Nr. L 183/9 vom 29. 6. 1989, geändert durch die Richtlinien Nr. 91/368 vom
-20. 6. 1991 (ABl. Nr. L 198/16 vom 22. 7. 1991), Nr. 93/44 vom 14. 6. 1993 (ABl.
-Nr. L 175/12 vom 19. 7. 1993) und Nr. 93/68 vom 22. 7. 1993 (ABl. Nr. L 220/1 vom
-30. 8. 1993). Der Text der Richtlinie kann beim Schweizerischen Informationszentrum
-für technische Regeln (switec), Mühlebachstrasse 54, 8008 Zürich, bezogen werden.
+Abl. L 207 vom 23.7. 1998, S.1; Abl. L 331 vom 7.12. 1998, S.1
 
-11
-
-819.13
+Aufzugsverordnung
 
 1.2
 
-Unfallbekämpfung
+819.13
 
 Fahrkorb
 Der Fahrkorb ist so auszulegen und zu bauen, dass er die erforderliche Nutzfläche und die erforderliche Festigkeit für die vom Montagebetrieb festgelegte höchstzulässige Personenzahl und Traglast des Aufzugs aufweist.
@@ -691,11 +805,11 @@ Triebwerk
 Jeder Personenaufzug muss über ein eigenes Triebwerk verfügen. Diese
 Anforderung gilt nicht für Aufzüge, bei denen die Gegengewichte durch einen zweiten Fahrkorb ersetzt werden.
 
-12
-
-Aufzugsverordnung
+13
 
 819.13
+
+Unfallbekämpfung
 
 1.5.2
 
@@ -743,21 +857,24 @@ Die Aufzüge sind so auszulegen und zu bauen, dass Quetschgefahren in den
 Endstellungen des Fahrkorbs ausgeschaltet werden.
 Dieses Ziel ist erreicht, wenn sich jenseits der Endstellungen ein Freiraum
 oder eine Schutznische befindet.
-Wenn diese Lösung in Ausnahmefällen, insbesondere in bestehenden Gebäuden, nicht verwirklicht werden kann, können andere geeignete Mittel zur
-Vermeidung dieser Gefahr vorgesehen werden.
+Kann diese Lösung in Ausnahmefällen, insbesondere in bestehenden Gebäuden, nicht verwirklicht werden, so können andere geeignete Mittel zur
+Vermeidung dieser Gefahr vorgesehen werden, wobei dem Staatssektetariat
+für Wirtschaft die Möglichkeit einer vorherigen Zustimmung eingeräumt
+wird.
 
 2.3
 
+14
+
 Die Ein- und Ausstiegsstellen sind mit Fahrschachttüren auszurüsten, die
 entsprechend den vorgesehenen Betriebsbedingungen eine ausreichende mechanische Festigkeit aufweisen.
-Eine Verriegelungsvorrichtung muss bei normalem Betrieb verhindern,
-– dass sich der Fahrkorb durch Stellteile gesteuert oder selbsttätig in Bewegung setzt, wenn nicht alle Fahrschachttüren geschlossen und verriegelt sind,
-13
+
+Aufzugsverordnung
 
 819.13
 
-Unfallbekämpfung
-
+Eine Verriegelungsvorrichtung muss bei normalem Betrieb verhindern,
+– dass sich der Fahrkorb durch Stellteile gesteuert oder selbsttätig in Bewegung setzt, wenn nicht alle Fahrschachttüren geschlossen und verriegelt sind,
 –
 
 dass eine Fahrschachttür geöffnet werden kann, wenn sich der Fahrkorb
@@ -799,17 +916,16 @@ In diesem Fall ist der in Ziffer 2.2 genannte Freiraum bei vollständig zusammen
 Diese Anforderung gilt nicht für Aufzüge, deren Fahrkorb auf Grund der
 Auslegung des Antriebssystems nicht in den Freiraum gemäss Ziffer 2.2
 einfahren kann.
+15
+
+819.13
+
+Unfallbekämpfung
 
 3.4
 
-14
-
 Die Aufzüge müssen so ausgelegt und gebaut sein, dass sie nicht in Bewegung gesetzt werden können, wenn die in Ziffer 3.2 genannte Vorrichtung
 sich nicht in Betriebsstellung befindet.
-
-Aufzugsverordnung
-
-819.13
 
 4
 
@@ -838,9 +954,8 @@ Die Aufzüge müssen über Vorrichtungen verfügen, mit deren Hilfe im Fahrkorb 
 
 4.5
 
-Die Fahrkörbe müssen über ein in beide Richtungen funktionierendes
-Kommunikationssystem verfügen, das eine ständige Verbindung mit einem
-rasch einsatzbereiten Notdienst ermöglicht.
+Die Fahrkörbe müssen über ein in beide Richtungen funktionierendes Kommunikationssystem verfügen, das eine ständige Verbindung mit einem rasch
+einsatzbereiten Notdienst ermöglicht.
 
 4.6
 
@@ -868,11 +983,11 @@ auch beim Ausfall der normalen Energieversorgung funktionieren. Sie müssen ausr
 Der Steuerkreis von Aufzügen, die im Brandfall benutzt werden können,
 muss so ausgelegt und ausgeführt sein, dass die Bedienung bestimmter Ebenen ausgeschlossen werden kann und eine vorrangige Bedienung des Aufzugs durch die Rettungsdienste möglich ist.
 
-15
+16
+
+Aufzugsverordnung
 
 819.13
-
-Unfallbekämpfung
 
 5
 
@@ -880,13 +995,14 @@ Kennzeichnung
 
 5.1
 
-Ausser den für jede Maschine erforderlichen Mindestangaben gemäss Anhang I Ziffer 1.7.3 der Richtlinie 89/392/EWG, auf welche Artikel 3 Absatz 1 STEV14 verweist, muss jeder Fahrkorb ein deutlich sichtbares Schild
-aufweisen, auf dem die Nennlast in Kilogramm und die höchstzulässige Anzahl der beförderten Personen angegeben sind.
+Ausser den für jede Maschine erforderlichen Mindestangaben gemäss Anhang 1 Ziffer 1.7.3 der Richtlinie 98/37/EG, auf welche Artikel 3 Absatz 1
+STEV verweist, muss jeder Fahrkorb ein deutlich sichtbares Schild aufweisen, auf dem die Nennlast in Kilogramm und die höchstzulässige Anzahl der
+beförderten Personen angegeben sind.
 
 5.2
 
-Ist der Aufzug so ausgelegt, dass sich die im Fahrkorb eingeschlossenen
-Personen ohne Hilfe von aussen befreien können, so müssen die entsprechenden Anleitungen deutlich sichtbar im Fahrkorb angebracht sein.
+Ist der Aufzug so ausgelegt, dass sich die im Fahrkorb eingeschlossenen Personen ohne Hilfe von aussen befreien können, so müssen die entsprechenden
+Anleitungen deutlich sichtbar im Fahrkorb angebracht sein.
 
 6
 
@@ -908,28 +1024,26 @@ Jedem Aufzug ist eine Dokumentation beizugeben, die in der am Ort des
 Einbaus des Aufzuges geltenden schweizerischen Amtssprachen abgefasst
 sein muss. Diese Dokumentation muss zumindest folgende Unterlagen enthalten:
 – eine Betriebsanleitung mit den Plänen und Diagrammen, die für den
-laufenden Betrieb sowie für Wartung, Inspektion, Reparatur, regelmässige Überprüfung und Eingriffe im Notfall gemäss Ziffer 4.4 erforderlich sind;
+laufenden Betrieb sowie für Wartung, Inspektion, Reparatur, regelmässige Überprüfung und Eingriffe im Notfall gemäss Ziffer 4.4 erforderlich
+sind;
 – ein Wartungsheft, in das die Reparaturen und gegebenenfalls die regelmässigen Überprüfungen eingetragen werden können.
 
-14
-
-16
-
-SR 819.11
+17
 
 819.13
 
-Aufzugsverordnung
+Unfallbekämpfung
 
-Anhang 2
-(Art. 8 Abs. 2, 9 Abs. 1 Bst. a und b Abs. 2 Bst. a und b)
+Anhang 223
+(Art. 8 Abs. 2, Art. 9 Abs.1 Bst. a und b sowie Abs. 3 Bst. a und b)
 (Anhang 3 Ziff. 4 Bst. a)
 
-Baumusterprüfung
+Baumusterprüfung (Modul B)
 A. Baumusterprüfung für Sicherheitsbauteile
 1
 
-Die Baumusterprüfung ist das Verfahren, bei dem eine Konformitätsbewertungsstelle nach Artikel 10 feststellt und bescheinigt, dass ein für ein Sicherheitsbauteil repräsentatives Muster einem Aufzug, in den es sachgemäss eingebaut ist, gestattet, die einschlägigen Bestimmungen der Aufzugsverordnung zu erfüllen.
+Die Baumusterprüfung ist das Verfahren, bei dem eine Konformitätsbewertungsstelle nach Artikel 10 feststellt und bescheinigt, dass ein für ein Sicherheitsbauteil repräsentatives Muster einem Aufzug, in den es sachgemäss
+eingebaut ist, gestattet, die einschlägigen Bestimmungen der Aufzugsverordnung zu erfüllen.
 
 2
 
@@ -940,33 +1054,37 @@ Der Antrag muss Folgendes enthalten:
 und Adresse seines Vertreters, falls dieser den Antrag stellt, sowie Herstellungsort der Sicherheitsbauteile,
 – die schriftliche Erklärung, dass derselbe Antrag nicht auch bei einer anderen Konformitätsbewertungsstelle nach Artikel 10 eingereicht worden ist,
 – technische Unterlagen,
-– ein repräsentatives Muster des Sicherheitsbauteils oder Angabe des
-Ortes, wo ein solches geprüft werden kann. Die Konformitätsbewertungsstelle nach Artikel 10 darf in begründeten Fällen weitere Muster
+– ein repräsentatives Muster des Sicherheitsbauteils oder Angabe des Ortes, wo ein solches geprüft werden kann. Die Konformitätsbewertungsstelle nach Artikel 10 darf in begründeten Fällen weitere Muster
 anfordern.
 
 3
 
+23
+
+18
+
 Anhand der technischen Unterlagen muss sich beurteilen lassen, ob das Sicherheitsbauteil mit den Bestimmungen der Verordnung übereinstimmt und
-ob der Aufzug nach dem sachgemässen Einbau des Sicherheitsbauteils
-ebenfalls den Bestimmungen der Verordnung genügt. Soweit dies für die
-Beurteilung der Konformität erforderlich ist, müssen die technischen Unterlagen Folgendes enthalten:
+ob der Aufzug nach dem sachgemässen Einbau des Sicherheitsbauteils ebenfalls den Bestimmungen der Verordnung genügt. Soweit dies für die Beurteilung der Konformität erforderlich ist, müssen die technischen Unterlagen
+Folgendes enthalten:
 – eine allgemeine Beschreibung des Sicherheitsbauteils, einschliesslich
 des Einsatzbereichs (insbesondere etwaige Geschwindigkeitsgrenzen,
 Belastung, Energie) und der Einsatzbedingungen (insbesondere explosionsgefährdete Bereiche, Witterungseinflüsse),
 – Konstruktions- und Fertigungszeichnungen oder -pläne,
 – die betreffende(n) grundlegende(n) Anforderung(en) sowie die für deren Einhaltung gewählte Lösung (z. B. eine harmonisierte Norm),
-– gegebenenfalls die Ergebnisse von Prüfungen oder Berechnungen, die
-der Hersteller selbst oder ein Dritter in dessen Auftrag durchgeführt hat,
-– ein Exemplar der Anleitungen zur Montage der Sicherheitsbauteile,
 
-17
+Bereinigt gemäss Ziff. II der V vom 17. Aug. 2005 (AS 2005 4265).
+
+Aufzugsverordnung
+
+–
+–
+–
 
 819.13
 
-Unfallbekämpfung
-
-–
-
+gegebenenfalls die Ergebnisse von Prüfungen oder Berechnungen, die
+der Hersteller selbst oder ein Dritter in dessen Auftrag durchgeführt hat,
+ein Exemplar der Anleitungen zur Montage der Sicherheitsbauteile,
 die Vorschriften, die bei der Fertigung zur Anwendung kommen, um
 die Übereinstimmung der Sicherheitsbauteile mit dem geprüften Bauteil
 sicherzustellen.
@@ -977,7 +1095,8 @@ Die Konformitätsbewertungsstelle nach Artikel 10:
 – prüft die technischen Unterlagen und stellt ihre Zweckmässigkeit fest,
 – prüft, ob das Sicherheitsbauteil den technischen Unterlagen entspricht,
 – führt geeignete Kontrollen und die erforderlichen Versuche durch oder
-lässt sie durchführen, um festzustellen, ob die vom Hersteller des Sicherheitsbauteils gewählten Lösungen den Anforderungen der Verordnung entsprechen und es gestatten, dass das Sicherheitsbauteil seine
+lässt sie durchführen, um festzustellen, ob die vom Hersteller des
+Sicherheitsbauteils gewählten Lösungen den Anforderungen der Verordnung entsprechen und es gestatten, dass das Sicherheitsbauteil seine
 Funktion erfüllt, wenn es sachgemäss in einen Aufzug eingebaut wird.
 
 5
@@ -989,10 +1108,11 @@ aus. Diese Bescheinigung enthält den Namen und die Adresse des Herstellers des 
 
 Der Hersteller des Sicherheitsbauteils oder sein in der Schweiz ansässiger
 Vertreter unterrichtet die Konformitätsbewertungsstelle nach Artikel 10 über
-alle – selbst geringfügigen – Änderungen, die er an dem zugelassenen Sicherheitsbauteil vorgenommen hat oder vornehmen will; dies betrifft auch
+alle – selbst geringfügigen – Änderungen, die er an dem zugelassenen
+Sicherheitsbauteil vorgenommen hat oder vornehmen will; dies betrifft auch
 neue Erweiterungen und Ausführungsarten, die in den ursprünglich vorgelegten technischen Unterlagen nicht enthalten sind (siehe Ziff. 3 erster
 Strich). Die Konformitätsbewertungsstelle nach Artikel 10 prüft diese Änderungen und teilt dem Antragsteller mit, ob die Baumusterprüfbescheinigung
-weiterhin gilt.15
+weiterhin gilt.24
 
 7
 
@@ -1002,9 +1122,17 @@ zweckdienliche Informationen über
 – die von ihr zurückgezogenen Baumusterprüfbescheinigungen.
 Jede Konformitätsbewertungsstelle nach Artikel 10 übermittelt darüber hinaus den übrigen Konformitätsbewertungsstellen nach Artikel 10 zweckdienliche Informationen über die von ihr zurückgezogenen Baumusterprüfbescheinigungen.
 
-15
+24
 
-18
+Falls es die Konformitätsbewertungsstelle nach Artikel 10 für erforderlich hält, kann sie
+entweder eine Ergänzung zur ursprünglichen Baumusterprüfbescheinigung ausstellen oder
+verlangen, dass ein neuer Antrag gestellt wird.
+
+19
+
+819.13
+
+Unfallbekämpfung
 
 8
 
@@ -1016,14 +1144,6 @@ Amtssprachen der Schweiz oder in Englisch abzufassen.
 
 Der Hersteller des Sicherheitsbauteils oder sein Vertreter bewahrt zusammen
 mit den technischen Unterlagen eine Kopie der Baumusterprüfbescheinigung
-Falls es die Konformitätsbewertungsstelle nach Artikel 10 für erforderlich hält, kann sie
-entweder eine Ergänzung zur ursprünglichen Baumusterprüfbescheinigung ausstellen
-oder verlangen, dass ein neuer Antrag gestellt wird.
-
-Aufzugsverordnung
-
-819.13
-
 und ihrer Ergänzungen zehn Jahre lang nach Herstellung des letzten Sicherheitsbauteils auf.
 Sind weder der Hersteller eines Sicherheitsbauteils noch sein Vertreter in der
 Schweiz ansässig, so fällt diese Verpflichtung zur Bereithaltung der technischen Unterlagen der Person zu, die für das Inverkehrbringen des Sicherheitsbauteils auf dem Schweizer Markt verantwortlich ist.
@@ -1036,40 +1156,46 @@ oder ein Aufzug, für den ein Ausbau oder eine Abweichung nicht vorgesehen worde
 
 2
 
-Der Antrag auf Baumusterprüfung wird vom Montagebetrieb bei einer
-Konformitätsbewertungsstelle nach Artikel 10 seiner Wahl gestellt. Der Antrag muss Folgendes enthalten:
+Der Antrag auf Baumusterprüfung wird vom Montagebetrieb bei einer Konformitätsbewertungsstelle nach Artikel 10 seiner Wahl gestellt. Der Antrag
+muss Folgendes enthalten:
 – Name und Adresse des Montagebetriebs,
 – die schriftliche Erklärung, dass derselbe Antrag nicht auch bei einer anderen Konformitätsbewertungsstelle nach Artikel 10 eingereicht worden ist,
 – technische Unterlagen,
 – Angabe des Ortes, wo der Musteraufzug geprüft werden kann. Dieser
-Musteraufzug muss die Endbereiche und die Bedienung von mindestens drei Ebenen umfassen (obere, untere und mittlere Ebene).
+Musteraufzug muss die Endbereiche und die Bedienung von mindestens
+drei Ebenen umfassen (obere, untere und mittlere Ebene).
 
 3
 
 Zweck der technischen Unterlagen ist es, die Bewertung der Übereinstimmung des Aufzuges mit den Anforderungen der Verordnung sowie das Verständnis des Entwurfs und der Funktionsweise des Aufzuges zu ermöglichen.
 Soweit dies für die Beurteilung der Konformität erforderlich ist, müssen die
 technischen Unterlagen Folgendes enthalten:
-– eine allgemeine Beschreibung des Musteraufzugs. In den technischen
+– eine allgemeine Beschreibung des Musteraufzugs; in den technischen
 Unterlagen sind alle Möglichkeiten eines Ausbaus des zu prüfenden
-Musteraufzugs deutlich anzugeben (siehe Art. 1 Abs. 4 der Aufzugsrichtlinie),
+Musteraufzugs deutlich anzugeben (Art. 2 Abs. 1 Bst. e und Art. 3a
+dieser Verordnung),
 – Konstruktions- und Fertigungszeichnungen oder -pläne,
 – die betreffenden grundlegenden Anforderungen sowie die für deren
-Einhaltung gewählte Lösung (z. B. eine harmonisierte Norm),
-– eine Kopie der Konformitätserklärung für die in den Aufzug eingebauten Sicherheitsbauteile,
-– gegebenenfalls die Ergebnisse von Prüfungen oder Berechnungen, die
-der Hersteller selbst oder ein Dritter in dessen Auftrag durchgeführt hat,
-– ein Exemplar der Betriebsanleitung des Aufzuges,
+Einhaltung gewählte Lösung (z.B. eine harmonisierte Norm),
 
-19
+20
+
+Aufzugsverordnung
+
+–
+–
+–
+–
 
 819.13
 
-Unfallbekämpfung
-
-–
-
+eine Kopie der Konformitätserklärung für die in den Aufzug eingebauten Sicherheitsbauteile,
+gegebenenfalls die Ergebnisse von Prüfungen oder Berechnungen, die
+der Hersteller selbst oder ein Dritter in dessen Auftrag durchgeführt hat,
+ein Exemplar der Betriebsanleitung des Aufzuges,
 die Vorschriften, die beim Einbau zur Anwendung kommen, um die
-Übereinstimmung des serienmässig hergestellten Aufzuges mit den Bestimmungen der Verordnung sicherzustellen.
+Übereinstimmung des serienmässig hergestellten Aufzuges mit den
+Bestimmungen der Verordnung sicherzustellen.
 
 4
 
@@ -1093,7 +1219,7 @@ begründen.
 Der Montagebetrieb unterrichtet die Konformitätsbewertungsstelle nach Artikel 10 über alle – selbst geringfügigen – Änderungen, die er an dem zugelassenen Aufzug vorgenommen hat oder vornehmen will; dies betrifft auch
 neue Erweiterungen und Ausführungsarten, die in den ursprünglich vorgelegten technischen Unterlagen nicht enthalten sind (siehe Ziff. 3 erster
 Strich). Die Konformitätsbewertungsstelle nach Artikel 10 prüft diese Änderungen und teilt dem Antragsteller mit, ob die Baumusterprüfbescheinigung
-weiterhin gilt.16
+weiterhin gilt.25
 
 7
 
@@ -1103,33 +1229,33 @@ zweckdienliche Informationen über
 – die von ihr zurückgezogenen Baumusterprüfbescheinigungen.
 Jede Konformitätsbewertungsstelle nach Artikel 10 übermittelt darüber hinaus den übrigen Konformitätsbewertungsstellen nach Artikel 10 zweckdienliche Informationen über die von ihr zurückgezogenen Baumusterprüfbescheinigungen.
 
-8
-
-16
-
-20
-
-Die Baumusterprüfbescheinigung, die technischen Unterlagen und der
-Schriftverkehr in Bezug auf die Baumusterprüfverfahren sind in einer der
-Amtssprache der Schweiz oder in Englisch abzufassen.
+25
 
 Falls es die Konformitätsbewertungsstelle nach Artikel 10 für erforderlich hält, kann sie
-entweder eine Ergänzung zur ursprünglichen Baumusterprüfbescheinigung ausstellen
-oder verlangen, dass ein neuer Antrag gestellt wird.
-
-Aufzugsverordnung
-
-9
-
-819.13
-
-Der Montagebetrieb bewahrt zusammen mit den technischen Unterlagen eine Kopie der Baumusterprüfbescheinigung und ihrer Ergänzungen zehn Jahre lang nach Herstellung des letzten mit dem Musteraufzug übereinstimmenden Aufzuges auf.
+entweder eine Ergänzung zur ursprünglichen Baumusterprüfbescheinigung ausstellen oder
+verlangen, dass ein neuer Antrag gestellt wird.
 
 21
 
 819.13
 
+22
+
 Unfallbekämpfung
+
+8
+
+Die Baumusterprüfbescheinigung, die technischen Unterlagen und der
+Schriftverkehr in Bezug auf die Baumusterprüfverfahren sind in einer der
+Amtssprache der Schweiz oder in Englisch abzufassen.
+
+9
+
+Der Montagebetrieb bewahrt zusammen mit den technischen Unterlagen eine Kopie der Baumusterprüfbescheinigung und ihrer Ergänzungen zehn Jahre lang nach Herstellung des letzten mit dem Musteraufzug übereinstimmenden Aufzuges auf.
+
+819.13
+
+Aufzugsverordnung
 
 Anhang 3
 (Art. 8 Abs. 2, 9 Abs. 1 Bst. a-c Ziff. 1)
@@ -1173,28 +1299,22 @@ Nach diesen Prüfungen vergewissert sich die Konformitätsbewertungsstelle
 nach Artikel 10, dass keinerlei Verformung oder Beschädigung entstanden
 ist, die die Benutzung des Aufzuges beeinträchtigen könnte.
 
-5
-
-22
-
-Bei der Konformitätsbewertungsstelle nach Artikel 10 ist eine Dokumentation einzureichen, die aus folgenden Unterlagen besteht:
-
-Aufzugsverordnung
-
-–
-–
-–
+23
 
 819.13
+5
 
-Gesamtplan des Aufzuges,
-für die Endabnahme, insbesondere der Steuerkreise, erforderliche
+Unfallbekämpfung
+
+Bei der Konformitätsbewertungsstelle nach Artikel 10 ist eine Dokumentation einzureichen, die aus folgenden Unterlagen besteht:
+– Gesamtplan des Aufzuges,
+– für die Endabnahme, insbesondere der Steuerkreise, erforderliche
 Schaltpläne und Diagramme,
-ein Exemplar der Betriebsanleitung gemäss Anhang 1 Ziffer 6.2.
-
+– ein Exemplar der Betriebsanleitung gemäss Anhang 1 Ziffer 6.2.
 Die Konformitätsbewertungsstelle nach Artikel 10 darf nur solche Detailpläne oder Einzelangaben verlangen, die erforderlich sind, um überprüfen zu
 können, ob der Aufzug, der in Verkehr gebracht werden soll, dem in der
 Baumusterprüfbescheinigung beschriebenen Musteraufzug entspricht.
+
 6
 
 Wenn der Aufzug den Bestimmungen der Verordnung entspricht, stellt die
@@ -1211,28 +1331,26 @@ tun.
 
 7
 
+24
+
 Die Endabnahmebescheinigung, die Unterlagen und der Schriftverkehr im
 Zusammenhang mit den Abnahmeverfahren sind in einer der Amtssprache
 der Schweiz oder in Englisch abzufassen.
 
-23
-
 819.13
 
-Unfallbekämpfung
+Aufzugsverordnung
 
-Anhang 4
+Anhang 426
 (Art. 9 Abs. 3 Bst. b)
 
-Qualitätssicherung Produkt Sicherheitsbauteile
+Qualitätssicherung Produkt Sicherheitsbauteile (Modul E)
 1
 
 Die Qualitätssicherung Produkt Sicherheitsbauteile ist das Verfahren, bei
-dem der Hersteller des Sicherheitsbauteils, der die Verpflichtungen nach
-Ziffer 2 erfüllt, sich vergewissert und erklärt, dass die Sicherheitsbauteile der
-in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und
-die für sie geltenden Anforderungen der Verordnung erfüllen und dass das
-Sicherheitsbauteil dem Aufzug, in den es sachgemäss eingebaut ist, gestattet,
+dem der Hersteller des Sicherheitsbauteils, der die Verpflichtungen nach Ziffer 2 erfüllt, sich vergewissert und erklärt, dass die Sicherheitsbauteile der in
+der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und die
+für sie geltenden Anforderungen der Verordnung erfüllen und dass das Sicherheitsbauteil dem Aufzug, in den es sachgemäss eingebaut ist, gestattet,
 die Bestimmungen der Verordnung zu erfüllen.
 Der Hersteller des Sicherheitsbauteils oder sein in der Schweiz ansässiger
 Vertreter stellt eine Konformitätserklärung aus.
@@ -1263,22 +1381,26 @@ Form schriftlicher Massnahmen, Verfahren und Anweisungen zusammenzustellen. Dies
 -berichte einheitlich ausgelegt werden. Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte enthalten:
 a. Qualitätsziele;
 b. organisatorischer Aufbau, Zuständigkeiten und Befugnisse des Managements in Bezug auf die Qualität der Sicherheitsbauteile;
-c. nach der Herstellung durchgeführte Untersuchungen und Prüfungen;
+26
 
-24
+Bereinigt gemäss Ziff. II der V vom 17. Aug. 2005 (AS 2005 4265).
 
-Aufzugsverordnung
-
-d.
-e.
+25
 
 819.13
 
+Unfallbekämpfung
+
+c.
+d.
+e.
+
+nach der Herstellung durchgeführte Untersuchungen und Prüfungen;
 Mittel, mit denen die wirksame Arbeitsweise des Qualitätssicherungssystems überwacht wird;
 die Qualität betreffende Unterlagen wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über die Qualifikation der in diesem Bereich beschäftigten Mitarbeiter usw.
 
 3.3 Die Konformitätsbewertungsstelle nach Artikel 10 bewertet das Qualitätssicherungssystem, um festzustellen, ob es die in Ziffer 3.2 genannten Anforderungen erfüllt. Bei Qualitätssicherungssystemen, die die entsprechende harmonisierte Norm anwenden, wird von der Erfüllung dieser Anforderungen
-ausgegangen.17
+ausgegangen.27
 Mindestens ein Mitglied des Bewertungsteams soll über als Beisitzer erworbene Erfahrungen in der Bewertung der Technologie von Hebezeugen verfügen. Das Bewertungsverfahren umfasst auch eine Besichtigung des Werkes des Herstellers der Sicherheitsbauteile.
 Die Entscheidung wird dem Hersteller der Sicherheitsbauteile mitgeteilt. Die
 Mitteilung enthält die Ergebnisse der Prüfung und eine Begründung der Entscheidung.
@@ -1291,37 +1413,31 @@ das Qualitätssicherungssystem zugelassen hat, über alle geplanten Aktualisieru
 Die Konformitätsbewertungsstelle nach Artikel 10 prüft die geplanten Änderungen und entscheidet, ob das geänderte Qualitätssicherungssystem noch
 den in Ziffer 3.2 genannten Anforderungen entspricht oder ob eine erneute
 Bewertung erforderlich ist.
-Sie teilt ihre Entscheidung dem Hersteller mit. Die Mitteilung enthält die
-Ergebnisse der Prüfung und eine Begründung der Entscheidung.
+Sie teilt ihre Entscheidung dem Hersteller mit. Die Mitteilung enthält die Ergebnisse der Prüfung und eine Begründung der Entscheidung.
 4
 
 Überwachung unter der Verantwortung der Konformitätsbewertungsstelle
 nach Artikel 10.
 
 4.1 Die Überwachung soll gewährleisten, dass der Hersteller des Sicherheitsbauteils die Verpflichtungen aus dem zugelassenen Qualitätssicherungssystem vorschriftsmässig erfüllt.
-4.2 Der Hersteller gewährt der Konformitätsbewertungsstelle nach Artikel 10 zu
-Inspektionszwecken Zugang zu den Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu gehören insbesondere
 
-17
+27
+
+26
 
 Es handelt sich um die harmonisierte Norm EN ISO 9003, die bei Bedarf ergänzt wird,
 um den Besonderheiten der Sicherheitsbauteile Rechnung zu tragen.
 
-25
+Aufzugsverordnung
 
 819.13
 
-Unfallbekämpfung
-
-–
-–
-–
-
-Unterlagen über das Qualitätssicherungssystem,
-technische Unterlagen,
-die Qualitätssicherung betreffende Unterlagen wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über die Qualifikation der in diesem Bereich
+4.2 Der Hersteller gewährt der Konformitätsbewertungsstelle nach Artikel 10 zu
+Inspektionszwecken Zugang zu den Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu gehören insbesondere
+– Unterlagen über das Qualitätssicherungssystem,
+– technische Unterlagen,
+– die Qualitätssicherung betreffende Unterlagen wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über die Qualifikation der in diesem Bereich
 beschäftigten Mitarbeiter usw.
-
 4.3 Die Konformitätsbewertungsstelle nach Artikel 10 führt regelmässig Audits
 durch, um sicherzustellen, dass der Hersteller der Sicherheitsbauteile das
 Qualitätssicherungssystem aufrecht erhält und anwendet, und stellt ihm einen Bericht über das Qualitätsaudit zur Verfügung.
@@ -1330,11 +1446,7 @@ Hersteller des Sicherheitsbauteils unangemeldete Besichtigungen durchführen.
 Hierbei kann sie Prüfungen vornehmen oder vornehmen lassen, um, wenn
 erforderlich, das einwandfreie Funktionieren des Qualitätssicherungssystems
 zu überprüfen. Sie stellt dem Hersteller der Sicherheitsbauteile einen Bericht
-über die Besichtigung und, im Fall einer Prüfung, einen Prüfbericht zur
-Verfügung.
-
-26
-
+über die Besichtigung und, im Fall einer Prüfung, einen Prüfbericht zur Verfügung.
 5
 
 Der Hersteller hält zehn Jahre lang nach Herstellung des letzten Sicherheitsbauteils folgende Unterlagen für die Behörden zur Verfügung:
@@ -1349,14 +1461,16 @@ und 4.4.
 Jede Konformitätsbewertungsstelle nach Artikel 10 teilt den anderen Konformitätsbewertungsstellen nach Artikel 10 die einschlägigen Angaben über
 die ausgestellten bzw. zurückgezogenen Zulassungen für Qualitätssicherungssysteme mit.
 
-Aufzugsverordnung
+27
 
 819.13
 
-Anhang 5
+Unfallbekämpfung
+
+Anhang 528
 (Art. 8 Abs. 2, 9 Abs. 3 Bst. c)
 
-Umfassende Qualitätssicherung
+Umfassende Qualitätssicherung (Modul H)
 1
 
 Die umfassende Qualitätssicherung ist das Verfahren, bei dem der Hersteller
@@ -1388,27 +1502,26 @@ Alle vom Hersteller berücksichtigten Grundlagen, Anforderungen und Vorschriften
 die Qualitätssicherung betreffende Programme, Pläne, Handbücher und anderen Unterlagen einheitlich ausgelegt werden.
 Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte
 enthalten:
-– Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
-Befugnisse des Managements in Bezug auf die Qualität des Entwurfs
-und der Sicherheitsbauteile,
+– Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und Befugnisse des Managements in Bezug auf die Qualität des Entwurfs und
+der Sicherheitsbauteile,
 – technische Konstruktionsspezifikationen, einschliesslich der angewandten Normen, sowie — wenn die in Artikel 5 genannten Normen
-nicht vollständig angewendet wurden — die Mittel, mit denen gewähr-
+28
 
-27
+28
+
+Bereinigt gemäss Ziff. II der V vom 17. Aug. 2005 (AS 2005 4265).
+
+Aufzugsverordnung
+
+–
+–
+–
+–
+–
 
 819.13
 
-Unfallbekämpfung
-
-–
-
-–
-–
-–
-
-–
-
-leistet werden soll, dass die für die Sicherheitsbauteile geltenden grundlegenden Anforderungen der Verordnung erfüllt werden;
+nicht vollständig angewendet wurden — die Mittel, mit denen gewährleistet werden soll, dass die für die Sicherheitsbauteile geltenden grundlegenden Anforderungen der Verordnung erfüllt werden;
 Techniken zur Kontrolle und Prüfung des Entwicklungsergebnisses,
 Verfahren und systematische Massnahmen, die bei der Auslegung der
 Sicherheitsbauteile angewendet werden,
@@ -1420,7 +1533,7 @@ beschäftigten Mitarbeiter usw.,
 Mittel, mit denen die Erreichung der geforderten Entwurfs- und Produktqualität sowie die wirksame Arbeitsweise des Qualitätssicherungssystems überwacht werden können.
 
 3.3 Die Konformitätsbewertungsstelle nach Artikel 10 bewertet das Qualitätssicherungssystem, um festzustellen, ob es den Anforderungen nach Ziffer 3.2
-genügt. Bei Qualitätssicherungssystemen, die die entsprechende harmonisierte Norm anwenden, wird von der Erfüllung dieser Anforderungen ausgegangen.18
+genügt. Bei Qualitätssicherungssystemen, die die entsprechende harmonisierte Norm anwenden, wird von der Erfüllung dieser Anforderungen ausgegangen.29
 Mindestens ein Mitglied des Bewertungsteams soll über als Beisitzer erworbene Erfahrungen in der Bewertung der Technologie von Aufzügen verfügen. Das Bewertungsverfahren umfasst auch eine Besichtigung des Herstellerwerks.
 Die Entscheidung wird dem Hersteller der Sicherheitsbauteile mitgeteilt. Die
 Mitteilung enthält die Ergebnisse der Prüfung und eine Begründung der Entscheidung.
@@ -1432,29 +1545,26 @@ Konformitätsbewertungsstelle nach Artikel 10, die das Qualitätssicherungssyste
 Die Konformitätsbewertungsstelle nach Artikel 10 prüft die geplanten Änderungen und entscheidet, ob das geänderte Qualitätssicherungssystem noch
 den in Ziffer 3.2 genannten Anforderungen entspricht oder ob eine erneute
 Bewertung erforderlich ist.
-Sie teilt ihre Entscheidung dem Hersteller mit. Die Mitteilung enthält die
-Ergebnisse der Prüfung und eine Begründung der Entscheidung.
-
-18
-
-28
+Sie teilt ihre Entscheidung dem Hersteller mit. Die Mitteilung enthält die Ergebnisse der Prüfung und eine Begründung der Entscheidung.
+29
 
 Es handelt sich um die harmonisierte Norm EN ISO 9001, die bei Bedarf ergänzt wird,
 um den Besonderheiten der Sicherheitsbauteile Rechnung zu tragen.
 
-Aufzugsverordnung
+29
+
+819.13
 
 4
 
-819.13
+Unfallbekämpfung
 
 Überwachung unter der Verantwortung der Konformitätsbewertungsstelle
 nach Artikel 10
 
 4.1 Die Überwachung soll gewährleisten, dass der Hersteller der Sicherheitsbauteile die Verpflichtungen aus dem zugelassenen Qualitätssicherungssystem vorschriftsmässig erfüllt.
 4.2 Der Hersteller der Sicherheitsbauteile gewährt der Konformitätsbewertungsstelle nach Artikel 10 zu Inspektionszwecken Zugang zu den Entwicklungs-,
-Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle
-erforderlichen Unterlagen zur Verfügung. Hierzu gehören insbesondere
+Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu gehören insbesondere
 – Unterlagen über das Qualitätssicherungssystem,
 – die vom Qualitätssicherungssystem für den Entwicklungsbereich vorgesehenen Qualitätssicherungsunterlagen wie das Ergebnis von Analysen,
 Berechnungen, Prüfungen usw.,
@@ -1468,8 +1578,7 @@ Hersteller der Sicherheitsbauteile unangemeldete Besichtigungen durchführen.
 Hierbei kann sie Prüfungen vornehmen oder vornehmen lassen, um, wenn
 erforderlich, das einwandfreie Funktionieren des Qualitätssicherungssystems
 zu überprüfen. Sie stellt dem Hersteller der Sicherheitsbauteile einen Bericht
-über die Besichtigung und, im Fall einer Prüfung, einen Prüfbericht zur
-Verfügung.
+über die Besichtigung und, im Fall einer Prüfung, einen Prüfbericht zur Verfügung.
 5
 
 Der Hersteller der Sicherheitsbauteile oder sein Vertreter hält zehn Jahre
@@ -1483,13 +1592,11 @@ und 4.4.
 Sind weder der Hersteller der Sicherheitsbauteile noch sein Vertreter in der
 Schweiz ansässig, so fällt diese Verpflichtung zur Bereithaltung der technischen Unterlagen der Person zu, die für das Inverkehrbringen der Sicherheitsbauteile auf dem Schweizer Markt verantwortlich ist.
 
-29
-
-819.13
-
 30
 
-Unfallbekämpfung
+Aufzugsverordnung
+
+819.13
 
 6
 
@@ -1501,14 +1608,16 @@ die ausgestellten oder zurückgezogenen Zulassungen für Qualitätssicherungssys
 Die Unterlagen und der Schriftverkehr im Zusammenhang mit den Verfahren der umfassenden Qualitätssicherung sind in einer der Amtssprache der
 Schweiz oder in Englisch abzufassen.
 
-Aufzugsverordnung
+31
 
 819.13
 
-Anhang 6
-(Art. 8 Abs. 2, 9 Abs. 1 Bst. d)
+Unfallbekämpfung
 
-Einzelprüfung
+Anhang 630
+(Art. 9 Abs. 3 Bst. b)
+
+Einzelprüfung (Modul G)
 1
 
 Die Einzelprüfung ist das Verfahren, bei dem der Montagebetrieb sich vergewissert und erklärt, dass der in Verkehr gebrachte Aufzug, für den die
@@ -1541,14 +1650,17 @@ Sicherheitsbauteile.
 
 4
 
+30
+
+32
+
 Um die Übereinstimmung des Aufzuges mit den einschlägigen Anforderungen der Verordnung sicherzustellen, prüft die Konformitätsbewertungsstelle
 nach Artikel 10 die technischen Unterlagen und den Aufzug und führt Prüfungen gemäss den in Artikel 5 genannten Normen oder gleichwertige Prüfungen durch.
+Bereinigt gemäss Ziff. II der V vom 17. Aug. 2005 (AS 2005 4265).
 
-31
+Aufzugsverordnung
 
 819.13
-
-Unfallbekämpfung
 
 Wenn der Aufzug den Bestimmungen der Verordnung entspricht, stellt die
 Konformitätsbewertungsstelle nach Artikel 10 eine Konformitätsbescheinigung über die durchgeführten Prüfungen aus.
@@ -1559,9 +1671,6 @@ Konformitätsbescheinigung verweigert, muss sie dies ausführlich begründen
 und Massnahmen zur Herstellung der Konformität empfehlen. Wenn der
 Montagebetrieb erneut die Durchführung dieser Prüfung beantragt, muss er
 dies bei derselben Konformitätsbewertungsstelle nach Artikel 10 tun.
-
-32
-
 5
 
 Die Konformitätsbescheinigung, die Unterlagen und der Schriftverkehr in
@@ -1572,22 +1681,24 @@ Schweiz oder in Englisch abzufassen.
 
 Der Montagebetrieb bewahrt nach Inverkehrbringen des Aufzuges zehn Jahre lang zusammen mit den technischen Unterlagen eine Kopie der Konformitätsbescheinigung auf.
 
-Aufzugsverordnung
+33
 
 819.13
 
-Anhang 7
+Unfallbekämpfung
+
+Anhang 731
 (Art. 8 Abs. 2, 9 Abs. 3 Bst. a)
 
 Konformität mit der Bauart mit stichprobenweiser Prüfung
+(Modul C)
 1
 
 Die Überprüfung der Konformität mit der Bauart ist das Verfahren, bei dem
 der Hersteller der Sicherheitsbauteile oder sein in der Schweiz ansässiger
 Vertreter sich vergewissert und erklärt, dass die Sicherheitsbauteile der in
 der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und die
-für die geltenden Anforderungen der Verordnung erfüllen sowie dem Aufzug, in den sie sachgemäss eingebaut sind, gestatten, die grundlegenden
-Anforderungen der Verordnung zu erfüllen.
+für die geltenden Anforderungen der Verordnung erfüllen sowie dem Aufzug, in den sie sachgemäss eingebaut sind, gestatten, die grundlegenden Anforderungen der Verordnung zu erfüllen.
 Der Hersteller der Sicherheitsbauteile oder sein in der Schweiz ansässiger
 Vertreter stellt eine Konformitätserklärung aus.
 
@@ -1599,8 +1710,8 @@ Bauart und mit den für sie geltenden Anforderungen der Verordnung gewährleiste
 
 3
 
-Der Hersteller der Sicherheitsbauteile oder sein Vertreter bewahrt eine Kopie der Konformitätserklärung zehn Jahre lang nach Herstellung des letzten
-Sicherheitsbauteils auf.
+Der Hersteller der Sicherheitsbauteile oder sein Vertreter bewahrt eine Kopie
+der Konformitätserklärung zehn Jahre lang nach Herstellung des letzten Sicherheitsbauteils auf.
 Sind weder der Hersteller der Sicherheitsbauteile noch sein Vertreter in der
 Schweiz ansässig, so fällt diese Verpflichtung zur Bereithaltung der technischen Unterlagen der Person zu, die für das Inverkehrbringen der Sicherheitsbauteile auf dem Schweizer Markt verantwortlich ist.
 
@@ -1614,30 +1725,35 @@ oder gleichwertige Prüfungen durchgeführt, um die Übereinstimmung der
 Produktion mit den entsprechenden Anforderungen der Verordnung sicherzustellen. Stimmen eines oder mehrere der geprüften Sicherheitsbauteile
 nicht mit diesen überein, so trifft die Konformitätsbewertungsstelle nach Artikel 10 geeignete Massnahmen.
 Die bei der Prüfung der Sicherheitsbauteile zu berücksichtigenden Aspekte
-werden von allen mit diesem Verfahren befassten Konformitätsbewertungsstellen nach Artikel 10 einvernehmlich unter Berücksichtigung der wesentlichen Merkmale der Sicherheitsbauteile gemäss Anhang 11 festgelegt.
+werden von allen mit diesem Verfahren befassten Konformitätsbewertungs-
 
-33
-
-819.13
-
-5
+31
 
 34
 
-Unfallbekämpfung
+Bereinigt gemäss Ziff. II der V vom 17. Aug. 2005 (AS 2005 4265).
+
+Aufzugsverordnung
+
+819.13
+
+stellen nach Artikel 10 einvernehmlich unter Berücksichtigung der wesentlichen Merkmale der Sicherheitsbauteile gemäss Anhang 11 festgelegt.
+5
 
 Die Unterlagen und der Schriftverkehr in Bezug auf die stichprobenweisen
 Prüfungen gemäss Ziffer 4 sind in einer der Amtssprache der Schweiz oder
 in Englisch abzufassen.
 
+35
+
 819.13
 
-Aufzugsverordnung
+Unfallbekämpfung
 
-Anhang 8
+Anhang 832
 (Art. 8 Abs. 2, 9 Abs. 1 Bst. a–c Ziff. 2)
 
-Qualitätssicherung Produkt Aufzüge
+Qualitätssicherung Produkt Aufzüge (Modul E)
 1
 
 Die Qualitätssicherung Produkt Aufzüge ist das Verfahren, bei dem der
@@ -1670,23 +1786,28 @@ Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte
 enthalten:
 a. Qualitätsziele;
 b. organisatorischer Aufbau, Zuständigkeiten und Befugnisse des Managements in Bezug auf die Qualität der Aufzüge;
-c. vor dem Inverkehrbringen durchgeführte Untersuchungen und Prüfungen, zumindest aber die Prüfungen gemäss Anhang 3 Ziffer 4 Buchstabe b;
 
-35
+32
 
-819.13
+36
 
-Unfallbekämpfung
+Bereinigt gemäss Ziff. II der V vom 17. Aug. 2005 (AS 2005 4265).
 
+Aufzugsverordnung
+
+c.
 d.
 e.
 
+819.13
+
+vor dem Inverkehrbringen durchgeführte Untersuchungen und Prüfungen, zumindest aber die Prüfungen gemäss Anhang 3 Ziffer 4 Buchstabe b;
 Mittel, mit denen die wirksame Arbeitsweise des Qualitätssicherungssystems überwacht wird;
 die Qualitätssicherung betreffende Unterlagen wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über die Qualifikation der in diesem Bereich
 beschäftigten Mitarbeiter usw.
 
 3.3 Die Konformitätsbewertungsstelle nach Artikel 10 bewertet das Qualitätssicherungssystem, um festzustellen, ob es die in Ziffer 3.2 genannten Anforderungen erfüllt. Bei Qualitätssicherungssystemen, die die entsprechende harmonisierte Norm anwenden, wird von der Erfüllung dieser Anforderungen
-ausgegangen.19
+ausgegangen.33
 Mindestens ein Mitglied des Bewertungsteams soll über als Beisitzer erworbene Erfahrungen in der Bewertung der Technologie von Aufzügen verfügen. Das Bewertungsverfahren umfasst auch eine Besichtigung des Montagebetriebs und einer Baustelle.
 Die Entscheidung wird dem Montagebetrieb mitgeteilt. Die Mitteilung enthält die Ergebnisse der Prüfung und eine Begründung der Entscheidung.
 3.4 Der Montagebetrieb verpflichtet sich, die Verpflichtungen aus dem zugelassenen Qualitätssicherungssystem zu erfüllen und dafür zu sorgen, dass es
@@ -1707,22 +1828,23 @@ nach Artikel 10
 10 zu Inspektionszwecken Zugang zu den Abnahme- und Prüfeinrichtungen
 und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu gehören
 insbesondere
-– Unterlagen über das Qualitätssicherungssystem,
-– technische Unterlagen,
-
-19
-
-36
+33
 
 Es handelt sich um die harmonisierte Norm EN ISO 9003, die bei Bedarf ergänzt wird,
 um den Besonderheiten der Aufzüge Rechnung zu tragen.
 
-Aufzugsverordnung
-
-–
+37
 
 819.13
 
+Unfallbekämpfung
+
+–
+–
+–
+
+Unterlagen über das Qualitätssicherungssystem,
+technische Unterlagen,
 die Qualitätssicherung betreffende Unterlagen wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über die Qualifikation der in diesem Bereich
 beschäftigten Mitarbeiter usw.
 
@@ -1735,6 +1857,9 @@ Hierbei kann sie Prüfungen vornehmen oder vornehmen lassen, um, wenn
 erforderlich, das einwandfreie Funktionieren des Qualitätssicherungssystems
 und des Aufzuges zu überprüfen. Sie stellt dem Montagebetrieb einen Bericht über die Besichtigung und, im Fall einer Prüfung, einen Prüfbericht zur
 Verfügung.
+
+38
+
 5
 
 Der Montagebetrieb hält zehn Jahre lang nach der Herstellung des Aufzuges
@@ -1750,16 +1875,14 @@ und 4.4.
 Jede Konformitätsbewertungsstelle nach Artikel 10 teilt den anderen Konformitätsbewertungsstellen nach Artikel 10 die einschlägigen Angaben über
 die ausgestellten bzw. zurückgezogenen Zulassungen für Qualitätssicherungssysteme mit.
 
-37
-
 819.13
 
-Unfallbekämpfung
+Aufzugsverordnung
 
-Anhang 9
+Anhang 934
 (Art. 8 Abs. 2, 9 Abs. 1 Bst. c und d)
 
-Umfassende Qualitätssicherung
+Umfassende Qualitätssicherung (Modul H)
 1
 
 Die umfassende Qualitätssicherung ist das Verfahren, bei dem der Montagebetrieb, der die Verpflichtungen nach Ziffer 2 erfüllt, sich vergewissert und
@@ -1791,28 +1914,29 @@ Massnahmen, Verfahren und Anweisungen zusammenzustellen. Diese Unterlagen über 
 das Verfahren betreffenden Massnahmen und die Qualitätssicherungsmassnahmen wie die Qualitätssicherung betreffende Programme, Pläne, Handbücher und anderen Unterlagen einheitlich ausgelegt werden.
 Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte
 enthalten:
-– Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
-Befugnisse des Managements in Bezug auf die Qualität des Entwurfs
-und der Aufzüge;
+– Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und Befugnisse des Managements in Bezug auf die Qualität des Entwurfs und
+der Aufzüge;
 – technische Konstruktionsspezifikationen, einschliesslich der angewandten Normen, sowie — wenn die in Artikel 5 genannten Normen nicht
 vollständig angewendet wurden — die Mittel, mit denen gewährleistet
-werden soll, dass die für die Aufzüge geltenden grundlegenden Anforderungen der Verordnung erfüllt werden;
-38
+34
 
-Aufzugsverordnung
+Bereinigt gemäss Ziff. II der V vom 17. Aug. 2005 (AS 2005 4265).
 
-–
-
-–
-–
-–
-
-–
-
-–
+39
 
 819.13
 
+Unfallbekämpfung
+
+–
+–
+–
+–
+
+–
+–
+
+werden soll, dass die für die Aufzüge geltenden grundlegenden Anforderungen der Verordnung erfüllt werden;
 Techniken zur Kontrolle und Prüfung des Entwicklungsergebnisses,
 Verfahren und systematische Massnahmen, die bei der Umsetzung des
 Aufzugentwurfs angewandt werden;
@@ -1834,22 +1958,21 @@ stellt sie dem Montagebetrieb eine Entwurfsprüfbescheinigung aus, die die
 Bedingungen für die Gültigkeit dieser Bescheinigung und die für die Identifizierung des zugelassenen Entwurfs erforderlichen Angaben enthält.
 3.4 Kontrolle des Qualitätssicherungssystems
 Die Konformitätsbewertungsstelle nach Artikel 10 bewertet das Qualitätssicherungssystem, um festzustellen, ob es den Anforderungen nach Ziffer 3.2
-genügt. Bei Qualitätssicherungssystemen, die die entsprechende harmonisierte Norm anwenden, wird von der Erfüllung dieser Anforderungen ausgegangen.20
+genügt. Bei Qualitätssicherungssystemen, die die entsprechende harmonisierte Norm anwenden, wird von der Erfüllung dieser Anforderungen ausgegangen.35
 Mindestens ein Mitglied des Bewertungsteams soll über als Beisitzer erworbene Erfahrungen in der Bewertung der Technologie von Aufzügen verfügen. Das Bewertungsverfahren umfasst auch eine Besichtigung des Montagebetriebs und einer Baustelle.
 Die Entscheidung wird dem Montagebetrieb mitgeteilt. Die Mitteilung enthält die Ergebnisse der Prüfung und eine Begründung der Entscheidung.
 3.5 Der Montagebetrieb verpflichtet sich, die Verpflichtungen aus dem Qualitätssicherungssystem in seiner zugelassenen Form zu erfüllen und dafür zu
 sorgen, dass es stets sachgemäss und effizient funktioniert.
+35
 
-20
+40
 
 Es handelt sich um die harmonisierte Norm EN ISO 9001, die bei Bedarf ergänzt wird,
 um den Besonderheiten der Aufzüge Rechnung zu tragen.
 
-39
+Aufzugsverordnung
 
 819.13
-
-Unfallbekämpfung
 
 Der Montagebetrieb unterrichtet die Konformitätsbewertungsstelle nach Artikel 10, die das Qualitätssicherungssystem zugelassen hat, über alle geplanten Aktualisierungen des Qualitätssicherungssystems.
 Die Konformitätsbewertungsstelle nach Artikel 10 prüft die geplanten Änderungen und entscheidet, ob das geänderte Qualitätssicherungssystem noch
@@ -1885,23 +2008,27 @@ Funktionieren des Qualitätssicherungssystems zu überprüfen. Sie stellt dem
 Montagebetrieb einen Bericht über die Besichtigung und, im Fall einer Prüfung, einen Prüfbericht zur Verfügung.
 5
 
-40
-
 Der Montagebetrieb hält zehn Jahre lang nach dem Zeitpunkt des Inverkehrbringens des Aufzuges folgende Unterlagen für die Behörden zur Verfügung:
 – die Unterlagen gemäss Ziffer 3.1 Absatz 2 zweiter Strich,
-– die Aktualisierungen gemäss Ziffer 3.5 Absatz 2,
 
-Aufzugsverordnung
-
-–
+41
 
 819.13
 
+Unfallbekämpfung
+
+–
+–
+
+die Aktualisierungen gemäss Ziffer 3.5 Absatz 2,
 die Entscheidungen und Berichte der Konformitätsbewertungsstelle
 nach Artikel 10 gemäss Ziffer 3.5 letzter Absatz sowie den Ziffern 4.3
 und 4.4.
 
 Ist der Montagebetrieb nicht in der Schweiz ansässig, so obliegt diese Verpflichtung der Konformitätsbewertungsstelle nach Artikel 10.
+
+42
+
 6
 
 Jede Konformitätsbewertungsstelle nach Artikel 10 teilt den anderen Konformitätsbewertungsstellen nach Artikel 10 die einschlägigen Angaben über
@@ -1912,16 +2039,14 @@ die ausgestellten oder zurückgezogenen Zulassungen für Qualitätssicherungssys
 Die Unterlagen und der Schriftverkehr im Zusammenhang mit dem Verfahren der umfassenden Qualitätssicherung sind in einer der Amtssprache der
 Schweiz oder in Englisch abzufassen.
 
-41
-
 819.13
 
-Unfallbekämpfung
+Aufzugsverordnung
 
-Anhang 10
+Anhang 1036
 (Art. 8 Abs. 2, 9 Abs. 1 Bst. a–c Ziff. 3)
 
-Qualitätssicherung Produktion
+Qualitätssicherung Produktion (Modul D)
 1
 
 Die Qualitätssicherung Produktion ist das Verfahren, bei dem der Montagebetrieb, der die Verpflichtungen nach Ziffer 2 erfüllt, sich vergewissert und
@@ -1952,24 +2077,25 @@ Massnahmen, Verfahren und Anweisungen zusammenzustellen. Diese Unterlagen über 
 Qualitätssicherung betreffenden Programme, Pläne, Handbücher und anderen Unterlagen einheitlich ausgelegt werden.
 Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte
 enthalten:
-– Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
-Befugnisse des Managements in Bezug auf die Qualität der Aufzüge;
+– Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und Befugnisse des Managements in Bezug auf die Qualität der Aufzüge;
 – Fertigungsverfahren, Qualitätskontroll- und Qualitätssicherungstechniken und andere systematische Massnahmen;
-– Untersuchungen und Prüfungen, die vor, während und nach dem Einbau durchgeführt werden;21
+– Untersuchungen und Prüfungen, die vor, während und nach dem Einbau
+durchgeführt werden;37
+36
+37
 
-21
+Bereinigt gemäss Ziff. II der V vom 17. Aug. 2005 (AS 2005 4265).
+Diese Prüfungen umfassen mindestens die in Anhang 3 Ziff. 4 Bst. b vorgesehenen
+Prüfungen.
 
-42
-
-Diese Prüfungen umfassen mindestens die in Anhang 3 Ziff. 4 Bst. b vorgesehenen Prüfungen.
-
-Aufzugsverordnung
-
-–
-
-–
+43
 
 819.13
+
+Unfallbekämpfung
+
+–
+–
 
 die Qualitätssicherung betreffende Unterlagen wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über die Qualifikation der in diesem Bereich
 beschäftigten Mitarbeiter usw.;
@@ -1977,7 +2103,7 @@ Mittel, mit denen die Erreichung der geforderten Qualität der Aufzüge
 und die wirksame Arbeitsweise des Qualitätssicherungssystems überwacht werden können.
 
 3.3 Die Konformitätsbewertungsstelle nach Artikel 10 bewertet das Qualitätssicherungssystem, um festzustellen, ob es den Anforderungen nach Ziffer 3.2
-genügt. Bei Qualitätssicherungssystemen, die die entsprechende harmonisierte Norm anwenden, wird von der Erfüllung dieser Anforderungen ausgegangen22.
+genügt. Bei Qualitätssicherungssystemen, die die entsprechende harmonisierte Norm anwenden, wird von der Erfüllung dieser Anforderungen ausgegangen38.
 Mindestens ein Mitglied des Bewertungsteams soll über als Beisitzer erworbene Erfahrungen in der Bewertung der Technologie von Aufzügen verfügen. Das Bewertungsverfahren umfasst auch eine Besichtigung des Montagebetriebs.
 Die Entscheidung wird dem Montagebetrieb mitgeteilt. Die Mitteilung enthält die Ergebnisse der Prüfung und eine Begründung der Entscheidung.
 3.4 Der Montagebetrieb verpflichtet sich, die Verpflichtungen aus dem zugelassenen Qualitätssicherungssystem zu erfüllen und dafür zu sorgen, dass es
@@ -1998,18 +2124,18 @@ nach Artikel 10
 10 zu Inspektionszwecken Zugang zu den Herstellungs-, Abnahme-, Montage-, Einbau-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu gehören insbesondere
 – Unterlagen über das Qualitätssicherungssystem,
 
-22
+38
+
+44
 
 Es handelt sich um die harmonisierte Norm EN ISO 9002, die bei Bedarf ergänzt wird,
 um den Besonderheiten der Aufzüge Rechnung zu tragen.
 
-43
-
-819.13
-
-Unfallbekämpfung
+Aufzugsverordnung
 
 –
+
+819.13
 
 die Qualitätssicherung betreffende Unterlagen wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über die Qualifikation der in diesem Bereich
 beschäftigten Mitarbeiter usw.
@@ -2022,9 +2148,6 @@ Montagebetrieb unangemeldete Besichtigungen durchführen. Hierbei kann
 sie Prüfungen vornehmen oder vornehmen lassen, um, wenn erforderlich,
 das einwandfreie Funktionieren des Qualitätssicherungssystems zu überprüfen. Sie stellt dem Montagebetrieb einen Bericht über die Besichtigung und,
 im Fall einer Prüfung, einen Prüfbericht zur Verfügung.
-
-44
-
 5
 
 Der Montagebetrieb hält zehn Jahre lang nach Herstellung des letzten Produkts folgende Unterlagen für die Behörden zur Verfügung:
@@ -2044,15 +2167,20 @@ die ausgestellten bzw. zurückgezogenen Zulassungen für Qualitätssicherungssys
 Die Unterlagen und der Schriftverkehr im Zusammenhang mit dem Verfahren der Qualitätssicherung Produktion sind in einer der Amtssprache der
 Schweiz oder in Englisch abzufassen.
 
+45
+
 819.13
 
-Aufzugsverordnung
+Unfallbekämpfung
 
 Anhang 11
 (Art. 1 Abs. 1, 2 Abs. 2 Bst. c)
 (Anhang 1 Ziff. 6.1, Anhang 7 Ziff. 4)
 
 Liste der Sicherheitsbauteile
+
+46
+
 1
 
 Verriegelungseinrichtungen der Fahrschachttüren.
@@ -2086,11 +2214,3 @@ als Fangvorrichtungen verwendet werden.
 
 Elektrische Sicherheitseinrichtungen in Form von Sicherheitsschaltungen
 mit elektronischen Bauelementen.
-
-45
-
-819.13
-
-46
-
-Unfallbekämpfung
