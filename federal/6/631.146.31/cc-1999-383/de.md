@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050801-de-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 30. August 2005)
+vom 20. September 1999 (Stand am 20. September 2005)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -159,8 +159,8 @@ Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 20
 (AS 2004 4349), vom 28. Okt. 2004 (AS 2004 4563), vom 30. Nov. 2004 (AS 2004
 4969), vom 20. Jan. 2005 (AS 2005 501), vom 28. Jan. 2005 (AS 2005 727), vom
 28. Febr. 2005 (AS 2005 1247), vom 6. April 2005 (AS 2005 1827), vom 29. April 2005
-(AS 2005 2125), Ziff. II der V des EFD vom 21. Juni 2005 (AS 2005 2509) und Ziff. I
-der V des EFD vom 18. August 2005 (AS 2005 4237).
+(AS 2005 2125), Ziff. II der V des EFD vom 21. Juni 2005 (AS 2005 2509), Ziff. I der V
+des EFD vom 18. Aug. 2005 (AS 2005 4237) und vom 31. Aug. 2005 (AS 2005 4567).
 SR 632.10 Anhang
 
 631.146.31
@@ -542,10 +542,10 @@ Futtermittelanfall
 frei
 
 28.—
-29.––
+27.––
 1.85
 —.50
-7.50
+8.50
 —.60
 6.—
 
@@ -616,19 +616,22 @@ Mehl von Getreide, anderes als von
 Weizen oder Mengkorn
 10 19 – von Roggen, nicht denaturiert
 10 29 – von Roggen, nicht denaturiert
+1102.
+
+Mehl von Roggen
+10 29
 20 11 – von Mais, nicht denaturiert
 30 11 – von Reis, nicht denaturiert
 90 10 – von Triticale, nicht denaturiert
-90 29 – von anderem Getreide,
-nicht denaturiert
-90 29 – von anderem Getreide,
-nicht denaturiert
+
 1102.
-Mehl von Roggen
-10 29
-1102.
+
 Mehl von Triticale
 90 10
+90 29 – von anderem Getreide,
+nicht denaturiert
+90 29 – von anderem Getreide,
+nicht denaturiert
 
 6
 
@@ -652,6 +655,8 @@ Biobetrieben
 
 zu technischen Zwecken
 zu technischen Zwecken
+zu Futterzwecken in
+Biobetrieben
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
@@ -659,27 +664,25 @@ zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 zu technischen Zwecken
+zu Futterzwecken in
+Biobetrieben
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 zu technischen Zwecken
-zu Futterzwecken in
-Biobetrieben
-zu Futterzwecken in
-Biobetrieben
 
 10.—
 
 26.––
 
 40.—
+29.––
 20.—
 20.—
 40.—
+32.––
 20.—
 19.50
-31.––
-32.––
 
 631.146.31
 

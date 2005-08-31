@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050801-fr-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 30 août 2005)
+du 20 septembre 1999 (Etat le 20 septembre 2005)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -165,8 +165,8 @@ du 30 juin 2004 (RO 2004 3381), du 30 août 2004 (RO 2004 4127), du 30 sept. 200
 (RO 2004 4349), du 28 oct. 2004 (RO 2004 4563), du 30 nov. 2004 (RO 2004 4969), du
 20 janv. 2005 (RO 2005 501), du 28 janv. 2005 (RO 2005 727), du 28 fév. 2005
 (RO 2005 1247), du 6 avril 2005 (RO 2005 1827), du 29 avril 2005 (RO 2005 2125), le
-ch. II de l’O du DFF du 21 juin 2005 (RO 2005 2509) et le ch. I de l’O du DFF du
-18 août 2005 (RO 2005 4237).
+ch. II de l’O du DFF du 21 juin 2005 (RO 2005 2509), le ch. I des O du DFF du
+18 août 2005 (RO 2005 4237) et du 31 août 2005 (RO 2005 4567).
 RS 632.10 annexe
 
 631.146.31
@@ -561,10 +561,10 @@ l’affouragement
 exempt
 2.—
 28.—
-29.––
+27.––
 1.85
 —.50
-7.50
+8.50
 
 —.60
 
@@ -698,7 +698,7 @@ pour usages techniques
 
 10.—
 40.—
-31.––
+29.––
 
 1102.
 
