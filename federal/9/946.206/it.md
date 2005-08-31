@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordinanza del 7 agosto 1990 che istituisce misure economiche nei confronti della Repubblica dell'Iraq"
 lang: "it"
-version: "2004-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20041110/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20041110-it-pdf-a.pdf"
+version: "2005-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20050901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Repubblica dell’Iraq1
 
 946.206
 
-del 7 agosto 1990 (Stato 9 novembre 2004)
+del 7 agosto 1990 (Stato 30 agosto 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -326,12 +326,18 @@ Allegato35
 Persone fisiche, imprese o enti interessati dalle misure previste
 nell’articolo 2
 Abbreviazioni
-ALIAS o A.K.A.: alias
+ALIAS o A.K.A.:
+
+alias
+
 DPOB:
 
-data e luogo di nascita
+data e luogo di nascita)
 
-NATIONALITY: nazionalità
+NATIONALITY:
+
+nazionalità
+
 1483 BASIS:
 
 funzione
@@ -354,12 +360,15 @@ DPOB:
 
 28 April 1937, al-Awja, Near Tikrit
 
-‫ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Named in 1483
+
+‫ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 (2)
 NAME:
@@ -370,20 +379,23 @@ DPOB:
 
 1965 or 1966, Baghdad
 
-‫ﻗﺼﻲ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
+
+Saddam’s second son; Oversaw Special Republican Guard,
+Special Security Organization, and Republican Guard
 
 35
 
 6
 
-Saddam’s second son; Oversaw Special Republican Guard,
-Special Security Organization, and Republican Guard
+‫ﻗﺼﻲ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 Introdotto dal n. II dell’O del 28 mag. 2003 (RU 2003 1887). Nuovo testo giusta il
-n. I dell’O del DFE del 22 giu. 2004 (RU 2004 3125).
+n. I dell’O del DFE del 18 ago. 2005 (RU 2005 4325).
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
 
@@ -400,7 +412,10 @@ DPOB:
 
 ‫ﻋﺪي ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Saddam’s Eldest Son; Leader Of Paramilitary Organization
@@ -421,12 +436,15 @@ DPOB:
 
 Circa 1957, al-Awja, near Tikrit
 
-‫ﻋﺎﺑﺪ ﺣﺎﻣﺪ ﻣﺤﻤﻮد اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Saddam’s Presidential Secretary and Key Advisor
+
+‫ﻋﺎﺑﺪ ﺣﺎﻣﺪ ﻣﺤﻤﻮد اﻟﺘﻜﺮﻳﺘﻲ‬
 
 (5)
 NAME:
@@ -441,13 +459,16 @@ DPOB:
 
 1943, al-Awja, Near Tikrit, Iraq
 
-‫ﻋﻠﻲ ﺣﺴﻦ اﻟﻤﺠﻴﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Presidential Advisor and Senior Member of Revolutionary
 Command Council
+
+‫ﻋﻠﻲ ﺣﺴﻦ اﻟﻤﺠﻴﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 (6)
 NAME:
@@ -463,12 +484,16 @@ DPOB:
 
 1942, al-Dur
 
-‫ﻋﺰت اﺑﺮاهﻴﻢ اﻟﺪوري‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Deputy Commander-in-Chief of Iraqi Military, Deputy Secretary, Ba’th Party Regional Command, Vice Chairman, Revolutionary Command Council
+
+‫ﻋﺰت اﺑﺮاهﻴﻢ اﻟﺪوري‬
+
 7
 
 946.206
@@ -486,7 +511,10 @@ c. 1962, al-Awja, near Tikrit
 
 ‫هﺎﻧﻲ ﻋﺒﺪ اﻟﻠﻄﻴﻒ ﻃﻠﻔﺎح اﻟﺘﻜﺮﻳﺘﻲ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 #2 in Special Security Organization
@@ -500,14 +528,17 @@ DPOB:
 
 1941 or 1945, An Nasiriyah
 
-‫ﻋﺰﻳﺰ ﺻﺎﻟﺢ اﻟﻨﻮﻣﺎن‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
-Ba’th Party Regional Command Chairman; Former Governor of
-Karbala and An Najaf; Former Minister of Agriculture and
+Ba’th Party Regional Command Chairman; Former Governor
+of Karbala and An Najaf; Former Minister of Agriculture and
 Agrarian Reform (1986–1987)
+
+‫ﻋﺰﻳﺰ ﺻﺎﻟﺢ اﻟﻨﻮﻣﺎن‬
 
 (9)
 NAME:
@@ -518,19 +549,20 @@ DPOB:
 
 1938, Babylon, Babil
 
-‫ﻣﺤﻤﺪ ﺣﻤﺰة زﺑﻴﺪي‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Former Prime Minister
 
-(10)
-Kamal Mustafa Abdallah
+‫ﻣﺤﻤﺪ ﺣﻤﺰة زﺑﻴﺪي‬
 
+(10)
 NAME:
 
-‫آﻤﺎل ﻣﺼﻄﻔﻰ ﻋﺒﺪ اﷲ‬
+Kamal Mustafa Abdallah
 
 ALIAS:
 
@@ -540,13 +572,18 @@ DPOB:
 
 1952 or 4 May 1955, Tikrit
 
-NATIONALITY: Iraq
-1483 BASIS:
+‫آﻤﺎل ﻣﺼﻄﻔﻰ ﻋﺒﺪ اﷲ‬
 
-8
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
 
 Republican Guard Secretary; Led Special Republican Guards
 and commanded both Republican Guard Corps
+
+8
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
 
@@ -565,12 +602,15 @@ DPOB:
 
 1960, Salah al-Din
 
-‫ﺑﺮزان ﻋﺒﺪ اﻟﻐﻔﻮر ﺳﻠﻴﻤﺎن ﻣﺠﻴﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Commander, Special Republican Guard
+
+‫ﺑﺮزان ﻋﺒﺪ اﻟﻐﻔﻮر ﺳﻠﻴﻤﺎن ﻣﺠﻴﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 (12)
 NAME:
@@ -583,11 +623,13 @@ c. 1946 or 1949 or 1960, Salah al-Din or al-Awja near Tikrit
 
 ‫ﻣﺰاﺣﻢ ﺻﻌﺐ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
-Led Iraq’s Air Defense Forces; Deputy Director of Organization
-Military in Industrialization
+Led Iraq’s Air Defense Forces; Deputy Director of Organization Military in Industrialization
 
 (13)
 NAME:
@@ -600,7 +642,10 @@ DPOB:
 
 ‫إﺑﺮاهﻴﻢ أﺣﻤﺪ ﻋﺒﺪ اﻟﺴﺘﺎر ﻣﺤﻤﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Armed Forces Chief Of Staff
@@ -620,7 +665,10 @@ DPOB:
 
 1953, Ramadi
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Republican Guard Chief Of Staff
@@ -642,7 +690,10 @@ c. 1954, Tikrit
 
 ‫راﻓﻲ ﻋﺒﺪ اﻟﻠﻄﻴﻒ ﻃﻠﻔﺎح اﻟﺘﻜﺮﻳﺘﻲ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Director Of Directorate Of General Security
@@ -656,13 +707,16 @@ DPOB:
 
 1950, Tikrit
 
-‫ﻃﺎهﺮ ﺟﻠﻴﻞ ﺣﺒﻮش اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Director Of Iraqi Intelligence Services; Head Of Directorate Of
-General Security 1997–1999
+General Security 1997–99
+
+‫ﻃﺎهﺮ ﺟﻠﻴﻞ ﺣﺒﻮش اﻟﺘﻜﺮﻳﺘﻲ‬
 
 (17)
 NAME:
@@ -677,12 +731,15 @@ DPOB:
 
 1950, Bayji, Salah al-Din Governorate
 
-‫ﺣﺎﻣﺪ رﺟﺎ ﺻﻼح اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Air Force Commander
+
+‫ﺣﺎﻣﺪ رﺟﺎ ﺻﻼح اﻟﺘﻜﺮﻳﺘﻲ‬
 
 (18)
 NAME:
@@ -693,15 +750,18 @@ DPOB:
 
 c. 1941, ar-Rashidiyah, suburb of Baghdad
 
-‫ﻟﻄﻴﻒ ﻧﺼﻴﻒ ﺟﺎﺳﻢ اﻟﺪﻟﻴﻤﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
+
+Ba’th Party Military Bureau Deputy Chairman; Labor and
+Social Affairs Minister (1993–96)
 
 10
 
-Ba,th Party Military Bureau Deputy Chairman; Labor and Social
-Affairs Minister (1993–1996)
+‫ﻟﻄﻴﻒ ﻧﺼﻴﻒ ﺟﺎﺳﻢ اﻟﺪﻟﻴﻤﻲ‬
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
 
@@ -718,7 +778,10 @@ c. 1957 or 14 March 1942, either Mosul or Baghdad
 
 ‫ﻋﺒﺪ اﻟﺘﻮاب ﻣﻼ ﺣﻮﻳﺶ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Deputy Prime Minister; Director of Organization Of Military
@@ -735,7 +798,10 @@ c. 1938, Mosul
 
 ‫ﻃﻪ ﻳﺎﺳﻴﻦ رﻣﻀﺎن اﻟﺠﺰراوي‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Vice President since 1991
@@ -747,15 +813,8 @@ Rukan Razuki Abd-al-Ghafur Sulaiman Al-Tikriti
 
 ALIAS:
 
-Rukan
-Abdal-Ghaffur
-Sulayman
-al-Majid;
-Rukan
-Razuqi
-Abd
-al-Ghafur
-Al-Majid;
+Rukan Abdal-Ghaffur Sulayman al-Majid;
+Rukan Razuqi Abd al-Ghafur Al-Majid;
 Rukan Abd al-Ghaffur al-Majid Al-Tikriti Abu Walid;
 
 DPOB:
@@ -764,7 +823,10 @@ DPOB:
 
 ‫روآﺎن رزوﻗﻲ ﻋﺒﺪ اﻟﻐﻔﺎر ﺳﻠﻴﻤﺎن اﻟﺘﻜﺮﻳﺘﻲ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Head Of Tribal Affairs Office in Presidential Office
@@ -778,12 +840,15 @@ DPOB:
 
 4 May 1955, al-Samnah, near Tikrit
 
-‫ﺟﻤﺎل ﻣﺼﻄﻔﻰ ﻋﺒﺪ اﷲ ﺳﻠﻄﺎن اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Deputy Head of Tribal Affairs in Presidential Office
+
+‫ﺟﻤﺎل ﻣﺼﻄﻔﻰ ﻋﺒﺪ اﷲ ﺳﻠﻄﺎن اﻟﺘﻜﺮﻳﺘﻲ‬
 
 11
 
@@ -802,7 +867,10 @@ DPOB:
 
 ‫ﻣﺰﺑﺎن ﺧﻀﺮ هﺎدي‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Member, Ba’th Party Regional Command and Revolutionary
@@ -819,7 +887,10 @@ DPOB:
 
 ‫ﻃﻪ ﻣﺤﻲ اﻟﺪﻳﻦ ﻣﻌﺮوف‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Vice President, Revolutionary Command Council
@@ -839,7 +910,10 @@ DPOB:
 
 1 July 1936, Mosul or Baghdad
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Deputy Prime Minister;
@@ -861,14 +935,17 @@ DPOB:
 
 1954, Tikrit
 
-‫وﻟﻴﺪ ﺣﺎﻣﺪ ﺗﻮﻓﻴﻖ اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
+
+Governor of Basrah
 
 12
 
-Governor of Basrah
+‫وﻟﻴﺪ ﺣﺎﻣﺪ ﺗﻮﻓﻴﻖ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
 
@@ -885,7 +962,10 @@ DPOB:
 
 ‫ﺳﻠﻄﺎن هﺎﺷﻢ أﺣﻤﺪ اﻟﻄﺎﺋﻲ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Minister of Defense
@@ -899,12 +979,15 @@ DPOB:
 
 1934, Diyala
 
-‫ﺣﻜﻤﺖ ﻣﺰﺑﺎن إﺑﺮاهﻴﻢ اﻟﻌﺰاوي‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Deputy Prime Minister and Finance Minister
+
+‫ﺣﻜﻤﺖ ﻣﺰﺑﺎن إﺑﺮاهﻴﻢ اﻟﻌﺰاوي‬
 
 (29)
 NAME:
@@ -917,7 +1000,10 @@ DPOB:
 
 ‫ﻣﺤﻤﻮد ذﻳﺎب اﻷﺣﻤﺪ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Minister of Interior
@@ -931,13 +1017,16 @@ DPOB:
 
 c. 1942, Rawah
 
-‫ﻋﻴﺎد ﻓﺘﻴﺢ ﺧﻠﻴﻔﺔ اﻟﺮاوي‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Chief Of Staff, Quds Force, 2001–2003; Former Governor of
 Baghdad and Ta’mim
+
+‫ﻋﻴﺎد ﻓﺘﻴﺢ ﺧﻠﻴﻔﺔ اﻟﺮاوي‬
 
 (31)
 NAME:
@@ -948,12 +1037,15 @@ DPOB:
 
 c. 1948
 
-‫زهﻴﺮ ﻃﺎﻟﺐ ﻋﺒﺪ اﻟﺴﺘﺎر اﻟﻨﻘﻴﺐ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Director, Military Intelligence
+
+‫زهﻴﺮ ﻃﺎﻟﺐ ﻋﺒﺪ اﻟﺴﺘﺎر اﻟﻨﻘﻴﺐ‬
 
 13
 
@@ -972,11 +1064,15 @@ DPOB:
 
 ‫ﻋﺎﻣﺮ ﺣﻤﻮدي ﺣﺴﻦ اﻟﺴﻌﺪي‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
-Presidential Scientific Advisor; Senior Deputy, Organization Of
-Military Industrialization, 1988–1991; Former President, Technical Corps For Special Projects.
+Presidential Scientific Advisor; Senior Deputy, Organization
+Of Military Industrialization, 1988–1991; Former President,
+Technical Corps For Special Projects.
 
 PASSPORTS:
 
@@ -1018,13 +1114,16 @@ DPOB:
 
 1939, Baghdad
 
-‫ﻋﺎﻣﺮ راﺷﺪ ﻣﺤﻤﺪ اﻟﻌﺒﻴﺪي‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Minister Of Oil, 1996–2003; Head, Organization Of Military
 Industrialization, early 1990s.
+
+‫ﻋﺎﻣﺮ راﺷﺪ ﻣﺤﻤﺪ اﻟﻌﺒﻴﺪي‬
 
 (34)
 NAME:
@@ -1037,12 +1136,15 @@ DPOB:
 
 ‫ﺣﺴﺎم ﻣﺤﻤﺪ أﻣﻴﻦ اﻟﻴﺎﺳﻴﻦ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
-14
-
 Head, National Monitoring Directorate
+
+14
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
 
@@ -1057,12 +1159,15 @@ DPOB:
 
 1947 or 1949, al-Anbar Governate
 
-‫ﻣﺤﻤﺪ ﻣﻬﺪي اﻟﺼﺎﻟﺢ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Minister Of Trade, 1987–2003; Chief, Presidential Office, mid1980s
+
+‫ﻣﺤﻤﺪ ﻣﻬﺪي اﻟﺼﺎﻟﺢ‬
 
 (36)
 NAME:
@@ -1075,12 +1180,14 @@ DPOB:
 
 ‫ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
-Presidential Advisor; Director Of General Security, early 1990s;
-Chief, Iraqi Intelligence Services, 1990–1991; Half-Brother of
-Saddam Hussein
+Presidential Advisor; Director Of General Security, early
+1990s; Chief, Iraqi Intelligence Services, 1990–1991; HalfBrother of Saddam Hussein
 
 (37)
 NAME:
@@ -1097,7 +1204,10 @@ DPOB:
 
 1952, Tikrit
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Presidential Advisor; Minister Of Interior, Early 1990s; HalfBrother of Saddam Hussein
@@ -1113,11 +1223,14 @@ DPOB:
 
 ‫ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
-Presidential Advisor; Permanent Representative to UN (Geneva),
-1989–1998; Head, Iraqi Intelligence Services, early 1980s; HalfBrother of Saddam Hussein
+Presidential Advisor; Permanent Representative to UN (Geneva), 1989–1998; Head, Iraqi Intelligence Services, early 1980s;
+Half-Brother of Saddam Hussein
 
 15
 
@@ -1136,7 +1249,10 @@ DPOB:
 
 ‫هﺪى ﺻﺎﻟﺢ ﻣﻬﺪي ﻋﻤﺎش‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Member, Ba’th Party Regional Command; Head, Biological
@@ -1155,7 +1271,10 @@ DPOB:
 
 ‫ﻋﺒﺪ اﻟﺒﺎﻗﻲ ﻋﺒﺪ اﻟﻜﺮﻳﻢ ﻋﺒﺪ اﷲ اﻟﺴﻌﺪون‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, Diyala Deputy
@@ -1173,10 +1292,13 @@ DPOB:
 
 ‫ﻣﺤﻤﺪ زﻣﺎم ﻋﺒﺪ اﻟﺮزاق اﻟﺴﻌﺪون‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
-Ba’th Party Regional Command Chairman, At- Tamin; Minister
+Ba’th Party Regional Command Chairman, At-Tamin; Minister
 Of Interior, 1995–2001
 
 (42)
@@ -1190,16 +1312,19 @@ DPOB:
 
 ‫ﺳﻤﻴﺮ ﻋﺒﺪ اﻟﻌﺰﻳﺰ اﻟﻨﺠﻢ‬
 
-NATIONALITY: Iraq
-1483 BASIS:
+NATIONALITY:
 
-16
+Iraq
+
+1483 BASIS:
 
 Ba’th Party Regional Command Chairman, East Baghdad;
 
-946.206
+16
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 (43)
 NAME:
@@ -1208,9 +1333,7 @@ Humam Abd-al-Khaliq Abd-al-Ghafur
 
 ALIAS:
 
-Humam
-’Abd
-al-Khaliq
+Humam ’Abd al-Khaliq ’Abd al-Rahman;
 Humam ’Abd-al-Khaliq Rashid
 
 DPOB:
@@ -1219,11 +1342,10 @@ DPOB:
 
 ‫هﻤﺎم ﻋﺒﺪ اﻟﺨﺎﻟﻖ ﻋﺒﺪ اﻟﻐﻔﻮر‬
 
-’Abd
+NATIONALITY:
 
-al-Rahman;
+Iraq
 
-NATIONALITY: Iraq
 1483 BASIS:
 
 Minister Of Higher Education and Research, 1992–1997,
@@ -1239,21 +1361,25 @@ NAME:
 
 Yahia Abdallah Al-Ubaidi
 
-‫ﻳﺤﻴﻰ ﻋﺒﺪ اﷲ اﻟﻌﺒﻴﺪي‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, al-Basrah
+
+‫ﻳﺤﻴﻰ ﻋﺒﺪ اﷲ اﻟﻌﺒﻴﺪي‬
 
 (45)
 NAME:
 
 Nayif Shindakh Thamir Ghalib
 
-‫ﻧﺎﻳﻒ ﺷﻨﺪاخ ﺛﺎﻣﺮ ﻏﺎﻟﺐ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, An-Najaf; Member,
@@ -1262,6 +1388,8 @@ Iraqi National Assembly;
 NOTE:
 
 Died in 2003
+
+‫ﻧﺎﻳﻒ ﺷﻨﺪاخ ﺛﺎﻣﺮ ﻏﺎﻟﺐ‬
 
 (46)
 NAME:
@@ -1274,7 +1402,10 @@ DPOB:
 
 ‫ﺳﻴﻒ اﻟﺪﻳﻦ اﻟﻤﺸﻬﺪاﻧﻲ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, Al-Muthanna
@@ -1298,13 +1429,16 @@ DPOB:
 
 1944, Dujail
 
-‫ﻓﺎﺿﻞ ﻣﺤﻤﻮد ﻏﺮﻳﺐ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, Babil; Chairman,
 General Federation of Iraqi Trade Unions
+
+‫ﻓﺎﺿﻞ ﻣﺤﻤﻮد ﻏﺮﻳﺐ‬
 
 (48)
 NAME:
@@ -1313,7 +1447,10 @@ Muhsin Khadr Al-Khafaji
 
 ‫ﻣﺤﺴﻦ ﺧﻀﺮ اﻟﺨﻔﺎﺟﻲ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, al-Qadisyah
@@ -1325,10 +1462,13 @@ Rashid Taan Kathim
 
 ‫رﺷﻴﺪ ﻃﻌﺎن آﺎﻇﻢ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
-Ba’th Party Regional Command Chairman, al- Anbar
+Ba’th Party Regional Command Chairman, al-Anbar
 
 (50)
 NAME:
@@ -1345,7 +1485,10 @@ DPOB:
 
 ‫ﻋﻜﻠﺔ ﻋﺒﺪ ﺻﻜﺮ اﻟﻘﺒﻴﺴﻲ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, Maysan
@@ -1359,14 +1502,17 @@ DPOB:
 
 1944, Baghdad
 
-‫ﻏﺎزي ﺣﻤﻮد اﻟﻌﺒﻴﺪي‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
+
+Ba’th Party Regional Command Chairman, Wasit
 
 18
 
-Ba’th Party Regional Command Chairman, Wasit
+‫ﻏﺎزي ﺣﻤﻮد اﻟﻌﺒﻴﺪي‬
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
 
@@ -1383,7 +1529,10 @@ DPOB:
 
 ‫ﻋﺎدل ﻋﺒﺪ اﷲ ﻣﻬﺪي‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, Dhi-Qar; Former
@@ -1394,13 +1543,16 @@ NAME:
 
 Qaid Hussein Al-Awadi
 
-‫ﻗﺎﺋﺪ ﺣﺴﻴﻦ اﻟﻌﻮادي‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, Ninawa; Former
 Governor of An-Najaf, c. 1998–2002
+
+‫ﻗﺎﺋﺪ ﺣﺴﻴﻦ اﻟﻌﻮادي‬
 
 (54)
 NAME:
@@ -1411,12 +1563,15 @@ ALIAS:
 
 Dr. Fnu Mnu Khamis
 
-‫ﺧﻤﻴﺲ ﺳﺮﺣﺎن اﻟﻤﺤﻤﺪ‬
+NATIONALITY:
 
-NATIONALITY: Iraq
+Iraq
+
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, Karbala
+
+‫ﺧﻤﻴﺲ ﺳﺮﺣﺎن اﻟﻤﺤﻤﺪ‬
 
 (55)
 NAME:
@@ -1429,7 +1584,10 @@ DPOB:
 
 ‫ﺳﻌﺪ ﻋﺒﺪ اﻟﻤﺠﻴﺪ اﻟﻔﻴﺼﻞ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, Salah Ad-Din;
@@ -1452,16 +1610,18 @@ DPOB:
 
 ‫ﺳﺎﺟﺪة ﺧﻴﺮ اﷲ ﻃﻠﻔﺎح‬
 
-NATIONALITY: Iraq
+NATIONALITY:
+
+Iraq
+
 1483 BASIS:
 
-Wife of Saddam Hussein (listed above). Sajida Khayrallah Tilfah
-is Saddam Hussein’s first wife and cousin who bore him five
-children (he currently has at least six children), including Qusay
-Saddam Hussein and Uday Saddam Hussein, both of whom
-occupied senior positions in the former Iraqi regime. She is
-Saddam Hussein’s only officially recognized wife (Saddam
-Hussein currently has at least two wives).
+Wife of Saddam Hussein (listed above). Sajida Khayrallah
+Tilfah is Saddam Hussein’s first wife and cousin who bore him
+five children (he currently has at least six children), including
+Qusay Saddam Hussein and Uday Saddam Hussein, both of
+whom occupied senior positions in the former Iraqi regime.
+She is Saddam Hussein’s only officially recognized wife (Saddam Hussein currently has at least two wives).
 
 (57)
 NAME:
@@ -1472,9 +1632,10 @@ DPOB:
 
 1967, Iraq
 
-‫رﻏﺪ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraqi
+Iraqi
+
 1483 BASIS:
 
 Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
@@ -1483,6 +1644,8 @@ Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
 ADDRESS:
 
 Amman, Jordan
+
+‫رﻏﺪ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 (58)
 NAME:
@@ -1495,7 +1658,10 @@ DPOB:
 
 ‫رﻧﺎ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-NATIONALITY: Iraqi
+NATIONALITY:
+
+Iraqi
+
 1483 BASIS:
 
 Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
@@ -1504,12 +1670,6 @@ Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
 ADDRESS:
 
 Amman, Jordan
-
-20
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 (59)
 NAME:
@@ -1520,13 +1680,22 @@ DPOB:
 
 1972, Iraq
 
-‫ﺣﻼ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraqi
+Iraqi
+
 1483 BASIS:
 
 Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
 (listed above)
+
+20
+
+‫ﺣﻼ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 (60)
 NAME:
@@ -1541,16 +1710,20 @@ DPOB:
 
 1946, Baghdad, Iraq
 
-‫ﺳﻤﻴﺮة اﻟﺸﺎهﺒﻨﺪر‬
+NATIONALITY:
 
-NATIONALITY: Iraqi
+Iraqi
+
 1483 BASIS:
 
 Wife of Saddam Hussein (listed above). Samira Shanbandar is
 Saddam Hussein’s second wife and mother to his third son. Her
 status as Saddam Hussein’s wife only became widely known
 after Uday Saddam Hussein publicly murdered the man he held
-responsible for Saddam Hussein’s introduction to Samira Shahbandar.
+responsible for Saddam Hussein’s introduction to Samira
+Shahbandar.
+
+‫ﺳﻤﻴﺮة اﻟﺸﺎهﺒﻨﺪر‬
 
 (61)
 NAME:
@@ -1567,16 +1740,13 @@ DPOB:
 
 1980 or 1983, Iraq
 
-NATIONALITY: Iraqi
+NATIONALITY:
+
+Iraqi
+
 1483 BASIS:
 
 Son of Samira Shahbandar and Saddam Hussein (listed above)
-
-21
-
-946.206
-
-Commercio con l'estero
 
 (62)
 NAME:
@@ -1587,19 +1757,27 @@ DPOB:
 
 2 November 1972
 
-‫ﻣﺤﻤﺪ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraqi
+Iraqi
+
 1483 BASIS:
 
-Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan
-Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein, was a
-former presidential advisor and Iraqi Ambassador to the United
-Nations.]
+Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein,
+was a former presidential advisor and Iraqi Ambassador to the
+United Nations.]
 
 ADDRESS:
 
 Geneva, Switzerland
+
+‫ﻣﺤﻤﺪ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+
+21
+
+946.206
+
+Commercio con l'estero
 
 (63)
 NAME:
@@ -1612,13 +1790,15 @@ DPOB:
 
 ‫ﺳﺠﺎ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-NATIONALITY: Iraqi
+NATIONALITY:
+
+Iraqi
+
 1483 BASIS:
 
-Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan
-Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein, was a
-former presidential advisor and Iraqi Ambassador to the United
-Nations.]
+Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein,
+was a former presidential advisor and Iraqi Ambassador to the
+United Nations.]
 
 ADDRESS:
 
@@ -1633,25 +1813,21 @@ DPOB:
 
 18 April 1981
 
-‫ﻋﻠﻲ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraqi
+Iraqi
+
 1483 BASIS:
 
-Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan
-Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein, was a
-former presidential advisor and Iraqi Ambassador to the United
-Nations.]
+Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein,
+was a former presidential advisor and Iraqi Ambassador to the
+United Nations.]
 
 ADDRESS:
 
 Geneva, Switzerland
 
-22
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
+‫ﻋﻠﻲ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 (65)
 NAME:
@@ -1664,17 +1840,25 @@ DPOB:
 
 ‫ﻧﻮر ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-NATIONALITY: Iraqi
+NATIONALITY:
+
+Iraqi
+
 1483 BASIS:
 
-Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan
-Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein, was a
-former presidential advisor and Iraqi Ambassador to the United
-Nations.]
+Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein,
+was a former presidential advisor and Iraqi Ambassador to the
+United Nations.]
 
 ADDRESS:
 
 Geneva, Switzerland
+
+22
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 (66)
 NAME:
@@ -1687,13 +1871,15 @@ DPOB:
 
 ‫ﺧﻮﻟﺔ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-NATIONALITY: Iraqi
+NATIONALITY:
+
+Iraqi
+
 1483 BASIS:
 
-Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan
-Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein, was a
-former presidential advisor and Iraqi Ambassador to the United
-Nations.]
+Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein,
+was a former presidential advisor and Iraqi Ambassador to the
+United Nations.]
 
 ADDRESS:
 
@@ -1708,25 +1894,21 @@ DPOB:
 
 19 December 1980, or 19 January 1980
 
-‫ﺛﺮﻳﺎ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraqi
+Iraqi
+
 1483 BASIS:
 
-Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan
-Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein, was a
-former presidential advisor and Iraqi Ambassador to the United
-Nations.]
+Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein,
+was a former presidential advisor and Iraqi Ambassador to the
+United Nations.]
 
 ADDRESS:
 
 Iraq
 
-23
-
-946.206
-
-Commercio con l'estero
+‫ﺛﺮﻳﺎ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 (68)
 NAME:
@@ -1739,18 +1921,27 @@ Circa 1942, Al-Dur, Iraq
 
 ‫ﺟﻮهﺮ ﻣﺠﻴﺪ اﻟﺪوري‬
 
-NATIONALITY: Iraqi
+NATIONALITY:
+
+Iraqi
+
 1483 BASIS:
 
 Wife of Izzat Ibrahim Al-Duri (listed above). [Izzat Ibrahim
-Al-Duri, an immediate family member of Saddam Hussein, was
-a former Deputy Commander-in-Chief of the Iraqi armed forces,
-Deputy Secretary of the Ba’ath Party Regional Command and
-Vice Chairman of the Revolutionary Command Council.]
+Al-Duri, an immediate family member of Saddam Hussein,
+was a former Deputy Commander-in-Chief of the Iraqi armed
+forces, Deputy Secretary of the Ba’ath Party Regional Command and Vice Chairman of the Revolutionary Command
+Council.]
 
 ADDRESS:
 
 Iraq
+
+23
+
+946.206
+
+Commercio con l'estero
 
 (69)
 NAME:
@@ -1763,14 +1954,17 @@ Circa 1967, Kirkuk, Iraq
 
 ‫ﺳﻨﺪس ﻋﺒﺪ اﻟﻐﻔﻮر‬
 
-NATIONALITY: Iraqi
+NATIONALITY:
+
+Iraqi
+
 1483 BASIS:
 
 Wife of Izzat Ibrahim Al-Duri (listed above). [Izzat Ibrahim
-Al-Duri, an immediate family member of Saddam Hussein, was
-a former Deputy Commander-in-Chief of the Iraqi armed forces,
-Deputy Secretary of the Ba’ath Party Regional Command and
-Vice Chairman of the Revolutionary Command Council.]
+Al-Duri, an immediate family member of Saddam Hussein,
+was a former Deputy Commander-in-Chief of the Iraqi armed
+forces, Deputy Secretary of the Ba’ath Party Regional Command and Vice Chairman of the Revolutionary Command
+Council.]
 
 ADDRESS:
 
@@ -1785,26 +1979,23 @@ DPOB:
 
 Circa 1965, Al-Dur, Iraq
 
-‫ﻧﻀﺎل اﻟﺮﺑﻴﻌﻲ‬
+NATIONALITY:
 
-NATIONALITY: Iraqi
+Iraqi
+
 1483 BASIS:
 
 Wife of Izzat Ibrahim Al-Duri (listed above). [Izzat Ibrahim
-Al-Duri, an immediate family member of Saddam Hussein, was
-a former Deputy Commander-in-Chief of the Iraqi armed forces,
-Deputy Secretary of the Ba’ath Party Regional Command and
-Vice Chairman of the Revolutionary Command Council.]
+Al-Duri, an immediate family member of Saddam Hussein,
+was a former Deputy Commander-in-Chief of the Iraqi armed
+forces, Deputy Secretary of the Ba’ath Party Regional Command and Vice Chairman of the Revolutionary Command
+Council.]
 
 ADDRESS:
 
 Iraq
 
-24
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
+‫ﻧﻀﺎل اﻟﺮﺑﻴﻌﻲ‬
 
 (71)
 NAME:
@@ -1817,18 +2008,27 @@ Circa 1974
 
 ‫اﻧﺘﺼﺎر اﻟﻌﺒﻴﺪي‬
 
-NATIONALITY: Iraqi
+NATIONALITY:
+
+Iraqi
+
 1483 BASIS:
 
 Wife of Izzat Ibrahim Al-Duri (listed above). [Izzat Ibrahim
-Al-Duri, an immediate family member of Saddam Hussein, was
-a former Deputy Commander-in-Chief of the Iraqi armed forces,
-Deputy Secretary of the Ba’ath Party Regional Command and
-Vice Chairman of the Revolutionary Command Council.]
+Al-Duri, an immediate family member of Saddam Hussein,
+was a former Deputy Commander-in-Chief of the Iraqi armed
+forces, Deputy Secretary of the Ba’ath Party Regional Command and Vice Chairman of the Revolutionary Command
+Council.]
 
 ADDRESS:
 
 Iraq
+
+24
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 (72)
 NAME:
@@ -1894,12 +2094,6 @@ No. H0044232 (Iraqi)
 
 [See entity no. 199 under the list of entities]
 
-25
-
-946.206
-
-Commercio con l'estero
-
 (75)
 NAME:
 
@@ -1924,17 +2118,25 @@ Munir Al Qubaysi
 
 ALIAS:
 
-Munir Al-Kubaysi; Muneer Al-Kubaisi; Munir Mamduh Awad;
-Munir A. Awad
+Munir Al-Kubaysi; Muneer Al-Kubaisi; Munir Mamduh Awad; Munir A. Awad
 
 ADDRESS:
 
 Syria
 
-NATIONALITY: Iraqi
+NATIONALITY:
+
+Iraqi
+
 1483 BASIS:
 
 [See entity no. 204 under the list of entities]
+
+25
+
+946.206
+
+Commercio con l'estero
 
 (77)
 NAME:
@@ -1949,15 +2151,18 @@ DPOB:
 
 6 June 1964, Iraq
 
-‫أﺻﻴﻞ ﺳﺎﻣـﻲ ﻣﺤﻤﺪ ﻣﺎﺿـﻲ ﻃﺒـﺮﻩ‬
+NATIONALITY:
 
-NATIONALITY: Iraqi
+Iraqi
+
 1483 BASIS:
 
 Served as a key assistant to Uday Saddam Hussein at the Iraqi
 Olympic Committee and was responsible for handling many of
 Uday Saddam Hussein’s domestic and international financial
 transactions
+
+‫أﺻﻴﻞ ﺳﺎﻣـﻲ ﻣﺤﻤﺪ ﻣﺎﺿـﻲ ﻃﺒـﺮﻩ‬
 
 (78)
 NAME:
@@ -1975,17 +2180,14 @@ DPOB:
 
 1952
 
-NATIONALITY: Iraqi
-1483 BASIS:
+NATIONALITY:
 
-26
+Iraqi
+
+1483 BASIS:
 
 Served as Uday Saddam Hussein’s chief of staff and worked at
 the Iraqi Olympic Committee
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 (79)
 NAME:
@@ -1994,7 +2196,7 @@ Sahir Berhan
 
 ALIAS:
 
-Dr. Sahir Barhan
+Dr. Sahir Barman
 
 ‫اﻟﺪآﺘﻮر ﺳﺎهــﺮ ﺑﺮهــﺎن‬
 Saher Burhan Al-Deen
@@ -2004,7 +2206,10 @@ DPOB:
 
 1967
 
-NATIONALITY: Iraqi
+NATIONALITY:
+
+Iraqi
+
 ADDRESS:
 
 Baghdad, Iraq; United Arab Emirates (possibly)
@@ -2012,7 +2217,14 @@ Baghdad, Iraq; United Arab Emirates (possibly)
 1483 BASIS:
 
 Board member on three Iraqi companies controlled by Uday
-Saddam Hussein and was a member of the Iraqi Olympic Committee’s executive office.
+Saddam Hussein and was a member of the Iraqi Olympic
+Committee’s executive office.
+
+26
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 (80)
 NAME:
@@ -2024,29 +2236,28 @@ ALIAS:
 Maki Hamudat
 
 ‫ﻣﻜــﻲ ﻣﺼﻄﻔــﻰ ﺣﻤـﻮدة‬
-
 Mackie Hmodat
 General Maki Al-Hamadat
 Macki Hamoudat Mustafa
+
 DPOB:
 
 Circa 1934
 
-NATIONALITY: Iraqi
+NATIONALITY:
+
+Iraqi
+
 ADDRESS:
 
 Mosul, Iraq
 
 1483 BASIS:
 
-Served as a deputy to Uday Saddam Hussein on the Iraqi Olympic Committee and was the general finance officer in charge
-of the budget of the Fedayeen Saddam, a paramilitary organization headed by Uday Saddam Hussein
-
-27
-
-946.206
-
-Commercio con l'estero
+Served as a deputy to Uday Saddam Hussein on the Iraqi
+Olympic Committee and was the general finance officer in
+charge of the budget of the Fedayeen Saddam, a paramilitary
+organization headed by Uday Saddam Hussein
 
 (81)
 NAME:
@@ -2061,7 +2272,10 @@ Rudi Slaiwah
 Rudi Untaywan Slaywah
 Rudi Saliwa
 
-NATIONALITY: Iraqi
+NATIONALITY:
+
+Iraqi
+
 1483 BASIS:
 
 In addition to serving as Uday Saddam Hussein’s partner in an
@@ -2070,6 +2284,12 @@ in Uday Saddam Hussein’s illicit alcohol and cigarette distribution monopolies
 alcohol vendors were required to make extortion payments to
 Slewa in order to conduct business. Slewa paid Uday Saddam
 Hussein approximately $1.5 million per month from the proceeds of this racketeering scheme.
+
+27
+
+946.206
+
+Commercio con l'estero
 
 (82)
 NAME:
@@ -2080,27 +2300,441 @@ DPOB:
 
 1954
 
-‫ﻧﺒﻴــﻞ ﻓﻴﻜﺘــﻮر آــﺮم‬
+NATIONALITY:
 
-NATIONALITY: Lebanese
+Lebanese
+
 ADDRESS:
 
 – C/o Trading and Transport Services, Al-Razi Medical Complex, abal Al-Hussein, Amman, Jordan
+
+‫ﻧﺒﻴــﻞ ﻓﻴﻜﺘــﻮر آــﺮم‬
+
 – C/o Alfa Company Limited for International Trading and
 Marketing, P.O. Box 910606, Amman 11191, Jordan
+1483 BASIS:
+
+Nabil Karam played a key role in Uday Saddam Hussein’s
+cigarette smuggling and racketeering activities, in addition to
+serving as the director of Trading and Transport Services, Ltd.,
+and Alpha Company Ltd. for International Trading and Marketing, two companies that managed many of Uday Saddam
+Hussein’s illegal enterprises.
+
+(83)
+NAME:
+
+Muhammad Yunis Ahmad
+
+ALIAS:
+
+Muhammad Yunis Al-Ahmed;
+
+‫ﻣﺤﻤﺪ ﻳﻮﻧﺲ أﺣﻤﺪ‬
+
+Muhammad Yunis Ahmed;
+Muhammad Yunis Ahmad Al-Badrani;
+Muhammad Yunis Ahmed Al-Moali
+DPOB:
+
+1949, Al-Mowall, Mosul, Iraq
+
+NATIONALITY:
+
+Iraqi
+
+ADDRESSES:
+
+– Al-Dawar Street, Bludan, Syria;
+– Damascus, Syria;
+– Mosul, Iraq;
+– Wadi Al-Hawi, Iraq;
+– Dubai, United Arab Emirates;
+– Al-Hasaka, Syria
 
 1483 BASIS:
 
 28
 
-Nabil Karam played a key role in Uday Saddam Hussein’s
-cigarette smuggling and racketeering activities, in addition to
-serving as the director of Trading and Transport Services, Ltd.,
-and Alpha Company Ltd. for International Trading and Marketing, two companies that managed many of Uday Saddam Hussein’s illegal enterprises.
+According to information available to the Governments of Iraq
+and the United States, Muhammad Yunis Ahmad served as the
+Governor of the Al-Muthana Governorate prior to the 1990
+Gulf War. After the Gulf War, he was promoted to become a
+senior Ba’ath Party official in Northern Iraq. Mr. Ahmad is a
+former Ba’ath Party regional command member and was
+responsible for party activities in the Salah Ad Din, the Al-
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
+
+Ta’mim and the Al-Sulaymaniyah Governorates. He held this
+position until the fall of the Saddam regime in 2003.
+Mr. Ahmad is also reported to have a close working relationship with Izzat Ibrahim Al-Duri, who is listed in the annex to
+United States Executive Order 13315 and placed as number six
+on this list (see above), and who allegedly served as his second
+in-command. Following the Coalition Provisional Authority’s
+disestablishment of the Iraqi Ba’ath Party after Operation Iraqi
+Freedom, the Party began to reconstitute itself under a new
+leadership. According to information available to the Governments of Iraq and the United States, the reconstituted Iraqi
+Ba’ath Party was allegedly operating with Mr. Al-Duri as the
+head of the Party and Mr. Ahmad as his deputy. Recently he
+was elected General Secretary of the reconstituted Ba’ath
+Party. Iraqi and United States Government information also
+indicates that Mr. Al-Duri headed the military wing of an antiCoalition group formed after the fall of the Saddam regime,
+while Mr. Ahmad ran the political wing of the group.
+(84)
+NAME:
+
+Yasir Sabawi Ibrahim Hasan Al-Tikriti
+
+ALIAS:
+
+Yassir Sabawi Ibrahim Hasan Al-Tikriti;
+
+‫ﻳﺎﺳﺮ ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+Yasser Sabawi Ibrahim Hasan Al-Tikriti;
+Yasir Sab’awi Ibrahim Hasan Al-Tikriti;
+Yasir Sabawi Ibrahim Hassan Al-Tikriti
+
+DPOB:
+
+15 May 1968, Al-Owja, Iraq
+
+NATIONALITY:
+
+Iraqi
+
+ADDRESSES:
+
+- Mosul, Iraq;
+- Az Zabadani, Syria
+
+1483 BASIS:
+
+ALIAS:
+
+Ali Thafir Abdallah
+
+DPOB:
+
+1970, Baghdad, Iraq
+
+PASSPORT:
+
+No. 284158, expires 21 August 2005 (Iraq)
+
+A. Ties to Senior Members of the Former Iraqi Regime
+Information available also indicates that after Operation Iraqi
+Freedom, Yasir Sabawi Ibrahim Hasan Al-Tikriti provided
+support to elements of the former regime and to groups carrying out attacks against Iraqi and Coalition forces, as well as
+against Iraqi civilians.
+
+29
+
+946.206
+
+Commercio con l'estero
+
+B. Support to Members of the Former Iraqi Regime
+Information indicates that Yasir Sabawi Ibrahim Hasan AlTikriti acted as a financier and bodyguard for Saddam Hussein
+prior to Saddam Hussein’s capture by U.S. forces. Additionally, after Operation Iraqi Freedom, Yasir Sabawi Ibrahim Hasan
+Al-Tikriti allegedly transferred funds to regime loyalists, and
+transported a large sum of money to Saddam Hussein’s wife,
+Sajida Khayrallah Tilfah, on Saddam Hussein’s behalf. Sajida
+Khayrallah Tilfah was designated by the 1518 Committee of
+the United Nations Security Council and was listed in the
+Annex to Executive Order 13315 by the U.S. Government.
+C. Activities against the New Iraqi Government, Coalition
+Forces, and Iraqi Civilians
+According to available information, Yasir Sabawi Ibrahim
+Hasan Al-Tikriti directed a number of anti-Coalition activities
+in Iraq, and maintained communication with several insurgent
+groups throughout northern and central Iraq. Yasir Sabawi
+Ibrahim Hasan Al-Tikriti also provided financial support,
+weapons, and explosives for anti-Coalition elements.
+D. Immediate Family Member of Senior Former Iraqi Regime
+Official
+Yasir Sabawi Ibrahim Hasan Al-Tikriti falls under the requirements of Security Council resolution 1483 (2003) by virtue of
+him being an “immediate family member” of a senior former
+Iraqi regime official. His father, Sabawi Ibrahim Hasan
+Al-Tikriti, was former Presidential Advisor to Saddam Hussein.
+(85)
+NAME:
+
+Omar Sabawi Ibrahim Hasan Al-Tikriti
+
+ALIAS:
+
+Umar Sabawi Ibrahim Hasan Al-Tikriti;
+
+‫ﻋﻤﺮ ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+Omar Sab’awi Ibrahim Hasan Al-Tikriti;
+Omar Sabawi Ibrahim Hassan Al-Tikriti
+
+DOB:
+
+Circa 1970
+
+NATIONALITY:
+
+Iraqi
+
+30
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+ADDRESSES:
+
+946.206
+
+- Damascus, Syria;
+- Al-Shahid Street, Al-Mahata Neighborhood, Az Zabadani,
+Syria;
+- Yemen
+
+1483 BASIS:
+
+ALIAS:
+
+Umar Ahmad Ali Al-Alusi
+
+DPOB:
+
+1970, Baghdad, Iraq
+
+PASSPORT:
+(Iraq)
+
+No. 2863795S, expires 23 August 2005
+
+A. Ties to Senior Members of the Former Iraqi Regime
+Information available also indicates that after Operation Iraqi
+Freedom, Omar Sabawi Ibrahim Hasan Al-Tikriti provided
+support to elements of the former regime and to groups carrying out attacks against Iraqi and Coalition forces, as well as
+against Iraqi civilians.
+B. Support to Member of the Former Iraqi Regime
+Information available indicates that Omar Sabawi Ibrahim
+Hasan Al-Tikriti supported former Iraqi Ba’ath Party members
+after Operation Iraqi Freedom.
+C. Activities Against the New Iraqi Government, Coalition
+Forces, and Iraqi Civilians
+According to available information, Omar Sabawi Ibrahim
+Hasan Al-Tikriti directed a number of anti-Coalition activities
+in Iraq, and maintained communication with several insurgent
+groups throughout northern and central Iraq. Information
+indicates that Omar Sabawi Ibrahim Hasan Al-Tikriti provided
+financial support and operational direction to anti-Iraqi activities, including several attacks in Mosul, Iraq.
+D. Immediate Family Members of Senior Former Iraqi Regime
+Official
+Omar Sabawi Ibrahim Hasan Al-Tikriti falls under the requirements of Security Council resolution 1483 (2003) by virtue
+of him being an “immediate family member” of a senior former
+Iraqi regime official. His father, Sabawi Ibrahim Hasan
+Al-Tikriti, was former Presidential Advisor to Saddam Hussein.
+
+31
+
+946.206
+
+Commercio con l'estero
+
+(86)
+NAME:
+
+Ayman Sabawi Ibrahim Hasan Al-Tikriti
+
+ALIAS:
+
+Aiman Sabawi Ibrahim Hasan Al-Tikriti;
+
+‫أﻳﻤﻦ ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+Ayman Sab’awi Ibrahim Hasan Al-Tikriti;
+Ayman Sabawi Ibrahim Hassan Al-Tikriti;
+Qais Muhammad Salman
+
+DPOB:
+
+21 October 1971, Baghdad, Iraq, Al-Owja, Iraq
+
+NATIONALITY:
+
+Iraqi
+
+ADDRESSES:
+
+- Bludan, Syria;
+
+1483 BASIS:
+
+A. Ties to Senior Members of the Former Iraqi Regime
+
+- Mutanabi Area, Al Monsur, Baghdad, Iraq
+Information available also indicates that after Operation Iraqi
+Freedom, Ayman Sabawi Ibrahim Hasan Al-Tikriti provided
+support to elements of the former regime and to groups carrying out attacks against Iraqi and Coalition forces, as well as
+against Iraqi civilians.
+B. Activities Against the New Iraqi Government, Coalition
+Forces, and Iraqi Civilians
+Ayman Sabawi Ibrahim Hasan Al-Tikriti was suspected of
+financing anti-Coalition attacks in central Iraq by the Fedayeen
+Saddam, an Iraqi paramilitary organization formerly headed by
+Saddam Hussein’s son Uday Saddam Hussein. Ayman Sabawi
+Ibrahim Hasan Al-Tikriti also reportedly urged Ba’athist loyalists to attack Iraq’s infrastructures, notably oil pipelines, water
+and power facilities.
+C. Immediate Family Member of Senior Former Iraqi Regime
+Official
+Ayman Sabawi Ibrahim Hasan Al-Tikriti falls under the requirements of Security Council resolution 1483 (2003) by virtue
+of him being an “immediate family member” of a senior former
+Iraqi regime official. His father, Sabawi Ibrahim Hasan
+Al-Tikriti, was former Presidential Advisor to Saddam Hussein.
+
+32
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
+
+(87)
+NAME:
+
+Ibrahim Sabawi Ibrahim Hasan Al-Tikriti
+
+ALIAS:
+
+Ibrahim Sab’awi Ibrahim Hasan Al-Tikriti;
+
+‫إﺑﺮاهﻴﻢ ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+Ibrahim Sabawi Ibrahim Hassan Al-Tikriti;
+Ibrahim Sabawi Ibrahim Al-Hassan Al-Tikriti
+
+DPOB:
+
+25 October 1983, Baghdad, Iraq
+
+NATIONALITY:
+
+Iraqi
+
+ADDRESSES:
+
+- Al-Shahid Street, Al-Mahata Neighborhood,
+Az Zabadani, Syria;
+- Fuad Dawod Farm, Az Zabadani, Damascus, Syria;
+- Iraq
+
+1483 BASIS:
+
+ALIAS:
+
+Muhammad Da’ud Salman
+
+DPOB:
+
+1977, Baghdad, Iraq
+
+PASSPORT:
+No. 284173, expires 21 August 2005 (Iraq)
+Immediate Family Members of Senior Former Iraqi Regime
+Official
+Ibrahim Sabawi Ibrahim Hasan Al-Tikriti falls under the requirements of Security Council resolution 1483 (2003) by virtue
+of him being an “immediate family member” of a senior former
+Iraqi regime official. His father, Sabawi Ibrahim Hasan AlTikriti, was former Presidential Advisor to Saddam Hussein.
+
+33
+
+946.206
+
+Commercio con l'estero
+
+(88)
+NAME:
+
+Bashar Sabawi Ibrahim Hasan Al-Tikriti
+
+ALIAS:
+
+Bashar Sab’awi Ibrahim Hasan Al-Tikriti;
+
+‫ﺑﺸﺎر ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+Bashir Sab’awi Ibrahim Al-Hasan Al-Tikriti;
+Bashir Sabawi Ibrahim Al-Hassan Al-Tikriti;
+Bashar Sabawi Ibrahim Hasan Al-Bayjat
+
+DPOB:
+NATIONALITY:
+
+17 July 1970
+Iraqi
+
+ADDRESSES:
+
+- Fuad Dawod Farm, Az Zabadani, Damascus, Syria;
+- Beirut, Lebanon
+ALIAS:
+
+Ali Zafir ’Abdullah’
+
+NATIONALITY: Iraq
+POB:
+1483 BASIS:
+
+Baghdad, Iraq
+
+A. Ties to Senior Members of the Former Iraqi Regime
+Information available also indicates that after Operation Iraqi
+Freedom, Bashar Sabawi Ibrahim Hasan Al-Tikriti provided
+support to elements of the former regime and to groups carrying out attacks against Iraqi and Coalition forces, as well as
+against Iraqi civilians.
+B. Activities against the New Iraqi Government, Coalition
+Forces, and Iraqi Civilians
+According to available information, Bashar Sabawi Ibrahim
+Hasan Al-Tikriti directed a number of anti-Coalition activities
+in Iraq, and maintained communication with several insurgent
+groups throughout northern and central Iraq.
+C. Immediate Family Member of Senior Former Iraqi Regime
+Official
+Bashar Sabawi Ibrahim Hasan Al-Tikriti falls under the requirements of Security Council resolution 1483 (2003) by virtue
+of him being an “immediate family member” of a senior former
+Iraqi regime official. His father, Sabawi Ibrahim Hasan AlTikriti, was former Presidential Advisor to Saddam Hussein.
+
+34
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
+
+(89)
+NAME:
+
+Sa’d Sabawi Ibrahim Hasan Al-Tikriti
+
+ALIAS:
+
+Sa’ad Sabawi Ibrahim Hasan Al-Tikriti;
+
+DOB:
+
+19 September 1988
+
+NATIONALITY:
+
+Iraqi
+
+ADDRESSES:
+
+- Al-Shahid Street, Al-Mahata Neighborhood,
+
+‫ﺳﻌﺪ ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+Sa’d Sab’awi Hasan Al-Tikriti
+
+Az Zabadani, Syria;
+1483 BASIS:
+
+- Yemen
+Immediate Family Member of Senior Former Iraqi Regime
+Official
+Sa’d Sabawi Ibrahim Hasan Al-Tikriti falls under the requirements of Security Council resolution 1483 (2003) by virtue of
+him being an “immediate family member” of a senior former
+Iraqi regime official. His father, Sabawi Ibrahim Hasan AlTikriti, was former Presidential Advisor to Saddam Hussein.
 
 Imprese o enti
 1
@@ -2108,11 +2742,12 @@ NAME:
 
 CENTRAL BANK OF IRAQ
 
-Activity:
+ACTIVITY:
 
-Central Bank (bank of issue and controller of the banking system)
+Central Bank (bank of issue and controller of the banking
+system)
 
-Address:
+ADDRESS:
 
 Rashid Street, Baghdad, Iraq
 
@@ -2121,11 +2756,11 @@ NAME:
 
 IRAQ REINSURANCE COMPANY
 
-Activity:
+ACTIVITY:
 
 Reinsurance company
 
-Address:
+ADDRESS:
 
 Al Khalani Square, Baghdad, Iraq
 
@@ -2134,36 +2769,42 @@ NAME:
 
 RAFIDAIN BANK
 
-A.K.A.
+A.K.A.:
 
 AL-RAFIDAIN BANK
 
-Activity:
+ACTIVITY:
 
 General purpose bank
 
-Address:
+ADDRESS:
 
 Rashid Street, Baghdad, Iraq
+
+35
+
+946.206
+
+Commercio con l'estero
 
 4
 NAME:
 
 RASHEED BANK
 
-A.K.A.
+A.K.A.:
 
 Al-Rashid Bank
 
-A.K.A.
+A.K.A.:
 
 Al-Rasheed Bank
 
-Activity:
+ACTIVITY:
 
 General purpose bank
 
-Address:
+ADDRESS:
 
 P.O. Box 7177, Haifa Street, Baghdad, Iraq
 Al Masarif Street, Baghdad, Iraq
@@ -2173,49 +2814,48 @@ NAME:
 
 IRAQI AIRWAYS COMPANY
 
-A.K.A.
+A.K.A.:
 
 Iraq Airways Company
 
-A.K.A.
+A.K.A.:
 
 Iraqi Airways
 
-A.K.A.
+A.K.A.:
 
 Iraq Airways
 
-A.K.A.
+A.K.A.:
 
 IAC
 
-A.K.A.
+A.K.A.:
 
 I.A.C.
 
-Other information: State-owned airline
+OTHER
+INFORMATION:
 
-29
-
-946.206
-
-Commercio con l'estero
+State-owned airline
 
 6
 NAME:
 
-IRAQI STATE ENTERPRISE FOR FOODSTUFFS TRADING
+IRAQI STATE ENTERPRISE FOR FOODSTUFFS
+TRADING
 
-Address:
+ADDRESS:
 
 P.O. Box 548, Baghdad, Iraq
 
 7
 NAME:
 
-AGRICULTURAL NATIONAL ESTABLISHMENT IN ABUGREIB
+AGRICULTURAL NATIONAL ESTABLISHMENT IN
+ABU-GREIB
 
-Address:
+ADDRESS:
 
 Baghdad International Airport, General Street, Baghdad, Iraq
 
@@ -2224,7 +2864,7 @@ NAME:
 
 AL HASSAKA SPINNING PROJECT
 
-Address:
+ADDRESS:
 
 P.O. Box 46, Al Hassaka Al Azizeh, Iraq
 
@@ -2233,26 +2873,32 @@ NAME:
 
 AL-HILAL INDUSTRIAL COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 2147, Alwiya, Al-Za’Faraniya, Baghdad, Iraq
+
+36
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 10
 NAME:
 
 AMANAT AL-ASIMA
 
-Address:
+ADDRESS:
 
-P.O. Box 11151, Masarif, near Baghdad Muhafadha, Al-Kishia,
-Baghdad, Iraq
+P.O. Box 11151, Masarif, near Baghdad Muhafadha,
+Al-Kishia, Baghdad, Iraq
 
 11
 NAME:
 
 ANIMAL HEALTH DEPARTMENT
 
-Address:
+ADDRESS:
 
 P.O. Box 22055, Al-Shaikh Omar Street, Baghdad, Iraq
 
@@ -2262,7 +2908,7 @@ NAME:
 ARAB IRAQI COMPANY FOR LIVESTOCK
 DEVELOPMENT
 
-Address:
+ADDRESS:
 
 P.O. Box 29041, Baghdad, Iraq
 
@@ -2271,22 +2917,16 @@ NAME:
 
 ARAB WOOD MANUFACTURING COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 293, Ninevah, Ninevah, Iraq
-
-30
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 14
 NAME:
 
 ATH THAWRA HOUSE FOR PRESS AND PUBLISHING
 
-Address:
+ADDRESS:
 
 P.O. Box 2009, Uqba Bin Nafia Square, Baghdad, Iraq
 
@@ -2295,17 +2935,16 @@ NAME:
 
 AUTOMOBILE STATE ENTERPRISE
 
-Address:
+ADDRESS:
 
-Near Andulus Square, off Nidal Street, P.O. Box 3270, Baghdad,
-Iraq
+Near Andulus Square, off Nidal Street, P.O. Box 3270, Baghdad, Iraq
 
 16
 NAME:
 
 BABYLON PROJECT
 
-Address:
+ADDRESS:
 
 Hashmiya District, Babylon, Iraq
 
@@ -2314,16 +2953,22 @@ NAME:
 
 BAGHDAD MUNICIPALITY
 
-Address:
+ADDRESS:
 
 Khulafa Street, Khulafa Square, Baghdad, Iraq
+
+37
+
+946.206
+
+Commercio con l'estero
 
 18
 NAME:
 
 BAGHDAD STOCK EXCHANGE
 
-Address:
+ADDRESS:
 
 The White Palace, Al Nidhal Street, P.O. Box 5157, Baghdad,
 Iraq
@@ -2333,7 +2978,7 @@ NAME:
 
 CENTRAL PETROLEUM ENTERPRISE
 
-Address:
+ADDRESS:
 
 P.O. Box 5271, Khulafa Street, Khuilani Square, Baghdad, Iraq
 
@@ -2343,7 +2988,7 @@ NAME:
 CHEMICAL, PETROCHEMICAL, MECHANICAL AND
 METALURICAL TRAINING CENTRE
 
-Address:
+ADDRESS:
 
 P.O. Box 274, Ashar, Basrah, Iraq
 
@@ -2353,16 +2998,10 @@ NAME:
 DIRECTORATE GENERAL OF BAGHDAD ELECTRICITY
 DISTRIBUTION
 
-Address:
+ADDRESS:
 
 P.O. Box 24042, Al-Jumhuriya Street, Building 66, Baghdad,
 Iraq
-
-31
-
-946.206
-
-Commercio con l'estero
 
 22
 NAME:
@@ -2370,7 +3009,7 @@ NAME:
 DIRECTORATE GENERAL OF CONTRACTS AND
 PURCHASING
 
-Address:
+ADDRESS:
 
 P.O. Box 552, Baghdad, Iraq
 
@@ -2380,7 +3019,7 @@ NAME:
 DIRECTORATE GENERAL OF GENERATION AND
 TRANSMISSION OF ELECTRICITY
 
-Address:
+ADDRESS:
 
 P.O. Box 1058, Al-Masbah, Building 4/356, Baghdad, Iraq
 
@@ -2390,9 +3029,15 @@ NAME:
 DIRECTORATE GENERAL OF GEOLOGICAL SURVEY
 AND MINERAL INVESTIGATION
 
-Address:
+ADDRESS:
 
 P.O. Box 986, Alwiya, Al Sadoon Park Area, Baghdad, Iraq
+
+38
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 25
 NAME:
@@ -2400,20 +3045,21 @@ NAME:
 DIRECTORATE GENERAL OF GOVERNORATE
 ELECTRICITY DISTRIBUTION
 
-Address:
+ADDRESS:
 
-P.O. Box 20107, New Baghdad Aqaba Bin Nafii Square, Baghdad, Iraq
+P.O. Box 20107, New Baghdad Aqaba Bin Nafii Square,
+Baghdad, Iraq
 
 26
 NAME:
 
 DIRECTORATE GENERAL OF MEDICAL SUPPLIES
 
-A.K.A.
+A.K.A.:
 
 DIRECTORATE GENERAL OF MEDICAL APPLIANCES
 
-Addresses:
+ADDRESSES:
 
 P.O. Box 17041, Baghdad, Iraq
 P.O. Box 17014, Al-Hurriya, Baghdad, Iraq
@@ -2424,10 +3070,10 @@ NAME:
 DIRECTORATE GENERAL OF MINOR PROJECTS AND
 RURAL ELECTRIFICATION
 
-Address:
+ADDRESS:
 
-P.O. Box 788, Al-Karradah Al-Sharkiya, Arasat Al-Hindiya no.
-81, Building no. 137/327, Baghdad, Iraq
+P.O. Box 788, Al-Karradah Al-Sharkiya, Arasat Al-Hindiya
+no. 81, Building no. 137/327, Baghdad, Iraq
 
 28
 NAME:
@@ -2435,22 +3081,16 @@ NAME:
 DIRECTORATE OF TRAINING CENTRE FOR IRON AND
 STEEL
 
-Address:
+ADDRESS:
 
 P.O. Box 421, Basrah Khor Al-Zubair, Basrah, Iraq
-
-32
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 29
 NAME:
 
 DIRECTORATE OF TRANSFORMERS PROJECT
 
-Address:
+ADDRESS:
 
 P.O. Box 21, Baquba, Diala, Iraq
 
@@ -2459,11 +3099,11 @@ NAME:
 
 DIWANIYA STATE COTTON TEXTILE COMPANY
 
-A.K.A.
+A.K.A.:
 
 DIWANIYA COTTON STATE COMPANY
 
-Addresses:
+ADDRESSES:
 
 P.O. Box 79, Diwaniya, Qadisiya, Iraq
 P.O. Box 15, Diwaniyah, Iraq
@@ -2473,9 +3113,15 @@ NAME:
 
 ELECTRONIC INDUSTRIAL COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 11359, Za’afaraniya, Baghdad, Iraq
+
+39
+
+946.206
+
+Commercio con l'estero
 
 32
 NAME:
@@ -2483,16 +3129,16 @@ NAME:
 FACTORY OF MANUFACTURING SPARE PARTS FOR
 AGRICULTURAL MACHINERY
 
-Address:
+ADDRESS:
 
-Karh - Otaefia, near Steel Bridge, Baghdad, Iraq
+Karh – Otaefia, near Steel Bridge, Baghdad, Iraq
 
 33
 NAME:
 
 FINE TEXTILE STATE COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 2, Hilla, Iraq
 
@@ -2502,16 +3148,17 @@ NAME:
 GENERAL AGRICULTURAL ESTABLISHMENT IN
 DALMAG
 
-Address:
+ADDRESS:
 
 Ahrar, Kut, Iraq
 
 35
 NAME:
 
-GENERAL AGRICULTURAL ORGANIZATION IN KHALIS
+GENERAL AGRICULTURAL ORGANIZATION IN
+KHALIS
 
-Address:
+ADDRESS:
 
 P.O. Box 564, Al-Khalis, Diala Muhafadha, Al-Khalis, Iraq
 
@@ -2520,15 +3167,10 @@ NAME:
 
 GENERAL ESTABLISHMENT FOR STATE FARMS
 
-Address:
+ADDRESS:
 
 P.O. Box 21035, General Ramadi Street, entrance of Agaruf
 Street, Baghdad, Iraq
-33
-
-946.206
-
-Commercio con l'estero
 
 37
 NAME:
@@ -2536,7 +3178,7 @@ NAME:
 GENERAL ESTABLISHMENT FOR AGRICULTURAL
 ORGANIZATIONS
 
-Address:
+ADDRESS:
 
 P.O. Box 21015, Battawin, Baghdad, Iraq
 
@@ -2546,16 +3188,24 @@ NAME:
 GENERAL ESTABLISHMENT FOR BAKERIES AND
 OVENS
 
-A.K.A.
+A.K.A.:
 
-GENERAL ESTABLISHMENT OF BAKERIES AND OVENS
+GENERAL ESTABLISHMENT OF BAKERIES AND
+OVENS
 
-Addresses:
+ADDRESSES:
 
 Al Nidhal Street, near Saddoun Park, P.O. Box 109, Baghdad,
 Iraq
 Milla, Iraq
 Basrah, Iraq
+
+40
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
+
 Kerbala, Iraq
 Diwaniya, Iraq
 Najaf, Iraq
@@ -2568,14 +3218,13 @@ Baquba, Iraq
 Amara, Iraq
 Sulaimaniya, Iraq
 Dohuk, Iraq
-
 39
 NAME:
 
 GENERAL ESTABLISHMENT FOR DESIGNS AND
 RESEARCH
 
-Address:
+ADDRESS:
 
 P.O. Box 6061, Aamiriya, 7 Nisan, Aamiriya, Iraq
 
@@ -2584,39 +3233,39 @@ NAME:
 
 GENERAL ESTABLISHMENT FOR FLOUR MILLS
 
-A.K.A.
+A.K.A.:
 
 STATE ENTERPRISE OF FLOUR MILLS
 
-Addresses:
+ADDRESSES:
 
 P.O. Box 170, entrance to Hurriyah City, Baghdad, Iraq
 P.O. Box 17011, entrance of Huriah City, Baghdad, Iraq
-
-34
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 41
 NAME:
 
 GENERAL ESTABLISHMENT FOR GRAIN TRADING
 
-A.K.A.
+A.K.A.:
 
 GRAIN BOARD OF IRAQ
 
-A.K.A.
+A.K.A.:
 
 STATE ORGANIZATION OF GRAIN
 
-Addresses:
+ADDRESSES:
 
 P.O. Box 329, Bab Al Mouadham-Midan, Baghdad, Iraq
 P.O. Box 2261, Allque, Irkheta, Karada Al-Shakira, Baghdad,
 Iraq
+
+41
+
+946.206
+
+Commercio con l'estero
 
 42
 NAME:
@@ -2624,9 +3273,10 @@ NAME:
 GENERAL ESTABLISHMENT FOR HOSPITALITY
 AFFAIRS
 
-Address:
+ADDRESS:
 
-P.O. Box 240, Hay Al-Wihda, Al-Wathik Square, Baghdad, Iraq
+P.O. Box 240, Hay Al-Wihda, Al-Wathik Square, Baghdad,
+Iraq
 
 43
 NAME:
@@ -2634,7 +3284,7 @@ NAME:
 GENERAL ESTABLISHMENT FOR MAIN OUT PALL
 DRAIN
 
-Address:
+ADDRESS:
 
 P.O. Box 113, Nassiriyah, Iraq
 
@@ -2643,7 +3293,7 @@ NAME:
 
 GENERAL ESTABLISHMENT FOR THARTHAR PROJECT
 
-Address:
+ADDRESS:
 
 P.O. Box 21, Fallouja, Iraq
 
@@ -2653,14 +3303,15 @@ NAME:
 GENERAL ESTABLISHMENT FOR TRANSPORT OF
 GENERAL CARGO
 
-A.K.A.
+A.K.A.:
 
 STATE ENTERPRISE FOR GENERAL CARGO
 TRANSPORT
 
-Addresses:
+ADDRESSES:
 
-A H Al Baghdadi Building, Jumhouriya St., near Khullani Square, P.O. Box 5745, Baghdad, Iraq
+A H Al Baghdadi Building, Jumhouriya St., near Khullani
+Square, P.O. Box 5745, Baghdad, Iraq
 P.O. Box 5745, Al Jumhurya, Building no. 33, Baghdad, Iraq
 
 46
@@ -2669,28 +3320,29 @@ NAME:
 GENERAL ESTABLISHMENT FOR TRAVEL AND
 TOURIST SERVICES
 
-Address:
+ADDRESS:
 
-P.O. Box 10028, Karrada, no. 19, Hay Al-Wadha, Mahala (904),
-Baghdad, Iraq
-35
-
-946.206
-
-Commercio con l'estero
+P.O. Box 10028, Karrada, no. 19, Hay Al-Wadha, Mahala
+(904), Baghdad, Iraq
 
 47
 NAME:
 
 GENERAL ESTABLISHMENT FOR WOOLLEN TEXTILE
 
-A.K.A.
+A.K.A.:
 
 WOOLLEN TEXTILE STATE COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 9114, Khadhumiya, Baghdad, Iraq
+
+42
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 48
 NAME:
@@ -2698,7 +3350,7 @@ NAME:
 GENERAL ORGANIZATION FOR AGRICULTURAL
 PRODUCE TRADING
 
-Address:
+ADDRESS:
 
 P.O. Box 1033, Al-Tahreer Square, South Gate, Baghdad, Iraq
 
@@ -2707,7 +3359,7 @@ NAME:
 
 IDLEB COMPANY FOR SPINNING
 
-Address:
+ADDRESS:
 
 P.O. Box 9, Idleb, Iraq
 
@@ -2717,16 +3369,16 @@ NAME:
 IDRISI CENTRE FOR ENGINEERING CONSULTANCY
 (ICEC)
 
-Address:
+ADDRESS:
 
 Museum Square, Karkh, P.O. Box 14077, Baghdad, Iraq
 
 51
 NAME:
 
-INDUSTRIAL COMPLEX - DIALA
+INDUSTRIAL COMPLEX – DIALA
 
-Address:
+ADDRESS:
 
 P.O. Box 7, Baquba, Diala, Iraq
 
@@ -2735,16 +3387,17 @@ NAME:
 
 INDUSTRIAL COMPLEX IN BAQUBA
 
-Address:
+ADDRESS:
 
-Khan Al Pasha Building, Samawal Street, P.O. Box 5819, Baghdad, Iraq
+Khan Al Pasha Building, Samawal Street, P.O. Box 5819,
+Baghdad, Iraq
 
 53
 NAME:
 
 IRAQI BICYCLES & METAL TUBINGS COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 1176 Al-Mahmoudya, Al-Mamoudya, Baghdad, Iraq
 
@@ -2754,32 +3407,32 @@ NAME:
 IRAQI BROADCASTING AND TELEVISION
 ESTABLISHMENT
 
-Address:
+ADDRESS:
 
 Broadcasting & TV Building, Salihiya, Karkh, Baghdad, Iraq
-
-36
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 55
 NAME:
 
 IRAQI CEMENT STATE ENTERPRISE
 
-Address:
+ADDRESS:
 
 Muaskar Al Rashid Street, P.O. Box 2050, Alwiyah, Baghdad,
 Iraq
+
+43
+
+946.206
+
+Commercio con l'estero
 
 56
 NAME:
 
 IRAQI COMPANY FOR CARTON MANUFACTURIES
 
-Address:
+ADDRESS:
 
 P.O. Box 29029, Za’Faraniya, Baghdad, Iraq
 
@@ -2788,15 +3441,18 @@ NAME:
 
 IRAQI FAIRS ADMINISTRATION
 
-Address:
+ADDRESS:
 
-Baghdad International Fair, Al Mansour, P.O. Box 6188, Baghdad, Iraq
+Baghdad International Fair, Al Mansour, P.O. Box 6188,
+Baghdad, Iraq
 
 58
 NAME:
-Addresses:
 
 IRAQI LIFE INSURANCE COMPANY
+
+ADDRESSES:
+
 Aqaba Bin Nafie Square, P.O. Box 989, Baghdad, Iraq
 P.O. Box 989, Karradah Al Sharkiya, Baghdad, Iraq
 
@@ -2805,15 +3461,15 @@ NAME:
 
 IRAQI NATIONAL OIL COMPANY (INOC)
 
-Subsidiary or
+SUBSIDIARY
 CENTRAL PETROLEUM ESTABLISHMENT
-Associated Com- NORTHERN PETROLEUM ORGANIZATION
-panies
+OR ASSOCIATED NORTHERN PETROLEUM ORGANIZATION
+COMPANIES
 SOUTHERN PETROLEUM ORGANIZATION
 STATE ESTABLISHMENT FOR EXPLORATION OF OIL
 AND GAS
 GAS AND STATE ESTABLISHMENT OF OIL TANKERS
-Addresses:
+ADDRESSES:
 
 Jumhuriya Street, Khullani Square, P.O. Box, 476, Baghdad,
 Iraq
@@ -2825,44 +3481,44 @@ NAME:
 
 IRAQI NEWS AGENCY
 
-Address:
+ADDRESS:
 
 28 Nissan Complex, Al Salihiya, Baghdad, Iraq
-37
-
-946.206
-
-Commercio con l'estero
 
 61
 NAME:
 
 IRAQI OIL TANKERS COMPANY
 
-A.K.A.
+A.K.A.:
 
 IRAQI OIL TANKERS ENTERPRISE
 
-Address:
+ADDRESS:
 
 P.O. Box 37, Basrah, Iraq
+
+44
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 62
 NAME:
 
 IRAQI REFRESHMENT COMPANY
 
-Address:
+ADDRESS:
 
-P.O. Box 2339, Alwiyah, Za’Faraniya, Industrial Area, Baghdad,
-Iraq
+P.O. Box 2339, Alwiyah, Za’Faraniya, Industrial Area, Baghdad, Iraq
 
 63
 NAME:
 
 IRAQI STATE EXPORT ORGANIZATION
 
-Address:
+ADDRESS:
 
 P.O. Box 5670, Sadoon Street, Baghdad, Iraq
 
@@ -2871,11 +3527,11 @@ NAME:
 
 IRAQI STATE IMPORT ORGANIZATION
 
-A.K.A.
+A.K.A.:
 
 IRAQI STATE ORGANIZATION OF IMPORTS
 
-Address:
+ADDRESS:
 
 P.O. Box 5642, Al Masbah, Hay Babile Area, 29 Street 16
 Building no. 5, Baghdad, Iraq
@@ -2885,11 +3541,11 @@ NAME:
 
 IRAQI TEXTILE STATE ESTABLISHMENT
 
-A.K.A.
+A.K.A.:
 
 IRAQI STATE TEXTILE COMPANY
 
-Address:
+ADDRESS:
 
 Al Nawab Street, Khadhumiya, P.O. Box 9106, Baghdad, Iraq
 
@@ -2898,50 +3554,50 @@ NAME:
 
 IRAQI TOBACCO STATE ESTABLISHMENT
 
-A.K.A.
+A.K.A.:
 
 IRAQI TOBACCO STATE ENTERPRISE
 
-Addresses:
+ADDRESSES:
 
 Karrada Al Sharkiya, Nadhimiya, P.O. Box 10026, Baghdad,
 Iraq
 P.O. Box 10026, Jumhuriya Street, Khallani Square, Baghdad,
 Iraq
 
-38
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
-
 67
 NAME:
 
 IRAQI TRADING STATE COMPANY
 
-A.K.A.
+A.K.A.:
 
 IRAQI TRADING STATE ESTABLISHMENT
 
-Address:
+ADDRESS:
 
 P.O. Box 17, Al Masbah, Baghdad, Iraq
+
+45
+
+946.206
+
+Commercio con l'estero
 
 68
 NAME:
 
 KUT COTTON TEXTILE STATE COMPANY
 
-A.K.A.
+A.K.A.:
 
 TRAINING CENTRE FOR TEXTILE INDUSTRIES/KUT
 
-A.K.A.
+A.K.A.:
 
 KUT INDUSTRIAL COMPANY
 
-Addresses:
+ADDRESSES:
 
 P.O. Box 25, Kut, Iraq; Kut Opp, Al-Zahra Town, Iraq
 P.O. Box 5613, South Gate, Kut, Iraq
@@ -2951,7 +3607,7 @@ NAME:
 
 LIGHT INDUSTRIES COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 164 Baghdad, Za’Afaraniya, Baghdad, Iraq
 
@@ -2960,7 +3616,7 @@ NAME:
 
 MECHANICAL TRAINING CENTRE/NASSIRIYA
 
-Address:
+ADDRESS:
 
 P.O. Box 65, Nassiriyah, Nassiriyah, Iraq
 
@@ -2969,7 +3625,7 @@ NAME:
 
 MEDICAL CITY ESTABLISHMENT
 
-Address:
+ADDRESS:
 
 Baghdad, Iraq
 
@@ -2978,7 +3634,7 @@ NAME:
 
 MINISTRY OF OIL [IRAQ]
 
-Address:
+ADDRESS:
 
 P.O. Box 6178, Baghdad, Iraq
 
@@ -2988,30 +3644,33 @@ NAME:
 MINISTRY OF YOUTH, DIRECTORATE GENERAL OF
 PLANNING AND FOLLOW UP, IMPORT SECTION
 
-Address:
+ADDRESS:
 
-P.O. Box 19055, Palestine Street, near Al-Shaab Stadium, Baghdad, Iraq
-
-39
-
-946.206
-
-Commercio con l'estero
+P.O. Box 19055, Palestine Street, near Al-Shaab Stadium,
+Baghdad, Iraq
 
 74
 NAME:
-Addresses:
 
 MAYSAN SUGAR STATE ENTERPRISE
+
+ADDRESSES:
+
 P.O. Box 9, Amara, Maysan, Iraq
 P.O. Box 3028, Maysan, Iraq
+
+46
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 75
 NAME:
 
 MISHRAQ SULPHUR STATE ENTERPRISE
 
-Address:
+ADDRESS:
 
 P.O. Box 54, Al Ishraq-Ninawa, Mosul, Iraq
 
@@ -3020,7 +3679,7 @@ NAME:
 
 MODERN PAINT INDUSTRIES COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 2436, Alwiya, Baghdad, Iraq
 
@@ -3029,7 +3688,7 @@ NAME:
 
 MOSUL BUILDING MATERIALS STATE COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 13, Mosul, Iraq
 
@@ -3038,7 +3697,7 @@ NAME:
 
 MOSUL STATE COMPANY FOR TEXTILE
 
-Address:
+ADDRESS:
 
 P.O. Box 18, Mosul, Iraq
 
@@ -3047,11 +3706,11 @@ NAME:
 
 MOSUL SUGAR STATE COMPANY
 
-A.K.A.
+A.K.A.:
 
 MOSUL SUGAR STATE ENTERPRISE
 
-Address:
+ADDRESS:
 
 P.O. Box 42, Gizlany Street, Mosul, Iraq
 
@@ -3060,7 +3719,7 @@ NAME:
 
 NAHRAWAN AGRICULTURAL ESTABLISHMENT
 
-Address:
+ADDRESS:
 
 P.O. Box 20195, New Baghdad, Nahrawan, Baghdad, Iraq
 
@@ -3069,15 +3728,9 @@ NAME:
 
 NASSIRITYAH THERMAL POWER STATION
 
-Address:
+ADDRESS:
 
 P.O. Box 31, Nassiriyah, Iraq
-
-40
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 82
 NAME:
@@ -3085,16 +3738,22 @@ NAME:
 NATIONAL CENTRE FOR ENGINEERING AND
 ARCHITECTURAL CONSULTANCY
 
-Address:
+ADDRESS:
 
 Rashid Street, P.O. Box 11387, Baghdad, Iraq
+
+47
+
+946.206
+
+Commercio con l'estero
 
 83
 NAME:
 
 NATIONAL CHEMICAL AND PLASTIC COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 2302, Alwiya/Baghdad Za’afaraniya, Baghdad, Iraq
 
@@ -3103,7 +3762,7 @@ NAME:
 
 NATIONAL COMPANY FOR FOOD INDUSTRIES
 
-Address:
+ADDRESS:
 
 P.O. Box 3210 Baghdad, Za’faraniya, Baghdad, Iraq
 
@@ -3112,17 +3771,17 @@ NAME:
 
 NATIONAL COMPUTER CENTRE
 
-Address:
+ADDRESS:
 
 P.O. Box 3267, Saadoun Nafoora Square, Baghdad, Iraq
 
 86
 NAME:
 
-NATIONAL ENTERPRISE FOR EQUIPMENT MARKETING
-AND MAINTENANCE
+NATIONAL ENTERPRISE FOR EQUIPMENT
+MARKETING AND MAINTENANCE
 
-Address:
+ADDRESS:
 
 P.O. Box 12014, Al-Daura, Bayaa, Baghdad, Iraq
 
@@ -3132,17 +3791,15 @@ NAME:
 NATIONAL HOUSE FOR PUBLISHING, DISTRIBUTING
 AND ADVERTISING
 
-Address:
+ADDRESS:
 
 Al Jamhuria Street, Baghdad, Iraq
 
 88
 NAME:
+ADDRESSES:
 
 NATIONAL INSURANCE COMPANY [IRAQ]
-
-Addresses:
-
 Khullani Street, P.O. Box 248, Baghdad, Iraq
 Aman Building, Khullani Square, Baghdad, Iraq
 
@@ -3151,34 +3808,35 @@ NAME:
 
 NATIONAL STATE COMPANY FOR TEXTILE
 
-Address:
+ADDRESS:
 
 P.O. Box 5664, Kadhumia, Baghdad, Iraq
-41
-
-946.206
-
-Commercio con l'estero
 
 90
 NAME:
 
 NATIONAL TOBACCO STATE COMPANY
 
-A.K.A.
+A.K.A.:
 
 NATIONAL TOBACCO STATE ENTERPRISE
 
-Address:
+ADDRESS:
 
 P.O. Box 6, Arbil, Iraq
+
+48
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 91
 NAME:
 
 NENAWA GENERAL STATE ENTERPRISE
 
-Address:
+ADDRESS:
 
 P.O. Box 13, Mosul, Iraq
 
@@ -3188,7 +3846,7 @@ NAME:
 NEW CONSTRUCTION MATERIALS INDUSTRIES
 COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 5603 Baghdad, Tahreer Square, Baghdad, Iraq
 
@@ -3197,7 +3855,7 @@ NAME:
 
 NORTH REFINERIES COMPANY
 
-Address:
+ADDRESS:
 
 Baiji, Iraq
 
@@ -3206,7 +3864,7 @@ NAME:
 
 NORTHERN CEMENT PUBLIC ENTERPRISE
 
-Address:
+ADDRESS:
 
 P.O. Box 1, Sulaimaniya, Iraq
 
@@ -3215,7 +3873,7 @@ NAME:
 
 NORTHERN CEMENT STATE ENTERPRISE
 
-Address:
+ADDRESS:
 
 P.O. Box 1, Sulaimaniyah, Iraq
 
@@ -3224,20 +3882,14 @@ NAME:
 
 RAFIDAIN COMPANY FOR BUILDING DAMS
 
-A.K.A.
+A.K.A.:
 
 STATE ORGANIZATION FOR DAMS
 
-Addresses:
+ADDRESSES:
 
 Saddoun St., Baghdad, Iraq
 P.O. Box 5982, Al-Masbah, Baghdad, Iraq
-
-42
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 97
 NAME:
@@ -3245,39 +3897,44 @@ NAME:
 RAFIDAIN STATE ORGANIZATION FOR IRRIGATION
 PROJECTS
 
-Address:
+ADDRESS:
 
-P.O. Box 14186, Baghdad-Bab-Al-Mu’adham, near Engineering
-College, Baghdad, Iraq
+P.O. Box 14186, Baghdad-Bab-Al-Mu’adham, near Engineering College, Baghdad, Iraq
 
 98
 NAME:
 
 RAYON STATE ESTABLISHMENT
 
-A.K.A.
+A.K.A.:
 
 RAYON STATE COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 11230, Hindiya, Babylon, Iraq
+49
+
+946.206
+
+Commercio con l'estero
 
 99
 NAME:
 
 READY MADE CLOTHES CO. SA
 
-Address:
+ADDRESS:
 
-P.O. Box 5769, Baghdad, Masbah - Arasat Al-Hindiya, Baghdad, Iraq
+P.O. Box 5769, Baghdad, Masbah – Arasat Al-Hindiya,
+Baghdad, Iraq
 
 100
 NAME:
 
 SARCHINAR STATE CEMENT ENTERPRISE
 
-Address:
+ADDRESS:
 
 P.O. Box 1, Sarchina, Sulaimaniya, Iraq
 
@@ -3286,7 +3943,7 @@ NAME:
 
 SOUTH REFINERIES COMPANY
 
-Address:
+ADDRESS:
 
 Basra, Iraq
 
@@ -3295,11 +3952,11 @@ NAME:
 
 SOUTHERN CEMENT ENTERPRISE
 
-A.K.A.
+A.K.A.:
 
 SOUTHERN CEMENT STATE ENTERPRISE
 
-Address:
+ADDRESS:
 
 P.O. Box 5, Samawah, Iraq
 
@@ -3309,25 +3966,19 @@ NAME:
 SPECIALISED INSTITUTE FOR ENGINEERING
 INDUSTRIES
 
-Address:
+ADDRESS:
 
 P.O. Box 5798, South Gate, Al-Jumhuriyah St., Building no.
 192, Baghdad, Iraq
-
-43
-
-946.206
-
-Commercio con l'estero
 
 104
 NAME:
 
 STATE AGRICULTURAL ESTABLISHMENT IN ISHAQI
 
-Address:
+ADDRESS:
 
-Dujail - Salah Eldin, Iraq
+Dujail – Salah Eldin, Iraq
 
 105
 NAME:
@@ -3335,23 +3986,29 @@ NAME:
 STATE AGRICULTURAL ESTABLISHMENT IN
 MUSSAYIB
 
-Address:
+ADDRESS:
 
 Mussayib Establishment, Babylon, Iraq
+
+50
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 106
 NAME:
 
 STATE BATTERY MANUFACTURING ESTABLISHMENT
 
-A.K.A.
+A.K.A.:
 
 STATE BATTERY MANUFACTURING ENTERPRISE
 
-Address:
+ADDRESS:
 
-P.O. Box 190, Al-Waziriyah, Safi El-Din, Al-Hilli St., Baghdad,
-Iraq
+P.O. Box 190, Al-Waziriyah, Safi El-Din, Al-Hilli St.,
+Baghdad, Iraq
 
 107
 NAME:
@@ -3359,7 +4016,7 @@ NAME:
 STATE COMPANY FOR PLASTIC BAGS INDUSTRIES IN
 TIKRIT
 
-Address:
+ADDRESS:
 
 P.O. Box 12, Muhafadha Salah Aldin, Tikrit, Iraq
 
@@ -3369,12 +4026,12 @@ NAME:
 STATE COMPANY FOR DRUGS AND MEDICAL
 APPLIANCES (KIMADIA)
 
-A.K.A.
+A.K.A.:
 
 GENERAL ESTABLISHMENT FOR DRUGS & MEDICAL
 APPLICANCES (KIMA-DIA)
 
-Address:
+ADDRESS:
 
 Mansour City, P.O. Box 6138, Baghdad, Iraq
 
@@ -3383,31 +4040,25 @@ NAME:
 
 STATE COMPANY FOR ELECTRICAL INDUSTRIES
 
-A.K.A.
+A.K.A.:
 
 STATE ENTERPRISE FOR ELECTRICAL INDUSTRIES
 
-A.K.A.
+A.K.A.:
 
 STATE ENTERPRISE FOR ELECTRICAL
 INDUSTRIES/ELECTRICAL LAMPS
 
-A.K.A.
+A.K.A.:
 
 STATE ENTERPRISE FOR GENERATION AND
 TRANSMISSION OF ELECTRICITY
 
-Addresses:
+ADDRESSES:
 
 P.O. Box 1118, Waziria, Baghdad, Iraq
 P.O. Box 9145, Al-Kadhmiyah, Al-Taji, Baghdad, Iraq
 4/356 Al Masbah Building, P.O. Box 1098, Baghdad, Iraq
-
-44
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 110
 NAME:
@@ -3415,21 +4066,27 @@ NAME:
 STATE COMPANY FOR FAIRS AND COMMERCIAL
 SERVICES
 
-Address:
+ADDRESS:
 
-Baghdad Al Nidal Street, P.O. Box 5642-5760, Baghdad, Iraq
+Baghdad Al Nidal Street, P.O. Box 5642–5760, Baghdad, Iraq
+
+51
+
+946.206
+
+Commercio con l'estero
 
 111
 NAME:
 
 STATE COMPANY FOR MACHINERY
 
-A.K.A.
+A.K.A.:
 
 GENERAL ESTABLISHMENT FOR MACHINERY AND
 IMPLEMENT REPAIR
 
-Addresses:
+ADDRESSES:
 
 Sara Camp, P.O. Box 2218, Baghdad, Iraq
 P.O. Box 12050, Al-Doura, Baghdad, Iraq
@@ -3439,14 +4096,13 @@ NAME:
 
 STATE COMPANY FOR OIL PROJECTS
 
-A.K.A.
+A.K.A.:
 
 STATE ORGANIZATION FOR OIL PROJECTS
 
-Addresses:
+ADDRESSES:
 
-Ministry of Oil Complex, Port Said St., P.O. Box 198, Baghdad,
-Iraq
+Ministry of Oil Complex, Port Said St., P.O. Box 198, Baghdad, Iraq
 P.O. Box 198, Sadoon St., Baghdad, Iraq
 
 113
@@ -3454,11 +4110,11 @@ NAME:
 
 STATE CONTRACTING BUILDINGS COMPANY
 
-A.K.A.
+A.K.A.:
 
 STATE COMPANY FOR BUILDING CONTRACTS
 
-Address:
+ADDRESS:
 
 P.O. Box 19036, Al Nahda Area, Baghdad, Iraq
 
@@ -3468,7 +4124,7 @@ NAME:
 STATE CONTRACTING INDUSTRIAL PROJECTS
 COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 5784, Baghdad, Iraq
 
@@ -3478,20 +4134,21 @@ NAME:
 STATE CONTRACTING PILING AND FOUNDATIONS
 COMPANY
 
-A.K.A.
+A.K.A.:
 
 STATE CONTRACTING COMPANY FOR PILING AND
 FOUNDATIONS
 
-Address:
+ADDRESS:
 
 P.O. Box 22072, Al-Nahtha, near Sharki Baghdad Station,
 Baghdad, Iraq
-45
+
+52
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 116
 NAME:
@@ -3499,26 +4156,26 @@ NAME:
 STATE CONTRACTING WATER AND SEWAGE
 PROJECTS COMPANY
 
-A.K.A.
+A.K.A.:
 
 STATE ORGANIZATION FOR WATER AND SEWAGE
 
-A.K.A.
+A.K.A.:
 
-GENERAL ESTABLISHMENT FOR WATER AND SEWAGE
-PROJECTS
+GENERAL ESTABLISHMENT FOR WATER AND
+SEWAGE PROJECTS
 
-A.K.A.
+A.K.A.:
 
 GENERAL ESTABLISHMENT FOR IMPLEMENTING
 WATER AND SEWERAGE PROJECTS
 
-A.K.A.
+A.K.A.:
 
 GENERAL ESTABLISHMENT FOR OPERATION WATER
 AND SEWERAGE PROJECTS
 
-Addresses:
+ADDRESSES:
 
 Street no. 52, Alwiya, P.O. Box 5738, Baghdad, Iraq
 P.O. Box 1011, Basil Square, Baghdad, Iraq
@@ -3530,7 +4187,7 @@ NAME:
 STATE ENGINEERING COMPANY FOR INDUSTRIAL
 DESIGN AND CONSTRUCTION
 
-Address:
+ADDRESS:
 
 Nidhal St., P.O. Box 5614, Baghdad, Iraq
 
@@ -3539,7 +4196,7 @@ NAME:
 
 STATE ENTERPRISE FOR ALUMINUM SEMI PRODUCTS
 
-Address:
+ADDRESS:
 
 P.O. Box 38, Nasiriyah, Iraq
 
@@ -3548,37 +4205,38 @@ NAME:
 
 STATE ENTERPRISE FOR ASBESTOS AND PLASTIC
 
-A.K.A.
+A.K.A.:
 
 ASBESTOS AND PLASTIC INDUSTRIES STATE
 ENTERPRISE
 
-Address:
+ADDRESS:
 
-Zaafarania, Muasker Al-Rasheed, P.O. Box 2418, Baghdad, Iraq
+Zaafarania, Muasker Al-Rasheed, P.O. Box 2418, Baghdad,
+Iraq
 
 120
 NAME:
 
 STATE ENTERPRISE FOR AUTOMOTIVE INDUSTRY
 
-A.K.A.
+A.K.A.:
 
 STATE ENTERPRISE FOR AUTOMOTIVE INDUSTRIES
 
-Address:
+ADDRESS:
 
 P.O. Box 138, Iskandariya-Babylon, Iraq
 
-46
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+53
 
 946.206
 
+Commercio con l'estero
+
 121
 NAME:
-Addresses:
+ADDRESSES:
 
 STATE ENTERPRISE FOR BRICKS INDUSTRIES
 Khalid Bin Walid Street, Baghdad, Iraq
@@ -3589,11 +4247,11 @@ NAME:
 
 STATE ENTERPRISE FOR CABLES AND WIRES
 
-A.K.A.
+A.K.A.:
 
 STATE CABLES AND WIRES ENTERPRISE
 
-Address:
+ADDRESS:
 
 P.O. Box 44, Nassiriyah, Iraq
 
@@ -3602,7 +4260,7 @@ NAME:
 
 STATE ENTERPRISE FOR CONCRETE INDUSTRIES
 
-Address:
+ADDRESS:
 
 Abu Ghraib, P.O. Box 6188, Baghdad, Iraq
 
@@ -3611,7 +4269,7 @@ NAME:
 
 STATE ENTERPRISE FOR DAIRY PRODUCTS
 
-Address:
+ADDRESS:
 
 P.O. Box 11183, Baghdad, Iraq
 
@@ -3621,11 +4279,11 @@ NAME:
 STATE ENTERPRISE FOR DRINKS AND MINERAL
 WATER
 
-A.K.A.
+A.K.A.:
 
 STATE ENTERPRISE FOR SOFT & ALCOHOLIC DRINKS
 
-Addresses:
+ADDRESSES:
 
 P.O. Box 5689, Sara Khatoon Camp, Baghdad, Iraq
 P.O. Box 2108, Al-Za’afaraniya, Baghdad, Iraq
@@ -3635,11 +4293,11 @@ NAME:
 
 STATE ENTERPRISE FOR DRUG INDUSTRIES
 
-A.K.A.
+A.K.A.:
 
 STATE COMPANY FOR DRUG PRODUCTS
 
-Address:
+ADDRESS:
 
 P.O. Box 271, Samara, Iraq
 
@@ -3648,15 +4306,15 @@ NAME:
 
 STATE ENTERPRISE FOR FERTILIZER INDUSTRIES
 
-Address:
+ADDRESS:
 
 P.O. Box 74, Basrah, Iraq
 
-47
+54
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 128
 NAME:
@@ -3664,7 +4322,7 @@ NAME:
 STATE ENTERPRISE FOR GLASS AND CERAMIC
 INDUSTRIES
 
-Address:
+ADDRESS:
 
 Ramadi, Al Anbar, Iraq
 
@@ -3673,7 +4331,7 @@ NAME:
 
 STATE ENTERPRISE FOR GYPSUM INDUSTRIES
 
-Addresses:
+ADDRESSES:
 
 Nidhal Street, P.O. Box 3176, Baghdad, Iraq
 P.O. Box 3176, Sa’doon St., Baghdad, Iraq
@@ -3683,21 +4341,20 @@ NAME:
 
 STATE ENTERPRISE FOR HANDWOVEN CARPETS
 
-A.K.A.
+A.K.A.:
 
 HANDWOVEN CARPETS STATE COMPANY
 
-Address:
+ADDRESS:
 
 Al Nasir Square, Arbil, Iraq
 
 131
 NAME:
+ADDRESSES:
 
-STATE ENTERPRISE FOR IRON AND STEEL INDUSTRIES
-
-Addresses:
-
+STATE ENTERPRISE FOR IRON AND STEEL
+INDUSTRIES
 Khor Al Zubair, P.O. Box 309, Basrah, Iraq
 P.O. Box 438, Khur Al-Zubair, Basrah, Iraq
 
@@ -3706,7 +4363,7 @@ NAME:
 
 STATE ENTERPRISE FOR IRRIGATION PROJECTS
 
-Address:
+ADDRESS:
 
 Karantina, near Sarafiya Bridge, Baghdad, Iraq
 
@@ -3715,14 +4372,14 @@ NAME:
 
 STATE ENTERPRISE FOR LEATHER INDUSTRIES
 
-A.K.A.
+A.K.A.:
 
 STATE LEATHER INDUSTRIES COMPANY
 
-Address:
+ADDRESS:
 
-Karrada Al Sharkiya, Hurriya Square, P.O. Box 3079, Baghdad,
-Iraq
+Karrada Al Sharkiya, Hurriya Square, P.O. Box 3079,
+Baghdad, Iraq
 
 134
 NAME:
@@ -3730,15 +4387,15 @@ NAME:
 STATE ENTERPRISE FOR LIGHT WEIGHT CONCRETE
 AND SAND LIME BRICKS INDUSTRIES
 
-Address:
+ADDRESS:
 
 P.O. Box 416, Bashrah, Kerbala, Iraq
 
-48
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+55
 
 946.206
+
+Commercio con l'estero
 
 135
 NAME:
@@ -3746,15 +4403,17 @@ NAME:
 STATE ENTERPRISE FOR MARKETING EQUIPMENT
 AND MAINTENANCE
 
-Address:
+ADDRESS:
 
 Daura, P.O. Box 12014, Baghdad, Iraq
 
 136
 NAME:
-Addresses:
 
 STATE ENTERPRISE FOR MECHANICAL INDUSTRIES
+
+ADDRESSES:
+
 P.O. Box 5763, Iskandariya, Iraq
 P.O. Box 367, Iskandariyah-Babylon Governate, Iraq
 
@@ -3764,24 +4423,27 @@ NAME:
 STATE ENTERPRISE FOR PETROCHEMICAL
 INDUSTRIES
 
-Address:
+ADDRESS:
 
 Khor Al Zubair, P.O. Box 933, Basrah, Iraq
 
 138
 NAME:
-Addresses:
 
 STATE ENTERPRISE FOR PHOSPHATES
+
+ADDRESSES:
+
 P.O. Box 5954, East Gate, Sadoon St., Baghdad, Iraq
 P.O. Box 5954, South Gate, Al-Kaim, Anbar, Baghdad, Iraq
 
 139
 NAME:
 
-STATE ENTERPRISE FOR PULP AND PAPER INDUSTRIES
+STATE ENTERPRISE FOR PULP AND PAPER
+INDUSTRIES
 
-Address:
+ADDRESS:
 
 P.O. Box 248, Hartha District, Basrah, Iraq
 
@@ -3790,40 +4452,41 @@ NAME:
 
 STATE ENTERPRISE FOR RAW BUILDING MATERIALS
 
-Address:
+ADDRESS:
 
-P.O. Box 5890, Alwiya, near Unknown Soldier, Saadoun Street,
-Baghdad, Iraq
+P.O. Box 5890, Alwiya, near Unknown Soldier, Saadoun
+Street, Baghdad, Iraq
 
 141
 NAME:
 
 STATE ENTERPRISE FOR RUBBER INDUSTRIES
 
-Address:
+ADDRESS:
 
 P.O. Box 71, Diwaniya, Iraq
+
+56
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 142
 NAME:
 
 STATE ENTERPRISE FOR SALTS
 
-Address:
+ADDRESS:
 
 P.O. 2330 Aiwiya, Unknown Soldier, Baghdad, Iraq
-49
-
-946.206
-
-Commercio con l'estero
 
 143
 NAME:
 
 STATE ENTERPRISE FOR SHOPPING CENTRES
 
-Addresses:
+ADDRESSES:
 
 P.O. Box 3095, Al Wahda District, Khalid Bin Al Waleed St.,
 Baghdad, Iraq
@@ -3835,11 +4498,11 @@ NAME:
 STATE ENTERPRISE FOR TEXTILE AND SPINNING
 PRODUCTS IMPORTING AND DISTRIBUTION
 
-A.K.A.
+A.K.A.:
 
 STATE ORGANIZATION FOR TEXTILE INDUSTRIES
 
-Addresses:
+ADDRESSES:
 
 Al Zawria Building, Al Hindiya, P.O. Box 5856, Baghdad, Iraq
 P.O. Box 5817, Al-Nidhal St., Baghdad, Iraq
@@ -3849,15 +4512,17 @@ NAME:
 
 STATE ENTERPRISE FOR VEGETABLE OILS
 
-Address:
+ADDRESS:
 
 P.O. Box 2379, Muaskar Al Rashid Road, Baghdad, Iraq
 
 146
 NAME:
-Addresses:
 
 STATE ENTERPRISE FOR WOOD INDUSTRIES
+
+ADDRESSES:
+
 Abu Sukhair, P.O. Box 20, Najaf, Iraq
 Manadhira, Al-Najaf, Iraq
 
@@ -3867,19 +4532,25 @@ NAME:
 STATE ESTABLISHMENT OF AGRICULTURE IN
 DUJAILA / DUJAILA AGRO-INDUSTRIAL COMPLEX
 
-Address:
+ADDRESS:
 
 P.O. Box Aioroba, K 29 Oroba, Kut, Iraq
 
 148
 NAME:
 
-STATE ESTABLISHEMENT FOR THE MANAGEMENT OF
-TOURIST UTILITIES
+STATE ESTABLISHEMENT FOR THE MANAGEMENT
+OF TOURIST UTILITIES
 
-Address:
+ADDRESS:
 
 P.O. Box 1113, Khalid Ibn Al-Waleed St., Baghdad, Iraq
+
+57
+
+946.206
+
+Commercio con l'estero
 
 149
 NAME:
@@ -3887,15 +4558,9 @@ NAME:
 STATE ESTABLISHMENT FOR AGRICULTURAL
 MARKETING
 
-Address:
+ADDRESS:
 
 Eastern Karrda, Baghdad, Iraq
-
-50
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 150
 NAME:
@@ -3903,7 +4568,7 @@ NAME:
 STATE ESTABLISHMENT FOR HOUSING
 IMPLEMENTATION OF SOUTHERN AREA
 
-Address:
+ADDRESS:
 
 P.O. Box 16, Misan, Iraq
 
@@ -3912,7 +4577,7 @@ NAME:
 
 STATE ESTABLISHMENT FOR IRAQI STORES
 
-Address:
+ADDRESS:
 
 P.O. Box 26, Rashid Street, Baghdad, Iraq
 
@@ -3922,7 +4587,7 @@ NAME:
 STATE ESTABLISHMENT FOR OIL REFINING AND GAS
 PROCESSING
 
-Address:
+ADDRESS:
 
 P.O. Box 3069, Sa’doon St., Baghdad, Iraq
 
@@ -3931,7 +4596,7 @@ NAME:
 
 STATE ESTABLISHMENT FOR OIL TRAINING
 
-Address:
+ADDRESS:
 
 P.O. Box, 6073, Al-Mansoor, Baghdad, Iraq
 
@@ -3941,16 +4606,17 @@ NAME:
 STATE ESTABLISHMENT FOR PREFABRICATED
 BUILDINGS
 
-Address:
+ADDRESS:
 
 P.O. Box 9129, Taji/Kadimiya, Baghdad, Iraq
 
 155
 NAME:
 
-STATE ESTABLISHMENT FOR SLAUGHTERING HOUSES
+STATE ESTABLISHMENT FOR SLAUGHTERING
+HOUSES
 
-Address:
+ADDRESS:
 
 Dora, Baghdad, Iraq
 
@@ -3959,24 +4625,24 @@ NAME:
 
 STATE ESTABLISHMENT OF HADITHA DAM
 
-Address:
+ADDRESS:
 
 Haklanya, Haditha, Iraq
+
+58
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 157
 NAME:
 
 STATE ESTABLISHMENT OF HEMREEN DAM
 
-Address:
+ADDRESS:
 
 6 Mukdadiya, Mukdadiya, Iraq
-
-51
-
-946.206
-
-Commercio con l'estero
 
 158
 NAME:
@@ -3984,7 +4650,7 @@ NAME:
 STATE ESTABLISHMENT OF HOUSING
 IMPLEMENTATION
 
-Address:
+ADDRESS:
 
 P.O. Box 7021, Karadt Mariam, Baghdad, Iraq
 
@@ -3994,7 +4660,7 @@ NAME:
 STATE ESTABLISHMENT OF HOUSING
 IMPLEMENTATION IN RURAL AREAS
 
-Address:
+ADDRESS:
 
 P.O. Box 7041, Uqba Bin Nafia Square, Baghdad, Iraq
 
@@ -4004,7 +4670,7 @@ NAME:
 STATE ESTABLISHMENT OF HOUSING
 IMPLEMENTATION OF NORTHERN AREA
 
-Address:
+ADDRESS:
 
 P.O. Box 265, Majzarah, Kirkuk, Iraq
 
@@ -4013,7 +4679,7 @@ NAME:
 
 STATE ESTABLISHMENT OF MOSUL DAM
 
-Address:
+ADDRESS:
 
 Ninewa Governorate, Mosul, Iraq
 
@@ -4023,7 +4689,7 @@ NAME:
 STATE ESTABLISHMENT OF SMALL DAMS AND
 REGULATORS
 
-Address:
+ADDRESS:
 
 Sinak, Baghdad, Iraq
 
@@ -4032,9 +4698,15 @@ NAME:
 
 STATE OIL MARKETING ORGANIZATION
 
-Address:
+ADDRESS:
 
 P.O. Box 5118, Khanat Al-Jaysh, Baghdad, Iraq
+
+59
+
+946.206
+
+Commercio con l'estero
 
 164
 NAME:
@@ -4042,32 +4714,26 @@ NAME:
 STATE ORGANIZATION FOR AGRICULTURAL
 MECHANIZATION AND AGRICULTURAL SUPPLIES
 
-A.K.A.
+A.K.A.:
 
 STATE ORGANIZATION FOR AGRICULTURAL
 MECHANIZATION
 
-A.K.A.
+A.K.A.:
 
 STATE ESTABLISHMENT FOR AGRICULTURAL
 MECHANIZATION
 
-A.K.A.
+A.K.A.:
 
 CENTRE FOR AGRICULTURAL MECHANIZATION
 
-52
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
-
-A.K.A.
+A.K.A.:
 
 STATE ESTABLISHMENT FOR AGRICULTURAL
 SUPPLIES
 
-Addresses:
+ADDRESSES:
 
 P.O. Box 26028, Waziriya, opp Al Bakr University, Baghdad,
 Iraq
@@ -4081,7 +4747,7 @@ NAME:
 
 STATE ORGANIZATION FOR ANIMAL PRODUCTION
 
-Address:
+ADDRESS:
 
 Zafaraniya Area, near Post Office, Baghdad, Iraq; P.O. Box
 3073, Karadde Charkieya/Erkhaita, Baghdad, Iraq
@@ -4091,51 +4757,51 @@ NAME:
 
 STATE ORGANIZATION FOR BUILDINGS
 
-A.K.A.
+A.K.A.:
 
 STATE ORGANIZATION OF BUILDING
 
-A.K.A.
+A.K.A.:
 
 DESIGN AND STUDIES SECTION
 
-A.K.A.
+A.K.A.:
 
 GENERAL ESTABLISHMENT OF BUILDINGS FOR
 CENTRAL REGION
 
-A.K.A.
+A.K.A.:
 
 GENERAL ESTABLISHMENT OF BUILDINGS FOR
 NORTHERN REGION
 
-A.K.A.
+A.K.A.:
 
 GENERAL ESTABLISHMENT OF BUILDINGS FOR
 SOUTHERN REGION
 
-Addresses:
+ADDRESSES:
 
 Museum Square, Karkh, Baghdad, Iraq
-Mosul, left side, near Al Hurya Bridge, P.O. Box 368, Baghdad,
-Iraq
+Mosul, left side, near Al Hurya Bridge, P.O. Box 368,
+Baghdad, Iraq
 Karkh, Karadat Mariam, Baghdad, Iraq
 Maysan, Iraq
+
+60
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 167
 NAME:
 
 STATE ORGANIZATION FOR CHEMICAL INDUSTRIES
 
-Address:
+ADDRESS:
 
 Jumhiriya St., Khullani Square, P.O. Box 5424, Baghdad, Iraq
-
-53
-
-946.206
-
-Commercio con l'estero
 
 168
 NAME:
@@ -4143,7 +4809,7 @@ NAME:
 STATE ORGANIZATION FOR CONSTRUCTION
 INDUSTRIES
 
-Address:
+ADDRESS:
 
 P.O. Box 2101, Masbeh Square, Baghdad, Iraq
 
@@ -4152,23 +4818,22 @@ NAME:
 
 STATE ORGANIZATION FOR ELECTRICITY
 
-A.K.A.
+A.K.A.:
 
 STATE ORGANIZATION OF ELECTRICITY, SOUTHERN
 ELECTRICAL REGION
 
-A.K.A.
+A.K.A.:
 
 STATE ORGANIZATION OF ELECTRICITY /
 DEPARTMENT OF COMPUTING AND STATISTICS
 
-Addresses:
+ADDRESSES:
 
-Off Jumhuriya St/Building 166, Nafoora Square, P.O. Box 5796,
-Baghdad, Iraq
+Off Jumhuriya St/Building 166, Nafoora Square, P.O. Box
+5796, Baghdad, Iraq
 P.O. Box 230, Basrah, Iraq
-P.O. Box 14171 Jumhuriya St., Maidan Building no. 9, Baghdad,
-Iraq
+P.O. Box 14171 Jumhuriya St., Maidan Building no. 9, Baghdad, Iraq
 
 170
 NAME:
@@ -4176,7 +4841,7 @@ NAME:
 STATE ORGANIZATION FOR ENGINEERING
 INDUSTRIES
 
-Addresses:
+ADDRESSES:
 
 Ministry of Industry Building, Al Nidal St., P.O. Box 5614,
 Baghdad, Iraq
@@ -4187,22 +4852,28 @@ NAME:
 
 STATE ORGANIZATION FOR FISHERIES
 
-A.K.A.
+A.K.A.:
 
 STATE FISHERIES ORGANIZATION
 
-A.K.A.
+A.K.A.:
 
 STATE ENTERPRISE FOR SEA FISHERIES
 
-A.K.A.
+A.K.A.:
 
 STATE ENTERPRISE FOR INLAND FISHERIES
 
-Addresses:
+ADDRESSES:
 
 P.O. Box 3296, near Aqaba Bin Nafa Square, Baghdad, Iraq
 P.O. Box 260, Basrah, Iraq
+
+61
+
+946.206
+
+Commercio con l'estero
 
 172
 NAME:
@@ -4210,57 +4881,52 @@ NAME:
 STATE ORGANIZATION FOR INDUSTRIAL
 DEVELOPMENT
 
-Address:
+ADDRESS:
 
 Khullani Square, Khulafa St., Baghdad, Iraq
-
-54
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 173
 NAME:
 
 STATE ORGANIZATION FOR IRRIGATION PROJECTS
 
-A.K.A.
+A.K.A.:
 
 GENERAL ESTABLISHMENT FOR IRRIGATION
 PROJECTS
 
-Addresses:
+ADDRESSES:
 
 Northgate, Karanteena, P.O. Box 148, Baghdad, Iraq
-Al-Muadham, near Engineering College, P.O. Box 14186, Baghdad, Iraq
+Al-Muadham, near Engineering College, P.O. Box 14186,
+Baghdad, Iraq
 
 174
 NAME:
 
 STATE ORGANIZATION FOR LAND RECLAMATION
 
-A.K.A.
+A.K.A.:
 
 GENERAL ESTABLISHMENT FOR PLANTATION AND
 DEVELOPMENT OF THE RECLAIMED LANDS
 
-A.K.A.
+A.K.A.:
 
-GENERAL ESTABLISHMENT FOR EXECUTION OF LAND
-RECLAMATION CONTRACTS
+GENERAL ESTABLISHMENT FOR EXECUTION OF
+LAND RECLAMATION CONTRACTS
 
-A.K.A.
+A.K.A.:
 
-GENERAL ESTABLISHMENT FOR LAND RECLAMATION
-OF CENTRAL AND NORTHERN AREAS
+GENERAL ESTABLISHMENT FOR LAND
+RECLAMATION OF CENTRAL AND NORTHERN AREAS
 
-A.K.A.
+A.K.A.:
 
-GENERAL ESTABLISHMENT FOR LAND RECLAMATION
-OF SOUTHERN AREAS
+GENERAL ESTABLISHMENT FOR LAND
+RECLAMATION OF SOUTHERN AREAS
 
-Addresses:
+ADDRESSES:
 
 Amiriya, Abu Gharib, P.O. Box 6161, Baghdad, Iraq
 P.O. Box 6061, Aamrlya 7, Nisan, Iraq
@@ -4273,54 +4939,55 @@ NAME:
 STATE ORGANIZATION FOR OIL PRODUCTS AND GAS
 DISTRIBUTION
 
-A.K.A.
+A.K.A.:
 
 STATE ORGANIZATION FOR DISTRIBUTION OF OIL
 PRODUCTS AND GAS
 
-Address:
+ADDRESS:
 
 Khayam Cinema St., Southgate, P.O. Box 302, Baghdad, Iraq
+
+62
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 176
 NAME:
 
 STATE ORGANIZATION FOR ROADS AND BRIDGES
 
-A.K.A.
+A.K.A.:
 
-STATE ESTABLISHMENT OF BRIDGES CONSTRUCTION
+STATE ESTABLISHMENT OF BRIDGES
+CONSTRUCTION
 
-A.K.A.
+A.K.A.:
 
 STATE ESTABLISHMENT FOR MIDDLE AREA (ROADS)
 
-A.K.A.
+A.K.A.:
 
 STATE ESTABLISHMENT OF CONSTRUCTION OF
 ROADS (SOUTHERN AREA)
 
-55
-
-946.206
-
-Commercio con l'estero
-
-A.K.A.
+A.K.A.:
 
 STATE ESTABLISHMENT OF CONSTRUCTION OF
 ROADS (NORTHERN AREA)
 
-A.K.A.
+A.K.A.:
 
 STATE ESTABLISHMENT OF CONSTRUCTION OF
 ROADS (MIDDLE AREA AROUND ELPHURATE)
 
-A.K.A.
+A.K.A.:
 
 STATE ESTABLISHMENT OF EXPRESSWAY ROADS
 
-Addresses:
+ADDRESSES:
 
 Karradat Mariam, Karkh, P.O. Box 917, Baghdad, Iraq
 Nassiryah, Iraq
@@ -4333,7 +5000,7 @@ NAME:
 
 STATE ORGANIZATION FOR TECHNICAL INDUSTRIES
 
-Address:
+ADDRESS:
 
 Khullani St., Baghdad, Iraq
 
@@ -4342,9 +5009,10 @@ NAME:
 
 STATE ORGANIZATION FOR TOURISM
 
-Addresses:
+ADDRESSES:
 
-P.O. Box 2387, Alwiyah, Saadoon St., Karrada Al Basra, Baghdad, Iraq
+P.O. Box 2387, Alwiyah, Saadoon St., Karrada Al Basra,
+Baghdad, Iraq
 Al-Masbah, near Al Fatih Square, Baghdad, Iraq
 
 179
@@ -4353,16 +5021,22 @@ NAME:
 STATE ORGANIZATION FOR AGRICULTURAL
 MARKETING
 
-Address:
+ADDRESS:
 
 Karkh, Nisoor Square, Baghdad, Iraq
+
+63
+
+946.206
+
+Commercio con l'estero
 
 180
 NAME:
 
 STATE ORGANIZATION FOR FOOD INDUSTRIES
 
-Address:
+ADDRESS:
 
 P.O. Box 2301, Alwiya, Camp Sarah Khatoon, Baghdad, Iraq
 
@@ -4371,22 +5045,16 @@ NAME:
 
 STATE ORGANIZATION FOR MINERALS
 
-Address:
+ADDRESS:
 
 P.O. Box 2330, Sa’doon Street, Baghdad, Iraq
-
-56
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 182
 NAME:
 
 STATE ORGANIZATION OF HOUSING
 
-Address:
+ADDRESS:
 
 P.O. Box 5824, Jumhuriya Street, Baghdad, Iraq
 
@@ -4395,7 +5063,7 @@ NAME:
 
 STATE SEWING COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 14007, Waziriya, Baghdad, Iraq
 
@@ -4404,16 +5072,17 @@ NAME:
 
 STATE STEEL PIPES COMPANY
 
-Address:
+ADDRESS:
 
 P.O. Box 352, Um Qasr, Basrah, Iraq
 
 185
 NAME:
 
-STATE TRADE ORGANIZATION FOR CAPITAL GOODS, D
+STATE TRADE ORGANIZATION FOR CAPITAL GOODS,
+D
 
-Addresses:
+ADDRESSES:
 
 Al Ljtimai Building, Jumhuriya St. (Al Khullani Square), P.O.
 Box 5948, Baghdad, Iraq
@@ -4421,14 +5090,18 @@ Box 5948, Baghdad, Iraq
 
 186
 NAME:
+ADDRESSES:
 
 STATE TRADE ORGANIZATION FOR CONSUMER
 GOODS
-
-Addresses:
-
 Al Masbah Area, Aqaba Ibn Nafaa Square, Baghdad, Iraq
 P.O. Box 322, Al-Masbah, Baghdad, Iraq
+
+64
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 187
 NAME:
@@ -4436,9 +5109,9 @@ NAME:
 STATE TRADING COMPANY FOR CONSTRUCTION
 MATERIALS
 
-Addresses:
+ADDRESSES:
 
-P.O. Box 602-5720, Baghdad, Iraq
+P.O. Box 602–5720, Baghdad, Iraq
 Al-Karradah Al Sharkiya, P.O. Box 5720, Baghdad, Iraq
 
 188
@@ -4447,22 +5120,17 @@ NAME:
 STATE TRADING ENTERPRISE FOR EQUIPMENT AND
 HAND TOOLS
 
-Addresses:
+ADDRESSES:
 
 Khalid Al Bin Al Waleed St., P.O. Box 414, Baghdad, Iraq
 Camp Sarah, New Baghdad St., Baghdad, Iraq
-57
-
-946.206
-
-Commercio con l'estero
 
 189
 NAME:
 
 STATE TRADING ENTERPRISE FOR MACHINERY
 
-Address:
+ADDRESS:
 
 P.O. Box 2218, Camp Sarah, Baghdad, Iraq
 
@@ -4472,12 +5140,12 @@ NAME:
 STATE TRADING ENTERPRISE FOR PRECISION
 INSTRUMENTS
 
-A.K.A.
+A.K.A.:
 
 STATE ESTABLISHMENT FOR PRECISION
 INSTRUMENTS
 
-Address:
+ADDRESS:
 
 Saadoun St., P.O. Box 3164, Baghdad, Iraq
 
@@ -4486,11 +5154,12 @@ NAME:
 
 STEEL AND TIMBER STATE ENTERPRISE
 
-A.K.A.
+A.K.A.:
 
-STATE TRADING ENTERPRISE FOR STEEL AND TIMBER
+STATE TRADING ENTERPRISE FOR STEEL AND
+TIMBER
 
-Address:
+ADDRESS:
 
 Arasat Al Hindya St., Salman Daoud Al Haydar Building, P.O.
 Box 602, Baghdad, Iraq
@@ -4500,20 +5169,26 @@ NAME:
 
 SULAIMANIYAH SUGAR STATE COMPANY
 
-A.K.A.
+A.K.A.:
 
 SULAIMANIYA SUGAR STATE ENTERPRISE
 
-Address:
+ADDRESS:
 
 P.O. Box 5, Sulaimaniyah, Iraq
+
+65
+
+946.206
+
+Commercio con l'estero
 
 193
 NAME:
 
 TAJI INDUSTRIAL COMPLEX
 
-Address:
+ADDRESS:
 
 P.O. Box 526, Baghdad/Alwyiyah Kadhmiyah/Taji, Baghdad,
 Iraq
@@ -4524,30 +5199,24 @@ NAME:
 VOCATIONAL TRAINING CENTRE FOR ENGINEERING
 AND METALLIC INDUSTRIES
 
-A.K.A.
+A.K.A.:
 
 VOCATIONAL TRAINING CENTRE FOR ENGINEERING
 
-Address:
+ADDRESS:
 
 Iskandariya-Babil, Iraq
-
-58
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 195
 NAME:
 
 WOOLLEN INDUSTRIES FACTORY OF ARBIL
 
-A.K.A.
+A.K.A.:
 
 WOOLLEN TEXTILE STATE COMPANY IN ARBIL
 
-Address:
+ADDRESS:
 
 P.O. Box 101, Arbil, Iraq
 
@@ -4560,7 +5229,7 @@ A.K.A.
 
 WOOLLEN TEXTILE STATE COMPANY IN NASIRYA
 
-Address:
+ADDRESS:
 
 P.O. Box 108, Nassiriyah, Iraq
 
@@ -4569,7 +5238,7 @@ NAME:
 
 AL WASEL AND BABEL GENERAL TRADING LLC
 
-Addresses:
+ADDRESSES:
 
 Ibrahim Saeed Lootah Building, Al Ramool Street, P.O. Box
 10631 & 638, Rashidiya, Dubai, United Arab Emirates
@@ -4580,34 +5249,42 @@ Villa in the Harasiyah area, Baghdad, Iraq
 198
 NAME:
 
-AL-HUDA STATE COMPANY FOR RELIGIOUS TOURISM
+AL-HUDA STATE COMPANY FOR RELIGIOUS
+TOURISM
 
-A.K.A.
+A.K.A.:
 
 AL-HUDA FOR RELIGIOUS TOURISM COMPANY
 
-A.K.A.
+A.K.A.:
 
-AL-HODA STATE COMPANY FOR RELIGIOUS TOURISM
+AL-HODA STATE COMPANY FOR RELIGIOUS
+TOURISM
 
-A.K.A.
+A.K.A.:
 
 AL-HODA FOR RELIGIOUS TOURISM COMPANY
 
-Address:
+ADDRESS:
 
 Iraq
+
+66
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 199
 NAME:
 
 AVIATRANS ANSTALT
 
-A.K.A.
+A.K.A.:
 
 AVIATRANS ESTABLISHMENT
 
-Address:
+ADDRESS:
 
 Ruggell, Liechtenstein
 
@@ -4616,33 +5293,28 @@ NAME:
 
 LOGARCHEO S.A.
 
-F.K.A.
+F.K.A.:
 
 LOGARCHEO AG
 
-Address:
+ADDRESS:
 
 Chemin du Carmel, 1661 Le Paquier-Montbarry Switzerland
 
-Federal No.:
+FEDERAL NO.:
 
-CH-2 17-0-431-423-3 (Switzerland)
-59
-
-946.206
-
-Commercio con l'estero
+CH-217-0-431-423-3 (Switzerland)
 
 201
 NAME:
 
 MIDCO FINANCIAL, S.A.
 
-A.K.A.
+A.K.A.:
 
 MIDCO FINANCE, S.A.
 
-Federal No.:
+FEDERAL NO.:
 
 CH-660-0-469-982-0 (Switzerland)
 
@@ -4651,17 +5323,15 @@ NAME:
 
 MONTANA MANAGEMENT, INC.
 
-Address:
+ADDRESS:
 
 Panama
 
 203
 NAME:
+ADDRESSES:
 
 Al-ARABI TRADING COMPANY
-
-Addresses:
-
 Hai Babil, Lane 11, District 929, Baghdad, Iraq
 Hai Al-Wahda, Lane 15, Area 902, Office 10, Baghdad, Iraq
 P.O. Box 2337, Alwiyah, Baghdad, Iraq
@@ -4671,47 +5341,53 @@ NAME:
 
 AL-BASHAIR TRADING COMPANY, LTD
 
-A.K.A.
+A.K.A.:
 
 AL-BASHAER TRADING COMPANY, LTD
 
-A.K.A.
+A.K.A.:
 
 AL-BASHIR TRADING COMPANY, LTD
 
-A.K.A.
+A.K.A.:
 
 AL-BASHA’IR TRADING COMPANY, LTD
 
-A.K.A.
+A.K.A.:
 
 AL-BASHAAIR TRADING COMPANY, L TD
 
-A.K.A.
+A.K.A.:
 
 AL-BUSHAIR TRADING COMPANY, LTD
 
-Address:
+ADDRESS:
 
 Sadoon St, Al-Ani Building, first floor, Baghdad, Iraq
 
+67
+
+946.206
+
+Commercio con l'estero
+
 205
 NAME:
-Addresses:
 
-TRADING AND TRANSPORT SERVICES COMPANY, LTD.
+TRADING AND TRANSPORT SERVICES COMPANY,
+LTD.
+
+ADDRESSES:
+
 Al-Razi Medical Complex, Jabal Al-Hussein, Amman, Jordan
 P.O. Box 212953, Amman 11121, Jordan
 P.O. Box 910606, Amman 11191, Jordan
 
-Other information: Trading and Transport Services Company, Ltd was associated
+OTHER
+INFORMATION:
+
+Trading and Transport Services Company, Ltd was associated
 with Uday Saddam Hussein’s front companies.
-
-60
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 206
 NAME:
@@ -4719,24 +5395,22 @@ NAME:
 ALFA COMPANY LIMITED FOR INTERNATIONAL
 TRADING AND MARKETING
 
-A.K.A.
+A.K.A.:
 
 ALFA TRADING COMPANY
 
-A.K.A.
+A.K.A.:
 
 ALFA INVESTMENT AND INTERNATIONAL TRADING
 
-Address:
+ADDRESS:
 
 P.O. Box 910606, Amman 11191, Jordan
 
-Other information: The Alfa Company Limited for International Trading and Marketing was directed by Nabil Victor Karam.
+OTHER
+INFORMATION:
 
-61
+The Alfa Company Limited for International Trading and
+Marketing was directed by Nabil Victor Karam.
 
-946.206
-
-62
-
-Commercio con l'estero
+68
