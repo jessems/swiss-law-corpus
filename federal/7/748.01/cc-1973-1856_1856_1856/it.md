@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA)"
 short: "ONA"
 lang: "it"
-version: "2003-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20030915/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20030915-it-pdf-a.pdf"
+version: "2005-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20050905/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20050905-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla navigazione aerea
 748.01
 
 (ONA)
-del 14 novembre 1973 (Stato 23 settembre 2003)
+del 14 novembre 1973 (Stato 30 agosto 2005)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 21 dicembre 19481 sulla navigazione aerea (detta qui di
@@ -40,6 +40,7 @@ Art. 2
 
 memente all’allegato.6
 2 Sono considerati aeromobili di Stato gli aeromobili militari, della dogana o della
+
 polizia federale o cantonale oppure quelli che il Consiglio federale ha espressamente
 designati come tali.7
 
@@ -49,12 +50,13 @@ RS 748.0
 2
 RU 1974 447
 3
-Fussnotentext
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
+(RU 1994 3028).
 4
 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
 5
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 6
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3028).
 7
@@ -72,12 +74,16 @@ Aeromobili senza occupanti
 
 Art. 2a
 1 Aeromobili, senza occupanti, del peso superiore ai 30 kg, possono essere impiegati
+
 soltanto previa autorizzazione dell’Ufficio federale dell’aviazione civile (Ufficio
 federale).
 2 I Cantoni, per ridurre il danneggiamento dell’ambiente e il pericolo di persone e
+
 cose al suolo, sono autorizzati a prendere misure riguardanti aeromobili, senza
 occupanti, del peso inferiore ai 30 kg.
-3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni9 (Dipartimento) disciplina i particolari.
+3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunica-
+
+zioni9 (Dipartimento) disciplina i particolari.
 
 12b10
 
@@ -87,6 +93,7 @@ Art. 2b
 1 L’esercizio di aeroplani con occupanti, il cui carico alare è inferiore a 20 kg/m2 è
 vietato.
 2 L’Ufficio federale può accordare singole autorizzazioni per voli di collaudo ed altri
+
 casi speciali.
 
 13
@@ -97,24 +104,22 @@ Art. 311
 
 Immatricolazione
 
-1 L’Ufficio federale12 registra nella matricola gli aeroplani, gli elicotteri e gli altri ae-
+1 L’Ufficio federale12 registra nella matricola gli aeroplani, gli elicotteri e gli altri
 
-romobili ad ali rotanti, i motoveleggiatori, gli alianti, i palloni liberi con occupanti e i
-dirigibili se:
+aeromobili ad ali rotanti, i motoveleggiatori, gli alianti, i palloni liberi con occupanti
+e i dirigibili se:
 a.
 
-adempiono le condizioni richieste segnatamente per quanto concerne la
-proprietà (art. 4 e 5);
+adempiono le condizioni richieste segnatamente per quanto concerne la proprietà (art. 4 e 5);
 
 b.
 
-sono destinati a circolare con insegne di nazionalità e immatricolazione
-svizzere.
+sono destinati a circolare con insegne di nazionalità e immatricolazione svizzere.
 
 2 L’Ufficio federale può autorizzare la registrazione nella matricola svizzera di un
+
 aeromobile che non adempie le esigenze sulla proprietà, se quest’ultimo deve essere
 usato per parecchio tempo da un’impresa svizzera di aerotrasporti commerciali.13
-
 8
 9
 10
@@ -139,6 +144,7 @@ ONA
 
 3 Gli aeromobili svizzeri di Stato possono essere registrati nella matricola.
 4 L’immatricolazione può essere rifiutata quando l’aeromobile non risponde in modo
+
 evidente alle esigenze di attitudine al volo applicabili in Svizzera, né alle disposizioni sulla protezione dell’ambiente.
 5 ...14
 
@@ -156,8 +162,7 @@ b.
 
 stranieri i quali, in virtù di accordi internazionali16, segnatamente per quanto
 riguarda la partecipazione al capitale e alla direzione di imprese di trasporti
-aerei, sono parificati a cittadini svizzeri e hanno il domicilio in Svizzera
-nonché un’autorizzazione a soggiornarvi per un determinato periodo;
+aerei, sono parificati a cittadini svizzeri e hanno il domicilio in Svizzera nonché un’autorizzazione a soggiornarvi per un determinato periodo;
 
 c.
 
@@ -176,9 +181,8 @@ collettività o enti di diritto pubblico svizzeri;
 f.
 
 associazioni, costituite secondo il diritto svizzero, se i due terzi dei membri e
-del comitato nonché il presidente, hanno il domicilio in Svizzera e sono
-cittadini svizzeri o stranieri, che sono parificati a cittadini svizzeri in virtù di
-accordi internazionali17 .
+del comitato nonché il presidente, hanno il domicilio in Svizzera e sono cittadini svizzeri o stranieri, che sono parificati a cittadini svizzeri in virtù di
+accordi internazionali17.
 
 Art. 518
 
@@ -191,9 +195,7 @@ Art. 619
 Domanda d’immatricolazione
 
 1 L’immatricolazione di un aeromobile deve essere domandata dal proprietario.
-2 Alla domanda devono essere allegati:
 
-a.
 14
 15
 16
@@ -201,7 +203,6 @@ a.
 18
 19
 
-i documenti comprovanti la proprietà del richiedente;
 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 14 mar. 1994 (RU 1994 735).
 Un elenco di questi accordi può essere consultato presso l’Ufficio federale dell’aviazione
@@ -217,6 +218,12 @@ Nuovo testo giusta il n. I dell’O del 14 mar. 1994 (RU 1994 735).
 
 Aviazione
 
+2 Alla domanda devono essere allegati:
+
+a.
+
+i documenti comprovanti la proprietà del richiedente;
+
 b.
 
 per le società commerciali e le società cooperative, la prova che adempiono
@@ -224,8 +231,7 @@ le condizioni dell’articolo 4 lettera d;
 
 c.
 
-per le associazioni, la prova che adempiono le condizioni dell’articolo 4
-lettera f;
+per le associazioni, la prova che adempiono le condizioni dell’articolo 4 lettera f;
 
 d.
 
@@ -314,8 +320,7 @@ Art. 10
 Modificazioni
 
 Il proprietario iscritto e, se è iscritto, l’utente dell’aeromobile debbono annunciare
-per scritto all’Ufficio federale, entro dieci giorni, ogni modificazione delle condizioni menzionate negli articoli 4 a 7. Il certificato d’immatricolazione ed il certificato
-di navigabilità devono essere allegati a questa dichiarazione.22
+per scritto all’Ufficio federale, entro dieci giorni, ogni modificazione delle condizioni menzionate negli articoli 4 a 7. Il certificato d’immatricolazione ed il certificato di navigabilità devono essere allegati a questa dichiarazione.22
 Art. 11
 
 Cancellazione
@@ -326,15 +331,18 @@ a.
 
 a richiesta del proprietario;
 
-b.23 d’ufficio, se:
+b.23
+
+d’ufficio, se:
+
 –
 
 una condizione scritta non è più adempiuta;
 
 –
 
-il certificato di sdoganamento o il certificato di franchigia provvisoria non
-è prodotto;
+il certificato di sdoganamento o il certificato di franchigia provvisoria non è
+prodotto;
 
 –
 
@@ -347,8 +355,8 @@ l’aeromobile è stato distrutto.
 
 2 Se l’aeromobile è intavolato nel registro aeronautico, l’immatricolazione non può
 
-essere cancellata prima della radiazione in questo registro. I certificati di un aeromobile la cui iscrizione deve essere cancellata d’ufficio sono, tuttavia, ritirati già prima
-della cancellazione.
+essere cancellata prima della radiazione in questo registro. I certificati di un aeromobile la cui iscrizione deve essere cancellata d’ufficio sono, tuttavia, ritirati già
+prima della cancellazione.
 3 L’Ufficio federale, se richiesto, attesta la cancellazione.
 
 14
@@ -357,6 +365,7 @@ Contrassegni di nazionalità e d’immatricolazione
 
 Art. 12
 L’Ufficio federale emana le prescrizioni sui contrassegni di nazionalità e d’immatricolazione degli aeromobili svizzeri.
+
 21
 22
 23
@@ -409,8 +418,8 @@ la Confederazione ne risponde ai sensi della legge del 14 marzo 195828 sulla res
 
 fare eseguire i voli di controllo da un pilota di sua scelta.
 3 La garanzia della responsabilità civile verso i terzi a terra deve essere prestata
-durante ogni volo di controllo.
 
+durante ogni volo di controllo.
 Art. 1629
 
 Certificato di navigabilità, certificato di rumore e di emissione
@@ -418,10 +427,14 @@ di sostanze tossiche
 
 La navigabilità degli aeromobili immatricolati è attestata nel certificato di navigabilità e il livello del rumore e l’emissione di sostanze tossiche degli aeromobili a
 motore nel certificato di rumore e di emissione di sostanze tossiche.
-Art. 1730 Certificati esteri di navigabilità nonché di rumore e di sostanze tossiche31
-1 I certificati stranieri di navigabilità possono essere riconosciuti dall’Ufficio federale
-a condizione che siano stati rilasciati:
+Art. 1730
 
+Certificati esteri di navigabilità nonché di rumore e di sostanze
+tossiche31
+
+1 I certificati stranieri di navigabilità possono essere riconosciuti dall’Ufficio fede-
+
+rale a condizione che siano stati rilasciati:
 a.
 25
 26
@@ -434,16 +447,16 @@ a.
 6
 
 secondo le disposizioni vigenti in Svizzera;
-Nuova designazione giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU
-1994 3028). Di detta modificazione è tenuto conto in tutto il presente testo.
+Nuova designazione giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
+(RU 1994 3028). Di detta modificazione è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 5 mar. 1984 (RU 1984 318).
 Abrogati dal n. I dell’O del 25 ago. 1976 (RU 1976 1921).
 RS 170.32
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 6 dic. 1982 (RU 1982 2277).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 
 748.01
 
@@ -458,9 +471,9 @@ c.
 secondo le prescrizioni straniere o internazionali che soddisfano almeno alle
 esigenze minime svizzere e che sono riconosciute dall’Ufficio federale.
 
-2 I certificati esteri di rumore e di sostanze tossiche possono essere riconosciuti dal-
+2 I certificati esteri di rumore e di sostanze tossiche possono essere riconosciuti
 
-l’Ufficio federale a condizione che siano stati rilasciati:
+dall’Ufficio federale a condizione che siano stati rilasciati:
 a.
 
 secondo norme che soddisfano almeno le esigenze minime svizzere, o
@@ -470,8 +483,8 @@ b.
 secondo norme internazionali, vincolanti anche per la Svizzera.32
 
 3 È fatto salvo il controllo supplementare destinato a verificare se l’aeromobile è atto
-al volo e se soddisfa le esigenze riguardanti la limitazione dei rumori e dell’emissione di sostanze tossiche.33
 
+al volo e se soddisfa le esigenze riguardanti la limitazione dei rumori e dell’emissione di sostanze tossiche.33
 Art. 18
 
 Ammissione alla circolazione34
@@ -482,7 +495,10 @@ a.
 
 se è atto al volo;
 
-b.35 se soddisfa alle esigenze della lotta contro i rumori e le altre immissioni;
+b.35
+
+se soddisfa alle esigenze della lotta contro i rumori e le altre immissioni;
+
 c.
 
 se è prestata la garanzia della responsabilità civile verso i terzi a terra;
@@ -492,9 +508,13 @@ d.
 se, nel caso di un aeromobile importato, è fornita la prova che è stato sdoganato o che beneficia provvisoriamente di una franchigia doganale.
 
 2 ...36
-3 L’ammissione alla circolazione è attestata con il rilascio del certificato di navigabilità. In questo certificato o nei rispettivi allegati l’Ufficio federale può stabilire le
+3 L’ammissione alla circolazione è attestata con il rilascio del certificato di naviga-
+
+bilità. In questo certificato o nei rispettivi allegati l’Ufficio federale può stabilire le
 condizioni d’esercizio.37
-4 In casi particolari, specialmente durante la procedura d’ammissione, l’Ufficio federale rilascia un certificato di navigabilità provvisorio. In ogni caso deve essere
+4 In casi particolari, specialmente durante la procedura d’ammissione, l’Ufficio fede-
+
+rale rilascia un certificato di navigabilità provvisorio. In ogni caso deve essere
 garantita la responsabilità civile verso i terzi a terra.38
 5 ...39
 
@@ -508,23 +528,22 @@ garantita la responsabilità civile verso i terzi a terra.38
 39
 
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 5 mar. 1984 (RU 1984 318).
 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Abrogato dal n. I dell’O del 25 ago. 1976 (RU 1976 1921).
 
 7
 
 748.01
-
 Art. 19
 
 Aviazione
@@ -556,8 +575,8 @@ Ritiro del certificato di navigabilità45
 
 1 Il certificato di navigabilità è ritirato:46
 
-a.47 se l’aeromobile non è più atto al volo e se i difetti non sono stati eliminati nel
-tempo stabilito dall’Ufficio federale dell’aviazione civile;
+a.47 se l’aeromobile non è più atto al volo e se i difetti non sono stati eliminati
+nel tempo stabilito dall’Ufficio federale dell’aviazione civile;
 b.48 se l’aeromobile non soddisfa più alle esigenze della lotta contro i rumori e le
 altre immissioni e se i difetti non sono stati eliminati nel tempo stabilito
 dall’Ufficio federale;
@@ -570,9 +589,8 @@ d.
 
 se allo spirare della franchigia doganale non è fornita la prova dello sdoganamento.
 
-2 Il certificato di navigabilità49 può inoltre essere ritirato se i rapporti di proprietà non
-
-sono stati stabiliti chiaramente.
+2 Il certificato di navigabilità49 può inoltre essere ritirato se i rapporti di proprietà
+non sono stati stabiliti chiaramente.
 3 È riservato il ritiro conformemente all’articolo 92 della legge sulla navigazione
 
 aerea50.
@@ -592,21 +610,21 @@ aerea50.
 8
 
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 5 mar. 1984 (RU 1984 318).
 Abrogato dal n. I dell’O del 27 gen. 1988 (RU 1988 534).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 6 dic. 1982 (RU 1982 2277).
 Nuovo testo giusta il n. I dell’O del 5 mar. 1984 (RU 1984 318).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 RU 1974 447
 
 748.01
@@ -628,17 +646,16 @@ Corpi volanti52
 
 Art. 2253
 Art. 2354
-1 Dal punto di vista tecnico, i corpi volanti vengono suddivisi in categorie confor-
-
-memente all’allegato.
+1 Dal punto di vista tecnico, i corpi volanti vengono suddivisi in categorie conformemente all’allegato.
 2 Piccoli corpi volanti, come razzi pirotecnici o modelli di razzo, nonché proiettili
 
 antigrandine possono essere impiegati o lanciati se non compromettono la sicurezza
 della navigazione aerea. Sono fatte salve ulteriori restrizioni per altri motivi da parte
 della Confederazione o dei Cantoni.
-3 Altri corpi volanti, segnatamente razzi con o senza occupanti, possono essere im-
+3 Altri corpi volanti, segnatamente razzi con o senza occupanti, possono essere
 
-piegati o lanciati soltanto con l’autorizzazione dell’Ufficio federale. L’Ufficio federale può fissare condizioni per l’ammissione e per l’esercizio.
+impiegati o lanciati soltanto con l’autorizzazione dell’Ufficio federale. L’Ufficio
+federale può fissare condizioni per l’ammissione e per l’esercizio.
 4 I proiettili antigrandine non possono invadere gli spazi aerei delle classi C e D
 
 nonché della classe E nell’ambito dei tratti-ATS. La direzione del traffico aereo
@@ -651,10 +668,9 @@ Personale aeronautico
 Licenza
 
 Art. 24
-1 Il
+1 Il Dipartimento stabilisce quali categorie del personale aeronautico debbono pos-
 
-Dipartimento stabilisce quali categorie del personale aeronautico debbono
-possedere una licenza dell’Ufficio federale per esercitare la loro attività.
+sedere una licenza dell’Ufficio federale per esercitare la loro attività.
 
 51
 52
@@ -662,12 +678,12 @@ possedere una licenza dell’Ufficio federale per esercitare la loro attività.
 54
 
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 
 9
 
@@ -683,8 +699,9 @@ il rilascio di licenze.55
 Prescrizioni
 
 Art. 25
-1 Il Dipartimento emana, in quanto alle licenze del personale aeronautico, prescrizioni che disciplinano in particolare:
+1 Il Dipartimento emana, in quanto alle licenze del personale aeronautico, prescri-
 
+zioni che disciplinano in particolare:
 a.
 
 la natura, la portata e la durata di validità;
@@ -707,18 +724,15 @@ le condizioni alle quali il personale aeronautico formato nell’aviazione milit
 
 f.
 
-il riconoscimento delle licenze straniere come anche degli esami di capacità e
-di visite mediche aeronautiche fatti all’estero.
+il riconoscimento delle licenze straniere come anche degli esami di capacità
+e di visite mediche aeronautiche fatti all’estero.
 
-2 Il Dipartimento
+2 Il Dipartimento può emanare prescrizioni sul personale aeronautico che non ha
 
-può emanare prescrizioni sul personale aeronautico che non ha
 bisogno di una licenza per esercitare la sua attività.
 3 Il Dipartimento, d’intesa con il Dipartimento federale della difesa, della protezione
 
-della popolazione e dello sport regola il servizio medico aeronautico. L’organizzazione e le competenze attribuite all’Istituto di medicina aeronautica sono
-disciplinate in un’ordinanza emanata dal Dipartimento federale della difesa, della
-protezione della popolazione e dello sport d’intesa con il Dipartimento.56
+della popolazione e dello sport regola il servizio medico aeronautico. L’organizzazione e le competenze attribuite all’Istituto di medicina aeronautica sono disciplinate in un’ordinanza emanata dal Dipartimento federale della difesa, della protezione della popolazione e dello sport d’intesa con il Dipartimento.56
 
 33
 
@@ -729,8 +743,7 @@ Art. 26
 Autorizzazione obbligatoria
 
 L’istruzione del personale aeronautico che necessita di una licenza ufficiale può
-avvenire soltanto in una scuola, sotto riserva delle eccezioni che il Dipartimento
-stabilisce per certe categorie. La gestione di una tale scuola necessita di un’autorizzazione dell’Ufficio federale.
+avvenire soltanto in una scuola, sotto riserva delle eccezioni che il Dipartimento stabilisce per certe categorie. La gestione di una tale scuola necessita di un’autorizzazione dell’Ufficio federale.
 Art. 27
 
 Presupposti per l’autorizzazione
@@ -757,17 +770,20 @@ ONA
 dispone di aeromobili adatti, sottoposti a manutenzione regolare, e che ha diritto di
 utilizzare un aerodromo adatto.57
 2bis Se vengono impiegati aeromobili non registrati nella matricola svizzera degli
-
 aeromobili, l’Ufficio federale accorda l’autorizzazione soltanto previa intesa con la
 Direzione generale delle dogane e lo Stato nel quale l’aeromobile è registrato.
 L’Ufficio federale richiede le relative conferme.58
 3 L’Ufficio federale può emanare direttive sulle esigenze speciali alle quali certi
-generi d’istruzione debbono soddisfare.
-4 L’organizzazione, i programmi d’istruzione e il regolamento di gestione della
-scuola sono sottoposti all’approvazione dell’Ufficio federale.
-5 L’autorizzazione è accordata per un periodo determinato e può essere rinnovata
-dietro domanda. Essa non è trasferibile.
 
+generi d’istruzione debbono soddisfare.
+4 L’organizzazione,
+
+i programmi d’istruzione e il regolamento di gestione della
+scuola sono sottoposti all’approvazione dell’Ufficio federale.
+
+5 L’autorizzazione è accordata per un periodo determinato e può essere rinnovata
+
+dietro domanda. Essa non è trasferibile.
 Art. 28
 
 Vigilanza
@@ -775,7 +791,9 @@ Vigilanza
 1 L’Ufficio federale controlla la gestione delle scuole che istruiscono il personale
 
 aeronautico.
-2 La direzione della scuola ogni anno deve fare rapporto all’Ufficio federale sull’andamento dell’istruzione. Gli eventi straordinari debbono essere annunciati immediatamente.
+2 La direzione della scuola ogni anno deve fare rapporto all’Ufficio federale sull’an-
+
+damento dell’istruzione. Gli eventi straordinari debbono essere annunciati immediatamente.
 3 La
 
 formazione aeronautica sostenuta dalla Confederazione per aspiranti piloti
@@ -784,8 +802,10 @@ commissione federale di vigilanza. Nella sua attività di vigilanza, la Commissi
 coadiuvata da ispettori dell’Ufficio federale, delle Forze aeree e, nell’ambito della
 formazione dei piloti militari e professionisti, anche da ispettori esterni nominati
 dall’Ufficio federale.59
-4 L’ufficio sorveglia gli altri settori della formazione e del perfezionamento aeronautici sostenuti dalla Confederazione.60
 
+4 L’ufficio sorveglia gli altri settori della formazione e del perfezionamento aeronau-
+
+tici sostenuti dalla Confederazione.60
 Art. 29
 
 Ritiro dell’autorizzazione
@@ -796,8 +816,6 @@ l’autorizzazione all’istruzione del personale aeronautico, quando non sono p
 adempite le condizioni richieste per una gestione sicura e regolamentare della scuola
 o la direzione della stessa infrange le prescrizioni o i doveri che derivano
 dall’autorizzazione.
-2 L’Ufficio federale può inoltre ordinare che istruttori o personale tecnico della
-scuola siano sospesi provvisoriamente o per un periodo indeterminato quando
 
 57
 58
@@ -816,8 +834,10 @@ Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1
 
 Aviazione
 
-infrangono le prescrizioni, contravvengono ai loro doveri o si rivelano inadatti,
-specialmente iscrivendo agli esami allievi insufficientemente preparati.
+2 L’Ufficio federale può inoltre ordinare che istruttori o personale tecnico della
+
+scuola siano sospesi provvisoriamente o per un periodo indeterminato quando
+infrangono le prescrizioni, contravvengono ai loro doveri o si rivelano inadatti, specialmente iscrivendo agli esami allievi insufficientemente preparati.
 
 4 ...61
 Art. 30 a 76
@@ -838,8 +858,7 @@ Art. 7864
 1 Particolari avvenimenti che compromettono o che potrebbero compromettere la
 
 sicurezza aerea vanno notificati all’Ufficio federale; in caso di infortuni aeronautici
-si applicano le disposizioni dell’articolo 23 capoverso 1 della legge sulla navigazione
-aerea.
+si applicano le disposizioni dell’articolo 23 capoverso 1 della legge sulla navigazione aerea.
 2 Il Dipartimento disciplina i particolari.
 
 53
@@ -847,13 +866,6 @@ aerea.
 Restrizioni relative a certi aeromobili
 
 Art. 7965
-
-54
-
-Presa di vedute aeree
-
-Art. 80
-La presa di vedute aeree e la loro diffusione sono autorizzate sotto riserva della legislazione concernente la protezione delle opere militari.
 
 61
 62
@@ -866,14 +878,21 @@ La presa di vedute aeree e la loro diffusione sono autorizzate sotto riserva del
 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
+(RU 1994 3028).
 Abrogato dal n. I dell’O del 27 gen. 1988 (RU 1988 534).
 
 748.01
 
 ONA
+
+54
+
+Presa di vedute aeree
+
+Art. 80
+La presa di vedute aeree e la loro diffusione sono autorizzate sotto riserva della legislazione concernente la protezione delle opere militari.
 
 55
 
@@ -881,7 +900,7 @@ Lancio d’oggetti
 
 Art. 81
 È proibito lanciare oggetti da un aeromobile in volo, sotto riserva delle eccezioni
-fissate dal Dipartimento .
+fissate dal Dipartimento.
 
 56
 
@@ -891,23 +910,19 @@ Art. 82
 
 Sugli aeromobili
 
-1 La
+1 La pubblicità per mezzo di scritte e di immagini applicate agli aeromobili è per-
 
-pubblicità per mezzo di scritte e di immagini applicate agli aeromobili è
-permessa con riserva delle disposizioni della rimanente legislazione federale.66
-2I
+messa con riserva delle disposizioni della rimanente legislazione federale.66
+2 I contrassegni di nazionalità e d’immatricolazione devono in ogni caso essere chia-
 
-contrassegni di nazionalità e d’immatricolazione devono in ogni caso essere
-chiaramente riconoscibili.
+ramente riconoscibili.
 3 ...67
 
 Art. 83
 
 Per mezzo d’aeromobili
 
-È vietata ogni altra forma di pubblicità per mezzo d’aeromobili, segnatamente il
-lancio di volantini, la scrittura con fumogeni, l’utilizzazione di altoparlanti e il
-rimorchiamento di banderuole.
+È vietata ogni altra forma di pubblicità per mezzo d’aeromobili, segnatamente il lancio di volantini, la scrittura con fumogeni, l’utilizzazione di altoparlanti e il rimorchiamento di banderuole.
 
 57
 
@@ -915,18 +930,6 @@ Dimostrazioni acrobatiche a bordo di aeromobili
 
 Art. 84
 Per le dimostrazioni acrobatiche a bordo di aeromobili è necessaria un’autorizzazione dell’Ufficio federale. L’autorizzazione prescrive le condizioni richieste.
-
-58
-
-Manifestazioni aeronautiche pubbliche
-
-Art. 85
-
-Definizione
-
-Le manifestazioni aeronautiche pubbliche sono manifestazioni alle quali il pubblico
-è invitato e che comprendono dimostrazioni e gare, nonché l’esecuzione di voli con
-passeggeri al di fuori degli aerodromi.
 
 66
 67
@@ -941,13 +944,25 @@ Abrogato dal n. I dell’O del 27 gen. 1988 (RU 1988 534).
 
 Aviazione
 
+58
+
+Manifestazioni aeronautiche pubbliche
+
+Art. 85
+
+Definizione
+
+Le manifestazioni aeronautiche pubbliche sono manifestazioni alle quali il pubblico
+è invitato e che comprendono dimostrazioni e gare, nonché l’esecuzione di voli con
+passeggeri al di fuori degli aerodromi.
 Art. 86
 
 Autorizzazione obbligatoria
 
 1 Le manifestazioni aeronautiche pubbliche necessitano, sotto riserva del capoverso
 
-2, di un’autorizzazione dell’Ufficio federale. Prima di permettere grandi manifestazioni, occorre udire il parere dell’Ufficio federale per la protezione dell’ambiente.
+2, di un’autorizzazione dell’Ufficio federale. Prima di permettere grandi manifestazioni, occorre udire il parere dell’Ufficio federale dell'ambiente, delle foreste e del
+paesaggio.68
 2 Non necessitano di alcuna autorizzazione:
 
 a.
@@ -956,7 +971,7 @@ le manifestazioni aeronautiche pubbliche sugli aerodromi se sono ridotte a
 voli con passeggeri e a competizioni fra i membri di una associazione
 d’aviazione locale, con partecipazione di singoli invitati;
 
-b.68 le manifestazioni aeronautiche pubbliche al di fuori degli aerodromi se vi
+b.69 le manifestazioni aeronautiche pubbliche al di fuori degli aerodromi se vi
 partecipano al massimo due palloni liberi;
 c.
 
@@ -966,7 +981,7 @@ autorità comunali;
 
 d.
 
-...69
+...70
 
 Art. 87
 
@@ -976,6 +991,12 @@ Domanda
 
 essere presentata all’Ufficio federale al più tardi tre settimane prima della manifestazione.
 2 Essa deve indicare:
+
+68
+69
+70
+
+14
 
 a.
 
@@ -1000,34 +1021,30 @@ il programma;
 f.
 
 un compendio delle disposizioni prese in vista della manifestazione, in particolare per quanto concerne la sicurezza degli spettatori, la circolazione a terra e nell’aria, nonché il servizio sanitario.
+Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997.
+Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
+(RU 1996 1536).
+Abrogata dal n. I dell’O del 25 ago. 1976 (RU 1976 1921).
 
-3 Per le manifestazioni sugli aerodromi la domanda deve essere corredata del
-consenso scritto dell’esercente dell’aerodromo: trattandosi di altri terreni, è necessario produrre il consenso scritto dei proprietari e una dichiarazione dell’autorità
-cantonale competente, secondo la quale essa non solleva alcuna obiezione contro lo
-svolgimento della manifestazione.
+748.01
+
+ONA
+
+3 Per le manifestazioni sugli aerodromi la domanda deve essere corredata del con-
+
+senso scritto dell’esercente dell’aerodromo: trattandosi di altri terreni, è necessario
+produrre il consenso scritto dei proprietari e una dichiarazione dell’autorità cantonale competente, secondo la quale essa non solleva alcuna obiezione contro lo svolgimento della manifestazione.
 4 Se si tratta di una manifestazione aeronautica pubblica al di fuori di un aerodromo,
 occorre allegare alla domanda:
 
 a.
 
-68
-69
-
-14
-
 un frammento della carta topografica nella scala 1:25000, dove sia contraddistinto in modo speciale il terreno previsto;
-Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
-(RU 1996 1536).
-Abrogata dal n. I dell’O del 25 ago. 1976 (RU 1976 1921).
-
-ONA
-
-748.01
 
 b.
 
-uno schizzo del terreno nella scala 1:50000 che indichi chiaramente anche gli
-ostacoli al volo esistenti nelle adiacenze del terreno.
+uno schizzo del terreno nella scala 1:50000 che indichi chiaramente anche
+gli ostacoli al volo esistenti nelle adiacenze del terreno.
 
 Art. 88
 
@@ -1045,6 +1062,7 @@ federale rilascia l’autorizzazione quando l’organizzatore ha provato
 l’esistenza della garanzia supplementare della sua responsabilità civile verso i terzi a
 terra, giusta le disposizioni dell’articolo 133, e ha accertato che le altre condizioni
 sono adempiute.
+
 2 Esso stabilisce le condizioni e le direttive richieste per motivi di sicurezza e di
 
 rumore.
@@ -1052,9 +1070,9 @@ Art. 90
 
 Direzione della manifestazione
 
-1 Il direttore della manifestazione, oltre alla direzione dell’esercizio aereo, ha in
+1 Il direttore della manifestazione, oltre alla direzione dell’esercizio aereo, ha in par-
 
-particolare i compiti seguenti:
+ticolare i compiti seguenti:
 a.
 
 controllare le licenze del personale navigante e i certificati degli aeromobili
@@ -1083,18 +1101,14 @@ Vigilanza
 L’Ufficio federale può fare sorvegliare la manifestazione da un perito; i compiti di
 quest’ultimo sono stabiliti di caso in caso.
 
-59 ...70
-Art. 92 a 98
-
-70
-
-Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
-
 15
 
 748.01
 
 Aviazione
+
+59 ...71
+Art. 92 a 98
 
 510
 
@@ -1104,7 +1118,7 @@ Art. 99
 Le autorizzazioni possono essere ritirate o limitate se non sono più adempiute le
 condizioni alle quali erano state rilasciate.
 
-671
+672
 61
 
 Navigazione aerea commerciale
@@ -1119,21 +1133,21 @@ Voli commerciali
 a.
 
 implicano, sotto una forma qualsiasi, una rimunerazione volta a coprire più
-dei costi per la locazione dell’aeromobile, per il carburante nonché per le tasse aeroportuali e la sicurezza aerea; e
+dei costi per la locazione dell’aeromobile, per il carburante nonché per le
+tasse aeroportuali e la sicurezza aerea; e
 
 b.
 
 sono accessibili a una cerchia indeterminata di persone.
 
-2I
+2 I voli di un’impresa titolare di un’autorizzazione di esercizio sono presunti com-
 
-voli di un’impresa titolare di un’autorizzazione di esercizio sono presunti
-commerciali. È fatta salva la valutazione dei fatti sotto l’angolazione del diritto
-doganale e fiscale.
+merciali. È fatta salva la valutazione dei fatti sotto l’angolazione del diritto doganale
+e fiscale.
 3 Nel caso di voli non commerciali rimunerati, i passeggeri devono essere informati
+
 in anticipo del carattere privato del volo e delle conseguenze che ne derivano per
 quanto concerne la protezione assicurativa.
-
 Art. 101
 
 Durata dell’autorizzazione d’esercizio
@@ -1147,6 +1161,7 @@ Revoca dell’autorizzazione d’esercizio
 L’Ufficio federale può revocare l’autorizzazione d’esercizio se:
 
 71
+72
 
 16
 
@@ -1161,7 +1176,7 @@ le prescrizioni sono violate ripetutamente o in modo grave, o
 c.
 
 gli oneri non sono adempiuti.
-
+Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 28 ott. 1998 (RU 1998 2570).
 
 748.01
@@ -1180,10 +1195,10 @@ Condizioni generali per il rilascio dell’autorizzazione
 
 trasporto commerciale di persone e merci (art. 27 LNA) se:
 
-72
 73
 74
 75
+76
 
 a.
 
@@ -1193,13 +1208,13 @@ b.
 
 l’impresa si trova sotto il controllo effettivo di cittadini svizzeri e per la
 maggior parte è di proprietà di cittadini svizzeri; è fatto salvo il caso di stranieri o di società straniere parificati a cittadini svizzeri e a società svizzere in
-virtù di accordi internazionali72;
+virtù di accordi internazionali73;
 
 c.
 
 inoltre, nel caso di una società anonima, più della metà del capitale azionario
-è costituito di azioni nominative ed è per la maggior parte di proprietà di cittadini svizzeri o di società commerciali e cooperative in mani svizzere; è
-fatto salvo il caso di stranieri o di società straniere parificati a cittadini svizzeri o a società svizzere in virtù di accordi internazionali73;
+è costituito di azioni nominative ed è per la maggior parte di proprietà di cittadini svizzeri o di società commerciali e cooperative in mani svizzere; è fatto salvo il caso di stranieri o di società straniere parificati a cittadini svizzeri
+o a società svizzere in virtù di accordi internazionali74;
 
 d.
 
@@ -1212,7 +1227,7 @@ gli aeromobili esercitati dall’impresa adempiono le esigenze minime per i
 servizi previsti e sono iscritti nella matricola svizzera degli aeromobili;
 d’intesa con la Direzione generale delle dogane, gli aeromobili possono
 essere iscritti nella matricola di un Paese con il quale è stato concluso un
-accordo internazionale74 che prevede questa possibilità;
+accordo internazionale75 che prevede questa possibilità;
 
 f.
 
@@ -1227,9 +1242,7 @@ l’attività prevista;
 
 h.
 
-l’impresa dispone dei diritti d’uso necessari sull’aerodromo svizzero previsto
-quale ubicazione dell’esercizio. I diritti d’uso possono anche essere riconosciuti su un aerodromo estero situato in uno Stato con il quale è stato
-concluso un accordo internazionale75 che prevede il libero stabilimento delle
+l’impresa dispone dei diritti d’uso necessari sull’aerodromo svizzero previsto quale ubicazione dell’esercizio. I diritti d’uso possono anche essere riconosciuti su un aerodromo estero situato in uno Stato con il quale è stato concluso un accordo internazionale76 che prevede il libero stabilimento delle
 imprese di trasporti aerei;
 
 La lista di questi accordi può essere consultata presso l’Ufficio federale dell’aviazione
@@ -1244,7 +1257,6 @@ civile.
 17
 
 748.01
-
 i.
 
 Aviazione
@@ -1256,23 +1268,24 @@ variabili nei tre mesi che seguono l’inizio dell’attività, conformemente al
 piano di gestione; gli obblighi e i costi devono essere determinati in base a
 previsioni realistiche.
 
-2 Allo scopo di garantire che la maggioranza del capitale sociale sia in mano svizzera, un’impresa titolare di un’autorizzazione di esercizio o una società di partecipazione che detiene direttamente o indirettamente una partecipazione maggioritaria in
-un’altra impresa deve disporre di un diritto di compera sulle quote di capitale
-quotate in borsa che sono state acquistate da stranieri. Il diritto di compera deve
-essere esercitato entro dieci giorni dalla dichiarazione di acquisto all’impresa, allorché la partecipazione straniera al capitale sociale iscritta nel registro delle azioni ha
-raggiunto il 40 per cento dell’insieme del capitale sociale o allorché detta partecipazione ha superato la partecipazione svizzera iscritta nel registro in questione. Il
-prezzo d’acquisto corrisponde al corso della borsa al momento dell’esercizio del diritto di compera. L’impresa pubblica periodicamente il tasso di partecipazione straniera al capitale sociale. È fatto salvo il caso di stranieri o di società straniere parificati
-a
-cittadini svizzeri o a società svizzere in virtù di accordi internazionali76.
+2 Allo scopo di garantire che la maggioranza del capitale sociale sia in mano sviz-
+
+zera, un’impresa titolare di un’autorizzazione di esercizio o una società di partecipazione che detiene direttamente o indirettamente una partecipazione maggioritaria in
+un’altra impresa deve disporre di un diritto di compera sulle quote di capitale quotate in borsa che sono state acquistate da stranieri. Il diritto di compera deve essere
+esercitato entro dieci giorni dalla dichiarazione di acquisto all’impresa, allorché la
+partecipazione straniera al capitale sociale iscritta nel registro delle azioni ha raggiunto il 40 per cento dell’insieme del capitale sociale o allorché detta partecipazione ha superato la partecipazione svizzera iscritta nel registro in questione. Il
+prezzo d’acquisto corrisponde al corso della borsa al momento dell’esercizio del
+diritto di compera. L’impresa pubblica periodicamente il tasso di partecipazione
+straniera al capitale sociale. È fatto salvo il caso di stranieri o di società straniere
+parificati a cittadini svizzeri o a società svizzere in virtù di accordi internazionali77.
 3 In casi debitamente motivati, l’Ufficio federale, d’intesa con la Direzione generale
 
 delle dogane, può autorizzare per un periodo determinato l’uso di un aeromobile
 iscritto nella matricola di uno Stato con il quale non è stato concluso alcun accordo
-internazionale77 che prevede questa possibilità.
+internazionale78 che prevede questa possibilità.
 4 In casi debitamente motivati, l’Ufficio federale può consentire deroghe alle condi-
 
-zioni di cui al capoverso 1 lettere a, b, c e h. Può autorizzare la delega di taluni
-compiti d’esercizio a altre imprese svizzere o straniere.
+zioni di cui al capoverso 1 lettere a, b, c e h. Può autorizzare la delega di taluni compiti d’esercizio a altre imprese svizzere o straniere.
 Art. 104
 
 Palloni, alianti e aeromobili di categorie speciali
@@ -1282,10 +1295,11 @@ Palloni, alianti e aeromobili di categorie speciali
 capoverso 2 lettera b della legge sulla navigazione aerea e nell’articolo 103 capoverso 1 lettere a, e, g. In casi debitamente motivati, l’Ufficio federale può consentire
 deroghe alle condizioni prescritte nell’articolo 103 capoverso 1 lettera a.
 2 L’autorizzazione d’esercizio non è richiesta per le imprese che esercitano alianti e
+
 aeromobili di categorie speciali.
 
-76
 77
+78
 
 18
 
@@ -1313,22 +1327,30 @@ Somma della responsabilità civile e obbligo di assicurarsi
 
 a.
 
-si impegna a offrire a ogni passeggero una somma di almeno 500 000 franchi
-a titolo di responsabilità civile; e
+dispone, a titolo di responsabilità civile, di una copertura minima di 250 000
+diritti speciali di prelievo per passeggero, definiti dal Fondo monetario internazionale (diritti speciali di prelievo), in caso di morte o di lesioni personali;
 
 b.
 
-prova che è assicurato, fino a concorrenza di questo ammontare, contro i
-rischi legati alla sua responsabilità civile, presso una compagnia
-d’assicurazione autorizzata a esercitare l’attività in Svizzera in questo
-settore.
+dispone, a titolo di responsabilità civile, di una copertura minima di 1000
+diritti speciali di prelievo per passeggero in caso di danni ai bagagli;
+
+c.
+
+dispone, a titolo di responsabilità civile, di una copertura minima di 17 diritti
+speciali di prelievo per chilogrammo in caso di danni alle merci;
+
+d.
+
+prova che è assicurato, fino a concorrenza di queste somme, contro i rischi
+legati alla sua responsabilità civile presso una compagnia d’assicurazione
+autorizzata ad esercitare l’attività in Svizzera in questo settore.79
 
 2 Il contratto d’assicurazione deve contenere la disposizione seguente: se il contratto
 
 scade prima del momento indicato nel certificato di garanzia, la compagnia di assicurazione si impegna a coprire le pretese di risarcimento alle condizioni definite nel
 contratto, fino al momento della revoca dell’autorizzazione, ma al massimo durante
-quindici giorni dopo che l’Ufficio federale è stato informato della scadenza del
-contratto; è considerato momento della revoca il giorno in cui la decisione di revoca
+quindici giorni dopo che l’Ufficio federale è stato informato della scadenza del contratto; è considerato momento della revoca il giorno in cui la decisione di revoca
 passa in giudicato.
 Art. 107
 
@@ -1339,14 +1361,21 @@ Obbligo di informazione e di notifica
 in ogni momento all’Ufficio federale di esaminare la loro conduzione aziendale e i
 loro documenti commerciali e fornirgli le indicazioni necessarie per l’allestimento
 della statistica del traffico aereo.
-2 Devono notificare immediatamente all’Ufficio federale gli incidenti particolari
+2 Devono
+
+notificare immediatamente all’Ufficio federale gli incidenti particolari
 sopravvenuti nell’esercizio.
+
 3 Le imprese che intendono servire nuovi continenti o regioni devono notificare i
 
 loro piani all’Ufficio federale. Esse gli notificano previamente anche tutti i progetti
 di fusione o incorporazione, nonché, entro 14 giorni, qualsiasi modifica della proprietà per quanto riguarda le partecipazioni singole che rappresentano il 10 per cento
 o più dell’intero capitale di partecipazione dell’impresa, della sua società madre o
 della sua holding.
+
+79
+
+Nuovo testo giusta il n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
 
 19
 
@@ -1371,8 +1400,7 @@ l’impresa è abilitata nel suo Stato d’origine a effettuare il trasporto com
 
 b.
 
-l’impresa è oggetto, da parte delle autorità dello Stato d’origine, di una
-sorveglianza efficace per quanto riguarda gli aspetti tecnici e operativi;
+l’impresa è oggetto, da parte delle autorità dello Stato d’origine, di una sorveglianza efficace per quanto riguarda gli aspetti tecnici e operativi;
 
 c.
 
@@ -1387,11 +1415,8 @@ e.
 
 la responsabilità civile verso terzi al suolo è coperta (art. 125); e
 
-f.
-
-le pretese dei passeggeri in materia di responsabilità civile sono garantite
-fino a una somma di almeno 200 000 franchi.
-
+f.80 prova che dispone, a titolo di responsabilità civile, di una copertura minima
+identica a quella richiesta dall’articolo 106 capoverso 1 lettere a–c.
 2 Se non vi è alcun motivo manifesto di supporre che le condizioni prescritte nel
 
 capoverso 1 lettere a e b non siano adempiute, si può rinunciare ai controlli tecnici e
@@ -1430,7 +1455,15 @@ Traffico di linea
 
 merci se:
 
+80
+
 20
+
+Nuovo testo giusta il n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
+
+ONA
+
+748.01
 
 a.
 
@@ -1442,13 +1475,9 @@ b.
 per il trasporto di persone, posti a sedere venduti individualmente sono
 offerti al pubblico.
 
-748.01
-
-ONA
-
 2 Il Dipartimento emana prescrizioni d’esecuzione; tiene conto dell’evoluzione del
-traffico aereo internazionale.
 
+traffico aereo internazionale.
 Art. 111
 
 Obblighi legati alla concessione
@@ -1460,16 +1489,15 @@ tenuta a garantire il rispetto degli orari e delle tariffe così resi pubblici. 
 l’entità degli obblighi di esercizio e di trasporto sono disciplinati nella concessione.
 2 Il Dipartimento, segnatamente in caso di emergenza o di modifica della situazione,
 
-può dispensare l’impresa concessionaria, su domanda debitamente motivata, da tutti i
-suoi obblighi o da alcuni di essi o accordarle altre facilitazioni.
+può dispensare l’impresa concessionaria, su domanda debitamente motivata, da tutti
+i suoi obblighi o da alcuni di essi o accordarle altre facilitazioni.
 Art. 112
 
 Revoca della concessione
 
-1 Il Dipartimento può revocare la concessione in qualsiasi tempo e senza indennità se
+1 Il Dipartimento può revocare la concessione in qualsiasi tempo e senza indennità
 
-l’impresa concessionaria contravviene gravemente e ripetutamente ai suoi obblighi
-(art. 93 LNA).
+se l’impresa concessionaria contravviene gravemente e ripetutamente ai suoi obblighi (art. 93 LNA).
 2 Può inoltre revocare la concessione se le condizioni richieste per il rilascio non
 
 sono più adempiute.
@@ -1515,23 +1543,19 @@ gli accordi di cooperazione con altre compagnie aeree;
 f.
 
 i dati sulla redditività della linea richiesta.
-
-2 Prima della decisione sulla domanda di
-
-concessione, l’Ufficio federale sente i
-governi dei Cantoni interessati, gli aerodromi interessati e le imprese di trasporti
-pubblici interessate. Inoltre, informa le altre imprese con sede in Svizzera che fossero pure in grado di assicurare l’esercizio della linea in questione.
-
 21
 
 748.01
 
 Aviazione
 
-3 Nei 14 giorni dopo la comunicazione da parte dell’Ufficio, le altre imprese possono
+2 Prima della decisione sulla domanda di concessione, l’Ufficio federale sente i
 
-manifestare il loro interesse per l’esercizio della linea. Esse dispongono in seguito di
-45 giorni per depositare una domanda di concessione.
+governi dei Cantoni interessati, gli aerodromi interessati e le imprese di trasporti
+pubblici interessate. Inoltre, informa le altre imprese con sede in Svizzera che fossero pure in grado di assicurare l’esercizio della linea in questione.
+3 Nei 14 giorni dopo la comunicazione da parte dell’Ufficio, le altre imprese posso-
+
+no manifestare il loro interesse per l’esercizio della linea. Esse dispongono in seguito di 45 giorni per depositare una domanda di concessione.
 4 I capoversi 2 e 3 non sono applicabili se vi è un diritto al rilascio di una concessio-
 
 ne di rotta conferito da un disciplinamento internazionale.
@@ -1544,9 +1568,10 @@ Decisione
 trasporto può essere soddisfatta in altro modo equivalente o se gli aerodromi che si
 prevede di servire non dispongono dell’infrastruttura necessaria per la procedura di
 avvicinamento strumentale.
-2 Se sono depositate parecchie domande per la stessa linea e se il rilascio di parecchie concessioni non è possibile in casi debitamente motivati, il Dipartimento decide
-tenendo conto dei criteri seguenti:
+2 Se sono depositate parecchie domande per la stessa linea e se il rilascio di parec-
 
+chie concessioni non è possibile in casi debitamente motivati, il Dipartimento decide
+tenendo conto dei criteri seguenti:
 a.
 
 la capacità dell’impresa di assicurare l’esercizio della linea durante almeno
@@ -1554,8 +1579,7 @@ due periodi d’orario;
 
 b.
 
-le prestazioni che l’impresa si impegna a offrire al pubblico (qualità del
-prodotto, prezzi, aeromobili, capacità ecc.);
+le prestazioni che l’impresa si impegna a offrire al pubblico (qualità del prodotto, prezzi, aeromobili, capacità ecc.);
 
 c.
 
@@ -1591,11 +1615,16 @@ Durata di validità della concessione di rotta
 
 1 La concessione è rilasciata per otto anni al massimo.
 2 Può essere rinnovata su domanda.
-3 La decisione concernente il rinnovo è presa al più tardi due anni
+3 La decisione concernente il rinnovo è presa al più tardi due anni prima della sca-
 
-prima della
+denza della concessione. Per il resto è applicabile l’articolo 115.
 
-scadenza della concessione. Per il resto è applicabile l’articolo 115.
+22
+
+748.01
+
+ONA
+
 Art. 117
 
 Modifica e trasferimento di diritti e obblighi derivanti da concessioni
@@ -1603,12 +1632,6 @@ Modifica e trasferimento di diritti e obblighi derivanti da concessioni
 1 Il Dipartimento può modificare o trasferire diritti e obblighi derivanti da conces-
 
 sioni esistenti.
-22
-
-748.01
-
-ONA
-
 2 Può in particolare autorizzare un’impresa concessionaria a far effettuare i suoi voli
 
 da altre imprese svizzere o estere, segnatamente se:
@@ -1636,9 +1659,9 @@ Decadenza della concessione di rotta
 qualsiasi altra impresa può fare domanda per esercitarli.
 2 Il Dipartimento impartisce all’impresa concessionaria un termine massimo di tre
 
-mesi nel quale essa deve riprendere l’esercizio della linea. Questo termine può essere
-prorogato in casi debitamente motivati. La concessione decade se l’esercizio non è
-ripreso entro il termine fissato.
+mesi nel quale essa deve riprendere l’esercizio della linea. Questo termine può
+essere prorogato in casi debitamente motivati. La concessione decade se l’esercizio
+non è ripreso entro il termine fissato.
 
 622
 
@@ -1674,26 +1697,27 @@ Art. 120
 
 Procedura
 
-1 Il rilascio di una concessione a un’impresa estera è retto dall’accordo internazionale
+1 Il rilascio di una concessione a un’impresa estera è retto dall’accordo internazio-
 
-determinante.
+nale determinante.
 2 Se manca un accordo internazionale o se esso non prevede determinati diritti di
 
 traffico, il Dipartimento può rilasciare una concessione per una linea unica a un’impresa estera se questa è titolare dei necessari diritti di traffico concessi dal suo Stato
 d’origine.
-3 In caso di rilascio della concessione, il Dipartimento bada in particolare a che lo
 
-Stato d’origine dell’impresa accordi la reciprocità.
 23
 
 748.01
 
 Aviazione
 
+3 In caso di rilascio della concessione, il Dipartimento bada in particolare a che lo
+
+Stato d’origine dell’impresa accordi la reciprocità.
 Art. 121 e 122
 ...
 
-6a78
+6a81
 
 Misure di sicurezza
 
@@ -1705,12 +1729,13 @@ Misure speciali di sicurezza
 
 della gravità della minaccia sono prese speciali misure di sicurezza onde prevenire
 attentati alla sicurezza dell’aviazione civile.
-2 Sono misure speciali di sicurezza segnatamente il controllo di sicurezza dei passeggeri, dei bagagli a mano non registrati, dei bagagli registrati, del carico, della posta e
+2 Sono misure speciali di sicurezza segnatamente il controllo di sicurezza dei passeg-
+
+geri, dei bagagli a mano non registrati, dei bagagli registrati, del carico, della posta e
 degli aeromobili, nonché i provvedimenti intesi a garantire che nessun oggetto pericoloso che potrebbe essere impiegato per atti illeciti contro la sicurezza dell’aviazione civile possa pervenire a bordo degli aeromobili.
 3 Le misure sono ordinate dal Dipartimento d’intesa con il Dipartimento federale di
 
-giustizia e polizia e previa consultazione della polizia cantonale competente,
-dell’esercente dell’aeroporto e delle imprese di trasporti aerei interessate. La responsabilità dell’esecuzione e del finanziamento di queste misure incombe all’esercente
+giustizia e polizia e previa consultazione della polizia cantonale competente, dell’esercente dell’aeroporto e delle imprese di trasporti aerei interessate. La responsabilità dell’esecuzione e del finanziamento di queste misure incombe all’esercente
 dell’aeroporto o alle imprese di trasporti aerei.
 Art. 122b
 
@@ -1720,7 +1745,9 @@ Misure di sicurezza delle imprese di trasporti aerei
 
 commerciale sono tenute a garantire l’esercizio sicuro dei loro apparecchi, conformemente alle esigenze fissate dal Dipartimento. Esse devono esporre le proprie
 misure in un piano di sicurezza.
-2 I piani di sicurezza delle imprese svizzere sottostanno all’approvazione dell’Ufficio
+2 I piani di sicurezza delle imprese svizzere sottostanno all’approvazione dell’Uffi-
+
+cio
 3 Le imprese estere devono fornire la prova che il loro piano di sicurezza è stato
 
 approvato dall’autorità competente dello Stato nel quale hanno la sede principale; se
@@ -1733,10 +1760,8 @@ Addetti alla sicurezza
 
 zeri nel traffico aereo internazionale commerciale vengono impiegati addetti alla
 sicurezza.
-2 Sono impiegati in veste di addetti alla sicurezza guardie di confine, membri dei
-corpi di polizia cantonale o cittadina come pure altre persone qualificate.
 
-78
+81
 
 24
 
@@ -1746,12 +1771,15 @@ Introdotto dal n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988 (RU 1
 
 ONA
 
-3 L’Ufficio federale di polizia decide circa l’impiego degli addetti alla sicurezza in
-ogni singolo caso, d’intesa con le imprese svizzere interessate, e ne informa l’Ufficio
-federale.79
-4 La Confederazione prende a carico la retribuzione ordinaria e l’indennità per questi
-servizi straordinari degli addetti alla sicurezza; li assicura inoltre contro le conseguenze economiche degli infortuni sul lavoro.
+2 Sono impiegati in veste di addetti alla sicurezza guardie di confine, membri dei
 
+corpi di polizia cantonale o cittadina come pure altre persone qualificate.
+3 L’Ufficio federale di polizia decide circa l’impiego degli addetti alla sicurezza in
+
+ogni singolo caso, d’intesa con le imprese svizzere interessate, e ne informa l’Ufficio federale.82
+4 La Confederazione prende a carico la retribuzione ordinaria e l’indennità per questi
+
+servizi straordinari degli addetti alla sicurezza; li assicura inoltre contro le conseguenze economiche degli infortuni sul lavoro.
 Art. 122d
 
 Disposizioni applicabili
@@ -1760,11 +1788,10 @@ Disposizioni applicabili
 
 relative prescrizioni d’esecuzione non è contenuta nessuna disposizione speciale, si
 applicano le norme vincolanti per la Svizzera dell’allegato 17 alla Convenzione del
-7 dicembre 194480 relativa all’aviazione civile internazionale.
+7 dicembre 194483 relativa all’aviazione civile internazionale.
 2 Per il resto, il livello attuale della tecnica, come risulta segnatamente dalle racco-
 
-mandazioni dell’allegato 17, è determinante. L’Ufficio federale può dare le istruzioni
-necessarie.
+mandazioni dell’allegato 17, è determinante. L’Ufficio federale può dare le istruzioni necessarie.
 Art. 122e
 
 Esecuzione
@@ -1772,33 +1799,19 @@ Esecuzione
 1 Il Dipartimento, d’intesa con il dipartimento federale di giustizia e polizia, emana
 
 prescrizioni onde precisare le misure di sicurezza, il concorso dei servizi interessati e
-la cooperazione con gli organi cantonali incaricati dell’esecuzione.81
+la cooperazione con gli organi cantonali incaricati dell’esecuzione.84
 2 In casi particolari, l’Ufficio federale può, secondo la gravità della minaccia, ordi-
 
 nare altri provvedimenti e fissare la ripartizione dei costi, d’intesa con il Ministero
-pubblico della Confederazione e dopo aver consultato la polizia aeroportuale
-competente come pure l’esercente dell’aerodromo interessato.
+pubblico della Confederazione e dopo aver consultato la polizia aeroportuale competente come pure l’esercente dell’aerodromo interessato.
 3 Sono fatte salve le attribuzioni speciali conferite in casi particolari al comandante
 
 di una polizia cantonale (art. 100bis LNA).
 
-6b82
-
-Facilitazioni nella navigazione aerea
-
-Art. 122 f
-
-Misure di facilitazione
-
-1 Per l’esecuzione di misure di facilitazione nella navigazione aerea (facilitation)
-
-vigono le disposizioni direttamente applicabili dell’allegato 9 alla Convenzione del 7
-
-79
-80
-
-81
 82
+83
+
+84
 
 Nuovo testo giusta il n. II 7 dell’all. dell’O del 17 nov. 1999 sull’organizzazione del
 Dipartimento federale di giustizia e polizia, in vigore dal 1° gen. 2000 (RS 172.213.1).
@@ -1808,7 +1821,6 @@ Organisation de l’Aviation Civile Internationale, Groupe de la vente des docum
 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7
 Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
 (RU 1996 1536).
-Introdotto dal n. I dell’O del 28 ott. 1998 (RU 1998 2570)
 
 25
 
@@ -1816,11 +1828,25 @@ Introdotto dal n. I dell’O del 28 ott. 1998 (RU 1998 2570)
 
 Aviazione
 
-dicembre 194483 relativa all’aviazione civile internazionale, nella versione vincolante per la Svizzera.
+6b85
+
+Facilitazioni nella navigazione aerea
+
+Art. 122 f
+
+Misure di facilitazione
+
+1 Per l’esecuzione di misure di facilitazione nella navigazione aerea (facilitation)
+
+vigono le disposizioni direttamente applicabili dell’allegato 9 alla Convenzione del
+7 dicembre 194486 relativa all’aviazione civile internazionale, nella versione vincolante per la Svizzera.
 2 L’allegato menzionato nel capoverso 1 può essere consultato, in francese e in
+
 inglese, presso l’Ufficio federale e presso i servizi d’informazione degli aeroporti
-nazionali o ottenuto dietro pagamento presso il servizio competente dell’Organizzazione dell’aviazione civile internazionale (OACI)84.
-3 Le modifiche dell’allegato sono segnalate nella Pubblicazione d’informazione
+nazionali o ottenuto dietro pagamento presso il servizio competente dell’Organizzazione dell’aviazione civile internazionale (OACI)87.
+3 Le
+
+modifiche dell’allegato sono segnalate nella Pubblicazione d’informazione
 aeronautica (AIC), edita dall’Ufficio federale, e nel quadro di comunicazioni tecniche.
 
 7
@@ -1834,7 +1860,9 @@ Natura della garanzia
 711
 Art. 123
 
-1 Sotto riserva del capoverso 2, la responsabilità civile verso i terzi a terra deve essere garantita per mezzo di un’assicurazione conclusa presso un istituto autorizzato ad
+1 Sotto riserva del capoverso 2, la responsabilità civile verso i terzi a terra deve esse-
+
+re garantita per mezzo di un’assicurazione conclusa presso un istituto autorizzato ad
 esercitare in Svizzera questo genere di assicurazioni.
 2 La garanzia proposta mediante deposito di valori o di una fideiussione solidale, è
 disciplinata di volta in volta dall’Ufficio federale nei limiti delle disposizioni che
@@ -1846,80 +1874,117 @@ Prova della garanzia
 
 Art. 124
 1 Quale prova della prestazione della garanzia della responsabilità civile, l’esercente
-
 dell’aeromobile deve produrre un certificato d’assicurazione, un certificato di deposito o una dichiarazione di fideiussione.
-2 L’Ufficio federale può rivolgersi al richiedente, all’assicuratore, al depositario o al
-fideiussore per maggiori ragguagli circa la garanzia. Esso può differire il rilascio del
-certificato di navigabilità finché non dispone di tali informazioni.85
 
-83
-84
 85
+86
+87
 
 26
 
+Introdotto dal n. I dell’O del 28 ott. 1998 (RU 1998 2570)
 RS 0.748.0
 Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999,
 rue University, Montréal, Québec, Canada H3C 5H7
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
 
 748.01
 
 ONA
 
+2 L’Ufficio federale può rivolgersi al richiedente, all’assicuratore, al depositario o al
+
+fideiussore per maggiori ragguagli circa la garanzia. Esso può differire il rilascio del
+certificato di navigabilità finché non dispone di tali informazioni.88
+
 713
 
 Importo della garanzia
 
-Art. 12586
+Art. 12589
 1 La responsabilità civile verso i terzi a terra deve essere coperta almeno come segue
 
 per un sinistro (danni alle persone e danni materiali assieme):
-Importo
-della copertura
-Fr.
+Copertura minima
+(milioni di diritti
+speciali di prelievo)
 
-a.
-b.
+a. aeroplani con peso al decollo inferiore a 500 kg
 
-aeroplani ed elicotteri fino a 2000 kg di peso al decollo
-aeroplani ed elicotteri con un peso al decollo da 2001
-a 5700 kg
-aeroplani ed elicotteri con un peso al decollo da 5701 a
-20 000 kg
-aeroplani con un peso al decollo da 20 001 a 200 000 kg
-ed elicotteri con un peso al decollo superiore ai 20 000 kg
-aeroplani con un peso al decollo superiore ai 200 000 kg
-motoveleggiatori
-alianti
-palloni liberi con occupanti
+0,75
 
-c.
-d.
-e.
-f.
-g.
-h.
+b. aeroplani con peso al decollo uguale o superiore
+a 500 kg ma inferiore a 1000 kg
 
-3 000 000
-5 000 000
-12 500 000
-50 000 000
-75 000 000
-3 000 000
-3 000 000
-3 000 000
+1,5
 
-2 Per gli aeromobili che non sono menzionati nel capoverso 1, il Dipartimento stabi-
+c. aeroplani con peso al decollo uguale o superiore
+a 1000 kg ma inferiore a 2700 kg
 
-lisce l’importo della garanzia.
-3 Per
+3
 
-voli che costituiscono un pericolo particolare, segnatamente a causa della
+d. aeroplani con peso al decollo uguale o superiore
+a 2700 kg ma inferiore a 6000 kg
+
+7
+
+e. aeroplani con peso al decollo uguale o superiore
+a 6000 kg ma inferiore a 12 000 kg
+
+18
+
+f. aeroplani con peso al decollo uguale o superiore
+a 12 000 kg ma inferiore a 25 000 kg
+
+80
+
+g. aeroplani con peso al decollo uguale o superiore
+a 25 000 kg ma inferiore a 50 000 kg
+
+150
+
+h. aeroplani con peso al decollo uguale o superiore
+a 50 000 kg ma inferiore a 200 000 kg
+
+300
+
+i. aeroplani con peso al decollo uguale o superiore
+a 200 000 kg ma inferiore a 500 000 kg
+
+500
+
+j. aeroplani con peso al decollo uguale o superiore
+a 500 000 kg
+
+700. 90
+
+88
+89
+
+90
+
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
+(RU 1994 3028).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° apr. 1995
+(RU 1994 3028). Il cpv. 1 entra in vigore il 1° apr. 1995 per nuove iscrizioni nella
+matricola degli aeromobili ed il 1° apr. 1996 per gli aeromobili in quel momento
+immatricolati e per gli aeromobili stranieri (n. III cpv. 3 di detta modificazione)
+Nuovo testo giusta il n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
+
+27
+
+748.01
+
+Aviazione
+
+2 Il capoverso 1 non si applica ai palloni frenati, agli alianti da pendio, ai paracadute,
+
+ai cervi volanti e ai paracadute ascensionali. Per questi aeromobili il Dipartimento
+stabilisce l’importo di garanzia.91
+3 Per voli che costituiscono un pericolo particolare, segnatamente a causa della
+
 natura delle merci trasportate, l’Ufficio federale può subordinare il rilascio
 dell’autorizzazione d’esercizio alla prova di una copertura supplementare della
-responsabilità civile verso terzi al suolo.87
+responsabilità civile verso terzi al suolo.92
 
 714
 
@@ -1931,31 +1996,14 @@ Cambiamento del titolare e ritiro
 
 1 Un contratto d’assicurazione deve prevedere:
 
-86
-
-87
-
 a.
 
 che in caso di cambiamento d’esercente durante la validità del contratto, le
-pretese fatte valere nei confronti del nuovo esercente siano parimenti
-coperte;
+pretese fatte valere nei confronti del nuovo esercente siano parimenti coperte;
 
 b.
 
 che i diritti e gli obblighi risultanti dal contratto d’assicurazione siano trasferiti al nuovo esercente;
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° apr. 1995 (RU 1994
-3028). Il cpv. 1 entra in vigore il 1° apr. 1995 per nuove iscrizioni nella matricola degli
-aeromobili ed il 1° apr. 1996 per gli aeromobili in quel momento immatricolati e per gli
-aeromobili stranieri (n. III cpv. 3 di detta modificazione)
-Introdotto dal n. I dell’O del 28 ott. 1998 (RU 1998 2570).
-
-27
-
-748.01
-
-Aviazione
 
 c.
 
@@ -1969,23 +2017,41 @@ quattordici giorni a decorrere dal momento in cui ha avuto notizia del cambiamen
 
 2 In caso di ritiro la garanzia cessa al momento indicato dall’articolo 128 lettera b.
 3 Se, prima di quel momento, non è stata fornita all’Ufficio federale la prova di una
-nuova garanzia, il certificato di navigabilità deve essere ritirato.88
-4 Se, nei quattordici giorni che seguono il cambiamento d’esercente, il nuovo esercente fornisce la prova di aver prestato una nuova garanzia, il contratto d’assicurazione anteriore è abrogato.
 
+nuova garanzia, il certificato di navigabilità deve essere ritirato.93
+4 Se, nei quattordici giorni che seguono il cambiamento d’esercente, il nuovo eser-
+
+cente fornisce la prova di aver prestato una nuova garanzia, il contratto d’assicurazione anteriore è abrogato.
 Art. 127
 
 Portata delle prestazioni garantite
 
-1 La garanzia deve coprire, fino ai limiti fissati dall’articolo 125, le pretese che i terzi
+1 La garanzia deve coprire, fino ai limiti fissati dall’articolo 125, le pretese che i
 
-a terra possono far valere contro l’esercente conformemente alle disposizioni della
-legge sulla navigazione aerea.
+terzi a terra possono far valere contro l’esercente conformemente alle disposizioni
+della legge sulla navigazione aerea.
 2 Per i danni causati da una persona che si trova a bordo, l’esercente risponde solo
+
 fino alla concorrenza dell’importo della garanzia, se questa persona non fa parte
 dell’equipaggio (art. 64 cpv. 2 lett. b LNA).
-3 I danni causati a terra dal rumore degli aeromobili devono essere compresi nel
-contratto d’assicurazione.
+91
+92
+93
 
+28
+
+Nuovo testo giusta il n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
+Introdotto dal n. I dell’O del 28 ott. 1998 (RU 1998 2570).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
+(RU 1994 3028).
+
+748.01
+
+ONA
+
+3 I danni causati a terra dal rumore degli aeromobili devono essere compresi nel con-
+
+tratto d’assicurazione.
 Art. 128
 
 Durata della garanzia e limiti territoriali
@@ -1994,10 +2060,10 @@ Il contratto d’assicurazione deve contenere le seguenti disposizioni:
 a.
 
 se il contratto si estingue mentre l’aeromobile si trova in volo l’assicuratore
-resta obbligato verso i terzi a terra fino al prossimo atterramento che
-consenta un controllo ufficiale dei documenti di bordo, però al massimo durante ventiquattro ore;
+resta obbligato verso i terzi a terra fino al prossimo atterramento che consenta un controllo ufficiale dei documenti di bordo, però al massimo durante
+ventiquattro ore;
 
-b.89 se il contratto si estingue prima del momento indicato nel certificato
+b.94 se il contratto si estingue prima del momento indicato nel certificato
 d’assicurazione, la compagnia d’assicurazione s’impegna ciononostante a
 garantire, a norma delle disposizioni contrattuali, le pretese di risarcimento
 fino al ritiro del certificato di navigabilità, al massimo però durante quindici
@@ -2006,47 +2072,45 @@ della cessazione del contratto. Il ritiro si considera effettuato il giorno in c
 la decisione di ritiro passa in giudicato.
 c.
 
-88
-89
-
-28
-
 se un aeromobile oltrepassa i limiti di garanzia territoriali indicati nel certificato d’assicurazione, l’assicurazione è ciononostante valida nei confronti dei
-terzi danneggiati a terra, se il volo oltre tali limiti è imputabile a forza magNuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3082).
-Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
-(RU 1996 1536).
-
-748.01
-
-ONA
-
-giore, ad una prestazione di assistenza giustificata dalle circostanze o a errori
+terzi danneggiati a terra, se il volo oltre tali limiti è imputabile a forza maggiore, ad una prestazione di assistenza giustificata dalle circostanze o a errori
 di pilotaggio, di condotta o di navigazione.
+
 Art. 129
 
 Rapporto tra il certificato d’assicurazione e la garanzia
 
-Il contratto d’assicurazione deve prevedere che per i terzi danneggiati sono determinanti le condizioni risultanti dal certificato d’assicurazione, anche se esse non
-concordano col contenuto del contratto.
-Art. 130
-
-Esclusione di determinati danni
-
-Il contratto d’assicurazione può escludere soltanto i danni che sono la conseguenza
-immediata di operazioni belliche o di agitazioni.
+Il contratto d’assicurazione deve prevedere che per i terzi danneggiati sono determinanti le condizioni risultanti dal certificato d’assicurazione, anche se esse non concordano col contenuto del contratto.
+Art. 13095
 
 715
 
 Assicuratore e terzi danneggiati
 
 Art. 131
-1 L’esercente può esigere dall’assicuratore che questi corrisponda al terzo danneggiato l’indennità dovuta, indipendentemente dagli eventuali diritti di regresso, anche
+1 L’esercente può esigere dall’assicuratore che questi corrisponda al terzo danneg-
+
+giato l’indennità dovuta, indipendentemente dagli eventuali diritti di regresso, anche
 se le pretese del terzo danneggiato verso l’esercente sono superiori, conformemente
 alle disposizioni della presente ordinanza, a quelle che l’esercente stesso può far
 valere nei confronti dell’assicuratore.
-2 Il terzo danneggiato non può far valere direttamente alcuna pretesa contro l’assicuratore, bensì ha il diritto di pegno, per l’importo che gli è dovuto quale indennizzo,
-sulle pretese dell’esercente nei riguardi dell’assicuratore.
+
+94
+95
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
+(RU 1996 1536).
+Abrogato dal n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
+
+29
+
+748.01
+
+Aviazione
+
+2 Il terzo danneggiato non può far valere direttamente alcuna pretesa contro l’assi-
+
+curatore, bensì ha il diritto di pegno, per l’importo che gli è dovuto quale indennizzo, sulle pretese dell’esercente nei riguardi dell’assicuratore.
 
 716
 
@@ -2056,44 +2120,78 @@ Art. 132
 Il certificato di garanzia indica l’importo della garanzia, la durata della stessa e la
 validità territoriale.
 
+71a96
+
+Responsabilità dell’esercente di aeromobili nei confronti
+dei passeggeri
+
+Art. 132a
+1 La copertura minima a titolo di responsabilità civile verso i passeggeri ammonta a
+
+250 000 diritti speciali di prelievo per passeggero. Per l’esercizio non commerciale
+di un aeromobile con un peso al decollo inferiore o uguale a 2700 kg, la copertura
+minima può essere inferiore a questa somma ma deve ammontare almeno a 100 000
+diritti speciali di prelievo per passeggero.
+2 In caso di esercizio non commerciale di un aeromobile senza passeggeri si può
+
+rinunciare alla copertura a titolo di responsabilità civile verso i passeggeri.
+3 Gli articoli 123, 124 capoverso 1, 126 capoversi 1 e 4, 128 lettere a e c, 129, 131 e
+
+132 si applicano per analogia alla responsabilità civile verso i passeggeri.
+
 72
+Responsabilità in occasione di manifestazioni
+aeronautiche pubbliche
 721
-
-Responsabilità in occasione di manifestazioni aeronautiche
-pubbliche
 Garanzia della responsabilità dell’organizzatore
-
 Art. 133
 1 L’Ufficio federale autorizza le manifestazioni pubbliche giusta gli articoli 85 a 91
-solo se il richiedente prova che è garantita la responsabilità civile dell’organizzatore.
-2 L’obbligo della garanzia è invece limitato, per un sinistro, ai seguenti importi
 
-minimi (danni alle persone e danni alle cose assieme):
-29
+solo se il richiedente prova che è garantita la responsabilità civile dell’organizzatore.
+
+96
+
+30
+
+Introdotto dal n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
 
 748.01
 
-Aviazione
+ONA
 
+2 L’obbligo della garanzia è invece limitato, per un sinistro, ai seguenti importi
+
+minimi (danni alle persone e danni alle cose assieme):
 Importo della garanzia
 Fr.
 
-a. manifestazioni aeronautiche pubbliche senza voli acrobatici di
-pattuglia e senza voli acrobatici a bassa quota
-b. manifestazioni aeronautiche pubbliche senza voli acrobatici di
-pattuglia, ma con voli acrobatici a bassa quota
-c. manifestazioni aeronautiche pubbliche senza voli acrobatici a
-bassa quota, ma con voli acrobatici di pattuglia
-d. manifestazioni aeronautiche pubbliche con voli acrobatici di
-pattuglia e con voli acrobatici a bassa quota
+a.
+
+manifestazioni aeronautiche pubbliche senza voli acrobatici
+di pattuglia e senza voli acrobatici a bassa quota
 
 2 000 000
-4 000 000
-4 000 000
-10 000 000
 
-.
-90
+b.
+
+manifestazioni aeronautiche pubbliche senza voli acrobatici
+di pattuglia, ma con voli acrobatici a bassa quota
+
+4 000 000
+
+c.
+
+manifestazioni aeronautiche pubbliche senza voli acrobatici
+a bassa quota, ma con voli acrobatici di pattuglia
+
+4 000 000
+
+d.
+
+manifestazioni aeronautiche pubbliche con voli acrobatici
+di pattuglia e con voli acrobatici a bassa quota
+
+10 000 000. 97
 
 3 Per manifestazioni aeronautiche pubbliche che presentano un pericolo maggiore
 
@@ -2103,7 +2201,7 @@ l’Ufficio federale può aumentare l’importo della garanzia.
 
 Garanzia delle pretese contro gli esercenti
 
-Art. 13491
+Art. 13498
 La garanzia prescritta dall’articolo 133 deve parimenti coprire le pretese di responsabilità civile fatte valere contro gli esercenti degli aeromobili partecipanti alla
 manifestazione, per quanto la garanzia prevista nell’articolo 125 non sia sufficiente.
 
@@ -2111,68 +2209,72 @@ manifestazione, per quanto la garanzia prevista nell’articolo 125 non sia suff
 731
 
 Aeromobili stranieri
-Copertura e prova obbligatoria92
+Copertura e prova obbligatoria99
 
-Art. 13593
+Art. 135100
 1 L’esercente di un aeromobile estero, prima di utilizzarlo nello spazio aereo svizze-
 
 ro, deve assicurarsi che le pretese dei terzi relative alla responsabilità civile siano
 coperte secondo le aliquote dell’articolo 125. Deve poter comprovare la copertura.
-2 L’esercente che utilizza parecchi aeromobili nello spazio aereo svizzero deve
+2 L’esercente
+
+che utilizza parecchi aeromobili nello spazio aereo svizzero deve
 garantire la copertura soltanto della somma prevista per l’aeromobile il cui peso al
 decollo è il più elevato.
-3 L’Ufficio federale dell’aviazione civile può rinunciare alla copertura per danni
-causati dal tumore o da una contaminazione radioattiva.
 
-90
-91
-92
-93
-
-30
+97
 
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
 (RU 1994 3028).
+98
 Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
 (RU 1996 1536).
+99
 Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
 (RU 1988 534).
-Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
+100 Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
 (RU 1988 534).
+
+31
 
 748.01
 
-ONA
+Aviazione
 
+3 L’Ufficio federale dell’aviazione civile può rinunciare alla copertura per danni
+
+causati dal tumore o da una contaminazione radioattiva.
 4 Può rinunciare alla copertura rispetto a Stati esercenti d’aeromobili.
 5 Può esigere dagli interessati le informazioni necessarie.
 
 732
 
-Decisione94
+Decisione101
 
-Art. 13695
+Art. 136102
 1 L’Ufficio federale decide se la copertura fornita è sufficiente. Nel traffico aereo
 
 non commerciale esamina la copertura soltanto mediante campionatura.
-2 La dichiarazione di una compagnia d’assicurazione ammessa in Svizzera per questo
+2 La dichiarazione di una compagnia d’assicurazione ammessa in Svizzera per que-
 
-genere di affari, secondo la quale essa copre le pretese dei terzi relative alla responsabilità civile nei confronti dell’esercente di un aeromobile estero nel quadro della
-presente ordinanza, è sufficiente come prova della copertura.
+sto genere di affari, secondo la quale essa copre le pretese dei terzi relative alla responsabilità civile nei confronti dell’esercente di un aeromobile estero nel quadro
+della presente ordinanza, è sufficiente come prova della copertura.
 
 74
 
 Responsabilità civile del trasportatore aereo
 
 Art. 137
-1 Per i trasporti a pagamento con aeromobili e i trasporti gratuiti eseguiti da un’im-
+1 Per
 
-presa di trasporto aereo che beneficia di una concessione o di un’autorizzazione
-d’esercizio sono applicabili le speciali disposizioni sulla responsabilità del regolamento di trasporto aereo del 3 ottobre 195296 completato dai documenti previsti
-negli articoli 109a, 109b, 117a e 117b.97
+i trasporti a pagamento con aeromobili e i trasporti gratuiti eseguiti da
+un’impresa di trasporto aereo che beneficia di una concessione o di un’autorizzazione d’esercizio sono applicabili le speciali disposizioni sulla responsabilità
+contenute nell’ordinanza del 17 agosto 2005103 sul trasporto aereo e le condizioni
+previste agli articoli 106 e 108.104
+
 2 Per gli altri trasporti con aeromobili valgono le disposizioni del diritto svizzero
 
-delle obbligazioni98 sulla responsabilità.
+delle obbligazioni105 sulla responsabilità.
 
 8
 
@@ -2182,52 +2284,52 @@ Art. 138
 L’Ufficio federale pubblica le seguenti informazioni aeronautiche:
 a.
 
-94
-95
-96
-97
-98
-99
+101
+102
+103
+104
+105
 
-il Manuale d’informazione aeronautica (AIP - Svizzera)99 che contiene
+32
+
+il Manuale d’informazione aeronautica (AIP - Svizzera)106 che contiene
 informazioni di carattere duraturo che sono essenziali per la sicurezza della
 navigazione aerea;
-
 Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
 (RU 1988 534).
 Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
 (RU 1988 534).
 RS 748.411
-Introdotto dal n. I dell’O del 29 mag. 1996, in vigore dal 1° apr. 1997 (RU 1996 1536).
+Nuovo testo giusta il n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
 RS 220
-RU 1974 447
 
-31
+ONA
 
 748.01
 
 b.
 
-Aviazione
-
 le notizie per il personale incaricato delle operazioni aeree (NOTAM) e le
 circolari d’informazione aeronautica (AIC) nelle quali vengono date informazioni, importanti per il personale aeronautico se tempestive, sulla costruzione, lo stato o la modificazione d’installazioni per la navigazione aerea,
 nonché sui servizi della circolazione, le procedure e i pericoli per la navigazione aerea.
 
-8a100
+8a107
 
 Prescrizioni tecniche internazionali
 
 Art. 138a
-1 Nell’ambito delle proprie competenze legislative il Dipartimento può in via eccezionale dichiarare direttamente applicabili singoli allegati, incluse le prescrizioni
-tecniche pertinenti, alla Convenzione del 7 dicembre 1944101 sull’aviazione civile
+1 Nell’ambito delle proprie competenze legislative il Dipartimento può in via ecce-
+
+zionale dichiarare direttamente applicabili singoli allegati, incluse le prescrizioni
+tecniche pertinenti, alla Convenzione del 7 dicembre 1944108 sull’aviazione civile
 internazionale, nonché prescrizioni tecniche stabilite nell’ambito della cooperazione
 tra autorità aeronautiche europee.
 2 D’intesa con la Cancelleria federale, esso può prescrivere un tipo particolare di
+
 pubblicazione di tali disposizioni e disporre di rinunciare totalmente o parzialmente
 alla traduzione.
 3 Decide circa il rifiuto degli allegati o degli emendamenti d’allegati di cui nell’articolo 90 lettera a secondo periodo della Convenzione del 7 dicembre 1944 relativa
-all’aviazione civile internazionale.102
+all’aviazione civile internazionale.109
 
 9
 
@@ -2242,25 +2344,33 @@ Moduli
 di rilascio o di rinnovo di concessioni, autorizzazioni, licenze e titoli personali
 devono essere presentate su moduli allestiti dall’Ufficio federale.
 2 Questi moduli possono essere richiesti all’Ufficio federale o alle direzioni degli
-aerodromi.
-3 Nei casi urgenti le richieste possono essere fatte per telefono, telegrafo o telescrivente.
 
+aerodromi.
+3 Nei casi urgenti le richieste possono essere fatte per telefono, telegrafo o telescri-
+
+vente.
 Art. 140
 
 Tasse
 
 Per le operazioni ufficiali delle autorità di vigilanza sono riscosse le tasse fissate dal
 corrispondente regolamento delle tasse riscosse in applicazione della legge federale
-sulla navigazione aerea103.
-100 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3028).
-101 RS 0.748.0. Gli allegati non sono pubblicati nella RU.
-102 Introdotto dal n. I dell’O del 29 mag. 1996, in vigore dal 1° apr. 1997 (RU 1996 1536).
+sulla navigazione aerea110.
+106
+107
+108
+109
 
-32
+RU 1974 447
+Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3028).
+RS 0.748.0. Gli allegati non sono pubblicati nella RU.
+Introdotto dal n. I dell’O del 29 mag. 1996, in vigore dal 1° apr. 1997 (RU 1996 1536).
+
+33
 
 748.01
 
-ONA
+Aviazione
 
 Art. 141
 
@@ -2275,7 +2385,7 @@ federale i dati necessari all’allestimento della statistica.
 
 Disposizioni transitorie e finali
 
-Art. 142104
+Art. 142111
 Art. 143
 
 Abrogazione delle disposizioni anteriori
@@ -2284,11 +2394,11 @@ Sono abrogate:
 a.
 
 l’ordinanza d’esecuzione della legge sulla navigazione aerea, del 5 giugno
-1950105;
+1950112;
 
 b.
 
-l’ordinanza del 22 novembre 1966106 concernente la presa di vedute aeree.
+l’ordinanza del 22 novembre 1966113 concernente la presa di vedute aeree.
 
 Art. 144
 
@@ -2296,19 +2406,21 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1974.
 
-103 [RU 1976 668, 1979 778. RU 1983 1526 art. 35 lett. a]. Ora: dall’O del 25 set. 1989 sulle
+110
+
+[RU 1976 668, 1979 778. RU 1983 1526 art. 35 lett. a]. Ora: dall’O del 25 set. 1989 sulle
 tasse dell’Ufficio federale dell’aviazione civile (RS 748.112.11).
-104 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
-105 [RU 1950 I 505, 1951 996 art. 15, 1958 720, 1960 374 art. 37 cpv. 2 1297 art. 45 1331,
+111 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
+112 [RU 1950 I 505, 1951 996 art. 15, 1958 720, 1960 374 art. 37 cpv. 2 1297 art. 45 1331,
 1964 321, 1966 1544 art. 5 cpv. 2, 1967 906 935 art. 33 n. 1, 1968 888 art. 8 cpv. 2 1305,
 1969 1161, 1972 1244]
-106 [RU 1966 1544]
-
-33
+113 [RU 1966 1544]
 
 34
 
-106
+35
+
+114
 
 eliplani
 
@@ -2345,17 +2457,18 @@ deltaplani
 
 senza motore
 
-(per uso civile,
-es. proiettili
-antigrandine)
+parapendio
 
 cervi volanti
 
 Proiettili
+(per uso civile,
+es. proiettili
+antigrandine)
 
 Razzi
 
-parapendio
+paracadute
 
 748.01
 
@@ -2363,23 +2476,19 @@ paracadute
 ascendenti
 
 (ad es. zaino
-propulsore ma
-non i veicoli a
+propulsore ma non i
+veicoli a
 cuscino d’aria)
 
 Altri
-en
 
-Allegato106
+Allegato114
 (art. 2 cpv. 1 e 23 cpv. 1)
 
-(per uso
-civile,
+(per uso civile,
 es. razzi per
 ricerche, razzi
 modello)
-
-paracadute
 
 Corpi volanti
 
@@ -2391,4 +2500,10 @@ Introdotto dall’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3028)
 
 frenati
 
-Aviazione
+ONA
+
+748.01
+
+36
+
+ONA
