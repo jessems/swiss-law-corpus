@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897"
 title: "Ordinanza del DATEC del 18 settembre 1995 concernente la navigabilità degli aeromobili (ODNA)"
 short: "ODNA"
 lang: "it"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20041001-it-pdf-a.pdf"
+version: "2005-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20050905/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20050905-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la navigabilità degli aeromobili
 748.215.1
 
 (ODNA)1
-del 18 settembre 1995 (Stato 5 ottobre 2004)
+del 18 settembre 1995 (Stato 23 agosto 2005)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni2,
@@ -86,11 +86,10 @@ Principio
 
 dalle disposizioni tecniche (regole JAR 21)5 emanate dalle autorità aeronautiche
 comuni (JAA)6.
-
 2 Le regole JAR 21 e le relative esigenze di navigabilità possono essere consultate
+
 presso l’Ufficio federale dell’aviazione civile7 (Ufficio federale) o acquistate presso
 il servizio competente delle JAA8. Tali regole non vengono né pubblicate nella Raccolta ufficiale delle leggi federali, né tradotte.
-
 Art. 4
 
 Certificati d’esercizio
@@ -163,19 +162,19 @@ Procedura d’ammissione
 1 La procedura d’ammissione per gli aeromobili della categoria standard e per i rela-
 
 tivi motori ed eliche è disciplinata dalle regole JAR 21.
-
 2 La procedura d’ammissione per gli aeromobili della categoria speciale e per i rela-
 
 tivi motori ed eliche è stabilita dall’Ufficio nel singolo caso (Comunicazione tecnica,
 art. 50).
-
 3 Spetta al richiedente procurarsi i documenti relativi alle esigenze di navigabilità
+
 previste dalla procedura d’ammissione.
 4 Il
 
 richiedente o il costruttore deve consegnare gratuitamente all’Ufficio tutti i
 documenti necessari per l’ammissione e i relativi emendamenti. Tali documenti
 vanno redatti in inglese o in una lingua ufficiale.
+
 5 L’Ufficio può riconoscere i certificati di tipo stranieri se sono conformi alle esi-
 
 genze di navigabilità che ha stabilito o riconosciuto (art. 10).
@@ -226,16 +225,16 @@ Riconoscimento di certificati stranieri di navigabilità
 per l’esportazione
 
 1 Al momento dell’importazione di un aeromobile, l’Ufficio può, fino all’emissione
+
 di un certificato svizzero di navigabilità, riconoscere un certificato di navigabilità
 per l’esportazione rilasciato dallo Stato esportatore o riconoscere documenti equivalenti. Il certificato deve dichiarare ogni differenza rispetto al tipo.
 2 La durata di validità di un certificato straniero di navigabilità per l’esportazione è
 
 disciplinata dalle convenzioni internazionali. In loro mancanza, l’Ufficio decide in
 merito alla durata di validità del certificato straniero.
-
 3 Alla scadenza di un certificato straniero di navigabilità per l’esportazione, l’Ufficio
-può chiedere l’esecuzione di speciali lavori di manutenzione.
 
+può chiedere l’esecuzione di speciali lavori di manutenzione.
 Art. 13
 
 Eccezioni
@@ -273,8 +272,8 @@ nell’industria aeronautica. Per norme tecniche riconosciute si intendono in pa
 norma ammesse con il relativo tipo di aeromobile. Se queste parti d’aeromobile sono
 utilizzate per un altro tipo, devono essere sottoposte a un esame speciale di tipo.
 3 L’Ufficio stabilisce nel singolo caso quali parti d’aeromobile vanno sottoposte a un
-esame speciale di tipo.
 
+esame speciale di tipo.
 4
 
 Navigabilità degli aeromobili
@@ -375,11 +374,10 @@ f.
 i controlli delle parti d’aeromobile a durata limitata.
 
 2 L’Ufficio può esigere che venga parimenti aggiornato un incarto tecnico per altre
-
 parti d’aeromobile.
 3 Le indicazioni registrate nell’incarto tecnico nonché le menzioni delle riparazioni
-
 annunciate all’Ufficio (art. 29) devono essere complete ed esatte.
+
 Art. 20
 
 Libro di rotta e documenti analoghi
@@ -395,7 +393,6 @@ giorno dopo il volo.
 3 Per gli alianti si deve tenere un controllo delle ore di volo e per i palloni liberi un
 
 libretto di ascensione.
-
 4 Tutte le indicazioni devono essere complete ed esatte.
 
 Art. 21
@@ -412,6 +409,8 @@ Documenti di bordo
 
 ti:
 
+13
+
 6
 
 a.
@@ -427,9 +426,10 @@ c.
 
 il certificato di rumore se è prescritto;
 
-d.
+d.13
 
-la polizza dell’assicurazione di responsabilità civile;
+la polizza dell’assicurazione di responsabilità civile verso terzi a terra e, se
+prescritto, la polizza dell’assicurazione di responsabilità civile verso i passeggeri;
 
 e.
 
@@ -445,19 +445,19 @@ g.
 per i velivoli, gli elicotteri e i motoalianti: il libro di rotta o un documento
 equivalente, compresi i certificati di manutenzione;
 
+Nuovo testo giusta il n. I dell'O del DATEC del 8 ago. 2005 (RU 2005 4197).
+
+Navigabilità degli aeromobili
+
 h.
+
+748.215.1
 
 per i velivoli, gli elicotteri e i motoalianti: la lista di controllo (check list)
 pubblicata dal costruttore o da allestire dall’esercente.
 
-Navigabilità degli aeromobili
-
-748.215.1
-
 2 Si può rinunciare a prendere a bordo il libro di rotta durante operazioni particolari
-
 eseguite in Svizzera (p. es. voli d’istruzione, di rimorchio, di lavoro).
-
 3 L’Ufficio prescrive nel singolo caso i documenti di bordo e gli incarti che devono
 
 trovarsi negli aeromobili ammessi alla circolazione a titolo provvisorio.
@@ -508,7 +508,6 @@ e.
 2 Se non sono più adempite le condizioni per la messa in circolazione, l’esercente
 
 deve fare in modo che gli equipaggi ne siano informati.
-
 3 Una parte d’aeromobile può essere utilizzata unicamente se:
 
 a.
@@ -524,17 +523,16 @@ c.
 
 i difetti riscontrati dall’Ufficio sono stati corretti nel termine impartito;
 
-d.
-
-è munita di un certificato d’idoneità all’impiego, qualora l’articolo 37 lo prescriva.
-
 7
 
 748.215.1
+d.
+
 Art. 25
 
 Aviazione
 
+è munita di un certificato d’idoneità all’impiego, qualora l’articolo 37 lo prescriva.
 Principi di manutenzione
 
 1 Gli aeromobili e le parti d’aeromobile devono essere mantenuti conformemente ai
@@ -571,7 +569,6 @@ dall’Ufficio.
 3 Se i documenti di manutenzione del titolare del certificato di tipo si rivelano insuf-
 
 ficienti, l’Ufficio può esigere che siano modificati o completati.
-
 4 Se per i lavori di riparazione o altri lavori di manutenzione mancano i documenti di
 
 manutenzione, l’esercente richiederà al titolare del certificato di tipo documenti
@@ -585,11 +582,9 @@ Direttive sulla navigabilità
 
 tive sulla navigabilità straniere, per poter mantenere la navigabilità di determinati
 aeromobili o l’idoneità all’impiego di determinate parti d’aeromobile.
-
 2 Qualsiasi deroga alle direttive sulla navigabilità soggiace all’approvazione dell’Uf-
 
 ficio.
-
 Art. 27
 
 Natura dei lavori di manutenzione
@@ -636,7 +631,6 @@ ad annotarlo ugualmente.
 cpv. 2), l’esercente fa in modo che gli equipaggi siano debitamente informati dei
 disturbi tecnici, dei difetti o delle sollecitazioni anormali, nonché della loro rimessa
 in stato di funzionamento.
-
 3 L’esercente o l’organo designato deve annunciare tempestivamente all’Ufficio i
 
 disturbi tecnici, i difetti e le sollecitazioni anormali gravi. L’Ufficio pubblica direttive al riguardo (Comunicazione tecnica, art. 50).
@@ -647,21 +641,22 @@ Sezione 1
 Esecuzione di lavori di manutenzione
 Principio
 
-Art. 3013
+Art. 3014
 Fatte salve prescrizioni più severe emanate dal titolare del certificato di tipo,
 l’autorizzazione a eseguire e a certificare lavori di manutenzione si basa sugli articoli 31–35.
 
-Sezione 214
+Sezione 215
 
 Aeromobili nel trasporto aereo commerciale
 
 Art. 31
 1 I lavori di manutenzione sugli aeromobili utilizzati conformemente all’ordinanza
-dell’8 settembre 199715 concernente l’esercizio di aeromobili nel trasporto aereo
+
+dell’8 settembre 199716 concernente l’esercizio di aeromobili nel trasporto aereo
 commerciale (OJAR-OPS 1) possono essere eseguiti o certificati solamente da
-13
 14
 15
+16
 
 Nuovo testo giusta il n. 3 dell’all. 2 all’O 2 del 19 mar. 2004 concernente le imprese di
 manutenzione di aeromobili (RS 748.127.4).
@@ -675,20 +670,18 @@ RS 748.127.8
 
 Aviazione
 
-un’impresa autorizzata ai sensi dell’ordinanza 1 del 20 ottobre 199516 concernente le
+un’impresa autorizzata ai sensi dell’ordinanza 1 del 20 ottobre 199517 concernente le
 imprese di manutenzione d’aeromobili (OJAR-145).
 2 I lavori di manutenzione sugli elicotteri utilizzati nel trasporto commerciale di
-
-persone o cose secondo l’ordinanza del 23 novembre 197317 concernente le norme
+persone o cose secondo l’ordinanza del 23 novembre 197318 concernente le norme
 d’esercizio per il traffico aereo commerciale (ONE 1) possono essere eseguiti o
 certificati solamente da un’impresa autorizzata ai sensi dell’OJAR-145.
-
 3 I lavori di manutenzione sugli aeromobili utilizzati per scopi diversi da quelli di cui
 
 ai capoversi 1 e 2 possono essere eseguiti o certificati solamente da un’impresa
-autorizzata ai sensi dell’OJAR-145 o dell’ordinanza 2 del 19 marzo 200418 concernente le imprese di manutenzione di aeromobili (O 2 IMA).
+autorizzata ai sensi dell’OJAR-145 o dell’ordinanza 2 del 19 marzo 200419 concernente le imprese di manutenzione di aeromobili (O 2 IMA).
 
-Sezione 319
+Sezione 320
 
 Altri aeromobili
 
@@ -700,18 +693,17 @@ Velivoli ed elicotteri
 
 sugli elicotteri con una massa massima ammissibile al decollo superiore a 3175 kg
 attribuiti alla categoria standard, i lavori di manutenzione possono essere eseguiti o
-certificati solamente da un’impresa di manutenzione autorizzata ai sensi dell’OJAR14520.
+certificati solamente da un’impresa di manutenzione autorizzata ai sensi dell’OJAR14521.
 2 Sui velivoli e gli elicotteri utilizzati regolarmente per scopi di addestramento, i
 
 lavori di manutenzione, fatto salvo quanto previsto dal capoverso 1, possono essere
 eseguiti e certificati solamente da un’impresa di manutenzione autorizzata ai sensi
-dell’OJAR-145 o dell’O 2 IMA21. L’Ufficio emana direttive in merito.
+dell’OJAR-145 o dell’O 2 IMA22. L’Ufficio emana direttive in merito.
 3 Su tutti gli altri velivoli ed elicotteri, i lavori di manutenzione possono essere
 
 eseguiti o certificati:
 a.
 
-16
 17
 18
 19
@@ -719,11 +711,12 @@ a.
 21
 22
 23
+24
 
 10
 
 da personale di manutenzione, a condizione che sia autorizzato ai sensi
-dell’ordinanza del 25 agosto 200022 sulle licenze per il personale di manutenzione d’aeromobili (OJAR-66) o dell’ordinanza del 25 agosto 200023
+dell’ordinanza del 25 agosto 200023 sulle licenze per il personale di manutenzione d’aeromobili (OJAR-66) o dell’ordinanza del 25 agosto 200024
 concernente il personale di manutenzione d’aeromobili (OPMA) e che
 disponga della documentazione di manutenzione, dell’attrezzatura e delle
 apparecchiature necessarie;
@@ -768,13 +761,13 @@ necessarie;
 b.
 
 da personale di manutenzione, a condizione che sia autorizzato ai sensi
-dell’OJAR-6624 o dell’OPMA25 e che disponga della documentazione di
+dell’OJAR-6625 o dell’OPMA26 e che disponga della documentazione di
 manutenzione, delle attrezzature e delle apparecchiature necessarie;
 
 c.
 
 da imprese di manutenzione, a condizione che siano autorizzate ai sensi
-dell’O 2 IMA26;
+dell’O 2 IMA27;
 
 d.
 
@@ -785,9 +778,9 @@ regole JAR 21.
 
 Sezione 4
 
-...27
+...28
 
-Art. 3428
+Art. 3429
 
 Casi speciali
 
@@ -796,21 +789,19 @@ Casi speciali
 aeromobile della categoria speciale a eseguire e certificare personalmente determinati piccoli lavori di manutenzione sul suo aeromobile. L’Ufficio emana direttive in
 merito.
 2 Eccezionalmente, l’Ufficio può autorizzare un esercente ai sensi del capoverso 1 ad
-
 eseguire anche singoli lavori di manutenzione di grande entità. Essi devono essere
 sorvegliati e certificati da un’impresa di manutenzione, da un controllore
 d’aeromobili o da uno specialista autorizzati.
-
 3 L’esercente che costruisce egli stesso un aeromobile della categoria speciale è
 
 abilitato a eseguire e certificare i lavori di manutenzione secondo i documenti di
 manutenzione. Le attestazioni sono valide unicamente fin tanto che l’aeromobile è
 ammesso nella categoria speciale.
-24
 25
 26
 27
 28
+29
 
 RS 748.127.22
 RS 748.127.2
@@ -833,13 +824,14 @@ annunciata all’Ufficio. Essa è autorizzata a eseguire, sorvegliare e certific
 di manutenzione.
 
 5 Se constata lacune di manutenzione ai sensi dei capoversi 1-3, l’Ufficio può ritirare
+
 l’autorizzazione alla persona in questione.
 
 Sezione 5
 
-...29
+...30
 
-Art. 3530
+Art. 3531
 
 Parti d’aeromobile
 
@@ -851,7 +843,9 @@ Sezione 6
 Lavori di manutenzione all’estero
 
 Art. 36
-1 All’estero, solo le imprese titolari di una licenza d’impresa di manutenzione prevista dalle regole JAR 14531 possono eseguire e certificare lavori di manutenzione su
+1 All’estero, solo le imprese titolari di una licenza d’impresa di manutenzione previ-
+
+sta dalle regole JAR 14532 possono eseguire e certificare lavori di manutenzione su
 aeromobili ammessi ai voli commerciali o su parti d’aeromobile destinate a essere
 montate su aeromobili ammessi ai voli commerciali.
 2 Le imprese di manutenzione straniere non titolari di una licenza d’impresa di
@@ -864,15 +858,15 @@ d’aeromobile destinate a essere montate su aeromobili ammessi ai voli non comm
 aeronautiche.
 4 Qualora vengono affidati lavori di manutenzione
 
+a imprese di costruzione o manu-
+
 tenzione straniere, l’esercente deve esigere che:
 
-29
 30
 31
+32
 
 12
-
-a imprese di costruzione o manu-
 
 a.
 
@@ -951,9 +945,9 @@ per le parti d’aeromobile non destinate all’immediato montaggio su un aeromo
 
 5 Il certificato di manutenzione non può essere rilasciato quando si è a conoscenza di
 
-fatti che compromettono seriamente la sicurezza di volo.32
+fatti che compromettono seriamente la sicurezza di volo.33
 
-32
+33
 
 Introdotto dal n. 3 dell’all. 2 all’O 2 del 19 mar. 2004 concernente le imprese di
 manutenzione di aeromobili (RS 748.127.4).
@@ -970,7 +964,6 @@ Rapporti di lavoro
 1 Dopo aver eseguito lavori di grande manutenzione su aeromobili, nonché dopo la
 
 sostituzione di motori ed eliche, si deve trasmettere un rapporto di lavoro all’Ufficio.
-
 2 L’Ufficio pubblica direttive complementari sull’elaborazione di altri rapporti di
 
 lavoro, nonché sulla forma e sulla conservazione di simili rapporti (Comunicazione
@@ -982,7 +975,6 @@ Pesatura degli aeromobili
 1 Se, dopo i lavori di manutenzione, non è possibile calcolare esattamente il peso o il
 
 baricentro di un aeromobile, esso deve essere pesato.
-
 2 Indipendentemente dai lavori di manutenzione, l’Ufficio può ordinare la pesatura
 
 di un aeromobile o eseguirla lui stesso.
@@ -1019,7 +1011,6 @@ un’impresa di volo abilitato precedentemente dall’Ufficio.
 3 Sono fatte salve eventuali disposizioni più severe contenute nel manuale di volo
 
 dell’aeromobile (AFM) o nel manuale d’esercizio (FOM).
-
 4 L’Ufficio può pubblicare direttive concernenti la forma e il contenuto della dichia-
 
 razione d’assenza di rischio (Comunicazione tecnica, art. 50).
@@ -1036,6 +1027,7 @@ Modificazioni di aeromobili, motori ed eliche ai sensi
 delle regole JAR 21
 Art. 42
 1 Le modificazioni di aeromobili della categoria standard nonché dei relativi motori
+
 ed eliche ammesse ai sensi delle regole JAR 21 vanno sottoposte ad approvazione
 conformemente alle regole JAR 21.
 2 Nei casi in cui le regole JAR 21 rinviano l’approvazione delle modificazioni di
@@ -1066,7 +1058,6 @@ Modificazione del tipo
 
 1 Nel caso di modificazioni del tipo, l’Ufficio fissa i documenti di tipo richiesti.
 2 Se si procede a una grande modificazione del tipo, la conformità alle esigenze di
-
 navigabilità è ufficialmente confermata in un certificato esteso di tipo o in un certificato di tipo supplementare.
 3 L’Ufficio può riconoscere certificati di tipo estesi o supplementari rilasciati da
 un’autorità aeronautica straniera.
@@ -1086,7 +1077,6 @@ Grandi modificazioni
 1 Nel caso di grandi modificazioni di aeromobili o parti d’aeromobile, l’Ufficio fissa
 
 le esigenze di navigabilità nonché i documenti richiesti per la prova.
-
 2 La conformità alle esigenze di navigabilità viene confermata dall’Ufficio.
 
 Art. 46
@@ -1107,7 +1097,6 @@ Abilitazione a effettuare lavori di modificazione
 1 Per l’abilitazione a effettuare lavori di modificazione si applicano per analogia gli
 
 articoli 30 a 40.
-
 2 Al termine dei lavori di modificazione, sia grandi che piccoli, occorre trasmettere
 
 all’Ufficio un rapporto di lavoro.
@@ -1172,20 +1161,20 @@ Art. 53
 
 Abrogazione del diritto vigente
 
-L’ordinanza dell’8 luglio 198533 concernente l’ammissione e la manutenzione degli
+L’ordinanza dell’8 luglio 198534 concernente l’ammissione e la manutenzione degli
 aeromobili è abrogata.
 Art. 54
 
 Modificazione del diritto vigente
 
-L’ordinanza del 5 febbraio 198834 concernente le imprese di costruzione di aeromobili è modificata come segue:
+L’ordinanza del 5 febbraio 198835 concernente le imprese di costruzione di aeromobili è modificata come segue:
 Art. 1 cpv. 2
 Abrogato
 Art. 2 cpv. 1
 ...
 
-33
 34
+35
 
 [RU 1985 1567 2230, 1993 2322, 1994 3076 art. 22 n. 2, 1995 125]
 RS 748.127.5. Le modificazioni qui apresso sono inserite nell’O menzionta.
@@ -1198,21 +1187,31 @@ Aviazione
 
 Art. 4 cpv. 1
 ...
+Art. 54a36
+
+Disposizione transitoria relativa alla modifica dell’8 agosto 2005.
+
+Le polizze d’assicurazione citate all’articolo 22 capoverso 1 lettera d devono essere
+adattate alle nuove prescrizioni entro il 30 giugno 2006.
 Art. 55
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1996.
 
+36
+
 18
+
+Introdotto dal n. I dell'O del DATEC del 8 ago. 2005 (RU 2005 4197).
 
 Navigabilità degli aeromobili
 
 748.215.1
-Allegato 35
+Allegato 37
 (art. 50 cpv. 3)
 
-Elenco delle comunicazioni tecniche (CT-I)36
+Elenco delle comunicazioni tecniche (CT-I)38
 (Stato: 1° gennaio 1998)
 N. della
 pubblicazione
@@ -1296,8 +1295,8 @@ panneaux de dégonflement de secours des ballons
 13.040-30
 13.080-20
 
-35
-36
+37
+38
 
 Data d’edizione
 
