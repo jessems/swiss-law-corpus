@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Deuxième Protocole du 26 mars 1999 relatif à la Convention de la Haye de 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2004-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20041009/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20041009-fr-pdf-a.pdf"
+version: "2005-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20050906/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20050906-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 
 Texte original
 
-Deuxième Protocole
+Deuxième protocole
 relatif à la Convention de La Haye de 1954
 pour la protection des biens culturels en cas de conflit armé
 Conclu à La Haye le 26 mars 1999
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 19 mars 20041
 Instrument de ratification déposé par la Suisse le 9 juillet 2004
 Entré en vigueur pour la Suisse le 9 octobre 2004
 
-(Etat le 18 janvier 2005)
+(Etat le 25 octobre 2005)
 
 Les Parties,
 conscientes de la nécessité d’améliorer la protection des biens culturels en cas de
@@ -147,11 +147,9 @@ b)
 
 0.520.33
 
-l’application du chap. II de la Convention aussi bien entre les Parties au
-présent Protocole qu’entre une Partie et un Etat qui accepte et applique le
-présent Protocole conformément à l’art. 3 par. 2, étant entendu que si un
-bien culturel est placé à la fois sous la protection spéciale et sous la protection renforcée, seules s’appliqueront les dispositions relatives à la protection
-renforcée.
+l’application du chap. II de la Convention aussi bien entre les Parties au présent Protocole qu’entre une Partie et un Etat qui accepte et applique le présent Protocole conformément à l’art. 3 par. 2, étant entendu que si un bien
+culturel est placé à la fois sous la protection spéciale et sous la protection
+renforcée, seules s’appliqueront les dispositions relatives à la protection renforcée.
 
 Chapitre 2
 
@@ -218,7 +216,8 @@ Sans préjudice des autres précautions prescrites par le droit international hu
 dans la conduite des opérations militaires, chaque Partie au conflit doit:
 a)
 
-faire tout ce qui est pratiquement possible pour vérifier que les objectifs à attaquer ne sont pas des biens culturels protégés par l’art. 4 de la Convention;
+faire tout ce qui est pratiquement possible pour vérifier que les objectifs à
+attaquer ne sont pas des biens culturels protégés par l’art. 4 de la Convention;
 
 b)
 
@@ -546,8 +545,7 @@ ultérieurement être conclu entre elles.
 (2) Lorsqu’une Partie qui subordonne l’extradition à l’existence d’un traité est saisie
 d’une demande d’extradition par une autre Partie avec laquelle elle n’est pas liée par
 un traité d’extradition, la Partie requise a la latitude de considérer le présent Protocole comme constituant la base juridique de l’extradition en ce qui concerne les infractions prévues aux al. a) à c) du par. 1 de l’art. 15.
-(3) Les Parties qui ne subordonnent pas l’extradition à l’existence d’un traité
-reconnaissent les infractions prévues aux al. a) à c) du par. 1 de l’art. 15 comme cas
+(3) Les Parties qui ne subordonnent pas l’extradition à l’existence d’un traité reconnaissent les infractions prévues aux al. a) à c) du par. 1 de l’art. 15 comme cas
 d’extradition entre elles dans les conditions prévues par la législation de la Partie
 requise.
 (4) Si nécessaire, les infractions prévues aux al. a) à c) du par. 1 de l’art. 15 sont
@@ -568,8 +566,7 @@ Art. 20
 Motifs de refus
 
 (1) Pour les besoins respectifs de l’extradition et de l’entraide judiciaire, les infractions visées d’une part aux al. a) à c) du par. 1 de l’art. 15 et d’autre part à l’art. 15,
-ne doivent être considérées ni comme des infractions politiques ni comme des
-infractions connexes à des infractions politiques ni comme des infractions inspirées
+ne doivent être considérées ni comme des infractions politiques ni comme des infractions connexes à des infractions politiques ni comme des infractions inspirées
 par des mobiles politiques. En conséquence, une demande d’extradition ou
 9
 
@@ -1056,7 +1053,7 @@ contractantes.
 
 Deuxième Prot. de la Conv. de la Haye
 
-Champ d’application du Protocole le 4 octobre 2004
+Champ d’application le 6 septembre 2005
 Etats parties
 
 Ratification
@@ -1069,17 +1066,26 @@ Bélarus
 Bulgarie
 Chypre
 Costa Rica
+Egypte
 El Salvador
+Equateur
 Espagne
+Estonie
+Finlande
 Gabon
+Guatemala
 Guinée équatoriale
 Honduras
+Iran*
 Libye
 Lituanie
+Luxembourg
 Macédoine
 Mexique
 Nicaragua
 Panama
+Paraguay
+Pérou
 Qatar
 Serbie-et-Monténégro
 Slovaquie
@@ -1093,17 +1099,26 @@ Suisse
 14 juin
 16 mai
 9 décembre
+3 août
 27 mars
+2 août
 6 juillet
+17 janvier
+27 août
 29 août
+4 février
 19 novembre
 26 janvier
+24 mai
 20 juillet
 13 mars
+30 juin
 19 avril
 7 octobre
 1er juin
 8 mars
+9 novembre
+24 mai
 4 septembre
 2 septembre
 11 février
@@ -1121,17 +1136,26 @@ Entrée en vigueur
 2000
 2001
 2003 A
+2005
 2002 A
+2004
 2001
+2005
+2004
+2003 A
+2005 A
 2003 A
 2003 A
-2003 A
+2005 A
 2001 A
 2002 A
+2005
 2002
 2003 A
 2001 A
 2001 A
+2004 A
+2005
 2000
 1999 A
 2004
@@ -1145,17 +1169,26 @@ Entrée en vigueur
 9 mars
 9 mars
 9 mars
+3 novembre
+9 mars
+2 novembre
+9 mars
+17 avril
+27 novembre
+9 mars
+4 mai
+9 mars
+9 mars
+24 août
+9 mars
+9 mars
+30 septembre
 9 mars
 9 mars
 9 mars
 9 mars
-9 mars
-9 mars
-9 mars
-9 mars
-9 mars
-9 mars
-9 mars
+9 février
+24 août
 9 mars
 9 mars
 11 mai
@@ -1169,30 +1202,37 @@ Entrée en vigueur
 2004
 2004
 2004
+2005
+2004
+2004
+2004
+2005
+2004
+2004
+2005
+2004
+2004
+2005
+2004
+2004
+2005
 2004
 2004
 2004
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
+2005
+2005
 2004
 2004
 2004
 2004
 2004
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations
-Unies pour l’éducation, la science et la culture (UNESCO):
-http://portal.unesco.org/en/ev.phpURL_ID=12025&URL_DO=DO_TOPIC&URL_SECTION=-471.html
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org ou
+obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 19
 

@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Secondo Protocollo del 26 marzo 1999 relativo alla Convenzione dell'Aia del 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2004-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20041009/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20041009-it-pdf-a.pdf"
+version: "2005-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20050906/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20050906-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 19 marzo 20042
 Strumento di ratifica depositato dalla Svizzera il 9 luglio 2004
 Entrato in vigore per la Svizzera il 9 ottobre 2004
 
-(Stato 18 gennaio 2005)
+(Stato 25 ottobre 2005)
 
 Le Parti,
 coscienti della necessità di migliorare la protezione dei beni culturali in caso di
@@ -151,8 +151,7 @@ l’applicazione del capitolo II della Convenzione sia tra le Parti al presente
 Protocollo sia tra una Parte e uno Stato che accetta e applica il presente
 Protocollo conformemente all’articolo 3 paragrafo 2, tenendo presente che se
 un bene culturale è posto sia sotto la protezione speciale sia sotto la protezione
-rafforzata sono applicabili solo le disposizioni relative alla protezione
-rafforzata.
+rafforzata sono applicabili solo le disposizioni relative alla protezione rafforzata.
 
 Capitolo 2: Disposizioni generali concernenti la protezione
 Art. 5
@@ -1039,8 +1038,8 @@ copie del quale, certificate conformi, saranno rimesse a tutte le Alte Parti con
 
 Protezione dei beni culturali
 
-Campo d’applicazione del protocollo il 4 ottobre 2004
-Stati parte
+Campo d'applicazione il 6 settembre 2005
+Stati partecipanti
 
 Ratifica
 Adesione (A)
@@ -1048,20 +1047,29 @@ Adesione (A)
 Argentina
 Austria*
 Azerbaigian*
-Bielorussia
+Belarus
 Bulgaria
 Cipro
 Costa Rica
+Ecuador
+Egitto
 El Salvador
+Estonia
+Finlandia
 Gabon
+Guatemala
 Guinea equatoriale
 Honduras
+Iran*
 Libia
 Lituania
+Lussemburgo
 Macedonia
 Messico
 Nicaragua
 Panama
+Paraguay
+Perù
 Qatar
 Serbia e Montenegro
 Slovacchia
@@ -1076,16 +1084,25 @@ Svizzera
 14 giugno
 16 maggio
 9 dicembre
+2 agosto
+3 agosto
 27 marzo
+17 gennaio
+27 agosto
 29 agosto
+4 febbraio
 19 novembre
 26 gennaio
+24 maggio
 20 luglio
 13 marzo
+30 giugno
 19 aprile
 7 ottobre
 1° giugno
 8 marzo
+9 novembre
+24 maggio
 4 settembre
 2 settembre
 11 febbraio
@@ -1106,16 +1123,25 @@ Entrata in vigore
 2000
 2001
 2003 A
+2004
+2005
 2002 A
+2005
+2004
+2003 A
+2005 A
 2003 A
 2003 A
-2003 A
+2005 A
 2001 A
 2002 A
+2005
 2002
 2003 A
 2001 A
 2001 A
+2004 A
+2005
 2000
 1999 A
 2004
@@ -1130,16 +1156,25 @@ Entrata in vigore
 9 marzo
 9 marzo
 9 marzo
+2 novembre
+3 novembre
+9 marzo
+17 aprile
+27 novembre
+9 marzo
+4 maggio
+9 marzo
+9 marzo
+24 agosto
+9 marzo
+9 marzo
+30 settembre
 9 marzo
 9 marzo
 9 marzo
 9 marzo
-9 marzo
-9 marzo
-9 marzo
-9 marzo
-9 marzo
-9 marzo
+9 febbraio
+24 agosto
 9 marzo
 9 marzo
 11 maggio
@@ -1155,15 +1190,24 @@ Entrata in vigore
 2004
 2004
 2004
+2005
+2004
+2005
+2004
+2004
+2005
+2004
+2004
+2005
+2004
+2004
+2005
 2004
 2004
 2004
 2004
-2004
-2004
-2004
-2004
-2004
+2005
+2005
 2004
 2004
 2004
@@ -1171,9 +1215,8 @@ Entrata in vigore
 2004
 2004
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
 consultare sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la
-scienza e la cultura (UNESCO): http://portal.unesco.org/en/ev.php-URL_ID=12025&
-URL_DO=DO_TOPIC&URL_SECTION=-471.html od ottenere presso la Direzione del
+scienza e la cultura (UNESCO): http://portal.unesco.org od ottenere presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.

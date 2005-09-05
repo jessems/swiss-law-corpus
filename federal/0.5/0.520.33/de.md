@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Zweites Protokoll vom 26. März 1999 zum Haager Abkommen von 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2004-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20041009/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20041009-de-pdf-a.pdf"
+version: "2005-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20050906/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20050906-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. März 20043
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 2004
 In Kraft getreten für die Schweiz am 9. Oktober 2004
 
-(Stand am 18. Januar 2005)
+(Stand am 25. Oktober 2005)
 
 Die Vertragsparteien,
 im Bewusstsein der Notwendigkeit, den Schutz von Kulturgut bei bewaffneten
@@ -1042,7 +1042,7 @@ UNESCO hinterlegt wird; beglaubigte Abschriften werden allen Hohen Vertragsparte
 
 Schutz von Kulturgut
 
-Geltungsbereich des Protokolls am 4. Oktober 2004
+Geltungsbereich am 6. September 2005
 Vertragsstaaten
 
 Ratifikation
@@ -1050,6 +1050,7 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Ägypten
 Äquatorialguinea
 Argentinien
 Aserbaidschan*
@@ -1057,16 +1058,24 @@ Belarus
 Bulgarien
 Costa Rica
 El Salvador
+Ecuador
+Estland
+Finnland
 Gabun
+Guatemala
 Honduras
+Iran*
 Katar
 Libyen
 Litauen
+Luxemburg
 Mazedonien
 Mexiko
 Nicaragua
 Österreich*
 Panama
+Paraguay
+Peru
 Schweiz
 Serbien und Montenegro
 Slowakei
@@ -1074,6 +1083,8 @@ Slowenien
 Spanien
 Zypern
 
+3. August
+2005
 19. November 2003 B
 7. Januar
 2002 B
@@ -1085,15 +1096,27 @@ Zypern
 9. Dezember 2003 B
 27. März
 2002 B
+2. August
+2004
+17. Januar
+2005
+27. August
+2004
 29. August
 2003 B
+4. Februar
+2005 B
 26. Januar
 2003 B
+24. Mai
+2005 B
 4. September 2000
 20. Juli
 2001 B
 13. März
 2002 B
+30. Juni
+2005
 19. April
 2002
 7. Oktober
@@ -1104,6 +1127,9 @@ Zypern
 2002
 8. März
 2001 B
+9. November 2004 B
+24. Mai
+2005
 9. Juli
 2004
 2. September 1999 B
@@ -1116,57 +1142,70 @@ Zypern
 16. Mai
 2001
 
+3. November 2005
 9. März
+2004
 9. März
+2004
 9. März
+2004
 9. März
+2004
 9. März
+2004
 9. März
+2004
 9. März
+2004
+2. November 2004
+17. April
+2005
+27. November 2004
 9. März
+2004
+4. Mai
+2005
 9. März
+2004
+24. August
+2005
 9. März
+2004
 9. März
+2004
 9. März
+2004
+30. September 2005
 9. März
+2004
 9. März
+2004
 9. März
+2004
 9. März
+2004
 9. März
+2004
+9. Februar
+2005
+24. August
+2005
 9. Oktober
+2004
 9. März
+2004
 11. Mai
+2004
 13. Juli
+2004
 9. März
+2004
 9. März
+2004
 
 *
 
 20
-
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
 
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
