@@ -4,18 +4,21 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2004-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20040407/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20040407-de-pdf-a.pdf"
+version: "2005-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20050906/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20050906-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-946.209.2
 Verordnung
 über Massnahmen gegenüber Simbabwe
-vom 19. März 2002 (Stand am 6. April 2004)
+
+946.209.2
+
+vom 19. März 2002 (Stand am 6. September 2005)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021 über die Durchsetzung von internationalen Sanktionen (Embargogesetz),2
+gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021
+über die Durchsetzung von internationalen Sanktionen (Embargogesetz),2
 verordnet:
 Art. 1
 
@@ -55,6 +58,7 @@ werten können zum Schutze schweizerischer Interessen ausnahmsweise bewilligt
 werden. Das Staatssekretariat für Wirtschaft (seco) entscheidet nach Rücksprache
 mit der Politischen Direktion des Eidgenössischen Departementes für auswärtige
 Angelegenheiten und der Eidgenössischen Finanzverwaltung über solche Ausnahmen.
+
 AS 2002 875
 1
 SR 946.231
@@ -89,10 +93,11 @@ Einreise in die Schweiz und Durchreise
 1 Die Einreise in die Schweiz und die Durchreise durch die Schweiz sind den Perso-
 
 nen nach Anhang 2 verboten.
-2 Das Bundesamt für Zuwanderung, Integration und Auswanderung5 kann Ausnah-
+2 Das Bundesamt für Migration5 kann Ausnahmen gewähren aus erwiesenen huma-
 
-men gewähren aus erwiesenen humanitären Gründen, zwecks Teilnahme an Tagungen internationaler Gremien oder an einem politischen Dialog betreffend Simbabwe
-oder zur Wahrung schweizerischer Interessen.
+nitären Gründen, zwecks Teilnahme an Tagungen internationaler Gremien oder an
+einem politischen Dialog betreffend Simbabwe oder zur Wahrung schweizerischer
+Interessen.
 Art. 5
 
 Begriffsbestimmungen
@@ -125,7 +130,8 @@ Kontrolle
 
 2
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3976).
 
@@ -140,9 +146,11 @@ Strafbestimmungen
 1 Wer gegen die Artikel 1, 2 und 4 dieser Verordnung verstösst, wird nach Artikel 9
 
 des Embargogesetzes bestraft.
-2 Wer gegen Artikel 3 dieser Verordnung verstösst, wird nach Artikel 10 des Em-
+2 Wer
 
-bargogesetzes bestraft.
+gegen Artikel 3 dieser Verordnung verstösst, wird nach Artikel 10 des
+Embargogesetzes bestraft.
+
 3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
 
 verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
@@ -255,12 +263,15 @@ speziell hierfür ausgelegte Bauteile, ausgenommen:
 25. Elektronische Störgeräte, die speziell zur Verhinderung der funkferngesteuerten Detonation von improvisierten Sprengladungen ausgelegt sind,
 sowie speziell hierfür ausgelegte Bauteile
 26. Geräte und Einrichtungen, die speziell zur Auslösung von Explosionen
-durch elektrische oder sonstige Mittel ausgelegt sind, einschliesslich Zündvorrichtungen, Sprengkapseln, Zünder, Zündverstärker, Sprengschnüre, sowie speziell hierfür ausgelegte Bauteile, ausgenommen:
+durch elektrische oder sonstige Mittel ausgelegt sind, einschliesslich Zündvorrichtungen, Sprengkapseln, Zünder, Zündverstärker, Sprengschnüre,
+sowie speziell hierfür ausgelegte Bauteile, ausgenommen:
 – speziell für einen bestimmten gewerblichen Einsatz ausgelegte Geräte
-und Einrichtungen, wobei der Einsatz in der durch Explosivstoffe bewirkten Betätigung oder Auslösung von anderen Geräten oder Einrichtungen besteht, deren Funktion nicht die Herbeiführung von Explosionen ist (z.B. Airbag-Füllvorrichtungen, Überspannungsvorrichtungen an Schaltelementen von Sprinkleranlagen)
+und Einrichtungen, wobei der Einsatz in der durch Explosivstoffe
+bewirkten Betätigung oder Auslösung von anderen Geräten oder Einrichtungen besteht, deren Funktion nicht die Herbeiführung von Explosionen ist (z.B. Airbag-Füllvorrichtungen, Überspannungsvorrichtungen an Schaltelementen von Sprinkleranlagen)
 27. Geräte und Einrichtungen, die speziell für die Beseitigung von Explosivstoffen ausgelegt sind, ausgenommen:
 – Bombenschutzdecken
-– Behälter für die Aufnahme von Gegenständen, bei denen es sich bekanntermassen oder vermutlich um improvisierte Explosivladungen
+– Behälter für die Aufnahme von Gegenständen, bei denen es sich
+bekanntermassen oder vermutlich um improvisierte Explosivladungen
 handelt
 28. Nachtsicht- und Wärmebildgeräte und Bildverstärkerröhren oder Festkörpersensoren hierfür
 29. Explosivladungen mit linearer Schneidwirkung
@@ -293,329 +304,718 @@ Anhang 210
 
 Liste der Personen, gegen die sich die Finanzsanktionen
 und Reiserestriktionen richten
-(**: Neue Einträge per 7. April 2004)
-1. Mugabe, Robert Gabriel
-2. Buka (alias Bhuka), Flora
+(**: Neue Einträge per 6. September 2005)
+1.
+2.
+
+Mugabe, Robert Gabriel
+Bonyongwe, Happyton
 
 Präsident, geb. 21.2.1924
-Staatsministerin im Amt des Vize-Präsidenten
-(früher Staatsministerin für das Landreformprogramm im Amt des Präsidenten), geb. 25.2.1968
-3. **Bonyongwe, Happyton
-Generaldirektor des Zentralen Nachrichtendienstes,
-geb. 6.11.1960
-4. **Chapfika, David
-Stellvertretender Minister für Finanzen und Wirtschaftsentwicklung
-5. Charamba, George
+Generaldirektor des Zentralen Nachrichtendienstes, geb. 6.11.1960
+Ministerin für Sonderaufgaben mit Zuständigkeit
+für Landentwicklungs- und Wiederansiedlungsprogramme (früher Staatsministerin im Amt des
+Vize-Präsidenten und Staatsministerin für das
+Landreformprogramm im Amt des Präsidenten),
+geb. 25.2.1968
+Stellvertretender Polizeikommissar, Polizeisprecher
+Stellvertretender Minister für Finanzen (früher
+Stellvertretender Minister für Finanzen und
+Wirtschaftsentwicklung), geb. 7.4.1957
 Ständiger Sekretär im Amt für Information und
 Öffentlichkeitsarbeit, geb. 4.4.1963
-6. Charumbira, Fortune Zefanaya
-Stellvertretende Ministerin für die Lokalverwaltungen, öffentliche Arbeiten und das nationale Wohnungswesen, geb. 10.6.1962
-7. Chigwedere, Aeneas Soko
-Minister für Bildung, Sport und Kultur, geb.
-25.11.1939
-8. Chihuri, Augustine
+ehemalige Stellvertretende Ministerin für die
+Lokalverwaltungen, öffentliche Arbeiten und das
+nationale Wohnungswesen, geb. 10.6.1962
+Gouverneur der Provinz von Manicaland
+Minister für Bildung, Sport und Kultur,
+geb. 25.11.1939
+Stellvertretender Minister für Industrie und
+internationalen Handel
 Polizeichef, geb. 10.3.1953
-9. Chikowore, Enos C.
-Sekretär für Land und Wiederansiedlung im Politbüro der ZANU (PF), geb. 1936
-10. Chinamasa, Patrick Anthony
-Minister für Justiz-, Rechts- und
-Parlamentsangelegenheiten, geb. 25.1.1947
-11.Chindori-Chininga, Edward Takaruza ehemaliger Minister für Bergbau und Entwicklung
-der Bergbauindustrie, geb. 14.3.1955
-12. **Chipanga, Tongesai Shadreck
-Stellvertretender Minister des Inneren
-13. Chiwenga, Constantine
+Ausschussmitglied im Politbüro der ZANU (PF)
+Staatsminister für öffentliche und interaktive
+Angelegenheiten (früher Minister für Post und
+Telekommunikation), geb. 28.8.1943
+Minister für Justiz-, Rechts- und Parlamentsangelegenheiten, geb. 25.1.1947
+ehemaliger Minister für Bergbau und
+Entwicklung der Bergbauindustrie,
+geb. 14.3.1955
+ehemaliger Stellvertretender Minister des Inneren,
+geb. 10.10.1946
+Ausschussmitglied im Politbüro der ZANU (PF),
+geb. 27.3.1928
 Befehlshaber der Streitkräfte Simbabwes, General
-(früher Befehlshaber der Armee, Generalleutnant),
-geb. 25.8.1956
-14. Chiwewe, Willard
-Erster Sekretär im Amt des Präsidenten, zuständig
-für Sonderaufgaben (früher Erster Sekretär im
-Aussenministerium), geb. 19.3.1949
-15. Chombo, Ignatius Morgan
-Minister für die Lokalverwaltungen, öffentliche
-Chiminya
-Arbeiten und das nationale Wohnungswesen, geb.
-1.8.1952
-16. Dabengwa, Dumiso
-Hochrangiges Ausschussmitglied im Politbüro der
-ZANU (PF), geb. 1939
-17. Goche, Nicholas Tasunungurwa
-Staatsminister für nationale Sicherheit im Amt
-des Präsidenten (früher Minister für Sicherheit),
-geb. 1.8.1946
-18. **Gula-Ndebele, Sobuza
-Leiter der Wahlaufsichtskommission
+(früher Befehlshaber der Armee, Generalleutnant), geb. 25.8.1956
+
+3.
+
+Buka (alias Bhuka), Flora
+
+4.
+
+**Bvudzijena, Wayne
+
+5.
+
+Chapfika, David
+
+6.
+
+Charamba, George
+
+7.
+
+Charumbira, Fortune Zefanaya
+
+8.
+9.
+
+**Chigudu, Tinaye
+Chigwedere, Aeneas Soko
+
+10.
+
+**Chihota, Phineas
+
+11.
+12.
+13.
+
+Chihuri, Augustine
+**Chimbudzi, Alice
+**Chimutengwende, Chen
+
+14.
+
+Chinamasa, Patrick Anthony
+
+15.
+
+Chindori-Chininga,
+Edward Takaruza
+
+16.
+
+Chipanga, Tongesai Shadreck
+
+17.
+
+**Chitepo, Victoria
+
+18.
+
+Chiwenga, Constantine
 
 10
 
-Fassung gemäss Ziff. I der V des EVD vom 31. März 2004 (AS 2004 1789).
+Fassung gemäss Ziff. I der V des EVD vom 25. Aug. 2005 (AS 2005 4433).
 
 7
 
 946.209.2
 
-19. Gumbo, Rugare Eleck Ngidi
+19.
 
-20. Hove, Richard
-21. **Hungwe, Josaya (alias Josiah)
+**Chiweshe, George
+
+20.
+
+Chiwewe, Willard
+
+21.
+
+Chombo, Ignatius Morgan Chininya
+
+22.
+
+Dabengwa, Dumiso
+
+23.
+
+**Damasane, Abigail
+
+24.
+
+Goche, Nicholas Tasunungurwa
+
+25.
+26.
+27.
+
+**Gombe, G
+Gula-Ndebele, Sobuza
+Gumbo, Rugare Eleck Ngidi
+
+28.
+
+Hove, Richard
+
+29.
+30.
+
+Hungwe, Josaya (alias Josiah)
 Dunira
-22. **Kangai, Kumbirai
-23. Karimanzira, David Ishemunyoro
+**Jokonya, Tichaona
+
+31.
+
+Kangai, Kumbirai
+
+32.
+
+Karimanzira, David Ishemunyoro
 Godi
-24. Kasukuwere, Saviour
-25. Kuruneri, Christopher Tichaona
-26. **Langa, Andrew
-27. Lesabe, Thenjiwe V.
-28. Machaya,Jason (alias Jaison)
-Max Kokerai
-29. Made, Joseph Mtakwese
 
-30. Madzongwe, Edna (alias Edina)
-31. Mahofa, Shuvai Ben
-32. **Mahoso, Tafataona
-33. Makoni, Zimbarashe
-34. Malinga, Joshua
-35. Mangwana, Paul Munyaradzi
+33.
 
-36. Mangwende,Witness Pasichigare
-Madunda
-37. Manyika, Elliot Tapfumanei
-38. Manyonda, Kenneth Vhundukai
-39. Marumahoko, Reuben
+Kasukuwere, Saviour
+
+34.
+
+**Kaukonde, Ray
+
+35.
+
+Kuruneri, Christopher Tichaona
+
+36.
+
+Langa, Andrew
+
+37.
+
+Lesabe, Thenjiwe V.
+
+38.
+
+Machaya, Jason (alias Jaison) Max
+Kokerai
 
 8
 
 Aussenhandel
 
+Vorsitzender der Simbabwischen Wahlkommission (Richter am Obersten Gerichtshof
+und Vorsitzender der umstrittenen Wahlkreisgrenzenkommission), geb. 4.6.1953
+Gouverneur der Provinz Masvingo (früher Erster
+Sekretär im Amt des Präsidenten, zuständig für
+Sonderaufgaben), geb. 19.3.1949
+Minister für die Lokalverwaltungen, öffentliche
+Arbeiten und das nationale Wohnungswesen,
+geb. 1.8.1952
+Hochrangiges Ausschussmitglied im Politbüro der
+ZANU (PF), geb. 1939
+Stellvertretende Ministerin für Frauen, Gleichstellungsfragen und Gemeinschaftsentwicklung
+Minister für den öffentlichen Dienst, Arbeit und
+soziale Wohlfahrt (früher Staatsminister für
+nationale Sicherheit im Amt des Präsidenten),
+geb. 1.8.1946
+Leiter der Wahlaufsichtskommission
+ehemaliger Leiter der Wahlaufsichtskommission
+Minister für Wirtschaftsentwicklung (früher
 Staatsminister für staatliche Unternehmen und
-halbstaatliche Einrichtungen im Amt des Präsidenten
-(früher Stellvertretender Minister des Inneren),
-geb. 8.3.1940
+halbstaatliche Einrichtungen im Amt des
+Präsidenten), geb. 8.3.1940
 Sekretär für Wirtschaftsfragen im Politbüro der
 ZANU (PF), geb. 1935
-Gouverneur der Provinz Masvingo, geb. 7.11.1935
+ehemaliger Gouverneur der Provinz Masvingo,
+geb. 7.11.1935
+Minister für Information und Öffentlichkeitsarbeit, geb. 27.12.1938
 Ausschussmitglied im Politbüro der ZANU (PF),
 geb. 17.2.1938
-Sekretär für Finanzen im Politbüro der ZANU (PF),
+Gouverneur der Provinz Harare und Sekretär für
+Finanzen im Politbüro der ZANU (PF),
 geb. 25.5.1947
-Stellvertretender Sekretär für Jugendfragen im
-Politbüro der ZANU (PF), geb. 23.10.1970
-Minister für Finanzen und Wirtschaftsentwicklung
-(früher Stellvertretender Minister für Finanzen und
-Wirtschaftsentwicklung), geb. 4.4.1949
-Stellvertretender Minister für Verkehr und Kommunikation
-Sekretärin für Frauenfragen im Politbüro der ZANU
-(PF), geb. 1933
-Stellvertretender Minister für Berg bau und Entwicklung der Bergbauindustrie, geb. 13.6.1952
-Minister für Landwirtschaft und ländliche Entwicklung (früher Minister für Land, Landwirtschaft und
-Wiederansiedlung im ländlichen Raum), geb.
-21.11.1954
-Stellvertretende Sekretärin für Produktion und
-Arbeit im Politbüro der ZANU (PF), geb. 11.7.1943
-Stellvertretende Ministerin für Jugendentwicklung,
-Gleichstellungsfragen und Schaffung von Arbeitsplätzen, geb. 4.4.1941
-Vorsitz, Medieninformationsausschuss
-Stellvertretender Generalsekretär für Wirtschaftsfragen im Politbüro der ZANU (PF) (früher Finanzminister), geb. 22.3.1950
-Stellvertretender Sekretär für Behinderte und
-Benachteiligte im Politbüro der ZANU (PF),
-geb. 28.4.1944
-Minister für den öffentlichen Dienst, Arbeit und
-soziale Wohlfahrt (früher Staatsminister für staatliche Unternehmen und halbstaatliche Einrichtungen
-im Amt des Präsidenten), geb. 10.8.1961
-Gouverneur der Provinz Harare (früher Minister für
-Verkehr und Kommunikation), geb. 15.10.1946
-Minister ohne Geschäftsbereich (früher Minister für
-Jugendentwicklung, Gleichstellungsfragen und
-Schaffung von Arbeitsplätzen), geb. 30.7.1955
-Stellvertretender Minister für Industrie und internationalen Handel, geb. 10.8.1934
-Stellvertretender Minister für die Entwicklung im
-Bereich Energie und Strom, geb. 4.4.1948
+Stellvertretender Minister für Jugendentwicklung
+und Schaffung von Arbeitsplätzen und Stellvertretender Sekretär für Jugendfragen im Politbüro der ZANU (PF), geb. 23.10.1970
+Gouverneur der Provinz Mashonaland-Ost,
+geb. 4.3.1963
+ehemaliger Minister für Finanzen und
+Wirtschaftsentwicklung, geb. 4.4.1949,
+Anm.: derzeit in Untersuchungshaft
+Stellvertretender Minister für Umwelt und
+Tourismus (früher Stellvertretender Minister für
+Verkehr und Kommunikation)
+Sekretärin für Frauenfragen im Politbüro der
+ZANU (PF), geb. 1933
+ehemaliger Stellvertretender Minister für Bergbau
+und Entwicklung der Bergbauindustrie,
+geb. 13.6.1952
 
 Massnahmen gegenüber Simbabwe
 
+39.
+
+Made, Joseph Mtakwese
+
+40.
+
+Madzongwe, Edna (alias Edina)
+
+41.
+
+Mahofa, Shuvai Ben
+
+42.
+43.
+
+Mahoso, Tafataona
+Makoni, Simbarashe
+
+44.
+
+**Makwavarara, Sekesai
+
+45.
+
+Malinga, Joshua
+
+46.
+
+Mangwana, Paul Munyaradzi
+
+47.
+
+Manyika, Elliot Tapfumanei
+
+48.
+
+Manyonda, Kenneth Vhundukai
+
+49.
+
+Marumahoko, Rueben
+
+50.
+51.
+
+Masawi, Ephrahim Sango
+Masuku, Angeline
+
+52.
+53.
+
+Mathema, Cain
+Mathuthu, Thokozile
+
+54.
+
+**Matiza, Joel Biggie
+
+55.
+
+**Matonga, Brighton
+
+56.
+57.
+58.
+
+**Matshalaga, Obert
+**Matshiya, Melusi (Mike)
+**Mbiriri, Partson
+
 946.209.2
 
-40. **Masawi, Ephrahim Sango
-41. Masuku, Angeline
-
-Gouverneur der Provinz Mashonaland Central
-Gouverneurin der Provinz Matabeleland South,
+Minister für Landwirtschaft und ländliche
+Entwicklung (früher Minister für Land, Landwirtschaft und Wiederansiedlung im ländlichen
+Raum), geb. 21.11.1954
+Stellvertretende Sekretärin für Produktion und
+Arbeit im Politbüro der ZANU (PF),
+geb. 11.7.1943
+ehemalige Stellvertretende Ministerin für Jugendentwicklung, Gleichstellungsfragen und
+Schaffung von Arbeitsplätzen, geb. 4.4.1941
+Vorsitzender des Medieninformationsausschusses
+Stellvertretender Generalsekretär für Wirtschaftsfragen im Politbüro der ZANU (PF) (früher
+Finanzminister), geb. 22.3.1950
+Stellvertretender Bürgermeister von Harare
+(ZANU-PF)
+Stellvertretender Sekretär für Behinderte und
+Benachteiligte im Politbüro der ZANU (PF),
+geb. 28.4.1944
+Staatsminister (früher Minister für den
+öffentlichen Dienst, Arbeit und soziale Wohlfahrt), geb. 10.8.1961
+Minister ohne Geschäftsbereich (früher Minister
+für Jugendentwicklung, Gleichstellungsfragen
+und Schaffung von Arbeitsplätzen),
+geb. 30.7.1955
+ehemaliger Stellvertretender Minister für
+Industrie und internationalen Handel,
+geb. 10.8.1934
+Stellvertretender Minister des Inneren (früher
+Stellvertretender Minister für die Entwicklung im
+Bereich Energie und Strom), geb. 4.4.1948
+Gouverneur der Provinz Mashonaland-Zentral
+Gouverneurin der Provinz Matabeleland-Süd,
 Sekretärin für Behinderte und Benachteiligte im
 Politbüro der ZANU (PF), geb. 14.10.1936
-42. **Mathema, Cain
 Gouverneur der Provinz Bulawayo
-43. Mathuthu, T.
+Gouverneur der Provinz Matabeleland-Nord und
 Stellvertretender Sekretär für Verkehr und soziale
 Wohlfahrt im Politbüro der ZANU (PF)
-44. Midzi, Amos Bernard (Mugenva)
-Minister für Bergbau und Entwicklung der Bergbauindustrie (früher Minister für die Entwicklung im
-Bereich Energie und Strom), geb. 4.7.1952
-45. Mnangagwa, Emmerson Dambudzo Parlamentssprecher, geb. 15.9.1946
-46. Mohadi, Kembo Campbell Dugishi Minister des Inneren (früher Stellvertretender
-Minister für die Lokalverwaltungen, öffentliche
-Arbeiten und das nationale Wohnungswesen),
-geb. 15.11.1949
-47. Moyo, Jonathan
-Staatsminister für Information und Öffentlichkeitsarbeit im Amt des Präsidenten, geb. 12.1.1957
-48. Moyo, July Gabarari
-Minister für die Entwicklung im Bereich Energie
-und Strom (früher Minister für den öffentlichen
-Dienst, Arbeit und soziale Wohlfahrt), geb. 7.5.1950
-49. Moyo, Simon Khaya
-Stellvertretender Sekretär für Rechtsangelegenheiten
-im Politbüro der ZANU (PF), geb. 1945
-50. Mpofu, Obert Moses
-Gouverneur der Provinz Matabeleland North (Stellvertretender Sekretär für Nationale Sicherheit im
-Politbüro der ZANU (PF)), geb. 12.10.1951
-51. Msika, Joseph W.
-Vizepräsident, geb. 6.12.1923
-52. **Msipa, Cephas George
-Gouverneur der Provinz Midlands, geb. 7.7.1931
-53. Muchena, Olivia Nyembesi
-Staatsministerin für Wissenschaft und Technologie
-(alias Nyembezi)
-im Amt des Präsidenten (früher Staatsministerin im
-Amt des Vizepräsidenten Msika), geb. 18.8.1946
-54. Muchinguri, Oppah Chamu Zvipange Sekretärin für Gleichstellungsfragen und Kultur im
-Politbüro der ZANU (PF), geb. 14.12.1958
-55. **Mudede, Tobaiwa (Tonneth)
-Leiter der obersten Meldebehörde (Registrar
-General), geb. 22.12.1942
-56. Mudenge, Isack Stanilaus Gorerazvo Aussenminister, geb. 17.12.1941
-57. Mugabe, Grace
-Ehefrau von Robert Gabriel Mugabe, geb. 23.7.1965
-58. Mugabe, Sabina
-Hochrangiges Ausshussmitlgied im Politbüro der
-ZANU (PF), geb. 14.10.1934
-59. Mujuru, Joyce Teurai Ropa
-Ministerin für Wasserwirtschaft und Infrastrukturentwicklung (früher Ministerin für die Entwicklung
-der ländlichen Ressourcen und der Wasserwirtschaft), geb. 15.4.1955
-60. Mujuru, Solomon T.R.
-Hochrangiges Ausschussmitglied im Politbüro der
-ZANU (PF), geb. 1.5.1949
-61. Mumbengegwi, Samuel Creighton
-Minister für Industrie und Internationalen Handel
-(früher Minister für Hochschulbildung und Technologie), geb. 23.10.1942
-62. Murerwa, Herbert Muchemwa
-Minister für höhere Bildung und Hochschulen
-(früher Minister für Finanzen und Wirtschaftsentwicklung), geb. 31.7.1941
+Stellvertretender Minister für ländliches Wohnen
+und soziale Einrichtungen, geb. 17.8.1960
+Stellvertretender Minister für Information und
+Öffentlichkeitsarbeit, geb. 1969
+Stellvertretender Aussenminister
+Staatssekretär, Ministerium des Inneren
+Staatssekretär, Ministerium für die Lokalverwaltungen, öffentliche Arbeiten und städtebauliche Entwicklung
 
 9
 
 946.209.2
 
-63. Mushohwe, Christopher Chindoti
+59.
 
-Aussenhandel
+60.
+61.
 
-Minister für Verkehr und Kommunikation (früher
-Stellvertretender Minister für Verkehr und Kommunikation), geb. 6.2.1954
-64. Mutasa, Didymus Noel Edwin
-Minister für Sonderaufgaben im Amt des Präsidenten, zuständig für das Programm zur Korruptionsund Monopolbekämpfung (früher Sekretär für
-Aussenbeziehungen im Politbüro der ZANU [PF]),
-geb. 27.7.1935
-65. **Mutinhiri, Ambros
-Minister für Jugenförderung, Gleichstellungsfragen
-(alias Ambrose)
-und Beschäftigung, Brigade Kommandeur a. D.
-66. Mutiwekuziva, Kenneth Kaparadza Stellvertretender Minister für die Entwicklung
-kleiner und mittlerer Unternehmen, geb. 27.5.1948
-67. Muzenda, Tsitsi V.
-Hochrangiges Ausschussmitglied im Politbüro der
-ZANU (PF), geb. 28.10.1922
-68. Muzonzini, Elisha
-Brigadegeneral (früher Generaldirektor des
-Zentralen Nachrichtendienstes), geb. 24.6.1957
-69. Ncube, Abedinico
-Stellvertretender Aussenminister, geb. 13.10.1954
-70. Ndlovu, Naison K.
-Sekretär für Produktion und Arbeit im Politbüro der
-ZANU (PF), geb. 22.10.1930
-71. Ndlovu, Sikhanyiso
-Stellvertretender Sekretär für Kommissariat im
-Politbüro der ZANU (PF), geb. 20.9.1949
-72. Nhema, Francis
-Minister für Umwelt und Tourismus, geb. 17.4.1959
-73. Nkomo, John Landa
-Minister für Sonderaufgaben im Amt des Präsidenten, zuständig für Land, Landreform und Wiederansiedlung, geb. 22.8.1934
-74. **Nyambuya, Michael Reuben
-Generalleutnant, Gouverneur der Provinz Manicaland
-75. Nyoni, Sithembiso Gile Glad
-Ministerin für die Entwicklung kleiner und mittlerer
-Unternehmen (früher Staatsministerin für den
-informellen Sektor), geb. 20.9.1949
-76. Parirenyatwa, David Pagwese
-Minister für Gesundheitsfragen und Wohlfahrt
-der Kinder (früher Stellvertretender Minister),
-geb. 2.8.1950
-77. Pote, Selina M.
-Stellvertretende Sekretärin für Gleichstellungsfragen
-und Kultur im Politbüro der ZANU (PF)
-78. Rusere, Tinos
-Stellvertretender Minister für Wasserwirtschaft und
-Infrastrukturentwicklung (früher Stellvertretender
-Minister für die Entwicklung der ländlichen Ressourcen und der Wasserwirtschaft), geb. 10.5.1945
-79. Sakupwanya, Stanley
-Stellvertretender Sekretär für Gesundheitsfragen und
-Wohlfahrt der Kinder im Politbüro der ZANU (PF)
-80. **Samkange, Nelson Tapera Crispen Gouverneur der Provinz Mashonaland West
-81. Sekeramayi, Sydney (alias Sidney)
-Minister für Verteidigung, geb. 30.3.1944
-Tigere
-82. **Shamu, Webster
-Staatsminister für Umsetzung politischer Entscheidungen im Amt des Präsidenten, geb. 6.6.1945
-83. Shamuyarira, Nathan Marwirakuwa Sekretär für Information und Öffentlichkeitsarbeit
-im Politbüro der ZANU (PF), geb. 29.9.1928
-84. Shiri, Perence
-Generalleutnant der Luftwaffe, geb. 1.11.1955
-85. Shumba, Isaiah Masvayamwando
-Stellvertretender Minister für Bildung, Sport und
-Kultur
+62.
+63.
+
+64.
+65.
+
+66.
+67.
+68.
+
+69.
+
+70.
+71.
+72.
+73.
+74.
+75.
+76.
 
 10
 
+Midzi, Amos Bernard (Mugenva)
+
+Aussenhandel
+
+Minister für Bergbau und Entwicklung der
+Bergbauindustrie (früher Minister für die
+Entwicklung im Bereich Energie und Strom),
+geb. 4.7.1952
+Mnangagwa, Emmerson Dambudzo Minister für ländliches Wohnen und soziale
+Einrichtungen (früher Parlamentssprecher),
+geb. 15.9.1946
+Mohadi, Kembo Campbell Dugishi Minister des Inneren (früher Stellvertretender
+Minister für die Lokalverwaltungen, öffentliche
+Arbeiten und das nationale Wohnungswesen),
+geb. 15.11.1949
+Moyo, Jonathan
+ehemaliger Staatsminister für Information und
+Öffentlichkeitsarbeit im Amt des Präsidenten,
+geb. 12.1.1957
+Moyo, July Gabarari
+ehemaliger Minister für die Entwicklung im
+Bereich Energie und Strom (früher Minister für
+den öffentlichen Dienst, Arbeit und soziale
+Wohlfahrt), geb. 7.5.1950
+Moyo, Simon Khaya
+Stellvertretender Sekretär für Rechtsangelegenheiten im Politbüro der ZANU (PF), geb. 1945,
+Anm.: Botschafter in Südafrika
+Mpofu, Obert Moses
+Minister für Industrie und internationalen Handel
+(früher Gouverneur der Provinz MatabelelandNord) (Stellvertretender Sekretär für Nationale
+Sicherheit im Politbüro der ZANU (PF)),
+geb. 12.10.1951
+Msika, Joseph W.
+Vizepräsident, geb. 6.12.1923
+Msipa, Cephas George
+Gouverneur der Provinz Midlands, geb. 7.7.1931
+Staatsministerin für Wissenschaft und
+Muchena, Olivia Nyembesi
+(alias Nyembezi)
+Technologie im Amt des Präsidenten (früher
+Staatsministerin im Amt des Vizepräsidenten
+Msika), geb. 18.8.1946
+Muchinguri, Oppah Chamu
+Ministerin für Frauen, Gleichstellungsfragen und
+Zvipange
+Gemeinschaftsentwicklung, Sekretärin für Gleichstellungsfragen und Kultur im Politbüro der
+ZANU (PF), geb. 14.12.1958
+Mudede, Tobaiwa (Tonneth)
+Leiter der zentralen Registerbehörde (Registrar
+General), geb. 22.12.1942
+Mudenge, Isack Stanilaus Gorerazvo Minister für höhere Bildung und Hochschulen
+(früher Aussenminister), geb. 17.12.1941
+Mugabe, Grace
+Ehefrau von Robert Gabriel Mugabe,
+geb. 23.7.1965
+Mugabe, Sabina
+Hochrangiges Ausschussmitglied im Politbüro
+der ZANU (PF), geb. 14.10.1934
+**Muguti, Edwin
+Stellvertretender Minister für Gesundheitsfragen
+und Wohlfahrt der Kinder, geb. 1965
+Mujuru, Joyce Teurai Ropa
+Vize-Präsidentin (früher Ministerin für Wasserwirtschaft und Infrastrukturentwicklung),
+geb. 15.4.1955
+Mujuru, Solomon T.R.
+Hochrangiges Ausschussmitglied im Politbüro
+der ZANU (PF), geb. 1.5.1949
+
 Massnahmen gegenüber Simbabwe
 
-86. **Sibanda, Jabulani
-87. **Sibanda, Misheck Julius Mpande
-88. **Sibanda, Phillip Valerio
-(alias Valentine)
-89. Sikosana, Absolom
-90. Stamps, Timothy
-91. Tawengwa, Solomon Chirume
-92. Tungamirai, Josiah T.
+77.
 
-93. Utete, Charles
-94. Zimonte, Paradzai
-95. Zvinavashe, Vitalis
+Mumbengegwi, Samuel Creighton
+
+78.
+79.
+
+**Mumbengegwi, Simbarashe
+Murerwa, Herbert Muchemwa
+
+80.
+81.
+
+**Musariri, Munyaradzi
+Mushohwe, Christopher Chindoti
+
+82.
+
+Mutasa, Didymus Noel Edwin
+
+83.
+
+**Mutezo, Munacho
+
+84.
+
+Mutinhiri, Ambros (alias Ambrose)
+
+85.
+
+Mutiwekuziva, Kenneth Kaparadza
+
+86.
+
+Muzenda, Tsitsi V.
+
+87.
+
+Muzonzini, Elisha
+
+88.
+
+Ncube, Abedinico
+
+89.
+
+Ndlovu, Naison K.
+
+90.
+
+**Ndlovu, Richard
+
+91.
+
+Ndlovu, Sikhanyiso
+
+92.
+
+**Nguni, Sylvester
+
+93.
+
+Nhema, Francis
+
+94.
+
+Nkomo, John Landa
+
+95.
+
+Nyambuya, Michael Reuben
+
+96.
+
+**Nyanhongo, Magadzire Hubert
 
 946.209.2
 
-Vorsitz, Nationaler Verband der Kriegsveteranen,
-geb. 31.12.1970
-Kabinettschef (Nachfolger von Charles Utete –
-Nr. 93), geb. 3.5.1949
-Befehlshaber der Nationalen Armee Simbabwes,
-Generalleutnant, geb. 25.8.1956
-Sekretär für Jugendfragen im Politbüro der ZANU
-(PF)
-Berater für Gesundheitsfragen im Amt des Präsidenten, geb. 15.10.1936
-Stellvertretender Sekretär für Finanzen im Politbüro
-der ZANU (PF), geb. 15.6.1940
-Staatsminister für Einheimischenförderung (Indigenisation and Empowerment), Marschall der Luftwaffe a. D. (früher Sekretär für Einheimischenförderung
-im Politbüro der ZANU [PF]), geb. 8.10.1948
-Vorsitzender des Präsidialausschusses für die
-Grundbesitzüberprüfung (früher Kabinettschef),
-geb. 30.10.1938
-Leiter der Strafvollzugsanstalten, geb. 4.3.1947
-General a. D. (früher Generalstabschef),
-geb. 27.9.1943
+ehemaliger Minister für Industrie und
+Internationalen Handel, geb. 23.10.1942
+Aussenminister, geb. 20.7.1945
+Minister für Finanzen (früher Minister für höhere
+Bildung und Hochschulen), geb. 31.7.1941
+Stellvertretender Polizeikommissar
+Minister für Verkehr und Kommunikation
+(früher Stellvertretender Minister für Verkehr und
+Kommunikation), geb. 6.2.1954
+Minister für nationale Sicherheit (früher Minister
+für Sonderaufgaben im Amt des Präsidenten,
+zuständig für das Programm zur Korruptions- und
+Monopolbekämpfung und Sekretär für Aussenbeziehungen im Politbüro der ZANU (PF)),
+geb. 27.7.1935
+Minister für Wasserwirtschaft und Infrastrukturentwicklung
+Minister für Jugendförderung, Gleichstellungsfragen und Beschäftigung, Brigade-Kommandeur
+a.D.
+Stellvertretender Minister für die Entwicklung
+kleiner und mittlerer Unternehmen und
+Beschäftigung (früher Stellvertretender Minister
+für die Entwicklung kleiner und mittlerer Unternehmen), geb. 27.5.1948
+Hochrangiges Ausschussmitglied im Politbüro
+der ZANU (PF), geb. 28.10.1922
+Brigadegeneral (früher Generaldirektor des
+Zentralen Nachrichtendienstes), geb. 24.6.1957
+Stellvertretender Minister für den öffentlichen
+Dienst, Arbeit und soziale Wohlfahrt (früher
+Stellvertretender Aussenminister),
+geb. 13.10.1954
+Sekretär für Produktion und Arbeit im Politbüro
+der ZANU (PF), geb. 22.10.1930
+Stellvertreter für Kommissariat im Politbüro der
+ZANU (PF), geb. 26.6.1942
+Stellvertretender Sekretär für Kommissariat im
+Politbüro der ZANU (PF), geb. 20.9.1949
+Stellvertretender Minister für Landwirtschaft,
+geb. 4.8.1955
+Minister für Umwelt und Tourismus,
+geb. 17.4.1959
+Parlamentssprecher (früher Minister für
+Sonderaufgaben im Amt des Präsidenten),
+geb. 22.8.1934
+Minister für die Entwicklung im Bereich Energie
+und Strom (früher Generalleutnant, Gouverneur
+der Provinz Manicaland), geb. 23.7.1955
+Stellvertretender Minister für Verkehr und
+Kommunikation
 
 11
 
 946.209.2
 
+97.
+
+**Nyathi, George
+
+98.
+
+Nyoni, Sithembiso Gile Glad
+
+99.
+
+Parirenyatwa, David Pagwese
+
+100. **Patel, Khantibhal
+101. Pote, Selina M.
+102. Rusere, Tino
+
+103. **Sakabuya, Morris
+104. Sakupwanya, Stanley
+105. Samkange, Nelson Tapera Crispen
+106. **Sandi oder Sachi, E.
+107. **Savanhu, Tendai
+108. Sekeramayi, Sydney (alias Sidney)
+Tigere
+109. **Sekeremayi, Lovemore
+110. Shamu, Webster
+
+111. Shamuyarira, Nathan Marwirakuwa
+112. Shiri, Perence
+113. Shumba, Isaiah Masvayamwando
+114. Sibanda, Jabulani
+115. Sibanda, Misheck Julius Mpande
+116. Sibanda, Phillip Valerio
+(alias Valentine)
+117. Sikosana, Absolom
+118. Stamps, Timothy
+
 12
+
+Aussenhandel
+
+Stellvertretender Sekretär für Wissenschaft und
+Technologie im Politbüro der ZANU (PF)
+Ministerin für die Entwicklung kleiner und
+mittlerer Unternehmen und Beschäftigung (früher
+Ministerin für die Entwicklung kleiner und
+mittlerer Unternehmen), geb. 20.9.1949
+Minister für Gesundheitsfragen und Wohlfahrt
+der Kinder (früher Stellvertretender Minister),
+geb. 2.8.1950
+Stellvertretender Sekretär für Finanzen im Politbüro der ZANU (PF), geb. 28.10.1928
+Stellvertretende Sekretärin für Gleichstellungsfragen und Kultur im Politbüro der ZANU (PF)
+Stellvertretender Minister für Bergbau und
+Entwicklung der Bergbauindustrie (früher Stellvertretender Minister für Wasserwirtschaft und
+Infrastrukturentwicklung), geb. 10.5.1945
+Stellvertretender Minister für die Lokalverwaltungen, öffentliche Arbeiten und
+Stadtentwicklung
+Stellvertretender Sekretär für Gesundheitsfragen
+und Wohlfahrt der Kinder im Politbüro der
+ZANU (PF)
+Gouverneur der Provinz Mashonaland-West
+Stellvertretende Sekretärin für Frauenfragen im
+Politbüro der ZANU (PF)
+Stellvertretender Sekretär für Verkehr und soziale
+Wohlfahrt der ZANU (PF), geb. 21.3.1968
+Minister für Verteidigung, geb. 30.3.1944
+Wahlleiter
+Staatsminister für Umsetzung politischer
+Entscheidungen (früher Staatsminister für
+Umsetzung politischer Entscheidungen im Amt
+des Präsidenten), geb. 6.6.1945
+Sekretär für Information und Öffentlichkeitsarbeit
+im Politbüro der ZANU (PF), geb. 29.9.1928
+Marschall der Luftwaffe, geb. 1.11.1955
+Stellvertretender Minister für Bildung, Sport und
+Kultur, geb. 3.1.1949
+ehemaliger Vorsitzender des Nationalen
+Verbandes der Kriegsveteranen, geb. 31.12.1970
+Kabinettschef (Nachfolger von Charles Utete –
+Nr. 122), geb. 3.5.1949
+Befehlshaber der Nationalen Armee Simbabwes,
+Generalleutnant, geb. 25.8.1956
+Sekretär für Jugendfragen im Politbüro der
+ZANU (PF)
+Berater für Gesundheitsfragen im Amt des
+Präsidenten, geb. 15.10.1936
+
+Massnahmen gegenüber Simbabwe
+
+946.209.2
+
+119. Tawengwa, Solomon Chirume
+
+Stellvertretender Sekretär für Finanzen im Politbüro der ZANU (PF), geb. 15.6.1940
+Staatsminister für Einheimischenförderung
+(Indigenisation and Empowerment), Marschall
+der Lufwaffe a.D. (früher Sekretär für
+Einheimischenförderung im Politbüro der ZANU
+(PF)), geb. 8.10.1948
+Stellvertretender Minister für Wirtschaftsentwicklung
+Vorsitzender des Präsidialausschusses für die
+Grundbesitzüberprüfung (früher Kabinettschef),
+geb. 30.10.1938
+Hauptstellvertreter des Polizeikommissars,
+Polizeichef von Harare
+Leiter der Strafvollzugsanstalten, geb. 4.3.1947
+Stellvertretender Minister für Wissenschaft und
+Technologie (Anm.: Neffe Robert Gabriel
+Mugabes)
+General a. D. (früher Generalstabschef),
+geb. 27.9.1943
+
+120. Tungamirai, Josiah T.
+
+121. **Udenge, Samuel
+122. Utete, Charles
+123. **Veterai, Edmore
+124. Zimonte, Paradzai
+125. **Zhuwao, Patrick
+126. Zvinavashe, Vitalis
+
+13
+
+946.209.2
+
+14
 
 Aussenhandel
