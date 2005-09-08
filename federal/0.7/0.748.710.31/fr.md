@@ -4,8 +4,8 @@ sr: "0.748.710.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935"
 title: "Protocole du 24 février 1988 pour la répression des actes illicites de violence dans les aéroports servant à l'aviation civile internationale, complémentaire à la Convention pour la répression d'actes illicites dirigés contre la sécurité de l'aviation civile, faite à Montréal le 23 septembre 1971"
 lang: "fr"
-version: "2005-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20050529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20050529-fr-pdf-a.pdf"
+version: "2005-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20050909/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20050909-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 18 juin 19901
 Instrument de ratification déposé par la Suisse le 9 octobre 1990
 Entré en vigueur pour la Suisse le 8 novembre 1990
 
-(Etat le 1er juin 2008)
+(Etat le 15 novembre 2005)
 
 Les Etats parties au présent Protocole,
 considérant que les actes illicites de violence qui compromettent ou sont de nature à
@@ -46,7 +46,7 @@ RO 1990 1935; FF 1989 III 418
 1
 RO 1990 1934
 2
-RS 0.748.710.3. Les modifications mentionnées à l’art. II sont insérées dans ladite
+RS 0.748.710.3. Les modifications mentionnées à l'art. II sont insérées dans ladite
 convention.
 
 1
@@ -139,7 +139,7 @@ dans les langues française, anglaise, espagnole et russe.
 
 Aviation
 
-Champ d’application le 1er juin 20085
+Champ d’application le 9 septembre 2005
 Etats parties
 
 Ratification
@@ -151,8 +151,6 @@ Afrique du Sud
 Albanie
 Algérie
 Allemagne
-Andorre*
-Angola
 Arabie Saoudite
 Argentine
 Arménie
@@ -164,7 +162,6 @@ Bangladesh
 Barbade
 Bélarus
 Belgique
-Bahamas
 Belize
 Bénin
 Bhoutan
@@ -184,14 +181,18 @@ Chine*
 Hong Kong
 Chypre
 Colombie
-Comores
+Corée (Nord)
+Corée (Sud)
+Costa Rica
+Croatie
+Cuba
+Danemark
+Iles Féroé
 
 21 septembre
 29 avril
 6 octobre
 25 avril
-22 mai
-16 janvier
 21 février
 12 février
 10 septembre
@@ -203,7 +204,6 @@ Comores
 12 septembre
 1er mai
 20 avril
-2 mai
 10 juin
 19 avril
 26 août
@@ -223,9 +223,13 @@ Comores
 18 juin
 23 avril
 14 janvier
-10 mars
-
-5
+19 juillet
+27 juin
+22 avril
+12 juin
+31 octobre
+23 novembre
+27 septembre
 
 4
 
@@ -235,8 +239,6 @@ Entrée en vigueur
 2002 A
 1995 A
 1994
-2006 A
-2008 A
 1989
 1992
 2002 A
@@ -248,7 +250,6 @@ Entrée en vigueur
 2002 A
 1989
 1999
-2008
 1998 A
 2004
 2005 A
@@ -268,79 +269,97 @@ Entrée en vigueur
 1997
 2002 A
 2004 A
-2008 A
+1995
+1990
+2003
+1993 S
+2001 A
+1989
+1994
 
 21 octobre
-1998
 29 mai
-2002
-5 novembre 1995
+5 novembre
 25 mai
-1994
-21 juin
-2006
-15 février
-2008
 6 août
-1989
 13 mars
-1992
 10 octobre
-2002
-22 novembre 1990
+22 novembre
 27 janvier
-1990
 22 avril
-2000
 13 mars
-1996
 27 juillet
-2005
 12 octobre
-2002
 6 août
-1989
 20 mai
-1999
-2008
-1er juin
 10 juillet
-1998
 19 mai
-2004
-25 septembre 2005
+25 septembre
 3 mars
-2002
 6 mars
-1992
-29 novembre 2000
+29 novembre
 8 juin
-1997
 19 janvier
-2001
 25 avril
-1991
 7 janvier
-1999
-8 décembre 1996
-8 décembre 2003
-1er septembre 1993
+8 décembre
+12 avril
+1er septembre
 12 octobre
-2002
-14 septembre 1989
+14 septembre
 4 avril
-1999
-1997
 1er juillet
 23 mai
-2002
 13 février
-2004
-9 avril
-2008
+18 août
+27 juillet
+22 mai
+8 octobre
+30 novembre
+23 décembre
+1er octobre
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+1998
+2002
+1995
+1994
+1989
+1992
+2002
+1990
+1990
+2000
+1996
+2005
+2002
+1989
+1999
+1998
+2004
+2005
+2002
+1992
+2000
+1997
+2001
+1991
+1999
+1996
+2003
+1993
+2002
+1989
+1999
+1997
+2002
+2004
+1995
+1990
+2003
+1991
+2001
+1989
+1994
 
 Répression des actes illicites de violence dans les aéroports – Prot.
 
@@ -351,13 +370,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Corée (Nord)
-Corée (Sud)
-Costa Rica
-Croatie
-Cuba
-Danemark
-Iles Féroé
 Djibouti
 Dominique
 Egypte
@@ -395,14 +407,14 @@ Italie
 Jamaïque
 Japon
 Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
+Koweït
+Laos
+Lettonie
+Liban
 
-19 juillet
-27 juin
-22 avril
-12 juin
-31 octobre
-23 novembre
-27 septembre
 11 juin
 26 juillet
 25 juillet
@@ -440,18 +452,18 @@ Jordanie
 18 août
 24 avril
 18 septembre
+18 mai
+5 octobre
+28 février
+8 mars
+7 octobre
+13 avril
+27 mai
 
 0.748.710.31
 
 Entrée en vigueur
 
-1995
-1990
-2003
-1993 S
-2001 A
-1989
-1994
 2004 A
 2005 A
 2000
@@ -489,14 +501,14 @@ Entrée en vigueur
 2005
 1998 A
 1992
+1995 A
+1995
+2000 A
+1989
+2002 A
+1997 A
+1996
 
-18 août
-27 juillet
-22 mai
-8 octobre
-30 novembre
-23 décembre
-1er octobre
 11 juillet
 25 août
 24 août
@@ -534,14 +546,14 @@ Entrée en vigueur
 17 septembre
 24 mai
 18 octobre
+17 juin
+4 novembre
+29 mars
+6 août
+6 novembre
+13 mai
+26 juin
 
-1995
-1990
-2003
-1991
-2001
-1989
-1994
 2004
 2005
 2000
@@ -579,6 +591,13 @@ Entrée en vigueur
 2005
 1998
 1992
+1995
+1995
+2000
+1989
+2002
+1997
+1996
 5
 
 0.748.710.31
@@ -592,13 +611,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Kazakhstan
-Kenya
-Kirghizistan
-Koweït
-Laos
-Lettonie
-Liban
 Libéria
 Libye
 Liechtenstein
@@ -617,10 +629,8 @@ Micronésie
 Moldova
 Monaco
 Mongolie
-Monténégro
 Mozambique
 Myanmar
-Namibie
 Nauru
 Nicaragua
 Nigéria
@@ -635,15 +645,17 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas*
-Aruba
+Pérou
+Philippines
+Pologne
+Portugal
+République centrafricaine
+République tchèque
+Roumanie
+Royaume-Uni*
+Ile de Man
+Russie
 
-18 mai
-5 octobre
-28 février
-8 mars
-7 octobre
-13 avril
-27 mai
 10 mars
 26 juillet
 26 février
@@ -662,10 +674,8 @@ Aruba
 20 juin
 22 décembre
 22 septembre
-9 janvier
 16 janvier
 20 mai
-4 novembre
 19 août
 23 avril
 25 mars
@@ -679,20 +689,22 @@ Aruba
 10 avril
 11 juillet
 23 juillet
-11 novembre
-12 décembre
+11 juillet
+7 juin
+17 décembre
+12 août
+18 décembre
+1er juillet
+25 mars
+3 septembre
+15 novembre
+14 février
+31 mars
 
 6
 
 Entrée en vigueur
 
-1995 A
-1995
-2000 A
-1989
-2002 A
-1997 A
-1996
 2003
 1996 A
 2001 A
@@ -711,10 +723,8 @@ Entrée en vigueur
 1997 A
 1993 A
 1999 A
-2007 S
 2003 A
 1996 A
-2005 A
 2005 A
 2002 A
 2003 A
@@ -728,83 +738,107 @@ Entrée en vigueur
 1996 A
 2002 A
 2002 A
-1111
-2005
-
-17 juin
 1995
-4 novembre 1995
-29 mars
-2000
-6 août
 1989
-6 novembre 2002
-13 mai
-1997
-26 juin
-1996
-9 avril
 2003
-25 août
-1996
-28 mars
+2004
 2001
-3 janvier
-1997
-14 décembre 2003
-17 septembre 1991
-29 avril
+1991 A
+1993 S
 1998
-21 avril
-1999
-30 novembre 1990
-14 juillet
-1991
-17 mars
-2002
-16 septembre 1989
-7 août
-2003
-10 novembre 1990
-18 avril
-2003
-20 juillet
-1997
-21 janvier
-1994
-22 octobre
-1999
-3 juin
-2006
-15 février
-2003
-21 juin
-1996
-4 décembre 2005
-18 septembre 2005
-23 mai
-2002
-24 avril
-2003
-28 juin
 1990
-1er septembre 1999
-27 décembre 1992
+1997
+1989
+
+9 avril
+25 août
+28 mars
+3 janvier
+14 décembre
+17 septembre
+29 avril
+21 avril
+30 novembre
+14 juillet
+17 mars
+16 septembre
+7 août
+10 novembre
+18 avril
+20 juillet
+21 janvier
+22 octobre
+15 février
+21 juin
+18 septembre
+23 mai
+24 avril
+28 juin
+1er septembre
+27 décembre
 16 avril
-1994
 9 mars
-1994
 26 octobre
-2000
-11 novembre 1995
+11 novembre
 10 mai
-1996
 10 août
-2002
 22 août
+10 août
+6 août
+16 janvier
+11 septembre
+17 janvier
+31 juillet
+1er janvier
+3 octobre
+15 décembre
+14 février
+6 août
+
+2003
+1996
+2001
+1997
+2003
+1991
+1998
+1999
+1990
+1991
 2002
-11 novembre 1111
-12 décembre 2005
+1989
+2003
+1990
+2003
+1997
+1994
+1999
+2003
+1996
+2005
+2002
+2003
+1990
+1999
+1992
+1994
+1994
+2000
+1995
+1996
+2002
+2002
+1995
+1989
+2004
+2004
+2002
+1991
+1993
+1998
+1990
+1997
+1989
 
 Répression des actes illicites de violence dans les aéroports – Prot.
 
@@ -815,108 +849,71 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Pérou
-Philippines
-Pologne
-Portugal
-Qatar
-République centrafricaine
-République tchèque
-Roumanie
-Royaume-Uni*
-Ile de Man
-Russie
 Rwanda
-Sainte-Lucie
-Saint-Vincent-et-les Grenadines
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
-Singapour
-Slovaquie
-Slovénie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
-Syrie
-Tadjikistan
-Tanzanie
-Thaïlande
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
-Turkménistan
-Turquie
-Ukraine
-Uruguay
-Vanuatu
-
-7 juin
-17 décembre
-12 août
-18 décembre
-17 juin
-1er juillet
-25 mars
-3 septembre
-15 novembre
-14 février
-31 mars
 16 mai
+Sainte-Lucie
 11 juin
-29 novembre
+Saint-Vincent-et-les Grenadines29 novembre
+Samoa
 9 juillet
-8 mai
+Sénégal
 24 mars
+Serbie-et-Monténégro
 6 septembre
+Seychelles
 21 mai
+Singapour
 22 novembre
+Slovaquie
 20 mars
+Slovénie
 27 mai
+Soudan
 15 mai
+Sri Lanka
 11 février
+Suède
 26 juillet
+Suisse
 9 octobre
+Suriname
 27 mars
+Syrie
 18 juillet
+Tadjikistan
 29 février
+Tanzanie
 9 mars
+Thaïlande
 14 mai
+Togo
 9 février
+Tonga
 10 décembre
+Trinité-et-Tobago
 3 avril
+Tunisie
 7 juin
+Turkménistan
 25 mai
+Turquie
 7 juillet
+Ukraine
 3 janvier
+Uruguay
 3 décembre
-9 novembre
+Vietnam
+25 août
+*
 
 0.748.710.31
 
 Entrée en vigueur
 
-1989
-2003
-2004
-2001
-2003 A
-1991 A
-1993 S
-1998
-1990
-1997
-1989
 2002
 1990 A
 1991
 1998 A
-2006 A
 2003
 2001 S
 2004 A
@@ -940,24 +937,12 @@ Entrée en vigueur
 1989
 1990
 1998 A
-2005 A
+1999 A
 
-6 août
-16 janvier
-11 septembre
-17 janvier
-17 juillet
-31 juillet
-1er janvier
-3 octobre
-15 décembre
-14 février
-6 août
 15 juin
 11 juillet
 29 décembre
 8 août
-7 juin
 24 mars
 27 avril
 20 juin
@@ -981,24 +966,12 @@ Entrée en vigueur
 6 août
 2 février
 2 janvier
-9 décembre
+24 septembre
 
-1989
-2004
-2004
-2002
-2003
-1991
-1993
-1998
-1990
-1997
-1989
 2002
 1990
 1991
 1998
-2006
 2003
 1992
 2004
@@ -1022,42 +995,18 @@ Entrée en vigueur
 1989
 1990
 1999
-2005
-
-7
-
-0.748.710.31
-
-Aviation
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Vietnam
-Yémen
-
-25 août
-5 janvier
-
-*
-
-8
-
-Entrée en vigueur
-
-1999 A
-2007 A
-
-24 septembre 1999
-4 février
-2007
+1999
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
 être consultés à l’adresse du site Internet du Gouvernement des Etats-Unis d’Amérique:
 www.state.gov ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+
+7
+
+0.748.710.31
+
+8
+
+Aviation
