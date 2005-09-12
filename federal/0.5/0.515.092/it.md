@@ -4,8 +4,8 @@ sr: "0.515.092"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/431"
 title: "Convenzione del 18 settembre 1997 sul divieto dell'impiego, del deposito, della fabbricazione e del trasferimento delle mine antiuomo e sulla loro distruzione"
 lang: "it"
-version: "1999-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/19990301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-19990301-it-pdf-a.pdf"
+version: "2005-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20050913/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20050913-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,13 +22,15 @@ Approvata dall’Assemblea federale il 4 marzo 19982
 Ratificata con strumenti depositati dalla Svizzera il 24 marzo 1998
 Entrata in vigore per la Svizzera il 1o marzo 1999
 
-(Stato 2 settembre 2003)
+(Stato 25 ottobre 2005)
 
 Preambolo
 Gli Stati Parte,
 decisi a fare cessare le sofferenze e le perdite di vite umane causate dalle mine antiuomo che uccidono o mutilano centinaia di persone ogni settimana, per la maggior
 parte civili innocenti e senza difesa, in particolare bambini; ostacolano lo sviluppo e
-la ricostruzione economici; impediscono il rimpatrio dei rifugiati e delle persone dislocate sul territorio; e comportano ulteriori gravi conseguenze durante gli anni successivi alla loro posa,
+la ricostruzione economici; impediscono il rimpatrio dei rifugiati e delle persone
+dislocate sul territorio; e comportano ulteriori gravi conseguenze durante gli anni
+successivi alla loro posa,
 convinti della necessità di fare tutto il possibile per contribuire in modo efficace e
 coordinato a raccogliere la sfida che rappresenta la rimozione delle mine antiuomo
 disseminate nel mondo e per vigilare alla loro distruzione,
@@ -43,7 +45,6 @@ entro brevi termini,
 lieti parimenti dell’adozione, il 10 dicembre 1996, da parte dell’Assemblea generale
 delle Nazioni Unite, della Risoluzione 51/45 S che esorta tutti gli Stati ad impegnarsi a concludere non appena possibile i negoziati concernenti un accordo internazionale efficace e giuridicamente vincolante per vietare l’impiego, il deposito, la
 fabbricazione, il trasferimento e la distruzione delle mine antiuomo,
-
 RU 2003 3133; FF 1998 489
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nella presente Raccolta.
@@ -58,24 +59,25 @@ RS 0.515.091.2
 
 Prevenzione della guerra
 
-lieti altresì delle misure di divieto, delle restrizioni e delle moratorie, decise unilateralmente o multilateralmente nel corso degli ultimi anni in merito all’impiego, al deposito e al trasferimento delle mine antiuomo,
+lieti altresì delle misure di divieto, delle restrizioni e delle moratorie, decise unilateralmente o multilateralmente nel corso degli ultimi anni in merito all’impiego, al
+deposito e al trasferimento delle mine antiuomo,
 sottolineato il ruolo della consapevolezza pubblica nel promovimento dei principi
-umanitari, riconoscibile nell’appello a un divieto generale delle mine antiuomo e riconosciuti gli sforzi intrapresi a tale scopo dal Movimento internazionale della Croce Rossa e della Mezzaluna Rossa, dalla Campagna internazionale contro le mine
-terrestri e da numerose altre organizzazioni non governative nel mondo intero,
-ricordata la Dichiarazione di Ottawa del 5 ottobre 1996 e la Dichiarazione di
-Bruxelles del 27 giugno 1997 che esortano la comunità internazionale a negoziare
-un accordo internazionale giuridicamente vincolante che vieti l’impiego, il deposito,
-la fabbricazione e il trasferimento delle mine antiuomo,
+umanitari, riconoscibile nell’appello a un divieto generale delle mine antiuomo e
+riconosciuti gli sforzi intrapresi a tale scopo dal Movimento internazionale della
+Croce Rossa e della Mezzaluna Rossa, dalla Campagna internazionale contro le
+mine terrestri e da numerose altre organizzazioni non governative nel mondo intero,
+ricordata la Dichiarazione di Ottawa del 5 ottobre 1996 e la Dichiarazione di Bruxelles del 27 giugno 1997 che esortano la comunità internazionale a negoziare un
+accordo internazionale giuridicamente vincolante che vieti l’impiego, il deposito, la
+fabbricazione e il trasferimento delle mine antiuomo,
 sottolineata l’opportunità di suscitare l’adesione di tutti gli Stati alla presente Convenzione, e decisi ad impegnarsi energicamente per promuovere la sua universalizzazione in tutti gli organismi appropriati, fra cui segnatamente le Nazioni Unite, la
 Conferenza sul disarmo, le organizzazioni regionali e i gruppi nonché le conferenze
 d’esame della Convenzione sul divieto o la limitazione dell’impiego di talune armi
 classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o
 di colpire in modo indiscriminato,
-visti il principio del diritto internazionale umanitario secondo cui il diritto delle
-Parti a un conflitto armato di scegliere metodi o strumenti di guerra non è illimitato,
-il principio che vieta di impiegare nei conflitti armati armi, proiettili e materiali nonché metodi di guerra appropriati a causare sofferenze superflue, e il principio secondo cui occorre differenziare fra persone civili e combattenti,
+visti il principio del diritto internazionale umanitario secondo cui il diritto delle Parti
+a un conflitto armato di scegliere metodi o strumenti di guerra non è illimitato, il
+principio che vieta di impiegare nei conflitti armati armi, proiettili e materiali nonché metodi di guerra appropriati a causare sofferenze superflue, e il principio secondo cui occorre differenziare fra persone civili e combattenti,
 hanno convenuto quanto segue:
-
 Art. 1
 
 Obblighi generali
@@ -91,7 +93,8 @@ sviluppare, fabbricare, acquistare in altro modo, depositare, conservare trasfer
 
 c)
 
-sostenere, incoraggiare o incitare, in qualche modo, chiunque a intraprendere qualsiasi attività vietata a uno Stato Parte in virtù della presente Convenzione.
+sostenere, incoraggiare o incitare, in qualche modo, chiunque a intraprendere
+qualsiasi attività vietata a uno Stato Parte in virtù della presente Convenzione.
 
 2. Ciascuno Stato Parte si impegna a distruggere tutte le mine antiuomo o a sorvegliare la loro distruzione, conformemente alle disposizioni della presente Convenzione.
 
@@ -142,7 +145,8 @@ Art. 5
 Distruzione di mine antiuomo in zone minate
 
 1. Ciascuno Stato Parte si impegna a distruggere tutte le mine antiuomo nelle zone
-minate sottostanti alla sua giurisdizione o al suo controllo, o ad assicurare le loro distruzione, non appena possibile, e al più tardi dieci anni dopo l’entrata in vigore
+minate sottostanti alla sua giurisdizione o al suo controllo, o ad assicurare le loro
+distruzione, non appena possibile, e al più tardi dieci anni dopo l’entrata in vigore
 della presente Convenzione per lo Stato Parte interessato.
 
 3
@@ -153,11 +157,12 @@ Prevenzione della guerra
 
 2. Ciascuno Stato Parte si impegna a identificare tutte le zone sottostanti alla sua
 giurisdizione o al suo controllo nelle quali la presenza di mine antiuomo è accertata
-o presunta e si assicura, appena possibile, che tutte le zone minate sottostanti alla
-sua giurisdizione o al suo controllo nelle quali si trovano mine antiuomo siano segnalate lungo il loro intero perimetro, sorvegliate e protette mediante recinzione o
-altrimenti al fine di impedirne effettivamente l’accesso ai civili, fino a che tutte le
-mine antiuomo contenute in dette zone minate siano state distrutte. Tale segnalazione dev’essere conforme almeno alle norme prescritte dal Protocollo sul divieto o
-la limitazione dell’impiego di mine, trappole e altri dispositivi, nella versione modificata il 3 maggio 1996, allegato alla Convenzione sul divieto o la limitazione
+o presunta e si assicura, appena possibile, che tutte le zone minate sottostanti alla sua
+giurisdizione o al suo controllo nelle quali si trovano mine antiuomo siano segnalate
+lungo il loro intero perimetro, sorvegliate e protette mediante recinzione o altrimenti
+al fine di impedirne effettivamente l’accesso ai civili, fino a che tutte le mine antiuomo contenute in dette zone minate siano state distrutte. Tale segnalazione
+dev’essere conforme almeno alle norme prescritte dal Protocollo sul divieto o la
+limitazione dell’impiego di mine, trappole e altri dispositivi, nella versione modificata il 3 maggio 1996, allegato alla Convenzione sul divieto o la limitazione
 dell’impiego di talune armi classiche che possono essere ritenute capaci di causare
 effetti traumatici eccessivi o di colpire in modo indiscriminato.
 3. Se uno Stato Parte non crede di potere distruggere tutte le mine antiuomo di cui
@@ -196,8 +201,8 @@ Art. 6
 
 Cooperazione e assistenza internazionali
 
-1. Nell’adempimento dei suoi obblighi derivanti dalla presente Convenzione, ciascuno Stato Parte ha il diritto di chiedere e di ricevere, se possibile e nella misura
-del possibile, un’assistenza da parte di altri Stati Parte.
+1. Nell’adempimento dei suoi obblighi derivanti dalla presente Convenzione, ciascuno Stato Parte ha il diritto di chiedere e di ricevere, se possibile e nella misura del
+possibile, un’assistenza da parte di altri Stati Parte.
 4
 
 Divieto dell’impiego, del deposito, della fabbricazione e del trasferimento
@@ -206,9 +211,9 @@ delle mine antiuomo e loro distruzione - Conv.
 0.515.092
 
 2. Ciascuno Stato Parte si impegna a facilitare uno scambio per quanto possibile
-esteso di equipaggiamenti, di materiali e di informazioni scientifiche e tecniche concernenti l’applicazione della presente Convenzione e ha il diritto di partecipare a
-tale scambio. Gli Stati Parte non impongono restrizioni illegittime alla fornitura, a
-fini umanitari, di equipaggiamenti per lo sminamento e delle informazioni tecniche
+esteso di equipaggiamenti, di materiali e di informazioni scientifiche e tecniche concernenti l’applicazione della presente Convenzione e ha il diritto di partecipare a tale
+scambio. Gli Stati Parte non impongono restrizioni illegittime alla fornitura, a fini
+umanitari, di equipaggiamenti per lo sminamento e delle informazioni tecniche
 corrispondenti.
 3. Ciascuno Stato Parte fornisce, sempreché ne abbia la possibilità, un’assistenza
 per le cure alle vittime delle mine, per il loro riadattamento, per la loro reintegrazione sociale ed economica nonché per programmi di sensibilizzazione ai pericoli
@@ -218,12 +223,15 @@ della Croce Rossa e della Mezzaluna Rossa e della loro Federazione internazional
 di organizzazioni non governative e su una base bilaterale.
 4. Ciascuno Stato Parte fornisce, sempreché ne abbia la possibilità, un’assistenza
 allo sminamento e per attività connesse. Tale assistenza può essere fornita, fra
-l’altro, mediante organismi delle Nazioni Unite, di organizzazioni o istituzioni internazionali o regionali, di organizzazioni o istituzioni non governative o su una base bilaterale, o contribuendo al Fondo fiduciario speciale delle Nazioni Unite per
+l’altro, mediante organismi delle Nazioni Unite, di organizzazioni o istituzioni internazionali o regionali, di organizzazioni o istituzioni non governative o su una base
+bilaterale, o contribuendo al Fondo fiduciario speciale delle Nazioni Unite per
 l’assistenza allo sminamento o ad altri fondi regionali che coprono lo sminamento.
 5. Ciascuno Stato Parte fornisce, sempreché ne abbia la possibilità, un’assistenza
 per la distruzione dei depositi di mine antiuomo.
-6. Ciascuno Stato Parte s’impegna a fornire informazioni alla banca dati concernente lo sminamento stabilita nel contesto degli organismi delle Nazioni Unite, segnatamente informazioni concernenti diversi metodi e tecniche di sminamento, nonché elenchi di periti, di organismi specializzati o di punti di contatto nazionali nel
-settore dello sminamento.
+6. Ciascuno Stato Parte s’impegna a fornire informazioni alla banca dati concernente lo sminamento stabilita nel contesto degli organismi delle Nazioni Unite,
+segnatamente informazioni concernenti diversi metodi e tecniche di sminamento,
+nonché elenchi di periti, di organismi specializzati o di punti di contatto nazionali
+nel settore dello sminamento.
 7. Gli Stati Parte possono chiedere alle Nazioni Unite, alle organizzazioni regionali,
 ad altri Stati Parte o ad altre istanze intergovernative o non governative competenti
 di aiutare le loro autorità a elaborare un programma nazionale di sminamento al fine
@@ -240,8 +248,7 @@ programma;
 c.
 
 il numero stimato di anni necessari per distruggere tutte le mine antiuomo
-nelle zone minate sottostanti alla giurisdizione o al controllo dello Stato
-Parte interessato;
+nelle zone minate sottostanti alla giurisdizione o al controllo dello Stato Parte interessato;
 
 d.
 
@@ -255,7 +262,6 @@ l’assistenza alle vittime di mine;
 5
 
 0.515.092
-
 f.
 
 Prevenzione della guerra
@@ -295,10 +301,9 @@ sul quantitativo di ciascun tipo di mine antiuomo in ciascuna delle zone minate 
 d.
 
 il tipo e i quantitativi e, se possibile, i numeri di lotti di tutte le mine antiuomo conservate o trasferite per lo sviluppo di tecniche di rilevazione, di
-sminamento o di distruzione delle mine, e per la formazione a tali tecniche,
-o delle mine antiuomo trasferite ai fini di distruzione, nonché le istituzioni
-autorizzate da uno Stato Parte a conservare o a trasferire mine antiuomo
-conformemente all’articolo 3;
+sminamento o di distruzione delle mine, e per la formazione a tali tecniche, o
+delle mine antiuomo trasferite ai fini di distruzione, nonché le istituzioni
+autorizzate da uno Stato Parte a conservare o a trasferire mine antiuomo conformemente all’articolo 3;
 
 e.
 
@@ -328,7 +333,8 @@ delle mine antiuomo e loro distruzione - Conv.
 
 0.515.092
 
-mine antiuomo; queste informazioni includono almeno le dimensioni, il dispositivo di accensione, il contenuto di esplosivo e di metallo, fotografie a
+mine antiuomo; queste informazioni includono almeno le dimensioni, il
+dispositivo di accensione, il contenuto di esplosivo e di metallo, fotografie a
 colori e qualsiasi altra informazione che può facilitare lo sminamento; e
 i.
 
@@ -343,7 +349,8 @@ Art. 8
 
 Aiuto e chiarimenti relativi all’osservanza delle disposizioni
 
-1. Gli Stati Parte convengono di consultarsi e di cooperare all’applicazione delle disposizioni della presente Convenzione e di lavorare animati da uno spirito di cooperazione al fine di facilitare l’osservanza, da parte degli Stati Parte, degli obblighi
+1. Gli Stati Parte convengono di consultarsi e di cooperare all’applicazione delle
+disposizioni della presente Convenzione e di lavorare animati da uno spirito di cooperazione al fine di facilitare l’osservanza, da parte degli Stati Parte, degli obblighi
 risultanti dalla presente Convenzione.
 2. Se uno o più Stati Parte desiderano chiarire e risolvere questioni relative
 all’osservanza delle disposizioni della presente Convenzione da parte di un altro
@@ -357,14 +364,16 @@ tutte le informazioni che potrebbero contribuire a chiarire la questione entro u
 3. Se lo Stato Parte richiedente non riceve risposta per il tramite del Segretario generale delle Nazioni Unite entro tale termine oppure reputa la risposta alla domanda
 di chiarimenti insoddisfacente, può sottoporre la questione alla prossima Assemblea
 degli Stati Parte per il tramite del Segretario generale delle Nazioni Unite. Il Segretario generale delle Nazioni Unite trasmette tale richiesta corredata di tutte le informazioni pertinenti relative alla domanda di chiarimenti a tutti gli Stati Parte. Tutte
-queste informazioni devono essere trasmesse allo Stato Parte sollecitato, che ha il diritto di formulare una risposta.
+queste informazioni devono essere trasmesse allo Stato Parte sollecitato, che ha il
+diritto di formulare una risposta.
 4. In attesa della convocazione di un’Assemblea degli Stati Parte, ogni Stato Parte
 può chiedere al Segretario generale delle Nazioni Unite di esercitare i suoi buoni
 uffici per facilitare la presentazione dei chiarimenti richiesti.
 5. Lo Stato Parte autore della domanda può proporre, per il tramite del Segretario
 generale delle Nazioni Unite, la convocazione di un’Assemblea straordinaria degli
 Stati Parte per esaminare la questione. Il Segretario generale delle Nazioni Unite
-comunica quindi tale proposta e tutte le informazioni presentate dagli Stati Parte interessati a tutti gli Stati Parte, chiedendo loro d’indicare se sono favorevoli a
+comunica quindi tale proposta e tutte le informazioni presentate dagli Stati Parte
+interessati a tutti gli Stati Parte, chiedendo loro d’indicare se sono favorevoli a
 7
 
 0.515.092
@@ -380,7 +389,9 @@ vi assistono.
 Stati Parte, decide in primo luogo se è necessario esaminare oltre la questione, tenuto conto di tutte le informazioni presentate dagli Stati Parte interessati. L’Assemblea degli Stati Parte oppure l’Assemblea straordinaria degli Stati Parte si adopera al fine di prendere una decisione mediante consenso. Se, malgrado tutti questi
 sforzi, non si raggiunge alcun accordo, la questione è posta ai voti e la decisione è
 presa alla maggioranza degli Stati Parte presenti e votanti.
-7. Tutti gli Stati Parte cooperano pienamente con l’Assemblea degli Stati Parte oppure con l’Assemblea straordinaria degli Stati Parte all’esame della questione, incluse tutte le missioni d’accertamento dei fatti autorizzate secondo il numero 8.
+7. Tutti gli Stati Parte cooperano pienamente con l’Assemblea degli Stati Parte
+oppure con l’Assemblea straordinaria degli Stati Parte all’esame della questione,
+incluse tutte le missioni d’accertamento dei fatti autorizzate secondo il numero 8.
 8. Se sono necessari chiarimenti più estesi l’Assemblea degli Stati Parte, rispettivamente l’Assemblea straordinaria degli Stati Parte autorizza l’invio di una missione
 d’accertamento dei fatti e ne stabilisce il mandato alla maggioranza degli Stati Parte
 presenti e votanti. Lo Stato Parte sollecitato può invitare in ogni tempo una missione
@@ -391,17 +402,18 @@ supplementari sul posto oppure in altri luoghi direttamente connessi al caso di 
 sollecitato.
 9. Il Segretario generale delle Nazioni Unite prepara e aggiorna una lista che indica,
 come sono stati forniti dagli Stati Parte, i nomi e la nazionalità dei periti qualificati
-nonché ogni altra informazione pertinente a loro proposito; comunica tale lista a
-tutti gli Stati Parte. Il perito che figura sulla lista è considerato designato per tutte le
+nonché ogni altra informazione pertinente a loro proposito; comunica tale lista a tutti
+gli Stati Parte. Il perito che figura sulla lista è considerato designato per tutte le
 missioni di accertamento dei fatti, tranne se uno Stato Parte si oppone per scritto alla
 sua designazione. Il perito ricusato non partecipa ad alcuna missione d’accertamento
-dei fatti sul territorio o in ogni altro luogo sottostante alla giurisdizione o al controllo dello Stato Parte che si è opposto alla sua designazione, nella misura in cui la
-ricusazione sia stata notificata prima della designazione del perito per tale missione.
+dei fatti sul territorio o in ogni altro luogo sottostante alla giurisdizione o al controllo
+dello Stato Parte che si è opposto alla sua designazione, nella misura in cui la ricusazione sia stata notificata prima della designazione del perito per tale missione.
 10. Ricevuta una domanda da parte dell’Assemblea degli Stati Parte oppure di
 un’Assemblea straordinaria degli Stati Parte, il Segretario generale delle Nazioni
 Unite designa, consultato lo Stato Parte sollecitato, i membri della missione, incluso
 il capo. I cittadini degli Stati Parte che sollecitano la missione di accertamento dei
-fatti, e quelli degli Stati che ne sono direttamente interessati, non possono essere designati come membri della missione. I membri della missione di accertamento dei
+fatti, e quelli degli Stati che ne sono direttamente interessati, non possono essere
+designati come membri della missione. I membri della missione di accertamento dei
 fatti beneficiano dei privilegi e delle immunità previsti all’articolo VI della Convenzione sui privilegi e le immunità delle Nazioni Unite, adottata il 13 febbraio 1946.
 
 8
@@ -416,7 +428,9 @@ dei fatti si recano al più presto sul territorio dello Stato Parte sollecitato.
 Parte sollecitato prende i provvedimenti amministrativi necessari per accogliere, trasportare e alloggiare la missione. E tenuto anche a garantire, per quanto possibile, la
 sicurezza dei membri della missione fino a quando si trovano in un territorio sottostanti al suo controllo.
 12. Senza pregiudizio della sovranità dello Stato Parte sollecitato, la missione
-d’accertamento dei fatti può portare sul territorio dello Stato Parte sollecitato unicamente l’equipaggiamento che è esclusivamente utilizzato per la raccolta di informazioni sul caso di presunta non osservanza. Prima del suo arrivo, la missione informa lo Stato Parte sollecitato dell’equipaggiamento che intende utilizzare nel corso del suo lavoro.
+d’accertamento dei fatti può portare sul territorio dello Stato Parte sollecitato unicamente l’equipaggiamento che è esclusivamente utilizzato per la raccolta di informazioni sul caso di presunta non osservanza. Prima del suo arrivo, la missione
+informa lo Stato Parte sollecitato dell’equipaggiamento che intende utilizzare nel
+corso del suo lavoro.
 13. Lo Stato Parte sollecitato fa tutto il possibile per permettere ai membri della
 missione d’accertamento dei fatti di discutere con tutte le persone suscettibili di fornire informazioni sul caso di presunta non osservanza.
 14. Lo Stato Parte sollecitato accorda alla missione d’accertamento dei fatti
@@ -442,7 +456,8 @@ dei fatti.
 Qualora adotti tali provvedimenti, lo Stato Parte sollecitato intraprende tutto quanto
 è ragionevolmente possibile per dimostrare con altri mezzi la sua osservanza alla
 presente Convenzione.
-15. La missione d’accertamento dei fatti non può trattenersi più di 14 giorni sul territorio dello Stato Parte interessato e non più di 7 giorni in un sito particolare, eccetto che sia stato convenuto altrimenti.
+15. La missione d’accertamento dei fatti non può trattenersi più di 14 giorni sul territorio dello Stato Parte interessato e non più di 7 giorni in un sito particolare,
+eccetto che sia stato convenuto altrimenti.
 16. Tutte le informazioni fornite a titolo confidenziale e non connesse con l’oggetto
 della missione d’accertamento dei fatti sono trattate in modo confidenziale.
 17. La missione d’accertamento dei fatti comunica le sue conclusioni, per il tramite
@@ -462,8 +477,7 @@ Prevenzione della guerra
 termine impartito. Lo Stato Parte sollecitato presenta un rapporto sui provvedimenti
 presi in risposta a tale domanda.
 19. L’Assemblea degli Stati Parte oppure l’Assemblea straordinaria degli Stati Parte
-può raccomandare agli Stati Parte interessati provvedimenti e mezzi per meglio chiarire
-o risolvere la questione esaminata, segnatamente l’avvio di procedure adeguate secondo il diritto internazionale. Qualora l’inosservanza sia imputabile a circostanze che
+può raccomandare agli Stati Parte interessati provvedimenti e mezzi per meglio chiarire o risolvere la questione esaminata, segnatamente l’avvio di procedure adeguate secondo il diritto internazionale. Qualora l’inosservanza sia imputabile a circostanze che
 esulano dal controllo dello Stato Parte sollecitato, l’Assemblea degli Stati Parte oppure
 l’Assemblea straordinaria degli Stati Parte può raccomandare provvedimenti adeguati,
 segnatamente il ricorso ai provvedimenti di cooperazione di cui all’articolo 6.
@@ -475,7 +489,8 @@ Art. 9
 
 Provvedimenti di applicazione nazionale
 
-Ogni Stato Parte prende tutti i provvedimenti legislativi, regolamentari e di altro tipo, compresa l’irrogazione di sanzioni penali, al fine di prevenire e reprimere ogni
+Ogni Stato Parte prende tutti i provvedimenti legislativi, regolamentari e di altro
+tipo, compresa l’irrogazione di sanzioni penali, al fine di prevenire e reprimere ogni
 attività vietata a uno Stato Parte in virtù della presente Convenzione che sarebbe
 condotta da persone, o su un territorio sottostante alla sua giurisdizione o al suo
 controllo.
@@ -517,16 +532,16 @@ d)
 
 lo sviluppo di tecnologie di sminamento;
 
+Divieto dell’impiego, del deposito, della fabbricazione e del trasferimento
+delle mine antiuomo e loro distruzione - Conv.
+
+0.515.092
+
 e)
 
 le domande degli Stati Parte in virtù dell’articolo 8; e
 
-Divieto dell’impiego, del deposito, della fabbricazione e del trasferimento
-delle mine antiuomo e loro distruzione - Conv.
-
 f)
-
-0.515.092
 
 le decisioni associate alle domande degli Stati Parte previste all’articolo 5.
 
@@ -536,7 +551,8 @@ assemblee fino alla prima Conferenza d’esame.
 3. Il Segretario generale delle Nazioni Unite convoca un’Assemblea straordinaria
 degli Stati Parte secondo le condizioni disciplinate nell’articolo 8.
 4. Gli Stati che non sono Parte della presente Convenzione, nonché le Nazioni
-Unite, altre organizzazioni o istituzioni internazionali interessate, organizzazioni regionali, il Comitato internazionale della Croce Rossa e le organizzazioni non governative interessate possono essere invitati a assistere a queste assemblee in qualità
+Unite, altre organizzazioni o istituzioni internazionali interessate, organizzazioni
+regionali, il Comitato internazionale della Croce Rossa e le organizzazioni non governative interessate possono essere invitati a assistere a queste assemblee in qualità
 di osservatori, secondo il regolamento interno convenuto.
 Art. 12
 
@@ -554,7 +570,8 @@ riesaminare il funzionamento e lo stato della presente Convenzione;
 b)
 
 valutare la necessità di convocare Assemblee supplementari degli Stati Parte
-menzionati al numero 2 dell’articolo 11 e determinare l’intervallo tra tali assemblee;
+menzionati al numero 2 dell’articolo 11 e determinare l’intervallo tra tali
+assemblee;
 
 c)
 
@@ -575,15 +592,16 @@ Art. 13
 Emendamenti
 
 1. Entrata in vigore la presente Convenzione, uno Stato Parte può proporre in ogni
-tempo emendamenti alla stessa. Ogni proposta d’emendamento è comunicata al Depositario che la rende nota all’insieme degli Stati Parte e raccoglie il loro parere riguardo all’opportunità di convocare una Conferenza d’emendamento per esaminare
-la proposta. Se una maggioranza di Stati Parte notifica al Depositario, al più tardi
-30 giorni dopo la comunicazione della proposta, il suo accordo per procedere a un
-11
+tempo emendamenti alla stessa. Ogni proposta d’emendamento è comunicata al
+Depositario che la rende nota all’insieme degli Stati Parte e raccoglie il loro parere
+riguardo all’opportunità di convocare una Conferenza d’emendamento per esamina11
 
 0.515.092
 
 Prevenzione della guerra
 
+re la proposta. Se una maggioranza di Stati Parte notifica al Depositario, al più tardi
+30 giorni dopo la comunicazione della proposta, il suo accordo per procedere a un
 esame più approfondito, il Depositario convoca una Conferenza d’emendamento cui
 sarà invitato l’insieme degli Stati Parte.
 2. Gli Stati che non sono Parte alla presente Convenzione, nonché le Nazioni Unite,
@@ -598,7 +616,8 @@ non chieda che si riunisca prima.
 due terzi dei membri presenti e votanti alla Conferenza d’emendamento. Il Depositario comunica ogni emendamento così adottato agli Stati Parte.
 5. Un emendamento alla presente Convenzione entra in vigore per tutti gli Stati
 Parte della presente Convenzione che l’hanno accettato, quando una maggioranza di
-Stati Parte ha depositato gli strumenti di accettazione presso il Depositario. In seguito entra in vigore per ogni altro Stato Parte alla data del deposito del suo strumento d’accettazione.
+Stati Parte ha depositato gli strumenti di accettazione presso il Depositario. In
+seguito entra in vigore per ogni altro Stato Parte alla data del deposito del suo strumento d’accettazione.
 Art. 14
 
 Costi
@@ -608,8 +627,9 @@ Parte, delle Conferenze d’esame e delle Conferenze d’emendamento sono assunt
 dagli Stati Parte e dagli Stati che non sono contraenti della presente Convenzione e
 che partecipano a tali assemblee o conferenze secondo la scala di ripartizione delle
 quote delle Nazioni Unite debitamente adeguata.
-2. I costi occasionati dal Segretario generale delle Nazioni Unite in virtù degli articoli 7 e 8 e i costi di tutte le missioni d’accertamento dei fatti sono assunti dagli
-Stati Parte secondo la scala di ripartizione delle quote delle Nazioni Unite debitamente adeguata.
+2. I costi occasionati dal Segretario generale delle Nazioni Unite in virtù degli articoli 7 e 8 e i costi di tutte le missioni d’accertamento dei fatti sono assunti dagli Stati
+Parte secondo la scala di ripartizione delle quote delle Nazioni Unite debitamente
+adeguata.
 Art. 15
 
 Firma
@@ -623,24 +643,26 @@ Ratifica, accettazione, approvazione o adesione
 
 1. La presente Convenzione è sottoposta alla ratifica, all’accettazione o all’approvazione dei Firmatari.
 2. La presente Convenzione è aperta all’adesione di ogni Stato non firmatario.
-3. Gli strumenti di ratifica, di accettazione, di approvazione o di adesione sono depositati presso il Depositario.
 
 12
 
 Divieto dell’impiego, del deposito, della fabbricazione e del trasferimento
 delle mine antiuomo e loro distruzione - Conv.
 
-Art. 17
-
 0.515.092
+
+3. Gli strumenti di ratifica, di accettazione, di approvazione o di adesione sono
+depositati presso il Depositario.
+Art. 17
 
 Entrata in vigore
 
-1. La presente Convenzione entra in vigore il primo giorno del sesto mese che segue quello nel corso del quale è stato depositato il 40° strumento di ratifica, di accettazione o di adesione.
+1. La presente Convenzione entra in vigore il primo giorno del sesto mese che segue
+quello nel corso del quale è stato depositato il 40° strumento di ratifica, di accettazione o di adesione.
 2. Per ogni Stato che deposita il suo strumento di ratifica, d’accettazione,
 d’approvazione o d’adesione dopo la data del deposito del 40° strumento di ratifica,
-di accettazione, di approvazione o di adesione, la presente Convenzione entra in vigore il primo giorno del sesto mese che segue la data in cui tale Stato ha depositato
-il suo strumento di ratifica, di accettazione, di approvazione o di adesione.
+di accettazione, di approvazione o di adesione, la presente Convenzione entra in vigore il primo giorno del sesto mese che segue la data in cui tale Stato ha depositato il
+suo strumento di ratifica, di accettazione, di approvazione o di adesione.
 Art. 18
 
 Applicazione a titolo provvisorio
@@ -665,8 +687,9 @@ include una spiegazione completa delle ragione del ritiro.
 3. Il ritiro ha effetto sei mesi dopo il ricevimento dello strumento di ritiro da parte
 del Depositario. Tuttavia, se all’espirazione di tali sei mesi, lo Stato Parte che si ritira è impegnato in un conflitto armato, il ritiro non avrà effetto prima del termine di
 tale conflitto armato.
-4. Il ritiro di uno Stato Parte della presente Convenzione non ha alcuna conseguenza sul dovere degli Stati di continuare ad adempiere le loro obbligazioni in virtù
-delle regole pertinenti del diritto internazionale.
+4. Il ritiro di uno Stato Parte della presente Convenzione non ha alcuna conseguenza
+sul dovere degli Stati di continuare ad adempiere le loro obbligazioni in virtù delle
+regole pertinenti del diritto internazionale.
 Art. 21
 
 Depositario
@@ -677,7 +700,6 @@ Convenzione dai presenti.
 13
 
 0.515.092
-
 Art. 22
 
 Prevenzione della guerra
@@ -686,7 +708,6 @@ Testi autentici
 
 L’originale della presente Convenzione, i cui testi in arabo, cinese, francese, inglese,
 russo e spagnolo sono ugualmente autentici, è depositato presso il Segretario generale delle Nazioni Unite.
-
 Fatto a Oslo il 18 settembre 1997.
 (Seguono le firme)
 
@@ -697,16 +718,16 @@ delle mine antiuomo e loro distruzione - Conv.
 
 0.515.092
 
-Campo d’applicazione della Convenzione il 29 luglio 2003
+Campo d'applicazione il 13 settembre 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Afganistan
+Afghanistan
 Albania
 Algeria
-Andorre
+Andorra
 Angola
 Antigua e Barbuda
 Argentina*
@@ -715,15 +736,18 @@ Austria*
 Bahamas
 Bangladesh
 Barbados
+Belarus
 Belgio
 Belize
 Benin
+Bhutan
 Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
 Bulgaria
 Burkina Faso
+Burundi
 Cambogia
 Camerun
 Canada*
@@ -735,17 +759,13 @@ Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
-Costa d’Avorio
 Costa Rica
+Côte d'Ivoire
 Croazia
 Danimarca
 Dominica
+Ecuador
 El Salvador
-Equador
-Eritrea
-Figi
-Filippine
-Francia
 
 11 settembre
 29 febbraio
@@ -759,15 +779,18 @@ Francia
 31 luglio
 6 settembre
 26 gennaio
+3 settembre
 4 settembre
 23 aprile
 25 settembre
+18 agosto
 9 giugno
 8 settembre
 1° marzo
 30 aprile
 4 settembre
 16 settembre
+22 ottobre
 28 luglio
 19 settembre
 3 dicembre
@@ -779,17 +802,13 @@ Francia
 19 settembre
 4 maggio
 2 maggio
-30 giugno
 17 marzo
+30 giugno
 20 maggio
 8 giugno
 26 marzo
-27 gennaio
 29 aprile
-27 agosto
-10 giugno
-15 febbraio
-23 luglio
+27 gennaio
 
 Entrata in vigore
 
@@ -805,15 +824,18 @@ Entrata in vigore
 1998
 2000
 1999
+2003 A
 1998
 1998
 1998
+2005 A
 1998
 1998
 2000
 1999
 1998
 1998
+2003
 1999
 2002
 1997
@@ -825,104 +847,84 @@ Entrata in vigore
 2002 A
 2001 A
 2002 A
-2000
 1999
-1998
-1998
-1999
-1999
-1999
-2001 A
-1998
 2000
 1998
+1998
+1999
+1999
+1999
 
 1° marzo
+2003
 1° agosto
+2000
 1° aprile
+2001
 1° marzo
-1° gennaio
-1° novembre
+1999
+1° gennaio 2003
+1° novembre 1999
 1° marzo
+2000
 1° luglio
+1999
 1° marzo
+1999
 1° marzo
+1999
 1° marzo
+2001
 1° luglio
+1999
+1° febbraio 2004
 1° marzo
+1999
 1° marzo
+1999
 1° marzo
+1999
+1° febbraio 2006
 1° marzo
+1999
 1° marzo
-1° settembre
+1999
+1° settembre 2000
 1° ottobre
+1999
 1° marzo
+1999
 1° marzo
-1° gennaio
+1999
+1° aprile
+2004
+1° gennaio 2000
 1° marzo
+2003
 1° marzo
-1° novembre
-1° novembre
+1999
+1° novembre 2001
+1° novembre 1999
 1° marzo
+2002
 1° luglio
+2003
 1° marzo
+2001
 1° marzo
-1° novembre
-1° novembre
-1° dicembre
-1° settembre
+2003
+1° novembre 2001
+1° novembre 2002
+1° settembre 1999
+1° dicembre 2000
 1° marzo
+1999
 1° marzo
-1° settembre
-1° luglio
+1999
+1° settembre 1999
 1° ottobre
-1° febbraio
-1° marzo
-1° agosto
-1° marzo
-
-2003
-2000
-2001
 1999
-2003
-1999
-2000
-1999
-1999
-1999
-2001
-1999
-1999
-1999
-1999
-1999
-1999
-2000
-1999
-1999
-1999
-2000
-2003
-1999
-2001
-1999
-2002
-2003
-2001
-2003
-2001
-2002
-2000
-1999
-1999
-1999
-1999
-1999
-1999
-2002
-1999
-2000
+1° luglio
 1999
 15
 
@@ -935,238 +937,225 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Eritrea
+Estonia
+Etiopia
+Figi
+Filippine
+Francia
 Gabon
 Gambia
 Germania
 Ghana
+Giamaica
+Giappone
 Gibuti
+Giordania
+Grecia*
 Grenada
 Guatemala
 Guinea
-Guinea Equatoriale
+Guinea equatoriale
 Guinea-Bissau
+Guyana
 Honduras
 Irlanda
 Islanda
-Isole Salomon
 Italia
-Giamaica
-Giappone
-Giordania
 Kenya
 Kiribati
 Lesotho
+Lettonia
 Liberia
 Liechtenstein
 Lituania*
 Lussemburgo
 Macedonia
 Madagascar
-Malaysia
 Malawi
+Malaysia
 Maldive
 Mali
 Malta
-Mauritius*
 Mauritania
+Maurizio*
 Messico
 Moldova
 Monaco
-Mozambico
-Namibia
-Nauru
-Nicaragua
-Niger
-Nigeria
-Niue
-Norvegia
 
+27 agosto
+12 maggio
+17 dicembre
+10 giugno
+15 febbraio
+23 luglio
 8 settembre
 23 settembre
 23 luglio
 30 giugno
+17 luglio
+30 settembre
 18 maggio
+13 novembre
+25 settembre
 19 agosto
 26 marzo
 8 ottobre
 16 settembre
 22 maggio
+5 agosto
 24 settembre
 3 dicembre
 5 maggio
-26 gennaio
 23 aprile
-17 luglio
-30 settembre
-13 novembre
 23 gennaio
 7 settembre
 2 dicembre
+1° luglio
 23 dicembre
 5 ottobre
 12 maggio
 14 giugno
 9 settembre
 16 settembre
-22 aprile
 13 agosto
+22 aprile
 7 settembre
 2 giugno
 7 maggio
-3 dicembre
 21 luglio
+3 dicembre
 9 giugno
 8 settembre
 17 novembre
-25 agosto
-21 settembre
-7 agosto
-30 novembre
-23 marzo
-27 settembre
-15 aprile
-9 luglio
 
 16
 
 Entrata in vigore
 
+2001 A
+2004 A
+2004
+1998
+2000
+1998
 2000
 2002
 1998
 2000
 1998
 1998
+1998
+1998
+2003
+1998
 1999
 1998
 1998 A
 2001
+2003
 1998
 1997
 1999
 1999
-1999
-1998
-1998
-1998
 2001
 2000 A
 1998
+2005 A
 1999 A
 1999
 2003
 1999
 1998 A
 1999
-1999
 1998
+1999
 2000
 1998
 2001
+2000
 1997
-2000
 1998
 2000
-1998
-1998
-1998
-2000 A
-1998
-1999
-2001 A
-1998
 1998
 
-1° marzo
-1° marzo
-1° marzo
-1° dicembre
-1° marzo
-1° marzo
-1° settembre
-1° aprile
-1° marzo
-1° novembre
-1° marzo
-1° marzo
-1° novembre
-1° luglio
-1° ottobre
-1° marzo
-1° marzo
-1° maggio
-1° luglio
-1° marzo
+1° febbraio 2002
+1° novembre 2004
 1° giugno
-1° giugno
+2005
+1° marzo
+1999
+1° agosto
+2000
+1° marzo
+1999
+1° marzo
+2001
+1° marzo
+2003
+1° marzo
+1999
+1° dicembre 2000
+1° marzo
+1999
+1° marzo
+1999
+1° marzo
+1999
+1° maggio
+1999
+1° marzo
+2004
+1° marzo
+1999
+1° settembre 1999
 1° aprile
-1° novembre
-1° dicembre
+1999
 1° marzo
+1999
+1° novembre 2001
+1° febbraio 2004
 1° marzo
+1999
+1° marzo
+1999
+1° novembre 1999
 1° ottobre
+1999
+1° luglio
+2001
 1° marzo
+2001
+1° giugno
+1999
+1° gennaio 2006
+1° giugno
+2000
+1° aprile
+2000
+1° novembre 2003
+1° dicembre 1999
 1° marzo
+1999
 1° marzo
-1° novembre
+2000
 1° marzo
-1° gennaio
+1999
+1° ottobre
+1999
 1° marzo
+2001
 1° marzo
+1999
+1° novembre 2001
+1° gennaio 2001
+1° marzo
+1999
+1° marzo
+1999
+1° marzo
+2001
 1° maggio
-1° marzo
-1° marzo
-1° febbraio
-1° maggio
-1° settembre
-1° marzo
-1° marzo
-1° marzo
-
-2001
-2003
-1999
-2000
-1999
-1999
-1999
-1999
-1999
-2001
-1999
-1999
-1999
-1999
-1999
-1999
-1999
-1999
-2001
-2001
-1999
-2000
-2000
-2003
-1999
-1999
-2000
-1999
-1999
-2001
-1999
-2001
-1999
-2001
-1999
-2001
-1999
-1999
-1999
-2001
-1999
-1999
-2002
-1999
 1999
 
 Divieto dell’impiego, del deposito, della fabbricazione e del trasferimento
@@ -1177,12 +1166,30 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Mozambico
+25 agosto
+Namibia
+21 settembre
+Nauru
+7 agosto
+Nicaragua
+30 novembre
+Niger
+23 marzo
+Nigeria
+27 settembre
+Niue
+15 aprile
+Norvegia
+9 luglio
 Nuova Zelanda*
 27 gennaio
 Paesi Bassi
 12 aprile
 Panama
 7 ottobre
+Papua Nuova Guinea
+28 giugno
 Paraguay
 13 novembre
 Perù
@@ -1191,29 +1198,30 @@ Portogallo
 19 febbraio
 Qatar
 13 ottobre
-31 luglio
 Regno Unito*
+31 luglio
 Akrotiri e Dhekelia
 4 dicembre
 Anguilla
 4 dicembre
-Bermude
+Bermuda
 4 dicembre
-Geogia del Sud e Sandwich Australi
+Georgia del Sud e Isole Sandwich
+4 dicembre
+del Sud
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
 4 dicembre
 Guernesey
 3 aprile
 Isola di Man
 3 aprile
-Isole Cayman
+Isole Caimane
 4 dicembre
-Isole Falkland e dipendenze
-(Georgia del Sud e Sandwich
-Australi)
+Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
+del Sud)
 4 dicembre
-Isole Pitcairn (Ducie, Oeno, Henderson e Pitcairn)
-4 dicembre
-Isole Turks e Caicos
+Isole Turche e Caicos
 4 dicembre
 Isole Vergini britanniche
 4 dicembre
@@ -1221,49 +1229,40 @@ Jersey
 3 aprile
 Montserrat
 4 dicembre
-Sant’Elena e dipendenze (Ascension e Tristan da Cunha)
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
 4 dicembre
-Territorio Antarctico britannico
+Terra antartica britannica
 4 dicembre
-Territorio britannico dell’Oceano
+Territorio britannico dell'Oceano
 Indiano
 4 dicembre
-26 ottobre
-Repubblica Ceca*
-Repubblica Centrafricana
+Rep. Centrafricana
 8 novembre
+Repubblica Ceca*
+26 ottobre
 Repubblica Dominicana
 30 giugno
 Romania
 30 novembre
-Rwanda
+Ruanda
 8 giugno
-Saint Kits e Nevis
-2 dicembre
-Saint-Marin
-18 marzo
-Saint Vincent e Grenadine
-1° agosto
-Samoa
-23 luglio
-Santa Lucia
-13 aprile
-Santa Sede
-17 febbraio
-Sao Tomé e Principe
-31 marzo
-Senegal
-24 settembre
-Seychelles
-2 giugno
 
 0.515.092
 
 Entrata in vigore
 
+1998
+1998
+2000 A
+1998
+1999
+2001 A
+1998
+1998
 1999
 1999
 1998
+2004 A
 1998
 1998
 1999
@@ -1273,9 +1272,18 @@ Entrata in vigore
 2001
 2001
 
+1° marzo
+1° marzo
+1° febbraio
+1° maggio
+1° settembre
+1° marzo
+1° marzo
+1° marzo
 1° luglio
 1° ottobre
 1° aprile
+1° dicembre
 1° maggio
 1° marzo
 1° agosto
@@ -1287,7 +1295,16 @@ Entrata in vigore
 
 1999
 1999
+2001
 1999
+1999
+2002
+1999
+1999
+1999
+1999
+1999
+2004
 1999
 1999
 1999
@@ -1295,6 +1312,12 @@ Entrata in vigore
 1999
 2001
 2001
+2001
+
+2001
+
+4 dicembre
+
 2001
 
 2001
@@ -1313,12 +1336,6 @@ Entrata in vigore
 2001
 
 2001
-
-4 dicembre
-
-2001
-
-2001
 2001
 2001
 2002
@@ -1346,53 +1363,25 @@ Entrata in vigore
 2001
 
 2001
-1999
 2002 A
-2000
-2000
-2000
-1998
-1998
-2001
-1998
 1999
-1998
-2003
-1998
+2000
+2000
 2000
 
 4 dicembre
+1° maggio
 1° aprile
-1° maggio
 1° dicembre
 1° maggio
 1° dicembre
-1° giugno
-1° marzo
-1° febbraio
-1° marzo
-1° ottobre
-1° marzo
-1° settembre
-1° marzo
-1° dicembre
 
 2001
-2000
 2003
+2000
 2000
 2001
 2000
-1999
-1999
-2002
-1999
-1999
-1999
-2003
-1999
-2000
-
 17
 
 0.515.092
@@ -1404,22 +1393,35 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
+San Marino
+Santa Sede
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia e Montenegro*
 Sierra Leone
 Slovacchia
 Slovenia
 Spagna
 Sudafrica*
+Sudan
 Suriname
 Svezia*
-Svizzera**
+Svizzera*
 Swaziland
 Tagikistan
 Tanzania
 Thailandia
-Timor Est
+Timor-Leste
 Togo
 Trinidad e Tobago
 Tunisia
+Turchia
 Turkmenistan
 Uganda
 Ungheria*
@@ -1429,11 +1431,23 @@ Yemen
 Zambia
 Zimbabwe
 
+2 dicembre
+13 aprile
+1° agosto
+26 gennaio
+23 luglio
+18 marzo
+17 febbraio
+31 marzo
+2 giugno
+24 settembre
+18 settembre
 25 aprile
 25 febbraio
 27 ottobre
 19 gennaio
 26 giugno
+13 ottobre
 23 maggio
 30 novembre
 24 marzo
@@ -1445,6 +1459,7 @@ Zimbabwe
 9 marzo
 27 aprile
 9 luglio
+25 settembre
 19 gennaio
 25 febbraio
 6 aprile
@@ -1456,15 +1471,27 @@ Zimbabwe
 
 *
 
-**
+18
 
 Entrata in vigore
 
+1998
+1999
+2001
+1999
+1998
+1998
+1998
+2003
+2000
+1998
+2003 A
 2001
 1999
 1998
 1999
 1998
+2003
 2002
 1998
 1998
@@ -1476,6 +1503,7 @@ Entrata in vigore
 2000
 1998
 1999
+2003 A
 1998
 1999
 1998
@@ -1485,64 +1513,98 @@ Entrata in vigore
 2001
 1998
 
-1° ottobre
-1° agosto
-1° aprile
-1° luglio
-1° marzo
-1° novembre
-1° maggio
-1° marzo
 1° giugno
-1° aprile
-1° maggio
-1° maggio
-1° novembre
-1° settembre
-1° marzo
-1° gennaio
-1° marzo
-1° agosto
-1° marzo
-1° dicembre
+1999
 1° ottobre
+1999
+1° febbraio 2002
+1° luglio
+1999
 1° marzo
+1999
+1° marzo
+1999
+1° marzo
+1999
+1° settembre 2003
+1° dicembre 2000
+1° marzo
+1999
+1° marzo
+2004
+1° ottobre
+2001
 1° agosto
+1999
+1° aprile
+1999
+1° luglio
+1999
 1° marzo
-
-2001
 1999
+1° aprile
+2004
+1° novembre 2002
+1° maggio
 1999
+1° marzo
 1999
+1° giugno
 1999
-2002
-1999
-1999
-1999
+1° aprile
 2000
+1° maggio
 2001
+1° maggio
 1999
-2003
-2000
+1° novembre 2003
+1° settembre 2000
+1° marzo
 1999
-2000
+1° gennaio 2000
+1° marzo
+2004
+1° marzo
 1999
+1° agosto
 1999
+1° marzo
 1999
+1° dicembre 2001
+1° ottobre
+1999
+1° marzo
+1999
+1° agosto
 2001
-1999
-1999
-2001
+1° marzo
 1999
 
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono essere consultati nel sito internet delle Nazioni Unite:
-http://untreaty.un.org/ o richiesti alla Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
-Dichiarazione, vedi qui appresso.
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, ad eccezione della dichiarazione della Svizzera, non sono
+pubblicate nella RU. I testi francesi e inglesi si possono consultare sul Sito Internet
+dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
 
-Dichiarazione della Svizzera
+Divieto dell’impiego, del deposito, della fabbricazione e del trasferimento
+delle mine antiuomo e loro distruzione - Conv.
+
+0.515.092
+
+Dichiarazione della Svizzera4
 Dichiarazione relativa all’articolo 18
 «La Svizzera applica a titolo provvisorio l’articolo 1 numero 1 della Convenzione
 fino all’entrata in vigore della stessa.»
 
-18
+4
+
+Art. 1 cpv. 1 del DF del 4 mar. 1998 (RU 2003 3132).
+
+19
+
+0.515.092
+
+20
+
+Prevenzione della guerra
