@@ -4,8 +4,8 @@ sr: "0.748.710.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/312_316_316"
 title: "Convention du 14 septembre 1963 relative aux infractions et à certains autres actes survenant à bord des aéronefs"
 lang: "fr"
-version: "2004-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20040909/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20040909-fr-pdf-a.pdf"
+version: "2005-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20050914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20050914-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 9 octobre 19701
 Instrument de ratification déposé par la Suisse le 21 décembre 1970
 Entrée en vigueur pour la Suisse le 21 mars 1971
 
-(Etat le 5 avril 2005)
+(Etat le 15 novembre 2005)
 
 Les Etats Parties à la présente Convention sont convenus des dispositions suivantes:
 
@@ -150,10 +150,9 @@ Art. 7
 dispositions de l’Art. 6 cesseront d’être appliquées au-delà de tout point d’atterrissage à moins que:
 a)
 
-ce point ne soit situé sur le territoire d’un Etat non contractant et que les
-autorités de cet Etat ne refusent d’y permettre le débarquement de la personne intéressée ou que des mesures de contrainte n’aient été imposées à
-celle-ci conformément aux dispositions de l’Art. 6, par. 1, c), pour permettre
-sa remise aux autorités compétentes;
+ce point ne soit situé sur le territoire d’un Etat non contractant et que les autorités de cet Etat ne refusent d’y permettre le débarquement de la personne
+intéressée ou que des mesures de contrainte n’aient été imposées à celle-ci
+conformément aux dispositions de l’Art. 6, par. 1, c), pour permettre sa remise aux autorités compétentes;
 
 b)
 
@@ -382,8 +381,7 @@ toute signature de la présente Convention et la date de cette signature;
 
 b)
 
-le dépôt de tout instrument de ratification ou d’adhésion et la date de ce
-dépôt;
+le dépôt de tout instrument de ratification ou d’adhésion et la date de ce dépôt;
 
 c)
 
@@ -415,7 +413,7 @@ ou d’une institution spécialisée.
 
 Aviation
 
-Champ d’application le 9 septembre 2004
+Champ d’application le 14 septembre 2005
 Etats parties
 
 Ratification
@@ -459,11 +457,11 @@ Canada
 Cap-Vert
 Chili
 Chine*
-Hong Konga
+Hong Kong* a
+Macao* b
 Chypre
 Colombie
 Comores
-Congo (Brazzaville)
 
 15 avril
 26 mai
@@ -502,10 +500,10 @@ Congo (Brazzaville)
 24 janvier
 14 novembre
 5 juin
+6 décembre
 31 mai
 6 juillet
 23 mai
-13 novembre
 
 10
 
@@ -548,10 +546,10 @@ Entrée en vigueur
 1974 A
 1978 A
 1997
+1999
 1972 A
 1973
 1991 A
-1978
 
 14 juillet
 24 août
@@ -590,10 +588,10 @@ Entrée en vigueur
 24 avril
 12 février
 1er juillet
+20 décembre
 29 août
 4 octobre
 21 août
-11 février
 
 1977
 1972
@@ -632,10 +630,10 @@ Entrée en vigueur
 1974
 1979
 1997
+1999
 1972
 1973
 1991
-1979
 
 Infractions et certains autres actes survenant à bord des aéronefs- Conv.
 
@@ -646,8 +644,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Congo (Brazzaville)
 Congo (Kinshasa)
-Corée (Nord)*
+Corée (Nord) *
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
@@ -657,7 +656,7 @@ Danemark
 Djibouti
 Egypte*
 El Salvador
-Emirats arabes unis
+Emirats arabes unis*
 Equateur
 Espagne
 Estonie
@@ -679,6 +678,7 @@ Guyana
 Haïti
 Honduras*
 Hongrie
+Iles Cook
 Iles Marshall
 Inde*
 Indonésie*
@@ -688,9 +688,8 @@ Irlande
 Islande
 Israël
 Italie
-Jamaïque
-Japon
 
+13 novembre
 20 juillet
 9 mai
 19 février
@@ -724,6 +723,7 @@ Japon
 26 avril
 8 avril
 3 décembre
+12 avril
 15 mai
 22 juillet
 7 septembre
@@ -733,13 +733,12 @@ Japon
 16 mars
 19 septembre
 18 octobre
-16 septembre
-26 mai
 
 0.748.710.1
 
 Entrée en vigueur
 
+1978
 1977 A
 1983 A
 1971
@@ -757,7 +756,7 @@ Entrée en vigueur
 1993 A
 1969
 1979 A
-1972
+1972 S
 1971
 1970
 1970 A
@@ -773,6 +772,7 @@ Entrée en vigueur
 1984 A
 1987 A
 1970 A
+2005 A
 1989 A
 1975 A
 1976
@@ -782,9 +782,8 @@ Entrée en vigueur
 1970 A
 1969
 1968
-1983 A
-1970
 
+11 février
 18 octobre
 7 août
 20 mai
@@ -818,6 +817,7 @@ Entrée en vigueur
 25 juillet
 7 juillet
 3 mars
+11 juillet
 13 août
 20 octobre
 6 décembre
@@ -827,9 +827,8 @@ Entrée en vigueur
 14 juin
 18 décembre
 4 décembre
-15 décembre
-24 août
 
+1979
 1977
 1983
 1971
@@ -863,6 +862,7 @@ Entrée en vigueur
 1984
 1987
 1971
+2005
 1989
 1975
 1976
@@ -872,8 +872,6 @@ Entrée en vigueur
 1970
 1969
 1969
-1983
-1970
 11
 
 0.748.710.1
@@ -887,6 +885,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Jamaïque
+Japon
 Jordanie
 Kazakhstan
 Kenya
@@ -924,14 +924,14 @@ Niger
 Nigéria
 Norvège
 Nouvelle-Zélande
-Iles Cook
 Oman*
 Ouganda
 Ouzbékistan
 Pakistan
 Palaos
-Panama
 
+16 septembre
+26 mai
 3 mai
 18 mai
 22 juin
@@ -969,18 +969,18 @@ Panama
 7 avril
 17 janvier
 12 février
-13 août
 9 février
 25 juin
 31 juillet
 11 septembre
 12 octobre
-16 novembre
 
 12
 
 Entrée en vigueur
 
+1983 A
+1970
 1973 A
 1995 A
 1970 A
@@ -1018,14 +1018,14 @@ Entrée en vigueur
 1970
 1967
 1974 A
-1986 A
 1977 A
 1982 A
 1995 A
 1973
 1995 A
-1970
 
+15 décembre
+24 août
 1er août
 16 août
 20 septembre
@@ -1063,14 +1063,14 @@ Entrée en vigueur
 6 juillet
 4 décembre
 13 mai
-11 novembre
 10 mai
 23 septembre
 29 octobre
 10 décembre
 10 janvier
-14 février
 
+1983
+1970
 1973
 1995
 1970
@@ -1108,13 +1108,11 @@ Entrée en vigueur
 1970
 1969
 1974
-1986
 1977
 1982
 1995
 1973
 1996
-1971
 
 Infractions et certains autres actes survenant à bord des aéronefs- Conv.
 
@@ -1125,14 +1123,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Papouasie-Nouvelle-Guinée
+Panama
+16 novembre
+Papouasie-Nouvelle-Guinée*
 6 novembre
 Paraguay
 9 août
-Pays-Bas
+Pays-Bas*
 14 novembre
 Antilles néerlandaises
-Pérou
+Aruba
+30 décembre
+Pérou*
 12 mai
 Philippines
 26 novembre
@@ -1148,14 +1150,14 @@ République dominicaine
 3 décembre
 République tchèque
 25 mars
-15 février
 Roumanie*
-Royaume-Uni
+15 février
+Royaume-Uni*
 29 novembre
 Anguilla
 1er décembre
-3 février
 Russie*
+3 février
 Rwanda
 17 mai
 Sainte-Lucie
@@ -1207,18 +1209,16 @@ Tonga
 13 février
 Trinité-et-Tobago
 9 février
-Tunisie*
-25 février
-Turkménistan
-30 juin
 
 0.748.710.1
 
 Entrée en vigueur
 
+1970
 1975 S
 1971 A
 1969
+1985
 1978 A
 1965
 1971 A
@@ -1257,13 +1257,13 @@ Entrée en vigueur
 1971 A
 2002 A
 1972 A
-1975 A
-1999 A
 
+14 février
 16 septembre
 7 novembre
 12 février
 2 septembre
+1er janvier
 10 août
 4 décembre
 17 juin
@@ -1302,13 +1302,13 @@ Entrée en vigueur
 24 octobre
 14 mai
 9 mai
-26 mai
-28 septembre
 
+1971
 1975
 1971
 1970
 1974
+1986
 1978
 1969
 1971
@@ -1327,7 +1327,7 @@ Entrée en vigueur
 1978
 1998
 1972
-2002
+1992
 1979
 1971
 1971
@@ -1347,8 +1347,6 @@ Entrée en vigueur
 1971
 2002
 1972
-1975
-1999
 13
 
 0.748.710.1
@@ -1362,16 +1360,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tunisie*
+Turkménistan
 Turquie
 Ukraine*
 Uruguay
 Vanuatu
 Venezuela*
-Vietnam
+Vietnam*
 Yémen
 Zambie
 Zimbabwe
 
+25 février
+30 juin
 17 décembre
 29 février
 26 janvier
@@ -1386,10 +1388,14 @@ Zimbabwe
 
 a
 
+b
+
 14
 
 Entrée en vigueur
 
+1975 A
+1999 A
 1975 A
 1988 A
 1977 A
@@ -1400,6 +1406,8 @@ Entrée en vigueur
 1971 A
 1989 A
 
+26 mai
+28 septembre
 16 mars
 29 mai
 26 avril
@@ -1410,6 +1418,8 @@ Entrée en vigueur
 13 décembre
 6 juin
 
+1975
+1999
 1976
 1988
 1977
@@ -1422,11 +1432,16 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
-Du 4 déc. 1969 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est
-également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile
+internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm ou
+obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale
+(RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du
+5 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du
+1er juillet 1997.
+Du 7 juillet 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base
+d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+En vertu de la déclaration chinoise du 6 déc. 1999, la convention est également applicable
+à la RAS Macao à partir du 20 déc. 1999.

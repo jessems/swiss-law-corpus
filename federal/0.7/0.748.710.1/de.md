@@ -4,8 +4,8 @@ sr: "0.748.710.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/312_316_316"
 title: "Abkommen vom 14. September 1963 über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen"
 lang: "de"
-version: "2004-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20040909/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20040909-de-pdf-a.pdf"
+version: "2005-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20050914/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20050914-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19702
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Dezember 1970
 In Kraft getreten für die Schweiz am 21. März 1971
 
-(Stand am 5. April 2005)
+(Stand am 15. November 2005)
 
 Die Vertragsstaaten dieses Abkommens haben folgendes vereinbart:
 
@@ -416,12 +416,15 @@ Dieses Abkommen wird bei der Internationalen Zivilluftfahrt-Organisation hinterl
 
 Luftfahrt
 
-Geltungsbereich am 9. September 2005
+Geltungsbereich am 14. September 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
 
 Afghanistan
 Ägypten*
@@ -455,6 +458,8 @@ Burundi
 Chile
 China*
 Hongkong* a
+Macau* b
+Cook-Inseln
 Costa Rica
 Côte d'Ivoire
 Dänemark
@@ -463,194 +468,179 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
-Estland
-Fidschi
 
 15. April
+1977 B
 12. Februar
-1. Dezember
-12. Oktober
+1975 B
+1. Dezember 1997 B
+12. Oktober 1995 B
 24. Februar
+1998 B
 19. Juli
+1985 B
 27. Februar
+1991 B
 23. Juli
+1971 B
 23. Juni
+2003 B
 5. Februar
+2004 B
 27. März
+1979 B
 22. Juni
+1970 B
 15. Mai
+1975 N
 9. Februar
+1984 B
 25. Juli
+1978 B
 4. April
+1972
 3. Februar
+1988 B
 6. August
+1970
 19. Mai
+1998 B
 30. März
+2004 B
 25. Januar
+1989 B
 5. Juli
+1979 B
 7. März
+1995 N
 16. Januar
+1979 B
 14. Januar
+1970
 23. Mai
-28. September
+1986 B
+28. September 1989 B
 6. Juni
+1969
 14. Juli
+1971 B
 24. Januar
-14. November
+1974 B
+14. November 1978 B
 5. Juni
+1997
+6. Dezember 1999
+12. April
+2005 B
 24. Oktober
+1972 B
 3. Juni
+1970 B
 17. Januar
-16. Dezember
-3. Dezember
+1967
+16. Dezember 1969
+3. Dezember 1970 B
 10. Juni
-3. Dezember
+1992 B
+3. Dezember 1969
 13. Februar
-31. Dezember
-18. Januar
+1980 B
+
+14. Juli
+1977
+13. Mai
+1975
+1. März
+1998
+10. Januar
+1996
+25. Mai
+1998
+17. Oktober
+1985
+28. Mai
+1991
+21. Oktober
+1971
+23. April
+2003
+5. Mai
+2004
+25. Juni
+1979
+20. September 1970
+10. Juli
+1973
+9. Mai
+1984
+23. Oktober
+1978
+3. Juli
+1972
+3. Mai
+1988
+4. November 1970
+17. August
+1998
+28. Juni
+2004
+25. April
+1989
+3. Oktober
+1979
+6. März
+1992
+16. April
+1979
+14. April
+1970
+21. August
+1986
+27. Dezember 1989
+4. Dezember 1969
+12. Oktober
+1971
+24. April
+1974
+12. Februar
+1979
+1. Juli
+1997
+20. Dezember 1999
+11. Juli
+2005
+22. Januar
+1973
+1. September 1970
+4. Dezember 1969
+16. März
+1970
+3. März
+1971
+8. September 1992
+3. März
+1970
+13. Mai
+1980
 
 10
 
-In-Kraft-Treten
-
-1977 B
-1975 B
-1997 B
-1995 B
-1998 B
-1985 B
-1991 B
-1971 B
-2003 B
-2004 B
-1979 B
-1970 B
-1975 N
-1984 B
-1978 B
-1972
-1988 B
-1970
-1998 B
-2004 B
-1989 B
-1979 B
-1995 N
-1979 B
-1970
-1986 B
-1989 B
-1969
-1971 B
-1974 B
-1978 B
-1997
-1972 B
-1970 B
-1967
-1969
-1970 B
-1992 B
-1969
-1980 B
-1993 B
-1972
-
-14. Juli
-13. Mai
-1. März
-10. Januar
-25. Mai
-17. Oktober
-28. Mai
-21. Oktober
-23. April
-5. Mai
-25. Juni
-20. September
-10. Juli
-9. Mai
-23. Oktober
-3. Juli
-3. Mai
-4. November
-17. August
-28. Juni
-25. April
-3. Oktober
-6. März
-16. April
-14. April
-21. August
-27. Dezember
-4. Dezember
-12. Oktober
-24. April
-12. Februar
-1. Juli
-22. Januar
-1. September
-4. Dezember
-16. März
-3. März
-8. September
-3. März
-13. Mai
-31. März
-10. Oktober
-
-1977
-1975
-1998
-1996
-1998
-1985
-1991
-1971
-2003
-2004
-1979
-1970
-1973
-1984
-1978
-1972
-1988
-1970
-1998
-2004
-1989
-1979
-1992
-1979
-1970
-1986
-1989
-1969
-1971
-1974
-1979
-1997
-1973
-1970
-1969
-1970
-1971
-1992
-1970
-1980
-1994
-1970
-
 Strafbare und bestimmte andere an Bord von Luftfahrzeugen
 begangene Handlungen - Abk.
+
+0.748.710.1
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+In-Kraft-Treten
+
+Estland
+Fidschi
 Finnland
 Frankreich
 Gabun
@@ -692,188 +682,158 @@ Korea (Nord-)*
 Korea (Süd-)
 Kroatien
 Kuba*
-Kuwait*
-Laos
 
-2. April
-11. September
-14. Januar
-4. Januar
-16. Juni
-2. Januar
-28. August
-31. Mai
-17. November
+31. Dezember 1993 B
 18. Januar
-20. Dezember
-26. April
-8. April
-22. Juli
-7. September
-15. Mai
-28. Juni
-14. November
-16. März
-19. September
-18. Oktober
-16. September
-26. Mai
-26. September
-3. Mai
-22. Oktober
-24. März
-7. November
-4. Oktober
-18. Mai
-6. August
-22. Juni
-28. Februar
-6. Juli
-23. Mai
-13. November
-20. Juli
-9. Mai
-19. Februar
-5. Oktober
-12. Februar
-27. November
-23. Oktober
-
-0.748.710.1
-
-In-Kraft-Treten
-
-1971
-1970
-1970 B
-1979 B
-1994 B
-1974 B
-1978 B
-1971
-1970
-1994 B
-1972 B
-1984 B
-1987 B
-1975 B
-1976
-1974 B
-1976 B
-1975
-1970 B
-1969
-1968
-1983 B
-1970
-1986 B
-1973 B
-1996 B
-1988 B
-1969
-1989 B
-1995 B
-1981 B
-1970 B
-2000 B
-1973
-1991 B
-1978
-1977 B
-1983 B
-1971
-1993 N
-2001 B
-1979 B
-1972 B
-
-1. Juli
-10. Dezember
-14. April
-4. April
-14. September
+1972
 2. April
-26. November
-29. August
-15. Februar
-18. April
-19. März
-25. Juli
-7. Juli
-20. Oktober
-6. Dezember
-13. August
-29. September
-12. Februar
-14. Juni
-18. Dezember
-4. Dezember
-15. Dezember
-24. August
-25. Dezember
-1. August
-20. Januar
-22. Juni
-5. Februar
+1971
+11. September 1970
+14. Januar
+1970 B
+4. Januar
+1979 B
+16. Juni
+1994 B
 2. Januar
-16. August
-5. Dezember
-20. September
-28. Mai
-4. Oktober
-21. August
-11. Februar
+1974 B
+28. August
+1978 B
+31. Mai
+1971
+17. November 1970
+18. Januar
+1994 B
+20. Dezember 1972 B
+26. April
+1984 B
+8. April
+1987 B
+22. Juli
+1975 B
+7. September 1976
+15. Mai
+1974 B
+28. Juni
+1976 B
+14. November 1975
+16. März
+1970 B
+19. September 1969
 18. Oktober
-7. August
-20. Mai
-8. Oktober
-13. Mai
-25. Februar
-21. Januar
+1968
+16. September 1983 B
+26. Mai
+1970
+26. September 1986 B
+3. Mai
+1973 B
+22. Oktober
+1996 B
+24. März
+1988 B
+7. November 1969
+4. Oktober
+1989 B
+18. Mai
+1995 B
+6. August
+1981 B
+22. Juni
+1970 B
+28. Februar
+2000 B
+6. Juli
+1973
+23. Mai
+1991 B
+13. November 1978
+20. Juli
+1977 B
+9. Mai
+1983 B
+19. Februar
+1971
+5. Oktober
+1993 N
+12. Februar
+2001 B
 
+31. März
+1994
+10. Oktober
+1970
+1. Juli
 1971
+10. Dezember 1970
+14. April
 1970
-1970
+4. April
 1979
-1994
+14. September 1994
+2. April
 1974
-1978
+26. November 1978
+29. August
 1971
+15. Februar
 1971
+18. April
 1994
+19. März
 1973
+25. Juli
 1984
+7. Juli
 1987
+20. Oktober
 1975
-1976
+6. Dezember 1976
+13. August
 1974
+29. September 1976
+12. Februar
 1976
-1976
+14. Juni
 1970
-1969
-1969
-1983
+18. Dezember 1969
+4. Dezember 1969
+15. Dezember 1983
+24. August
 1970
-1986
+25. Dezember 1986
+1. August
 1973
+20. Januar
 1997
+22. Juni
 1988
+5. Februar
 1970
+2. Januar
 1990
+16. August
 1995
-1981
-1970
+5. Dezember 1981
+20. September 1970
+28. Mai
 2000
+4. Oktober
 1973
+21. August
 1991
+11. Februar
 1979
+18. Oktober
 1977
+7. August
 1983
+20. Mai
 1971
+8. Oktober
 1991
+13. Mai
 2001
-1980
-1973
 11
 
 0.748.710.1
@@ -884,8 +844,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+In-Kraft-Treten
+
+Kuwait*
+Laos
 Lesotho
 Lettland
 Libanon
@@ -913,10 +878,10 @@ Mosambik*
 Myanmar
 Nauru
 Nepal
-Neuseeland*
-Cook-Inseln
+Neuseeland
 Nicaragua
 Niederlande*
+Aruba
 Niederländische Antillen
 Niger
 Nigeria
@@ -928,423 +893,368 @@ Palau
 Panama
 Papua-Neuguinea*
 Paraguay
-Peru*
-Philippinen
 
+27. November 1979 B
+23. Oktober
+1972 B
 28. April
+1972 B
 10. Juni
+1997 B
 11. Juni
+1974 B
 10. März
-21. Juni
-26. Februar
-21. November
-21. September
-2. Dezember
-28. Dezember
-5. März
-28. September
-31. Mai
-28. Juni
-21. Oktober
-15. Mai
-30. Juni
-5. April
-30. August
-18. März
-20. Juni
-2. Juni
-24. Juli
-6. Januar
-23. Mai
-17. Mai
-15. Januar
-12. Februar
-13. August
-24. August
-14. November
-
-1972 B
-1997 B
-1974 B
 2003
+21. Juni
 1972 B
+26. Februar
 2001 B
-1996 B
-1972 B
-1969
-1972 B
+21. November 1996 B
+21. September 1972 B
+2. Dezember 1969
+28. Dezember 1972 B
+5. März
 1985 B
-1987 B
+28. September 1987 B
+31. Mai
 1971 B
+28. Juni
 1991 B
+21. Oktober
 1975 B
+15. Mai
 1989 B
+30. Juni
 1977 B
+5. April
 1983 B
+30. August
 1994 N
+18. März
 1969
+20. Juni
 1997 B
+2. Juni
 1983 B
+24. Juli
 1990 B
+6. Januar
 2003 B
+23. Mai
 1996 B
+17. Mai
 1984 B
+15. Januar
 1979 B
+12. Februar
 1974 B
-1986 B
+24. August
 1973 B
-1969
-
+14. November 1969
+30. Dezember 1985
+4. Juni
+1974
 27. Juni
-7. April
-17. Januar
-9. Februar
-7. Februar
-11. September
-12. Oktober
-16. November
-6. November
-9. August
-12. Mai
-26. November
-
 1969
+7. April
 1970
+17. Januar
 1967
+9. Februar
 1977 B
+7. Februar
 1974 B
-1973
+11. September 1973
+12. Oktober
 1995 B
-1970
-1975 N
+16. November 1970
+6. November 1975 N
+9. August
 1971 B
-1978 B
-1965
+
+25. Februar
+1980
+21. Januar
+1973
+27. Juli
+1972
+8. September 1997
+9. September 1974
+8. Juni
+2003
+19. September 1972
+27. Mai
+2001
+19. Februar
+1997
+20. Dezember 1972
+2. März
+1970
+28. März
+1973
+3. Juni
+1985
+27. Dezember 1987
+29. August
+1971
+26. September 1991
+19. Januar
+1976
+13. August
+1989
+28. September 1977
+4. Juli
+1983
+17. September 1991
+4. Dezember 1969
+18. September 1997
+31. August
+1983
+22. Oktober
+1990
+6. April
+2003
+21. August
+1996
+15. August
+1984
+15. April
+1979
+13. Mai
+1974
+22. November 1973
+12. Februar
+1970
+1. Januar
+1986
+2. September 1974
+4. Dezember 1969
+6. Juli
+1970
+4. Dezember 1969
+10. Mai
+1977
+8. Mai
+1974
+10. Dezember 1973
+10. Januar
+1996
+14. Februar
+1971
+16. September 1975
+7. November 1971
 
 12
 
-In-Kraft-Treten
-
-27. Juli
-8. September
-9. September
-8. Juni
-19. September
-27. Mai
-19. Februar
-20. Dezember
-2. März
-28. März
-3. Juni
-27. Dezember
-29. August
-26. September
-19. Januar
-13. August
-28. September
-4. Juli
-17. September
-4. Dezember
-18. September
-31. August
-22. Oktober
-6. April
-21. August
-15. August
-15. April
-13. Mai
-11. November
-22. November
-12. Februar
-2. September
-4. Dezember
-6. Juli
-4. Dezember
-10. Mai
-8. Mai
-10. Dezember
-10. Januar
-14. Februar
-16. September
-7. November
-10. August
-4. Dezember
-
-1972
-1997
-1974
-2003
-1972
-2001
-1997
-1972
-1970
-1973
-1985
-1987
-1971
-1991
-1976
-1989
-1977
-1983
-1991
-1969
-1997
-1983
-1990
-2003
-1996
-1984
-1979
-1974
-1986
-1973
-1970
-1974
-1969
-1970
-1969
-1977
-1974
-1973
-1996
-1971
-1975
-1971
-1978
-1969
-
 Strafbare und bestimmte andere an Bord von Luftfahrzeugen
 begangene Handlungen - Abk.
+
+0.748.710.1
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
-
-Polen
-19. März
-Portugal
-25. November
-Ruanda
-17. Mai
-Rumänien*
-15. Februar
-Russland*
-3. Februar
-Salomoninseln
-23. März
-Sambia
-14. September
-Samoa
-9. Juli
-Saudi-Arabien
-21. November
-Schweden
-17. Januar
-Schweiz
-21. Dezember
-Senegal
-9. März
-Serbien und Montenegro
-6. September
-Seychellen
-4. Januar
-Sierra Leone
-9. November
-Simbabwe
-8. März
-Singapur
-1. März
-Slowakei
-20. März
-Slowenien
-18. Dezember
-Spanien
-1. Oktober
-Sri Lanka
-30. Mai
-St. Lucia
-31. Oktober
-St. Vincent und die Grenadinen 18. November
-Südafrika*
-26. Mai
-Sudan
-25. Mai
-Suriname
-10. September
-Swasiland
-15. November
-Syrien*
-31. Juli
-Tadschikistan
-20. März
-Tansania
-12. August
-Thailand
-6. März
-Togo
-26. Juli
-Tonga
-13. Februar
-Trinidad und Tobago
-9. Februar
-Tschad
-30. Juni
-Tschechische Republik
-25. März
-Tunesien*
-25. Februar
-Türkei
-17. Dezember
-Turkmenistan
-30. Juni
-Uganda
-25. Juni
-Ukraine*
-29. Februar
-Ungarn
-3. Dezember
-Uruguay
-26. Januar
-
-0.748.710.1
+Nachfolgeerklärung
+(N)
 
 In-Kraft-Treten
 
-1971 B
-1964
-1971 B
-1974 B
-1988 B
-1982 N
-1971 B
-1998 B
-1969
-1967
-1970
-1972
-2001 N
-1979 B
-1970 B
-1989 B
-1971 B
-1995 N
-1992 N
-1969
+Peru*
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien*
+Russland*
+St. Lucia
+St. Vincent und die Grenadinen
+Salomoninseln
+Sambia
+Samoa
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien und Montenegro
+Seychellen
+Sierra Leone
+Simbabwe
+Singapur
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+Südafrika*
+Sudan
+Suriname
+Swasiland
+Syrien*
+Tadschikistan
+Tansania
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien*
+Türkei
+Turkmenistan
+Uganda
+Ukraine*
+
+12. Mai
 1978 B
-1983 B
-1991 B
-1972 B
-2000 B
-1979 N
-1999 B
-1980 B
-1996 B
-1983 B
-1972 B
+26. November 1965
+19. März
 1971 B
-2002 B
-1972 B
-1970 B
-1993 N
-1975 B
-1975 B
-1999 B
-1982 B
+25. November 1964
+17. Mai
+1971 B
+15. Februar
+1974 B
+3. Februar
 1988 B
-1970 B
-1977 B
-
-17. Juni
-4. Dezember
-15. August
-16. Mai
-3. Mai
-7. Juli
-13. Dezember
-7. Oktober
-19. Februar
-4. Dezember
-21. März
-7. Juni
-27. April
-4. April
-7. Februar
-6. Juni
+31. Oktober
+1983 B
+18. November 1991 B
+23. März
+1982 N
+14. September 1971 B
+9. Juli
+1998 B
+21. November 1969
+17. Januar
+1967
+21. Dezember 1970
+9. März
+1972
+6. September 2001 N
+4. Januar
+1979 B
+9. November 1970 B
+8. März
+1989 B
+1. März
+1971 B
+20. März
+1995 N
+18. Dezember 1992 N
+1. Oktober
+1969
 30. Mai
-1. Januar
-25. Juni
-30. Dezember
-28. August
-29. Januar
-16. Februar
-24. August
-23. August
-25. November
-13. Februar
-29. Oktober
-18. Juni
-10. November
-4. Juni
-24. Oktober
-14. Mai
-9. Mai
-28. September
-1. Januar
+1978 B
 26. Mai
-16. März
-28. September
-23. September
-29. Mai
-3. März
-26. April
+1972 B
+25. Mai
+2000 B
+10. September 1979 N
+15. November 1999 B
+31. Juli
+1980 B
+20. März
+1996 B
+12. August
+1983 B
+6. März
+1972 B
+26. Juli
+1971 B
+13. Februar
+2002 B
+9. Februar
+1972 B
+30. Juni
+1970 B
+25. März
+1993 N
+25. Februar
+1975 B
+17. Dezember 1975 B
+30. Juni
+1999 B
+25. Juni
+1982 B
+29. Februar
+1988 B
 
+10. August
+1978
+4. Dezember 1969
+17. Juni
 1971
-1969
+4. Dezember 1969
+15. August
 1971
+16. Mai
 1974
+3. Mai
 1988
-1978
-1971
-1998
-1970
-1969
-1971
-1972
-2002
-1979
-1971
-1989
-1971
-1993
-1991
-1969
-1978
+29. Januar
 1984
+16. Februar
 1992
-1972
-2000
-1975
-2000
-1980
-1996
-1983
-1972
-1971
-2002
-1972
+7. Juli
+1978
+13. Dezember 1971
+7. Oktober
+1998
+19. Februar
 1970
-1993
-1975
-1976
-1999
-1982
-1988
+4. Dezember 1969
+21. März
 1971
-1977
+7. Juni
+1972
+27. April
+2002
+4. April
+1979
+7. Februar
+1971
+6. Juni
+1989
+30. Mai
+1971
+1. Januar
+1993
+25. Juni
+1991
+30. Dezember 1969
+28. August
+1978
+24. August
+1972
+23. August
+2000
+25. November 1975
+13. Februar
+2000
+29. Oktober
+1980
+18. Juni
+1996
+10. November 1983
+4. Juni
+1972
+24. Oktober
+1971
+14. Mai
+2002
+9. Mai
+1972
+28. September 1970
+1. Januar
+1993
+26. Mai
+1975
+16. März
+1976
+28. September 1999
+23. September 1982
+29. Mai
+1988
 13
 
 0.748.710.1
@@ -1355,12 +1265,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+In-Kraft-Treten
+
+Ungarn
+Uruguay
 Usbekistan
 Vanuatu
 Venezuela*
-Vereinigte Arabische Emirate
+Vereinigte Arabische Emirate*
 Vereinigte Staaten
 Vereinigtes Königreich*
 Anguilla
@@ -1368,65 +1283,66 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+3. Dezember 1970 B
+26. Januar
+1977 B
 31. Juli
+1995 B
 31. Januar
+1989 B
 4. Februar
+1983
 16. April
-5. September
-29. November
-1. Dezember
+1981 B
+5. September 1969
+29. November 1968
+1. Dezember 1982
 10. Oktober
+1979 B
 11. Juni
+1991 B
 31. Mai
+1972 B
+
+3. März
+1971
+26. April
+1977
+29. Oktober
+1995
+1. Mai
+1989
+5. Mai
+1983
+15. Juli
+1981
+4. Dezember 1969
+4. Dezember 1969
+1. Dezember 1982
+8. Januar
+1980
+9. September 1991
+29. August
+1972
 
 *
 
 a
 
+b
+
 14
-
-In-Kraft-Treten
-
-1995 B
-1989 B
-1983
-1981 B
-1969
-1968
-1982
-1979 B
-1991 B
-1972 B
-
-29. Oktober
-1. Mai
-5. Mai
-15. Juli
-4. Dezember
-4. Dezember
-1. Dezember
-8. Januar
-9. September
-29. August
-
-1995
-1989
-1983
-1981
-1969
-1969
-1982
-1980
-1991
-1972
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internet-Seite der Internationalen Zivilluftfahrtsorganisation:
 http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 4. Dez. 1969 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
+Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Vom 7. Juli 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
+Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
+Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
+der chinesischen Erklärung vom 6. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999
+auch in der SAR Macau anwendbar.
