@@ -4,8 +4,8 @@ sr: "0.748.710.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/312_316_316"
 title: "Convenzione del 14 settembre 1963 concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili"
 lang: "it"
-version: "2004-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20040909/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20040909-it-pdf-a.pdf"
+version: "2005-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20050914/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20050914-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 9 ottobre 19702
 Ratificata dalla Svizzera con strumento depositato il 21 dicembre 1970
 Entrata in vigore per la Svizzera il 21 marzo 1971
 
-(Stato 5 aprile 2005)
+(Stato 15 novembre 2005)
 
 Gli Stati partecipanti alla presente convenzione, hanno convenuto le disposizioni
 seguenti:
@@ -411,7 +411,7 @@ membri dell’organizzazione delle Nazioni Unite o di una loro istituzione speci
 
 Aviazione
 
-Campo di applicazione il 9 settembre 2004
+Campo di applicazione il 14 settembre 2005
 Stati partecipanti
 
 Ratifica
@@ -455,11 +455,11 @@ Ciad
 Cile
 Cina*
 Hong Kong* a
+Macao* b
 Cipro
 Colombia
 Comore
 Congo (Brazzaville)
-Congo (Kinshasa)
 
 15 aprile
 1° dicembre
@@ -497,11 +497,11 @@ Congo (Kinshasa)
 24 gennaio
 14 novembre
 5 giugno
+6 dicembre
 31 maggio
 6 luglio
 23 maggio
 13 novembre
-20 luglio
 
 10
 
@@ -543,11 +543,11 @@ Entrata in vigore
 1974 A
 1978 A
 1997
+1999
 1972 A
 1973
 1991 A
 1978
-1977 A
 
 14 luglio
 1° marzo
@@ -585,11 +585,11 @@ Entrata in vigore
 24 aprile
 12 febbraio
 1° luglio
+20 dicembre
 29 agosto
 4 ottobre
 21 agosto
 11 febbraio
-18 ottobre
 
 1977
 1998
@@ -627,11 +627,11 @@ Entrata in vigore
 1974
 1979
 1997
+1999
 1972
 1973
 1991
 1979
-1977
 
 Infrazioni e taluni altri atti commessi a bordo di aeromobili - Conv.
 
@@ -642,12 +642,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Congo (Kinshasa)
 Corea (Nord)*
 Corea (Sud)
 Costa Rica
 Croazia
 Cuba*
-Côte d'Ivoire
+Côte d’Ivoire
 Danimarca
 Ecuador
 Egitto*
@@ -682,10 +683,10 @@ Iran
 Iraq
 Irlanda
 Islanda
+Isole Cook
 Isole Marshall
-Israele
-Italia
 
+20 luglio
 9 maggio
 19 febbraio
 24 ottobre
@@ -726,14 +727,14 @@ Italia
 15 maggio
 14 novembre
 16 marzo
+12 aprile
 15 maggio
-19 settembre
-18 ottobre
 
 0.748.710.1
 
 Entrata in vigore
 
+1977 A
 1983 A
 1971
 1972 A
@@ -747,7 +748,7 @@ Entrata in vigore
 1981 A
 1993 A
 1979 A
-1972
+1972 S
 1965
 1971
 1970
@@ -774,10 +775,10 @@ Entrata in vigore
 1974 A
 1975
 1970 A
+2005 A
 1989 A
-1969
-1968
 
+18 ottobre
 7 agosto
 20 maggio
 22 gennaio
@@ -818,10 +819,10 @@ Entrata in vigore
 13 agosto
 12 febbraio
 14 giugno
+11 luglio
 13 agosto
-18 dicembre
-4 dicembre
 
+1977
 1983
 1971
 1973
@@ -862,9 +863,8 @@ Entrata in vigore
 1974
 1976
 1970
+2005
 1989
-1969
-1969
 
 11
 
@@ -879,6 +879,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Israele
+Italia
 Kazakstan
 Kenya
 Kirghizistan
@@ -914,15 +916,15 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelanda*
-Isole Cook
+Nuova Zelanda
 Oman*
 Paesi Bassi*
 Antille olandesi
 Aruba
 Pakistan
-Palau
 
+19 settembre
+18 ottobre
 18 maggio
 22 giugno
 28 febbraio
@@ -959,10 +961,18 @@ Palau
 7 aprile
 17 gennaio
 12 febbraio
-13 agosto
 9 febbraio
 14 novembre
+4 giugno
+30 dicembre
+11 settembre
 
+12
+
+Entrata in vigore
+
+1969
+1968
 1995 A
 1970 A
 2000 A
@@ -999,10 +1009,14 @@ Palau
 1970
 1967
 1974 A
-1986 A
 1977 A
 1969
+1974
+1985
+1973
 
+18 dicembre
+4 dicembre
 16 agosto
 20 settembre
 28 maggio
@@ -1039,10 +1053,14 @@ Palau
 6 luglio
 4 dicembre
 13 maggio
-11 novembre
 10 maggio
 12 febbraio
+2 settembre
+1° gennaio
+10 dicembre
 
+1969
+1969
 1995
 1970
 2000
@@ -1079,27 +1097,11 @@ Palau
 1970
 1969
 1974
-1986
 1977
 1970
-
-11 settembre
-12 ottobre
-
-1973
-1995 A
-
-2 settembre
-10 dicembre
-10 gennaio
-
 1974
+1986
 1973
-1996
-
-12
-
-Entrata in vigore
 
 Infrazioni e taluni altri atti commessi a bordo di aeromobili - Conv.
 
@@ -1110,6 +1112,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Palau
 Panama
 Papua Nuova Guinea*
 Paraguay
@@ -1117,7 +1120,7 @@ Perù*
 Polonia
 Portogallo
 Qatar
-Regno Unito
+Regno Unito*
 Anguilla
 Rep. Centrafricana
 Repubblica Ceca
@@ -1152,8 +1155,8 @@ Thailandia
 Togo
 Tonga
 Trinidad e Tobago
-Tunisia*
 
+12 ottobre
 16 novembre
 6 novembre
 9 agosto
@@ -1196,12 +1199,12 @@ Tunisia*
 26 luglio
 13 febbraio
 9 febbraio
-25 febbraio
 
 0.748.710.1
 
 Entrata in vigore
 
+1995 A
 1970
 1975 S
 1971 A
@@ -1244,8 +1247,8 @@ Entrata in vigore
 1971 A
 2002 A
 1972 A
-1975 A
 
+10 gennaio
 14 febbraio
 16 settembre
 7 novembre
@@ -1288,8 +1291,8 @@ Entrata in vigore
 24 ottobre
 14 maggio
 9 maggio
-26 maggio
 
+1996
 1971
 1975
 1971
@@ -1311,7 +1314,7 @@ Entrata in vigore
 1998
 1979
 1972
-2002
+1992
 1971
 1971
 1980
@@ -1332,7 +1335,6 @@ Entrata in vigore
 1971
 2002
 1972
-1975
 
 13
 
@@ -1347,6 +1349,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Tunisia*
 Turchia
 Turkmenistan
 Ucraina*
@@ -1361,6 +1364,7 @@ Yemen
 Zambia
 Zimbabwe
 
+25 febbraio
 17 dicembre
 30 giugno
 29 febbraio
@@ -1378,6 +1382,7 @@ Zimbabwe
 Entrata in vigore
 
 1975 A
+1975 A
 1999 A
 1988 A
 1982 A
@@ -1391,6 +1396,7 @@ Entrata in vigore
 1971 A
 1989 A
 
+26 maggio
 16 marzo
 28 settembre
 29 maggio
@@ -1405,6 +1411,7 @@ Entrata in vigore
 13 dicembre
 6 giugno
 
+1975
 1976
 1999
 1988
@@ -1426,6 +1433,11 @@ del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 300
 a Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della
 Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è
 applicabile anche alla RAS Hong Kong dal 1° lug. 1997.
+b Dal 7 lug. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione
+d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione
+amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
+cinese del 6 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal
+20 dic. 1999.
 *
 
 14
