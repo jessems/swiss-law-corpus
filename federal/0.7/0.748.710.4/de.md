@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Übereinkommen vom 1. März 1991 über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens (mit Anhang)"
 lang: "de"
-version: "2005-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20050219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20050219-de-pdf-a.pdf"
+version: "2005-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20050915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20050915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19942
 Ratifikationsurkunde von der Schweiz hinterlegt am 3. April 1995
 In Kraft getreten für die Schweiz am 21. Juni 1998
 
-(Stand am 5. April 2005)
+(Stand am 15. November 2005)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bewusstsein der Folgen terroristischer Handlungen für die internationale Sicherheit,
@@ -401,7 +401,8 @@ C2H4(NO3)2
 
 0,2 % Massengehalt
 
-2,3-Dimethyl-2,3-dinitrobutan (DMNB)
+2,3-Dimethyl-2,3-dinitrobutan
+(DMNB)
 
 C6H12(NO2)2
 
@@ -435,7 +436,7 @@ Jeder Sprengstoff, der als Ergebnis seiner üblichen Herstellung einen der aufge
 
 Luftfahrt
 
-Geltungsbereich am 18. Februar 2005
+Geltungsbereich am 15. September 2005
 Vertragsstaaten
 
 Ratifikation
@@ -450,9 +451,11 @@ Algerien* a
 Argentinienb
 Aserbaidschana
 Bahraina
+Bangladescha
 Barbadosa
 Belarusa
 Benina
+Bhutana
 Boliviena
 Bosnien und Herzegowinab
 Botswanaa
@@ -460,8 +463,9 @@ Brasilien* b
 Bulgarienb
 Burkina Fasoa
 Chilea
-China-Hongkong* a
-Dänemark* a
+China
+Hongkonga c
+Dänemarka d
 Deutschlandb
 Dschibutia
 Ecuadora
@@ -479,17 +483,15 @@ Guatemalaa
 Guineaa
 Honduras* a
 Indien* b
+Irlanda
 Islanda
-Italiena
-Japanb
-Jordaniena
-Kameruna
-Kanadab
 
-1. Oktober 2003
+1. Oktober
+2003
 19. Juli
 1993
-20. Oktober 2004 B
+20. Oktober
+2004 B
 14. November 1996 B
 8. März
 1999
@@ -497,25 +499,63 @@ Kanadab
 2000 B
 30. Januar
 1996 B
+16. August
+2005 B
 12. September 2002 B
 1. Februar
 2002
 30. März
 2004 B
+26. August
+2005 B
 1. Februar
 2002
 3. Mai
 2004 B
 19. September 2000 B
-4. Oktober 2001
+4. Oktober
+2001
 8. September 1999
 7. Juli
 2004 B
 2. August
 2000
+
+30. November 2003
+21. Juni
+1998
+19. Dezember 2004
+21. Juni
+1998
+7. Mai
+1999
+2. September 2000
+21. Juni
+1998
+15. Oktober
+2005
+11. November 2002
+7. April
+2002
+29. Mai
+2004
+25. Oktober
+2005
+2. April
+2002
+2. Juli
+2004
+18. November 2000
+3. Dezember 2001
+7. November 1999
+5. September 2004
+1. Oktober
+2000
+
 22. März
 2001
-5. Oktober 1998
+5. Oktober
+1998
 17. Dezember 1998
 11. Juni
 2004 B
@@ -543,41 +583,11 @@ Kanadab
 18. Februar
 2004
 16. November 1999 B
+15. Juli
+2003 B
 24. Mai
 2002 B
-26. September 2002 B
-26. September 1997 B
-23. Mai
-1996
-3. Juni
-1998 B
-29. November 1996
 
-30. November 2003
-21. Juni
-1998
-19. Dezember 2004
-21. Juni
-1998
-7. Mai
-1999
-2. September 2000
-21. Juni
-1998
-11. November 2002
-7. April
-2002
-29. Mai
-2004
-2. April
-2002
-2. Juli
-2004
-18. November 2000
-3. Dezember 2001
-7. November 1999
-5. September 2004
-1. Oktober 2000
 1. Juli
 1997
 4. Dezember 1998
@@ -615,17 +625,9 @@ Kanadab
 2004
 15. Januar
 2000
+13. September 2003
 23. Juli
 2002
-25. November 2002
-21. Juni
-1998
-21. Juni
-1998
-2. August
-1998
-21. Juni
-1998
 
 10
 
@@ -640,12 +642,19 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Italiena
+Jamaikaa
+Japanb
+Jordaniena
+Kameruna
+Kanadab
 Kap Verdea
 Kasachstana
 Katara
 Keniaa
 Kirgisistana
 Korea (Süd-)* b
+Kroatien
 Kuba* a
 Kuwaita
 Lettlanda
@@ -665,27 +674,26 @@ Moldaua
 Monacoa
 Mongoleia
 Myanmar* a
-Neuseelanda
+Neuseelanda e
 Niederlandea
 Nigeriaa
 Norwegenb
 Omana
 Österreichb
 Palaua
-Paraguaya
 Panamaa
-Peru*
-Philippinena
-Portugala
-Rumäniena
-Sambiaa
-Samoaa
-Saudi-Arabien* a
-Schweizb
-Senegala
-Seychellena
-Singapura
+Paraguaya
+Peru* a
 
+26. September 2002 B
+18. August
+2005 B
+26. September 1997 B
+23. Mai
+1996
+3. Juni
+1998 B
+29. November 1996
 4. November 2002 B
 18. Mai
 1995 B
@@ -695,6 +703,8 @@ Singapura
 2000 B
 2. Januar
 2002
+24. Februar
+2005 B
 30. November 2001 B
 18. März
 1996
@@ -732,29 +742,22 @@ Singapura
 31. Mai
 1999
 30. November 2001 B
-15. Oktober 2004 B
 12. April
 1996 B
+15. Oktober 2004 B
 7. Februar
 1996
-17. Dezember 2003
-9. Oktober 2002 B
-21. September 1998 B
-31. Mai
-1995 B
-9. Juli
-1998 B
-11. Juli
-1996 B
-3. April
-1995
-11. Februar
-2004
-14. August
-2003 B
-20. Januar
-2003 B
 
+25. November 2002
+17. Oktober 2005
+21. Juni
+1998
+21. Juni
+1998
+2. August
+1998
+21. Juni
+1998
 3. Januar
 2003
 21. Juni
@@ -765,6 +768,8 @@ Singapura
 12. September 2000
 3. März
 2002
+25. April
+2005
 29. Januar
 2002
 21. Juni
@@ -811,27 +816,12 @@ Singapura
 1999
 29. Januar
 2002
+21. Juni
+1998
 14. Dezember 2004
 21. Juni
 1998
-21. Juni
-1998
-15. Februar
-2004
-8. Dezember 2002
-20. November 1998
-21. Juni
-1998
-7. September 1998
-21. Juni
-1998
-21. Juni
-1998
-11. April
-2004
-13. Oktober 2003
-21. März
-2003
+
 11
 
 0.748.710.4
@@ -845,11 +835,21 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Philippinena
+Portugala
+Rumäniena
+St. Kitts und Nevisa
+Sambiaa
+Samoaa
+Saudi-Arabien* a
+Schweizb
+Senegala
+Seychellena
+Singapura
 Slowakeib
 Sloweniena
 Spanienb
 Sri Lankaa
-St. Kitts und Nevisa
 Südafrikab
 Sudana
 Surinamea
@@ -861,7 +861,8 @@ Tongaa
 Trinidad und Tobagoa
 Tschechische Republikb
 Tunesiena
-Türkei* a
+Türkei*
+Turkmenistana
 Ugandaa
 Ukrainea
 Ungarna
@@ -875,10 +876,26 @@ Falklandinseln
 Guernsey
 Insel Man
 Jersey
-Kaimaninseln
-Montserrat
-Zyperna
 
+17. Dezember 2003
+9. Oktober 2002 B
+21. September 1998 B
+9. Mai
+2002 B
+31. Mai
+1995 B
+9. Juli
+1998 B
+11. Juli
+1996 B
+3. April
+1995
+11. Februar
+2004
+14. August
+2003 B
+20. Januar
+2003 B
 20. März
 1995 N
 5. Juni
@@ -886,8 +903,6 @@ Zyperna
 31. Mai
 1994
 11. Oktober 2001 B
-9. Mai
-2002 B
 1. Dezember 1999 B
 25. Mai
 2000 B
@@ -908,6 +923,8 @@ Zyperna
 28. Mai
 1997 B
 14. Dezember 1994
+14. Januar
+2005 B
 2. Juli
 2004 B
 18. März
@@ -932,12 +949,25 @@ Zyperna
 1999
 31. August
 1999
-31. August
-1999
-31. August
-1999
-20. September 2002 B
 
+15. Februar
+2004
+8. Dezember 2002
+20. November 1998
+8. Juli
+2002
+21. Juni
+1998
+7. September 1998
+21. Juni
+1998
+21. Juni
+1998
+11. April
+2004
+13. Oktober 2003
+21. März
+2003
 21. Juni
 1998
 4. August
@@ -945,8 +975,6 @@ Zyperna
 21. Juni
 1998
 10. Dezember 2001
-8. Juli
-2002
 30. Januar
 2000
 24. Juli
@@ -969,6 +997,8 @@ Zyperna
 1998
 21. Juni
 1998
+16. März
+2005
 31. August
 2004
 17. Mai
@@ -991,6 +1021,30 @@ Zyperna
 30. Oktober 1999
 30. Oktober 1999
 30. Oktober 1999
+
+12
+
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+
+0.748.710.4
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
+
+Kaimaninseln
+Montserrat
+Zyperna
+
+31. August
+1999
+31. August
+1999
+20. September 2002 B
+
 30. Oktober 1999
 30. Oktober 1999
 19. November 2002
@@ -999,14 +1053,28 @@ Zyperna
 
 a
 b
-
-12
+c
+d
+e
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internet-Seite der Internationalen Zivilluftfahrtsorganisation:
-http://www.icao.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden.
 Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er nicht ein
 Herstellerstaat ist.
 Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er ein
 Herstellerstaat ist.
+Aufgrund einer Erklärung der Volksrepublik China vom 22. März 2001 ist das Übereink.
+seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar.
+Das Übereink. gilt nicht für die Färöer.
+Das Übereink. gilt nicht für Tokelau.
+
+13
+
+0.748.710.4
+
+14
+
+Luftfahrt
