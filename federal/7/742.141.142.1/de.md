@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/655"
 title: "Verordnung des UVEK vom 30. Oktober 2003 über die Zulassung von Triebfahrzeugführenden der Eisenbahnen (VTE)"
 short: "VTE"
 lang: "de"
-version: "2003-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/655/20031214/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-655-20031214-de-pdf-a.pdf"
+version: "2005-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/655/20050915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-655-20050915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK
 über die Zulassung zum Führen von Triebfahrzeugen
 der Eisenbahnen
 (VTE)
-vom 30. Oktober 2003 (Stand am 16. Dezember 2003)
+vom 30. Oktober 2003 (Stand am 13. September 2005)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -65,8 +65,8 @@ Schienenfahrzeug mit direkter oder indirekter Bedienungseinrichtung und direktem
 b.
 
 Triebfahrzeugführer Person, die ein Triebfahrzeug einer Eisenbahn direkt
-oder indirekt führt;
 oder -führerin:
+oder indirekt führt;
 
 AS 2003 4355
 1
@@ -120,7 +120,6 @@ beträgt sechs Jahre.
 2 Sie beginnt im Zeitpunkt der letzten bestandenen Fähigkeitsprüfung oder periodi-
 
 schen Prüfung.
-
 3 Die Gültigkeit der Ausweise erlischt, sobald der Inhaber oder die Inhaberin das
 
 65. Altersjahr vollendet hat. Auf Antrag eines Prüfungsexperten oder einer Prüfungsexpertin kann das Bundesamt eine Verlängerung bis höchstens zum vollendeten 70. Altersjahr bewilligen. Triebfahrzeugführer und -führerinnen sind ab dem
@@ -132,9 +131,10 @@ Ausweistragpflicht
 
 Der Ausweis muss während der ausweispflichtigen Tätigkeit mitgeführt werden. Die
 ausweispflichtige Person muss zur eindeutigen Identifikation einen weiteren Ausweis mitführen. Anerkannt werden:
-a.
 
 2
+
+a.
 
 Pass;
 
@@ -168,7 +168,7 @@ a.
 Kategorie A:
 
 zum Ausführen von Rangierbewegungen mit einer Höchstgeschwindigkeit von 40 km/h in Bahnhöfen, ohne diese
-vollständig zu verlassen, und auf einem gesperrten Strekkengleis;
+vollständig zu verlassen, und auf einem gesperrten Streckengleis;
 
 b.
 
@@ -209,7 +209,7 @@ a.
 Kategorie A:
 
 zum Ausführen von Rangierbewegungen mit einer Höchstgeschwindigkeit von 40 km/h in Bahnhöfen, ohne diese
-vollständig zu verlassen, und auf einem gesperrten Strekkengleis;
+vollständig zu verlassen, und auf einem gesperrten Streckengleis;
 
 b.
 
@@ -293,7 +293,9 @@ d.
 
 den vorgesehenen Eintrag im Ausweis, der auch das Einsatzgebiet beinhaltet.
 
-3 Es muss dem Bundesamt spätestens einen Monat vor Ausbildungsbeginn vorliegen.
+3 Es muss dem Bundesamt spätestens einen Monat vor Ausbildungsbeginn vorlie-
+
+gen.
 4 Ausweise der Kategorien nach Absatz 1 berechtigen auch zum fahrdienstlichen
 
 Begleiten, insbesondere zum Pilotieren.
@@ -385,6 +387,7 @@ Erweiterungen und Einschränkungen
 Bundesamt kann Erweiterungen und Einschränkungen der vorstehenden
 Kategorien vorsehen, wenn die betrieblichen oder fahrdienstlichen Erfordernisse
 dies bedingen.
+
 2 Eine Erweiterung oder Einschränkung ist im Ausweis einzutragen.
 
 Art. 15
@@ -423,9 +426,9 @@ e.
 
 die zu erbringende Mindestfahrpraxis.
 
-3 Die
+3 Die Spezialkategorie muss spätestens einen Monat vor Ausbildungsbeginn bean-
 
-Spezialkategorie muss spätestens einen Monat vor Ausbildungsbeginn beantragt werden.
+tragt werden.
 
 3. Abschnitt: Form und Inhalte
 Art. 16
@@ -452,9 +455,6 @@ und -führerinnen
 
 Die Ausweise für Lok- und Strassenbahnführer und -führerinnen enthalten folgende
 Einträge:
-
-6
-
 a.
 
 Personalien;
@@ -481,11 +481,7 @@ f.
 
 Ort, Datum und Unterschrift der ausstellenden Stelle.
 
-Zulassung zum Führen von Triebfahrzeugen
-
 Art. 18
-
-742.141.142.1
 
 Inhalt der Ausweise für die Zug- oder Rangierbegleitung
 
@@ -493,7 +489,13 @@ Die Ausweise für Zug- und Rangierbegleiter und -begleiterinnen enthalten folgen
 Einträge:
 a.
 
+6
+
 Personalien;
+
+Zulassung zum Führen von Triebfahrzeugen
+
+742.141.142.1
 
 b.
 
@@ -553,23 +555,25 @@ auf abgegrenzten Verbindungs- und Ladegleisen eines Privatareals Rangierbewegung
 
 2 Triebfahrzeugführer und -führerinnen auf den Bahnen mit einfachen Betriebsver-
 
-hältnissen nach Anhang 3 sind mit Ausnahme der Prüfungsexperten und
--expertinnen von der Ausweispflicht befreit, wenn sie ausreichende Kenntnisse der
-Schweizerischen Fahrdienstvorschriften vom 2. Juni 20033 haben, um das Triebfahrzeug sicher führen zu können.
+hältnissen nach Anhang 3 sind mit Ausnahme der Prüfungsexperten und -expertinnen von der Ausweispflicht befreit, wenn sie ausreichende Kenntnisse der
+Schweizerischen Fahrdienstvorschriften3 haben, um das Triebfahrzeug sicher führen
+zu können.4
+3 Die verantwortlichen Unternehmen instruieren und prüfen die Personen nach den
+
+Absätzen 1 und 2. Sie führen über die berechtigten Personen Verzeichnisse, die dem
+Bundesamt auf Verlangen vorzulegen sind.
+
 3
+4
 
 SR 742.173.001
+Fassung gemäss Ziff. I der V des UVEK vom 25. Aug. 2005 (AS 2005 4525).
 
 7
 
 742.141.142.1
 
 Eisenbahnen
-
-3 Die verantwortlichen Unternehmen instruieren und prüfen die Personen nach den
-
-Absätzen 1 und 2. Sie führen über die berechtigten Personen Verzeichnisse, die dem
-Bundesamt auf Verlangen vorzulegen sind.
 
 4 Für die unter Absatz 1 Buchstaben a und b genannten Personen ist ein Plan des
 
@@ -613,9 +617,6 @@ Fachliche Anforderungen
 1 Wer den obligatorischen Grundschulunterricht abgeschlossen hat, kann sich um die
 
 Ausbildung für eine der folgenden Funktionen bewerben:
-
-8
-
 a.
 
 Lokführer oder -führerin der Kategorie A oder B;
@@ -632,13 +633,17 @@ d.
 
 fahrdienstliche Zug- oder Rangierbegleitung.
 
+2 Zum Lokführer oder zur Lokführerin der Kategorie C auf Normalspurbahnen darf
+
+ausgebildet werden, wer eine mindestens dreijährige anerkannte Berufslehre abgeschlossen oder die Matura erfolgreich bestanden hat oder seit mindestens einem Jahr
+ununterbrochen beim gleichen Eisenbahnunternehmen angestellt ist.
+
+8
+
 Zulassung zum Führen von Triebfahrzeugen
 
 742.141.142.1
 
-2 Zum Lokführer oder zur Lokführerin der Kategorie C auf Normalspurbahnen darf
-ausgebildet werden, wer eine mindestens dreijährige anerkannte Berufslehre abgeschlossen oder die Matura erfolgreich bestanden hat oder seit mindestens einem Jahr
-ununterbrochen beim gleichen Eisenbahnunternehmen angestellt ist.
 3 Zum Lokführer oder zur Lokführerin der Kategorie D auf Normal- und Schmal-
 
 spurbahnen darf ausgebildet werden, wer eine mindestens dreijährige anerkannte
@@ -652,7 +657,6 @@ Medizinische Anforderungen
 1 Wer sich um die Ausbildung zum Führen oder fahrdienstlichen Begleiten von
 
 Triebfahrzeugen bewirbt, muss sich einer medizinischen Untersuchung unterziehen.
-
 2 Die medizinische Untersuchung wird durch einen Vertrauensarzt oder eine Ver-
 
 trauensärztin vorgenommen. Dieser oder diese beurteilt in eigener Verantwortung,
@@ -686,11 +690,15 @@ Psychologische Anforderungen
 1 Wer sich um die Ausbildung zum Lokführer oder zur Lokführerin der Kategorie C
 
 oder D auf Normalspur- oder Schmalspurbahnen, einer Spezialkategorie, deren
-Anforderungen mindestens denjenigen der Strassenbahnen nach Anhang 1 entprechen, oder zum Führen von Strassenbahnen bewirbt, muss sich einer psychologischen Untersuchung unterziehen.
-
+Anforderungen mindestens denjenigen der Strassenbahnen nach Anhang 1 entsprechen, oder zum Führen von Strassenbahnen bewirbt, muss sich einer psychologischen Untersuchung unterziehen.
 2 Wer sich für die Ausbildung zum Führen von Triebfahrzeugen der nicht unter
 
 Absatz 1 genannten Kategorien bewirbt, muss sich einer psychologischen Untersuchung unterziehen, wenn Zweifel an der psychologischen Tauglichkeit bestehen.
+3 Die psychologische Untersuchung wird durch einen Vertrauenspsychologen oder
+
+eine Vertrauenspsychologin vorgenommen. Dieser oder diese beurteilt in eigener
+Verantwortung, ob die untersuchte Person für psychologisch tauglich erklärt werden
+kann.
 
 9
 
@@ -698,11 +706,6 @@ Absatz 1 genannten Kategorien bewirbt, muss sich einer psychologischen Untersuch
 
 Eisenbahnen
 
-3 Die psychologische Untersuchung wird durch einen Vertrauenspsychologen oder
-
-eine Vertrauenspsychologin vorgenommen. Dieser oder diese beurteilt in eigener
-Verantwortung, ob die untersuchte Person für psychologisch tauglich erklärt werden
-kann.
 4 Sind
 
 zur Abklärung der psychologischen Tauglichkeit Spezialuntersuchungen
@@ -714,7 +717,6 @@ diese an.
 der psychologischen Tauglichkeit, insbesondere allfällige Einschränkungen, innert
 zehn Tagen nach Vorliegen aller Ergebnisse auf einem standardisierten Formular der
 untersuchten Person und dem Eisenbahnunternehmen mit.
-
 6 Die untersuchte Person verpflichtet sich, alle psychologischen Fakten wahrheitsge-
 
 treu anzugeben. Sie gibt schriftlich ihr Einverständnis, dass der Vertrauenspsychologe oder die Vertrauenspsychologin sowie die mit Spezialuntersuchungen beauftragten Psychologen psychologische oder medizinische Auskünfte über sie einholen
@@ -723,17 +725,20 @@ dürfen.
 
 geführt werden. Dies gilt sowohl bei nicht bestandenen Untersuchungen als auch bei
 Untersuchungen zum Erwerb eines Ausweises einer höheren Kategorie.
+8 Eine
 
-8 Eine nicht bestandene psychologische Untersuchung darf höchstens zweimal
+nicht bestandene psychologische Untersuchung darf höchstens zweimal
 wiederholt werden. Eine nicht bestandene Untersuchung zum Erwerb eines Ausweises einer höheren Kategorie darf höchstens einmal wiederholt werden.
-9 Eine erfolgreich absolvierte psychologische Untersuchung darf bis zum vollendeten 49. Altersjahr nicht länger als fünf Jahre und ab dem 50. Altersjahr nicht länger
+
+9 Eine erfolgreich absolvierte psychologische Untersuchung darf bis zum vollende-
+
+ten 49. Altersjahr nicht länger als fünf Jahre und ab dem 50. Altersjahr nicht länger
 als drei Jahre zurückliegen. Sie behält ihre Gültigkeit, solange die Ausbildung nicht
 abgeschlossen ist oder die ausweispflichtige Tätigkeit ausgeübt wird.
-10 Das Bundesamt kann Zeugnisse von Psychologen und Psychologinnen im Aus-
-
-land, die im betreffenden Staat zu bahnpsychologischen Untersuchungen ermächtigt
+10 Das Bundesamt kann Zeugnisse von Psychologen und Psychologinnen im Ausland, die im betreffenden Staat zu bahnpsychologischen Untersuchungen ermächtigt
 sind, anerkennen, sofern diese Untersuchungen den Richtlinien des Bundesamtes
 entsprechen.
+
 Art. 25
 
 Weitere Anforderungen
@@ -743,24 +748,22 @@ Weitere Anforderungen
 Triebfahrzeugen bewirbt, legt auf Verlangen des Bundesamts einen Auszug aus dem
 schweizerischen Zentralstrafregister vor; von ausländischen Personen kann ein
 entsprechendes Zeugnis des Heimatstaates verlangt werden.
-
 2 Das Bundesamt kann weitere Auskünfte über die sich bewerbende Person ein-
 
 holen. Diese wird bei der Bewerbung vom verantwortlichen Eisenbahnunternehmen
 darüber informiert.
-
-10
-
-Zulassung zum Führen von Triebfahrzeugen
-
 Art. 26
-
-742.141.142.1
 
 Honorare
 
 Die Honorare für die vertrauensärztlichen und vertrauenspsychologischen Untersuchungen, für allfällige Spezialuntersuchungen sowie für sämtliche Untersuchungen im Beschwerdeverfahren sind, soweit keine anders lautenden Bestimmungen
 bestehen, vom Auftraggeber oder der Auftraggeberin zu tragen.
+
+10
+
+Zulassung zum Führen von Triebfahrzeugen
+
+742.141.142.1
 
 2. Abschnitt: Ausbildungsnachweis
 Art. 27
@@ -770,14 +773,12 @@ Allgemeines
 1 Wer sich zum Lokführer oder zur Lokführerin ausbilden lassen will, benötigt einen
 
 Ausbildungsnachweis für die entsprechende Kategorie.
-2 Das
+2 Das Unternehmen stellt den Ausbildungsnachweis aus und führt ihn nach. Es stellt
 
-Eisenbahnunternehmen stellt den Ausbildungsnachweis aus und führt ihn
-nach. Es stellt dem Bundesamt eine Kopie zu.
+dem Bundesamt eine Kopie zu.5
 3 Das Bundesamt genehmigt den Ausbildungsnachweis oder lehnt ihn ab und teilt
 
-dies dem Eisenbahnunternehmen innert 30 Tagen mit.
-
+dies dem Unternehmen innert 30 Tagen mit.6
 4 Es kann die Genehmigung des Ausbildungsnachweises ablehnen, wenn zu befürch-
 
 ten ist, dass die sich bewerbende Person bei der Tätigkeit die öffentliche Ordnung
@@ -816,8 +817,9 @@ Berechtigungen
 1 Der Ausbildungsnachweis ohne zusätzlichen Eintrag berechtigt im Rahmen der
 
 Kategorie zur Mitfahrt im Führerraum.
-2 Er berechtigt gemäss dem durch Prüfungsexperten und -expertinnen vorgenommenen Eintrag:
+2 Er berechtigt gemäss dem durch Prüfungsexperten und -expertinnen vorgenomme-
 
+nen Eintrag:
 a.
 
 zum Ausführen von Lernfahrten im Rahmen der Kategorie, wenn der Eintrag «Einschulung in der Kategorie ...» vorhanden ist;
@@ -826,15 +828,23 @@ b.
 
 zum Ausführen von selbständigen Fahrten im Rahmen der Kategorie, wenn
 der Eintrag «Selbständiger Einsatz in der Kategorie ...» vorhanden ist.
+
+3 Die Ausbildenden sorgen dafür, dass die Lernfahrten gefahrlos durchgeführt wer-
+
+den und die Auszubildenden die Vorschriften nicht verletzen.
+
+5
+6
+
+Fassung gemäss Ziff. I der V des UVEK vom 25. Aug. 2005 (AS 2005 4525).
+Fassung gemäss Ziff. I der V des UVEK vom 25. Aug. 2005 (AS 2005 4525).
+
 11
 
 742.141.142.1
+Art. 30
 
 Eisenbahnen
-
-3 Die Ausbildenden sorgen dafür, dass die Lernfahrten gefahrlos durchgeführt werden und die Auszubildenden die Vorschriften nicht verletzen.
-
-Art. 30
 
 Einträge
 
@@ -900,24 +910,26 @@ Bundesamt kann ein Eisenbahnunternehmen in begründeten Einzelfällen
 verpflichten, gegen Entschädigung Personen, die nicht für dieses Eisenbahnunternehmen tätig sind, zum Führen von Triebfahrzeugen auszubilden und entsprechend
 zu prüfen.
 
+3 Es kann die Beschränkung des Geltungsbereichs des Ausweises verfügen, wenn
+
+die geforderten Fachkenntnisse nach Absatz 1 nur teilweise vorhanden sind. Allfällig verfügte Beschränkungen werden im Ausweis eingetragen.
+
 12
 
 Zulassung zum Führen von Triebfahrzeugen
 
 742.141.142.1
 
-3 Es kann die Beschränkung des Geltungsbereichs des Ausweises verfügen, wenn
-
-die geforderten Fachkenntnisse nach Absatz 1 nur teilweise vorhanden sind. Allfällig verfügte Beschränkungen werden im Ausweis eingetragen
-
 4 Das Bundesamt erlässt Richtlinien über die Fähigkeitsprüfungen.
 5 Es kann ausnahmsweise eine Fähigkeitsprüfung nach einem abgekürzten Verfah-
 
 ren bewilligen, wenn die Vorbildung des Kandidaten oder der Kandidatin es rechtfertigt.
-6 Die Fähigkeitsprüfungen werden durch Prüfungsexperten und -expertinnen vorgenommen.
-7 Die Prüfungstermine sind, wenn nichts anderes vorgeschrieben ist, dem Bundesamt
-14 Tage im Voraus zu melden.
+6 Die Fähigkeitsprüfungen werden durch Prüfungsexperten und -expertinnen vorge-
 
+nommen.
+7 Die Prüfungstermine sind, wenn nichts anderes vorgeschrieben ist, dem Bundesamt
+
+14 Tage im Voraus zu melden.
 Art. 34
 
 Aufbau
@@ -955,12 +967,10 @@ Durchführung
 1 Die in der theoretischen Prüfung gestellten Fragen müssen den Richtlinien des
 
 Bundesamtes entsprechen.
-
 2 Ist ein Fach schon bei einer anderen theoretischen Prüfung nach mindestens gleich
 
 strengen Massstäben geprüft worden, so kann die theoretische Prüfung in diesem
 Fach erlassen werden.
-
 3 Wird die praktische Prüfung mehr als drei Monate nach der theoretischen Prüfung
 
 durchgeführt, so kann der Prüfungsexperte oder die Prüfungsexpertin die theoretischen Kenntnisse erneut überprüfen.
@@ -968,6 +978,7 @@ durchgeführt, so kann der Prüfungsexperte oder die Prüfungsexpertin die theor
 
 zu prüfenden Fähigkeiten bei der praktischen Prüfung vor, so werden diese durch die
 Prüfungsexperten und -expertinnen bestimmt.
+
 13
 
 742.141.142.1
@@ -1005,7 +1016,6 @@ Ergebnis
 experten und -expertinnen auf einem amtlichen Formular Protokoll; sie lassen dieses
 innert sieben Tagen nach dem Prüfungsende dem Bundesamt zukommen. Das Bundesamt kann die Zustellungsfrist bei Prüfungen für bestimmte Ausweiskategorien
 verlängern.
-
 2 Die Prüfungsexperten und Prüfungsexpertinnen eröffnen den geprüften Personen
 
 die Ergebnisse der Fähigkeitsprüfungen und begründen das Nichtbestehen der Prüfung mündlich und auf Verlangen schriftlich. Auf Verlangen der geprüften Person
@@ -1019,17 +1029,17 @@ Nachprüfungen
 Fächer nicht, so entscheidet der Prüfungsexperte oder die Prüfungsexpertin über die
 Nachprüfung in den einzelnen Fächern. Besteht sie in mehr als der Hälfte der Fächer
 nicht, so ist die gesamte theoretische Prüfung zu wiederholen.
-
 2 Erfüllt eine geprüfte Person bei der praktischen Prüfung die Bedingungen nicht, so
 
 bestimmt der Experte oder die Expertin, ob die ganze praktische Prüfung oder nur
 ein Teil davon neu durchzuführen ist.
-3 Bei Nachprüfungen muss ein zweiter Prüfungsexperte oder eine zweite Prüfungsexpertin anwesend sein.
+3 Bei Nachprüfungen muss ein zweiter Prüfungsexperte oder eine zweite Prüfungs-
+
+expertin anwesend sein.
 4 Wer eine Prüfung für eine Ausweiskategorie oder Erweiterung zum zweiten Mal
 
 nicht besteht, ist für zwei Jahre für jede Tätigkeit im Rahmen dieser Kategorie oder
 Erweiterung gesperrt.
-
 14
 
 Zulassung zum Führen von Triebfahrzeugen
@@ -1046,7 +1056,7 @@ Prüfungen für Lokführer und -führerinnen
 
 1 Die theoretische Prüfung für Lokführer und -führerinnen umfasst die in der Richt-
 
-linie des Bundesamtes aufgeführten Teilgebiete der Schweizerischen Fahrdienstvorschriften4 mit einem der Ausweiskategorie entsprechenden Schwierigkeitsgrad.
+linie des Bundesamtes aufgeführten Teilgebiete der Schweizerischen Fahrdienstvorschriften7 mit einem der Ausweiskategorie entsprechenden Schwierigkeitsgrad.
 Vorbehalten bleibt Artikel 36 Absatz 2.
 2 Die praktische Prüfung weist einen der Ausweiskategorie entsprechenden Schwie-
 
@@ -1078,14 +1088,14 @@ Prüfungen für die Zug- oder Rangierbegleitung
 
 1 Die theoretische Prüfung für die Zug- oder Rangierbegleitung umfasst die in der
 
-Richtlinie des Bundesamtes aufgeführten Teilgebiete der Schweizerischen Fahrdienstvorschriften5 mit einem der Ausweiskategorie entsprechenden Schwierigkeitsgrad. Vorbehalten bleibt Artikel 36 Absatz 2.
+Richtlinie des Bundesamtes aufgeführten Teilgebiete der Schweizerischen Fahrdienstvorschriften8 mit einem der Ausweiskategorie entsprechenden Schwierigkeitsgrad. Vorbehalten bleibt Artikel 36 Absatz 2.
 2 Die praktische Prüfung weist einen der Ausweiskategorie entsprechenden Schwie-
 
 rigkeitsgrad auf. Die geprüfte Person muss beim fahrdienstlichen Begleiten zeigen,
 dass sie:
 
-4
-5
+7
+8
 
 a.
 
@@ -1119,7 +1129,6 @@ Art. 43
 
 der Prüfungsexpertin durch einen Eintrag im Ausbildungsnachweis eine provisorische Fahrerlaubnis, sofern die übrigen Voraussetzungen für die Erteilung eines
 Ausweises erfüllt sind. Diese berechtigt zur Ausübung der ausweispflichtigen Tätigkeit.
-
 2 Die Fahrerlaubnis gilt bis zur Ausstellung des Ausweises, höchstens aber während
 
 60 Tagen.
@@ -1153,7 +1162,9 @@ Allgemeines
 
 nur aufnehmen, wenn sie sich mit der Aufgabe vertraut gemacht haben und die
 erforderlichen Strecken- und Bahnhofskenntnisse besitzen (Fahrpraxis).
-2 Die Fahrpraxis ist durch Tätigkeiten im Rahmen der entsprechenden Ausweiskategorie zu erwerben.
+2 Die Fahrpraxis ist durch Tätigkeiten im Rahmen der entsprechenden Ausweiskate-
+
+gorie zu erwerben.
 3 Lok- oder Strassenbahnführer und -führerinnen können die Hälfte der Fahrpraxis
 
 durch Pilotieren erwerben; eine Pilotierstunde zählt als halbe Fahrstunde.
@@ -1166,7 +1177,7 @@ auf verschiedenen Bahnsystemen bewilligen.
 
 Zulassung zum Führen von Triebfahrzeugen
 
-Art. 46
+Art. 469
 
 742.141.142.1
 
@@ -1174,8 +1185,7 @@ Mindestfahrpraxis
 
 1 Die Mindestfahrpraxis beträgt 160 Stunden innerhalb von zwölf Monaten für Lok-
 
-führer und -führerinnen der Kategorie D.
-
+führer und -führerinnen der Kategorie D auf Normal- sowie auf Schmalspurbahnen.
 2 Sie beträgt 80 Stunden innerhalb von zwölf Monaten für:
 
 a.
@@ -1190,7 +1200,7 @@ Strassenbahnführer und -führerinnen mit Personenbeförderung.
 
 a.
 
-Lokführer und -führerinnen der Kategorien A und B;
+Lokführer und -führerinnen der Kategorien A und B, ausgenommen Lokführer und -führerinnen auf Zahnradbahnen;
 
 b.
 
@@ -1198,35 +1208,30 @@ Strassenbahnführer und -führerinnen ohne Personenbeförderung;
 
 c.
 
-die Zug- oder Rangierbegleitung;
+die Zug- oder Rangierbegleiter;
 
 d.
 
-Triebfahrzeugführer und -führerinnen von Bahnen mit einfachen Betriebsverhältnissen nach Anhang 3.
+Triebfahrzeugführer und -führerinnen von Bahnen mit einfachen Betriebsverhältnissen nach Anhang 3;
 
-4 In den ersten zwei Monaten nach Bestehen der Fähigkeitsprüfung zu erwerben
+e.
 
-sind:
-a.
+Lokführer und -führerinnen auf Zahnradbahnen der Kategorie D.
 
-von der Fahrpraxis nach Absatz 1: 80 Stunden;
+4 Sie beträgt 20 Stunden innerhalb von zwölf Monaten für Lokführer und -füh-
 
-b.
+rerinnen auf Zahnradbahnen der Kategorie A.
+5 Jeweils die Hälfte der Mindestfahrpraxis nach den Absätzen 1–4 ist in den ersten
 
-von der Fahrpraxis nach Absatz 2: 40 Stunden;
+zwei Monaten nach Bestehen der Fähigkeitsprüfung zu erwerben.
+6 Das Bundesamt kann in begründeten Einzelfällen eine geringere Mindestfahrpraxis
 
-c.
+bewilligen, soweit die Sicherheit dadurch nicht beeinträchtigt wird.
+7 Lokführer und -führerinnen, welche im grenzüberschreitenden Einsatz tätig sind,
 
-von der Fahrpraxis nach Absatz 3: 20 Stunden.
-
-5 Für Bau- und Unterhaltsdienste sowie für Triebfahrzeugführer oder -führerinnen in
-
-der Funktion von Vorgesetzten oder Ausbildnern kann das Bundesamt eine geringere Mindestfahrpraxis bewilligen.
-6 Lokomotivführer und -führerinnen, welche im grenzüberschreitenden Einsatz tätig
-
-sind, müssen die Hälfte der Mindestfahrpraxis auf Strecken und in Bahnhöfen nach
-den Schweizerischen Fahrdienstvorschriften6 absolvieren. Für die andere Hälfte
-können die im Ausland gefahrenen Stunden angerechnet werden.
+müssen die Hälfte der Mindestfahrpraxis auf Strecken und in Bahnhöfen nach den
+Schweizerischen Fahrdienstvorschriften10 absolvieren. Für die andere Hälfte können
+die im Ausland gefahrenen Stunden angerechnet werden.
 Art. 47
 
 Nachweis der Fahrpraxis
@@ -1238,7 +1243,6 @@ nachweisen.
 2 Er oder sie ist für die wahrheitsgetreue und lückenlose Führung des Formulars
 
 verantwortlich.
-
 3 Das Formular ist sechs Jahre aufzubewahren und auf Verlangen den Aufsichts-
 
 organen vorzulegen.
@@ -1249,8 +1253,10 @@ Fahrpraxiserlaubnis
 1 Wer die Fahrpraxis nicht nachweisen kann, muss eine vom Prüfungsexperten oder
 
 von der Prüfungsexpertin festgelegte praktische Prüfung absolvieren.
-6
+9
+10
 
+Fassung gemäss Ziff. I der V des UVEK vom 25. Aug. 2005 (AS 2005 4525).
 SR 742.173.001
 
 17
@@ -1263,8 +1269,8 @@ Eisenbahnen
 
 mit wesentlichen Änderungen der Fahrdienstvorschriften kann der Prüfungsexperte
 oder die Prüfungsexpertin eine vollständige oder teilweise Wiederholung der theoretischen Prüfung verlangen.
-
 3 Lokführer und -führerinnen, welche die Fahrpraxis nicht oder nur unter Aufsicht
+
 eines weiteren Lokführers oder einer weiteren Lokführerin erbringen, können eine
 Fahrpraxiserlaubnis für höchstens ein Jahr erwerben, wenn ihre Erfahrung es rechtfertigt.
 4 Wer die Fahrpraxis für die Zug- oder Rangierbegleitung nicht erreicht, kann eine
@@ -1280,6 +1286,7 @@ schen Anforderungen sowie die weiteren Anforderungen nach Artikel 25 erfüllt, s
 entscheidet das Bundesamt gestützt auf die abschliessende Beurteilung durch die
 Prüfungsexperten und -expertinnen über die Erteilung des Ausweises.
 2 Sind die Bedingungen nach Absatz 1 nur teilweise erfüllt, so kann das Bundesamt
+
 eine Beschränkung verfügen.
 
 6. Kapitel: Erneuerung der Zulassung
@@ -1291,15 +1298,18 @@ Allgemeines
 1 Wer einen Ausweis erneuern will, hat periodisch an einer Prüfung nachzuweisen,
 
 dass er oder sie die für die entsprechende Ausweiskategorie geforderten Fachkenntnisse besitzt.
-2 Die periodischen Prüfungen werden durch Prüfungsexperten und -expertinnen
+2 Die
+
+periodischen Prüfungen werden durch Prüfungsexperten und -expertinnen
 vorgenommen. Bei Nachprüfungen muss ein zweiter Prüfungsexperte oder eine
 zweite Prüfungsexpertin anwesend sein.
+
 3 Das Bundesamt kann ein Eisenbahnunternehmen in begründeten Einzelfällen im
 
 Hinblick auf die periodische Prüfung verpflichten, gegen Entschädigung Personen,
 die nicht für dieses Eisenbahnunternehmen tätig sind, zum Führen von Triebfahrzeugen auszubilden und entsprechend zu prüfen.
-
 4 Die Prüfungstermine sind, wenn nichts anderes vorgeschrieben ist, dem Bundesamt
+
 14 Tage im Voraus zu melden.
 
 18
@@ -1321,7 +1331,7 @@ Aufbau
 lichen und einer mündlichen Prüfung.
 2 Sie umfasst die in der Richtlinie des Bundesamtes aufgeführten Teilgebiete der
 
-Schweizerischen Fahrdienstvorschriften7 mit einem der Ausweiskategorie entsprechenden Schwierigkeitsgrad.
+Schweizerischen Fahrdienstvorschriften11 mit einem der Ausweiskategorie entsprechenden Schwierigkeitsgrad.
 3 Allfällige Erweiterungen sind Gegenstand der periodischen Prüfungen.
 
 Art. 52
@@ -1332,8 +1342,9 @@ Die Artikel 36–40 gelten für die periodischen Prüfungen sinngemäss.
 
 2. Abschnitt: Periodische Untersuchungen
 Art. 53
-1 Wenn der Vertrauensarzt oder die Vertrauensärztin keinen kürzeren Abstand festlegt, ist die periodische medizinische Untersuchung in folgenden Abständen durchzuführen:
+1 Wenn der Vertrauensarzt oder die Vertrauensärztin keinen kürzeren Abstand fest-
 
+legt, ist die periodische medizinische Untersuchung in folgenden Abständen durchzuführen:
 a.
 
 bei Lok- und Strassenbahnführern und -führerinnen im Alter von 25, 30, 35,
@@ -1360,7 +1371,7 @@ abschliessende Beurteilung durch die medizinischen und allenfalls psychologische
 Fachpersonen, wenn die Fahrpraxis nachgewiesen wird und die Anforderungen nach
 Artikel 25 erfüllt sind.
 
-7
+11
 
 SR 742.173.001
 
@@ -1386,9 +1397,12 @@ Art. 56
 Meldung beeinträchtigter Leistungsfähigkeit und Prüfung
 der Tauglichkeit
 
-1 Wenn Triebfahrzeugführer und -führerinnen in ihrer Leistungsfähigkeit beeinträchtigt sind und dadurch die Verkehrssicherheit nicht mehr gewährleistet ist, haben sie
+1 Wenn Triebfahrzeugführer und -führerinnen in ihrer Leistungsfähigkeit beeinträch-
+
+tigt sind und dadurch die Verkehrssicherheit nicht mehr gewährleistet ist, haben sie
 dies ihren Vorgesetzten zu melden und auf jede ausweispflichtige Tätigkeit zu verzichten.
 2 Sie verpflichten sich, alle medizinischen Fakten wahrheitsgetreu anzugeben, und
+
 teilen dem Vertrauensarzt oder der Vertrauensärztin alle für die medizinische Tauglichkeit wesentlichen Änderungen umgehend mit einem ausführlichen ärztlichen
 Zeugnis mit. Sie müssen sich bei Krankheit oder Unfall, die eine Arbeitsunfähigkeit
 von mehr als 30 Tagen zur Folge haben, zur Beurteilung ihrer medizinischen Tauglichkeit bei dem Vertrauensarzt oder der Vertrauensärztin melden. Dieser oder diese
@@ -1456,8 +1470,8 @@ Entzug des Ausweises oder Beschränkung des Geltungsbereichs
 
 Geltungsbereichs zuständig.
 2 Es verfügt den befristeten, unbefristeten oder dauernden Entzug eines Ausweises,
-wenn:
 
+wenn:
 a.
 
 die Person aus medizinischen oder psychologischen Gründen nicht mehr
@@ -1481,7 +1495,6 @@ besteht.
 3 Es kann den befristeten, unbefristeten oder dauernden Entzug eines Ausweises
 
 verfügen, wenn ein in Artikel 27 Absatz 4 genannter Ablehnungsgrund vorliegt.
-
 4 Sind die Voraussetzungen für einen Entzug nach Absatz 2 nur teilweise erfüllt, so
 
 kann das Bundesamt die Person verwarnen oder die Beschränkung des Geltungsbereichs des Ausweises verfügen. Allfällig verfügte Beschränkungen werden in den
@@ -1508,8 +1521,8 @@ Umfang des Entzuges
 
 1 Der Ausweisentzug gilt als Verbot aller ausweispflichtigen Tätigkeiten.
 2 Der Ausweisentzug aus medizinischen, psychologischen oder fachlichen Gründen
-kann auf eine bestimmte Kategorie beschränkt werden.
 
+kann auf eine bestimmte Kategorie beschränkt werden.
 Art. 61
 
 Verfahrensvorschriften
@@ -1521,12 +1534,12 @@ Unternehmen anhören.
 2 Es gibt der betroffenen Person Gelegenheit, die Akten einzusehen und sich zur
 
 Massnahme zu äussern. Die Akteneinsicht darf nur verweigert werden, wenn wichtige öffentliche oder schutzwürdige private Interessen dies erfordern.
-
 3 Die Entzugsverfügung ist zu begründen und der betroffenen Person schriftlich zu
 
 eröffnen. Sie muss sich mit den wesentlichen Einwendungen dieser Person auseinandersetzen und eine Rechtsmittelbelehrung enthalten. Das verantwortliche Unternehmen erhält eine Kopie.
+4 Bis zur Abklärung der Entzugsgründe kann der Ausweis sofort vorsorglich abge-
 
-4 Bis zur Abklärung der Entzugsgründe kann der Ausweis sofort vorsorglich abgenommen werden.
+nommen werden.
 
 8. Kapitel: Triebfahrzeugführer und -führerinnen aus dem Ausland
 1. Abschnitt: Fahrten auf Strecken und in Bahnhöfen in Grenznähe
@@ -1543,8 +1556,8 @@ Prüfung
 
 1 Für Fahrten auf den Strecken und in den Bahnhöfen nach Anhang 4 Ziffern 2 und 3
 
-ist eine theoretische Prüfung der dafür notwendigen Fachkenntnisse der Schweizerischen Fahrdienstvorschriften8 zu bestehen. Dies gilt auch für die periodischen
-8
+ist eine theoretische Prüfung der dafür notwendigen Fachkenntnisse der Schweizerischen Fahrdienstvorschriften12 zu bestehen. Dies gilt auch für die periodischen
+12
 
 22
 
@@ -1561,12 +1574,11 @@ eines Ausweises verzichten.
 nen die Prüfungsexperten und -expertinnen eine Fahrerlaubnis unter Verzicht auf
 einen Ausweis ausstellen, wenn die Triebfahrzeugführer und -führerinnen ausreichende Kenntnisse der Schweizerischen Fahrdienstvorschriften haben, um das
 Triebfahrzeug sicher führen zu können. Das verantwortliche Unternehmen instruiert
-und prüft diese Personen. Es führt über die berechtigten Personen ein Verzeichnis,
-das dem Bundesamt auf Verlangen vorzulegen ist.
+und prüft diese Personen. Es führt über die berechtigten Personen ein Verzeichnis.
+Dieses ist dem Bundesamt auf Verlangen vorzulegen.13
 3 Das Bundesamt kann im grenznahen Ausland durchgeführte Prüfungen anerken-
 
 nen.
-
 Art. 64
 
 Mindestfahrpraxis
@@ -1600,10 +1612,14 @@ Praktische Prüfung
 1 Das Bundesamt beurteilt die Anerkennung von ausländischen praktischen Prüfun-
 
 gen.
-2 Verlangt es eine praktische Prüfung, so ist diese im Inland nach den Schweizerischen Fahrdienstvorschriften9 durchzuführen.
+2 Verlangt es eine praktische Prüfung, so ist diese im Inland nach den Schweizeri-
 
-9
+schen Fahrdienstvorschriften14 durchzuführen.
 
+13
+14
+
+Fassung gemäss Ziff. I der V des UVEK vom 25. Aug. 2005 (AS 2005 4525).
 SR 742.173.001
 
 23
@@ -1622,7 +1638,7 @@ Art. 69
 Mindestfahrpraxis
 
 Die Hälfte der Mindestfahrpraxis nach Artikel 46 ist auf Strecken und in Bahnhöfen
-nach den Schweizerischen Fahrdienstvorschriften10 zu absolvieren. Für die andere
+nach den Schweizerischen Fahrdienstvorschriften15 zu absolvieren. Für die andere
 Hälfte können die im Ausland gefahrenen Stunden angerechnet werden.
 
 9. Kapitel: Beurteilende Stellen
@@ -1680,7 +1696,7 @@ Ausbildung
 
 Prüfungsexperten und -expertinnen in ihre Aufgaben.
 
-10
+15
 
 24
 
@@ -1723,8 +1739,12 @@ die nach den Richtlinien des Bundesamtes vorgeschriebenen Weiterbildungskurse be
 
 Prüfungsexperten und -expertinnen die Anforderungen nach Absatz 1
 Buchstaben a und c erfüllen, müssen sie keine periodische Prüfung und Mindestfahrpraxis absolvieren.
-3 Das Bundesamt kann Experten und Expertinnen von ihrer Funktion entheben,
+
+3 Das
+
+Bundesamt kann Experten und Expertinnen von ihrer Funktion entheben,
 wenn sie die Anforderungen nach Absatz 1 nicht mehr erfüllen.
+
 4 Die nach Artikel 5 Absatz 3 geforderte Begleitung ab dem 66. Altersjahr entfällt.
 
 Art. 74
@@ -1743,11 +1763,11 @@ Ausstand
 
 einer anderen Tätigkeit, so darf er oder sie die Prüfungen nur durchführen, wenn
 keine Befangenheit vorliegt.
-2 Im Übrigen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 196811 über das
+2 Im Übrigen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 196816 über das
 
 Verwaltungsverfahren.
 
-11
+16
 
 SR 172.021
 
@@ -1758,20 +1778,26 @@ SR 172.021
 Eisenbahnen
 
 2. Abschnitt: Vertrauensärzte und Vertrauensärztinnen
-Art. 76
+Art. 7617
 
 Voraussetzungen
 
-1 Vertrauensarzt oder Vertrauensärztin können eidgenössisch diplomierte Ärzte oder
+1 Vertrauensarzt oder Vertrauensärztin können in der Schweiz anerkannte Ärzte oder
 
-Ärztinnen mit dem Titel «Facharzt FMH für Arbeitsmedizin» werden.
+Ärztinnen mit dem Titel «Facharzt für Arbeitsmedizin» werden.
+2 In der Schweiz anerkannte Ärzte oder Ärztinnen mit dem Titel «Facharzt für all-
 
-2 Eidgenössisch diplomierte Ärzte oder Ärztinnen mit dem Titel «Facharzt FMH für
+gemeine oder innere Medizin» können Vertrauensarzt oder Vertrauensärztin werden,
+wenn sie:
+a.
 
-allgemeine oder innere Medizin» können Vertrauensarzt oder Vertrauensärztin
-werden, wenn sie in den letzten fünf Jahren während mindestens einem Jahr in
-einem anerkannten verkehrsmedizinischen Dienst gearbeitet haben und dabei vor
-allem bahnärztlich tätig waren.
+mindestens ein halbes Jahr in einem anerkannten verkehrsmedizinischen
+Dienst gearbeitet haben; oder
+
+b.
+
+während der letzten fünf Jahre mindestens 100 verkehrsmedizinische Untersuchungen durchgeführt haben.
+
 Art. 77
 
 Bewerbung
@@ -1780,10 +1806,9 @@ Bewerbung
 
 Gesuch mit Nachweisen der Ausbildungen, der bisherigen medizinischen Tätigkeiten, der geeigneten Räumlichkeiten und der nach den Richtlinien des Bundesamtes
 notwendigen medizinischen Apparaturen einzureichen.
+2 Das Bundesamt kann weitere Auskünfte über die sich bewerbende Person einho-
 
-2 Das Bundesamt kann weitere Auskünfte über die sich bewerbende Person ein-
-
-holen. Diese wird bei der Bewerbung darüber informiert.
+len. Diese wird bei der Bewerbung darüber informiert.
 Art. 78
 
 Ernennung
@@ -1797,20 +1822,33 @@ Tätigkeit unter seiner oder ihrer Verantwortung durchgeführt wird.
 
 der erforderlichen Fortbildung nach den Richtlinien des Bundesamtes nachgewiesen
 wird.
-4 Fallen die Voraussetzungen für die Ernennung nachträglich weg, so ist das Bundesamt umgehend zu benachrichtigen.
+4 Fallen die Voraussetzungen für die Ernennung nachträglich weg, so ist das Bun-
 
+desamt umgehend zu benachrichtigen.
 Art. 79
 
 Vertrauensärztliche Tätigkeit
 
-1 Vertrauensärzte und Vertrauensärztinnen verpflichten sich zu mindestens 50 Un-
+1 Vertrauensärzte und Vertrauensärztinnen verpflichten sich zu mindestens 30 ver-
 
-tersuchungen an Triebfahrzeugführern und -führerinnen pro Jahr.
+kehrsmedizinischen Untersuchungen pro Jahr, davon mindestens 15 Untersuchungen
+an Triebfahrzeugführern und -führerinnen.18
+
+17
+18
+
+26
+
+Fassung gemäss Ziff. I der V des UVEK vom 25. Aug. 2005 (AS 2005 4525).
+Fassung gemäss Ziff. I der V des UVEK vom 25. Aug. 2005 (AS 2005 4525).
+
+Zulassung zum Führen von Triebfahrzeugen
+
+742.141.142.1
 
 2 Sie können unter ihrer Verantwortung Ärzte oder Ärztinnen ohne den Facharzttitel
 
 «Arbeitsmedizin» einsetzen.
-
 3 Das Bundesamt kann die vertrauensärztliche Tätigkeit jederzeit überprüfen.
 
 Art. 80
@@ -1820,18 +1858,11 @@ Ausstand
 1 Die Beurteilung von eigenen Patienten und Patientinnen oder von Verwandten ist
 
 nicht zulässig.
-
-26
-
-Zulassung zum Führen von Triebfahrzeugen
-
-742.141.142.1
-
 2 Kennt ein Vertrauensarzt oder eine Vertrauensärztin eine zu untersuchende Person
 
 aus einer anderen Tätigkeit, so darf er oder sie die vertrauensärztliche Untersuchung
 nur durchführen, wenn keine Befangenheit vorliegt.
-3 Im Übrigen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 196812 über das
+3 Im Übrigen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 196819 über das
 
 Verwaltungsverfahren.
 Art. 81
@@ -1871,12 +1902,19 @@ Art. 83
 Voraussetzungen
 
 Vertrauenspsychologe oder Vertrauenspsychologin können Psychologen und Psychologinnen werden, wenn sie:
+a.20 einen in der Schweiz anerkannten Universitätsabschluss in einem psychologischen Hauptfach oder einen vom Bundesamt für diese Tätigkeit als gleichwertig anerkannten Fachhochschulabschluss besitzen;
 
-12
+19
+20
 
-a.
+SR 172.021
+Fassung gemäss Ziff. I der V des UVEK vom 25. Aug. 2005 (AS 2005 4525).
 
-einen in der Schweiz anerkannten Universitätsabschluss in einem psychologischen Hauptfach besitzen;
+27
+
+742.141.142.1
+
+Eisenbahnen
 
 b.
 
@@ -1887,14 +1925,7 @@ c.
 
 nachweislich über Erfahrung aus 50 supervidierten diagnostischen Abklärungen im Bereich des Eisenbahnverkehrs verfügen.
 
-SR 172.021
-
-27
-
-742.141.142.1
 Art. 84
-
-Eisenbahnen
 
 Bewerbung
 
@@ -1902,10 +1933,9 @@ Bewerbung
 
 Bundesamt ein Gesuch mit Nachweisen der Ausbildungen, der bisherigen psychologischen Tätigkeiten, der geeigneten Räumlichkeiten und der nach den Richtlinien
 des Bundesamtes notwendigen Einrichtungen einzureichen.
+2 Das Bundesamt kann weitere Auskünfte über die sich bewerbende Person einho-
 
-2 Das Bundesamt kann weitere Auskünfte über die sich bewerbende Person ein-
-
-holen. Diese wird bei der Bewerbung darüber informiert.
+len. Diese wird bei der Bewerbung darüber informiert.
 Art. 85
 
 Ernennung
@@ -1920,8 +1950,9 @@ vertrauenspsychologische Tätigkeit unter seiner oder ihrer Verantwortung durchg
 3 Die Ernennung ist fünf Jahre gültig. Sie kann erneuert werden, wenn der Besuch
 
 der erforderlichen Weiterbildung nach den Richtlinien des Bundesamtes nachgewiesen wird.
-4 Fallen die Voraussetzungen für die Ernennung nachträglich weg, so ist das Bundesamt umgehend zu benachrichtigen.
+4 Fallen die Voraussetzungen für die Ernennung nachträglich weg, so ist das Bun-
 
+desamt umgehend zu benachrichtigen.
 Art. 86
 
 Vertrauenspsychologische Tätigkeit
@@ -1942,7 +1973,13 @@ Ausstand
 
 chende Person aus einer anderen Tätigkeit, so darf er oder sie die vertrauenspsychologische Untersuchung nur durchführen, wenn keine Befangenheit vorliegt.
 
-2 Im Übrigen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 196813 über das
+28
+
+Zulassung zum Führen von Triebfahrzeugen
+
+742.141.142.1
+
+2 Im Übrigen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 196821 über das
 
 Verwaltungsverfahren.
 Art. 88
@@ -1951,17 +1988,8 @@ Ende der vertrauenspsychologischen Tätigkeit
 
 Die vertrauenspsychologische Tätigkeit endet:
 a.
-13
-
-28
 
 mit dem Rücktritt;
-
-SR 172.021
-
-Zulassung zum Führen von Triebfahrzeugen
-
-742.141.142.1
 
 b.
 
@@ -1985,18 +2013,17 @@ diese einen gültigen Ausweis besitzen. Die verantwortlichen Eisenbahnunternehme
 melden ihnen die entsprechenden Mutationen. Nach Beendigung der vertrauenspsychologischen Tätigkeit ist der Zugriff auf die Akten sicherzustellen.
 
 10. Kapitel: Beschwerden und Gebühren
-Art. 90
+Art. 9022
 
 Beschwerde
 
-Gegen Verfügungen des Bundesamtes kann bei der Rekurskommission UVEK
-Beschwerde erhoben werden.
+Gegen Verfügungen des Bundesamtes kann bei der Eidgenössischen Rekurskommission für Infrastruktur und Umwelt des UVEK Beschwerde erhoben werden.
 Art. 91
 
 Gebühren
 
 Die Gebührenerhebung richtet sich nach der Gebührenverordnung BAV vom
-25. November 199814.
+25. November 199823.
 
 11. Kapitel: Erfassung von Daten
 Art. 92
@@ -2005,6 +2032,10 @@ Datenbank
 
 1 Das Bundesamt führt eine Datenbank über die:
 
+21
+22
+23
+
 a.
 
 Erteilung und den Entzug der Ausweise;
@@ -2012,6 +2043,16 @@ Erteilung und den Entzug der Ausweise;
 b.
 
 Prüfungsexperten und -expertinnen;
+
+SR 172.021
+Fassung gemäss Ziff. I der V des UVEK vom 25. Aug. 2005 (AS 2005 4525).
+SR 742.102
+
+29
+
+742.141.142.1
+
+Eisenbahnen
 
 c.
 
@@ -2024,19 +2065,9 @@ Vertrauenspsychologen und Vertrauenspsychologinnen.
 2 Es darf die gespeicherten Daten nur für die durch diese Verordnung übertragenen
 
 Aufgaben verwenden.
-
 3 Der Zugriff ist mit individuellen Benutzerprofilen und Passwörtern gesichert.
 
-14
-
-SR 742.102
-
-29
-
-742.141.142.1
 Art. 93
-
-Eisenbahnen
 
 Inhalt der Datenbank
 
@@ -2099,11 +2130,18 @@ Art. 95
 
 zum Zeitpunkt des Inkrafttretens dieser Verordnung in Ausbildung zum
 Lokführer oder zur Lokführerin steht, benötigt keinen Ausbildungsnachweis.
+
 2 Triebfahrzeugführer
 
 und -führerinnen, welche die Fähigkeitsprüfung oder die
 periodische Prüfung höchstens zwei Jahre vor Inkrafttreten dieser Verordnung
 bestanden haben, müssen innert drei Jahren nach Inkrafttreten beim Eisenbahnunternehmen oder direkt beim Bundesamt einen Ausweis beantragen, um die ausweispflichtige Tätigkeit weiterhin ausüben zu dürfen.
+
+30
+
+Zulassung zum Führen von Triebfahrzeugen
+
+742.141.142.1
 
 3 Triebfahrzeugführer und -führerinnen, welche die Fähigkeitsprüfung oder periodi-
 
@@ -2112,12 +2150,6 @@ haben, müssen innert drei Jahren nach Inkrafttreten eine periodische Prüfung a
 4 Triebfahrzeugführer und -führerinnen, die sich bei Inkrafttreten dieser Verordnung
 
 schon einer medizinischen Untersuchung im Sinne von Artikel 23 unterzogen haben,
-30
-
-Zulassung zum Führen von Triebfahrzeugen
-
-742.141.142.1
-
 werden in den Abständen nach Artikel 53 untersucht. In den übrigen Fällen müssen
 sie sich innerhalb eines Jahres medizinisch untersuchen lassen.
 5 Prüfungsexperten und -expertinnen, die vor Inkrafttreten dieser Verordnung für die
@@ -2125,7 +2157,9 @@ sie sich innerhalb eines Jahres medizinisch untersuchen lassen.
 Eisenbahnunternehmen Fähigkeitsprüfungen vorgenommen haben, müssen sich
 innert sechs Monaten nach Inkrafttreten beim Bundesamt bewerben und ihre Prüfungstätigkeit schriftlich dokumentieren. Das Bundesamt verfügt die Ernennung
 oder Enthebung innert sechs Monaten nach der Bewerbung; es kann weitere Abklärungen vornehmen. Die Prüfungstätigkeit darf bis zum Erhalt der Verfügung fortgesetzt werden.
-6 Ärzte und Ärztinnen, die vor Inkrafttreten dieser Verordnung für Eisenbahnunternehmen medizinische Untersuchungen und Beurteilungen vorgenommen haben,
+6 Ärzte und Ärztinnen, die vor Inkrafttreten dieser Verordnung für Eisenbahnunter-
+
+nehmen medizinische Untersuchungen und Beurteilungen vorgenommen haben,
 müssen sich innert zwölf Monaten nach Inkrafttreten beim Bundesamt melden und
 ihre Untersuchungstätigkeit schriftlich dokumentieren. Das Bundesamt kann weitere
 Abklärungen vornehmen und verfügt die Ernennung oder Enthebung innert zwölf
@@ -2135,7 +2169,7 @@ Monaten nach der Meldung. Die Prüfungstätigkeit darf bis zum Erhalt der Verfü
 Jahren für Eisenbahnunternehmen psychologische Untersuchungen und Beurteilungen vorgenommen haben, müssen sich innert zwölf Monaten nach Inkrafttreten beim
 Bundesamt melden und ihre Untersuchungstätigkeit schriftlich dokumentieren. Das
 Bundesamt kann weitere Abklärungen vornehmen und verfügt die Ernennung oder
-Enthebung innert zwölf Monaten nach oder Meldung. Die Prüfungstätigkeit darf bis
+Enthebung innert zwölf Monaten nach der Meldung. Die Prüfungstätigkeit darf bis
 zum Erhalt der Verfügung fortgesetzt werden.
 Art. 96
 
@@ -2144,14 +2178,15 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt der Absätze 2–4 am 14. Dezember 2003 in
 
 Kraft.
-
 2 Soweit die Bestimmungen die Schmalspurbahnen betreffen, treten sie am 1. Januar
 
 2005 in Kraft.
-
 3 Soweit die Bestimmungen die Strassenbahnen betreffen, treten sie am 1. Januar
+
 2006 in Kraft.
-4 Soweit die Bestimmungen die Zugbegleitung und die Rangierbegleitung aller
+4 Soweit
+
+die Bestimmungen die Zugbegleitung und die Rangierbegleitung aller
 Kategorien betreffen, treten sie am 1. Januar 2007 in Kraft.
 
 31
@@ -2262,7 +2297,7 @@ Montreux–Montbovon
 Zulassung zum Führen von Triebfahrzeugen
 
 742.141.142.1
-Anhang 3
+Anhang 324
 (Art. 19 Abs. 2)
 
 Bahnen mit einfachen Betriebsverhältnissen
@@ -2281,9 +2316,9 @@ PB
 RB
 SPB
 GGB
-AL
 WAB
-TSOL
+
+24
 
 Blonay-Chamby
 Lausanne-Ouchy
@@ -2300,9 +2335,9 @@ Pilatusbahn
 Rigibahnen
 Schynige Platte-Bahn
 Gornergrat-Bahn
-Aigle–Leysin
 Wengernalpbahn
-Tramway du Sud-ouest Lausannois
+
+Fassung gemäss Ziff. II der V des UVEK vom 25. Aug. 2005 (AS 2005 4525).
 
 35
 
@@ -2310,7 +2345,7 @@ Tramway du Sud-ouest Lausannois
 
 Eisenbahnen
 
-Anhang 4
+Anhang 425
 (Art. 62 und 63)
 
 Fahrten auf grenzüberschreitenden Strecken und Bahnhöfen
@@ -2318,7 +2353,7 @@ Fahrten auf grenzüberschreitenden Strecken und Bahnhöfen
 Eaux-Vives–(Annemasse)
 Genève–La Plaine (signalmässige Fahrten)
 Basel Bad Bhf–(Weil/-Lörrach/-Grenzach)
-Trasadingen–(Schaffhausen)–Thayngen
+Erzingen–(Schaffhausen)–Thayngen
 2. Strecken und Bahnhöfe mit schweizerischen Fahrdienstvorschriften
 Genève–La Plaine (Rangierbewegungen)
 (Morteau)–Le Locle Col-des-Roches –La Chaux-de-Fonds
@@ -2334,7 +2369,11 @@ Genève–La Plaine (Rangierbewegungen)
 (Frasne)–Vallorbe
 (Como)–Chiasso
 Genève–La Praille
-Genève-voyageurs
+Genève-Cornavin
 (Vallorcine)–Châtelard-Frontière
 
+25
+
 36
+
+Fassung gemäss Ziff. II der V des UVEK vom 25. Aug. 2005 (AS 2005 4525).
