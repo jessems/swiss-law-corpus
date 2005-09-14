@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/655"
 title: "Ordinanza del DATEC del 30 ottobre 2003 concernente l'abilitazione alla guida di veicoli motore delle ferrovie (OVF)"
 short: "OVF"
 lang: "it"
-version: "2003-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/655/20031214/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-655-20031214-it-pdf-a.pdf"
+version: "2005-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/655/20050915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-655-20050915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DATEC
 concernente l’abilitazione alla guida di veicoli motore
 delle ferrovie
 (OVF)
-del 30 ottobre 2003 (Stato 16 dicembre 2003)
+del 30 ottobre 2003 (Stato 13 settembre 2005)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni,
@@ -114,10 +114,7 @@ Art. 5
 Durata di validità
 
 1 La durata di validità delle licenze di conducente di veicoli motore è di sei anni.
-2 Essa decorre dal superamento dell’ultimo esame di capacità o dell’esame perio-
-
-dico.
-
+2 Essa decorre dal superamento dell’ultimo esame di capacità o dell’esame periodico.
 3 La validità delle licenze scade al compimento dei 65 anni d’età del titolare. Su
 
 richiesta di un perito esaminatore l’Ufficio federale può approvare un prolungamento della licenza fino al settantesimo anno d’età. Dopo i sessantasei anni d’età i
@@ -265,7 +262,6 @@ Conducenti di tram
 1 Ciascuna impresa di tram stabilisce autonomamente le proprie categorie. Essa tiene
 
 un elenco delle categorie, che deve essere presentato all’Ufficio federale.
-
 2 Per ciascuna categoria, l’elenco contiene:
 
 a.
@@ -383,7 +379,6 @@ Estensioni e limitazioni
 1 Se le esigenze d’esercizio e di circolazione lo richiedono, l’Ufficio federale può
 
 prevedere estensioni e limitazioni delle categorie succitate.
-
 2 Queste estensioni o limitazioni devono essere iscritte nella licenza.
 
 Art. 15
@@ -556,14 +551,11 @@ manovra su binari delimitati di collegamento o di carico di un’area privata.
 2 Su ferrovie con condizioni di esercizio semplici di cui all’allegato 3, i conducenti
 
 di veicoli motore, ad eccezione dei periti esaminatori, sono dispensati dall’obbligo di
-licenza se possiedono conoscenze sufficienti delle Prescrizioni svizzere del 2 giugno
-20033 sulla circolazione dei treni PCT ( Prescrizioni svizzere sulla circolazione dei
-treni), tali da consentire loro di guidare il veicolo in modo sicuro.
+licenza se possiedono conoscenze sufficienti delle Prescrizioni svizzere sulla circolazione dei treni3, tali da consentire loro di guidare il veicolo in modo sicuro.4
 3 Le imprese responsabili istruiscono le persone di cui ai paragrafi 1 e 2 e le sotto-
 
 pongono ad esame. Le imprese tengono elenchi con il nominativo delle persone
 autorizzate, da presentare all’Ufficio federale su richiesta.
-
 4 Per le persone di cui al capoverso 1 lettere a e b è redatto un piano del settore
 
 d’attività, da presentare all’Ufficio federale su richiesta.
@@ -577,9 +569,12 @@ Requisiti per l’inizio della formazione
 Chi intende seguire una formazione per la guida o l’accompagnamento di veicoli
 motore, deve avere raggiunto l’età minima richiesta e soddisfare i requisiti medici e
 psicologici nonché gli altri requisiti di cui all’articolo 25.
+
 3
+4
 
 RS 742.173.001
+Nuovo testo giusta il n. I dell'O del DATEC del 25 ago. 2005 (RU 2005 4525).
 
 7
 
@@ -634,9 +629,7 @@ d.
 
 accompagnamento di treni o di manovre.
 
-2 Può seguire una formazione di macchinista della categoria C su ferrovie a scarta-
-
-mento normale chi ha concluso un tirocinio professionale riconosciuto della durata
+2 Può seguire una formazione di macchinista della categoria C su ferrovie a scartamento normale chi ha concluso un tirocinio professionale riconosciuto della durata
 di almeno tre anni, chi ha superato con successo l’esame di maturità, oppure chi
 lavora almeno da un anno e ininterrottamente presso la stessa impresa ferroviaria.
 3 Può seguire una formazione di macchinista della categoria D su ferrovie a scarta-
@@ -677,7 +670,6 @@ ad accompagnare treni o manovre (livello di requisiti 2).
 4 Se necessario per determinare l’idoneità medica, il medico di fiducia ordina esami
 
 speciali e ne valuta i risultati sotto la propria responsabilità.
-
 5 Entro 10 giorni dalla disponibilità di tutti i risultati, il medico di fiducia comunica
 
 alla persona sottoposta all’esame e all’impresa ferroviaria mediante un modulo
@@ -698,15 +690,14 @@ ferrovie a scartamento normale o ridotto, di macchinista di una categoria specia
 cui requisiti rispondono almeno a quelli per le tranvie di cui all’allegato 1, o di
 conducente di tram, deve sottoporsi ad un esame psicologico.
 2 Chi si candida per seguire la formazione di conducente di veicoli motore delle
+
 categorie non menzionate nel capoverso 1, deve sottoporsi ad un esame psicologico
 se sussistono dubbi riguardo alla sua idoneità psicologica.
 3 L’esame psicologico è effettuato da uno psicologo di fiducia. Questi stabilisce
 
 sotto la propria responsabilità se la persona sottoposta a controllo può essere dichiarata idonea dal punto di vista psicologico.
 4 Se necessario per determinare l’idoneità psicologica, lo psicologo di fiducia ordina
-
 esami speciali.
-
 5 Entro 10 giorni dalla disponibilità di tutti i risultati, lo psicologo di fiducia comu-
 
 nica alla persona sottoposta all’esame e all’impresa ferroviaria mediante un modulo
@@ -737,11 +728,10 @@ co di esito positivo non deve risalire a più di cinque anni prima; a partire da
 cinquantesimo anno d’età esso non deve risalire a più di tre anni prima. L’esame è
 valido finché la formazione non è conclusa oppure finché viene svolta l’attività
 soggetta a obbligo di licenza.
-
 10 L’Ufficio federale può riconoscere i certificati di psicologi che in un Paese estero
-
 sono abilitati a svolgere controlli psicologici per le ferrovie, sempre che questi esami
 siano conformi alle direttive dell’Ufficio federale.
+
 Art. 25
 
 Requisiti ulteriori
@@ -751,10 +741,9 @@ Requisiti ulteriori
 veicoli motore presenta, su richiesta dell’Ufficio federale, un estratto del casellario
 giudiziario; per gli stranieri può essere richiesto un certificato corrispondente del
 proprio Paese.
-2 L’Ufficio
-
-federale può richiedere ulteriori informazioni relative al candidato.
+2 L’Ufficio federale può richiedere ulteriori informazioni relative al candidato.
 Questi è informato in merito durante la procedura di candidatura dall’impresa ferroviaria competente.
+
 Art. 26
 
 Onorari
@@ -771,15 +760,19 @@ In generale
 1 Chi intende seguire la formazione di macchinista necessita di un certificato di
 
 formazione per la relativa categoria.
-2 L’impresa ferroviaria rilascia il certificato di formazione, lo aggiorna e ne invia
+2 L’impresa
 
-copia all’Ufficio federale.
-3 L’Ufficio federale approva o respinge il certificato. Entro 30 giorni comunica
+rilascia il certificato di formazione e lo aggiorna. Ne invia copia
+all’Ufficio federale.5
+3 L’Ufficio federale approva o respinge il certificato e, entro 30 giorni, comunica
 
-all’impresa ferroviaria la sua decisione.
+all’impresa la sua decisione.6
 4 L’Ufficio federale può respingere un certificato di formazione se esistono motivi
 
 per ritenere che il candidato, nello svolgimento della sua attività, possa compromettere l’ordine pubblico o la sicurezza, in particolare se:
+
+5
+6
 
 10
 
@@ -791,6 +784,9 @@ b.
 
 è stato condannato ad una pena detentiva per un crimine o un delitto oppure
 condannato ripetutamente per infrazioni.
+
+Nuovo testo giusta il n. I dell'O del DATEC del 25 ago. 2005 (RU 2005 4525).
+Nuovo testo giusta il n. I dell'O del DATEC del 25 ago. 2005 (RU 2005 4525).
 
 Abilitazione alla guida di veicoli motore delle ferrovie
 
@@ -834,9 +830,8 @@ b.
 a svolgere corse autonome nell’ambito della corrispondente categoria, se è
 presente l’iscrizione «Servizio autonomo nella categoria … ».
 
-3 L’istruttore
+3 L’istruttore provvede affinché le corse d’istruzione si svolgano in sicurezza e
 
-provvede affinché le corse d’istruzione si svolgano in sicurezza e
 l’aspirante non contravvenga alle prescrizioni.
 Art. 30
 
@@ -909,7 +904,6 @@ richieste per la relativa categoria di licenza.
 
 formare alla guida di veicoli motore, contro indennità, persone impiegate presso
 altre imprese e a sottoporle ai relativi esami.
-
 3 Può decidere di limitare la validità della licenza, se le conoscenze specifiche ai
 sensi del capoverso 1 sono presenti solo in parte. Le limitazioni eventualmente
 decise sono iscritte nella licenza.
@@ -964,12 +958,12 @@ Svolgimento
 1 Le domande dell’esame teorico devono essere conformi alle direttive dell’Ufficio
 
 federale.
-
 2 Il candidato può essere dispensato dall’esame teorico in una materia su cui ha già
 
 sostenuto un altro esame teorico con criteri almeno altrettanto severi.
+3 Se l’esame pratico si svolge più di tre mesi dopo quello teorico, il perito esamina-
 
-3 Se l’esame pratico si svolge più di tre mesi dopo quello teorico, il perito esaminatore può verificare nuovamente le conoscenze teoriche del candidato.
+tore può verificare nuovamente le conoscenze teoriche del candidato.
 4 Se né la presente ordinanza né le direttive dell’Ufficio federale prescrivono le
 
 capacità da verificare nell’esame pratico, queste sono stabilite dai periti esaminatori.
@@ -991,6 +985,7 @@ del candidato.
 
 capacità insufficienti del candidato; in questo caso l’esame è considerato non superato.
 3 I periti possono sospendere un esame pratico per cause di forza maggiore; essi
+
 decidono dove e quando l’esame potrà essere proseguito.
 4 Un esame o una parte d’esame non possono essere interrotti per consentire al
 
@@ -1024,7 +1019,6 @@ Ripetizione dell’esame
 alla metà, il perito esaminatore decide se far ripetere l’esame nelle singole materie
 non superate. Se il candidato non supera l’esame in un numero di materie superiore
 alla metà, ripete l’intero esame teorico.
-
 2 Se il candidato non soddisfa i requisiti dell’esame pratico, l’esperto decide se
 
 l’esame deve essere ripetuto interamente o solo in parte.
@@ -1032,6 +1026,7 @@ l’esame deve essere ripetuto interamente o solo in parte.
 
 tore.
 4 I candidati che per la seconda volta non superano l’esame per una categoria di
+
 licenza o per l’estensione della licenza, per un periodo di due anni non possono
 svolgere nessuna attività nell’ambito previsto da quella categoria o dall’estensione
 della licenza.
@@ -1045,7 +1040,7 @@ Esami per macchinisti
 
 1 L’esame teorico per macchinisti comprende le parti delle Prescrizioni svizzere
 
-sulla circolazione dei treni4 elencate nella direttiva dell’Ufficio federale, il cui grado
+sulla circolazione dei treni7 elencate nella direttiva dell’Ufficio federale, il cui grado
 di difficoltà varia a seconda della categoria di licenza. È fatto salvo l’articolo 36
 capoverso 2.
 2 L’esame pratico presenta un grado di difficoltà che varia a seconda della categoria
@@ -1079,12 +1074,12 @@ Esami per l’accompagnamento di treni o di manovre
 
 1 L’esame teorico per l’accompagnamento di treni e di manovre comprende le parti
 
-delle Prescrizioni svizzere sulla circolazione dei treni5 elencate nella direttiva
+delle Prescrizioni svizzere sulla circolazione dei treni8 elencate nella direttiva
 dell’Ufficio federale, il cui grado di difficoltà varia a seconda della categoria di
 licenza. Sono fatte salve le disposizioni dell’articolo 36 capoverso 2.
 
-4
-5
+7
+8
 
 14
 
@@ -1168,7 +1163,6 @@ Ferrovie
 2 La pratica di guida è acquisita mediante lo svolgimento di attività nell’ambito della
 
 relativa categoria di licenza.
-
 3 I macchinisti o i conducenti di tram possono acquisire metà della loro pratica di
 
 guida mediante pilotaggio; un’ora di pilotaggio conta come mezz’ora di guida.
@@ -1177,15 +1171,14 @@ guida mediante pilotaggio; un’ora di pilotaggio conta come mezz’ora di guida
 
 federale può, su richiesta, autorizzare il conteggio cumulativo della
 pratica di guida su differenti sistemi ferroviari.
-Art. 46
+Art. 469
 
 Pratica di guida minima
 
-1 La pratica minima di guida è di 160 ore nell’arco di 12 mesi per i macchinisti della
+1 La pratica di guida minima è di 160 ore nell’arco di dodici mesi per i macchinisti
 
-categoria D.
-
-2 È di 80 ore nell’arco di 12 mesi per:
+della categoria D su ferrovie a scartamento normale e ridotto.
+2 È di 80 ore nell’arco di dodici mesi per:
 
 a.
 
@@ -1195,49 +1188,43 @@ b.
 
 conducenti di tram con trasporto di viaggiatori.
 
-3 È di 40 ore nell’arco di 12 mesi per:
+3 È di 40 ore nell’arco di dodici mesi per:
 
 a.
 
-macchinisti delle categorie A e B;
+macchinisti delle categorie A e B, esclusi i macchinisti di ferrovie a cremagliera;
 
 b.
 
-conducenti di tram senza trasporto di persone;
+conducenti di tram senza trasporto di viaggiatori;
 
 c.
 
-l’accompagnamento di treni o manovre.
+accompagnatori di treni o di manovre.
 
 d.
 
 conducenti di veicoli motore di ferrovie con condizioni d’esercizio semplici
-ai sensi dell’allegato 3.
+ai sensi dell’allegato 3;
 
-4 Entro i primi due mesi successivi al superamento dell’esame di capacità devono
+e.
 
-essere acquisite:
-a.
+i macchinisti di ferrovie a cremagliera della categoria D;
 
-80 ore per la pratica di guida di cui al capoverso 1;
+4 È di 20 ore nell’arco di dodici mesi per macchinisti di ferrovie a cremagliera della
 
-b.
+categoria A.
+5 La metà della pratica di guida minima di cui ai capoversi 1–4 è acquisita entro i
 
-40 ore per la pratica di guida di cui al capoverso 2;
+primi due mesi successivi al superamento dell’esame di capacità.
+6 In singoli casi motivati, l’Ufficio federale può autorizzare una pratica di guida
 
-c.
+minima ridotta se non vi è pericolo per la sicurezza.
+7 I macchinisti che operano in ambito transfrontaliero assolvono la metà della pratica
 
-20 ore per la pratica di guida di cui al capoverso 3.
-
-5 Per i servizi di costruzione e di manutenzione nonché per i conducenti di veicoli
-
-motore con funzioni di superiore o istruttore, l’Ufficio federale può autorizzare una
-pratica di guida minima ridotta.
-6 Per i macchinisti impiegati su percorsi internazionali metà della pratica minima di
-
-guida deve essere svolta su tratte e in stazioni secondo le Prescrizioni svizzere sulla
-circolazione dei treni6. Per quanto concerne l’altra metà, possono essere
-conteggiate le ore di guida effettuate all’estero.
+di guida minima su tratte e in stazioni conformemente alle Prescrizioni svizzere sulla
+circolazione dei treni10. Per quanto concerne l’altra metà della pratica possono
+essere computate le ore di guida effettuate all’estero.
 Art. 47
 
 Prova della pratica di guida
@@ -1245,11 +1232,12 @@ Prova della pratica di guida
 1 Il titolare di una licenza di cui agli articoli 7, 8, 9, 10, 12 o 13 deve provare la
 
 pratica di guida mediante un modulo rilasciato o riconosciuto dall’Ufficio federale.
-
-6
+9
+10
 
 16
 
+Nuovo testo giusta il n. I dell'O del DATEC del 25 ago. 2005 (RU 2005 4525).
 RS 742.173.001
 
 Abilitazione alla guida di veicoli motore delle ferrovie
@@ -1259,7 +1247,6 @@ Abilitazione alla guida di veicoli motore delle ferrovie
 2 Il titolare della licenza è responsabile della compilazione veritiera e completa del
 
 modulo.
-
 3 Il modulo deve essere conservato per sei anni e va presentato su richiesta agli
 
 organi di vigilanza.
@@ -1270,10 +1257,10 @@ Permesso di pratica di guida
 1 Chi non è in grado di provare la pratica di guida, deve sostenere un esame pratico
 
 stabilito dal perito esaminatore.
-
 2 Dopo un’interruzione della pratica di guida superiore a dodici mesi o in caso di
+
 un’interruzione durante la quale vi siano state modifiche essenziali delle Prescrizioni
-sulla circolazione dei treni7, il perito esaminatore può esigere la completa o parziale
+sulla circolazione dei treni11, il perito esaminatore può esigere la completa o parziale
 ripetizione dell’esame teorico.
 3 I macchinisti che non hanno acquisito la pratica di guida o che l’hanno acquisita
 
@@ -1288,7 +1275,6 @@ anno, a condizione che la sua esperienza lo giustifichi.
 Capitolo 5: Rilascio della licenza
 Art. 49
 1 Se le disposizioni sull’età minima, i requisiti medici e psicologici nonché gli altri
-
 requisiti ai sensi dell’articolo 25 sono soddisfatti, l’Úfficio federale, sulla base della
 valutazione conclusiva dei periti esaminatori, decide in merito al rilascio della
 licenza.
@@ -1308,7 +1294,7 @@ intende rinnovare una licenza deve provare periodicamente, mediante un
 esame, di possedere le conoscenze specifiche richieste per la relativa categoria di
 licenza.
 
-7
+11
 
 RS 742.173.001
 
@@ -1321,12 +1307,10 @@ Ferrovie
 2 Gli esami periodici sono svolti da periti esaminatori. Durante le ripetizioni degli
 
 esami è presente un secondo perito esaminatore.
-
 3 Con riferimento all’esame periodico, l’Ufficio federale può, in singoli casi moti-
 
 vati, obbligare le imprese ferroviarie a formare alla guida di veicoli motore, contro
 indennità, persone impiegate presso altre imprese e a sottoporle ai relativi esami.
-
 4 Le date degli esami vanno comunicate all’Ufficio federale con un preavviso di
 
 quattordici giorni, salvo disposizioni contrarie.
@@ -1341,10 +1325,9 @@ Struttura
 1 Un esame periodico è un esame teorico costituito da una parte scritta e da una
 
 orale.
-
 2 L’esame periodico comprende le parti delle Prescrizioni svizzere sulla circolazione
 
-dei treni8 elencate nella direttiva dell’Ufficio federale, il cui grado di difficoltà varia
+dei treni12 elencate nella direttiva dell’Ufficio federale, il cui grado di difficoltà varia
 a seconda della categoria di licenza.
 3 Eventuali estensioni sono materia degli esami periodici.
 
@@ -1375,7 +1358,7 @@ anno d’età.
 prima della scadenza, purché quest’ultimo sia effettuato nello stesso anno e per la
 stessa attività.
 
-8
+12
 
 18
 
@@ -1412,7 +1395,9 @@ Notifica di capacità compromesse ed esame di idoneità
 
 guenza la sicurezza della circolazione non è più garantita, questi lo notificano al
 proprio superiore e rinunciano a qualsiasi attività soggetta all’obbligo di licenza.
-2 Si impegnano a fornire informazioni veritiere sul proprio stato di salute e comunicano immediatamente al medico di fiducia tutti i cambiamenti essenziali per
+2 Si impegnano a fornire informazioni veritiere sul proprio stato di salute e comuni-
+
+cano immediatamente al medico di fiducia tutti i cambiamenti essenziali per
 l’idoneità medica mediante certificato medico dettagliato. In caso di malattie o
 infortuni che causano un’incapacità lavorativa di più di 30 giorni, la persona lo
 comunica al medico di fiducia che procede alla valutazione. Il medico comunica al
@@ -1443,8 +1428,7 @@ Ritiro della licenza sul posto
 
 a.
 
-mette in pericolo la sicurezza della circolazione trovandosi in stato di
-ebrietà;
+mette in pericolo la sicurezza della circolazione trovandosi in stato di ebrietà;
 
 b.
 
@@ -1461,9 +1445,12 @@ d.
 effettua una corsa di scuola di guida senza l’accompagnamento ai sensi
 dell’articolo 32.
 
-2 Le imprese ferroviarie sono competenti per il ritiro sul posto della licenza. Designano le persone cui spetta questo compito.
+2 Le imprese ferroviarie sono competenti per il ritiro sul posto della licenza. Desi-
+
+gnano le persone cui spetta questo compito.
 3 Il ritiro della licenza è confermato per iscritto.
 4 Le licenze ritirate devono essere trasmesse entro cinque giorni all’Ufficio federale,
+
 che decide immediatamente riguardo alla loro revoca. Nei casi di cui al capoverso 1
 lettera c la licenza può essere riconsegnata direttamente dall’impresa ferroviaria
 dopo che le condizioni sono nuovamente adempiute.
@@ -1500,8 +1487,8 @@ la persona non supera un esame ordinatole per stabilire le sue capacità.
 
 permanente di una licenza, qualora sussista uno dei motivi di diniego di cui
 all’articolo 27 capoverso 4.
-
 4 Se le condizioni per una revoca ai sensi dei capoversi 2 sono soddisfatte solo in
+
 parte, l’Ufficio federale può avvertire la persona interessata oppure decidere la
 restrizione della validità della licenza. Le limitazioni eventualmente decise sono
 iscritte nella licenza.
@@ -1569,9 +1556,9 @@ Esame
 1 Per effettuare corse lungo le tratte e nelle stazioni riportate all’allegato 4 numeri 2
 
 e 3, deve essere superato un esame teorico concernente le necessarie conoscenze
-specifiche delle Prescrizioni svizzere sulla circolazione dei treni9. Lo stesso vale
+specifiche delle Prescrizioni svizzere sulla circolazione dei treni13. Lo stesso vale
 anche per gli esami periodici. In singoli casi motivati l’Ufficio federale può rinunciare a rilasciare la licenza.
-9
+13
 
 RS 742.173.001
 
@@ -1582,11 +1569,12 @@ RS 742.173.001
 Ferrovie
 
 2 Per le corse lungo le tratte e nelle stazioni di cui all’allegato 4 numero 3, i periti
+
 esaminatori possono rilasciare un permesso di guida anziché una licenza, se i conducenti di veicoli motore possiedono conoscenze delle Prescrizioni svizzere sulla
 circolazione dei treni sufficienti a garantire una guida sicura del veicolo motore.
-L’impresa responsabile istruisce queste persone e le sottopone ad un esame. Essa
-compila un elenco delle persone autorizzate, da presentare all’Ufficio federale dietro
-sua richiesta.
+L’impresa responsabile istruisce queste persone e le sottopone a un esame. Essa
+compila un elenco delle persone autorizzate. Tale elenco è da presentare all’Ufficio
+federale su richiesta.14
 3 L’Ufficio federale può riconoscere gli esami sostenuti in zone vicine al confine.
 
 Art. 64
@@ -1624,19 +1612,20 @@ Esame pratico
 
 1 L’Ufficio federale decide il riconoscimento di esami pratici sostenuti all’estero.
 2 Se l’Ufficio federale richiede un esame pratico, questo è effettuato in Svizzera e
-secondo le Prescrizioni svizzere sulla circolazione dei treni10.
 
+secondo le Prescrizioni svizzere sulla circolazione dei treni15.
 Art. 68
 
 Esame teorico
 
 L’Ufficio federale può riconoscere gli esami teorici sostenuti all’estero in zone
 vicine al confine.
-
-10
+14
+15
 
 22
 
+Nuovo testo giusta il n. I dell'O del DATEC del 25 ago. 2005 (RU 2005 4525).
 RS 742.173.001
 
 Abilitazione alla guida di veicoli motore delle ferrovie
@@ -1648,7 +1637,7 @@ Art. 69
 Pratica di guida minima
 
 La metà della pratica minima ai sensi dell’articolo 46 deve essere svolta lungo tratte
-e in stazioni secondo le Prescrizioni svizzere sulla circolazione dei treni11. Per
+e in stazioni secondo le Prescrizioni svizzere sulla circolazione dei treni16. Per
 quanto concerne l’altra metà, possono essere conteggiate le ore di guida effettuate
 all’estero.
 
@@ -1714,7 +1703,7 @@ L’Ufficio federale nomina i periti esaminatori su richiesta dell’impresa fer
 che si occupa della loro formazione. La nomina avviene per iscritto dopo aver
 concluso con successo la formazione.
 
-11
+16
 
 RS 742.173.001
 
@@ -1751,7 +1740,6 @@ assolta.
 3 L’Ufficio federale può sospendere i periti con effetto immediato dalla loro funzio-
 
 ne qualora non soddisfino più i requisiti di cui al capoverso 1.
-
 4 L’accompagnamento richiesto a partire dal 66° anno d’età decade.
 
 Art. 74
@@ -1771,31 +1759,44 @@ Ricusa
 attività, questi può effettuare l’esame solo se non sussiste legittimo sospetto di
 prevenzione.
 2 Del rimanente, è applicabile l’articolo 10 della legge federale del 20 dicembre
-196812 sulla procedura amministrativa.
+
+196817 sulla procedura amministrativa.
 
 Sezione 2: Medico di fiducia
-Art. 76
+Art. 7618
 
 Presupposti
 
-1 Possono diventare medico di fiducia i medici titolari del diploma di «Medico
+1 Possono diventare medico di fiducia i medici riconosciuti in Svizzera titolari del
 
-specialista FMH in medicina del lavoro»
-2 I medici con un diploma federale di «Medico specialista FMH in medicina generale o interna» possono diventare medici di fiducia, se negli ultimi cinque anni hanno
-lavorato per almeno un anno in un servizio riconosciuto di medicina dei trasporti
-svolgendo soprattutto l’attività di medico delle ferrovie.
+diploma di «Medico specialista in medicina del lavoro».
+2 I medici riconosciuti in Svizzera con un diploma di «Medico specialista in medici-
 
-12
+na generale o interna» possono diventare medici di fiducia se:
+
+17
+18
 
 24
 
 RS 172.021
+Nuovo testo giusta il n. I dell'O del DATEC del 25 ago. 2005 (RU 2005 4525).
 
 Abilitazione alla guida di veicoli motore delle ferrovie
 
-Art. 77
-
 742.141.142.1
+
+a.
+
+hanno lavorato per almeno sei mesi in un servizio riconosciuto di medicina
+dei trasporti; oppure se
+
+b.
+
+negli ultimi cinque anni, hanno effettuato almeno 100 controlli medici
+nell’ambito dei trasporti.
+
+Art. 77
 
 Candidatura
 
@@ -1804,10 +1805,9 @@ Candidatura
 richiesta con la prova delle formazioni e delle attività svolte in ambito medico e
 della presenza di locali adeguati e di apparecchiature mediche necessarie ai sensi
 delle direttive dell’Ufficio federale.
-2 L’Ufficio
-
-federale può richiedere ulteriori informazioni relative al candidato.
+2 L’Ufficio federale può richiedere ulteriori informazioni relative al candidato.
 Quest’ultimo ne è informato nel corso della procedura di candidatura.
+
 Art. 78
 
 Nomina
@@ -1828,14 +1828,13 @@ Art. 79
 
 Attività del medico di fiducia
 
-1 I medici di fiducia si impegnano ad effettuare un minimo di 50 controlli all’anno
+1 I medici di fiducia si impegnano ad effettuare un minimo di 30 controlli all’anno
 
-sui conducenti di veicoli motore.
-
+nell’ambito della medicina dei trasporti, di cui almeno 15 su conducenti di veicoli
+motore.19
 2 Sotto la propria responsabilità possono impiegare medici senza il diploma di medi-
 
 co specialista in «medicina del lavoro».
-
 3 L’Ufficio federale può verificare in ogni momento l’attività del medico di fiducia.
 
 Art. 80
@@ -1847,18 +1846,23 @@ Ricusa
 
 attività, può effettuare l’esame in qualità di medico di fiducia solo se non sussiste
 legittimo sospetto di prevenzione.
-
 3 Del rimanente, è applicabile l’articolo 10 della legge federale del 20 dicembre
-196813 sulla procedura amministrativa.
 
+196820 sulla procedura amministrativa.
+19
+
+Nuovo testo giusta il n. I dell'O del DATEC del 25 ago. 2005 (RU 2005 4525).
+
+25
+
+742.141.142.1
 Art. 81
+
+Ferrovie
 
 Conclusione dell’attività del medico di fiducia
 
 L’attività del medico di fiducia termina:
-
-13
-
 a.
 
 in seguito a ritiro;
@@ -1866,14 +1870,6 @@ in seguito a ritiro;
 b.
 
 se l’Ufficio federale non rinnova la nomina;
-
-RS 172.021
-
-25
-
-742.141.142.1
-
-Ferrovie
 
 c.
 
@@ -1898,10 +1894,9 @@ Art. 83
 Presupposti
 
 Possono diventare psicologi di fiducia gli psicologi che:
-a.
-
-sono titolari di un diploma universitario in psicologia riconosciuto in Svizzera;
-
+a.21 titolari di un diploma universitario in psicologia riconosciuto in Svizzera o di
+un titolo di scuola universitaria professionale cui l’Ufficio federale riconosce
+valore equivalente per lo svolgimento di tale attività;
 b.
 
 negli ultimi cinque anni hanno svolto per almeno un anno attività diagnostica all’interno di un servizio psicologico nell’ambito dei trasporti, occupandosi soprattutto del settore ferroviario;
@@ -1919,45 +1914,50 @@ Candidatura
 con la prova delle formazioni e delle attività svolte in ambito psicologico e della
 disponibilità di locali adeguati e delle apparecchiature necessarie ai sensi delle
 direttive dell’Ufficio federale.
-2 L’Ufficio
-
-federale può richiedere ulteriori informazioni relative al candidato.
+2 L’Ufficio federale può richiedere ulteriori informazioni relative al candidato.
 Quest’ultimo ne è informato nel corso della procedura di candidatura.
+
 Art. 85
 
 Nomina
 
 1 Gli psicologi di fiducia sono nominati dall’Ufficio federale.
+20
+21
+
+26
+
+RS 172.021
+Nuovo testo giusta il n. I dell'O del DATEC del 25 ago. 2005 (RU 2005 4525).
+
+Abilitazione alla guida di veicoli motore delle ferrovie
+
+742.141.142.1
+
 2 Possono essere nominati istituti psicologici il cui primario soddisfa i requisiti di
 
 psicologo di fiducia di cui agli articoli 83 e 84 e se è garantito che l’attività di psicologo di fiducia è svolta sotto la sua responsabilità.
 3 La nomina ha validità di cinque anni. Può essere rinnovata se è fornita la prova
 
 della frequenza dell’aggiornamento richiesto secondo le direttive dell’Ufficio federale.
-
 4 Se i requisiti per la nomina non sono più soddisfatti, l’Ufficio federale deve esser-
 
 ne informato immediatamente.
-
-26
-
-Abilitazione alla guida di veicoli motore delle ferrovie
-
 Art. 86
-
-742.141.142.1
 
 Attività dello psicologo di fiducia
 
 1 Gli psicologi di fiducia si impegnano ad effettuare un minimo di 30 controlli sui
 
 conducenti di veicoli motore per anno.
+2 Sotto
 
-2 Sotto la loro responsabilità possono impiegare psicologi che non dispongono
+la loro responsabilità possono impiegare psicologi che non dispongono
 dell’esperienza necessaria.
-3 L’Ufficio federale può verificare in ogni momento l’attività dello psicologo di
 
+3 L’Ufficio federale può verificare in ogni momento l’attività dello psicologo di
 fiducia.
+
 Art. 87
 
 Ricusa
@@ -1966,10 +1966,9 @@ Ricusa
 
 attività, può effettuare l’esame in qualità di psicologo di fiducia, solo se non sussiste
 legittimo sospetto di prevenzione.
-
 2 Del rimanente, è applicabile l’articolo 10 della legge federale del 20 dicembre
-196814 sulla procedura amministrativa.
 
+196822 sulla procedura amministrativa.
 Art. 88
 
 Conclusione dell’attività dello psicologo di fiducia
@@ -1999,30 +1998,29 @@ Gli psicologi di fiducia sono tenuti a conservare i documenti psicologici dei co
 valida. Le imprese ferroviarie responsabili comunicano loro i relativi cambiamenti.
 Una volta conclusa l’attività di psicologo di fiducia, l’accesso agli atti deve essere
 assicurato.
-
-Capitolo 10: Ricorsi ed emolumenti
-Art. 90
-
-Ricorsi
-
-Contro le decisioni dell’Ufficio federale può essere interposto ricorso presso la
-Commissione di ricorso del DATEC.
-
-14
+22
 
 RS 172.021
 
 27
 
 742.141.142.1
-Art. 91
 
 Ferrovie
+
+Capitolo 10: Ricorsi ed emolumenti
+Art. 9023
+
+Ricorsi
+
+Contro le decisioni dell’Ufficio federale può essere interposto ricorso presso la
+Commissione federale di ricorso in materia d’infrastrutture e ambiente del DATEC.
+Art. 91
 
 Emolumenti
 
 La riscossione degli emolumenti è disciplinata dall’ordinanza del 25 novembre
-199815 sugli emolumenti dell’UFT.
+199824 sugli emolumenti dell’UFT.
 
 Capitolo 11: Rilevamento di dati
 Art. 92
@@ -2050,7 +2048,6 @@ gli psicologi di fiducia.
 2 I dati raccolti possono essere impiegati solo per i compiti attribuiti dalla presente
 
 ordinanza.
-
 3 L’accesso ai dati è protetto da profili utente individuali e parole chiave.
 
 Art. 93
@@ -2086,9 +2083,15 @@ dati relativi a misure amministrative e circostanze importanti ad esse correlate
 
 2 Il record sulle persone di cui all’articolo 92 capoverso 1 lettere b–d contiene:
 
-15
+23
+24
 
 28
+
+Nuovo testo giusta il n. I dell'O del DATEC del 25 ago. 2005 (RU 2005 4525).
+RS 742.102
+
+Abilitazione alla guida di veicoli motore delle ferrovie
 
 a.
 
@@ -2101,10 +2104,6 @@ indicazioni sulle specializzazioni tecniche;
 c.
 
 data di nomina.
-
-RS 742.102
-
-Abilitazione alla guida di veicoli motore delle ferrovie
 
 742.141.142.1
 
@@ -2124,11 +2123,13 @@ Disposizioni transitorie
 
 chinista non necessita di un certificato di formazione.
 2 I conducenti di veicoli motore che hanno superato l’esame di capacità o l’esame
+
 periodico non più di due anni prima dell’entrata in vigore della presente ordinanza,
 devono richiedere entro tre anni dall’entrata in vigore all’impresa ferroviaria o
 all’Ufficio federale una licenza per poter continuare a svolgere l’attività soggetta
 all’obbligo di licenza.
 3 I conducenti di veicoli motore che hanno superato l’esame di capacità o l’esame
+
 periodico da più di due anni prima dell’entrata in vigore della presente ordinanza,
 devono sostenere un esame periodico entro tre anni dall’entrata in vigore. Nel corso
 del primo anno successivo all’entrata in vigore della presente ordinanza, la parte
@@ -2139,12 +2140,10 @@ sono già sottoposti ad un esame medico ai sensi dell’articolo 23, sono sottop
 esami medici secondo le scadenze di cui all’articolo 53. Negli altri casi devono
 sottoporsi a un esame medico entro un anno.
 5 I periti esaminatori che hanno condotto esami di capacità per le imprese ferroviarie
-
 prima dell’entrata in vigore della presente ordinanza, devono candidarsi presso
 l’Ufficio federale entro sei mesi dall’entrata in vigore e documentare per iscritto la
 loro attività di esaminatori. L’Ufficio federale decide la nomina o la rimozione dei
 periti esaminatori entro 6 mesi dalla candidatura; può procedere a ulteriori chiarimenti. L’attività di esaminatore può essere proseguita fino alla notifica della decisione.
-
 6 I medici che hanno effettuato per le imprese ferroviarie esami e valutazioni medici
 
 prima dell’entrata in vigore della presente ordinanza, si annunciano all’Ufficio
@@ -2152,16 +2151,16 @@ federale entro dodici mesi dall’entrata in vigore e documentano per iscritto l
 attività. L’Ufficio federale può procedere a ulteriori chiarimenti e decide la nomina o
 la rimozione entro dodici mesi dal loro annuncio. L’attività di controllo medico può
 essere proseguita fino alla notifica della decisione.
-7 Gli psicologi che hanno effettuato per le imprese ferroviarie esami e valutazioni
-
-psicologici per cinque anni prima dell’entrata in vigore della presente ordinanza, si
-annunciano all’Ufficio federale entro dodici mesi dall’entrata in vigore e documentano per iscritto la loro attività. L’Ufficio federale può procedere a ulteriori chiarimenti e decide la nomina o la rimozione entro dodici mesi dal loro annuncio.
 29
 
 742.141.142.1
 
 Ferrovie
 
+7 Gli psicologi che hanno effettuato per le imprese ferroviarie esami e valutazioni
+
+psicologici per cinque anni prima dell’entrata in vigore della presente ordinanza, si
+annunciano all’Ufficio federale entro dodici mesi dall’entrata in vigore e documentano per iscritto la loro attività. L’Ufficio federale può procedere a ulteriori chiarimenti e decide la nomina o la rimozione entro dodici mesi dal loro annuncio.
 L’attività di controllo psicologico può essere proseguita fino alla notifica della
 decisione.
 Art. 96
@@ -2171,11 +2170,9 @@ Entrata in vigore
 1 Fatti salvi i capoversi 2–4, la presente ordinanza entra in vigore il 14 dicembre
 
 2003.
-
 2 Le disposizioni concernenti le ferrovie a scartamento ridotto entrano in vigore
 
 il 1° gennaio 2005.
-
 3 Le disposizioni concernenti le tranvie entrano in vigore il 1° gennaio 2006.
 4 Le disposizioni concernenti l’accompagnamento di treni e manovre per tutte le
 
@@ -2289,7 +2286,7 @@ Montreux–Montbovon
 
 Ferrovie
 
-Allegato 3
+Allegato 325
 (art. 19 cpv. 2)
 
 Ferrovie con condizioni di esercizio semplici
@@ -2308,9 +2305,9 @@ PB
 RB
 SPB
 GGB
-AL
 WAB
-TSOL
+
+25
 
 34
 
@@ -2319,7 +2316,7 @@ Lausanne-Ouchy
 Bergbahn Lauterbrunnen–Mürren
 Le Locle–Les Brenets
 Meiringen–Innertkirchen
-Rheineck-Walzenhausen-Bahn
+Rheineck–Walzenhausen-Bahn
 Dolderbahn
 Monte Generoso
 Jungfraubahn
@@ -2329,39 +2326,43 @@ Pilatusbahn
 Rigibahnen
 Schynige Platte-Bahn
 Gornergrat-Bahn
-Aigle-Leysin
 Wengernalpbahn
-Tramway du Sud-ouest Lausannois
+
+Nuovo testo giusta il n. II dell'O del DATEC del 25 ago. 2005 (RU 2005 4525).
 
 Abilitazione alla guida di veicoli motore delle ferrovie
 
 742.141.142.1
-Allegato 4
+Allegato 426
 (art. 62 e 63)
 
 Corse lungo tratte e in stazioni internazionali
-1. Tratte e stazioni con prescrizioni sulla circolazione dei treni estere
+1. Tratte e stazioni con prescrizioni estere sulla circolazione dei treni
 Eaux-Vives–(Annemasse)
 Genève–La Plaine (corse conformi alla segnalazione)
-stazione Basel Bad–(Weil/-Lörrach/-Grenzach)
-Trasadingen–(Schaffhausen)–Thayngen
-2. Tratte e stazioni con prescrizioni sulla circolazione dei treni svizzere
+Basel Bad Bhf–(Weil/-Lörrach/-Grenzach)
+Erzingen–(Schaffhausen)–Thayngen
+2. Tratte e stazioni con prescrizioni svizzere sulla circolazione dei treni
 Genève–La Plaine (movimenti di manovra)
-(Morteau)–Le Locle Col-des-Roches–La Chaux-de-Fonds
-(St. Louis)–St. Johann–Basel FFS–Basel RB
-(stazione Basel Bad)–Basel FFS–Basel RB–(stazione Basel Bad)
+(Morteau)–Le Locle Col-des-Roches –La Chaux-de-Fonds
+(St. Louis)–St. Johann–Basel SBB–Basel RB
+(Basel Bad Bhf)–Basel FFS–/Basel RB-(Basel Bad Bhf)
 (Erzingen)–Schaffhausen–(Singen)
-(Konstanz)–Kreuzlingen–Kreuzlingen Hafen–(Konstanz)
+(Konstanz)–Kreuzlingen/Kreuzlingen Hafen-(Konstanz)
 (Bregenz)–St. Margrethen
 (Feldkirch)–Buchs
-(Pontarlier)–Les Verrières (servizi di costruzione)
+(Pontarlier)–Les Verrières (Baudienste)
 (Domodossola)–Locarno
-3. Stazioni con prescrizioni sulla circolazione dei treni svizzere ed estere
+3. Stazioni con prescrizioni svizzere ed estere sulla circolazione dei treni
 (Frasne)–Vallorbe
 (Como)–Chiasso
-Genève–La Praille
-Genève-voyageurs
+Genève-La Praille
+Genève-Cornavin
 (Vallorcine)–Châtelard-Frontière
+
+26
+
+Nuovo testo giusta il n. II dell'O del DATEC del 25 ago. 2005 (RU 2005 4525).
 
 35
 
