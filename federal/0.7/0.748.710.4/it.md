@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Convenzione del 1° marzo 1991 sul contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento (con All.)"
 lang: "it"
-version: "2005-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20050219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20050219-it-pdf-a.pdf"
+version: "2005-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20050915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20050915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 giugno 19942
 Ratificata dalla Svizzera con strumento depositato il 3 aprile 1995
 Entrata in vigore per la Svizzera il 21 giugno 1998
 
-(Stato 5 aprile 2005)
+(Stato 15 novembre 2005)
 
 Gli Stati contraenti alla presente Convenzione,
 consapevoli delle incidenze degli atti di terrorismo sulla sicurezza nel mondo,
@@ -322,6 +322,12 @@ Fatto a Montreal il primo giorno del mese di marzo dell’anno mille novecento n
 redatti in lingua araba, francese, inglese, russa e spagnola.
 (Seguono le firme)
 
+7
+
+0.748.710.4
+
+Aviazione
+
 Allegato tecnico
 Parte prima: Descrizione degli esplosivi
 I. Gli esplosivi di cui al paragrafo 1 dell’articolo I della presente Convenzione sono
@@ -340,11 +346,6 @@ c)
 
 dopo essere stati mescolati, sono malleabili o elastici a temperatura normale
 interna.
-7
-
-0.748.710.4
-
-Aviazione
 
 II. I seguenti esplosivi anche se corrispondono alla descrizione degli esplosivi
 fornita al paragrafo I della presente parte, non sono considerati come esplosivi per
@@ -373,6 +374,9 @@ sono destinati ad essere incorporati o sono incorporati in quanto parte integran
 questo periodo di tre anni sono considerati come dispositivi militari debitamente autorizzati in base al paragrafo 4 dell’articolo IV della presente Convenzione.
 
 III. Nella presente parte:
+
+8
+
 –
 
 l’espressione «debitamente autorizzato(i)» di cui ai capoversi a), b) e c) del
@@ -383,17 +387,21 @@ paragrafo II, significa «autorizzato(i) dalle disposizioni legislative e regola
 l’espressione «potenti esplosivi» significa in particolar modo la ciclotetrametilene-tetranitramina (ottogeno, HMX), il tetranitrato di pentaeritrolo
 (pentrite, PETN) e la ciclotrimetilene-trinitramina (esogeno, RDX).
 
+Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
+
+0.748.710.4
+
 Parte seconda: Fattori di rilevamento
 Per fattore di rilevamento si intende una delle sostanze enumerate nella tabella in
 appresso. I fattori di rilevamento illustrati nella tabella in appresso sono destinati ad
 essere utilizzati per rendere gli esplosivi più facilmente individuabili con rilevamento a vapore. In ciascun caso, l’introduzione di un fattore di rilevamento in un esplosivo è effettuata in modo da ottenere una ripartizione omogenea nel prodotto finito.
 La concentrazione minima di un fattore di rilevamento nel prodotto finito al momento della fabbricazione è quella indicata nella tabella.
 
-8
-
-Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
+9
 
 0.748.710.4
+
+Aviazione
 
 Tabella
 Designazione del fattore
@@ -445,19 +453,21 @@ C7H7NO2
 Ogni esplosivo il quale per via della sua composizione naturale, contiene uno dei
 fattori di rilevamento designati, in concentrazione pari o superiore alla concentrazione minima richiesta, è considerato come essendo contrassegnato.
 
-9
+10
+
+Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
 
 0.748.710.4
 
-Aviazione
-
-Campo d'applicazione il 18 febbraio 2004
+Campo d’applicazione il 15 settembre 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione
 di successione (S)
+
+Entrata in vigore
 
 Afghanistana
 Albaniaa
@@ -467,9 +477,11 @@ Argentinab
 Austriab
 Azerbaigiana
 Bahreina
+Bangladesha
 Barbadosa
+Belarusa
 Benina
-Bielorussiaa
+Bhutana
 Boliviaa
 Bosnia e Erzegovinab
 Botswanaa
@@ -480,11 +492,13 @@ Cameruna
 Canadab
 Capo Verdea
 Cilea
-Cina-Hong Konga
+Cina
+Hong Konga c
 Ciproa
 Corea (Sud)*b
+Croazia
 Cuba*a
-Danimarca*a
+Danimarcaa d
 Ecuadora
 Egittoa
 El Salvadora
@@ -495,12 +509,6 @@ Filippinea
 Finlandiab
 Franciab
 Gambiaa
-Georgiaa
-Germaniab
-Ghanaa
-Giapponeb
-Gibutia
-Giordaniaa
 
 1° ottobre
 20 ottobre
@@ -510,9 +518,11 @@ Giordaniaa
 31 maggio
 4 luglio
 30 gennaio
+16 agosto
 12 settembre
-30 marzo
 1° febbraio
+30 marzo
+26 agosto
 1° febbraio
 3 maggio
 19 settembre
@@ -523,9 +533,83 @@ Giordaniaa
 29 novembre
 4 novembre
 2 agosto
+
+2003
+2004 A
+1996 A
+1996 A
+1999
+1999
+2000 A
+1996 A
+2005 A
+2002 A
+2002
+2004 A
+2005 A
+2002
+2004 A
+2000 A
+2001
+1999
+2004 A
+1998 A
+1996
+2002 A
+2000
+
+30 novembre
+19 dicembre
+21 giugno
+21 giugno
+7 maggio
+30 luglio
+2 settembre
+21 giugno
+15 ottobre
+11 novembre
+7 aprile
+29 maggio
+25 ottobre
+2 aprile
+2 luglio
+18 novembre
+3 dicembre
+7 novembre
+5 settembre
+2 agosto
+21 giugno
+3 gennaio
+1° ottobre
+
+2003
+2004
+1998
+1998
+1999
+1999
+2000
+1998
+2005
+2002
+2002
+2004
+2005
+2002
+2004
+2000
+2001
+1999
+2004
+1998
+1998
+2003
+2000
+
 22 marzo
 20 settembre
 2 gennaio
+24 febbraio
 30 novembre
 5 ottobre
 15 dicembre
@@ -538,41 +622,11 @@ Giordaniaa
 5 dicembre
 21 maggio
 20 giugno
-25 aprile
-17 dicembre
-22 aprile
-26 settembre
-11 giugno
-23 maggio
 
-10
-
-Entrata in vigore
-
-2003
-2004 A
-1996 A
-1996 A
-1999
-1999
-2000 A
-1996 A
-2002 A
-2004 A
-2002
-2002
-2004 A
-2000 A
-2001
-1999
-2004 A
-1998 A
-1996
-2002 A
-2000
 2001
 2002 A
 2002
+2005 A
 2001 A
 1998
 1995
@@ -585,37 +639,11 @@ Entrata in vigore
 2001
 1997
 2000 A
-2000 A
-1998
-1998
-1997 A
-2004 A
-1996
 
-30 novembre
-19 dicembre
-21 giugno
-21 giugno
-7 maggio
-30 luglio
-2 settembre
-21 giugno
-11 novembre
-29 maggio
-7 aprile
-2 aprile
-2 luglio
-18 novembre
-3 dicembre
-7 novembre
-5 settembre
-2 agosto
-21 giugno
-3 gennaio
-1° ottobre
 1° luglio
 19 novembre
 3 marzo
+25 aprile
 29 gennaio
 4 dicembre
 21 giugno
@@ -628,37 +656,11 @@ Entrata in vigore
 3 febbraio
 21 giugno
 19 agosto
-24 giugno
-15 febbraio
-21 giugno
-21 giugno
-10 agosto
-21 giugno
 
-2003
-2004
-1998
-1998
-1999
-1999
-2000
-1998
-2002
-2004
-2002
-2002
-2004
-2000
-2001
-1999
-2004
-1998
-1998
-2003
-2000
 1997
 2002
 2002
+2005
 2002
 1998
 1998
@@ -671,14 +673,12 @@ Entrata in vigore
 2002
 1998
 2000
-2000
-1999
-1998
-1998
-2004
-1998
 
-Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
+11
+
+0.748.710.4
+
+Aviazione
 
 Stati partecipanti
 
@@ -687,12 +687,20 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Georgiaa
+Germaniab
+Ghanaa
+Giamaicaa
+Giapponeb
+Gibutia
+Giordaniaa
 Greciab
 Grenadaa
 Guatemalaa
 Guineaa
 Honduras* a
 India*b
+Irlandaa
 Islandaa
 Italiaa
 Kazachistana
@@ -718,26 +726,24 @@ Mongoliaa
 Myanmar* a
 Nigeriaa
 Norvegiab
-Nuova Zelandaa
+Nuova Zelandaa e
 Omana
 Paesi Bassia
-Palaosa
-Panamaa
-Paraguaya
-Perù*a
-Portogalloa
-Qatara
-Regno Unitob
-Guernesey
-Isola di Man
-Isole Caimane
 
+25 aprile
+17 dicembre
+22 aprile
+18 agosto
+26 settembre
+11 giugno
+23 maggio
 30 ottobre
 15 gennaio
 26 novembre
 23 gennaio
 18 febbraio
 16 novembre
+15 luglio
 24 maggio
 26 settembre
 18 maggio
@@ -766,27 +772,25 @@ Isole Caimane
 19 dicembre
 13 dicembre
 4 maggio
-30 novembre
-12 aprile
-15 ottobre
-7 febbraio
-9 ottobre
-9 novembre
-28 aprile
-31 agosto
-31 agosto
-31 agosto
 
-0.748.710.4
+12
 
 Entrata in vigore
 
+2000 A
+1998
+1998
+2005 A
+1997 A
+2004 A
+1996
 1995
 2002 A
 1997 A
 2004
 2004
 1999 A
+2003 A
 2002 A
 2002 A
 1995 A
@@ -815,23 +819,21 @@ Entrata in vigore
 2003
 2001 A
 1998
-2001 A
-1996 A
-2004 A
-1996
-2002 A
-1998 A
-1997
-1999
-1999
-1999
 
+24 giugno
+15 febbraio
+21 giugno
+17 ottobre
+21 giugno
+10 agosto
+21 giugno
 21 giugno
 16 marzo
 21 giugno
 23 marzo
 18 aprile
 15 gennaio
+13 settembre
 23 luglio
 25 novembre
 21 giugno
@@ -860,23 +862,21 @@ Entrata in vigore
 17 febbraio
 11 febbraio
 3 luglio
-29 gennaio
-21 giugno
-14 dicembre
-21 giugno
-8 dicembre
-8 gennaio
-21 giugno
-30 ottobre
-30 ottobre
-30 ottobre
 
+2000
+1999
+1998
+2005
+1998
+2004
+1998
 1998
 2002
 1998
 2004
 2004
 2000
+2003
 2002
 2002
 1998
@@ -905,21 +905,8 @@ Entrata in vigore
 2004
 2002
 1998
-2002
-1998
-2004
-1998
-2002
-1999
-1998
-1999
-1999
-1999
-11
 
-0.748.710.4
-
-Aviazione
+Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
 
 Stati partecipanti
 
@@ -928,6 +915,16 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Palaua
+Panamaa
+Paraguaya
+Perù*a
+Portogalloa
+Qatara
+Regno Unitob
+Guernesey
+Isola di Man
+Isole Caimane
 Isole Falkland
 Isole Vergini britanniche
 Jersey
@@ -955,14 +952,21 @@ Togoa
 Tongaa
 Trinidad e Tobagoa
 Tunisiaa
-Turchia*a
+Turchia*
+Turkmenistana
 Ucrainaa
 Ugandaa
-Ungheriaa
-Uruguaya
-Uzbekistana
-Zambiaa
 
+30 novembre
+12 aprile
+15 ottobre
+7 febbraio
+9 ottobre
+9 novembre
+28 aprile
+31 agosto
+31 agosto
+31 agosto
 31 agosto
 27 novembre
 31 agosto
@@ -991,22 +995,24 @@ Zambiaa
 3 aprile
 28 maggio
 14 dicembre
+14 gennaio
 18 marzo
 2 luglio
-11 gennaio
-14 giugno
-9 giugno
-31 maggio
 
-*
-
-a
-b
-
-12
+0.748.710.4
 
 Entrata in vigore
 
+2001 A
+1996 A
+2004 A
+1996
+2002 A
+1998 A
+1997
+1999
+1999
+1999
 1999
 2000
 1999
@@ -1035,13 +1041,20 @@ Entrata in vigore
 2001 A
 1997 A
 1994
+2005 A
 1999
 2004 A
-1994
-2001 A
-1999 A
-1995 A
 
+29 gennaio
+21 giugno
+14 dicembre
+21 giugno
+8 dicembre
+8 gennaio
+21 giugno
+30 ottobre
+30 ottobre
+30 ottobre
 30 ottobre
 26 gennaio
 30 ottobre
@@ -1070,13 +1083,20 @@ Entrata in vigore
 2 giugno
 21 giugno
 21 giugno
+16 marzo
 17 maggio
 31 agosto
-21 giugno
-13 agosto
-8 agosto
-21 giugno
 
+2002
+1998
+2004
+1998
+2002
+1999
+1998
+1999
+1999
+1999
 1999
 2001
 1999
@@ -1105,8 +1125,56 @@ Entrata in vigore
 2001
 1998
 1998
+2005
 1999
 2004
+
+13
+
+0.748.710.4
+
+Aviazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione
+di successione (S)
+
+Ungheriaa
+Uruguaya
+Uzbekistana
+Zambiaa
+
+11 gennaio
+14 giugno
+9 giugno
+31 maggio
+
+*
+
+a
+b
+c
+
+d
+e
+
+14
+
+Entrata in vigore
+
+1994
+2001 A
+1999 A
+1995 A
+
+21 giugno
+13 agosto
+8 agosto
+21 giugno
+
 1998
 2001
 1999
@@ -1114,9 +1182,14 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi si possono consultare sul Sito Internet dell’Organizzazione dell’aviazione civile internazionale:
-http://www.icao.int od ottenere presso la Direzione del diritto internazionale pubblico
+http://www.icao_int od ottenere presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione trattati internazionali, 3003 Berna.
-Conformemente al par. 2 dell’art. XIII della Convenzione, questo Stato Parte dichiara di
-non essere uno Stato produttore.
-Conformemente al par. 2 dell’art. XIII della Convenzione, questo Stato Parte dichiara di
+Conformemente al par. 2 dell’art. XIII della Conv., questo Stato Parte dichiara di non
 essere uno Stato produttore.
+Conformemente al par. 2 dell’art. XIII della Conv., questo Stato Parte dichiara di essere
+uno Stato produttore.
+In base di una dichiarazione della Repubblica popolare cinese del 22 mar. 2001, la
+convenzione è applicabile dal 1° lug. 1997 alla Regione administrativa speciale (RAS) di
+Hong Kong.
+La Conv. non vale per le Isole Faeröer.
+La Conv. non vale per Tokelau.
