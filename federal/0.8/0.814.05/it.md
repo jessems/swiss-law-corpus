@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convenzione di Basilea del 22 marzo 1989 sul controllo dei movimenti oltre frontiera di rifiuti pericolosi e sulla loro eliminazione (con All.)"
 lang: "it"
-version: "2003-11-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20031111/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20031111-it-pdf-a.pdf"
+version: "2005-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20050921/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20050921-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conchiusa a Basilea il 22 marzo 1989
 Ratificata con strumenti depositati dalla Svizzera il 31 gennaio 1990
 Entrata in vigore per la Svizzera il 5 maggio 1992
 
-(Stato 2 marzo 2004)
+(Stato 15 novembre 2005)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -40,13 +40,14 @@ fatto notare che gli Stati dovrebbero provvedere affinché il produttore adempia
 obblighi relativi al trasporto e all’eliminazione dei rifiuti pericolosi e di altri rifiuti in
 un modo che sia compatibile con la protezione dell’ambiente, qualunque sia il luogo
 nel quale tali rifiuti vengono eliminati,
-riconosciuto pienamente ad ogni Stato il diritto sovrano di vietare l’entrata o l’eliminazione, sul suo territorio, di rifiuti pericolosi e di altri rifiuti provenienti dall’estero,
+riconosciuto pienamente ad ogni Stato il diritto sovrano di vietare l’entrata o l’eliminazione, sul suo territorio, di rifiuti pericolosi e di altri rifiuti provenienti
+dall’estero,
 riconosciuta parimenti la crescente tendenza a voler vietare i movimenti oltre frontiera di rifiuti pericolosi e la loro eliminazione in altri Stati, in particolare nei Paesi
 in via di sviluppo,
 convinte che i rifiuti pericolosi e altri rifiuti, nella misura in cui ciò è compatibile
 con una gestione ecologicamente razionale ed efficace, dovrebbero venir eliminati
 nello Stato in cui sono stati prodotti,
-convinte parimenti che i movimenti oltre frontiera di tali rifiuti, dallo Stato di produzione verso qualsiasi altro Stato, dovrebbero essere autorizzati soltanto se sono
+
 RU 1992 1125
 1
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
@@ -56,8 +57,9 @@ Raccolta.
 
 0.814.05
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
+convinte parimenti che i movimenti oltre frontiera di tali rifiuti, dallo Stato di produzione verso qualsiasi altro Stato, dovrebbero essere autorizzati soltanto se sono
 effettuati in condizioni che non comportano alcun pericolo per la salute umana e per
 l’ambiente e in modo conforme alle disposizioni della presente Convenzione,
 fiduciose che il controllo più severo dei movimenti oltre frontiera di rifiuti pericolosi
@@ -88,11 +90,10 @@ trattamento e di gestione allo scopo di ridurre al minimo la produzione di rifiu
 pericolosi e di altri rifiuti,
 coscienti che la comunità internazionale è sempre più preoccupata dalla necessità di
 controllare severamente i movimenti oltre frontiera di rifiuti pericolosi e di altri
-rifiuti e dalla necessità di ridurre, nella misura del possibile, tali movimenti al minimo,
+rifiuti e dalla necessità di ridurre, nella misura del possibile, tali movimenti al
+minimo,
 preoccupate dal problema del traffico illecito oltre frontiera di rifiuti pericolosi e di
 altri rifiuti,
-considerato che i Paesi in via di sviluppo dispongono di una capacità limitata di
-gestione dei rifiuti pericolosi e di altri rifiuti,
 
 2
 
@@ -101,6 +102,8 @@ e sulla loro eliminazione
 
 0.814.05
 
+considerato che i Paesi in via di sviluppo dispongono di una capacità limitata di
+gestione dei rifiuti pericolosi e di altri rifiuti,
 ribadito che è necessario promuovere il trasferimento, soprattutto verso i Paesi in via
 di sviluppo, di tecniche destinate ad assicurare una gestione razionale dei rifiuti
 pericolosi e di altri rifiuti prodotti localmente, nello spirito delle Linee direttive del
@@ -117,7 +120,8 @@ Art. 1
 
 Campo di applicazione della Convenzione
 
-1. Sono considerati «rifiuti pericolosi» ai sensi della presente Convenzione i seguenti rifiuti che sono oggetto di movimenti oltre frontiera:
+1. Sono considerati «rifiuti pericolosi» ai sensi della presente Convenzione i
+seguenti rifiuti che sono oggetto di movimenti oltre frontiera:
 a)
 
 i rifiuti appartenenti a una delle categorie ché figurano nell’allegato I, tranne
@@ -138,7 +142,13 @@ i materiali radioattivi, sono esclusi dal campo di applicazione della presente C
 4. I rifiuti provenienti dall’esercizio normale di una nave dei quali un altro accordo
 internazionale disciplina l’eliminazione, sono esclusi dal campo di applicazione
 della presente Convenzione.
+
+3
+
+0.814.05
 Art. 2
+
+Protezione dell'equilibrio ecologico
 
 Definizioni
 
@@ -146,13 +156,6 @@ Ai sensi della presente Convenzione:
 1. per «rifiuti» si intendono le sostanze o gli oggetti che si eliminano, che si ha
 l’intenzione di eliminare o che si è tenuti a eliminare in virtù delle disposizioni del
 diritto nazionale;
-
-3
-
-0.814.05
-
-Protezione dell’equilibrio ecologico
-
 2. per «gestione» si intende la raccolta, il trasporto e l’eliminazione dei rifiuti pericolosi o di altri rifiuti, compresa la sorveglianza dei siti in cui avviene l’eliminazione;
 3. per «movimento oltre frontiera» si intende qualsiasi movimento di rifiuti pericolosi o di altri rifiuti in provenienza da una zona sottoposta alla giurisdizione nazionale di uno Stato verso o attraverso una zona sottoposta alla giurisdizione nazionale di
 un altro Stato oppure verso o attraverso una zona non sottoposta alla giurisdizione
@@ -170,8 +173,7 @@ movimenti oltre frontiera dei rifiuti pericolosi e di altri rifiuti, comprese le
 informazioni, e per decidere in merito a dette notifiche conformemente a quanto
 previsto all’articolo 6;
 7. per «corrispondente» si intende l’organismo di una Parte menzionato nell’articolo
-5 e incaricato di ricevere e di trasmettere le informazioni di cui agli articoli 13
-e 16;
+5 e incaricato di ricevere e di trasmettere le informazioni di cui agli articoli 13 e 16;
 8. per «gestione ecologicamente razionale dei rifiuti pericolosi e di altri rifiuti» si
 intendono tutti i provvedimenti di carattere pratico atti a garantire che i rifiuti pericolosi o altri rifiuti siano gestiti in modo da assicurare la protezione della salute umana
 e dell’ambiente dagli effetti nocivi che possono venire da tali rifiuti;
@@ -183,11 +185,7 @@ l’avvio o è avviato un movimento oltre frontiera di rifiuti pericolosi o di a
 ha luogo un movimento oltre frontiera di rifiuti pericolosi o di altri rifiuti perché vi
 siano eliminati o perché vengano caricati prima dell’eliminazione a destinazione di
 una zona non sottoposta alla giurisdizione nazionale di alcuno Stato;
-12. per «Stato di transito» si intende qualsiasi Stato, diverso dallo Stato di esportazione o di importazione, attraverso il quale un movimento oltre frontiera di rifiuti
-pericolosi o di altri rifiuti è previsto o ha luogo;
-13. per «Stati interessati» si intendono le Parti che sono Stato di esportazione o di
-importazione e gli Stati di transito, che siano o no Parte;
-14. per «persona» si intende qualsiasi persona fisica o giuridica;
+
 4
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
@@ -195,6 +193,11 @@ e sulla loro eliminazione
 
 0.814.05
 
+12. per «Stato di transito» si intende qualsiasi Stato, diverso dallo Stato di esportazione o di importazione, attraverso il quale un movimento oltre frontiera di rifiuti
+pericolosi o di altri rifiuti è previsto o ha luogo;
+13. per «Stati interessati» si intendono le Parti che sono Stato di esportazione o di
+importazione e gli Stati di transito, che siano o no Parte;
+14. per «persona» si intende qualsiasi persona fisica o giuridica;
 15. per «esportatore» si intende qualsiasi persona che sottostà alla giurisdizione
 dello Stato di esportazione e che procede all’esportazione di rifiuti pericolosi o di
 altri rifiuti;
@@ -209,7 +212,9 @@ di tali rifiuti e/o che li controlla;
 pericolosi o altri rifiuti e che procede all’eliminazione di tali rifiuti;
 20. per «organizzazione di integrazione politica o economica» si intende qualsiasi
 organizzazione costituita da Stati sovrani alla quale gli Stati membri hanno conferito
-la competenza nei campi retti dalla presente Convenzione e che è debitamente abilitata, secondo le procedure interne, a firmare, ratificare, accettare, approvare o confermare formalmente la Convenzione oppure ad aderirvi;
+la competenza nei campi retti dalla presente Convenzione e che è debitamente
+abilitata, secondo le procedure interne, a firmare, ratificare, accettare, approvare o
+confermare formalmente la Convenzione oppure ad aderirvi;
 21. per «traffico illecito» si intende qualsiasi movimento oltre frontiera di rifiuti
 pericolosi o di altri rifiuti rispondente alle specificazioni di cui all’articolo 9.
 Art. 3
@@ -227,7 +232,13 @@ concernente le informazioni che essa ha comunicato in applicazione del paragrafo
 ricevuto in applicazione dei paragrafi 1 e 2.
 4. Le Parti sono tenute a mettere a disposizione dei loro esportatori le informazioni
 che vengono loro trasmesse dalla Segreteria in applicazione del paragrafo 3.
+
+5
+
+0.814.05
 Art. 4
+
+Protezione dell'equilibrio ecologico
 
 Obblighi generali
 
@@ -238,20 +249,15 @@ o di altri rifiuti destinati all’eliminazione ne informano le altre Parti conf
 
 b)
 
-Le Parti vietano o non permettono l’esportazione di rifiuti pericolosi o di altri rifiuti nelle Parti che hanno vietato l’importazione di tali rifiuti, se questo
+Le Parti vietano o non permettono l’esportazione di rifiuti pericolosi o di
+altri rifiuti nelle Parti che hanno vietato l’importazione di tali rifiuti, se questo divieto è stato notificato conformemente alle disposizioni del capoverso
+a) di cui sopra.
 
-5
-
-0.814.05
-
-Protezione dell’equilibrio ecologico
-
-divieto è stato notificato conformemente alle disposizioni del capoverso a) di
-cui sopra.
 c)
 
-Le Parti vietano o non permettono l’esportazione di rifiuti pericolosi o di altri rifiuti, se lo Stato di importazione non dà per scritto il suo consenso esplicito all’importazione di tali rifiuti, nel caso in cui detto Stato di importazione
-non abbia vietato l’importazione di tali rifiuti.
+Le Parti vietano o non permettono l’esportazione di rifiuti pericolosi o di
+altri rifiuti, se lo Stato di importazione non dà per scritto il suo consenso
+esplicito all’importazione di tali rifiuti, nel caso in cui detto Stato di importazione non abbia vietato l’importazione di tali rifiuti.
 
 2. Ogni Parte prende i provvedimenti atti a:
 
@@ -273,12 +279,13 @@ c)
 
 vegliare affinché le persone che si occupano della gestione dei rifiuti pericolosi o di altri rifiuti all’interno del Paese prendano le misure necessarie per
 prevenire l’inquinamento derivante da tale gestione e, se tale inquinamento
-si produce, per ridurre al minimo le conseguenze sulla salute umana e sull’ambiente;
+si produce, per ridurre al minimo le conseguenze sulla salute umana e
+sull’ambiente;
 
 d)
 
-vegliare affinché i movimenti oltre frontiera di rifiuti pericolosi e di altri rifiuti siano ridotti al minimo compatibile con una gestione efficace ed ecologicamente razionale di tali rifiuti e che vengano effettuati in modo da proteggere la salute umana e l’ambiente dagli effetti nocivi che potrebbero
-risultarne;
+vegliare affinché i movimenti oltre frontiera di rifiuti pericolosi e di altri
+rifiuti siano ridotti al minimo compatibile con una gestione efficace ed ecologicamente razionale di tali rifiuti e che vengano effettuati in modo da proteggere la salute umana e l’ambiente dagli effetti nocivi che potrebbero risultarne;
 
 e)
 
@@ -295,6 +302,11 @@ esigere che le informazioni sui previsti movimenti oltre frontiera di rifiuti
 pericolosi e di altri rifiuti siano comunicate agli Stati interessati, conformemente all’allegato V-A, affinché essi possano valutare le conseguenze per la
 salute umana e per l’ambiente dei suddetti movimenti;
 
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e sulla loro eliminazione
+
+0.814.05
+
 g)
 
 impedire le importazioni di rifiuti pericolosi e di altri rifiuti, se ha motivo di
@@ -306,11 +318,6 @@ cooperare con le altre Parti e le altre organizzazioni interessate, direttamente
 o per il tramite della Segreteria, ad attività relative in particolare alla diffusione di informazioni sui movimenti oltre frontiera di rifiuti pericolosi e di
 altri rifiuti allo scopo di migliorare la gestione ecologicamente razionale di
 tali rifiuti e di impedire il traffico illecito.
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
-
-0.814.05
 
 3. Le Parti considerano che il traffico illecito di rifiuti pericolosi e di altri rifiuti
 costituisce un’infrazione penale.
@@ -345,10 +352,17 @@ direttive tecniche per la gestione ecologicamente razionale dei rifiuti che sott
 alla presente Convenzione.
 9. Le Parti prendono i provvedimenti necessari affinché i movimenti oltre frontiera
 di rifiuti pericolosi e di altri rifiuti vengano autorizzati soltanto:
+
+7
+
+0.814.05
+
+Protezione dell'equilibrio ecologico
+
 a)
 
-se lo Stato di esportazione non dispone dei mezzi tecnici e degli impianti necessari o dei siti di eliminazione richiesti per eliminare i rifiuti in questione
-secondo metodi ecologicamente razionali ed efficaci, oppure
+se lo Stato di esportazione non dispone dei mezzi tecnici e degli impianti
+necessari o dei siti di eliminazione richiesti per eliminare i rifiuti in questione secondo metodi ecologicamente razionali ed efficaci, oppure
 
 b)
 
@@ -360,12 +374,6 @@ c)
 se il movimento oltre frontiera in questione è conforme ad altri criteri che
 saranno stabiliti dalle Parti purché detti criteri non siano in contraddizione
 con gli obiettivi della presente Convenzione.
-
-7
-
-0.814.05
-
-Protezione dell’equilibrio ecologico
 
 10. L’obbligo, sancito dalla presente Convenzione, che gli Stati produttori di rifiuti
 pericolosi e di altri rifiuti hanno di esigere che i rifiuti siano trattati secondo metodi
@@ -396,27 +404,26 @@ Convenzione nei loro riguardi, sugli organi che hanno designato come corrisponde
 3. Informano la Segreteria su qualsiasi cambiamento apportato alle designazioni che
 hanno fatto in applicazione del paragrafo 2 di cui sopra, entro il termine di un mese
 dalla data in cui il cambiamento è stato deciso.
-Art. 6
-
-Movimenti oltre frontiera fra le Parti
-
-1. Lo Stato di esportazione notifica per scritto, per il tramite dell’autorità competente dello Stato di esportazione, all’autorità competente degli Stati interessati ogni
-previsto movimento oltre frontiera di rifiuti pericolosi o di altri rifiuti, oppure esige
-che il produttore o l’esportatore lo faccia. Dette notifiche devono contenere le dichiarazioni e le informazioni specificate nell’allegato V-A, redatte in una lingua che
-possa essere accettata dallo Stato di importazione. A ciascuno degli Stati interessati
-sarà inviata una sola notifica.
-2. Lo Stato di importazione conferma per scritto a chi ha inviato la notifica di averla
-ricevuta, e nel contempo consente al movimento con o senza riserva, oppure nega
-l’autorizzazione a procedere al movimento, oppure chiede un complemento d’infor-
 
 8
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
 e sulla loro eliminazione
 
+Art. 6
+
 0.814.05
 
-mazione. Una copia della risposta definitiva dello Stato di importazione è inviata
+Movimenti oltre frontiera fra le Parti
+
+1. Lo Stato di esportazione notifica per scritto, per il tramite dell’autorità competente dello Stato di esportazione, all’autorità competente degli Stati interessati ogni
+previsto movimento oltre frontiera di rifiuti pericolosi o di altri rifiuti, oppure esige
+che il produttore o l’esportatore lo faccia. Dette notifiche devono contenere le
+dichiarazioni e le informazioni specificate nell’allegato V-A, redatte in una lingua
+che possa essere accettata dallo Stato di importazione. A ciascuno degli Stati interessati sarà inviata una sola notifica.
+2. Lo Stato di importazione conferma per scritto a chi ha inviato la notifica di averla
+ricevuta, e nel contempo consente al movimento con o senza riserva, oppure nega
+l’autorizzazione a procedere al movimento, oppure chiede un complemento d’informazione. Una copia della risposta definitiva dello Stato di importazione è inviata
 alle autorità competenti degli Stati interessati che sono Parte.
 3. Lo Stato di esportazione autorizza il produttore o l’esportatore ad iniziare il
 movimento oltre frontiera soltanto dopo aver ricevuto la conferma scritta che:
@@ -436,19 +443,29 @@ al movimento con o senza riserva, oppure se nega l’autorizzazione a procedere 
 movimento, oppure se chiede un complemento d’informazione. Lo Stato di esportazione autorizza l’inizio del movimento oltre frontiera soltanto dopo aver ricevuto la
 conferma scritta dello Stato di transito. Tuttavia, se in qualsiasi momento una Parte
 decide di non chiedere un consenso preventivo scritto, sia in generale sia in condizioni particolari, per quanto concerne i movimenti oltre frontiera di rifiuti pericolosi
-o di altri rifiuti, oppure se modifica le sue prescrizioni in merito, essa informa immediatamente le altre Parti della sua decisione conformemente alle disposizioni
-dell’articolo l3. In quest’ultimo caso, se lo Stato d’esportazione non riceve alcuna risposta entro il termine di 60 giorni a contare dalla ricezione della notifica fatta dallo
-Stato di transito, può permettere che l’esportazione in questione avvenga attraverso
-lo Stato di transito.
+o di altri rifiuti, oppure se modifica le sue prescrizioni in merito, essa informa
+immediatamente le altre Parti della sua decisione conformemente alle disposizioni
+dell’articolo l3. In quest’ultimo caso, se lo Stato d’esportazione non riceve alcuna
+risposta entro il termine di 60 giorni a contare dalla ricezione della notifica fatta
+dallo Stato di transito, può permettere che l’esportazione in questione avvenga
+attraverso lo Stato di transito.
 5. Quando, in un movimento oltre frontiera di rifiuti, tali rifiuti sono giuridicamente
 definiti o considerati pericolosi soltanto:
 a)
 
-dallo Stato di esportazione, le disposizioni del paragrafo 9 del presente articolo che si applicano all’importatore o all’eliminatore e allo Stato di importazione si applicheranno mutatis mutandis all’esportatore e allo Stato di esportazione, rispettivamente
+dallo Stato di esportazione, le disposizioni del paragrafo 9 del presente articolo che si applicano all’importatore o all’eliminatore e allo Stato di importazione si applicheranno mutatis mutandis all’esportatore e allo Stato di
+esportazione, rispettivamente
+
+9
+
+0.814.05
+
+Protezione dell'equilibrio ecologico
 
 b)
 
-dallo Stato di importazione o dagli Stati di importazione e di transito, le disposizioni dei paragrafi 1, 3, 4 e 6 del presente articolo che si applicano
+dallo Stato di importazione o dagli Stati di importazione e di transito, le
+disposizioni dei paragrafi 1, 3, 4 e 6 del presente articolo che si applicano
 all’esportatore e allo Stato di esportazione si applicheranno mutatis mutandis
 all’importatore o all’eliminatore e allo Stato di importazione, rispettivamente
 
@@ -462,34 +479,41 @@ chimiche vengono spediti sempre allo stesso eliminatore attraverso lo stesso uff
 doganale in uscita dallo Stato di esportazione, lo stesso ufficio doganale in entrata
 nel Paese di importazione e, in caso di transito, attraverso gli stessi uffici doganali in
 entrata e in uscita del o degli Stati di transito.
-9
-
-0.814.05
-
-Protezione dell’equilibrio ecologico
-
 7. Gli Stati interessati possono subordinare il loro consenso scritto a impiegare la
 procedura di notifica generale ai sensi del paragrafo 6 alla comunicazione di determinate informazioni, come la quantità esatta dei rifiuti pericolosi o di altri rifiuti
 oppure elenchi periodici di tali rifiuti.
-8. La notifica generale e il consenso scritto di cui ai paragrafi 6 e 7 possono concernere più spedizioni di rifiuti pericolosi o di altri rifiuti durante un periodo massimo di 12 mesi.
-9. Le Parti esigono che chiunque si incarica di un movimento oltre frontiera di rifiuti pericolosi o di altri rifiuti firmi il documento di trasporto al momento della
+8. La notifica generale e il consenso scritto di cui ai paragrafi 6 e 7 possono
+concernere più spedizioni di rifiuti pericolosi o di altri rifiuti durante un periodo
+massimo di 12 mesi.
+9. Le Parti esigono che chiunque si incarica di un movimento oltre frontiera di
+rifiuti pericolosi o di altri rifiuti firmi il documento di trasporto al momento della
 fornitura o della presa in consegna dei rifiuti. Esigono pure che l’eliminatore informi
 l’esportatore e l’autorità competente dello Stato di esportazione della ricezione dei
-rifiuti e, il momento venuto, del compimento delle operazioni di eliminazione secondo le modalità indicate nella notifica. Se una tale informazione non perviene allo
-Stato di esportazione, l’autorità competente di detto Stato o l’esportatore comunica il
-fatto allo Stato di importazione.
+rifiuti e, il momento venuto, del compimento delle operazioni di eliminazione
+secondo le modalità indicate nella notifica. Se una tale informazione non perviene
+allo Stato di esportazione, l’autorità competente di detto Stato o l’esportatore comunica il fatto allo Stato di importazione.
 10. La notifica e la risposta richieste ai termini del presente articolo devono essere
 comunicate all’autorità competente delle Parti interessate o all’organo statale competente se si tratta di uno Stato non Parte.
 11. Gli Stati di importazione o di transito che sono Parte possono esigere come
 condizione per l’entrata, che ogni movimento oltre frontiera di rifiuti pericolosi o di
-altri rifiuti sia coperto da un’assicurazione, una fideiussione o da altre forme di garanzia.
+altri rifiuti sia coperto da un’assicurazione, una fideiussione o da altre forme di
+garanzia.
 Art. 7
 
 Movimenti oltre frontiera attraverso il territorio di Stati
 che non sono Parte
 
-Le disposizioni del paragrafo 2 dell’articolo 6 della presente Convenzione si applicano mutatis mutandis ai movimenti oltre frontiera di rifiuti pericolosi o di altri rifiuti provenienti da una Parte attraverso uno o più Stati che non sono Parte.
+Le disposizioni del paragrafo 2 dell’articolo 6 della presente Convenzione si applicano mutatis mutandis ai movimenti oltre frontiera di rifiuti pericolosi o di altri
+rifiuti provenienti da una Parte attraverso uno o più Stati che non sono Parte.
+
+10
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e sulla loro eliminazione
+
 Art. 8
+
+0.814.05
 
 Obbligo di reimportare
 
@@ -502,19 +526,12 @@ esportazione e la Segreteria oppure entro un altro termine convenuto fra gli Sta
 interessati. A tale scopo, la reimportazione di tali rifiuti nello Stato di esportazione
 non sarà né negata, né ritardata, né impedita dallo Stato di esportazione e da ogni
 Parte di transito.
-
-10
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
-
 Art. 9
-
-0.814.05
 
 Traffico illecito
 
-1. Ai sensi della presente Convenzione è considerato traffico illecito qualsiasi movimento oltre frontiera di rifiuti pericolosi o di altri rifiuti:
+1. Ai sensi della presente Convenzione è considerato traffico illecito qualsiasi
+movimento oltre frontiera di rifiuti pericolosi o di altri rifiuti:
 a)
 
 effettuato senza che ne sia stata data notifica a tutti gli Stati interessati conformemente alle disposizioni della presente Convenzione; o
@@ -533,7 +550,9 @@ che non è materialmente conforme ai documenti; o
 
 e)
 
-che comporta una eliminazione deliberata (p. es. deversamento) di rifiuti pericolosi o di altri rifiuti, in violazione delle disposizioni della presente Convenzione e dei principi generali del diritto internazionale.
+che comporta una eliminazione deliberata (p. es. deversamento) di rifiuti
+pericolosi o di altri rifiuti, in violazione delle disposizioni della presente
+Convenzione e dei principi generali del diritto internazionale.
 
 2. Nel caso in cui un movimento oltre frontiera di rifiuti pericolosi o di altri rifiuti è
 considerato come traffico illecito a causa del comportamento dell’esportatore o del
@@ -554,6 +573,12 @@ si oppongono al ritorno di tali rifiuti nello Stato di esportazione né lo ritar
 considerato traffico illecito a causa del comportamento dell’importatore o dell’eliminatore, lo Stato di importazione provvede affinché i rifiuti in questione vengano
 eliminati in modo ecologicamente razionale dall’importatore o dall’eliminatore o, se
 del caso, da lui stesso, entro un termine di 30 giorni dal momento in cui lo Stato di
+11
+
+0.814.05
+
+Protezione dell'equilibrio ecologico
+
 importazione ha avuto conoscenza del traffico illecito oppure entro un altro termine
 convenuto fra gli Stati interessati. A tale scopo le Parti interessate cooperano, secondo le necessità, per eliminare i rifiuti secondo metodi ecologicamente razionali.
 4. Quando la responsabilità del traffico illecito non può essere addossata né
@@ -561,13 +586,7 @@ all’esportatore o al produttore, né all’importatore o all’eliminatore, le
 5. Ogni Parte adotta norme interne atte a prevenire e a perseguire severamente il
 traffico illecito. Le Parti cooperano per realizzare gli obiettivi enunciati nel presente
 articolo.
-
-11
-
-0.814.05
 Art. 10
-
-Protezione dell’equilibrio ecologico
 
 Cooperazione internazionale
 
@@ -580,18 +599,22 @@ intese ad incoraggiare la gestione ecologicamente razionale dei rifiuti pericolo
 
 b)
 
-collaborano nell’ambito della sorveglianza degli effetti della gestione dei rifiuti pericolosi sulla salute umana e sull’ambiente;
+collaborano nell’ambito della sorveglianza degli effetti della gestione dei
+rifiuti pericolosi sulla salute umana e sull’ambiente;
 
 c)
 
-collaborano, fatte salve le loro leggi, i loro regolamenti e le loro politiche nazionali, allo sviluppo e all’applicazione di nuove tecnologie ecologicamente
-razionali, che producano pochi rifiuti, e al miglioramento delle tecnologie esistenti per eliminare, nella misura del possibile, la produzione di rifiuti pericolosi e di altri rifiuti e all’elaborazione di metodi più efficaci per garantirne
-la gestione ecologicamente razionale, in particolare studiando le ripercussioni economiche, sociali e ambientali dell’adozione di tali innovazioni o perfezionamenti tecnici;
+collaborano, fatte salve le loro leggi, i loro regolamenti e le loro politiche
+nazionali, allo sviluppo e all’applicazione di nuove tecnologie ecologicamente razionali, che producano pochi rifiuti, e al miglioramento delle tecnologie esistenti per eliminare, nella misura del possibile, la produzione di
+rifiuti pericolosi e di altri rifiuti e all’elaborazione di metodi più efficaci per
+garantirne la gestione ecologicamente razionale, in particolare studiando le
+ripercussioni economiche, sociali e ambientali dell’adozione di tali innovazioni o perfezionamenti tecnici;
 
 d)
 
 collaborano attivamente, fatte salve le loro leggi, i loro regolamenti e le loro
-politiche nazionali, al trasferimento delle tecniche relative alla gestione ecologicamente razionale dei rifiuti pericolosi e degli altri rifiuti e dei sistemi di organizzazione di tale gestione. Esse collaborano anche per promuovere lo sviluppo dei mezzi tecnici delle Parti, in particolare nei confronti di quelle Parti
+politiche nazionali, al trasferimento delle tecniche relative alla gestione ecologicamente razionale dei rifiuti pericolosi e degli altri rifiuti e dei sistemi di
+organizzazione di tale gestione. Esse collaborano anche per promuovere lo sviluppo dei mezzi tecnici delle Parti, in particolare nei confronti di quelle Parti
 che avessero bisogno di un tale aiuto tecnico o che lo chiedessero;
 
 e)
@@ -601,7 +624,14 @@ collaborano all’elaborazione di direttive tecniche e/o di codici di buone prat
 3. Le Parti ricorreranno ai mezzi appropriati per cooperare nell’intento di aiutare i
 Paesi in via di sviluppo ad applicare le disposizioni contenute nei capoversi a), b), c)
 e d) del paragrafo 2 dell’articolo 4.
-4. Conto tenuto delle necessità dei Paesi in via di sviluppo, si incoraggia la cooperazione fra le Parti e le competenti organizzazioni internazionali in vista di promuovere, fra l’altro, la sensibilizzazione del pubblico, lo sviluppo di una gestione razionale dei rifiuti pericolosi e di altri rifiuti e il ricorso a nuove tecnologie poco inquinanti.
+4. Conto tenuto delle necessità dei Paesi in via di sviluppo, si incoraggia la cooperazione fra le Parti e le competenti organizzazioni internazionali in vista di promuo12
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e sulla loro eliminazione
+
+0.814.05
+
+vere, fra l’altro, la sensibilizzazione del pubblico, lo sviluppo di una gestione razionale dei rifiuti pericolosi e di altri rifiuti e il ricorso a nuove tecnologie poco inquinanti.
 Art. 11
 
 Accordi bilaterali, multilaterali e regionali
@@ -610,14 +640,6 @@ Accordi bilaterali, multilaterali e regionali
 movimenti oltre frontiera di rifiuti pericolosi o di altri rifiuti con Parti o non Parti a
 condizione che tali accordi o convenzioni non compromettano la gestione ecologicamente razionale dei rifiuti pericolosi e degli altri rifiuti prescritta dalla presente
 Convenzione. Tali accordi o convenzioni devono enunciare disposizioni che non
-
-12
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
-
-0.814.05
-
 siano meno razionali, sotto il profilo ecologico, di quelle previste dalla presente
 Convenzione, pur tenendo conto degli interessi dei Paesi in via di sviluppo.
 2. Le Parti notificano alla Segreteria ogni accordo o convenzione bilaterale, multilaterale o regionale ai sensi del paragrafo 1, nonché quelli che hanno concluso prima
@@ -636,8 +658,8 @@ Art. 13
 Comunicazione delle informazioni
 
 1. Le Parti provvedono affinché, ogni volta che vengono a conoscenza di un incidente, capitato nel corso di un movimento oltre frontiera di rifiuti pericolosi o di altri
-rifiuti o della loro eliminazione, suscettibile di presentare rischi per la salute umana e
-l’ambiente di altri Stati, questi ne vengano immediatamente informati.
+rifiuti o della loro eliminazione, suscettibile di presentare rischi per la salute umana
+e l’ambiente di altri Stati, questi ne vengano immediatamente informati.
 2. Le Parti si informano reciprocamente, per il tramite della Segreteria:
 a)
 
@@ -655,6 +677,12 @@ c)
 delle loro decisioni di non autorizzare, completamente o in parte, l’importazione di rifiuti pericolosi o di altri rifiuti affinché siano eliminati in una zona
 sottoposta alla loro giurisdizione nazionale;
 
+13
+
+0.814.05
+
+Protezione dell'equilibrio ecologico
+
 d)
 
 delle loro decisioni di limitare o vietare le esportazioni di rifiuti pericolosi o
@@ -671,12 +699,6 @@ a)
 
 le autorità competenti e i corrispondenti che hanno designato, conformemente all’articolo 5;
 
-13
-
-0.814.05
-
-Protezione dell’equilibrio ecologico
-
 b)
 
 i movimenti oltre frontiera di rifiuti pericolosi e di altri rifiuti ai quali hanno
@@ -684,8 +706,9 @@ partecipato, in particolare:
 i) la quantità di rifiuti pericolosi e di altri rifiuti esportata, la categoria alla
 quale appartengono i rifiuti, le loro caratteristiche, la loro destinazione,
 il Paese di transito e il metodo di eliminazione impiegato secondo quanto specificato nella loro presa di posizione;
-ii) la quantità di rifiuti pericolosi e di altri rifiuti importata, la categoria alla quale appartengono i rifiuti, le loro caratteristiche, la loro origine e il
-metodo di eliminazione impiegato;
+ii) la quantità di rifiuti pericolosi e di altri rifiuti importata, la categoria
+alla quale appartengono i rifiuti, le loro caratteristiche, la loro origine e
+il metodo di eliminazione impiegato;
 iii) le eliminazioni alle quali hanno proceduto in modo diverso da quanto
 previsto;
 iv) gli sforzi intesi a ridurre il volume dei rifiuti pericolosi o di altri rifiuti
@@ -697,16 +720,19 @@ i provvedimenti adottati per applicare la presente Convenzione;
 
 d)
 
-i dati statistici relativi agli effetti della produzione, del trasporto e dell’eliminazione di rifiuti pericolosi o di altri rifiuti sulla salute umana e sull’ambiente;
+i dati statistici relativi agli effetti della produzione, del trasporto e
+dell’eliminazione di rifiuti pericolosi o di altri rifiuti sulla salute umana e
+sull’ambiente;
 
 e)
 
-gli accordi e le convenzioni bilaterali, multilaterali e regionali conclusi in applicazione dell’articolo 11 della presente Convenzione;
+gli accordi e le convenzioni bilaterali, multilaterali e regionali conclusi in
+applicazione dell’articolo 11 della presente Convenzione;
 
 f)
 
-gli incidenti capitati durante un movimento oltre frontiera o l’eliminazione di
-rifiuti pericolosi o di altri rifiuti e le misure prese;
+gli incidenti capitati durante un movimento oltre frontiera o l’eliminazione
+di rifiuti pericolosi o di altri rifiuti e le misure prese;
 
 g)
 
@@ -727,7 +753,14 @@ una copia di ciascuna notifica concernente un determinato movimento oltre fronti
 di rifiuti pericolosi o di altri rifiuti e di ciascuna decisione ivi relativa sia inviata alla
 Segreteria, quando una Parte il cui ambiente rischia di subire conseguenze da detto
 movimento l’ha richiesto.
+14
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e sulla loro eliminazione
+
 Art. 14
+
+0.814.05
 
 Questioni finanziarie
 
@@ -736,14 +769,6 @@ riduzione della loro produzione. Le Parti decideranno i meccanismi appropriati p
 finanziamento volontario.
 2. Le Parti considereranno l’istituzione di un fondo rinnovabile per prestare aiuto, a
 titolo provvisorio, in casi di emergenza al fine di limitare al minimo i danni derivanti
-
-14
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
-
-0.814.05
-
 da incidenti capitati durante un movimento oltre frontiera o durante l’eliminazione di
 rifiuti pericolosi e di altri rifiuti.
 Art. 15
@@ -766,7 +791,8 @@ Parti alla presente Convenzione.
 presente Convenzione; inoltre:
 a)
 
-promuove l’armonizzazione delle politiche, delle strategie e delle misure necessarie per ridurre al minimo i danni causati alla salute umana e all’ambiente dai rifiuti pericolosi e dagli altri rifiuti;
+promuove l’armonizzazione delle politiche, delle strategie e delle misure
+necessarie per ridurre al minimo i danni causati alla salute umana e all’ambiente dai rifiuti pericolosi e dagli altri rifiuti;
 
 b)
 
@@ -785,7 +811,12 @@ d)
 
 esamina e adotta i protocolli, a seconda del bisogno;
 
+15
+
+0.814.05
 e)
+
+Protezione dell'equilibrio ecologico
 
 istituisce gli organi sussidiari ritenuti necessari all’applicazione della presente Convenzione.
 
@@ -793,12 +824,6 @@ istituisce gli organi sussidiari ritenuti necessari all’applicazione della pre
 ogni Stato non Parte alla presente Convenzione, possono farsi rappresentare in
 qualità di osservatore alle riunioni della Conferenza delle Parti. Qualsiasi altro organo o organismo nazionale o internazionale, statale o non statale, qualificato in materia di rifiuti pericolosi o di altri rifiuti, che abbia informato la Segreteria del suo
 desiderio di farsi rappresentare in qualità di osservatore a una riunione della Conferenza delle Parti, può essere ammesso a parteciparvi, purché almeno un terzo delle
-15
-
-0.814.05
-
-Protezione dell’equilibrio ecologico
-
 Parti non sollevi obiezioni. L’ammissione e la partecipazione degli osservatori sono
 subordinate al rispetto dell’ordinamento interno adottato dalla Conferenza delle
 Parti.
@@ -821,12 +846,14 @@ b)
 
 redigere e trasmettere rapporti sulla base delle informazioni ricevute secondo
 gli articoli 3, 4, 5, 6, 11 e 13, nonché sulla base delle informazioni ottenute
-in occasione delle riunioni degli organi sussidiari istituiti in virtù dell’articolo 15 e, se del caso, sulla base delle informazioni fornite dai competenti organismi interstatali o non statali;
+in occasione delle riunioni degli organi sussidiari istituiti in virtù
+dell’articolo 15 e, se del caso, sulla base delle informazioni fornite dai competenti organismi interstatali o non statali;
 
 c)
 
-allestire rapporti sulle attività svolte nell’esercizio delle mansioni che le sono
-state assegnate in virtù della presente Convenzione e presentarli alla Conferenza delle Parti;
+allestire rapporti sulle attività svolte nell’esercizio delle mansioni che le
+sono state assegnate in virtù della presente Convenzione e presentarli alla
+Conferenza delle Parti;
 
 d)
 
@@ -848,20 +875,24 @@ ricevere le informazioni provenienti dalla Parti e comunicare a queste ultime
 informazioni su:
 – le fonti di assistenza e formazione tecnica;
 – le competenze tecniche e scientifiche disponibili;
-– le fonti di consulenza e di servizi di esperti; e
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e sulla loro eliminazione
+
+–
+–
+
+0.814.05
+
+le fonti di consulenza e di servizi di esperti; e
 le risorse disponibili
+
 per un aiuto, su domanda, in settori quali:
 – l’amministrazione del sistema di notifica secondo la presente Convenzione;
 – la gestione dei rifiuti pericolosi e di altri rifiuti;
 – le tecnologie ecologicamente razionali relative ai rifiuti pericolosi e a
 altri rifiuti, quali le tecnologie poco inquinanti o senza rifiuti;
 – la valutazione delle discariche e degli impianti di eliminazione;
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
-
-0.814.05
-
 – la sorveglianza sui rifiuti pericolosi e altri rifiuti; e
 – gli interventi in casi urgenti;
 h)
@@ -877,8 +908,8 @@ della Segreteria;
 i)
 
 aiutare le Parti, su richiesta, a scoprire i casi di traffico illecito e comunicare
-immediatamente alle Parti interessate tutte le informazioni che ha ricevuto su
-eventuali traffici illeciti;
+immediatamente alle Parti interessate tutte le informazioni che ha ricevuto
+su eventuali traffici illeciti;
 
 j)
 
@@ -897,7 +928,13 @@ mansioni di segreteria previste dalla presente Convenzione. Durante tale riunion
 Conferenza delle Parti valuterà anche il modo in cui l’attuale segreteria provvisoria
 ha svolto le mansioni che le erano state affidate, in particolare per quanto concerne il
 paragrafo l che precede, e deciderà delle strutture che meglio si confanno all’esercizio di dette mansioni.
+
+17
+
+0.814.05
 Art. 17
+
+Protezione dell'equilibrio ecologico
 
 Emendamenti alla Convenzione
 
@@ -909,13 +946,6 @@ corso delle riunioni delle Parti al protocollo in questione. Il testo di ogni em
 prima della riunione nella quale è proposto per l’adozione. A titolo informativo, la
 Segreteria comunica gli emendamenti proposti anche ai firmatari della presente
 Convenzione.
-
-17
-
-0.814.05
-
-Protezione dell’equilibrio ecologico
-
 3. Le Parti non risparmiano alcuno sforzo per pervenire, in merito ad ogni emendamento proposto alla presente Convenzione, a un accordo per consenso. Una volta
 esaurite tutte le possibilità di addivenire a un consenso e se un accordo non è stato
 trovato, come ultima risorsa l’emendamento viene adottato se approvato in votazione con la maggioranza dei tre quarti delle Parti presenti alla riunione e aventi espresso il voto, e sottoposto dal Depositario a tutte le Parti per ratifica, approvazione,
@@ -928,27 +958,38 @@ sufficiente.
 degli emendamenti sono depositati presso il Depositario. Gli emendamenti adottati
 conformemente ai precedenti paragrafi 3 o 4 entrano in vigore fra le Parti che li
 hanno accettati il novantesimo giorno dopo che il Depositario ha ricevuto il loro
-strumento di ratifica, di approvazione, di conferma formale o di accettazione da almeno i tre quarti delle Parti che li hanno accettati o da almeno i due terzi delle Parti
-al protocollo in questione, che li ha accettati, salvo disposizione contraria nel protocollo in questione. Per ogni altra Parte, gli emendamenti entrano in vigore il novantesimo giorno dopo il deposito, ad opera della Parte in questione, del suo strumento
-di ratifica, di approvazione, di conferma formale o di accettazione degli emendamenti.
+strumento di ratifica, di approvazione, di conferma formale o di accettazione da
+almeno i tre quarti delle Parti che li hanno accettati o da almeno i due terzi delle
+Parti al protocollo in questione, che li ha accettati, salvo disposizione contraria nel
+protocollo in questione. Per ogni altra Parte, gli emendamenti entrano in vigore il
+novantesimo giorno dopo il deposito, ad opera della Parte in questione, del suo
+strumento di ratifica, di approvazione, di conferma formale o di accettazione degli
+emendamenti.
 6. Ai sensi del presente articolo, con l’espressione «Parti presenti e aventi espresso
-il voto» si intendono le Parti presenti che hanno espresso un voto affermativo o negativo.
+il voto» si intendono le Parti presenti che hanno espresso un voto affermativo o
+negativo.
 Art. 18
 
 Adozione e emendamento degli allegati
 
 1. Gli allegati alla presente Convenzione o a qualsiasi protocollo ad essa relativo
-sono parte integrante della Convenzione o del protocollo considerato e, salvo esplicita disposizione contraria, ogni riferimento alla presente Convenzione o ai suoi protocolli è anche un riferimento agli allegati. Detti allegati si limitano alle questioni
+sono parte integrante della Convenzione o del protocollo considerato e, salvo esplicita disposizione contraria, ogni riferimento alla presente Convenzione o ai suoi
+protocolli è anche un riferimento agli allegati. Detti allegati si limitano alle questioni
 scientifiche, tecniche e amministrative.
+18
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e sulla loro eliminazione
+
+0.814.05
+
 2. Salvo disposizione contraria di un protocollo per quanto concerne i suoi allegati,
 la proposta, l’adozione e l’entrata in vigore di allegati supplementari alla presente
 Convenzione o a qualsiasi protocollo ad essa relativo sono rette dalla seguente procedura:
-
-18
-
 a)
 
-gli allegati alla presente Convenzione e ai suoi protocolli sono proposti e adottati secondo la procedura descritta ai paragrafi 2, 3 e 4 dell’articolo 17;
+gli allegati alla presente Convenzione e ai suoi protocolli sono proposti e
+adottati secondo la procedura descritta ai paragrafi 2, 3 e 4 dell’articolo 17;
 
 b)
 
@@ -957,13 +998,8 @@ Convenzione o a uno dei protocolli di cui è Parte, ne dà notifica scritta al
 Depositario, entro sei mesi dalla data di comunicazione dell’adozione fatta
 dal Depositario. Quest’ultimo informa immediatamente tutte le Parti sulle
 notifiche che ha ricevuto. Una Parte può accettare in qualsiasi momento un
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
-
-0.814.05
-
 allegato anche se, precedentemente aveva dichiarato di non poterlo fare: detto allegato entra allora in vigore anche per la Parte in questione;
+
 c)
 
 trascorso il termine di sei mesi dalla data di invio della comunicazione del
@@ -994,20 +1030,19 @@ Regolamento delle controversie
 1. Qualora, fra Parti, non ci si potesse intendere sull’interpretazione, sull’applicazione o sull’osservanza della presente Convenzione o di uno dei suoi protocolli, le
 Parti in causa si sforzeranno di dirimere la controversia mediante trattative o qualsiasi altra via pacifica di loro scelta.
 2. Se le Parti in causa non riescono a risolvere la loro controversia con i mezzi indicati nel paragrafo precedente, il caso, se le Parti ne convengono, è sottoposto alla
-Corte Internazionale di Giustizia o a una procedura arbitrale nelle condizioni definite
-nell’allegato VI relativo all’arbitrato. Tuttavia, se le Parti non pervengono ad un
-accordo per sottoporre il caso alla Corte Internazionale di Giustizia o a una procedura arbitrale, ciò non le esime dalla responsabilità di continuare a tentare di risolvere la controversia con i mezzi indicati nel paragrafo 1.
-3. Al momento della ratifica, dell’accettazione, dell’approvazione o della conferma
-formale della presente Convenzione, al momento in cui vi aderisce, oppure, in seguito, in qualsiasi momento, ogni Stato o ogni organizzazione d’integrazione politica
-o economica può dichiarare di riconoscere come obbligatoria ipso facto e senza
-accordo speciale, nei confronti di qualsiasi altra Parte che accetti lo stesso obbligo,
-la presentazione delle controversie:
 19
 
 0.814.05
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
+Corte Internazionale di Giustizia o a una procedura arbitrale nelle condizioni definite
+nell’allegato VI relativo all’arbitrato. Tuttavia, se le Parti non pervengono ad un
+accordo per sottoporre il caso alla Corte Internazionale di Giustizia o a una procedura arbitrale, ciò non le esime dalla responsabilità di continuare a tentare di risolvere la controversia con i mezzi indicati nel paragrafo 1.
+3. Al momento della ratifica, dell’accettazione, dell’approvazione o della conferma
+formale della presente Convenzione, al momento in cui vi aderisce, oppure, in seguito, in qualsiasi momento, ogni Stato o ogni organizzazione d’integrazione politica o economica può dichiarare di riconoscere come obbligatoria ipso facto e senza
+accordo speciale, nei confronti di qualsiasi altra Parte che accetti lo stesso obbligo,
+la presentazione delle controversie:
 a)
 
 davanti alla Corte internazionale di Giustizia; e/o
@@ -1045,7 +1080,15 @@ cui al paragrafo l indicano l’estensione delle loro competenze nei settori dis
 dalla Convenzione. Dette organizzazioni notificano ugualmente ogni modificazione
 importante dell’estensione delle loro competenze al Depositario che ne informa le
 Parti.
+
+20
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e sulla loro eliminazione
+
 Art. 23
+
+0.814.05
 
 Adesione
 
@@ -1055,26 +1098,16 @@ più aperta alla firma. Gli strumenti di adesione saranno depositati presso il D
 2. Nei loro strumenti di adesione le organizzazioni di cui al paragrafo 1 indicano
 l’estensione delle loro competenze nei settori retti dalla Convenzione. Dette organizzazioni notificano ugualmente ogni modificazione importante dell’estensione delle
 loro competenze al Depositario.
-
-20
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
-
-0.814.05
-
 3. Le disposizioni del paragrafo 2 dell’articolo 22 si applicano alle organizzazioni
 d’integrazione politica o economica che aderiscono alla presente Convenzione.
 Art. 24
 
 Diritto di voto
 
-1. Fatte salve le disposizione del paragrafo 2 che segue, ogni Parte alla Convenzione
-dispone di un voto.
+1. Fatte salve le disposizione del paragrafo 2 che segue, ogni Parte alla Convenzione dispone di un voto.
 2. Le organizzazioni d’integrazione politica o economica dispongono, conformemente al paragrafo 3 dell’articolo 22 e al paragrafo 2 dell’articolo 23, per esercitare
 il loro diritto di voto nei campi nei quali sono competenti, di un numero di voti pari
-al numero dei loro Stati membri che sono Parte alla Convenzione o ai relativi protocolli. Tuttavia dette organizzazioni non possono esercitare il diritto di voto, se questo
-diritto viene esercitato dai loro Stati membri, e viceversa.
+al numero dei loro Stati membri che sono Parte alla Convenzione o ai relativi protocolli. Tuttavia dette organizzazioni non possono esercitare il diritto di voto, se questo diritto viene esercitato dai loro Stati membri, e viceversa.
 Art. 25
 
 Entrata in vigore
@@ -1092,7 +1125,13 @@ adesione.
 organizzazione d’integrazione politica o economica deve essere considerato come
 uno strumento che si aggiunga agli strumenti già depositati dagli Stati membri di
 detta organizzazione.
+
+21
+
+0.814.05
 Art. 26
+
+Protezione dell'equilibrio ecologico
 
 Riserve e dichiarazioni
 
@@ -1101,13 +1140,7 @@ Riserve e dichiarazioni
 aderisce, dichiarazioni o comunicazioni, poco importa la designazione, in vista, fra
 l’altro, di armonizzare le sue leggi e i suoi regolamenti con le disposizioni della presente Convenzione, a condizione tuttavia che tali dichiarazioni o comunicazioni non
 mirino ad annullare o a modificare gli effetti giuridici delle disposizioni della presente Convenzione nella loro applicazione a detto Stato.
-
-21
-
-0.814.05
 Art. 27
-
-Protezione dell’equilibrio ecologico
 
 Denuncia
 
@@ -1129,6 +1162,7 @@ I testi inglese, arabo, cinese, francese, russo e spagnolo in quanto originali d
 In fede di che i sottoscritti, a ciò debitamente autorizzati, hanno firmato la presente
 Convenzione.
 Fatta a Basilea, il 22 marzo millenovecentoottantanove.
+
 (Seguono le firme)
 
 22
@@ -1196,7 +1230,7 @@ Residui provenienti da operazioni di eliminazione dei rifiuti industriali
 
 0.814.05
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Rifiuti contenenti:
 Y19
@@ -1276,12 +1310,11 @@ Residui provenienti dell’incenerimento dei rifiuti urbani
 
 0.814.05
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato III
 
-Elenco delle
-proprietà pericolose
+Elenco delle proprietà pericolose
 Classe
 ONU
 
@@ -1309,13 +1342,15 @@ I liquidi infiammabili sono liquidi, miscele di liquidi o liquidi
 contenenti solidi in soluzione o sospensione (p. es. pitture,
 vernici, lacche, ecc., esclusi tuttavia le sostanze o i rifiuti
 classificati altrove a causa delle loro proprietà pericolose),
-che liberano vapori infiammabili a una temperatura non superiore a 60,5° C nella prova con crogiolo chiuso, e non superiore
-a 65,6° C nella prova con crogiolo aperto. (Siccome i risultati
-delle prove con crogiolo sia chiuso che aperto non sono esattamente comparabili, tanto è vero che spesso anche i risultati di
-più prove effettuate secondo lo stesso metodo variano,
-i regolamenti che si discostassero dalle cifre indicate più sopra
-per tener conto di tali differenze sarebbero ugualmente
-conformi allo spirito della presente definizione.)
+che liberano vapori infiammabili a una temperatura non
+superiore a 60,5° C nella prova con crogiolo chiuso, e non
+superiore a 65,6° C nella prova con crogiolo aperto. (Siccome i
+risultati delle prove con crogiolo sia chiuso che aperto non
+sono esattamente comparabili, tanto è vero che spesso anche i
+risultati di più prove effettuate secondo lo stesso metodo
+variano, i regolamenti che si discostassero dalle cifre indicate
+più sopra per tener conto di tali differenze sarebbero
+ugualmente conformi allo spirito della presente definizione.)
 
 4.1
 
@@ -1334,8 +1369,9 @@ H4.2
 
 Sostanze spontaneamente infiammabili
 Le sostanze o i rifiuti spontaneamente infiammabili sono
-le sostanze suscettibili di scaldarsi spontaneamente in condizioni normali di trasporto o di scaldarsi a contatto con l’aria,
-giungendo così ad infiammarsi.
+le sostanze suscettibili di scaldarsi spontaneamente in
+condizioni normali di trasporto o di scaldarsi a contatto con
+l’aria, giungendo così ad infiammarsi.
 
 4.3
 
@@ -1441,7 +1477,7 @@ o immediati sull’ambiente.
 
 0.814.05
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Classe
 ONU
@@ -1459,16 +1495,21 @@ con svariate modalità, ad un’altra sostanza, per esempio
 un percolato, che possiede una delle proprietà enumerate
 precedentemente.
 
-* La presente numerazione corrisponde al sistema di classificazione adottato nelle raccomandazioni delle Nazioni Unite per il trasporto delle merci pericolose (ST/SG/ AC.I0/1/Rev.5,
-Nazioni Unite, New York, 1988).
+*
+
+La presente numerazione corrisponde al sistema di classificazione adottato nelle
+raccomandazioni delle Nazioni Unite per il trasporto delle merci pericolose (ST/SG/
+AC.I0/1/Rev.5, Nazioni Unite, New York, 1988).
 
 Esami
 I pericoli che certi tipi di rifiuti possono presentare non sono ancora ben noti, né
 esistono esami che possano permettere una valutazione quantitativa di tali pericoli.
-Sono necessarie ricerche più approfondite per elaborare i metodi atti a definire i pericoli che tali tipi di rifiuti possono comportare per l’uomo e per l’ambiente. Finora
-sono soltanto stati messi a punto esami normalizzati per certe sostanze allo stato più
-o meno puro. In particolare, numerosi Stati hanno sviluppato test nazionali che possono essere applicati alle sostanze che figurano nell’allegato I, per stabilire se esse
-presentano una o più proprietà fra quelle elencate nel presente allegato.
+Sono necessarie ricerche più approfondite per elaborare i metodi atti a definire i
+pericoli che tali tipi di rifiuti possono comportare per l’uomo e per l’ambiente.
+Finora sono soltanto stati messi a punto esami normalizzati per certe sostanze allo
+stato più o meno puro. In particolare, numerosi Stati hanno sviluppato test nazionali
+che possono essere applicati alle sostanze che figurano nell’allegato I, per stabilire
+se esse presentano una o più proprietà fra quelle elencate nel presente allegato.
 
 28
 
@@ -1518,8 +1559,10 @@ Trattamento biologico, non specificato altrove nel presente allegato, grazie
 al quale si ottengono composti o miscugli stabili che vengono eliminati con
 una delle operazioni elencate nella sezione A
 Trattamento fisico-chimico, non specificato altrove nel presente allegato,
-grazie al quale si ottengono composti o miscugli stabili che vengono eliminati con una delle operazioni elencate nella sezione A (p. es. evaporazione,
-essiccatura, calcinazione, neutralizzazione, precipitazione, ecc.)
+grazie al quale si ottengono composti o miscugli stabili che vengono
+eliminati con una delle operazioni elencate nella sezione A
+(p. es. evaporazione, essiccatura, calcinazione, neutralizzazione,
+precipitazione, ecc.)
 Incenerimento a terra
 Incenerimento in mare
 Deposito definitivo (p. es. deposito in contenitori in una miniera, ecc.)
@@ -1532,7 +1575,7 @@ Deposito preliminare a una delle operazioni della sezione A
 
 0.814.05
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 B. Operazioni che portano a una possibilità di ricupero,
 di riciclaggio, di riutilizzazione, di reimpiego diretto o di qualsiasi
@@ -1583,109 +1626,70 @@ Allegato V-A
 
 Informazioni da fornire alla notifica
 1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+
+21.
 
 Motivo dell’esportazione dei rifiuti.
-
-2.
-
-Esportatore dei rifiuti* 1)
-
-3.
-
+Esportatore dei rifiuti*1)
 Produttore(i) dei rifiuti e luogo di produzione1).
-
-4.
-
 Eliminatore dei rifiuti e luogo effettivo dell’eliminazione1).
-
-5.
-
 Trasportatore(i) previsto(i) dei rifiuti o suoi(loro) agenti, se sono noti1).
-
-6.
-
 Paese di esportazione dei rifiuti.
 Autorità competente2).
-
-7.
-
 Paesi di transito previsti.
 Autorità competente2).
-
-8.
-
 Paese di importazione dei rifiuti.
 Autorità competente2).
-
-9.
-
 Notifica generale o notifica unica.
-
-10.
-
 Data(e) prevista(e) del(dei) trasferimento(i), durata dell’esportazione dei
 rifiuti e itinerario previsto (in particolare uffici doganali di entrata e di uscita)3).
-
-11.
-
 Mezzo(i) di trasporto previsto(i) (strada, ferrovia, mare, aria, via di navigazione interna, ecc.).
-
-12.
-
 Informazioni relative all’assicurazione4).
-
-13.
-
 Denominazione e descrizione fisica dei rifiuti, compresi i numeri Y e ONU, loro
 composizione5) e informazioni su tutte le disposizioni particolari relative alla
 manipolazione, in particolare misure urgenti da prendere in caso di incidente.
-
-14.
-
 Tipo di condizionamento previsto (p. es. alla rinfusa, in fusti, in cisterne, ecc.).
-
-15.
-
 Quantità stimata in peso/volume6).
-
-16.
-
 Processo dal quale provengono i rifiuti7).
-
-17.
-
 Per i rifiuti che figurano nell’allegato I, la classificazione secondo l’allegato
 III: proprietà, numero H, numero ONU.
-
-18.
-
 Modo di eliminazione secondo l’allegato IV.
-
-19.
-
 Dichiarazione del produttore e dell’esportatore attestante l’esattezza delle
 informazioni.
-
-20.
-
 Informazioni (compresa la descrizione tecnica dell’impianto) comunicate
 all’esportatore o al produttore dall’eliminatore dei rifiuti in base alle quali
 quest’ultimo si è fondato per convincersi che non ci sono ragioni per credere
 che i rifiuti non saranno gestiti secondo metodi ecologicamente razionali
 conformemente alle leggi e ai regolamenti del Paese di importazione.
+Informazioni concernenti il contratto concluso fra l’esportatore
+e l’eliminatore.
 
 31
 
 0.814.05
 
-21.
+Protezione dell'equilibrio ecologico
 
-Protezione dell’equilibrio ecologico
-
-Informazioni concernenti il contratto concluso fra l’esportatore
-e l’eliminatore.
-
-* Note vedi nell’osservazioni alla fine dell’allegato V-A.
+Note vedi nell’osservazioni alla fine dell’allegato V-A.
 1)
 2)
 3)
@@ -1697,16 +1701,17 @@ e l’eliminatore.
 
 32
 
-Nome e indirizzo completi, numero di telefono, di telex o di telefax, nonché nome, indirizzo, numero di telefono, di telex o di telefax della persona da contattare.
+Nome e indirizzo completi, numero di telefono, di telex o di telefax, nonché nome,
+indirizzo, numero di telefono, di telex o di telefax della persona da contattare.
 Nome e indirizzo completi, numero di telefono, di telex o di telefax.
-Nel caso di notifica generale valevole per più trasferimenti, indicare sia la data prevista
-di ciascun trasporto, sia, se queste non sono note, la frequenza prevista dei trasporti.
-Informazioni sulle pertinenti prescrizioni del contratto di assicurazione e su come
-l’esportatore, il trasportatore e l’eliminatore le osservano.
+Nel caso di notifica generale valevole per più trasferimenti, indicare sia la data prevista di
+ciascun trasporto, sia, se queste non sono note, la frequenza prevista dei trasporti.
+Informazioni sulle pertinenti prescrizioni del contratto di assicurazione e su come l’esportatore, il trasportatore e l’eliminatore le osservano.
 Indicare la natura e la concentrazione dei composti più pericolosi sotto il profilo della
 tossicità e degli altri rischi legati sia alla manipolazione sia al modo di eliminazione
 previsto dei rifiuti.
-Nel caso di notifica generale valevole per più trasferimenti, indicare sia la quantità totale stimata sia le quantità stimate per ogni trasporto.
+Nel caso di notifica generale valevole per più trasferimenti, indicare sia la quantità totale
+stimata sia le quantità stimate per ogni trasporto.
 Nella misura in cui tale informazione è necessaria ai fini di valutare i rischi e di determinare l’opportunità dell’operazione di eliminazione proposta.
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
@@ -1718,83 +1723,62 @@ Allegato V-B
 
 Informazioni da fornire nel documento di movimento
 1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+
+*
 
 Esportatore dei rifiuti*.
-
-2.
-
 Produttore(i) dei rifiuti e luogo di produzione*.
-
-3.
-
 Eliminatore dei rifiuti e luogo effettivo dell’eliminazione*.
-
-4.
-
 Trasportatore(i) previsto(i) dei rifiuti* o suoi(loro) agenti.
-
-5.
-
 Soggetto a notifica generale o notifica unica.
-
-6.
-
 Data dell’inizio del movimento oltre frontiera e data(e) e firma di ricezione
 di ciascuna persona che prende in consegna i rifiuti.
-
-7.
-
 Mezzo di trasporto (strada, ferrovia, mare, aria, via di navigazione interna),
 compresi i Paesi di esportazione, di transito e di importazione nonché gli
 uffici doganali di entrata e di uscita, se sono noti.
-
-8.
-
 Descrizione generale dei rifiuti (stato fisico, denominazione esatta e classe
 di spedizione ONU, numero ONU, numero Y e numero H, se del caso).
-
-9.
-
 Informazioni su tutte le disposizioni particolari relative alla manipolazione,
 comprese le misure urgenti da prendere in caso di incidente.
-
-10.
-
 Tipo e numero di colli.
-
-11.
-
 Quantità in peso/volume.
-
-12.
-
 Dichiarazione del produttore e dell’esportatore attestante l’esattezza delle
 informazioni.
-
-13.
-
-Dichiarazione del produttore e dell’esportatore attestante l’assenza di obiezioni da parte delle autorità competenti di tutti gli Stati interessati che sono Parte.
-
-14.
-
-Attestazione dell’eliminatore circa la ricezione presso l’impianto di eliminazione designato nonché indicazione del metodo di eliminazione e della data
-approssimativa dell’eliminazione.
-
-* Nome e indirizzo completi, numero di telefono, di telex o di telefax, nonché nome, indirizzo,
-numero di telefono, di telex o di telefax della persona da contattare in caso di urgenza.
+Dichiarazione del produttore e dell’esportatore attestante l’assenza di
+obiezioni da parte delle autorità competenti di tutti gli Stati interessati che
+sono Parte.
+Attestazione dell’eliminatore circa la ricezione presso l’impianto di
+eliminazione designato nonché indicazione del metodo di eliminazione e della
+data approssimativa dell’eliminazione.
+Nome e indirizzo completi, numero di telefono, di telex o di telefax, nonché nome,
+indirizzo, numero di telefono, di telex o di telefax della persona da contattare in caso di
+urgenza.
 
 Note
-Le informazioni da fornire nel documento di movimento dovrebbero, ogniqualvolta
-ciò fosse possibile, essere raccolte in un solo e unico documento insieme a quelle
-richieste in virtù della regolamentazione sui trasporti. Se ciò non è possibile, le
-informazioni del documento di movimento dovrebbero completare e non ripetere
-quelle richieste in virtù della regolamentazione sui trasporti. II documento di movimento conterrà indicazioni circa la persona abilitata a fornire informazioni e a compilare i moduli.
+Le informazioni da fornire nel documento di movimento dovrebbero, ogniqualvolta ciò fosse
+possibile, essere raccolte in un solo e unico documento insieme a quelle richieste in virtù della
+regolamentazione sui trasporti. Se ciò non è possibile, le informazioni del documento di
+movimento dovrebbero completare e non ripetere quelle richieste in virtù della regolamentazione sui trasporti. II documento di movimento conterrà indicazioni circa la persona abilitata
+a fornire informazioni e a compilare i moduli.
 
 33
 
 0.814.05
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato VI
 
@@ -1803,7 +1787,8 @@ Art. 1
 Salvo disposizioni contrarie dell’accordo previsto all’articolo 20 della Convenzione,
 la procedura arbitrale è condotta in conformità agli articoli 2–10 seguenti.
 Art. 2
-La Parte richiedente notifica alla Segreteria che le Parti hanno convenuto di sottoporre la controversia all’arbitrato conformemente al paragrafo 2 o al paragrafo 3 dell’articolo 20 della Convenzione, indicando segnatamente gli articoli della Convenzione di cui l’interpretazione o l’applicazione e in causa. La Segreteria comunica
+La Parte richiedente notifica alla Segreteria che le Parti hanno convenuto di sottoporre la controversia all’arbitrato conformemente al paragrafo 2 o al paragrafo 3
+dell’articolo 20 della Convenzione, indicando segnatamente gli articoli della Convenzione di cui l’interpretazione o l’applicazione e in causa. La Segreteria comunica
 le informazioni così ricevute a tutte le Parti alla Convenzione.
 Art. 3
 Il tribunale arbitrale si compone di tre membri. Ciascuna delle Parti alla controversia
@@ -1815,10 +1800,12 @@ Art. 4
 1. Se, in un termine di due mesi dopo la nomina del secondo arbitro, il Presidente
 del tribunale arbitrale non è stato designato, il Segretario generale dell’Organizzazione delle Nazioni Unite procede, su richiesta di una delle due Parti, alla sua designazione entro un nuovo termine di due mesi.
 2. Se, entro due mesi dalla ricezione della richiesta, una delle due Parti alla Controversia non procede alla nomina del suo arbitro, l’altra Parte può adire il Segretario
-generale dell’Organizzazione delle Nazioni Unite che designa, entro un nuovo termine di due mesi, il Presidente del tribunale arbitrale. Una volta designato, il Presidente del tribunale arbitrale chiede alla Parte che non ha nominato il suo arbitro di
-procedere alla nomina entro il termine di due mesi. Scaduto tale termine, ne informa
-il Segretario generale dell’Organizzazione delle Nazioni Unite che procede a tale
-nomina entro un nuovo termine di due mesi.
+generale dell’Organizzazione delle Nazioni Unite che designa, entro un nuovo
+termine di due mesi, il Presidente del tribunale arbitrale. Una volta designato, il
+Presidente del tribunale arbitrale chiede alla Parte che non ha nominato il suo arbitro
+di procedere alla nomina entro il termine di due mesi. Scaduto tale termine, ne
+informa il Segretario generale dell’Organizzazione delle Nazioni Unite che procede
+a tale nomina entro un nuovo termine di due mesi.
 Art. 5
 1. Il tribunale decide conformemente al diritto internazionale e alle disposizioni
 della presente Convenzione.
@@ -1849,7 +1836,8 @@ sono a carico, in parti uguali, delle Parti alla controversia. Il tribunale terr
 tutte le sue spese e presenterà alle Parti un conteggio finale.
 Art. 9
 Ogni Parte avente, per quanto concerne l’oggetto della controversia, un interesse
-d’ordine giuridico suscettibile di essere leso, può, previo consenso del tribunale, intervenire nella procedura.
+d’ordine giuridico suscettibile di essere leso, può, previo consenso del tribunale,
+intervenire nella procedura.
 Art. 10
 1. Il tribunale pronuncia la sentenza entro un termine di cinque mesi dalla data alla
 quale è stato istituito; se tuttavia ritiene necessario prolungare tale termine, questo
@@ -1857,17 +1845,16 @@ non deve superare cinque mesi.
 2. La sentenza del tribunale arbitrale è motivata. Essa è definitiva e obbligatoria per
 le Parti alla controversia.
 3. Ogni controversia che possa nascere fra le Parti in merito all’interpretazione e
-all’esecuzione delle sentenza può essere sottoposta da una delle due Parti al tribunale
-arbitrale che l’ha emessa, oppure, se quest’ultimo non può essere adito, a un altro
-tribunale arbitrale istituito allo scopo nello stesso modo del primo.
+all’esecuzione delle sentenza può essere sottoposta da una delle due Parti al tribunale arbitrale che l’ha emessa, oppure, se quest’ultimo non può essere adito, a un
+altro tribunale arbitrale istituito allo scopo nello stesso modo del primo.
 
 35
 
 0.814.05
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
-Campo di applicazione della convenzione l'11 novembre 2003
+Campo d'applicazione il 21 settembre 2005
 Stati partecipanti
 
 Ratifica
@@ -1877,6 +1864,7 @@ successione (S)
 
 Albania
 Algeria*
+Andorra
 Antigua e Barbuda
 Arabia Saudita
 Argentina
@@ -1892,6 +1880,7 @@ Belarus
 Belgio
 Belize
 Benin
+Bhutan
 Bolivia
 Bosnia e Erzegovina
 Botswana
@@ -1904,21 +1893,20 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ciad
 Cile*
 Cina
 Hong Konga
 Macaob
 Cipro
 Colombia*
+Comore
 Comunità europea
 (CE/UE/CEE)
-Congo (Brazzaville)
-Corea (Sud)
-Costa Rica
-Croazia
 
 29 giugno
 15 settembre
+23 luglio
 5 aprile
 7 marzo
 27 giugno
@@ -1934,6 +1922,7 @@ Croazia
 1° novembre
 23 maggio
 4 dicembre
+26 agosto
 15 novembre
 16 marzo
 20 maggio
@@ -1946,15 +1935,18 @@ Croazia
 9 febbraio
 28 agosto
 2 luglio
+10 marzo
 11 agosto
 17 dicembre
 6 giugno
 15 dicembre
 17 settembre
 31 dicembre
+31 ottobre
 
 1999 A
 1998 A
+1999 A
 1993 A
 1990
 1991
@@ -1970,6 +1962,7 @@ Croazia
 1993
 1997 A
 1997 A
+2002 A
 1996
 2001 A
 1998 A
@@ -1982,15 +1975,18 @@ Croazia
 2001 A
 1992
 1999 A
+2004 A
 1992
 1991
 1997
 1999
 1992
 1996
+1994 A
 
 27 settembre
 14 dicembre
+21 ottobre
 4 luglio
 5 maggio
 5 maggio
@@ -2006,6 +2002,7 @@ Croazia
 30 gennaio
 21 agosto
 4 marzo
+24 novembre
 13 febbraio
 14 giugno
 18 agosto
@@ -2018,15 +2015,18 @@ Croazia
 10 maggio
 26 novembre
 30 settembre
+8 giugno
 9 novembre
 5 maggio
 1° luglio
 20 dicembre
 16 dicembre
 31 marzo
+29 gennaio
 
 1999
 1998
+1999
 1993
 1992
 1992
@@ -2042,6 +2042,7 @@ Croazia
 1994
 1997
 1998
+2002
 1997
 2001
 1998
@@ -2054,35 +2055,21 @@ Croazia
 2001
 1992
 1999
+2004
 1992
 1992
 1997
 1999
 1992
 1997
+1995
 
 7 febbraio
-6 ottobre
-28 febbraio
-7 marzo
-9 maggio
 
 1994
-1994 A
-1994 A
-1995 A
-1994 A
 
 8 maggio
-4 gennaio
-29 maggio
-5 giugno
-7 agosto
 
-1994
-1995
-1994
-1995
 1994
 
 36
@@ -2101,13 +2088,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Congo (Kinshasa)
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
+Croazia
 Cuba*
-Côte d'Ivoire
-Danimarca*
+Danimarca* c
 Dominica
 Ecuador*
+Egitto
 El Salvador
 Emirati Arabi Uniti
+Eritrea
 Estonia
 Etiopia
 Filippine
@@ -2116,6 +2109,7 @@ Francia
 Gambia
 Georgia
 Germania*
+Ghana
 Giamaica
 Giappone*
 Gibuti
@@ -2124,6 +2118,7 @@ Grecia
 Guatemala
 Guinea
 Guinea equatoriale
+Guinea-Bissau
 Guyana
 Honduras
 India
@@ -2131,26 +2126,25 @@ Indonesia*
 Iran
 Irlanda
 Islanda
+Isole Cook
+Isole Marshall
 Israele
 Italia* **
-Kenya
-Kirghizistan
-Kiribati
-Kuwait
-Lesotho
-Lettonia
-Libano*
-Libia
-Liechtenstein
-Lituania
+Kazakistan
 
-3 ottobre
+6 ottobre
+28 febbraio
+7 marzo
 1° dicembre
+9 maggio
+3 ottobre
 6 febbraio
 5 maggio
 23 febbraio
+8 gennaio
 13 dicembre
 17 novembre
+10 marzo
 21 luglio
 12 aprile
 21 ottobre
@@ -2159,6 +2153,7 @@ Lituania
 15 dicembre
 20 maggio
 21 aprile
+30 maggio
 23 gennaio
 17 settembre
 31 maggio
@@ -2167,6 +2162,7 @@ Lituania
 15 maggio
 26 aprile
 7 febbraio
+9 febbraio
 4 aprile
 27 dicembre
 24 giugno
@@ -2174,28 +2170,27 @@ Lituania
 5 gennaio
 7 febbraio
 28 giugno
+29 giugno
+27 gennaio
 14 dicembre
 7 febbraio
-1° giugno
-13 agosto
-7 settembre
-11 ottobre
-31 maggio
-14 aprile
-21 dicembre
-12 luglio
-27 gennaio
-22 aprile
+3 giugno
 
 Entrata in vigore
 
 1994 A
 1994 A
+1995 A
+1994 A
+1994 A
+1994 A
 1994
 1998 A
 1993
+1993 A
 1991
 1992
+2005 A
 1992 A
 2000 A
 1993
@@ -2205,13 +2200,15 @@ Entrata in vigore
 1999 A
 1995
 2003 A
+2003 A
 1993 A
 2002 A
 1989
 1994
 1995
-1995
+1995 A
 2003 A
+2005 A
 2001 A
 1995 A
 1992
@@ -2219,26 +2216,25 @@ Entrata in vigore
 1993 A
 1994
 1995 A
+2004 A
+2003 A
 1994
 1994
-2000 A
-1996 A
-2000 A
-1993
-2000 A
-1992 A
-1994
-2001 A
-1992
-1999 A
+2003 A
 
-1° gennaio
+4 gennaio
+29 maggio
+5 giugno
 1° marzo
+7 agosto
+1° gennaio
 7 maggio
 3 agosto
 24 maggio
+8 aprile
 5 maggio
 15 febbraio
+8 giugno
 19 ottobre
 11 luglio
 19 gennaio
@@ -2247,6 +2243,7 @@ Entrata in vigore
 15 marzo
 18 agosto
 20 luglio
+28 agosto
 23 aprile
 16 dicembre
 29 agosto
@@ -2255,6 +2252,7 @@ Entrata in vigore
 13 agosto
 25 luglio
 8 maggio
+10 maggio
 3 luglio
 26 marzo
 22 settembre
@@ -2262,26 +2260,25 @@ Entrata in vigore
 5 aprile
 8 maggio
 26 settembre
+27 settembre
+27 aprile
 14 marzo
 8 maggio
-30 agosto
-11 novembre
-6 dicembre
-9 gennaio
-29 agosto
-13 luglio
-21 marzo
-10 ottobre
-5 maggio
-21 luglio
+1° settembre
 
 1995
+1994
+1995
+1995
+1994
 1995
 1994
 1998
 1993
+1993
 1992
 1993
+2005
 1992
 2000
 1994
@@ -2290,6 +2287,7 @@ Entrata in vigore
 1998
 1999
 1995
+2003
 2003
 1993
 2002
@@ -2298,6 +2296,7 @@ Entrata in vigore
 1995
 1995
 2003
+2005
 2001
 1996
 1992
@@ -2305,24 +2304,16 @@ Entrata in vigore
 1993
 1994
 1995
+2004
+2003
 1995
 1994
-2000
-1996
-2000
-1994
-2000
-1992
-1995
-2001
-1992
-1999
-
+2003
 37
 
 0.814.05
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Stati partecipanti
 
@@ -2331,6 +2322,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kenya
+Kirghizistan
+Kiribati
+Kuwait
+Lesotho
+Lettonia
+Libano*
+Liberia
+Libia
+Liechtenstein
+Lituania
+Lussemburgo
 Macedonia
 Madagascar
 Malawi
@@ -2339,7 +2342,6 @@ Maldive
 Mali
 Malta
 Marocco
-Marshall, Isole
 Mauritania
 Maurizio
 Messico*
@@ -2355,27 +2357,27 @@ Nicaragua
 Niger
 Nigeria
 Norvegia*
+Nuova Zelandad
 Oman
+Paesi Bassie
 Pakistan
 Panama
 Papua Nuova Guinea
 Paraguay
 Perù
-Polonia*
-Qatar
-Regno Unito*
-Guernesey
-Isola di Man
-Terra antartica britannica
-Repubblica Ceca
-Repubblica Dominicana
-Romania*
-Russia*
-Saint Kitts e Nevis*
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
 
+1° giugno
+13 agosto
+7 settembre
+11 ottobre
+31 maggio
+14 aprile
+21 dicembre
+22 settembre
+12 luglio
+27 gennaio
+22 aprile
+7 febbraio
 16 luglio
 2 giugno
 21 aprile
@@ -2384,7 +2386,6 @@ Samoa
 5 dicembre
 19 giugno
 28 dicembre
-27 gennaio
 16 agosto
 24 novembre
 22 febbraio
@@ -2400,31 +2401,31 @@ Samoa
 17 giugno
 13 marzo
 2 luglio
+20 dicembre
 8 febbraio
+16 aprile
 26 luglio
 22 febbraio
 1° settembre
 28 settembre
 23 novembre
-20 marzo
-9 agosto
-7 febbraio
-27 novembre
-12 dicembre
-7 febbraio
-30 settembre
-10 luglio
-27 febbraio
-31 gennaio
-7 settembre
-9 dicembre
-2 dicembre
-22 marzo
 
 38
 
 Entrata in vigore
 
+2000 A
+1996 A
+2000 A
+1993
+2000 A
+1992 A
+1994
+2004 A
+2001 A
+1992
+1999 A
+1994
 1997 A
 1999 A
 1994 A
@@ -2433,7 +2434,6 @@ Entrata in vigore
 2000 A
 2000 A
 1995 A
-2003 A
 1996 A
 1992 A
 1991
@@ -2449,27 +2449,27 @@ Entrata in vigore
 1998 A
 1991
 1990
+1994
 1995 A
+1993
 1994 A
 1991
 1995 A
 1995 A
 1993 A
-1992
-1995 A
-1994
-2002
-2001
-1994
-1993 S
-2000 A
-1991 A
-1995
-1994 A
-1993 A
-1996 A
-2002 A
 
+30 agosto
+11 novembre
+6 dicembre
+9 gennaio
+29 agosto
+13 luglio
+21 marzo
+21 dicembre
+10 ottobre
+5 maggio
+21 luglio
+8 maggio
 14 ottobre
 31 agosto
 20 luglio
@@ -2478,7 +2478,6 @@ Entrata in vigore
 5 marzo
 17 settembre
 27 marzo
-27 aprile
 14 novembre
 22 febbraio
 5 maggio
@@ -2494,27 +2493,27 @@ Entrata in vigore
 15 settembre
 5 maggio
 5 maggio
+20 marzo
 9 maggio
+15 luglio
 24 ottobre
 5 maggio
 30 novembre
 27 dicembre
 21 febbraio
-18 giugno
-7 novembre
-8 maggio
-27 novembre
-12 dicembre
-8 maggio
-1° gennaio
-8 ottobre
-5 maggio
-1° maggio
-5 dicembre
-9 marzo
-2 marzo
-20 giugno
 
+2000
+1996
+2000
+1994
+2000
+1992
+1995
+2004
+2001
+1992
+1999
+1994
 1997
 1999
 1994
@@ -2523,7 +2522,6 @@ Entrata in vigore
 2001
 2000
 1996
-2003
 1996
 1993
 1992
@@ -2540,25 +2538,13 @@ Entrata in vigore
 1992
 1992
 1995
-1994
-1992
 1995
-1995
-1994
-1992
-1995
-1994
-2002
-2001
-1994
 1993
-2000
+1994
 1992
 1995
+1995
 1994
-1994
-1997
-2002
 
 0.814.05
 
@@ -2572,6 +2558,22 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Polonia*
+Portogallo
+Qatar
+Regno Unito*
+Guernesey
+Isola di Man
+Terra antartica britannica
+Repubblica Ceca
+Repubblica Dominicana
+Romania*
+Ruanda
+Russia*
+Saint Kitts e Nevis*
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
 Seicelle
 Senegal
 Serbia e Montenegro
@@ -2584,8 +2586,10 @@ Sri Lanka
 Sudafrica
 Svezia
 Svizzera
+Swaziland
 Tanzania
 Thailandia
+Togo
 Trinidad e Tobago
 Tunisia
 Turchia
@@ -2597,9 +2601,23 @@ Uruguay*
 Uzbekistan
 Venezuela*
 Vietnam
-Yemen
-Zambia
 
+20 marzo
+26 gennaio
+9 agosto
+7 febbraio
+27 novembre
+12 dicembre
+7 febbraio
+30 settembre
+10 luglio
+27 febbraio
+7 gennaio
+31 gennaio
+7 settembre
+9 dicembre
+2 dicembre
+22 marzo
 11 maggio
 10 novembre
 18 aprile
@@ -2612,8 +2630,10 @@ Zambia
 5 maggio
 2 agosto
 31 gennaio
+8 agosto
 7 aprile
 24 novembre
+2 luglio
 18 febbraio
 11 ottobre
 22 giugno
@@ -2625,18 +2645,25 @@ Zambia
 7 febbraio
 3 marzo
 13 marzo
-21 febbraio
-15 novembre
-
-*
-**
-
-a
-
-b
 
 Entrata in vigore
 
+1992
+1994
+1995 A
+1994
+2002
+2001
+1994
+1993 S
+2000 A
+1991 A
+2004 A
+1995
+1994 A
+1993 A
+1996 A
+2002 A
 1993 A
 1992 A
 2000 A
@@ -2649,8 +2676,10 @@ Entrata in vigore
 1994 A
 1991
 1990
+2005 A
 1993 A
 1997
+2004 A
 1994 A
 1995 A
 1994
@@ -2662,9 +2691,23 @@ Entrata in vigore
 1996 A
 1998
 1995 A
-1996 A
-1994 A
 
+18 giugno
+26 aprile
+7 novembre
+8 maggio
+27 novembre
+12 dicembre
+8 maggio
+1° gennaio
+8 ottobre
+5 maggio
+6 aprile
+1° maggio
+5 dicembre
+9 marzo
+2 marzo
+20 giugno
 9 agosto
 8 febbraio
 17 luglio
@@ -2677,8 +2720,10 @@ Entrata in vigore
 3 agosto
 5 maggio
 5 maggio
+6 novembre
 6 luglio
 22 febbraio
+30 settembre
 19 maggio
 9 gennaio
 20 settembre
@@ -2690,9 +2735,23 @@ Entrata in vigore
 7 maggio
 1° giugno
 11 giugno
-21 maggio
-13 febbraio
 
+1992
+1994
+1995
+1994
+2002
+2001
+1994
+1993
+2000
+1992
+2004
+1995
+1994
+1994
+1997
+2002
 1993
 1993
 2000
@@ -2705,8 +2764,10 @@ Entrata in vigore
 1994
 1992
 1992
+2005
 1993
 1998
+2004
 1994
 1996
 1994
@@ -2718,30 +2779,63 @@ Entrata in vigore
 1996
 1998
 1995
-1996
-1995
-
-Riserve e dichiarazioni, vedi qui appresso.
-Obiezioni, vedi qui appresso.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi francesi e
-inglesi si potevano consultare sul Sito Internet della Organizzazione della Nazioni Unite:
-http://untreaty.un.org/ od ottenere alla Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna
-Dal 30 ottobre 1995 al 30 giugno 1997, la Convenzione era applicabile a Hong Kong in
-base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio 1997,
-Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica
-Popolare Cinese. In virtù della dichiarazione cinese del 6 giugno 1997, la Convenzione è
-applicabile anche alla RAS Hong Kong dal 1° luglio 1997.
-Dal 28 giugno 1999 al 19 dicembre 1999, la Convenzione era applicabile a Macao in base
-a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dicembre 1999, Macao
-è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
-Cinese. In virtù della dichiarazione cinese, la Convenzione è applicabile anche alla RAS
-Macao dal 20 dicembre 1999.
-
 39
 
 0.814.05
 
+Protezione dell'equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Yemen
+Zambia
+
+21 febbraio
+15 novembre
+
+*
+**
+
+a
+
+b
+
+c
+d
+e
+
 40
 
-Protezione dell’equilibrio ecologico
+Entrata in vigore
+
+1996 A
+1994 A
+
+21 maggio
+13 febbraio
+
+1996
+1995
+
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi francesi e
+inglesi si potevano consultare sul Sito Internet della Organizzazione della Nazioni Unite:
+http://untreaty.un.org/ od ottenere alla Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna
+Dal 30 ott. 1995 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+Dal 28 giu. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
+Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
+La Conv. non si applica né alle isole Faroer, né alla Groenlandia.
+La Conv. non si applica a Tokelau.
+La Conv. s'applica al Regno in Europa.
