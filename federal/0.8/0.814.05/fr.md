@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convention de Bâle du 22 mars 1989 sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination (avec annexes)"
 lang: "fr"
-version: "2003-11-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20031111/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20031111-fr-pdf-a.pdf"
+version: "2005-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20050921/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20050921-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclue à Bâle le 22 mars 1989
 Instrument de ratification déposé par la Suisse le 31 janvier 1990
 Entrée en vigueur pour la Suisse le 5 mai 1992
 
-(Etat le 2 mars 2004)
+(Etat le 15 novembre 2005)
 
 Préambule
 Les Parties à la présente Convention,
@@ -96,7 +96,8 @@ d’autres déchets,
 Tenant compte aussi de ce que les pays en développement n’ont que des capacités
 limitées de gestion des déchets dangereux et d’autres déchets,
 Reconnaissant qu’il est nécessaire de promouvoir le transfert, surtout vers les pays
-en développement, de techniques destinées à assurer une gestion rationnelle des déchets dangereux et d’autres déchets produits localement, dans l’esprit des Lignes
+en développement, de techniques destinées à assurer une gestion rationnelle des
+déchets dangereux et d’autres déchets produits localement, dans l’esprit des Lignes
 directrices du Caire et de la décision 14/16 du Conseil d’administration du PNUE
 sur la promotion du transfert des techniques de protection de l’environnement,
 Reconnaissant également que les déchets dangereux et d’autres déchets devraient
@@ -106,7 +107,8 @@ Convaincues également que les mouvements transfrontières de déchets dangereux
 d’autres déchets ne devraient être autorisés que si le transport et l’élimination finale
 de ces déchets sont écologiquement rationnels,
 Déterminées à protéger par un contrôle strict la santé humaine et l’environnement
-contre les effets nocifs qui peuvent résulter de la production et de la gestion des déchets dangereux et d’autres déchets,
+contre les effets nocifs qui peuvent résulter de la production et de la gestion des
+déchets dangereux et d’autres déchets,
 sont convenues de ce qui suit:
 Art. 1
 
@@ -122,13 +124,17 @@ III; et
 
 b)
 
-Les déchets auxquels les dispositions de l’alinéa a) ne s’appliquent pas, mais
-qui sont définis ou considérés comme dangereux par la législation interne de
-la Partie d’exportation, d’importation ou de transit.
+Les déchets auxquels les dispositions de l’al. a) ne s’appliquent pas, mais qui
+sont définis ou considérés comme dangereux par la législation interne de la
+Partie d’exportation, d’importation ou de transit.
 
 2. Les déchets qui appartiennent à l’une des catégories figurant à l’annexe II et font
 l’objet de mouvements transfrontières seront considérés comme «d’autres déchets»
 aux fins de la présente Convention.
+3. Les déchets qui, en raison de leur radioactivité, sont soumis à d’autres systèmes
+de contrôle internationaux, y compris des instruments internationaux, s’appliquant
+spécifiquement aux matières radioactives sont exclus du champ d’application de la
+présente Convention.
 
 3
 
@@ -136,10 +142,6 @@ aux fins de la présente Convention.
 
 Protection de l’équilibre écologique
 
-3. Les déchets qui, en raison de leur radioactivité, sont soumis à d’autres systèmes
-de contrôle internationaux, y compris des instruments internationaux, s’appliquant
-spécifiquement aux matières radioactives sont exclus du champ d’application de la
-présente Convention.
 4. Les déchets provenant de l’exploitation normale d’un navire et dont le rejet fait
 l’objet d’un autre instrument international sont exclus du champ d’application de la
 présente Convention.
@@ -185,12 +187,13 @@ On entend par «autorité compétente» l’autorité gouvernementale désignée
 par une Partie pour recevoir, dans la zone géographique que la Partie peut
 déterminer, la notification d’un mouvement transfrontière de déchets dangereux ou d’autres déchets ainsi que tous les renseignements qui s’y rapportent
 et pour prendre position au sujet de cette notification comme le prévoit
-l’article 6.
+l’art. 6.
 
 7.
 
-On entend par «correspondant» l’organisme d’une Partie mentionné à
-l’article 5 et chargé de recevoir et de communiquer les renseignements prévus aux articles 13 et 16.
+On entend par «correspondant» l’organisme d’une Partie mentionné à l’art. 5
+et chargé de recevoir et de communiquer les renseignements prévus aux
+art. 13 et 16.
 
 8.
 
@@ -199,18 +202,19 @@ ou d’autres déchets» toutes mesures pratiques permettant d’assurer que les
 déchets dangereux ou d’autres déchets sont gérés d’une manière qui garantisse la protection de la santé humaine et de l’environnement contre les effets
 nuisibles que peuvent avoir ces déchets.
 
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
 9.
-
-0.814.05
 
 On entend par «zone relevant de la compétence nationale d’un Etat» toute
 zone terrestre, maritime ou aérienne à l’intérieur de laquelle un Etat exerce
-conformément au droit international des compétences administratives et réglementaires en matière de protection de la santé humaine ou de
-l’environnement.
+conformément au droit international des compétences administratives et ré-
 
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination
+
+0.814.05
+
+glementaires en matière de protection de la santé humaine ou de
+l’environnement.
 10. On entend par «Etat d’exportation» toute Partie d’où est prévu le déclenchement ou où est déclenché un mouvement transfrontière de déchets dangereux
 ou d’autres déchets.
 11. On entend par «Etat d’importation» toute Partie vers laquelle est prévu ou a
@@ -238,25 +242,27 @@ organisation constituée d’Etats souverains à laquelle les Etats membres ont
 donné compétence dans les domaines régis par la présente Convention et qui
 a été dûment autorisée, selon ses procédures internes, à signer, ratifier, accepter, approuver ou confirmer formellement la Convention ou à y adhérer.
 21. On entend par «trafic illicite» tout mouvement de déchets dangereux ou
-d’autres déchets tel que précisé dans l’article 9.
-
-5
-
-0.814.05
+d’autres déchets tel que précisé dans l’art. 9.
 Art. 3
-
-Protection de l’équilibre écologique
 
 Définitions nationales des déchets dangereux
 
 1. Chacune des Parties informe le secrétariat de la Convention, dans un délai de six
 mois après être devenue Partie à la Convention, des déchets, autres que ceux indiqués dans les annexes I et II, qui sont considérés ou définis comme dangereux par sa
+
+5
+
+0.814.05
+
+Protection de l’équilibre écologique
+
 législation nationale, ainsi que de toute autre disposition concernant les procédures
 en matière de mouvement transfrontière applicables à ces déchets.
-2. Chacune des Parties informe par la suite le secrétariat de toute modification importante aux renseignements communiqués par elle en application du paragraphe 1.
+2. Chacune des Parties informe par la suite le secrétariat de toute modification
+importante aux renseignements communiqués par elle en application du par. 1.
 3. Le secrétariat informe immédiatement toutes les Parties des renseignements qu’il
-a reçus en application des paragraphes 1 et 2.
-4. Les Parties sont tenues de mettre à la disposition de leurs exportateurs les renseignements qui leur sont communiqués par le secrétariat en application du paragraphe 3.
+a reçus en application des par. 1 et 2.
+4. Les Parties sont tenues de mettre à la disposition de leurs exportateurs les renseignements qui leur sont communiqués par le secrétariat en application du par. 3.
 Art. 4
 
 Obligations générales
@@ -265,12 +271,12 @@ Obligations générales
 
 Les Parties exerçant leur droit d’interdire l’importation de déchets dangereux
 ou d’autres déchets en vue de leur élimination en informent les autres Parties
-conformément aux dispositions de l’article 13;
+conformément aux dispositions de l’art. 13;
 
 b)
 
 Les Parties interdisent ou ne permettent pas l’exportation de déchets dangereux et d’autres déchets dans les Parties qui ont interdit l’importation de tels
-déchets, lorsque cette interdiction a été notifiée conformément aux dispositions de l’alinéa a) ci-dessus;
+déchets, lorsque cette interdiction a été notifiée conformément aux dispositions de l’al. a) ci-dessus;
 
 c)
 
@@ -295,14 +301,8 @@ gestion écologiquement rationnelle des déchets dangereux et d’autres déchet
 
 c)
 
-Veiller à ce que les personnes qui s’occupent de la gestion des déchets dangereux ou d’autres déchets à l’intérieur du pays prennent les mesures nécessaires pour prévenir la pollution résultant de cette gestion et, si une telle
-pollution se produit, pour en réduire au minimum les conséquences pour la
+Veiller à ce que les personnes qui s’occupent de la gestion des déchets dangereux ou d’autres déchets à l’intérieur du pays prennent les mesures nécessaires pour prévenir la pollution résultant de cette gestion et, si une telle pollution se produit, pour en réduire au minimum les conséquences pour la
 santé humaine et l’environnement;
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-0.814.05
 
 d)
 
@@ -315,11 +315,16 @@ nocifs qui pourraient en résulter;
 e)
 
 Interdire les exportations de déchets dangereux ou d’autres déchets à destination des Etats ou groupes d’Etats appartenant à des organisations d’intégration politique ou économique qui sont Parties, particulièrement les pays
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination
+
+0.814.05
+
 en développement, qui ont interdit par leur législation toute importation, ou
 si elle a des raisons de croire que les déchets en question n’y seront pas gérés
 selon des méthodes écologiquement rationnelles telles que définies par les
 critères que retiendront les Parties à leur première réunion;
-
 f)
 
 Exiger que les renseignements sur les mouvements transfrontières proposés
@@ -336,11 +341,13 @@ des méthodes écologiquement rationnelles;
 
 h)
 
-Coopérer avec les autres Parties et les autres organisations intéressées, directement et par l’intermédiaire du secrétariat, à des activités portant notamment sur la diffusion de renseignements sur les mouvements transfrontières de déchets dangereux et d’autres déchets, afin d’améliorer la gestion
-écologiquement rationnelle desdits déchets et d’empêcher le trafic illicite.
+Coopérer avec les autres Parties et les autres organisations intéressées, directement et par l’intermédiaire du secrétariat, à des activités portant notamment sur la diffusion de renseignements sur les mouvements transfrontières
+de déchets dangereux et d’autres déchets, afin d’améliorer la gestion écologiquement rationnelle desdits déchets et d’empêcher le trafic illicite.
 
-3. Les Parties considèrent que le trafic illicite de déchets dangereux ou d’autres déchets constitue une infraction pénale.
-4. Chaque Partie prend les mesures juridiques, administratives et autres qui sont nécessaires pour mettre en œuvre et faire respecter les dispositions de la présente
+3. Les Parties considèrent que le trafic illicite de déchets dangereux ou d’autres
+déchets constitue une infraction pénale.
+4. Chaque Partie prend les mesures juridiques, administratives et autres qui sont
+nécessaires pour mettre en œuvre et faire respecter les dispositions de la présente
 Convention, y compris les mesures voulues pour prévenir et réprimer tout comportement en contravention de la Convention.
 5. Les Parties n’autorisent pas les exportations de déchets dangereux ou d’autres
 déchets vers un Etat non Partie ou l’importation de tels déchets en provenance d’un
@@ -348,13 +355,6 @@ Etat non Partie.
 6. Les Parties conviennent d’interdire l’exportation de déchets dangereux ou
 d’autres déchets en vue de leur élimination dans la zone située au sud du soixantième parallèle de l’hémisphère Sud, que ces déchets fassent ou non l’objet d’un
 mouvement transfrontière.
-
-7
-
-0.814.05
-
-Protection de l’équilibre écologique
-
 7. En outre, chaque Partie:
 a)
 
@@ -369,7 +369,12 @@ d’un mouvement transfrontière soient emballés, étiquetés et transportés c
 reconnues en matière d’emballage, d’étiquetage et de transport, et qu’il soit
 dûment tenu compte des pratiques internationalement admises en la matière;
 
+7
+
+0.814.05
 c)
+
+Protection de l’équilibre écologique
 
 Exige que les déchets dangereux et d’autres déchets soient accompagnés
 d’un document de mouvement depuis le lieu d’origine du mouvement jusqu’au lieu d’élimination.
@@ -402,18 +407,11 @@ l’Etat d’importation ou de transit.
 protéger la santé humaine et l’environnement, des conditions supplémentaires qui
 soient compatibles avec les dispositions de la présente Convention et conformes aux
 règles du droit international.
-12. Aucune disposition de la présente Convention ne portera atteinte de quelque façon que ce soit à la souveraineté des Etats sur leurs eaux territoriales établie conformément au droit international, ni aux droits souverains et à la juridiction qu’exercent
-les Etats dans leur zone économique exclusive et sur leur plateau continental
+12. Aucune disposition de la présente Convention ne portera atteinte de quelque
+façon que ce soit à la souveraineté des Etats sur leurs eaux territoriales établie conformément au droit international, ni aux droits souverains et à la juridiction qu’exercent les Etats dans leur zone économique exclusive et sur leur plateau continental
 conformément au droit international, ni à l’exercice par les navires et les aéronefs de
 tous les Etats des droits et de la liberté de navigation tels qu’ils sont régis par le droit
 international et qu’ils ressortent des instruments internationaux pertinents.
-8
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-0.814.05
-
 13. Les Parties s’engagent à examiner périodiquement les possibilités de réduire le
 volume et/ou le potentiel de pollution des déchets dangereux et d’autres déchets qui
 sont exportés vers d’autres Etats, en particulier vers les pays en développement.
@@ -424,8 +422,15 @@ Désignation des autorités compétentes et du correspondant
 Pour faciliter l’application de la présente Convention, les Parties:
 1.
 
+8
+
 Désignent ou créent une ou plusieurs autorités compétentes et un correspondant. Une autorité compétente est désignée pour recevoir les notifications
 dans le cas d’un Etat de transit.
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination
+
+0.814.05
 
 2.
 
@@ -436,8 +441,8 @@ comme correspondant et autorités compétentes.
 3.
 
 Informent le Secrétariat de toute modification apportée aux désignations
-qu’elles ont faites en application du paragraphe 2 ci-dessus, dans un délai
-d’un mois à compter de la date où la modification a été décidée.
+qu’elles ont faites en application du par. 2 ci-dessus, dans un délai d’un mois
+à compter de la date où la modification a été décidée.
 
 Art. 6
 
@@ -467,6 +472,16 @@ gestion écologiquement rationnelle des déchets considérés.
 4. Chaque Etat de transit qui est Partie accuse, sans délai, réception de la notification à celui qui l’a donnée. Il peut ultérieurement prendre position par réponse écrite
 à l’auteur de la notification dans un délai de 60 jours en consentant au mouvement
 avec ou sans réserve, ou en refusant l’autorisation de procéder au mouvement, ou en
+demandant un complément d’information. L’Etat d’exportation n’autorise pas le
+déclenchement du mouvement transfrontière avant d’avoir reçu le consentement
+écrit de l’Etat de transit. Cependant, si, à quelque moment que ce soit, une Partie
+décide de ne pas demander un accord préalable écrit, en général ou dans des conditions particulières, pour ce qui concerne des mouvements transfrontières de transit
+de déchets dangereux ou d’autres déchets, ou si elle modifie ses exigences à cet
+égard, elle informe immédiatement les autres Parties de sa décision conformément
+aux dispositions de l’art. 13. Dans ce dernier cas, si l’Etat d’exportation ne reçoit
+aucune réponse dans un délai de 60 jours à compter de la réception de la notification
+donnée par l’Etat de transit, l’Etat d’exportation peut permettre que cette exportation
+se fasse à travers l’Etat de transit.
 
 9
 
@@ -474,26 +489,18 @@ avec ou sans réserve, ou en refusant l’autorisation de procéder au mouvement
 
 Protection de l’équilibre écologique
 
-demandant un complément d’information. L’Etat d’exportation n’autorise pas le déclenchement du mouvement transfrontière avant d’avoir reçu le consentement écrit
-de l’Etat de transit. Cependant, si, à quelque moment que ce soit, une Partie décide
-de ne pas demander un accord préalable écrit, en général ou dans des conditions
-particulières, pour ce qui concerne des mouvements transfrontières de transit de déchets dangereux ou d’autres déchets, ou si elle modifie ses exigences à cet égard,
-elle informe immédiatement les autres Parties de sa décision conformément aux dispositions de l’article 13. Dans ce dernier cas, si l’Etat d’exportation ne reçoit aucune
-réponse dans un délai de 60 jours à compter de la réception de la notification donnée
-par l’Etat de transit, l’Etat d’exportation peut permettre que cette exportation se
-fasse à travers l’Etat de transit.
 5. Lorsque, dans un mouvement transfrontière de déchets, ces déchets ne sont juridiquement définis ou considérés comme dangereux que:
 a)
 
-Par l’Etat d’exportation, les dispositions du paragraphe 9 du présent article
-qui s’appliquent à l’importateur ou à l’éliminateur et à l’Etat d’importation
+Par l’Etat d’exportation, les dispositions du par. 9 du présent article qui
+s’appliquent à l’importateur ou à l’éliminateur et à l’Etat d’importation
 s’appliqueront mutatis mutandis à l’exportateur et à l’Etat d’exportation,
 respectivement;
 
 b)
 
 Par l’Etat d’importation ou par les Etats d’importation et de transit qui sont
-Parties, les dispositions des paragraphes 1, 3, 4 et 6 du présent article qui
+Parties, les dispositions des par. 1, 3, 4 et 6 du présent article qui
 s’appliquent à l’exportateur et à l’Etat d’exportation s’appliqueront mutatis
 mutandis à l’importateur ou à l’éliminateur et à l’Etat d’importation, respectivement;
 
@@ -508,13 +515,17 @@ par le même poste douanier de sortie de l’Etat d’exportation, le même post
 d’entrée du pays d’importation et, en cas de transit, par les mêmes postes douaniers
 d’entrée et de sortie du ou des Etats de transit.
 7. Les Etats concernés peuvent subordonner leur consentement écrit à l’emploi de la
-procédure de notification générale visée au paragraphe 6 à1 la communication de
-certains renseignements, tels que la quantité exacte des déchets dangereux ou d’autres déchets, à expédier ou la liste périodique de ces déchets.
-8. La notification générale et le consentement écrit visés aux paragraphes 6 et 7
-peuvent porter sur des expéditions multiples de déchets dangereux ou d’autres déchets au cours d’une période maximum de 12 mois.
+procédure de notification générale visée au par. 6 à1 la communication de certains
+renseignements, tels que la quantité exacte des déchets dangereux ou d’autres déchets, à expédier ou la liste périodique de ces déchets.
+8. La notification générale et le consentement écrit visés aux par. 6 et 7 peuvent
+porter sur des expéditions multiples de déchets dangereux ou d’autres déchets au
+cours d’une période maximum de 12 mois.
 9. Les Parties exigent de toute personne prenant en charge un mouvement transfrontière de déchets dangereux ou d’autres déchets qu’elle signe le document de
 mouvement à la livraison ou à la réception des déchets en question. Elles exigent
 aussi de l’éliminateur qu’il informe l’exportateur et l’autorité compétente de l’Etat
+d’exportation de la réception des déchets en question et, en temps voulu, de l’achèvement des opérations d’élimination selon les modalités indiquées dans la notification. Si cette information n’est pas reçue par l’Etat d’exportation, l’autorité compétente de cet Etat ou l’exportateur en informe l’Etat d’importation.
+10. La notification et la réponse exigées aux termes du présent article sont communiquées à l’autorité compétente des Parties concernées ou à l’organisme gouvernemental compétent dans le cas des Etats non Parties.
+
 1
 
 10
@@ -526,8 +537,6 @@ et de leur élimination
 
 0.814.05
 
-d’exportation de la réception des déchets en question et, en temps voulu, de l’achèvement des opérations d’élimination selon les modalités indiquées dans la notification. Si cette information n’est pas reçue par l’Etat d’exportation, l’autorité compétente de cet Etat ou l’exportateur en informe l’Etat d’importation.
-10. La notification et la réponse exigées aux termes du présent article sont communiquées à l’autorité compétente des Parties concernées ou à l’organisme gouvernemental compétent dans le cas des Etats non Parties.
 11. Les Etats d’importation ou de transit qui sont Parties peuvent exiger comme
 condition d’entrée que tout mouvement transfrontière de déchets dangereux ou
 d’autres déchets soit couvert par une assurance, un cautionnement ou d’autres garanties.
@@ -536,14 +545,14 @@ Art. 7
 Mouvements transfrontières en provenance d’une Partie à travers
 le territoire d’Etats qui ne sont pas Parties
 
-Les dispositions du paragraphe 2 de l’article 6 de la Convention s’appliquent mutatis
-mutandis aux mouvements transfrontières de déchets dangereux ou d’autres déchets
-en provenance d’une Partie à travers un ou plusieurs Etats qui ne sont pas Parties.
+Les dispositions du par. 2 de l’art. 6 de la Convention s’appliquent mutatis mutandis
+aux mouvements transfrontières de déchets dangereux ou d’autres déchets en provenance d’une Partie à travers un ou plusieurs Etats qui ne sont pas Parties.
 Art. 8
 
 Obligation de réimporter
 
-Lorsqu’un mouvement transfrontière de déchets dangereux ou d’autres déchets auquel les Etats concernés ont consenti, sous réserve des dispositions de la présente
+Lorsqu’un mouvement transfrontière de déchets dangereux ou d’autres déchets
+auquel les Etats concernés ont consenti, sous réserve des dispositions de la présente
 Convention, ne peut être mené à terme conformément aux clauses du contrat, l’Etat
 d’exportation veille, si d’autres dispositions ne peuvent être prises pour éliminer les
 déchets selon des méthodes écologiquement rationnelles dans un délai de 90 jours à
@@ -576,12 +585,7 @@ d)
 
 qui n’est pas conforme matériellement aux documents; ou
 
-11
-
-0.814.05
 e)
-
-Protection de l’équilibre écologique
 
 qui entraîne une élimination délibérée (par exemple, déversement) de déchets dangereux ou d’autres déchets, en violation des dispositions de la présente Convention et des principes généraux du droit international.
 
@@ -589,6 +593,13 @@ qui entraîne une élimination délibérée (par exemple, déversement) de déch
 est considéré comme trafic illicite du fait du comportement de l’exportateur ou du
 producteur, l’Etat d’exportation veille à ce que les déchets dangereux en question
 soient:
+
+11
+
+0.814.05
+
+Protection de l’équilibre écologique
+
 a)
 
 repris par l’exportateur ou le producteur ou, s’il y a lieu, par lui-même sur
@@ -622,16 +633,12 @@ Coopération internationale
 
 1. Les Parties coopèrent entre elles afin d’améliorer et d’assurer la gestion écologiquement rationnelle des déchets dangereux et d’autres déchets.
 2. A cette fin, les Parties:
-a)
 
 12
 
+a)
+
 Communiquent sur demande des renseignements, sur base bilatérale ou multilatérale, en vue d’encourager la gestion écologiquement rationnelle des déchets dangereux et d’autres déchets, y compris par l’harmonisation des normes et pratiques techniques visant à une bonne gestion des déchets dangereux et d’autres déchets;
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-0.814.05
 
 b)
 
@@ -641,9 +648,14 @@ sur la santé humaine et l’environnement;
 c)
 
 Coopèrent, sous réserve des dispositions de leurs lois, réglementations et politiques nationales, à la mise au point et à l’application de nouvelles techniques écologiquement rationnelles produisant peu de déchets et à l’amélioration des techniques existantes en vue d’éliminer, dans la mesure du possible, la production de déchets dangereux et d’autres déchets et d’élaborer des
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination
+
+0.814.05
+
 méthodes plus efficaces pour en assurer la gestion d’une manière écologiquement rationnelle, notamment en étudiant les conséquences économiques,
 sociales et environnementales de l’adoption de ces innovations ou perfectionnements techniques;
-
 d)
 
 Coopèrent activement, sous réserve des dispositions de leurs lois, réglementations et politiques nationales, au transfert des techniques relatives à la gestion écologiquement rationnelle des déchets dangereux et d’autres déchets et
@@ -656,34 +668,33 @@ Coopèrent à la mise au point de directives techniques et/ou de codes de
 bonne pratique appropriés.
 
 3. Les Parties utiliseront les moyens appropriés pour coopérer afin d’aider les pays
-en développement à appliquer les dispositions contenues dans les alinéas a), b), c) et
-d) du paragraphe 2 de l’article 4.
+en développement à appliquer les dispositions contenues dans les al. a), b), c) et d)
+du par. 2 de l’art. 4.
 4. Compte tenu du besoin des pays en développement, la coopération entre les Parties et les organisations internationales compétentes est encouragée, afin de promouvoir, entre autres, la sensibilisation du public, le développement d’une gestion rationnelle de déchets dangereux et d’autres déchets et l’adoption de nouvelles techniques peu polluantes.
 Art. 11
 
 Accords bilatéraux, multilatéraux et régionaux
 
-1. Nonobstant les dispositions de l’article 4, paragraphe 5, les Parties peuvent conclure des accords ou arrangements bilatéraux, multilatéraux ou régionaux touchant
-les mouvements transfrontières de déchets dangereux ou d’autres déchets avec des
-Parties ou des non Parties à condition que de tels accords ou arrangements ne dérogent pas à la gestion écologiquement rationnelle des déchets dangereux et d’autres
-déchets prescrite dans la présente Convention. Ces accords ou arrangements doivent
-énoncer des dispositions qui ne sont pas moins écologiquement rationnelles que
-celles prévues dans la présente Convention, compte tenu notamment des intérêts des
-pays en développement.
-
-13
-
-0.814.05
-
-Protection de l’équilibre écologique
-
+1. Nonobstant les dispositions de l’art. 4, par. 5, les Parties peuvent conclure des
+accords ou arrangements bilatéraux, multilatéraux ou régionaux touchant les mouvements transfrontières de déchets dangereux ou d’autres déchets avec des Parties
+ou des non Parties à condition que de tels accords ou arrangements ne dérogent pas à
+la gestion écologiquement rationnelle des déchets dangereux et d’autres déchets
+prescrite dans la présente Convention. Ces accords ou arrangements doivent énoncer
+des dispositions qui ne sont pas moins écologiquement rationnelles que celles prévues dans la présente Convention, compte tenu notamment des intérêts des pays en
+développement.
 2. Les Parties notifient au Secrétariat tout accord ou arrangement bilatéral, multilatéral ou régional visé au paragraphe 1, ainsi que ceux qu’ils ont conclus avant l’entrée en vigueur à leur égard de la présente Convention aux fins de contrôler les mouvements transfrontières de déchets dangereux et d’autres déchets qui se déroulent
 entièrement entre les Parties auxdits accords. Les dispositions de la présente
 Convention sont sans effet sur les mouvements transfrontières conformes à de tels
 accords, à condition que ceux-ci soient compatibles avec la gestion écologiquement
 rationnelle des déchets dangereux et d’autres déchets tel que prescrit dans la présente
 Convention.
+
+13
+
+0.814.05
 Art. 12
+
+Protection de l’équilibre écologique
 
 Consultations sur les questions de responsabilité
 
@@ -698,7 +709,8 @@ Communication de renseignements
 1. Les Parties veillent à ce que, chaque fois qu’ils en ont connaissance, en cas
 d’accident survenu au cours du mouvement transfrontière de déchets dangereux ou
 d’autres déchets ou de leur élimination susceptible de présenter des risques pour la
-santé humaine et l’environnement d’autres Etats, ceux-ci soient immédiatement informés.
+santé humaine et l’environnement d’autres Etats, ceux-ci soient immédiatement
+informés.
 2. Les Parties s’informent mutuellement par l’intermédiaire du Secrétariat:
 a)
 
@@ -707,7 +719,7 @@ des correspondants, conformément à l’article 5;
 
 b)
 
-Des changements dans la définition nationale des déchets dangereux, conformément à l’article 3;
+Des changements dans la définition nationale des déchets dangereux, conformément à l’art 3;
 et, dès que possible,
 
 c)
@@ -718,21 +730,31 @@ dans une zone relevant de leur compétence nationale;
 
 d)
 
-Des décisions prises par elles pour limiter ou interdire les exportations de déchets dangereux ou d’autres déchets;
+Des décisions prises par elles pour limiter ou interdire les exportations de
+déchets dangereux ou d’autres déchets;
 
 e)
 
-De tout autre renseignement demandé conformément au paragraphe 4 du
-présent article.
+De tout autre renseignement demandé conformément au par 4 du présent article.
 
 3. Les Parties, conformément aux lois et réglementations nationales, transmettent à
-la Conférence des Parties instituée en application de l’article 15, par l’intermédiaire
-du Secrétariat, et avant la fin de chaque année civile, un rapport sur l’année civile
+la Conférence des Parties instituée en application de l’art 15, par l’intermédiaire du
+Secrétariat, et avant la fin de chaque année civile, un rapport sur l’année civile
 précédente contenant les renseignements suivants:
 
 2
 
 14
+
+a)
+
+Les autorités compétentes et les correspondants qui ont été désignés par elles, conformément à l’art. 5;
+
+b)
+
+Des renseignements sur les mouvements transfrontières de déchets dangereux ou d’autres déchets auxquels elles ont participé, et notamment:
+i) La quantité de déchets dangereux et d’autres déchets exportée, la catégorie à laquelle ils appartiennent et leurs caractéristiques, leur destination, le pays éventuel de transit et la méthode d’élimination utilisée
+comme spécifiée dans leur prise de position;
 
 RO 1993 2934
 
@@ -741,20 +763,12 @@ et de leur élimination
 
 0.814.05
 
-a)
+ii)
 
-Les autorités compétentes et les correspondants qui ont été désignés par elles, conformément à l’article 5;
-
-b)
-
-Des renseignements sur les mouvements transfrontières de déchets dangereux ou d’autres déchets auxquels elles ont participé, et notamment:
-i) La quantité de déchets dangereux et d’autres déchets exportée, la catégorie à laquelle ils appartiennent et leurs caractéristiques, leur destination, le pays éventuel de transit et la méthode d’élimination utilisée
-comme spécifiée dans leur prise de position;
-ii) La quantité de déchets dangereux et d’autres déchets importée, la catégorie à laquelle ils appartiennent et leurs caractéristiques, leur origine et
+La quantité de déchets dangereux et d’autres déchets importée, la catégorie à laquelle ils appartiennent et leurs caractéristiques, leur origine et
 la méthode d’élimination utilisée;
 iii) Les éliminations auxquelles il n’a pas été procédé comme prévu;
 iv) Les efforts entrepris pour parvenir à réduire le volume de déchets dangereux ou d’autres déchets faisant l’objet de mouvements transfrontières.
-
 c)
 
 Des renseignements sur les mesures adoptées par elles en vue de l’application de la présente Convention;
@@ -768,7 +782,7 @@ l’environnement;
 e)
 
 Des renseignements sur les accords et arrangements bilatéraux, multilatéraux
-et régionaux conclus en application de l’article 11 de la présente Convention;
+et régionaux conclus en application de l’art. 11 de la présente Convention;
 
 f)
 
@@ -795,13 +809,7 @@ qu’une copie de chaque notification concernant un mouvement transfrontière do
 de déchets dangereux ou d’autres déchets et de chaque prise de position y relative
 soit envoyée au Secrétariat, lorsqu’une Partie dont l’environnement risque d’être
 affecté par ledit mouvement transfrontière l’a demandé.
-
-15
-
-0.814.05
 Art. 14
-
-Protection de l’équilibre écologique
 
 Questions financières
 
@@ -812,13 +820,20 @@ et la réduction de leur production. Les Parties décideront de l’institution 
 provisoire à faire face aux situations d’urgence afin de limiter au minimum les
 dommages entraînés par des accidents découlant du mouvement transfrontière ou de
 l’élimination des déchets dangereux et d’autres déchets.
+
+15
+
+0.814.05
 Art. 15
+
+Protection de l’équilibre écologique
 
 Conférence des Parties
 
 1. Il est institué une Conférence des Parties. La première session de la Conférence
 des Parties sera convoquée par le Directeur exécutif du PNUE un an au plus tard
-après l’entrée en vigueur de la présente Convention. Par la suite, les sessions ordinaires de la Conférence des Parties auront lieu régulièrement, selon la fréquence déterminée par la Conférence à sa première session.
+après l’entrée en vigueur de la présente Convention. Par la suite, les sessions ordinaires de la Conférence des Parties auront lieu régulièrement, selon la fréquence
+déterminée par la Conférence à sa première session.
 2. Des sessions extraordinaires de la Conférence des Parties pourront avoir lieu à
 tout autre moment si la Conférence le juge nécessaire, ou à la demande écrite d’une
 Partie, sous réserve que cette demande soit appuyée par un tiers au moins des Parties
@@ -832,9 +847,6 @@ concerne la protection et la sauvegarde du milieu marin dans le cadre de la pré
 Convention.
 5. La Conférence des Parties examine en permanence l’application de la présente
 Convention et, en outre:
-
-16
-
 a)
 
 encourage l’harmonisation des politiques, stratégies et mesures nécessaires
@@ -849,31 +861,32 @@ c)
 
 examine et prend toute autre mesure nécessaire à la poursuite des objectifs
 de la présente Convention en fonction des enseignements tirés de son application ainsi que de l’application des accords et arrangements envisagés à
-l’article 11;
+l’art. 11;
 
 d)
 
 examine et adopte des protocoles en tant que de besoin;
 
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
 e)
-
-0.814.05
 
 crée les organes subsidiaires jugés nécessaires à l’application de la présente
 Convention.
 
 6. L’Organisation des Nations Unies et ses institutions spécialisées, de même que
 tout Etat non Partie à la présente Convention, peuvent se faire représenter en qualité
-d’observateurs aux sessions de la Conférence des Parties. Tout autre organe ou organisme national ou international, gouvernemental ou non gouvernemental, qualifié
-dans les domaines liés aux déchets dangereux ou d’autres déchets qui a informé le
-Secrétariat de son désir de se faire représenter en qualité d’observateur à une session
-de la Conférence des Parties peut être admis à y prendre part, à moins qu’un tiers au
-moins des Parties présentes n’y fasse objection. L’admission et la participation des
-observateurs sont subordonnées au respect du règlement intérieur adopté par la
-Conférence des Parties.
+d’observateurs aux sessions de la Conférence des Parties. Tout autre organe ou
+organisme national ou international, gouvernemental ou non gouvernemental, qualifié dans les domaines liés aux déchets dangereux ou d’autres déchets qui a informé
+le Secrétariat de son désir de se faire représenter en qualité d’observateur à une
+session de la Conférence des Parties peut être admis à y prendre part, à moins qu’un
+tiers au moins des Parties présentes n’y fasse objection. L’admission et la participation des observateurs sont subordonnées au respect du règlement intérieur adopté par
+la Conférence des Parties.
+16
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination
+
+0.814.05
+
 7. Trois ans après l’entrée en vigueur de la présente Convention, et par la suite au
 moins tous les six ans, la Conférence des Parties entreprend une évaluation de son
 efficacité et, si elle le juge nécessaire, envisage l’adoption d’une interdiction totale
@@ -886,13 +899,13 @@ Secrétariat
 1. Les fonctions du Secrétariat sont les suivantes:
 a)
 
-Organiser les réunions prévues aux articles 15 et 17 et en assurer le service;
+Organiser les réunions prévues aux art. 15 et 17 et en assurer le service;
 
 b)
 
-Etablir et transmettre des rapports fondés sur les renseignements reçus, conformément aux articles 3, 4, 5, 6, 11 et 13 ainsi que sur les renseignements
-obtenus à l’occasion des réunions des organes subsidiaires créés en vertu de
-l’article 15 et, le cas échéant, sur les renseignements fournis par les organismes intergouvernementaux ou non gouvernementaux compétents;
+Etablir et transmettre des rapports fondés sur les renseignements reçus, conformément aux art. 3, 4, 5, 6, 11 et 13 ainsi que sur les renseignements obtenus à l’occasion des réunions des organes subsidiaires créés en vertu de
+l’art. 15 et, le cas échéant, sur les renseignements fournis par les organismes
+intergouvernementaux ou non gouvernementaux compétents;
 
 c)
 
@@ -908,7 +921,7 @@ fonctions;
 e)
 
 Communiquer avec les correspondants et autorités compétentes désignés par
-les Parties, conformément à l’article 5 de la présente Convention;
+les Parties, conformément à l’art. 5 de la présente Convention;
 
 f)
 
@@ -920,22 +933,10 @@ g)
 
 Recevoir les renseignements en provenance des Parties et communiquer à
 celles-ci des informations sur:
-
-17
-
-0.814.05
-–
-–
-–
-–
-
-Protection de l’équilibre écologique
-
-les sources d’assistance technique et de formation;
-les compétences techniques et scientifiques disponibles;
-les sources de conseils et de services d’expert; et
-les ressources disponibles
-
+– les sources d’assistance technique et de formation;
+– les compétences techniques et scientifiques disponibles;
+– les sources de conseils et de services d’expert; et
+– les ressources disponibles
 pour les aider, sur leur demande, dans des domaines tels que:
 – l’administration du système de notification prévue par la présente Convention;
 – la gestion des déchets dangereux et d’autres déchets;
@@ -943,8 +944,17 @@ pour les aider, sur leur demande, dans des domaines tels que:
 dangereux et d’autres déchets telles que les techniques peu polluantes et
 sans déchets;
 – l’évaluation des moyens et sites d’élimination;
-– la surveillance des déchets dangereux et d’autres déchets; et
-– les interventions en cas d’urgence;
+17
+
+0.814.05
+–
+–
+
+Protection de l’équilibre écologique
+
+la surveillance des déchets dangereux et d’autres déchets; et
+les interventions en cas d’urgence;
+
 h)
 
 Communiquer aux Parties, sur leur demande, les renseignements sur les consultants ou bureaux d’études ayant les compétences techniques requises en la
@@ -953,8 +963,7 @@ transfrontière, à vérifier qu’une expédition de déchets dangereux et d’
 déchets est conforme à la notification pertinente et/ou que les installations
 proposées pour l’élimination des déchets dangereux ou d’autres déchets sont
 écologiquement rationnelles, lorsqu’elles ont des raisons de croire que les
-déchets en question ne feront pas l’objet d’une gestion écologiquement
-rationnelle. Tout examen de ce genre ne serait pas à la charge du Secrétariat;
+déchets en question ne feront pas l’objet d’une gestion écologiquement rationnelle. Tout examen de ce genre ne serait pas à la charge du Secrétariat;
 
 i)
 
@@ -971,70 +980,67 @@ S’acquitter des autres fonctions entrant dans le cadre de la présente Convent
 
 2. Les fonctions du Secrétariat seront provisoirement exercées par le PNUE, jusqu’à
 la fin de la première réunion de la Conférence des Parties tenue conformément à
-l’article 15.
+l’art. 15.
 3. A sa première réunion, la Conférence des Parties désignera le Secrétariat parmi
 les organisations internationales compétentes existantes qui se sont proposées pour
 assurer les fonctions de secrétariat prévues par la présente Convention. A cette session, la Conférence des Parties évaluera aussi la façon dont le secrétariat intérimaire
 se sera acquitté des fonctions qui lui étaient confiées, en particulier aux termes du
-paragraphe 1 ci-dessus, et elle décidera des structures qui conviennent à l’exercice
-de ces fonctions.
-
-18
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
+par. 1 ci-dessus, et elle décidera des structures qui conviennent à l’exercice de ces
+fonctions.
 Art. 17
-
-0.814.05
 
 Amendements à la Convention
 
 1. Toute Partie peut proposer des amendements à la présente Convention et toute
 Partie à un protocole peut proposer des amendements à ce protocole. Ces amendements tiennent dûment compte, entre autres, des considérations scientifiques et techniques pertinentes.
 2. Les amendements à la présente Convention sont adoptés lors des réunions de la
-Conférence des Parties. Les amendements à un protocole sont adoptés lors des réunions des Parties au protocole considéré. Le texte de tout amendement proposé à la
-présente Convention ou aux Protocoles, sauf s’il en est disposé autrement dans lesdits protocoles, est communiqué par le Secrétariat aux Parties six mois au moins
+Conférence des Parties. Les amendements à un protocole sont adoptés lors des
+réunions des Parties au protocole considéré. Le texte de tout amendement proposé à
+la présente Convention ou aux Protocoles, sauf s’il en est disposé autrement dans
+lesdits protocoles, est communiqué par le Secrétariat aux Parties six mois au moins
 avant la réunion à laquelle il est proposé pour adoption. Le Secrétariat communique
 aussi les amendements proposés aux signataires de la présente Convention pour information.
+
+18
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination
+
+0.814.05
+
 3. Les Parties n’épargnent aucun effort pour parvenir, au sujet de tout amendement
 proposé à la présente Convention, à un accord par consensus. Si tous les efforts en
-vue d’un consensus ont été épuisés et si un accord ne s’est pas dégagé, l’amendement est adopté en dernier recours par un vote à la majorité des trois quarts des Parties présentes à la réunion et ayant exprimé leur vote, et soumis par le Dépositaire à
-toutes les Parties pour ratification, approbation, confirmation formelle ou acceptation.
-4. La procédure énoncée au paragraphe 3 ci-dessus s’applique à l’adoption des
-amendements aux protocoles, à ceci près que la majorité des deux tiers des Parties
-aux protocoles considérés présentes à la réunion et ayant exprimé leur vote suffit.
+vue d’un consensus ont été épuisés et si un accord ne s’est pas dégagé,
+l’amendement est adopté en dernier recours par un vote à la majorité des trois quarts
+des Parties présentes à la réunion et ayant exprimé leur vote, et soumis par le Dépositaire à toutes les Parties pour ratification, approbation, confirmation formelle ou
+acceptation.
+4. La procédure énoncée au par. 3 ci-dessus s’applique à l’adoption des amendements aux protocoles, à ceci près que la majorité des deux tiers des Parties aux
+protocoles considérés présentes à la réunion et ayant exprimé leur vote suffit.
 5. Les instruments de ratification, d’approbation, de confirmation formelle ou
-d’acceptation des amendements sont déposés auprès du Dépositaire. Les amendements adoptés conformément aux paragraphes 3 ou 4 ci-dessus entrent en vigueur
-entre les Parties les ayant acceptés le quatre-vingt-dixième jour après que le Dépositaire a reçu leur instrument de ratification, d’approbation, de confirmation formelle
-ou d’acceptation par les trois quarts au moins des Parties les ayant acceptés ou par
-les deux tiers au moins des Parties au protocole considéré les ayant acceptés, sauf
-disposition contraire dudit protocole. Les amendements entrent en vigueur à l’égard
-de toute autre Partie le quatre-vingt-dixième jour après le dépôt par ladite Partie de
-son instrument de ratification, d’approbation, de confirmation formelle ou d’acceptation des amendements.
+d’acceptation des amendements sont déposés auprès du Dépositaire. Les amendements adoptés conformément aux par. 3 ou 4 ci-dessus entrent en vigueur entre les
+Parties les ayant acceptés le quatre-vingt-dixième jour après que le Dépositaire a
+reçu leur instrument de ratification, d’approbation, de confirmation formelle ou
+d’acceptation par les trois quarts au moins des Parties les ayant acceptés ou par les
+deux tiers au moins des Parties au protocole considéré les ayant acceptés, sauf disposition contraire dudit protocole. Les amendements entrent en vigueur à l’égard de
+toute autre Partie le quatre-vingt-dixième jour après le dépôt par ladite Partie de son
+instrument de ratification, d’approbation, de confirmation formelle ou d’acceptation
+des amendements.
 6. Aux fins du présent article, l’expression «Parties présentes et ayant exprimé leur
 vote» s’entend des Parties présentes qui ont émis un vote affirmatif ou négatif.
 Art. 18
 
 Adoption et amendement des annexes
 
-1. Les annexes à la présente Convention ou à tout protocole y relatif font partie intégrante de la Convention ou du protocole considéré et, sauf disposition contraire
+1. Les annexes à la présente Convention ou à tout protocole y relatif font partie
+intégrante de la Convention ou du protocole considéré et, sauf disposition contraire
 expresse, toute référence à la présente Convention ou à ses protocoles est aussi une
-
-19
-
-0.814.05
-
-Protection de l’équilibre écologique
-
-référence aux annexes à ces instruments. Lesdites annexes sont limitées aux
-questions scientifiques, techniques et administratives.
+référence aux annexes à ces instruments. Lesdites annexes sont limitées aux questions scientifiques, techniques et administratives.
 2. Sauf disposition contraire des protocoles au sujet de leurs annexes, la proposition,
 l’adoption et l’entrée en vigueur d’annexes supplémentaires à la présente Convention ou aux protocoles y relatifs sont régies par la procédure suivante:
 a)
 
 Les annexes à la présente Convention et à ses protocoles sont proposées et
-adoptées selon la procédure décrite aux paragraphes 2, 3 et 4 de l’article 17;
+adoptées selon la procédure décrite aux par 2, 3 et 4 de l’art 17;
 
 b)
 
@@ -1045,13 +1051,17 @@ date de communication de l’adoption par le Dépositaire. Ce dernier informe
 sans délai toutes les Parties de toute notification reçue. Une Partie peut à tout
 moment accepter une annexe à laquelle elle avait déclaré précédemment
 faire objection, et cette annexe entre alors en vigueur à l’égard de cette Partie;
+19
 
+0.814.05
 c)
+
+Protection de l’équilibre écologique
 
 A l’expiration d’un délai de six mois à compter de la date de l’envoi de la
 communication par le Dépositaire, l’annexe prend effet à l’égard de toutes
 les Parties à la présente Convention ou à tout protocole considéré qui n’ont
-pas soumis de notification conformément à l’alinéa b) ci-dessus.
+pas soumis de notification conformément à l’al b) ci-dessus.
 
 3. La proposition, l’adoption et l’entrée en vigueur des amendements aux annexes à
 la présente Convention ou à tout protocole y relatif sont soumises à la même procédure que la proposition, l’adoption et l’entrée en vigueur des annexes à la Convention ou à tout protocole y relatif. Les annexes et les amendements y relatifs tiennent
@@ -1065,25 +1075,18 @@ Art. 19
 Vérification
 
 Toute Partie qui a des raisons de croire qu’une autre Partie agit ou a agi en violation
-des obligations découlant des dispositions de la présente Convention peut en informer le Secrétariat, et dans ce cas elle informe simultanément et immédiatement, directement ou par l’intermédiaire du Secrétariat, la Partie faisant l’objet des allégations. Tous les renseignements pertinents devraient être transmis aux Parties par le
+des obligations découlant des dispositions de la présente Convention peut en informer le Secrétariat, et dans ce cas elle informe simultanément et immédiatement,
+directement ou par l’intermédiaire du Secrétariat, la Partie faisant l’objet des allégations. Tous les renseignements pertinents devraient être transmis aux Parties par le
 Secrétariat.
 Art. 20
 
 Règlement des différends
 
 1. Si un différend surgit entre les Parties à propos de l’interprétation, de l’application ou du respect de la présente Convention ou de tout protocole y relatif, ces Parties s’efforcent de le régler par voie de négociations ou par tout autre moyen pacifique de leur choix.
-
-20
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-0.814.05
-
 2. Si les Parties en cause ne peuvent régler leur différend par les moyens mentionnés au paragraphe précédent, ce différend, si les Parties en conviennent ainsi, est
 soumis à la Cour internationale de Justice ou à l’arbitrage dans les conditions définies dans l’annexe VI relative à l’arbitrage. Toutefois, si les Parties ne parviennent
 pas à s’entendre en vue de soumettre le différend à la Cour internationale de Justice
-ou à l’arbitrage, elles ne sont pas relevées de leur responsabilité de continuer à chercher à le résoudre selon les moyens mentionnés au paragraphe 1.
+ou à l’arbitrage, elles ne sont pas relevées de leur responsabilité de continuer à chercher à le résoudre selon les moyens mentionnés au par. 1.
 3. Lorsqu’il ratifie, accepte, approuve ou confirme formellement la présente Convention ou y adhère, ou à tout moment par la suite, tout Etat ou toute organisation
 d’intégration politique ou économique peut déclarer qu’il reconnaît comme étant
 obligatoire ipso facto et sans accord spécial, à l’égard de toute Partie acceptant la
@@ -1097,14 +1100,22 @@ b)
 à l’arbitrage, conformément aux procédures énoncées dans l’annexe VI.
 
 Cette déclaration est notifiée par écrit au Secrétariat qui la communique aux Parties.
+20
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination
+
 Art. 21
+
+0.814.05
 
 Signature
 
 La présente Convention est ouverte à la signature des Etats, de la Namibie, représentée par le Conseil des Nations Unies pour la Namibie, et des organisations
-d’intégration politique ou économique à Bâle, le 22 mars 1989, au Département fédéral des affaires étrangères de la Suisse, à Berne, du 23 mars 1989 au 30 juin 1989,
-et au Siège de l’Organisation des Nations Unies à New York, du 1er juillet 1989 au
-22 mars 1990.
+d’intégration politique ou économique à Bâle, le 22 mars 1989, au Département
+fédéral des affaires étrangères de la Suisse, à Berne, du 23 mars 1989 au 30 juin
+1989, et au Siège de l’Organisation des Nations Unies à New York, du 1er juillet
+1989 au 22 mars 1990.
 Art. 22
 
 Ratification, acceptation, confirmation formelle ou approbation
@@ -1113,23 +1124,16 @@ Ratification, acceptation, confirmation formelle ou approbation
 la Namibie, ainsi qu’à la confirmation formelle ou à l’approbation des organisations
 d’intégration politique ou économique. Les instruments de ratification, d’acceptation
 formelle ou d’approbation seront déposés auprès du Dépositaire.
-2. Toute organisation visée au paragraphe 1 ci-dessus qui devient Partie à la présente Convention, et dont aucun Etat membre n’est lui-même Partie, est liée par
-toutes les obligations énoncées dans la Convention. Lorsqu’un ou plusieurs Etats
-membres d’une de ces organisations sont Parties à la Convention, l’organisation et
-ses Etats membres conviennent de leurs responsabilités respectives en ce qui concerne l’exécution de leurs obligations en vertu de la Convention. Dans de tels cas,
-l’organisation et les Etats membres ne sont pas habilités à exercer simultanément
-leurs droits au titre de la Convention.
-
-21
-
-0.814.05
-
-Protection de l’équilibre écologique
-
-3. Dans leurs instruments de confirmation formelle ou d’approbation, les organisations visées au paragraphe 1 ci-dessus indiquent l’étendue de leurs compétences
-dans les domaines régis par la Convention. Ces organisations notifient également
-toute modification importante de l’étendue de leurs compétences au Dépositaire qui
-en informe les Parties.
+2. Toute organisation visée au par. 1 ci-dessus qui devient Partie à la présente
+Convention, et dont aucun Etat membre n’est lui-même Partie, est liée par toutes les
+obligations énoncées dans la Convention. Lorsqu’un ou plusieurs Etats membres
+d’une de ces organisations sont Parties à la Convention, l’organisation et ses Etats
+membres conviennent de leurs responsabilités respectives en ce qui concerne l’exécution de leurs obligations en vertu de la Convention. Dans de tels cas, l’organisation et les Etats membres ne sont pas habilités à exercer simultanément leurs droits
+au titre de la Convention.
+3. Dans leurs instruments de confirmation formelle ou d’approbation, les organisations visées au par. 1 ci-dessus indiquent l’étendue de leurs compétences dans les
+domaines régis par la Convention. Ces organisations notifient également toute
+modification importante de l’étendue de leurs compétences au Dépositaire qui en
+informe les Parties.
 Art. 23
 
 Adhésion
@@ -1137,22 +1141,29 @@ Adhésion
 1. La présente Convention est ouverte à l’adhésion des Etats, de la Namibie, représentée par le Conseil des Nations Unies pour la Namibie, et des organisations d’intégration politique ou économique à partir de la date à laquelle la Convention n’est
 plus ouverte à la signature. Les instruments d’adhésion seront déposés auprès du
 Dépositaire.
-2. Dans leurs instruments d’adhésion, les organisations visées au paragraphe 1 cidessus indiquent l’étendue de leurs compétences dans les domaines régis par la
-Convention. Elles notifient également au Dépositaire toute modification importante
-de l’étendue de leurs compétences.
-3. Les dispositions du paragraphe 2 de l’article 22 s’appliquent aux organisations
-d’intégration politique ou économique qui adhèrent à la présente Convention.
+2. Dans leurs instruments d’adhésion, les organisations visées au par. 1 ci-dessus
+indiquent l’étendue de leurs compétences dans les domaines régis par la Convention.
+Elles notifient également au Dépositaire toute modification importante de l’étendue
+de leurs compétences.
+3. Les dispositions du par. 2 de l’art. 22 s’appliquent aux organisations d’intégration
+politique ou économique qui adhèrent à la présente Convention.
+
+21
+
+0.814.05
 Art. 24
+
+Protection de l’équilibre écologique
 
 Droit de vote
 
-1. Sous réserve des dispositions du paragraphe 2 ci-dessous, chaque Partie à la
-Convention dispose d’une voix.
-2. Les organisations d’intégration politique ou économique disposent, conformément au paragraphe 3 de l’article 22 et au paragraphe 2 de l’article 23 pour exercer
-leur droit de vote dans les domaines qui relèvent de leur compétence, d’un nombre
-de voix égal au nombre de leurs Etats membres qui sont Parties à la Convention ou
-aux protocoles pertinents. Ces organisations n’exercent pas leur droit de vote si leurs
-Etats membres exercent le leur, et inversement.
+1. Sous réserve des dispositions du par. 2 ci-dessous, chaque Partie à la Convention
+dispose d’une voix.
+2. Les organisations d’intégration politique ou économique disposent, conformément au par. 3 de l’art. 22 et au par. 2 de l’art. 23 pour exercer leur droit de vote
+dans les domaines qui relèvent de leur compétence, d’un nombre de voix égal au
+nombre de leurs Etats membres qui sont Parties à la Convention ou aux protocoles
+pertinents. Ces organisations n’exercent pas leur droit de vote si leurs Etats membres
+exercent le leur, et inversement.
 Art. 25
 
 Entrée en vigueur
@@ -1165,15 +1176,7 @@ formelle, d’approbation ou d’adhésion.
 Convention ou y adhère, après la date de dépôt du vingtième instrument de ratification, d’acceptation, d’approbation, de confirmation formelle ou d’adhésion, la Convention entrera en vigueur le quatre-vingt-dixième jour suivant la date du dépôt, par
 ledit Etat ou ladite organisation d’intégration politique ou économique, de son instrument de ratification, d’acceptation, d’approbation, de confirmation formelle ou
 d’adhésion.
-3. Aux fins des paragraphes 1 et 2 ci-dessus, aucun des instruments déposés par une
-organisation d’intégration politique ou économique ne doit être considéré comme un
-22
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-0.814.05
-
+3. Aux fins des par. 1 et 2 ci-dessus, aucun des instruments déposés par une organisation d’intégration politique ou économique ne doit être considéré comme un
 instrument venant s’ajouter aux instruments déjà déposés par les Etats membres de
 ladite organisation.
 Art. 26
@@ -1181,12 +1184,12 @@ Art. 26
 Réserves et déclarations
 
 1. Aucune réserve ou dérogation ne pourra être faite à la présente Convention.
-2. Le paragraphe 1 du présent article n’empêche pas un Etat ou une organisation
-d’intégration politique ou économique, lorsqu’il signe, ratifie, accepte ou approuve
-ou confirme formellement la présente Convention ou y adhère, de faire des déclarations ou des exposés, quelle que soit l’appellation qui leur est donnée en vue, entre
-autres, d’harmoniser ses lois et règlements avec les dispositions de la présente Convention, à condition que ces déclarations ou exposés ne visent pas à annuler ou à
-modifier les effets juridiques des dispositions de la Convention dans leur application
-à cet Etat.
+2. Le par. 1 du présent article n’empêche pas un Etat ou une organisation d’intégration politique ou économique, lorsqu’il signe, ratifie, accepte ou approuve ou
+confirme formellement la présente Convention ou y adhère, de faire des déclarations
+ou des exposés, quelle que soit l’appellation qui leur est donnée en vue, entre autres,
+d’harmoniser ses lois et règlements avec les dispositions de la présente Convention,
+à condition que ces déclarations ou exposés ne visent pas à annuler ou à modifier les
+effets juridiques des dispositions de la Convention dans leur application à cet Etat.
 Art. 27
 
 Dénonciation
@@ -1194,6 +1197,14 @@ Dénonciation
 1. Après l’expiration d’un délai de trois ans à compter de la date d’entrée en vigueur
 de la présente Convention à l’égard d’une Partie, ladite Partie pourra à tout moment
 dénoncer la Convention par notification écrite donnée au Dépositaire.
+
+22
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination
+
+0.814.05
+
 2. La dénonciation prendra effet un an après la réception de la notification par le
 Dépositaire, ou à toute autre date ultérieure qui pourra être spécifiée dans la notification.
 Art. 28
@@ -1208,7 +1219,6 @@ Textes faisant foi
 
 Les textes anglais, arabe, chinois, espagnol, français et russe originaux de la présente
 Convention font également foi.
-
 En foi de quoi, les soussignés, à ce dûment habilités, ont signé la présente Convention.
 Fait à Bâle, le 22 mars mil neuf cent quatre-vingt-neuf.
 (Suivent les signatures)
@@ -1247,7 +1257,8 @@ Déchets cliniques provenant de soins médicaux dispensés dans des
 hôpitaux, centres médicaux et cliniques
 Déchets issus de la production et de la préparation de produits pharmaceutiques
 Déchets de médicaments et produits pharmaceutiques
-Déchets issus de la production, de la préparation et de l’utilisation de biocides et de produits phytopharmaceutiques
+Déchets issus de la production, de la préparation et de l’utilisation de
+biocides et de produits phytopharmaceutiques
 Déchets issus de la fabrication, de la préparation et de l’utilisation des
 produits de préservation du bois
 Déchets issus de la production, de la préparation et de l’utilisation de
@@ -1269,7 +1280,8 @@ proviennent d’activités de recherche, de développement ou
 d’enseignement, et dont les effets sur l’homme et/ou sur l’environnement
 ne sont pas connus
 Déchets de caractère explosible non soumis à une législation différente
-Déchets issus de la production, de la préparation et de l’utilisation de produits et matériels photographiques
+Déchets issus de la production, de la préparation et de l’utilisation de
+produits et matériels photographiques
 Déchets de traitements de surface des métaux et matières plastiques
 Résidus d’opérations d’élimination des déchets industriels
 
@@ -1280,6 +1292,8 @@ Y21
 Y22
 Y23
 Y24
+Y25
+Y26
 24
 
 Métaux carbonyles
@@ -1288,12 +1302,12 @@ Composés du chrome hexavalent
 Composés du cuivre
 Composés du zinc
 Arsenic, composés de l’arsenic
+Sélénium, composés du sélénium
+Cadmium, composés du cadmium
 
 Contrôle des mouvements transfrontières de déchets dangereux
 et de leur élimination
 
-Y25
-Y26
 Y27
 Y28
 Y29
@@ -1316,8 +1330,6 @@ Y45
 
 0.814.05
 
-Sélénium, composés du sélénium
-Cadmium, composés du cadmium
 Antimoine, composés de l’antimoine
 Tellure, composés du tellure
 Mercure, composés du mercure
@@ -1336,7 +1348,8 @@ Solvants organiques halogénés
 Solvants organiques, sauf solvants halogénés
 Tout produit de la famille des dibenzofurannes polychlorés
 Tout produit de la famille des dibenzoparadioxines polychlorées
-Composés organohalogénés autres que les matières figurant dans la présente Annexe (par exemple Y39, Y41, Y42, Y43, Y44).
+Composés organohalogénés autres que les matières figurant dans la
+présente Annexe (par exemple Y39, Y41, Y42, Y43, Y44).
 
 25
 
@@ -1387,19 +1400,25 @@ H4.1
 H4.2
 
 Matières explosives
-Une matière ou un déchet explosif est une matière (ou un mélange de matières) solide ou liquide qui peut elle-même, par réaction chimique, émettre des gaz à une température et une pression et à une vitesse telle qu’il en résulte des dégâts dans la zone
-environnement.
+Une matière ou un déchet explosif est une matière (ou un
+mélange de matières) solide ou liquide qui peut elle-même,
+par réaction chimique, émettre des gaz à une température et une
+pression et à une vitesse telle qu’il en résulte des dégâts dans la
+zone environnement.
 Matières inflammables
 Les liquides inflammables sont les liquides, mélanges de liquides,
 ou liquides contenant des solides en solution ou suspension
-(peintures, vernis, laques, etc., par exemple, à l’exclusion cependant des matières ou déchets classés ailleurs en raison de leurs
-caractéristiques dangereuses), qui émettent des vapeurs inflammables à une température ne dépassant pas 60,5 C en creuset
-fermé ou 65,6 C en creuset ouvert. (Comme les résultats des essais en creuset ouvert et en creuset fermé ne sont pas strictement
-comparables entre eux et que même les résultats de plusieurs
-essais effectués selon la même méthode diffèrent souvent, les
-règlements qui s’écarteraient des chiffres ci-dessus pour tenir
-compte de ces différences demeureraient conformes à l’esprit de
-cette définition.)
+(peintures, vernis, laques, etc., par exemple, à l’exclusion
+cependant des matières ou déchets classés ailleurs en raison de
+leurs caractéristiques dangereuses), qui émettent des vapeurs
+inflammables à une température ne dépassant pas 60,5 C en
+creuset fermé ou 65,6 C en creuset ouvert. (Comme les résultats
+des essais en creuset ouvert et en creuset fermé ne sont pas
+strictement comparables entre eux et que même les résultats de
+plusieurs essais effectués selon la même méthode diffèrent
+souvent, les règlements qui s’écarteraient des chiffres ci-dessus
+pour tenir compte de ces différences demeureraient conformes
+à l’esprit de cette définition.)
 Matières solides inflammables
 Les solides ou déchets solides inflammables sont les matières
 solides autres que celles classées comme explosives, qui, dans les
@@ -1415,12 +1434,18 @@ contact de l’air, et pouvant alors s’enflammer.
 
 H4.3
 
+5.1
+
+H5.1
+
 Matières ou déchets qui, au contact de l’eau, émettent des gaz
 inflammables
 Matières ou déchets qui, par réaction avec l’eau, sont susceptibles
 de s’enflammer spontanément ou d’émettre des gaz inflammables
 en quantités dangereuses.
-
+Matières comburantes
+Matières ou déchets qui, sans être toujours combustibles euxmêmes, peuvent, en général en cédant de l’oxygène, provoquer
+ou favoriser la combustion d’autres matières.
 27
 
 0.814.05
@@ -1433,10 +1458,6 @@ ONU*
 Code
 
 Caractéristiques
-
-5.1
-
-H5.1
 
 5.2
 
@@ -1470,9 +1491,6 @@ H12
 
 H13
 
-Matières comburantes
-Matières ou déchets qui, sans être toujours combustibles euxmêmes, peuvent, en général en cédant de l’oxygène, provoquer
-ou favoriser la combustion d’autres matières.
 Péroxydes organiques
 Matières organiques ou déchets contenant la structure bivalente
 –0–0– sont des matières thermiquement instables, qui peuvent
@@ -1492,11 +1510,12 @@ en cas de fuite endommager sérieusement, voire détruire, les
 autres marchandises transportées ou les engins de transport et qui
 peuvent aussi comporter d’autres risques.
 Matières libérant des gaz toxiques au contact de l’air ou de l’eau
-Matières ou déchets qui, par réaction avec l’air ou l’eau, sont susceptibles d’émettre des gaz toxiques en quantités dangereuses.
+Matières ou déchets qui, par réaction avec l’air ou l’eau, sont
+susceptibles d’émettre des gaz toxiques en quantités dangereuses.
 Matières toxiques (effets différés ou chroniques)
 Matières ou déchets qui, par inhalation, ingestion ou pénétration
-cutanée, peuvent entraîner des effets différés ou chroniques, ou
-produire le cancer.
+cutanée, peuvent entraîner des effets différés ou chroniques,
+ou produire le cancer.
 Matières écotoxiques
 Matières ou déchets qui, s’ils sont rejetés, provoquent ou risquent
 de provoquer, par bio-accumulation et/ou effets toxiques sur les
@@ -1507,10 +1526,13 @@ quelque moyen que ce soit, à une autre substance, par exemple
 un produit de lixiviation, qui possède l’une des caractéristiques
 énumérées ci-dessus.
 
-* Cette numérotation correspond au système de classification de danger adopté dans les recommandations des Nations Unies pour le transport des marchandises dangereuses
-(ST/SG/AC.10/1/Rev. 5, Nations Unies, New York, 1988).
+*
 
 28
+
+Cette numérotation correspond au système de classification de danger adopté dans
+les recommandations des Nations Unies pour le transport des marchandises dangereuses
+(ST/SG/AC.10/1/Rev. 5, Nations Unies, New York, 1988).
 
 Contrôle des mouvements transfrontières de déchets dangereux
 et de leur élimination
@@ -1538,8 +1560,8 @@ Annexe IV
 
 Opérations d’élimination
 A. Opérations ne débouchant pas sur une possibilité de récupération
-de recyclage, de réutilisation, de réemploi direct, ou toute autre utilisation
-des déchets
+de recyclage, de réutilisation, de réemploi direct, ou toute autre
+utilisation des déchets
 La section A récapitule toutes ces opérations d’élimination telles qu’elles sont effectuées en pratique.
 D1
 Dépôt sur ou dans le sol (par exemple mise en décharge, etc.)
@@ -1583,21 +1605,19 @@ Reconditionnement préalablement à l’une des opérations de la section A
 D15
 Stockage préalablement à l’une des opérations de la section A
 
-B. Opérations débouchant sur une possibilité de récupération, de recyclage,
-de réutilisation, de réemploi direct, ou toute autre utilisation des déchets
+B. Opérations débouchant sur une possibilité de récupération,
+de recyclage, de réutilisation, de réemploi direct,
+ou toute autre utilisation des déchets
 La section B est censée récapituler toutes ces opérations, concernant des matières
 qui sont considérées ou légalement définies comme déchets dangereux et qui auraient sinon subi l’une des opérations énoncées à la section A.
-R1
-R2
-30
 
-Utilisation comme combustible (autrement qu’en incinération directe) ou
-autre moyen de produire de l’énergie
-Récupération ou régénération des solvants
+30
 
 Contrôle des mouvements transfrontières de déchets dangereux
 et de leur élimination
 
+R1
+R2
 R3
 R4
 R5
@@ -1612,6 +1632,9 @@ R13
 
 0.814.05
 
+Utilisation comme combustible (autrement qu’en incinération directe) ou
+autre moyen de produire de l’énergie
+Récupération ou régénération des solvants
 Recyclage ou récupération de substances organiques qui ne sont pas
 utilisées comme solvants
 Recyclage ou récupération des métaux ou des composés métalliques
@@ -1637,15 +1660,15 @@ Protection de l’équilibre écologique
 Annexe V–A
 
 Informations à fournir lors de la notification
-01.
-02.
-03.
-04.
-05.
-06.
-07.
-08.
-09.
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
 10.
 11.
 12
@@ -1693,12 +1716,14 @@ caractéristique de danger, numéro H, classe de l’ONU
 Mode d’élimination selon l’Annexe IV
 Déclaration du producteur et de l’exportateur certifiant l’exactitude des
 informations
-Informations (y compris la description technique de l’installation) communiquées à l’exportateur ou au producteur par l’éliminateur des déchets
-et sur lesquelles ce dernier s’est fondé pour estimer qu’il n’y a aucune
-raison de croire que les déchets ne seront pas gérés selon des méthodes
-écologiquement rationnelles, conformément aux lois et règlements du
-pays importateur
-Renseignements concernant le contrat conclu entre l’exportateur et l’éliminateur.
+Informations (y compris la description technique de l’installation)
+communiquées à l’exportateur ou au producteur par l’éliminateur des
+déchets et sur lesquelles ce dernier s’est fondé pour estimer qu’il n’y a
+aucune raison de croire que les déchets ne seront pas gérés selon des
+méthodes écologiquement rationnelles, conformément aux lois et
+règlements du pays importateur
+Renseignements concernant le contrat conclu entre l’exportateur et
+l’éliminateur.
 
 Contrôle des mouvements transfrontières de déchets dangereux
 et de leur élimination
@@ -1707,23 +1732,29 @@ et de leur élimination
 
 Notes
 1)
-Nom et adresse complets, numéros de téléphone, de télex ou de télécopieur, ainsi que
-nom, adresse et numéro de téléphone, de télex ou de télécopieur de la personne à contacter.
+
 2)
-Nom et adresse complets, numéros de téléphone, de télex ou de télécopieur.
 3)
-En cas de notification générale couvrant plusieurs transferts, indiquer soit les dates prévues de chaque transport, soit, si celles-ci ne sont pas connues, la fréquence prévue des
-transports.
 4)
-Informations à fournir sur les dispositions pertinentes relatives à l’assurance et sur la manière dont l’exportateur, le transporteur et l’éliminateur s’en acquittent.
 5)
-Indiquer la nature et la concentration des composés les plus dangereux au regard de la
-toxicité et des autres dangers présentés présentés par les déchet tant pour la manipulation
-que pour le mode d’élimination prévu.
+
 6)
-En cas de notification générale couvrant plusieurs transferts, indiquer à la fois la quantité
-totale estimée et les quantités estimées pour chancun des transferts.
 7)
+
+Nom et adresse complets, numéros de téléphone, de télex ou de télécopieur, ainsi que
+nom, adresse et numéro de téléphone, de télex ou de télécopieur de la personne à
+contacter.
+Nom et adresse complets, numéros de téléphone, de télex ou de télécopieur.
+En cas de notification générale couvrant plusieurs transferts, indiquer soit les dates
+prévues de chaque transport, soit, si celles-ci ne sont pas connues, la fréquence prévue des
+transports.
+Informations à fournir sur les dispositions pertinentes relatives à l’assurance et sur
+la manière dont l’exportateur, le transporteur et l’éliminateur s’en acquittent.
+Indiquer la nature et la concentration des composés les plus dangereux au regard de la
+toxicité et des autres dangers présentés par les déchets tant pour la manipulation que pour
+le mode d’élimination prévu.
+En cas de notification générale couvrant plusieurs transferts, indiquer à la fois la quantité
+totale estimée et les quantités estimées pour chacun des transferts.
 Dans la mesure où ce renseignement est nécessaire pour évaluer les risques et déterminer
 la validité de l’opération d’élimination proposée.
 
@@ -1742,14 +1773,6 @@ Informations à fournir dans le document de mouvement
 04.
 05.
 06.
-07.
-08.
-09.
-10.
-11.
-12.
-13.
-14.
 
 Exportateur des déchets*
 Producteur(s) des déchets et lieu de production*
@@ -1764,7 +1787,8 @@ d’entrée et de sortie lorsque ceux-ci sont connus
 Description générale des déchets (état physique, appellation exacte et
 classe d’expédition ONU, numéro ONU, numéro Y et numéro H le cas
 échéant)
-Renseignements sur les dispositions particulières relatives à la manipulation, y compris mesures d’intervention en cas d’accident
+Renseignements sur les dispositions particulières relatives
+à la manipulation, y compris mesures d’intervention en cas d’accident
 Type et nombre de colis
 Quantité en poids/volume
 Déclaration du producteur ou de l’exportateur certifiant l’exactitude des
@@ -1776,15 +1800,26 @@ Attestation de l’éliminateur de la réception à l’installation d’élimin
 désignée et indication de la méthode d’élimination et de la date
 approximative d’élimination
 
-* Nom et adresse complets, numéros de téléphone, de télex ou de télécopieur, ainsi que nom,
-adresse et numéro de téléphone, de télex ou de télécopieur de la personne à con tacter en cas
-d’urgence
+07.
+08.
+09.
+10.
+11.
+12.
+13.
+14.
+
+*
+
+Nom et adresse complets, numéros de téléphone, de télex ou de télécopieur,
+ainsi que nom, adresse et numéro de téléphone, de télex ou de télécopieur de la personne
+à contacter en cas d’urgence
 
 Notes
 Les informations à fournir sur le document de mouvement devraient, chaque fois que possible,
 être rassemblées dans un seul et même document avec celles exigées par la réglementation des
 transports. En cas d’impossibilité, ces informations devraient compléter et non répéter celles
-exigées par la réglementation des trasnports. Le document de mouvement contiendra des instructions quant à la personne habilitée à fournir les renseignements et à remplir les formu-laires.
+exigées par la réglementation des transports. Le document de mouvement contiendra des instructions quant à la personne habilitée à fournir les renseignements et à remplir les formulaires.
 
 34
 
@@ -1797,12 +1832,11 @@ Annexe VI
 
 Arbitrage
 Art. 1
-Sauf dispositions contraires de l’accord prévu à l’article 20 de la Convention, la procédure d’arbitrage est conduite conformément aux dispositions des articles 2 à 10 ciaprès.
+Sauf dispositions contraires de l’accord prévu à l’art. 20 de la Convention, la procédure d’arbitrage est conduite conformément aux dispositions des art. 2 à 10 ciaprès.
 Art. 2
-La Partie requérante notifie au Secrétariat que les Parties sont convenues de soumettre le différend à l’arbitrage conformément au paragraphe 2 ou au paragraphe 3 de
-l’article 20 de la Convention, en indiquant notamment les articles de la Convention
-dont l’interprétation ou l’application sont en cause. Le Secrétariat communique les
-informations ainsi reçues à toutes les Parties à la Convention.
+La Partie requérante notifie au Secrétariat que les Parties sont convenues de soumettre le différend à l’arbitrage conformément au par. 2 ou au par. 3 de l’art. 20 de la
+Convention, en indiquant notamment les articles de la Convention dont l’interprétation ou l’application sont en cause. Le Secrétariat communique les informations
+ainsi reçues à toutes les Parties à la Convention.
 Art. 3
 Le tribunal arbitral est composé de trois membres. Chacune des Parties au différend
 nomme un arbitre et les deux arbitres ainsi nommés désignent d’un commun accord
@@ -1820,8 +1854,6 @@ Secrétaire général de l’Organisation des Nations Unies, qui désigne le Pr�
 tribunal arbitral dans un nouveau délai de deux mois. Dès sa désignation, le Président du tribunal arbitral demande à la Partie qui n’a pas nommé d’arbitre de le faire
 dans un délai de deux mois. Passé ce délai, il saisit le Secrétaire général de l’Organisation des Nations Unies, qui procède à cette nomination dans un nouveau délai de
 deux mois.
-Art. 5
-1. Le tribunal rend sa sentence conformément au droit international et aux dispositions de la présente Convention.
 
 35
 
@@ -1829,6 +1861,8 @@ Art. 5
 
 Protection de l’équilibre écologique
 
+Art. 5
+1. Le tribunal rend sa sentence conformément au droit international et aux dispositions de la présente Convention.
 2. Tout tribunal arbitral constitué aux termes de la présente annexe établit ses propres règles de procédure.
 Art. 6
 1. Les décisions du tribunal arbitral, tant sur la procédure que sur le fond, sont prises à la majorité des voix de ses membres.
@@ -1852,9 +1886,6 @@ laquelle il est créé, à moins qu’il n’estime nécessaire de prolonger ce 
 période qui ne devrait pas excéder cinq mois.
 2. La sentence du tribunal arbitral est motivée. Elle est définitive et obligatoire pour
 les Parties au différend.
-3. Tout différend qui pourrait surgir entre les Parties concernant l’interprétation ou
-l’exécution de la sentence peut être soumis par l’une des deux Parties au tribunal
-arbitral qui l’a rendue, ou, si ce dernier ne peut en être saisi, à un autre tribunal arbitral constitué à cet effet de la même manière que le premier.
 
 36
 
@@ -1863,19 +1894,23 @@ arbitral qui l’a rendue, ou, si ce dernier ne peut en être saisi, à un autre
 Contrôle des mouvements transfrontières de déchets dangereux
 et de leur élimination
 
-Champ d’application de la convention le 11 novembre 2003
+3. Tout différend qui pourrait surgir entre les Parties concernant l’interprétation ou
+l’exécution de la sentence peut être soumis par l’une des deux Parties au tribunal
+arbitral qui l’a rendue, ou, si ce dernier ne peut en être saisi, à un autre tribunal arbitral constitué à cet effet de la même manière que le premier.
+
+Champ d’application le 21 septembre 2005
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
-
-Entrée en vigueur
+Déclaration
+de succession (S)
 
 Afrique du Sud
 Albanie
 Algérie*
 Allemagne*
+Andorre
 Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
@@ -1891,6 +1926,7 @@ Bélarus
 Belgique
 Belize
 Bénin
+Bhoutan
 Bolivie
 Bosnie et Herzégovine
 Botswana
@@ -1905,18 +1941,12 @@ Canada
 Cap-Vert
 Chili*
 Chine
-Hong Konga
-Macaob
-Chypre
-Colombie*
-Communauté européenne
-(CE/UE/CEE)
-Congo (Brazzaville)
 
 5 mai
 29 juin
 15 septembre
 21 avril
+23 juillet
 5 avril
 7 mars
 27 juin
@@ -1932,6 +1962,7 @@ Congo (Brazzaville)
 1er novembre
 23 mai
 4 décembre
+26 août
 15 novembre
 16 mars
 20 mai
@@ -1946,10 +1977,13 @@ Congo (Brazzaville)
 2 juillet
 11 août
 
+Entrée en vigueur
+
 1994 A
 1999 A
 1998 A
 1995
+1999 A
 1993 A
 1990
 1991
@@ -1965,6 +1999,7 @@ Congo (Brazzaville)
 1993
 1997 A
 1997 A
+2002 A
 1996
 2001 A
 1998 A
@@ -1983,6 +2018,7 @@ Congo (Brazzaville)
 27 septembre
 14 décembre
 20 juillet
+21 octobre
 4 juillet
 5 mai
 5 mai
@@ -1998,6 +2034,7 @@ Congo (Brazzaville)
 30 janvier
 21 août
 4 mars
+24 novembre
 13 février
 14 juin
 18 août
@@ -2016,6 +2053,7 @@ Congo (Brazzaville)
 1999
 1998
 1995
+1999
 1993
 1992
 1992
@@ -2031,6 +2069,7 @@ Congo (Brazzaville)
 1994
 1997
 1998
+2002
 1997
 2001
 1998
@@ -2044,38 +2083,6 @@ Congo (Brazzaville)
 1992
 1999
 1992
-
-6 juin
-15 décembre
-17 septembre
-31 décembre
-
-1997
-1999
-1992
-1996
-
-1er juillet
-20 décembre
-16 décembre
-31 mars
-
-1997
-1999
-1992
-1997
-
-7 février
-6 octobre
-
-1994
-1994 A
-
-8 mai
-4 janvier
-
-1994
-1995
 
 37
 
@@ -2087,19 +2094,30 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration
+de succession (S)
 
+Hong Konga
+Macaob
+Chypre
+Colombie*
+Comores
+Communauté européenne
+(CE/UE/CEE)
+Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba*
-Danemark*
+Danemark* c
 Djibouti
 Dominique
+Egypte
 El Salvador
 Emirats arabes unis
 Equateur*
+Erythrée
 Espagne*
 Estonie
 Ethiopie
@@ -2107,33 +2125,49 @@ Finlande
 France
 Gambie
 Géorgie
+Ghana
 Grèce
 Guatemala
 Guinée
+Guinée-Bissau
 Guinée équatoriale
 Guyana
 Honduras
 Hongrie
+Iles Cook
 Inde
 Indonésie*
 Iran
 Irlande
 Islande
 Israël
-Italie* **
-Jamaïque
-Japon*
-Jordanie
-Kenya
-Kirghizistan
-Kiribati
-Koweït
-Lesotho
-Lettonie
-Liban*
-Libye
-Liechtenstein
 
+6 juin
+15 décembre
+17 septembre
+31 décembre
+31 octobre
+
+1997
+1999
+1992
+1996
+1994 A
+
+1er juillet
+20 décembre
+16 décembre
+31 mars
+29 janvier
+
+1997
+1999
+1992
+1997
+1995
+
+7 février
+6 octobre
 28 février
 7 mars
 1er décembre
@@ -2142,9 +2176,11 @@ Liechtenstein
 6 février
 31 mai
 5 mai
+8 janvier
 13 décembre
 17 novembre
 23 février
+10 mars
 7 février
 21 juillet
 12 avril
@@ -2152,37 +2188,25 @@ Liechtenstein
 7 janvier
 15 décembre
 20 mai
+30 mai
 4 août
 15 mai
 26 avril
+9 février
 7 février
 4 avril
 27 décembre
 21 mai
+29 juin
 24 juin
 20 septembre
 5 janvier
 7 février
 28 juin
 14 décembre
-7 février
-23 janvier
-17 septembre
-22 juin
-1er juin
-13 août
-7 septembre
-11 octobre
-31 mai
-14 avril
-21 décembre
-12 juillet
-27 janvier
 
-38
-
-Entrée en vigueur
-
+1994
+1994 A
 1994 A
 1995 A
 1994 A
@@ -2191,9 +2215,11 @@ Entrée en vigueur
 1994
 2002 A
 1998 A
+1993 A
 1991
 1992
 1993
+2005 A
 1994
 1992 A
 2000 A
@@ -2201,33 +2227,25 @@ Entrée en vigueur
 1991
 1997 A
 1999 A
+2003 A
 1994
 1995
-1995
+1995 A
+2005 A
 2003 A
 2001 A
 1995 A
 1990
+2004 A
 1992
 1993 A
 1993 A
 1994
 1995 A
 1994
-1994
-2003 A
-1993 A
-1989
-2000 A
-1996 A
-2000 A
-1993
-2000 A
-1992 A
-1994
-2001 A
-1992
 
+8 mai
+4 janvier
 29 mai
 5 juin
 1er mars
@@ -2236,9 +2254,11 @@ Entrée en vigueur
 7 mai
 29 août
 3 août
+8 avril
 5 mai
 15 février
 24 mai
+8 juin
 8 mai
 19 octobre
 11 juillet
@@ -2246,33 +2266,25 @@ Entrée en vigueur
 5 mai
 15 mars
 18 août
+28 août
 2 novembre
 13 août
 25 juillet
+10 mai
 8 mai
 3 juillet
 26 mars
 5 mai
+27 septembre
 22 septembre
 19 décembre
 5 avril
 8 mai
 26 septembre
 14 mars
-8 mai
-23 avril
-16 décembre
-5 mai
-30 août
-11 novembre
-6 décembre
-9 janvier
-29 août
-13 juillet
-21 mars
-10 octobre
-5 mai
 
+1994
+1995
 1994
 1995
 1995
@@ -2281,9 +2293,11 @@ Entrée en vigueur
 1994
 2002
 1998
+1993
 1992
 1993
 1993
+2005
 1994
 1992
 2000
@@ -2291,32 +2305,26 @@ Entrée en vigueur
 1992
 1998
 1999
+2003
 1994
 1995
 1995
+2005
 2003
 2001
 1996
 1992
+2004
 1992
 1993
 1993
 1994
 1995
 1995
-1994
-2003
-1993
-1992
-2000
-1996
-2000
-1994
-2000
-1992
-1995
-2001
-1992
+
+38
+
+Entrée en vigueur
 
 0.814.05
 
@@ -2327,9 +2335,26 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration
+de succession (S)
 
+Italie* **
+Jamaïque
+Japon*
+Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
+Kiribati
+Koweït
+Lesotho
+Lettonie
+Liban*
+Libéria
+Libye
+Liechtenstein
 Lituanie
+Luxembourg
 Macédoine
 Madagascar
 Malaisie
@@ -2354,24 +2379,26 @@ Nicaragua
 Niger
 Nigéria
 Norvège*
+Nouvelle-Zélanded
 Oman
-Ouganda
-Ouzbékistan
-Pakistan
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pérou
-Philippines
-Pologne*
-Qatar
-République dominicaine
-République tchèque
-Roumanie*
-Royaume-Uni*
-Guernesey
 
+7 février
+23 janvier
+17 septembre
+22 juin
+3 juin
+1er juin
+13 août
+7 septembre
+11 octobre
+31 mai
+14 avril
+21 décembre
+22 septembre
+12 juillet
+27 janvier
 22 avril
+7 février
 16 juillet
 2 juin
 8 octobre
@@ -2396,26 +2423,28 @@ Guernesey
 17 juin
 13 mars
 2 juillet
+20 décembre
 8 février
-11 mars
-7 février
-26 juillet
-22 février
-1er septembre
-28 septembre
-23 novembre
-21 octobre
-20 mars
-9 août
-10 juillet
-30 septembre
-27 février
-7 février
-27 novembre
 
 Entrée en vigueur
 
+1994
+2003 A
+1993 A
+1989
+2003 A
+2000 A
+1996 A
+2000 A
+1993
+2000 A
+1992 A
+1994
+2004 A
+2001 A
+1992
 1999 A
+1994
 1997 A
 1999 A
 1993 A
@@ -2440,24 +2469,26 @@ Entrée en vigueur
 1998 A
 1991
 1990
-1995 A
-1999 A
-1996 A
-1994 A
-1991
-1995 A
-1995 A
-1993 A
-1993
-1992
-1995 A
-2000 A
-1993 S
-1991 A
 1994
-2002
+1995 A
 
+8 mai
+23 avril
+16 décembre
+5 mai
+1er septembre
+30 août
+11 novembre
+6 décembre
+9 janvier
+29 août
+13 juillet
+21 mars
+21 décembre
+10 octobre
+5 mai
 21 juillet
+8 mai
 14 octobre
 31 août
 6 janvier
@@ -2482,24 +2513,26 @@ Entrée en vigueur
 15 septembre
 5 mai
 5 mai
+20 mars
 9 mai
-9 juin
-7 mai
-24 octobre
-5 mai
-30 novembre
-27 décembre
-21 février
-19 janvier
-18 juin
-7 novembre
-8 octobre
-1er janvier
-5 mai
-8 mai
-27 novembre
 
+1994
+2003
+1993
+1992
+2003
+2000
+1996
+2000
+1994
+2000
+1992
+1995
+2004
+2001
+1992
 1999
+1994
 1997
 1999
 1994
@@ -2525,22 +2558,7 @@ Entrée en vigueur
 1992
 1992
 1995
-1999
-1996
-1994
-1992
 1995
-1995
-1994
-1994
-1992
-1995
-2000
-1993
-1992
-1994
-2002
-
 39
 
 0.814.05
@@ -2551,16 +2569,53 @@ Protection de l’équilibre écologique
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration
+de succession (S)
 
+Ouganda
+11 mars
+Ouzbékistan
+7 février
+Pakistan
+26 juillet
+Panama
+22 février
+Papouasie-Nouvelle-Guinée
+1er septembre
+Paraguay
+28 septembre
+Pays-Base
+16 avril
+Pérou
+23 novembre
+Philippines
+21 octobre
+Pologne*
+20 mars
+Portugal
+26 janvier
+Qatar
+9 août
+République dominicaine
+10 juillet
+République tchèque
+30 septembre
+Roumanie*
+27 février
+Royaume-Uni*
+7 février
+Guernesey
+27 novembre
 Ile de Man
 12 décembre
 Territoire antarctique brit.
 7 février
 Russie*
 31 janvier
-7 septembre
+Rwanda
+7 janvier
 Saint-Kitts-et-Nevis*
+7 septembre
 Saint-Vincent-et-les Grenadines 2 décembre
 Sainte-Lucie
 9 décembre
@@ -2586,10 +2641,16 @@ Suisse
 31 janvier
 Syrie
 22 janvier
+Swaziland
+8 août
 Tanzanie
 7 avril
+Tchad
+10 mars
 Thaïlande
 24 novembre
+Togo
+2 juillet
 Trinité-et-Tobago
 18 février
 Tunisie
@@ -2598,24 +2659,31 @@ Turkménistan
 25 septembre
 Turquie
 22 juin
-Ukraine
-8 octobre
-Uruguay*
-20 décembre
-Venezuela*
-3 mars
-Vietnam
-13 mars
-Yémen
-21 février
-Zambie
-15 novembre
+40
 
 Entrée en vigueur
 
+1999 A
+1996 A
+1994 A
+1991
+1995 A
+1995 A
+1993
+1993 A
+1993
+1992
+1994
+1995 A
+2000 A
+1993 S
+1991 A
+1994
+2002
 2001
 1994
 1995
+2004 A
 1994 A
 1996 A
 1993 A
@@ -2630,22 +2698,37 @@ Entrée en vigueur
 1991
 1990
 1992
+2005 A
 1993 A
+2004 A
 1997
+2004 A
 1994 A
 1995 A
 1996 A
 1994
-1999 A
-1991
-1998
-1995 A
-1996 A
-1994 A
 
+9 juin
+7 mai
+24 octobre
+5 mai
+30 novembre
+27 décembre
+15 juillet
+21 février
+19 janvier
+18 juin
+26 avril
+7 novembre
+8 octobre
+1er janvier
+5 mai
+8 mai
+27 novembre
 12 décembre
 8 mai
 1er mai
+6 avril
 5 décembre
 2 mars
 9 mars
@@ -2660,22 +2743,37 @@ Entrée en vigueur
 5 mai
 5 mai
 5 mai
+6 novembre
 6 juillet
+8 juin
 22 février
+30 septembre
 19 mai
 9 janvier
 24 décembre
 20 septembre
-6 janvier
-5 mai
-1er juin
-11 juin
-21 mai
-13 février
 
+1999
+1996
+1994
+1992
+1995
+1995
+1993
+1994
+1994
+1992
+1994
+1995
+2000
+1993
+1992
+1994
+2002
 2001
 1994
 1995
+2004
 1994
 1997
 1994
@@ -2690,12 +2788,69 @@ Entrée en vigueur
 1992
 1992
 1992
+2005
 1993
+2004
 1998
+2004
 1994
 1996
 1996
 1994
+
+0.814.05
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration
+de succession (S)
+
+Ukraine
+Uruguay*
+Venezuela*
+Vietnam
+Yémen
+Zambie
+
+8 octobre
+20 décembre
+3 mars
+13 mars
+21 février
+15 novembre
+
+*
+**
+
+a
+
+b
+
+c
+d
+e
+
+Entrée en vigueur
+
+1999 A
+1991
+1998
+1995 A
+1996 A
+1994 A
+
+6 janvier
+5 mai
+1er juin
+11 juin
+21 mai
+13 février
+
 2000
 1992
 1998
@@ -2703,24 +2858,30 @@ Entrée en vigueur
 1996
 1995
 
-*
-Réserves et déclarations, voir ci-après.
-** Objections, voir ci-après.
-* ** Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
 et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-a
-Du 30 octobre 1995 au 30 juin 1997, la Convention était applicable à Hong Kong sur la
-base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
-1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
-République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997,
-la Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-b
-Du 28 juin 1999 au 19 décembre 1999, la Convention était applicable à Macao sur la base
-d’une déclaration d’extension territoriale du Portugal. A partir du 20 décembre 1999,
+Du 30 oct. 1995 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Du 28 juin 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base
+d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999,
 Macao est devenue une Région administrative spéciale (RAS) de la République populaire
 de Chine. En vertu de la déclaration chinoise, la Convention est également applicable
-à la RAS Macao à partir du 20 décembre 1999.
+à la RAS Macao à partir du 20 déc. 1999.
+La Convention ne s'applique pas au îles Féroé et au Groenland.
+La Convention ne s’applique pas aux Tokélaou.
+Pour le Royaume en Europe.
 
-40
+41
+
+0.814.05
+
+42
+
+Protection de l’équilibre écologique
