@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998"
 lang: "de"
-version: "2004-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20040607/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20040607-de-pdf-a.pdf"
+version: "2005-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20050923/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20050923-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20013
 Ratifikationsurkunde durch die Schweiz hinterlegt am 12. Oktober 2001
 In Kraft getreten für die Schweiz am 1. Juli 2002
 
-(Stand am 24. August 2004)
+(Stand am 15. November 2005)
 
 Präambel
 Die Vertragsstaaten dieses Statuts –
@@ -307,8 +307,7 @@ i)
 
 bedeutet «zwangsweises Verschwindenlassen von Personen» die Festnahme,
 den Entzug der Freiheit oder die Entführung von Personen durch einen Staat
-oder eine politische Organisation oder mit Ermächtigung, Unterstützung
-oder Duldung des Staates oder der Organisation, gefolgt von der Weigerung,
+oder eine politische Organisation oder mit Ermächtigung, Unterstützung oder Duldung des Staates oder der Organisation, gefolgt von der Weigerung,
 diese Freiheitsberaubung anzuerkennen oder Auskunft über das Schicksal
 oder den Verbleib dieser Personen zu erteilen, in der Absicht, sie für längere
 Zeit dem Schutz des Gesetzes zu entziehen.
@@ -1257,8 +1256,8 @@ i) über nachweisliche Fachkenntnisse auf dem Gebiet des Straf- und des
 Strafverfahrensrechts sowie über die notwendige einschlägige Erfahrung als Richter, Ankläger, Anwalt oder in ähnlicher Eigenschaft bei
 Strafverfahren oder
 ii) über nachweisliche Fachkenntnisse in einschlägigen Bereichen des
-Völkerrechts, wie etwa des humanitären Völkerrechts und der Menschenrechte, sowie über weitreichende Erfahrung in einem Rechtsberuf,
-der für die richterliche Arbeit des Gerichtshofs von Bedeutung ist, verfügen.
+Völkerrechts, wie etwa des humanitären Völkerrechts und der Menschenrechte, sowie über weit reichende Erfahrung in einem Rechtsberuf, der für die richterliche Arbeit des Gerichtshofs von Bedeutung ist,
+verfügen.
 
 23
 
@@ -1927,8 +1926,7 @@ schuldig zu bekennen;
 
 b)
 
-darf eine Person nicht Zwang, Nötigung oder Drohung, Folter oder einer anderen Form grausamer, unmenschlicher oder erniedrigender Behandlung
-oder Strafe unterworfen werden;
+darf eine Person nicht Zwang, Nötigung oder Drohung, Folter oder einer anderen Form grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden;
 
 c)
 
@@ -1972,10 +1970,10 @@ Unterdrückung von bestimmten Verbrechen und Vergehen
 
 c)
 
-das Recht, sich durch einen Verteidiger ihrer Wahl verteidigen zu lassen
-oder, falls sie keinen Verteidiger hat, auf Bestellung eines Verteidigers,
-wenn dies im Interesse der Rechtspflege erforderlich ist; fehlen ihr die Mittel
-zur Bezahlung eines Verteidigers, so ist ihr in einem solchen Fall ein Verteidiger unentgeltlich zu bestellen, und
+das Recht, sich durch einen Verteidiger ihrer Wahl verteidigen zu lassen oder, falls sie keinen Verteidiger hat, auf Bestellung eines Verteidigers, wenn
+dies im Interesse der Rechtspflege erforderlich ist; fehlen ihr die Mittel zur
+Bezahlung eines Verteidigers, so ist ihr in einem solchen Fall ein Verteidiger
+unentgeltlich zu bestellen, und
 
 d)
 
@@ -2437,8 +2435,7 @@ a)
 
 bestätigt die Vorverfahrenskammer diejenigen Anklagepunkte, bezüglich
 deren sie entschieden hat, dass ausreichende Beweise vorliegen, und weist
-den Angeschuldigten52 einer Hauptverfahrenskammer zu, die das
-Hauptverfahren hinsichtlich der bestätigten Anklagepunkte durchführt;
+den Angeschuldigten52 einer Hauptverfahrenskammer zu, die das Hauptverfahren hinsichtlich der bestätigten Anklagepunkte durchführt;
 
 b)
 
@@ -2930,8 +2927,7 @@ erlangt werden könnten oder wurden,
 
 c)
 
-Erlangung der Informationen oder Beweismittel von einer anderen Stelle
-oder in anderer Form oder
+Erlangung der Informationen oder Beweismittel von einer anderen Stelle oder in anderer Form oder
 
 d)
 
@@ -3337,7 +3333,8 @@ einen Anspruch auf Entschädigung.
 2. Ist jemand wegen einer strafbaren Handlung rechtskräftig verurteilt und ist das
 Urteil später aufgehoben worden, weil eine neue oder neu bekannt gewordene Tatsache schlüssig beweist, dass ein Fehlurteil vorlag, so ist derjenige, der auf Grund
 eines solchen Urteils eine Strafe verbüsst hat, nach rechtlichen Vorschriften zu
-entschädigen, sofern nicht nachgewiesen wird, dass das nicht rechtzeitige Bekanntwerden der betreffenden Tatsache ganz oder teilweise ihm zuzuschreiben ist.
+entschädigen, sofern nicht nachgewiesen wird, dass das nicht rechtzeitige Bekannt
+werden der betreffenden Tatsache ganz oder teilweise ihm zuzuschreiben ist.
 3. Unter aussergewöhnlichen Umständen kann der Gerichtshof, wenn er schlüssige
 Tatsachen feststellt, aus denen hervorgeht, dass es zu einem schwer wiegenden und
 offenkundigen Fehlurteil gekommen ist, nach eigenem Ermessen in Übereinstimmung mit den in der Verfahrens- und Beweisordnung vorgesehenen Kriterien einer
@@ -3363,8 +3360,7 @@ Der Gerichtshof ist befugt, die Vertragsstaaten um Zusammenarbeit zu
 ersuchen. Diese Ersuchen werden auf diplomatischem oder jedem sonstigen
 geeigneten Weg übermittelt, den die Vertragsstaaten bei der Ratifikation,
 Annahme oder Genehmigung des Statuts oder dem Beitritt dazu festlegen.
-Spätere Änderungen der Festlegung werden von jedem Vertragsstaat in
-Übereinstimmung mit der Verfahrens- und Beweisordnung vorgenommen.
+Spätere Änderungen der Festlegung werden von jedem Vertragsstaat in Übereinstimmung mit der Verfahrens- und Beweisordnung vorgenommen.
 
 59
 
@@ -4077,8 +4073,7 @@ anhand einer Liste von Staaten bestimmt wird, die dem Gerichtshof ihre Bereitsch
 b)
 
 Zu dem Zeitpunkt, zu dem ein Staat seine Bereitschaft zur Übernahme von
-Verurteilten bekundet, kann er mit Zustimmung des Gerichtshofs und in
-Übereinstimmung mit diesem Teil Bedingungen an die Übernahme knüpfen.
+Verurteilten bekundet, kann er mit Zustimmung des Gerichtshofs und in Übereinstimmung mit diesem Teil Bedingungen an die Übernahme knüpfen.
 
 c)
 
@@ -4574,14 +4569,16 @@ Geschehen zu Rom am 17. Juli 1998.
 
 Römer Statut des Internationalen Strafgerichtshofs
 
-Geltungsbereich des Statuts am 7. Juni 2004
+Geltungsbereich am 23. September 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
 Afghanistan
-Albanien
+Albanien*
 Andorra*
 Antigua und Barbuda
 Argentinien*
@@ -4596,10 +4593,13 @@ Botsuana
 Brasilien*
 Bulgarien
 Burkina Faso
+Burundi
 Costa Rica
 Dänemark* a
+Grönland
 Deutschland* **
 Dominica
+Dominikanische Republik
 Dschibuti
 Ecuador
 Estland*
@@ -4612,191 +4612,166 @@ Georgien*
 Ghana
 Griechenland*
 Guinea
-Honduras
+Guyana
+Honduras*
 Irland
-Island
+Island*
 Italien*
 Jordanien*
 Kambodscha
 Kanada
-Kolumbien*
-Kongo (Brazzaville)
-Kongo (Kinshasa)*
 
 10. Februar
-31. Januar
-30. April
-18. Juni
-8. Februar
-1. Juli
-10. Dezember
-28. Juni
-5. April
-22. Januar
-27. Juni
-11. April
-8. September
-20. Juni
-11. April
-16. April
-7. Juni
-21. Juni
-11. Dezember
-12. Februar
-5. November
-5. Februar
-30. Januar
-29. November
-29. Dezember
-9. Juni
-20. September
-28. Juni
-5. September
-20. Dezember
-15. Mai
-14. Juli
-1. Juli
-11. April
-25. Mai
-26. Juli
-11. April
-11. April
-7. Juli
-5. August
-3. Mai
-11. April
-
-In-Kraft-Treten
-
 2003 B
+31. Januar
 2003
+30. April
 2001
+18. Juni
 2001
+8. Februar
 2001
+1. Juli
 2002
-2002
+10. Dezember 2002
+28. Juni
 2000
+5. April
 2000
+22. Januar
 2002
+27. Juni
 2002
+11. April
 2002
-2000
+8. September 2000
+20. Juni
 2002
+11. April
 2002
+16. April
 2004
+21. September 2004
+7. Juni
 2001
+21. Juni
 2001
-2000
+17. November 2004
+11. Dezember 2000
+12. Februar
 2001 B
+12. Mai
+2005
+5. November 2002
+5. Februar
 2002
+30. Januar
 2002
-2002
-1999
+29. November 1999
+29. Dezember 2000
+9. Juni
 2000
-2000
-2000
+20. September 2000
+28. Juni
 2002
+5. September 2003
+20. Dezember 1999
+15. Mai
+2002
+14. Juli
 2003
-1999
+24. September 2004
+1. Juli
 2002
-2003
+11. April
 2002
-2002
+25. Mai
 2000
+26. Juli
 1999
+11. April
 2002
+11. April
 2002
+7. Juli
 2000
-2002
-2004
-2002
 
 1. Mai
+2003
 1. Mai
+2003
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
-1. September
+2002
+1. September 2002
 1. März
+2003
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
-1. September
+2002
+1. September 2002
 1. Juli
+2002
 1. Juli
-1. September
+2002
+1. September 2002
 1. Juli
+2002
 1. Juli
+2004
+1. Dezember 2004
 1. Juli
+2002
 1. Juli
+2002
+1. Oktober 2004
 1. Juli
+2002
 1. Juli
+2002
+1. August
+2005
 1. Februar
+2003
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
-1. September
-1. Dezember
+2002
+1. September 2002
+1. Dezember 2003
 1. Juli
+2002
 1. August
-1. Oktober
-1. September
+2002
+1. Oktober 2003
+1. Dezember 2004
+1. September 2002
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
-1. November
-1. August
-1. Juli
-
-2003
-2003
 2002
-2002
-2002
-2002
-2003
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2004
-2002
-2002
-2002
-2002
-2003
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2003
-2002
-2002
-2003
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2004
-2002
-
 81
 
 0.312.1
@@ -4808,236 +4783,213 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Korea (Süd-)
-13. November
-Kroatien
-21. Mai
-6. September
-Lesotho*
-Lettland*
-28. Juni
-2. Oktober
-Liechtenstein*
-Litauen*
-12. Mai
-Luxemburg*
-8. September
-Malawi
-19. September
-Mali
-16. August
-Malta*
-29. November
-7. Dezember
-Marshallinseln*
-Mauritius
-5. März
-Mazedonien
-6. März
-Mongolei
-11. April
-Namibia*
-25. Juni
-Nauru
-12. November
-Neuseeland* b
-7. September
-Niederlande* **
-17. Juli
-Aruba
-17. Juli
-Niederländische Antillen
-17. Juli
-Niger
-11. April
-Nigeria
-27. September
-Norwegen*
-16. Februar
-Österreich*
-28. Dezember
-Panama
-21. März
-Paraguay
-14. Mai
-Peru*
-10. November
-Polen*
-12. November
-Portugal*
-5. Februar
-Rumänien*
-11. April
-Sambia
-13. November
-Samoa*
-16. September
-San Marino
-13. Mai
-Schweden* **
-28. Juni
-Schweiz*
-12. Oktober
-Senegal
-2. Februar
-Serbien und Montenegro
-6. September
-Sierra Leone*
-15. September
-Slowakei*
-11. April
-Slowenien
-31. Dezember
-Spanien*
-24. Oktober
-St. Vincent und die Grenadinen 3. Dezember
-Südafrika
-27. November
-Tadschikistan
-5. Mai
-Tansania
-20. August
-82
-
 In-Kraft-Treten
 
+Kenia
+Kolumbien*
+Kongo (Brazzaville)
+Kongo (Kinshasa)*
+Korea (Süd-)
+Kroatien*
+Lesotho*
+Lettland*
+Liberia
+Liechtenstein*
+Litauen*
+Luxemburg*
+Malawi
+Mali*
+Malta*
+Marshallinseln*
+Mauritius
+Mazedonien*
+Mongolei
+Namibia*
+Nauru
+Neuseeland* b
+Niederlande* **
+Aruba
+Niederländische Antillen
+Niger
+Nigeria
+Norwegen*
+Österreich*
+Panama*
+Paraguay
+Peru*
+Polen*
+Portugal*
+Rumänien*
+St. Vincent und die Grenadinen
+Sambia
+Samoa*
+San Marino
+Schweden* **
+Schweiz*
+Senegal
+Serbien und Montenegro
+Sierra Leone*
+Slowakei*
+
+15. März
+2005
+5. August
 2002
-2001
-2000
+3. Mai
+2004
+11. April
 2002
+13. November 2002
+21. Mai
 2001
+6. September 2000
+28. Juni
+2002
+22. September 2004
+2. Oktober
+2001
+12. Mai
 2003
+8. September 2000
+19. September 2002
+16. August
 2000
+29. November 2002
+7. Dezember 2000
+5. März
 2002
+6. März
+2002
+11. April
+2002
+25. Juni
+2002
+12. November 2001
+7. September 2000
+17. Juli
+2001
+17. Juli
+2001
+17. Juli
+2001
+11. April
+2002
+27. September 2001
+16. Februar
 2000
+28. Dezember 2000
+21. März
 2002
-2000
-2002
-2002
-2002
-2002
+14. Mai
 2001
-2000
-2001
-2001
-2001
+10. November 2001
+12. November 2001
+5. Februar
 2002
-2001
-2000
-2000
+11. April
 2002
-2001
-2001
-2001
-2002
-2002
-2002
-2002
+3. Dezember 2002 B
+13. November 2002
+16. September 2002
+13. Mai
 1999
+28. Juni
 2001
+12. Oktober
 2001
+2. Februar
 1999
-2001
-2000
-2002
-2001
-2000
-2002 B
-2000
-2000
+6. September 2001
+15. September 2000
+11. April
 2002
 
-1. Februar
-1. Juli
-1. Juli
-1. September
-1. Juli
+1. Juni
+2005
+1. November 2002
 1. August
+2004
 1. Juli
-1. Dezember
-1. Juli
+2002
 1. Februar
+2003
 1. Juli
+2002
 1. Juli
+2002
+1. September 2002
+1. Dezember 2004
 1. Juli
+2002
+1. August
+2003
 1. Juli
-1. September
+2002
+1. Dezember 2002
 1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
+2002
 1. Februar
-1. Dezember
+2003
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
+2002
+1. September 2002
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
+2002
 1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
 1. März
+2003
+1. Februar
+2003
+1. Dezember 2002
 1. Juli
+2002
 1. Juli
-1. November
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
 
-2003
-2002
-2002
-2002
-2002
-2003
-2002
-2002
-2002
-2003
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2003
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2003
-2002
-2002
-2002
+82
 
 0.312.1
 
@@ -5048,7 +5000,14 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Timor-Leste
+In-Kraft-Treten
+
+Slowenien
+Spanien*
+Südafrika
+Tadschikistan
+Tansania
+Timor-Leste*
 Trinidad und Tobago
 Uganda
 Ungarn*
@@ -5058,53 +5017,61 @@ Vereinigtes Königreich*
 Zentralafrikanische Republik
 Zypern*
 
-6. September
+31. Dezember 2001
+24. Oktober
+2000
+27. November 2000
+5. Mai
+2000
+20. August
+2002
+6. September 2002 B
 6. April
+1999
 14. Juni
-30. November
+2002
+30. November 2001
 28. Juni
+2002
 7. Juni
+2000
 4. Oktober
+2001
 3. Oktober
+2001
 7. März
+2002
+
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. November 2002
+1. Dezember 2002
+1. Juli
+2002
+1. September 2002
+1. Juli
+2002
+1. September 2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
 
 *
 **
 
 a
 b
-
-In-Kraft-Treten
-
-2002 B
-1999
-2002
-2001
-2002
-2000
-2001
-2001
-2002
-
-1. Dezember
-1. Juli
-1. September
-1. Juli
-1. September
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
 
 Vorbehalte und Erklärungen siehe hiernach.
 Einwendungen siehe hiernach.
@@ -5115,12 +5082,6 @@ Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Statut gilt nicht für die Färöer-Inseln.
 Diese Ratifikation wird erst auf Tokelau angewandt, wenn die neuseeländische Regierung
 eine entsprechende Erklärung beim Depositar hinterlegt hat.
-
-83
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Erklärungen auf Grund des Artikels 87 Absätze 1 und 2
 Schweiz59
@@ -5134,16 +5095,24 @@ der Empfängerin oder dem Empfänger in der Schweiz direkt per Post zustellen. D
 Vorladung zum Erscheinen vor dem Gerichtshof als Zeuge oder Sachverständiger
 muss die Verfahrens- und Beweisregel des Gerichtshofs über die Selbstinkriminierung beigelegt werden; diese muss der betroffenen Person in einer Sprache abgegeben werden, die sie versteht.
 
+59
+
+Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
+
+83
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 Erklärungen auf Grund des Artikels 103 Absatz 1
 Schweiz60
 Die Schweiz erklärt ihre Bereitschaft, nach Artikel 103 Absatz 1 des Statuts Personen, die vom Gerichtshof zu einer Freiheitsstrafe verurteilt wurden, zum Vollzug der
 Strafe zu übernehmen, sofern diese Personen Schweizer Bürgerinnen oder Bürger
 sind oder in der Schweiz ihren gewöhnlichen Aufenthalt haben.
 
-59
 60
 
 84
 
-Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
 Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
