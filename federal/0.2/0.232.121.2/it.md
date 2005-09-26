@@ -4,8 +4,8 @@ sr: "0.232.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/889_889_889"
 title: "Accordo dell'Aja concernente il deposito internazionale dei disegni o modelli industriali riveduto all'Aja il 28 novembre 1960"
 lang: "it"
-version: "2003-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/889_889_889/20030627/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-889_889_889-20030627-it-pdf-a.pdf"
+version: "2005-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/889_889_889/20050927/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-889_889_889-20050927-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 settembre 19623
 Istrumento di ratificazione depositato dalla Svizzera il 31 ottobre 1962
 Entrato in vigore per la Svizzera il 1° agosto 1984
 
-(Stato 7 ottobre 2003)
+(Stato 8 novembre 2005)
 
 Gli Stati contraenti,
 Animati dal desiderio di offrire ai creatori di disegni o modelli industriali la possibilità di ottenere, tramite un deposito internazionale, una protezione efficace in un
@@ -31,7 +31,6 @@ Ritenendo che, a tal fine, sia opportuno rivedere l’Accordo concernente il dep
 internazionale dei disegni o modelli industriali firmato all’Aja il 6 novembre 1925 e
 riveduto a Londra il 2 giugno 19344;
 Hanno convenuto quanto segue:
-
 Art. 1
 (1) Gli Stati contraenti si costituiscono in Unione particolare per il deposito internazionale dei disegni o modelli industriali.
 (2) Possono divenire partecipi del presente Accordo soltanto gli Stati membri
@@ -272,7 +271,8 @@ internazionale:
 1° una dichiarazione indicante il vero creatore del disegno o modello;
 2° una breve descrizione che metta in evidenza i tratti caratteristici essenziali del disegno o modello, quali appaiono dalle fotografie o da altre
 rappresentazioni grafiche.
-(b) Per la presentazione dì tale dichiarazione o descrizione o per la loro eventuale pubblicazione a cura dell’Amministrazione nazionale, l’Amministrazione medesima non preleva alcuna tassa.
+(b) Per la presentazione dì tale dichiarazione o descrizione o per la loro eventuale pubblicazione a cura dell’Amministrazione nazionale, l’Amministrazione
+medesima non preleva alcuna tassa.
 (5) (a) Ogni Stato contraente la cui legislazione nazionale contenga disposizioni del
 tipo di quelle previste nel capoverso 1 deve informarne l’Ufficio internazionale.
 (b) Se la legislazione di uno Stato contraente prevede vari sistemi di protezione
@@ -287,7 +287,7 @@ Art. 10
 (1) Il deposito internazionale può essere rinnovato ogni cinque anni con il semplice
 pagamento, nel corso dell’ultimo anno di ogni periodo di cinque anni, delle tasse di
 rinnovo fissate dal Regolamento.
-(2) Fermo stante il versamento di una sovratassa fissata dal Regolamento, per i
+(2) Fermo stante il versamento di una sovrattassa fissata dal Regolamento, per i
 rinnovi del deposito internazionale è concesso un periodo di grazia di sei mesi.
 (3) All’atto del pagamento delle tasse di rinnovo va indicato il numero del deposito
 internazionale e, se il rinnovo non va effettuato per tutti gli Stati contraenti in cui il
@@ -685,12 +685,10 @@ modelli depositati all’Ufficio internazionale anteriormente alla data in cui i
 Accordo li vincola nei loro rapporti reciproci.
 (2) (a) Ogni Stato partecipe sia del presente Accordo sia dell’Accordo del 1925 è
 tenuto a conformarsi alle disposizioni dell’Accordo del 1925 nei suoi
-rapporti con gli Stati partecipi soltanto dell’Accordo del 1925, salvo che
-detto Stato abbia denunciato l’Accordo del 1925.
+rapporti con gli Stati partecipi soltanto dell’Accordo del 1925, salvo che detto Stato abbia denunciato l’Accordo del 1925.
 (b) Ogni Stato partecipe sia del presente Accordo sia dell’Accordo del 1934 è
 tenuto a conformarsi alle disposizioni dell’Accordo del 1934 nei suoi
-rapporti con gli Stati partecipi soltanto dell’Accordo del 1934, salvo che
-detto Stato abbia denunciato l’Accordo del 1934.
+rapporti con gli Stati partecipi soltanto dell’Accordo del 1934, salvo che detto Stato abbia denunciato l’Accordo del 1934.
 (3) Gli Stati partecipi soltanto del presente Accordo non hanno alcun obbligo verso
 gli Stati partecipi dell’Accordo del 1925 o dell’Accordo del 1934.
 Art. 32
@@ -716,7 +714,7 @@ incluso s’applicano per analogia.
 
 Ora: Direttore generale (art. 7 cpv. 3 dell’Atto complementare di Stoccolma del
 14 lug. 1967 – RS 0.232.121.12).
-Questo Protocollo non è ancora in vigore.
+RS 0.232.121.13
 
 Deposito internazionale dei disegni o modelli industriali –
 Acc. dell’Aja riveduto all’Aja
@@ -738,20 +736,24 @@ Fatto all’Aja il ventotto novembre millenovecentosessanta.
 
 Proprietà industriale
 
-Campo di applicazione dell’accordo il 27 giugno 2003
+Campo d'applicazione il 27 settembre 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Belgio
+Belize
 Benin
 Bulgaria
 Corea (Nord)
 Côte d'Ivoire
+Croazia
 Francia
-Dipartimenti e territori
-d'oltre mare
+Dipartimenti e territori d'oltre
+mare
+Gabon
+Georgia
 Germania
 Grecia
 Italia
@@ -763,6 +765,7 @@ Marocco
 Moldova
 Monaco
 Mongolia
+Niger
 Paesi Bassi
 Romania
 Senegal
@@ -774,34 +777,44 @@ Ucraina
 Ungheria
 
 15 febbraio
+12 giugno
 2 ottobre
 11 novembre
 15 aprile
 26 aprile
+12 gennaio
 13 giugno
 
 1979
+2003 A
 1986 A
 1996 A
 1992 A
 1993 A
+2004 A
 1962
 
 1° agosto
+12 luglio
 2 novembre
 11 dicembre
 27 maggio
 30 maggio
+12 febbraio
 1° agosto
 
 1984
+2003
 1986
 1996
 1992
 1993
+2004
 1984
 
 13 giugno
+18 luglio
+1° luglio
 14 marzo
 18 marzo
 11 maggio
@@ -813,6 +826,7 @@ Ungheria
 14 febbraio
 13 ottobre
 12 marzo
+20 agosto
 15 febbraio
 17 giugno
 30 maggio
@@ -824,6 +838,8 @@ Ungheria
 7 marzo
 
 1962
+2003 A
+2003 A
 1983
 1997 A
 1987
@@ -835,6 +851,7 @@ Ungheria
 1994 A
 1981
 1997 A
+2004 A
 1979
 1992 A
 1984 A
@@ -845,6 +862,8 @@ Ungheria
 2002 A
 1984 A
 
+1° agosto
+18 agosto
 1° agosto
 1° agosto
 18 aprile
@@ -857,6 +876,7 @@ Ungheria
 14 marzo
 1° agosto
 12 aprile
+20 settembre
 1° agosto
 18 luglio
 1° agosto
@@ -868,6 +888,8 @@ Ungheria
 1° agosto
 
 1984
+2003
+2003
 1984
 1997
 1987
@@ -879,6 +901,7 @@ Ungheria
 1994
 1984
 1997
+2004
 1984
 1992
 1984
