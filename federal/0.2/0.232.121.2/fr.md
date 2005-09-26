@@ -4,8 +4,8 @@ sr: "0.232.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/889_889_889"
 title: "Arrangement de La Haye concernant le dépôt international des dessins ou modèles industriels, révisé à La Haye le 28 novembre 1960"
 lang: "fr"
-version: "2003-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/889_889_889/20030627/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-889_889_889-20030627-fr-pdf-a.pdf"
+version: "2005-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/889_889_889/20050927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-889_889_889-20050927-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 septembre 19622
 Instrument de ratification déposé par la Suisse le 31 octobre 1962
 Entré en vigueur pour la Suisse le 1er août 1984
 
-(Etat le 7 octobre 2003)
+(Etat le 8 novembre 2005)
 
 Les Etats contractants,
 Animés du désir d’offrir aux créateurs de dessins ou modèles industriels la faculté
@@ -51,7 +51,7 @@ RO 1984 889; FF 1962 I 473
 1
 Voir aussi les actes complémentaires et le R d’ex. sous 0.232.121.12/.14.
 2
-Art. 1er ch. 1 de l’AF du 21 sept. 1962 (RO 1962 1611)
+Art. 1 ch. 1 de l’AF du 21 sept. 1962 (RO 1962 1611)
 3
 RS 0.232.121.1
 4
@@ -95,11 +95,12 @@ international
 
 L’Etat contractant où le déposant a un établissement
 industriel ou commercial effectif et sérieux ou si le
-déposant a de tels établissements dans plusieurs
-Etats contractants, celui de ces Etats contractants
-qu’il a désigné dans sa demande; s’il n’a pas un tel
-établissement dans un Etat contractant, l’Etat contractant où il a son domicile; s’il n’a pas son domicile dans un Etat contractant, l’Etat contractant dont
-il est le ressortissant.
+déposant a de tels établissements dans plusieurs Etats
+contractants, celui de ces Etats contractants qu’il a
+désigné dans sa demande; s’il n’a pas un tel établissement dans un Etat contractant, l’Etat contractant où
+il a son domicile; s’il n’a pas son domicile dans un
+Etat contractant, l’Etat contractant dont il est le
+ressortissant.
 
 Etat procédant à un examen
 de nouveauté
@@ -113,6 +114,12 @@ ressortissantes de l’un de ces Etats, sont domiciliées ou ont un établisseme
 déposer des dessins ou modèles auprès du Bureau international.
 Art. 4
 (1) Le dépôt international peut être effectué au Bureau international:
+
+6
+7
+
+2
+
 1°
 
 directement, ou
@@ -121,12 +128,6 @@ directement, ou
 
 par l’intermédiaire de l’Administration nationale d’un Etat contractant si la
 législation de cet Etat le permet.
-
-(2) La législation nationale de tout Etat contractant peut exiger que tout dépôt international pour lequel cet Etat est réputé Etat d’origine soit présenté par
-6
-7
-
-2
 
 RS 0.232.121.14
 Actuellement «Bureau international de la propriété intellectuelle» (art. 7 al. 1 de l’acte
@@ -137,6 +138,7 @@ Arrangement de La Haye révisé à La Haye
 
 0.232.121.2
 
+(2) La législation nationale de tout Etat contractant peut exiger que tout dépôt international pour lequel cet Etat est réputé Etat d’origine soit présenté par
 l’intermédiaire de son Administration nationale. Le défaut d’observation d’une telle
 prescription n’affecte pas les effets du dépôt international dans les autres Etats contractants.
 Art. 5
@@ -145,7 +147,8 @@ ou toutes autres représentations graphiques du dessin ou modèle ainsi que le p
 (2) La demande contient:
 1°
 
-la liste des Etats contractants dans lesquels le déposant demande que le dépôt international produise ses effets;
+la liste des Etats contractants dans lesquels le déposant demande que le dépôt
+international produise ses effets;
 
 2°
 
@@ -154,8 +157,7 @@ la désignation de l’objet ou des objets auxquels le dessin ou modèle est des
 3°
 
 si le déposant désire revendiquer la priorité visée à l’article 9, l’indication de
-la date, de l’Etat et du numéro du dépôt qui donne naissance au droit de
-priorité;
+la date, de l’Etat et du numéro du dépôt qui donne naissance au droit de priorité;
 
 4°
 
@@ -163,8 +165,7 @@ tous autres renseignements prévus par le Règlement.
 
 (3) (a) La demande peut en outre contenir:
 1° une courte description d’éléments caractéristiques du dessin ou modèle;
-2° une déclaration indiquant le nom du véritable créateur du dessin ou
-modèle;
+2° une déclaration indiquant le nom du véritable créateur du dessin ou modèle;
 3° une requête d’ajournement de la publication telle que prévue à l’article
 6, alinéa 4.
 (b) Des exemplaires ou maquettes de l’objet auquel est incorporé le dessin ou
@@ -174,33 +175,25 @@ incorporés dans des objets figurant dans la même classe de la classification i
 Art. 6
 (1) Le Bureau international tient le Registre international des dessins ou modèles et
 procède à l’enregistrement des dépôts internationaux.
-(2) Le dépôt international est considéré comme ayant été effectué à la date à
-laquelle le Bureau international a reçu la demande en due forme, les taxes payables
+(2) Le dépôt international est considéré comme ayant été effectué à la date à laquelle le Bureau international a reçu la demande en due forme, les taxes payables
 avec la demande et la ou les photographies, ou toutes autres représentations graphiques du dessin ou modèle ou, si elles n’ont pas été reçues simultanément, à la date à
 laquelle la dernière de ces formalités a été accomplie. L’enregistrement porte la
 même date.
-(3) (a) Pour chaque dépôt international le Bureau international publie dans un bulletin périodique:
 
 3
 
 0.232.121.2
 
-1°
-
-2°
-3°
-
 Propriété industrielle
 
-des reproductions en noir et blanc ou, à la requête du déposant, des reproductions en couleur, des photographies ou toutes autres représentations graphiques déposées;
-la date du dépôt international;
-les renseignements prévus par le Règlement.
-
+(3) (a) Pour chaque dépôt international le Bureau international publie dans un bulletin périodique:
+1° des reproductions en noir et blanc ou, à la requête du déposant, des reproductions en couleur, des photographies ou toutes autres représentations graphiques déposées;
+2° la date du dépôt international;
+3° les renseignements prévus par le Règlement.
 (b) Le Bureau international doit envoyer, dans le plus court délai, le bulletin périodique aux Administrations nationales.
 (4) (a) La publication visée à l’alinéa 3, lettre (a) est, à la demande du déposant,
-ajournée pendant la période requise par celui-ci. Cette période ne peut excéder un délai de douze mois à compter de la date du dépôt international.
-Toutefois, si une priorité est revendiquée, le point de départ de cette période
-est la date de la priorité.
+ajournée pendant la période requise par celui-ci. Cette période ne peut excéder un délai de douze mois à compter de la date du dépôt international. Toutefois, si une priorité est revendiquée, le point de départ de cette période est
+la date de la priorité.
 (b) Pendant la période visée à la lettre (a) ci-dessus le déposant peut à tout moment requérir la publication immédiate ou retirer son dépôt. Le retrait du dépôt peut être limité à un ou plusieurs Etats contractants seulement et, en cas
 de dépôt multiple, à une partie des dessins ou modèles compris dans ledit
 dépôt.
@@ -215,14 +208,12 @@ l’expiration de ladite période.
 (5) A l’exception des cas visés à l’alinéa 4, le public peut prendre connaissance du
 Registre ainsi que de tous les documents et objets déposés au Bureau international.
 Art. 7
-(1) (a) Tout dépôt au Bureau international produit, dans chacun des Etats contractants désignés par le déposant dans sa demande, les mêmes effets que si
-toutes les formalités prévues par la loi nationale pour obtenir la protection
+(1) (a) Tout dépôt au Bureau international produit, dans chacun des Etats contractants désignés par le déposant dans sa demande, les mêmes effets que si toutes les formalités prévues par la loi nationale pour obtenir la protection
 avaient été remplies par le déposant et que si tous les actes administratifs
 prévus à cette fin avaient été accomplis par l’Administration de cet Etat.
 (b) Sous réserve des dispositions de l’article 11, la protection des dessins ou
 modèles ayant fait l’objet d’un dépôt enregistré au Bureau international est
 régie dans chacun des Etats contractants par les dispositions de la loi nationale qui s’applique dans ledit Etat aux dessins ou modèles dont la protection
-est revendiquée par la voie du dépôt national et pour lesquels toutes les formalités ont été remplies et tous les actes administratifs ont été accomplis.
 
 4
 
@@ -231,16 +222,17 @@ Arrangement de La Haye révisé à La Haye
 
 0.232.121.2
 
+est revendiquée par la voie du dépôt national et pour lesquels toutes les formalités ont été remplies et tous les actes administratifs ont été accomplis.
 (2) Le dépôt international ne produit pas d’effets dans l’Etat d’origine si la législation de cet Etat le prévoit.
 Art. 8
 (1) Nonobstant les dispositions de l’article 7, l’Administration nationale d’un Etat
 contractant dont la législation nationale prévoit le refus de la protection à la suite
 d’un examen administratif d’office ou à la suite de l’opposition d’un tiers doit, en
 cas de refus, faire connaître, dans un délai de six mois, au Bureau international, que
-le dessin ou modèle ne satisfait pas aux exigences que cette législation impose en
-sus des formalités et actes administratifs visés à l’article 7, alinéa 1. Si le refus n’est
-pas notifié dans le délai de six mois, le dépôt international produit ses effets dans
-ledit Etat à compter de la date de ce dépôt. Toutefois, dans tout Etat contractant, qui
+le dessin ou modèle ne satisfait pas aux exigences que cette législation impose en sus
+des formalités et actes administratifs visés à l’article 7, alinéa 1. Si le refus n’est pas
+notifié dans le délai de six mois, le dépôt international produit ses effets dans ledit
+Etat à compter de la date de ce dépôt. Toutefois, dans tout Etat contractant, qui
 procède à un examen de nouveauté, si un refus n’a pas été notifié au cours du délai
 de six mois, le dépôt international, tout en conservant sa priorité, produit ses effets
 dans ledit Etat à compter de l’expiration dudit délai, à moins que la législation nationale ne prévoie une date antérieure pour les dépôts effectués auprès de son Administration nationale.
@@ -269,18 +261,22 @@ le délai accordé pour demander un réexamen ou présenter un recours;
 
 l’Autorité à laquelle cette demande ou ce recours peuvent être adressés.
 
-(4) (a) L’Administration nationale d’un Etat contractant dont la législation nationale comporte des dispositions de la nature de celles prévues à l’alinéa 1 et
-qui requièrent une déclaration indiquant le nom du véritable créateur du dessin ou modèle ou une description dudit dessin ou modèle, peut exiger que,
-dans un délai qui ne peut être inférieur à 60 jours à compter de l’envoi d’une
-requête à cet effet, par cette Administration, le déposant fournisse, dans la
-langue dans laquelle la demande déposée au Bureau international a été rédigée:
-1° une déclaration indiquant le véritable créateur du dessin ou modèle;
-2° une courte description soulignant les éléments caractéristiques essentiels du dessin ou modèle, tels qu’ils apparaissent dans les photographies ou autres représentations graphiques.
+(4) (a) L’Administration nationale d’un Etat contractant dont la législation nationale
+comporte des dispositions de la nature de celles prévues à l’alinéa 1 et qui
+requièrent une déclaration indiquant le nom du véritable créateur du dessin
+ou modèle ou une description dudit dessin ou modèle, peut exiger que, dans
+un délai qui ne peut être inférieur à 60 jours à compter de l’envoi d’une requête à cet effet, par cette Administration, le déposant fournisse, dans la langue dans laquelle la demande déposée au Bureau international a été rédigée:
+
 5
 
 0.232.121.2
+1°
+2°
 
 Propriété industrielle
+
+une déclaration indiquant le véritable créateur du dessin ou modèle;
+une courte description soulignant les éléments caractéristiques essentiels du dessin ou modèle, tels qu’ils apparaissent dans les photographies ou autres représentations graphiques.
 
 (b) Aucune taxe n’est prélevée par une Administration nationale pour la remise
 d’une telle déclaration ou d’une telle description ou pour leur publication
@@ -292,8 +288,8 @@ Bureau international.
 de nouveauté, les dispositions du présent Arrangement, relatives aux Etats
 qui pratiquent un tel examen, ne s’appliquent qu’en ce qui concerne ce système.
 Art. 9
-Si le dépôt international du dessin ou modèle est effectué dans les six mois suivant
-le premier dépôt du même dessin ou modèle dans un des Etats membres de l’Union
+Si le dépôt international du dessin ou modèle est effectué dans les six mois suivant le
+premier dépôt du même dessin ou modèle dans un des Etats membres de l’Union
 internationale pour la protection de la Propriété Industrielle et si la priorité est revendiquée, pour le dépôt international, la date de la priorité est celle de ce premier
 dépôt.
 Art. 10
@@ -306,6 +302,14 @@ du dépôt international et, si le renouvellement ne doit pas être effectué po
 Etats contractants où le dépôt est sur le point d’expirer, ceux de ces Etats où le renouvellement doit être effectué.
 (4) Le renouvellement peut être limité à une partie seulement des dessins ou modèles compris dans un dépôt multiple.
 (5) Le Bureau international enregistre et publie les renouvellements.
+
+6
+
+Dépôt international des dessins ou modèles industriels –
+Arrangement de La Haye révisé à La Haye
+
+0.232.121.2
+
 Art. 11
 (1) (a) La durée de la protection accordée par un Etat contractant aux dessins ou
 modèles ayant fait l’objet d’un dépôt international ne peut être inférieure à:
@@ -315,13 +319,6 @@ l’objet d’un renouvellement;
 renouvellement.
 (b) Toutefois, si, en vertu des dispositions de la législation nationale d’un Etat
 contractant qui procède à un examen de nouveauté, la protection commence
-6
-
-Dépôt international des dessins ou modèles industriels –
-Arrangement de La Haye révisé à La Haye
-
-0.232.121.2
-
 à une date postérieure à celle du dépôt international, les durées minimum
 prévues à la lettre (a) sont calculées à compter du point de départ de la protection dans ledit Etat. Le fait que le dépôt international n’est pas renouvelé
 ou n’est renouvelé qu’une seule fois n’affecte en rien la durée minimum de
@@ -344,6 +341,13 @@ dépôt international dans un ou plusieurs Etats contractants seulement et, en c
 dépôt multiple, à une partie seulement des dessins ou modèles compris dans ledit
 dépôt.
 (2) L’enregistrement visé à l’alinéa 1 produit les mêmes effets que s’il avait été effectué par les Administrations nationales des Etats contractants.
+
+7
+
+0.232.121.2
+
+Propriété industrielle
+
 Art. 13
 (1) Le titulaire d’un dépôt international peut, au moyen d’une déclaration qui est
 adressée au Bureau international, renoncer à ses droits pour tous les Etats contractants ou pour un certain nombre d’entre eux seulement et, en cas de dépôt multiple,
@@ -353,15 +357,9 @@ Art. 14
 (1) Un Etat contractant ne peut exiger, pour la reconnaissance du droit, qu’un signe
 ou mention du dépôt du dessin ou modèle soit apposé sur l’objet auquel est incorporé ce dessin ou modèle.
 (2) Si la législation nationale d’un Etat contractant prévoit l’apposition d’une mention de réserve à toute autre fin, ledit Etat devra considérer cette exigence comme
-satisfaite si tous les objets présentés au public avec l’autorisation du titulaire du
-7
-
-0.232.121.2
-
-Propriété industrielle
-
-droit sur le dessin ou modèle, ou si les étiquettes dont sont munis ces objets portent
-la mention de réserve internationale.
+satisfaite si tous les objets présentés au public avec l’autorisation du titulaire du droit
+sur le dessin ou modèle, ou si les étiquettes dont sont munis ces objets portent la
+mention de réserve internationale.
 (3) Doit être considérée comme mention de réserve internationale le symbole (D)
 (lettre majuscule D dans un cercle) accompagné soit:
 1°
@@ -386,14 +384,21 @@ les taxes pour le Bureau international;
 
 des taxes pour les Etats contractants désignés par le déposant, à savoir:
 (a) une taxe pour chacun des Etats contractants;
-(b) une taxe pour chacun des Etats contractants qui procède à un examen
-de nouveauté et requiert le paiement d’une taxe pour procéder audit
-examen.
+(b) une taxe pour chacun des Etats contractants qui procède à un examen de
+nouveauté et requiert le paiement d’une taxe pour procéder audit examen.
 
 (2) Pour un même dépôt, les taxes payées pour un Etat contractant, en vertu des
 dispositions de l’alinéa 1, chiffre 2, lettre (a) sont déduites du montant de la taxe
 visée à l’alinéa 1, chiffre 2, lettre (b) lorsque cette dernière taxe devient exigible
 pour ledit Etat.
+
+8
+
+Dépôt international des dessins ou modèles industriels –
+Arrangement de La Haye révisé à La Haye
+
+0.232.121.2
+
 Art. 16
 (1) Les taxes pour les Etats contractants visées à l’article 15, alinéa 1, chiffre 2, sont
 perçues par le Bureau international qui, chaque année, les verse aux Etats contractants désignés par le déposant.
@@ -405,14 +410,6 @@ d’origine.
 Art. 17
 Le Règlement d’exécution fixe les détails d’application du présent Arrangement et
 notamment:
-
-8
-
-Dépôt international des dessins ou modèles industriels –
-Arrangement de La Haye révisé à La Haye
-
-0.232.121.2
-
 (1) les langues et le nombre d’exemplaires dans lesquels la demande de dépôt doit
 être formulée ainsi que les indications que doit comporter la demande;
 (2) les montants, les dates d’échéance et le mode de paiement des taxes destinées au
@@ -432,8 +429,14 @@ publication de telles décisions par les soins du Bureau international;
 (9) les conditions dans lesquelles doivent être effectués, par le Bureau international,
 l’enregistrement et la publication des changements affectant la propriété d’un dessin
 ou modèle visés à l’article 12, alinéa 1, ainsi que les renonciations visées à l’article 13;
-(10) la destination à donner aux documents et objets relatifs à des dépôts qui ne
-sont plus susceptibles de renouvellement.
+(10) la destination à donner aux documents et objets relatifs à des dépôts qui ne sont
+plus susceptibles de renouvellement.
+9
+
+0.232.121.2
+
+Propriété industrielle
+
 Art. 18
 Les dispositions du présent Arrangement n’empêchent pas de revendiquer
 l’application des prescriptions plus larges qui seraient édictées par la législation
@@ -441,20 +444,8 @@ nationale d’un Etat contractant. Elles n’affectent en aucune manière la pro
 accordée aux œuvres artistiques et aux œuvres d’art appliqué par des traités et conventions internationaux sur le droit d’auteur.
 Art. 198
 Les taxes du Bureau international payées pour les services prévus par le présent Arrangement doivent être fixées de façon:
-
-8
-
-Abrogé pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet 1967
-(RS 0.232.121.12 art. 7 al. 2).
-
-9
-
-0.232.121.2
-
-Propriété industrielle
-
-(a) que leur produit couvre toutes les dépenses du Service international des dessins ou modèles ainsi que toutes celles qui sont nécessitées par la préparation et la mise en œuvre de réunions du Comité international des dessins ou
-modèles ou de Conférences de révision du présent Arrangement,
+(a) que leur produit couvre toutes les dépenses du Service international des dessins ou modèles ainsi que toutes celles qui sont nécessitées par la préparation
+et la mise en œuvre de réunions du Comité international des dessins ou modèles ou de Conférences de révision du présent Arrangement,
 (b) qu’elles permettent le maintien du fonds de réserve visé à l’article 20.
 Art. 209
 (1) Il est constitué un fonds de réserve dont le montant s’élève à 250 000 francs
@@ -463,25 +454,37 @@ suisses. Celui-ci peut être modifié par le Comité international des dessins o
 (3) (a) Toutefois, dès l’entrée en vigueur du présent Arrangement, le fonds de réserve est constitué par le versement, par chacun des Etats, d’une cotisation
 unique calculée pour chacun d’eux en fonction du nombre d’unités correspondantes à la classe à laquelle il appartient au titre de l’article 13, alinéa 8,
 de la Convention de Paris pour la protection de la Propriété industrielle10.
-(b) Les Etats qui deviendront parties au présent Arrangement après son entrée
-en vigueur devront également verser une cotisation unique. Celle-ci sera calculée selon les principes formulés à l’alinéa ci-dessus, de sorte que tous les
+(b) Les Etats qui deviendront parties au présent Arrangement après son entrée en
+vigueur devront également verser une cotisation unique. Celle-ci sera calculée selon les principes formulés à l’alinéa ci-dessus, de sorte que tous les
 Etats, quelle que soit la date de leur entrée dans l’Arrangement, paient la
 même contribution par unité.
 (4) Au cas où le montant du fonds de réserve dépasserait le plafond prévu, le surplus sera périodiquement réparti entre les Etats contractants proportionnellement à la
 cotisation unique versée par chacun d’eux, jusqu’à concurrence du montant de cette
 cotisation.
+
+8
+9
+10
+
+10
+
+Abrogé pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet 1967
+(RS 0.232.121.12 art. 7 al. 2).
+Abrogé pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet 1967
+(RS 0.232.121.12 art. 7 al. 2).
+RS 0.232.01/.04
+
+Dépôt international des dessins ou modèles industriels –
+Arrangement de La Haye révisé à La Haye
+
+0.232.121.2
+
 (5) Lorsque les cotisations uniques ont été intégralement remboursées, le Comité
 international des dessins ou modèles peut décider qu’il ne sera plus exigé de cotisations uniques des Etats qui deviendraient, ultérieurement, parties à l’Arrangement.
 Art. 2111
 (1) Il est créé un Comité international des dessins ou modèles composé des représentants de tous les Etats contractants.
 (2) Ce Comité a les attributions suivantes:
 1°
-
-9
-10
-11
-
-10
 
 il établit son Règlement intérieur;
 
@@ -492,17 +495,6 @@ il modifie le Règlement d’exécution;
 3°
 
 il modifie le plafond du fonds de réserve visé à l’article 20;
-
-Abrogé pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet 1967
-(RS 0.232.121.12 art. 7 al. 2).
-RS 0.232.01/.04
-Abrogé pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet 1967
-(RS 0.232.121.12 art. 7 al. 2).
-
-Dépôt international des dessins ou modèles industriels –
-Arrangement de La Haye révisé à La Haye
-
-0.232.121.2
 
 4°
 
@@ -543,22 +535,10 @@ besoin, à l’initiative du Directeur du Bureau international ou du Gouvernemen
 
 (5) Les frais de voyage et de séjour des membres du Comité sont à la charge de
 leurs Gouvernements respectifs.
-Art. 2213
-(1) Le Règlement peut être amendé par le Comité en vertu de l’article 21, alinéa 2,
-chiffre 2 ou par la procédure écrite prévue à l’alinéa 2 ci-dessous.
-(2) En cas de recours à la procédure écrite, les amendements sont proposés par le
-Directeur du Bureau international par lettre circulaire adressée à tous les Etats contractants. Les amendements sont considérés comme adoptés si, dans le délai d’une
-année à compter de leur communication, aucun Etat contractant n’a fait connaître
-son opposition au Gouvernement de la Confédération suisse14.
-Art. 23
-(1) Le présent Arrangement reste ouvert à la signature jusqu’au 31 décembre 1961.
-(2) Il sera ratifié et les instruments de ratification en seront déposés auprès du Gouvernement des Pays-Bas.
-12
-13
-14
 
-Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm du
-14 juillet 1967 – RS 0.232.121.12).
+11
+12
+
 Abrogé pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet 1967
 (RS 0.232.121.12 art. 7 al. 2).
 Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm du
@@ -570,6 +550,16 @@ Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire d
 
 Propriété industrielle
 
+Art. 2213
+(1) Le Règlement peut être amendé par le Comité en vertu de l’article 21, alinéa 2,
+chiffre 2 ou par la procédure écrite prévue à l’alinéa 2 ci-dessous.
+(2) En cas de recours à la procédure écrite, les amendements sont proposés par le
+Directeur du Bureau international par lettre circulaire adressée à tous les Etats contractants. Les amendements sont considérés comme adoptés si, dans le délai d’une
+année à compter de leur communication, aucun Etat contractant n’a fait connaître
+son opposition au Gouvernement de la Confédération suisse14.
+Art. 23
+(1) Le présent Arrangement reste ouvert à la signature jusqu’au 31 décembre 1961.
+(2) Il sera ratifié et les instruments de ratification en seront déposés auprès du Gouvernement des Pays-Bas.
 Art. 24
 (1) Les Etats membres de l’Union internationale pour la protection de la propriété
 industrielle qui n’auraient pas signé le présent Arrangement seront admis à y adhérer.
@@ -586,20 +576,17 @@ Art. 26
 (1) Le présent Arrangement entrera en vigueur à l’expiration d’un délai d’un mois à
 compter de la date de l’envoi, par le Gouvernement de la Confédération suisse16 aux
 Etats contractants, de la notification du dépôt de dix instruments de ratification ou
-d’adhésion, dont ceux d’au moins quatre Etats qui, à la date du présent Arrangement, ne sont parties ni à l’Arrangement de 1925, ni à l’Arrangement de 1934.
-(2) Par la suite, le dépôt des instruments de ratification et d’adhésion devra être notifié aux Etats contractants par le Gouvernement de la Confédération suisse17; ces
-ratifications et adhésions produiront leurs effets à l’expiration du délai d’un mois, à
-compter de la date de l’envoi de cette notification à moins, en cas d’adhésion,
-qu’une date postérieure n’ait été indiquée dans l’instrument d’adhésion.
-
+13
+14
 15
 16
-17
 
 12
 
-Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm
-du 14 juillet 1967 – RS 0.232.121.12).
+Abrogé pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet 1967
+(RS 0.232.121.12 art. 7 al. 2).
+Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm du
+14 juillet 1967 – RS 0.232.121.12).
 Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm
 du 14 juillet 1967 – RS 0.232.121.12).
 Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm
@@ -610,6 +597,12 @@ Arrangement de La Haye révisé à La Haye
 
 0.232.121.2
 
+d’adhésion, dont ceux d’au moins quatre Etats qui, à la date du présent Arrangement,
+ne sont parties ni à l’Arrangement de 1925, ni à l’Arrangement de 1934.
+(2) Par la suite, le dépôt des instruments de ratification et d’adhésion devra être notifié aux Etats contractants par le Gouvernement de la Confédération suisse17; ces
+ratifications et adhésions produiront leurs effets à l’expiration du délai d’un mois, à
+compter de la date de l’envoi de cette notification à moins, en cas d’adhésion,
+qu’une date postérieure n’ait été indiquée dans l’instrument d’adhésion.
 Art. 27
 Tout Etat contractant peut, en tout temps, notifier au Gouvernement de la Confédération suisse18 que le présent Arrangement est applicable à tout ou partie des territoires dont il assure les relations internationales. Le Gouvernement de la Confédération
 suisse19 en informe tous les Etats contractants, et l’Arrangement s’applique également aux territoires désignés dans la notification un mois après l’envoi de la communication faite par le Gouvernement de la Confédération suisse20 aux Etats contractants, à moins qu’une date postérieure n’ait été indiquée dans la notification.
@@ -623,34 +616,26 @@ délai d’une année à compter de sa réception par le Gouvernement de la Conf
 des obligations qu’il a contractées en ce qui concerne les dessins ou modèles ayant
 fait l’objet d’un enregistrement international préalablement à la date à laquelle la
 dénonciation devient effective.
-Art. 29
-(1) Le présent Arrangement sera soumis à des révisions périodiques23, en vue d’y
-introduire les améliorations de nature à perfectionner la protection résultant du dépôt
-international des dessins ou modèles.
-(2) Les Conférences de révisions seront convoquées à la demande du Comité international des dessins ou modèles où24 de la moitié au moins des Etats contractants.
 
+17
 18
 19
 20
 21
 22
-23
-24
 
 Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm
 du 14 juillet 1967 – RS 0.232.121.12).
 Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm
 du 14 juillet 1967 – RS 0.232.121.12).
+Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm
+du 14 juillet 1967 – RS 0.232.121.12).
 Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm du
 14 juillet 1967 – RS 0.232.121.12).
 Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm du
 14 juillet 1967 – RS 0.232.121.12).
 Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm du
 14 juillet 1967 – RS 0.232.121.12).
-Mot(s) supprimé(s) pour les Etats parties à l’acte complémentaire de Stockholm du 14
-juillet 1967 (RS 0.232.121.12 art. 7 al. 4).
-Mot(s) supprimé(s) pour les Etats parties à l’acte complémentaire de Stockholm du 14
-juillet 1967 (RS 0.232.121.12 art. 7 al. 4).
 
 13
 
@@ -658,9 +643,14 @@ juillet 1967 (RS 0.232.121.12 art. 7 al. 4).
 
 Propriété industrielle
 
+Art. 29
+(1) Le présent Arrangement sera soumis à des révisions périodiques23, en vue d’y
+introduire les améliorations de nature à perfectionner la protection résultant du dépôt
+international des dessins ou modèles.
+(2) Les Conférences de révisions seront convoquées à la demande du Comité international des dessins ou modèles ou24 de la moitié au moins des Etats contractants.
 Art. 30
 (1) Plusieurs Etats contractants peuvent en tout temps notifier au Gouvernement de
-la Confédération suisse25) que, dans les conditions précisées dans cette notification:
+la Confédération suisse25 que, dans les conditions précisées dans cette notification:
 1°
 
 une Administration commune se substitue à l'Administration nationale de
@@ -688,32 +678,38 @@ de 1925, à moins que ledit Etat n’ait dénoncé l’Arrangement de 1925.
 1934, est tenu de se conformer aux dispositions de l’Arrangement de 1934
 dans ses relations avec les Etats qui ne sont parties qu’au seul Arrangement
 de 1934, à moins que ledit Etat n’ait dénoncé l’Arrangement de 1934.
-(3) Les Etats qui ne sont parties qu’au présent Arrangement n’ont aucune obligation
-envers les Etats qui sont parties à l’Arrangement de 1925 ou à l’Arrangement de
-1934, sans être en même temps parties au présent Arrangement.
-Art. 32
-(1) La signature et la ratification du présent Arrangement par un Etat partie, à la
-date de cet Arrangement, à l'Arrangement de 1925 ou à l’Arrangement de 1934, ainsi que l’adhésion au présent Arrangement d’un tel Etat seront considérées comme
-valant signature et ratification du Protocole27 annexé au présent Arrangement, ou
-adhésion audit Protocole, à moins que cet Etat n’ait souscrit une déclaration expresse en sens contraire, lors de la signature ou du dépôt de son instrument
-d’adhésion.
+
+23
+24
 25
 26
-27
 
 14
 
+Mot supprimé pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet
+1967 (RS 0.232.121.12 art. 7 al. 4).
+Mots supprimés pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet
+1967 (RS 0.232.121.12 art. 7 al. 4).
 Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm
 du 14 juillet 1967 – RS 0.232.121.12).
 Actuellement «Directeur général» (art. 7 al. 3 de l’acte complémentaire de Stockholm
 du 14 juillet 1967 – RS 0.232.121.12).
-Ce protocole n’est pas encore en vigueur.
 
 Dépôt international des dessins ou modèles industriels –
 Arrangement de La Haye révisé à La Haye
 
 0.232.121.2
 
+(3) Les Etats qui ne sont parties qu’au présent Arrangement n’ont aucune obligation
+envers les Etats qui sont parties à l’Arrangement de 1925 ou à l’Arrangement de
+1934, sans être en même temps parties au présent Arrangement.
+Art. 32
+(1) La signature et la ratification du présent Arrangement par un Etat partie, à la
+date de cet Arrangement, à l'Arrangement de 1925 ou à l’Arrangement de 1934,
+ainsi que l’adhésion au présent Arrangement d’un tel Etat seront considérées comme
+valant signature et ratification du Protocole27 annexé au présent Arrangement, ou
+adhésion audit Protocole, à moins que cet Etat n’ait souscrit une déclaration expresse
+en sens contraire, lors de la signature ou du dépôt de son instrument d’adhésion.
 (2) Tout Etat contractant ayant souscrit la déclaration visée au paragraphe 1, ou tout
 autre Etat contractant qui n’est pas partie à l’Arrangement de 1925, ou à
 l’Arrangement de 1934, peut signer le Protocole annexé au présent Arrangement ou
@@ -730,13 +726,17 @@ pouvoirs, reconnus en bonne et due forme, ont apposé leur signature.
 Fait à La Haye, le vingt-huit novembre mil neuf cent soixante.
 (Suivent les signatures)
 
+27
+
+RS 0.232.121.13
+
 15
 
 0.232.121.2
 
 Propriété industrielle
 
-Champ d’application de l’arrangement le 27 juin 2003
+Champ d’application le 27 septembre 2005
 Etats parties
 
 Ratification
@@ -744,13 +744,17 @@ Adhésion (A)
 
 Allemagne
 Belgique
+Belize
 Bulgarie
 Bénin
 Corée (Nord)
 Côte d'Ivoire
+Croatie
 France
 Départements et territoires
 d'outre-mer
+Gabon
+Géorgie
 Grèce
 Hongrie
 Italie
@@ -762,6 +766,7 @@ Maroc
 Moldova
 Monaco
 Mongolie
+Niger
 Pays-Bas
 Roumanie
 Sénégal
@@ -773,37 +778,47 @@ Ukraine
 
 14 mars
 15 février
+12 juin
 11 novembre
 2 octobre
 15 avril
 26 avril
+12 janvier
 13 juin
 
 1983
 1979
+2003 A
 1996 A
 1986 A
 1992 A
 1993 A
+2004 A
 1962
 
 1er août
 1er août
+12 juillet
 11 décembre
 2 novembre
 27 mai
 30 mai
+12 février
 1er août
 
 1984
 1984
+2003
 1996
 1986
 1992
 1993
+2004
 1984
 
 13 juin
+18 juillet
+1er juillet
 18 mars
 7 mars
 11 mai
@@ -815,6 +830,7 @@ Ukraine
 14 février
 13 octobre
 12 mars
+20 août
 15 février
 17 juin
 30 mai
@@ -825,6 +841,8 @@ Ukraine
 28 mai
 
 1962
+2003 A
+2003 A
 1997 A
 1984 A
 1987
@@ -836,6 +854,7 @@ Ukraine
 1994 A
 1981
 1997 A
+2004 A
 1979
 1992 A
 1984 A
@@ -845,6 +864,8 @@ Ukraine
 1976 A
 2002 A
 
+1er août
+18 août
 1er août
 18 avril
 1er août
@@ -857,6 +878,7 @@ Ukraine
 14 mars
 1er août
 12 avril
+20 septembre
 1er août
 18 juillet
 1er août
@@ -867,6 +889,8 @@ Ukraine
 28 août
 
 1984
+2003
+2003
 1997
 1984
 1987
@@ -878,6 +902,7 @@ Ukraine
 1994
 1984
 1997
+2004
 1984
 1992
 1984
