@@ -3,132 +3,100 @@ jurisdiction: "GL"
 number: "I E/1/2"
 title: "Verordnung zum kantonalen Gleichstellungsgesetz"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/34324/de"
+version: "2005-09-28"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20E/1/2/versions/705/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6945"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Glarus
-1995
 
 I E/1/2
 
 Verordnung zum kantonalen Gleichstellungsgesetz
-(Vom 26. Juni 1996)
+
+Vom 26.06.1996 (Stand 28.09.2005)
 
 Der Landrat,
-gestützt auf Artikel 8 des Einführungsgesetzes vom 5. Mai 1996 zum
-Bundesgesetz über die Gleichstellung von Frau und Mann1),
+
+gestützt auf Artikel 8 des Einführungsgesetzes vom 5. Mai 1996 zum Bundesgesetz über die Gleichstellung von Frau und Mann[^1],
+
 verordnet:
 
-A. Gleichstellungskommission
-Art. 1
-Aufgaben
-1
+# 1. Gleichstellungskommission
 
-Im Rahmen ihrer beratenden Tätigkeit obliegen der Gleichstellungskommission namentlich:
-a. die Erstattung von Berichten und Stellungnahmen;
-b. die Unterbreitung von Vorschlägen für die angemessene Frauenvertretung in ausserparlamentarischen, verwaltungsexternen Kommissionen
-sowie
-c. die selbständige Ausarbeitung von Vorschlägen zur tatsächlichen Gleichstellung von Frau und Mann.
-2
-Vorbehalten bleiben spezielle Aufgaben gemäss Artikel 3 Absatz 2 des
-Gesetzes.
-3
-Die Gleichstellungskommission erstattet dem Landrat jeweils auf das Ende
-einer Amtsperiode Bericht über ihre Tätigkeit.
-Art. 2
-Befugnisse gegenüber der kantonalen Verwaltung
-1 Die Gleichstellungskommission ist zur Teilnahme an allen Vernehmlassungen zu kantonalen Gesetzgebungsvorhaben berechtigt, welche Gleichstellungsfragen betreffen oder betreffen können. Bei kantonalen Vernehmlassungen zu entsprechenden Erlassen des Bundes ist sie anzuhören.
-2 Die Gleichstellungskommission ist unter Vorbehalt des Amtsgeheimnisses
-und der Datenschutzgesetzgebung zur Einholung von Auskünften bei der
-kantonalen Verwaltung befugt.
+###### Art. 1 Aufgaben
 
-Art. 3
-Organisation und Beschlussfassung
-1 Die Gleichstellungskommission tagt auf Einladung der Präsidentin oder
-des Präsidenten sowie auf Verlangen von mindestens der Hälfte der Mitglieder. Für einzelne Geschäfte können aussenstehende Personen zu den Beratungen beigezogen werden.
-1)
+<sup>1</sup> Im Rahmen ihrer beratenden Tätigkeit obliegen der Gleichstellungskommission namentlich:
 
-GS I E/1/1
+- a. die Erstattung von Berichten und Stellungnahmen;
+- b. die Unterbreitung von Vorschlägen für die angemessene Frauenvertretung in ausserparlamentarischen, verwaltungsexternen Kommissionen sowie
+- c. die selbstständige Ausarbeitung von Vorschlägen zur tatsächlichen Gleichstellung von Frau und Mann.
 
-1. 7.1996 – 21
+<sup>2</sup> Vorbehalten bleiben spezielle Aufgaben gemäss Artikel 3 Absatz 2 des Gesetzes.
 
-1
+<sup>3</sup> Die Gleichstellungskommission erstattet dem Landrat jeweils auf das Ende einer Amtsperiode Bericht über ihre Tätigkeit.
 
-I E/1/2
+###### Art. 2 Befugnisse gegenüber der kantonalen Verwaltung
 
-Gleichstellung – V
+<sup>1</sup> Die Gleichstellungskommission ist zur Teilnahme an allen Vernehmlassungen zu kantonalen Gesetzgebungsvorhaben berechtigt, welche Gleichstellungsfragen betreffen oder betreffen können. Bei kantonalen Vernehmlassungen zu entsprechenden Erlassen des Bundes ist sie anzuhören.
 
-2 Die Beschlüsse werden durch einfaches Mehr der Stimmenden gefasst.
+<sup>2</sup> Die Gleichstellungskommission ist unter Vorbehalt des Amtsgeheimnisses und der Datenschutzgesetzgebung zur Einholung von Auskünften bei der kantonalen Verwaltung befugt.
 
-Bei Stimmengleichheit ist der Vorschlag angenommen, für den die Präsidentin oder der Präsident gestimmt hat.
-3
-Das Sekretariat besorgt die Einladung zu den Sitzungen sowie die Protokollführung. Die protokollführende Person hat beratende Stimme.
-Art. 4
-Entschädigung; Budget
-1
-Die Entschädigung der Gleichstellungskommission richtet sich nach dem
-Beschluss über die Taggelder und Reiseentschädigungen für Behörde- und
-Kommissionsmitglieder1).
-2
-Die Gleichstellungskommission kann bei besonders aufwendigen Vorhaben
-spezielle Entschädigungen beantragen. Darüber entscheidet der Regierungsrat im Rahmen seiner verfassungsmässigen Ausgabenkompetenz.
-3
-Die Gleichstellungskommission unterbreitet dem Regierungsrat aufgrund
-jährlicher Tätigkeitsprogramme rechtzeitig ein Jahresbudget für die voraussichtlichen Entschädigungskosten.
+###### Art. 3 Organisation und Beschlussfassung
 
-Art. 5
-Vorläufige Befristung der Tätigkeit
-1
+<sup>1</sup> Die Gleichstellungskommission tagt auf Einladung der Präsidentin oder des Präsidenten sowie auf Verlangen von mindestens der Hälfte der Mitglieder. Für einzelne Geschäfte können aussenstehende Personen zu den Beratungen beigezogen werden.
 
-Die Tätigkeit der Gleichstellungskommission wird zunächst bis auf das
-Ende der Amtsdauer 2006 befristet.
-2
-Als Grundlage für den Entscheid über den Fortbestand der Gleichstellungskommission erstattet diese einen Bericht über ihre Tätigkeiten und
-Erfahrungen sowie über die Entwicklung der tatsächlichen Gleichstellung
-von Frau und Mann. Sie unterbreitet gegebenenfalls Vorschläge zur Aenderung der sie betreffenden Vorschriften.
+<sup>2</sup> Die Beschlüsse werden durch einfaches Mehr der Stimmenden gefasst. Bei Stimmengleichheit ist der Vorschlag angenommen, für den die Präsidentin oder der Präsident gestimmt hat.
 
-B. Schlichtungsstelle
-Art. 6
-Sekretariat
-Das Sekretariat besorgt die Organisation der Sitzungen, die Vorladung der
-Parteien zu den Schlichtungsverfahren sowie die Protokollführung. Die
-protokollführende Person hat beratende Stimme.
-Art. 7
-Entschädigung
-Die Entschädigung der Schlichtungsstelle richtet sich nach dem Beschluss
-über die Taggelder und Reiseentschädigungen für Behörde- und
-Kommissionsmitglieder.
-1)
+<sup>3</sup> Das Sekretariat besorgt die Einladung zu den Sitzungen sowie die Protokollführung. Die protokollführende Person hat beratende Stimme.
 
-2
+###### Art. 4 Entschädigung; Budget
 
-GS II C/1/2
+<sup>1</sup> Die Entschädigung der Gleichstellungskommission richtet sich nach dem Beschluss über die Taggelder und Reiseentschädigungen für Behörden und Kommissionsmitglieder[^2].
 
-Gleichstellung – V
+<sup>2</sup> Die Gleichstellungskommission kann bei besonders aufwändigen Vorhaben spezielle Entschädigungen beantragen. Darüber entscheidet der Regierungsrat im Rahmen seiner verfassungsmässigen Ausgabenkompetenz.
 
-I E/1/2
+<sup>3</sup> Die Gleichstellungskommission unterbreitet dem Regierungsrat aufgrund jährlicher Tätigkeitsprogramme rechtzeitig ein Jahresbudget für die voraussichtlichen Entschädigungskosten.
 
-C. Schlussbestimmungen
-Art. 8
-Aenderung bisherigen Rechts
-Artikel 2 des Beschlusses über die Taggelder und Reiseentschädigungen für
-Behörde- und Kommissionsmitglieder wird wie folgt geändert:
-Art. 2; Taggelder für Gerichte und Schlichtungsbehörden
-1 Die Mitglieder der Gerichte, der Schlichtungsbehörde in Mietsachen und
-der Schlichtungsstelle gemäss dem Bundesgesetz über die Gleichstellung
-von Frau und Mann beziehen für eine Sitzung ein Taggeld von 125 Franken,
-die nicht vollamtlichen Präsidenten ein solches von 150 Franken.
-2
-Die Gerichte und die obgenannten Schlichtungsbehörden können für das
-Studium umfangreicher Akten oder Rechtsschriften ein zusätzliches Taggeld,
-in besonders aufwendigen Fällen auch ein doppeltes Taggeld beschliessen.
-Art. 9
-Inkrafttreten
-Diese Verordnung tritt auf den 1. Juli 1996 in Kraft.
+###### Art. 5 Vorläufige Befristung der Tätigkeit
 
-1. 7.1996 – 21
+<sup>1</sup> Die Tätigkeit der Gleichstellungskommission wird bis auf das Ende der Amtsdauer 2014 befristet. \*
 
-3
+<sup>2</sup> Als Grundlage für den Entscheid über den Fortbestand der Gleichstellungskommission erstattet diese einen Bericht über ihre Tätigkeiten und Erfahrungen sowie über die Entwicklung der tatsächlichen Gleichstellung von Frau und Mann. Sie unterbreitet gegebenenfalls Vorschläge zur Änderung der sie betreffenden Vorschriften.
+
+# 2. Schlichtungsstelle
+
+###### Art. 6 Sekretariat
+
+<sup>1</sup> Das Sekretariat besorgt die Organisation der Sitzungen, die Vorladung der Parteien zu den Schlichtungsverfahren sowie die Protokollführung. Die protokollführende Person hat beratende Stimme.
+
+###### Art. 7 Entschädigung
+
+<sup>1</sup> Die Entschädigung der Schlichtungsstelle richtet sich nach dem Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder.
+
+# 3. Schlussbestimmungen
+
+###### Art. 8 Änderung bisherigen Rechts[^3]
+
+###### Art. 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Juli 1996 in Kraft.
+
+SBE VI/3 290
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 26.06.1996 | 01.07.1996 | Erlass | Erstfassung | SBE VI/3 290 |
+| 28.09.2005 | 28.09.2005 | Art. 5 Abs. 1 | geändert | SBE IX/5 257 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.06.1996 | 01.07.1996 | Erstfassung | SBE VI/3 290 |
+| Art. 5 Abs. 1 | 28.09.2005 | 28.09.2005 | geändert | SBE IX/5 257 |
+
+[^1]: GS I E/1/1
+[^2]: GS II C/1/2 (nun Vollzugsverordnung zur Lohnverordnung)
+[^3]: Die Änderungen wurden im betroffenen Erlass eingefügt.
