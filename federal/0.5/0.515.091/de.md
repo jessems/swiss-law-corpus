@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (mit Prot. I-IV)"
 lang: "de"
-version: "2004-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20040719/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20040719-de-pdf-a.pdf"
+version: "2005-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20050928/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20050928-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. März 19822
 Schweizerische Ratifikationsurkunde hinterlegt am 20. August 1982
 In Kraft getreten für die Schweiz am 2. Dezember 1983
 
-(Stand am 31. August 2004)
+(Stand am 25. Oktober 2005)
 
 Die Hohen Vertragsparteien,
 eingedenk dessen, dass jeder Staat im Einklang mit der Charta der Vereinten Nationen3 die Pflicht hat, in seinen internationalen Beziehungen jede gegen die Souveränität, die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates
@@ -594,8 +594,7 @@ Verwendung solcher Aufzeichnungen zu treffen, um Zivilpersonen vor
 den Wirkungen von Minenfeldern, Minen und Sprengfallen zu schützen, und entweder
 ii) in Fällen, in denen die Streitkräfte keiner Partei sich im Hoheitsgebiet
 der gegnerischen Partei befinden, einander und dem Generalsekretär der
-Vereinten Nationen alle in ihrem Besitz befindlichen Informationen
-über die Lage von Minenfeldern, Minen und Sprengfallen im Hoheitsgebiet der gegnerischen Partei zur Verfügung zu stellen, oder,
+Vereinten Nationen alle in ihrem Besitz befindlichen Informationen über die Lage von Minenfeldern, Minen und Sprengfallen im Hoheitsgebiet der gegnerischen Partei zur Verfügung zu stellen, oder,
 iii) sobald sich die Streitkräfte der Parteien aus dem Hoheitsgebiet der gegnerischen Partei vollständig zurückgezogen haben, der gegnerischen
 Partei und dem Generalsekretär der Vereinten Nationen alle in ihrem
 Besitz befindlichen Informationen über die Lage von Minenfeldern,
@@ -737,17 +736,20 @@ Neutralisierung unter den zu dem betreffenden Zeitpunkt gegebenen Umständen ein
 bedeutet «zivile Objekte» alle Objekte, die nicht militärische Ziele im Sinne
 der Nummer 3 sind;
 
+5.
+
+bedeutet «praktisch mögliche Vorsichtsmassnahmen» Massnahmen, die
+unter Berücksichtigung aller zu dem betreffenden Zeitpunkt gegebenen Um-
+
 15
 
 0.515.091
-5.
-
-Art. 2
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-bedeutet «praktisch mögliche Vorsichtsmassnahmen» Massnahmen, die
-unter Berücksichtigung aller zu dem betreffenden Zeitpunkt gegebenen Umstände einschliesslich humanitärer und militärischer Erwägungen durchführbar oder praktisch möglich sind.
+stände einschliesslich humanitärer und militärischer Erwägungen durchführbar oder praktisch möglich sind.
+Art. 2
+
 Schutz von Zivilpersonen und zivilen Objekten
 
 1. Es ist unter allen Umständen verboten, die Zivilbevölkerung als solche, einzelne
@@ -789,13 +791,15 @@ Siehe SR 0.515.091.1
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Geltungsbereich des Übereinkommens und der Protokolle
-am 28. August 2003
+am 28. September 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
-Inkrafttreten
+In-Kraft-Treten
 
 Albanien
 Argentinien*
@@ -803,42 +807,41 @@ Australien
 Bangladesch
 Belarus
 Belgien
-Benin a
+Beninb
 Bolivien
 Bosnien und Herzegowina
 Brasilien
 Bulgarien
+Burkina Faso
+Chileb
 China*
 Costa Rica
 Dänemark
 Deutschland
 Dschibuti
-Ekuador
+Ecuador
 El Salvador
-Estlanda
+Estlandb
 Finnland
 Frankreich*
 Georgien
 Griechenland
 Guatemala
 Heiliger Stuhl*
+Honduras
 Indien
 Irland
-Israel* b
+Israel* c
 Italien*
 Japan
-Jordaniena
+Jordanienb
 Kambodscha
 Kanada*
 Kap Verde
 Kolumbien
-Korea (Süd-)a b
+Korea (Süd-)b c
 Kroatien
 Kuba
-Laos
-Lesotho
-Lettland
-Liechtenstein
 
 28. August
 2002 B
@@ -858,6 +861,9 @@ Liechtenstein
 1995 B
 15. Oktober
 1982
+26. November 2003 B
+15. Oktober
+2003
 7. April
 1982
 17. Dezember 1998 B
@@ -884,6 +890,8 @@ Liechtenstein
 1983 B
 22. Juli
 1997 B
+30. Oktober
+2003 B
 1. März
 1984
 13. März
@@ -908,13 +916,6 @@ Liechtenstein
 2. Dezember 1993 N
 2. März
 1987
-3. Januar
-1983 B
-6. September 2000 B
-4. Januar
-1993 B
-16. August
-1989
 
 28. Februar
 2003
@@ -935,6 +936,10 @@ Liechtenstein
 3. April
 1996
 2. Dezember 1983
+26. Mai
+2004
+15. April
+2004
 2. Dezember 1983
 17. Juni
 1999
@@ -948,7 +953,7 @@ Liechtenstein
 2000
 20. Oktober
 2000
-2. Dezember 1984
+2. Dezember 1983
 4. September 1988
 29. Oktober
 1996
@@ -958,6 +963,8 @@ Liechtenstein
 1984
 22. Januar
 1998
+30. April
+2004
 1. September 1984
 13. September 1995
 22. September 1995
@@ -975,13 +982,6 @@ Liechtenstein
 8. Oktober
 1991
 2. September 1987
-2. Dezember 1983
-6. März
-2001
-4. Juli
-1993
-16. Februar
-1990
 
 18
 
@@ -994,30 +994,38 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
-Inkrafttreten
+In-Kraft-Treten
 
-Litauena
+Laos
+Lesotho
+Lettland
+Liechtenstein
+Litauenb
 Luxemburg
+Maledivenb
 Mali
 Malta
-Marokkob c
+Marokkoa c
 Mauritius
 Mazedonien
 Mexiko
 Moldau
-Monacoa b
-Mongolei c
+Monacob c
+Mongoleia
 Nauru
 Neuseeland
-Nicaraguaa
+Nicaraguab
 Niederlande*
 Niger
 Norwegen
 Österreich
 Pakistan
 Panama
-Perua
+Paraguay
+Perub
 Philippinen
 Polen
 Portugal
@@ -1025,27 +1033,28 @@ Rumänien*
 Russland
 Schweden
 Schweiz
-Senegala c
+Senegala b
 Serbien und Montenegro
 Seychellen
+Sierra Leoneb
 Slowakei
 Slowenien
 Spanien
+Sri Lankaa b
 Südafrika
-Tadschikistan
-Togo
-Tschechische Republik
-Tunesien
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
 
+3. Januar
+1983 B
+6. September 2000 B
+4. Januar
+1993 B
+16. August
+1989
 3. Juni
 1998 B
 21. Mai
 1996
+7. September 2000
 24. Oktober
 2001 B
 26. Juni
@@ -1077,6 +1086,7 @@ Usbekistan
 1985
 26. März
 1997 B
+22. September 2004 B
 3. Juli
 1997 B
 15. Juli
@@ -1098,30 +1108,26 @@ Usbekistan
 2001 N
 8. Juni
 2000 B
+30. September 2004
 28. Mai
 1993 N
 6. Juli
 1992 N
 29. Dezember 1993
+24. September 2004 B
 13. September 1995 B
-12. Oktober
-1999 B
-4. Dezember 1995
-22. Februar
-1993 N
-15. Mai
-1987 B
-14. November 1995 B
-23. Juni
-1982
-14. Juni
-1982
-6. Oktober
-1994 B
-29. September 1997 B
 
+2. Dezember 1983
+6. März
+2001
+4. Juli
+1993
+16. Februar
+1990
 3. Dezember 1998
 21. November 1996
+7. März
+2001
 24. April
 2002
 26. Dezember 1995
@@ -1148,6 +1154,8 @@ Usbekistan
 1. Oktober
 1985
 26. September 1997
+22. März
+2005
 3. Januar
 1998
 15. Januar
@@ -1165,29 +1173,18 @@ Usbekistan
 27. April
 1992
 8. Dezember 2000
+30. März
+2005
 1. Januar
 1993
 25. Juni
 1991
 29. Juni
 1994
+24. März
+2005
 13. März
 1996
-12. April
-2000
-4. Juni
-1996
-1. Januar
-1993
-15. November 1987
-14. Mai
-1996
-2. Dezember 1983
-2. Dezember 1983
-6. April
-1995
-29. März
-1998
 19
 
 0.515.091
@@ -1198,19 +1195,73 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
-Inkrafttreten
+In-Kraft-Treten
 
-Vereinigte Staaten* b
+Tadschikistan
+Togo
+Tschechische Republik
+Tunesien
+Türkei* b c
+Turkmenistanc
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Venezuela
+Vereinigte Staaten* c
 Vereinigtes Königreich*
 Zypern*
 
+12. Oktober
+1999 B
+4. Dezember 1995
+22. Februar
+1993 N
+15. Mai
+1987 B
+2. März
+2005
+19. März
+2004 B
+14. November 1995 B
+23. Juni
+1982
+14. Juni
+1982
+6. Oktober
+1994 B
+29. September 1997 B
+19. April
+2005 B
 24. März
 1995
 13. Februar
 1995
 12. Dezember 1988 B
 
+12. April
+2000
+4. Juni
+1996
+1. Januar
+1993
+15. November 1987
+2. September 2005
+19. September 2004
+14. Mai
+1996
+2. Dezember 1983
+2. Dezember 1983
+6. April
+1995
+29. März
+1998
+19. Oktober
+2005
 24. September 1995
 13. August
 1995
@@ -1225,14 +1276,13 @@ c
 
 20
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Dieser Vertragstaat hat nicht seine Zustimmung durch Protokoll II gebunden zu sein
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll I gebunden zu sein, nicht
 gegeben.
-Dieser Vertragstaat hat nicht seine Zustimmung durch Protokoll III gebunden zu sein
+Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll II gebunden zu sein, nicht
 gegeben.
-Dieser Vertragstaat hat nicht seine Zustimmung durch Protokoll I gebunden zu sein
+Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll III gebunden zu sein, nicht
 gegeben.

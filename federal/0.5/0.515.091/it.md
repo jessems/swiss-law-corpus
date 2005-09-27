@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (con Protocolli I-IV)"
 lang: "it"
-version: "2004-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20040719/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20040719-it-pdf-a.pdf"
+version: "2005-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20050928/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20050928-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 19 marzo 19822
 Istrumenti di ratificazione depositati dalla Svizzera il 20 agosto 1982
 Entrata in vigore per la Svizzera il 2 dicembre 1983
 
-(Stato 31 agosto 2004)
+(Stato 25 ottobre 2005)
 
 Le Alte Parti contraenti,
 Ricordando che ogni Stato ha il dovere, in conformità della Carta delle Nazioni
@@ -181,7 +181,8 @@ a)
 
 quando l’Alta Parte contraente è anche parte del I Protocollo aggiuntivo, e
 una autorità del tipo indicato nel paragrafo 3 dell’articolo 96 di detto Protocollo si sia impegnata ad applicare le Convenzioni di Ginevra e il I Protocollo aggiuntivo conformemente al paragrafo 3 dell’articolo 96 di detto
-Protocollo, e si impegni ad applicare, per ciò che riguarda il conflitto in questione, la presente Convenzione e i Protocolli allegati pertinenti, o
+Protocollo, e si impegni ad applicare, per ciò che riguarda il conflitto in
+questione, la presente Convenzione e i Protocolli allegati pertinenti, o
 
 b)
 
@@ -267,21 +268,19 @@ Protocolli allegati esistenti. Tutti gli Stati rappresentati alla conferenza
 potranno partecipare pienamente a tale esame. I Protocolli aggiuntivi saranno adottati nello stesso modo della presente Convenzione, saranno ad essa
 allegati ed entreranno in vigore conformemente alle disposizioni dei paragrafi 3 e 4 dell’articolo 5 della presente Convenzione.
 
+5
+
+0.515.091
 c)
+
+Art. 9
+
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
 Detta conferenza potrà considerare se si debba o no convocare una nuova
 conferenza su richiesta di un’Alta Parte contraente, nel caso in cui, dopo un
 periodo similare a quello indicato nel comma a) del paragrafo 3 del presente
-articolo, nessuna conferenza fosse stata convocata conformemente al
-5
-
-0.515.091
-
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
-
-comma a) del paragrafo 1 o al comma a) del paragrafo 2 del presente articolo.
-Art. 9
-
+articolo, nessuna conferenza fosse stata convocata conformemente al comma a) del paragrafo 1 o al comma a) del paragrafo 2 del presente articolo.
 Denunzia
 
 1. Ogni Alta Parte contraente può denunziare la presente Convenzione o uno qualsiasi dei Protocolli allegati, notificando la sua decisione al Depositario.
@@ -325,21 +324,20 @@ c)
 le notifiche di accettazione degli obblighi derivanti dai Protocolli allegati
 alla presente Convenzione, conformemente all’articolo 4;
 
+Divieto e limitazione dell’impiego di talune armi classiche - Conv.
+
+0.515.091
+
 d)
 
-le date di entrata in vigore della presente Convenzione e di ciascuno dei
-Protocolli allegati, conformemente all’articolo 5;
+le date di entrata in vigore della presente Convenzione e di ciascuno dei Protocolli allegati, conformemente all’articolo 5;
 
 e)
 
 le notifiche di denunzia ricevute conformemente all’articolo 9 e le date
 d’inizio del loro effetto.
 
-Divieto e limitazione dell’impiego di talune armi classiche - Conv.
-
 Art. 11
-
-0.515.091
 
 Testi autentici
 
@@ -396,7 +394,8 @@ sganciata da un aeromobile.
 
 2.
 
-Per «trappola», qualsiasi dispositivo o materiale concepito, costruito o adattato per uccidere o ferire, e che funziona di sopresa quando si sposta un oggetto apparentemente inoffensivo o ci si avvicina ad esso, o si compie un atto apparentemente privo di pericolo.
+Per «trappola», qualsiasi dispositivo o materiale concepito, costruito o adattato per uccidere o ferire, e che funziona di sopresa quando si sposta un oggetto apparentemente inoffensivo o ci si avvicina ad esso, o si compie un
+atto apparentemente privo di pericolo.
 
 3.
 
@@ -466,7 +465,9 @@ non possano essere rivolte contro un obiettivo militare specifico; o
 c)
 
 da cui ci si può attendere che esse provochino incidentalmente perdite di vite
-umane nella popolazione civile, ferite alle persone civili, danni ai beni di carattere civile, o una combinazione di dette perdite e danni, che sarebbe eccessivo rispetto al vantaggio militare concreto e diretto previsto.
+umane nella popolazione civile, ferite alle persone civili, danni ai beni di
+carattere civile, o una combinazione di dette perdite e danni, che sarebbe
+eccessivo rispetto al vantaggio militare concreto e diretto previsto.
 
 4. Tutte le precauzioni possibili saranno prese per proteggere i civili contro gli
 effetti delle armi cui si applica il presente articolo. Per precauzioni possibili si intendono le precauzioni che sono praticabili o che è praticamente possibile prendere,
@@ -622,8 +623,7 @@ a)
 
 12
 
-rimuovere o rendere inoffensive tutte le trappole o mine nella zona in
-questione;
+rimuovere o rendere inoffensive tutte le trappole o mine nella zona in questione;
 
 Divieto e limitazione dell’impiego di talune armi classiche - Conv.
 
@@ -674,8 +674,9 @@ grande scala e pianificato:
 a) approntare carte, schizzi o altri documenti per indicare l’estensione dei
 campi minati o della zona dotata di trappole; e
 b) precisare l’ubicazione del campo minato o della zona dotata di trappole
-in relazione alle coordinate di un punto di riferimento unico, e le dimensioni supposte della zona contenente delle mine e delle trappole in
-relazione a detto punto di riferimento unico.
+in relazione alle coordinate di un punto di riferimento unico, e le
+dimensioni supposte della zona contenente delle mine e delle trappole
+in relazione a detto punto di riferimento unico.
 
 2.
 
@@ -762,7 +763,8 @@ aeromobile un obiettivo militare sito all’interno di una concentrazione di civ
 3. È vietato inoltre di attaccare con armi incendiarie non lanciate da un aeromobile
 un obiettivo militare sito all’interno di una concentrazione di civili, salvo nel caso
 che il detto obiettivo sia nettamente separato dalla concentrazione di civili e quando
-siano state prese tutte le precauzioni possibili per limitare all’obiettivo gli effetti incendiari, e per evitare e, in ogni caso, rendere minime, le perdite incidentali di vite
+siano state prese tutte le precauzioni possibili per limitare all’obiettivo gli effetti
+incendiari, e per evitare e, in ogni caso, rendere minime, le perdite incidentali di vite
 umane fra la popolazione civile, le ferite che potrebbero essere causate ai civili e i
 danni provocati ai beni di carattere civile.
 4. È vietato di sottoporre le foreste ed altre coperture vegetali ad attacchi mediante
@@ -781,7 +783,7 @@ Protocollo IV9
 
 9
 
-Il protocollo IV è pubblicato nella presente Raccolta con il numero RS 0.515.091.1.
+Il Prot. IV è pubblicato nella presente Raccolta con il numero RS 0.515.091.1.
 
 17
 
@@ -789,8 +791,8 @@ Il protocollo IV è pubblicato nella presente Raccolta con il numero RS 0.515.09
 
 Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
-Campo d’applicazione della convenzione e dei protocolli il 28 agosto
-2003
+Campo d'applicazione della convenzione e dei protocolli
+il 28 settembre 2005
 Stati partecipanti
 
 Ratifica
@@ -805,25 +807,27 @@ Austria
 Bangladesh
 Belarus
 Belgio
-Benina
+Beninb
 Bolivia
 Bosnia e Erzegovina
 Brasile
 Bulgaria
+Burkina Faso
 Cambogia
 Canada*
 Capo Verde
+Cileb
 Cina*
 Cipro*
 Colombia
-Corea (Sud)a b
+Corea (Sud)b c
 Costa Rica
 Croazia
 Cuba
 Danimarca
 Ecuador
 El Salvador
-Estoniaa
+Estoniab
 Filippine
 Finlandia
 Francia*
@@ -831,13 +835,11 @@ Georgia
 Germania
 Giappone
 Gibuti
-Giordaniaa
+Giordaniab
 Grecia
 Guatemala
+Honduras
 India
-Irlanda
-Israele* b
-Italia*
 
 28 agosto
 2 ottobre
@@ -851,9 +853,11 @@ Italia*
 1° settembre
 3 ottobre
 15 ottobre
+26 novembre
 25 marzo
 24 giugno
 16 settembre
+15 ottobre
 7 aprile
 12 dicembre
 6 marzo
@@ -875,10 +879,8 @@ Italia*
 19 ottobre
 28 gennaio
 21 luglio
+30 ottobre
 1° marzo
-13 marzo
-22 marzo
-20 gennaio
 
 18
 
@@ -896,9 +898,11 @@ Entrata in vigore
 1993 S
 1995 A
 1982
+2003 A
 1997 A
 1994
 1997 A
+2003
 1982
 1988 A
 2000 A
@@ -920,10 +924,8 @@ Entrata in vigore
 1995 A
 1992
 1983 A
+2003 A
 1984
-1995
-1995 A
-1995
 
 28 febbraio
 2 aprile
@@ -937,9 +939,11 @@ Entrata in vigore
 6 marzo
 3 aprile
 2 dicembre
+26 maggio
 25 settembre
 24 dicembre
 16 marzo
+15 aprile
 2 dicembre
 12 giugno
 6 settembre
@@ -961,10 +965,8 @@ Entrata in vigore
 19 aprile
 28 luglio
 21 gennaio
+30 aprile
 1° settembre
-13 settembre
-22 settembre
-20 luglio
 
 2003
 1996
@@ -978,9 +980,11 @@ Entrata in vigore
 1992
 1996
 1983
+2004
 1997
 1994
 1998
+2004
 1983
 1989
 2000
@@ -1002,10 +1006,8 @@ Entrata in vigore
 1996
 1992
 1984
+2004
 1984
-1995
-1995
-1995
 
 0.515.091
 
@@ -1018,30 +1020,36 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Irlanda
+Israele* c
+Italia*
 Laos
 Lesotho
 Lettonia
+Liberia
 Liechtenstein
-Lituaniaa
+Lituaniab
 Lussemburgo
 Macedonia
+Maldiveb
 Mali
 Malta
-Maroccob c
+Maroccoa c
 Maurizio
 Messico
 Moldova
-Monacoa b
-Mongoliac
+Monacob c
+Mongoliaa
 Nauru
-Nicaraguaa
+Nicaraguab
 Niger
 Norvegia
 Nuova Zelanda
 Paesi Bassi*
 Pakistan
 Panama
-Perùa
+Paraguay
+Perùb
 Polonia
 Portogallo
 Regno Unito*
@@ -1050,26 +1058,25 @@ Romania*
 Russia
 Santa Sede*
 Seicelle
-Senegala c
+Senegala b
 Serbia e Montenegro
+Sierra Leone b
 Slovacchia
 Slovenia
 Spagna
-Stati Uniti* b
-Sudafrica
-Svezia
-Svizzera
-Tagikistan
-Togo
-Tunisia
 
+13 marzo
+22 marzo
+20 gennaio
 3 gennaio
 6 settembre
 4 gennaio
+16 settembre
 16 agosto
 3 giugno
 21 maggio
 30 dicembre
+7 settembre
 24 ottobre
 26 giugno
 19 marzo
@@ -1086,6 +1093,7 @@ Tunisia
 18 giugno
 1° aprile
 26 marzo
+22 settembre
 3 luglio
 2 giugno
 4 aprile
@@ -1097,26 +1105,25 @@ Tunisia
 8 giugno
 29 novembre
 12 marzo
+30 settembre
 28 maggio
 6 luglio
 29 dicembre
-24 marzo
-13 settembre
-7 luglio
-20 agosto
-12 ottobre
-4 dicembre
-15 maggio
 
 Entrata in vigore
 
+1995
+1995 A
+1995
 1983 A
 2000 A
 1993 A
+2005 A
 1989
 1998 A
 1996
 1996 S
+2000
 2001 A
 1995 A
 2002
@@ -1133,6 +1140,7 @@ Entrata in vigore
 1987
 1985
 1997 A
+2004 A
 1997 A
 1983
 1997
@@ -1144,24 +1152,23 @@ Entrata in vigore
 2000 A
 1999 A
 2001 S
+2004
 1993 S
 1992 S
 1993
-1995
-1995 A
-1982
-1982
-1999 A
-1995
-1987 A
 
+13 settembre
+22 settembre
+20 luglio
 2 dicembre
 6 marzo
 4 luglio
+16 marzo
 16 febbraio
 3 dicembre
 21 novembre
 17 novembre
+7 marzo
 24 aprile
 26 dicembre
 19 settembre
@@ -1178,6 +1185,7 @@ Entrata in vigore
 18 dicembre
 1° ottobre
 26 settembre
+22 marzo
 3 gennaio
 2 dicembre
 4 ottobre
@@ -1189,24 +1197,23 @@ Entrata in vigore
 8 dicembre
 29 maggio
 27 aprile
+30 marzo
 1° gennaio
 25 giugno
 29 giugno
-24 settembre
-13 marzo
-2 dicembre
-2 dicembre
-12 aprile
-4 giugno
-15 novembre
 
+1995
+1995
+1995
 1983
 2001
 1993
+2006
 1990
 1998
 1996
 1991
+2001
 2002
 1995
 2002
@@ -1223,6 +1230,7 @@ Entrata in vigore
 1987
 1985
 1997
+2005
 1998
 1983
 1997
@@ -1234,16 +1242,10 @@ Entrata in vigore
 2000
 2000
 1992
+2005
 1993
 1991
 1994
-1995
-1996
-1983
-1983
-2000
-1996
-1987
 19
 
 0.515.091
@@ -1257,17 +1259,39 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Sri Lankaa b
+Stati Uniti* c
+Sudafrica
+Svezia
+Svizzera
+Tagikistan
+Togo
+Tunisia
+Turchia* b c
+Turkmenistanc
 Ucraina
 Uganda
 Ungheria
 Uruguay
 Uzbekistan
+Venezuela
 
+24 settembre
+24 marzo
+13 settembre
+7 luglio
+20 agosto
+12 ottobre
+4 dicembre
+15 maggio
+2 marzo
+19 marzo
 23 giugno
 14 novembre
 14 giugno
 6 ottobre
 29 settembre
+19 aprile
 
 *
 
@@ -1279,28 +1303,61 @@ c
 
 Entrata in vigore
 
+2004 A
+1995
+1995 A
+1982
+1982
+1999 A
+1995
+1987 A
+2005
+2004 A
 1982
 1995 A
 1982
 1994 A
 1997 A
+2005 A
 
+24 marzo
+24 settembre
+13 marzo
+2 dicembre
+2 dicembre
+12 aprile
+4 giugno
+15 novembre
+2 settembre
+19 settembre
 2 dicembre
 14 maggio
 2 dicembre
 6 aprile
 29 marzo
+19 ottobre
 
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese
 possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Questo Stato non si ritiene legato dal Prot. I.
 Questo Stato non si ritiene legato dal Prot. II.
 Questo Stato non si ritiene legato dal Prot. III.
-Questo Stato non si ritiene legato dal Prot. I.
 
+2005
+1995
+1996
+1983
+1983
+2000
+1996
+1987
+2005
+2004
 1983
 1996
 1983
 1995
 1998
+2005

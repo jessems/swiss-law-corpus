@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (avec prot. I à IV)"
 lang: "fr"
-version: "2004-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20040719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20040719-fr-pdf-a.pdf"
+version: "2005-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20050928/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20050928-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 19 mars 19821
 Instrument de ratification déposé par la Suisse le 20 août 1982
 Entrée en vigueur pour la Suisse le 2 décembre 1983
 
-(Etat le 31 août 2004)
+(Etat le 25 octobre 2005)
 
 Les Hautes Parties contractantes,
 Rappelant que tout Etat a le devoir, conformément à la Charte des Nations Unies2,
@@ -92,12 +92,7 @@ Signature
 La présente Convention sera ouverte à la signature de tous les Etats, au Siège de
 l’Organisation des Nations Unies à New York, pendant une période de douze mois à
 compter du 10 avril 1981.
-Art. 4
 
-Ratification – Acceptation – Approbation – Adhésion
-
-1. La présente Convention est sujette à ratification, acceptation ou approbation par
-les Signataires. Tout Etat qui n’a pas signé la Convention pourra y adhérer.
 3
 4
 5
@@ -110,8 +105,14 @@ RS 0.518.521
 
 Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
 
+Art. 4
+
 0.515.091
 
+Ratification – Acceptation – Approbation – Adhésion
+
+1. La présente Convention est sujette à ratification, acceptation ou approbation par
+les Signataires. Tout Etat qui n’a pas signé la Convention pourra y adhérer.
 2. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion seront
 déposés auprès du Dépositaire.
 3. Chaque Etat pourra accepter d’être lié par l’un quelconque des Protocoles annexés à la présente Convention, à condition qu’au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion de la présente
@@ -146,19 +147,18 @@ dans leur pays, en temps de paix comme en période de conflit armé, la présent
 Convention et les Protocoles y annexés auxquels elles sont Parties et en particulier à
 en incorporer l’étude dans leurs programmes d’instruction militaire, de telle manière
 que ces instruments soient connus de leurs forces armées.
+
+3
+
+0.515.091
 Art. 7
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Relations conventionnelles dès l’entrée en vigueur de la Convention
 
 1. Si l’une des parties à un conflit n’est pas liée par un Protocole annexé à la présente Convention, les parties liées par la Présente Convention et ledit Protocole y
 annexé restent liées par eux dans leurs relations mutuelles.
-
-3
-
-0.515.091
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
 2. Une Haute Partie contractante est liée par la présente Convention et par tout Protocole y annexé qui est en vigueur pour elle, dans toute situation prévue à l’article
 premier, vis-à-vis de tout Etat qui n’est pas partie à la présente Convention ou n’est
 pas lié par le protocole y annexé pertinent, si ce dernier Etat accepte et applique la
@@ -193,34 +193,41 @@ conflit.
 
 La Haute Partie contractante et l’autorité peuvent aussi convenir d’accepter et appliquer sur une base réciproque les obligations énoncées dans le Protocole additionnel I
 aux Conventions de Genève.
-Art. 8
-1. a)
 
 6
 
 4
 
+RS 0.518.521
+
+Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
+
+Art. 8
+
+0.515.091
+
 Révision et amendements
+
+1. a)
+
 Après l’entrée en vigueur de la présente Convention, toute Haute Partie
 contractante peut à tout moment proposer des amendements à la présente
 Convention ou à l’un quelconque des Protocoles y annexés par lequel elle est
 liée. Toute proposition d’amendement est communiquée au Dépositaire qui
 la notifie à toutes les Hautes Parties contractantes en leur demandant s’il y a
-
-RS 0.518.521
-
-Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
-
-0.515.091
-
 lieu de convoquer une Conférence pour l’examiner. Si une majorité d’au
 moins 18 Hautes Parties contractantes en sont d’accord, le Dépositaire
 convoquera dans les meilleurs délais une conférence à laquelle toutes les
 Hautes Parties contractantes seront invitées. Les Etats non parties à la présente Convention seront invités à la conférence en qualité d’observateurs.
+
 b)
 
-Cette conférence pourra convenir d’amendements qui seront adoptés et entreront en vigueur de la même manière que la présente Convention et les protocoles y annexés; toutefois, les amendements à la présente Convention ne
-pourront être adoptés que par les Hautes Parties contractantes et les amendements à un Protocole y annexé ne pourront l’être que par les Hautes Parties contractantes qui sont liées par ce Protocole.
+Cette conférence pourra convenir d’amendements qui seront adoptés et
+entreront en vigueur de la même manière que la présente Convention et les
+protocoles y annexés; toutefois, les amendements à la présente Convention
+ne pourront être adoptés que par les Hautes Parties contractantes et les
+amendements à un Protocole y annexé ne pourront l’être que par les Hautes
+Parties contractantes qui sont liées par ce Protocole.
 
 2. a)
 
@@ -245,30 +252,34 @@ Si, 10 ans après l’entrée en vigueur de la présente Convention aucune conf�
 du paragraphe 2 du présent article, toute Haute Partie contractante pourra
 prier le Dépositaire de convoquer une conférence, à laquelle toutes les Hautes Parties contractantes seront invitées pour examiner la portée et
 l’application de la Convention et des Protocoles y annexés et étudier toute
-proposition d’amendement à la présente Convention ou aux Protocoles existants. Les Etats non parties à la présente Convention seront invités à la
+proposition d’amendement à la présente Convention ou aux Protocoles
+existants. Les Etats non parties à la présente Convention seront invités à la
 conférence en qualité d’observateurs. La conférence pourra approuver des
 amendements qui seront adoptés et entreront en vigueur conformément à
 l’alinéa b) du paragraphe 1 ci-dessus.
 
-b)
-
-La conférence pourra aussi examiner toute proposition de protocoles additionnels concernant d’autres catégories d’armes classiques non couvertes par
-les Protocoles annexés existants. Tous les Etats représentés à la conférence
-pourront participer pleinement à cet examen. Les protocoles additionnels seront adoptés de la même manière que la présente Convention, y seront annexés et entreront en vigueur conformément aux dispositions des paragraphes 3 et 4 de l’article 5 de la présente Convention.
-
 5
 
 0.515.091
-c)
-
-Art. 9
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
+b)
+
+La conférence pourra aussi examiner toute proposition de protocoles
+additionnels concernant d’autres catégories d’armes classiques non couvertes
+par les Protocoles annexés existants. Tous les Etats représentés à la conférence pourront participer pleinement à cet examen. Les protocoles additionnels seront adoptés de la même manière que la présente Convention, y seront
+annexés et entreront en vigueur conformément aux dispositions des paragraphes 3 et 4 de l’article 5 de la présente Convention.
+
+c)
 
 Ladite conférence pourra examiner la question de savoir s’il y a lieu de prévoir la convocation d’une nouvelle conférence à la demande d’une Haute
 Partie contractante au cas où, après une période similaire à celle qui est visée
 à l’alinéa a) du paragraphe 3 du présent article, aucune conférence n’a été
 convoquée conformément aux alinéas a) du paragraphe 1 ou a) du paragraphe 2 du présent article.
+
+Art. 9
+
 Dénonciation
 
 1. Toute Haute Partie contractante peut dénoncer la présente Convention ou l’un
@@ -286,7 +297,14 @@ Protocoles annexés dont la Haute Partie contractante dénonçante a accepté le
 5. Une dénonciation n’aura pas d’effet sur les obligations déjà contractées du fait
 d’un conflit armé au titre de la présente Convention et des Protocoles y annexés par
 la Haute Partie contractante dénonçante pour tout acte commis avant que ladite dénonciation devienne effective.
+
+6
+
+Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
+
 Art. 10
+
+0.515.091
 
 Dépositaire
 
@@ -294,9 +312,6 @@ Dépositaire
 présente Convention et des Protocoles y annexés.
 2. Outre l’exercice de ses fonctions habituelles, le Dépositaire notifiera à tous les
 Etats:
-
-6
-
 a)
 
 les signatures apposées à la présente Convention, conformément à l’article 3;
@@ -311,13 +326,10 @@ c)
 les notifications d’acceptation des obligations des Protocoles annexés à la
 présente Convention, conformément à l’article 4;
 
-Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
-
-0.515.091
-
 d)
 
-les dates d’entrée en vigueur de la présente Convention et de chacun des Protocoles y annexés, conformément à l’article 5,
+les dates d’entrée en vigueur de la présente Convention et de chacun des
+Protocoles y annexés, conformément à l’article 5,
 
 e)
 
@@ -376,7 +388,8 @@ d’un aéronef,
 2.
 
 Par «piège», tout dispositif ou matériel qui est conçu, construit ou adapté
-pour tuer ou blesser et qui fonctionne à l’improviste quand on déplace un objet en apparence inoffensif ou qu’on s’en approche, ou qu’on se livre à un
+pour tuer ou blesser et qui fonctionne à l’improviste quand on déplace un
+objet en apparence inoffensif ou qu’on s’en approche, ou qu’on se livre à un
 acte apparemment sans danger;
 
 3.
@@ -384,21 +397,22 @@ acte apparemment sans danger;
 Par «autres dispositifs», des munitions et dispositifs mis en place à la main et
 conçus pour tuer, blesser ou endommager et qui sont déclenchés par commande à distance ou automatiquement après un certain temps;
 
-4.
-
-Par «objectif militaire», dans la mesure ou des biens sont visés, tout bien qui
-par sa nature, son emplacement, sa destination ou son utilisation apporte une
-
 Voir aussi RS 0.515.091.2
 
 Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
 
 0.515.091
 
+4.
+
+Par «objectif militaire», dans la mesure ou des biens sont visés, tout bien qui
+par sa nature, son emplacement, sa destination ou son utilisation apporte une
 contribution effective à l’action militaire et dont la destruction totale ou partielle, la capture ou la neutralisation offre en l’occurrence un avantage militaire précis;
+
 5.
 
-Par «biens de caractère civil», tous les biens qui ne sont pas des objectifs militaires au sens du paragraphe 4;
+Par «biens de caractère civil», tous les biens qui ne sont pas des objectifs
+militaires au sens du paragraphe 4;
 
 6.
 
@@ -440,7 +454,8 @@ ou
 
 c)
 
-dont on peut attendre qu’elles causent incidemment des pertes en vies humaines dans la population civile, des blessures aux personnes civiles, des
+dont on peut attendre qu’elles causent incidemment des pertes en vies
+humaines dans la population civile, des blessures aux personnes civiles, des
 dommages aux biens de caractère civil, ou une combinaison de ces pertes et
 dommages, qui seraient excessifs par rapport à l’avantage militaire concret et
 direct attendu.
@@ -515,24 +530,21 @@ Art. 6
 Interdiction d’emploi de certains pièges
 
 1. Sans préjudice des règles du droit international applicable aux conflits armés relatives à la trahison et à la perfidie, il est interdit en toutes circonstances d’employer:
+a)
 
 10
 
-a)
-
 des pièges ayant l’apparence d’objets portatifs inoffensifs qui sont expressément conçus et construits pour contenir une charge explosive et qui produisent une détonation quand on les déplace ou qu’on s’en approche; ou
-
-b)
-
-des pièges qui sont attachés ou associés d’une façon quelconque:
 
 Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
 
+b)
+
 0.515.091
 
-i)
-
-à des emblèmes, signes ou signaux protecteurs internationalement reconnus;
+des pièges qui sont attachés ou associés d’une façon quelconque:
+i) à des emblèmes, signes ou signaux protecteurs internationalement
+reconnus;
 ii) à des malades, des blessés ou des morts;
 iii) à des lieux d’inhumation ou d’incinération ou à des tombes;
 iv) à des installations, du matériel, des fournitures ou des transports sanitaires;
@@ -544,6 +556,7 @@ viii) à des objets de caractère indiscutablement religieux;
 ix) à des monuments historiques, des œuvres d’art ou des lieux de culte qui
 constituent le patrimoine culturel ou spirituel des peuples;
 x) à des animaux ou à des carcasses d’animaux.
+
 2. Il est interdit en toutes circonstances d’employer des pièges qui sont conçus pour
 causer des blessures inutiles ou des souffrances superflues.
 Art. 7
@@ -568,12 +581,8 @@ immédiatement après la cessation des hostilités actives
 i) prendre toutes les mesures nécessaires et appropriées, y compris
 l’utilisation de ces enregistrements, pour protéger les civils contre les
 effets des champs de mines, mines et pièges; et soit
-ii) dans les cas où les forces d’aucune des parties ne se trouvent sur le territoire de la partie adverse, échanger entre elles et fournir au Secrétaire
-général de l’Organisation des Nations Unies tous les renseignements en
-leur possession concernant l’emplacement des champs de mines, mines
-et pièges se trouvant sur le territoire de la partie adverse, soit
-iii) dès que les forces des parties se seront totalement retirées du territoire
-de la partie adverse, fournir à ladite partie adverse et au Secrétaire général de l’Organisation des Nations Unies tous les renseignements en leur
+ii) dans les cas où les forces d’aucune des parties ne se trouvent sur le
+territoire de la partie adverse, échanger entre elles et fournir au Secrétaire général de l’Organisation des Nations Unies tous les renseignements en leur possession concernant l’emplacement des champs de mines, mines et pièges se trouvant sur le territoire de la partie adverse, soit
 
 11
 
@@ -581,6 +590,8 @@ de la partie adverse, fournir à ladite partie adverse et au Secrétaire génér
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+iii) dès que les forces des parties se seront totalement retirées du territoire
+de la partie adverse, fournir à ladite partie adverse et au Secrétaire général de l’Organisation des Nations Unies tous les renseignements en leur
 possession concernant l’emplacement des champs de mines, mines et
 pièges se trouvant sur le territoire de cette partie adverse;
 b)
@@ -692,11 +703,11 @@ b) Les armes incendiaires ne comprennent pas:
 i) Les munitions qui peuvent avoir des effets incendiaires fortuits,
 par exemple, les munitions éclairantes, traceuses, fumigènes ou les
 systèmes de signalisation;
-ii) Les munitions qui sont conçues pour combiner des effets de pénétration, de souffle ou de fragmentation avec un effet incendiaire,
-par exemple les projectiles perforants, les obus à fragmentation, les
-bombes explosives et les munitions similaires à effets combinés où
-l’effet incendiaire ne vise pas expressément à infliger des brûlures
-à des personnes, mais doit être utilisé contre des objectifs militaires, par exemple des véhicules blindés, des aéronefs et des installations ou des moyens de soutien logistique.
+ii) Les munitions qui sont conçues pour combiner des effets de
+pénétration, de souffle ou de fragmentation avec un effet incendiaire, par exemple les projectiles perforants, les obus à fragmentation, les bombes explosives et les munitions similaires à effets
+combinés où l’effet incendiaire ne vise pas expressément à infliger
+des brûlures à des personnes, mais doit être utilisé contre des objectifs militaires, par exemple des véhicules blindés, des aéronefs
+et des installations ou des moyens de soutien logistique.
 
 2.
 
@@ -759,12 +770,15 @@ Voir RS 0.515.091.1
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-Champ d’application de la convention et des protocoles
-le 28 août 2003
+Champ d'application de l'accord le 28 septembre 2005
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
 
 Afrique du Sud
 Albanie
@@ -775,14 +789,16 @@ Autriche
 Bangladesh
 Bélarus
 Belgique
-Bénin a
+Bénina
 Bolivie
 Bosnie et Herzégovine
 Brésil
 Bulgarie
+Burkina Faso
 Cambodge
 Canada*
 Cap-Vert
+Chilia
 Chine*
 Chypre*
 Colombie
@@ -802,98 +818,79 @@ France*
 Géorgie
 Grèce
 Guatemala
+Honduras
 Hongrie
-Irlande
-Israël* b
-Italie*
 Inde
 
-13 septembre
+13 septembre 1995 A
 28 août
-25 novembre
-2 octobre
-29 septembre
-14 mars
-6 septembre
-23 juin
-7 février
-27 mars
-21 septembre
-1er septembre
-3 octobre
-15 octobre
-25 mars
-24 juin
-16 septembre
-7 avril
-12 décembre
-6 mars
-9 mai
-17 décembre
-2 décembre
-2 mars
-7 juillet
-29 juillet
-26 janvier
-4 mai
-29 décembre
-20 avril
-24 mars
-8 avril
-4 mars
-29 avril
-28 janvier
-21 juillet
-14 juin
-13 mars
-22 mars
-20 janvier
-1er mars
-
-16
-
-Entrée en vigueur
-
-1995 A
 2002 A
-1992
+25 novembre 1992
+2 octobre
 1995
+29 septembre 1983
+14 mars
 1983
-1983
-2000 A
+6 septembre 2000 A
+23 juin
 1982
+7 février
 1995
+27 mars
 1989 A
-2001 A
-1993 S
+21 septembre 2001 A
+1er septembre 1993 S
+3 octobre
 1995 A
+15 octobre
 1982
+26 novembre 2003 A
+25 mars
 1997 A
+24 juin
 1994
-1997 A
+16 septembre 1997 A
+15 octobre
+2003
+7 avril
 1982
-1988 A
+12 décembre 1988 A
+6 mars
 2000 A
+9 mai
 2001 A
-1998 A
-1993 S
+17 décembre 1998 A
+2 décembre 1993 S
+2 mars
 1987
+7 juillet
 1982
+29 juillet
 1996 A
+26 janvier
 2000 A
+4 mai
 1982
-1993
+29 décembre 1993
+20 avril
 2000 A
+24 mars
 1995
+8 avril
 1982
+4 mars
 1988
+29 avril
 1996 A
+28 janvier
 1992
+21 juillet
 1983 A
+30 octobre
+2003 A
+14 juin
 1982
-1995
-1995 A
-1995
+1er mars
 1984
 
 13 mars
@@ -920,10 +917,14 @@ Entrée en vigueur
 3 avril
 1996
 2 décembre 1983
+26 mai
+2004
 25 septembre 1997
 24 décembre 1994
 16 mars
 1998
+15 avril
+2004
 2 décembre 1983
 12 juin
 1989
@@ -953,12 +954,12 @@ Entrée en vigueur
 1992
 21 janvier
 1984
+30 avril
+2004
 2 décembre 1983
-13 septembre 1995
-22 septembre 1995
-20 juillet
-1995
 1er septembre 1984
+
+16
 
 Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
 
@@ -966,19 +967,26 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Irlande
+Israël* b
+Italie*
 Japon
 Jordaniea
 Laos
 Lesotho
 Lettonie
+Libéria
 Liechtenstein
 Lituaniea
 Luxembourg
 Macédoine
+Maldivesa
 Mali
 Malte
-Marocb c
+Marocc b
 Maurice
 Mexique
 Moldova
@@ -991,8 +999,9 @@ Norvège
 Nouvelle-Zélande
 Ouganda
 Ouzbékistan
-Panama
 Pakistan
+Panama
+Paraguay
 Pays-Bas*
 Péroua
 Philippines
@@ -1003,24 +1012,23 @@ Roumanie*
 Royaume-Uni*
 Russie
 Saint-Siège*
-Sénégala c
+Sénégalc a
 Serbie-et-Monténégro
-Seychelles
-Slovaquie
-Slovénie
-Suède
-Suisse
-Tadjikistan
 
+13 mars
+22 mars
+20 janvier
 9 juin
 19 octobre
 3 janvier
 6 septembre
 4 janvier
+16 septembre
 16 août
 3 juin
 21 mai
 30 décembre
+7 septembre
 24 octobre
 26 juin
 19 mars
@@ -1036,8 +1044,9 @@ Tadjikistan
 18 octobre
 14 novembre
 29 septembre
-26 mars
 1er avril
+26 mars
+22 septembre
 18 juin
 3 juillet
 15 juillet
@@ -1050,26 +1059,25 @@ Tadjikistan
 22 juillet
 29 novembre
 12 mars
-8 juin
-28 mai
-6 juillet
-7 juillet
-20 août
-12 octobre
 
 0.515.091
 
 Entrée en vigueur
 
+1995
+1995 A
+1995
 1982
 1995 A
 1983 A
 2000 A
 1993 A
+2005 A
 1989
 1998 A
 1996
 1996 S
+2000
 2001 A
 1995 A
 2002
@@ -1085,8 +1093,9 @@ Entrée en vigueur
 1993
 1995 A
 1997 A
-1997 A
 1985
+1997 A
+2004 A
 1987
 1997 A
 1996
@@ -1099,22 +1108,21 @@ Entrée en vigueur
 1997 A
 1999 A
 2001 S
-2000 A
-1993 S
-1992 S
-1982
-1982
-1999 A
 
+13 septembre
+22 septembre
+20 juillet
 2 décembre
 19 avril
 2 décembre
 6 mars
 4 juillet
+16 mars
 16 février
 3 décembre
 21 novembre
 17 novembre
+7 mars
 24 avril
 26 décembre
 19 septembre
@@ -1130,8 +1138,9 @@ Entrée en vigueur
 18 avril
 14 mai
 29 mars
-26 septembre
 1er octobre
+26 septembre
+22 mars
 18 décembre
 3 janvier
 15 janvier
@@ -1144,22 +1153,21 @@ Entrée en vigueur
 22 janvier
 29 mai
 27 avril
-8 décembre
-1er janvier
-25 juin
-2 décembre
-2 décembre
-12 avril
 
+1995
+1995
+1995
 1983
 1996
 1983
 2001
 1993
+2006
 1990
 1998
 1996
 1991
+2001
 2002
 1995
 2002
@@ -1175,8 +1183,9 @@ Entrée en vigueur
 1994
 1996
 1998
-1997
 1985
+1997
+2005
 1987
 1998
 1997
@@ -1189,13 +1198,6 @@ Entrée en vigueur
 1998
 2000
 1992
-2000
-1993
-1991
-1983
-1983
-2000
-
 17
 
 0.515.091
@@ -1206,16 +1208,40 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Seychelles
+Sierra Leonea
+Slovaquie
+Slovénie
+Sri Lankac a
+Suède
+Suisse
+Tadjikistan
 Togo
 Tunisie
-Uruguay
+Turkménistanb
+Turquie* a b
 Ukraine
+Uruguay
+Venezuela
 
+8 juin
+30 septembre
+28 mai
+6 juillet
+24 septembre
+7 juillet
+20 août
+12 octobre
 4 décembre
 15 mai
-6 octobre
+19 mars
+2 mars
 23 juin
+6 octobre
+19 avril
 
 *
 
@@ -1227,22 +1253,55 @@ c
 
 Entrée en vigueur
 
+2000 A
+2004
+1993 S
+1992 S
+2004 A
+1982
+1982
+1999 A
 1995
 1987 A
-1994 A
+2004 A
+2005
 1982
+1994 A
+2005 A
 
+8 décembre
+30 mars
+1er janvier
+25 juin
+24 mars
+2 décembre
+2 décembre
+12 avril
 4 juin
 15 novembre
-6 avril
+19 septembre
+2 septembre
 2 décembre
+6 avril
+19 octobre
 
+2000
+2005
+1993
+1991
+2005
+1983
+1983
+2000
 1996
 1987
-1995
+2004
+2005
 1983
+1995
+2005
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
