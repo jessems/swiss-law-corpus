@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Convenzione del 18 marzo 1970 sull'assunzione all'estero delle prove in materia civile o commerciale"
 lang: "it"
-version: "2004-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20041122/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20041122-it-pdf-a.pdf"
+version: "2005-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20050930/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20050930-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 9 giugno 19942
 Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994
 Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-(Stato 1° marzo 2005)
+(Stato 15 novembre 2005)
 
 Gli Stati firmatari della presente Convenzione,
 desiderando facilitare la trasmissione e l’esecuzione delle Commissioni rogatorie
@@ -577,7 +577,7 @@ sul diritto internazionale privato.
 
 Procedura civile
 
-Campo d’applicazione della convenzione il 22 novembre 2004
+Campo d’applicazione il 30 settembre 2005
 Stati partecipanti
 
 Ratifica
@@ -588,7 +588,7 @@ successione (S)
 Argentina* a
 Australia* a
 Barbados* a
-Bielorussia* a
+Belarus* a
 Bulgaria* a
 Cina* a
 Hong Kong* b
@@ -599,8 +599,10 @@ Estonia* a
 Finlandia*
 Francia*
 Germania*
+Grecia*
 Israele*
 Italia*
+Kuwait* a
 Lettonia* a
 Lituania* a
 Lussemburgo*
@@ -623,10 +625,8 @@ Isole Falkland e dipendenze
 Isole Sandwich del Sud)*
 Jersey*
 Repubblica Ceca*
+Romania* a
 Russiaa
-Singapore* a
-Slovacchia*
-Sloveniaa
 
 8 maggio
 23 ottobre
@@ -642,8 +642,10 @@ Sloveniaa
 7 aprile
 7 agosto
 27 aprile
+18 gennaio
 19 luglio
 22 giugno
+8 maggio
 28 marzo
 2 agosto
 26 luglio
@@ -676,8 +678,10 @@ Sloveniaa
 1976
 1974
 1979
+2005
 1979
 1982
+2002 A
 1995 A
 2000 A
 1977
@@ -710,8 +714,10 @@ Sloveniaa
 6 giugno
 6 ottobre
 26 giugno
+19 marzo
 17 settembre
 21 agosto
+11 novembre
 11 luglio
 12 marzo
 24 settembre
@@ -744,8 +750,10 @@ Sloveniaa
 1976
 1974
 1979
+2005
 1979
 1982
+2005
 1998
 2002
 1977
@@ -767,40 +775,30 @@ Sloveniaa
 26 novembre
 6 gennaio
 28 gennaio
+21 agosto
 1° maggio
-27 ottobre
-26 aprile
-18 settembre
 
 1979 A
 1987 A
 1993 S
+2003 A
 2001 A
-1978 A
-1993 S
-2000 A
 
 25 gennaio
 7 marzo
 1° gennaio
-12 marzo
-13 gennaio
-1° gennaio
+11 novembre
 12 marzo
 
 1980
 1987
 1993
-2002
-1995
-1993
+2005
 2002
 
 12
 
 Entrata in vigore
-
-0.274.132
 
 Assunzione all’estero delle prove in materia civile o commerciale
 
@@ -811,6 +809,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Seicelle* a
+Singapore* a
+Slovacchia*
+Sloveniaa
 Spagna*
 Sri Lanka* a
 Stati Uniti*
@@ -822,8 +824,13 @@ Svezia*
 Svizzera*
 Turchia*
 Ucraina* a
+Ungheria* a
 Venezuela* a
 
+7 gennaio
+27 ottobre
+26 aprile
+18 settembre
 22 maggio
 31 agosto
 8 agosto
@@ -835,6 +842,7 @@ Venezuela* a
 2 novembre
 13 agosto
 1° febbraio
+13 luglio
 1° novembre
 
 *
@@ -844,8 +852,14 @@ b
 
 c
 
+0.274.132
+
 Entrata in vigore
 
+2004 A
+1978 A
+1993 S
+2000 A
 1987
 2000 A
 1972
@@ -857,8 +871,13 @@ Entrata in vigore
 1994
 2004
 2001 A
+2004 A
 1993 A
 
+11 novembre
+13 gennaio
+1° gennaio
+12 marzo
 21 luglio
 12 marzo
 7 ottobre
@@ -870,8 +889,13 @@ Entrata in vigore
 1° gennaio
 12 ottobre
 12 marzo
+11 novembre
 11 luglio
 
+2005
+1995
+1993
+2002
 1987
 2002
 1972
@@ -883,15 +907,16 @@ Entrata in vigore
 1995
 2004
 2002
+2005
 1998
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francese e inglese possono essere consultati sul sito internet della Conferenza
-dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuti presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-L’adesione è soggetta a una procedura di accettazione. La data dell’entrata in vigore è
-quella tra la Svizzera e questo Stato o territorio.
+RU. I testi francese e inglese si possono consultare sul Sito Internet della Conferenza
+dell’Aja: http://hcch.e-vision.nl/index_fr.php od ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+L’adesione è sottoposta a una procedura d’accettazione. La data d’entrata in vigore è quella
+tra la Svizzera e questo Stato parte o questo territorio.
 Fino al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione
 d’estensione territoriale della Gran Bretagna. Dal 1° lug. 1997 Hong Kong è diventata una
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
@@ -909,15 +934,15 @@ esclusivamente agli Stati contraenti. Inoltre, riferendosi alle conclusioni dell
 dall’opinione degli Stati contraenti circa l’applicazione esclusiva della
 Convenzione, comunque dev’essere data priorità alle procedure previste nella stessa
 per le domande di assunzione di prove all’estero.
-2. Ad art. 2 e 24
-Conformemente all’articolo 35 comma 1, la Svizzera designa le autorità cantonali
-enumerate più sotto quali autorità centrali ai sensi degli articoli 2 e 24 della
 13
 
 0.274.132
 
 Procedura civile
 
+2. Ad art. 2 e 24
+Conformemente all’articolo 35 comma 1, la Svizzera designa le autorità cantonali
+enumerate più sotto quali autorità centrali ai sensi degli articoli 2 e 24 della
 Convenzione. Le domande di assunzione di prove o di compimento di qualsiasi altro
 atto giudiziario possono pure essere indirizzate al Dipartimento federale di giustizia e
 polizia a Berna che si incarica di trasmetterle alle autorità centrali competenti.
@@ -941,6 +966,9 @@ indirizzata all’autorità centrale del Cantone in cui ha luogo l’atto istrut
 6. Ad art. 23
 Conformemente all’articolo 23, la Svizzera dichiara che le rogatorie aventi per
 oggetto una procedura di «pre-trial discovery of documents» non sono eseguite se:
+
+14
+
 a)
 
 la domanda non ha un legame diretto e necessario con la procedura di cui si
@@ -962,18 +990,15 @@ d)
 rischiano di essere compromessi interessi degni di protezione delle persone
 coinvolte.
 
+Assunzione all’estero delle prove in materia civile o commerciale
+
+0.274.132
+
 Lista delle autorità svizzere
 a) Autorità centrali cantonali
 Una lista aggiornata delle autorità centrali cantonali con gli indirizzi completi può
 essere consultata all’indirizzo seguente:
 http:/www.ofj.admin.ch/rhf/d/service/recht/Kantonale-Zentralbehoerden.pdf
-
-14
-
-Assunzione all’estero delle prove in materia civile o commerciale
-
-0.274.132
-
 Per determinare l’autorità svizzera competente per luogo si può consultare la banca
 dati delle località e dei tribunali svizzeri all’indirizzo seguente:
 http:/www.elorge.admin.ch

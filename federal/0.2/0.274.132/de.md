@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Übereinkommen vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil- oder Handelssachen"
 lang: "de"
-version: "2004-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20041122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20041122-de-pdf-a.pdf"
+version: "2005-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20050930/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20050930-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. Juni 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 2. November 1994
 Inkrafttreten für die Schweiz am 1. Januar 1995
 
-(Stand am 1. März 2005)
+(Stand am 15. November 2005)
 
 Die Unterzeichnerstaaten dieses Übereinkommens
 in dem Wunsch, die Übermittlung und Erledigung von Rechtshilfeersuchen zu erleichtern sowie die Angleichung der verschiedenen dabei angewandten Verfahrensweisen zu fördern,
@@ -106,7 +106,7 @@ von einer Übersetzung in diese Sprache begleitet sein.
 Jeder Vertragsstaat muss jedoch, sofern er nicht den Vorbehalt nach Artikel 33 gemacht hat, ein Rechtshilfeersuchen entgegennehmen, das in französischer oder englischer Sprache abgefasst oder von einer Übersetzung in eine dieser Sprachen begleitet ist.
 Ein Vertragsstaat mit mehreren Amtssprachen, der aus Gründen seines innerstaatlichen Rechts Rechtshilfeersuchen nicht für sein gesamtes Hoheitsgebiet in einer
 dieser Sprachen entgegennehmen kann, muss durch eine Erklärung die Sprache
-bekanntgeben, in der ein Rechtshilfeersuchen abgefasst oder in die es übersetzt sein
+bekannt geben, in der ein Rechtshilfeersuchen abgefasst oder in die es übersetzt sein
 
 2
 
@@ -117,7 +117,7 @@ Beweisaufnahme im Ausland in Zivil- oder Handelssachen
 muss, je nachdem, in welchem Teil seines Hoheitsgebiets es erledigt werden soll.
 Wird dieser Erklärung ohne hinreichenden Grund nicht entsprochen, so hat der ersuchende Staat die Kosten einer Übersetzung in die geforderte Sprache zu tragen.
 Neben den in den Absätzen 1 bis 3 vorgesehenen Sprachen kann jeder Vertragsstaat
-durch eine Erklärung eine oder mehrere weitere Sprachen bekanntgeben, in denen
+durch eine Erklärung eine oder mehrere weitere Sprachen bekannt geben, in denen
 ein Rechtshilfeersuchen seiner Zentralen Behörde übermittelt werden kann.
 Die einem Rechtshilfeersuchen beigefügte Übersetzung muss von einem diplomatischen oder konsularischen Vertreter, von einem beeidigten Übersetzer oder von
 einer anderen hierzu befugten Person in einem der beiden Staaten beglaubigt sein.
@@ -368,28 +368,28 @@ folgenden Bestimmungen abzuweichen:
 
 a)
 
-Artikel 2 in bezug auf den Übermittlungsweg für Rechtshilfeersuchen;
+Artikel 2 in Bezug auf den Übermittlungsweg für Rechtshilfeersuchen;
 
 b)
 
-Artikel 4 in bezug auf die Verwendung von Sprachen;
+Artikel 4 in Bezug auf die Verwendung von Sprachen;
 
 c)
 
-Artikel 8 in bezug auf die Anwesenheit von Mitgliedern der gerichtlichen
+Artikel 8 in Bezug auf die Anwesenheit von Mitgliedern der gerichtlichen
 Behörde bei der Erledigung von Rechtshilfeersuchen;
 
 d)
 
-Artikel 11 in bezug auf die Aussageverweigerungsrechte und Aussageverbote;
+Artikel 11 in Bezug auf die Aussageverweigerungsrechte und Aussageverbote;
 
 e)
 
-Artikel 13 in bezug auf die Übermittlung von Erledigungsstücken;
+Artikel 13 in Bezug auf die Übermittlung von Erledigungsstücken;
 
 f)
 
-Artikel 14 in bezug auf die Regelung der Kosten;
+Artikel 14 in Bezug auf die Regelung der Kosten;
 
 g)
 
@@ -565,7 +565,7 @@ diplomatischem Weg eine beglaubigte Abschrift übermittelt wird.
 
 Beweisaufnahme im Ausland in Zivil- oder Handelssachen
 
-Geltungsbereich des Übereinkommens am 22. November 2004
+Geltungsbereich am 30. September 2005
 Vertragsstaaten
 
 Ratifikation
@@ -588,8 +588,10 @@ Deutschland*
 Estland* a
 Finnland*
 Frankreich*
+Griechenland*
 Israel*
 Italien*
+Kuwait* a
 Lettland* a
 Litauen* a
 Luxemburg*
@@ -600,9 +602,11 @@ Aruba*
 Norwegen*
 Polen* a
 Portugal*
+Rumänien* a
 Russlanda
 Schweden*
 Schweiz*
+Seychellen* a
 Singapur* a
 Slowakei*
 Sloweniena
@@ -612,11 +616,7 @@ Südafrika* a
 Tschechische Republik*
 Türkei*
 Ukraine* a
-Venezuela* a
-Vereinigte Staaten*
-Amerikanische Jungferninseln
-Guam
-Puerto Rico
+Ungarn* a
 
 8. Mai
 1987 B
@@ -641,10 +641,14 @@ Puerto Rico
 1976
 7. August
 1974
+18. Januar
+2005
 19. Juli
 1979
 22. Juni
 1982
+8. Mai
+2002 B
 28. März
 1995 B
 2. August
@@ -665,11 +669,15 @@ Puerto Rico
 1996 B
 12. März
 1975
+21. August
+2003 B
 1. Mai
 2001 B
 2. Mai
 1975
 2. November 1994
+7. Januar
+2004 B
 27. Oktober
 1978 B
 26. April
@@ -687,15 +695,8 @@ Puerto Rico
 2004
 1. Februar
 2001 B
-1. November 1993 B
-8. August
-1972
-9. Februar
-1973 B
-9. Februar
-1973 B
-9. Februar
-1973 B
+13. Juli
+2004 B
 
 13. Januar
 1995
@@ -722,9 +723,12 @@ Puerto Rico
 1976
 6. Oktober
 1974
+19. März
+2005
 17. September 1979
 21. August
 1982
+11. November 2005
 11. Juli
 1998
 12. März
@@ -744,12 +748,14 @@ Puerto Rico
 1998
 11. Mai
 1975
+11. November 2005
 12. März
 2002
 1. Juli
 1975
 1. Januar
 1995
+11. November 2005
 13. Januar
 1995
 1. Januar
@@ -768,16 +774,7 @@ Puerto Rico
 2004
 12. März
 2002
-11. Juli
-1998
-7. Oktober
-1972
-10. April
-1973
-10. April
-1973
-10. April
-1973
+11. November 2005
 13
 
 0.274.132
@@ -791,6 +788,13 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+In-Kraft-Treten
+
+Venezuela* a
+Vereinigte Staaten*
+Amerikanische Jungferninseln
+Guam
+Puerto Rico
 Vereinigtes Königreich*
 Akrotiri und Dhekelia*
 Anguilla*
@@ -804,23 +808,32 @@ Jersey*
 Kaimaninseln*
 Zypern* a
 
+1. November 1993 B
+8. August
+1972
+9. Februar
+1973 B
+9. Februar
+1973 B
+9. Februar
+1973 B
 16. Juli
-25. Juni
-3. Juli
-
-*
-
-a
-b
-
-c
-
-In-Kraft-Treten
-
 1976
+25. Juni
 1979 B
+3. Juli
 1986 B
 
+11. Juli
+1998
+7. Oktober
+1972
+10. April
+1973
+10. April
+1973
+10. April
+1973
 14. September 1976
 24. August
 1979
@@ -851,6 +864,13 @@ In-Kraft-Treten
 13. Januar
 1995
 
+*
+
+a
+b
+
+c
+
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
@@ -870,21 +890,21 @@ seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar
 Vorbehalte und Erklärungen
 Schweiz
 1. Zu Art. 1
-Bezugnehmend auf Artikel 1 erachtet die Schweiz das Übereinkommen unter den
-Vertragsstaaten als ausschliesslich anwendbar. Überdies ist sie bezugnehmend auf
+Bezug nehmend auf Artikel 1 erachtet die Schweiz das Übereinkommen unter den
+Vertragsstaaten als ausschliesslich anwendbar. Überdies ist sie Bezug nehmend auf
 die Schlussfolgerungen der Haager Sonderkommission vom April 1989 der Ansicht,
 dass, ungeachtet der Auffassung der Vertragsstaaten über den ausschliesslichen
 Charakter des Übereinkommens, bei Ersuchen um Beweisaufnahme im Ausland den
 vom Übereinkommen vorgesehenen Verfahren der Vorzug zu geben ist.
-2. Zu den Art. 2 und 24
-Gemäss Artikel 35 Absatz 1 bezeichnet die Schweiz als Zentralbehörden im Sinne
-von Artikel 2 und 24 des Übereinkommens die nachstehend genannten kantonalen
 14
 
 Beweisaufnahme im Ausland in Zivil- oder Handelssachen
 
 0.274.132
 
+2. Zu den Art. 2 und 24
+Gemäss Artikel 35 Absatz 1 bezeichnet die Schweiz als Zentralbehörden im Sinne
+von Artikel 2 und 24 des Übereinkommens die nachstehend genannten kantonalen
 Behörden. Ersuchen und Beweisaufnahme oder Vornahme einer anderen gerichtlichen Handlung werden nebst den genannten Zentralbehörden auch vom Eidgenössischen Justiz- und Polizeidepartement in Bern entgegengenommen und an die im
 Einzelfall zuständigen Zentralbehörden weitergeleitet.
 3. Zu Art. 4 Abs. 2 und 3
@@ -905,7 +925,8 @@ discovery of documents»-Verfahren zum Gegenstand haben, abgelehnt werden,
 wenn:
 a)
 
-das Ersuchen keine direkte und notwendige Beziehung mit dem zugrundeliegenden Verfahren aufweist; oder
+das Ersuchen keine direkte und notwendige Beziehung mit dem zugrunde
+liegenden Verfahren aufweist; oder
 
 b)
 
