@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Emendamento del 21 dicembre 2001 all'articolo 1 della Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato"
 lang: "it"
-version: "2004-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20040719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20040719-it-pdf-a.pdf"
+version: "2005-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20050930/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20050930-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 15 dicembre 20032
 Ratificato con strumenti depositati dalla Svizzera il 19 gennaio 2004
 Entrato in vigore per la Svizzera il 19 luglio 2004
 
-(Stato 31 agosto 2004)
+(Stato 7 marzo 2006)
 
 Durante la loro seconda Conferenza d’esame, svoltasi dall’11 al 21 dicembre 2001,
 gli Stati Parte alla Convenzione hanno deciso di modificare come segue l’articolo 1
@@ -47,7 +47,7 @@ ad applicare i divieti e le restrizioni previsti dalla presente Convenzione e da
 la sovranità di uno Stato o la responsabilità del Governo di mantenere o di ristabilire,
 RU 2004 3953; FF 2003 3045
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nelll'ediz. franc. della
+Il testo originale francese è pubblicato sotto lo stesso numero nelll’ediz. franc. della
 presente Raccolta.
 2
 RU 2004 3951
@@ -80,12 +80,12 @@ di modificarli.
 
 2
 
-0.515.091.3
-
 Divieto e limitazione dell’impiego di talune armi classiche –
 Emendamento dell'art. 1 della Conv. del 10 ottobre 1980
 
-Campo d’applicazione dell’emendamento il 23 giugno 2004
+0.515.091.3
+
+Campo d'applicazione il 30 settembre 2005
 Stati partecipanti
 
 Ratifica
@@ -103,23 +103,36 @@ Hong Kong
 Macao
 Corea (Sud)
 Croazia
+Danimarca
 Estonia
+Finlandia
 Francia
+Germania
 Giappone
+Grecia
+India
+Italia
 Lettonia
+Liberia
+Liechtenstein
 Lituania
+Lussemburgo
+Malta
 Messico*
+Moldova
 Norvegia
-Paesi Bassi
+Paesi Bassia
+Panama
+Perù
 Regno Unito
 Romania
 Santa Sede*
 Serbia e Montenegro
+Sierra Leone
 Slovacchia
 Spagna
+Sri Lanka
 Svezia
-Svizzera
-Ungheria
 
 25 febbraio
 3 dicembre
@@ -133,56 +146,80 @@ Ungheria
 11 agosto
 13 febbraio
 27 maggio
+15 settembre
 12 maggio
+22 giugno
 10 dicembre
+26 gennaio
 10 luglio
+26 novembre
+18 maggio
+1° settembre
 23 aprile
+16 settembre
+18 giugno
 12 maggio
+13 giugno
+24 settembre
 22 maggio
+5 gennaio
 18 novembre
 19 maggio
+16 agosto
+14 febbraio
 25 luglio
 25 agosto
 9 dicembre
 11 novembre
+30 settembre
 11 febbraio
 9 febbraio
+24 settembre
 3 dicembre
-19 gennaio
-27 dicembre
-
-*
 
 Entrata in vigore
 
 2004 A
 2002
 2003
+2004
+2003
+2003 A
+2002
+2003
+2003
+2003
+2003
+2003
+2004
+2003
+2004
+2002
+2005
+2003
+2004
+2005 A
+2004
+2003 A
+2005 A
+2004
+2003
+2005
 2004 A
 2003
-2003 A
-2002
-2003
-2003
-2003
-2003
-2003
-2003
-2002
-2003
-2003 A
-2003
-2003
+2005 A
 2003
 2004
+2004 A
+2005
 2002
 2003 A
 2002
 2003
 2004
 2004
-2002
 2004
+2004 A
 2002
 
 25 agosto
@@ -197,23 +234,36 @@ Entrata in vigore
 18 maggio
 18 maggio
 18 maggio
+15 marzo
 18 maggio
+22 dicembre
 18 maggio
+26 luglio
 18 maggio
+26 maggio
+18 novembre
+1° marzo
 18 maggio
+16 marzo
+18 dicembre
 18 maggio
+13 dicembre
+24 marzo
 18 maggio
+5 luglio
 18 maggio
 19 novembre
+16 febbraio
+14 agosto
 18 maggio
 18 maggio
 18 maggio
 18 maggio
+30 marzo
 11 agosto
 9 agosto
+24 marzo
 18 maggio
-19 luglio
-18 maggio
 
 2004
 2004
@@ -227,34 +277,80 @@ Entrata in vigore
 2004
 2004
 2004
+2005
+2004
+2004
+2004
+2005
+2004
+2005
+2005
+2005
+2004
+2006
+2004
+2004
+2005
+2005
+2004
+2005
+2004
+2004
+2005
+2005
 2004
 2004
 2004
 2004
+2005
 2004
 2004
+2005
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-
-Riserve e dichiarazioni, vedi qi appresso.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese e in inglese
-possono essere consultati sul sito internet della Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ od ottenuti presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
-
 3
 
 0.515.091.3
 
-4
-
 Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Svizzera
+Turchia
+Ucraina
+Ungheria
+
+19 gennaio
+2 marzo
+29 giugno
+27 dicembre
+
+Entrata in vigore
+
+2004
+2005
+2005
+2002
+
+19 luglio
+2 settembre
+29 dicembre
+18 maggio
+
+2004
+2005
+2005
+2004
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese e in inglese
+possono essere consultati sul sito internet della Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ od ottenuti presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a L’emendamento si applica al Regno in Europa.
+*
+
+4
