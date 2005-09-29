@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Amendement du 21 décembre 2001 de l'article 1 de la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination"
 lang: "fr"
-version: "2004-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20040719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20040719-fr-pdf-a.pdf"
+version: "2005-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20050930/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20050930-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 15 décembre 20031
 Instrument de ratification déposé par la Suisse le 19 janvier 2004
 Entré en vigueur pour la Suisse le 19 juillet 2004
 
-(Etat le 31 août 2004)
+(Etat le 7 mars 2006)
 
 A leur deuxième Conférence d’examen, tenue du 11 au 21 décembre 2001, les Etats
 parties à la convention ont décidé de modifier comme suit l’art. 1 de la convention2,
@@ -73,16 +73,19 @@ exclure ou de les modifier.»
 
 2
 
-0.515.091.3
-
 Interdiction ou limitation de l'emploi de certaines armes classiques Amendement de l'art. 1 de la conv.
 
-Champ d’application de l’amendement le 23 juin 2004
+0.515.091.3
+
+Champ d'application le 30 septembre 2005
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
+Allemagne
 Argentine
 Australie
 Autriche
@@ -95,88 +98,107 @@ Hong Kong
 Macao
 Corée (Sud)
 Croatie
+Danemark
 Espagne
 Estonie
+Finlande
 France
+Grèce
 Hongrie
+Inde
+Italie
 Japon
 Lettonie
+Libéria
+Liechtenstein
 Lituanie
+Luxembourg
+Malte
 Mexique*
+Moldova
 Norvège
-Pays-Bas
+Panama
+Pays-Basa
+Pérou
 Roumanie
 Royaume-Uni
 Saint-Siège*
 Serbie-et-Monténégro
+Sierra Leone
 Slovaquie
-Suède
-Suisse
+Sri Lanka
 
+26 janvier
+2005
 25 février
-3 décembre
-25 septembre
+2004 A
+3 décembre 2002
+25 septembre 2003
 12 février
+2004
 28 février
-26 novembre
+2003
+26 novembre 2003 A
 22 juillet
+2002
 11 août
+2003
 11 août
+2003
 11 août
+2003
 13 février
+2003
 27 mai
+2003
+15 septembre 2004
 9 février
+2004
 12 mai
-10 décembre
-27 décembre
+2003
+22 juin
+2004
+10 décembre 2002
+26 novembre 2004
+27 décembre 2002
+18 mai
+2005 A
+1er septembre 2004
 10 juillet
+2003
 23 avril
+2003 A
+16 septembre 2005 A
+18 juin
+2004
 12 mai
+2003
+13 juin
+2005
+24 septembre 2004 A
 22 mai
-18 novembre
+2003
+5 janvier
+2005 A
+18 novembre 2003
+16 août
+2004 A
 19 mai
+2004
+14 février
+2005
 25 août
+2003 A
 25 juillet
-9 décembre
-11 novembre
+2002
+9 décembre 2002
+11 novembre 2003
+30 septembre 2004
 11 février
-3 décembre
-19 janvier
-
-*
-
-Entrée en vigueur
-
-2004 A
-2002
-2003
-2004 A
-2003
-2003 A
-2002
-2003
-2003
-2003
-2003
-2003
 2004
-2003
-2002
-2002
-2003
-2003 A
-2003
-2003
-2003
-2004
-2003 A
-2002
-2002
-2003
-2004
-2002
-2004
+24 septembre 2004 A
 
+26 juillet
 25 août
 18 mai
 18 mai
@@ -189,24 +211,37 @@ Entrée en vigueur
 18 mai
 18 mai
 18 mai
+15 mars
 9 août
 18 mai
+22 décembre
+18 mai
+26 mai
+18 mai
+18 novembre
+1er mars
 18 mai
 18 mai
+16 mars
+18 décembre
 18 mai
+13 décembre
+24 mars
 18 mai
+5 juillet
 18 mai
-18 mai
-18 mai
+16 février
 19 novembre
+14 août
 18 mai
 18 mai
 18 mai
 18 mai
+30 mars
 11 août
-18 mai
-19 juillet
+24 mars
 
+2005
 2004
 2004
 2004
@@ -219,34 +254,82 @@ Entrée en vigueur
 2004
 2004
 2004
+2005
 2004
 2004
 2004
 2004
+2005
+2004
+2005
+2005
+2004
+2004
+2006
+2004
+2004
+2005
+2005
+2004
+2005
+2004
+2005
+2004
+2005
 2004
 2004
 2004
 2004
+2005
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-
+2005
 3
 
 0.515.091.3
 
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Suède
+Suisse
+Turquie
+Ukraine
+
+3 décembre
+19 janvier
+2 mars
+29 juin
+
+*
+
+a
+
 4
 
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+Entrée en vigueur
+
+2002
+2004
+2005
+2005
+
+18 mai
+19 juillet
+2 septembre
+29 décembre
+
+Réserves et déclarations
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
+
+2004
+2004
+2005
+2005

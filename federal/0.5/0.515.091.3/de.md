@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Änderung vom 21. Dezember 2001 von Artikel 1 des Übereinkommens vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können"
 lang: "de"
-version: "2004-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20040719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20040719-de-pdf-a.pdf"
+version: "2005-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20050930/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20050930-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,9 +23,9 @@ Von der Bundesversammlung genehmigt am 15. Dezember 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. Januar 2004
 In Kraft getreten für die Schweiz am 19. Juli 2004
 
-(Stand am 31. August 2004)
+(Stand am 7. März 2006)
 
-Die Vertragsstaaten des Übereinkommens haben an der zweiten Überprüfunskonferenz, welche vom 11. bis 21. Dezember 2001 statt fand, entschieden, den Artikel 1
+Die Vertragsstaaten des Übereinkommens haben an der zweiten Überprüfungskonferenz, welche vom 11. bis 21. Dezember 2001 statt fand, entschieden, den Artikel 1
 des Übereinkommens3 wie folgt zu ändern, um seinen Anwendungsbereich auf nicht
 internationale bewaffnete Konflikte auszuweiten. Dieser Entscheid ist in der
 Schlusserklärung der zweiten Überprüfungskonferenz aufgeführt, so wie sie im
@@ -88,11 +88,13 @@ Zusatzprotokolle, die hinsichtlich ihres Anwendungsbereichs die Absätze 2–6 �
 Verbot oder Beschränkung des Einsatzes bestimmter
 konventioneller Waffen – Änderung von Art. 1 des Übereink.
 
-Geltungsbereich der Änderung am 23. Juni 2004
+Geltungsbereich am 30. September 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Argentinien
 Australien
@@ -102,161 +104,231 @@ Burkina Faso
 China
 Hongkong
 Macau
+Dänemark
+Deutschland
 Estland
+Finnland
 Frankreich
+Griechenland
 Heiliger Stuhl*
+Indien
+Italien
 Japan
 Kanada
 Korea (Süd-)
 Kroatien
 Lettland
+Liberia
+Liechtenstein
 Litauen
+Luxemburg
+Malta
 Mexiko*
-Niederlande
+Moldau
+Niederlandea
 Norwegen
 Österreich
+Panama
+Peru
 Rumänien
 Schweden
 Schweiz
 Serbien und Montenegro
+Sierra Leone
 Slowakei
 Spanien
-Ungarn
-Vereinigtes Königreich
+Sri Lanka
 
 25. Februar
-3. Dezember
+2004 B
+3. Dezember 2002
 12. Februar
+2004
 28. Februar
-26. November
+2003
+26. November 2003 B
 11. August
+2003
 11. August
+2003
 11. August
+2003
+15. September 2004
+26. Januar
+2005
 12. Mai
-10. Dezember
-9. Dezember
+2003
+22. Juni
+2004
+10. Dezember 2002
+26. November 2004
+9. Dezember 2002
+18. Mai
+2005 B
+1. September 2004
 10. Juli
+2003
 22. Juli
+2002
 13. Februar
+2003
 27. Mai
+2003
 23. April
+2003 B
+16. September 2005 B
+18. Juni
+2004
 12. Mai
+2003
+13. Juni
+2005
+24. September 2004 B
 22. Mai
+2003
+5. Januar
+2005 B
 19. Mai
-18. November
-25. September
+2004
+18. November 2003
+25. September 2003
+16. August
+2004 B
+14. Februar
+2005
 25. August
-3. Dezember
+2003 B
+3. Dezember 2002
 19. Januar
-11. November
+2004
+11. November 2003
+30. September 2004
 11. Februar
+2004
 9. Februar
-27. Dezember
-25. Juli
-
-*
-
-In-Kraft-Treten
-
-2004 B
-2002
-2004 B
-2003
-2003 B
-2003
-2003
-2003
-2003
-2002
-2002
-2003
-2002
-2003
-2003
-2003 B
-2003
-2003
 2004
-2003
-2003
-2003 B
-2002
-2004
-2003
-2004
-2004
-2002
-2002
+24. September 2004 B
 
 25. August
+2004
 18. Mai
+2004
 12. August
+2004
 18. Mai
+2004
 26. Mai
+2004
 18. Mai
+2004
 18. Mai
+2004
 18. Mai
+2004
+15. März
+2005
+26. Juli
+2005
 18. Mai
+2004
+22. Dezember 2004
 18. Mai
+2004
+26. Mai
+2005
 18. Mai
+2004
+18. November 2005
+1. März
+2005
 18. Mai
+2004
 18. Mai
+2004
 18. Mai
+2004
 18. Mai
+2004
 18. Mai
+2004
+16. März
+2006
+18. Dezember 2004
 18. Mai
+2004
+13. Dezember 2005
+24. März
+2005
 18. Mai
-19. November
+2004
+5. Juli
+2005
+19. November 2004
 18. Mai
+2004
 18. Mai
+2004
+16. Februar
+2005
+14. August
+2005
 18. Mai
+2004
 18. Mai
+2004
 19. Juli
+2004
 18. Mai
+2004
+30. März
+2005
 11. August
+2004
 9. August
-18. Mai
-18. Mai
-
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
+24. März
+2005
 3
 
 0.515.091.3
 
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Türkei
+Ukraine
+Ungarn
+Vereinigtes Königreich
+
+2. März
+2005
+29. Juni
+2005
+27. Dezember 2002
+25. Juli
+2002
+
+2. September 2005
+29. Dezember 2005
+18. Mai
+2004
+18. Mai
+2004
+
+*
+
+a
+
 4
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Für das Königreich in Europa.
