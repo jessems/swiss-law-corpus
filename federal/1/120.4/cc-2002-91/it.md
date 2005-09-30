@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Ordinanza del 19 dicembre 2001 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20050701-it-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20051001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli di sicurezza relativi alle persone
 120.4
 
 (OCSP)
-del 19 dicembre 2001 (Stato 12 luglio 2005)
+del 19 dicembre 2001 (Stato 27 settembre 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19, 21 e 30 della legge federale del 21 marzo 19971 sulle misure per
@@ -29,12 +29,8 @@ Art. 1
 Oggetto
 
 La presente ordinanza disciplina i controlli di sicurezza:
-a.
-
-degli impiegati delle unità amministrative dell’Amministrazione federale
-conformemente all’allegato dell’ordinanza del 25 novembre 19982 sull’organizzazione del Governo e dell’Amministrazione (OLOGA) e dei Servizi del
-Parlamento;
-
+a.2 degli impiegati delle unità amministrative dell’Amministrazione federale
+conformemente all’articolo 6 dell’ordinanza del 25 novembre 19983 sull’organizzazione del Governo e dell’Amministrazione (OLOGA) e dei Servizi del Parlamento;
 b.
 
 dei militari;
@@ -65,11 +61,12 @@ dal Consiglio federale.
 4 Al più tardi ogni cinque anni il Dipartimento federale della difesa, della protezione
 
 della popolazione e dello sport (DDPS) propone al Consiglio federale l’aggiornamento degli allegati 1 e 2.
-
 RU 2002 377
 1
 RS 120
 2
+Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4571).
+3
 RS 172.010.1
 
 1
@@ -107,7 +104,7 @@ per assumere una delle funzioni di cui all’allegato 1.
 
 presentata una candidatura, o al momento dell’offerta di assunzione della nuova
 funzione nel caso di attribuzioni di posti senza candidatura, l’autorità competente ai
-sensi dell’articolo 2 dell’ordinanza del 3 luglio 20013 sul personale federale (OPers)
+sensi dell’articolo 2 dell’ordinanza del 3 luglio 20014 sul personale federale (OPers)
 per costituire o modificare il pertinente rapporto di lavoro rende attenta la persona
 interessata al fatto che, in caso di risposta affermativa per quanto concerne il posto,
 essa è soggetta al controllo di sicurezza ed eventualmente, conformemente
@@ -125,7 +122,7 @@ Terzi
 Nei confronti di terzi è eseguito un controllo di sicurezza se:
 a.
 
-3
+4
 
 2
 
@@ -266,10 +263,11 @@ i.
 
 militari conformemente all’articolo 5 previsti per un perfezionamento a ufficiale dell’esercito svizzero;
 
-j.
+j.5
 
 militari conformemente all’articolo 5 previsti per una funzione di condotta o
-di stato maggiore nell’esercito svizzero a partire dal livello di capitano oppure come ufficiali specialisti o aiutanti di stato maggiore.
+di stato maggiore nell’esercito svizzero a partire dal livello di capitano oppure come ufficiali specialisti, aiutanti sottufficiali, aiutanti di stato maggiore,
+aiutanti maggiori o aiutanti capi.
 
 2 Nell’ambito dei controlli di sicurezza ampliati i dati sono rilevati conformemente
 
@@ -280,8 +278,11 @@ base a tali dati.
 LMSI e per tale ragione il servizio specializzato intende emanare una decisione
 negativa o una decisione vincolata, esso avvia un controllo di sicurezza ampliato con
 audizione conformemente all’articolo 12.
+5
 
 4
+
+Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4571).
 
 Controlli di sicurezza relativi alle persone
 
@@ -329,16 +330,17 @@ a.
 per gli impiegati dell’Amministrazione federale: l’autorità competente per
 preparare l’assunzione o per l’attribuzione dei compiti;
 
-b.
+b.6 per i militari: lo Stato maggiore di condotta dell’esercito (SMCOEs) in seno
+all’Aggruppamento Difesa del DDPS o i comandanti di Grandi Unità, stati
+maggiori di comando, corpi di truppa, centri di competenza, settori «Istruzione e supporto», servizi di perfezionamento della truppa e servizi d’istruzione di base nonché i comandanti/i capi del quartiere generale dell’esercito
+e degli stati maggiori del Consiglio federale per il tramite dello SMCOEs.
 
-per i membri di formazioni federali dell’esercito, della riserva di personale e
-degli stati maggiori del Consiglio federale: il Gruppo del personale dell’esercito in seno al DDPS oppure i comandanti di truppa e di scuola dell’esercito
-svizzero per il tramite del Gruppo del personale dell’esercito;
+6
+7
 
 c.
 
-per i membri di formazioni cantonali dell’esercito e le reclute: l’amministrazione militare cantonale oppure i comandanti di truppa e di scuola
-dell’esercito svizzero per il tramite dell’amministrazione militare cantonale;
+... 7
 
 d.
 
@@ -348,7 +350,15 @@ e.
 
 per gli impiegati dei Cantoni: l’autorità competente designata dal Cantone.
 
+Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4571).
+Abrogata dal n. I dell’O del 7 set. 2005 (RU 2005 4571).
+
+5
+
+120.4
 Art. 14
+
+Sicurezza della Confederazione
 
 Utilizzazione dei moduli relativi ai controlli di sicurezza
 
@@ -356,12 +366,6 @@ Utilizzazione dei moduli relativi ai controlli di sicurezza
 
 ziona i possibili rischi per la sicurezza inerenti alla funzione o all’adempimento del
 mandato nonché il pertinente livello di controllo conformemente all’articolo 9. Essa
-5
-
-120.4
-
-Sicurezza della Confederazione
-
 invia alla persona da controllare il modulo, unitamente al promemoria concernente i
 controlli di sicurezza e, eventualmente, al modulo «Dati personali».
 2 Se acconsente all’esecuzione del controllo di sicurezza, la persona da controllare
@@ -410,37 +414,37 @@ compiti o il mandato, l’autorità richiedente ne informa per scritto il serviz
 2 Il servizio specializzato interrompe il controllo di sicurezza e distrugge la docu-
 
 mentazione esistente nonché i dati registrati elettronicamente.
+
+6
+
+Controlli di sicurezza relativi alle persone
+
 Art. 17
+
+120.4
 
 Raccolta dei dati
 
 1 Per l’adempimento dei suoi compiti il servizio specializzato ha direttamente acces-
 
 so mediante una procedura di richiamo, nella misura stabilita dalle pertinenti ordinanze concernenti i registri, ai registri e alle banche dati seguenti:
-
-6
-
-Controlli di sicurezza relativi alle persone
-
-120.4
-
 a.
 
-al casellario giudiziale informatizzato (VOSTRA)4;
+al casellario giudiziale informatizzato (VOSTRA)8;
 
 b.
 
-al sistema informatizzato di ricerca (RIPOL)5;
+al sistema informatizzato di ricerca (RIPOL)9;
 
 c.
 
 al sistema per il trattamento dei dati relativi alla protezione dello Stato
-(ISIS)6;
+(ISIS)10;
 
 d.
 
 al sistema informatizzato di gestione e indice informatizzato delle persone e
-dei fascicoli (IPAS)7.
+dei fascicoli (IPAS)11.
 
 2 Per rilevare ulteriori dati ai quali non ha il diritto di accedere direttamente, il servizio specializzato può farne richiesta per il tramite degli organi di sicurezza della
 Confederazione oppure alle pertinenti autorità cantonali.
@@ -470,6 +474,11 @@ Ripetizione del controllo di sicurezza
 
 1 Il controllo di sicurezza è ripetuto al più tardi dopo cinque anni:
 
+8
+9
+10
+11
+
 a.
 
 nei confronti delle persone di cui all’articolo 11 capoverso 1 lettere a–e;
@@ -477,18 +486,6 @@ nei confronti delle persone di cui all’articolo 11 capoverso 1 lettere a–e;
 b.
 
 nei confronti delle persone di cui all’articolo 12 capoverso 1 lettere a e b.
-
-2 La Cancelleria federale e i singoli dipartimenti designano nel proprio elenco detta-
-
-gliato delle funzioni le singole funzioni per le quali è necessario ripetere periodicamente il controllo di sicurezza nonché la pertinente frequenza dei controlli.
-3 Se l’autorità richiedente ha motivo di ritenere che dall’ultimo controllo sono sorti
-
-nuovi rischi, segnatamente prima di una promozione militare, prima dell’assunzione
-di nuovi compiti nonché per quanto concerne il personale destinato a un impiego
-4
-5
-6
-7
 
 Cfr. RS 331
 Cfr. RS 172.213.61
@@ -501,6 +498,13 @@ Cfr. RS 361.2
 
 Sicurezza della Confederazione
 
+2 La Cancelleria federale e i singoli dipartimenti designano nel proprio elenco detta-
+
+gliato delle funzioni le singole funzioni per le quali è necessario ripetere periodicamente il controllo di sicurezza nonché la pertinente frequenza dei controlli.
+3 Se l’autorità richiedente ha motivo di ritenere che dall’ultimo controllo sono sorti
+
+nuovi rischi, segnatamente prima di una promozione militare, prima dell’assunzione
+di nuovi compiti nonché per quanto concerne il personale destinato a un impiego
 all’estero, essa può avviare una ripetizione del controllo presso il servizio specializzato prima della scadenza del termine di cui al capoverso 1.
 4 Per quanto concerne la frequenza della ripetizione dei controlli di sicurezza, il
 
@@ -529,10 +533,15 @@ degli accertamenti.
 2 La persona interessata può visionare in ogni momento il fascicolo relativo al con-
 
 trollo presso il servizio specializzato; sono fatti salvi l’articolo 9 della legge federale
-del 19 giugno 19928 sulla protezione dei dati (LPD) nonché gli articoli 27 e 28 della
-legge federale del 20 dicembre 19689 sulla procedura amministrativa (PA). La decisione sui rischi può essere basata unicamente su dati che sono stati resi noti alla
+del 19 giugno 199212 sulla protezione dei dati (LPD) nonché gli articoli 27 e 28 della
+legge federale del 20 dicembre 196813 sulla procedura amministrativa (PA). La decisione sui rischi può essere basata unicamente su dati che sono stati resi noti alla
 persona interessata.
 3 La persona interessata può chiedere al servizio specializzato di procedere:
+
+12
+13
+
+8
 
 a.
 
@@ -547,27 +556,20 @@ sospetti);
 c.
 
 all’apposizione di una menzione che ne rilevi il carattere contestato.
+RS 235.1
+RS 172.021
+
+Controlli di sicurezza relativi alle persone
 
 Art. 21
+
+120.4
 
 Decisione
 
 1 Di regola il servizio specializzato emette una decisione in merito all’esito del con-
 
 trollo entro tre mesi dal ricevimento della richiesta di controllo. Può essere emanata:
-
-8
-9
-
-8
-
-RS 235.1
-RS 172.021
-
-Controlli di sicurezza relativi alle persone
-
-120.4
-
 a.
 
 una decisione sui rischi positiva: il servizio specializzato ritiene che la
@@ -617,28 +619,30 @@ per i militari nei confronti dei quali il servizio specializzato ha emesso una
 decisione sui rischi positiva: l’organo incaricato dell’amministrazione o del
 controllo di corpo;
 
-c.
+c.14 per i militari nei confronti dei quali il servizio specializzato ha emesso una
+decisione sui rischi negativa, una decisione sui rischi vincolata o una decisione d’accertamento:
+1. per i membri degli stati maggiori del Consiglio federale e del quartiere
+generale dell’esercito: il capo dell’esercito,
+2. per i militari di altri stati maggiori o altre unità e dei settori «Istruzione
+e supporto»: lo SMCOEs, se necessario d’intesa con i comandanti delle
+Forze terrestri o delle Forze aeree nonché con i capi della Base logistica
 
-per i militari nei confronti dei quali il servizio specializzato ha emesso una
-decisione sui rischi negativa o una decisione sui rischi vincolata:
-1. per i membri degli stati maggiori del Consiglio federale, dello stato
-maggiore dell’esercito o delle truppe d’armata (compresa la riserva di
-personale): il capo dello Stato maggiore generale,
-2. per i militari incorporati in altri stati maggiori o in altre unità: il comandante competente del corpo d’armata e il comandante delle Forze aeree,
-3. per i militari in addestramento presso scuole: il direttore/l’ispettore
-delle truppe da combattimento, delle truppe di supporto o delle truppe
-della logistica nonché il direttore/capo dell’istruzione delle Forze aeree;
+14
 
-d.
-
-per terzi che partecipano a progetti militari classificati: il servizio del DDPS
-competente in materia di sicurezza industriale;
+Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4571).
 
 9
 
 120.4
 
 Sicurezza della Confederazione
+
+dell’esercito, dell’Istruzione superiore dei quadri dell’esercito o della
+Base d’aiuto alla condotta;
+d.
+
+per terzi che partecipano a progetti militari classificati: il servizio del DDPS
+competente in materia di sicurezza industriale;
 
 e.
 
@@ -693,18 +697,18 @@ Utilizzazione dei dati
 
 diversi da quello definito nell’articolo 17; è fatta salva l’utilizzazione nell’ambito di
 un procedimento penale federale contro la persona interessata.
-2 Su comunicazione scritta dell’autorità richiedente, il servizio specializzato trasmet-
-
-te all’Archivio federale i fascicoli relativi ai controlli di sicurezza concernenti persone la cui candidatura non è stata ritenuta. I fascicoli che l’Archivio federale ha
-definito privi di valore archivistico sono distrutti.
 
 10
 
 Controlli di sicurezza relativi alle persone
 
-Art. 27
-
 120.4
+
+2 Su comunicazione scritta dell’autorità richiedente, il servizio specializzato trasmet-
+
+te all’Archivio federale i fascicoli relativi ai controlli di sicurezza concernenti persone la cui candidatura non è stata ritenuta. I fascicoli che l’Archivio federale ha
+definito privi di valore archivistico sono distrutti.
+Art. 27
 
 Conservazione dei fascicoli relativi ai controlli
 
@@ -725,7 +729,7 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 20 gennaio 199910 sui controlli di sicurezza relativi alle persone è
+L’ordinanza del 20 gennaio 199915 sui controlli di sicurezza relativi alle persone è
 abrogata.
 Art. 29
 
@@ -746,50 +750,54 @@ ordinanza.
 4 Le procedure di controllo avviate prima del 31 dicembre 2001 sono rette dal diritto
 previgente.
 
-Art. 30
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1º gennaio 2002.
-
-10
+15
 
 [RU 1999 655]
 
 11
 
 120.4
+Art. 30
 
 Sicurezza della Confederazione
 
-Allegato 111
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1º gennaio 2002.
+
+12
+
+120.4
+
+Controlli di sicurezza relativi alle persone
+
+Allegato 116
 (art. 2 cpv. 1)
 
 Funzioni dell’Amministrazione federale per le quali è necessario
-il controllo di sicurezza relativo alle persone12
-(Stato: settembre 2001)
+il controllo di sicurezza relativo alle persone17
+(Stato: aprile 2005)
 
-1. Funzioni generali integrate nei Dipartimenti e nella Cancelleria
-federale
+1. Funzioni generali integrate nei Dipartimenti
+e nella Cancelleria federale
 Funzioni
-Segretari generali nonché loro supplenti, vicecancelliere e vicecancelliera
-Collaboratori personali dei capi dei Dipartimenti e del/della cancelliere/cancelliera
+Segretari generali e loro supplenti
+Vicecancelliere
+Collaboratori personali dei capi dei Dipartimenti e del cancelliere della Confederazione
+Capi dell’informazione, e loro supplenti, dei capi dei Dipartimenti e del cancelliere
 della Confederazione
-Capi dell’informazione dei capi dei Dipartimenti e del/della cancelliere/cancelliera
-della Confederazione nonché loro supplenti
-Segretari dei capi dei Dipartimenti e del/della cancelliere/cancelliera della Confederazione
-Relatori e consulenti (eccettuati i relatori specializzati del DFI)
+Segretari dei capi dei Dipartimenti e del cancelliere della Confederazione
+Relatori e consulenti
 Segretari di Stato
-Procuratore/procuratrice generale della Confederazione e procuratore/procuratrice
-generale supplente della Confederazione
+Procuratore generale della Confederazione e procuratore generale supplente della
+Confederazione
+Uscieri del Consiglio federale e autisti del Consiglio federale
 Membri di stati maggiori per le situazioni straordinarie
-Direttori degli aggruppamenti e degli uffici nonché loro supplenti, con le eccezioni
+Direttori degli aggruppamenti e degli Uffici nonché loro supplenti, con le eccezioni
 seguenti:
 
-11
-12
-
-12
+16
+17
 
 –
 
@@ -801,7 +809,7 @@ Ufficio federale della cultura
 
 –
 
-MeteoSvizzera
+Ufficio federale di meteorologia e climatologia
 
 –
 
@@ -815,42 +823,44 @@ Ufficio federale di statistica
 
 Ufficio federale delle assicurazioni sociali
 
-RU 2002 477. Aggiornato dal n. 1 dell’all. all’O del 27 apr. 2005, in vigore dal
-1° lug. 2005 (RU 2005 2885).
-Giusta l’art. 2 cpv. 5 OCSP la Cancelleria federale e i dipartimenti tengono, per i propri
-settori, elenchi dettagliati delle funzioni. Tali elenchi enumerano le singole funzioni
-soggette al controllo e informano in merito alla procedura di controllo e alla periodicità
-con la quale dette funzioni sono sottoposte al controllo.
+–
 
-Controlli di sicurezza relativi alle persone
+Segreteria di Stato per l’educazione e la ricerca
+Nuovo testo giusta il n. II dell’O del 7 set. 2005 (RU 2005 4571).
+Conformemente all’art. 2 cpv. 5 OCSP la Cancelleria federale e i Dipartimenti tengono,
+per i propri settori, elenchi dettagliati delle funzioni. Tali elenchi enumerano le singole
+funzioni soggette al controllo e informano in merito alla procedura di controllo e alla
+periodicità con la quale dette funzioni sono sottoposte al controllo.
 
 13
-14
 
 120.4
 
-–
+14
 
-Segreteria di Stato per l’educazione e la ricerca13
-
-–
-
-Politecnici federali e Consiglio dei Politecnici federali
+Sicurezza della Confederazione
 
 –
 
-gli istituti e le aziende indipendenti seguenti: Istituto Paul Scherrer; Istituto
-federale di ricerca per la foresta, la neve e il paesaggio; Laboratorio federale
-di prova dei materiali e di ricerca; Istituto federale per l’approvvigionamento, la depurazione e la protezione delle acque; Istituto svizzero di diritto
-comparato; Istituto federale della proprietà intellettuale
+il Settore dei politecnici federali e il Consiglio dei Politecnici federali
 
 –
 
-...14
+gli istituti e le aziende indipendenti seguenti:
+– Istituto Paul Scherrer
+– Istituto federale di ricerca per la foresta, la neve e il paesaggio
+– Laboratorio federale di prova dei materiali e di ricerca
+– Istituto federale per l’approvvigionamento, la depurazione e la protezione delle acque
+– Istituto svizzero di diritto comparato
+– Istituto federale della proprietà intellettuale
 
 –
 
-Ufficio federale di metrologia e di accreditamento
+Ufficio federale di metrologia e d’accreditamento
+
+–
+
+Ufficio federale dello sport
 
 –
 
@@ -858,7 +868,7 @@ Ufficio federale del personale
 
 –
 
-Cassa federale d’assicurazione
+Cassa pensioni della Confederazione PUBLICA
 
 –
 
@@ -886,10 +896,6 @@ Ufficio federale dei trasporti
 
 –
 
-Ufficio federale dell’aviazione civile
-
-–
-
 Ufficio federale delle acque e della geologia
 
 –
@@ -908,328 +914,193 @@ Ufficio federale dell’ambiente, delle foreste e del paesaggio
 
 Ufficio federale dello sviluppo territoriale
 
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-Senza oggetto a seguito della fusione della Segreteria di Stato dell’Aggruppamento per la
-scienza e la ricerca e dell’Ufficio federale dell’educazione e della scienza in Segreteria di
-Stato per l’educazione e la ricerca.
-
-13
-
-120.4
-
-Sicurezza della Confederazione
-
-2. Funzioni supplementari in singoli dipartimenti e uffici
-Dipartimento Unità organizzativa
-
-Funzione
-
-CaF
-Nessuna funzione supplementare
-DFAE
-Membri dei servizi diplomatici
-Membri dei servizi consolari
-Servizi generali, secondo l’elenco
-degli obblighi
-DFI
-Nessuna funzione supplementare
-DFGP
-
-SG
-
-SG DFGP – Ispettorato &
-compiti speciali
-SG DFGP – Ispettorato &
-compiti speciali
-SG DFGP – Ispettorato &
-compiti speciali
-SG DFGP – Risorse
-SG DFGP
-SG DFGP – ICS
-SG DFGP – ICS
-SG DFGP – ICS
-SG DFGP – ICS
-SG DFGP – ICS
-SG DFGP – ICS
-SG DFGP – ICS
-SG DFGP – ICS
-SG DFGP – ICS
-SG DFGP – ICS
-SG DFGP – ICS
-SG DFGP – ICS
-
-Capo
-Capo supplente
-Consulente per la protezione dei dati
-del Dipartimento
-Consulente per la sicurezza informatica del Dipartimento
-Coordinatore sicurezza interna federale
-Capo
-Capo supplente
-Capo stato maggiore della pianificazione, del controlling e della gestione
-della qualità
-Controllore
-Responsabile per la gestione della
-qualità
-Incaricato per la sicurezza informatica
-Capo stato maggiore del personale
-Capidivisione
-Sostituti dei capidivisione
-Capisezione
-Sostituti dei capisezione
-Collaboratori tecnici di tutte le sezioni
-dello stato maggiore del personale
-
-UFP
-UFP Stato maggiore di direzione Capo di stato maggiore
-
-14
-
-120.4
-
 Controlli di sicurezza relativi alle persone
 
-Dipartimento Unità organizzativa
+120.4
 
-UFP Politica e direzione
-dell’Ufficio
-UFP Politica e direzione
-dell’Ufficio
-UFP Pianificazione dell’Ufficio
-UFP Pianificazione dell’Ufficio
-UFP Comunicazione
-UFP Comunicazione
-UFP Servizio giuridico
-UFP Servizio giuridico
-UFP Servizio giuridico
-UFP Servizio giuridico
-UFP CC Situazioni di crisi e
-interventi all’estero
-UFP CC Situazioni di crisi e
-interventi all’estero
-UFP CC Situazioni di crisi e
-interventi all’estero
-UFP PGF
-UFP PGF
-UFP PGF
-UFP PGF
-UFP PGF
-UFP PGF
-UFP PGF
-UFP PGF
-UFP PGF
-UFP PGF
-UFP PGF Assistenza
-nell’applicazione informatica
-POLSYS
-UFP PGF Servizio di controllo
-UFP PGF Servizio di controllo
-UFP SFS
-UFP SFS
-UFP SFS
-UFP SFS
-UFP SFS
+2. Funzioni supplementari nei singoli Dipartimenti
+e nella Cancelleria federale
+Cancelleria federale
+Unità organizzative
 
-Funzione
+Funzioni
 
-Capo
-Collaboratori scientifici
-Controllore
-Coordinatore della polizia
-Capo
-Capo supplente
-Capo
-Capo supplente
-Collaboratori scientifici (giuristi)
-Consulente per la protezione dei dati
-Capo
-Capo supplente
-Relatori specializzati ed esperti di situazioni di crisi, Interpol / Europol e
-cooperazione internazionale in materia
-di polizia
-Capodivisione principale = direttore
-supplente (cfr. elenco generale)
-Sostituto del capodivisione principale
-Capidivisione
-Capi dei commissariati
-Sostituti dei capi dei commissariati
-Inquirenti inchieste preliminari + inquirenti
-Collaboratori specialisti scientifici,
-giuridici e di polizia
-Coordinatori con funzione di desk
-officer e coordinatori tra i Paesi
-Ufficiali di collegamento tra i Paesi,
-Interpol, Europol
-Capi intervento, commissari
-Assistenti nell’applicazione informatica POLSYS
-Capo del Servizio di controllo
-Sostituto del capo del Servizio di controllo
-Capodivisione
-Capo di stato maggiore
-Sostituto del capo di stato maggiore
-Capisezione
-Sostituti dei capisezione
+Nessuna funzione supplementare
+Dipartimento federale degli affari esteri
+Unità organizzative
+
+Funzioni
+
+Membri dei servizi diplomatici e dei servizi
+consolari
+Collaboratori dei servizi generali conformemente
+alla descrizione del posto
+
+Dipartimento federale dell’interno
+Unità organizzative
+
+Funzioni
+
+SG DFI
+Pianificazione e coordinamento
+degli affari
+
+Capo del servizio Affari del Consiglio federale e
+del Parlamento, supplente e collaboratori
+
+Dipartimento federale di giustizia e polizia
+Unità organizzative
+
+Funzioni
+
+SG DFGP
+
+Capo e capo supplente Informatica DFGP (CIO
+DFGP)
+Controllori Informatica DFGP
+Capo e capo supplente Finanze + controlling
+DFGP
+Consulenti giuridici DFGP
+Rappresentanti DFGP formazione alla condotta
+strategica
+Capo e capo supplente
+Consulente per la protezione dei dati del
+Dipartimento
+Ispettori
+Consulente per la sicurezza informatica
+del Dipartimento
+
+– Ispettorato e compiti speciali
+
+– Risorse
+
 15
 
 120.4
 
 Sicurezza della Confederazione
 
-Dipartimento Unità organizzativa
+Unità organizzative
 
-UFP SFS
-UFP SFS Organizzazione di
-protezione
-UFP SFS Organizzazione di
-protezione
-UFP SFS Organizzazione di
-protezione
-UFP SFS Organizzazione di
-protezione
-UFP SFS Organizzazione di
-protezione durante le sessioni
-UFP SFS
-UFP SAP
-UFP SAP
-UFP SAP
-UFP SAP
-UFP SAP
-UFP SAP
-UFP SAP
-UFP SAP
-UFP Servizi
-UFP Servizi
-UFP Servizi
-UFP Servizi
-UFP Servizi
-UFP Servizi
-UFP Servizi
-UFP Supporto
-UFP Supporto
-UFP Supporto e sicurezza
-UFP Supporto e sicurezza
-UFG
-UFG Divisione dell’assistenza
-giudiziaria internazionale
-UFG Divisione dell’assistenza
-giudiziaria internazionale
-UFG Divisione dell’assistenza
-giudiziaria internazionale
+Funzioni
+
+Centro del servizio informatico
+
+Capo CSI e capo supplente
+Capo stato maggiore della pianificazione,
+del controlling e della gestione della qualità
+Controllore
+Responsabile per la gestione della qualità
+Incaricato per la sicurezza informatica
+Capo stato maggiore del personale
+Capidivisione e sost
+Capisezione e sost
+Collaboratori tecnici di tutte le sezioni dello stato
+maggiore del personale
+
+Ufficio federale di polizia
+Tutte le unità organizzative
+
+Collaboratori di progetti classificati di fedpol
+Apprendisti di commercio
+
+Stato maggiore di direzione
+
+Capo dello Stato maggiore
+Assistenti
+Relatori
+Capo e collaboratori dell’Office Management
+Capo dell’unità Politica dell’ufficio e direzione
+Collaboratori, addetto al controlling e
+coordinatore della polizia dell’unità
+Pianificazione dell’Ufficio
+Capo e capo supplente Servizio di coordinazione
+contro la tratta di esseri umani e il traffico di
+migranti
+Capo e capo supplente Servizi linguistici
+Traduttori
+Capo e capo supplente dell’Ufficio stampa/
+Comunicazione
+Redattori online
+Capo e capo supplente Servizio giuridico
+Consulente per la protezione dei dati
+Capo del servizio psicologico
+Collaboratori scientifici e giuridici
+
+Stato maggiore per lo sviluppo
+internazionale e la gestione
+dello stato di crisi
+
+Capo e capo supplente SINDEC
+Assistente della segreteria
+Collaboratori Situazioni di crisi, Interventi
+all’estero, Cooperazione internazionale in materia
+di polizia
+
+Polizia giudiziaria federale
+
+Capodivisione principale PGF e sost
+Capo dello Stato maggiore
+Assistenti
+Relatori specializzati
+
 16
-
-Funzione
-
-Commissari e ispettori
-Capo del Servizio d’allarme
-Sostituto del capo del Servizio
-d’allarme
-Capi intervento del servizio diurno e
-notturno del Parlamento, di Palazzo
-federale e delle ricezioni esterne
-Membri (personale addetto alla ricezione)
-Capo, capo supplente e collaboratori
-Consulenti specializzati
-Capodivisione principale
-Sostituto del capodivisione principale
-Capidivisione
-Sostituti dei capidivisione
-Capisezione, capi dei commissariati e
-capi degli Uffici centrali
-Sostituti dei capisezione, dei capi dei
-commissariati e dei capi degli Uffici
-centrali
-Commissari
-Collaboratori scientifici, tecnici,
-giuridici e di polizia
-Capodivisione
-Sostituto del capodivisione
-Capisezione
-Sostituti dei capisezione
-Capiservizio + responsabili dei servizi
-Sostituti dei capiservizio + sostituti dei
-responsabili dei servizi
-Collaboratori scientifici, tecnici, giuridici e di polizia
-Capodivisione
-Sostituto del capodivisione
-Capo
-Capo supplente
-Capodivisione
-Sostituto del capodivisione
-Capisezione
-
-120.4
 
 Controlli di sicurezza relativi alle persone
 
-Dipartimento Unità organizzativa
+Unità organizzative
 
-UFG Divisione dell’assistenza
-giudiziaria internazionale
-UFG Divisione dell’assistenza
-giudiziaria internazionale
-UFG Divisione dell’assistenza
-giudiziaria internazionale
-MPC
-MPC
-MPC
-MPC
-MPC
-MPC
-MPC Servizio giuridico
-MPC Servizio giuridico
-MPC Servizio giuridico
-MPC
-MPC Assistenza giudiziaria &
-collaborazione internazionale/intercantonale
-MPC Assistenza giudiziaria &
-collaborazione internazionale/intercantonale
-MPC Assistenza giudiziaria &
-collaborazione internazionale/intercantonale
-MPC Servizio di stato maggiore
-MPC Servizio di stato maggiore
-MPC Servizio di stato maggiore
-MPC Servizio degli esperti
-finanziari
-MPC Servizio degli esperti
-finanziari
-MPC
-MPC
-MPC
-MPC
-MPC
+120.4
 
-Funzione
+Funzioni
 
-Sostituti dei capisezione
-Collaboratori specialisti (giuristi)
-Impiegati specialisti
+Traduttori
+Interpreti
+Verbalisti
+Capidivisione
+Capi dei commissariati e sost
+Ufficiali inquirenti
+Inquirenti indagini preliminari e inquirenti
+Collaboratori scientifici, tecnici, giuridici e di
+polizia
+Coordinatori con funzione di Desk Officer
+Coordinatori tra i Paesi
+Addetti di polizia Paesi, Interpol, Europol
+Capi d’intervento, commissari
+Assistenti nell’applicazione informatica POLSYS
+Capo del Servizio di controllo e sost
+Servizio federale di sicurezza
 
-Procuratore/procuratrice generale della
-Confederazione
-Procuratore/procuratrice generale supplente della Confederazione
-Procuratori federali
-Procuratori federali supplenti
-Assistenti dei procuratori federali
-Capo del Servizio giuridico
-Sostituto del capo del Servizio giuridico
-Giuristi
-Consulente in materia di criminalità
-organizzata negli Stati baltici
-Capo
-Capo supplente
-Giuristi
-Capo
-Capo supplente
-Collaboratori specialisti
-Capo
-Esperti finanziari
-Attuario/verbalista del capo Esecuzione dell’assistenza giudiziaria
-Attuari/verbalisti dei procuratori
-pubblici della Confederazione
-Segretario/a di direzione
-Addetto stampa
-Sostituto dell’addetto stampa
+Capodivisione SFS e sost
+Capi dei commissariati e sost
+Capisezione e sost
+Commissari e ispettori
+Capo del servizio d’allarme e sost
+Capoturno
+Specialisti
+Consulenti specializzati
+Capi d’intervento del servizio diurno e notturno
+Personale della portineria
+Redattori
+Assistenti
+Collaboratori della segreteria
+Collaboratori giuridici
+Collaboratori del servizio notturno
+
+Servizio di analisi e prevenzione Capodivisione principale SAP e sost
+Assistenti di segreteria
+Traduttori
+Relatori
+Capidivisione e sost
+Capisezione e sost
+Capi dei commissariati e sost
+Commissari
+Capi e collaboratori Servizio degli stranieri,
+Controllo delle foto e dei passaporti, Centro
+federale di situazione, Uffici centrali, Controlli
+di sicurezza relativi alle persone
+Collaboratori scientifici, tecnici, giuridici e
+di polizia
 
 17
 
@@ -1237,390 +1108,517 @@ Sostituto dell’addetto stampa
 
 Sicurezza della Confederazione
 
-Dipartimento Unità organizzativa
+Unità organizzative
 
-Funzione
+Funzioni
 
-DDPS
-– SG
-Stato maggiore
-Collaboratori
-Informazione e documentazione Capo e sostituto del capo
-Divisione di stato maggiore
-Capo e sostituto del capo
-Collaboratori della Divisione di stato
-maggiore
-Centro per gli affari politici
-Capo e sostituto del capo
-Ispettorato
-Capo
-Collaboratori dell’ispettorato
-Informatico del Dipartimento
-Capo
-Collaboratori
-Ufficio per l’analisi della
-Capo
-situazione e l’identificazione
-Collaboratori dell’Ufficio per l’analisi
-della situazione e l’identificazione
-tempestiva
-tempestiva
-Servizio informazioni strategico Capo
-Collaboratori del Servizio informazioni strategico
-Divisione giuridica
-Capo
-Collaboratori
-Ufficio dell’uditore in capo
-Collaboratori
-Ufficio federale della protezione Collaboratori
-della popolazione15
-– Stato
-maggiore
-generale
-(SMG)
-Stato maggiore del capo dello
-Collaboratori personali di stato
-Stato maggiore generale (CSMG) maggiore
-Informazione
-Controlling dell’esercito
-Ispettorato delle finanze
-Stato maggiore di condotta del CSMG
-Divisione della protezione delle Collaboratori
-informazioni e delle opere (DPIO)
-Stato maggiore di condotta del
-Collaboratori
-CSMG
-Ufficio degli addetti alla difesa Collaboratori
-Addetti alla difesa
+Servizi
 
-15
+Capodivisione Servizi e sost
+Assistenti
+Capisezione e sost
+Capiservizio e sost
+Responsabili dei servizi e sost
+Collaboratori scientifici, tecnici, giuridici e di
+polizia
+
+Supporto
+
+Capodivisione Supporto e sost
+Assistenti di divisione
+Capi e collaboratori delle sezioni Personale,
+Finanze, Informatica, Esercizio,
+Biblioteca e documentazione (POLDOK)
+
+Ufficio federale di giustizia
+Divisione dell’assistenza
+giudiziaria internazionale
+
+Capodivisione e sost
+Capisezione e sost
+Collaboratori scientifici (giuristi)
+Impiegati specialisti
+
+Ministero pubblico
+della Confederazione
+
+Procuratore generale della Confederazione e
+supplente
+Procuratori federali della Confederazione e loro
+supplenti
+Assistenti dei procuratori federali della
+Confederazione
+Attuari/verbalisti dei procuratori pubblici della
+Confederazione
+Consulenti in materia di criminalità organizzata
+negli Stati baltici
+Segretario di direzione
+Addetto stampa e sost
+
+Servizio giuridico
+
+Capo del Servizio giuridico e sost
+Giuristi
+
+Assistenza giudiziaria e
+collaborazione internazionale/
+intercantonale
+
+Capo e sost
+Attuari/verbalisti del capo Esecuzione
+dell’assistenza giudiziaria
+Giuristi
+
+Servizio di stato maggiore
+
+Capo e sost
+Collaboratori specialisti
+Traduttori
+
+Servizio degli esperti finanziari
+
+Capo
+Esperti finanziari
 
 18
 
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Controlli di sicurezza relativi alle persone
 
 120.4
 
-Controlli di sicurezza relativi alle persone
+Dipartimento federale della difesa, della protezione della popolazione
+e dello sport
+Unità organizzative
 
-Dipartimento Unità organizzativa
+Funzioni
+
+SG DDPS
+Supporto capo del DDPS e SG
+
+Segretari della Direzione del Dipartimento e
+della SG
+
+Ufficio dell’uditore in capo
+
+Capo, sost e collaboratori
+
+Ufficio per l’analisi della
+situazione e l’individuazione
+tempestiva
+
+Capo, sost e collaboratori
+
+Stato maggiore del capo
+del DDPS
+– Sicurezza interna
+– Affari del Consiglio federale
+– Affari parlamentari
+– Pianificazione del
+Dipartimento/controlling
+– Ispettorato
+
+Capo e sost
+Collaboratori
+Collaboratori
+Collaboratori
+Collaboratori
+Collaboratori
+
+Comunicazione
+
+Capo, sost e portavoce
+
+Finanze DDPS
+
+Capo e sost
+
+Personale DDPS
+– Diritto del personale
+
+Capo e sost
+Capo
+
+Informatica DDPS
+
+Capo, sost e collaboratori
+
+Politica di assetto territoriale e
+politica ambientale
+
+Capo, sost e collaboratori
+
+Diritto
+
+Capo e sost
+
+Centro danni
+
+Capo e sost
 
 Servizi centrali
+– Gestione delle pratiche
+– Finanze SG
+– Personale SG
+– Informatica e sicurezza
+della SG
 
-Funzione
+Capo e sost
+Capo e sost
+Capo e sost
+Capo e sost
+Capo e sost
 
-Assistente
-Servizio giuridico
-Informatica
-Servizio informazioni militare
+Direzione della politica
+di sicurezza
+
 Collaboratori
 
-Gruppo della dottrina e
-dell’istruzione operativa (Grdio)
-Gruppo per il promovimento
+Servizio informazioni
+strategico
+
 Collaboratori
-della pace e la cooperazione in
-materia di sicurezza (Grppcs)
-Gruppo dell’aiuto alla condotta Dottrina e coordinamento dei progetti
-(Grac)
-Cdo br trm 41
-Servizio delle trasmissioni coordinate
-della difesa integrata e infrastrutture di
-comando del Governo
-Sezione delle reti d’ambasciata
-Divisione della telematica delle Grandi
-Unità
-Divisione della guerra elettronica
-Divisione del servizio del comando
-Gruppo della logistica (Grlog)
-Stato maggiore
-Divisione della logistica: concezione e
-condotta
-Divisione della circolazione e dei
-trasporti
-Gruppo operazioni (Grop)
-Stato maggiore
-Divisione della condotta e
-dell’impiego
-Divisione della mobilitazione
-Comando della sicurezza militare
-Gruppo del personale dell’esercito Reclutamento
-(GrpEs)
-Divisione dell’esercizio
-Divisione delle scuole/dei corsi e degli
-affari relativi agli ufficiali
-Divisione delle truppe
-Gruppo della pianificazione
-Stato maggiore
-(Grpian)
-Sezione della pianificazione generale
-Divisione della pianificazione degli
-studi prospettivi
-Divisione della pianificazione
-dell’esercito
-Divisione della pianificazione
-dell’armamento
-Divisione degli immobili militari
 
 19
 
 120.4
 
+Unità organizzative
+
 Sicurezza della Confederazione
 
-Dipartimento Unità organizzativa
+Funzioni
 
-Gruppo della sanità (Grsan)
+Difesa
+Protezione delle informazioni
+e delle opere
 
-Funzione
+Capo PIO e collaboratori
 
-Stato maggiore
-Divisione della condotta e dei servizi
-coordinati
-Divisione dei servizi medici
-Divisione della farmacia dell’esercito
+Stato maggiore del capo
+dell’esercito
 
-– Forze
+Capo di stato maggiore CEs
+Consulente scientifico CEs
+Capo Controlling D
+Ufficiale superiore addetto CEs (d e f)
+Collaboratori scientifici CEs
+Collaboratori specialisti Affari CEs
+Capo Servizi di stato maggiore
+Assistenti CEs
+Collaboratori del segretariato CEs
+Assistenti e collaboratori dei Servizi di stato
+maggiore
+Grafici
+Autisti
+Capo Comunicazione D e sost
+Assistenti scientifici e collaboratori specialisti
+della Comunicazione D
+Responsabili di progetto dell’Ispettorato delle
+finanze D e sost
+Ispettori delle finanze D
+
+Personale Difesa
+
+Collaboratori
+
+Stato maggiore dell’istruzione
+operativa
+
+Collaboratori
+
+Relazioni internazionali D
+
+Collaboratori
+
+Stato maggiore di
+pianificazione dell’esercito
+
+Collaboratori
+
+Stato maggiore di condotta
+dell’esercito
+
+Collaboratori
+
+Forze terrestri
+Stato maggiore delle Forze
 terrestri
-(FT)
-Capo delle Forze terrestri
 
-Collaboratori addetti alla comunicazione
-Collaboratori dell’office management
-Stato maggiore
-Collaboratori di stato maggiore
-Servizi centrali
-Capo e collaboratori addetti
-all’informatica
-Capo e collaboratori del Servizio
-giuridico
-Capo e collaboratori della pianificazione interna e del controlling
-Capo e collaboratori del Servizio di
-traduzione
-Ufficio federale delle intendenze Stato maggiore del direttore
-delle Forze terrestri (UFIFT)
-dell’UFIFT
-Servizi centrali
-Esercizio e manutenzione
-Infrastruttura e ambiente
-Materiale dell’esercito e beni di
-sostegno
-Rifornimento
-Esercizio A e infrastruttura
-Esercizio B e materiale dell’esercito
-Esercizio C e infrastruttura
-Gruppo del personale insegnante Uff e suff istruttori
-(Grpins)
-Corpo della guardia delle
-Membri del CGF
-fortificazioni (CGF)
-Ufficio federale delle truppe
-Divisione del coordinamento e della
-di combattimento (UFTC)
-gestione
-Sezione di stato maggiore
-Centro d’istruzione della fanteria
-Stato maggiore incaricato delle prove
-delle truppe meccanizzate e leggere
-Divisione delle truppe meccanizzate e
-leggere
-Divisione delle procedure d’impiego
-Gestione dell’istruzione
+Capo cdo/stato maggiore dello SM delle FT,
+sost e collaboratori
+
+Personale FT
+
+Capo, sost e collaboratori
+
+Pilotaggio FT
+
+Capo, sost e collaboratori
+
+Comunicazione Forze terrestri
+
+Capo, sost e collaboratori
+
 20
-
-120.4
 
 Controlli di sicurezza relativi alle persone
 
-Dipartimento Unità organizzativa
+120.4
 
-Ufficio federale delle truppe
-di supporto (UFTS)
+Unità organizzative
 
-Ufficio federale delle truppe
-della logistica (UFTL)
+Funzioni
 
-Comando delle Grandi Unità
-– Forze
-aeree
-(FA)
+Stato maggiore del Comando
+dell’istruzione delle Forze
+terrestri
+– Formazione d’addestramento
+della fanteria
+– Formazione d’addestramento
+dei blindati
+– Formazione d’addestramento
+dell’artiglieria
+– Formazione d’addestramento
+del genio/del salvataggio
+– Formazione d’addestramento
+delle trasmissioni/dell’aiuto
+alla condotta
+– Formazione d’addestramento
+della logistica
 
-Funzione
+Capo dell’istruzione FT (capo istr FT), sost e
+collaboratori cdo/SM
 
-Equipaggiamento e realizzazione
-Segretariato del direttore
-Centro d’istruzione per il combattimento in montagna
-Stato maggiore
-Divisione del coordinamento e della
-gestione
-Divisione dell’artiglieria
-Divisione delle truppe da fortezza
-Divisione delle truppe del genio
-Divisione delle truppe di trasmissione
-Stato maggiore
-Divisione del coordinamento e della
-gestione
-Servizio veterinario
-Divisione del materiale
-Divisione delle truppe di salvataggio
-Divisione delle truppe sanitarie
-Divisione delle truppe del sostegno
-Collaboratori degli uffici delle Grandi
-Unità
+Regioni territoriali
 
+Cdt reg ter, sost e collaboratori cdo/SM
+
+Sicurezza militare
+
+Cdt Sic mil, sost e collaboratori cdo/SM
+
+Stato maggiore d’impiego delle
+Forze terrestri
+
+Capo SM impg FT, sost e collaboratori cdo/SM
+Capo brigate, sost e collaboratori cdo/SM
+
+Cdt FOA fant, sost e collaboratori cdo/SM
+Cdt FOA bl, sost e collaboratori cdo/SM
+Cdt FOA art, sost e collaboratori cdo/SM
+Cdt FOA G/salv, sost e collaboratori cdo/SM
+Cdt FOA trm/aiuto cond, sost e collaboratori
+cdo/SM
+Cdt FOA log, sost e collaboratori cdo/SM
+
+Forze aeree
 Stato maggiore del comandante
+delle Forze aeree
 
-Assistenti
-Aiutante del comandante delle FA
-Servizio del coordinamento
-Servizio dell’informazione
-Controlling
-Servizio degli affari internazionali
-Sicurezza di volo
-Collaudo e valutazione operativi
-Servizi centrali delle FA (ScFA) Assistenti
-Servizi di stato maggiore
-Servizio giuridico
-Informatica dell’amministrazione
-Pianificazione
-Gruppo delle operazioni (Grop) Assistenti
-Stato maggiore
-Struttura dello spazio aereo
-Divisione delle operazioni
-Divisione dei sistemi di condotta
-Cdo br av 31
-Squadra di vigilanza/centrale
-d’intervento dell’esercito
-Cdo br aerod 32
-Cdo br DCA 33
-Cdo br infm 34
+Collaboratori
+
+Stato maggiore delle Forze aeree Capo, sost e collaboratori
+Stato maggiore d’impiego
+delle Forze aeree
+
+Capo, sost e collaboratori
+
+Servizi centrali delle Forze
+aeree
+
+Capo e sost
+Capo dei Servizi di stato maggiore/incaricato
+della sicurezza FA
+Capo Personale FA
+Assistenti Servizio del personale
+Capo Assistenza al personale
+Capi settori del personale
+Capo Comunicazione, sost, collaboratori e
+content master
+Capo Finanze
+Capo Contabilità finanziaria e sost del capo
+Finanze
+Capo Contabilità aziendale/Controlling
+Capo Servizio giuridico e sost del capo ScFA
+Sost del capo Servizio giuridico
+
 21
 
 120.4
 
+Unità organizzative
+
 Sicurezza della Confederazione
 
-Dipartimento Unità organizzativa
+Funzioni
 
-Ufficio federale dell’istruzione
-delle Forze aeree (UFIFA)
+Capo Organizzazione dei beneficiari di
+prestazioni informatiche delle FA (OBP infm FA)
+Coordinatori dei beneficiari di prestazioni
+Pianificatori informatici/controller
+Responsabili dei progetti informatici
+Incaricato della sicurezza informatica
+Stato maggiore del Comando
+dell’istruzione delle Forze aeree
 
-Ufficio federale degli esercizi
-delle Forze aeree (UFEFA)
-
-Funzione
-
-Ufficiale superiore addetto
-Assistenti
-Servizio del personale insegnante
-Sezione del supporto all’istruzione
-Capo dell’istruzione aeronautica
-Capo dell’istruzione degli aerodromi
-militari e dell’informatica
-Capo dell’istruzione della difesa
-contraerea
-Istituto di medicina aeronautica (IMA)
+Capo dell’istruzione FA (capo istr FA) e sost
+Ufficiali di professione, sottufficiali di
+professione e insegnanti specialisti delle FA
 Collaboratori
 
-– Aggruppamento
-dell’armamento
-(ADA)
-Amministrazione centrale
+– Stato maggiore personale
+del capo istr FA
+– Servizio Impg personale
+Collaboratori
+insegnante FA/Pers delle truppe
+– Sost del capo istr FA
+Collaboratori
+– Addestramento cond G aer
+Collaboratori
+– Istituto di medicina aeronautica Capo, sost e collaboratori
+– Formazione d’addestramento Cdt FOA av, sost e collaboratori cdo/SM
+dell’aviazione
+– Squadra di vigilanza
+Cdt Sq vig, sost e collaboratori
+– Formazione d’addestramento Cdt FOA DCA, sost e collaboratori cdo/SM
+della difesa contraerea
+– Formazione d’addestramento Cdt FOA aiuto cond FA, sost e collaboratori
+dell’aiuto alla condotta FA
+cdo/SM
+Esercizi delle Forze aeree
 
-Collaboratore della direzione;
-informazione e documentazione,
-infrastruttura, diritto/commercio,
-trasporti e dogana, finanze e controlling, tecnologia e qualità, gestione
-dell’informatica, gestione del materiale
-Ufficio federale dell’aeronautica Collaboratore della direzione;
-militare e dei sistemi di condotta materiale aeronautico; missili, difesa
-(UFAMS)
-contraerea, ricognitori telecomandati,
-simulatori;
-sistemi di trasmissione e d’informazione di condotta; sistemi di condotta e
-della guerra elettronica; elettronica e
-optronica
-Ufficio federale dei sistemi
-Collaboratore della direzione;
-d’arma e delle munizioni
-veicoli da combattimento e simulatori;
-(UFSAM)
-armi e munizioni d’artiglieria; armi di
-fanteria e munizioni; sistemi d’arma e
-munizioni
-Ufficio federale del materiale
-Collaboratore della direzione;
-dell’esercito e delle costruzioni equipaggiamento e materiale di prote(UFMC)
-zione ABC; veicoli, materiale del genio e di salvataggio; Labor Spiez;
-costruzioni per la difesa; costruzioni
-per l’istruzione e l’esercizio
+Collaboratori
+
+Base logistica dell’esercito
+Stato maggiore BLEs
+
+Capo e collaboratori
+
+Operazioni logistiche
+
+Capo, sost e collaboratori
+
+Sviluppo aziendale
+
+Capo, sost e collaboratori
+
+Personale
+
+Capo, sost e collaboratori
+
+Gestione integrata della logistica Capo, sost e collaboratori
+Finanze
+
+Capo, sost e collaboratori
+
+Commercio
+
+Capo, sost e collaboratori
+
+Informatica
+
+Capo, sost e collaboratori
+
+Brigata logistica
+
+Capo, sost e collaboratori
+
+Sistemi e materiale
+
+Capo, sost e collaboratori
+
+Sanità militare
+
+Capo, sost e collaboratori
+
+Infrastruttura
+
+Capo, sost e collaboratori
 
 22
 
-120.4
-
 Controlli di sicurezza relativi alle persone
 
-Dipartimento Unità organizzativa
+Unità organizzative
 
-Funzione
+Funzioni
 
-DFF
-SG
-Amministrazione federale delle
-dogane
+Centro di prestazioni
 
-Capo degli Affari speciali
-Capo del Corpo delle guardie di
-confine
+Capo, sost e collaboratori
 
-Ufficio federale delle
-costruzioni e della logistica
+Farmacia dell’esercito
 
-Collaboratore addetto
-all’acquisto/vendita di pubblicazioni
-Collaboratore addetto ai microfilm
-Ufficio federale dell’informatica Collaboratore della direzione
-e della telecomunicazione
-Informatico aziendale
-Specialista in sistemi informatici
-Tecnico di reti di distribuzione
-Collaboratori esterni
-Segreteria della Commissione
-Presidente della Commissione delle
-federale delle banche
-banche
-Controllo federale delle finanze Collaboratore del segretariato
-Perito
-Giurista
-Informatico
-DFE
-SG
-Seco
+Capo, sost e collaboratori
 
-Capo del Servizio diritto e sicurezza
-Capo dell’Organo d’esecuzione del
-servizio civile
-Capo della Direzione del lavoro
-Capo del Centro di prestazioni del
-commercio mondiale
-Capo della strategia e del controllo del
-commercio mondiale
-Capo del Settore della politica in materia di controllo delle esportazioni e
-sanzioni
-Capo del Settore dei controlli delle
-esportazioni/prodotti industriali
-Capo del Settore dei controlli delle
-esportazioni/materiale bellico
+120.4
 
-DATEC
-SG
+Istruzione superiore dei quadri Collaboratori cdo/SM
+dell’esercito
+Scuola centrale
+Cdt SC, sost e collaboratori cdo/SM
+Scuola di stato maggiore generale Cdt SSMG, sost e collaboratori cdo/SM
+Accademia militare
+Cdt MILAK, sost e collaboratori cdo/SM
+Scuola per sottufficiali
+Cdt SSPE, sost e collaboratori cdo/SM
+di professione dell’esercito
+Cdt CAT, sost collaboratori cdo/SM
+Centro d’allenamento tattico
+Ufficio federale Base d’aiuto
+alla condotta
 
-Capo del Servizio per compiti speciali
-Collaboratori specialisti della centrale
-Collaboratori specialisti delle unità
-esterne
+Collaboratori
+
+armasuisse
+
+Collaboratori del capo dell’armamento
+Responsabile e collaboratori dell’ispettorato delle
+finanze
+
+Settore aziendale Servizi
+centrali
+
+Capo del settore aziendale e sost
+Capo e collaboratori Coadiutorato di settore,
+Aiuto alla condotta, Diritto, Personale, Finanze,
+Informatica OUI, Gestione del materiale
+
+Ufficio federale dei sistemi
+di condotta, telematici
+e d’istruzione
+
+Capo e collaboratori Coadiutorato direttivo,
+Sistemi di condotta, Sistemi telematici, Sistemi
+d’istruzione
+
+Ufficio federale dei sistemi
+d’arma, dei veicoli
+e del materiale
+
+Capo e collaboratori Coadiutorato direttivo,
+Sistemi aeronautici, Sistemi terrestri e munizioni,
+Veicoli da trasporto, materiale del genio e di
+salvataggio, Equipaggiamento e materiale di
+protezione ABC
+
+Settore aziendale Costruzioni
+
+Capo del settore aziendale e sost
+Capo e collaboratori Coadiutorato di settore,
+Pianificazione, Controlling, Commercio,
+Costruzioni, Basi tecniche delle costruzioni,
+Costruzioni per la difesa, Costruzioni per
+l’istruzione e l’esercizio, Immobili militari
+
+Settore aziendale Scienza
+e tecnologia
+
+Capo del settore aziendale e sost
+Capo e collaboratori Coadiutorato di settore,
+Aeronautica e elettronica, Analisi e sistemi,
+Gestione della qualità, Supporto tecnico,
+Commercio e supporto
 
 23
 
@@ -1628,163 +1626,299 @@ esterne
 
 Sicurezza della Confederazione
 
-Dipartimento Unità organizzativa
+Unità organizzative
 
-UFE
+Funzioni
 
+Ufficio federale di topografia
+(swisstopo)
+
+Capo del centro di competenza «Istituto
+geografico militare» e sost
+Collaboratori del Centro di produzione tipografia
+Capo del processo parziale produzione cartografia
+tematica
+Capo del Centro di produzione di dati grafici, sost
+e collaboratori tecnici
+Amministratori dei sistemi
+Specialisti delle applicazioni
+
+Protezione della popolazione
+Ufficio federale della protezione
+della popolazione
+Stato maggiore
+
+Segretario di direzione e sost
+
+Concezione e coordinamento
+
+Capo Concezione e coordinamento e sost
+
+Laboratorio Spiez
+
+Capo LS e collaboratori
+
+Centrale nazionale d’allarme
+
+Capo CENAL e collaboratori
+
+Istruzione
+
+Capo Istruzione e sost
+
+Infrastruttura
+
+Capo Infrastruttura e sost
+Collaboratori Stato maggiore e Telematica
+Sistemi tecnici e Costruzioni est: collaboratori
+che hanno accesso a informazioni sensibili
+Capo Allarme e sost
+
+Supporto
+
+Capo Supporto e sost
+Capo Coordinamento degli affari e sost
+Capo Archiviazione centralizzata e sost
+
+Sport
+Ufficio federale dello sport
+
+Nessuna funzione supplementare
+
+Dipartimento federale delle finanze
+Unità organizzative
+
+Funzioni
+
+SG DFF
+
+Incaricato della sicurezza Dipartimento
+Incaricato della sicurezza informatica
+Dipartimento
+Responsabile specialista SAP Dipartimento
+
+Amministrazione federale delle Capo Cgcf
+dogane
+Capisezione e ufficiali del Comando centrale
+Cgcf
+Comandanti delle guardie di confine I–IV
 24
-
-Funzione
-
-Caposezione
-Sostituto del caposezione
-Funzionario scientifico
 
 Controlli di sicurezza relativi alle persone
 
+Unità organizzative
+
 120.4
 
-3. Servizi del Parlamento
-Segretario/a generale, segretario/a generale supplente e segretario/a del Consiglio
-degli Stati
-Collaboratori del segretariato delle Commissioni della gestione e della Delegazione
-delle Commissioni della gestione delle Camere federali
-Collaboratori del segretariato delle Commissioni delle finanze e della Delegazione
-delle finanze delle Camere federali
-Segretario/a e verbalista delle Commissioni della politica di sicurezza
-Collaboratori del Servizio dell’informatica e delle nuove tecnologie (INT).
+Funzioni
 
-4. Funzioni per le quali sono necessari controlli di sicurezza sulla base
-di accordi internazionali
-Oltre che per le funzioni elencate sopra, sono necessari controlli di sicurezza anche
-per altre funzioni quando tali controlli sono previsti da convenzioni internazionali
-sulla protezione di segreti (cfr. art. 19 cpv. 1 lett. d LMSI) o da altri accordi internazionali. Ciò può essere il caso ad esempio quando la persona interessata deve
-poter accedere a informazioni straniere classificate o a zone militari vietate.
+Membri del Cgcf con accesso a sistemi
+classificati
+Ufficio federale dell’informatica e della telecomunicazione
 
+Collaboratori
+
+Ufficio federale delle costruzioni
+e della logistica
+Divisione Gestione immobili
+– Gestione del portafoglio
+(GPF)
+– Normative sugli immobili
+(NIm)
+– Perizie (P)
+
+Divisione Gestione progetti
+(GPr)
+– GPr Svizzera tedesca
+– GPr Svizzera romanda
+– GPr Ticino
+
+– GPr Impiantistica
+– GPr Protezione delle acque
+– GPr Estero
+Divisione Gestione delle opere
+e degli immobili
+– Gestione dei dati e delle
+superfici
+– Immobili
+– Gestione ed esercizio delle
+opere e degli immobili
+
+Capodivisione
+Assistenti GPF, NIm e P
+Capocomparto
+Amministratori di portafogli
+Capocomparto
+Capiprogetto
+Capocomparto
+Capigruppo
+Periti
+Capodivisione
+Responsabili della realizzazione Svizzera ed
+estero
+Capocomparto Svizzera
+Capiprogetto Svizzera ed estero
+Capocomparto Svizzera
+Capiprogetto Svizzera
+Capocomparto Svizzera ed estero
+Responsabili delle opere e degli immobili
+Svizzera ed estero
+Capiprogetto Svizzera ed estero
+Capocomparto Svizzera ed estero
+Capiprogetto Svizzera ed estero
+Capocomparto Svizzera ed estero
+Capiprogetto Svizzera ed estero
+Capocomparto Svizzera ed estero
+Capiprogetto Svizzera ed estero
+Capodivisione
+Capocomparto
+Amministratori dati e superfici
+Capocomparto
+Stimatori
+Amministratori immobili
+Capocomparto
+Collaboratori dello Stato maggiore
+Responsabili delle opere e degli immobili
+Svizzera e Berna
 25
 
 120.4
 
+Unità organizzative
+
+– Gestione tecnica degli edifici
+
+– Servizio del giardinaggio
+federale
+– Gestione infrastrutturale
+degli edifici
+
 Sicurezza della Confederazione
 
-Allegato 216
-(art. 2 cpv. 2)
-
-Funzioni dell’esercito per le quali è necessario il controllo
-di sicurezza relativo alle persone
-(Stato: settembre 2001)
-
-1. Stato maggiore dell’esercito
-Formazioni
-
 Funzioni
 
-Tutte le frazioni dello stato maggiore dell’esercito
+Capo regione Svizzera
+Capo Centro prestazioni e sostituto
+Gestori edifici
+Collaboratori d’esercizio
+Capo Falegnameria e collaboratori
+Capocomparto
+Capo Sicurezza
+Capo automazione edifici (AEd)
+Amministratori chiusura edifici
+Tecnici sistemi di chiusura
+Capo Centro tecnico
+Tecnici specialisti
+Tecnici degli edifici
+Capo Servizio tecnico e collaboratori
+Capocomparto
+Giardinieri di piante da vaso
+Giardinieri paesaggisti
+Fioristi
+Capcomparto
+Responsabili per i ricevimenti ufficiali
+Collaboratori immobili di rappresentanza
+Portinai immobili di rappresentanza
+Responsabili bandiere
+Capo Pulizie
+Capo Centro di pulizia
+Ispettori delle pulizie
+Collaboratori Pulizia degli edifici
 
-Tutte
+Settore Logistica
 
-Tutte le formazioni QG
+Caposettore Logistica
+Controller Logistica
+Assistenti Logistica
 
-Tutte
+Divisione Acquisti
 
-2. Polizia militare (trp A)
-Formazioni
+Capodivisione
+Segretari
+Responsabili del processo
 
-Funzioni
-
-Stab MP Bat 1
-Tutte
-MP Stabskp 1, cp gren PM I/1, MP Gren Kp II/1, III/1, IV/1,
-MP Schutzkp V/1
-DPCF
-
-Tutte
-
-EM zo PM 1, Cp EM zo PM 1, Dét SSPM 10, Dét PM 11
-Stab MP Zo 2, Stabskp MP Zo 2, SDMP Det 20, MP Det 21
-Stab MP Zo 3, Stabskp MP Zo 3, SDMP Det 30,
-MP Det 31, 32, 33
-Stab MP Zo 4, Stabskp MP Zo 4, SDMP Det 40, MP Det 41
-
-Tutte
-
-3. Servizio militare delle ferrovie, Servizio della posta da campo (trp A)
-Formazioni
-
-Funzioni
-
-Stab Eisb Rgt 3, Stabskp Eisb Rgt 3
-
-Tutte
-
-Cp P campo
-
-Suff segr P campo
-
-16
+– Responsabili del processo
+Acquisti
+– Acquisti Informatica/
+Burotica
+– Acquisti Materiale d’ufficio
 
 26
 
-RU 2002 477
-
-120.4
+Capocomparto
+Acquirenti strategici
+Acquirenti operativi
+Collaboratori specialisti Acquisti
+Capocomparto
+Acquirenti strategici
+Acquirenti operativi
+Collaboratori specialisti Acquisti
 
 Controlli di sicurezza relativi alle persone
 
-4. Mobilitazione (trp A)
-Formazioni
+Unità organizzative
+
+120.4
 
 Funzioni
 
-SM pz mob, sett mob, cp mob
+– Acquisti Pubblicazioni
 
-Tutti gli uff,
-le guardie d’opera
-e le ord ufficio
+Capocomparto
+Acquirenti strategici
+Acquirenti operativi
+Collaboratori specialisti Acquisti
+– Centro di competenze per gli Capocomparto
+acquisti della Confederazione Giuristi
+Collaboratori specialisti
+Segretari
+Divisione Distribuzione
+– Responsabili del processo
+Distribuzione
+– Servizio clientela
 
-5. Formazioni d’allarme (trp A)
-Formazioni
+– Consulenza per l’editoria
+– Vendita Pubblicazioni
+– Vendita Materiale d’ufficio
 
-Funzioni
+– Gestione del materiale,
+Gestione dei magazzini
+– Trasporto, Smaltimento
 
-EM rgt inf 3
-EM bat inf 3, cp EM rgt inf 3, cp gren 3, cp lm ld 3,
-cp chass chars 3, cp rens 3, cp gren chars aérop 3
-EM bat aérop 1, cp EM aérop 1, cp interv aérop I/1, II/1,
-III/1, cp lm aérop IV/1
-EM gr eg L DCA 15, bttr EM eg L DCA 15,
-bttr eg L DCA I/15, II/15
+Capodivisione
+Responsabili del processo
+Capocomparto
+Collaboratori specialisti Smistamento
+Responsabili dell’applicazione SAP/SD
+Collaboratori specialisti Servizio clientela
+Collaboratori specialisti Cataloghi
+Capocomparto
+Consulenti per l’editoria
+Capocomparto
+Consulenti specialisti Vendita
+Collaboratori Vendita
+Capocomparto
+Amministratori Prodotti
+Consulenti Vendita
+Consulenti specialisti Vendita
+Capocomparto
+Capo Magazzino Fellerstrasse
+Capo Magazzino Schwarzenburgstrasse
+Collaboratori magazzini, Gestione dei magazzini
+Capo Trasporto, Smaltimento
+Conducenti di autoveicoli
 
-Tutti gli uff/
-suff sup
+Divisione Centro media della
+Confederazione
 
-Stab Inf Rgt 14
-Stab Inf Bat 14, Stabskp Inf Rgt 14, Gren Kp 14,
-Sch Mw Kp 14, Pzj Kp 14, Na Kp 14, Gt Sap Kp 14,
-Fest Pi Kp 14
-Stab Füs Ber Bat 28, Stabskp Füs Ber Bat 28,
-Füs Ber Kp I/28, II/28, PAL Ber Kp III/28,
-Sch Füs Ber Kp IV/28
-Stab L Flab Lwf Abt 14, L Flab Lwf Stabsbttr 14,
-L Flab Lwf Bttr I/14, II/14
+Capodivisione e collaboratori
 
-Tutti gli uff /
-suff sup
+Segreteria della Commissione
+federale delle banche
 
-Stab Flhf Rgt 4
-Stab Stabsbat Flhf Rgt 4, Stabskp Flhf Rgt 4, Flhf Si Kp 4,
-Pzj Kp 4, Flhf Na Kp 4, Flhf Fest Mw Kp 4
-Stab Flhf Bat 41, Flhf Stabskp 41, Flhf Füs Kp I/41, II/41,
-III/41, Flhf Ber Kp IV/41
-Stab Flhf Bat 42, Flhf Stabskp 42, Flhf Ber Kp I/42,
-Flhf Mw Kp II/42, Flhf Pz Gren Kp III/42, IV/42
-Stab Flhf Bat 43, Flhf Stabskp 43, Flhf Ber Kp I/43, II/43,
-Flhf Mw Kp III/43, Flhf Pz Gren Kp IV/43
-Stab L Flab Lwf Abt 16, L Flab Lwf Stabsbttr 16,
-L Flab Lwf Bttr I/16, II/16
+Presidente della Commissione delle banche
 
-Tutti gli uff /
-suff sup
+Controllo federale delle finanze Collaboratori
 
 27
 
@@ -1792,117 +1926,87 @@ suff sup
 
 Sicurezza della Confederazione
 
-Stab Kata Hi Rgt 1, Tech Kp Kata Hi Rgt 1
-EM bat ACC 1, cp EM ACC 1, cp sap ACC I/1,
-cp sauv ACC II/1, III/1, IV/1
-Stab Kata Hi Bat 2, Kata Hi Stabskp 2, Kata Hi Sap Kp I/2,
-Kata Hi Rttg Kp II/2, III/2, IV/2
-SM bat ACC 3, cp SM ACC 3, cp zap ACC I/3,
-cp salv ACC II/3, III/3, IV/3
-Stab Kata Hi Bat 4, Kata Hi Stabskp 4, Kata Hi Sap Kp I/4,
-Kata Hi Rttg Kp II/4, III/4, IV/4
-
-Tutti gli uff/
-suff sup
-
-6. Sanitari (trp A)
-Formazioni
+Dipartimento federale dell’economia
+Unità organizzative
 
 Funzioni
 
-Stab San Rgt 1
-Stab San Mat Abt 81, San Mat Kp I/81, II/81, III/81
-Stab San Mat Abt 82, San Mat Kp I/82, II/82, III/82
+SG DFE
 
-Tutte
+Capo del servizio diritto e sicurezza
+Capo dell’Organo d’esecuzione del servizio civile
 
-7. Giustizia militare
-Formazioni
+Segretariato di Stato
+dell’economia (Seco)
+
+Capo della Direzione del lavoro
+Capo del Centro di prestazioni del commercio
+mondiale
+Capo della Strategia e coordinazione
+Relazioni economiche bilaterali
+Capo del Settore della politica in materia di
+controllo delle esportazioni e sanzioni
+Capo del Settore dei controlli delle
+esportazioni/prodotti industriali
+Capo del Settore dei controlli delle
+esportazioni/materiale bellico
+
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia
+e delle comunicazioni
+Unità organizzative
 
 Funzioni
 
-SM UC
-Trib div 1–1217
-TMC, trib mil appello
+Servizio per compiti speciali
+(SG DATEC)
 
-Tutte
+Capo del Servizio per compiti speciali
+Collaboratori specialisti della centrale
+Collaboratori specialisti dei servizi di controllo
+regionale
 
-8. SM delle Grandi Unità, formazioni di SM delle Grandi Unità
-Formazioni
+Ufficio federale dell’energia
 
-Funzioni
+Quadri dell’UFE Berna
+Collaboratori Servizio del personale, Servizio
+delle finanze, Informatica, Sezione Energia
+nucleare e Servizio di assistenza Energia nucleare
+Quadri della Divisione principale per la sicurezza
+degli impianti nucleari (DSN)
 
-SM CA, SM div, SM br
-Fo SM CA, div, br
-(eccetto fanfara e cp S br bl)
-
-Tutte
-
-17
+Ufficio federale dell’ambiente,
+delle foreste e del paesaggio
+Sezione Paesaggio e infrastrutture Caposezione e collaboratori scientifici
+Sezione Sicurezza degli impianti Caposezione e collaboratori scientifici
+Sezione Radiazioni non ionizzanti Caposezione e collaboratori scientifici
+Ufficio federale dell’aviazione
+civile
 
 28
 
-Attualmente: "TM 1-8"
-
-120.4
+Collaboratori UFAC per le questioni di sicurezza
 
 Controlli di sicurezza relativi alle persone
 
-9. Trasmissioni
-Formazioni
+120.4
 
-Funzioni
+3. Servizi del Parlamento
+Segretario generale, segretario generale supplente e segretario generale supplente
+con funzione di segretario del Consiglio degli Stati
+Collaboratori della Segreteria delle Commissioni della gestione e della Delegazione
+delle commissioni della gestione delle Camere federali
+Collaboratori della Segreteria della vigilanza parlamentare sulle finanze e il transito
+alpino
+Collaboratori della Segreteria delle Commissioni della politica di sicurezza
+Collaboratori del Servizio informatica e nuove tecnologie
+Collaboratori del Servizio sicurezza e infrastrutture
 
-Tutti i militari incorporati nelle truppe di trasmissione
-
-10. Servizio territoriale
-Formazioni
-
-Funzioni
-
-SM rgt ter, SM cdo città
-Cp SM rgt ter, cp SM cdo città (eccetto sez lab AC,
-sez assist, sez fanfara)
-
-Tutte
-
-10.1 Fanteria
-Formazioni
-
-Funzioni
-
-Bat fuc/car (nel rgt ter)
-Cp SM tipo A/B/C/D: sez espl/info
-
-Tutte
-
-11. Corpo della guardia delle fortificazioni
-Formazioni
-
-Funzioni
-
-Cdo CGF
-
-Tutti i militari
-obbligati a prestare
-servizio
-
-Reg CGF
-
-Tutte
-
-12. Formazioni da fortezza
-Formazioni
-
-Funzioni
-
-Formazioni da fortezza
-
-Tutti gli uff/suff sup
-
-cp eser dei rgt fort
-
-Tutte
+4. Funzioni soggette al controllo in virtù di convenzioni internazionali
+Oltre che per le funzioni elencate sopra, sono necessari controlli di sicurezza anche
+per altre funzioni quando tali controlli sono previsti da convenzioni internazionali
+sulla protezione delle informazioni o da altri accordi internazionali. Ciò può essere il
+caso ad esempio quando la persona interessata deve poter accedere, all’estero, a
+informazioni classificate o a zone militari vietate.
 
 29
 
@@ -1910,106 +2014,227 @@ Tutte
 
 Sicurezza della Confederazione
 
-13. Sostegno
+Allegato 218
+(art. 2 cpv. 2)
+
+Funzioni dell’esercito per le quali è necessario il controllo
+di sicurezza relativo alle persone
+(Stato: aprile 2005)
+
+1. Quartiere generale dell’esercito (QG Es)
 Formazioni
 
 Funzioni
 
-SM rgt sostg, SM bat sostg; cp SM bat sostg, cp SM sostg
-Cp carb
-Cp mun
+Tutte le frazioni dello stato maggiore dell’esercito
+e i rispettivi distaccamenti d’esercizio
 
 Tutte
 
-13.1 Truppe del materiale
+2. Stati maggiori di comando (SM cdo)
 Formazioni
 
 Funzioni
 
-Cp sostg mat tipo A, B
-Cp rip mat
+SM cdt FT, SM FT, SM impg FT, SM cdo istr FT
 
 Tutte
 
-14. Forze aeree
+SM cdt FA, SM FA, SM impg FA, SM cdo istr FA
+
+Tutte
+
+Stato maggiore BLEs
+
+Tutte
+
+Stato maggiore BAC
+
+Tutte
+
+SM ISQ, SM SC, SM SSMG,
+SM MILAK, SM SSPE, SM CAT
+
+Tutte
+
+SM reg ter, SM br, SM FOA
+
+Tutte
+
+3. Artiglieria (art)
 Formazioni
 
 Funzioni
 
-Br av 31 (senza Dro Abt 7)
+Gr art fort
 
 Tutte
 
-Dro Abt 7
-
-Tutti gli uff/suff sup
-nonché tutti i suff/sdt
-delle sez impg
-
-Br aerod 32
-(eccetto suff/sdt bat fuc FA e cp G av nonché fanfara)
-
-Tutte
-
-Br DCA 33: unicamente rgt mob mis DCA 9
-
-Tutte
-
-Br infm 34
-
-Tutte
-
-S man FA 35
-
-Tutte
-
-Gr mis L DCA
-
-Tutti gli uff/suff sup
-nonché sdt mis e suff
-mis
+18
 
 30
+
+Nuovo testo giusta il n. II dell’O del 7 set. 2005 (RU 2005 4571).
 
 120.4
 
 Controlli di sicurezza relativi alle persone
 
-15. Riserva di personale art. 21a OOE/ art. 22 OOE-DDPS
+4. Truppe d’aviazione (trp av)
 Formazioni
 
 Funzioni
 
-Conformemente alle tabelle degli effettivi regolamentari della Uff ris pers SM GU
-riserva di personale o secondo l’organo che assegna il
-compito/che convoca
+Tutte
 
-16. Tutte le Armi, i servizi ausiliari, la riserva di personale e gli SM
-del Consiglio federale
-Inoltre
+Tutti i suff sup e uff
+
+FOA av (senza cp zap aerod), FOA aiuto cond FA
+
+Tutte
+
+5. Truppe di difesa contraerea (trp DCA)
+Formazioni
 
 Funzioni
 
-a. Reclutamento
-Persone soggette all’obbligo di leva che entrano in consi-derazione per l’incorporazione / l’istruzione in una formazione o funzione di questo elenco (conformemente
-al pertinente articolo)
-OCSP: art. 10b, 10d, 11b, 11c, 11d, 11e, 11f, 11g, 11h
-b. Perfezionamento (esclusivamente in relazione con l’art. 5 OCSP)
-Militari previsti per un perfezionamento militare (conformemente al pertinente
-articolo)
-OCSP: art. 10c, 11i, 11j
-c. Cdt, sost cdt, aiut e uff info di tutti i livelli nonché uff SMG
-Tutte (conformemente al pertinente articolo)
-OCSP: art. 10b, 10d, 11b, 11c, 11d, 11e, 11f, 11g, 11h
-d. Titolari di una funzione non figuranti nell’elenco
-Titolari di una funzione non figuranti in questo elenco e che ciononostante sono
-soggetti al controllo sulla base degli articoli 10 o 11 OCSP (conformemente al pertinente articolo)
-OCSP: art. 10b, 10d, 11b, 11c, 11d, 11e, 11f, 11g, 11h
+Tutte
+
+Tutte
+
+FOA DCA
+
+Tutte
+
+6. Truppe dell’aiuto alla condotta (trp aiuto cond)
+Formazioni
+
+Funzioni
+
+Bat QG
+
+Tutte
+
+Bat aiuto cond (senza cp scagl cdo)
+
+Tutte
+
+Bat CGE
+
+Tutte
+
+7. Truppe di trasmissione (trp trm)
+Formazioni
+
+Funzioni
+
+Tutte
+
+Tutte
+
+8. Truppe della logistica (trp log)
+Formazioni
+
+Funzioni
+
+Bat log
+
+Tutte
+
+Bat infra
+
+Tutte
 
 31
 
 120.4
 
+Sicurezza della Confederazione
+
+9. Truppe sanitarie (trp san)
+Formazioni
+
+Funzioni
+
+Bat log san
+
+Tutte
+
+10. Truppe della sicurezza militare (trp sic mil)
+Formazioni
+
+Funzioni
+
+Sic mil
+
+Tutte
+
+11. Truppe di difesa ABC (trp difesa ABC)
+Formazioni
+
+Funzioni
+
+Bat ABC
+
+Tutte
+
+12. Giustizia militare (GM)
+Formazioni
+
+Funzioni
+
+SM UUC
+
+Tutte
+
+TMC
+
+Tutte
+
+TMA
+
+Tutte
+
+Trib mil
+
+Tutte
+
+13. Tutte le Armi, i servizi ausiliari, l’«Istruzione e supporto»
+e gli SM del Consiglio federale
+Ulteriori funzioni
+
+a. Reclutamento
+Persone soggette all’obbligo di leva che entrano in considerazione per
+l’incorporazione / l’istruzione in una formazione o funzione di questo elenco
+(conformemente alla pertinente lettera)
+OCSP: art. 10 lett. b e d
+
 32
+
+Controlli di sicurezza relativi alle persone
+
+120.4
+
+Ulteriori funzioni
+
+b. Perfezionamento (esclusivamente in relazione con l’art. 5 OCSP)
+Militari previsti per un perfezionamento militare a suff sup o uff se, in ragione della
+loro funzione, hanno accesso a informazioni, materiali o impianti classificati
+(conformemente alla pertinente lettera)
+OCSP: art. 11 lett. i e j
+c. Cdt, sost cdt, capo impg, aiut e uff info di tutti i livelli nonché uff SMG
+Tutte (conformemente al pertinente articolo)
+OCSP: art. 10 lett. b e d, 11 lett. b - h
+d. Titolari di una funzione non figuranti nell’elenco
+Titolari di una funzione non figuranti in questo elenco e che ciononostante sono
+soggetti al controllo sulla base degli articoli 10 o 11 OCSP (conformemente al
+pertinente articolo)
+OCSP: art. 10 lett. b e d, 11 lett. b - h
+
+33
+
+120.4
+
+34
 
 Sicurezza della Confederazione
