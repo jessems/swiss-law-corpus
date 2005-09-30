@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050901-de-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20051001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 6. September 2005)
+vom 7. Dezember 1998 (Stand am 4. Oktober 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -667,15 +667,15 @@ und fett gedruckt
 Fassung gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628). Bereinigt gemäss
 Ziff. I der V vom 13. Dez. 1999 (AS 1999 3622), Ziff. II Abs. 1 der V des BLW vom
 1. Nov. 2000 (AS 2000 2838), Anhang Ziff. 14 der V vom 3. Juli 2001 (AS 2001 2091),
-Ziff. I der V vom 8. März 2002 (AS 2002 1482), vom 26. Juni 2002 (AS 2002 2506), Ziff.
-I der V des BLW vom 23. Sept. 2002 (AS 2002 3122), Ziff. II der V vom 16. Okt. 2002
-(AS 2002 3486), Anhang Ziff. 6 der V vom 26. Febr. 2003 (AS 2003 529), Ziff. II 1 der
-V vom 26. Nov. 2003 (AS 2003 5397), Ziff. II Abs. 1 der V vom 23. Juni 2004 (AS 2004
-3055), Ziff. I 1 der V vom 10. Nov. 2004 (AS 2004 5473), Anhang Ziff. 5 der V vom
-22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und
-weitere Erlasse im Zusammenhang mit Abkommen vom 26. Okt. 2004 zwischen der
-Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503)
-und Ziff. I der V des BLW vom 23. Aug. 2005 (AS 2005 4429).
+Ziff. I der V vom 8. März 2002 (AS 2002 1482), vom 26. Juni 2002 (AS 2002 2506),
+Ziff. I der V des BLW vom 23. Sept. 2002 (AS 2002 3122), Ziff. II der V vom
+16. Okt. 2002 (AS 2002 3486), Anhang Ziff. 6 der V vom 26. Febr. 2003 (AS 2003 529),
+Ziff. II 1 der V vom 26. Nov. 2003 (AS 2003 5397), Ziff. II Abs. 1 der V vom
+23. Juni 2004 (AS 2004 3055), Ziff. I 1 der V vom 10. Nov. 2004 (AS 2004 5473),
+Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang
+zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom
+26. Okt. 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. I der V vom 10. Juni 2005 (AS 2005 2533) und Ziff. I
+der V des BLW vom 22. Sept. 2005 (AS 2005 4667).
 
 12
 
@@ -1829,17 +1829,17 @@ Tarif-Nr. Zollansatz
 
 16.00
 15.00
-22.00
+20.00 *
 4.85
-22.00
+20.00 *
 0.35
-2.10
-21.00
+1.90 *
+19.00 *
 4.85
-21.00
+19.00 *
 0.35
-2.10
-22.00
+1.90 *
+20.00 *
 4.85
 9.00
 9.00
@@ -1851,17 +1851,17 @@ Tarif-Nr. Zollansatz
 0.95
 51.00
 0.95
-3.25
+2.75 *
 45.90
 7.00
 14.00
-17.00 *
+13.00 *
 0.35
 0.95
 28.35
 25.00
-31.00 *
-10.00 *
+31.00
+10.00
 
 Tarif-Nr. Zollansatz
 [1]
@@ -1903,18 +1903,18 @@ Tarif-Nr. Zollansatz
 1102.3021
 
 14.00
-22.00
-2.20
-22.00
+20.00 *
+2.00 *
+20.00 *
 4.85
-21.00
+19.00 *
 1.25
-2.10
-21.00
+1.90 *
+19.00 *
 4.85
-21.00
+19.00 *
 0.35
-2.20
+2.00 *
 19.00
 9.65
 6.90
@@ -1922,21 +1922,21 @@ Tarif-Nr. Zollansatz
 14.00
 23.00
 23.00
-26.00 *
-11.00
-22.00
-2.35
+26.00
+10.00 *
+20.00 *
+2.00 *
 49.00
-18.00
+21.00 *
 0.95
 3.35
-0.50 *
+0.40 *
 0.95
 16.00
 28.00
 0.75
-28.00 *
-10.00 *
+28.00
+10.00
 
 Tarif-Nr. Zollansatz
 [1]
@@ -1978,17 +1978,17 @@ Tarif-Nr. Zollansatz
 1102.9012
 
 0.00
-18.00
+21.00 *
 1.25
-2.20
-21.00
+2.00 *
+19.00 *
 4.85
-21.00
+19.00 *
 1.25
-2.10
-21.00
+1.90 *
+19.00 *
 4.85
-21.00
+19.00 *
 0.35
 18.00
 12.00
@@ -1997,20 +1997,20 @@ Tarif-Nr. Zollansatz
 1.00
 2.30
 2.30
-2.60 *
-0.65
-3.30
+2.60
+0.60 *
+3.00 *
 45.90
 0.85
-1.80
+2.10 *
 8.00
-7.00 *
+7.00
 0.95
 3.00
 0.50
 2.80
 28.00
-20.00
+23.00 *
 31.00
 
 Tarif-Nr. Zollansatz
@@ -2053,18 +2053,18 @@ Tarif-Nr. Zollansatz
 1102.9021
 
 15.00
-18.00
-22.00
+21.00 *
+20.00 *
 0.35
-2.10
-21.00
+1.90 *
+19.00 *
 4.85
-21.00
+19.00 *
 1.25
-2.10
-21.00
+1.90 *
+19.00 *
 4.85
-22.00
+20.00 *
 16.00
 9.65
 6.90
@@ -2073,10 +2073,10 @@ Tarif-Nr. Zollansatz
 46.00
 61.00
 56.50
-5.05
+4.60 *
 48.00
-13.00
-4.50
+11.00 *
+5.25 *
 0.95
 3.35
 0.95
@@ -2085,7 +2085,7 @@ Tarif-Nr. Zollansatz
 62.00
 0.95
 25.00
-20.00
+23.00 *
 30.00
 
 916.01
@@ -2154,13 +2154,13 @@ Tarif-Nr. Zollansatz
 
 30.00
 28.00
-32.00 *
-11.00 *
+32.00
+11.00
 28.00
 33.00
 28.00
 37.00
-23.00
+26.00 *
 8.00
 33.00
 96.65
@@ -2185,9 +2185,9 @@ Tarif-Nr. Zollansatz
 0.10
 0.10
 53.60
-1.10
-1.10
-60.20
+0.10 *
+0.10 *
+59.10 *
 1.25
 1.25
 21.80
@@ -2207,7 +2207,7 @@ Tarif-Nr. Zollansatz
 16.00
 13.00
 0.00
-1.25
+0.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2297,14 +2297,14 @@ Tarif-Nr. Zollansatz
 0.00
 0.10
 53.60
-13.00
+11.00 *
 0.10
 53.60
-13.00
+11.00 *
 0.10
-60.00
+59.10 *
 9.00
-1.10
+0.10 *
 62.20
 5.00
 0.10
@@ -2323,8 +2323,8 @@ Tarif-Nr. Zollansatz
 4.00
 17.00
 9.00
-19.00
-2.00
+15.00 *
+0.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2387,15 +2387,15 @@ Tarif-Nr. Zollansatz
 1502.0019
 
 28.00
-23.00
-26.00
+26.00 *
+24.00 *
 33.00
-32.00 *
-29.00
-30.00
-29.00
+32.00
+27.00 *
+28.00 *
+27.00 *
 27.00
-30.00
+28.00 *
 74.10
 33.00
 16.00
@@ -2419,9 +2419,9 @@ Tarif-Nr. Zollansatz
 46.35
 0.10
 0.10
-51.25
-1.20
-1.20
+50.25 *
+0.10 *
+0.10 *
 55.05
 0.10
 0.10
@@ -2441,7 +2441,7 @@ Tarif-Nr. Zollansatz
 0.00
 9.00
 0.00
-21.00
+15.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2515,10 +2515,10 @@ Tarif-Nr. Zollansatz
 10.35
 42.85
 10.35
-24.00
+22.00 *
 23.00
 25.00
-1.00 *
+0.00 *
 0.00
 5.00
 6.00
@@ -2536,8 +2536,8 @@ Tarif-Nr. Zollansatz
 0.10
 60.80
 3.00
-1.00
-67.45
+0.10 *
+66.45 *
 8.00
 1.15
 29.00
@@ -2557,7 +2557,7 @@ Tarif-Nr. Zollansatz
 12.00
 6.00
 6.00
-19.00
+15.00 *
 19.00
 
 23
@@ -2617,11 +2617,11 @@ Tarif-Nr. Zollansatz
 17.00
 17.00
 0.00
-12.00
-6.00 *
+14.00 *
+6.00
 8.00
 16.00
-11.00
+13.00 *
 20.00
 28.00
 
@@ -2660,7 +2660,7 @@ Tarif-Nr. Zollansatz
 7.50
 41.00
 19.00
-1.00
+0.00 *
 26.00
 0.00
 27.00
@@ -2677,7 +2677,7 @@ Tarif-Nr. Zollansatz
 17.00
 21.00
 11.00
-15.00
+13.00 *
 15.00
 9.00
 20.00
@@ -2778,14 +2778,14 @@ Tarif-Nr. Zollansatz
 31.00
 0.00
 19.00
-8.00
+6.00 *
 0.00
 15.00
 0.00
 0.00
 0.00
 0.00
-26.00
+21.00 *
 15.00
 0.00
 0.00
@@ -2793,11 +2793,11 @@ Tarif-Nr. Zollansatz
 0.00
 17.00
 17.00
-14.00
+16.00 *
 1.00
 12.00
 2.00
-13.00 *
+16.00 *
 172.00
 22.00
 14.00
@@ -2964,7 +2964,6 @@ Tarifnummer
 1207. 9927
 1207. 9929
 1207. 9998
-1207. 9999
 
 Zollansatz
 je 100 kg
@@ -3037,9 +3036,7 @@ GEB nur für Saatgut erforderlich
 –.10
 –.10
 –.10
-–.10
 
-Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
@@ -3068,6 +3065,7 @@ Keine GEB erforderlich
 
 Tarifnummer
 
+1207. 9999
 1212. 9190
 1212. 9919
 
@@ -3079,11 +3077,13 @@ brutto
 [1]
 (Fr.)
 
+–.10
 frei
 frei
 
 Ergänzender Text
 
+Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
 
@@ -3435,7 +3435,6 @@ Zollansatz
 je 100 kg
 brutto
 [1]
-(Fr.)
 
 1701. 1100
 1200
@@ -3458,10 +3457,10 @@ brutto
 9034
 9038
 
-49.00
-49.00
+51.00
+51.00
 18.70
-49.00
+51.00
 14.00
 61.00
 18.70
@@ -3469,18 +3468,20 @@ brutto
 10.00
 61.00
 39.00
-49.00
-27.70
+51.00
+29.70
 18.70
 18.70
 18.70
-30.75
-16.20
+32.10
+17.55
 10.00
 10.00
 
 Ergänzender Text
 
+(Fr.)
+
 Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
@@ -3495,8 +3496,8 @@ Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
 
-[1] Vom Generaltarif abweichende Zollansätze sind
-kursiv und fett gedruckt
+[1] Vom Generaltarif abweichende Zollansätze sind kursiv
+und fett gedruckt
 
 18. Marktordnung Wein, Traubensaft und -most
 Tarifnummer
@@ -3938,6 +3939,9 @@ Mischungen mehr als 40 % ganze Pflaumen und gesamthaft
 nicht mehr als 20 % Aprikosen und/oder Kernobst enthaltend
 Andere, Früchte der Nr. 0813.4081 bis 0813.4099 enthaltend
 
+42.00
+54.00
+
 9011
 
 Kaffeeschalen und -häutchen
@@ -4075,8 +4079,6 @@ Warenbezeichnung
 916.01
 
 54.00
-54.00
-42.00
 54.00
 
 33
@@ -5146,15 +5148,16 @@ Bereinigt gemäss Art. 8 der V des BLW vom 30. März 1999 über die Buttereinfuh
 (SR 916.357.1), Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628), Ziff. I der V des BLW
 vom 18. Sept. 2000 (AS 2000 2378), vom 17. Okt. 2000 (AS 2000 2580), vom
 6. Nov. 2000 (AS 2000 2926), Ziff. I Abs. 2 der V vom 10. Jan. 2001 (AS 2001 299),
-Ziff. I der V vom 18. Mai 2001 (AS 2001 1474), Anhang Ziff. 4 der V vom 3. Juli 2001
-(AS 2001 2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001 (AS 2001 2583), der V vom
-8. März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789), Ziff. II
-der V vom 16. Okt. 2002 (AS 2002 3486), Ziff. II 1 der V vom 26. Nov. 2003
-(AS 2003 5397), Ziff. I der V des EVD vom 2. Nov. 2004 (AS 2004 4573) und Anhang
-Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom 26. Oktober 2004
-zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse
-(AS 2005 503) und Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Aug. 2005
-(AS 2005 2533).
+Ziff. I der V vom 18. Mai 2001 (AS 2001 1474), Anhang Ziff. 14 der V vom 3. Juli 2001
+(AS 2001 2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001 (AS 2001 2583), Ziff. I der V
+vom 8. März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789),
+Ziff. I der V des BLW vom 14. Okt. 2002 (AS 2002 3353), Ziff. II der V vom
+16. Okt. 2002 (AS 2002 3486), Ziff. II Abs. 1 der V vom 26. Nov. 2003 (AS 2003 5397),
+Ziff. I der V des EVD vom 2. Nov. 2004 (AS 2004 4573), Anhang Ziff. 5 der V vom
+22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und
+weitere Erlasse im Zusammenhang mit Abkommen vom 26. Oktober 2004 zwischen der
+Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503)
+und Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2533).
 
 916.01
 
@@ -5469,6 +5472,7 @@ der folgenden Tarifnummern:
 2091
 3011
 3091
+[c] im Sinne einer Mindestmenge
 
 2000
 [a]
@@ -5506,7 +5510,6 @@ Zollkontingentes
 
 05.713
 
-[c] im Sinne einer Mindestmenge
 davon Rest:
 
 0201. 2091
@@ -5590,6 +5593,7 @@ Geflügel
 2781
 2791
 3211
+3291
 
 583
 
@@ -5626,7 +5630,6 @@ Zollkontingentes
 vom Schwein, inkl. Pâté, Fleischgranulat zur Suppenherstellung und
 Schlachschweine (Freizonen)
 
-3291
 3311
 3391
 3511
@@ -6612,6 +6615,12 @@ Ernährung
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 
+54
+
+916.01
+
+Agrareinfuhrverordnung
+
 13. Marktordnung Wein, Traubensaft und -most
 Nummer des
 Zollkontingentes
@@ -6619,6 +6628,10 @@ Zollkontingentes
 Erzeugnis
 
 Tarifnummer(n)
+
+Umfang des
+Zollkontingentes (hl)
+[1]
 
 22
 
@@ -6631,28 +6644,7 @@ Traubensaft
 2202. 9018
 9041
 
-Umfang des
-Zollkontingentes (hl)
-[1]
-
-54
-
 [2]
-
-916.01
-
-Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingentes
-
-Erzeugnis
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes (hl)
-[1]
 
 23, 24 und 25
 (ab 1.1.2001)
