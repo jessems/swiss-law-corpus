@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Loi du 13 décembre 2002 sur l'Assemblée fédérale (Loi sur le Parlement, LParl)"
 short: "LParl"
 lang: "fr"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20050901-fr-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20051001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’Assemblée fédérale
 171.10
 
 (Loi sur le Parlement, LParl)
-du 13 décembre 2002 (Etat le 23 août 2005)
+du 13 décembre 2002 (Etat le 27 septembre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 164, al. 1, let. g, de la Constitution1,
@@ -464,8 +464,8 @@ Procédure applicable à la délivrance de l’autorisation
 2 L’autorisation de lever le secret des postes et des télécommunications ne peut être
 
 accordée avant que l’autorité compétente ait ordonné la surveillance conformément
-à l’art. 7 de la loi fédérale du 6 octobre 2000 sur la surveillance des postes et des
-télécommunications7.
+à l’art. 7 de la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance
+par poste et télécommunication7.
 Art. 20
 
 Garantie de participation aux sessions
@@ -653,7 +653,8 @@ fixent les objectifs à atteindre, les principes ou critères à respecter ou le
 prévoir.
 3 Les arrêtés de principe et de planification sont pris sous la forme d’un arrêté fédé-
 
-ral simple. S’ils sont de portée majeure, ils peuvent être pris sous la forme d’un arrêté fédéral.
+ral simple. S’ils sont de portée majeure, ils peuvent être pris sous la forme d’un
+arrêté fédéral.
 4 Si le Conseil fédéral s’écarte d’un mandat ou d’un arrêté de principe et de planifi-
 
 cation, il doit en exposer les motifs.
@@ -1173,7 +1174,7 @@ Loi sur le Parlement
 
 171.10
 
-4 Elle fait rapport aux Commissions de gestion et lui soumet ses propositions.
+4 Elle fait rapport aux Commissions de gestion et leur soumet ses propositions.
 5 Elle prend ses décisions à la majorité des votants.
 
 Section 4
@@ -1377,7 +1378,8 @@ de relations internationales;
 
 g.
 
-sous réserve des attributions organes des conseils, d’assumer toutes les autres tâches relevant de l’administration du Parlement.
+sous réserve des attributions organes des conseils, d’assumer toutes les
+autres tâches relevant de l’administration du Parlement.
 
 Art. 65
 
@@ -3005,8 +3007,9 @@ Droit à l’information des commissions de surveillance
 veillance ont le droit d’interroger directement tous services, autorités ou personnes
 assumant des tâches pour le compte de la Confédération et d’obtenir qu’ils leurs
 remettent tous documents dont elles ont besoin.
+2 Dans la mesure où l’exercice de leurs attributions en matière de haute surveillance
 
-15
+l’exige, les commissions de surveillance peuvent également demander à des person15
 
 44
 
@@ -3018,9 +3021,7 @@ Loi sur le Parlement
 
 171.10
 
-2 Dans la mesure où l’exercice de leurs attributions en matière de haute surveillance
-
-l’exige, les commissions de surveillance peuvent également demander à des personnes ou des services extérieurs à l’administration fédérale qu’ils leur fournissent des
+nes ou des services extérieurs à l’administration fédérale qu’ils leur fournissent des
 renseignements ou des documents. L’art. 42 de la loi fédérale de procédure civile
 fédérale du 4 décembre 194716 relatif au droit de refuser de témoigner est applicable
 par analogie.
@@ -3473,6 +3474,13 @@ l’ancien droit.
 parlementaire)
 Les art. 163 à 171 ne sont applicables qu’aux commissions instituées après l’entrée
 en vigueur de la présente loi.
+5.23 Disposition transitoire concernant l’art. 40a (Commission judiciaire)
+1 La commission judiciaire est chargée de la constitution initiale des cours du Tribu-
+
+nal administratif fédéral.
+2 Lors de la constitution des cours, elle tient compte des compétences des juges et de
+
+la représentation des langues officielles.
 Art. 174
 
 Entrée en vigueur
@@ -3482,15 +3490,20 @@ Entrée en vigueur
 3 Les art. 14, 15 et 61 entrent en vigueur le premier jour de la session qui suit le
 
 premier renouvellement intégral du Conseil national intervenant après l’entrée en
-vigueur de la présente loi23. Simultanément, l’art. 18 de la loi fédérale du 17 décembre 1976 sur les droits politiques24 (annexe ch. II 1) est abrogé.
-Date de l’entrée en vigueur: 1er décembre 200325
+vigueur de la présente loi24. Simultanément, l’art. 18 de la loi fédérale du 17 décembre 1976 sur les droits politiques25 (annexe ch. II 1) est abrogé.
+Date de l’entrée en vigueur: 1er décembre 200326
 
 23
+
 24
 25
+26
 
 52
 
+Introduit par l’art. 5 ch. 1 de la LF du 18 mars 2005 concernant la mise en place du
+Tribunal administratif fédéral, en vigueur du 1er oct. 2005 jusqu’à l’entrée en vigueur
+de la loi du 17 juin 2005 sur le Tribunal administratif fédéral (RS 173.30).
 Premier jour de la session d’hiver 2007.
 RS 161.1
 A de la Conférence de coordination de l’Ass. féd. du 16 sept. 2003 (RO 2003 3593).
@@ -3506,36 +3519,36 @@ I
 Sont abrogés:
 1.
 
-La loi du 26 mars 1934 sur les garanties politiques26.
+La loi du 26 mars 1934 sur les garanties politiques27.
 
 2.
 
-Le décret de l’Assemblée fédérale du 15 novembre 1848 concernant le serment à prêter par les autorités supérieures de la Confédération27.
+Le décret de l’Assemblée fédérale du 15 novembre 1848 concernant le serment à prêter par les autorités supérieures de la Confédération28.
 
 3.
 
-La loi du 23 mars 1962 sur les rapports entre les conseils28. L’art. 8septies
+La loi du 23 mars 1962 sur les rapports entre les conseils29. L’art. 8septies
 reste en vigueur jusqu’à l’entrée en vigueur de l’art. 61 de la loi sur le Parlement (art. 174, al. 3).
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-1. Loi fédérale du 17 décembre 1976 sur les droits politiques29
+1. Loi fédérale du 17 décembre 1976 sur les droits politiques30
 Art. 18
 Abrogé
 Art. 59
 ...
 
-2. Loi du 14 mars 1958 sur la responsabilité30
+2. Loi du 14 mars 1958 sur la responsabilité31
 Art. 1, al. 1, let. a
 Abrogée
 Art. 2, al. 2
 ...
-26
 27
 28
 29
 30
+31
 
 [RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe
 ch. 1 414, 2003 2133 annexe ch. 3]
@@ -3557,7 +3570,7 @@ Art. 14, al. 1, 3 et 4
 ...
 
 3. Loi du 21 mars 1997 sur l’organisation du gouvernement et
-de l’administration31
+de l’administration32
 Art. 7a
 ...
 Art. 48a
@@ -3577,7 +3590,7 @@ Titre précédant l’art. 62f
 Art. 62f
 ...
 
-31
+32
 
 54
 
@@ -3587,13 +3600,13 @@ RS 172.010. Les modifications mentionnées ci-dessous sont insérées dans ladit
 
 Loi sur le Parlement
 
-4. Loi fédérale d’organisation judiciaire du 16 décembre 194332,
-loi sur le Tribunal fédéral33 et loi du 4 octobre 2002
-sur le Tribunal pénal fédéral34
-a. Loi fédérale d’organisation judiciaire du 16 décembre 194335
+4. Loi fédérale d’organisation judiciaire du 16 décembre 194333,
+loi sur le Tribunal fédéral34 et loi du 4 octobre 2002
+sur le Tribunal pénal fédéral35
+a. Loi fédérale d’organisation judiciaire du 16 décembre 194336
 Art. 5a
 ...
-b. Si le projet de loi sur le Tribunal fédéral36 prévu par le projet de révision totale
+b. Si le projet de loi sur le Tribunal fédéral37 prévu par le projet de révision totale
 de l’organisation judiciaire remplace la loi fédérale d’organisation judiciaire du
 16 décembre 1943, la loi sur le Tribunal fédéral est complétée par l’art. 10a suivant:
 Art. 10a
@@ -3608,20 +3621,19 @@ donné son autorisation.
 
 grant délit, est réservée. L’autorité qui ordonne l’arrestation doit, dans les 24 heures,
 requérir directement l’autorisation de la cour plénière, à moins que la personne n’y
-ait consenti par écrit37.
+ait consenti par écrit38.
 3 La personne qui, au moment d’entamer son mandat, fait l’objet d’une procédure
 
 pénale pour un acte visé à l’al. 1, a le droit de demander à la cour plénière de se prononcer contre la poursuite de la détention qui a été ordonnée et contre les citations à
-comparaître à des audiences. Sa requête n’a pas d’effet suspensif38.
+comparaître à des audiences. Sa requête n’a pas d’effet suspensif39.
 4 L’immunité ne peut être invoquée contre un jugement qui est entré en force et qui
 
 prévoit une peine privative de liberté dont l’exécution a été ordonnée avant le début
-du mandat39.
+du mandat40.
 5 Si le consentement pour la poursuite pénale d’un membre du Tribunal fédéral est
 
-refusé, l’autorité de poursuite pénale peut faire recours auprès de l’Assemblée fédérale dans les dix jours40.
+refusé, l’autorité de poursuite pénale peut faire recours auprès de l’Assemblée fédérale dans les dix jours41.
 
-32
 33
 34
 35
@@ -3630,6 +3642,7 @@ refusé, l’autorité de poursuite pénale peut faire recours auprès de l’As
 38
 39
 40
+41
 
 RS 173.110
 FF 2001 4281
@@ -3651,33 +3664,33 @@ Correspond à l’art. 5a, al. 2, de la LF d’organisation judiciaire du 16 dé
 
 Assemblée fédérale
 
-c. Loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral41
+c. Loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral42
 Art. 11a
 ...
 
-5. Code pénal suisse42
+5. Code pénal suisse43
 Art. 340, ch. 1, par. 1
 ...
 
-6. Procédure pénale militaire du 23 mars 197943
+6. Procédure pénale militaire du 23 mars 197944
 Art. 15a
 ...
 
-7. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération44
+7. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération45
 Art. 23, al. 2 à 4
 Abrogés
 Art. 27
 ...
 
-8. Loi fédérale du 21 juin 1932 sur l’alcool45
+8. Loi fédérale du 21 juin 1932 sur l’alcool46
 Art. 71, al. 3
 ...
 
-41
 42
 43
 44
 45
+46
 
 56
 
@@ -3691,11 +3704,11 @@ Loi sur le Parlement
 
 171.10
 
-9. Arrêté du 4 octobre 1991 sur le transit alpin46
+9. Arrêté du 4 octobre 1991 sur le transit alpin47
 Art. 20, al. 3, 2e phrase
 ...
 
-46
+47
 
 RS 742.104. La modification mentionnée ci-dessous est insérée dans ledit arrêté.
 
