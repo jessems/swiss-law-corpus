@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Verkehrsregelnverordnung vom 13. November 1962 (VRV)"
 short: "VRV"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20050201-de-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20051001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verkehrsregelnverordnung
 741.11
 
 (VRV)1
-vom 13. November 1962 (Stand am 21. Dezember 2004)
+vom 13. November 1962 (Stand am 23. August 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 55 Absatz 7 Buchstabe a, 57 und 106 Absatz 1
@@ -62,7 +62,7 @@ Fassung gemäss Ziff. I der V vom 28. April 2004, in Kraft seit 1. Jan. 2005
 Gemäss Ziff. I der V vom 15. Mai 2002 (AS 2002 1931) wurden im ganzen Erlass die
 Randtitel in Sachüberschriften umgewandelt.
 6
-SR 741.21. Heute: Signalisationsverordnung.
+SR 741.21. Heute: Signalisationsverordnung
 7
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
 8
@@ -87,8 +87,11 @@ gekennzeichnet sind (Art. 74 Abs. 5 SSV).10
 nen. Das Zusammentreffen von Rad- oder Feldwegen, von Garage-, Parkplatz-,
 Fabrik- oder Hofausfahrten usw. mit der Fahrbahn gilt nicht als Verzweigung.
 9 Verkehrsregelung* ist das Anhalten und Freigeben des Verkehrs durch Polizei oder
+
 Lichtsignale.
-10 Fahrzeugähnliche Geräte sind mit Rädern oder Rollen ausgestattete Fortbewegungsmittel, welche ausschliesslich durch die Körperkraft des Benützers angetrieben
+10 Fahrzeugähnliche Geräte sind mit Rädern oder Rollen ausgestattete Fortbewe-
+
+gungsmittel, welche ausschliesslich durch die Körperkraft des Benützers angetrieben
 werden wie Rollschuhe, Inline-Skates, Trottinette oder Kinderräder. Fahrräder und
 Invalidenfahrstühle gelten nicht als fahrzeugähnliche Geräte.11
 *
@@ -184,17 +187,26 @@ Lenkvorrichtung, die Radfahrer überdies die Pedale nicht loslassen.18
 
 4 Der Fahrzeugführer hat den vorgeschriebenen Fahrtschreiber ständig in Betrieb zu
 
-halten und richtig zu bedienen. Er darf ihn unterwegs zu Kontrollzwecken und muss
-ihn auf Verlangen der Polizei öffnen. Der Halter hat Schlüssel und Einlageblätter zur
-Verfügung zu stellen. Jedes Einlageblatt darf nur einmal verwendet werden; freiwillige Vermerke dürfen die Auswertung nicht erschweren. Es müssen genügend leere
-Einlageblätter mitgeführt werden.19
+halten und richtig zu bedienen. Ist:
 
 14
 15
 16
 17
 18
-19
+
+a.
+
+das Fahrzeug mit einem analogen Fahrtschreiber ausgerüstet, so darf ihn der
+Fahrzeugführer unterwegs zu Kontrollzwecken und muss ihn auf Verlangen
+der Polizei öffnen. Der Halter hat Schlüssel und Einlageblätter zur Verfügung zu stellen. Jedes Einlageblatt darf nur einmal verwendet werden; freiwillige Vermerke dürfen die Auswertung nicht erschweren. Es müssen
+genügend leere Einlageblätter mitgeführt werden;
+
+b.
+
+das Fahrzeug mit einem digitalen Fahrtschreiber ausgerüstet, so müssen die
+Fahrerkarten von Führer und Mitfahrer während der gesamten beruflichen
+Tätigkeit eingesteckt bleiben. Ohne Fahrerkarte darf ein Fahrzeug ausser bei
 
 Eingefügt durch Ziff. I der V vom 28. April 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 2851).
@@ -205,9 +217,6 @@ Fassung gemäss Anhang Ziff. 1 der V vom 25. März 1998, in Kraft seit 1. Mai 19
 Dritter Satz eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 410).
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-Eingefügt durch Art. 36 Ziff. I des BRB vom 27. Aug. 1969 über administrative
-Ausführungsbestimmungen zum Strassenverkehrsgesetz, in Kraft seit 1. Okt. 1969
-(AS 1969 793).
 
 3
 
@@ -215,6 +224,8 @@ Ausführungsbestimmungen zum Strassenverkehrsgesetz, in Kraft seit 1. Okt. 1969
 
 Strassenverkehr
 
+Beschädigung, Fehlfunktion, Verlust oder Diebstahl der Karte nicht geführt
+werden. Es muss genügend Druckerpapier mitgeführt werden.19
 Art. 3a20
 
 Tragen von Sicherheitsgurten
@@ -228,6 +239,20 @@ Absätze 3 und 4.22 23
 2 Von der Regelung in Absatz 1 sind ausgenommen:24
 
 a.25 Personen, die durch ein ärztliches Zeugnis nachweisen, dass ihnen das Tragen der Sicherheitsgurten nicht zugemutet werden kann;
+
+19
+
+20
+21
+22
+23
+24
+25
+26
+27
+
+4
+
 b.
 
 Von-Haus-zu-Haus-Lieferanten im Auslieferungsquartier, wenn nicht
@@ -247,7 +272,10 @@ e.
 
 ...26
 
-f.27 Taxiführer, während sie Kunden befördern;
+f.27
+
+Taxiführer, während sie Kunden befördern;
+
 g.
 
 Führer und Mitfahrer von Feuerwehr-, Sanitäts- und Polizeifahrzeugen im
@@ -262,21 +290,9 @@ i.
 Berufsleute wie Kaminfeger, Mechaniker, Maler usw. in Arbeitskleidern,
 welche die Gurten beschmutzen würden.
 
-3 Kinder unter sieben Jahren müssen mit einer nach ECE-Reglement Nr. 4428 geprüften Kinderrückhaltevorrichtung (z. B. Kindersitz) gesichert werden.29
-
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-
-4
-
+Eingefügt durch Art. 36 Ziff. I des BRB vom 27. Aug. 1969 über administrative
+Ausführungsbestimmungen zum Strassenverkehrsgesetz (AS 1969 793). Fassung gemäss
+Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4109).
 Eingefügt durch Ziff. I der V vom 10. März 1975 (AS 1975 541). Fassung gemäss Ziff. I
 der V vom 20. Mai 1981, in Kraft seit 1. Juli 1981 (AS 1981 507).
 Eingefügt durch Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
@@ -291,14 +307,12 @@ Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. Okt. 1994
 (AS 1994 816).
 Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-SR 741.41 Anhang 2
-Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816). Fassung gemäss Ziff. I
-der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2002 (AS 2000 2883).
 
 Verkehrsregelnverordnung
 
 741.11
 
+3 Kinder unter sieben Jahren müssen mit einer nach ECE-Reglement Nr. 4428 geprüften Kinderrückhaltevorrichtung (z. B. Kindersitz) gesichert werden.29
 4 Kinder von sieben bis zwölf Jahren müssen mit einer nach ECE-Reglement Nr. 44
 
 geprüften Kinderrückhaltevorrichtung oder den vorhandenen Sicherheitsgurten
@@ -344,8 +358,9 @@ sowie von Motorrädern, Kleinmotorrädern und Seitenwagen mit geschlossener Kabi
 3 Die Führer von Motorfahrrädern müssen während der Fahrt typengeprüfte Schutz-
 
 helme tragen.37 38
-4 Von der Regelung in Absatz 3 sind ausgenommen:
 
+28
+29
 30
 31
 32
@@ -356,23 +371,9 @@ helme tragen.37 38
 37
 38
 
-a.
-
-Führer, die durch ein ärztliches Zeugnis nachweisen, dass ihnen das Tragen
-eines Schutzhelmes nicht zugemutet werden kann;
-
-b.
-
-Von-Haus-zu-Haus-Lieferanten im Auslieferungsquartier;
-
-c.
-
-Führer bei Fahrten im Werkareal;
-
-d.
-
-Führer bei Fahrten auf Feld- und Waldwegen;
-
+SR 741.41 Anhang 2
+Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816). Fassung gemäss Ziff. I
+der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2002 (AS 2000 2883).
 Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2002
 (AS 2000 2883).
 Eingefügt durch Ziff. I der V vom 20. Mai 1981, in Kraft seit 1. Juli 1981 (AS 1981 507).
@@ -392,6 +393,25 @@ Siehe auch die SchlB am Schluss dieser V.
 741.11
 
 Strassenverkehr
+
+4 Von der Regelung in Absatz 3 sind ausgenommen:
+
+a.
+
+Führer, die durch ein ärztliches Zeugnis nachweisen, dass ihnen das Tragen
+eines Schutzhelmes nicht zugemutet werden kann;
+
+b.
+
+Von-Haus-zu-Haus-Lieferanten im Auslieferungsquartier;
+
+c.
+
+Führer bei Fahrten im Werkareal;
+
+d.
+
+Führer bei Fahrten auf Feld- und Waldwegen;
 
 e.39 Führer von Invalidenfahrstühlen (Art. 18 Bst. b der Verordnung vom 19. Juni
 199540 über die technischen Anforderungen an Strassenfahrzeuge [VTS]);
@@ -439,9 +459,22 @@ Strassen-, Verkehrs- und Sichtverhältnissen:
 42
 43
 44
-45
 
 6
+
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+SR 741.41
+Eingefügt durch Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+(AS 1989 410).
+Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+(AS 1989 410).
+Eingefügt durch Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810). Fassung gemäss Ziff. I
+der V vom 19. Okt. 1983, in Kraft seit 1. Jan. 1984 (AS 1983 1651).
+
+Verkehrsregelnverordnung
 
 a.
 
@@ -458,21 +491,6 @@ c.
 d.
 
 120 km/h auf Autobahnen.45
-
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-SR 741.41
-Eingefügt durch Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 410).
-Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 410).
-Eingefügt durch Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810). Fassung gemäss Ziff. I
-der V vom 19. Okt. 1983, in Kraft seit 1. Jan. 1984 (AS 1983 1651).
-Fassung gemäss Ziff. I der V vom 20. Dez. 1989 (AS 1990 66).
-
-Verkehrsregelnverordnung
 
 741.11
 
@@ -506,6 +524,7 @@ Höchstgeschwindigkeit für einzelne Fahrzeugarten
 
 1 Die Höchstgeschwindigkeit beträgt:
 
+45
 46
 47
 48
@@ -523,13 +542,7 @@ b.
 
 60 km/h für gewerbliche Traktoren;
 
-c.
-
-40 km/h beim
-1. Abschleppen von Fahrzeugen, auch mittels Abschlepprolli oder aufgesattelt; die zuständige Behörde kann in besonderen Fällen höhere
-Schleppgeschwindigkeiten gestatten, namentlich für feste Abschleppvorrichtungen, welche die Lenkung des geschleppten Fahrzeuges
-gewährleisten,
-
+Fassung gemäss Ziff. I der V vom 20. Dez. 1989 (AS 1990 66).
 Fassung gemäss Ziff. I der V vom 20. Dez. 1989 (AS 1990 66).
 Eingefügt durch Ziff. I der V vom 20. Dez. 1989 (AS 1990 66).
 Fassung gemäss Ziff. I der V vom 20. Dez. 1989 (AS 1990 66).
@@ -541,13 +554,17 @@ Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
 
 Strassenverkehr
 
-2.
+c.
 
-d.
-
-Nachziehen eines leeren Abschlepprollis; die zuständige Behörde kann
+40 km/h beim
+1. Abschleppen von Fahrzeugen, auch mittels Abschlepprolli oder aufgesattelt; die zuständige Behörde kann in besonderen Fällen höhere
+Schleppgeschwindigkeiten gestatten, namentlich für feste Abschleppvorrichtungen, welche die Lenkung des geschleppten Fahrzeuges
+gewährleisten,
+2. Nachziehen eines leeren Abschlepprollis; die zuständige Behörde kann
 in besonderen Fällen, namentlich für den Einsatz auf Autobahnen und
 Autostrassen, höhere Geschwindigkeiten gestatten;
+
+d.
 
 30 km/h
 1. beim Mitführen von landwirtschaftlichen Anhängern, die nicht immatrikuliert sind,
@@ -584,15 +601,12 @@ von fahrzeugähnlichen Geräten53
 
 Fussgänger oder Benützer eines fahrzeugähnlichen Gerätes, der sich bereits auf dem
 Streifen befindet oder davor wartet und ersichtlich die Fahrbahn überqueren will, den
-Vortritt gewähren.54 Er muss die Geschwindigkeit rechtzeitig mässigen und nötigenfalls anhalten, damit er dieser Pflicht nachkommen kann.55
 
 50
 51
 52
 
 53
-54
-55
 
 8
 
@@ -605,15 +619,12 @@ Anforderungen an Strassenfahrzeuge (SR 741.41). Aufgehoben durch Ziff. I der V v
 15. Nov. 2000 (AS 2000 2883).
 Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
 (AS 2002 1931).
-Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 1931).
-Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. Juni 1994
-(AS 1994 816).
 
 Verkehrsregelnverordnung
 
 741.11
 
+Vortritt gewähren.54 Er muss die Geschwindigkeit rechtzeitig mässigen und nötigenfalls anhalten, damit er dieser Pflicht nachkommen kann.55
 2 Bei Verzweigungen mit Verkehrsregelung haben abbiegende Fahrzeugführer den
 
 Fussgängern oder Benützern von fahrzeugähnlichen Geräten für das Überqueren der
@@ -649,11 +660,17 @@ vorbeifahren.
 4 Die Durchfahrt zwischen Haltestelle-Inseln ist gestattet, wenn keine Strassenbahn
 sich dort befindet oder herannaht; auf Fussgänger oder Benützer von fahrzeugähnlichen Geräten ist besonders Rücksicht zu nehmen.59
 
+54
+55
 56
 57
 58
 59
 
+Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 1931).
+Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. Juni 1994
+(AS 1994 816).
 Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
 (AS 2002 1931).
 Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
@@ -919,6 +936,14 @@ vortrittsberechtigten Fahrzeug folgt, hat einen Abstand von rund 100 m zu wahren
 3 Blaulicht und Wechselklanghorn dürfen nur gebraucht werden, solange die Dienst-
 
 fahrt dringlich ist und die Verkehrsregeln nicht eingehalten werden können.79
+Art. 17
+
+Wegfahren, Rückwärtsfahren, Wenden
+(Art. 36 Abs. 4 SVG)
+
+1 Der Fahrzeugführer hat sich vor dem Wegfahren zu vergewissern, dass er keine
+
+Kinder oder andere Strassenbenützer gefährdet. Bei Fahrzeugen mit beschränkter
 
 76
 77
@@ -934,16 +959,9 @@ Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1
 13
 
 741.11
-Art. 17
 
 Strassenverkehr
 
-Wegfahren, Rückwärtsfahren, Wenden
-(Art. 36 Abs. 4 SVG)
-
-1 Der Fahrzeugführer hat sich vor dem Wegfahren zu vergewissern, dass er keine
-
-Kinder oder andere Strassenbenützer gefährdet. Bei Fahrzeugen mit beschränkter
 Sicht nach hinten ist zum Rückwärtsfahren eine Hilfsperson beizuziehen, wenn nicht
 jede Gefahr ausgeschlossen ist.
 2 Rückwärts darf nur im Schrittempo gefahren werden. Das Rückwärtsfahren über
@@ -990,12 +1008,6 @@ in Einbahnstrassen.81
 
 2 Das freiwillige Halten ist untersagt*:
 
-80
-81
-82
-
-14
-
 a.
 
 an unübersichtlichen Stellen, namentlich im Bereich von Kurven und Kuppen;
@@ -1004,22 +1016,28 @@ b.
 
 in Engpässen und neben Hindernissen in der Fahrbahn;
 
-c.82
-
-auf Einspurstrecken sowie neben Sicherheitslinien, ununterbrochenen Längslinien und Doppellinien, wenn nicht eine wenigstens 3 m breite Durchfahrt
+c.82 auf Einspurstrecken sowie neben Sicherheitslinien, ununterbrochenen Längslinien und Doppellinien, wenn nicht eine wenigstens 3 m breite Durchfahrt
 frei bleibt;
+d.83 auf Strassenverzweigungen sowie vor und nach Strassenverzweigungen
+näher als 5 m von der Querfahrbahn;
+
+80
+81
+82
+83
+
+14
 
 Fassung gemäss Ziff. I der V vom 10. Dez. 1973 (AS 1973 2155).
 Letzter Satz eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 410).
 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
 
 Verkehrsregelnverordnung
 
 741.11
 
-d.83 auf Strassenverzweigungen sowie vor und nach Strassenverzweigungen
-näher als 5 m von der Querfahrbahn;
 e.84 auf und seitlich angrenzend an Fussgängerstreifen sowie, wo keine Halteverbotslinie angebracht ist, näher als 5 m vor dem Fussgängerstreifen auf der
 Fahrbahn und dem angrenzenden Trottoir;
 f.
@@ -1087,21 +1105,6 @@ vor Zufahrten zu fremden Gebäuden oder Grundstücken.
 3 In schmalen Strassen dürfen Fahrzeuge nur auf einer Seite parkiert werden, wenn
 
 sonst die Vorbeifahrt anderer Fahrzeuge erschwert würde.
-
-83
-84
-85
-
-Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
-Fassung gemäss Ziff. II der V vom 7. März 1994 (AS 1994 1103).
-Letzter Satz eingefügt durch Ziff. II der V vom 7. März 1994 (AS 1994 1103).
-
-15
-
-741.11
-
-Strassenverkehr
-
 4 Es ist platzsparend zu parkieren, doch darf die Wegfahrt anderer Fahrzeuge nicht
 
 behindert werden.
@@ -1110,7 +1113,18 @@ behindert werden.
 Für das Halten bei Strassenbahngeleisen vgl. Art. 25 Abs. 5;
 für das Halten in Tunneln vgl. Art. 39 Abs. 3.
 
+84
+85
+
+Fassung gemäss Ziff. II der V vom 7. März 1994 (AS 1994 1103).
+Letzter Satz eingefügt durch Ziff. II der V vom 7. März 1994 (AS 1994 1103).
+
+15
+
+741.11
 Art. 20
+
+Strassenverkehr
 
 Parkieren in besondern Fällen
 (Art. 37 Abs. 2 SVG)
@@ -1216,7 +1230,13 @@ binden den Fahrzeugführer nicht davon, die Verkehrsregeln, insbesondere über d
 Beleuchtung sowie das Halten und Parkieren, soweit möglich zu beachten.
 6 Das Pannensignal ist auch an der Rückseite abgeschleppter Fahrzeuge anzubringen.
 
-87
+Art. 24
+
+Verhalten bei Bahnübergängen und Schranken
+(Art. 28, 32 Abs. 1 SVG)
+
+1 Müssen schwere Motorwagen ausserorts vor Bahnübergängen halten, so haben sie
+einen Abstand von rund 100 m zum Übergang zu wahren, um nachfolgenden Fahr87
 88
 89
 90
@@ -1239,16 +1259,10 @@ Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1
 17
 
 741.11
-Art. 24
 
 Strassenverkehr
 
-Verhalten bei Bahnübergängen und Schranken
-(Art. 28, 32 Abs. 1 SVG)
-
-1 Müssen schwere Motorwagen ausserorts vor Bahnübergängen halten, so haben sie
-
-einen Abstand von rund 100 m zum Übergang zu wahren, um nachfolgenden Fahrzeugen das Überholen zu erleichtern. Reiter, Führer von Tierfuhrwerken, Herden*
+zeugen das Überholen zu erleichtern. Reiter, Führer von Tierfuhrwerken, Herden*
 oder Einzeltieren lassen die Tiere so weit vor dem Übergang halten, dass sie nicht
 erschrecken.
 2 Beim Überqueren von Übergangen ist jede Verzögerung zu vermeiden; Fahrzeuge
@@ -1258,6 +1272,7 @@ mit Reifen oder Raupen aus Metall sowie Tierfuhrwerke und Reiter dürfen den
 Den Schranken sind die Halbschranken und Bedarfsschranken gleichgestellt, wobei
 Bedarfsschranken mit der vorgesehenen Bedienung geöffnet werden dürfen.94
 4 ...95
+
 *
 
 Vgl. auch Art. 52 Abs. 4.
@@ -1284,22 +1299,7 @@ Fahrraum benützen.
 5 Fahrzeuge dürfen nicht auf dem Strassenbahngeleise und nicht näher als 1,50 m
 
 neben der nächsten Schiene halten. Beim Warten hinter der stillstehenden Strassenbahn ist ein Abstand von wenigstens 2 m frei zu lassen.
-
-94
-95
-
-18
-
-Fassung gemäss Anhang Ziff. II 2 der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003
-(AS 2003 4289).
-Aufgehoben durch Anhang Ziff. II 2 der V vom 12. Nov. 2003, mit Wirkung seit
-14. Dez. 2003 (AS 2003 4289).
-
-Verkehrsregelnverordnung
-
 Art. 26
-
-741.11
 
 Kolonnen, Umzüge, Raupenfahrzeuge
 (Art. 35 und 36 SVG)
@@ -1308,6 +1308,24 @@ Kolonnen, Umzüge, Raupenfahrzeuge
 
 fahrzeugähnlichen Geräten eine Fahrbahn überqueren, dürfen sie nicht unterbrochen
 werden.96 Bei Verzweigungen ist ihnen nach Möglichkeit der Vortritt zu gewähren.
+
+94
+95
+96
+
+18
+
+Fassung gemäss Anhang Ziff. II 2 der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003
+(AS 2003 4289).
+Aufgehoben durch Anhang Ziff. II 2 der V vom 12. Nov. 2003, mit Wirkung seit
+14. Dez. 2003 (AS 2003 4289).
+Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 1931).
+
+Verkehrsregelnverordnung
+
+741.11
+
 2 Kreuzen und Überholen von Fussgängerkolonnen und Kolonnen von Benützern
 
 von fahrzeugähnlichen Geräten sind nur in langsamer Fahrt gestattet.97 Trauerzüge
@@ -1346,13 +1364,21 @@ ausgebildet sind, Autobahnen und Autostrassen erst, wenn sie prüfungsreif sind.
 fahren und ähnliche Übungen untersagt, in Wohngebieten sind sie möglichst zu
 vermeiden.
 
-96
+3. Abschnitt: Sicherungsvorkehren
+Art. 28
+
+Zeichengebung
+(Art. 39 SVG)
+
+1 Der Fahrzeugführer hat alle Richtungsänderungen anzukündigen, auch das Abbie-
+
+gen nach rechts. Selbst der Radfahrer, der zum Überholen eines andern ausschwenkt,
+hat dies anzuzeigen.
+
 97
 98
 99
 
-Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 1931).
 Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
 (AS 2002 1931).
 Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
@@ -1365,16 +1391,6 @@ Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 
 Strassenverkehr
 
-3. Abschnitt: Sicherungsvorkehren
-Art. 28
-
-Zeichengebung
-(Art. 39 SVG)
-
-1 Der Fahrzeugführer hat alle Richtungsänderungen anzukündigen, auch das Abbie-
-
-gen nach rechts. Selbst der Radfahrer, der zum Überholen eines andern ausschwenkt,
-hat dies anzuzeigen.
 2 Die
 
 Zeichengebung ist nach der Richtungsänderung unverzüglich einzustellen.
@@ -1410,7 +1426,18 @@ ausserorts.
 3 Nach Eintritt der Dunkelheit dürfen nur Lichtsignale gegeben werden. Akustische
 
 Warnsignale sind nur in Notfällen zulässig.
+Art. 30
 
+Fahrzeugbeleuchtung allgemein
+(Art. 41 SVG)
+
+1 Das Fahrzeug ist zu beleuchten, sobald die übrigen Strassenbenützer es sonst nicht
+
+rechtzeitig erkennen könnten.
+2 Anhänger und geschleppte Fahrzeuge sind gleichzeitig mit dem Zugfahrzeug zu
+
+beleuchten; rückwärtige Lichter müssen jedoch nur am letzten Anhänger des Zuges
+brennen.
 100
 101
 102
@@ -1436,20 +1463,8 @@ technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 7
 
 Verkehrsregelnverordnung
 
-Art. 30
-
 741.11
 
-Fahrzeugbeleuchtung allgemein
-(Art. 41 SVG)
-
-1 Das Fahrzeug ist zu beleuchten, sobald die übrigen Strassenbenützer es sonst nicht
-
-rechtzeitig erkennen könnten.
-2 Anhänger und geschleppte Fahrzeuge sind gleichzeitig mit dem Zugfahrzeug zu
-
-beleuchten; rückwärtige Lichter müssen jedoch nur am letzten Anhänger des Zuges
-brennen.
 3 Auf markiertem Parkfeld muss das Fahrzeug nicht beleuchtet sein.
 4 Tierfuhrwerke, mehr als 1 m breite Handwagen, Motoreinachser mit einem Leer-
 
@@ -1484,12 +1499,6 @@ bei Nebel, Schneetreiben oder starkem Regen die Nebel- oder Abblendlichter, auch
 
 3 Die Fernlichter sind auf Abblendlichter umzuschalten:
 
-107
-108
-109
-110
-111
-
 a.
 
 rechtzeitig, jedoch wenigstens 200 m vor dem Kreuzen mit einem andern
@@ -1503,6 +1512,20 @@ c.
 
 beim Hintereinanderfahren und beim Rückwärtsfahren.
 
+4 Bei längeren verkehrsbedingten Haltern namentlich vor Bahnübergängen, ist auf
+
+Standlicht umzuschalten.
+5 Die Abblendlichter oder die Tagfahrlichter sollen bei Motorfahrzeugen auch tags-
+
+über eingeschaltet sein.112
+
+107
+108
+109
+110
+111
+112
+
 Fassung gemäss Ziff. II der V vom 19. Febr. 1992, in Kraft seit 1. Jan. 1993
 (AS 1992 536).
 Fassung gemäss Ziff. I der V vom 7. April 1982 (AS 1982 531).
@@ -1510,6 +1533,8 @@ Aufgehoben durch Ziff. III 1 der V vom 22. Dez. 1993 (AS 1994 214).
 Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
 Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
 technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2718).
 
 21
 
@@ -1517,12 +1542,6 @@ technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 7
 
 Strassenverkehr
 
-4 Bei längeren verkehrsbedingten Haltern namentlich vor Bahnübergängen, ist auf
-
-Standlicht umzuschalten.
-5 Die Abblendlichter oder die Tagfahrlichter sollen bei Motorfahrzeugen auch tags-
-
-über eingeschaltet sein.112
 Art. 32113
 
 Besondere Lichter
@@ -1549,9 +1568,6 @@ Vermeiden von Lärm
 Fahrzeugführer, Mitfahrende und Hilfspersonen dürfen, namentlich in Wohn- und
 Erholungsgebieten und nachts, keinen vermeidbaren Lärm erzeugen. Untersagt sind
 vor allem:
-
-112
-
 a.
 
 andauerndes, unsachgemässes Benützen des Anlassers und unnötiges Vorwärmen und Laufenlassen des Motors stillstehender Fahrzeuge;
@@ -1583,20 +1599,7 @@ g.
 
 Zuschlagen von Wagentüren, Motorhauben, Kofferdeckeln und dgl.;
 
-Fassung gemäss Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2718).
-113 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-114 SR 741.41
-115 Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-22
-
-Verkehrsregelnverordnung
-
 h.
-
-741.11
 
 Störungen durch Radioapparate und andere Tonwiedergabegeräte, die im
 Fahrzeug eingebaut sind oder mitgeführt werden.
@@ -1609,6 +1612,21 @@ Vermeiden anderer Belästigungen
 1 Motorfahrzeuge sind so zu unterhalten und zu benützen, dass sie keinen vermeid-
 
 baren Rauch entwickeln.
+113
+114
+115
+
+22
+
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+SR 741.41
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+
+Verkehrsregelnverordnung
+
+741.11
+
 2 Der Motor ist auch bei kürzeren Halten abzustellen, wenn dies das Wegfahren nicht
 
 verzögert.
@@ -1652,20 +1670,6 @@ nicht überquert werden.
 
 fahrzeuge nur für Nothalte benützen; sonst darf er nur auf signalisierten Parkplätzen
 halten. Die Fahrzeuginsassen dürfen die Fahrbahn nicht betreten.118
-116
-
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3212).
-117 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
-118 Fassung gemäss Ziff. I der V vom 14. Nov. 1979, in Kraft seit 1. Jan. 1980
-(AS 1979 1583).
-
-23
-
-741.11
-
-Strassenverkehr
-
 4 Benützer der Autobahnen und Autostrassen haben den Vortritt vor Fahrzeugen auf
 
 den Zufahrtsstrecken.
@@ -1680,6 +1684,20 @@ b.
 
 auf Einspurstrecken, sofern für die einzelnen Fahrstreifen unterschiedliche
 Fahrziele signalisiert sind;
+
+116
+
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3212).
+117 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+118 Fassung gemäss Ziff. I der V vom 14. Nov. 1979, in Kraft seit 1. Jan. 1980
+(AS 1979 1583).
+
+23
+
+741.11
+
+Strassenverkehr
 
 c.
 
@@ -1721,22 +1739,6 @@ Artikel 9 Absatz 2 erster Satz.121
 
 Kreuzen schwierig, so haben ihre Führer den Gegenverkehr auf nachfolgende Wagen
 aufmerksam zu machen.
-
-119
-120
-
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-Eingefügt durch Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810). Fassung gemäss Ziff. I
-der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-121 Zweiter Satz eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 410).
-
-24
-
-Verkehrsregelnverordnung
-
-741.11
-
 3 Auf Bergpoststrassen müssen die Fahrzeugführer bei schwierigem Kreuzen und
 
 Überholen die Zeichen und Weisungen der Führer von Fahrzeugen im Linienverkehr
@@ -1754,6 +1756,24 @@ Tunnel
 
 holen von mehrspurigen Motorfahrzeugen in einer Fahrrichtung, in der nur ein
 Fahrstreifen besteht.124
+119
+120
+
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+Eingefügt durch Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810). Fassung gemäss Ziff. I
+der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+121 Zweiter Satz eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+(AS 1989 410).
+122 Fassung gemäss Ziff. I der V vom 14. Nov. 1979, in Kraft seit 1. Jan. 1980
+(AS 1979 1583).
+123 Note aufgehoben durch Ziff. I der V vom 25. Jan. 1989 – AS 1989 410.
+
+24
+
+Verkehrsregelnverordnung
+
+741.11
+
 2 Die Führer von Motorfahrzeugen und Fahrrädern müssen die Abblendlichter ein-
 
 schalten, auch wenn der Tunnel beleuchtet ist.125
@@ -1785,33 +1805,6 @@ Radfahrern den Vortritt lassen.128
 
 bahn für den Motorfahrzeugverkehr, gelten bei Verzweigungen für die Radfahrer die
 gleichen Vortrittsregeln wie für die Fahrzeugführer der anliegenden Fahrbahn. Die
-
-122
-123
-124
-125
-126
-127
-128
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 1979, in Kraft seit 1. Jan. 1980
-(AS 1979 1583).
-Note aufgehoben durch Ziff. I der V vom 25. Jan. 1989 – AS 1989 410.
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
-Fassung gemäss Ziff. I der V vom 14. Nov. 1979, in Kraft seit 1. Jan. 1980
-(AS 1979 1583).
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-Eingefügt durch Ziff. I der V vom 14. Nov. 1979 (AS 1979 1583). Fassung gemäss Ziff. I
-der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-
-25
-
-741.11
-
-Strassenverkehr
-
 Motorfahrzeugführer der anliegenden Fahrbahn haben beim Abbiegen den Radfahrern den Vortritt zu gewähren.129
 Art. 41
 
@@ -1823,6 +1816,34 @@ mindestens 1,50 m breiter Raum frei bleibt.130 131
 1bis Das Parkieren der anderen Fahrzeuge auf dem Trottoir ist untersagt, sofern es
 Signale oder Markierungen nicht ausdrücklich zulassen. Ohne eine solche Signalisation dürfen sie auf dem Trottoir nur halten zum Güterumschlag oder zum Ein- und
 Aussteigenlassen von Personen; für Fussgänger muss stets ein mindestens 1,50 m
+124
+125
+126
+127
+128
+129
+130
+131
+
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
+Fassung gemäss Ziff. I der V vom 14. Nov. 1979, in Kraft seit 1. Jan. 1980
+(AS 1979 1583).
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+Eingefügt durch Ziff. I der V vom 14. Nov. 1979 (AS 1979 1583). Fassung gemäss Ziff. I
+der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+(AS 1989 410).
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+Siehe auch die SchlB am Schluss dieser V.
+
+25
+
+741.11
+
+Strassenverkehr
+
 breiter Raum frei bleiben. Die Ladetätigkeit und das Ein- und Aussteigenlassen ist
 ohne Verzug zu beenden.132 133
 2 Muss mit einem Fahrzeug das Trottoir benützt werden, so ist der Führer gegenüber
@@ -1841,43 +1862,13 @@ Wohnquartiere und dergleichen
 
 Auf Nebenstrassen in Wohnquartieren oder auf Nebenstrassen, wo der Fahrzeugverkehr nur beschränkt zugelassen ist, haben die Fahrzeugführer besonders vorsichtig
 und rücksichtsvoll zu fahren.
-
-129
-130
-131
-132
-133
-134
-135
-136
-137
-
-26
-
-Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 410).
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-Siehe auch die SchlB am Schluss dieser V.
-Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 410).
-Siehe auch die SchlB am Schluss dieser V.
-Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 1931).
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
-Eingefügt durch Ziff. I der V vom 25. Jan. 1989 (AS 1989 410). Fassung gemäss Ziff. II
-der V vom 7. März 1994 (AS 1994 1103).
-
-Verkehrsregelnverordnung
-
 Art. 41b138
-
-741.11
 
 Kreisverkehrsplätze
 (Art. 57 Abs. 1 SVG)139
 
 1 Vor der Einfahrt in einen Kreisverkehrsplatz (Signal 2.41.1 in Verbindung mit
+
 Signal 3.02) muss der Führer die Geschwindigkeit mässigen und den im Kreis von
 links herannahenden Fahrzeugen den Vortritt lassen.
 2 Bei der Einfahrt in den Kreisverkehrsplatz und, sofern kein Fahrstreifenwechsel
@@ -1888,6 +1879,34 @@ Verlassen des Kreises muss angezeigt werden.
 
 Gebot des Rechtsfahrens abweichen.
 
+132
+133
+134
+135
+136
+137
+138
+139
+
+26
+
+Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+(AS 1989 410).
+Siehe auch die SchlB am Schluss dieser V.
+Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 1931).
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
+Eingefügt durch Ziff. I der V vom 25. Jan. 1989 (AS 1989 410). Fassung gemäss Ziff. II
+der V vom 7. März 1994 (AS 1994 1103).
+Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Eingefügt durch Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+
+Verkehrsregelnverordnung
+
+741.11
+
 5. Abschnitt: Besondere Fahrzeugarten
 Art. 42
 
@@ -1897,6 +1916,7 @@ Motorräder und Fahrräder; Allgemeines
 1 Motorradfahrer und Radfahrer müssen auf dem für sie bestimmten Sitz Platz nehmen. Kinder dürfen ein Fahrrad nur benützen, wenn sie die Pedale sitzend treten
 können.*
 2 Motorradfahrer und Radfahrer dürfen keine Gegenstände mitführen, welche die
+
 Zeichengebung verunmöglichen oder andere Strassenbenützer gefährden. Mitgeführte Gegenstände dürfen höchstens 1 m breit sein.
 3 Radfahrer dürfen rechts neben einer Motorfahrzeugkolonne vorbeifahren, wenn
 
@@ -1923,21 +1943,6 @@ a.
 
 in geschlossenem Verband von mehr als zehn Fahrrädern oder Motorfahrrädern;
 
-138
-139
-
-Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Eingefügt durch Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-140 Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
-141 Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
-
-27
-
-741.11
-
-Strassenverkehr
-
 b.
 
 bei dichtem Fahrrad- oder Motorfahrradverkehr;
@@ -1958,6 +1963,21 @@ Tierfuhrwerke und Handwagen
 1 Jedes Tierfuhrwerk muss einen geeigneten Führer haben. Er darf auf dem Fahrzeug
 
 nur Platz nehmen, wenn dies die sichere Führung nicht beeinträchtigt; seitlich vorstehende Sitze sind untersagt.
+
+140
+141
+142
+
+Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
+Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+
+27
+
+741.11
+
+Strassenverkehr
+
 2 Wenn
 
 ein Tierfuhrwerk unbewacht auf der Strasse steht, müssen die Tiere so
@@ -1991,20 +2011,6 @@ gewähren.
 
 durch optische oder akustische Signale zu warnen, namentlich vor dem Anfahren.
 
-142
-143
-144
-
-28
-
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
-Fassung des letzten Satzes gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
-
-Verkehrsregelnverordnung
-
-741.11
-
 2. Teil: Regeln für den übrigen Verkehr
 1. Abschnitt: Fussgänger
 Art. 46
@@ -2023,6 +2029,19 @@ und schlechter Witterung.
 2bis Für Tätigkeiten, namentlich Spiele, die auf einer begrenzten Fläche stattfinden,
 darf die für die Fussgänger bestimmte Verkehrsfläche und auf verkehrsarmen
 Nebenstrassen (z. B. in Wohnquartieren) der gesamte Bereich der Fahrbahn benützt
+
+143
+144
+
+28
+
+Fassung des letzten Satzes gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+
+Verkehrsregelnverordnung
+
+741.11
+
 werden, sofern die übrigen Verkehrsteilnehmer dadurch weder behindert noch
 gefährdet werden.145
 3 Fussgänger dürfen bei Haltestellen von Strassenbahnen ohne Insel das Trottoir erst
@@ -2053,21 +2072,6 @@ die Fahrbahn möglichst in Gruppen zu überschreiten.
 von Fussgängerstreifen haben die Fussgänger den Fahrzeugen den
 Vortritt zu lassen.
 
-145
-
-Eingefügt durch Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 1931).
-146 Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. Juni 1994
-(AS 1994 816).
-147 Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. Juni 1994
-(AS 1994 816).
-
-29
-
-741.11
-
-Strassenverkehr
-
 6 Bei Verzweigungen mit Verkehrsregelung dürfen die Fussgänger die Fahrbahn nur
 
 überqueren, wenn der Verkehr in ihrer Gehrichtung freigegeben ist. Vorbehalten
@@ -2084,6 +2088,30 @@ Vorschriften und Signale für Fussgänger zu beachten. Auf der Fahrbahn müssen 
 jedoch stets hintereinandergehen.
 1bis Ski und Schlitten dürfen als Verkehrsmittel benützt werden, wo dies ortsüblich
 ist.149
+
+145
+146
+147
+148
+149
+
+Eingefügt durch Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 1931).
+Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. Juni 1994
+(AS 1994 816).
+Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. Juni 1994
+(AS 1994 816).
+Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. Juni 1994
+(AS 1994 816).
+Eingefügt durch Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 1931).
+
+29
+
+741.11
+
+Strassenverkehr
+
 2 Gegenstände mit Spitzen, Kanten, Schneiden u. dgl. sind vorsichtig zu tragen und
 
 nötigenfalls mit Schutzhüllen zu versehen. Um den Verkehr auf dem Trottoir nicht
@@ -2111,31 +2139,6 @@ erleichtern.
 
 Fahrbahnen ausserorts wenigstens vorn und hinten links mit einem gelben, nicht
 blendenden Licht zu kennzeichnen.
-
-148
-149
-150
-151
-
-152
-
-30
-
-Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. Juni 1994
-(AS 1994 816).
-Eingefügt durch Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 1931).
-Zu beziehen bei: Vereinigung Schweizerischer Strassenfachleute, Seefeldstr. 9,
-8008 Zürich
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404). Kleidung die nicht der
-Schweizer Norm SN 640 710 entspricht, kann noch bis zum 31. Dez. 2000 verwendet
-werden (siehe Ziff. III der genannten Änd.).
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-
-Verkehrsregelnverordnung
-
-741.11
-
 4 Die Regeln des Fahrverkehrs (Einspuren, Zeichengebung, Beachten der Verkehrs-
 
 regelung usw.) gelten für geschlossene Fussgängerkolonnen sinngemäss.
@@ -2146,6 +2149,14 @@ Art. 50154
 Strassenbenützung
 
 1 Fahrzeugähnliche Geräte dürfen als Verkehrsmittel verwendet werden auf:
+
+150
+151
+152
+153
+154
+
+30
 
 a.
 
@@ -2159,7 +2170,21 @@ c.
 
 der Fahrbahn von Tempo-30-Zonen und Begegnungszonen;
 
+Zu beziehen bei: Vereinigung Schweizerischer Strassenfachleute, Seefeldstr. 9,
+8008 Zürich
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404). Siehe auch die SchlB
+am Schluss dieser V.
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+Eingefügt durch Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 1931).
+Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 1931).
+
+Verkehrsregelnverordnung
+
 d.
+
+741.11
 
 der Fahrbahn von Nebenstrassen, wenn entlang der Strasse Trottoirs sowie
 Fuss- und Radwege fehlen und das Verkehrsaufkommen im Zeitpunkt der
@@ -2191,22 +2216,6 @@ gewähren. Beim Überqueren der Fahrbahn dürfen sie nur im Schritttempo fahren.
 3 Sie müssen auf der Fahrbahn rechts fahren. Auf Radwegen haben sie die für die
 
 Radfahrer vorgeschriebene Fahrtrichtung einzuhalten.
-
-153
-
-Eingefügt durch Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 1931).
-154 Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 1931).
-155 Eingefügt durch Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 1931).
-
-31
-
-741.11
-
-Strassenverkehr
-
 4 Nachts und wenn die Sichtverhältnisse es erfordern, sind fahrzeugähnliche Geräte
 
 oder ihre Benützer auf der Fahrbahn und auf Radwegen mit einem nach vorne weiss
@@ -2218,18 +2227,29 @@ Art. 51
 Reiter
 (Art. 50 Abs. 1 und 4 SVG)
 
-1 Auf Strassen mit starkem Verkehr dürfen nur geübte Reiter und nur auf verkehrs-
-
-gewohnten Tieren reiten. Ein Reiter darf höchstens ein Handpferd mitführen.
+1 Auf Strassen mit starkem Verkehr dürfen nur geübte Reiter und nur auf verkehrsgewohnten Tieren reiten. Ein Reiter darf höchstens ein Handpferd mitführen.
 2 Das Reiten zu zweit nebeneinander ist nur gestattet in einem geschlossenen Ver-
 
 band von wenigstens sechs Reitern sowie ausserorts bei Tag auf Strassen mit schwachem Verkehr.
+
+155
+
+Eingefügt durch Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 1931).
+
+31
+
+741.11
 Art. 52
+
+Strassenverkehr
 
 Einzelne Tiere, Herden
 (Art. 50 Abs. 2–4 SVG)
 
-1 Wer ein Tier führt, muss es ständig in seiner Gewalt haben. Tiere dürfen nur geeigneten Führern anvertraut werden.
+1 Wer ein Tier führt, muss es ständig in seiner Gewalt haben. Tiere dürfen nur geeig-
+
+neten Führern anvertraut werden.
 2 Ein einzelnes Tier darf in Berggegenden am linken Strassenrand geführt werden,
 
 wenn Führer und Tier dort sicherer sind.
@@ -2256,23 +2276,15 @@ hinten sichtbares, nicht blendendes gelbes Licht zu tragen. Das Reittier ist zud
 rückstrahlenden Gamaschen zu versehen. Bei Reiterkolonnen und Tiergruppen muss
 wenigstens links vorne und hinten ein gelbes Licht verwendet werden.156
 
-156
-
-32
-
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-
-Verkehrsregelnverordnung
-
-741.11
-
 3. Teil: Verhalten bei Unfällen
 Art. 54
 
 Sicherung der Unfallstelle
 (Art. 51 Abs. 1 und 4 SVG)
 
-1 Entstehen durch Unfälle, Fahrzeugpannen, herabgefallene Ladungen, ausgeflossenes Öl usw. Verkehrshindernisse oder andere Gefahren, so müssen die Beteiligten,
+1 Entstehen durch Unfälle, Fahrzeugpannen, herabgefallene Ladungen, ausgeflosse-
+
+nes Öl usw. Verkehrshindernisse oder andere Gefahren, so müssen die Beteiligten,
 namentlich auch Mitfahrende, sofort Sicherheitsmassnahmen treffen.
 2 Die Polizei ist sofort zu benachrichtigen, wenn eine Gefahr nicht unverzüglich
 
@@ -2281,7 +2293,18 @@ Gewässer oder Grundwasser verunreinigen könnten. Wird der Bahnbetrieb behinder
 3 Schaulustige dürfen sich nicht bei Unfallstellen aufhalten und keine Fahrzeuge in
 
 der Nähe parkieren.
+
+156
+
+32
+
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+
+Verkehrsregelnverordnung
+
 Art. 55
+
+741.11
 
 Unfälle mit Personenschaden
 (Art. 51 Abs. 1 und 2 SVG)
@@ -2318,11 +2341,6 @@ Sachverhaltes gewährleistet sind.
 
 oder beteiligt sein konnte, so hat er unverzüglich zur Unfallstelle zurückzukehren
 oder sich beim nächsten Polizeiposten zu melden.
-33
-
-741.11
-
-Strassenverkehr
 
 4. Teil: Verwendung der Fahrzeuge
 1. Abschnitt: Allgemeine Bestimmungen
@@ -2336,6 +2354,13 @@ Allgemeines
 
 mässem Zustand sind und das erforderliche Zubehör, wie das Pannensignal, vorhanden ist. Namentlich nach Reparaturen und Waschen des Fahrzeugs muss er die
 Bremsen prüfen.
+
+33
+
+741.11
+
+Strassenverkehr
+
 2 Kontrollschilder,
 
 Geschwindigkeitstafeln und ähnliche Zeichen müssen in gut
@@ -2369,26 +2394,6 @@ vorne weiss und nach hinten rot leuchten; die Rückstrahler dürfen sich höchst
 Fahrzeug auf der Rückseite um mehr als 1 m überragen, ist mit einem Signalkörper
 (Kugel, Pyramide usw.) zu kennzeichnen, der eine Projektionsfläche von rund
 1000 cm2 in der Längsachse des Fahrzeugs aufweist und mit rund 10 cm breiten rotweissen Streifen sowie mit Rückstrahlern oder Reflexmaterial versehen ist.161
-
-157
-158
-159
-160
-161
-
-34
-
-Zweiter Satz eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 10. Dez. 1973 (AS 1973 2155).
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-
-Verkehrsregelnverordnung
-
-741.11
-
 3 Bewegliche Teile, wie Kranarme oder Haken, sind für die Fahrt zu sichern; Hebe-
 
 gabeln müssen hochgeklappt sein oder gut sichtbare Schutzkasten tragen.
@@ -2402,6 +2407,30 @@ Zeichen zu beleuchten oder Markierlichter anzubringen.162 163
 
 links und rechts aussen je einen Rückspiegel tragen, der dem Fahrer erlaubt, die
 Fahrbahn seitlich neben den Ladungen oder Anhängern und nach hinten mindestens
+157
+158
+159
+160
+161
+162
+163
+
+34
+
+Zweiter Satz eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 10. Dez. 1973 (AS 1973 2155).
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+Fassung des letzten Satzes gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+(AS 1989 410).
+
+Verkehrsregelnverordnung
+
+741.11
+
 100 m weit zu überblicken.164 Ausgenommen sind landwirtschaftliche Motorfahrzeuge, die Anhänger mit einer mehr als 2,55 m breiten Ladung ziehen.165 166
 Art. 59
 
@@ -2427,18 +2456,26 @@ und einer bauartbedingten Höchstgeschwindigkeit von 50 km/h und mehr müssen im
 Hinblick auf ihre Abgasemissionen, die in der Schweiz zugelassenen Motorwagen
 mit Selbstzündungsmotor im Hinblick auf ihre Abgas- und Rauchemissionen gewartet werden. Ausgenommen sind Motorwagen, die vor dem 1. Januar 1976 erstmals
 immatrikuliert wurden, landwirtschaftliche Arbeitskarren sowie Fahrzeuge von
+Haltern, die diplomatische oder konsularische Vorrechte und Immunitäten geniessen.169
+2 An Fahrzeugen, die der Abgaswartung unterstehen, muss der Halter diejenigen
 
-162
-163
+Teile, die auf die Abgasemissionen einen Einfluss ausüben (Art. 35 VTS170), innerhalb der nachfolgenden Fristen warten lassen:171
+a.
+
 164
 165
 166
 167
 168
 
-Fassung des letzten Satzes gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 410).
+169
+170
+171
+
+leichte Motorwagen mit Fremdzündungsmotor und einer bauartbedingten
+Höchstgeschwindigkeit von 50 km/h und mehr:
+– ohne Katalysator alle 12 Monate
+– mit Katalysator alle 24 Monate
 Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2883).
 Fassung des letzten Satzes gemäss Ziff. I der V vom 6. Mai 1998 (AS 1998 1465).
@@ -2449,23 +2486,17 @@ Eingefügt durch Ziff. I der V vom 13. Nov. 1985 (AS 1985 1841). Fassung gemäss
 der V vom 22. Dez. 1993, in Kraft seit 1. Juli 1994, mit Ausnahme von Bst. a, welcher am
 1. Febr. 1994 in Kraft getreten ist (AS 1994 167). Siehe auch die SchlB dieser Änd. am
 Ende der vorliegenden V.
+Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
+technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+SR 741.41
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
 
 35
 
 741.11
 
 Strassenverkehr
-
-Haltern, die diplomatische oder konsularische Vorrechte und Immunitäten geniessen.169
-2 An Fahrzeugen, die der Abgaswartung unterstehen, muss der Halter diejenigen
-
-Teile, die auf die Abgasemissionen einen Einfluss ausüben (Art. 35 VTS170), innerhalb der nachfolgenden Fristen warten lassen:171
-a.
-
-leichte Motorwagen mit Fremdzündungsmotor und einer bauartbedingten
-Höchstgeschwindigkeit von 50 km/h und mehr:
-– ohne Katalysator alle 12 Monate
-– mit Katalysator alle 24 Monate
 
 b.
 
@@ -2497,38 +2528,6 @@ Allgemeines
 
 Plätze bewilligt sind.176
 3 ...177
-
-169
-170
-171
-172
-173
-174
-175
-176
-177
-
-36
-
-Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
-technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-SR 741.41
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Ausdruck gemäss Art. 1 Ziff. 4 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
-(AS 1998 1796). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
-Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2002
-(AS 2000 2883).
-Aufgehoben durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 2883).
-
-Verkehrsregelnverordnung
-
-741.11
-
 4 In Räumen, die sich nicht von innen öffnen lassen, dürfen keine Personen mitfah-
 
 ren; polizeiliche Transporte sind ausgenommen.
@@ -2547,6 +2546,31 @@ Mitfahren auf Fahrzeugen zum Sachentransport und dergleichen178
 
 schaftliche Motorfahrzeuge – darf nur das Personal zum Auf- und Abladen und zur
 Überwachung der Ladung mitgeführt werden, auf Fahrten zwischen Betrieb und
+172
+173
+174
+175
+176
+177
+178
+
+36
+
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Ausdruck gemäss Art. 1 Ziff. 4 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
+(AS 1998 1796). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
+Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2002
+(AS 2000 2883).
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 2883).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+
+Verkehrsregelnverordnung
+
+741.11
+
 Arbeitsstelle auch weiteres Arbeitspersonal.179 Mitfahrende müssen auf eingerichteten Sitz- und Stehplätzen oder einer geschützten Ladefläche Platz nehmen.180
 2 Motorwagen zum Sachentransport können zu andern nicht berufsmässigen Perso-
 
@@ -2574,31 +2598,6 @@ Mitfahren auf landwirtschaftlichen Fahrzeugen
 
 sonal und Familienangehörige des Betriebsinhabers oder seiner Arbeitnehmer und
 nur bei landwirtschaftlichen Fahrten mitgeführt werden.184
-
-178
-179
-180
-181
-182
-183
-184
-
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Anhang Ziff. 1 der V vom 25. März 1998, in Kraft seit 1. Mai 1998
-(AS 1998 1188).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-
-37
-
-741.11
-
-Strassenverkehr
-
 2 Auf landwirtschaftlichen Motorfahrzeugen, Anhängern und Tierfuhrwerken dürfen
 
 Mitfahrende nur auf eingerichteten Sitz- oder Stehplätzen, auf der Ladebrücke oder
@@ -2611,7 +2610,29 @@ nur gestattet, wenn kein Anhänger mitgeführt wird.
 4 Kinder bis zum vollendeten 7. Altersjahr müssen von einem mehr als 14 Jahre alten
 
 Mitfahrenden beaufsichtigt werden oder auf sicherem Kindersitz mitfahren.
+
+179
+180
+181
+182
+183
+184
+
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Anhang Ziff. 1 der V vom 25. März 1998, in Kraft seit 1. Mai 1998
+(AS 1998 1188).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+
+37
+
+741.11
 Art. 63
+
+Strassenverkehr
 
 Mitfahren auf Motorrädern und Fahrrädern
 (Art. 30 Abs. 1 SVG)
@@ -2636,29 +2657,6 @@ nicht überschritten wird.188 189
 
 als Pedalpaare vorhanden sind.190
 
-185
-186
-187
-188
-189
-190
-
-38
-
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
-technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
-
-741.11
-
-Verkehrsregelnverordnung
-
 III. Masse und Gewichte
 Art. 64191
 
@@ -2673,6 +2671,40 @@ Wärmedämmung mindestens 45 mm dick sind, 2,60 m breit sein.193 Für den seitli
 
 keit bis 30 km/h, landwirtschaftliche Fahrzeuge mit einer Höchstgeschwindigkeit bis
 40 km/h und Tierfuhrwerke dürfen eine Breite von 2,55 m auch auf Strassen aufweisen, auf denen eine Höchstbreite von 2,30 m signalisiert ist.194
+185
+186
+187
+188
+189
+190
+191
+192
+
+193
+194
+
+38
+
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
+technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Eingefügt durch Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge (SR 741.41). Fassung gemäss Ziff. I der V vom
+30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3519).
+Fassung gemäss Ziff. I der V vom 6. Mai 1998 (AS 1998 1465).
+Fassung gemäss Anhang 1 Ziff. 1 der V vom 2. Sept. 1998 (AS 1998 2352).
+
+741.11
+
+Verkehrsregelnverordnung
+
 3 Schneeräumgeräte dürfen breiter sein als die zu ihrem Einsatz verwendeten Fahr-
 
 zeuge, müssen jedoch auffällig gekennzeichnet sein.
@@ -2683,15 +2715,6 @@ Länge
 
 1 Die Länge der Fahrzeuge darf ohne Ladung höchstens betragen für:
 Meter
-
-191
-192
-
-193
-194
-195
-196
-197
 
 a.
 
@@ -2735,25 +2758,6 @@ Gelenkbusse
 
 18,75.197
 
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Eingefügt durch Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge (SR 741.41). Fassung gemäss Ziff. I der V vom
-30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3519).
-Fassung gemäss Ziff. I der V vom 6. Mai 1998 (AS 1998 1465).
-Fassung gemäss Anhang 1 Ziff. 1 der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Dez. 2002
-(AS 2002 3565).
-
-39
-
-741.11
-
-Strassenverkehr
-
 2 Die Länge der Gelenkbusse und der anderen Gesellschaftswagen darf einschliess-
 
 lich der Länge von abnehmbaren Zubehörteilen wie Skiboxen die Höchstlänge nach
@@ -2771,6 +2775,32 @@ Kreisfahrt
 Motorfahrzeuge und Fahrzeugkombinationen im Fahrzustand müssen sich in einer
 Kreisringfläche mit einem äusseren Durchmesser von 25 m und einem inneren
 Durchmesser von 10,60 m bewegen können, ohne dass die Projektion eines Fahrzeugteils (ausgenommen Rückspiegel und vordere Richtungsblinker) auf der Fahrbahn ausserhalb der Kreisringfläche zu liegen kommt. Von dieser Regelung ausgenommen sind landwirtschaftliche Motorfahrzeuge und landwirtschaftliche Fahrzeugkombinationen.200
+
+195
+196
+197
+198
+199
+200
+
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Dez. 2002
+(AS 2002 3565).
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Dez. 2002
+(AS 2002 3565).
+Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Zweiter Satz eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+
+39
+
+741.11
+
+Strassenverkehr
+
 Art. 66
 
 Höhe
@@ -2788,40 +2818,6 @@ betragen:205
 a.206 40,00 t bei Motorfahrzeugen mit mehr als vier Achsen, Anhängerzügen und
 Sattelmotorfahrzeugen bzw. 44,00 t bei diesen Fahrzeugen im unbegleiteten
 kombinierten Verkehr;
-
-198
-199
-200
-201
-202
-203
-204
-205
-206
-
-40
-
-Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Dez. 2002
-(AS 2002 3565).
-Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Zweiter Satz eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-Letzter Satz aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2882).
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-
-Verkehrsregelnverordnung
-
-741.11
-
 b.207 32,00 t bei Motorfahrzeugen mit vier Achsen;
 c.
 
@@ -2850,11 +2846,41 @@ h.
 10,00 t bei einachsigen Anhängern.
 
 1bis Als unbegleiteter kombinierter Verkehr gilt die Beförderung von Ladebehältern
+
 (Container, Wechselaufbau) oder die Überführung eines Sattelanhängers von oder zu
 einer beliebigen schweizerischen Umladestation der Bahn bzw. von oder zu einem
 schweizerischen Hafen, ohne dass das Ladegut beim Übergang vom einen zum
 anderen Verkehrsträger das Transportgefäss wechselt. Das UVEK kann festlegen,
 welche in Grenznähe liegenden ausländischen Umladestationen den schweizerischen
+
+201
+202
+203
+204
+205
+206
+207
+
+40
+
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+Letzter Satz aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2882).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+
+Verkehrsregelnverordnung
+
+741.11
+
 gleichgestellt sind. Der Fahrzeugführer muss im unbegleiteten kombinierten Verkehr
 ein geeignetes Nachweisdokument (z. B. Frachtbrief der Bahn) mitführen.208
 2 Die Achslasten dürfen höchstens betragen für:
@@ -2906,21 +2932,6 @@ Achslast von 9,50 t je Achse nicht überschritten wird
 
 19,00
 
-207
-
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-208 Eingefügt durch Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-
-41
-
-741.11
-
-Strassenverkehr
-
-Tonnen
-
 g.
 
 Doppelachsen von Anhängern mit einem Achsabstand von 1,80 m
@@ -2961,6 +2972,20 @@ eingetragene Anhängelast nicht übersteigen.
 
 sen worden sind, beträgt die zulässige Achslast nach Absatz 2 Buchstaben b und c
 Ziffer 1 12,00 t.
+208
+
+Eingefügt durch Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+209 Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+210 Fassung gemäss Anhang 1 Ziff. 1 der V vom 2. Sept. 1998 (AS 1998 2352).
+
+41
+
+741.11
+
+Strassenverkehr
+
 7 Für Fahrzeuge, die vor dem 1. Oktober 1997 erstmals zum Verkehr zugelassen
 
 worden sind, beträgt die zulässige Achslast nach Absatz 2 Buchstabe f 20,00 t, wenn
@@ -2980,30 +3005,6 @@ Anhänger an Motorwagen
 1 An Motorwagen und Motoreinachsern darf höchstens ein Anhänger mitgeführt
 
 werden.214
-
-209
-210
-211
-212
-213
-214
-
-42
-
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-Fassung gemäss Anhang 1 Ziff. 1 der V vom 2. Sept. 1998 (AS 1998 2352).
-Aufgehoben durch Ziff. I der V vom 30. Juni 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 3519).
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Für Anhänger an Gesellschaftswagen im Linienverkehr vgl. Artikel 76
-
-Verkehrsregelnverordnung
-
-741.11
-
 2 Es gelten folgende Ausnahmen:
 
 a.
@@ -3031,6 +3032,32 @@ Verkehr konzessionierter Transportunternehmungen verwendet werden. An Gesellscha
 5 Sattelanhänger dürfen an leichten Sattelschleppern nur mitgeführt werden, wenn
 
 das eingetragene Gewicht des Zuges nicht überschritten wird.217
+
+211
+212
+213
+214
+215
+216
+217
+
+42
+
+Aufgehoben durch Ziff. I der V vom 30. Juni 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 3519).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Für Anhänger an Gesellschaftswagen im Linienverkehr vgl. Artikel 76
+Fassung des Satzes gemäss Anhang 1 Ziff. 1 der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Anhang 1 Ziff. 1 der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+
+Verkehrsregelnverordnung
+
+741.11
+
 6 Im Ernstfall und bei Ernstfallübungen dürfen an Motorwagen zwei Feuerwehr-
 
 oder Zivilschutzanhänger oder zwei für Hand- oder Pferdezug eingerichtete Feuerwehrgeräte mitgeführt werden.218
@@ -3055,27 +3082,6 @@ Sicherheitsvorkehren bei Anhängern
 ger zuverlässig angekuppelt ist, Bremsen und Beleuchtung einwandfrei wirken und
 bei Vorwärtsfahrt auch in Kurven ein Anstossen am Zugfahrzeug ausgeschlossen
 ist.220
-
-215
-216
-217
-
-Fassung des Satzes gemäss Anhang 1 Ziff. 1 der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Anhang 1 Ziff. 1 der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-218 Eingefügt durch Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-219 Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-220 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-
-43
-
-741.11
-
-Strassenverkehr
-
 2 Der
 
 Fahrzeugführer und seine Hilfspersonen haben nötigenfalls Sicherheitsmassnahmen zu treffen und namentlich eine allfällige Lenkung des Anhängers
@@ -3094,9 +3100,34 @@ von Motorfahrzeugen und Fahrrädern* sowie Mitfahrende dürfen keine
 Fahrzeuge und Gegenstände stossen, ziehen oder schleppen. Untersagt ist auch das
 Ziehen von Skifahrern, Sportschlitten u. dgl. sowie das Führen von Tieren. Erwachsene Radfahrer dürfen jedoch mit der gebotenen Vorsicht einen Hund an der Leine
 führen.
+
 2 Die kantonale Behörde kann das Schleppen von Holz u. dgl. auf Strassen ohne
 
 Belag oder mit Schneebelag gestatten, ebenso das Ziehen von Skifahrern in Wintersportgebieten.
+
+218
+219
+220
+221
+
+222
+
+Eingefügt durch Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Art. 36 Ziff. 1 des BRB vom 27. Aug. 1969 über administrative
+Ausführungsbestimmungen zum Strassenverkehrsgesetz, in Kraft seit 1. Okt. 1969
+(AS 1969 793).
+Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+
+43
+
+741.11
+
+Strassenverkehr
+
 3 Motorfahrzeuge
 
 dürfen ein anderes Motorfahrzeug (ausser ein Motorrad) zum
@@ -3119,31 +3150,6 @@ Die kantonale Behörde kann das Schleppen von zwei Traktoren oder leichten Motor
 
 wenn die Abschleppvorrichtung seine Lenkung nicht gewährleistet. Auf Motorfahrzeugen, die an einem Kran oder auf einem Rolli geschleppt werden, dürfen keine
 Personen fahren.225
-
-221
-
-222
-223
-224
-225
-
-44
-
-Fassung gemäss Art. 36 Ziff. 1 des BRB vom 27. Aug. 1969 über administrative
-Ausführungsbestimmungen zum Strassenverkehrsgesetz, in Kraft seit 1. Okt. 1969
-(AS 1969 793).
-Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
-technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-Verkehrsregelnverordnung
-
-741.11
-
 3 Motorfahrzeuge,
 
 die nicht selbst gebremst werden können, müssen mit dem
@@ -3158,6 +3164,29 @@ das Seil nötigenfalls sofort lösen können.
 5 Schleppstangen dürfen höchstens 5 m, Schleppseile höchstens 8 m lang sein. Das
 
 Seil ist in der Mitte auffällig zu kennzeichnen. Ketten dürfen nicht verwendet werden, bei Motorrädern auch keine metallischen Seile.
+
+223
+224
+225
+226
+227
+
+44
+
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
+technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+
+Verkehrsregelnverordnung
+
+741.11
 
 V. Ladung
 Art. 73
@@ -3182,36 +3211,6 @@ keine festen Gegenstände über den Fahrzeugrand vorstehen;
 
 d.232 Fahrräder, die hinten an Motorfahrzeugen befestigt sind, sofern die Überragung nicht mehr als 20 cm pro Seite (Art. 38 Abs. 1bis VTS) und die
 Gesamtbreite nicht mehr als 2 m beträgt.233
-226
-227
-228
-229
-230
-231
-232
-233
-
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Ziff. I der V vom 6. Mai 1998 (AS 1998 1465).
-Fassung gemäss Ziff. I der V vom 6. Mai 1998 (AS 1998 1465).
-Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-Fassung gemäss Ziff. II der V vom 19. Febr. 1992, in Kraft seit 1. April 1992
-(AS 1992 536).
-
-45
-
-741.11
-
-Strassenverkehr
-
 3 Die Ladung darf bei Motorfahrzeugen, von der Mitte der Lenkvorrichtung gemes-
 
 sen, höchstens 3,00 m nach vorne und bei Motorfahrzeugen und Anhängern höchstens 5,00 m hinter die Mitte der Hinterachse oder den Drehpunkt der Hinterachsen
@@ -3227,7 +3226,35 @@ che die Sicht nicht behindern.
 7 Wo wegen Vereisung Gleitgefahr besteht, darf keine Ware transportiert werden,
 
 von der Wasser auf die öffentliche Strasse abtropft, z.B. nasser Kies, Sand u. dgl.
+228
+229
+230
+231
+232
+233
+234
+235
+
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Ziff. I der V vom 6. Mai 1998 (AS 1998 1465).
+Fassung gemäss Ziff. I der V vom 6. Mai 1998 (AS 1998 1465).
+Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+Fassung gemäss Ziff. II der V vom 19. Febr. 1992, in Kraft seit 1. April 1992
+(AS 1992 536).
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+
+45
+
+741.11
 Art. 74236
+
+Strassenverkehr
 
 Transport von Tieren
 (Art. 30 Abs. 4 SVG)
@@ -3247,37 +3274,7 @@ dert werden.
 
 bleiben die Bestimmungen der Verordnung vom 15. Dezember
 1967239 zum Bundesgesetz über die Bekämpfung von Tierseuchen und der Tierschutzverordnung vom 27. Mai 1981240.
-
-234
-235
-236
-237
-238
-239
-
-240
-
-46
-
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Art. 72 Ziff. 2 der Tierschutzverordnung vom 27. Mai 1981, in Kraft seit
-1. Juli 1981 (SR 455.1).
-SR 741.41
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-[AS 1967 2042, 1971 371, 1974 840, 1976 1136, 1977 1194 Art. 84 Abs. 1, 1978 325,
-1980 1064, 1982 1300, 1984 1039, 1985 1346, 1988 206 800 Art. 89 Ziff. 4, 1990 375,
-1991 370 Anhang Ziff. 22 1333, 1993 920 Art. 29 Ziff. 4 3373. AS 1995 3716 Art. 314
-Ziff. 1]. Siehe heute die V vom 27. Juni 1995 (SR 916.401).
-SR 455.1
-
-Verkehrsregelnverordnung
-
 Art. 75
-
-741.11
 
 Leichentransport
 (Art. 57 Abs. 1 SVG)
@@ -3301,7 +3298,38 @@ Linienverkehr
 
 1 Wenn es die örtlichen Verhältnisse gestatten, können die Kantone auf ihrem Gebiet
 für Fahrzeuge zum Personentransport, die ausschliesslich im regionalen fahrplanmässigen Verkehr konzessionierter Transportunternehmungen eingesetzt werden,
-Ausnahmen bewilligen hinsichtlich Gesamtgewicht, Achsbelastung und Kreisfahrbedingungen und nach den Absätzen 2–4 auch hinsichtlich des Mitführens von
+Ausnahmen bewilligen hinsichtlich Gesamtgewicht, Achsbelastung und Kreisfahr-
+
+236
+237
+238
+239
+
+240
+241
+242
+
+46
+
+Fassung gemäss Art. 72 Ziff. 2 der Tierschutzverordnung vom 27. Mai 1981, in Kraft seit
+1. Juli 1981 (SR 455.1).
+SR 741.41
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+[AS 1967 2042, 1971 371, 1974 840, 1976 1136, 1977 1194 Art. 84 Abs. 1, 1978 325,
+1980 1064, 1982 1300, 1984 1039, 1985 1346, 1988 206 800 Art. 89 Ziff. 4, 1990 375,
+1991 370 Anhang Ziff. 22 1333, 1993 920 Art. 29 Ziff. 4 3373. AS 1995 3716 Art. 314
+Ziff. 1]. Siehe heute die V vom 27. Juni 1995 (SR 916.401).
+SR 455.1
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+
+Verkehrsregelnverordnung
+
+741.11
+
+bedingungen und nach den Absätzen 2–4 auch hinsichtlich des Mitführens von
 Anhängern und der Ausmasse der Fahrzeuge.
 2 Die Kantone können an Gesellschaftswagen bewilligen:
 
@@ -3321,33 +3349,17 @@ a.
 
 25 m
 
+beim Gelenkbus;
+
 b.244 18,75 m
 c.
 25 m
-
-beim Gelenkbus;
-beim Sattelmotorfahrzeug mit Gepäckanhänger;
-beim Gesellschaftswagen mit Anhänger zum Personentransport;
-
-241
-242
-
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-243 Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-244 Fassung gemäss Ziff. I der V vom 6. Mai 1998 (AS 1998 1465).
-
-47
-
-741.11
 d.
-
-Strassenverkehr
 
 28 m
 
+beim Sattelmotorfahrzeug mit Gepäckanhänger;
+beim Gesellschaftswagen mit Anhänger zum Personentransport;
 beim Gesellschaftswagen, wenn ein Anhänger zum Personentransport und ein Gepäckanhänger mitgeführt werden, und
 beim Gelenkbus mit Gepäckanhänger.
 
@@ -3362,16 +3374,41 @@ Arbeitsmotorwagen; Schlittenanhänger; Transportbehälter246
 
 Bestandteilen für die Maschine sowie Werkzeugen und Arbeitsgeräten keine Waren
 befördert werden; dies gilt nicht für Fahrzeuge der Feuerwehr und des Zivilschutzes.247
-2 Die kantonale Behörde kann die Beförderung von Waren gestatten für den werkin-
+2 Die kantonale Behörde kann die Beförderung von Waren gestatten für den werk-
 
-ternen Verkehr auf öffentlicher Strasse, zum Warenumschlag zwischen benachbarten
-Stationen öffentlicher Transportunternehmungen und für Erdbewegungen über die
-Strasse und längs eines Bauplatzes durch Fahrzeuge mit Lademulden.
+internen Verkehr auf öffentlicher Strasse, zum Warenumschlag zwischen benachbarten Stationen öffentlicher Transportunternehmungen und für Erdbewegungen über
+die Strasse und längs eines Bauplatzes durch Fahrzeuge mit Lademulden.
 3 Das
 
 Mitführen von Schlittenanhängern zum Personen- oder Gütertransport an
 Traktoren und Motorwagen mit Allradantrieb kann von der für Ausnahmebewilligungen zuständigen Behörde (Art. 79) für bestimmte Strecken nach den Richtlinien
 des ASTRA248 gestattet werden.249
+
+243
+244
+245
+246
+247
+248
+
+249
+
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+Fassung gemäss Ziff. I der V vom 6. Mai 1998 (AS 1998 1465).
+Aufgehoben durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 3565).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Ausdruck gemäss Anhang Ziff. 6 der Organisationsverordnung vom 6. Dez. 1999 für das
+Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
+(SR 172.217.1). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+
+47
+
+741.11
+
+Strassenverkehr
 
 4 Fahrbare Transportbehälter dürfen mit Bewilligung des Kantons, auf dessen Gebiet
 
@@ -3388,38 +3425,7 @@ Bewilligungen
 1 Fahrzeuge, die wegen der Ladung den Vorschriften über Masse und Gewichte nicht
 
 entsprechen, sowie Ausnahmefahrzeuge (Art. 25 VTS252) dürfen auf öffentlichen
-Strassen nur auf Grund einer schriftlichen Bewilligung verkehren.253 Einzelbewilli245
-246
-247
-248
-
-249
-250
-251
-252
-253
-
-48
-
-Aufgehoben durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 3565).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Ausdruck gemäss Anhang Ziff. 6 der Organisationsverordnung vom 6. Dez. 1999 für das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-(SR 172.217.1). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-SR 741.41
-Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-Verkehrsregelnverordnung
-
-741.11
-
-gungen werden für eine oder mehrere bestimmte Fahrten und Dauerbewilligungen
+Strassen nur auf Grund einer schriftlichen Bewilligung verkehren.253 Einzelbewilligungen werden für eine oder mehrere bestimmte Fahrten und Dauerbewilligungen
 für beliebig häufige Fahrten erteilt.254 Bewilligungen für Übergewicht dürfen nur für
 Fahrzeuge bzw. Fahrzeugkombinationen erteilt werden, die gemäss Fahrzeugausweis
 für das gesetzlich zulässige Höchstgewicht zugelassen sind.255
@@ -3433,27 +3439,26 @@ des Kantonsgebietes;
 c.259 die Verwendung von Raupenfahrzeugen in Wintersportgebieten; Dauerbewilligungen für Raupenfahrzeuge können mit Zustimmung der betroffenen
 Kantone auch für Wintersportgebiete, die Teile mehrerer Kantone umfassen,
 erteilt werden;
-d.260 den Transport unteilbarer Güter innerhalb des Kantonsgebietes;
-e.261 die Beförderung von beladenen Eisenbahnwagen mit Rollschemeln innerhalb
-des Kantonsgebietes und mit Zustimmung der betroffenen Kantone auch für
-ausserkantonale Strecken;
-f.262 den Transport unteilbarer Güter und die Verwendung von Ausnahmefahrzeugen im Rahmen der Limiten von Artikel 79 Absatz 2 Buchstabe a.263
-2bis Bei Ausnahmefahrzeugen, deren Abmessungen und Gewichte die Limiten nach
-Artikel 79 Absatz 2 Buchstabe a nicht überschreiten, kann die Dauerbewilligung im
-Fahrzeugausweis als Verfügung der Behörde eingetragen werden, sofern die Kreisfahrbedingungen nach Artikel 65a eingehalten sind.264
 
+250
+251
+252
+253
 254
 255
 256
 257
 258
 259
-260
-261
-262
-263
-264
 
+48
+
+Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+SR 741.41
+Fassung gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
 Zweiter Satz eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2883).
 Dritter Satz eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
@@ -3466,23 +3471,19 @@ Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2883).
 Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 3519).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-Eingefügt durch Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 2883). Fassung gemäss Ziff. I
-der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3519).
 
-49
+Verkehrsregelnverordnung
 
 741.11
 
-Strassenverkehr
-
+d.260 den Transport unteilbarer Güter innerhalb des Kantonsgebietes;
+e.261 die Beförderung von beladenen Eisenbahnwagen mit Rollschemeln innerhalb
+des Kantonsgebietes und mit Zustimmung der betroffenen Kantone auch für
+ausserkantonale Strecken;
+f.262 den Transport unteilbarer Güter und die Verwendung von Ausnahmefahrzeugen im Rahmen der Limiten von Artikel 79 Absatz 2 Buchstabe a.263
+2bis Bei Ausnahmefahrzeugen, deren Abmessungen und Gewichte die Limiten nach
+Artikel 79 Absatz 2 Buchstabe a nicht überschreiten, kann die Dauerbewilligung im
+Fahrzeugausweis als Verfügung der Behörde eingetragen werden, sofern die Kreisfahrbedingungen nach Artikel 65a eingehalten sind.264
 3 Von den Einzelbewilligungen für mehrere Fahrten und von den Dauerbewilligun-
 
 gen ist dem ASTRA und, soweit auf interkantonalen Fahrten die gesetzlichen Masse
@@ -3508,7 +3509,37 @@ werden:
 a.267 Fahrzeuge und Fahrzeugkombinationen dürfen höchstens 30 m lang, 3 m
 breit und 4 m hoch sein sowie höchstens 44 t Betriebsgewicht aufweisen; die
 Achsbelastung darf je Achse 12 t nicht übersteigen;
+
+260
+261
+262
+263
+264
+265
+266
+267
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+Eingefügt durch Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 2883). Fassung gemäss Ziff. I
+der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3519).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+
+49
+
+741.11
 b.
+
+Strassenverkehr
 
 es dürfen nur Durchgangsstrassen nach den Anhängen 1 und 2 Buchstaben A
 und B der Durchgangsstrassenverordnung vom 18. Dezember 1991268 und
@@ -3529,36 +3560,6 @@ Art. 80
 1 Ausnahmen von den gesetzlichen Höchstmassen und Höchstgewichten
 
 (Art. 64–67) sind nur zulässig:272
-
-265
-266
-267
-268
-269
-270
-271
-
-272
-
-50
-
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-SR 741.272
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-Eingefügt durch Ziff. I der V vom 1. Juli 1992 (AS 1993 1142). Aufgehoben durch Ziff. I
-der V vom 15. Juni 2001 (AS 2002 1180). Fassung gemäss Ziff. I der V vom
-30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3519).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-
-Verkehrsregelnverordnung
-
-741.11
-
 a.273 für die Überführung und Verwendung von Ausnahmefahrzeugen, namentlich
 Arbeits- und Raupenfahrzeugen, die wegen ihrer Zweckbestimmung den
 Vorschriften nicht entsprechen können;
@@ -3576,6 +3577,40 @@ signalisierten Höchstbreite Fahrten mit breiteren Fahrzeugen bewilligen, soweit
 Strassenverhältnisse es zulassen.276
 4 ...277
 
+268
+269
+270
+271
+
+272
+273
+274
+275
+276
+277
+
+50
+
+SR 741.272
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+Eingefügt durch Ziff. I der V vom 1. Juli 1992 (AS 1993 1142). Aufgehoben durch Ziff. I
+der V vom 15. Juni 2001 (AS 2002 1180). Fassung gemäss Ziff. I der V vom
+30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3519).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3519).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+Fassung gemäss Ziff. I der V vom 3. Dez. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 78).
+Aufgehoben durch Ziff. I der V vom 30. Juni 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 3519).
+
+Verkehrsregelnverordnung
+
+741.11
+
 Art. 81278
 Art. 82279
 
@@ -3591,36 +3626,6 @@ Die Behörde kann jedoch in begründeten Fällen an Traktoren und Lastwagen höc
 
 Abs. 4), wird auf den Anhänger ausgestellt und auf bestimmte Zugfahrzeuge
 beschränkt.
-
-273
-274
-275
-276
-277
-278
-279
-280
-281
-
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3519).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-Fassung gemäss Ziff. I der V vom 3. Dez. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 78).
-Aufgehoben durch Ziff. I der V vom 30. Juni 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 3519).
-Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
-Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
-technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-51
-
-741.11
-
-Strassenverkehr
-
 Art. 83282
 Art. 84
 
@@ -3648,6 +3653,26 @@ erleichtern, nötigenfalls durch Halten ausserhalb der Fahrbahn.
 die Geschwindigkeit auf 30 km/h oder weniger begrenzt, so dürfen in Ortschaften
 mit mehr als 15 000 Einwohnern zu den folgenden Zeiten keine Ausnahmefahrzeuge
 verkehren und keine Ausnahmetransporte durchgeführt werden:283
+278
+279
+280
+281
+
+Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
+technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+282 Aufgehoben durch Ziff. I der V vom 30. Juni 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 3519).
+283 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+
+51
+
+741.11
+
+Strassenverkehr
+
 a.
 
 von 07.00 Uhr bis 08.30 Uhr;
@@ -3677,20 +3702,6 @@ Zulässige Fahrten
 1 Mit landwirtschaftlichen Motorfahrzeugen und Anhängern, im folgenden landwirt-
 
 schaftliche Fahrzeuge genannt, dürfen auf öffentlichen Strassen nur landwirtschaftliche Fahrten durchgeführt werden, nämlich:
-
-282
-
-Aufgehoben durch Ziff. I der V vom 30. Juni 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 3519).
-283 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
-284 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-
-52
-
-Verkehrsregelnverordnung
-
-741.11
-
 a.
 
 Gütertransporte im Zusammenhang mit der Bewirtschaftung eines Landwirtschaftsbetriebes;
@@ -3734,6 +3745,18 @@ Fahrten zur Bewirtschaftung eines Landwirtschaftsbetriebes
 
 stehen die Fahrten zwischen den verschiedenen Teilen des Betriebes, namentlich
 zwischen Hof und Feld und Wald.
+284
+285
+
+52
+
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+
+Verkehrsregelnverordnung
+
+741.11
+
 2 Zur Bewirtschaftung eines landwirtschaftlichen Betriebes gehören auch die folgen-
 
 den Fahrten, wenn sie nicht für Lieferanten oder Abnehmer erfolgen, die mit dem
@@ -3765,17 +3788,7 @@ gehören.
 gestellt:
 a.
 
-285
-
 Transporte für Meliorationen oder Neulandgewinnung, Güterzusammenlegungen und Rodungen zur landwirtschaftlichen Nutzung des Bodens;
-
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
-
-53
-
-741.11
-
-Strassenverkehr
 
 b.
 
@@ -3804,9 +3817,23 @@ Nebengewerbe, z.B. Mosterei, Sägerei, Futter- und Viehhandel;
 b.
 
 Fahrten für Nichtlandwirte, z.B. Einsammeln von Milch oder andern landwirtschaftlichen Erzeugnissen für eine Sammelstelle und Weitertransport der
+
+286
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+287 Eingefügt durch Ziff. I der V vom 7. April 1982 (AS 1982 531).
+288 Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816). Fassung gemäss Ziff. I
+der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2883).
+
+53
+
+741.11
+
+Strassenverkehr
+
 Produkte, Transport von Holz für Sägereien oder Händler, Abholen des
 Getreides und Rücktransport der Mahlprodukte für Kundenmühlen;
-
 c.
 
 Fahrten, die auf dem Submissionsweg übernommen werden oder in Zusammenhang stehen mit gewerblichen Aufgaben öffentlicher Verwaltungen,
@@ -3830,23 +3857,7 @@ kantonale Behörde kann die gewerbliche Verwendung landwirtschaftlicher
 Fahrzeuge bewilligen:
 a.289 zu Fahrten für Staat und Gemeinde, namentlich für Bau und Unterhalt von
 Strassen und Wegen, für Kehrichtabfuhr und Schneeräumung;
-
-286
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-287 Eingefügt durch Ziff. I der V vom 7. April 1982 (AS 1982 531).
-288 Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816). Fassung gemäss Ziff. I
-der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2883).
-289 Fassung gemäss Ziff. I der V vom 7. April 1982 (AS 1982 531).
-
-54
-
-Verkehrsregelnverordnung
-
 b.
-
-741.11
 
 zu anderen einem allgemeinen Bedürfnis entsprechenden Fahrten, wie Einsammeln der Milch und Transport von der Sammelstelle zur Bahn, Bahncamionnage für abgelegene Gemeinden.
 
@@ -3863,12 +3874,23 @@ an. Für die Versicherung gilt Artikel 61 Absatz 5 sinngemäss.
 
 weitere dem ASTRA zuhanden der interessierten Bundesstellen.
 
+289
+
+54
+
+Fassung gemäss Ziff. I der V vom 7. April 1982 (AS 1982 531).
+
+Verkehrsregelnverordnung
+
+741.11
+
 5. Teil: Verschiedene Bestimmungen
 1. Abschnitt: Sonntags- und Nachtfahrverbot*
 (Art. 2 Abs. 2 SVG)
-*
 
 ...290
+
+*
 
 Art. 91
 
@@ -3892,29 +3914,6 @@ c.294 Sattelmotorfahrzeuge mit einem zulässigen Gesamtzugsgewicht (Art. 7
 Abs. 6 VTS) von über 5 t;
 d.295 Fahrzeuge, die einen Anhänger mit einem zulässigen Gesamtgewicht (Art. 7
 Abs. 4 VTS) von mehr als 3,5 t mitführen.296
-290
-291
-292
-293
-294
-295
-296
-
-Note aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Art. 4 der V vom 30. Mai 1994 über den Bundesfeiertag, in Kraft
-seit 1. Juli 1994 (SR 116).
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
-Eingefügt durch Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-
-55
-
-741.11
-
-Strassenverkehr
-
 4 Vom Sonntags- und Nachtfahrverbot sind ausgenommen:
 
 a.
@@ -3934,6 +3933,37 @@ d.297 Fahrten der Feuerwehr, des Zivilschutzes, der Sanität, der Polizei und de
 Militärs sowie Fahrten zur Hilfeleistung bei Katastrophen;
 e.298 Gewerbliche Traktoren, Motorkarren und Arbeitskarren sowie deren Anhänger, sofern die Fahrzeuge während den Verbotszeiten ausschliesslich für
 landwirtschaftliche Fahrten verwendet werden (Art. 86 ff.);299
+290
+291
+292
+293
+294
+295
+296
+297
+298
+299
+
+Note aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Art. 4 der V vom 30. Mai 1994 über den Bundesfeiertag, in Kraft
+seit 1. Juli 1994 (SR 116).
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+Eingefügt durch Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Febr. 2005
+(AS 2004 5055).
+Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+
+55
+
+741.11
+
+Strassenverkehr
+
 f.300 Fahrten der Schweizerischen Post im Rahmen der Universaldienstverpflichtung (Art. 2 des Postgesetzes vom 30. April 1997301, PG); bei solchen Fahrten kann ein Viertel des Ladevolumens mit Transportgütern aus dem Bereich
 der Wettbewerbsdienste (Art. 9 PG) aufgefüllt werden.
 5 Zulässig sind ferner Fahrten zur Hilfeleistung bei Unfällen, Fahrzeugpannen und
@@ -3944,7 +3974,7 @@ nächsten Polizeipostens mitzuführen.
 6 ...302
 7 Wer in der Verbotszeit fahren darf, hat jede vermeidbare Ruhestörung zu unterlas-
 
-sen, z.B. unnötige Fahrmanöver.
+sen, z. B. unnötige Fahrmanöver.
 Art. 92
 
 Ausnahmen
@@ -3956,33 +3986,6 @@ am Sonntag oder zur Nachtzeit dringend ist und weder durch organisatorische Mass
 
 erteilt die Ausnahmebewilligung mit Gültigkeit für die ganze Schweiz. Die Zuständigkeit des Standortkantons entfällt, wenn sein Gebiet nicht berührt wird. Für Fahrzeuge des Bundes ist das ASTRA zuständig; es kann auch über Gesuche aus dem
 Ausland entscheiden.303
-
-297
-298
-299
-300
-301
-302
-303
-
-56
-
-Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Febr. 2005
-(AS 2004 5055).
-Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
-Eingefügt durch Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Febr. 2005
-(AS 2004 5055).
-SR 783.0
-Aufgehoben durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 2883).
-Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
-technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-Verkehrsregelnverordnung
-
-741.11
-
 3 Unter den Bedingungen von Absatz 1 werden Nachtfahrbewilligungen erteilt:
 
 a.
@@ -4006,6 +4009,31 @@ zur Beförderung von Zirkus-, Schausteller-, Marktfahrer-, Orchester-, Theaterma
 
 e.306 zur Beförderung von Tageszeitungen mit redaktionellem Inhalt und von
 Postsendungen im Auftrag und im Rahmen der Universaldienstverpflichtung
+300
+301
+302
+303
+304
+305
+306
+
+56
+
+Eingefügt durch Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Febr. 2005
+(AS 2004 5055).
+SR 783.0
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 2883).
+Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
+technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+SR 817.0
+SR 817.02
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Febr. 2005
+(AS 2004 5055).
+
+Verkehrsregelnverordnung
+
+741.11
+
 der Schweizerischen Post (Art. 2 PG307) sowie zu Fahrten für aktuelle Fernsehreportagen;
 f.
 
@@ -4034,33 +4062,7 @@ falls für eine kurze Leerfahrt.
 7 Bei jedem bewilligten Transport kann ein Viertel des Ladevolumens mit andern
 
 Waren aufgefüllt werden.310
-
-304
-305
-306
-307
-308
-309
-310
-
-SR 817.0
-SR 817.02
-Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Febr. 2005
-(AS 2004 5055).
-SR 783.0
-Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-Zweiter Satz eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-
-57
-
-741.11
 Art. 93
-
-Strassenverkehr
 
 Verfahren
 
@@ -4076,6 +4078,35 @@ zuzustellen.311
 Fahrstrecke und Zeit der Fahrt; es ist das Formular «Sonderbewilligung» (Art. 150
 Abs. 2 Bst. f der V vom 27. Okt. 1976312 über die Zulassung von Personen und
 Fahrzeugen zum Strassenverkehr VZV) zu verwenden.313 314
+
+307
+308
+309
+310
+311
+312
+313
+314
+
+SR 783.0
+Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+Zweiter Satz eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
+SR 741.51
+Fassung des zweiten Halbsatzes gemäss Ziff. I der V vom 15. Nov. 2000,
+in Kraft seit 1. Jan. 2001 (AS 2000 2883).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+
+57
+
+741.11
+
+Strassenverkehr
+
 3 Wird die Bewilligung verweigert, so kann gegen den letztinstanzlichen kantonalen
 
 Entscheid innert 30 Tagen Beschwerde an das UVEK erhoben werden. Wird die
@@ -4106,24 +4137,7 @@ Zeit.
 Motorrädern, Geschicklichkeits-Wettfahrten im Gelände, Rennen mit besonderen
 Fahrzeugen von höchstens 100 ccm Zylinderinhalt (wie sogenannte Karts) und
 Autoslaloms. Der Bundesrat behält sich vor, weitere Ausnahmen zuzulassen.
-
-311
-312
-313
-
-Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
-SR 741.51
-Fassung des zweiten Halbsatzes gemäss Ziff. I der V vom 15. Nov. 2000,
-in Kraft seit 1. Jan. 2001 (AS 2000 2883).
-314 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-
-58
-
-Verkehrsregelnverordnung
-
 Art. 95
-
-741.11
 
 Bewilligungen
 
@@ -4150,7 +4164,14 @@ Kontrollen vorzunehmen und Überschreitungen bei der Bewertung angemessen zu
 berücksichtigen.
 *
 
-Für den Versicherungsnachweis vgl. die Art. 30 und 31 der Verkehrsversicherungsverordnung vom 20. Nov. 1959 (SR 741.31).
+58
+
+Für den Versicherungsnachweis vgl. die Art. 30 und 31 der
+Verkehrsversicherungsverordnung vom 20. Nov. 1959 (SR 741.31).
+
+Verkehrsregelnverordnung
+
+741.11
 
 3. Abschnitt: Strafbestimmung
 Art. 9
@@ -4169,19 +4190,7 @@ regeln und Weisungen erlassen. In besonderen Fällen kann das ASTRA Ausnahmen
 von einzelnen Bestimmungen, namentlich für die Verwendung der Fahrzeuge, gestatten.315 316
 2 Sondervorschriften für den militärischen Strassenverkehr bleiben vorbehalten.
 
-315
-
-Fassung des zweiten Satzes gemäss Anhang Ziff. 6 der Organisationsverordnung vom
-6. Dez. 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation (SR 172.217.1).
-316 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-
-59
-
-741.11
 Art. 98317
-
-Strassenverkehr
 
 Übergangsbestimmung zur Änderung vom 15. Mai 2002
 
@@ -4194,9 +4203,31 @@ Inkrafttreten, Aufhebung bisherigen Rechts
 
 1 Diese Verordnung tritt am 1. Januar 1963 in Kraft.
 2 Am gleichen Tage treten die noch nicht in Geltung stehenden Bestimmungen des
-
 SVG und das Bundesgesetz vom 23. Juni 1961319 betreffend Änderung des Bundesgesetzes über den Strassenverkehr in Kraft. Artikel 12 des SVG ist jedoch auf
 Motorfahrzeuge und Anhänger erst anwendbar, wenn der Bundesrat die erforderlichen Ausführungsvorschriften erlässt.
+
+315
+
+316
+317
+318
+319
+
+Fassung des zweiten Satzes gemäss Anhang Ziff. 6 der Organisationsverordnung vom
+6. Dez. 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und
+Kommunikation (SR 172.217.1).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Aufgehoben durch Ziff. I der V vom 10. Juli 1972 (AS 1972 1573). Fassung gemäss
+Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002 (AS 2002 1931).
+SR 741.41
+AS 1962 1362 (SVG 33 Abs. 1 und 2, 49 Abs. 2)
+
+59
+
+741.11
+
+Strassenverkehr
+
 3 Aufgehoben sind das Bundesgesetz vom 15. März 1932320 über den Motorfahrzeug- und Fahrradverkehr sowie alle Verkehrsregeln des bisherigen Rechts, ferner
 der Bundesratsbeschluss vom 14. Februar 1939321 über die zum Transport von
 lebenden Tieren verwendeten Motorfahrzeuge.
@@ -4211,28 +4242,6 @@ Zu Art. 3b Abs. 3
 Die Helmtrag-Pflicht für die Führer von Motorfahrrädern gilt ab 1. Januar 1990.
 Zu Art. 41 Abs. 1 und 1bis
 Artikel 41 Absätze 1 und 1bis gilt ab 1. Juli 1989.
-
-317
-318
-319
-320
-321
-322
-
-60
-
-Aufgehoben durch Ziff. I der V vom 10. Juli 1972 (AS 1972 1573). Fassung gemäss
-Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002 (AS 2002 1931).
-SR 741.41
-AS 1962 1362 (SVG 33 Abs. 1 und 2, 49 Abs. 2)
-[BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, 1959 679 Art. 107 Abs. 3,
-1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6]
-[BS 9 360]
-AS 1989 410
-
-Verkehrsregelnverordnung
-
-741.11
 
 Schlussbestimmungen der Änderung vom 22. Dezember 1993323
 1 Für die vor dem 1. Juli 1994 immatrikulierten Motorwagen mit Selbstzündungs-
@@ -4249,13 +4258,18 @@ durchführen zu lassen.
 
 durch Einzelprüfung zum Verkehr zugelassen werden, kann die Rauchmessung nach
 bisherigem Anhang 3 der Verordnung vom 27. August 1969324 über Bau und Ausrüstung der Strassenfahrzeuge erfolgen.
-4 An Fahrzeugen, die zwischen dem 1. Juli 1994 und dem 28. Februar 1995 erstmals
-
-in Verkehr gesetzt werden, kann bei der Abgas-Nachkontrolle vor der ersten Inverkehrsetzung auf eine Rauchmessung verzichtet werden.
-
+320
+321
+322
 323
 324
 
+60
+
+[BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, 1959 679 Art. 107 Abs. 3,
+1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6]
+[BS 9 360]
+AS 1989 410
 AS 1994 167
 [AS 1969 821, 1972 1577 1748, 1975 541 Ziff. II 2, 1976 2611, 1979 1922,
 1981 572 Art. 72 Ziff. 3, 1982 495 531 Ziff. II, 1983 627 Art. 88 Ziff. 1, 1984 1338,
@@ -4263,15 +4277,31 @@ AS 1994 167
 1994 167 Ziff. II 214 Ziff. I, II 816 Ziff. II 3 1326. AS 1995 4425 Anhang 1 Ziff. I Bst. a].
 Siehe heute die V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (SR 741.41).
 
+Verkehrsregelnverordnung
+
+741.11
+
+4 An Fahrzeugen, die zwischen dem 1. Juli 1994 und dem 28. Februar 1995 erstmals
+
+in Verkehr gesetzt werden, kann bei der Abgas-Nachkontrolle vor der ersten Inverkehrsetzung auf eine Rauchmessung verzichtet werden.
+
+Schlussbestimmung der Änderung vom 22. Oktober 1997325
+Kleidung nach Artikel 48 Absatz 3 VRV, die nicht der Schweizer Norm SN 640 710
+entspricht, kann noch bis zum 31. Dezember 2000 verwendet werden.
+
+325
+
+AS 1997 2404
+
 61
 
 741.11
 
 Strassenverkehr
 
-Anhang I325
+Anhang I326
 
-325
+326
 
 62
 
@@ -4281,9 +4311,9 @@ Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
 
 Verkehrsregelnverordnung
 
-Anhang II326
+Anhang II327
 
-326
+327
 
 Aufgehoben durch Art. 72 Ziff. 2 der Tierschutzverordnung vom 27. Mai 1981
 (SR 455.1).
