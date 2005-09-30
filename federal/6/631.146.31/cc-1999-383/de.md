@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050901-de-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20051001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 20. September 2005)
+vom 20. September 1999 (Stand am 18. Oktober 2005)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -160,7 +160,8 @@ Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 20
 4969), vom 20. Jan. 2005 (AS 2005 501), vom 28. Jan. 2005 (AS 2005 727), vom
 28. Febr. 2005 (AS 2005 1247), vom 6. April 2005 (AS 2005 1827), vom 29. April 2005
 (AS 2005 2125), Ziff. II der V des EFD vom 21. Juni 2005 (AS 2005 2509), Ziff. I der V
-des EFD vom 18. Aug. 2005 (AS 2005 4237) und vom 31. Aug. 2005 (AS 2005 4567).
+des EFD vom 18. Aug. 2005 (AS 2005 4237), vom 31. Aug. 2005 (AS 2005 4567) und
+vom 28. Sept. 2005 (AS 2005 4729).
 SR 632.10 Anhang
 
 631.146.31
@@ -545,7 +546,7 @@ frei
 27.––
 1.85
 —.50
-8.50
+6.50
 —.60
 6.—
 
@@ -861,7 +862,7 @@ brutto
 10.—
 
 10.—
-17.40
+16.20
 —.60
 
 10.—
@@ -961,7 +962,7 @@ Fr. je 100 kg
 brutto
 
 10.—
-18.—
+16.80
 10.—
 10.—
 10.—
@@ -1802,9 +1803,9 @@ Kristallzucker, fest, unbearbeitet, ohne
 12 00
 99 99
 1701.
-Rohzucker, fest, unbearbeitet, ohne
-11 00 Zusatz von Aroma- oder Farbstoffen
-12 00
+Rohzucker, fest,
+11 00 unbearbeitet, ohne
+12 00 Zusatz von Aroma- oder Farbstoffen
 1702.
 Glukose, fest, chemisch rein oder nicht
 30 29
@@ -1834,11 +1835,11 @@ Mannit, Sorbit, deren
 Ester und Gluconsäure
 
 1.—
-29.58
+31.58
 
 zur Raffinierung
 
-43.—
+44.88
 
 zu technischen Zwecken
 
