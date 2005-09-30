@@ -5,73 +5,89 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/518"
 title: "Verordnung vom 26. September 2003 über die Arbeitsverhältnisse des Personals des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts (PVGer)"
 short: "PVGer"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20040401-de-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20051001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über die Arbeitsverhältnisse des Personals
-des Bundesstrafgerichts
-
 172.220.117
-
-(PVSG)
-vom 26. September 2003 (Stand am 14. Oktober 2003)
+Verordnung
+über die Arbeitsverhältnisse des Personals des
+Bundesstrafgerichts und des Bundesverwaltungsgerichts
+(PVSVG)1
+vom 26. September 2003 (Stand am 27. September 2005)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20001
+gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20002
 verordnet:
 Art. 1
 
 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung regelt die Arbeitsverhältnisse des Personals des Bundesstraf-
+1 Diese Verordnung regelt die Arbeitsverhältnisse des Personals:
 
-gerichts sowie der Verwaltungseinheiten, für die das Bundesstrafgericht administrativ zuständig ist.
+a.
+
+des Bundesstrafgerichts und des Bundesverwaltungsgerichts;
+
+b.
+
+der Verwaltungseinheiten, für die das Bundesstrafgericht administrativ
+zuständig ist.3
+
 2 Soweit diese Verordnung keine besonderen Regelungen enthält, sind die Bundes-
 
-personalverordnung vom 3. Juli 20012 (BPV) und das Ausführungsrecht des Eidgenössischen Finanzdepartements (EFD) zur BPV sowie die Verordnung vom 3. Juli
-20013 über den Schutz von Personaldaten in der Bundesverwaltung anwendbar.
-Art. 2
+personalverordnung vom 3. Juli 20014 (BPV) und das Ausführungsrecht des Eidgenössischen Finanzdepartements (EFD) zur BPV sowie die Verordnung vom 3. Juli
+20015 über den Schutz von Personaldaten in der Bundesverwaltung anwendbar.
+3 Das Bundesstrafgericht und das Bundesverwaltungsgericht regeln die Zuständig-
+
+keit innerhalb des Gerichts für die Arbeitgeberentscheide in einem Reglement.6
+Art. 27
 
 Personalpolitik
 
 1 Die Personalpolitik des Bundesrates und des EFD ist für das Bundesstrafgericht
 
-massgebend, sofern die besondere Stellung oder Funktion des Gerichts nicht etwas
-anderes verlangt. Das Bundesstrafgericht kann sich in Einzelfällen an der HumanResources-Konferenz nach Absprache mit dem Eidgenössischen Personalamt (EPA)
-vertreten lassen.
-2 Das
+und das Bundesverwaltungsgericht massgebend, sofern die besondere Stellung oder
+Funktion der Gerichte nicht etwas anderes verlangt.
+2 Das Bundesstrafgericht und das Bundesverwaltungsgericht koordinieren ihre per-
 
-Bundesstrafgericht koordiniert seine personalpolitischen Massnahmen mit
-dem Bundesgericht und dem Eidgenössischen Versicherungsgericht.
-Art. 3
+sonalpolitischen Massnahmen mit dem Bundesgericht. An der Human-ResourcesKonferenz nehmen die Eidgenössischen Gerichte durch einen gemeinsam bestimmten Vertreter beziehungsweise eine gemeinsam bestimmte Vertreterin teil.
+
+AS 2003 3669
+1
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
+2
+SR 172.220.1
+3
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
+4
+SR 172.220.111.3
+5
+SR 172.220.111.4
+6
+Eingefügt durch Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
+7
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
+
+1
+
+172.220.117
+Art. 38
+
+Bundespersonal
 
 Berichterstattung
 
-Das Bundesstrafgericht erfasst periodisch zuhanden des Parlaments die Daten, die
-über die Erreichung der Ziele des Bundespersonalgesetzes Aufschluss geben.
+Das Bundesstrafgericht und das Bundesverwaltungsgericht erfassen periodisch die
+Daten, die über die Erreichung der Ziele des Bundespersonalgesetzes Aufschluss
+geben. Sie unterbreiten ihren Bericht dem Bundesgericht zuhanden der Bundesversammlung.
 Art. 4
 
 Stellenzugang
 
 Das Amt des Generalsekretärs oder der Generalsekretärin ist Schweizer Staatsangehörigen vorbehalten. Dies gilt auch für den Stellvertreter oder die Stellvertreterin.
-
-AS 2003 3669
-1
-SR 172.220.1
-2
-SR 172.220.111.3
-3
-SR 172.220.111.4
-
-1
-
-172.220.117
 Art. 5
-
-Bundespersonal
 
 Probezeit
 
@@ -84,65 +100,73 @@ oder verlängert werden.
 Gerichtsschreiberinnen und Gerichtsschreiber beträgt die Probezeit sechs Monate.
 3 Bei befristeten Arbeitsverhältnissen oder bei Übertritten aus einer Verwaltungsein-
 
-heit nach Artikel 1 BPV4 kann die Probezeit verkürzt oder ganz auf sie verzichtet
+heit nach Artikel 1 BPV9 kann die Probezeit verkürzt oder ganz auf sie verzichtet
 werden.
-Art. 6
+Art. 610
 
 Arbeitsmarktzulage
 
-Zur Gewinnung und Erhaltung ausgewiesener Personen kann das Bundesstrafgericht
-eine Arbeitsmarktzulage von bis zu 20 Prozent des Höchstbetrages der Beurteilungsstufe A gewähren.
-Art. 7
+Zur Gewinnung und Erhaltung ausgewiesener Personen können das Bundesstrafgericht und das Bundesverwaltungsgericht eine Arbeitsmarktzulage von bis zu
+20 Prozent des Höchstbetrages der Beurteilungsstufe A gewähren.
+Art. 711
 
 Funktionsbewertung
 
-1 Das Bundesstrafgericht bewertet die Funktionen und weist jede Funktion einer
+1 Das Bundesstrafgericht und das Bundesverwaltungsgericht bewerten die Funktio-
 
-Lohnklasse zu. Es wendet dabei die Bewertungskriterien gemäss BPV5 und die
-Richtlinien des EFD sinngemäss an und sorgt dafür, dass das Lohngefüge beim
-Bundesstrafgericht im Vergleich mit den anderen Justizbehörden des Bundes sowie
-der Bundesverwaltung kohärent ist.
-2 Reiht das Bundesstrafgericht eine Funktion in die Lohnklasse 28 oder in eine
+nen und weisen jede Funktion einer Lohnklasse zu. Sie wenden dabei die Bewertungskriterien gemäss BPV12 und die Richtlinien des EFD sinngemäss an. Sie sorgen dafür, dass das Lohngefüge im Vergleich mit der Bundesverwaltung kohärent
+ist, und koordinieren ihre Funktionsbewertungen mit dem Bundesgericht.
+2 Reiht das Bundesstrafgericht oder das Bundesverwaltungsgericht eine Funktion in
 
-höhere Lohnklasse ein, so holt es vorgängig die Zustimmung der Finanzdelegation
-ein. Es legt seinem Antrag ein Gutachten des EFD bei.
-Art. 8
+die Lohnklasse 28 oder in eine höhere Lohnklasse ein, so holt es vorgängig die
+Zustimmung der Finanzdelegation ein. Es legt seinem Antrag ein Gutachten des
+EFD bei.
+
+8
+9
+10
+11
+12
+
+2
+
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
+SR 172.220.111.3
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
+SR 172.220.111.3
+
+Arbeitsverhältnisse des Personals des Bundesstrafgerichts
+und des Bundesverwaltungsgerichts
+
+Art. 813
+
+172.220.117
 
 Wohnort
 
-Das Bundesstrafgericht kann für einzelne Personalkategorien die Pflicht vorsehen,
-an einem bestimmten Ort zu wohnen, sofern dies aus dienstlichen Gründen erforderlich ist.
-Art. 9
+Das Bundesstrafgericht und das Bundesverwaltungsgericht können für einzelne
+Personalkategorien die Pflicht vorsehen, an einem bestimmten Ort zu wohnen,
+sofern dies aus dienstlichen Gründen erforderlich ist.
+Art. 914
 
 Sozialplan
 
 Zuständig für die Ausarbeitung und die Unterzeichnung eines allfälligen Sozialplans
-nach Artikel 31 Absatz 4 des Bundespersonalgesetzes ist das Bundesstrafgericht.
+nach Artikel 31 Absatz 4 des Bundespersonalgesetzes sind das Bundesstrafgericht
+und das Bundesverwaltungsgericht.
 Art. 10
 
 Sozialpartnerschaft
 
 Die Mitsprache und Mitwirkung der von Bundesrat und EFD anerkannten Personalverbände in personalrelevanten Angelegenheiten, insbesondere bei Umstrukturierungen, ist durch frühzeitige und umfassende Information und durch Gelegenheit zur
-
-4
-5
-
-2
-
-SR 172.220.111.3
-SR 172.220.111.3
-
-Arbeitsverhältnisse des Personals des Bundesstrafgerichts
-
-172.220.117
-
 Stellungnahme zu gewährleisten; gegebenenfalls werden Verhandlungen geführt.
 Die Behandlung grundsätzlicher Fragen ist mit dem EFD zu koordinieren.
-Art. 11
+Art. 1115
 
 Begleitausschuss der Sozialpartner
 
-Der Begleitausschuss der Sozialpartner nach Artikel 108 BPV6 ist für das Bundesstrafgericht nicht zuständig.
+Der Begleitausschuss der Sozialpartner nach Artikel 108 BPV16 ist für das Bundesstrafgericht und das Bundesverwaltungsgericht nicht zuständig.
 Art. 12
 
 Beschwerdeweg
@@ -153,6 +177,45 @@ Art. 13
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+Art. 13a17
+
+Übergangsbestimmungen zur Änderung vom 7. September 2005
+
+1 Bei der erstmaligen Anstellung des Personals des Bundesverwaltungsgerichts darf
+
+eine Stelle nur extern besetzt werden, wenn die Rekrutierung aus dem Kreis der
+bisherigen Mitarbeiter und Mitarbeiterinnen der Rekurskommissionen und
+Beschwerdedienste keinen Erfolg zeitigt. Vorbehalten bleiben Stellen, für die es bei
+den Rekurskommissionen und Beschwerdediensten keine vergleichbare Stelle gibt.
+Die bisherigen Mitarbeiter und Mitarbeiterinnen der Rekurskommissionen und
+
+13
+14
+15
+16
+17
+
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
+SR 172.220.111.3
+Eingefügt durch Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
+
+3
+
+172.220.117
+
+Bundespersonal
+
+Beschwerdedienste werden direkt kontaktiert und zur Bewerbung aufgefordert; sie
+sind in jedem Fall zu einem Bewerbungsgespräch einzuladen.
+2 Nach einem Übertritt aus einer Rekurskommission oder einem Beschwerdedienst
+
+kann auf die Probezeit verzichtet werden.
+3 Stellt das Bundesverwaltungsgericht einen bisherigen Mitarbeiter oder eine bishe-
+
+rige Mitarbeiterin in einer tiefer bewerteten Funktion an, so finden die Vorschriften
+über die Lohngarantie gemäss Artikel 52a Absatz 1 und 2 BPV18 Anwendung.
 Art. 14
 
 Inkrafttreten
@@ -162,15 +225,16 @@ Inkrafttreten
 Kraft.
 2 Die Ziffern 6–8 des Anhangs treten am 1. April 2004 in Kraft.
 
-6
+18
+
+4
 
 SR 172.220.111.3
 
-3
+Arbeitsverhältnisse des Personals des Bundesstrafgerichts
+und des Bundesverwaltungsgerichts
 
 172.220.117
-
-Bundespersonal
 
 Anhang
 (Art. 13)
@@ -178,54 +242,54 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Verordnung vom 8. September 19997 zum Bundesgesetz über die
+1. Verordnung vom 8. September 199919 zum Bundesgesetz über die
 Archivierung
 Art. 7 Abs. 2
 ...
 
-2. Rahmenverordnung vom 20. Dezember 20008 zum
+2. Rahmenverordnung vom 20. Dezember 200020 zum
 Bundespersonalgesetz
 Art. 4 Abs. 6
 ...
 
-3. Verordnung vom 17. Oktober 20019 über die auf Amtsdauer
+3. Verordnung vom 17. Oktober 200121 über die auf Amtsdauer
 gewählten Angestellten
 Art. 1 Abs. 1 Bst. e
 ...
 
-4. Verordnung vom 18. Dezember 200210 über die Versicherung der
+4. Verordnung vom 18. Dezember 200222 über die Versicherung der
 Angestellten der Bundesverwaltung in der Pensionskasse des Bundes
 PUBLICA
 Art. 1 Abs. 2 Bst. b
 ...
 
-7
-8
-9
-10
-
-4
+19
+20
+21
+22
 
 SR 152.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 172.220.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 172.220.111.6. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 172.222.020. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
-Arbeitsverhältnisse des Personals des Bundesstrafgerichts
+5
 
 172.220.117
 
-5. Verordnung vom 18. Dezember 200211 über den Unterstützungsfonds
+Bundespersonal
+
+5. Verordnung vom 18. Dezember 200223 über den Unterstützungsfonds
 für das Bundespersonal
 Art. 3 Bst. c
 ...
 
-6. Verordnung vom 25. November 197412 über Kosten und
+6. Verordnung vom 25. November 197424 über Kosten und
 Entschädigungen im Verwaltungsstrafverfahren
 Art. 1 Abs. 3
 ...
 
-7. Verordnung vom 1. Dezember 199913 über das automatisierte
+7. Verordnung vom 1. Dezember 199925 über das automatisierte
 Strafregister
 Art. 2 Bst. a
 Betrifft nur den französischen und italienischen Text.
@@ -234,25 +298,19 @@ Betrifft nur den französischen und italienischen Text.
 Art. 20 Abs. 1
 Betrifft nur den französischen und italienischen Text.
 
-8. Verordnung vom 24. Februar 198214 über internationale Rechtshilfe
+8. Verordnung vom 24. Februar 198226 über internationale Rechtshilfe
 in Strafsachen
 Art. 4 Abs. 1
 Betrifft nur den französischen und italienischen Text.
 
-11
-12
-13
-14
+23
+24
+25
+26
+
+6
 
 SR 172.222.023. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 313.32. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 331
 SR 351.11
-
-5
-
-172.220.117
-
-6
-
-Bundespersonal
