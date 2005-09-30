@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2005-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20050615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20050615-de-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20051001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 31. Mai 2005)
+vom 14. Juni 2002 (Stand am 27. September 2005)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom
@@ -60,7 +60,8 @@ Marke, Typ und Name des Herstellers;
 
 c.
 
-angewandtes Konformitätsbewertungsverfahren (Art. 13 FAV) sowie gegebenenfalls Identifikationsnummer der für die Konformitätsbewertung zuständigen Stelle (Art. 21 FAV);
+angewandtes Konformitätsbewertungsverfahren (Art. 13 FAV) sowie gegebenenfalls Identifikationsnummer der für die Konformitätsbewertung
+zuständigen Stelle (Art. 21 FAV);
 
 d.
 
@@ -371,7 +372,8 @@ Ed. 2
 Funkanlagen für die Hochseeschifffahrt/Art. 7 Abs. 4
 Bst. e FAV
 
-Lawinenverschüttetensuchgeräte/Art. 7 Abs. 4 Bst. e FAV
+Lawinenverschüttetensuchgeräte/Art. 7 Abs. 4 Bst. e
+FAV
 Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS)/Art. 7
 Abs. 4 Bst. e FAV
 
@@ -382,7 +384,7 @@ Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
 Fernmeldeanlagen - V des BAKOM
 
 784.101.21
-Anhang 29
+Anhang 210
 (Art. 1 Abs. 2)
 
 Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV
@@ -456,7 +458,7 @@ Hochfrequenz-Identifikationsanlagen (SRD)
 Strassentransport- und Verkehrstelematik (SRD)
 Drahtlose Audioanlagen (SRD)
 
-9
+10
 
 Ausgabe
 
@@ -465,28 +467,32 @@ Ausgabe
 2
 3
 2
-
-3
-2
-3
-
-2
-3
-2
-2
-3
-2
-2
-2
-2
-2
 4
 2
+2
+3
+3
+3
+
+2
+3
+3
+2
+3
+3
+2
+3
+3
+3
+4
+2
+3
 
 Fassung gemäss Ziff. II der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Bereinigt
 gemäss Ziff. II Abs. 2 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193), Ziff. I der
-V des BAKOM vom 20. Jan. 2005 (AS 2005 681) und Ziff. I Abs. 2 der V des BAKOM
-vom 19. Mai 2005 (AS 2005 2219).
+V des BAKOM vom 20. Jan. 2005 (AS 2005 681), Ziff. I Abs. 2 der V des BAKOM vom
+19. Mai 2005 (AS 2005 2219) und Ziff. I der V des BAKOM vom 7. Sept. 2005
+(AS 2005 4627).
 
 7
 

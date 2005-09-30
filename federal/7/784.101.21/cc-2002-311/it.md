@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2005-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20050615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20050615-it-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20051001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 31 maggio 2005)
+del 14 giugno 2002 (Stato 27 settembre 2005)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -81,8 +81,7 @@ Telecomunicazioni
 
 e.
 
-le prescrizioni, norme tecniche o altre specificazioni applicate al fine di
-soddisfare le esigenze fondamentali (art. 10 cpv. 4 lett. c OIT);
+le prescrizioni, norme tecniche o altre specificazioni applicate al fine di soddisfare le esigenze fondamentali (art. 10 cpv. 4 lett. c OIT);
 
 f.
 
@@ -161,13 +160,11 @@ Art. 4
 
 Numero d’identificazione
 
-1 Per
+1 Per la procedura del controllo di fabbricazione interno, più prove specifiche (alle-
 
-la procedura del controllo di fabbricazione interno, più prove specifiche
-(allegato III OIT), a condizione che le serie di prove radio essenziali siano state
-scelte dall’organismo, per la procedura del dossier tecnico di fabbricazione (allegato
-IV OIT) e per la procedura della garanzia qualità totale (allegato V OIT), la rappresentazione grafica del numero d’identificazione dell’organo responsabile della
-valutazione della conformità è:
+gato III OIT), a condizione che le serie di prove radio essenziali siano state scelte
+dall’organismo, per la procedura del dossier tecnico di fabbricazione (allegato IV
+OIT) e per la procedura della garanzia qualità totale (allegato V OIT), la rappresentazione grafica del numero d’identificazione dell’organo responsabile della valutazione della conformità è:
 a.
 
 per l’Ufficio federale:
@@ -264,8 +261,7 @@ Art. 8
 Disposizioni applicabili in caso d’applicazione di esigenze
 fondamentali supplementari
 
-Se l’Ufficio federale decide che le esigenze fondamentali supplementari di cui
-all’articolo 7 capoverso 4 OIT sono applicabili, gli impianti di telecomunicazione in
+Se l’Ufficio federale decide che le esigenze fondamentali supplementari di cui all’articolo 7 capoverso 4 OIT sono applicabili, gli impianti di telecomunicazione in
 questione possono, salvo disposizioni contrarie, essere ancora offerti e immessi in
 commercio senza soddisfare le nuove esigenze fondamentali per un periodo di un
 anno a decorrere dall’entrata in vigore della decisione.
@@ -339,11 +335,12 @@ d’identificazione automatico (AIS) installati su
 imbarcazioni che non sottostanno alla convenzione
 SOLAS.
 
-Impianti di radiocomunicazione per le vie di navigazione interna/art. 7 cpv. 4 lett. e
-OIT
-Impianti di radiocomunicazione marittimi per navi
-marittime/art. 7 cpv. 4 lett. e
-OIT
+Impianti di radiocomunicazione per le vie di
+navigazione interna/
+art. 7 cpv. 4 lett. e OIT
+Impianti di radiocomunicazione marittimi per
+navi marittime/art. 7 cpv. 4
+lett. e OIT
 
 PTA 02
 Ed. 3
@@ -358,7 +355,9 @@ Ed. 2
 
 6
 
-Impianti di ricerca in valanga/art. 7 cpv. 4 lett. e OIT
+Impianti di ricerca in
+valanga/art. 7 cpv. 4 lett. e
+OIT
 Impianti del sistema
 d’identificazione automatico
 (AIS)/art. 7 cpv. 4 lett. e OIT
@@ -454,28 +453,32 @@ Edizione
 2
 3
 2
+4
+2
 2
 3
-2
+3
 3
 
 2
 3
-2
-2
 3
 2
+3
+3
 2
-2
-2
-2
+3
+3
+3
 4
 2
+3
 
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 19 mag. 2003 (RU 2003 1490).
 Aggiornato giusta il n. II cpv. 2 dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193),
-il n. I dell’O dell’UFCOM del 20 gen. 2005 (RU 2005 681) e il n. I cpv. 2 dell’O
-dell’UFCOM del 19 mag. 2005 (RU 2005 2219).
+il n. I dell’O dell’UFCOM del 20 gen. 2005 (RU 2005 681), il n. I cpv. 2 dell’O
+dell’UFCOM del 19 mag. 2005 (RU 2005 2219) ed il n. I dell’O dell’UFCOM del
+7 set. 2005 (RU 2005 4627).
 
 7
 

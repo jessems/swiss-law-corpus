@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2005-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20050615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20050615-fr-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20051001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 31 mai 2005)
+du 14 juin 2002 (Etat le 27 septembre 2005)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -132,7 +132,7 @@ tions sur l’usage auquel elles sont destinées.
 en outre indiquer:
 a.4 sur l’emballage au moins, que l’installation peut être exploitée en Suisse,
 sauf si l’installation concernée utilise des bandes de fréquences harmonisées
-au niveau international et que son exploitation n’est soumise à aucune restriction, concession ou autorisation ; l’office détermine, en tenant compte de
+au niveau international et que son exploitation n’est soumise à aucune restriction, concession ou autorisation; l’office détermine, en tenant compte de
 la pratique internationale, les installations de radiocommunication ne devant
 pas être accompagnées de cette information et en établit la liste;
 b.
@@ -162,7 +162,8 @@ Numéro d’identification
 
 1 La représentation graphique du numéro d’identification de l’organisme responsable
 
-de l’évaluation de la conformité est, pour la procédure de contrôle interne de la fabrication plus essais spécifiques (annexe III OIT), à la condition que les séries
+de l’évaluation de la conformité est, pour la procédure de contrôle interne de la
+fabrication plus essais spécifiques (annexe III OIT), à la condition que les séries
 d’essais radio essentielles aient été choisies par l’organisme, pour la procédure du
 dossier de construction technique (annexe IV OIT) et pour la procédure d’assurance
 qualité complète (annexe V OIT):
@@ -214,8 +215,8 @@ Remise d’installations de télécommunication
 
 1 Les installations de télécommunication visées à l’art. 16, let. a, OIT ne peuvent être
 
-remises contre quittance qu’à des autorités militaires, à des organismes de la protection civile et à d’autres organismes agissant dans des situations extraordinaires (art.
-31, al. 5, LTC).
+remises contre quittance qu’à des autorités militaires, à des organismes de la protection civile et à d’autres organismes agissant dans des situations extraordinaires
+(art. 31, al. 5, LTC).
 
 3
 
@@ -260,7 +261,8 @@ l’entrée en vigueur de la modification.
 2 Les installations qui sont basées sur les anciennes normes techniques et qui font
 
 l’objet d’une demande d’évaluation de la conformité pendante à l’échéance du délai
-prévu à l’al. 1 pourront encore être offertes et mises sur le marché si la demande déposée répond aux exigences légales et si l’installation satisfait aux normes appliquées.
+prévu à l’al. 1 pourront encore être offertes et mises sur le marché si la demande
+déposée répond aux exigences légales et si l’installation satisfait aux normes appliquées.
 Art. 8
 
 Disposition applicable en cas d’application d’exigences essentielles
@@ -326,19 +328,20 @@ Prescriptions techniques et administratives concernant les équipements de radio
 mis à bord des navires non soumis à la SOLAS en
 vue de participer au système mondial de détresse et
 de sécurité en mer (SMDSM) et non visés par la
-directive 96/98/CE9 du Conseil relative aux équipements marins.
+directive 96/98/CE9 du Conseil relative aux
+équipements marins.
 Prescriptions techniques et administratives concernant les balises d’avalanche avec une fréquence de
 travail de 457 kHz.
 Prescriptions techniques et administratives concernant les équipements hertziens destinés à équiper des
 navires non-SOLAS et à participer au système
 d’identification automatique (AIS).
 
-Installations de radiocommunication pour la navigation
-intérieure/art. 7, al. 4, let. e,
-OIT
-Installations de radiocommunication pour la navigation en
-haute-mer/art. 7, al. 4, let. e,
-OIT
+Installations de radiocommunication pour la
+navigation intérieure/
+art. 7, al. 4, let. e, OIT
+Installations de radiocommunication pour la
+navigation en haute-mer/
+art. 7, al. 4, let. e, OIT
 
 PTA 02
 Ed. 3
@@ -449,28 +452,32 @@ Edition
 2
 3
 2
-
-3
-2
-3
-
-2
-3
-2
-2
-3
-2
-2
-2
-2
-2
 4
 2
+2
+3
+3
+3
+
+2
+3
+3
+2
+3
+3
+2
+3
+3
+3
+4
+2
+3
 
 Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 19 mai 2003 (RO 2003 1490).
 Mise à jour selon le ch. II al. 2 de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193),
-le ch. I de l’O de l’OFCOM du 20 janv. 2005 (RO 2005 681) et le ch. I al. 2 de l’O de
-l’OFCOM du 19 mai 2005 (RO 2005 2219).
+le ch. I de l’O de l’OFCOM du 20 janv. 2005 (RO 2005 681), le ch. I al. 2 de l’O de
+l’OFCOM du 19 mai 2005 (RO 2005 2219) et le ch. I de l’O de l’OFCOM du
+7 sept. 2005 (RO 2005 4627).
 
 7
 
