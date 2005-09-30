@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)"
 short: "ParlG"
 lang: "de"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20050901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20050901-de-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20051001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 171.10
 
 (Parlamentsgesetz, ParlG)
-vom 13. Dezember 2002 (Stand am 23. August 2005)
+vom 13. Dezember 2002 (Stand am 27. September 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 164 Absatz 1 Buchstabe g der Bundesverfassung1,
@@ -708,9 +708,9 @@ Art. 33
 Einberufung
 
 1 Der Nationalrat und der Ständerat werden von ihren Büros einberufen.
-2 Die Vereinigte Bundesversammlung wird von der Koordinationskonferenz einbe-
+2 Die Vereinigte Bundesversammlung wird von der Koordinationskonferenz ein-
 
-rufen.
+berufen.
 3 Die Präsidentin oder der Präsident des Nationalrates oder, im Verhinderungsfall,
 
 die Präsidentin oder der Präsident des Ständerates ist verpflichtet, die Räte einzuberufen, wenn die Sicherheit der Bundesbehörden gefährdet ist oder der Bundesrat
@@ -1038,9 +1038,9 @@ Koordination zwischen den Kommissionen
 
 mit den Kommissionen des anderen Rates, die dieselben oder ähnliche Fragen
 bearbeiten.
-2 Die Informationsbeschaffung oder die Abklärung einer Frage kann in gemeinsa-
+2 Die Informationsbeschaffung oder die Abklärung einer Frage kann in gemein-
 
-men Sitzungen erfolgen oder einer Kommission übertragen werden.
+samen Sitzungen erfolgen oder einer Kommission übertragen werden.
 3 Die Geschäftsprüfungskommissionen und die Finanzkommissionen können den
 
 Geschäftsbericht und die Rechnung gemeinsam vorberaten.
@@ -1535,9 +1535,9 @@ Kommission die Einreichung einer parlamentarischen Initiative oder eines Vorstos
 2 Anträge, die das Verfahren betreffen (Ordnungsanträge), müssen in der Regel
 
 sofort behandelt werden.
-3 Bis zur Gesamtabstimmung über einen Erlassentwurf kann mit einem Ordnungsan-
+3 Bis zur Gesamtabstimmung über einen Erlassentwurf kann mit einem Ordnungs-
 
-trag auf jede behandelte Frage Rückkommen verlangt werden. Auf den Eintretensbeschluss kann nicht zurückgekommen werden.
+antrag auf jede behandelte Frage Rückkommen verlangt werden. Auf den Eintretensbeschluss kann nicht zurückgekommen werden.
 4 Anträge, die von der Kommissionsmehrheit abgelehnt worden sind, können als
 
 Minderheitsanträge eingereicht werden.
@@ -3357,7 +3357,26 @@ Für Beratungsgegenstände, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes
 einem Rat hängig sind, gilt weiterhin das bisherige Recht.
 4. Übergangsbestimmung zum 9. Titel (Parlamentarische Untersuchungskommission)
 Die Artikel 163–171 werden auf die parlamentarischen Untersuchungskommissionen angewendet, die nach Inkrafttreten des Gesetzes eingesetzt werden.
+5.21 Übergangsbestimmung zu Art. 40a (Gerichtskommission)
+1 Die Gerichtskommission ist zuständig für die erstmalige Bestellung der Abteilun-
+
+gen des Bundesverwaltungsgerichts.
+2 Bei der Bestellung sind die fachlichen Kenntnisse der Richter und Richterinnen
+
+sowie die Amtssprachen angemessen zu berücksichtigen.
+
+21
+
+Eingefügt durch Art. 5 Ziff. 1 des BG vom 18. März 2005 über den Aufbau des
+Bundesverwaltungsgerichts, in Kraft seit 1. Okt. 2005 bis zum Inkrafttreten des
+Verwaltungsgerichtsgesetzes vom 17. Juni 2005 (SR 173.30).
+
+51
+
+171.10
 Art. 174
+
+Bundesversammlung
 
 Inkrafttreten
 
@@ -3366,25 +3385,24 @@ Inkrafttreten
 3 Die Artikel 14, 15 und 61 treten mit Beginn der ersten Session nach der auf das
 
 Inkrafttreten dieses Gesetzes folgenden Gesamterneuerung des Nationalrates in
-Kraft.21 Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom
-17. Dezember 197622 über die politischen Rechte (Anhang Ziff. II 1) aufgehoben.
-Datum des Inkrafttretens: 1. Dez. 200323
+Kraft.22 Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom
+17. Dezember 197623 über die politischen Rechte (Anhang Ziff. II 1) aufgehoben.
+Datum des Inkrafttretens: 1. Dez. 200324
 
-21
 22
 23
+24
+
+52
 
 1. Tag der Wintersession 2007
 SR 161.1
 Verfügt durch die Koordinationskonferenz der BVers vom 16. Sept. 2003
 (AS 2003 3593).
 
-51
+Parlamentsgesetz
 
 171.10
-
-Bundesversammlung
-
 Anhang
 (Art. 172)
 
@@ -3393,40 +3411,38 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Garantiegesetz vom 26. März 193424
+Garantiegesetz vom 26. März 193425
 
 2.
 
-Dekret der Bundesversammlung vom 15. November 184825 betreffend den
+Dekret der Bundesversammlung vom 15. November 184826 betreffend den
 von den obersten Bundesbehörden zu leistenden Amtseid
 
 3.
 
-Geschäftsverkehrsgesetz vom 23. März 196226. Artikel 8septies bleibt in
+Geschäftsverkehrsgesetz vom 23. März 196227. Artikel 8septies bleibt in
 Kraft, bis Artikel 61 des Parlamentsgesetzes in Kraft gesetzt wird (Art. 174
 Abs. 3).
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesgesetz vom 17. Dezember 197627 über die politischen Rechte
+1. Bundesgesetz vom 17. Dezember 197628 über die politischen Rechte
 Art. 18
 Aufgehoben
 Art. 59
 ...
 
-2. Verantwortlichkeitsgesetz vom 14. März 195828
+2. Verantwortlichkeitsgesetz vom 14. März 195829
 Art. 1 Abs. 1 Bst.a
 Aufgehoben
 Art. 2 Abs. 2
 ...
-24
 25
 26
 27
 28
-
-52
+29
 
 [BS 1 152; AS 1962 773 Art. 60 Abs. 2, 1977 2249 Ziff. I 121, 1987 226, 2000 273
 Anhang Ziff. I 414, 2003 2133 Anhang Ziff. 3]
@@ -3435,15 +3451,17 @@ SR 171.11
 SR 161.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 170.32. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-Parlamentsgesetz
+53
 
 171.10
+
+Bundesversammlung
 
 Art. 14 Abs. 1, 3 und 4
 3 Aufgehoben
 
 3. Regierungs- und Verwaltungsorganisationsgesetz
-vom 21. März 199729
+vom 21. März 199730
 Art. 7a
 ...
 Art. 48a
@@ -3463,22 +3481,22 @@ Gliederungstitel vor Art. 62f
 Art. 62f
 ...
 
-29
+30
+
+54
 
 SR 172.010. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-53
-
 171.10
 
-Bundesversammlung
+Parlamentsgesetz
 
-4. Bundesrechtspflegegesetz vom 16. Dezember 194330,
-Bundesgerichtsgesetz31 und Strafgerichtsgesetz vom 4. Oktober 200232
-a. Bundesrechtspflegegesetz vom 16. Dezember 194333
+4. Bundesrechtspflegegesetz vom 16. Dezember 194331,
+Bundesgerichtsgesetz32 und Strafgerichtsgesetz vom 4. Oktober 200233
+a. Bundesrechtspflegegesetz vom 16. Dezember 194334
 Art. 5a
 ...
-b. Ersetzt das Bundesgerichtsgesetz34 der Vorlage Totalrevision Bundesrechtspflege35 das Bundesrechtspflegegesetz vom 16. Dezember 1943, so ist das Bundesgerichtsgesetz durch Artikel 10a zu ergänzen, der wie folgt lautet:
+b. Ersetzt das Bundesgerichtsgesetz35 der Vorlage Totalrevision Bundesrechtspflege36 das Bundesrechtspflegegesetz vom 16. Dezember 1943, so ist das Bundesgerichtsgesetz durch Artikel 10a zu ergänzen, der wie folgt lautet:
 Art. 10a
 
 Immunität
@@ -3495,20 +3513,19 @@ oder derjenigen des Gesamtgerichts eingeleitet werden.
 des Ergreifens auf frischer Tat bei der Verübung eines Verbrechens. Für eine solche
 Verhaftung muss von der anordnenden Behörde innert 24 Stunden direkt beim
 Gesamtgericht um Zustimmung nachgesucht werden, sofern die verhaftete Person
-nicht ihr schriftliches Einverständnis zur Haft gegeben hat.36
+nicht ihr schriftliches Einverständnis zur Haft gegeben hat.37
 3 Ist ein Strafverfahren wegen den in Absatz 1 genannten Straftaten bei Antritt des
 
 Amtes bereits eingeleitet, so hat die Person das Recht, gegen die Fortsetzung der
 bereits angeordneten Haft sowie gegen Vorladungen zu Verhandlungen den Entscheid des Gesamtgerichts zu verlangen. Die Eingabe hat keine aufschiebende
-Wirkung.37
+Wirkung.38
 4 Gegen eine durch rechtskräftiges Urteil verhängte Freiheitsstrafe, deren Vollzug
 
-vor Antritt des Amtes angeordnet wurde, kann die Immunität nicht angerufen werden.38
+vor Antritt des Amtes angeordnet wurde, kann die Immunität nicht angerufen werden.39
 5 Wird die Zustimmung zur Strafverfolgung eines Richters oder einer Richterin ver-
 
-weigert, so kann die Strafverfolgungsbehörde innert zehn Tagen bei der Bundesversammlung Beschwerde einlegen.39
+weigert, so kann die Strafverfolgungsbehörde innert zehn Tagen bei der Bundesversammlung Beschwerde einlegen.40
 
-30
 31
 32
 33
@@ -3518,8 +3535,7 @@ weigert, so kann die Strafverfolgungsbehörde innert zehn Tagen bei der Bundesve
 37
 38
 39
-
-54
+40
 
 SR 173.110
 BBl 2001 4480
@@ -3532,37 +3548,41 @@ Entspricht Art. 5a Abs. 3 Bundesrechtspflegegesetz vom 16. Dez. 1943 (SR 173.110
 Entspricht Art. 5a Abs. 4 Bundesrechtspflegegesetz vom 16. Dez. 1943 (SR 173.110).
 Entspricht Art. 5a Abs. 5 Bundesrechtspflegegesetz vom 16. Dez. 1943 (SR 173.110).
 
-Parlamentsgesetz
+55
 
 171.10
 
-c. Strafgerichtsgesetz vom 4. Oktober 200240
+Bundesversammlung
+
+c. Strafgerichtsgesetz vom 4. Oktober 200241
 Art. 11a
 ...
 
-5. Schweizerisches Strafgesetzbuch41
+5. Schweizerisches Strafgesetzbuch42
 Art. 340 Ziff. 1 Abs. 1
 ...
 
-6. Militärstrafprozess vom 23. März 197942
+6. Militärstrafprozess vom 23. März 197943
 Art. 15a
 ...
 
-7. Finanzhaushaltgesetz vom 6. Oktober 198943
+7. Finanzhaushaltgesetz vom 6. Oktober 198944
 Art. 23 Abs. 2–4
 Aufgehoben
 Art. 27
 ...
 
-8. Alkoholgesetz vom 21. Juni 193244
+8. Alkoholgesetz vom 21. Juni 193245
 Art. 71 Abs. 3
 ...
 
-40
 41
 42
 43
 44
+45
+
+56
 
 SR 173.71. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
@@ -3570,18 +3590,22 @@ SR 322.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 611.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 680. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
-55
+Parlamentsgesetz
 
 171.10
 
-Bundesversammlung
-
-9. Alpentransit-Beschluss vom 4. Oktober 199145
+9. Alpentransit-Beschluss vom 4. Oktober 199146
 Art. 20 Abs. 3 zweiter Satz
 ...
 
-45
-
-56
+46
 
 SR 742.104. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+57
+
+171.10
+
+58
+
+Bundesversammlung

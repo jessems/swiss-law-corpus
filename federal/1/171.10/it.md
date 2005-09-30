@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Legge federale del 13 dicembre 2002 sull'Assemblea federale (Legge sul Parlamento, LParl)"
 short: "LParl"
 lang: "it"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20050901-it-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20051001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’Assemblea federale
 171.10
 
 (Legge sul Parlamento, LParl)
-del 13 dicembre 2002 (Stato 23 agosto 2005)
+del 13 dicembre 2002 (Stato 27 settembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 164 capoverso 1 lettera g della Costituzione federale1;
@@ -3249,6 +3249,13 @@ vigore della presente legge si applica ancora il diritto anteriore.
 4. Disposizione transitoria del titolo nono (Commissione parlamentare d’inchiesta)
 Gli articoli 163–171 si applicano alle commissioni d’inchiesta istituite dopo l’entrata
 in vigore della presente legge.
+5. 22 Disposizione transitoria dell’art. 40a (Commissione giudiziaria)
+1 Alla Commissione giudiziaria compete la prima costituzione delle corti del Tri-
+
+bunale amministrativo federale.
+2 In occasione della costituzione essa tiene adeguatamente conto della competenza
+
+tecnica dei giudici e delle lingue ufficiali.
 Art. 174
 
 Entrata in vigore
@@ -3258,16 +3265,21 @@ Entrata in vigore
 3 Gli articoli 14, 15 e 61 entrano in vigore all’inizio della prima sessione che segue il
 
 rinnovo integrale del Consiglio nazionale successivo all’entrata in vigore della
-presente legge22. Allo stesso momento è abrogato l’articolo 18 della legge federale
-del 17 dicembre 197623 sui diritti politici (allegato n. II 1).
-Data dell’entrata in vigore: 1° dicembre 200324
+presente legge23. Allo stesso momento è abrogato l’articolo 18 della legge federale
+del 17 dicembre 197624 sui diritti politici (allegato n. II 1).
+Data dell’entrata in vigore: 1° dicembre 200325
 
 22
+
 23
 24
+25
 
 50
 
+Introdotto dall’art. 5 n. 1 della LF del 18 mar. 2005 sull’istituzione del Tribunale
+amministrativo federale, in vigore dal 1° ott. 2005 e con effetto sino all’entrata in vigore
+della LF del 17 giu. 2005 sul Tribunale amministrativo federale (RS 173.30).
 I° giorno della sessione invernale del 2007.
 RS 161.1
 Dec. della Conferenza di coordinazione dell’AF del 16 set. 2003 (RU 2003 3593).
@@ -3284,38 +3296,38 @@ I
 Sono abrogate:
 1.
 
-la legge federale del 26 marzo 193425 sulle garanzie;
+la legge federale del 26 marzo 193426 sulle garanzie;
 
 2.
 
-la risoluzione federale del 15 novembre 184826 sul giuramento da prestarsi
+la risoluzione federale del 15 novembre 184827 sul giuramento da prestarsi
 dalle supreme autorità federali;
 
 3.
 
-la legge del 23 marzo 196227 sui rapporti fra i Consigli. L’articolo 8septies
+la legge del 23 marzo 196228 sui rapporti fra i Consigli. L’articolo 8septies
 conserva la sua vigenza fino all’entrata in vigore dell’articolo 61 della legge
 sul Parlamento (art. 174 cpv. 3).
 
 II
 Le leggi qui appresso sono modificate come segue:
 
-1. Legge federale del 17 dicembre 1976 28 sui diritti politici
+1. Legge federale del 17 dicembre 1976 29 sui diritti politici
 Art. 18
 Abrogato
 Art. 59
 ...
 
-2. Legge sulla responsabilità del 14 marzo 1958 29
+2. Legge sulla responsabilità del 14 marzo 1958 30
 Art. 1 cpv. 1 lett. a
 Abrogata
 Art. 2 cpv. 2
 ...
-25
 26
 27
 28
 29
+30
 
 [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273
 all. n. I 414 , 2003 2133 all. n.3].
@@ -3336,7 +3348,7 @@ Art. 14 cpv. 1, 3 e 4
 
 ...
 
-3. Legge federale del 21 marzo 1997 30 sull’organizzazione
+3. Legge federale del 21 marzo 1997 31 sull’organizzazione
 del Governo e dell’Amministrazione
 Art. 7a
 ...
@@ -3357,7 +3369,7 @@ Titolo prima dell’art. 62f
 Art. 62f
 ...
 
-30
+31
 
 52
 
@@ -3367,13 +3379,13 @@ Legge sul Parlamento
 
 171.10
 
-4. Legge federale del 16 dicembre 194331 sull’organizzazione
-giudiziaria, legge sul Tribunale federale32 e legge del 4 ottobre 200233
+4. Legge federale del 16 dicembre 194332 sull’organizzazione
+giudiziaria, legge sul Tribunale federale33 e legge del 4 ottobre 200234
 sul Tribunale penale federale
-a. Legge federale del 16 dicembre 194334 sull’organizzazione giudiziaria
+a. Legge federale del 16 dicembre 194335 sull’organizzazione giudiziaria
 Art. 5a
 ...
-b. Se la legge sul Tribunale federale35 prevista nel disegno di revisione totale
+b. Se la legge sul Tribunale federale36 prevista nel disegno di revisione totale
 dell’organizzazione giudiziaria federale sostituisce la legge federale
 del 16 dicembre 1943 sull’organizzazione giudiziaria, la legge sul Tribunale federale
 è completata con un articolo 10a del tenore seguente:
@@ -3388,19 +3400,18 @@ suo consenso scritto o con l’autorizzazione della Corte plenaria.
 2 Rimane salvo l’arresto preventivo in caso di pericolo di fuga o, se si tratta di cri-
 
 mine, in caso di flagrante reato. Entro 24 ore, l’autorità che ha ordinato l’arresto
-deve chiedere direttamente il beneplacito della Corte plenaria, salvo che il magistrato arrestato non lo dia egli stesso per scritto36.
+deve chiedere direttamente il beneplacito della Corte plenaria, salvo che il magistrato arrestato non lo dia egli stesso per scritto37.
 3 Il giudice che, all’atto dell’entrata in funzione, risulta già oggetto di un procedimento penale per un reato menzionato nel capoverso 1 può domandare alla Corte
 plenaria che vengano sospesi sia l’arresto sia le citazioni ad udienze. La domanda
-non ha effetto sospensivo37.
+non ha effetto sospensivo38.
 4 L’immunità non può essere invocata quando si tratta di una pena detentiva pronun-
 
 ciata con sentenza passata in giudicato la cui esecuzione è stata ordinata già prima
-dell’entrata in funzione38.
+dell’entrata in funzione39.
 5 Se il consenso a procedere penalmente contro un giudice è negato, l’autorità inca-
 
 ricata del procedimento penale può, entro dieci giorni, interporre ricorso all’Assemblea federale.
 
-31
 32
 33
 34
@@ -3408,6 +3419,7 @@ ricata del procedimento penale può, entro dieci giorni, interporre ricorso all�
 36
 37
 38
+39
 
 RS 173.110
 FF 2001 4025
@@ -3427,33 +3439,33 @@ Corrisponde all’art. 5a cpv. 2 della LF del 16 dic. 1943 sull’organizzazione
 
 Assemblea federale
 
-c. Legge del 4 ottobre 200239 sul Tribunale penale federale
+c. Legge del 4 ottobre 200240 sul Tribunale penale federale
 Art. 11a
 ...
 
-5. Codice penale 40
+5. Codice penale 41
 Art. 340 n. 1 comma 1
 ...
 
-6. Procedura penale militare del 23 marzo 1979 41
+6. Procedura penale militare del 23 marzo 1979 42
 Art. 15a
 ...
 
-7. Legge federale del 6 ottobre 198942 sulle finanze della Confederazione
+7. Legge federale del 6 ottobre 198943 sulle finanze della Confederazione
 Art. 23 cpv. 2–4
 Abrogati
 Art. 27
 ...
 
-8. Legge federale sull’alcool del 21 giugno 1932 43
+8. Legge federale sull’alcool del 21 giugno 1932 44
 Art. 71 cpv. 3
 ...
 
-39
 40
 41
 42
 43
+44
 
 54
 
@@ -3467,11 +3479,11 @@ Legge sul Parlamento
 
 171.10
 
-9. Decreto del 9 ottobre 199144 sul transito alpino
+9. Decreto del 9 ottobre 199145 sul transito alpino
 Art. 20 cpv. 3 secondo periodo
 …
 
-44
+45
 
 RS 742.104. La modificazione qui appresso é stata inserita nella legge menzionata.
 
