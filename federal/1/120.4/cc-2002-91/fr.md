@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Ordonnance du 19 décembre 2001 sur les contrôles de sécurité relatifs aux personnes (OCSP)"
 short: "OCSP"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20050701-fr-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20051001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contrôles de sécurité relatifs aux personnes
 120.4
 
 (OCSP)
-du 19 décembre 2001 (Etat le 12 juillet 2005)
+du 19 décembre 2001 (Etat le 27 septembre 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 19, 21 et 30 de la loi fédérale du 21 mars 1997 instituant des mesures
@@ -32,11 +32,8 @@ Art. 1
 Objet
 
 La présente ordonnance régit les contrôles de sécurité effectués à l’égard:
-a.
-
-d’employés des unités administratives de l’administration fédérale énumérées dans l’annexe à l’ordonnance du 25 novembre 1998 sur l’organisation
-du gouvernement et de l’administration (OLOGA)2 et des Services du Parlement;
-
+a.2 d’employés des unités administratives de l’administration fédérale au sens
+de l’art. 6 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)3 et des Services du Parlement;
 b.
 
 de militaires;
@@ -66,6 +63,8 @@ RO 2002 377 477
 1
 RS 120
 2
+Nouvelle teneur selon le ch. I de l’O du 7 sept. 2005 (RO 2005 4571).
+3
 RS 172.010.1
 
 1
@@ -78,10 +77,9 @@ Sécurité de la Confédération
 
 tion de la population et des sports (DDPS) propose au Conseil fédéral de réactualiser
 les listes des annexes 1 et 2.
-5 La Chancellerie fédérale et les Départements tiennent à jour des listes détaillées
+5 La Chancellerie fédérale et les départements tiennent à jour des listes détaillées des
 
-des fonctions relevant de leur domaine. Ces listes recensent les diverses fonctions
-soumises à un contrôle et indiquent pour chacune les modalités et la fréquence des
+fonctions relevant de leur domaine. Ces listes recensent les diverses fonctions soumises à un contrôle et indiquent pour chacune les modalités et la fréquence des
 contrôles. Les listes détaillées ne sont pas publiées, mais peuvent être consultées par
 les personnes concernées et les organes compétents.
 Art. 3
@@ -110,7 +108,7 @@ lants ou les employés appelés à remplir une nouvelle fonction recensée dans
 l’annexe 1.
 2 Le service qui, aux termes de l’art. 2 de l’ordonnance du 3 juillet 2001 sur le per-
 
-sonnel de la Confédération3, a la compétence d’instituer ou de modifier les rapports
+sonnel de la Confédération4, a la compétence d’instituer ou de modifier les rapports
 de travail pour le poste en question, doit signaler à la personne concernée, au plus
 tard avant la signature du contrat pour les fonctions faisant l’objet d’une postulation,
 ou au moment de la proposition à la nouvelle fonction s’il n’y a pas de postulation,
@@ -123,7 +121,7 @@ Militaires
 Le contrôle de sécurité s’applique aux militaires qui, de par leur fonction, ont accès
 à des informations, à des matériels ou à des installations classifiés.
 
-3
+4
 
 2
 
@@ -240,6 +238,10 @@ Contrôle de sécurité élargi
 
 1 Le contrôle de sécurité élargi est applicable:
 
+5
+
+4
+
 a.
 
 aux employés de l’administration fédérale et des cantons ayant régulièrement accès à des informations classifiées SECRET;
@@ -284,21 +286,20 @@ i.
 aux militaires, au sens de l’art. 5, prévus pour une formation au grade
 d’officier de l’armée suisse;
 
-j.
+j.5
 
-aux militaires, au sens de l’art. 5, prévus pour une fonction de commandement ou d’état-major à partir du grade de capitaine, ou en qualité d’officier
-spécialiste ou d’adjudant d’état-major.
+aux militaires, au sens de l’art. 5, prévus pour une fonction de commandement ou d’état-major dans l’armée suisse à partir du grade de capitaine, ou
+en qualité d’officier spécialiste, d’adjudant sous-officier, d’adjudant d’étatmajor, d’adjudant-major ou d’adjudant-chef.
 
-2 Le contrôle de sécurité élargi consiste en une évaluation de la personne sur la base
-
-des données recueillies conformément à l’art. 20, al. 2, let. a à e, LMSI.
-
-4
+Nouvelle teneur selon le ch. I de l’O du 7 sept. 2005 (RO 2005 4571).
 
 Contrôles de sécurité relatifs aux personnes
 
 120.4
 
+2 Le contrôle de sécurité élargi consiste en une évaluation de la personne sur la base
+
+des données recueillies conformément à l’art. 20, al. 2, let. a à e, LMSI.
 3 Si une personne est inscrite dans les registres au sens de l’art. 20, al. 2, let. a à e,
 
 LMSI, et que le service spécialisé envisage pour ce motif de prendre une décision
@@ -348,16 +349,24 @@ a.
 pour les employés de l’administration fédérale: l’autorité qui prépare la
 nomination ou qui attribue de nouvelles tâches;
 
-b.
+b.6 pour les militaires: l’Etat-major de conduite de l’armée (EM cond A) au sein
+du Groupement Défense DDPS ou les commandants des Grandes Unités, des
+états-majors de commandement, des corps de troupe, des centres de compétences, des contingents de l’instruction ou du support, des services de perfectionnement de la troupe, des services d’instruction de base et les commandants/chefs du Quartier général et des états-majors du Conseil fédéral,
+par l’intermédiaire de l’EM cond A;
 
-pour les membres des formations fédérales de l’armée, de la réserve de personnel et des états-majors du Conseil fédéral: le Groupe du personnel de
-l’armée (Grpa) au sein du DDPS ou les commandants de troupe et les commandants d’école de l’armée suisse (par l’intermédiaire du Grpa);
+6
+
+Nouvelle teneur selon le ch. I de l’O du 7 sept. 2005 (RO 2005 4571).
+
+5
+
+120.4
+
+Sécurité de la Confédération
 
 c.
 
-pour les membres des formations cantonales de l’armée et les recrues:
-l’administration militaire cantonale ou les commandants de troupe et les
-commandants d’école de l’armée suisse (par l’intermédiaire de l’administration militaire cantonale);
+...7
 
 d.
 
@@ -367,12 +376,7 @@ e.
 
 pour les employés des cantons: l’autorité compétente désignée par le canton.
 
-5
-
-120.4
 Art. 14
-
-Sécurité de la Confédération
 
 Formulaires de contrôle de sécurité
 
@@ -419,7 +423,18 @@ auditionner.
 
 spécialisé doit demander à la personne concernée une prolongation de six mois du
 délai.
+
+7
+
+6
+
+Abrogée par le ch. I de l’O du 7 sept. 2005 (RO 2005 4571).
+
+Contrôles de sécurité relatifs aux personnes
+
 Art. 16
+
+120.4
 
 Interruption du contrôle de sécurité
 
@@ -430,14 +445,7 @@ mandat, l’autorité requérante en informe par écrit le service spécialisé.
 2 Le service spécialisé interrompt alors le contrôle de sécurité et détruit les docu-
 
 ments déjà en sa possession et les données sur support électronique.
-
-6
-
-Contrôles de sécurité relatifs aux personnes
-
 Art. 17
-
-120.4
 
 Recherche des données
 
@@ -447,21 +455,21 @@ aux registres et aux bases de données suivantes, dans la limite prescrite par l
 ordonnances édictées à cet effet:
 a.
 
-le casier judiciaire informatisé (VOSTRA)4;
+le casier judiciaire informatisé (VOSTRA)8;
 
 b.
 
-le système de recherches informatisées de police (RIPOL)5;
+le système de recherches informatisées de police (RIPOL)9;
 
 c.
 
 le système de traitement des données relatives à la protection de l’Etat
-(ISIS)6;
+(ISIS)10;
 
 d.
 
 le système informatisé de gestion et d’indexation de dossiers et de personnes
-(IPAS)7.
+(IPAS)11.
 
 2 S’il a besoin de données supplémentaires pour lesquelles il ne dispose pas d’un
 
@@ -485,27 +493,11 @@ enregistrer des données pour le contrôle de sécurité, ou pour prendre connai
 des décisions du service spécialisé. Les autorités requérantes ont accès exclusivement aux données de base des personnes soumises au contrôle, dans leur domaine de
 compétence. Le droit de regard sur les appréciations négatives ou les appréciations
 assorties de réserves est réservé exclusivement au service spécialisé.
-4 Le service spécialisé peut, selon l’al. 3, transmettre ses décisions aux autorités
 
-requérantes par voie électronique.
-Art. 19
-
-Répétition du contrôle
-
-1 Le contrôle de sécurité est répété au plus tard tous les cinq ans:
-
-4
-5
-6
-7
-
-a.
-
-pour les personnes définies aux termes de l’art. 11, al. 1, let. a à e;
-
-b.
-
-pour les personnes définies aux termes de l’art. 12, al. 1, let. a et b.
+8
+9
+10
+11
 
 voir RS 331
 voir RS 172.213.61
@@ -518,7 +510,24 @@ voir RS 361.2
 
 Sécurité de la Confédération
 
-2 La Chancellerie fédérale et les différents Départements indiquent dans leurs listes
+4 Le service spécialisé peut, selon l’al. 3, transmettre ses décisions aux autorités
+
+requérantes par voie électronique.
+Art. 19
+
+Répétition du contrôle
+
+1 Le contrôle de sécurité est répété au plus tard tous les cinq ans:
+
+a.
+
+pour les personnes définies aux termes de l’art. 11, al. 1, let. a à e;
+
+b.
+
+pour les personnes définies aux termes de l’art. 12, al. 1, let. a et b.
+
+2 La Chancellerie fédérale et les différents départements indiquent dans leurs listes
 
 de fonctions celles pour lesquelles le contrôle doit être répété et la fréquence des
 contrôles pour chacune des fonctions.
@@ -558,16 +567,23 @@ sion négative ou assortie de réserves, il donne le droit à la personne concer
 entendue en lui offrant la possibilité de se prononcer par écrit sur le résultat du contrôle.
 2 La personne concernée peut en tout temps prendre connaissance des pièces du dos-
 
-sier; l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)8
+sier; l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)12
 ainsi que les art. 27 et 28 de la loi fédérale du 20 décembre 1968 sur la procédure
-administrative (PA)9 demeurent réservés. La décision relativement au risque doit
+administrative (PA)13 demeurent réservés. La décision relativement au risque doit
+12
+13
+
+8
+
+RS 235.1
+RS 172.021
+
+Contrôles de sécurité relatifs aux personnes
+
+120.4
+
 porter uniquement sur des données qui ont été portées à la connaissance de la personne concernée.
 3 La personne concernée peut demander au service spécialisé qu’il fasse:
-
-8
-9
-
-8
 
 a.
 
@@ -581,14 +597,8 @@ l’opération ou dont le traitement est illicite pour d’autres raisons (prés
 c.
 
 apposer une remarque de contestation.
-RS 235.1
-RS 172.021
-
-Contrôles de sécurité relatifs aux personnes
 
 Art. 21
-
-120.4
 
 Décision
 
@@ -634,27 +644,15 @@ Art. 23
 Autorités de décision
 
 Les autorités responsables de l’engagement, de l’attribution de la nouvelle fonction
-ou des nouvelles tâches (autorités de décision) sont:
+ou des nouvelles tâches (autorités de décision) sont les suivantes:14
 a.
+
+14
 
 pour les employés de l’administration fédérale: le service responsable de
 l’engagement ou de l’attribution des tâches;
 
-b.
-
-pour les militaires à qui le service spécialisé a délivré une décision positive
-relativement au risque: le service administratif ou l’office teneur du contrôle
-de corps;
-
-c.
-
-pour les militaires à qui le service spécialisé a délivré une décision négative
-relativement au risque ou une décision sur le risque assortie de réserves:
-1. pour les militaires des états-majors du Conseil fédéral, de l’état-major
-de l’armée ou des troupes d’armée (y compris la réserve de personnel):
-le chef de l’Etat-major général;
-2. pour les militaires des autres états-majors ou unités: le commandant du
-corps d’armée concerné ainsi que le commandant des Forces aériennes;
+Nouvelle teneur selon le ch. I de l’O du 7 sept. 2005 (RO 2005 4571).
 
 9
 
@@ -662,12 +660,23 @@ corps d’armée concerné ainsi que le commandant des Forces aériennes;
 
 Sécurité de la Confédération
 
-3.
+b.
 
-pour les militaires devant suivre une instruction dans les écoles: le
-directeur/inspecteur des armes de combat, des armes et des services
-d’appui et des armes et des services de la logistique ainsi que le directeur/chef de l’instruction des Forces aériennes;
+pour les militaires à qui le service spécialisé a délivré une décision positive
+relativement au risque: le service administratif ou l’office teneur du contrôle
+de corps;
 
+c.15 pour les militaires à qui le service spécialisé a délivré une décision négative
+relativement au risque, une décision sur le risque assortie de réserves ou une
+constatation établie par manque de données disponibles:
+1. pour les militaires des états-majors du Conseil fédéral et du Quartier
+général de l’armée, le chef de l’armée;
+2. pour les militaires des autres états-majors ou des autres unités et pour
+ceux des contingents de l’instruction et du support, l’EM cond A, si
+nécessaire après entretien avec les commandants des Forces terrestres
+ou des Forces aériennes et avec les chefs de la Base logistique de
+l’armée, de la Formation supérieure des cadres de l’armée ou de la Base
+d’aide au commandement;
 d.
 
 pour les tiers associés à des projets militaires classifiés: la Section de la protection des informations et de la sécurité industrielle du DDPS;
@@ -707,6 +716,14 @@ gestion du personnel de l’armée (PISA).
 après avoir obtenu l’accord écrit de la personne concernée, prendre connaissance des
 pièces du contrôle. Elles peuvent avoir avec la personne concernée un entretien destiné à clarifier les questions en suspens et y associer le service spécialisé.
 
+15
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 7 sept. 2005 (RO 2005 4571).
+
+Contrôles de sécurité relatifs aux personnes
+
 Chapitre 4
 
 Traitement, utilisation et conservation des données
@@ -715,19 +732,15 @@ Art. 25
 
 Traitement des données
 
+120.4
+
 1 Le service spécialisé fait immédiatement détruire les données qui reposent sur des
 
 présomptions ou de purs soupçons, qui ne correspondent pas au but de l’opération
 ou dont le traitement est illicite pour d’autres raisons.
 2 Il fait immédiatement rectifier les données inexactes ou obsolètes.
 
-10
-
-Contrôles de sécurité relatifs aux personnes
-
 Art. 26
-
-120.4
 
 Utilisation des données
 
@@ -765,7 +778,7 @@ Art. 28
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 20 janvier 1999 sur les contrôles de sécurité relatifs aux personnes10 est abrogée.
+L’ordonnance du 20 janvier 1999 sur les contrôles de sécurité relatifs aux personnes16 est abrogée.
 Art. 29
 
 Dispositions transitoires
@@ -773,6 +786,16 @@ Dispositions transitoires
 1 Les déclarations de sécurité déjà délivrées gardent leur validité aussi longtemps
 
 qu’un nouveau contrôle n’aura pas été effectué selon la procédure définie par la présente ordonnance.
+16
+
+[RO 1999 655]
+
+11
+
+120.4
+
+Sécurité de la Confédération
+
 2 Les personnes exerçant au sein de l’administration fédérale ou de l’armée une
 
 fonction qui en vertu de l’ancien droit n’impliquait pas l’assujettissement de leur
@@ -783,16 +806,6 @@ de présumer l’apparition de nouveaux risques pour la sécurité.
 
 sonnes visées à l’art. 2 au plus tard cinq ans après l’entrée en vigueur de la présente
 ordonnance.
-10
-
-[RO 1999 655]
-
-11
-
-120.4
-
-Sécurité de la Confédération
-
 4 Les procédures de contrôle engagées avant le 31 décembre 2001 sont régies par
 
 l’ancien droit.
@@ -808,35 +821,33 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 
 Contrôles de sécurité relatifs aux personnes
 
-Annexe 111
+Annexe 117
 (art. 2, al. 1)
 
-Liste de fonctions de l’administration fédérale
-concernant l’ordonnance sur les contrôles de sécurité relatifs
-aux personnes12
-(Etat: septembre 2001)
+Liste des fonctions de l’administration fédérale
+devant subir un contrôle de sécurité relatif aux personnes18
+(Etat: avril 2005)
 
 1. Fonctions générales intégrées dans les départements
 et la Chancellerie fédérale
 Fonction
-Secrétaires générales et secrétaires généraux, ainsi que leurs suppléants et suppléantes, et vice-chancelière et vice-chancelier
-Collaboratrices personnelles et collaborateurs personnels des cheffes de département
-et des chefs de département, ainsi que la chancelière de la Confédération et du chancelier de la Confédération
-Cheffes et chefs de l’information, ainsi que leurs suppléantes et suppléants, les
-cheffes de département et chefs de département, ainsi que la chancelière de la Confédération et le chancelier de la Confédération
-Secrétaires des cheffes de département et des chefs de département, ainsi que la
-chancelière de la Confédération et le chancelier de la Confédération
-Conseillères et conseillers, rapporteuses et rapporteurs, conseillères et conseillers
-(excepté rapporteur spécialisé du DFI)
+Secrétaires généraux et leurs suppléants
+Vice-chanceliers
+Collaborateurs personnels des chefs de département et du chancelier de la Confédération
+Chefs de l’information, ainsi que leurs suppléants des chefs de département et du
+chancelier de la Confédération
+Secrétaires des chefs de département et du chancelier de la Confédération
+Conseillers spécialisés, conseillers
 Secrétaires d’Etat
-Procureur général/Procureure générale de la Confédération ainsi que la procureure
-générale suppléante/le procureur général suppléant de la Confédération
+Procureur général de la Confédération et procureur général suppléant
+Huissiers du Conseil fédéral et chauffeurs du Conseil fédéral
 Membres d’états-majors pour des situations extraordinaires
-Directrices et directeurs de groupes et d’offices ainsi que leurs suppléantes et suppléants avec les exceptions suivantes
-–
+Directeurs de groupements et d’offices et leurs suppléants avec les exceptions suivantes:
 
-11
-12
+17
+18
+
+–
 
 Bureau fédéral de l’égalité entre femmes et hommes
 
@@ -846,28 +857,11 @@ Office fédéral de la culture
 
 –
 
-Météo Suisse
+Office fédéral de météorologie et de climatologie
 
 –
 
 Office fédéral de la santé publique
-Mise à jour selon le ch. 1 de l'annexe à l'O du 27 avril 2005, en vigueur depuis le
-1er juillet 2005 (RO 2005 2885).
-Selon l’art. 2, al. 5, OCSP, la Chancellerie fédérale et les départements fournissent des
-listes de fonctions détaillées pour leurs domaines respectifs. Ces listes font l’inventaire
-des fonctions devant subir un contrôle et précisent également le genre de contrôle et
-la périodicité du contrôle de la fonction considérée.
-
-13
-
-120.4
-
-13
-14
-
-14
-
-Sécurité de la Confédération
 
 –
 
@@ -879,22 +873,35 @@ Office fédéral des assurances sociales
 
 –
 
-Secrétariat d’Etat à l’éducation et à la recherche13
+Secrétariat d’Etat à l’éducation et à la recherche
 
 –
 
-EPF et conseil des EPF
+Domaine des EPF et Conseil des EPF
+Nouvelle teneur selon le ch. II de l’O du 7 sept. 2005 (RO 2005 4571)
+Selon l’art. 2, al. 5, OCSP, la Chancellerie fédérale et les départements fournissent des
+listes de fonctions détaillées pour leurs domaines respectifs. Ces listes font l’inventaire
+des fonctions devant subir un contrôle et précisent également le genre de contrôle et la
+périodicité du contrôle de la fonction considérée.
+
+13
+
+120.4
+
+Sécurité de la Confédération
 
 –
 
-Exploitations et instituts indépendants suivants: Institut Paul Scherrer; Institut fédéral de recherche sur la forêt, la neige et le paysage; Laboratoire
-fédéral d’essai des matériaux et de recherches; Institut fédéral pour
-l’aménagement, l’épuration et la protection des eaux; Institut suisse de droit
-comparé; Institut fédéral de la Propriété Intellectuelle
+Exploitations et instituts indépendants suivants:
+– Institut Paul Scherrer
+– Institut fédéral de recherche sur la forêt, la neige et le paysage
+– Laboratoire fédéral d’essai de matériaux et de recherches
+– Institut fédéral pour l’aménagement, l’épuration et la protection des
+eaux
+– Institut suisse de droit comparé
+– Institut fédéral de la Propriété Intellectuelle
 
-–
-
-...14
+14
 
 –
 
@@ -902,11 +909,15 @@ Office fédéral de métrologie et Service d’accréditation
 
 –
 
+Office fédéral du sport
+
+–
+
 Office fédéral du personnel
 
 –
 
-Caisse fédérale d’assurance
+Caisse fédérale de pensions PUBLICA
 
 –
 
@@ -934,10 +945,6 @@ Office fédéral des transports
 
 –
 
-Office fédéral de l’aviation civile
-
-–
-
 Office fédéral des eaux et de la géologie
 
 –
@@ -956,75 +963,62 @@ Office fédéral de l’environnement, des forêts et du paysage
 
 Office fédéral du développement territorial
 
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Sans objet suite à la fusion du Secrétariat d’Etat du Groupement de la science et de la
-recherche et de l’Office fédéral de l’éducation et de la science en un Secrétariat d’Etat
-à l’éducation et à la recherche.
+Contrôles de sécurité relatifs aux personnes
 
 120.4
 
-Contrôles de sécurité relatifs aux personnes
+2. Fonctions supplémentaires au sein des divers départements
+et de la Chancellerie fédérale
+Chancellerie fédérale
+Unités organisationnelles
 
-2. Fonctions supplémentaires au sein des différents départements
-et offices
-Département Unité organisationnelle
+Fonctions
 
-Fonction
-
-ChF
 Aucune fonction supplémentaire
-DFAE
-Membres des services diplomatiques
-Membres des services consulaires
-Services généraux,
-selon cahier des charges
-DFI
-Aucune fonction supplémentaire
-DFJP
-SG
-SG DFJP –
-Inspectorat & tâches spéciales
-SG DFJP –
-Inspectorat & tâches spéciales
-SG DFJP –
-Inspectorat & tâches spéciales
-SG DFJP – Ressources
+
+Département fédéral des affaires étrangères
+Unités organisationnelles
+
+Fonctions
+
+Membres des services diplomatiques et des
+services consulaires
+Collaborateurs des Services généraux
+conformément à la description des postes
+
+Département fédéral de l’intérieur
+Unités organisationnelles
+
+Fonctions
+
+SG DFI
+Planification et coordination des Chef du domaine des affaires du Conseil fédéral
+affaires
+et du Parlement, suppl. et collaborateurs
+
+Département fédéral de justice et police
+Unités organisationnelles
+
+Fonctions
+
 SG DFJP
-SG DFJP – CSI
-SG DFJP – CSI
-SG DFJP – CSI
-SG DFJP – CSI
-SG DFJP – CSI
-SG DFJP – CSI
-SG DFJP – CSI
-SG DFJP – CSI
-SG DFJP – CSI
-SG DFJP – CSI
-SG DFJP – CSI
 
-Cheffe, chef
-Suppl. cheffe/chef
-Conseillère/conseiller en protection
-des données du département
-Conseillère/conseiller en matière de
-sécurité informatique du département
-Coordinatrice/coordinateur pour la
-sécurité intérieure de la Confédération
-Cheffe, chef
-Suppl. cheffe/chef
-Chef d’état-major de la planification,
-du controlling et de la gestion de la
-qualité
-Contrôleuse/contrôleur
-Responsable QM
-Déléguée/délégué en matière
-de sécurité informatique
-Chef d’état-major du personnel
-Cheffe/chef de division
-Suppl. cheffe/chef de division
-Cheffe/chef de section
-Suppl. cheffe/chef de section
+Chef de l’informatique et suppl. (CIO DFJP)
+Contrôleurs de l’informatique
+Chef des finances et du controlling et suppl.
+Conseiller juridique
+Représentant de l’instruction stratégique au
+commandement
+Chef et suppl.
+Préposé à la protection des données du
+département
+Inspecteurs
+Conseiller en matière de sécurité informatique
+du département
+
+– Inspectorat et services
+spéciaux
+– Ressources
 
 15
 
@@ -1032,727 +1026,815 @@ Suppl. cheffe/chef de section
 
 Sécurité de la Confédération
 
-Département Unité organisationnelle
+Unités organisationnelles
 
-SG DFJP – CSI
-OFP
-OFP État-major de direction
-OFP Politique de l’office/
-conduite
-OFP Politique de l’office/
-conduite
-OFP Planification de l’office
-OFP Planification de l’office
-OFP Communication
-OFP Communication
-OFP Service juridique
-OFP Service juridique
-OFP Service juridique
-OFP Service juridique
-OFP Centre de compétence
-pour les cas de crise
-et les engagements à l’étranger
-OFP Centre de compétence
-pour les cas de crise
-et les engagements à l’étranger
-OFP Centre de compétence
-pour les cas de crise
-et les engagements à l’étranger
-OFP PJF
-OFP PJF
-OFP PJF
-OFP PJF
-OFP PJF
-OFP PJF
-OFP PJF
-OFP PJF
+Fonctions
+
+Centre de service informatique
+
+Chef CSI et suppl.
+Chef de l’état-major de la planification, du
+controlling et de la gestion de la qualité
+Contrôleur
+Responsable QM
+Préposé à la sécurité informatique
+Chef de l’état-major du personnel
+Chefs de division et suppl.
+Chefs de section et suppl.
+Collaborateurs techniques de toutes les sections
+de l’état-major du personnel
+
+Office fédéral de la police
+Toutes les unités
+organisationnelles
+
+Collaborateurs pour des projets classifiés de
+fedpol
+Apprentis commerciaux
+
+Etat-major de direction
+
+Chef de l’Etat-major
+Assistants
+Conférenciers
+Chef et collaborateurs de l’Office Management
+Chef Politique de l’office et conduite
+Collaborateurs, contrôleur, coordinateur
+Planification de l’office
+Chef et suppl. du Service de coordination traite
+d’êtres humains et trafic de migrants
+Chefs et suppl. des Services linguistiques
+Traducteurs
+Chef et suppl. du Service de presse/
+communication
+Rédacteurs web
+Chef du Service juridique
+Conseiller à la protection des données
+Chef du Service psychologique
+Collaborateurs scientifiques et juridiques
+
+Etat-major pour le
+développement international et
+la gestion des crises
+
+Chef SINDEC et suppl.
+Assistant de secrétariat
+Collaborateurs pour les situations de crise,
+les engagements à l’étranger et la coopération
+policière internationale
+
+Police judiciaire fédérale
+
+Chef de division principale et suppl.
+Chef de l’Etat-major
+Assistants
+Conférenciers spécialisés
+Traducteurs
 
 16
 
-Fonction
+Contrôles de sécurité relatifs aux personnes
 
-Collaboratrice/collaborateur technique
-de toutes les sections d’état-major du
-personnel
-Cheffe/chef d’état-major
-Cheffe/chef
-Collaboratrice/
-collaborateur scientifique
-Contrôleuse/contrôleur
-Coordinatrice/coordinateur de police
-Cheffe/chef
-Suppl. cheffe/chef
-Cheffe/chef
-Suppl. cheffe/chef
-Collaboratrice/
-collaborateur scientifique (juristes)
-Conseillère/conseiller en matière de
-sécurité informatique
-Cheffe/chef
-Suppl. cheffe/chef
-Rapporteuses/rapporteurs spécialisés/
-es et expertes/experts des cas de crise,
-Interpol/Europol et collaboration
-policière internationale
-Cheffe/chef de division principale =
-directrice/directeur suppléant/e
-(cf. liste générale)
-Suppl. cheffe/
-chef de division principale
-Cheffes/chefs de division
-Cheffes/chefs de commissariats
-Suppl. cheffes/chefs de commissariats
-Personnes chargées des investigations
-préliminaires et des enquêtes judiciaires
-Collaboratrices/
-collaborateurs spécialistes de police,
-scientifiques et juridiques
-Coordinatrices/coordinateurs avec
-fonction de desk-officer et coordinatrices/coordinateurs entre les pays
+Unités organisationnelles
 
 120.4
 
-Contrôles de sécurité relatifs aux personnes
+Fonctions
 
-Département Unité organisationnelle
-
-OFP PJF
-OFP PJF
-OFP PJF Assistance
-d’application pour les systèmes
-de police
-OFP PJF Service de contrôle
-OFP PJF Service de contrôle
-OFP SSF
-OFP SSF
-OFP SSF
-OFP SSF
-OFP SSF
-OFP SSF
-OFP SSF
-Organisation de sécurité
-OFP SSF
-Organisation de sécurité
-OFP SSF
-Organisation de sécurité
-OFP SSF
-Organisation de sécurité
-OFP SSF
-Organisation de sécurité
-lors des sessions
-OFP SSF
-OFP SAP
-OFP SAP
-OFP SAP
-OFP SAP
-OFP SAP
-OFP SAP
-OFP SAP
-OFP SAP
-OFP Services
-OFP Services
-OFP Services
-
-Fonction
-
-Fonctionnaires de liaison pays,
-Interpol, Europol
-Cheffes/chefs d’engagement,
-commissaires
-Assistantes/
-assistants pour les systèmes de police
-Cheffe/chef du service de contrôle
-Suppl. cheffe/
-chef du service de contrôle
-Cheffe/chef de division
-Cheffe/chef d’état-major
-Suppl. cheffe/chef d’état-major
-Cheffe/chef de section
-Suppl. cheffe/chef de section
+Interprètes
+Greffiers
+Chefs de division
+Chefs de commissariat et suppl.
+Officiers d’enquêtes
+Enquêteurs préliminaires et enquêteurs
+Policiers, collaborateurs techniques, scientifiques
+et juridiques
+Coordinateurs desk-officer
+Coordinateurs à l’étranger
+Attachés de police: étranger, Interpol, Europol
+Chefs d’engagement
 Commissaires
-et inspectrices/inspecteurs
-Cheffe/chef de l’alarme
-Suppl. cheffe/chef de l’alarme
-Cheffes/chefs d’engagement du
-service de jour et de nuit du Parlement,
-Palais fédéral, loges extérieures
-Personnel (personnel de loges)
-Cheffe/chef,
-suppl. cheffe/chef
-et collaboratrices/collaborateurs
-Conseillères/conseillers techniques
-Cheffe/chef de division principale
-Suppl. cheffe/chef de division
-principale
-Cheffe/chef de division
-Suppl. cheffe/chef de division
-Cheffes/chefs de section, cheffes/
-chefs de commissariat et de centrale
-Suppl. cheffes/chefs de section et
-suppl. directrices/directeurs
+Responsables des applications des systèmes de
+police
+Chef du Service de contrôle et suppl.
+Service fédéral de sécurité
+
+Chef de division et suppl.
+Chefs de commissariat et suppl.
+Chefs de section et suppl.
+Commissaires et inspecteurs
+Chef du système d’alarme et suppl.
+Chef d’équipe
+Collaborateurs spécialisés
+Conseillers spécialisés
+Chefs d’engagement Service de jour et de nuit
+Personnel des loges
+Rédacteurs
+Assistants
+Secrétaires
+Collaborateurs des affaires juridiques
+Collaborateurs du service de nuit
+
+Service d’analyse et
+de prévention
+
+Chef de division principale SAP et suppl.
+Assistants de secrétariat
+Traducteurs
+Conférenciers
+Chefs de division et suppl.
+Chefs de section et suppl.
+Chefs de commissariat et suppl.
 Commissaires
-Collaboratrices/collaborateurs
-spécialistes de police,
-scientifiques et juridiques
-Cheffe/chef de division
-Suppl. cheffe/chef de division
-Cheffes/chefs de section
+Chef et collaborateurs de la section des étrangers,
+du contrôle des photos d’identité, du centre
+fédéral de situation, des offices centraux et des
+contrôles de sécurité relatifs aux personnes
+Policiers, collaborateurs techniques, scientifiques
+et juridiques
 17
 
 120.4
 
 Sécurité de la Confédération
 
-Département Unité organisationnelle
+Unités organisationnelles
 
-OFP Services
-OFP Services
-OFP Services
-OFP Services
-OFP Support
-OFP Support
-OFP Support sécurité
-OFP Support sécurité
-OFJ
-OFJ – Division de l’entraide
-judiciaire internationale
-OFJ – Division de l’entraide
-judiciaire internationale
-OFJ – Division de l’entraide
-judiciaire internationale
-OFJ – Division de l’entraide
-judiciaire internationale
-OFJ – Division de l’entraide
-judiciaire internationale
-OFJ – Division de l’entraide
-judiciaire internationale
-MPC
-MPC
-MPC
-MPC
-MPC
-MPC
-MPC Service juridique
-MPC Service juridique
-MPC Service juridique
-MPC
-MPC Exécution de l’entraide
-judiciaire & collaboration internationale/intercantonale
+Fonctions
+
+Services
+
+Chef de division des services et suppl.
+Assistants
+Chefs de section et suppl.
+Chefs de service et suppl.
+Policiers, collaborateurs techniques, scientifiques
+et juridiques
+
+Support
+
+Chef de division du support et suppl.
+Assistants de division
+Chef et collaborateurs des sections Personnel,
+Finances, Informatique, Exploitation,
+bibliothèque et documentation (POLDOK)
+
+Office fédéral de la justice
+Division de l’entraide judiciaire
+internationale
+
+Chefs de division et suppl.
+Chefs de section et suppl.
+Collaborateurs scientifiques (juristes)
+Employés spécialistes
+
+Ministère public
+de la Confédération
+
+Procureur général de la Confédération et suppl.
+Procureurs fédéraux et suppl.
+Assistant du procureur fédéral
+Actuaires / greffiers des procureurs fédéraux
+Conseillers en matière de criminalité organisée
+dans les Etats baltes
+Secrétaire de direction
+Porte-parole et suppl.
+
+Service juridique
+
+Chef du Service juridique et suppl.
+Juristes
+
+Entraide judiciaire et coopération Chef et suppl.
+internationale et intercantonale Actuaire/greffier du chef de l’entraide judiciaire
+Juristes
+Service d’Etat-major
+Centre de compétence
+des experts financiers
 
 18
 
-Fonction
-
-Suppl. cheffes/chefs de section
-Cheffes/chefs de service +
-directrices/directeurs de service
-Suppl. cheffes/chefs de service +
-directrices/directeurs de service
-Collaboratrices/collaborateurs
-spécialistes de police,
-scientifiques et juridiques
-Cheffe/chef de division
-Suppl. cheffe/chef de division
-Cheffe/chef
-Suppl. cheffe/chef
-Cheffe/chef de division
-Suppl. cheffe/chef de division
-Cheffes/chefs de section
-Suppl. cheffes/chefs de section
-Collaboratrices/collaborateurs
-scientifiques (juristes)
-Employé spécialiste
-Procureure générale/
-procureur général de la Confédération
-Suppl. procureure générale/suppl. procureur général de la Confédération
-Procureures/procureurs
-de la Confédération
-Suppl. procureures/procureurs
-de la Confédération
-Assistant - procureures/procureurs de
-la Confédération
-Cheffe/chef du service juridique
-Suppl. cheffe/chef du service juridique
-Juristes
-Conseillère/conseiller concernant
-la criminalité organisée dans les Etats
-baltes
-Cheffe/chef
-
-120.4
+Chef et suppl.
+Collaborateurs spécialistes
+Traducteurs
+Chef
+Experts financiers
 
 Contrôles de sécurité relatifs aux personnes
 
-Département Unité organisationnelle
+120.4
 
-MPC Exécution de l’entraide
-judiciaire & collaboration internationale/intercantonale
-MPC Exécution de l’entraide
-judiciaire & collaboration internationale/intercantonale
-MPC Service d’état-major
-MPC Service d’état-major
-MPC Service d’état-major
-MPC Audit interne
-MPC Audit interne
-MPC
-MPC
-MPC
-MPC
-MPC
+Département fédéral de la défense, de la protection de la population
+et des sports
+Unités organisationnelles
 
-Fonction
+Fonctions
 
-Suppl. cheffe/chef
-Juristes
-Cheffe/chef
-Suppl. cheffe/chef
-Collaboratrices/collaborateurs
-spécialistes
-Cheffe/chef
-Auditrices/auditeurs internes
-Actuaires/Rédactrices/rédacteurs du
-procès-verbal de la cheffe/du chef de
-l’exécution de l’assistance juridique
-Actuaires/Rédactrices/rédacteurs du
-procès-verbal des procureures/
-procureurs de la Confédération
-Secrétaires de direction
-Porte-parole pour les médias
-Suppl. porte-parole pour les médias
+SG DDPS
+Support chef DDPS et SG
 
-DDPS
-– SG
-Etat-major
-Information et documentation
-Division d’état-major
-Centre pour les affaires
-politiques
-Inspectorat
-Informaticien du département
-Bureau d’appréciation de la
-situation et de détection précoce
-Renseignement stratégique
-Division juridique
+Secrétaires DD et SG
+
 Office de l’auditeur en chef
 
-Collaboratrices/collaborateurs
-Cheffe/chef et suppl.
-Cheffe/chef et suppl.
-Collaboratrices/collaborateurs de la
-division d’état-major
-Cheffe/chef
-Cheffe/chef
-Collaboratrices/collaborateurs à
-l’Inspectorat
-Cheffe/chef
-Collaboratrices/collaborateurs
-Cheffe/chef
-Collaboratrices/collaborateurs BASDP
-Cheffe/chef
-Collaboratrices/collaborateurs SRS
-Cheffe/chef
-Collaboratrices/collaborateurs
-Collaboratrices/collaborateurs
+Chef, suppl. et collaborateurs
 
+BASDP
+
+Chef, suppl. et collaborateurs
+
+Etat-major du chef DDPS
+– Sécurité intérieure
+– Affaires du Conseil fédéral
+– Affaires parlementaires
+– Planification du département/
+controlling
+– Inspectorat
+
+Chef et suppl.
+Collaborateurs
+Collaborateurs
+Collaborateurs
+Collaborateurs
+Collaborateurs
+
+Communication
+
+Chef, suppl. et porte-parole
+
+Finances DDPS
+
+Chef et suppl.
+
+Personnel DDPS
+– Droit du personnel
+
+Chef et suppl.
+Chef
+
+Informatique DDPS
+
+Chef, suppl. et collaborateurs
+
+Politique de l’aménagement
+et de l’environnement
+
+Chef, suppl. et collaborateurs
+
+Droit
+
+Chef et suppl.
+
+Centre de dommages
+
+Chef et suppl.
+
+Services
+– Gestion des affaires
+– Finances SG
+– Personnel SG
+– Informatique + Sécurité SG
+
+Chef et suppl.
+Chef et suppl.
+Chef et suppl.
+Chef et suppl.
+Chef et suppl.
+
+Direction de la politique de
+sécurité
+
+Collaborateurs
+
+Renseignement stratégique
+
+Collaborateurs
+
+Défense
+Protection des informations
+et des objets
+
+Chef PIO et collaborateurs
+
+Etat-major du chef de l’Armée
+
+Chef d’état-major CdA
+Conseiller scientifique CdA
+Chef controlling D
+Officier supérieur adjoint CdA (d et f)
 19
 
 120.4
 
+Unités organisationnelles
+
 Sécurité de la Confédération
 
-Département Unité organisationnelle
+Fonctions
 
-Fonction
+Collaborateur scientifique CdA
+Collaborateur spécialiste pour les affaires du CdA
+Chef des services d’état-major
+Assistant CdA
+Collaborateurs au sein du secrétariat CdA
+Assistants et collaborateurs des services
+d’état-major
+Graphistes
+Chauffeurs
+Chef de la Communication D et suppl.
+Assistants scientifiques et collaborateurs
+spécialistes Communication D
+Chefs du projet Inspection des finances D et
+suppl.
+Inspecteurs des finances D
+Personnel de la Défense
 
-Office fédéral de la protection
-de la population15
+Collaborateurs
 
-Collaboratrices/collaborateurs
+Etat-major de l’instruction
+opérative
 
-Etat-major CEMG
+Collaborateurs
 
-Collaboratrices/collaborateurs
-personnels/les d’état-major
-Information
-Controlling de l’armée
-Inspectorat financier
-Etat-major de conduite CEMG
-Collaboratrices/collaborateurs
-Collaboratrices/collaborateurs
-Collaboratrices/collaborateurs
-Attachés de défense
-Assistantes/assistants
-Service juridique
-Informatique
-Renseignement militaire
-Collaboratrices/collaborateurs
-Collaboratrices/collaborateurs
-Doctrine et coordination des projets
-Cdmt br trm 41
-Service des trm coordonnées DG/
-inst du Gouvernement
-Section des réseaux d’ambassades
-Division de la télématique des GU
-Division GE
-Division du service de commandement
-Etat-major
-Division de la conception logistique et
-de la conduite
-Division de la circulation
-et des transports
-Etat-major
-Division du commandement
-et de l’engagement
-Division de la mobilisation
-Cdmt séc mil
-Recrutement
-Division de l’exploitation
-Division des écoles et des cours et des
-affaires relatives aux officiers
-Division des troupes
+Relations internationales D
 
-– EMG
+Collaborateurs
 
-DPIO
-EM cond CEMG
-Bureau AD
-Scen
+Etat-major de planification
+de l’armée
 
-Grdio
-Grppcs
-Grac
+Collaborateurs
 
-Grlog
+Etat-major de conduite
+de l’armée
 
-Grop
+Collaborateurs
 
-Grpa
+Forces terrestres
+Etat-major des Forces terrestres
 
-15
+Chef cdmt/EM EM FT, suppl. et collaborateurs
+
+Personnel FT
+
+Chef, suppl. et collaborateurs
+
+Gestion FT
+
+Chef, suppl. et collaborateurs
+
+Communication FT
+
+Chef, suppl. et collaborateurs
+
+Etat-major du commandement
+de l’instruction des Forces
+terrestres
+– Formation d’application de
+l’infanterie
+– Formation d’application de
+chars
+– Formation d’application de
+l’artillerie
+– Formation d’application
+du génie/du sauvetage
+
+Chef de l’instruction FT (CIFT), suppl. et
+collaborateurs cdmt/EM
 
 20
 
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-120.4
+Cdt FOAP inf, suppl. et collaborateurs cdmt/EM
+Cdt FOAP chars, suppl. et collaborateurs
+cdmt/EM
+Cdt FOAP art, suppl. et collaborateurs cdmt/EM
+Cdt FOAP G/sauv, suppl. et collaborateurs
+cdmt/EM
 
 Contrôles de sécurité relatifs aux personnes
 
-Département Unité organisationnelle
+120.4
 
-Grplanif
+Unités organisationnelles
 
-Grasan
+Fonctions
 
-Fonction
+– Formation d’application
+transmission/aide au
+commandement
+– Formation d’application
+de la logistique
 
-Etat-major
-Section de la planification militaire
-générale
-Division de la planification
-prospective
-Division de la planification de l’armée
-Division de la planification de
-l’armement
-Division des biens immobiliers
-militaires
-Etat-major
-Division de la conduite et des services
-coordonnés
-Division des services médicaux
-Division de la pharmacie de l’armée
+Cdt FOAP trm/aide cdmt, suppl. et collaborateurs
+cdmt/EM
+Cdt FOAP log, suppl. et collaborateurs cdmt/EM
 
-– Forces
-terrestres
-Chef des Forces terrestres
+Régions territoriales
 
-Etat-major
-Services centraux
+Cdt rég ter, suppl. et collaborateurs cdmt/EM
 
-OFEFT
+Sécurité militaire
 
-Gr pers ens
-CGF
+Cdt séc mil, suppl. et collaborateurs cdmt/EM
 
-Collaboratrices/collaborateurs
-communication
-Collaboratrices/collaborateurs office
-management
-Collaboratrices/collaborateurs
-état-major
-Chef et collaboratrices/collaborateurs
-de l’informatique
-Chef et collaboratrices/collaborateurs
-du service juridique
-Chef et collaboratrices/collaborateurs
-de la planification de l’entreprise et du
-controlling
-Chef et collaboratrices/collaborateurs
-du service de traduction
-Directeur d’état-major de l’OFEFT
-Services centraux
-Exploitation et maintenance
-Infrastructure et environnement
-Matériel d’armée et biens de soutien
-Ravitaillement
-Exploitation A et infrastructure
-Exploitation B et matériel d’armée
-Exploitation C et infrastructure
-Instructeurs of et sof
-Membres du CGF
+Etat-major d’engagement
+des Forces terrestres
 
+Chef EM eng FT, suppl. et collaborateurs
+cdmt/EM
+Chef des brigades, suppl. et collaborateurs
+cdmt/EM
+
+Forces aériennes
+Etat-major du commandant des
+Forces aériennes
+
+Collaborateurs
+
+Etat-major des Forces aériennes
+
+Chef, suppl. et collaborateurs
+
+Etat-major d’engagement
+des Forces aériennes
+
+Chef, suppl. et collaborateurs
+
+Services centraux des Forces
+aériennes
+
+Chef et suppl.
+Chef des Services d’état-major/préposé à la
+sécurité FA
+Chef du personnel FA
+Assistants du Service du personnel
+Chef de l’Assistance au personnel
+Chefs du Domaine du personnel
+Chef de la Communication, suppl., collaborateurs
+et contentmaster
+Chef de la Section des finances
+Chef de la Comptabilité financière et suppl.
+Chef des Finances
+Chef de la Comptabilité/controlling
+Chef du Service juridique et chef suppl. des
+Services centraux FA
+Chef suppl. du Service juridique
+Chef informatique OUI FA
+Coordinateurs BP
+Concepteurs en informatique/controller
+Chefs des projets informatiques
+Préposé à la sécurité informatique
+
+Etat-major du commandement
+de l’instruction des Forces
+aériennes
+
+Chef de l’instruction FA (CIFA) et suppl.
+Officiers de carrière, sous-officiers de carrière et
+enseignants spécialisés FA
 21
 
 120.4
 
+Unités organisationnelles
+
 Sécurité de la Confédération
 
-Département Unité organisationnelle
+Fonctions
 
-OFARC
+– Etat-major personnel CIFA
+Collaborateurs
+– Poste eng personnel enseignant Collaborateurs
+FA/pers de la troupe
+– Suppl CIFA
+Collaborateurs
+– Instruction cond G aér
+Collaborateurs
+– Institut médical de l’aviation Chef, suppl. et collaborateurs
+– Formation d’application de
+Cdt FOAP av, suppl. et collaborateurs cdmt/EM
+l’aviation
+– Escadre de surveillance
+Cdt esca surv, suppl. et collaborateurs
+– Formation d’application de la Cdt FOAP DCA, suppl. et collaborateurs
+défense contre avions
+cdmt/EM
+– Formation d’application de
+Cdt FOAP ACFA, suppl. et collaborateurs
+l’aide au commandement FA cdmt/EM
+Exploitations des Forces aériennes Collaborateurs
+Base logistique de l’armée
+Etat-major de la BLA
 
-OFARSA
+Chef et collaborateurs
 
-OFARSL
+Opérations logistiques
 
-Commandement des Grandes
-Unités
+Chef, suppl. et collaborateurs
 
-Fonction
+Développement de l’entreprise
 
-Division de la coordination et de la
-gestion
-Section d’état-major
-Centre d’instruction de l’infanterie
-Etat-major d’essai TML
-Division TML
-Division des procédures d’engagement
-Gestion de l’instruction
-Equipement et réalisation
-Secrétariat du directeur
-Centre d’instruction pour le combat en
-montagne
-Etat-major
-Division de la coordination et de la
-gestion
-Division de l’artillerie
-Division des troupes de fortification
-Division des troupes du génie
-Division des troupes de transmission
-Etat-major
-Division de la coordination et de la
-gestion
-Service vétérinaire
-Division du matériel
-Division des troupes de sauvetage
-Division des troupes sanitaires
-Division des troupes de soutien
-Collaboratrices/collaborateurs
-des bureaux des Grandes Unités
+Chef, suppl. et collaborateurs
 
-– Forces
-aériennes
-Cdt d’état-major
+Personnel
 
-Service centraux (SCFA)
+Chef, suppl. et collaborateurs
+
+Gestion intégrée de la logistique Chef, suppl. et collaborateurs
+Finances
+
+Chef, suppl. et collaborateurs
+
+Commerce
+
+Chef, suppl. et collaborateurs
+
+Informatique
+
+Chef, suppl. et collaborateurs
+
+Brigade logistique
+
+Chef, suppl. et collaborateurs
+
+Systèmes et matériel
+
+Chef, suppl. et collaborateurs
+
+Affaires sanitaires
+
+Chef, suppl. et collaborateurs
+
+Infrastructure
+
+Chef, suppl. et collaborateurs
+
+Centre de prestations
+
+Chef, suppl. et collaborateurs
+
+Pharmacie de l’armée
+
+Chef, suppl. et collaborateurs
+
+Formation supérieure
+des cadres de l’armée
+
+Collaborateurs cdmt/EM
+
+Ecole centrale
+
+Cdt EC, suppl. et collaborateurs cdmt/EM
+
+Ecole d’état-major général
+
+Cdt EEMG, suppl. et collaborateurs cdmt/EM
+
+Académie militaire
+
+Cdt ACAMIL, suppl. et collaborateurs cdmt/EM
+
+Ecole des sous-officiers
+de carrière de l’armée
+
+Cdt ESCA, suppl. et collaborateurs cdmt/EM
 
 22
 
-Assistance
-Adj cdt FA
-Service d’état-major coord
-S info
-Controlling
-Service d’état-major questions
-internationales
-Sécurité de vol
-Essais opérationnels et évaluation
-Assistance
-Services d’état-major
-Service juridique
-Informatique de l’administration
+Contrôles de sécurité relatifs aux personnes
 
 120.4
 
-Contrôles de sécurité relatifs aux personnes
+Unités organisationnelles
 
-Département Unité organisationnelle
+Fonctions
 
-Grop
+Centre d’entraînement tactique
 
-Office fédéral de l’instruction
-des Forces aériennes (OFIFA)
+Cdt CET, suppl. et collaborateurs cdmt/EM
 
-Office fédéral des exploitations
-des Forces aériennes (OFEFA)
+Office fédéral de la base
+d’aide au commandement
 
-Fonction
+Collaborateurs
 
-Planification
-Assistance
-Etat-major
-Structure de l’espace aérien
-Division des opérations
-Division des systèmes de conduite
-Cdmt br av 31
-Escadre de surveillance/Centrale
-d’engagement
-Cdmt br aérod 32
-Cdmt br DCA 33
-Cdmt br infm 34
-Of sup adjt
-Assistance
-Service d’état-major du personnel
-d’instruction
-Section de l’appui à l’instruction
-Chef de l’instruction de l’aviation
-Chef de l’instruction des formations
-d’aérodrome et d’informatique
-Chef de l’instruction de la DCA
-IMA
-Collaboratrices/collaborateurs
+armasuisse
 
-– GDA
-Administration centrale
+Collaborateurs chef armement
+Chef et collaborateurs de l’inspectorat des
+finances
 
-Collaboratrice/collaborateur d’appui à
-la direction, information et documentation, infrastructure, droit/commerce
-transport et douane, finances et controlling, technologie et qualité, conduite informatique, gestion du matériel
+Unité opérationnelle
+des services centraux
+
+Chef de l’unité opérationnelle et suppl.
+Chef et collaborateurs du soutien des domaines,
+de l’aide au commandement, du droit, du
+personnel, des finances, des bénéficiaires de
+prestations informatiques, de la gestion du
+matériel
+
 Office fédéral des systèmes
-Collaboratrice/collaborateur d’appui
-d’armes des Forces aériennes et à la direction: matériel aéronautique;
-des systèmes de commandement armes d’aviation, DCA, drones, simu(OFARS)
-lateurs; systèmes de transmission et
-d’informations de conduite; systèmes
-de conduite et de GE; électronique et
-optronique
-Collaboratrice/collaborateur d’appui à
-Office fédéral des systèmes
-d’armes et des munitions
-la direction;
-(OFSARM)
-Véhicules de combat et simulateurs;
-armes et munitions d’artillerie;
-armes d’infanterie et munitions;
-systèmes d’armes et munitions
+de conduite, de télématique
+et d’instruction
+
+Chef et collaborateurs du soutien de la direction,
+des systèmes de conduite, des systèmes de
+télématique, des systèmes d’instruction
+
+Office fédéral pour les systèmes Chef et collaborateurs du soutien de la direction,
+d’armes, les véhicules
+des systèmes de navigation aérienne,des
+et le matériel
+systèmes terrestres et des munitions, vhc trsp,
+mat génie et sauv, équipement, mat protection
+ABC
+Unité opérationnelle
+des constructions
+
+Chef de l’unité opérationnelle et suppl.
+Chef et collaborateurs du soutien du domaine,
+de la planification, du controlling, du commerce,
+des constructions, des bases techniques des
+constructions, des ouvrages de défense,
+des constructions d’instruction et d’exploitation,
+des biens immobiliers
+
+Unité opérationnelle
+Chef de l’unité opérationnelle et suppl.
+des sciences et de la technologie Chef et collaborateurs du soutien du domaine,
+de la navigation aérienne et électronique,
+de l’analyse et des systèmes, de la gestion de la
+qualité, du support technique, du commerce et du
+support
+Office fédéral de topographie
+(swisstopo)
+
+Chef du Centre de compétences de l’Institut
+géographique militaire et suppl.
+Collaborateurs du Service de production
+imprimerie
+Chef processus partiel Service de production
+cartographie thématique
+
 23
 
 120.4
 
+Unités organisationnelles
+
 Sécurité de la Confédération
 
-Département Unité organisationnelle
+Fonctions
 
-Fonction
+Chef Service de production de données
+graphiques, suppl. et collaborateurs techniques
+Administrateurs du système
+Spécialistes en applications
+Protection de la population
+Office fédéral de la protection
+de la population
+Etat-major
 
-Office fédéral du matériel
-d’armée et des constructions
-(OFMAC)
+Secrétaire de direction et suppl.
 
-Collaboratrice/collaborateur d’appui à
-la direction; équipement et matériel
-de protection ABC; véhicules, matériel
-du génie et matériel de sauvetage;
-laboratoire de Spiez; ouvrages de
-défense; constructions d’instruction et
-d’exploitation
+Conception et coordination
 
-SG
+Chef CC et suppl.
+
+Laboratoire de Spiez
+
+Chef LS et collaborateurs
+
+Centrale nationale d’alarme
+
+Chef CENAL et collaborateurs
+
+Instruction
+
+Chef Instruction et suppl.
+
+Infrastructure
+
+Chef Infrastructure et suppl.
+Collaborateurs Etat-major et Télématique
+Systèmes techniques et Constructions du secteur
+est: collaborateurs ayant accès aux informations
+confidentielles
+Chef Alarme et suppl.
+
+Support
+
+Chef Support et suppl.
+Chef Coordination des dossiers et suppl.
+Chef Enregistrement des dossiers et suppl.
+
+Sport
+Office fédéral du sport
+
+Aucune fonction supplémentaire
+
+Département fédéral des finances
+Unités organisationnelles
+
+Fonctions
+
+SG DFF
+
+Préposé à la sécurité du département
+Préposé à la sécurité informatique du département
+Responsable SAP du département
+
 Administration fédérale des
 douanes
-Office fédéral des constructions
-et de la logistique
 
-Cheffe/chef des affaires spéciales
-Cheffe/chef du Corps des gardes-frontières
-Collaboratrice/collaborateur
-achat/vente publications
-Collaboratrice/collaborateur microfilm
-Collaboratrice/collaborateur
-de direction
-Informaticienne/informaticien
-de gestion
-Spécialiste de système
-Technicienne/technicien de réseau
-Collaboratrice/collaborateur externe
-Présidente/président de la commission
-des banques
-Collaboratrice/collaborateur
-de secrétariat
-Experte/expert
-Juriste
-Informaticienne/informaticien
+Chef Cgfr
+Chefs de section et of sup. du commandement
+central Cgfr
+Commandants Corps des gardes-frontière I–IV
+Membres Cgfr avec accès aux systèmes classifiés
 
-DFF
-
-Office fédéral de l’informatique
+Office fédéral de l’informatique Collaborateurs
 et de la télécommunication
-
-Secrétariat de la Commission
-fédérale des banques
-Contrôle fédéral des finances
-
-DFE
-SG
-Seco
-
 24
-
-Cheffe/chef du service droit et sécurité
-Cheffe/chef de l’organe d’exécution du
-service civil
-Cheffe/chef direction du travail
-Cheffe/chef commerce mondial
-Cheffe/chef stratégie et contrôle du
-commerce mondial
-Cheffe/chef Ressort contrôles à
-l’exportation et sanctions
-Cheffe/chef Ressort contrôles à
-l’exportation/produits industriels
-Cheffe/chef Ressort contrôles à
-l’exportation/matériel de guerre
-
-120.4
 
 Contrôles de sécurité relatifs aux personnes
 
-Département Unité organisationnelle
+Unités organisationnelles
 
-Fonction
+120.4
 
-DETEC
-SG
+Fonctions
 
-OFEN
+Office fédéral des constructions
+et de la logistique
+Division de la Gestion
+immobilière
+– Gestion du portefeuille
+– Etudes immobilières
+– Expertises
 
-Cheffe/chef du service des tâches
-spéciales
-Collaboratrice/collaborateur
-spécialiste de la centrale
-Collaboratrice/collaborateur
-spécialiste des délégations extérieures
-Cheffe/chef de section
-Suppl. cheffe/chef de section
-Fonctionnaire scient.
+Division de la Gestion
+de projets
+– Gestion projets Suisse
+alémanique
+– Gestion projets Suisse
+romande
+– Gestion projets Tessin
 
-3. Services du Parlement
-Secrétaire général/e et suppléant/e et secrétaire du Conseil des Etats
-Collaboratrices/collaborateurs du secrétariat des Commissions de gestion et de la
-Délégation des Commissions de gestion
-Collaboratrices/collaborateurs du secrétariat des commissions des finances et de la
-délégation des finances
-Secrétaire et rédactrice/rédacteur du procès-verbal des Commissions de la politique
-de sécurité
-Collaboratrice/collaborateur Informatique et technologies nouvelles
+– Gestion projets Installations
+du bâtiment
+– Gestion projets Protection
+des eaux
+– Gestion projets Etranger
+Division Gestion des ouvrages
+– Gestion des données
+et des surfaces
+– Immeubles
+– Gestion et exploitation des
+bâtiments
 
-4. Fonctions devant faire l’objet d’un contrôle par suite d’accords
-internationaux
-En plus de celles citées ci-dessus, d’autres fonctions doivent également faire l’objet
-d’un contrôle lorsque des conventions internationales en matière de sauvegarde du
-secret (cf. art. 19, al. 1, let d, LMSI) ou d’autres accords internationaux le prévoient.
-Cela peut être le cas par exemple lorsque la personne concernée doit pouvoir avoir
-accès à des informations étrangères classifiées ou à des zones d’exclusion militaires.
+Chef de division
+Assistants Gestion du portefeuille, Etudes
+immobilières et Expertises
+Chef de secteur
+Gestionnaires de portefeuille
+Chef de secteur
+Chefs de projet
+Chef de secteur
+Chefs de domaine
+Experts
+Chef de division
+Responsables de la réalisation en Suisse et
+à l’étranger
+Chef de secteur Suisse
+Chefs de projet en Suisse et à l’étranger
+Chef secteur Suisse
+Chefs de projet Suisse
+Chef de secteur en Suisse et à l’étranger
+Responsables des ouvrages en Suisse et
+à l’étranger
+Chefs de projet en Suisse et à l’étranger
+Chef de secteur en Suisse et à l’étranger
+Chefs de projet en Suisse et à l’étranger
+Chef de secteur en Suisse et à l’étranger
+Chefs de projet en Suisse et à l’étranger
+Chef de secteur en Suisse et à l’étrange
+Chefs de projet en Suisse et à l’étranger
+Chef de division
+Chef de secteur
+Gestionnaire de données et des surfaces
+Chef de secteur
+Trésoriers
+Gestionnaires d’immeubles
+Chef de secteur
+Collaborateurs d’état-major
+Responsables d’ouvrage en Suisse et à Berne
+Responsable régional Suisse
+Chef centre de prestations et suppl.
+Exploitants d’immeubles
+Collaborateurs d’exploitation
+Chef menuiserie, collaborateurs
 
 25
 
@@ -1760,115 +1842,137 @@ accès à des informations étrangères classifiées ou à des zones d’exclusi
 
 Sécurité de la Confédération
 
-Annexe 2
-(art. 2, al. 2)
-
-Liste de fonctions de militaires concernant l’ordonnance
-sur les contrôles de sécurité relatifs aux personnes
-(Etat: septembre 2001)
-
-1. Etat-major de l’armée
-Formations
+Unités organisationnelles
 
 Fonctions
 
-Toutes les fractions de l’état-major de l’armée
+– Gestion technique
+d’immeubles
 
-Toutes
+Chef de secteur
+Chef Sécurité
+Chef de l’automatisation d’immeubles
+Exploitants de la fermeture des immeubles
+Techniciens d’installations de fermeture
+Chef centre technique
+Techniciens spécialisé
+Techniciens d’immeubles
+Chef service technique, collaborateurs
+Chef de secteur
+Jardiniers spécialisé en production de plantes en
+pot
+Paysagistes
+Fleuristes
+Chef de secteur
+Responsables des manifestations
+Collaborateurs des immeubles représentatifs
+Concierges des immeubles représentatifs
+Responsables des drapeaux
+Chef du nettoyage
+Chef des centres de nettoyage
+Inspecteurs du nettoyage
+Collaborateurs du nettoyage d’immeubles
 
-Toutes les formations QG
+– Etablissement horticole de la
+Confédération
 
-Toutes
+– Gestion des infrastructures
+d’immeubles
 
-2. Police militaire (trp A)
-Formations
+Domaine de la logistique
 
-Fonctions
+Chef du domaine de la logistique
+Contrôleurs de la logistique
+Assistants de la logistique
 
-Stab MP Bat 1
-Toutes
-MP Stabskp 1, cp gren PM I/1, MP Gren Kp II/1, III/1, IV/1,
-MP Schutzkp V/1
-DPCF
+Division des achats
 
-Toutes
+Chef de division
+Secrétaires
+Responsables de processus
 
-EM zo PM 1, cp EM zo PM 1, dét SSPM 10, dét PM 11
-Stab MP Zo 2, Stabskp MP Zo 2, SDMP Det 20, MP Det 21
-Stab MP Zo 3, Stabskp MP Zo 3, SDMP Det 30,
-MP Det 31, 32, 33
-Stab MP Zo 4, Stabskp MP Zo 4, SDMP Det 40, MP Det 41
+– Responsables de processus
+Achats
+– Achats Bureautique et
+informatique
 
-Toutes
-
-3. Service militaire des chemins de fer, service de la poste
-de campagne (trp A)
-Formations
-
-Fonctions
-
-Stab Eisb Rgt 3, Stabskp Eisb Rgt 3
-
-Toutes
-
-FP Kp
-
-Sof secr P camp
+Chef de secteur
+Acheteurs stratégiques
+Acheteurs opératifs
+Collaborateurs spécialistes en achats
+– Achats Equipement de bureau Chef de secteur
+Acheteurs stratégiques
+Acheteurs opératifs
+Collaborateurs spécialistes en achats
+– Achats Publications
+Chef de secteur
+Acheteurs stratégiques
+Acheteurs opératifs
+Collaborateurs spécialistes en achats
 
 26
 
-120.4
-
 Contrôles de sécurité relatifs aux personnes
 
-4. Mobilisation (trp A)
-Formations
+Unités organisationnelles
 
 Fonctions
 
-EM pl mob, sect mob, cp mob
+– Centre de compétence
+des marchés publics
+de la Confédération
 
-Tous les of,
-gardes-ouvrages
-et ord bureau
+Chef de secteur
+Juristes
+Collaborateurs spécialisé
+Secrétaires
 
-5. Formations d’alarme (trp A)
-Formations
+Division Diffusion
+– Responsables des processus
+Diffusion
+– Service clientèle
 
-Fonctions
+Chef de division
+Responsables de processus
 
-Tous les of/sof sup
-EM rgt inf 3
-EM bat inf 3, cp EM rgt inf 3, cp gren 3, cp lm ld 3,
-cp chass chars 3, cp rens 3, cp gren chars aérop 3
-EM bat aérop 1, cp EM aérop 1, cp interv aérop I/1, II/1, III/1,
-cp lm aérop IV/1
-EM gr eg L DCA 15, bttr EM eg L DCA 15,
-bttr eg L DCA I/15, II/15
-Stab Inf Rgt 14
-Stab Inf Bat 14, Stabskp Inf Rgt 14, Gren Kp 14,
-Sch Mw Kp 14, Pzj Kp 14, Na Kp 14, Gt Sap Kp 14,
-Fest Pi Kp 14
-Stab Füs Ber Bat 28, Stabskp Füs Ber Bat 28,
-Füs Ber Kp I/28, II/28, PAL Ber Kp III/28,
-Sch Füs Ber Kp IV/28
-Stab L Flab Lwf Abt 14, L Flab Lwf Stabsbttr 14,
-L Flab Lwf Bttr I/14, II/14
+Secrétariat de la Commission
+fédérale des banques
 
-Tous les of/sof sup
+Président de la commission des banques
 
-Tous les of/sof sup
-Stab Flhf Rgt 4
-Stab Stabsbat Flhf Rgt 4, Stabskp Flhf Rgt 4, Flhf Si Kp 4, Pzj
-Kp 4, Flhf Na Kp 4, Flhf Fest Mw Kp 4
-Stab Flhf Bat 41, Flhf Stabskp 41, Flhf Füs Kp I/41, II/41,
-III/41, Flhf Ber Kp IV/41
-Stab Flhf Bat 42, Flhf Stabskp 42, Flhf Ber Kp I/42,
-Flhf Mw Kp II/42, Flhf Pz Gren Kp III/42, IV/42
-Stab Flhf Bat 43, Flhf Stabskp 43, Flhf Ber Kp I/43, II/43,
-Flhf Mw Kp III/43, Flhf Pz Gren Kp IV/43
-Stab L Flab Lwf Abt 16, L Flab Lwf Stabsbttr 16,
-L Flab Lwf Bttr I/16, II/16
+Contrôle fédéral des finances
+
+Collaborateurs
+
+120.4
+
+Chef de secteur
+Collaborateurs spécialistes du triage
+Responsables de l’application SAP/SD
+Collaborateurs spécialisé du Service clientèle
+Collaborateurs spécialisé du catalogue
+– Conseil en matière d’édition Chef de secteur
+Conseillers en matière d’édition
+– Vente des publications
+Chef de secteur
+Collaborateurs spécialisé de la vente
+Collaborateurs dans la vente
+– Vente Equipements de bureau Chef de secteur
+Gestionnaires des produits
+Conseillers en matière de vente
+Conseillers spécialistes en matière de vente
+– Gestion du matériel, gestion
+Chef de section
+des magasins
+Chef Magasin Fellerstrasse
+Chef Magasin Schwarzenburgstrasse
+Collaborateurs des magasins et de la gestion des
+magasins
+– Transport, gestion des déchets Chef Transport, gestion des déchets
+Conducteurs
+Division Centre média
+Chef de division et collaborateurs
+de la Confédération
 
 27
 
@@ -1876,118 +1980,90 @@ L Flab Lwf Bttr I/16, II/16
 
 Sécurité de la Confédération
 
-Formations
+Département fédéral de l’économie
+Unités organisationnelles
 
 Fonctions
 
-Stab Kata Hi Rgt 1, Tech Kp Kata Hi Rgt 1
-EM bat ACC 1, cp EM ACC 1, cp sap ACC I/1,
-cp sauv ACC II/1, III/1, IV/1
-Stab Kata Hi Bat 2, Kata Hi Stabskp 2, Kata Hi Sap Kp I/2,
-Kata Hi Rttg Kp II/2, III/2, IV/2
-SM bat ACC 3, cp SM ACC 3, cp zap ACC I/3,
-cp salv ACC II/3, III/3, IV/3
-Stab Kata Hi Bat 4, Kata Hi Stabskp 4, Kata Hi Sap Kp I/4,
-Kata Hi Rttg Kp II/4, III/4, IV/4
+SG DFE
 
-Tous les of/sof sup
+Chef du service Droit, sécurité
+Chef de l’Organe d’exécution du service civil
 
-6. Sanitaire (trp A)
-Formations
+Secrétariat d’Etat
+à l’économie
 
-Fonctions
+Chef de la Direction du travail
+Chef du centre de prestations Commerce mondial
+Chef du secteur Stratégie et coordination
+Relations économiques bilatérales
+Chef du secteur Politique de contrôle à
+l’exportation et sanctions
+Chef du secteur Contrôles à l’exportation/Produits
+industriels
+Chef du secteur Contrôles à l’exportation/
+Matériel de guerre
 
-Stab San Rgt 1
-Stab San Mat Abt 81, San Mat Kp I/81, II/81, III/81
-Stab San Mat Abt 82, San Mat Kp I/82, II/82, III/82
-
-Toutes
-
-7. Justice militaire
-Formations
+Département fédéral de l’environnement, des transports, de l’énergie
+et de la communication
+Unités organisationnelles
 
 Fonctions
 
-EM OAC
-Trib div 1–1216
-TMC, trib appel mil
+Service des tâches spéciales
+(SG DETEC)
 
-Toutes
+Chef du Service des tâches spéciales
+Collaborateurs spécialisé de la centrale
+Collaborateurs spécialisé des antennes
 
-8. EM Grandes Unités, formations d’état-major Grandes Unités
-Formations
+Office fédéral de l’énergie
 
-Fonctions
+Cadres de l’OFEN Berne
+Collaborateurs du service du personnel, du
+service des finances, de la centrale informatique,
+de la section Energie nucléaire et du service
+d’appui Energie nucléaire Cadres de la Division
+principale de la sécurité des installations
+nucléaires (DSN)
 
-EM CA, EM div, EM br
-Formations d’état-major CA, div et br
-(sauf fanfare et cp S br bl)
+Office fédéral de l’environnement, des forêts et du paysage
+Section Paysage et infrastructure Chef de section et collaborateurs scientifiques
+Section Sécurité des installations Chef de section et collaborateurs scientifiques
+Section Rayonnement
+non ionisant
 
-Toutes
+Chef de section et collaborateurs scientifiques
 
-16
+Office fédéral de l’aviation
+civile
+
+Collaborateurs de l’OFAC chargés des questions
+de sécurité
 
 28
 
-Actuellement "TM 1–8".
+Contrôles de sécurité relatifs aux personnes
 
 120.4
 
-Contrôles de sécurité relatifs aux personnes
+3. Services du Parlement
+Secrétaire général suppléant et suppléant en fonction du secrétaire du Conseil des
+Etats
+Collaborateurs du Secrétariat des Commissions de gestion et de la Délégation des
+Commissions de gestion
+Collaborateurs du Secrétariat de la surveillance parlementaire sur les finances et le
+transit alpin
+Collaborateurs du Secrétariat des Commissions de la politique de sécurité
+Collaborateurs du service Informatique et technologies nouvelles
+Collaborateurs du service Sécurité et infrastructure
 
-9. Transmission
-Formations
-
-Fonctions
-
-Tous les soldats incorporés dans les troupes de transmission
-
-10. Service territorial
-Formations
-
-Fonctions
-
-EM rgt ter, EM cdmt ville
-Cp EM rgt ter, cp EM cdmt ville
-(excepté sct lab AC, sct assist, sct fanfare)
-
-Toutes
-
-10.1 Infanterie
-Formations
-
-Fonctions
-
-Bat fus/bat car (dans rgt ter)
-Cp EM type A/B/C/D: sct expl/rens
-
-Toutes
-
-11. Corps des gardes-fortifications
-Formations
-
-Fonctions
-
-Cdmt CGF
-
-Tous les mil astreints
-
-Régions CGF
-
-Toutes
-
-12. Formations de forteresse
-Formations
-
-Fonctions
-
-Formations de forteresse
-
-Tous les of/sof sup
-
-Cp exploit des rgt fort
-
-Toutes
+4. Fonctions devant faire l’objet d’un contrôle par suite d’accords
+internationaux
+En plus de celles citées ci-dessus, d’autres fonctions doivent également faire l’objet
+d’un contrôle lorsque des accords internationaux concernant la protection des informations ou d’autres accords internationaux le prévoient. Cela peut être le cas par
+exemple lorsque la personne concernée doit pouvoir avoir accès à des informations
+étrangères classifiées ou à des zones d’exclusion militaires.
 
 29
 
@@ -1995,103 +2071,226 @@ Toutes
 
 Sécurité de la Confédération
 
-13. Soutien
+Annexe 219
+(art. 2, al. 2)
+
+Liste des fonctions de l’armée devant subir un contrôle
+de sécurité relatif aux personnes
+(Etat: avril 2005)
+
+1. Quartier général de l’armée (QGA)
 Formations
 
 Fonctions
 
-EM rgt sout, EM bat sout; cp EM bat sout, cp EM sout
-Cp carb
-Cp mun
+La totalité des fractions d’état-major de l’armée et
+leurs détachements d’exploitation
 
 Toutes
 
-13.1 Troupes du matériel
+2. Etats-majors de commandement (EM cdmt)
 Formations
 
 Fonctions
 
-Cp sout mat type A, B
-Cp rép mat
+EM cdt FT, EM FT, EM eng FT, EM cdmt instr FT
 
 Toutes
 
-14. Forces aériennes
+EM cdt FA, EM FA, EM eng FA, EM cdmt instr FA
+
+Toutes
+
+EM BLA
+
+Toutes
+
+EM BAC
+
+Toutes
+
+EM FSCA, EM EC, EM EEMG, EM ACAMIL, EM ESCA,
+EM CET
+
+Toutes
+
+Etats-majors des rég ter, états-majors des br, états-majors
+des FOAP
+
+Toutes
+
+3. Artillerie (Art)
 Formations
 
 Fonctions
 
-Br av 31 (sans Dro Abt 7)
+Gr art fort
 
 Toutes
 
-Dro Abt 7
-
-Tous les of/sof sup
-et tous les sof/sdt
-des sct eng
-
-Br aérod 32 (sauf sof/sdt bat fus FA et cp G av et fanfare)
-
-Toutes
-
-Br DCA 33: uniquement rgt eg DCA mob 9
-
-Toutes
-
-Br infm 34
-
-Toutes
-
-S entr FA 35
-
-Toutes
-
-Gr eg DCA L
-
-Tous les of/sof sup
-ainsi que les sdt eg
-et les sof eg
-
-15. Réserve de personnel (art. 21a OOA-DDPS)
-Formations
-
-Fonctions
-
-Selon les tableaux d’effectifs réglementaires
-et selon le service mandant/chargé de convoquer
-
-of rés pers EM GU
+19
 
 30
 
-Contrôles de sécurité relatifs aux personnes
+Nouvelle teneur selon le ch. II de l’O du 7 sept. 2005 (RO 2005 4571)
 
 120.4
 
-16. Toutes les armes, tous les services auxiliaires ainsi que la réserve
-de personnel et les états-majors du Conseil fédéral
-En supplément
+Contrôles de sécurité relatifs aux personnes
 
-a. Recrutement
-Conscrits qui entrent en considération pour une incorporation/instruction dans une
-formation ou fonction figurant sur la présente liste (selon l’art. concerné.)
-OCSP: art. 10b, 10d, 11b, 11c, 11d, 11e, 11f, 11g, 11h
-b. Formation complémentaire (uniquement en relation avec art. 5 OCSP)
-Militaires prévus pour accomplir une formation militaire complémentaire (selon
-l’art. concerné.)
-OCSP: art. 10c, 11i, 11j
-c. Cdt, rempl cdt, adj et of rens de tous les échelons et of EMG
-Toutes les fonctions (selon l’art. concerné.)
-OCSP: art. 10b, 10d, 11b, 11c, 11d, 11e, 11f, 11g, 11h
-d. Détenteurs de fonctions non recensés
-Détenteurs de fonctions ne figurant pas sur cette liste, mais qui doivent être examinés sur la base des art. 10 ou 11 OCSP (selon l’art. concerné.)
-OCSP: art. 10b, 10d, 11b, 11c, 11d, 11e, 11f, 11g, 11h
+4. Troupes d’aviation (trp av)
+Formations
+
+Fonctions
+
+Toutes
+
+Tous les of et sof sup
+
+FOAP av (sauf cp sap aérod), FOAP ACFA
+
+Toutes
+
+5. Troupes de défense contre avions (trp DCA)
+Formations
+
+Fonctions
+
+Toutes
+
+Toutes
+
+FOAP DCA
+
+Toutes
+
+6. Troupes d’aide au commandement (trp aide cdmt)
+Formations
+
+Fonctions
+
+Bat QG
+
+Toutes
+
+Bat aide cdmt (sauf cp dét cond)
+
+Toutes
+
+Bat pour CGE
+
+Toutes
+
+7. Troupe de transmissions (trp trm)
+Formations
+
+Fonctions
+
+Toutes
+
+Toutes
+
+8. Troupes de la logistique (trp log)
+Formations
+
+Fonctions
+
+Bat log
+
+Toutes
+
+Bat infra
+
+Toutes
 
 31
 
 120.4
 
+Sécurité de la Confédération
+
+9. Troupes sanitaires (trp san)
+Formations
+
+Fonctions
+
+Bat log san
+
+Toutes
+
+10. Troupes pour la sécurité militaire (trp pour séc mil)
+Formations
+
+Fonctions
+
+Séc mil
+
+Toutes
+
+11. Troupes de la défense ABC (trp déf ABC)
+Formations
+
+Fonctions
+
+Bat ABC
+
+Toutes
+
+12. Justice militaire (JM)
+Formations
+
+Fonctions
+
+EM AC
+
+Toutes
+
+TMC
+
+Toutes
+
+TMA
+
+Toutes
+
+Trib mil
+
+Toutes
+
+13. Toutes les armes, tous les services auxiliaires, l’instruction
+et le support ainsi que les états-majors du Conseil fédéral
+Fonctions supplémentaires
+
+a. Conscrits
+Conscrits qui entrent en considération pour une incorporation/instruction dans une
+formation ou fonction figurant sur la présente liste (selon la let. concernée)
+OCSP: art. 10 let. b et d
+
 32
+
+Contrôles de sécurité relatifs aux personnes
+
+120.4
+
+Fonctions supplémentaires
+
+b. Service d’avancement (uniquement en relation avec art. 5 OCSP)
+Militaires prévus pour un service d’avancement militaire au grade de sof sup ou
+d’of, pour autant qu’ils aient accès à des informations, à du matériel ou à des
+installations classifiés (selon la let. concernée).
+OCSP: art. 11 let. i et j
+c. Cdt, suppl cdt, chef eng, adj et of rens de tous les échelons ainsi qu’of EMG
+Tous (selon l’art. concerné)
+OCSP: art. 10 let. b et d, 11 let. b à h
+d. Détenteurs de fonctions non recensés
+Détenteurs de fonctions ne figurant pas sur cette liste, mais qui doivent être
+examinés sur la base des art. 10 ou 11 OCSP (selon l’art. concerné)
+OCSP: art. 10 let. b et d, 11 let. b à h
+
+33
+
+120.4
+
+34
 
 Sécurité de la Confédération
