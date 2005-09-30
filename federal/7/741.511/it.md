@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV)"
 short: "OATV"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20050201-it-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20051001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di veicoli stradali
 741.511
 
 (OATV)
-del 19 giugno 1995 (Stato 21 dicembre 2004)
+del 19 giugno 1995 (Stato 23 agosto 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 103, 104d capoverso 5 e 106 della legge federale del
@@ -147,36 +147,31 @@ Art. 4
 
 Esonero dall’approvazione del tipo
 
-1 Veicoli e telai importati per uso proprio con un certificato di conformità CE sono
+1 Veicoli e telai importati per uso proprio sono esonerati dall’approvazione del tipo e
 
-esonerati in generale dall’approvazione del tipo e possono essere notificati direttamente al Servizio cantonale d’ammissione.11
-1bis Possono essere esonerati dall’approvazione del tipo, su richiesta, dall’Ufficio
-federale delle strade (Ufficio federale), se non è dato un certificato di conformità
-CE.12
-2 Ogni anno, per persona sono esonerati dall’approvazione del tipo al massimo un
+possono essere notificati direttamente al Servizio cantonale d’ammissione.11
+1bis ...12
+2 ...13
+3 Ogni
 
-autoveicolo di trasporto, un motoveicolo, un quadriciclo a motore, un quadriciclo
-leggero a motore, un triciclo a motore, un ciclomotore, tre autoveicoli di lavoro, tre
-rimorchi e tre veicoli agricoli dello stesso tipo, della stessa variante o della stessa
-versione.13
-3 Su richiesta, l’Ufficio federale esonera per un anno dall’approvazione del tipo
+anno, l’Ufficio federale esonera dall’approvazione del tipo i fabbricanti
+svizzeri per al massimo cinque veicoli o telai dello stesso tipo, della stessa variante o
+della stessa versione da essi prodotti.14
 
-anche i fabbricanti svizzeri per al massimo tre veicoli o telai dello stesso tipo, da
-loro prodotti.
-4 I veicoli e telai esonerati dall’approvazione del tipo soggiacciono all’esame singolo14 del servizio cantonale competente per l’ammissione.
+4 I veicoli e telai esonerati dall’approvazione del tipo soggiacciono all’esame singolo15 del servizio cantonale competente per l’ammissione.
 5 Le parti staccate di veicoli, gli accessori d’equipaggiamento e i dispositivi di prote-
 
 zione muniti di un contrassegno di conformità CE, ECE o OCSE sono esonerati dall’approvazione svizzera del tipo.
 6 Le parti staccate di veicoli, gli accessori d’equipaggiamento e i dispositivi di pro-
 
 tezione muniti di altri contrassegni di conformità stranieri o internazionali sono esonerati dall’approvazione del tipo, nella misura in cui i contrassegni di conformità
-sono stati rilasciati sulla base di prescrizioni che l’Ufficio federale ha riconosciuto
-almeno equivalenti alle prescrizioni svizzere.15
+sono stati rilasciati sulla base di prescrizioni che l’Ufficio federale delle strade
+(Ufficio federale) ha riconosciuto come almeno equivalenti alle prescrizioni svizzere.16
 Art. 5
 
 Competenza
 
-La competenza in merito al rilascio dell’approvazione del tipo è disciplinata nell’appendice 2 numero 1.16
+La competenza in merito al rilascio dell’approvazione del tipo è disciplinata nell’appendice 2 numero 1.17
 Art. 6
 
 Titolare dell’approvazione del tipo per veicoli e telai
@@ -184,20 +179,29 @@ Titolare dell’approvazione del tipo per veicoli e telai
 1 Titolare è chi ottiene l’approvazione del tipo o può provare (ad esempio esibendo
 
 un certificato di conformità CE) che i veicoli o telai che intende mettere in circolazione sono conformi al tipo approvato e si fa quindi registrare presso l’Ufficio federale.
+2 L’approvazione del tipo è rilasciata unicamente al titolare con domicilio o sede in
+
+Svizzera.
+
 11
 12
 13
 14
 15
 16
+17
 
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2501).
-Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2501).
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3310).
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
+(RU 2005 4193).
+Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2501). Abrogato dal n. I dell’O del 10
+giu. 2005, con effetto dal 1° ott. 2005 (RU 2005 4193).
+Abrogato dal n. I dell’O del 10 giu. 2005, con effetto dal 1° ott. 2005 (RU 2005 4193).
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
+(RU 2005 4193).
 Ordinanza del 19 giugno 1995 sulle esigenze tecniche poste ai veicoli stradali (OETV),
 RS 741.41.
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2501).
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
+(RU 2005 4193).
 Nuovo testo giusta il n. I dell’O del 6 set. 2000 (RU 2000 2291).
 
 3
@@ -206,9 +210,6 @@ Nuovo testo giusta il n. I dell’O del 6 set. 2000 (RU 2000 2291).
 
 Circolazione stradale
 
-2 L’approvazione del tipo è rilasciata unicamente al titolare con domicilio o sede in
-
-Svizzera.
 3 A ogni titolare dell’approvazione del tipo per veicoli o telai è attribuito un codice.
 
 Tale codice dev’essere registrato nel rapporto di perizia (mod. 13.20 A).
@@ -225,7 +226,7 @@ Svizzera. Fanno eccezione le approvazioni internazionali del tipo.
 
 equipaggiamento e dispositivi di protezione che corrispondono al tipo approvato e
 sono muniti del relativo contrassegno di conformità.
-Art. 817
+Art. 818
 
 Forma e contenuto dell’approvazione del tipo
 
@@ -248,7 +249,7 @@ Rifiuto dell’approvazione del tipo
 
 L’Ufficio federale rifiuta l’approvazione del tipo qualora l’oggetto non corrisponda
 alle prescrizioni svizzere.
-Art. 1118
+Art. 1119
 
 Comunicazione dei dati
 
@@ -256,9 +257,13 @@ Comunicazione dei dati
 
 tipo i dati per l’immatricolazione e la verifica del veicolo nonché il nome e
 l’indirizzo del titolare (avente diritto) dell’approvazione del tipo.
+2 L’Ufficio federale comunica i dati riportati nell’approvazione del tipo, nonché
+nome e indirizzo del titolare dell’approvazione del tipo, ai servizi competenti in
+materia di ammissione ed esame dei veicoli. Può rendere accessibili questi dati
+mediante un sistema di consultazione.
 
-17
 18
+19
 
 4
 
@@ -271,10 +276,6 @@ Approvazione del tipo di veicoli stradali
 
 741.511
 
-2 L’Ufficio federale comunica i dati riportati nell’approvazione del tipo, nonché
-nome e indirizzo del titolare dell’approvazione del tipo, ai servizi competenti in
-materia di ammissione ed esame dei veicoli. Può rendere accessibili questi dati
-mediante un sistema di consultazione.
 3 Su richiesta e qualora esistano motivi sufficienti, l’Ufficio federale può permettere
 
 la comunicazione di dati ad autorità se gli stessi sono stati rilevati nell’ambito della
@@ -291,12 +292,12 @@ Modificazioni della serie
 
 Modificazioni del tipo approvato devono essere preventivamente comunicate al servizio d’approvazione. Quest’ultimo decide se debba essere richiesta una modificazione dell’approvazione del tipo o proposto il rilascio di una nuova approvazione.
 
-Sezione 2: Rilascio dell’approvazione del tipo19
+Sezione 2: Rilascio dell’approvazione del tipo20
 Art. 13
 
 Principio
 
-1 L’approvazione del tipo è rilasciata ove siano prodotti i documenti seguenti:20
+1 L’approvazione del tipo è rilasciata ove siano prodotti i documenti seguenti:21
 
 a.
 
@@ -306,7 +307,7 @@ b.
 
 le approvazioni parziali CE;
 
-c.21 le dichiarazioni di conformità del costruttore con rapporto d’esame giusta
+c.22 le dichiarazioni di conformità del costruttore con rapporto d’esame giusta
 l’articolo 14; oppure
 d.
 
@@ -315,26 +316,31 @@ le approvazioni straniere o internazionali giusta l’articolo 15.
 2 Laddove non è presentato alcun documento ai sensi del capoverso 1, l’appro-
 
 vazione del tipo è rilasciata in base all’esame tecnico dell’oggetto previsto nella
-sezione 3.22
+sezione 3.23
 Art. 14
 
 Dichiarazione di conformità
 
 La dichiarazione di conformità è riconosciuta se:
-a.23 il fabbricante dispone dell’infrastruttura necessaria per l’attuazione
+a.24 il fabbricante dispone dell’infrastruttura necessaria per l’attuazione
 dell’esame oppure fa eseguire l’esame da un servizio d’esame che adempia
 le esigenze delle norme armonizzate sull’esercizio di laboratori d’esame
-19
+(EN 45001)25 oppure sia stato autorizzato dall’autorità competente del
+rispettivo Paese;
+
 20
 21
 22
 23
+24
+25
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000 (RU 2000 2291).
 Nuovo testo giusta il n. I dell’O del 6 set. 2000 (RU 2000 2291).
 Nuovo testo giusta il n. I dell’O del 6 set. 2000 (RU 2000 2291).
 Introdotto dal n. I dell’O del 6 set. 2000 (RU 2000 2291).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2501).
+Norma svizzera SN o Norma Euro EN 45001, ottenibili presso il servizio SNV, Zurigo
 
 5
 
@@ -342,9 +348,7 @@ Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2501).
 
 Circolazione stradale
 
-(EN 45001)24 oppure sia stato autorizzato dall’autorità competente del
-rispettivo Paese;
-b.25 il fabbricante esegue all’interno dell’azienda un controllo sistematico della
+b.26 il fabbricante esegue all’interno dell’azienda un controllo sistematico della
 qualità (ad es. comprova di certificazione ISO 9001 risp. EN 29001);
 c.
 
@@ -356,14 +360,14 @@ Approvazioni secondo il diritto straniero o internazionale
 
 Le approvazioni rilasciate da Stati esteri secondo il diritto nazionale o internazionale
 sono riconosciute ove le prescrizioni applicate siano di valore equivalente a quelle
-svizzere26. Il richiedente deve fornire la prova contemporaneamente all’iscrizione.
+svizzere27. Il richiedente deve fornire la prova contemporaneamente all’iscrizione.
 Art. 16
 
 Iscrizione
 
 1 Il richiedente deve inoltrare all’Ufficio federale i documenti giusta l’articolo 13
 
-contemporaneamente al relativo modulo d’iscrizione27 e agli altri giustificativi
+contemporaneamente al relativo modulo d’iscrizione28 e agli altri giustificativi
 secondo l’appendice 4.
 2 I documenti e i giustificativi devono essere redatti in lingua tedesca, francese, ita-
 
@@ -372,14 +376,14 @@ se sono accompagnati da una traduzione autenticata in una di queste lingue.
 3 Un oggetto è considerato iscritto per l’approvazione del tipo allorquando il modulo
 
 della notificazione e i giustificativi sono tutti in possesso dell’Ufficio federale.
-Art. 16a28
+Art. 16a29
 
 Conservazione dei giustificativi d’iscrizione
 
 I documenti e i giustificativi sono conservati dall’Ufficio federale per almeno 15 anni dal rilascio dell’approvazione del tipo.
 
-Sezione 3: Esame tecnico29
-Art. 1730
+Sezione 3: Esame tecnico30
+Art. 1731
 
 Competenza
 
@@ -389,18 +393,17 @@ ro 2.
 2 A titolo provvisorio, l’Ufficio federale può autorizzare altri organi ad effettuare gli
 
 esami tecnici.
-24
-25
-26
 
+26
 27
+
 28
 29
 30
+31
 
 6
 
-Norma svizzera SN o Norma Euro EN 45001, ottenibili presso il servizio SNV, Zurigo
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2501).
 OETV del 19 giugno 1995 (RS 741.41), OETV 1 del 19 giugno 1995 (RS 741.412),
 OETV 2 del 19 giugno 1995 (RS 741.413), OETV 3 del 2 set. 1998 (RS 741.414).
@@ -413,7 +416,7 @@ Nuovo testo giusta il n. I dell’O del 6 set. 2000 (RU 2000 2291).
 
 Approvazione del tipo di veicoli stradali
 
-Art. 1831
+Art. 1832
 
 741.511
 
@@ -425,7 +428,7 @@ ro 2 l’incarico di effettuare l’esame.
 2 Per ogni esame tecnico è stilato un verbale che contiene i dati necessari all’imma-
 
 tricolazione dei veicoli e quelli determinanti per stabilire le cause di incidenti.
-Art. 1932
+Art. 1933
 Art. 20
 
 Presentazione
@@ -438,14 +441,14 @@ modificazioni che fossero già avvenute.
 sicuro dell’oggetto esaminato e, ove lo esiga il modulo d’iscrizione, anche dell’ancoraggio sicuro del carico.
 3 Veicoli, telai e sistemi di veicoli devono essere presentati da una persona che sia in
 
-grado di fornire informazioni sugli aspetti tecnici e sull’equipaggiamento dell’oggetto. ...33
-Art. 2134
+grado di fornire informazioni sugli aspetti tecnici e sull’equipaggiamento dell’oggetto. ...34
+Art. 2135
 
 Luogo dell’esame tecnico
 
 Il servizio d’esame stabilisce il luogo dell’esame. Nella misura in cui sono a disposizione locali, installazioni e piste di prova adeguati, l’esame può essere eseguito ad
 esempio anche dall’importatore o dal fabbricante.
-Art. 2235
+Art. 2236
 Art. 23
 
 Esecuzione dell’esame tecnico di parti staccate di veicoli,
@@ -457,11 +460,11 @@ costruzione come prova o oggetto di confronto.
 
 data pretesa a risarcimento. Ove lo esiga il richiedente, gli oggetti gli sono restituiti.
 
-31
 32
 33
 34
 35
+36
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000 (RU 2000 2291).
 Abrogato dal n. I dell’O del 6 set. 2000 (RU 2000 2291).
@@ -493,7 +496,7 @@ tutti gli oggetti approvati che entrano in circolazione.
 2 Gli importatori di parti staccate di veicoli, accessori d’equipaggiamento e disposi-
 
 tivi di protezione devono garantire che l’approvazione del tipo è stata rilasciata,
-anche se gli oggetti pertinenti sono muniti del contrassegno di conformità.36
+anche se gli oggetti pertinenti sono muniti del contrassegno di conformità.37
 
 Capitolo 3: Esame della conformità
 Art. 26
@@ -507,7 +510,7 @@ tiva propria o su proposta delle autorità d’ammissione.
 3 I costi dell’esame della conformità come anche dei provvedimenti che ne risultano
 
 sono a carico del titolare dell’approvazione del tipo. Se è data un’approvazione del
-tipo straniera i costi sono a carico dell’importatore.37
+tipo straniera i costi sono a carico dell’importatore.38
 Art. 27
 
 Procedura del primo sondaggio per campione
@@ -530,8 +533,8 @@ Esito negativo dell’esame
 nato non corrisponde al tipo approvato, il titolare dell’approvazione del tipo deve
 comunicare entro 30 giorni all’Ufficio federale se:
 
-36
 37
+38
 
 8
 
@@ -627,7 +630,7 @@ della revoca.
 6 La revoca dell’approvazione del tipo non tocca i doveri di richiamo, controllo e
 
 riassetto.
-Art. 31a38
+Art. 31a39
 
 Divieto di vendita di oggetti
 
@@ -648,7 +651,7 @@ richiamati, controllati e riparati entro il termine fissato.
 2 L’Ufficio federale può informare l’opinione pubblica sul divieto di vendita.
 
 Capitolo 4: Emolumenti
-Art. 3239
+Art. 3240
 
 Campo d’applicazione
 
@@ -670,8 +673,8 @@ Esonero dall’obbligo di versare gli emolumenti
 Sono esonerate dagli emolumenti le autorità e istituzioni di Confederazione, Cantoni
 e Comuni qualora l’atto ufficiale avvenga a loro favore.
 
-38
 39
+40
 
 10
 
@@ -698,11 +701,11 @@ Supplemento sugli emolumenti
 
 L’Ufficio federale può prelevare supplementi fino al 50 per cento dell’emolumento
 giusta l’appendice 3, segnatamente se:
-a.40 gli atti ufficiali, su richiesta motivata del richiedente, eccezionalmente sono
+a.41 gli atti ufficiali, su richiesta motivata del richiedente, eccezionalmente sono
 trattati in modo prioritario;
 b.
 
-...41
+...42
 
 c.
 
@@ -710,7 +713,7 @@ il trattamento amministrativo dei giustificativi richiede un impiego straordinar
 
 d.
 
-...42
+...43
 
 Art. 38
 
@@ -751,13 +754,13 @@ a.
 
 l’atto ufficiale è nel suo interesse;
 
-b.43 dev’essere eseguita una modifica dell’approvazione del tipo senza colpa del
+b.44 dev’essere eseguita una modifica dell’approvazione del tipo senza colpa del
 richiedente.
 
-40
 41
 42
 43
+44
 
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3310).
@@ -843,7 +846,7 @@ Esecuzione
 
 1 Per l’esecuzione della presente ordinanza l’Ufficio federale può emanare direttive e
 
-istruzioni. In casi speciali può permettere deroghe a singole disposizioni.44
+istruzioni. In casi speciali può permettere deroghe a singole disposizioni.45
 2 Oltre alla verificazione di conformità giusta gli articoli 26 e seguenti, esso può
 
 disciplinare la sorveglianza dei veicoli immatricolati.
@@ -851,7 +854,7 @@ Art. 46
 
 Diritto previgente: abrogazione
 
-Sono abrogati gli articoli 98 a 104 dell’ordinanza del 27 ottobre 197645 sull’ammissione alla circolazione di persone e veicoli alla circolazione (OAC).
+Sono abrogati gli articoli 98 a 104 dell’ordinanza del 27 ottobre 197646 sull’ammissione alla circolazione di persone e veicoli alla circolazione (OAC).
 Art. 47
 
 Disposizioni transitorie
@@ -866,8 +869,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-44
 45
+46
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000 (RU 2000 2291).
 RS 741.51
@@ -878,7 +881,7 @@ RS 741.51
 
 Circolazione stradale
 
-Appendice 146
+Appendice 147
 (art. 3)
 
 Veicoli e oggetti che sottostanno all’approvazione del tipo
@@ -897,7 +900,7 @@ rimorchi e i loro telai; i sistemi di veicoli di questo tipo.
 
 Fanno eccezione:
 – filobus;
-– veicoli militari giusta l’ordinanza del 17 agosto 199447 sulla circolazione stradale militare (OCSM);
+– veicoli militari giusta l’ordinanza del 17 agosto 199448 sulla circolazione stradale militare (OCSM);
 – veicoli di persone che fruiscono di privilegi e immunità diplomatici;
 – rimorchi agricoli;
 – monoassi e loro rimorchi;
@@ -922,12 +925,12 @@ dell’effetto luminoso;
 Fanno eccezione:
 – luci, dinamo e catarifrangenti dei velocipedi.
 – luci di lavoro;
-– luci orientabili giusta l’articolo 110 capoverso 3 lettera a OETV48.
-
-46
+– luci orientabili giusta l’articolo 110 capoverso 3 lettera a OETV49.
 
 47
+
 48
+49
 
 14
 
@@ -979,7 +982,7 @@ antiribaltamento) su veicoli a motore agricoli;
 
 Circolazione stradale
 
-Appendice 249
+Appendice 250
 (art. 5, 18 e 21)
 
 Servizi dell’approvazione
@@ -1035,7 +1038,7 @@ Bundesgasse 20
 
 estintori prescritti
 
-49
+50
 
 16
 
@@ -1060,7 +1063,7 @@ protezione per gli utenti dei veicoli, giusta
 l’appendice 1, nella misura in cui non siano
 esaminati da un altro servizio, nonché esami
 della stabilità dei veicoli giusta l’articolo 41
-capoversi 4 e 5 OETV50
+capoversi 4 e 5 OETV51
 
 Ufficio federale
 delle comunicazioni
@@ -1111,7 +1114,7 @@ Contenitori del gas incluse valvole, dispositivi di
 sicurezza e ancoraggi per il funzionamento del
 veicolo
 
-50
+51
 
 RS 741.41
 
@@ -1220,7 +1223,7 @@ a energia solare, ibridi, ecc.
 
 Circolazione stradale
 
-Appendice 351
+Appendice 352
 (art. 32)
 
 Emolumenti
@@ -1313,13 +1316,13 @@ Approvazioni del tipo con validità internazionale
 
 300.––
 
-51
+52
 
 20
 
 Aggiornata giusta il n. II cpv. 1 dell’O del 2 set. 1998 (RU 1998 2501), il n. II cpv. 2
-dell’O del 6 set. 2000 (RU 2000 2291) e il n. II dell’O del 21 ago. 2002, in vigore dal
-1° gen. 2003 (RU 2002 3310).
+dell’O del 6 set. 2000 (RU 2000 2291), il n. II dell’O del 21 ago. 2002 (RU 2002 3310) e
+dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4193).
 
 741.511
 
@@ -1343,29 +1346,7 @@ dell’esame.
 
 7
 
-Emolumenti per l’esonero dall’approvazione del tipo
-Per ogni veicolo secondo l’articolo 4 capoversi 2 e 3,
-l’emolumento ammonta a:
-
-Fr.
-
-7.1
-
-Autoveicoli pesanti di trasporto e di lavoro
-
-150.––
-
-7.2
-
-Autoveicoli leggeri di trasporto e di lavoro
-
-100.––
-
-7.3
-
-per altri veicoli
-
-75.––
+...
 
 8
 
@@ -1376,6 +1357,7 @@ L’emolumento ammonta a:
 
 8.2
 
+Rilascio di moduli su CD-ROM:
 Per CD con gestione di indirizzi
 
 30.––
@@ -1392,8 +1374,6 @@ volume
 8.3
 
 Fr.
-
-Rilascio di moduli su CD-ROM:
 
 20.–– a 100.––
 
@@ -1422,14 +1402,14 @@ del lavoro
 
 Circolazione stradale
 
-Appendice 452
+Appendice 453
 (art. 16 e 18)
 
 Allegati alla domanda d’approvazione del tipo
 A. Iscrizione per veicoli con approvazione generale CE
 1.
 
-Dati sull’approvazione del tipo con fogli allegati (Modulo53)
+Dati sull’approvazione del tipo con fogli allegati (Modulo54)
 
 2.
 
@@ -1443,12 +1423,12 @@ Approvazione a proposito del livello sonoro
 4.
 
 Approvazione a proposito dei gas di scarico (per i motori diesel, compreso il
-fumo) come anche dati per il documento di manutenzione del sistema antinquinamento54 per autoveicoli giusta l’articolo 59a ONC55
+fumo) come anche dati per il documento di manutenzione del sistema antinquinamento55 per autoveicoli giusta l’articolo 59a ONC56
 
 5.
 
 Prova di una misurazione del consumo di carburante giusta l’articolo 97
-capoversi 4 e 5 OETV56 per automobili della classe M1
+capoversi 4 e 5 OETV57 per automobili della classe M1
 
 6.
 
@@ -1469,7 +1449,7 @@ dichiarazioni di conformità, approvazioni secondo il diritto estero
 o internazionale
 1
 
-Dati generali secondo l’appendice 557
+Dati generali secondo l’appendice 558
 
 1.1
 
@@ -1483,13 +1463,13 @@ Designazione del tipo
 
 Designazione tecnica
 
-52
-
 53
+
 54
 55
 56
 57
+58
 
 22
 
@@ -1847,9 +1827,9 @@ tipo.
 Approvazione del tipo di veicoli stradali
 
 741.511
-Appendice 558
+Appendice 559
 
-58
+59
 
 Abrogata dal n. II cpv. 3 dell’O del 6 set. 2000 (RU 2000 2291).
 
