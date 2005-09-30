@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA)"
 short: "ONA"
 lang: "it"
-version: "2005-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20050905/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20050905-it-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20051001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla navigazione aerea
 748.01
 
 (ONA)
-del 14 novembre 1973 (Stato 30 agosto 2005)
+del 14 novembre 1973 (Stato 6 settembre 2005)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 21 dicembre 19481 sulla navigazione aerea (detta qui di
@@ -961,7 +961,7 @@ Autorizzazione obbligatoria
 
 1 Le manifestazioni aeronautiche pubbliche necessitano, sotto riserva del capoverso
 
-2, di un’autorizzazione dell’Ufficio federale. Prima di permettere grandi manifestazioni, occorre udire il parere dell’Ufficio federale dell'ambiente, delle foreste e del
+2, di un’autorizzazione dell’Ufficio federale. Prima di permettere grandi manifestazioni, occorre udire il parere dell’Ufficio federale dell’ambiente, delle foreste e del
 paesaggio.68
 2 Non necessitano di alcuna autorizzazione:
 
@@ -1332,8 +1332,7 @@ diritti speciali di prelievo per passeggero, definiti dal Fondo monetario intern
 
 b.
 
-dispone, a titolo di responsabilità civile, di una copertura minima di 1000
-diritti speciali di prelievo per passeggero in caso di danni ai bagagli;
+dispone, a titolo di responsabilità civile, di una copertura minima di 1000 diritti speciali di prelievo per passeggero in caso di danni ai bagagli;
 
 c.
 
@@ -1375,7 +1374,8 @@ della sua holding.
 
 79
 
-Nuovo testo giusta il n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
+Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
+(RS 748.411).
 
 19
 
@@ -1459,7 +1459,8 @@ merci se:
 
 20
 
-Nuovo testo giusta il n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
+Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
+(RS 748.411).
 
 ONA
 
@@ -1501,13 +1502,7 @@ se l’impresa concessionaria contravviene gravemente e ripetutamente ai suoi ob
 2 Può inoltre revocare la concessione se le condizioni richieste per il rilascio non
 
 sono più adempiute.
-Art. 113
-
-Conferenza sugli orari
-
-L’Ufficio federale invita periodicamente gli ambienti interessati a conferenze sugli
-orari, nel corso delle quali sono in particolare discussi la configurazione della rete di
-linee e gli orari.
+Art. 11381
 
 621
 
@@ -1520,6 +1515,9 @@ Domanda
 1 Le imprese con sede in Svizzera devono allegare alla domanda per il rilascio di una
 
 concessione di rotta:
+
+81
+
 a.
 
 la tavola delle rotte e l’orario;
@@ -1543,6 +1541,10 @@ gli accordi di cooperazione con altre compagnie aeree;
 f.
 
 i dati sulla redditività della linea richiesta.
+
+Abrogato dall’art. 10 dell’O del 17 ago. 2005 sul coordinamento delle bande orarie,
+con effetto dal 1° ott. 2005 al 31 dic. 2009 (RS 748.131.2).
+
 21
 
 748.01
@@ -1717,7 +1719,7 @@ Stato d’origine dell’impresa accordi la reciprocità.
 Art. 121 e 122
 ...
 
-6a81
+6a82
 
 Misure di sicurezza
 
@@ -1761,7 +1763,7 @@ Addetti alla sicurezza
 zeri nel traffico aereo internazionale commerciale vengono impiegati addetti alla
 sicurezza.
 
-81
+82
 
 24
 
@@ -1776,7 +1778,7 @@ ONA
 corpi di polizia cantonale o cittadina come pure altre persone qualificate.
 3 L’Ufficio federale di polizia decide circa l’impiego degli addetti alla sicurezza in
 
-ogni singolo caso, d’intesa con le imprese svizzere interessate, e ne informa l’Ufficio federale.82
+ogni singolo caso, d’intesa con le imprese svizzere interessate, e ne informa l’Ufficio federale.83
 4 La Confederazione prende a carico la retribuzione ordinaria e l’indennità per questi
 
 servizi straordinari degli addetti alla sicurezza; li assicura inoltre contro le conseguenze economiche degli infortuni sul lavoro.
@@ -1788,7 +1790,7 @@ Disposizioni applicabili
 
 relative prescrizioni d’esecuzione non è contenuta nessuna disposizione speciale, si
 applicano le norme vincolanti per la Svizzera dell’allegato 17 alla Convenzione del
-7 dicembre 194483 relativa all’aviazione civile internazionale.
+7 dicembre 194484 relativa all’aviazione civile internazionale.
 2 Per il resto, il livello attuale della tecnica, come risulta segnatamente dalle racco-
 
 mandazioni dell’allegato 17, è determinante. L’Ufficio federale può dare le istruzioni necessarie.
@@ -1799,7 +1801,7 @@ Esecuzione
 1 Il Dipartimento, d’intesa con il dipartimento federale di giustizia e polizia, emana
 
 prescrizioni onde precisare le misure di sicurezza, il concorso dei servizi interessati e
-la cooperazione con gli organi cantonali incaricati dell’esecuzione.84
+la cooperazione con gli organi cantonali incaricati dell’esecuzione.85
 2 In casi particolari, l’Ufficio federale può, secondo la gravità della minaccia, ordi-
 
 nare altri provvedimenti e fissare la ripartizione dei costi, d’intesa con il Ministero
@@ -1808,17 +1810,17 @@ pubblico della Confederazione e dopo aver consultato la polizia aeroportuale com
 
 di una polizia cantonale (art. 100bis LNA).
 
-82
 83
-
 84
+
+85
 
 Nuovo testo giusta il n. II 7 dell’all. dell’O del 17 nov. 1999 sull’organizzazione del
 Dipartimento federale di giustizia e polizia, in vigore dal 1° gen. 2000 (RS 172.213.1).
-RS 0.748.0. L’allegato 17 non è pubblicato nella RU. Se ne può prendere visione o può
-essere ottenuto presso l’Ufficio federale dell’aviazione civile o ottenuto presso la
+RS 0.748.0. L’all. 17 non è pubblicato nella RU. Se ne può prendere visione o può essere
+ottenuto presso l’Ufficio federale dell’aviazione civile o ottenuto presso la
 Organisation de l’Aviation Civile Internationale, Groupe de la vente des documents,
-999, rue de l’Université, Montréal, Québec, Canada H3C 5H7
+999, rue de l’Université, Montréal, Québec, Canada H3C 5H7.
 Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
 (RU 1996 1536).
 
@@ -1828,7 +1830,7 @@ Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 199
 
 Aviazione
 
-6b85
+6b86
 
 Facilitazioni nella navigazione aerea
 
@@ -1839,11 +1841,11 @@ Misure di facilitazione
 1 Per l’esecuzione di misure di facilitazione nella navigazione aerea (facilitation)
 
 vigono le disposizioni direttamente applicabili dell’allegato 9 alla Convenzione del
-7 dicembre 194486 relativa all’aviazione civile internazionale, nella versione vincolante per la Svizzera.
+7 dicembre 194487 relativa all’aviazione civile internazionale, nella versione vincolante per la Svizzera.
 2 L’allegato menzionato nel capoverso 1 può essere consultato, in francese e in
 
 inglese, presso l’Ufficio federale e presso i servizi d’informazione degli aeroporti
-nazionali o ottenuto dietro pagamento presso il servizio competente dell’Organizzazione dell’aviazione civile internazionale (OACI)87.
+nazionali o ottenuto dietro pagamento presso il servizio competente dell’Organizzazione dell’aviazione civile internazionale (OACI)88.
 3 Le
 
 modifiche dell’allegato sono segnalate nella Pubblicazione d’informazione
@@ -1876,16 +1878,16 @@ Art. 124
 1 Quale prova della prestazione della garanzia della responsabilità civile, l’esercente
 dell’aeromobile deve produrre un certificato d’assicurazione, un certificato di deposito o una dichiarazione di fideiussione.
 
-85
 86
 87
+88
 
 26
 
 Introdotto dal n. I dell’O del 28 ott. 1998 (RU 1998 2570)
 RS 0.748.0
-Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999,
-rue University, Montréal, Québec, Canada H3C 5H7
+Organisation de l’aviation civile internationale, Groupe de la vente des documents,
+999, rue University, Montréal, Québec, Canada H3C 5H7.
 
 748.01
 
@@ -1894,13 +1896,13 @@ ONA
 2 L’Ufficio federale può rivolgersi al richiedente, all’assicuratore, al depositario o al
 
 fideiussore per maggiori ragguagli circa la garanzia. Esso può differire il rilascio del
-certificato di navigabilità finché non dispone di tali informazioni.88
+certificato di navigabilità finché non dispone di tali informazioni.89
 
 713
 
 Importo della garanzia
 
-Art. 12589
+Art. 12590
 1 La responsabilità civile verso i terzi a terra deve essere coperta almeno come segue
 
 per un sinistro (danni alle persone e danni materiali assieme):
@@ -1955,20 +1957,21 @@ a 200 000 kg ma inferiore a 500 000 kg
 j. aeroplani con peso al decollo uguale o superiore
 a 500 000 kg
 
-700. 90
+700. 91
 
-88
 89
-
 90
+
+91
 
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
 (RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° apr. 1995
 (RU 1994 3028). Il cpv. 1 entra in vigore il 1° apr. 1995 per nuove iscrizioni nella
 matricola degli aeromobili ed il 1° apr. 1996 per gli aeromobili in quel momento
-immatricolati e per gli aeromobili stranieri (n. III cpv. 3 di detta modificazione)
-Nuovo testo giusta il n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
+immatricolati e per gli aeromobili stranieri (n. III cpv. 3 di detta modificazione).
+Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
+(RS 748.411).
 
 27
 
@@ -1979,12 +1982,12 @@ Aviazione
 2 Il capoverso 1 non si applica ai palloni frenati, agli alianti da pendio, ai paracadute,
 
 ai cervi volanti e ai paracadute ascensionali. Per questi aeromobili il Dipartimento
-stabilisce l’importo di garanzia.91
+stabilisce l’importo di garanzia.92
 3 Per voli che costituiscono un pericolo particolare, segnatamente a causa della
 
 natura delle merci trasportate, l’Ufficio federale può subordinare il rilascio
 dell’autorizzazione d’esercizio alla prova di una copertura supplementare della
-responsabilità civile verso terzi al suolo.92
+responsabilità civile verso terzi al suolo.93
 
 714
 
@@ -2018,7 +2021,7 @@ quattordici giorni a decorrere dal momento in cui ha avuto notizia del cambiamen
 2 In caso di ritiro la garanzia cessa al momento indicato dall’articolo 128 lettera b.
 3 Se, prima di quel momento, non è stata fornita all’Ufficio federale la prova di una
 
-nuova garanzia, il certificato di navigabilità deve essere ritirato.93
+nuova garanzia, il certificato di navigabilità deve essere ritirato.94
 4 Se, nei quattordici giorni che seguono il cambiamento d’esercente, il nuovo eser-
 
 cente fornisce la prova di aver prestato una nuova garanzia, il contratto d’assicurazione anteriore è abrogato.
@@ -2034,13 +2037,14 @@ della legge sulla navigazione aerea.
 
 fino alla concorrenza dell’importo della garanzia, se questa persona non fa parte
 dell’equipaggio (art. 64 cpv. 2 lett. b LNA).
-91
 92
 93
+94
 
 28
 
-Nuovo testo giusta il n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
+Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
+(RS 748.411).
 Introdotto dal n. I dell’O del 28 ott. 1998 (RU 1998 2570).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
 (RU 1994 3028).
@@ -2063,7 +2067,7 @@ se il contratto si estingue mentre l’aeromobile si trova in volo l’assicurat
 resta obbligato verso i terzi a terra fino al prossimo atterramento che consenta un controllo ufficiale dei documenti di bordo, però al massimo durante
 ventiquattro ore;
 
-b.94 se il contratto si estingue prima del momento indicato nel certificato
+b.95 se il contratto si estingue prima del momento indicato nel certificato
 d’assicurazione, la compagnia d’assicurazione s’impegna ciononostante a
 garantire, a norma delle disposizioni contrattuali, le pretese di risarcimento
 fino al ritiro del certificato di navigabilità, al massimo però durante quindici
@@ -2081,7 +2085,7 @@ Art. 129
 Rapporto tra il certificato d’assicurazione e la garanzia
 
 Il contratto d’assicurazione deve prevedere che per i terzi danneggiati sono determinanti le condizioni risultanti dal certificato d’assicurazione, anche se esse non concordano col contenuto del contratto.
-Art. 13095
+Art. 13096
 
 715
 
@@ -2095,12 +2099,12 @@ se le pretese del terzo danneggiato verso l’esercente sono superiori, conforme
 alle disposizioni della presente ordinanza, a quelle che l’esercente stesso può far
 valere nei confronti dell’assicuratore.
 
-94
 95
+96
 
 Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
 (RU 1996 1536).
-Abrogato dal n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
+Abrogato dal n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
 
 29
 
@@ -2120,7 +2124,7 @@ Art. 132
 Il certificato di garanzia indica l’importo della garanzia, la durata della stessa e la
 validità territoriale.
 
-71a96
+71a97
 
 Responsabilità dell’esercente di aeromobili nei confronti
 dei passeggeri
@@ -2149,11 +2153,11 @@ Art. 133
 
 solo se il richiedente prova che è garantita la responsabilità civile dell’organizzatore.
 
-96
+97
 
 30
 
-Introdotto dal n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
+Introdotto dal n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
 
 748.01
 
@@ -2191,7 +2195,7 @@ d.
 manifestazioni aeronautiche pubbliche con voli acrobatici
 di pattuglia e con voli acrobatici a bassa quota
 
-10 000 000. 97
+10 000 000.98
 
 3 Per manifestazioni aeronautiche pubbliche che presentano un pericolo maggiore
 
@@ -2201,7 +2205,7 @@ l’Ufficio federale può aumentare l’importo della garanzia.
 
 Garanzia delle pretese contro gli esercenti
 
-Art. 13498
+Art. 13499
 La garanzia prescritta dall’articolo 133 deve parimenti coprire le pretese di responsabilità civile fatte valere contro gli esercenti degli aeromobili partecipanti alla
 manifestazione, per quanto la garanzia prevista nell’articolo 125 non sia sufficiente.
 
@@ -2209,9 +2213,9 @@ manifestazione, per quanto la garanzia prevista nell’articolo 125 non sia suff
 731
 
 Aeromobili stranieri
-Copertura e prova obbligatoria99
+Copertura e prova obbligatoria100
 
-Art. 135100
+Art. 135101
 1 L’esercente di un aeromobile estero, prima di utilizzarlo nello spazio aereo svizze-
 
 ro, deve assicurarsi che le pretese dei terzi relative alla responsabilità civile siano
@@ -2222,17 +2226,16 @@ che utilizza parecchi aeromobili nello spazio aereo svizzero deve
 garantire la copertura soltanto della somma prevista per l’aeromobile il cui peso al
 decollo è il più elevato.
 
-97
+98
 
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
 (RU 1994 3028).
-98
+99
 Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
 (RU 1996 1536).
-99
-Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
-(RU 1988 534).
 100 Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
+(RU 1988 534).
+101 Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
 (RU 1988 534).
 
 31
@@ -2249,15 +2252,16 @@ causati dal tumore o da una contaminazione radioattiva.
 
 732
 
-Decisione101
+Decisione102
 
-Art. 136102
+Art. 136103
 1 L’Ufficio federale decide se la copertura fornita è sufficiente. Nel traffico aereo
 
 non commerciale esamina la copertura soltanto mediante campionatura.
 2 La dichiarazione di una compagnia d’assicurazione ammessa in Svizzera per que-
 
-sto genere di affari, secondo la quale essa copre le pretese dei terzi relative alla responsabilità civile nei confronti dell’esercente di un aeromobile estero nel quadro
+sto genere di affari, secondo la quale essa copre le pretese dei terzi relative alla
+responsabilità civile nei confronti dell’esercente di un aeromobile estero nel quadro
 della presente ordinanza, è sufficiente come prova della copertura.
 
 74
@@ -2269,12 +2273,33 @@ Art. 137
 
 i trasporti a pagamento con aeromobili e i trasporti gratuiti eseguiti da
 un’impresa di trasporto aereo che beneficia di una concessione o di un’autorizzazione d’esercizio sono applicabili le speciali disposizioni sulla responsabilità
-contenute nell’ordinanza del 17 agosto 2005103 sul trasporto aereo e le condizioni
-previste agli articoli 106 e 108.104
+contenute nell’ordinanza del 17 agosto 2005104 sul trasporto aereo e le condizioni
+previste agli articoli 106 e 108.105
 
 2 Per gli altri trasporti con aeromobili valgono le disposizioni del diritto svizzero
 
-delle obbligazioni105 sulla responsabilità.
+delle obbligazioni106 sulla responsabilità.
+
+102
+103
+104
+105
+106
+
+32
+
+Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
+(RU 1988 534).
+Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
+(RU 1988 534).
+RS 748.411
+Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
+(RS 748.411).
+RS 220
+
+748.01
+
+ONA
 
 8
 
@@ -2284,28 +2309,9 @@ Art. 138
 L’Ufficio federale pubblica le seguenti informazioni aeronautiche:
 a.
 
-101
-102
-103
-104
-105
-
-32
-
-il Manuale d’informazione aeronautica (AIP - Svizzera)106 che contiene
+il Manuale d’informazione aeronautica (AIP – Svizzera)107 che contiene
 informazioni di carattere duraturo che sono essenziali per la sicurezza della
 navigazione aerea;
-Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
-(RU 1988 534).
-Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
-(RU 1988 534).
-RS 748.411
-Nuovo testo giusta il n. II dell'all. all'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
-RS 220
-
-ONA
-
-748.01
 
 b.
 
@@ -2313,7 +2319,7 @@ le notizie per il personale incaricato delle operazioni aeree (NOTAM) e le
 circolari d’informazione aeronautica (AIC) nelle quali vengono date informazioni, importanti per il personale aeronautico se tempestive, sulla costruzione, lo stato o la modificazione d’installazioni per la navigazione aerea,
 nonché sui servizi della circolazione, le procedure e i pericoli per la navigazione aerea.
 
-8a107
+8a108
 
 Prescrizioni tecniche internazionali
 
@@ -2321,7 +2327,7 @@ Art. 138a
 1 Nell’ambito delle proprie competenze legislative il Dipartimento può in via ecce-
 
 zionale dichiarare direttamente applicabili singoli allegati, incluse le prescrizioni
-tecniche pertinenti, alla Convenzione del 7 dicembre 1944108 sull’aviazione civile
+tecniche pertinenti, alla Convenzione del 7 dicembre 1944109 sull’aviazione civile
 internazionale, nonché prescrizioni tecniche stabilite nell’ambito della cooperazione
 tra autorità aeronautiche europee.
 2 D’intesa con la Cancelleria federale, esso può prescrivere un tipo particolare di
@@ -2329,7 +2335,7 @@ tra autorità aeronautiche europee.
 pubblicazione di tali disposizioni e disporre di rinunciare totalmente o parzialmente
 alla traduzione.
 3 Decide circa il rifiuto degli allegati o degli emendamenti d’allegati di cui nell’articolo 90 lettera a secondo periodo della Convenzione del 7 dicembre 1944 relativa
-all’aviazione civile internazionale.109
+all’aviazione civile internazionale.110
 
 9
 
@@ -2343,6 +2349,23 @@ Moduli
 
 di rilascio o di rinnovo di concessioni, autorizzazioni, licenze e titoli personali
 devono essere presentate su moduli allestiti dall’Ufficio federale.
+
+107
+108
+109
+110
+
+RU 1974 447
+Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3028).
+RS 0.748.0. Gli all. non sono pubblicati nella RU.
+Introdotto dal n. I dell’O del 29 mag. 1996, in vigore dal 1° apr. 1997 (RU 1996 1536).
+
+33
+
+748.01
+
+Aviazione
+
 2 Questi moduli possono essere richiesti all’Ufficio federale o alle direzioni degli
 
 aerodromi.
@@ -2355,23 +2378,7 @@ Tasse
 
 Per le operazioni ufficiali delle autorità di vigilanza sono riscosse le tasse fissate dal
 corrispondente regolamento delle tasse riscosse in applicazione della legge federale
-sulla navigazione aerea110.
-106
-107
-108
-109
-
-RU 1974 447
-Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3028).
-RS 0.748.0. Gli allegati non sono pubblicati nella RU.
-Introdotto dal n. I dell’O del 29 mag. 1996, in vigore dal 1° apr. 1997 (RU 1996 1536).
-
-33
-
-748.01
-
-Aviazione
-
+sulla navigazione aerea111.
 Art. 141
 
 Statistica
@@ -2385,7 +2392,7 @@ federale i dati necessari all’allestimento della statistica.
 
 Disposizioni transitorie e finali
 
-Art. 142111
+Art. 142112
 Art. 143
 
 Abrogazione delle disposizioni anteriori
@@ -2394,11 +2401,11 @@ Sono abrogate:
 a.
 
 l’ordinanza d’esecuzione della legge sulla navigazione aerea, del 5 giugno
-1950112;
+1950113;
 
 b.
 
-l’ordinanza del 22 novembre 1966113 concernente la presa di vedute aeree.
+l’ordinanza del 22 novembre 1966114 concernente la presa di vedute aeree.
 
 Art. 144
 
@@ -2406,21 +2413,21 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1974.
 
-110
+111
 
 [RU 1976 668, 1979 778. RU 1983 1526 art. 35 lett. a]. Ora: dall’O del 25 set. 1989 sulle
 tasse dell’Ufficio federale dell’aviazione civile (RS 748.112.11).
-111 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
-112 [RU 1950 I 505, 1951 996 art. 15, 1958 720, 1960 374 art. 37 cpv. 2 1297 art. 45 1331,
+112 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
+113 [RU 1950 I 505, 1951 996 art. 15, 1958 720, 1960 374 art. 37 cpv. 2 1297 art. 45 1331,
 1964 321, 1966 1544 art. 5 cpv. 2, 1967 906 935 art. 33 n. 1, 1968 888 art. 8 cpv. 2 1305,
 1969 1161, 1972 1244]
-113 [RU 1966 1544]
+114 [RU 1966 1544]
 
 34
 
 35
 
-114
+115
 
 eliplani
 
@@ -2482,7 +2489,7 @@ cuscino d’aria)
 
 Altri
 
-Allegato114
+Allegato115
 (art. 2 cpv. 1 e 23 cpv. 1)
 
 (per uso civile,
