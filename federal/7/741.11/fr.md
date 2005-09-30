@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordonnance du 13 novembre 1962 sur les règles de la circulation routière (OCR)"
 short: "OCR"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20050201-fr-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20051001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les règles de la circulation routière
 741.11
 
 (OCR)1
-du 13 novembre 1962 (Etat le 21 décembre 2004)
+du 13 novembre 1962 (Etat le 23 août 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 55, al. 7, let. a, 57 et 106, al. 1, de la loi fédérale du 19 décembre 1958
@@ -84,11 +84,12 @@ Ne sont pas des intersections, les endroits où débouchent sur la chaussée des
 cyclables, des chemins ruraux ou des sorties de garages, de places de stationnement,
 de fabriques, de cours, etc.11
 9 Le trafic est dit «réglé»* lorsque l’arrêt et le passage des véhicules sont ordonnés
+
 par la police ou une signalisation lumineuse.
 10 Les engins assimilés à des véhicules sont des moyens de locomotion à roues ou à
+
 roulettes mus par la seule force musculaire des utilisateurs, tels que les patins à roulettes, rollers, trottinettes et vélos d’enfants. Les cycles et les chaises d’invalides ne
 sont pas considérés comme des engins assimilés à des véhicules.12
-
 *
 
 Voir par ex. les art. 6 al. 1 et 2, et 47 al. 2 et 6.
@@ -192,6 +193,10 @@ ne rempliront pas la tâche de cicérone. Ils n’utiliseront pas de microphone 
 3 Les conducteurs de véhicules automobiles, de cyclomoteurs et de cycles ne lâche-
 
 ront pas l’appareil de direction; de plus, les cyclistes ne lâcheront pas les pédales.20
+4 Le conducteur doit maintenir en état de marche permanent le tachygraphe prescrit
+
+et le manipuler correctement. Si:
+a.
 
 15
 16
@@ -200,7 +205,10 @@ ront pas l’appareil de direction; de plus, les cyclistes ne lâcheront pas les
 19
 20
 
-Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
+le véhicule est équipé d’un tachygraphe analogique, le conducteur peut
+l’ouvrir en cours de route à des fins de contrôle et doit le faire sur demande
+de la police. Le détenteur mettra à la disposition de cette dernière les clefs et
+les disques. Chaque disque ne peut être utilisé qu’une seule fois; les inscripNouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2851).
 Introduit par le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2851).
@@ -219,12 +227,16 @@ Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1
 
 Circulation routière
 
-4 Le conducteur doit maintenir le tachygraphe prescrit continuellement en fonction et
+tions facultatives ne doivent pas rendre sa lecture plus difficile. Le conducteur emportera un nombre suffisant de disques neufs;
+b.
 
-le manipuler correctement. En cours de route, il peut l’ouvrir pour des contrôles et
-doit le faire si la police le demande. Le détenteur mettra à sa disposition les disques
-et les clefs. Chaque disque sera utilisé une seule fois; les inscriptions facultatives
-seront telles que la lecture du disque reste facile. Le conducteur emportera un nombre suffisant de disques neufs.21
+le véhicule est équipé d’un tachygraphe numérique, les cartes de conducteur
+du chauffeur et du passager doivent rester introduites pendant tout le temps
+que dure l’activité professionnelle. Il est interdit de conduire un véhicule
+dépourvu de la carte du conducteur, sauf si elle a été endommagée, si elle ne
+fonctionne pas correctement, si elle a été perdue ou volée. Le conducteur
+emportera une quantité suffisante de papier d’impression.21
+
 Art. 3a22
 
 Port de la ceinture de sécurité
@@ -252,7 +264,6 @@ le port de la ceinture de sécurité ne peut leur être imposé;
 28
 
 29
-30
 
 4
 
@@ -275,13 +286,10 @@ e.
 
 ...29
 
-f.30
-
-aux conducteurs de taxis, lorsqu’ils transportent des clients;
-
 Introduit par l’art. 36 ch. I de l’ACF du 27 août 1969 groupant les dispositions
-administratives prises en application de la loi sur la circulation routière, en vigueur depuis
-le 1er oct. 1969 (RO 1969 813).
+administratives prises en application de la loi sur la circulation routière (RO 1969 813).
+Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
+(RO 2005 4109).
 Introduit par le ch. I de l’O du 10 mars 1975 (RO 1975 541). Nouvelle teneur selon
 le ch. I de l’O du 20 mai 1981, en vigueur depuis le 1er juillet 1981 (RO 1981 507).
 Introduit par le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
@@ -299,13 +307,12 @@ Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
 le 1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
 présent texte.
 Abrogée par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
 
 Règles de circulation – O
 
 741.11
 
+f.30 aux conducteurs de taxis, lorsqu’ils transportent des clients;
 g.
 
 aux conducteurs et passagers des véhicules du service du feu, du service de
@@ -337,6 +344,7 @@ cycles légers doivent porter pendant le trajet un casque homologué, conformém
 aux dispositions du règlement no 22 de l’ECE36.37
 2 La disposition de l’al. 1 ne s’applique pas:38
 
+30
 31
 32
 33
@@ -363,14 +371,8 @@ c.
 aux conducteurs et aux passagers circulant dans l’enceinte d’une entreprise, à
 condition que leur vitesse n’excède pas 25 km/h;
 
-d.
-
-aux conducteurs et passagers circulant sur des chemins ruraux et des chemins
-forestiers, à condition que leur vitesse n’excède pas 25 km/h;
-
-e.
-
-aux enfants au-dessous de sept ans, pour autant qu’ils aient le droit de circuler comme passagers (art. 63);
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
 RS 741.41 annexe 2
 Introduit par le ch. I de l’O du 7 mars 1994 (RO 1994 816). Nouvelle teneur selon le ch. I
 de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2002 (RO 2000 2883).
@@ -393,6 +395,15 @@ Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1
 741.11
 
 Circulation routière
+
+d.
+
+aux conducteurs et passagers circulant sur des chemins ruraux et des chemins
+forestiers, à condition que leur vitesse n’excède pas 25 km/h;
+
+e.
+
+aux enfants au-dessous de sept ans, pour autant qu’ils aient le droit de circuler comme passagers (art. 63);
 
 f.39 aux conducteurs et aux passagers de luges à moteur, et de motocycles légers
 à trois roues, ainsi que de motocycles, de motocycles légers et de side-cars à
@@ -435,12 +446,6 @@ distance à laquelle porte sa visibilité; lorsque le croisement est malaisé, i
 2 Il circulera lentement lorsque la route est recouverte de neige, de glace, de feuilles
 
 humides ou de gravillon, surtout si le véhicule tire une remorque.
-3 Il doit réduire sa vitesse et s’arrêter au besoin lorsque des enfants non attentifs à la
-
-circulation se trouvent sur la route ou à ses abords.*
-4 Il doit conduire de manière à ne pas effrayer les animaux, attelés ou non, qu’il ren-
-
-contre.
 
 39
 40
@@ -472,6 +477,12 @@ Règles de circulation – O
 
 741.11
 
+3 Il doit réduire sa vitesse et s’arrêter au besoin lorsque des enfants non attentifs à la
+
+circulation se trouvent sur la route ou à ses abords.*
+4 Il doit conduire de manière à ne pas effrayer les animaux, attelés ou non, qu’il ren-
+
+contre.
 5 Il est tenu de ne pas diminuer la fluidité du trafic en circulant, sans raison impé-
 
 rieuse, à une allure trop réduite.
@@ -532,11 +543,6 @@ signal «Semi-autoroute» (4.03) et se termine au signal «Fin de la semi-autoro
 4 La limitation générale de vitesse à 120 km/h (al. 1, let. d) est valable à partir du
 
 signal «Autoroute» (4.01) et se termine au signal «Fin de l’autoroute» (4.02).50
-5 Lorsque des signaux indiquent d’autres vitesses maximales, celles-ci sont applica-
-
-bles en lieu et place des limitations générales de vitesse (al. 1); il en va de même des
-vitesses inférieures imposées à certains genres de véhicules par l’art. 5 ou à certains
-véhicules par décision de l’autorité compétente.
 45
 46
 47
@@ -559,6 +565,11 @@ Nouvelle teneur selon le ch. I de l’O du 20 déc. 1989 (RO 1990 66).
 
 Circulation routière
 
+5 Lorsque des signaux indiquent d’autres vitesses maximales, celles-ci sont applica-
+
+bles en lieu et place des limitations générales de vitesse (al. 1); il en va de même des
+vitesses inférieures imposées à certains genres de véhicules par l’art. 5 ou à certains
+véhicules par décision de l’autorité compétente.
 Art. 551
 
 Vitesse maximale pour certains genres de véhicules
@@ -609,13 +620,7 @@ b.
 pour les voitures d’habitation lourdes.53
 
 2bis ...54
-3 Les limites de vitesse fixées ci-dessus seront également observées sur les parcours
 
-où des signaux indiquent une limite supérieure.
-4 Commet une infraction à une règle de la circulation le conducteur qui dépasse la
-
-vitesse maximale prescrite pour la catégorie à laquelle appartient son véhicule, sauf
-s’il s’agit d’un cyclomoteur roulant dans une descente.
 51
 52
 53
@@ -634,9 +639,16 @@ techniques requises pour les véhicules routiers (RS 741.41). Abrogé par le ch.
 
 Règles de circulation – O
 
-Art. 6
-
 741.11
+
+3 Les limites de vitesse fixées ci-dessus seront également observées sur les parcours
+
+où des signaux indiquent une limite supérieure.
+4 Commet une infraction à une règle de la circulation le conducteur qui dépasse la
+
+vitesse maximale prescrite pour la catégorie à laquelle appartient son véhicule, sauf
+s’il s’agit d’un cyclomoteur roulant dans une descente.
+Art. 6
 
 Comportement à l’égard des piétons et des utilisateurs d’engins
 assimilés à des véhicules55
@@ -664,18 +676,6 @@ tants sont enclenchés (art. 23, al. 3, let. a), les conducteurs ne les dépasse
 une allure réduite et en faisant preuve d’une prudence particulière; au besoin, ils
 s’arrêteront.60
 
-Chapitre 2
-Art. 7
-
-Diverses manœuvres de circulation
-Circulation à droite
-(art. 34, al. 1 et 4, LCR)
-
-1 Le conducteur tiendra sa droite. Il n’est pas tenu à cette règle sur les routes bombées ou difficiles et dans les tournants à gauche lorsque la visibilité est bonne et que
-la circulation venant en sens inverse ou de derrière n’est pas entravée.
-2 Le conducteur circulera à une distance suffisante du bord de la chaussée notam-
-
-ment s’il conduit rapidement ou de nuit et dans les tournants.
 55
 56
 57
@@ -702,7 +702,24 @@ Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1
 
 Circulation routière
 
+Chapitre 2
+
+Diverses manœuvres de circulation
+
+Art. 7
+
+Circulation à droite
+(art. 34, al. 1 et 4, LCR)
+
+1 Le conducteur tiendra sa droite. Il n’est pas tenu à cette règle sur les routes bom-
+
+bées ou difficiles et dans les tournants à gauche lorsque la visibilité est bonne et que
+la circulation venant en sens inverse ou de derrière n’est pas entravée.
+2 Le conducteur circulera à une distance suffisante du bord de la chaussée notam-
+
+ment s’il conduit rapidement ou de nuit et dans les tournants.
 3 Les îlots et les obstacles situés au milieu de la chaussée doivent être contournés par
+
 la droite. Les conducteurs obliquant à gauche peuvent cependant passer à gauche des
 îlots situés au centre d’une intersection.
 4 Le passage entre deux refuges est autorisé lorsque aucun tramway ne s’y trouve ou
@@ -728,22 +745,12 @@ marquées de plusieurs voies pour une même direction, il est permis de devancer
 véhicules par la droite, sauf si ces véhicules s’arrêtent pour laisser la priorité à des
 piétons ou à des utilisateurs d’engins assimilés à des véhicules.64 Il est cependant
 interdit de contourner des véhicules par la droite pour les dépasser.65
-4 Lorsque des véhicules automobiles à voies multiples et des cycles utilisent la même
-
-voie, les véhicules automobiles circuleront sur la partie gauche de celle-ci et les
-cycles sur la partie droite. Sur les voies permettant d’obliquer à gauche, les cyclistes
-peuvent déroger à l’obligation de circuler à droite.66 67
-5 ...68
 
 61
 62
 63
 64
 65
-66
-67
-
-68
 
 10
 
@@ -757,17 +764,19 @@ Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er
 (RO 2002 1931).
 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
 (RO 1989 410).
-Phrase introduite par le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-Abrogé par le ch. I de l’O du 14 nov. 1979 (RO 1979 1583).
 
 Règles de circulation – O
 
-Art. 9
-
 741.11
+
+4 Lorsque des véhicules automobiles à voies multiples et des cycles utilisent la même
+
+voie, les véhicules automobiles circuleront sur la partie gauche de celle-ci et les
+cycles sur la partie droite. Sur les voies permettant d’obliquer à gauche, les cyclistes
+peuvent déroger à l’obligation de circuler à droite.66 67
+5 ...68
+
+Art. 9
 
 Croisement
 (art. 34, al. 4, et 35, al. 1, LCR)
@@ -792,6 +801,7 @@ Dépassement en général
 (art. 34, al. 3 et 4, et 35 LCR)
 
 1 Le conducteur qui veut dépasser, se déplacera prudemment sur la gauche* sans
+
 gêner les véhicules qui suivent. Il ne dépassera pas lorsque, devant le véhicule qui le
 précède, se trouve un obstacle tel qu’un chantier, un véhicule en ordre de présélection ou des piétons traversant la chaussée.
 2 Après le dépassement, le conducteur reviendra sur sa droite dès qu’il peut le faire
@@ -807,7 +817,35 @@ s’arrêtant à des places d’évitement. Cette règle s’applique aussi aux 
 
 Pour les signes, voir l’art. 28.
 
+66
+67
+
+Phrase introduite par le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+Abrogé par le ch. I de l’O du 14 nov. 1979 (RO 1979 1583).
+Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+3e phrase introduite par le ch. I de l’O du 25 janv. 1989, en vigueur depuis
+le 1er mai 1989 (RO 1989 410).
+Note abrogée par le ch. I de l’O du 25 janv. 1989 (RO 1989 410).
+2e phrase abrogée par le ch. I de l’O du 25 janv. 1989 (RO 1989 410).
+
+68
+69
+
+70
+71
+72
+
+11
+
+741.11
 Art. 11
+
+Circulation routière
 
 Dépassement dans des cas particuliers
 (art. 35, al. 4, LCR)
@@ -816,30 +854,6 @@ Dépassement dans des cas particuliers
 
 ne doit pas emprunter, pour dépasser, la voie extérieure de gauche d’une chaussée à
 trois voies ou les deux voies de gauche d’une chaussée à quatre voies.73
-
-69
-
-70
-71
-72
-73
-
-Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-3e phrase introduite par le ch. I de l’O du 25 janv. 1989, en vigueur depuis
-le 1er mai 1989 (RO 1989 410).
-Note abrogée par le ch. I de l’O du 25 janv. 1989 (RO 1989 410).
-2e phrase abrogée par le ch. I de l’O du 25 janv. 1989 (RO 1989 410).
-Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-
-11
-
-741.11
-
-Circulation routière
-
 2 Le conducteur ne dépassera pas un véhicule qui en dépasse un autre, sauf:
 
 a.
@@ -877,7 +891,30 @@ véhicule ne suit.
 
 pour piétons ni barrer, à une intersection, la voie aux véhicules circulant dans le sens
 transversal.
+
+73
+74
+75
+76
+77
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le
+1er août 2002 (RO 2002 1931).
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
+Nouvelle teneur selon le ch. I de l’O du 7 avril 1982 (RO 1982 531).
+
+Règles de circulation – O
+
 Art. 13
+
+741.11
 
 Présélection, changement de direction
 (art. 34, al. 3, et 36, al. 1 et 3, LCR)
@@ -891,26 +928,6 @@ du possible, sur les routes étroites.
 doit pas utiliser la partie de la chaussée réservée à la circulation venant en sens
 inverse. Toutefois, sur les routes à trois voies marquées ou non, il peut utiliser la voie
 centrale en prenant les précautions nécessaires.
-
-74
-75
-76
-77
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le
-1er août 2002 (RO 2002 1931).
-Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-Nouvelle teneur selon le ch. I de l’O du 7 avril 1982 (RO 1982 531).
-
-Règles de circulation – O
-
-741.11
-
 3 Sur les tronçons qui servent à la présélection, il est interdit de changer de voie pour
 
 effectuer un dépassement, à moins que les lieux de destination indiqués sur les voies
@@ -944,28 +961,13 @@ l’intersection avant d’avoir pu apercevoir son véhicule.
 
 conducteurs de chevaux et d’autres gros animaux sont assimilés, en ce qui concerne
 la priorité, aux conducteurs de véhicules à moteur.
-5 Les conducteurs feront particulièrement attention et régleront entre eux l’ordre de
-
-priorité lorsque se présente une situation qui n’est prévue par aucune prescription,
-par exemple lorsque des véhicules venant de toutes les directions parviennent simultanément à une intersection.
-Art. 1580
-
-Priorité dans des cas particuliers
-(art. 36, al. 2 à 4, LCR)
-
-1 Lorsqu’une route principale change de direction à un endroit où débouchent des
-
-routes secondaires, le conducteur sortant de la route principale doit accorder la priorité seulement aux véhicules circulant en sens inverse sur la route principale.
 
 78
 79
-80
 
 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
 (RO 1989 410).
 Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
 (RO 1989 410).
 
 13
@@ -974,6 +976,19 @@ Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1
 
 Circulation routière
 
+5 Les conducteurs feront particulièrement attention et régleront entre eux l’ordre de
+
+priorité lorsque se présente une situation qui n’est prévue par aucune prescription,
+par exemple lorsque des véhicules venant de toutes les directions parviennent
+simultanément à une intersection.
+Art. 1580
+
+Priorité dans des cas particuliers
+(art. 36, al. 2 à 4, LCR)
+
+1 Lorsqu’une route principale change de direction à un endroit où débouchent des
+
+routes secondaires, le conducteur sortant de la route principale doit accorder la priorité seulement aux véhicules circulant en sens inverse sur la route principale.
 2 Lorsque deux routes ou plus, munies du signal «Stop» (3.01) ou «Cédez le pas-
 
 sage» (3.02), débouchent au même endroit sur une route prioritaire, les usagers des
@@ -1001,7 +1016,27 @@ véhicule prioritaire doit maintenir une distance de 100 m environ.
 
 la course officielle est urgente et que les règles de la circulation ne peuvent pas être
 respectées.83
+
+80
+81
+82
+83
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
+Voir toutefois l’art. 74 al. 9 OSR (RS 741.21).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 1979, en vigueur depuis le 1er janv. 1980
+(RO 1979 1583).
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
+
+Règles de circulation – O
+
 Art. 17
+
+741.11
 
 Démarrage, marche arrière, demi-tour
 (art. 36, al. 4, LCR)
@@ -1017,23 +1052,6 @@ en marche arrière les intersections sans visibilité et les passages à niveau.
 
 d’une certaine longueur, il faut circuler sur la moitié de la chaussée réservée au trafic
 allant dans la même direction.
-
-81
-82
-83
-
-14
-
-Voir toutefois l’art. 74 al. 9 OSR (RS 741.21).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 1979, en vigueur depuis le 1er janv. 1980
-(RO 1979 1583).
-Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-
-Règles de circulation – O
-
-741.11
-
 4 Le conducteur évitera de faire demi-tour sur la chaussée.84 Il est interdit d’effectuer
 cette manœuvre85 aux endroits dépourvus de visibilité et lorsque le trafic est intense.
 5 Lorsque, à l’intérieur d’une localité, le conducteur d’un bus en trafic de ligne se
@@ -1053,6 +1071,16 @@ Arrêt
 
 placeront leur véhicule qu’au bord et parallèlement à l’axe de circulation. L’arrêt sur
 le bord gauche de la route n’est autorisé que:
+
+84
+
+85
+
+86
+
+87
+88
+
 a.
 
 s’il y a sur la droite une voie de tramway ou de chemin de fer routier;
@@ -1069,6 +1097,25 @@ sur les routes étroites à faible trafic;
 d.
 
 sur les routes à sens unique.88
+
+Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
+1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
+1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
+le 1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Nouvelle teneur selon le ch. I de l’O du 7 avril 1982 (RO 1982 531).
+Nouvelle teneur de la 2e phrase selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
+1er mai 1989 (RO 1989 410).
+
+15
+
+741.11
+
+Circulation routière
 
 2 L’arrêt volontaire est interdit*:
 
@@ -1088,38 +1135,6 @@ reste pas un passage d’une largeur de 3 m au moins;
 
 d.90 aux intersections, ainsi qu’avant et après les intersections à moins de 5 m de
 la chaussée transversale;
-84
-
-85
-
-86
-
-87
-88
-89
-90
-
-Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
-1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
-1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
-le 1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Nouvelle teneur selon le ch. I de l’O du 7 avril 1982 (RO 1982 531).
-Nouvelle teneur de la 2e phrase selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
-1er mai 1989 (RO 1989 410).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
-
-15
-
-741.11
-
-Circulation routière
-
 e.91 sur les passages pour piétons et, dans leur prolongement, sur la surface contiguë ainsi que, lorsque aucune ligne interdisant l’arrêt n’est marquée, à moins
 de 5 m avant le passage, sur la chaussée et sur le trottoir contigu;
 f.
@@ -1135,16 +1150,16 @@ devant un signal que le véhicule pourrait masquer.
 devant des locaux et magasins du service du feu, l’arrêt n’est autorisé que pour permettre à des passagers de monter dans le véhicule ou d’en descendre; les transports
 publics et les services du feu ne doivent pas être gênés. Aux arrêts des transports
 publics, il est interdit de s’arrêter sur le trottoir contigu.92
+4 A côté d’un véhicule parqué le long du bord de la chaussée, l’arrêt pour charger ou
+
+décharger des marchandises n’est autorisé que si la circulation n’en est pas entravée.
+Sur demande, le conducteur devra immédiatement rendre possible le départ du véhicule parqué.
 *
 
 En ce qui concerne l’arrêt près des voies de tramway ou de chemin de fer routier,
 voir également l’art. 25 al. 5 et, en ce qui concerne l’arrêt dans les tunnels,
 voir l’art. 39 al. 3.
 
-4 A côté d’un véhicule parqué le long du bord de la chaussée, l’arrêt pour charger ou
-
-décharger des marchandises n’est autorisé que si la circulation n’en est pas entravée.
-Sur demande, le conducteur devra immédiatement rendre possible le départ du véhicule parqué.
 Art. 19
 
 Parcage en général
@@ -1154,6 +1169,13 @@ Parcage en général
 
 monter ou descendre des passagers ou à charger ou décharger des marchandises.
 2 Il est interdit de parquer:
+
+89
+90
+91
+92
+
+16
 
 a.
 
@@ -1171,6 +1193,15 @@ automobiles n’auraient plus assez de place pour croiser;
 d.
 
 sur les bandes cyclables et sur la chaussée contiguë à de telles bandes;
+
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
+Nouvelle teneur selon le ch. II de l’O du 7 mars 1994(RO 1994 1103).
+Phrase introduite par le ch. II de l’O du 7 mars 1994(RO 1994 1103).
+
+Règles de circulation – O
+
+741.11
 
 e.
 
@@ -1195,19 +1226,7 @@ doivent toutefois être placés de façon à ne pas entraver le départ des autr
 
 Voir l’art. 18.
 
-91
-92
-
-Nouvelle teneur selon le ch. II de l’O du 7 mars 1994(RO 1994 1103).
-Phrase introduite par le ch. II de l’O du 7 mars 1994(RO 1994 1103).
-
-16
-
-Règles de circulation – O
-
 Art. 20
-
-741.11
 
 Parcage dans des cas particuliers
 (art. 37, al. 2, LCR)
@@ -1243,7 +1262,17 @@ et mener ces opérations rapidement à terme.
 endroit où la circulation pourrait être mise en danger, par exemple sur une route
 sinueuse de montagne, il faut placer les signaux de panne ou charger des personnes
 d’avertir les usagers de la route.
+
+93
+
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
+
+17
+
+741.11
 Art. 22
+
+Circulation routière
 
 Manière d’immobiliser les véhicules
 (art. 37, al. 3, LCR)
@@ -1264,17 +1293,6 @@ situé au bord de la chaussée.
 moyen de cales d’arrêt ou d’un autre objet pouvant y suppléer. Des cales d’arrêt
 seront placées sous les roues des voitures automobiles lourdes, des trains routiers et
 des remorques dételées lorsque ces véhicules seront parqués même sur de faibles
-
-93
-
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
-
-17
-
-741.11
-
-Circulation routière
-
 déclivités. Avant de repartir, le conducteur débarrassera la chaussée des objets utilisés comme cales d’arrêt.
 Art. 2394
 
@@ -1295,6 +1313,35 @@ signaler un véhicule arrêté sur la bande d’arrêt d’urgence. Le signal de
 rapide et, lorsque le véhicule est stationné sur une bande d’arrêt d’urgence, sur le
 bord droit de celle-ci.98 En cas d’arrêt d’urgence sur une place d’arrêt pour véhicules
 en panne signalée (4.16), il n’est pas nécessaire de placer le signal de panne.99
+
+94
+95
+
+96
+97
+
+98
+99
+
+18
+
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
+Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
+le 1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
+présent texte.
+RS 741.41
+Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+Nouvelle teneur de la 2e phrase selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
+1er mai 1989 (RO 1989 410).
+3e phrase introduite par le ch. I de l’O du 25 janv. 1989, en vigueur depuis
+le 1er mai 1989 (RO 1989 410).
+
+Règles de circulation – O
+
+741.11
+
 3 Les feux clignotants avertisseurs (art. 110, al. 1, let. g, OETV) ne peuvent être utili-
 
 sés que pour avertir d’un danger et cela uniquement dans les cas suivants:100
@@ -1313,38 +1360,6 @@ autoroutes et semi-autoroutes.101
 
 n’éblouissant pas, peut être placée derrière le véhicule. Il est interdit d’allumer des
 feux en plein air et d’utiliser des dispositifs pouvant causer un incendie (p. ex. torches, bidons d’essence peints de manière à signaler un danger).
-
-94
-95
-
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
-Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
-le 1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
-présent texte.
-96
-RS 741.41
-97
-Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-98
-Nouvelle teneur de la 2e phrase selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
-1er mai 1989 (RO 1989 410).
-99
-3e phrase introduite par le ch. I de l’O du 25 janv. 1989, en vigueur depuis
-le 1er mai 1989 (RO 1989 410).
-100 Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-101 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-
-18
-
-Règles de circulation – O
-
-741.11
-
 5 Le fait de placer le signal de panne et d’enclencher les feux clignotants ne dispense
 pas le conducteur d’observer dans la mesure du possible les règles de la circulation,
 notamment en ce qui concerne l’éclairage, l’arrêt et le parcage.
@@ -1359,11 +1374,6 @@ Règles à observer aux passages à niveau et devant les barrières
 localités, les conducteurs de véhicules lourds laisseront une distance de 100 m environ entre eux et le passage, pour permettre aux véhicules qui suivent de les dépasser.
 Les cavaliers et les conducteurs d’attelage, de troupeaux* ou d’animaux isolés maintiendront les animaux assez éloignés du passage à niveau pour qu’ils ne s’effrayent
 pas.
-
-*
-
-Voir également l’art. 52 al. 4.
-
 2 Celui qui franchit un passage à niveau doit éviter de s’attarder; toutefois, les véhi-
 
 cules munis de bandages ou de chenilles métalliques ainsi que les voitures à traction
@@ -1373,7 +1383,30 @@ animale et les cavaliers ne traverseront qu’à l’allure du pas102.
 aérodromes et installations similaires, ni les contourner, passer par-dessus ou pardessous. Les demi-barrières et les barrières à ouverture sur demande sont assimilées
 aux barrières, quoique les barrières à ouverture sur demande puissent être ouvertes
 avec la commande prévue à cet effet.103
+
+100
+
+Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+101 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
+102 Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
+le 1er mai 1989 (RO 1989 410).
+103 Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 12 nov. 2003, en vigueur depuis
+le 14 déc. 2003 (RO 2003 4289).
+
+19
+
+741.11
+
+Circulation routière
+
 4 ...104
+
+*
+
+Voir également l’art. 52 al. 4.
 
 Art. 25
 
@@ -1393,22 +1426,6 @@ venant en sens inverse de croiser à gauche les véhicules sur rails.
 descendre du côté de la circulation, les conducteurs des véhicules circulant sur la
 même moitié de la chaussée s’arrêteront jusqu’à ce que les passagers aient évacué
 celle-ci.
-
-102
-
-Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
-le 1er mai 1989 (RO 1989 410).
-103 Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 12 nov. 2003, en vigueur depuis
-le 14 déc. 2003 (RO 2003 4289).
-104 Abrogé par le ch. II 2 de l’annexe à l’O du 12 nov. 2003, avec effet au 14 déc. 2003
-(RO 2003 4289).
-
-19
-
-741.11
-
-Circulation routière
-
 4 Lorsque aucun tramway ou chemin de fer routier ne s’approche, les conducteurs
 
 qui obliquent à gauche peuvent s’engager sur les rails pour se mettre en ordre de présélection.
@@ -1435,7 +1452,24 @@ généralement pas dépassés.
 moins d’un mètre de distance latérale. Sur les routes étroites, un véhicule à chenilles
 ne sera pas dépassé avant que son conducteur ait accordé le passage. Ce conducteur
 est tenu de faciliter le dépassement, au besoin en s’arrêtant.
+104
+
+Abrogé par le ch. II 2 de l’annexe à l’O du 12 nov. 2003, avec effet au 14 déc. 2003
+(RO 2003 4289).
+105 Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
+(RO 2002 1931).
+106 Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
+le 1er mai 1989 (RO 1989 410).
+107 Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
+(RO 2002 1931).
+
+20
+
+Règles de circulation – O
+
 Art. 27
+
+741.11
 
 Courses d’apprentissage
 (art. 15 LCR)
@@ -1456,29 +1490,6 @@ devra pouvoir facilement atteindre au moins le frein à main.108
 
 autorisé à effectuer des courses d’apprentissage sans être accompagné, l’élève conducteur ne peut transporter de passagers qui ne sont pas eux-mêmes titulaires du
 permis de conduire correspondant.109
-
-105
-106
-107
-108
-109
-
-20
-
-Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
-(RO 2002 1931).
-Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
-le 1er mai 1989 (RO 1989 410).
-Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
-(RO 2002 1931).
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3212).
-
-Règles de circulation – O
-
-741.11
-
 4 Les élèves conducteurs n’emprunteront des chaussées fortement fréquentées que
 
 s’ils ont une formation suffisante et des autoroutes ou semi-autoroutes que s’ils sont
@@ -1504,6 +1515,23 @@ cyclistes peuvent cesser de faire le signe déjà pendant le changement de direc
 
 sont pas visibles, le conducteur ou un passager tendra le bras dans la direction qu’il
 va prendre. Si cela n’est pas possible, il obliquera très prudemment.
+
+108
+109
+
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3212).
+110 Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
+le 1er mai 1989 (RO 1989 410).
+111 Phrase introduite par le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+
+21
+
+741.11
+
+Circulation routière
+
 4 Lorsque
 
 le chargement des chariots à moteur, chariots de travail, véhicules à
@@ -1512,31 +1540,7 @@ moteur agricoles ou le chargement de leurs remorques masque la visibilité, le c
 l’arrière et d’annoncer les déplacements vers la gauche; la palette sera utilisée également lorsque des clignoteurs de direction ne sont pas fixés à l’arrière de l’ensemble
 et que ceux du véhicule tracteur ne sont pas visibles.113 L’emploi de l’appareil indiqué ci-dessus et de la palette ne doit pas mettre en danger les autres usagers de la
 route.114
-
-110
-111
-112
-113
-
-114
-
-Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
-le 1er mai 1989 (RO 1989 410).
-Phrase introduite par le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-RS 741.41
-Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-Nouvelle teneur selon l’art. 36 ch. 1 de l’ACF du 27 août 1969 groupant les dispositions
-administratives prises en application de la loi sur la circulation routière, en vigueur depuis
-le 1er oct. 1969 (RO 1969 813).
-
-21
-
-741.11
 Art. 29115
-
-Circulation routière
 
 Signaux avertisseurs
 (art. 40 LCR)
@@ -1569,6 +1573,36 @@ remorque.
 3 Sur les emplacements de parc délimités par des marques, le véhicule n’a pas besoin
 
 d’être éclairé.
+
+112
+113
+
+114
+
+115
+116
+117
+
+22
+
+RS 741.41
+Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+Nouvelle teneur selon l’art. 36 ch. 1 de l’ACF du 27 août 1969 groupant les dispositions
+administratives prises en application de la loi sur la circulation routière, en vigueur depuis
+le 1er oct. 1969 (RO 1969 813).
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
+RS 741.41
+Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995
+concernant les exigences techniques requises pour les véhicules routiers, en vigueur
+depuis le 1er oct. 1995 (RS 741.41).
+
+Règles de circulation – O
+
+741.11
+
 4 Les véhicules à traction animale, les voitures à bras d’une largeur supérieure à 1 m,
 
 les monoaxes dont le poids à vide ne dépasse pas, sans engin supplémentaire, 80 kg,
@@ -1576,32 +1610,7 @@ et les remorques de travail des services du feu et de la protection civile seron
 visible de l’avant et de l’arrière118. Lorsque ces remorques sont tirées par des véhicules automobiles, un feu rouge arrière, remplaçant le feu jaune, suffit.119
 5 ...120
 
-115
-116
-117
-
-118
-119
-120
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-RS 741.41
-Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995
-concernant les exigences techniques requises pour les véhicules routiers, en vigueur
-depuis le 1er oct. 1995 (RS 741.41).
-Nouvelle teneur selon le ch. II de l’O du 19 fév. 1992, en vigueur depuis le 1er janv. 1993
-(RO 1992 536).
-Nouvelle teneur selon le ch. I de l’O du 7 avril 1982 (RO 1982 531).
-Abrogé par le ch. III 1 de l’O du 22 déc. 1993 (RO 1994 214).
-
-Règles de circulation – O
-
 Art. 31121
-
-741.11
 
 Utilisation de l’éclairage des véhicules automobiles
 (art. 41 LCR)
@@ -1645,6 +1654,34 @@ niveau, les feux de position seront enclenchés.
 5 Les feux de croisement ou les feux de circulation diurne des véhicules automobiles
 
 devraient être allumés même de jour.124
+118
+119
+120
+121
+122
+
+123
+124
+
+Nouvelle teneur selon le ch. II de l’O du 19 fév. 1992, en vigueur depuis le 1er janv. 1993
+(RO 1992 536).
+Nouvelle teneur selon le ch. I de l’O du 7 avril 1982 (RO 1982 531).
+Abrogé par le ch. III 1 de l’O du 22 déc. 1993 (RO 1994 214).
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
+Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995
+concernant les exigences techniques requises pour les véhicules routiers, en vigueur
+depuis le 1er oct. 1995 (RS 741.41).
+Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
+le 1er mai 1989 (RO 1989 410).
+Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2718).
+
+23
+
+741.11
+
+Circulation routière
+
 Art. 32125
 
 Feux spéciaux
@@ -1658,26 +1695,6 @@ sinueuses.
 
 lard, d’une bourrasque de neige ou d’une forte averse, la visibilité est inférieure à
 50 m.
-121
-122
-
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
-Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995
-concernant les exigences techniques requises pour les véhicules routiers, en vigueur
-depuis le 1er oct. 1995 (RS 741.41).
-123 Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
-le 1er mai 1989 (RO 1989 410).
-124 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2718).
-125 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-
-23
-
-741.11
-
-Circulation routière
-
 3 Les feux orientables ne peuvent être utilisés que sur les véhicules pour lesquels ils
 
 sont autorisés (art. 110, al. 3, let. a, OETV126).127
@@ -1692,6 +1709,9 @@ Bruit à éviter
 Les conducteurs, les passagers et les auxiliaires ne causeront aucun bruit pouvant
 être évité, notamment dans les quartiers habités, près des lieux de repos et pendant la
 nuit. Il est interdit avant tout:
+
+125
+
 a.
 
 de faire fonctionner longtemps le démarreur, de faire tourner et chauffer inutilement le moteur d’un véhicule à l’arrêt;
@@ -1727,7 +1747,20 @@ h.
 d’incommoder le voisinage en faisant fonctionner des appareils de radio et
 d’autres appareils restituant le son, installés ou transportés dans la voiture.
 
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
+126 RS 741.41
+127 Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+
+24
+
+Règles de circulation – O
+
 Art. 34
+
+741.11
 
 Autres incommodités à éviter
 (art. 42, al. 1, LCR)
@@ -1743,22 +1776,8 @@ démarrage risque d’en être retardé.
 fondante, le conducteur circulera de manière à ne pas incommoder les autres usagers
 de la route et les riverains.
 
-126
-127
-
-24
-
-RS 741.41
-Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-
-Règles de circulation – O
-
 Chapitre 4
 Art. 35
-
-741.11
 
 Règles applicables à certaines routes
 Véhicules admis sur les autoroutes et semi-autoroutes
@@ -1792,6 +1811,21 @@ aménagés comme passages.
 3 Le conducteur n’utilisera la bande d’arrêt d’urgence et les places d’arrêt prévues
 
 pour les véhicules en panne et signalées comme telles qu’en cas de nécessité absolue; dans les autres cas, il s’arrêtera uniquement sur les emplacements de parcage
+
+128
+129
+
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3212)
+130 Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+
+25
+
+741.11
+
+Circulation routière
+
 indiqués par des signaux. Les occupants du véhicule ne s’engageront pas sur la
 chaussée.131
 4 Les usagers des autoroutes et semi-autoroutes ont la priorité sur les véhicules
@@ -1807,22 +1841,6 @@ en cas de circulation en files parallèles;
 b.
 
 sur les tronçons servant à la présélection, pour autant que des lieux de destination différents soient indiqués pour chacune des voies;
-
-128
-129
-
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3212)
-130 Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-131 Nouvelle teneur selon le ch. I de l’O du 14 nov. 1979, en vigueur depuis le 1er janv. 1980
-(RO 1979 1583).
-
-25
-
-741.11
-
-Circulation routière
 
 c.
 
@@ -1860,6 +1878,24 @@ Routes à forte déclivité et routes de montagne
 de même catégorie* ne peuvent pas se croiser, c’est le véhicule descendant qui doit
 reculer, sauf si l’autre véhicule se trouve près d’une place d’évitement. Le croisement de véhicules de catégories différentes est régi par l’art. 9, al. 2, première
 phrase.134
+
+131
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 1979, en vigueur depuis le 1er janv. 1980
+(RO 1979 1583).
+132 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
+133 Introduit par le ch. I de l’O du 22 déc. 1976 (RO 1976 2810). Nouvelle teneur selon
+le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 410).
+134 2e phrase introduite par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
+1er mai 1989 (RO 1989 410).
+
+26
+
+Règles de circulation – O
+
+741.11
+
 2 Lorsque, des voitures automobiles lourdes se suivent à un faible intervalle sur une
 
 route de montagne où le croisement est difficile, leurs conducteurs signaleront aux
@@ -1872,30 +1908,7 @@ publics en trafic de ligne.135
 
 ...136
 
-132
-
-Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-Introduit par le ch. I de l’O du 22 déc. 1976 (RO 1976 2810). Nouvelle teneur selon
-le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 410).
-2e phrase introduite par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
-1er mai 1989 (RO 1989 410).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 1979, en vigueur depuis le 1er janv. 1980
-(RO 1979 1583).
-Note abrogée par le ch. I de l’O du 25 janv. 1989 (RO 1989 410).
-
-133
-134
-135
-136
-
-26
-
-Règles de circulation – O
-
 Art. 39
-
-741.11
 
 Tunnels
 (art. 57, al. 1, LCR)
@@ -1927,25 +1940,18 @@ d’un chemin pour piétons.139
 
 tées par une ligne discontinue (6.09), pour autant que la circulation des cycles n’en
 soit pas entravée.140
-4 S’ils doivent traverser une piste ou une bande cyclable ailleurs qu’aux intersec-
 
-tions, par exemple pour accéder à une propriété, les conducteurs d’autres véhicules
-doivent céder la priorité aux cyclistes.141
-5 Les cyclistes circulant sur une piste cyclable qui longe une chaussée destinée au
-
-trafic automobile à une distance de 2 m au plus sont soumis, aux intersections aux
-mêmes règles de priorité que les conducteurs circulant sur la chaussée contiguë. En
-obliquant, les conducteurs de véhicules automobiles circulant sur la chaussée contiguë doivent accorder la priorité aux cyclistes.142
-
+135
+136
 137
 
 138
 139
 140
 
-141
-142
-
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 1979, en vigueur depuis le 1er janv. 1980
+(RO 1979 1583).
+Note abrogée par le ch. I de l’O du 25 janv. 1989 (RO 1989 410).
 Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis
 le 1er oct. 1995 (RS 741.41).
@@ -1955,18 +1961,23 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 1979, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
 (RO 1989 410). Pour l’art. 41, al. 1, voir les disp. fin. de cette modification, à la fin du
 présent texte.
-Introduit par le ch. I de l’O du 14 nov. 1979 (RO 1979 1583). Nouvelle teneur selon
-le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 410).
-Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410). Pour l’art. 41, al. 1 bis, voir aussi les disp. fin. de cette modification,
-à la fin du présent texte.
 
 27
 
 741.11
-Art. 41
 
 Circulation routière
+
+4 S’ils doivent traverser une piste ou une bande cyclable ailleurs qu’aux intersec-
+
+tions, par exemple pour accéder à une propriété, les conducteurs d’autres véhicules
+doivent céder la priorité aux cyclistes.141
+5 Les cyclistes circulant sur une piste cyclable qui longe une chaussée destinée au
+
+trafic automobile à une distance de 2 m au plus sont soumis, aux intersections aux
+mêmes règles de priorité que les conducteurs circulant sur la chaussée contiguë. En
+obliquant, les conducteurs de véhicules automobiles circulant sur la chaussée contiguë doivent accorder la priorité aux cyclistes.142
+Art. 41
 
 Chemins réservés aux piétons et trottoirs
 (art. 43, al. 1 et 2, LCR)
@@ -1975,6 +1986,7 @@ Chemins réservés aux piétons et trottoirs
 
 libre d’au moins 1 m 50 pour les piétons.143
 1bis Le parcage des autres véhicules sur le trottoir est interdit, à moins que des
+
 signaux ou des marques ne l’autorisent expressément. A défaut d’une telle signalisation, ils ne peuvent s’arrêter sur le trottoir que pour charger ou décharger des marchandises ou pour laisser monter ou descendre des passagers; un espace d’au moins
 1 m 50 doit toujours rester libre pour les piétons et les opérations doivent s’effectuer
 sans délai.144
@@ -1988,14 +2000,8 @@ entravée.146
 4 Les invalides peuvent emprunter avec leur chaise roulante les chemins pour piétons
 et les trottoirs; ils ne peuvent y circuler qu’à l’allure du pas147.148
 
-Art. 41a149
-
-Quartiers d’habitation et aires de circulation qui leur sont assimilées
-(art. 57, al. 1, LCR)
-
-Sur les routes secondaires situées dans les quartiers d’habitation et sur les routes
-secondaires sur lesquelles la circulation des véhicules n’est autorisée que dans une
-mesure limitée, les conducteurs sont tenus de circuler d’une manière particulièrement prudente et prévenante.
+141
+142
 
 143
 144
@@ -2004,10 +2010,14 @@ mesure limitée, les conducteurs sont tenus de circuler d’une manière particu
 147
 
 148
-149
 
 28
 
+Introduit par le ch. I de l’O du 14 nov. 1979 (RO 1979 1583). Nouvelle teneur selon
+le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 410).
+Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410). Pour l’art. 41, al. 1 bis, voir aussi les disp. fin. de cette modification,
+à la fin du présent texte.
 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
 (RO 1989 410). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
 Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
@@ -2020,14 +2030,20 @@ Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
 le 1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
 présent texte.
 Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
-Introduit par le ch. I de l’O du 25 janv. 1989 (RO 1989 410). Nouvelle teneur selon
-le ch. II de l’O du 7 mars 1994 (RO 1994 1103).
 
 Règles de circulation – O
 
-Art. 41b150
+Art. 41a149
 
 741.11
+
+Quartiers d’habitation et aires de circulation qui leur sont assimilées
+(art. 57, al. 1, LCR)
+
+Sur les routes secondaires situées dans les quartiers d’habitation et sur les routes
+secondaires sur lesquelles la circulation des véhicules n’est autorisée que dans une
+mesure limitée, les conducteurs sont tenus de circuler d’une manière particulièrement prudente et prévenante.
+Art. 41b150
 
 Carrefours à sens giratoire
 (art. 57, al. 1, LCR)151
@@ -2054,10 +2070,6 @@ Motocycles et cycles, généralités
 1 Les motocyclistes et les cyclistes doivent prendre place sur le siège qui leur est
 
 destiné. Les enfants n’utiliseront un cycle que s’ils peuvent pédaler assis.*
-*
-
-En ce qui concerne les passagers, voir l’art. 63.
-
 2 Les motocyclistes et les cyclistes ne transporteront aucun objet pouvant les empê-
 
 cher de faire des signes de la main ou susceptible de mettre en danger les autres usagers de la route. Les objets transportés ne dépasseront pas une largeur de 1 m.
@@ -2066,10 +2078,31 @@ cher de faire des signes de la main ou susceptible de mettre en danger les autre
 lorsqu’ils disposent d’un espace libre suffisant; il leur est interdit de la devancer en
 se faufilant entre les véhicules. Ils n’empêcheront pas la file de progresser et
 s’abstiendront notamment de se placer devant les véhicules arrêtés.152
+
+149
+
+Introduit par le ch. I de l’O du 25 janv. 1989 (RO 1989 410). Nouvelle teneur selon
+le ch. II de l’O du 7 mars 1994 (RO 1994 1103).
+150 Introduit par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+151 Introduit par le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
+techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995
+(RS 741.41).
+152 Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
+
+29
+
+741.11
+
+Circulation routière
+
 4 Les conducteurs de cyclomoteurs se conformeront aux prescriptions concernant les
 
 cyclistes et, en matière de bruits à éviter, aux. prescriptions touchant les conducteurs
 de véhicules automobiles.153
+*
+
+En ce qui concerne les passagers, voir l’art. 63.
+
 Art. 43154
 
 Motocycles, cyclomoteurs et cycles; circulation en file
@@ -2079,25 +2112,6 @@ Motocycles, cyclomoteurs et cycles; circulation en file
 
 cycles ou cyclomoteurs. A condition que cela ne gêne pas les autres usagers de la
 route, la circulation à deux de front est toutefois autorisée:
-150
-151
-
-Introduit par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Introduit par le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
-techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995
-(RS 741.41).
-152 Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
-153 Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
-1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
-présent texte.
-154 Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
-
-29
-
-741.11
-
-Circulation routière
-
 a.
 
 lorsqu’ils roulent sous conduite en formation de plus de dix cycles ou cyclomoteurs;
@@ -2134,7 +2148,28 @@ pour les véhicules de la Confédération – peut admettre des exceptions dans 
 où la sécurité de fonctionnement et la sécurité routière le permettent.156
 4 ...157
 
+153
+
+154
+155
+156
+157
+
+30
+
+Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
+1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Abrogé par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+
+Règles de circulation – O
+
 Art. 45
+
+741.11
 
 Tramways et chemins de fer routiers
 (art. 48 LCR)
@@ -2151,24 +2186,6 @@ secondaire sur une route158 principale, ils sont tenus d’accorder la priorité
 3 Chaque fois que la sécurité de la circulation l’exige, ils feront fonctionner leur
 
 avertisseur optique ou acoustique, notamment avant de démarrer.
-
-155
-156
-157
-158
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Abrogé par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
-le 1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
-présent texte.
-
-Règles de circulation – O
-
-741.11
 
 Deuxième partie
 Règles applicables aux autres usagers de la route
@@ -2195,7 +2212,21 @@ soient ni gênés, ni mis en danger.159
 3 Aux haltes dépourvues de refuge, les piétons ne s’engageront sur la chaussée qu’au
 
 moment où le tramway ou le chemin de fer routier sera arrêté.
+
+158
+
+Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
+le 1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
+présent texte.
+159 Introduit par le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
+(RO 2002 1931).
+
+31
+
+741.11
 Art. 47
+
+Circulation routière
 
 Traversée de la chaussée
 (art. 49, al. 2, LCR)
@@ -2214,24 +2245,6 @@ deux tronçons, chacun d’eux est considéré comme un passage indépendant.162
 4 Lorsque la circulation est dense, les piétons traverseront la chaussée sur la partie
 
 droite du passage et si possible en groupes.
-159
-
-Introduit par le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
-(RO 2002 1931).
-160 Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
-1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
-présent texte.
-161 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er juin 1994
-(RO 1994 816).
-162 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er juin 1994
-(RO 1994 816).
-
-31
-
-741.11
-
-Circulation routière
-
 5 Hors des passages pour piétons, les piétons accorderont la priorité aux véhicules.
 6 Aux intersections où le trafic est réglé, les piétons traverseront la chaussée seule-
 
@@ -2257,7 +2270,27 @@ les piétons transportant des objets encombrants peuvent emprunter la chaussée.
 3 Les personnes qui exécutent des travaux sur la chaussée ou aux abords de celle-ci
 
 doivent, au besoin, placer des signaux; aux cours de travaux de planification, de
-construction ou d’entretien, elles porteront des vêtements fluorescents et rétroréfléchissants conformes à la norme suisse SN 640 710164 leur permettant d’être bien
+construction ou d’entretien, elles porteront des vêtements fluorescents et rétroréflé-
+
+160
+
+Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le
+1er mai 1989 (RO 1989 410). Il a été tenu compte de cette modification dans tout le
+présent texte.
+161 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er juin 1994
+(RO 1994 816).
+162 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er juin 1994
+(RO 1994 816).
+163 Introduit par le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
+(RO 2002 1931).
+
+32
+
+Règles de circulation – O
+
+741.11
+
+chissants conformes à la norme suisse SN 640 710164 leur permettant d’être bien
 visibles de jour comme de nuit.165
 4 Les personnes malentendantes, sourdes ou aveugles peuvent porter un brassard
 
@@ -2275,29 +2308,6 @@ chaussée.
 2 Les longues files sur la chaussée seront sélectionnées pour faciliter aux véhicules
 
 les manœuvres de dépassement.
-
-163
-164
-165
-166
-167
-
-32
-
-Introduit par le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
-(RO 2002 1931).
-A commander auprès de l’Union des professionnels suisses de la route, Seefeldstrasse 9,
-8008 Zurich.
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404). Voir aussi la disp.
-fin. de cette modification à la fin du présent texte.
-Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
-
-Règles de circulation – O
-
-741.11
-
 3 De nuit et lorsque les conditions atmosphériques l’exigent, les files de piétons cir-
 
 culant sur la chaussée hors des localités seront pour le moins signalées à l’avant et à
@@ -2313,6 +2323,14 @@ Usage de la route
 1 Il est permis d’utiliser les engins assimilés à des véhicules comme moyen de loco-
 
 motion sur:
+
+164
+165
+166
+167
+168
+169
+
 a.
 
 les aires de circulation destinées aux piétons telles que les trottoirs, chemins
@@ -2326,7 +2344,24 @@ c.
 
 la chaussée des zones 30 et des zones de rencontre;
 
+A commander auprès de l’Union des professionnels suisses de la route, Seefeldstrasse 9,
+8008 Zurich.
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404). Voir aussi la disp.
+fin. de cette modification à la fin du présent texte.
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
+Introduit par le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
+(RO 2002 1931).
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
+(RO 2002 1931).
+
+33
+
+741.11
 d.
+
+Circulation routière
 
 la chaussée des routes secondaires lorsqu’elle n’est pas bordée d’un trottoir,
 d’un chemin pour piétons ou d’une piste cyclable et que la densité du trafic
@@ -2347,22 +2382,6 @@ Utilisation comme moyen de locomotion
 1 Les utilisateurs d’engins assimilés à des véhicules sont tenus d’observer les règles
 
 de circulation en vigueur pour les piétons.
-
-168
-
-Introduit par le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
-(RO 2002 1931).
-169 Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
-(RO 2002 1931).
-170 Introduit par le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
-(RO 2002 1931).
-
-33
-
-741.11
-
-Circulation routière
-
 2 Ils doivent en tout temps adapter leur vitesse et leur manière de circuler aux cir-
 
 constances et aux particularités de leur engin. Ils doivent notamment avoir égard aux
@@ -2392,7 +2411,18 @@ qu’un seul autre cheval.
 2 Il n’est permis aux cavaliers d’avancer deux de front que s’ils se trouvent en groupe
 de six au moins ou circulent de jour hors des localités, sur des routes à faible circulation.
 
+170
+
+34
+
+Introduit par le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002
+(RO 2002 1931).
+
+Règles de circulation – O
+
 Art. 52
+
+741.11
 
 Animaux isolés, troupeaux
 (art. 50, al. 2, 3 et 4, LCR)
@@ -2404,7 +2434,6 @@ seront confiés qu’à des personnes qualifiées pour les conduire.
 
 gauche de la route si le conducteur et l’animal y sont plus en sûreté.
 3 A l’arrêt, les animaux ne doivent pas entraver la circulation; s’ils sont laissés sans
-
 surveillance, ils doivent être attachés de manière efficace.
 4 Sur les routes principales, les conducteurs de troupeaux veilleront à ce que la partie
 
@@ -2421,13 +2450,6 @@ afin de faciliter aux véhicules les manoeuvres de dépassement.
 
 sonnes conduisant un animal sont tenus de porter, du côté de la circulation au moins,
 une lumière jaune qui n’éblouisse pas et qui soit visible de devant et de derrière. La
-
-34
-
-Règles de circulation – O
-
-741.11
-
 monture sera en outre munie de guêtres réfléchissantes. Les files de cavaliers et
 groupes d’animaux doivent être éclairés au moins par des lumières jaunes placées à
 l’avant et à l’arrière, du côté gauche.171
@@ -2451,12 +2473,23 @@ exemple lorsqu’un véhicule ou un chargement est tombé sur les voies ou ses i
 3 Les curieux ne doivent pas s’arrêter sur les lieux d’un accident ni parquer leurs
 
 véhicules à proximité.
+171
+
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
+
+35
+
+741.11
 Art. 55
+
+Circulation routière
 
 Accidents ayant causé des dommages corporels
 (art. 51, al. 1 et 2, LCR)
 
 1 La police doit être immédiatement avisée chaque fois qu’un accident a causé des
+
 blessures externes ou qu’il faut s’attendre à des blessures internes.
 2 Il n’est pas nécessaire d’aviser la police en cas de simples éraflures et de petites
 
@@ -2467,24 +2500,12 @@ qu’aucune tierce personne n’est impliquée dans l’accident.
 
 appelant ou en allant chercher un médecin et la police, en transportant des blessés ou
 en assurant la sécurité de la circulation.
-
-171
-
-Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-
-35
-
-741.11
 Art. 56
-
-Circulation routière
 
 Constatation des faits
 (art. 51, al. 2 et 3, LCR)
 
 1 Sur les lieux de l’accident, l’état des choses ne sera pas modifié avant l’arrivée de
-
 la police, à moins que la protection de blessés ou la sécurité du trafic ne l’exige.
 Avant de déplacer des victimes ou des choses, il convient172 de marquer leur position
 sur la route.
@@ -2513,6 +2534,17 @@ Généralités
 1 Le conducteur s’assurera que le véhicule et son chargement répondent aux pres-
 
 criptions et qu’il dispose des accessoires nécessaires tels que le signal de panne.
+
+172
+
+36
+
+RO 1973 1001
+
+Règles de circulation – O
+
+741.11
+
 Notamment après un lavage ou une réparation du véhicule, il contrôlera le fonctionnement des freins.
 2 Les plaques de contrôle, les disques de vitesse maximale et les autres signes sem-
 
@@ -2526,20 +2558,6 @@ seront effectuées sans retard.
 4 Des véhicules automobiles en cours de construction, de transformation ou de répa-
 
 ration peuvent effectuer des courses de transfert si la direction et les freins présentent
-172
-173
-
-RO 1973 1001
-Nouvelle teneur de la phrase selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2883).
-174 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-
-36
-
-Règles de circulation – O
-
-741.11
-
 des garanties suffisantes de sécurité, s’ils sont équipés d’un feu stop, si l’éclairage de
 nuit ou par mauvais temps est conforme aux prescriptions et si le bruit causé n’est
 pas excessif.175
@@ -2566,24 +2584,20 @@ sera de 1000 cm2 environ; ce signal doit présenter des raies rouges et blanches
 
 vent être assurées, les fourches d’élévateurs rabattues et fixées dans le sens vertical
 ou munies de caissons protecteurs bien visibles.
-4 Lors de transports spéciaux, les chargements ou les remorques d’une largeur exces-
 
-sive doivent être signalés à l’avant du véhicule tracteur, à l’intention des conducteurs
-circulant en sens inverse, par des fanions ou des panneaux rectangulaires d’au moins
-40 cm de côté, présentant des raies obliques rouges et blanches d’une largeur
-d’environ 10 cm. De nuit et lorsque les conditions atmosphériques l’exigent, ces
-fanions ou panneaux doivent être éclairés ou complétés par des feux de gabarit.178 179
-
+173
+174
 175
 176
+177
 
+Nouvelle teneur de la phrase selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2883).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 Nouvelle teneur selon le ch. I de l’O du 10 déc. 1973 (RO 1973 2155).
 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
 (RO 1989 410).
-177 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-178 Nouvelle teneur de la phrase selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-179 Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
 (RO 1989 410).
 
 37
@@ -2592,6 +2606,13 @@ Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1
 
 Circulation routière
 
+4 Lors de transports spéciaux, les chargements ou les remorques d’une largeur exces-
+
+sive doivent être signalés à l’avant du véhicule tracteur, à l’intention des conducteurs
+circulant en sens inverse, par des fanions ou des panneaux rectangulaires d’au moins
+40 cm de côté, présentant des raies obliques rouges et blanches d’une largeur
+d’environ 10 cm. De nuit et lorsque les conditions atmosphériques l’exigent, ces
+fanions ou panneaux doivent être éclairés ou complétés par des feux de gabarit.178 179
 5 Les véhicules automobiles qui transportent des chargements ou tirent des remor-
 
 ques masquant la visibilité doivent être munis à gauche et à droite, extérieurement,
@@ -2624,20 +2645,19 @@ moteur à allumage commandé et dont le genre de construction permet des vitesse
 50 km/h et plus doivent faire l’objet d’un service d’entretien quant à leurs émissions
 de gaz d’échappement, les voitures automobiles immatriculées en Suisse qui sont
 équipées d’un moteur à allumage par compression, quant à leurs émissions de gaz
-d’échappement et de fumées. Font exception les voitures automobiles immatriculées
-pour la première fois avant le 1er janvier 1976, les chariots de travail agricoles, ainsi
-que les véhicules de détenteurs bénéficiant de privilèges et d’immunités diplomatiques ou consulaires.185
-
+178
+179
 180
 181
 182
 183
 184
 
-185
-
 38
 
+Nouvelle teneur de la phrase selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2883).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 6 mai 1998 (RO 1998 1465)
@@ -2649,14 +2669,14 @@ ch. I de l’O du 22 déc. 1993 concernant la modification de textes légaux rel
 à la circulation routière, en vigueur depuis le 1er juillet 1994 et pour l’al. 2 let. a,
 le 1er fév. 1994 (RO 1994 167).Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
-Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995
-concernant les exigences techniques requises pour les véhicules routiers, en vigueur
-depuis le 1er oct. 1995 (RS 741.41).
 
 Règles de circulation – O
 
 741.11
 
+d’échappement et de fumées. Font exception les voitures automobiles immatriculées
+pour la première fois avant le 1er janvier 1976, les chariots de travail agricoles, ainsi
+que les véhicules de détenteurs bénéficiant de privilèges et d’immunités diplomatiques ou consulaires.185
 2 Sur les véhicules soumis à cette obligation, le détenteur est tenu de faire effectuer
 
 un service d’entretien des composants qui influent sur les émissions de gaz d’échappement (art. 35 OETV186) dans les délais suivants:187
@@ -2691,17 +2711,8 @@ pollution et la présentera sur demande aux organes chargés du contrôle.
 
 communication190 règle les détails.
 
-II. Passagers
-Art. 60191
+185
 
-Généralités
-(art. 30, al. 1, LCR)
-
-1 ...192
-2 Le nombre des personnes transportées dans et sur des véhicules automobiles ne doit
-
-pas excéder celui des places autorisées.193
-3 ...194
 186
 187
 
@@ -2710,11 +2721,9 @@ pas excéder celui des places autorisées.193
 
 190
 
-191
-192
-193
-194
-
+Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995
+concernant les exigences techniques requises pour les véhicules routiers, en vigueur
+depuis le 1er oct. 1995 (RS 741.41).
 RS 741.41
 Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis
@@ -2726,11 +2735,6 @@ le 1er oct. 1995 (RS 741.41).
 Nouvelle expression selon l’art. 1er ch. 4 de l’O du 22 juin 1998, en vigueur depuis
 le 1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette modification dans tout le
 présent texte.
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
-Abrogé par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2002
-(RO 2000 2883).
-Abrogé par le ch. I de l’O du 15 nov. 2000 (RO 2000 2883).
 
 39
 
@@ -2738,6 +2742,17 @@ Abrogé par le ch. I de l’O du 15 nov. 2000 (RO 2000 2883).
 
 Circulation routière
 
+II. Passagers
+Art. 60191
+
+Généralités
+(art. 30, al. 1, LCR)
+
+1 ...192
+2 Le nombre des personnes transportées dans et sur des véhicules automobiles ne doit
+
+pas excéder celui des places autorisées.193
+3 ...194
 4 Il est interdit de transporter des personnes dans le compartiment d’une voiture
 
 automobile qui ne peut être ouvert de l’intérieur; cette règle ne s’applique pas aux
@@ -2767,6 +2782,33 @@ sièges et de dispositifs de sécurité approuvés par l’autorité.197
 diriger ou les freiner ou pour surveiller le chargement; les remorques tirées par un
 tracteur peuvent en outre transporter dans le rayon local les personnes nécessaires
 aux opérations de chargement et déchargement. Les passagers occuperont les places
+191
+192
+193
+194
+195
+
+196
+197
+
+40
+
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
+Abrogé par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2002
+(RO 2000 2883).
+Abrogé par le ch. I de l’O du 15 nov. 2000 (RO 2000 2883).
+Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Nouvelle teneur selon le ch. I de l’annexe à l’O du 25 mars 1998, en vigueur depuis
+le 1er mai 1998 (RO 1998 1188)
+
+Règles de circulation – O
+
+741.11
+
 assises ou debout spécialement aménagées, sauf s’il s’agit des personnes nécessaires
 pour surveiller le chargement.
 4 Lorsqu’il s’agit de courses effectuées par le service du feu, par la protection civile
@@ -2778,30 +2820,7 @@ de voitures automobiles servant au transport de choses ou de remorques. Elle pre
 
 vant au transport de choses ou sur un train routier que si le permis de circulation le
 prévoit; une assurance-responsabilité civile suffisante doit être conclue au préalable.199
-
-195
-
-196
-197
-198
-199
-
-40
-
-Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon le ch. I de l’annexe à l’O du 25 mars 1998, en vigueur depuis
-le 1er mai 1998 (RO 1998 1188)
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-
-Règles de circulation – O
-
 Art. 62
-
-741.11
 
 Transport de personnes sur des véhicules agricoles
 (art. 30, al. 1, LCR)
@@ -2834,6 +2853,26 @@ Transport de personnes sur des motocycles et des cycles
 chon et être en mesure d’utiliser les marchepieds ou les repose-pieds.201 Il devra s’y
 asseoir à califourchon et être en mesure d’utiliser les marchepieds ou les reposepieds. Un enfant au-dessous de sept ans ne prendra place que sur un siège d’enfant
 approuvé par l’autorité.202
+
+198
+199
+200
+201
+
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+202 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+
+41
+
+741.11
+
+Circulation routière
+
 2 Ne peuvent prendre place dans un side-car qu’autant de personnes qu’il y a de siè-
 
 ges disponibles; toutefois un adulte peut prendre avec lui un enfant n’ayant pas plus
@@ -2846,25 +2885,6 @@ notamment protéger les jambes de l’enfant et ne pas gêner le conducteur.203
 
 cycles ou à des cycles. Il est toutefois permis de transporter deux enfants au plus sur
 une remorque attelée à un cycle, lorsque celle-ci a été spécialement conçue à cet effet
-
-200
-201
-
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-202 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-203 Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-
-41
-
-741.11
-
-Circulation routière
-
 et qu’elle assure une protection suffisante des enfants, si le poids effectif autorisé
 selon art. 69, al. 2, n’est pas dépassé.204 205
 5 Sur les cycles ayant deux roues sur un même essieu, l’autorité cantonale peut auto-
@@ -2892,13 +2912,7 @@ la signalisation indique une largeur maximale de 2 m 30.210
 3 Les engins de déneigement peuvent être plus larges que le véhicule avec lequel ils
 
 sont utilisés; ils seront toutefois signalés bien visiblement.
-Art. 65211
-
-Longueur
-(art. 9, al. 1, LCR)212
-
-1 La longueur des véhicules, chargement non compris, peut atteindre au maximum:
-Mètres
+203
 
 204
 
@@ -2909,11 +2923,35 @@ Mètres
 
 209
 210
-211
-
-212
 
 42
+
+Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995
+concernant les exigences techniques requises pour les véhicules routiers, en vigueur
+depuis le 1er oct. 1995 (RS 741.41).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Introduit par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Introduit par le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
+techniques requises pour les véhicules routiers (RS 741.41). Nouvelle teneur selon le ch. I
+de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 3519).
+Nouvelle teneur selon le ch. I de l’O du 6 mai 1998 (RO 1998 1465).
+Nouvelle teneur selon le ch. 1 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
+
+741.11
+
+Règles de circulation – O
+
+Art. 65211
+
+Longueur
+(art. 9, al. 1, LCR)212
+
+1 La longueur des véhicules, chargement non compris, peut atteindre au maximum:
+Mètres
 
 a.
 
@@ -2926,27 +2964,6 @@ b.
 remorques, semi-remorques exceptées
 
 12,00
-
-Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995
-concernant les exigences techniques requises pour les véhicules routiers, en vigueur
-depuis le 1er oct. 1995 (RS 741.41).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Introduit par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Introduit par le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
-techniques requises pour les véhicules routiers (RS 741.41). Nouvelle teneur selon le ch. I
-de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 3519).
-Nouvelle teneur selon le ch. I de l’O du 6 mai 1998 (RO 1998 1465).
-Nouvelle teneur selon le ch. 1 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
-Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 3519).
-
-741.11
-
-Règles de circulation – O
 
 c.
 
@@ -2997,20 +3014,20 @@ et d’un diamètre intérieur de 10 m 60, sans que la projection d’une partie
 sur la chaussée (à l’exception des miroirs rétroviseurs et des clignoteurs de direction
 avant) soit située hors de la surface de l’anneau. Cette réglementation ne s’applique
 ni aux véhicules automobiles agricoles, ni aux ensembles de véhicules agricoles.216
-Art. 66
 
-Hauteur
-(art. 9, al. 1 et 4, LCR)217
+211
 
-La hauteur des véhicules, chargement compris, ne doit pas excéder 4 m. ...218.
-
+212
 213
 214
 215
 216
-217
-218
 
+Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 3519).
 Nouvelle teneur selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er déc. 2002
 (RO 2002 3565).
 Nouvelle teneur selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er déc. 2002
@@ -3018,9 +3035,6 @@ Nouvelle teneur selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 Phrase introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2883).
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 3519).
-Phrase abrogée par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 
 43
 
@@ -3028,6 +3042,12 @@ Phrase abrogée par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 
 Circulation routière
 
+Art. 66
+
+Hauteur
+(art. 9, al. 1 et 4, LCR)217
+
+La hauteur des véhicules, chargement compris, ne doit pas excéder 4 m. ...218.
 Art. 67219
 
 Poids
@@ -3074,22 +3094,20 @@ chargement (conteneur, caisse mobile) ou le transfert d’une semi-remorque à p
 ou à destination de n’importe quelle gare ferroviaire suisse de transbordement ou à
 partir ou à destination d’un port suisse, sans que la marchandise transportée change
 de contenant lors du passage d’un mode de transport à l’autre. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication peut
-désigner les gares de transbordement étrangères proches de la frontière assimilées
-aux gares suisses de même nature. En transport combiné non accompagné, le
-conducteur doit être porteur d’une pièce justificative appropriée (p. ex. une lettre de
-voiture établie par l’entreprise ferroviaire).224
-2 La charge par essieu ne doit pas excéder:
-
+217
+218
 219
 
 220
 221
 222
 223
-224
 
 44
 
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 3519).
+Phrase abrogée par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis
 le 1er oct. 1995 (RS 741.41).
@@ -3101,13 +3119,16 @@ Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1e
 (RO 2004 3519).
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 3519).
-Introduit par le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 3519).
 
 Règles de circulation – O
 
 741.11
 
+désigner les gares de transbordement étrangères proches de la frontière assimilées
+aux gares suisses de même nature. En transport combiné non accompagné, le
+conducteur doit être porteur d’une pièce justificative appropriée (p. ex. une lettre de
+voiture établie par l’entreprise ferroviaire).224
+2 La charge par essieu ne doit pas excéder:
 en tonnes
 
 a.
@@ -3131,21 +3152,15 @@ pour un essieu double, d’empattement inférieur à 1,00 m
 11,50
 11,00
 
-d.
-
 pour un essieu double dont l’empattement est compris entre
 1,00 m et moins de 1,30 m
 
 16,00
 
-e.
-
 pour un essieu double dont l’empattement est compris entre
 1,30 m et moins de 1,80 m
 
 18,00
-
-f.
 
 pour un essieu double dont l’empattement est compris entre
 1,30 m et moins de 1,80 m, si l’essieu moteur est équipé de pneus
@@ -3155,24 +3170,32 @@ essieux moteurs est équipé de pneus jumelés et si la charge maximale autoris�
 
 19,00
 
-g.
-
 pour un essieu double de remorque dont l’empattement est de
 1,80 m ou plus
 
 20,00
+
+d.
+e.
+f.
+
+g.
 
 h.226 pour un essieu triple dont les empattements sont inférieurs ou
 égaux à 1,30 m
 
 21,00
 
-i.227 pour un essieu triple dont les empattements sont supérieurs à
+i.227 pour
+
+un essieu triple dont les empattements sont supérieurs à
 1,30 m, sans toutefois dépasser 1,40 m
 
 24,00
 
-k.228 pour un essieu triple dont un empattement est supérieur à
+k.228 pour
+
+un essieu triple dont un empattement est supérieur à
 1,40 m
 
 27,00
@@ -3180,25 +3203,22 @@ k.228 pour un essieu triple dont un empattement est supérieur à
 3 Si les valeurs inscrites dans le permis de circulation sont inférieures aux valeurs
 
 maximales indiquées au al. 1, 2, 6 et 7, lesdites valeurs ne doivent pas être dépassées.
-4 Le poids reposant sur les essieux moteurs d’un véhicule ou d’un ensemble de véhi-
 
-cules dont la vitesse maximale peut dépasser 40 km/h ne doit pas être inférieur à
-25 % du poids effectif (poids minimal d’adhérence).229
-5 Le poids effectif de la remorque ne doit pas dépasser la charge remorquable inscrite
-
-dans le permis de circulation du véhicule tracteur.
-
+224
 225
 226
+227
+228
 
+Introduit par le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 3519).
 RS 741.41
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 3519).
-227 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 3519).
-228 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 3519).
-229 Nouvelle teneur selon le ch. 1 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
 
 45
 
@@ -3206,6 +3226,13 @@ Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1e
 
 Circulation routière
 
+4 Le poids reposant sur les essieux moteurs d’un véhicule ou d’un ensemble de véhi-
+
+cules dont la vitesse maximale peut dépasser 40 km/h ne doit pas être inférieur à
+25 % du poids effectif (poids minimal d’adhérence).229
+5 Le poids effectif de la remorque ne doit pas dépasser la charge remorquable inscrite
+
+dans le permis de circulation du véhicule tracteur.
 6 Pour les véhicules automobiles immatriculés pour la première fois avant le 1er oc-
 
 tobre 1997, la charge maximale autorisée par essieu, selon le al. 2, let. b et c, ch. 1,
@@ -3248,21 +3275,18 @@ remorques industrielles à un ou plusieurs essieux.
 
 riots à moteur agricoles, ainsi qu’aux monoaxes agricoles lorsque l’essieu de la première est entraîné par le moteur. Pour les courses à caractère agricole, une remorque
 non chargée ou une remorque de travail légère peut être ajoutée au train routier agricole.233
-4 Les remorques affectées au transport de personnes ne peuvent être utilisées qu’en
 
-trafic régional exploité selon un horaire par des entreprises de transport concessionnaires. Les autocars ne peuvent tirer qu’une remorque à bagages, d’un poids total
-n’excédant pas 3,50 t.234
-
+229
 230
 231
 
+Nouvelle teneur selon le ch. 1 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
 Abrogé par le ch. I de l’O du 30 juin 2004, avec effet au 1er janv. 2005 (RO 2004 3519).
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 3519).
 232 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 233 Nouvelle teneur de la phrase selon le ch. 1 de l’annexe 1 à l’O du 2 sept. 1998
 (RO 1998 2352).
-234 Nouvelle teneur selon le ch. 1 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
 
 46
 
@@ -3270,17 +3294,21 @@ Règles de circulation – O
 
 741.11
 
+4 Les remorques affectées au transport de personnes ne peuvent être utilisées qu’en
+
+trafic régional exploité selon un horaire par des entreprises de transport concessionnaires. Les autocars ne peuvent tirer qu’une remorque à bagages, d’un poids total
+n’excédant pas 3,50 t.234
 5 Les semi-remorques ne peuvent être accouplées à des tracteurs à sellette légers que
 
 si le poids de l’ensemble, mentionné dans le permis de circulation, n’est pas dépassé.235
-*
-
-Voir l’art. 76 en ce qui concerne les remorques attelées à des autocars du trafic de ligne.
-
 6 En cas de sinistre et pour les exercices assimilés, il est permis d’atteler à une voi-
 
 ture automobile deux remorques du service du feu ou de la protection civile, ou deux
 engins à traction manuelle ou animale.236
+*
+
+Voir l’art. 76 en ce qui concerne les remorques attelées à des autocars du trafic de ligne.
+
 Art. 69237
 
 Remorques attelées à d’autres véhicules
@@ -3309,7 +3337,7 @@ nécessaires; ils actionneront notamment le dispositif de direction de la remorq
 lorsqu’ils doivent s’engager dans un tournant étroit avec une remorque ne pouvant
 braquer facilement.238
 3 ...239
-
+234
 235
 
 236
@@ -3320,6 +3348,7 @@ braquer facilement.238
 
 239
 
+Nouvelle teneur selon le ch. 1 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
 Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis
 le 1er oct. 1995 (RS 741.41).
@@ -3349,10 +3378,6 @@ gers, ne doivent remorquer, tirer ou pousser ni véhicule ni autre objet. Il leu
 également interdit de tirer des skieurs, les luges de sport, etc., ainsi que de conduire
 des animaux. Les cyclistes adultes peuvent toutefois, en prenant les précautions
 nécessaires, conduire un chien en laisse.
-*
-
-En ce qui concerne les cycles, voir également l’art. 46 al. 4 LCR.
-
 2 Les cantons peuvent autoriser le remorquage de bois ou d’autres marchandises
 
 semblables sur des routes dépourvues de revêtement ou couvertes de neige ainsi que
@@ -3361,6 +3386,10 @@ le remorquage de skieurs dans les régions où se pratiquent les sports d’hive
 
 clusion d’un motocycle) pour mettre le moteur en marche ou pour effectuer de courtes manœuvres.240 Le conducteur de la voiture poussée doit être également titulaire
 d’un permis de conduire; le conducteur du véhicule qui le pousse restera en communication visuelle avec lui.
+*
+
+En ce qui concerne les cycles, voir également l’art. 46 al. 4 LCR.
+
 Art. 72
 
 Remorquage de véhicules automobiles
@@ -3793,9 +3822,9 @@ chaque essieu, la charge par essieu ne doit pas excéder 12 t;
 b.
 
 ne seront empruntés que les routes de grand transit au sens des annexes 1 et
-2, let. A et B, de l’ordonnance du 18 décembre 1991284 concernant les routes
-de grand transit, ainsi que le réseau routier des localités touchées par lesdites
-routes.285
+2, let. A et B, de l’ordonnance du 18 décembre 1991 concernant les routes de
+grand transit, ainsi que le réseau routier des localités touchées par lesdites
+routes284.285
 
 3 S’agissant des autorisations uniques, le poids effectif selon l’al. 2, let. a, peut
 
@@ -4458,8 +4487,8 @@ dérouler sur une piste dont l’exploitation normale, quoique non soumise à au
 
 3 Les rallyes-papier, les courses d’orientation, etc., ne seront autorisés que si le clas-
 
-sement ne se fait pas sur la base du temps le plus court. Les épreuves de vitesse
-effectuées avec des véhicules à moteur, comme les courses de côtes, ne se dérouleront que sur des routes barrées à la circulation.
+sement ne se fait pas sur la base du temps le plus court. Les épreuves de vitesse effectuées avec des véhicules à moteur, comme les courses de côtes, ne se dérouleront
+que sur des routes barrées à la circulation.
 
 63
 
@@ -4474,7 +4503,7 @@ en considération lors du classement.
 *
 
 En ce qui concerne l’attestation d’assurance, voir les art. 30 et 31 de l’O du
-20 nov. 1959331 sur l’assurance des véhicules.
+20 nov. 1959 sur l’assurance des véhicules331.
 
 Chapitre 3
 
@@ -4535,11 +4564,9 @@ Entrée en vigueur, abrogation de dispositions antérieures
 
 1 La présente ordonnance entre en vigueur le 1er janvier 1963.
 2 Le même jour entrent en vigueur les dispositions de la loi fédérale du 19 décembre
-1958336 sur la circulation routière qui n’étaient pas encore applicables ainsi que la loi
-fédérale du 23 juin 1961337 modifiant la loi fédérale sur la circulation routière.
-L’art. 12 de la loi sur la circulation routière ne sera toutefois pas applicable aux
-véhicules automobiles et aux remorques avant que le Conseil fédéral ait édicté les
-dispositions d’exécution nécessaires.
+1958 sur la circulation routière336 qui n’étaient pas encore applicables ainsi que la loi
+fédérale du 23 juin 1961 modifiant la loi fédérale sur la circulation routière337.
+L’art. 12 de la loi sur la circulation routière ne sera toutefois pas applicable aux véhicules automobiles et aux remorques avant que le Conseil fédéral ait édicté les dispositions d’exécution nécessaires.
 3 Cessent d’être applicables la loi fédérale du 15 mars 1932338 sur la circulation des
 
 véhicules automobiles et des cycles, toutes les dispositions antérieures relatives aux
