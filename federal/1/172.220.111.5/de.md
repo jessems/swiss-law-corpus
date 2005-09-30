@@ -4,8 +4,8 @@ sr: "172.220.111.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/408"
 title: "Verordnung vom 10. Juni 2004 über die Stellen- und Personalbewirtschaftung im Rahmen von Entlastungsprogrammen und Reorganisationen"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20040701-de-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20051001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Stellen- und Personalbewirtschaftung im Rahmen
 von Entlastungsprogrammen und Reorganisationen
-vom 10. Juni 2004 (Stand am 6. Juli 2004)
+vom 10. Juni 2004 (Stand am 27. September 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absätze 5–8, 31 Absätze 3–5 und 37 des
@@ -28,9 +28,10 @@ Zweck und Geltungsbereich
 men von Entlastungsprogrammen und Reorganisationen möglichst ohne Entlassungen sozialverträglich und ökonomisch umzusetzen. Dazu sollen der interne Arbeitsmarkt aktiviert, die Personalentwicklung gezielt gefördert und die Personalbewirtschaftung departementsübergreifend koordiniert werden.
 2 Die Verordnung gilt für das Personal der Verwaltungseinheiten nach Artikel 1
 
-Absatz 1 der Bundespersonalverordnung vom 3. Juli 20012 (BPV), mit Ausnahme
-der Eidgenössischen Finanzkontrolle. Sie gilt nicht für das Personal nach Art. 1
-Abs. 2 BPV
+Absatz 1 der Bundespersonalverordnung vom 3. Juli 20012 (BPV) sowie für die
+Angestellten nach Artikel 1 Absatz 1 der Verordnung vom 17. Oktober 20013 über
+die auf Amtsdauer gewählten Angestellten, mit Ausnahme der Eidgenössischen
+Finanzkontrolle.4 Sie gilt nicht für das Personal nach Art. 1 Abs. 2 BPV.
 3 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 (VBS) gilt als eine Verwaltungseinheit im Sinne von Artikel 1 Absatz 1 BPV.
@@ -54,22 +55,25 @@ a.
 
 ab wann voraussichtlich welche Angestellten nicht mehr innerhalb der Verwaltungseinheit beschäftigt werden können;
 
-b.
-
-ab wann voraussichtlich welche Stellen mit Personen von ausserhalb der
-Verwaltungseinheit besetzt werden müssen.
-
 AS 2004 3193
 1
 SR 172.220.1
 2
 SR 172.220.111.3
+3
+SR 172.220.111.6
+4
+Fassung gemäss Anhang Ziff. 2 der V vom 7. Sept. 2005 (AS 2005 4595).
 
 1
 
 172.220.111.5
+b.
 
 Bundespersonal
+
+ab wann voraussichtlich welche Stellen mit Personen von ausserhalb der
+Verwaltungseinheit besetzt werden müssen.
 
 3 Die Daten nach Absatz 2 dienen der Steuerung der Personalgewinnung (Art. 3) und
 
@@ -230,10 +234,71 @@ Ausführungsbestimmungen
 
 Das EFD kann nach Anhörung der übrigen Departemente und der Bundeskanzlei die
 zum Vollzug dieser Verordnung erforderlichen Bestimmungen erlassen.
+Art. 10a5
+
+Übergangsbestimmung zu Artikel 4
+
+Für Angestellte, die wegen der Schaffung des Bundesverwaltungsgerichts nicht
+mehr in der bisherigen Verwaltungseinheit beschäftigt werden können, gelten die
+folgenden Grundsätze:
+
+5
+
+4
+
+a.
+
+Angestellten, die keine Stelle beim Bundesverwaltungsgericht erhalten, wird
+unter Beachtung der gesetzlichen Kündigungsfrist wie folgt gekündigt:
+1. bei einer Kündigungsfrist von drei Monaten: auf den Zeitpunkt der
+Aufhebung der Stelle,
+2. bei einer Kündigungsfrist von vier Monaten: auf das Ende des auf die
+Aufhebung der Stelle folgenden Monats,
+3. bei einer Kündigungsfrist von sechs Monaten: auf das Ende des dritten
+auf die Aufhebung der Stelle folgenden Monats.
+
+b.
+
+Angestellten, die sich nicht für eine zumutbare Stelle am Bundesverwaltungsgericht bewerben oder ein Angebot für eine solche Stelle ablehnen,
+wird nach Artikel 12 Absatz 6 Buchstabe d BPG gekündigt.
+
+c.
+
+Ergeht der negative Entscheid der provisorischen Gerichtsleitung des
+Bundesverwaltungsgerichts zur letzten noch offenen Bewerbung der angestellten Person mindestens einen Monat vor der Kündigung, so schliesst die
+Verwaltungseinheit mit dieser Person eine Vereinbarung nach Artikel 4
+Absatz 2 ab; in diesem Fall gilt Artikel 4 Absätze 6 und 7 sinngemäss.
+
+d.
+
+Konnte auf Grund einer Verzögerung des Entscheids der provisorischen
+Gerichtsleitung des Bundesverwaltungsgerichts zur letzten noch offenen
+Bewerbung der angestellten Person keine Vereinbarung im Sinne von Buchstabe c abgeschlossen werden, so wird das Arbeitsverhältnis aus Gründen
+nach Artikel 12 Absatz 6 Buchstabe e BPG gekündigt.
+
+Eingefügt durch Anhang Ziff. 2 der V vom 7. Sept. 2005 (AS 2005 4595).
+
+Stellen- und Personalbewirtschaftung im Rahmen von
+Entlastungsprogrammen und Reorganisationen
+
+e.
+
 Art. 11
 
+172.220.111.5
+
+Die Pflichten des Arbeitgebers gemäss Artikel 4 Absätze 2 und 4 gelten
+unabhängig davon, ob eine Vereinbarung abgeschlossen werden konnte,
+während einer Frist von sechs Monaten; die Frist beginnt spätestens sechs
+Monate vor dem Ende des Arbeitsverhältnisses zu laufen.
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2004 in Kraft und gilt bis zum 31. Dezember 2008.
 
-4
+5
+
+172.220.111.5
+
+6
+
+Bundespersonal
