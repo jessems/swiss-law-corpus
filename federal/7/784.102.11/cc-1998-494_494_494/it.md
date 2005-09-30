@@ -4,8 +4,8 @@ sr: "784.102.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/494_494_494"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 9 dicembre 1997 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/494_494_494/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-494_494_494-20050201-it-pdf-a.pdf"
+version: "2005-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/494_494_494/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-494_494_494-20051001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di radiocomunicazione
 
 784.102.11
 
-del 9 dicembre 1997 (Stato 1° febbraio 2005)
+del 9 dicembre 1997 (Stato 27 settembre 2005)
 
 L’Ufficio federale delle comunicazioni,
 visti gli articoli 3 capoverso 2, 8 capoverso 2, 11, 22, 25, 33, 36 capoverso 2 e 37
@@ -34,9 +34,9 @@ Art. 23
 
 Eccezioni all’obbligo di concessione
 
-1 Gli impianti che utilizzano le frequenze ai sensi dell’articolo 8 capoverso 1 lettera
+1 Gli impianti che utilizzano le frequenze ai sensi dell’articolo 8 capoverso 1 lette-
 
-a OGC sono:4
+ra a OGC sono:4
 a.
 
 gli impianti di radiocomunicazione induttivi, nelle gamme di frequenze previste a tale scopo;
@@ -149,7 +149,7 @@ massimo)
 100 mW EIRP
 
 gli impianti di radiocomunicazione che utilizzano la tecnologia DECT (Digital European Cordless Telecommunication) nella banda delle frequenze
-1.88–1.9 GHz.
+1.88–1.9 GHz;
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 gen. 2005 (RU 2005 687).
 Introdotta dal n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
@@ -159,10 +159,43 @@ Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
 784.102.11
 
 g.8 gli impianti di radiocomunicazione esercitati esclusivamente in cisterne
-chiuse che utilizzano la banda di frequenze 24.05–27 GHz.
+chiuse che utilizzano la banda di frequenze 24.05–27 GHz;
+h.9 gli impianti di radiocomunicazione d’identificazione per frequenze radio
+secondo la seguente tabella:
+Gamma di frequenze
+(frequenze collettive)
+
+Potenza massima (valore globale) o
+intensità di campo (valore massimo)
+
+865 – 868 MHz
+865.6 – 868 MHz
+865.6 – 867.6 MHz
+
+100 mW ERP
+500 mW ERP
+2 mW ERP
+
+i.10 gli impianti di radiocomunicazione destinati ai sistemi radar a corta portata
+per automobili (SRR) nella banda delle frequenze 21.65–26.65 GHz;
+j.11 gli impianti audio senza filo nella banda delle frequenze 1795–1800 MHz, la
+cui potenza irradiata equivalente non supera 20 mW EIRP;
+k.12 gli impianti di microfoni senza filo nella banda delle frequenze 1785–1800
+MHz, la cui potenza irradiata equivalente non supera 20 mW EIRP;
+l.13 gli impianti di microfoni senza filo destinati ad essere portati contro il corpo,
+nella banda delle frequenze 1785–1800 MHz, la cui potenza irradiata equivalente non supera 50 mW EIRP.
 2 Gli impianti che utilizzano le frequenze ai sensi dell’articolo 8 capoverso 1 lette-
 
-ra d OGC sono:9
+ra d OGC sono:14
+
+8
+9
+10
+11
+12
+13
+14
+
 a.
 
 gli impianti riceventi di radiocomunicazione utilizzati esclusivamente per la
@@ -188,6 +221,20 @@ e.
 
 gli impianti riceventi di radiocomunicazione utilizzati esclusivamente per la
 ricezione di bollettini meteorologici;
+
+Introdotta dal n. I dell’O dell’UFCOM del 20 gen. 2005 (RU 2005 687).
+Introdotta dal n. I dell’O dell’UFCOM del 7 set. 2005 (RU 2005 4649).
+Introdotta dal n. I dell’O dell’UFCOM del 7 set. 2005 (RU 2005 4649).
+Introdotta dal n. I dell’O dell’UFCOM del 7 set. 2005 (RU 2005 4649).
+Introdotta dal n. I dell’O dell’UFCOM del 7 set. 2005 (RU 2005 4649).
+Introdotta dal n. I dell’O dell’UFCOM del 7 set. 2005 (RU 2005 4649).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
+
+3
+
+784.102.11
+
+Telecomunicazioni
 
 f.
 
@@ -215,7 +262,7 @@ c.
 
 d.
 
-1645.5–1646.5 MHz.10
+1645.5–1646.5 MHz.15
 
 Art. 3
 
@@ -228,22 +275,8 @@ l’indicativo di chiamata o l’altro indicativo fissato nella concessione.
 2 Egli deve trasmettere l’indicativo di chiamata o l’altro indicativo al momento di
 stabilire la comunicazione e, in seguito, ogni dieci minuti.
 
-8
-9
-10
-
-Introdotta dal n. I dell’O dell’UFCOM del 20 gen. 2005 (RU 2005 687).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
-Introdotto dal n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
-
-3
-
-784.102.11
-
-Telecomunicazioni
-
 Sezione 2: Concessioni per le radiocomunicazioni a scopo professionale
-Art. 411
+Art. 416
 
 Certificati richiesti per l’utilizzazione di impianti
 di radiocomunicazione a bordo di navi, battelli sul Reno
@@ -251,9 +284,9 @@ o aeromobili
 
 1 Chi vuole utilizzare un impianto di radiocomunicazione a bordo di una nave che
 
-sottostà alle disposizioni della Convenzione internazionale del 1° novembre 197412
+sottostà alle disposizioni della Convenzione internazionale del 1° novembre 197417
 per la salvaguardia della vita umana in mare (SOLAS; Safety of Life at Sea) deve
-essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento internazionale delle radiocomunicazioni del 21 dicembre 195913:
+essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento internazionale delle radiocomunicazioni del 21 dicembre 195918:
 a.
 
 il certificato di 1a classe per elettronici delle radiocomunicazioni;
@@ -268,11 +301,29 @@ il certificato generale di operatore delle radiocomunicazioni (General Operators
 
 d.
 
-il certificato limitato per operatori delle radiocomunicazioni (Restricted Operators Certificate).14
+il certificato limitato per operatori delle radiocomunicazioni (Restricted Operators Certificate).19
 
 2 Chi vuole utilizzare un impianto di radiocomunicazione nell’ambito del sistema
 
 mondiale di soccorso e sicurezza in mare (GMDSS - Global Maritime Distress and
+15
+16
+17
+18
+19
+
+4
+
+Introdotto dal n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+RS 0.747.363.33
+RS 0.784.403
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
+
+Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
+
+784.102.11
+
 Safety System) a bordo di un’imbarcazione per la navigazione da diporto deve
 essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento internazionale delle radiocomunicazioni:
 a.
@@ -285,22 +336,13 @@ il certificato generale per la navigazione da diporto (Long Range Certificate);
 
 c.
 
-il certificato limitato per la navigazione da diporto (Short Range Certificate).15
+il certificato limitato per la navigazione da diporto (Short Range Certificate).20
 
 3 Chi vuole utilizzare a bordo di un’imbarcazione per la navigazione da diporto un
 
 impianto di radiocomunicazione non equipaggiato del sistema mondiale di soccorso
 e sicurezza in mare (GMDSS - Global Maritime Distress and Safety System) deve
 essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento internazionale delle radiocomunicazioni:
-
-11
-12
-13
-14
-15
-
-4
-
 a.
 
 uno dei certificati di cui ai capoversi 1 o 2;
@@ -314,19 +356,9 @@ c.
 
 il certificato generale per radiotelefonisti del servizio mobile marittimo;
 
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-RS 0.747.363.33
-RS 0.784.403
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
-
-Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
-
 d.
 
-784.102.11
-
-il certificato limitato per radiotelefonisti del servizio mobile marittimo (valido a bordo di panfili).16
+il certificato limitato per radiotelefonisti del servizio mobile marittimo (valido a bordo di panfili).21
 
 4 Chi vuole utilizzare un impianto radiotelefonico a bordo di un battello sul Reno
 
@@ -338,67 +370,53 @@ uno dei certificati di cui ai capoversi 1, 2 o 3;
 b.
 
 il certificato di radiotelefonista OUC rilasciato secondo la Convenzione
-regionale sulle radiocomunicazioni della navigazione interna17;
+regionale sulle radiocomunicazioni della navigazione interna22;
 
 c.
 
 il certificato di radiotelefonista rilasciato secondo l’ex Accordo regionale sul
-servizio radiotelefonico renano18.
+servizio radiotelefonico renano23.
 
 5 Le condizioni per l’ottenimento dei certificati di capacità di cui ai capoversi 2
 
-lettere b e c, 3 lettera d e 4 lettera b sono disciplinate nel capitolo 3.19
-6 L’Ufficio federale dell’aviazione civile (UFAC) stabilisce quali certificati di capacità sono necessari per l’utilizzazione degli impianti di radiocomunicazioni
-aeronautiche. Esso è inoltre responsabile del riconoscimento dei certificati di radiocomunicazione aeronautica.
+lettere b e c, 3 lettera d e 4 lettera b sono disciplinate nel capitolo 3.24
+6 L’Ufficio federale dell’aviazione civile (UFAC) stabilisce quali certificati di capa-
 
-Art. 520
+cità sono necessari per l’utilizzazione degli impianti di radiocomunicazioni aeronautiche. Esso è inoltre responsabile del riconoscimento dei certificati di radiocomunicazione aeronautica.
 
-Utilizzazione di impianti delle radiocomunicazioni mobili
-aeronautiche, marittime o renane21
-
-1 L’utilizzazione di impianti di radiocomunicazione a bordo di navi è disciplinata dal
-
-Regolamento delle radiocomunicazioni del 21 dicembre 195922.
-2 L’utilizzazione di impianti di radiocomunicazione a bordo di battelli sul Reno è
-
-disciplinata dal Regolamento delle radiocomunicazioni, dalla Convenzione regionale
-sulle radiocomunicazioni della navigazione interna23 e dal Manuale sulle radiocomunicazioni della navigazione interna24.
-3 L’utilizzazione di impianti di radiocomunicazioni aeronautiche è disciplinata dal
-
-Regolamento delle radiocomunicazioni, dalle prescrizioni dell’Organizzazione
-dell’aviazione civile internazionale (OACI)25 e dal Manuale d’informazione aeronautica della Svizzera (AIP)26.
-
-16
-17
-18
-19
 20
 21
 22
 23
 24
-25
-26
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
 Non pubblicato nella RU.
 Non pubblicato nella RU.
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3392).
-RS 0.784.403
-Non pubblicata nella RU.
-Ottenibile presso Binnenschiffahrts-Verlag B.m.b.H., Dammstrasse 15.17,
-D-47119 Duisburg 13.
-Ottenibile presso l’Ufficio federale dell’aviazione civile, Maulbeerstrasse 9, 3003 Berna.
-Ottenibile presso l’Ufficio federale dell’aviazione civile, Maulbeerstrasse 9, 3003 Berna.
 
 5
 
 784.102.11
-Art. 6
+Art. 525
 
 Telecomunicazioni
+
+Utilizzazione di impianti delle radiocomunicazioni mobili
+aeronautiche, marittime o renane26
+
+1 L’utilizzazione di impianti di radiocomunicazione a bordo di navi è disciplinata dal
+
+Regolamento delle radiocomunicazioni del 21 dicembre 195927.
+2 L’utilizzazione di impianti di radiocomunicazione a bordo di battelli sul Reno è
+
+disciplinata dal Regolamento delle radiocomunicazioni, dalla Convenzione regionale
+sulle radiocomunicazioni della navigazione interna28 e dal Manuale sulle radiocomunicazioni della navigazione interna29.
+3 L’utilizzazione di impianti di radiocomunicazioni aeronautiche è disciplinata dal
+
+Regolamento delle radiocomunicazioni, dalle prescrizioni dell’Organizzazione dell’aviazione civile internazionale (OACI)30 e dal Manuale d’informazione aeronautica della Svizzera (AIP)31.
+Art. 6
 
 Canale di coordinamento
 
@@ -416,64 +434,79 @@ corso di un’esercitazione disturbano le radiocomunicazioni di un’organizzazi
 sta prestando soccorso devono sospendere immediatamente il traffico di radiocomunicazione.
 
 Sezione 3: Concessione per radioamatori
-Art. 727
+Art. 732
 
 Bande di frequenze
 
 Per le radiocomunicazioni dei radioamatori sono previste le seguenti frequenze:
-a.
 
-per collegamenti terrestri:
-1. dei titolari di una concessione per radioamatori CEPT o di una concessione per radioamatori 1 o 2:
-135,7 – 137,8 KHza
-1,810 – 1,850 MHz
-1,850 – 2,000 MHzb
-3,500 – 3,800 MHzb
-7,000 – 7,100 MHz
-7,100 – 7,200 MHzb, e
-10,100 – 10,150 MHzb
-14,000 – 14,350 MHz
-18,068 – 18,168 MHz
-21,000 – 21,450 MHz
-24,890 – 24,990 MHz
-28,000 – 29,700 MHz
-50,000 – 52,000 MHzc
-144,000 – 146,000 MHz
-430,000 – 435,000 MHzb
-435,000 – 438,000 MHz
-438,000 – 440,000 MHzb
-1,240 – 1,260 GHzc
-1,260 – 1,300 GHzb
-
+25
+26
 27
+28
+29
+30
+31
+32
 
 6
 
-2,300 – 2,308 GHzc
-2,308 – 2,312 GHzb
-2,312 – 2,450 GHzc
-5,650 – 5,725 GHzc
-5,725 – 5,850 GHzb
-10,000 – 10,500 GHzb
-24,000 – 24,050 GHz
-24,050 – 24,250 GHzb
-47,000 – 47,200 GHz
-75,500 – 76,000 GHzd
-76,000 – 77,500 GHzb
-77,500 – 78,000 GHz
-78,000 – 81,000 GHzb
-122,250 – 123,000 GHzb
-134,000 – 136,000 GHz
-136,000 – 141,000 GHzb
-241,000 – 248,000 GHzb
-248,000 – 250,000 GHz
-
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3392).
+RS 0.784.403
+Non pubblicata nella RU.
+Ottenibile presso Binnenschiffahrts-Verlag B.m.b.H., Dammstrasse 15.17,
+D-47119 Duisburg 13.
+Ottenibile presso l’Ufficio federale dell’aviazione civile, Maulbeerstrasse 9, 3003 Berna.
+Ottenibile presso l’Ufficio federale dell’aviazione civile, Maulbeerstrasse 9, 3003 Berna.
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 gen. 2005 (RU 2005 687).
 
 Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
 
+a.
+
+per collegamenti terrestri:
+1. dei titolari di una concessione per radioamatori CEPT o di una concessione per radioamatori 1 o 2:
+
 2.
 
+135,7 – 137,8 KHza
+2,300 – 2,308 GHzc
+1,810 – 1,850 MHz
+2,308 – 2,312 GHzb
+2,312 – 2,450 GHzc
+1,850 – 2,000 MHzb
+3,500 – 3,800 MHzb
+5,650 – 5,725 GHzc
+7,000 – 7,100 MHz
+5,725 – 5,850 GHzb
+10,000 – 10,500 GHzb
+7,100 – 7,200 MHzb, e
+10,100 – 10,150 MHzb
+24,000 – 24,050 GHz
+14,000 – 14,350 MHz
+24,050 – 24,250 GHzb
+18,068 – 18,168 MHz
+47,000 – 47,200 GHz
+21,000 – 21,450 MHz
+75,500 – 76,000 GHzd
+24,890 – 24,990 MHz
+76,000 – 77,500 GHzb
+28,000 – 29,700 MHz
+77,500 – 78,000 GHz
+78,000 – 81,000 GHzb
+50,000 – 52,000 MHzc
+144,000 – 146,000 MHz
+122,250 – 123,000 GHzb
+134,000 – 136,000 GHz
+430,000 – 435,000 MHzb
+435,000 – 438,000 MHz
+136,000 – 141,000 GHzb
+438,000 – 440,000 MHzb
+241,000 – 248,000 GHzb
+248,000 – 250,000 GHz
+1,240 – 1,260 GHzc
+1,260 – 1,300 GHzb
 dei titolari di una concessione per radioamatori 3:
 144,000 – 146,000 MHz
 
@@ -484,6 +517,8 @@ d
 e
 
 b.
+
+784.102.11
 
 430,000 – 435,000 MHzb
 435,000 – 438,000 MHz
@@ -499,31 +534,37 @@ ERP.
 
 per collegamenti di radioamatori via satellite:
 1. dei titolari di una concessione per radioamatore CEPT o di una concessione per radioamatori 1 o 2:
+7,000 – 7,100 MHz
+7,100 – 7,200 MHzb, e
+14,000 – 14,250 MHz
+18,068 – 18,168 MHz
+21,000 – 21,450 MHz
+24,890 – 24,990 MHz
+28,000 – 29,700 MHz
+144,000 – 146,000 MHz
+
+10,450 – 10,500 GHzb
+24,000 – 24,050 GHz
+47,000 – 47,200 GHz
+75,500 – 76,000 GHzd
+76,000 – 77,500 GHzb
+77,500 – 78,000 GHz
+78,000 – 81,000 GHzb
+134,000 – 136,000 GHz
+7
+
+784.102.11
 
 2.
 
-7,000 – 7,100 MHz
-10,450 – 10,500 GHzb
-7,100 – 7,200 MHzb, e
-24,000 – 24,050 GHz
-14,000 – 14,250 MHz
-47,000 – 47,200 GHz
-18,068 – 18,168 MHz
-75,500 – 76,000 GHzd
-21,000 – 21,450 MHz
-76,000 – 77,500 GHzb
-24,890 – 24,990 MHz
-77,500 – 78,000 GHz
-28,000 – 29,700 MHz
-78,000 – 81,000 GHzb
-144,000 – 146,000 MHz
-134,000 – 136,000 GHz
-136,000 – 141,000 GHzb
+Telecomunicazioni
+
 435,000 – 438,000 MHzb
+136,000 – 141,000 GHzb
 1,260 – 1,270 GHzb, f
 241,000 – 248,000 GHzb
-2,400 – 2,450 GHzc
 248,000 – 250,000 GHz
+2,400 – 2,450 GHzc
 5,650 – 5,670 GHzc, f
 dei titolari di una concessione per radioamatori 3:
 144,000 – 146,000 MHz
@@ -535,8 +576,6 @@ e
 f
 
 Art. 8
-
-784.102.11
 
 435,000 – 438,000 MHzb
 
@@ -556,13 +595,6 @@ Aggiunte all’indicativo di chiamata
 stre o di un aeromobile, di un battello della navigazione interna, di una nave, o in
 altro luogo, il concessionario può completare il suo indicativo di chiamata con una
 delle seguenti aggiunte:
-
-7
-
-784.102.11
-
-Telecomunicazioni
-
 Ubicazione
 
 Aggiunta per radiotelefonia
@@ -593,7 +625,17 @@ se sono separate dall’indicativo di chiamata con un trattino o una barra.
 3 Se esercita il suo impianto di radiocomunicazione nel Principato del Liechtenstein,
 
 il concessionario deve anteporre al suo indicativo di chiamata l’aggiunta «HB0/»
-(HB zero barra).28
+(HB zero barra).33
+
+33
+
+8
+
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+
+Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
+
+784.102.11
 
 Sezione 4:
 Concessione per le prove di impianti di radiocomunicazione
@@ -613,7 +655,7 @@ gli ingegneri SPF, SUP o STS diplomati in elettrotecnica;
 b.
 
 gli ingegneri elettrotecnici iscritti nei registri A o B della Fondazione dei
-registri svizzeri degli ingegneri, degli architetti e dei tecnici29;
+registri svizzeri degli ingegneri, degli architetti e dei tecnici34;
 
 c.
 
@@ -622,7 +664,7 @@ i fisici diplomati di un’università o di un politecnico svizzero.
 3 L’Ufficio federale delle comunicazioni (Ufficio) può riconoscere di volta in volta
 
 come dirigenti tecnici persone che hanno acquisito una formazione equivalente o che
-dispongono delle qualifiche necessarie per eseguire le prove d’impianti.30
+dispongono delle qualifiche necessarie per eseguire le prove d’impianti.35
 
 Sezione 5: Concessione per le radiocomunicazioni ad uso generale
 Art. 10
@@ -632,45 +674,51 @@ Bande di frequenze
 1 Alle radiocomunicazioni ad uso generale sono attribuite le frequenze nella banda di
 
 27 MHz.
-2 ...31
-28
-29
-30
-
-8
-
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-Fondazione dei registri svizzeri degli ingegneri, degli architetti e dei tecnici,
-Weinbergstrasse 47, 8006 Zurigo.
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 gen. 2005 (RU 2005 687).
-
-Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
+2 ...36
 
 Art. 11
-
-784.102.11
 
 Utilizzazione di impianti di radiocomunicazione
 
 1 Nella gamma dei 27 Mhz il concessionario può utilizzare gli impianti di radio-
 
 comunicazione, muniti di un collegamento di serie per le antenne esterne, con un
-qualsiasi tipo di antenna adatto alla gamma delle frequenze.32
-2 ...33
+qualsiasi tipo di antenna adatto alla gamma delle frequenze.37
+2 ...38
 3 Il concessionario non può utilizzare nessun apparecchio per aumentare la potenza
 
 d’emissione dell’antenna.
 4 Egli non può utilizzare gli impianti di radiocomunicazione per trasmettere musica
 
 o programmi radiofonici.
+
+34
+35
+36
+37
+38
+
+Fondazione dei registri svizzeri degli ingegneri, degli architetti e dei tecnici,
+Weinbergstrasse 47, 8006 Zurigo.
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 gen. 2005 (RU 2005 687).
+Abrogato dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1090).
+Abrogato dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
+
+9
+
+784.102.11
+
+Telecomunicazioni
+
 5 Quando è installato o esercitato un impianto di radiocomunicazione, il concessio-
 
 nario e i terzi autorizzati in virtù dell’articolo 19 OGC devono portare con sé l’atto
-di concessione o un attestato rilasciato dall’autorità concedente.34
+di concessione o un attestato rilasciato dall’autorità concedente.39
 
 Capitolo 3: Esami per operatori delle radiocomunicazioni
 Sezione 1: Disposizioni generali
-Art. 1235
+Art. 1240
 
 Categorie di certificati
 
@@ -709,25 +757,7 @@ capoverso 1 lettere a, b, c e d.
 2 La domanda di esonero parziale dagli esami deve essere corredata dei certificati
 
 richiesti.
-
-31
-32
-33
-34
-35
-
-Abrogato dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1090).
-Abrogato dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3392).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
-
-9
-
-784.102.11
-Art. 1436
-
-Telecomunicazioni
+Art. 1441
 
 Condizioni di ammissione
 
@@ -741,11 +771,27 @@ Svolgimento degli esami
 
 1 Gli esami si svolgono nella lingua ufficiale scelta dal candidato.
 2 Il luogo e l’ora degli esami sono stabiliti dagli esaminatori.
+
+39
+40
+41
+
+10
+
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3392).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 602).
+
+Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
+
+784.102.11
+
 3 Gli apparecchi o i simulatori necessari per effettuare gli esami pratici dei certificati
 
 di capacità di cui all’articolo 12 capoverso 1 lettere b, c sono messi a disposizione
 dai candidati stessi. Il tipo di apparecchio o di simulatore va indicato con precisione
-nell’iscrizione.37
+nell’iscrizione.42
 4 Gli esami non sono pubblici.
 
 Art. 16
@@ -776,46 +822,45 @@ Art. 19
 Certificato di capacità
 
 I candidati che superano l’esame ricevono un certificato di capacità.
-Art. 2038
+Art. 2043
 
 Riscossione delle tasse
 
 1 Per ogni esame sono riscosse una tassa di base e una tassa per materia. Le tasse
 
 devono essere versate all’Ufficio al più tardi 8 giorni prima dell’esame.
-36
-37
-38
-
-10
-
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 602).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-
-Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
-
-784.102.11
-
 2 I candidati che non si presentano all’esame devono pagare la tassa di base se non
 
 comunicano per iscritto di ritirarsi al più tardi 8 giorni prima dell’esame.
 3 I candidati esclusi dall’esame o che si ritirano durante lo stesso non hanno diritto
 
-alla restituzione delle tasse.39
+alla restituzione delle tasse.44
 
-Sezione 2: ...40
+42
+43
+44
+
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+Introdotto dal n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3392).
+
+11
+
+784.102.11
+
+Telecomunicazioni
+
+Sezione 2: ...45
 Art. 21
 
 Sezione 3:
 Certificato limitato per la navigazione da diporto
-(Short Range Certificate)41
+(Short Range Certificate)46
 Art. 22
 
 Esame pratico
 
-1 L’esame dura 30 minuti.42 I candidati devono dimostrare di possedere conoscenze
+1 L’esame dura 30 minuti.47 I candidati devono dimostrare di possedere conoscenze
 
 approfondite nell’utilizzazione:
 a.
@@ -833,44 +878,58 @@ dei seguenti sottosistemi GMDSS:
 2. radiofaro di localizzazione delle zone di emergenza EPIRBs (Emergency Position Identification Radio Beacons);
 3. trasponditore radar di ricerca e di salvataggio SART (Search and
 Rescue Transponder);
-4.43 impianti di radiocomunicazione via satellite.
+4.48 impianti di radiocomunicazione via satellite.
 
 2 Se l’esame avviene nel quadro di un corso di formazione, gli istruttori possono
 essere chiamati ad assistere all’esame. Essi hanno la possibilità di esprimere un
 giudizio sul candidato; in caso di divergenze è determinante soltanto la valutazione
 degli esaminatori.
 
-39
-40
-41
-42
-43
+Art. 23
 
-Introdotto dal n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3392).
+Esame teorico
+
+L’esame comprende prove scritte nelle seguenti materie:49
+a.50 Regolamenti e disposizioni (durata 30 minuti):51
+1.52 le disposizioni di base del Regolamento delle radiocomunicazioni del
+21 dicembre 195953, comprese le appendici e le risoluzioni, in particolar modo le prescrizioni concernenti il traffico radiotelefonico per navi
+e le nuove disposizioni relative al sistema mondiale di soccorso e sicurezza in mare (GMDSS);
+45
+46
+47
+48
+49
+50
+51
+52
+53
+
+12
+
 Abrogata dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1090).
 Introdotto dal n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+RS 0.784.403
 
-11
+Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
+
+2.
+3.
+4.
 
 784.102.11
-Art. 23
 
-Telecomunicazioni
-
-Esame teorico
-
-L’esame comprende prove scritte nelle seguenti materie:44
-a.45 Regolamenti e disposizioni (durata 30 minuti):46
-1.47 le disposizioni di base del Regolamento delle radiocomunicazioni del
-21 dicembre 195948, comprese le appendici e le risoluzioni, in particolar modo le prescrizioni concernenti il traffico radiotelefonico per navi
-e le nuove disposizioni relative al sistema mondiale di soccorso e sicurezza in mare (GMDSS);
-2. le disposizioni della Convenzione internazionale del 1° novembre
-197449 per la salvaguardia della vita umana in mare SOLAS (Safety of
+le disposizioni della Convenzione internazionale del 1° novembre
+197454 per la salvaguardia della vita umana in mare SOLAS (Safety of
 Life at Sea), nella misura in cui concernono le radiocomunicazioni;
-3. le disposizioni dell’OGC e della presente ordinanza;
-4. altre disposizioni relative allo scambio generale di messaggi.
+le disposizioni dell’OGC e della presente ordinanza;
+altre disposizioni relative allo scambio generale di messaggi.
+
 b.
 
 Procedura GMDSS, stabilimento della comunicazione e svolgimento del
@@ -880,7 +939,7 @@ secondo le attuali disposizioni e la procedura GMDSS;
 2. operazioni di ricerca e di salvataggio SAR (Search and Rescue);
 3. procedura di chiamata e svolgimento del traffico in radiotelefonia su
 OUC con controller DSC;
-4. ...50
+4. ...55
 
 c.
 
@@ -900,38 +959,22 @@ I titolari del certificato limitato di radiotelefonista del servizio mobile mari
 (valido a bordo di panfili) non devono sostenere l’esame nella materia «Regolamenti
 e disposizioni» in virtù dell’articolo 23 lettera a.
 
-44
-45
-46
-47
-48
-49
-50
-
-12
-
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-RS 0.784.403
-RS 0.747.363.33
-Abrogato dal n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-
-Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
-
-784.102.11
-
 Sezione 4:
 Certificato generale per la navigazione da diporto
-(Long Range Certificate)51
-Art. 2552
+(Long Range Certificate)56
+Art. 2557
 
 Esame pratico
 
 1 L’esame dura 40 minuti. I candidati devono dimostrare di possedere conoscenze
 
 approfondite nell’utilizzazione:
+
+54
+55
+56
+57
+
 a.
 
 di un posto di radiotelefonia OUC con DSC;
@@ -939,6 +982,17 @@ di un posto di radiotelefonia OUC con DSC;
 b.
 
 di un posto di radiotelefonia a onde ettometriche/corte con DSC;
+
+RS 0.747.363.33
+Abrogato dal n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+
+13
+
+784.102.11
+
+Telecomunicazioni
 
 c.
 
@@ -954,26 +1008,26 @@ di impianti di radiocomunicazione via satellite.
 
 essere chiamati ad assistere all’esame. Essi hanno la possibilità di esprimere un giudizio sul candidato; in caso di divergenze è determinante soltanto la valutazione
 degli esaminatori.
-Art. 2653
+Art. 2658
 
 Esame teorico
 
 L’esame comprende prove scritte nelle seguenti materie:
 
-51
-52
-53
-54
-55
+58
+59
+60
+
+14
 
 a.
 
 Regolamenti e disposizioni (durata 30 minuti):
 1. le disposizioni di base del Regolamento delle radiocomunicazioni del
-21 dicembre 195954, comprese le appendici e le risoluzioni, in particolar modo le prescrizioni concernenti il traffico radiotelefonico per navi
+21 dicembre 195959, comprese le appendici e le risoluzioni, in particolar modo le prescrizioni concernenti il traffico radiotelefonico per navi
 e le nuove disposizioni relative al sistema mondiale di soccorso e sicurezza in mare (GMDSS);
 2. le disposizioni della Convenzione internazionale del 1° novembre
-197455 per la salvaguardia della vita umana in mare (SOLAS; Safety of
+197460 per la salvaguardia della vita umana in mare (SOLAS; Safety of
 Life at Sea), qualora riguardino le radiocomunicazioni;
 3. le disposizioni dell’OGC e della presente ordinanza;
 4. altre disposizioni relative allo scambio generale di messaggi.
@@ -984,31 +1038,13 @@ Procedura GMDSS, stabilimento della comunicazione e svolgimento del
 traffico (durata 30 minuti):
 1. procedura da seguire in casi di emergenza, di urgenza e di sicurezza
 secondo le attuali disposizioni e la procedura GMDSS;
-
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-RS 0.784.403
-RS 0.747.363.33
-
-13
-
-784.102.11
-
-Telecomunicazioni
-
-2.
-3.
-
-operazioni di ricerca e di salvataggio SAR (Search and Rescue);
-procedura di chiamata e svolgimento del traffico in radiotelefonia su
+2. operazioni di ricerca e di salvataggio SAR (Search and Rescue);
+3. procedura di chiamata e svolgimento del traffico in radiotelefonia su
 OUC con controller DSC;
-procedura di chiamata e svolgimento del traffico in radiotelefonia su
+4. procedura di chiamata e svolgimento del traffico in radiotelefonia su
 onde ettometriche e onde corte con controller DSC;
-servizio mobile marittimo via satellite.
+5. servizio mobile marittimo via satellite.
 
-4.
-5.
 c.
 
 Trasmissione e ricezione di messaggi GMDSS (durata 30 minuti):
@@ -1018,15 +1054,22 @@ o italiana entro 15 minuti;
 2. ricezione più precisa possibile di messaggi di emergenza, di urgenza e
 di sicurezza in inglese e traduzione successiva senza mezzi ausiliari in
 tedesco, francese o italiano entro 15 minuti.
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+RS 0.784.403
+RS 0.747.363.33
+
+Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
 
 Art. 27
+
+784.102.11
 
 Esonero da determinati esami
 
 I titolari del certificato limitato di radiotelefonista del servizio mobile marittimo
 (valido a bordo di panfili) non devono sostenere l’esame nella materia «Regolamenti
 e disposizioni» in virtù dell’articolo 26 lettera a.
-Art. 2856
+Art. 2861
 
 Esame complementare
 
@@ -1057,35 +1100,41 @@ sul servizio mobile marittimo via satellite.
 2bis I titolari del certificato limitato per la navigazione da diporto (Short Range
 
 Certificate) devono sostenere soltanto un esame complementare giusta il capoverso 2
-e un esame giusta l’articolo 26 lettera b.57
+e un esame giusta l’articolo 26 lettera b.62
 3 Se l’esame avviene nel quadro di un corso di formazione, gli istruttori possono
 essere chiamati ad assistere all’esame. Essi hanno la possibilità di esprimere un giudizio sul candidato; in caso di divergenze è determinante soltanto la valutazione
 degli esaminatori.
 
-56
-57
-
-14
-
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
-Introdotto dal n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
-
-Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
-
-784.102.11
-
 Sezione 5:
 Certificato di radiotelefonista OUC per le radiocomunicazioni
 della navigazione interna
-Art. 2958
+Art. 2963
 
 Esame
 
 1 L’esame si svolge in forma scritta e dura 50 minuti.
 2 Oggetto d’esame è il Manuale sulle radiocomunicazioni della navigazione interna
 
-(compresi gli allegati)59 pubblicato dalla Commissione del Danubio e dalla Commissione centrale per la navigazione sul Reno; esso verte in particolare sui seguenti
+(compresi gli allegati)64 pubblicato dalla Commissione del Danubio e dalla Commissione centrale per la navigazione sul Reno; esso verte in particolare sui seguenti
 campi:
+
+61
+62
+63
+64
+
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
+Introdotto dal n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
+Ottenibile presso Binnenschiffahrts-Verlag G.m.b. H., Dammstrasse 15-17, D-47119
+Duisburg (Ruhrort).
+
+15
+
+784.102.11
+
+Telecomunicazioni
+
 a.
 
 conoscenze di base e caratteristiche fondamentali del servizio di radiotelefono nelle vie di navigazione interna;
@@ -1099,29 +1148,29 @@ c.
 svolgimento di conversazioni radio, inclusi i casi di soccorso, di emergenza
 e di sicurezza.
 
-Art. 3060
+Art. 3065
 
 Sezione 6:
 Certificato di capacità per radioamatori e per radioamatori
-principianti 61
-Art. 3162
+principianti 66
+Art. 3167
 
 Esame
 
 1 L’esame comprende prove scritte nelle seguenti materie:
 
-58
-59
-60
-61
-62
-63
+65
+66
+67
+68
+
+16
 
 a.
 
 prescrizioni concernenti le radiocomunicazioni dei radioamatori nei seguenti
 settori (durata 20 minuti):
-1. Regolamento delle radiocomunicazioni del 21 dicembre 195963;
+1. Regolamento delle radiocomunicazioni del 21 dicembre 195968;
 2. OGC;
 3. la presente ordinanza.
 
@@ -1131,38 +1180,6 @@ basi dell’elettrotecnica e della radiotecnica (durata 75 minuti):
 1. elettricità, magnetismo e teoria delle radiocomunicazioni:
 – conduttività elettrica,
 – sorgenti di tensione,
-
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
-Ottenibile presso Binnenschiffahrts-Verlag G.m.b. H., Dammstrasse 15-17, D-47119
-Duisburg (Ruhrort).
-Abrogato dal n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
-RS 0.784.403
-
-15
-
-784.102.11
-
-2.
-
-3.
-
-4.
-
-5.
-
-6.
-
-7.
-8.
-
-9.
-
-16
-
-Telecomunicazioni
-
 – campo elettrico,
 – campo magnetico,
 – campo elettromagnetico,
@@ -1170,16 +1187,28 @@ Telecomunicazioni
 – segnali non sinusoidali,
 – segnali modulati,
 – calcolo della potenza del trasmettitore e del rapporto;
-componenti:
+2. componenti:
 – resistori,
 – condensatori,
 – bobine,
 – trasformatori,
 – diodi,
 – transistori,
-– perdite termiche, tubi elettronici (emissione), circuito digitale
+
+Abrogato dal n. I dell’O dell’UFCOM del 20 giu. 2002 (RU 2002 2122).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
+RS 0.784.403
+
+Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
+
+784.102.11
+
+–
+
+perdite termiche, tubi elettronici (emissione), circuito digitale
 semplice;
-circuiti:
+3. circuiti:
 – combinazione di componenti,
 – filtri,
 – apparecchi di alimentazione,
@@ -1187,31 +1216,26 @@ circuiti:
 – demodulatori,
 – oscillatori,
 – Phase Locked Loop (PLL);
-ricevitori:
+4. ricevitori:
 – tipi di ricevitori,
 – diagrammi a blocchi,
 – funzione dei singoli stadi,
 – caratteristiche dei ricevitori;
-trasmettitori:
+5. trasmettitori:
 – tipi di trasmettitori,
 – diagrammi a blocchi,
 – funzione dei singoli stadi,
 – caratteristiche dei trasmettitori;
-antenne e linee d’antenna:
+6. antenne e linee d’antenna:
 – tipi di antenne,
 – caratteristiche delle antenne,
 – linee d’antenna e adattamento;
-propagazione delle onde;
-tecnica di misura:
+7. propagazione delle onde;
+8. tecnica di misura:
 – dispositivo di misura e influsso della forma dei segnali sulla misura,
 – apparecchi di misura;
-disturbi e protezione contro i disturbi:
+9. disturbi e protezione contro i disturbi:
 – disturbi negli apparecchi elettrici,
-
-Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
-
-784.102.11
-
 – fonte dei disturbi,
 – misure correttive;
 10. protezione contro le tensioni elettriche, protezione delle persone.
@@ -1223,11 +1247,18 @@ in maniera tale che sia possibile rispondervi mediante un ragionamento logico; i
 candidato può così provare di conoscere la materia. Verranno inoltre posti semplici
 problemi aritmetici tratti dalle basi dell’elettrotecnica e della radiotecnica (durata
 75 minuti).
+
+17
+
+784.102.11
+
+Telecomunicazioni
+
 3 I titolari di un certificato per radioamatori principianti che desiderano ottenere il
 certificato di capacità per radioamatori devono sostenere un esame nella materia
 «Basi dell’elettrotecnica e della radiotecnica» conformemente all’articolo 31 lettera b.
 
-Art. 32 e 3364
+Art. 32 e 3369
 Art. 34
 
 Esonero parziale dall’esame
@@ -1246,7 +1277,7 @@ i fisici diplomati di un’università svizzera;
 c.
 
 gli ingegneri elettrotecnici iscritti nei registri A o B della Fondazione dei
-registri svizzeri degli ingegneri, degli architetti e dei tecnici65;
+registri svizzeri degli ingegneri, degli architetti e dei tecnici70;
 
 d.
 
@@ -1262,15 +1293,22 @@ f.
 
 gli elettronici diplomati in audio e video che hanno superato l’esame professionale superiore;
 
-g.66 i titolari del certificato generale di radiooperatore del servizio mobile marittimo;
-h.67 i titolari del certificato di radiotelegrafista del servizio di radiotrasmissione
+g.71 i titolari del certificato generale di radiooperatore del servizio mobile marittimo;
+h.72 i titolari del certificato di radiotelegrafista del servizio di radiotrasmissione
 della navigazione aerea.
-2 e 3 ...68
-64
-65
-66
-67
-68
+2 e 3 ...73
+
+Capitolo 4: Entrata in vigore
+Art. 35
+La presente ordinanza entra in vigore il 1° gennaio 1998.
+
+69
+70
+71
+72
+73
+
+18
 
 Abrogati dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
 Fondazione dei registri svizzeri degli ingegneri, degli architetti e dei tecnici,
@@ -1279,30 +1317,18 @@ Introdotta dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
 Introdotta dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
 Abrogati dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5197).
 
-17
-
-784.102.11
-
-Capitolo 4: Entrata in vigore
-Art. 35
-La presente ordinanza entra in vigore il 1° gennaio 1998.
-
-18
-
-Telecomunicazioni
-
 Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
 
 784.102.11
 
-Allegato69
+Allegato74
 (art. 1)
 
-Piano nazionale di attribuzione delle frequenze70
+Piano nazionale di attribuzione delle frequenze75
 
-69
+74
 
-70
+75
 
 Il piano nazionale di attribuzione delle frequenze (all.) non è pubblicato nella RU.
 È ottenibile presso l’Ufficio federale delle comunicazioni, Zukunftstrasse 44,
