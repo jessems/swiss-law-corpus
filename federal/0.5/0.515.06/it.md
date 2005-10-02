@@ -4,8 +4,8 @@ sr: "0.515.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888"
 title: "Convenzione del 10 dicembre 1976 sul divieto dell'uso di tecnica di modifica dell'ambiente a fini militari e ad ogni altro scopo ostile (con All. e Acc. interpretativi)"
 lang: "it"
-version: "2004-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20040220/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20040220-it-pdf-a.pdf"
+version: "2005-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20051003/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20051003-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 18 marzo 19882
 Istrumento d’adesione depositato dalla Svizzera il 5 agosto 1988
 Entrata in vigore per la Svizzera il 5 agosto 1988
 
-(Stato 22 giugno 2004)
+(Stato 15 novembre 2005)
 
 Gli Stati parti della presente Convenzione,
 guidati dall’interesse del rafforzamento della pace e desiderosi di contribuire ad arrestare la corsa agli armamenti, a realizzare un disarmo generale e completo sotto un
@@ -78,12 +78,15 @@ tale utilizzazione.
 2. Gli Stati parti della presente Convenzione si impegnano a facilitare uno scambio,
 il più completo possibile, di informazioni scientifiche e tecniche sull’utilizzazione di
 tecniche di modifica dell’ambiente a fini pacifici ed hanno diritto a partecipare a tale
-scambio. Gli Stati parti che sono in grado di farlo dovranno contribuire, a titolo individuale od unitamente ad altri Stati od organizzazioni internazionali, ad una
-cooperazione internazionale economica e scientifica al fine della protezione, del miglioramento e dell’utilizzazione pacifica dell’ambiente, tenuto debito conto delle
+scambio. Gli Stati parti che sono in grado di farlo dovranno contribuire, a titolo
+individuale od unitamente ad altri Stati od organizzazioni internazionali, ad una
+cooperazione internazionale economica e scientifica al fine della protezione, del
+miglioramento e dell’utilizzazione pacifica dell’ambiente, tenuto debito conto delle
 necessità delle regioni del mondo in via di sviluppo.
 Art. IV
 Ogni Stato parte della presente Convenzione si impegna ad adottare tutte le misure
-che riterrà opportune conformemente alle proprie procedure costituzionali per vietare e prevenire ogni attività in contrasto con le disposizioni della presente Convenzione in tutti i luoghi che si trovino sotto la propria giurisdizione e il proprio controllo.
+che riterrà opportune conformemente alle proprie procedure costituzionali per vietare e prevenire ogni attività in contrasto con le disposizioni della presente Convenzione in tutti i luoghi che si trovino sotto la propria giurisdizione e il proprio
+controllo.
 Art. V
 1. Gli Stati parti della presente Convenzione si impegnano a consultarsi reciprocamente ed a collaborare fra di loro per risolvere tutti i problemi che potrebbero sorgere relativamente agli obiettivi della presente Convenzione od all’applicazione
 delle sue disposizioni. Le attività di consultazione e di collaborazione previste dal
@@ -121,7 +124,8 @@ Art. VI
 1. Ogni Stato parte della presente Convenzione può proporre degli emendamenti
 alla Convenzione. Il testo di ogni emendamento proposto sarà sottoposto al Depositario che lo comunicherà senza indugio a tutti gli Stati parti.
 2. Un emendamento entrerà in vigore nei confronti di tutti gli Stati parti della presente Convenzione che l’avranno accettato, a partire dal deposito, presso il Depositario, degli strumenti di accettazione da parte di una maggioranza degli Stati parti. In
-seguito, esso entrerà in vigore nei confronti di ogni altro Stato parte alla data del deposito del suo strumento di accettazione.
+seguito, esso entrerà in vigore nei confronti di ogni altro Stato parte alla data del
+deposito del suo strumento di accettazione.
 Art. VII
 La presente Convenzione ha una durata illimitata.
 
@@ -193,7 +197,8 @@ Convenzione, dallo Stato parte che richiede la convocazione del comitato.
 2. I lavori del comitato consultivo di esperti saranno organizzati in modo da permettergli di svolgere le funzioni di cui al paragrafo 1 del presente allegato. Il comitato prenderà le decisioni su questioni procedurali relative all’organizzazione dei
 suoi lavori se possibile all’unanimità, ma, in caso contrario, alla maggioranza dei
 suoi membri presenti e votanti. Non si procederà a votazioni su questioni di merito.
-3. Il Depositario o il suo rappresentante eserciterà le funzioni di Presidente del comitato.
+3. Il Depositario o il suo rappresentante eserciterà le funzioni di Presidente del
+comitato.
 4. Ogni esperto può essere assistito al momento delle sedute da uno o più consulenti.
 5. Ogni esperto avrà il diritto, per il tramite del presidente, di chiedere agli Stati ed
 alle Organizzazioni internazionali le informazioni e l’assistenza che riterrà auspicabili per permettere al comitato di svolgere il proprio compito.
@@ -261,7 +266,7 @@ dell’inizio della conferenza.
 
 Prevenzione della guerra
 
-Campo d'applicazione della convenzione il 20 febbraio 2004
+Campo d’applicazione il 3 ottobre 2005
 Stati partecipanti
 
 Ratifica
@@ -285,6 +290,9 @@ Bulgaria
 Canada
 Capo Verde
 Cile
+Cina
+Hong Kong
+Macao
 Cipro
 Corea (Nord)
 Corea (Sud)*
@@ -302,12 +310,11 @@ Guatemala*
 India
 Irlanda
 Italia
+Kazakistan
 Kuwait*
 Laos
 Lituania
 Malawi
-Maurizio
-Mongolia
 
 22 ottobre
 19 dicembre
@@ -325,6 +332,9 @@ Mongolia
 11 giugno
 3 ottobre
 26 aprile
+8 giugno
+8 giugno
+8 giugno
 12 aprile
 8 novembre
 2 dicembre
@@ -342,12 +352,11 @@ Mongolia
 15 dicembre
 16 dicembre
 27 novembre
+25 aprile
 2 gennaio
 5 ottobre
 16 aprile
 5 ottobre
-9 dicembre
-19 maggio
 
 8
 
@@ -369,6 +378,9 @@ Entrata in vigore
 1981
 1979 A
 1994 A
+2005 A
+2005 A
+2005 A
 1978
 1984 A
 1986 A
@@ -386,12 +398,11 @@ Entrata in vigore
 1978
 1982
 1981
+2005 A
 1980 A
 1978
 2002 A
 1978 A
-1992 A
-1978
 
 22 ottobre
 19 dicembre
@@ -409,6 +420,9 @@ Entrata in vigore
 11 giugno
 3 ottobre
 26 aprile
+8 giugno
+8 giugno
+8 giugno
 5 ottobre
 8 novembre
 2 dicembre
@@ -426,11 +440,10 @@ Entrata in vigore
 15 dicembre
 16 dicembre
 27 novembre
+25 aprile
 2 gennaio
 5 ottobre
 16 aprile
-5 ottobre
-9 dicembre
 5 ottobre
 
 1985
@@ -449,6 +462,9 @@ Entrata in vigore
 1981
 1979
 1994
+2005
+2005
+2005
 1978
 1984
 1986
@@ -466,11 +482,10 @@ Entrata in vigore
 1978
 1982
 1981
+2005
 1980
 1978
 2002
-1978
-1992
 1978
 
 0.515.06
@@ -485,87 +500,73 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Niger
-17 febbraio
-Norvegia
-15 febbraio
-Nuova Zelanda*
-7 settembre
-Isole Cook
-7 settembre
-Niue
-7 settembre
-Paesi Bassi*
-15 aprile
-Antille olandesi
-15 aprile
-Aruba
-1° gennaio
-Pakistan
-27 febbraio
-Panama
-13 maggio
-Papua Nuova Guinea
-28 ottobre
-Polonia
-8 giugno
-Regno Unito
-16 maggio
-Akrotiri e Dhekelia
-16 maggio
-Anguilla
-16 maggio
-Antigua e Barbuda
-16 maggio
-Brunei
-16 maggio
-San Cristoforo e Nevis
-(Saint-Kitts e Nevis)
-16 maggio
-San Vincenzo
-16 maggio
-Santa-Lucia
-16 maggio
-Territori sotto la sovranità
-territoriale del Regno Unito
-16 maggio
-Repubblica Ceca
-22 febbraio
-Romania
-6 maggio
-Russia
-30 maggio
-Saint Vincent e Grenadine
-27 aprile
-Salomone, Isole
-19 giugno
-Slovacchia
-28 maggio
-Spagna
-19 luglio
-Sri Lanka
-25 aprile
-Stati Uniti
-17 gennaio
-Svezia
-27 aprile
-Svizzera*
-5 agosto
-São Tomé e Príncipe
-5 ottobre
-Tagikistan
-12 ottobre
-Tunisia
-11 maggio
-Ucraina
-13 giugno
-Ungheria
-19 aprile
-Uruguay
-16 settembre
-
 Entrata in vigore
 
+Maurizio
+Mongolia
+Niger
+Norvegia
+Nuova Zelanda*
+Isole Cook
+Niue
+Paesi Bassi*
+Antille olandesi
+Aruba
+Pakistan
+Panama
+Papua Nuova Guinea
+Polonia
+Regno Unito
+Akrotiri e Dhekelia
+Anguilla
+Brunei
+San Cristoforo e Nevis
+(Saint-Kitts e Nevis)
+Santa-Lucia
+Territori sotto la sovranità
+territoriale del Regno
+Unito
+Repubblica Ceca
+Romania
+Russia
+Saint Vincent e Grenadine
+Salomone, Isole
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+Stati Uniti
+Svezia
+Svizzera*
+São Tomé e Príncipe
+Tagikistan
+Tunisia
+Ucraina
+Ungheria
+Uruguay
+Uzbekistan
+
+9 dicembre
+19 maggio
+17 febbraio
+15 febbraio
+7 settembre
+7 settembre
+7 settembre
+15 aprile
+15 aprile
+1° gennaio
+27 febbraio
+13 maggio
+28 ottobre
+8 giugno
+16 maggio
+16 maggio
+16 maggio
+16 maggio
+
+1992 A
+1978
 1993 A
 1979
 1984 A
@@ -582,8 +583,9 @@ Entrata in vigore
 1978 A
 1978 A
 1978 A
-1978 A
 
+9 dicembre
+5 ottobre
 17 febbraio
 15 febbraio
 7 settembre
@@ -600,8 +602,9 @@ Entrata in vigore
 5 ottobre
 5 ottobre
 5 ottobre
-5 ottobre
 
+1992
+1978
 1993
 1979
 1984
@@ -618,19 +621,39 @@ Entrata in vigore
 1978
 1978
 1978
-1978
 
-1978 A
+16 maggio
+16 maggio
+
 1978 A
 1978 A
 
 5 ottobre
 5 ottobre
-5 ottobre
 
 1978
 1978
-1978
+
+16 maggio
+22 febbraio
+6 maggio
+30 maggio
+27 aprile
+19 giugno
+28 maggio
+20 aprile
+19 luglio
+25 aprile
+17 gennaio
+27 aprile
+5 agosto
+5 ottobre
+12 ottobre
+11 maggio
+13 giugno
+19 aprile
+16 settembre
+26 maggio
 
 1978 A
 1993 S
@@ -639,6 +662,7 @@ Entrata in vigore
 1999 S
 1981 S
 1993 S
+2005 A
 1978
 1978
 1980
@@ -650,6 +674,7 @@ Entrata in vigore
 1978
 1978
 1993 A
+1993 A
 
 5 ottobre
 1° gennaio
@@ -658,6 +683,7 @@ Entrata in vigore
 27 ottobre
 7 luglio
 1° gennaio
+20 aprile
 5 ottobre
 5 ottobre
 17 gennaio
@@ -669,6 +695,7 @@ Entrata in vigore
 5 ottobre
 5 ottobre
 16 settembre
+26 maggio
 
 1978
 1993
@@ -677,6 +704,7 @@ Entrata in vigore
 1979
 1978
 1993
+2005
 1978
 1978
 1980
@@ -688,7 +716,7 @@ Entrata in vigore
 1978
 1978
 1993
-
+1993
 9
 
 0.515.06
@@ -702,11 +730,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Uzbekistan
 Vietnam
 Yemen
 
-26 maggio
 26 agosto
 12 giugno
 
@@ -714,15 +740,12 @@ Yemen
 
 Entrata in vigore
 
-1993 A
 1980 A
 1979 A
 
-26 maggio
 26 agosto
 12 giugno
 
-1993
 1980
 1979
 
