@@ -4,8 +4,8 @@ sr: "0.515.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888"
 title: "Übereinkommen vom 10. Dezember 1976 über das Verbot der militärischen oder einer sonstigen feindseligen Nutzung umweltverändernder Techniken (mit Anhang und Absprachen)"
 lang: "de"
-version: "2004-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20040220/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20040220-de-pdf-a.pdf"
+version: "2005-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20051003/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20051003-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 19882
 Schweizerische Beitrittsurkunde hinterlegt am 5. August 1988
 In Kraft getreten für die Schweiz am 5. August 1988
 
-(Stand am 22. Juni 2004)
+(Stand am 15. November 2005)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bestreben, den Frieden zu festigen, und vom Wunsch geleitet, einen Beitrag zur
@@ -82,7 +82,7 @@ Jeder Vertragsstaat verpflichtet sich, alle ihm erforderlich erscheinenden Massn
 seiner Hoheitsgewalt oder Kontrolle unterstehenden Ort jede Tätigkeit zu verbieten
 und zu verhindern, welche die Bestimmungen dieses Übereinkommens verletzt.
 Art. V
-1. Die Vertragsstaaten verpflichten sich zu gegenseitiger Konsultation und Zusammenarbeit bei der Lösung aller Probleme, die sich in bezug auf die Ziele des Übereinkommens oder bei der Anwendung seiner Bestimmungen ergeben können. Konsultation und Zusammenarbeit aufgrund dieses Artikels können auch durch
+1. Die Vertragsstaaten verpflichten sich zu gegenseitiger Konsultation und Zusammenarbeit bei der Lösung aller Probleme, die sich in Bezug auf die Ziele des Übereinkommens oder bei der Anwendung seiner Bestimmungen ergeben können. Konsultation und Zusammenarbeit aufgrund dieses Artikels können auch durch
 geeignete internationale Verfahren im Rahmen der Vereinten Nationen und im
 Einklang mit ihrer Charta erfolgen. Zu diesen internationalen Verfahren kann die
 
@@ -201,10 +201,10 @@ wünschenswert erscheinende Information und Hilfe anzufordern.
 Absprachen
 Absprache zu Art. I
 Der Ausschuss geht davon aus, dass für die Zwecke dieses Übereinkommens die
-Begriffe «weitraumig», «lange andauernd» und «schwerwiegend» wie folgt auszulegen sind:
+Begriffe «weiträumig», «lange andauernd» und «schwerwiegend» wie folgt auszulegen sind:
 a)
 
-«weitraumig»: ein Gebiet von mehreren hundert Quadratkilometern umfassend;
+«weiträumig»: ein Gebiet von mehreren hundert Quadratkilometern umfassend;
 
 b)
 
@@ -253,12 +253,15 @@ geprüft werden kann. Es wird ferner davon ausgegangen, dass jeder für eine der
 
 Kriegsverhütung
 
-Geltungsbereich des Übereinkommens am 20. Februar 2004
+Geltungsbereich am 3. Oktober 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
 
 Afghanistan
 Ägypten
@@ -274,6 +277,9 @@ Benin
 Brasilien
 Bulgarien
 Chile
+China
+Hongkong
+Macau
 Costa Rica
 Dänemark
 Deutschland
@@ -289,6 +295,7 @@ Japan
 Jemen
 Kanada
 Kap Verde
+Kasachstan
 Korea (Nord-)
 Korea (Süd-)*
 Kuba
@@ -298,181 +305,159 @@ Litauen
 Malawi
 Mauritius
 Mongolei
-Neuseeland*
-Cook-Inseln
-Niue
 
 22. Oktober
+1985 B
 1. April
-19. Dezember
+1982 B
+19. Dezember 1991 B
 25. Oktober
+1988 N
 20. März
+1987 B
 15. Mai
-7. September
+2002 B
+7. September 1984
 3. Oktober
+1979 B
 7. Juni
+1978
 12. Juli
+1982
 30. Juni
+1986
 12. Oktober
+1984
 31. Mai
+1978
 26. April
+1994 B
+8. Juni
+2005 B
+8. Juni
+2005 B
+8. Juni
+2005 B
 7. Februar
+1996 B
 19. April
+1978
 24. Mai
-9. November
+1983
+9. November 1992 N
 12. Mai
+1978
 22. Juni
+1978
 23. August
+1983 B
 21. März
-15. Dezember
-16. Dezember
-27. November
+1988 B
+15. Dezember 1978
+16. Dezember 1982
+27. November 1981
 9. Juni
+1982 B
 12. Juni
+1979 B
 11. Juni
+1981
 3. Oktober
-8. November
-2. Dezember
+1979 B
+25. April
+2005 B
+8. November 1984 B
+2. Dezember 1986 B
 10. April
+1978
 2. Januar
+1980 B
 5. Oktober
+1978
 16. April
+2002 B
 5. Oktober
-9. Dezember
+1978 B
+9. Dezember 1992 B
 19. Mai
-7. September
-7. September
-7. September
+1978
+
+22. Oktober
+1985
+1. April
+1982
+19. Dezember 1991
+1. November 1981
+20. März
+1987
+15. Mai
+2002
+7. September 1984
+3. Oktober
+1979
+5. Oktober
+1978
+12. Juli
+1982
+30. Juni
+1986
+12. Oktober
+1984
+5. Oktober
+1978
+26. April
+1994
+8. Juni
+2005
+8. Juni
+2005
+8. Juni
+2005
+7. Februar
+1996
+5. Oktober
+1978
+24. Mai
+1983
+3. November 1978
+5. Oktober
+1978
+5. Oktober
+1978
+23. August
+1983
+21. März
+1988
+15. Dezember 1978
+16. Dezember 1982
+27. November 1981
+9. Juni
+1982
+12. Juni
+1979
+11. Juni
+1981
+3. Oktober
+1979
+25. April
+2005
+8. November 1984
+2. Dezember 1986
+5. Oktober
+1978
+2. Januar
+1980
+5. Oktober
+1978
+16. April
+2002
+5. Oktober
+1978
+9. Dezember 1992
+5. Oktober
+1978
 
 8
-
-In-Kraft-Treten
-
-1985 B
-1982 B
-1991 B
-1988 N
-1987 B
-2002 B
-1984
-1979 B
-1978
-1982
-1986
-1984
-1978
-1994 B
-1996 B
-1978
-1983
-1992 N
-1978
-1978
-1983 B
-1988 B
-1978
-1982
-1981
-1982 B
-1979 B
-1981
-1979 B
-1984 B
-1986 B
-1978
-1980 B
-1978
-2002 B
-1978 B
-1992 B
-1978
-1984 B
-1984 B
-1984 B
-
-22. Oktober
-1. April
-19. Dezember
-1. November
-20. März
-15. Mai
-7. September
-3. Oktober
-5. Oktober
-12. Juli
-30. Juni
-12. Oktober
-5. Oktober
-26. April
-7. Februar
-5. Oktober
-24. Mai
-3. November
-5. Oktober
-5. Oktober
-23. August
-21. März
-15. Dezember
-16. Dezember
-27. November
-9. Juni
-12. Juni
-11. Juni
-3. Oktober
-8. November
-2. Dezember
-5. Oktober
-2. Januar
-5. Oktober
-16. April
-5. Oktober
-9. Dezember
-5. Oktober
-7. September
-7. September
-7. September
-
-1985
-1982
-1991
-1981
-1987
-2002
-1984
-1979
-1978
-1982
-1986
-1984
-1978
-1994
-1996
-1978
-1983
-1978
-1978
-1978
-1983
-1988
-1978
-1982
-1981
-1982
-1979
-1981
-1979
-1984
-1986
-1978
-1980
-1978
-2002
-1978
-1992
-1978
-1984
-1984
-1984
 
 0.515.06
 
@@ -483,222 +468,236 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Neuseeland*
+7. September 1984 B
+Cook-Inseln
+7. September 1984 B
+Niue
+7. September 1984 B
 Niederlande*
 15. April
+1983
 Aruba
 1. Januar
+1986
 Niederländische Antillen
 15. April
+1983
 Niger
 17. Februar
+1993 B
 Norwegen
 15. Februar
+1979
 Österreich*
 17. Januar
+1990 B
 Pakistan
 27. Februar
+1986 B
 Panama
 13. Mai
+2003 B
 Papua-Neuguinea
 28. Oktober
+1980 B
 Polen
 8. Juni
+1978
 Rumänien
 6. Mai
+1983
 Russland
 30. Mai
+1978
+St. Vincent und die Grenadinen
+27. April
+1999 N
 Salomoninseln
 19. Juni
-St. Vincent und die Grenadinen 27. April
+1981 N
 São Tomé und Príncipe
 5. Oktober
+1979 B
 Schweden
 27. April
+1984 B
 Schweiz*
 5. August
+1988 B
 Slowakei
 28. Mai
+1993 N
+Slowenien
+20. April
+2005 B
 Spanien
 19. Juli
+1978
 Sri Lanka
 25. April
+1978
 Tadschikistan
 12. Oktober
+1999 B
 Tschechische Republik
 22. Februar
+1993 N
 Tunesien
 11. Mai
+1978
 Ukraine
 13. Juni
+1978
 Ungarn
 19. April
+1978
 Uruguay
-16. September
+16. September 1993 B
 Usbekistan
 26. Mai
+1993 B
 Vereinigte Staaten
 17. Januar
+1980
 Vereinigtes Königreich
 16. Mai
+1978
 Akrotiri und Dhekelia
 16. Mai
+1978 B
 Anguilla
 16. Mai
-Antigua und Barbuda
-16. Mai
+1978 B
 Brunei
 16. Mai
-Gebiete unter territorialer
-Souveränität des
-Vereinigten Königreichs 16. Mai
-St. Christoph und Nevis
+1978 B
+Gebiete unter territorialer Souveränität des Vereinigten
+Königreichs
 16. Mai
-(St. Kitts und Nevis)
+1978 B
+St. Christoph und Nevis (St. Kitts
+und Nevis)
+16. Mai
+1978 B
 St. Lucia
 16. Mai
-St. Vincent
-16. Mai
-Vietnam
-26. August
-Zypern
-12. April
+1978 B
 
 In-Kraft-Treten
 
-1983
-1986
-1983
-1993 B
-1979
-1990 B
-1986 B
-2003 B
-1980 B
-1978
-1983
-1978
-1981 N
-1999 N
-1979 B
-1984 B
-1988 B
-1993 N
-1978
-1978
-1999 B
-1993 N
-1978
-1978
-1978
-1993 B
-1993 B
-1980
-1978
-1978 B
-1978 B
-1978 B
-1978 B
-
+7. September 1984
+7. September 1984
+7. September 1984
 15. April
+1983
 1. Januar
+1986
 15. April
+1983
 17. Februar
+1993
 15. Februar
-17. Januar
-27. Februar
-13. Mai
-28. Oktober
-5. Oktober
-6. Mai
-5. Oktober
-7. Juli
-27. Oktober
-5. Oktober
-27. April
-5. August
-1. Januar
-5. Oktober
-5. Oktober
-12. Oktober
-1. Januar
-5. Oktober
-5. Oktober
-5. Oktober
-16. September
-26. Mai
-17. Januar
-5. Oktober
-5. Oktober
-5. Oktober
-5. Oktober
-5. Oktober
-
-1983
-1986
-1983
-1993
 1979
+17. Januar
 1990
+27. Februar
 1986
+13. Mai
 2003
+28. Oktober
 1980
+5. Oktober
 1978
+6. Mai
 1983
+5. Oktober
 1978
+27. Oktober
+1979
+7. Juli
 1978
+5. Oktober
 1979
-1979
+27. April
 1984
+5. August
 1988
+1. Januar
 1993
+20. April
+2005
+5. Oktober
 1978
+5. Oktober
 1978
+12. Oktober
 1999
+1. Januar
 1993
+5. Oktober
 1978
+5. Oktober
 1978
+5. Oktober
 1978
+16. September 1993
+26. Mai
 1993
-1993
+17. Januar
 1980
+5. Oktober
 1978
+5. Oktober
 1978
+5. Oktober
 1978
+5. Oktober
 1978
-1978
-
-1978 B
-
 5. Oktober
 
 1978
 
-1978 B
-1978 B
-1978 B
-1980 B
-1978
-
 5. Oktober
-5. Oktober
-5. Oktober
-26. August
 5. Oktober
 
 1978
-1978
-1978
-1980
 1978
 
 9
 
 0.515.06
-*
 
 Kriegsverhütung
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Vietnam
+Zypern
+
+26. August
+12. April
+
+*
+
+In-Kraft-Treten
+
+1980 B
+1978
+
+26. August
+5. Oktober
+
+1980
+1978
 
 Vorbehalte und Erklärungen siehe hiernach.
 
@@ -713,7 +712,7 @@ dem Aktenzeichen A/31/27 veröffentlichten Bericht der Konferenz des Abrüstungs
 wurden.
 Guatemala
 Guatemala nimmt den Wortlaut des Artikels III an, sofern die Auswirkungen der
-Nutzung umweltverändernder Techniken für friedliche Zwecke es weder in bezug
+Nutzung umweltverändernder Techniken für friedliche Zwecke es weder in Bezug
 auf sein Hoheitsgebiet noch bei der Nutzung seiner natürlichen Ressourcen beeinträchtigen.
 Korea (Süd-)
 Die Regierung der Republik Korea geht davon aus, dass jede Technik zur bewussten
@@ -724,13 +723,8 @@ des Wasserstands, Austrocknung, Zerstörung hydrotechnischer Anlagen oder andere
 schädliche Auswirkungen verursachen könnte, in den Geltungsbereich des Übereinkommens fällt, sofern sie die in Artikel I genannten Kriterien erfüllt.
 Kuwait
 Dieses Übereinkommen bindet den Staat Kuwait nur gegenüber den Vertragsstaaten
-des Übereinkommens. Seine Verbindlichkeit endet ohne weiteres in bezug auf jeden
+des Übereinkommens. Seine Verbindlichkeit endet ohne weiteres in Bezug auf jeden
 feindseligen Staat, der das in dem Übereinkommen enthaltene Verbot nicht beachtet.
-Neuseeland
-Die Regierung von Neuseeland erklärt hiermit, dass sie das Übereinkommen dahingehend auslegt, dass das Übereinkommen nicht die Verpflichtungen der Staaten
-beeinträchtigt oder einschränkt, sich der militärischen oder einer sonstigen feindseligen Nutzung umweltverändernder Techniken, die dem Völkerrecht widersprechen,
-zu enthalten.
-
 10
 
 Verbot der militärischen oder einer sonstigen
@@ -738,6 +732,10 @@ feindseligen Nutzung umweltverändernder Techniken
 
 0.515.06
 
+Neuseeland
+Die Regierung von Neuseeland erklärt hiermit, dass sie das Übereinkommen dahingehend auslegt, dass das Übereinkommen nicht die Verpflichtungen der Staaten
+beeinträchtigt oder einschränkt, sich der militärischen oder einer sonstigen feindseligen Nutzung umweltverändernder Techniken, die dem Völkerrecht widersprechen,
+zu enthalten.
 Niederlande
 Das Königreich der Niederlande nimmt die in Artikel I des Übereinkommens niedergelegten Verpflichtungen mit der Massgabe an, dass sie sich auf Staaten erstrecken, die nicht Vertragsparteien des Übereinkommens sind und die im Einklang mit
 Artikel I des Übereinkommens handeln.

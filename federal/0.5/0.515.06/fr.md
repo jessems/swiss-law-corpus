@@ -4,8 +4,8 @@ sr: "0.515.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888"
 title: "Convention du 10 décembre 1976 sur l'interdiction d'utiliser des techniques de modification de l'environnement à des fins militaires ou toutes autres fins hostiles (avec annexe et ac. interprétatifs)"
 lang: "fr"
-version: "2004-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20040220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20040220-fr-pdf-a.pdf"
+version: "2005-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20051003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20051003-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 18 mars 19881
 Instrument d’adhésion déposé par la Suisse le 5 août 1988
 Entrée en vigueur pour la Suisse le 5 août 1988
 
-(Etat le 22 juin 2004)
+(Etat le 15 novembre 2005)
 
 Les Etats parties à la présente Convention,
 Guidés par les intérêts du renforcement de la paix et désireux de contribuer à arrêter
@@ -89,7 +89,8 @@ l’environnement, compte dûment tenu des besoins des régions en développemen
 monde.
 Art. IV
 Chaque Etat partie à la présente Convention s’engage à prendre toutes les mesures
-qu’il jugera nécessaires conformément à ses procédures constitutionnelles pour interdire et prévenir toute activité contrevenant aux dispositions de la présente Convention en tous lieux relevant de sa juridiction ou de son contrôle.
+qu’il jugera nécessaires conformément à ses procédures constitutionnelles pour interdire et prévenir toute activité contrevenant aux dispositions de la présente
+Convention en tous lieux relevant de sa juridiction ou de son contrôle.
 Art. V
 1. Les Etats parties à la présente Convention s’engagent à se consulter mutuellement
 et à coopérer entre eux pour résoudre tous problèmes qui pourraient se poser à propos des objectifs de la présente Convention ou de l’application de ses dispositions.
@@ -129,16 +130,17 @@ d’acceptation par une majorité des Etats parties. Par la suite, il entrera en
 l’égard de tout autre Etat partie à la date du dépôt de son instrument d’acceptation.
 Art. VII
 La présente Convention a une durée illimitée.
-Art. VIII
-1. Cinq ans après l’entrée en vigueur de la présente Convention, le Dépositaire
-convoquera une conférence des Etats parties à la Convention, à Genève (Suisse).
-Cette conférence examinera le fonctionnement de la Convention en vue de s’assurer
+
 3
 
 0.515.06
 
 Prévention de la guerre
 
+Art. VIII
+1. Cinq ans après l’entrée en vigueur de la présente Convention, le Dépositaire
+convoquera une conférence des Etats parties à la Convention, à Genève (Suisse).
+Cette conférence examinera le fonctionnement de la Convention en vue de s’assurer
 que ses objectifs et ses dispositions sont en voie de réalisation; elle examinera en
 particulier l’efficacité des dispositions du paragraphe 1 de l’article premier pour éliminer les dangers d’une utilisation des techniques de modification de
 l’environnement à des fins militaires ou toutes autres fins hostiles.
@@ -169,7 +171,6 @@ La présente Convention, dont les textes français, anglais, arabe, chinois, esp
 russe font également foi, sera déposée auprès du Secrétaire général de l’Organisation
 des Nations Unies, qui en adressera des copies dûment certifiées conformes aux
 gouvernements des Etats qui auront signé la Convention ou y auront adhéré.
-
 4
 
 Interdiction des techniques de modification de l’environnement
@@ -177,7 +178,7 @@ Interdiction des techniques de modification de l’environnement
 
 0.515.06
 
-En foi de quoi les soussignés, dûment habilités à cet effet par leurs Gouvernements
+En foi de quoi, les soussignés, dûment habilités à cet effet par leurs Gouvernements
 respectifs, ont signé la présente Convention, ouverte à la signature à Genève le
 dix-huit mai mil neuf cent soixante-dix-sept.
 (Suivent les signatures)
@@ -271,14 +272,7 @@ l’article VIII. Il est entendu aussi que toute proposition d’amendement dest
 être ainsi examinée devrait, si possible, être soumise au Dépositaire 90 jours au
 moins avant le début de la conférence.
 
-8
-
-0.515.06
-
-Interdiction des techniques de modification de l’environnement
-à des fins militaires
-
-Champ d’application de la convention le 20 février 2004
+Champ d'application le 3 octobre 2005
 Etats parties
 
 Ratification
@@ -303,30 +297,6 @@ Bulgarie
 Canada
 Cap-Vert
 Chili
-Chypre
-Corée (Nord)
-Corée (Sud)*
-Costa Rica
-Cuba
-Danemark
-Dominique
-Egypte
-Espagne
-Etats-Unis
-Finlande
-Ghana
-Grèce
-Guatemala*
-Hongrie
-Inde
-Irlande
-Italie
-Japon
-Koweït*
-Laos
-Lituanie
-Malawi
-Maurice
 
 22 octobre
 19 décembre
@@ -345,30 +315,8 @@ Maurice
 11 juin
 3 octobre
 26 avril
-12 avril
-8 novembre
-2 décembre
-7 février
-10 avril
-19 avril
-9 novembre
-1er avril
-19 juillet
-17 janvier
-12 mai
-22 juin
-23 août
-21 mars
-19 avril
-15 décembre
-16 décembre
-27 novembre
-9 juin
-2 janvier
-5 octobre
-16 avril
-5 octobre
-9 décembre
+
+8
 
 Entrée en vigueur
 
@@ -389,6 +337,144 @@ Entrée en vigueur
 1981
 1979 A
 1994 A
+
+22 octobre
+1985
+19 décembre 1991
+24 mai
+1983
+1er novembre 1981
+20 mars
+1987
+15 mai
+2002
+7 septembre 1984
+17 janvier
+1990
+3 octobre
+1979
+5 octobre
+1978
+12 juillet
+1982
+30 juin
+1986
+12 octobre
+1984
+5 octobre
+1978
+11 juin
+1981
+3 octobre
+1979
+26 avril
+1994
+
+Interdiction des techniques de modification de l’environnement
+à des fins militaires
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Chine
+Hong Kong
+Macao
+Chypre
+Corée (Nord)
+Corée (Sud) *
+Costa Rica
+Cuba
+Danemark
+Dominique
+Egypte
+Espagne
+Etats-Unis
+Finlande
+Ghana
+Grèce
+Guatemala*
+Hongrie
+Inde
+Irlande
+Italie
+Japon
+Kazakhstan
+Koweït*
+Laos
+Lituanie
+Malawi
+Maurice
+Mongolie
+Niger
+Norvège
+Nouvelle-Zélande*
+Iles Cook
+Nioué
+Ouzbékistan
+Pakistan
+Panama
+Papouasie-Nouvelle-Guinée
+Pays-Bas*
+Antilles néerlandaises
+Aruba
+Pologne
+République tchèque
+
+8 juin
+8 juin
+8 juin
+12 avril
+8 novembre
+2 décembre
+7 février
+10 avril
+19 avril
+9 novembre
+1er avril
+19 juillet
+17 janvier
+12 mai
+22 juin
+23 août
+21 mars
+19 avril
+15 décembre
+16 décembre
+27 novembre
+9 juin
+25 avril
+2 janvier
+5 octobre
+16 avril
+5 octobre
+9 décembre
+19 mai
+17 février
+15 février
+7 septembre
+7 septembre
+7 septembre
+26 mai
+27 février
+13 mai
+28 octobre
+15 avril
+15 avril
+1er janvier
+8 juin
+22 février
+
+0.515.06
+
+Entrée en vigueur
+
+2005 A
+2005 A
+2005 A
 1978
 1984 A
 1986 A
@@ -408,29 +494,31 @@ Entrée en vigueur
 1982
 1981
 1982 A
+2005 A
 1980 A
 1978
 2002 A
 1978 A
 1992 A
+1978
+1993 A
+1979
+1984 A
+1984 A
+1984 A
+1993 A
+1986 A
+2003 A
+1980 A
+1983
+1983
+1986
+1978
+1993 S
 
-22 octobre
-19 décembre
-24 mai
-1er novembre
-20 mars
-15 mai
-7 septembre
-17 janvier
-3 octobre
-5 octobre
-12 juillet
-30 juin
-12 octobre
-5 octobre
-11 juin
-3 octobre
-26 avril
+8 juin
+8 juin
+8 juin
 5 octobre
 8 novembre
 2 décembre
@@ -450,29 +538,31 @@ Entrée en vigueur
 16 décembre
 27 novembre
 9 juin
+25 avril
 2 janvier
 5 octobre
 16 avril
 5 octobre
 9 décembre
+5 octobre
+17 février
+15 février
+7 septembre
+7 septembre
+7 septembre
+26 mai
+27 février
+13 mai
+28 octobre
+15 avril
+15 avril
+1er janvier
+5 octobre
+1er janvier
 
-1985
-1991
-1983
-1981
-1987
-2002
-1984
-1990
-1979
-1978
-1982
-1986
-1984
-1978
-1981
-1979
-1994
+2005
+2005
+2005
 1978
 1984
 1986
@@ -492,149 +582,12 @@ Entrée en vigueur
 1982
 1981
 1982
+2005
 1980
 1978
 2002
 1978
 1992
-9
-
-0.515.06
-
-Etats parties
-
-Prévention de la guerre
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Mongolie
-19 mai
-Niger
-17 février
-Norvège
-15 février
-Nouvelle-Zélande*
-7 septembre
-Iles Cook
-7 septembre
-Nioué
-7 septembre
-Ouzbékistan
-26 mai
-Pakistan
-27 février
-Panama
-13 mai
-Papouasie-Nouvelle-Guinée
-28 octobre
-Pays-Bas*
-15 avril
-Antilles néerlandaises
-15 avril
-Aruba
-1er janvier
-Pologne
-8 juin
-République tchèque
-22 février
-Roumanie
-6 mai
-Royaume-Uni
-16 mai
-Akrotiri et Dhekelia
-16 mai
-Anguilla
-16 mai
-Brunéi
-16 mai
-Saint-Christophe-et-Nevis
-(Saint-Kitts et Nevis)
-16 mai
-Sainte-Lucie
-16 mai
-Territoires sous la souveraineté territoriale du
-Royaume-Uni
-16 mai
-Russie
-30 mai
-Saint-Vincent-et-les Grenadines27 avril
-Salomon, Iles
-19 juin
-Sao Tomé-et-Principe
-5 octobre
-Slovaquie
-28 mai
-Sri Lanka
-25 avril
-Suède
-27 avril
-Suisse*
-5 août
-Tadjikistan
-12 octobre
-Tunisie
-11 mai
-Ukraine
-13 juin
-Uruguay
-16 septembre
-Vietnam
-26 août
-Yémen
-12 juin
-*
-
-10
-
-Réserves et déclarations, voir ci-après.
-
-Entrée en vigueur
-
-1978
-1993 A
-1979
-1984 A
-1984 A
-1984 A
-1993 A
-1986 A
-2003 A
-1980 A
-1983
-1983
-1986
-1978
-1993 S
-1983
-1978
-1978 A
-1978 A
-1978 A
-
-5 octobre
-17 février
-15 février
-7 septembre
-7 septembre
-7 septembre
-26 mai
-27 février
-13 mai
-28 octobre
-15 avril
-15 avril
-1er janvier
-5 octobre
-1er janvier
-6 mai
-5 octobre
-5 octobre
-5 octobre
-5 octobre
-
 1978
 1993
 1979
@@ -650,12 +603,72 @@ Entrée en vigueur
 1986
 1978
 1993
+9
+
+0.515.06
+
+Prévention de la guerre
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Roumanie
+Royaume-Uni
+Akrotiri et Dhekelia
+Anguilla
+Brunéi
+Saint-Christophe-et-Nevis
+(Saint-Kitts et Nevis)
+Sainte-Lucie
+Territoires sous la souveraineté
+territoriale du Royaume-Uni
+Russie
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
+Sao Tomé-et-Principe
+Slovaquie
+Slovénie
+Sri Lanka
+Suède
+Suisse*
+Tadjikistan
+Tunisie
+Ukraine
+Uruguay
+Vietnam
+Yémen
+
+6 mai
+16 mai
+16 mai
+16 mai
+16 mai
+
+1983
+1978
+1978 A
+1978 A
+1978 A
+
+6 mai
+5 octobre
+5 octobre
+5 octobre
+5 octobre
+
 1983
 1978
 1978
 1978
 1978
 
+16 mai
+16 mai
+
 1978 A
 1978 A
 
@@ -664,6 +677,23 @@ Entrée en vigueur
 
 1978
 1978
+
+16 mai
+30 mai
+27 avril
+19 juin
+5 octobre
+28 mai
+20 avril
+25 avril
+27 avril
+5 août
+12 octobre
+11 mai
+13 juin
+16 septembre
+26 août
+12 juin
 
 1978 A
 1978
@@ -671,6 +701,7 @@ Entrée en vigueur
 1981 S
 1979 A
 1993 S
+2005 A
 1978
 1984 A
 1988 A
@@ -687,6 +718,7 @@ Entrée en vigueur
 7 juillet
 5 octobre
 1er janvier
+20 avril
 5 octobre
 27 avril
 5 août
@@ -703,6 +735,7 @@ Entrée en vigueur
 1978
 1979
 1993
+2005
 1978
 1984
 1988
@@ -713,10 +746,11 @@ Entrée en vigueur
 1980
 1979
 
-Interdiction des techniques de modification de l’environnement
-à des fins militaires
+*
 
-0.515.06
+Entrée en vigueur
+
+Réserves et déclarations, voir ci-après.
 
 Réserves et déclarations
 Argentine
@@ -727,6 +761,14 @@ Le Gouvernement argentin a précisé que la déclaration interprétative figuran
 son instrument se réfère aux Accords interprétatifs adoptés dans le rapport de la
 Conférence du Comité du désarmement à la trente et unième session de l’Assemblée
 générale, publié sous la cote A/31/27.
+
+10
+
+Interdiction des techniques de modification de l’environnement
+à des fins militaires
+
+0.515.06
+
 Autriche
 En raison des obligations résultant de son statut d’Etat perpétuellement neutre, la
 République d’Autriche fait une réserve en ce sens que sa collaboration dans le cadre
@@ -752,12 +794,6 @@ Le Gouvernement de la Nouvelle-Zélande déclare par les présentes qu’il cons
 qu’aucune disposition de la convention ne porte atteinte ou ne limite les obligations
 des Etats de s’abstenir d’utiliser, à des fins militaires ou à d’autres fins hostiles, des
 techniques de modification de l’environnement contraires au droit international.
-11
-
-0.515.06
-
-Prévention de la guerre
-
 Pays-Bas
 Le Royaume des Pays-Bas accepte les obligations énoncées à l’article premier de la
 convention comme s’appliquant également aux Etats qui ne sont pas parties à la
@@ -768,5 +804,10 @@ dans le cadre de la présente convention ne saurait aller au-delà des limites i
 par ce statut. Cette réserve se rapporte en particulier à l’article V, paragraphe 5, de la
 convention, ainsi qu’à toute clause analogue qui pourrait remplacer ou compléter
 cette disposition dans la convention (ou dans un autre arrangement).
+11
+
+0.515.06
 
 12
+
+Prévention de la guerre
