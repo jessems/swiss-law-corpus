@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accord complémentaire du 20 juillet 1972 à l'«Accord concernant les produits horlogers entre la Confédération suisse et la CEE ainsi que les États membres»"
 lang: "fr"
-version: "2005-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20050830/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20050830-fr-pdf-a.pdf"
+version: "2005-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20051004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20051004-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19721
 Instrument de ratification déposé par la Suisse le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 30 août 2005)
+(Etat le 4 octobre 2005)
 
 Le Conseil fédéral suisse,
 d’une part,
@@ -44,8 +44,7 @@ Sont convenus de ce qui suit:
 Art. 1
 Les réductions tarifaires prévues aux articles premier et 5 de l’Accord du 30 juin
 19674 entrent en vigueur en même temps que le présent Accord.
-Art. 2
-Afin que soit considérée comme suisse une montre dont le mouvement est de fabrication suisse pour 50% au moins de la valeur de toutes les pièces constitutives y
+
 RO 1972 3373; FF 1972 II 645
 1
 RO 1972 3168
@@ -62,6 +61,8 @@ RS 0.632.290.13
 
 Tarifs douaniers
 
+Art. 2
+Afin que soit considérée comme suisse une montre dont le mouvement est de fabrication suisse pour 50% au moins de la valeur de toutes les pièces constitutives y
 compris le coût de l’assemblage en vertu de l’article 2, alinéa 2 b, de l’Ordonnance
 du Conseil fédéral suisse du 23 décembre 19715 réglant l’utilisation du nom
 «Suisse» pour les montres, une procédure de certification est établie entre la Suisse
@@ -74,6 +75,11 @@ caractéristiques techniques comparables. Il est entendu que les montres et mouv
 exigences du contrôle technique légal en Suisse.
 2. La liste des ébauches fabriquées dans la Communauté prévue au paragraphe 1 du
 présent article sera régulièrement mise à jour selon les modalités suivantes:
+
+5
+
+2
+
 a)
 
 La demande d’inscription de nouveaux calibres d’ébauches sur la liste est
@@ -103,21 +109,14 @@ Toute demande portant sur la modification de la liste selon les lettres a, b et
 c ci-dessus est notifiée sans délai à la Commission Mixte par la Chambre
 Suisse de l’Horlogerie.
 
-3. En cas de contestation de l’équivalence de la qualité, la Commission Mixte prévue
-à l’article 9 de l’Accord du 30 juin 19676 est saisie sans délai par toute partie intéressée.
-
-5
-6
-
-2
-
 RS 232.119
-RS 0.632.290.13
 
 Produits horlogers - Ac. complémentaire avec la CEE
 
 0.632.290.131
 
+3. En cas de contestation de l’équivalence de la qualité, la Commission Mixte prévue
+à l’article 9 de l’Accord du 30 juin 19676 est saisie sans délai par toute partie intéressée.
 De sa propre initiative, la partie la plus diligente demande une expertise conjointe à
 l’Institut pour le contrôle officiel de la qualité dans l’industrie horlogère suisse et à
 un Institut correspondant qualifié de la Communauté désigné par la partie intéressée
@@ -140,10 +139,10 @@ Tous renseignements complémentaires peuvent être obtenus auprès des organisat
 Art. 4
 L’Accord peut être dénoncé par chaque Partie Contractante moyennant un préavis de
 douze mois.
-Art. 5
-L’Accord sera conclu et ratifié par les Parties Contractantes en conformité de leurs
-règles constitutionnelles respectives.
-Le présent Accord entre en vigueur le 1er janvier 1973 à condition que les instruments de ratification des Parties Contractantes aient été échangés avant cette date.
+
+6
+
+RS 0.632.290.13
 
 3
 
@@ -151,10 +150,13 @@ Le présent Accord entre en vigueur le 1er janvier 1973 à condition que les ins
 
 Tarifs douaniers
 
+Art. 5
+L’Accord sera conclu et ratifié par les Parties Contractantes en conformité de leurs
+règles constitutionnelles respectives.
+Le présent Accord entre en vigueur le 1er janvier 1973 à condition que les instruments de ratification des Parties Contractantes aient été échangés avant cette date.
 Au cas où l’échange des instruments de ratification a lieu entre le 1er janvier et le 30
 novembre 1973, l’Accord entre en vigueur le premier jour du deuxième mois suivant
 cet échange.
-
 Fait à Bruxelles le 20 juillet 1972 en double exemplaire.
 Pour le
 Conseil fédéral suisse:
@@ -266,8 +268,8 @@ Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
 
 Nouvelle teneur selon le ch. I 1 de la D de la Commission mixte horlogère du 4 mai 1994
-(RO 1994 3149). Mise à jour selon la modification de 1996 (RO 1996 2866), la modification de 1999 (RO 1999 1405), la modification du 1er juillet 1999 (RO 2000 82), les modifications de 2002 (RO 2002 81 454) et la modification entrée en vigueur le 30 août 2005
-(RO 2005 4391).
+(RO 1994 3149). Mise à jour selon la modification de 1996 (RO 1996 2866), la modification de 1999 (RO 1999 1405), la modification du 1er juillet 1999 (RO 2000 82), les modifications de 2002 (RO 2002 81 454), la modification du 30 août 2005 (RO 2005 4391) et
+la modification entrée en vigueur le 4 oct. 2005 (RO 2005 4683).
 
 5
 
@@ -728,6 +730,19 @@ remontage automatique monodirectionnel
 
 0.632.290.131
 
+Tarifs douaniers
+
+Société FRALSEN
+13 ½
+13 ½
+14 ¼
+
 10
 
-Tarifs douaniers
+M.918 EL
+M.919 EL
+M.301 EL
+
+Quartz 3 aiguilles, date, calendrier perpétuel
+Quartz 3 aiguilles, date et jour, calendrier
+Quartz 4 aiguilles, date et boussole

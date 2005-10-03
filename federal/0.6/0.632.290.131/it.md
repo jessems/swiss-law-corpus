@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accordo complementare del 20 luglio 1972 all'Accordo concernente i prodotti orologieri fra la Confederazione Svizzera e la Comunità Economica Europea nonché i suoi Stati membri"
 lang: "it"
-version: "2005-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20050830/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20050830-it-pdf-a.pdf"
+version: "2005-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20051004/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20051004-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 27 settembre 19722
 Istrumento di ratificazione depositato dalla Svizzera il 21 dicembre 1972
 Entrato in vigore il 1° gennaio 1973
 
-(Stato 30 agosto 2005)
+(Stato 4 ottobre 2005)
 
 Il Consiglio federale svizzero
 da una parte,
@@ -274,8 +274,8 @@ Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
 
 Nuovo testo giusta il n. I 1 della D della Commissione mista orologiera del 4 mag. 1994
-(RU 1994 3149). Aggiornato giusta la modificazione del 1996 (RU 1996 2866), la modificazione del 1999 (RU 1999 1405), la modificazione del 1999 (RU 2000 82), le modificazioni (RU 2002 81 454) e le modificazione entrate in vigore il 30 ago. 2005 (RU 2005
-4391).
+(RU 1994 3149). Aggiornato giusta la modificazione del 1996 (RU 1996 2866), la modificazione del 1999 (RU 1999 1405), la modificazione del 1999 (RU 2000 82), le modificazioni (RU 2002 81 454), le modificazione entrate in vigore il 30 ago. 2005 (RU 2005
+4391) e la modificazione entrata in vigore il 4 ott. 2005 (RU 2005 4683).
 
 5
 
@@ -782,4 +782,17 @@ TT 73350 – 13
 TT 731 – 13 ¼
 TT 741 – 13 ¼
 
+Société FRALSEN
+13 ½
+13 ½
+14 ¼
+
 10
+
+M.918 EL
+M.919 EL
+M.301 EL
+
+Quartz 3 aiguilles, date, calendrier perpétuel
+Quartz 3 aiguilles, date et jour, calendrier
+Quartz 4 aiguilles, date et boussole
