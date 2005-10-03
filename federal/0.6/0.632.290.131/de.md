@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Ergänzendes Abkommen vom 20. Juli 1972 zum «Abkommen betreffend die Erzeugnisse der Uhrenindustrie zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft und ihren Mitgliedstaaten» (mit Beilage)"
 lang: "de"
-version: "2005-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20050830/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20050830-de-pdf-a.pdf"
+version: "2005-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20051004/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20051004-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. Dezember 1972
 In Kraft getreten für die Schweiz am 1. Januar 1973
 Abgeschlossen am 20. Juli 1972
 
-(Stand am 30. August 2005)
+(Stand am 4. Oktober 2005)
 
 Der Schweizerische Bundesrat
 einerseits,
@@ -234,7 +234,6 @@ France Ebauches
 51/2–63/4 FE 5184
 51/2–63/4 FE 6820
 63/4–8 FE 6120
-63/4–8 FE 6130
 8
 
 Ancre, sans seconde, 21 600 A/h
@@ -264,16 +263,17 @@ Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
 électrique
 Quartz analogique, sans seconde
 Quartz analogique, sans seconde
-Quartz analogique, seconde au centre
 
 Fassung gemäss Ziff. I 1 des Ergänzenden Abkommens vom 4. Mai 1994 (AS 1994
 3149). Bereinigt gemäss Änd. 1996 (AS 1996 2866), Änd. 1999 (AS 1999 1405), der
-Änd. vom 1. Juli 1999 (AS 2000 82), der Änd. von 2002 (AS 2002 81 454) sowie der am
-30. Aug. 2005 in Kraft getretenen Änd. (AS 2005 4391).
+Änd. vom 1. Juli 1999 (AS 2000 82), der Änd. von 2002 (AS 2002 81 454), der am
+30. Aug. 2005 in Kraft getretenen Änd. (AS 2005 4391) sowie der am 4. Oktober 2005 in
+Kraft getretenen Änd. (AS 2005 4683).
 
 5
 
 0.632.290.131
+63/4–8 FE 6130
 63/4–8 FE 6220
 63/4–8 FE 6230
 63/4–8 FE 6320 A
@@ -329,12 +329,12 @@ Fassung gemäss Ziff. I 1 des Ergänzenden Abkommens vom 4. Mai 1994 (AS 1994
 111/2 FE 11522
 111/2 FE 11536
 111/2 FE 11539
-111/2 FE 11549
 
 6
 
 Zolltarife
 
+Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
@@ -392,11 +392,10 @@ Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour, date et mois
 Quartz analogique, seconde au centre, jour, date, et phases de lune
-Quartz analogique, seconde au centre, jour, date mois et phases
-de lune
 
 Erzeugnisse der Uhrenindustrie Ergänzendes Abkommen mit der EWG
 
+111/2 FE 11549
 111/2 FE 11599
 13 FE 7321
 13 FE 7322
@@ -408,6 +407,8 @@ FE 3 DA
 
 0.632.290.131
 
+Quartz analogique, seconde au centre, jour, date mois et phases
+de lune
 Quartz analogique, seconde au centre, phases de lunes, heure
 marée et amplitude marée
 Quartz analogique, seconde au centre, date
@@ -427,8 +428,8 @@ ISA 268/310 63/4×8
 ISA 268/320 63/4×8
 Quartz analogique, 2 aiguilles, électroset poussoir fond de boîtier
 ISA K62/10 et 20/6 63/4×8 Quartz analogique, 2 aiguilles
-ISA K62/310 63/4×8
 Quartz analogique, 2 aiguilles, électroset par poussoir latéral
+ISA K62/310 63/4×8
 ISA K62/320 63/4×8
 Quartz analogique, 2 aiguilles, électroset poussoir fond de boîtier
 ISA K63/302 13″
@@ -436,28 +437,28 @@ Analog-Quartz für 3 Zeiger und digital (LCD) Multifunktion mit
 Wecker
 Quartz analogique, 3 aiguilles
 ISA 369/11 63/4×8
-Quartz analogique, 3 aiguilles
 ISA 389/11 83/4
-ISA 389/31 83/4
+Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles, date
+ISA 389/31 83/4
 ISA 389/41 83/4
 Quartz analogique, 3 aiguilles, date, jour
-Quartz analogique, 3 aiguilles, date, diurne et nocturne
 ISA 389/81 83/4
-ISA 307/30 101/2
+Quartz analogique, 3 aiguilles, date, diurne et nocturne
 Quartz analogique, 3 aiguilles, date
+ISA 307/30 101/2
 ISA 307/40 101/2
 Quartz analogique, 3 aiguilles, date, jour
-Quartz analogique, 3 aiguilles, date, diurne et nocturne
 ISA 307/80 101/2
-ISA 317/30 111/2
+Quartz analogique, 3 aiguilles, date, diurne et nocturne
 Quartz analogique, 3 aiguilles, date
+ISA 317/30 111/2
 ISA 317/40 111/2
 Quartz analogique, 3 aiguilles, date, jour
-Quartz analogique, 3 aiguilles, date, diurne et nocturne
 ISA 317/80 111/2
-ISA 8162 - 111/2’’’
-Chronograph Quartz Analog mit Sekunden und Minuten Zeigerzähler aus Fraktionen von 30 Minuten während 5 Stunden und
+Quartz analogique, 3 aiguilles, date, diurne et nocturne
+Chronograph Quartz Analog mit Sekunden und Minuten ZeigerzähISA 8162 - 111/2’’’
+ler aus Fraktionen von 30 Minuten während 5 Stunden und
 Datum pro Montastage und Tage pro Zeiger - Höhe 4,3 mm.
 ISA 125 – 7 ¾ 5 ½
 Quartz analogique, 2 aiguilles
@@ -499,19 +500,19 @@ J328/103 – 8 ¾
 Quartz analogique, 3 aiguilles date
 J320/103 – 10 ½
 Quartz analogique, 3 aiguilles date
-J321/103 – 11 ½
-Quartz analogique, 3 aiguilles date
-638 – 6 ¾ 8
-Quartz analogique, 3 aiguilles
 
 7
 
 0.632.290.131
+J321/103 – 11 ½
+638 – 6 ¾ 8
 2320/103 – 10 ½
 2321/103 – 11 ½
 
 Zolltarife
 
+Quartz analogique, 3 aiguilles date
+Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles date
 
@@ -605,8 +606,6 @@ PUW
 83/4 PUW 931
 83/4 PUW 932
 101/2 PUW 241
-101/2 PUW 242
-101/2 PUW 243
 
 8
 
@@ -623,11 +622,11 @@ Quartz analog. Mittelsekunde, Höhe 2,50 mm
 Quartz analog. Mittelsekunde, Kalender, Höhe 2,50 mm
 Quartz analog. ohne Sekunde, Kalender, Höhe 2,50 mm
 Quartz analog. Mittelsekunde, Kalender, Höhe 2,50 mm
-Quartz analog. ohne Sekunde, Höhe 2,50 mm
-Quartz analog. Mittelsekunde, Day-Date, Höhe 3,00 mm
 
 Erzeugnisse der Uhrenindustrie Ergänzendes Abkommen mit der EWG
 
+101/2 PUW 242
+101/2 PUW 243
 111/2 PUW 250
 111/2 PUW 251
 111/2 PUW 253
@@ -641,6 +640,8 @@ Erzeugnisse der Uhrenindustrie Ergänzendes Abkommen mit der EWG
 
 0.632.290.131
 
+Quartz analog. ohne Sekunde, Höhe 2,50 mm
+Quartz analog. Mittelsekunde, Day-Date, Höhe 3,00 mm
 Quartz analog. Mittelsekunde, Höhe 2,50 mm
 Quartz analog. Mittelsekunde, Kalender, Höhe 2,50 mm
 Quartz analog. Mittelsekunde, Day-Date, Höhe 3,00 mm
@@ -731,7 +732,19 @@ remontage automatique monodirectionnel
 9
 
 0.632.290.131
+Société FRALSEN
+13 ½
+13 ½
+14 ¼
 
 10
 
 Zolltarife
+
+M.918 EL
+M.919 EL
+M.301 EL
+
+Quartz 3 aiguilles, date, calendrier perpétuel
+Quartz 3 aiguilles, date et jour, calendrier
+Quartz 4 aiguilles, date et boussole
