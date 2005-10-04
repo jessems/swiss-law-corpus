@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV)"
 short: "BBV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20040101-de-pdf-a.pdf"
+version: "2005-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20051005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20051005-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 412.101
 
 (Berufsbildungsverordnung, BBV)
-vom 19. November 2003 (Stand am 30. Dezember 2003)
+vom 19. November 2003 (Stand am 4. Oktober 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 65 Absatz 1 des Berufsbildungsgesetzes
@@ -1647,6 +1647,32 @@ umfasst.
 oder Grenzgänger tätig ist.
 4 Völkerrechtliche Verträge bleiben vorbehalten.
 
+Art. 69a9
+
+Gebühren
+
+1 Für Verfügungen und Dienstleistungen im Bereich der Anerkennung ausländischer
+
+Diplome gilt ein Gebührenrahmen von 100–1000 Franken.
+
+8
+9
+
+24
+
+SR 220
+Eingefügt durch Ziff. II der V vom 14. Sept. 2005 (AS 2005 4645).
+
+Berufsbildungsverordnung
+
+412.101
+
+2 Der Stundenansatz für die Gebühren nach Zeitaufwand beträgt je nach Funktions-
+
+stufe des ausführenden Personals zwischen 90 und 200 Franken.
+3 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
+
+8. September 200410.
 Art. 70
 
 Ausgleichsmassnahmen
@@ -1655,16 +1681,6 @@ Ausgleichsmassnahmen
 1 Wird die Ausübung einer Berufstätigkeit durch Rechtsvorschriften an den Besitz
 
 eines bestimmten Diploms oder Ausweises gebunden und verfügt die Gesuchstellerin oder der Gesuchsteller über ein ausländisches Diplom oder einen ausländischen
-8
-
-24
-
-SR 220
-
-Berufsbildungsverordnung
-
-412.101
-
 Ausweis, der in der Schweiz nicht als gleichwertig anerkannt ist, so sorgt das Bundesamt in Zusammenarbeit mit den Kantonen oder mit Organisationen der Arbeitswelt für Ausgleichsmassnahmen, mit denen die verlangten Qualifikationen erreicht
 werden können.
 2 Absatz 1 gilt sinngemäss für die Ausübung einer Berufstätigkeit, wenn die Vergü-
@@ -1692,16 +1708,30 @@ geregelt ist.
 
 ist Kontaktstelle für die gegenseitige Diplomanerkennung im Rahmen des
 Vollzugs folgender internationaler Verträge:
+
+10
+11
+12
+
 a.
 
-Abkommen vom 21. Juni 19999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit;
+Abkommen vom 21. Juni 199911 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit;
 
 b.
 
-Übereinkommen vom 4. Januar 196010 zur Errichtung einer Europäischen
+Übereinkommen vom 4. Januar 196012 zur Errichtung einer Europäischen
 Freihandelsassoziation (EFTA).
 
+SR 172.041.1
+SR 0.142.112.681
+SR 0.632.31
+
+25
+
+412.101
 Art. 72
+
+Spezialausbildung
 
 Zutrittsrecht und Auskunftspflicht
 (Art. 65 Abs. 4 BBG)
@@ -1715,19 +1745,7 @@ Berufsbildung betreffen.
 2 Das Bundesamt kann bei den Kantonen und den direkt mit Vollzugsaufgaben
 
 betrauten Dritten Informationen und Auskünfte einholen.
-
-9
-10
-
-SR 0.142.112.681
-SR 0.632.31
-
-25
-
-412.101
 Art. 73
-
-Spezialausbildung
 
 Entzug von Ausweisen und Titeln
 (Art. 63 BBG)
@@ -1745,7 +1763,7 @@ Art. 74
 1 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 2 Für die Aufhebung von Ausbildungsreglementen, die gestützt auf Artikel 12 des
 
-Bundesgesetzes vom 19. April 197811 über die Berufsbildung vom Departement
+Bundesgesetzes vom 19. April 197813 über die Berufsbildung vom Departement
 erlassen wurden, ist das Bundesamt zuständig.
 
 3. Abschnitt: Übergangsbestimmungen
@@ -1765,14 +1783,8 @@ in den entsprechenden Bildungserlassen bestimmt.
 3 Für die Anerkennung der Bildungsgänge und die Titelumwandlungen in Berei-
 
 chen, die bisher im interkantonalen Recht geregelt waren, wendet das Bundesamt bis
-zum Inkrafttreten der Bildungserlasse die massgebenden Bestimmungen des bisherigen interkantonalen Rechts an.
-4 Im Bereich der Gesundheitsberufe ist für die Anerkennung der Bildungsgänge und
 
-die Titelumwandlungen sowie für die Anerkennung ausländischer Diplome und
-Ausweise bis zum Inkrafttreten der massgebenden eidgenössischen Bildungserlasse
-das Schweizerische Rote Kreuz (SRK) zuständig.
-
-11
+13
 
 26
 
@@ -1783,9 +1795,15 @@ Anhang Ziff. I 1]
 
 Berufsbildungsverordnung
 
-Art. 76
-
 412.101
+
+zum Inkrafttreten der Bildungserlasse die massgebenden Bestimmungen des bisherigen interkantonalen Rechts an.
+4 Im Bereich der Gesundheitsberufe ist für die Anerkennung der Bildungsgänge und
+
+die Titelumwandlungen sowie für die Anerkennung ausländischer Diplome und
+Ausweise bis zum Inkrafttreten der massgebenden eidgenössischen Bildungserlasse
+das Schweizerische Rote Kreuz (SRK) zuständig.
+Art. 76
 
 Berufsbildungsverantwortliche ausserhalb des altrechtlichen
 Geltungsbereichs
@@ -1793,7 +1811,7 @@ Geltungsbereichs
 
 1 Berufsbildnerinnen und Berufsbildner ausserhalb des Geltungsbereiches des Bun-
 
-desgesetzes vom 19. April 197812 über die Berufsbildung, die während mindestens
+desgesetzes vom 19. April 197814 über die Berufsbildung, die während mindestens
 fünf Jahren Lernende gebildet haben, gelten als qualifiziert im Sinne der Artikel 44
 und 45.
 2 Die eidgenössische Kommission für Berufsbildungsverantwortliche überprüft die
@@ -1826,45 +1844,37 @@ gemäss dem BBG und dieser Verordnung mitfinanziert.
 
 a.
 
-12
-
-13
-
 14
-15
-16
 
 Aufgaben nach Artikel 53 Absatz 2 BBG, für die der Bund bisher gestützt
 auf eines der folgenden Gesetze Beiträge gewährt hat, unterstützt er weiterhin nach diesen Gesetzen:
-1. Bundesgesetz vom 19. April 197813 über die Berufsbildung,
-2. Landwirtschaftsgesetz vom 29. April 199814,
-3. Waldgesetz vom 4. Oktober 199115,
-4. Bundesgesetz vom 19. Juni 199216 über Finanzhilfen an die Höheren
-Fachschulen im Sozialbereich.
+
 [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang
 Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557
 Anhang Ziff. I 1]
-[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
-1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang
-Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557
-Anhang Ziff. I 1]
-SR 910.1
-SR 921.0
-[AS 1992 1973]
 
 27
 
 412.101
+1.
+2.
+3.
+4.
 b.
 
 Art. 78
 
 Spezialausbildung
 
+Bundesgesetz vom 19. April 197815 über die Berufsbildung,
+Landwirtschaftsgesetz vom 29. April 199816,
+Waldgesetz vom 4. Oktober 199117,
+Bundesgesetz vom 19. Juni 199218 über Finanzhilfen an die Höheren
+Fachschulen im Sozialbereich.
+
 Die übrigen Aufgaben nach Artikel 53 Absatz 2 BBG unterstützt der Bund
 im Rahmen der verfügbaren Mittel nach Artikel 53 Absatz 1 BBG.
-
 Bauvorhaben und Mieten
 (Art. 73 Abs. 3 BBG)
 
@@ -1893,7 +1903,21 @@ nach Artikel 59 Absatz 1 Buchstabe a BBG.
 Art. 79
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
+15
+
+16
+17
+18
+
 28
+
+[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
+1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang
+Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557
+Anhang Ziff. I 1]
+SR 910.1
+SR 921.0
+[AS 1992 1973. AS 2003 4557 Anhang I 2]
 
 Berufsbildungsverordnung
 
@@ -1903,17 +1927,17 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 7. November 197917 über die Berufsbildung (BBV) wird
+Die Verordnung vom 7. November 197919 über die Berufsbildung (BBV) wird
 aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Verordnung vom 14. Dezember 199818 über das
+1. Verordnung vom 14. Dezember 199820 über das
 Immobilienmanagement und die Logistik des Bundes (VILB)
 Art. 21 Abs. 1
 ...
 
-2. Waldverordnung vom 30. November 199219
+2. Waldverordnung vom 30. November 199221
 Art. 33
 ...
 Art. 51 Abs. 2 und 3
@@ -1921,9 +1945,9 @@ Art. 51 Abs. 2 und 3
 
 ...
 
-17
-18
 19
+20
+21
 
 [AS 1979 1712, 1985 670 Ziff. I 1, 1993 7, 1998 1822 Art. 26, 2001 979 Ziff. II]
 SR 172.010.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)"
 short: "OFPr"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20040101-fr-pdf-a.pdf"
+version: "2005-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20051005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20051005-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la formation professionnelle
 412.101
 
 (OFPr)
-du 19 novembre 2003 (Etat le 30 décembre 2003)
+du 19 novembre 2003 (Etat le 4 octobre 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 65, al. 1, de la loi du 13 décembre 2002 sur la formation professionnelle
@@ -51,14 +51,14 @@ Art. 2
 Recherche sur la formation professionnelle
 (art. 4 LFPr)
 
-1 L’Office fédéral de la formation professionnelle et de la technologie (office)
-encourage la recherche suisse sur la formation professionnelle jusqu’à ce qu’une
+1 L’Office fédéral de la formation professionnelle et de la technologie (office) en-
+
+courage la recherche suisse sur la formation professionnelle jusqu’à ce qu’une
 structure durable en terme d’organisation et de personnel ait atteint un niveau scientifique reconnu à l’échelle internationale.
 2 Dix ans après l’entrée en vigueur de la présente ordonnance, la Confédération
 
 examine si la recherche sur la formation professionnelle peut être intégrée dans les
-structures nationales existantes d’encouragement de la recherche en tant que
-domaine de recherche ordinaire sur la formation.
+structures nationales existantes d’encouragement de la recherche en tant que domaine de recherche ordinaire sur la formation.
 RO 2003 5047
 1
 RS 412.10
@@ -220,11 +220,9 @@ Art. 9
 Lieu de la formation initiale en entreprise
 (art. 16, al. 2, let. a, LFPr)
 
-1 Est
+1 Est réputé lieu d’une formation initiale en entreprise le lieu où s’effectue la ma-
 
-réputé lieu d’une formation initiale en entreprise le lieu où s’effectue la
-majeure partie de la formation initiale en entreprise.
-
+jeure partie de la formation initiale en entreprise.
 2 Si le siège de l’entreprise et l’entreprise formatrice sont situés dans des cantons
 
 différents, est réputé déterminant le lieu où se trouve l’entreprise formatrice.
@@ -365,8 +363,7 @@ présupposent la collaboration des cantons et des organisations du monde du trav
 4 L’office assure la coordination avec les milieux intéressés et les cantons et entre les
 
 milieux intéressés et les cantons. Si aucun accord n’aboutit, il se prononce en tenant
-compte de l’utilité générale pour la formation professionnelle et des éventuels
-accords conclus par les partenaires sociaux.
+compte de l’utilité générale pour la formation professionnelle et des éventuels accords conclus par les partenaires sociaux.
 
 Section 3
 
@@ -607,8 +604,7 @@ de l’activité professionnelle;
 
 e.
 
-si le titre prévu est clair, n’induit pas en erreur et se distingue des autres
-titres.
+si le titre prévu est clair, n’induit pas en erreur et se distingue des autres titres.
 
 Art. 26
 
@@ -842,20 +838,20 @@ l’échelle internationale.
 
 anglais le contenu de la formation ou de la qualification spécifique qu’il a acquise.
 Ce document est facturé au demandeur.
+
+13
+
+412.101
 Art. 39
+
+Formation spéciale
 
 Participation aux frais
 (art. 41 LFPr)
 
 1 Les coûts engendrés par l’achat de matériel et par la location des locaux ne sont
 
-pas des émoluments au sens de l’art. 41, LFPr et peuvent par conséquent être factu13
-
-412.101
-
-Formation spéciale
-
-rés en partie ou en totalité aux prestataires de la formation à la pratique professionnelle.
+pas des émoluments au sens de l’art. 41, LFPr et peuvent par conséquent être facturés en partie ou en totalité aux prestataires de la formation à la pratique professionnelle.
 2 L’autorité est habilitée à facturer en partie ou en totalité le matériel nécessaire ainsi
 que les éventuels frais supplémentaires aux candidats qui, au moment de se présenter
 à une procédure de qualification, n’effectuent pas une formation initiale.
@@ -909,19 +905,19 @@ Enseignants chargés de la formation professionnelle supérieure
 (art. 29, al. 3, et 46, al. 2, LFPr)
 
 Le Département fédéral de l’économie (département) définit les exigences minimales que doivent remplir les enseignants des écoles supérieures.
+14
+
+Formation professionnelle - O
+
 Art. 42
+
+412.101
 
 Heures de formation
 
 1 Les heures de formation comprennent les heures de présence, le temps moyen
 
 consacré à l’étude personnelle, les travaux individuels et les travaux de groupe, les
-14
-
-Formation professionnelle - O
-
-412.101
-
 autres mesures qui s’inscrivent dans le cadre de la formation, les contrôles des
 connaissances et les procédures de qualification, ainsi que la mise en pratique des
 connaissances acquises et les stages accompagnés.
@@ -979,18 +975,18 @@ b.
 
 disposer de deux ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 
+15
+
+412.101
 c.
+
+Formation spéciale
 
 avoir suivi une formation à la pédagogie professionnelle de:
 1. 600 heures de formation pour une activité principale,
 2. 300 heures de formation pour une activité accessoire.
 
-15
-
-412.101
 Art. 46
-
-Formation spéciale
 
 Enseignants de la formation initiale scolaire et de la maturité
 professionnelle
@@ -1017,8 +1013,7 @@ disposer d’une expérience en entreprise de six mois.
 doit avoir:
 a.
 
-un titre correspondant de la formation professionnelle supérieure ou du
-niveau d’une haute école;
+un titre correspondant de la formation professionnelle supérieure ou du niveau d’une haute école;
 
 b.
 
@@ -1056,19 +1051,20 @@ tivité professionnelle dans le domaine correspondant.
 2 Est réputée activité à titre principal toute activité égale au minimum à la moitié du
 
 temps de travail hebdomadaire.
-3 Les personnes qui enseignent moins de quatre heures hebdomadaires en moyenne
-
-ne sont pas soumises aux dispositions de l’art. 45, let. c, et de l’art. 46, al. 2, let. b,
-ch. 2.
 
 16
 
 Formation professionnelle - O
 
+412.101
+
+3 Les personnes qui enseignent moins de quatre heures hebdomadaires en moyenne
+
+ne sont pas soumises aux dispositions de l’art. 45, let. c, et de l’art. 46, al. 2, let. b,
+ch. 2.
+
 Section 3
 Art. 48
-
-412.101
 
 Formation à la pédagogie professionnelle
 Contenus
@@ -1193,8 +1189,7 @@ Les diplômes et les attestations de cours sont reconnus:
 
 a.
 
-si le programme de formation proposé est conforme aux plans d’études
-cadres visés à l’art. 49;
+si le programme de formation proposé est conforme aux plans d’études cadres visés à l’art. 49;
 
 b.
 
@@ -1235,8 +1230,7 @@ formation professionnelle;
 
 b.
 
-de désignation et de surveillance des institutions délivrant des diplômes
-reconnus par la Confédération.
+de désignation et de surveillance des institutions délivrant des diplômes reconnus par la Confédération.
 
 2 Elle peut émettre des recommandations sur les questions relatives aux responsables
 
@@ -1577,8 +1571,7 @@ Formation spéciale
 d’octroyer une subvention:
 a.
 
-la subdivision en étapes des projets dont la durée pourrait dépasser une
-année;
+la subdivision en étapes des projets dont la durée pourrait dépasser une année;
 
 b.
 
@@ -1714,9 +1707,22 @@ RS 220
 25
 
 412.101
-Art. 70
+Art. 69a9
 
 Formation spéciale
+
+Emoluments
+
+1 Pour les décisions et les prestations à des tiers dans le domaine de la reconnais-
+
+sance des diplômes étrangers, un barème allant de 100 à 1000 francs est appliqué.
+2 Le tarif horaire des émoluments se situe, suivant le niveau de fonction du person-
+
+nel exécutant, entre 90 et 200 francs.
+3 Pour le reste, les dispositions de l’ordonnance générale du 8 septembre 2004 sur
+
+les émoluments10 sont applicables.
+Art. 70
 
 Mesures de compensation
 (art. 68 LFPr)
@@ -1744,18 +1750,31 @@ Office
 1 L’office est chargé de l’exécution de la présente ordonnance, à moins que cette
 
 compétence ne soit réglée autrement.
+
+9
+10
+
+26
+
+Introduit par le ch. II de l'O du 14 sept. 2005 (RO 2005 4645).
+RS 172.041.1
+
+Formation professionnelle - O
+
+412.101
+
 2 Il est l’autorité de contact pour la reconnaissance réciproque des diplômes dans le
 
 cadre de l’exécution:
 a.
 
 de l’Accord du 21 juin 1999 entre la Confédération suisse d’une part, et la
-Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes9;
+Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes11;
 
 b.
 
 de la Convention du 4 janvier 1960 instituant l’Association européenne de
-Libre-Echange (AELE)10.
+Libre-Echange (AELE)12.
 
 Art. 72
 
@@ -1768,20 +1787,7 @@ professionnelle. Ils peuvent demander des renseignements et consulter les docume
 2 L’office peut demander des informations et des renseignements aux cantons et di-
 
 rectement aux tiers chargés de l’exécution.
-
-9
-10
-
-26
-
-RS 0.142.112.681
-RS 0.632.31
-
-Formation professionnelle - O
-
 Art. 73
-
-412.101
 
 Retrait de titres et de certificats
 (art. 63 LFPr)
@@ -1802,13 +1808,30 @@ Art. 74
 1 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 2 L’abrogation des règlements d’apprentissage promulgués par le département en
 
-vertu de l’art. 12 de la loi du 19 avril 1978 sur la formation professionnelle11
-incombe à l’office.
+vertu de l’art. 12 de la loi du 19 avril 1978 sur la formation professionnelle13 incombe à l’office.
+
+11
+12
+13
+
+RS 0.142.112.681
+RS 0.632.31
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992
+288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822
+art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
+
+27
+
+412.101
+
+Formation spéciale
 
 Section 3
-Art. 75
 
 Dispositions transitoires
+
+Art. 75
+
 Diplômes de la formation professionnelle régis par le droit cantonal
 (art. 73, al. 2, LFPr)
 
@@ -1830,19 +1853,7 @@ des ordonnances sur la formation.
 chargée de la reconnaissance des filières de formation et des conversions des titres,
 ainsi que de la reconnaissance des diplômes et des certificats étrangers, jusqu’à
 l’entrée en vigueur des prescriptions fédérales sur la formation correspondantes.
-
-11
-
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992
-288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822
-art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
-
-27
-
-412.101
 Art. 76
-
-Formation spéciale
 
 Responsables de la formation professionnelle qui ne relèvent pas
 du champ d’application de l’ancien droit
@@ -1850,12 +1861,17 @@ du champ d’application de l’ancien droit
 
 1 Les formateurs qui n’entrent pas dans le champ d’application de la loi fédérale du
 
-19 avril 1978 sur la formation professionnelle12 mais qui ont encadré pendant au
+19 avril 1978 sur la formation professionnelle14 mais qui ont encadré pendant au
 moins cinq ans des personnes en formation sont réputés qualifiés au sens des art. 44
 et 45.
 2 La Commission fédérale pour les responsables de la formation professionnelle vé-
 
 rifie l’équivalence des qualifications des responsables de la formation professionnelle suivants:
+
+14
+
+28
+
 a.
 
 des formateurs chargés des cours interentreprises et de cours organisés dans
@@ -1865,6 +1881,14 @@ de métiers et dans d’autres institutions de formation à la pratique professi
 b.
 
 des enseignants.
+
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992
+288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822
+art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
+
+Formation professionnelle - O
+
+412.101
 
 3 Elle définit les critères d’équivalence des formations et indique les éventuelles
 
@@ -1887,37 +1911,13 @@ ordonnance à partir de la cinquième année qui suit l’entrée en vigueur de 
 réglementations suivantes sont applicables:
 a.
 
-12
-
-13
-
-14
-15
-
-28
-
 les tâches visées à l’art. 53, al. 2, LFPr pour lesquelles la Confédération a alloué des subventions en vertu d’une des bases légales citées ci-après continuent à être subventionnées selon ces bases légales:
-1. la loi fédérale du 19 avril 1978 sur la formation professionnelle13;
-2. la loi fédérale du 29 avril 1998 sur l’agriculture14;
-3. la loi fédérale du 4 octobre 1991 sur les forêts15;
+1. la loi fédérale du 19 avril 1978 sur la formation professionnelle15;
+2. la loi fédérale du 29 avril 1998 sur l’agriculture16;
+3. la loi fédérale du 4 octobre 1991 sur les forêts17;
+4. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social18.
 
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992
-288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822
-art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992
-288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822
-art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
-RS 910.1
-RS 921.0
-
-Formation professionnelle - O
-
-4.
 b.
-
-412.101
-
-la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social16.
 
 les autres tâches visées à l’art. 53, al. 2, LFPr sont encouragées par la
 Confédération dans la limite des moyens financiers disponibles, conformément à l’art. 53, al. 1, LFPr.
@@ -1936,6 +1936,26 @@ d’un projet de construction ont été présentés à l’office avant la date 
 projet, est présenté, des subventions ne sont octroyées en vertu de l’ancien droit que
 si le projet de construction est présenté au plus tard dans un délai de quatre ans à
 compter de la date d’entrée en vigueur de la LFPr.
+
+15
+
+16
+17
+18
+
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992
+288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822
+art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
+RS 910.1
+RS 921.0
+[RO 1992 1973. RO 2003 4557 annexe ch. I 2]
+
+29
+
+412.101
+
+Formation spéciale
+
 3 Si une subvention a été allouée pour un projet de construction, le décompte final
 
 pour le projet réalisé doit être présenté au plus tard dans un délai de dix ans à compter de la date d’entrée en vigueur de la LFPr. Si le décompte final est présenté après
@@ -1955,32 +1975,27 @@ Entrée en vigueur
 Art. 79
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-16
+30
 
-RS 412.31
-
-29
+Formation professionnelle - O
 
 412.101
-
-Formation spéciale
-
 Annexe
 (art. 74)
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)17 est
+L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)19 est
 abrogée.
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
 1. Ordonnance du 14 décembre 1998 concernant la gestion de
-l’immobilier et la logistique de la Confédération (OILC)18
+l’immobilier et la logistique de la Confédération (OILC)20
 Art. 21, al. 1
 ...
 
-2. Ordonnance du 30 novembre 1992 sur les forêts19
+2. Ordonnance du 30 novembre 1992 sur les forêts21
 Art. 33
 ...
 Art. 51, al. 2 et 3
@@ -1988,14 +2003,20 @@ Art. 51, al. 2 et 3
 
 ...
 
-17
-18
 19
-
-30
+20
+21
 
 [RO 1979 1712, 1985 670 ch. I 1, 1993 7, 1998 1822 art. 26, 2001 979 ch. II]
 RS 172.010.21. La modification mentionnée ci-dessous est insérée dans ladite
 ordonnance.
 RS 921.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
+
+31
+
+412.101
+
+32
+
+Formation spéciale
