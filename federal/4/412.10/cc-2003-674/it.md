@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr)"
 short: "LFPr"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20050101-it-pdf-a.pdf"
+version: "2005-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20051005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20051005-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.10
 
 (Legge sulla formazione professionale, LFPr)
-del 13 dicembre 2002 (Stato 14 dicembre 2004)
+del 13 dicembre 2002 (Stato 4 ottobre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 63 della Costituzione federale1;
@@ -805,7 +805,8 @@ Esigenze relative alle procedure di qualificazione
 1 Il Consiglio federale disciplina le esigenze relative alle procedure di qualificazione.
 
 Garantisce la qualità e la comparabilità delle procedure di qualificazione. I criteri di
-valutazione utilizzati nelle procedure di qualificazione devono essere oggettivi e trasparenti e garantire pari opportunità.
+valutazione utilizzati nelle procedure di qualificazione devono essere oggettivi e
+trasparenti e garantire pari opportunità.
 2 L’ammissione alle procedure di qualificazione non è vincolata alla frequentazione
 
 di cicli di formazione determinati. L’Ufficio federale disciplina le condizioni di
@@ -1117,7 +1118,8 @@ sede (art. 23 cpv. 1),
 7. cicli di formazione in scuole specializzate superiori (art. 29),
 8. formazione professionale continua (art. 30 a 32),
 9. corsi di formazione per formatori (art. 45),
-10. qualifica dei consulenti in orientamento professionale, negli studi e nella carriera (art. 50).
+10. qualifica dei consulenti in orientamento professionale, negli studi e
+nella carriera (art. 50).
 
 b.
 
@@ -1224,9 +1226,9 @@ c.
 
 include sufficienti provvedimenti che assicurino lo sviluppo della qualità.
 
-2 Il Consiglio federale può prevedere altri oneri e altre condizioni. Disciplina il cal-
+2 Il Consiglio federale può prevedere altri oneri e altre condizioni. Disciplina il
 
-colo dei contributi.
+calcolo dei contributi.
 Art. 58
 
 Riduzione e rifiuto dei contributi
@@ -1449,7 +1451,8 @@ Istruzione speciale
 Delega di compiti a terzi
 
 La Confederazione e i Cantoni possono affidare a organizzazioni del mondo del
-lavoro compiti d’esecuzione.
+lavoro compiti d’esecuzione. Queste organizzazioni possono riscuotere emolumenti
+per le loro decisioni e per i servizi da loro prestati.17
 Art. 68
 
 Riconoscimento di diplomi e certificati esteri; cooperazione
@@ -1500,7 +1503,12 @@ capoverso 2 lettera b.
 
 autorità che concedono i sussidi raccomandazioni relative ai progetti da valutare.
 
+17
+
 22
+
+Per. introdotto dal n. II della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
+(RU 2005 4635 4643; FF 2004 113).
 
 Formazione professionale
 
@@ -1542,9 +1550,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200417
+Data dell’entrata in vigore: 1° gennaio 200418
 
-17
+18
 
 DCF del 19 nov. 2003 (RU 2003 4579).
 
@@ -1562,34 +1570,34 @@ I
 Le seguenti leggi sono abrogate:
 1.
 
-legge federale del 19 aprile 197818 sulla formazione professionale;
+legge federale del 19 aprile 197819 sulla formazione professionale;
 
 2.
 
-legge federale del 19 giugno 199219 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
+legge federale del 19 giugno 199220 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
 
 II
 Gli atti legislativi seguenti sono modificati come segue:
 
-1. Legge federale del 16 dicembre 194320 sull’organizzazione giudiziaria
+1. Legge federale del 16 dicembre 194321 sull’organizzazione giudiziaria
 Art. 99 cpv. 1 lett. f
 ...
 
-2. Legge federale del 26 marzo 193121 concernente la dimora e il
+2. Legge federale del 26 marzo 193122 concernente la dimora e il
 domicilio degli stranieri
 Art. 17 cpv. 2bis
 ...
 
-3. Codice delle obbligazioni22
+3. Codice delle obbligazioni23
 Art. 344
 ...
 
-18
-
 19
+
 20
 21
 22
+23
 
 24
 
@@ -1616,22 +1624,22 @@ Art. 346
 Art. 346a
 ...
 
-4. Decreto federale del 13 giugno 1951 23 concernente la Croce Rossa
+4. Decreto federale del 13 giugno 1951 24 concernente la Croce Rossa
 svizzera
 Art. 2 cpv. 1
 ...
 Art. 3 cpv. 2 e 3
 ...
 
-5. Legge federale del 29 aprile 1998 24 sull’agricoltura
+5. Legge federale del 29 aprile 1998 25 sull’agricoltura
 Ingresso
 ...
 Titolo prima dell’art. 113
 ...
 Capitolo 2 (art. 118–135)
 Abrogato
-23
 24
+25
 
 RS 513.51. Le modificazioni qui appresso sono state inserite nel DF menzionato.
 RS 910.1. Le modificazioni qui appresso sono state inserite nella LF menzionata.
@@ -1657,16 +1665,15 @@ Art. 138
 Art. 139
 ...
 
-6. Legge federale del 4 ottobre 199125 sulle foreste
+6. Legge federale del 4 ottobre 199126 sulle foreste
 Ingresso
 ...
 Art. 29 cpv. 4
 ...
-
 Art. 39 cpv. 1 e 2
 ...
 
-25
+26
 
 26
 
