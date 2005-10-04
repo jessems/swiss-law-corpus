@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr)"
 short: "OFPr"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20040101-it-pdf-a.pdf"
+version: "2005-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20051005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20051005-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.101
 
 (OFPr)
-del 19 novembre 2003 (Stato 30 dicembre 2003)
+del 19 novembre 2003 (Stato 4 ottobre 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 65 capoverso 1 della legge del 13 dicembre 20021 sulla
@@ -1480,9 +1480,11 @@ formazione professionale.
 3 I progetti non sono sostenuti per più di quattro anni. Il sostegno è prorogato al
 
 massimo di un anno.
-7 RS 613.12
+7
 
 22
+
+RS 613.12
 
 Formazione professionale – O
 
@@ -1707,7 +1709,33 @@ il ciclo di formazione comprende, oltre a qualifiche teoriche, anche qualifiche 
 lieri.
 4 Sono fatti salvi gli accordi internazionali.
 
+Art. 69a9
+
+Emolumenti
+
+1 Per decisioni e prestazioni nel campo del riconoscimento di diplomi esteri, gli
+
+emolumenti variano tra 100 e 1000 franchi.
+2 La tariffa oraria per emolumenti in funzione del tempo richiesto varia tra 90 e 200
+
+franchi a seconda della funzione del personale competente.
+3 Per il rimanente si applicano le disposizioni dell’ordinanza generale sugli emolu-
+
+menti dell’8 settembre 200410.
+8
+9
+10
+
+RS 220
+Introdotto dal n. II dell'O del 14 set. 2005 (RU 2005 4645).
+RS 172.041.1
+
+25
+
+412.101
 Art. 70
+
+Istruzione speciale
 
 Provvedimenti di compensazione
 (art. 68 LFPr)
@@ -1718,17 +1746,6 @@ subordinato al possesso di un particolare diploma o certificato e il richiedente
 l’Ufficio federale provvede, in collaborazione con i Cantoni o con le organizzazioni
 del mondo del lavoro, ad adottare provvedimenti di compensazione mediante i quali
 è possibile conseguire le qualifiche richieste.
-
-8
-
-RS 220
-
-25
-
-412.101
-
-Istruzione speciale
-
 2 Il capoverso 1 si applica per analogia all’esercizio di un’attività professionale se la
 
 retribuzione o relativi rimborsi da parte di un’assicurazione sociale sono subordinati
@@ -1753,12 +1770,12 @@ altrimenti disciplinata.
 nell’ambito dell’esecuzione dei seguenti accordi internazionali:
 a.
 
-Accordo del 21 giugno 19999 tra la Confederazione Svizzera, da una parte, e
-la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone;
+Accordo del 21 giugno 199911 tra la Confederazione Svizzera, da una parte,
+e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone;
 
 b.
 
-Convenzione del 4 gennaio 196010 istitutiva dell’Associazione europea di
+Convenzione del 4 gennaio 196012 istitutiva dell’Associazione europea di
 libero scambio (AELS).
 
 Art. 72
@@ -1772,7 +1789,20 @@ professionale. Possono chiedere informazioni e prendere visione della documentaz
 2 L’Ufficio federale può chiedere informazioni e delucidazioni ai Cantoni e a terzi
 
 direttamente incaricati dello svolgimento di compiti esecutivi.
+
+11
+12
+
+26
+
+RS 0.142.112.681
+RS 0.632.31
+
+Formazione professionale – O
+
 Art. 73
+
+412.101
 
 Ritiro di certificati e titoli
 (art. 63 LFPr)
@@ -1784,18 +1814,6 @@ perseguimento penale.
 
 zione nel registro pubblico è cancellata.
 
-9
-10
-
-26
-
-RS 0.142.112.681
-RS 0.632.31
-
-Formazione professionale – O
-
-412.101
-
 Sezione 2: Abrogazione e modifica del diritto vigente
 Art. 74
 1 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
@@ -1803,7 +1821,7 @@ Art. 74
 
 federale è competente dell’abrogazione dei regolamenti di tirocinio
 emanati dal Dipartimento in base all’articolo 12 della legge federale del 19 aprile
-197811 sulla formazione professionale.
+197813 sulla formazione professionale.
 
 Sezione 3: Disposizioni transitorie
 Art. 75
@@ -1828,7 +1846,19 @@ normativi in materia di formazione l’Ufficio federale applica le disposizioni 
 di formazione e per le conversioni di titoli nonché per il riconoscimento di diplomi e
 certificati esteri è della Croce Rossa Svizzera (CRS) fino all’entrata in vigore degli
 atti normativi federali determinanti in materia di formazione.
+
+13
+
+[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288
+all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374
+n. I 2, 2003 187 all. n. II 2. RO 2003 4557 all. ch. I 1]
+
+27
+
+412.101
 Art. 76
+
+Istruzione speciale
 
 Responsabili della formazione professionale non soggetti al campo
 di applicazione del diritto anteriore
@@ -1836,28 +1866,12 @@ di applicazione del diritto anteriore
 
 1 I responsabili della formazione professionale non soggetti al campo di applicazione
 
-della legge federale del 19 aprile 197812 sulla formazione professionale che hanno
+della legge federale del 19 aprile 197814 sulla formazione professionale che hanno
 svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai
 sensi degli articoli 44 e 45.
 2 La Commissione federale per i responsabili della formazione professionale verifica
 
 l’equipollenza delle qualifiche dei seguenti responsabili della formazione professionale:
-
-11
-
-12
-
-[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 allegato n. 4, 1992 288
-allegato n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 e allegato n. 1, 1998 1822 art. 2,
-1999 2374 n. I 2, 2003 187 allegato n. II 2. RU 2003 4557 allegato n. I 1].
-[RU 1979 1687]
-
-27
-
-412.101
-
-Istruzione speciale
-
 a.
 
 formatori attivi in corsi interaziendali e in altri luoghi di formazione equivalenti, in scuole d’arti e mestieri e in altre istituzioni riconosciute di formazione professionale pratica;
@@ -1886,20 +1900,37 @@ cui all’articolo 53 capoverso 2 LFPr sono interamente cofinanziati dalla Confe
 disciplinamento:
 a.
 
+14
+15
+16
+17
+18
+
+28
+
 i compiti di cui all’articolo 53 capoverso 2 LFPr per i quali finora la Confederazione ha versato contributi in base a una delle seguenti leggi sono sostenuti anche in seguito in base a tali leggi:
-1. legge federale del 19 aprile 197813 sulla formazione professionale,
-2. legge del 29 aprile 199814 sull’agricoltura,
-3. legge forestale del 4 ottobre 199115,
-4. legge federale del 19 giugno 199216 sugli aiuti finanziari alle scuole superiori di lavoro sociale;
+1. legge federale del 19 aprile 197815 sulla formazione professionale,
+2. legge del 29 aprile 199816 sull’agricoltura,
+3. legge forestale del 4 ottobre 199117,
+4. legge federale del 19 giugno 199218 sugli aiuti finanziari alle scuole superiori di lavoro sociale;
+
+[RU 1979 1687]
+[RU 1979 1687]
+RS 910.1
+RS 921.0
+[RU 1992 1973. RU 2003 4557 all. I 2]
+
+Formazione professionale – O
 
 b.
+
+Art. 78
+
+412.101
 
 gli altri compiti di cui all’articolo 53 capoverso 2 LFPr sono sostenuti dalla
 Confederazione nei limiti dei mezzi a disposizione secondo l’articolo 53
 capoverso 1.
-
-Art. 78
-
 Progetti di costruzione e locazioni
 (art. 73 cpv. 3 LFPr)
 
@@ -1908,23 +1939,6 @@ Progetti di costruzione e locazioni
 costruzione per i quali è stato presentato all’Ufficio federale, prima dell’entrata in
 vigore della LFPr, un programma dei locali con piano d’occupazione, un progetto
 preliminare o un progetto di costruzione.
-
-13
-14
-15
-16
-
-28
-
-[RU 1979 1687]
-RS 910.1
-RS 921.0
-RS 412.31
-
-Formazione professionale – O
-
-412.101
-
 2 Se è presentato un programma dei locali con piano d’occupazione o un progetto
 
 preliminare, i sussidi sono concessi conformemente al diritto anteriore soltanto se un
@@ -1960,30 +1974,30 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 7 novembre 197917 sulla formazione professionale (OFP) è
+L’ordinanza del 7 novembre 197919 sulla formazione professionale (OFP) è
 abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 14 dicembre 199818 sulla gestione immobiliare e la
+1. Ordinanza del 14 dicembre 199820 sulla gestione immobiliare e la
 logistica della Confederazione (OILC)
 Art. 21 cpv. 1
 ...
 
-2. Ordinanza del 30 novembre 199219 sulle foreste
+2. Ordinanza del 30 novembre 199221 sulle foreste
 Art. 33
 ...
 Art. 51 cpv. 2 e 3
 2 Abrogato
 3 ...
 
-17
-18
 19
+20
+21
 
 30
 
 [RU 1979 1712, 1985 670 n. I 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26, 2001
 979 n. II].
-RS 172.010.21. La modificazione qui appresso é stata inserita nell'O menzionata.
-RS 921.01. Le modificazioni qui appresso sono state inserite nell'O menzionata.
+RS 172.010.21. La modificazione qui appresso é stata inserita nell’O menzionata.
+RS 921.01. Le modificazioni qui appresso sono state inserite nell’O menzionata.
