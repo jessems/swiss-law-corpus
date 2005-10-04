@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598"
 title: "Verordnung vom 11. September 1996 über Aufbau und Führung von Fachhochschulen (Fachhochschulverordnung, FHSV)"
 short: "FHSV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20040101-de-pdf-a.pdf"
+version: "2005-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20051005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20051005-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,11 @@ Verordnung
 414.711
 
 (Fachhochschulverordnung, FHSV)
-vom 11. September 1996 (Stand am 11. Mai 2004)
+vom 11. September 1996 (Stand am 4. Oktober 2005)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 23 des Fachhochschulgesetzes vom 6. Oktober 19951 (FHSG),
+gestützt auf die Artikel 16 Absatz 1, 19 Absatz 2 und 23 des Fachhochschulgesetzes
+vom 6. Oktober 19951 (FHSG),2
 verordnet:
 
 1. Kapitel: Fachhochschulen nach Artikel 1 Absatz 1 FHSG
@@ -27,22 +28,12 @@ verordnet:
 Art. 1
 
 Studiengänge
-(Art. 1 Abs. 1 und Art. 16 Abs. 2 FHSG)
 
-1 An Fachhochschulen können Studien in folgenden Bereichen angeboten werden:
+(Art. 1 Abs. 1 FHSG)3
 
-a.
+1 Die Fachhochschulen können Studiengänge in den Fachbereichen nach Artikel 1
 
-Ingenieurwesen, Architektur und Raumplanung, Chemie, Land- und Forstwirtschaft;
-
-b.
-
-Wirtschaft und Dienstleistungen;
-
-c.
-
-Gestaltung.
-
+Absatz 1 FHSG anbieten.4
 2 Das Eidgenössische Volkswirtschaftsdepartement (Departement) handelt im Be-
 
 reich der Forstwirtschaft im Einvernehmen mit dem Eidgenössischen Departement
@@ -50,26 +41,30 @@ des Innern.
 3 Das Departement führt ein Verzeichnis der Fachhochschulen und der anerkannten
 
 Studiengänge, die sie anbieten.
-4 Das Departement kann versuchsweise und befristet neue Studiengänge bewilligen.
+4 Das Departement kann, auf Gesuch der Fachhochschule, versuchsweise und befris-
 
-Art. 2
+tet neue Studiengänge bewilligen und deren Bezeichnung auf der Bachelor- und
+Masterstufe festlegen.5
+Art. 26
 
-Unterrichtssprachen und Allgemeinbildung
-(Art. 4 FHSG)
+Unterrichtssprachen
 
-1 Die Landessprachen sind Unterrichtssprachen. Als zusätzliche Unterrichtssprache
-
-ist das Englische zugelassen.
-2 Ausbildungsgänge, die gesamtschweizerisch nur an einer Fachhochschule angebo-
-
-ten werden, sind nach Möglichkeit mehrsprachig zu führen.
-3 Die allgemeinbildenden Fächer sind durch ein Angebot an fakultativen Kursen zu
-
-ergänzen.
+Die Landessprachen sind Unterrichtssprachen. Als zusätzliche Unterrichtssprache ist
+das Englische zugelassen.
 
 AS 1996 2598
 1
 SR 414.71
+2
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+3
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+4
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+5
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+6
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
 
 1
 
@@ -79,115 +74,57 @@ Art. 3
 Hochschule
 
 Praktikumsstellen
-(Art. 5 Abs. 2 und Art. 6 Abs. 2 FHSG)
+
+(Art. 5 Abs. 1 Bst. b FHSG)7
 
 Die Fachhochschulen unterstützen die Studierenden bei der Suche nach geeigneten
 Praktikumsstellen.
-Art. 4
+Art. 48
+Anerkennung ausländischer Diplome
 
-Berufstätigkeit bei berufsbegleitenden Studien
-(Art. 6 Abs. 1 FHSG)
+Art. 59
 
-Wer das Studium berufsbegleitend absolviert, muss eine Berufstätigkeit von mindestens 50 Prozent im Bereich der gewählten Studienrichtung ausüben. Die Fachhochschule entscheidet über Ausnahmen, namentlich bei Arbeitslosigkeit oder Betreuungspflichten.
-Art. 5
+(Art. 7 Abs. 5 FHSG)
+1 Das Bundesamt für Berufsbildung und Technologie (Bundesamt) oder Dritte nach
 
-Geschützte Titel
-(Art. 7 Abs. 4 FHSG)
-
-1 In den Bereichen Ingenieurwesen, Architektur und Raumplanung, Chemie, Land-
-
-und Forstwirtschaft werden folgende geschützte Titel vergeben:
+Artikel 7 Absatz 5 FHSG können ausländische Diplome und Ausweise einem Diplom einer Fachhochschule gleichstellen, wenn diese:
 a.
 
-Ingenieurin FH/Ingenieur FH;
+vom Herkunftsstaat ausgestellt oder anerkannt worden sind; und
 
 b.
 
-Architektin FH/Architekt FH;
+einem Diplom einer Fachhochschule gleichwertig sind.
+
+2 Ausländische Diplome oder ausländische Ausweise sind gleichwertig, wenn:
+
+a.
+
+sie für die gleiche Bildungsstufe ausgestellt wurden, namentlich wenn dafür
+eine gleichwertige Vorbildung verlangt wurde;
+
+b.
+
+die Bildungsdauer äquivalent ist;
 
 c.
 
-Chemikerin FH/Chemiker FH.
+die Bildungsinhalte vergleichbar sind; und
 
-2 Im Bereich Wirtschaft und Dienstleistungen werden folgende geschützte Titel ver-
+d.
 
-geben:
-a.
+der Bildungsgang neben theoretischen auch praktische Qualifikationen
+umfasst.
 
-Betriebsökonomin FH/Betriebsökonom FH;
+3 Völkerrechtliche Verträge bleiben vorbehalten.
 
-b.
-
-Informations- und Dokumentationsspezialistin FH/Informations- und Dokumentationsspezialist FH;
-
-c.2 Wirtschaftsinformatikerin FH/Wirtschaftsinformatiker FH.
-3 Im Bereich Gestaltung werden folgende geschützte Titel vergeben:
-
-a.
-
-Designerin FH/Designer FH;
-
-b.
-
-Konservatorin-Restauratorin FH/Konservator-Restaurator FH.3
-
-4 Dem geschützten Titel kann der Zusatz «diplomierte»/«diplomierter» vorangestellt
-
-werden. Ebenso kann der Titel durch die Angabe des Studiengangs ergänzt werden.4
-5 Das Departement legt die Titel für die versuchsweise bewilligten Studiengänge
-
-fest.
-
-2
-3
-4
-
-2
-
-Eingefügt durch Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1358).
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1358).
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1358).
-
-Fachhochschulverordnung
-
-Art. 5a5
-
-414.711
-
-Diplomzusatz
-
-Die Fachhochschule stellt die Diplomurkunde mit einem Diplomzusatz (Diploma
-Supplement) aus. Der Diplomzusatz wird in der Unterrichtssprache und in englischer Sprache ausgestellt und gibt in standardisierter Form Auskunft über Studieninhalte und über akademische und berufliche Qualifikationen.
-Art. 6
+Art. 5a10
+Art. 611
 
 Weiterbildungsveranstaltungen
-(Art. 8 Abs. 1 FHSG)
+(Art. 8 FHSG)
 
-1 Als Weiterbildungsveranstaltungen gelten insbesondere:
-
-a.
-
-Nachdiplomkurse;
-
-b.
-
-Nachdiplomstudien.
-
-2 Nachdiplomkurse ermöglichen Personen, die in der Regel über den Abschluss
-
-einer Hochschule oder Höheren Fachschule verfügen, sich mit der Entwicklung in
-thematisch begrenzten Gebieten vertraut zu machen. Die Kursteilnahme wird bestätigt.
-3 Nachdiplomstudien bauen in der Regel auf dem Abschluss einer Hochschule oder
-
-Höheren Fachschule auf. Sie ermöglichen den Studierenden, sich in ein Spezialgebiet zu vertiefen oder sich gezielt Wissen auf einem neuen Gebiet anzueignen.
-Nachdiplomstudien werden mit einer Prüfung abgeschlossen. Wer die Abschlussprüfung bestanden hat, erhält von der Fachhochschule ein eidgenössisch anerkanntes
-Nachdiplom.
-4 Das Departement erlässt Richtlinien über die Anerkennung von Nachdiplomstu-
-
-dien und führt ein Verzeichnis über die anerkannten Nachdiplomstudien.
+Weiterbildungsveranstaltungen müssen sich klar von Bachelor- und Masterstudiengängen unterscheiden.
 Art. 7
 
 Anwendungsorientierte Forschung und Entwicklung,
@@ -197,98 +134,44 @@ Dienstleistungen
 1 Die Trägerschaften von Fachhochschulen stellen sicher, dass Projekte in anwen-
 
 dungsorientierter Forschung und Entwicklung in der Regel in enger Zusammenarbeit
-mit Wirtschaft, Verwaltung oder anderen interessierten Kreisen durchgeführt werden. Die Ergebnisse der mit öffentlichen Mitteln finanzierten Forschungs- und
-Entwicklungsarbeiten sind in geeigneter Form zu veröffentlichen.
-2 Als Dienstleistungen bieten die Fachhochschulen insbesondere Beratungen, Stu-
+7
+8
+9
+10
+11
 
-dien und Gutachten, Weiterbildungsveranstaltungen nach Artikel 6, betriebsinterne
-Weiterbildung sowie anwendungsorientierte Forschung und Entwicklung an.
+2
+
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Aufgehoben durch Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Eingefügt durch Ziff. I der V vom 24. April 2002 (AS 2002 1358). Aufgehoben durch
+Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+
+Fachhochschulverordnung
+
+414.711
+
+mit der Praxis oder anderen interessierten Kreisen durchgeführt werden. Die Ergebnisse der mit öffentlichen Mitteln finanzierten Forschungs- und Entwicklungsarbeiten sind in geeigneter Form zu veröffentlichen.12
+2 Als Dienstleistungen bieten die Fachhochschulen insbesondere Weiterbildungsver-
+
+anstaltungen, Beratungen, Studien und Gutachten sowie anwendungsorientierte
+Forschung und Entwicklung an.13
 3 Dienstleistungen werden grundsätzlich zu Marktpreisen verrechnet. Die Träger-
 
 schaften der Fachhochschulen stellen eine transparente Preisgestaltung sicher.
 
-5
-
-Eingefügt durch Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1358).
-
-3
-
-414.711
-
-Hochschule
-
 2. Abschnitt:
 Kriterien für die Errichtung und Führung einer Fachhochschule
-Art. 8
-
-Organisation
-(Art. 14 Abs. 2 Bst. b FHSG)
-
-Die zweckmässige Organisation setzt namentlich voraus, dass die Fachhochschule:
-a.
-
-über eine Leitungsstruktur verfügt, die die Erfüllung der Ziele des Bundes
-sicherstellt;
-
-b.
-
-die Kompetenzaufteilung innerhalb der Fachhochschule regelt;
-
-c.
-
-betreffend Ausbildungsangebot und Infrastrukturen innerhalb der Fachhochschule Schwerpunkte setzt und die Arbeitsteilung und Zusammenarbeit gewährleistet;
-
-d.
-
-über geeignete Infrastrukturen, wie den Aufgaben entsprechende Unterrichts- und Forschungseinrichtungen sowie Informations- und Dokumentationsstellen, verfügt;
-
-e.
-
-über genügend Arbeitsplätze für Studierende und Lehrkräfte verfügt.
-
-Art. 9
-
-Aufgabenteilung und Zusammenarbeit
-(Art. 14 Abs. 2 Bst. e und Art. 5 Abs. 5 FHSG)
-
-Die Arbeitsteilung und Zusammenarbeit stellt die Fachhochschule sicher, wenn sie
-namentlich:
-a.
-
-mit anderen Fachhochschulen oder universitären Hochschulen die gemeinsame Nutzung von Infrastrukturen gewährleistet;
-
-b.
-
-mit anderen Fachhochschulen und universitären Hochschulen die Mobilität
-von Lehrkräften fördert;
-
-c.
-
-mit anderen Fachhochschulen und universitären Hochschulen die Fortbildung von Lehrkräften plant und anbietet;
-
-d.
-
-geeignete Massnahmen trifft, um die studentische Mobilität zu gewährleisten, insbesondere die gesamtschweizerische Abstimmung des Studienaufbaus und der Inhalte von einzelnen Studienabschnitten verwandter Studiengänge;
-
-e.
-
-in Absprache mit den anderen Fachhochschulen und dem Bedürfnis entsprechend Ausbildungs- und Forschungsschwerpunkte bildet.
-
+Art. 8-914
 Art. 10
 
 Qualitätskontrolle und Evaluation
 (Art. 14 Abs. 2 Bst. f FHSG)
 
 Die Fachhochschule wendet ein System der Qualitätskontrolle und internen Evaluation an, das auch die Beurteilung durch die Studierenden einschliesst.
-
-4
-
-Fachhochschulverordnung
-
 Art. 11
-
-414.711
 
 Zielvorgaben des Bundes
 (Art. 16 Abs. 1 FHSG)
@@ -324,7 +207,21 @@ die personelle Entwicklung.
 2 Das Departement kann weitere Angaben verlangen und über die Entwicklungs-
 
 pläne Richtlinien erlassen.
+
+12
+13
+14
+
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Aufgehoben durch Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+
+3
+
+414.711
 Art. 13
+
+Hochschule
 
 Statistische Angaben
 
@@ -354,22 +251,17 @@ zur Finanzierung, einschliesslich Drittmittel, sowie zur Ausgaben- und Kostenstr
 Erfassungsmodalitäten bezüglich Merkmalslisten und -definitionen, Häufigkeit und
 Fristen fest.
 
-5
-
-414.711
-
-Hochschule
-
 2. Kapitel: Bundesbeiträge
-1. Abschnitt: Anerkennung der Beitragsberechtigung6
+1. Abschnitt: Anerkennung der Beitragsberechtigung15
 Art. 14
 
-...7
-(Art. 15, 18 Abs. 2 und 3 FHSG)
+...16
+
+(Art. 15 und 18 Abs. 2 FHSG)17
 
 Mit der Genehmigung zur Errichtung und Führung einer Fachhochschule wird festgelegt, für welche Studiengänge und Forschungsbereiche die Fachhochschule Bundesbeiträge erhält.
 
-2. Abschnitt:8 Betriebsbeiträge an die Lehre
+2. Abschnitt:18 Betriebsbeiträge an die Lehre
 (Art. 18 Abs. 1 und Art. 19 FHSG)
 
 Art. 15
@@ -380,37 +272,18 @@ Bemessungsgrundlage
 
 für die Lehre. Zu den Betriebskosten zählen die Personalkosten, die Sach- und
 Dienstleistungskosten sowie die sonstigen Betriebskosten wie Nebenkosten, Reinigungskosten und Unterhaltskosten von Anlagen oder Liegenschaften. Die Infrastrukturkosten zählen nicht zu den Betriebskosten.
-2 Zu den Infrastrukturkosten zählen die Fremd- oder Eigenmietkosten, die effektiven
 
-oder die kalkulatorischen Zinsen und die Abschreibungen auf Investitionen, soweit
-sie mit nicht rückzahlbaren Abgeltungen mitfinanziert worden sind.
-3 Das Departement kann festlegen, dass die Verwaltungskosten nur bis zu einem
+15
+16
+17
+18
 
-bestimmten Anteil an den gesamten Betriebskosten berücksichtigt werden.
-Art. 16
-
-Berechnung
-
-Die Beiträge an die Lehre werden auf Grund der gesamtschweizerisch ermittelten
-durchschnittlichen Betriebskosten der Fachhochschulen für den gleichen oder vergleichbaren Diplomstudiengang berechnet. Zur besseren Vergleichbarkeit der Betriebskosten haben die Fachhochschulen das Kostenrechnungsmodell des Bundesamtes für Berufsbildung und Technologie (Bundesamt) zu verwenden.
-Art. 16a
-
-Beiträge an die Weiterbildung
-
-1 Das Departement setzt jährlich einen Betrag für Beiträge an die Weiterbildung fest.
-
-Die Höhe des Betrags ist auf maximal 20 Prozent der auf den Bereich Weiterbildung
-entfallenden Betriebskosten der Fachhochschulen begrenzt.
-
-6
-7
-8
-
-6
+4
 
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1358).
 Aufgehoben durch Ziff. I der V vom 24. April 2002 (AS 2002 1358).
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
 Ursprünglich vor Art. 17. Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit
 1. Jan. 2003 (AS 2002 1358).
 
@@ -418,11 +291,24 @@ Fachhochschulverordnung
 
 414.711
 
-2 Der Betrag wird im Verhältnis der im Vorjahr ausgestellten Nachdiplome auf die
+2 Zu den Infrastrukturkosten zählen die Fremd- oder Eigenmietkosten, die effektiven
 
-Fachhochschulen verteilt.
+oder die kalkulatorischen Zinsen und die Abschreibungen auf Investitionen, soweit
+sie mit nicht rückzahlbaren Abgeltungen mitfinanziert worden sind.
+3 Das Departement kann festlegen, dass die Verwaltungskosten nur bis zu einem
 
-3. Abschnitt: 9
+bestimmten Anteil an den gesamten Betriebskosten berücksichtigt werden.
+Art. 1619
+
+Berechnung
+
+Die Beiträge an die Lehre werden auf Grund der gesamtschweizerisch ermittelten
+durchschnittlichen Betriebskosten der Fachhochschulen für den gleichen oder einen
+vergleichbaren Studiengang oder nach einem gemeinsam mit den Kantonen festgelegten Standardkostensatz berechnet. Zur besseren Vergleichbarkeit der Betriebskosten haben die Fachhochschulen das Kostenrechnungsmodell des Bundesamtes zu
+verwenden.
+Art. 16a20
+
+3. Abschnitt:21
 Betriebsbeiträge an die angewandte Forschung und Entwicklung
 (Art. 18 Abs. 1 und Art. 19 FHSG)
 
@@ -431,6 +317,10 @@ Art. 16b
 
 te Forschung und Entwicklung fest.
 2 Die Beiträge an die einzelnen Fachhochschulen werden wie folgt berechnet:
+
+19
+20
+21
 
 a.
 
@@ -447,7 +337,18 @@ b.
 Die Beiträge werden den einzelnen Fachhochschulen ihrem Anteil an der
 Gesamtsumme der Drittmittel entsprechend ausgerichtet.
 
-4. Abschnitt:10
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Aufgehoben durch Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Eingefügt durch Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 1358).
+
+5
+
+414.711
+
+Hochschule
+
+4. Abschnitt:22
 Betriebsbeiträge an Qualifizierungsmassnahmen für den Aufbau von
 Forschungs- und Weiterbildungskompetenz
 (Art. 18 Abs. 1 und Art. 19 FHSG)
@@ -458,28 +359,11 @@ Art. 16c
 Qualifizierungsmassnahmen für den Aufbau von Forschungs- und Weiterbildungskompetenz fest.
 2 Als Qualifizierungsmassnahmen gelten namentlich:
 
-9
-10
-
 a.
 
 der Aufbau von Angeboten für die didaktische und methodische Weiterbildung von Lehrkräften;
 
-b.
-
-die Förderung des akademischen Nachwuchses.
-
-Eingefügt durch Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 1358).
-Eingefügt durch Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 1358).
-
-7
-
-414.711
-
-Hochschule
-
+b.23 die Förderung des wissenschaftlichen Nachwuchses.
 3 Bemessungsgrundlage bilden die auf diesen Bereich entfallenden Betriebskosten
 
 gemäss Artikel 15 Absatz 1.
@@ -487,7 +371,55 @@ gemäss Artikel 15 Absatz 1.
 
 ten.
 
-5. Abschnitt:11 Betriebsbeiträge an Fremdmieten
+4a. Abschnitt:24
+Betriebsbeiträge an Massnahmen zur tatsächlichen Gleichstellung
+von Mann und Frau
+(Art. 3 Abs. 5, 18 Abs. 1 und 19 FHSG)
+
+Art. 16cbis
+1 Das Departement kann jährlich Beiträge an Massnahmen zur tatsächlichen Gleich-
+
+stellung von Mann und Frau festsetzen.
+2 Als
+
+Massnahmen zur tatsächlichen Gleichstellung von Mann und Frau gelten
+namentlich:
+
+22
+23
+24
+
+6
+
+a.
+
+Massnahmen zur Erhöhung des Anteils des jeweils untervertretenen
+Geschlechts auf der Ebene der Studierenden, des wissenschaftlichen Nachwuchses, der Dozentinnen und Dozenten sowie des Personals, insbesondere
+durch die Einrichtung von Krippenplätzen, die Schaffung von Teilzeitstellen
+sowie das Angebot von Teilzeitstudien;
+
+b.
+
+Massnahmen zur Förderung der Entwicklung von Genderkompetenz;
+
+c.
+
+Massnahmen zur Förderung der Geschlechterforschung.
+
+Eingefügt durch Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 1358).
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Eingefügt durch Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+
+Fachhochschulverordnung
+
+414.711
+
+3 Die Beiträge belaufen sich auf maximal 50 Prozent der anrechenbaren Betriebs-
+
+kosten nach Artikel 15 Absatz 1.
+
+5. Abschnitt:25 Betriebsbeiträge an Fremdmieten
 (Art. 18 Abs. 1 und Art. 19 FHSG)
 
 Art. 16d
@@ -503,10 +435,10 @@ für den Bundesbeitrag werden allenfalls durch die Flächenpauschale begrenzt.
 
 lungsverfahren.
 
-6. Abschnitt: Investitionsbeiträge12
+6. Abschnitt: Investitionsbeiträge26
 (Art. 18 Abs. 1 und Art. 19 FHSG)
 
-Art. 1713
+Art. 1727
 
 Voraussetzungen
 
@@ -516,7 +448,7 @@ und räumlich klar abgrenzbares Bauvorhaben, das 300 000 Franken übersteigt.
 2 Als bauliche Vorhaben gelten der Erwerb, die Erstellung und der Umbau von
 
 Bauten unter Einschluss ihrer Erstausstattung.
-Art. 1814
+Art. 1828
 
 Festsetzung eines Beitrags an bauliche Vorhaben
 
@@ -524,44 +456,44 @@ Festsetzung eines Beitrags an bauliche Vorhaben
 
 des genehmigten Raumprogrammes (Flächenkostenpauschale). Das Departement
 legt die Berechnungskriterien fest.
-
-11
-12
-13
-14
-
-8
-
-Eingefügt durch Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 1358).
-Eingefügt durch Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 1358).
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 1358).
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 1358).
-
-Fachhochschulverordnung
-
-414.711
-
 2 Das Bundesamt kann den Beitrag ausnahmsweise durch Bestimmung der anre-
 
 chenbaren Baukosten auf der Grundlage des Bauprojektes und des Kostenvoranschlages festlegen.
+
+25
+26
+27
+28
+
+Eingefügt durch Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 1358).
+Eingefügt durch Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 1358).
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 1358).
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 1358).
+
+7
+
+414.711
+
+Hochschule
+
 3 Es erlässt Richtlinien über das Eingabe-, Bemessungs- und Auszahlungsverfahren.
 
 Grundsätzlich kommen die Richtlinien für die Bemessung der Bausubventionen des
 Bundes zur Anwendung.
 
-7. Abschnitt: Verfahren für die Beitragsgewährung15
+7. Abschnitt: Verfahren für die Beitragsgewährung29
 (Art. 19 Abs. 2 FHSG)
 
-Art. 1916
+Art. 1930
 
 Gesuchseinreichung
 
 Gesuche um Bundesbeiträge sind beim Bundesamt einzureichen.
-Art. 2017
+Art. 2031
 
 Gesuch um Investitionsbeiträge
 
@@ -590,17 +522,25 @@ den vorgesehenen Aufwand und die vorgesehene Finanzierung.
 2 Beansprucht die Fachhochschule einen Beitrag an eine bauliche Investition mit
 
 voraussichtlichen Anlagekosten von mehr als 10 Millionen Franken, so unterbreitet
-sie vor Ausarbeitung der Pläne das Raumprogramm mit den mutmasslich anfallenden jährlichen Folgekosten dem Bundesamt zur Vorprüfung. Gestützt auf das Ergebnis der Vorprüfung und die Beurteilung der Eidgenössischen Fachhochschulkommission lädt das Bundesamt die Fachhochschule ein, ihm das Vorprojekt, das
-Raumprogramm und die Kostenschätzung zur Genehmigung einzureichen. Die Zusicherung der Bundesbeiträge richtet sich nach dem Bauprojekt.
+sie vor Ausarbeitung der Pläne das Raumprogramm mit den mutmasslich anfallenden jährlichen Folgekosten dem Bundesamt zur Vorprüfung. Gestützt auf das
+Ergebnis der Vorprüfung lädt das Bundesamt die Fachhochschule ein, ihm das
+Vorprojekt, das Raumprogramm und die Kostenschätzung zur Genehmigung einzureichen. Die Zusicherung der Bundesbeiträge richtet sich nach dem Bauprojekt.32
 3 Für bauliche Investitionen bis 10 Millionen Franken reicht die Fachhochschule vor
 
 der Ausarbeitung der Pläne das Raumprogramm dem Bundesamt zur Genehmigung
 ein. Liegt die Genehmigung des Bundesamtes vor, so reicht sie ihm das Bauprojekt,
 das Raumprogramm, den Beschrieb und den Kostenvorschlag ein.
+4 Mit dem Gesuch reicht die Fachhochschule ein Dokument ein, in dem die Träger-
 
-15
-16
-17
+schaft ihr grundsätzliches Einverständnis zur Übernahme ihres finanziellen Anteils
+bestätigt. Ausserdem ist der Nachweis zu erbringen, dass die vorhandenen Infrastrukturen regional bereits ausgelastet sind.
+
+29
+30
+31
+32
+
+8
 
 Eingefügt durch Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 1358).
@@ -608,135 +548,16 @@ Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 1358).
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 1358).
-
-9
-
-414.711
-
-Hochschule
-
-4 Mit dem Gesuch reicht die Fachhochschule ein Dokument ein, in dem die Träger-
-
-schaft ihr grundsätzliches Einverständnis zur Übernahme ihres finanziellen Anteils
-bestätigt. Ausserdem ist der Nachweis zu erbringen, dass die vorhandenen Infrastrukturen regional bereits ausgelastet sind.
-Art. 2118
-
-Anhörung von hochschul- und forschungspolitischen Organen
-zu Investitionsvorhaben
-(Art. 24 Abs. 3 FHSG)
-
-1 Betrifft ein Investitionsvorhaben wissenschaftspolitische, namentlich forschungs-
-
-oder technologiepolitische Grundsatzfragen oder ergeben sich Probleme der gesamtschweizerischen Koordination, so werden folgende Organe angehört:
-a.
-
-die Eidgenössische Fachhochschulkommission;
-
-b.
-
-der Schweizerische Wissenschafts- und Technologierat;
-
-c.
-
-die Träger der Fachhochschulen und ihre gemeinsamen Organe;
-
-d.
-
-die Leitungen der Fachhochschulen;
-
-e.
-
-die Schweizerische Universitätskonferenz;
-
-f.
-
-die mitinteressierten Dienststellen des Bundes.
-
-2 Die genannten hochschul- und forschungspolitischen Organe werden zu einem
-
-Vorhaben in der Regel nur einmal angehört. Eine zweite Anhörung findet statt, wenn
-ein Vorhaben wesentlich geändert wurde.
-
-3. Kapitel: Studiengänge im Zuständigkeitsbereich der Kantone
-(Art. 20 FHSG)
-
-Art. 2219
-1 Finanzhilfen werden an die Fachhochschulstudiengänge in den folgenden Berei-
-
-chen geleistet:
-a.
-
-Gesundheit;
-
-b.
-
-soziale Arbeit;
-
-c.
-
-Musik, Theater und andere Künste;
-
-d.
-
-angewandte Psychologie;
-
-e.
-
-angewandte Linguistik.
-
-2 Für die Entrichtung von Finanzhilfen gilt zusätzlich zu den Erfordernissen nach
-
-Artikel 20 Absatz 2 FHSG, dass die Aufgaben der anbietenden Einrichtung, die
-Zulassungsvoraussetzungen zum Studiengang sowie dessen Ausbildungsziele mit
-18
-19
-
-10
-
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 1358).
-Fassung gemäss Ziff. I der V vom 21. April 2004, in Kraft seit 1. Jan. 2004
-(AS 2004 2349).
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
 
 Fachhochschulverordnung
 
 414.711
 
-denjenigen für Fachhochschulen im Zuständigkeitsbereich des Bundes vergleichbar
-sind.
-3 Der jährlich zur Verfügung stehende Kredit wird wie folgt aufgeteilt:
+Art. 2133
 
-a.
-
-Mindestens 90 Prozent entfallen auf Beiträge an die Betriebskosten für Lehre sowie angewandte Forschung und Entwicklung und höchstens 10 Prozent
-auf Beiträge an Aufbauprojekte, Kooperationsprojekte und Qualifizierungsmassnahmen für den Aufbau von Forschungskompetenz.
-
-b.
-
-Die Beiträge an die Betriebskosten werden zu gleichen Teilen einerseits auf
-die Fachhochschulstudiengänge im Bereich soziale Arbeit und andrerseits
-auf die Fachhochschulstudiengänge in den übrigen in Absatz 1 genannten
-Bereichen aufgeteilt.
-
-4 Die Beiträge an die Betriebskosten werden nach der Anzahl studierender Personen
-
-verteilt. Dabei gilt folgende Gewichtung:
-a.
-
-soziale Arbeit und angewandte Psychologie: Faktor 1;
-
-b.
-
-Gesundheit: Faktor 1.5;
-
-c.
-
-Musik, Theater und andere Künste sowie angewandte Linguistik: Faktor 2.
-
-5 Die Finanzhilfen decken höchstens 20 Prozent der durchschnittlichen Betriebskos-
-
-ten für Lehre sowie angewandte Forschung und Entwicklung je Bereich und höchstens 40 Prozent der Kosten für Projekte und Qualifizierungsmassnahmen.
-6 Gesuche um Finanzhilfen sind beim Bundesamt einzureichen.
+3. Kapitel:34 ...
+Art. 22
 
 4. Kapitel: Vollzug
 1. Abschnitt: Eidgenössische Fachhochschulkommission
@@ -747,7 +568,8 @@ Zusammensetzung
 
 1 Die Eidgenössische Fachhochschulkommission (Kommission) besteht aus höchs-
 
-tens 20 Mitgliedern. In ihr sind der Bund, die Kantone, die Wirtschaft, die Wissenschaft und die Fachhochschulen vertreten.
+tens 20 Mitgliedern. In ihr sind der Bund, die Kantone, die Organisationen der
+Arbeitswelt, die Wissenschaft und die Fachhochschulen vertreten.35
 2 Der
 
 Bundesrat wählt die Präsidentin oder den Präsidenten und die Mitglieder
@@ -765,28 +587,47 @@ das Departement unterliegt.
 kann zu allen hochschul- und forschungspolitischen Organen selbständig
 Kontakte aufnehmen.
 
-3 Das Bundesamt führt die Geschäftsstelle der Kommission.
+3 ...36
 
-11
+2. Abschnitt:37 Gebühren
+Art. 25
+1 Für Verfügungen und Dienstleistungen gelten folgende Gebührenrahmen:
+
+a.
+
+im Bereich der Anerkennung ausländischer Diplome: 100–1000 Franken;
+
+b.
+
+im Bereich Titelumwandlungen: 100–300 Franken.
+
+2 Die Gebühren werden nach Zeitaufwand festgesetzt. Der Stundenansatz beträgt je
+
+nach Funktionsstufe des ausführenden Personals zwischen 90 und 200 Franken.
+33
+34
+35
+36
+37
+
+Aufgehoben durch Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Aufgehoben durch Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Aufgehoben durch Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+
+9
 
 414.711
 
 Hochschule
 
-2. Abschnitt: Errichtung von Fachhochschulen
-(Art. 25 Abs. 1 FHSG)
+3 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-Art. 25
-1 Das zuständige Departement schreibt die Errichtung von Fachhochschulen gesamt-
-
-schweizerisch aus.
-2 Die Ausschreibung richtet sich nach den Zielvorgaben des Bundes im Anhang.
-3 Die Bewerbungen sind innerhalb der durch das Departement angesetzten Frist ein-
-
-zureichen.
+8. September 200438.
 
 5. Kapitel: Schlussbestimmungen
-Art. 2620
+Art. 2639
 
 Übergangsbestimmungen
 (Art. 25 Abs. 1 FHSG)
@@ -816,72 +657,200 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1996 in Kraft.
 
-20
+38
+39
 
-12
+10
 
+SR 172.041.1
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1358).
 
+Fachhochschulverordnung
+
 414.711
+
+Übergangsbestimmungen zur Änderung vom 14. September 200540
+A
+Geschützte Titel
+1 Wer vor dem Inkrafttreten der Änderung vom 14. September 2005 der Fachhoch-
+
+schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom
+17. Dezember 200441 des FHSG in den Fachbereichen nach Artikel 1 Absatz 1
+Buchstaben a–g FHSG ein Fachhochschuldiplom nach bisherigem Recht erworben
+hat, darf je nach Bereich folgende geschützte Titel führen:
+a.
+
+Ingenieurin FH/Ingenieur FH;
+
+b.
+
+Architektin FH/Architekt FH;
+
+c.
+
+Chemikerin FH/Chemiker FH;
+
+d.
+
+Betriebsökonomin FH/Betriebsökonom FH;
+
+e.
+
+Informations- und Dokumentationsspezialistin FH/Informations- und Dokumentationsspezialist FH;
+
+f.
+
+Wirtschaftsinformatikerin FH/Wirtschaftsinformatiker FH;
+
+g.
+
+Designerin FH/Designer FH;
+
+h.
+
+Konservatorin-Restauratorin FH/Konservator-Restaurator FH;
+
+i.
+
+Dipl. Pflegefachfrau FH/Dipl. Pflegefachmann FH;
+
+j.
+
+Dipl. Gesundheits- und Pflegeexpertin FH/Dipl. Gesundheits- und Pflegeexperte FH;
+
+k.
+
+Dipl. Hebamme FH/Dipl. Entbindungspfleger FH;
+
+l.
+
+Dipl. Physiotherapeutin FH/Dipl. Physiotherapeut FH;
+
+m. Dipl. Ergotherapeutin FH/Dipl. Ergotherapeut FH;
+n.
+
+Dipl. Ernährungsberaterin FH/Dipl. Ernährungsberater FH;
+
+o.
+
+Dipl. Fachfrau für medizinisch-technische Radiologie FH/Dipl. Fachmann
+für medizinisch-technische Radiologie FH.
+
+2 Wer vor dem Inkrafttreten der Änderung vom 14. September 2005 der Fachhoch-
+
+schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom
+17. Dezember 2004 des FHSG in den Bereichen nach Artikel 1 Absatz 1 Buchstaben
+h–k FHSG ein Fachhochschuldiplom nach bisherigem Recht erworben hat, darf je
+nach Bereich die geschützten Titel gemäss dem Beschluss des Fachhochschulrates
+vom 25. Oktober 200142 (Anhang des R der Erziehungsdirektorenkonferenz [EDK]
+
+40
+41
+42
+
+AS 2005 4645
+SR 414.71 in fine
+Nicht in der AS veröffentlicht. Der Beschlusstext kann beim Bundesamt für
+Berufsbildung und Technologie (BBT), Effingerstrasse 27, 3003 Bern, bezogen und
+unter www.bbt.admin.ch eingesehen werden.
+
+11
+
+414.711
+
+Hochschule
+
+vom 10. Juni 1999 über die Anerkennung kantonaler Fachhochschuldiplome) führen.
+3 Dem geschützten Titel kann der Zusatz «diplomierte»/«diplomierter» vorangestellt
+
+werden. Ebenso kann der Titel durch die Angabe des Studiengangs ergänzt werden.
+4 Das Departement schützt die versuchsweise bewilligten Titel.
+
+B
+Zusätzliche Titel
+1 Wer vor dem Inkrafttreten der Änderung vom 14. September 2005 der Fachhoch-
+
+schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom
+17. Dezember 200443 des FHSG ein Fachhochschuldiplom nach altem Recht erworben hat, kann ab dem 1. Januar 2009 zusätzlich zu den Titeln nach der Übergangsbestimmung A der Änderung vom 14. September 2005 der Fachhochschulverordnung,
+folgende geschützte Titel führen:
+a.
+
+«Bachelor of Science [Name der FH] in [Bezeichnung des Studiengangs] mit
+Vertiefung in [Bezeichnung der Vertiefungsrichtung]» (Abkürzung: BSc
+[Name der FH]); oder
+
+b.
+
+«Bachelor of Arts [Name der FH] in [Bezeichnung des Studiengangs] mit
+Vertiefung in [Bezeichnung der Vertiefungsrichtung]» (Abkürzung: BA
+[Name der FH]).
+
+2 Die Fachhochschulen entscheiden über die Zuordnung der Titel nach Absatz 1
+
+Buchstaben a und b zu den nach bisherigem Recht erworbenen Fachhochschuldiplomen.
+C
+Weiterbildung
+1 Beiträge an die Weiterbildung werden bis zum 31. Dezember 2006 ausgerichtet.
+2 Das Departement setzt jährlich einen Betrag für Beiträge an die Weiterbildung fest.
+
+Die Höhe des Betrags ist auf maximal 20 Prozent der auf den Bereich Weiterbildung
+entfallenden Betriebskosten der Fachhochschulen begrenzt.
+3 Der Betrag wird im Verhältnis der im Vorjahr ausgestellten Nachdiplome auf die
+
+Fachhochschulen verteilt.
+
+43
+
+12
+
+SR 414.71 in fine
 
 Fachhochschulverordnung
 
-Anhang
-(Art. 11)
+414.711
 
-Zielvorgaben des Bundes für die Aufbauphase (1996–2003)
-Mit diesen Zielvorgaben bestimmt der Bundesrat die Ziele der gesamtschweizerischen Entwicklung der Fachhochschulen gemäss Artikel 1 Absatz 1 FHSG hinsichtlich Leistungsauftrag, Ausbildungs- und Forschungsschwerpunkten sowie Regionalund Forschungspolitik.
-1.
+D
+Finanzhilfen
+1 Der jährlich zur Verfügung stehende Kredit für die Finanzhilfen gemäss Bestim-
 
-In der Schweiz werden ungefähr zehn Fachhochschulen geschaffen, die Studiengänge in den Bereichen Ingenieurwesen, Architektur und Raumplanung,
-Chemie, Landwirtschaft, Wirtschaft und Dienstleistungen sowie Gestaltung
-anbieten.
+mung C der Übergangsbestimmungen zur Änderung des FHSG vom 17. Dezember
+200444 wird wie folgt aufgeteilt:
+a.
 
-2.
+Mindestens 90 Prozent entfallen auf Beiträge an die Betriebskosten für Lehre sowie angewandte Forschung und Entwicklung und höchstens 10 Prozent
+auf Beiträge an Aufbauprojekte, Kooperationsprojekte und Qualifizierungsmassnahmen für den Aufbau von Forschungskompetenz.
 
-Fachhochschulen werden zur Hauptsache durch Anpassung eidgenössisch
-anerkannter Höherer Fachschulen an die neuen Anforderungen errichtet.
+b.
 
-3.
+Die Beiträge an die Betriebskosten werden zu gleichen Teilen einerseits auf
+die Fachhochschulstudiengänge im Bereich soziale Arbeit und andrerseits
+auf die Fachhochschulstudiengänge in den übrigen Bereichen (Art. 1 Abs. 1
+Bst. g und i–k FHSG) aufgeteilt.
 
-Bestehende Ausbildungsangebote sind regional und überregional zusammenzufassen.
+2 Die Beiträge an die Betriebskosten werden nach der Anzahl studierender Personen
 
-4.
+verteilt. Dabei gilt folgende Gewichtung:
+a.
 
-Bei der Bestimmung der Ausbildungs- und Forschungsschwerpunkte ist dafür zu sorgen, dass in allen Sprachregionen und Landesteilen ein ausgewogenes Ausbildungsangebot besteht.
+soziale Arbeit und angewandte Psychologie: Faktor 1;
 
-5.
+b.
 
-Die Trägerschaften treffen Vereinbarungen über Aufgabenteilung und Zusammenarbeit zwischen Fachhochschulen und universitären Hochschulen.
+Gesundheit: Faktor 1.5;
 
-6.
+c.
 
-Bis ins Jahr 2003 wird insbesondere in folgenden Bereichen ein Ausbildungs- und Forschungsangebot aus- beziehungsweise neu aufgebaut:
-a. In Ingenieurwesen und Chemie unter anderem Mikroelektronik, Mikrosystemtechnik, Biotechnologie, Werkstoffe, Verfahrenstechnik mit
-Konstruktionsmethodik und Reverse Engineering sowie Werkzeugmaschineninformatik;
-b. Wirtschaft und Dienstleistungen allgemein und als Teilbereiche unter
-anderem öffentliche Verwaltung/service public, Finanzwissenschaften
-sowie Produktions- und Managementkonzepte (inkl. umweltgerechte
-Produktion, Bauprozesse und Rahmenbedingungen);
-c. Gestaltung allgemein und als Teilbereich unter anderem Industriedesign;
-d. Kommunikation.
+Musik, Theater und andere Künste sowie angewandte Linguistik: Faktor 2.
 
-7.
+3 Die Finanzhilfen decken höchstens 20 Prozent der durchschnittlichen Betriebskos-
 
-Die Studienplätze in den Ausbildungsbereichen nach Ziffer 6 werden durch
-den Abbau des Überangebotes in einzelnen Studienrichtungen geschaffen.
+ten für Lehre und für angewandte Forschung und Entwicklung je Bereich und höchstens 40 Prozent der Kosten für Projekte und Qualifizierungsmassnahmen.
+4 Gesuche um Finanzhilfen sind beim Bundesamt einzureichen.
 
-8.
+44
 
-Die Konkretisierung der Schwerpunktbildung erfolgt unter Berücksichtigung
-der Ziele der Hochschul- und Forschungspolitik des Bundes für die Periode
-2000–2003.
-
-9.
-
-Das Angebot an Weiterbildungsveranstaltungen (Nachdiplomkurse und
-Nachdiplomstudien) wird weiter ausgebaut.
+SR 414.71 in fine
 
 13
 
@@ -889,9 +858,49 @@ Nachdiplomstudien) wird weiter ausgebaut.
 
 Hochschule
 
-10. Die Fachhochschulen bauen Transferzentren auf, die der Wirtschaft mit
-Dienstleistungen und Beratung als Anlaufstelle dienen. Die Trägerschaften
-sorgen für günstige Rahmenbedingungen zur Abwicklung von Vertragsverhandlungen.
-11. Die Fachhochschulen ergreifen Massnahmen, um die Gleichstellung der Geschlechter zu fördern und den Anteil der Frauen zu erhöhen.
+Anhang45
+(Art. 11)
+
+Zielvorgaben des Bundes
+Mit diesen Zielvorgaben bestimmt der Bundesrat die Ziele der gesamtschweizerischen Entwicklung der Fachhochschulen gemäss Artikel 1 FHSG unter Berücksichtigung der nationalen Hochschul- und Forschungspolitik46.
+
+45
+46
 
 14
+
+1.
+
+Die Fachhochschulen stellen die Exzellenz in Lehre und Forschung sicher.
+Sie sorgen für wettbewerbsfähige, praxisorientierte sowie international kompatible Studienangebote. Akkreditierung und Qualitätssicherung tragen dazu
+bei, die Qualität der Institutionen sowie der Studiengänge auf Bachelor- und
+Masterstufe zu fördern.
+
+2.
+
+Die Fachhochschulen verstärken ihre besondere Rolle als Motor von Innovation an der Schnittstelle zwischen Praxis und Wissenschaft. Sie erweitern
+ihre Kooperation mit der Praxis und den anderen Hochschulen, vernetzen
+ihre Forschungsaktivitäten und stellen den Transfer der Forschungsergebnisse sicher.
+
+3.
+
+Die Fachhochschulen stellen eine auf die strategischen und operativen
+Erfordernisse ausgerichtete und standortübergreifende Führung und Organisation sicher.
+
+4.
+
+Bund und Kantone sorgen gemeinsam für eine gesamtschweizerische Koordination der Angebote und die Bildung von Schwerpunkten an den Fachhochschulen. Dazu fassen diese die Ausbildungsangebote regional und überregional zusammen. Sie sorgen für ein vollständiges Studienangebot. Die
+Fachhochschulen engagieren sich für eine optimale Arbeitsteilung mit den
+anderen Hochschulen.
+
+5.
+
+Bund und Kantone sorgen für eine effiziente, optimale und zukunftsgerichtete Finanzierung der Fachhochschulen. Dazu erarbeiten sie gemeinsam
+Grundsätze und Kriterien für die subventionsrechtliche Beitragsberechtigung
+(z. B. Standardkostensatz und minimale Studiengangsgrössen).
+
+Fassung gemäss Ziff. IV der V vom 14. Sept. 2005 (AS 2005 4645).
+Vgl. den Beschluss des Bundesrates vom 17. Nov. 2004 zu den Reformzielen der
+«Hochschullandschaft 2008». Die entsprechende Pressemitteilung vom
+18. Nov. 2004 kann beim Bundesamt für Berufsbildung und Technologie (BBT),
+Effingerstrasse 27, 3003 Bern, bezogen und unter www.admin.ch eingesehen werden.
