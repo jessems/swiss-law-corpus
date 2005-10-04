@@ -5,83 +5,112 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/361"
 title: "Verordnung des WBF vom 4. Juli 2000 über den nachträglichen Erwerb des Fachhochschultitels (VNEF)"
 short: "VNEF"
 lang: "de"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20001001-de-pdf-a.pdf"
+version: "2005-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20051005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20051005-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
+Verordnung des EVD
 über den nachträglichen Erwerb
-des Fachhochschultitels
+des Fachhochschultitels1
 
 414.711.5
 
-vom 4. Juli 2000 (Stand am 26. September 2000)
+vom 4. Juli 2000 (Stand am 4. Oktober 2005)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf die Artikel 57 Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19971
-und Artikel 26 der Fachhochschulverordnung vom 11. September 19962 (FHSV),
+gestützt auf die Übergangsbestimmung B Absatz 1 Buchstabe c zur Änderung vom
+17. Dezember 2004 des Fachhochschulgesetzes vom 6. Oktober 19952 (FHSG),
+Artikel 57 Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes
+vom 21. März 19973
+und Artikel 26 der Fachhochschulverordnung vom 11. September 19964 (FHSV),5
 verordnet:
-
-Art. 1
+Art. 16
 
 Erwerbsvoraussetzungen
 
-Voraussetzung für den Erwerb des Fachhochschultitels ist:
+1 Voraussetzung für den Erwerb des Fachhochschultitels in den Fachbereichen nach
+
+Artikel 1 Absatz 1 Buchstaben a–f FHSG sind:
 a.
 
-ein Diplom einer anerkannten Ingenieurschule HTL, einer Höheren Wirtschafts- und Verwaltungsschule HWV oder einer Höheren Fachschule für
-Gestaltung HFG und
+ein Diplom einer anerkannten Ingenieurschule (HTL), einer Höheren Wirtschafts- und Verwaltungsschule (HWV), einer Höheren Fachschule für
+Gestaltung (HFG), einer Höheren Hauswirtschaftlichen Fachschule (HHF)
+oder ein in den Jahren 1998, 1999 oder 2000 abgeschlossenes Diplomstudium der Hotelfachschule Lausanne (EHL); und
 
 b.
 
-anerkannte Berufspraxis von mindestens fünf Jahren oder ein Nachdiplomkurs auf Hochschulstufe.
+eine anerkannte Berufspraxis von mindestens fünf Jahren oder ein Nachdiplomkurs auf Hochschulstufe.
 
-Art. 2
+2 In den Fachbereichen nach Artikel 1 Absatz 1 Buchstaben h–k FHSG richten sich
+
+die Voraussetzungen für den Erwerb des Fachhochschultitels für Inhaberinnen und
+Inhaber eines Diploms einer höheren Fachschule nach Artikel 13 des Reglementes
+der Erziehungsdirektorenkonferenz über die Anerkennung kantonaler Fachhochschuldiplome vom 10. Juni 19997 in der Fassung vom 31. August 2004.
+
+AS 2000 2287
+1
+Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
+2
+SR 414.71 in fine
+3
+SR 172.010
+4
+SR 414.711
+5
+Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
+6
+Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
+7
+Nicht in der AS veröffentlicht. Das Reglement kann beim Bundesamt für Berufsbildung
+und Technologie (BBT), Effingerstrasse 27, 3003 Bern, bezogen und unter
+www.bbt.admin.ch eingesehen werden.
+
+1
+
+414.711.5
+Art. 28
+
+Hochschule
 
 Anerkannte Berufspraxis
 
-Als anerkannte Berufspraxis gilt eine nach dem Erwerb eines HTL-, HWV- oder
-HFG-Diploms ausgeübte berufliche Tätigkeit im einschlägigen Berufsfeld.
-Art. 3
+Als anerkannte Berufspraxis für Inhaberinnen und Inhaber eines Diploms nach
+Artikel 1 Absatz 1 Buchstabe a gilt eine nach dem Erwerb des HTL-, HWV-, HFG-,
+HHF- oder EHL-Diploms ausgeübte berufliche Tätigkeit im einschlägigen Berufsfeld.
+Art. 39
 
 Nachdiplomkurs auf Hochschulstufe
 
-Der Nachdiplomkurs an einer Hochschule muss mindestens 200 Lektionen umfassen
-und hinsichtlich Zulassung, Lehrkörper und Lehrplan den vom Eidgenössischen
-Volkswirtschaftsdepartement (Departement) erlassenen Richtlinien für Nachdiplomstudien (Art. 6 Abs. 4 FHSV) entsprechen.
+Für Inhaberinnen und Inhaber eines Diploms nach Artikel 1 Absatz 1 Buchstabe a
+muss der Nachdiplomkurs an einer Hochschule mindestens 200 Lektionen oder
+10 Kreditpunkte nach dem Europäischen Kredittransfersystem (European Credit
+Transfer System, ECTS) umfassen. Ein Kreditpunkt entspricht einem Arbeitsaufwand von 25–30 Stunden nach Artikel 2 Absatz 2 der Richtlinien des Fachhochschulrats vom 5. Dezember 200210 für die Umsetzung der Erklärung von Bologna an
+den Fachhochschulen und den Pädagogischen Hochschulen in der Fassung vom
+1. April 2004.
 Art. 4
 
 Einreichung des Gesuchs
 
 1 Das Gesuch hat den Namen, den Vornamen, die Adresse, den Heimatort und das
 
-Geburtsdatum der gesuchstellenden Person sowie Angaben über ihr HTL-, HWVoder HFG-Diplom und ihren Nachdiplomkurs beziehungsweise ihre Berufspraxis zu
-enthalten. Es ist dem Bundesamt für Berufsbildung und Technologie (Bundesamt)
-einzureichen.
+Geburtsdatum der gesuchstellenden Person sowie Angaben über ihr Diplom und
+ihren Nachdiplomkurs beziehungsweise ihre Berufspraxis zu enthalten. Es ist dem
+Bundesamt für Berufsbildung und Technologie (Bundesamt) einzureichen.11
 2 Dem Gesuch sind folgende Dokumente im Original oder in beglaubigter Kopie
 
 beizulegen:
-AS 2000 2287
-1
-SR 172.010
-2
-SR 414.711
-
-1
-
-414.711.5
-
-Hochschule
-
 a.
 
-die Diplomurkunde oder der Notenausweis des HTL-, HWV- oder HFG-Abschlusses;
+die Diplomurkunde oder der Notenausweis des Abschlusses;
 
 b.
 
-und Zeugnisse oder Bestätigungen, die entweder eine einschlägige fünfjährige berufliche Tätigkeit oder den Besuch eines Nachdiplomkurses auf
-Hochschulstufe nachweisen.
+Zeugnisse oder Bestätigungen, die entweder eine einschlägige fünfjährige
+berufliche Tätigkeit oder den Besuch eines Nachdiplomkurses nachweisen.12
 
 3 Das Bundesamt kann nötigenfalls weitere Unterlagen oder zusätzliche Informatio-
 
@@ -93,6 +122,32 @@ Prüfung der Gesuche und Entscheid
 1 Zur Prüfung der Gesuche holt das Bundesamt die Stellungnahme der beratenden
 
 Kommission (Art. 6) ein.
+8
+9
+10
+
+11
+12
+
+2
+
+Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
+Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
+Nicht in der AS veröffentlicht. Die Richtlinien können beim Bundesamt für
+Berufsbildung und Technologie (BBT), Effingerstrasse 27, 3003 Bern, bezogen und auf
+der Website der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
+(www.edk.ch) eingesehen werden.
+Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
+Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
+
+Nachträglicher Erwerb des Fachhochschultitels
+
+414.711.5
+
 2 Die Kommission kann die gesuchstellende Person zur Klärung von Zweifeln im
 
 Zusammenhang mit der nachgewiesenen Berufspraxis zu einem Fachgespräch einladen.
@@ -106,70 +161,84 @@ Beratende Kommission
 
 desamt bei der Beurteilung von Gesuchen berät (Art. 5 Abs. 1). Es bestimmt deren
 Präsidentin oder deren Präsidenten.
-2 In der Kommission soll jeder der drei Bereiche Technik, Wirtschaft und Gestaltung
+2 In der Kommission soll jeder der sechs Bereiche Technik, Wirtschaft, Design,
 
-mit mindestens einer ausgewiesenen Fachperson vertreten sein.
+Gesundheit, soziale Arbeit und Kunst mit mindestens einer ausgewiesenen Fachperson vertreten sein.13
 3 Die Mitglieder sind für eine Amtsdauer von vier Jahren gewählt.
 4 Die Kommission gibt sich ein Reglement, das der Genehmigung durch das Depar-
 
 tement unterliegt.
 5 Im Übrigen gelten die Bestimmungen der Kommissionenverordnung vom 3. Juni
 
-19963 über ausserparlamentarische Kommissionen sowie Leitungsorgane und Vertretungen des Bundes.
+199614 über ausserparlamentarische Kommissionen sowie Leitungsorgane und Vertretungen des Bundes.
 6 Das Bundesamt führt das Sekretariat der Kommission.
 
 Art. 7
 
 Titel
 
-1 Der gesuchstellenden Person wird der entsprechende Fachhochschultitel nach Arti-
+1 Der gesuchstellenden Person wird die Bewilligung zum Tragen des entsprechenden
 
-kel 5 FHSV erteilt.
-2 Mit der Erteilung des Fachhochschultitels darf dessen Inhaberin oder dessen Inha-
+Fachhochschultitels nach der Übergangsbestimmung A zur Änderung vom
+14. September 200515 der FHSV erteilt.16
+2 Mit der Bewilligung zum Tragen des Fachhochschultitels darf dessen Inhaberin
 
-ber den bisherigen HTL-, HWV- oder HFG-Titel nicht mehr führen.
+oder dessen Inhaber die bisherigen Titel der entsprechenden Diplome nach Artikel 1
+Absatz 1 Buchstabe a nicht mehr führen.17
 3 Das Bundesamt führt ein Verzeichnis der Personen, die einen Fachhochschultitel
 
 aufgrund dieser Verordnung tragen.
-
-3
-
-2
-
-SR 172.31
-
-Nachträglicher Erwerb des Fachhochschultitels
-
 Art. 8
-
-414.711.5
 
 Diplomurkunde
 
 1 Die gesuchstellende Person kann eine Diplomurkunde für ihren Fachhochschultitel
 
 verlangen.
+
+13
+14
+15
+16
+17
+
+Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
+SR 172.31
+SR 414.71 in fine
+Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
+Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
+
+3
+
+414.711.5
+
+Hochschule
+
 2 Sie hat das Begehren zusammen mit dem Gesuch um den Fachhochschultitel zu
 
 stellen.
 3 Sie trägt die Kosten der Ausstellung der Urkunde.
 
-Art. 9
+Art. 918
 
 Übergangsbestimmung
 
-Personen, die ihr Studium im Studienjahr 1996/97 begonnen haben, müssen in Abweichung von Artikel 3 einen Nachdiplomkurs von mindestens 100 Lektionen
-nachweisen.
+Personen, die ihr Studium im Studienjahr 1996/1997 begonnen haben, müssen in
+Abweichung von Artikel 3 einen Nachdiplomkurs von mindestens 100 Lektionen
+oder 5 Kreditpunkte nachweisen. Diese Bestimmung gilt nicht für Inhaberinnen oder
+Inhaber eines Diploms nach Artikel 1 Absatz 2.
 Art. 10
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2000 in Kraft.
 
-3
-
-414.711.5
+18
 
 4
 
-Hochschule
+Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
