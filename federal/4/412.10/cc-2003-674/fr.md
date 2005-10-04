@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)"
 short: "LFPr"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20050101-fr-pdf-a.pdf"
+version: "2005-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20051005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20051005-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la formation professionnelle
 412.10
 
 (LFPr)
-du 13 décembre 2002 (Etat le 14 décembre 2004)
+du 13 décembre 2002 (Etat le 4 octobre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 63 de la Constitution1,
@@ -499,14 +499,6 @@ périodiquement.
 2 Ils doivent avoir obtenu l’autorisation du canton pour former des apprentis; l’auto-
 
 risation du canton ne fait l’objet d’aucun émolument.
-Art. 21
-
-Ecole professionnelle
-
-1 L’école
-
-professionnelle dispense la formation scolaire. Celle-ci comprend un
-enseignement professionnel et un enseignement de culture générale.
 
 5
 6
@@ -520,6 +512,15 @@ en vigueur depuis le 1er janv. 2005 (RS 170.512).
 412.10
 
 Formation spéciale
+
+Art. 21
+
+Ecole professionnelle
+
+1 L’école
+
+professionnelle dispense la formation scolaire. Celle-ci comprend un
+enseignement professionnel et un enseignement de culture générale.
 
 2 L’école professionnelle a un mandat de formation qui lui est propre. Elle:
 
@@ -576,7 +577,6 @@ de cours spécialisés intercantonaux lorsqu’une telle mesure est adaptée à 
 visé, qu’elle favorise la disponibilité des entreprises formatrices, qu’elle n’engendre
 pas de surcoûts excessifs et qu’elle n’occasionne pas de préjudices majeurs pour les
 participants.
-
 8
 
 Formation professionnelle - LF
@@ -769,16 +769,6 @@ le niveau exigé en fin d’études, les procédures de qualification, les certi
 
 filières de formation reconnues par la Confédération.
 
-Chapitre 4
-
-Formation continue à des fins professionnelles
-
-Art. 30
-
-Objet
-
-La formation continue à des fins professionnelles a pour but, dans un cadre structuré:
-
 7
 8
 
@@ -792,6 +782,15 @@ officielles, en vigueur depuis le 1er janv. 2005 (RS 170.512).
 
 Formation spéciale
 
+Chapitre 4
+
+Formation continue à des fins professionnelles
+
+Art. 30
+
+Objet
+
+La formation continue à des fins professionnelles a pour but, dans un cadre structuré:
 a.
 
 de renouveler, d’approfondir et de compléter les qualifications professionnelles des participants et de leur permettre d’en acquérir de nouvelles;
@@ -840,7 +839,18 @@ Examens et autres procédures de qualification
 
 Les qualifications professionnelles sont attestées par un examen global, par une
 combinaison d’examens partiels ou par d’autres procédures de qualification reconnues par l’office.
+
+9
+
+12
+
+RS 837.0
+
+Formation professionnelle - LF
+
 Art. 34
+
+412.10
 
 Conditions relatives aux procédures de qualification
 
@@ -851,18 +861,7 @@ en assure la qualité et la comparabilité. Les critères d’appréciation util
 2 L’admission est indépendante du fait d’avoir suivi ou non une filière de formation
 
 déterminée. L’office règle les conditions d’admission aux procédures de qualification.
-
-9
-
-12
-
-RS 837.0
-
-Formation professionnelle - LF
-
 Art. 35
-
-412.10
 
 Encouragement des autres procédures de qualification
 
@@ -908,6 +907,13 @@ Certificat fédéral de maturité professionnelle
 
 fédéral de capacité qui a réussi l’examen de maturité professionnelle reconnu par la
 Confédération ou qui a suivi avec succès une procédure de qualification équivalente.
+
+13
+
+412.10
+
+Formation spéciale
+
 2 Conformément aux dispositions de la loi fédérale du 6 octobre 1995 sur les hautes
 
 écoles spécialisées10, le certificat fédéral de maturité professionnelle autorise son
@@ -917,17 +923,7 @@ d’admission.
 
 délivrent les certificats. La Confédération peut elle aussi, à titre complémentaire,
 organiser de tels examens.
-
-10
-
-RS 414.71
-
-13
-
-412.10
 Art. 40
-
-Formation spéciale
 
 Procédures de qualification
 
@@ -975,7 +971,18 @@ diplôme est décerné à la personne qui a réussi l’examen professionnel fé
 tient un registre public des noms des titulaires d’un brevet ou d’un
 
 diplôme.
+
+10
+
+14
+
+RS 414.71
+
+Formation professionnelle - LF
+
 Art. 44
+
+412.10
 
 Ecoles supérieures
 
@@ -985,12 +992,6 @@ cation équivalente dans une école supérieure obtient un diplôme de l’écol
 2 La procédure d’examen et la procédure de qualification équivalente sont régies par
 
 les prescriptions minimales prévues à l’art. 29, al. 3.
-
-14
-
-Formation professionnelle - LF
-
-412.10
 
 Chapitre 6
 Formation des responsables de la formation professionnelle
@@ -1038,7 +1039,12 @@ a.
 d’assurer la formation et la formation continue des responsables de la formation professionnelle, notamment des enseignants, lorsque la compétence
 n’en appartient pas aux cantons;
 
+15
+
+412.10
 b.
+
+Formation spéciale
 
 de faire de la recherche, de mener des études et des projets pilotes et de fournir des prestations de services dans le domaine de la formation professionnelle et de la formation continue à des fins professionnelles.
 
@@ -1046,13 +1052,6 @@ de faire de la recherche, de mener des études et des projets pilotes et de four
 4 Le Conseil fédéral réglemente l’institut. Il le scinde en antennes régionales de
 
 manière à tenir compte des besoins des cantons et des régions linguistiques.
-
-15
-
-412.10
-
-Formation spéciale
-
 5 Le compte, le budget et la planification financière de l’institut sont régis par la loi
 
 fédérale du 6 octobre 1989 sur les finances de la Confédération11. Le Conseil fédéral
@@ -1099,7 +1098,6 @@ et de carrière.
 
 avec les mesures relatives au marché du travail prévues par la loi du 25 juin 1982 sur
 l’assurance-chômage12.
-
 11
 12
 
@@ -1167,7 +1165,7 @@ dans une formation professionnelle initiale13 de deux ans (art. 18, al. 2),
 2. de mesures préparant à la formation professionnelle initiale (art. 12),
 3. d’écoles professionnelles (art. 21),
 4. de cours interentreprises et de cours d’autres lieux de formation comparables (art. 23),
-5. de cours de formation générale approfondie menant à la maturité professionnelle fédérale (art. 25),
+
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
 
 17
@@ -1176,9 +1174,10 @@ Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl
 
 Formation spéciale
 
-6.
+5.
 
-de cours de préparation aux examens professionnels fédéraux et aux
+de cours de formation générale approfondie menant à la maturité professionnelle fédérale (art. 25),
+6. de cours de préparation aux examens professionnels fédéraux et aux
 examens professionnels fédéraux supérieurs (art. 28),
 7. de filières de formation dans les écoles supérieures (art. 29),
 8. de cours de formation continue à des fins professionnelles (art. 30 à 32),
@@ -1249,7 +1248,6 @@ les mesures permettant d’assurer et d’étendre l’offre de places d’appre
 2 Les subventions en faveur de prestations d’intérêt public ne sont accordées que
 
 pour des prestations à long terme qui ne pourraient être fournies sans subventions.
-
 18
 
 Formation professionnelle - LF
@@ -1444,6 +1442,12 @@ sans avoir conclu de contrat d’apprentissage (art. 14).
 
 2 En cas de faute légère, l’autorité de jugement peut adresser un avertissement.
 
+21
+
+412.10
+
+Formation spéciale
+
 Art. 63
 
 Abus de titre
@@ -1459,12 +1463,6 @@ b.
 
 utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou
 suivi avec succès une procédure de qualification équivalente.
-
-21
-
-412.10
-
-Formation spéciale
 
 2 Les dispositions pénales de la loi fédérale du 19 décembre 1986 contre la concur-
 
@@ -1512,8 +1510,23 @@ Art. 67
 
 Tâches confiées à des tiers
 
-La Confédération et les cantons peuvent confier des tâches d’exécution de la présente loi aux organisations du monde du travail.
+La Confédération et les cantons peuvent confier des tâches d’exécution de la présente loi aux organisations du monde du travail. Celles-ci peuvent prélever des
+émoluments pour les décisions et services rendus.16
+
+15
+16
+
+22
+
+RS 241
+Phrase introduite par le ch II de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
+(RO 2005 4635 4643; FF 2004 117).
+
+Formation professionnelle - LF
+
 Art. 68
+
+412.10
 
 Reconnaissance des diplômes et des certificats étrangers;
 coopération et mobilité internationales
@@ -1524,18 +1537,7 @@ de la formation professionnelle couverte par la présente loi.
 2 Il peut conclure de sa propre autorité des accords internationaux encourageant la
 
 coopération et la mobilité internationales dans le domaine de la formation professionnelle.
-
-15
-
-22
-
-RS 241
-
-Formation professionnelle - LF
-
 Art. 69
-
-412.10
 
 Commission fédérale de la formation professionnelle
 
@@ -1582,19 +1584,19 @@ Le département institue une Commission fédérale de la maturité professionnel
 organe consultatif est notamment chargé de la reconnaissance des procédures de
 qualification.
 
+23
+
+412.10
+
+Formation spéciale
+
 Chapitre 10 Dispositions finales
 Art. 72
 
 Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
-
-23
-
-412.10
 Art. 73
-
-Formation spéciale
 
 Dispositions transitoires
 
@@ -1616,9 +1618,9 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200416
+Date de l’entrée en vigueur: 1er janvier 200417
 
-16
+17
 
 24
 
@@ -1635,34 +1637,34 @@ I
 Sont abrogées:
 1.
 
-la loi fédérale du 19 avril 1978 sur la formation professionnelle17
+la loi fédérale du 19 avril 1978 sur la formation professionnelle18
 
 2.
 
-la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social18
+la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social19
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-1. Loi fédérale d’organisation judiciaire du 16 décembre 194319
+1. Loi fédérale d’organisation judiciaire du 16 décembre 194320
 Art. 99, al. 1, let. f
 ...
 
 2. Loi fédérale du 26 mars 1931 sur le séjour et l’établissement
-des étrangers20
+des étrangers21
 Art. 17, al. 2bis
 ...
 
-3. Code des obligations21
+3. Code des obligations22
 Art. 344
 ...
 
-17
-
 18
+
 19
 20
 21
+22
 
 [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 appendice ch. 4,
 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1,
@@ -1689,13 +1691,13 @@ Art. 346
 Art. 346a
 ...
 
-4. Arrêté fédéral du 13 juin 1951 concernant la Croix-Rouge suisse22
+4. Arrêté fédéral du 13 juin 1951 concernant la Croix-Rouge suisse23
 Art. 2, al. 1
 ...
 Art. 3, al. 2 et 3
 ...
 
-5. Loi du 29 avril 1998 sur l’agriculture23
+5. Loi du 29 avril 1998 sur l’agriculture24
 Préambule
 ...
 Titre précédant l’art. 113
@@ -1704,8 +1706,8 @@ Titre précédant l’art. 113
 Chapitre 2 (art. 118 à 135)
 Abrogé
 
-22
 23
+24
 
 26
 
@@ -1732,7 +1734,7 @@ Art. 138
 Art. 139
 ...
 
-6. Loi du 4 octobre 1991 sur les forêts24
+6. Loi du 4 octobre 1991 sur les forêts25
 Préambule
 ...
 Art. 29, al. 4
@@ -1740,7 +1742,7 @@ Art. 29, al. 4
 Art. 39, al. 1 et 2
 ...
 
-24
+25
 
 RS 921.0. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 

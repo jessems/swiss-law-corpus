@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 short: "BBG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20050101-de-pdf-a.pdf"
+version: "2005-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20051005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20051005-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 412.10
 
 (Berufsbildungsgesetz, BBG)
-vom 13. Dezember 2002 (Stand am 14. Dezember 2004)
+vom 13. Dezember 2002 (Stand am 4. Oktober 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 63 der Bundesverfassung1,
@@ -86,7 +86,7 @@ BBl 2000 5686
 
 412.10
 
-Berufsbildungsgesetz
+Spezialausbildung
 
 f.
 
@@ -155,7 +155,7 @@ qualifizierte Forschungseinrichtungen gewährleistet werden.
 
 2
 
-Spezialausbildung
+Berufsbildungsgesetz
 
 Art. 5
 
@@ -227,7 +227,7 @@ den Lernenden angemessene Mitspracherechte ein.
 412.10
 Art. 11
 
-Berufsbildungsgesetz
+Spezialausbildung
 
 Private Anbieter
 
@@ -283,7 +283,7 @@ werden kann.
 
 SR 220
 
-Spezialausbildung
+Berufsbildungsgesetz
 
 412.10
 
@@ -361,7 +361,7 @@ SR 415.0
 
 412.10
 
-Berufsbildungsgesetz
+Spezialausbildung
 
 2 Die Vermittlung der beruflichen Grundbildung findet in der Regel an folgenden
 Lernorten statt:
@@ -427,7 +427,7 @@ Grundbildungen.
 
 6
 
-Spezialausbildung
+Berufsbildungsgesetz
 
 Art. 19
 
@@ -511,7 +511,7 @@ Eingefügt durch Art. 21 Ziff. 2 des Publikationsgesetzes vom 18. Juni 2004, in 
 412.10
 c.
 
-Berufsbildungsgesetz
+Spezialausbildung
 
 fördert die tatsächliche Gleichstellung von Frau und Mann sowie die Beseitigung von Benachteiligungen von Menschen mit Behinderungen durch entsprechende Bildungsangebote und -formen.
 
@@ -570,7 +570,7 @@ befreien, wenn die Bildungsinhalte in einem betrieblichen Bildungszentrum oder i
 einer Lehrwerkstätte vermittelt werden.
 8
 
-Spezialausbildung
+Berufsbildungsgesetz
 
 412.10
 
@@ -644,7 +644,7 @@ an einer Fachhochschule.
 
 412.10
 
-Berufsbildungsgesetz
+Spezialausbildung
 
 2 Die erweiterte Allgemeinbildung nach Artikel 17 Absatz 4 kann auch nach dem
 
@@ -708,7 +708,7 @@ SR 170.512
 Vierter Satz eingefügt durch Art. 21 Ziff. 2 des Publikationsgesetzes vom 18. Juni 2004,
 in Kraft seit 1. Jan. 2005 (SR 170.512).
 
-Spezialausbildung
+Berufsbildungsgesetz
 
 Art. 29
 
@@ -780,7 +780,7 @@ und Qualität des Weiterbildungsangebotes fördern.
 
 412.10
 
-Berufsbildungsgesetz
+Spezialausbildung
 
 4 Die vom Bund geförderten Angebote der berufsorientierten Weiterbildung und die
 
@@ -839,7 +839,7 @@ einer Prüfung abgeschlossen oder ein gleichwertiges Qualifikationsverfahren erf
 
 SR 837.0
 
-Spezialausbildung
+Berufsbildungsgesetz
 
 Art. 38
 
@@ -919,7 +919,7 @@ SR 414.71
 412.10
 Art. 43
 
-Berufsbildungsgesetz
+Spezialausbildung
 
 Fachausweis und Diplom; Registereintrag
 
@@ -976,7 +976,7 @@ kann der Bund Angebote bereitstellen.
 
 14
 
-Spezialausbildung
+Berufsbildungsgesetz
 
 Art. 48
 
@@ -1045,7 +1045,7 @@ SR 611.0
 
 412.10
 
-Berufsbildungsgesetz
+Spezialausbildung
 
 Art. 51
 
@@ -1114,7 +1114,7 @@ beruflichen Grundbildungen (Art. 18 Abs. 2),
 
 SR 837.0
 
-Spezialausbildung
+Berufsbildungsgesetz
 
 412.10
 
@@ -1198,7 +1198,7 @@ dienen (Art. 1 Abs. 1).
 
 412.10
 
-Berufsbildungsgesetz
+Spezialausbildung
 
 2 Beiträge für Leistungen im öffentlichen Interesse werden nur gewährt, wenn die
 
@@ -1269,7 +1269,7 @@ entrichtet der Bund 10 Prozent als Beitrag an Projekte und Leistungen nach den
 Artikeln 54 und 55.
 18
 
-Spezialausbildung
+Berufsbildungsgesetz
 
 412.10
 
@@ -1284,7 +1284,8 @@ Insbesondere sollen sie die Betriebe in ihrer Branche in der berufsspezifischen
 Weiterbildung unterstützen.
 3 Der Bundesrat kann auf Antrag der zuständigen Organisation deren Berufsbil-
 
-dungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 195613 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
+dungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur
+Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 195613 über die Allgemeinverbind-licherklärung von Gesamtarbeitsverträgen.
 4 Voraussetzung für die Verbindlicherklärung ist, dass:
 
 a.
@@ -1327,7 +1328,7 @@ SR 221.215.311
 
 412.10
 
-Berufsbildungsgesetz
+Spezialausbildung
 
 9. Kapitel: Rechtsmittel, Strafbestimmungen, Vollzug
 1. Abschnitt: Rechtsmittel
@@ -1396,7 +1397,7 @@ b.
 
 einen Titel verwendet, der den Eindruck erweckt, er oder sie habe die entsprechende Prüfung bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen.
 
-Spezialausbildung
+Berufsbildungsgesetz
 
 412.10
 
@@ -1442,7 +1443,7 @@ Art. 67
 
 Übertragung von Aufgaben an Dritte
 
-Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen.
+Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.15
 Art. 68
 
 Anerkennung ausländischer Diplome und Ausweise; internationale
@@ -1456,15 +1457,18 @@ dung kann der Bundesrat in eigener Zuständigkeit internationale Vereinbarungen
 abschliessen.
 
 14
+15
 
 SR 241
+Satz eingefügt durch Ziff. II des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
+(AS 2005 4635 4643; BBl 2004 145).
 
 21
 
 412.10
 Art. 69
 
-Berufsbildungsgesetz
+Spezialausbildung
 
 Eidgenössische Berufsbildungskommission
 
@@ -1528,7 +1532,7 @@ ersetzen.
 innert vier Jahren statt.
 22
 
-Spezialausbildung
+Berufsbildungsgesetz
 
 412.10
 
@@ -1542,9 +1546,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200415
+Datum des Inkrafttretens: 1. Januar 200416
 
-15
+16
 
 BRB vom 19. Nov. 2003 (AS 2003 4579)
 
@@ -1552,7 +1556,7 @@ BRB vom 19. Nov. 2003 (AS 2003 4579)
 
 412.10
 
-Berufsbildungsgesetz
+Spezialausbildung
 
 Anhang
 (Art. 72)
@@ -1562,34 +1566,34 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 19. April 197816 über die Berufsbildung
+Bundesgesetz vom 19. April 197817 über die Berufsbildung
 
 2.
 
-Bundesgesetz vom 19. Juni 199217 über Finanzhilfen an die Höheren Fachschulen im Sozialbereich
+Bundesgesetz vom 19. Juni 199218 über Finanzhilfen an die Höheren Fachschulen im Sozialbereich
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesrechtspflegegesetz vom 16. Dezember 194318
+1. Bundesrechtspflegegesetz vom 16. Dezember 194319
 Art. 99 Abs. 1 Bst. f
 ...
 
-2. Bundesgesetz vom 26. März 193119 über Aufenthalt
+2. Bundesgesetz vom 26. März 193120 über Aufenthalt
 und Niederlassung der Ausländer
 Art. 17 Abs. 2bis
 ...
 
-3. Obligationenrecht20
+3. Obligationenrecht21
 Art. 344
 ...
 
-16
-
 17
+
 18
 19
 20
+21
 
 24
 
@@ -1601,7 +1605,7 @@ SR 173.110. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 142.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
-Spezialausbildung
+Berufsbildungsgesetz
 
 412.10
 
@@ -1616,14 +1620,14 @@ Art. 346
 Art. 346a
 ...
 
-4. Bundesbeschluss vom 13. Juni 195121 betreffend das
+4. Bundesbeschluss vom 13. Juni 195122 betreffend das
 Schweizerische Rote Kreuz
 Art. 2 Abs. 1
 ...
 Art. 3 Abs. 2 und 3
 ...
 
-5. Landwirtschaftsgesetz vom 29. April 199822
+5. Landwirtschaftsgesetz vom 29. April 199823
 Ingress
 …
 Gliederungstitel vor Art. 113
@@ -1631,8 +1635,8 @@ Gliederungstitel vor Art. 113
 ...
 2. Kapitel (Art. 118–135)
 Aufgehoben
-21
 22
+23
 
 SR 513.51. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 910.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
@@ -1641,7 +1645,7 @@ SR 910.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 412.10
 
-Berufsbildungsgesetz
+Spezialausbildung
 
 Gliederungstitel vor Art. 136
 
@@ -1659,7 +1663,7 @@ Art. 138
 Art. 139
 ...
 
-6. Waldgesetz vom 4. Oktober 199123
+6. Waldgesetz vom 4. Oktober 199124
 Ingress
 ...
 Art. 29 Abs. 4
@@ -1667,7 +1671,7 @@ Art. 29 Abs. 4
 Art. 39 Abs. 1 und 2
 ...
 
-23
+24
 
 26
 
