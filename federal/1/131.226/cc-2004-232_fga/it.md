@@ -4,8 +4,8 @@ sr: "131.226"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/232_fga"
 title: "Costituzione del Cantone dei Grigioni, del 14 settembre 2003"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-232_fga-20040101-it-pdf-a.pdf"
+version: "2005-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20051006/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-232_fga-20051006-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,8 +14,7 @@ del Cantone dei Grigioni
 
 131.226
 
-accettata dal Popolo il 18 maggio 2003/14 settembre 2003
-(Stato 6 luglio 2004)
+del 18 maggio 2003/14 settembre 20031 (Stato 18 ottobre 2005)
 
 Noi, Popolo del Cantone dei Grigioni,
 coscienti della nostra responsabilità dinanzi a Dio e nei confronti del prossimo e del
@@ -57,7 +56,11 @@ equivalenti dei Grigioni.
 2 Il Cantone e i comuni sostengono e prendono i provvedimenti neces-
 
 sari per la salvaguardia e l’incentivazione delle lingue romancia e
-Garantita dall’AF il 15 giu. 2004 (FF 2004 3241 art. 1 927).
+
+1
+
+Accettata in votazione popolare il 18 mag. 2003/14 set. 2003. Garantita dall’AF il
+15 giu. 2004 (FF 2004 3241 art. 1 927).
 
 1
 
@@ -99,19 +102,21 @@ Ogni persona si assume la responsabilità per se stessa nonché la corresponsabi
 
 II. Diritti fondamentali e obiettivi sociali
 Art. 7
-Diritti fondamentali e
+Diritti
+fondamentali e
 obiettivi sociali
 
 I diritti fondamentali e gli obiettivi sociali sono garantiti nell’ambito
-della Costituzione federale1 e dei trattati internazionali vincolanti per
+della Costituzione federale2 e dei trattati internazionali vincolanti per
 la Svizzera.
 Art. 8
 
-Garanzie procedurali e tutela
-giuridica
+Garanzie
+procedurali e
+tutela giuridica
 
-1
 2
+3
 
 2
 
@@ -119,12 +124,12 @@ RS 101
 RS 101
 
 Le garanzie procedurali e la tutela giuridica sono assicurate
-nell’ambito della Costituzione federale2 e dei trattati internazionali
+nell’ambito della Costituzione federale3 e dei trattati internazionali
 vincolanti per la Svizzera.
 
-Grigioni
-
 131.226
+
+Grigioni
 
 III. Diritti politici
 1. Disposizioni generali
@@ -274,9 +279,10 @@ prorogare questo termine di sei mesi.
 
 4
 
+131.226
+
 Grigioni
 
-131.226
 2 Il Gran Consiglio può opporre un controprogetto a ogni iniziativa.
 3 L’iniziativa e il controprogetto sono posti in votazione contempora-
 
@@ -328,16 +334,15 @@ l’emanazione, la modifica o l’abrogazione di leggi;
 
 2.
 
-la stipulazione, la modifica o la denuncia di convenzioni
-intercantonali e internazionali con contenuto modificante le
-ileggi;
-decreti del Gran Consiglio in merito a nuove spese uniche fra
+la stipulazione, la modifica o la denuncia di convenzioni intercantonali e internazionali con contenuto modificante le leggi;
 
 3.
 
+i decreti del Gran Consiglio in merito a nuove spese uniche fra
 un milione e dieci milioni di franchi nonché a nuove spese
 annualmente ricorrenti fra 300 000 franchi e un milione di
 franchi.
+
 2 Il Gran Consiglio può sottoporre a referendum facoltativo decreti di
 
 sua esclusiva e definitiva competenza. I decreti concernenti il tasso
@@ -408,11 +413,11 @@ autorità.
 
 6
 
+131.226
+
 Grigioni
 
-131.226
 Art. 22
-
 Incompatibilità
 
 1 Nessuno può rivestire una carica in seno alla propria diretta autorità
@@ -533,9 +538,10 @@ lo scopo e l’estensione delle limitazioni dei diritti fondamentali;
 la cerchia delle e dei contribuenti, l’oggetto e le basi di calcolo
 dei tributi, per quanto essi non siano di natura irrisoria;
 
+131.226
+
 Grigioni
 
-131.226
 3.
 
 lo scopo, il contenuto e l’entità di importanti prestazioni statali;
@@ -597,22 +603,21 @@ grammi politici fondamentali del Governo.
 
 prendere decisioni sull’attuazione del programma e affidare
 mandati al Governo.
-Art. 35
 
-Finanze
-
-1 Il Gran Consiglio fissa il preventivo tenendo conto del piano finan-
-
-ziario e approva il consuntivo.
-2 Determina l’ammontare delle imposte in conformità alla legislazione
-
-fiscale.
 9
 
 Confederazione e Cantoni
 
 131.226
+Art. 35
+Finanze
 
+1 Il Gran Consiglio fissa il preventivo tenendo conto del piano finanzi-
+
+ario e approva il consuntivo. La legge può prevedere delle deroghe.4
+2 Determina l’ammontare delle imposte in conformità alla legislazione
+
+fiscale.
 3 Decide in via definitiva in merito a nuove spese uniche fino a un
 
 milione di franchi e a nuove spese annualmente ricorrenti fino a
@@ -659,28 +664,36 @@ Elezione
 2 Il territorio cantonale forma un unico circondario elettorale.
 3 La rielezione è ammessa per due volte.
 
+4
+
+10
+
+Accettato in votazione popolare del 26 set. 2004. Garantito dall'AF il
+6 ott. 2005 (FF 2005 5337 art. 1 n. 5 2579).
+
+131.226
+
+Grigioni
+
 Art. 40
 Presidenza
 
 Il Gran Consiglio elegge per il periodo di un anno la o il presidente e
 la o il vicepresidente del Governo, scegliendole o scegliendoli tra i
 suoi membri.
+Art. 41
 
-Attività accessoria e rappresentanza degli
-interessi
+Attività
+accessoria e
+rappresentanza
+degli interessi
 
 1 Ai membri del Governo non è permesso esercitare alcuna attività
 
-Art. 41
 accessoria.
 2 Previa approvazione del Governo è ammessa la rappresentanza del
 
 Cantone all’interno di organi di società o di organizzazioni sostenute
-10
-
-Grigioni
-
-131.226
 dal Cantone o a cui esso partecipa. La legge può prevedere ulteriori
 deroghe.
 
@@ -719,6 +732,12 @@ nonché disegni di leggi, di ordinanze e di decreti.
 3 I membri del Governo partecipano alle sedute del Gran Consiglio
 
 con funzione consultiva e possono formulare proposte.
+
+11
+
+Confederazione e Cantoni
+
+131.226
 Art. 45
 Legiferazione
 
@@ -734,13 +753,8 @@ Finanze
 
 Il Governo elabora il piano finanziario e trasmette il preventivo e il
 consuntivo al Gran Consiglio.
-
-11
-
-Confederazione e Cantoni
-
-131.226
 Art. 47
+
 Altri compiti
 
 Ulteriori compiti del Governo sono segnatamente:
@@ -793,6 +807,12 @@ dipartimenti tramite ordinanza.
 
 no di coordinamento e di collegamento generale fra il Gran Consiglio,
 il Governo e l’Amministrazione.
+12
+
+131.226
+
+Grigioni
+
 Art. 50
 1 Il Cantone può affidare compiti pubblici a enti esterni all’AmmiAltri enti che
 svolgono compiti
@@ -801,12 +821,6 @@ pubblici
 2 Devono essere garantiti la vigilanza da parte del Governo, una coo-
 
 perazione appropriata del Gran Consiglio e l’accesso ai rimedi giuridici.
-
-12
-
-Grigioni
-
-131.226
 
 4. Tribunali
 Art. 51
@@ -868,6 +882,11 @@ dai tribunali distrettuali;
 
 dalle e dai presidenti di circolo.
 
+13
+
+Confederazione e Cantoni
+
+131.226
 Art. 55
 Giurisdizione
 costituzionale e
@@ -876,13 +895,6 @@ amministrativa
 1 Il giudizio in ultima istanza di controversie di diritto pubblico spetta
 
 al Tribunale amministrativo, per quanto la legge non disponga altrimenti.
-
-13
-
-Confederazione e Cantoni
-
-131.226
-
 2 In veste di corte costituzionale, il Tribunale amministrativo giudica:
 
 1.
@@ -937,9 +949,9 @@ te un’iniziativa popolare.
 
 14
 
-Grigioni
-
 131.226
+
+Grigioni
 
 V. Struttura del cantone
 1. Comuni e collaborazione fra comuni
@@ -984,7 +996,8 @@ L’aggregazione di comuni è regolata dalla legge.
 Art. 64
 
 Incentivazione
-della collaborazione e
+della
+collaborazione e
 dell’aggregazione fra comuni
 
 Il Cantone promuove la collaborazione e l’aggregazione fra comuni
@@ -1070,9 +1083,10 @@ e Thusis);
 
 Imboden (Circoli di Rhäzüns e Trins);
 
+131.226
+
 Grigioni
 
-131.226
 5.
 
 Inn (Circoli di Ramosch, Suot Tasna, Sur Tasna e Val Müstair);
@@ -1205,11 +1219,11 @@ basi di vita naturali.
 
 18
 
+131.226
+
 Grigioni
 
-131.226
 Art. 76
-
 Competenza e
 collaborazione
 
@@ -1256,25 +1270,25 @@ territoriale
 Il Cantone e i comuni mirano ad uno sfruttamento ed uno sviluppo
 adeguato, economico, coordinato e sostenibile del territorio cantonale,
 tenendo conto delle esigenze di uomini e ambiente nonché dell’insediamento decentrale.
-Art. 81
-
-Protezione
-dell’ambiente
-nonché protezione della natura e
-del patrimonio
-culturale
-
-1 Il Cantone disciplina l’esecuzione del diritto federale sulla protezio-
-
-ne dell’uomo e del suo ambiente naturale da effetti nocivi e molesti. I
-costi di prevenzione e di eliminazione sono a carico di chi li provoca.
 
 19
 
 Confederazione e Cantoni
 
 131.226
+Art. 81
+Protezione
+dell’ambiente
+nonché
+protezione della
+natura e del
+patrimonio
+culturale
 
+1 Il Cantone disciplina l’esecuzione del diritto federale sulla protezio-
+
+ne dell’uomo e del suo ambiente naturale da effetti nocivi e molesti. I
+costi di prevenzione e di eliminazione sono a carico di chi li provoca.
 2 Il Cantone e i comuni provvedono alla salvaguardia e alla protezione
 
 della fauna e della flora nonché dei loro spazi vitali.
@@ -1327,11 +1341,11 @@ lavoro e famiglia.
 
 20
 
+131.226
+
 Grigioni
 
-131.226
 Art. 85
-
 Regalie e
 monopoli
 
@@ -1449,9 +1463,10 @@ economico ed efficace.
 
 22
 
+131.226
+
 Grigioni
 
-131.226
 2A
 
 media scadenza deve essere garantita una gestione finanziaria
@@ -1572,15 +1587,16 @@ più disposizioni tra loro materialmente connesse.
 
 dal Popolo a seguito di un’iniziativa popolare o di un decreto del Gran
 Consiglio.
-4 In caso di una revisione totale il progetto costituzionale può conte-
-
-nere, al posto di una variante giusta l’articolo 19, una o più varianti
 
 24
 
+131.226
+
 Grigioni
 
-131.226
+4 In caso di una revisione totale il progetto costituzionale può conte-
+
+nere, al posto di una variante giusta l’articolo 19, una o più varianti
 sulle quali va votato in modo separato, precedentemente o contemporaneamente.
 
 X. Disposizioni finali
@@ -1633,7 +1649,6 @@ Art. 39 cpv. 4:
 
 dal suo supplente e, per quanto lo statuto del circolo non preveda un’altra composizione, dai presidenti dei comuni facenti
 parte del circolo.
-
 25
 
 Confederazione e Cantoni
@@ -1645,8 +1660,8 @@ Art. 40 cpv. 5 frasi 2 e 3 nonché cpv. 6:
 5 Sussidiariamente
 
 si potranno esigere imposte comunali
-secondo equi e giusti principi. La riscossione di un’imposta alla fonte nonché la tassazione della sostanza e del reddito delle
-persone giuridiche spetta solo al Cantone.
+secondo equi e giusti principi. La riscossione di un’imposta
+alla fonte nonché la tassazione della sostanza e del reddito delle persone giuridiche spetta solo al Cantone.
 
 6 Eventuali
 
@@ -1706,9 +1721,10 @@ Stati è prorogato fino al 25 novembre 2007.
 della presente Costituzione cantonale.
 26
 
+131.226
+
 Grigioni
 
-131.226
 3 Fino
 
 all’emanazione delle relative disposizioni legali, i membri
@@ -1730,8 +1746,7 @@ Diritti politici
 
 1 La riuscita e la validità di iniziative popolari e di referendum, noti-
 
-ficati alla Cancelleria dello Stato prima dell’accettazione della presente Costituzione cantonale, vengono giudicate secondo il diritto
-previgente.
+ficati alla Cancelleria dello Stato prima dell’accettazione della presente Costituzione cantonale, vengono giudicate secondo il diritto previgente.
 2 I progetti già approvati dal Gran Consiglio al momento dell’entrata
 
 in vigore della presente Costituzione cantonale sottostanno a votazione popolare secondo il diritto previgente.
@@ -1764,105 +1779,109 @@ Confederazione e Cantoni
 Indice analitico
 I numeri arabi si riferiscono agli articoli.
 Le indicazioni sono solo informali e non sono giuridicamente vincolanti.
-– collaborazione e aggregazione fra coAcque 83
-muni 62–64
+
+Acque 83
 Alta vigilanza 33
-– compiti pubblici 75, 76
-– corporazioni regionali 69
 Amministrazione cantonale
-– diritto di voto e di elezione 9
 – dipartimenti 49
-– diritto previgente 103
 – direzione e sorveglianza 43
-– economia 84, 85
 – vigilanza 22, 30, 33, 47, 50, 52, 67, 74,
-– iniziativa 12
-83, 97, 99 v. anche Autorità, Funziona– istruzione, cultura e tempo libero 89–
-ri
-91
+83, 97, 99 v. anche Autorità, Funzionari
 Approvvigionamento idrico ed energetico
-– legiferazione 31
 82
-– lingue 3
 Autorità
-– ordinamento finanziario 94, 96
 – cantonali, eleggibilità 21
-– ordine pubblico e sicurezza 79
 – circolari 11, 54, 79, 103, 105
-– organizzazioni regionali di collabora– giudiziarie v. Tribunale (i)
-zione 107
+– giudiziarie v. Tribunale (i)
 – Governo 22–24, 33–34, 36, 38–50, 58, 59,
-– pianificazione 80–82
 74, 103, 104
-– referendum facoltativo 17
 – Gran Consiglio 11, 12, 14, 16, 18, 19, 22–
-– responsabilità 26
 24, 27–37, 30, 42, 44, 46–52, 58–59, 68,
-– stato giuridico e organizzazione 65–67
 70, 97, 101, 102, 104–106
-– tipi di comune 60, 61
 – incompatibilità 22
-Consiglieri
-di Stato
 – legislativa, esercitata dal popolo 10, 11,
-– attività accessoria e rappresentanza degli
 12–15, 16–18
-interessi 41
 – responsabilità 24, 26
-– competenze d’elezione 11
 Catastrofi Protezione da 79
-– cooperazione in Gran Consiglio 44
-– durata del mandato 23
 Chiese. Riconosciute dallo Stato 55, 94, 98–
-– eleggibilità 21
 100
-– incompatibilità 22
 Circoli
-– immunità 24
 – elezione dei presidenti e dei supplenti 11
-Consiglio degli Stati 57
 – lingua ufficiale 3
 – organizzazione e vigilanza 73, 74
-Consiglio nazionale 57
 – principi di elezione e di votazione 10
-Conto(i)
 – responsabilità 26
-– consuntivo, approvazione del 35
 – stato giuridico e compiti 70–72
-– consuntivo, referendum facoltativo 17
 – suddivisione del territorio cantonale 68,
-– preventivo, referendum facoltativo 17
 69
-Controprogetto del Gran Consiglio ad
 – uffici circolari organi di governo 103
-iniziativa popolare 16
 Collaborazione
-Controversie di diritto pubblico. Giudizio
 – interanzionale 92
-55
 – nazionale 2
-Convenzioni
-Commissione di giustizia del Gran Consi– intercantonali 16, 17, 32, 45
-glio 105
-– internazionali 16, 17, 32, 45, 58
+Commissione di giustizia del Gran
+Consiglio 105
 Commissioni dei dipartimenti 103
-Cooperazione tra autorità 4
 Competenze d’elezione 11
-Corporazioni v. Comuni, Chiese
 Comuni
-Costituzione
 – parrocchiali 98, 99
-– adeguamento della legislazione 104
 – patriziali 61
-– giurisdizione costituzionale 55
 – politici
-– entrata in vigore, modifiche ed abrogazio– affari sociali, salute e famiglia 86–88
-ni 102
 
 28
 
+– affari sociali, salute e famiglia 86–88
+– collaborazione e aggregazione fra
+comuni 62–64
+– compiti pubblici 75, 76
+– corporazioni regionali 69
+– diritto di voto e di elezione 9
+– diritto previgente 103
+– economia 84, 85
+– iniziativa 12
+– istruzione, cultura e tempo libero 89–
+91
+– legiferazione 31
+– lingue 3
+– ordinamento finanziario 94, 96
+– ordine pubblico e sicurezza 79
+– organizzazioni regionali di collaborazione 107
+– pianificazione 80–82
+– referendum facoltativo 17
+– responsabilità 26
+– stato giuridico e organizzazione 65–67
+– tipi di comune 60, 61
+Consiglieri di Stato
+– attività accessoria e rappresentanza degli
+interessi 41
+– competenze d’elezione 11
+– cooperazione in Gran Consiglio 44
+– durata del mandato 23
+– eleggibilità 21
+– incompatibilità 22
+– immunità 24
+Consiglio degli Stati 57
+Consiglio nazionale 57
+Conto(i)
+– consuntivo, approvazione del 35
+– consuntivo, referendum facoltativo 17
+– preventivo, referendum facoltativo 17
+Controprogetto del Gran Consiglio ad
+iniziativa popolare 16
+Controversie di diritto pubblico. Giudizio
+55
+Convenzioni
+– intercantonali 16, 17, 32, 45
+– internazionali 16, 17, 32, 45, 58
+Cooperazione tra autorità 4
+Corporazioni v. Comuni, Chiese
+
 Grigioni
 
+Costituzione
+– adeguamento della legislazione 104
+– giurisdizione costituzionale 55
+– entrata in vigore, modifiche ed
+abrogazioni 102
 – federale 8
 – iniziativa tendente alla modifica della 12
 – modifica parziale/totale 101
@@ -1912,13 +1931,13 @@ Giurisdizione
 – costituzionale 55
 – penale 54
 Giustizia. Vigilanza sulla 33
+
+131.226
 Governo
 – attività accessorie e rappresentanza di
 interessi 41
 – competenza normativa 45
 – compiti in generale 42
-
-131.226
 – composizione 38
 – convenzioni intercantonali 45
 – convenzioni internazionali 45
@@ -1949,7 +1968,7 @@ Gran Consiglio
 – incompatibilità 22
 – legiferazione 31, 32
 – nuove spese annualmente 35
-– nuovo spese uniche 35
+– nuove spese uniche 35
 – obiettivi politici e linee guida 34
 – pubblicità delle sedute 29
 – ripartizione dei seggi 27
@@ -1971,15 +1990,15 @@ Iniziativa
 – oggetto 12
 Istruzione pubblica, cultura e tempo
 libero 89–91
+
+29
+
+131.226
 Leggi
 – diritto d’urgenza 18
 – efficacia 31
 – facoltativo 17
 – iniziativa popolare 12
-
-29
-
-131.226
 – legiferazione del Gran Consiglio 31, 32
 – osservanza 1
 – promulgazione 23
@@ -2022,18 +2041,19 @@ Revisione
 – parziale 12, 16, 101
 – totale 12, 13, 101
 Ricerca 90
-Ricorso (i)
-– contro decisioni di autorità 55
-– contro la decisione di nullità d’una iniziativa popolare 14
-Salute pubblica 87
-– Commissione d’igiene 103
-Scuole v. istruzione pubblica, cultura e
-tempo libero
 
 30
 
 Confederazione e Cantoni
 
+Ricorso (i)
+– contro decisioni di autorità 55
+– contro la decisione di nullità d’una
+iniziativa popolare 14
+Salute pubblica 87
+– Commissione d’igiene 103
+Scuole v. istruzione pubblica, cultura e
+tempo libero
 Segreto professionale 28
 Separazione e limitazione dei poteri 4
 Sicurezza pubblica v. Tutela dell’ordine –
@@ -2051,7 +2071,8 @@ Tribunale (i)
 – eleggibilità 21
 – elezione membri
 – Tribunali distrettuali 11
-– Tribunale cantonale e Tribunale amministrativo 36
+– Tribunale cantonale e Tribunale
+amministrativo 36
 – giurisdizione
 – amministrativa 55
 – civile 54
@@ -2070,6 +2091,11 @@ Tutela dell’ordine e della sicurezza 47, 48,
 Uguaglianza 75, 86
 Vie di comunicazione 82
 Votazione sulle varianti 19
+
+131.226
+
+Grigioni
+
 Voto
 – acquisto, presupposti, esercizio del diritto
 di 9
@@ -2077,9 +2103,18 @@ di 9
 – diritto di 9
 – forma del diritti di 9
 – in Gran Consiglio 28
+
 – iniziativa popolare 12
 – per alzata di mano 10
 – referendum
 – facoltativo 17
 – obbligatorio 16
 – segretezza del 1
+
+31
+
+131.226
+
+32
+
+Confederazione e Cantoni
