@@ -4,8 +4,8 @@ sr: "131.232"
 eli: "https://fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga"
 title: "Verfassung des Kantons Wallis, vom 8. März 1907"
 lang: "de"
-version: "2003-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20030924/de/pdf-a/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20030924-de-pdf-a.pdf"
+version: "2005-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20051006/de/pdf-a/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20051006-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,18 +14,18 @@ des Kantons Wallis
 
 131.232
 
-vom 8. März 1907 (Stand am 21. Oktober 2003)
+vom 8. März 19071 (Stand am 18. Oktober 2005)
 
 Im Namen Gottes des Allmächtigen!
 
 I. Titel: Allgemeine Grundsätze
 Art. 1
-1 Wallis bildet eine innert der Schranken der Bundesverfassung1 souveräne und als
+1 Wallis bildet eine innert der Schranken der Bundesverfassung2 souveräne und als
 Kanton der Schweizerischen Eidgenossenschaft einverleibte demokratische Republik.
 2 Die Souveränität beruht im Volke und wird unmittelbar durch die Aktivbürger und
 
 mittelbar von den durch die Verfassung eingesetzten Behörden ausgeübt.
-Art. 22
+Art. 23
 1 Die Glaubens- und Gewissensfreiheit und die freie Ausübung gottesdienstlicher
 
 Handlungen sind gewährleistet.
@@ -41,20 +41,23 @@ nach Massgabe ihrer Bedeutung im Kanton durch Gesetz öffentlich-rechtlich anerk
 
 lisch-reformierten Kirche die orts-kirchlichen Kultusausgaben nicht aus eigenen
 Mitteln bestreiten können, kommen dafür unter Wahrung der Glaubens- und Gewissensfreiheit die Munizipalgemeinden auf. Der Kanton kann den öffentlich-rechtlich
-anerkannten Kirchen Beiträge gewähren.3
+anerkannten Kirchen Beiträge gewähren.4
 5 Das Gesetz regelt die Anwendung dieser Bestimmungen.
-
-Angenommen in der Volksabstimmung vom 12. Mai 1907 (Sammlung der Gesetze, Dekrete
-und Beschlüsse des Kantons Wallis, Bd., XXII 173 205 und Systematische Gesetzessammlung
-der Republik und des Kantons Wallis I Nr. 1). Gewährleistet von der BVers am 30. März 1908
-(AS 24 553; BBl 1907 V 611).
 1
-SR 101
+
 2
+3
+
+4
+
+Angenommen in der Volksabstimmung vom 12. Mai 1907 (Sammlung der Gesetze,
+Dekrete und Beschlüsse des Kantons Wallis, Bd., XXII 173 205 und Systematische
+Gesetzessammlung der Republik und des Kantons Wallis I Nr. 1). Gewährleistet von der
+BVers am 30. März 1908 (AS 24 553; BBl 1907 V 611).
+SR 101
 Angenommen in der Volksabstimmung vom 17. März 1974. Gewährleistungsbeschluss
 vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 5 973). Diese Änd. wurde erst
 zusammen mit jener des Abs. 4 in Kraft gesetzt.
-3
 Angenommen in der Volksabstimmung vom 10. Juni 1990, in Kraft seit 1. Aug. 1993.
 Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 198 Art. 1 Ziff. 7 II 1593).
 
@@ -71,7 +74,7 @@ Art. 3a
 a
 
 In der Verfassung gilt jede Bezeichnung der Person, des Status oder der Funktion in
-gleicher Weise für Mann oder Frau.4
+gleicher Weise für Mann oder Frau.5
 
 Art. 4
 1 Die persönliche Freiheit und die Unverletzlichkeit der Wohnung sind gewährlei-
@@ -102,7 +105,7 @@ Die Freiheit der Meinungsäusserung in Wort und Schrift, sowie die Freiheit der
 Presse sind gesichert. Das Gesetz bestraft den Missbrauch derselben.
 Art. 9
 Das Petitionsrecht ist gewährleistet. Die Ausübung desselben wird vom Gesetze bestimmt.
-4
+5
 
 2
 
@@ -114,9 +117,9 @@ Wallis
 131.232
 
 Art. 10
-1 Das Recht
+1 Das
 
-der freien Niederlassung, das Vereins- und Versammlungsrecht, die
+Recht der freien Niederlassung, das Vereins- und Versammlungsrecht, die
 freie Ausübung jeder Berufsart in Kunst und Wissenschaft, sowie die Freiheit des
 Handels und der Gewerbe sind gewährleistet.
 
@@ -138,25 +141,22 @@ Art. 13
 öffentliche Unterricht sowie der private Primarunterricht stehen unter der
 Leitung und der Oberaufsicht des Staates.
 
-2 Der Primarunterricht ist obligatorisch und in den öffentlichen Schulen unentgelt-
-
-lich.
+2 Der Primarunterricht ist obligatorisch und in den öffentlichen Schulen unentgeltlich.
 3 Die
 
 Lehrfreiheit ist, unter Vorbehalt der Gesetzesbestimmungen betreffend die
 Primarschule, gewährleistet.
-Art. 13bis 5
+Art. 13bis 6
 
 1 Der Staat muss der Familie, als Basisgemeinschaft der Gesellschaft, den für die
-
 Entfaltung jedes ihrer Mitglieder notwendigen Schutz sowie Unterstützung gewähren.
 2 Er überprüft die Gesetzgebung unter dem Gesichtswinkel ihrer Auswirkungen auf
-
 die Lebensverhältnisse der Familie und passt diese entsprechend an.
+
 Art. 14
 Der Staat erlässt Vorschriften betreffend Arbeiterschutz und Sicherung der Arbeiterfreiheit.
 
-5
+6
 
 Angenommen in der Volksabstimmung vom 13. Juni 1999. Gewährleistungsbeschluss
 vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 7 1107).
@@ -212,7 +212,7 @@ vorgesehenen Fällen wird durch Spezialgesetze bestimmt werden.
 
 Wallis
 
-Art. 216
+Art. 217
 1 Der
 
 Staat, die Gemeinden und die mit Rechtspersönlichkeit ausgestatteten Gemeindeverbände des öffentlichen Rechts haften gegenüber Dritten für die Handlungen ihrer Agenten.
@@ -249,20 +249,20 @@ e.
 
 aus den Steuern.
 
-Art. 247
+Art. 248
 Die Staats- und Gemeindesteuern werden durch die Gesetzgebung festgesetzt unter
 Wahrung der Grundsätze der Progression und eines gewissen Existenzminimums.
-Art. 258
+Art. 259
 1 Der Voranschlag des Staates muss einen Ertragsüberschuss und einen Finanzie-
 
 rungsüberschuss ausweisen, die für eine harmonische Entwicklung des Kantons
 notwendigen Investitionen und Investitionsbeteiligungen Dritter sicherstellen sowie
 die Tilgung eines allfälligen Bilanzfehlbetrages und der Schuld gewährleisten.
 
-6
 7
-
 8
+
+9
 
 Angenommen in der Volksabstimmung vom 26. Sept. 1976, in Kraft seit 1. Jan. 1977.
 Gewährleistungsbeschluss vom 23. Juni 1977 (BBl 1977 II 1037 Art. 1 Ziff. 5 224).
@@ -279,6 +279,7 @@ vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 4 3388).
 Kantonsverfassungen
 
 2 Weicht die Rechnung vom Voranschlag ab und weist sie einen Aufwandüberschuss
+
 oder einen Finanzierungsfehlbetrag aus, so muss die Tilgung dieser Fehlbeträge im
 Voranschlag des übernächsten Jahres vorgesehen werden.
 3 Der Staatsrat beantragt dem Grossen Rat vorgängig zum Entwurf des Voranschlags
@@ -286,8 +287,11 @@ Voranschlag des übernächsten Jahres vorgesehen werden.
 die Änderung jener Gesetzesbestimmungen, die nicht in seiner eigenen Kompetenz
 liegen und zur Einhaltung dieses Grundsatzes notwendig sind.
 4 Diese Änderungen werden vom Grossen Rat auf dem Dekretsweg in der gleichen
+
 Session beschlossen, in welcher er den Voranschlag genehmigt.
-5 Die Gesetzgebung regelt die Anwendung der in diesem Artikel aufgestellten
+5 Die
+
+Gesetzgebung regelt die Anwendung der in diesem Artikel aufgestellten
 Grundsätze. Sie kann Ausnahmen vorsehen aufgrund der wirtschaftlichen Konjunktur oder im Falle von Naturkatastrophen oder anderen ausserordentlichen Ereignissen.
 
 II. Titel: Einteilung des Kantons
@@ -305,22 +309,20 @@ Art. 27
 und des Kantonsgerichtes.
 2 Wenn wichtige Umstände es erfordern, können diese Behörden anderswo tagen.
 3 Das Dekret vom 1. Dezember 1882 bestimmt die Leistungen des Hauptortes.
-4 Bei Errichtung von kantonalen Anstalten soll billige Rücksicht auf die verschiede-
-
-nen Landesteile genommen werden.
+4 Bei Errichtung von kantonalen Anstalten soll billige Rücksicht auf die verschiedenen Landesteile genommen werden.
 5 Die Gemeinde, welche als Sitz einer kantonalen Anstalt bezeichnet wird, kann zu
 
 gewissen Leistungen oder Beiträgen gehalten werden.
 
-III. Titel: Politischer Stand der Bürger
-Art. 28
-1 Walliser sind:
-
 6
+
+131.232
 
 Wallis
 
-131.232
+III. Titel: Politischer Stand der Bürger
+Art. 28
+1 Walliser sind:
 
 1.
 
@@ -342,14 +344,14 @@ Bedingungen zu erfüllen.
 Kantonsfremder kann ein Burgerrecht in einer Gemeinde erwerben, ohne
 vorher vom Grossen Rate das Kantonsbürgerrecht erhalten zu haben.
 
-4 Die im Artikel 44 der Bundesverfassung9 vorgesehene Bundesgesetzgebung ist
-vorbehalten.
+4 Die im Artikel 44 der Bundesverfassung10 vorgesehene Bundesgesetzgebung ist
 
+vorbehalten.
 Art. 29
 Jeder Kantonsbürger kann, unter den vom Gesetze bestimmten Bedingungen, in anderen Gemeinden das Burgerrecht erwerben.
 
 IV. Titel: Ausübung der Volksrechte
-Art. 3010
+Art. 3011
 1 Nebst ihren Befugnissen bei Wahlen und Abstimmungen sowie beim obligatori-
 
 schen Verfassungsreferendum besitzen die Bürger das Initiativ- und das fakultative
@@ -358,17 +360,26 @@ Referendumsrecht.
 
 lassung und der Information der Bürger.
 
-Erstes Kapitel:11 Referendumsrecht
+10
+11
+
+[AS 1984 290]. Den genannten Bestimmungen entsprechen heute die Art. 37 und 38 der
+BV vom 18. April 1999 (SR 101).
+Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
+vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+
+7
+
+131.232
+
+Kantonsverfassungen
+
+Erstes Kapitel:12 Referendumsrecht
 Art. 31
 1 3000
 
 Stimmberechtigte können innert 90 Tagen ab deren Veröffentlichung im
 Amtsblatt verlangen, dass der Volksabstimmung unterbreitet werden:
-
-9
-10
-11
-
 1.
 
 die Gesetze und Dekrete;
@@ -377,20 +388,7 @@ die Gesetze und Dekrete;
 
 die Konkordate, Verträge und Vereinbarungen, die Rechtsnormen enthalten;
 
-[AS 1984 290]. Den genannten Bestimmungen entsprechen heute die Art. 37 und 38 der
-BV vom 18. April 1999 (SR 101).
-Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
-vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
-vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-
-7
-
-131.232
-
 3.
-
-Kantonsverfassungen
 
 die Beschlüsse des Grossen Rates, welche eine ausserordentliche Ausgabe
 zur Folge haben, die als einmalige 0,75 Prozent oder als wiederkehrende
@@ -419,20 +417,32 @@ ferendum unterstellt sind, dürfen weder vor Ablauf der Referendumsfrist noch, g
 Mehrheit des Grossen Rates es verlangen, sind sie im folgenden Jahr dem Volk zur
 Abstimmung zu unterbreiten. Werden sie nicht genehmigt, verlieren sie ihre Gültigkeit und können nicht mehr erneuert werden.
 
-Kapitel II:12 Initiativrecht
+Kapitel II:13 Initiativrecht
 Art. 33
 1 4000 Stimmberechtigte können die Ausarbeitung, die Annahme, die Abänderung
 
 oder die Aufhebung eines dem Referendum unterliegenden Gesetzes, Dekrets oder
 anderen Beschlusses verlangen, mit Ausnahme der Gesetze, Dekrete und Beschlüsse, über die das Volk seit weniger als vier Jahren abgestimmt hat, der bereits
 ausgeführten Beschlüsse und der Dekrete mit einer Gültigkeit unter einem Jahr.
-2 Mit Ausnahme der in den Artikeln 34 Absatz 2 und 35 Absatz 1 genannten Fällen
-ist jede Volksinitiative innert drei Jahren nach deren Einreichung dem Volk zur Abstimmung zu unterbreiten. Diese Frist kann durch einen Beschluss des Grossen Rates höchstens um ein Jahr verlängert werden.
-3 Der Grosse Rat stellt die Ungültigkeit einer Initiative fest, die:
 
 12
+13
 
 8
+
+Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
+vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
+vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+
+131.232
+
+Wallis
+
+2 Mit Ausnahme der in den Artikeln 34 Absatz 2 und 35 Absatz 1 genannten Fällen
+
+ist jede Volksinitiative innert drei Jahren nach deren Einreichung dem Volk zur Abstimmung zu unterbreiten. Diese Frist kann durch einen Beschluss des Grossen Rates höchstens um ein Jahr verlängert werden.
+3 Der Grosse Rat stellt die Ungültigkeit einer Initiative fest, die:
 
 1.
 
@@ -449,13 +459,6 @@ die Einheit der Form nicht beachtet;
 4.
 
 nicht ausführbar ist;
-
-Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
-vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-
-131.232
-
-Wallis
 
 5.
 
@@ -499,9 +502,14 @@ Art. 35
 
 geben, indem er entscheidet, ob die von ihm angenommenen oder abgeänderten Bestimmungen in die Verfassung oder in einen Gesetzes- oder Verwaltungserlass aufzunehmen sind; wird die Initiative in einem Gesetz oder einem Verwaltungserlass
 verwirklicht, unterliegt sie nur dann der Volksabstimmung, wenn 3000 Stimmberechtigte oder die Mehrheit des Grossen Rates es verlangen.
-2 Lehnt der Grosse Rat die Initiative ab, unterbreitet er sie unverändert und mit sei-
+2 Lehnt der Grosse Rat die Initiative ab, unterbreitet er sie unverändert und mit seiner Stellungnahme dem Volk zur Abstimmung.
 
-ner Stellungnahme dem Volk zur Abstimmung.
+9
+
+131.232
+
+Kantonsverfassungen
+
 3 Verwirft das Volk die Initiative, wird sie abgeschrieben.
 4 Nimmt das Volk die Initiative an, ist der Grosse Rat verpflichtet, ihr unverzüglich
 
@@ -510,12 +518,6 @@ Folge zu geben.
 
 verlangten Bestimmungen hat der Grosse Rat den Absichten der Initianten zu entsprechen.
 
-9
-
-131.232
-
-Kantonsverfassungen
-
 V. Titel: Öffentliche Gewalten
 Art. 36
 Die öffentlichen Gewalten sind:
@@ -523,10 +525,12 @@ Die gesetzgebende Gewalt.
 Die vollziehende und verwaltende Gewalt.
 Die richterliche Gewalt.
 
-I. Kapitel:13 Gesetzgebende Gewalt
+I. Kapitel:14 Gesetzgebende Gewalt
 A. Befugnisse
 Art. 37
-1 Unter Vorbehalt der dem Volk eingeräumten Rechte wird die gesetzgebende Gewalt vom Grossen Rat ausgeübt.
+1 Unter Vorbehalt der dem Volk eingeräumten Rechte wird die gesetzgebende Ge-
+
+walt vom Grossen Rat ausgeübt.
 2 Er besitzt jede andere Befugnis, die ihm durch Verfassung oder Gesetz eingeräumt
 
 ist.
@@ -539,18 +543,11 @@ krete aus. Vorbehalten bleiben die Artikel 31-35 und 100-106.
 träge und Konkordate und Konventionen.
 3 Er übt die Rechte aus, die den Kantonen in den Artikeln 86, 89, 89bis und 93 der
 
-Bundesverfassung14 vorbehalten sind und beantwortet die Vernehmlassungen des
+Bundesverfassung15 vorbehalten sind und beantwortet die Vernehmlassungen des
 Bundes über atomare Einrichtungen.
-Art. 39
-1 Der Grosse Rat entscheidet über die Gültigkeit der Wahl seiner Mitglieder.
-2 Er wählt das Kantonsgericht, dessen Präsidenten und Vizepräsidenten sowie die
-Staatsanwaltschaft.
 
-Art. 40
-1 Der Grosse Rat hat die Oberaufsicht über die Geschäftsführung des Staatsrates, der
-
-autonomen Körperschaften und Anstalten des öffentlichen Rechts, der Gerichtsbe13
 14
+15
 
 10
 
@@ -564,7 +561,15 @@ heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 199
 
 Wallis
 
-hörden sowie über die Vertreter des Staates in den Gesellschaften, an denen der
+Art. 39
+1 Der Grosse Rat entscheidet über die Gültigkeit der Wahl seiner Mitglieder.
+2 Er wählt das Kantonsgericht, dessen Präsidenten und Vizepräsidenten sowie die
+
+Staatsanwaltschaft.
+Art. 40
+1 Der Grosse Rat hat die Oberaufsicht über die Geschäftsführung des Staatsrates, der
+
+autonomen Körperschaften und Anstalten des öffentlichen Rechts, der Gerichtsbehörden sowie über die Vertreter des Staates in den Gesellschaften, an denen der
 Kanton eine Mehrheitsbeteiligung besitzt. Er prüft die Geschäftsführung und berät
 über deren Genehmigung.
 2 Er kann jederzeit von der ausführenden Gewalt Rechenschaft über eine Handlung
@@ -604,11 +609,18 @@ Art. 42
 
 für eine unbegrenzte Dauer in Kraft gesetzt wird. Er kann indessen auch eine Inkraftsetzung mit begrenzter Dauer vorsehen.
 2 Er erlässt in Form von Ausführungsgesetzen die zum Vollzug des übergeordneten
+
 Rechtes absolut notwendigen Bestimmungen.
 3 Erfordern es die Umstände, so kann er jedoch auf dem Dekretsweg dringliche Be-
 
 stimmungen von begrenzter Dauer erlassen (Art. 32 Abs. 2).
 4 Der Grosse Rat behandelt alle übrigen Geschäfte in Form von Beschlüssen.
+
+11
+
+131.232
+
+Kantonsverfassungen
 
 B. Organisation
 Art. 43
@@ -619,13 +631,6 @@ sich der Grosse Rat selbst.
 2 Es regelt die Teilnahme der Mitglieder des Staatsrates an den Sitzungen des Gros-
 
 sen Rates und der parlamentarischen Kommissionen.
-
-11
-
-131.232
-
-Kantonsverfassungen
-
 Art. 44
 1 Der Grosse Rat versammelt sich von Rechts wegen:
 
@@ -633,7 +638,7 @@ Art. 44
 
 zur konstituierenden Session am vierten Montag nach seiner Gesamterneuerung;
 
-2.15 zu den ordentlichen Sessionen gemäss den im Gesetz festgelegten Terminen.
+2.16 zu den ordentlichen Sessionen gemäss den im Gesetz festgelegten Terminen.
 2 Der Grosse Rat versammelt sich zu ausserordentlichen Sessionen:
 
 1.
@@ -648,7 +653,7 @@ auf Einladung des Staatsrates;
 
 auf Begehren von 20 Abgeordneten unter Angabe der zu behandelnden Gegenstände.
 
-Art. 4516
+Art. 4517
 1 Der Grosse Rat wählt für die Dauer eines Jahres einen Präsidenten und zwei Vize-
 
 präsidenten.
@@ -662,24 +667,14 @@ welche seine Beratungen vorbereiten. Diese Befugnis kann an das Büro delegiert
 werden.
 
 2 Die Abgeordneten können politische Gruppen von mindestens fünf Mitgliedern
+
 bilden.
 3 Grundsätzlich müssen die politischen Gruppen in den Kommissionen angemessen
 
 vertreten sein.
-Art. 47
-1 Der Grosse Rat kann nur in Anwesenheit der absoluten Mehrheit seiner Mitglieder
 
-gültig beraten.
-2 Er fasst seine Beschlüsse mit der absoluten Mehrheit.
-
-Art. 48
-1 Die Sitzungen des Grossen Rates sind öffentlich.
-2 Sofern es die Umstände erfordern, kann er jedoch geheime Verhandlungen be-
-
-schliessen.
-
-15
 16
+17
 
 12
 
@@ -692,7 +687,18 @@ vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 7 4879).
 
 Wallis
 
-Art. 4917
+Art. 47
+1 Der Grosse Rat kann nur in Anwesenheit der absoluten Mehrheit seiner Mitglieder
+
+gültig beraten.
+2 Er fasst seine Beschlüsse mit der absoluten Mehrheit.
+
+Art. 48
+1 Die Sitzungen des Grossen Rates sind öffentlich.
+2 Sofern es die Umstände erfordern, kann er jedoch geheime Verhandlungen be-
+
+schliessen.
+Art. 4918
 1 Gesetzes- und Dekretsentwürfe werden in zwei Lesungen durchberaten.
 2 Die Beschlüsse bilden Gegenstand einer einzigen Lesung.
 3 Der Grosse Rat
@@ -716,9 +722,20 @@ Art. 51
 einer Motion, eines Postulates, einer Interpellation, einer Resolution und einer einfachen Anfrage zu.
 2 Das Gesetz umschreibt inhaltlich diese Rechte und regelt ihre Ausübung.
 
-II. Kapitel: Vollziehende Gewalt18
-A. Wahl19
-Art. 5220
+18
+
+Angenommen in der Volksabstimmung vom 24. Sept. 2000. Gewährleistungsbeschluss
+vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 7 4879).
+
+13
+
+131.232
+
+Kantonsverfassungen
+
+II. Kapitel: Vollziehende Gewalt19
+A. Wahl20
+Art. 5221
 1 Die Vollziehungs- und Verwaltungsgewalt ist einem aus fünf Mitgliedern gebilde-
 
 ten Staatsrate anvertraut.
@@ -727,32 +744,11 @@ ten Staatsrate anvertraut.
 genwärtigen Bezirke Goms, Brig, Visp, Raron und Leuk umfasst; einer als jenen der
 Bezirke Siders, Sitten, Ering und Gundis, und einer aus jenen der Bezirke Martinach,
 Entremont, St. Moritz und Monthey.
-17
-18
-19
-20
-
-Angenommen in der Volksabstimmung vom 24. Sept. 2000. Gewährleistungsbeschluss
-vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 7 4879).
-Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
-vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
-vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-Angenommen in der Volksabstimmung vom 26. Dez. 1920 (Bd. XXVII 110; ABL 1921
-10). Gewährleistungsbeschluss vom 17. Febr. 1921 (AS 37 142; BBl 1921 I 141).
-
-13
-
-131.232
-
-Kantonsverfassungen
-
 3 Die zwei andern werden aus den sämtlichen Wählern des Kantons ernannt. Jedoch
 
 darf nicht mehr als ein Staatsrat aus den Wählern des nämlichen Bezirkes ernannt
 werden.
 4 Die Mitglieder des Staatsrates werden am gleichen Tage wie die Mitglieder des
-
 Grossen Rates direkt vom Volke gewählt und treten ihr Amt am darauffolgenden ersten Mal an. Ihre Wahl erfolgt nach dem Mehrheitssystem. Der Staatsrat konstituiert
 sich alljährlich selbst. Der ausscheidende Präsident ist nicht unmittelbar wieder
 wählbar.
@@ -763,14 +759,38 @@ insofern die Gesamterneuerung nicht innert vier Monaten erfolgt.
 
 ums statt. Werden die Wahlverhandlungen am bestimmten Tage nicht vollendet, so
 sind dieselben am darauffolgenden zweiten Sonntag wieder aufzunehmen. In diesem
-Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekanntgegeben.21
+Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekanntgegeben.22
 7 Hat sich im ersten Wahlgange die absolute Mehrheit nicht auf so viele Personen
 
 vereinigt, als zu wählen sind, so findet ein zweiter Wahlgang statt. In diesem zweiten Wahlgang gelten diejenigen als gewählt, welche die meisten Stimmen, und wäre
 es auch nicht die absolute Mehrheit derselben, erhalten haben. Wenn jedoch im
 zweiten Wahlgang die Zahl der zu besetzenden Sitze jener der vorgeschlagenen
 Kandidaten entspricht, werden diese ohne Urnengang als gewählt erklärt. Die stille
-Wahl findet ebenfalls auf den ersten Wahlgang bei Ersatzwahlen Anwendung, sofern nur ein einziger Kandidat auftritt und nur ein Sitz wieder zu besetzen ist.22
+Wahl findet ebenfalls auf den ersten Wahlgang bei Ersatzwahlen Anwendung, sofern nur ein einziger Kandidat auftritt und nur ein Sitz wieder zu besetzen ist.23
+
+19
+20
+21
+22
+23
+
+14
+
+Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
+vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
+vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+Angenommen in der Volksabstimmung vom 26. Dez. 1920 (Bd. XXVII 110; ABL 1921
+10). Gewährleistungsbeschluss vom 17. Febr. 1921 (AS 37 142; BBl 1921 I 141).
+Angenommen in der Volksabstimmung vom 21. Januar 1996. Gewährleistungsbeschluss
+vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 5, I 1393).
+Angenommen in der Volksabstimmung vom 21. Januar 1996. Gewährleistungsbeschluss
+vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 5, I 1393).
+
+131.232
+
+Wallis
+
 8 Ist die Zahl derjenigen, welche die absolute Mehrheit auf sich vereinigt haben,
 
 grösser als die Zahl der zu Wählenden, so gelten diejenigen, die die meisten Stimmen auf sich vereinigt haben, als gewählt.
@@ -779,38 +799,24 @@ grösser als die Zahl der zu Wählenden, so gelten diejenigen, die die meisten S
 erhalten, so gilt nur derjenige als gewählt, der die meisten Stimmen erhalten hat.
 10 Bei Stimmengleichheit entscheidet das Los.
 
-B.23 Organisation und Befugnisse
+B.24 Organisation und Befugnisse
 Art. 53
 1 Der Staatsrat übt die vollziehende und verwaltende Gewalt aus und besitzt jede
 
 Befugnis, die ihm durch Verfassung oder Gesetz erteilt wird.
 2 Er handelt als Kollegialbehörde.
-
-21
-22
-23
-
-14
-
-Angenommen in der Volksabstimmung vom 21. Januar 1996. Gewährleistungsbeschluss
-vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 5, I 1393).
-Angenommen in der Volksabstimmung vom 21. Januar 1996. Gewährleistungsbeschluss
-vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 5, I 1393).
-Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
-vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-
-131.232
-
-Wallis
-
 3 Die wichtigen Geschäfte bleiben immer in seiner Zuständigkeit.
 4 Er verteilt die Geschäfte unter die Departemente, deren Zahl und Befugnisse durch
+
 eine Verordnung, die der Genehmigung des Grossen Rates unterliegt, festgelegt
 werden.
 5 Im übrigen organisiert sich der Staatsrat selber.
 
 Art. 54
 In seinen Beziehungen zum Grossen Rat verfügt der Staatsrat namentlich über folgende Befugnisse:
+
+24
+
 1.
 
 er legt die Verfassungs-, Gesetzes-, Dekrets- und Beschlussentwürfe vor;
@@ -831,6 +837,15 @@ er kann dem Grossen Rat Vorschläge unterbreiten;
 
 er unterbreitet dem Grossen Rat die Konkordats-, Vertrags- und Vereinbarungsentwürfe, die Rechtsnormen enthalten oder die in seine Zuständigkeit
 fallende Ausgaben zur Folge haben.
+
+Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
+vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+
+15
+
+131.232
+
+Kantonsverfassungen
 
 Art. 55
 Der Staatsrat übt namentlich folgende Verwaltungsbefugnisse aus:
@@ -860,13 +875,6 @@ Art. 56
 2 Er übt im Falle grosser und unmittelbar bevorstehender Gefahr die ausserordentli-
 
 che Gewalt aus und benachrichtigt unverzüglich den Grossen Rat über die Massnahmen, die er trifft.
-
-15
-
-131.232
-
-Kantonsverfassungen
-
 Art. 57
 1 Der Staatsrat erlässt in Reglementsform die zur Anwendung kantonaler Gesetze
 
@@ -891,10 +899,16 @@ Art. 59
 treter desselben.
 2 Die Befugnisse des Regierungsstatthalters sind durch das Gesetz bestimmt.
 
+16
+
+Wallis
+
+131.232
+
 III. Kapitel: Richterliche Gewalt
 Art. 60
 1 Die richterliche Gewalt ist unabhängig.
-2–3 ...24
+2–3 ...25
 
 Art. 61
 Das Kantonsgericht erstattet alljährlich dem Grossen Rate durch das Organ des
@@ -906,17 +920,6 @@ besteht in jeder Gemeinde oder in jedem Amtsbezirke ein Richter und ein
 Richterstatthalter;
 für jeden Kreis ein Zivil-, ein Korrektions- und ein Kriminalgericht;
 und für den Kanton ein Kantonsgericht.
-
-24
-
-16
-
-Aufgehoben in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss vom
-12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-
-Wallis
-
-131.232
 
 2 Die Mitglieder des Kantonsgerichtes sollen die Kenntnis der beiden Landesspra-
 
@@ -938,6 +941,18 @@ Lage der Gemeinden gebührende Rücksicht genommen.
 Art. 64
 Der Gesetzgebung bleibt es vorbehalten, ein Handelsgericht und ein oder mehrere
 gewerbliche Schiedsgerichte einzuführen.
+
+25
+
+Aufgehoben in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss vom
+12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+
+17
+
+131.232
+
+Kantonsverfassungen
+
 Art. 65
 1 Es besteht ein Verwaltungsgericht sowie ein Gericht, das über Kompetenzstreitig-
 
@@ -958,13 +973,6 @@ nen Abgeordneten.
 5 Der Regierungsstatthalter oder dessen Substitut führt beim Bezirksrate den Vor-
 
 Sitz.
-
-17
-
-131.232
-
-Kantonsverfassungen
-
 Art. 67
 1 Der Bezirksrat Schliesst die Rechnungen des Bezirkes ab und verteilt die demsel-
 
@@ -979,57 +987,45 @@ lung und die Verwertung der landwirtschaftlichen Produkte desselben.
 Art. 68
 Das Gesetz bestimmt die Organisation und die weitern Amtsbefugnisse dieses Rates.
 
-II. Kapitel: Gemeindeordnung25
-A. Allgemeine Bestimmungen26
-Art. 6927
-Die Gemeinden ordnen innerhalb der Schranken der Verfassung und der Gesetze
-ihre Angelegenheiten selbständig. Sie sind für die Aufgaben zuständig, die örtlicher
-Natur sind und jene, die sie allein oder zusammen mit andern Gemeinden lösen können.
-Art. 7028
-1 Die Gemeinden üben ihre Tätigkeit so aus, dass sie mit dem Gemeinwohl und dem
-
-Interesse der übrigen Gemeinwesen vereinbar ist.
-2 Sie führen ihre eigenen sowie die ihnen durch Gesetz übertragenen Aufgaben aus.
-3 Das Gemeindevermögen
-
-muss zweckmässig verwendet und sorgfältig verwaltet
-
-werden.
-Art. 7129
-1 Die Gemeinden können sich zur gemeinsamen Lösung öffentlicher Aufgaben zu-
-
-sammenschliessen. Sie bilden zu diesem Zwecke öffentlich-rechtliche mit Rechts25
-26
-27
-28
-29
-
 18
-
-Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
-Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
-Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
-Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
-Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
-Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
-Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
-Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
-Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
-Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
 
 131.232
 
 Wallis
 
-persönlichkeit ausgestattete Verbände. Die Gemeinden können auch auf jede andere
+II. Kapitel: Gemeindeordnung26
+A. Allgemeine Bestimmungen27
+Art. 6928
+Die Gemeinden ordnen innerhalb der Schranken der Verfassung und der Gesetze
+ihre Angelegenheiten selbständig. Sie sind für die Aufgaben zuständig, die örtlicher
+Natur sind und jene, die sie allein oder zusammen mit andern Gemeinden lösen können.
+Art. 7029
+1 Die Gemeinden üben ihre Tätigkeit so aus, dass sie mit dem Gemeinwohl und dem
+
+Interesse der übrigen Gemeinwesen vereinbar ist.
+2 Sie führen ihre eigenen sowie die ihnen durch Gesetz übertragenen Aufgaben aus.
+3 Das Gemeindevermögen muss zweckmässig verwendet und sorgfältig verwaltet
+
+werden.
+Art. 7130
+1 Die Gemeinden können sich zur gemeinsamen Lösung öffentlicher Aufgaben zu-
+
+sammenschliessen. Sie bilden zu diesem Zwecke öffentlich-rechtliche mit Rechtspersönlichkeit ausgestattete Verbände. Die Gemeinden können auch auf jede andere
 Art zusammenarbeiten. Die Grundsätze bezüglich dieser Zusammenarbeit, sowie der
 Gründung und der Tätigkeit dieser Gemeindeverbände werden durch das Gesetz bestimmt.
 2 Der
 
 Staatsrat kann unter gewissen vom Gesetz bezeichneten Bedingungen Gemeinden zwingen, zusammenzuarbeiten oder sich zu öffentlich-rechtlichen Verbänden zusammenzuschliessen.
-Art. 7230
+Art. 7231
 
 1 In jeder Gemeinde bestehen folgende Organe:
+
+26
+27
+28
+29
+30
+31
 
 1.
 
@@ -1039,34 +1035,12 @@ eine Versammlung der in der Gemeinde stimmberechtigten Bürger;
 
 ein Gemeinderat, der von der Gemeindeversammlung gewählt wird.
 
-2 Die Gemeindeversammlung wählt aus der Mitte der Gemeinderäte einen Präsiden-
-
-ten und einen Vize-Präsidenten.
-3 Im weiteren bestimmt das Gesetz die Grundsätze der Gemeindeorganisation.
-
-Art. 7331
-1 Die Gemeindeversammlung kann, sofern die Gemeinde über 700 Einwohner zählt,
-
-einen Generalrat wählen, dessen Organisation und Befugnisse vom Gesetz bestimmt
-werden.
-2 Gegen die Beschlüsse, die der Generalrat anstelle der Gemeindeversammlung fasst,
-
-steht den Bürgern das fakultative Referendum zu. Das Gesetz regelt die Ausübung
-dieses Rechts.
-3 Diese Bestimmungen gelten nicht für die Burgergemeinde.
-
-Art. 7432
-1 Die Gemeinden sind berechtigt, das Initiativrecht einzuführen. In den Gemeinden,
-
-die dieses Recht besitzen, können die Bürger an den Gemeinderat Initiativbegehren
-stellen in Form einer allgemeinen Anregung über den Erlass oder die Abänderung
-von Reglementen, die in die Zuständigkeit der Gemeindeversammlung fallen.
-2 Das Gesetz regelt die Einführung und die Ausübung dieses Rechtes.
-
-30
-31
-32
-
+Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
+Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
+Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
+Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
+Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
+Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
 Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
 Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
 Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
@@ -1080,7 +1054,31 @@ Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585
 
 Kantonsverfassungen
 
-Art. 7533
+2 Die Gemeindeversammlung wählt aus der Mitte der Gemeinderäte einen Präsiden-
+
+ten und einen Vize-Präsidenten.
+3 Im weiteren bestimmt das Gesetz die Grundsätze der Gemeindeorganisation.
+
+Art. 7332
+1 Die Gemeindeversammlung kann, sofern die Gemeinde über 700 Einwohner zählt,
+
+einen Generalrat wählen, dessen Organisation und Befugnisse vom Gesetz bestimmt
+werden.
+2 Gegen die Beschlüsse, die der Generalrat anstelle der Gemeindeversammlung fasst,
+
+steht den Bürgern das fakultative Referendum zu. Das Gesetz regelt die Ausübung
+dieses Rechts.
+3 Diese Bestimmungen gelten nicht für die Burgergemeinde.
+
+Art. 7433
+1 Die Gemeinden sind berechtigt, das Initiativrecht einzuführen. In den Gemeinden,
+
+die dieses Recht besitzen, können die Bürger an den Gemeinderat Initiativbegehren
+stellen in Form einer allgemeinen Anregung über den Erlass oder die Abänderung
+von Reglementen, die in die Zuständigkeit der Gemeindeversammlung fallen.
+2 Das Gesetz regelt die Einführung und die Ausübung dieses Rechtes.
+
+Art. 7534
 1 Die Gemeinden sind innerhalb der Schranken des Artikels 69 der Aufsicht des
 
 Staatsrates unterstellt. Das Gesetz bestimmt die Art und Weise dieser Aufsicht, insbesondere was die Verwaltung betrifft. Sofern die Verfassung und die Gesetze nicht
@@ -1088,14 +1086,32 @@ ausdrücklich etwas Gegenteiliges vorsehen, beschränkt sich die Überprüfungsb
 2 Die von den Gemeinden ausgearbeiteten Reglemente müssen vom Staatsrat ge-
 
 nehmigt werden.
-3 Dasselbe gilt
+3 Das Gesetz kann vorsehen, dass wichtige Vorhaben der Gemeinden der Homologa-
 
-für wichtige Vorhaben betreffend Verkauf, Tausch, Verpachtung,
-Teilung von Liegenschaften, Veräusserung von Vermögenswerten, Darlehen, Leistung von Bürgschaften, Erteilung und Übertragung von Wasserkraftkonzessionen.
-
+tion oder der Genehmigung des Staatsrates unterliegen.35
 4 Das Genehmigungsverfahren wird durch das Gesetz geregelt.
 
-Art. 7634
+32
+33
+34
+35
+
+20
+
+Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
+Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
+Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
+Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
+Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
+Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
+Angenommen in der Volksabstimmung vom 26. Sept. 2004. Gewährleistungsbeschluss
+vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 6 2891).
+
+131.232
+
+Wallis
+
+Art. 7636
 Als Gemeinden gelten:
 1.
 
@@ -1107,31 +1123,42 @@ die Burgergemeinden,
 
 3.
 
-... 35
+... 37
 
-B. Einwohnergemeinden36
-Art. 7737
+B. Einwohnergemeinden38
+Art. 7739
 1 Die Einwohnergemeinde besteht aus den auf dem Gemeindegebiet wohnsässigen
 
 Personen.
 2 Das Gebiet der Einwohnergemeinde ist unter Vorbehalt des Artikels 26 gewährlei-
 
 stet.
-Art. 7838
+Art. 7840
 1 Die Urversammlung setzt sich zusammen aus den in der Gemeinde Stimmberech-
 
 tigten Einwohnern.
-33
-34
-35
+2 Sie wählt einen Gemeinderat von 3 bis 15 Mitgliedern, den Präsidenten und Vize-
+
+Präsidenten und gegebenenfalls den Generalrat.
+3 In den Gemeinden ohne Generalrat entscheidet die Urversammlung insbesondere
+
+über:
+
 36
 37
 38
+39
+40
 
-20
+1.
 
-Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
-Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
+die Gemeindereglemente, ausser in den durch das Gesetz bestimmten Ausnahmen;
+
+2.
+
+die wichtigen Vorhaben betreffend Verkauf, Gewährung von beschränkten
+dinglichen Rechten, Tausch, Verpachtung, Veräusserung von Vermögenswerten, Gewährung von Darlehen, Kreditaufnahmen, Leistung von Bürgschaften, Erteilung und Übertragung von Wasserkraftkonzessionen;
+
 Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
 Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
 Aufgehoben in der Volksabstimmung vom 10. Juni 1990. Gewährleistungsbeschluss vom
@@ -1143,26 +1170,19 @@ Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585
 Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
 Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
 
+21
+
 131.232
 
-Wallis
-
-2 Sie wählt einen Gemeinderat von 3 bis 15 Mitgliedern, den Präsidenten und Vize-
-
-Präsidenten und gegebenenfalls den Generalrat.
-3 In den Gemeinden ohne Generalrat entscheidet die Urversammlung insbesondere:
-
-1.
-
-über die Gegenstände, die gemäss Artikel 75 der Genehmigung des Staatsrates unter liegen;
-
-2.
-
-über die neuen nicht gebundenen Ausgaben, deren Höhe durch die Gesetzgebung festzulegen ist und die nicht durch Anleihen gedeckt werden müssen;
+Kantonsverfassungen
 
 3.
 
-über die Rechnung.
+die neuen nicht gebundenen Ausgaben, deren Höhe durch das Gesetz festzulegen ist;
+
+4.
+
+den Voranschlag und die Rechnung.41
 
 4 In den Gemeinden mit Generalrat mit dieser an die Stelle der Urversammlung und
 
@@ -1170,7 +1190,7 @@ Präsidenten und gegebenenfalls den Generalrat.
 5 Das Gesetz bestimmt in beiden Fällen die weitem Zuständigkeiten Sowie die Aus-
 
 übung dieser Rechte.
-Art. 7939
+Art. 7942
 1 Dem Gemeinderat obliegen folgende Aufgaben:
 
 1.
@@ -1189,47 +1209,52 @@ Er sorgt für die Vollziehung der kantonalen Gesetzgebung;
 
 Er ernennt die Angestellten;
 
-5.
-
-Er erstellt das Budget unter Vorbehalt von Artikel 78, Absatz 2;
-
+5.43 er erstellt den Entwurf des Voranschlages;
 6.
 
 Er erstellt die Rechnung.
 
 2 In den Gemeinden ohne Burgerrat übt der Gemeinderat dessen Funktion aus.
 
-C. Burgergemeinden40
-Art. 8041
+C. Burgergemeinden44
+Art. 8045
 Die Burgergemeinde ist eine Körperschaft des öffentlichen Rechtes und hat als solche die ihr von der Gesetzgebung übertragenen Aufgaben im öffentlichen Interesse
 zu erfüllen.
-
-39
-40
-41
-
-Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
-Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
-Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
-Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
-Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
-Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
-
-21
-
-131.232
-
-Kantonsverfassungen
-
-Art. 8142
+Art. 8146
 1 Die Burgerversammlung besteht aus den Burgern, welche im Gebiet der Burger-
 
 gemeinde ihren Wohnsitz haben. Die Gesetzgebung kann die Ausübung bestimmter
 Rechte auf die im Kanton wohnsässigen Burger ausdehnen.
+41
+42
+43
+44
+45
+46
+
+22
+
+Angenommen in der Volksabstimmung vom 26. Sept. 2004. Gewährleistungsbeschluss
+vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 6 2891).
+Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
+Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
+Angenommen in der Volksabstimmung vom 26. Sept. 2004. Gewährleistungsbeschluss
+vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 6 2891).
+Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
+Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
+Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
+Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
+Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
+Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
+
+Wallis
+
+131.232
+
 2 Die Burgerversammlung hat in Burgerangelegenheiten die gleichen Befugnisse wie
 
 die Urversammlung. Sie entscheidet überdies über die Aufnahme neuer Burger.
-Art. 8243
+Art. 8247
 1 Die Burgerversammlung ist berechtigt, die Bildung eines getrennten Burgerrates zu
 
 verlangen. Dieses Begehren muss gemäss den gesetzlichen Vorschriften am Ende
@@ -1237,18 +1262,18 @@ einer Verwaltungsperiode gestellt werden.
 2 Der Burgerrat besteht aus mindestens 3 und höchstens 9 Mitgliedern.
 
 D. ...
-Art. 8344
+Art. 8348
 
 VII. Titel:
 Wahlmodus, Bedingungen der Wahlfähigkeit, Dauer
 der öffentlichen Ämter
-Art. 8445
+Art. 8449
 1 Der Grosse Rat setzt sich aus 130, unter die Bezirke zu verteilenden Abgeordneten
 
 und ebensovielen Ersatzmännern zusammen, die direkt vom Volk gewählt werden.
-2 Der Bezirk Raron,
+2 Der
 
-der sich aus zwei Halb-Bezirken mit eigenen Organen und
+Bezirk Raron, der sich aus zwei Halb-Bezirken mit eigenen Organen und
 Befugnissen zusammensetzt, bildet zwei Wahlkreise.
 
 3 Die Sitze werden wie folgt unter die Bezirke und Halb-Bezirke verteilt: Die Ge-
@@ -1256,16 +1281,14 @@ Befugnissen zusammensetzt, bildet zwei Wahlkreise.
 samtzahl der schweizerischen Wohnbevölkerung wird durch 130 geteilt. Der so erhaltene Quotient wird auf die nächsthöhere Zahl aufgerundet und bildet dann die
 Verteilungszahl. Jeder Bezirk oder Halb-Bezirk erhält sovielmal einen Abgeordneten und einen Ersatzmann zugeteilt, als die Verteilungszahl in der Zahl seiner
 schweizerischen Wohnbevölkerung enthalten ist. Werden durch diese Verteilung
+nicht alle Sitze ermittelt, so fallen die verbleibenden Sitze den Bezirken und HalbBezirken zu, welche die grössten Zahlenreste aufweisen.
+4 Der Staatsrat setzt nach jeder Volkszählung die jedem Bezirk und Halb-Bezirk zuzuteilende Anzahl Sitze fest.
+5 Die Volksabstimmung findet in den Gemeinden statt.
 
-42
-43
-44
-45
+47
+48
+49
 
-22
-
-Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
-Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
 Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
 Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
 Aufgehoben in der Volksabstimmung vom 10. Juni 1990. Gewährleistungsbeschluss vom
@@ -1273,15 +1296,12 @@ Aufgehoben in der Volksabstimmung vom 10. Juni 1990. Gewährleistungsbeschluss v
 Angenommen in der Volksabstimmung vom 9. Juni 1985, in Kraft seit 1. Jan. 1987.
 Gewährleistungsbeschluss vom 21. März 1986 (BBl 1986 I 893 Art. 1 Ziff. 5 113).
 
-Wallis
+23
 
 131.232
 
-nicht alle Sitze ermittelt, so fallen die verbleibenden Sitze den Bezirken und HalbBezirken zu, welche die grössten Zahlenreste aufweisen.
-4 Der Staatsrat setzt nach jeder Volkszählung die jedem Bezirk und Halb-Bezirk zu-
+Kantonsverfassungen
 
-zuteilende Anzahl Sitze fest.
-5 Die Volksabstimmung findet in den Gemeinden statt.
 6 Die Wahlen erfolgen bezirks- und halbbezirksweise, und zwar nach dem Propor-
 
 tional-Wahlverfahren. Die Anwendungsart dieses Grundsatzes ist durch das Gesetz
@@ -1293,29 +1313,37 @@ gerräte sind für eine Amtsdauer von vier Jahren gewählt.
 2 Der Präsident und der Vizepräsident des Staatsrates sind alljährlich einer Neuwahl
 
 unterworfen. Der Präsident kann nicht unmittelbar wieder gewählt werden.
-Art. 85bis 46
+Art. 85bis 50
 Die Abgeordneten auf den Ständerat werden bei der ordentlichen Gesamterneuerung
-des Nationalrates direkt vom Volke gewählt. Diese Wahlen erfolgen im ganzen Kanton als einziger Wahlkreis nach dem Mehrheitssystem.47
+des Nationalrates direkt vom Volke gewählt. Diese Wahlen erfolgen im ganzen Kanton als einziger Wahlkreis nach dem Mehrheitssystem.51
 2 Die Wahl des Ständerates findet mittelst des gleichen Listenskrutiniums statt. Wer-
 
 den die Wahlen am bestimmten Tag nicht vollendet, so sind dieselben am darauffolgenden zweiten Sonntag wieder aufzunehmen. In diesem Falle wird das Ergebnis
-des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekanntgegeben.48
+des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekanntgegeben.52
 3 Hat sich im ersten Wahlgang die absolute Mehrheit nicht auf so viele Abgeordnete
 
 vereinigt, als zu wählen sind, so findet ein zweiter Wahlgang statt. In diesem zweiten Wahlgang gelten diejenigen als gewählt, welche die meisten Stimmen, und wäre
 es auch nicht die absolute Mehrheit derselben, erhalten haben. Wenn jedoch im
 zweiten Wahlgang die Zahl der zu wählenden Abgeordneten jener der vorgeschlagenen Kandidaten entspricht, werden diese ohne Urnengang als gewählt erklärt. Die
 stille Wahl findet ebenfalls auf den ersten Wahlgang bei Ersatzwahlen Anwendung,
-sofern nur ein einziger Kandidat auftritt und nur ein Sitz wieder zu besetzen ist.49
+sofern nur ein einziger Kandidat auftritt und nur ein Sitz wieder zu besetzen ist.53
 4 Ist die Zahl derjenigen, welche die absolute Mehrheit erhalten haben, grösser als
 
 die Zahl der zu Wählenden, so gelten diejenigen, die die meisten Stimmen auf sich
 Vereinigt haben, als gewählt.
-46
-47
+5 Bei Stimmengleichheit entscheidet das Los.
 
-48
-49
+Art. 86
+1 Die Wahl der Mitglieder und der Ersatzmänner des Grossen Rates findet für jede
+
+neue Amtsperiode am ersten Sonntag März statt.
+50
+51
+
+52
+53
+
+24
 
 Angenommen in der Volksabstimmung vom 26. Dez. 1920 (Bd. XXVII 110; ABL 1921
 10). Gewährleistungsbeschluss vom 17. Febr. 1921 (AS 37 142; BBl 1921 I 141).
@@ -1327,22 +1355,14 @@ vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 5, I 1393).
 Angenommen in der Volksabstimmung vom 21. Januar 1996. Gewährleistungsbeschluss
 vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 5, I 1393).
 
-23
+Wallis
 
 131.232
 
-Kantonsverfassungen
-
-5 Bei Stimmengleichheit entscheidet das Los.
-
-Art. 86
-1 Die Wahl der Mitglieder und der Ersatzmänner des Grossen Rates findet für jede
-
-neue Amtsperiode am ersten Sonntag März statt.
 2 Der neugewählte Grosse Rat tritt mit der Eröffnung der konstituierenden Session in
 
 Amtstätigkeit.
-Art. 8750
+Art. 8754
 1 Die Gemeinde- und Burgerwahlen finden alle vier Jahre am ersten Sonntag De-
 
 zember statt. In der Regel werden diese Wahlen nach dem Proporzsystem durchgeführt. Wenn aber mindestens der Fünftel der Wähler die Wahl nach dem Majorzsystem verlangt, so entscheidet die Urversammlung oder die Burgerversammlung
@@ -1362,35 +1382,45 @@ an.
 6 Im Falle von Einsprachen entscheidet der Staatsrat, welche Behörden zu amten ha-
 
 ben, bis der Entscheid darüber gefällt ist.
-Art. 8851
+Art. 8855
 1 Die Bürger und Bürgerinnen üben ihre politischen Rechte mit der Erfüllung des 18.
 
 Altersjahres aus.
 2 Alle Stimmfähigen sind in die öffentlichen Ämter wählbar.
 
-50
+Ämter56
+Art. 8957
+1 ...58
 
-51
+54
 
-24
+55
+56
+57
+58
 
 Angenommen in der Volksabstimmung vom 14. September 1969, in Kraft seit
 28. Oktober 1970 (Bd. LXIII 61, LXIV 142). Gewährleistungsbeschluss vom 17. Juni
 1970 (BBl 1970 II 54 I 1214).
 Angenommen in der Volksabstimmung vom 2. Juni 1991, in Kraft seit 16. Aug. 1991.
 Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 200 Art. 1 Ziff. 5 III 1057).
+Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
+Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
+Angenommen in der Volksabstimmung vom 10. Juni 1990, in Kraft seit 1. Aug. 1993.
+Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 198 Art. 1 Ziff. 7 II 1593).
+Aufgehoben in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss vom
+12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+
+25
 
 131.232
 
-Wallis
+Kantonsverfassungen
 
-Ämter52
-Art. 8953
-1 ...54
 2 Jeder Bürger kann nur in einer Einwohner- und Burgergemeinde das Stimmrecht
 
 ausüben.
-Art. 9055 56
+Art. 9059 60
 1 Das Gesetz regelt die Unvereinbarkeiten.
 2 Es sucht namentlich zu verhindern, dass:
 
@@ -1420,44 +1450,35 @@ Ersatzmänner und die Substituten.
 hen.
 5 Nur ein einziges Mitglied des Staatsrates darf in den eidgenössischen Räten sitzen.
 
-Art. 9157
+Art. 9161
 Art. 92
 Die Fälle des Ausschlusses vom Stimm- und Wahlrecht sind durch die Kantons- und
 Bundesgesetzgebung bestimmt.
+Art. 93–9962
 
-52
-53
-54
-55
-56
-57
+59
+60
+61
+62
 
-Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981.
-Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
-Angenommen in der Volksabstimmung vom 10. Juni 1990, in Kraft seit 1. Aug. 1993.
-Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 198 Art. 1 Ziff. 7 II 1593).
-Aufgehoben in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss vom
-12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+26
+
 Aufgehoben in der Volksabstimmung vom 26. Dez. 1920 (Bd. XXVII 110; ABL 1921
 10). Gewährleistungsbeschluss vom 17. Febr. 1921 (AS 37 142; BBl 1921 I 141).
 Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
 vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
 Aufgehoben in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss vom
 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-
-25
+Aufgehoben in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss vom
+12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
 
 131.232
 
-Kantonsverfassungen
+Wallis
 
-Art. 93–9958
-
-VIII. Titel: Revision der Verfassung59
-Art. 10060
-1 6000 Stimmberechtigte können die Total- oder Teilrevision der Verfassung verlan-
-
-gen.
+VIII. Titel: Revision der Verfassung63
+Art. 10064
+1 6000 Stimmberechtigte können die Total- oder Teilrevision der Verfassung verlangen.
 2 Jede Volksinitiative ist innert drei Jahren nach deren Einreichung dem Volk zur
 
 Abstimmung zu unterbreiten. Diese Frist kann durch eine Beschluss des Grossen
@@ -1484,7 +1505,7 @@ nicht in den Bereich der Verfassung fällt;
 
 nicht ausführbar ist.
 
-Art. 10161
+Art. 10165
 1 Die Initiative in Form der allgemeinen Anregung wird mit einer Stellungnahme des
 
 Grossen Rates dem Volk zur Abstimmung unterbreitet.
@@ -1499,36 +1520,33 @@ verlangten Bestimmungen hat der Grosse Rat den Absichten der Initianten zu entsp
 
 talrevision durch den Grossen Rat oder durch einen Verfassungsrat durchzuführen
 ist.
-
-58
-59
-60
-61
-
-26
-
-Aufgehoben in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss vom
-12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
-vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
-vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
-vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-
-131.232
-
-Wallis
-
-Art. 10262
-1 Die Teilrevision der Verfassung kann in Form eines ausgearbeiteten
-
-Entwurfes
+Art. 10266
+1 Die Teilrevision der Verfassung kann in Form eines ausgearbeiteten Entwurfes
 
 verlangt werden.
 2 Der Grosse Rat kann die Ablehnung oder die Annahme empfehlen oder einen Ge-
 
 genentwurf ausarbeiten.
+63
+64
+65
+66
+
+Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
+vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
+vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
+vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
+vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+
+27
+
+131.232
+
+Kantonsverfassungen
+
 3 Arbeitet der Grosse Rat einen Gegenentwurf aus, berät er darüber in zwei ordentli-
 
 chen Sessionen. Er kann eine zusätzliche Lesung beschliessen.
@@ -1558,7 +1576,7 @@ raten.
 3 Die Verfassungsratswahlen erfolgen auf der gleichen Grundlage wie die Wahl der
 
 Abgeordneten auf den Grossen Rat. Auf dieselben ist keiner der für die letztere vorgesehenen Unverträglichkeitsfälle anwendbar.
-Art. 10463
+Art. 10467
 1 Der Grosse Rat kann auch von sich aus eine Verfassungsrevision durchführen.
 2 Die Abänderungen bilden zuerst Gegenstand einer Lesung über die Zweckmässig-
 
@@ -1569,33 +1587,29 @@ auch verlangen, dass sich das Volk über verschiedene Varianten ausspricht.
 Art. 105
 Die durch den Grossen Rat oder durch einen Verfassungsrat revidierte Verfassung
 wird dem Volke zur Annahme oder Verwerfung unterbreitet.
-
-62
-63
-
-Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
-vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
-vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-
-27
-
-131.232
-
-Kantonsverfassungen
-
 Art. 106
 Bei den in Vollziehung der Artikel 102 und 105 angeordneten Abstimmungen entscheidet die absolute Mehrheit der an der Abstimmung teilnehmenden Bürger.
 Art. 107
 1 Jedes aus einer Volksinitiative hervorgegangene Revisionsbegehren wird an den
 
 Grossen Rat gerichtet.
+67
+
+28
+
+Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
+vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+
+Wallis
+
+131.232
+
 2 Die das Begehren unterstützenden Unterschriften werden gemeindeweise abgege-
 
 ben und die Stimmberechtigung der Unterzeichner muss durch den Gemeindepräsidenten bescheinigt werden. Dieser hat sich auch von der Echtheit der ihm verdächtig
 scheinenden Unterschriften zu versichern.
 
-IX. Titel:64
+IX. Titel:68
 Übergangsbestimmungen (Volksrechte und öffentliche Gewalt,
 Unvereinbarkeiten)
 Art. 108
@@ -1603,9 +1617,7 @@ Art. 108
 
 bestimmungen angenommenen Erlasse unterliegen gemäss dem bisherigen Artikel
 30 der Kantonsverfassung dem obligatorischen Referendum.
-2 Die bei der Staatskanzlei vor diesem Datum eingereichten Volksinitiativen unter-
-
-liegen den alten Artikeln 31–35 oder den bisherigen Artikeln 101–107 der Kantonsverfassung.
+2 Die bei der Staatskanzlei vor diesem Datum eingereichten Volksinitiativen unterliegen den alten Artikeln 31–35 oder den bisherigen Artikeln 101–107 der Kantonsverfassung.
 3 Der Grosse Rat ist befugt, die Reihenfolge und die Numerierung der bisherigen
 
 Artikel 49, 50, 55, 56 und 57 der Kantonsverfassung zu ändern, sofern der neue, die
@@ -1615,16 +1627,16 @@ Die bisherigen Artikel 49, 50, 55, 56, 57, 60 Absätze 2 und 3, 89 Absatz 1, 91,
 93–99 bleiben bis zur Annahme des vom neuen Artikel 90 Absatz 1 vorgesehenen
 Gesetzes in Kraft. Bis zu diesem Datum ist der Grosse Rat jedoch befugt, die Reihenfolge und die Numerierung der Artikel soweit als notwendig zu ändern.
 
-64
-
-28
+68
 
 Angenommen in der Volksabstimmung vom 24. Okt. 1993. Gewährleistungsbeschluss
 vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
 
+29
+
 131.232
 
-Wallis
+Kantonsverfassungen
 
 Sachregister
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
@@ -1641,7 +1653,6 @@ Amt
 – Verwandtschaft 90
 – Unvereinbarkeiten 63, 90
 – Amtsbezirke 63
-Anleihen der Gemeinden 78 2
 Anregung allgemeine
 – bei Gesetzesinitiative 35
 – bei Verfassungsrevision 101
@@ -1651,32 +1662,34 @@ Anstalten
 Arbeiter Schutz 14
 Aufsicht (Oberaufsicht)
 – des Staatsrates
-– Behörden 55 2
+– Behörden 552
 – Gemeinde- und Burgerverwaltung 82
 – des Staates
 – öffentlicher Unterricht 13
 Ausgaben
 – Ausgabenbremse 25
 – Bestreitung der Staatsausgaben 23
-– Finanzreferendum 31 1
-– als Folge von Volksinitiativen 33 4
-– Kompetenz des Grossen Rates 41 3
+– Finanzreferendum 311
+– als Folge von Volksinitiativen 334
+– Kompetenz des Grossen Rates 413
 Beamte (Angestellte)
 – Verantwortlichkeit 21
 – Abberufung, Absetzung 22
-– Wahl 55 1, 85
-– Besoldung 41 4
-Begnadigung 41 5
+– Wahl 551, 85
+– Besoldung 414
+Begnadigung 415
 Behörden
 – Verantwortlichkeit 21, 50
-– Aufsicht 40, 55 2
+– Aufsicht 40, 552
 – Staatsbehörden
 – Grosser Rat 37–51
 – Staatsrat 52–59
 – Gerichtsbehörden 60–65
 – Bezirksrat 66-68
-
 – Gemeinderäte 72, 78, 79
+
+30
+
 Bericht
 – des Staatsrates
 – Erstattung 54
@@ -1691,28 +1704,28 @@ Bezirke
 Budget s. Voranschlag
 Bund
 – Begehren um Volksabstimmung über
-Bundesgesetze 38 3
-– Begehren um Einberufung der Bundesversammlung 38 3
-– Vorschlagsrecht (Standesinitiative) 38 3
+Bundesgesetze 383
+– Begehren um Einberufung der Bundesversammlung 383
+– Vorschlagsrecht (Standesinitiative) 383
 – Höchstzahl von Staatsratsmitgliedern in
-der Bundesversammlung 90 5
+der Bundesversammlung 905
 Burger
 – Definition 28
-– Aufnahme von neuen Burgern 81 2
+– Aufnahme von neuen Burgern 812
 – Burgergemeinde 80
 – Burgerräte 82
 – Burgerversammlung 82
 Bürger
-– unmittelbare Ausübung der Staatsgewalt 1
+– unmittelbare Ausübung der Staatsgewalt1
 – Kantonsbürger
 – Allgemeines 28, 29
 – Stimmrecht und Wählbarkeit 88
 – Niederlassungsfreiheit 10
 – Bürgerrecht 28
 Darlehen
-– Kompetenz des Grossen Rates 41 3
-– Kompetenz der Gemeinden 75
-Departemente des Staatsrates 53 4
+– Kompetenz des Grossen Rates 413
+– Kompetenz der Urversammlung 783
+Departemente des Staatsrates 534
 Eigentum Garantie 6
 Enteignung, Expropriation 6
 Entschädigung
@@ -1721,14 +1734,12 @@ Entschädigung
 – bei unschuldig Verurteilten 4
 Entsetzung von Beamten 22
 Entwurf ausgearbeiteter
-– bei Gesetzesinitiative 34 1
+– bei Gesetzesinitiative 341
 – bei Verfassungsrevision 102
 
-29
+Wallis
 
-Kantonsverfassungen
-
-Finanzreferendum 31 1
+Finanzreferendum 311
 Französische Sprache Landessprache 12
 Familie 13bis
 Freiheit s. verfassungsmässige Rechte
@@ -1743,7 +1754,7 @@ Gerichte
 – Allgemeines 60–65
 – Kantonsgericht
 – Sitz 27
-– Wahl 39 2
+– Wahl 392
 – Unvereinbarkeiten 63, 90
 – Berichterstattung 61
 – Kantonsgericht
@@ -1767,23 +1778,22 @@ Gleichheit vor dem Gesetz 3
 Grosser Rat
 – Allgemeines 37–51
 – Sitz 27
-– Erteilung des Kantonsbürgerrechtes 28 2
-– Obliegenheiten bei Gesetzesinitiative 33–35
+– Erteilung des Kantonsbürgerrechtes 282
+– Obliegenheiten bei Gesetzesinitiative
+33–35
 – Einberufung 44
 – Wahl 84, 86
 – Amtsdauer 85
 – Amtsantritt 86
-– Kompetenz bei Verfassungsrevision 100–105, 107
+– Kompetenz bei Verfassungsrevision
+100–105, 107
 Grundstück
 – Enteignung 6
 – Belastung 7
-– Transaktionen 41 3
-– Verkauf, Tausch, Pacht 75
-
-30
+– Transaktionen 413
+Handels- und Gewerbefreiheit 10
 
 131.232
-Handels- und Gewerbefreiheit 10
 Handelsgericht 64
 Hauptort des Kantons 27
 Hausrecht und Hausdurchsuchungen 4
@@ -1796,7 +1806,7 @@ Initiative
 – Verfassungsrevision 104
 – der Grossräte 51
 – des Staatsrates
-– Gesetzesinitiative 54 1
+– Gesetzesinitiative 541
 – der Gemeindebürger 74
 Kanton
 – Einteilung in Bezirke 26
@@ -1805,10 +1815,12 @@ Kanton
 – Kantonsverfassung s. Verfassung
 Kirche 2
 Konkordate
-– Volksabstimmung 31 1
-– Kompetenz des Grossen Rates 38 2
-Konzessionen 41 3
-– Wasserkraft 75
+– Volksabstimmung 311
+– Kompetenz des Grossen Rates 382
+Konzessionen 413
+– Wasserkraft 783
+Kreditaufnahme
+– Kompetenz der Urversammlung 783
 Kreisgericht s. Gerichte
 Kultusfreiheit 2
 Landessprache
@@ -1826,7 +1838,7 @@ Niederlassungsfreiheit 10
 Öffentlichkeit
 – der Grossratssitzungen 48
 Parlament s. Grosser Rat
-– Parlamentsdienst 45 2
+– Parlamentsdienst 452
 Petitionsrecht 9
 Pfarreien 2
 Pressefreiheit 8
@@ -1834,7 +1846,9 @@ Proportionalwahl
 – des Grossen Rates 84
 – Gemeinde- und Burgerwahlen 87
 
-Wallis
+31
+
+Kantonsverfassungen
 
 Rechte
 – politische
@@ -1844,7 +1858,8 @@ Rechte
 – Vorschlagsrecht s. Initiative
 – Wahlen s. Volkswahlen
 – verfassungsmässige
-– Glaubens- und Gewissensfreiheit, Kultusfreiheit 2
+– Glaubens- und Gewissensfreiheit,
+Kultusfreiheit 2
 – Gleichheit vor dem Gesetz 3
 – persönliche Freiheit, Hausrecht 4
 – Recht auf verfassungsmässigen
@@ -1859,13 +1874,13 @@ Referendum
 – obligatorisches 30
 – fakultatives 30–32
 – Referendumsbegehren
-– gegen Bundesgesetze und Bundesbeschlüsse 38 3
-– gegen kantonale Gesetze 31 1
-– in der Gemeinde 73 2
-– Finanzreferendum 31 1
+– gegen Bundesgesetze und Bundesbeschlüsse 383
+– gegen kantonale Gesetze 311
+– in der Gemeinde 732
+– Finanzreferendum 311
 Regierungsstatthalter
 – Allgemeines 59
-– im Bezirksrat 66 5
+– im Bezirksrat 665
 Religion 2
 Revision
 – der Kantonsverfassung 100–107
@@ -1882,27 +1897,28 @@ Schuldenbremse 25
 Schulwesen
 – Allgemeines 13
 – beruflicher Unterricht für Landwirtschaft,
-Handel 15 2
+Handel 152
 Sprachen s. Landessprachen
 Staat
 – Staatsausgaben s. Ausgaben
 – Staatsrat
 – Allgemeines 52, 59
 
-131.232
+32
 
+131.232
 – Sitz 27
-– Einberufung des Grossen Rates 44 2
+– Einberufung des Grossen Rates 442
 – Prüfung seiner Amtsführung 40
-– Gesetzesentwürfe, Obliegenheiten 54 1
+– Gesetzesentwürfe, Obliegenheiten 541
 – Unvereinbarkeiten 90
 – Wahl des Präsidenten 85
 – Staatsrechnung
-– Aufstellung 54 3
-– Prüfung 41 1
+– Aufstellung 543
+– Prüfung 411
 – Staatsverträge
-– Volksabstimmung 31 1
-– Kompetenz des Grossen Rates 38 2
+– Volksabstimmung 311
+– Kompetenz des Grossen Rates 382
 Ständerat Wahl und Amtsdauer 85bis
 Steuern
 – Bestreitung von Staatsausgaben 23
@@ -1912,19 +1928,22 @@ Stimmrecht
 – Ausschluss 92
 Unterrichtswesen s. Schulwesen
 Unvereinbarkeiten 90, 109
+Urversammlung 78
 Verantwortlichkeit
 – der Behörden und Beamten 21
 – der Grossratsmitglieder 50
 Vereins- und Versammlungsrecht 10
 Verfassung
-– Volksabstimmung 30 1, 105
+– Volksabstimmung 301, 105
 – Verfassungsrevision s. Revision
 – Verfassungsrat 101, 103, 105
 Verhaftung
 – Allgemeines 4
 – der Grossratsmitglieder 50
+Vermögenswerte
+– Kompetenz der Urversammlung 783
 Veröffentlichung
-– des Voranschlages 41 1
+– des Voranschlages 411
 – der Gesetze 58
 Versammlungsrecht 10
 Versicherung
@@ -1938,16 +1957,16 @@ Verwaltung
 – Verwaltungsgericht 65
 Verwandtschaft im Staatsrat und anderen
 Behörden 90
+
+131.232
+
+Wallis
+
 Volk
 – Gesamtheit 1
 – Volksabstimmung
 – Allgemeines 30
 – über Volksinitiative 33–35, 102
-
-31
-
-Kantonsverfassungen
-
 – über Verfassung 30, 100–102, 105, 106
 – Volksbegehren s. Initiative
 – Volkswahlen s. Wahlen
@@ -1955,30 +1974,36 @@ Vollziehung
 – vollziehende Behörde 52
 – der Gesetze, Dekrete, Beschlüsse 57
 Voranschlag (Budget)
-– im Kanton 41 1, 54 3
+– im Kanton 411, 543
 – in den Gemeinden
-– Aufstellung 76
+– Entwurf 791
+– Entscheid 783
 Vorschlagsrecht s. Initiative
 Wählbarkeit
 – Allgemeines 88
 – Unwählbarkeit 90
 
-32
-
-131.232
 Wahlen, Ernennung
 – Volkswahlen
 – Staatsrat 52
 – Bezirksrat 66
-– Gemeinderat, Generalrat 78 2
+– Gemeinderat, Generalrat 782
 – Grosser Rat 84
 – Ständerat 85bis
 – Verfassungsrat 103
 – Stille Wahl 527, 85bis3
 – durch den Grossen Rat
 – Grossratspräsidenten 45
-– Kantonsgericht 39 2
+– Kantonsgericht 392
 – durch den Staatsrat
-– Staatspersonal 55 1
+– Staatspersonal 551
 Wehrpflicht Allgemeines 11
 Zwangsabtretung 6
+
+33
+
+Kantonsverfassungen
+
+34
+
+131.232
