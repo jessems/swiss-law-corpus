@@ -4,8 +4,8 @@ sr: "0.515.091.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/23"
 title: "Protokoll über das Verbot oder die Beschränkung des Einsatzes von Minen, Sprengfallen und anderen Vorrichtungen in der am 3. Mai 1996 geänderten Fassung (Protokoll II in der am 3. Mai 1996 geänderten Fassung) zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können"
 lang: "de"
-version: "1998-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/19981203/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-19981203-de-pdf-a.pdf"
+version: "2005-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20051011/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20051011-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -26,7 +26,7 @@ Von der Bundesversammlung genehmigt am 8. Dezember 19972
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. März 1998
 In Kraft getreten für die Schweiz am 3. Dezember 1998
 
-(Stand am 20. Januar 2004)
+(Stand am 7. März 2006)
 
 Art. 1
 
@@ -919,22 +919,26 @@ Dieses geänderte Protokoll tritt nach Artikel 8 Absatz 1 Buchstabe b des Übere
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Geltungsbereich des Protokolls am 2. September 2003
+Geltungsbereich am 11. Oktober 2005
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Albanien
 Argentinien
 Australien
 Bangladesch
+Belarus*
 Belgien*
 Bolivien
 Bosnien und Herzegowina
 Brasilien
 Bulgarien
+Burkina Faso
+Chile
 China*
 Costa Rica
 Dänemark*
@@ -947,6 +951,7 @@ Frankreich*
 Griechenland*
 Guatemala
 Heiliger Stuhl
+Honduras
 Indien
 Irland*
 Israel*
@@ -960,16 +965,9 @@ Kolumbien
 Korea (Süd-)*
 Kroatien
 Lettland*
+Liberia
 Liechtenstein*
 Litauen
-Luxemburg
-Malediven
-Mali
-Marokko
-Moldau
-Monaco
-Nauru
-Neuseeland
 
 28. August
 2002
@@ -978,6 +976,8 @@ Neuseeland
 22. August
 1997
 6. September 2000
+2. März
+2004
 10. März
 1999
 21. September 2001
@@ -985,6 +985,9 @@ Neuseeland
 4. Oktober
 1999
 3. Dezember 1998
+26. November 2003
+15. Oktober
+2003
 4. November 1998
 17. Dezember 1998
 30. April
@@ -1007,6 +1010,8 @@ Neuseeland
 2001
 22. Juli
 1997
+30. Oktober
+2003
 2. September 1999
 27. März
 1997
@@ -1030,22 +1035,9 @@ Neuseeland
 2002
 22. August
 2002
+16. September 2005
 19. November 1997
 3. Juni
-1998
-5. August
-1999
-7. September 2000
-24. Oktober
-2001
-19. März
-2002
-16. Juli
-2001
-12. August
-1997
-12. November 2001
-8. Januar
 1998
 
 28. Februar
@@ -1055,6 +1047,7 @@ Neuseeland
 3. Dezember 1998
 6. März
 2001
+2. September 2004
 10. September 1999
 21. März
 2002
@@ -1064,6 +1057,10 @@ Neuseeland
 2000
 3. Juni
 1999
+26. Mai
+2004
+15. April
+2004
 4. Mai
 1999
 17. Juni
@@ -1085,6 +1082,8 @@ Neuseeland
 2002
 22. Januar
 1998
+30. April
+2004
 2. März
 2000
 3. Dezember 1998
@@ -1104,62 +1103,85 @@ Neuseeland
 2002
 22. Februar
 2003
+16. März
+2006
 3. Dezember 1998
-3. Dezember 1998
-5. Februar
-2000
-7. März
-2001
-24. April
-2002
-19. September 2002
-16. Januar
-2002
-3. Dezember 1998
-12. Mai
-2002
 3. Dezember 1998
 
 20
 
+0.515.091.2
+
 Verbot oder Beschränkung des Einsatzes
 von Minen, Sprengfallen und anderen Vorrichtungen - Prot.
-
-0.515.091.2
 
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Luxemburg
+Malediven
+Mali
+Malta
+Marokko
+Mazedonien
+Moldau
+Monaco
+Nauru
+Neuseeland
 Nicaragua
 Niederlande*
 Norwegen
 Österreich*
 Pakistan*
 Panama
+Paraguay
 Peru
 Philippinen
+Polen
 Portugal
 Rumänien
+Russland*
 Schweden*
 Schweiz*
 Senegal
 Seychellen
+Sierra Leone
 Slowakei
 Slowenien
 Spanien
+Sri Lanka
 Südafrika*
 Tadschikistan
 Tschechische Republik
+Türkei
+Turkmenistan
 Ukraine*
 Ungarn*
 Uruguay
+Venezuela
 Vereinigte Staaten*
-Vereinigtes Königreich*
-Zypern
 
+5. August
+1999
+7. September 2000
+24. Oktober
+2001
+24. September 2004
+19. März
+2002
+31. Mai
+2005
+16. Juli
+2001
+12. August
+1997
+12. November 2001
+8. Januar
+1998
 5. Dezember 2000
 25. März
 1999
@@ -1170,14 +1192,19 @@ Zypern
 9. März
 1999
 3. November 1999
+22. September 2004
 3. Juli
 1997
 12. Juni
 1997
+14. Oktober
+2003
 31. März
 1999
 25. August
 2003
+2. März
+2005
 16. Juli
 1997
 24. März
@@ -1185,28 +1212,48 @@ Zypern
 29. November 1999
 8. Juni
 2000
+30. September 2004
 30. November 1999
 3. Dezember 2002
 27. Januar
 1998
+24. September 2004
 26. Juni
 1998
 12. Oktober
 1999
 10. August
 1998
+2. März
+2005
+19. März
+2004
 15. Dezember 1999
 30. Januar
 1998
 18. August
 1998
+19. April
+2005 B
 24. Mai
 1999
-11. Februar
-1999
-22. Juli
-2003
 
+5. Februar
+2000
+7. März
+2001
+24. April
+2002
+24. März
+2005
+19. September 2002
+30. November 2005
+16. Januar
+2002
+3. Dezember 1998
+12. Mai
+2002
+3. Dezember 1998
 5. Juni
 2001
 25. September 1999
@@ -1216,43 +1263,81 @@ Zypern
 9. September 1999
 3. Mai
 2000
+22. März
+2005
 3. Dezember 1998
 3. Dezember 1998
+14. April
+2004
 30. September 1999
 25. Februar
 2004
+2. September 2005
 3. Dezember 1998
 3. Dezember 1998
 29. Mai
 2000
 8. Dezember 2000
+30. März
+2005
 30. Mai
 2000
 3. Juni
 2003
 3. Dezember 1998
+24. März
+2005
 26. Dezember 1998
 12. April
 2000
 10. Februar
 1999
+2. September 2005
+19. September 2004
 15. Juni
 2000
 3. Dezember 1998
 18. Februar
 1999
+19. Oktober
+2005
 24. November 1999
-11. August
-1999
-22. Januar
-2004
+
+21
+
+0.515.091.2
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vereinigtes Königreich*
+Zypern
+
+11. Februar
+22. Juli
 
 *
 
-Die Vorbehalte, Erklärungen, mit Ausnahme der schweizerischen Erklärung, werden in
-der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der
-Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Inkrafttreten
+
+1999
+2003
+
+11. August
+22. Januar
+
+1999
+2004
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Schweizerische Erklärung
 Auslegende Erklärung zu Artikel 2 Absatz 3
@@ -1260,10 +1345,4 @@ Die Schweiz legt die Begriffsbestimmung der Anti-Personenminen in dem Sinne
 aus, dass davon jede Mine ausgeschlossen ist, die dazu bestimmt ist, durch die
 Gegenwart, Nähe oder Berührung eines Fahrzeugs zur Explosion gebracht zu werden, wenn sie mit einer Aufnahmesperre ausgerüstet ist.
 
-21
-
-0.515.091.2
-
 22
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
