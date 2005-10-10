@@ -4,8 +4,8 @@ sr: "0.515.091.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/23"
 title: "Protocole sur l'interdiction ou la limitation de l'emploi des mines, pièges et autres dispositifs, tel qu'il a été modifié le 3 mai 1996 (Protocole II, tel qu'il a été modifié le 3 mai 1996), annexé à la Convention sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination"
 lang: "fr"
-version: "1998-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/19981203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-19981203-fr-pdf-a.pdf"
+version: "2005-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20051011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20051011-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ Approuvé par l’Assemblée fédérale le 8 décembre 19971
 Instrument de ratification déposé par la Suisse le 24 mars 1998
 Entré en vigueur pour la Suisse le 3 décembre 1998
 
-(Etat le 20 janvier 2004)
+(Etat le 7 mars 2006)
 
 Art. 1
 
@@ -454,8 +454,9 @@ pièges et autres dispositifs doivent être enregistrés conformément aux dispo
 de l’Annexe technique.
 2. Tous ces enregistrements doivent être conservés par les parties à un conflit, qui,
 après la cessation des hostilités actives, prennent sans attendre toutes les mesures
-nécessaires et appropriées, y compris l’utilisation de ces renseignements, pour protéger les civils contre les effets des champs de mines, zones minées, mines, pièges et
-autres dispositifs dans les zones sous leur contrôle.
+nécessaires et appropriées, y compris l’utilisation de ces renseignements, pour
+protéger les civils contre les effets des champs de mines, zones minées, mines,
+pièges et autres dispositifs dans les zones sous leur contrôle.
 En même temps, elles fournissent, chacune à l’autre ou aux autres parties au conflit
 ainsi qu’au Secrétaire général de l’Organisation des Nations Unies, tous les renseignements en leur possession concernant les champs de mines, zones minées, mines,
 pièges et autres dispositifs qu’elles ont mis en place dans des zones qui ne sont plus
@@ -941,10 +942,11 @@ Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
 
 0.515.091.2
 
-Champ d’application du protocole le 2 septembre 2003
+Champ d'application le 11 octobre 2005
 Etats parties
 
 Ratification
+Adhésion (A)
 
 Afrique du Sud*
 Albanie
@@ -953,14 +955,17 @@ Argentine
 Australie
 Autriche*
 Bangladesh
+Bélarus*
 Belgique*
 Bolivie
 Bosnie et Herzégovine
 Brésil
 Bulgarie
+Burkina Faso
 Cambodge
 Canada*
 Cap-Vert
+Chili
 Chine*
 Chypre
 Colombie
@@ -977,6 +982,7 @@ Finlande*
 France*
 Grèce*
 Guatemala
+Honduras
 Hongrie*
 Inde
 Irlande*
@@ -985,11 +991,6 @@ Italie*
 Japon
 Jordanie
 Lettonie*
-Liechtenstein*
-Lituanie
-Luxembourg
-Maldives
-Mali
 
 26 juin
 28 août
@@ -998,14 +999,17 @@ Mali
 22 août
 27 juillet
 6 septembre
+2 mars
 10 mars
 21 septembre
 7 septembre
 4 octobre
 3 décembre
+26 novembre
 25 mars
 5 janvier
 16 septembre
+15 octobre
 4 novembre
 22 juillet
 6 mars
@@ -1022,6 +1026,7 @@ Mali
 23 juillet
 20 janvier
 29 octobre
+30 octobre
 30 janvier
 2 septembre
 27 mars
@@ -1030,11 +1035,6 @@ Mali
 10 juin
 6 septembre
 22 août
-19 novembre
-3 juin
-5 août
-7 septembre
-24 octobre
 
 Entrée en vigueur
 
@@ -1045,14 +1045,17 @@ Entrée en vigueur
 1997
 1998
 2000
+2004
 1999
 2001
 2000
 1999
 1998
+2003
 1997
 1998
 1997
+2003
 1998
 2003
 2000
@@ -1069,6 +1072,7 @@ Entrée en vigueur
 1998
 1999
 2001
+2003
 1998
 1999
 1997
@@ -1077,11 +1081,6 @@ Entrée en vigueur
 1997
 2000
 2002
-1997
-1998
-1999
-2000
-2001
 
 26 décembre
 28 février
@@ -1090,14 +1089,17 @@ Entrée en vigueur
 3 décembre
 27 janvier
 6 mars
+2 septembre
 10 septembre
 21 mars
 7 mars
 4 avril
 3 juin
+26 mai
 3 décembre
 3 décembre
 3 décembre
+15 avril
 4 mai
 22 janvier
 6 septembre
@@ -1114,6 +1116,7 @@ Entrée en vigueur
 23 janvier
 20 juillet
 29 avril
+30 avril
 3 décembre
 2 mars
 3 décembre
@@ -1122,11 +1125,6 @@ Entrée en vigueur
 3 décembre
 6 mars
 22 février
-3 décembre
-3 décembre
-5 février
-7 mars
-24 avril
 
 1998
 2003
@@ -1135,14 +1133,17 @@ Entrée en vigueur
 1998
 1998
 2001
+2004
 1999
 2002
 2001
 2000
 1999
+2004
 1998
 1998
 1998
+2004
 1999
 2004
 2000
@@ -1159,6 +1160,7 @@ Entrée en vigueur
 1999
 1999
 2002
+2004
 1998
 2000
 1998
@@ -1167,11 +1169,6 @@ Entrée en vigueur
 1998
 2001
 2003
-1998
-1998
-2000
-2001
-2002
 19
 
 0.515.091.2
@@ -1181,7 +1178,16 @@ Prévention de la guerre
 Etats parties
 
 Ratification
+Adhésion (A)
 
+Libéria
+Liechtenstein*
+Lituanie
+Luxembourg
+Macédoine
+Maldives
+Mali
+Malte
 Maroc
 Moldova
 Monaco
@@ -1191,24 +1197,36 @@ Norvège
 Nouvelle-Zélande
 Pakistan*
 Panama
+Paraguay
 Pays-Bas*
 Pérou
 Philippines
+Pologne
 Portugal
 République tchèque
 Roumanie
 Royaume-Uni*
+Russie*
 Saint-Siège
 Sénégal
 Seychelles
+Sierra Leone
 Slovaquie
 Slovénie
+Sri Lanka
 Suède*
 Suisse*
 Tadjikistan
-Ukraine*
-Uruguay
+Turkménistan
 
+16 septembre
+19 novembre
+3 juin
+5 août
+31 mai
+7 septembre
+24 octobre
+24 septembre
 19 mars
 16 juillet
 12 août
@@ -1218,28 +1236,40 @@ Uruguay
 8 janvier
 9 mars
 3 novembre
+22 septembre
 25 mars
 3 juillet
 12 juin
+14 octobre
 31 mars
 10 août
 25 août
 11 février
+2 mars
 22 juillet
 29 novembre
 8 juin
+30 septembre
 30 novembre
 3 décembre
+24 septembre
 16 juillet
 24 mars
 12 octobre
-15 décembre
-18 août
+19 mars
 
-*
+20
 
 Entrée en vigueur
 
+2005
+1997
+1998
+1999
+2005
+2000
+2001
+2004
 2002
 2001
 1997
@@ -1249,24 +1279,36 @@ Entrée en vigueur
 1998
 1999
 1999
+2004
 1999
 1997
 1997
+2003
 1999
 1998
 2003
 1999
+2005
 1997
 1999
 2000
+2004
 1999
 2002
+2004
 1997
 1998
 1999
-1999
-1998
+2004
 
+16 mars
+3 décembre
+3 décembre
+5 février
+30 novembre
+7 mars
+24 avril
+24 mars
 19 septembre
 16 janvier
 3 décembre
@@ -1276,24 +1318,36 @@ Entrée en vigueur
 3 décembre
 9 septembre
 3 mai
+22 mars
 25 septembre
 3 décembre
 3 décembre
+14 avril
 30 septembre
 10 février
 25 février
 11 août
+2 septembre
 22 janvier
 29 mai
 8 décembre
+30 mars
 30 mai
 3 juin
+24 mars
 3 décembre
 3 décembre
 12 avril
-15 juin
-18 février
+19 septembre
 
+2006
+1998
+1998
+2000
+2005
+2001
+2002
+2005
 2002
 2002
 1998
@@ -1303,25 +1357,68 @@ Entrée en vigueur
 1998
 1999
 2000
+2005
 1999
 1998
 1998
+2004
 1999
 1999
 2004
 1999
+2005
 1998
 2000
 2000
+2005
 2000
 2003
+2005
 1998
 1998
 2000
+2004
+
+Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Turquie
+Ukraine*
+Uruguay
+Venezuela
+
+2 mars
+15 décembre
+18 août
+19 avril
+
+*
+
+0.515.091.2
+
+Entrée en vigueur
+
+2005
+1999
+1998
+2005 A
+
+2 septembre
+15 juin
+18 février
+19 octobre
+
+2005
 2000
 1999
+2005
 
-Les réserves et déclarations, à l’exception de la déclaration suisse, ne sont pas publiées au
+Réserves et déclarations
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
@@ -1332,4 +1429,10 @@ La Suisse interprète la définition de la mine antipersonnel comme excluant tou
 mine conçue pour exploser du fait de la présence, de la proximité ou du contact d’un
 véhicule, lorsqu’elle est équipée d’un dispositif antimanipulation.
 
-20
+21
+
+0.515.091.2
+
+22
+
+Prévention de la guerre
