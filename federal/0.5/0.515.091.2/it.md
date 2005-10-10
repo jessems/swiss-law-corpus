@@ -4,8 +4,8 @@ sr: "0.515.091.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/23"
 title: "Protocollo sul divieto o la limitazione dell'impiego di mine, trappole e altri dispositivi nella versione modificata il 3 maggio 1996 (Protocollo II, nella versione modificata il 3 maggio 1996), allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato"
 lang: "it"
-version: "1998-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/19981203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-19981203-it-pdf-a.pdf"
+version: "2005-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20051011/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20051011-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -26,7 +26,7 @@ Approvato dall’Assemblea federale il 8 dicembre 19972
 Ratificato con strumenti depositati dalla Svizzera il 24 marzo 1998
 Entrato in vigore per la Svizzera il 3 dicembre 1998
 
-(Stato 20 gennaio 2004)
+(Stato 7 marzo 2006)
 
 Art. 1
 
@@ -566,8 +566,8 @@ delle Nazioni Unite intese ad assicurare una più ampia protezione al personale 
 a)
 
 Il presente paragrafo si applica a:
-i) ogni forza o missione delle Nazioni Unite5 che svolge in una zona qualsiasi compiti di mantenimento della pace o di osservazione o compiti
-analoghi, conformemente alla Carta delle Nazioni Unite;
+i) ogni forza o missione delle Nazioni Uniteche svolge in una zona qualsiasi compiti di mantenimento della pace o di osservazione o compiti
+analoghi, conformemente alla Carta delle Nazioni Unite5;
 ii) ogni missione istituita conformemente al Capitolo VIII della Carta delle
 Nazioni Unite che svolge compiti in una zona di conflitto.
 
@@ -936,26 +936,28 @@ dell’articolo 8 della Convenzione.
 
 Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
-I
-
-Campo di applicazione del protocollo il 2 settembre 2003
+Campo d'applicazione l'11 ottobre 2005
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
 Albania
 Argentina
 Australia
 Austria*
 Bangladesh
+Belarus*
 Belgio*
 Bolivia
 Bosnia e Erzegovina
 Brasile
 Bulgaria
+Burkina Faso
 Cambogia
 Canada*
 Capo Verde
+Cile
 Cina*
 Cipro
 Colombia
@@ -963,8 +965,8 @@ Corea (Sud)*
 Costa Rica
 Croazia
 Danimarca*
+Ecuador
 El Salvador
-Equador
 Estonia
 Filippine
 Finlandia*
@@ -974,31 +976,30 @@ Giappone
 Giordania
 Grecia*
 Guatemala
+Honduras
 India
 Irlanda*
 Israele*
 Italia*
 Lettonia*
-Liechtenstein*
-Lituania
-Lussemburgo
-Maldive
-Mali
-Marocco
+Liberia
 
 28 agosto
 21 ottobre
 22 agosto
 27 luglio
 6 settembre
+2 marzo
 10 marzo
 21 settembre
 7 settembre
 4 ottobre
 3 dicembre
+26 novembre
 25 marzo
 5 gennaio
 16 settembre
+15 ottobre
 4 novembre
 22 luglio
 6 marzo
@@ -1006,8 +1007,8 @@ Marocco
 17 dicembre
 25 aprile
 30 aprile
-26 gennaio
 14 agosto
+26 gennaio
 20 aprile
 12 giugno
 3 aprile
@@ -1017,17 +1018,13 @@ Marocco
 6 settembre
 20 gennaio
 29 ottobre
+30 ottobre
 2 settembre
 27 marzo
 30 ottobre
 13 gennaio
 22 agosto
-19 novembre
-3 giugno
-5 agosto
-7 settembre
-24 ottobre
-19 marzo
+16 settembre
 
 18
 
@@ -1038,14 +1035,17 @@ Entrata in vigore
 1997
 1998
 2000
+2004
 1999
 2001
 2000
 1999
 1998
+2003
 1997
 1998
 1997
+2003
 1998
 2003
 2000
@@ -1064,31 +1064,30 @@ Entrata in vigore
 2000
 1999
 2001
+2003
 1999
 1997
 2000
 1999
 2002
-1997
-1998
-1999
-2000
-2001
-2002
+2005
 
 28 febbraio
 21 aprile
 3 dicembre
 27 gennaio
 6 marzo
+2 settembre
 10 settembre
 21 marzo
 7 marzo
 4 aprile
 3 giugno
+26 maggio
 3 dicembre
 3 dicembre
 3 dicembre
+15 aprile
 4 maggio
 22 gennaio
 6 settembre
@@ -1096,8 +1095,8 @@ Entrata in vigore
 17 giugno
 25 ottobre
 3 dicembre
-26 luglio
 14 febbraio
+26 luglio
 20 ottobre
 3 dicembre
 3 dicembre
@@ -1107,31 +1106,30 @@ Entrata in vigore
 6 marzo
 20 luglio
 29 aprile
+30 aprile
 2 marzo
 3 dicembre
 30 aprile
 13 luglio
 22 febbraio
-3 dicembre
-3 dicembre
-5 febbraio
-7 marzo
-24 aprile
-19 settembre
+16 marzo
 
 2003
 1999
 1998
 1998
 2001
+2004
 1999
 2002
 2001
 2000
 1999
+2004
 1998
 1998
 1998
+2004
 1999
 2004
 2000
@@ -1139,8 +1137,8 @@ Entrata in vigore
 1999
 2002
 1998
-2000
 2001
+2000
 2000
 1998
 1998
@@ -1150,17 +1148,13 @@ Entrata in vigore
 2001
 1999
 2002
+2004
 2000
 1998
 2001
 1999
 2003
-1998
-1998
-2000
-2001
-2002
-2002
+2006
 
 0.515.091.2
 
@@ -1170,7 +1164,16 @@ mine, trappole e altri dispositivi
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Liechtenstein*
+Lituania
+Lussemburgo
+Macedonia
+Maldive
+Mali
+Malta
+Marocco
 Moldova
 Monaco
 Nauru
@@ -1180,26 +1183,40 @@ Nuova Zelanda
 Paesi Bassi*
 Pakistan*
 Panama
+Paraguay
 Perù
+Polonia
 Portogallo
 Regno Unito*
 Repubblica Ceca
 Romania
+Russia*
 Santa Sede
+Seicelle
 Senegal
-Seychelles
+Sierra Leone
 Slovacchia
 Slovenia
 Spagna
+Sri Lanka
 Stati Uniti*
 Sudafrica*
 Svezia*
 Svizzera*
 Tagikistan
+Turchia
+Turkmenistan
 Ucraina*
 Ungheria*
-Uruguay
 
+19 novembre
+3 giugno
+5 agosto
+31 maggio
+7 settembre
+24 ottobre
+24 settembre
+19 marzo
 16 luglio
 12 agosto
 12 novembre
@@ -1209,30 +1226,42 @@ Uruguay
 25 marzo
 9 marzo
 3 novembre
+22 settembre
 3 luglio
+14 ottobre
 31 marzo
 11 febbraio
 10 agosto
 25 agosto
+2 marzo
 22 luglio
-29 novembre
 8 giugno
+29 novembre
+30 settembre
 30 novembre
 3 dicembre
 27 gennaio
+24 settembre
 24 maggio
 26 giugno
 16 luglio
 24 marzo
 12 ottobre
+2 marzo
+19 marzo
 15 dicembre
 30 gennaio
-18 agosto
-
-*
 
 Entrata in vigore
 
+1997
+1998
+1999
+2005
+2000
+2001
+2004
+2002
 2001
 1997
 2001
@@ -1242,26 +1271,40 @@ Entrata in vigore
 1999
 1999
 1999
+2004
 1997
+2003
 1999
 1999
 1998
 2003
+2005
 1997
-1999
 2000
+1999
+2004
 1999
 2002
 1998
+2004
 1999
 1998
 1997
 1998
 1999
+2005
+2004
 1999
 1998
-1998
 
+3 dicembre
+3 dicembre
+5 febbraio
+30 novembre
+7 marzo
+24 aprile
+24 marzo
+19 settembre
 16 gennaio
 3 dicembre
 12 maggio
@@ -1271,26 +1314,40 @@ Entrata in vigore
 25 settembre
 9 settembre
 3 maggio
+22 marzo
 3 dicembre
+14 aprile
 30 settembre
 11 agosto
 10 febbraio
 25 febbraio
+2 settembre
 22 gennaio
-29 maggio
 8 dicembre
+29 maggio
+30 marzo
 30 maggio
 3 giugno
 3 dicembre
+24 marzo
 24 novembre
 26 dicembre
 3 dicembre
 3 dicembre
 12 aprile
+2 settembre
+19 settembre
 15 giugno
 3 dicembre
-18 febbraio
 
+1998
+1998
+2000
+2005
+2001
+2002
+2005
+2002
 2002
 1998
 2002
@@ -1300,42 +1357,71 @@ Entrata in vigore
 1999
 1999
 2000
+2005
 1998
+2004
 1999
 1999
 1999
 2004
+2005
 1998
 2000
 2000
+2005
 2000
 2003
 1998
+2005
 1999
 1998
 1998
 1998
 2000
+2005
+2004
 2000
 1998
-1999
-
-Le riserve e dichiarazioni, ad eccezione della dichiarazione svizzera, non sono pubblicate
-nella RU. I testi francese e inglese possono essere consultati sul sito internet delle
-Nazioni Unite: http://untreaty.un.org/ o ottenuti presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-II
-
-Dichiarazione svizzera
-Dichiarazione interpretativa relativa all’articolo 2 paragrafo 3
-La Svizzera interpreta la definizione di mina antiuomo come escludente qualsiasi
-mina concepita per esplodere per effetto della presenza, della vicinanza o del contatto di un veicolo, quando munita di dispositivo antimanipolazione.
 
 19
 
 0.515.091.2
 
-20
-
 Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Uruguay
+Venezuela
+
+18 agosto
+19 aprile
+
+*
+
+Entrata in vigore
+
+1998
+2005 A
+
+18 febbraio
+19 ottobre
+
+1999
+2005
+
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni, ad eccezione di quella della Svizzera, non sono pubblicate nella
+RU. I testi francese e inglese si possono consultare sul Sito Internet dell’Organizzazione
+delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+
+Dichiarazioni svizzera
+Dichiarazione interpretativa relativa all’articolo 2 paragrafo 3
+La Svizzera interpreta la definizione di mina antiuomo come escludente qualsiasi
+mina concepita per esplodere per effetto della presenza, della vicinanza o del contatto di un veicolo, quando munita di dispositivo antimanipolazione.
+
+20
