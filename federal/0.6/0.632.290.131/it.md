@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accordo complementare del 20 luglio 1972 all'Accordo concernente i prodotti orologieri fra la Confederazione Svizzera e la Comunità Economica Europea nonché i suoi Stati membri"
 lang: "it"
-version: "2005-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20051004/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20051004-it-pdf-a.pdf"
+version: "2005-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20051011/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20051011-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 27 settembre 19722
 Istrumento di ratificazione depositato dalla Svizzera il 21 dicembre 1972
 Entrato in vigore il 1° gennaio 1973
 
-(Stato 4 ottobre 2005)
+(Stato 11 ottobre 2005)
 
 Il Consiglio federale svizzero
 da una parte,
@@ -241,7 +241,6 @@ France Ebauches
 51/2–63/4 FE 5184
 51/2–63/4 FE 6820
 63/4–8 FE 6120
-63/4–8 FE 6130
 8
 
 Ancre, sans seconde, 21 600 A/h
@@ -271,15 +270,16 @@ Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
 électrique
 Quartz analogique, sans seconde
 Quartz analogique, sans seconde
-Quartz analogique, seconde au centre
 
 Nuovo testo giusta il n. I 1 della D della Commissione mista orologiera del 4 mag. 1994
 (RU 1994 3149). Aggiornato giusta la modificazione del 1996 (RU 1996 2866), la modificazione del 1999 (RU 1999 1405), la modificazione del 1999 (RU 2000 82), le modificazioni (RU 2002 81 454), le modificazione entrate in vigore il 30 ago. 2005 (RU 2005
-4391) e la modificazione entrata in vigore il 4 ott. 2005 (RU 2005 4683).
+4391), la modificazione entrata in vigore il 4 ott. 2005 (RU 2005 4683) e la modificazione
+entrata in vigore l'11 ott. 2005 (RU 2005 4701).
 
 5
 
 0.632.290.131
+63/4–8 FE 6130
 63/4–8 FE 6220
 63/4–8 FE 6230
 63/4–8 FE 6320 A
@@ -335,12 +335,12 @@ Nuovo testo giusta il n. I 1 della D della Commissione mista orologiera del 4 ma
 111/2 FE 11032
 111/2 FE 11522
 111/2 FE 11536
-111/2 FE 11539
 
 6
 
 Tariffa doganale
 
+Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
@@ -398,16 +398,17 @@ Quartz analogique, seconde au centre, date
 Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour, date et mois
-Quartz analogique, seconde au centre, jour, date et
-phases de lune
 
 Prodotti orologieri - Acc. complementare con la CEE
 
 0.632.290.131
 
-111/2 FE 11549
+111/2 FE 11539
 
+Quartz analogique, seconde au centre, jour, date et
+phases de lune
 Quartz analogique, seconde au centre, jour, date, mois et
+111/2 FE 11549
 phases de lune
 Quartz analogique, seconde au centre, phases de lunes, heure
 111/2 FE 11599
@@ -422,8 +423,8 @@ Quartz analogique, seconde au centre, jour et date
 DA
 Ancre, automatique, seconde au centre, date, 28 800 A/h
 111/2 FE 41131
-111/2 FE 42131
 Ancre, automatique, seconde au centre, date, 28 800 A/h
+111/2 FE 42131
 
 Société ISA SA
 ISA - 138/103 - 83/4’’’
@@ -457,7 +458,6 @@ ISA 127 – 7 ¾
 8155 – 11 ½
 8154/220 – 11 ½
 8161/201 – 11 ½
-8161/202 – 11 ½
 
 Quartz analogique avec seconde au centre et date - Hauteur 1,95
 mm sur pont
@@ -497,13 +497,12 @@ Chronographe quartz alarme analogique avec compteur 1/5 de
 seconde et 30 minutes date et jour par aiguille
 Chronographe quartz analogique avec compteur 1/5 de seconde et
 30 minutes date
-Chronographe quartz analogique avec compteur 1/5 de seconde et
-30 minutes date par aiguille
 
 7
 
 0.632.290.131
 
+8161/202 – 11 ½
 8161/204 – 11 ½
 257/130 – 5 ½
 J326/101 – 6 ¾ 8
@@ -517,6 +516,8 @@ J321/103 – 11 ½
 
 Tariffa doganale
 
+Chronographe quartz analogique avec compteur 1/5 de seconde et
+30 minutes date par aiguille
 Chronographe quartz analogique avec compteur 1/5 de seconde et
 30 minutes date et indicateur de phase de lune
 Quartz analogique, 2 aiguilles
@@ -589,6 +590,8 @@ Hanhart GmbH
 19’’135
 19’’137
 
+8
+
 Compteur simple capacité
 Compteur simple capacité
 Compteur simple capacité
@@ -621,17 +624,6 @@ Compteur avec rattrapante capacité
 15/30 min
 15/30 min
 
-PUW
-33/4×6 PUW 211
-51/2×8 PUW 111
-63/4×8 PUW 900
-
-8
-
-Quarz analog. ohne Sekunde, Höhe 1,90 mm
-Quarz analog. ohne Sekunde, Höhe 1,20 mm
-Quarz analog. Mittelsekunde, Höhe 2,50 mm
-
 Echap. à goupilles
 Echap. à goupilles
 Echap. ancre
@@ -650,6 +642,12 @@ Echap. ancre
 
 Prodotti orologieri - Acc. complementare con la CEE
 
+0.632.290.131
+
+PUW
+33/4×6 PUW 211
+51/2×8 PUW 111
+63/4×8 PUW 900
 63/4×8 PUW 910
 51/2 PUW 500
 51/2 PUW 510
@@ -673,8 +671,9 @@ Prodotti orologieri - Acc. complementare con la CEE
 63/4×8 PUW 310
 111/2 PUW 255
 
-0.632.290.131
-
+Quarz analog. ohne Sekunde, Höhe 1,90 mm
+Quarz analog. ohne Sekunde, Höhe 1,20 mm
+Quarz analog. Mittelsekunde, Höhe 2,50 mm
 Quarz analog. ohne Sekunde, Höhe 2,50 mm
 Quarz analog. Mittelsekunde, Höhe 2,50 mm
 Quarz analog. ohne Sekunde, Höhe 2,50 mm
@@ -733,8 +732,6 @@ TT 75240 – 11 ½
 TT 7536 – 11 ½
 TT 7529 – 11 ½
 TT 7539 – 11 ½
-TT 7549 – 11 ½
-TT 7591 – 11 ½
 
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre, date, deuxième fuseau par
@@ -748,18 +745,27 @@ Quartz analogique, seconde au centre, jour, date, mois
 Quartz analogique, seconde au centre, deuxième fuseau, phase de
 lune, date
 Quartz analogique, seconde au centre, jour, date, phase de lune
-Quartz analogique, seconde au centre, jour, date, mois, phase de
-lune
-Quartz analogique, seconde au centre, date, marée
 
 9
 
 0.632.290.131
 
+TT 7549 – 11 ½
+TT 7591 – 11 ½
+TT 7599 – 11 ½
+TT 7334 – 13
+TT 7331 – 13
+TT 73310 – 13
+TT 7335 – 13
+TT 73350 – 13
+TT 731 – 13 ¼
+TT 741 – 13 ¼
+
 Tariffa doganale
 
-TT 7599 – 11 ½
-
+Quartz analogique, seconde au centre, jour, date, mois, phase de
+lune
+Quartz analogique, seconde au centre, date, marée
 Quartz analogique, seconde au centre, marée, coefficient des
 marées, phase de lune, date
 Quartz analogique, seconde au centre, deuxième fuseau et
@@ -774,25 +780,37 @@ automatique monodirectionnel
 Mouvement chronographe à ancre mécanique, roue à colonnes,
 remontage automatique monodirectionnel
 
-TT 7334 – 13
-TT 7331 – 13
-TT 73310 – 13
-TT 7335 – 13
-TT 73350 – 13
-TT 731 – 13 ¼
-TT 741 – 13 ¼
-
 Société FRALSEN
 13 ½
 13 ½
 14 ¼
-
-10
+14 ¼
 
 M.918 EL
 M.919 EL
 M.301 EL
+M.360
+
+14 ¼
+
+M.365
+
+14 ¼
+
+M.366
+
+10
 
 Quartz 3 aiguilles, date, calendrier perpétuel
 Quartz 3 aiguilles, date et jour, calendrier
 Quartz 4 aiguilles, date et boussole
+Quartz 6 aiguilles, calendrier perpétuel avec
+affichage des heures, minutes, secondes, date,
+mois et jours
+Quartz 6 aiguilles, avec affichage des heures,
+minutes, secondes, date à guichet, chronographe
+avec «retour à la volée», boussole électronique
+avec compensation automatique de la déclinaison et 2e fuseau horaire
+Quartz 6 aiguilles, avec affichage des heures,
+minutes, secondes dans 24 villes du monde, date
+à guichet et heure d’été avec réglage des saisons

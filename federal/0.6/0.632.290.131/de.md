@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Ergänzendes Abkommen vom 20. Juli 1972 zum «Abkommen betreffend die Erzeugnisse der Uhrenindustrie zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft und ihren Mitgliedstaaten» (mit Beilage)"
 lang: "de"
-version: "2005-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20051004/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20051004-de-pdf-a.pdf"
+version: "2005-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20051011/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20051011-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. Dezember 1972
 In Kraft getreten für die Schweiz am 1. Januar 1973
 Abgeschlossen am 20. Juli 1972
 
-(Stand am 4. Oktober 2005)
+(Stand am 11. Oktober 2005)
 
 Der Schweizerische Bundesrat
 einerseits,
@@ -233,7 +233,6 @@ France Ebauches
 51/2–63/4 FE 5180
 51/2–63/4 FE 5184
 51/2–63/4 FE 6820
-63/4–8 FE 6120
 8
 
 Ancre, sans seconde, 21 600 A/h
@@ -262,17 +261,17 @@ Quartz analogique, sans seconde, mise à l’heure électrique
 Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
 électrique
 Quartz analogique, sans seconde
-Quartz analogique, sans seconde
 
 Fassung gemäss Ziff. I 1 des Ergänzenden Abkommens vom 4. Mai 1994 (AS 1994
 3149). Bereinigt gemäss Änd. 1996 (AS 1996 2866), Änd. 1999 (AS 1999 1405), der
 Änd. vom 1. Juli 1999 (AS 2000 82), der Änd. von 2002 (AS 2002 81 454), der am
-30. Aug. 2005 in Kraft getretenen Änd. (AS 2005 4391) sowie der am 4. Oktober 2005 in
-Kraft getretenen Änd. (AS 2005 4683).
+30. Aug. 2005 in Kraft getretenen Änd. (AS 2005 4391), der am 4. Okt. 2005 in Kraft getretenen Änd. (AS 2005 4683) sowie der am 11. Okt. 2005 in Kraft getretenen Änd.
+(AS 2005 4701).
 
 5
 
 0.632.290.131
+63/4–8 FE 6120
 63/4–8 FE 6130
 63/4–8 FE 6220
 63/4–8 FE 6230
@@ -334,6 +333,7 @@ Kraft getretenen Änd. (AS 2005 4683).
 
 Zolltarife
 
+Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
@@ -733,18 +733,38 @@ remontage automatique monodirectionnel
 
 0.632.290.131
 Société FRALSEN
+
+Zolltarife
+
 13 ½
 13 ½
 14 ¼
-
-10
-
-Zolltarife
+14 ¼
 
 M.918 EL
 M.919 EL
 M.301 EL
+M.360
+
+14 ¼
+
+M.365
+
+14 ¼
+
+M.366
+
+10
 
 Quartz 3 aiguilles, date, calendrier perpétuel
 Quartz 3 aiguilles, date et jour, calendrier
 Quartz 4 aiguilles, date et boussole
+Quartz 6 aiguilles, calendrier perpétuel avec affichage
+des heures, minutes, secondes, date, mois et jours
+Quartz 6 aiguilles, avec affichage des heures, minutes,
+secondes, date à guichet, chronographe avec «retour à
+la volée», boussole électronique avec compensation
+automatique de la déclinaison et 2e fuseau horaire
+Quartz 6 aiguilles, avec affichage des heures, minutes,
+secondes dans 24 villes du monde, date à guichet et
+heure d’été avec réglage des saisons

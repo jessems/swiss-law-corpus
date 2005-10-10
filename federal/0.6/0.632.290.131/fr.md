@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accord complémentaire du 20 juillet 1972 à l'«Accord concernant les produits horlogers entre la Confédération suisse et la CEE ainsi que les États membres»"
 lang: "fr"
-version: "2005-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20051004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20051004-fr-pdf-a.pdf"
+version: "2005-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20051011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20051011-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19721
 Instrument de ratification déposé par la Suisse le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 4 octobre 2005)
+(Etat le 11 octobre 2005)
 
 Le Conseil fédéral suisse,
 d’une part,
@@ -234,7 +234,6 @@ France ébauches
 51/2–63/4 FE 6820
 63/4–8 FE 6120
 63/4–8 FE 6130
-63/4–8 FE 6220
 7
 
 Ancre, sans seconde, 21 600 A/h
@@ -265,15 +264,16 @@ Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
 Quartz analogique, sans seconde
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
-Quartz analogique, sans seconde
 
 Nouvelle teneur selon le ch. I 1 de la D de la Commission mixte horlogère du 4 mai 1994
-(RO 1994 3149). Mise à jour selon la modification de 1996 (RO 1996 2866), la modification de 1999 (RO 1999 1405), la modification du 1er juillet 1999 (RO 2000 82), les modifications de 2002 (RO 2002 81 454), la modification du 30 août 2005 (RO 2005 4391) et
-la modification entrée en vigueur le 4 oct. 2005 (RO 2005 4683).
+(RO 1994 3149). Mise à jour selon la modification de 1996 (RO 1996 2866), la modification de 1999 (RO 1999 1405), la modification du 1er juillet 1999 (RO 2000 82), les modifications de 2002 (RO 2002 81 454), les modifications du 30 août 2005 (RO 2005 4391)
+de 2005 (RO 2005 4683) et la modification entrée en vigueur le 11 oct. 2005
+(RO 2005 4701).
 
 5
 
 0.632.290.131
+63/4–8 FE 6220
 63/4–8 FE 6230
 63/4–8 FE 6320 A
 63/4–8 FE 6380
@@ -334,6 +334,7 @@ la modification entrée en vigueur le 4 oct. 2005 (RO 2005 4683).
 
 Tarifs douaniers
 
+Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
 Quartz analogique, sans seconde, mise à l’heure électrique
@@ -736,13 +737,32 @@ Société FRALSEN
 13 ½
 13 ½
 14 ¼
-
-10
+14 ¼
 
 M.918 EL
 M.919 EL
 M.301 EL
+M.360
+
+14 ¼
+
+M.365
+
+14 ¼
+
+M.366
+
+10
 
 Quartz 3 aiguilles, date, calendrier perpétuel
 Quartz 3 aiguilles, date et jour, calendrier
 Quartz 4 aiguilles, date et boussole
+Quartz 6 aiguilles, calendrier perpétuel avec affichage
+des heures, minutes, secondes, date, mois et jours
+Quartz 6 aiguilles, avec affichage des heures, minutes,
+secondes, date à guichet, chronographe avec «retour à
+la volée», boussole électronique avec compensation
+automatique de la déclinaison et 2e fuseau horaire
+Quartz 6 aiguilles, avec affichage des heures, minutes,
+secondes dans 24 villes du monde, date à guichet et
+heure d’été avec réglage des saisons
