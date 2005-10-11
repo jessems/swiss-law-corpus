@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Arrangement de Nice concernant la classification internationale des produits et des services aux fins de l'enregistrement des marques, révisé à Genève le 13 mai 1977"
 lang: "fr"
-version: "2003-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20030627/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20030627-fr-pdf-a.pdf"
+version: "2005-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20051012/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20051012-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 16 septembre 19851
 Instrument de ratification déposé par la Suisse le 22 janvier 1986
 Entré en vigueur pour la Suisse le 22 avril 1986
 
-(Etat le 23 septembre 2003)
+(Etat le 8 novembre 2005)
 
 Art. 1
 
@@ -47,7 +47,7 @@ i)
 
 la classification qui a été publiée en 1971 par le Bureau international de la
 propriété intellectuelle (ci-après dénommé «Bureau international») visé dans
-la Convention instituant lOrganisation Mondiale de la Propriété Intellectuelle2, étant entendu, toutefois, que les notes explicatives de la liste des
+la Convention instituant l’Organisation Mondiale de la Propriété Intellectuelle2, étant entendu, toutefois, que les notes explicatives de la liste des
 classes qui figurent dans cette publication seront considérées comme provisoires et comme étant des recommandations jusqu’à ce que des notes explicatives de la liste des classes soient établies par le Comité d’experts visé à
 l’article 3,
 
@@ -79,9 +79,8 @@ et qui entrent en vigueur conformément à l’article 4.1) du présent Acte.
 4) La classification est en langue française et anglaise, les deux textes faisant également foi.
 5) a)
 
-La classification visée à l’alinéa 3) i), ainsi que les modifications et compléments visés à l’alinéa 3) ii) qui sont entrés en vigueur avant la date à
-laquelle le présent Acte est ouvert à la signature, sont contenus dans un
-exemplaire authentique, en langue française, déposé auprès du Directeur général de l’Organisation Mondiale de la Propriété Intellectuelle (ci-après dénommés respectivement «Directeur général» et «Organisation»). Les modifications et compléments visés à l’alinéa 3) ii) qui entrent en vigueur après la
+La classification visée à l’alinéa 3) i), ainsi que les modifications et compléments visés à l’alinéa 3) ii) qui sont entrés en vigueur avant la date à laquelle le présent Acte est ouvert à la signature, sont contenus dans un exemplaire authentique, en langue française, déposé auprès du Directeur général
+de l’Organisation Mondiale de la Propriété Intellectuelle (ci-après dénommés respectivement «Directeur général» et «Organisation»). Les modifications et compléments visés à l’alinéa 3) ii) qui entrent en vigueur après la
 date à laquelle le présent Acte est ouvert à la signature sont également déposés en un exemplaire authentique, en langue française, auprès du Directeur
 général.
 
@@ -173,8 +172,8 @@ iv) est habilité à instituer des sous-comités et des groupes de travail.
 une contribution substantielle au développement de la classification la possibilité de
 prendre part aux réunions des sous-comités et groupes de travail du Comité
 d’experts.
-5) Les propositions de changements à apporter à la classification peuvent être faites
-par l’administration compétente de tout pays de l’Union particulière, le Bureau in5
+
+5
 
 RS 0.232.01/.04
 
@@ -184,7 +183,8 @@ RS 0.232.01/.04
 
 Propriété industrielle
 
-ternational, les organisations intergouvernementales représentées au Comité
+5) Les propositions de changements à apporter à la classification peuvent être faites
+par l’administration compétente de tout pays de l’Union particulière, le Bureau international, les organisations intergouvernementales représentées au Comité
 d’experts en vertu de l’alinéa 2) b) et tout pays ou organisation spécialement invité
 par le Comité d’experts à formuler de telles propositions. Les propositions sont
 communiquées au Bureau international, qui les soumet aux membres du Comité
@@ -237,39 +237,38 @@ c)
 Les dépenses de chaque délégation sont supportées par le Gouvernement qui
 l’a désignée.
 
-2) a)
-
-Sous réserve des dispositions des articles 3 et 4, l’Assemblée:
-i) traite de toutes les questions concernant le maintien et le développement de l’Union particulière et l’application du présent Arrangement,
-ii) donne au Bureau international des directives concernant la préparation
-des conférences de revision, compte étant dûment tenu des observations
-
 4
 
 Classification internationale des produits et des services –
 Arrangement de Nice revisé à Genève
 
+2) a)
+
 0.232.112.9
 
+Sous réserve des dispositions des articles 3 et 4, l’Assemblée:
+i) traite de toutes les questions concernant le maintien et le développement de l’Union particulière et l’application du présent Arrangement,
+ii) donne au Bureau international des directives concernant la préparation
+des conférences de revision, compte étant dûment tenu des observations
 des pays de l’Union particulière qui n’ont pas ratifié le présent Acte ou
 n’y ont pas adhéré;
 iii) examine et approuve les rapports et les activités du Directeur général de
-lOrganisation (ci-après dénommé «le Directeur général») relatifs à
+l’Organisation (ci-après dénommé «le Directeur général») relatifs à
 l’Union particulière et lui donne toutes directives utiles concernant les
 questions de la compétence de l’Union particulière;
-iv) arrête le programme, adopte le budget biennal6 de lUnion particulière et
-approuve ses comptes de clôture;
+iv) arrête le programme, adopte le budget biennal6 de l’Union particulière
+et approuve ses comptes de clôture;
 v) adopte le règlement financier de l’Union particulière;
 vi) crée, outre le Comité d’experts mentionné à l’article 3, les autres comités d’experts et les groupes de travail qu’elle juge utiles à la réalisation
 des objectifs de l’Union particulière;
-vii) décide quels sont les pays non membres de l’Union particulière et
-quelles sont les organisations intergouvernementales et internationales
-non gouvernementales, qui peuvent être admis à ses réunions en qualité
+vii) décide quels sont les pays non membres de l’Union particulière et quelles sont les organisations intergouvernementales et internationales non
+gouvernementales, qui peuvent être admis à ses réunions en qualité
 d’observateurs;
 viii) adopte les modifications des articles 5 à 8,
 ix) entreprend toute autre action appropriée en vue d’atteindre les objectifs
 de l’Union particulière;
 x) s’acquitte de toutes autres tâches qu’implique le présent Arrangement.
+
 b) Sur les questions qui intéressent également d’autres Unions administrées par
 l’Organisation, l’Assemblée statue connaissance prise de l’avis du Comité de
 coordination de l’Organisation.
@@ -292,12 +291,6 @@ toutefois, les décisions de l’Assemblée, à l’exception de celles qui conc
 compter de la date de ladite communication, leur vote ou leur abstention. Si,
 à l’expiration de ce délai, le nombre des pays ayant ainsi exprimé leur vote
 ou leur abstention est au moins égal au nombre de pays qui faisait défaut
-pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste acquise.
-
-d)
-
-Sous réserve des dispositions de l’article 8.2), les décisions de l’Assemblée
-sont prises à la majorité des deux tiers des votes exprimés.
 
 Modification du 2 oct. 1979.
 
@@ -306,6 +299,12 @@ Modification du 2 oct. 1979.
 0.232.112.9
 
 Propriété industrielle
+
+pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste acquise.
+d)
+
+Sous réserve des dispositions de l’article 8.2), les décisions de l’Assemblée
+sont prises à la majorité des deux tiers des votes exprimés.
 
 e)
 
@@ -371,13 +370,6 @@ b)
 
 Le Bureau international peut consulter des organisations intergouvernementales et internationales non gouvernementales sur la préparation des conférences de revision.
 
-c)
-
-Le Directeur général et les personnes désignées par lui prennent part, sans
-droit de vote, aux délibérations dans ces conférences.
-
-4) Le Bureau international exécute toutes autres tâches qui lui sont attribuées.
-
 7
 
 6
@@ -387,10 +379,16 @@ Modification du 2 oct. 1979.
 Classification internationale des produits et des services –
 Arrangement de Nice revisé à Genève
 
-Art. 7
-1) a)
+c)
 
 0.232.112.9
+
+Le Directeur général et les personnes désignées par lui prennent part, sans
+droit de vote, aux délibérations dans ces conférences.
+
+4) Le Bureau international exécute toutes autres tâches qui lui sont attribuées.
+Art. 7
+1) a)
 
 Finances
 L’Union particulière a un budget.
@@ -451,17 +449,15 @@ d)
 Un pays en retard dans le paiement de ses contributions ne peut exercer son
 droit de vote dans aucun des organes de l’Union particulière si le montant de
 son arriéré est égal ou supérieur à celui des contributions dont il est redevable pour les deux années complètes écoulées.
-Cependant, un tel pays peut être autorisé à conserver l’exercice de son droit
-de vote au sein dudit organe aussi longtemps que ce dernier estime que le
-retard résulte de circonstances exceptionnelles et inévitables.
-
 7
 
 0.232.112.9
 
-e)
-
 Propriété industrielle
+
+Cependant, un tel pays peut être autorisé à conserver l’exercice de son droit
+de vote au sein dudit organe aussi longtemps que ce dernier estime que le retard résulte de circonstances exceptionnelles et inévitables.
+e)
 
 Dans le cas où le budget n’est pas adopté avant le début d’un nouvel exercice, le budget de l’année précédente est reconduit selon les modalités prévues par le règlement financier.
 
@@ -512,9 +508,6 @@ de l’article 5 et du présent alinéa requiert les quatre cinquièmes des vote
 3) Toute modification des articles visés à l’alinéa 1) entre en vigueur un mois après
 la réception par le Directeur général des notifications écrites d’acceptation, effectuée
 en conformité avec leurs règles constitutionnelles respectives, de la part des trois
-quarts des pays qui étaient membres de l’Assemblée au moment où la modification a
-été adoptée. Toute modification desdits articles ainsi acceptée lie tous les pays qui
-sont membres de l’Assemblée au moment où la modification entre en vigueur ou qui
 8
 
 Classification internationale des produits et des services –
@@ -522,6 +515,9 @@ Arrangement de Nice revisé à Genève
 
 0.232.112.9
 
+quarts des pays qui étaient membres de l’Assemblée au moment où la modification a
+été adoptée. Toute modification desdits articles ainsi acceptée lie tous les pays qui
+sont membres de l’Assemblée au moment où la modification entre en vigueur ou qui
 en deviennent membres à une date ultérieure; toutefois, toute modification qui augmente les obligations financières des pays de l’Union particulière ne lie que ceux
 d’entre eux qui ont notifié leur acceptation de ladite modification.
 Art. 9
@@ -563,7 +559,6 @@ Art. 10
 Durée
 
 Le présent Arrangement a la même durée que la Convention de Paris pour la protection de la propriété industrielle9.
-
 8
 9
 
@@ -573,7 +568,6 @@ RS 0.232.01/.04
 9
 
 0.232.112.9
-
 Art. 11
 
 Propriété industrielle
@@ -686,7 +680,7 @@ RS 0.232.01/.04
 
 Propriété industrielle
 
-Champ d’application de l'arrangement le 27 juin 2003
+Champ d’application le 12 octobre 2005
 Etats parties
 
 Ratification
@@ -694,9 +688,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Albanie
 Allemagne
+Arménie
 Australie
 Autriche
+Azerbaïdjan
+Bahreïn
 Barbade
 Bélarus
 Belgique
@@ -711,13 +709,14 @@ Croatie
 Cuba
 Danemark
 Dominique
+Egypte
 Espagne
 Estonie
 Etats-Unis
 Finlande
 France
 Départements et territoires
-d'outre-mer
+d’outre-mer
 Géorgie
 Grèce
 Guinée
@@ -730,15 +729,14 @@ Kazakhstan
 Kirghizistan
 Lettonie
 Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Malawi
-Mexique
 
+19 juin
 28 septembre
+6 décembre
 4 janvier
 19 mai
+14 juillet
+15 septembre
 12 décembre
 12 mars
 9 août
@@ -753,15 +751,20 @@ Mexique
 26 septembre
 3 mars
 8 juin
+18 mars
 2 février
 24 février
 29 novembre
 12 juillet
 18 janvier
 
+2003 A
 1981
+2004 A
 1978
 1982
+2003 A
+2005 A
 1984 A
 1998 A
 1984
@@ -776,15 +779,20 @@ Mexique
 1995 A
 1981 A
 2000 A
+2005 A
 1979
 1996 A
 1983
 1978
 1980
 
+19 septembre
 12 janvier
+6 mars
 6 février
 21 août
+14 octobre
+15 décembre
 12 mars
 12 juin
 20 novembre
@@ -799,15 +807,20 @@ Mexique
 26 décembre
 3 juin
 8 septembre
+18 juin
 9 mai
 27 mai
 29 février
 6 février
 22 avril
 
+2003
 1982
+2005
 1979
 1982
+2003
+2005
 1985
 1998
 1984
@@ -822,6 +835,7 @@ Mexique
 1995
 1981
 2000
+2005
 1979
 1996
 1984
@@ -841,11 +855,6 @@ Mexique
 10 septembre
 29 septembre
 14 novembre
-22 novembre
-16 septembre
-23 juillet
-24 juillet
-21 décembre
 
 1980
 2002 A
@@ -860,11 +869,6 @@ Mexique
 1998 A
 1994 A
 1986 A
-1996 A
-1983
-1993
-1995 A
-2000 A
 
 22 avril
 28 février
@@ -879,11 +883,6 @@ Mexique
 10 décembre
 1er janvier
 14 février
-22 février
-21 décembre
-8 septembre
-24 octobre
-21 mars
 
 1980
 2003
@@ -898,11 +897,6 @@ Mexique
 1998
 1995
 1987
-1997
-1983
-1991
-1995
-2001
 
 12
 
@@ -918,6 +912,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Lituanie
+Luxembourg
+Macédoine
+Malawi
+Mexique
 Moldova
 Monaco
 Mongolie
@@ -933,6 +932,7 @@ Roumanie
 Royaume-Uni
 Russie
 Sainte-Lucie
+Saint-Kitts-et-Nevis
 Singapour
 Slovaquie
 Slovénie
@@ -946,6 +946,11 @@ Turquie
 Ukraine
 Uruguay
 
+22 novembre
+16 septembre
+23 juillet
+24 juillet
+21 décembre
 1er septembre
 5 février
 16 mars
@@ -961,6 +966,7 @@ Uruguay
 30 mars
 23 septembre
 18 décembre
+27 juillet
 18 décembre
 30 décembre
 12 juin
@@ -978,6 +984,11 @@ Uruguay
 
 Entrée en vigueur
 
+1996 A
+1983
+1993
+1995 A
+2000 A
 1997 A
 1981
 2001 A
@@ -993,6 +1004,7 @@ Entrée en vigueur
 1979
 1987
 2000 A
+2005 A
 1998 A
 1992 S
 1992 S
@@ -1006,6 +1018,11 @@ Entrée en vigueur
 2000 A
 1999 A
 
+22 février
+21 décembre
+8 septembre
+24 octobre
+21 mars
 1er décembre
 9 mai
 16 juin
@@ -1021,6 +1038,7 @@ Entrée en vigueur
 3 juillet
 30 décembre
 18 mars
+27 octobre
 18 mars
 1er janvier
 25 juin
@@ -1034,6 +1052,11 @@ Entrée en vigueur
 29 décembre
 19 janvier
 
+1997
+1983
+1991
+1995
+2001
 1997
 1981
 2001
@@ -1049,6 +1072,7 @@ Entrée en vigueur
 1979
 1987
 2001
+2005
 1999
 1993
 1991
