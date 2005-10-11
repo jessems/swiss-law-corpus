@@ -4,59 +4,59 @@ sr: "0.191.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260"
 title: "Convenzione dell'8 dicembre 1969 sulle missioni speciali"
 lang: "it"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260/20010401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1260_1260_1260-20010401-it-pdf-a.pdf"
+version: "2005-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260/20051012/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1260_1260_1260-20051012-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
-Convenzione sulle missioni speciali
-
 0.191.2
 
+Convenzione sulle missioni speciali
 Conchiusa a New York l’8 dicembre 1969
 Approvata dall’Assemblea federale il 25 marzo 19772
 Istrumento di ratificazione depositato dalla Svizzera il 3 novembre 1977
 Entrata in vigore per la Svizzera il 21 giugno 1985
 
-(Stato 10 aprile 2001)
+(Stato 8 novembre 2005)
 
 Gli Stati Partecipanti alla presente Convenzione,
 Rammentando che sempre è stato concesso un trattamento particolare alle missioni
 speciali,
-Coscienti delle finalità e dei principi della Carta delle Nazioni Unite concernente
+Coscienti delle finalità e dei principi della Carta delle Nazioni Unite3 concernente
 l’uguaglianza sovrana degli Stati, il mantenimento della pace e della sicurezza internazionali e lo sviluppo delle relazioni pacifiche della cooperazione tra gli Stati,
 Rammentando che l’importanza del problema delle missioni speciali è stato riconosciuto nella Conferenza delle Nazioni Unite sui rapporti e le immunità diplomatiche
 come anche nella risoluzione prima adottata da detta Conferenza il 10 aprile 1961,
 Considerando che la Conferenza delle Nazioni Unite sui rapporti e le immunità diplomatiche ha adottato la Convenzione di Vienna sui rapporti diplomatici che è stata
-aperta alla firma il 18 aprile 19613,
+aperta alla firma il 18 aprile 19614,
 Considerando che la Conferenza delle Nazioni Unite sui rapporti consolari ha adottato la Convenzione di Vienna sui rapporti consolari che è stata aperta alla firma il
-24 aprile 19634,
+24 aprile 19635,
 Persuasi che una Convenzione internazionale sulle missioni speciali completerebbe
 le due menzionate Convenzioni e contribuirebbe a promuovere i rapporti d’amicizia
 tra i Paesi indipendentemente dai loro regimi costituzionali e sociali,
 Convinti che la finalità dei privilegi e dell’immunità concernenti le missioni speciali
 non risiedono nell’avvantaggiare individui bensì nel garantire il compimento efficace delle funzioni della missione avente carattere rappresentativo di uno Stato,
-Affermando che le regole del diritto internazionale abitudinario continuano a reggere le questioni che non sono state disciplinate dalle disposizioni della presente
-Convenzione,
+Affermando che le regole del diritto internazionale abitudinario continuano a reggere
+le questioni che non sono state disciplinate dalle disposizioni della presente Convenzione,
 Hanno convenuto quanto segue:
 
 RU 1985 1260; FF 1976 III 325
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 Art. 1 cpv. 1 lett. a del DF del 25 mar. 1977 (RU 1985 1259).
 3
-RS 0.191.01
+RS 0.120
 4
+RS 0.191.01
+5
 RS 0.191.02
 
 1
 
 0.191.2
-
 Art. 1
 
 Missioni speciali
@@ -67,12 +67,13 @@ Ai fini della presente Convenzione:
 a)
 
 l’espressione «missione speciale» intende una missione temporanea, avente
-carattere rappresentativo dello Stato, inviata da uno Stato presso un altro
-Stato con il consenso di quest’ultimo per trattare con esso questioni determinate o per compiere presso di esso un compito determinato;
+carattere rappresentativo dello Stato, inviata da uno Stato presso un altro Stato con il consenso di quest’ultimo per trattare con esso questioni determinate
+o per compiere presso di esso un compito determinato;
 
 b)
 
-l’espressione «missione diplomatica permanente» intende una missione diplomatica giusta la Convenzione di Vienna sui rapporti diplomatici5;
+l’espressione «missione diplomatica permanente» intende una missione
+diplomatica giusta la Convenzione di Vienna sui rapporti diplomatici6;
 
 c)
 
@@ -115,8 +116,7 @@ l’espressione «membri del personale di servizio» intende i membri del person
 
 k)
 
-l’espressione «persone al servizio privato» intende le persone impiegate
-esclusivamente al servizio privato dei membri della missione speciale.
+l’espressione «persone al servizio privato» intende le persone impiegate esclusivamente al servizio privato dei membri della missione speciale.
 
 Art. 2
 
@@ -126,7 +126,7 @@ Uno Stato può inviare una missione speciale presso l’altro Stato con il conse
 quest’ultimo ottenuto anticipatamente per via diplomatica o per qualsiasi altra via
 convenuta o mutualmente accettabile.
 
-5
+6
 
 2
 
@@ -187,13 +187,14 @@ Composizione della missione speciale
 fra i quali quest’ultimo può designare un capo. Essa può comprendere inoltre un
 personale diplomatico, un personale amministrativo e tecnico come anche un personale di servizio.
 2. Se i membri di una missione diplomatica permanente o di un posto consolare
-dello Stato ospitante sono inclusi in una missione speciale, essi serbano i loro privilegi e immunità in quanto membri della missione diplomatica permanente o del po3
+dello Stato ospitante sono inclusi in una missione speciale, essi serbano i loro privilegi e immunità in quanto membri della missione diplomatica permanente o del
+3
 
 0.191.2
 
 Missioni speciali
 
-sto consolare in più dei privilegi e immunità accordati giusta la presente Convenzione.
+posto consolare in più dei privilegi e immunità accordati giusta la presente Convenzione.
 Art. 10
 
 Cittadinanza dei membri della missione speciale
@@ -231,8 +232,8 @@ membri delle missioni o in quanto persone al servizio privato;
 
 e)
 
-la designazione del capo della missione speciale o, in mancanza del capo,
-del rappresentante di cui al paragrafo 1 dell’articolo 14 come anche dell’eventuale supplente;
+la designazione del capo della missione speciale o, in mancanza del capo, del
+rappresentante di cui al paragrafo 1 dell’articolo 14 come anche dell’eventuale supplente;
 
 f)
 
@@ -252,13 +253,14 @@ lo Stato inviante che una persona della missione speciale o un membro del person
 diplomatico di quest’ultima è persona non grata e che qualsiasi altro membro del
 personale della missione non è accettabile. Lo Stato inviante deve allora richiamare
 la persona di cui si tratta o porre fine alle funzioni di quest’ultima presso la missione
-speciale secondo il caso. Una persona può essere dichiarata non grata o non accettabile prima che arrivi sul territorio dello Stato ospitante.
+
 4
 
 0.191.2
 
 Convenzione
 
+speciale secondo il caso. Una persona può essere dichiarata non grata o non accettabile prima che arrivi sul territorio dello Stato ospitante.
 2. Se lo Stato inviante rifiuta di eseguire o non eseguisce entro un termine ragionevole gli obblighi che gli incombono in virtù del paragrafo 1 del presente articolo, lo
 Stato ospitante può rifiutare di riconoscere alla persona di cui si tratta la qualità di
 membro di una missione speciale.
@@ -269,8 +271,9 @@ Inizio delle funzioni di una missione speciale
 1. Le funzioni di una missione speciale iniziano con l’entrata in contatto ufficiale
 della missione con il ministero degli affari esteri o altro organo analogo convenuto
 dello Stato ospitante.
-2. L’inizio delle funzioni di una missione speciale non dipende da una presentazione di quest’ultima da parte della missione diplomatica permanente dello Stato
-inviante né dalla consegna di credenziali o di pieni poteri.
+2. L’inizio delle funzioni di una missione speciale non dipende da una presentazione
+di quest’ultima da parte della missione diplomatica permanente dello Stato inviante
+né dalla consegna di credenziali o di pieni poteri.
 Art. 14
 
 Autorizzazione ad agire in nome della missione speciale
@@ -299,16 +302,16 @@ uno Stato terzo, la precedenza tra tali missioni è determinata, salvo accordo p
 sul territorio del quale esse si riuniscono.
 2. La presenza fra due o più missioni speciali che si incontrano per una cerimonia o
 per un’occasione solenne è disciplinata dal protocollo vigente nello Stato ospitante.
-3. L’ordine di presenza dei membri di una stessa missione speciale è quello notificato allo Stato ospitante o allo Stato terzo sul territorio del quale due o più missioni
-speciali si riuniscono.
 
 5
 
 0.191.2
 
-Art. 17
-
 Missioni speciali
+
+3. L’ordine di presenza dei membri di una stessa missione speciale è quello notificato allo Stato ospitante o allo Stato terzo sul territorio del quale due o più missioni
+speciali si riuniscono.
+Art. 17
 
 Sede della missione speciale
 
@@ -328,7 +331,8 @@ terzo soltanto dopo aver ottenuto l’esplicito consenso di questo Stato che ser
 diritto di revoca.
 2. Con il proprio consenso, lo Stato terzo può porre condizioni che gli Stati invianti
 devono osservare.
-3. Lo Stato terzo dando il consenso assume, nei confronti degli Stati invianti, i diritti e gli obblighi di uno Stato ospitante nella misura da esso indicata.
+3. Lo Stato terzo dando il consenso assume, nei confronti degli Stati invianti, i diritti
+e gli obblighi di uno Stato ospitante nella misura da esso indicata.
 Art. 19
 
 Diritto della missione speciale di utilizzare la bandiera
@@ -344,6 +348,9 @@ Art. 20
 Fine delle funzioni di una missione speciale
 
 1. Le funzioni di una missione speciale prendono fine segnatamente con:
+
+6
+
 a)
 
 l’accordo degli Stati interessati;
@@ -359,29 +366,27 @@ esplicita;
 
 d)
 
-la notifica dello Stato inviante che pone fine alla missione speciale o la richiama;
+la notifica dello Stato inviante che pone fine alla missione speciale o la
+richiama;
 
 e)
 
 notifica dello Stato ospitante che considera la missione speciale come terminata.
 
-2. La rottura dei rapporti diplomatici o consolari tra lo Stato inviante e lo Stato
-ospitante non comporta di per sé la fine delle missioni speciali esistenti nel momento
-di questa rottura.
-
-6
-
 0.191.2
 
 Convenzione
 
+2. La rottura dei rapporti diplomatici o consolari tra lo Stato inviante e lo Stato
+ospitante non comporta di per sé la fine delle missioni speciali esistenti nel momento
+di questa rottura.
 Art. 21
 
 Statuto del capo dello Stato e delle personalità di rango elevato
 
-1. Il capo dello Stato inviante, quando si trova a capo di una missione speciale,
-gode in uno Stato ospitante o in uno Stato terzo, delle agevolazioni, dei privilegi e
-delle immunità riconosciuti dal diritto internazionale ai capi di Stato in visita ufficiale.
+1. Il capo dello Stato inviante, quando si trova a capo di una missione speciale, gode
+in uno Stato ospitante o in uno Stato terzo, delle agevolazioni, dei privilegi e delle
+immunità riconosciuti dal diritto internazionale ai capi di Stato in visita ufficiale.
 2. Il capo del governo, il ministro degli affari esteri e le altre personalità di rango
 elevato, quando partecipano a una missione speciale dello Stato inviante, godono,
 nello Stato ospitante o in uno Stato terzo, oltre a quanto accordato dalla presente
@@ -418,9 +423,8 @@ Inviolabilità dei locali
 capo della missione diplomatica permanente dello Stato inviante accreditato presso
 lo Stato ospitante. Tale consenso può essere presunto acquisito in caso d’incendio o
 altro sinistro che minacci gravemente la sicurezza pubblica e soltanto nel caso in cui
-non sia stato possibile ottenere il consenso esplicito del capo della missione speciale, o, all’occorrenza, del capo della missione permanente.
-2. Lo Stato ospitante ha l’obbligo di prendere tutti i provvedimenti adeguati al fine
-di impedire che i locali della missione speciale siano invasi o danneggiati, sia compromessa la pace della missione o ne sia menomata la propria dignità.
+non sia stato possibile ottenere il consenso esplicito del capo della missione speciale,
+o, all’occorrenza, del capo della missione permanente.
 
 7
 
@@ -428,6 +432,8 @@ di impedire che i locali della missione speciale siano invasi o danneggiati, sia
 
 Missioni speciali
 
+2. Lo Stato ospitante ha l’obbligo di prendere tutti i provvedimenti adeguati al fine
+di impedire che i locali della missione speciale siano invasi o danneggiati, sia compromessa la pace della missione o ne sia menomata la propria dignità.
 3. I locali della missione speciale, il mobilio, gli altri beni che servono al funzionamento della missione speciale e i mezzi di trasporto non possono essere oggetto di
 perquisizione alcuna, requisizione, confisca, né provvedimento d’esecuzione.
 Art. 26
@@ -441,8 +447,8 @@ Art. 27
 Libertà di movimento
 
 Con riserva delle proprie leggi e regolamenti relativi alle zone cui l’accesso è vietato
-o disciplinato per ragioni di sicurezza nazionale, lo Stato ospitante garantisce a tutti
-i membri della missione speciale libertà di spostamento e di circolazione sul proprio
+o disciplinato per ragioni di sicurezza nazionale, lo Stato ospitante garantisce a tutti i
+membri della missione speciale libertà di spostamento e di circolazione sul proprio
 territorio nella misura necessaria all’adempimento delle funzioni della missione speciale.
 Art. 28
 
@@ -469,14 +475,14 @@ propria qualità e precisante il numero dei colli costituenti la valigia è, nel
 delle proprie funzioni, protetto dallo Stato ospitante. Egli gode dell’inviolabilità
 della propria persona e non può essere sottoposto a nessuna forma d’arresto o di
 detenzione.
-7. Lo Stato inviante o la missione speciale può nominare corrieri ad hoc della missione speciale. In tal caso, le disposizioni del paragrafo 6 del presente articolo sono
-parimente applicabili, con la riserva che le immunità menzionate cesseranno di es8
+8
 
 0.191.2
 
 Convenzione
 
-sere applicate non appena il corriere ad hoc avrà consegnato al destinatario la valigia
+7. Lo Stato inviante o la missione speciale può nominare corrieri ad hoc della missione speciale. In tal caso, le disposizioni del paragrafo 6 del presente articolo sono
+parimente applicabili, con la riserva che le immunità menzionate cesseranno di essere applicate non appena il corriere ad hoc avrà consegnato al destinatario la valigia
 della missione speciale.
 8. La valigia della missione speciale può essere affidata al comandante di una nave
 o di un aeromobile commerciale che devono giungere ad un punto d’entrata autorizzato. Tale comandante deve recare un documento ufficiale indicante il numero dei
@@ -495,7 +501,8 @@ Inviolabilità dell’alloggio privato
 
 1. L’alloggio privato dei rappresentanti dello Stato inviante della missione speciale
 e dei membri del personale diplomatico di quest’ultima gode della stessa inviolabilità e della stessa protezione dei locali della missione speciale.
-2. I loro documenti, la corrispondenza e, con riserva del paragrafo 4 dell’articolo 31, i loro beni godono parimente dell’inviolabilità.
+2. I loro documenti, la corrispondenza e, con riserva del paragrafo 4 dell’articolo 31,
+i loro beni godono parimente dell’inviolabilità.
 Art. 31
 
 Immunità di giurisdizione
@@ -513,7 +520,8 @@ conto dello Stato inviante ai fini della missione;
 b)
 
 di un’azione concernente una successione nella quale la persona interessata
-figura come esecutore testamentario, amministratore, crede o legatario a titolo privato e non in nome dello Stato inviante;
+figura come esecutore testamentario, amministratore, crede o legatario a
+titolo privato e non in nome dello Stato inviante;
 
 c)
 
@@ -521,16 +529,15 @@ di un’azione concernente un’attività professionale o commerciale, qualunque
 essa sia, esercitata dalla persona interessata nello Stato ospitante al di fuori
 delle proprie funzioni ufficiali,
 
-d)
-
-di un’azione di risarcimento di danni risultanti da un infortunio causato da
-un veicolo utilizzato al di fuori delle funzioni ufficiali della persona interessata.
-
 9
 
 0.191.2
+d)
 
 Missioni speciali
+
+di un’azione di risarcimento di danni risultanti da un infortunio causato da
+un veicolo utilizzato al di fuori delle funzioni ufficiali della persona interessata.
 
 3. I rappresentanti dello Stato inviante della missione speciale e i membri del personale diplomatico di quest’ultima non sono obbligate a prestare testimonianza.
 4. Nessun provvedimento esecutivo può essere preso nei confronti di un rappresentante dello Stato inviante in una missione speciale o di un membro del personale
@@ -563,13 +570,6 @@ di lavoro.
 ammessa da detto Stato.
 5. Le disposizioni del presente Art. non pregiudicano gli accordi bilaterali o multilaterali relativi alla sicurezza sociale conclusi precedentemente e non infirmano
 l’ulteriore conclusione di tali accordi.
-Art. 33
-
-Esenzione da imposte e tasse
-
-I rappresentanti dello Stato inviante della missione speciale e i membri del personale
-diplomatico di quest’ultima sono esenti da ogni imposta e tassa, personale o reale,
-nazionale, regionale o comunale eccettuate:
 
 10
 
@@ -577,10 +577,16 @@ nazionale, regionale o comunale eccettuate:
 
 Convenzione
 
+Art. 33
+
+Esenzione da imposte e tasse
+
+I rappresentanti dello Stato inviante della missione speciale e i membri del personale
+diplomatico di quest’ultima sono esenti da ogni imposta e tassa, personale o reale,
+nazionale, regionale o comunale eccettuate:
 a)
 
-le imposte dirette di natura tale che sono normalmente incluse nei prezzi
-delle merci e dei servizi;
+le imposte dirette di natura tale che sono normalmente incluse nei prezzi delle merci e dei servizi;
 
 b)
 
@@ -594,8 +600,8 @@ le tasse di successione riscosse dallo Stato ospitante, con riserva delle dispos
 
 d)
 
-le imposte e le tasse sui redditi privati che hanno fonte nello Stato ospitante
-e le imposte sui capitali prelevate da investimenti effettuati in aziende commerciali situate nello Stato ospitante;
+le imposte e le tasse sui redditi privati che hanno fonte nello Stato ospitante e
+le imposte sui capitali prelevate da investimenti effettuati in aziende commerciali situate nello Stato ospitante;
 
 e)
 
@@ -634,19 +640,19 @@ nella missione speciale e dei membri del personale diplomatico di quest’ultima
 importazione o esportazione è vietata dalla legislazione o sottoposta a quarantena
 dallo Stato ospitante. In siffatti casi l’ispezione può essere fatta soltanto in presenza
 della persona interessata o del suo rappresentante autorizzato.
+
+11
+
+0.191.2
 Art. 36
+
+Missioni speciali
 
 Personale amministrativo e tecnico
 
 I membri del personale amministrativo e tecnico della missione speciale beneficiano
 dei privilegi e immunità menzionati negli articoli 29 a 34, salvo per l’immunità della
 giurisdizione civile e amministrativa dello Stato ospitante menzionata nel paragrafo 2 dell’Art. 31 che non si applica agli atti compiuti fuori dell’esercizio delle
-11
-
-0.191.2
-
-Missioni speciali
-
 loro funzioni. Essi beneficiano anche dei privilegi menzionati nel paragrafo 1
 dell’Art. 35 per quanto concerne gli oggetti importati all’atto della prima entrata nel
 territorio dello Stato ospitante.
@@ -663,7 +669,8 @@ Art. 38
 Personale al servizio privato
 
 Le persone al servizio privato dei membri della missione speciale sono esentate da
-imposte e tasse sui salari che riscuotono per le loro prestazioni. Per tutti gli altri effetti essi beneficiano dei privilegi e immunità soltanto nella misura ammessa dallo
+imposte e tasse sui salari che riscuotono per le loro prestazioni. Per tutti gli altri
+effetti essi beneficiano dei privilegi e immunità soltanto nella misura ammessa dallo
 Stato ospitante. Tuttavia, lo Stato ospitante deve esercitare la propria giurisdizione
 su tali persone in modo da non pregiudicare eccessivamente l’adempimento delle
 funzioni della missione speciale.
@@ -671,8 +678,8 @@ Art. 39
 
 Familiari
 
-1. I familiari dei rappresentanti dello Stato inviante nella missione speciale e i familiari dei membri del personale diplomatico di quest’ultima beneficiano dei privilegi
-e immunità menzionati nell’articolo 29 a 35 se accompagnano tali membri della missione speciale, sempre che non siano cittadini dello Stato ospitante o non vi abbiano
+1. I familiari dei rappresentanti dello Stato inviante nella missione speciale e i familiari dei membri del personale diplomatico di quest’ultima beneficiano dei privilegi e
+immunità menzionati nell’articolo 29 a 35 se accompagnano tali membri della missione speciale, sempre che non siano cittadini dello Stato ospitante o non vi abbiano
 la loro residenza permanente.
 2. I familiari dei membri del personale amministrativo e tecnico della missione speciale beneficiano dei privilegi e immunità menzionati nell’articolo 36 se accompagnano tali membri delle missioni speciali e sempre che non siano cittadini dello
 Stato ospitante o non vi abbiano la loro residenza permanente.
@@ -684,10 +691,6 @@ permanente in quest’ultimo
 1. A meno che lo Stato ospitante non abbia accordato privilegi e immunità supplementari, i rappresentanti dello Stato inviante nella missione speciale e i membri del
 personale diplomatico di quest’ultima, che sono cittadini dello Stato ospitante o che
 vi hanno residenza permanente beneficiano unicamente dell’immunità di giurisdizione e di inviolabilità degli atti ufficiali compiuti nell’esercizio delle loro funzioni.
-2. Gli altri membri della missione speciale e le persone al servizio privato che sono
-cittadini dello Stato ospitante o che vi hanno residenza permanente beneficiano unicamente dei privilegi e immunità nella misura riconosciuta da detto Stato. Tuttavia,
-lo Stato ospitante deve esercitare la propria giurisdizione su tali persone in modo da
-non pregiudicare eccessivamente l’adempimento delle funzioni della missione speciale.
 
 12
 
@@ -695,6 +698,10 @@ non pregiudicare eccessivamente l’adempimento delle funzioni della missione sp
 
 Convenzione
 
+2. Gli altri membri della missione speciale e le persone al servizio privato che sono
+cittadini dello Stato ospitante o che vi hanno residenza permanente beneficiano unicamente dei privilegi e immunità nella misura riconosciuta da detto Stato. Tuttavia,
+lo Stato ospitante deve esercitare la propria giurisdizione su tali persone in modo da
+non pregiudicare eccessivamente l’adempimento delle funzioni della missione speciale.
 Art. 41
 
 Rinuncia all’immunità
@@ -712,29 +719,32 @@ Transito attraverso il territorio di Stati terzi
 
 1. Se un rappresentante dello Stato inviante nella missione speciale o un membro
 del personale diplomatico di quest’ultima attraversa il territorio o si trova sul territorio di uno Stato terzo per andare ad assumere le proprie funzioni o per rientrare nello
-Stato inviante, lo Stato terzo gli accorda l’inviolabilità e tutte le altre immunità necessarie per permettergli il passaggio o il ritorno. Analogamente avviene per i familiari beneficianti dei privilegi e immunità che accompagnano la persona di cui nel
-presente paragrafo, che viaggiano con essa o che viaggiano separatamente per raggiungerla o per rientrare nel loro Paese.
+Stato inviante, lo Stato terzo gli accorda l’inviolabilità e tutte le altre immunità
+necessarie per permettergli il passaggio o il ritorno. Analogamente avviene per i
+familiari beneficianti dei privilegi e immunità che accompagnano la persona di cui
+nel presente paragrafo, che viaggiano con essa o che viaggiano separatamente per
+raggiungerla o per rientrare nel loro Paese.
 2. In condizioni analoghe a quelle previste nel paragrafo 1 del presente articolo, gli
 Stati terzi non devono intralciare il passaggio sul loro territorio dei membri del personale amministrativo, tecnico o di servizio della missione speciale e dei loro familiari.
-3. Gli Stati terzi accordano alla corrispondenza e alle altre comunicazioni ufficiali
-in transito, compresi i messaggi codificati o cifrati, le stesse libertà e protezioni che
-lo Stato ospitante è tenuto ad accordare in virtù della presente Convenzione. Con
+3. Gli Stati terzi accordano alla corrispondenza e alle altre comunicazioni ufficiali in
+transito, compresi i messaggi codificati o cifrati, le stesse libertà e protezioni che lo
+Stato ospitante è tenuto ad accordare in virtù della presente Convenzione. Con
 riserva delle disposizioni del paragrafo 4 del presente articolo, essi accordano ai corrieri e alle valigie della missione speciale in transito la stessa inviolabilità e la stessa
 protezione che lo Stato ospitante è tenuto ad accordare in virtù della presente Convenzione.
 4. Lo Stato terzo è tenuto a rispettare i propri obblighi nei confronti delle persone
 menzionate nei paragrafi 1, 2 e 3 del presente articolo soltanto se è stato anticipatamente informato mediante domanda di visto o notificazione del transito di tali persone quali membri della missione speciale, familiari o corrieri e non si è opposto.
-5. Gli obblighi degli Stati terzi in virtù dei paragrafi 1, 2 e 3 del presente articolo
-s’applicano parimente nei confronti delle persone rispettivamente menzionate in
-questi paragrafi come anche nei confronti delle comunicazioni ufficiali della missione speciale, delle valigie di quest’ultima, qualora l’utilizzazione del territorio
-dello Stato terzo sia dovuta a forza maggiore.
 
 13
 
 0.191.2
 
-Art. 43
-
 Missioni speciali
+
+5. Gli obblighi degli Stati terzi in virtù dei paragrafi 1, 2 e 3 del presente articolo
+s’applicano parimente nei confronti delle persone rispettivamente menzionate in
+questi paragrafi come anche nei confronti delle comunicazioni ufficiali della missione speciale, delle valigie di quest’ultima, qualora l’utilizzazione del territorio
+dello Stato terzo sia dovuta a forza maggiore.
+Art. 43
 
 Durata dei privilegi e immunità
 
@@ -759,8 +769,8 @@ in caso di decesso
 
 1. In caso di decesso di un membro della missione speciale o di un familiare che lo
 accompagnava, se il defunto non era cittadino dello Stato ospitante o non vi aveva la
-residenza permanente, lo Stato ospitante permette il ritiro dei beni mobili del defunto accettuati quelli acquistati nel Paese e oggetto di un divieto d’esportazione al
-momento del decesso.
+residenza permanente, lo Stato ospitante permette il ritiro dei beni mobili del defunto
+eccettuati quelli acquistati nel Paese e oggetto di un divieto d’esportazione al momento del decesso.
 2. Non sono riscosse tasse di successione sui beni mobili che si trovano nello Stato
 ospitante unicamente a causa della presenza in tale Stato del defunto in quanto
 membro della missione speciale o familiare di un membro della missione.
@@ -772,7 +782,15 @@ e per il ritiro degli archivi della missione speciale
 1. Lo Stato ospitante deve, anche in caso di conflitto armato, concedere agevolazioni per permettere alle persone beneficianti di privilegi e immunità, che non siano
 cittadini dello Stato ospitante, come anche ai familiari di tali persone indipendentemente dalla loro nazionalità, di lasciare il territorio il più presto possibile. Esso deve
 segnatamente, ove occorra, mettere loro a disposizione i mezzi di trasporto necessari.
-2. Lo Stato ospitante deve accordare allo Stato inviante facilità per ritirare dal territorio dello Stato ospitante gli archivi della missione speciale.
+2. Lo Stato ospitante deve accordare allo Stato inviante facilità per ritirare dal
+territorio dello Stato ospitante gli archivi della missione speciale.
+
+14
+
+0.191.2
+
+Convenzione
+
 Art. 46
 
 Conseguenze della fine di funzioni della missione speciale
@@ -780,12 +798,6 @@ Conseguenze della fine di funzioni della missione speciale
 1. Se le funzioni di una missione speciale prendono fine, lo Stato ospitante deve
 rispettare e proteggere i locali della missione speciale sinché essi sono riservati a
 quest’ultima come anche i beni e gli archivi della missione speciale. Lo Stato inviante deve ritirare tali beni e gli archivi entro un termine ragionevole.
-14
-
-0.191.2
-
-Convenzione
-
 2. In caso di assenza di rapporti diplomatici o consolari tra lo Stato inviante e lo
 Stato ospitante o di rottura di detti rapporti e se le funzioni della missione speciale
 hanno preso fine, lo Stato inviante può, anche se vi è un conflitto armato, affidare la
@@ -827,20 +839,20 @@ il fatto che gli Stati modifichino tra essi, per usanza o per accordo, le estens
 anche se siffatta modificazione non è stata convenuta con altri Stati sempre
 che non sia incompatibile con l’oggetto e la finalità della presente Convenzione e non pregiudichi il godimento dei diritti nell’esecuzione degli obblighi di Stati terzi.
 
+15
+
+0.191.2
 Art. 50
+
+Missioni speciali
 
 Firma
 
 La presente Convenzione è aperta alla firma di tutti gli Stati membri dell’Organizzazione delle Nazioni Unite o di un’istituzione specializzata o dell’Agenzia internazionale dell’energia nucleare come anche a tutti gli Stati partecipanti allo statuto
-della Corte internazionale di Giustizia nonché di qualsiasi altro Stato invitato dall’Assemblea generale delle Nazioni Unite a divenirne Parte, fino al 31 dicembre
+della Corte internazionale di Giustizia nonché di qualsiasi altro Stato invitato
+dall’Assemblea generale delle Nazioni Unite a divenirne Parte, fino al 31 dicembre
 1970, presso la sede dell’Organizzazione delle Nazioni Unite a New York.
-15
-
-0.191.2
-
 Art. 51
-
-Missioni speciali
 
 Ratificazione
 
@@ -858,7 +870,8 @@ Art. 53
 Entrata in vigore
 
 1. La presente Convenzione entra in vigore il trentesimo giorno successivo alla data
-del deposito del ventiduesimo strumento di ratificazione o di adesione presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
+del deposito del ventiduesimo strumento di ratificazione o di adesione presso il
+Segretario generale dell’Organizzazione delle Nazioni Unite.
 2. Per ciascuno degli Stati che ratificano la Convenzione o vi aderiscono dopo il deposito del ventiduesimo strumento di ratificazione o d’adesione, la Convenzione
 entra in vigore il trentesimo giorno successivo al deposito da parte di questo Stato
 del proprio strumento di ratificazione o di adesione.
@@ -875,7 +888,8 @@ ratificazione o di adesione, conformemente agli articoli 50, 51 e 52;
 
 b)
 
-la data in cui la presente Convenzione entra in vigore conformemente all’articolo 53.
+la data in cui la presente Convenzione entra in vigore conformemente
+all’articolo 53.
 
 Art. 55
 
@@ -885,23 +899,31 @@ L’originale della presente Convenzione, i cui testi inglese, cinese, spagnolo,
 e russo sono ugualmente autentici, è depositato presso il Segretario generale
 dell’Organizzazione delle Nazioni Unite che invierà copia certificata conforme a
 tutti gli Stati appartenenti a una delle categorie menzionate all’articolo 50.
+
+16
+
+Convenzione
+
+0.191.2
+
 In fede di che, i sottoscritti, debitamente autorizzati dai rispettivi governi, hanno
 firmato la presente Convenzione che è stata aperta alla firma, a New York, il 16 dicembre 1969.
 
 (Seguono le firme)
 
-16
+17
 
 0.191.2
 
-Convenzione
+Missioni speciali
 
-Campo d’applicazione della convenzione il 1° aprile 2001
+Campo d'applicazione il 12 ottobre 2005
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
-Successione (S)
+Dichiarazione di
+successione (S)
 
 Argentina
 Austria
@@ -910,25 +932,30 @@ Bosnia e Erzegovina
 Bulgaria*
 Cile
 Cipro
+Colombia
 Corea (Nord)
 Croazia
 Cuba*
 Estonia
 Figi
 Filippine
+Georgia
 Guatemala
 Indonesia
 Iran
-Jugoslavia
+Liberia
 Liechtenstein
+Lituania
 Messico
 Paraguay
 Polonia
-Rep. Ceca
-Rwanda
-Seychelles
+Repubblica Ceca
+Ruanda
+Seicelle
+Serbia e Montenegro
 Slovacchia
 Slovenia
+Spagna
 Svizzera
 Tonga
 Tunisia
@@ -942,32 +969,41 @@ Uruguay
 14 maggio
 19 ottobre
 24 gennaio
+29 ottobre
 22 maggio
 12 ottobre
 9 giugno
 21 ottobre
 18 ottobre
 26 novembre
+22 giugno
 12 febbraio
 4 giugno
 5 giugno
-12 marzo
+16 settembre
 3 agosto
+5 agosto
 31 gennaio
 19 settembre
 22 marzo
 22 febbraio
 29 novembre
 28 dicembre
+12 marzo
 28 maggio
 6 luglio
+31 maggio
 3 novembre
 18 gennaio
 2 novembre
 27 agosto
 17 dicembre
 
+Riserve, vedi qui appresso.
+
 *
+
+18
 
 Entrata in vigore
 
@@ -978,25 +1014,30 @@ Entrata in vigore
 1987 A
 1979 A
 1972
+2004 A
 1985 A
 1992 S
 1976 A
 1991 A
 1972 A
 1976
+2005 A
 1988 A
 1982 A
 1975 A
-2001 S
+2005 A
 1977
+2004 A
 1979 A
 1975 A
 1977 A
 1993 S
 1977 A
 1977 A
+2001 S
 1993 S
 1992 S
+2001 A
 1977
 1977 A
 1971
@@ -1010,25 +1051,30 @@ Entrata in vigore
 13 giugno
 21 giugno
 21 giugno
+28 novembre
 21 giugno
 8 ottobre
 21 giugno
 20 novembre
 21 giugno
 21 giugno
+22 luglio
 13 marzo
 21 giugno
 21 giugno
-27 aprile
+16 ottobre
 21 giugno
+4 settembre
 21 giugno
 21 giugno
 21 giugno
 1° gennaio
 21 giugno
 21 giugno
+27 aprile
 1° gennaio
 25 giugno
+30 giugno
 21 giugno
 21 giugno
 21 giugno
@@ -1042,51 +1088,62 @@ Entrata in vigore
 1987
 1985
 1985
+2004
 1985
 1991
 1985
 1991
 1985
 1985
+2005
 1988
 1985
 1985
-1992
+2005
 1985
+2004
 1985
 1985
 1985
 1993
 1985
 1985
+1992
 1993
 1991
+2001
 1985
 1985
 1985
 1993
 1985
 
-Riserve, vedi qui di seguito.
+Convenzione
+
+0.191.2
 
 Riserve
 Bulgaria
 Riserva relativa all’articolo 8:
-Conformemente al principio di uguaglianza sovrana degli Stati, la Repubblica popolare di Bulgaria è del parere che ogni divergenza sulla determinazione del17
-
-0.191.2
-
-Missioni speciali
-
-l’effettivo della missione speciale deve essere retta da un accordo tra lo Stato inviante e quello ospitante.
+Conformemente al principio di uguaglianza sovrana degli Stati, la Repubblica
+popolare di Bulgaria è del parere che ogni divergenza sulla determinazione
+dell’effettivo della missione speciale deve essere retta da un accordo tra lo Stato
+inviante e quello ospitante.
 Riserva relativa all’Art. 25:
 La Repubblica popolare di Bulgaria non riconosce le disposizioni dell’articolo 25
-paragrafo 1 della Convenzione secondo le quali in caso d’incendio o altro sinistro
-gli agenti dello Stato ospitante possono penetrare nei locali in cui la missione speciale è sistemata senza il consenso esplicito del capo della missione speciale o,
+paragrafo 1 della Convenzione secondo le quali in caso d’incendio o altro sinistro gli
+agenti dello Stato ospitante possono penetrare nei locali in cui la missione speciale è
+sistemata senza il consenso esplicito del capo della missione speciale o,
 all’occorrenza, del capo della missione permanente.
 Cuba
 Il Governo rivoluzionario della Repubblica di Cuba formula una riserva espressa per
 quanto concerne l’articolo 25 paragrafo 1 terzo periodo e, per conseguenza, non accetta che il consenso del capo della missione speciale si possa presumere acquisito
 nei casi contemplati nel detto paragrafo né in nessun altro caso.
 
-18
+19
+
+0.191.2
+
+20
+
+Missioni speciali
