@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Trattato di Budapest del 28 aprile 1977 sul riconoscimento internazionale del deposito dei microrganismi ai fini della procedura in materia di brevetti"
 lang: "it"
-version: "2003-07-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20030731/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20030731-it-pdf-a.pdf"
+version: "2005-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20051012/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20051012-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 10 marzo 19812
 Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1981
 Entrato in vigore per la Svizzera il 19 agosto 1981
 
-(Stato 28 ottobre 2003)
+(Stato 8 novembre 2005)
 
 Disposizioni introduttive
 Art. 1
@@ -70,7 +70,6 @@ RU 1981 1261
 1
 
 0.232.145.1
-
 v)
 
 Proprietà industriale
@@ -86,8 +85,7 @@ viii) si deve intendere per «autorità internazionale di deposito» un’istitu
 deposito che ha acquisito lo status di autorità internazionale di deposito
 conformemente all’articolo 7;
 ix) si deve intendere per «depositante» la persona fisica o giuridica che
-trasmette un microrganismo ad un’autorità internazionale di deposito, la
-quale lo riceve e lo accetta, ed ogni avente causa di tale persona;
+trasmette un microrganismo ad un’autorità internazionale di deposito, la quale lo riceve e lo accetta, ed ogni avente causa di tale persona;
 x)
 
 si deve intendere per «Unione» l’Unione di cui all’articolo 1;
@@ -114,8 +112,7 @@ Art. 3
 Riconoscimento ed effetti del deposito dei microrganismi
 Gli Stati contraenti che permettono od esigono il deposito dei microrganismi
 ai fini della procedura in materia di brevetti riconoscono, ai fini di questa
-procedura, il deposito di un microrganismo effettuato presso una autorità
-internazionale di deposito. Questo riconoscimento comprende il riconoscimento del fatto e della data del deposito come indicati dall’autorità internazionale di deposito, nonché il riconoscimento del fatto che ciò che è consegnato come campione è un campione del microrganismo depositato.
+procedura, il deposito di un microrganismo effettuato presso una autorità internazionale di deposito. Questo riconoscimento comprende il riconoscimento del fatto e della data del deposito come indicati dall’autorità internazionale di deposito, nonché il riconoscimento del fatto che ciò che è consegnato come campione è un campione del microrganismo depositato.
 
 RS 0.232.145.11
 
@@ -171,14 +168,11 @@ Fatti salvi i commi da a) a c) e il comma e), il nuovo deposito è trattato come
 se fosse stato effettuato alla data in cui era stato effettuato il deposito iniziale
 se tutte le dichiarazioni anteriori sulla vitalità del microrganismo, oggetto del
 deposito iniziale, avevano indicato che il microrganismo era vitale e se il
-nuovo deposito è stato effettuato entro un termine di tre mesi a decorrere
-dalla data in cui il depositante ha ricevuto la notificazione prevista al comma
-a).
+nuovo deposito è stato effettuato entro un termine di tre mesi a decorrere dalla data in cui il depositante ha ricevuto la notificazione prevista al comma a).
 
 3
 
 0.232.145.1
-
 e)
 
 Proprietà industriale
@@ -421,8 +415,7 @@ Proprietà industriale
 d)
 
 Ogni Stato non membro dell’Unione ma membro dell’Organizzazione o
-dell’Unione internazionale per la protezione della proprietà industriale
-(Unione di Parigi) e ogni organizzazione intergovernativa specializzata nel
+dell’Unione internazionale per la protezione della proprietà industriale (Unione di Parigi) e ogni organizzazione intergovernativa specializzata nel
 campo dei brevetti che non è un’organizzazione intergovernativa di proprietà
 industriale ai sensi dell’articolo 2. v), possono farsi rappresentare da osservatori alle riunioni dell’Assemblea e, se l’Assemblea decide in tal senso, alle
 riunioni di qualsiasi comitato o gruppo di lavoro istituito dall’Assemblea.
@@ -491,8 +484,7 @@ periodo e nel medesimo luogo in cui si svolge l’Assemblea generale dell’Orga
 b)
 
 L’Assemblea si riunisce in sessione straordinaria su convocazione fatta dal
-Direttore generale, sia di sua iniziativa, sia a domanda di un quarto degli
-Stati contraenti.
+Direttore generale, sia di sua iniziativa, sia a domanda di un quarto degli Stati contraenti.
 
 8) L’Assemblea adotta il suo regolamento interno.
 Art. 11
@@ -555,7 +547,6 @@ Nuovo testo giusta gli emendamenti del 26 set. 1980, in vigore per la Svizzera d
 9
 
 0.232.145.1
-
 Art. 12
 
 Proprietà industriale
@@ -583,8 +574,7 @@ Fatto salvo il comma b), l’adozione di qualsiasi modificazione del Regolamento
 
 b)
 
-L’adozione di qualsiasi modificazione concernente la consegna, da parte
-delle autorità internazionali di deposito, di campioni dei microrganismi
+L’adozione di qualsiasi modificazione concernente la consegna, da parte delle autorità internazionali di deposito, di campioni dei microrganismi
 depositati, esige che nessun Stato contraente voti contro la modificazione
 proposta.
 
@@ -741,7 +731,6 @@ dell’Organizzazione delle Nazioni Unite.
 4) Il Direttore generale certifica e trasmette due copie di qualsiasi modificazione del
 presente Trattato e del Regolamento d’esecuzione a tutti gli Stati contraenti e a tutte
 le organizzazioni intergovernative di proprietà industriale, nonché, su richiesta, al
-
 5
 
 12
@@ -792,7 +781,7 @@ Fatto a Budapest, il ventotto aprile millenovecentosettantasette.
 
 Proprietà industriale
 
-Campo di applicazione dell’accordo il 31 luglio 2003
+Campo d'applicazione il 12 ottobre 2005
 Stati partecipanti
 
 Ratifica
@@ -800,90 +789,93 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania
+Armenia
 Australia
-7 aprile
 Austria
-26 gennaio
+Azerbaigian
 Belarus
-19 luglio
 Belgio
-15 settembre
 Bulgaria
-19 luglio
 Canada
-21 giugno
 Cina
-1° aprile
 Corea (Nord)
-21 novembre
 Corea (Sud)
-28 dicembre
 Croazia
-25 novembre
 Cuba
-19 novembre
 Danimarca
-1° aprile
 Estonia
-14 giugno
 Filippine
-21 luglio
 Finlandia
-1° giugno
 Francia
-21 febbraio
+Georgia
 Germania
-20 ottobre
 Giappone
-19 maggio
 Grecia
-30 luglio
 India
-17 settembre
 Irlanda
-15 settembre
 Islanda
-23 dicembre
 Israele
-26 gennaio
 Italia
-23 dicembre
 Kazakstan
-24 gennaio
 Kirghizistan
-17 febbraio
 Lettonia
-29 settembre
 Liechtenstein
-19 maggio
 Lituania
-9 febbraio
 Macedonia
-30 maggio
 Messico
-21 dicembre
 Moldova
-14 febbraio
 Monaco
-23 ottobre
 Norvegia
+
+19 giugno
+6 dicembre
+7 aprile
+26 gennaio
+14 luglio
+19 luglio
+15 settembre
+19 luglio
+21 giugno
+1° aprile
+21 novembre
+28 dicembre
+25 novembre
+19 novembre
+1° aprile
+14 giugno
+21 luglio
+1° giugno
+21 febbraio
+30 maggio
+20 ottobre
+19 maggio
+30 luglio
+17 settembre
+15 settembre
+23 dicembre
+26 gennaio
+23 dicembre
+24 gennaio
+17 febbraio
+29 settembre
+19 maggio
+9 febbraio
+30 maggio
+21 dicembre
+14 febbraio
+23 ottobre
 1° ottobre
-Organisation eurasienne des
-brevets (OEAB)*
-5 gennaio
-Organisation européenne des
-26 agosto
-brevets (OEB)*
-Organisation régionale africaine de la propriété industrielle
-(ARIPO)*
-10 agosto
 
 14
 
 Entrata in vigore
 
+2003 A
+2004 A
 1987 A
 1984
+2003 A
 2001 A
 1983 A
 1978
@@ -898,6 +890,7 @@ Entrata in vigore
 1981 A
 1985
 1980
+2005 A
 1980
 1980 A
 1993 A
@@ -917,8 +910,11 @@ Entrata in vigore
 1998 A
 1985
 
+19 settembre
+6 marzo
 7 luglio
 26 aprile
+14 ottobre
 19 ottobre
 15 dicembre
 19 agosto
@@ -933,6 +929,7 @@ Entrata in vigore
 21 ottobre
 1° settembre
 19 agosto
+30 settembre
 20 gennaio
 19 agosto
 30 ottobre
@@ -952,8 +949,11 @@ Entrata in vigore
 23 gennaio
 1° gennaio
 
+2003
+2005
 1987
 1984
+2003
 2001
 1983
 1980
@@ -968,6 +968,7 @@ Entrata in vigore
 1981
 1985
 1980
+2005
 1981
 1980
 1993
@@ -987,6 +988,79 @@ Entrata in vigore
 1999
 1986
 
+0.232.145.1
+
+Deposito dei microrganismi – Trattato di Budapest
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Organisation eurasienne des brevets
+(OEAB)*
+5 gennaio
+Organisation européenne des brevets
+(OEB)*
+26 agosto
+Organisation régionale africaine de
+la propriété industrielle (ARIPO)* 10 agosto
+Paesi Bassi
+2 aprile
+Antille olandesi
+2 aprile
+Aruba
+2 aprile
+Polonia
+22 giugno
+Portogallo
+16 luglio
+Regno Unito
+29 settembre
+Repubblica Ceca
+18 dicembre
+Romania
+25 giugno
+Russia
+22 gennaio
+Serbia e Montenegro
+25 novembre
+Singapore
+23 novembre
+Slovacchia
+30 dicembre
+Slovenia
+12 dicembre
+Spagna
+19 dicembre
+Stati Uniti
+24 settembre
+Sudafrica
+14 aprile
+Svezia
+23 giugno
+Svizzera
+19 maggio
+Tagikistan
+14 febbraio
+Trinidad e Tobago
+10 dicembre
+Tunisia
+23 febbraio
+Turchia
+31 agosto
+Ucraina
+2 aprile
+Ungheria
+11 luglio
+Uzbekistan
+12 ottobre
+*
+
+Entrata in vigore
+
 2000
 
 5 aprile
@@ -1000,76 +1074,6 @@ Entrata in vigore
 1980
 
 1998
-
-10 novembre
-
-1998
-
-0.232.145.1
-
-Deposito dei microrganismi – Trattato di Budapest
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Paesi Bassi*
-Antille olandesi
-Aruba
-Polonia
-Portogallo
-Regno Unito
-Repubblica Ceca
-Romania
-Russia
-Serbia e Montenegro
-Singapore
-Slovacchia
-Slovenia
-Spagna
-Stati Uniti
-Sudafrica
-Svezia
-Svizzera
-Tagikistan
-Trinidad e Tobago
-Turchia
-Ucraina
-Ungheria
-Uzbekistan
-
-2 aprile
-2 aprile
-2 aprile
-22 giugno
-16 luglio
-29 settembre
-18 dicembre
-25 giugno
-22 gennaio
-25 novembre
-23 novembre
-30 dicembre
-12 dicembre
-19 dicembre
-24 settembre
-14 aprile
-23 giugno
-19 maggio
-14 febbraio
-10 dicembre
-31 agosto
-2 aprile
-11 luglio
-12 ottobre
-
-*
-
-Entrata in vigore
-
 1987
 1987
 1987
@@ -1090,11 +1094,13 @@ Entrata in vigore
 1981
 1994 S
 1993 A
+2004 A
 1998 A
 1997 A
 1978
 2001 A
 
+10 novembre
 2 luglio
 2 luglio
 2 luglio
@@ -1115,11 +1121,13 @@ Entrata in vigore
 19 agosto
 25 dicembre
 10 marzo
+23 maggio
 30 novembre
 2 luglio
 19 agosto
 12 gennaio
 
+1998
 1987
 1987
 1987
@@ -1140,12 +1148,13 @@ Entrata in vigore
 1981
 1991
 1994
+2004
 1998
 1997
 1980
 2002
 
-Dichiarazioni, vedi qui appresso
+Riserve e dichiarazioni, vedi qui appresso.
 
 Dichiarazioni
 Organisation eurasienne des brevets (OEAB)
@@ -1153,14 +1162,15 @@ L’Organisation eurasienne des brevets ha presentato, il 5 gennaio 2000, una di
 riconoscimento previsto all’articolo 3.1) a), l’obbligo concernente le esigenze di cui
 all’articolo 3.2) e tutti gli effetti delle disposizioni del Trattato e del Regolamento
 d’esecuzione applicabili alle organizzazioni intergovernative di proprietà industriale.
-Organizzazione europea dei brevetti (OEB)
-Medesima dichiarazione dell'Organisation eurasienne des brevets.
-Organisation régionale africaine de la propriété industrielle (ARIPO)
-Medesima dichiarazione dell’Organisation eurasienne des brevets.
 15
 
 0.232.145.1
 
-16
-
 Proprietà industriale
+
+Organisation européenne des brevets (OEB)
+Medesima dichiarazione dell’Organisation eurasienne des brevets.
+Organisation régionale africaine de la propriété industrielle (ARIPO)
+Medesima dichiarazione dell’Organisation eurasienne des brevets.
+
+16
