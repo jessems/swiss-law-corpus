@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Abkommen von Nizza über die internationale Klassifikation von Waren und Dienstleistungen für die Eintragung von Marken, revidiert in Genf am 13. Mai 1977"
 lang: "de"
-version: "2003-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20030627/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20030627-de-pdf-a.pdf"
+version: "2005-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20051012/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20051012-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 16. September 19851
 Schweizerische Ratifikationsurkunde hinterlegt am 22. Januar 1986
 In Kraft getreten für die Schweiz am 22. April 1986
 
-(Stand am 23. September 2003)
+(Stand am 8. November 2005)
 
 Art. 1
 
@@ -30,7 +30,8 @@ Bildung eines besonderen Verbandes;
 Annahme einer internationalen Klassifikation,
 Begriffsbestimmung und Sprachen der Klassifikation
 
-1) Die Länder, auf die dieses Abkommen Anwendung findet, bilden einen besonderen Verband und nehmen eine gemeinsame Klassifikation von Waren und Dienstleistungen für die Eintragung von Marken (im folgenden als «die Klassifikation» bezeichnet) an.
+1) Die Länder, auf die dieses Abkommen Anwendung findet, bilden einen besonderen Verband und nehmen eine gemeinsame Klassifikation von Waren und Dienstleistungen für die Eintragung von Marken (im folgenden als «die Klassifikation»
+bezeichnet) an.
 2) Die Klassifikation besteht aus
 i)
 
@@ -76,12 +77,12 @@ iii) alle nach Artikel 3 dieser Fassung des Abkommens erfolgenden Abänderungen,
 beide Texte gleichermassen verbindlich sind.
 5) a)
 
-Die in Absatz 3 Ziffer i) bezeichnete Klassifikation mit den in Absatz 3 Ziffer ii) bezeichneten Änderungen und Ergänzungen, die vor dem Zeitpunkt,
-zu dem diese Fassung des Abkommens zur Unterzeichnung aufgelegt wird,
-in Kraft getreten sind, ist in einer beim Generaldirektor der Weltorganisation
-für geistiges Eigentum (im folgenden als «Generaldirektor» und als «Organisation» bezeichnet) hinterlegten Urschrift in französischer Sprache enthalten. Die in Absatz 3 Ziffer il) bezeichneten Änderungen und Ergänzungen,
-die nach dem Zeitpunkt, zu dem diese Fassung des Abkommens zur Unterzeichnung aufgelegt wird, in Kraft treten, werden ebenfalls in einer Urschrift
-in französischer Sprache beim Generaldirektor hinterlegt.
+Die in Absatz 3 Ziffer i) bezeichnete Klassifikation mit den in Absatz 3
+Ziffer ii) bezeichneten Änderungen und Ergänzungen, die vor dem Zeitpunkt, zu dem diese Fassung des Abkommens zur Unterzeichnung aufgelegt
+wird, in Kraft getreten sind, ist in einer beim Generaldirektor der Weltorganisation für geistiges Eigentum (im folgenden als «Generaldirektor» und als
+«Organisation» bezeichnet) hinterlegten Urschrift in französischer Sprache
+enthalten. Die in Absatz 3 Ziffer il) bezeichneten Änderungen und Ergänzungen, die nach dem Zeitpunkt, zu dem diese Fassung des Abkommens zur
+Unterzeichnung aufgelegt wird, in Kraft treten, werden ebenfalls in einer Urschrift in französischer Sprache beim Generaldirektor hinterlegt.
 
 b)
 
@@ -98,7 +99,8 @@ Die in Absatz 3 Ziffer iii) bezeichneten Abänderungen werden in einer Urschrift
 mit den beteiligten Regierungen entweder auf Grund einer von diesen Regierungen
 vorgeschlagenen Übersetzung oder unter Zuhilfenahme anderer Mittel, die keine
 finanziellen Auswirkungen auf den Haushalt des besonderen Verbandes oder auf die
-Organisation haben, in arabischer, deutscher, italienischer, portugiesischer, russischer und spanischer Sprache sowie in anderen Sprachen erstellt, welche die in Artikel 5 genannte Versammlung bestimmen kann.
+Organisation haben, in arabischer, deutscher, italienischer, portugiesischer, russischer und spanischer Sprache sowie in anderen Sprachen erstellt, welche die in
+Artikel 5 genannte Versammlung bestimmen kann.
 7) Die alphabetische Liste gibt bei jeder Waren- oder Dienstleistungsbezeichnung
 eine der Sprache, in der sie abgefasst ist, entsprechende Ordnungsnummer an sowie
 i)
@@ -130,8 +132,7 @@ der Anerkennung der Dienstleistungsmarken.
 Haupt- oder Nebenklassifikation anzuwenden.
 3) Die zuständigen Behörden der Länder des besonderen Verbandes werden in den
 Urkunden und amtlichen Veröffentlichungen über die Eintragung von Marken die
-Nummern der Klassen der Klassifikation angeben, in welche die Waren oder
-Dienstleistungen gehören, für welche die Marke eingetragen ist.
+Nummern der Klassen der Klassifikation angeben, in welche die Waren oder Dienstleistungen gehören, für welche die Marke eingetragen ist.
 4) Die Tatsache, dass eine Benennung in die alphabetische Liste aufgenommen ist,
 berührt in keiner Weise die Rechte, die an dieser Benennung etwa bestehen.
 Art. 3
@@ -141,7 +142,8 @@ Sachverständigenausschuss
 1) Es wird ein Sachverständigenausschuss gebildet, in dem jedes Land des besonderen Verbandes vertreten ist.
 2) a)
 
-Der Generaldirektor kann und, wenn der Sachverständigenausschuss es beantragt, wird Länder ausserhalb des besonderen Verbandes, die Mitglieder
+Der Generaldirektor kann und, wenn der Sachverständigenausschuss es
+beantragt, wird Länder ausserhalb des besonderen Verbandes, die Mitglieder
 der Organisation oder Vertragsparteien der Pariser Verbandsübereinkunft
 zum Schutz des gewerblichen Eigentums5 sind, einladen, sich in den Sitzungen des Sachverständigenausschusses durch Beobachter vertreten zu lassen.
 
@@ -163,8 +165,9 @@ entscheidet über Abänderungen der Klassifikation;
 
 ii)
 
-richtet an die Länder des besonderen Verbandes Empfehlungen, um den Gebrauch der Klassifikation zu erleichtern und ihre einheitliche Anwendung zu
-fördern;
+richtet an die Länder des besonderen Verbandes Empfehlungen, um den
+Gebrauch der Klassifikation zu erleichtern und ihre einheitliche Anwendung
+zu fördern;
 
 iii) trifft alle sonstigen Massnahmen, die, ohne finanzielle Auswirkungen auf
 den Haushalt des besonderen Verbandes oder auf die Organisation zu haben,
@@ -184,7 +187,8 @@ Gewerblicher Rechtsschutz
 
 Weiterentwicklung der Klassifikation massgeblich beitragen können, die Möglichkeit eingeräumt, an den Sitzungen der Unterausschüsse und Arbeitsgruppen teilzunehmen.
 5) Vorschläge für Abänderungen in der Klassifikation können von der zuständigen
-Behörde jedes Landes des besonderen Verbandes, vom Internationalen Büro, von jeder nach Absatz 2 Buchstabe b) im Sachverständigenausschuss vertretenen zwischenstaatlichen Organisation und von jedem Land oder jeder Organisation, das oder
+Behörde jedes Landes des besonderen Verbandes, vom Internationalen Büro, von
+jeder nach Absatz 2 Buchstabe b) im Sachverständigenausschuss vertretenen zwischenstaatlichen Organisation und von jedem Land oder jeder Organisation, das oder
 die vom Sachverständigenausschuss eigens dazu aufgefordert worden ist, unterbreitet werden. Die Vorschläge werden dem Internationalen Büro übermittelt, das sie
 den Mitgliedern des Sachverständigenausschusses und den Beobachtern spätestens
 zwei Monate vor der Tagung des Sachverständigenausschusses, in deren Verlauf sie
@@ -212,7 +216,8 @@ Art. 4
 
 Notifikation, Inkrafttreten und Veröffentlichung der Abänderungen
 
-1) Das Internationale Büro notifiziert den zuständigen Behörden der Länder des besonderen Verbandes die vom Sachverständigenausschuss beschlossenen Abänderungen sowie die Empfehlungen des Sachverständigenausschusses. Die Änderungen
+1) Das Internationale Büro notifiziert den zuständigen Behörden der Länder des
+besonderen Verbandes die vom Sachverständigenausschuss beschlossenen Abänderungen sowie die Empfehlungen des Sachverständigenausschusses. Die Änderungen
 treten sechs Monate nach dem Zeitpunkt der Absendung der Notifikation in Kraft.
 Jede andere Abänderung tritt zu dem Zeitpunkt in Kraft, den der Sachverständigenausschuss bei der Annahme der Abänderung festlegt.
 2) Das Internationale Büro nimmt die in Kraft getretenen Abänderungen in die
@@ -224,7 +229,8 @@ Art. 5
 4
 
 Versammlung des besonderen Verbandes
-Der besondere Verband hat eine Versammlung, die sich aus den Ländern zusammensetzt, die diese Fassung des Abkommens ratifiziert haben oder ihr
+Der besondere Verband hat eine Versammlung, die sich aus den Ländern
+zusammensetzt, die diese Fassung des Abkommens ratifiziert haben oder ihr
 beigetreten sind.
 
 Internationale Klassifikation von Waren und Dienstleistungen –
@@ -468,11 +474,11 @@ Dieses Verhältnis und die Zahlungsbedingungen werden von der Versammlung auf Vo
 
 7) a)
 
-Das Abkommen über den Sitz, das mit dem Land geschlossen wird, in dessen Hoheitsgebiet die Organisation ihren Sitz hat, sieht vor, dass dieses Land
-Vorschüsse gewährt, wenn der Betriebsmittelfonds nicht ausreicht. Die Höhe
-dieser Vorschüsse und die Bedingungen, unter denen sie gewährt werden,
-sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen diesem
-Land und der Organisation.
+Das Abkommen über den Sitz, das mit dem Land geschlossen wird, in
+dessen Hoheitsgebiet die Organisation ihren Sitz hat, sieht vor, dass dieses
+Land Vorschüsse gewährt, wenn der Betriebsmittelfonds nicht ausreicht. Die
+Höhe dieser Vorschüsse und die Bedingungen, unter denen sie gewährt werden, sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen
+diesem Land und der Organisation.
 
 b)
 
@@ -488,12 +494,14 @@ Abkommen von Nizza, revidiert in Genf
 Notifikation zu kündigen. Die Kündigung wird drei Jahre nach Ablauf des
 Jahres wirksam, in dem sie notifiziert worden ist.
 8) Die Rechnungsprüfung wird nach Massgabe der Finanzvorschriften von einem
-oder mehreren Ländern des besonderen Verbandes oder von aussenstehenden Rechnungsprüfern vorgenommen, die mit ihrer Zustimmung von der Versammlung bestimmt werden.
+oder mehreren Ländern des besonderen Verbandes oder von aussenstehenden Rechnungsprüfern vorgenommen, die mit ihrer Zustimmung von der Versammlung
+bestimmt werden.
 Art. 8
 
 Änderungen der Artikel 5 bis 8
 
-1) Vorschläge zur Änderung der Artikel 5, 6, 7 und dieses Artikels können von jedem Mitgliedland der Versammlung oder vom Generaldirektor vorgelegt werden.
+1) Vorschläge zur Änderung der Artikel 5, 6, 7 und dieses Artikels können von
+jedem Mitgliedland der Versammlung oder vom Generaldirektor vorgelegt werden.
 Diese Vorschläge werden vom Generaldirektor mindestens sechs Monate, bevor sie
 in der Versammlung beraten werden, den Mitgliedländern der Versammlung mitgeteilt.
 2) Jede Änderung der in Absatz 1 bezeichneten Artikel wird von der Versammlung
@@ -502,7 +510,9 @@ beschlossen. Der Beschluss erfordert drei Viertel der abgegebenen Stimmen; jede
 3) Jede Änderung der in Absatz 1 bezeichneten Artikel tritt einen Monat nach dem
 Zeitpunkt in Kraft, zu dem die schriftlichen Notifikationen der verfassungsmässig
 zustandegekommenen Annahme des Änderungsvorschlags von drei Vierteln der
-Länder, die im Zeitpunkt der Beschlussfassung über die Änderung Mitglied der Versammlung waren, beim Generaldirektor eingegangen sind. Jede auf diese Weise angenommene Änderung der genannten Artikel bindet alle Länder, die im Zeitpunkt
+Länder, die im Zeitpunkt der Beschlussfassung über die Änderung Mitglied der
+Versammlung waren, beim Generaldirektor eingegangen sind. Jede auf diese Weise
+angenommene Änderung der genannten Artikel bindet alle Länder, die im Zeitpunkt
 des Inkrafttretens der Änderung Mitglied der Versammlung sind oder später Mitglied werden; jedoch bindet die Änderung, die die finanziellen Verpflichtungen der
 Länder des besonderen Verbandes erweitert, nur die Länder, die die Annahme dieser
 Änderung notifiziert haben.
@@ -510,9 +520,12 @@ Art. 9
 
 Ratifikation und Beitritt; Inkrafttreten
 
-1) Jedes Land des besonderen Verbandes kann diese Fassung des Abkommens ratifizieren, wenn es sie unterzeichnet hat, oder ihr beitreten, wenn es sie nicht unterzeichnet hat.
-2) Jedes dem besonderen Verband nicht angehörende Vertragsland der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums8 kann dieser Fassung
-des Abkommens beitreten und dadurch ein Land des besonderen Verbandes werden.
+1) Jedes Land des besonderen Verbandes kann diese Fassung des Abkommens
+ratifizieren, wenn es sie unterzeichnet hat, oder ihr beitreten, wenn es sie nicht
+unterzeichnet hat.
+2) Jedes dem besonderen Verband nicht angehörende Vertragsland der Pariser
+Verbandsübereinkunft zum Schutz des gewerblichen Eigentums8 kann dieser Fassung des Abkommens beitreten und dadurch ein Land des besonderen Verbandes
+werden.
 3) Die Ratifikations- und Beitrittsurkunden werden beim Generaldirektor hinterlegt.
 4) a)
 
@@ -520,18 +533,18 @@ des Abkommens beitreten und dadurch ein Land des besonderen Verbandes werden.
 
 Diese Fassung des Abkommens tritt drei Monate, nachdem die folgenden
 Bedingungen erfüllt sind, in Kraft:
-i) sechs oder mehr Länder haben ihre Ratifikations- oder Beitrittsurkunden hinterlegt;
 
 SR 0.232.01/.04
 
 9
 
 0.232.112.9
-
+i)
 ii)
 
 Gewerblicher Rechtsschutz
 
+sechs oder mehr Länder haben ihre Ratifikations- oder Beitrittsurkunden hinterlegt;
 mindestens drei dieser Länder sind Länder, die zu dem Zeitpunkt, zu
 dem diese Fassung zur Unterzeichnung aufgelegt wird, Länder des besonderen Verbandes sind.
 
@@ -566,12 +579,9 @@ Art. 12
 
 Kündigung
 
-1) Jedes Land kann diese Fassung des Abkommens durch eine an den Generaldirektor gerichtete Notifikation kündigen. Diese Kündigung bewirkt zugleich die
-Kündigung aller früheren Fassungen dieses Abkommens, die das kündigende Land
-ratifiziert hat oder denen es beigetreten ist, und hat nur Wirkung für das Land, das
-sie erklärt hat; für die übrigen Länder des besonderen Verbandes bleibt das Abkommen in Kraft und wirksam.
-2) Die Kündigung wird ein Jahr nach dem Tag wirksam, an dem die Notifikation
-beim Generaldirektor eingegangen ist.
+1) Jedes Land kann diese Fassung des Abkommens durch eine an den Generaldirektor gerichtete Notifikation kündigen. Diese Kündigung bewirkt zugleich die Kündigung aller früheren Fassungen dieses Abkommens, die das kündigende Land ratifiziert hat oder denen es beigetreten ist, und hat nur Wirkung für das Land, das sie
+erklärt hat; für die übrigen Länder des besonderen Verbandes bleibt das Abkommen
+in Kraft und wirksam.
 
 9
 
@@ -584,6 +594,8 @@ Abkommen von Nizza, revidiert in Genf
 
 0.232.112.9
 
+2) Die Kündigung wird ein Jahr nach dem Tag wirksam, an dem die Notifikation
+beim Generaldirektor eingegangen ist.
 3) Das in diesem Artikel vorgesehene Kündigungsrecht kann von einem Land nicht
 vor Ablauf von fünf Jahren nach dem Zeitpunkt ausgeübt werden, zu dem es Mitglied des besonderen Verbandes geworden ist.
 Art. 13
@@ -591,8 +603,9 @@ Art. 13
 Verweisung auf Artikel 24 der Pariser Verbandsübereinkunft
 
 Die Bestimmungen des Artikels 24 der Stockholmer Fassung von 196710 der Pariser
-Verbandsübereinkunft zum Schutz des gewerblichen Eigentums sind auf dieses Abkommen anzuwenden; falls jedoch diese Bestimmungen in Zukunft geändert werden, so ist die letzte Änderung auf dieses Abkommen für die Länder des besonderen
-Verbandes anzuwenden, die durch diese Änderung gebunden sind.
+Verbandsübereinkunft zum Schutz des gewerblichen Eigentums sind auf dieses
+Abkommen anzuwenden; falls jedoch diese Bestimmungen in Zukunft geändert
+werden, so ist die letzte Änderung auf dieses Abkommen für die Länder des besonderen Verbandes anzuwenden, die durch diese Änderung gebunden sind.
 Art. 14
 
 Unterzeichnung; Sprachen; Aufgaben der Hinterlegungsstelle;
@@ -620,8 +633,7 @@ welche die Versammlung bestimmen kann.
 3) a)
 
 Der Generaldirektor übermittelt zwei von ihm beglaubigte Abschriften des
-unterzeichneten Textes dieser Fassung des Abkommens den Regierungen
-aller Länder des besonderen Verbandes sowie der Regierung jedes anderen
+unterzeichneten Textes dieser Fassung des Abkommens den Regierungen aller Länder des besonderen Verbandes sowie der Regierung jedes anderen
 Landes, die es verlangt.
 
 b)
@@ -630,9 +642,6 @@ Der Generaldirektor übermittelt zwei von ihm beglaubigte Abschriften jeder
 Änderung dieser Fassung des Abkommens den Regierungen aller Länder des
 besonderen Verbandes sowie der Regierung jedes anderen Landes, die es
 verlangt.
-
-4) Der Generaldirektor lässt diese Fassung des Abkommens beim Sekretariat der
-Vereinten Nationen registrieren.
 
 10
 11
@@ -646,6 +655,8 @@ SR 0.230
 
 Gewerblicher Rechtsschutz
 
+4) Der Generaldirektor lässt diese Fassung des Abkommens beim Sekretariat der
+Vereinten Nationen registrieren.
 5) Der Generaldirektor notifiziert den Regierungen aller Vertragsländer der Pariser
 Verbandsübereinkunft zum Schutz des gewerblichen Eigentums12
 i)
@@ -680,222 +691,194 @@ Abkommen von Nizza, revidiert in Genf
 
 0.232.112.9
 
-Geltungsbereich des Abkommens am 27. Juni 2003
+Geltungsbereich am 12. Oktober 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
-
-Australien
-4. Januar
-Barbados
-12. Dezember
-Belarus
-12. März
-Belgien
-9. August
-Benin
-3. April
-Bosnien und Herzegowina
-2. Juni
-Bulgarien
-27. November
-China
-5. Mai
-Macau
-1. November
-Dänemark
-3. März
-Deutschland
-28. September
-Dominica
-8. Juni
-Estland
-24. Februar
-Finnland
-12. Juli
-Frankreich
-18. Januar
-Überseeische Departemente
-und Gebiete
-18. Januar
-Georgien
-29. November
-Griechenland
-7. August
-Guinea
-5. August
-Irland
-31. Oktober
-Island
-23. Dezember
-Italien
-18. November
-Japan
-17. November
-Kasachstan
-24. Januar
-Kirgisistan
-10. September
-Korea (Nord-)
-6. März
-Korea (Süd-)
-8. Oktober
-Kroatien
-28. Juli
-Kuba
-26. September
-Lettland
-29. September
-Liechtenstein
-14. November
-Litauen
-22. November
-Luxemburg
-16. September
-Malawi
-24. Juli
-Mazedonien
-23. Juli
-Mexiko
-21. Dezember
-Moldau
-1. September
-Monaco
-5. Februar
-Mongolei
-16. März
-Mosambik
-18. Oktober
+Nachfolgeerklärung
+(N)
 
 In-Kraft-Treten
 
-1978
-1984 B
-1998 B
-1984
-1978 B
-1993 N
-2000 B
-1994 B
-1999
-1981 B
-1981
-2000 B
-1996 B
-1978
-1980
+Ägypten
+Albanien
+Armenien
+Aserbaidschan
+Australien
+Bahrain
+Barbados
+Belarus
+Belgien
+Benin
+Bosnien und Herzegowina
+Bulgarien
+China
+Macau
+Dänemark
+Deutschland
+Dominica
+Estland
+Finnland
+Frankreich
+Überseeische Departemente und
+Gebiete
+Georgien
+Griechenland
+Guinea
+Irland
+Island
+Italien
+Japan
+Kasachstan
+Kirgisistan
+Korea (Nord-)
+Korea (Süd-)
+Kroatien
+Kuba
+Lettland
+Liechtenstein
+Litauen
+Luxemburg
+Malawi
+Mazedonien
 
-6. Februar
+18. März
+2005 B
+19. Juni
+2003 B
+6. Dezember 2004 B
+14. Juli
+2003 B
+4. Januar
+1978
+15. September 2005 B
+12. Dezember 1984 B
 12. März
-12. Juni
-20. November
-6. Februar
-6. März
-27. Februar
+1998 B
 9. August
-20. Dezember
-3. Juni
-12. Januar
-8. September
-27. Mai
-6. Februar
-22. April
-
-1979
-1985
-1998
 1984
-1979
-1992
-2001
-1994
-1999
-1981
-1982
-2000
-1996
-1979
+3. April
+1978 B
+2. Juni
+1993 N
+27. November 2000 B
+5. Mai
+1994 B
+1. November 1999
+3. März
+1981 B
+28. September 1981
+8. Juni
+2000 B
+24. Februar
+1996 B
+12. Juli
+1978
+18. Januar
 1980
 
-1980
-2002 B
-1998 B
-1996 B
-1978
-1994 B
-1982
-1989 B
-2002 B
-1998 B
-1997 B
-1998 B
-1992 N
-1995 B
-1994 B
-1986 B
-1996 B
-1983
-1995 B
-1993
-2000 B
-1997 B
+18. Juni
+2005
+19. September 2003
+6. März
+2005
+14. Oktober
+2003
+6. Februar
+1979
+15. Dezember 2005
+12. März
+1985
+12. Juni
+1998
+20. November 1984
+6. Februar
+1979
+6. März
+1992
+27. Februar
+2001
+9. August
+1994
+20. Dezember 1999
+3. Juni
 1981
-2001 B
-2001 B
+12. Januar
+1982
+8. September 2000
+27. Mai
+1996
+6. Februar
+1979
+22. April
+1980
+
+18. Januar
+1980
+29. November 2002 B
+7. August
+1998 B
+5. August
+1996 B
+31. Oktober
+1978
+23. Dezember 1994 B
+18. November 1982
+17. November 1989 B
+24. Januar
+2002 B
+10. September 1998 B
+6. März
+1997 B
+8. Oktober
+1998 B
+28. Juli
+1992 N
+26. September 1995 B
+29. September 1994 B
+14. November 1986 B
+22. November 1996 B
+16. September 1983
+24. Juli
+1995 B
+23. Juli
+1993
 
 22. April
-28. Februar
-7. November
-5. November
-6. Februar
-9. April
-19. Februar
-20. Februar
-24. April
-10. Dezember
-6. Juni
-8. Januar
-8. Oktober
-26. Dezember
-1. Januar
-14. Februar
-22. Februar
-21. Dezember
-24. Oktober
-8. September
-21. März
-1. Dezember
-9. Mai
-16. Juni
-18. Januar
-
 1980
+28. Februar
 2003
-1998
-1996
+7. November 1998
+5. November 1996
+6. Februar
 1979
+9. April
 1995
+19. Februar
 1983
+20. Februar
 1990
+24. April
 2002
-1998
+10. Dezember 1998
+6. Juni
 1997
+8. Januar
 1999
+8. Oktober
 1991
+26. Dezember 1995
+1. Januar
 1995
-1995
+14. Februar
 1987
+22. Februar
 1997
-1983
+21. Dezember 1983
+24. Oktober
 1995
-1991
-2001
-1997
-1981
-2001
-2002
+8. September 1991
 13
 
 0.232.112.9
@@ -906,8 +889,16 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+In-Kraft-Treten
+
+Mexiko
+Moldau
+Monaco
+Mongolei
+Mosambik
 Niederlande
 Aruba
 Norwegen
@@ -916,14 +907,15 @@ Polen
 Portugal
 Rumänien
 Russland
+St. Kitts und Nevis
+St. Lucia
 Schweden
 Schweiz
 Singapur
 Slowakei
 Slowenien
 Spanien
-St. Lucia
-Surinam
+Suriname
 Tadschikistan
 Tansania
 Trinidad und Tobago
@@ -936,118 +928,120 @@ Usbekistan
 Vereinigte Staaten
 Vereinigtes Königreich
 
+21. Dezember 2000 B
+1. September 1997 B
+5. Februar
+1981
+16. März
+2001 B
+18. Oktober
+2001 B
 11. Mai
+1979
 2. Februar
+1994
 6. April
+1981
 19. Mai
-4. Dezember
+1982
+4. Dezember 1996 B
 30. April
+1982
 31. März
-23. September
-6. November
+1998 B
+23. September 1987
+27. Juli
+2005 B
+18. Dezember 2000 B
+6. November 1978
 22. Januar
-18. Dezember
-30. Dezember
+1986
+18. Dezember 1998 B
+30. Dezember 1992 N
 12. Juni
+1992 N
 2. Februar
-18. Dezember
+1979
 24. Juli
+1981 B
 14. Februar
+1994 N
 14. Juni
-20. Dezember
-18. Dezember
+1999 B
+20. Dezember 1995 B
+18. Dezember 1992 N
 1. Oktober
-29. September
+1995 B
+29. September 2000 B
 19. Mai
+1982
 19. Oktober
+1999 B
 12. Oktober
-29. November
+2001 B
+29. November 1983
 30. März
+1979
+
+21. März
+2001
+1. Dezember 1997
+9. Mai
+1981
+16. Juni
+2001
+18. Januar
+2002
+15. August
+1979
+28. Februar
+1994
+7. Juli
+1981
+21. August
+1982
+4. März
+1997
+30. Juli
+1982
+30. Juni
+1998
+30. Dezember 1987
+27. Oktober
+2005
+18. März
+2001
+6. Februar
+1979
+22. April
+1986
+18. März
+1999
+1. Januar
+1993
+25. Juni
+1991
+9. Mai
+1979
+16. Dezember 1981
+25. Dezember 1991
+14. September 1999
+20. März
+1996
+1. Januar
+1993
+1. Januar
+1996
+29. Dezember 2000
+21. August
+1982
+19. Januar
+2000
+12. Januar
+2002
+29. Februar
+1984
+3. Juli
+1979
 
 14
-
-In-Kraft-Treten
-
-1979
-1994
-1981
-1982
-1996 B
-1982
-1998 B
-1987
-1978
-1986
-1998 B
-1992 N
-1992 N
-1979
-2000 B
-1981 B
-1994 N
-1999 B
-1995 B
-1992 N
-1995 B
-2000 B
-1982
-1999 B
-2001 B
-1983
-1979
-
-15. August
-28. Februar
-7. Juli
-21. August
-4. März
-30. Juli
-30. Juni
-30. Dezember
-6. Februar
-22. April
-18. März
-1. Januar
-25. Juni
-9. Mai
-18. März
-16. Dezember
-25. Dezember
-14. September
-20. März
-1. Januar
-1. Januar
-29. Dezember
-21. August
-19. Januar
-12. Januar
-29. Februar
-3. Juli
-
-1979
-1994
-1981
-1982
-1997
-1982
-1998
-1987
-1979
-1986
-1999
-1993
-1991
-1979
-2001
-1981
-1991
-1999
-1996
-1993
-1996
-2000
-1982
-2000
-2002
-1984
-1979

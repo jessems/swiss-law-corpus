@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Accordo di Nizza sulla classificazione internazionale dei prodotti e dei servizi ai fini della registrazione dei marchi, riveduto a Ginevra il 13 maggio 1977"
 lang: "it"
-version: "2003-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20030627/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20030627-it-pdf-a.pdf"
+version: "2005-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20051012/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20051012-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 16 settembre 19852
 Istrumenti di ratificazione depositati dalla Svizzera il 22 gennaio 1986
 Entrato in vigore per la Svizzera il 22 aprile 1986
 
-(Stato 23 settembre 2003)
+(Stato 8 novembre 2005)
 
 Art. 1
 
@@ -47,9 +47,7 @@ servizio è incluso.
 i)
 
 la classificazione che è stata pubblicata nel 1971 dall’Ufficio internazionale
-della proprietà intellettuale (qui di seguito denominato «Ufficio internazionale»), menzionato nella Convenzione istitutiva dell’Organizzazione
-Mondiale della Proprietà Intellettuale3, intendendosi, tuttavia, che le note
-esplicative alla lista delle classi che figurano in tale pubblicazione saranno
+della proprietà intellettuale (qui di seguito denominato «Ufficio internazionale»), menzionato nella Convenzione istitutiva dell’Organizzazione Mondiale della Proprietà Intellettuale3, intendendosi, tuttavia, che le note esplicative alla lista delle classi che figurano in tale pubblicazione saranno
 considerate come provvisorie e aventi carattere di raccomandazioni fino a
 quando il Comitato d’esperti di cui all’articolo 3 non adotterà delle note
 esplicative alla lista delle classi;
@@ -81,8 +79,7 @@ RS 0.232.112.8
 Proprietà industriale
 
 iii) i cambiamenti apportati successivamente in virtù dell’articolo 3 del presente
-Atto e che entrano in vigore conformemente all’articolo 4.1) del presente
-Atto.
+Atto e che entrano in vigore conformemente all’articolo 4.1) del presente Atto.
 4) La classificazione è in lingua francese e inglese; i due testi fanno ugualmente
 fede.
 5) a)
@@ -160,9 +157,7 @@ dell’Unione particolare.
 
 Il Direttore generale può e, su richiesta del Comitato d’esperti, deve invitare
 i Paesi estranei all’Unione particolare che sono membri dell’Organizzazione
-o che fanno parte della Convenzione di Parigi per la protezione della
-proprietà industriale6 a farsi rappresentare da osservatori alle riunioni del
-Comitato d’esperti.
+o che fanno parte della Convenzione di Parigi per la protezione della proprietà industriale6 a farsi rappresentare da osservatori alle riunioni del Comitato d’esperti.
 
 b)
 
@@ -174,8 +169,7 @@ Comitato d’esperti.
 c)
 
 Il Direttore generale può e, su richiesta del Comitato d’esperti, deve invitare
-rappresentanti d’altre organizzazioni intergovernative e di organizzazioni
-internazionali non governative a prendere parte alle discussioni che le interessano.
+rappresentanti d’altre organizzazioni intergovernative e di organizzazioni internazionali non governative a prendere parte alle discussioni che le interessano.
 
 3) Il Comitato d’esperti:
 i)
@@ -214,8 +208,7 @@ Comitato d’esperti nel corso della quale saranno esaminate.
 6) Ciascun Paese dell’Unione particolare dispone d’un voto.
 7) a)
 
-Fatto salvo il comma b), il Comitato d’esperti delibera a maggioranza
-semplice dei Paesi dell’Unione particolare rappresentati e votanti.
+Fatto salvo il comma b), il Comitato d’esperti delibera a maggioranza semplice dei Paesi dell’Unione particolare rappresentati e votanti.
 
 b)
 
@@ -307,18 +300,16 @@ La metà dei Paesi membri dell’Assemblea costituisce il quorum.
 
 c)
 
-Nonostante le disposizioni del comma b), qualora il numero dei Paesi
-rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a un terzo dei Paesi membri dell’Assemblea, questa può deliberare;
-tuttavia, le risoluzioni dell’Assemblea, eccettuate quelle concernenti la
-procedura, divengono esecutorie solo quando siano soddisfatte le condizioni
-seguenti: l’Ufficio internazionale comunica dette risoluzioni ai Paesi membri
-dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
-iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
+Nonostante le disposizioni del comma b), qualora il numero dei Paesi rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a
+un terzo dei Paesi membri dell’Assemblea, questa può deliberare; tuttavia, le
+risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura,
+divengono esecutorie solo quando siano soddisfatte le condizioni seguenti:
+l’Ufficio internazionale comunica dette risoluzioni ai Paesi membri
+dell’Assemblea che non erano rappresentati, invitandoli a esprimere per iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
 astensione. Se, allo scadere del termine, il numero dei Paesi che hanno
 espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
 Paesi mancanti per il conseguimento del quorum durante la sessione, le dette
-risoluzioni divengono esecutorie, purché nel contempo sia acquisita la
-maggioranza necessaria.
+risoluzioni divengono esecutorie, purché nel contempo sia acquisita la maggioranza necessaria.
 
 d)
 
@@ -372,10 +363,8 @@ dall’Ufficio internazionale.
 
 b)
 
-In particolare, l’Ufficio internazionale prepara le riunioni e fornisce il
-segretariato dell’Assemblea, del Comitato d’esperti e di qualsiasi altro
-comitato d’esperti o gruppo di lavoro che l’Assemblea o il comitato d’esperti
-può creare.
+In particolare, l’Ufficio internazionale prepara le riunioni e fornisce il segretariato dell’Assemblea, del Comitato d’esperti e di qualsiasi altro comitato
+d’esperti o gruppo di lavoro che l’Assemblea o il comitato d’esperti può creare.
 
 c)
 
@@ -421,8 +410,7 @@ b)
 
 Il bilancio dell’Unione particolare comprende le entrate e le spese proprie
 dell’Unione particolare, il suo contributo al bilancio delle spese comuni alle
-Unioni e, se del caso, la somma messa a disposizione del bilancio della
-Conferenza dell’Organizzazione.
+Unioni e, se del caso, la somma messa a disposizione del bilancio della Conferenza dell’Organizzazione.
 
 c)
 
@@ -439,8 +427,7 @@ i contributi dei Paesi dell’Unione particolare;
 
 ii)
 
-le tasse e le somme riscosse per servizi resi dall’Ufficio internazionale in
-relazione all’Unione particolare;
+le tasse e le somme riscosse per servizi resi dall’Ufficio internazionale in relazione all’Unione particolare;
 
 iii) il ricavo della vendita di pubblicazioni dell’Ufficio internazionale concernenti l’Unione particolare e i diritti inerenti a queste pubblicazioni;
 iv) i doni, i lasciti e le sovvenzioni;
@@ -460,8 +447,7 @@ b)
 Il contributo annuale di ciascun Paese dell’Unione particolare consiste in un
 ammontare il cui rapporto con la somma totale dei contributi annuali di tutti
 i Paesi al bilancio dell’Unione particolare è lo stesso che il rapporto tra il
-numero delle unità della classe nella quale è assegnato e il numero totale
-delle unità dell’insieme dei Paesi.
+numero delle unità della classe nella quale è assegnato e il numero totale delle unità dell’insieme dei Paesi.
 
 c)
 
@@ -539,8 +525,7 @@ parte di tre quarti dei Paesi che erano membri dell’Assemblea al momento in cu
 modificazione è stata adottata. Ogni modificazione di questi articoli, in tal modo
 accettata, vincola tutti i Paesi che sono membri dell’Assemblea al momento in cui la
 modificazione stessa entra in vigore o che ne divengono membri più tardi; tuttavia,
-una modificazione che aumenti gli obblighi finanziari dei Paesi dell’Unione
-particolare vincola soltanto quelli che hanno notificato di accettarla.
+una modificazione che aumenti gli obblighi finanziari dei Paesi dell’Unione particolare vincola soltanto quelli che hanno notificato di accettarla.
 
 8
 
@@ -580,8 +565,7 @@ Nei riguardi di qualsiasi altro Paese al quale non si applichi il comma b), il
 presente Atto entra in vigore tre mesi dopo la data della notificazione, da
 parte del Direttore generale, della ratifica o dell’adesione, salvo che una data
 posteriore sia stata indicata nello strumento di ratifica o d’adesione. In
-quest’ultimo caso, il presente Atto entra in vigore, nei confronti di detto
-Paese, alla data così indicata.
+quest’ultimo caso, il presente Atto entra in vigore, nei confronti di detto Paese, alla data così indicata.
 
 5) La ratifica o l’adesione implica, di pieno diritto, l’accettazione di tutte le disposizioni e l’ammissione a tutti i benefici previsti dal presente Atto.
 6) Dopo l’entrata in vigore del presente Atto, nessun Paese può ratificare un Atto
@@ -608,7 +592,6 @@ RS 0.232.01/.04
 9
 
 0.232.112.9
-
 Art. 12
 
 Proprietà industriale
@@ -617,8 +600,7 @@ Denuncia
 
 1) Ogni Paese può denunciare il presente Atto mediante notificazione indirizzata al
 Direttore generale. Tale denuncia implica anche la denuncia dell’Atto o degli Atti
-anteriori del presente Accordo che il Paese che denuncia il presente Atto ha ratificato o ai quali ha aderito e produce effetto soltanto nei confronti dei Paese che
-denuncia, restando l’Accordo in vigore ed esecutorio nei confronti degli altri Paesi
+anteriori del presente Accordo che il Paese che denuncia il presente Atto ha ratificato o ai quali ha aderito e produce effetto soltanto nei confronti dei Paese che denuncia, restando l’Accordo in vigore ed esecutorio nei confronti degli altri Paesi
 dell’Unione particolare.
 2) La denuncia prende effetto un anno dopo il giorno in cui il Direttore generale ha
 ricevuto la notificazione.
@@ -654,8 +636,7 @@ Intellettuale9.
 c)
 
 Testi ufficiali del presente Atto sono preparati a cura del Direttore generale,
-previa consultazione dei governi interessati, nelle lingue araba, italiana,
-portoghese e tedesca, e nelle altre lingue che l’Assemblea può indicare.
+previa consultazione dei governi interessati, nelle lingue araba, italiana, portoghese e tedesca, e nelle altre lingue che l’Assemblea può indicare.
 
 2) Il presente Atto rimane aperto alla firma fino al 31 dicembre 1977.
 3) a)
@@ -701,7 +682,7 @@ le date alle quali tali modificazioni entrano in vigore;
 vi) le denunce ricevute secondo l’articolo 12.
 In fede di che i sottoscritti, debitamente autorizzati, hanno firmato il presente Atto.
 Fatto a Ginevra il 13 maggio 1977.
-(Si omettono le firme)
+(Seguono le firme)
 
 10
 
@@ -713,7 +694,7 @@ RS 0.232.01/.04
 
 Proprietà industriale
 
-Campo di applicazione dell’accordo il 27 giugno 2003
+Campo d'applicazione il 12 ottobre 2005
 Stati partecipanti
 
 Ratifica
@@ -721,113 +702,99 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Australia
-4 gennaio
-Austria
-19 maggio
-Barbados
-12 dicembre
-Belarus
-12 marzo
-Belgio
-9 agosto
-Benin
-3 aprile
-Bosnia e Erzegovina
-2 giugno
-Bulgaria
-27 novembre
-Cina
-5 maggio
-Macao
-1° novembre
-Corea (Nord)
-6 marzo
-Corea (Sud)
-8 ottobre
-Croazia
-28 luglio
-Cuba
-26 settembre
-Danimarca
-3 marzo
-Dominica
-8 giugno
-Estonia
-24 febbraio
-Finlandia
-12 luglio
-Francia
-18 gennaio
-Dipartimenti e territori d'oltre mare
-18 gennaio
-Georgia
-29 novembre
-Germania
-28 settembre
-Giappone
-17 novembre
-Grecia
-7 agosto
-Guinea
-5 agosto
-Irlanda
-31 ottobre
-Islanda
-23 dicembre
-Italia
-18 novembre
-Kazakstan
-24 gennaio
-Kirghizistan
-10 settembre
-Lettonia
-29 settembre
-Liechtenstein
-14 novembre
-Lituania
-22 novembre
-Lussemburgo
-16 settembre
-Macedonia
-23 luglio
-Malawi
-24 luglio
-Messico
-21 dicembre
-Moldova
-1° settembre
-Monaco
-5 febbraio
-Mongolia
-16 marzo
-
-12
-
 Entrata in vigore
 
+Albania
+Armenia
+Australia
+Austria
+Azerbaigian
+Bahrein
+Barbados
+Belarus
+Belgio
+Benin
+Bosnia e Erzegovina
+Bulgaria
+Cina
+Macao
+Corea (Nord)
+Corea (Sud)
+Croazia
+Cuba
+Danimarca
+Dominica
+Egitto
+Estonia
+Finlandia
+Francia
+Dipartimenti e territori d'oltre
+mare
+Georgia
+Germania
+Giappone
+Grecia
+Guinea
+Irlanda
+Islanda
+Italia
+Kazakstan
+Kirghizistan
+Lettonia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+
+19 giugno
+2003 A
+6 dicembre 2004 A
+4 gennaio
 1978
+19 maggio
 1982
-1984 A
+14 luglio
+2003 A
+15 settembre 2005 A
+12 dicembre 1984 A
+12 marzo
 1998 A
+9 agosto
 1984
+3 aprile
 1978 A
+2 giugno
 1993 S
-2000 A
+27 novembre 2000 A
+5 maggio
 1994 A
-1999
+1° novembre 1999
+6 marzo
 1997 A
+8 ottobre
 1998 A
+28 luglio
 1992 S
-1995 A
+26 settembre 1995 A
+3 marzo
 1981 A
+8 giugno
 2000 A
+18 marzo
+2005 A
+24 febbraio
 1996 A
+12 luglio
 1978
+18 gennaio
 1980
 
+19 settembre
+6 marzo
 6 febbraio
 21 agosto
+14 ottobre
+15 dicembre
 12 marzo
 12 giugno
 20 novembre
@@ -842,12 +809,17 @@ Entrata in vigore
 26 dicembre
 3 giugno
 8 settembre
+18 giugno
 27 maggio
 6 febbraio
 22 aprile
 
+2003
+2005
 1979
 1982
+2003
+2005
 1985
 1998
 1984
@@ -862,31 +834,27 @@ Entrata in vigore
 1995
 1981
 2000
+2005
 1996
 1979
 1980
 
-1980
-2002 A
-1981
-1989 A
-1998 A
-1996 A
-1978
-1994 A
-1982
-2002 A
-1998 A
-1994 A
-1986 A
-1996 A
-1983
-1993
-1995 A
-2000 A
-1997 A
-1981
-2001 A
+18 gennaio
+29 novembre
+28 settembre
+17 novembre
+7 agosto
+5 agosto
+31 ottobre
+23 dicembre
+18 novembre
+24 gennaio
+10 settembre
+29 settembre
+14 novembre
+22 novembre
+16 settembre
+23 luglio
 
 22 aprile
 28 febbraio
@@ -904,11 +872,6 @@ Entrata in vigore
 22 febbraio
 21 dicembre
 8 settembre
-24 ottobre
-21 marzo
-1° dicembre
-9 maggio
-16 giugno
 
 1980
 2003
@@ -926,11 +889,25 @@ Entrata in vigore
 1997
 1983
 1991
-1995
-2001
-1997
+
+12
+
+1980
+2002 A
 1981
-2001
+1989 A
+1998 A
+1996 A
+1978
+1994 A
+1982
+2002 A
+1998 A
+1994 A
+1986 A
+1996 A
+1983
+1993
 
 0.232.112.9
 
@@ -944,6 +921,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Malawi
+Messico
+Moldova
+Monaco
+Mongolia
 Mozambico
 Norvegia
 Paesi Bassi
@@ -954,6 +936,7 @@ Regno Unito
 Repubblica Ceca
 Romania
 Russia
+Saint Kitts e Nevis
 Saint Lucia
 Singapore
 Slovacchia
@@ -972,6 +955,11 @@ Ungheria
 Uruguay
 Uzbekistan
 
+24 luglio
+21 dicembre
+1° settembre
+5 febbraio
+16 marzo
 18 ottobre
 6 aprile
 11 maggio
@@ -982,6 +970,7 @@ Uzbekistan
 18 dicembre
 31 marzo
 23 settembre
+27 luglio
 18 dicembre
 18 dicembre
 30 dicembre
@@ -1002,6 +991,11 @@ Uzbekistan
 
 Entrata in vigore
 
+1995 A
+2000 A
+1997 A
+1981
+2001 A
 2001 A
 1981
 1979
@@ -1012,6 +1006,7 @@ Entrata in vigore
 1992 S
 1998 A
 1987
+2005 A
 2000 A
 1998 A
 1992 S
@@ -1030,6 +1025,11 @@ Entrata in vigore
 1999 A
 2001 A
 
+24 ottobre
+21 marzo
+1° dicembre
+9 maggio
+16 giugno
 18 gennaio
 7 luglio
 15 agosto
@@ -1040,6 +1040,7 @@ Entrata in vigore
 1° gennaio
 30 giugno
 30 dicembre
+27 ottobre
 18 marzo
 18 marzo
 1° gennaio
@@ -1058,6 +1059,11 @@ Entrata in vigore
 19 gennaio
 12 gennaio
 
+1995
+2001
+1997
+1981
+2001
 2002
 1981
 1979
@@ -1068,6 +1074,7 @@ Entrata in vigore
 1993
 1998
 1987
+2005
 2001
 1999
 1993
