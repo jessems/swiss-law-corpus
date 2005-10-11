@@ -4,45 +4,41 @@ sr: "0.191.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260"
 title: "Übereinkommen vom 8. Dezember 1969 über Sondermissionen"
 lang: "de"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260/20010401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1260_1260_1260-20010401-de-pdf-a.pdf"
+version: "2005-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260/20051012/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1260_1260_1260-20051012-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
-Übereinkommen über Sondermissionen
-
 0.191.2
 
+Übereinkommen über Sondermissionen
 Abgeschlossen in New York am 8. Dezember 1969
 Von der Bundesversammlung genehmigt am 25. März 19772
 Schweizerische Ratifikationsurkunde hinterlegt am 3. November 1977
 In Kraft getreten für die Schweiz am 21. Juni 1985
 
-(Stand am 10. April 2001)
+(Stand am 8. November 2005)
 
 Die Vertragsstaaten dieses Übereinkommens
 eingedenk der besonderen Behandlung, die Sondermissionen stets zuteil geworden ist,
-in Anbetracht der in der Charta der Vereinten Nationen verkündeten Ziele und
+in Anbetracht der in der Charta der Vereinten Nationen3 verkündeten Ziele und
 Grundsätze in bezug auf die souveräne Gleichheit der Staaten, in Wahrung des
 Weltfriedens und der internationalen Sicherheit sowie auf die Förderung freundschaftlicher Beziehungen und freundschaftlicher Zusammenarbeit zwischen den
 Staaten, eingedenk der Tatsache, dass die Bedeutung der Frage der Sondermissionen
 während der Konferenz der Vereinten Nationen über den diplomatischen Verkehr
 und diplomatische Immunitäten sowie in der von der Konferenz am 10. April 1961
 angenommenen Entschliessung 1 anerkannt wurde,
-in Anbetracht dessen, dass die Konferenz der Vereinten Nationen über den diplomatischen Verkehr und die diplomatischen Immunitäten das Wiener Übereinkommen über diplomatische Beziehungen angenommen und am 18. April 19613 zur
+in Anbetracht dessen, dass die Konferenz der Vereinten Nationen über den diplomatischen Verkehr und die diplomatischen Immunitäten das Wiener Übereinkommen über diplomatische Beziehungen angenommen und am 18. April 19614 zur
 Unterzeichnung aufgelegt hat,
 in Anbetracht dessen, dass die Konferenz der Vereinten Nationen über konsularische
-Beziehungen das Wiener Übereinkommen über konsularische Beziehungen angenommen und am 24. April 19634 zur Unterzeichnung aufgelegt hat,
+Beziehungen das Wiener Übereinkommen über konsularische Beziehungen angenommen und am 24. April 19635 zur Unterzeichnung aufgelegt hat,
 in der Auffassung, dass ein internationales Übereinkommen über Sondermissionen
 die beiden genannten Übereinkommen ergänzen und zur Entwicklung freundschaftlicher Beziehungen zwischen den Nationen ungeachtet ihrer Verfassungs- und Gesellschaftsordnungen beitragen würde,
 in der Erkenntnis, dass die Vorrechte und Immunitäten von Sondermissionen nicht
 dem Zweck dienen, einzelne zu bevorzugen, sondern zum Ziel haben, den Sondermissionen als Vertretungen von Staaten die wirksame Wahrnehmung ihrer Aufgaben
 zu gewährleisten,
-unter Bekräftigung des Grundsatzes, dass die Regeln des Völkergewohnheitsrechts
-auch weiterhin für alle Fragen gelten sollen, die nicht in diesem Übereinkommen geregelt sind,
-haben folgendes vereinbart:
 
 AS 1985 1260; BBl 1976 III 301
 1
@@ -51,22 +47,32 @@ Ausgabe dieser Sammlung.
 2
 Art. 1 Abs. 1 Bst. a des BB vom 25. März 1977 (AS 1985 1259)
 3
-SR 0.191.01
+SR 0.120
 4
+SR 0.191.01
+5
 SR 0.191.02
 
 1
 
 0.191.2
 
-Art. 1
-
 Sondermissionen
+
+unter Bekräftigung des Grundsatzes, dass die Regeln des Völkergewohnheitsrechts
+auch weiterhin für alle Fragen gelten sollen, die nicht in diesem Übereinkommen geregelt sind,
+haben folgendes vereinbart:
+Art. 1
 
 Begriffsbestimmungen
 
 Im Sinne dieses Übereinkommens haben die nachstehenden Ausdrücke folgende
 Bedeutung:
+
+6
+
+2
+
 a)
 
 der Ausdruck «Sondermission» bezeichnet eine einen Staat vertretende zeitweilige Mission, die von einem Staat mit Zustimmung eines anderen Staates
@@ -76,7 +82,7 @@ oder dort eine bestimmte Aufgabe zu erfüllen;
 b)
 
 der Ausdruck «ständige diplomatische Mission» bezeichnet eine diplomatische Mission im Sinne des Wiener Übereinkommens über diplomatische
-Beziehungen5;
+Beziehungen6;
 
 c)
 
@@ -124,22 +130,17 @@ k)
 der Ausdruck «Privatpersonal» bezeichnet die ausschliesslich im privaten
 Dienst der Mitglieder der Sondermission beschäftigten Personen.
 
-Art. 2
-
-Entsendung einer Sondermission
-
-Ein Staat kann eine Sondermission in einen anderen Staat mit dessen vorheriger Zustimmung entsenden; die Zustimmung ist auf diplomatischem oder auf einem anderen vereinbarten oder beiderseits annehmbaren Weg einzuholen.
-
-5
-
-2
-
 SR 0.191.01
 
 0.191.2
 
 Übereinkommen
 
+Art. 2
+
+Entsendung einer Sondermission
+
+Ein Staat kann eine Sondermission in einen anderen Staat mit dessen vorheriger Zustimmung entsenden; die Zustimmung ist auf diplomatischem oder auf einem anderen vereinbarten oder beiderseits annehmbaren Weg einzuholen.
 Art. 3
 
 Aufgaben einer Sondermission
@@ -181,20 +182,19 @@ insbesondere die Namen und Amtsbezeichnungen der für die Ernennung vorgesehenen
 Voraussetzungen im Empfangsstaat sowie der Bedürfnisse der betreffenden Mission
 für unangemessen erachtet. Er kann ferner ohne Angabe von Gründen die Aufnahme
 bestimmter Personen als Mitglieder einer Sondermission ablehnen.
+
+3
+
+0.191.2
 Art. 9
+
+Sondermissionen
 
 Zusammensetzung von Sondermissionen
 
 1. Eine Sondermission besteht aus einem oder mehr Vertretern des Entsendestaats,
 von denen dieser einen zum Leiter bestellen kann. Die Sondermission kann ferner
 diplomatisches Personal, Verwaltungs- und technisches Personal sowie Dienstpersonal umfassen.
-
-3
-
-0.191.2
-
-Sondermissionen
-
 2. Gehören Mitglieder einer ständigen diplomatischen Mission oder einer konsularischen Vertretung im Empfangsstaat zu einer Sondermission, so behalten sie neben
 den aufgrund dieses Übereinkommens gewährten Vorrechten und Immunitäten ihre
 Vorrechte und Immunitäten als Mitglieder ihrer ständigen diplomatischen Mission
@@ -242,6 +242,13 @@ die Lage der von der Sondermission benutzten Räumlichkeiten sowie der
 nach den Artikeln 30, 36 und 39 unverletzlichen Privatunterkünfte sowie jede sonstige zur Identifizierung dieser Räumlichkeiten und Unterkünfte erforderliche Angabe.
 
 2. Die Notifizierung der Ankunft und der endgültigen Abreise hat im voraus zu erfolgen, sofern dies nicht unmöglich ist.
+
+4
+
+0.191.2
+
+Übereinkommen
+
 Art. 12
 
 Als «non gratae» oder nicht genehm erklärte Personen
@@ -251,12 +258,6 @@ notifizieren, dass ein Vertreter des Entsendestaats in der Sondermission oder ei
 Mitglied ihres diplomatischen Personals persona non grata oder dass ein anderes
 Mitglied des Personals der Mission ihm nicht genehm ist. In diesen Fällen hat der
 Entsendestaat je nach Lage des Falls die betreffende Person entweder abzuberufen
-4
-
-0.191.2
-
-Übereinkommen
-
 oder ihre Tätigkeit bei der Mission zu beenden. Eine Person kann als non grata oder
 nicht genehm erklärt werden, bevor sie im Hoheitsgebiet des Empfangsstaats eintrifft.
 2. Weigert sich der Entsendestaat oder unterlässt er es innerhalb einer angemessenen Frist, seinen Verpflichtungen nach Absatz 1 nachzukommen, so kann der Empfangsstaat es ablehnen, die betreffende Person als Mitglied der Sondermission anzuerkennen.
@@ -275,8 +276,9 @@ Befugnis zum Handeln im Namen der Sondermission
 
 1. Der Leiter der Sondermission oder, falls der Entsendestaat keinen Leiter ernannt
 hat, ein vom Entsendestaat bezeichneter Vertreter dieses Staates ist befugt, im Namen der Sondermission zu handeln und Mitteilungen an den Empfangsstaat zu richten. Der Empfangsstaat richtet seine die Sondermission betreffenden Mitteilungen
-entweder unmittelbar oder über die ständige diplomatische Mission an den Leiter
-der Sondermission oder, falls ein solcher nicht vorhanden ist, an den oben bezeichneten Vertreter.
+entweder unmittelbar oder über die ständige diplomatische Mission an den Leiter der
+Sondermission oder, falls ein solcher nicht vorhanden ist, an den oben bezeichneten
+Vertreter.
 2. Ein Mitglied der Sondermission kann vom Entsendestaat, vom Leiter der Sondermission oder, falls ein solcher nicht vorhanden ist, vom Vertreter im
 Sinne des Absatzes 1 befugt werden, für den Leiter der Sondermission oder den bezeichneten Vertreter zu amtieren oder im Namen der Mission einzelne Handlungen
 vorzunehmen.
@@ -286,8 +288,16 @@ Dienststelle des Empfangsstaats, mit der die Amtsgeschäfte
 zu führen sind
 
 Alle Amtsgeschäfte, mit deren Wahrnehmung gegenüber dem Empfangsstaat der
-Entsendestaat die Sondermission beauftragt, sind mit dem oder über das Ministerium für Auswärtige Angelegenheiten oder mit einer anderen vereinbarten Dienststelle des Empfangsstaats zu führen.
+Entsendestaat die Sondermission beauftragt, sind mit dem oder über das Ministerium
+für Auswärtige Angelegenheiten oder mit einer anderen vereinbarten Dienststelle
+des Empfangsstaats zu führen.
+
+5
+
+0.191.2
 Art. 16
+
+Sondermissionen
 
 Regeln über die Rangfolge
 
@@ -295,12 +305,6 @@ Regeln über die Rangfolge
 oder eines dritten Staates zusammen, so regelt sich ihre Rangfolge mangels besonderer Vereinbarung nach der alphabetischen Reihenfolge der Staatennamen, wie sie
 vom Protokoll des Staates verwendet werden, in dessen Hoheitsgebiet die Missionen
 zusammentreffen.
-5
-
-0.191.2
-
-Sondermissionen
-
 2. Die Rangfolge unter zwei oder mehr Sondermissionen, die aus zeremoniellem
 oder feierlichem Anlass zusammentreffen, richtet sich nach dem im Empfangsstaat
 geltenden Protokoll.
@@ -325,26 +329,29 @@ dritten Staates nur nach Einholung der ausdrücklichen Zustimmung dieses Staates
 zusammentreffen, der das Recht behält, die Zustimmung zu widerrufen.
 2. Der dritte Staat kann seine Zustimmung zu Bedingungen erteilen, die von den
 Entsendestaaten einzuhalten sind.
-3. Der dritte Staat übernimmt gegenüber den Entsendestaaten die Rechte und
-Pflichten eines Empfangsstaats in dem bei Erteilung seiner Zustimmung angegebenen Ausmass.
+3. Der dritte Staat übernimmt gegenüber den Entsendestaaten die Rechte und Pflichten eines Empfangsstaats in dem bei Erteilung seiner Zustimmung angegebenen
+Ausmass.
 Art. 19
 
-Recht einer Sondermission, Flagge und Hoheitszeichen des
-Entsendestaats zu verwenden
+Recht einer Sondermission, Flagge und Hoheitszeichen des Entsendestaats zu verwenden
 
 1. Eine Sondermission ist berechtigt, Flagge und Hoheitszeichen des Entsendestaats
 an den von ihr benutzten Räumlichkeiten sowie an den zu dienstlichen Zwecken
 verwendeten Beförderungsmitteln zu führen.
 2. Bei der Wahrnehmung des Rechts nach Absatz 1 ist auf die Gesetze, sonstige
 Rechtsvorschriften und Gepflogenheiten des Empfangsstaats Rücksicht zu nehmen.
+
+6
+
+0.191.2
+
+Übereinkommen
+
 Art. 20
 
 Beendigung der dienstlichen Tätigkeit einer Sondermission
 
 1. Die dienstliche Tätigkeit einer Sondermission endet unter anderem:
-
-6
-
 a)
 
 durch Vereinbarung der beteiligten Staaten;
@@ -352,10 +359,6 @@ durch Vereinbarung der beteiligten Staaten;
 b)
 
 mit Erledigung der Aufgabe der Sondermission;
-
-0.191.2
-
-Übereinkommen
 
 c)
 
@@ -399,22 +402,19 @@ Der Empfangsstaat unterstützt Sondermissionen auf ihren Wunsch bei der Beschaff
 ihrer Mitglieder.
 Art. 24
 
-Befreiung der Räumlichkeiten einer Sondermission von der
-Besteuerung
+Befreiung der Räumlichkeiten einer Sondermission von der Besteuerung
 
-1. In dem mit Art und Dauer der dienstlichen Tätigkeit einer Sondermission vereinbarten Mass sind der Entsendestaat und die im Namen der Sondermission handelnden Missionsmitglieder hinsichtlich der von der Sondermission verwendeten Räumlichkeiten von allen staatlichen, regionalen und kommunalen Steuern und sonstigen
-Abgaben befreit, soweit diese nicht als Vergütung für bestimmte Dienstleistungen
-erhoben werden.
-2. Die in diesem Artikel vorgesehene Steuerbefreiung gilt nicht für Steuern und
-sonstige Abgaben, die nach den Rechtsvorschriften des Empfangsstaats von Perso-
-
-7
+1. In dem mit Art und Dauer der dienstlichen Tätigkeit einer Sondermission vereinbarten Mass sind der Entsendestaat und die im Namen der Sondermission handelnden Missionsmitglieder hinsichtlich der von der Sondermission verwendeten Räum7
 
 0.191.2
 
 Sondermissionen
 
-nen zu entrichten sind, die mit dem Entsendestaat oder mit einem Mitglied der Sondermission Verträge schliessen.
+lichkeiten von allen staatlichen, regionalen und kommunalen Steuern und sonstigen
+Abgaben befreit, soweit diese nicht als Vergütung für bestimmte Dienstleistungen
+erhoben werden.
+2. Die in diesem Artikel vorgesehene Steuerbefreiung gilt nicht für Steuern und
+sonstige Abgaben, die nach den Rechtsvorschriften des Empfangsstaats von Personen zu entrichten sind, die mit dem Entsendestaat oder mit einem Mitglied der Sondermission Verträge schliessen.
 Art. 25
 
 Unverletzlichkeit der Räumlichkeiten
@@ -451,14 +451,13 @@ Verkehrsfreiheit
 
 1. Der Empfangsstaat gestattet und schützt den freien Verkehr der Sondermission
 für alle amtlichen Zwecke. Die Sondermission kann sich im Verkehr mit der Regierung, den diplomatischen Missionen, den konsularischen Vertretungen und anderen
-Sondermissionen des Entsendestaats sowie mit ihren eigenen Abteilungen, wo immer sie sich befinden, aller geeigneten Mittel einschliesslich von Kurieren und verschlüsselten Nachrichten bedienen. Das Errichten und Betreiben einer Funksendeanlage ist der Sondermission jedoch nur mit Zustimmung des Empfangsstaats gestattet.
-
-8
+Sondermissionen des Entsendestaats sowie mit ihren eigenen Abteilungen, wo im8
 
 0.191.2
 
 Übereinkommen
 
+mer sie sich befinden, aller geeigneten Mittel einschliesslich von Kurieren und verschlüsselten Nachrichten bedienen. Das Errichten und Betreiben einer Funksendeanlage ist der Sondermission jedoch nur mit Zustimmung des Empfangsstaats gestattet.
 2. Die amtliche Korrespondenz der Mission ist unverletzlich. Als «amtliche Korrespondenz» gilt die gesamte Korrespondenz, welche die Sondermission und ihre
 Aufgaben betrifft.
 3. Soweit durchführbar, verwenden Sondermissionen die Nachrichtenmittel der
@@ -486,7 +485,13 @@ Die Vertreter des Entsendestaats in einer Sondermission und die Mitglieder ihres
 keiner Festnahme oder Haft irgendwelcher Art. Der Empfangsstaat behandelt sie mit
 gebührender Achtung und trifft alle geeigneten Massnahmen, um jeden Angriff auf
 ihre Person, ihre Freiheit oder ihre Würde zu verhindern.
+
+9
+
+0.191.2
 Art. 30
+
+Sondermissionen
 
 Unverletzlichkeit der Privatunterkunft
 
@@ -495,14 +500,7 @@ der Mitglieder ihres diplomatischen Personals geniesst dieselbe Unverletzlichkei
 und denselben Schutz wie die Räumlichkeiten der Sondermission.
 2. Ihre Papiere, ihre Korrespondenz und – vorbehaltlich des Artikels 31 Absatz 4 –
 ihr Eigentum sind ebenfalls unverletzlich.
-
-9
-
-0.191.2
-
 Art. 31
-
-Sondermissionen
 
 Immunität von der Gerichtsbarkeit
 
@@ -529,7 +527,7 @@ Tätigkeit;
 
 d)
 
-Schadenersatzklagen wegen eines Unfalls, den ein Fahrzeug der betreffenden Person ausserhalb ihrer amtlicben Tätigkeit verursacht hat.
+Schadenersatzklagen wegen eines Unfalls, den ein Fahrzeug der betreffenden Person ausserhalb ihrer amtlichen Tätigkeit verursacht hat.
 
 3. Die Vertreter des Entsendestaats in einer Sondermission und die Mitglieder ihres
 diplomatischen Personals sind nicht verpflichtet, als Zeugen auszusagen.
@@ -545,6 +543,13 @@ Befreiung von den Vorschriften über soziale Sicherheit
 1. Vorbehaltlich des Absatzes 3 sind die Vertreter des Entsendestaats in einer Sondermission und die Mitglieder ihres diplomatischen Personals in bezug auf ihre
 Dienste für den Entsendestaat von den im Empfangsstaat geltenden Vorschriften
 über soziale Sicherheit befreit.
+
+10
+
+0.191.2
+
+Übereinkommen
+
 2. Die in Absatz 1 vorgesehene Befreiung gilt auch für Personen, die ausschliesslich
 im privaten Dienst eines Vertreters des Entsendestaats in einer Sondermission oder
 eines Mitglieds ihres diplomatischen Personals stehen, sofern diese Personen
@@ -557,13 +562,9 @@ b)
 den im Entsendestaat oder in einem dritten Staat geltenden Vorschriften über
 soziale Sicherheit unterstehen.
 
-3. Beschäftigen Vertreter des Entsendestaats in einer Sondermission oder Mitglieder ihres diplomatischen Personals Personen, auf welche die in Absatz 2 vorgese10
-
-0.191.2
-
-Übereinkommen
-
-hene Befreiung keine Anwendung findet, so haben sie die Vorschriften über soziale
+3. Beschäftigen Vertreter des Entsendestaats in einer Sondermission oder Mitglieder
+ihres diplomatischen Personals Personen, auf welche die in Absatz 2 vorgesehene
+Befreiung keine Anwendung findet, so haben sie die Vorschriften über soziale
 Sicherheit zu beachten, die im Empfangsstaat für Arbeitgeber gelten.
 4. Die in den Absätzen 1 und 2 vorgesehene Befreiung schliesst die freiwillige Beteiligung an dem System der sozialen Sicherheit des Empfangsstaats nicht aus, sofern dieser eine solche Beteiligung zulässt.
 5. Dieser Artikel lässt bereits geschlossene zwei- oder mehrseitige Übereinkünfte
@@ -609,6 +610,13 @@ Befreiung von persönlichen Dienstleistungen
 
 Der Empfangsstaat befreit die Vertreter des Entsendestaats in einer Sondermission
 und die Mitglieder ihres diplomatischen Personals von allen persönlichen und von
+
+11
+
+0.191.2
+
+Sondermissionen
+
 allen öffentlichen Dienstleistungen jeder Art sowie von militärischen Auflagen wie
 zum Beispiel Beschlagnahmen, Kontributionen und Einquartierungen.
 Art. 35
@@ -617,21 +625,14 @@ Befreiung von Zöllen und Zollkontrollen
 
 1. Im Rahmen seiner geltenden Gesetze und sonstigen Rechtsvorschriften gestattet
 der Empfangsstaat die Einfuhr der nachstehend bezeichneten Gegenstände und befreit sie von allen Zöllen, Steuern und ähnlichen Abgaben mit Ausnahme von Gebühren für Einlagerung, Beförderung und ähnliche Dienstleistungen:
-
-11
-
-0.191.2
-
-Sondermissionen
-
 a)
 
 Gegenstände für den amtlichen Gebrauch der Sondermission;
 
 b)
 
-Gegenstände für den persönlichen Gebrauch der Vertreter des Entsendestaats in einer Sondermission und der Mitglieder ihres diplomatischen
-Personals.
+Gegenstände für den persönlichen Gebrauch der Vertreter des Entsendestaats
+in einer Sondermission und der Mitglieder ihres diplomatischen Personals.
 
 2. Die Vertreter des Entsendestaats in einer Sondermission und die Mitglieder ihres
 diplomatischen Personals geniessen Befreiung von der Kontrolle ihres persönlichen
@@ -658,11 +659,16 @@ Art. 38
 
 Privatpersonal
 
-Das Privatpersonal der Mitglieder einer Sondermission geniesst Befreiung von Steuern und sonstigen Abgaben auf die Bezüge, die aufgrund ihres Arbeitsverhältnisses
-gezahlt werden. Im übrigen stehen diesem Personal Vorrechte und Immunitäten nur
-in dem vom Empfangsstaat zugelassenen Umfang zu. Der Empfangsstaat darf jedoch
-seine Hoheitsgewalt über diese Personen nur so ausüben, dass er die Mission bei der
-Wahrnehmung ihrer Aufgaben nicht ungebührlich behindert.
+Das Privatpersonal der Mitglieder einer Sondermission geniesst Befreiung von
+Steuern und sonstigen Abgaben auf die Bezüge, die aufgrund ihres Arbeitsverhältnisses gezahlt werden. Im übrigen stehen diesem Personal Vorrechte und Immunitäten nur in dem vom Empfangsstaat zugelassenen Umfang zu. Der Empfangsstaat
+darf jedoch seine Hoheitsgewalt über diese Personen nur so ausüben, dass er die
+Mission bei der Wahrnehmung ihrer Aufgaben nicht ungebührlich behindert.
+12
+
+0.191.2
+
+Übereinkommen
+
 Art. 39
 
 Familienangehörige
@@ -670,14 +676,8 @@ Familienangehörige
 1. Familienangehörige von Vertretern des Entsendestaats in einer Sondermission
 und von Mitgliedern ihres diplomatischen Personals geniessen, falls sie solche Mitglieder einer Sondermission begleiten, die in den Artikeln 29-35 bezeichneten Vorrechte und Immunitäten, wenn sie weder Staatsangehörige des Empfangsstaats noch
 dort ständig ansässig sind.
-
-12
-
-0.191.2
-
-Übereinkommen
-
-2. Familienangehörige von Mitgliedern des Verwaltungs- und technischen Personals einer Sondermission geniessen, falls sie solche Mitglieder einer Sondermission
+2. Familienangehörige von Mitgliedern des Verwaltungs- und technischen Personals
+einer Sondermission geniessen, falls sie solche Mitglieder einer Sondermission
 begleiten, die in Artikel 36 bezeichneten Vorrechte und Immunitäten, wenn sie weder Staatsangehörige des Empfangsstaats noch dort ständig ansässig sind.
 Art. 40
 
@@ -711,17 +711,16 @@ Durchreise durch das Hoheitsgebiet eines dritten Staates
 1. Reist ein Vertreter des Entsendestaats in einer Sondermission oder ein Mitglied
 ihres diplomatischen Personals, um seine Amtstätigkeit aufzunehmen oder in den
 Entsendestaat zurückzukehren, durch das Hoheitsgebiet eines dritten Staates oder
-befindet er sich aus diesem Grund in dessen Hoheitsgebiet, so gewährt ihm der dritte
-Staat Unverletzlichkeit und alle sonstigen für seine sichere Durchreise oder Rückkehr erforderlichen Immunitäten. Das gleiche gilt, wenn Familienangehörige einer
-solchen Person, denen Vorrechte und Immunitäten zustehen, diese Person begleiten
-oder wenn sie getrennt von ihr reisen, um sich zu ihr zu begeben oder in ihren Heimatstaat zurückzukehren.
-
 13
 
 0.191.2
 
 Sondermissionen
 
+befindet er sich aus diesem Grund in dessen Hoheitsgebiet, so gewährt ihm der dritte
+Staat Unverletzlichkeit und alle sonstigen für seine sichere Durchreise oder Rückkehr erforderlichen Immunitäten. Das gleiche gilt, wenn Familienangehörige einer
+solchen Person, denen Vorrechte und Immunitäten zustehen, diese Person begleiten
+oder wenn sie getrennt von ihr reisen, um sich zu ihr zu begeben oder in ihren Heimatstaat zurückzukehren.
 2. Unter den Voraussetzungen des Absatzes 1 dürfen dritte Staaten auch die Reise
 von Mitgliedern des Verwaltungs- und technischen Personals und des Dienstpersonals einer Sondermission sowie ihrer Familienangehörigen durch ihr Hoheitsgebiet
 nicht behindern.
@@ -736,8 +735,8 @@ den Absätzen 1, 2 und 3 bezeichneten Personen nachzukommen, wenn er entweder
 im Sichtvermerksantrag oder durch Notifizierung im voraus von der Durchreise dieser Personen als Mitglieder einer Sondermission, als Familienangehörige oder als
 Kuriere unterrichtet wurde und keine Einwände erhoben hat.
 5. Die Verpflichtung dritter Staaten aus den Absätzen 1, 2 und 3 gelten gegenüber
-den in jenen Absätzen bezeichneten Personen sowie in bezug auf amtliche Mitteilungen und das Kuriergepäck einer Sondermission auch dann, wenn das Betreten
-des Hoheitsgebiets des dritten Staates auf höhere Gewalt zurückzuführen ist.
+den in jenen Absätzen bezeichneten Personen sowie in bezug auf amtliche Mitteilungen und das Kuriergepäck einer Sondermission auch dann, wenn das Betreten des
+Hoheitsgebiets des dritten Staates auf höhere Gewalt zurückzuführen ist.
 Art. 43
 
 Geltungsdauer der Vorrechte und Immunitäten
@@ -755,18 +754,18 @@ und zwar auch im Fall eines bewaffneten Konflikts. In bezug auf die von dem betr
 Handlungen bleibt jedoch die Immunität auch weiterhin bestehen.
 3. Stirbt ein Mitglied einer Sondermission, so geniessen seine Familienangehörigen
 die ihnen zustehenden Vorrechte und Immunitäten bis zum Ablauf einer zum Verlassen des Hoheitsgebiets des Empfangsstaats angemessenen Frist.
-Art. 44
-
-Vermögen eines Mitglieds einer Sondermission oder eines seiner
-Familienangehörigen im Todesfall
-
-1. Stirbt ein Mitglied einer Sondermission oder ein das Mitglied begleitender Familienangehöriger, so gestattet der Empfangsstaat, wenn der Verstorbene weder Staatsangehöriger des Empfangsstaats noch dort ständig ansässig war, die Fortschaffung
 14
 
 0.191.2
 
 Übereinkommen
 
+Art. 44
+
+Vermögen eines Mitglieds einer Sondermission oder eines seiner
+Familienangehörigen im Todesfall
+
+1. Stirbt ein Mitglied einer Sondermission oder ein das Mitglied begleitender Familienangehöriger, so gestattet der Empfangsstaat, wenn der Verstorbene weder Staatsangehöriger des Empfangsstaats noch dort ständig ansässig war, die Fortschaffung
 des beweglichen Vermögens des Verstorbenen mit Ausnahme von im Inland erworbenen Vermögensgegenständen, deren Ausfuhr im Zeitpunkt des Todesfalls verboten war.
 2. Von beweglichem Vermögen, das sich nur deshalb im Empfangsstaat befindet,
 weil sich der Verstorbene als Mitglied einer Sondermission oder als Familienangehöriger eines solchen in diesem Staat aufhielt, dürfen keine Erbschaftssteuern erhoben werden.
@@ -786,7 +785,13 @@ Folgen der Erledigung der Aufgaben einer Sondermission
 sind; dasselbe gilt für die Gegenstände und das Archiv der Sondermission. Der Entsendestaat schafft diese Gegenstände und das Archiv binnen angemessener Frist fort.
 2. Bei Nichtbestehen oder Abbruch der diplomatischen oder konsularischen Beziehungen zwischen dem Entsendestaat und dem Empfangsstaat und wenn die Aufgaben einer Sondermission erledigt sind, kann der Entsendestaat, auch im Fall eines
 bewaffneten Konflikts, die Obhut der Gegenstände und des Archivs der Sondermission einem dem Empfangsstaat genehmen dritten Staat übertragen.
+
+15
+
+0.191.2
 Art. 47
+
+Sondermissionen
 
 Beachtung der Gesetze und sonstigen Rechtsvorschriften
 des Empfangsstaats sowie Benutzung der Räumlichkeiten einer
@@ -800,13 +805,7 @@ sich nicht in dessen innere Angelegenheiten einzumischen.
 werden, die unvereinbar ist mit deren Aufgaben, wie sie in diesem Übereinkommen,
 in anderen Regeln des allgemeinen Völkerrechts oder in besonderen, zwischen dem
 Entsendestaat und dem Empfangsstaat in Kraft befindlichen Übereinkünften niedergelegt sind.
-15
-
-0.191.2
-
 Art. 48
-
-Sondermissionen
 
 Freiberufliche und gewerbliche Tätigkeit
 
@@ -840,6 +839,13 @@ Vertragsstaaten der Satzung des Internationalen Gerichtshofs und für jeden ande
 Staat, den die Generalversammlung der Vereinten Nationen einlädt, Vertragspartei
 des Übereinkommens zu werden, bis zum 31. Dezember 1970 am Sitz der Vereinten
 Nationen in New York zur Unterzeichnung auf.
+
+16
+
+0.191.2
+
+Übereinkommen
+
 Art. 51
 
 Ratifikation
@@ -856,13 +862,6 @@ Art. 53
 Inkrafttreten
 
 1. Dieses Übereinkommen tritt am dreissigsten Tag nach Hinterlegung der zweiundzwanzigsten Ratifikations- oder Beitrittsurkunde beim Generalsekretär der Vereinten Nationen in Kraft.
-
-16
-
-0.191.2
-
-Übereinkommen
-
 2. Für jeden Staat, der nach Hinterlegung der zweiundzwanzigsten Ratifikationsoder Beitrittsurkunde das Übereinkommen ratifiziert oder ihm beitritt, tritt es am
 dreissigsten Tag nach Hinterlegung seiner eigenen Ratifikations- oder Beitrittsurkunde in Kraft.
 Art. 54
@@ -898,12 +897,15 @@ befugt, dieses am 16. Dezember 1969 in New York zur Unterzeichnung aufgelegte
 
 Sondermissionen
 
-Geltungsbereich des Übereinkommens am 1. April 2001
+Geltungsbereich am 12. Oktober 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
 
 Argentinien
 Belarus
@@ -912,14 +914,17 @@ Bulgarien*
 Chile
 Estland
 Fidschi
+Georgien
 Guatemala
 Indonesien
 Iran
-Jugoslawien
+Kolumbien
 Korea (Nord-)
 Kroatien
 Kuba*
+Liberia
 Liechtenstein
+Litauen
 Mexiko
 Österreich
 Paraguay
@@ -927,9 +932,11 @@ Philippinen
 Polen
 Ruanda
 Schweiz
+Serbien und Montenegro
 Seychellen
 Slowakei
 Slowenien
+Spanien
 Tonga
 Tschechische Republik
 Tunesien
@@ -938,73 +945,67 @@ Uruguay
 Zypern
 
 13. Oktober
-28. August
-1. September
-14. Mai
-19. Oktober
-21. Oktober
-18. Oktober
-12. Februar
-4. Juni
-4. Juni
-12. März
-22. Mai
-12. Oktober
-9. Juni
-3. August
-31. Januar
-22. August
-19. September
-26. November
-22. März
-29. November
-3. November
-28. Dezember
-28. Mai
-6. Juli
-18. Januar
-22. Februar
-2. November
-27. August
-17. Dezember
-24. Januar
-
-* Vorbehalt siehe hiernach.
-
-18
-
-Inkrafttreten
-
 1972
+28. August
 1997 B
-1993 N
+1. September 1993 N
+14. Mai
 1987 B
+19. Oktober
 1979 B
+21. Oktober
 1991 B
+18. Oktober
 1972 B
+22. Juni
+2005 B
+12. Februar
 1988 B
+4. Juni
 1982 B
+5. Juni
 1975 B
-2001 N
+29. Oktober
+2004 B
+22. Mai
 1985 B
+12. Oktober
 1992 N
+9. Juni
 1976 B
+16. September 2005 B
+3. August
 1977
+5. August
+2004 B
+31. Januar
 1979 B
+22. August
 1978 B
-1975 B
-1976
+19. September 1975 B
+26. November 1976
+22. März
 1977 B
-1977 B
-1977
-1977 B
+29. November 1977 B
+3. November 1977
+12. März
+2001 N
+28. Dezember 1977 B
+28. Mai
 1993 N
+6. Juli
 1992 N
+31. Mai
+2001 B
+18. Januar
 1977 B
+22. Februar
 1993 N
-1971
+2. November 1971
+27. August
 1993 B
-1980 B
+17. Dezember 1980 B
+24. Januar
 1972
 
 21. Juni
@@ -1019,8 +1020,36 @@ Inkrafttreten
 20. November 1991
 21. Juni
 1985
+22. Juli
+2005
 13. März
 1988
+21. Juni
+1985
+21. Juni
+1985
+28. November 2004
+21. Juni
+1985
+8. Oktober
+1991
+21. Juni
+1985
+16. Oktober
+2005
+21. Juni
+1985
+4. September 2004
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
 21. Juni
 1985
 21. Juni
@@ -1029,32 +1058,12 @@ Inkrafttreten
 1992
 21. Juni
 1985
-8. Oktober
-1991
-21. Juni
-1985
-21. Juni
-1985
-21. Juni
-1985
-21. Juni
-1985
-21. Juni
-1985
-21. Juni
-1985
-21. Juni
-1985
-21. Juni
-1985
-21. Juni
-1985
-21. Juni
-1985
 1. Januar
 1993
 25. Juni
 1991
+30. Juni
+2001
 21. Juni
 1985
 1. Januar
@@ -1066,6 +1075,12 @@ Inkrafttreten
 1985
 21. Juni
 1985
+
+*
+
+18
+
+Vorbehalte siehe hiernach
 
 Übereinkommen
 
@@ -1080,8 +1095,9 @@ die Festlegung des Bestandes der Sondermission durch einen Vertrag zwischen dem
 Entsendestaat und dem Empfangsstaat zu regeln ist.
 Vorbehalt zu Artikel 25:
 Die Volksrepublik Bulgarien erkennt die Bestimmungen von Artikel 25 Absatz 1
-des Übereinkommens, nach welchen die Vertreter des Empfangsstaates die Räumlichkeiten, in denen die Sondermission sich niedergelassen hat, im Falle eines Feuers oder eines anderen Unglücks ohne ausdrückliche Zustimmung des Leiters der
-Sondermission oder gegebenenfalls des Leiters der ständigen Mission betreten dürfen, nicht an.
+des Übereinkommens, nach welchen die Vertreter des Empfangsstaates die Räumlichkeiten, in denen die Sondermission sich niedergelassen hat, im Falle eines Feuers
+oder eines anderen Unglücks ohne ausdrückliche Zustimmung des Leiters der Sondermission oder gegebenenfalls des Leiters der ständigen Mission betreten dürfen,
+nicht an.
 Kuba
 Die Revolutionsregierung der Republik Kuba bringt ausdrücklich einen Vorbehalt
 zum Artikel 25 Absatz 1 dritter Satz an und bestreitet deshalb, dass in den von diesem Absatz erfassten Fällen oder in irgendeinem anderen Fall die Zustimmung des

@@ -4,46 +4,63 @@ sr: "0.191.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260"
 title: "Convention du 8 décembre 1969 sur les missions spéciales"
 lang: "fr"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1260_1260_1260-20010401-fr-pdf-a.pdf"
+version: "2005-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260/20051012/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1260_1260_1260-20051012-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-Convention sur les missions spéciales
-
 0.191.2
 
+Convention sur les missions spéciales
 Conclue à New York le 8 décembre 1969
 Approuvée par l’Assemblée fédérale le 25 mars 19771
 Instrument de ratification déposé par la Suisse le 3 novembre 1977
 Entrée en vigueur pour la Suisse le 21 juin 1985
 
-(Etat le 10 avril 2001)
+(Etat le 8 novembre 2005)
 
 Les Etats Parties à la présente Convention,
-Rappelant qu’en tout temps un traitement particulier a été accordé aux missions spéciales,
-Conscients des buts et des principes de la Charte des Nations Unies concernant
+Rappelant qu’en tout temps un traitement particulier a été accordé aux missions
+spéciales,
+Conscients des buts et des principes de la Charte des Nations Unies2 concernant
 l’égalité souveraine des Etats, le maintien de la paix et de la sécurité internationales
 et le développement des relations amicales de la coopération entre les Etats,
 Rappelant que l’importance de la question des missions spéciales a été reconnue au
 cours de la Conférence des Nations Unies sur les relations et immunités diplomatiques ainsi que dans la résolution I adoptée par cette Conférence le 10 avril 1961,
-Considérant que la Conférence des Nations Unies sur les relations et immunités diplomatiques a adopté la Convention de Vienne sur les relations diplomatiques, qui a
-été ouverte à la signature le 18 avril 19612,
+Considérant que la Conférence des Nations Unies sur les relations et immunités
+diplomatiques a adopté la Convention de Vienne sur les relations diplomatiques, qui
+a été ouverte à la signature le 18 avril 19613,
 Considérant que la Conférence des Nations Unies sur les relations consulaires a
 adopté la Convention de Vienne sur les relations consulaires, qui a été ouverte à la
-signature le 24 avril 19633,
+signature le 24 avril 19634,
 Persuadés qu’une convention internationale sur les missions spéciales compléterait
 ces deux Conventions et contribuerait à favoriser les relations d’amitié entre les
 pays, quels que soient leurs régimes constitutionnels et sociaux,
 Convaincus que le but des privilèges et immunités concernant les missions spéciales
 est non pas d’avantager des individus mais d’assurer l’accomplissement efficace des
 fonctions de celles-ci en tant que missions ayant un caractère représentatif de l’Etat,
-Affirmant que les règles du droit international coutumier continuent à régir les questions qui n’ont pas été réglées par les dispositions de la présente Convention,
+Affirmant que les règles du droit international coutumier continuent à régir les
+questions qui n’ont pas été réglées par les dispositions de la présente Convention,
 Sont convenus de ce qui suit:
 
+RO 1985 1260; FF 1976 III 309
+1
+Art. 1 al. 1 let. a de l’AF du 25 mars 1977 (RO 1985 1259)
+2
+RS 0.120
+3
+RS 0.191.01
+4
+RS 0.191.02
+
+1
+
+0.191.2
 Art. 1
+
+Missions spéciales
 
 Terminologie
 
@@ -52,26 +69,12 @@ a)
 
 l’expression «mission spéciale» s’entend d’une mission temporaire, ayant un
 caractère représentatif de l’Etat, envoyée par un Etat auprès d’un autre Etat
-
-RO 1985 1260; FF 1976 III 309
-1
-Art. 1er al. 1 let a, de l’AF du 25 mars 1977 (RO 1985 1259)
-2
-RS 0.191.01
-3
-RS 0.191.02
-
-1
-
-0.191.2
-
-Missions spéciales
-
 avec le consentement de ce dernier pour traiter avec lui de questions déterminées ou pour accomplir auprès de lui une tâche déterminée;
+
 b)
 
 L’expression «mission diplomatique permanente» s’entend d’une mission
-diplomatique au sens de la Convention de Vienne sur les relations diplomatiques4;
+diplomatique au sens de la Convention de Vienne sur les relations diplomatiques;
 
 c)
 
@@ -132,12 +135,7 @@ Fonctions d’une mission spéciale
 
 Les fonctions d’une mission spéciale sont déterminées par le consentement mutuel
 de l’Etat d’envoi et de l’Etat de réception.
-
-4
-
 2
-
-RS 0.191.01
 
 0.191.2
 
@@ -148,7 +146,8 @@ Art. 4
 Envoi de la même mission spéciale auprès de deux ou plusieurs Etats
 
 Un Etat qui désire envoyer la même mission spéciale auprès de deux ou plusieurs
-Etats en informe chacun des Etats de réception lorsqu’il cherche à obtenir son consentement.
+Etats en informe chacun des Etats de réception lorsqu’il cherche à obtenir son
+consentement.
 Art. 5
 
 Envoi d’une mission spéciale commune par deux ou plusieurs Etats
@@ -189,7 +188,8 @@ Composition de la mission spéciale
 
 1. La mission spéciale est constituée par un ou plusieurs représentants de l’Etat
 d’envoi parmi lesquels celui-ci peut désigner un chef. Elle peut comprendre en outre
-un personnel diplomatique, un personnel administratif et technique, ainsi qu’un personnel de service.
+un personnel diplomatique, un personnel administratif et technique, ainsi qu’un
+personnel de service.
 2. Lorsque des membres d’une mission diplomatique permanente ou d’un poste
 consulaire dans l’Etat de réception sont inclus dans une mission spéciale, ils conservent leurs privilèges et immunités en tant que membres de la mission diplomatique
 permanente ou du poste consulaire, en plus des privilèges et immunités accordés par
@@ -198,7 +198,6 @@ la présente Convention.
 3
 
 0.191.2
-
 Art. 10
 
 Missions spéciales
@@ -206,10 +205,11 @@ Missions spéciales
 Nationalité des membres de la mission spéciale
 
 1. Les représentants de l’Etat d’envoi dans la mission spéciale et les membres du
-personnel diplomatique de celle-ci auront en principe la nationalité de l’Etat
-d’envoi.
-2. Les ressortissants de l’Etat de réception ne peuvent faire partie de la mission spéciale qu’avec le consentement de cet Etat, qui peut en tout temps le retirer.
-3. L’Etat de réception peut se réserver le droit prévu au paragraphe 2 du présent article en ce qui concerne les ressortissants d’un Etat tiers qui ne sont pas également
+personnel diplomatique de celle-ci auront en principe la nationalité de l’Etat d’envoi.
+2. Les ressortissants de l’Etat de réception ne peuvent faire partie de la mission
+spéciale qu’avec le consentement de cet Etat, qui peut en tout temps le retirer.
+3. L’Etat de réception peut se réserver le droit prévu au paragraphe 2 du présent
+article en ce qui concerne les ressortissants d’un Etat tiers qui ne sont pas également
 ressortissants de l’Etat d’envoi.
 Art. 11
 
@@ -247,24 +247,28 @@ privés qui jouissent de l’inviolabilité conformément aux articles 30, 36 et
 ainsi que tous autres renseignements qui seraient nécessaires pour identifier
 ces locaux et ces logements.
 
-2. Sauf impossibilité, l’arrivée et le départ définitif doivent faire l’objet d’une notification préalable.
+2. Sauf impossibilité, l’arrivée et le départ définitif doivent faire l’objet d’une
+notification préalable.
 Art. 12
 
 Personne déclarée non grata ou non acceptable
 
-1. L’Etat de réception peut, à tout moment et sans avoir à motiver sa décision, informer l’Etat d’envoi que tout représentant de l’Etat d’envoi dans la mission spéciale ou tout membre du personnel diplomatique de celle-ci est persona non grata
-ou que tout autre membre du personnel de la mission n’est pas acceptable. L’Etat
-d’envoi rappellera alors la personne en cause ou mettra fin à ses fonctions auprès de
-la mission spéciale, selon le cas. Une personne peut être déclarée non grata ou non
-acceptable avant d’arriver sur le territoire de l’Etat de réception.
-2. Si l’Etat d’envoi refuse d’exécuter, ou n’exécute pas dans un délai raisonnable,
-les obligations qui lui incombent en vertu de paragraphe 1 du présent article, l’Etat
+1. L’Etat de réception peut, à tout moment et sans avoir à motiver sa décision,
+informer l’Etat d’envoi que tout représentant de l’Etat d’envoi dans la mission
+spéciale ou tout membre du personnel diplomatique de celle-ci est persona non
+grata ou que tout autre membre du personnel de la mission n’est pas acceptable.
+L’Etat d’envoi rappellera alors la personne en cause ou mettra fin à ses fonctions
+auprès de la mission spéciale, selon le cas. Une personne peut être déclarée non grata
+ou non acceptable avant d’arriver sur le territoire de l’Etat de réception.
+
 4
 
 0.191.2
 
 Convention
 
+2. Si l’Etat d’envoi refuse d’exécuter, ou n’exécute pas dans un délai raisonnable,
+les obligations qui lui incombent en vertu de paragraphe 1 du présent article, l’Etat
 de réception peut refuser de reconnaître à la personne en cause la qualité de membre
 de la mission spéciale.
 Art. 13
@@ -272,8 +276,8 @@ Art. 13
 Commencement des fonctions d’une mission spéciale
 
 1. Les fonctions d’une mission spéciale commencent dès l’entrée en contact officiel
-de la mission avec le ministère des affaires étrangères ou tel autre organe de l’Etat de
-réception dont il aura été convenu.
+de la mission avec le ministère des affaires étrangères ou tel autre organe de l’Etat
+de réception dont il aura été convenu.
 2. Le commencement des fonctions d’une mission spéciale ne dépend pas d’une
 présentation de celle-ci par la mission diplomatique permanente de l’Etat d’envoi ni
 de la remise de lettres de créance ou de pleins pouvoirs.
@@ -288,7 +292,8 @@ de réception adresse les communications concernant la mission spéciale au chef
 la mission ou, à défaut de chef, au représentant visé ci-dessus, soit directement, soit
 par l’intermédiaire de la mission diplomatique permanente.
 2. Toutefois, un membre de la mission spéciale peut être autorisé par l’Etat d’envoi,
-par le chef de la mission spéciale ou, à défaut de chef, par le représentant visé au paragraphe 1 du présent article, soit à suppléer le chef de la mission spéciale ou ledit
+par le chef de la mission spéciale ou, à défaut de chef, par le représentant visé au
+paragraphe 1 du présent article, soit à suppléer le chef de la mission spéciale ou ledit
 représentant, soit à accomplir des actes déterminés au nom de la mission.
 Art. 15
 
@@ -307,15 +312,14 @@ l’Etat de réception ou d’un Etat tiers, la préséance entre ces missions e
 sauf accord particulier, selon l’ordre alphabétique du nom des Etats employé par le
 protocole de l’Etat sur le territoire duquel elles se réunissent.
 2. La préséance entre deux ou plusieurs missions spéciales qui se rencontrent pour
-une cérémonie ou pour une occasion solennelle est réglée selon le protocole en vigueur dans l’Etat de réception.
+une cérémonie ou pour une occasion solennelle est réglée selon le protocole en
+vigueur dans l’Etat de réception.
 3. L’ordre de préséance des membres d’une même mission spéciale est celui qui est
 notifié à l’Etat de réception ou à l’Etat tiers sur le territoire duquel deux ou plusieurs
 missions spéciales se réunissent.
-
 5
 
 0.191.2
-
 Art. 17
 
 Missions spéciales
@@ -327,13 +331,15 @@ commun accord entre les Etats intéressés.
 2. A défaut d’accord, la mission spéciale a son siège dans la localité où se trouve le
 ministère des affaires étrangères de l’Etat de réception.
 3. Si la mission spéciale accomplit ses fonctions dans des localités différentes, les
-Etats intéressés peuvent convenir qu’elle aura plusieurs sièges entre lesquels ils peuvent choisir un siège principal.
+Etats intéressés peuvent convenir qu’elle aura plusieurs sièges entre lesquels ils
+peuvent choisir un siège principal.
 Art. 18
 
 Réunion de missions spéciales sur le territoire d’un Etat tiers
 
-1. Des missions spéciales de deux ou plusieurs Etats ne peuvent se réunir sur le territoire d’un Etat tiers qu’après avoir obtenu le consentement exprès de celui-ci, qui
-garde le droit de le retirer.
+1. Des missions spéciales de deux ou plusieurs Etats ne peuvent se réunir sur le
+territoire d’un Etat tiers qu’après avoir obtenu le consentement exprès de celui-ci,
+qui garde le droit de le retirer.
 2. En donnant son consentement, l’Etat tiers peut poser des conditions que les Etats
 d’envoi doivent observer.
 3. L’Etat tiers assume à l’égard des Etats d’envoi les droits et obligations d’un Etat
@@ -367,8 +373,7 @@ l’expiration de la durée assignée à la mission spéciale, sauf prorogation 
 
 d)
 
-la notification par l’Etat d’envoi qu’il met fin à la mission spéciale ou la
-rappelle;
+la notification par l’Etat d’envoi qu’il met fin à la mission spéciale ou la rappelle;
 
 e)
 
@@ -405,7 +410,9 @@ Art. 23
 
 Locaux et logements
 
-L’Etat de réception aide la mission spéciale, si elle le demande, à se procurer les locaux qui lui sont nécessaires et à obtenir des logements convenables pour ses membres.
+L’Etat de réception aide la mission spéciale, si elle le demande, à se procurer les
+locaux qui lui sont nécessaires et à obtenir des logements convenables pour ses
+membres.
 Art. 24
 
 Exemption fiscale des locaux de la mission spéciale
@@ -416,13 +423,14 @@ le compte de celle-ci sont exempts de tous impôts et taxes nationaux, régionau
 communaux, au titre des locaux occupés par la mission spéciale, pourvu qu’il ne
 s’agisse pas d’impôts ou taxes perçus en rémunération de services particuliers rendus.
 2. L’exemption fiscale prévue dans le présent article ne s’applique pas à ces impôts
-et taxes lorsque, d’après la législation de l’Etat de réception, ils sont à la charge de
-la personne qui traite avec l’Etat d’envoi ou avec un membre de la mission spéciale.
+et taxes lorsque, d’après la législation de l’Etat de réception, ils sont à la charge de la
+personne qui traite avec l’Etat d’envoi ou avec un membre de la mission spéciale.
 Art. 25
 
 Inviolabilité des locaux
 
-1. Les locaux où la mission spéciale est installée conformément à la présente Convention sont inviolables. Il n’est pas permis aux agents de l’Etat de réception d’y
+1. Les locaux où la mission spéciale est installée conformément à la présente
+Convention sont inviolables. Il n’est pas permis aux agents de l’Etat de réception d’y
 pénétrer, sauf avec le consentement du chef de la mission spéciale ou, le cas échéant,
 du chef de la mission diplomatique permanente de l’Etat d’envoi accrédité auprès de
 l’Etat de réception. Ce consentement peut être présumé acquis en cas d’incendie ou
@@ -453,20 +461,26 @@ Liberté de mouvement
 Sous réserve de ses lois et règlements relatifs aux zones dont l’accès est interdit ou
 réglementé pour des raisons de sécurité nationale, l’Etat de réception assure à tous
 les membres de la mission spéciale la liberté de déplacement et de circulation sur
-son territoire dans la mesure nécessaire à l’accomplissement des fonctions de la mission spéciale.
+son territoire dans la mesure nécessaire à l’accomplissement des fonctions de la
+mission spéciale.
 Art. 28
 
 Liberté de communication
 
-1. L’Etat de réception permet et protège la libre communication de la mission spéciale pour toutes fins officielles. En communiquant avec le gouvernement de l’Etat
-d’envoi, ainsi qu’avec ses missions diplomatiques, ses postes consulaires et ses autres missions spéciales, ou avec des sections de la même mission, où qu’ils se trouvent, la mission spéciale peut employer tous les moyens de communication appropriés, y compris des courriers et des messages en code ou en chiffre. Toutefois, la
-mission spéciale ne peut installer et utiliser un poste émetteur de radio qu’avec
+1. L’Etat de réception permet et protège la libre communication de la mission
+spéciale pour toutes fins officielles. En communiquant avec le gouvernement de
+l’Etat d’envoi, ainsi qu’avec ses missions diplomatiques, ses postes consulaires et
+ses autres missions spéciales, ou avec des sections de la même mission, où qu’ils se
+trouvent, la mission spéciale peut employer tous les moyens de communication
+appropriés, y compris des courriers et des messages en code ou en chiffre. Toutefois,
+la mission spéciale ne peut installer et utiliser un poste émetteur de radio qu’avec
 l’assentiment de l’Etat de réception.
 2. La correspondance officielle de la mission spéciale est inviolable. L’expression
 «correspondance officielle» s’entend de toute la correspondance relative à la mission
 spéciale et à ses fonctions.
 3. Lorsqu’il lui est possible de le faire dans la pratique, la mission spéciale utilise
-les moyens de communication, y compris la valise et le courrier, de la mission diplomatique permanente de l’Etat d’envoi.
+les moyens de communication, y compris la valise et le courrier, de la mission
+diplomatique permanente de l’Etat d’envoi.
 4. La valise de la mission spéciale ne doit être ni ouverte ni retenue.
 5. Les colis constituant la valise de la mission spéciale doivent porter des marques
 extérieures visibles de leur caractère et ne peuvent contenir que des documents ou
@@ -476,7 +490,8 @@ attestant sa qualité et précisant le nombre de colis constituant la valise, es
 l’exercice de ses fonctions, protégé par l’Etat de réception. Il jouit de l’inviolabilité
 de sa personne et ne peut être soumis à aucune forme d’arrestation ou de détention.
 7. L’Etat d’envoi ou la mission spéciale peut nommer des courriers ad hoc de la
-mission spéciale. Dans ce cas, les dispositions du paragraphe 6 du présent article seront également applicables, sous réserve que les immunités qui y sont mentionnées
+mission spéciale. Dans ce cas, les dispositions du paragraphe 6 du présent article
+seront également applicables, sous réserve que les immunités qui y sont mentionnées
 
 8
 
@@ -484,7 +499,8 @@ mission spéciale. Dans ce cas, les dispositions du paragraphe 6 du présent art
 
 Convention
 
-cesseront de s’appliquer dès que le courrier ad hoc aura remis au destinataire la valise de la mission spéciale, dont il a la charge.
+cesseront de s’appliquer dès que le courrier ad hoc aura remis au destinataire la
+valise de la mission spéciale, dont il a la charge.
 8. La valise de la mission spéciale peut être confiée au commandant d’un navire ou
 d’un aéronef commercial qui doivent arriver à un point d’entrée autorisé. Ce commandant doit être porteur d’un document officiel indiquant le nombre de colis constituant la valise, mais il n’est pas considéré comme un courrier de la mission spéciale. A la suite d’un arrangement avec les autorités compétentes, la mission spéciale
 peut envoyer un de ses membres prendre, directement et librement, possession de la
@@ -536,7 +552,6 @@ d)
 
 d’une action en réparation pour dommage résultant d’un accident occasionné
 par un véhicule utilisé en dehors des fonctions officielles de la personne intéressée.
-
 9
 
 0.191.2
@@ -576,28 +591,33 @@ en vigueur dans l’Etat d’envoi ou dans un Etat tiers.
 
 3. Les représentants de l’Etat d’envoi dans la mission spéciale et les membres du
 personnel diplomatique de celle-ci qui ont à leur service des personnes auxquelles
-l’exemption prévue au paragraphe 2 du présent article ne s’applique pas doivent observer les obligations que les dispositions de sécurité sociale de l’Etat de réception
+l’exemption prévue au paragraphe 2 du présent article ne s’applique pas doivent
+observer les obligations que les dispositions de sécurité sociale de l’Etat de réception
 imposent à l’employeur.
-4. L’exemption prévue aux paragraphes 1 et 2 du présent article n’exclut pas la participation volontaire au régime de sécurité sociale de l’Etat de réception, pour autant
-qu’elle est admise par cet Etat.
-5. Les dispositions du présent article’ n’affectent pas les accords bilatéraux ou multilatéraux relatifs à la sécurité sociale qui ont été conclus antérieurement et elles
+4. L’exemption prévue aux paragraphes 1 et 2 du présent article n’exclut pas la
+participation volontaire au régime de sécurité sociale de l’Etat de réception, pour
+autant qu’elle est admise par cet Etat.
+5. Les dispositions du présent article’ n’affectent pas les accords bilatéraux ou
+multilatéraux relatifs à la sécurité sociale qui ont été conclus antérieurement et elles
 n’empêchent pas la conclusion ultérieure de tels accords.
 Art. 33
 
 Exemption des impôts et taxes
 
-Les représentants de l’Etat d’envoi dans la mission spéciale et les membres du personnel diplomatique de celle-ci sont exempts de tous impôts et taxes, personnels ou
-réels, nationaux, régionaux ou communaux, à l’exception:
-a)
+Les représentants de l’Etat d’envoi dans la mission spéciale et les membres du
+personnel diplomatique de celle-ci sont exempts de tous impôts et taxes, personnels
+ou réels, nationaux, régionaux ou communaux, à l’exception:
 
 10
-
-des impôts indirects d’une nature telle qu’ils sont normalement incorporés
-dans le prix des marchandises ou des services;
 
 0.191.2
 
 Convention
+
+a)
+
+des impôts indirects d’une nature telle qu’ils sont normalement incorporés
+dans le prix des marchandises ou des services;
 
 b)
 
@@ -632,7 +652,8 @@ Exemption douanière
 
 1. Dans les limites des dispositions législatives et réglementaires qu’il peut adopter,
 l’Etat de réception autorise l’entrée et accorde l’exemption de droits de douane,
-taxes et redevances connexes autres que frais d’entreposage, de transport et frais afférents à des services analogues, en ce qui concerne:
+taxes et redevances connexes autres que frais d’entreposage, de transport et frais
+afférents à des services analogues, en ce qui concerne:
 a)
 
 les objets destinés à l’usage officiel de la mission spéciale;
@@ -643,25 +664,25 @@ les objets destinés à l’usage personnel des représentants de l’Etat d’e
 dans la mission spéciale et des membres du personnel diplomatique de celleci.
 
 2. Les représentants de l’Etat d’envoi dans la mission spéciale et les membres du
-personnel diplomatique de celle-ci sont exempts de l’inspection de leur bagage personnel, à moins qu’il n’existe des motifs sérieux de croire qu’il contient des objets
-ne bénéficiant pas des exemptions mentionnées au paragraphe 1 du présent article,
-ou des objets dont l’importation ou l’exportation est interdite par la législation ou
-soumise aux règlements de quarantaine de l’Etat de réception. En pareil cas,
-l’inspection ne doit se faire qu’en présence de la personne intéressée ou de son représentant autorisé.
+personnel diplomatique de celle-ci sont exempts de l’inspection de leur bagage
+personnel, à moins qu’il n’existe des motifs sérieux de croire qu’il contient des
+objets ne bénéficiant pas des exemptions mentionnées au paragraphe 1 du présent
+article, ou des objets dont l’importation ou l’exportation est interdite par la législation ou soumise aux règlements de quarantaine de l’Etat de réception. En pareil cas,
+l’inspection ne doit se faire qu’en présence de la personne intéressée ou de son
+représentant autorisé.
+
+11
+
+0.191.2
 Art. 36
+
+Missions spéciales
 
 Personnel administratif et technique
 
 Les membres du personnel administratif et technique de la mission spéciale bénéficient des privilèges et immunités mentionnés dans les articles 29 à 34, sauf que
 l’immunité de la juridiction civile et administrative de l’Etat de réception mentionnée au paragraphe 2 de l’article 31 ne s’applique pas aux actes accomplis en dehors
 de l’exercice de leurs fonctions. Ils bénéficient aussi des privilèges mentionnés au
-
-11
-
-0.191.2
-
-Missions spéciales
-
 paragraphe 1 de l’article 35 pour ce qui est des objets importés lors de leur première
 entrée dans le territoire de l’Etat de réception.
 Art. 37
@@ -687,7 +708,8 @@ Art. 39
 Membres de la famille
 
 1. Les membres des familles des représentants de l’Etat d’envoi dans la mission
-spéciale et des membres du personnel diplomatique de celle-ci bénéficient des privilèges et immunités mentionnés dans les articles 29 à 35 s’ils accompagnent ces
+spéciale et des membres du personnel diplomatique de celle-ci bénéficient des
+privilèges et immunités mentionnés dans les articles 29 à 35 s’ils accompagnent ces
 membres de la mission spéciale et pourvu qu’ils ne soient pas ressortissants de l’Etat
 de réception ou n’y aient pas leur résidence permanente.
 2. Les membres des familles des membres du personnel administratif et technique
@@ -704,18 +726,20 @@ ayant leur résidence permanente dans l’Etat de réception
 l’Etat de réception, les représentants de l’Etat d’envoi dans la mission spéciale et les
 membres du personnel diplomatique de celle-ci qui sont ressortissants de l’Etat de
 réception ou y ont leur résidence permanente ne bénéficient que de l’immunité de
-juridiction et de l’inviolabilité pour les actes officiels accomplis dans l’exercice de
-leurs fonctions.
-2. Les autres membres de la mission spéciale et les personnes au service privé qui
-sont ressortissants de l’Etat de réception ou y ont leur résidence permanente ne bénéficient de privilèges et immunités que dans la mesure où cet Etat les leur reconnaît. Toutefois, l’Etat de réception doit exercer sa juridiction sur ces personnes de
-façon à ne pas entraver d’une manière excessive l’accomplissement des fonctions de
-la mission spéciale.
+
 12
 
 0.191.2
 
 Convention
 
+juridiction et de l’inviolabilité pour les actes officiels accomplis dans l’exercice de
+leurs fonctions.
+2. Les autres membres de la mission spéciale et les personnes au service privé qui
+sont ressortissants de l’Etat de réception ou y ont leur résidence permanente ne
+bénéficient de privilèges et immunités que dans la mesure où cet Etat les leur reconnaît. Toutefois, l’Etat de réception doit exercer sa juridiction sur ces personnes de
+façon à ne pas entraver d’une manière excessive l’accomplissement des fonctions de
+la mission spéciale.
 Art. 41
 
 Renonciation à l’immunité
@@ -724,7 +748,8 @@ Renonciation à l’immunité
 dans la mission spéciale, des membres du personnel diplomatique de celle-ci et des
 autres personnes qui bénéficient de l’immunité en vertu des articles 36 à 40.
 2. La renonciation doit toujours être expresse.
-3. Si l’une des personnes visées au paragraphe 1 du présent article engage une procédure, elle n’est plus recevable à invoquer l’immunité de juridiction à l’égard de
+3. Si l’une des personnes visées au paragraphe 1 du présent article engage une
+procédure, elle n’est plus recevable à invoquer l’immunité de juridiction à l’égard de
 toute demande reconventionnelle directement liée à la demande principale.
 4. La renonciation à l’immunité de juridiction pour une action civile ou administrative n’est pas censée impliquer la renonciation à l’immunité quant aux mesures
 d’exécution du jugement, pour lesquelles une renonciation distincte est nécessaire.
@@ -740,36 +765,45 @@ permettre son passage ou son retour. Il fait de même pour les membres de la fam
 bénéficiant des privilèges et immunités qui accompagnent la personne visée dans le
 présent paragraphe, qu’ils voyagent avec elle ou qu’ils voyagent séparément pour la
 rejoindre ou pour rentrer dans leur pays.
-2. Dans des conditions similaires à celles qui sont prévues au paragraphe 1 du présent- article, les Etats tiers ne doivent pas entraver le passage sur leur territoire des
-membres du personnel administratif et technique ou de service de la mission spéciale et des membres de leur famille.
-3. Les Etats tiers accordent à la correspondance et aux autres communications officielles en transit, y compris les messages en code ou en chiffre, la même liberté et
-protection que l’Etat de réception est tenu d’accorder en vertu de la présente Convention. Sous réserve des dispositions du paragraphe 4 du présent article, ils accordent aux courriers et aux valises de la mission spéciale en transit la même inviolabilité et la même protection que l’Etat de réception est tenu d’accorder en vertu de la
-présente Convention.
-4. L’Etat tiers n’est tenu de respecter ses obligations à l’égard des personnes mentionnées dans les paragraphes 1, 2 et 3 du présent article que s’il a été informé
-d’avance, soit par la demande de visa, soit par une notification, du transit de ces personnes en tant que membres de la mission spéciale, membres de leur famille ou
-courriers, et ne s’y est pas opposé.
-5. Les obligations des Etats tiers en vertu des paragraphes 1, 2 et 3 du présent article s’appliquent également à l’égard des personnes respectivement mentionnées dans
-ces paragraphes, ainsi qu’à l’égard des communications officielles de la mission
-spéciale et des valises de celle-ci, lorsque l’utilisation du territoire de l’Etat tiers est
-due à la force majeure.
+2. Dans des conditions similaires à celles qui sont prévues au paragraphe 1 du
+présent- article, les Etats tiers ne doivent pas entraver le passage sur leur territoire
+des membres du personnel administratif et technique ou de service de la mission
+spéciale et des membres de leur famille.
+3. Les Etats tiers accordent à la correspondance et aux autres communications
+officielles en transit, y compris les messages en code ou en chiffre, la même liberté
+et protection que l’Etat de réception est tenu d’accorder en vertu de la présente
+Convention. Sous réserve des dispositions du paragraphe 4 du présent article, ils
+accordent aux courriers et aux valises de la mission spéciale en transit la même
+inviolabilité et la même protection que l’Etat de réception est tenu d’accorder en
+vertu de la présente Convention.
 
 13
 
 0.191.2
 
-Art. 43
-
 Missions spéciales
+
+4. L’Etat tiers n’est tenu de respecter ses obligations à l’égard des personnes mentionnées dans les paragraphes 1, 2 et 3 du présent article que s’il a été informé
+d’avance, soit par la demande de visa, soit par une notification, du transit de ces
+personnes en tant que membres de la mission spéciale, membres de leur famille ou
+courriers, et ne s’y est pas opposé.
+5. Les obligations des Etats tiers en vertu des paragraphes 1, 2 et 3 du présent article
+s’appliquent également à l’égard des personnes respectivement mentionnées dans
+ces paragraphes, ainsi qu’à l’égard des communications officielles de la mission
+spéciale et des valises de celle-ci, lorsque l’utilisation du territoire de l’Etat tiers est
+due à la force majeure.
+Art. 43
 
 Durée des privilèges et immunités
 
 1. Tout membre de la mission spéciale bénéficie des privilèges et immunités auxquels il a droit dès qu’il entre sur le territoire de réception pour exercer ses fonctions
 dans la mission spéciale ou, s’il se trouve déjà sur ce territoire, dès que sa nomination a été notifiée au ministère des affaires étrangères ou à tel autre organe de l’Etat
 de réception dont il aura été convenu.
-2. Lorsque les fonctions d’un membre de la mission spéciale prennent fin, ses privilèges et immunités cessent normalement au moment où il quitte le territoire de
+2. Lorsque les fonctions d’un membre de la mission spéciale prennent fin, ses
+privilèges et immunités cessent normalement au moment où il quitte le territoire de
 l’Etat de réception, ou à l’expiration d’un délai raisonnable qui lui aura été accordé à
-cette fin, mais ils subsistent jusqu’à ce moment, même en cas de conflit armé. Toutefois, l’immunité subsiste en ce qui concerne les actes accomplis par ce membre
-dans l’exercice de ses fonctions.
+cette fin, mais ils subsistent jusqu’à ce moment, même en cas de conflit armé. Toutefois, l’immunité subsiste en ce qui concerne les actes accomplis par ce membre dans
+l’exercice de ses fonctions.
 3. En cas de décès d’un membre de la mission spéciale, les membres de sa famille
 continuent de jouir des privilèges et immunités dont ils bénéficient, jusqu’à
 l’expiration d’un délai raisonnable leur permettant de quitter le territoire de l’Etat de
@@ -779,35 +813,39 @@ Art. 44
 Biens d’un membre de la mission spéciale
 ou d’un membre de sa famille en cas de décès
 
-1. En cas de décès d’un membre de la mission spéciale ou d’un membre de sa famille qui l’accompagnait, si le défunt n’était pas ressortissant de l’Etat de réception
-ou n’y avait pas sa résidence permanente, l’Etat de réception permet le retrait des
-biens meubles du défunt, à l’exception de ceux qui auraient été acquis dans le pays
-et qui feraient l’objet d’une prohibition d’exportation au moment du décès.
+1. En cas de décès d’un membre de la mission spéciale ou d’un membre de sa
+famille qui l’accompagnait, si le défunt n’était pas ressortissant de l’Etat de réception ou n’y avait pas sa résidence permanente, l’Etat de réception permet le retrait
+des biens meubles du défunt, à l’exception de ceux qui auraient été acquis dans le
+pays et qui feraient l’objet d’une prohibition d’exportation au moment du décès.
 2. Il ne sera pas prélevé de droits de succession sur les biens meubles qui se trouvent dans l’Etat de réception uniquement à cause de la présence dans cet Etat du
 défunt en tant que membre de la mission spéciale ou de la famille d’un membre de la
 mission.
-Art. 45
 
-Facilités pour le départ du territoire de l’Etat de réception
-et pour le retrait des archives de la mission spéciale
-
-1. L’Etat de réception doit, même en cas de conflit armé, accorder des facilités pour
-permettre aux personnes bénéficiant des privilèges et immunités, autres que les ressortissants de l’Etat de réception, ainsi qu’aux membres de la famille de ces personnes, quelle que soit leur nationalité, de quitter son territoire dans les meilleurs délais.
-Il doit en particulier, si besoin est, mettre à leur disposition les moyens de transport
-nécessaires pour eux-mêmes et pour leurs biens.
-2. L’Etat de réception doit accorder à l’Etat d’envoi des facilités pour retirer du territoire de l’Etat de réception les archives de la mission spéciale.
-Art. 46
-
-Conséquences de la fin des fonctions de la mission spéciale
-
-1. Lorsque les fonctions d’une mission spéciale prennent fin, l’Etat de réception
-doit respecter et protéger les locaux de la mission spéciale tant qu’ils sont affectés à
 14
 
 0.191.2
 
 Convention
 
+Art. 45
+
+Facilités pour le départ du territoire de l’Etat de réception
+et pour le retrait des archives de la mission spéciale
+
+1. L’Etat de réception doit, même en cas de conflit armé, accorder des facilités pour
+permettre aux personnes bénéficiant des privilèges et immunités, autres que les
+ressortissants de l’Etat de réception, ainsi qu’aux membres de la famille de ces
+personnes, quelle que soit leur nationalité, de quitter son territoire dans les meilleurs
+délais. Il doit en particulier, si besoin est, mettre à leur disposition les moyens de
+transport nécessaires pour eux-mêmes et pour leurs biens.
+2. L’Etat de réception doit accorder à l’Etat d’envoi des facilités pour retirer du
+territoire de l’Etat de réception les archives de la mission spéciale.
+Art. 46
+
+Conséquences de la fin des fonctions de la mission spéciale
+
+1. Lorsque les fonctions d’une mission spéciale prennent fin, l’Etat de réception doit
+respecter et protéger les locaux de la mission spéciale tant qu’ils sont affectés à
 celle-ci, ainsi que les biens et les archives de la mission spéciale. L’Etat d’envoi doit
 retirer ces biens et ces archives dans un délai raisonnable.
 2. En cas d’absence de relations diplomatiques ou consulaires entre l’Etat d’envoi et
@@ -821,14 +859,25 @@ Respect des lois et règlements de l’Etat de réception
 et utilisation des locaux de la mission spéciale
 
 1. Sans préjudice de leurs privilèges et immunités, toutes les personnes qui bénéficient de ces privilèges et immunités en vertu de la présente Convention ont le devoir
-de respecter les lois et règlements de l’Etat de réception. Elles ont également le devoir de ne pas s’immiscer dans les affaires intérieures de cet Etat.
-2. Les locaux de la mission spéciale ne seront pas utilisés d’une manière incompatible avec les fonctions de la mission spéciale telles qu’elles sont conçues dans la présente Convention, dans d’autres règles du droit international général ou dans les accords particuliers en vigueur entre l’Etat d’envoi et l’Etat de réception.
+de respecter les lois et règlements de l’Etat de réception. Elles ont également le
+devoir de ne pas s’immiscer dans les affaires intérieures de cet Etat.
+2. Les locaux de la mission spéciale ne seront pas utilisés d’une manière incompatible avec les fonctions de la mission spéciale telles qu’elles sont conçues dans la
+présente Convention, dans d’autres règles du droit international général ou dans les
+accords particuliers en vigueur entre l’Etat d’envoi et l’Etat de réception.
 Art. 48
 
 Activité professionnelle ou commerciale
 
-Les représentants de l’Etat d’envoi dans la mission spéciale et les membres du personnel diplomatique de celle-ci n’exerceront pas dans l’Etat de réception une activité professionnelle ou commerciale en vue d’un gain personnel.
+Les représentants de l’Etat d’envoi dans la mission spéciale et les membres du
+personnel diplomatique de celle-ci n’exerceront pas dans l’Etat de réception une
+activité professionnelle ou commerciale en vue d’un gain personnel.
+
+15
+
+0.191.2
 Art. 49
+
+Missions spéciales
 
 Non-discrimination
 
@@ -856,13 +905,6 @@ Signature
 La présente Convention sera ouverte à la signature de tous les Etats Membres de
 l’Organisation des Nations Unies ou d’une institution spécialisée ou de l’Agence
 internationale de l’énergie atomique, ainsi que de tout Etat Partie au Statut de la
-
-15
-
-0.191.2
-
-Missions spéciales
-
 Cour internationale de Justice et de tout autre Etat invité par l’Assemblée générale
 des Nations Unies à devenir Partie à la Convention, jusqu’au 31 décembre 1970, au
 Siège de l’Organisation des Nations Unies, à New York.
@@ -870,7 +912,8 @@ Art. 51
 
 Ratification
 
-La présente Convention est sujette à ratification. Les instruments de ratification seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
+La présente Convention est sujette à ratification. Les instruments de ratification
+seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 Art. 52
 
 Adhésion
@@ -884,8 +927,16 @@ Entrée en vigueur
 
 1. La présente Convention entrera en vigueur le trentième jour qui suivra la date du
 dépôt auprès du Secrétaire général de l’Organisation des Nations Unies du vingtdeuxième instrument de ratification ou d’adhésion.
-2. Pour chacun des Etats qui ratifieront la Convention ou y adhéreront après le dépôt du vingt-deuxième instrument de ratification ou d’adhésion, la Convention entrera en vigueur le trentième jour suivant le dépôt par cet Etat de son instrument de
-ratification ou d’adhésion.
+2. Pour chacun des Etats qui ratifieront la Convention ou y adhéreront après le dépôt
+du vingt-deuxième instrument de ratification ou d’adhésion, la Convention entrera
+en vigueur le trentième jour suivant le dépôt par cet Etat de son instrument de ratification ou d’adhésion.
+
+16
+
+0.191.2
+
+Convention
+
 Art. 54
 
 Notifications par le dépositaire
@@ -906,24 +957,28 @@ Art. 55
 Textes authentiques
 
 L’original de la présente Convention, dont les textes anglais, chinois, espagnol,
-français et russe sont également authentiques, sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en fera tenir copie certifiée conforme à
-tous les Etats appartenant à l’une des catégories mentionnées à l’article 50.
+français et russe sont également authentiques, sera déposé auprès du Secrétaire
+général de l’Organisation des Nations Unies, qui en fera tenir copie certifiée
+conforme à tous les Etats appartenant à l’une des catégories mentionnées à l’article
+50.
 En foi de quoi les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont signé la présente Convention, qui a été ouverte à la signature à New
 York le 16 décembre 1969.
 (Suivent les signatures)
-16
+
+17
 
 0.191.2
 
-Convention
+Missions spéciales
 
-Champ d’application de la convention le 1er avril 2001
+Champ d'application le 12 octobre 2005
 Etats parties
 
 Ratification
 Adhésion (A)
-Succession (S)
+Déclaration de
+succession (S)
 
 Entrée en vigueur
 
@@ -934,30 +989,35 @@ Bosnie et Herzégovine
 Bulgarie*
 Chili
 Chypre
+Colombie
 Corée (Nord)
 Croatie
 Cuba*
+Espagne
 Estonie
 Fidji
+Géorgie
 Guatemala
 Indonésie
 Iran
+Libéria
 Liechtenstein
+Lituanie
 Mexique
 Paraguay
 Philippines
 Pologne
+République tchèque
 Rwanda
+Serbie et Monténégro
 Seychelles
 Slovaquie
 Slovénie
 Suisse
-République tchèque
 Tonga
 Tunisie
 Ukraine
 Uruguay
-Yougoslavie
 
 13 octobre
 1972
@@ -972,47 +1032,56 @@ Yougoslavie
 1979 A
 24 janvier
 1972
+29 octobre
+2004 A
 22 mai
 1985 A
 12 octobre
 1992 S
 9 juin
 1976 A
+31 mai
+2001 A
 21 octobre
 1991 A
 18 octobre
 1972 A
+22 juin
+2005 A
 12 février
 1988 A
 4 juin
 1982 A
 5 juin
 1975 A
+16 septembre 2005 A
 3 août
 1977
+5 août
+2004 A
 31 janvier
 1979 A
 19 septembre 1975 A
 26 novembre 1976
 22 mars
 1977 A
+22 février
+1993 S
 29 novembre 1977 A
+5 mars
+1974
 28 décembre 1977 A
 28 mai
 1993 S
 6 juillet
 1992 S
 3 novembre 1977
-22 février
-1993 S
 18 janvier
 1977 A
 2 novembre 1971
 27 août
 1993 A
 17 décembre 1980 A
-12 mars
-2001 S
 
 21 juin
 21 juin
@@ -1021,32 +1090,41 @@ Yougoslavie
 13 juin
 21 juin
 21 juin
+28 novembre
 21 juin
 8 octobre
 21 juin
+30 juin
 20 novembre
 21 juin
+22 juillet
 13 mars
 21 juin
 21 juin
+16 octobre
+21 juin
+4 septembre
 21 juin
 21 juin
 21 juin
 21 juin
+1er janvier
 21 juin
 21 juin
 21 juin
 1er janvier
 25 juin
 21 juin
-1er janvier
 21 juin
 21 juin
 26 septembre
 21 juin
-27 avril
 
 *
+
+18
+
+Réserves et déclarations, voir ci-après.
 
 1985
 1985
@@ -1055,51 +1133,59 @@ Yougoslavie
 1987
 1985
 1985
+2004
 1985
 1991
 1985
+2001
 1991
 1985
+2005
 1988
 1985
 1985
+2005
+1985
+2004
 1985
 1985
 1985
 1985
+1993
 1985
 1985
 1985
 1993
 1991
 1985
-1993
 1985
 1985
 1993
 1985
-1992
 
-Réserves, voir ci-après.
-
-17
+Convention
 
 0.191.2
 
-Missions spéciales
-
 Réserves
-Cuba
-Le Gouvernement révolutionnaire de la République de Cuba fait une réserve expresse en ce qui concerne l’article 25, paragraphe 1, troisième phrase et, en conséquence, n’accepte pas que le consentement du chef de la mission spéciale puisse être
-présumé acquis dans les cas visés audit paragraphe ni dans aucun autre cas.
 Bulgarie
 Réserve portant sur l’article 8:
-Conformément au principe de l’égalité souveraine des Etats, la République populaire de Bulgarie estime que toute divergence sur la détermination de l’effectif de la
+Conformément au principe de l’égalité souveraine des Etats, la République populaire
+de Bulgarie estime que toute divergence sur la détermination de l’effectif de la
 mission spéciale doit être réglée par un accord entre l’Etat d’envoi et l’Etat de réception.
 Réserve portant sur l’article 25:
 La République populaire de Bulgarie ne reconnaît pas les dispositions du paragraphe
 1 de l’article 25 de la convention, selon lesquelles les agents de l’Etat de réception
 peuvent pénétrer dans les locaux où la mission spéciale est installée en cas
 d’incendie ou autre sinistre sans le consentement exprès du chef de la mission spéciale ou, le cas échéant, du chef de la mission permanente.
+Cuba
+Le Gouvernement révolutionnaire de la République de Cuba fait une réserve expresse en ce qui concerne l’article 25, paragraphe 1, troisième phrase et, en conséquence, n’accepte pas que le consentement du chef de la mission spéciale puisse être
+présumé acquis dans les cas visés audit paragraphe ni dans aucun autre cas.
 
-18
+19
+
+0.191.2
+
+20
+
+Missions spéciales
