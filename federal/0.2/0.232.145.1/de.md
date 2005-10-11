@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Budapester Vertrag vom 28. April 1977 über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren"
 lang: "de"
-version: "2003-07-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20030731/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20030731-de-pdf-a.pdf"
+version: "2005-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20051012/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20051012-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 10. März 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 19. Mai 1981
 In Kraft getreten für die Schweiz am 19. August 1981
 
-(Stand am 28. Oktober 2003)
+(Stand am 8. November 2005)
 
 Einleitende Bestimmungen
 Art. 1
@@ -38,7 +38,8 @@ Begriffsbestimmungen
 Im Sinne dieses Vertrags und der Ausführungsordnung
 i)
 
-sind Bezugnahmen auf ein «Patent» zu verstehen als Bezugnahmen auf Erfindungspatente, auf Erfinderscheine, auf Gebrauchszertitikate, auf Gebrauchsmuster, auf Zusatzpatente oder -zertifikate, auf Zusatzerfinderscheine und auf Zusatzgebrauchszertifikate;
+sind Bezugnahmen auf ein «Patent» zu verstehen als Bezugnahmen auf Erfindungspatente, auf Erfinderscheine, auf Gebrauchszertifikate, auf
+Gebrauchsmuster, auf Zusatzpatente oder -zertifikate, auf Zusatzerfinderscheine und auf Zusatzgebrauchszertifikate;
 
 ii)
 
@@ -59,7 +60,7 @@ Organisation, die eine Erklärung nach Artikel 9 Absatz 1 eingereicht hat;
 
 AS 1981 1262; BBl 1980 III 321
 1
-Amtliche deutsche Übersetzung nach Art. 18 Abs. 1 Bst. c.
+Amtliche deutsche Übersetzung nach Art. 18 Abs. 1 Bst. c
 2
 AS 1981 1262
 
@@ -100,8 +101,8 @@ Anerkennung und Wirkung der Hinterlegung von Mikroorganismen
 (1) a) Vertragsstaaten, die die Hinterlegung von Mikroorganismen für die Zwecke
 von Patentverfahren zulassen oder verlangen, erkennen für diese Zwecke die
 Hinterlegung eines Mikroorganismus bei jeder internationalen Hinterlegungsstelle an. Diese Anerkennung schliesst die Anerkennung der Tatsache
-und des Zeitpunkts der Hinterlegung, wie sie von der internationalen Hinterlegungsstelle angegeben sind, sowie die Anerkennung der Tatsache ein,
-dass die gelieferte Probe eine Probe des hinterlegten Mikroorganismus ist.
+und des Zeitpunkts der Hinterlegung, wie sie von der internationalen Hinterlegungsstelle angegeben sind, sowie die Anerkennung der Tatsache ein, dass
+die gelieferte Probe eine Probe des hinterlegten Mikroorganismus ist.
 b)
 
 3
@@ -127,8 +128,7 @@ Erneute Hinterlegung
 (1) a) Kann eine internationale Hinterlegungsstelle Proben des hinterlegten Mikroorganismus aus irgendeinem Grund nicht abgeben, insbesondere
 i) wenn dieser Mikroorganismus nicht mehr lebensfähig ist oder
 ii) wenn die Abgabe von Proben deren Versand ins Ausland erforderlich
-machen würde und dem Versand oder dem Empfang der Probe im
-Ausland Aus- oder Einfuhrbeschränkungen entgegenstehen,
+machen würde und dem Versand oder dem Empfang der Probe im Ausland Aus- oder Einfuhrbeschränkungen entgegenstehen,
 so teilt diese Stelle, sobald sie festgestellt hat, da sie nicht zur Abgabe von
 Proben in der Lage ist, dies unverzüglich dem Hinterleger unter Angabe der
 Gründe mit; der Hinterleger hat vorbehaltlich des Absatzes 2 und gemäss
@@ -159,7 +159,6 @@ dem die unter Buchstabe a genannte Mitteilung beim Hinterleger eingegangen ist.
 3
 
 0.232.145.1
-
 e)
 
 Gewerblicher Rechtsschutz
@@ -213,8 +212,7 @@ nach Massgabe der Ausführungsordnung sämtliche oder bestimmte Arten
 von Mikroorganismen zur Hinterlegung annehmen, ihre Lebensfähigkeit
 prüfen und sie aufbewahren;
 
-vi) nach Massgabe der Ausführungsordnung dem Hinterleger eine Empfangsbestätigung ausstellen sowie jede erforderliche Lebensfähigkeitsbescheinigung
-ausstellen;
+vi) nach Massgabe der Ausführungsordnung dem Hinterleger eine Empfangsbestätigung ausstellen sowie jede erforderliche Lebensfähigkeitsbescheinigung ausstellen;
 
 4
 
@@ -289,9 +287,9 @@ kann, damit sich der geplante Antrag erübrigt.
 c)
 
 Stellt die Versammlung fest, dass der Antrag begründet ist, so beschliesst
-sie, den Status der unter Buchstabe a genannten Stelle als internationale
-Hinterlegungsstelle zu beenden oder auf bestimmte Arten von Mikroorganismen zu beschränken. Der Beschluss der Versammlung bedarf einer
-Mehrheit von zwei Dritteln der abgegebenen Stimmen für den Antrag.
+sie, den Status der unter Buchstabe a genannten Stelle als internationale Hinterlegungsstelle zu beenden oder auf bestimmte Arten von Mikroorganismen
+zu beschränken. Der Beschluss der Versammlung bedarf einer Mehrheit von
+zwei Dritteln der abgegebenen Stimmen für den Antrag.
 
 (2) a) Der Vertragsstaat oder die zwischenstaatliche Organisation für gewerbliches
 Eigentum, der oder die die in Artikel 7 Absatz 1 Buchstabe a genannte Erklärung abgegeben hat, kann durch eine an den Generaldirektor gerichtete
@@ -398,8 +396,8 @@ i) behandelt alle Fragen betreffend die Erhaltung und Entwicklung des
 Verbands sowie die Anwendung dieses Vertrags;
 ii) übt die Rechte aus und erfüllt die Aufgaben, die ihr nach diesem Vertrag besonders übertragen oder zugewiesen sind;
 iii) erteilt dem Generaldirektor Weisungen für die Vorbereitung von Revisionskonferenzen;
-iv) prüft und billigt die Berichte und die Tätigkeit des Generaldirektors betreffend den Verband und erteilt ihm alle zweckdienlichen Weisungen
-in Fragen, die in die Zuständigkeit des Verbands fallen;
+iv) prüft und billigt die Berichte und die Tätigkeit des Generaldirektors
+betreffend den Verband und erteilt ihm alle zweckdienlichen Weisungen in Fragen, die in die Zuständigkeit des Verbands fallen;
 v) bildet die Ausschüsse und Arbeitsgruppen, die sie zur Erleichterung der
 Arbeit des Verbands für zweckdienlich hält;
 vi) bestimmt, vorbehaltlich des Absatzes 1 Buchstabe d, welche Staaten,
@@ -724,357 +722,334 @@ Geschehen zu Budapest am achtundzwanzigsten April neunzehnhundertsiebenundsiebzi
 
 Hinterlegung von Mikroorganismen – Budapester Vertrag
 
-Geltungsbereich des Vertrages am 31. Juli 2003
+Geltungsbereich am 12. Oktober 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Albanien
+19. Juni
+2003 B
+Armenien
+6. Dezember 2004 B
+Aserbaidschan
+14. Juli
+2003 B
 Australien
 7. April
+1987 B
 Belarus
 19. Juli
+2001 B
 Belgien
-15. September
+15. September 1983 B
 Bulgarien
 19. Juli
+1978
 China
 1. April
+1995 B
 Dänemark
 1. April
+1985
 Deutschland
 20. Oktober
+1980
 Estland
 14. Juni
+1996 B
 Finnland
 1. Juni
+1985
 Frankreich
 21. Februar
+1980
+Georgien
+30. Mai
+2005 B
 Griechenland
 30. Juli
+1993 B
 Indien
-17. September
+17. September 2001 B
 Irland
-15. September
+15. September 1999 B
 Island
-23. Dezember
+23. Dezember 1994 B
 Israel
 26. Januar
+1996 B
 Italien
-23. Dezember
+23. Dezember 1985
 Japan
 19. Mai
+1980 B
 Kanada
 21. Juni
+1996 B
 Kasachstan
 24. Januar
+2002 B
 Kirgisistan
 17. Februar
+2003 B
 Korea (Nord-)
-21. November
+21. November 2001 B
 Korea (Süd-)
-28. Dezember
+28. Dezember 1987 B
 Kroatien
-25. November
+25. November 1999 B
 Kuba
-19. November
+19. November 1993 B
 Lettland
-29. September
+29. September 1994 B
 Liechtenstein
 19. Mai
+1981 B
 Litauen
 9. Februar
+1998 B
 Mazedonien
 30. Mai
+2002 B
 Mexiko
-21. Dezember
+21. Dezember 2000 B
 Moldau
 14. Februar
+1994 N
 Monaco
 23. Oktober
+1998 B
 Niederlande
 2. April
+1987
 Aruba
 2. April
+1987
 Niederländische Antillen
 2. April
+1987
 Norwegen
 1. Oktober
-Organisation eurasienne des
+1985
+Organisation eurasienne des brevets
+(OEAB)*
 5. Januar
-brevets (OEAB)*
-Organisation européenne des
-26. August
-brevets (OEB)*
-Organisation régionale africaine de la propriété industrielle
-10. August
-(ARIPO)*
+2000
 
 In-Kraft-Treten
 
-1987 B
-2001 B
-1983 B
-1978
-1995 B
-1985
-1980
-1996 B
-1985
-1980
-1993 B
-2001 B
-1999 B
-1994 B
-1996 B
-1985
-1980 B
-1996 B
-2002 B
-2003 B
-2001 B
-1987 B
-1999 B
-1993 B
-1994 B
-1981 B
-1998 B
-2002 B
-2000 B
-1994 N
-1998 B
-1987
-1987
-1987
-1985
-
-7. Juli
-19. Oktober
-15. Dezember
-19. August
-1. Juli
-1. Juli
-20. Januar
-14. September
-1. September
-19. August
-30. Oktober
-17. Dezember
-15. Dezember
-23. März
-26. April
-23. März
-19. August
-21. September
-24. April
-17. Mai
-21. Februar
-28. März
-25. Februar
-19. Februar
-29. Dezember
-19. August
-9. Mai
-30. August
-21. März
-25. Dezember
-23. Januar
-2. Juli
-2. Juli
-2. Juli
-1. Januar
-
-1987
-2001
-1983
-1980
-1995
-1985
-1981
-1996
-1985
-1980
-1993
-2001
-1999
-1995
-1996
-1986
-1980
-1996
-2002
+19. September 2003
+6. März
+2005
+14. Oktober
 2003
-2002
-1988
-2000
-1994
-1994
-1981
-1998
-2002
+7. Juli
+1987
+19. Oktober
 2001
-1991
-1999
-1987
-1987
-1987
+15. Dezember 1983
+19. August
+1980
+1. Juli
+1995
+1. Juli
+1985
+20. Januar
+1981
+14. September 1996
+1. September 1985
+19. August
+1980
+30. September 2005
+30. Oktober
+1993
+17. Dezember 2001
+15. Dezember 1999
+23. März
+1995
+26. April
+1996
+23. März
 1986
-
+19. August
+1980
+21. September 1996
+24. April
+2002
+17. Mai
+2003
+21. Februar
+2002
+28. März
+1988
+25. Februar
 2000
-
+19. Februar
+1994
+29. Dezember 1994
+19. August
+1981
+9. Mai
+1998
+30. August
+2002
+21. März
+2001
+25. Dezember 1991
+23. Januar
+1999
+2. Juli
+1987
+2. Juli
+1987
+2. Juli
+1987
+1. Januar
+1986
 5. April
 
 2000
 
-1980
-
-26. November
-
-1980
-
-1998
-
-10. November
-
-1998
 15
 
 0.232.145.1
 
-Gewerblicher Rechtsschutz
-
 Vertragsstaaten
+
+Gewerblicher Rechtsschutz
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Organisation européenne des brevets
+(OEB)*
+26. August
+1980
+Organisation régionale africaine
+de la propriété industrielle
+(ARIPO)*
+10. August
+1998
 Österreich
-Philippinen
-Polen
-Portugal
-Rumänien
-Russland
-Schweden
-Schweiz
-Serbien und Montenegro
-Singapur
-Slowakei
-Slowenien
-Spanien
-Südafrika
-Tadschikistan
-Trinidad und Tobago
-Tschechische Republik
-Türkei
-Ukraine
-Ungarn
-Usbekistan
-Vereinigtes Königreich
-Vereinigte Staaten
-
 26. Januar
+1984
+Philippinen
 21. Juli
+1981 B
+Polen
 22. Juni
+1993 B
+Portugal
 16. Juli
+1997 B
+Rumänien
 25. Juni
+1999 B
+Russland*
 22. Januar
+1981
+Schweden
 23. Juni
+1983
+Schweiz
 19. Mai
-25. November
-23. November
-30. Dezember
-12. Dezember
-19. Dezember
+1981
+Serbien und Montenegro
+25. November 1993 B
+Singapur
+23. November 1994 B
+Slowakei
+30. Dezember 1992 N
+Slowenien
+12. Dezember 1997 B
+Spanien
+19. Dezember 1980
+Südafrika
 14. April
+1997 B
+Tadschikistan
 14. Februar
-10. Dezember
-18. Dezember
+1994 N
+Trinidad und Tobago
+10. Dezember 1993 B
+Tschechische Republik
+18. Dezember 1992 N
+Tunesien
+23. Februar
+2004 B
+Türkei
 31. August
+1998 B
+Ukraine
 2. April
+1997 B
+Ungarn
 11. Juli
+1978
+Usbekistan
 12. Oktober
-29. September
-24. September
-
+2001 B
+Vereinigte Staaten
+24. September 1979
+Vereinigtes Königreich
+29. September 1980
 *
 
 In-Kraft-Treten
 
-1984
-1981 B
-1993 B
-1997 B
-1999 B
-1981
-1983
-1981
-1993 B
-1994 B
-1992 N
-1997 B
-1980
-1997 B
-1994 N
-1993 B
-1992 N
-1998 B
-1997 B
-1978
-2001 B
-1980
-1979
-
+26. November 1980
+10. November 1998
 26. April
-21. Oktober
-22. September
-16. Oktober
-25. September
-22. April
-1. Oktober
-19. August
-25. Februar
-23. Februar
-1. Januar
-12. März
-19. März
-14. Juli
-25. Dezember
-10. März
-1. Januar
-30. November
-2. Juli
-19. August
-12. Januar
-29. Dezember
-19. August
-
 1984
+21. Oktober
 1981
-1993
+22. September 1993
+16. Oktober
 1997
-1999
+25. September 1999
+22. April
 1981
+1. Oktober
 1983
+19. August
 1981
+25. Februar
 1994
+23. Februar
 1995
+1. Januar
 1993
+12. März
 1998
+19. März
 1981
+14. Juli
 1997
-1991
+25. Dezember 1991
+10. März
 1994
+1. Januar
 1993
-1998
+23. Mai
+2004
+30. November 1998
+2. Juli
 1997
+19. August
 1980
+12. Januar
 2002
+19. August
 1980
-1980
+29. Dezember 1980
 
-Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen siehe hiernach
 
 Erklärungen
 Organisation eurasienne des brevets (OEAB)
@@ -1083,9 +1058,6 @@ vorgesehene Anerkennungsverpflichtung, die Verpflichtung betreffend die in Artik
 3.2) vorgesehenen Erfordernisse sowie alle Wirkungen der auf zwischenstaatliche
 Organisationen für gewerbliches Eigentum anwendbaren Bestimmungen dieses
 Vertrags und der Ausführungsordnung anerkennt.
-Organisation européenne des brevets (OEB)
-Gleiche Erklärung wie die Organisation eurasienne des brevets, eingereicht am
-26. August 1980.
 
 16
 
@@ -1093,6 +1065,9 @@ Hinterlegung von Mikroorganismen – Budapester Vertrag
 
 0.232.145.1
 
+Organisation européenne des brevets (OEB)
+Gleiche Erklärung wie die Organisation eurasienne des brevets, eingereicht am
+26. August 1980.
 Organisation régionale africaine de la propriété industrielle (ARIPO)
 Gleiche Erklärung wie die Organisation eurasienne des brevets, eingereicht am
 10. August 1998.
