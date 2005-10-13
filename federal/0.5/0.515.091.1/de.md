@@ -4,8 +4,8 @@ sr: "0.515.091.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/608"
 title: "Zusatzprotokoll vom 13. Oktober 1995 zu dem Übereinkommen über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können. Protokoll über blindmachende Laserwaffen (Protokoll IV)"
 lang: "de"
-version: "1998-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/19980924/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-19980924-de-pdf-a.pdf"
+version: "2005-10-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20051014/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20051014-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Dezember 19972
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. März 1998
 In Kraft getreten für die Schweiz am 24. September 1998
 
-(Stand am 25. November 2003)
+(Stand am 7. März 2006)
 
 Art. 1
 
@@ -77,16 +77,16 @@ Dieses Protokoll tritt nach Artikel 5 Absatz 3 und 4 des Übereinkommens4 in Kra
 
 SR 0.515.091
 
-Blindmachende Laserwaffen – Zusatzprot.
-
 0.515.091.1
 
-Geltungsbereich des Protokolls am 26. August 2003
+Blindmachende Laserwaffen – Zusatzprot.
+
+Geltungsbereich am 14. Oktober 2005
 Vertragsstaaten
 
 Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
 Albanien
 Argentinien
@@ -98,10 +98,13 @@ Bolivien
 Bosnien und Herzegowina
 Brasilien
 Bulgarien
+Burkina Faso
+Chile
 China
 Costa Rica
 Dänemark
 Deutschland*
+Ecuador
 El Salvador
 Estland
 Finnland
@@ -109,6 +112,7 @@ Frankreich
 Griechenland*
 Guatemala
 Heiliger Stuhl
+Honduras
 Indien
 Irland*
 Israel*
@@ -120,18 +124,14 @@ Kap Verde
 Kolumbien
 Kroatien
 Lettland
+Liberia
 Liechtenstein*
 Litauen
 Luxemburg
 Malediven
 Mali
+Malta
 Marokko
-Mauritius
-Mexiko
-Moldau
-Mongolei
-Nauru
-Neuseeland
 
 28. August
 2002
@@ -139,21 +139,26 @@ Neuseeland
 1998
 22. August
 1997
-6. September2000
+6. September 2000
 13. September 2000
 10. März
 1999
 21. September 2001
 11. Oktober
 2001
-4. Oktober 1999
+4. Oktober
+1999
 3. Dezember 1998
-4. November1998
+26. November 2003
+15. Oktober
+2003
+4. November 1998
 17. Dezember 1998
 30. April
 1997
 27. Juni
 1997
+16. Dezember 2003
 26. Januar
 2000
 20. April
@@ -162,12 +167,15 @@ Neuseeland
 1996
 30. Juni
 1998
-5. August 1997
+5. August
+1997
 30. August
 2002
 22. Juli
 1997
-2. September1999
+30. Oktober
+2003
+2. September 1999
 27. März
 1997
 30. Oktober
@@ -187,24 +195,18 @@ Neuseeland
 2002
 11. März
 1998
+16. September 2005
 19. November 1997
 3. Juni
 1998
-5. August 1999
-7. September2000
+5. August
+1999
+7. September 2000
 24. Oktober
 2001
+24. September 2004
 19. März
 2002
-24. Dezember 2002
-10. März
-1998
-8. September2000
-6. April
-1999
-12. November 2001
-8. Januar
-1998
 
 28. Februar
 2003
@@ -225,6 +227,10 @@ Neuseeland
 2000
 3. Juni
 1999
+26. Mai
+2004
+15. April
+2004
 4. Mai
 1999
 17. Juni
@@ -233,6 +239,8 @@ Neuseeland
 1998
 30. Juli
 1998
+16. Juni
+2004
 26. Juli
 2000
 20. Oktober
@@ -246,6 +254,8 @@ Neuseeland
 2003
 30. Juli
 1998
+30. April
+2004
 2. März
 2000
 30. Juli
@@ -262,29 +272,24 @@ Neuseeland
 1998
 30. Juli
 1998
-6. September2000
+6. September 2000
 25. Oktober
 2002
 11. September 1998
+16. März
+2006
 30. Juli
 1998
 3. Dezember 1998
-5. Februar 2000
+5. Februar
+2000
 7. März
 2001
 24. April
 2002
+24. März
+2005
 19. September 2002
-24. Juni
-2003
-10. September 1998
-8. März
-2001
-6. Oktober 1999
-12. Mai
-2002
-30. Juli
-1998
 3
 
 0.515.091.1
@@ -295,8 +300,14 @@ Vertragsstaaten
 
 Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
+Mauritius
+Mexiko
+Moldau
+Mongolei
+Nauru
+Neuseeland
 Nicaragua
 Niederlande*
 Norwegen
@@ -305,18 +316,23 @@ Pakistan
 Panama
 Peru
 Philippinen
+Polen*
 Portugal
+Rumänien
 Russland
 Schweden*
 Schweiz*
 Serbien und Montenegro
 Seychellen
+Sierra Leone
 Slowakei
 Slowenien
 Spanien
+Sri Lanka
 Südafrika*
 Tadschikistan
 Tschechische Republik
+Türkei
 Ukraine
 Ungarn
 Uruguay
@@ -324,6 +340,15 @@ Usbekistan
 Vereinigtes Königreich*
 Zypern
 
+24. Dezember 2002
+10. März
+1998
+8. September 2000
+6. April
+1999
+12. November 2001
+8. Januar
+1998
 5. Dezember 2000
 25. März
 1999
@@ -338,8 +363,11 @@ Zypern
 1997
 12. Juni
 1997
+23. September 2004
 12. November 2001
-9. September1999
+25. August
+2003
+9. September 1999
 15. Januar
 1997
 24. März
@@ -348,16 +376,20 @@ Zypern
 2003
 8. Juni
 2000
+30. September 2004
 30. November 1999
 3. Dezember 2002
 19. Januar
 1998
+24. September 2004
 26. Juni
 1998
 12. Oktober
 1999
 10. August
 1998
+2. März
+2005
 28. Mai
 2003
 30. Januar
@@ -369,6 +401,17 @@ Zypern
 22. Juli
 2003
 
+24. Juni
+2003
+10. September 1998
+8. März
+2001
+6. Oktober
+1999
+12. Mai
+2002
+30. Juli
+1998
 5. Juni
 2001
 25. September 1999
@@ -384,8 +427,12 @@ Zypern
 1998
 30. Juli
 1998
+23. März
+2005
 12. Mai
 2002
+25. Februar
+2004
 9. März
 2000
 30. Juli
@@ -394,17 +441,22 @@ Zypern
 12. Februar
 2004
 8. Dezember 2000
+30. März
+2005
 30. Mai
 2000
 3. Juni
 2003
 30. Juli
 1998
+24. März
+2005
 26. Dezember 1998
 12. April
 2000
 10. Februar
 1999
+2. September 2005
 28. November 2003
 30. Juli
 1998
@@ -419,10 +471,17 @@ Zypern
 
 *
 
-Die Vorbehalte und Erklärungen, mit Ausnahme der schweizerischen Erklärung, werden
-in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der
-Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+4
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+Blindmachende Laserwaffen – Zusatzprot.
+
+0.515.091.1
 
 Schweizerische Erklärung5
 Die Schweiz erklärt, dass sie das Protokoll IV über blindmachende Laserwaffen
@@ -430,6 +489,12 @@ jederzeit anwenden wird.
 
 5
 
-4
-
 Art. 2 Abs. 1 des BB vom 8. Dez. 1997 (AS 2003 4085)
+
+5
+
+0.515.091.1
+
+6
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität

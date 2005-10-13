@@ -4,8 +4,8 @@ sr: "0.515.091.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/608"
 title: "Protocole additionnel du 13 octobre 1995 à la Convention sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination. Protocole relatif aux armes à laser aveuglantes (Protocole IV)"
 lang: "fr"
-version: "1998-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/19980924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-19980924-fr-pdf-a.pdf"
+version: "2005-10-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20051014/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20051014-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 8 décembre 19971
 Instrument de ratification déposé par la Suisse le 24 mars 1998
 Entré en vigueur pour la Suisse le 24 septembre 1998
 
-(Etat le 25 novembre 2003)
+(Etat le 7 mars 2006)
 
 Art. 1
 
@@ -46,9 +46,9 @@ Dans l’emploi des systèmes à laser, les Hautes Parties contractantes prennen
 les précautions réalisables pour éviter les cas de cécité permanente chez des personnes dont la vision est non améliorée. De telles précautions comprennent l’instruction
 de leurs forces armées et d’autres mesures pratiques.
 
-RO 2003 4087
+RO 2003 4087; FF 1997 IV 1
 1
-Art. 2 al. 1 de l'AF du 8 déc. 1997 (RO 2003 4085).
+Art. 2 al. 1 de l’AF du 8 déc. 1997 (RO 2003 4085).
 2
 RS 0.515.091
 
@@ -82,174 +82,12 @@ Interdiction ou limitation de l’emploi de certaines armes classiques - Prot. a
 
 0.515.091.1
 
-Champ d’application du protocole le 26 août 2003
+Champ d'application le 14 octobre 2005
 Etats parties
 
 Ratification
 
-Entrée en vigueur
-
 Afrique du Sud*
-
-26 juin
-1998
-28 août
-2002
-27 juin
-1997
-21 octobre
-1998
-22 août
-1997
-27 juillet
-1998
-6 septembre 2000
-13 septembre 2000
-10 mars
-1999
-21 septembre 2001
-11 octobre
-2001
-4 octobre
-1999
-3 décembre 1998
-25 mars
-1997
-5 janvier
-1998
-16 septembre 1997
-4 novembre 1998
-22 juillet
-2003
-6 mars
-2000
-17 décembre 1998
-25 avril
-2002
-30 avril
-1997
-26 janvier
-2000
-19 janvier
-1998
-20 avril
-2000
-11 janvier
-1996
-30 juin
-1998
-5 août
-1997
-30 août
-2002
-30 janvier
-1998
-2 septembre 1999
-27 mars
-1997
-30 octobre
-2000
-13 janvier
-1999
-10 juin
-1997
-11 mars
-1998
-19 novembre 1997
-3 juin
-1998
-5 août
-1999
-7 septembre 2000
-24 octobre
-2001
-19 mars
-2002
-24 décembre 2002
-10 mars
-1998
-
-26 décembre 1998
-28 février
-2003
-30 juillet
-1998
-21 avril
-1999
-30 juillet
-1998
-27 janvier
-1999
-6 mars
-2001
-13 mars
-2001
-10 septembre 1999
-21 mars
-2002
-11 avril
-2002
-4 avril
-2000
-3 juin
-1999
-30 juillet
-1998
-30 juillet
-1998
-30 juillet
-1998
-4 mai
-1999
-22 janvier
-2004
-6 septembre 2000
-17 juin
-1999
-25 octobre
-2002
-30 juillet
-1998
-26 juillet
-2000
-30 juillet
-1998
-20 octobre
-2000
-30 juillet
-1998
-30 décembre 1998
-30 juillet
-1998
-28 février
-2003
-30 juillet
-1998
-2 mars
-2000
-30 juillet
-1998
-30 avril
-2001
-13 juillet
-1999
-30 juillet
-1998
-11 septembre 1998
-30 juillet
-1998
-3 décembre 1998
-5 février
-2000
-7 mars
-2001
-24 avril
-2002
-19 septembre 2002
-24 juin
-2003
-10 septembre 1998
-
 Albanie
 Allemagne*
 Argentine
@@ -262,9 +100,11 @@ Bolivie
 Bosnie et Herzégovine
 Brésil
 Bulgarie
+Burkina Faso
 Cambodge
 Canada*
 Cap-Vert
+Chili
 Chine
 Chypre
 Colombie
@@ -272,12 +112,14 @@ Costa Rica
 Croatie
 Danemark
 El Salvador
+Equateur
 Espagne
 Estonie
 Finlande
 France
 Grèce*
 Guatemala
+Honduras
 Hongrie
 Inde
 Irlande*
@@ -285,15 +127,192 @@ Israël*
 Italie*
 Japon
 Lettonie
+Libéria
 Liechtenstein*
 Lituanie
 Luxembourg
-Maldives
-Mali
-Maroc
-Maurice
-Mexique
 
+26 juin
+28 août
+27 juin
+21 octobre
+22 août
+27 juillet
+6 septembre
+13 septembre
+10 mars
+21 septembre
+11 octobre
+4 octobre
+3 décembre
+26 novembre
+25 mars
+5 janvier
+16 septembre
+15 octobre
+4 novembre
+22 juillet
+6 mars
+17 décembre
+25 avril
+30 avril
+26 janvier
+16 décembre
+19 janvier
+20 avril
+11 janvier
+30 juin
+5 août
+30 août
+30 octobre
+30 janvier
+2 septembre
+27 mars
+30 octobre
+13 janvier
+10 juin
+11 mars
+16 septembre
+19 novembre
+3 juin
+5 août
+
+Entrée en vigueur
+
+1998
+2002
+1997
+1998
+1997
+1998
+2000
+2000
+1999
+2001
+2001
+1999
+1998
+2003
+1997
+1998
+1997
+2003
+1998
+2003
+2000
+1998
+2002
+1997
+2000
+2003
+1998
+2000
+1996
+1998
+1997
+2002
+2003
+1998
+1999
+1997
+2000
+1999
+1997
+1998
+2005
+1997
+1998
+1999
+
+26 décembre
+28 février
+30 juillet
+21 avril
+30 juillet
+27 janvier
+6 mars
+13 mars
+10 septembre
+21 mars
+11 avril
+4 avril
+3 juin
+26 mai
+30 juillet
+30 juillet
+30 juillet
+15 avril
+4 mai
+22 janvier
+6 septembre
+17 juin
+25 octobre
+30 juillet
+26 juillet
+16 juin
+30 juillet
+20 octobre
+30 juillet
+30 décembre
+30 juillet
+28 février
+30 avril
+30 juillet
+2 mars
+30 juillet
+30 avril
+13 juillet
+30 juillet
+11 septembre
+16 mars
+30 juillet
+3 décembre
+5 février
+
+1998
+2003
+1998
+1999
+1998
+1999
+2001
+2001
+1999
+2002
+2002
+2000
+1999
+2004
+1998
+1998
+1998
+2004
+1999
+2004
+2000
+1999
+2002
+1998
+2000
+2004
+1998
+2000
+1998
+1998
+1998
+2003
+2004
+1998
+2000
+1998
+2001
+1999
+1998
+1998
+2006
+1998
+1998
+2000
 3
 
 0.515.091.1
@@ -304,8 +323,12 @@ Etats parties
 
 Ratification
 
-Entrée en vigueur
-
+Maldives
+Mali
+Malte
+Maroc
+Maurice
+Mexique
 Moldova
 Mongolie
 Nauru
@@ -318,119 +341,193 @@ Panama
 Pays-Bas*
 Pérou
 Philippines
+Pologne*
 Portugal
 République tchèque
+Roumanie
 Royaume-Uni*
 Russie
 Saint-Siège
 Serbie-et-Monténégro
 Seychelles
+Sierra Leone
 Slovaquie
 Slovénie
+Sri Lanka
 Suède*
 Suisse*
 Tadjikistan
+Turquie
 Ukraine
 Uruguay
 
-8 septembre 2000
+7 septembre
+24 octobre
+24 septembre
+19 mars
+24 décembre
+10 mars
+8 septembre
 6 avril
-1999
-12 novembre 2001
-5 décembre 2000
+12 novembre
+5 décembre
 20 avril
-1998
 8 janvier
-1998
-29 septembre 1997
-5 décembre 2000
+29 septembre
+5 décembre
 26 mars
-1997
 25 mars
-1999
 3 juillet
-1997
 12 juin
-1997
-12 novembre 2001
+23 septembre
+12 novembre
 10 août
-1998
+25 août
 11 février
-1999
-9 septembre 1999
+9 septembre
 22 juillet
-1997
 12 août
-2003
 8 juin
-2000
-30 novembre 1999
-3 décembre 2002
+30 septembre
+30 novembre
+3 décembre
+24 septembre
 15 janvier
-1997
 24 mars
-1998
 12 octobre
-1999
+2 mars
 28 mai
-2003
-18 septembre 1998
-
-8 mars
-2001
-6 octobre
-1999
-12 mai
-2002
-5 juin
-2001
-20 octobre
-1998
-30 juillet
-1998
-30 juillet
-1998
-5 juin
-2001
-30 juillet
-1998
-25 septembre 1999
-30 juillet
-1998
-30 juillet
-1998
-12 mai
-2002
-10 février
-1999
-11 août
-1999
-9 mars
-2000
-30 juillet
-1998
-12 février
-2004
-8 décembre 2000
-30 mai
-2000
-3 juin
-2003
-30 juillet
-1998
-24 septembre 1998
-12 avril
-2000
-28 novembre 2003
-18 mars
-1999
+18 septembre
 
 *
 
-Les réserves et déclarations, à l’exception de la déclaration suisse, ne sont pas publiées au
+4
+
+Entrée en vigueur
+
+2000
+2001
+2004
+2002
+2002
+1998
+2000
+1999
+2001
+2000
+1998
+1998
+1997
+2000
+1997
+1999
+1997
+1997
+2004
+2001
+1998
+2003
+1999
+1999
+1997
+2003
+2000
+2004
+1999
+2002
+2004
+1997
+1998
+1999
+2005
+2003
+1998
+
+7 mars
+24 avril
+24 mars
+19 septembre
+24 juin
+10 septembre
+8 mars
+6 octobre
+12 mai
+5 juin
+20 octobre
+30 juillet
+30 juillet
+5 juin
+30 juillet
+25 septembre
+30 juillet
+30 juillet
+23 mars
+12 mai
+10 février
+25 février
+11 août
+9 mars
+30 juillet
+12 février
+8 décembre
+30 mars
+30 mai
+3 juin
+24 mars
+30 juillet
+24 septembre
+12 avril
+2 septembre
+28 novembre
+18 mars
+
+2001
+2002
+2005
+2002
+2003
+1998
+2001
+1999
+2002
+2001
+1998
+1998
+1998
+2001
+1998
+1999
+1998
+1998
+2005
+2002
+1999
+2004
+1999
+2000
+1998
+2004
+2000
+2005
+2000
+2003
+2005
+1998
+1998
+2000
+2005
+2003
+1999
+
+Réserves et déclarations
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
+
+Interdiction ou limitation de l’emploi de certaines armes classiques - Prot. add.
+
+0.515.091.1
 
 Déclaration suisse4
 La Suisse déclare que les dispositions du protocole IV relatif aux armes à laser
@@ -438,6 +535,12 @@ aveuglantes doivent être applicable en toutes circonstances.
 
 4
 
-4
+Art. 2 al. 1 de l’AF du 8 déc. 1997 (RO 2003 4085).
 
-Art. 2 al. 1 de l'AF du 8 déc. 1997 (RO 2003 4085).
+5
+
+0.515.091.1
+
+6
+
+Prévention de la guerre
