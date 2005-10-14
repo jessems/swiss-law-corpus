@@ -1,0 +1,299 @@
+---
+jurisdiction: "GE"
+number: "C 1 10.62"
+title: "Règlement de l'école des arts décoratifs"
+lang: "fr"
+version: "2005-10-15"
+source: "https://www.lexfind.ch/tolv/170761/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/30981"
+format: "pdf"
+---
+
+Règlement de l'école des arts décoratifs
+(READ)
+
+C 1 10.62
+
+Tableau historique
+du 22 octobre 1997
+(Entrée en vigueur : 20 octobre 1997)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu la loi fédérale sur les Hautes écoles spécialisées, du 6 octobre 1995;
+vu la loi fédérale sur la formation professionnelle, du 19 avril 1978 (ci‑après : loi fédérale);
+vu l'ordonnance fédérale relative à la création et la gestion des Hautes écoles spécialisées, du 11 septembre 1996;
+vu l'ordonnance concernant l'organisation, les conditions d'admission, la promotion et l'examen final de l'école professionnelle supérieure, du 8 février 1983;
+vu la loi sur l'instruction publique, du 6 novembre 1940, en particulier ses articles 45 et 161;
+vu la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : loi sur la formation professionnelle), et son règlement d'application, du 1 er
+juillet 1987;
+vu le règlement de l'enseignement secondaire, du 14 octobre 1998; (2)
+vu le règlement relatif à la maturité professionnelle, du 11 janvier 1995,
+arrête :
+
+Chapitre I Définition et but de l'école des arts décoratifs
+Art. 1 Haute école d'arts appliqués - Ecole d'arts appliqués
+L'école des arts décoratifs (ci-après : l'école) est un établissement de formation constitué :
+a) de la haute école d'arts appliqués faisant partie de la haute école spécialisée de Suisse occidentale, subordonnée pour tout ce qui a trait à l'enseignement et à la recherche,
+ainsi qu'aux relations avec la HES-SO, à la direction générale des écoles genevoises de la HES-SO. Elle propose des études de niveau universitaire dans le domaine des arts
+appliqués, au sens de l'article premier de l'ordonnance fédérale relative à la création et la gestion des hautes écoles spécialisées, du 11 septembre 1996;
+b) de l'école d'arts appliqués faisant partie de l'enseignement secondaire postobligatoire, subordonnée à la direction générale de l'enseignement secondaire postobligatoire, qui
+comprend :
+1° des classes préparatoires et d'orientation pour l'entrée en apprentissage en école ou à l'école supérieure des beaux-arts, (2)
+2° une école d'arts appliqués, au sens de l'article 7, lettre b, de la loi fédérale, qui dispense aux apprentis en école à plein temps la formation pratique et l'enseignement
+professionnel (ateliers d'apprentissage) permettant l'exercice de leur profession,
+3° une école professionnelle, au sens de l'article 27 de la loi fédérale, qui dispense aux apprentis en entreprise, dans le cadre de l'enseignement obligatoire, des
+connaissances théoriques et pratiques de base indispensables à l'exercice de leur profession,
+4° une école professionnelle supérieure, au sens de l'article 29 de la loi fédérale, qui dispense la culture générale approfondie complémentaire au certificat fédéral de
+capacité, qui confère l'aptitude générale d'entrer dans une haute école spécialisée du domaine des arts appliqués au sens de la loi fédérale sur les Hautes écoles
+spécialisées, du 6 octobre 1995.
+Art. 2 Egalité entre homme et femme
+Au sens du présent règlement, toute désignation de personne, de statut et de fonction vise indifféremment l'homme ou la femme.
+
+Chapitre II(4)
+[Art. 3, 4, 5, 6, 7, 8] (4)
+
+Chapitre III Ecole d'arts appliqués - Formations et certificats
+Art. 9 Classes préparatoires, ateliers d'apprentissage, enseignement professionnel obligatoire, préparation à la maturité professionnelle
+L'école d'arts appliqués offre les formations suivantes :
+a) une formation préparatoire permettant de déceler et de développer les dons et qualités des élèves pour les préparer :
+1° en un an à l'entrée en apprentissage en école,
+2° en 2 ans par des cours d'expression artistique à l'entrée à l'école supérieure des beaux-arts; (2)
+b) la formation pratique et l'enseignement professionnel aux apprentis en école à plein temps, en 3 ou 4 ans, menant au certificat fédéral de capacité notamment pour les
+professions de bijoutier-joailler, céramiste, couturière, dessinateur d'intérieur et graphiste;
+c) l'enseignement professionnel obligatoire aux apprentis en entreprise;
+d) l'enseignement de culture générale complémentaire au certificat fédéral de capacité menant à la maturité professionnelle d'orientation artistique, conformément au règlement
+de la maturité professionnelle, du 11 janvier 1995.
+
+Chapitre IV Organisation et direction
+Art. 10 Organisation
+L'école des arts décoratifs comprend deux divisions dont chacune dispose de son budget propre :
+1° la haute école d'arts appliqués comportant les filières de formation HES, ainsi qu'un centre de compétences;
+2° l'école d'arts appliqués comportant les formations, en école et en entreprise, énumérées à l'article 9 du présent règlement.
+Art. 11 Direction
+1 L'école des arts décoratifs est dirigée par un directeur.
+2 Le directeur propose au département les autres membres de la direction avec lesquels il forme le conseil de direction.
+3 Il est responsable de la direction pédagogique, scientifique et administrative ainsi que de la gestion humaine et matérielle de son école, sous réserve des compétences des organes
+de la HES-SO.
+4 Il met en oeuvre, dans son école, les missions spécifiques de l'enseignement professionnel supérieur dans les domaines de la recherche appliquée et de transferts de technologies.
+
+Chapitre V Etudiants, élèves et parents : participation et devoirs liés au comportement des étudiants et
+élèves
+Art. 12 Participation des étudiants, élèves et parents
+1 L'étudiant et l'élève, et si ce dernier est mineur son représentant légal, doivent être entendus avant qu'une décision affectant sensiblement sa situation ne soit prise par l'école. Les
+dispositions en matière d'évaluation de travaux et d'examens demeurent réservées.
+2 (4)
+3 Pour l'école d'arts appliqués, la participation des élèves et de leurs parents est assurée conformément aux articles 10 et 11 du règlement de l'enseignement secondaire.
+Art. 13 Devoirs relatifs au comportement des étudiants et élèves en général
+Les règles générales concernant la discipline et la fréquentation des études est définies par le règlement de l'enseignement secondaire.
+
+Chapitre VI Coordination interne et externe
+[Art. 14, 15, 16, 17] (4)
+Art. 18 Ecole d'arts appliqués - Coordination interne
+La coordination interne est assurée par la direction en collaboration avec :
+a) les maîtres de classes dont les responsabilités sont définies à l'article 8 du règlement de l'enseignement secondaire;
+b) les présidents de filière et de groupe. Le président de chaque filière ou groupe, en principe un maître nommé, est élu chaque année à bulletins secrets par les membres
+enseignant dans la filière ou les membres du groupe.
+c) le conseil de classe comprenant l'ensemble des maîtres enseignant dans une classe qui arrête notamment les résultats relatifs à la promotion et à l'obtention du certificat.
+d) les conférences partielles, par niveau, par branche ou discipline;
+e) les conférences de métier comprenant tous les maîtres enseignant aux élèves d'un même métier, coordonnent les programmes des diverses disciplines, informent les maîtres
+sur l'évolution du métier et suivent l'évolution de la technique. Présidée par un membre de la direction, chaque conférence de métier se réunit au moins en début et en fin d'année
+scolaire.
+f) les groupes d'études mandatés par la direction.
+
+Art. 19 Ecole d'arts appliqués - Coordination externe
+Pour l'école d'arts appliqués la coordination externe est assurée par la direction en liaison avec les milieux professionnels en général par une commission consultative instaurée
+conformément à l'article 139 de la loi sur la formation professionnelle.
+
+Chapitre VII Participation du corps enseignant - Pratique professionnelle
+Art. 20 Corps enseignant - Associations professionnelles
+1 La direction de l'école des arts décoratifs assure la liaison avec l'ensemble du corps enseignant par :
+a) la conférence générale des maîtres de l'école d'arts appliqués dont le rôle est précisé par l'article 9, alinéa 1 du règlement de l'enseignement secondaire.
+b) la commission mixte de la haute école d'arts appliqués;
+c) le conseil paritaire de l'école d'arts appliqués, selon l'article 9, alinéa 3 du règlement de l'enseignement secondaire.
+2 La direction de l'école des arts décoratifs entretient des liens, avec les comités des associations professionnelles qui représentent les maîtres, selon l'article 9, alinéa 4 du règlement
+de l'enseignement secondaire.
+Art. 21 Pratique professionnelle
+Une pratique professionnelle est exigée de l'enseignant chargé des disciplines de formation artistique et professionnelle en plus des titres professionnels requis par la loi fédérale sur les
+hautes écoles spécialisées ou par la loi sur l'instruction publique.
+
+Chapitre VIII Ecole d'arts appliqués - Contrat d'apprentissage, conditions d'admission, stagiaires
+Art. 22 Ateliers - Contrat d'apprentissage
+1 Un contrat d'apprentissage est conclu entre l'école et l'apprenti qui suit la formation pratique et l'enseignement professionnel en école. Il est approuvé par l'office pour l'orientation, la
+formation professionnelle et continue, conformément à l'article 11 de la loi sur la formation professionnelle.(3)
+2 Conformément à l'article 52 de la loi sur la formation professionnelle, ces apprentissages sont soumis aux dispositions du titre II de cette loi. En outre, les dispositions fédérales sur
+l'enseignement professionnel leur sont applicables par analogie, pour autant qu'elles ne soient pas spécifiques de l'apprentissage en entreprise.
+Art. 23(2) Conditions d'admission
+1 Sont admis en principe en classe préparatoire ou en 1 re année d'apprentissage en école, les élèves promus de 9 e du cycle d'orientation ayant 15 ans révolus.
+2 Pour être admis, tout élève doit en outre réussir le concours d'entrée. Le concours se déroule en deux phases sur un thème imposé dans le domaine des arts plastiques et sur la
+composition d'une rédaction. La première phase se déroule à domicile, la deuxième en école.
+3 Le jury, composé de maîtresses et maîtres de l'école nommés par la direction et d'un ou plusieurs représentants de maîtresses et maîtres de dessin du cycle d'orientation et d'autres
+écoles genevoises, propose à la direction les élèves pouvant être admis :
+a) en 1 re année d'apprentissage en école;
+b) en classe préparatoire.
+Demeurent réservées les directives internes établies par les directions générales du cycle d'orientation et de l'enseignement postobligatoire, approuvées par le conseiller ou la
+conseillère d'Etat responsable du département de l'instruction publique.
+4 L'admission des élèves qui ne sont pas issus d'une école publique suisse est régie par l'article 17 du règlement de l'enseignement secondaire. Ces élèves sont soumis au concours
+d'entrée.
+5 Les élèves provenant de 9 e année des écoles publiques suisses sont admis sur concours, pour autant que leur formation puisse être considérée comme équivalente à celle des
+élèves promus de 9e année de l'enseignement public genevois.
+6 Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la maturité professionnelle, du 11 janvier 1995.
+Art. 24 Classes préparatoires et ateliers d'apprentissage - Temps d'essai
+1 Les élèves ne sont admis définitivement qu'après un temps d'essai de 3 mois.
+2 A la fin de la période d'essai, l'élève doit satisfaire aux conditions de promotion prévues à l'article 31.
+3 La direction peut autoriser un élève qui ne remplit pas toutes les conditions à terminer la classe où il a été admis à l'essai, si sa conduite et son application sont satisfaisantes et si ses
+progrès permettent d'espérer qu'il puisse régulariser sa situation jusqu'à la fin de l'année scolaire.
+Art. 25 Stagiaires
+Dans la mesure des places disponibles dans ses ateliers, l'école peut accepter, pour une brève période, des stagiaires souhaitant recevoir une information en prévision de leur
+orientation professionnelle. Il en va de même s'agissant de stagiaires souhaitant suivre temporairement un ou plusieurs cours afin d'obtenir un complément de formation
+professionnelle. Les conditions d'admission et le statut des stagiaires sont fixés par le règlement interne de l'école.
+
+Chapitre IX Ecole d'arts appliqués - Appréciation du travail et conditions de promotions
+Art. 26 Classes préparatoires et ateliers d'apprentissage - Coefficients
+Pour le calcul de la moyenne générale, des coefficients sont attribués aux moyennes des diverses disciplines. Ces coefficients sont définis par des directives internes de l'école et sont
+transmis aux élèves et à leurs parents ou répondant au début de l'année scolaire. Il en va de même de la classification des cours en cours d'atelier, généraux théoriques.
+Art. 27 Classes préparatoires et ateliers d'apprentissage - Critique du travail
+Pour les cours dits généraux et les cours dits d'atelier, tout élève a droit, indépendamment de l'appréciation chiffrée, à une explication et à un commentaire de son travail donnés en
+présence des autres élèves.
+Art. 28 Classes préparatoires et ateliers d'apprentissage - Bulletin
+1 Au moins 5 fois par année, un bulletin renseigne l'élève, ses parents ou son répondant sur la qualité de son travail.
+2 Les notes des disciplines enseignées doivent figurer sur ce bulletin au minimum 2 fois par année.
+3 Le bulletin doit être signé par les parents ou le répondant de l'élève mineur ou par l'élève majeur.
+Art. 29 Notes
+Toute évaluation chiffrée d'un travail d'élève ou d'étudiant s'effectue conformément à l'article 29 de l'ordonnance sur la formation professionnelle, du 7 novembre 1979.
+Art. 30 Apprentis en entreprise
+1 Pour les élèves qui suivent l'enseignement professionnel obligatoire, la note semestrielle pour chaque discipline est la moyenne des notes arrondie à celle qui est la plus proche de
+l'échelle; un résultat médian entre 2 notes de l'échelle étant forcé à la note supérieure. Pour les branches enseignées sur un semestre, la moyenne est calculée au dixième.
+2 La moyenne générale semestrielle est arrondie au dixième.
+Art. 31 Passage des classes préparatoires en ateliers d'apprentissage
+1 Pour être admis en 1 re année, les élèves ayant suivi les classes préparatoires doivent avoir obtenu des résultats suffisants au terme de l'année préparatoire; celle-ci ne peut être
+doublée. Ils doivent en outre réussir un concours d'entrée qui a généralement lieu en juin. Le coefficient de valeur attribué aux résultats annuels de la classe préparatoire est de 2 et
+celui attribué aux résultats de concours de 1.
+2 Le passage des élèves en 1 re année est subordonné à l'obtention d'une moyenne générale de 4. Cependant, il n'est toléré :
+a) pour les cours généraux : qu'une seule branche dont la moyenne est inférieure à 3,5 et aucune moyenne inférieure à 2;
+b) pour les cours théoriques : qu'une seule branche dont la moyenne est inférieure à 3,5 et aucune moyenne inférieure à 2.
+Art. 32 Promotion dans les degrés supérieurs
+1 Pour être promu au terme de la 1 re, 2 e et 3 e année en atelier d'apprentissage, l'élève doit obtenir une moyenne générale de 4 et une moyenne des branches d'atelier de 4.
+Cependant il n'est toléré :
+a) pour les cours généraux : qu'une seule branche dont la moyenne est inférieure à 3,5 et aucune moyenne inférieure à 2;
+b) pour les cours théoriques : qu'une seule branche dont la moyenne est inférieure à 3,5 et aucune moyenne inférieure à 2.
+2 Il est possible de doubler une année en atelier d'apprentissage. Un second échec est éliminatoire.
+3 L'élève dont les absences sont de plus de 100 heures au cours d'une année scolaire peut ne pas être promu.
+4 Le conseil de direction de l'école, sur proposition de la conférence des maîtres de la classe, peut néanmoins accorder la promotion à des élèves qui, sans satisfaire toutes les
+conditions requises, méritent cette mesure, notamment par les progrès qu'ils ont accomplis au cours de l'année. Un élève ne peut pas bénéficier de cette mesure deux fois de suite.
+Art. 33 Apprentis en entreprise - Contrôle des résultats scolaires
+1 Le maître d'apprentissage et le représentant légal peuvent en tout temps prendre connaissance des résultats obtenus par l'élève en consultant « l'avis permanent des résultats
+
+scolaires ».
+2 Lorsque à la fin du semestre ou de l'année scolaire l'élève obtient des résultats insuffisants, la direction du secteur informe les signataires du contrat ainsi que l'office qui prend, le cas
+échéant, les dispositions nécessaires, conformément à l'article 49, alinéa 2, de la loi sur la formation professionnelle.
+Mesures en cours d'année
+
+3 Dès qu'un élève obtient un résultat insuffisant dans une discipline, il peut s'inscrire à un cours d'appoint en s'adressant au maître enseignant la discipline ou au doyen.
+
+Chapitre X Ecole d'arts appliqués - Certificat, certificat fédéral de capacité, certificat de maturité
+professionnelle d'orientation artistique
+Art. 34 Atelier d'apprentissage - Certificat, certificat fédéral de capacité, diplôme de fin d'études
+1 Un certificat est délivré à la fin de la dernière année d'études à l'élève qui obtient une moyenne générale de 4 et une moyenne des branches d'atelier de 4.
+2 A la fin de la dernière année d'études, l'élève doit se présenter aux examens de fin d'apprentissage organisés conformément aux articles 54 à 65 de la loi sur la formation
+professionnelle.
+3 L'élève obtient :
+a) le certificat fédéral de capacité s'il réussit l'examen de fin d'apprentissage prévu par le règlement fédéral régissant l'apprentissage de la profession considérée;
+b) le diplôme de fin d'études de l'école s'il a reçu le certificat fédéral de capacité et si, dans sa dernière année, il a une moyenne générale de 4,5 et une moyenne d'atelier de 4,5.
+4 Le diplôme porte la mention « très bien » si la moyenne générale est comprise entre 5,5 et 6; « bien » si la moyenne générale va de 5 à 5,49.
+Art. 35 Apprentissage en entreprise - Certificat fédéral de capacité, certificat de fin d'études professionnelles théoriques
+1 A la fin de la dernière année d'études, l'élève doit se présenter aux examens de fin d'apprentissage organisés conformément aux articles 54 à 65 de la loi sur la formation
+professionnelle.
+2 L'élève obtient :
+a) le certificat fédéral de capacité s'il réussit l'examen de fin d'apprentissage prévu par le règlement fédéral régissant l'apprentissage de la profession considérée;
+b) le certificat de fin d'études professionnelles théoriques s'il obtient une moyenne générale de 4,5 au moins, moyenne constituée des notes générales annuelles obtenues durant
+tout l'apprentissage. En cas de redoublement, seules les notes obtenues durant l'année doublée sont prises en considération.
+Art. 36 Certificat de maturité d'orientation artistique
+Le certificat de maturité professionnelle d'orientation artistique est régi par le règlement relatif à la maturité professionnelle.
+
+Chapitre XI Ecole des arts décoratifs - Gratuité - Taxes, fournitures et matériel, travaux des étudiants et
+élèves
+Art. 37 Gratuité des études - Taxes
+1 Les étudiants et élèves qui remplissent les conditions de l'article 10 de la loi sur l'encouragement aux études bénéficient de la gratuité de la formation.
+2 Les autres étudiants et élèves paient une taxe semestrielle de 500 F.
+3 Les étudiants et élèves dont les parents ou le répondant ne sont pas domiciliés dans le canton, doivent s'acquitter en un seul versement de leur taxe pour toute l'année. Celle-ci est
+payable au début de l'année scolaire.
+4 Des exonérations de taxes sont accordées conformément aux articles 9 à 12 de la loi sur l'encouragement aux études et de son règlement d'application.
+Art. 38 Fourniture et matériel scolaire
+1 Un émolument pour les fournitures et matériel scolaire mis à disposition des étudiants de la haute école d'arts appliqués peut être perçu selon l'article 51 de la loi sur l'instruction
+publique.
+2 La mise à disposition de fournitures et de matériel scolaire pour les élèves de l'école d'arts appliqués est réglée par l'article 25, alinéas 3 et 4 du règlement de l'enseignement
+secondaire.
+Art. 39 Travaux des étudiants et élèves
+1 Les travaux, les oeuvres littéraires et artistiques, les inventions et les dessins et modèles industriels réalisés par les étudiants ou élèves dans le cadre de l'enseignement ou d'un
+mandat de recherche confié à leur école, restent propriété du canton; sont réservés les droits des tiers en cas de participation de l'école à des programmes communs de recherche et de
+développement avec d'autres écoles ou avec des entreprises.
+2 Les ressources perçues en relation avec les travaux d'étudiants ou d'élèves entrent dans les ressources de l'école concernée.
+3 (4)
+4 L'utilisation et la publication des travaux des étudiants et élèves, et notamment des travaux de diplôme sont subordonnées à l'accord de la direction.
+5 Lorsqu'une invention effectuée par un étudiant dans le cadre de l'enseignement ou d'un mandat de recherche confié à son école présente une réelle importance économique, le
+département détermine dans quelle mesure une indemnité spéciale peut lui être allouée.
+
+Chapitre XII Voies de droit
+Art 40(4)
+Art. 41(1)
+Art. 42 Ecole d'arts appliqués - Recours au chef du département
+1 L'échec au certificat fédéral de capacité ainsi que l'échec au certificat de maturité professionnelle peuvent faire l'objet d'un recours auprès du conseiller d'Etat chargé du département
+dans les limites de l'article 43 du présent règlement.
+2 Le délai de recours est de 30 jours dès la communication de la décision attaquée.
+3 La décision du conseiller d'Etat chargé du département peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès sa communication dans les limites de l'article 43
+du présent règlement.
+Recours hiérarchique
+
+4 Sous réserve de l'alinéa 1 du présent article et des dispositions particulières relatives aux sanctions disciplinaires prévues dans le règlement de l'enseignement secondaire et dans la
+loi fédérale, et dans les limites de l'article 43 du présent règlement, toute décision de l'école peut faire l'objet d'un recours adressé par écrit à l'instance supérieure dans un délai de 30
+jours à compter de sa communication.
+Art. 43 Ecole d'arts appliqués - Contrôle des notes scolaires
+1 Une note scolaire ou d'examen(s) ne peut être revue qu'à l'occasion :
+a) d'une non-promotion;
+b) d'un refus de certificat ou diplôme de fin d'études;
+c) de l'attribution d'une note finale de discipline insuffisante, reprise ultérieurement comme note de discipline d'examen de fin d'apprentissage ou de maturité professionnelle
+d) de l'échec au certificat fédéral de capacité ou à la maturité professionnelle.
+2 Dans ces cas, le recours ne peut toutefois être formé que pour violation du droit. L'établissement arbitraire d'un point de fait est assimilé à la violation du droit.
+
+Chapitre XIII Dispositions diverses, transitoires et finales
+Art. 44 Règlement interne de l'école des arts décoratifs
+Le règlement interne de l'école des arts décoratifs qui précise le présent règlement est approuvé par le département.
+Art. 45 Dispositions transitoires
+Les élèves qui entament à la rentrée 1997-1998 la 2 e et 3 e année d'études pour l'obtention d'un diplôme de l'école supérieure d'arts appliqués sont régis jusqu'à l'obtention de ce
+diplôme par les articles 22 et 22A et 24 du règlement de l'école des arts décoratifs, du 7 juillet 1976 appliqués à titre des dispositions transitoires.
+Art. 46 Clause abrogatoire
+Le règlement de l'école des arts décoratifs, du 7 juillet 1976, est abrogé.
+Art. 47 Entrée en vigueur
+Le présent règlement entre en vigueur le 20 octobre 1997.
+
+RSG
+
+Intitulé
+
+C 1 10.62
+
+R de l’école des arts décoratifs
+
+Date d'adoption
+
+Entrée en vigueur
+
+22.10.1997
+
+20.10.1997
+
+17.05.2000
+18.06.2003
+23.03.2005
+02.11.2005
+
+25.05.2000
+26.06.2003
+02.04.2005
+15.10.2005
+
+Modifications :
+1. n.t. : 40; a. : 41
+2. n.t. : 7° cons., 1/b 1°, 5, 9/a 2°, 17/b-d, 23
+3. n.t. : 22/1
+4. a. : chap. II, 3-8, 12/2, 14-17, 39/3, 40
