@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.400"
 title: "Gesetz über die Krankenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2005-01-23"
-source: "https://www.lexfind.ch/tolv/15604/de"
+version: "2005-10-23"
+source: "https://www.lexfind.ch/tolv/15606/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3662"
 format: "pdf"
 ---
@@ -116,7 +116,7 @@ Kontrollstelle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 14
 
 1
-1. 5. 2005 70
+1. 1. 2006 72
 
 834.400
 
@@ -227,7 +227,7 @@ publiziert am 15. 3. 1997).
 3)
 
 3
-1. 5. 2005 70
+1. 1. 2006 72
 
 834.400
 
@@ -327,7 +327,7 @@ Abs. 5 (beigefügt als Abs. 4 durch GRB vom 17. 12. 1992) in der Fassung des
 GRB vom 12. 3. 1997 und erweitert durch GRB vom 24. 10. 2001.
 
 5
-1. 5. 2005 70
+1. 1. 2006 72
 
 834.400
 
@@ -435,7 +435,7 @@ berücksichtigen.
 § 24 aufgehoben durch GRB vom 12. 3. 1997 (wirksam seit 1. 1. 1998).
 
 7
-1. 5. 2005 70
+1. 1. 2006 72
 
 834.400
 
@@ -536,7 +536,7 @@ am 15. 3. 1997).
 28)
 
 9
-1. 5. 2005 70
+1. 1. 2006 72
 
 834.400
 
@@ -631,7 +631,7 @@ publiziert am 15. 3. 1997); Abs. 2 beigefügt durch GRB vom 19. 11. 2003 (wirksa
 35)
 
 11
-1. 5. 2005 70
+1. 1. 2006 72
 
 834.400
 
@@ -730,7 +730,7 @@ Abs. 2 und 3. Abs. 2 ergänzt um den letzten Satz durch GRB vom 16. 9. 1998
 (wirksam seit 4. 1. 2004).
 
 13
-1. 5. 2005 70
+1. 1. 2006 72
 
 834.400
 
@@ -816,7 +816,7 @@ Verwaltung vom 22. April 1976 sowie dem Gesetz über die Verwaltungsrechtspflege
 § 54 samt Titel: Siehe Fussnote 42.
 
 15
-1. 5. 2005 70
+1. 1. 2006 72
 
 834.400
 
@@ -868,9 +868,15 @@ Krankenversicherung: G
 Der Finanzierungsbedarf der ÖKK Basel bemisst sich für das Jahr
 1991 (Basisjahr gemäss § 36 dieses Gesetzes) auf 73,5 Millionen Franken.
 6
-Allfällige, am 1. Januar 2004 geltende Subventionsverträge sind von
-der Aufhebung der Bestimmungen über die Risiko- und Betriebsbeiträge nicht berührt. Der Regierungsrat legt dem Grossen Rat bis
-30. Juni 2005 eine Vorlage mit Übergangsbestimmungen zur Abschaffung von § 26 GKV vor, mit welcher die Risikobeiträge an die ÖKK gestaffelt abgebaut werden.45)
+Am 1. Januar 2004 geltende Subventionsverträge sind von der Aufhebung der Bestimmungen über die Risiko- und Betriebsbeiträge nicht
+berührt. Von 2007–2012 werden die Risikobeiträge an die ÖKK in folgenden Schritten auf Null abgebaut:45)
+Risikobeitrag 2007 = 80% der gesamten Risikobeiträge für das Jahr 2006
+Risikobeitrag 2008 = 70% der gesamten Risikobeiträge für das Jahr 2006
+Risikobeitrag 2009 = 60% der gesamten Risikobeiträge für das Jahr 2006
+Risikobeitrag 2010 = 50% der gesamten Risikobeiträge für das Jahr 2006
+Risikobeitrag 2011 = 40% der gesamten Risikobeiträge für das Jahr 2006
+Risikobeitrag 2012 = 20% der gesamten Risikobeiträge für das Jahr 2006
+Risikobeitrag 2013 = 0
 Reserveäufnung
 § 60. Soweit die gemäss Übernahmebilanz der ÖKK Basel-Stadt bestehenden Reserven nicht ausreichen, stattet der Kanton die ÖKK mit
 den gemäss Eröffnungsbilanz notwendigen Mitteln für die Äufnung
@@ -893,18 +899,27 @@ vorliegenden Gesetzes;
 c) das Gesetz über Staatsbeiträge im Gesundheitswesen (GSG) vom
 10. November 1966.
 
+45)
+
+§ 59 Abs. 6 (beigefügt durch GRB vom 19. 11. 2003) in der Fassung des GRB
+vom 7. 9. 2005 (wirksam seit 23. 10. 2005; Ratschlag Nr. 03.1666.02, Kommissionsbericht Nr. 03.1666.03).
+46)
+§ 61: Diese Änderungen werden hier nicht abgedruckt.
+
+17
+1. 1. 2006 72
+
+834.400
+
+Kranken- und Unfallversicherung
+
 V. Rechtskraft und Wirksamkeit
 
 § 63. Dieses Gesetz ist zu publizieren und der Gesamtheit der Stimmberechtigten vorzulegen. Es wird nach Eintritt der Rechtskraft auf den
 1. Januar des auf die Abstimmung folgenden Jahres wirksam.47)
 
-45)
-
-§ 59 Abs. 6 beigefügt durch GRB vom 19. 11. 2003 (wirksam seit 4. 1. 2004).
-§ 61: Diese Änderungen werden hier nicht abgedruckt.
 47)
-Wirksam seit 1. 1. 1991.
-46)
 
-17
-1. 5. 2005 70
+18
+
+Wirksam seit 1. 1. 1991.
