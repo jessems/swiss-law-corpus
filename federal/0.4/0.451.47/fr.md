@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Accord du 15 août 1996 sur la conservation des oiseaux d'eaux migrateurs d'Afrique-Eurasie (avec annexes)"
 lang: "fr"
-version: "1999-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/19991101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-19991101-fr-pdf-a.pdf"
+version: "2005-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20051031/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20051031-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclu à la Haye le 15 août 1996
 Signé par la Suisse le 15 octobre 19961
 Entré en vigueur pour la Suisse le 1er novembre 1999
 
-(Etat le 6 juillet 2004)
+(Etat le 7 mars 2006)
 
 Les Parties contractantes,
 rappelant que la Convention sur la conservation des espèces migratrices appartenant
@@ -35,13 +35,15 @@ générations présentes et futures;
 conscientes des avantages économiques, sociaux, culturels et récréatifs découlant
 des prélèvements de certaines espèces d’oiseaux d’eau migrateurs et des valeurs environnementale, écologique, génétique, scientifique, esthétique, récréative, culturelle, éducative, sociale et économique des oiseaux d’eau migrateurs en général;
 convaincues que tout prélèvement d’oiseaux d’eau migrateurs doit être effectué
-conformément au concept de l’utilisation durable, en tenant compte de l’état de conservation de l’espèce concernée sur l’ensemble de son aire de répartition ainsi que de
-ses caractéristiques biologiques;
+conformément au concept de l’utilisation durable, en tenant compte de l’état de
+conservation de l’espèce concernée sur l’ensemble de son aire de répartition ainsi
+que de ses caractéristiques biologiques;
 conscientes que les oiseaux d’eau migrateurs sont particulièrement vulnérables car
 leur migration s’effectue sur de longues distances et qu’ils sont dépendants de
 réseaux de zones humides dont la superficie diminue et qui se dégradent du fait
 d’activités humaines non conformes au principe de l’utilisation durable, comme le
-souligne la Convention relative aux zones humides d’importance internationale, particulièrement comme habitats des oiseaux d’eau4, 1971;
+souligne la Convention relative aux zones humides d’importance internationale,
+particulièrement comme habitats des oiseaux d’eau4, 1971;
 
 RO 2004 3249
 1
@@ -348,7 +350,8 @@ immédiatement aux Parties par le secrétariat de l’accord;
 (d) accomplit toute autre tâche qui lui sera confiée par la Réunion des Parties.
 4. Lorsque, de l’opinion du comité technique, une situation d’urgence se déclare,
 requérant l’adoption de mesures immédiates en vue d’éviter une détérioration de
-l’état de conservation d’une ou de plusieurs espèces d’oiseaux d’eau migrateurs, celui-ci peut demander au secrétariat de l’accord de réunir d’urgence les Parties
+l’état de conservation d’une ou de plusieurs espèces d’oiseaux d’eau migrateurs,
+celui-ci peut demander au secrétariat de l’accord de réunir d’urgence les Parties
 concernées. Les Parties en cause se réunissent dès que possible, en vue d’établir rapidement un mécanisme accordant des mesures de protection aux espèces identifiées
 comme soumises à une menace particulièrement sérieuse. Lorsqu’une recommandation a été adoptée à une réunion d’urgence, les Parties concernées s’informent mutuellement et informent le secrétariat de l’accord des mesures qu’elles ont prises
 pour la mettre en œuvre, ou des raisons qui ont empêché cette mise en œuvre.
@@ -442,11 +445,13 @@ Amendement de l’accord
 1. Le présent Accord peut être amendé à toute session, ordinaire ou extraordinaire,
 de la Réunion des Parties.
 2. Toute Partie peut formuler des propositions d’amendement.
-3. Le texte de toute proposition d’amendement accompagnée de son exposé des motifs est communiqué au secrétariat de l’accord au moins cent cinquante jours avant
-l’ouverture de la session. Le secrétariat de l’accord en adresse aussitôt copie aux
-Parties. Tout commentaire fait par les Parties sur le texte est communiqué au secrétariat de l’accord au plus tard soixante jours avant l’ouverture de la session. Aussitôt
-que possible après l’expiration de ce délai, le secrétariat communique aux Parties
-tous les commentaires reçus à ce jour.
+3. Le texte de toute proposition d’amendement accompagnée de son exposé des
+motifs est communiqué au secrétariat de l’accord au moins cent cinquante jours
+avant l’ouverture de la session. Le secrétariat de l’accord en adresse aussitôt copie
+aux Parties. Tout commentaire fait par les Parties sur le texte est communiqué au
+secrétariat de l’accord au plus tard soixante jours avant l’ouverture de la session.
+Aussitôt que possible après l’expiration de ce délai, le secrétariat communique aux
+Parties tous les commentaires reçus à ce jour.
 4. Un amendement au présent Accord, autre qu’un amendement à ses annexes, est
 adopté à la majorité des deux-tiers des Parties présentes et votantes et entre en vigueur pour les Parties qui l’ont accepté le trentième jour après la date à laquelle
 deux-tiers des Parties à l’accord à la date de l’adoption de l’amendement ont déposé
@@ -1078,7 +1083,8 @@ figurant au tableau 1 de la présente annexe (ci-après appelé «le tableau 1»
 
 1.2
 
-Le tableau 1 constitue une partie intégrante de la présente annexe. Toute référence au Plan d’action constitue aussi une référence au tableau 1.
+Le tableau 1 constitue une partie intégrante de la présente annexe. Toute
+référence au Plan d’action constitue aussi une référence au tableau 1.
 
 2
 
@@ -1128,8 +1134,7 @@ d)
 
 0.451.47
 
-tion dans la mesure où ledit prélèvement a un effet défavorable sur
-l’état de conservation de la population concernée;
+mesure où ledit prélèvement a un effet défavorable sur l’état de conservation de la population concernée;
 réglementera les modes de prélèvements;
 établira des limites de prélèvement, lorsque cela s’avère approprié, et
 instituera des contrôles adéquats afin de s’assurer que ces limites sont
@@ -1210,7 +1215,8 @@ d’oiseaux d’eau migrateurs figurant au tableau 1.
 
 2.5.2
 
-Les Parties, si elles le jugent nécessaire, s’assurent que des précautions appropriées sont prises pour éviter que s’échappent accidentellement des
+Les Parties, si elles le jugent nécessaire, s’assurent que des précautions
+appropriées sont prises pour éviter que s’échappent accidentellement des
 oiseaux captifs appartenant à des espèces non indigènes.
 
 2.5.3
@@ -1289,8 +1295,9 @@ tableau 1, y compris les habitats des populations qui sont dispersées.
 3.3
 
 Réhabilitation et restauration
-Chaque fois que cela est possible et approprié, les Parties s’efforcent de réhabiliter et de restaurer les zones qui étaient précédemment importantes pour
-les populations figurant au tableau 1.
+Chaque fois que cela est possible et approprié, les Parties s’efforcent de
+réhabiliter et de restaurer les zones qui étaient précédemment importantes
+pour les populations figurant au tableau 1.
 
 4
 
@@ -1437,7 +1444,8 @@ l’état et des tendances des populations.
 
 5.3
 
-Les Parties coopèrent en vue d’améliorer l’évaluation des tendances des populations d’oiseaux en tant que critère indicatif de l’état de ces populations.
+Les Parties coopèrent en vue d’améliorer l’évaluation des tendances des
+populations d’oiseaux en tant que critère indicatif de l’état de ces populations.
 
 5.4
 
@@ -1457,7 +1465,6 @@ que les techniques les plus appropriées pour leur conservation et leur gestion.
 Les Parties s’efforcent de réaliser des études sur les effets de la disparition et
 de la dégradation des zones humides ainsi que des perturbations sur la capacité d’accueil des zones humides utilisées par les populations figurant au
 tableau 1, ainsi que sur les habitudes (patrons) de migration de ces populations.
-
 25
 
 0.451.47
@@ -1614,7 +1621,8 @@ populations comptant entre environ 10 000 et environ 25 000 individus.
 
 Catégorie 3:
 
-populations comptant entre environ 25 000 et environ 100 000 individus et considérées comme menacées en raison d’une:
+populations comptant entre environ 25 000 et environ 100 000
+individus et considérées comme menacées en raison d’une:
 (a) concentration sur un petit nombre de sites à un stade quelconque
 de leur cycle annuel;
 (b) dépendance à l’égard d’un type d’habitat qui est gravement
@@ -1628,7 +1636,9 @@ présente Annexe.
 Colonne B
 Catégorie 1:
 
-Populations comptant entre environ 25 000 et environ 100 000 individus et qui ne remplissent pas les critères de la colonne A ci-dessus.
+Populations comptant entre environ 25 000 et environ 100 000
+individus et qui ne remplissent pas les critères de la colonne A
+ci-dessus.
 
 Catégorie 2:
 
@@ -2260,7 +2270,7 @@ Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie
 
 0.451.47
 
-Champ d’application de l’accord le 25 février 2004
+Champ d’application le 31 octobre 2005
 Etats parties
 
 Ratification
@@ -2276,6 +2286,8 @@ Albanie
 Allemagne
 Bénin
 Bulgarie*
+Communauté européenne
+(CE/UE/CEE)
 Congo (Brazzaville)
 Croatie
 Danemarka
@@ -2286,6 +2298,7 @@ Finlande*
 France
 Gambie
 Géorgie
+Ghana
 Guinée
 Guinée équatoriale
 Hongrie*
@@ -2294,6 +2307,8 @@ Israël
 Jordanie
 Kenya
 Liban
+Libye
+Lituanie
 Luxembourg
 Macédoine
 Mali
@@ -2301,21 +2316,38 @@ Maurice
 Moldova
 Monaco
 Niger
+Nigéria
 Ouganda
+Ouzbékistan
 Pays-Bas
 Portugal
 Roumanie
-Royaume-Uni*
-Gibraltar
-Guernesey
-Ile de Man
-Jersey
 
 1er janvier
 20 juin
 9 décembre
 26 octobre
 23 novembre
+
+2002
+2001 A
+1998
+1999 Si
+1999
+
+1er avril
+1er septembre
+1er novembre
+1er janvier
+1er février
+
+2002
+2001
+1999
+2000
+2000
+
+27 juillet
 30 août
 26 juin
 29 octobre
@@ -2326,6 +2358,7 @@ Jersey
 30 septembre
 12 mars
 28 mai
+25 juillet
 4 mars
 3 octobre
 17 décembre
@@ -2334,6 +2367,8 @@ Jersey
 12 mars
 9 mars
 30 septembre
+31 mars
+23 août
 12 septembre
 1er novembre
 18 octobre
@@ -2341,61 +2376,14 @@ Jersey
 17 janvier
 15 juin
 31 août
+13 avril
 22 septembre
+30 janvier
 15 août
 11 décembre
 4 juillet
-22 février
-22 février
-22 février
-22 février
-22 février
 
-1er avril
-1er septembre
-1er novembre
-1er janvier
-1er février
-1er novembre
-1er septembre
-1er janvier
-1er mars
-1er novembre
-1er novembre
-1er janvier
-1er décembre
-1er novembre
-1er août
-1er novembre
-1er janvier
-1er mars
-1er août
-1er novembre
-1er novembre
-1er juin
-1er décembre
-1er décembre
-1er février
-1er janvier
-1er janvier
-1er avril
-1er novembre
-1er novembre
-1er décembre
-1er novembre
-1er mars
-1er octobre
-1er novembre
-1er novembre
-1er novembre
-1er novembre
-1er novembre
-
-2002
-2001 A
-1998
-1999 Si
-1999
+2005
 1999
 2000 A
 1999
@@ -2406,6 +2394,7 @@ Jersey
 2003
 1999
 2001 A
+2005 A
 1999 Si
 2002 A
 2002 A
@@ -2414,6 +2403,8 @@ Jersey
 1997 Si
 2001 A
 2002 A
+2005 A
+2004 A
 2003
 1999 A
 1999
@@ -2421,21 +2412,50 @@ Jersey
 2001 A
 1999
 1999
+2004 A
 2000 A
+2004 A
 1996 Si
 2003 A
 2000
-1999
-1999
-1999
-1999
-1999
 
-2002
-2001
-1999
-2000
-2000
+1er octobre
+1er novembre
+1er septembre
+1er janvier
+1er mars
+1er novembre
+1er novembre
+1er janvier
+1er décembre
+1er novembre
+1er août
+1er octobre
+1er novembre
+1er janvier
+1er mars
+1er août
+1er novembre
+1er novembre
+1er juin
+1er décembre
+1er juin
+1er novembre
+1er décembre
+1er février
+1er janvier
+1er janvier
+1er avril
+1er novembre
+1er novembre
+1er juillet
+1er décembre
+1er avril
+1er novembre
+1er mars
+1er octobre
+
+2005
 1999
 2000
 2000
@@ -2446,6 +2466,7 @@ Jersey
 2003
 1999
 2001
+2005
 1999
 2003
 2003
@@ -2454,29 +2475,40 @@ Jersey
 1999
 2001
 2002
+2005
+2004
 2003
 2000
 2000
 2001
 2001
 1999
-1999
-2000
 1999
 2004
 2000
+2004
 1999
-1999
-1999
-1999
-1999
-
+2004
+2000
 37
 
 0.451.47
 
+Protection de la nature et du paysage
+
 Etats parties
 
+Ratification
+Adhésion (A)
+Signature sans
+réserve de ratification
+(Si)
+
+Royaume-Uni*
+Gibraltar
+Guernesey
+Ile de Man
+Jersey
 Sainte-Hélène et dépendances
 (Ascension et Tristan da
 Cunha)
@@ -2489,22 +2521,32 @@ Suisse
 Syrie
 Tanzanie
 Togo
+Tunisie
 Ukraine
-*
 
-a
+22 février
+22 février
+22 février
+22 février
+22 février
 
-38
+1999
+1999
+1999
+1999
+1999
 
-Protection de la nature et du paysage
+1er novembre
+1er novembre
+1er novembre
+1er novembre
+1er novembre
 
-Ratification
-Adhésion (A)
-Signature sans
-réserve de ratification
-(Si)
-
-Entrée en vigueur
+1999
+1999
+1999
+1999
+1999
 
 22 février
 27 avril
@@ -2516,19 +2558,8 @@ Entrée en vigueur
 30 mai
 31 août
 22 mars
+26 avril
 18 octobre
-
-1er novembre
-1er novembre
-1er juillet
-1er octobre
-1er novembre
-1er novembre
-1er novembre
-1er août
-1er novembre
-1er novembre
-1er janvier
 
 1999
 1999 Si
@@ -2540,7 +2571,21 @@ Entrée en vigueur
 2003 A
 1999
 1999
+2005 A
 2002
+
+1er novembre
+1er novembre
+1er juillet
+1er octobre
+1er novembre
+1er novembre
+1er novembre
+1er août
+1er novembre
+1er novembre
+1er juillet
+1er janvier
 
 1999
 1999
@@ -2552,11 +2597,20 @@ Entrée en vigueur
 2003
 1999
 1999
+2005
 2003
 
-Réserves et déclarations, voir ci-après.
+*
+
+a
+
+38
+
+Entrée en vigueur
+
+Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
 être consultés à l’adresse du site Internet du Ministère des Affaires étrangères des
-Pays-Bas: www.minbuza.nl ou obtenus (en français et en anglais) à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+Pays-Bas: ou obtenus (en français et en anglais) à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 Avec une réserve concernant le Groënland.

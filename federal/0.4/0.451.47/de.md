@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Abkommen vom 15. August 1996 zur Erhaltung der afrikanisch-eurasischen wandernden Wasservögel (mit Anhängen)"
 lang: "de"
-version: "1999-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/19991101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-19991101-de-pdf-a.pdf"
+version: "2005-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20051031/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20051031-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Den Haag am 15. August 1996
 Von der Schweiz unterzeichnet am 15. Oktober 19962
 In Kraft getreten für die Schweiz am 1. November 1999
 
-(Stand am 6. Juli 2004)
+(Stand am 7. März 2006)
 
 Die Vertragsparteien –
 eingedenk dessen, dass das Übereinkommen zur Erhaltung der wandernden wildlebenden Tierarten von 19793 ermutigt, auf internationaler Ebene gemeinsame
@@ -396,7 +396,8 @@ Das Sekretariat des Abkommens konsultiert
 (a) regelmässig das Sekretariat des Übereinkommens und gegebenenfalls die für
 die Sekretariatsaufgaben zuständigen Gremien im Rahmen von Abkommen,
 die nach Artikel IV Absätze 3 und 4 des Übereinkommens geschlossen wurden und die für wandernde Wasservögel von Belang sind, sowie des Übereinkommens von 1971 über Feuchtgebiete, insbesondere als Lebensraum für
-Wasser- und Watvögel, von internationaler Bedeutung, des Übereinkommens von 19736 über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen, des Afrikanischen Übereinkommens von 1968
+Wasser- und Watvögel, von internationaler Bedeutung, des Übereinkommens von 19736 über den internationalen Handel mit gefährdeten Arten frei
+lebender Tiere und Pflanzen, des Afrikanischen Übereinkommens von 1968
 über die Erhaltung der Natur und der natürlichen Hilfsquellen, des Übereinkommens von 19797 über die Erhaltung der europäischen wildlebenden
 Pflanzen und Tiere und ihrer natürlichen Lebensräume sowie des Übereinkommens von 1992 über die biologische Vielfalt im Hinblick darauf, dass
 die Versammlung der Vertragsparteien mit den Vertragsparteien dieser
@@ -584,19 +585,14 @@ Breitengrad; von dort in Richtung Osten und Südosten über den Viscount Melvill
 Sund, Prince Regent Inlet, den Golf von Boothia, das Foxe Becken, den Foxe Kanal
 und die Hudsonstrasse bis zu einem im nordwestlichen Atlantik gelegenen Punkt,
 dessen Koordinaten 60° nördliche Breite und 60° westliche Länge sind; von dort
-gegen Südosten durch den nordwestlichen Atlantik bis zu einem Punkt dessen
-Koordinaten 50° nördliche Breite und 30° westliche Länge sind; von dort entlang
-dem 30. westlichen Längengrad bis zum 10. nördlichen Breitengrad; von dort gegen
-Südosten bis zur Schnittstelle des Äquators mit dem 20. westlichen Längengrad; von
-dort gegen Süden entlang dem 20. westlichen Längengrad bis zum 40. südlichen
-Breitengrad; von dort gegen Osten entlang dem 40. südlichen Breitengrad bis zum
-60. östlichen Längengrad; von dort gegen Norden entlang dem 60. östlichen
-Längengrad bis zum 35. nördlichen Breitengrad; von dort gegen Nordosten, in
-einem Grosskreisbogen bis zu einem im westlichen Altai gelegenen Punkt, dessen
-Koordinaten 49° nördliche Breite und 87° 27’ östliche Länge sind; von dort in einem
-Grosskreisbogen durch Zentralsibirien bis an die Küste des Nördlichen Eismeeres
-bei 130° östlicher Breite; von dort entlang dem 130. östlichen Breitengrad bis zum
-Nordpol. Das Abkommensgebiet ist auf der beiliegenden Karte eingezeichnet.
+gegen Südosten durch den nordwestlichen Atlantik bis zu einem Punkt dessen Koordinaten 50° nördliche Breite und 30° westliche Länge sind; von dort entlang dem 30.
+westlichen Längengrad bis zum 10. nördlichen Breitengrad; von dort gegen Südosten bis zur Schnittstelle des Äquators mit dem 20. westlichen Längengrad; von dort
+gegen Süden entlang dem 20. westlichen Längengrad bis zum 40. südlichen Breitengrad; von dort gegen Osten entlang dem 40. südlichen Breitengrad bis zum 60.
+östlichen Längengrad; von dort gegen Norden entlang dem 60. östlichen Längengrad
+bis zum 35. nördlichen Breitengrad; von dort gegen Nordosten, in einem Grosskreisbogen bis zu einem im westlichen Altai gelegenen Punkt, dessen Koordinaten
+49° nördliche Breite und 87° 27’ östliche Länge sind; von dort in einem Grosskreisbogen durch Zentralsibirien bis an die Küste des Nördlichen Eismeeres bei 130°
+östlicher Breite; von dort entlang dem 130. östlichen Breitengrad bis zum Nordpol.
+Das Abkommensgebiet ist auf der beiliegenden Karte eingezeichnet.
 
 Karte des Abkommensgebiet9
 
@@ -1108,7 +1104,7 @@ d)
 
 2.1.3
 
-Wenn es keine anderen zufriedenstellenden Lösungen gibt, können die
+Wenn es keine anderen zufrieden stellenden Lösungen gibt, können die
 Vertragsparteien Ausnahmen von den in Absatz 2.1.1 und 2.1.2 erlassenen
 Verboten zulassen, unter Vorbehalt der Bestimmungen in Artikel III Absatz 5 des Übereinkommens, und zwar aus folgenden Gründen:
 a) um wichtige Schäden an Kulturen, Gewässern und Fischereigebieten zu
@@ -2220,7 +2216,7 @@ Asien SW (Wi) (M. m. merganser)
 
 Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
 
-Geltungsbereich des Abkommens am 25. Februar 2004
+Geltungsbereich am 31. Oktober 2005
 Vertragsstaaten
 
 Ratifikation
@@ -2228,7 +2224,7 @@ Beitritt (B)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -2238,10 +2234,13 @@ Bulgarien*
 Dänemarka
 Deutschland
 Dschibuti
+Europäische Gemeinschaft
+(EG/EU/EWG)
 Finnland*
 Frankreich
 Gambia
 Georgien
+Ghana
 Guinea
 Irland
 Israel
@@ -2250,6 +2249,8 @@ Kenia
 Kongo (Brazzaville)
 Kroatien
 Libanon
+Libyen
+Litauen
 Luxemburg
 Mali
 Mauritius
@@ -2258,6 +2259,7 @@ Moldau
 Monaco
 Niederlande
 Niger
+Nigeria
 Portugal
 Rumänien
 Schweden*
@@ -2265,12 +2267,6 @@ Schweiz
 Senegal
 Slowakei*
 Slowenien
-Spanien
-Südafrika
-Sudan
-Syrien
-Tansania
-Togo
 
 4. März
 1999
@@ -2285,6 +2281,23 @@ Togo
 1999
 9. Dezember 1998
 31. Dezember 2003 B
+
+1. November 1999
+1. September 2001
+1. Januar
+2003
+1. Januar
+2000
+1. Februar
+2000
+1. Januar
+2000
+1. November 1999
+1. März
+2004
+
+27. Juli
+2005
 29. Oktober
 1999
 30. September 2003
@@ -2292,6 +2305,8 @@ Togo
 1999
 28. Mai
 2001 B
+25. Juli
+2005 B
 4. März
 1999 U
 30. Mai
@@ -2307,6 +2322,10 @@ Togo
 26. Juni
 2000 B
 30. September 2002 B
+31. März
+2005 B
+23. August
+2004 B
 12. September 2003
 18. Oktober
 1999
@@ -2321,6 +2340,8 @@ Togo
 1996 U
 31. August
 1999
+13. April
+2004 B
 11. Dezember 2003 B
 4. Juli
 2000
@@ -2334,37 +2355,17 @@ Togo
 2001 B
 23. Juli
 2003 B
-30. März
-1999
-1. Januar
-2002
-31. Dezember 1996 U
-30. Mai
-2003 B
-31. August
-1999
-22. März
-1999
 
-1. November 1999
-1. September 2001
-1. Januar
-2003
-1. Januar
-2000
-1. Februar
-2000
-1. Januar
-2000
-1. November 1999
-1. März
-2004
+1. Oktober
+2005
 1. Januar
 2000
 1. Dezember 2003
 1. November 1999
 1. August
 2001
+1. Oktober
+2005
 1. November 1999
 1. August
 2003
@@ -2375,6 +2376,9 @@ Togo
 1. November 1999
 1. September 2000
 1. Dezember 2002
+1. Juni
+2005
+1. November 2004
 1. Dezember 2003
 1. Januar
 2000
@@ -2387,6 +2391,8 @@ Togo
 1. November 1999
 1. November 1999
 1. November 1999
+1. Juli
+2004
 1. März
 2004
 1. Oktober
@@ -2398,14 +2404,6 @@ Togo
 2001
 1. Oktober
 2003
-1. November 1999
-1. April
-2002
-1. November 1999
-1. August
-2003
-1. November 1999
-1. November 1999
 39
 
 0.451.47
@@ -2419,11 +2417,19 @@ Beitritt (B)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Spanien
+Südafrika
+Sudan
+Syrien
+Tansania
+Togo
+Tunesien
 Uganda
 Ukraine
 Ungarn*
+Usbekistan
 Vereinigtes Königreich*
 Gibraltar
 Guernsey
@@ -2433,10 +2439,25 @@ St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
 
+30. März
+1999
+1. Januar
+2002
+31. Dezember 1996 U
+30. Mai
+2003 B
+31. August
+1999
+22. März
+1999
+26. April
+2005 B
 22. September 2000 B
 18. Oktober
 2002
 17. Dezember 2002 B
+30. Januar
+2004 B
 22. Februar
 1999
 22. Februar
@@ -2448,11 +2469,23 @@ Cunha)
 22. Februar
 1999
 
+1. November 1999
+1. April
+2002
+1. November 1999
+1. August
+2003
+1. November 1999
+1. November 1999
+1. Juli
+2005
 1. Dezember 2000
 1. Januar
 2003
 1. März
 2003
+1. April
+2004
 1. November 1999
 1. November 1999
 1. November 1999
@@ -2464,6 +2497,7 @@ Cunha)
 1. November 1999
 
 *
+
 a
 
 40
@@ -2471,7 +2505,8 @@ a
 1999
 
 Vorbehalte und Erklärungen siehe hiernach.
-Mit einem Vorbehalt betreffend Grönland.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite des Aussenministeriums der Niederlande
-www.minbuza.nl eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, (in Französisch und Englisch) bezogen werden.
+Texte können auf der Internet-Seite des Aussenministeriums der Niederlande eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, (in Französisch
+und Englisch) bezogen werden.
+Mit einem Vorbehalt betreffend Grönland.
