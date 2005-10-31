@@ -3,105 +3,85 @@ jurisdiction: "AR"
 number: "955.34.1"
 title: "Vorläufige Verordnung zum Gesetz über die Spielautomaten und Spielbetriebe"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/8918/de"
+version: "2005-11-01"
+source: "https://www.lexfind.ch/tolv/187141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2464"
 format: "pdf"
 ---
 
-855
+925
 
 Ausserrhodische Gesetzessammlung
 
 955.34.1
 
 Vorläufige Verordnung
-zum Gesetz über die Spielautomaten und
-Spielbetriebe
-vom 9. Dezember 2003
+zum Gesetz über die Spielautomaten
+und Spielbetriebe
+Änderung vom 18. Oktober 2005
+Der Regierungsrat von Appenzell Ausserrhoden
 
-Der Regierungsrat des Kantons Appenzell A.Rh.
-gestützt auf Art. 87 Abs. 4 der Kantonsverfassung und das Gesetz vom
-11. September 2000 über die Spielautomaten und Spielbetriebe1)
-verordnet:
+beschliesst:
+
+I.
+Die vorläufige Verordnung vom 9. Dezember 2003 zum Gesetz über die Spielautomaten und Spielbetriebe wird wie folgt geändert:
 
 Art. 1
-
-Anzahl
-
-In einem Spielbetrieb dürfen maximal 4 und in einem ständig betriebenen
+In einem Spielbetrieb dürfen maximal 20 und in einem ständig betriebenen
 Gastgewerbebetrieb maximal 2 Geschicklichkeitsspielautomaten aufgestellt
 und betrieben werden.
 
 Art. 2
-
-Maximaleinsatz- und -gewinn
-
-Der Einsatz bei Geschicklichkeitsspielautomaten beträgt maximal 5 Franken.
-1
-
-Der Gewinn pro Geschicklichkeitsspiel darf das 100fache des jeweiligen Einsatzes nicht übersteigen.
+(Abs. 1 unverändert)
 2
 
-1)
+Der Gewinn pro Geschicklichkeitsspiel darf 500 Franken nicht übersteigen.
 
-bGS 955.34
+Art. 3
+
+Vernetzung, Jackpotsysteme, Sonderspiele
+
+1
+Die Vernetzung von Jackpotsystemen und Sonderspielen an mehreren Geschicklichkeitsspielautomaten ist verboten.
+
+Das Betreiben von Jackpotsystemen am gleichen Geschicklichkeitsspielautomaten kann bewilligt werden, sofern die Voraussetzungen dazu erfüllt sind.
+
+2
 
 955.34.1
-Art. 3
-1
+
+3
 
 Vorläufige Verordnung
 über Spielautomaten und Spielbetriebe
 
-855
+925
 
-Vernetzungssysteme
+Der einzelne Jackpot darf maximal 2500 Franken nicht übersteigen.
 
-Die Vernetzung von mehreren Geschicklichkeitsspielautomaten ist verboten.
+Sonderspiele am gleichen Geschicklichkeitsspielautomaten können bewilligt werden, sofern sie den Maximalgewinn von insgesamt 500 Franken
+nicht übersteigen.
 
-Die Vernetzung von maximal zehn Spielen am gleichen Geschicklichkeitsspielautomat kann bewilligt werden, sofern die Voraussetzungen dazu erfüllt
-sind.
-2
+4
 
-Art. 4
+Art. 3a
 
-Abgaben
+Geldwechseleinrichtungen
 
-Erfolgt die Inbetriebnahme eines Geschicklichkeitsspielautomaten während
-des Jahres, wird pro rata Rechnung gestellt.
-1
+Geldwechseleinrichtungen dürfen in Geschicklichkeitsspielautomaten integriert sein.
 
-Bei Zahlungsausständen verwirkt eine Bewilligung für Geschicklichkeitsspielautomaten.
+Art. 3b
 
-2
+Gewinn- oder Kreditspeichereinrichtungen
+
+Gewinn- oder Kreditspeichereinrichtungen an Geschicklichkeitsspielautomaten sind gestattet.
 
 Art. 5
 
 Übergangsbestimmung
 
-Vom Bund vor dem 22. April 1998 homologierte Geldspielautomaten, die
-nach dem neuen Gesetz1) als Glücksspielautomaten gelten, dürfen bis zum
-31. März 2005 am bisherigen Standort weiterbetrieben werden, sofern eine
-gültige kantonale Bewilligung vorliegt.
-1
+Für die Gewährleistung einer einwandfreien Betriebsführung gelten die übrigen Vorschriften des kantonalen Spiel- und Lotterierechts für Spielsäle und
+Geldspielautomaten, namentlich das Bewilligungsverfahren, der Jugendschutz, die baulichen und technischen Voraussetzungen.
 
-Nach Ablauf dieser Übergangsfrist dürfen in Spiellokalen und Gastgewerbebetrieben nur noch Spielautomaten im Sinne des neuen Gesetzes betrieben
-werden.
-
-2
-
-Für die Gewährleistung einer einwandfreien Betriebsführung gelten während
-der Übergangsfrist die übrigen Vorschriften des kantonalen Spiel- und Lotterierechts für Spielsäle und Geldspielautomaten, namentlich das Bewilligungsverfahren, der Jugendschutz, die baulichen und technischen Voraussetzungen.
-
-3
-
-Art. 6
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. Januar 2004 in Kraft.
-
-1)
-
-SR 935.52
+II.
+Die Änderung tritt am 1. November 2005 in Kraft.
