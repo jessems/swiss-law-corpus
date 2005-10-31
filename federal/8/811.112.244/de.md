@@ -4,8 +4,8 @@ sr: "811.112.244"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/680"
 title: "Verordnung des EDI vom 21. Oktober 2004 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Genf"
 lang: "de"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/680/20041101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-680-20041101-de-pdf-a.pdf"
+version: "2005-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/680/20051101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-680-20051101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 über die Erprobung eines besonderen Ausbildungs- und
 Prüfungsmodells an der medizinischen Fakultät
 der Universität Genf
-vom 21. Oktober 2004 (Stand am 2. November 2004)
+vom 21. Oktober 2004 (Stand am 1. November 2005)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 46a der Allgemeinen Medizinalprüfungsverordnung
@@ -233,6 +233,26 @@ vom 19. November 19804 über die Prüfungen für Ärzte beurteilt.
 3 Jede Prüfung kann aus höchstens vier Teilprüfungen bestehen, diese können sich
 
 gegenseitig kompensieren.
+Art. 7a5
+
+Kombinierte Einzelprüfung in Psychiatrie
+
+1 Die Einzelprüfung in Psychiatrie des zweiten Teils der Schlussprüfung für Ärztin-
+
+nen und Ärzte gemäss Artikel 13 Absatz 2 Buchstabe b Ziffer 2 der Verordnung
+vom 19. November 19806 über die Prüfungen für Ärzte setzt sich aus folgenden
+zwei Teilprüfungen zusammen:
+a.
+
+praktische Prüfung
+
+b.
+
+theoretische Prüfung im Sinne von Artikel 13 Buchstabe a.
+
+2 Die Note der kombinierten Einzelprüfung Psychiatrie ergibt sich aus dem Durch-
+
+schnitt der Noten der beiden Teilprüfungen.
 Art. 8
 
 Kreditpunktesystem
@@ -265,7 +285,22 @@ nisse mit.
 2 Die Ortspräsidentin oder der Ortspräsident teilt den Studierenden die Prüfungser-
 
 gebnisse nach Abschluss der Prüfungen mittels Verfügung mit.
+4
+5
+6
+
+4
+
+SR 811.112.2
+Eingefügt durch Ziff. I der V des EDI vom 17. Okt. 2005 (AS 2005 4825).
+SR 811.112.2
+
+Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
+an der Universität Genf
+
 Art. 11
+
+811.112.244
 
 Prüfungswiederholung
 
@@ -276,19 +311,7 @@ werden; die Prüfungen der darauf folgenden Studienjahre können zweimal wiederh
 
 folgenden Studienjahres wiederholt werden. Im vierten Studienjahr gilt dies auch für
 die EKM.
-
-4
-
-4
-
-SR 811.112.2
-
-Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
-an der Universität Genf
-
 Art. 12
-
-811.112.244
 
 Endgültiger Ausschluss
 
@@ -303,7 +326,7 @@ Art. 13
 Arten von Prüfungsverfahren
 
 Abgesehen von den Prüfungsverfahren im Sinne der AMV und der Verordnung vom
-30. Juni 19835 über Einzelheiten des Verfahrens bei den eidgenössischen Medizinalprüfungen kann die Fakultät die folgenden besonderen Verfahren anwenden:
+30. Juni 19837 über Einzelheiten des Verfahrens bei den eidgenössischen Medizinalprüfungen kann die Fakultät die folgenden besonderen Verfahren anwenden:
 a.
 
 Wahlantwortverfahren in Verbindung mit anderen Fragetypen, deren Validität zur Beurteilung der Leistung überprüft und bestätigt wurde;
@@ -332,15 +355,24 @@ Bericht
 
 ten Bericht mit Überlegungen zu ihren eigenen Lernerfahrungen in einer von der
 Fakultät festgelegten Ausbildungseinheit.
-2 Der
+2 Der Bericht wird von zwei Examinatorinnen oder Examinatoren unabhängig von-
 
-Bericht wird von zwei Examinatorinnen oder Examinatoren unabhängig
-voneinander bewertet.
+einander bewertet.
 Art. 15
 
 OSKP
 
 1 Die OSKP dient der Beurteilung der praktischen Fertigkeiten der Studierenden.
+7
+
+SR 811.112.18
+
+5
+
+811.112.244
+
+Medizinalpersonen
+
 2 Sie umfasst mehrere aufeinander folgende Stationen und dauert höchstens vier
 
 Stunden.
@@ -351,17 +383,7 @@ Prüfung zuständig.
 
 oder einem Examinator auf der Grundlage von Evaluationskriterien beurteilt, die im
 kantonalen Recht festgelegt sind.
-
-5
-
-SR 811.112.18
-
-5
-
-811.112.244
 Art. 16
-
-Medizinalpersonen
 
 SMP
 
@@ -399,6 +421,9 @@ Art. 18
 Gebühren
 
 Es werden die folgenden Prüfungsgebühren erhoben:
+
+6
+
 a.
 
 75 Franken für jedes Modul des ersten Jahres, insgesamt 150 Franken für
@@ -413,26 +438,20 @@ c.
 
 100 Franken für die EKM.
 
+Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
+an der Universität Genf
+
 Art. 19
+
+811.112.244
 
 Entschädigung für Freipraktizierende
 
 Frei praktizierende Ärztinnen und Ärzte erhalten für ihre Mitwirkung bei Prüfungen
 nach dieser Verordnung auf die Entschädigungsansätze, die in den Artikeln 7 und 11
-der Verordnung vom 12. November 19846 über die Gebühren und Entschädigungen
+der Verordnung vom 12. November 19848 über die Gebühren und Entschädigungen
 bei den eidgenössischen Medizinalprüfungen festgelegt sind, einen Zuschlag von
 200 Prozent.
-
-6
-
-6
-
-SR 811.112.11
-
-Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
-an der Universität Genf
-
-811.112.244
 
 6. Abschnitt: Auswertung des Modells und Berichterstattung
 Art. 20
@@ -446,7 +465,7 @@ Art. 21
 
 Aufhebung geltenden Rechts
 
-Die Verordnung vom 25. August 19957 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Genf
+Die Verordnung vom 25. August 19959 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Genf
 wird aufgehoben.
 Art. 22
 
@@ -466,24 +485,38 @@ werden die Zulassungsbedingungen für die Prüfungen des zweiten Teils der Schlu
 
 bisherigen Recht bestandenen Prüfungen sowie die Prüfungen bzw. die Beurteilungen berücksichtigt werden, die im Rahmen von Modellen oder der traditionellen
 Studiengänge für die Medizinalberufe an anderen Fakultäten absolviert bzw. vorgenommen wurden.
-5
 
-Änderungen des Studienprogramms und der Prüfungsordnung, die auf diese Verordnung zurückzuführen sind, müssen den Studierenden spätestens auf Beginn des
-entsprechenden Studienjahres bekannt gegeben werden.
-Art. 23
+8
+9
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. November 2004 in Kraft.
-
-7
-
+SR 811.112.11
 [AS 1995 4369, 1999 1434, 2000 2808, 2002 3652 Anhang Ziff. 2]
 
 7
 
 811.112.244
 
+Medizinalpersonen
+
+5
+
+Änderungen des Studienprogramms und der Prüfungsordnung, die auf diese Verordnung zurückzuführen sind, müssen den Studierenden spätestens auf Beginn des
+entsprechenden Studienjahres bekannt gegeben werden.
+Art. 22a10
+
+Übergangsbestimmung für die kombinierte Psychiatrieprüfung
+
+Die kombinierte Psychiatrieprüfung wird erstmals im Studienjahr 2005/2006 für
+Studentinnen und Studenten, die das vierte Studienjahr im Jahr 2004 begonnen
+haben, durchgeführt.
+Art. 23
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. November 2004 in Kraft.
+
+10
+
 8
 
-Medizinalpersonen
+Eingefügt durch Ziff. I der V des EDI vom 17. Okt. 2005 (AS 2005 4825).
