@@ -4,8 +4,8 @@ sr: "0.231.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659"
 title: "Convention de Berne pour la protection des œuvres littéraires et artistiques, révisée à Paris le 24 juillet 1971 (avec annexe)"
 lang: "fr"
-version: "2004-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20040105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20040105-fr-pdf-a.pdf"
+version: "2005-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20051101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20051101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,13 +21,13 @@ Approuvée par l’Assemblée fédérale le 4 juin 19921
 Instrument de ratification déposé par la Suisse le 25 juin 1993
 Entrée en vigueur pour la Suisse le 25 septembre 1993
 
-(Etat le 9 mars 2004)
+(Etat le 28 février 2006)
 
 Les pays de l’Union,
 également animés du désir de protéger d’une manière aussi efficace et aussi uniforme que possible les droits des auteurs sur leurs œuvres littéraires et artistiques,
-Reconnaissant l’importance des travaux de la Conférence de révision tenue à Stockholm en 1967,
-Ont résolu de réviser l’Acte2 adopté par la Conférence de Stockholm, tout en laissant
-sans changement les articles 1 à 20 et 22 à 26 de cet Acte.
+reconnaissant l’importance des travaux de la Conférence de révision tenue à Stockholm en 1967,
+ont résolu de réviser l’Acte2 adopté par la Conférence de Stockholm, tout en laissant
+sans changement les art. 1 à 20 et 22 à 26 de cet Acte.
 En conséquence, les Plénipotentiaires soussignés, après présentation de leurs pleins
 pouvoirs, reconnus en bonne et due forme, sont convenus de ce qui suit:
 Art. 1
@@ -44,7 +44,7 @@ la géographie, à la topographie, à l’architecture ou aux sciences.
 
 RO 1993 2659; FF 1989 III 465
 1
-Art. 1er al. 1 let. a de l’AF du 4 juin 1992 (RO 1993 2634).
+Art. 1 al. 1 let. a de l’AF du 4 juin 1992 (RO 1993 2634).
 2
 RS 0.231.14
 
@@ -70,11 +70,10 @@ chacune des œuvres qui font partie de ces recueils.
 l’Union. Cette protection s’exerce au profit de l’auteur et de ses ayants droit.
 7) Il est réservé aux législations des pays de l’Union de régler le champ
 d’application des lois concernant les œuvres des arts appliqués et les dessins et modèles industriels, ainsi que les conditions de protection de ces œuvres, dessins et
-modèles, compte tenu des dispositions de l’article 7.4) de la présente Convention.
-Pour les œuvres protégées uniquement comme dessins et modèles dans le pays
-d’origine, il ne peut être réclamé dans un autre pays de l’Union que la protection
-spéciale accordée dans ce pays aux dessins et modèles; toutefois, si une telle protection spéciale n’est pas accordée dans ce pays, ces œuvres seront protégées comme
-œuvres artistiques.
+modèles, compte tenu des dispositions de l’art. 7.4) de la présente Convention. Pour
+les œuvres protégées uniquement comme dessins et modèles dans le pays d’origine,
+il ne peut être réclamé dans un autre pays de l’Union que la protection spéciale accordée dans ce pays aux dessins et modèles; toutefois, si une telle protection spéciale
+n’est pas accordée dans ce pays, ces œuvres seront protégées comme œuvres artistiques.
 8) La protection de la présente Convention ne s’applique pas aux nouvelles du jour
 ou aux faits divers qui ont le caractère de simples informations de presse.
 Art. 2bis
@@ -82,8 +81,7 @@ Art. 2bis
 2) Est réservée également aux législations des pays de l’Union la faculté de statuer
 sur les conditions dans lesquelles les conférences, allocutions et autres œuvres de
 même nature, prononcées en public, pourront être reproduites par la presse, radiodiffusées, transmises par fil au public et faire l’objet des communications publiques
-visées à l’article 11bis.1) de la présente Convention, lorsqu’une telle utilisation est
-justifiée par le but d’information à atteindre.
+visées à l’art. 11bis.1) de la présente Convention, lorsqu’une telle utilisation est justifiée par le but d’information à atteindre.
 3) Toutefois, l’auteur jouit du droit exclusif de réunir en recueil ses œuvres mentionnées aux alinéas précédents.
 
 2
@@ -107,14 +105,13 @@ dans un pays étranger à l’Union et dans un pays de l’Union.
 2) Les auteurs ne ressortissant pas à l’un des pays de l’Union mais ayant leur résidence habituelle dans l’un de ceux-ci sont, pour l’application de la présente Convention, assimilés aux auteurs ressortissant audit pays.
 3) Par «œuvres publiées», il faut entendre les œuvres éditées avec le consentement
 de leurs auteurs, quel que soit le mode de fabrication des exemplaires, pourvu que la
-mise à disposition de ces derniers ait été telle qu’elle satisfasse les besoins raisonnables du public, compte tenu de la nature de l’œuvre. Ne constituent pas une publication la représentation d’une œuvre dramatique, dramatico-musicale ou cinématographique, l’exécution d’une œuvre musicale, la récitation publique d’une œuvre
-littéraire, la transmission ou la radiodiffusion des œuvres littéraires ou artistiques,
+mise à disposition de ces derniers ait été telle qu’elle satisfasse les besoins raisonnables du public, compte tenu de la nature de l’œuvre. Ne constituent pas une publication la représentation d’une œuvre dramatique, dramatico-musicale ou cinématographique, l’exécution d’une œuvre musicale, la récitation publique d’une œuvre littéraire, la transmission ou la radiodiffusion des œuvres littéraires ou artistiques,
 l’exposition d’une œuvre d’art et la construction d’une œuvre d’architecture.
 4) Est considérée comme publiée simultanément dans plusieurs pays toute œuvre
 qui a paru dans deux ou plusieurs pays dans les trente jours de sa première publication.
 Art. 4
 Sont protégés en vertu de la présente Convention, même si les conditions prévues à
-l’article 3 ne sont pas remplies,
+l’art. 3 ne sont pas remplies,
 a)
 
 les auteurs des œuvres cinématographiques dont le producteur a son siège ou
@@ -131,10 +128,6 @@ Art. 5
 d’origine de l’œuvre, des droits que les lois respectives accordent actuellement ou
 accorderont par la suite aux nationaux, ainsi que des droits spécialement accordés
 par la présente Convention.
-2) La jouissance et l’exercice de ces droits ne sont subordonnés à aucune formalité;
-cette jouissance et cet exercice sont indépendants de l’existence de la protection dans
-le pays d’origine de l’œuvre. Par suite, en dehors des stipulations de la présente
-Convention, l’étendue de la protection ainsi que les moyens de recours garantis à
 
 3
 
@@ -142,6 +135,10 @@ Convention, l’étendue de la protection ainsi que les moyens de recours garant
 
 Droit d’auteur
 
+2) La jouissance et l’exercice de ces droits ne sont subordonnés à aucune formalité;
+cette jouissance et cet exercice sont indépendants de l’existence de la protection dans
+le pays d’origine de l’œuvre. Par suite, en dehors des stipulations de la présente
+Convention, l’étendue de la protection ainsi que les moyens de recours garantis à
 l’auteur pour sauvegarder ses droits se règlent exclusivement d’après la législation
 du pays où la protection est réclamée.
 3) La protection dans le pays d’origine est réglée par la législation nationale. Toutefois, lorsque l’auteur ne ressortit pas au pays d’origine de l’œuvre pour laquelle il est
@@ -180,9 +177,6 @@ d’accorder aux œuvres ainsi soumises à un traitement spécial une protection
 large que celle qui leur est accordée dans le pays de la première publication.
 2) Aucune restriction, établie en vertu de l’alinéa précédent, ne devra porter préjudice aux droits qu’un auteur aura acquis sur une œuvre publiée dans un pays de
 l’Union avant la mise à l’exécution de cette restriction.
-3) Les pays de l’Union qui, en vertu du présent article, restreindront la protection
-des droits des auteurs, le notifieront au Directeur général de l’Organisation Mondiale
-de la Propriété Intellectuelle (ci-après désigné «le Directeur général») par une déclaration écrite, où seront indiqués les pays vis-à-vis desquels la protection est restreinte, de même que les restrictions auxquelles les droits des auteurs ressortissant à
 
 4
 
@@ -190,6 +184,9 @@ Convention de Berne révisée à Paris
 
 0.231.15
 
+3) Les pays de l’Union qui, en vertu du présent article, restreindront la protection
+des droits des auteurs, le notifieront au Directeur général de l’Organisation Mondiale
+de la Propriété Intellectuelle (ci-après désigné «le Directeur général») par une déclaration écrite, où seront indiqués les pays vis-à-vis desquels la protection est restreinte, de même que les restrictions auxquelles les droits des auteurs ressortissant à
 ces pays sont soumis. Le Directeur général communiquera aussitôt le fait à tous les
 pays de l’Union.
 Art. 6bis
@@ -197,11 +194,12 @@ Art. 6bis
 desdits droits, l’auteur conserve le droit de revendiquer la paternité de l’œuvre et de
 s’opposer à toute déformation, mutilation ou autre modification de cette œuvre ou à
 toute autre atteinte à la même œuvre, préjudiciables à son honneur ou à sa réputation.
-2) Les droits reconnus à l’auteur en vertu de l’alinéa 1) ci-dessus sont, après sa
-mort, maintenus au moins jusqu’à l’extinction des droits patrimoniaux et exercés par
-les personnes ou institutions auxquelles la législation nationale du pays où la protection est réclamée donne qualité. Toutefois, les pays dont la législation, en vigueur au
+2) Les droits reconnus à l’auteur en vertu de l’al. 1) ci-dessus sont, après sa mort,
+maintenus au moins jusqu’à l’extinction des droits patrimoniaux et exercés par les
+personnes ou institutions auxquelles la législation nationale du pays où la protection
+est réclamée donne qualité. Toutefois, les pays dont la législation, en vigueur au
 moment de la ratification du présent Acte ou de l’adhésion à celui-ci, ne contient pas
-de dispositions assurant la protection après la mort de l’auteur de tous les droits reconnus en vertu de l’alinéa 1) ci-dessus ont la faculté de prévoir que certains de ces
+de dispositions assurant la protection après la mort de l’auteur de tous les droits reconnus en vertu de l’al. 1) ci-dessus ont la faculté de prévoir que certains de ces
 droits ne sont pas maintenus après la mort de l’auteur.
 3) Les moyens de recours pour sauvegarder les droits reconnus dans le présent article sont réglés par la législation du pays où la protection est réclamée.
 Art. 7
@@ -216,13 +214,10 @@ d’une telle œuvre, la durée de la protection expire cinquante ans après cet
 par la présente Convention expire cinquante ans après que l’œuvre a été licitement
 rendue accessible au public. Toutefois, quand le pseudonyme adopté par l’auteur ne
 laisse aucun doute sur son identité, la durée de la protection est celle prévue à
-l’alinéa 1). Si l’auteur d’une œuvre anonyme ou pseudonyme révèle son identité
-pendant la période ci-dessus indiquée, le délai de protection applicable est celui
-prévu à l’alinéa 1). Les pays de l’Union ne sont pas tenus de protéger les œuvres
-anonymes ou pseudonymes pour lesquelles il y a tout lieu de présumer que leur auteur est mort depuis cinquante ans.
-4) Est réservé aux législations des pays de l'Union la faculté de régler la durée de la
-protection des œuvres photographiques et celle des œuvres des arts appliqués protégées en tant qu’œuvres artistiques; toutefois, cette durée ne pourra être inférieure à
-une période de vingt-cinq ans à compter de la réalisation d’une telle œuvre.
+l’al. 1). Si l’auteur d’une œuvre anonyme ou pseudonyme révèle son identité pendant la période ci-dessus indiquée, le délai de protection applicable est celui prévu à
+l’al. 1). Les pays de l’Union ne sont pas tenus de protéger les œuvres anonymes ou
+pseudonymes pour lesquelles il y a tout lieu de présumer que leur auteur est mort
+depuis cinquante ans.
 
 5
 
@@ -230,7 +225,11 @@ une période de vingt-cinq ans à compter de la réalisation d’une telle œuvr
 
 Droit d’auteur
 
-5) Le délai de protection postérieur à la mort de l’auteur et les délais prévus aux alinéas 2), 3) et 4) ci-dessus commencent à courir à compter de la mort ou de
+4) Est réservé aux législations des pays de l’Union la faculté de régler la durée de la
+protection des œuvres photographiques et celle des œuvres des arts appliqués protégées en tant qu’œuvres artistiques; toutefois, cette durée ne pourra être inférieure à
+une période de vingt-cinq ans à compter de la réalisation d’une telle œuvre.
+5) Le délai de protection postérieur à la mort de l’auteur et les délais prévus aux
+al. 2), 3) et 4) ci-dessus commencent à courir à compter de la mort ou de
 l’événement visé par ces alinéas, mais la durée de ces délais n’est calculée qu’à partir du premier janvier de l’année qui suit la mort ou ledit événement.
 6) Les pays de l’Union ont la faculté d’accorder une durée de protection supérieure
 à celles prévues aux alinéas précédents.
@@ -255,9 +254,6 @@ ne porte pas atteinte à l’exploitation normale de l’œuvre ni ne cause un p
 injustifié aux intérêts légitimes de l’auteur.
 3) Tout enregistrement sonore ou visuel est considéré comme une reproduction au
 sens de la présente Convention.
-Art. 10
-1) Sont licites les citations tirées d’une œuvre, déjà rendue licitement accessible au
-public, à condition qu’elles soient conformes aux bons usages et dans la mesure jus-
 
 3
 
@@ -269,7 +265,9 @@ Convention de Berne révisée à Paris
 
 0.231.15
 
-tifiée par le but à atteindre, y compris les citations d’articles de journaux et recueils
+Art. 10
+1) Sont licites les citations tirées d’une œuvre, déjà rendue licitement accessible au
+public, à condition qu’elles soient conformes aux bons usages et dans la mesure justifiée par le but à atteindre, y compris les citations d’articles de journaux et recueils
 périodiques sous forme de revues de presse.
 2) Est réservé l’effet de la législation des pays de l’Union et des arrangements particuliers existant ou à conclure entre eux, en ce qui concerne la faculté d’utiliser licitement, dans la mesure justifiée par le but à atteindre, des œuvres littéraires ou artistiques à titre d’illustration de l’enseignement par le moyen de publications,
 d’émissions de radiodiffusion ou d’enregistrements sonores ou visuels, sous réserve
@@ -292,13 +290,7 @@ Art. 11
 1) Les auteurs d’œuvres dramatiques, dramatico-musicales et musicales jouissent du
 droit exclusif d’autoriser: 1° la représentation et l’exécution publiques de leurs œuvres, y compris la représentation et l’exécution publiques par tous moyens ou procédés; 2° la transmission publique par tous moyens de la représentation et de
 l’exécution de leurs œuvres.
-2) Les mêmes droits sont accordés aux auteurs d’œuvres dramatiques ou dramaticomusicales pendant toute la durée de leurs droits sur l’œuvre originale, en ce qui
-concerne la traduction de leurs œuvres.
-Art. 11bis
-1) Les auteurs d’œuvres littéraires et artistiques jouissent du droit exclusif
-d’autoriser: 1° la radiodiffusion de leurs œuvres ou la communication publique de
-ces œuvres par tout autre moyen servant à diffuser sans fil les signes, les sons ou les
-images; 2° toute communication publique, soit par fil, soit sans fil, de l’œuvre radiodiffusée, lorsque cette communication est faite par un autre organisme que celui
+2) Les mêmes droits sont accordés aux auteurs d’œuvres dramatiques ou dramaticomusicales pendant toute la durée de leurs droits sur l’œuvre originale, en ce qui concerne la traduction de leurs œuvres.
 
 7
 
@@ -306,18 +298,23 @@ images; 2° toute communication publique, soit par fil, soit sans fil, de l’œ
 
 Droit d’auteur
 
+Art. 11bis
+1) Les auteurs d’œuvres littéraires et artistiques jouissent du droit exclusif
+d’autoriser: 1° la radiodiffusion de leurs œuvres ou la communication publique de
+ces œuvres par tout autre moyen servant à diffuser sans fil les signes, les sons ou les
+images; 2° toute communication publique, soit par fil, soit sans fil, de l’œuvre radiodiffusée, lorsque cette communication est faite par un autre organisme que celui
 d’origine; 3° la communication publique, par haut-parleur ou par tout autre instrument analogue transmetteur de signes, de sons ou d’images, de l’œuvre radiodiffusée.
 2) Il appartient aux législations des pays de l’Union de régler les conditions
-d’exercice des droits visés par l’alinéa 1) ci-dessus, mais ces conditions n’auront
-qu’un effet strictement limité au pays qui les aurait établies. Elles ne pourront en
-aucun cas porter atteinte au droit moral de l’auteur, ni au droit qui appartient à
-l’auteur d’obtenir une rémunération équitable fixée, à défaut d’accord amiable, par
-l’autorité compétente.
-3) Sauf stipulation contraire, une autorisation accordée conformément à l’alinéa 1)
-du présent article n’implique pas l’autorisation d’enregistrer, au moyen d’instruments portant fixation des sons ou des images, l’œuvre radiodiffusée. Est toutefois
-réservé aux législations des pays de l’Union le régime des enregistrements éphémères effectués par un organisme de radiodiffusion par ses propres moyens et pour ses
-émissions. Ces législations pourront autoriser la conservation de ces enregistrements
-dans des archives officielles en raison de leur caractère exceptionnel de documentation.
+d’exercice des droits visés par l’al. 1) ci-dessus, mais ces conditions n’auront qu’un
+effet strictement limité au pays qui les aurait établies. Elles ne pourront en aucun cas
+porter atteinte au droit moral de l’auteur, ni au droit qui appartient à l’auteur
+d’obtenir une rémunération équitable fixée, à défaut d’accord amiable, par l’autorité
+compétente.
+3) Sauf stipulation contraire, une autorisation accordée conformément à l’al. 1) du
+présent article n’implique pas l’autorisation d’enregistrer, au moyen d’instruments
+portant fixation des sons ou des images, l’œuvre radiodiffusée. Est toutefois réservé
+aux législations des pays de l’Union le régime des enregistrements éphémères effectués par un organisme de radiodiffusion par ses propres moyens et pour ses émissions. Ces législations pourront autoriser la conservation de ces enregistrements dans
+des archives officielles en raison de leur caractère exceptionnel de documentation.
 Art. 11ter
 1) Les auteurs d’œuvres littéraires jouissent du droit exclusif d’autoriser: 1° la récitation publique de leurs œuvres, y compris la récitation publique par tous moyens ou
 procédés; 2° la transmission publique par tous moyens de la récitation de leurs œuvres.
@@ -334,8 +331,6 @@ des paroles, dont l’enregistrement avec l’œuvre musicale a déjà été aut
 dernier, d’autoriser l’enregistrement sonore de ladite œuvre musicale, avec, le cas
 échéant, les paroles; mais toutes réserves et conditions de cette nature n’auront
 qu’un effet strictement limité au pays qui les aurait établies et ne pourront en aucun
-cas porter atteinte au droit qui appartient à l’auteur d’obtenir une rémunération
-équitable fixée, à défaut d’accord amiable, par l’autorité compétente.
 
 8
 
@@ -343,21 +338,23 @@ Convention de Berne révisée à Paris
 
 0.231.15
 
+cas porter atteinte au droit qui appartient à l’auteur d’obtenir une rémunération équitable fixée, à défaut d’accord amiable, par l’autorité compétente.
 2) Les enregistrements d’œuvres musicales qui auront été réalisés dans un pays de
-l’Union conformément à l’article 13.3) des Conventions signées à Rome le 2 juin
-19284 et à Bruxelles le 26 juin 19485 pourront, dans ce pays, faire l’objet de reproductions sans le consentement de l’auteur de l’œuvre musicale jusqu’à l’expiration
-d’une période de deux années à partir de la date à laquelle ledit pays devient lié par
-le présent Acte.
-3) Les enregistrements faits en vertu des alinéas 1) et 2) du présent article et importés, sans autorisation des parties intéressées, dans un pays où ils ne seraient pas licites, pourront y être saisis.
+l’Union conformément à l’art. 13.3) des Conventions signées à Rome le 2 juin 19284
+et à Bruxelles le 26 juin 19485 pourront, dans ce pays, faire l’objet de reproductions
+sans le consentement de l’auteur de l’œuvre musicale jusqu’à l’expiration d’une période de deux années à partir de la date à laquelle ledit pays devient lié par le présent
+Acte.
+3) Les enregistrements faits en vertu des al. 1) et 2) du présent article et importés,
+sans autorisation des parties intéressées, dans un pays où ils ne seraient pas licites,
+pourront y être saisis.
 Art. 14
-1) Les auteurs d’œuvres littéraires ou artistiques ont le droit exclusif d’autoriser:
-1° l’adaptation et la reproduction cinématographiques de ces œuvres et la mise en
-circulation des œuvres ainsi adaptées ou reproduites; 2° la représentation et
+1) Les auteurs d’œuvres littéraires ou artistiques ont le droit exclusif
+d’autoriser:1° l’adaptation et la reproduction cinématographiques de ces œuvres et la
+mise en circulation des œuvres ainsi adaptées ou reproduites; 2° la représentation et
 l’exécution publiques et la transmission par fil au public des œuvres ainsi adaptées
 ou reproduites.
-2) L’adaptation sous toute autre forme artistique des réalisations cinématographiques tirées d’œuvres littéraires ou artistiques reste soumise, sans préjudice de
-l’autorisation de leurs auteurs, à l’autorisation des auteurs des œuvres originales.
-3) Les dispositions de l’article 13.1) ne sont pas applicables.
+2) L’adaptation sous toute autre forme artistique des réalisations cinématographiques tirées d’œuvres littéraires ou artistiques reste soumise, sans préjudice de l’autorisation de leurs auteurs, à l’autorisation des auteurs des œuvres originales.
+3) Les dispositions de l’art. 13.1) ne sont pas applicables.
 Art. 14bis
 1) Sans préjudice des droits de l’auteur de toute œuvre qui pourrait avoir été adaptée
 ou reproduite, l’œuvre cinématographique est protégée comme une œuvre originale.
@@ -373,13 +370,6 @@ Toutefois, dans les pays de l’Union où la législation reconnaît parmi ces t
 reproduction, la mise en circulation, la représentation et l’exécution publiques, la transmission par fil au public, la radiodiffusion, la communication
 au public, le sous-titrage et le doublage des textes, de l’œuvre cinématographique.
 
-c)
-
-La question de savoir si la forme de l’engagement visé ci-dessus doit, pour
-l’application du sous-alinéa b) précédent, être ou non un contrat écrit ou un
-acte écrit équivalent est réglée par la législation du pays de l’Union où le
-producteur de l’œuvre cinématographique a son siège ou sa résidence habituelle. Est toutefois réservée à la législation du pays de l’Union où la protec-
-
 4
 5
 
@@ -392,19 +382,27 @@ RS 0.231.13
 
 Droit d’auteur
 
-tion est réclamée la faculté de prévoir que cet engagement doit être un
-contrat écrit ou un acte écrit équivalent. Les pays qui font usage de cette faculté devront le notifier au Directeur général par une déclaration écrite qui
-sera aussitôt communiquée par ce dernier à tous les autres pays de l’Union.
+c)
+
+La question de savoir si la forme de l’engagement visé ci-dessus doit, pour
+l’application du sous-al. b) précédent, être ou non un contrat écrit ou un acte
+écrit équivalent est réglée par la législation du pays de l’Union où le producteur de l’œuvre cinématographique a son siège ou sa résidence habituelle.
+Est toutefois réservée à la législation du pays de l’Union où la protection est
+réclamée la faculté de prévoir que cet engagement doit être un contrat écrit
+ou un acte écrit équivalent. Les pays qui font usage de cette faculté devront
+le notifier au Directeur général par une déclaration écrite qui sera aussitôt
+communiquée par ce dernier à tous les autres pays de l’Union.
+
 d)
 
 Par «stipulation contraire ou particulière», il faut entendre toute condition
 restrictive dont peut être assorti ledit engagement.
 
 3) A moins que la législation nationale n’en décide autrement, les dispositions de
-l’alinéa 2) b) ci-dessus ne sont applicables ni aux auteurs des scénarios, des dialogues et des œuvres musicales, créés pour la réalisation de l’œuvre cinématographique, ni au réalisateur principal de celle-ci. Toutefois, les pays de l’Union dont la législation ne contient pas des dispositions prévoyant l’application de l’alinéa 2) b)
-précité audit réalisateur devront le notifier au Directeur général par une déclaration
-écrite qui sera aussitôt communiquée par ce dernier à tous les autres pays de
-l’Union.
+l’al. 2) b) ci-dessus ne sont applicables ni aux auteurs des scénarios, des dialogues et
+des œuvres musicales, créés pour la réalisation de l’œuvre cinématographique, ni au
+réalisateur principal de celle-ci. Toutefois, les pays de l’Union dont la législation ne
+contient pas des dispositions prévoyant l’application de l’al. 2) b) précité audit réalisateur devront le notifier au Directeur général par une déclaration écrite qui sera aussitôt communiquée par ce dernier à tous les autres pays de l’Union.
 Art. 14ter
 1) En ce qui concerne les œuvres d’art originales et les manuscrits originaux des
 écrivains et compositeurs, l’auteur – ou, après sa mort, les personnes ou institutions
@@ -425,12 +423,6 @@ pseudonyme adopté par l’auteur ne laisse aucun doute sur son identité.
 2) Est présumé producteur de l’œuvre cinématographique, sauf preuve contraire, la
 personne physique ou morale dont le nom est indiqué sur ladite œuvre en la manière
 usitée.
-3) Pour les œuvres anonymes et pour les œuvres pseudonymes autres que celles
-dont il est fait mention à l’alinéa 1) ci-dessus, l’éditeur dont le nom est indiqué sur
-l’œuvre est, sans autre preuve, réputé représenter l’auteur; en cette qualité, il est
-fondé à sauvegarder et à faire valoir les droits de celui-ci. La disposition du présent
-alinéa cesse d’être applicable quant l’auteur a révélé son identité et justifié de sa
-qualité.
 
 10
 
@@ -438,6 +430,9 @@ Convention de Berne révisée à Paris
 
 0.231.15
 
+3) Pour les œuvres anonymes et pour les œuvres pseudonymes autres que celles
+dont il est fait mention à l’al. 1) ci-dessus, l’éditeur dont le nom est indiqué sur
+l’œuvre est, sans autre preuve, réputé représenter l’auteur; en cette qualité, il est fondé à sauvegarder et à faire valoir les droits de celui-ci. La disposition du présent alinéa cesse d’être applicable quant l’auteur a révélé son identité et justifié de sa qualité.
 4) a)
 
 Pour les œuvres non publiées dont l’identité de l’auteur est inconnue, mais
@@ -471,8 +466,6 @@ antérieurement reconnue, est tombée dans le domaine public du pays où la prod
 dans les conventions spéciales existantes ou à conclure à cet effet entre pays de
 l’Union. A défaut de semblables stipulations, les pays respectifs régleront, chacun
 pour ce qui le concerne, les modalités relatives à cette application.
-4) Les dispositions qui précèdent s’appliquent également en cas de nouvelles accessions à l’Union et dans le cas où la protection serait étendue par application de
-l’article 7 ou par abandon de réserves.
 
 11
 
@@ -480,23 +473,24 @@ l’article 7 ou par abandon de réserves.
 
 Droit d’auteur
 
+4) Les dispositions qui précèdent s’appliquent également en cas de nouvelles accessions à l’Union et dans le cas où la protection serait étendue par application de
+l’art. 7 ou par abandon de réserves.
 Art. 19
 Les dispositions de la présente Convention n’empêchent pas de revendiquer
 l’application de dispositions plus larges qui seraient édictées par la législation d’un
 pays de l’Union.
 Art. 20
 Les Gouvernements des pays de l’Union se réservent le droit de prendre entre eux
-des arrangements particuliers, en tant que ces arrangements conféreraient aux auteurs des droits plus étendus que ceux accordés par la Convention, ou qu’ils renfermeraient d’autres stipulations non contraires à la présente Convention. Les dispositions des arrangements existants qui répondent aux conditions précitées restent
-applicables.
+des arrangements particuliers, en tant que ces arrangements conféreraient aux auteurs des droits plus étendus que ceux accordés par la Convention, ou qu’ils renfermeraient d’autres stipulations non contraires à la présente Convention. Les dispositions des arrangements existants qui répondent aux conditions précitées restent applicables.
 Art. 21
 1) Des dispositions particulières concernant les pays en voie de développement figurent dans l’Annexe.
-2) Sous réserve des dispositions de l’article 28.1b), l’Annexe forme partie intégrante
+2) Sous réserve des dispositions de l’art. 28.1b), l’Annexe forme partie intégrante
 du présent Acte.
 Art. 22
 1) a)
 
-L’Union a une Assemblée composée des pays de l’Union liés par les articles
-22 à 26.
+L’Union a une Assemblée composée des pays de l’Union liés par les art. 22
+à 26.
 
 b)
 
@@ -515,11 +509,7 @@ i) traite de toutes les questions concernant le maintien et le développement de
 ii) donne au Bureau international de la propriété intellectuelle (ci-après dénommé «Le Bureau international») visé dans la Convention instituant
 l’Organisation Mondiale de la Propriété Intellectuelle6 (ci-après dénommée «l’Organisation») des directives concernant la préparation des
 conférences de révision, compte étant dûment tenu des observations des
-pays de l’Union qui ne sont pas liés par les Articles 22 à 26;
-iii) examine et approuve les rapports et les activités du Directeur général de
-l’Organisation relatifs à l’Union et lui donne toutes directives utiles
-concernant les questions de la compétence de l’Union;
-iv) élit les membres du Comité exécutif de l’Assemblée;
+pays de l’Union qui ne sont pas liés par les Art. 22 à 26;
 
 6
 
@@ -531,9 +521,11 @@ Convention de Berne révisée à Paris
 
 0.231.15
 
-v)
-
-examine et approuve les rapports et les activités de son Comité exécutif
+iii) examine et approuve les rapports et les activités du Directeur général de
+l’Organisation relatifs à l’Union et lui donne toutes directives utiles
+concernant les questions de la compétence de l’Union;
+iv) élit les membres du Comité exécutif de l’Assemblée;
+v) examine et approuve les rapports et les activités de son Comité exécutif
 et lui donne des directives;
 vi) arrête le programme, adopte le budget biennal de l’Union et approuve
 ses comptes de clôture;
@@ -542,7 +534,7 @@ viii) crée les comités d’experts et groupes de travail qu’elle juge utiles
 réalisation des objectifs de l’Union;
 ix) décide quels sont les pays non membres de l’Union et quelles sont les
 organisations intergouvernementales et internationales non gouvernementales qui peuvent être admis à ses réunions en qualité d’observateurs;
-x) adopte les modifications des articles 22 à 26;
+x) adopte les modifications des art. 22 à 26;
 xi) entreprend toute autre action appropriée en vue d’atteindre les objectifs
 de l’Union;
 xii) s’acquitte de toutes autres tâches qu’implique la présente Convention;
@@ -563,23 +555,32 @@ La moitié des pays membres de l’Assemblée constitue le quorum.
 
 c)
 
-Nonobstant les dispositions du sous-alinéa b), si, lors d’une session, le nombre des pays représentés est inférieur à la moitié mais égal ou supérieur au
-tiers des pays membres de l’Assemblée, celle-ci peut prendre des décisions;
-toutefois, les décisions de l’Assemblée, à l’exception de celles qui concernent sa procédure, ne deviennent exécutoires que lorsque les conditions
-énoncées ci-après sont remplies. Le Bureau international communique lesdites décisions aux pays membres de l’Assemblée qui n’étaient pas représentés, en les invitant à exprimer par écrit, dans un délai de trois mois à
-compter de la date de ladite communication, leur vote ou leur abstention. Si,
-à l’expiration de ce délai, le nombre des pays ayant ainsi exprimé leur vote
-ou leur abstention est au moins égal au nombre de pays qui faisait défaut
-pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste acquise.
+Nonobstant les dispositions du sous-al. b), si, lors d’une session, le nombre
+des pays représentés est inférieur à la moitié mais égal ou supérieur au tiers
+des pays membres de l’Assemblée, celle-ci peut prendre des décisions; toutefois, les décisions de l’Assemblée, à l’exception de celles qui concernent
+sa procédure, ne deviennent exécutoires que lorsque les conditions énoncées
+ci-après sont remplies. Le Bureau international communique lesdites décisions aux pays membres de l’Assemblée qui n’étaient pas représentés, en les
+invitant à exprimer par écrit, dans un délai de trois mois à compter de la date
+de ladite communication, leur vote ou leur abstention. Si, à l’expiration de ce
+délai, le nombre des pays ayant ainsi exprimé leur vote ou leur abstention est
+au moins égal au nombre de pays qui faisait défaut pour que le quorum fût
+atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu
+qu’en même temps la majorité nécessaire reste acquise.
 
 d)
 
-Sous réserve des dispositions de l’article 26.2), les décisions de l’Assemblée
+Sous réserve des dispositions de l’art. 26.2), les décisions de l’Assemblée
 sont prises à la majorité des deux tiers des votes exprimés.
 
 e)
 
 L’abstention n’est pas considérée comme un vote.
+
+13
+
+0.231.15
+
+Droit d’auteur
 
 f)
 
@@ -590,11 +591,6 @@ g)
 
 Les pays de l’Union qui ne sont pas membres de l’Assemblée sont admis à
 ses réunions en qualité d’observateurs.
-13
-
-0.231.15
-
-Droit d’auteur
 
 4) a)
 
@@ -615,7 +611,7 @@ Art. 23
 
 Le Comité exécutif est composé des pays élus par l’Assemblée parmi les
 pays membres de celle-ci. En outre, le pays sur le territoire duquel
-l’Organisation a son siège dispose, ex officio, d’un siège au Comité, sous réserve des dispositions de l’article 25.7) b).
+l’Organisation a son siège dispose, ex officio, d’un siège au Comité, sous réserve des dispositions de l’art. 25.7) b).
 
 b)
 
@@ -649,6 +645,12 @@ c)
 
 L’Assemblée réglemente les modalités de l’élection et de la réélection éventuelle des membres du Comité exécutif.
 
+14
+
+Convention de Berne révisée à Paris
+
+0.231.15
+
 6) a)
 
 Le Comité exécutif:
@@ -657,19 +659,13 @@ ii) soumet à l’Assemblée des propositions relatives aux projets de programme
 iii) soumet à l’Assemblée, avec les commentaires appropriés, les rapports
 périodiques du Directeur général et les rapports annuels de vérification
 des comptes;
-
-14
-
-Convention de Berne révisée à Paris
-
-0.231.15
-
 iv) prend toutes mesures utiles en vue de l’exécution du programme de
 l’Union par le Directeur général, conformément aux décisions de
 l’Assemblée et en tenant compte des circonstances survenant entre deux
 sessions ordinaires de ladite Assemblée;
 v) s’acquitte de toutes autres tâches qui lui sont attribuées dans le cadre de
 la présente Convention.
+
 b)
 
 Sur les questions qui intéressent également d’autres Unions administrées par
@@ -711,10 +707,20 @@ ses réunions en qualité d’observateurs.
 Art. 24
 1) a)
 
+7
+
 Les tâches administratives incombant à l’Union sont assurées par le Bureau
 international, qui succède au Bureau de l’Union réuni avec le Bureau de
 l’Union institué par la Convention internationale pour la protection de la
 propriété industrielle7.
+
+RS 0.232.01/.04
+
+15
+
+0.231.15
+
+Droit d’auteur
 
 b)
 
@@ -730,16 +736,6 @@ l’Union et la représente.
 au Bureau international le texte de toute nouvelle loi ainsi que tous textes officiels
 concernant la protection du droit d’auteur.
 3) Le Bureau international publie un périodique mensuel.
-7
-
-RS 0.232.01/.04
-
-15
-
-0.231.15
-
-Droit d’auteur
-
 4) Le Bureau international fournit à tout pays de l’Union, sur sa demande, des renseignements sur les questions relatives à la protection du droit d’auteur.
 5) Le Bureau international procède à des études et fournit des services destinés à
 faciliter la protection du droit d’auteur.
@@ -749,7 +745,7 @@ tout autre comité d’experts du groupe de travail. Le Directeur général ou u
 du personnel désigné par lui est d’office secrétaire de ces organes.
 7) a)
 
-Le Bureau international, selon les directives de l’Assemblée et en coopération avec le Comité exécutif, prépare les conférences de révision des dispositions de la Convention autres que les articles 22 à 26.
+Le Bureau international, selon les directives de l’Assemblée et en coopération avec le Comité exécutif, prépare les conférences de révision des dispositions de la Convention autres que les art. 22 à 26.
 
 b)
 
@@ -780,6 +776,13 @@ présentent pour elle.
 
 2) Le budget de l’Union est arrêté compte tenu des exigences de coordination avec
 les budgets des autres Unions administrées par l’Organisation.
+
+16
+
+Convention de Berne révisée à Paris
+
+0.231.15
+
 3) Le budget de l’Union est financé par les ressources suivantes:
 i)
 
@@ -794,27 +797,27 @@ iii) le produit de la vente des publications du Bureau international concernant
 l’Union et les droits afférents à ces publications;
 iv) les dons, legs et subventions;
 v)
-
-16
-
-les loyers, intérêts et autres revenus divers.
-
-Convention de Berne révisée à Paris
-
 4) a)
 
-0.231.15
-
+les loyers, intérêts et autres revenus divers.
 Pour déterminer sa part contributive dans le budget, chaque pays de l’Union
 est rangé dans une classe et paie ses contributions annuelles sur la base d’un
 nombre d’unités fixé comme suit:
-Classe I .......................................................................................... 25
-Classe II ......................................................................................... 20
-Classe III ........................................................................................ 15
-Classe IV ....................................................................................... 10
-Classe V ......................................................................................... 5
-Classe VI ....................................................................................... 3
-Classe VII ...................................................................................... 1
+Classe I
+Classe II
+Classe III
+Classe IV
+Classe V
+Classe VI
+Classe VII
+
+25
+20
+15
+10
+5
+3
+1
 
 b)
 
@@ -849,6 +852,12 @@ f)
 
 Dans le cas où le budget n’est pas adopté avant le début d’un nouvel exercice, le budget de l’année précédente est reconduit selon les modalités prévues par le règlement financier.
 
+17
+
+0.231.15
+
+Droit d’auteur
+
 5) Le montant des taxes et sommes dues pour des services rendus par le Bureau international au titre de l’Union est fixé par le Directeur général, qui en fait rapport à
 l’Assemblée et au Comité exécutif.
 6) a)
@@ -863,12 +872,6 @@ Le montant du versement initial de chaque pays au fonds précité ou de sa
 participation à l’augmentation de celui-ci est proportionnel à la contribution
 de ce pays pour l’année au cours de laquelle le fonds est constitué ou
 l’augmentation décidée.
-
-17
-
-0.231.15
-
-Droit d’auteur
 
 c)
 
@@ -885,29 +888,26 @@ d’accorder des avances, ce pays dispose ex officio d’un siège au Comité ex
 
 b)
 
-Le pays visé au sous-alinéa a) et l’Organisation ont chacun le droit de dénoncer l’engagement d’accorder des avances moyennant notification par
-écrit. La dénonciation prend effet trois ans après la fin de l’année au cours de
-laquelle elle a été notifiée.
+Le pays visé au sous-al. a) et l’Organisation ont chacun le droit de dénoncer
+l’engagement d’accorder des avances moyennant notification par écrit. La
+dénonciation prend effet trois ans après la fin de l’année au cours de laquelle
+elle a été notifiée.
 
 8) La vérification des comptes est assurée, selon les modalités prévues par le règlement financier, par un ou plusieurs pays de l’Union ou par des contrôleurs extérieurs, qui sont, avec leur consentement, désignés par l’Assemblée.
 Art. 26
-1) Des propositions de modification des articles 22, 23, 24, 25 et du présent article
-peuvent être présentées par tout pays membre de l’Assemblée, par le Comité exécutif ou par le Directeur général. Ces propositions sont communiquées par ce dernier
-aux pays membres de l’Assemblée six mois au moins avant d’être soumises à
-l’examen de l’Assemblée.
-2) Toute modification des articles visés à l’alinéa 1) est adoptée par l’Assemblée.
+1) Des propositions de modification des art. 22, 23, 24, 25 et du présent article peuvent être présentées par tout pays membre de l’Assemblée, par le Comité exécutif ou
+par le Directeur général. Ces propositions sont communiquées par ce dernier aux
+pays membres de l’Assemblée six mois au moins avant d’être soumises à l’examen
+de l’Assemblée.
+2) Toute modification des articles visés à l’al. 1) est adoptée par l’Assemblée.
 L’adoption requiert les trois quarts des votes exprimés; toutefois, toute modification
-de l’article 22 et du présent alinéa requiert les quatre cinquièmes des votes exprimés.
-3) Toute modification des articles visés à l’alinéa 1) entre en vigueur un mois après
-la réception par le Directeur général des notifications écrites d’acceptation, effectuées en conformité avec leurs règles constitutionnelles respectives, de la part des
-trois quarts des pays qui étaient membres de l’Assemblée au moment où la modification a été adoptée. Toute modification desdits articles ainsi acceptée lie tous les
-pays qui sont membres de l’Assemblée au moment où la modification entre en vigueur ou qui en deviennent membres à une date ultérieure; toutefois, toute modification qui augmente les obligations financières des pays de l’Union ne lie que ceux
-d’entre eux qui ont notifié leur acceptation de ladite modification.
-Art. 27
-1) La présente Convention sera soumise à des révisions en vue d’y introduire les
-améliorations de nature à perfectionner le système de l’Union.
-2) A cet effet, des conférences auront lieu, successivement, dans l’un des pays de
-l’Union, entre les délégués desdits pays.
+de l’art. 22 et du présent alinéa requiert les quatre cinquièmes des votes exprimés.
+3) Toute modification des articles visés à l’al. 1) entre en vigueur un mois après la
+réception par le Directeur général des notifications écrites d’acceptation, effectuées
+en conformité avec leurs règles constitutionnelles respectives, de la part des trois
+quarts des pays qui étaient membres de l’Assemblée au moment où la modification a
+été adoptée. Toute modification desdits articles ainsi acceptée lie tous les pays qui
+sont membres de l’Assemblée au moment où la modification entre en vigueur ou qui
 
 18
 
@@ -915,8 +915,16 @@ Convention de Berne révisée à Paris
 
 0.231.15
 
-3) Sous réserve des dispositions de l’article 26 applicables à la modification des articles 22 à 26, toute révision du présent Acte, y compris l’Annexe, requiert
-l’unanimité des votes exprimés.
+en deviennent membres à une date ultérieure; toutefois, toute modification qui augmente les obligations financières des pays de l’Union ne lie que ceux d’entre eux qui
+ont notifié leur acceptation de ladite modification.
+Art. 27
+1) La présente Convention sera soumise à des révisions en vue d’y introduire les
+améliorations de nature à perfectionner le système de l’Union.
+2) A cet effet, des conférences auront lieu, successivement, dans l’un des pays de
+l’Union, entre les délégués desdits pays.
+3) Sous réserve des dispositions de l’art. 26 applicables à la modification des art. 22
+à 26, toute révision du présent Acte, y compris l’Annexe, requiert l’unanimité des
+votes exprimés.
 Art. 28
 1) a)
 
@@ -927,47 +935,32 @@ b)
 
 Chacun des pays de l’Union peut déclarer dans son instrument de ratification
 ou d’adhésion que sa ratification ou son adhésion n’est pas applicable aux
-articles 1 à 21 et à l’Annexe; toutefois, si ce pays a déjà fait une déclaration
-selon l’article VI.1) de l’Annexe, il peut seulement déclarer dans ledit instrument que sa ratification ou son adhésion ne s’applique pas aux articles 1 à
-20.
+art. 1 à 21 et à l’Annexe; toutefois, si ce pays a déjà fait une déclaration selon l’art. VI.1) de l’Annexe, il peut seulement déclarer dans ledit instrument
+que sa ratification ou son adhésion ne s’applique pas aux art. 1 à 20.
 
 c)
 
-Chacun des pays de l’Union qui, conformément au sous-alinéa b), a exclu
-des effets de sa ratification ou de son adhésion les dispositions visées dans
-ledit sous-alinéa peut, à tout moment ultérieur, déclarer qu’il étend les effets
-de sa ratification ou de son adhésion à ces dispositions. Une telle déclaration
-est déposée auprès du Directeur général.
+Chacun des pays de l’Union qui, conformément au sous-al. b), a exclu des
+effets de sa ratification ou de son adhésion les dispositions visées dans ledit
+sous-alinéa peut, à tout moment ultérieur, déclarer qu’il étend les effets de sa
+ratification ou de son adhésion à ces dispositions. Une telle déclaration est
+déposée auprès du Directeur général.
 
 2) a)
 
-Les articles 1 à 21 et l’Annexe entrent en vigueur trois mois après que les
-deux conditions suivantes ont été remplies:
-i) cinq pays de l’Union au moins ont ratifié le présent Acte ou y ont adhéré sans faire de déclaration selon l’alinéa 1)b),
+Les art. 1 à 21 et l’Annexe entrent en vigueur trois mois après que les deux
+conditions suivantes ont été remplies:
+i) cinq pays de l’Union au moins ont ratifié le présent Acte ou y ont adhéré sans faire de déclaration selon l’al. 1)b),
 ii) l’Espagne, les Etats-Unis d’Amérique, la France et le Royaume-Uni de
 Grande-Bretagne et d’Irlande du Nord sont devenus liés par la Convention universelle sur le droit d’auteur, telle qu’elle a été révisée à Paris le
 24 juillet 19718.
 
 b)
 
-L’entrée en vigueur visée au sous-alinéa a) est effective à l’égard des pays de
+L’entrée en vigueur visée au sous-al. a) est effective à l’égard des pays de
 l’Union qui, trois mois au moins avant ladite entrée en vigueur, ont déposé
 des instruments de ratification ou d’adhésion ne contenant pas de déclaration
-selon l’alinéa 1)b).
-
-c)
-
-A l’égard de tout pays de l’Union auquel le sous-alinéa b) n’est pas applicable et qui ratifie le présent Acte ou y adhère sans faire de déclaration selon 1
-l’alinéa 1)b), les articles 1 à 21 et l’Annexe entrent en vigueur trois mois
-après la date à laquelle le Directeur général a notifié le dépôt de l’instrument
-de ratification ou d’adhésion considéré, à moins qu’une date postérieure
-n’ait été indiquée dans l’instrument déposé. Dans ce dernier cas, les articles
-1 à 21 et l’Annexe entrent en vigueur à l’égard de ce pays à la date ainsi indiquée.
-
-d)
-
-Les dispositions des sous-alinéas a) à c) n’affectent pas l’application de
-l’article VI de l’Annexe.
+selon l’al. 1)b).
 
 8
 
@@ -979,18 +972,33 @@ RS 0.231.01
 
 Droit d’auteur
 
+c)
+
+A l’égard de tout pays de l’Union auquel le sous-al. b) n’est pas applicable et
+qui ratifie le présent Acte ou y adhère sans faire de déclaration selon 1 l’al.
+1)b), les art. 1 à 21 et l’Annexe entrent en vigueur trois mois après la date à
+laquelle le Directeur général a notifié le dépôt de l’instrument de ratification
+ou d’adhésion considéré, à moins qu’une date postérieure n’ait été indiquée
+dans l’instrument déposé. Dans ce dernier cas, les art. 1 à 21 et l’Annexe entrent en vigueur à l’égard de ce pays à la date ainsi indiquée.
+
+d)
+
+Les dispositions des sous-al. a) à c) n’affectent pas l’application de l’art. VI
+de l’Annexe.
+
 3) A l’égard de tout pays de l’Union qui ratifie le présent Acte ou y adhère avec ou
-sans déclaration selon l’alinéa 1)b), les articles 22 à 38 entrent en vigueur trois mois
-après la date à laquelle le Directeur général a notifié le dépôt de l’instrument de ratification ou d’adhésion considéré, à moins qu’une date postérieure n’ait été indiquée
-dans l’instrument déposé. Dans ce dernier cas, les articles 22 à 38 entrent en vigueur
-à l’égard de ce pays à la date ainsi indiquée.
+sans déclaration selon l’al. 1)b), les art. 22 à 38 entrent en vigueur trois mois après la
+date à laquelle le Directeur général a notifié le dépôt de l’instrument de ratification
+ou d’adhésion considéré, à moins qu’une date postérieure n’ait été indiquée dans
+l’instrument déposé. Dans ce dernier cas, les art. 22 à 38 entrent en vigueur à l’égard
+de ce pays à la date ainsi indiquée.
 Art. 29
 1) Tout pays étranger à l’Union peut adhérer au présent Acte et devenir, de ce fait,
 partie à la présente Convention et membre de l’Union. Les instruments d’adhésion
 sont déposés auprès du Directeur général.
 2) a)
 
-Sous réserve du sous-alinéa b), la présente Convention entre en vigueur à
+Sous réserve du sous-al. b), la présente Convention entre en vigueur à
 l’égard de tout pays étranger à l’Union trois mois après la date à laquelle le
 Directeur général a notifié le dépôt de son instrument d’adhésion, à moins
 qu’une date postérieure n’ait été indiquée dans l’instrument déposé. Dans ce
@@ -999,31 +1007,21 @@ date ainsi indiquée.
 
 b)
 
-Si l’entrée en vigueur en application du sous-alinéa a) précède l’entrée en vigueur des articles 1 à 21 et de l’Annexe en application de l’article 28.2) a),
-ledit pays sera lié, dans l’intervalle, par les articles 1 à 20 de l’Acte de
-Bruxelles9 de la présente Convention, qui sont substitués aux articles 1 à 21
-et à l’Annexe.
+Si l’entrée en vigueur en application du sous-al. a) précède l’entrée en vigueur des art. 1 à 21 et de l’Annexe en application de l’art. 28.2) a), ledit
+pays sera lié, dans l’intervalle, par les art. 1 à 20 de l’Acte de Bruxelles9 de
+la présente Convention, qui sont substitués aux art. 1 à 21 et à l’Annexe.
 
 Art. 29bis
 La ratification du présent Acte ou l’adhésion à cet Acte par tout pays qui n’est pas
-lié par les articles 22 à 38 de l’Acte de Stockholm de la présente Convention vaut, à
-seule fin de pouvoir appliquer l’article 14.2) de la Convention instituant
+lié par les art. 22 à 38 de l’Acte de Stockholm de la présente Convention vaut, à
+seule fin de pouvoir appliquer l’art. 14.2) de la Convention instituant
 l’Organisation10, ratification de l’Acte de Stockholm ou adhésion à cet Acte avec la
-limitation prévue par l’article 28.1)b)i) dudit Acte.
-Art. 30
-1) Sous réserve des exceptions permises par l’alinéa 2) du présent article, par
-l’article 28.1)b), par l’article 33.2), ainsi que par l’Annexe, la ratification ou
-l’adhésion emporte de plein droit accession à toutes les clauses et admissions à tous
-les avantages stipulés par la présente Convention.
-2) a)
+limitation prévue par l’art. 28.1)b)i) dudit Acte.
 
 9
 10
 
 20
-
-Tout pays de l’Union ratifiant le présent Acte ou y adhérant peut, sous réserve de l’article V.2) de l’Annexe, conserver le bénéfice des réserves qu’il a
-formulées antérieurement, à la condition d’en faire la déclaration lors du dépôt de son instrument de ratification ou d’adhésion.
 
 RS 0.231.13
 RS 0.230
@@ -1032,16 +1030,26 @@ Convention de Berne révisée à Paris
 
 0.231.15
 
+Art. 30
+1) Sous réserve des exceptions permises par l’al. 2) du présent article, par
+l’art. 28.1)b), par l’art. 33.2), ainsi que par l’Annexe, la ratification ou l’adhésion
+emporte de plein droit accession à toutes les clauses et admissions à tous les avantages stipulés par la présente Convention.
+2) a)
+
+Tout pays de l’Union ratifiant le présent Acte ou y adhérant peut, sous réserve de l’art. V.2) de l’Annexe, conserver le bénéfice des réserves qu’il a
+formulées antérieurement, à la condition d’en faire la déclaration lors du dépôt de son instrument de ratification ou d’adhésion.
+
 b)
 
 Tout pays étranger à l’Union peut déclarer, en adhérant à la présente
-Convention et sous réserve de l’article V.2) de l’Annexe, qu’il entend substituer, provisoirement au moins, à l’article 8 du présent Acte, concernant le
-droit de traduction, les dispositions de l’article 5 de la Convention d’Union
-de 188611 complétée à Paris en 1896, étant bien entendu que ces dispositions
-ne visent que la traduction dans une langue d’usage général dans ce pays.
-Sous réserve de l’article 1.6) b) de l’Annexe, tout pays a la faculté
-d’appliquer, en ce qui concerne le droit de traduction des œuvres ayant pour
-pays d’origine un pays faisant usage d’une telle réserve, une protection équivalente à celle accordée par ce dernier pays.
+Convention et sous réserve de l’art. V.2) de l’Annexe, qu’il entend substituer, provisoirement au moins, à l’art. 8 du présent Acte, concernant le droit
+de traduction, les dispositions de l’art. 5 de la Convention d’Union de 188611
+complétée à Paris en 1896, étant bien entendu que ces dispositions ne visent
+que la traduction dans une langue d’usage général dans ce pays. Sous réserve
+de l’art. 1.6) b) de l’Annexe, tout pays a la faculté d’appliquer, en ce qui
+concerne le droit de traduction des œuvres ayant pour pays d’origine un pays
+faisant usage d’une telle réserve, une protection équivalente à celle accordée
+par ce dernier pays.
 
 c)
 
@@ -1059,34 +1067,23 @@ tout moment, notifier au Directeur général que la présente Convention cesse d
 applicable à tout ou partie de ces territoires.
 3) )
 
-Toute déclaration faite en vertu de l’alinéa 1) prend effet à la même date que
-la ratification ou l’adhésion dans l’instrument de laquelle elle a été incluse,
-et toute notification effectuée en vertu de cet alinéa prend effet trois mois
-après sa notification par le Directeur général.
+Toute déclaration faite en vertu de l’al. 1) prend effet à la même date que la
+ratification ou l’adhésion dans l’instrument de laquelle elle a été incluse, et
+toute notification effectuée en vertu de cet alinéa prend effet trois mois après
+sa notification par le Directeur général.
 
 b)
 
-Toute notification effectuée en vertu de l’alinéa 2) prend effet douze mois
-après sa réception par le Directeur général.
+Toute notification effectuée en vertu de l’al. 2) prend effet douze mois après
+sa réception par le Directeur général.
 
 4) Le présent article ne saurait être interprété comme impliquant la reconnaissance
 ou l’acceptation tacite par l’un quelconque des pays de l’Union de la situation de fait
 de tout territoire auquel la présente Convention est rendue applicable par un autre
-pays de l’Union en vertu d’une déclaration faite en application de l’alinéa 1).
-Art. 32
-1) Le présent Acte remplace dans les rapports entre les pays de l’Union, et dans la
-mesure où il s’applique, la Convention de Berne du 9 septembre 188612 et les Actes
-de révision subséquents13. Les Actes précédemment en vigueur conservent leur
-application, dans leur totalité ou dans la mesure où le présent Acte ne les remplace
-pas en vertu de la phrase précédente, dans les rapports avec les pays de l’Union qui
-ne ratifieraient pas le présent Acte ou n’y adhéreraient pas.
+pays de l’Union en vertu d’une déclaration faite en application de l’al. 1).
 11
-12
-13
 
 [RO 10 202, 16 586; RS 11 879 893]
-[RO 10 202, 16 586; RS 11 879 893]
-RS 0.231.12/.14
 
 21
 
@@ -1094,19 +1091,24 @@ RS 0.231.12/.14
 
 Droit d’auteur
 
+Art. 32
+1) Le présent Acte remplace dans les rapports entre les pays de l’Union, et dans la
+mesure où il s’applique, la Convention de Berne du 9 septembre 188612 et les Actes
+de révision subséquents13. Les Actes précédemment en vigueur conservent leur application, dans leur totalité ou dans la mesure où le présent Acte ne les remplace pas
+en vertu de la phrase précédente, dans les rapports avec les pays de l’Union qui ne
+ratifieraient pas le présent Acte ou n’y adhéreraient pas.
 2) Les pays étrangers à l’Union qui deviennent parties au présent Acte l’appliquent,
-sous réserve des dispositions de l’alinéa 3), à l’égard de tout pays de l’Union qui
-n’est pas lié par cet Acte ou qui, bien qu’en étant lié par celui-ci, a fait la déclaration
-prévue à l’article 28.1b). Lesdits pays admettent que le pays de l’Union considéré,
-dans ses relations avec eux:
+sous réserve des dispositions de l’al. 3), à l’égard de tout pays de l’Union qui n’est
+pas lié par cet Acte ou qui, bien qu’en étant lié par celui-ci, a fait la déclaration prévue à l’art. 28.1b). Lesdits pays admettent que le pays de l’Union considéré, dans ses
+relations avec eux:
 i)
 
 applique les dispositions de l’Acte le plus récent par lequel il est lié; et
 
 ii)
 
-sous réserve de l’article 1.6) de l’Annexe, a la faculté d’adapter la protection
-au niveau prévu par le présent Acte.
+sous réserve de l’art. 1.6) de l’Annexe, a la faculté d’adapter la protection au
+niveau prévu par le présent Acte.
 
 3) Tout pays qui a invoqué le bénéfice de l’une quelconque des facultés prévues par
 l’Annexe peut appliquer les dispositions de l’Annexe qui concernent la ou les facultés dont il a invoqué le bénéfice dans ses relations avec tout autre pays de l’Union
@@ -1120,26 +1122,32 @@ Cour internationale de Justice par voie de requête conforme au Statut de la Cou
 moins que les pays en cause ne conviennent d’un autre mode de règlement. Le Bureau international sera informé par le pays requérant du différend soumis à la Cour,
 il en donnera connaissance aux autres pays de l’Union.
 2) Tout pays peut, au moment où il signe le présent Acte ou dépose son instrument
-de ratification ou d’adhésion, déclarer qu’il ne se considère pas lié par les dispositions de l’alinéa 1). En ce qui concerne tout différend entre un tel pays et tout autre
-pays de l’Union, les dispositions de l’alinéa 1) ne sont pas applicables.
-3) Tout pays qui a fait une déclaration conformément aux dispositions de l’alinéa 2)
+de ratification ou d’adhésion, déclarer qu’il ne se considère pas lié par les dispositions de l’al. 1). En ce qui concerne tout différend entre un tel pays et tout autre pays
+de l’Union, les dispositions de l’al. 1) ne sont pas applicables.
+3) Tout pays qui a fait une déclaration conformément aux dispositions de l’al. 2)
 peut, à tout moment, la retirer par une modification adressée au Directeur général.
 Art. 34
-1) Sous réserve de l’article 29bis, aucun pays ne peut adhérer, après l’entrée en vigueur des articles 1 à 21 et de l’Annexe, à des Actes antérieurs de la présente Convention ni les ratifier.
-2) Après l’entrée en vigueur des articles 1 à 21 et de l’Annexe, aucun pays ne peut
-faire de déclaration en vertu de l’article 5 du Protocole relatif aux pays en voie de
-développement annexé à l’Acte de Stockholm.
-Art. 35
-1) La présente Convention demeure en vigueur sans limitation de durée.
-2) Tout pays peut dénoncer le présent Acte par notification adressée au Directeur
-général. Cette dénonciation emporte aussi dénonciation de tous les Actes antérieurs
+1) Sous réserve de l’art. 29bis, aucun pays ne peut adhérer, après l’entrée en vigueur
+des art. 1 à 21 et de l’Annexe, à des Actes antérieurs de la présente Convention ni les
+ratifier.
+12
+13
 
 22
+
+[RO 10 202, 16 586; RS 11 879 893]
+RS 0.231.12/.14
 
 Convention de Berne révisée à Paris
 
 0.231.15
 
+2) Après l’entrée en vigueur des art. 1 à 21 et de l’Annexe, aucun pays ne peut faire
+de déclaration en vertu de l’art. 5 du Protocole relatif aux pays en voie de développement annexé à l’Acte de Stockholm.
+Art. 35
+1) La présente Convention demeure en vigueur sans limitation de durée.
+2) Tout pays peut dénoncer le présent Acte par notification adressée au Directeur
+général. Cette dénonciation emporte aussi dénonciation de tous les Actes antérieurs
 et ne produit son effet qu’à l’égard du pays qui l’a faite, la Convention restant en
 vigueur et exécutoire à l’égard des autres pays de l’Union.
 3) La dénonciation prend effet un an après le jour où le Directeur général a reçu la
@@ -1156,7 +1164,7 @@ Art. 37
 1) a)
 
 Le présent Acte est signé en un seul exemplaire dans les langues anglaise et
-française et, sous réserve de l’alinéa 2), est déposé auprès du Directeur général.
+française et, sous réserve de l’al. 2), est déposé auprès du Directeur général.
 
 b)
 
@@ -1170,18 +1178,13 @@ En cas de contestation sur l’interprétation des divers textes, le texte fran�
 fera foi
 
 2) Le présent Acte reste ouvert à la signature jusqu’au 31 janvier 1972. Jusqu’à
-cette date, l’exemplaire visé à l’alinéa 1)a) sera déposé auprès du Gouvernement de
-la République française.
+cette date, l’exemplaire visé à l’al. 1)a) sera déposé auprès du Gouvernement de la
+République française.
 3) Le Directeur général transmet deux copies certifiées conformes du texte signé du
 présent Acte aux Gouvernements de tous les pays de l’Union et, sur demande, au
 Gouvernement de tout autre pays.
 4) Le Directeur général fait enregistrer le présent Acte auprès du Secrétariat de
 l’Organisation des Nations Unies.
-5) Le Directeur général notifie aux Gouvernements de tous les pays de l’Union les
-signatures, les dépôts d’instruments de ratification ou d’adhésion et de déclarations
-comprises dans ces instruments ou faites en application des articles 28.1c), 30.2a) et
-b) et 33.2), l’entrée en vigueur de toutes dispositions du présent Acte, les notifications de dénonciation et les notifications faites en application des articles 30.2)c),
-31.1) et 2), 33.3) et 38.1), ainsi que les notifications visées dans l’Annexe.
 
 23
 
@@ -1189,9 +1192,14 @@ b) et 33.2), l’entrée en vigueur de toutes dispositions du présent Acte, les
 
 Droit d’auteur
 
+5) Le Directeur général notifie aux Gouvernements de tous les pays de l’Union les
+signatures, les dépôts d’instruments de ratification ou d’adhésion et de déclarations
+comprises dans ces instruments ou faites en application des art. 28.1c), 30.2a) et b)
+et 33.2), l’entrée en vigueur de toutes dispositions du présent Acte, les notifications
+de dénonciation et les notifications faites en application des art. 30.2)c), 31.1) et 2),
+33.3) et 38.1), ainsi que les notifications visées dans l’Annexe.
 Art. 38
-1) Les pays de l’Union qui n’ont pas ratifié le présent Acte ou qui n’y ont pas adhéré et qui ne sont pas liés par les articles 22 à 26 de l’Acte de Stockholm peuvent,
-jusqu’au 26 avril 1975, exercer, s’ils le désirent, les droits prévus par lesdits articles
+1) Les pays de l’Union qui n’ont pas ratifié le présent Acte ou qui n’y ont pas adhéré et qui ne sont pas liés par les art. 22 à 26 de l’Acte de Stockholm peuvent, jusqu’au 26 avril 1975, exercer, s’ils le désirent, les droits prévus par lesdits articles
 comme s’ils étaient liés par eux. Tout pays qui désire exercer lesdits droits dépose à
 cette fin auprès du Directeur général une notification écrite qui prend effet à la date
 de sa réception. De tels pays sont réputés être membres de l’Assemblée jusqu’à ladite date.
@@ -1206,51 +1214,49 @@ droits, obligations et biens du Bureau de l’Union sont dévolus au Bureau inte
 Convention de Berne révisée à Paris
 
 0.231.15
-
 Annexe
+
 Art. I
 1) Tout pays considéré, conformément à la pratique établie de l’Assemblée générale
 des Nations Unies, comme un pays en voie de développement, qui ratifie le présent
 Acte, dont la présente Annexe forme partie intégrante, ou qui y adhère et qui, eu
 égard à sa situation économique et à ses besoins sociaux ou culturels, ne s’estime
 pas en mesure dans l’immédiat de prendre les dispositions propres à assurer la protection de tous les droits tels que prévus dans le présent Acte, peut, par une notification déposée auprès du Directeur général, au moment du dépôt de son instrument de
-ratification ou d’adhésion ou, sous réserve de l’article V.1c), à toute date ultérieure,
-déclarer qu’il invoquera le bénéfice de la faculté prévue par l’article II ou de celle
-prévue par l’article III ou de l’une et l’autre de ces facultés. II peut, au lieu
-d’invoquer le bénéfice de la faculté prévue par l’article II, faire une déclaration
-conformément à l’article V.1a).
+ratification ou d’adhésion ou, sous réserve de l’art. V.1c), à toute date ultérieure,
+déclarer qu’il invoquera le bénéfice de la faculté prévue par l’art. II ou de celle prévue par l’art. III ou de l’une et l’autre de ces facultés. Il peut, au lieu d’invoquer le
+bénéfice de la faculté prévue par l’art. II, faire une déclaration conformément à l’art.
+V.1a).
 2) a)
 
-Toute déclaration faite aux termes de l’alinéa 1) et notifiée avant l’expiration
-d’une période de dix ans, à compter de l’entrée en vigueur des articles 1 à 21
-et de la présente Annexe conformément à l’article 28.2), reste valable jusqu’à l’expiration de ladite période. Elle peut être renouvelée en tout ou en
-partie pour d’autres périodes successives de dix ans par notification déposée
-auprès du Directeur général pas plus de quinze mois mais pas moins de trois
-mois avant l’expiration de la période décennale en cours.
+Toute déclaration faite aux termes de l’al. 1) et notifiée avant l’expiration
+d’une période de dix ans, à compter de l’entrée en vigueur des art. 1 à 21 et
+de la présente Annexe conformément à l’art. 28.2), reste valable jusqu’à
+l’expiration de ladite période. Elle peut être renouvelée en tout ou en partie
+pour d’autres périodes successives de dix ans par notification déposée auprès
+du Directeur général pas plus de quinze mois mais pas moins de trois mois
+avant l’expiration de la période décennale en cours.
 
 b)
 
-Toute déclaration faite aux termes de l’alinéa 1) et notifiée après l’expiration
-d’une période de dix ans, à compter de l’entrée en vigueur des articles 1 à 21
-et de la présente Annexe conformément à l’article 28.2), reste valable jusqu’à l’expiration de la période décennale en cours. Elle peut être renouvelée
-comme prévu dans la seconde phrase du sous-alinéa a).
+Toute déclaration faite aux termes de l’al. 1) et notifiée après l’expiration
+d’une période de dix ans, à compter de l’entrée en vigueur des art. 1 à 21 et
+de la présente Annexe conformément à l’art. 28.2), reste valable jusqu’à
+l’expiration de la période décennale en cours. Elle peut être renouvelée
+comme prévu dans la seconde phrase du sous-al. a).
 
-3) Tout pays de l’Union qui a cessé d’être considéré comme un pays en voie de développement tel que visé à l’alinéa 1) n’est plus habilité à renouveler sa déclaration
-telle que prévue à l’alinéa 2) et, qu’il retire ou non officiellement sa déclaration, ce
-pays perdra la possibilité d’invoquer le bénéfice des facultés visées à l’alinéa 1), soit
-à l’expiration de la période décennale en cours, soit trois ans après qu’il aura cessé
+3) Tout pays de l’Union qui a cessé d’être considéré comme un pays en voie de développement tel que visé à l’al. 1) n’est plus habilité à renouveler sa déclaration telle
+que prévue à l’al. 2) et, qu’il retire ou non officiellement sa déclaration, ce pays perdra la possibilité d’invoquer le bénéfice des facultés visées à l’al. 1), soit à
+l’expiration de la période décennale en cours, soit trois ans après qu’il aura cessé
 d’être considéré comme un pays en voie de développement, le délai qui expire le
 plus tard devant être appliqué.
-4) Lorsqu’au moment où la déclaration faite aux termes de l’alinéa 1) ou de l’alinéa
-2) cesse d’être valable il y a en stock des exemplaires produits sous l’empire d’une
-licence accordée en vertu des dispositions de la présente Annexe, de tels exemplaires
+4) Lorsqu’au moment où la déclaration faite aux termes de l’al. 1) ou de l’al. 2)
+cesse d’être valable il y a en stock des exemplaires produits sous l’empire d’une licence accordée en vertu des dispositions de la présente Annexe, de tels exemplaires
 pourront continuer d’être mis en circulation jusqu’à leur épuisement.
-5) Tout pays qui est lié par les dispositions du présent Acte et qui a déposé une déclaration ou une notification conformément à l’article 31.1) au sujet de l’application
+5) Tout pays qui est lié par les dispositions du présent Acte et qui a déposé une déclaration ou une notification conformément à l’art. 31.1) au sujet de l’application
 dudit Acte à un territoire particulier dont la situation peut être considérée comme
-analogue à celle des pays visés à l’alinéa 1) peut, à l’égard de ce territoire, faire la
-déclaration visée à l’alinéa 1) et la notification de renouvellement visée à l’alinéa 2).
-Tant que cette déclaration ou cette notification sera valable, les dispositions de la
-présente Annexe s’appliqueront au territoire à l’égard duquel elle a été faite.
+analogue à celle des pays visés à l’al. 1) peut, à l’égard de ce territoire, faire la déclaration visée à l’al. 1) et la notification de renouvellement visée à l’al. 2). Tant que
+cette déclaration ou cette notification sera valable, les dispositions de la présente
+Annexe s’appliqueront au territoire à l’égard duquel elle a été faite.
 25
 
 0.231.15
@@ -1259,34 +1265,33 @@ Droit d’auteur
 
 6) a)
 
-Le fait qu’un pays invoque le bénéfice de l’une des facultés visées à l’alinéa
-1) ne permet pas à un autre pays de donner, aux œuvres dont le pays
-d’origine est le premier pays en question, une protection inférieure à celle
-qu’il est obligé d’accorder selon les articles 1 à 20.
+Le fait qu’un pays invoque le bénéfice de l’une des facultés visées à l’al. 1)
+ne permet pas à un autre pays de donner, aux œuvres dont le pays d’origine
+est le premier pays en question, une protection inférieure à celle qu’il est
+obligé d’accorder selon les art. 1 à 20.
 
 b)
 
-La faculté de réciprocité prévue par l’article 30.2 b), deuxième phrase, ne
-peut, jusqu’à la date à laquelle expire le délai applicable conformément à
-l’article 1.3), être exercée pour les œuvres dont le pays d’origine est un pays
-qui a fait une déclaration conformément à l’article V.1 a).
+La faculté de réciprocité prévue par l’art. 30.2 b), deuxième phrase, ne peut,
+jusqu’à la date à laquelle expire le délai applicable conformément à
+l’art. 1.3), être exercée pour les œuvres dont le pays d’origine est un pays qui
+a fait une déclaration conformément à l’art. V.1 a).
 
 Art. II
 1) Tout pays qui a déclaré qu’il invoquera le bénéfice de la faculté prévue par le
 présent article sera habilité, pour ce qui concerne les œuvres publiées sous forme
 imprimée ou sous toute autre forme analogue de reproduction, à substituer au droit
-exclusif de traduction prévu par l’article 8 un régime de licences non exclusives et
-incessibles, accordées par l’autorité compétente dans les conditions ci-après et
-conformément à l’article IV.
+exclusif de traduction prévu par l’art. 8 un régime de licences non exclusives et incessibles, accordées par l’autorité compétente dans les conditions ci-après et conformément à l’art. IV.
 2) a)
 
-Sous réserve de l’alinéa 3), lorsque, à l’expiration d’une période de trois années ou d’une période plus longue déterminée par la législation nationale
-dudit pays, à compter de la première publication d’une œuvre, la traduction
-n’en a pas été publiée dans une langue d’usage général dans ce pays, par le
-titulaire du droit de traduction ou avec son autorisation, tout ressortissant
-dudit pays pourra obtenir une licence pour faire une traduction de l’œuvre
-dans ladite langue et publier cette traduction sous forme imprimée ou sous
-toute autre forme analogue de reproduction.
+Sous réserve de l’al. 3), lorsque, à l’expiration d’une période de trois années
+ou d’une période plus longue déterminée par la législation nationale dudit
+pays, à compter de la première publication d’une œuvre, la traduction n’en a
+pas été publiée dans une langue d’usage général dans ce pays, par le titulaire
+du droit de traduction ou avec son autorisation, tout ressortissant dudit pays
+pourra obtenir une licence pour faire une traduction de l’œuvre dans ladite
+langue et publier cette traduction sous forme imprimée ou sous toute autre
+forme analogue de reproduction.
 
 b)
 
@@ -1297,13 +1302,15 @@ Une licence peut aussi être accordée en vertu du présent article si toutes le
 
 Dans le cas de traductions dans une langue qui n’est pas d’usage général
 dans un ou plusieurs pays développés, membres de l’Union, une période
-d’une année sera substituée à la période de trois années visée à l’alinéa 2) a).
+d’une année sera substituée à la période de trois années visée à l’al. 2)a).
 
 b)
 
-Tout pays visé à l’alinéa 1) peut, avec l’accord unanime des pays développés, membres de l’Union, dans lesquels la même langue est d’usage général,
+Tout pays visé à l’al. 1) peut, avec l’accord unanime des pays développés,
+membres de l’Union, dans lesquels la même langue est d’usage général,
 remplacer, dans le cas de traductions vers cette langue, la période de trois
-ans visée à l’alinéa 2)a) par une période plus courte fixée conformément audit accord, cette période ne pouvant toutefois être inférieure à une année.
+ans visée à l’al. 2)a) par une période plus courte fixée conformément audit
+accord, cette période ne pouvant toutefois être inférieure à une année.
 Néanmoins, les dispositions de la phrase précédente ne sont pas applicables
 lorsque la langue dont il s’agit est l’anglais, l’espagnol ou le français. Tout
 accord en ce sens sera notifié au Directeur général par les Gouvernements
@@ -1327,10 +1334,11 @@ b)
 
 0.231.15
 
-à compter de la date à laquelle le requérant accomplit les formalités prévues par l’article IV.1);
+à compter de la date à laquelle le requérant accomplit les formalités prévues par l’art. IV.1);
 ou bien, si l’identité ou l’adresse du titulaire du droit de traduction n’est
 pas connue, à compter de la date à laquelle le requérant procède,
-comme prévu à l’article IV.2), à l’envoi des copies de la requête soumise par lui à l’autorité qui a compétence pour accorder la licence.
+comme prévu à l’art. IV.2), à l’envoi des copies de la requête soumise
+par lui à l’autorité qui a compétence pour accorder la licence.
 
 Si, durant le délai de six ou de neuf mois, une traduction dans la langue pour
 laquelle la requête a été soumise est publiée par le titulaire du droit de traduction ou avec son autorisation, aucune licence ne sera accordée en vertu
@@ -1343,7 +1351,7 @@ cause pour des œuvres analogues, toute licence accordée en vertu du présent a
 prendra fin si cette traduction est dans la même langue et son contenu essentiellement le même que celle et celui de la traduction publiée en vertu de la licence. La
 mise en circulation de tous les exemplaires déjà produits avant l’expiration de la licence pourra se poursuivre jusqu’à leur épuisement.
 7) Pour les œuvres qui sont composées principalement d’illustrations, une licence
-pour faire et publier une traduction du texte et pour reproduire et publier les illustrations ne peut être accordée que si les conditions de l’Article III sont également remplies.
+pour faire et publier une traduction du texte et pour reproduire et publier les illustrations ne peut être accordée que si les conditions de l’Art. III sont également remplies.
 8) Aucune licence ne peut être accordée en vertu du présent article lorsque l’auteur
 a retiré de la circulation tous les exemplaires de son œuvre.
 9) a)
@@ -1351,7 +1359,7 @@ a retiré de la circulation tous les exemplaires de son œuvre.
 Une licence pour faire une traduction d’une œuvre qui a été publiée sous
 forme imprimée ou sous toute autre forme analogue de reproduction peut
 aussi être accordée à tout organisme de radiodiffusion ayant son siège dans
-un pays visé à l’alinéa 1), à la suite d’une demande faite auprès de l’autorité
+un pays visé à l’al. 1), à la suite d’une demande faite auprès de l’autorité
 compétente de ce pays par ledit organisme, pourvu que toutes les conditions
 suivantes soient remplies:
 i) la traduction est faite à partir d’un exemplaire produit et acquis en
@@ -1361,8 +1369,8 @@ l’enseignement ou à la diffusion d’informations à caractère scientifique
 ou technique destinées aux experts d’une profession déterminée;
 iii) la traduction est utilisée exclusivement aux fins énumérées au point ii)
 dans des émissions faites licitement et destinées aux bénéficiaires sur le
-territoire dudit pays, y compris les émissions faites au moyen
-d’enregistrements sonores ou visuels réalisés licitement et exclusivement pour de telles émissions;
+territoire dudit pays, y compris les émissions faites au moyen d’enregistrements sonores ou visuels réalisés licitement et exclusivement pour
+de telles émissions;
 iv) toutes les utilisations faites de la traduction n’ont aucun caractère lucratif.
 
 27
@@ -1374,81 +1382,79 @@ Droit d’auteur
 b)
 
 Des enregistrements sonores ou visuels d’une traduction qui a été faite par
-un organisme de radiodiffusion sous l’empire d’une licence accordée en vertu du présent alinéa peuvent, aux fins et sous réserve des conditions énumérées dans le sous-alinéa a) et avec l’accord de cet organisme, être aussi
-utilisés par tout autre organisme de radiodiffusion ayant son siège dans le
-pays dont l’autorité compétente a accordé la licence en question.
+un organisme de radiodiffusion sous l’empire d’une licence accordée en vertu du présent alinéa peuvent, aux fins et sous réserve des conditions énumérées dans le sous-al. a) et avec l’accord de cet organisme, être aussi utilisés par tout autre organisme de radiodiffusion ayant son siège dans le pays
+dont l’autorité compétente a accordé la licence en question.
 
 c)
 
-Pourvu que tous les critères et conditions énumérés au sous-alinéa a) soient
-respectés, une licence peut également être accordée à un organisme de radiodiffusion pour traduire tout texte incorporé dans une fixation audiovisuelle faite et publiée aux seules fins de l’usage scolaire et universitaire.
+Pourvu que tous les critères et conditions énumérés au sous-al. a) soient respectés, une licence peut également être accordée à un organisme de radiodiffusion pour traduire tout texte incorporé dans une fixation audiovisuelle
+faite et publiée aux seules fins de l’usage scolaire et universitaire.
 
 d)
 
-Sous réserve des sous-alinéas a) à c), les dispositions des alinéas précédents
-sont applicables à l’octroi et à l’exercice de toute licence accordée en vertu
-du présent alinéa.
+Sous réserve des sous-al. a) à c), les dispositions des alinéas précédents sont
+applicables à l’octroi et à l’exercice de toute licence accordée en vertu du
+présent alinéa.
 
 Art. III
 1) Tout pays qui a déclaré qu’il invoquera le bénéfice de la faculté prévue par le
 présent article sera habilité à substituer au droit exclusif de reproduction prévu à
-l’article 9 un régime de licences non exclusives et incessibles, accordées par
-l’autorité compétente dans les conditions ci-après et conformément à l’article IV.
+l’art. 9 un régime de licences non exclusives et incessibles, accordées par l’autorité
+compétente dans les conditions ci-après et conformément à l’art. IV.
 2) a)
 
 A l’égard d’une œuvre à laquelle le présent article est applicable en vertu de
-l’alinéa 7) et lorsque, à l’expiration
-i) de la période fixée à l’alinéa 3) et calculée à partir de la première publication d’une édition déterminée d’une telle œuvre, ou
+l’al. 7) et lorsque, à l’expiration
+i) de la période fixée à l’al. 3) et calculée à partir de la première publication d’une édition déterminée d’une telle œuvre, ou
 ii) d’une période plus longue fixée par la législation nationale du pays visé
-à l’alinéa 1) et calculée à partir de la même date,
+à l’al. 1) et calculée à partir de la même date,
 des exemplaires de cette édition n’ont pas été mis en vente, dans ce pays,
 pour répondre aux besoins, soit du grand public, soit de l’enseignement scolaire et universitaire, par le titulaire du droit de reproduction ou avec son autorisation, à un prix comparable à celui qui est en usage dans ledit pays pour
 des œuvres analogues, tout ressortissant dudit pays pourra obtenir une licence pour reproduire et publier cette édition, à ce prix ou à un prix inférieur, en vue de répondre aux besoins de l’enseignement scolaire et universitaire.
 
 b)
 
-Une licence pour reproduire et publier une édition qui a été mise en circulation comme le décrit le sous-alinéa a) peut aussi être accordée en vertu des
+28
+
+Une licence pour reproduire et publier une édition qui a été mise en circulation comme le décrit le sous-al. a) peut aussi être accordée en vertu des
 conditions prévues par le présent article si, après l’expiration de la période
 applicable, des exemplaires autorisés de cette édition ne sont plus en vente,
 pendant une durée de six mois, dans le pays concerné pour répondre aux besoins soit du grand public, soit de l’enseignement scolaire et universitaire, à
 un prix comparable à celui qui est demandé dans ledit pays pour des œuvres
 analogues.
 
-3) La période à laquelle se réfère l’alinéa 2)a)i) est de cinq années. Toutefois,
-i) pour les œuvres qui traitent des sciences exactes et naturelles et de la
-technologie, elle sera de trois années;
-28
-
 Convention de Berne révisée à Paris
-
-ii)
 
 0.231.15
 
-pour les œuvres qui appartiennent au domaine de l’imagination, telles
+3) La période à laquelle se réfère l’al. 2)a)i) est de cinq années. Toutefois,
+i) pour les œuvres qui traitent des sciences exactes et naturelles et de la
+technologie, elle sera de trois années;
+ii) pour les œuvres qui appartiennent au domaine de l’imagination, telles
 que les romans, les œuvres poétiques, dramatiques et musicales, et pour
 les livres d’art, elle sera de sept années.
-
 4) a)
 
 Dans le cas où elle peut être obtenue à l’expiration d’une période de trois
 années, la licence ne pourra être accordée en vertu du présent article avant
 l’expiration d’un délai de six mois.
-i) à compter de la date à laquelle le requérant accomplit les formalités prévues par l’article IV.1);
+i) à compter de la date à laquelle le requérant accomplit les formalités prévues par l’art. IV.1);
 ii) ou bien, si l’identité ou l’adresse du titulaire du droit de reproduction
 n’est pas connue, à compter de la date à laquelle le requérant procède,
-comme prévu à l’article IV.2), à l’envoi des copies de la requête soumise par lui à l’autorité qui a compétence pour accorder la licence.
+comme prévu à l’art. IV.2), à l’envoi des copies de la requête soumise
+par lui à l’autorité qui a compétence pour accorder la licence.
 
 b)
 
-Dans les autres cas et si l’article IV.2) est applicable, la licence ne pourra
-être accordée avant l’expiration d’un délai de trois mois à compter de l’envoi
-des copies de la requête.
+Dans les autres cas et si l’art. IV.2) est applicable, la licence ne pourra être
+accordée avant l’expiration d’un délai de trois mois à compter de l’envoi des
+copies de la requête.
 
 c)
 
-Si durant le délai de six ou de trois mois visé aux sous-alinéa a) et b) la mise
-en vente comme le décrit l’alinéa 2)a) a eu lieu, aucune licence ne sera accordée en vertu du présent article.
+Si durant le délai de six ou de trois mois visé aux sous-al. a) et b) la mise en
+vente comme le décrit l’al. 2)a) a eu lieu, aucune licence ne sera accordée en
+vertu du présent article.
 
 d)
 
@@ -1468,37 +1474,34 @@ lorsque la traduction n’est pas faite dans une langue d’usage général dans
 pays où la licence est demandée.
 
 6) Si des exemplaires d’une édition d’une œuvre sont mis en vente dans le pays visé
-à l’alinéa 1) pour répondre aux besoins, soit du grand public, soit de l’enseignement
+à l’al. 1) pour répondre aux besoins, soit du grand public, soit de l’enseignement
 scolaire et universitaire, par le titulaire du droit de reproduction ou avec son autorisation, à un prix comparable à celui qui est en usage dans ledit pays pour des œuvres
 analogues, toute licence accordée en vertu du présent article prendra fin si cette édition est dans la même langue et son contenu essentiellement le même que celle et
 celui de l’édition publiée en vertu de la licence. La mise en circulation de tous les
-exemplaires déjà produits avant l’expiration de la licence pourra se poursuivre
-jusqu’à leur épuisement.
+exemplaires déjà produits avant l’expiration de la licence pourra se poursuivre jusqu’à leur épuisement.
 7) a)
 
-Sous réserve du sous-alinéa b), les œuvres auxquelles le présent article est
-applicable ne sont que les œuvres publiées sous forme imprimée ou sous
-toute autre forme analogue de reproduction.
+Sous réserve du sous-al. b), les œuvres auxquelles le présent article est applicable ne sont que les œuvres publiées sous forme imprimée ou sous toute
+autre forme analogue de reproduction.
 
+29
+
+0.231.15
 b)
+
+Droit d’auteur
 
 Le présent article est également applicable à la reproduction audiovisuelle de
 fixations licites audiovisuelles en tant qu’elles constituent ou incorporent des
 œuvres protégées ainsi qu’à la traduction du texte qui les accompagne dans
 une langue d’usage général dans le pays où la licence est demandée, étant
-29
-
-0.231.15
-
-Droit d’auteur
-
 bien entendu que les fixations audiovisuelles dont il s’agit ont été conçues et
 publiées aux seules fins de l’usage scolaire et universitaire.
+
 Art. IV
-1) Toute licence visée à l’article II ou à l’article III ne pourra être accordée que si le
-requérant, conformément aux dispositions en vigueur dans le pays en cause, justifie
+1) Toute licence visée à l’art. II ou à l’art. III ne pourra être accordée que si le requérant, conformément aux dispositions en vigueur dans le pays en cause, justifie
 avoir demandé au titulaire du droit l’autorisation de faire une traduction et de la publier ou de reproduire et publier l’édition, selon le cas, et n’a pu obtenir son autorisation, ou, après dues diligences de sa part, n’a pu l’atteindre. En même temps qu’il
-fait cette demande au titulaire du droit, le requérant doit en informer tout centre national ou international d’information visé à l’alinéa 2).
+fait cette demande au titulaire du droit, le requérant doit en informer tout centre national ou international d’information visé à l’al. 2).
 2) Si le titulaire du droit n’a pu être atteint par le requérant, celui-ci doit adresser,
 par la poste aérienne, sous pli recommandé, des copies de la requête soumise par lui
 à l’autorité qui a compétence pour accorder la licence, à l’éditeur dont le nom figure
@@ -1506,32 +1509,32 @@ sur l’œuvre et à tout centre national ou international d’information qui p
 désigné, dans une notification déposée à cet effet auprès du Directeur général, par le
 Gouvernement du pays où l’éditeur est présumé avoir le siège principal de ses opérations.
 3) Le nom de l’auteur doit être indiqué sur tous les exemplaires de la traduction ou
-de la reproduction publiée sous l’empire d’une licence accordée en vertu de l’article
-II ou de l’article III. Le titre de l’œuvre doit figurer sur tous ces exemplaires. S’il
-s’agit d’une traduction, le titre original de l’œuvre doit en tout cas figurer sur tous
-ceux-ci.
+de la reproduction publiée sous l’empire d’une licence accordée en vertu de l’art. II
+ou de l’art. III. Le titre de l’œuvre doit figurer sur tous ces exemplaires. S’il s’agit
+d’une traduction, le titre original de l’œuvre doit en tout cas figurer sur tous ceux-ci.
 4) a)
 
-Toute licence accordée en vertu de l’article II ou de l’article III ne s’étendra
-pas à l’exportation d’exemplaires et elle ne sera valable que pour la publication de la traduction ou de la reproduction, selon le cas, à l’intérieur du territoire du pays où cette licence a été demandée.
+Toute licence accordée en vertu de l’art. II ou de l’art. III ne s’étendra pas à
+l’exportation d’exemplaires et elle ne sera valable que pour la publication de
+la traduction ou de la reproduction, selon le cas, à l’intérieur du territoire du
+pays où cette licence a été demandée.
 
 b)
 
-Aux fins de l’application du sous-alinéa a), doit être regardé comme exportation l’envoi d’exemplaires à partir d’un territoire vers le pays qui, pour ce
-territoire, a fait une déclaration conformément à l’article 1.5).
+Aux fins de l’application du sous-al. a), doit être regardé comme exportation
+l’envoi d’exemplaires à partir d’un territoire vers le pays qui, pour ce territoire, a fait une déclaration conformément à l’art. 1.5).
 
 c)
 
 Lorsqu’un organisme gouvernemental ou tout autre organisme public d’un
-pays qui a accordé, conformément à l’article II, une licence de faire une traduction dans une langue autre que l’anglais, l’espagnol ou le français envoie
-des exemplaires de la traduction publiée en vertu d’une telle licence à un autre pays, une telle expédition ne sera pas considérée, aux fins du sous-alinéa
-a), comme étant une exportation si toutes les conditions suivantes sont remplies:
+pays qui a accordé, conformément à l’art. II, une licence de faire une traduction dans une langue autre que l’anglais, l’espagnol ou le français envoie des
+exemplaires de la traduction publiée en vertu d’une telle licence à un autre
+pays, une telle expédition ne sera pas considérée, aux fins du sous-al. a),
+comme étant une exportation si toutes les conditions suivantes sont remplies:
 i) les destinataires sont des particuliers ressortissants du pays dont
 l’autorité compétente a accordé la licence, ou des organisations groupant de tels ressortissants;
 ii) les exemplaires ne sont utilisés que pour l’usage scolaire, universitaire
 ou de la recherche;
-iii) l’envoi des exemplaires et leur distribution ultérieure aux destinataires
-n’ont aucun caractère lucratif; et
 
 30
 
@@ -1539,12 +1542,15 @@ Convention de Berne révisée à Paris
 
 0.231.15
 
+iii) l’envoi des exemplaires et leur distribution ultérieure aux destinataires
+n’ont aucun caractère lucratif; et
 iv) le pays auquel les exemplaires ont été envoyés a conclu un accord avec
 le pays dont l’autorité compétente a délivré la licence pour en autoriser
 la réception, ou la distribution, ou ces deux opérations, et le Gouvernement de ce dernier pays a notifié au Directeur général un tel accord.
-5) Tout exemplaire publié sous l’empire d’une licence accordée en vertu de l’article
-II ou de l’article III doit contenir une mention dans la langue appropriée précisant
-que l’exemplaire n’est mis en circulation que dans le pays ou le territoire auquel ladite licence s’applique.
+5) Tout exemplaire publié sous l’empire d’une licence accordée en vertu de l’art. II
+ou de l’art. III doit contenir une mention dans la langue appropriée précisant que
+l’exemplaire n’est mis en circulation que dans le pays ou le territoire auquel ladite
+licence s’applique.
 6) a)
 
 Des mesures appropriées seront prises sur le plan national pour que
@@ -1564,26 +1570,27 @@ Des mesures appropriées seront prises dans le cadre de la législation national
 
 Art. V
 1) a)
-Tout pays habilité à déclarer qu’il invoquera le bénéfice de la faculté prévue par l’article II peut, lorsqu’il ratifie le présent Acte, ou y adhère, au lieu de faire
+
+Tout pays habilité à déclarer qu’il invoquera le bénéfice de la faculté prévue
+par l’art. II peut, lorsqu’il ratifie le présent Acte, ou y adhère, au lieu de faire
 une telle déclaration,
-i) faire, s’il est un pays auquel l’article 30.2)a) est applicable, une déclaration aux termes de cette disposition pour ce qui concerne le droit de traduction;
-ii) faire, s’il est un pays auquel l’article 30.2)a) n’est pas applicable, et
-même s’il n’est pas un pays étranger à l’Union, une déclaration comme
-prévu par l’article 30.2)b), première phrase.
+i) faire, s’il est un pays auquel l’art. 30.2)a) est applicable, une déclaration
+aux termes de cette disposition pour ce qui concerne le droit de traduction;
+ii) faire, s’il est un pays auquel l’art. 30.2)a) n’est pas applicable, et même
+s’il n’est pas un pays étranger à l’Union, une déclaration comme prévu
+par l’art. 30.2)b), première phrase.
+
 b)
 
 Dans le cas d’un pays qui a cessé d’être considéré comme un pays en voie de
-développement tel que visé à l’article I.1), une déclaration faite conformément au présent alinéa reste valable jusqu’à la date à laquelle expire le délai
-applicable conformément à l’article I.3).
+développement tel que visé à l’art. I.1), une déclaration faite conformément
+au présent alinéa reste valable jusqu’à la date à laquelle expire le délai applicable conformément à l’art. I.3).
 
 c)
 
 Tout pays qui a fait une déclaration conformément au présent alinéa ne peut
-invoquer ultérieurement le bénéfice de la faculté prévue par l’article II,
-même s’il retire ladite déclaration.
-
-2) Sous réserve de l’alinéa 3), tout pays qui a invoqué le bénéfice de la faculté prévue par l’article II ne peut faire ultérieurement une déclaration conformément à
-l’alinéa 1).
+invoquer ultérieurement le bénéfice de la faculté prévue par l’art. II, même
+s’il retire ladite déclaration.
 
 31
 
@@ -1591,32 +1598,30 @@ l’alinéa 1).
 
 Droit d’auteur
 
+2) Sous réserve de l’al. 3), tout pays qui a invoqué le bénéfice de la faculté prévue
+par l’art. II ne peut faire ultérieurement une déclaration conformément à l’al. 1).
 3) Tout pays qui a cessé d’être considéré comme un pays en voie de développement
-tel que visé à l’article I.1) pourra, deux ans plus tard avant l’expiration du délai applicable conformément à l’article I.3), faire une déclaration au sens de l’article
-30.2)b), première phrase, nonobstant le fait qu’il ne s’agit pas d’un pays étranger à
-l’Union. Cette déclaration prendra effet à la date à laquelle expire le délai applicable
-conformément à l’article I.3).
+tel que visé à l’art. I.1) pourra, deux ans plus tard avant l’expiration du délai applicable conformément à l’art. I.3), faire une déclaration au sens de l’art. 30.2)b), première phrase, nonobstant le fait qu’il ne s’agit pas d’un pays étranger à l’Union.
+Cette déclaration prendra effet à la date à laquelle expire le délai applicable conformément à l’art. I.3).
 Art. VI
 1) Tout pays de l’Union peut déclarer, à partir de la date du présent Acte et à tout
-moment avant de devenir lié par les articles 1 à 21 et par la présente Annexe:
+moment avant de devenir lié par les art. 1 à 21 et par la présente Annexe:
 i)
 
-s’il s’agit d’un pays qui, s’il était lié par les articles 1 à 21 et par la présente
-Annexe, serait habilité à invoquer le bénéfice des facultés visées à l’article
-I.1), qu’il appliquera les dispositions de l’article II ou de l’article III, ou bien
-des deux, aux œuvres dont le pays d’origine est un pays qui, en application
-du point ii) ci-après, accepte l’application de ces articles à de telles œuvres
-ou qui est lié par les articles 1 à 21 et par la présente Annexe; une telle déclaration peut se référer à l’article V au lieu de l’article II;
+s’il s’agit d’un pays qui, s’il était lié par les art. 1 à 21 et par la présente Annexe, serait habilité à invoquer le bénéfice des facultés visées à l’art. I.1),
+qu’il appliquera les dispositions de l’art. II ou de l’art. III, ou bien des deux,
+aux œuvres dont le pays d’origine est un pays qui, en application du point ii)
+ci-après, accepte l’application de ces articles à de telles œuvres ou qui est lié
+par les art. 1 à 21 et par la présente Annexe; une telle déclaration peut se référer à l’art. V au lieu de l’art. II;
 
 ii)
 
 qu’il accepte l’application de la présente Annexe aux œuvres dont il est le
 pays d’origine, par les pays qui ont fait une déclaration en vertu du point i)
-ci-dessus ou une notification en vertu de l’article I.
+ci-dessus ou une notification en vertu de l’art. I.
 
-2) Toute déclaration selon l’alinéa 1) doit être faite par écrit et déposée auprès du
-Directeur général. Elle prend effet à la date de son dépôt.
-En foi de quoi les soussignés, dûment autorisés à cet effet, ont signé le présent Acte.
+2) Toute déclaration selon l’al. 1) doit être faite par écrit et déposée auprès du Directeur général. Elle prend effet à la date de son dépôt.
+En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Acte.
 Fait à Paris, le 24 juillet 1971.
 (Suivent les signatures)
 
@@ -1626,19 +1631,20 @@ Fait à Paris, le 24 juillet 1971.
 
 Convention de Berne révisée à Paris
 
-Champ d’application de la convention le 5 janvier 2004
+Champ d'application le 1er novembre 2005
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Entrée en vigueur
 
 Afrique du Sud*
 Albanie
 Algérie*
-Allemagne
+Allemagne**
 
 23 décembre
 2 décembre
@@ -1650,14 +1656,17 @@ Allemagne
 1998 A
 1973
 
+Andorre
 Antigua-et-Barbuda
 Arabie saoudite
 Argentine
 
+2 mars
 17 décembre
 11 décembre
 8 juillet
 
+2004 A
 1999 A
 2003 A
 1980 A
@@ -1674,6 +1683,7 @@ Bélarus
 Belgique
 Belize
 Bénin
+Bhoutan
 Bolivie
 Bosnie et Herzégovine*
 Botswana
@@ -1683,43 +1693,40 @@ Burkina Faso
 Cameroun
 
 19 juillet
-28 novembre
+2000 A
+28 novembre 1977 A
 19 mai
-4 mars
-4 octobre
-29 novembre
-4 février
-16 mars
-12 septembre
-29 juin
-17 mars
-9 décembre
-4 août
-2 juin
-15 janvier
-14 janvier
-30 août
-20 octobre
-3 août
-
-2000 A
-1977 A
 1982
+4 mars
 1999 A
+4 octobre
 1976 A
-1996 A
+29 novembre 1996 A
+4 février
 1999 A
+16 mars
 1983 A
-1997 A
+12 septembre 1997 A
+29 juin
 1999
+17 mars
 2000 A
-1974 A
+9 décembre 1974 A
+25 août
+2004 A
+4 août
 1993 A
+2 juin
 1993 S
+15 janvier
 1998 A
+14 janvier
 1975
+30 août
 1974
+20 octobre
 1975 A
+3 août
 1973
 
 Canada
@@ -1730,125 +1737,94 @@ Hong Kong
 Macao
 Chypre*
 Colombie
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)*
-Corée (Sud)
-Costa Rica
 
 26 mars
-7 avril
-25 mars
-10 juillet
-7 juillet
-1er novembre
-22 avril
-4 décembre
-2 septembre
-28 octobre
-28 janvier
-21 mai
-3 mars
-
 1998 A
+7 avril
 1997 A
+25 mars
 1975 A
+10 juillet
 1992 A
+7 juillet
 1997
-1999
+1er novembre 1999
+22 avril
 1983
-1987 A
-1975
-1974 A
-2003 A
-1996 A
-1978 A
+4 décembre 1987 A
 
 24 mars
+1975a
 6 mars
-19 avril
-22 janvier
-10 octobre
-17 mars
-11 mars
-8 octobre
-19 février
-19 octobre
-1er mars
-21 août
-4 juin
-8 janvier
-2 mars
-4 mai
-30 juillet
-12 décembre
-29 septembre
-17 juin
-12 mars
-4 novembre
-1er mars
-15 avril
-20 avril
-4 décembre
-24 janvier
-10 novembre
-10 octobre
-26 juin
-7 juillet
-10 juillet
-15 octobre
-1er juillet
-20 décembre
-27 juillet
-7 mars
-5 décembre
-31 janvier
-28 avril
-21 août
-10 juin
-
-1975 a
 1994
+19 avril
 1998
-1974 a
-1974 b
-2000
+22 janvier
+1974a
+10 octobre
+1974b
+2 juin
 2004
-1980 a
-2000 b
+17 mars
+2000
+11 mars
+2004
+8 octobre
+1980a
+19 février
+2000b
+19 octobre
 2000
 1978
+1er mars
+21 août
 1982
+4 juin
 1999
-1977 a
+8 janvier
+1977a
+2 mars
 1997
+4 mai
 1999
+30 juillet
 1983
-1997
-1999
+12 décembre 1997
+29 septembre 1999
+17 juin
 2000
+12 mars
 1975
-1993
+25 novembre 2004
+4 novembre 1993
+1er mars
 1992
+15 avril
 1998
+20 avril
 1975
-1974
+4 décembre 1974
+24 janvier
 1976
-1973 a
-1974 b
+10 novembre 1973a
+10 octobre
+1974b
+26 juin
 1998
+7 juillet
 1997
+10 juillet
 1975
+15 octobre
 1992
+1er juillet
 1997
-1999
+20 décembre 1999
+27 juillet
 1983
+7 mars
 1988
-1975
-1975
-2003
-1996
-1978
+
 33
 
 0.231.15
@@ -1859,12 +1835,31 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Entrée en vigueur
+
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord) *
+Corée (Sud)
+Costa Rica
 Côte d’Ivoire
 
+17 janvier
+2005 A
+2 septembre 1975
+28 octobre
+1974 A
+28 janvier
+2003 A
+21 mai
+1996 A
+3 mars
+1978 A
 1er février
-
 1974
 
 Croatie
@@ -1874,6 +1869,7 @@ Djibouti
 Dominique
 Egypte*
 El Salvador
+Emirats arabes unis*
 Equateur
 Espagne
 
@@ -1884,18 +1880,9 @@ Espagne
 7 mai
 2 mars
 18 novembre
+14 avril
 8 juillet
 14 novembre
-
-1992 S
-1996 A
-1979
-2002 A
-1999 A
-1977 A
-1993 A
-1991 A
-1973
 
 Estonie
 Etats-Unis
@@ -1903,14 +1890,11 @@ Finlande
 France
 
 26 juillet
-16 novembre
-25 juillet
-11 septembre
-
 1994 A
-1988 A
+16 novembre 1988 A
+25 juillet
 1986
-1972
+11 septembre 1972
 
 Gabon
 Gambie
@@ -1928,34 +1912,30 @@ Honduras
 Hongrie
 
 6 mars
-7 décembre
+1975
+7 décembre 1992 A
 16 février
+1995 A
 11 juillet
-4 décembre
+1991 A
+4 décembre 1975
 22 juin
-28 avril
-13 août
-26 mars
-18 avril
-25 juillet
-11 octobre
-24 octobre
-11 septembre
-
-1975
-1992 A
-1995 A
-1991 A
-1975
 1998 A
+28 avril
 1997 A
+13 août
 1980 A
+26 mars
 1997 A
+18 avril
 1991 A
+25 juillet
 1994 A
+11 octobre
 1995 A
+24 octobre
 1989 A
-1972
+11 septembre 1972
 
 Inde*
 
@@ -1964,131 +1944,101 @@ Inde*
 1974
 
 Indonésie*
-Islande
 
 5 juin
-28 septembre
 
 1997 A
-1984 A
 
-Israël*
-Italie
-Jamaïque
-Japon
-Jordanie*
-Kazakhstan
-Kenya
-
-24 septembre
-13 août
-28 septembre
-20 janvier
-28 avril
-12 janvier
-11 mars
-
-2003
-1979
-1993 A
+17 avril
+2005
+5 décembre 1975
+31 janvier
 1975
-1999 A
-1999 A
-1993 A
+28 avril
+2003
+21 août
+1996
+10 juin
+1978
+4 mai
+1974a
+10 octobre
+1974b
+8 octobre
+1991
+20 février
+1997
+30 juin
+1979
+13 mai
+2002
+7 août
+1999
+7 juin
+1977
+19 février
+1994
+14 juillet
+2004
+9 octobre
+1991
+19 février
+1974a
+10 octobre
+1974b
+26 octobre
+1994
+1er mars
+1989
+1er novembre 1986
+15 décembre 1972a
+10 octobre
+1974b
+10 juin
+1975
+7 mars
+1993
+16 mai
+1995
+11 octobre
+1991
+8 mars
+1976
+22 septembre 1998
+28 juillet
+1997
+20 novembre 1980
+26 juin
+1997
+22 juillet
+1991
+25 octobre
+1994
+11 janvier
+1996
+25 janvier
+1990
+15 décembre 1972a
+10 octobre
+1974b
+10 janvier
+1975a
+6 mai
+1984b
+5 septembre 1997
 
 34
 
-Entrée en vigueur
-
-4 mai
-10 octobre
-8 octobre
-20 février
-30 juin
-13 mai
-7 août
-7 juin
-19 février
-9 octobre
-19 février
-10 octobre
-26 octobre
-1er mars
-1er novembre
-15 décembre
-10 octobre
-10 juin
-7 mars
-16 mai
-11 octobre
-8 mars
-22 septembre
-28 juillet
-20 novembre
-26 juin
-22 juillet
-25 octobre
-11 janvier
-25 janvier
-15 décembre
-10 octobre
-10 janvier
-6 mai
-5 septembre
-28 décembre
-25 août
-1er janvier
-14 novembre
-1er janvier
-24 avril
-28 juillet
-12 avril
-11 juin
-
-1974 a
-1974 b
-1991
-1997
+1992 S
+1996 A
 1979
-2002
-1999
-1977
-1994
-1991
-1974 a
-1974 b
-1994
-1989
-1986
-1972 a
-1974 b
-1975
-1993
-1995
-1991
-1976
-1998
-1997
-1980
-1997
-1991
-1994
-1996
-1990
-1972 a
-1974 b
-1975 a
-1984 b
-1997
-1984 a
-1999 b
-2004
-1979
-1994
-1975
-1999
-1999
-1993
+2002 A
+1999 A
+1977 A
+1993 A
+2004 A
+1991 A
+1973
 
 0.231.15
 
@@ -2098,10 +2048,24 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Entrée en vigueur
 
+Irlande
+Islande
+
+2 décembre 2004 A
+28 septembre 1984 A
+
+Israël*
+Italie
+Jamaïque
+Japon
+Jordanie*
+Kazakhstan
+Kenya
 Kirghizistan
 Lesotho*
 Lettonie
@@ -2124,78 +2088,170 @@ Moldova
 Monaco
 Mongolie*
 Namibie
+Népal
 Nicaragua
 Niger
 Nigéria
 Norvège*
 
-8 avril
-27 juin
-11 mai
-8 décembre
-28 juin
-23 juin
-14 septembre
-15 janvier
-23 juillet
-28 juin
-12 juillet
-22 août
-7 septembre
-17 février
-9 février
-17 juin
-11 septembre
-7 juillet
-1er août
-5 août
-12 décembre
-21 septembre
-23 mai
-18 février
-10 juin
-8 mars
-
-1999 A
-1989 A
-1995 A
-1988 A
-1976 A
-1999
-1994 A
+24 septembre 2003
+13 août
+1979
+28 septembre 1993 A
+20 janvier
 1975
-1993 S
-1990 A
-1991 A
-1977 A
-1977 A
-1987
+28 avril
+1999 A
+12 janvier
+1999 A
+11 mars
+1993 A
+8 avril
+1999 A
+27 juin
 1989 A
-1976 A
-1974
-2003 A
+11 mai
 1995 A
+8 décembre 1988 A
+28 juin
+1976 A
+23 juin
+1999
+14 septembre 1994 A
+15 janvier
+1975
+23 juillet
+1993 S
+28 juin
+1990 A
+12 juillet
+1991 A
+22 août
+1977 A
+7 septembre 1977 A
+17 février
+1987
+9 février
+1989 A
+17 juin
+1976 A
+11 septembre 1974
+7 juillet
+2003 A
+1er août
+1995 A
+5 août
 1974
-1997 A
-1993 A
+12 décembre 1997 A
+21 septembre 1993 A
+11 octobre
+2005 A
+23 mai
 2000 A
+18 février
 1975 A
+10 juin
 1993 A
+8 mars
 1974
 
 Oman*
+Ouzbékistan*
 Panama
 Paraguay
-Pays-Bas*
 
 14 avril
+1999 A
+19 janvier
+2005 A
 8 mars
-9 septembre
+1996 A
+9 septembre 1991 A
+
+2 mars
+2005
+28 décembre 1984a
+25 août
+1999b
+1er janvier 2004
+14 novembre 1979
+1er janvier 1994
+24 avril
+1975
+28 juillet
+1999
+12 avril
+1999
+11 juin
+1993
+8 juillet
+1999
+28 septembre 1989
+11 août
+1995
+8 mars
+1989
+28 septembre 1976
+23 septembre 1999
+14 décembre 1994
+20 avril
+1975
+8 septembre 1991
+1er octobre 1990
+12 octobre
+1991
+5 décembre 1977
+12 décembre 1977a
+17 mai
+1987
+10 mai
+1989
+21 septembre 1976
+17 décembre 1974
+7 octobre
+2003
+2 novembre 1995
+23 novembre 1974
+12 mars
+1998
+24 décembre 1993
+11 janvier
+2006
+23 août
+2000
+21 mai
+1975
+14 septembre 1993
+13 juin
+1974a
+11 octobre
+1995b
+14 juillet
+1999
+19 avril
+2005
+8 juin
+1996
+2 janvier
+1992
+
+35
+
+0.231.15
+
+Droit d’auteur
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Pays-Bas*
+
 9 octobre
 
-1999 A
-1996 A
-1991 A
 1974
 
 Pérou
@@ -2219,121 +2275,6 @@ République centrafricaine
 République dominicaine
 République tchèque
 Roumanie
-
-10 octobre
-5 avril
-31 mai
-24 septembre
-18 décembre
-9 juin
-
-1978 A
-2000 A
-1977 A
-1997 A
-1992 S
-1998
-
-8 juillet
-28 septembre
-11 août
-8 mars
-28 septembre
-23 septembre
-14 décembre
-20 avril
-8 septembre
-1er octobre
-12 octobre
-5 décembre
-12 décembre
-17 mai
-10 mai
-21 septembre
-17 décembre
-7 octobre
-2 novembre
-23 novembre
-12 mars
-24 décembre
-23 août
-21 mai
-14 septembre
-13 juin
-11 octobre
-14 juillet
-8 juin
-2 janvier
-10 janvier
-30 janvier
-20 août
-16 juillet
-18 juin
-4 août
-22 octobre
-12 janvier
-5 juillet
-3 septembre
-24 décembre
-1er janvier
-9 septembre
-
-1999
-1989
-1995
-1989
-1976
-1999
-1994
-1975
-1991
-1990
-1991
-1977
-1977 a
-1987
-1989
-1976
-1974
-2003
-1995
-1974
-1998
-1993
-2000
-1975
-1993
-1974 a
-1995 b
-1999
-1996
-1992
-1975 a
-1986 b
-1988
-1980 a
-1997 b
-1990 a
-1994 b
-1979
-2000
-1977
-1997
-1993
-1998
-
-35
-
-0.231.15
-
-Droit d’auteur
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de succession (S)
-
 Royaume-Uni*
 Ile de Man
 Russie
@@ -2341,191 +2282,233 @@ Rwanda
 Sainte-Lucie*
 Saint-Kitts-et-Nevis
 Saint-Siège
-Saint-Vincent-et-les
-Grenadines
+Saint-Vincent-et-les Grenadines
 Sénégal
 Serbie-et-Monténégro*
 Singapour*
 Slovaquie
 Slovénie*
-Soudan
+Soudan*
 Sri Lanka
+
+10 octobre
+1978 A
+5 avril
+2000 A
+31 mai
+1977 A
+24 septembre 1997 A
+18 décembre 1992 S
+9 juin
+1998
+29 septembre 1989
+13 décembre 1995
+9 décembre 1994 A
+3 novembre 1983 A
+21 mai
+1993 A
+3 janvier
+1995 A
+20 janvier
+1975
+29 mai
+1995 A
+2 mai
+1975
+14 juin
+2001 S
+21 septembre 1998 A
+30 décembre 1992 S
+12 juin
+1992 S
+28 septembre 2000 A
+20 juin
+1978 A
+
 Suède
 
-29 septembre
-13 décembre
-9 décembre
-3 novembre
-21 mai
-3 janvier
-20 janvier
-
-1989
-1995
-1994 A
-1983 A
-1993 A
-1995 A
-1975
-
-2 janvier
-18 mars
-13 mars
-1er mars
-24 août
-9 avril
-24 avril
-
-1990
-1996
-1995
-1984
-1993
-1995
-1975
-
-29 mai
-2 mai
 14 juin
-21 septembre
-30 décembre
-12 juin
-28 septembre
-20 juin
-14 juin
-
-1995 A
-1975
-2001 S
-1998 A
-1992 S
-1992 S
-2000 A
-1978 A
-1973
 
 Suisse
 Suriname
 Swaziland
+Syrie*
 Tadjikistan
 Tanzanie*
 Thaïlande*
 
 25 juin
-16 novembre
-14 septembre
-9 décembre
-25 avril
-29 septembre
-
 1993
-1976 A
-1998 A
-1999 A
+16 novembre 1976 A
+14 septembre 1998 A
+11 mars
+2004 A
+9 décembre 1999 A
+25 avril
 1994 A
-1980 A
+29 septembre 1980 A
 
 Togo
 Tonga
 Trinité-et-Tobago
-Tunisie*
-Turquie
-Ukraine
-Uruguay
-Venezuela*
-Zambie
-Zimbabwe
 
 28 janvier
 14 mars
 16 mai
-14 mai
-1er octobre
-25 juillet
-21 septembre
-20 septembre
-13 septembre
-29 septembre
-
-1975 A
-2001 A
-1988 A
-1975
-1995 A
-1995 A
-1979
-1982 A
-1991 A
-1981 A
-
-29 août
-12 août
-27 avril
-21 décembre
-1er janvier
-25 juin
-28 décembre
-23 septembre
-20 septembre
-10 octobre
-25 septembre
-23 février
-14 décembre
-9 mars
-25 juillet
-29 décembre
-2 septembre
-30 avril
-14 juin
-16 août
-16 août
-1er janvier
-25 octobre
-28 décembre
-30 décembre
-2 janvier
-30 décembre
-
-1995
-1975
-1992
-1998
-1993
-1991
-2000
-1978 a
-1973 a
-1974 b
-1993
-1977
-1998
-2000
-1994
-1980 a
-1995 b
-1975
-2001
-1988
-1975
-1996
-1995
-1979
-1982
-1992
-1981 a
-
-*
-
-a
-b
 
 36
 
 Entrée en vigueur
 
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de la
-propriété intellectuelle : www.ompi.org/treaties/index-fr.html ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-La ratification ou l’adhésion est applicable aux art. 22 à 38.
-La ratification ou l’adhésion est applicable aux art. 1 à 21.
+1973
+
+1975 A
+2001 A
+1988 A
+
+10 janvier
+1975a
+30 janvier
+1986b
+20 août
+1988
+16 juillet
+1980a
+18 juin
+1997b
+4 août
+1990a
+22 octobre
+1994b
+12 janvier
+1979
+5 juillet
+2000
+3 septembre 1977
+24 décembre 1997
+1er janvier 1993
+9 septembre 1998
+2 janvier
+1990
+18 mars
+1996
+13 mars
+1995
+1er mars
+1984
+24 août
+1993
+9 avril
+1995
+24 avril
+1975
+29 août
+1995
+12 août
+1975
+27 avril
+1992
+21 décembre 1998
+1er janvier 1993
+25 juin
+1991
+28 décembre 2000
+23 septembre 1978a
+27 décembre 2005b
+20 septembre 1973a
+10 octobre
+1974b
+25 septembre 1993
+23 février
+1977
+14 décembre 1998
+11 juin
+2004
+9 mars
+2000
+25 juillet
+1994
+29 décembre 1980a
+2 septembre 1995b
+30 avril
+1975
+14 juin
+2001
+16 août
+1988
+
+0.231.15
+
+Convention de Berne révisée à Paris
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Tunisie*
+Turquie*
+Ukraine
+Uruguay
+Venezuela*
+Vietnam*
+Zambie
+Zimbabwe
+
+14 mai
+1975
+1er octobre 1995 A
+25 juillet
+1995 A
+21 septembre 1979
+20 septembre 1982 A
+26 juin
+2004 A
+13 septembre 1991 A
+29 septembre 1981 A
+
+16 août
+1er janvier
+25 octobre
+28 décembre
+30 décembre
+26 octobre
+2 janvier
+30 décembre
+
+*
+**
+
+a
+b
+
+1975
+1996
+1995
+1979
+1982
+2004
+1992
+1981a
+
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation
+mondiale de la propriété intellectuelle: www.ompi.org/treaties/index-fr.html
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+La ratification ou l'adhésion est applicable aux art. 22 à 38.
+La ratification ou l'adhésion est applicable aux art. 1 à 21.
+
+37
+
+0.231.15
+
+38
+
+Droit d’auteur
