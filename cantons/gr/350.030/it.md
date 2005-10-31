@@ -1,0 +1,43 @@
+---
+jurisdiction: "GR"
+number: "350.030"
+title: "Beitritt des Kantons Graubünden zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992"
+lang: "it"
+version: "2005-11-01"
+source: "https://www.lexfind.ch/tolv/48365/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9116"
+format: "pdf"
+---
+
+350.030
+
+Adesione del Cantone dei Grigioni al Concordato
+sull'assistenza giudiziaria e la cooperazione
+intercantonale in materia penale del 5 novembre
+1992
+decisa dal Popolo il 9 giugno 1996 1)
+in base all'art. 2 cpv. 2 n. 2 della Costituzione cantonale 2)
+Art. 1
+Il Cantone dei Grigioni aderisce al Concordato sull'assistenza giudiziaria e
+la cooperazione intercantonale in materia penale del 5 novembre 1992 3).
+Art. 2
+La Procura pubblica è l'autorità cantonale competente ai sensi dell'articolo
+24 del Concordato.
+Art.
+
+3 4)
+
+Art. 4
+L'adesione del Cantone dei Grigioni passa in giudicato con la pubblicazione nella Raccolta Ufficiale delle Leggi Federali. 5)
+
+1) M del 17 ott. 1995, 323; PGC 1995/96, 571
+2) Nella nuova Cost. cant. art. 17 cpv. 1 n. 2; CSC 110.100
+3) CSC 350.035
+4) Abrogazione giusta la legge sull'adeguamento alla Costituzione cantonale di
+
+decisioni e di disposizioni d'adesione a concordati e accordi del 18 giu. 2005;
+AGS 2005; FUC_2005 e FUC_3268; entrata in vigore il 1° nov. 2005
+5) Il 6 ago. 1996; RU 1996, 2414
+1.7.2007
+
+1
