@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Verordnung vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO)"
 short: "BVO"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20050101-de-pdf-a.pdf"
+version: "2005-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20051101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20051101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 823.21
 
 (BVO)
-vom 6. Oktober 1986 (Stand am 28. Dezember 2004)
+vom 6. Oktober 1986 (Stand am 1. November 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 Absatz 4 und 25 Absatz 1 des Bundesgesetzes vom
@@ -352,9 +352,8 @@ Prioritäten für die Rekrutierung
 
 1 Eine Bewilligung zur Ausübung einer Erwerbstätigkeit wird in erster Linie den
 
-Angehörigen der EU-Mitgliedstaaten nach dem Freizügigkeitsabkommen22 und den
-Angehörigen der EFTA-Mitgliedstaaten nach dem EFTA-Übereinkommen23
-erteilt.24
+Angehörigen der EU-Mitgliedstaaten nach dem Freizügigkeitsabkommen vom
+21. Juni 199922 und den Angehörigen der EFTA-Mitgliedstaaten nach dem EFTAÜbereinkommen vom 4. Juni 196023 erteilt.24
 2 Der Grundsatz von Absatz 1 gilt nicht für hochqualifizierte Personen, die um eine
 
 Bewilligung für eine zeitlich begrenzte Tätigkeit gemäss den von der Schweiz abgeschlossenen Wirtschafts- und Handelsvereinbarungen nachsuchen.
@@ -1712,12 +1711,11 @@ Art. 58134
 
 USA, Kanada, Australien und Neuseeland in Verbindung mit Artikel 8 Absatz 3bis
 zum Inkrafttreten entsprechender bilateraler Regelungen erteilt werden.
-2 Ab Unterzeichnung des Zusatzprotokolls135 zum Freizügigkeitsabkommen bis zu
-dessen Inkrafttreten, längstens bis 31. Oktober 2005, kann für die Erteilung von
-Bewilligungen für Kurzaufenthalter nach Artikel 20 an Staatsangehörige von Estland, Lettland, Litauen, Malta, Polen, Slowenien, Ungarn, Zypern, der Slowakischen
-und der Tschechischen Republik von den Voraussetzungen von Artikel 8 Absatz 3
-abgewichen werden, sofern in einzelnen Branchen ein ausgewiesener Bedarf besteht.
-In diesen Fällen findet die Ausnahme von den Höchstzahlen nach Artikel 13 Buchstabe d keine Anwendung.136
+2 Ab Unterzeichnung des Zusatzprotokolls vom 25. Oktober 2004135 zum Freizügig-
+
+keitsabkommen bis zu dessen Inkrafttreten, längstens bis 31. Oktober 2006, kann für
+die Erteilung von Bewilligungen für Kurzaufenthalter nach Artikel 20 an Staatsangehörige von Estland, Lettland, Litauen, Malta, Polen, Slowenien, Ungarn, Zypern, der Slowakischen und der Tschechischen Republik von den Voraussetzungen
+von Artikel 8 Absatz 3 abgewichen werden, sofern in einzelnen Branchen ein ausgewiesener Bedarf besteht. In diesen Fällen findet die Ausnahme von den Höchstzahlen nach Artikel 13 Buchstabe d keine Anwendung.136
 3 Für Angehörige der in Absatz 2 genannten Staaten gelten besondere Höchstzahlen
 
 für den Bund:
@@ -1745,8 +1743,9 @@ Diese Verordnung tritt am 1. November 1986 in Kraft.
 Fassung gemäss Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234).
 Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
-135 Dieses Prot. ist noch nicht veröffentlicht.
-136 Eingefügt durch Ziff. I der V vom 20. Okt. 2004 (AS 2004 4389).
+135 BBl 2004 5943
+136 Eingefügt durch Ziff. I der V vom 20. Okt. 2004 (AS 2004 4389). Fassung gemäss Ziff. I
+der V vom 26. Okt. 2005 (AS 2005 4841).
 137 Eingefügt durch Ziff. I der V vom 20. Okt. 2004 (AS 2004 4389).
 
 24
@@ -1757,9 +1756,9 @@ Begrenzung der Zahl der Ausländer
 
 Anhang 1138
 (Art. 14 und 15)
-1 Die
+1 Die Höchstzahlen für erstmalige Jahresbewilligungen, die zu einer Erwerbstätig-
 
-Höchstzahlen für erstmalige Jahresbewilligungen, die zu einer Erwerbstätigkeit berechtigen, werden insgesamt auf 4000 festgesetzt:
+keit berechtigen, werden insgesamt auf 4000 festgesetzt:
 a.
 
 Höchstzahlen für die Kantone: 2000
@@ -1822,8 +1821,8 @@ Jura
 
 Höchstzahl für den Bund: 2000
 
-2 Die Höchstzahlen gelten für die Zeit vom 1. November 2004 bis 31. Oktober 2005.
-3 Die durch die Änderung vom 22. Oktober 2003139 der Verordnung des Bundesrates
+2 Die Höchstzahlen gelten für die Zeit vom 1. November 2005 bis 31. Oktober 2006.
+3 Die durch die Änderung vom 20. Oktober 2004139 der Verordnung des Bundesrates
 
 freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Abs. 1 Bst. b) angerechnet.
 4 Für Staatsangehörige von Estland, Lettland, Litauen, Malta, Polen, Slowenien,
@@ -1834,8 +1833,8 @@ besonderen Höchstzahlen von Artikel 58 Absatz 3.
 138
 139
 
-Fassung gemäss Ziff. II der V vom 20. Okt. 2004 (AS 2004 4389).
-AS 2003 3743
+Fassung gemäss Ziff. II der V vom 26. Okt. 2005 (AS 2005 4841).
+AS 2004 4389
 
 25
 
@@ -1910,8 +1909,8 @@ Jura
 
 Höchstzahl für den Bund: 2500
 
-2 Die Höchstzahlen gelten für die Zeit vom 1. November 2004 bis 31. Oktober 2005.
-3 Die durch die Änderung vom 22. Oktober 2003141 der Verordnung des Bundesrates
+2 Die Höchstzahlen gelten für die Zeit vom 1. November 2005 bis 31. Oktober 2006.
+3 Die durch die Änderung vom 20. Oktober 2004141 der Verordnung des Bundesrates
 
 freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Abs. 1 Bst. b) angerechnet.
 4 Für Staatsangehörige von Estland, Lettland, Litauen, Malta, Polen, Slowenien,
@@ -1924,8 +1923,8 @@ besonderen Höchstzahlen von Artikel 58 Absatz 3.
 
 26
 
-Fassung gemäss Ziff. II der V vom 20. Okt. 2004 (AS 2004 4389).
-AS 2003 3743
+Fassung gemäss Ziff. II der V vom 26. Okt. 2005 (AS 2005 4841).
+AS 2004 4389
 
 Begrenzung der Zahl der Ausländer
 
