@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20051001-de-pdf-a.pdf"
+version: "2005-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20051101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20051101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 18. Oktober 2005)
+vom 20. September 1999 (Stand am 15. November 2005)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -160,8 +160,8 @@ Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 20
 4969), vom 20. Jan. 2005 (AS 2005 501), vom 28. Jan. 2005 (AS 2005 727), vom
 28. Febr. 2005 (AS 2005 1247), vom 6. April 2005 (AS 2005 1827), vom 29. April 2005
 (AS 2005 2125), Ziff. II der V des EFD vom 21. Juni 2005 (AS 2005 2509), Ziff. I der V
-des EFD vom 18. Aug. 2005 (AS 2005 4237), vom 31. Aug. 2005 (AS 2005 4567) und
-vom 28. Sept. 2005 (AS 2005 4729).
+des EFD vom 18. Aug. 2005 (AS 2005 4237), vom 31. Aug. 2005 (AS 2005 4567), vom
+28. Sept. 2005 (AS 2005 4729) und vom 31. Okt. 2005 (AS 2005 4955).
 SR 632.10 Anhang
 
 631.146.31
@@ -543,7 +543,7 @@ Futtermittelanfall
 frei
 
 28.—
-27.––
+25.––
 1.85
 —.50
 6.50
@@ -642,8 +642,8 @@ brutto
 
 1.50
 8.—
-14.––
-29.––
+12.––
+25.––
 12.50
 —.60
 
@@ -677,11 +677,11 @@ zu technischen Zwecken
 26.––
 
 40.—
-29.––
+28.––
 20.—
 20.—
 40.—
-32.––
+29.––
 20.—
 19.50
 
@@ -975,8 +975,8 @@ brutto
 
 1.50
 10.—
-10.10
-11.15
+8.50
+9.55
 1.85
 
 9
