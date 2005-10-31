@@ -4,8 +4,8 @@ sr: "414.133.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/300"
 title: "Ordonnance du 26 janvier 1998 sur le doctorat délivré par l'École polytechnique fédérale de Lausanne (Ordonnance sur le doctorat à l'EPFL)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/300/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-300-20050101-fr-pdf-a.pdf"
+version: "2005-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/300/20051101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-300-20051101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ l’Ecole polytechnique fédérale de Lausanne
 
 414.133.2
 
-du 26 janvier 1998 (Etat le 12 octobre 2004)
+du 26 janvier 1998 (Etat le 8 novembre 2005)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne,
-vu l’art. 28, al. 4, let. a, de la loi du 4 octobre 1991 sur les EPF1,
+vu l’art. 3, al. 1, let. b, de l'ordonnance du 13 novembre 2003 sur l'EPFZ et l'EPFL1,2
 arrête:
 
 Section 1
@@ -33,64 +33,82 @@ Champ d’application
 
 tentes pour l’octroi du doctorat par l’Ecole polytechnique fédérale de Lausanne
 (EPFL).
-2 Les tâches du vice-président pour les affaires académiques2 peuvent être déléguées
+2 Les tâches du vice-président pour les affaires académiques peuvent être déléguées
 
-à un doyen de l’école doctorale, à l’exclusion des tâches visées aux art. 16 et 18.3
+à un doyen de l’école doctorale, à l’exclusion des tâches visées aux art. 15, al. 4, 16,
+al. 1, et 18, al. 3.3
+3 Les modalités sont réglées dans des directives de la direction de l’EPFL.4
+
 Art. 2
 
 Doctorats
 
-1 L’EPFL délivre des doctorats:
+1 L’EPFL décerne le doctorat, qui atteste que son détenteur a fourni un travail scien-
 
-a.
-
-qui attestent que leurs détenteurs ont fourni un travail personnel et original et
-qu’ils sont par conséquent aptes à se livrer à des travaux de recherche scientifique de haut niveau (doctorat ordinaire);
-
-b.
-
-qui distinguent des personnalités (doctorat honorifique).
-
+tifique personnel et original, qu’il a suivi avec succès un programme d’études doctorales, et qu’il est par conséquent apte à se livrer à des travaux de recherche scientifique de haut niveau.5
 2 L’EPFL publie les noms des personnes auxquelles elle décerne le titre de docteur.
 
 RO 1999 1837
-RS 414.110
-Nouvelle expression selon le ch. 2 de l’annexe II à l’O de la direction de l’EPFL du
-14 juin 2004 sur la formation à l’EPFL, en vigueur depuis le 1er janv. 2005
-(RS 414.132.3). Il a été tenu compte de cette modification dans tout le présent texte.
+RS 414.110.37
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
 3
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+4
+Introduit par le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4907).
+5
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
 1
 2
 
 1
 
 414.133.2
-Art. 34
 
 Haute école
 
 Titres de docteur
 
+Art. 36
+
 1 L’EPFL décerne le titre de docteur ès sciences (dr ès sc.).
 2 Le titre de docteur est conféré exclusivement par l’EPFL.
-3 Les docteurs honoraires reçoivent le titre mentionné à l’al. 1; auquel s’ajoute la
+3 Les docteurs honoraires reçoivent le titre mentionné à l’al. 1 auquel s’ajoute la
+mention «honoris causa» (h.c.) (art. 23).7
 
-mention «honoris causa» (h.c.).
+Art. 3a8
+
+Programmes d’études doctorales
+
+1 Les commissions de programme définissent des programmes d’études doctorales
+
+par domaine, lesquels affectent des crédits ECTS aux prestations d’études contrôlées.
+2 Une commission dirige chaque programme. Elle se compose du directeur du pro-
+
+gramme, qui la préside, et d’au moins deux autres professeurs de l’EPFL. Ses membres sont nommés par le vice-président pour les affaires académiques.
 
 Section 2
-Inscription au doctorat et admission à la préparation de la thèse
-Art. 4
+Inscription au doctorat et à la préparation de la thèse9
+Art. 410
 
-Conditions d’inscription
+Requérants
 
-1 Peuvent demander leur inscription comme candidat au doctorat (ci-après «candi-
+Peuvent requérir l’admission au doctorat:
 
-dat»):
+6
+7
+8
+9
+10
+
+2
+
 a.
 
-les titulaires d’un diplôme ou master5 délivré par une EPF;
+les titulaires d’un diplôme ou master délivré par une EPF;
 
 b.
 
@@ -99,56 +117,53 @@ doctorat dans cette haute école sans examen préalable;
 
 c.
 
-les titulaires d’un diplôme universitaire dont le niveau correspond à un master EPF6;
+les titulaires d’un diplôme universitaire dont le niveau correspond à un master EPF;
 
 d.
 
 les titulaires d’un autre diplôme universitaire reconnu par l’EPFL.
 
-2 Le candidat propose un directeur de thèse qui a donné son accord, sous réserve de
-
-l’approbation du plan de recherche.
-Art. 5
-
-Procédure d’inscription
-
-1 Le requérant dépose une demande d’inscription écrite auprès du service acadé-
-
-mique.7
-2 Le directeur du programme doctoral concerné ou, si le requérant ne participe pas à
-
-un tel programme, le directeur de la section concerné (ci-après: le responsable du
-doctorat) examine le dossier et propose au vice-président pour les affaires académiques d’accepter ou de refuser la demande d’inscription avec ou sans examen. Pour
-
-4
-5
-
-6
-
-7
-
-2
-
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 22 avril 2002,
 en vigueur depuis le 1er juillet 2002 (RO 2002 2540).
-Nouveau terme selon le ch. 2 de l’annexe II à l’O de la direction de l’EPFL du
-14 juin 2004 sur la formation à l’EPFL, en vigueur depuis le 1er janv. 2005
-(RS 414.132.3).
-Nouveau terme selon le ch. 2 de l’annexe II à l’O de la direction de l’EPFL du
-14 juin 2004 sur la formation à l’EPFL, en vigueur depuis le 1er janv. 2005
-(RS 414.132.3).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Introduit par le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
 
 Doctorat délivré par l'EPFL
 
+Art. 511
+
 414.133.2
 
-les personnes mentionnées à l’art. 4, al. 1, let. d, il propose un examen d’admission
-préalable à l’établissement du plan de recherche ou la dispense de l’examen.8
-3 Lorsque la demande d’inscription a été acceptée, le requérant est inscrit comme
+Admission aux études doctorales
 
-candidat au doctorat.
+1 Le requérant demande par écrit son admission à un programme d’études doctorales
+
+de l’EPFL au directeur du programme. Il joint à sa demande les pièces exigées pour
+la constitution de son dossier.
+2 Le directeur du programme décide, sur préavis de la commission, de l’admission
+
+avec ou sans examen d’admission.
+3 Il prend en compte le niveau d’excellence du requérant, ainsi que la disponibilité à
+
+l’EPFL des ressources d’encadrement et des moyens logistiques nécessaires à la
+réalisation de la thèse.
+4 Un requérant ayant réalisé une thèse dans une discipline similaire ou apparentée à
+
+celle envisagée n’est pas admis comme candidat au doctorat à l’EPFL. Un requérant
+ayant échoué ou abandonné la réalisation d’une thèse dans une discipline similaire
+ou apparentée à celle envisagée ne peut être admis comme candidat au doctorat à
+l’EPFL que sur autorisation exceptionnelle du vice-président pour les affaires académiques. L’art. 17 est réservé.
+5 Le directeur du programme propose un examen d’admission préalable à l’établissement du plan de recherche aux requérants visés à l’art. 4, let. d, ou les dispense
+de l’examen.
+6 Dès que la demande d’admission est acceptée, le requérant est immatriculé comme
+
+candidat au doctorat (candidat).
 Art. 6
 
 Examen d’admission
@@ -156,78 +171,83 @@ Examen d’admission
 1 Les personnes mentionnées à l’art. 4, let. d, doivent prouver, dans le cadre d’un
 
 examen d’admission, que leurs connaissances correspondent à celles que sanctionne
-un diplôme ou master EPF9.
-2 Sur proposition du responsable du doctorat, le vice-président pour les affaires aca-
+un master EPF.12
+2 Le directeur du programme fixe, au cas par cas, le programme de l’examen et le
 
-démiques fixe, au cas par cas, le programme de l’examen et le nom des examinateurs. Il peut dispenser des candidats particulièrement qualifiés de tout ou partie de
-l’examen.10
-3 Le vice-président pour les affaires académiques fixe, au cas par cas, le délai dans
+délai dans lequel le candidat doit s’y présenter. Ce délai est de douze mois au plus à
+compter de l’immatriculation.13
+3 ...14
+4 Le vice-président pour les affaires académiques notifie le résultat de l’examen au
 
-lequel le candidat doit se présenter à l’examen. Ce délai est d’une année au maximum dès l’inscription.11
-4 Sur la base du rapport des examinateurs, le vice-président pour les affaires acadé-
-
-miques décide du résultat de l’examen et le communique au candidat.12
+candidat.15
 5 L’examen d’admission ne peut être répété qu’une fois, dans un délai de six mois.
 
-Art. 7
-
-Plan de recherche
-
-1 D’entente avec son futur directeur de thèse, le candidat établit un plan de recherche
-
-qui précise le contenu de la thèse et le calendrier des travaux qu’il compte entreprendre.
-2 Le candidat établit le plan de recherche dans les six mois qui suivent l’inscription.
-
-Pour les candidats qui doivent passer un examen d’admission, le délai de six mois
-commence le jour où ils ont réussi l’examen.
-3 Le directeur de thèse doit approuver le plan de recherche et accepter de suivre le
-
-candidat.
-4 Le candidat rédige le plan de recherche dans l’une des trois langues officielles de la
-
-Suisse ou en anglais.
-
-8
-9
-
-10
 11
 12
+13
+14
+15
 
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouveau terme selon le ch. 2 de l’annexe II à l’O de la direction de l’EPFL du
-14 juin 2004 sur la formation à l’EPFL, en vigueur depuis le 1er janv. 2005
-(RS 414.132.3).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Abrogé par le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005, avec effet au
+1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
 
 3
 
 414.133.2
-Art. 8
+Art. 716
 
 Haute école
 
+Plan de recherche
+
+1 En accord avec son futur directeur de thèse (art. 10, al. 1), le candidat établit un
+
+plan de recherche qui précise le contenu de la thèse et le calendrier des travaux qu’il
+compte entreprendre.
+2 Il
+
+établit le plan de recherche dans un délai de douze mois à compter de
+l’immatriculation. S’il doit passer un examen d’admission, le directeur du programme prolonge ce délai de six mois, pour autant que la charge de l’examen le
+justifie.
+
+3 Le candidat rédige le plan de recherche dans l’une des langues officielles de la
+
+Suisse ou en anglais, en accord avec son futur directeur de thèse.
+4 Le futur directeur de thèse approuve le plan de recherche. En approuvant le plan de
+
+recherche, il accepte de suivre le candidat comme directeur de thèse.
+Art. 817
+
 Admission à la préparation de la thèse
 
-1 Est admis à préparer une thèse le candidat:
+1 Est admis à préparer une thèse le candidat qui a:
 
 a.
 
-qui a réussi l’examen d’admission s’il a été exigé, et
+réussi l’examen d’admission, s’il a été exigé;
 
 b.
 
-qui a établi un plan de recherche approuvé par le directeur de thèse.
+établi un plan de recherche approuvé par le directeur de thèse et entériné par
+le directeur du programme;
 
-2 Le vice-président pour les affaires académiques décide de l’admission à la prépa-
+c.
 
-ration de la thèse et communique sa décision au candidat.13
+acquis les crédits requis par le programme d’études doctorales pour la
+1re année d’études.
+
+2 Le vice-président pour les affaires académiques décide, sur proposition du direc-
+
+teur du programme, de l’admission à la préparation de la thèse et notifie sa décision
+au candidat.
 
 Section 3
 
@@ -240,125 +260,134 @@ Sujet de la thèse
 1 Le sujet de la thèse s’inscrit dans une branche scientifique qui fait l’objet d’un
 
 enseignement ou de recherches à l’EPFL.
-2 Il doit en règle générale permettre la réalisation de la thèse dans un délai de trois
+2 Il doit en règle générale permettre la réalisation de la thèse dans un délai de quatre
 
-ans dès l’admission à la préparation de la thèse.
-Art. 10
+ans à compter de l’immatriculation du candidat, la durée minimale requise jusqu’à
+l’examen oral (art. 15) étant de deux ans.18
+
+16
+17
+18
+
+4
+
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+
+Doctorat délivré par l'EPFL
+
+Art. 1019
+
+414.133.2
 
 Direction de la thèse
 
 1 Les travaux sont suivis et dirigés par un directeur de thèse. Ce dernier est, en règle
 
-générale, un professeur ordinaire, un professeur extraordinaire, un professeur assistant, un professeur titulaire avec des rapports de service ou un maître
-d’enseignement et de recherche (MER) de l’EPFL. Le vice-président pour les affaires académiques peut autoriser des dérogations (notamment pour les privat-docents,
-les collaborateurs scientifiques seniors).14
-2 Le vice-président pour les affaires académiques peut exceptionnellement autoriser
+générale, un professeur ou un maître d’enseignement et de recherche (MER) de
+l’EPFL. Le vice-président pour les affaires académiques peut autoriser des dérogations.
+2 Le vice-président pour les affaires académiques peut autoriser qu’un travail de
 
-qu’un travail de thèse soit suivi par deux directeurs de thèse, le second étant externe
-à l’EPFL.15
+thèse soit suivi par deux directeurs de thèse. Un seul de ces directeurs de thèse,
+relevant de l’EPFL, répond des décisions concernant le déroulement de la thèse
+envers le candidat et l’école.
 3 Le candidat remet chaque année un rapport sur l’état d’avancement de ses travaux
 
-au directeur de thèse. Ce dernier donne immédiatement son avis par écrit et fait rapport au responsable du doctorat.16
-4 Le directeur de thèse peut exiger du candidat qu’il suive certains enseignements
+au directeur de thèse. Ce dernier lui donne son avis par écrit et fait rapport au directeur du programme dans un délai d’un mois.
+4 Si l’état d’avancement des travaux ou les connaissances du candidat sont jugés
+
+insuffisants, le vice-président pour les affaires académiques:
+a.
+
+notifie au candidat les conditions à remplir et lui impartit un délai;
+
+b.
+
+l’exclut des études doctorales.
+
+5 Le directeur de thèse peut exiger du candidat qu’il suive certains enseignements
 
 appropriés.
-
-13
-14
-15
-16
-
-4
-
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-
-Doctorat délivré par l'EPFL
-
 Art. 11
-
-414.133.2
 
 Réalisation de la thèse
 
 1 La thèse doit être exécutée à l’EPFL ou dans un établissement de recherche du
 
 domaine des EPF.
-2 Le responsable du doctorat peut autoriser la réalisation du travail en dehors du
+2 Le directeur du programme peut autoriser la réalisation du travail en dehors du
 
 domaine des EPF, à condition que le directeur de thèse donne son accord et que le
-candidat ait accès sans réserve aux installations requises.17
-Art. 12
+candidat ait accès sans réserve aux installations requises.20
+Art. 1221
 
 Différends et suppléance en cours de thèse
 
-1 Le responsable du doctorat s’efforce d’éliminer les divergences d’opinion impor-
+1 Le directeur du programme s’efforce d’éliminer les divergences d’opinion impor-
 
 tantes entre le candidat et le directeur de thèse. Le vice-président pour les affaires
-académiques tranche si aucun accord n’a pu être trouvé.18
-2 Le responsable du doctorat veille, dans la mesure du possible, à ce que le candidat
+académiques tranche si aucun accord n’est trouvé.
+2 Le directeur du programme veille, dans la mesure du possible, à ce que le candidat
 
 puisse continuer sa thèse au cas où le directeur de thèse serait dans l’incapacité de
-remplir sa fonction.19
-Art. 13
+remplir sa fonction.
 
-Langue de la thèse
-
-1 Le candidat rédige sa thèse dans l’une des trois langues officielles de la Suisse ou
-
-en anglais.
-2 Sur présentation d’une demande écrite et motivée du candidat, le vice-président
-
-pour les affaires académiques peut autoriser ce dernier à rédiger sa thèse dans une
-autre langue.20
-3 Une version abrégée doit être rédigée dans l’une des langues officielles et en an-
-
-glais.
-
-17
-18
 19
 20
+21
 
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
 
 5
 
 414.133.2
+Art. 1322
 
 Haute école
+
+Langue de la thèse
+
+1 Le candidat rédige sa thèse dans l’une des langues officielles de la Suisse ou en
+
+anglais, en accord avec le directeur de thèse.
+2 Sur présentation d’une demande écrite du candidat soutenue par le directeur de
+
+thèse, le vice-président pour les affaires académiques peut autoriser le candidat à
+rédiger sa thèse dans une autre langue.
+3 Le candidat rédige un résumé de sa thèse dans l’une des langues officielles de la
+
+Suisse et en anglais.
 
 Section 4
 
 Octroi du doctorat
 
-Art. 14
+Art. 1423
 
 Jury de thèse
 
-Le jury désigné par le vice-président pour les affaires académiques comprend:21
-a.22 le responsable du doctorat, voire son suppléant, qui fait fonction de président;
+Le jury désigné par le vice-président pour les affaires académiques comprend:
+a.
+
+le directeur du programme, ou son suppléant, qui préside le jury;
+
 b.
 
 le directeur de thèse;
 
 c.
 
-au moins un rapporteur interne et, en règle générale, deux rapporteurs
-n’appartenant pas à l’EPFL.
+un rapporteur interne et deux rapporteurs externes à l’EPFL; le vice-président pour les affaires académiques peut autoriser une dérogation si la thèse
+porte sur plus de deux disciplines.
 
 Art. 15
 
@@ -367,34 +396,19 @@ Appréciation de la thèse et examen oral
 1 Le directeur de thèse et les rapporteurs établissent chacun un rapport dans lequel ils
 
 donnent leur avis sur la thèse.
-2 Lorsque les rapports sont disponibles, le jury fait passer au candidat un examen
+2 Le jury fait passer au candidat un examen oral qui porte sur la thèse et son contexte
 
-oral qui porte sur la thèse et sur l’ensemble du domaine auquel celle-ci est consacrée. Les candidats ayant, avant l’inscription à l’examen oral, acquis un minimum de
-douze crédits dans le cadre d’un programme doctoral de l’EPFL sont dispensés de la
-partie de l’examen oral portant sur l’ensemble du domaine auquel la thèse se rattache.23
+scientifique. Le candidat n’ayant pas suivi avec succès le programme d’études
+doctorales est astreint à un examen oral complémentaire portant sur le domaine
+d’études de la thèse.24
 3 Pour la thèse de doctorat et l’examen oral, le jury donne l’appréciation «réussi» ou
 
 «réussi avec réserve» ou «échoué».
-4 L’appréciation
+4 L’appréciation «réussi avec réserve» signifie que des travaux complémentaires
 
-«réussi avec réserve» signifie que des travaux supplémentaires
-importants n’excédant pas quatre mois sont nécessaires aussi bien sur le fond que sur
-la forme. Le vice-président pour les affaires académiques décide de l’acceptation des
-conditions fixées par le jury.24
+importants, pouvant porter sur le fond ou sur la forme de la thèse et dont la durée ne
+doit pas excéder six mois, sont nécessaires. Le vice-président pour les affaires académiques décide de l’acceptation des conditions fixées par le jury.25
 
-Art. 16
-
-Obtention du titre de docteur
-
-1 Sur la base de la proposition du jury, le vice-président pour les affaires académi-
-
-ques décide de délivrer ou non le diplôme de docteur au candidat.25
-2 Le candidat qui a réussi l’examen oral est appelé à présenter sa thèse au cours
-
-d’une soutenance publique.
-3 La soutenance doit avoir lieu au plus tard six mois après l’examen oral.
-
-21
 22
 23
 24
@@ -402,59 +416,104 @@ d’une soutenance publique.
 
 6
 
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
 
 Doctorat délivré par l'EPFL
 
+Art. 16
+
 414.133.2
 
-4 Le candidat n’obtient le titre de docteur qu’après que la décision de lui délivrer le
+Obtention du titre de docteur
 
-diplôme a été prise, qu’il a remis à l’EPFL l’original de sa thèse tenant compte
-d’éventuelles propositions du jury et que la soutenance a eu lieu.
-Art. 1726
+1 Sur la base de la proposition du jury, le vice-président pour les affaires académi-
+
+ques décide de délivrer ou non le diplôme de docteur au candidat.26
+2 Le candidat qui a réussi l’examen oral et dont la thèse a été acceptée est appelé à
+
+présenter sa thèse au cours d’une soutenance publique.27
+3 La soutenance doit avoir lieu au plus tard six mois après l’examen oral.
+4 Il n’obtient le titre de docteur qu’après que la décision de lui délivrer le diplôme a
+
+été prise, qu’il a remis à l’EPFL l’original de sa thèse sous la forme requise, tenant
+compte d’éventuelles propositions du jury et que la soutenance a eu lieu.28
+Art. 1729
 
 Répétition
 
 En cas d’échec à l’examen oral, le candidat peut, répéter l’examen oral, remanier sa
 thèse ou en présenter une nouvelle dans le délai fixé par le vice-président pour les
 affaires académiques sur proposition du jury.
-Art. 1827
+Art. 1830
 
 Diplôme
 
-1 Le diplôme de docteur mentionne le nom du diplômé, le titre académique décerné
+1 Le diplôme de docteur mentionne le nom du diplômé, le titre académique décerné,
 
-et la date de la soutenance publique.
-2 Il mentionne aussi, le cas échéant, le programme doctoral de l’EPFL suivi et réussi.
-3 Il est délivré au nom de l’EPFL et porte les signatures du président, du vice-président pour les affaires académiques et du directeur de thèse, ainsi que le sceau de
+le titre de la thèse et la date de la soutenance publique.31
+2 Il mentionne aussi le programme d’études doctorales de l’EPFL suivi avec suc-
+
+cès.32
+3 Il est délivré au nom de l’EPFL et porte les signatures du président, du vice-prési-
+
+dent pour les affaires académiques et du directeur de thèse, ainsi que le sceau de
 l’EPFL.
-
-Art. 19
+Art. 1933
 
 Publication
 
-La thèse ne peut être publiée in extenso qu’une fois qu’elle a été agréée par le jury.
+La thèse acceptée par le jury est publiée in extenso. Les modalités sont réglées dans
+les directives.
+
+26
+27
+28
+29
+30
+31
+32
+33
+
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
+(RO 2002 2541).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
+(RO 2002 2541).
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
+(RO 2002 2541).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+
+7
+
+414.133.2
 Art. 20
+
+Haute école
 
 Taxe
 
 Le candidat au doctorat ordinaire est tenu de payer la taxe prévue dans l’ordonnance
-du 31 mai 1995 sur les taxes du domaine des EPF28. La taxe de la procédure
+du 31 mai 1995 sur les taxes du domaine des EPF34. La taxe de la procédure
 d’admission est comprise dans ce montant.
 
 Section 5
 
-Droits d’auteur et invention
+Droits d’auteur35
 
 Art. 21
 
@@ -464,51 +523,76 @@ Droits d’auteur attachés à la thèse
 
 sur le droit d’auteur. Sous réserve de l’al. 2, il détient tous les droits qui relèvent du
 droit d’auteur.
-2 Pour faire connaître à d’autres les résultats des recherches consignés dans la thèse,
+2 Dans le but non lucratif de faire connaître le contenu de la thèse, l’EPFL a le droit
 
-l’EPFL peut remettre des versions abrégées (art. 13, al. 3) ou des copies de la thèse à
-des établissements d’enseignement, à des instituts scientifiques et à des bibliothèques ou autres administrations publiques.
-
-26
-27
-28
-
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
-RS 414.131.7
-
-7
-
-414.133.2
-Art. 22
-
-Haute école
+non exclusif de publier et d’utiliser tout ou partie de la thèse si elle a soutenu
+l’auteur en finançant ses travaux ou en mettant des moyens logistiques à sa disposition.36
+Art. 2237
 
 Inventions
 
-Lorsque le candidat est employé par une EPF ou un établissement de recherche du
-domaine des EPF, ses droits en matière d’invention dans le cadre de la thèse sont
-régis par les dispositions sur les rapports de service.
+Les droits en matière d’invention dans le cadre de la thèse sont régis par l’ordonnance du 24 mars 2004 sur les biens immatériels et les participations dans le domaine des EPF38.
 
 Section 6
 
 Doctorat honorifique
 
-Art. 2329
-La direction de l’EPFL décerne le doctorat honorifique sur proposition de la conférence des doyens de facultés et après avoir pris l’avis de la conférence des maîtres.
+Art. 2339
+Le doctorat honorifique est décerné conformément à l’art. 20, al. 2, de la loi du
+4 octobre 1991 sur les EPF40, sur proposition de la conférence des doyens de facultés.
+
+34
+35
+36
+
+37
+38
+39
+40
+
+8
+
+RS 414.131.7
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907). Voir aussi les disp. trans. de cette
+modification à la fin de la présente ordonnance.
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+RS 414.172
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFL du 26 sept. 2005,
+en vigueur depuis le 1er nov. 2005 (RO 2005 4907).
+RS 414.110
+
+Doctorat délivré par l'EPFL
 
 Section 7
+
+414.133.2
 
 Entrée en vigueur
 
 Art. 24
 La présente ordonnance entre en vigueur le 1er février 1998.
 
-29
+Dispositions transitoires de la modification du 26 septembre 200541
+1 Les délais fixés dans l’ancien droit sont applicables aux candidats immatriculés
 
-8
+avant le 1er novembre 2005, dans la mesure où ils leur sont favorables.
+2
 
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er avril 2002
-(RO 2002 2541).
+L’art. 21, al. 2, est applicable aux candidats au doctorat admis dès le 1er novembre
+2005.
+
+41
+
+RO 2005 4907
+
+9
+
+414.133.2
+
+10
+
+Haute école
