@@ -4,8 +4,8 @@ sr: "811.112.244"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/680"
 title: "Ordinanza del DFI del 21 ottobre 2004 concernente la sperimentazione di un modulo speciale d'insegnamento e d'esame presso la facoltà di medicina dell'Università di Ginevra"
 lang: "it"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/680/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-680-20041101-it-pdf-a.pdf"
+version: "2005-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/680/20051101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-680-20051101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFI
 concernente la sperimentazione di un modulo speciale
 d’insegnamento e d’esame presso la facoltà di medicina
 dell’Università di Ginevra
-del 21 ottobre 2004 (Stato 2 novembre 2004)
+del 21 ottobre 2004 (Stato 1° novembre 2005)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 46a dell’ordinanza generale del 19 novembre 19801 sugli esami
@@ -95,12 +95,11 @@ scienze umane e della dimensione sociale della medicina.
 2 Durante il secondo e terzo anno, gli studenti sono confrontati a problemi che
 
 integrano scienze mediche di base, scienze cliniche e scienze psicosociali.
-3 Nel
+3 Nel quarto e nel quinto anno gli studenti sono confrontati a problemi clinici fre-
 
-quarto e nel quinto anno gli studenti sono confrontati a problemi clinici
-frequenti o che consentono loro di comprendere l’evoluzione delle malattie. Il
-contatto con i pazienti mira a far loro acquisire un’esperienza clinica e a consentire
-loro d’integrare le scienze mediche di base nella loro attività clinica quotidiana.
+quenti o che consentono loro di comprendere l’evoluzione delle malattie. Il contatto
+con i pazienti mira a far loro acquisire un’esperienza clinica e a consentire loro
+d’integrare le scienze mediche di base nella loro attività clinica quotidiana.
 
 Sezione 3: Ordinamento degli esami
 Art. 5
@@ -238,9 +237,28 @@ RS 811.112.2
 3
 
 811.112.244
-Art. 8
+Art. 7a5
 
 Propfessioni sanitarie
+
+Prova d’esame combinata di psichiatria
+
+1 La prova d’esame di psichiatria della seconda parte dell’esame finale per medici
+
+secondo l’articolo 13 capoverso 2 lettera b numero 2 dell’ordinanza del 19 novembre
+19806 sugli esami dei medici si compone delle due prove d’esame parziali seguenti:
+a.
+
+una prova d’esame pratica;
+
+b.
+
+una prova d’esame teorica ai sensi dell’articolo 13 lettera a.
+
+2 La nota della prova d’esame combinata di psichiatria è data dalla media delle note
+
+delle due prove d’esame parziali.
+Art. 8
 
 Sistema di crediti formativi
 
@@ -278,7 +296,21 @@ degli anni seguenti sono ammesse due ripetizioni.
 2 Dal primo al terzo anno, una prova d’esame può essere ripetuta prima dell’inizio
 
 dell’anno successivo. Per il quarto anno ciò vale anche per l’UIDC.
+
+5
+6
+
+4
+
+Introdotto dal n. I dell'O del DFI del 17 ott. 2005 (RU 2005 4825).
+RS 811.112.2
+
+Sperimentazione di un modulo speciale d’insegnamento e d’esame
+presso la facoltà di medicina dell’Università di Ginevra
+
 Art. 12
+
+811.112.244
 
 Esclusione definitiva
 
@@ -293,20 +325,8 @@ Art. 13
 Tipologie di procedure
 
 Oltre alle procedure d’esame ai sensi della OPMed e dell’ordinanza del 30 giugno
-1983 5 che disciplina le particolarità della procedura degli esami federali per le
+1983 7 che disciplina le particolarità della procedura degli esami federali per le
 professioni mediche, la Facoltà può applicare le procedure speciali seguenti:
-
-5
-
-4
-
-RS 811.112.18
-
-Sperimentazione di un modulo speciale d’insegnamento e d’esame
-presso la facoltà di medicina dell’Università di Ginevra
-
-811.112.244
-
 a.
 
 procedura che consente di scegliere tra numerose risposte (questionario a
@@ -356,6 +376,16 @@ Esame orale standardizzato (EOS)
 1 L’EOS mira a verificare la maniera di ragionare dello studente e l’applicazione delle
 
 sue conoscenze a un problema clinico.
+7
+
+RS 811.112.18
+
+5
+
+811.112.244
+
+Propfessioni sanitarie
+
 2 Comprende numerosi problemi clinici sottoposti in forma scritta per i quali lo
 
 studente deve presentare oralmente la sua soluzione.
@@ -378,11 +408,6 @@ l’esame che verifica le conoscenze degli studenti in materia di gestione dei
 pazienti può essere effettuato mediante l’informatica, sotto forma di simulazioni dinamiche e interattive, di presa a carico di pazienti inclusa la
 diagnostica (anamnesi ed esami complementari), il trattamento e le cure
 successive.
-5
-
-811.112.244
-
-Propfessioni sanitarie
 
 Sezione 5: Tasse e indennità
 Art. 18
@@ -410,7 +435,7 @@ Indennità per medici liberi professionisti
 
 Per la loro attività nel quadro degli esami secondo la presente ordinanza, i medici
 liberi professionisti ricevono un supplemento del 200 per cento calcolato in base alle
-indennità fissate negli articoli 7 e 11 dell’ordinanza del 12 novembre 1984 6 che
+indennità fissate negli articoli 7 e 11 dell’ordinanza del 12 novembre 1984 8 che
 stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni
 mediche.
 
@@ -419,6 +444,17 @@ Art. 20
 1 Le esperienze acquisite con il modulo speciale sono sottoposte a continue valuta-
 
 zioni.
+8
+
+6
+
+RS 811.112.11
+
+Sperimentazione di un modulo speciale d’insegnamento e d’esame
+presso la facoltà di medicina dell’Università di Ginevra
+
+811.112.244
+
 2 La Facoltà presenta annualmente un rapporto alla Giunta direttiva sulle esperienze
 
 acquisite con il modulo speciale.
@@ -428,7 +464,7 @@ Art. 21
 
 Diritto previgente: abrograzione
 
-L’ordinanza del 25 agosto 1995 7 concernente la sperimentazione di un modulo
+L’ordinanza del 25 agosto 1995 9 concernente la sperimentazione di un modulo
 speciale di insegnamento e di esame presso la Facoltà di medicina dell’Università di
 Ginevra è abrogata.
 Art. 22
@@ -438,20 +474,6 @@ Disposizioni transitorie
 1 A partire dall’anno accademico 2004/2005 è insegnato soltanto il programma del
 
 primo anno secondo il presente modulo speciale.
-
-6
-7
-
-6
-
-RS 811.112.11
-[RU 1995 4369, 1999 1434, 2000 2808, 2002 3652 all. n. 2]
-
-Sperimentazione di un modulo speciale d’insegnamento e d’esame
-presso la facoltà di medicina dell’Università di Ginevra
-
-811.112.244
-
 2 Gli studenti che al momento dell’entrata in vigore della presente ordinanza non
 
 hanno superato il primo esame propedeutico secondo il diritto anteriore devono
@@ -468,11 +490,25 @@ proposta della Facoltà.
 5 Le modifiche apportate dalla presente ordinanza al programma di studio e all’ordinamento degli esami sono comunicate agli studenti al più tardi all’inizio del pertinente
 anno di studio.
 
+Art. 22a10
+
+Disposizione transitoria relativa alla prova d’esame combinata di
+psichiatria
+
+La prova d’esame combinata di psichiatria è organizzata per la prima volta nel corso
+dell’anno accademico 2005/2006 per gli studenti che hanno iniziato il quarto anno di
+studio nel 2004.
 Art. 23
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1º novembre 2004.
+
+9
+10
+
+[RU 1995 4369, 1999 1434, 2000 2808, 2002 3652 all. n. 2]
+Introdotto dal n. I dell'O del DFI del 17 ott. 2005 (RU 2005 4825).
 
 7
 

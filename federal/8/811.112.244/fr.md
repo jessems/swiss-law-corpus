@@ -4,8 +4,8 @@ sr: "811.112.244"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/680"
 title: "Ordonnance du DFI du 21 octobre 2004 sur l'expérimentation d'un modèle spécial d'enseignement et d'examens à la Faculté de médecine de l'Université de Genève"
 lang: "fr"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/680/20041101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-680-20041101-fr-pdf-a.pdf"
+version: "2005-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/680/20051101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-680-20051101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI
 sur l’expérimentation d’un modèle spécial d’enseignement
 et d’examens à la Faculté de médecine
 de l’Université de Genève
-du 21 octobre 2004 (Etat le 2 novembre 2004)
+du 21 octobre 2004 (Etat le 1er novembre 2005)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 46a de l’ordonnance générale du 19 novembre 1980 concernant les examens
@@ -247,9 +247,28 @@ RS 811.112.2
 3
 
 811.112.244
-Art. 8
+Art. 7a5
 
 Professions sanitaires
+
+Epreuve combinée de psychiatrie
+
+1 L’épreuve de psychiatrie de la deuxième partie de l’examen final pour médecins
+
+visée à l’art. 13, al. 2, let. b, ch. 2, de l’ordonnance du 19 novembre 1980 concernant
+les examens de médecin6 se compose des deux épreuves partielles suivantes:
+a.
+
+une épreuve pratique
+
+b.
+
+une épreuve théorique au sens de l’art. 13, let. a.
+
+2 La note de l’épreuve combinée de psychiatrie est la moyenne des notes des deux
+
+épreuves partielles.
+Art. 8
 
 Système de crédits d’études
 
@@ -289,18 +308,27 @@ ceux des années suivantes peuvent être répétés deux fois.
 
 de l’année suivante. Pour la quatrième année, ceci est également valable pour
 l’UIDC.
+
+5
+6
+
+4
+
+Introduit par le ch. I de l'O du DFI du 17 oct. 2005 (RO 2005 4825).
+RS 811.112.2
+
+Expérimentation d’un modèle spécial d’enseignement et d’examens
+à la Faculté de médecine de l’Université de Genève
+
 Art. 12
+
+811.112.244
 
 Exclusion définitive
 
 L’exclusion définitive des études visées par la présente ordonnance s’étend également aux autres examens des professions médicales (cursus selon un autre modèle
 ou cursus traditionnel des autres facultés) s’ils correspondent pour l’essentiel à
 l’examen auquel le candidat a échoué.
-
-4
-
-Expérimentation d’un modèle spécial d’enseignement et d’examens
-à la Faculté de médecine de l’Université de Genève
 
 Section 4
 
@@ -310,11 +338,9 @@ Art. 13
 
 Types de procédures
 
-811.112.244
-
 Outre les procédures d’examens au sens de l’OPMéd et de l’ordonnance du 30 juin
 1983 réglant les modalités du procédé des examens fédéraux des professions
-médicales5, la Faculté peut appliquer les procédures spéciales ci-après:
+médicales7, la Faculté peut appliquer les procédures spéciales ci-après:
 a.
 
 procédé donnant à choisir entre plusieurs réponses (QCM) avec d’autres
@@ -366,6 +392,16 @@ Examen oral standardisé (EOS)
 1 L’EOS sert à apprécier le mode de raisonnement de l’étudiant et l’application de
 
 ses connaissances face à un problème clinique.
+7
+
+RS 811.112.18
+
+5
+
+811.112.244
+
+Professions sanitaires
+
 2 Il comprend plusieurs problèmes cliniques sous forme écrite que l’étudiant doit
 
 résoudre et pour lesquels il doit présenter sa solution par oral.
@@ -373,17 +409,7 @@ résoudre et pour lesquels il doit présenter sa solution par oral.
 4 Les prestations des étudiants à une station sont appréciées par un examinateur sur
 
 la base de critères d’évaluation fixés par le droit cantonal.
-
-5
-
-RS 811.112.18
-
-5
-
-811.112.244
 Art. 17
-
-Professions sanitaires
 
 Examen assisté par ordinateur (EAO)
 
@@ -427,7 +453,7 @@ Indemnisation des praticiens libéraux
 
 Les médecins praticiens libéraux reçoivent, pour leur travail dans le cadre des
 examens visés dans la présente ordonnance, un supplément de 200 % sur les indemnités fixées aux art. 7 et 11 de l’ordonnance du 12 novembre 1984 fixant les taxes et
-indemnités relatives aux examens fédéraux des professions médicales6.
+indemnités relatives aux examens fédéraux des professions médicales8.
 
 Section 6
 
@@ -440,8 +466,7 @@ continu.
 2 La Faculté présente au Comité directeur un rapport annuel sur les expériences fai-
 
 tes avec le modèle.
-
-6
+8
 
 6
 
@@ -460,7 +485,7 @@ Abrogation du droit en vigueur
 
 811.112.244
 
-L’ordonnance du 25 août 1995 concernant le test d’un modèle spécial d’enseignement et d’examens à la Faculté de médecine de l’université de Genève7 est abrogée.
+L’ordonnance du 25 août 1995 concernant le test d’un modèle spécial d’enseignement et d’examens à la Faculté de médecine de l’université de Genève9 est abrogée.
 Art. 22
 
 Dispositions transitoires
@@ -486,15 +511,24 @@ professions médicales d’autres facultés.
 
 présente ordonnance sont communiquées aux étudiants au plus tard au début de
 l’année d’études concernée.
+Art. 22a10
+
+Disposition transitoire relative à l’épreuve combinée de psychiatrie
+
+L’épreuve combinée de psychiatrie sera organisée pour la première fois durant
+l’année universitaire 2005/2006 pour les étudiants qui ont commencé leur quatrième
+année d’études en 2004.
 Art. 23
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 2004.
 
-7
+9
+10
 
 [RO 1995 4369, 1999 1434, 2000 2808, 2002 3652 annexe ch. 2]
+Introduit par le ch. I de l'O du DFI du 17 oct. 2005 (RO 2005 4825).
 
 7
 
