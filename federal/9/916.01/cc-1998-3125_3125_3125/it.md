@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20051001-it-pdf-a.pdf"
+version: "2005-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20051101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20051101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 4 ottobre 2005)
+del 7 dicembre 1998 (Stato 8 novembre 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -702,7 +702,7 @@ dell’O del 10 nov. 2004 (RU 2004 5473), dal n. 5 dell’all. all’ O del 22 d
 concernente la modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e
 altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti
 i prodotti agricoli trasformati (RU 2005 503), dal n. I dell’O del 10 giu. 2005
-(RU 2005 2533) e dal n. I dell’O dell’UFAG del 22 set. 2005 (RU 2005 4667).
+(RU 2005 2533) e dal n. I dell’O dell’UFAG del 24 ott. 2005 (RU 2005 4927).
 
 Importazione di prodotti agricoli
 
@@ -1827,6 +1827,31 @@ e semi oleosi
 Voce di
 tariffa
 
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
 0505.9011
 0511.9919
 0713.1011
@@ -1845,30 +1870,23 @@ tariffa
 0802.3110
 0813.4081
 
-Aliquota
-di dazio
-[1]
-
 16.00
 15.00
-20.00 *
+20.00
 4.85
-20.00 *
+20.00
 0.35
-1.90 *
-19.00 *
+1.90
+19.00
 4.85
-19.00 *
+19.00
 0.35
-1.90 *
-20.00 *
+1.90
+20.00
 4.85
 9.00
 9.00
 7.00
-
-Voce di
-tariffa
 
 0508.0091
 0708.9010
@@ -1888,30 +1906,23 @@ tariffa
 0802.3120
 0813.4092
 
-Aliquota
-di dazio
-[1]
-
 14.00
-20.00 *
-2.00 *
-20.00 *
+20.00
+2.00
+20.00
 4.85
-19.00 *
+19.00
 1.25
-1.90 *
-19.00 *
+1.90
+19.00
 4.85
-19.00 *
+19.00
 0.35
-2.00 *
+2.00
 19.00
 9.65
 6.90
 7.00
-
-Voce di
-tariffa
 
 0511.9110
 0709.9091
@@ -1931,30 +1942,23 @@ tariffa
 0802.3210
 0813.5012
 
-Aliquota
-di dazio
-[1]
-
 0.00
-21.00 *
+21.00
 1.25
-2.00 *
-19.00 *
+2.00
+19.00
 4.85
-19.00 *
+19.00
 1.25
-1.90 *
-19.00 *
+1.90
+19.00
 4.85
-19.00 *
+19.00
 0.35
 18.00
 12.00
 12.00
 14.00
-
-Voce di
-tariffa
 
 0511.9911
 0712.9070
@@ -1974,23 +1978,19 @@ tariffa
 0802.3220
 0813.5021
 
-Aliquota
-di dazio
-[1]
-
 15.00
-21.00 *
-20.00 *
+21.00
+20.00
 0.35
-1.90 *
-19.00 *
+1.90
+19.00
 4.85
-19.00 *
+19.00
 1.25
-1.90 *
-19.00 *
+1.90
+19.00
 4.85
-20.00 *
+20.00
 16.00
 9.65
 6.90
@@ -2075,26 +2075,26 @@ di dazio
 0.95
 51.00
 0.95
-2.75 *
+2.75
 45.90
 7.00
 14.00
-13.00 *
+13.00
 0.35
 0.95
 28.35
 25.00
-31.00
+30.00 *
 10.00
 30.00
 28.00
-32.00
+30.00 *
 11.00
 28.00
 33.00
 28.00
 37.00
-26.00 *
+26.00
 8.00
 33.00
 96.65
@@ -2119,9 +2119,9 @@ di dazio
 0.10
 0.10
 53.60
-0.10 *
-0.10 *
-59.10 *
+0.10
+0.10
+59.10
 1.25
 1.25
 
@@ -2192,20 +2192,20 @@ di dazio
 14.00
 23.00
 23.00
-26.00
-10.00 *
-20.00 *
-2.00 *
+24.00 *
+10.00
+20.00
+2.00
 49.00
-21.00 *
+21.00
 0.95
 3.35
-0.40 *
+0.40
 0.95
 16.00
-28.00
+24.00 *
 0.75
-28.00
+27.00 *
 10.00
 4.85
 4.85
@@ -2221,8 +2221,8 @@ di dazio
 31.00
 14.00
 19.00
-24.00
-26.00
+21.00 *
+23.00 *
 0.00
 3.00
 5.00
@@ -2235,14 +2235,14 @@ di dazio
 0.00
 0.10
 53.60
-11.00 *
+11.00
 0.10
 53.60
-11.00 *
+11.00
 0.10
-59.10 *
+59.10
 9.00
-0.10 *
+0.10
 62.20
 5.00
 
@@ -2313,31 +2313,31 @@ di dazio
 1.00
 2.30
 2.30
-2.60
-0.60 *
-3.00 *
+2.40 *
+0.60
+3.00
 45.90
 0.85
-2.10 *
+2.10
 8.00
 7.00
 0.95
 3.00
 0.50
-2.80
+2.40 *
 28.00
-23.00 *
-31.00
+23.00
+28.00 *
 28.00
-26.00 *
-24.00 *
+26.00
+24.00
 33.00
-32.00
-27.00 *
-28.00 *
-27.00 *
+30.00 *
 27.00
-28.00 *
+28.00
+27.00
+27.00
+28.00
 74.10
 33.00
 16.00
@@ -2361,9 +2361,9 @@ di dazio
 46.35
 0.10
 0.10
-50.25 *
-0.10 *
-0.10 *
+50.25
+0.10
+0.10
 55.05
 0.10
 
@@ -2435,10 +2435,10 @@ di dazio
 46.00
 61.00
 56.50
-4.60 *
+4.60
 48.00
-11.00 *
-5.25 *
+11.00
+5.25
 0.95
 3.35
 0.95
@@ -2447,7 +2447,7 @@ di dazio
 62.00
 0.95
 25.00
-23.00 *
+23.00
 30.00
 38.00
 38.00
@@ -2461,10 +2461,10 @@ di dazio
 10.35
 42.85
 10.35
+22.00
+20.00 *
 22.00 *
-23.00
-25.00
-0.00 *
+0.00
 0.00
 5.00
 6.00
@@ -2482,8 +2482,8 @@ di dazio
 0.10
 60.80
 3.00
-0.10 *
-66.45 *
+0.10
+66.45
 8.00
 1.15
 29.00
@@ -2562,7 +2562,7 @@ di dazio
 16.00
 13.00
 0.00
-0.00 *
+0.00
 0.00
 17.00
 0.00
@@ -2576,18 +2576,18 @@ di dazio
 0.00
 0.00
 9.00
-12.00
+6.00 *
 0.00
 0.00
 17.00
-17.00
-17.00
+15.00 *
+15.00 *
 0.00
-14.00 *
+14.00
 6.00
 8.00
 16.00
-13.00 *
+13.00
 20.00
 28.00
 
@@ -2660,13 +2660,13 @@ di dazio
 4.00
 17.00
 9.00
-15.00 *
-0.00 *
+15.00
+0.00
 0.00
 7.50
 41.00
 19.00
-0.00 *
+0.00
 26.00
 0.00
 27.00
@@ -2680,10 +2680,10 @@ di dazio
 0.00
 27.00
 17.00
-17.00
+15.00 *
 21.00
 11.00
-13.00 *
+13.00
 15.00
 9.00
 20.00
@@ -2760,7 +2760,7 @@ di dazio
 0.00
 9.00
 0.00
-15.00 *
+15.00
 0.00
 12.00
 19.00
@@ -2773,13 +2773,13 @@ di dazio
 37.00
 37.00
 17.00
-17.00
+11.00 *
 0.00
 8.00
 0.00
 27.00
 17.00
-17.00
+15.00 *
 0.00
 10.00
 12.00
@@ -2858,32 +2858,32 @@ di dazio
 12.00
 6.00
 6.00
-15.00 *
+15.00
 19.00
 0.00
 31.00
 0.00
 19.00
-6.00 *
+3.00 *
 0.00
 15.00
 0.00
 0.00
 0.00
 0.00
-21.00 *
+21.00
 15.00
 0.00
 0.00
 0.00
 0.00
-17.00
-17.00
-16.00 *
+15.00 *
+15.00 *
+19.00 *
 1.00
 12.00
 2.00
-16.00 *
+16.00
 172.00
 22.00
 14.00
@@ -5251,16 +5251,12 @@ Animali della specie suina
 Contingente doganale n. 04
 ripartito come segue:
 Animali della specie ovina
-Animali della specie caprina
 
 0104. 1010
-0104. 2010
 
 500
-100
 
 04.1
-04.2
 33
 
 40
@@ -5283,8 +5279,9 @@ n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. II cpv. 1 dell�
 26 nov. 2003 (RU 2003 5397), il n. I dell’O del DFE del 2 nov. 2004 (RU 2004 4573), il
 n. 5 dell’all. all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata
 alla L sulla tariffa delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004
-fra la Svizzera e la CE concernenti i prodotti agricoli trasformati (RU 2005 503) ed il n. I
-dell’O del 10 giu. 2005, in vigore dal 1° ago. 2005 (RU 2005 2533).
+fra la Svizzera e la CE concernenti i prodotti agricoli trasformati (RU 2005 503), il n. I
+dell’O del 10 giu. 2005 (RU 2005 2533) ed il n. I dell’O del UFAG del 27 set. 2005, in
+vigore dal 1° nov. 2005 (RU 2005 4697).
 
 916.01
 
@@ -5309,6 +5306,14 @@ Contingente
 doganale
 (pezzo)
 [1]
+
+04.2
+
+Animali della specie caprina
+
+0104. 2010
+
+100
 
 12
 
@@ -5386,7 +5391,6 @@ ovina
 2310
 3010
 4110
-4210
 
 05.1
 
@@ -5446,6 +5450,7 @@ Altre carni
 
 42
 
+4210
 4310
 0206. 8010
 9010
@@ -5498,7 +5503,6 @@ Altre carni
 2210
 2310
 3010
-4110
 
 300
 
@@ -5530,6 +5534,7 @@ doganale
 
 [1]
 
+4110
 4210
 4310
 5010
@@ -5850,9 +5855,13 @@ Latticini diversi
 [3]
 (tonnellate)
 
+07.4
+
 [4]
 200
 [5]
+
+Burro
 
 45
 
@@ -5874,23 +5883,28 @@ tariffa
 
 [1]
 
-07.4
 07.41
 
-Burro
 Fresco, non salato
+0405.
 Altro
 ...
 Aumento temporaneo del
 contingente doganale per il 2000
 Aumento temporaneo del
 contingente doganale per il 2000
+Aumento temporaneo del contingente doganale
+per il 2005
 altre materie grasse del latte
+0405.
 «Contingente Fontal»
+ex 0406.
+ex
 
 07.41.1
 07.41.2
 07.41.3
+07.41.4
 07.42
 07.5
 
@@ -5899,22 +5913,13 @@ doganale
 (tonnellate)
 [1]
 
-0405.
-0405.
-
 1011
 1091
 
 1100
 
-0405.
-0405.
-0405.
-0405.
-0405.
-ex 0406.
-ex
-
+1011
+1091
 1011
 1091
 1011
@@ -5924,8 +5929,32 @@ ex
 9059
 
 1000
+2500
+1400
+10
+2624
+[7]
+
+Compreso nel contingente doganale
+preferenziale n. 121 di 5000 t secondo
+l’ordinanza dell’8 marzo 2002 concernente
+l’importazione e l’esportazione di formaggio
+tra la Svizzera e la Comunità europea,
+RS 632.110.411
+07.6
+
+Altri latticini
 
 0401.
+0402.
+
+0403.
+
+0404.
+
+0406.
+
+46
 
 3010
 3020
@@ -5960,32 +5989,6 @@ ex
 4081
 4089
 9011
-9019
-
-2500
-10
-2624
-[7]
-
-Compreso nel contingente doganale
-preferenziale n. 121 di 5000 t secondo
-l’ordinanza dell’8 marzo 2002 concernente
-l’importazione e l’esportazione di formaggio
-tra la Svizzera e la Comunità europea,
-RS 632.110.411
-07.6
-
-Altri latticini
-
-0402.
-
-0403.
-
-0404.
-
-0406.
-
-46
 
 [8]
 
@@ -6012,6 +6015,7 @@ doganale
 (tonnellate)
 [1]
 
+9019
 9021
 9031
 9039
@@ -6154,16 +6158,16 @@ Patate, comprese patate da semina
 
 0701. 1010
 9010
-0701. 9010
+9010
 
 18 250
 18 000
 
-0701. 9010
+9010
 
 5 000
 
-0701. 1010
+1010
 
 700
 
@@ -6932,7 +6936,6 @@ Contingente doganale
 Caseina
 
 3501. 1010
-3501. 9010
 
 697 [1]
 
