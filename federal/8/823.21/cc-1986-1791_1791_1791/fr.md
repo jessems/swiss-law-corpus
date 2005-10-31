@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Ordonnance du 6 octobre 1986 limitant le nombre des étrangers (OLE)"
 short: "OLE"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20050101-fr-pdf-a.pdf"
+version: "2005-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20051101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20051101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ limitant le nombre des étrangers
 823.21
 
 (OLE)
-du 6 octobre 1986 (Etat le 28 décembre 2004)
+du 6 octobre 1986 (Etat le 1er novembre 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 18, al. 4, et 25, al. 1, de la loi fédérale du 26 mars 1931
-sur le séjour et l’établissement des étrangers (LSEE) 1,
+sur le séjour et l’établissement des étrangers (LSEE)1,
 arrête:
 
 Chapitre 1
@@ -152,7 +152,7 @@ Introduit par le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 20
 (RO 2002 1769).
 RS 0.632.31
 Introduit par le ch. I de l’O du 22 mai 2002 (RO 2002 1778).
-Abrogée par le ch. I de l'O du 10 déc. 2004 (RO 2004 5397).
+Abrogée par le ch. I de l’O du 10 déc. 2004 (RO 2004 5397).
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
 Introduite par le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
@@ -372,9 +372,9 @@ Priorité dans le recrutement
 
 1 Une autorisation en vue de l’exercice d’une activité lucrative est accordée en pre-
 
-mier lieu aux ressortissants des Etats membres de l’Union européenne (UE) conformément à l’accord sur la libre circulation des personnes24 et aux ressortissants des
-Etats membres de l’Association européenne de libre-échange (AELE) conformément
-à la Convention instituant l’AELE25.26
+mier lieu aux ressortissants des Etats membres de l’Union européenne (UE) conformément à l’accord du 21 juin 199 sur la libre circulation des personnes24 et aux
+ressortissants des Etats membres de l’Association européenne de libre-échange
+(AELE) conformément à la Convention du 4 juin 1990 instituant l’AELE25.26
 
 20
 21
@@ -619,7 +619,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er
 (RO 2002 1769).
 Abrogés par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
 Introduit par le ch. I de l’O du 24 oct. 1990 (RO 1990 1720).
-Abrogée par le ch. I de l'O du 10 déc. 2004 (RO 2004 5397).
+Abrogée par le ch. I de l’O du 10 déc. 2004 (RO 2004 5397).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
 Abrogée par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
 
@@ -1809,10 +1809,13 @@ Dispositions transitoires
 
 pair en provenance des Etats-Unis, du Canada, d’Australie et de Nouvelle-Zélande,
 en relation avec l’art 8, al. 3, jusqu’à l’entrée en vigueur des réglementations bilatérales pertinentes.
-2 Entre la date de la signature du protocole additionnel à l’accord sur la libre circulation des personnes145 et son entrée en vigueur, mais au plus jusqu’au 31 octobre
-2005, une autorisation de courte durée selon l’art. 20 peut être octroyée aux ressortissants d’Estonie, de Lettonie, de Lituanie, de Malte, de Pologne, de Slovénie, de
-Hongrie, de Chypre, de Slovaquie et de la République tchèque en dérogation des
-conditions visées à l’art. 8, al. 3, pour autant qu’il existe un besoin avéré dans les
+2 Entre la date de la signature du protocole additionnel du 25 octobre 2004145 à
+
+l’accord sur la libre circulation des personnes et son entrée en vigueur, mais au plus
+jusqu’au 31 octobre 2006, une autorisation de séjour de courte durée selon l’art. 20
+peut être octroyée aux ressortissants d’Estonie, de Lettonie, de Lituanie, de Malte, de
+Pologne, de Slovénie, de Hongrie, de Chypre, de Slovaquie et de la République
+tchèque par dérogation aux conditions visées à l’art. 8, al. 3, pour autant qu’il existe
 138
 139
 140
@@ -1831,7 +1834,7 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
 Abrogé par le ch. I de l’O du 21 avril 1993 (RO 1993 1460).
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
-Pas encore publié.
+FF 2004 5573
 
 25
 
@@ -1839,8 +1842,8 @@ Pas encore publié.
 
 Marché du travail et possibilités de travail
 
-différentes branches. Dans ces cas, l’exception aux mesures de limitation, en vertu de
-l’art. 13, let. d, ne s’applique pas.146
+un besoin avéré dans les différentes branches. Dans ces cas, les exceptions aux
+nombres maximums prévues à l’art. 13, let. d, ne s’appliquent pas.146
 3 Les ressortissants des Etats mentionnés à l’al. 2 sont soumis à des nombres maxi-
 
 mums fédéraux spéciaux:
@@ -1863,12 +1866,12 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er novembre 1986.
 
 146
-147
+
+Introduit par le ch. I de l’O du 20 oct. 2004 (RO 2004 4389). Nouvelle teneur selon le
+ch. I de l'O du 26 oct. 2005 (RO 2005 4841).
+147 Introduit par le ch. I de l’O du 20 oct. 2004 (RO 2004 4389).
 
 26
-
-Introduit par le ch. I de l’O du 20 oct. 2004 (RO 2004 4389).
-Introduit par le ch. I de l’O du 20 oct. 2004 (RO 2004 4389).
 
 823.21
 
@@ -1914,7 +1917,7 @@ b.
 Schaffhouse
 Appenzell Rh.-Ext.
 Appenzell Rh.-Int.
-St-Gall
+Saint-Gall
 Grisons
 Argovie
 Thurgovie
@@ -1941,21 +1944,21 @@ Jura
 
 Nombre maximum pour la Confédération: 2000
 
-2 Les nombres maximums sont valables du 1er novembre 2004 au 31 octobre 2005.
+2 Les nombres maximums sont valables du 1er novembre 2005 au 31 octobre 2006.
 3 S’ils ne sont pas encore épuisés, les nombres maximums fixés conformément à la
 
-modification du 22 octobre 2003 de l’ordonnance du Conseil fédéral149 pourront être
+modification du 20 octobre 2004149 de l’ordonnance du Conseil fédéral pourront être
 utilisés ultérieurement. Ils seront imputés sur le nombre maximum de la Confédération (al. 1, let. b).
 4 Les ressortissants d’Estonie, de Lettonie, de Lituanie, de Malte, de Pologne, de
 
-Slovénie, de Hongrie, de Chypre, de Slovaquie et de la République tchèque, sont
+Slovénie, de Hongrie, de Chypre, de Slovaquie et de la République tchèque sont
 soumis aux nombres maximums spéciaux visés à l’art. 58, al. 3.
 
 148
 149
 
-Nouvelle teneur selon le ch. II de l’O du 20 oct. 2004 (RO 2004 4389).
-RO 2003 3743
+Nouvelle teneur selon le ch. II de l’O du 26 oct. 2005 (RO 2005 4841).
+RO 2004 4389
 
 27
 
@@ -1965,9 +1968,9 @@ Marché du travail et possibilités de travail
 
 Appendice 2150
 (art. 20 et 21)
-1 Le nombre maximum des autorisations pour des séjours de courte durée est fixé à
+1 Le nombre maximum des autorisations pour des séjours de courte durée est fixé
 
-5000 au total:
+à 5000 au total:
 a.
 
 Nombre maximum pour les cantons: 2500
@@ -2003,7 +2006,7 @@ b.
 Schaffhouse
 Appenzell Rh.-Ext.
 Appenzell Rh.-Int.
-St-Gall
+Saint-Gall
 Grisons
 Argovie
 Thurgovie
@@ -2030,14 +2033,14 @@ Jura
 
 Nombre maximum pour la Confédération: 2500
 
-2 Les nombres maximums sont valables du 1er novembre 2004 au 31 octobre 2005.
+2 Les nombres maximums sont valables du 1er novembre 2005 au 31 octobre 2006.
 3 S’ils ne sont pas encore épuisés, les nombres maximums fixés conformément à la
 
-modification du 22 octobre 2003 de l’ordonnance du Conseil fédéral151 pourront être
+modification du 20 octobre 2004151 de l’ordonnance du Conseil fédéral pourront être
 utilisés ultérieurement. Ils seront imputés sur le nombre maximum de la Confédération (al. 1, let. b).
 4 Les ressortissants d’Estonie, de Lettonie, de Lituanie, de Malte, de Pologne, de
 
-Slovénie, de Hongrie, de Chypre, de Slovaquie et de la République tchèque, sont
+Slovénie, de Hongrie, de Chypre, de Slovaquie et de la République tchèque sont
 soumis aux nombres maximums spéciaux visés à l’art. 58, al. 3.
 
 150
@@ -2045,8 +2048,8 @@ soumis aux nombres maximums spéciaux visés à l’art. 58, al. 3.
 
 28
 
-Nouvelle teneur selon le ch. II de l’O du 20 oct. 2004 (RO 2004 4389).
-RO 2003 3743
+Nouvelle teneur selon le ch. II de l’O du 26 oct. 2005 (RO 2005 4841).
+RO 2004 4389
 
 Limitation du nombre des étrangers
 
