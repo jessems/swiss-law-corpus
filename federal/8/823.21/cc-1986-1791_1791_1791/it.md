@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Ordinanza del 6 ottobre 1986 che limita l'effettivo degli stranieri (OLS)"
 short: "OLS"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20050101-it-pdf-a.pdf"
+version: "2005-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20051101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20051101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ che limita l’effettivo degli stranieri
 823.21
 
 (OLS)
-del 6 ottobre 1986 (Stato 28 dicembre 2004)
+del 6 ottobre 1986 (Stato 1° novembre 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 capoverso 4 e 25 capoverso 1 della legge federale del
@@ -159,7 +159,7 @@ persone che lavorano per queste organizzazioni, titolari di una carta d’identi
 
 RS 0.632.31
 Introdotto dal n. I dell’O del 22 mag. 2002 (RU 2002 1778).
-Abrogata dal n. I dell'O del 10 dic. 2004 (RU 2004 5397).
+Abrogata dal n. I dell’O del 10 dic. 2004 (RU 2004 5397).
 Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
 (RU 2002 1769).
 Introdotta dal n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002 1769).
@@ -365,8 +365,9 @@ Priorità per il reclutamento
 
 1 Un permesso per l’esercizio di un’attività lucrativa è rilasciato in primo luogo ai
 
-cittadini degli Stati membri dell’UE giusta l’Accordo sulla libera circolazione26 e ai
-cittadini degli Stati membri dell’AELS giusta la Convenzione AELS27.28
+cittadini degli Stati membri dell’UE giusta l’Accordo del 21 giugno 199926 sulla
+libera circolazione e ai cittadini degli Stati membri dell’AELS giusta la Convenzione
+AELS del 4 giugno 196027.28
 2 Il principio di cui al capoverso 1 non è applicabile alle persone altamente qualifi-
 
 cate che chiedono un permesso per l’esercizio di un’attività lucrativa di durata limitata, conformemente agli accordi economici e commerciali conclusi dalla Svizzera.
@@ -374,7 +375,6 @@ cate che chiedono un permesso per l’esercizio di un’attività lucrativa di d
 
 preposte al mercato del lavoro possono ammettere deroghe al capoverso 1 se:
 a.
-
 21
 22
 23
@@ -537,6 +537,7 @@ c.
 gli stranieri che soggiornano in Svizzera per un massimo di otto mesi in totale per un anno civile e che esercitano un’attività in qualità di:
 1. artisti nel campo della musica, della letteratura, dello spettacolo e delle
 arti figurative;
+
 Nuovo testo giusta il n. I dell’O del 22 mag. 2002 (RU 2002 1778).
 Per. 2 introdotto dal n. I dell’O del 5 ott. 1987 (RU 1987 1334).
 Abrogata dal n. I dell’O del 25 ott. 1995 (RU 1995 4869).
@@ -580,11 +581,14 @@ h.
 
 ... 45
 
-i.46 gli stranieri che hanno soggiornato provvisoriamente all’estero per conto del
+i.46
+
+gli stranieri che hanno soggiornato provvisoriamente all’estero per conto del
 loro datore di lavoro o a scopo di perfezionamento professionale per una
 durata di quattro anni al massimo, se le autorità cantonali di polizia degli
 stranieri, d’intesa con l’autorità cantonale preposta al mercato del lavoro,
 hanno rilasciato, prima della partenza, una garanzia per il rientro in Svizzera;
+
 k.
 
 gli stranieri che, per assolvere il servizio militare, hanno interrotto il loro
@@ -598,8 +602,7 @@ pieno che, durante gli studi, svolgono un lavoro retribuito, ove la direzione
 scolastica attesti che questa attività è compatibile con il programma scolastico e non prolunga gli studi;
 
 m.47 gli allievi e gli studenti che frequentano in Svizzera istituti superiori nonché
-scuole professionali o specialistiche a tempo pieno con periodo di pratica ob-
-
+scuole professionali o specialistiche a tempo pieno con periodo di pratica obbligatoria, a condizione che il periodo di pratica non superi la metà della formazione totale;
 38
 39
 40
@@ -619,7 +622,7 @@ Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 200
 (RU 2002 1769).
 Abrogati dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
 Introdotto dal n. I dell’O del 24 ott. 1990 (RU 1990 1720).
-Abrogata dal n. I dell'O del 10 dic. 2004 (RU 2004 5397).
+Abrogata dal n. I dell’O del 10 dic. 2004 (RU 2004 5397).
 RU 1987 518
 Abrogata dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
 Nuovo testo giusta il n. I dell’O del 21 apr. 1993 (RU 1993 1460).
@@ -627,10 +630,9 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 1990 (RU 1990 1720).
 
 Limitazione dell'effettivo degli stranieri – O
 
-823.21
-
-bligatoria, a condizione che il periodo di pratica non superi la metà della formazione totale;
 n.
+
+823.21
 
 le seguenti persone, se esercitano, accessoriamente, un’attività lucrativa per
 la quale è richiesto un permesso della polizia degli stranieri:48
@@ -666,6 +668,7 @@ che rilascia il suo consenso giusta l’articolo 8 LDDS.
 4 Per attività temporanee i Cantoni possono emanare decisioni limitate nel tempo
 
 riguardo al rilascio di permessi annuali.54
+
 48
 49
 50
@@ -688,7 +691,6 @@ dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002 1769).
 9
 
 823.21
-
 Art. 15
 
 Mercato del lavoro e occasioni di lavoro
@@ -1701,15 +1703,10 @@ Disposizioni transitorie
 Nuova Zelanda possono essere rilasciati permessi giusta l’articolo 20 capoverso 1 in
 combinazione con l’articolo 8 capoverso 3 fino all’entrata in vigore delle pertinenti
 regolamentazioni bilaterali.
-2 Dopo la firma del protocollo aggiuntivo all’Accordo sulla libera circolazione delle
-
-persone144 e fino all’entrata in vigore dello stesso, ma al massimo fino al 31 ottobre
-2005, per il rilascio di permessi di breve durata giusta l’articolo 20 a cittadini di
-Cipro, Estonia, Lettonia, Lituania, Malta, Polonia, Repubblica ceca, Repubblica
-slovacca, Slovenia e Ungheria può essere derogato ai presupposti di cui all’articolo 8
-capoverso 3, purché in singoli settori sussista un dimostrato fabbisogno di manodopera. In questi casi non è applicabile l’esclusione dal contingente giusta l’articolo 13
-lettera d.145
-
+2 Dopo la firma del protocollo aggiuntivo del 25 ottobre 2004144 all’Accordo sulla
+libera circolazione delle persone e fino all’entrata in vigore dello stesso, ma al massimo fino al 31 ottobre 2006, per il rilascio di permessi di breve durata giusta
+l’articolo 20 a cittadini di Cipro, Estonia, Lettonia, Lituania, Malta, Polonia, Repubblica ceca, Repubblica slovacca, Slovenia e Ungheria può essere derogato ai presupposti di cui all’articolo 8 capoverso 3, purché in singoli settori sussista un dimostrato
+fabbisogno di manodopera. In questi casi non è applicabile l’esclusione dal contingente giusta l’articolo 13 lettera d.145
 138
 139
 140
@@ -1724,8 +1721,9 @@ Nuovo testo giusta il n. I dell’O del 18 ott. 1989 (RU 1989 2234).
 Abrogato dal n. I dell’O del 21 apr. 1993 (RU 1993 1460).
 Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
 (RU 2002 1769).
-144 Non ancora pubblicato.
-145 Introdotto dal n. I dell’O del 20 ott. 2004 (RU 2004 4389).
+144 FF 2004 5253
+145 Introdotto dal n. I dell’O del 20 ott. 2004 (RU 2004 4389). Nuovo testo giusta il n. I
+dell’O del 26 ott. 2005 (RU 2005 4841).
 
 24
 
@@ -1765,7 +1763,7 @@ Introdotto dal n. I dell’O del 20 ott. 2004 (RU 2004 4389).
 Mercato del lavoro e occasioni di lavoro
 
 Allegato 1147
-(Art. 14 e 15)
+(art. 14 e 15)
 1 I contingenti dei permessi annuali iniziali per l’esercizio di un’attività lucrativa
 
 sono stabiliti complessivamente a 4000:
@@ -1773,48 +1771,46 @@ a.
 
 Contingente a disposizione dei Cantoni: 2000
 Zurigo
+352
+Sciaffusa
 Berna
+236
+Appenzello Esterno
 Lucerna
+101
+Appenzello Interno
 Uri
+12
+San Gallo
 Svitto
+36
+Grigioni
 Obvaldo
+12
+Argovia
 Nidvaldo
+10
+Turgovia
 Glarona
+18
+Ticino
 Zugo
+30
+Vaud
 Friborgo
+63
+Vallese
 Soletta
+60
+Neuchâtel
 Basilea Città
+77
+Ginevra
 Basilea Campagna
+64
+Giura
 
 b.
-
-352
-236
-101
-12
-36
-12
-10
-18
-30
-63
-60
-77
-64
-
-Sciaffusa
-Appenzello Esterno
-Appenzello Interno
-San Gallo
-Grigioni
-Argovia
-Turgovia
-Ticino
-Vaud
-Vallese
-Neuchâtel
-Ginevra
-Giura
 
 25
 22
@@ -1832,8 +1828,8 @@ Giura
 
 Contingente a disposizione della Confederazione: 2000
 
-2 I contingenti sono validi dal 1° novembre 2004 al 31 ottobre 2005.
-3 I contingenti liberati in virtù della modifica del 22 ottobre 2003148 dell’ordinanza
+2 I contingenti sono validi dal 1° novembre 2005 al 31 ottobre 2006.
+3 I contingenti liberati in virtù della modifica del 20 ottobre 2004148 dell’ordinanza
 
 del Consiglio federale, ma non ancora esauriti, possono continuare a essere utilizzati.
 Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
@@ -1847,64 +1843,62 @@ all’articolo 58 capoverso 3.
 
 26
 
-Nuovo testo giusta il n. II dell’O del 20 ott. 2004 (RU 2004 4389).
-RU 2003 3743
+Nuovo testo giusta il n. II dell’O del 26 ott. 2005 (RU 2005 4841).
+RU 2004 4389
 
 823.21
 
 Limitazione dell'effettivo degli stranieri – O
 
 Allegato 2149
-(Art. 20 e 21)
-1 I contingenti dei permessi per dimoranti temporanei sono stabiliti complessivamen-
+(art. 20 e 21)
+1 I contingenti dei permessi per dimoranti temporanei sono stabiliti complessiva-
 
-te a 5000:
+mente a 5000:
 a.
 
 Contingente a disposizione dei Cantoni: 2500
 Zurigo
+235
+Sciaffusa
 Berna
+294
+Appenzello Esterno
 Lucerna
+120
+Appenzello Interno
 Uri
+27
+San Gallo
 Svitto
+51
+Grigioni
 Obvaldo
+37
+Argovia
 Nidvaldo
+20
+Turgovia
 Glarona
+18
+Ticino
 Zugo
+24
+Vaud
 Friborgo
+69
+Vallese
 Soletta
+35
+Neuchâtel
 Basilea Città
+37
+Ginevra
 Basilea Campagna
+38
+Giura
 
 b.
-
-235
-294
-120
-27
-51
-37
-20
-18
-24
-69
-35
-37
-38
-
-Sciaffusa
-Appenzello Esterno
-Appenzello Interno
-San Gallo
-Grigioni
-Argovia
-Turgovia
-Ticino
-Vaud
-Vallese
-Neuchâtel
-Ginevra
-Giura
 
 12
 17
@@ -1922,8 +1916,8 @@ Giura
 
 Contingente a disposizione della Confederazione: 2500
 
-2 I contingenti sono validi dal 1° novembre 2004 al 31 ottobre 2005.
-3 I contingenti liberati in virtù della modifica del 22 ottobre 2003150 dell’ordinanza
+2 I contingenti sono validi dal 1° novembre 2005 al 31 ottobre 2006.
+3 I contingenti liberati in virtù della modifica del 20 ottobre 2004150 dell’ordinanza
 
 del Consiglio federale, ma non ancora esauriti, possono continuare a essere utilizzati.
 Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
@@ -1935,8 +1929,8 @@ all’articolo 58 capoverso 3.
 149
 150
 
-Nuovo testo giusta il n. II dell’O del 20 ott. 2004 (RU 2004 4389).
-RU 2003 3743
+Nuovo testo giusta il n. II dell’O del 26 ott. 2005 (RU 2005 4841).
+RU 2004 4389
 
 27
 
