@@ -1,0 +1,42 @@
+---
+jurisdiction: "GR"
+number: "320.050"
+title: "Beitritt des Kantons Graubünden zum Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit"
+lang: "it"
+version: "2005-11-01"
+source: "https://www.lexfind.ch/tolv/48458/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9135"
+format: "pdf"
+---
+
+320.050
+
+Adesione del Cantone dei Grigioni al concordato
+sull'arbitrato del 27 marzo 1969
+Decreto popolare del 2 marzo 1975 1)
+ai sensi dell'art. 2 cifra 2 della costituzione cantonale 2)
+Art. 1
+Il Cantone dei Grigioni aderisce al concordato sull'arbitrato 3) del 27
+marzo 1969.
+Art.
+
+2 4)
+
+Art. 3
+Il Governo è autorizzato a notificare alla presidenza della Conferenza dei
+direttori dei dicasteri cantonali di giustizia e polizia l'adesione al concordato sull'arbitrato 5) del 27 marzo 1969 e a fissare la data della sua
+entrata in vigore nel Cantone dei Grigioni. 6)
+
+1) M del 4 giu. 1974, 137; PGC 1974/75, 161
+2) Nella nuova Cost. cant. art. 16 e 17; CSC 110.100
+3) CSC 320.060
+4) Abrogazione
+
+giusta legge sull'adeguamento alla Costituzione cantonale di
+decisioni e di disposizioni d'adesione a concordati e accordi del 18 giu. 2005;
+AGS 2005; FUC_2005 e FUC_3268; entrata in vigore il 1° novembre 2005
+5) Dichiarazione d'adesione: DG del 17 mar. 1975
+6) Entrata in vigore il 1° mag. 1975 giusta DG del 17 mar. 1975
+1.1.2006
+
+1
