@@ -4,8 +4,8 @@ sr: "0.231.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659"
 title: "Berner Übereinkunft zum Schutze von Werken der Literatur und Kunst, revidiert in Paris am 24. Juli 1971 (mit Anhang)"
 lang: "de"
-version: "2004-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20040105/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20040105-de-pdf-a.pdf"
+version: "2005-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20051101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20051101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Juni 19921
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Juni 1993
 In Kraft getreten für die Schweiz am 25. September 1993
 
-(Stand am 9. März 2004)
+(Stand am 28. Februar 2006)
 
 Die Verbandsländer,
 gleichermassen von dem Wunsch geleitet, die Rechte der Urheber an ihren Werken
@@ -93,8 +93,7 @@ und 2) genannten Werke in Sammlungen zu vereinigen.
 
 2
 
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
 
 0.231.15
 
@@ -108,11 +107,12 @@ unveröffentlichten Werke;
 b)
 
 die keinem Verbandsland angehörenden Urheber für die Werke, die sie zum
-erstenmal in einem Verbandsland oder gleichzeitig in einem verbandsfremden und in einem Verbandsland veröffentlichen.
+ersten Mal in einem Verbandsland oder gleichzeitig in einem verbandsfremden und in einem Verbandsland veröffentlichen.
 
 2) Die Urheber, die keinem Verbandsland angehören, jedoch ihren gewöhnlichen
 Aufenthalt in einem Verbandsland haben, sind für die Anwendung dieser Übereinkunft den Urhebern gleichgestellt, die diesem Land angehören.
-3) Unter «veröffentlichten Werken» sind die mit Zustimmung ihrer Urheber erschienenen Werke zu verstehen, ohne Rücksicht auf die Art der Herstellung der
+3) Unter «veröffentlichten Werken» sind die mit Zustimmung ihrer Urheber
+erschienenen Werke zu verstehen, ohne Rücksicht auf die Art der Herstellung der
 Werkstücke, die je nach der Natur des Werkes in einer Weise zur Verfügung der
 Öffentlichkeit gestellt sein müssen, die deren normalen Bedarf befriedigt. Eine
 Veröffentlichung stellen nicht dar: die Aufführung eines dramatischen, dramatischmusikalischen oder musikalischen Werkes, die Vorführung eines Filmwerks, der
@@ -133,16 +133,18 @@ die Urheber von Werken der Baukunst, die in einem Verbandsland errichtet
 sind, oder von Werken der graphischen und plastischen Künste, die Bestandteile eines in einem Verbandsland gelegenen Grundstücks sind.
 
 Art. 5
-1) Die Urheber geniessen für die Werke, für die sie durch diese Übereinkunft geschützt sind, in allen Verbandsländern mit Ausnahme des Ursprungslands des Werkes die Rechte, die die einschlägigen Gesetze den inländischen Urhebern gegenwärtig gewähren oder in Zukunft gewähren werden, sowie die in dieser Übereinkunft
-besonders gewährten Rechte.
+1) Die Urheber geniessen für die Werke, für die sie durch diese Übereinkunft
+geschützt sind, in allen Verbandsländern mit Ausnahme des Ursprungslands des
+Werkes die Rechte, die die einschlägigen Gesetze den inländischen Urhebern
+gegenwärtig gewähren oder in Zukunft gewähren werden, sowie die in dieser Übereinkunft besonders gewährten Rechte.
 2) Der Genuss und die Ausübung dieser Rechte sind nicht an die Erfüllung irgendwelcher Förmlichkeiten gebunden; dieser Genuss und diese Ausübung sind unabhängig vom Bestehen des Schutzes im Ursprungsland des Werkes. Infolgedessen
+richten sich der Umfang des Schutzes sowie die dem Urheber zur Wahrung seiner
 3
 
 0.231.15
 
 Urheberrecht
 
-richten sich der Umfang des Schutzes sowie die dem Urheber zur Wahrung seiner
 Rechte zustehenden Rechtsbehelfe ausschliesslich nach den Rechtsvorschriften des
 Landes, in dem der Schutz beansprucht wird, soweit diese Übereinkunft nichts
 anderes bestimmt.
@@ -151,7 +153,7 @@ Rechte wie die inländischen Urheber.
 4) Als Ursprungsland gilt:
 a)
 
-für die zum erstenmal in einem Verbandsland veröffentlichten Werke dieses
+für die zum ersten Mal in einem Verbandsland veröffentlichten Werke dieses
 Land; handelt es sich jedoch um Werke, die gleichzeitig in mehreren Verbandsländern mit verschiedener Schutzdauer veröffentlicht wurden, das
 Land, dessen innerstaatliche Rechtsvorschriften die kürzeste Schutzdauer
 gewähren;
@@ -162,12 +164,12 @@ für die gleichzeitig in einem verbandsfremden Land und in einem Verbandsland ve
 
 c)
 
-für die nichtveröffentlichten oder die zum erstenmal in einem verbandsfremden Land veröffentlichten Werke, die nicht gleichzeitig in einem Verbandsland veröffentlicht wurden, das Verbandsland, dem der Urheber angehört,
-jedoch ist Ursprungsland,
+für die nicht veröffentlichten oder die zum ersten Mal in einem verbandsfremden Land veröffentlichten Werke, die nicht gleichzeitig in einem Verbandsland veröffentlicht wurden, das Verbandsland, dem der Urheber angehört, jedoch ist Ursprungsland,
 i) wenn es sich um Filmwerke handelt, deren Hersteller seinen Sitz oder
 seinen gewöhnlichen Aufenthalt in einem Verbandsland hat, dieses
 Land und,
-ii) wenn es sich um Werke der Baukunst, die in einem Verbandsland errichtet sind, oder um Werke der graphischen und plastischen Künste
+ii) wenn es sich um Werke der Baukunst, die in einem Verbandsland
+errichtet sind, oder um Werke der graphischen und plastischen Künste
 handelt, die Bestandteile eines in einem Verbandsland gelegenen
 Grundstücks sind, dieses Land.
 
@@ -183,15 +185,15 @@ einen weitergehenden Schutz zu gewähren als das Land der ersten Veröffentlichu
 dem Inkrafttreten dieser Einschränkung veröffentlicht worden ist.
 3) Die Verbandsländer, die nach diesem Artikel den Schutz der Rechte der Urheber
 einschränken, notifizieren dies dem Generaldirektor der Weltorganisation für geistiges Eigentum (im folgenden als «der Generaldirektor» bezeichnet) durch eine
+schriftliche Erklärung; darin sind die Länder, denen gegenüber der Schutz einge-
 
 4
 
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
 
 0.231.15
 
-schriftliche Erklärung; darin sind die Länder, denen gegenüber der Schutz eingeschränkt wird, und die Einschränkungen anzugeben, denen die Rechte der diesen
+schränkt wird, und die Einschränkungen anzugeben, denen die Rechte der diesen
 Ländern angehörenden Urheber unterworfen werden. Der Generaldirektor teilt dies
 allen Verbandsländern unverzüglich mit.
 Art. 6bis
@@ -216,23 +218,24 @@ Schutzdauer 50 Jahre nach dem Zeitpunkt endet, in dem das Werk mit Zustimmung
 des Urhebers der Öffentlichkeit zugänglich gemacht worden ist, oder, wenn ein
 solches Ereignis nicht innerhalb von 50 Jahren nach der Herstellung eines solchen
 Werkes eintritt, 50 Jahre nach der Herstellung.
-3) Für anonyme und pseudonyme Werke endet die durch diese Übereinkunft gewährte Schutzdauer 50 Jahre, nachdem das Werk erlaubterweise der Öffentlichkeit
-zugänglich gemacht worden ist. Wenn jedoch das vom Urheber angenommene
+3) Für anonyme und pseudonyme Werke endet die durch diese Übereinkunft
+gewährte Schutzdauer 50 Jahre, nachdem das Werk erlaubterweise der Öffentlichkeit zugänglich gemacht worden ist. Wenn jedoch das vom Urheber angenommene
 Pseudonym keinerlei Zweifel über die Identität des Urhebers zulässt, richtet sich die
 Schutzdauer nach Absatz 1). Wenn der Urheber eines anonymen oder pseudonymen
 Werkes während der oben angegebenen Frist seine Identität offenbart, richtet sich
 die Schutzdauer gleichfalls nach Absatz 1). Die Verbandsländer sind nicht gehalten,
-anonyme oder pseudonyme Werke zu schützen, bei denen aller Grund zu der Annahme besteht, dass ihr Urheber seit 50 Jahren tot ist.
+anonyme oder pseudonyme Werke zu schützen, bei denen aller Grund zu der
+Annahme besteht, dass ihr Urheber seit 50 Jahren tot ist.
 4) Der Gesetzgebung der Verbandsländer bleibt vorbehalten, die Schutzdauer für
 Werke der Photographie und für als Kunstwerke geschützte Werke der angewandten
+Kunst festzusetzen; diese Dauer darf jedoch nicht weniger als 25 Jahre seit der
+Herstellung eines solchen Werkes betragen.
 5
 
 0.231.15
 
 Urheberrecht
 
-Kunst festzusetzen; diese Dauer darf jedoch nicht weniger als 25 Jahre seit der
-Herstellung eines solchen Werkes betragen.
 5) Die sich an den Tod des Urhebers anschliessende Schutzfrist und die in den
 Absätzen 2), 3) und 4) vorgesehenen Fristen beginnen mit dem Tod oder dem in
 diesen Absätzen angegebenen Ereignis zu laufen, doch wird die Dauer dieser Fristen
@@ -240,7 +243,8 @@ erst vom 1. Januar des Jahres an gerechnet, das auf den Tod oder das genannte
 Ereignis folgt.
 6) Die Verbandsländer sind befugt, eine längere als die in den vorhergehenden
 Absätzen vorgesehene Schutzdauer zu gewähren.
-7) Die Verbandsländer, die durch die Fassung von Rom dieser Übereinkunft3 gebunden sind und die in ihren bei der Unterzeichnung der vorliegenden Fassung der
+7) Die Verbandsländer, die durch die Fassung von Rom dieser Übereinkunft3
+gebunden sind und die in ihren bei der Unterzeichnung der vorliegenden Fassung der
 Übereinkunft geltenden Rechtsvorschriften kürzere Schutzfristen gewähren, als in
 den vorhergehenden Absätzen vorgesehen sind, sind befugt, sie beim Beitritt zu
 dieser Fassung oder bei deren Ratifikation beizubehalten.
@@ -265,6 +269,8 @@ Werke zu erlauben, gleichviel, auf welche Art und in welcher Form sie vorgenomme
 2) Der Gesetzgebung der Verbandsländer bleibt vorbehalten, die Vervielfältigung in
 gewissen Sonderfällen unter der Voraussetzung zu gestatten, dass eine solche Vervielfältigung weder die normale Auswertung des Werkes beeinträchtigt noch die
 berechtigten Interessen des Urhebers unzumutbar verletzt.
+3) Jede Aufnahme auf einen Bild- oder Tonträger gilt als Vervielfältigung im Sinne
+dieser Übereinkunft.
 
 3
 
@@ -272,13 +278,10 @@ berechtigten Interessen des Urhebers unzumutbar verletzt.
 
 SR 0.231.12
 
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
 
 0.231.15
 
-3) Jede Aufnahme auf einen Bild- oder Tonträger gilt als Vervielfältigung im Sinne
-dieser Übereinkunft.
 Art. 10
 1) Zitate aus einem der Öffentlichkeit bereits erlaubterweise zugänglich gemachten
 Werk sind zulässig, sofern sie anständigen Gepflogenheiten entsprechen und in
@@ -314,14 +317,16 @@ die öffentliche Aufführung ihrer Werke einschliesslich der öffentlichen Auff�
 
 die öffentliche Übertragung der Aufführung ihrer Werke durch irgendein
 Mittel.
+
+2) Die gleichen Rechte werden den Urhebern dramatischer oder dramatisch-musikalischer Werke während der ganzen Dauer ihrer Rechte am Originalwerk
+hinsichtlich der Übersetzung ihrer Werke gewährt.
+
 7
 
 0.231.15
 
 Urheberrecht
 
-2) Die gleichen Rechte werden den Urhebern dramatischer oder dramatisch-musikalischer Werke während der ganzen Dauer ihrer Rechte am Originalwerk
-hinsichtlich der Übersetzung ihrer Werke gewährt.
 Art. 11bis
 1) Die Urheber von Werken der Literatur und Kunst geniessen das ausschliessliche
 Recht zu erlauben:
@@ -333,7 +338,8 @@ Werke durch irgendein anderes Mittel zur drahtlosen Verbreitung von Zeichen, Tö
 2.
 
 jede öffentliche Wiedergabe des durch Rundfunk gesendeten Werkes mit
-oder ohne Draht, wenn diese Wiedergabe von einem anderen als dem ursprünglichen Sendeunternehmen vorgenommen wird,
+oder ohne Draht, wenn diese Wiedergabe von einem anderen als dem
+ursprünglichen Sendeunternehmen vorgenommen wird,
 
 3.
 
@@ -365,18 +371,16 @@ die öffentliche Übertragung des Vortrags ihrer Werke durch irgendein Mittel.
 2) Die gleichen Rechte werden den Urhebern von Werken der Literatur während der
 ganzen Dauer ihrer Rechte am Originalwerk hinsichtlich der Übersetzung ihrer
 Werke gewährt.
-
-8
-
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
-
-0.231.15
-
 Art. 12
 Die Urheber von Werken der Literatur oder Kunst geniessen das ausschliessliche
 Recht, Bearbeitungen, Arrangements und andere Umarbeitungen ihrer Werke zu
 erlauben.
+8
+
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
+
+0.231.15
+
 Art. 13
 1) Jedes Verbandsland kann für seinen Bereich Vorbehalte und Voraussetzungen
 festlegen für das ausschliessliche Recht des Urhebers eines musikalischen Werkes
@@ -409,9 +413,17 @@ die öffentliche Vorführung und die Übertragung mittels Draht an die Öffentli
 beruhen, in irgendeine andere künstlerische Form bedarf, unbeschadet der Erlaubnis
 ihrer Urheber, der Erlaubnis der Urheber der Originalwerke.
 3) Artikel 13 Absatz 1) ist nicht anwendbar.
+Art. 14bis
+1) Unbeschadet der Rechte des Urhebers jedes etwa bearbeiteten oder vervielfältigten Werkes wird das Filmwerk wie ein Originalwerk geschützt. Der Inhaber des
+Urheberrechts am Filmwerk geniesst die gleichen Rechte wie der Urheber eines
+Originalwerks einschliesslich der in Artikel 14 genannten Rechte.
+2) a)
 
 4
 5
+
+Der Gesetzgebung des Landes, in dem der Schutz beansprucht wird, bleibt
+vorbehalten, die Inhaber des Urheberrechts am Filmwerk zu bestimmen.
 
 SR 0.231.12
 SR 0.231.13
@@ -421,15 +433,6 @@ SR 0.231.13
 0.231.15
 
 Urheberrecht
-
-Art. 14bis
-1) Unbeschadet der Rechte des Urhebers jedes etwa bearbeiteten oder vervielfältigten Werkes wird das Filmwerk wie ein Originalwerk geschützt. Der Inhaber des
-Urheberrechts am Filmwerk geniesst die gleichen Rechte wie der Urheber eines
-Originalwerks einschliesslich der in Artikel 14 genannten Rechte.
-2) a)
-
-Der Gesetzgebung des Landes, in dem der Schutz beansprucht wird, bleibt
-vorbehalten, die Inhaber des Urheberrechts am Filmwerk zu bestimmen.
 
 b)
 
@@ -443,20 +446,23 @@ und der Textsynchronisation des Filmswerks nicht widersetzen.
 
 c)
 
-Die Frage, ob für die Anwendung des Buchstaben b) die Form der dort genannten Verpflichtung in einem schriftlichen Vertrag oder in einem gleichwertigen Schriftstück bestehen muss, wird durch die Rechtsvorschriften des
-Verbandslands geregelt, in dem der Hersteller des Filmwerks seinen Sitz
-oder seinen gewöhnlichen Aufenthalt hat. Die Rechtsvorschriften des Verbandslands, in dem der Schutz beansprucht wird, können jedoch vorsehen,
-dass diese Verpflichtung durch einen schriftlichen Vertrag oder durch ein
-gleichwertiges Schriftstück begründet sein muss. Die Länder, die von dieser
-Befugnis Gebrauch machen, müssen dies dem Generaldirektor durch eine
-schriftliche Erklärung notifizieren, der sie unverzüglich allen anderen Verbandsländern mitteilt.
+Die Frage, ob für die Anwendung des Buchstaben b) die Form der dort
+genannten Verpflichtung in einem schriftlichen Vertrag oder in einem
+gleichwertigen Schriftstück bestehen muss, wird durch die Rechtsvorschriften des Verbandslands geregelt, in dem der Hersteller des Filmwerks seinen
+Sitz oder seinen gewöhnlichen Aufenthalt hat. Die Rechtsvorschriften des
+Verbandslands, in dem der Schutz beansprucht wird, können jedoch vorsehen, dass diese Verpflichtung durch einen schriftlichen Vertrag oder durch
+ein gleichwertiges Schriftstück begründet sein muss. Die Länder, die von
+dieser Befugnis Gebrauch machen, müssen dies dem Generaldirektor durch
+eine schriftliche Erklärung notifizieren, der sie unverzüglich allen anderen
+Verbandsländern mitteilt.
 
 d)
 
 Als «gegenteilige oder besondere Vereinbarung» gilt jede einschränkende
 Bestimmung, die in der vorgenannten Verpflichtung gegebenenfalls enthalten ist.
 
-3) Sofern die innerstaatlichen Rechtsvorschriften nichts anderes vorsehen, ist Absatz 2) Buchstabe b) weder auf die Urheber der Drehbücher, der Dialoge und der
+3) Sofern die innerstaatlichen Rechtsvorschriften nichts anderes vorsehen, ist
+Absatz 2) Buchstabe b) weder auf die Urheber der Drehbücher, der Dialoge und der
 musikalischen Werke anwendbar, die für die Herstellung des Filmwerks geschaffen
 worden sind, noch auf dessen Hauptregisseur. Die Verbandsländer jedoch, deren
 Rechtsvorschriften keine Bestimmungen über die Anwendung des Absatzes 2)
@@ -466,18 +472,17 @@ Verbandsländern mitteilt.
 Art. 14ter
 1) Hinsichtlich der Originale von Werken der bildenden Künste und der Originalhandschriften der Schriftsteller und Komponisten geniesst der Urheber – oder nach
 seinem Tod die von den innerstaatlichen Rechtsvorschriften dazu berufenen Personen oder Institutionen – ein unveräusserliches Recht auf Beteiligung am Erlös aus
-
-10
-
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
-
-0.231.15
-
 Verkäufen eines solchen Werkstücks nach der ersten Veräusserung durch den Urheber.
 2) Der in Absatz 1) vorgesehene Schutz kann in jedem Verbandsland nur beansprucht werden, sofern die Heimatgesetzgebung des Urhebers diesen Schutz anerkennt und soweit es die Rechtsvorschriften des Landes zulassen, in dem dieser
 Schutz beansprucht wird.
 3) Das Verfahren und das Ausmass der Beteiligung werden von den Rechtsvorschriften der einzelnen Länder bestimmt.
+
+10
+
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
+
+0.231.15
+
 Art. 15
 1) Damit der Urheber der durch diese Übereinkunft geschützten Werke der Literatur
 und Kunst mangels Gegenbeweises als solche gelten und infolgedessen vor den
@@ -493,7 +498,7 @@ ist er befugt, dessen Rechte wahrzunehmen und geltend zu machen. Die Bestimmung 
 offenbart und seine Berechtigung nachgewiesen hat.
 4) a)
 
-Für die nichtveröffentlichten Werke, deren Urheber unbekannt ist, bei denen
+Für die nicht veröffentlichten Werke, deren Urheber unbekannt ist, bei denen
 jedoch aller Grund zu der Annahme besteht, dass ihr Urheber Angehöriger
 eines Verbandslands ist, kann die Gesetzgebung dieses Landes die zuständige Behörde bezeichnen, die diesen Urheber vertritt und berechtigt ist, dessen
 Rechte in den Verbandsländern wahrzunehmen und geltend zu machen.
@@ -501,19 +506,15 @@ Rechte in den Verbandsländern wahrzunehmen und geltend zu machen.
 b)
 
 Die Verbandsländer, die nach dieser Bestimmung eine solche Bezeichnung
-vornehmen, notifizieren dies dem Generaldirektor durch eine schriftliche Erklärung, in der alle Angaben über die bezeichnete Behörde enthalten sein
+vornehmen, notifizieren dies dem Generaldirektor durch eine schriftliche
+Erklärung, in der alle Angaben über die bezeichnete Behörde enthalten sein
 müssen. Der Generaldirektor teilt diese Erklärung allen anderen Verbandsländern unverzüglich mit.
-
-11
-
-0.231.15
-
-Urheberrecht
 
 Art. 16
 1) Jedes unbefugt hergestellte Werkstück kann in den Verbandsländern, in denen
 das Originalwerk Anspruch auf gesetzlichen Schutz hat, beschlagnahmt werden.
-2) Die Bestimmungen des Absatzes 1) sind auch auf Vervielfältigungsstücke anwendbar, die aus einem Land stammen, in dem das Werk nicht oder nicht mehr
+2) Die Bestimmungen des Absatzes 1) sind auch auf Vervielfältigungsstücke
+anwendbar, die aus einem Land stammen, in dem das Werk nicht oder nicht mehr
 geschützt ist.
 3) Die Beschlagnahme findet nach den Rechtsvorschriften jedes Landes statt.
 Art. 17
@@ -521,6 +522,13 @@ Die Bestimmungen dieser Übereinkunft können in keiner Beziehung das der Regier
 Gesetzgebung oder inneren Verwaltung die Verbreitung, die Aufführung oder das
 Ausstellen von Werken oder Erzeugnissen jeder Art zu gestatten, zu überwachen
 oder zu untersagen, für die die zuständige Behörde dieses Recht auszuüben hat.
+
+11
+
+0.231.15
+
+Urheberrecht
+
 Art. 18
 1) Diese Übereinkunft gilt für alle Werke, die bei ihrem Inkrafttreten noch nicht
 infolge Ablaufs der Schutzdauer im Ursprungsland Gemeingut geworden sind.
@@ -541,22 +549,14 @@ Die Regierungen der Verbandsländer behalten sich das Recht vor, Sonderabkommen
 miteinander insoweit zu treffen, als diese den Urhebern Rechte verleihen, die über
 die ihnen durch diese Übereinkunft gewährten Rechte hinausgehen oder andere
 Bestimmungen enthalten, die dieser Übereinkunft nicht zuwiderlaufen. Die Bestimmungen bestehender Abkommen, die den angegebenen Voraussetzungen entsprechen, bleiben anwendbar.
-
-12
-
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
-
-0.231.15
-
 Art. 21
 1) Besondere Bestimmungen für Entwicklungsländer sind im Anhang enthalten.
 2) Vorbehaltlich des Artikels 28 Absatz 1) Buchstabe b) ist der Anhang ein integrierender Bestandteil dieser Fassung der Übereinkunft.
 Art. 22
 1) a)
 
-Der Verband hat eine Versammlung, die sich aus den durch die Artikel
-22–26 gebundenen Verbandsländern zusammensetzt.
+Der Verband hat eine Versammlung, die sich aus den durch die Artikel 22–
+26 gebundenen Verbandsländern zusammensetzt.
 
 b)
 
@@ -568,6 +568,12 @@ c)
 Die Kosten jeder Delegation werden von der Regierung getragen, die sie
 entsandt hat.
 
+12
+
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
+
+0.231.15
+
 2) a)
 
 Die Versammlung
@@ -576,8 +582,9 @@ Verbands sowie die Anwendung dieser Übereinkunft;
 ii) erteilt dem Internationalen Büro für geistiges Eigentum (im folgenden
 als «das Internationale Büro» bezeichnet), das in dem Übereinkommen
 zur Errichtung der Weltorganisation für geistiges Eigentum6 (im folgenden als «die Organisation» bezeichnet) vorgesehen ist, Weisungen
-für die Vorbereitung der Revisionskonferenzen unter gebührender Berücksichtigung der Stellungnahmen der Verbandsländer, die durch die
-Artikel 22–26 nicht gebunden sind;
+für die Vorbereitung der Revisionskonferenzen unter gebührender
+Berücksichtigung der Stellungnahmen der Verbandsländer, die durch
+die Artikel 22–26 nicht gebunden sind;
 iii) prüft und billigt die Berichte und die Tätigkeit des Generaldirektors der
 Organisation betreffend den Verband und erteilt ihm alle zweckdienlichen Weisungen in Fragen, die in die Zuständigkeit des Verbands fallen;
 iv) wählt die Mitglieder des Exekutivausschusses der Versammlung;
@@ -589,28 +596,21 @@ viii) bildet die Sachverständigenausschüsse und Arbeitsgruppen, die sie zur
 Verwirklichung der Ziele des Verbands für zweckdienlich hält;
 ix) bestimmt, welche Nichtmitgliedländer des Verbands, welche zwischenstaatlichen und welche internationalen nichtstaatlichen Organisationen
 zu ihren Sitzungen als Beobachter zugelassen werden;
-x) beschliesst Änderungen der Artikel 22-26;
-
-6
-
-SR 0.230
-
-13
-
-0.231.15
-
-Urheberrecht
-
+x) beschliesst Änderungen der Artikel 22–26;
 xi) nimmt jede andere Handlung vor, die zur Erreichung der Ziele des Verbands geeignet ist;
 xii) nimmt alle anderen Aufgaben wahr, die sich aus dieser Übereinkunft
 ergeben;
 xiii) übt vorbehaltlich ihres Einverständnisses die ihr durch das Übereinkommen zur Errichtung der Organisation übertragenen Rechte aus.
-b)
 
-3) a)
+b)
 
 Über Fragen, die auch für andere von der Organisation verwaltete Verbände
 von Interesse sind, entscheidet die Versammlung nach Anhörung des Koordinierungsausschusses der Organisation.
+
+3) a)
+
+6
+
 Jedes Mitgliedland der Versammlung verfügt über eine Stimme.
 
 b)
@@ -622,17 +622,29 @@ c)
 
 Ungeachtet des Buchstaben b) kann die Versammlung Beschlüsse fassen,
 wenn während einer Tagung die Zahl der vertretenen Länder zwar weniger
-als die Hälfte, aber mindestens ein Drittel der Mitgliedländer der Versammlung beträgt; jedoch werden diese Beschlüsse mit Ausnahme der Beschlüsse
+als die Hälfte, aber mindestens ein Drittel der Mitgliedländer der Versamm-
+
+SR 0.230
+
+13
+
+0.231.15
+
+Urheberrecht
+
+lung beträgt; jedoch werden diese Beschlüsse mit Ausnahme der Beschlüsse
 über das Verfahren der Versammlung nur dann wirksam, wenn die folgenden Bedingungen erfüllt sind: Das Internationale Büro teilt diese Beschlüsse
 den Mitgliedländern der Versammlung mit, die nicht vertreten waren, und
-lädt sie ein, innerhalb einer Frist von drei Monaten vom Zeitpunkt der Mitteilung an schriftlich ihre Stimme oder Stimmenthaltung bekanntzugeben.
-Entspricht nach Ablauf der Frist die Zahl der Länder, die auf diese Weise ihre Stimme oder Stimmenthaltung bekanntgegeben haben, mindestens der
+lädt sie ein, innerhalb einer Frist von drei Monaten vom Zeitpunkt der Mitteilung an schriftlich ihre Stimme oder Stimmenthaltung bekannt zu geben.
+Entspricht nach Ablauf der Frist die Zahl der Länder, die auf diese Weise
+ihre Stimme oder Stimmenthaltung bekannt gegeben haben, mindestens der
 Zahl der Länder, die für die Erreichung des Quorums während der Tagung
-gefehlt hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die erforderliche Mehrheit noch vorhanden ist.
-
+gefehlt hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die
+erforderliche Mehrheit noch vorhanden ist.
 d)
 
-Vorbehaltlich des Artikels 26 Absatz 2) fasst die Versammlung ihre Beschlüsse mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
+Vorbehaltlich des Artikels 26 Absatz 2) fasst die Versammlung ihre
+Beschlüsse mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 
 e)
 
@@ -640,7 +652,8 @@ Stimmenthaltung gilt nicht als Stimmabgabe.
 
 f)
 
-Ein Delegierter kann nur ein Land vertreten und nur in dessen Namen abstimmen.
+Ein Delegierter kann nur ein Land vertreten und nur in dessen Namen
+abstimmen.
 
 g)
 
@@ -660,14 +673,6 @@ ausserordentlichen Tagung zusammen, wenn der Exekutivausschuss oder ein
 Viertel der Mitgliedländer der Versammlung es verlangt.
 
 5) Die Versammlung gibt sich eine Geschäftsordnung.
-
-14
-
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
-
-0.231.15
-
 Art. 23
 1) Die Versammlung hat einen Exekutivausschuss.
 2) a)
@@ -687,7 +692,15 @@ Die Kosten jeder Delegation werden von der Regierung getragen, die sie
 entsandt hat.
 
 3) Die Zahl der Mitgliedländer des Exekutivausschusses entspricht einem Viertel
-der Zahl der Mitgliedländer der Versammlung. Bei der Berechnung der zu vergebenden Sitze wird der nach Teilung durch vier verbleibende Rest nicht berücksichtigt.
+der Zahl der Mitgliedländer der Versammlung. Bei der Berechnung der zu verge-
+
+14
+
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
+
+0.231.15
+
+benden Sitze wird der nach Teilung durch vier verbleibende Rest nicht berücksichtigt.
 4) Bei der Wahl der Mitglieder des Exekutivausschusses trägt die Versammlung
 einer angemessenen geographischen Verteilung und der Notwendigkeit Rechnung,
 dass unter den Ländern des Exekutivausschusses Vertragsländer der Sonderabkommen sind, die im Rahmen des Verbands errichtet werden könnten.
@@ -695,7 +708,7 @@ dass unter den Ländern des Exekutivausschusses Vertragsländer der Sonderabkomm
 
 Die Mitglieder des Exekutivausschusses üben ihr Amt vom Schluss der
 Tagung der Versammlung, in deren Verlauf sie gewählt worden sind, bis
-zum Ende der darauffolgenden ordentlichen Tagung der Versammlung aus.
+zum Ende der darauf folgenden ordentlichen Tagung der Versammlung aus.
 
 b)
 
@@ -719,11 +732,6 @@ mit den Beschlüssen der Versammlung und unter Berücksichtigung der
 zwischen zwei ordentlichen Tagungen der Versammlung eintretenden
 Umstände;
 v) nimmt alle anderen Aufgaben wahr, die ihm im Rahmen dieser Übereinkunft übertragen werden.
-15
-
-0.231.15
-
-Urheberrecht
 
 b)
 
@@ -739,16 +747,21 @@ jedes Jahr einmal zu einer ordentlichen Tagung zusammen, und zwar möglichst zu 
 b)
 
 Der Exekutivausschuss tritt nach Einberufung durch den Generaldirektor zu
-einer ausserordentlichen Tagung zusammen, entweder auf Initiative des Generaldirektors oder wenn der Vorsitzende oder ein Viertel der Mitglieder des
-Exekutivausschusses es verlangt.
+einer ausserordentlichen Tagung zusammen, entweder auf Initiative des
+Generaldirektors oder wenn der Vorsitzende oder ein Viertel der Mitglieder
+des Exekutivausschusses es verlangt.
 
 8) a)
-
-Jedes Mitgliedland des Exekutivausschusses verfügt über eine Stimme.
-
 b)
 
+Jedes Mitgliedland des Exekutivausschusses verfügt über eine Stimme.
 Die Hälfte der Mitgliedländer des Exekutivausschusses bildet das Quorum.
+
+15
+
+0.231.15
+
+Urheberrecht
 
 c)
 
@@ -761,7 +774,8 @@ Stimmenthaltung gilt nicht als Stimmabgabe.
 
 e)
 
-Ein Delegierter kann nur ein Land vertreten und nur in dessen Namen abstimmen.
+Ein Delegierter kann nur ein Land vertreten und nur in dessen Namen
+abstimmen.
 
 9) Die Verbandsländer, die nicht Mitglied des Exekutivausschusses sind, werden zu
 dessen Sitzungen als Beobachter zugelassen.
@@ -788,18 +802,6 @@ des Urheberrechts betreffen.
 3) Das Internationale Büro gibt eine monatlich erscheinende Zeitschrift heraus.
 4) Das Internationale Büro erteilt jedem Verbandsland auf Verlangen Auskünfte
 über Fragen betreffend den Schutz des Urheberrechts.
-
-7
-
-16
-
-SR 0.232.0l/.04
-
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
-
-0.231.15
-
 5) Das Internationale Büro unternimmt Untersuchungen und leistet Dienste zur
 Erleichterung des Schutzes des Urheberrechts.
 6) Der Generaldirektor und die von ihm bestimmten Mitglieder des Personals nehmen ohne Stimmrecht an allen Sitzungen der Versammlung, des Exekutivausschusses und aller anderen Sachverständigenausschüsse oder Arbeitsgruppen teil. Der
@@ -816,7 +818,17 @@ b)
 Das Internationale Büro kann bei der Vorbereitung der Revisionskonferenzen zwischenstaatliche sowie internationale nichtstaatliche Organisationen
 konsultieren.
 
+7
+
+16
+
+SR 0.232.0l/.04
+
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
+
 c)
+
+0.231.15
 
 Der Generaldirektor und die von ihm bestimmten Personen nehmen ohne
 Stimmrecht an den Beratungen dieser Konferenzen teil.
@@ -851,12 +863,6 @@ im Rahmen des Verbands;
 iii) Verkaufserlöse und andere Einkünfte aus Veröffentlichungen des Internationalen Büros, die den Verband betreffen;
 iv) Schenkungen, Vermächtnisse und Zuwendungen;
 v) Mieten, Zinsen, und andere verschiedene Einkünfte.
-17
-
-0.231.15
-
-Urheberrecht
-
 4) a)
 
 Jedes Verbandsland wird zur Bestimmung seines Beitrags zum Haushaltsplan in eine Klasse eingestuft und zahlt seine Jahresbeiträge auf der Grundlage einer Zahl von Einheiten, die wie folgt festgesetzt wird:
@@ -888,9 +894,14 @@ c)
 
 Der Jahresbeitrag jedes Landes besteht aus einem Betrag, der in demselben
 Verhältnis zu der Summe der Jahresbeiträge aller Länder zum Haushaltsplan
+17
+
+0.231.15
+
+Urheberrecht
+
 des Verbands steht wie die Zahl der Einheiten der Klasse, in die das Land
 eingestuft ist, zur Summe der Einheiten aller Länder.
-
 d)
 
 Die Beiträge werden am 1. Januar jedes Jahres fällig.
@@ -898,16 +909,17 @@ Die Beiträge werden am 1. Januar jedes Jahres fällig.
 e)
 
 Ein Land, das mit der Zahlung seiner Beiträge im Rückstand ist, kann sein
-Stimmrecht in keinem der Organe des Verbands, denen es als Mitglied angehört, ausüben, wenn der rückständige Betrag die Summe der von ihm für
-die zwei vorhergehenden vollen Jahre geschuldeten Beiträge erreicht oder
-übersteigt. Jedoch kann jedes dieser Organe einem solchen Land gestatten,
-das Stimmrecht in diesem Organ weiter auszuüben, wenn und solange es
+Stimmrecht in keinem der Organe des Verbands, denen es als Mitglied
+angehört, ausüben, wenn der rückständige Betrag die Summe der von ihm
+für die zwei vorhergehenden vollen Jahre geschuldeten Beiträge erreicht
+oder übersteigt. Jedoch kann jedes dieser Organe einem solchen Land gestatten, das Stimmrecht in diesem Organ weiter auszuüben, wenn und solange es
 überzeugt ist, dass der Zahlungsrückstand eine Folge aussergewöhnlicher
 und unabwendbarer Umstände ist.
 
 f)
 
-Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahrs beschlossen, so wird der Haushaltsplan des Vorjahrs nach Massgabe der
+Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahrs
+beschlossen, so wird der Haushaltsplan des Vorjahrs nach Massgabe der
 Finanzvorschriften übernommen.
 
 5) Die Höhe der Gebühren und Beträge für Dienstleistungen des Internationalen
@@ -932,18 +944,11 @@ Dieses Verhältnis und die Zahlungsbedingungen werden von der Versammlung auf Vo
 
 Das Abkommen über den Sitz, das mit dem Land geschlossen wird, in
 dessen Hoheitsgebiet die Organisation ihren Sitz hat, sieht vor, dass dieses
-
-18
-
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
-
-0.231.15
-
 Land Vorschüsse gewährt, wenn der Betriebsmittelfonds nicht ausreicht. Die
 Höhe dieser Vorschüsse und die Bedingungen, unter denen sie gewährt werden, sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen
 diesem Land und der Organisation. Solange dieses Land verpflichtet ist,
 Vorschüsse zu gewähren, hat es ex officio einen Sitz im Exekutivausschuss.
+
 b)
 
 Das unter Buchstabe a) bezeichnete Land und die Organisation sind berechtigt, die Verpflichtung zur Gewährung von Vorschüssen durch schriftliche
@@ -952,6 +957,13 @@ Jahres wirksam, in dem sie notifiziert worden ist.
 
 8) Die Rechnungsprüfung wird nach Massgabe der Finanzvorschriften von einem
 oder mehreren Verbandsländern oder von aussenstehenden Rechnungsprüfern vorgenommen, die mit ihrer Zustimmung von der Versammlung bestimmt werden.
+
+18
+
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
+
+0.231.15
+
 Art. 26
 1) Vorschläge zur Änderung der Artikel 22, 23, 24, 25 und dieses Artikels können
 von jedem Mitgliedland der Versammlung, vom Exekutivausschuss oder vom Generaldirektor vorgelegt werden. Diese Vorschläge werden vom Generaldirektor mindestens sechs Monate, bevor sie in der Versammlung beraten werden, den Mitgliedländern der Versammlung mitgeteilt.
@@ -974,13 +986,6 @@ herbeizuführen, die geeignet sind, das System des Verbands zu vervollkommnen.
 3) Vorbehaltlich des für die Änderung der Artikel 22–26 massgebenden Artikels 26
 bedarf jede Revision dieser Fassung der Übereinkunft einschliesslich des Anhangs
 der Einstimmigkeit unter den abgegebenen Stimmen.
-
-19
-
-0.231.15
-
-Urheberrecht
-
 Art. 28
 1) a)
 
@@ -991,16 +996,26 @@ hinterlegt.
 
 b)
 
-Jedes Verbandsland kann in seiner Ratifikations- oder Beitrittsurkunde erklären, dass sich seine Ratifikation oder sein Beitritt nicht auf die Artikel 1–
-21 und den Anhang erstreckt; hat jedoch ein Verbandsland bereits eine Erklärung nach Artikel VI Absatz 1) des Anhangs abgegeben, so kann es in der
-Urkunde nur erklären, dass sich seine Ratifikation oder sein Beitritt nicht auf
-die Artikel 1–20 erstreckt.
+Jedes Verbandsland kann in seiner Ratifikations- oder Beitrittsurkunde
+erklären, dass sich seine Ratifikation oder sein Beitritt nicht auf die Artikel
+1–21 und den Anhang erstreckt; hat jedoch ein Verbandsland bereits eine
+Erklärung nach Artikel VI Absatz 1) des Anhangs abgegeben, so kann es in
+der Urkunde nur erklären, dass sich seine Ratifikation oder sein Beitritt nicht
+auf die Artikel 1–20 erstreckt.
 
 c)
 
-Jedes Verbandsland, das gemäss Buchstabe b) die dort bezeichneten Bestimmungen von der Wirkung seiner Ratifikation oder seines Beitritts ausgenommen hat, kann zu jedem späteren Zeitpunkt erklären, dass es die Wirkung seiner Ratifikation oder seines Beitritts auf diese Bestimmungen
-erstreckt. Eine solche Erklärung wird beim Generaldirektor hinterlegt.
+Jedes Verbandsland, das gemäss Buchstabe b) die dort bezeichneten
+Bestimmungen von der Wirkung seiner Ratifikation oder seines Beitritts
+19
 
+0.231.15
+
+Urheberrecht
+
+ausgenommen hat, kann zu jedem späteren Zeitpunkt erklären, dass es die
+Wirkung seiner Ratifikation oder seines Beitritts auf diese Bestimmungen
+erstreckt. Eine solche Erklärung wird beim Generaldirektor hinterlegt.
 2) a)
 
 Die Artikel 1–21 und der Anhang treten drei Monate nach Erfüllung der
@@ -1015,7 +1030,9 @@ gebunden.
 
 b)
 
-Das Inkrafttreten nach Buchstabe a) ist für diejenigen Verbandsländer wirksam, die ihre Ratifikations- oder Beitrittsurkunden ohne Erklärung nach Absatz 1) Buchstabe b) und mindestens drei Monate vor dem Inkrafttreten hinterlegt haben.
+Das Inkrafttreten nach Buchstabe a) ist für diejenigen Verbandsländer wirksam, die ihre Ratifikations- oder Beitrittsurkunden ohne Erklärung nach
+Absatz 1) Buchstabe b) und mindestens drei Monate vor dem Inkrafttreten
+hinterlegt haben.
 
 c)
 
@@ -1034,18 +1051,7 @@ nicht.
 
 3) Für jedes Verbandsland, das mit oder ohne Erklärung nach Absatz 1) Buchstabe
 b) diese Fassung der Übereinkunft ratifiziert oder ihr beitritt, treten die Artikel 22–
-38 drei Monate nach dem Zeitpunkt in Kraft, in dem der Generaldirektor die Hinter8
-
-20
-
-SR 0.231.01
-
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
-
-0.231.15
-
-legung der betreffenden Ratifikations- oder Beitrittsurkunde notifiziert, sofern nicht
+38 drei Monate nach dem Zeitpunkt in Kraft, in dem der Generaldirektor die Hinterlegung der betreffenden Ratifikations- oder Beitrittsurkunde notifiziert, sofern nicht
 in der hinterlegten Urkunde ein späterer Zeitpunkt angegeben ist. In diesem Fall
 treten die Artikel 22–38 für dieses Land zu dem angegebenen Zeitpunkt in Kraft.
 Art. 29
@@ -1054,10 +1060,20 @@ dadurch Vertragspartei dieser Übereinkunft und Mitglied des Verbands werden. Di
 Beitrittsurkunden werden beim Generaldirektor hinterlegt.
 2) a)
 
-Vorbehaltlich des Buchstaben b) tritt diese Übereinkunft für jedes verbandsfremde Land drei Monate nach dem Zeitpunkt in Kraft, in dem der Generaldirektor die Hinterlegung der betreffenden Beitrittsurkunde notifiziert, sofern nicht in der hinterlegten Urkunde ein späterer Zeitpunkt angegeben ist.
-In diesem Fall tritt die Übereinkunft für dieses Land zu dem angegebenen
-Zeitpunkt in Kraft.
+8
 
+20
+
+Vorbehaltlich des Buchstaben b) tritt diese Übereinkunft für jedes verbandsfremde Land drei Monate nach dem Zeitpunkt in Kraft, in dem der Generaldirektor die Hinterlegung der betreffenden Beitrittsurkunde notifiziert,
+sofern nicht in der hinterlegten Urkunde ein späterer Zeitpunkt angegeben
+
+SR 0.231.01
+
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
+
+0.231.15
+
+ist. In diesem Fall tritt die Übereinkunft für dieses Land zu dem angegebenen Zeitpunkt in Kraft.
 b)
 
 Tritt diese Übereinkunft gemäss Buchstabe a) für ein verbandsfremdes Land
@@ -1066,7 +1082,7 @@ Artikel 28 Absatz 2) Buchstabe a) in Kraft treten, so ist dieses Land in der
 Zwischenzeit statt durch die Artikel 1–21 und den Anhang durch die Artikel
 1-20 der Brüsseler Fassung dieser Übereinkunft9 gebunden.
 
-Art. 29 bis
+Art. 29bis
 Die Ratifikation dieser Fassung der Übereinkunft oder der Beitritt zu ihr durch ein
 Land, das nicht durch die Artikel 22–38 der Stockholmer Fassung dieser Übereinkunft10 gebunden ist, gilt, und zwar einzig und allein zum Zweck der Anwendung
 des Artikels 14 Absatz 2) des Übereinkommens zur Errichtung der Organisation11,
@@ -1087,30 +1103,32 @@ b)
 
 Jedes verbandsfremde Land kann vorbehaltlich des Artikels V Absatz 2) des
 P27 Anhangs beim Beitritt zu dieser Übereinkunft erklären, dass es den das
+Übersetzungsrecht betreffenden Artikel 8 dieser Fassung wenigstens vorläufig durch die Bestimmungen des Artikels 5 der im Jahre 1896 in Paris vervollständigten Verbandsübereinkunft von 188612 ersetzen will, wobei Einverständnis darüber besteht, dass diese Bestimmungen nur auf Übersetzungen in eine in diesem Land allgemein gebräuchliche Sprache
+anwendbar sind. Vorbehaltlich des Artikels 1 Absatz 6) Buchstabe b) des
+Anhangs ist jedes Verbandsland befugt, hinsichtlich des Übersetzungsrechts
+an Werken, deren Ursprungsland von einem solchen Vorbehalt Gebrauch
+macht, den Schutz anzuwenden, der dem vom Ursprungsland gewährten
+Schutz entspricht.
+
+c)
+
+Jedes Land kann solche Vorbehalte jederzeit durch eine an den Generaldirektor gerichtete Notifikation zurückziehen.
 
 9
 10
 11
+12
 
 SR 0.231.13
 SR 0.231.14
 SR 0.230
+[AS 10 219, 16 611; BS 11 931 945]
 
 21
 
 0.231.15
 
 Urheberrecht
-
-Übersetzungsrecht betreffenden Artikel 8 dieser Fassung wenigstens vorläufig durch die Bestimmungen des Artikels 5 der im Jahre 1896 in Paris vervollständigten Verbandsübereinkunft von 188612 ersetzen will, wobei
-Einverständnis darüber besteht, dass diese Bestimmungen nur auf Übersetzungen in eine in diesem Land allgemein gebräuchliche Sprache anwendbar
-sind. Vorbehaltlich des Artikels 1 Absatz 6) Buchstabe b) des Anhangs ist
-jedes Verbandsland befugt, hinsichtlich des Übersetzungsrechts an Werken,
-deren Ursprungsland von einem solchen Vorbehalt Gebrauch macht, den
-Schutz anzuwenden, der dem vom Ursprungsland gewährten Schutz entspricht.
-c)
-
-Jedes Land kann solche Vorbehalte jederzeit durch eine an den Generaldirektor gerichtete Notifikation zurückziehen.
 
 Art. 31
 1) Jedes Land kann in seiner Ratifikations- oder Beitrittsurkunde erklären oder zu
@@ -1122,8 +1140,9 @@ hat, kann dem Generaldirektor jederzeit notifizieren, dass diese Übereinkunft a
 alle oder einzelne dieser Gebiete nicht mehr anwendbar ist.
 3) a)
 
-Jede in der Ratifikations- oder Beitrittsurkunde abgegebene Erklärung gemäss Absatz 1) wird gleichzeitig mit der Ratifikation oder dem Beitritt und
-jede Notifikation gemäss Absatz 1) wird drei Monate nach ihrer Notifizierung durch den Generaldirektor wirksam.
+Jede in der Ratifikations- oder Beitrittsurkunde abgegebene Erklärung
+gemäss Absatz 1) wird gleichzeitig mit der Ratifikation oder dem Beitritt
+und jede Notifikation gemäss Absatz 1) wird drei Monate nach ihrer Notifizierung durch den Generaldirektor wirksam.
 
 b)
 
@@ -1139,28 +1158,14 @@ Art. 32
 Übereinkunft14. Die früheren Fassungen bleiben in ihrer Gesamtheit oder in dem
 Umfang, in dem diese Fassung sie nicht gemäss dem ersten Satz ersetzt, in den
 Beziehungen zu den Verbandsländern anwendbar, die diese Fassung der Übereinkunft weder ratifizieren noch ihr beitreten.
-12
-13
-14
-
-22
-
-[AS 10 219, 16 611; BS 11 931 945]
-[AS 10 219, 16 611, BS 11 931 945]
-SR 0.231.12/.14
-
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
-
-0.231.15
-
 2) Die verbandsfremden Länder, die Vertragsparteien dieser Fassung der Übereinkunft werden, wenden sie vorbehaltlich des Absatzes 3) im Verhältnis zu jedem
 Verbandsland an, das nicht durch diese Fassung der Übereinkunft gebunden ist oder
 das zwar durch diese Fassung gebunden ist, aber die in Artikel 28 Absatz 1) Buchstabe b) vorgesehene Erklärung abgegeben hat. Diese Länder lassen es zu, dass ein
 solches Verbandsland in seinen Beziehungen zu ihnen
 i)
 
-die Bestimmungen der jüngsten Fassung der Übereinkunft, durch die es gebunden ist, anwendet und
+die Bestimmungen der jüngsten Fassung der Übereinkunft, durch die es
+gebunden ist, anwendet und
 
 ii)
 
@@ -1170,6 +1175,18 @@ dem in dieser Fassung der Übereinkunft vorgesehenen Stand anzupassen.
 3) Jedes Land, das eine der im Anhang vorgesehenen Befugnisse in Anspruch
 genommen hat, kann die diese Befugnis betreffenden Bestimmungen des Anhangs in
 seinen Beziehungen zu jedem anderen Verbandsland anwenden, das nicht durch
+13
+14
+
+22
+
+[AS 10 219, 16 611, BS 11 931 945]
+SR 0.231.12/.14
+
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
+
+0.231.15
+
 diese Fassung der Übereinkunft gebunden ist, aber die Anwendung dieser Bestimmungen zugelassen hat.
 Art. 33
 1) Jede Streitigkeit zwischen zwei oder mehr Verbandsländern über die Auslegung
@@ -1180,15 +1197,24 @@ werden, sofern die beteiligten Länder keine andere Regelung vereinbaren. Das La
 das die Streitigkeit vor diesen Gerichtshof bringt, hat dies dem Internationalen Büro
 mitzuteilen; das Büro setzt die anderen Verbandsländer davon in Kenntnis.
 2) Jedes Land kann bei der Unterzeichnung dieser Fassung der Übereinkunft oder
-bei der Hinterlegung seiner Ratifikations oder Beitrittsurkunde erklären, dass es sich
-durch Absatz 1) nicht als gebunden betrachtet. Auf Streitigkeiten zwischen einem
-solchen Land und jedem anderen Verbandsland ist Absatz 1) nicht anwendbar.
+bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde erklären, dass es
+sich durch Absatz 1) nicht als gebunden betrachtet. Auf Streitigkeiten zwischen
+einem solchen Land und jedem anderen Verbandsland ist Absatz 1) nicht anwendbar.
 3) Jedes Land, das eine Erklärung gemäss Absatz 2) abgegeben hat, kann sie jederzeit durch eine an den Generaldirektor gerichtete Notifikation zurückziehen.
 Art. 34
 1) Vorbehaltlich des Artikels 29bis kann kein Land nach Inkrafttreten der Artikel 1–
 21 und des Anhangs frühere Fassungen dieser Übereinkunft ratifizieren noch ihnen
 beitreten.
 2) Nach Inkrafttreten der Artikel 1–21 und des Anhangs kann kein Land eine Erklärung gemäss Artikel 5 des der Stockholmer Fassung dieser Übereinkunft15 beigefügten Protokolls betreffend die Entwicklungsländer abgeben.
+Art. 35
+1) Diese Übereinkunft bleibt ohne zeitliche Begrenzung in Kraft.
+2) Jedes Land kann diese Fassung der Übereinkunft durch eine an den Generaldirektor gerichtete Notifikation kündigen. Diese Kündigung gilt auch als Kündigung
+aller früheren Fassungen und hat nur Wirkung für das Land, das sie erklärt hat; für
+die übrigen Verbandsländer bleibt die Übereinkunft in Kraft und wirksam.
+3) Die Kündigung wird ein Jahr nach dem Tag wirksam, an dem die Notifikation
+beim Generaldirektor eingegangen ist.
+4) Das in diesem Artikel vorgesehene Kündigungsrecht kann von einem Land nicht
+vor Ablauf von fünf Jahren nach dem Zeitpunkt ausgeübt werden, in dem es Mitglied des Verbands geworden ist.
 
 15
 
@@ -1200,15 +1226,6 @@ SR 0.231.14
 
 Urheberrecht
 
-Art. 35
-1) Diese Übereinkunft bleibt ohne zeitliche Begrenzung in Kraft.
-2) Jedes Land kann diese Fassung der Übereinkunft durch eine an den Generaldirektor gerichtete Notifikation kündigen. Diese Kündigung gilt auch als Kündigung
-aller früheren Fassungen und hat nur Wirkung für das Land, das sie erklärt hat; für
-die übrigen Verbandsländer bleibt die Übereinkunft in Kraft und wirksam.
-3) Die Kündigung wird ein Jahr nach dem Tag wirksam, an dem die Notifikation
-beim Generaldirektor eingegangen ist.
-4) Das in diesem Artikel vorgesehene Kündigungsrecht kann von einem Land nicht
-vor Ablauf von fünf Jahren nach dem Zeitpunkt ausgeübt werden, in dem es Mitglied des Verbands geworden ist.
 Art. 36
 1) Jedes Vertragsland dieser Übereinkunft verpflichtet ’sich, gemäss seiner Verfassung die notwendigen Massnahmen zu ergreifen, um die Anwendung dieser Übereinkunft zu gewährleisten.
 2) Es besteht Einverständnis darüber, dass jedes Land in dem Zeitpunkt, in dem es
@@ -1237,14 +1254,6 @@ und der Regierung jedes anderen Landes, die es verlangt.
 4) Der Generaldirektor lässt diese Fassung der Übereinkunft beim Sekretariat der
 Vereinten Nationen registrieren.
 5) Der Generaldirektor notifiziert den Regierungen aller Verbandsländer die Unterzeichnungen, die Hinterlegungen von Ratifikations- oder Beitrittsurkunden sowie
-
-24
-
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
-
-0.231.15
-
 die in diesen Urkunden enthaltenen oder gemäss Artikel 28 Absatz 1) Buchstabe c),
 Artikel 30 Absatz 2) Buchstaben a) und b) und Artikel 33 Absatz 2) abgegebenen
 Erklärungen, das Inkrafttreten aller Bestimmungen dieser Fassung der Übereinkunft,
@@ -1256,6 +1265,16 @@ Art. 38
 ihr beigetreten sind und die nicht durch die Artikel 22–26 der Stockholmer Fassung
 dieser Übereinkunft16 gebunden sind, können, wenn sie dies wünschen, bis zum 26.
 April 1975 die in diesen Artikeln vorgesehenen Rechte so ausüben, als wären sie
+16
+
+24
+
+SR 0.231.14
+
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
+
+0.231.15
+
 durch diese Artikel gebunden. Jedes Land, das diese Rechte auszuüben wünscht,
 hinterlegt zu diesem Zweck beim Generaldirektor eine schriftliche Notifikation, die
 im Zeitpunkt ihres Eingangs wirksam wird. Solche Länder gelten bis zu dem genannten Tag als Mitglieder der Versammlung.
@@ -1265,10 +1284,6 @@ und der Generaldirektor als Direktor dieses Büros.
 3) Sobald alle Verbandsländer Mitglieder der Organisation geworden sind, gehen
 die Rechte und Verpflichtungen sowie das Vermögen des Büros des Verbands auf
 das Internationale Büro der Organisation über.
-
-16
-
-SR 0.231.14
 
 25
 
@@ -1306,7 +1321,8 @@ Zehnjahresfrist wirksam. Sie kann gemäss Buchstabe a) zweiter Satz erneuert wer
 3) Ein Verbandsland, das nicht länger als Entwicklungsland im Sinn von Absatz 1)
 angesehen wird, ist nicht mehr berechtigt, seine Erklärung gemäss Absatz 2) zu
 erneuern; gleichviel, ob dieses Land seine Erklärung förmlich zurückzieht oder
-nicht, verliert es die Möglichkeit, die in Absatz 1) genannten Befugnisse in Anspruch zu nehmen, entweder nach Ablauf der laufenden Zehnjahresfrist oder drei
+nicht, verliert es die Möglichkeit, die in Absatz 1) genannten Befugnisse in
+Anspruch zu nehmen, entweder nach Ablauf der laufenden Zehnjahresfrist oder drei
 Jahre nach dem Zeitpunkt, in dem das Land nicht mehr als Entwicklungsland angesehen wird, wobei die später endende Frist massgebend ist.
 4) Sind in dem Zeitpunkt, in dem eine gemäss den Absätzen 1) oder 2) abgegebene
 Erklärung ihre Wirkung verliert, noch Werkstücke vorrätig, die aufgrund einer nach
@@ -1320,8 +1336,7 @@ kann, kann für dieses Gebiet die Erklärung gemäss Absatz 1) abgeben und die N
 
 26
 
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
 
 0.231.15
 
@@ -1337,8 +1352,9 @@ als sie nach den Artikeln 1–20 zu gewähren haben.
 b)
 
 Die in Artikel 30 Absatz 2) Buchstabe b) zweiter Satz vorgesehene Befugnis, Schutz nur nach Massgabe der Gegenseitigkeit zu gewähren, darf bis zu
-dem Zeitpunkt, in dem die nach Artikel I Absatz 3) massgebende Frist abläuft, nicht in bezug auf Werke ausgeübt werden, deren Ursprungsland eine
-Erklärung gemäss Artikel V Absatz 1) Buchstabe a) abgegeben hat.
+dem Zeitpunkt, in dem die nach Artikel I Absatz 3) massgebende Frist
+abläuft, nicht in Bezug auf Werke ausgeübt werden, deren Ursprungsland
+eine Erklärung gemäss Artikel V Absatz 1) Buchstabe a) abgegeben hat.
 
 Art. II
 1) Jedes Land, das erklärt hat, es werde die in diesem Artikel vorgesehene Befugnis
@@ -1373,15 +1389,14 @@ und in denen dieselbe Sprache allgemein gebräuchlich ist, für Übersetzungen
 in diese Sprache die in Absatz 2) Buchstabe a) genannte Frist von drei Jahren durch eine kürzere, in der Vereinbarung festgelegte Frist ersetzen, die
 aber nicht weniger als ein Jahr betragen darf. Der erste Satz ist jedoch auf
 Übersetzungen in die englische, französische oder spanische Sprache nicht
-
+anwendbar. Jede derartige Vereinbarung wird dem Generaldirektor von den
+Regierungen, die sie getroffen haben, notifiziert.
 27
 
 0.231.15
 
 Urheberrecht
 
-anwendbar. Jede derartige Vereinbarung wird dem Generaldirektor von den
-Regierungen, die sie getroffen haben, notifiziert.
 4) a)
 
 Nach diesem Artikel darf eine nach drei Jahren erwirkbare Lizenz erst nach
@@ -1421,17 +1436,16 @@ jedem Sendeunternehmen, das seinen Sitz in einem in Absatz 1) bezeichneten Land 
 i) die Übersetzung wird anhand eines Werkstücks angefertigt, das in
 Übereinstimmung mit den Rechtsvorschriften dieses Landes hergestellt
 und erworben wurde;
-ii) die Übersetzung ist nur für den Gebrauch in Rundfunksendungen bestimmt, die ausschliesslich dem Unterricht oder der Verbreitung wissenschaftlicher oder technischer Forschungsergebnisse an Sachverständige eines bestimmten Berufs dienen;
+ii) die Übersetzung ist nur für den Gebrauch in Rundfunksendungen
+bestimmt, die ausschliesslich dem Unterricht oder der Verbreitung wissenschaftlicher oder technischer Forschungsergebnisse an Sachverständige eines bestimmten Berufs dienen;
+iii) die Übersetzung wird ausschliesslich zu den unter Ziffer ii) bezeichneten Zwecken in rechtmässig ausgestrahlten Rundfunksendungen
+benutzt, die für Empfänge im Hoheitsgebiet dieses Landes bestimmt
 
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
 
 0.231.15
 
-iii) die Übersetzung wird ausschliesslich zu den unter Ziffer ii) bezeichneten Zwecken in rechtmässig ausgestrahlten Rundfunksendungen benutzt, die für Empfänge im Hoheitsgebiet dieses Landes bestimmt sind,
-einschliesslich der Rundfunksendungen, die mit Hilfe von rechtmässig
-und ausschliesslich für diese Sendungen hergestellten Aufnahmen auf
-Bild- oder Tonträger ausgestrahlt werden;
+sind, einschliesslich der Rundfunksendungen, die mit Hilfe von rechtmässig und ausschliesslich für diese Sendungen hergestellten Aufnahmen auf Bild- oder Tonträger ausgestrahlt werden;
 iv) der Gebrauch der Übersetzung darf keinen Erwerbszwecken dienen.
 b)
 
@@ -1471,22 +1485,22 @@ nicht zum Kauf angeboten worden, so kann jeder Angehörige dieses
 Landes eine Lizenz erhalten, die Ausgabe zu diesem oder einem niedrigeren Preis für den Gebrauch im Zusammenhang mit systematischem
 Unterricht zu vervielfältigen und zu veröffentlichen.
 
-29
-
-0.231.15
 b)
-
-Urheberrecht
 
 Eine Lizenz zur Vervielfältigung und Veröffentlichung einer Ausgabe, die,
 wie in Buchstabe a) beschrieben, in Verkehr gebracht worden ist, kann unter
 den in diesem Artikel vorgesehenen Voraussetzungen auch erteilt werden,
 wenn nach Ablauf der massgebenden Frist in dem Land mit Erlaubnis des
 Rechtsinhabers hergestellte Werkstücke dieser Ausgabe zu einem Preis, der
+29
+
+0.231.15
+
+Urheberrecht
+
 dem dort für vergleichbare Werke üblichen Preis entspricht, sechs Monate
 lang für die Allgemeinheit oder für den Gebrauch im Zusammenhang mit
 systematischem Unterricht nicht mehr zum Verkauf standen.
-
 3) Die in Absatz 2) Buchstabe a) Ziffer i) bezeichnete Frist beträgt fünf Jahre;
 dagegen beträgt sie
 i) drei Jahre für Werke aus den Bereichen der Naturwissenschaften, Mathematik und Technik und
@@ -1498,8 +1512,9 @@ Eine nach drei Jahren erwirkbare Lizenz darf nach diesem Artikel erst nach
 Ablauf einer Frist von sechs Monaten erteilt werden, beginnend
 i) in dem Zeitpunkt, in dem der Antragsteller die in Artikel IV Absatz 1)
 vorgesehenen Erfordernisse erfüllt, oder
-ii) sofern der Inhaber des Vervielfältigungsrechts oder seine Anschrift unbekannt ist, in dem Zeitpunkt, in dem der Antragsteller, wie in Artikel
-IV Absatz 2) vorgesehen, Abschriften seines bei der zuständigen Behörde gestellten Lizenzantrags absendet.
+ii) sofern der Inhaber des Vervielfältigungsrechts oder seine Anschrift
+unbekannt ist, in dem Zeitpunkt, in dem der Antragsteller, wie in Artikel IV Absatz 2) vorgesehen, Abschriften seines bei der zuständigen
+Behörde gestellten Lizenzantrags absendet.
 
 b)
 
@@ -1528,18 +1543,17 @@ ist.
 6) Werden vom Inhaber des Vervielfältigungsrechts oder mit seiner Erlaubnis
 Werkstücke der Ausgabe eines Werkes in dem in Absatz 1) bezeichneten Land der
 Allgemeinheit oder für den Gebrauch im Zusammenhang mit systematischem Unterricht zu einem Preis, der dem für vergleichbare Werke dort üblichen Preis entspricht,
-
-30
-
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
-
-0.231.15
-
 zum Kauf angeboten, so erlischt jede nach diesem Artikel erteilte Lizenz, sofern
 diese Ausgabe in derselben Sprache abgefasst ist und im wesentlichen den gleichen
 Inhalt hat wie die aufgrund der Lizenz veröffentlichte Ausgabe. Werkstücke, die
 bereits vor Erlöschen der Lizenz hergestellt worden sind, dürfen weiterhin in Verkehr gebracht werden, bis der Vorrat erschöpft ist.
+
+30
+
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
+
+0.231.15
+
 7) a)
 
 Vorbehaltlich des Buchstaben b) ist dieser Artikel nur auf Werke anwendbar, die im Druck oder in einer entsprechenden Vervielfältigungsform veröffentlicht worden sind.
@@ -1578,16 +1592,9 @@ Eine nach Artikel II oder III erteilte Lizenz erstreckt sich nicht auf die Ausfu
 der Übersetzung oder der Vervielfältigung im Hoheitsgebiet des Landes, in
 dem die Lizenz beantragt worden ist.
 
-31
-
-0.231.15
-
-Urheberrecht
-
 b)
 
-Für die Anwendung des Buchstaben a) wird auch der Versand von Werkstücken von einem Gebiet nach dem Land, das für dieses Gebiet eine Erklärung
-nach Artikel I Absatz 5) abgegeben hat, als Ausfuhr angesehen.
+Für die Anwendung des Buchstaben a) wird auch der Versand von Werkstücken von einem Gebiet nach dem Land, das für dieses Gebiet eine Erklärung nach Artikel I Absatz 5) abgegeben hat, als Ausfuhr angesehen.
 
 c)
 
@@ -1595,6 +1602,12 @@ Versendet eine staatliche oder andere öffentliche Stelle eines Landes, das
 nach Artikel II eine Lizenz zur Übersetzung in eine andere als die englische,
 französische oder spanische Sprache erteilt hat, Werkstücke der unter dieser
 Lizenz veröffentlichten Übersetzungen in ein anderes Land, so wird dieser
+31
+
+0.231.15
+
+Urheberrecht
+
 Versand nicht als Ausfuhr im Sinn von Buchstabe a) angesehen, sofern alle
 folgenden Voraussetzungen erfüllt sind:
 i) die Empfänger sind Einzelpersonen, die dem Land, dessen zuständige
@@ -1603,8 +1616,8 @@ ii) die Werkstücke sind nur für Unterrichts-, Studien- oder Forschungszwecke b
 iii) der Versand der Werkstücke und ihre spätere Verteilung an die Empfänger dienen keinen Erwerbszwecken;
 iv) das Land, in das die Werkstücke gesandt werden, hat mit dem Land,
 dessen zuständige Behörde die Lizenz erteilt hat, eine Vereinbarung getroffen, die den Empfang, die Verteilung oder beides gestattet, und die
-Regierung dieses Landes hat dem Generaldirektor die Vereinbarung notifiziert.
-
+Regierung dieses Landes hat dem Generaldirektor die Vereinbarung
+notifiziert.
 5) Alle Werkstücke, die aufgrund einer nach Artikel II oder III erteilten Lizenz
 veröffentlicht werden, haben in der betreffenden Sprache einen Vermerk zu tragen,
 dass sie nur in dem Land oder Gebiet, auf das sich die Lizenz bezieht, in Verkehr
@@ -1612,7 +1625,8 @@ gebracht werden dürfen.
 6) a)
 
 Auf nationaler Ebene ist dafür zu sorgen, dass
-i) die Lizenz zugunsten des Inhabers des Übersetzungsrechts oder des Inhabers des Vervielfältigungsrechts eine angemessene Vergütung vorsieht, die der bei frei vereinbarten Lizenzen zwischen Personen in den
+i) die Lizenz zugunsten des Inhabers des Übersetzungsrechts oder des
+Inhabers des Vervielfältigungsrechts eine angemessene Vergütung vorsieht, die der bei frei vereinbarten Lizenzen zwischen Personen in den
 beiden betreffenden Ländern üblichen Vergütung entspricht, und
 ii) Zahlung und Transfer der Vergütung sichergestellt werden; bestehen
 nationale Devisenbeschränkungen, so hat die zuständige Behörde unter
@@ -1631,20 +1645,16 @@ Art. V
 
 Jedes Land, das zu erklären berechtigt ist, es werde die in Artikel II vorgesehene Befugnis in Anspruch nehmen, kann stattdessen bei der Ratifikation
 oder beim Beitritt zu dieser Fassung,
-
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
-
-i)
-ii)
-
-0.231.15
-
-sofern es ein Land ist, auf das Artikel 30 Absatz 2) Buchstabe a) zutrifft, hinsichtlich des Übersetzungsrechts eine Erklärung nach dieser
+i) sofern es ein Land ist, auf das Artikel 30 Absatz 2) Buchstabe a)
+zutrifft, hinsichtlich des Übersetzungsrechts eine Erklärung nach dieser
 Bestimmung abgeben;
-sofern es ein Land ist, auf das Artikel 30 Absatz 2) Buchstabe a) nicht
+ii) sofern es ein Land ist, auf das Artikel 30 Absatz 2) Buchstabe a) nicht
 zutrifft, und selbst wenn es sich nicht um ein verbandsfremdes Land
 handelt, die in Artikel 30 Absatz 2) Buchstabe b) erster Satz vorgesehene Erklärung abgeben.
+
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
+
+0.231.15
 
 b)
 
@@ -1681,10 +1691,14 @@ oder das durch die Artikel 1–21 und diesen Anhang gebunden ist; die Erklärung
 
 ii)
 
-erklären, dass es die Anwendung dieses Anhangs auf Werke, deren Ursprungsland es ist, durch die Länder zulässt, die eine Erklärung nach Ziffer i)
-abgegeben oder eine Notifikation nach Artikel I hinterlegt haben.
+erklären, dass es die Anwendung dieses Anhangs auf Werke, deren
+Ursprungsland es ist, durch die Länder zulässt, die eine Erklärung nach Ziffer i) abgegeben oder eine Notifikation nach Artikel I hinterlegt haben.
 
 2) Jede Erklärung nach Absatz 1) muss schriftlich abgefasst und beim Generaldirektor hinterlegt werden. Sie wird im Zeitpunkt ihrer Hinterlegung wirksam.
+Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten diese
+Fassung der Übereinkunft unterschrieben.
+Geschehen zu Paris am 24. Juli 1971.
+(Es folgen die Unterschriften)
 
 33
 
@@ -1692,46 +1706,35 @@ abgegeben oder eine Notifikation nach Artikel I hinterlegt haben.
 
 Urheberrecht
 
-Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten diese
-Fassung der Übereinkunft unterschrieben.
-Geschehen zu Paris am 24. Juli 1971.
-(Es folgen die Unterschriften)
-
-34
-
-0.231.15
-
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
-
-Geltungsbereich der Übereinkunft am 5. Januar 2004
+Geltungsbereich am 1. November 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten*
 Albanien
 Algerien*
+Andorra
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
 
 2. März
-2. Dezember
-19. Januar
-17. Dezember
-26. März
-8. Juli
-
 1977 B
-1993 B
+2. Dezember 1993 B
+19. Januar
 1998 B
-1999 B
+2. März
+2004 B
+17. Dezember 1999 B
+26. März
 1997 B
+8. Juli
 1980 B
 
 Armenien
@@ -1745,6 +1748,7 @@ Belarus
 Belgien
 Belize
 Benin
+Bhutan
 Bolivien
 Bosnien und Herzegowina*
 Botsuana
@@ -1756,189 +1760,176 @@ China*
 Hongkong
 Macau
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 
 19. Juli
+2000 B
 4. März
-28. November
+1999 B
+28. November 1977 B
 4. Oktober
-29. November
-4. Februar
-16. März
-12. September
-29. Juni
-17. März
-9. Dezember
-4. August
-2. Juni
-15. Januar
-14. Januar
-30. August
-20. Oktober
-25. März
-10. Juli
-7. Juli
-1. November
-3. März
-1. Februar
-
-2000 B
-1999 B
-1977 B
 1976 B
-1996 B
+29. November 1996 B
+4. Februar
 1999 B
+16. März
 1983 B
-1997 B
+12. September 1997 B
+29. Juni
 1999
+17. März
 2000 B
-1974 B
+9. Dezember 1974 B
+25. August
+2004 B
+4. August
 1993 B
+2. Juni
 1993 N
+15. Januar
 1998 B
+14. Januar
 1975
+30. August
 1974
+20. Oktober
 1975 B
+25. März
 1975 B
+10. Juli
 1992 B
+7. Juli
 1997
-1999
+1. November 1999
+3. März
 1978 B
+1. Februar
 1974
 
 Dänemark
-Deutschland
+Deutschland**
 
 30. März
 18. Oktober
-
-1979
-1973
 
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
-Estland
-Finnland
 
 7. Mai
-24. September
-13. Februar
-8. Juli
-18. November
-26. Juli
-25. Juli
-
 1999 B
-1997 B
+24. September 1997 B
+13. Februar
 2002 B
+8. Juli
 1991 B
-1993 B
-1994 B
-1986
+18. November 1993 B
 
 7. Juni
-6. März
-19. April
-17. März
-26. Juni
-8. Oktober
-19. Februar
-19. Oktober
-4. Juni
-1. März
-8. Januar
-2. März
-4. Mai
-30. Juli
-12. Dezember
-29. September
-17. Juni
-12. März
-4. November
-1. März
-15. April
-20. April
-4. Dezember
-24. Januar
-10. Juli
-15. Oktober
-1. Juli
-20. Dezember
-10. Juni
-4. Mai
-10. Oktober
-30. Juni
-22. Januar
-10. Oktober
-7. August
-24. Dezember
-13. Mai
-9. Oktober
-19. Februar
-26. Oktober
-1. November
-
 1977
+6. März
 1994
+19. April
 1998
+2. Juni
+2004
+17. März
 2000
+26. Juni
 1997
-1980 a
-2000 b
+8. Oktober
+1980a
+19. Februar
+2000b
+19. Oktober
 2000
+4. Juni
 1999
+1. März
 1978
-1977 a
+8. Januar
+1977a
+2. März
 1997
+4. Mai
 1999
+30. Juli
 1983
-1997
-1999
+12. Dezember 1997
+29. September 1999
+17. Juni
 2000
+12. März
 1975
-1993
+25. November 2004
+4. November 1993
+1. März
 1992
+15. April
 1998
+20. April
 1975
-1974
+4. Dezember 1974
+24. Januar
 1976
+10. Juli
 1975
+15. Oktober
 1992
+1. Juli
 1997
-1999
+20. Dezember 1999
+10. Juni
 1978
-1974 a
-1974 b
+4. Mai
+1974a
+10. Oktober
+1974b
+30. Juni
 1979
-1974 a
-1974 b
+22. Januar
+1974a
+10. Oktober
+1974b
+7. August
 1999
-1997
+24. Dezember 1997
+13. Mai
 2002
+9. Oktober
 1991
+19. Februar
 1994
-1994
-1986
-35
+
+34
+
+1979
+1973
+
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
 
 0.231.15
-
-Urheberrecht
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Estland
+Finnland
 Frankreich
 
-11. September
-
-1972
+26. Juli
+1994 B
+25. Juli
+1986
+11. September 1972
 
 Gabun
 Gambia
@@ -1956,43 +1947,40 @@ Honduras
 Indien*
 
 6. März
-7. Dezember
+1975
+7. Dezember 1992 B
 16. Februar
+1995 B
 11. Juli
+1991 B
 22. Juni
-4. Dezember
-28. April
-13. August
-18. April
-25. Juli
-11. Oktober
-20. Januar
-24. Oktober
-7. Oktober
-
-1975
-1992 B
-1995 B
-1991 B
 1998 B
-1975
+4. Dezember 1975
+28. April
 1997 B
+13. August
 1980 B
+18. April
 1991 B
+25. Juli
 1994 B
+11. Oktober
 1995 B
+20. Januar
 1975
+24. Oktober
 1989 B
+7. Oktober
 1974
 
 Indonesien*
+Irland
 Island
 
 5. Juni
-28. September
-
 1997 B
-1984 B
+2. Dezember 2004 B
+28. September 1984 B
 
 Israel*
 Italien
@@ -2001,18 +1989,15 @@ Japan
 Jordanien*
 Kamerun
 
-24. September
+24. September 2003
 13. August
-28. September
-20. Januar
-28. April
-3. August
-
-2003
 1979
-1993 B
+28. September 1993 B
+20. Januar
 1975
+28. April
 1999 B
+3. August
 1973
 
 Kanada
@@ -2022,160 +2007,136 @@ Katar
 Kenia
 Kirgisistan
 Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)*
 Korea (Süd-)
 Kroatien
-Kuba*
-Lesotho*
-Lettland
-Liberia*
-Libyen*
 
 26. März
-7. April
-12. Januar
-5. April
-11. März
-8. April
-4. Dezember
-2. September
-28. Oktober
-28. Januar
-21. Mai
-28. Juli
-20. November
-27. Juni
-11. Mai
-8. Dezember
-28. Juni
-
 1998 B
+7. April
 1997 B
+12. Januar
 1999 B
+5. April
 2000 B
+11. März
 1993 B
+8. April
 1999 B
-1987 B
-1975
+4. Dezember 1987 B
+17. Januar
+2005 B
+2. September 1975
+28. Oktober
 1974 B
+28. Januar
 2003 B
+21. Mai
 1996 B
+28. Juli
 1992 N
-1996 B
-1989 B
-1995 B
-1988 B
-1976 B
 
-36
-
-In-Kraft-Treten
-
-15. Dezember
+26. Oktober
+1994
+1. November 1986
+15. Dezember 1972a
 10. Oktober
+1974b
 10. Juni
+1975
 7. März
+1993
 16. Mai
+1995
 11. Oktober
-22. September
+1991
+22. September 1998
 8. März
+1976
 28. Juli
-20. November
+1997
+20. November 1980
 22. Juli
+1991
 25. Oktober
+1994
 11. Januar
+1996
 24. April
+1975
 25. Januar
-10. Januar
-6. Mai
-5. September
-28. Dezember
-25. August
-1. Januar
-14. November
-1. Januar
-24. April
-28. Juli
-10. November
-10. Oktober
-26. Juni
-7. Juli
-12. April
-5. Juli
-11. Juni
-8. Juli
-7. März
-5. Dezember
-31. Januar
-28. April
-21. August
-8. Oktober
-20. Februar
-28. September
-11. August
-8. März
-28. September
-
-1972 a
-1974 b
-1975
-1993
-1995
-1991
-1998
-1976
-1997
-1980
-1991
-1994
-1996
-1975
 1990
-1975 a
-1984 b
-1997
-1984 a
-1999 b
+10. Januar
+1975a
+6. Mai
+1984b
+5. September 1997
+2. März
+2005
+28. Dezember 1984a
+25. August
+1999b
+1. Januar
 2004
-1979
+14. November 1979
+1. Januar
 1994
+24. April
 1975
+28. Juli
 1999
-1973 a
-1974 b
+10. November 1973a
+10. Oktober
+1974b
+26. Juni
 1998
+7. Juli
 1997
+12. April
 1999
+5. Juli
 2000
+11. Juni
 1993
+8. Juli
 1999
+7. März
 1988
+17. April
+2005
+5. Dezember 1975
+31. Januar
 1975
-1975
+28. April
 2003
+21. August
 1996
+8. Oktober
 1991
-1997
-1989
-1995
-1989
-1976
+
+35
 
 0.231.15
 
-Schutz von Werken der Literatur und Kunst –
-Berner Übereink., revidiert in Paris
+Urheberrecht
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kuba*
+Lesotho*
+Lettland
+Liberia*
+Libyen*
 Liechtenstein
 Litauen*
 Luxemburg
@@ -2193,47 +2154,52 @@ Moldau
 Monaco
 Mongolei*
 Namibia
+Nepal
 Nicaragua
 Niederlande*
 
-23. Juni
-14. September
-15. Januar
-12. Juli
-28. Juni
-22. August
-7. September
-17. Februar
-17. Juni
-9. Februar
-23. Juli
-11. September
-7. Juli
-1. August
-5. August
-12. Dezember
-21. September
-23. Mai
-9. Oktober
-
-1999
-1994 B
-1975
-1991 B
-1990 B
-1977 B
-1977 B
-1987
-1976 B
+20. November 1996 B
+27. Juni
 1989 B
-1993 N
-1974
-2003 B
+11. Mai
 1995 B
+8. Dezember 1988 B
+28. Juni
+1976 B
+23. Juni
+1999
+14. September 1994 B
+15. Januar
+1975
+12. Juli
+1991 B
+28. Juni
+1990 B
+22. August
+1977 B
+7. September 1977 B
+17. Februar
+1987
+17. Juni
+1976 B
+9. Februar
+1989 B
+23. Juli
+1993 N
+11. September 1974
+7. Juli
+2003 B
+1. August
+1995 B
+5. August
 1974
-1997 B
-1993 B
+12. Dezember 1997 B
+21. September 1993 B
+11. Oktober
+2005 B
+23. Mai
 2000 B
+9. Oktober
 1974
 
 Niger
@@ -2244,10 +2210,6 @@ Norwegen*
 10. Juni
 8. März
 
-1975 B
-1993 B
-1974
-
 Oman*
 Österreich
 Panama
@@ -2256,157 +2218,147 @@ Peru
 Philippinen*
 
 14. April
-19. Mai
-8. März
-9. September
-20. Mai
-14. April
-
 1999 B
+19. Mai
 1982
+8. März
 1996 B
-1991 B
+9. September 1991 B
+20. Mai
 1988 B
+14. April
 1980 B
 
 Polen
 
 1. Mai
 
-1990 B
-
 Portugal*
 Ruanda
 Rumänien
 Russland
-Sambia
-Saudi-Arabien
-Schweden
 
 10. Oktober
-3. November
-9. Juni
-9. Dezember
-13. September
-11. Dezember
-14. Juni
-
 1978 B
-1983 B
+3. November 1983 B
+9. Juni
 1998
-1994 B
-1991 B
-2003 B
-1973
+9. Dezember 1994 B
 
-Schweiz
-Senegal
-
-25. Juni
-2. Mai
-
-1993
-1975
-
-23. September
-14. Dezember
-20. April
-12. Oktober
-1. Oktober
-5. Dezember
-12. Dezember
-17. Mai
-21. September
-10. Mai
-8. September
-17. Dezember
-7. Oktober
-2. November
-23. November
-12. März
-24. Dezember
-23. August
-10. Januar
-30. Januar
-21. Mai
-14. September
-13. Juni
-11. Oktober
-14. Juli
-21. August
-8. Juni
-2. Januar
-20. August
-16. Juli
-18. Juni
-4. August
-22. Oktober
-12. Januar
-1. März
-9. September
-13. März
-2. Januar
-11. März
-20. September
-10. Oktober
-25. September
-12. August
-
-1999
-1994
-1975
-1991
-1990
-1977
-1977 a
-1987
-1976
+20. Februar
+1997
+28. September 1989
+11. August
+1995
+8. März
 1989
+28. September 1976
+23. September 1999
+14. Dezember 1994
+20. April
+1975
+12. Oktober
 1991
-1974
+1. Oktober
+1990
+5. Dezember 1977
+12. Dezember 1977a
+17. Mai
+1987
+21. September 1976
+10. Mai
+1989
+8. September 1991
+17. Dezember 1974
+7. Oktober
 2003
-1995
-1974
+2. November 1995
+23. November 1974
+12. März
 1998
-1993
+24. Dezember 1993
+11. Januar
+2006
+23. August
 2000
-1975 a
-1986 b
+10. Januar
+1975a
+30. Januar
+1986b
+21. Mai
 1975
-1993
-1974 a
-1995 b
+14. September 1993
+13. Juni
+1974a
+11. Oktober
+1995b
+14. Juli
 1999
+21. August
 1982
+8. Juni
 1996
+2. Januar
 1992
+20. August
 1988
-1980 a
-1997 b
-1990 a
-1994 b
+16. Juli
+1980a
+18. Juni
+1997b
+4. August
+1990a
+22. Oktober
+1994b
+12. Januar
 1979
+1. März
 1984
-1998
+9. September 1998
+13. März
 1995
-1992
-2004
-1973 a
-1974 b
-1993
-1975
-37
+
+36
+
+1975 B
+1993 B
+1974
+
+1990 B
+
+Schutz von Werken der Literatur und Kunst – Berner Übereink., revidiert in Paris
 
 0.231.15
-
-Urheberrecht
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+St. Kitts und Nevis
+St. Lucia*
+St. Vincent und die Grenadinen
+Sambia
+Saudi-Arabien
+Schweden
+
+3. Januar
+1995 B
+21. Mai
+1993 B
+29. Mai
+1995 B
+13. September 1991 B
+11. Dezember 2003 B
+14. Juni
+1973
+
+Schweiz
+Senegal
 Serbien und Montenegro*
 Simbabwe
 Singapur*
@@ -2414,53 +2366,42 @@ Slowakei
 Slowenien*
 Spanien
 
+25. Juni
+1993
+2. Mai
+1975
 14. Juni
-29. September
-21. September
-30. Dezember
-12. Juni
-14. November
-
 2001 N
-1981 B
-1998 B
+29. September 1981 B
+21. September 1998 B
+30. Dezember 1992 N
+12. Juni
 1992 N
-1992 N
-1973
+14. November 1973
 
 Sri Lanka
+
 20. Juni
-St. Kitts und Nevis
-3. Januar
-St. Lucia*
-21. Mai
-St. Vincent und die Grenadinen 29. Mai
+
 Südafrika*
-23. Dezember
 Sudan
-28. September
 Suriname
-16. November
 Swasiland
-14. September
+Syrien*
 Tadschikistan
-9. Dezember
 Tansania*
-25. April
-29. September
 Thailand*
 
-1978 B
-1995 B
-1993 B
-1995 B
-1974
-2000 B
-1976 B
-1998 B
-1999 B
+23. Dezember 1974
+28. September 2000 B
+16. November 1976 B
+14. September 1998 B
+11. März
+2004 B
+9. Dezember 1999 B
+25. April
 1994 B
-1980 B
+29. September 1980 B
 
 Togo
 Tonga
@@ -2472,132 +2413,161 @@ Ukraine
 Ungarn
 
 28. Januar
-14. März
-16. Mai
-18. Dezember
-14. Mai
-1. Oktober
-25. Juli
-11. September
-
 1975 B
+14. März
 2001 B
+16. Mai
 1988 B
-1992 N
+18. Dezember 1992 N
+14. Mai
 1975
+1. Oktober
 1995 B
+25. Juli
 1995 B
-1972
+11. September 1972
 
 Uruguay
+Usbekistan*
 Venezuela*
+Vereinigte Arabische Emirate*
 Vereinigte Staaten
 Vereinigtes Königreich*
 Insel Man
+Vietnam*
+
+21. September 1979
+19. Januar
+2005 B
+20. September 1982 B
+14. April
+2004 B
+16. November 1988 B
+29. September 1989
+13. Dezember 1995
+26. Juni
+2004 B
+
+9. April
+1995
+24. August
+1993
+29. August
+1995
+2. Januar
+1992
+11. März
+2004
+20. September 1973a
+10. Oktober
+1974b
+25. September 1993
+12. August
+1975
+27. April
+1992
+30. Dezember 1981a
+21. Dezember 1998
+1. Januar
+1993
+25. Juni
+1991
+19. Februar
+1974a
+10. Oktober
+1974b
+23. September 1978a
+27. Dezember 2005b
+24. März
+1975a
+28. Dezember 2000
+23. Februar
+1977
+14. Dezember 1998
+11. Juni
+2004
+9. März
+2000
+25. Juli
+1994
+29. Dezember 1980a
+2. September 1995b
+30. April
+1975
+14. Juni
+2001
+16. August
+1988
+1. Januar
+1993
+16. August
+1975
+1. Januar
+1996
+25. Oktober
+1995
+15. Dezember 1972a
+10. Oktober
+1974b
+28. Dezember 1979
+19. April
+2005
+30. Dezember 1982
+14. Juli
+2004
+1. März
+1989
+2. Januar
+1990
+18. März
+1996
+26. Oktober
+2004
+
+1978 B
+
+37
+
+0.231.15
+
+Urheberrecht
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
 Zentralafrikanische Republik
 Zypern*
 
-21. September
-20. September
-16. November
-29. September
-13. Dezember
 31. Mai
 22. April
 
-1979
-1982 B
-1988 B
-1989
-1995
-1977 B
-1983
-
 *
+**
 
 a
 b
 
 38
 
-In-Kraft-Treten
+Inkrafttreten
 
-27. April
-30. Dezember
-21. Dezember
-1. Januar
-25. Juni
-19. Februar
-10. Oktober
-23. September
-9. April
-24. August
-29. August
-24. März
-28. Dezember
-23. Februar
-14. Dezember
-9. März
-25. Juli
-29. Dezember
-2. September
-30. April
-14. Juni
-16. August
-1. Januar
-16. August
-1. Januar
-25. Oktober
-15. Dezember
-10. Oktober
-28. Dezember
-30. Dezember
-1. März
-2. Januar
-18. März
-3. September
-27. Juli
-
-1992
-1981 a
-1998
-1993
-1991
-1974 a
-1974 b
-1978 a
-1995
-1993
-1995
-1975 a
-2000
-1977
-1998
-2000
-1994
-1980 a
-1995 b
-1975
-2001
-1988
-1993
-1975
-1996
-1995
-1972 a
-1974 b
-1979
-1982
-1989
-1990
-1996
-1977
+1977 B
 1983
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges
-Eigentum: www.ompi.org/treaties/index-fr.html eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Die Ratifikation oder der Beitritt erstreckt sich auf die Art. 22–38.
-Die Ratifikation oder der Beitritt erstreckt sich auf die Art. 1–21.
+3. September 1977
+27. Juli
+1983
+
+Vorbehalte und Erklärungen.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internet-Seite der
+Weltorganisation für geistiges Eigentum: www.ompi.org/treaties/index-fr.html
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden.
+Die Ratifikation oder der Beitritt erstreckt sich auf die Artikel 22–38.
+Die Ratifikation oder der Beitritt erstreckt sich auf die Artikel 1–21.
