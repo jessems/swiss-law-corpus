@@ -1,0 +1,57 @@
+---
+jurisdiction: "GR"
+number: "917.270"
+title: "Beitritt des Kantons Graubünden zum Konkordat betreffend den Ausbau und den Betrieb des Technikums für Obst-, Wein- und Gartenbau in Wädenswil"
+lang: "it"
+version: "2005-11-01"
+source: "https://www.lexfind.ch/tolv/40214/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/7796"
+format: "pdf"
+---
+
+917.270 Adesione del Cantone dei Grigioni al concordato concernente la sistemazione edilizia e l'esercizio della
+Scuola tecnica superiore di ortovitifrutticoltura di Wädenswil
+Decreto popolare del 21 marzo 1976 1
+ai sensi dell'art. 2 cifra 2 della Costituzione cantonale 2
+Art.
+
+1
+
+Il Cantone dei Grigioni aderisce al concordato concernente la sistemazione edilizia e l'esercizio della Scuola tecnica
+superiore di ortovitifrutticoltura di Wädenswil. 3
+Art.
+
+2 4
+
+Art.
+
+3
+
+Il concordato entra in vigore una volta approvato dal Consiglio Federale 5 e pubblicato nella Raccolta delle Leggi
+Federali. 6 Esso è valido non appena i contributi alle spese di sistemazione edilizia sottoscritti dai Cantoni abbiano
+raggiunto i 6 milioni di franchi.
+Note finali
+1
+
+M del 22 set. 1975, 349; PGC 1975/76, 418
+
+2
+
+Nella nuova Costituzione cantonale art. 16 e 17; CSC 110.100
+
+3
+
+CSC 917.271
+
+4
+
+Abrogazione giusta legge sull'adeguamento alla Costituzione cantonale di decisioni e di disposizioni d'adesione a
+concordati e accordi; AGS 2005, FUC_2052 e FUC_3268; entrata in vigore il 1° nov. 2005
+
+5
+
+Approvato dal Consiglio Federale in data 18 ago. 1976 e dichiarato in vigore per il 1° ago. 1976
+
+6
+
+RU 1976, 1907
