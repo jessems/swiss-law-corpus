@@ -1,0 +1,390 @@
+---
+jurisdiction: "AG"
+number: "422.121"
+title: "Verordnung über die Berufsmaturität an Berufsmittelschulen"
+lang: "de"
+version: "2005-11-01"
+source: "https://www.lexfind.ch/tolv/1600/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/625"
+format: "pdf"
+---
+
+422.121
+
+Verordnung
+über die Berufsmaturität an Berufsmittelschulen
+(V Berufsmaturität BMS) 1)
+Vom 26. Januar 2000
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf § 28 des Einführungsgesetzes zum Bundesgesetz über die
+Berufsbildung (EG BBG) vom 8. November 1983 2), § 34 Abs. 3 des
+Organisationsgesetzes (Gesetz über die Organisation des Regierungsrates
+und der kantonalen Verwaltung) vom 26. März 1985 3) sowie Art. 12
+Abs. 2, 23 Abs. 2, 24 Abs. 2, 25 Abs. 1, 35 und 37 Abs. 2 der Verordnung
+über die Berufsmaturität (Berufsmaturitätsverordnung) vom 30. November 1998 4), 5)
+beschliesst:
+
+A. Aufnahme
+§ 1
+1
+In das erste Semester einer lehrbegleitenden Berufsmittelschule wird Aufnahme in
+prüfungsfrei aufgenommen, wer an der Abschlussprüfung der aargaui- lehrbegleitende
+Berufsschen Bezirksschule eine Abschlussnote von mindestens 4,4 erreicht hat mittelschulen
+oder über einen gleichwertigen Schulabschluss verfügt.
+2
+Wer die Voraussetzungen von Absatz 1 nicht erfüllt, hat eine Aufnahmeprüfung gemäss § 3 zu bestehen.
+
+1) Fassung gemäss Verordnung vom 14. November 2001, in Kraft seit 1. Januar
+
+2002 (AGS 2001 S. 251).
+2) SAR 422.100
+3) SAR 153.100
+4) SR 412.103.1
+5) Fassung gemäss Verordnung vom 14. November 2001, in Kraft seit 1. Januar
+
+2002 (AGS 2001 S. 251).
+
+1
+
+422.121
+
+Aufnahme in
+Lehrgänge
+für gelernte
+Berufsleute
+
+Aufnahmeprüfung
+
+Aufnahme
+während der
+Ausbildung
+
+V Berufsmaturität BMS
+
+§ 2 1)
+1
+In das erste Semester eines Lehrgangs für gelernte Berufsleute wird
+aufgenommen, wer eine Aufnahmeprüfung gemäss § 3 bestanden hat und
+über ein eidgenössisches Fähigkeitszeugnis gemäss Berufsbildungsgesetzgebung des Bundes oder einen gleichwertigen Ausbildungsabschluss
+verfügt.
+2
+In das erste Semester eines Lehrgangs für gelernte Berufsleute in kaufmännischer Richtung wird prüfungsfrei aufgenommen, wer sich ausweist
+über ein eidgenössisches Fähigkeitszeugnis „Kauffrau/Kaufmann erweiterte Grundbildung“ mit einer schulischen Gesamtnote von mindestens
+4,7.
+§ 3
+Die Aufnahmeprüfung in lehrbegleitende Berufsmittelschulen basiert auf
+dem Lehrplan der 4. Klasse der Sekundarschule. Sie umfasst die Fächer
+Deutsch, Französisch sowie Mathematik und zusätzlich das Fach Gestalten bei der gestalterischen Richtung.
+2
+Die Aufnahmeprüfung für gelernte Berufsleute richtet sich nach den
+Basisvoraussetzungen, welche durch die Rahmenlehrpläne des Bundes für
+die verschiedenen Richtungen vorgegeben sind. Sie umfasst die Fächer
+Deutsch, Französisch sowie Englisch und zusätzlich das Fach Mathematik
+bei der technischen, naturwissenschaftlichen und gesundheitlich-sozialen
+Richtung respektive das Fach Finanz- und Rechnungswesen bei der kaufmännischen Richtung. 2)
+3
+Die Aufnahmeprüfung ist bestanden, wenn in den geprüften Fächern ein
+Notendurchschnitt von mindestens 4 erreicht wird und nicht mehr als eine
+Prüfungsnote unter 4 liegt.
+4
+Die Aufnahmeprüfung steht unter der Leitung des Departements Bildung, Kultur und Sport. 3)
+1
+
+§ 4
+1
+Voraussetzung für die Aufnahme in einen laufenden Berufsmaturitätslehrgang ist das Vorliegen einer dem entsprechenden Semester gleichwertigen Vorbildung.
+
+1) Fassung gemäss Verordnung vom 26. Mai 2004, in Kraft seit 1. August 2004
+
+(AGS 2004 S. 70).
+gemäss Verordnung vom 21. September 2005, in Kraft seit 1.
+November 2005 (AGS 2005 S. 480).
+3) Eingefügt durch Verordnung vom 14. November 2001, in Kraft seit 1. Januar
+2002 (AGS 2001 S. 251).
+2) Fassung
+
+2
+
+V Berufsmaturität BMS
+
+422.121
+
+2
+Soweit der Nachweis nicht mit Studienleistungen an einer Berufsmaturitätsschule gleicher Richtung erbracht wird, kann die Schulleitung eine
+Aufnahmeprüfung anordnen. Inhalt und Umfang richten sich nach den
+Besonderheiten des Einzelfalls.
+
+§ 5
+Die Schulleitung entscheidet über die Aufnahme.
+
+Aufnahmeentscheid
+
+B. Unterricht und Promotion
+§ 5a 1)
+Folgende Sprachen sind Grundlagenfächer für sämtliche Ausbildungs- Grundlagenfächer
+Sprachen
+richtungen:
+a) Deutsch (erste Landessprache);
+b) Französisch (zweite Landessprache);
+c) Englisch (dritte Sprache).
+§ 6
+SchwerpunktSchwerpunktfächer sind:
+fächer
+a) 2) Finanz- und Rechnungswesen für die kaufmännische Richtung;
+b) Physik und Chemie für die technische Richtung;
+c) 3) Gestaltung/Kultur/Kunst und Information/Kommunikation für die
+gestalterische Richtung.
+d) 4) Biologie/Ökologie, Physik und Chemie für die naturwissenschaftliche Richtung.
+e) 5) Naturwissenschaften und Sozialwissenschaften für die gesundheitlich-soziale Richtung.
+
+1) Eingefügt durch Verordnung vom 14. November 2001, in Kraft seit 1. Januar
+
+2002 (AGS 2001 S. 251).
+2) Fassung gemäss Verordnung vom 26. Mai 2004, in Kraft seit 1. August 2004
+
+(AGS 2004 S. 70).
+3) Fassung gemäss Verordnung vom 14. November 2001, in Kraft seit 1. Januar
+
+2002 (AGS 2001 S. 251).
+4) Eingefügt durch Verordnung vom 26. Mai 2004, in Kraft seit 1. August 2004
+
+(AGS 2004 S. 70).
+durch Verordnung vom 21. September 2005, in Kraft seit 1.
+November 2005 (AGS 2005 S. 480).
+
+5) Eingefügt
+
+3
+
+422.121
+
+V Berufsmaturität BMS
+
+Dispensation
+vom Unterricht
+
+§ 6a 1)
+Wer in einem Fach über die Kenntnisse gemäss Rahmenlehrplan des
+Bundes verfügt, kann auf Gesuch hin von der Schulleitung vom Unterricht
+in diesem Fach dispensiert werden.
+
+Promotionsentscheid
+
+§ 7
+Die Schulleitung entscheidet über die Promotion.
+
+C. Berufsmaturitätsabschluss
+
+Abschlussprüfung;
+Leitung,
+Durchführung
+
+Prüfungsfächer
+und -formen
+
+§ 8
+1
+Die Abschlussprüfungen stehen unter der Leitung des Departements Bildung, Kultur und Sport. 2)
+2
+Für die Durchführung der Prüfungen ist bei den technischen, gestalterischen, naturwissenschaftlichen und gesundheitlich-sozialen Lehrgängen
+die Schulleitung und bei den kaufmännischen Lehrgängen die Kreiskommission zuständig. 3)
+§ 9
+1
+Prüfungsfächer in der kaufmännischen Richtung sind sämtliche Grundlagenfächer sowie das Schwerpunktfach Finanz- und Rechnungswesen. 4)
+2
+Prüfungsfächer in der technischen, gestalterischen, naturwissenschaftlichen und gesundheitlich-sozialen Richtung sind die Grundlagenfächer
+Deutsch, Französisch, Englisch, Mathematik und Volkswirtschaft/Betriebswirtschaft/Recht oder Geschichte/Staatslehre sowie ein
+Schwerpunktfach. 5)
+3
+In der kaufmännischen Richtung werden Deutsch, Französisch und
+Englisch schriftlich und mündlich, Mathematik und Finanz- und Rech-
+
+1) Eingefügt durch Verordnung vom 14. November 2001, in Kraft seit 1. Januar
+
+2002 (AGS 2001 S. 251).
+2) Fassung gemäss Verordnung vom 14. November 2001, in Kraft seit 1. Januar
+
+2002 (AGS 2001 S. 251).
+gemäss Verordnung vom 21. September 2005, in Kraft seit 1.
+November 2005 (AGS 2005 S. 480).
+4) Fassung gemäss Verordnung vom 26. Mai 2004, in Kraft seit 1. August 2004
+(AGS 2004 S. 70).
+5) Fassung gemäss Verordnung vom 21. September 2005, in Kraft seit 1.
+November 2005 (AGS 2005 S. 480).
+3) Fassung
+
+4
+
+V Berufsmaturität BMS
+
+422.121
+
+nungswesen schriftlich, Geschichte/Staatslehre mündlich und Volkswirtschaft/Betriebswirtschaft/Recht schriftlich oder mündlich geprüft. 1)
+4
+In der technischen, gestalterischen, naturwissenschaftlichen und gesundheitlich-sozialen Richtung werden Deutsch und Englisch schriftlich und
+mündlich, Mathematik schriftlich, Französisch mindestens mündlich,
+Volkswirtschaft/Betriebswirtschaft/Recht und Geschichte/Staatslehre
+schriftlich oder mündlich und das Schwerpunktfach schriftlich und/oder
+mündlich geprüft. 2)
+5
+Das Departement Bildung, Kultur und Sport setzt auf Antrag der Schulleitung jeweils die in den Absätzen 2–4 nicht abschliessend bestimmten
+Prüfungsfächer und -formen fest. 3)
+§ 10
+Eine allfällige vorzeitige Abschlussprüfung in einzelnen Fächern findet Vorzeitige
+jeweils im letzten Semester statt, in welchem das entsprechende Fach Prüfungen
+unterrichtet worden ist.
+§ 11
+Für den Berufsmaturitätsabschluss massgebend sind die Grundlagen- Berufsmaturitätsfächer, die Schwerpunktfächer und ein Ergänzungsfach. Ist mehr als ein fächer
+Ergänzungsfach belegt worden, zählt dasjenige mit der besten Note.
+2
+... 4)
+1
+
+§ 12
+Über das Bestehen der Berufsmaturität entscheidet bei den technischen, Entscheid
+die
+gestalterischen, naturwissenschaftlichen und gesundheitlich-sozialen über
+Berufsmaturität
+Lehrgängen das Departement Bildung, Kultur und Sport und bei den
+kaufmännischen Lehrgängen die Kreiskommission. 5)
+
+1) Fassung gemäss Verordnung vom 26. Mai 2004, in Kraft seit 1. August 2004
+
+(AGS 2004 S. 70).
+gemäss Verordnung vom 21. September 2005, in Kraft seit 1.
+November 2005 (AGS 2005 S. 480).
+3) Fassung gemäss Verordnung vom 14. November 2001, in Kraft seit 1. Januar
+2002 (AGS 2001 S. 251).
+4) Aufgehoben durch Verordnung vom 26. Mai 2004, in Kraft seit 1. August 2004
+(AGS 2004 S. 70).
+5) Fassung gemäss Verordnung vom 21. September 2005, in Kraft seit 1.
+November 2005 (AGS 2005 S. 480).
+2) Fassung
+
+5
+
+422.121
+
+Eidgenössisches
+Fähigkeitszeugnis;
+Ersatzprüfungen
+
+Verstösse gegen
+die Prüfungsordnung
+
+Anmeldung
+Wiederholungsprüfung
+
+Rechtsschutz
+
+V Berufsmaturität BMS
+
+§ 13
+1
+Wer den Berufsmaturitätsabschluss in lehrbegleitenden Berufsmittelschulen nicht bestanden hat, erhält das eidgenössische Fähigkeitszeugnis,
+sofern die Bedingungen für dessen Erwerb erfüllt sind. 1)
+2
+Sind diese nicht erfüllt, können Ersatzprüfungen für den entsprechenden
+Lehrabschluss absolviert werden. Das Departement Bildung, Kultur und
+Sport setzt die notwendigen Ersatzprüfungen fest und regelt deren Durchführung. 2)
+§ 14
+Bei nachgewiesenen unredlichen Handlungen wird die Berufsmaturitätsprüfung durch das Departement Bildung, Kultur und Sport bei den
+technischen, gestalterischen, naturwissenschaftlichen und gesundheitlichsozialen Lehrgängen beziehungsweise durch die Kreiskommission bei den
+kaufmännischen Lehrgängen für ungültig und der Berufsmaturitätsabschluss für nicht bestanden erklärt. 3)
+2
+Die Kandidatinnen und Kandidaten sind vor Beginn der Prüfung von der
+Schule auf die Folgen von unredlichen Handlungen aufmerksam zu
+machen.
+1
+
+§ 15
+Wer zur Vorbereitung der Prüfungswiederholung den ordentlichen
+Berufsmaturitätsunterricht nicht mehr besucht, hat sich bis spätestens 6
+Monate vor Prüfungsbeginn bei der Schule zur Wiederholungsprüfung
+anzumelden. Wer sich verspätet anmeldet, kann die Prüfung am darauf
+folgenden Prüfungstermin ablegen.
+§ 16 4)
+Gegen Entscheide des Departements Bildung, Kultur und Sport und der
+Kreiskommission kann innert 20 Tagen beim Regierungsrat Beschwerde
+geführt werden.
+
+1) Fassung gemäss Verordnung vom 26. Mai 2004, in Kraft seit 1. August 2004
+
+(AGS 2004 S. 70).
+2) Fassung gemäss Verordnung vom 14. November 2001, in Kraft seit 1. Januar
+
+2002 (AGS 2001 S. 251).
+gemäss Verordnung vom 21. September 2005, in Kraft seit 1.
+November 2005 (AGS 2005 S. 480).
+4) Fassung gemäss Verordnung vom 14. November 2001, in Kraft seit 1. Januar
+2002 (AGS 2001 S. 251).
+3) Fassung
+
+6
+
+V Berufsmaturität BMS
+
+422.121
+
+D. Berufsmaturitätskommission 1)
+§ 16a 2)
+1
+Der Regierungsrat wählt auf seine Amtsdauer eine Kantonale Berufs- Berufsmaturitätskommission
+maturitätskommission (KBMK) von 12 Mitgliedern. Dieser gehören an:
+a) vier Personen aus der Privatwirtschaft (Arbeitnehmer- und Arbeitgeberseite);
+b) je eine Vertreterin oder ein Vertreter der Sekundarschule, der
+Bezirksschule und der Fachhochschule;
+c) drei Vertreterinnen oder Vertreter von Schulen mit Berufsmaturitätsabteilungen;
+d) ein Mitglied des Erziehungsrates und zusätzlich
+e) eine Mitarbeiterin oder ein Mitarbeiter des Departements Bildung,
+Kultur und Sport mit beratender Stimme.
+2
+Die KBMK ist insbesondere zuständig für:
+a) die Beaufsichtigung der Aufnahme- und Abschlussprüfungen;
+b) die Sicherstellung der angemessenen Beteiligung der Fachhochschule
+an der Vorbereitung und Durchführung der Abschlussprüfungen;
+c) die Berichterstattung über die Prüfungen der Berufsmaturandinnen
+und Berufsmaturanden zu Handen des Departements Bildung, Kultur
+und Sport;
+d) die Weiterentwicklung des Berufsmaturitätsangebotes;
+e) die Förderung des Dialogs zwischen der Berufsmittelschule und den
+vorbereitenden bzw. weiterführenden Schulen sowie weiteren interessierten Kreisen.
+
+E. Übergangs- und Schlussbestimmungen 3)
+§ 17
+Die Verordnung über die kaufmännische Berufsmaturität vom 8. April Aufhebung
+bisherigen Rechts
+1998 4) ist aufgehoben.
+
+1) Fassung gemäss Verordnung vom 14. November 2001, in Kraft seit 1. Januar
+
+2002 (AGS 2001 S. 251).
+2) Eingefügt durch Verordnung vom 14. November 2001, in Kraft seit 1. Januar
+
+2002 (AGS 2001 S. 251).
+3) Eingefügt durch Verordnung vom 14. November 2001, in Kraft seit 1. Januar
+
+2002 (AGS 2001 S. 251).
+4) AGS 1998 S. 157 (SAR 422.121)
+
+7
+
+422.121
+
+V Berufsmaturität BMS
+
+Übergangsbestimmungen
+
+§ 18
+Für Schülerinnen und Schüler, welche die Ausbildung vor dem 1. Januar
+1999 begonnen haben, gelten ergänzend zum Bundesrecht die Bestimmungen des bisherigen Rechts.
+
+Publikation und
+Inkrafttreten
+
+8
+
+§ 19
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
+am 1. März 2000 in Kraft.
