@@ -4,24 +4,23 @@ sr: "0.414.994.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/424"
 title: "Accordo del 7 dicembre 2000 tra il Consiglio Federale Svizzero ed il Governo della Repubblica Italiana sul reciproco riconoscimento delle equivalenze nel settore universitario (con allegati)"
 lang: "it"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/424/20010801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-424-20010801-it-pdf-a.pdf"
+version: "2005-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/424/20051102/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-424-20051102-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Testo originale
 
-Accordo
-
 0.414.994.541
 
+Accordo
 tra il Consiglio Federale Svizzero
 ed il Governo della Repubblica Italiana
 sul reciproco riconoscimento delle equivalenze nel settore universitario
 Concluso il 7 dicembre 2000
 Entrato in vigore mediante scambio di note il 1° agosto 2001
 
-(Stato 17 settembre 2002)
+(Stato 14 febbraio 2006)
 
 Il Consiglio Federale Svizzero
 e
@@ -32,7 +31,8 @@ promuovere gli scambi nell’ambito scientifico e la collaborazione in quello un
 animati dal desiderio di facilitare agli studenti di ciascuno dei due Stati l’inizio o la
 continuazione degli studi nell’altro Stato;
 consapevoli delle affinità esistenti tra i due Stati per quanto concerne il sistema universitario e la formazione universitaria, nonché nello spirito della Convenzione del
-Consiglio d’Europa e dell’UNESCO sul riconoscimento delle qualifiche relative all’Istruzione superiore nella Regione Europea (Lisbona, 11 aprile 1997), firmata da
+Consiglio d’Europa e dell’UNESCO sul riconoscimento delle qualifiche relative
+all’Istruzione superiore nella Regione Europea (Lisbona, 11 aprile 1997), firmata da
 entrambi gli Stati,
 visti gli esiti del Gruppo Misto di Esperti di cui all’articolo 3 delle Conclusioni della
 XVIII sessione della Commissione Consultiva Culturale italo-svizzera, istituita con
@@ -44,7 +44,6 @@ nonché circa il diritto di fregiarsi di titoli accademici o comunque di grado u
 Art. 1
 Il presente Accordo si applica agli Istituti del settore universitario della Confederazione Svizzera, elencati nell’allegato A, ed alle Università, Politecnici ed Istituti
 universitari statali e alle Università non statali legalmente riconosciute della Repubblica Italiana, elencati nell’allegato B, di seguito tutte chiamate "Istituzioni universitarie".
-Per quanto riguarda le Scuole universitarie professionali svizzere si applica il disposto dell’articolo 4, 2° capoverso.
 
 RU 2002 2904
 1
@@ -56,6 +55,7 @@ RS 0.440.945.41
 
 Scuola universitaria
 
+Per quanto riguarda le Scuole universitarie professionali svizzere si applica il disposto dell’articolo 4, 2° capoverso.
 Sono ammessi al riconoscimento in base al presente Accordo esclusivamente titoli
 rilasciati dalle Istituzioni universitarie di cui al primo capoverso a seguito di corsi
 regolari ordinari previsti per la generalità degli studenti e svolti interamente presso
@@ -87,15 +87,16 @@ stesso diritto anche nell’altro Stato contraente.
 Per quanto concerne le Scuole universitarie professionali svizzere, l’immatricolazione alle Istituzioni universitarie italiane è consentita ai possessori di titoli finali
 rilasciati dalle predette Scuole, che abbiano analogo diritto di accesso alle Università
 e ai Politecnici svizzeri.
-Su domanda dello studente, un titolo conseguito in una Istituzione universitaria
-della Confederazione Svizzera, che permette l’accesso al Dottorato nella Confedera2
+2
 
-Reciproco riconoscimento delle equivalenze - Acc. con l’Italia
+Reciproco riconoscimento delle equivalenze - Acc. con l'Italia
 
 0.414.994.541
 
-zione Svizzera, viene riconosciuto per l’ammissione al concorso relativo al Dottorato di Ricerca in una Istituzione universitaria della Repubblica Italiana, alle stesse
-condizioni previste per i candidati in possesso di titolo accademico italiano.
+Su domanda dello studente, un titolo conseguito in una Istituzione universitaria della
+Confederazione Svizzera, che permette l’accesso al Dottorato nella Confederazione
+Svizzera, viene riconosciuto per l’ammissione al concorso relativo al Dottorato di
+Ricerca in una Istituzione universitaria della Repubblica Italiana, alle stesse condizioni previste per i candidati in possesso di titolo accademico italiano.
 Il titolo accademico italiano che consente l’ammissione al Dottorato di Ricerca nel
 sistema universitario italiano, viene riconosciuto, su domanda dello studente, per
 l’ammissione al Dottorato nelle Istituzioni universitarie svizzere alle stesse condizioni previste per i propri studenti.
@@ -116,13 +117,11 @@ Le due Parti favoriscono, in armonia con la rispettiva legislazione, le Convenzi
 interuniversitarie stipulate tra le Istituzioni universitarie dei due Stati per l’istituzione di corsi concordati di studio con rilascio di titoli finali validi in entrambi i
 Paesi.
 Art. 8
-Le disposizioni contenute nel presente Accordo non pregiudicano le disposizioni vigenti nei due Stati sulle competenze nell’ambito dell’istruzione universitaria.
+Le disposizioni contenute nel presente Accordo non pregiudicano le disposizioni
+vigenti nei due Stati sulle competenze nell’ambito dell’istruzione universitaria.
 Art. 9
 La corretta interpretazione ed attuazione del presente Accordo è assicurata attraverso
 consultazioni di esperti designati dalle due Parti anche nell’ambito degli attuali organi bilaterali di consultazione.
-Art. 10
-Gli allegati A e B sono parte integrante del presente Accordo. Gli eventuali aggiornamenti agli elenchi contenuti nei predetti allegati decisi dalle competenti autorità
-dei due Paesi sono notificati per le vie diplomatiche.
 
 3
 
@@ -130,6 +129,9 @@ dei due Paesi sono notificati per le vie diplomatiche.
 
 Scuola universitaria
 
+Art. 10
+Gli allegati A e B sono parte integrante del presente Accordo. Gli eventuali aggiornamenti agli elenchi contenuti nei predetti allegati decisi dalle competenti autorità
+dei due Paesi sono notificati per le vie diplomatiche.
 Art. 11
 Il presente Accordo entrerà in vigore il primo giorno del terzo mese successivo alla
 data della conferma della ricezione della seconda delle due notifiche con cui le Parti
@@ -153,11 +155,10 @@ Lorenzo Maria Ferrarin
 
 4
 
-Reciproco riconoscimento delle equivalenze - Acc. con l’Italia
+Reciproco riconoscimento delle equivalenze - Acc. con l'Italia
 
 0.414.994.541
-
-Allegato A
+Allegato A2
 
 Istituti del settore universitario
 Università
@@ -171,14 +172,16 @@ Université de Neuchâtel
 Universität St. Gallen
 Università della Svizzera italiana
 Universität Zürich
+
 Politecnici federali
 Ecole polytechnique fédérale de Lausanne
 Eidgenössische Technische Hochschule Zürich
+
 Istituti universitari
 Institut Universitaire de Hautes Etudes Internationales (IUHEI), Genève
 Institut de Hautes Etudes en Administration Publique (IDHEAP), Lausanne
 Institut Universitaire Kurt Bösch (IUKB), Sion
-Pädagogische Hochschule (PHS), St. Gallen
+
 Scuole universitarie professionali
 Scuola universitaria professionale della Svizzera italiana (SUPSI), Manno
 Haute école spécialisée de Suisse occidentale (HES-SO), Delémont
@@ -187,6 +190,13 @@ Fachhochschule Zentralschweiz (FHZ), Luzern
 Zürcher Fachhochschule (ZFH), Zürich
 Fachhochschule Nordwestschweiz, Brugg/Windisch – Aargau – Muttenz – Olten
 Berner Fachhochschule, Bern
+Kalaidos Fachhochschule, Zürich
+Pädagogische Hochschule, Bern
+Haute école pédagogique fribourgeoise
+Pädagogische Fachhochschule Graubünden
+2
+
+Nuovo testo giusta la modifica, in vigore dal 2 nov. 2005 (RU 2006 463).
 
 5
 
@@ -194,7 +204,24 @@ Berner Fachhochschule, Bern
 
 Scuola universitaria
 
+Pädagogische Hochschule Rorschach
+Pädagogische Hochschule Schaffhausen
+Pädagogische Hochschule (PHS), St. Gallen
+Pädagogische Hochschule,Thurgau
+Alta Scuola Pedagogica, Locarno
+Haute école pédagogique du Valais/Pädagogische Hochschule Wallis
+Haute école pédagogique du canton de Vaud
+Haute école pédagogique des cantons de Berne, du Jura et de Neuchâtel
+Pädagogische Hochschule Zentralschweiz
+Interkantonale Hochschule für Heilpädagogik, Zürich
+
+6
+
+Reciproco riconoscimento delle equivalenze - Acc. con l'Italia
+
+0.414.994.541
 Allegato B
+
 Università ed Istituti superiori statali
 Università degli Studi di
 Università degli Studi di
@@ -239,8 +266,6 @@ Università degli Studi di
 Università degli Studi «La Sapienza»
 Università degli Studi «Tor Vergata»
 Terza Università degli Studi di
-Istituto Universitario di Scienze Motorie
-6
 
 Ancona
 Bari
@@ -285,12 +310,10 @@ Reggio Calabria
 Roma
 Roma
 Roma
-Roma
+7
 
 0.414.994.541
-
-Reciproco riconoscimento delle equivalenze - Acc. con l’Italia
-
+Istituto Universitario di Scienze Motorie
 Università degli Studi di
 Università degli Studi di
 Università degli Studi di
@@ -308,6 +331,9 @@ Università del Piemonte orientale «Amedeo Avogadro»
 Università degli Studi di
 Università degli Studi della Tuscia
 
+Scuola universitaria
+
+Roma
 Salerno
 Sassari
 Siena
@@ -346,11 +372,13 @@ Università Vita-Salute «San Raffaele»
 Libera Università di lingue e comunicazione IULM
 Istituto Universitario S.Orsola Benincasa
 Libera Università Internazionale degli Studi Sociali
-«Guido Carli»
+«Guido Carli», Luiss
 Libera Università «Maria SS. Assunta»LUMSA
 Libera Università «Campus Biomedico»
 Libera Università degli Studi «San Pio V»
 Libera Università degli Studi di
+
+8
 
 Bari
 Bolzano
@@ -360,16 +388,8 @@ Milano
 Milano
 Milano
 Napoli
-Luiss Roma
+Roma
 Roma
 Roma
 Roma
 Urbino
-
-7
-
-0.414.994.541
-
-8
-
-Scuola universitaria

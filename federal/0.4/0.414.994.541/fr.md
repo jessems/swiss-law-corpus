@@ -4,8 +4,8 @@ sr: "0.414.994.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/424"
 title: "Accord du 7 décembre 2000 entre le Conseil fédéral suisse et le Gouvernement de la République italienne sur la reconnaissance réciproque des équivalences dans l'enseignement supérieur (avec annexes)"
 lang: "fr"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/424/20010801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-424-20010801-fr-pdf-a.pdf"
+version: "2005-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/424/20051102/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-424-20051102-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,6 +14,7 @@ Traduction1
 0.414.994.541
 
 Accord
+
 entre le Conseil fédéral suisse
 et le Gouvernement de la République italienne
 sur la reconnaissance réciproque
@@ -21,7 +22,7 @@ des équivalences dans l’enseignement supérieur
 Conclu le 7 décembre 2000
 Entré en vigueur par échange de notes le 1er août 2001
 
-(Etat le 17 septembre 2002)
+(Etat le 14 février 2006)
 
 Le Conseil fédéral suisse
 et
@@ -86,15 +87,15 @@ L’institution universitaire dans laquelle l’étudiant entend poursuivre les 
 Art. 4
 Les titres décernés par une institution universitaire qui autorisent le titulaire à poursuivre les études ou à entreprendre un autre cycle d’études sans examens supplémentaires dans les institutions universitaires de l’un des deux Etats contractants
 confèrent le même droit dans l’autre Etat.
-En ce qui concerne les Hautes Ecoles Spécialisées suisses, l’immatriculation dans
-les institutions universitaires italiennes est accordée aux porteurs de titres finals dé-
 
 2
 
-Reconnaissance réciproque des équivalences dans l'enseignement supérieur - 0.414.994.541
-Ac. avec l'Italie
+Reconnaissance réciproque des équivalences dans l'enseignement supérieur Ac. avec l'Italie
 
-cernés par ces Ecoles si lesdits titres donnent accès aux universités et aux écoles
+0.414.994.541
+
+En ce qui concerne les Hautes Ecoles Spécialisées suisses, l’immatriculation dans
+les institutions universitaires italiennes est accordée aux porteurs de titres finals décernés par ces Ecoles si lesdits titres donnent accès aux universités et aux écoles
 polytechniques suisses.
 Sur demande de l’étudiant, un titre obtenu dans une institution universitaire de la
 Confédération suisse, qui permet d’accéder au doctorat dans la Confédération suisse,
@@ -121,10 +122,6 @@ des deux Etats pour l’institution de cours d’études communs avec délivranc
 Art. 8
 Les dispositions du présent Accord n’affectent en rien les dispositions en vigueur
 dans les deux Etats sur les compétences en matière d’enseignement supérieur.
-Art. 9
-L’interprétation conforme et l’application du présent Accord sont assurées par la
-consultation d’experts désignés par les deux parties et par les organes consultatifs
-bilatéraux existants.
 
 3
 
@@ -132,6 +129,10 @@ bilatéraux existants.
 
 Haute école
 
+Art. 9
+L’interprétation conforme et l’application du présent Accord sont assurées par la
+consultation d’experts désignés par les deux parties et par les organes consultatifs
+bilatéraux existants.
 Art. 10
 Les annexes A et B font partie intégrante du présent Accord. Les éventuelles mises à
 jour des listes figurant dans lesdites annexes, décidées par les autorités compétentes
@@ -158,46 +159,71 @@ Lorenzo Maria Ferrarin
 
 4
 
-Reconnaissance réciproque des équivalences dans l'enseignement supérieur - 0.414.994.541
-Ac. avec l'Italie
+Reconnaissance réciproque des équivalences dans l'enseignement supérieur Ac. avec l'Italie
 
-Annexe A
+0.414.994.541
+
+Annexe A3
 
 Hautes Ecoles
 Universités
-Université de Bâle
-Université de Berne
+Universität Basel
+Universität Bern
 Université de Fribourg
 Université de Genève
 Université de Lausanne
-Université de Lucerne
+Universität Luzern
 Université de Neuchâtel
-Université de Saint-Gall
-Université de la Suisse italienne
-Université de Zurich
+Universität St. Gallen
+Università della Svizzera italiana
+Universität Zürich
+
 Ecoles polytechniques fédérales
 Ecole polytechnique fédérale de Lausanne
-Ecole polytechnique fédérale de Zurich
+Eidgenössische Technische Hochschule Zürich
+
 Institutions universitaires
 Institut Universitaire de Hautes Etudes Internationales (IUHEI), Genève
 Institut de Hautes Etudes en Administration Publique (IDHEAP), Lausanne
 Institut Universitaire Kurt Bösch (IUKB), Sion
-Haute Ecole Pédagogique (PHS), Saint-Gall
+
 Hautes Ecoles Spécialisées
-Haute Ecole Spécialisée de Suisse italienne (SUPSI), Manno
-Haute Ecole Spécialisée de Suisse occidentale (HES-SO), Delémont
-Haute Ecole Spécialisée de Suisse orientale (FHO), Saint-Gall
-Haute Ecole Spécialisée de Suisse centrale (FHZ), Lucerne
-Haute Ecole Spécialisée (ZFH), Zurich
-Haute Ecole Spécialisée de Suisse nord-ouest,
-Brugg/Windisch – Aargau – Muttenz – Olten
-Haute Ecole Spécialisée, Berne
+Scuola universitaria professionale della Svizzera italiana (SUPSI), Manno
+Haute école spécialisée de Suisse occidentale (HES-SO), Delémont
+Fachhochschule Ostschweiz (FHO), St. Gallen
+Fachhochschule Zentralschweiz (FHZ), Luzern
+Zürcher Fachhochschule (ZFH), Zürich
+Fachhochschule Nordwestschweiz, Brugg/Windisch – Aargau – Muttenz – Olten
+Berner Fachhochschule, Bern
+Kalaidos Fachhochschule, Zürich
+Pädagogische Hochschule, Bern
+Haute école pédagogique fribourgeoise
+Pädagogische Fachhochschule Graubünden
+3
+
+Nouvelle teneur selon la modification entrée en vigueur le 2 nov. 2005 (RO 2006 463).
 
 5
 
 0.414.994.541
+Pädagogische Hochschule Rorschach
+Pädagogische Hochschule Schaffhausen
+Pädagogische Hochschule (PHS), St. Gallen
+Pädagogische Hochschule,Thurgau
+Alta Scuola Pedagogica, Locarno
+Haute école pédagogique du Valais/Pädagogische Hochschule Wallis
+Haute école pédagogique du canton de Vaud
+Haute école pédagogique des cantons de Berne, du Jura et de Neuchâtel
+Pädagogische Hochschule Zentralschweiz
+Interkantonale Hochschule für Heilpädagogik, Zürich
+
+6
 
 Haute école
+
+Reconnaissance réciproque des équivalences dans l'enseignement supérieur Ac. avec l'Italie
+
+0.414.994.541
 
 Annexe B
 Universités et instituts universitaires d’Etat
@@ -244,8 +270,6 @@ Università degli Studi di
 Università degli Studi «La Sapienza»
 Università degli Studi «Tor Vergata»
 Terza Università degli Studi di
-Istituto Universitario di Scienze Motorie
-6
 
 Ancona
 Bari
@@ -290,11 +314,10 @@ Reggio Calabria
 Roma
 Roma
 Roma
-Roma
+7
 
-Reconnaissance réciproque des équivalences dans l'enseignement supérieur - 0.414.994.541
-Ac. avec l'Italie
-
+0.414.994.541
+Istituto Universitario di Scienze Motorie
 Università degli Studi di
 Università degli Studi di
 Università degli Studi di
@@ -312,6 +335,9 @@ Università del Piemonte orientale «Amedeo Avogadro»
 Università degli Studi di
 Università degli Studi della Tuscia
 
+Haute école
+
+Roma
 Salerno
 Sassari
 Siena
@@ -350,11 +376,13 @@ Università Vita-Salute «San Raffaele»
 Libera Università di lingue e comunicazione IULM
 Istituto Universitario S.Orsola Benincasa
 Libera Università Internazionale degli Studi Sociali
-«Guido Carli»
-Libera Università «Maria SS. Assunta»LUMSA
+«Guido Carli», Luiss
+Libera Università «Maria SS. Assunta» LUMSA
 Libera Università «Campus Biomedico»
 Libera Università degli Studi «San Pio V»
 Libera Università degli Studi di
+
+8
 
 Bari
 Bolzano
@@ -364,16 +392,8 @@ Milano
 Milano
 Milano
 Napoli
-Luiss Roma
+Roma
 Roma
 Roma
 Roma
 Urbino
-
-7
-
-0.414.994.541
-
-8
-
-Haute école
