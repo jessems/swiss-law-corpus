@@ -4,14 +4,15 @@ sr: "0.101.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807"
 title: "Protocollo n. 6 del 28 aprile 1983 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali relativo all'abolizione della pena di morte"
 lang: "it"
-version: "2002-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20020201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20020201-it-pdf-a.pdf"
+version: "2005-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20051109/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20051109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.101.06
+
 Traduzione1
 
-0.101.06
 Protocollo n. 6
 alla Convenzione per la salvaguardia dei diritti dell’uomo e
 delle libertà fondamentali relativo all’abolizione della pena
@@ -22,14 +23,14 @@ Strumenti di ratificazione depositati dalla Svizzera il 13 ottobre 1987
 Entrato in vigore per la Svizzera il 1° novembre 1987
 Emendato dal Prot. n. 11 dell’11 mag. 19943
 
-(Stato 30 aprile 2002)
+(Stato 21 febbraio 2006)
 
-Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo alla Convenzione per la salvaguardia dei Diritti dell’uomo e delle Libertà fondamentali, firmata a Roma il 4 novembre 19504 (qui di seguito denominata «la Convenzione»),
+Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo alla Convenzione per la salvaguardia dei Diritti dell’uomo e delle Libertà fondamentali,
+firmata a Roma il 4 novembre 19504 (qui di seguito denominata «la Convenzione»),
 considerando che gli sviluppi verificatisi in vari Stati membri del Consiglio
 d’Europa esprimono una tendenza generale a favore dell’abolizione della pena di
 morte:
 hanno convenuto quanto segue:
-
 Art. 1
 
 Abolizione della pena di morte
@@ -41,8 +42,8 @@ Pena di morte in tempo di guerra
 
 Uno Stato può prevedere nella sua legislazione la pena di morte per atti commessi in
 tempo di guerra o di pericolo imminente di guerra; una tale pena sarà applicata solo
-nei casi previsti dalla detta legislazione e conformemente alle sue disposizioni. Questo Stato comunicherà al Segretario Generale del Consiglio d’Europa le disposizioni
-in materia della suddetta legislazione.
+nei casi previsti dalla detta legislazione e conformemente alle sue disposizioni.
+Questo Stato comunicherà al Segretario Generale del Consiglio d’Europa le disposizioni in materia della suddetta legislazione.
 Art. 3
 
 Divieto di deroghe
@@ -52,8 +53,8 @@ dell’articolo 15 della Convenzione.
 
 RU 1987 1807; FF 1986 II 417
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 Art. 1 cpv. 1 del DF del 20 mar. 1987 (RU 1987 1806).
 3
@@ -64,7 +65,6 @@ RS 0.101
 1
 
 0.101.06
-
 Art. 4
 
 Diritti dell'uomo e libertà fondamentali
@@ -151,15 +151,18 @@ ugualmente fede, in un solo esemplare che sarà depositato negli archivi del Con
 
 Diritti dell'uomo e libertà fondamentali
 
-Campo di applicazione del protocollo il 1° febbraio 2002
+Campo d'applicazione il 9 novembre 2005
 Stati partecipanti
 
 Ratifica
 
 Albania
 Andorra
+Armenia
 Austria
+Azerbaigian*
 Belgio
+Bosnia e Erzegovina
 Bulgaria
 Cipro*
 Croazia
@@ -193,15 +196,17 @@ Jersey
 Repubblica Ceca
 Romania
 San Marino
+Serbia e Montenegro
 Slovacchia
 Slovenia
-Spagna
-Svezia
 
 21 settembre
 22 gennaio
+29 settembre
 5 gennaio
+15 aprile
 10 dicembre
+12 luglio
 29 settembre
 19 gennaio
 5 novembre
@@ -235,10 +240,9 @@ Svezia
 18 marzo
 20 giugno
 22 marzo
+3 marzo
 18 marzo
 28 giugno
-14 gennaio
-9 febbraio
 
 4
 
@@ -246,8 +250,11 @@ Entrata in vigore
 
 2000
 1996
+2003
 1984
+2002
 1998
+2002
 1999
 2000
 1997
@@ -281,94 +288,85 @@ Entrata in vigore
 1992
 1994
 1989
+2004
 1992
 1994
-1985
-1984
 
 1° ottobre
-1° febbraio
-1° marzo
-1° gennaio
-1° ottobre
-1° febbraio
-1° dicembre
-1° marzo
-1° maggio
-1° giugno
-1° marzo
-1° maggio
-1° agosto
-1° ottobre
-1° luglio
-1° giugno
-1° gennaio
-1° giugno
-1° dicembre
-1° agosto
-1° marzo
-1° maggio
-1° aprile
-1° ottobre
-1° novembre
-1° maggio
-1° maggio
-1° maggio
-1° novembre
-1° novembre
-1° giugno
-1° giugno
-1° giugno
-1° giugno
-1° gennaio
-1° luglio
-1° aprile
-1° gennaio
-1° luglio
-1° marzo
-1° marzo
-
 2000
-1996
+1° febbraio 1996
+1° ottobre
+2003
+1° marzo
 1985
+1° maggio
+2002
+1° gennaio 1999
+1° agosto
+2002
+1° ottobre
 1999
-1999
-2000
-1997
+1° febbraio 2000
+1° dicembre 1997
+1° marzo
 1985
+1° maggio
 1998
+1° giugno
 1990
+1° marzo
 1986
+1° maggio
 2000
+1° agosto
 1989
+1° ottobre
 1998
+1° luglio
 1994
+1° giugno
 1987
-1989
+1° gennaio 1989
+1° giugno
 1999
-1990
+1° dicembre 1990
+1° agosto
 1999
+1° marzo
 1985
+1° maggio
 1997
+1° aprile
 1991
+1° ottobre
 1997
-1988
+1° novembre 1988
+1° maggio
 1986
+1° maggio
 1986
+1° maggio
 1986
-2000
-1986
+1° novembre 2000
+1° novembre 1986
+1° giugno
 1999
+1° giugno
 1999
+1° giugno
 1999
+1° giugno
 1999
-1993
+1° gennaio 1993
+1° luglio
 1994
+1° aprile
 1989
-1993
+1° aprile
+2004
+1° gennaio 1993
+1° luglio
 1994
-1985
-1985
 
 0.101.06
 
@@ -378,11 +376,17 @@ Stati partecipanti
 
 Ratifica
 
+Spagna
+Svezia
 Svizzera
+Turchia
 Ucraina*
 Ungheria
 
+14 gennaio
+9 febbraio
 13 ottobre
+12 novembre
 4 aprile
 5 novembre
 
@@ -390,88 +394,33 @@ Ungheria
 
 Entrata in vigore
 
+1985
+1984
 1987
+2003
 2000
 1992
 
-1° novembre
+1° marzo
+1985
+1° marzo
+1985
+1° novembre 1987
+1° dicembre 2003
 1° maggio
-1° dicembre
-
-1987
 2000
-1992
+1° dicembre 1992
 
-Riserve e dichiarazioni vedi qui appresso
-
-Riserve e dichiarazioni
-Cipro
-In applicazione dell’articolo 2 del Protocollo, Cipro comunica che, ai sensi del Codice penale militare e del Codice di procedura penale, la pena di morte nella sua versione modificata secondo la legge n. 40 del 1964 rimane applicabile per i seguenti
-reati:
-–
-
-tradimento (art. 13);
-
-–
-
-abbandono di una carica affidata a un comandante militare (art. 14);
-
-–
-
-capitolazione sul campo da parte del comandante responsabile (art. 15a);
-
-–
-
-istigazione alla rivolta o organizzazione della stessa all’interno delle forze
-militari (art. 42 [2]);
-
-–
-
-trasmissione di informazioni coperte da segreto militare ad uno stato, una
-spia o un agente stranieri (art.70 [1]);
-
-–
-
-istigazione alla rivolta o organizzazione della stessa tra prigionieri di guerra
-(art. 95[2]).
-
-Si comunica inoltre che, ai sensi delle disposizioni della legge n. 91 (1) del 1995
-sulla modifica del Codice penale militare e del Codice di procedura penale, la pena
-capitale viene inflitta, nei limiti di applicazione prescritti dalla legge principale, solo
-nel caso in cui il reato sia stato commesso in tempo di guerra. Secondo le stesse disposizioni, la pena capitale non è la sanzione obbligatoria, bensì può essere sostituita a discrezione del tribunale con una condanna all’ergastolo o con una pena detentiva più breve.
-Germania
-La Repubblica federale di Germania dichiara che, a suo parere, il Protocollo n. 6
-non contempla nessun altro obbligo all’infuori di quello di abolire la pena di morte
-nel campo di applicazione del protocollo all’interno del rispettivo Stato e non tocca
-la legislazione nazionale non penale. La Repubblica federale di Germania ha già
-soddisfatto gli obblighi a lei derivanti dal Protocollo adottando l’articolo 102 della
-propria legge fondamentale.
-Il Protocollo n. 6 si applica anche al Land Berlino.
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francese, ed inglese, si
+possono consultare sul sito internet del Consiglio d’Europa:
+http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 5
 
 0.101.06
 
-Diritti dell'uomo e libertà fondamentali
-
-Paesi Bassi
-Il Governo del Regno dei Paesi Bassi dichiara che i disegni di legge concernente
-l’abolizione della pena di morte, così come previsto dal Diritto militare olandese e i
-regolamenti olandesi applicabili alle infrazioni commesse in tempo di guerra, sono
-pendenti davanti al Parlamento dal 1981. Si noti, tuttavia, che secondo le disposizioni della Costituzione dei Paesi Bassi, entrata in vigore il 17 febbraio 1983, non
-può essere imposta la pena capitale.
-Il protocollo è applicabile al Regno in Europa, alle Antille olandesi e ad Aruba.
-Ucraina
-In una sentenza del 29 dicembre 1999, la Corte costituzionale dell’Ucraina ha dichiarato incostituzionali le norme del codice penale ucraino che prevedono la pena
-di morte. Con la legge ucraina del 22 febbraio 2000 sull’«inserimento di modifiche
-nel Codice penale, nel Codice di procedura penale e nella legge relativa all’educazione al lavoro» il Codice penale dell’Ucraina è stato conformato alla sentenza
-emessa dalla Corte costituzionale dell’Ucraina. La pena di morte è stata sostituita
-con la condanna all’ergastolo (art. 25 del Codice penale ucraino). La legge ucraina
-sulla «ratifica del Protocollo n. 6 della Convenzione per la salvaguardia dei diritti
-dell’uomo e delle libertà fondamentali relativo all’abolizione della pena di morte,
-del 1983» prevede il mantenimento della pena capitale per reati commessi in periodo
-di guerra; ad essa vanno apportate le modifiche necessarie nella legislazione vigente.
-Dopo l’introduzione delle modifiche, l’Ucraina provvederà a trasmettere le stesse al
-Segretario generale del Consiglio d’Europa come prescritto dall’articolo 2 del Protocollo n. 6.
-
 6
+
+Diritti dell'uomo e libertà fondamentali
