@@ -4,10 +4,12 @@ sr: "0.101.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807"
 title: "Protokoll Nr. 6 vom 28. April 1983 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten über die Abschaffung der Todesstrafe"
 lang: "de"
-version: "2002-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20020201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20020201-de-pdf-a.pdf"
+version: "2005-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20051109/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20051109-de-pdf-a.pdf"
 format: "pdf"
 ---
+
+0.101.06
 
 Übersetzung1
 
@@ -15,21 +17,17 @@ Protokoll Nr. 6
 zur Konvention zum Schutz der Menschenrechte
 und Grundfreiheiten über die Abschaffung
 der Todesstrafe
-
-0.101.06
-
 Abgeschlossen in Strassburg am 28. April 1983
 Von der Bundesversammlung genehmigt am 20. März 19872
 Schweizerische Ratifikationsurkunde hinterlegt am 13. Oktober 1987
 In Kraft getreten für die Schweiz am 1. November 1987
 Geändert durch das Protokoll Nr. 11 vom 11. Mai 19943
 
-(Stand am 30. April 2002)
+(Stand am 21. Februar 2006)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll zu der am 4. November
 19504 in Rom unterzeichneten Konvention zum Schutz der Menschenrechte und
 Grundfreiheiten (im folgenden als "Konvention" bezeichnet) unterzeichnen in der Erwägung, dass die in verschiedenen Mitgliedstaaten des Europarats eingetretene Entwicklung eine allgemeine Tendenz zugunsten der Abschaffung der Todesstrafe zum Ausdruck bringt haben folgendes vereinbart:
-
 Art. 1
 
 Abschaffung der Todesstrafe
@@ -51,8 +49,7 @@ Von diesem Protokoll darf nicht nach Artikel 15 der Konvention abgewichen werden
 
 AS 1987 1807; BBl 1986 II 589
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
 2
 AS 1987 1806
 3
@@ -63,7 +60,6 @@ SR 0.101
 1
 
 0.101.06
-
 Art. 4
 
 Menschenrechte und Grundfreiheiten
@@ -80,7 +76,7 @@ Räumlicher Geltungsbereich
 (2) Jeder Staat kann jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung dieses Protokolls auf jedes weitere in der
 Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Protokoll tritt für dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf den Eingang der Erklärung
 beim Generalsekretär folgt.
-(3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in bezug auf jedes
+(3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats
 wirksam, der auf den Eingang der Notifikation beim Generalsekretär folgt.
 Art. 6
@@ -101,22 +97,25 @@ Art. 8
 
 Inkrafttreten
 
-(1) Dieses Protokoll tritt am ersten Tag des Monats in Kraft, der auf den Tag folgt,
-an dem fünf Mitgliedstaaten des Europarats nach Artikel 7 ihre Zustimmung ausgedrückt haben, durch das Protokoll gebunden zu sein.
+(1) Dieses Protokoll tritt am ersten Tag des Monats in Kraft, der auf den Tag folgt, an
+dem fünf Mitgliedstaaten des Europarats nach Artikel 7 ihre Zustimmung ausgedrückt
+haben, durch das Protokoll gebunden zu sein.
 (2) Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch das Protokoll gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der auf die Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
 Art. 9
 
 Aufgaben des Verwahrers
 
 Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates
-a)
-2
 
-jede Unterzeichnung:
+2
 
 Abschaffung der Todessstrafe - Protokoll Nr. 6
 
 0.101.06
+
+a)
+
+jede Unterzeichnung:
 
 b)
 
@@ -133,8 +132,10 @@ jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Protokoll.
 
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
-Geschehen zu Strassburg am 28. April 1983 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
-Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats beglaubigte Abschriften.
+Geschehen zu Strassburg am 28. April 1983 in englischer und französischer Sprache,
+wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv
+des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen
+Mitgliedstaaten des Europarats beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
 3
@@ -143,17 +144,22 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich des Protokolls am 1. Februar 2002
+Geltungsbereich am 9. November 2005
 Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
 Albanien
 Andorra
+Armenien
+Aserbaidschan*
 Belgien
+Bosnien und Herzegowina
 Bulgarien
-Deutschland*
 Dänemark
+Deutschland*
 Estland
 Finnland
 Frankreich
@@ -169,7 +175,7 @@ Litauen
 Luxemburg
 Malta
 Mazedonien
-Moldova
+Moldau
 Niederlande*
 Aruba
 Niederländische Antillen
@@ -181,196 +187,166 @@ Rumänien
 San Marino
 Schweden
 Schweiz
+Serbien und Montenegro
 Slowakei
 Slowenien
 Spanien
 Tschechische Republik
+Türkei
 Ukraine*
-Ungarn
-Vereinigtes Königreich
-Guernsey
-Insel Man
-Jersey
 
-21. September
+21. September 2000
 22. Januar
-10. Dezember
-29. September
+1996
+29. September 2003
+15. April
+2002
+10. Dezember 1998
+12. Juli
+2002
+29. September 1999
+1. Dezember 1983
 5. Juli
-1. Dezember
+1989
 17. April
+1998
 10. Mai
+1990
 17. Februar
+1986
 13. April
-8. September
+2000
+8. September 1998
 24. Juni
+1994
 22. Mai
-29. Dezember
-5. November
+1987
+29. Dezember 1988
+5. November 1997
 7. Mai
-15. November
+1999
+15. November 1990
 8. Juli
+1999
 19. Februar
+1985
 26. März
+1991
 10. April
-12. September
+1997
+12. September 1997
 25. April
+1986
 25. April
+1986
 25. April
+1986
 25. Oktober
+1988
 5. Januar
+1984
 30. Oktober
+2000
 2. Oktober
+1986
 20. Juni
+1994
 22. März
+1989
 9. Februar
+1984
 13. Oktober
+1987
+3. März
+2004
 18. März
+1992
 28. Juni
+1994
 14. Januar
+1985
 18. März
+1992
+12. November 2003
 4. April
-5. November
-20. Mai
-20. Mai
-20. Mai
-20. Mai
+2000
+
+01. Oktober 2000
+1. Februar
+1996
+1. Oktober 2003
+1. Mai
+2002
+1. Januar
+1999
+1. August
+2002
+1. Oktober 1999
+1. März
+1985
+1. August
+1989
+1. Mai
+1998
+1. Juni
+1990
+1. März
+1986
+01. Mai
+2000
+1. Oktober 1998
+1. Juli
+1994
+1. Juni
+1987
+1. Januar
+1989
+1. Dezember 1997
+1. Juni
+1999
+1. Dezember 1990
+1. August
+1999
+1. März
+1985
+1. April
+1991
+1. Mai
+1997
+1. Oktober 1997
+1. Mai
+1986
+1. Mai
+1986
+1. Mai
+1986
+1. November 1988
+1. März
+1985
+01. November 2000
+1. November 1986
+1. Juli
+1994
+1. April
+1989
+1. März
+1985
+1. November 1987
+1. April
+2004
+1. Januar
+1993
+1. Juli
+1994
+1. März
+1985
+1. Januar
+1993
+1. Dezember 2003
+1. Mai
+2000
 
 4
-
-In-Kraft-Treten
-
-2000
-1996
-1998
-1999
-1989
-1983
-1998
-1990
-1986
-2000
-1998
-1994
-1987
-1988
-1997
-1999
-1990
-1999
-1985
-1991
-1997
-1997
-1986
-1986
-1986
-1988
-1984
-2000
-1986
-1994
-1989
-1984
-1987
-1992
-1994
-1985
-1992
-2000
-1992
-1999
-1999
-1999
-1999
-
-01. Oktober
-1. Februar
-1. Januar
-1. Oktober
-1. August
-1. März
-1. Mai
-1. Juni
-1. März
-01. Mai
-1. Oktober
-1. Juli
-1. Juni
-1. Januar
-1. Dezember
-1. Juni
-1. Dezember
-1. August
-1. März
-1. April
-1. Mai
-1. Oktober
-1. Mai
-1. Mai
-1. Mai
-1. November
-1. März
-01. November
-1. November
-1. Juli
-1. April
-1. März
-1. November
-1. Januar
-1. Juli
-1. März
-1. Januar
-1. Mai
-1. Dezember
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-
-2000
-1996
-1999
-1999
-1989
-1985
-1998
-1990
-1986
-2000
-1998
-1994
-1987
-1989
-1997
-1999
-1990
-1999
-1985
-1991
-1997
-1997
-1986
-1986
-1986
-1988
-1985
-2000
-1986
-1994
-1989
-1985
-1987
-1993
-1994
-1985
-1993
-2000
-1992
-1999
-1999
-1999
-1999
 
 0.101.06
 
@@ -380,91 +356,51 @@ Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
+Ungarn
+Vereinigtes Königreich
+Guernsey
+Insel Man
+Jersey
 Zypern*
 
+5. November 1992
+20. Mai
+1999
+20. Mai
+1999
+20. Mai
+1999
+20. Mai
+1999
 19. Januar
+2000
+
+1. Dezember 1992
+1. Juni
+1999
+1. Juni
+1999
+1. Juni
+1999
+1. Juni
+1999
+1. Februar
+2000
 
 *
 
-In-Kraft-Treten
-
-2000
-
-1. Februar
-
-2000
-
-Vorbehalte und Erklärungen siehe hiernach.
-
-Vorbehalte und Erklärungen
-Deutschland
-Die Bundesrepublik Deutschland erklärt, dass sich nach ihrer Auffassung die Verpflichtungen aus dem Protokoll Nr. 6 in der Abschaffung der Todesstrafe im Geltungsbereich des jeweiligen Staates erschöpfen und nichtstrafrechtliche innerstaatliche Rechtsvorschriften unberührt bleiben. Die Bundesrepublik Deutschland hat ihren Verpflichtungen aus dem Protokoll bereits durch Artikel 102 Grundgesetz genügt.
-Niederlande
-Die Regierung des Königreichs der Niederlande erklärt, dass die Gesetzesentwürfe,
-die auf die Abschaffung der Todesstrafe abzielen, insoweit als diese nach wie vor
-vom niederländischen Militärrecht und den niederländischen Verordnungen, die die
-in Kriegszeiten begangenen Straftaten regeln, vorgesehen ist, seit 1981 vor dem
-Parlament hängig sind. Es ist jedoch anzumerken, dass nach den Bestimmungen der
-Verfassung der Niederlande, die am 17. Februar 1983 in Kraft getreten ist, die Todesstrafe nicht auferlegt werden kann.
-Das Protokoll gilt für das Königreich in Europa, die Niederländischen Antillen und
-Aruba.
-Ukraine
-In einem Urteil vom 29. Dezember 1999 hat das Verfassungsgericht der Ukraine die
-Bestimmungen des ukrainischen Strafgesetzbuches, welche die Todesstrafe vorsahen, für verfassungswidrig erklärt. Mit dem ukrainischen Gesetz vom 22. Februar
-2000 über «die Einführung von Änderungen des Strafgesetzbuches, der Strafprozessordnung und des Arbeitserziehungsgesetzes» ist das Strafgesetzbuch der
-Ukraine in Übereinstimmung mit obgenanntem Urteil des Verfassungsgerichts der
-Ukraine gebracht worden. Die Todesstrafe ist durch lebenslange Haftstrafe ersetzt
-worden (Art. 25 des ukrainischen Strafgesetzbuches). Das ukrainische Gesetz über
-«die Ratifizierung des Protokolls Nr. 6 zur Konvention zum Schutz der Menschenrechte und Grundfreiheiten über die Abschaffung der Todesstrafe von 1983» sieht
-die Beibehaltung der Todesstrafe für in Kriegszeiten verübte Straftaten vor; dazu
-sind die notwendigen Änderungen in der geltenden Gesetzgebung vorzunehmen.
-Sind diese Änderungen eingeführt, wird sie die Ukraine dem Generalsekretariat des
-Europarates gemäss Artikel 2 des Protokolls Nr. 6 übermitteln.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
+der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite des
+Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 5
 
 0.101.06
 
-Menschenrechte und Grundfreiheiten
-
-Zypern
-In Anwendung von Artikel 2 des Protokolls teilt Zypern mit, dass die Todesstrafe
-gemäss dem Militärstraf- und Strafprozessgesetz in seiner nach dem Gesetz Nr. 40
-von 1964 geänderten Fassung auf die folgenden Straftaten anwendbar bleibt:
-–
-
-Verrat (Art. 13);
-
-–
-
-Aufgabe eines anvertrauten Postens durch einen militärischen Befehlshaber
-(Art. 14);
-
-–
-
-Kapitulation auf dem Feld durch den befehlshabenden Verantwortlichen
-(Art. 15a);
-
-–
-
-Anstiftung oder Anführen einer Revolte innerhalb der Streitkräfte (Art. 42
-[2]);
-
-–
-
-Weitergabe eines militärischen Geheimnisses an einen fremden Staat, Spion
-oder Agenten (Art. 70 [1]);
-
-–
-
-Anstiftung oder Anführen einer Revolte unter Kriegsgefangenen (Art. 95
-[2]).
-
-Es wird weiter mitgeteilt, dass gemäss den Bestimmungen des Gesetzes Nr. 91 (1)
-von 1995 zur Änderung des Militärstrafgesetzes und des Strafprozessgesetzes, die
-Todesstrafe,wann immer sie gemäss dem Hauptgesetz anwendbar wäre, nur verhängt
-wird, wenn die Straftat in Kriegszeiten begangen worden ist. Gemäss denselben Bestimmungen ist die Todesstrafe nicht die obligatorische Sanktion, sondern kann nach
-Ermessen des Gerichts durch lebenslängliche Haft oder eine kürzere Freiheitsstrafe
-ersetzt werden.
-
 6
+
+Menschenrechte und Grundfreiheiten

@@ -4,14 +4,15 @@ sr: "0.101.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807"
 title: "Protocole n<sup>o</sup> 6 du 28 avril 1983 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales concernant l'abolition de la peine de mort"
 lang: "fr"
-version: "2002-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20020201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20020201-fr-pdf-a.pdf"
+version: "2005-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20051109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20051109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.101.06
+
 Texte original
 
-0.101.06
 Protocole no 6
 à la Convention de sauvegarde des droits de l’homme
 et des libertés fondamentales concernant
@@ -22,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 13 octobre 1987
 Entré en vigueur pour la Suisse le 1er novembre 1987
 Amendé par le Protocole n° 11 du 11 mai 19942
 
-(Etat le 30 avril 2002)
+(Etat le 21 février 2006)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole à la
 Convention de sauvegarde des droits de l’homme et des libertés fondamentales, signée à Rome le 4 novembre 19503 (ci-après dénommée «la Convention»),
@@ -30,7 +31,6 @@ Considérant que les développements intervenus dans plusieurs Etats membres du
 Conseil de l’Europe expriment une tendance générale en faveur de l’abolition de la
 peine de mort;
 Sont convenus de ce qui suit:
-
 Art. 1
 
 Abolition de la peine de mort
@@ -51,11 +51,6 @@ Interdiction de dérogations
 
 Aucune dérogation n’est autorisée aux dispositions du présent Protocole au titre de
 l’article 15 de la Convention.
-Art. 4
-
-Interdiction de réserves
-
-Aucune réserve n’est admise aux dispositions du présent Protocole en vertu de l’article 57 de la Convention.
 
 RO 1987 1807; FF 1986 II 605
 1
@@ -68,10 +63,14 @@ RS 0.101
 1
 
 0.101.06
-
-Art. 5
+Art. 4
 
 Droits de l’homme et libertés fondamentales
+
+Interdiction de réserves
+
+Aucune réserve n’est admise aux dispositions du présent Protocole en vertu de l’article 57 de la Convention.
+Art. 5
 
 Application territoriale
 
@@ -105,14 +104,18 @@ laquelle cinq Etats membres du Conseil de l’Europe auront exprimé leur consen
 2. Pour tout Etat membre qui exprimera ultérieurement son consentement à être lié
 par le Protocole, celui-ci entrera en vigueur le premier jour du mois qui suit la date
 du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
+
+2
+
+Abolition de la peine de mort – Prot. no 6
+
 Art. 9
+
+0.101.06
 
 Fonctions du dépositaire
 
 Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil:
-
-2
-
 a)
 
 toute signature;
@@ -120,10 +123,6 @@ toute signature;
 b)
 
 le dépôt de tout instrument de ratification, d’acceptation ou d’approbation;
-
-Abolition de la peine de mort – Prot. no 6
-
-0.101.06
 
 c)
 
@@ -146,7 +145,7 @@ certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application du protocole le 1er février 2002
+Champ d’application le 9 novembre 2005
 Etats parties
 
 Ratification
@@ -154,8 +153,11 @@ Ratification
 Albanie
 Allemagne*
 Andorre
+Arménie
 Autriche
+Azerbaïdjan*
 Belgique
+Bosnie et Herzégovine
 Bulgarie
 Chypre*
 Croatie
@@ -189,14 +191,16 @@ Guernesey
 Ile de Man
 Jersey
 Saint-Marin
-Slovaquie
-Slovénie
+Serbie-et-Monténégro
 
 21 septembre
 5 juillet
 22 janvier
+29 septembre
 5 janvier
+15 avril
 10 décembre
+12 juillet
 29 septembre
 19 janvier
 5 novembre
@@ -230,8 +234,7 @@ Slovénie
 20 mai
 20 mai
 22 mars
-18 mars
-28 juin
+3 mars
 
 4
 
@@ -240,8 +243,11 @@ Entrée en vigueur
 2000
 1989
 1996
+2003
 1984
+2002
 1998
+2002
 1999
 2000
 1997
@@ -275,14 +281,16 @@ Entrée en vigueur
 1999
 1999
 1989
-1992
-1994
+2004
 
 1er octobre
 1er août
 1er février
+1er octobre
 1er mars
+1er mai
 1er janvier
+1er août
 1er octobre
 1er février
 1er décembre
@@ -316,14 +324,16 @@ Entrée en vigueur
 1er juin
 1er juin
 1er avril
-1er janvier
-1er juillet
+1er avril
 
 2000
 1989
 1996
+2003
 1985
+2002
 1999
+2002
 1999
 2000
 1997
@@ -357,8 +367,9 @@ Entrée en vigueur
 1999
 1999
 1989
-1993
-1994
+2004
+
+0.101.06
 
 Abolition de la peine de mort – Prot. no 6
 
@@ -366,113 +377,61 @@ Etats parties
 
 Ratification
 
-Suisse
+Slovaquie
+Slovénie
 Suède
+Suisse
 République tchèque
+Turquie
 Ukraine*
 
-13 octobre
-9 février
 18 mars
+28 juin
+9 février
+13 octobre
+18 mars
+12 novembre
 4 avril
 
 *
 
-0.101.06
-
 Entrée en vigueur
 
-1987
-1984
 1992
+1994
+1984
+1987
+1992
+2003
 2000
 
-1er novembre
-1er mars
 1er janvier
+1er juillet
+1er mars
+1er novembre
+1er janvier
+1er décembre
 1er mai
 
-1987
-1985
 1993
+1994
+1985
+1987
+1993
+2003
 2000
 
-Réserves et déclarations, voir ci-après.
-
-Réserves et déclarations
-Allemagne
-La République fédérale d’Allemagne déclare, qu’à son avis, le protocole n° 6 ne
-contient aucune autre obligation que celle d’abolir la peine de mort dans le champ
-d’application du protocole à l’intérieur de l’Etat respectif et que la législation nationale non pénale n’en est pas affectée. La République fédérale d’Allemagne a déjà
-satisfait aux obligations qui résultent pour elle du protocole en adoptant l’article 102
-de la Loi fondamentale.
-Chypre
-Conformément à l’art. 2 du Protocole, Chypre communique que la peine de mort
-reste applicable aux infractions ci-après, telles que définies par la loi no 40 de 1964
-révisée relative au Code pénal et à la procédure pénale militaires:
-–
-
-trahison (art. 13);
-
-–
-
-abandon d’un poste confié à un commandant militaire (art. 14);
-
-–
-
-capitulation ouverte de l’officier commandant (art. 15a);
-
-–
-
-incitation à la rébellion au sein des forces armées (art. 42 [2]);
-
-–
-
-communication de secrets militaires à un Etat, un espion ou un agent
-étrangers (art. 70 [1]);
-
-–
-
-incitation à la rébellion de prisonniers de guerre (art. 95 [2]).
-
-Il est communiqué, en outre, qu’en vertu des dispositions de la loi no 91 (1) de 1995,
-portant amendement du Code pénal et de la procédure pénale militaires, la peine de
-mort n’est imposée, dans les cas prévus par la loi principale, que si l’infraction est
-commise en temps de guerre. Aux termes desdites dispositions, la peine de mort
-n’est pas obligatoire mais peut être remplacée, dans le cadre du pouvoir
-d’appréciation du tribunal, par une peine d’emprisonnement à perpétuité ou d’une
-durée plus courte.
-Pays-Bas
-Le Gouvernement du Royaume des Pays-Bas déclare que les projets de lois visant à
-l’abolition de la peine de mort, dans la mesure où celle-ci est toujours prévue par le
-Droit militaire néerlandais et les règlements néerlandais régissant les infractions
-commises en temps de guerre, sont pendants devant le Parlement depuis 1981. Il
-convient de noter, cependant, que d’après les dispositions de la Constitution des
+Réserves et déclaration.
+Les réserves et déclarations ne sont pas publiées au RO.
+Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du
+Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus
+à la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 
 5
 
 0.101.06
 
-Droits de l’homme et libertés fondamentales
-
-Pays-Bas, qui est entrée en vigueur le 17 février 1983, la peine capitale ne peut pas
-être imposée.
-Le protocole est applicable au Royaume en Europe, aux Antilles néerlandaises et à
-Aruba.
-Ukraine
-Le 29 décembre 1999, la Cour Constitutionnelle d’Ukraine a jugé que les articles du
-Code pénal ukrainien instaurant la peine de mort étaient contraires à la Constitution.
-D’après la loi ukrainienne du 22 février 2000 «Sur l’introduction d’amendements au
-Code pénal, au Code de procédure pénale et au Code relatif au travail correctionnel
-d’Ukraine», le Code pénal ukrainien a été mis en conformité avec la décision
-susmentionnée de la Cour Constitutionnelle d’Ukraine. La peine de mort a été
-remplacée par l’emprisonnement à perpétuité (art. 25 du Code pénal d’Ukraine). La
-loi ukrainienne «Sur la ratification du Protocole no 6 à la Convention de sauvegarde
-des droits de l’homme et des libertés fondamentales concernant l’abolition de la
-peine de mort, de 1983» prévoit le maintien de la peine de mort pour les actes
-commis en temps de guerre au moyen de l’introduction d’amendements appropriés à
-la législation en vigueur.
-Si ces amendements sont introduits, l’Ukraine les notifiera au Secrétaire général du
-Conseil de l’Europe conformément à l’art. 2 dudit Protocole no 6.
-
 6
+
+Droits de l’homme et libertés fondamentales
