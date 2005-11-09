@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2005-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20050708/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20050708-de-pdf-a.pdf"
+version: "2005-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20051110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20051110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 6. September 2005)
+(Stand am 14. März 2006)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass persistente organische Schadstoffe toxische Eigenschaften
@@ -2384,13 +2384,13 @@ etwaige nationale oder regionale Kontrollmassnahmen, darunter Informationen zu A
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 8. Juli 2005
+Geltungsbereich am 10. November 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -2400,6 +2400,7 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien*
+Bahamas
 Barbados
 Belarus
 Benin
@@ -2408,6 +2409,7 @@ Botsuana*
 Brasilien
 Bulgarien
 Burkina Faso
+Burundi
 Chile
 China*
 Hongkong
@@ -2433,7 +2435,6 @@ Jemen
 Jordanien
 Kanada*
 Katar
-Kenia
 
 2. Mai
 2003
@@ -2449,6 +2450,8 @@ Kenia
 2003
 20. Mai
 2004
+3. Oktober
+2005
 7. Juni
 2004 B
 3. Februar
@@ -2463,6 +2466,8 @@ Kenia
 2004
 20. Dezember 2004
 31. Dezember 2004
+2. August
+2005
 20. Januar
 2005
 13. August
@@ -2503,6 +2508,8 @@ Kenia
 2004
 18. August
 2004
+1. Januar
+2006
 5. September 2004
 17. Mai
 2004
@@ -2516,6 +2523,8 @@ Kenia
 20. März
 2005
 31. März
+2005
+31. Oktober
 2005
 20. April
 2005
@@ -2557,35 +2566,34 @@ Kenia
 23. Mai
 2001
 10. Dezember 2004 B
-24. September 2004
 
 14. Februar
-2005
 17. Mai
-2004
 17. Mai
-2004
 17. Mai
-2004
 17. Mai
-2004
 21. August
-2005
 17. Mai
-2004
 17. Mai
-2004
 17. Mai
-2004
 6. Februar
-2005
 17. Mai
-2004
 10. März
-2005
-23. Dezember 2004
 
 46
+
+2005
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2004
+2005
+2004
+2005
 
 0.814.03
 
@@ -2596,8 +2604,9 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kenia
 Kiribati
 Kongo (Kinshasa)
 Korea (Nord-)
@@ -2611,39 +2620,39 @@ Luxemburg
 Mali
 Marokko
 Marshallinseln
+Mauretanien
 Mauritius*
 Mazedonien
 Mexiko
+Mikronesien*
 Moldau*
 Monaco
 Mongolei
+Mosambik
 Myanmar
 Namibia
 Nauru
 Neuseelandb
 Niederlande
 Nigeria
+Niue
 Norwegen
 Oman
 Österreich*
 Panama
 Papua-Neuguinea
 Paraguay
+Peru
 Philippinen
 Portugal
 Ruanda
 Rumänien
 St. Kitts und Nevis
 St. Lucia
+St. Vincent und die Grenadinen
 Salomoninseln
-Samoa
-Schweden
-Schweiz
-Senegal
-Sierra Leone
-Singapur
-Slowakei*
 
+24. September 2004
 7. September 2004
 23. März
 2005 B
@@ -2667,18 +2676,24 @@ Slowakei*
 2004
 27. Januar
 2003 B
+22. Juli
+2005
 13. Juli
 2004
 27. Mai
 2004
 10. Februar
 2003
+15. Juli
+2005
 7. April
 2004
 20. Oktober
 2004
 30. April
 2004
+31. Oktober
+2005
 19. April
 2004 B
 24. Juni
@@ -2690,6 +2705,7 @@ Slowakei*
 2002
 24. Mai
 2004
+2. September 2005
 11. Juli
 2002
 19. Januar
@@ -2702,6 +2718,7 @@ Slowakei*
 2003
 1. April
 2004
+14. September 2005
 27. Februar
 2004
 15. Juli
@@ -2714,22 +2731,11 @@ Slowakei*
 2004 B
 4. Oktober
 2002 B
+15. September 2005 B
 28. Juli
 2004 B
-4. Februar
-2002
-8. Mai
-2002
-30. Juli
-2003
-8. Oktober
-2003
-26. September 2003 B
-24. Mai
-2005
-5. August
-2002
 
+23. Dezember 2004
 6. Dezember 2004
 21. Juni
 2005
@@ -2753,18 +2759,24 @@ Slowakei*
 13. September 2004
 17. Mai
 2004
+20. Oktober
+2005
 11. Oktober
 2004
 25. August
 2004
 17. Mai
 2004
+13. Oktober
+2005
 6. Juli
 2004
 18. Januar
 2005
 29. Juli
 2004
+29. Januar
+2006
 18. Juli
 2004
 22. September 2005
@@ -2775,6 +2787,7 @@ Slowakei*
 2004
 22. August
 2004
+1. Dezember 2005
 17. Mai
 2004
 19. April
@@ -2787,6 +2800,7 @@ Slowakei*
 2004
 30. Juni
 2004
+13. Dezember 2005
 27. Mai
 2004
 13. Oktober
@@ -2799,21 +2813,8 @@ Slowakei*
 2004
 17. Mai
 2004
+14. Dezember 2005
 26. Oktober
-2004
-17. Mai
-2004
-17. Mai
-2004
-17. Mai
-2004
-17. Mai
-2004
-17. Mai
-2004
-22. August
-2005
-17. Mai
 2004
 47
 
@@ -2826,11 +2827,19 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Samoa
+Schweden
+Schweiz
+Senegal
+Sierra Leone
+Singapur
+Slowakei*
 Slowenien*
 Spanien
 Südafrika
+Syrien
 Tansania
 Thailand
 Togo
@@ -2841,17 +2850,33 @@ Tunesien
 Tuvalu
 Uganda
 Uruguay
+Vanuatu*
 Venezuela*
 Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Vietnam
 Zypern
 
+4. Februar
+2002
+8. Mai
+2002
+30. Juli
+2003
+8. Oktober
+2003
+26. September 2003 B
+24. Mai
+2005
+5. August
+2002
 4. Mai
 2004
 28. Mai
 2004
 4. September 2002
+5. August
+2005
 30. April
 2004
 31. Januar
@@ -2871,6 +2896,7 @@ Zypern
 2004 B
 9. Februar
 2004
+16. September 2005
 19. April
 2005
 11. Juli
@@ -2882,12 +2908,27 @@ Zypern
 7. März
 2005 B
 
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+22. August
+2005
+17. Mai
+2004
 2. August
 2004
 26. August
 2004
 17. Mai
 2004
+3. November 2005
 29. Juli
 2004
 1. Mai
@@ -2907,6 +2948,7 @@ Zypern
 2004
 17. Mai
 2004
+15. Dezember 2005
 18. Juli
 2005
 17. Mai
@@ -2928,7 +2970,6 @@ b
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. ist nicht auf die Färöerinsel und Grönland anwendbar.
-Das Übereinkommen gilt nicht für Tokelau.
+Das Übereink. gilt nicht für Tokelau.
