@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2005-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20050708/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20050708-it-pdf-a.pdf"
+version: "2005-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20051110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20051110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003
 Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 6 settembre 2005)
+(Stato 14 marzo 2006)
 
 Le Parti alla presente Convenzione,
 riconoscendo che gli inquinanti organici persistenti possiedono proprietà tossiche,
@@ -1509,7 +1509,8 @@ Bifenili policlorurati Produzione
 Uso
 
 Nessuna
-Articoli in uso conformemente alle disposizioni della parte II del presente allegato
+Articoli in uso conformemente alle disposizioni
+della parte II del presente allegato
 
 Note:
 i)
@@ -2259,7 +2260,7 @@ gestione dei rischi.
 
 Inquinanti organici persistenti
 
-Campo d’applicazione dell'8 luglio 2005
+Campo di applicazione il 10 novembre 2005
 Stati partecipanti
 
 Ratifica
@@ -2272,14 +2273,16 @@ Armenia
 Australia*
 Austria*
 Azerbaigian
+Bahamas
 Barbados
+Belarus
 Benin
-Bielorussia
 Bolivia
 Botswana*
 Brasile
 Bulgaria
 Burkina Faso
+Burundi
 Canada*
 Ciad
 Cile
@@ -2290,7 +2293,7 @@ Cipro
 Comunità europea (CE/UE/CEE)*
 Congo (Kinshasa)
 Corea (Nord)
-Costa d’Avorio
+Côte d'Ivoire
 Danimarcaa
 Dominica
 Ecuador
@@ -2306,8 +2309,6 @@ Germania
 Ghana
 Giappone
 Gibuti
-Giordania
-Honduras
 
 4 ottobre
 10 settembre
@@ -2316,14 +2317,16 @@ Honduras
 20 maggio
 27 agosto
 13 gennaio
+3 ottobre
 7 giugno
-5 gennaio
 3 febbraio
+5 gennaio
 3 giugno
 28 ottobre
 16 giugno
 20 dicembre
 31 dicembre
+2 agosto
 23 maggio
 10 marzo
 20 gennaio
@@ -2350,8 +2353,6 @@ Honduras
 30 maggio
 30 agosto
 11 marzo
-8 novembre
-23 maggio
 
 Entrata in vigore
 
@@ -2362,14 +2363,16 @@ Entrata in vigore
 2004
 2002
 2004 A
+2005
+2004 A
 2004 A
 2004
-2004 A
 2003
 2002 A
 2004
 2004
 2004
+2005
 2001
 2004
 2005
@@ -2396,8 +2399,6 @@ Entrata in vigore
 2003
 2002 A
 2004
-2004
-2005
 
 2 gennaio
 17 maggio
@@ -2406,6 +2407,7 @@ Entrata in vigore
 18 agosto
 17 maggio
 17 maggio
+1° gennaio
 5 settembre
 17 maggio
 17 maggio
@@ -2414,6 +2416,7 @@ Entrata in vigore
 14 settembre
 20 marzo
 31 marzo
+31 ottobre
 17 maggio
 8 giugno
 20 aprile
@@ -2440,8 +2443,6 @@ Entrata in vigore
 17 maggio
 17 maggio
 9 giugno
-6 febbraio
-21 agosto
 
 2005
 2004
@@ -2450,6 +2451,7 @@ Entrata in vigore
 2004
 2004
 2004
+2006
 2004
 2004
 2004
@@ -2458,6 +2460,7 @@ Entrata in vigore
 2004
 2005
 2005
+2005
 2004
 2004
 2005
@@ -2484,8 +2487,6 @@ Entrata in vigore
 2004
 2004
 2004
-2005
-2005
 41
 
 0.814.03
@@ -2497,9 +2498,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Giordania
+Honduras
 Islanda
 Isole Cook
-Isole Salomone
+Isole Marshall
 Kenya
 Kiribati
 Lesotho
@@ -2512,16 +2515,19 @@ Lussemburgo
 Macedonia
 Mali
 Marocco
-Marshall, Isole
+Mauritania
 Maurizio*
 Messico
+Micronesia*
 Moldova*
 Monaco
 Mongolia
+Mozambico
 Myanmar
 Namibia
 Nauru
 Nigeria
+Niue
 Norvegia
 Nuova Zelandab
 Oman
@@ -2529,6 +2535,7 @@ Paesi Bassi
 Panama
 Papua Nuova Guinea
 Paraguay
+Perù
 Portogallo
 Qatar
 Regno Unito
@@ -2536,16 +2543,12 @@ Repubblica Ceca
 Romania
 Ruanda
 Saint Kitts e Nevis
-Saint Lucia
-Samoa
-Senegal
-Sierra Leone
-Singapore
-Slovacchia*
 
+8 novembre
+23 maggio
 29 maggio
 29 giugno
-28 luglio
+27 gennaio
 24 settembre
 7 settembre
 23 gennaio
@@ -2558,16 +2561,19 @@ Slovacchia*
 27 maggio
 5 settembre
 15 giugno
-27 gennaio
+22 luglio
 13 luglio
 10 febbraio
+15 luglio
 7 aprile
 20 ottobre
 30 aprile
+31 ottobre
 19 aprile
 24 giugno
 9 maggio
 24 maggio
+2 settembre
 11 luglio
 24 settembre
 19 gennaio
@@ -2575,6 +2581,7 @@ Slovacchia*
 5 marzo
 7 ottobre
 1° aprile
+14 settembre
 15 luglio
 10 dicembre
 17 gennaio
@@ -2582,20 +2589,16 @@ Slovacchia*
 28 ottobre
 5 giugno
 21 maggio
-4 ottobre
-4 febbraio
-8 ottobre
-26 settembre
-24 maggio
-5 agosto
 
 42
 
 Entrata in vigore
 
+2004
+2005
 2002
 2004 A
-2004 A
+2003 A
 2004
 2004
 2002
@@ -2608,16 +2611,19 @@ Entrata in vigore
 2004
 2003
 2004
-2003 A
+2005
 2004
 2003
+2005
 2004
 2004
 2004
+2005
 2004 A
 2005 A
 2002
 2004
+2005
 2002
 2004
 2005
@@ -2625,6 +2631,7 @@ Entrata in vigore
 2003
 2003
 2004
+2005
 2004
 2004 A
 2005
@@ -2632,16 +2639,12 @@ Entrata in vigore
 2004
 2002 A
 2004 A
-2002 A
-2002
-2003
-2003 A
-2005
-2002
 
+6 febbraio
+21 agosto
 17 maggio
 27 settembre
-26 ottobre
+17 maggio
 23 dicembre
 6 dicembre
 17 maggio
@@ -2654,16 +2657,19 @@ Entrata in vigore
 25 agosto
 17 maggio
 13 settembre
-17 maggio
+20 ottobre
 11 ottobre
 17 maggio
+13 ottobre
 6 luglio
 18 gennaio
 29 luglio
+29 gennaio
 18 luglio
 22 settembre
 17 maggio
 22 agosto
+1° dicembre
 17 maggio
 23 dicembre
 19 aprile
@@ -2671,6 +2677,7 @@ Entrata in vigore
 17 maggio
 17 maggio
 30 giugno
+13 dicembre
 13 ottobre
 10 marzo
 17 aprile
@@ -2678,13 +2685,9 @@ Entrata in vigore
 26 gennaio
 17 maggio
 19 agosto
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-22 agosto
-17 maggio
 
+2005
+2005
 2004
 2004
 2004
@@ -2700,9 +2703,14 @@ Entrata in vigore
 2004
 2004
 2004
+2005
 2004
 2004
+2005
 2004
+2005
+2004
+2006
 2004
 2005
 2004
@@ -2710,25 +2718,18 @@ Entrata in vigore
 2005
 2004
 2004
-2004
-2004
 2005
 2004
 2004
 2004
 2004
-2004
-2005
 2005
 2004
 2005
-2004
-2004
-2004
-2004
-2004
+2005
 2004
 2005
+2004
 2004
 
 0.814.03
@@ -2740,6 +2741,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Saint Lucia
+Salomone, Isole
+Saint Vincent e Grenadine
+Samoa
+Senegal
+Sierra Leone
+Singapore
+Siria
+Slovacchia*
 Slovenia*
 Spagna
 Sudafrica
@@ -2753,10 +2763,20 @@ Tunisia
 Tuvalu
 Uganda
 Uruguay
+Vanuatu*
 Venezuela*
 Vietnam
 Yemen
 
+4 ottobre
+28 luglio
+15 settembre
+4 febbraio
+8 ottobre
+26 settembre
+24 maggio
+5 agosto
+5 agosto
 4 maggio
 28 maggio
 4 settembre
@@ -2770,6 +2790,7 @@ Yemen
 19 gennaio
 20 luglio
 9 febbraio
+16 settembre
 19 aprile
 22 luglio
 9 gennaio
@@ -2781,6 +2802,15 @@ b
 
 Entrata in vigore
 
+2002 A
+2004 A
+2005 A
+2002
+2003
+2003 A
+2005
+2005
+2002
 2004
 2004
 2002
@@ -2795,9 +2825,19 @@ Entrata in vigore
 2004 A
 2004
 2005
+2005
 2002
 2004
 
+17 maggio
+26 ottobre
+14 dicembre
+17 maggio
+17 maggio
+17 maggio
+22 agosto
+3 novembre
+17 maggio
 2 agosto
 26 agosto
 17 maggio
@@ -2811,12 +2851,22 @@ Entrata in vigore
 17 maggio
 18 ottobre
 17 maggio
+15 dicembre
 18 luglio
 17 maggio
 17 maggio
 
 2004
 2004
+2005
+2004
+2004
+2004
+2005
+2005
+2004
+2004
+2004
 2004
 2004
 2004
@@ -2828,17 +2878,18 @@ Entrata in vigore
 2004
 2004
 2004
+2005
 2005
 2004
 2004
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si
-possono consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite:
+Le dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si possono
+consultare sul sito internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione trattati internazionali, 3003 Berna.
-La Conv. non s'applica alle Isole Färöer ed alla Groenlandia.
-La Conv. non s'applica a Tokelau.
+La Conv. non vale per le Isole Färoer e la Groenlandia.
+La Conv. non vale per Tokelau.
 
 43
 
