@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 17. September 1997"
 lang: "de"
-version: "2005-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20050527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20050527-de-pdf-a.pdf"
+version: "2005-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20051110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20051110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 14. Juni 2005)
+(Stand am 14. März 2006)
 
 Art. 1
 
@@ -93,7 +93,7 @@ Art. 2
 
 Verhältnis zur Änderung 1992
 
-Kein Staat oder keine Organisation der regionalen Wirschaftsintegration kann eine
+Kein Staat oder keine Organisation der regionalen Wirtschaftsintegration kann eine
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu dieser Änderung
 hinterlegen, ohne eine solche Urkunde zu der auf der vierten Tagung der Vertragsparteien am 25. November 1992 in Kopenhagen angenommenen Änderung zuvor
 hinterlegt zu haben oder gleichzeitig zu hinterlegen.
@@ -126,13 +126,13 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 27. Mai 2005
+Geltungsbereich am 10. November 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -154,10 +154,11 @@ Burkina Faso
 Burundi
 Chile
 Cook-Inseln
-Dänemark
+Dänemarka
 Deutschland
 Dschibuti
 El Salvador
+Eritrea
 Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)
@@ -165,6 +166,7 @@ Finnland
 Frankreich
 Gabun
 Georgien
+Ghana
 Grenada
 Guatemala
 Guinea-Bissau
@@ -172,11 +174,9 @@ Guyana
 Haiti
 Indien
 Iran
+Irland
 Island
 Israel
-Italien
-Jamaika
-Japan
 
 17. Juni
 2004 B
@@ -219,6 +219,8 @@ Japan
 30. Juli
 1999 B
 8. Dezember 2000 B
+5. Juli
+2005 B
 11. April
 2003 B
 
@@ -258,6 +260,8 @@ Japan
 10. November 1999
 8. März
 2001
+3. Oktober
+2005
 10. Juli
 2003
 
@@ -269,6 +273,8 @@ Japan
 4. Dezember 2000 B
 12. Juli
 2000 B
+8. August
+2005 B
 20. Mai
 1999 B
 21. Januar
@@ -282,15 +288,12 @@ Japan
 2003 B
 17. Oktober
 2001
+6. Oktober
+2005
 8. Februar
 2000
 28. Mai
 2003
-1. Mai
-2001
-24. September 2003 B
-30. August
-2002
 
 15. Februar
 2001
@@ -301,6 +304,7 @@ Japan
 2001
 10. Oktober
 2000
+6. November 2005
 10. November 1999
 21. April
 2002
@@ -313,14 +317,12 @@ Japan
 2003
 15. Januar
 2002
+4. Januar
+2006
 8. Mai
 2000
 26. August
 2003
-30. Juli
-2001
-23. Dezember 2003
-28. November 2002
 
 4
 
@@ -333,8 +335,11 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Italien
+Jamaika
+Japan
 Jemen
 Jordanien
 Kanada
@@ -349,6 +354,7 @@ Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
+Kuba
 Kuwait
 Lettland
 Libanon
@@ -362,6 +368,7 @@ Malediven
 Mali
 Malta
 Marshallinseln
+Mauretanien
 Mauritius
 Mazedonien
 Mikronesien
@@ -375,12 +382,12 @@ Niederlande
 Niger
 Nigeria
 Niue
-Norwegen
-Oman
-Österreich
-Palau
-Panama
 
+1. Mai
+2001
+24. September 2003 B
+30. August
+2002
 23. April
 2001 B
 3. Februar
@@ -406,6 +413,7 @@ Panama
 19. August
 1998
 8. September 2000
+12. September 2005
 13. Juni
 2003 B
 14. Juni
@@ -428,6 +436,8 @@ Panama
 22. Dezember 2003
 27. Januar
 2003 B
+22. Juli
+2005
 24. März
 2003
 31. August
@@ -450,16 +460,11 @@ Panama
 1999
 27. September 2001
 22. Dezember 2003 B
-30. Dezember 1998
-19. Januar
-2005
-7. August
-2000
-29. Mai
-2001 B
-5. März
-1999
 
+30. Juli
+2001
+23. Dezember 2003
+28. November 2002
 22. Juli
 2001
 10. November 1999
@@ -482,6 +487,7 @@ Panama
 2002
 10. November 1999
 7. Dezember 2000
+11. Dezember 2005
 11. September 2003
 12. September 2002
 29. Oktober
@@ -504,6 +510,8 @@ Panama
 2004
 27. April
 2003
+20. Oktober
+2005
 22. Juni
 2003
 29. November 1999
@@ -525,13 +533,6 @@ Panama
 26. Dezember 2001
 21. März
 2004
-10. November 1999
-19. April
-2005
-5. November 2000
-27. August
-2001
-10. November 1999
 5
 
 0.814.021.3
@@ -543,8 +544,14 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Norwegen
+Oman
+Österreich
+Pakistan
+Palau
+Panama
 Paraguay
 Polen
 Portugal
@@ -567,8 +574,8 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
-Sudan
 Südafrika
+Sudan
 Syrien
 Tansania
 Thailand
@@ -578,16 +585,23 @@ Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
-Tuvalu
 Türkei
+Tuvalu
 Uganda
 Ungarn
 Uruguay
 Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich
 
+30. Dezember 1998
+19. Januar
+2005
+7. August
+2000
+2. September 2005
+29. Mai
+2001 B
+5. März
+1999
 27. April
 2001
 6. Dezember 1999
@@ -627,9 +641,9 @@ Vereinigtes Königreich
 1999
 20. August
 1999 B
+11. November 2004 B
 18. Mai
 2004 B
-11. November 2004 B
 30. November 1999 B
 6. Dezember 2002
 23. Juni
@@ -643,10 +657,10 @@ Vereinigtes Königreich
 5. November 1999
 19. Oktober
 1999
-31. August
-2000
 24. Oktober
 2003
+31. August
+2000
 23. November 1999 B
 26. Juli
 1999
@@ -654,13 +668,15 @@ Vereinigtes Königreich
 2000 B
 13. Mai
 2002
-16. Februar
-2005 B
-1. Oktober
-2003
-12. Oktober
-2001
 
+10. November 1999
+19. April
+2005
+5. November 2000
+1. Dezember 2005
+27. August
+2001
+10. November 1999
 26. Juli
 2001
 5. März
@@ -694,10 +710,10 @@ Vereinigtes Königreich
 2001
 10. November 1999
 18. November 1999
-16. August
-2004
 9. Februar
 2005
+16. August
+2004
 28. Februar
 2000
 6. März
@@ -714,20 +730,15 @@ Vereinigtes Königreich
 2000
 17. Januar
 2000
-29. November 2000
 24. Januar
 2004
+29. November 2000
 21. Februar
 2000
 10. November 1999
 16. Mai
 2000
 11. August
-2002
-17. Mai
-2005
-30. Dezember 2003
-10. Januar
 2002
 
 6
@@ -741,20 +752,37 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
 Vietnam
 Zypern
 
+16. Februar
+2005 B
+1. Oktober
+2003
+12. Oktober
+2001
 3. Dezember 2004
 2. Juni
 2003
 
-3. März
-31. August
-
+17. Mai
 2005
+30. Dezember 2003
+10. Januar
+2002
+3. März
+2005
+31. August
 2003
+
+a
+
+Die Änd. gilt nicht für die Färöer.
 
 7
 

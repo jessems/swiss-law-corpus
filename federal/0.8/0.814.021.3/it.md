@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 17 settembre 1997"
 lang: "it"
-version: "2005-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20050527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20050527-it-pdf-a.pdf"
+version: "2005-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20051110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20051110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 6 giugno 20022
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 14 giugno 2005)
+(Stato 14 marzo 2006)
 
 Art. 1
 
@@ -63,11 +63,11 @@ Protezione dell’equilibrio ecologico
 Controllo del commercio con le Parti
 
 Al Protocollo va aggiunto il seguente articolo 4A:
-1. Qualora, dopo la data di dismissione ad essa applicabile per una sostanza
-controllata, una Parte, nonostante abbia adottato tutte le misure possibili per ottemperare agli obblighi di cui al Protocollo, non sia in grado di sospendere la produzione
-di quella sostanza per consumo interno, diverso dagli usi che le Parti hanno
-convenuto essere usi di primaria importanza, vieterà l’esportazione di quantità usate,
-riciclate e recuperate di quella sostanza, per scopi diversi dalla distruzione.
+1. Qualora, dopo la data di dismissione ad essa applicabile per una sostanza controllata, una Parte, nonostante abbia adottato tutte le misure possibili per ottemperare
+agli obblighi di cui al Protocollo, non sia in grado di sospendere la produzione di
+quella sostanza per consumo interno, diverso dagli usi che le Parti hanno convenuto
+essere usi di primaria importanza, vieterà l’esportazione di quantità usate, riciclate e
+recuperate di quella sostanza, per scopi diversi dalla distruzione.
 2. Il paragrafo 1 del presente articolo si applica senza pregiudicare il contenuto
 dell’articolo 11 della Convenzione e la procedura di non ottemperanza messa a punto
 ai sensi dell’articolo 8 del Protocollo.
@@ -109,13 +109,12 @@ sono Parti contraenti al Protocollo di Montreal sulle sostanze che riducono lo s
 2
 
 Sostanze che impoveriscono lo strato d’ozono –
-Emendamento al Protocollo di Montreal del 17 settembre 1997
+Emendamento al Prot. di Montreal del 17 set. 1997
 
 0.814.021.3
 
 ozono. Se per tale data questa condizione non è soddisfatta, l’emendamento entra in
-vigore il novantanovesimo giorno successivo a quello in cui la condizione è
-soddisfatta.
+vigore il novantanovesimo giorno successivo a quello in cui la condizione è soddisfatta.
 2. Ai fini del paragrafo 1, gli strumenti depositati dalle organizzazioni regionali di
 integrazione economica non sono aggiunti al computo di quelli depositati dagli Stati
 membri di tale organizzazione.
@@ -131,7 +130,7 @@ approvazione.
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 27 maggio 2005
+Campo d'applicazione il 10 novembre 2005
 Stati partecipanti
 
 Ratifica
@@ -162,22 +161,24 @@ Cile
 Cipro
 Colombia
 Comore
-Comunità europea
-(CE/ UE/CEE)
+Comunità europea (CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Croazia
-Danimarca
+Cuba
+Danimarcaa
 Egitto
 El Salvador
 Emirati Arabi Uniti
+Eritrea
 Estonia
 Finlandia
 Francia
 Gabon
 Georgia
+Germania
 
 17 giugno
 10 febbraio
@@ -204,6 +205,28 @@ Georgia
 2 giugno
 16 giugno
 2 dicembre
+17 novembre
+19 ottobre
+23 marzo
+13 dicembre
+19 agosto
+8 settembre
+12 settembre
+24 settembre
+20 luglio
+8 dicembre
+16 febbraio
+5 luglio
+11 aprile
+18 giugno
+25 luglio
+4 dicembre
+12 luglio
+5 gennaio
+
+4
+
+Entrata in vigore
 
 2004 A
 2000
@@ -230,6 +253,24 @@ Georgia
 2003
 2003 A
 2002 A
+2000
+2001 A
+2005 A
+2001 A
+1998
+2000
+2005
+2003
+2000
+2000 A
+2005 A
+2005 A
+2003 A
+2001
+2003
+2000 A
+2000 A
+1999
 
 15 settembre
 10 maggio
@@ -256,110 +297,80 @@ Georgia
 31 agosto
 14 settembre
 2 marzo
-
-2004
-2000
-2001
-1999
-2000
-2000
-2005
-2001
-2001
-2003
-2004
-2004
-1999
-2003
-2004
-2000
-2003
-2002
-1999
-2001
-2001
-1999
-2003
-2003
-2003
-
-17 novembre
-19 ottobre
-23 marzo
-13 dicembre
-19 agosto
-8 settembre
-24 settembre
-20 luglio
-8 dicembre
-16 febbraio
-11 aprile
-18 giugno
-25 luglio
-4 dicembre
-12 luglio
-
-2000
-2001 A
-2005 A
-2001 A
-1998
-2000
-2003
-2000
-2000 A
-2005 A
-2003 A
-2001
-2003
-2000 A
-2000 A
-
 15 febbraio
 17 gennaio
 21 giugno
 13 marzo
 10 novembre
 7 dicembre
+11 dicembre
 23 dicembre
 18 ottobre
 8 marzo
 17 maggio
+3 ottobre
 10 luglio
 16 settembre
 23 ottobre
 4 marzo
 10 ottobre
+10 novembre
 
+2004
+2000
+2001
+1999
+2000
+2000
+2005
+2001
+2001
+2003
+2004
+2004
+1999
+2003
+2004
+2000
+2003
+2002
+1999
+2001
+2001
+1999
+2003
+2003
+2003
 2001
 2002
 2005
 2002
 1999
 2000
+2005
 2003
 2000
 2001
+2005
 2005
 2003
 2001
 2003
 2001
 2000
+1999
 
-4
-
-Entrata in vigore
+0.814.021.3
 
 Sostanze che impoveriscono lo strato d’ozono –
-Emendamento al Protocollo di Montreal del 17 settembre 1997
+Emendamento al Prot. di Montreal del 17 set. 1997
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Germania
+Ghana
 Giamaica
 Giappone
 Gibuti
@@ -371,6 +382,7 @@ Guyana
 Haiti
 India
 Iran
+Irlanda
 Islanda
 Isole Cook
 Isole Marshall
@@ -392,6 +404,7 @@ Malaysia
 Maldive
 Mali
 Malta
+Mauritania
 Maurizio
 Micronesia
 Moldova
@@ -401,9 +414,8 @@ Nauru
 Niger
 Nigeria
 Niue
-Norvegia
 
-5 gennaio
+8 agosto
 24 settembre
 30 agosto
 30 luglio
@@ -415,6 +427,7 @@ Norvegia
 29 marzo
 3 marzo
 17 ottobre
+6 ottobre
 8 febbraio
 22 dicembre
 27 gennaio
@@ -436,6 +449,7 @@ Norvegia
 27 settembre
 7 marzo
 22 dicembre
+22 luglio
 24 marzo
 27 novembre
 24 maggio
@@ -445,13 +459,10 @@ Norvegia
 8 ottobre
 27 settembre
 22 dicembre
-30 dicembre
-
-0.814.021.3
 
 Entrata in vigore
 
-1999
+2005 A
 2003 A
 2002
 1999 A
@@ -463,6 +474,7 @@ Entrata in vigore
 2000 A
 2003 A
 2001
+2005
 2000
 2003 A
 2003 A
@@ -484,6 +496,7 @@ Entrata in vigore
 2001
 2003
 2003
+2005
 2003
 2001 A
 2005 A
@@ -493,9 +506,8 @@ Entrata in vigore
 1999
 2001
 2003 A
-1998
 
-10 novembre
+6 novembre
 23 dicembre
 28 novembre
 10 novembre
@@ -507,6 +519,7 @@ Entrata in vigore
 27 giugno
 1° giugno
 15 gennaio
+4 gennaio
 8 maggio
 23 marzo
 27 aprile
@@ -528,6 +541,7 @@ Entrata in vigore
 26 dicembre
 5 giugno
 21 marzo
+20 ottobre
 22 giugno
 25 febbraio
 22 agosto
@@ -537,9 +551,8 @@ Entrata in vigore
 6 gennaio
 26 dicembre
 21 marzo
-10 novembre
 
-1999
+2005
 2003
 2002
 1999
@@ -551,6 +564,7 @@ Entrata in vigore
 2000
 2003
 2002
+2006
 2000
 2004
 2003
@@ -572,6 +586,7 @@ Entrata in vigore
 2001
 2003
 2004
+2005
 2003
 2002
 2005
@@ -581,8 +596,6 @@ Entrata in vigore
 2000
 2001
 2004
-1999
-
 5
 
 0.814.021.3
@@ -594,10 +607,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Norvegia
 Nuova Zelanda
 Tokelau
 Oman
 Paesi Bassi
+Pakistan
 Palau
 Panama
 Paraguay
@@ -637,12 +652,13 @@ Tunisia
 Turchia
 Tuvalu
 Uganda
-Ungheria
 
+30 dicembre
 3 giugno
 3 giugno
 19 gennaio
 21 febbraio
+2 settembre
 29 maggio
 5 marzo
 27 aprile
@@ -682,16 +698,17 @@ Ungheria
 24 ottobre
 31 agosto
 23 novembre
-26 luglio
 
 6
 
 Entrata in vigore
 
+1998
 1999
 1999
 2005
 2000
+2005
 2001 A
 1999
 2001
@@ -731,12 +748,13 @@ Entrata in vigore
 2003
 2000
 1999 A
-1999
 
+10 novembre
 10 novembre
 10 novembre
 19 aprile
 21 maggio
+1° dicembre
 27 agosto
 10 novembre
 26 luglio
@@ -776,12 +794,13 @@ Entrata in vigore
 24 gennaio
 29 novembre
 21 febbraio
-10 novembre
 
 1999
 1999
+1999
 2005
 2000
+2005
 2001
 1999
 2001
@@ -821,44 +840,52 @@ Entrata in vigore
 2004
 2000
 2000
-1999
 
 0.814.021.3
 
 Sostanze che impoveriscono lo strato d’ozono –
-Emendamento al Protocollo di Montreal del 17 settembre 1997
+Emendamento al Prot. di Montreal del 17 set. 1997
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Ungheria
 Uruguay
 Venezuela
 Vietnam
 Yemen
 
+26 luglio
 16 febbraio
 13 maggio
 3 dicembre
 23 aprile
 
+a
+
 Entrata in vigore
 
+1999
 2000 A
 2002
 2004
 2001 A
 
+10 novembre
 16 maggio
 11 agosto
 3 marzo
 22 luglio
 
+1999
 2000
 2002
 2005
 2001
+
+L'emendamento non vale per le Isole Färöer.
 
 7
 
