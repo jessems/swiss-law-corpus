@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2005-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20050708/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20050708-fr-pdf-a.pdf"
+version: "2005-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20051110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20051110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 30 juillet 2003
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 6 septembre 2005)
+(Etat le 14 mars 2006)
 
 Les Parties à la présente Convention,
 reconnaissant que les polluants organiques persistants possèdent des propriétés toxiques, résistent à la dégradation, s’accumulent dans les organismes vivants et sont
@@ -102,8 +102,7 @@ Polluants organiques persistants
 0.814.03
 
 reconnaissant qu’il importe de mettre au point et d’utiliser des procédés et des substances chimiques de remplacement qui soient écologiquement rationnels,
-résolues à protéger la santé humaine et l’environnement contre les incidences
-néfastes des polluants organiques persistants,
+résolues à protéger la santé humaine et l’environnement contre les incidences néfastes des polluants organiques persistants,
 sont convenues de ce qui suit:
 Art. 1
 
@@ -119,8 +118,7 @@ Aux fins de la présente Convention:
 a.
 
 «Partie» s’entend d’un Etat ou d’une organisation régionale d’intégration
-économique ayant consenti à être lié par la présente Convention, et pour
-lequel la Convention est en vigueur;
+économique ayant consenti à être lié par la présente Convention, et pour lequel la Convention est en vigueur;
 
 b.
 
@@ -167,8 +165,7 @@ Protection de l'équilibre écologique
 
 a.
 
-que toute substance chimique inscrite à l’annexe A ou à l’annexe B est
-importée uniquement:
+que toute substance chimique inscrite à l’annexe A ou à l’annexe B est importée uniquement:
 i) en vue d’une élimination écologiquement rationnelle telle que prévue à
 l’al. d) du par. 1 de l’art. 6; ou
 ii) en vue d’une utilisation ou dans un but autorisés pour cette Partie en
@@ -178,23 +175,20 @@ b.
 
 que toute substance chimique inscrite à l’annexe A bénéficiant d’une dérogation spécifique concernant la production ou l’utilisation, ou toute substance chimique inscrite à l’annexe B bénéficiant d’une dérogation spécifique
 ou dans un but acceptable concernant la production ou l’utilisation, compte
-tenu de toutes dispositions pertinentes des instruments internationaux en
-vigueur sur le consentement préalable en connaissance de cause, est exportée
+tenu de toutes dispositions pertinentes des instruments internationaux en vigueur sur le consentement préalable en connaissance de cause, est exportée
 uniquement:
 i) en vue d’une élimination écologiquement rationnelle telle que prévue à
 l’al. d) du par. 1 de l’art. 6;
 ii) vers une Partie qui est autorisée à utiliser cette substance chimique en
 vertu de l’annexe A ou de l’annexe B; ou
-iii) vers un Etat non Partie à la présente Convention, sur certification
-annuelle à la Partie exportatrice. Cette certification doit préciser l’utilisation prévue de la substance chimique et comprendre une déclaration à
+iii) vers un Etat non Partie à la présente Convention, sur certification annuelle à la Partie exportatrice. Cette certification doit préciser l’utilisation prévue de la substance chimique et comprendre une déclaration à
 l’effet que l’Etat d’importation s’engage, s’agissant de cette substance
 chimique, à:
 a. protéger la santé humaine et l’environnement en prenant les mesures nécessaires pour réduire au minimum ou prévenir les rejets,
 b. respecter les dispositions du par. 1 de l’art. 6,
 c. respecter, le cas échéant, les dispositions du par. 2 de la Partie II
 de l’annexe B;
-les pièces justificatives voulues, telles que législation, instruments
-réglementaires, directives administratives ou principes directeurs, sont
+les pièces justificatives voulues, telles que législation, instruments réglementaires, directives administratives ou principes directeurs, sont
 jointes à la certification. La Partie exportatrice transmet la certification
 au Secrétariat dans les soixante jours de sa réception;
 
@@ -318,8 +312,7 @@ a.
 sous-régional, et l’appliquer ensuite dans le cadre du plan de mise en œuvre
 visé à l’art. 7, afin d’identifier, de caractériser et de gérer les rejets de substances chimiques inscrites à l’annexe C et de faciliter l’application des al. b)
 à e). Ce plan d’action doit comporter les éléments suivants:
-i) une évaluation des rejets actuels et projetés, et notamment l’établissement et la tenue à jour d’inventaires des sources et d’estimations des
-rejets, compte tenu des catégories de sources énumérées à l’annexe C;
+i) une évaluation des rejets actuels et projetés, et notamment l’établissement et la tenue à jour d’inventaires des sources et d’estimations des rejets, compte tenu des catégories de sources énumérées à l’annexe C;
 ii) une évaluation de l’efficacité des législations et politiques appliquées
 par la Partie pour gérer ces rejets;
 iii) des stratégies visant à assurer le respect des obligations au titre du présent paragraphe, compte tenu des évaluations prévues aux points i) et
@@ -347,17 +340,15 @@ c.
 encourager la mise au point et, si elle le juge approprié, exiger l’utilisation
 de matériels, produits et procédés modifiés ou de remplacement pour prévenir la formation et le rejet des substances chimiques inscrites à l’Annexe C,
 en tenant compte des directives générales sur les mesures de prévention et de
-réduction des rejets qui figurent à l’annexe C ainsi que des directives qui
-seront adoptées par décision de la Conférence des Parties;
+réduction des rejets qui figurent à l’annexe C ainsi que des directives qui seront adoptées par décision de la Conférence des Parties;
 
 d.
 
 encourager et, conformément au calendrier de mise en œuvre de son plan
 d’action, exiger le recours aux meilleures techniques disponibles pour les
-sources nouvelles à l’intérieur des catégories de sources qu’une Partie a
-recensées comme justifiant ce traitement dans le cadre de son plan d’action,
-en se concentrant initialement sur les catégories de sources énumérées dans
-la partie II de l’annexe C. En tout état de cause, l’utilisation des meilleures
+sources nouvelles à l’intérieur des catégories de sources qu’une Partie a recensées comme justifiant ce traitement dans le cadre de son plan d’action, en
+se concentrant initialement sur les catégories de sources énumérées dans la
+partie II de l’annexe C. En tout état de cause, l’utilisation des meilleures
 techniques disponibles pour les sources nouvelles à l’intérieur des catégories
 énumérées dans la partie II de ladite annexe sera introduite aussitôt que possible et au plus tard quatre ans après l’entrée en vigueur de la présente Convention pour cette Partie. Pour les catégories ainsi recensées, les Parties encourageront le recours aux meilleures pratiques environnementales. Pour
 l’application des meilleures techniques disponibles et des meilleures pratiques environnementales, les Parties devraient tenir compte des directives
@@ -375,16 +366,14 @@ ii) pour les sources nouvelles, à l’intérieur de catégories de sources tell
 que celles énumérées à la partie III de l’annexe C pour lesquelles cette
 Partie ne l’a pas fait en vertu de l’al. d).
 Dans l’application des meilleures techniques disponibles et des meilleures
-pratiques environnementales, les Parties devraient tenir compte des directives générales sur les mesures de prévention et de réduction des rejets
-7
+pratiques environnementales, les Parties devraient tenir compte des directives générales sur les mesures de prévention et de réduction des rejets figu7
 
 0.814.03
 
 Protection de l'équilibre écologique
 
-figurant à l’annexe C ainsi que des directives sur les meilleures techniques
-disponibles et les meilleures pratiques environnementales qui seront
-adoptées par décision de la Conférence des Parties;
+rant à l’annexe C ainsi que des directives sur les meilleures techniques disponibles et les meilleures pratiques environnementales qui seront adoptées
+par décision de la Conférence des Parties;
 f.
 
 aux fins du présent paragraphe et de l’annexe C:
@@ -393,16 +382,14 @@ d’exploitation, démontrant l’aptitude pratique de techniques particulières
 prévenir et, lorsque cela s’avère impossible, à réduire de manière générale les rejets des substances chimiques énumérées à la partie I de
 l’annexe C et leur impact sur l’environnement dans son ensemble. A cet
 égard,
-ii) par «techniques», on entend aussi bien la technologie utilisée que la
-façon dont l’installation est conçue, construite, entretenue, exploitée et
+ii) par «techniques», on entend aussi bien la technologie utilisée que la façon dont l’installation est conçue, construite, entretenue, exploitée et
 mise hors service,
 iii) par techniques «disponibles», on entend les techniques auxquelles
 l’exploitant peut avoir accès et qui sont mises au point sur une échelle
 permettant de les appliquer dans le secteur industriel concerné, dans des
 conditions économiquement et techniquement viables, compte tenu des
 coûts et des avantages,
-iv) par «meilleures», on entend les techniques les plus efficaces pour
-atteindre un niveau général élevé de protection de l’environnement dans
+iv) par «meilleures», on entend les techniques les plus efficaces pour atteindre un niveau général élevé de protection de l’environnement dans
 son ensemble,
 v) par «meilleures pratiques environnementales», on entend l’application
 de la combinaison la plus appropriée de stratégies et mesures de réglementation environnementale,
@@ -468,8 +455,7 @@ i) sont manipulés, recueillis, transportés et emmagasinés d’une manière
 écologiquement rationnelle;
 ii) sont éliminés de manière à ce que les polluants organiques persistants
 qu’ils contiennent soient détruits ou irréversiblement transformés, de
-telle sorte qu’ils ne présentent plus les caractéristiques de polluants
-organiques persistants, ou autrement éliminés d’une manière écologiquement rationnelle lorsque la destruction ou la transformation irréversible ne constitue pas l’option préférable du point de vue écologique ou
+telle sorte qu’ils ne présentent plus les caractéristiques de polluants organiques persistants, ou autrement éliminés d’une manière écologiquement rationnelle lorsque la destruction ou la transformation irréversible ne constitue pas l’option préférable du point de vue écologique ou
 la teneur en polluants organiques persistants est faible, compte tenu des
 règles, normes et directives internationales, y compris celles qui pourraient être élaborées conformément au par. 2, et des régimes régionaux
 et mondiaux pertinents régissant la gestion des déchets dangereux;
@@ -481,8 +467,7 @@ compte des règles, normes et directives internationales pertinentes;
 e.
 
 s’efforce d’élaborer des stratégies appropriées pour identifier les sites contaminés par des substances chimiques inscrites à l’annexe A, B ou C; si la
-décontamination de ces sites est entreprise, elle doit être effectuée de
-manière écologiquement rationnelle.
+décontamination de ces sites est entreprise, elle doit être effectuée de manière écologiquement rationnelle.
 
 2 La Conférence des Parties coopère étroitement avec les organes appropriés de la
 
@@ -505,8 +490,7 @@ déterminer les méthodes dont ils considèrent qu’elles constituent l’élim
 
 c.
 
-s’employer à établir, le cas échéant, les niveaux de concentration des substances chimiques inscrites aux annexes A, B et C afin de définir la faible
-teneur en polluants organiques persistants mentionnée au point ii) de l’al. d)
+s’employer à établir, le cas échéant, les niveaux de concentration des substances chimiques inscrites aux annexes A, B et C afin de définir la faible teneur en polluants organiques persistants mentionnée au point ii) de l’al. d)
 du par. 1.
 
 Art. 7
@@ -521,9 +505,8 @@ a.
 
 b.
 
-transmet son plan de mise en œuvre à la Conférence des Parties dans un
-délai de deux ans à compter de la date d’entrée en vigueur de la Convention
-à son égard;
+transmet son plan de mise en œuvre à la Conférence des Parties dans un délai de deux ans à compter de la date d’entrée en vigueur de la Convention à
+son égard;
 
 c.
 
@@ -592,19 +575,17 @@ que la Conférence des Parties a décidé de donner suite à la proposition, le 
 procède à un nouvel examen de la proposition, en tenant compte de toute information supplémentaire pertinente qui a été reçue, et établit un projet de descriptif des
 risques conformément à l’annexe E. Il communique ce projet, par l’intermédiaire du
 Secrétariat, à toutes les Parties et aux observateurs, recueille leurs observations techniques et, compte tenu de ces observations, complète le descriptif des risques.
-7 Si, sur la base du descriptif des risques établi conformément à l’annexe E, le
+7 Si, sur la base du descriptif des risques établi conformément à l’annexe E, le Comi-
 
-Comité décide:
+té décide:
 a.
 
 que la substance chimique est susceptible, du fait de sa propagation à longue
 distance dans l’environnement, d’avoir des effets nocifs importants sur la
-santé humaine et/ou l’environnement justifiant l’adoption de mesures au
-niveau mondial, il est donné suite à la proposition. L’absence de certitude
-scientifique absolue n’empêche pas de donner suite à la proposition. Le
-Comité, par l’intermédiaire du Secrétariat, demande à toutes les Parties et
-aux observateurs de fournir des informations se rapportant aux considérations énoncées à l’annexe F. Il établit alors une évaluation de la gestion des
-risques qui comprend une analyse des éventuelles mesures de réglementation
+santé humaine et/ou l’environnement justifiant l’adoption de mesures au niveau mondial, il est donné suite à la proposition. L’absence de certitude
+scientifique absolue n’empêche pas de donner suite à la proposition. Le Comité, par l’intermédiaire du Secrétariat, demande à toutes les Parties et aux
+observateurs de fournir des informations se rapportant aux considérations
+énoncées à l’annexe F. Il établit alors une évaluation de la gestion des risques qui comprend une analyse des éventuelles mesures de réglementation
 de la substance chimique, conformément à ladite annexe;
 
 b.
@@ -644,8 +625,7 @@ Echange d’informations
 
 a
 
-à la réduction ou à l’élimination de la production, de l’utilisation et des
-rejets de polluants organiques persistants;
+à la réduction ou à l’élimination de la production, de l’utilisation et des rejets de polluants organiques persistants;
 
 b.
 
@@ -782,10 +762,8 @@ de la nécessité de réduire le plus possible les doubles emplois;
 
 b.
 
-appuient les activités nationales et internationales visant à renforcer les
-capacités nationales de recherche scientifique et technique, en particulier
-dans les pays en développement et les pays à économie en transition, et à
-favoriser l’accès aux données et analyses et leur échange;
+appuient les activités nationales et internationales visant à renforcer les capacités nationales de recherche scientifique et technique, en particulier dans
+les pays en développement et les pays à économie en transition, et à favoriser l’accès aux données et analyses et leur échange;
 
 c.
 
@@ -860,8 +838,7 @@ des mesures leur permettant de s’acquitter de leurs obligations au titre de la
 la mesure de leurs moyens, fournir de telles ressources financières. Les contributions
 d’autres sources devraient également être encouragées. Dans l’exécution de ces
 engagements, il est tenu compte de la nécessité d’un financement adéquat, prévisible
-et en temps utile et de l’importance d’un partage des charges entre les Parties
-contribuantes.
+et en temps utile et de l’importance d’un partage des charges entre les Parties contribuantes.
 3 Les pays développés Parties, et d’autres Parties dans la mesure de leurs moyens et
 
 conformément à leurs plans, priorités et programmes nationaux, peuvent aussi fournir, et les Parties qui sont des pays en développement ou à économie en transition
@@ -964,9 +941,8 @@ dans la réalisation de l’objectif de la Convention.
 
 a.
 
-des données statistiques sur les quantités totales produites, importées et
-exportées de chacune des substances chimiques inscrites aux annexes A et
-B, ou une estimation plausible de ces quantités;
+des données statistiques sur les quantités totales produites, importées et exportées de chacune des substances chimiques inscrites aux annexes A et B,
+ou une estimation plausible de ces quantités;
 
 b.
 
@@ -998,19 +974,16 @@ Protection de l'équilibre écologique
 a.
 
 devraient être mis en œuvre par les Parties sur une base régionale, s’il y a
-lieu, selon leurs moyens techniques et financiers, en tirant parti dans la
-mesure du possible des programmes et mécanismes de surveillance existants
-et en favorisant l’harmonisation des approches;
+lieu, selon leurs moyens techniques et financiers, en tirant parti dans la mesure du possible des programmes et mécanismes de surveillance existants et
+en favorisant l’harmonisation des approches;
 
 b.
 
-peuvent être complétés si nécessaire, compte tenu des différences entre
-régions et de leurs capacités à réaliser des activités de surveillance;
+peuvent être complétés si nécessaire, compte tenu des différences entre régions et de leurs capacités à réaliser des activités de surveillance;
 
 c.
 
-prévoient l’établissement de rapports à la Conférence des Parties sur les
-résultats des activités de surveillance aux niveaux régional et mondial, à des
+prévoient l’établissement de rapports à la Conférence des Parties sur les résultats des activités de surveillance aux niveaux régional et mondial, à des
 intervalles à spécifier par la Conférence des Parties.
 
 3 L’évaluation décrite au par. 1 est effectuée sur la base des informations scientifi-
@@ -1134,10 +1107,10 @@ de la Convention.
 
 Protection de l'équilibre écologique
 
-6 La
+6 La Conférence des Parties crée, à sa première réunion, un organe subsidiaire dé-
 
-Conférence des Parties crée, à sa première réunion, un organe subsidiaire
-dénommé Comité d’étude des polluants organiques persistants, qui exerce les fonctions qui lui sont confiées en vertu de la Convention. A cet égard:
+nommé Comité d’étude des polluants organiques persistants, qui exerce les fonctions
+qui lui sont confiées en vertu de la Convention. A cet égard:
 a.
 
 les membres du Comité d’étude des polluants organiques persistants sont
@@ -1193,8 +1166,7 @@ internationaux compétents;
 
 d.
 
-établir et transmettre aux Parties des rapports périodiques fondés sur les
-informations reçues en vertu de l’art. 15 et d’autres informations disponibles;
+établir et transmettre aux Parties des rapports périodiques fondés sur les informations reçues en vertu de l’art. 15 et d’autres informations disponibles;
 
 Polluants organiques persistants
 
@@ -1273,14 +1245,12 @@ toute Partie qui n’est pas en mesure d’accepter une annexe supplémentaire
 en donne par écrit notification au dépositaire dans l’année qui suit la date de
 communication par le dépositaire de l’adoption de l’annexe supplémentaire.
 Ce dernier informe sans délai toutes les Parties de toute notification reçue.
-Une Partie peut à tout moment retirer une notification antérieure de nonacceptation d’une annexe supplémentaire, et cette annexe entre alors en
-vigueur à l’égard de cette Partie sous réserve des dispositions de l’al. c);
+Une Partie peut à tout moment retirer une notification antérieure de nonacceptation d’une annexe supplémentaire, et cette annexe entre alors en vigueur à l’égard de cette Partie sous réserve des dispositions de l’al. c);
 
 c.
 
 à l’expiration d’un délai d’un an à compter de la date de communication par
-le dépositaire de l’adoption d’une annexe supplémentaire, ladite annexe
-entre en vigueur à l’égard de toutes les Parties qui n’ont pas communiqué de
+le dépositaire de l’adoption d’une annexe supplémentaire, ladite annexe entre en vigueur à l’égard de toutes les Parties qui n’ont pas communiqué de
 notification en application des dispositions de l’al. b).
 
 4 La proposition, l’adoption et l’entrée en vigueur d’amendements à l’annexe A, B
@@ -1306,8 +1276,7 @@ les Parties décident de tout amendement à l’Annexe D, E ou F par consensus;
 c.
 
 toute décision tendant à amender l’annexe D, E ou F est immédiatement
-communiquée aux Parties par le dépositaire. Cet amendement entre en
-vigueur pour toutes les Parties à une date à préciser dans la décision.
+communiquée aux Parties par le dépositaire. Cet amendement entre en vigueur pour toutes les Parties à une date à préciser dans la décision.
 
 6 Lorsqu’une annexe supplémentaire ou un amendement à une annexe se rapporte à
 
@@ -1644,14 +1613,12 @@ iii) dans le cas d’une utilisation dans des zones peuplées, y compris des
 c.
 
 nonobstant les dispositions du par. 2 de l’art. 3, veille à ce que les équipements contenant des polychlorobiphényles, tels que décrits à l’al. a), ne
-soient ni exportés ni importés, sauf en vue d’une gestion écologiquement
-rationnelle des déchets;
+soient ni exportés ni importés, sauf en vue d’une gestion écologiquement rationnelle des déchets;
 
 d.
 
-sauf pour des opérations de maintenance et d’entretien, n’autorise pas la
-récupération à des fins de réutilisation dans d’autres équipements des
-liquides dont la teneur en polychlorobiphényles dépasse 0,005 %;
+sauf pour des opérations de maintenance et d’entretien, n’autorise pas la récupération à des fins de réutilisation dans d’autres équipements des liquides
+dont la teneur en polychlorobiphényles dépasse 0,005 %;
 
 e.
 
@@ -1728,8 +1695,7 @@ ii)
 
 La présente note ne doit pas être considérée comme constituant une dérogation spécifique ou dans un but acceptable concernant la production ou
 l’utilisation aux fins du par. 2 de l’art. 3. Les quantités d’une substance chimique présentes sous forme de constituants d’articles manufacturés ou déjà
-en circulation avant ou à la date d’entrée en vigueur de l’obligation pertinente en ce qui concerne cette substance ne sont pas considérées comme
-relevant de la présente annexe, pour autant que la Partie ait notifié le Secrétariat qu’un type particulier d’article est toujours en circulation dans cette
+en circulation avant ou à la date d’entrée en vigueur de l’obligation pertinente en ce qui concerne cette substance ne sont pas considérées comme relevant de la présente annexe, pour autant que la Partie ait notifié le Secrétariat qu’un type particulier d’article est toujours en circulation dans cette
 Partie. Le Secrétariat met ces notifications à la disposition du public.
 
 iii) La présente note ne doit pas être considérée comme constituant une dérogation spécifique concernant la production ou l’utilisation aux fins du par. 2 de
@@ -1749,14 +1715,11 @@ informations sur la nature du processus en circuit fermé sur un site détermin�
 matière de départ non transformée et présente non intentionnellement sous
 forme de contaminant à l’état de trace dans le produit final. Cette procédure
 s’applique sauf disposition contraire de la présente annexe. Le Secrétariat
-met ces notifications à la disposition de la Conférence des Parties et du
-public. Cette production ou utilisation n’est pas considérée comme une
-dérogation spécifique en matière de production ou d’utilisation. Il est mis fin
-à cette production et à cette utilisation au bout de dix ans, à moins que la
-Partie considérée n’adresse au Secrétariat une nouvelle notification, auquel
-cas le délai est prolongé de dix ans, sauf si la Conférence des Parties en
-décide autrement, après un examen de la production et de l’utilisation. La
-procédure de notification peut être répétée.
+met ces notifications à la disposition de la Conférence des Parties et du public. Cette production ou utilisation n’est pas considérée comme une dérogation spécifique en matière de production ou d’utilisation. Il est mis fin à cette
+production et à cette utilisation au bout de dix ans, à moins que la Partie
+considérée n’adresse au Secrétariat une nouvelle notification, auquel cas le
+délai est prolongé de dix ans, sauf si la Conférence des Parties en décide autrement, après un examen de la production et de l’utilisation. La procédure
+de notification peut être répétée.
 iv) Les Parties les ayant fait enregistrer en ce qui les concerne conformément à
 l’art. 4 peuvent se prévaloir de toutes les dérogations spécifiques prévues par
 la présente annexe.
@@ -1879,8 +1842,7 @@ le brûlage de déchets dangereux dans des fours en ciment;
 
 c.
 
-la production de pâte utilisant le chlore élémentaire, ou des substances
-chimiques générant du chlore élémentaire, pour le blanchiment;
+la production de pâte utilisant le chlore élémentaire, ou des substances chimiques générant du chlore élémentaire, pour le blanchiment;
 
 d.
 
@@ -1939,8 +1901,7 @@ la destruction de carcasses d’animaux;
 
 j.
 
-la teinture des textiles ou du cuir (au chloranile) et la finition (extraction
-alcaline);
+la teinture des textiles ou du cuir (au chloranile) et la finition (extraction alcaline);
 
 k.
 
@@ -2024,8 +1985,7 @@ f.
 amélioration des méthodes de gestion des déchets dans le but de mettre fin à
 leur combustion à ciel ouvert ou sous d’autres formes incontrôlées, y compris dans les décharges. Lors de l’étude des propositions de construction de
 nouvelles installations d’élimination des déchets, il conviendrait de prendre
-en compte des solutions de remplacement telles que les activités visant à
-réduire au minimum la production de déchets municipaux et médicaux, y
+en compte des solutions de remplacement telles que les activités visant à réduire au minimum la production de déchets municipaux et médicaux, y
 compris la récupération des ressources, la réutilisation, le recyclage, la séparation des déchets et la promotion de produits générant moins de déchets. A
 cet égard, les préoccupations de santé publique devraient être soigneusement
 prises en compte;
@@ -2053,13 +2013,11 @@ de façon générale comme dans les cas particuliers, accorder une attention par
 a.
 
 considérations générales:
-i) nature, effets et masse des rejets concernés; les techniques peuvent
-varier en fonction des dimensions de la source;
+i) nature, effets et masse des rejets concernés; les techniques peuvent varier en fonction des dimensions de la source;
 ii) date de mise en service des installations nouvelles ou existantes;
 iii) délai nécessaire pour introduire les meilleures techniques disponibles;
 iv) nature et consommation des matières premières utilisées pour le procédé considéré, et efficacité énergétique de ce procédé;
-v) nécessité de prévenir ou de réduire au minimum l’impact global des
-rejets dans l’environnement et les risques pour l’environnement;
+v) nécessité de prévenir ou de réduire au minimum l’impact global des rejets dans l’environnement et les risques pour l’environnement;
 vi) nécessité de prévenir les accidents ou d’en réduire au minimum les conséquences pour l’environnement;
 vii) nécessité de protéger la santé des travailleurs et d’assurer leur sécurité
 sur le lieu de travail;
@@ -2111,12 +2069,9 @@ annexes A, B et/ou C identifie cette substance de la manière décrite à l’al
 a.
 
 identité de la substance chimique:
-i) appellations, y compris appellation(s) commerciale(s), nom(s) de
-marque(s) et synonymes, numéro de fichier du Service des résumés
-analytiques de chimie (CAS), appellation de l’Union internationale de
-chimie pure et appliquée (UICPA); et
-ii) structure, y compris spécification des isomères, le cas échéant, et
-structure de la classe chimique;
+i) appellations, y compris appellation(s) commerciale(s), nom(s) de marque(s) et synonymes, numéro de fichier du Service des résumés analytiques de chimie (CAS), appellation de l’Union internationale de chimie
+pure et appliquée (UICPA); et
+ii) structure, y compris spécification des isomères, le cas échéant, et structure de la classe chimique;
 
 b.
 
@@ -2143,10 +2098,8 @@ d.
 potentiel de propagation à longue distance dans l’environnement:
 i) concentrations de la substance chimique relevées en des lieux éloignés
 des sources de rejet potentiellement préoccupantes;
-ii) données de surveillance indiquant qu’une propagation à longue
-distance de la substance par l’air, l’eau ou des espèces migratrices,
-avec un potentiel de transfert dans un environnement récepteur, peut
-s’être produite; ou
+ii) données de surveillance indiquant qu’une propagation à longue distance de la substance par l’air, l’eau ou des espèces migratrices, avec un
+potentiel de transfert dans un environnement récepteur, peut s’être produite; ou
 
 37
 
@@ -2250,8 +2203,7 @@ inclure l’examen des éléments énumérés dans la liste indicative qui suit:
 
 a.
 
-efficacité et efficience des éventuelles mesures de réglementation pour
-répondre aux objectifs de réduction des risques:
+efficacité et efficience des éventuelles mesures de réglementation pour répondre aux objectifs de réduction des risques:
 i) faisabilité technique;
 ii) coûts, y compris coûts pour l’environnement et la santé;
 
@@ -2298,7 +2250,7 @@ informations sur les solutions de remplacement et autres informations pertinente
 
 Polluants organiques persistants
 
-Champ d’application le 8 juillet 2005
+Champ d’application le 10 novembre 2005
 Etats parties
 
 Ratification
@@ -2315,6 +2267,7 @@ Arménie
 Australie*
 Autriche*
 Azerbaïdjan
+Bahamas
 Barbade
 Bélarus
 Bénin
@@ -2323,6 +2276,7 @@ Botswana*
 Brésil
 Bulgarie
 Burkina Faso
+Burundi
 Canada*
 Chili
 Chine*
@@ -2333,7 +2287,7 @@ Communauté européenne
 (CE/UE/CEE)*
 Congo (Kinshasa)
 Corée (Nord)
-Côte d'Ivoire
+Côte d’Ivoire
 Danemarka
 Djibouti
 Dominique
@@ -2346,7 +2300,6 @@ Ethiopie
 Fidji
 Finlande
 France
-Ghana
 
 4 septembre
 4 octobre
@@ -2357,6 +2310,7 @@ Ghana
 20 mai
 27 août
 13 janvier
+3 octobre
 7 juin
 3 février
 5 janvier
@@ -2365,6 +2319,7 @@ Ghana
 16 juin
 20 décembre
 31 décembre
+2 août
 23 mai
 20 janvier
 13 août
@@ -2381,6 +2336,7 @@ Ghana
 2004
 2002
 2004 A
+2005
 2004 A
 2004 A
 2004
@@ -2389,6 +2345,7 @@ Ghana
 2004
 2004
 2004
+2005
 2001
 2005
 2004
@@ -2405,6 +2362,7 @@ Ghana
 18 août
 17 mai
 17 mai
+1er janvier
 5 septembre
 17 mai
 17 mai
@@ -2413,6 +2371,7 @@ Ghana
 14 septembre
 20 mars
 31 mars
+31 octobre
 17 mai
 20 avril
 11 novembre
@@ -2429,12 +2388,14 @@ Ghana
 2004
 2004
 2004
+2006
 2004
 2004
 2004
 2004
 2004
 2004
+2005
 2005
 2005
 2004
@@ -2460,7 +2421,6 @@ Ghana
 20 juin
 3 septembre
 17 février
-30 mai
 
 2004
 2005 A
@@ -2478,7 +2438,6 @@ Ghana
 2001
 2002
 2004
-2003
 
 14 février
 21 juin
@@ -2496,7 +2455,6 @@ Ghana
 17 mai
 17 mai
 17 mai
-17 mai
 
 2005
 2005
@@ -2514,7 +2472,7 @@ Ghana
 2004
 2004
 2004
-2004
+
 41
 
 0.814.03
@@ -2526,6 +2484,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Ghana
 Honduras
 Iles Cook
 Iles Marshall
@@ -2546,14 +2505,18 @@ Macédoine
 Mali
 Maroc
 Maurice*
+Mauritanie
 Mexique
+Micronésie*
 Moldova*
 Monaco
 Mongolie
+Mozambique
 Myanmar
 Namibie
 Nauru
 Nigéria
+Nioué
 Norvège
 Nouvelle-Zélandeb
 Oman
@@ -2562,16 +2525,12 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
+Pérou
 Philippines
 Portugal
 Qatar
-République tchèque
-Roumanie
-Royaume-Uni
-Rwanda
-Sainte-Lucie
-Saint-Kitts-et-Nevis
 
+30 mai
 23 mai
 29 juin
 27 janvier
@@ -2592,14 +2551,18 @@ Saint-Kitts-et-Nevis
 5 septembre
 15 juin
 13 juillet
+22 juillet
 10 février
+15 juillet
 7 avril
 20 octobre
 30 avril
+31 octobre
 19 avril
 24 juin
 9 mai
 24 mai
+2 septembre
 11 juillet
 24 septembre
 19 janvier
@@ -2608,20 +2571,16 @@ Saint-Kitts-et-Nevis
 7 octobre
 1er avril
 28 janvier
+14 septembre
 27 février
 15 juillet
 10 décembre
-6 août
-28 octobre
-17 janvier
-5 juin
-4 octobre
-21 mai
 
 42
 
 Entrée en vigueur
 
+2003
 2005
 2004 A
 2003 A
@@ -2642,14 +2601,18 @@ Entrée en vigueur
 2003
 2004
 2004
+2005
 2003
+2005
 2004
 2004
 2004
+2005
 2004 A
 2005 A
 2002
 2004
+2005
 2002
 2004
 2005
@@ -2658,16 +2621,12 @@ Entrée en vigueur
 2003
 2004
 2002
-2004
-2004
-2004 A
-2002
-2004
 2005
-2002 A
-2002 A
+2004
+2004
 2004 A
 
+17 mai
 21 août
 27 septembre
 17 mai
@@ -2688,14 +2647,18 @@ Entrée en vigueur
 17 mai
 13 septembre
 11 octobre
+20 octobre
 17 mai
+13 octobre
 6 juillet
 18 janvier
 29 juillet
+29 janvier
 18 juillet
 22 septembre
 17 mai
 22 août
+1er décembre
 17 mai
 23 décembre
 19 avril
@@ -2704,16 +2667,46 @@ Entrée en vigueur
 17 mai
 30 juin
 17 mai
+13 décembre
 27 mai
 13 octobre
 10 mars
-17 mai
-26 janvier
-17 avril
-17 mai
-17 mai
-19 août
 
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2004
+2005
+2004
+2004
+2005
+2005
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2005
+2004
+2005
+2004
+2006
+2004
+2005
+2004
+2004
+2005
+2004
+2004
 2005
 2004
 2004
@@ -2723,42 +2716,7 @@ Entrée en vigueur
 2005
 2004
 2004
-2004
 2005
-2004
-2004
-2005
-2005
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2005
-2004
-2004
-2005
-2004
-2004
-2004
-2004
-2005
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2005
-2004
-2005
-2005
-2004
-2004
-2004
 
 0.814.03
 
@@ -2769,6 +2727,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+République tchèque
+Roumanie
+Royaume-Uni
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les
+Grenadines
 Samoa
 Sénégal
 Sierra Leone
@@ -2777,6 +2743,7 @@ Slovaquie*
 Slovénie*
 Suède
 Suisse
+Syrie
 Tanzanie
 Tchad
 Thaïlande
@@ -2785,10 +2752,40 @@ Trinité-et-Tobago
 Tunisie
 Tuvalu
 Uruguay
+Vanuatu*
 Venezuela*
 Vietnam
 Yémen
 
+6 août
+28 octobre
+17 janvier
+5 juin
+4 octobre
+21 mai
+
+2002
+2004
+2005
+2002 A
+2002 A
+2004 A
+
+17 mai
+26 janvier
+17 avril
+17 mai
+17 mai
+19 août
+
+2004
+2005
+2005
+2004
+2004
+2004
+
+15 septembre
 4 février
 8 octobre
 26 septembre
@@ -2797,6 +2794,7 @@ Yémen
 4 mai
 8 mai
 30 juillet
+5 août
 30 avril
 10 mars
 31 janvier
@@ -2805,17 +2803,12 @@ Yémen
 17 juin
 19 janvier
 9 février
+16 septembre
 19 avril
 22 juillet
 9 janvier
 
-*
-
-a
-b
-
-Entrée en vigueur
-
+2005 A
 2002
 2003
 2003 A
@@ -2824,6 +2817,7 @@ Entrée en vigueur
 2004
 2002
 2003
+2005
 2004
 2004
 2005
@@ -2833,9 +2827,11 @@ Entrée en vigueur
 2004 A
 2004
 2005
+2005
 2002
 2004
 
+14 décembre
 17 mai
 17 mai
 17 mai
@@ -2844,6 +2840,7 @@ Entrée en vigueur
 2 août
 17 mai
 17 mai
+3 novembre
 29 juillet
 8 juin
 1er mai
@@ -2852,10 +2849,12 @@ Entrée en vigueur
 15 septembre
 17 mai
 17 mai
+15 décembre
 18 juillet
 17 mai
 17 mai
 
+2005
 2004
 2004
 2004
@@ -2864,6 +2863,7 @@ Entrée en vigueur
 2004
 2004
 2004
+2005
 2004
 2004
 2005
@@ -2873,15 +2873,23 @@ Entrée en vigueur
 2004
 2004
 2005
+2005
 2004
 2004
+
+*
+
+a
+b
+
+Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Exclusion territoriale à l'égard des îles Féroés et du Groenland.
+Exclusion territoriale à l’égard des îles Féroés et du Groenland.
 La Convention ne s’applique pas aux Tokélaou.
 
 43
