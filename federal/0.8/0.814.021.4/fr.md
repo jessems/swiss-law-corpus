@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 3 décembre 1999"
 lang: "fr"
-version: "2005-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20050527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20050527-fr-pdf-a.pdf"
+version: "2005-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20051111/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20051111-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entrée en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 14 juin 2005)
+(Etat le 14 mars 2006)
 
 Art. 1
 
@@ -44,11 +44,17 @@ de:
 
 la somme de son niveau calculé de consommation en 1989 des substances
 réglementées du Groupe I de l’Annexe C; 2,8 % de son niveau calculé de
-consommation en 1989 des substances réglementées du Groupe I de l’Annexe A;
+consommation en 1989 des substances réglementées du Groupe I de
+l’Annexe A;
 
 –
 
-la somme de son niveau calculé de production en 1989 des substances réglementées du Groupe I de l’Annexe C; 2,8 % de son niveau calculé de production en 1989 des substances réglementées du Groupe I de l'Annexe A.
+la somme de son niveau calculé de production en 1989 des substances réglementées du Groupe I de l’Annexe C; 2,8 % de son niveau calculé de production en 1989 des substances réglementées du Groupe I de l’Annexe A.
+
+Toutefois, pour répondre aux besoins intérieurs fondamentaux des Parties visées au
+par. 1 de l’art. 5, son niveau calculé de production peut excéder cette limite d’un
+maximum de 15 % de son niveau calculé de production des substances réglementées
+du Groupe I de l’Annexe C tel que défini ci-dessus.
 
 RO 2003 3294; FF 2002 906
 1
@@ -62,10 +68,6 @@ RS 0.814.021
 
 Protection de l'équilibre écologique
 
-Toutefois, pour répondre aux besoins intérieurs fondamentaux des Parties visées au
-par. 1 de l’art. 5, son niveau calculé de production peut excéder cette limite d’un
-maximum de 15 % de son niveau calculé de production des substances réglementées
-du Groupe I de l’Annexe C tel que défini ci-dessus.
 D. Art. 2I
 Insérer l’article ci-après à la suite de l’art. 2H du Protocole.
 Art. 2I
@@ -95,13 +97,6 @@ substances réglementées du Groupe I de l’annexe C à destination de tout Eta
 paragraphe, chaque Partie interdit l’exportation des substances réglementées du
 Groupe III de l’Annexe C à destination de tout Etat qui n’est pas Partie au présent
 Protocole.
-
-2
-
-Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 3 déc. 1999
-
-0.814.021.4
-
 H. Art. 4, par. 5 à 7
 Aux par. 5 à 7 de l’art. 4 du Protocole, remplacer les mots: Annexes A et B, Groupe
 II de l’Annexe C et Annexe E par les mots: Annexes A, B, C et E
@@ -110,6 +105,13 @@ Au par. 8 de l’art. 4 du Protocole, remplacer les mots: Art. 2A à 2E, art. 2G
 par les mots: Art. 2A à 2I
 J. Art. 5, par. 4
 Au par. 4 de l’art. 5, remplacer les mots: Art. 2A à 2H par les mots: Art. 2A à 2I
+
+2
+
+0.814.021.4
+
+Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
+
 K. Art. 5, par. 5 et 6
 Aux par. 5 et 6 de l’art. 5 du Protocole, remplacer les mots: Art. 2A à 2E par les
 mots: Art. 2A à 2E et art. 2I
@@ -131,12 +133,6 @@ quarantaine et des traitements préalables à l’expédition.
 P. Art. 10
 Au par. 1 de l’art. 10 du Protocole, remplacer les mots: Art. 2A à 2E par les mots:
 Art. 2A à 2E et art. 2I
-3
-
-0.814.021.4
-
-Protection de l'équilibre écologique
-
 Q. Art. 17
 A l’art. 17, remplacer les mots: Art. 2A à 2H par les mots: Art. 2A à 2I
 R. Annexe C
@@ -153,11 +149,17 @@ la couche d’ozone
 
 Groupe III
 CH2BrCl
-Art. 2
 
 Bromochlorométhane 1
 
 0,12
+
+3
+
+0.814.021.4
+Art. 2
+
+Protection de l'équilibre écologique
 
 Relation avec l’Amendement de 1997
 
@@ -168,7 +170,8 @@ Art. 3
 
 Entrée en vigueur
 
-1. Le présent Amendement entre en vigueur le 1er janvier 2001, sous réserve du dépôt, à cette date, d’au moins 20 instruments de ratification, d’acceptation ou
+1. Le présent Amendement entre en vigueur le 1er janvier 2001, sous réserve du
+dépôt, à cette date, d’au moins 20 instruments de ratification, d’acceptation ou
 d’approbation de l’Amendement par des Etats ou des organisations régionales
 d’intégration économique qui sont Parties au Protocole de Montréal relatif à des
 substances qui appauvrissent la couche d’ozone. Si, à cette date, cette condition n’a
@@ -192,9 +195,9 @@ RO 2004 1567
 
 0.814.021.4
 
-Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 3 déc. 1999
+Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
 
-Champ d’application le 27 mai 2005
+Champ d’application le 11 novembre 2005
 Etats parties
 
 Ratification
@@ -205,6 +208,7 @@ Entrée en vigueur
 Allemagne
 Afghanistan
 Afrique du Sud
+Australie
 Autriche
 Bahamas
 Barbade
@@ -224,14 +228,17 @@ Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Croatie
-Danemark
+Cuba
+Danemark a
 Emirats arabes unis
+Erythrée
 Espagne
 Estonie
 Etats-Unis
 Finlande
 France
 Gabon
+Ghana
 Grenade
 Guatemala
 Guinée-Bissau
@@ -239,15 +246,12 @@ Hongrie
 Iles Cook
 Iles Marshall
 Inde
-Islande
-Israël
-Italie
-Jamaïque
-Japon
+Irlande
 
 28 octobre
 17 juin
 11 novembre
+17 août
 23 septembre
 16 mars
 10 décembre
@@ -263,6 +267,7 @@ Japon
 2002
 2004 A
 2004 A
+2005
 2004
 2005
 2002 A
@@ -278,6 +283,7 @@ Japon
 26 janvier
 15 septembre
 9 février
+15 novembre
 22 décembre
 14 juin
 10 mars
@@ -292,6 +298,7 @@ Japon
 
 2003
 2004
+2005
 2005
 2004
 2005
@@ -312,14 +319,17 @@ Japon
 13 décembre
 9 janvier
 25 avril
+12 septembre
 24 septembre
 16 février
+5 juillet
 19 février
 22 décembre
 1er octobre
 18 juin
 25 juillet
 4 décembre
+8 août
 12 janvier
 21 janvier
 12 novembre
@@ -327,11 +337,7 @@ Japon
 22 décembre
 19 mai
 3 mars
-31 mars
-15 avril
-22 octobre
-24 septembre
-30 août
+6 octobre
 
 2002
 2002 A
@@ -340,7 +346,9 @@ Japon
 2001 A
 2004
 2002
+2005
 2003
+2005 A
 2005 A
 2002
 2003
@@ -348,6 +356,7 @@ Japon
 2001
 2003
 2000 A
+2005 A
 2004 A
 2002 A
 2002 A
@@ -355,11 +364,7 @@ Japon
 2003 A
 2004 A
 2003 A
-2004
-2004
-2004
-2003 A
-2002
+2005
 
 23 juin
 2 mars
@@ -368,14 +373,17 @@ Japon
 13 mars
 8 avril
 24 juillet
+11 décembre
 23 décembre
 17 mai
+3 octobre
 20 mai
 21 mars
 30 décembre
 25 février
 23 octobre
 25 février
+6 novembre
 11 avril
 21 avril
 10 février
@@ -383,11 +391,7 @@ Japon
 21 mars
 17 août
 1er juin
-29 juin
-14 juillet
-20 janvier
-23 décembre
-28 novembre
+4 janvier
 
 2002
 2003
@@ -396,7 +400,9 @@ Japon
 2002
 2004
 2002
+2005
 2003
+2005
 2005
 2002
 2004
@@ -404,6 +410,7 @@ Japon
 2002
 2003
 2002
+2005
 2004
 2002
 2003
@@ -411,11 +418,7 @@ Japon
 2004
 2004
 0203
-2004
-2004
-2005
-2003
-2002
+2006
 5
 
 0.814.021.4
@@ -427,7 +430,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Islande
+Israël
+Italie
+Jamaïque
+Japon
 Jordanie
+Kirghizistan
 Kiribati
 Lettonie
 Libéria
@@ -444,12 +453,14 @@ Maurice
 Micronésie
 Monaco
 Nauru
+Niger
 Nigéria
 Nioué
 Norvège
 Nouvelle-Zélande
 Tokelau
 Oman
+Pakistan
 Palaos
 Panama
 Pays-Bas*
@@ -464,16 +475,14 @@ Serbie-et-Monténégro
 Seychelles
 Sierra Leone
 Slovaquie
-Slovénie
-Somalie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Tanzanie
-Togo
 
+31 mars
+15 avril
+22 octobre
+24 septembre
+30 août
 1er février
+5 octobre
 9 août
 9 juillet
 30 novembre
@@ -490,12 +499,14 @@ Togo
 27 novembre
 3 avril
 10 septembre
+25 août
 24 mai
 22 décembre
 29 novembre
 8 juin
 8 juin
 19 janvier
+2 septembre
 29 mai
 5 décembre
 13 novembre
@@ -510,20 +521,18 @@ Togo
 26 août
 29 août
 22 mai
-23 janvier
-1er août
-18 mai
-27 novembre
-28 mars
-28 août
-6 décembre
-26 novembre
 
 6
 
 Entrée en vigueur
 
+2004
+2004
+2004
+2003 A
+2002
 2001
+2005
 2004 A
 2004
 2004 A
@@ -540,11 +549,13 @@ Entrée en vigueur
 2001 A
 2003
 2004 A
+2005
 2004
 2003 A
 2001
 2001
 2001
+2005
 2005
 2001 A
 2001
@@ -560,16 +571,14 @@ Entrée en vigueur
 2002 A
 2001 A
 2002
-2003
-2001 A
-2004 A
-2002
-2002
-2002
-2002
-2001
 
+29 juin
+14 juillet
+20 janvier
+23 décembre
+28 novembre
 25 février
+3 janvier
 7 novembre
 7 octobre
 28 février
@@ -586,12 +595,14 @@ Entrée en vigueur
 25 février
 2 juillet
 9 décembre
+23 novembre
 22 août
 21 mars
 27 février
 25 février
 25 février
 19 avril
+1er décembre
 25 février
 5 mars
 25 février
@@ -606,16 +617,14 @@ Entrée en vigueur
 24 novembre
 25 février
 20 août
-23 avril
-25 février
-16 août
-25 février
-26 juin
-26 novembre
-6 mars
-25 février
 
+2004
+2004
+2005
+2003
 2002
+2002
+2006
 2004
 2004
 2005
@@ -632,11 +641,13 @@ Entrée en vigueur
 2002
 2003
 2004
+2005
 2004
 2004
 2002
 2002
 2002
+2005
 2005
 2002
 2002
@@ -651,25 +662,25 @@ Entrée en vigueur
 2005
 2002
 2002
-2002
-2003
-2002
-2004
-2003
-2002
-2002
-2003
 2002
 
 0.814.021.4
 
-Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 3 déc. 1999
+Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Slovénie
+Somalie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Tanzanie
+Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
@@ -678,6 +689,14 @@ Tuvalu
 Uruguay
 Vietnam
 
+23 janvier
+1er août
+18 mai
+27 novembre
+28 mars
+28 août
+6 décembre
+26 novembre
 26 novembre
 29 octobre
 16 mai
@@ -688,8 +707,18 @@ Vietnam
 
 *
 
+a
+
 Entrée en vigueur
 
+2003
+2001 A
+2004 A
+2002
+2002
+2002
+2002
+2001
 2003
 2003
 2005 A
@@ -698,6 +727,14 @@ Entrée en vigueur
 2003 A
 2004
 
+23 avril
+25 février
+16 août
+25 février
+26 juin
+26 novembre
+6 mars
+25 février
 24 février
 27 janvier
 14 août
@@ -706,6 +743,14 @@ Entrée en vigueur
 8 décembre
 3 mars
 
+2003
+2002
+2004
+2003
+2002
+2002
+2003
+2002
 2004
 2004
 2005
@@ -714,11 +759,12 @@ Entrée en vigueur
 2003
 2005
 
-Déclarations.
-Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
-être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
-ou obtenus à la Direction du droit international public (DDIP),
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+L'amendement ne s'applique pas aux Iles Féroé.
 
 7
 
