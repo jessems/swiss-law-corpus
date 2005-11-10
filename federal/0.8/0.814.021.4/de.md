@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 3. Dezember 1999"
 lang: "de"
-version: "2005-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20050527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20050527-de-pdf-a.pdf"
+version: "2005-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20051111/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20051111-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 14. Juni 2005)
+(Stand am 14. März 2006)
 
 Art. 1
 
@@ -41,17 +41,20 @@ geregelten Stoffe in Gruppe I der Anlage C jährlich im Durchschnitt
 –
 
 die Summe aus dem berechneten Umfang ihres Verbrauchs der geregelten
-Stoffe in Gruppe I der Anlage C von 1989 und 2,8 v.H. des berechneten Umfangs ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage A von
-1989, sowie
+Stoffe in Gruppe I der Anlage C von 1989 und 2,8 v.H. des berechneten
+Umfangs ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage A
+von 1989, sowie
 
 –
 
 die Summe aus dem berechneten Umfang ihrer Produktion der geregelten
-Stoffe in Gruppe I der Anlage C von 1989 und 2,8 v.H. des berechneten Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage A von
-1989 nicht übersteigt.
+Stoffe in Gruppe I der Anlage C von 1989 und 2,8 v.H. des berechneten
+Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage A
+von 1989 nicht übersteigt.
 
 Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5
 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer
+Produktion diese Grenze um bis zu 15 v.H. des berechneten Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage C, wie vorstehend definiert, übersteigen.
 AS 2003 3294; BBl 2002 947
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -67,7 +70,6 @@ SR 0.814.021
 
 Schutz des ökologischen Gleichgewichts
 
-Produktion diese Grenze um bis zu 15 v.H. des berechneten Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage C, wie vorstehend definiert, übersteigen.
 D. Artikel 2I
 Nach Artikel 2H des Protokolls wird folgender Artikel eingefügt:
 Art. 2I
@@ -95,13 +97,6 @@ In Artikel 4 werden nach Absatz 2quater folgende Absätze eingefügt:
 2sexies. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede
 Vertragspartei die Ausfuhr des geregelten Stoffes in Gruppe III der Anlage C in
 jeden Staat, der nicht Vertragspartei des Protokolls ist.
-
-2
-
-Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
-
-0.814.021.4
-
 H. Artikel 4 Absätze 5 bis 7
 In Artikel 4 Absätze 5 bis 7 des Protokolls werden die Worte Anlagen A und B,
 Gruppe II der Anlage C und Anlage E durch folgende Worte ersetzt: Anlagen A, B,
@@ -112,6 +107,12 @@ In Artikel 4 Absatz 8 des Protokolls werden die Worte die Artikel 2A bis 2E, Art
 J. Artikel 5 Absatz 4
 In Artikel 5 Absatz 4 des Protokolls werden die Worte Artikeln 2A bis 2H durch
 folgende Worte ersetzt: Artikeln 2A bis 2I
+2
+
+Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
+
+0.814.021.4
+
 K. Artikel 5 Absätze 5 und 6
 In Artikel 5 Absätze 5 und 6 des Protokolls werden die Worte Artikeln 2A bis 2E
 durch folgende Worte ersetzt: Artikeln 2A bis 2E und Artikel 2I
@@ -131,13 +132,6 @@ Nach Artikel 7 Absatz 3 Satz 1 des Protokolls wird folgender Satz eingefügt:
 Jede Vertragspartei übermittelt dem Sekretariat statistische Daten über die jährlich
 anfallende Menge des in Anlage E geregelten Stoffes, die in Quarantänefällen und
 vor dem Versand verwendet wird.
-
-3
-
-0.814.021.4
-
-Schutz des ökologischen Gleichgewichts
-
 P. Artikel 10
 In Artikel 10 Absatz 1 des Protokolls werden die Worte Artikeln 2A bis 2E durch
 folgende Worte ersetzt: Artikeln 2A bis 2E und Artikel 2I
@@ -162,6 +156,12 @@ Bromchlormethan
 
 Gruppe III
 CH2BrCl
+
+3
+
+0.814.021.4
+
+Schutz des ökologischen Gleichgewichts
 
 Art. 2
 Verhältnis zur Änderung von 1997
@@ -193,15 +193,16 @@ Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
 
 0.814.021.4
 
-Geltungsbereich am 27. Mai 2005
+Geltungsbereich am 11. November 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
+Australien
 Bahamas
 Barbados
 Bhutan
@@ -211,18 +212,21 @@ Burkina Faso
 Burundi
 Chile
 Cook-Inseln
-Dänemark
+Dänemarka
 Deutschland
+Eritrea
 Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)
 Finnland
 Frankreich
 Gabun
+Ghana
 Grenada
 Guatemala
 Guinea-Bissau
 Indien
+Irland
 Island
 Israel
 Italien
@@ -230,6 +234,7 @@ Jamaika
 Japan
 Jordanien
 Kanada
+Kirgisistan
 Kiribati
 Komoren
 Kongo (Brazzaville)
@@ -237,15 +242,13 @@ Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
+Kuba
 Lettland
-Liberia
-Liechtenstein
-Litauen
-Luxemburg
-Madagaskar
 
 17. Juni
 2004 B
+17. August
+2005
 16. März
 2005
 10. Dezember 2002 B
@@ -264,9 +267,12 @@ Madagaskar
 24. September 2003
 28. Oktober
 2002
+5. Juli
+2005 B
 22. Dezember 2003
 
 15. September 2004
+15. November 2005
 14. Juni
 2005
 10. März
@@ -286,6 +292,8 @@ Madagaskar
 23. Dezember 2003
 26. Januar
 2003
+3. Oktober
+2005
 21. März
 2004
 
@@ -296,6 +304,8 @@ Madagaskar
 25. Juli
 2003
 4. Dezember 2000 B
+8. August
+2005 B
 12. Januar
 2004 B
 21. Januar
@@ -303,6 +313,8 @@ Madagaskar
 12. November 2002 B
 3. März
 2003 B
+6. Oktober
+2005
 31. März
 2004
 15. April
@@ -316,6 +328,8 @@ Madagaskar
 2001
 9. Februar
 2001
+5. Oktober
+2005
 9. August
 2004 B
 2. Dezember 2002 B
@@ -328,16 +342,9 @@ Madagaskar
 2004
 25. April
 2002
+12. September 2005
 9. Juli
 2004
-30. November 2004 B
-23. Dezember 2003
-17. März
-2004
-22. Januar
-2001
-16. Januar
-2002 B
 
 23. Juni
 2002
@@ -347,6 +354,7 @@ Madagaskar
 2003
 25. Februar
 2002
+6. November 2005
 11. April
 2004
 21. April
@@ -355,6 +363,8 @@ Madagaskar
 2003
 1. Juni
 0203
+4. Januar
+2006
 29. Juni
 2004
 14. Juli
@@ -367,6 +377,8 @@ Madagaskar
 2002
 25. Februar
 2002
+3. Januar
+2006
 7. November 2004
 2. März
 2003
@@ -380,19 +392,9 @@ Madagaskar
 2004
 24. Juli
 2002
+11. Dezember 2005
 7. Oktober
 2004
-28. Februar
-2005
-22. März
-2004
-15. Juni
-2004
-25. Februar
-2002
-16. April
-2002
-
 5
 
 0.814.021.4
@@ -404,8 +406,13 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Liberia
+Liechtenstein
+Litauen
+Luxemburg
+Madagaskar
 Malaysia
 Malediven
 Mali
@@ -419,11 +426,13 @@ Nauru
 Neuseeland
 Tokelau
 Niederlande*
+Niger
 Nigeria
 Niue
 Norwegen
 Oman
 Österreich
+Pakistan
 Palau
 Panama
 Ruanda
@@ -441,17 +450,18 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
-Sudan
 Südafrika
+Sudan
 Tansania
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Tuvalu
-Türkei
 
+30. November 2004 B
+23. Dezember 2003
+17. März
+2004
+22. Januar
+2001
+16. Januar
+2002 B
 26. Oktober
 2001
 3. September 2002 B
@@ -473,6 +483,8 @@ Türkei
 8. Juni
 2001
 13. November 2001
+25. August
+2005
 24. Mai
 2004
 22. Dezember 2003 B
@@ -480,6 +492,7 @@ Türkei
 19. Januar
 2005
 23. September 2004
+2. September 2005
 29. Mai
 2001 B
 5. Dezember 2001
@@ -510,23 +523,21 @@ Türkei
 19. Februar
 2002
 27. November 2002
+11. November 2004 B
 18. Mai
 2004 B
-11. November 2004 B
 6. Dezember 2002
-26. November 2001
-26. November 2003
-29. Oktober
-2003
-9. Mai
-2001
-16. Mai
-2005 B
-4. Oktober
-2004
-24. Oktober
-2003
 
+28. Februar
+2005
+22. März
+2004
+15. Juni
+2004
+25. Februar
+2002
+16. April
+2002
 25. Februar
 2002
 2. Dezember 2002
@@ -551,6 +562,7 @@ Türkei
 2002
 25. Februar
 2002
+23. November 2005
 22. August
 2004
 21. März
@@ -560,6 +572,7 @@ Türkei
 19. April
 2005
 22. Dezember 2004
+1. Dezember 2005
 25. Februar
 2002
 5. März
@@ -592,26 +605,12 @@ Türkei
 2002
 25. Februar
 2003
-16. August
-2004
 9. Februar
 2005
+16. August
+2004
 6. März
 2003
-25. Februar
-2002
-24. Februar
-2004
-27. Januar
-2004
-25. Februar
-2002
-14. August
-2005
-2. Januar
-2005
-24. Januar
-2004
 
 6
 
@@ -624,8 +623,15 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Tuvalu
 Ungarn
 Uruguay
 Vereinigte Arabische Emirate
@@ -634,6 +640,18 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+26. November 2001
+26. November 2003
+29. Oktober
+2003
+9. Mai
+2001
+16. Mai
+2005 B
+24. Oktober
+2003
+4. Oktober
+2004
 23. April
 2002
 9. September 2003 B
@@ -646,6 +664,20 @@ Zypern
 3. Dezember 2004
 2. September 2004
 
+25. Februar
+2002
+24. Februar
+2004
+27. Januar
+2004
+25. Februar
+2002
+14. August
+2005
+24. Januar
+2004
+2. Januar
+2005
 22. Juli
 2002
 8. Dezember 2003
@@ -658,13 +690,16 @@ Zypern
 2005
 1. Dezember 2004
 
+a
+
 *
 
+Die Änd. gilt nicht für die Färöer.
 Vorbehalte und Erklärungen.
-Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
 
 7
 
