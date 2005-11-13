@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20051101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20051101-it-pdf-a.pdf"
+version: "2005-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20051114/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20051114-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 8 novembre 2005)
+del 7 dicembre 1998 (Stato 15 novembre 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -5276,12 +5276,10 @@ il n. I dell’O dell’UFAG del 18 set. 2000 (RU 2000 2378), il n. I dell’O d
 n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. II cpv. 1 dell’O del 21 set. 2001
 (RU 2001 2583), il n. I dell’O dell’8 marzo 2002 (RU 2002 1482), il n. II dell’O del
 26 giu. 2002 (RU 2002 1789), del 16 ott. 2002 (RU 2002 3486), il n. II cpv. 1 dell’O del
-26 nov. 2003 (RU 2003 5397), il n. I dell’O del DFE del 2 nov. 2004 (RU 2004 4573), il
-n. 5 dell’all. all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata
-alla L sulla tariffa delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004
-fra la Svizzera e la CE concernenti i prodotti agricoli trasformati (RU 2005 503), il n. I
-dell’O del 10 giu. 2005 (RU 2005 2533) ed il n. I dell’O del UFAG del 27 set. 2005, in
-vigore dal 1° nov. 2005 (RU 2005 4697).
+26 nov. 2003 (RU 2003 5397), il n. 5 dell’all. all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli
+trasformati (RU 2005 503), il n. I dell’O del 10 giu. 2005 (RU 2005 2533), ed i n. I delle
+O del UFAG del 27 set. 2005 (RU 2005 4697) ed del DFE del 2 nov. 2005 (RU 2005
+4987).
 
 916.01
 
@@ -6158,18 +6156,9 @@ Patate, comprese patate da semina
 
 0701. 1010
 9010
-9010
+0701. 1010
 
 18 250
-18 000
-
-9010
-
-5 000
-
-1010
-
-700
 
 0710. 1010
 9021
@@ -6192,28 +6181,21 @@ Patate, comprese patate da semina
 
 14.1
 14.1.1
-14.1.2
-14.1.3
 14.2
 
 Aumento temporaneo del contingente doganale
-per il 200434
-Aumento temporaneo del contingente doganale
-per il 200435
-Aumento temporaneo del contingente doganale
-per il 200436
+per il 200534
 Prodotti a base di patate
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
+
 34
-35
-36
 
 48
 
-valido dal 22 gen. 2004
-valido dal 5 mag. 2004
-valido dal 4 nov. 2004
+Valido dal 14 nov. 2005.
+
+600
 
 916.01
 
@@ -6328,8 +6310,6 @@ di tariffa
 
 0706.
 
-0707.
-
 50
 
 Contingente
@@ -6390,8 +6370,6 @@ doganale
 9060
 9061
 9090
-0010
-0011
 
 916.01
 
@@ -6411,6 +6389,8 @@ di tariffa
 
 [1]
 
+0707.
+
 0708.
 
 0709.
@@ -6420,6 +6400,8 @@ doganale
 (tonnellate)
 [1]
 
+0010
+0011
 0020
 0021
 0030
@@ -6473,7 +6455,6 @@ doganale
 9051
 9060
 9061
-9070
 
 51
 
@@ -6500,6 +6481,7 @@ doganale
 (tonnellate)
 [1]
 
+9070
 9071
 9080
 9099
@@ -6947,7 +6929,7 @@ Caseina
 
 Agricoltura
 
-Allegato 537
+Allegato 535
 (art. 26)
 
 Eccezioni all’obbligo di detenere un permesso generale
@@ -6981,7 +6963,7 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o gassato
 Vino naturale bianco o rosso
 
-37
+35
 
 56
 
@@ -7017,7 +6999,7 @@ in vigore dal 1° mar. 2002 (RS 631.251.1).
 
 Importazione di prodotti agricoli
 
-Allegato 638
+Allegato 636
 (art. 26)
 
 Importazioni di merci per uso privato nel traffico viaggiatori
@@ -7051,7 +7033,7 @@ senza aggiunta di alcole; sidro di mele o di pere
 Vini naturali rossi e bianchi, importati da persone di età
 superiore ai 17 anni
 
-38
+36
 
 complessivamente
 
@@ -7091,12 +7073,12 @@ in vigore dal 1° mar. 2002 (RS 631.251.1).
 
 Agricoltura
 
-Allegato 739
+Allegato 737
 (art. 29)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
 con l’estero
-Per le importazioni con PGI sono riscosse le seguenti tasse amministrative40:
+Per le importazioni con PGI sono riscosse le seguenti tasse amministrative38:
 Gruppi di merci
 
 Tassa per lotto sdoganato
@@ -7117,8 +7099,8 @@ i.
 j.
 k.
 
-39
-40
+37
+38
 
 58
 
@@ -7181,7 +7163,7 @@ La tassa viene riscossa per ogni singolo lotto sdoganato.
 
 Importazione di prodotti agricoli
 
-Allegato 841
+Allegato 839
 (art. 1 cpv. 1)
 
 Altri prodotti agricoli che soggiacciono all’obbligo del PGI
@@ -7191,7 +7173,7 @@ Voce di tariffa
 0105. 1200
 0105. 9200
 
-41
+39
 
 Designazione delle merci
 

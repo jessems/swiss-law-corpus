@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20051101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20051101-de-pdf-a.pdf"
+version: "2005-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20051114/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20051114-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 8. November 2005)
+vom 7. Dezember 1998 (Stand am 15. November 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -5165,12 +5165,11 @@ Ziff. I der V vom 18. Mai 2001 (AS 2001 1474), Anhang Ziff. 14 der V vom 3. Juli
 vom 8. März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789),
 Ziff. I der V des BLW vom 14. Okt. 2002 (AS 2002 3353), Ziff. II der V vom
 16. Okt. 2002 (AS 2002 3486), Ziff. II Abs. 1 der V vom 26. Nov. 2003 (AS 2003 5397),
-Ziff. I der V des EVD vom 2. Nov. 2004 (AS 2004 4573), Anhang Ziff. 5 der V vom
-22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und
-weitere Erlasse im Zusammenhang mit Abkommen vom 26. Oktober 2004 zwischen der
-Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503),
-Ziff. I der V vom 10. Juni 2005 (AS 2005 2533) und Ziff. I der V des BLW vom
-27. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4697).
+Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang
+zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom
+26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. I der V vom 10. Juni 2005 (AS 2005 2533),
+Ziff. I der V des BLW vom 27. Sept. 2005 (AS 2005 4697) sowie Ziff. I der V des EVD
+vom 2. Nov. 2005 (AS 2005 4987).
 
 916.01
 
@@ -6041,57 +6040,42 @@ Kartoffeln, inklusive Saatkartoffeln
 
 0701. 1010
 9010
-9010
+0701. 1010
 
 18 250
-18 000
-
-9010
-
-5 000
-
-1010
-
-700
 
 0710. 1010
 9021
 0712. 9021
 1105. 1011
 2011
+2001. 9031
+2004. 1011
+1091
+9028
+9051
 
 4 000
 
 14.1
 14.1.1
-14.1.2
-14.1.3
 14.2
 
 34
-35
-36
 
 48
 
-Vorübergehende Erhöhung des Zollkontingentes für 200434
-Vorübergehende Erhöhung des Zollkontingentes für 200435
-Vorübergehende Erhöhung des Zollkontingentes für 200436
+Vorübergehende Erhöhung des Zollkontingentes für 200534
 Kartoffelprodukte
 
-gültig ab 22. Jan. 2004
-gültig ab 5. Mai 2004
-gültig ab 4. Nov. 2004
+gültig ab 14. Nov. 2005
+
+600
 
 916.01
 
 Agrareinfuhrverordnung
 
-2001.9031
-2004.1011
-1091
-9028
-9051
 2005.2021
 2022
 2092
@@ -6155,6 +6139,11 @@ Zollkontingentes
 1091
 2010
 2011
+9011
+9018
+9020
+9021
+9030
 
 166 076
 [2]
@@ -6180,11 +6169,6 @@ Zollkontingentes
 
 [1]
 
-9011
-9018
-9020
-9021
-9030
 9031
 9040
 9041
@@ -6234,6 +6218,11 @@ Zollkontingentes
 2971
 0706. 1010
 1011
+1020
+1021
+1030
+1031
+9011
 
 50
 
@@ -6256,11 +6245,6 @@ Zollkontingentes
 
 [1]
 
-1020
-1021
-1030
-1031
-9011
 9018
 9021
 9028
@@ -6311,6 +6295,11 @@ ex
 4021
 4090
 4091
+6011
+6012
+6090
+7010
+7011
 
 51
 
@@ -6333,11 +6322,6 @@ Zollkontingentes
 
 [1]
 
-6011
-6012
-6090
-7010
-7011
 7090
 9011
 9018
@@ -6382,21 +6366,48 @@ Tiefkühlgemüse
 
 4500
 
+10. Marktordnung Obst
+Nummer des
+Zollkontingentes
+
+17
+
 52
+
+Erzeugnis
+
+Äpfel, Birnen und Quitten, frisch
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+
+[1]
+
+[1]
+
+0808. 1021
+1022
+1031
+1032
+2021
+2022
+2031
+2032
+
+15 800
+[2]
 
 916.01
 
 Agrareinfuhrverordnung
 
-10. Marktordnung Obst
 Nummer des
 Zollkontingentes
 
 Erzeugnis
-
-17
-
-Äpfel, Birnen und Quitten, frisch
 
 18
 
@@ -6418,14 +6429,6 @@ Zollkontingentes
 
 [1]
 
-0808. 1021
-1022
-1031
-1032
-2021
-2022
-2031
-2032
 0809. 1011
 1018
 1091
@@ -6457,9 +6460,6 @@ ex
 3011
 ex
 3020
-
-15 800
-[2]
 
 16 340
 [2]
@@ -6496,21 +6496,29 @@ Zollkontingentes
 
 Obst zu Most- und Brennzwecken
 
+0808. 1011
+ex
+2011
+
+172
+
 21
 
 Erzeugnisse aus Kernobst
 (in Kernobstäquivalenten)
 
-ex
-
-0808. 1011
-2011
-
-172
-
 2009. 7111
 7121
 7910
+8028
+8031
+8041
+9011
+9031
+9041
+9051
+9071
+9081
 
 244
 
@@ -6539,15 +6547,6 @@ Zollkontingentes
 
 [1]
 
-8028
-8031
-8041
-9011
-9031
-9041
-9051
-9071
-9081
 2202. 9021
 9051
 9071
@@ -6616,24 +6615,6 @@ Brotgetreide
 70 000.00
 [2]
 
-54
-
-916.01
-
-Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingentes
-
-Erzeugnis
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes
-(Tonnen)
-[1]
-
 28
 
 Grobgetreide zur menschlichen
@@ -6648,6 +6629,12 @@ Ernährung
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
+
+54
+
+916.01
+
+Agrareinfuhrverordnung
 
 13. Marktordnung Wein, Traubensaft und -most
 Nummer des
@@ -6725,12 +6712,6 @@ Ursprungserzeugnisse der EG
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
-55
-
-916.01
-
-Landwirtschaft
-
 15. Marktordnung Kasein
 Nummer des
 Zollkontingentes
@@ -6754,12 +6735,13 @@ Kasein
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-56
-
-Agrareinfuhrverordnung
+55
 
 916.01
-Anhang 537
+
+Landwirtschaft
+
+Anhang 535
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht für Einfuhren
@@ -6798,7 +6780,9 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-37
+35
+
+56
 
 Maximalmenge
 
@@ -6828,13 +6812,10 @@ unbeschränkt
 Bereinigt gemäss Anhang 2 Ziff. 2 der V vom 30. Jan. 2002 über den Reisendenverkehr,
 in Kraft seit 1. März 2002 (RS 631.251.1).
 
-57
+Agrareinfuhrverordnung
 
 916.01
-
-Landwirtschaft
-
-Anhang 638
+Anhang 636
 (Art. 26)
 
 Einfuhren im Reisendenverkehr
@@ -6870,9 +6851,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-38
-
-58
+36
 
 insgesamt 0,5 kg
 
@@ -6892,16 +6871,18 @@ insgesamt 20,0 l
 Fassung gemäss Anhang 2 Ziff. 2 der V vom 30. Jan. 2002 über den Reisendenverkehr,
 in Kraft seit 1. März 2002 (RS 631.251.1).
 
+57
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
-Anhang 739
+Anhang 737
 (Art. 29)
 
 Verzeichnis der anwendbaren Gebührensätze
 im Warenverkehr mit dem Ausland
-Für Einfuhren mit Generaleinfuhrbewilligung werden folgende Verwaltungsgebühren40 erhoben:
+Für Einfuhren mit Generaleinfuhrbewilligung werden folgende Verwaltungsgebühren38 erhoben:
 Warengruppen
 
 Gebühr pro verzollte Warenpartie
@@ -6922,8 +6903,10 @@ i.
 j.
 k.
 
-39
-40
+37
+38
+
+58
 
 Früchte und Gemüse, inkl. Tiefkühlgemüse und
 Setzzwiebeln
@@ -6972,13 +6955,10 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2
 (AS 2004 3055).
 Die Gebühr wird je einzelne verzollte Warenpartie erhoben.
 
-59
+Agrareinfuhrverordnung
 
 916.01
-
-Landwirtschaft
-
-Anhang 841
+Anhang 839
 (Art. 1 Abs. 1)
 
 Weitere der Generaleinfuhrbewilligungspflicht
@@ -6989,9 +6969,7 @@ Tarifnummer
 0105. 1200
 0105. 9200
 
-41
-
-60
+39
 
 Warenbezeichnung
 
@@ -7002,3 +6980,7 @@ Warenbezeichnung
 – – Hühner, mit einem Gewicht von nicht mehr als 2000 g
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 23. Juni 2004 (AS 2004 3055).
+
+59
+
+60
