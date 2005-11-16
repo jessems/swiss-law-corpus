@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Internationales Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus (mit Anlage)"
 lang: "de"
-version: "2005-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20050527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20050527-de-pdf-a.pdf"
+version: "2005-11-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20051117/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20051117-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Schweizerische Ratifikationsurkunde hinterlegt am 23. September 2003
 Für die Schweiz in Kraft getreten am 23. Oktober 2003
 
-(Stand am 14. Juni 2005)
+(Stand am 28. Februar 2006)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -574,7 +574,7 @@ Art. 23
 die
 a)
 
-allen Staaten zur Teilnahme offenstehen;
+allen Staaten zur Teilnahme offen stehen;
 
 b)
 
@@ -727,13 +727,13 @@ SR 0.353.21
 
 Auslieferung
 
-Geltungsbereich am 27. Mai 2005
+Geltungsbereich am 17. November 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten*
@@ -741,10 +741,13 @@ Albanien
 Algerien*
 Antigua und Barbuda
 Äquatorialguinea
+Argentinien*
 Armenien
 Aserbaidschan
 Australien
+Bahamas*
 Bahrain*
+Bangladesch*
 Barbados
 Belarus*
 Belgien* **
@@ -753,6 +756,7 @@ Bhutan
 Bolivien
 Bosnien und Herzegowina
 Botsuana
+Brasilien*
 Brunei
 Bulgarien
 Burkina Faso
@@ -760,12 +764,12 @@ Chile*
 Cook-Inseln*
 Costa Rica
 Côte d'Ivoire
-Dänemark* **
+Dänemark* ** a
 Deutschland**
 Dominica
 Ecuador*
 El Salvador*
-Estland*
+Estland* **
 Finnland**
 Frankreich* **
 Gabun
@@ -774,10 +778,6 @@ Ghana
 Grenada
 Griechenland
 Guatemala*
-Guinea
-Honduras
-Indien
-Island*
 
 24. September 2003 B
 1. März
@@ -789,12 +789,17 @@ Island*
 2002 B
 7. Februar
 2003 B
+22. August
+2005
 16. März
 2004
 26. Oktober
 2001
 26. September 2002
+1. November 2005
 21. September 2004
+26. August
+2005 B
 18. September 2002
 6. Oktober
 2004
@@ -809,6 +814,7 @@ Island*
 10. Juni
 2003
 8. September 2000
+16. September 2005
 4. Dezember 2002 B
 15. April
 2002
@@ -844,14 +850,6 @@ Island*
 2004
 12. Februar
 2002
-14. Juli
-2003
-25. März
-2003
-22. April
-2003
-15. April
-2002
 
 24. Oktober
 2003
@@ -865,14 +863,17 @@ Island*
 2002
 9. März
 2003
+21. September 2005
 15. April
 2004
 10. April
 2002
 26. Oktober
 2002
+1. Dezember 2005
 21. Oktober
 2004
+25. September 2005
 18. Oktober
 2002
 5. November 2004
@@ -887,6 +888,8 @@ Island*
 2003
 10. April
 2002
+16. Oktober
+2005
 3. Januar
 2003
 15. Mai
@@ -928,14 +931,6 @@ Island*
 2004
 10. April
 2002
-13. August
-2003
-24. April
-2003
-22. Mai
-2003
-15. Mai
-2002
 
 16
 
@@ -948,10 +943,16 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Guinea
+Honduras
+Indien
+Irland
+Island*
 Israel*
 Italien**
+Jamaika
 Japan
 Jordanien*
 Kanada**
@@ -959,12 +960,14 @@ Kap Verde
 Kasachstan
 Kenia
 Kirgisistan
+Kiribati
 Kolumbien*
 Komoren
+Kongo (Kinshasa)
 Korea (Süd-)
 Kuba*
 Lesotho
-Lettland*
+Lettland* **
 Liberia
 Libyen
 Liechtenstein
@@ -987,19 +990,22 @@ Monaco*
 Mongolei
 Mosambik*
 Nauru
-Neuseeland*
-Nicaragua*
-Niederlande* **
-Aruba
-Niger
-Nigeria
-Norwegen* **
-Österreich**
 
+14. Juli
+2003
+25. März
+2003
+22. April
+2003
+30. Juni
+2005
+15. April
+2002
 10. Februar
 2003
 27. März
 2003
+16. September 2005
 11. Juni
 2002
 28. August
@@ -1014,8 +1020,11 @@ Norwegen* **
 2003
 2. Oktober
 2003 B
+15. September 2005
 14. September 2004
 25. September 2003
+28. Oktober
+2005
 17. Februar
 2004
 15. November 2001
@@ -1058,24 +1067,23 @@ Norwegen* **
 2003
 24. Mai
 2005
-4. November 2002
-14. November 2002
-7. Februar
-2002
-23. März
-2005
-30. September 2004 B
-16. Juni
-2003
-15. Juli
-2002
-15. April
-2002
 
+13. August
+2003
+24. April
+2003
+22. Mai
+2003
+30. Juli
+2005
+15. Mai
+2002
 12. März
 2003
 26. April
 2003
+16. Oktober
+2005
 11. Juli
 2002
 27. September 2003
@@ -1088,10 +1096,13 @@ Norwegen* **
 27. Juli
 2003
 1. November 2003
+15. Oktober
+2005
 14. Oktober
 2004
 25. Oktober
 2003
+27. November 2005
 18. März
 2004
 10. April
@@ -1139,20 +1150,6 @@ Norwegen* **
 2003
 23. Juni
 2005
-4. Dezember 2002
-14. Dezember 2002
-10. April
-2002
-23. März
-2005
-30. Oktober
-2004
-16. Juli
-2003
-14. August
-2002
-15. Mai
-2002
 17
 
 0.353.22
@@ -1164,8 +1161,16 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Neuseeland* b
+Nicaragua*
+Niederlandec
+Aruba
+Niger
+Nigeria
+Norwegen* **
+Österreich**
 Palau
 Panama
 Papua-Neuguinea
@@ -1203,86 +1208,24 @@ Togo
 Tonga
 Tunesien*
 Türkei*
-Turkmenistan
-Uganda
-Ukraine
-Ungarn* **
-Uruguay
-Usbekistan
-Venezuela*
-Vereinigte Staaten* **
 
-14. November 2001 B
-3. Juli
-2002
-30. September 2003 B
-30. November 2004
-10. November 2001
-7. Januar
+4. November 2002
+14. November 2002
+
+4. Dezember 2002
+14. Dezember 2002
+1. Januar
+1999
+23. März
+2005
+30. Oktober
 2004
-26. September 2003
-18. Oktober
-2002
-13. Mai
-2002
-9. Januar
-2003
-27. November 2002
-16. November 2001
-28. März
-2002
-27. September 2002
-12. März
-2002
-6. Juni
-2002
-23. September 2003
-24. September 2004 B
-10. Oktober
-2002
-30. März
-2004
-26. September 2003
-30. Dezember 2002
-13. September 2002
-23. September 2004
-9. April
-2002
-8. September 2000
-1. Mai
-2003
-5. Mai
-2003
-4. April
-2003 B
-24. April
-2005 B
 16. Juli
-2004
-22. Januar
-2003 B
-29. September 2004
-10. März
 2003
-9. Dezember 2002 B
-10. Juni
-2003
-28. Juni
+14. August
 2002
-7. Januar
-2005 B
-5. November 2003
-6. Dezember 2002
-14. Oktober
+15. Mai
 2002
-8. Januar
-2004
-9. Juli
-2001
-23. September 2003
-26. Juni
-2002
-
 10. April
 2002
 2. August
@@ -1353,22 +1296,75 @@ Vereinigte Staaten* **
 2003
 28. Juli
 2002
-6. Februar
-2005
-5. Dezember 2003
-5. Januar
-2003
-13. November 2002
-7. Februar
-2004
-10. April
-2002
-23. Oktober
-2003
-26. Juli
-2002
 
 18
+
+23. März
+2005
+30. September 2004 B
+16. Juni
+2003
+15. Juli
+2002
+15. April
+2002
+14. November 2001 B
+3. Juli
+2002
+30. September 2003 B
+30. November 2004
+10. November 2001
+7. Januar
+2004
+26. September 2003
+18. Oktober
+2002
+13. Mai
+2002
+9. Januar
+2003
+27. November 2002
+16. November 2001
+28. März
+2002
+27. September 2002
+12. März
+2002
+6. Juni
+2002
+23. September 2003
+24. September 2004 B
+10. Oktober
+2002
+30. März
+2004
+26. September 2003
+30. Dezember 2002
+13. September 2002
+23. September 2004
+9. April
+2002
+8. September 2000
+1. Mai
+2003
+5. Mai
+2003
+4. April
+2003 B
+24. April
+2005 B
+16. Juli
+2004
+22. Januar
+2003 B
+29. September 2004
+10. März
+2003
+9. Dezember 2002 B
+10. Juni
+2003
+28. Juni
+2002
 
 0.353.22
 
@@ -1379,27 +1375,73 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Turkmenistan
+Uganda
+Ukraine
+Ungarn* **
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela*
+Vereinigte Arabische Emirate*
+Vereinigte Staaten* **
 Vereinigtes Königreich**
 Vietnam*
 Zypern*
 
+7. Januar
+2005 B
+5. November 2003
+6. Dezember 2002
+14. Oktober
+2002
+8. Januar
+2004
+9. Juli
+2001
+31. Oktober
+2005 B
+23. September 2003
+23. September 2005 B
+26. Juni
+2002
 7. März
 2001
 25. September 2002 B
 30. November 2001
 
+6. Februar
+2005
+5. Dezember 2003
+5. Januar
+2003
+13. November 2002
+7. Februar
+2004
 10. April
+2002
+30. November 2005
+23. Oktober
+2003
+23. Oktober
+2005
+26. Juli
+2002
+10. April
+2002
 25. Oktober
+2002
 10. April
+2002
 
 *
 **
 
-2002
-2002
-2002
+a
+b
+c
 
 Vorbehalte und Erklärungen.
 Einwendungen.
@@ -1407,6 +1449,9 @@ Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentl
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereink. gilt nicht für die Färöer und für Grönland.
+Das Übereink. gilt nicht für Tokelau.
+Für das Königreich in Europa.
 
 19
 

@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convention internationale du 9 décembre 1999 pour la répression du financement du terrorisme (avec annexe)"
 lang: "fr"
-version: "2005-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20050527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20050527-fr-pdf-a.pdf"
+version: "2005-11-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20051117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20051117-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 14 juin 2005)
+(Etat le 28 février 2006)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -704,11 +704,13 @@ RS 0.353.21
 
 Extradition
 
-Champ d’application le 27 mai 2005
+Champ d'application le 17 novembre 2005
 Etats parties
 
 Ratification
 Adhésion (A)
+
+Entrée en vigueur
 
 Afghanistan
 Afrique du Sud
@@ -716,11 +718,14 @@ Albanie
 Algérie*
 Allemagne**
 Antigua-et-Barbuda
+Argentine*
 Arménie
 Australie
 Autriche**
 Azerbaïdjan
+Bahamas*
 Bahreïn*
+Bangladesh*
 Barbade
 Bélarus*
 Belgique* **
@@ -729,6 +734,7 @@ Bhoutan
 Bolivie
 Bosnie et Herzégovine
 Botswana
+Brésil*
 Brunéi
 Bulgarie
 Burkina Faso
@@ -738,201 +744,168 @@ Chili*
 Chypre*
 Colombie*
 Comores
+Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Cuba*
-Danemark* **
+Danemark* ** a
 Dominique
 Egypte*
 El Salvador*
+Emirats arabes unis*
 Equateur*
-Espagne* **
-Estonie*
-Etats-Unis* **
-Finlande**
-France* **
-Gabon
 
-24 septembre
+24 septembre 2003 A
 1er mai
+2003
 10 avril
-8 novembre
+2002
+8 novembre 2001
 17 juin
+2004
 11 mars
+2002 A
+22 août
+2005
 16 mars
-26 septembre
+2004
+26 septembre 2002
 15 avril
+2002
 26 octobre
-21 septembre
-18 septembre
+2001
+1er novembre 2005
+21 septembre 2004
+26 août
+2005 A
+18 septembre 2002
 6 octobre
+2004
 17 mai
+2004
 30 août
+2004
 22 mars
+2004
 7 janvier
+2002
 10 juin
-8 septembre
-4 décembre
+2003
+8 septembre 2000
+16 septembre 2005
+4 décembre 2002 A
 15 avril
-1er octobre
+2002
+1er octobre 2003 A
 19 février
+2002
 10 mai
-10 novembre
-30 novembre
-14 septembre
-25 septembre
+2002
+10 novembre 2001
+30 novembre 2001
+14 septembre 2004
+25 septembre 2003
+28 octobre
+2005
 17 février
+2004
 24 janvier
+2003
 13 mars
-15 novembre
+2002 A
+15 novembre 2001
 27 août
-24 septembre
+2002
+24 septembre 2004 A
 1er mars
+2005
 15 mai
-9 décembre
-9 avril
-22 mai
-26 juin
-28 juin
-7 janvier
-10 mars
+2003 A
+23 septembre 2005 A
+9 décembre 2003
+
+24 octobre
+2003
+31 mai
+2003
+10 mai
+2002
+10 avril
+2002
+17 juillet
+2004
+10 avril
+2002
+21 septembre 2005
+15 avril
+2004
+26 octobre
+2002
+15 mai
+2002
+10 avril
+2002
+1er décembre 2005
+21 octobre
+2004
+25 septembre 2005
+18 octobre
+2002
+5 novembre 2004
+16 juin
+2004
+29 septembre 2004
+21 avril
+2004
+10 avril
+2002
+10 juillet
+2003
+10 avril
+2002
+16 octobre
+2005
+3 janvier
+2003
+15 mai
+2002
+31 octobre
+2003
+10 avril
+2002
+9 juin
+2002
+10 avril
+2002
+10 avril
+2002
+14 octobre
+2004
+25 octobre
+2003
+27 novembre 2005
+18 mars
+2004
+23 février
+2003
+12 avril
+2002
+10 avril
+2002
+26 septembre 2002
+24 octobre
+2004
+31 mars
+2005
+14 juin
+2003
+23 octobre
+2005
+8 janvier
+2004
 
 16
-
-Entrée en vigueur
-
-2003 A
-2003
-2002
-2001
-2004
-2002 A
-2004
-2002
-2002
-2001
-2004
-2002
-2004
-2004
-2004
-2004
-2002
-2003
-2000
-2002 A
-2002
-2003 A
-2002
-2002
-2001
-2001
-2004
-2003
-2004
-2003
-2002 A
-2001
-2002
-2004 A
-2005
-2003 A
-2003
-2002
-2002
-2002
-2002
-2002
-2005
-
-24 octobre
-31 mai
-10 mai
-10 avril
-17 juillet
-10 avril
-15 avril
-26 octobre
-15 mai
-10 avril
-21 octobre
-18 octobre
-5 novembre
-16 juin
-29 septembre
-21 avril
-10 avril
-10 juillet
-10 avril
-3 janvier
-15 mai
-31 octobre
-10 avril
-9 juin
-10 avril
-10 avril
-14 octobre
-25 octobre
-18 mars
-23 février
-12 avril
-10 avril
-26 septembre
-24 octobre
-31 mars
-14 juin
-8 janvier
-9 mai
-21 juin
-26 juillet
-28 juillet
-10 avril
-9 avril
-
-2003
-2003
-2002
-2002
-2004
-2002
-2004
-2002
-2002
-2002
-2004
-2002
-2004
-2004
-2004
-2004
-2002
-2003
-2002
-2003
-2002
-2003
-2002
-2002
-2002
-2002
-2004
-2003
-2004
-2003
-2002
-2002
-2002
-2004
-2005
-2003
-2004
-2002
-2002
-2002
-2002
-2002
-2005
 
 0.353.22
 
@@ -943,6 +916,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Espagne* **
+Estonie* **
+Etats-Unis* **
+Finlande**
+France* **
+Gabon
 Géorgie*
 Ghana
 Grèce
@@ -953,17 +932,21 @@ Guinée équatoriale
 Honduras
 Hongrie* **
 Iles Cook*
+Iles Marshall
 Inde
+Irlande
 Islande*
 Israël*
 Italie**
+Jamaïque
 Japon
 Jordanie*
 Kazakhstan
 Kenya
 Kirghizistan
+Kiribati
 Lesotho
-Lettonie*
+Lettonie* **
 Libéria
 Libye
 Liechtenstein
@@ -976,19 +959,15 @@ Maldives
 Mali
 Malte
 Maroc
-Marshall, Iles
 Maurice*
 Mauritanie
-Mexique
-Micronésie
-Moldova*
-Monaco*
-Mongolie
-Mozambique*
-Nauru
-Nicaragua*
-Niger
 
+9 avril
+22 mai
+26 juin
+28 juin
+7 janvier
+10 mars
 27 septembre
 6 septembre
 16 avril
@@ -999,15 +978,19 @@ Niger
 25 mars
 14 octobre
 4 mars
+27 janvier
 22 avril
+30 juin
 15 avril
 10 février
 27 mars
+16 septembre
 11 juin
 28 août
 24 février
 27 juin
 2 octobre
+15 septembre
 12 novembre
 14 novembre
 5 mars
@@ -1022,21 +1005,17 @@ Niger
 28 mars
 11 novembre
 19 septembre
-27 janvier
 14 décembre
 30 avril
-20 janvier
-23 septembre
-10 octobre
-10 novembre
-25 février
-14 janvier
-24 mai
-14 novembre
-30 septembre
 
 Entrée en vigueur
 
+2002
+2002
+2002
+2002
+2002
+2005
 2002
 2002
 2004
@@ -1047,133 +1026,119 @@ Entrée en vigueur
 2003
 2002
 2004
-2003
-2002
-2003
-2003
-2002
-2003
 2003 A
-2003
-2003 A
-2001
-2002
-2003 A
-2002
-2003
-2003 A
-2003
-2004
-2003
-2003 A
-2004 A
-2002
-2001
-2002
-2003 A
-2004
-2003 A
-2003
-2002
-2002
-2001
-2004
 2003
 2005
 2002
+2003
+2003
+2005
+2002
+2003
+2003 A
+2003
+2003 A
+2005
+2001
+2002
+2003 A
+2002
+2003
+2003 A
+2003
+2004
+2003
+2003 A
 2004 A
+2002
+2001
+2002
+2004
+2003 A
 
+9 mai
+2002
+21 juin
+2002
+26 juillet
+2002
+28 juillet
+2002
+10 avril
+2002
+9 avril
+2005
 27 octobre
+2002
 6 octobre
+2002
 16 mai
+2004
 10 avril
+2002
 10 avril
+2002
 13 août
+2003
 9 mars
+2003
 24 avril
-13 novembre
+2003
+13 novembre 2002
 3 avril
-22 mai
-15 mai
-12 mars
-26 avril
-11 juillet
-27 septembre
-26 mars
-27 juillet
-1er novembre
-10 avril
-14 décembre
-4 avril
-8 août
-8 août
-22 mars
-5 décembre
-29 septembre
-24 octobre
-10 septembre
-20 mai
-27 mars
-10 avril
-19 octobre
+2004
 26 février
-13 janvier
-30 mai
-19 février
-23 octobre
-9 novembre
-10 avril
+2003
+22 mai
+2003
+30 juillet
+2005
+15 mai
+2002
+12 mars
+2003
+26 avril
+2003
+16 octobre
+2005
+11 juillet
+2002
+27 septembre 2003
 26 mars
-13 février
-23 juin
-14 décembre
-30 octobre
-
-2002
-2002
-2004
-2002
-2002
 2003
+27 juillet
 2003
-2003
-2002
-2004
-2003
-2002
-2003
-2003
-2002
-2003
-2003
-2003
-2003
-2002
-2002
-2003
-2002
-2003
-2003
-2003
-2004
-2003
-2003
-2004
-2002
-2002
-2002
-2003
+1er novembre 2003
+15 octobre
 2005
+10 avril
+2002
+14 décembre 2002
+4 avril
 2003
+8 août
+2002
+8 août
 2003
-2002
-2002
-2002
+22 mars
+2003
+5 décembre 2003
+29 septembre 2004
+24 octobre
+2003
+10 septembre 2003
+20 mai
 2004
-2003
+27 mars
+2002
+10 avril
+2002
+19 octobre
+2002
+13 janvier
 2005
-2002
-2004
+30 mai
+2003
 17
 
 0.353.22
@@ -1185,16 +1150,25 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mexique
+Micronésie
+Moldova*
+Monaco*
+Mongolie
+Mozambique*
+Nauru
+Nicaragua*
+Niger
 Nigéria
 Norvège* **
-Nouvelle-Zélande*
+Nouvelle-Zélande* b
 Ouganda
 Ouzbékistan
 Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas* **
+Pays-Bas* ** c
 Aruba
 Pérou
 Philippines*
@@ -1221,16 +1195,16 @@ Suède**
 Suisse
 Swaziland
 Syrie*
-Tadjikistan
-Tanzanie
-Thaïlande*
-Togo
-Tonga
-Tunisie*
-Turkménistan
-Turquie*
-Ukraine
 
+20 janvier
+23 septembre
+10 octobre
+10 novembre
+25 février
+14 janvier
+24 mai
+14 novembre
+30 septembre
 16 juin
 15 juillet
 4 novembre
@@ -1240,7 +1214,7 @@ Ukraine
 3 juillet
 30 septembre
 30 novembre
-7 février
+07 février
 23 mars
 10 novembre
 7 janvier
@@ -1267,20 +1241,20 @@ Ukraine
 23 septembre
 4 avril
 24 avril
-16 juillet
-22 janvier
-29 septembre
-10 mars
-9 décembre
-10 juin
-7 janvier
-28 juin
-6 décembre
 
 18
 
 Entrée en vigueur
 
+2003
+2002
+2002
+2001
+2004
+2003
+2005
+2002
+2004 A
 2003
 2002
 2002
@@ -1317,16 +1291,16 @@ Entrée en vigueur
 2003
 2003 A
 2005 A
-2004
-2003 A
-2004
-2003
-2002 A
-2003
-2005 A
-2002
-2002
 
+19 février
+23 octobre
+9 novembre
+10 avril
+26 mars
+13 février
+23 juin
+14 décembre
+30 octobre
 16 juillet
 14 août
 4 décembre
@@ -1363,19 +1337,19 @@ Entrée en vigueur
 23 octobre
 4 mai
 24 mai
-15 août
-21 février
-29 octobre
-9 avril
-8 janvier
-10 juillet
-6 février
-28 juillet
-5 janvier
 
 2003
 2002
 2002
+2002
+2004
+2003
+2005
+2002
+2004
+2003
+2002
+2002
 2003
 2002
 2002
@@ -1409,15 +1383,6 @@ Entrée en vigueur
 2003
 2003
 2005
-2004
-2003
-2004
-2003
-2003
-2003
-2005
-2002
-2003
 
 0.353.22
 
@@ -1428,34 +1393,94 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Tadjikistan
+Tanzanie
+Thaïlande*
+Togo
+Tonga
+Tunisie*
+Turkménistan
+Turquie*
+Ukraine
 Uruguay
+Vanuatu
 Venezuela*
 Vietnam*
 
+16 juillet
+22 janvier
+29 septembre
+10 mars
+9 décembre
+10 juin
+7 janvier
+28 juin
+6 décembre
 8 janvier
-2004
-23 septembre 2003
-25 septembre 2002 A
-
-7 février
-23 octobre
-25 octobre
+31 octobre
+23 septembre
+25 septembre
 
 *
 **
 
+a
+b
+c
+
+Entrée en vigueur
+
 2004
+2003 A
+2004
+2003
+2002 A
+2003
+2005 A
+2002
+2002
+2004
+2005 A
+2003
+2002 A
+
+15 août
+21 février
+29 octobre
+9 avril
+8 janvier
+10 juillet
+6 février
+28 juillet
+5 janvier
+7 février
+30 novembre
+23 octobre
+25 octobre
+
+2004
+2003
+2004
+2003
+2003
+2003
+2005
+2002
+2003
+2004
+2005
 2003
 2002
 
 Réserves et déclarations.
 Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO.
-Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections. Les textes en français et en anglais pourront être
+consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus
+à la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+La convention ne s'applique pas aux îles Féroé et au Groenland.
+La convention ne s'applique pas aux Tokélau.
+Pour le Royaume en Europe.
 
 19
 
