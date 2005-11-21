@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la Convention sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2005-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20050517/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20050517-fr-pdf-a.pdf"
+version: "2005-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20051122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20051122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 4 mars 20021
 Instrument de ratification déposé par la Suisse le 26 mars 2003
 Entré en vigueur pour la Suisse le 11 septembre 2003
 
-(Etat le 14 juin 2005)
+(Etat le 28 février 2006)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention du 5 juin 1992 sur la diversité biologique2, ci-après dénommée «la Convention»,
@@ -127,8 +127,7 @@ organisme vivant modifié soit exporté;
 
 e.
 
-«Importation» s’entend de tout mouvement transfrontière intentionnel à
-destination d’une Partie et en provenance d’une autre Partie;
+«Importation» s’entend de tout mouvement transfrontière intentionnel à destination d’une Partie et en provenance d’une autre Partie;
 
 f.
 
@@ -1059,7 +1058,7 @@ L’original du présent Protocole, dont les textes anglais, arabe, chinois, esp
 français et russe font également foi, sera déposé auprès du Secrétaire général de
 l’Organisation des Nations Unies.
 En foi de quoi, les soussignés, à ce dûment habilités, ont signé le présent Protocole.
-Fait à Montréal le vingt-neuf janvier deux mille.
+Fait à Montréal, le vingt-neuf janvier deux mille.
 (Suivent les signatures)
 
 21
@@ -1334,7 +1333,7 @@ géographiques, climatiques et écologiques du milieu récepteur potentiel proba
 
 Prévention des risques biotechnologiques - Prot.
 
-Champ d’application le 17 mai 2005
+Champ d'application le 22 novembre 2005
 Etats parties
 
 Ratification
@@ -1365,6 +1364,8 @@ Bulgarie
 Burkina Faso
 Cambodge
 Cameroun
+Cap-Vert
+Chinea
 Chypre
 Colombie
 Communauté européenne
@@ -1373,7 +1374,7 @@ Congo (Kinshasa)
 Corée (Nord)
 Croatie
 Cuba
-Danemark
+Danemarkb
 Djibouti
 Dominique
 Egypte
@@ -1381,60 +1382,53 @@ El Salvador
 Equateur
 Erythrée
 Espagne
-Estonie
-Ethiopie
-Fidji
 
 14 août
+2003 A
 8 février
+2005 A
 5 août
-20 novembre
-10 septembre
+2004
+20 novembre 2003
+10 septembre 2003
 30 avril
+2004 A
 27 août
+2002
 1er avril
+2005 A
 15 janvier
+2004
 5 février
-6 septembre
+2004
+6 septembre 2002 A
 26 août
+2002 A
 15 avril
+2004
 12 février
+2004 A
 2 mars
-26 août
-22 avril
-11 juin
-24 novembre
-13 octobre
-4 août
-17 septembre
-20 février
-5 décembre
-20 mai
-
-2003 A
-2005 A
-2004
-2003
-2003
-2004 A
-2002
-2005 A
-2004
-2004
-2002 A
-2002 A
-2004
-2004 A
 2005
+26 août
 2002 A
+22 avril
 2002
+11 juin
 2002
-2003 A
+24 novembre 2003 A
+13 octobre
 2000
+4 août
 2003
-2003 A
+17 septembre 2003 A
+20 février
 2003
-2003 A
+1er novembre 2005 A
+8 juin
+2005
+5 décembre 2003 A
+20 mai
 2003
 
 12 novembre
@@ -1460,6 +1454,8 @@ Fidji
 2 novembre
 16 décembre
 11 septembre
+30 janvier
+6 septembre
 4 mars
 11 septembre
 
@@ -1486,6 +1482,8 @@ Fidji
 2003
 2003
 2003
+2006
+2005
 2004
 2003
 
@@ -1502,26 +1500,6 @@ Fidji
 30 janvier
 10 mars
 16 janvier
-24 mars
-9 octobre
-5 juin
-
-2002
-2005 A
-2003
-2002
-2002
-2002
-2002 A
-2004 A
-2003
-2003
-2003
-2005 A
-2002
-2004
-2003
-2001
 
 11 septembre
 21 juin
@@ -1536,9 +1514,6 @@ Fidji
 11 septembre
 8 juin
 11 septembre
-22 juin
-7 janvier
-11 septembre
 
 2003
 2005
@@ -1553,9 +1528,20 @@ Fidji
 2003
 2005
 2003
-2004
-2004
+
+2002
+2005 A
 2003
+2002
+2002
+2002
+2002 A
+2004 A
+2003
+2003
+2003
+2005 A
+2002
 
 27
 
@@ -1568,6 +1554,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Estonie
+Ethiopie
+Fidji
 Finlande
 France
 Gambie
@@ -1577,7 +1566,6 @@ Grenade
 Guatemala
 Hongrie
 Iles Marshall
-Iles Salomon
 Inde
 Indonésie
 Iran
@@ -1586,18 +1574,22 @@ Italie
 Japon
 Jordanie
 Kenya
+Kirghizistan
 Kiribati
 Laos
 Lesotho
 Lettonie
 Libéria
+Libye
 Lituanie
 Luxembourg
+Macédoine
 Madagascar
 Malaisie
 Maldives
 Mali
 Maurice
+Mauritanie
 Mexique
 Moldova
 Mongolie
@@ -1605,15 +1597,10 @@ Mozambique
 Namibie
 Nauru
 Nicaragua
-Niger
-Nigéria
-Nioué
-Norvège
-Nouvelle-Zélande
-Oman
-Ouganda
-Palaos
 
+24 mars
+9 octobre
+5 juin
 9 juillet
 7 avril
 9 juin
@@ -1623,7 +1610,6 @@ Palaos
 28 octobre
 13 janvier
 27 janvier
-28 juillet
 17 janvier
 3 décembre
 20 novembre
@@ -1632,18 +1618,22 @@ Palaos
 21 novembre
 11 novembre
 24 janvier
+5 octobre
 20 avril
 3 août
 20 septembre
 13 février
 15 février
+14 juin
 7 novembre
 28 août
+14 juin
 24 novembre
 9 septembre
 3 septembre
 28 août
 11 avril
+22 juillet
 27 août
 4 mars
 22 juillet
@@ -1651,14 +1641,6 @@ Palaos
 10 février
 12 novembre
 28 août
-30 septembre
-15 juillet
-8 juillet
-10 mai
-24 février
-11 avril
-30 novembre
-13 juin
 
 28
 
@@ -1666,6 +1648,9 @@ Entrée en vigueur
 
 2004
 2003
+2001
+2004
+2003
 2004
 2003 A
 2004
@@ -1673,7 +1658,6 @@ Entrée en vigueur
 2004 A
 2004
 2003 A
-2004 A
 2003
 2004
 2003
@@ -1682,18 +1666,22 @@ Entrée en vigueur
 2003 A
 2003
 2002
+2005 A
 2004
 2004 A
 2001 A
 2004 A
 2002 A
+2005 A
 2003
 2002
+2005
 2003
 2003
 2002 A
 2002
 2002 A
+2005 A
 2002
 2003
 2003 A
@@ -1701,106 +1689,71 @@ Entrée en vigueur
 2005
 2001 A
 2002
-2004
-2003
-2002 A
-2001
-2005
-2003 A
-2001
-2003
 
-7 octobre
-11 septembre
-7 septembre
-11 septembre
-19 août
-5 mai
-26 janvier
-12 avril
-11 septembre
-26 octobre
-11 septembre
-3 mars
-18 février
-12 février
 22 juin
+2004
+7 janvier
+2004
+11 septembre 2003
+7 octobre
+2004
+11 septembre 2003
+7 septembre 2004
+11 septembre 2003
+19 août
+2004
+5 mai
+2004
+26 janvier
+2005
+12 avril
+2004
+11 septembre 2003
+11 septembre 2003
+3 mars
+2005
+18 février
+2004
+12 février
+2004
+22 juin
+2004
 19 février
+2004
 9 février
-11 septembre
+2004
+11 septembre 2003
+3 janvier
+2006
 19 juillet
-1er novembre
-11 septembre
+2004
+1er novembre 2004
+11 septembre 2003
 13 mai
-11 septembre
+2004
+11 septembre 2003
+12 septembre 2005
 5 février
-11 septembre
+2004
+11 septembre 2003
+12 septembre 2005
 22 février
-2 décembre
-11 septembre
-11 septembre
-11 septembre
-11 septembre
-11 septembre
+2004
+2 décembre 2003
+11 septembre 2003
+11 septembre 2003
+11 septembre 2003
 20 octobre
-11 septembre
+2005
+11 septembre 2003
+11 septembre 2003
+20 octobre
+2003
+11 septembre 2003
 11 mai
-11 septembre
-11 septembre
-29 décembre
-13 octobre
-11 septembre
-11 septembre
-25 mai
-11 septembre
-11 septembre
-11 septembre
-
-2004
-2003
-2004
-2003
-2004
-2004
 2005
-2004
-2003
-2004
-2003
-2005
-2004
-2004
-2004
-2004
-2004
-2003
-2004
-2004
-2003
-2004
-2003
-2004
-2003
-2004
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2005
-2003
-2003
-2004
-2003
-2003
-2003
-2005
-2003
-2003
-2003
+11 septembre 2003
+11 septembre 2003
 
 0.451.431
 
@@ -1811,76 +1764,106 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Niger
+Nigéria
+Nioué
+Norvège
+Nouvelle-Zélandec
+Oman
+Ouganda
+Palaos
 Panama
-1er mai
+Papouasie-Nouvelle-Guinée
 Paraguay
-10 mars
 Pays-Bas
-8 janvier
 Pérou
-14 avril
 Pologne
-10 décembre
 Portugal
-30 septembre
 République tchèque
-8 octobre
 Roumanie
-30 juin
 Royaume-Uni
-19 novembre
 Rwanda
-22 juillet
+Sainte-Lucie
 Saint-Kitts-et-Nevis
-23 mai
-Saint-Vincent-et-les Grenadines27 août
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
 Samoa
-30 mai
 Sénégal
-8 octobre
 Seychelles
-13 mai
 Slovaquie
-24 novembre
 Slovénie
-20 novembre
+Soudan
 Sri Lanka
-28 avril
 Suède
-8 août
 Suisse
-26 mars
 Syrie*
-1er avril
 Tadjikistan
-12 février
 Tanzanie
-24 avril
+Thaïlande
 Togo
-2 juillet
 Tonga
-18 septembre
 Trinité-et-Tobago
-5 octobre
 Tunisie
-22 janvier
 Turquie
-24 octobre
 Ukraine
-6 décembre
 Venezuela
+
+30 septembre
+15 juillet
+8 juillet
+10 mai
+24 février
+11 avril
+30 novembre
+13 juin
+1er mai
+14 octobre
+10 mars
+8 janvier
+14 avril
+10 décembre
+30 septembre
+8 octobre
+30 juin
+19 novembre
+22 juillet
+16 juin
+23 mai
+27 août
+28 juillet
+30 mai
+8 octobre
 13 mai
-Vietnam
-21 janvier
-Zambie
-27 avril
-Zimbabwe
-25 février
-*
+24 novembre
+20 novembre
+13 juin
+28 avril
+8 août
+26 mars
+1er avril
+12 février
+24 avril
+10 novembre
+2 juillet
+18 septembre
+5 octobre
+22 janvier
+24 octobre
+6 décembre
+13 mai
 
 Entrée en vigueur
 
+2004
+2003
+2002 A
+2001
+2005
+2003 A
+2001
+2003
 2002
+2005 A
 2004
 2002
 2004
@@ -1890,19 +1873,23 @@ Entrée en vigueur
 2003
 2003
 2004
+2005 A
 2001 A
 2003 A
+2004 A
 2002
 2003
 2004
 2003
 2002
+2005 A
 2004
 2002
 2002
 2004 A
 2004 A
 2003 A
+2005 A
 2004
 2003 A
 2000 A
@@ -1910,11 +1897,17 @@ Entrée en vigueur
 2003
 2002 A
 2002
-2004 A
-2004 A
-2005
 
+29 décembre
+13 octobre
 11 septembre
+11 septembre
+25 mai
+11 septembre
+11 septembre
+11 septembre
+11 septembre
+12 janvier
 8 juin
 11 septembre
 13 juillet
@@ -1924,12 +1917,15 @@ Entrée en vigueur
 28 septembre
 17 février
 20 octobre
+14 septembre
 11 septembre
 25 novembre
+26 octobre
 11 septembre
 6 janvier
 11 août
 22 février
+11 septembre
 11 septembre
 26 juillet
 11 septembre
@@ -1937,6 +1933,7 @@ Entrée en vigueur
 30 juin
 12 mai
 11 septembre
+8 février
 30 septembre
 17 décembre
 11 septembre
@@ -1944,54 +1941,92 @@ Entrée en vigueur
 24 janvier
 11 septembre
 11 septembre
-20 avril
-25 juillet
-26 mai
 
-2003
-2004
-2003
-2004
-2004
-2004
-2003
-2003
-2004
 2004
 2003
 2003
 2003
-2004
-2004
-2004
-2003
-2004
-2003
-2003
-2004
-2004
-2003
-2004
+2005
 2003
 2003
 2003
+2003
+2006
+2004
+2003
+2004
+2004
 2004
 2003
 2003
 2004
 2004
 2005
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+2003
+2003
+2004
+2003
+2004
+2004
+2004
+2003
+2005
+2004
+2003
+2003
+2004
+2004
+2003
+2006
+2004
+2003
+2003
+2003
+2004
+2003
+2003
 
 29
 
 0.451.431
 
-30
-
 Protection de la nature et du paysage
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Vietnam
+Zambie
+Zimbabwe
+
+21 janvier
+27 avril
+25 février
+
+Entrée en vigueur
+
+2004 A
+2004 A
+2005
+
+20 avril
+25 juillet
+26 mai
+
+2004
+2004
+2005
+
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+pourront être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+a La Chine déclare le 8 juin 2005 que le Protocole ne s'applique pas aux Régions
+administratives spéciales de Hong Kong et Macao.
+b Exclusion territoriale à l'égard des îles Féroés et Groenland
+c Le Protocole ne s'applique pas aux Tokélaou.
+
+30
