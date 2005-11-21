@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo"
 lang: "fr"
-version: "2005-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20050623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20050623-fr-pdf-a.pdf"
+version: "2005-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20051122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20051122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 démocratique du Congo
-du 22 juin 2005 (Etat le 28 juin 2005)
+du 22 juin 2005 (Etat le 22 novembre 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -112,8 +112,7 @@ paiement, les dépôts, les créances et reconnaissances de dette, les titres et
 options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
 ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
 de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à
-des fonds ou à d’autres ressources financières et tout autre instrument de
-financement des exportations;
+des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 
 b.
 
@@ -197,17 +196,363 @@ La présente ordonnance entre en vigueur le 23 juin 2005.
 
 3
 
+4
+
+5
+
+Frank Kakolele
+
+Jérôme
+
+Germain
+
+Thomas
+
+BWAMBALE
+
+KAKWAVU
+BUKANDE
+
+KATANGA
+
+LUBANGA
+
+Jérôme Kakwavu
+
+Frank Kakorere Bwambale
+
+Frank Kakorere
+
+ALIAS
+
+Ituri
+
+DATE OF BIRTH/
+PLACE OF BIRTH
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 10 nov. 2005 (RO 2005 5041).
+
+FIRST NAME
+
+LAST NAME
+
+Arrested in Kinshasa in
+March 2005.
+
+Under house arrest in Kinshasa
+since March 2005.
+Congolese
+
+Known as:
+«Commandant Jérôme»
+Congolese
+
+Congolese
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
 946.231.12
+Annexe5
+(art. 2, al. 1, et 4, al. 1)
+
+President of the UPC/L, one
+of the armed groups and
+militias referred to in
+paragraph 20 of Res. 1493
+(2003).
+
+Former RCD-ML leader. The
+RCD-ML is one of the armed
+groups and militias referred to
+in paragraph 20 of Res. 1493
+(2003).
+Former President of
+UCD/FAPC. Given the rank
+of General in the FARDC in
+December 2004.
+FRPI chief. Appointed
+General in the FARDC in
+December 2004.
+
+DESIGNATION/ JUSTIFICATION
+
+Personnes physiques, entreprises et entités soumises aux mesures de coercition prévues aux art. 2 et 4
 
 Commerce extérieur
 
-Annexe
-(art. 2, al. 1, et 4, al. 1)
+5
 
-Personnes physiques, entreprises et entités soumises
-aux mesures de coercition prévues art. 2 et 4
-La présente annexe ne comporte encore aucune entrée étant donné que le comité de
-sanctions compétent du Conseil de sécurité des Nations Unies n’a pas encore publié
-de liste de noms.
+FIRST NAME
 
-4
+Khawa Panga
+
+Douglas
+
+Sylvestre
+
+Dr Ignace
+
+Jules
+
+LAST NAME
+
+MANDRO
+
+MPANO
+
+MUDACUMURA
+
+MURWANASHYAKA
+
+MUTEBUTSI
+
+Mesures à l'encontre du Congo
+
+Jules Mutebuzi
+
+Jules Mutebusi
+
+Ignace
+
+Yves Andoul Karim
+
+South Kivu
+
+20.08.1973
+
+Kawa Panga Mandro
+Kawa Mandro
+
+Bunia
+
+DATE OF BIRTH/
+PLACE OF BIRTH
+
+Kawa Panga
+
+ALIAS
+
+Known as:
+«Colonel Mutebutsi»
+
+Currently detained in Rwanda.
+
+Congolese ( South Kivu)
+
+Resident in Germany
+
+Known as:
+«Radja»
+«Mupenzi Bernard»
+«General Major Mupenzi»
+Rwandan
+
+Rwandan
+
+Based in Goma
+
+Congolese
+
+Known as:
+«Chief Kahwa»
+«Kawa»
+
+Congolese
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Former FARDC Deputy
+Military Regional
+Commander. Joined forces
+with other elements of former
+RCD-G.
+
+President of FDLR, one of
+the armed groups and militias
+referred to in paragraph 20 of
+Res. 1493 (2003).
+
+FDLR Commander on the
+ground. The FDLR is one of
+the armed groups and militias
+referred to in paragraph 20 of
+Res. 1493 (2003).
+
+Manager of the Compagnie
+Aérienne des Grands Lacs
+and of Great Lakes Business
+Company.
+
+Ex-President of PUSIC, one
+of the armed groups and
+militias referred to in
+paragraph 20 of Res. 1493
+(2003). In prison in Bunia
+since 04/05.
+
+DESIGNATION/ JUSTIFICATION
+
+946.231.12
+
+6
+
+FIRST NAME
+
+Matthieu, Cui
+
+Floribert Ngabu
+
+Laurent
+
+James
+
+Dieudonné
+
+Bosco
+
+LAST NAME
+
+NGUDJOLO
+
+NJABU
+
+NKUNDA
+
+NYAKUNI
+
+OZIA MAZIO
+
+TAGANDA
+
+Commerce extérieur
+
+Bosco Ntagenda
+
+Bosco Ntaganda
+
+Ozia Mazio
+
+Laurent Nkunda Mahoro
+Batware
+
+Laurent Nkundabatware
+
+Known as:
+«Omari»
+«Mr Omari»
+Congolese
+
+06.06.1949
+
+Known as:
+«Terminator»
+«Major»
+
+Congolese
+
+Known as:
+«General Nkunda»
+Ugandan
+
+Currently unlocated. Sightings
+in Rwanda and Goma.
+
+Ariwara, DRC
+
+North Kivu/
+Rutshuru
+
+Congolese
+
+Floribert Ngabu Ndjabu
+Laurent Nkunda Bwatare
+
+«Colonel» or «General»
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Floribert Ndjabu
+06.02.1967
+
+DATE OF BIRTH/
+PLACE OF BIRTH
+
+Arrested and placed under house
+arrest in Kinshasa since
+March 2005.
+
+Floribert Njabu
+
+Cui Ngudjolo
+
+ALIAS
+
+UPC/L military commander.
+The UPC/L is one of the
+armed groups and militias
+referred to in paragraph 20 of
+Res. 1493 (2003).
+
+Trade partnership with
+Commandant Jerome.
+President of FEC in
+Aru territory.
+
+Former RCD-G General.
+Joined forces with other
+elements of former RCD-G.
+
+FNI Chief of Staff and former
+Chief of Staff of the FRPI,
+one of the armed groups and
+militias referred to in
+paragraph 20 of Res. 1493
+(2003). Arrested by MONUC
+in Bunia in October 2003.
+President of FNI, one of the
+armed groups and militias
+referred to in paragraph 20 of
+Res. 1493 (2003).
+
+DESIGNATION/ JUSTIFICATION
+
+946.231.12
+
+7
+
+TOUS POUR LA
+PAIX ET LE
+DEVELOPPEMENT
+(NGO)
+
+LAST NAME
+
+FIRST NAME
+
+Mesures à l'encontre du Congo
+
+TPD
+
+ALIAS
+
+Goma, North
+Kivu
+
+DATE OF BIRTH/
+PLACE OF BIRTH
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+DESIGNATION/ JUSTIFICATION
+
+946.231.12
+
+946.231.12
+
+8
+
+Commerce extérieur
