@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Internationales Übereinkommen vom 15. Dezember 1997 zur Bekämpfung terroristischer Bombenanschläge"
 lang: "de"
-version: "2005-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20050607/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20050607-de-pdf-a.pdf"
+version: "2005-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20051122/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20051122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 23. September 2003
 In Kraft getreten für die Schweiz am 23. Oktober 2003
 
-(Stand am 14. Juni 2005)
+(Stand am 28. Februar 2006)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend
@@ -63,7 +63,8 @@ zur Verfolgung und Bestrafung der Täter zu verstärken,
 in der Erwägung, dass solche Handlungen der Völkergemeinschaft insgesamt Anlass
 zu ernster Besorgnis geben,
 unter Hinweis darauf, dass die Tätigkeiten der Streitkräfte der Staaten durch Regeln
-des Völkerrechts erfasst werden, die ausserhalb des Rahmens dieses Übereinkommens liegen, und dass das Ausnehmen bestimmter Handlungen vom Geltungsbereich des Übereinkommens nicht bedeutet, dass ansonsten rechtswidrige Handlungen entschuldigt oder für rechtmässig erklärt werden oder dass die Strafverfolgung nach anderen Gesetzen verhindert wird,
+des Völkerrechts erfasst werden, die ausserhalb des Rahmens dieses Übereinkommens liegen, und dass das Ausnehmen bestimmter Handlungen vom Geltungsbereich des Übereinkommens nicht bedeutet, dass ansonsten rechtswidrige
+Handlungen entschuldigt oder für rechtmässig erklärt werden oder dass die Strafverfolgung nach anderen Gesetzen verhindert wird,
 sind wie folgt übereingekommen:
 Art. 1
 Im Sinne dieses Übereinkommens
@@ -100,9 +101,9 @@ Bekämpfung terroristischer Bombenanschläge
 
 Streitkräfte unterstützen und deren Befehlsgewalt, Aufsicht und Verantwortung
 förmlich unterstellt sind;
-5. bedeutet «öffentlicher Ort» die Teile eines Gebäudes, eines Geländes, einer Strasse, einer Wasserstrasse oder einer sonstigen Örtlichkeit, die der Öffentlichkeit ständig, zu bestimmten Zeiten oder gelegentlich zugänglich sind oder offenstehen, und
+5. bedeutet «öffentlicher Ort» die Teile eines Gebäudes, eines Geländes, einer Strasse, einer Wasserstrasse oder einer sonstigen Örtlichkeit, die der Öffentlichkeit ständig, zu bestimmten Zeiten oder gelegentlich zugänglich sind oder offen stehen, und
 umfasst alle für Gewerbe, Kultur, geschichtliche, bildungsmässige, religiöse oder
-amtliche Zwecke, für Unterhaltung oder Erholung genutzten oder sonstigen Örtlichkeiten, die in gleicher Weise der Öffentlichkeit zugänglich sind oder offenstehen;
+amtliche Zwecke, für Unterhaltung oder Erholung genutzten oder sonstigen Örtlichkeiten, die in gleicher Weise der Öffentlichkeit zugänglich sind oder offen stehen;
 6. bedeutet «öffentliches Verkehrssystem» alle öffentlichen oder privatwirtschaftlichen Einrichtungen, Beförderungsmittel und sonstigen Mittel, die im Rahmen
 öffentlich zugänglicher Dienstleistungen zur Beförderung von Personen oder Gütern
 eingesetzt werden.
@@ -486,9 +487,9 @@ Staat in Kraft.
 
 10
 
-Bekämpfung terroristischer Bombenanschläge
-
 0.353.21
+
+Bekämpfung terroristischer Bombenanschläge
 
 Art. 23
 1. Jeder Vertragsstaat kann dieses Übereinkommen durch eine an den Generalsekretär der Vereinten Nationen gerichtete schriftliche Notifikation kündigen.
@@ -503,21 +504,20 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 
 (Es folgen die Unterschriften)
 
-11
-
-0.353.21
-
-Auslieferung
-
-Geltungsbereich am 7. Juni 2005
+Geltungsbereich am 22. November 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
+
+11
+
+0.353.21
 
 Afghanistan
+Ägypten*
 Albanien
 Algerien*
 Andorra
@@ -546,8 +546,8 @@ China*
 Hongkong
 Macau
 Costa Rica
-Côte d’Ivoire
-Dänemark* **
+Côte d'Ivoire
+Dänemark* ** a
 Deutschland* **
 Dominica
 Dschibuti
@@ -560,8 +560,16 @@ Georgien
 Ghana
 Grenada
 Griechenland
+Guatemala
+Guinea
+Honduras
+12
+
+Auslieferung
 
 24. September 2003 B
+9. August
+2005
 22. Januar
 2002 B
 8. November 2001
@@ -631,9 +639,15 @@ Griechenland
 13. Dezember 2001 B
 27. Mai
 2003
+12. Februar
+2002 B
+7. September 2000 B
+25. März
+2003 B
 
 24. Oktober
 2003
+8. September 2005
 21. Februar
 2002
 8. Dezember 2001
@@ -708,8 +722,12 @@ Griechenland
 2002
 26. Juni
 2003
-
-12
+14. März
+2002
+23. Mai
+2001
+24. April
+2003
 
 0.353.21
 
@@ -720,15 +738,14 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Guatemala
-Guinea
-Honduras
 Indien* **
+Irland
 Island*
 Israel* **
 Italien**
+Jamaika
 Japan**
 Jemen
 Kamerun
@@ -737,6 +754,7 @@ Kap Verde
 Kasachstan
 Kenia
 Kirgisistan
+Kiribati
 Kolumbien*
 Komoren
 Korea (Süd-)
@@ -749,6 +767,7 @@ Lettland
 Liberia
 Libyen
 Liechtenstein
+Litauen
 Luxemburg
 Madagaskar
 Malawi
@@ -766,20 +785,18 @@ Moldau* **
 Monaco*
 Mongolei
 Mosambik*
-Myanmar*
 
-12. Februar
-2002 B
-7. September 2000 B
-25. März
-2003 B
 22. September 1999
+30. Juni
+2005
 15. April
 2002
 10. Februar
 2003
 16. April
 2003
+9. August
+2005 B
 16. November 2001
 23. April
 2001 B
@@ -793,6 +810,7 @@ Myanmar*
 16. November 2001 B
 1. Mai
 2001 B
+15. September 2005 B
 14. September 2004 B
 25. September 2003
 17. Februar
@@ -810,6 +828,8 @@ Myanmar*
 2003 B
 22. September 2000 B
 26. November 2002 B
+17. März
+2004
 6. Februar
 2004
 24. September 2003
@@ -837,22 +857,18 @@ Myanmar*
 7. September 2000 B
 14. Januar
 2003 B
-12. November 2001 B
 
-14. März
-2002
 23. Mai
 2001
-24. April
-2003
-23. Mai
-2001
+30. Juli
+2005
 15. Mai
 2002
 12. März
 2003
 16. Mai
 2003
+8. September 2005
 16. Dezember 2001
 23. Mai
 2001
@@ -866,6 +882,8 @@ Myanmar*
 16. Dezember 2001
 31. Mai
 2001
+15. Oktober
+2005
 14. Oktober
 2004
 25. Oktober
@@ -885,6 +903,8 @@ Myanmar*
 23. Mai
 2001
 26. Dezember 2002
+16. April
+2004
 7. März
 2004
 24. Oktober
@@ -915,7 +935,6 @@ Myanmar*
 2001
 13. Februar
 2003
-12. Dezember 2001
 13
 
 0.353.21
@@ -927,11 +946,13 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Neuseeland**
+Myanmar*
+Nauru
+Neuseeland** b
 Nicaragua
-Niederlande
+Niederlande* ** c
 Aruba*
 Niger
 Norwegen
@@ -949,6 +970,7 @@ Ruanda
 Rumänien
 Russland
 St. Kitts und Nevis
+St. Vincent und die Grenadinen
 San Marino
 Schweden**
 Schweiz
@@ -971,10 +993,10 @@ Trinidad und Tobago
 Tschechische Republik
 Tunesien*
 Türkei*
-Turkmenistan
-Uganda
-Ukraine*
 
+12. November 2001 B
+2. August
+2005 B
 4. November 2002 B
 17. Januar
 2003 B
@@ -1006,6 +1028,7 @@ Ukraine*
 8. Mai
 2001
 16. November 2001 B
+15. September 2005 B
 12. März
 2002 B
 6. September 2001
@@ -1042,12 +1065,9 @@ Ukraine*
 2005 B
 30. Mai
 2002
-25. Juni
-1999
-5. November 2003
-26. März
-2002 B
 
+12. Dezember 2001
+1. September 2005
 4. Dezember 2002
 16. Februar
 2003
@@ -1080,6 +1100,8 @@ Ukraine*
 7. Juni
 2001
 16. Dezember 2001
+15. Oktober
+2005
 11. April
 2002
 6. Oktober
@@ -1122,11 +1144,6 @@ Ukraine*
 2005
 29. Juni
 2002
-23. Mai
-2001
-5. Dezember 2003
-25. April
-2002
 
 14
 
@@ -1139,20 +1156,30 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Turkmenistan
+Uganda
+Ukraine*
 Ungarn*
 Uruguay*
 Usbekistan
 Venezuela*
+Vereinigte Arabische Emirate*
 Vereinigte Staaten* **
 Vereinigtes Königreich**
 Zypern*
 
+25. Juni
+1999
+5. November 2003
+26. März
+2002 B
 13. November 2001
 10. November 2001
 30. November 1998
 23. September 2003
+23. September 2005 B
 26. Juni
 2002
 7. März
@@ -1160,12 +1187,19 @@ Zypern*
 24. Januar
 2001
 
+23. Mai
+2001
+5. Dezember 2003
+25. April
+2002
 13. Dezember 2001
 10. Dezember 2001
 23. Mai
 2001
 23. Oktober
 2003
+23. Oktober
+2005
 26. Juli
 2002
 23. Mai
@@ -1176,12 +1210,19 @@ Zypern*
 *
 **
 
+a
+b
+c
+
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereink. gilt nicht für die Färöer-Inseln und Grönland.
+Das Übereink. gilt nicht für Tokelau.
+Für das Königreich in Europa.
 
 15
 
