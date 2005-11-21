@@ -4,32 +4,31 @@ sr: "0.232.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/620_620_620"
 title: "Convenzione di Parigi del 20 marzo 1883 per la protezione della proprietà industriale, riveduta a Stoccolma il 14 luglio 1967"
 lang: "it"
-version: "2003-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20030728/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20030728-it-pdf-a.pdf"
+version: "2005-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20051122/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20051122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Il testo ufficiale italiano è stato stabilito in virtù dell’articolo 29 (1) (b)1
 
+0.232.04
+
 Convenzione d’Unione di Parigi
 per la protezione della proprietà industriale
 riveduta a Stoccolma il 14 luglio 1967
-
-0.232.04
-
 Conchiusa a Stoccolma il 14 luglio 1967
 Approvata dall’Assemblea federale il 2 dicembre 19692
 Istrumento di ratificazione depositato dalla Svizzera il 26 gennaio 1970
 Entrata in vigore per la Svizzera il 26 aprile 1970
 
-(Stato 5 agosto 2003)
+(Stato 28 febbraio 2006)
 
 Art. 1
 
 [Istituzione dell’Unione; settore della proprietà industriale]
 
-1) I paesi ai quali si applica la presente Convenzione sono costituiti in Unione per
-la protezione della proprietà industriale.
+1) I paesi ai quali si applica la presente Convenzione sono costituiti in Unione per la
+protezione della proprietà industriale.
 2) La protezione della proprietà industriale ha per oggetto i brevetti d’invenzione, i
 modelli d’utilità, i disegni o modelli industriali, i marchi di fabbrica o di commercio,
 i marchi di servizio, il nome commerciale e le indicazioni di provenienza o denominazioni d’origine, nonché la repressione della concorrenza sleale.
@@ -52,7 +51,6 @@ ogni lesione dei loro diritti, sempreché siano adempiute le condizioni e le for
 imposte agli stessi nazionali.
 2) Tuttavia, nessun obbligo di domicilio o di stabilimento nel paese dove è domandata la protezione potrà essere richiesto ai cittadini dei paesi dell’Unione per il
 godimento d’uno qualunque dei diritti di proprietà industriale.
-
 RU 1970 620; FF 1968 II 905
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -81,17 +79,20 @@ dell’Unione che siano domiciliati o abbiano stabilimenti industriali o commerc
 effettivi e seri sul territorio di uno dei paesi dell’Unione.
 Art. 4
 
-[A. a I. Brevetti, modelli d’utilità, disegni e modelli industriali, marchi, certificati d’autore d’invenzione: diritto di priorità.
+[A. a I. Brevetti, modelli d’utilità, disegni e modelli industriali,
+marchi, certificati d’autore d’invenzione: diritto di priorità.
 G. Brevetti: divisione della domanda]
 
 A. – 1) Chiunque avrà regolarmente depositato in uno dei paesi dell’Unione una
 domanda di brevetto d’invenzione, di modello d’utilità, di disegno o modello industriale, di marchio di fabbrica o di commercio, o il suo avente causa, godrà, per
-eseguire il deposito negli altri paesi, d’un diritto di priorità entro i termini sotto indicati.
+eseguire il deposito negli altri paesi, d’un diritto di priorità entro i termini sotto
+indicati.
 2) È riconosciuto come idoneo a far nascere il diritto di priorità qualsiasi deposito
 avente valore di deposito nazionale regolare, in virtù della legislazione nazionale di
 ciascun paese dell’Unione o di trattati bilaterali o plurilaterali stipulati tra paesi
 dell’Unione.
-3) Per deposito nazionale regolare si deve considerare ogni deposito idoneo a stabilire la data alla quale la domanda è stata depositata nel paese in questione, qualunque sia la sorte ulteriore di tale domanda.
+3) Per deposito nazionale regolare si deve considerare ogni deposito idoneo a stabilire la data alla quale la domanda è stata depositata nel paese in questione, qualunque
+sia la sorte ulteriore di tale domanda.
 B. – Di conseguenza, il deposito eseguito ulteriormente in uno degli altri paesi
 dell’Unione, prima della scadenza di detti termini, non potrà essere invalidato da
 fatti avvenuti nell’intervallo, come, in particolare, da un altro deposito, dalla pubblicazione dell’invenzione o dalla sua attuazione, dalla messa in vendita di esemplari
@@ -149,15 +150,17 @@ F. – Nessun paese dell’Unione potrà rifiutare una priorità o una domanda d
 per il motivo che il depositante rivendica priorità multiple, anche se provenienti da
 paesi diversi, o perché la domanda che rivendica una o più priorità contiene uno o
 più elementi che non erano compresi nella o nelle domande di cui la priorità è
-rivendicata, a condizione che, nei due casi, vi sia unità d’invenzione secondo la legge del paese.
-Per quanto riguarda gli elementi non compresi nella o nelle domande di cui la priorità è rivendicata, il deposito della domanda ulteriore dà luogo a un diritto di priorità
-nelle condizioni ordinarie.
+rivendicata, a condizione che, nei due casi, vi sia unità d’invenzione secondo la
+legge del paese.
+
 3
 
 0.232.04
 
 Proprietà industriale
 
+Per quanto riguarda gli elementi non compresi nella o nelle domande di cui la priorità è rivendicata, il deposito della domanda ulteriore dà luogo a un diritto di priorità
+nelle condizioni ordinarie.
 G. – 1) Se dall’esame si rileva che una domanda di brevetto è complessa, il richiedente potrà dividere la domanda in un certo numero di domande separate, conservando come data di ciascuna la data della domanda iniziale e, se del caso, il beneficio del diritto di priorità.
 2) Il richiedente potrà anche, di propria iniziativa, dividere la domanda di brevetto,
 conservando come data di ciascuna domanda separata la data della domanda iniziale
@@ -171,8 +174,10 @@ I. – 1) Le domande di certificati d’autore d’invenzione, depositate in un 
 i depositanti hanno il diritto di chiedere, a loro scelta, sia un brevetto sia un certificato d’autore d’invenzione, fanno nascere il diritto di priorità, istituito col presente
 articolo, alle stesse condizioni e con gli stessi effetti delle domande di brevetti
 d’invenzione.
-2) Nel paese dove i depositanti hanno il diritto di chiedere, a loro scelta, sia un brevetto sia un certificato d’autore d’invenzione, il richiedente d’un certificato d’autore
-d’invenzione fruirà, giusta le disposizioni del presente articolo applicabili ai brevetti, del diritto di priorità fondato sul deposito di una domanda di brevetto
+2) Nel paese dove i depositanti hanno il diritto di chiedere, a loro scelta, sia un
+brevetto sia un certificato d’autore d’invenzione, il richiedente d’un certificato
+d’autore d’invenzione fruirà, giusta le disposizioni del presente articolo applicabili ai
+brevetti, del diritto di priorità fondato sul deposito di una domanda di brevetto
 d’invenzione, di modello d’utilità o di certificato d’autore d’invenzione.
 Art. 4bis
 
@@ -191,25 +196,25 @@ da una parte e dall’altra al momento dell’adesione.
 5) I brevetti ottenuti col beneficio della priorità godranno, nei diversi paesi
 dell’Unione, di una durata uguale a quella di cui godrebbero se fossero richiesti o
 concessi senza il beneficio della priorità.
-Art. 4ter
-
-[Brevetti: menzione dell’inventore nel brevetto]
-
-L’inventore ha il diritto di essere indicato come tale nel brevetto.
 
 4
 
 Convenzione d’Unione di Parigi riveduta a Stoccolma
 
-Art. 4quater
+Art. 4ter
 
 0.232.04
 
+[Brevetti: menzione dell’inventore nel brevetto]
+
+L’inventore ha il diritto di essere indicato come tale nel brevetto.
+Art. 4quater
+
 [Brevetti: brevettabilità in caso di restrizione legale della vendita]
 
-La concessione di un brevetto non potrà essere rifiutata e un brevetto non potrà essere invalidato per il motivo che la vendita del prodotto brevettato o ottenuto mediante
-un procedimento brevettato, è sottoposta a restrizioni o limitazioni risultanti dalla
-legislazione nazionale.
+La concessione di un brevetto non potrà essere rifiutata e un brevetto non potrà
+essere invalidato per il motivo che la vendita del prodotto brevettato o ottenuto
+mediante un procedimento brevettato, è sottoposta a restrizioni o limitazioni risultanti dalla legislazione nazionale.
 Art. 5
 
 [A. Brevetti: introduzione d’oggetti, mancanza o insufficienza
@@ -220,7 +225,8 @@ D. Brevetti, modelli d’utilità, marchi, disegni e modelli industriali:
 contrassegni e menzioni]
 
 A. – 1) L’introduzione, da parte del titolare del brevetto, nel paese ove questo fu
-concesso, di oggetti fabbricati in uno dei paesi dell’Unione, non comporterà la decadenza del brevetto.
+concesso, di oggetti fabbricati in uno dei paesi dell’Unione, non comporterà la
+decadenza del brevetto.
 2) Ciascuno dei paesi dell’Unione avrà la facoltà di adottare provvedimenti legislativi che prevedano la concessione di licenze obbligatorie, per prevenire gli abusi che
 potrebbero risultare dall’esercizio del diritto esclusivo conferito dal brevetto, per
 esempio per mancanza di attuazione.
@@ -239,18 +245,17 @@ necessarie, ai modelli di utilità.
 B. – La protezione dei disegni e modelli industriali non è suscettibile di decadenza
 né per mancanza di attuazione, né per l’importazione di oggetti conformi a quelli
 protetti.
-C. – 1) Se in un paese l’utilizzazione del marchio registrato è obbligatoria, la registrazione non potrà essere annullata se non dopo trascorso un equo periodo e solo
-nel caso in cui l’interessato non giustifichi la causa della sua inazione.
-2) L’uso di un marchio di fabbrica o di commercio da parte del proprietario, sotto
-una forma che differisca per alcuni elementi che non alterino il carattere distintivo
-del marchio nella forma in cui questo è stato registrato in un paese dell’Unione, non
-
+C. – 1) Se in un paese l’utilizzazione del marchio registrato è obbligatoria, la registrazione non potrà essere annullata se non dopo trascorso un equo periodo e solo nel
+caso in cui l’interessato non giustifichi la causa della sua inazione.
 5
 
 0.232.04
 
 Proprietà industriale
 
+2) L’uso di un marchio di fabbrica o di commercio da parte del proprietario, sotto
+una forma che differisca per alcuni elementi che non alterino il carattere distintivo
+del marchio nella forma in cui questo è stato registrato in un paese dell’Unione, non
 comporterà l’invalidazione della registrazione né diminuirà la protezione accordata
 al marchio.
 3) L’uso simultaneo dello stesso marchio su prodotti identici o simili, da parte di
@@ -258,7 +263,8 @@ stabilimenti industriali o commerciali considerati come comproprietari del march
 secondo le disposizioni della legge nazionale del paese nel quale è stata richiesta la
 protezione, non impedirà la registrazione né diminuirà in alcun modo la protezione
 accordata a detto marchio in un paese qualsiasi dell’Unione, purché tale uso non
-abbia per effetto d’indurre il pubblico in errore e non sia contrario all’interesse pubblico.
+abbia per effetto d’indurre il pubblico in errore e non sia contrario all’interesse
+pubblico.
 D. – Per il riconoscimento del diritto, non sarà richiesto che il prodotto porti un
 contrassegno o la menzione del brevetto, del modello di utilità, della registrazione
 del marchio di fabbrica o di commercio, o del deposito del disegno o modello industriale.
@@ -278,6 +284,9 @@ strumenti di locomozione]
 
 In ciascuno dei paesi dell’Unione non saranno considerati come lesivi dei diritti del
 titolare del brevetto:
+
+6
+
 1°
 
 l’uso, a bordo di navi di altri paesi dell’Unione, di mezzi che sono oggetto
@@ -292,7 +301,11 @@ l’uso di mezzi brevettati nella costruzione o nel funzionamento di strumenti
 di locomozione aerea o terrestre di altri paesi dell’Unione o degli accessori
 di tali strumenti, quando essi penetreranno temporaneamente o accidentalmente nel paese.
 
+Convenzione d’Unione di Parigi riveduta a Stoccolma
+
 Art. 5quater
+
+0.232.04
 
 [Brevetti: introduzione di prodotti fabbricati mediante un
 procedimento brevettato nel paese d’importazione]
@@ -300,14 +313,8 @@ procedimento brevettato nel paese d’importazione]
 Quando un prodotto è importato in un paese dell’Unione dove esiste un brevetto che
 protegge un procedimento di fabbricazione di detto prodotto, il titolare del brevetto
 avrà, riguardo al prodotto importato, tutti i diritti che la legislazione del paese
-
-6
-
-Convenzione d’Unione di Parigi riveduta a Stoccolma
-
-0.232.04
-
-d’importazione gli accorda, sulla base del brevetto di procedimento, riguardo ai prodotti fabbricati nel paese stesso.
+d’importazione gli accorda, sulla base del brevetto di procedimento, riguardo ai
+prodotti fabbricati nel paese stesso.
 Art. 5quinquies [Disegni e modelli industriali]
 I disegni e modelli industriali saranno protetti in tutti i paesi dell’Unione.
 Art. 6
@@ -326,8 +333,9 @@ Art. 6bis
 
 [Marchi: marchi notoriamente conosciuti]
 
-1) I paesi dell’Unione s’impegnano a rifiutare o invalidare, sia d’ufficio - se la legislazione del paese lo consente - sia a richiesta dell’interessato, la registrazione e a
-vietare l’uso di un marchio di fabbrica o di commercio che sia la riproduzione,
+1) I paesi dell’Unione s’impegnano a rifiutare o invalidare, sia d’ufficio - se la
+legislazione del paese lo consente - sia a richiesta dell’interessato, la registrazione e
+a vietare l’uso di un marchio di fabbrica o di commercio che sia la riproduzione,
 l’imitazione o la traduzione, atte a produrre confusione, di un marchio che l’autorità
 competente del paese della registrazione o dell’uso stimerà essere ivi già notoriamente conosciuto come marchio di una persona ammessa al beneficio della presente
 Convenzione e usato per prodotti identici o simili. Lo stesso dicasi quando la parte
@@ -337,11 +345,18 @@ essere concesso per richiedere la cancellazione d’un tale marchio. I paesi del
 essere richiesto.
 3) Non sarà fissato alcun termine per richiedere la cancellazione o il divieto d’uso
 dei marchi registrati o utilizzati in mala fede.
+
+7
+
+0.232.04
 Art. 6ter
-1) a.
+
+Proprietà industriale
 
 [Marchi: divieto d’utilizzare emblemi di Stato, segni ufficiali di
 controllo ed emblemi di organizzazioni intergovernative]
+
+1) a.
 
 I paesi dell’Unione convengono di rifiutare o d’invalidare la registrazione e
 di vietare, con misure adeguate, l’utilizzazione non autorizzata dalle autorità
@@ -349,12 +364,6 @@ competenti, sia come marchi di fabbrica o di commercio, sia come elementi
 di detti marchi, di stemmi, bandiere e altri emblemi di Stato dei paesi
 dell’Unione, di segni e di punzoni ufficiali di controllo e di garanzia da essi
 adottati, nonché di qualsiasi loro imitazione dal punto di vista araldico.
-
-7
-
-0.232.04
-
-Proprietà industriale
 
 b.
 
@@ -376,7 +385,8 @@ in questione e gli stemmi, bandiere, emblemi, sigle o denominazioni o se
 questo uso o registrazione non sia verosimilmente tale da trarre in inganno il
 pubblico sull’esistenza d’un nesso tra l’utente e l’organizzazione.
 
-2) Il divieto d’uso di segni e punzoni ufficiali di controllo e di garanzia si applicherà solamente nei casi in cui i marchi, che li comprenderanno, saranno destinati a
+2) Il divieto d’uso di segni e punzoni ufficiali di controllo e di garanzia si applicherà
+solamente nei casi in cui i marchi, che li comprenderanno, saranno destinati a
 essere usati su merci dello stesso genere o di genere simile.
 3) a.
 
@@ -396,7 +406,15 @@ delle organizzazioni internazionali intergovernative che siano state comunicate 
 
 4) Ciascun paese dell’Unione potrà, entro il termine di dodici mesi decorrente dal
 ricevimento della notificazione, trasmettere, per mezzo dell’Ufficio internazionale,
-al paese o all’organizzazione internazionale intergovernativa interessata, le sue obiezioni eventuali.
+al paese o all’organizzazione internazionale intergovernativa interessata, le sue
+obiezioni eventuali.
+
+8
+
+Convenzione d’Unione di Parigi riveduta a Stoccolma
+
+0.232.04
+
 5) Per le bandiere di Stato, le misure previste dal precedente alinea 1) si applicheranno solo ai marchi registrati dopo il 6 novembre 1925.
 6) Per gli emblemi di Stato diversi dalle bandiere, per i segni e punzoni ufficiali dei
 paesi dell’Unione e per gli stemmi, bandiere e altri emblemi, sigle o denominazioni
@@ -404,12 +422,6 @@ delle organizzazioni internazionali intergovernative, queste disposizioni non sa
 applicabili se non a marchi registrati da più di due mesi dal ricevimento della notificazione, prevista dal precedente alinea 3.
 7) In caso di malafede, i paesi avranno la facoltà di far cancellare anche i marchi
 registrati prima del 6 novembre 1925 e relativi a emblemi di Stato, segni e punzoni.
-8
-
-Convenzione d’Unione di Parigi riveduta a Stoccolma
-
-0.232.04
-
 8) I cittadini di ciascun paese che fossero autorizzati a far uso degli emblemi di
 Stato, segni e punzoni del loro paese, potranno usarli anche se fossero simili a quelli
 di un altro Paese.
@@ -432,25 +444,19 @@ dell’impresa o dell’azienda alla quale il marchio appartiene, sarà sufficie
 questa validità sia ammessa, che la parte dell’impresa o dell’azienda situata in tale
 paese sia trasferita al cessionario con il diritto esclusivo di fabbricarvi o di vendervi i
 prodotti contraddistinti dal marchio ceduto.
-2) Tale disposizione non impone ai paesi dell’Unione l’obbligo di considerare valido il trasferimento di qualsiasi marchio di cui l’uso da parte del cessionario sarebbe,
-in fatto, di natura a indurre il pubblico in errore, particolarmente per quanto concerne la provenienza, la natura o le qualità sostanziali dei prodotti ai quali il marchio è
-applicato.
+2) Tale disposizione non impone ai paesi dell’Unione l’obbligo di considerare
+valido il trasferimento di qualsiasi marchio di cui l’uso da parte del cessionario
+sarebbe, in fatto, di natura a indurre il pubblico in errore, particolarmente per quanto
+concerne la provenienza, la natura o le qualità sostanziali dei prodotti ai quali il
+marchio è applicato.
 Art. 6quinquies [Marchi: protezione dei marchi registrati in un paese dell’Unione
 negli altri paesi dell’Unione (clausola «tale e quale»)]
 A. – 1) Ogni marchio dì fabbrica o di commercio, regolarmente registrato nel paese
 d’origine, sarà ammesso al deposito e protetto tale e quale negli altri paesi
-dell’Unione, con le riserve indicate nel presente articolo. Questi paesi potranno esigere, prima di procedere alla registrazione definitiva, la presentazione di un certificato di registrazione nel paese di origine, rilasciato dall’autorità competente. Non
-sarà richiesta alcuna legalizzazione per questo certificato.
-2) Sarà considerato come paese d’origine il paese dell’Unione dove il depositante
-ha uno stabilimento industriale o commerciale effettivo e serio, e, se non ha un tale
-stabilimento nell’Unione, il paese dell’Unione dove ha il suo domicilio, e, se non ha
-domicilio nell’Unione, il paese della sua nazionalità, nel caso che egli abbia la cittadinanza di un paese dell’Unione.
-B. – La registrazione dei marchi di fabbrica o di commercio, considerati nel presente
-articolo, non potrà essere rifiutata o invalidata che nei casi seguenti:
-1°
-
-quando essi siano di natura tale da recare pregiudizio ai diritti acquisiti da
-terzi nel paese dove la protezione è richiesta;
+dell’Unione, con le riserve indicate nel presente articolo. Questi paesi potranno
+esigere, prima di procedere alla registrazione definitiva, la presentazione di un
+certificato di registrazione nel paese di origine, rilasciato dall’autorità competente.
+Non sarà richiesta alcuna legalizzazione per questo certificato.
 
 9
 
@@ -458,10 +464,21 @@ terzi nel paese dove la protezione è richiesta;
 
 Proprietà industriale
 
+2) Sarà considerato come paese d’origine il paese dell’Unione dove il depositante
+ha uno stabilimento industriale o commerciale effettivo e serio, e, se non ha un tale
+stabilimento nell’Unione, il paese dell’Unione dove ha il suo domicilio, e, se non ha
+domicilio nell’Unione, il paese della sua nazionalità, nel caso che egli abbia la
+cittadinanza di un paese dell’Unione.
+B. – La registrazione dei marchi di fabbrica o di commercio, considerati nel presente
+articolo, non potrà essere rifiutata o invalidata che nei casi seguenti:
+1°
+
+quando essi siano di natura tale da recare pregiudizio ai diritti acquisiti da
+terzi nel paese dove la protezione è richiesta;
+
 2°
 
-quando essi siano privi di qualsiasi carattere distintivo, ovvero composti
-esclusivamente da segni o indicazioni che possano servire, nel commercio,
+quando essi siano privi di qualsiasi carattere distintivo, ovvero composti esclusivamente da segni o indicazioni che possano servire, nel commercio,
 per indicare la specie, la qualità, la quantità, la destinazione, il valore, il luogo d’origine dei prodotti o l’epoca di produzione, o siano divenuti di uso
 comune nel linguaggio corrente o nelle consuetudini leali e costanti del
 commercio del paese dove la protezione è richiesta;
@@ -496,25 +513,27 @@ Art. 6sexies
 
 I paesi dell’Unione s’impegnano a proteggere i marchi di servizio. Essi non sono
 tenuti a prevedere la registrazione di tali marchi.
+
+10
+
+Convenzione d’Unione di Parigi riveduta a Stoccolma
+
 Art. 6septies
+
+0.232.04
 
 [Marchi: registrazioni effettuate dall’agente o dal rappresentante del
 titolare senza l’autorizzazione di quest’ultimo]
 
 1) Se l’agente o il rappresentante del titolare di un marchio in uno dei paesi
 dell’Unione domanda, senza esserne autorizzato, la registrazione a suo nome di tale
-marchio, in uno o più dei suddetti paesi, il titolare avrà il diritto di opporsi alla registrazione richiesta o di domandarne la cancellazione o, se la legge del paese lo
+marchio, in uno o più dei suddetti paesi, il titolare avrà il diritto di opporsi alla
+registrazione richiesta o di domandarne la cancellazione o, se la legge del paese lo
 permette, il trasferimento a suo favore dì detta registrazione, a meno che l’agente o
 rappresentante non giustifichi il proprio operato.
-
-10
-
-Convenzione d’Unione di Parigi riveduta a Stoccolma
-
-0.232.04
-
 2) Il titolare di un marchio avrà, con le riserve di cui al precedente alinea 1), il
-diritto di opporsi all’utilizzazione del suo marchio da parte del proprio agente o rappresentante, se egli non abbia autorizzato tale utilizzazione.
+diritto di opporsi all’utilizzazione del suo marchio da parte del proprio agente o
+rappresentante, se egli non abbia autorizzato tale utilizzazione.
 3) Le legislazioni nazionali possono prevedere un equo termine entro il quale il
 titolare di un marchio dovrà far valere i diritti previsti nel presente articolo.
 Art. 7
@@ -537,8 +556,9 @@ Art. 8
 
 [Nomi commerciali]
 
-Il nome commerciale sarà protetto in tutti i paesi dell’Unione senza obbligo di deposito o di registrazione, anche se non costituisce parte di un marchio di fabbrica o di
-commercio.
+Il nome commerciale sarà protetto in tutti i paesi dell’Unione senza obbligo di
+deposito o di registrazione, anche se non costituisce parte di un marchio di fabbrica
+o di commercio.
 Art. 9
 
 [Marchi, nomi commerciali: sequestro all’importazione, ecc., di
@@ -547,12 +567,6 @@ prodotti portanti illecitamente un marchio o un nome commerciale]
 1) Qualsiasi prodotto che porti illecitamente un marchio di fabbrica o di commercio
 o un nome commerciale, sarà sequestrato all’importazione in quei paesi dell’Unione
 nei quali detto marchio o nome commerciale ha diritto alla protezione legale.
-2) D sequestro sarà eseguito o nel paese dove l’illecita apposizione avrà avuto luogo, o in quello dove sarà stato importato il prodotto.
-3) Il sequestro avrà luogo su richiesta del Pubblico Ministero, o di qualsiasi altra
-autorità competente, o di una parte interessata, persona fisica o giuridica, in conformità della legislazione interna di ciascun paese.
-4) Le autorità non saranno tenute a procedere al sequestro in caso di transito.
-5) Se la legislazione di un paese non ammette il sequestro all’importazione, esso
-sarà sostituito col divieto d’importazione o col sequestro all’interno.
 
 11
 
@@ -560,10 +574,17 @@ sarà sostituito col divieto d’importazione o col sequestro all’interno.
 
 Proprietà industriale
 
+2) Il sequestro sarà eseguito o nel paese dove l’illecita apposizione avrà avuto
+luogo, o in quello dove sarà stato importato il prodotto.
+3) Il sequestro avrà luogo su richiesta del Pubblico Ministero, o di qualsiasi altra
+autorità competente, o di una parte interessata, persona fisica o giuridica, in conformità della legislazione interna di ciascun paese.
+4) Le autorità non saranno tenute a procedere al sequestro in caso di transito.
+5) Se la legislazione di un paese non ammette il sequestro all’importazione, esso
+sarà sostituito col divieto d’importazione o col sequestro all’interno.
 6) Se la legislazione di un paese non ammette né il sequestro all’importazione, né il
-divieto d’importazione, né il sequestro all’interno, e in attesa che tale legislazione
-sia modificata in tal senso, queste misure saranno sostituite dalle azioni e dai mezzi
-che la legge dì detto paese accorderebbe ai nazionali in casi analoghi.
+divieto d’importazione, né il sequestro all’interno, e in attesa che tale legislazione sia
+modificata in tal senso, queste misure saranno sostituite dalle azioni e dai mezzi che
+la legge dì detto paese accorderebbe ai nazionali in casi analoghi.
 Art. 10
 
 [Indicazioni false: sequestro all’importazione, ecc., di prodotti portanti indicazioni false relative alla provenienza dei prodotti o
@@ -585,9 +606,13 @@ una protezione effettiva contro la concorrenza sleale.
 2) Costituisce un atto di concorrenza sleale ogni atto di concorrenza contrario agli
 usi onesti in materia industriale o commerciale.
 3) Dovranno particolarmente essere vietati:
+
+12
+
 1°
 
-tutti i fatti di natura tale da ingenerare confusione, qualunque ne sia il mezzo, con lo stabilimento, i prodotti o l’attività industriale o commerciale di un
+tutti i fatti di natura tale da ingenerare confusione, qualunque ne sia il mezzo,
+con lo stabilimento, i prodotti o l’attività industriale o commerciale di un
 concorrente;
 
 2°
@@ -599,7 +624,11 @@ le asserzioni false, nell’esercizio del commercio, tali da discreditare lo sta
 le indicazioni o asserzioni il cui uso, nell’esercizio del commercio, possa
 trarre in errore il pubblico sulla natura, il modo di fabbricazione, le caratteristiche, l’attitudine all’uso o la quantità delle merci.
 
+Convenzione d’Unione di Parigi riveduta a Stoccolma
+
 Art. 10ter
+
+0.232.04
 
 [Marchi, nomi commerciali, indicazioni false, concorrenza sleale:
 mezzi legali di repressione; diritto di agire in via giudiziaria]
@@ -611,13 +640,6 @@ negli articolo 9, 10 e 10bis.
 e associazioni rappresentanti gl’industriali, i produttori o i commercianti interessati e
 la cui esistenza non sia contraria alle leggi dei loro paesi, di agire in via giudiziaria o
 amministrativa per la repressione degli atti previsti negli articoli 9, 10 e 10bis, nella
-
-12
-
-Convenzione d’Unione di Parigi riveduta a Stoccolma
-
-0.232.04
-
 misura in cui la legge del paese dove è chiesta la protezione lo consenta ai sindacati
 e alle associazioni del Paese stesso.
 Art. 11
@@ -634,7 +656,7 @@ tardi, fosse rivendicato il diritto di priorità, l’Amministrazione di ciascun
 far decorrere il termine dalla data d’introduzione del prodotto nell’esposizione.
 3) Ciascun paese potrà esigere, come prova dell’identità dell’oggetto esposto e della
 data d’introduzione, i documenti giustificativi che esso stimerà necessari.
-Art.123
+Art. 123
 
 [Servizi nazionali speciali perla proprietà industriale]
 
@@ -643,6 +665,9 @@ industriale e un deposito centrale per render noti al pubblico i brevetti d’in
 i modelli d’utilità, i disegni o modelli industriali e i marchi di fabbrica o di commercio.
 2) Questo servizio pubblicherà un periodico ufficiale, in cui sono regolarmente
 indicati:
+
+3
+
 a)
 
 i nomi dei titolari dei brevetti rilasciati, con una breve designazione delle
@@ -652,7 +677,16 @@ b)
 
 le riproduzioni dei marchi registrati.
 
+Nella Svizzera l’Istituto federale della proprietà intellettuale costituisce il servizio speciale menzionato in questo articolo (art. 1 dell’O del 23 dic. 1992 sulla protezione dei marchi
+– RS 232.111 –, art. 19 della LF del 5 ott. 2001 sulla protezione del design – RS 232.12 –
+e art. 1 dell’O del 19 ott. 1977 relativa ai brevetti d’invenzione – RS 232.141).
+
+13
+
+0.232.04
 Art. 13
+
+Proprietà industriale
 
 [Assemblea dell’Unione]
 
@@ -669,27 +703,15 @@ c)
 
 Le spese di ciascuna delegazione sono a carico del Governo che l’ha designata.
 
-3
-
-Nella Svizzera l’Ufficio federale della proprietà intellettuale costituisce il servizio speciale menzionato in questo articolo (art. 1 dell’O del 23 dic. 1992 sulla protezione dei
-marchi – RS 232.111 –, art. 16 della LF del 30 mar. 1900 sui disegni e modelli industriali
-– RS 232.12 – e art. 1 dell’O del 19 ott. 1977 relativa ai brevetti d’invenzione –
-RS 232.141).
-
-13
-
-0.232.04
-
-Proprietà industriale
-
 2) a)
 
 L’Assemblea:
 i) tratta le questioni concernenti il mantenimento e lo sviluppo
 dell’Unione e l’applicazione della presente Convenzione;
-ii) impartisce all’Ufficio internazionale della proprietà intellettuale (denominato in seguito «Ufficio internazionale») contemplato dalla Convenzione istitutiva dell’Organizzazione Mondiale della Proprietà Intellettuale4 (denominato in seguito «Organizzazione») le direttive concernenti la preparazione delle conferenze di revisione, tenuto debito conto
-delle osservazioni dei paesi dell’Unione che non sono vincolati dagli
-articoli 13 a 17;
+ii) impartisce all’Ufficio internazionale della proprietà intellettuale (denominato in seguito «Ufficio internazionale») contemplato dalla Convenzione istitutiva dell’Organizzazione Mondiale della Proprietà Intellettuale4 (denominato in seguito «Organizzazione») le direttive
+concernenti la preparazione delle conferenze di revisione, tenuto debito
+conto delle osservazioni dei paesi dell’Unione che non sono vincolati
+dagli articoli 13 a 17;
 iii) esamina e approva le relazioni e le attività del Direttore generale
 dell’Organizzazione relative all’Unione e gli impartisce le necessarie
 direttive sulle questioni che sono di competenza dell’Unione;
@@ -714,6 +736,18 @@ b)
 L’Assemblea statuisce su questioni che interessano anche altre Unioni
 amministrate dall’Organizzazione, dopo aver consultato il Comitato di coordinamento dell’Organizzazione.
 
+4
+5
+
+14
+
+RS 0.230
+Nuovo termine, in vigore dal 3 giu. 1984 (RU 1984 824).
+
+Convenzione d’Unione di Parigi riveduta a Stoccolma
+
+0.232.04
+
 3) a)
 
 Riservate le disposizioni del comma b), un delegato può rappresentare un
@@ -726,19 +760,7 @@ comune, avente per ciascuno di essi il carattere di servizio nazionale speciale
 della proprietà industriale di cui all’articolo 12, possono essere globalmente
 rappresentati nella discussione da uno solo di essi.
 
-4
-5
-
-14
-
-RS 0.230
-Nuovo termine, in vigore dal 3 giu. 1984 (RU 1984 824).
-
-Convenzione d’Unione di Parigi riveduta a Stoccolma
-
 4) a)
-
-0.232.04
 
 Ciascun paese membro dell’Assemblea dispone di un voto.
 
@@ -752,10 +774,8 @@ Nonostante le disposizioni del comma b, qualora il numero dei paesi rappresentat
 terzo dei paesi membri dell’Assemblea, questa può deliberare; tuttavia, le
 risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura, divengono esecutorie solo quando siano soddisfatte le condizioni seguenti:
 l’Ufficio internazionale comunica dette risoluzioni ai paesi membri
-dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
-iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
-astensione. Se, allo scadere del termine, il numero dei paesi che hanno
-espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
+dell’Assemblea che non erano rappresentati, invitandoli a esprimere per iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
+astensione. Se, allo scadere del termine, il numero dei paesi che hanno espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
 paesi mancanti per il conseguimento del quorum durante la sessione, le dette
 risoluzioni divengono esecutorie, purché nel contempo sia acquisita la maggioranza necessaria.
 
@@ -784,29 +804,27 @@ facoltà dev’essere oggetto di un atto firmato dal capo dello Stato o dal mini
 riunioni come osservatori.
 7) a)
 
+6
+
 L’Assemblea si riunisce una volta ogni due6 anni in sessione ordinaria, su
 convocazione del Direttore generale e, salvo casi eccezionali, durante il
 medesimo periodo e nel medesimo luogo in cui si svolge l’Assemblea generale dell’Organizzazione.
-
-b)
-
-L’Assemblea è convocata in sessione straordinaria dal Direttore generale a
-richiesta del Comitato esecutivo o di un quarto dei paesi membri
-dell’Assemblea.
-
-8) L’Assemblea adotta il suo regolamento interno.
-
-6
 
 Nuovo termine, in vigore dal 3 giu. 1984 (RU 1984 824).
 
 15
 
 0.232.04
-
-Art. 14
+b)
 
 Proprietà industriale
+
+L’Assemblea è convocata in sessione straordinaria dal Direttore generale a
+richiesta del Comitato esecutivo o di un quarto dei paesi membri
+dell’Assemblea.
+
+8) L’Assemblea adotta il suo regolamento interno.
+Art. 14
 
 [Comitato esecutivo]
 
@@ -857,13 +875,7 @@ programma e del bilancio preventivo biennale7 dell’Unione preparati
 dal Direttore generale;
 iii) ...8
 iv) sottopone all’Assemblea, con gli opportuni commenti, le relazioni
-periodiche del Direttore generale e i rapporti annuali di verifica dei
-conti;
-v) prende qualsiasi provvedimento utile per l’esecuzione, da parte del
-Direttore generale, del programma dell’Unione, giusta le decisioni
-dell’Assemblea e tenendo conto delle circostanze createsi nell’intervallo tra due sessioni ordinarie della medesima;
-vi) svolge gli altri compiti che gli sono attribuiti nel quadro della presente
-Convenzione.
+periodiche del Direttore generale e i rapporti annuali di verifica dei conti;
 
 7
 8
@@ -871,16 +883,22 @@ Convenzione.
 16
 
 Nuovo termine, in vigore dal 3 giu. 1984 (RU 1984 824).
-Testo abrogato (RU 1984 824).
+Abrogato (RU 1984 824).
 
 Convenzione d’Unione di Parigi riveduta a Stoccolma
 
 0.232.04
 
+v)
+
+prende qualsiasi provvedimento utile per l’esecuzione, da parte del
+Direttore generale, del programma dell’Unione, giusta le decisioni
+dell’Assemblea e tenendo conto delle circostanze createsi nell’intervallo tra due sessioni ordinarie della medesima;
+vi) svolge gli altri compiti che gli sono attribuiti nel quadro della presente
+Convenzione.
 b)
 
-Il Comitato esecutivo statuisce su questioni che interessano anche altre
-Unioni amministrate dall’Organizzazione, previa consultazione del Comitato
+Il Comitato esecutivo statuisce su questioni che interessano anche altre Unioni amministrate dall’Organizzazione, previa consultazione del Comitato
 di coordinamento dell’Organizzazione.
 
 7) a)
@@ -935,17 +953,11 @@ dell’Unione.
 
 c)
 
-Il Direttore generale dell’Organizzazione è il più alto funzionario della
-Unione e la rappresenta.
+Il Direttore generale dell’Organizzazione è il più alto funzionario della Unione e la rappresenta.
 
 2) L’Ufficio internazionale raccoglie e pubblica le informazioni relative alla protezione della proprietà industriale. Ciascun paese dell’Unione comunica, il più presto
 possibile, all’Ufficio internazionale il testo di ogni nuova legge e ogni altro atto
 ufficiale relativi alla protezione della proprietà industriale. Inoltre, esso fornisce
-all’Ufficio internazionale le pubblicazioni dei suoi servizi della proprietà industriale
-che riguardano direttamente la protezione della proprietà industriale e presentano,
-per l’Ufficio internazionale, un interesse per le sue attività.
-3) L’Ufficio internazionale pubblica una rivista mensile.
-
 9
 
 RS 0.231.14
@@ -956,6 +968,10 @@ RS 0.231.14
 
 Proprietà industriale
 
+all’Ufficio internazionale le pubblicazioni dei suoi servizi della proprietà industriale
+che riguardano direttamente la protezione della proprietà industriale e presentano,
+per l’Ufficio internazionale, un interesse per le sue attività.
+3) L’Ufficio internazionale pubblica una rivista mensile.
 4) L’Ufficio internazionale fornisce, a qualsiasi paese dell’Unione che ne faccia
 richiesta, informazioni sulle questioni relative alla protezione della proprietà industriale.
 5) L’Ufficio internazionale conduce studi e presta servizi destinati a facilitare la
@@ -991,8 +1007,8 @@ L’Unione ha un bilancio preventivo.
 b)
 
 Il bilancio preventivo dell’Unione comprende gli introiti e le spese proprie
-dell’Unione, il suo contributo al bilancio delle spese comuni alle Unioni e,
-se è il caso, la somma messa a disposizione del bilancio della Conferenza
+dell’Unione, il suo contributo al bilancio delle spese comuni alle Unioni e, se
+è il caso, la somma messa a disposizione del bilancio della Conferenza
 dell’Organizzazione.
 
 c)
@@ -1014,32 +1030,35 @@ le tasse e le somme riscosse per servizi resi dall’Ufficio internazionale in
 relazione all’Unione;
 
 iii) il ricavo della vendita di pubblicazioni dell’Ufficio internazionale concernenti l’Unione, e i diritti inerenti a queste pubblicazioni;
-iv) i doni, i lasciti e le sovvenzioni;
-v)
-
 18
-
-le pigioni, gli interessi e altri diversi proventi.
 
 Convenzione d’Unione di Parigi riveduta a Stoccolma
 
-4) a)
-
 0.232.04
 
+iv) i doni, i lasciti e le sovvenzioni;
+v)
+4) a)
+
+le pigioni, gli interessi e altri diversi proventi.
 Per determinare la loro quota contributiva al bilancio, i paesi dell’Unione si
 ripartiscono in sette classi, e pagano contributi annui in rapporto al seguente
 numero di unità:
 Classe
+Classe
+Classe
+Classe
+Classe
+Classe
+Classe
+
 I
-Classe
 Il
-Classe III
-Classe IV
-Classe
+III
+IV
 V
-Classe VI
-Classe VII
+VI
+VII
 
 25
 20
@@ -1051,7 +1070,8 @@ Classe VII
 
 b)
 
-Salvo che non l’abbia già fatto, ciascun paese indica, al momento del deposito del suo strumento di ratifica o d’adesione, in quale delle classi suindicate desidera essere collocato. Esso conserva nondimeno la facoltà di
+Salvo che non l’abbia già fatto, ciascun paese indica, al momento del deposito del suo strumento di ratifica o d’adesione, in quale delle classi suindicate
+desidera essere collocato. Esso conserva nondimeno la facoltà di
 cambiare classe; tuttavia, se sceglie una classe inferiore, lo deve comunicare
 all’Assemblea in occasione di una delle sue sessioni ordinarie. Il cambiamento di classe prenderà effetto all’inizio dell’anno civile successivo a tale
 sessione.
@@ -1060,8 +1080,7 @@ c)
 
 Il rapporto tra l’ammontare del contributo annuo di ciascun paese e il totale
 dei contributi annui al bilancio dell’Unione pagati da questi paesi è uguale al
-rapporto tra il numero di unità della classe in cui il paese è collocato e il
-numero totale di unità dell’insieme dei paesi.
+rapporto tra il numero di unità della classe in cui il paese è collocato e il numero totale di unità dell’insieme dei paesi.
 
 d)
 
@@ -1085,24 +1104,24 @@ bilancio dell’anno precedente va ripreso secondo le modalità del regolamento 
 all’Assemblea e al Comitato esecutivo.
 6) a)
 
-L’Unione possiede un fondo di cassa costituito mediante un pagamento unico effettuato da ciascun paese dell’Unione. Se il fondo diviene insufficiente,
-l’Assemblea ne decide l’aumento.
+L’Unione possiede un fondo di cassa costituito mediante un pagamento
+unico effettuato da ciascun paese dell’Unione. Se il fondo diviene insufficiente, l’Assemblea ne decide l’aumento.
 
 b)
 
 L’ammontare del pagamento iniziale di ciascun paese a tale fondo o della
-sua partecipazione ad un aumento è proporzionale al contributo del paese
-per l’anno in cui il fondo di cassa è costituito o l’aumento è deciso.
-
-c)
-
-La proporzione e le modalità di pagamento sono stabilite dall’Assemblea, su
-proposta del Direttore generale e dopo aver consultato il Comitato di coordinamento dell’Organizzazione.
+sua partecipazione ad un aumento è proporzionale al contributo del paese per
+l’anno in cui il fondo di cassa è costituito o l’aumento è deciso.
 19
 
 0.232.04
 
 Proprietà industriale
+
+c)
+
+La proporzione e le modalità di pagamento sono stabilite dall’Assemblea, su
+proposta del Direttore generale e dopo aver consultato il Comitato di coordinamento dell’Organizzazione.
 
 7) a)
 
@@ -1110,8 +1129,8 @@ L’Accordo di sede concluso con il paese sul cui territorio l’Organizzazione 
 stabilita deve prevedere che, ove il fondo di cassa si riveli insufficiente,
 questo paese conceda delle anticipazioni. L’ammontare delle anticipazioni e
 le condizioni di concessione saranno oggetto, di volta in volta, di un particolare accordo tra questo paese e l’Organizzazione. Finché dura il suo
-obbligo di concedere anticipazioni, il Paese dispone ex officio d’un seggio
-in seno al Comitato esecutivo.
+obbligo di concedere anticipazioni, il Paese dispone ex officio d’un seggio in
+seno al Comitato esecutivo.
 
 b)
 
@@ -1152,21 +1171,21 @@ Art. 18
 miglioramenti atti a perfezionare il sistema dell’Unione.
 2) A tal fine, delle conferenze avranno luogo, successivamente, in uno dei paesi
 dell’Unione, tra i delegati dei paesi stessi.
-3) Le modificazioni degli articoli 13 a 17 sono rette dalle disposizioni dell’articolo
-17.
 
 20
 
 Convenzione d’Unione di Parigi riveduta a Stoccolma
 
-Art. 19
-
 0.232.04
+
+3) Le modificazioni degli articoli 13 a 17 sono rette dalle disposizioni dell’articolo
+17.
+Art. 19
 
 [Accordi particolari]
 
-I paesi dell’Unione si riservano il diritto di concludere tra loro accordi particolari
-per la protezione della proprietà industriale, in armonia con le disposizioni della
+I paesi dell’Unione si riservano il diritto di concludere tra loro accordi particolari per
+la protezione della proprietà industriale, in armonia con le disposizioni della
 presente Convenzione.
 Art. 20
 
@@ -1174,8 +1193,8 @@ Art. 20
 
 1) a)
 
-Ciascuno dei paesi dell’Unione può ratificare il presente Atto, se lo ha firmato, oppure aderirvi. Gli strumenti di ratifica o d’adesione vanno depositati
-presso il Direttore generale.
+Ciascuno dei paesi dell’Unione può ratificare il presente Atto, se lo ha
+firmato, oppure aderirvi. Gli strumenti di ratifica o d’adesione vanno depositati presso il Direttore generale.
 
 b)
 
@@ -1188,8 +1207,7 @@ c)
 
 Ciascun paese dell’Unione che, in conformità al comma b), abbia escluso
 dagli effetti della ratifica o dell’adesione uno dei gruppi d’articoli indicati
-nel detto comma può nondimeno dichiarare, in qualsiasi momento, che
-estende gli effetti della ratifica o dell’adesione al gruppo così escluso. Tale
+nel detto comma può nondimeno dichiarare, in qualsiasi momento, che estende gli effetti della ratifica o dell’adesione al gruppo così escluso. Tale
 dichiarazione va depositata presso il Direttore generale.
 
 2) a)
@@ -1207,10 +1225,11 @@ del decimo strumento di ratifica o d’adesione.
 
 c)
 
-Riservata l’entrata in vigore iniziale, giusta le disposizioni dei commi a) e
-b), di ciascuno dei due gruppi di articoli definiti all’alinea 1) b) i) e ii), e
-riservate le disposizioni dell’alinea 1) b), gli articoli 1 a 17 entrano in vigore, nei riguardi di qualsiasi paese dell’Unione non contemplato nei comma a)
-e b), il quale depositi uno strumento di ratifica o d’adesione, come anche nei
+Riservata l’entrata in vigore iniziale, giusta le disposizioni dei commi a) e b),
+di ciascuno dei due gruppi di articoli definiti all’alinea 1) b) i) e ii), e
+riservate le disposizioni dell’alinea 1) b), gli articoli 1 a 17 entrano in vigore,
+nei riguardi di qualsiasi paese dell’Unione non contemplato nei comma a) e
+b), il quale depositi uno strumento di ratifica o d’adesione, come anche nei
 riguardi di qualsiasi paese dell’Unione il quale depositi una dichiarazione
 secondo l’alinea 1) c), tre mesi dopo la data della notificazione, da parte del
 Direttore generale di tale deposito, salvo che una data posteriore sia stata
@@ -1218,15 +1237,15 @@ indicata nello strumento o nella dichiarazione depositata. In quest’ultimo cas
 
 3) Nei riguardi di ciascun paese dell’Unione che depositi uno strumento di ratifica o
 d’adesione, gli articoli 18 a 30 entrano in vigore il giorno in cui uno qualunque dei
-gruppi di articoli indicati all’alinea 1) b) entra in vigore per questo paese in conformità all’alinea 2) a) b) o c).
 
 21
 
 0.232.04
 
-Art. 21
-
 Proprietà industriale
+
+gruppi di articoli indicati all’alinea 1) b) entra in vigore per questo paese in conformità all’alinea 2) a) b) o c).
+Art. 21
 
 [Adesione da parte dei paesi estranei all’Unione; entrata in vigore]
 
@@ -1239,16 +1258,13 @@ Nei riguardi di qualsiasi paese estraneo all’Unione il quale abbia depositato
 il suo strumento d’adesione un mese o più prima dell’entrata in vigore delle
 disposizioni del presente Atto, quest’ultimo entra in vigore alla data in cui le
 disposizioni sono entrate in vigore per la prima volta in applicazione
-dell’articolo 20.2) a) o b), salvo che una data posteriore sia stata indicata
-nello strumento d’adesione; tuttavia:
+dell’articolo 20.2) a) o b), salvo che una data posteriore sia stata indicata nello strumento d’adesione; tuttavia:
 i) se gli articoli 1 a 12 non sono entrati in vigore a questa data, tale paese
-sarà vincolato, durante l’interinato precedente l’entrata in vigore di
-queste disposizioni, e in sostituzione di esse, dagli articoli 1 a 12
-dell’Atto di Lisbona10;
+sarà vincolato, durante l’interinato precedente l’entrata in vigore di queste disposizioni, e in sostituzione di esse, dagli articoli 1 a 12 dell’Atto
+di Lisbona10;
 ii se gli articoli 13 a 17 non sono entrati in vigore a questa data, tale paese
-sarà vincolato, durante l’interinato precedente l’entrata in vigore di
-queste disposizioni, e in sostituzione di esse, dagli articoli 13 e 14.3),
-4) e 5) dell’Atto di Lisbona.
+sarà vincolato, durante l’interinato precedente l’entrata in vigore di queste disposizioni, e in sostituzione di esse, dagli articoli 13 e 14.3), 4) e
+5) dell’Atto di Lisbona.
 Se un paese indica una data posteriore nel suo strumento d’adesione, il
 presente Atto entra in vigore nei suoi riguardi alla data indicata.
 
@@ -1256,15 +1272,14 @@ b)
 
 Nei riguardi di qualsiasi paese estraneo all’Unione il quale abbia depositato
 il suo strumento d’adesione in data posteriore all’entrata in vigore d’un solo
-gruppo di articoli del presente Atto o a una data che la precede di meno di
-un mese, l’Atto entra in vigore, riservato quanto è previsto nel comma a), tre
+gruppo di articoli del presente Atto o a una data che la precede di meno di un
+mese, l’Atto entra in vigore, riservato quanto è previsto nel comma a), tre
 mesi dopo la data in cui l’adesione è stata notificata dal Direttore generale,
-salvo che una data posteriore sia stata indicata nello strumento d’adesione.
-In quest’ultimo caso, il presente Atto entra in vigore nei riguardi di questo
-paese alla data indicata.
+salvo che una data posteriore sia stata indicata nello strumento d’adesione. In
+quest’ultimo caso, il presente Atto entra in vigore nei riguardi di questo paese alla data indicata.
 
-3) Nei riguardi di qualsiasi paese estraneo all’Unione il quale abbia depositato il
-suo strumento d’adesione dopo l’entrata in vigore del presente Atto nel suo
+3) Nei riguardi di qualsiasi paese estraneo all’Unione il quale abbia depositato il suo
+strumento d’adesione dopo l’entrata in vigore del presente Atto nel suo
 complesso, o meno di un mese prima, l’Atto entra in vigore tre mesi dopo la data in
 cui l’adesione è stata notificata dal Direttore generale, salvo che una data posteriore
 sia stata indicata nello strumento d’adesione. In quest’ultimo caso, il presente Atto
@@ -1273,9 +1288,9 @@ Art. 22
 
 [Effetti della ratifica o dell’adesione]
 
-1) Riservate le possibili eccezioni previste negli articoli 20.1) b) e 28.2), la ratifica
-o l’adesione implica, di pieno diritto, l’accessione a tutte le clausole e a tutti i benefici riconosciuti nel presente Atto.
-
+1) Riservate le possibili eccezioni previste negli articoli 20.1) b) e 28.2), la ratifica o
+l’adesione implica, di pieno diritto, l’accessione a tutte le clausole e a tutti i benefici
+riconosciuti nel presente Atto.
 10
 
 22
@@ -1339,7 +1354,6 @@ divenuto membro dell’Unione.
 23
 
 0.232.04
-
 Art. 27
 
 Proprietà industriale
@@ -1382,7 +1396,9 @@ all’applicazione della presente Convenzione, che non sia stata composta median
 negoziati, potrà venir deferita, da uno qualunque dei paesi interessati, alla Corte
 Internazionale di Giustizia mediante una richiesta conforme agli Statuti della
 Corte16, a meno che i paesi interessati non concordino altro modo per dirimerla.
-L’Ufficio internazionale dovrà, ad opera del paese attore, essere informato del deferimento della controversia alla Corte e ne darà notizia agli altri paesi dell’Unione.
+L’Ufficio internazionale dovrà, ad opera del paese attore, essere informato del
+deferimento della controversia alla Corte e ne darà notizia agli altri paesi
+dell’Unione.
 2) Ogni paese può, al momento della firma del presente Atto o del deposito del suo
 strumento di ratifica o d’adesione, dichiarare che non si considera vincolato dalle
 disposizioni dell’alinea 1). Per quanto concerne le controversie tra un tale paese e
@@ -1390,7 +1406,6 @@ qualsiasi altro paese dell’Unione, le disposizioni dell’alinea 1) non sono a
 3) Ogni paese che abbia fatto una dichiarazione in conformità alle disposizioni
 dell’alinea 2) può, in qualsiasi momento, ritirarla mediante notificazione indirizzata
 al Direttore generale.
-
 11
 12
 13
@@ -1443,7 +1458,9 @@ Art. 30
 1) Fino all’entrata in funzione del primo Direttore generale, i riferimenti testuali
 all’Ufficio internazionale o al Direttore generale vanno intesi come fatti rispettivamente all’Ufficio dell’Unione o al suo Direttore.
 2) I paesi dell’Unione che non sono vincolati dagli articoli 13 a 17 possono, durante
-cinque anni dall’entrata in vigore della Convenzione che istituisce l’Organizzazione17, esercitare, se lo desiderano, i diritti previsti dagli articoli 13 a 17 del presente Atto come se fossero vincolati da questi articoli. Ogni paese che intende valersi di questa facoltà, depositerà a tal fine presso il Direttore generale una notificazione scritta che prende effetto alla data del suo ricevimento. Tali paesi sono ritenuti
+cinque anni dall’entrata in vigore della Convenzione che istituisce l’Organizzazione17, esercitare, se lo desiderano, i diritti previsti dagli articoli 13 a 17 del presente Atto come se fossero vincolati da questi articoli. Ogni paese che intende valersi di
+questa facoltà, depositerà a tal fine presso il Direttore generale una notificazione
+scritta che prende effetto alla data del suo ricevimento. Tali paesi sono ritenuti
 membri dell’Assemblea fino allo scadere del detto periodo.
 3) Fintanto che tutti i paesi dell’Unione non siano divenuti membri dell’Organizzazione, l’Ufficio internazionale dell’Organizzazione funge ugualmente da Ufficio
 dell’Unione e il suo Direttore generale da Direttore di questo Ufficio.
@@ -1459,7 +1476,8 @@ RS 0.230
 Proprietà industriale
 
 4) Allorché tutti i paesi dell’Unione saranno divenuti membri dell’Organizzazione, i
-diritti, gli obblighi e i beni dell’Ufficio dell’Unione saranno trasferiti all’Ufficio internazionale dell’Organizzazione.
+diritti, gli obblighi e i beni dell’Ufficio dell’Unione saranno trasferiti all’Ufficio
+internazionale dell’Organizzazione.
 In fede di che, i sottoscritti, a tal fine autorizzati, hanno firmato il presente Atto.
 Fatto a Stoccolma, il 14 luglio 1967.
 (Seguono le firme)
@@ -1470,24 +1488,28 @@ Fatto a Stoccolma, il 14 luglio 1967.
 
 Convenzione d’Unione di Parigi riveduta a Stoccolma
 
-Campo di applicazione della convenzione il 28 luglio 2003
+Campo d'applicazione il 22 novembre 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione
-di successione (S)
+Dichiarazione di
+successione (S)
 
 Albania
 Algeria*
+Andorra
 Antigua e Barbuda
-Argentina
+Arabia Saudita
+Argentinaa
 Armenia*
 Australia
 
 4 luglio
 16 gennaio
+2 marzo
 17 dicembre
+11 dicembre
 8 luglio
 17 maggio
 10 maggio
@@ -1522,19 +1544,17 @@ Australia
 30 novembre
 21 dicembre
 3 giugno
+3 gennaio
 2 settembre
 28 ottobre
-7 marzo
-28 luglio
-1° febbraio
 
 Austria
 Azerbaigian
-Bahamas
+Bahamasa
 Bahrein
 Bangladesh*
 Barbados
-Bielorussia*
+Belarus*
 Belgio
 Belize
 Benin
@@ -1543,7 +1563,7 @@ Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile*
-Bulgaria
+Bulgariac
 Burkina Faso
 Burundi
 Cambogia
@@ -1552,21 +1572,21 @@ Canada
 Ciad
 Cile
 Cina*
-Hong Kong
-Macao
+Hong Kongd
+Macaoe
 Cipro
 Colombia
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea (Nord)
-Costa Rica
-Costa d’Avorio
 
 Entrata in vigore
 
 1995 A
 1975
+2004 A
 1999 A
+2003 A
 1980 A
 1994 S
 1972 A
@@ -1601,97 +1621,71 @@ Entrata in vigore
 1999
 1983 A
 1996 A
+2005 A
 1975 A
 1974 A
-1980 A
-1995 A
-1974
 
-4 ottobre
+4 ottobre 1995
 20 aprile
+1975
+2 giugno 2004
 17 marzo
-8 ottobre
-25 dicembre
+2000
+11 marzo
+2004
+8 ottobre 1980
+25 dicembre 1991
 25 agosto
-27 settembre
+1972a
+27 settembre 1975b
 18 agosto
-25 dicembre
-10 marzo
-29 ottobre
-3 marzo
-12 marzo
-25 dicembre
-12 febbraio
-17 giugno
-12 marzo
-4 agosto
-4 novembre
-6 marzo
-15 aprile
-24 marzo
-24 novembre
-27 maggio
-2 settembre
-3 settembre
-22 settembre
-20 aprile
-7 luglio
-26 maggio
-26 settembre
-14 giugno
-19 marzo
-1° luglio
-20 dicembre
-3 aprile
-3 settembre
-5 dicembre
-31 gennaio
-10 giugno
-31 ottobre
-4 maggio
-
-1995
-1975
-2000
-19801
-1991
-19721
-19752
 1973
-1995
-19771
-1997
-1991
-1985
-1991
-1975
-2000
-1975
-2000
-1993
-1992
-1998
-19751
-19922
-19703
-1975
+25 dicembre 1995
+10 marzo
 1977
-1998
-1975
-19701
-19962
-1970
+29 ottobre 1997
+3 marzo
 1991
+12 marzo
 1985
+25 dicembre 1991
+12 febbraio 1975
+17 giugno 2000
+12 marzo
+1975
+4 agosto
+2000
+4 novembre 1993
+6 marzo
+1992
+15 aprile
+1998
+24 marzo
+1975a
+24 novembre 1992b
+27 maggio 1970
+2 settembre 1975
+3 settembre 1977
+22 settembre 1998
+20 aprile
+1975
+7 luglio
+1970a
+26 maggio 1996b
+26 settembre 1970
+14 giugno 1991
+19 marzo
+1985
+1° luglio
 1997
-1999
+20 dicembre 1999
+3 aprile
 1984
-1996
-1975
-1975
-1980
-1995
-1974
+3 settembre 1996
+5 aprile
+2005
+5 dicembre 1975
+31 gennaio 1975
 27
 
 0.232.04
@@ -1702,22 +1696,30 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione
-di successione (S)
+Dichiarazione di
+successione (S)
 
+Corea (Nord)
+Corea (Sud)
+Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba*
-Danimarca
-Isole Feroe
+Danimarcac
+Isole Faeröer
 Dominica
 Ecuador*
 Egitto*
 El Salvador
 Emirati Arabi Uniti
 Estonia
-Filippine
+Filippinea
 Finlandia
 
+7 marzo
+1° febbraio
+28 luglio
+1° febbraio
 28 luglio
 27 dicembre
 26 gennaio
@@ -1739,7 +1741,12 @@ Finlandia
 2 maggio
 2 maggio
 2 maggio
+2 maggio
 
+1980 A
+1980 A
+1995 A
+1974
 1992 S
 1974
 1970
@@ -1761,49 +1768,49 @@ Finlandia
 1975
 1975
 1975
+1975
 
-8 ottobre
+10 giugno 1980
+4 maggio 1980
+31 ottobre 1995
+4 maggio 1974
+8 ottobre 1991
 8 aprile
+1975
 26 aprile
+1970
 6 agosto
-7 agosto
-22 giugno
-6 marzo
-19 febbraio
-19 settembre
-24 agosto
-16 luglio
-15 settembre
-21 ottobre
-12 agosto
-12 agosto
-12 agosto
-12 agosto
-12 agosto
-12 agosto
-12 agosto
-12 agosto
-
-1991
-1975
-19703
 1971
+7 agosto
 1999
-1999
+22 giugno 1999
+6 marzo
 1975
+19 febbraio 1994
+19 settembre 1996
+24 agosto
 1994
-1996
-1994
-19801
-19701
-19752
+16 luglio
+1980
+15 settembre 1970a
+21 ottobre 1975b
+12 agosto
 1975
+12 agosto
 1975
+12 agosto
 1975
+12 agosto
 1975
+12 agosto
 1975
+12 agosto
 1975
+12 agosto
 1975
+12 agosto
+1975
+12 agosto
 1975
 
 2 maggio
@@ -1823,10 +1830,6 @@ Finlandia
 30 ottobre
 26 marzo
 28 marzo
-25 luglio
-2 agosto
-3 novembre
-7 settembre
 
 1975
 1975
@@ -1837,7 +1840,7 @@ Finlandia
 1999 A
 1975
 1975
-2002
+2002 A
 1972 A
 1976
 1998 A
@@ -1845,56 +1848,32 @@ Finlandia
 1981 A
 1997 A
 1988 A
-1994 A
-1983 A
-1993 A
-1998 A
 
 12 agosto
-10 giugno
-21 gennaio
-25 dicembre
-19 settembre
-28 settembre
-24 dicembre
+1975
+10 giugno 1975
+21 gennaio 1992
+25 dicembre 1991
+19 settembre 1970
+28 settembre 1976
+24 dicembre 1999
 24 aprile
-1° ottobre
-13 maggio
+1975a
+1° ottobre 1975b
+13 maggio 2002
 17 luglio
-15 luglio
-22 settembre
-18 agosto
-5 febbraio
-26 giugno
-28 giugno
-25 ottobre
-3 novembre
-4 febbraio
-7 dicembre
-
-1975
-1975
-1992
-1991
-1970
-1976
-1999
-19751
-19752
-2002
 1972
+15 luglio
 1976
+22 settembre 1998
+18 agosto
 1998
-1998
-1982
-1997
-1988
-1994
-1983
-1994
-1998
+5 febbraio 1982
+26 giugno 1997
+28 giugno 1988
 
 Francia
+Guadalupa
 Guayana francese
 Isole Wallis e Futuna
 Martinica
@@ -1902,8 +1881,8 @@ Nuova Caledonia
 Polinesia francese
 Riunione
 St. Pierre e Miquelon
-Territori Australi e
-Antartici Francesi
+Territori Australi e Antartici
+Francesi
 Gabon
 Gambia
 Georgia*
@@ -1918,12 +1897,7 @@ Grenada
 Guatemala*
 Guinea
 Guinea equatoriale
-Guinea–Bissau
-Guyana
-Haiti
-Honduras
-India*
-
+Guinea-Bissau
 28
 
 Entrata in vigore
@@ -1936,11 +1910,19 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione
-di successione (S)
+Dichiarazione di
+successione (S)
 
+Guyana
+Haiti
+Honduras
+India*
 Indonesia*
 
+25 luglio
+2 agosto
+3 novembre
+7 settembre
 18 settembre
 5 giugno
 12 dicembre
@@ -1976,29 +1958,25 @@ Indonesia*
 27 giugno
 16 gennaio
 9 aprile
+29 dicembre
 22 marzo
 3 aprile
 6 dicembre
 8 marzo
-14 marzo
-14 marzo
-14 marzo
-14 marzo
-14 aprile
 
 Iran*
 Iraq*
-Irlanda
+Irlandac
 Islanda
-Israele
+Israelec
 Italia
-Kazakistan*
+Kazakstan*
 Kenya
 Kirghizistan*
 Laos*
 Lesotho*
 Lettonia
-Libano*
+Libano* a
 Liberia
 Libia*
 Liechtenstein
@@ -2009,7 +1987,7 @@ Madagascar
 Malawi
 Malaysia
 Mali
-Malta*
+Malta* a
 Marocco
 Mauritania
 Maurizio
@@ -2018,18 +1996,18 @@ Moldova*
 Monaco
 Mongolia*
 Mozambico
+Namibia
 Nepal
 Nicaragua*
 Niger
 Norvegia
-Nuova Zelanda
-Isole Cook
-Niue
-Tokelau
-Oman*
 
 Entrata in vigore
 
+1994 A
+1983 A
+1993 A
+1998 A
 1979
 1997
 1998
@@ -2065,105 +2043,70 @@ Entrata in vigore
 1975
 1985 A
 1998 A
+2003 A
 2001 A
 1996 A
 1974
 1974
-1984 A
-1984 A
-1984 A
-1984 A
-1999 A
 
-20 dicembre
-5 settembre
+25 ottobre 1994
+3 novembre 1983
+4 febbraio 1994
+7 dicembre 1998
+20 dicembre 1979a
+5 settembre 1997b
 12 marzo
-24 gennaio
-26 aprile
-28 dicembre
-9 aprile
-26 aprile
-24 aprile
-25 dicembre
-26 ottobre
-25 dicembre
-8 ottobre
-28 settembre
-7 settembre
-30 dicembre
-27 agosto
-28 settembre
-25 maggio
-22 maggio
-24 marzo
-8 settembre
-10 aprile
-25 giugno
-1° gennaio
-1° marzo
-12 dicembre
-6 agosto
-21 settembre
-24 settembre
-26 luglio
-25 dicembre
-4 ottobre
-21 aprile
-9 luglio
-22 giugno
-3 luglio
-6 marzo
-13 giugno
-20 giugno
-20 giugno
-20 giugno
-20 giugno
-14 luglio
-
-19791
-19972
 1999
-1976
-19703
-19841
-19952
-19703
-1977
-1991
-1971
-1991
-1998
-1989
-1993
-19861
-1994
-1976
-1972
-1994
-1975
-1991
-1972
+24 gennaio 1976
+26 aprile
 1970
-1989
-1983
-19771
+28 dicembre 1984a
+9 aprile
+1995b
+26 aprile
+1970
+24 aprile
+1977
+25 dicembre 1991
+26 ottobre 1971
+25 dicembre 1991
+8 ottobre 1998
+28 settembre 1989
+7 settembre 1993
+30 dicembre 1986
+27 agosto
+1994
+28 settembre 1976
+25 maggio 1972
+22 maggio 1994
+24 marzo
+1975
+8 settembre 1991
+10 aprile
+1972
+25 giugno 1970
+1° gennaio 1989
+1° marzo 1983
+12 dicembre 1977
+6 agosto
 1971
+21 settembre 1976
+24 settembre 1976
+26 luglio
 1976
-1976
-1976
-1991
-1975
+25 dicembre 1991
+4 ottobre 1975
+21 aprile
 1985
+9 luglio
 1998
-2001
+1° gennaio 2004
+22 giugno 2001
+3 luglio
 1996
+6 marzo
 1975
-1974
-19841
-19841
-19841
-19841
-1999
+13 giugno 1974
 29
 
 0.232.04
@@ -2174,46 +2117,59 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione
-di successione (S)
+Dichiarazione di
+successione (S)
 
+Nuova Zelandaa
+Isole Cooka
+Niuea
+Tokelaua
+Oman*
 Paesi Bassi
 Antille olandesi
 Aruba
+Pakistan
 Panama
-Papua-Nuova Guinea
+Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
 Portogallo
 Qatar
-Regno Unito
+Regno Unitoc
 Isola di Man
 Rep. Centrafricana
 Repubblica Ceca
-Romania*
+Romania* c
 Ruanda
-Russia*
+Russia* c
 Saint Kitts e Nevis
+Saint Lucia*
+Saint Vincent e Grenadine
 San Marino
-San Vincenzo e Grenadine
 Santa Sede
-Santa-Lucia*
-Sao Tomé e Principe
-Senegal
+São Tomé e Príncipe
+Seicelle
+Senegalc
 Serbia e Montenegro
-Seychelles
 Sierra Leone
 Singapore
 Siria
 Slovacchia
+Slovenia
 Spagna
-Sri Lanka
+Sri Lankaa
 Stati Uniti*
 
+14 marzo
+14 marzo
+14 marzo
+14 marzo
+14 aprile
 9 ottobre
 9 ottobre
 9 ottobre
+22 aprile
 19 luglio
 15 marzo
 25 febbraio
@@ -2229,18 +2185,19 @@ Stati Uniti*
 3 novembre
 4 dicembre
 3 gennaio
-26 marzo
-29 maggio
-20 gennaio
 9 marzo
+29 maggio
+26 marzo
+20 gennaio
 12 febbraio
+7 agosto
 19 settembre
 14 giugno
-7 agosto
 17 marzo
 23 novembre
 13 settembre
 30 dicembre
+12 giugno
 10 gennaio
 20 giugno
 25 maggio
@@ -2248,30 +2205,23 @@ Stati Uniti*
 23 dicembre
 16 gennaio
 16 novembre
-12 agosto
-7 luglio
-26 gennaio
-12 febbraio
-14 febbraio
-30 settembre
-28 gennaio
 
 Sudafrica*
 Sudan
 Suriname
-Svezia
-Svizzera
-Swaziland
-Tagikistan*
-Tanzania
-Togo
 30
 
 Entrata in vigore
 
+1984 A
+1984 A
+1984 A
+1984 A
+1999 A
 1974
 1974
 1974
+2004 A
 1996 A
 1999 A
 1994 A
@@ -2287,17 +2237,18 @@ Entrata in vigore
 1983 A
 1968
 1995 A
+1995 A
+1995 A
 1991 A
-1995 A
 1975
-1995 A
 1998 A
+2002 A
 1968
 2001 S
-2002 A
 1997 A
 1994 A
 2002 A
+1992 S
 1992 S
 1972
 1978 A
@@ -2306,103 +2257,69 @@ Entrata in vigore
 1974
 1984 A
 1976 S
-1969
-1970
-1970
-1991 A
-1994 S
-1983 A
-1975 A
 
-10 gennaio
-10 gennaio
-10 gennaio
-19 ottobre
-15 giugno
-28 maggio
-11 aprile
-24 marzo
-30 aprile
-5 luglio
-26 aprile
-29 ottobre
-5 settembre
-1° gennaio
-26 aprile
-1° marzo
-26 aprile
-9 aprile
-26 giugno
-29 agosto
-24 aprile
-9 giugno
-12 maggio
-26 aprile
-27 aprile
-7 novembre
-17 giugno
-23 febbraio
-13 dicembre
-1° gennaio
-14 aprile
-23 settembre
-5 settembre
-25 agosto
-24 marzo
-16 aprile
-25 novembre
-26 aprile
-9 ottobre
-26 aprile
-12 maggio
-25 dicembre
-30 dicembre
-30 aprile
-
-1975
-1975
-1975
-1996
+20 giugno 1984
+20 giugno 1984
+20 giugno 1984
+20 giugno 1984
+14 luglio
 1999
-1994
+10 gennaio 1975
+10 gennaio 1975
+10 gennaio 1975
+22 luglio
+2004
+19 ottobre 1996
+15 giugno 1999
+28 maggio 1994
+11 aprile
 1995
+24 marzo
 1975
+30 aprile
 1975
+5 luglio
 2000
-19703
-1983
-1978
-1993
-19703
-1984
-19703
+26 aprile
+1970
+29 ottobre 1983
+5 settembre 1978
+1° gennaio 1993
+26 aprile
+1970
+1° marzo 1984
+26 aprile
+1970
+9 aprile
 1995
-1991
+9 giugno 1995
+29 agosto
 1995
+26 giugno 1991
+24 aprile
 1975
-1995
-1998
-19703
+12 maggio 1998
+7 novembre 2002
+26 aprile
+1970
+27 aprile
 1992
-2002
-1997
-1995
-2002
-1993
+17 giugno 1997
+23 febbraio 1995
+13 dicembre 2002
+1° gennaio 1993
+25 giugno 1991
+14 aprile
 1972
-19781
-19701
-19742
+23 settembre 1978
+5 settembre 1970a
+25 agosto
+1974b
+24 marzo
 1975
+16 aprile
 1984
-1975
-19701
-19702
-19703
-1991
-1991
-19831
-1975
+25 novembre 1975
 
 0.232.04
 
@@ -2412,14 +2329,18 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione
-di successione (S)
+Dichiarazione di
+successione (S)
 
-Tonga
-Trinidad e Tobago
-Tunisia*
-Turchia
+Svezia
 
+12 agosto
+7 luglio
+26 gennaio
+12 febbraio
+14 febbraio
+30 settembre
+28 gennaio
 14 marzo
 16 maggio
 7 gennaio
@@ -2436,25 +2357,35 @@ Turchia
 14 febbraio
 29 settembre
 
+Svizzerac
+Swaziland
+Tagikistan*
+Tanzaniaa
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia*
+Turchia
 Turkmenistan*
 Ucraina*
 Uganda
-Ungheria
+Ungheriac
 Uruguay
 Uzbekistan*
 Venezuela
-Vietnam* 4
-Zambia
+Vietnam* f
+Zambiaa
 Zimbabwe
-*
-1
-2
-3
-
-6
 
 Entrata in vigore
 
+1969
+1970
+1970
+1991 A
+1994 S
+1983 A
+1975 A
 2001 A
 1988 A
 1976
@@ -2471,46 +2402,59 @@ Entrata in vigore
 1977 A
 1981 A
 
-14 giugno
-16 agosto
-12 aprile
-16 maggio
-1° febbraio
-25 dicembre
-25 dicembre
-20 ottobre
 26 aprile
-28 dicembre
-25 dicembre
-12 settembre
-2 luglio
-14 maggio
-30 dicembre
-
-2001
+1970a
+9 ottobre 1970b
+26 aprile
+1970
+12 maggio 1991
+25 dicembre 1991
+30 dicembre 1983
+30 aprile
+1975
+14 giugno 2001
+16 agosto
 1988
+12 aprile
 1976
-19761
-19952
-1991
-1991
-1973
-19703
-1979
-1991
-1995
+16 maggio 1976a
+1° febbraio 1995b
+25 dicembre 1991
+25 dicembre 1991
+20 ottobre 1973
+26 aprile
+1970
+28 dicembre 1979
+25 dicembre 1991
+12 settembre 1995
+2 luglio
 1976
-19771
-1981
+14 maggio 1977
+30 dicembre 1981
 
-Riserve e dichiarazioni vedi qui appresso
-Ratificazione degli art. 13–30
-Ratificazione degli art. 1–12
-In virtù dell’articolo 20.2) a) della convenzione, gli articoli l–12 sono entrati in vigore
-per questo Stato il 26 aprile 1970 (tre mesi dopo il deposito del decimo strumento di ratifica o d’adesione) oppure il 19 maggio 1970 (tre mesi dopo il deposito
-dell’undicesimo strumento di ratifica o d’adesione) a seconda se esso ammette o meno la
-validità dell’adesione della Repubblica democratica tedesca, all’epoca contestata. Gli articoli 13–30 della convenzione sono entrati in vigore per questo Stato il 26 aprile 1970.
-Dichiarazione d’applicazione
+* Riserve e dichiarazioni, vedi qui appresso.
+a Ratificazione degli art. 13-30.
+b Ratificazione degli art. 1-12.
+c Giusta l'art. 20.2) a) della Conv., gli art. l-12 sono entrati in vigore per questo Stato il
+26 apr. 1970 (tre mesi dopo il deposito del decimo istrumento di ratifica o d'adesione)
+oppure il 19 mag. 1970 (tre mesi dopo l'undicesimo istrumento di ratifica o d'adesione) a
+seconda se esso ammette o non la validità d'adesione della Repubblica democratica tedesca,
+all'epoca contestata. Gli art. 13-30 della Conv. sono entrati in vigore per questo Stato il
+26 apr. 1970.
+d Dal 16 nov. 1977 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong
+Kong dal 1° lug. 1997.
+e In base a una dichiarazione della Repubblica Popolare Cinese del 30 nov. 1999, la Conv. è
+applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
+f Dichiarazione d'applicazione.
+
+31
+
+0.232.04
+
+Proprietà industriale
 
 Riserve e dichiarazioni
 Algeria
@@ -2521,21 +2465,15 @@ Armenia
 La stessa dichiarazione dell’Algeria.
 Bangladesh
 La stessa dichiarazione dell’Algeria.
-
-31
-
-0.232.04
-
-Proprietà industriale
-
-Bielorussia
-Il Governo della Bielorussia mantiene la dichiarazione dell’URSS concernente
-l’articolo 28 alinea 2) della convenzione e non si considera pertanto vincolato dalle
-disposizioni dell’articolo 28 alinea 1) di detta convenzione.
+Belarus
+Il Governo del Belarus mantiene la dichiarazione dell’URSS concernente l’articolo
+28 alinea 2) della convenzione e non si considera pertanto vincolato dalle disposizioni dell’articolo 28 alinea 1) di detta convenzione.
 Brasile
 La stessa dichiarazione dell’Algeria.
 Cina
-La Repubblica popolare Cinese, comprese le Regioni amministrative speciali di Macao e di Hong Kong, non si considera vincolata dall’articolo 28 alinea 1) della convenzione.
+La Repubblica popolare Cinese, comprese le Regioni amministrative speciali di
+Macao e di Hong Kong, non si considera vincolata dall’articolo 28 alinea 1) della
+convenzione.
 Dal 16 novembre 1977 al 30 giugno 1997, la convenzione era applicabile a Hong
 Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1°
 luglio 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS)
@@ -2545,20 +2483,11 @@ In base a una dichiarazione della Repubblica Popolare Cinese del 30 novembre
 1999, la Convenzione è applicabile dal 20 dicembre 1999 alla Regione amministrativa speciale (RAS) di Macao.
 Cuba
 Il Governo della Repubblica di Cuba non si considera vincolato dall’alinea 1)
-dell’articolo 28 della convenzione in virtù del quale la Corte internazionale di
-Giustizia può essere competente per disciplinare ogni controversia tra due o più
-paesi relativa all’interpretazione o all’applicazione della convenzione. Cuba sostiene
-che per deferire un litigio alla Corte internazionale di Giustizia occorre in ogni caso
-il consenso di tutte le parti interessate.
+dell’articolo 28 della convenzione in virtù del quale la Corte internazionale di Giustizia può essere competente per disciplinare ogni controversia tra due o più paesi
+relativa all’interpretazione o all’applicazione della convenzione. Cuba sostiene che
+per deferire un litigio alla Corte internazionale di Giustizia occorre in ogni caso il
+consenso di tutte le parti interessate.
 Ecuador
-La stessa dichiarazione dell’Algeria.
-Egitto
-La stessa dichiarazione dell’Algeria.
-Georgia
-La stessa dichiarazione della Bielorussia.
-Guatemala
-La stessa dichiarazione dell’Algeria.
-India
 La stessa dichiarazione dell’Algeria.
 
 32
@@ -2567,6 +2496,14 @@ Convenzione d’Unione di Parigi riveduta a Stoccolma
 
 0.232.04
 
+Egitto
+La stessa dichiarazione dell’Algeria.
+Georgia
+La stessa dichiarazione del Belarus.
+Guatemala
+La stessa dichiarazione dell’Algeria.
+India
+La stessa dichiarazione dell’Algeria.
 Indonesia
 La Repubblica d’Indonesia ritiene che qualsiasi controversia potrà essere deferita
 alla Corte internazionale di Giustizia soltanto con il consenso di tutte le parti
@@ -2576,9 +2513,9 @@ La stessa dichiarazione dell’Algeria.
 Iraq
 La stessa dichiarazione dell’Algeria.
 Kazakistan
-La stessa dichiarazione della Bielorussia.
+La stessa dichiarazione del Belarus.
 Kirghizistan
-La stessa dichiarazione della Bielorussia.
+La stessa dichiarazione del Belarus.
 Laos
 La stessa dichiarazione dell’Algeria.
 Lesotho
@@ -2589,14 +2526,6 @@ Libia
 La stessa dichiarazione dell’Algeria.
 Malta
 La stessa dichiarazione dell’Algeria.
-Moldova
-La stessa dichiarazione della Bielorussia.
-Mongolia
-La stessa dichiarazione dell’Algeria.
-Nicaragua
-La stessa dichiarazione dell’Algeria.
-Oman
-La stessa dichiarazione dell’Algeria.
 
 33
 
@@ -2604,6 +2533,14 @@ La stessa dichiarazione dell’Algeria.
 
 Proprietà industriale
 
+Moldova
+La stessa dichiarazione del Belarus.
+Mongolia
+La stessa dichiarazione dell’Algeria.
+Nicaragua
+La stessa dichiarazione dell’Algeria.
+Oman
+La stessa dichiarazione dell’Algeria.
 Romania
 La stessa dichiarazione dell’Algeria.
 Russia
@@ -2617,37 +2554,25 @@ e possedimenti, compreso il Commonwealth di Porto Rico, con effetto al 25 agosto
 Sudafrica
 La stessa dichiarazione dell’Algeria.
 Tagikistan
-La stessa dichiarazione della Bielorussia.
+La stessa dichiarazione del Belarus.
 Tunisia
 Lo strumento di ratifica della Tunisia contiene la riserva seguente, concernente
 l’articolo 28 alinea 2: qualsiasi controversia potrà essere deferita a una Corte internazionale di Giustizia soltanto con il consenso di tutte le parti coinvolte.
 Turkmenistan
-La stessa dichiarazione della Bielorussia.
+La stessa dichiarazione del Belarus.
 Ucraina
-La stessa dichiarazione della Bielorussia.
-Uzbekistan
-La stessa dichiarazione della Bielorussia.
-Vietnam
-La stessa dichiarazione dell’Algeria.
+La stessa dichiarazione del Belarus.
 
-Ritiro di riserve
-Bulgaria (RU 1976 921)
-Il 3 maggio 1994 la Repubblica di Bulgaria ha notificato al Direttore generale
-dell’Organizzazione Mondiale della Proprietà Intellettuale la propria decisione di
-ritirare, conformemente all’articolo 28 alinea 3), la dichiarazione formulata in virtù
 34
 
 Convenzione d’Unione di Parigi riveduta a Stoccolma
 
 0.232.04
 
-dell’articolo 28 alinea 2) in occasione dell’adesione alla convenzione adottata a
-Stoccolma.
-Polonia (RU 1976 921)
-Il 21 luglio 1994 la Repubblica di Polonia ha notificato al Direttore generale
-dell’Organizzazione Mondiale della Proprietà Intellettuale la propria decisione di ritirare, conformemente all’articolo 28 alinea 3), la dichiarazione formulata in virtù
-dell’articolo 28 alinea 2) in occasione dell’adesione alla convenzione adottata a
-Stoccolma.
+Uzbekistan
+La stessa dichiarazione del Belarus.
+Vietnam
+La stessa dichiarazione dell’Algeria.
 
 35
 
