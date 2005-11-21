@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Convenzione internazionale del 15 dicembre 1997 per la repressione degli attentati terroristici con esplosivo"
 lang: "it"
-version: "2005-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20050607/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20050607-it-pdf-a.pdf"
+version: "2005-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20051122/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20051122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 12 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 23 settembre 2003
 Entrata in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 14 giugno 2005)
+(Stato 28 febbraio 2006)
 
 Gli Stati Parte della presente Convenzione,
 avendo presenti gli obiettivi e i principi della Carta delle Nazioni Unite3 relativi al
@@ -401,8 +401,7 @@ adottando tutte le misure possibili, anche adattando eventualmente la loro
 legislazione interna, per prevenire o ostacolare la preparazione, nei loro
 rispettivi territori, di reati destinati ad essere commessi all’interno o
 all’esterno dei loro territori, in particolare le misure che vietano nei loro
-territori le attività illecite di individui, gruppi e organizzazioni che promuovono, fomentano, organizzano, finanziano con cognizione di causa o
-commettono i reati di cui all’articolo 2;
+territori le attività illecite di individui, gruppi e organizzazioni che promuovono, fomentano, organizzano, finanziano con cognizione di causa o commettono i reati di cui all’articolo 2;
 
 b)
 
@@ -508,7 +507,7 @@ York il 12 gennaio 1998.
 
 Repressione degli attentati terroristici con esplosivo
 
-Campo d’applicazione il 7 giugno 2005
+Campo d’applicazione il 22 novembre 2005
 Stati Parte
 
 Ratifica
@@ -552,11 +551,11 @@ Costa d’Avorio
 Costa Rica
 Croazia
 Cuba*
-Danimarca* **
+Danimarca* ** a
 Dominica
+Egitto*
 El Salvador*
-Estonia*
-Etiopia*
+Emirati Arabi Uniti*
 
 24 settembre
 22 gennaio
@@ -598,9 +597,9 @@ Etiopia*
 15 novembre
 31 agosto
 24 settembre
+9 agosto
 15 maggio
-10 aprile
-16 aprile
+23 settembre
 
 Entrata in vigore
 
@@ -644,9 +643,9 @@ Entrata in vigore
 2001 A
 2001
 2004 A
+2005
 2003 A
-2002
-2003 A
+2005 A
 
 24 ottobre
 21 febbraio
@@ -688,9 +687,9 @@ Entrata in vigore
 15 dicembre
 30 settembre
 24 ottobre
+8 agosto
 14 giugno
-10 maggio
-16 maggio
+23 ottobre
 
 2003
 2002
@@ -732,9 +731,9 @@ Entrata in vigore
 2001
 2001
 2004
+2005
 2003
-2002
-2003
+2005
 11
 
 0.353.21
@@ -746,6 +745,8 @@ Stati Parte
 Ratifica
 Adesione (A)
 
+Estonia*
+Etiopia*
 Filippine
 Finlandia**
 Francia* **
@@ -753,6 +754,7 @@ Gabon
 Georgia
 Germania* **
 Ghana
+Giamaica
 Giappone**
 Gibuti
 Grecia
@@ -762,12 +764,14 @@ Guinea
 Guinea equatoriale
 Honduras
 India* **
+Irlanda
 Islanda*
 Israele* **
 Italia**
 Kazakstan
 Kenya
 Kirghizistan
+Kiribati
 Kuwait*
 Laos*
 Lesotho
@@ -775,6 +779,7 @@ Lettonia
 Liberia
 Libia
 Liechtenstein
+Lituania
 Lussemburgo
 Macedonia
 Madagascar
@@ -785,13 +790,9 @@ Mali
 Malta
 Marshall, Isole
 Mauritania
-Maurizio
-Messico
-Micronesia
-Moldova* **
-Monaco*
-Mongolia
 
+10 aprile
+16 aprile
 7 gennaio
 28 maggio
 19 agosto
@@ -799,6 +800,7 @@ Mongolia
 18 febbraio
 23 aprile
 6 settembre
+9 agosto
 16 novembre
 1° giugno
 27 maggio
@@ -808,12 +810,14 @@ Mongolia
 7 febbraio
 25 marzo
 22 settembre
+30 giugno
 15 aprile
 10 febbraio
 16 aprile
 6 novembre
 16 novembre
 1° maggio
+15 settembre
 19 aprile
 22 agosto
 12 novembre
@@ -821,6 +825,7 @@ Mongolia
 5 marzo
 22 settembre
 26 novembre
+17 marzo
 6 febbraio
 30 agosto
 24 settembre
@@ -831,17 +836,13 @@ Mongolia
 11 novembre
 27 gennaio
 30 aprile
-24 gennaio
-20 gennaio
-23 settembre
-10 ottobre
-6 settembre
-7 settembre
 
 12
 
 Entrata in vigore
 
+2002
+2003 A
 2004
 2002
 1999
@@ -849,6 +850,7 @@ Entrata in vigore
 2004 A
 2003
 2002 A
+2005 A
 2001
 2004 A
 2003
@@ -858,12 +860,14 @@ Entrata in vigore
 2003 A
 2003 A
 1999
+2005
 2002
 2003
 2003
 2002 A
 2001 A
 2001 A
+2005 A
 2004 A
 2002 A
 2001 A
@@ -873,6 +877,7 @@ Entrata in vigore
 2002 A
 2004
 2004
+2004
 2003
 2003 A
 2003 A
@@ -881,13 +886,9 @@ Entrata in vigore
 2001 A
 2003
 2003 A
-2003 A
-2003 A
-2002 A
-2002 A
-2001
-2000 A
 
+10 maggio
+16 maggio
 6 febbraio
 27 giugno
 23 maggio
@@ -895,6 +896,7 @@ Entrata in vigore
 19 marzo
 23 maggio
 6 ottobre
+8 settembre
 16 dicembre
 1° luglio
 26 giugno
@@ -904,12 +906,14 @@ Entrata in vigore
 9 marzo
 24 aprile
 23 maggio
+30 luglio
 15 maggio
 12 marzo
 16 maggio
 6 dicembre
 16 dicembre
 31 maggio
+15 ottobre
 19 maggio
 21 settembre
 12 dicembre
@@ -917,6 +921,7 @@ Entrata in vigore
 4 aprile
 23 maggio
 26 dicembre
+16 aprile
 7 marzo
 29 settembre
 24 ottobre
@@ -927,13 +932,9 @@ Entrata in vigore
 11 dicembre
 26 febbraio
 30 maggio
-23 febbraio
-19 febbraio
-23 ottobre
-9 novembre
-6 ottobre
-23 maggio
 
+2002
+2003
 2004
 2002
 2001
@@ -941,6 +942,7 @@ Entrata in vigore
 2004
 2003
 2002
+2005
 2001
 2004
 2003
@@ -950,12 +952,14 @@ Entrata in vigore
 2003
 2003
 2001
+2005
 2002
 2003
 2003
 2002
 2001
 2001
+2005
 2004
 2002
 2001
@@ -965,6 +969,7 @@ Entrata in vigore
 2002
 2004
 2004
+2004
 2003
 2003
 2003
@@ -973,12 +978,6 @@ Entrata in vigore
 2001
 2003
 2003
-2003
-2003
-2002
-2002
-2001
-2001
 
 0.353.21
 
@@ -989,13 +988,20 @@ Stati Parte
 Ratifica
 Adesione (A)
 
+Maurizio
+Messico
+Micronesia
+Moldova* **
+Monaco*
+Mongolia
 Mozambico*
 Myanmar*
+Nauru
 Nicaragua
 Niger
 Norvegia
-Nuova Zelanda**
-Paesi Bassi* **
+Nuova Zelanda** b
+Paesi Bassi* ** c
 Aruba*
 Pakistan*
 Palau
@@ -1011,6 +1017,7 @@ Romania
 Ruanda
 Russia
 Saint Kitts e Nevis
+Saint Vincent e Grenadine
 San Marino
 Seicelle
 Senegal
@@ -1026,17 +1033,16 @@ Sudan*
 Svezia**
 Svizzera
 Swaziland
-Tagikistan
-Tanzania
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia*
-Turchia*
-Turkmenistan
 
+24 gennaio
+20 gennaio
+23 settembre
+10 ottobre
+6 settembre
+7 settembre
 14 gennaio
 12 novembre
+2 agosto
 17 gennaio
 26 ottobre
 20 settembre
@@ -1057,6 +1063,7 @@ Turkmenistan
 13 maggio
 8 maggio
 16 novembre
+15 settembre
 12 marzo
 22 agosto
 27 ottobre
@@ -1072,19 +1079,18 @@ Turkmenistan
 6 settembre
 23 settembre
 4 aprile
-29 luglio
-22 gennaio
-10 marzo
-9 dicembre
-2 aprile
-22 aprile
-30 maggio
-25 giugno
 
 Entrata in vigore
 
 2003 A
+2003 A
+2002 A
+2002 A
+2001
+2000 A
+2003 A
 2001 A
+2005 A
 2003 A
 2004 A
 1999
@@ -1105,6 +1111,7 @@ Entrata in vigore
 2002 A
 2001
 2001 A
+2005 A
 2002 A
 2003 A
 2003 A
@@ -1120,17 +1127,16 @@ Entrata in vigore
 2001
 2003 A
 2003 A
-2002 A
-2003 A
-2003
-2002 A
-2001 A
-2005 A
-2002
-1999
 
+23 febbraio
+19 febbraio
+23 ottobre
+9 novembre
+6 ottobre
+23 maggio
 13 febbraio
 12 dicembre
+1° settembre
 16 febbraio
 25 novembre
 23 maggio
@@ -1151,6 +1157,7 @@ Entrata in vigore
 12 giugno
 7 giugno
 16 dicembre
+15 ottobre
 11 aprile
 21 settembre
 26 novembre
@@ -1166,17 +1173,16 @@ Entrata in vigore
 6 ottobre
 23 ottobre
 4 maggio
-28 agosto
-21 febbraio
-9 aprile
-8 gennaio
-23 maggio
-22 maggio
-29 giugno
-23 maggio
 
 2003
+2003
+2002
+2002
 2001
+2001
+2003
+2001
+2005
 2003
 2004
 2001
@@ -1197,29 +1203,22 @@ Entrata in vigore
 2002
 2001
 2001
-2002
-2003
-2003
-2003
-2003
-2001
-2003
-2001
-2001
-2002
-2003
-2001
-2001
-2003
-2003
-2002
-2003
-2003
-2003
-2001
 2005
 2002
+2003
+2003
+2003
+2003
 2001
+2003
+2001
+2001
+2002
+2003
+2001
+2001
+2003
+2003
 13
 
 0.353.21
@@ -1231,6 +1230,14 @@ Stati Parte
 Ratifica
 Adesione (A)
 
+Tagikistan
+Tanzania
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia*
+Turchia*
+Turkmenistan
 Ucraina*
 Uganda
 Ungheria*
@@ -1239,6 +1246,14 @@ Uzbekistan
 Venezuela*
 Yemen
 
+29 luglio
+22 gennaio
+10 marzo
+9 dicembre
+2 aprile
+22 aprile
+30 maggio
+25 giugno
 26 marzo
 5 novembre
 13 novembre
@@ -1250,10 +1265,22 @@ Yemen
 *
 **
 
+a
+b
+c
+
 14
 
 Entrata in vigore
 
+2002 A
+2003 A
+2003
+2002 A
+2001 A
+2005 A
+2002
+1999
 2002 A
 2003
 2001
@@ -1262,6 +1289,14 @@ Entrata in vigore
 2003
 2001 A
 
+28 agosto
+21 febbraio
+9 aprile
+8 gennaio
+23 maggio
+22 maggio
+29 giugno
+23 maggio
 25 aprile
 5 dicembre
 13 dicembre
@@ -1272,6 +1307,14 @@ Entrata in vigore
 
 2002
 2003
+2003
+2003
+2001
+2005
+2002
+2001
+2002
+2003
 2001
 2001
 2001
@@ -1280,7 +1323,10 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi francesi e
-inglesi possono essere consultati sul sito internet dell’Organizzazione delle Nazioni
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francese e
+inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni
 Unite: http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+La Conv. non s'applica né alle isole Feroé, né alla Groenlandia.
+La Conv. non vale per Tokelau.
+Per il Regno in Europa.
