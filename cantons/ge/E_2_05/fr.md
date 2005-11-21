@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l'organisation judiciaire"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/171560/fr"
+version: "2005-11-22"
+source: "https://www.lexfind.ch/tolv/171561/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -103,6 +103,8 @@ Art. 11A(80)
 1 De même, le juge de paix tranche les contestations prévues à l'article 127 de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du
 domaine médical, du 16 septembre 1983.
 2 Toutefois, si les faits sont contestés, il doit les élucider. Les articles 71, alinéas 1 et 2, 218 à 245, 255 à 260 de la loi sur la procédure civile, du 6 décembre 1987, sont applicables.
+Art. 11B(130)
+Le juge de paix exerce les attributions prévues par la loi sur les violences domestiques, du 16 septembre 2005.
 
 Titre IV(36) Tribunal de la jeunesse
 Art. 12(57)
@@ -160,9 +162,9 @@ Art. 27A(82)
 Le Tribunal de police se compose d'une ou plusieurs chambres formées chacune d'un juge au Tribunal de première instance, qui la préside, et de 2 juges assesseurs. Sont élus à cet
 effet 4 juges assesseurs et 8 juges assesseurs suppléants.
 Art. 28(39)
+
 1 Le Tribunal de police connaît :
 a) des infractions au code pénal passibles des arrêts, de l'amende ou d'une peine d'emprisonnement ne dépassant pas 6 mois;
-
 b) des infractions au code pénal commises par négligence; (102)
 c) des infractions dont la connaissance lui est spécialement attribuée par la loi d'application du code pénal et de la loi fédérale sur le droit pénal administratif, par une autre loi ou
 un règlement cantonal;(43)
@@ -243,6 +245,7 @@ a) des appels des jugements du Tribunal de police;
 b) de tous les cas qui sont attribués à la Cour de justice par la loi d'application du code pénal et d'autres lois fédérales en matière pénale, du 14 mars 1975, ainsi que par le code
 de procédure pénale, du 29 septembre 1977;
 c) des confiscations ou dévolutions fondées sur les articles 24 de la loi fédérale sur les stupéfiants, du 3 octobre 1951, et 33 de la loi fédérale sur l'acquisition d'immeubles par
+
 des personnes domiciliées à l'étranger, du 16 décembre 1983. La procédure est réglée par les articles 218H à 218J du code de procédure pénale, du 29 septembre 1977. (78)
 
 Chapitre II(39) Cour d'assises
@@ -290,8 +293,8 @@ chaque commune désigne au moins 3 jurés.
 4 Les jurés sont désignés, en séance publique, par chaque conseil municipal et choisis parmi les électeurs domiciliés dans la commune, compte tenu des articles 37C à 37F. Le Conseil
 peut faire préparer sa liste par une commission.
 5 Cette désignation a lieu, pour l'année suivante, avant le 15 avril de chaque année.
-6 Les noms des jurés ainsi désignés sont transmis, avant le 1 er mai, par l'autorité communale au Conseil d'Etat qui charge le chef du département de justice, police et sécurité de
-s'assurer qu'ils figurent sur le fichier de la population et qu'aucun n'est exclu par la loi des fonctions de juré, et de transmettre les listes au président du Grand Conseil.
+6 Les noms des jurés ainsi désignés sont transmis, avant le 1 er mai, par l'autorité communale au Conseil d'Etat qui charge le chef du département des institutions de s'assurer qu'ils
+figurent sur le fichier de la population et qu'aucun n'est exclu par la loi des fonctions de juré, et de transmettre les listes au président du Grand Conseil.
 7 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, fixe la procédure à suivre pour l'établissement de la liste définitive des
 1 500 jurés.(88)
 Art. 37H(50) Obligation
@@ -318,8 +321,8 @@ Art. 41(94)
 Art. 42(94)
 1 Le procureur général organise l'activité du Ministère public.
 2 Il répartit les fonctions du Ministère public entre lui, les procureurs et les substituts.
-3 Le Ministère public doit se faire représenter devant les juridictions pénales.
 
+3 Le Ministère public doit se faire représenter devant les juridictions pénales.
 Art. 43
 1 Outre les attributions qui lui sont conférées par le code de procédure pénale, le procureur général veille : (53)
 a) au maintien des lois et règlements;
@@ -392,9 +395,9 @@ Art. 56A(108) Recours
 procédure administrative, du 12 septembre 1985, sauf exception prévue par la loi.
 3 Le recours au Tribunal administratif est également ouvert dans d'autres cas, lorsque la loi le prévoit expressément.
 Art. 56B(108) Exclusion du recours
+
 1 Le recours au Tribunal administratif n'est pas recevable contre les décisions pour lesquelles le droit fédéral ou une loi cantonale prévoit une autre voie de recours.
 2 Il n'est pas recevable contre les décisions des instances suivantes :
-
 a) la commission de recours des fonctionnaires de l'instruction publique;
 b) la commission de recours de l'université;
 c) la commission de recours des fonctionnaires de police et de la prison;
@@ -477,9 +480,9 @@ eux.
 2 12 juges assesseurs au moins de chacune des catégories visées à l'alinéa 1 sont élus selon le même mode que les autres magistrats du pouvoir judiciaire.
 3 Les demandes en évacuation du locataire ou du fermier fondées sur les articles 257 d et 282 du code des obligations sont instruites et jugées par un président d'une chambre siégeant
 sans les assesseurs.
+
 Art. 56O(116)
 La loi instituant la commission de conciliation en matière de baux et loyers, du 4 décembre 1977, règle les conditions de l'essai obligatoire de conciliation.
-
 Art. 56P (116)
 1 Le Tribunal connaît en dernier ressort de toutes les contestations ne dépassant pas 8 000 F en capital et de celles fondées sur le chapitre II du titre VIII e du code des obligations.
 2 Le Tribunal connaît des autres contestations en premier ressort.
@@ -561,7 +564,6 @@ Art. 59(44)
 
 Titre II Dispositions générales concernant les autorités judiciaires
 Art. 60(15)
-
 Sous réserve des conditions d'âge énumérées à l'article 60B, les conditions d'éligibilité aux fonctions de magistrat du pouvoir judiciaire sont les suivantes :
 a) être citoyen suisse laïque et avoir l'exercice de ses droits politiques dans le canton; (71)
 b) n'avoir subi aucune condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l'honneur;
@@ -641,10 +643,10 @@ Art. 69(29)
 En cas d'empêchement ou de récusation, le président de la Cour de cassation, les présidents et vice-présidents de la Cour de justice et du Tribunal de première instance sont
 remplacés par un autre juge de leur juridiction, en respectant en règle générale le rang d'ancienneté fixé par l'article 67.
 Art. 70
+
 Si, pour cause d'empêchement ou de récusation, les juges d'un tribunal sont réduits au-dessous du nombre requis pour juger, les suppléants sont appelés à tour de rôle pour compléter
 ce nombre, les juges assesseurs sont remplacés de même par leurs suppléants, le tout sauf ce qui a été dit à l'article 51 concernant les juges à la Cour de cassation.
 Art. 71
-
 Si les tribunaux et le parquet ne peuvent se compléter de la manière indiquée par la loi, le Grand Conseil élit des suppléants en nombre suffisant.
 Art. 72
 1 Les juges et suppléants ne peuvent s'absenter du canton sans en prévenir le président du tribunal auquel ils appartiennent, les substituts et procureurs sans en prévenir le procureur
@@ -700,7 +702,7 @@ période probatoire pour une durée maximale de 3 ans et la résiliation des rap
 3 Les moyens financiers nécessaires au fonctionnement du Pouvoir judiciaire font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et
 selon la procédure de l'approbation du budget de l'Etat et conformément à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993. La proposition de la
 Commission de gestion est soumise à l'approbation du Conseil d'Etat. Elle est intégrée au projet de budget général de l'Etat sous un chapitre séparé du projet de budget du
-département de justice, police et sécurité. Si le Conseil d'Etat modifie la proposition de la Commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
+département des institutions. Si le Conseil d'Etat modifie la proposition de la Commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 4 La Commission de gestion assume en outre toutes les tâches qui lui sont dévolues par la loi, notamment :
 a) coordonner l'usage des moyens administratifs et financiers accordés au pouvoir judiciaire;
 b) surveiller le fonctionnement des services centraux et des greffes;
@@ -729,9 +731,9 @@ Le secrétaire général assure l'exécution des décisions de la Commission de 
 Art. 76(106)
 Les présidents sont chargés d'exercer les tâches qui leur sont confiées par la loi, notamment de convoquer les tribunaux, de les tenir en activité et de veiller à ce que tous les membres
 remplissent leurs fonctions avec exactitude et avec la dignité qui convient à leur caractère.
+
 Art. 77(94)
 Le procureur général exerce sur les procureurs et les substituts, le président du Collège des juges d'instruction sur ses collègues, la même surveillance que celle prévue à l'article 76.
-
 Art. 78
 1 Il est fait par chaque tribunal un règlement particulier sur les jours et les heures de ces audiences ordinaires, sur l'ordre de service des juges, sur la distribution des affaires et sur les
 conditions auxquelles ses membres peuvent accepter des arbitrages.(64)
@@ -810,8 +812,8 @@ Art. 97
 Dans tous les cas la récusation est non recevable :
 a) s'il a été procédé devant le juge, postérieurement à la connaissance acquise par les parties des faits sur lesquels elles fondent la récusation;
 b) si elle n'a pas été proposée avant la prononciation du jugement de la cause.
-Art. 98(49)
 
+Art. 98(49)
 1 Toute récusation est proposée par requête signée de la partie ou de son avocat, ou d'un représentant autorisé par la loi.
 2 Cette requête est remise au président, ou si la récusation est dirigée contre lui, au vice-président.
 3 Si la requête est dirigée contre un juge du Tribunal des baux et loyers, la requête est remise au président du Tribunal de première instance.
@@ -890,9 +892,9 @@ de rédiger fidèlement les jugements et les autres actes qui me sont confiés;
 d'expédier promptement et sans préférence à chaque partie les pièces qui devront lui être délivrées;
 de conserver soigneusement les registres et les pièces remis à ma garde;
 de ne rien exiger au-delà de ce qui est porté dans le tarif des émoluments de mon office;
+
 de me conformer scrupuleusement et avec exactitude à tout ce qui est prescrit par la loi et les règlements, relativement à mes fonctions;
 de ne recevoir aucun présent et aucune faveur à l'occasion de mon office et de n'écouter aucune sollicitation tendant à me détourner de mon devoir;
-
 de garder le secret de fonction sur toutes les informations que la loi ou les instructions reçues ne me permettent pas de divulguer; (116)
 et, en général, d'apporter à l'exécution des travaux qui me seront confiés, fidélité, discrétion, zèle et exactitude. » (116)
 Art. 115 (57)
@@ -965,13 +967,12 @@ Exceptions
 
 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président.
 3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts et assigner les témoins par un clerc majeur, citoyen suisse jouissant des droits civils et politiques et autorisé
-par le département de justice, police et sécurité sur le vu d'un certificat délivré par le procureur général.
+par le département des institutions sur le vu d'un certificat délivré par le procureur général.
 Art. 149 (25) Commission de surveillance
 Composition
 
 1 Les huissiers judiciaires sont soumis, sans préjudice des règles du droit commun, à la surveillance d'une commission de 7 membres, comprenant :
 a) le procureur général;
-
 b) le président de la Cour de justice;
 c) le président du Tribunal de première instance;
 d) 2 membres et 2 suppléants élus par les huissiers judiciaires;
@@ -1049,9 +1050,9 @@ de ne plus intervenir d'aucune manière dans la procédure une fois ma mission a
 de préserver le caractère secret de la médiation. »
 Art. 159 (113) Indépendance et impartialité
 1 Le médiateur pénal exerce ses fonctions en toute indépendance et impartialité, sans exercer sur les personnes en litige une quelconque pression destinée à obtenir leur adhésion à
+
 une entente qui ne serait pas librement consentie.
 2 Il doit se récuser dès lors que l'une des causes prévues aux articles 84 à 91 est réalisée.
-
 Art. 160 (113) Obligation de garder le secret
 Le médiateur pénal est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l'exercice de ses fonctions et sur les opérations auxquelles il a procédé, participé ou
 assisté.
@@ -1132,6 +1133,7 @@ Outre les radiations disciplinaires prévues par l'article 161H, alinéa 2, lett
 plus les condition requises par les articles 156, 158 à 160, 161A et 161C à 161E.
 Art. 161J(128) Prescription
 La prescription de la poursuite disciplinaire et celle de la sanction est de cinq ans.
+
 Art. 161K(128) Règlement d'exécution
 Le Conseil d'Etat édicte les dispositions réglementaires nécessaires à l'exécution du présent titre.
 
@@ -1148,7 +1150,7 @@ Intitulé
 
 E 2 05
 
-L sur l’organisation judiciaire
+L sur l'organisation judiciaire
 
 Date d'adoption
 
@@ -1178,6 +1180,45 @@ n.t. : 73/1 phr. 2, 73/3 phr. 2, 106-107,
 114 phr. 2, 129 phr. 2, 146 phr. 2;
 a. : 7
 Création du RSG
+17. n. : (d. : 47/1-247/2-3) 47/1;
+n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 41, 55
+18. n.t. : 14, 15/1
+19. n.t. : 111
+20. n.t. : 10-11, 18-19, 22
+21. n.t. : 2/1-2, 5/1-2, 38, 47/1, 51/1
+22. n.t. : 14, 15/1
+23. n.t. : 12
+24. n. : (d. : 73/273/3) 73/2;
+n.t. : 4, 35;
+a. : 3
+25. n. : 145A, 149A-149B;
+n.t. : 144-145, 146-149, 150
+26. a. : 126
+27. n.t. : 31/3
+28. n.t. : 15/3
+29. n.t. : 2A/1, 14, 15/1, 60C/1, 67, 69
+30. n. : 1/n-o, 141/3
+31. n.t. : 60D/2, 63/1
+32. n. : 1/p, 60A/3, titre XI de la première partie (56A-56C);
+n.t. : 14, 15/1, 29/1, 30/1, 31/2b, 47/1;
+a. : 31/1, 32
+33. a. : 31/6b
+34. a. : 74
+35. n. : 31/6b; a. : 5/4
+36. n.t. : 1/l, titre IV de la première partie (12-13), 31/6a, 60A/2, 112
+37. n. : (d. : 87) 8
+38. n. : 31/2d, 56D;
+n.t. : 1/p, 31/2b, titre XI de la première partie, 56A, 56C, 60A/3
+39. n. : subdivision du titre VI de la première partie en chapitres I-III, 37A-37B;
+n.t. : 2A/1, 28, titre VI de la première partie, 29-37, 38, 50, 51/1, 60/d, 60C/1
+40. n.t. : 10/1, 11, 18, 19/2, 22/1, 56C/1
+41. n.t. : 28/d, 36/2
+42. a. : 8
+43. n.t. : 28/1c, 28/3, 37B/2b
+44. n.t. : 2A, 47, 48, 49/1, 73/1 phr. 1, 77,
+98-99, 137-138;
+a. : 5/3, 59, 60C
+45. n.t. : 75 phr. 2
 
 21.02.1942
 27.06.1942
@@ -1212,16 +1253,6 @@ Création du RSG
 23.05.1958
 28.12.1958
 01.04.1959
-
-17. n. : (d. : 47/1-2
-47/2-3) 47/1;
-n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 41, 55
-18. n.t. : 14, 15/1
-19. n.t. : 111
-20. n.t. : 10-11, 18-19, 22
-21. n.t. : 2/1-2, 5/1-2, 38, 47/1, 51/1
-22. n.t. : 14, 15/1
-23. n.t. : 12
 
 18.02.1959
 
@@ -1268,15 +1299,13 @@ n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 
 23.02.1973
 21.09.1973
 21.12.1973
+31.01.1975
 
 21.06.1971
 01.01.1971
 01.04.1973
 01.01.1974
 02.02.1974
-
-31.01.1975
-
 13.03.1975
 
 14.03.1975
@@ -1296,10 +1325,40 @@ n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 
 04.06.1977
 
 23.06.1977
+
+01.01.1977
+
+46. n.t. : 60D/1
+47. n. : 127A;
+n.t. : 17, 34;
+a. : 19/1 (d. : 19/219)
+48. n.t. : 33/a 1°;a. : 87
+49. n.t. : 1/p, 14, 33/a 3°, 60A/3, titre XI de la première partie (56A-56D), 98-99
+50. n. : chap. IV du titre VI de la première partie (37C-37J);
+n.t. : 151
+51. n. : titre VA de la deuxième partie, 143A;
+n.t. : 131
+52. n. : (d. : titre XItitre XII) titre XI de la première partie;
+n.t. : 51-55, 56, 60D/2, 91/c
+53. n.t. : 43/1 phr. 1
+54. n. : (d. : 35/e35/g) 35/e-f
+55. n. : 33/b 3°
+56. n.t. : 127A
+57. n.t. : 12, 72/2, 82, 112-113, 118, 120-122;
+a. : 115, 117, 123
+58. n. : 60D/3
+59. n. : (d. : 33/a 2°-4°33/a 3°-5°) 33/a 1°-2°; n.t. : 7, 35/a, 56B/2-3, 80;
+a. : 31/b 4°
+60. n. : (d. : 33/b 3°33/b 4°) 33/b 3°
+61. n.t. : 29/1
+62. n.t. : 60D/2
+63. n.t. : 60D/3
+64. n. : 35A-35C; n.t. : 29-35, 37B, 78/1
+65. n.t. : 35C
+
 23.06.1977
 15.09.1977
 
-01.01.1977
 01.06.1978
 01.07.1978
 
@@ -1321,14 +1380,12 @@ n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 
 
 10.11.1978
 07.12.1979
-
-23.12.1978
-01.07.1980
-
 17.04.1980
 12.03.1981
 12.03.1981
 
+23.12.1978
+01.07.1980
 31.05.1980
 25.04.1981
 25.04.1981
@@ -1340,90 +1397,23 @@ n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 
 01.01.1982
 
 25.06.1981
-
-01.01.1982
-
 18.02.1982
 18.03.1982
 15.10.1982
+11.11.1982
+16.12.1982
 
+01.01.1982
 03.04.1982
 15.05.1982
 01.07.1983
+08.01.1983
+26.02.1983
 
-a. édition mise au net par le Conseil d’Etat sur délégation du Grand Conseil
+a. édition mise au net par le Conseil d'Etat sur délégation du Grand Conseil
 (cf. dispositions finales)
 Modifications :
 
-24. n. : (d. : 73/2
-73/3) 73/2;
-n.t. : 4, 35;
-a. : 3
-25. n. : 145A, 149A-149B;
-n.t. : 144-145, 146-149, 150
-26. a. : 126
-27. n.t. : 31/3
-28. n.t. : 15/3
-29. n.t. : 2A/1, 14, 15/1, 60C/1, 67, 69
-30. n. : 1/n-o, 141/3
-31. n.t. : 60D/2, 63/1
-32. n. : 1/p, 60A/3, titre XI de la première partie (56A-56C);
-n.t. : 14, 15/1, 29/1, 30/1, 31/2b, 47/1;
-a. : 31/1, 32
-33. a. : 31/6b
-34. a. : 74
-35. n. : 31/6b; a. : 5/4
-36. n.t. : 1/l, titre IV de la première partie (12-13), 31/6a, 60A/2, 112
-37. n. : (d. : 8
-7) 8
-38. n. : 31/2d, 56D;
-n.t. : 1/p, 31/2b, titre XI de la première partie, 56A, 56C, 60A/3
-39. n. : subdivision du titre VI de la première partie en chapitres I-III, 37A-37B;
-n.t. : 2A/1, 28, titre VI de la première partie, 29-37, 38, 50, 51/1, 60/d, 60C/1
-40. n.t. : 10/1, 11, 18, 19/2, 22/1, 56C/1
-41. n.t. : 28/d, 36/2
-42. a. : 8
-43. n.t. : 28/1c, 28/3, 37B/2b
-44. n.t. : 2A, 47, 48, 49/1, 73/1 phr. 1, 77,
-98-99, 137-138;
-a. : 5/3, 59, 60C
-45. n.t. : 75 phr. 2
-46. n.t. : 60D/1
-47. n. : 127A;
-n.t. : 17, 34;
-a. : 19/1 (d. : 19/2
-19)
-48. n.t. : 33/a 1°;a. : 87
-49. n.t. : 1/p, 14, 33/a 3°, 60A/3, titre XI de la première partie (56A-56D), 98-99
-50. n. : chap. IV du titre VI de la première partie (37C-37J);
-n.t. : 151
-51. n. : titre VA de la deuxième partie, 143A;
-n.t. : 131
-52. n. : (d. : titre XI
-n.t. : 51-55, 56, 60D/2, 91/c
-53. n.t. : 43/1 phr. 1
-
-titre XII) titre XI de la première partie;
-
-54. n. : (d. : 35/e
-35/g) 35/e-f
-55. n. : 33/b 3°
-56. n.t. : 127A
-57. n.t. : 12, 72/2, 82, 112-113, 118, 120-122;
-a. : 115, 117, 123
-58. n. : 60D/3
-59. n. : (d. : 33/a 2°-4°
-a. : 31/b 4°
-60. n. : (d. : 33/b 3°
-61. n.t. : 29/1
-62. n.t. : 60D/2
-63. n.t. : 60D/3
-
-33/a 3°-5°) 33/a 1°-2°; n.t. : 7, 35/a, 56B/2-3, 80;
-33/b 4°) 33/b 3°
-
-64. n. : 35A-35C; n.t. : 29-35, 37B, 78/1
-65. n.t. : 35C
 66. n.t. : 10-11, 18-19, 22, 56C
 67. n.t. : 34/c
 68. n.t. : 34/a
@@ -1431,8 +1421,7 @@ a. : 31/b 4°
 70. n.t. : 29/1, 35B
 71. n.t. : 60/a
 72. n.t. : 63/1, 124; a. : 125-143
-73. n. : (d. : 31/1b 3°-4°
-31/1b 4°-5°) 31/1b3°
+73. n. : (d. : 31/1b 3°-4°31/1b 4°-5°) 31/1b3°
 74. n.t. : 56
 75. n.t. : 37G/1, 37G/7
 76. n.t. : 60D/2d
@@ -1462,8 +1451,7 @@ a. : 41
 97. n. : 75A-75D;
 n.t. : 72/1, 72/2 phr. 1, 78/2, 79A/1, 106, 108, 109/1 phr. 1, 109/2, 110, 114 phr. 1, 118, 120
 98. n. : 30/1g, 50A/2; n.t. : 29/1; a. : 50
-99. n. : 98/4, (d. : 99/2-3
-99/3-4) 99/2;
+99. n. : 98/4, (d. : 99/2-399/3-4) 99/2;
 n.t. : 101
 100. n.t. : dénomination du département (37G/6, 148/3)
 101. n. : 50
@@ -1477,31 +1465,23 @@ n.t. : 1/k, 2/1, 2A/1, titre III, 5, 9/1, 35A/1c, 75B/1, 112/1
 n.t. : 2A, 63-65, 66/1, 73/1 phr. 4,
 73/3 phr. 5, 76
 107. n.t. : 75A/2d, 113
-108. n. : (d. : 56A-56D
-56K-56N) 56A-56G, titre XI A de la première partie, 56H-56J;
+108. n. : (d. : 56A-56D56K-56N) 56A-56G, titre XI A de la première partie, 56H-56J;
 n.t. : titre XI de la première partie, 56, 112/1, 149D/4
-109. n. : (d. : 5/2-3
-5/3-4) 5/2
+109. n. : (d. : 5/2-35/3-4) 5/2
 110. n.t. : 35B/1, 60D/2d, 75B/1
 111. n.t. : titre III de la deuxième partie, 75A, 75B/1-3, 75C-75D;
 a. : 113
 112. n. : 57A,
 n.t. : 26-27, 56C/c, 57,
 113. n. : titre IX de la deuxième partie, 156- 161
-114. n. : 2/4, ( d. : 2A-2B
-2B-2C) 2A, 60E,
-(d. : 60D
-60F) 60D;
+114. n. : 2/4, ( d. : 2A-2B2B-2C) 2A, 60E,
+(d. : 60D60F) 60D;
 n.t. : 60C
 115. n. : 155A;
 n.t. : 35, titre VIII de la deuxième partie, 155
 (voir PL 8658)
-116. n. : (d. : 56E-56G
-
-56F-56H) 56E,
-
-(d. : 56H-56N
-56J-56P) 56I, 102/2, 114 in fine
+116. n. : (d. : 56E-56G56F-56H) 56E,
+(d. : 56H-56N56J-56P) 56I, 102/2, 114 in fine
 117. n. : 1/q, titre XIII de la première partie, 56Q-56S, 60A/4;
 n.t. : 75B/1, 112/1, titre VIII de la deuxième partie, 155;
 a. : 155A
@@ -1509,8 +1489,7 @@ a. : 155A
 118. n.t. : 73/2
 119. n. : 1/r, titre XIV de la première partie, 56T-56W, 60A/5;
 n.t. : 2B/1, 56B/2e, 60C/1, 75B/1, 112/1;
-a. : 56B/2f-h (d. : 56B/2i
-56B/2f), 56/C
+a. : 56B/2f-h (d. : 56B/2i56B/2f), 56/C
 120. a. : titre III A de la deuxième partie, 111A-111D
 121. n.t. : 60A/3
 122. n.t. : 12/1a
@@ -1522,11 +1501,8 @@ a. : 56B/2f-h (d. : 56B/2i
 128. n. : 9/4, chap. I-III du titre IX de la deuxième partie, 161A-161K;
 n.t. : titre IX de la deuxième partie
 129. n.t. : 56V/2f
+130. n. : 11B
 
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
-
-11.11.1982
-16.12.1982
 26.05.1983
 10.11.1983
 15.12.1983
@@ -1535,18 +1511,6 @@ LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrog
 15.03.1985
 15.03.1985
 10.05.1985
-
-08.01.1983
-26.02.1983
-01.01.1984
-01.01.1985
-01.01.1984
-03.09.1984
-01.02.1985
-11.05.1985
-01.09.1985
-06.07.1985
-
 12.09.1985
 13.09.1985
 05.06.1986
@@ -1557,6 +1521,14 @@ LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrog
 05.06.1987
 05.06.1987
 
+01.01.1984
+01.01.1985
+01.01.1984
+03.09.1984
+01.02.1985
+11.05.1985
+01.09.1985
+06.07.1985
 01.01.1986
 21.06.1986
 02.08.1986
@@ -1634,12 +1606,10 @@ LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrog
 01.01.2000
 
 16.12.1999
-
-01.01.2000
-
 25.02.1999
 27.10.2000
 
+01.01.2000
 01.03.2000
 01.01.2001
 
@@ -1694,5 +1664,7 @@ LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrog
 01.01.2005
 
 21.04.2005
+16.09.2005
 
 01.07.2005
+22.11.2005
