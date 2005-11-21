@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocollo di Cartagena del 29 gennaio 2000 sulla biosicurezza relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2005-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20050517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20050517-it-pdf-a.pdf"
+version: "2005-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20051122/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20051122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 4 marzo 20022
 Ratificato tramite strumenti depositati dalla Svizzera il 26 marzo 2003
 Entrato in vigore per la Svizzera l’11 settembre 2003
 
-(Stato 14 giugno 2005)
+(Stato 28 febbraio 2006)
 
 Le Parti al presente Protocollo,
 essendo Parti alla Convenzione del 5 giugno 19923 sulla diversità biologica, qui di
@@ -1368,7 +1368,7 @@ all’interno dell’ambiente stesso.
 
 Protezione della natura e del paesaggio
 
-Campo d'applicazione il 17 maggio 2005
+Campo d'applicazione il 22 novembre 2005
 Stati partecipanti
 
 Ratifica
@@ -1395,6 +1395,8 @@ Bulgaria
 Burkina Faso
 Cambogia
 Camerun
+Capo Verde
+Cinaa
 Cipro
 Colombia
 Comunità europea
@@ -1403,7 +1405,7 @@ Congo (Kinshasa)
 Corea (Nord)
 Croazia
 Cuba
-Danimarca
+Danimarcab
 Dominica
 Ecuador
 Egitto
@@ -1413,10 +1415,6 @@ Estonia
 Etiopia
 Figi
 Finlandia
-Francia
-Gambia
-Germania
-Ghana
 
 8 febbraio
 5 agosto
@@ -1439,8 +1437,11 @@ Ghana
 4 agosto
 17 settembre
 20 febbraio
+1° novembre
+8 giugno
 5 dicembre
 20 maggio
+27 agosto
 
 2005 A
 2004
@@ -1463,8 +1464,11 @@ Ghana
 2003
 2003 A
 2003
+2005 A
+2005
 2003 A
 2003
+2002
 
 9 maggio
 3 novembre
@@ -1487,7 +1491,10 @@ Ghana
 2 novembre
 16 dicembre
 11 settembre
+30 gennaio
+6 settembre
 4 marzo
+11 settembre
 11 settembre
 
 2005
@@ -1511,10 +1518,12 @@ Ghana
 2003
 2003
 2003
+2006
+2005
 2004
 2003
+2003
 
-27 agosto
 23 marzo
 29 luglio
 29 agosto
@@ -1529,12 +1538,7 @@ Ghana
 9 ottobre
 5 giugno
 9 luglio
-7 aprile
-9 giugno
-20 novembre
-30 maggio
 
-2002
 2005 A
 2003
 2002
@@ -1549,12 +1553,7 @@ Ghana
 2003
 2001
 2004
-2003
-2004
-2003
-2003 A
 
-11 settembre
 21 giugno
 27 ottobre
 11 settembre
@@ -1569,12 +1568,7 @@ Ghana
 7 gennaio
 11 settembre
 7 ottobre
-11 settembre
-7 settembre
-18 febbraio
-11 settembre
 
-2003
 2005
 2003
 2003
@@ -1589,10 +1583,6 @@ Ghana
 2004
 2003
 2004
-2003
-2004
-2004
-2003
 
 26
 
@@ -1607,6 +1597,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Francia
+Gambia
+Germania
+Ghana
 Giappone
 Gibuti
 Giordania
@@ -1620,17 +1614,21 @@ Irlanda
 Isole Marshall
 Italia
 Kenya
+Kirghizistan
 Kiribati
 Laos
 Lesotho
 Lettonia
 Liberia
+Libia
 Lituania
 Lussemburgo
+Macedonia
 Madagascar
 Malaysia
 Maldive
 Mali
+Mauritania
 Maurizio
 Messico
 Moldova
@@ -1642,17 +1640,11 @@ Nicaragua
 Niger
 Nigeria
 Niue
-Norvegia
-Nuova Zelanda
-Oman
-Paesi Bassi
-Palau
-Panama
-Paraguay
-Perù
-Polonia
-Portogallo
 
+7 aprile
+9 giugno
+20 novembre
+30 maggio
 21 novembre
 8 aprile
 11 novembre
@@ -1666,17 +1658,21 @@ Portogallo
 27 gennaio
 24 marzo
 24 gennaio
+5 ottobre
 20 aprile
 3 agosto
 20 settembre
 13 febbraio
 15 febbraio
+14 giugno
 7 novembre
 28 agosto
+14 giugno
 24 novembre
 9 settembre
 3 settembre
 28 agosto
+22 luglio
 11 aprile
 27 agosto
 4 marzo
@@ -1688,19 +1684,13 @@ Portogallo
 30 settembre
 15 luglio
 8 luglio
-10 maggio
-24 febbraio
-11 aprile
-8 gennaio
-13 giugno
-1° maggio
-10 marzo
-14 aprile
-10 dicembre
-30 settembre
 
 Entrata in vigore
 
+2003
+2004
+2003
+2003 A
 2003 A
 2002 A
 2003
@@ -1714,17 +1704,21 @@ Entrata in vigore
 2003 A
 2004
 2002
+2005 A
 2004
 2004 A
 2001 A
 2004 A
 2002 A
+2005 A
 2003
 2002
+2005
 2003
 2003
 2002 A
 2002
+2005 A
 2002 A
 2002
 2003
@@ -1736,17 +1730,11 @@ Entrata in vigore
 2004
 2003
 2002 A
-2001
-2005
-2003 A
-2002
-2003
-2002
-2004
-2004
-2003
-2004
 
+11 settembre
+7 settembre
+18 febbraio
+11 settembre
 19 febbraio
 11 settembre
 9 febbraio
@@ -1760,17 +1748,21 @@ Entrata in vigore
 11 settembre
 22 giugno
 11 settembre
+3 gennaio
 19 luglio
 1° novembre
 11 settembre
 13 maggio
 11 settembre
+12 settembre
 5 febbraio
 11 settembre
+12 settembre
 22 febbraio
 2 dicembre
 11 settembre
 11 settembre
+20 ottobre
 11 settembre
 11 settembre
 11 settembre
@@ -1782,17 +1774,11 @@ Entrata in vigore
 29 dicembre
 13 ottobre
 11 settembre
-11 settembre
-25 maggio
-11 settembre
-11 settembre
-11 settembre
-11 settembre
-8 giugno
-13 luglio
-9 marzo
-29 dicembre
 
+2003
+2004
+2004
+2003
 2004
 2003
 2004
@@ -1806,17 +1792,21 @@ Entrata in vigore
 2003
 2004
 2003
+2006
 2004
 2004
 2003
 2004
 2003
+2005
 2004
 2003
+2005
 2004
 2003
 2003
 2003
+2005
 2003
 2003
 2003
@@ -1828,16 +1818,7 @@ Entrata in vigore
 2004
 2003
 2003
-2003
-2005
-2003
-2003
-2003
-2003
-2004
-2004
-2004
-2004
+
 27
 
 0.451.431
@@ -1849,11 +1830,23 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Norvegia
+Nuova Zelandac
+Oman
+Paesi Bassi
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
+Portogallo
 Regno Unito
 Repubblica Ceca
 Romania
 Ruanda
 Saint Kitts e Nevis
+Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
@@ -1865,10 +1858,12 @@ Slovenia
 Spagna
 Sri Lanka
 Sudafrica
+Sudan
 Svezia
 Svizzera
 Tagikistan
 Tanzania
+Thailandia
 Togo
 Tonga
 Trinidad e Tobago
@@ -1878,15 +1873,24 @@ Ucraina
 Uganda
 Ungheria
 Venezuela
-Vietnam
-Zambia
-Zimbabwe
 
+10 maggio
+24 febbraio
+11 aprile
+8 gennaio
+13 giugno
+1° maggio
+14 ottobre
+10 marzo
+14 aprile
+10 dicembre
+30 settembre
 19 novembre
 8 ottobre
 30 giugno
 22 luglio
 23 maggio
+16 giugno
 27 agosto
 28 luglio
 30 maggio
@@ -1898,10 +1902,12 @@ Zimbabwe
 16 gennaio
 28 aprile
 14 agosto
+13 giugno
 8 agosto
 26 marzo
 12 febbraio
 24 aprile
+10 novembre
 2 luglio
 18 settembre
 5 ottobre
@@ -1911,17 +1917,28 @@ Zimbabwe
 30 novembre
 13 gennaio
 13 maggio
-21 gennaio
-27 aprile
-25 febbraio
+
+28
 
 Entrata in vigore
 
+2001
+2005
+2003 A
+2002
+2003
+2002
+2005 A
+2004
+2004
+2003
+2004
 2003
 2001
 2003
 2004
 2001 A
+2005 A
 2003 A
 2004 A
 2002
@@ -1933,10 +1950,12 @@ Entrata in vigore
 2002
 2004
 2003 A
+2005 A
 2002
 2002
 2004 A
 2003 A
+2005 A
 2004
 2003 A
 2000 A
@@ -1946,15 +1965,24 @@ Entrata in vigore
 2001
 2004
 2002
-2004 A
-2004 A
-2005
 
+11 settembre
+25 maggio
+11 settembre
+11 settembre
+11 settembre
+11 settembre
+12 gennaio
+8 giugno
+13 luglio
+9 marzo
+29 dicembre
 17 febbraio
 11 settembre
 28 settembre
 20 ottobre
 11 settembre
+14 settembre
 25 novembre
 26 ottobre
 11 settembre
@@ -1968,8 +1996,10 @@ Entrata in vigore
 12 novembre
 11 settembre
 11 settembre
+11 settembre
 12 maggio
 11 settembre
+8 febbraio
 30 settembre
 17 dicembre
 11 settembre
@@ -1979,47 +2009,96 @@ Entrata in vigore
 11 settembre
 12 aprile
 11 settembre
+
+2003
+2005
+2003
+2003
+2003
+2003
+2006
+2004
+2004
+2004
+2004
+2004
+2003
+2003
+2004
+2003
+2005
+2003
+2004
+2003
+2004
+2004
+2004
+2004
+2003
+2003
+2004
+2003
+2005
+2003
+2003
+2004
+2003
+2006
+2004
+2003
+2003
+2003
+2004
+2003
+2003
+2004
+2003
+
+0.451.431
+
+Biosicurezza nella diversità biologica – Prot.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Vietnam
+Zambia
+Zimbabwe
+
+21 gennaio
+27 aprile
+25 febbraio
+
+Entrata in vigore
+
+2004 A
+2004 A
+2005
+
 20 aprile
 25 luglio
 26 maggio
 
 2004
-2003
-2003
-2004
-2003
-2003
-2004
-2003
-2004
-2004
-2004
-2004
-2003
-2003
-2004
-2003
-2003
-2003
-2004
-2003
-2004
-2003
-2003
-2003
-2004
-2003
-2003
-2004
-2003
-2004
 2004
 2005
 
-* Riserve e dichiarazioni
+* Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
 essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Il Prot. non s'applica a Macao e Hong Kong, Regioni amministrativi speciali della
+Repubblica popolare di Cina.
+b Il Prot. non si applica alle Isole Feroe e alla Groenlandia.
+c Il Prot. non s'applica a Tokelau.
 
-28
+29
+
+0.451.431
+
+30
+
+Protezione della natura e del paesaggio

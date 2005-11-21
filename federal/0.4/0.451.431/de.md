@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protokoll von Cartagena vom 29. Januar 2000 über die biologische Sicherheit zum Übereinkommen über die biologische Vielfalt (mit Anlagen)"
 lang: "de"
-version: "2005-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20050517/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20050517-de-pdf-a.pdf"
+version: "2005-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20051122/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20051122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 26. März 2003
 In Kraft getreten für die Schweiz am 11. September 2003
 
-(Stand am 14. Juni 2005)
+(Stand am 28. Februar 2006)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens vom 5. Juni 19923 über die biologische
@@ -345,7 +345,8 @@ Verfahren bei lebenden veränderten Organismen, die zur
 unmittelbaren Verwendung als Lebens- oder Futtermittel oder zur
 Verarbeitung vorgesehen sind
 
-1. Eine Vertragspartei, die endgültig über die innerstaatliche Verwendung einschliesslich des Inverkehrbringens eines lebenden veränderten Organismus entscheidet, der möglicherweise zur unmittelbaren Verwendung als Lebens- oder Futtermittel oder zur Verarbeitung grenzüberschreitend verbracht wird, teilt diese Entscheidung den anderen Vertragsparteien innerhalb von fünfzehn Tagen über die
+1. Eine Vertragspartei, die endgültig über die innerstaatliche Verwendung einschliesslich des Inverkehrbringens eines lebenden veränderten Organismus entscheidet, der möglicherweise zur unmittelbaren Verwendung als Lebens- oder Futtermittel oder zur Verarbeitung grenzüberschreitend verbracht wird, teilt diese
+Entscheidung den anderen Vertragsparteien innerhalb von fünfzehn Tagen über die
 Informationsstelle für biologische Sicherheit mit. Diese Mitteilung hat mindestens
 die Angaben nach Anlage II zu enthalten. Die Vertragspartei stellt der innerstaatlichen Anlaufstelle jeder Vertragspartei, die das Sekretariat vorher darüber informiert hat, dass sie keinen Zugang zur Informationsstelle für biologische Sicherheit
 hat, eine schriftliche Kopie der Mitteilung zur Verfügung. Diese Bestimmung findet
@@ -1367,13 +1368,13 @@ Angaben über die biologische Vielfalt und die Ursprungszentren der voraussichtl
 
 Biologische Sicherheit - Prot.
 
-Geltungsbereich am 17. Mai 2004
+Geltungsbereich am 22. November 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -1395,7 +1396,8 @@ Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
-Dänemark
+Chinaa
+Dänemarkb
 Deutschland
 Dominica
 Dschibuti
@@ -1416,8 +1418,6 @@ Guatemala
 Indien
 Indonesien
 Iran
-Irland
-Italien
 
 23. Dezember 2003
 8. Februar
@@ -1455,6 +1455,8 @@ Italien
 2000
 4. August
 2003
+8. Juni
+2005
 27. August
 2002
 20. November 2003
@@ -1501,6 +1503,7 @@ Italien
 2004
 11. September 2003
 2. November 2003
+6. September 2005
 11. September 2003
 18. Februar
 2004
@@ -1536,9 +1539,6 @@ Italien
 2003
 3. Dezember 2004
 20. November 2003
-14. November 2003
-24. März
-2004
 
 11. September 2003
 11. September 2003
@@ -1558,10 +1558,7 @@ Italien
 2005
 18. Februar
 2004
-12. Februar
-2004
-22. Juni
-2004
+
 29
 
 0.451.431
@@ -1573,13 +1570,17 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Irland
+Italien
 Japan
 Jordanien
 Kambodscha
 Kamerun
+Kap Verde
 Kenia
+Kirgisistan
 Kiribati
 Kolumbien
 Kongo (Kinshasa)
@@ -1590,6 +1591,7 @@ Laos
 Lesotho
 Lettland
 Liberia
+Libyen
 Litauen
 Luxemburg
 Madagaskar
@@ -1597,14 +1599,16 @@ Malaysia
 Malediven
 Mali
 Marshallinseln
+Mauretanien
 Mauritius
+Mazedonien
 Mexiko
 Moldau
 Mongolei
 Mosambik
 Namibia
 Nauru
-Neuseeland
+Neuseelandc
 Nicaragua
 Niederlande
 Niger
@@ -1612,22 +1616,20 @@ Nigeria
 Niue
 Norwegen
 Oman
-Österreich
-Palau
-Panama
-Paraguay
-Peru
-Polen
-Portugal
-Ruanda
 
+14. November 2003
+24. März
+2004
 21. November 2003 B
 11. November 2003
 17. September 2003 B
 20. Februar
 2003
+1. November 2005 B
 24. Januar
 2002
+5. Oktober
+2005 B
 20. April
 2004
 20. Mai
@@ -1646,6 +1648,8 @@ Ruanda
 2004 B
 15. Februar
 2002 B
+14. Juni
+2005 B
 7. November 2003
 28. August
 2002
@@ -1656,8 +1660,12 @@ Ruanda
 2002
 27. Januar
 2003 B
+22. Juli
+2005 B
 11. April
 2002 B
+14. Juni
+2005
 27. August
 2002
 4. März
@@ -1684,28 +1692,22 @@ Ruanda
 2001
 11. April
 2003 B
-27. August
-2002
-13. Juni
-2003
-1. Mai
-2002
-10. März
-2004
-14. April
-2004
-10. Dezember 2003
-30. September 2004
-22. Juli
-2004
 
+12. Februar
+2004
+22. Juni
+2004
 19. Februar
 2004
 9. Februar
 2004
 16. Dezember 2003
 11. September 2003
+30. Januar
+2006
 11. September 2003
+3. Januar
+2006
 19. Juli
 2004
 11. September 2003
@@ -1720,6 +1722,7 @@ Ruanda
 13. Mai
 2004
 11. September 2003
+12. September 2005
 5. Februar
 2004
 11. September 2003
@@ -1729,7 +1732,10 @@ Ruanda
 11. September 2003
 11. September 2003
 11. September 2003
+20. Oktober
+2005
 11. September 2003
+12. September 2005
 11. September 2003
 11. September 2003
 20. Oktober
@@ -1748,18 +1754,6 @@ Ruanda
 11. September 2003
 11. September 2003
 11. September 2003
-11. September 2003
-11. September 2003
-11. September 2003
-8. Juni
-2004
-13. Juli
-2004
-9. März
-2004
-29. Dezember 2004
-20. Oktober
-2004
 
 30
 
@@ -1772,10 +1766,20 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Österreich
+Palau
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Polen
+Portugal
+Ruanda
 Rumänien
 St. Kitts und Nevis
+St. Lucia
 St. Vincent und die Grenadinen
 Salomoninseln
 Sambia
@@ -1790,9 +1794,11 @@ Slowenien
 Spanien
 Sri Lanka
 Südafrika
+Sudan
 Syrien*
 Tadschikistan
 Tansania
+Thailand
 Togo
 Tonga
 Trinidad und Tobago
@@ -1804,13 +1810,29 @@ Ukraine
 Ungarn
 Venezuela
 Vereinigtes Königreich
-Vietnam
-Zypern
 
+27. August
+2002
+13. Juni
+2003
+1. Mai
+2002
+14. Oktober
+2005 B
+10. März
+2004
+14. April
+2004
+10. Dezember 2003
+30. September 2004
+22. Juli
+2004
 30. Juni
 2003
 23. Mai
 2001 B
+16. Juni
+2005 B
 27. August
 2003 B
 28. Juli
@@ -1837,12 +1859,15 @@ Zypern
 2004
 14. August
 2003 B
+13. Juni
+2005 B
 1. April
 2004 B
 12. Februar
 2004 B
 24. April
 2003 B
+10. November 2005 B
 2. Juli
 2004
 18. September 2003 B
@@ -1861,12 +1886,24 @@ Zypern
 13. Mai
 2002
 19. November 2003
-21. Januar
-2004 B
-5. Dezember 2003 B
 
+11. September 2003
+11. September 2003
+11. September 2003
+12. Januar
+2006
+8. Juni
+2004
+13. Juli
+2004
+9. März
+2004
+29. Dezember 2004
+20. Oktober
+2004
 28. September 2003
 11. September 2003
+14. September 2005
 25. November 2003
 26. Oktober
 2004
@@ -1888,11 +1925,14 @@ Zypern
 26. Juli
 2004
 12. November 2003
+11. September 2005
 30. Juni
 2004
 12. Mai
 2004
 11. September 2003
+8. Februar
+2006
 30. September 2004
 17. Dezember 2003
 11. September 2003
@@ -1907,22 +1947,46 @@ Zypern
 11. September 2003
 17. Februar
 2004
-20. April
-2004
-4. März
-2004
-
-*
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 31
 
 0.451.431
 
+Natur- und Heimatschutz
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vietnam
+Zypern
+
+21. Januar
+2004 B
+5. Dezember 2003 B
+
+20. April
+4. März
+
+*
+
+a
+b
+c
+
 32
 
-Natur- und Heimatschutz
+2004
+2004
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Protokoll gilt nicht für Macau und Hongkong, besondere Verwaltungsregionen der
+Volksrepublik China.
+Das Protokoll gilt nicht für die Färöer-Inseln und Grönland.
+Das Protokoll gilt nicht für Tokelau.
