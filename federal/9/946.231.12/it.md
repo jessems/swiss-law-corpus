@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2005-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20050623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20050623-it-pdf-a.pdf"
+version: "2005-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20051122/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20051122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Repubblica democratica del Congo
 
 946.231.12
 
-del 22 giugno 2005 (Stato 28 giugno 2005)
+del 22 giugno 2005 (Stato 22 novembre 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sugli embarghi (LEmb),
@@ -204,22 +204,359 @@ La presente ordinanza entra in vigore il 23 giugno 2005.
 
 Commercio con l'estero
 
+5
+
+Frank Kakolele
+
+Jérôme
+
+Germain
+
+Thomas
+
+BWAMBALE
+
+KAKWAVU
+BUKANDE
+
+KATANGA
+
+LUBANGA
+
+Jérôme Kakwavu
+
+Frank Kakorere
+Bwambale
+
+Frank Kakorere
+
+ALIAS
+
+Ituri
+
+DATE OF BIRTH/
+PLACE OF BIRTH
+
+Nuovo testo giusta il n. I dell'O del DFE del 10 nov. 2005 (RU 2005 5041).
+
+FIRST NAME
+
+LAST NAME
+
+Arrested in Kinshasa in
+March 2005.
+
+Under house arrest in Kinshasa
+since March 2005.
+Congolese
+
+Known as:
+«Commandant Jérôme»
+Congolese
+
+Congolese
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Persone fisiche, imprese e organizzazioni interessate dai provvedimenti di cui agli art. 2 e 4
+
 Provvedimenti nei confronti del Congo
 
-946.231.12
-Allegato
-(art. 2 cpv. 1 e 4 cpv. 1)
+President of the UPC/L, one
+of the armed groups and
+militias referred to in
+paragraph 20 of Res. 1493
+(2003).
 
-Elenco delle persone fisiche, delle imprese e delle organizzazioni
-interessate dai provvedimenti di cui agli articoli 2 e 4
-Il presente allegato non contiene ancora alcuna iscrizione poiché il competente
-Comitato per le sanzioni del Consiglio di sicurezza delle Nazioni Unite non ha ancora
-pubblicato un elenco nominativo.
+Former RCD-ML leader. The
+RCD-ML is one of the armed
+groups and militias referred to
+in paragraph 20 of Res. 1493
+(2003).
+Former President of
+UCD/FAPC. Given the rank
+of General in the FARDC in
+December 2004.
+FRPI chief. Appointed
+General in the FARDC in
+December 2004.
+
+DESIGNATION/ JUSTIFICATION
 
 5
+
+Allegato5
+(art. 2 cpv. 1 e 4 cpv. 1)
 
 946.231.12
 
 6
+
+FIRST NAME
+
+Khawa Panga
+
+Douglas
+
+Sylvestre
+
+Dr Ignace
+
+Jules
+
+LAST NAME
+
+MANDRO
+
+MPANO
+
+MUDACUMURA
+
+MURWANASHY-AKA
+
+MUTEBUTSI
+
+946.231.12
+
+Jules Mutebuzi
+
+Jules Mutebusi
+
+Ignace
+
+Yves Andoul Karim
+
+South Kivu
+
+20.08.1973
+
+Kawa Panga Mandro
+Kawa Mandro
+
+Bunia
+
+DATE OF BIRTH/
+PLACE OF BIRTH
+
+Kawa Panga
+
+ALIAS
+
+Known as:
+«Colonel Mutebutsi»
+
+Currently detained in Rwanda.
+
+Congolese ( South Kivu)
+
+Resident in Germany
+
+Known as:
+«Radja”
+«Mupenzi Bernard»
+«General Major Mupenzi»
+Rwandan
+
+Rwandan
+
+Based in Goma
+
+Congolese
+
+Known as:
+«Chief Kahwa”
+«Kawa»
+
+Congolese
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Former FARDC Deputy
+Military Regional
+Commander. Joined forces
+with other elements of former
+RCD-G.
+
+President of FDLR, one of
+the armed groups and militias
+referred to in paragraph 20 of
+Res. 1493 (2003).
+
+FDLR Commander on the
+ground. The FDLR is one of
+the armed groups and militias
+referred to in paragraph 20 of
+Res. 1493 (2003).
+
+Manager of the Compagnie
+Aérienne des Grands Lacs
+and of Great Lakes Business
+Company.
+
+Ex-President of PUSIC, one
+of the armed groups and
+militias referred to in
+paragraph 20 of Res. 1493
+(2003). In prison in Bunia
+since 04/05.
+
+DESIGNATION/ JUSTIFICATION
+
+Commercio con l'estero
+
+FIRST NAME
+
+Matthieu, Cui
+
+Floribert Ngabu
+
+Laurent
+
+James
+
+Dieudonné
+
+Bosco
+
+LAST NAME
+
+NGUDJOLO
+
+NJABU
+
+NKUNDA
+
+NYAKUNI
+
+OZIA MAZIO
+
+TAGANDA
+
+Provvedimenti nei confronti del Congo
+
+Bosco Ntagenda
+
+Bosco Ntaganda
+
+Ozia Mazio
+
+Laurent Nkunda Mahoro
+Batware
+
+Laurent Nkundabatware
+
+Known as:
+«Omari»
+«Mr Omari»
+Congolese
+
+06.06.1949
+
+Known as:
+«Terminator»
+«Major»
+
+Congolese
+
+Known as:
+«General Nkunda»
+Ugandan
+
+Currently unlocated. Sightings
+in Rwanda and Goma.
+
+Ariwara, DRC
+
+North Kivu/
+Rutshuru
+
+Congolese
+
+Floribert Ngabu Ndjabu
+Laurent Nkunda Bwatare
+
+«Colonel» or «General»
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Floribert Ndjabu
+06.02.1967
+
+DATE OF BIRTH/
+PLACE OF BIRTH
+
+Arrested and placed under house
+arrest in Kinshasa since
+March 2005.
+
+Floribert Njabu
+
+Cui Ngudjolo
+
+ALIAS
+
+UPC/L military commander.
+The UPC/L is one of the
+armed groups and militias
+referred to in paragraph 20 of
+Res. 1493 (2003).
+
+Trade partnership with
+Commandant Jerome.
+President of FEC in
+Aru territory.
+
+Former RCD-G General.
+Joined forces with other
+elements of former RCD-G.
+
+FNI Chief of Staff and former
+Chief of Staff of the FRPI,
+one of the armed groups and
+militias referred to in
+paragraph 20 of Res. 1493
+(2003). Arrested by MONUC
+in Bunia in October 2003.
+President of FNI, one of the
+armed groups and militias
+referred to in paragraph 20 of
+Res. 1493 (2003).
+
+DESIGNATION/ JUSTIFICATION
+
+7
+
+946.231.12
+
+8
+
+TOUS POUR LA PAIX
+ET LE
+DEVELOPPEMENT
+(NGO)
+
+LAST NAME
+
+946.231.12
+
+FIRST NAME
+
+TPD
+
+ALIAS
+
+Goma, North
+Kivu
+
+DATE OF BIRTH/
+PLACE OF BIRTH
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+DESIGNATION/ JUSTIFICATION
 
 Commercio con l'estero
