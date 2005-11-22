@@ -1,0 +1,72 @@
+---
+jurisdiction: "JU"
+number: "810.111"
+title: "Arrêté d'approbation du plan hospitalier"
+lang: "fr"
+version: "2005-11-23"
+source: "https://www.lexfind.ch/tolv/45361/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/8457"
+format: "pdf"
+---
+
+810.111
+
+Arrêté
+d'approbation du plan hospitalier
+du 26 juin 2002
+
+Le Parlement de la République et Canton du Jura,
+vu l'article 26 de la Constitution cantonale1),
+vu l'article 34 de la loi sanitaire du 14 décembre 19902),
+vu l'article 10 de la loi du 22 juin 1994 sur les hôpitaux3),
+arrête :
+
+Article premier Le plan hospitalier du 26 juin 20024) est approuvé.
+Art. 2 Le présent arrêté entre en vigueur immédiatement.
+Delémont, le 26 juin 2002
+
+AU NOM DU PARLEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Vincent Theurillat
+Le vice-chancelier : Jean-Claude Montavon
+
+1
+
+810.111
+
+Arrêté
+portant modification du plan hospitalier
+du 23 novembre 2005
+
+Le Parlement de la République et Canton du Jura,
+vu l'article 26 de la Constitution cantonale1),
+vu l'article 34 de la loi sanitaire du 14 décembre 19902),
+vu l'article 11 de la loi du 22 juin 1994 sur les hôpitaux3),
+vu le message du Gouvernement au Parlement du 21 juin 2005 relatif à la
+planification hospitalière cantonale et interjurassienne,
+arrête :
+
+Article premier Sont approuvées les modifications suivantes du plan
+hospitalier du 26 juin 2002 :
+…5)
+Art. 2 Le présent arrêté entre en vigueur immédiatement.
+Delémont, le 23 novembre 2005
+
+AU NOM DU PARLEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Alain Schweingruber
+Le vice-chancelier : Jean-Claude Montavon
+1)
+2)
+3)
+4)
+5)
+
+RSJU 101
+RSJU 810.01
+RSJU 810.11
+Le plan hospitalier n'est pas publié dans le Recueil systématique du droit jurassien.
+Les modifications ne sont pas publiées dans le Recueil systématique du droit jurassien,
+mais elles se trouvent dans le JO n° 43 du 30 novembre 2005, p. 625
+
+2
