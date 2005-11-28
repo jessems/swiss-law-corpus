@@ -1,0 +1,381 @@
+---
+jurisdiction: "SZ"
+number: "442.111"
+title: "Vollzugsverordnung zur Strassenverordnung"
+lang: "de"
+version: "2005-11-29"
+source: "https://www.lexfind.ch/tolv/82245/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16686"
+format: "pdf-layout"
+---
+
+# Vollzugsverordnung zur Strassenverordnung[^1]
+
+(Vom 18. Januar 2000)
+
+Der Regierungsrat des Kantons Schwyz,
+
+gestützt auf §§ 6 Abs. 3, 62 Abs. 1 und 68 der Strassenverordnung vom 15. September 1999,[^2]
+
+beschliesst:
+
+# I. Allgemeine Bestimmungen
+
+###### § 1 Geltungsbereich
+
+<sup>1</sup> Diese Verordnung bezeichnet die zuständigen Stellen des Kantons, der Bezirke und Gemeinden, regelt die delegierten Kompetenzen und präzisiert den Vollzug der Strassenverordnung.
+
+<sup>2</sup> Für Strassen, die in einem Nutzungsplan als Groberschliessungsstrassen festgelegt sind, gilt das Planungs- und Baugesetz.[^3]
+
+###### § 2[^4] Fachstelle
+
+<sup>1</sup> Fachstelle im Sinne dieser Verordnung ist das Tiefbauamt.
+
+<sup>2</sup> Es beaufsichtigt und verwaltet die Hauptstrassen und übt die Oberaufsicht über die Verbindungsstrassen aus.
+
+# II. Verbindungsstrassen
+
+###### § 3 Konkretisierung der Kriterien
+
+<sup>1</sup> Strassen im Sinne von § 6 der Strassenverordnung können als Verbindungsstrassen bezeichnet werden, wenn sie
+
+- a) Ortschaften mit einander verbinden,
+- b) eine Fahrbahnbreite von mindestens 5.0 Metern auf mindestens 50 Prozent der Länge ausweisen und
+- c) mindestens einen durchschnittlichen Verkehr von 500 Fahrzeugen pro Tag oder von 50 Fahrzeugen pro Stunde, gezählt an fünf verschiedenen Tagen während fünf verschiedenen Tageszeiten zwischen 06.00 und 19.00 Uhr haben.
+
+<sup>2</sup> Für Strassen zu Ortschaften, die nicht durch eine Hauptstrasse erschlossen sind, gilt Absatz 1 Buchstaben b und c nicht.
+
+###### § 4 Netz der Verbindungsstrassen
+
+<sup>1</sup> Als Verbindungsstrassen gelten die Strassenzüge im Anhang. Die Länge wird durch die Anfangs- und Endpunkte der Strecke rechtsverbindlich bestimmt.
+
+<sup>2</sup> Der Regierungsrat kann nach Anhören des Strassenträgers von Amtes wegen oder auf Gesuch hin Änderungen des Netzes beschliessen. Änderungen treten jeweils auf den ersten Januar des folgenden Jahres in Kraft.
+
+###### § 5 Kontrolle der Verbindungsstrassen
+
+<sup>1</sup> Die Fachstelle ist zuständig für die Kontrolle der Funktionstüchtigkeit der Verbindungsstrassen. Sie erstellt einen Kontrollplan, der eine periodische Überprüfung des gesamten Netzes der Verbindungsstrassen ermöglicht.
+
+<sup>2</sup> Die Kontrollen sind im Beisein von Vertretern des Strassenträgers durchzuführen. Das Ergebnis wird in einem Protokoll festgehalten.
+
+<sup>3</sup> Werden bei der Kontrolle bedeutende Mängel festgestellt, fordert die Fachstelle den Strassenträger auf, diese innert einer gesetzten Frist zu beseitigen. Sie verbindet die Aufforderung mit der Androhung, dass die Pauschalbeiträge gekürzt werden.
+
+# III. Radrouten
+
+###### § 6 Gesamtes Radroutennetz
+
+Radrouten bestehen aus den kantonalen Radrouten und den Nebenradrouten der Bezirke und Gemeinden.
+
+###### § 7 Kantonales Radroutenkonzept
+
+<sup>1</sup> Das kantonale Radroutenkonzept koordiniert die Radrouten zwischen den Gemeinden, Bezirken und dem Kanton.
+
+<sup>2</sup> Es bestimmt die kantonalen Radrouten entlang von Hauptstrassen und setzt Prioritäten bei der Umsetzung.
+
+<sup>3</sup> Die Fachstelle erarbeitet das kantonale Radroutenkonzept und unterbreitet es nach Anhören der Gemeinden und Bezirke dem Regierungsrat zum Beschluss.
+
+###### § 8 Nebenradrouten
+
+Die Gemeinden legen die Nebenradrouten und die örtlichen Radwege in Absprache mit den Bezirken in der Nutzungsplanung nach dem Planungs- und Baugesetz fest.
+
+###### § 9 Zuständigkeiten
+
+<sup>1</sup> Für die Erstellung und die Signalisation der Radrouten auf oder entlang von Strassen ist der Strassenträger zuständig und kostenpflichtig.
+
+<sup>2</sup> Die Kosten von Nebenradrouten und örtlichen Radwegen, die nicht entlang von bestehenden Strassen führen, gehen zu Lasten der Gemeinden.
+
+<sup>3</sup> Über die Ausgestaltung der Einmündungen und Zufahrten haben sich die Strassenträger zu einigen. Die Kosten sind nach dem Verursacherprinzip zu verteilen. Kann keine Einigung erzielt werden, entscheidet der Träger der übergeordneten Strasse unter Vorbehalt der Beschwerde an den Regierungsrat oder an das Verwaltungsgericht.
+
+# IV. Planungshoheit
+
+###### § 10 Strassen des Kantons
+
+<sup>1</sup> Die Planungszuständigkeit bei Hauptstrassen richtet sich nach der Vollzugsverordnung zum Planungs- und Baugesetz.[^5]
+
+<sup>2</sup> Die Planung erfolgt unter der Federführung des Justizdepartements durch die Fachstelle.
+
+<sup>3</sup> Die Planungskosten werden der Strassenspezialfinanzierung belastet.
+
+###### § 11 Strassen der Gemeinden und Bezirke
+
+<sup>1</sup> Die Gemeinde plant alle Strassen, die nicht der Planungshoheit des Kantons unterstehen, im Nutzungsplanverfahren.
+
+<sup>2</sup> Die Strassenträger sind anzuhören.
+
+# V. Projektgenehmigungsverfahren
+
+###### § 12 Auflage und Einsprache
+
+<sup>1</sup> Projekte nach § 16 Abs. 1 der Strassenverordnung werden auf der Kanzlei der betroffenen Gemeinden während 20 Tagen öffentlich aufgelegt.
+
+<sup>2</sup> Innerhalb der Auflagefrist kann für Hauptstrassen beim Baudepartement, für Bezirksstrassen beim Bezirksrat und für Gemeindestrassen beim Gemeinderat Einsprache erhoben werden.
+
+<sup>3</sup> Die Einsprache hat schriftlich zu erfolgen und muss mit einem Antrag, einer Begründung und der Unterschrift versehen sein.
+
+###### § 13 Einsprachebehandlung
+
+<sup>1</sup> Einspracheverhandlungen führt bei kantonalen Projekten das Baudepartement, bei Projekten von Bezirken und Gemeinden die Exekutive.
+
+<sup>2</sup> Kann durch Projektanpassungen eine Einigung erzielt werden, schreibt die für die Einspracheverhandlung zuständige Stelle das Einspracheverfahren als gegenstandslos ab.
+
+<sup>3</sup> Unerledigte Einsprachen werden mit der Projektgenehmigung entschieden.
+
+###### § 14 Koordinationsverfahren
+
+<sup>1</sup> Die Projektunterlagen sind der kantonalen Baukontrolle für das kantonale Koordinationsverfahren einzureichen, sobald das definitive Projekt feststeht.
+
+<sup>2</sup> Das Amt für Raumplanung erteilt die Zustimmung nach § 14 der Strassenverordnung.
+
+<sup>3</sup> Das Koordinationsverfahren richtet sich im Übrigen nach §§ 40 ff. der Vollzugsverordnung zum Planungs- und Baugesetz.
+
+###### § 15 Genehmigungsbeschluss
+
+<sup>1</sup> Das Projekt wird im Anschluss an das Koordinationsverfahren genehmigt.
+
+<sup>2</sup> Der Genehmigungsbeschluss enthält mindestens:
+
+- a) eine Beschreibung des Projekts und dessen Rechtmässigkeit;
+- b) die Entscheide über unerledigte Einsprachen sowie eine Übersicht über die Abschreibungsentscheide;
+- c) die Verfügungen und Stellungnahme der zuständigen Stellen;
+- d) eine Zusammenstellung der Kosten und der Kostendeckung;
+- e) die Ergebnisse allfälliger Zusammenarbeit mit Kanton, Gemeinden und Bezirken.
+
+# VI. Landerwerb
+
+###### § 16 Verhältnis zum Projektgenehmigungsverfahren
+
+<sup>1</sup> Verträge über dingliche Rechte an Grundstücken dürfen erst nach der rechtsgültigen Genehmigung des Projektes definitiv abgeschlossen werden.
+
+<sup>2</sup> Vorverträge zur Sicherung der Rechte sind zulässig.
+
+###### § 17 Grundsatz der Preisbestimmung
+
+Die Entschädigung für den Erwerb von dinglichen Rechten richtet sich nach den Grundsätzen des Expropriationsgesetzes.[^6]
+
+# VII. Verkehrsanordnungen
+
+###### § 18 Verkehrsanordnungen im Allgemeinen
+
+<sup>1</sup> Verkehrsanordnungen werden von der Exekutive des Strassenträgers angeordnet.
+
+<sup>2</sup> Bei Hauptstrassen verfügt die Fachstelle nach Rücksprache mit der Kantonspolizei.
+
+<sup>3</sup> Verkehrsanordnungen der Gemeinden und Bezirke, die länger als 60 Tage dauern oder sich periodisch wiederholen, bedürfen der Genehmigung der Fachstelle.
+
+###### § 19 Verkehrsanordnungen bei Baustellen oder wegen Veranstaltungen
+
+<sup>1</sup> Verkehrsanordnungen wegen Baustellen ordnet bei Hauptstrassen die Fachstelle, bei anderen Strassen der Gemeinderat beziehungsweise der Bezirksrat an.
+
+<sup>2</sup> Umzüge, Veranstaltungen und dergleichen, die Verkehrsbeschränkungen oder Verkehrsumleitungen erfordern, bedürfen der Bewilligung der Kantonspolizei. Vorbehalten bleiben Anordnungen nach Art. 3 Abs. 6 des Strassenverkehrsgesetzes.[^7]
+
+###### § 20 Information, Veröffentlichung und Rechtskraft
+
+<sup>1</sup> Gemeinden und Bezirke sind über Verkehrsbeschränkungen der Fachstelle vorgängig zu informieren. Verkehrsbeschränkungen nach § 19 Abs. 1 und 2 sind der betroffenen Bevölkerung in geeigneter Weise bekannt zu geben.
+
+<sup>2</sup> Verkehrsbeschränkungen nach § 18 Abs. 2 sowie Genehmigungen nach § 18 Abs. 3 sind mit dem Hinweis auf den Beschwerdeweg im kantonalen Amtsblatt zu veröffentlichen.
+
+<sup>3</sup> Gegen Verkehrsbeschränkungen nach § 19 Abs. 1 ist der Beschwerdeweg ausgeschlossen, sofern sie nicht länger als 60 Tage dauern.
+
+<sup>4</sup> Verkehrsbeschränkungen werden verbindlich, sobald sie rechtsgültig sind und die Signalisation angebracht ist.
+
+# VIII. Strassennahbereich
+
+###### § 21 Duldungspflicht
+
+Anstössern und Eigentümern angrenzender Grundstücke wird im Bestreitungsfall die Duldungspflicht nach § 39 der Strassenverordnung durch anfechtbare Verfügung des Strassenträgers eröffnet.
+
+###### § 22 Überbau und Unterbau
+
+Die Erstellung einer Baute über oder unter einer Strasse bedarf nebst der Bewilligung des Strassenträgers einer sachenrechtlichen Regelung.
+
+###### § 23 Wiederaufbau
+
+<sup>1</sup> Der Wiederaufbau auf bestehende, innerhalb der Strassenabstände oder besonderer Strassenbaulinien liegende Fundamente bedarf einer Bewilligung des Strassenträgers.
+
+<sup>2</sup> Die Bewilligung wird erteilt, wenn:
+
+- a) die Voraussetzungen nach § 72 des Planungs- und Baugesetzes erfüllt sind und
+- b) keine überwiegenden Interessen der Verkehrssicherheit entgegenstehen.
+
+###### § 24 Reklamen
+
+<sup>1</sup> Reklamen und ähnliche Ankündigungen im Strassenbereich dürfen die Verkehrsteilnehmer nicht ablenken. Ausserorts sind freistehende Fremdreklamen untersagt.
+
+<sup>2</sup> Über das Aufstellen, Anbringen und die Änderung von Reklamen und ähnlichen Ankündigungen im Bereich von Hauptstrassen entscheidet die Kantonspolizei.
+
+<sup>3</sup> Bei anderen Strassen entscheidet der Gemeinderat nach Anhören der Kantonspolizei. Die Anhörung kann schriftlich oder mündlich erfolgen.
+
+<sup>4</sup> Das Aufstellen von Bauten und Anlagen zu Reklamezwecken bedarf einer Baubewilligung nach dem Planungs- und Baugesetz sowie einer einmaligen Bewilligung nach Absatz 2 oder 3.
+
+###### § 25 Zufahrten und Zugänge
+
+<sup>1</sup> Zufahrten und Zugänge nach § 47 Strassenverordnung sind bewilligungspflichtig,
+
+- a) wenn sie neu erstellt werden oder
+- b) wenn Planungsmassnahmen oder Bauprojekte für bestehende Einfahrten und Zugänge eine zusätzliche oder andersartige Belastung erwarten lassen.
+
+<sup>2</sup> Eine rechtsgültig erteilte Einfahrtsbewilligung ist zu überprüfen, wenn die erwartete Belastung nach Absatz 1 Buchstabe b erheblich ist.
+
+<sup>3</sup> Private Zugänge sind befahrbare Flächen entlang von Strassen, die nicht der Öffentlichkeit dienen und nicht als Fahrbahn ausgestaltet sind.
+
+<sup>4</sup> Die Bewilligung wird im Projektgenehmigungsverfahren nach der Strassenverordnung oder im Baubewilligungsverfahren nach dem Planungs- und Baugesetz erteilt.
+
+# IX. Kosten
+
+###### § 26 Bauliche Massnahmen
+
+Die Verursacher und die Kostenverteilung für bauliche Massnahmen nach § 51 der Strassenverordnung sind mit der Bewilligung für die Zufahrt oder den Zugang festzulegen.
+
+###### § 27 Beleuchtung
+
+<sup>1</sup> Die Beleuchtungsdichte einer Strasse richtet sich in der Regel nach den Leitsätzen der Schweizer Licht Gesellschaft.[^8] Diese Vorgaben können unterschritten werden, wenn die Fussgängersicherheit und eine gleichmässige Beleuchtungsintensität gewährleistet ist.
+
+<sup>2</sup> Als Errichtung gilt das erstmalige Erstellen der Beleuchtungsanlage, samt Zuleitungen.
+
+<sup>3</sup> Nach der Erstellung gehen die Beleuchtungsanlagen ohne Ausgleichszahlungen ins Eigentum der Standortgemeinde über. Der Zeitpunkt ist vertraglich zu regeln.
+
+###### § 28 Vorteilsabgabe nach § 58 der Strassenverordnung
+
+<sup>1</sup> Die Vorteilsabgabe beträgt beim Unterschreiten des Abstandes zu Hauptstrassen 5 Prozent.
+
+<sup>2</sup> Die Vorteilsabgabe beträgt bei Zufahrten und privaten Zugängen zu Hauptstrassen:
+
+- a) 5 Prozent bei der Erschliessung von Gebäuden mit erheblichem Auto- oder Publikumsverkehr oder zu Parkplatzanlagen;
+- b) 4,5 Prozent bei der Erschliessung von Mehrfamilienhäusern oder mehreren Einfamilienhäusern;
+- c) 3 Prozent bei der Erschliessung eines Einfamilienhauses.
+
+<sup>3</sup> Der Bezirksrat beziehungsweise der Gemeinderat legt die Höhe der Vorteilsabgabe für Bewilligungen an den anderen Strassen fest.
+
+<sup>4</sup> Der Verkehrswert wird auf Grund einer Schätzung der kantonalen Güterschatzungskommission festgelegt.
+
+# X. Übergangsbestimmungen
+
+###### § 29 Aufhebung
+
+Mit Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss über den Vollzug der Strassengesetzgebung vom 26. Mai 1965[^9] aufgehoben.
+
+###### § 30 Änderung bisherigen Rechts
+
+Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkeitsprüfung[^10] wird wie folgt geändert:
+
+| Nr. Anlagetyp Massgebliches Verfahren | Zuständige Behörde |
+|---|---|
+| 1 Verkehr: |  |
+| 11 Strassenverkehr |  |
+| 11.2 Hauptstrassen (§ 5 StrV): Projektgenehmigungs- | Regierungsrat |
+| verfahren (§§ 14, 15 ff. StrV) | (§ 18 StrV) |
+| 11.3 Verbindungsstras- Projektgenehmigungs- | Gemeinde-/Bezirksrat |
+| sen (§ 6 StrV) verfahren (§§ 14, 15 ff. StrV) | (§ 21 StrV) |
+
+###### § 31 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2000 in Kraft.[^11]
+
+<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
+# Anhang: Liste der Verbindungsstrassen (§ 6 Strassenverordnung)
+
+| Anfangspunkt: Endpunkt: | Länge in m[^1]: |
+|---|---|
+| Bezirk Schwyz Hauptplatz Schwyz (Ver-Schmiedgasse Herrengasse bindungsstück der | 36 |
+| Hauptstrasse Nr. 8) Steinerstrasse Hauptstrasse Nr. 8 Hauptstrasse Nr. 371 (Schutt, | 8770 |
+| (Eglismatt, Schwyz) Goldau) Pragelstrasse Hauptstrasse Nr. 387 Einmündung Bisisthaler- | 224 |
+| (Hinterthal) strasse (Stützli) Morschacherstrasse Axenstrasse (Wolfs-Katastergrenze Gemeinde- | 1661 |
+| sprung) strasse Morschach | 10 691 |
+
+| Bezirk March Giessenstrasse Hauptstrasse Nr. 3 (Reichenburg) | Kantonsgrenze SZ/SG | 1689 |
+|---|---|---|
+| Mühlenenstrasse Hauptstrasse Nr. 3 | Hauptstrasse Nr. 390 (Tug- | 3089 |
+| (Schübelbach) | gen) |  |
+| Bahnhofstrasse Hauptstrasse Nr. 3 | Hauptstrasse Nr. 390 (Wan- | 1884 |
+| (Siebnen) | gen) |  |
+| Wägitalstrasse Abzweigung Satteleggstrasse (Vorderthal) | Post Innerthal | 4774 11 436 |
+| Bezirk Einsiedeln Bennauer-/Burgern-/ SOB-Übergang Bi- | Hauptstrasse Nr. 386.1 | 3651 |
+| Schnabelsbergstrasse berbrugg | (Einsiedeln) |  |
+| Langrüti-/Trachslauer-/ Dorfplatz Einsiedeln | Gemeindegrenze Alpthal | 4765 |
+| Alpthalerstrasse Bahnhofplatz/Eisenbahn-Hauptstrasse Nr. 386.1 | Grosser Herrgott | 666 |
+| strasse (Bahnhof Einsiedeln) Birchlistrasse Grosser Herrgott | Verkehrsknoten Birchli | 996 |
+| Etzelstrasse Grosser Herrgott | Hühnermattdamm (exklusiv) | 1485 |
+| Alte Etzelstrasse Hauptstrasse Nr. 386 (Horgenberg) | Etzelstrasse 405 |  |
+| Staumauer-/Rabennest-Staumauer (exklusiv) | Hauptstrasse Nr. 386 (Hor- | 2774 |
+| strasse | genberg) |  |
+| Staumauer-/Sulzelstrasse Staumauer (exklusiv) | Viaduktstrasse (Willerzell) | 3369 |
+| Seestrasse Kirche Willerzell Hauptstrasse Nr. 386 (Stein- | bachviadukt) | 3332 |
+| Eggerstrasse Verkehrsknoten Langrüti Kirche Egg |  | 1574 |
+| Studenstrasse Hauptstrasse Nr. 386 (Höhbort) | Gemeindegrenze Unteriberg | 2094 25 111 |
+
+| Bezirk Küssnacht Bahnhof-/Haltikerstrasse | Hauptstrasse Nr. 2 Kantonsgrenze SZ/LU 3044 |
+|---|---|
+| Verbindung Vollanschluss | Verkehrskreisel Bahnhof- Einmündung Gsteigstrasse 83 |
+| Baer | strasse |
+| Eichlistrasse | Hauptstrasse Nr. 2 (Post) Dorfplatz Immensee 545 3672 |
+| Gemeinde Schwyz Bienenheimstrasse | Hauptstrasse Nr. 2 Steinerstrasse 548 (Seewen) |
+
+| Gemeinde Muotathal[^12] Bisisthalerstrasse Stützli | Gasthaus Schönenboden 6118 |
+|---|---|
+
+| Gemeinde Steinen Rossbergstrasse Dorfplatz | Gemeindegrenze Sattel 2873 |
+|---|---|
+
+| Gemeinde Sattel Steinerstrasse | Hauptstrasse Nr. 371 (Ecce Homo) | Gemeindegrenze Steinen | 202 |
+|---|---|---|---|
+
+| Gemeinde Unteriberg Studenstrasse | Bezirksgrenze Einsiedeln | Sihlbrücke Studen (exklusiv) 61 |
+|---|---|---|
+| Waagtalstrasse | Hauptstrasse Nr. 386 (Unteriberg) | Weglosen 4449 4510 |
+
+| Gemeinde Morschach Morschacherstrasse Katastergrenze Bezirksstrasse | Post Morschach | 331 |
+|---|---|---|
+
+| Gemeinde Alpthal Alpthalerstrasse Bezirksgrenze Einsiedeln Brunni | 5725 |
+|---|---|
+
+| Gemeinde Illgau Illgauerstrasse | Hauptstrasse Nr. 387 | Schulhaus Illgau | 3426 |
+|---|---|---|---|
+
+| Gemeinde Riemenstalden Riemenstaldenstrasse | Kantonsgrenze UR/SZ | Kirche Riemenstalden | 5147 |
+|---|---|---|---|
+
+| Gemeinde Wangen Seestrasse | Hauptstrasse Nr. 390 (Knoten Wangen) | Kollegium Nuolen | 2160 |
+|---|---|---|---|
+
+| Gemeinde Wollerau Bächerstrasse Hauptstrasse Nr. 389 Hauptstrasse Nr. 3 (Bäch) 1430 Roosstrasse Hauptstrasse Nr. 389 A3-Zubringer 421 (Dorfplatz) Samstagernstrasse Hauptstrasse Nr. 389 Kantonsgrenze SZ/ZH 1756 (Fürti) Verenastrasse A3-Zubringer Roosstrasse 222 Wilenstrasse Hauptstrasse Nr. 389 Gemeindegrenze Freienbach 152 (Weingarten) 3981 |
+|---|
+| Gemeinde Freienbach Wilenstrasse Hauptstrasse Nr. 3 Gemeindegrenze Wollerau 2823 (Freienbach) |
+
+| Gemeinde Feusisberg Brandstrasse | Hauptstrasse Nr. 8 (Verkehrskreisel Chrüzstrasse) | Kirche Feusisberg | 1735 |
+|---|---|---|---|
+
+Oberallmeindkorporation Schwyz[^13]
+
+Genossame Muotathal[^14]
+
+Elektrizitätswerk des Bezirkes Schwyz[^15]
+
+| Etzelwerk AG, Altendorf Studenstrasse | Sihlbrücke in Studen | 24 |
+|---|---|---|
+
+| Strassenkonsortium Studen-Ochsenboden Studenstrasse | Sihlbrücke (exklusiv) | Dorfeingang Studen | 253 |
+|---|---|---|---|
+
+| Schweizerische Südostbahn, Wädenswil SOB-Übergang Radschuh in Steinen (Rossbergstrasse) | 30 |
+|---|---|
+| SOB-Übergang Schutt in | 15 |
+| Goldau (Steinerstrasse) SOB-Übergang Waldschloss in Biberbrugg (Bennauerstrasse) | 11 |
+| SOB-Übergang in Wilen (Wilenstrasse) | 25 81 |
+| Total Länge | 90 847 |
+
+[^1]: GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196) und vom 29. November 2005 (GS 21-43).
+[^2]: SRSZ 442.110.
+[^3]: SRSZ 400.100.
+[^4]: Fassung vom 7. Januar 2002.
+[^5]: SRSZ 400.111.
+[^6]: SRSZ 470.100.
+[^7]: SR 742.01.
+[^8]: Bezugsadresse: Schweizer Licht Gesellschaft, Postgasse 17, 3008 Bern.
+[^9]: GS 15-110.
+[^10]: SRSZ 711.114.
+[^11]: Änderung vom 7. Januar 2002 ist am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005 am 29. November 2005 (Abl 2005 1971) in Kraft getreten.
+[^12]: Fassung vom 29. November 2005.
+[^13]: Aufgehoben am 29. November 2005.
+[^14]: Aufgehoben am 29. November 2005.
+[^15]: Aufgehoben am 29. November 2005.
