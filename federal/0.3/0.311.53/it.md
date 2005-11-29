@@ -4,8 +4,8 @@ sr: "0.311.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2386_2386_2386"
 title: "Convenzione dell'8 novembre 1990 sul riciclaggio, la ricerca, il sequestro e la confisca dei proventi di reato"
 lang: "it"
-version: "2002-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2386_2386_2386/20021120/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2386_2386_2386-20021120-it-pdf-a.pdf"
+version: "2005-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2386_2386_2386/20051130/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2386_2386_2386-20051130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 2 marzo 19932
 Ratificata dalla Svizzera con strumento depositato l’11 maggio 1993
 Entrata in vigore per la Svizzera il 1° settembre 1993
 
-(Stato 10 giugno 2003)
+(Stato 28 febbraio 2006)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa e gli altri Stati firmatari della presente
@@ -78,8 +78,7 @@ qualsiasi modo, in tutto o in parte, per commettere uno o più reati;
 
 d.
 
-«confisca» significa una sanzione o misura, ordinata da un’autorità giudiziaria a seguito di una procedura per uno o più reati, che consiste nel privare
-definitivamente di un valore patrimoniale;
+«confisca» significa una sanzione o misura, ordinata da un’autorità giudiziaria a seguito di una procedura per uno o più reati, che consiste nel privare definitivamente di un valore patrimoniale;
 
 e.
 
@@ -167,8 +166,7 @@ tali reati, il tentativo di commetterli, nonché l’assistenza, l’istigazione
 2. Al fine di dare attuazione o applicazione al paragrafo 1 del presente articolo:
 a.
 
-è irrilevante il fatto che la Parte abbia o non abbia giurisdizione penale in
-relazione al reato principale;
+è irrilevante il fatto che la Parte abbia o non abbia giurisdizione penale in relazione al reato principale;
 
 b.
 
@@ -178,8 +176,7 @@ persone che hanno commesso il reato principale;
 c.
 
 la consapevolezza, l’intenzione e il fine, richiesti come elementi di uno dei
-reati di cui al predetto paragrafo, possono essere dedotti da circostanze
-obiettive e di fatto.
+reati di cui al predetto paragrafo, possono essere dedotti da circostanze obiettive e di fatto.
 
 3. Ciascuna Parte può prendere le misure che ritiene necessarie per conferire carattere di reato, secondo la propria legge interna, alla totalità o a una parte degli atti di
 cui al paragrafo 1 del presente articolo, in uno o in tutti dei seguenti casi:
@@ -195,7 +192,6 @@ c.
 
 quando l’autore ha agito per facilitare la continuazione di ulteriori attività
 criminali.
-
 3
 
 0.311.53
@@ -217,8 +213,7 @@ Art. 7
 Principi generali e misure di cooperazione internazionale
 
 1. Le Parti cooperano fra di loro nella misura più ampia possibile ai fini delle indagini e delle procedure per la confisca di strumenti e di proventi.
-2. Ciascuna Parte prende le misure legislative e di altra natura eventualmente necessarie per consentirle di eseguire, alle condizioni previste dal presente capitolo, le
-richieste:
+2. Ciascuna Parte prende le misure legislative e di altra natura eventualmente necessarie per consentirle di eseguire, alle condizioni previste dal presente capitolo, le richieste:
 a.
 
 di confisca di valori patrimoniali specifici consistenti in proventi o strumenti
@@ -275,15 +270,16 @@ per fini di confisca, ciascuna Parte prende le necessarie misure provvisorie, co
 congelamento o il sequestro, allo scopo di prevenire qualsiasi commercio, trasferimento o alienazione di valori patrimoniali che, in un momento successivo, potrebbero formare oggetto di richiesta di confisca o potrebbero servire a soddisfare tale
 richiesta.
 2. La Parte che ha ricevuto una richiesta di confisca a norma dell’articolo 13, se
-richiesta, adotta le misure indicate nel paragrafo 1 del presente articolo relativamente ai valori patrimoniali che formino oggetto della richiesta o che potrebbero
-servire a soddisfare la stessa.
+richiesta, adotta le misure indicate nel paragrafo 1 del presente articolo relativamente
+ai valori patrimoniali che formino oggetto della richiesta o che potrebbero servire a
+soddisfare la stessa.
 Art. 12
 
 Esecuzione delle misure provvisorie
 
-1. Le misure provvisorie di cui all’articolo 11 sono eseguite nei modi consentiti
-dalla legge interna della Parte richiesta e in conformità con tale legge e, nella misura
-non incompatibile con essa, secondo le procedure specificate nella richiesta.
+1. Le misure provvisorie di cui all’articolo 11 sono eseguite nei modi consentiti dalla
+legge interna della Parte richiesta e in conformità con tale legge e, nella misura non
+incompatibile con essa, secondo le procedure specificate nella richiesta.
 2. Prima di revocare qualsiasi misura provvisoria a norma del presente articolo, in
 tutti i casi in cui è possibile, la Parte richiesta dà alla Parte richiedente la possibilità
 di esporre i motivi a favore del mantenimento della misura.
@@ -318,8 +314,7 @@ propria legge.
 confisca consistente nell’obbligo di pagare una somma di denaro corrispondente al
 valore dei proventi, se i valori patrimoniali che possono essere oggetto dell’esecuzione della confisca si trovano sul territorio della Parte richiesta. In tali casi, quando
 l’esecuzione della confisca avviene a norma del paragrafo 1, la Parte richiesta,
-qualora non sia ottenuto il pagamento, soddisfa i propri diritti su qualsiasi valore
-patrimoniale disponibile a tale scopo.
+qualora non sia ottenuto il pagamento, soddisfa i propri diritti su qualsiasi valore patrimoniale disponibile a tale scopo.
 4. Se la richiesta di confisca riguarda un valore patrimoniale specifico, le Parti possono decidere che la Parte richiesta esegua la confisca sotto forma d’obbligo di
 pagamento di una somma di denaro corrispondente all’ammontare del valore patrimoniale.
 Art. 14
@@ -334,8 +329,9 @@ Parte richiedente, o nei limiti in cui questa sentenza o decisione giudiziaria s
 fondata su tali fatti.
 3. Ciascuna Parte, al momento della firma o del deposito del proprio strumento di
 ratificazione, d’accettazione, d’approvazione o d’adesione, può, mediante dichiarazione diretta al Segretario Generale del Consiglio d’Europa, dichiarare che il paragrafo 2 del presente articolo si applica soltanto subordinatamente ai principi costituzionali e ai concetti fondamentali del proprio sistema giuridico.
-4. Se la confisca consiste nell’obbligo di pagare una somma di denaro, la competente autorità della Parte richiesta converte il relativo importo nella propria valuta al
-tasso di cambio in vigore nel momento in cui è presa la decisione di eseguire la confisca.
+4. Se la confisca consiste nell’obbligo di pagare una somma di denaro, la competente
+autorità della Parte richiesta converte il relativo importo nella propria valuta al tasso
+di cambio in vigore nel momento in cui è presa la decisione di eseguire la confisca.
 5. Nel caso dell’articolo 13 paragrafo 1a, soltanto la Parte richiedente ha diritto di
 decidere su eventuali richieste di revisione della decisione di confisca.
 Art. 15
@@ -348,17 +344,15 @@ Art. 16
 
 Diritto di esecuzione e importo massimo della confisca
 
-1. La richiesta di confisca a norma dell’articolo 13 non pregiudica il diritto della
-Parte richiedente d’eseguire essa stessa l’ordine di confisca.
-
+1. La richiesta di confisca a norma dell’articolo 13 non pregiudica il diritto della Parte richiedente d’eseguire essa stessa l’ordine di confisca.
+2. Nulla della presente Convenzione può essere interpretato in modo da consentire
+che il valore totale della confisca superi l’importo della somma di denaro specificato
 6
 
 Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
 
 0.311.53
 
-2. Nulla della presente Convenzione può essere interpretato in modo da consentire
-che il valore totale della confisca superi l’importo della somma di denaro specificato
 nell’ordine di confisca. Qualora una delle Parti ritenga che quanto sopra possa verificarsi, le Parti interessate si consultano allo scopo di evitarlo.
 Art. 17
 
@@ -413,10 +407,8 @@ indagini o di procedure.
 sezione 2, nella misura in cui l’assistenza richiesta comporti misure coercitive, e ai
 sensi della sezione 3 del presente capitolo può essere rifiutata, inoltre, se le misure
 richieste, o qualsiasi altra misura avente analoghi effetti, non fossero consentite dalla
-legge della Parte richiedente, oppure, per quanto riguarda le competenti autorità
-della Parte richiedente, se la richiesta non è autorizzata né da un giudice, né da altra
-autorità giudiziaria, comprese le procure pubbliche, che agiscano in relazione a un
-reato.
+legge della Parte richiedente, oppure, per quanto riguarda le competenti autorità della Parte richiedente, se la richiesta non è autorizzata né da un giudice, né da altra autorità giudiziaria, comprese le procure pubbliche, che agiscano in relazione a un reato.
+
 7
 
 0.311.53
@@ -471,8 +463,7 @@ a.
 
 b.
 
-è stata presa in sede di appello e l’appello è stato interposto dalla persona
-interessata.
+è stata presa in sede di appello e l’appello è stato interposto dalla persona interessata.
 
 6. Nel valutare, ai fini del paragrafo 4f del presente articolo, se i diritti minimi di
 difesa sono stati rispettati, la Parte richiesta tiene conto del fatto che la persona interessata abbia deliberatamente cercato di sottrarsi alla giustizia ovvero che tale persona, avendo avuto la possibilità di ricorrere contro la decisione presa in sua
@@ -484,13 +475,14 @@ cooperare a norma del presente capitolo. Se la propria legge interna così dispo
 ciascuna Parte può richiedere che le richieste di cooperazione le quali comportino la
 rivelazione di segreti bancari venga autorizzata o da un giudice o da altra autorità
 giudiziaria, comprese le procure pubbliche, che agiscano in relazione ad un reato.
-8. Senza pregiudicare il motivo di rifiuto previsto dal paragrafo 1a del presente articolo:
+
 8
 
 Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
 
 0.311.53
 
+8. Senza pregiudicare il motivo di rifiuto previsto dal paragrafo 1a del presente articolo:
 a.
 
 il fatto che la persona nei confronti della quale s’indaga o è stato emesso un
@@ -499,8 +491,7 @@ ordine di confisca, da parte delle autorità della Parte richiedente, sia una pe
 b.
 
 il fatto che una persona fisica contro la quale sia stato emesso un ordine di
-confisca di proventi sia deceduta in seguito, o il fatto che una persona giuridica contro la quale sia stato emesso un ordine di confisca di proventi sia
-stata sciolta in seguito, non può essere invocato come impedimento
+confisca di proventi sia deceduta in seguito, o il fatto che una persona giuridica contro la quale sia stato emesso un ordine di confisca di proventi sia stata sciolta in seguito, non può essere invocato come impedimento
 all’assistenza a norma dell’articolo 13 paragrafo 1a.
 
 Art. 19
@@ -533,24 +524,21 @@ persone all’estero;
 
 b.
 
-la possibilità per gli ufficiali giudiziari, i funzionari e le altre competenti
-autorità della Parte d’origine di procedere alla notificazione di documenti
-giudiziari direttamente attraverso le autorità consolari della predetta Parte o
-attraverso gli ufficiali giudiziari, i funzionari e le altre competenti autorità
-della Parte di destinazione,
+la possibilità per gli ufficiali giudiziari, i funzionari e le altre competenti autorità della Parte d’origine di procedere alla notificazione di documenti giudiziari direttamente attraverso le autorità consolari della predetta Parte o attraverso gli ufficiali giudiziari, i funzionari e le altre competenti autorità della Parte di destinazione,
 
 a meno che la Parte di destinazione non faccia una dichiarazione contraria al Segretario Generale del Consiglio d’Europa al momento della firma o all’atto del deposito
 del proprio strumento di ratificazione, d’accettazione, d’approvazione o d’adesione.
-3. In caso di notificazione di documenti giudiziari a persone all’estero, interessate da
-misure provvisorie o da ordini di confisca decisi nella Parte d’origine, quest’ultima
-deve indicare i rimedi giuridici di cui, secondo la propria legge, le persone interessate possono avvalersi.
+
 9
 
 0.311.53
 
-Art. 22
-
 Repressione di taluni reati
+
+3. In caso di notificazione di documenti giudiziari a persone all’estero, interessate da
+misure provvisorie o da ordini di confisca decisi nella Parte d’origine, quest’ultima
+deve indicare i rimedi giuridici di cui, secondo la propria legge, le persone interessate possono avvalersi.
+Art. 22
 
 Riconoscimento delle decisioni straniere
 
@@ -564,7 +552,8 @@ i terzi non hanno avuto sufficiente possibilità di far valere i propri diritti;
 
 b.
 
-la decisione è incompatibile con altra decisione già presa nella Parte richiesta sulla stessa questione; o
+la decisione è incompatibile con altra decisione già presa nella Parte richiesta
+sulla stessa questione; o
 
 c.
 
@@ -582,8 +571,8 @@ Art. 23
 Autorità centrale
 
 1. Le Parti designano un’autorità centrale o, se necessario, più autorità centrali competenti a trasmettere le richieste formulate ai sensi del presente capitolo, a rispondervi e a eseguirle o trasmetterle alle autorità competenti per l’esecuzione.
-2. Ciascuna Parte, all’atto della firma o del deposito del proprio strumento di ratificazione, d’accettazione, d’approvazione o d’adesione, comunica al Segretario Generale del Consiglio d’Europa il nome e l’indirizzo delle autorità designate a norma
-del paragrafo 1 del presente articolo.
+2. Ciascuna Parte, all’atto della firma o del deposito del proprio strumento di ratificazione, d’accettazione, d’approvazione o d’adesione, comunica al Segretario Generale del Consiglio d’Europa il nome e l’indirizzo delle autorità designate a norma del
+paragrafo 1 del presente articolo.
 Art. 24
 
 Comunicazione diretta
@@ -595,9 +584,6 @@ questi casi copia dell’atto deve essere contemporaneamente trasmessa all’aut
 centrale della Parte richiesta per il tramite dell’autorità centrale della Parte richiedente.
 3. Le richieste e le comunicazioni di cui ai paragrafi 1 e 2 del presente articolo possono essere trasmesse per il tramite dell’Organizzazione Internazionale della Polizia
 Criminale (Interpol).
-4. Se la richiesta è fatta a norma del paragrafo 2 del presente articolo e l’autorità non
-è competente per darvi seguito, detta autorità la trasmette alla competente autorità
-nazionale informandone direttamente la Parte richiedente.
 
 10
 
@@ -605,6 +591,9 @@ Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
 
 0.311.53
 
+4. Se la richiesta è fatta a norma del paragrafo 2 del presente articolo e l’autorità non
+è competente per darvi seguito, detta autorità la trasmette alla competente autorità
+nazionale informandone direttamente la Parte richiedente.
 5. Le richieste o le comunicazioni di cui alla sezione 2 del presente capitolo, che non
 comportano misure coercitive, possono essere trasmesse dalle autorità competenti
 della Parte richiedente direttamente alle autorità competenti della Parte richiesta.
@@ -618,12 +607,11 @@ Possono essere impiegati i moderni mezzi di telecomunicazione come il telefax.
 traduzione delle richieste e degli allegati.
 3. All’atto della firma o del deposito dello strumento di ratificazione, d’accettazione,
 d’approvazione o d’adesione, ciascuna Parte può trasmettere al Segretario Generale
-del Consiglio d’Europa una dichiarazione dalla quale risulti che si riserva il diritto
-di domandare che le richieste a essa trasmesse e gli allegati siano accompagnati da
-una traduzione nella propria lingua, in una delle lingue ufficiali del Consiglio
-d’Europa o in quella di tali lingue che indicherà. La Parte in questione può, nella
-stessa occasione, dichiararsi pronta ad accettare traduzioni in qualsiasi altra lingua
-che indicherà. Le altre Parti possono applicare la regola della reciprocità.
+del Consiglio d’Europa una dichiarazione dalla quale risulti che si riserva il diritto di
+domandare che le richieste a essa trasmesse e gli allegati siano accompagnati da una
+traduzione nella propria lingua, in una delle lingue ufficiali del Consiglio d’Europa o
+in quella di tali lingue che indicherà. La Parte in questione può, nella stessa occasione, dichiararsi pronta ad accettare traduzioni in qualsiasi altra lingua che indicherà.
+Le altre Parti possono applicare la regola della reciprocità.
 Art. 26
 
 Legalizzazione
@@ -653,16 +641,12 @@ d.
 nella misura in cui la cooperazione comporta misure coercitive:
 i) il testo delle disposizioni di legge oppure, se ciò non è possibile, il testo
 di una dichiarazione in merito alle disposizioni di legge applicabili; e
-ii) l’indicazione che le misure richieste, o qualsiasi altra misura avente
-analoghi effetti, potrebbero essere adottate nel territorio della Parte
+ii) l’indicazione che le misure richieste, o qualsiasi altra misura avente analoghi effetti, potrebbero essere adottate nel territorio della Parte
 richiedente, secondo la legge di tale Parte;
 
 e.
 
 se necessario, e per quanto possibile,
-i) particolari relativi alla persona o alle persone interessate, compresi
-nomi, date e luoghi di nascita, nazionalità, luoghi in cui si trovano e,
-nel caso di persone giuridiche, le sedi; e
 
 11
 
@@ -670,11 +654,16 @@ nel caso di persone giuridiche, le sedi; e
 
 Repressione di taluni reati
 
-ii)
+i)
 
+particolari relativi alla persona o alle persone interessate, compresi
+nomi, date e luoghi di nascita, nazionalità, luoghi in cui si trovano e, nel
+caso di persone giuridiche, le sedi; e
 i valori patrimoniali con riferimento ai quali viene richiesta la cooperazione, l’ubicazione, il rapporto con la persona o con le persone interessate, le eventuali relazioni con il reato, nonché tutte le informazioni
 disponibili in merito ad altre persone interessate ai valori patrimoniali
 stessi; e
+
+ii)
 
 f.
 
@@ -712,8 +701,9 @@ Art. 28
 Richieste insufficienti
 
 1. Se la richiesta non è conforme alle disposizioni del presente capitolo, ovvero le
-informazioni fornite non sono sufficienti a consentire alla Parte richiesta di trattare
-la richiesta medesima, detta Parte può domandare alla Parte richiedente di modificare la domanda o di completarla con ulteriori informazioni.
+informazioni fornite non sono sufficienti a consentire alla Parte richiesta di trattare la
+richiesta medesima, detta Parte può domandare alla Parte richiedente di modificare
+la domanda o di completarla con ulteriori informazioni.
 2. La Parte richiesta può fissare un termine per la ricezione di tali modifiche o
 informazioni.
 3. In attesa delle modifiche o informazioni relative a una richiesta presentata ai sensi
@@ -757,8 +747,7 @@ del risultato finale degli atti compiuti sulla base della richiesta;
 
 c.
 
-della decisione di negare, rinviare o sottoporre a condizioni, in tutto o in
-parte, qualsiasi cooperazione ai sensi del presente capitolo;
+della decisione di negare, rinviare o sottoporre a condizioni, in tutto o in parte, qualsiasi cooperazione ai sensi del presente capitolo;
 
 d.
 
@@ -800,10 +789,11 @@ diversi da quelli specificati nella richiesta.
 
 Repressione di taluni reati
 
-2. Ciascuna Parte può, all’atto della firma o del deposito dello strumento di ratificazione, d’accettazione, d’approvazione o d’adesione, mediante dichiarazione diretta
-al Segretario Generale del Consiglio d’Europa, dichiarare che, senza previo consenso, le informazioni o le prove da essa fornite a norma del presente capitolo non
-possono essere usate o trasmesse dalle autorità della Parte richiedente per fini
-d’indagini o procedure diverse da quelle specificate nella richiesta.
+2. Ciascuna Parte può, all’atto della firma o del deposito dello strumento di ratificazione, d’accettazione, d’approvazione o d’adesione, mediante dichiarazione diretta al
+Segretario Generale del Consiglio d’Europa, dichiarare che, senza previo consenso,
+le informazioni o le prove da essa fornite a norma del presente capitolo non possono
+essere usate o trasmesse dalle autorità della Parte richiedente per fini d’indagini o
+procedure diverse da quelle specificate nella richiesta.
 Art. 33
 
 Riservatezza
@@ -829,8 +819,7 @@ Art. 35
 Danni e interessi
 
 1. Qualora venga promossa azione legale per il riconoscimento della responsabilità
-per danni derivanti da azioni od omissioni relative alla cooperazione ai sensi del
-presente capitolo, le Parti interessate prevedono di consultarsi, nei casi in cui ciò sia
+per danni derivanti da azioni od omissioni relative alla cooperazione ai sensi del presente capitolo, le Parti interessate prevedono di consultarsi, nei casi in cui ciò sia
 opportuno, per fissare il criterio di ripartizione delle somme da versare a titolo di
 risarcimento.
 2. La Parte che sia stata chiamata in causa per danni provvede a informare l’altra
@@ -849,8 +838,8 @@ Art. 36
 Firma ed entrata in vigore
 
 1. La presente Convenzione è aperta alla firma degli Stati membri del Consiglio
-d’Europa e degli Stati non membri che abbiano partecipato alla sua elaborazione.
-Gli Stati possono esprimere il proprio consenso ad essere vincolati mediante:
+d’Europa e degli Stati non membri che abbiano partecipato alla sua elaborazione. Gli
+Stati possono esprimere il proprio consenso ad essere vincolati mediante:
 a.
 
 firma senza riserva di ratificazione, d’accettazione o d’approvazione;
@@ -868,20 +857,17 @@ devono essere membri del Consiglio d’Europa, abbiano espresso il consenso a
 essere vincolati alla Convenzione secondo le disposizioni del paragrafo 1.
 4. Nei riguardi degli Stati firmatari che esprimono successivamente il consenso a
 essere vincolati dalla Convenzione, questa entra in vigore il primo giorno del mese
-successivo al termine del periodo di tre mesi dopo la data alla quale essi hanno
-espresso il consenso a essere vincolati dalla Convenzione secondo le disposizioni
-del paragrafo 1.
+successivo al termine del periodo di tre mesi dopo la data alla quale essi hanno espresso il consenso a essere vincolati dalla Convenzione secondo le disposizioni del
+paragrafo 1.
 Art. 37
 
 Adesione alla Convenzione
 
 1. Dopo l’entrata in vigore della presente Convenzione, il Comitato dei Ministri del
-Consiglio d’Europa, dopo aver consultato gli Stati contraenti della Convenzione,
-può invitare qualsiasi Stato non membro del Consiglio, che non abbia partecipato
-alla sua elaborazione, ad accedere alla Convenzione, in virtù di decisione presa con
-maggioranza prevista dall’articolo 20d dello Statuto del Consiglio d’Europa3 e con
-il voto unanime dei rappresentanti degli Stati contraenti aventi diritto di far parte del
-Comitato.
+Consiglio d’Europa, dopo aver consultato gli Stati contraenti della Convenzione, può
+invitare qualsiasi Stato non membro del Consiglio, che non abbia partecipato alla sua
+elaborazione, ad accedere alla Convenzione, in virtù di decisione presa con maggioranza prevista dall’articolo 20d dello Statuto del Consiglio d’Europa3 e con il voto
+unanime dei rappresentanti degli Stati contraenti aventi diritto di far parte del Comitato.
 2. Riguardo agli Stati che hanno aderito, la Convenzione entra in vigore il primo
 giorno del mese successivo al termine del periodo di tre mesi dopo la data di deposito dello strumento di adesione presso il Segretario Generale del Consiglio
 d’Europa.
@@ -903,8 +889,7 @@ RS 0.192.030
 
 Repressione di taluni reati
 
-2. Ogni Stato può in qualunque altro momento, mediante dichiarazione diretta al
-Segretario Generale del Consiglio d’Europa, estendere l’applicazione della presente
+2. Ogni Stato può in qualunque altro momento, mediante dichiarazione diretta al Segretario Generale del Consiglio d’Europa, estendere l’applicazione della presente
 Convenzione a ogni altro territorio indicato nella dichiarazione. Riguardo a tale territorio la Convenzione entra in vigore il primo giorno del mese successivo al termine
 del periodo di tre mesi dopo la data di ricezione della predetta dichiarazione da parte
 del Segretario Generale.
@@ -924,8 +909,7 @@ d’integrare o rafforzare le sue disposizioni o di facilitare l’applicazione 
 in essa contenuti.
 3. Se due o più Parti contraenti hanno già concluso un accordo o un trattato su una
 materia oggetto della Convenzione, o hanno altrimenti stabilito i loro rapporti per
-quanto riguarda tale materia, dette Parti hanno facoltà di applicare l’accordo o il
-trattato, ovvero di regolare i predetti rapporti secondo quanto concordato invece che
+quanto riguarda tale materia, dette Parti hanno facoltà di applicare l’accordo o il trattato, ovvero di regolare i predetti rapporti secondo quanto concordato invece che
 secondo la presente Convenzione, se ciò facilita la cooperazione internazionale.
 Art. 40
 
@@ -937,8 +921,7 @@ una o più riserve previste dall’articolo 2 paragrafo 2, dall’articolo 6 par
 dall’articolo 14 paragrafo 3, dall’articolo 21 paragrafo 2, dall’articolo 25 paragrafo 3
 e dall’articolo 32 paragrafo 2. Nessun’altra riserva è ammessa.
 2. Lo Stato che abbia formulato una riserva a norma del paragrafo precedente può
-ritirarla del tutto o in parte inviando comunicazione al Segretario Generale del Consiglio d’Europa. Il ritiro ha effetto alla data di ricezione della comunicazione da
-parte del Segretario Generale.
+ritirarla del tutto o in parte inviando comunicazione al Segretario Generale del Consiglio d’Europa. Il ritiro ha effetto alla data di ricezione della comunicazione da parte del Segretario Generale.
 3. La Parte contraente che abbia formulato una riserva a proposito di una disposizione della presente Convenzione non può richiedere l’applicazione di tale disposizione a un’altra Parte; essa può tuttavia, se la riserva è parziale o condizionata, chiedere l’applicazione della disposizione nei limiti in cui essa stessa l’abbia accettata.
 
 16
@@ -987,13 +970,12 @@ di tre mesi dopo la data di ricezione della comunicazione da parte del Segretari
 Generale.
 3. La presente Convenzione, in ogni caso, permane in vigore per quanto riguarda
 l’esecuzione, ai sensi dell’articolo 14, delle confische delle quali sia stata fatta
-richiesta in conformità alle disposizioni della presente Convenzione, prima della
-data alla quale la denuncia ha effetto.
+richiesta in conformità alle disposizioni della presente Convenzione, prima della data
+alla quale la denuncia ha effetto.
 
 17
 
 0.311.53
-
 Art. 44
 
 Repressione di taluni reati
@@ -1038,24 +1020,30 @@ Stato non membro che abbia partecipato all’elaborazione della presente Convenz
 
 Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
 
-Campo di applicazione della Convenzione il 20 novembre 20024
+Campo d'applicazione il 30 novembre 20054
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Firmato senza riserva
+di ratificazione (F)
 
 Albania*
 Andorra*
+Armenia*
 Australia*
 Austria*
+Azerbaigian*
 Belgio*
+Bosnia e Erzegovina*
 Bulgaria*
 Cipro*
 Croazia*
-Danimarca*
+Danimarca* a
 Estonia*
 Finlandia*
 Francia*
+Georgia*
 Germania*
 Grecia*
 Irlanda*
@@ -1079,15 +1067,15 @@ Regno Unito*
 Guernesey*
 Isola di Man*
 Repubblica Ceca*
-Romania*
-Russia*
-San Marino*
 
 31 ottobre
 28 luglio
+24 novembre
 31 luglio
 7 luglio
+4 luglio
 28 gennaio
+30 marzo
 2 giugno
 15 novembre
 11 ottobre
@@ -1095,6 +1083,7 @@ San Marino*
 10 maggio
 9 marzo
 8 ottobre
+13 maggio
 16 settembre
 22 giugno
 28 novembre
@@ -1118,9 +1107,6 @@ San Marino*
 24 settembre
 19 gennaio
 19 novembre
-6 agosto
-2 agosto
-12 ottobre
 
 4
 
@@ -1128,9 +1114,12 @@ Entrata in vigore
 
 2001
 1999
+2003
 1997
 1997
+2003
 1998
+2004 F
 1993
 1996
 1997
@@ -1138,6 +1127,7 @@ Entrata in vigore
 2000
 1994
 1996
+2004
 1998
 1999
 1996
@@ -1161,92 +1151,69 @@ Entrata in vigore
 2002
 1995
 1996
-2002
-2001
-2000
 
-1° febbraio
-1° novembre
-1° novembre
-1° novembre
+1° febbraio 2002
+1° novembre 1999
+1° marzo
+2004
+1° novembre 1997
+1° novembre 1997
+1° novembre 2003
 1° maggio
-1° ottobre
-1° marzo
-1° febbraio
-1° marzo
-1° settembre
+1998
 1° luglio
-1° febbraio
-1° gennaio
+2004
 1° ottobre
+1993
 1° marzo
-1° febbraio
-1° maggio
-1° aprile
+1997
+1° febbraio 1998
 1° marzo
+1997
+1° settembre 2000
+1° luglio
+1994
+1° febbraio 1997
+1° settembre 2004
+1° gennaio 1999
 1° ottobre
-1° gennaio
-1° settembre
+1999
 1° marzo
-1° settembre
-1° settembre
-1° marzo
-1° settembre
-1° agosto
-1° agosto
-1° aprile
-1° febbraio
-1° settembre
-1° gennaio
+1997
+1° febbraio 1998
 1° maggio
+1994
+1° aprile
+1999
 1° marzo
-1° dicembre
-1° dicembre
-1° febbraio
+2001
+1° ottobre
+1995
+1° gennaio 2002
+1° settembre 2000
+1° marzo
+2000
+1° settembre 2002
+1° settembre 2002
+1° marzo
+1995
+1° settembre 1993
+1° agosto
+1999
+1° agosto
+1999
+1° aprile
+2001
+1° febbraio 1999
+1° settembre 1993
+1° gennaio 2003
+1° maggio
+1995
+1° marzo
+1997
 
-2002
-1999
-1997
-1997
-1998
-1993
-1997
-1998
-1997
-2000
-1994
-1997
-1999
-1999
-1997
-1998
-1994
-1999
-2001
-1995
-2002
-2000
-2000
-2002
-2002
-1995
-1993
-1999
-1999
-2001
-1999
-1993
-2003
-1995
-1997
-2002
-2001
-2001
-
-Il campo d’applicazione e le riserve e dichiarazioni delle convenzioni di cui il Consiglio
-d’Europa è depositario sono a disposizione sulla seguente pagina internet, costantemente
-attualizzata: http://conventions.coe.int/treaty/FR/cadreprincipal.htm (v. convenzione
-n° 141).
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet
+del DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 19
 
@@ -1258,1712 +1225,104 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Firmato senza riserva
+di ratificazione (F)
 
+Romania*
+Russia*
+San Marino*
+Serbia e Montenegro*
 Slovacchia*
 Slovenia*
 Spagna*
 Svezia*
 Svizzera*
+Turchia*
 Ucraina*
 Ungheria*
 
+6 agosto
+2 agosto
+12 ottobre
+9 ottobre
 7 maggio
 23 aprile
 6 agosto
 15 luglio
 11 maggio
+6 ottobre
 26 gennaio
 2 marzo
 
 *
 
+a
+
 Entrata in vigore
 
+2002
+2001
+2000
+2003
 2001
 1998
 1998
 1996
 1993
+2004
 1998
 2000
 
-1° settembre
+1° dicembre 2002
+1° dicembre 2001
+1° febbraio 2001
+1° febbraio 2004
+1° settembre 2001
 1° agosto
-1° dicembre
-1° novembre
-1° settembre
+1998
+1° dicembre 1998
+1° novembre 1996
+1° settembre 1993
+1° febbraio 2005
 1° maggio
+1998
 1° luglio
-
-2001
-1998
-1998
-1996
-1993
-1998
 2000
 
-Con le riserve e dichiarazioni qui appresso.
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
+nella RU. I testi francese e inglese si possono consultare sul Sito Internet del Consiglio
+d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
+La Conv. non si applica alle Isole Feroe e alla Groenlandia.
 
 Riserve e dichiarazioni
-Albania
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 della Convenzione l’Albania designa come autorità
-centrale il Dipartimento per il coordinamento della lotta contro il riciclaggio di
-denaro.
-L’indirizzo del Dipartimento è il seguente:
-Ministère des Finances d’Albanie
-Rruga «Deshmoret e Kombit»
-Tirana – Albanie
-téléphone: + 355 42 486 40
-fax:
-+ 355 42 486 40
-e-mail:
-info@minfin.gov.al
-Andorra
-Riserva all’articolo 2
-Conformemente all’articolo 2 paragrafo 2 lo Stato di Andorra precisa che il paragrafo 1 dell’articolo 2 si applica unicamente ai reati penali o alle categorie di tali
-reati specificati nella legislazione interna andorriana in materia di riciclaggio di
-denaro o di proventi di reato.
+Svizzera5
 Riserva all’articolo 6
-Conformemente all’articolo 6 paragrafo 4 lo Stato di Andorra precisa che il paragrafo 1 dell’articolo 6 si applica unicamente ai reati principali o categorie di tali
-reati principali specificati nella legislazione interna andorriana in materia di riciclaggio di denaro o di proventi di reato.
+L’articolo 6 paragrafo 1 della Convenzione si applica soltanto se il reato principale è
+qualificato come crimine secondo il diritto svizzero (art. 9 cpv. 1 del CP svizzero6 in
+connessione con le fattispecie penali del Codice penale e del diritto penale accessorio).
+Riserva all’articolo 21
+La notificazione di documenti giudiziari a persone in Svizzera deve essere effettuata
+per il tramite delle autorità svizzere competenti (Ufficio federale di giustizia7).
+
+5
+6
+7
 
 20
 
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-Riserva all’articolo 14
-Conformente all’articolo 14 paragrafo 3 lo Stato di Andorra dichiara che il paragrafo 2 del presente articolo si applica soltanto subordinatamente ai principi costituzionali e ai concetti fondamentali del sistema giuridico andorriano.
-Riserva all’articolo 21
-Conformemente all’articolo 21 paragrafo 2 lo Stato di Andorra precisa che la notificazione di documenti giudiziari deve essere trasmessa direttamente attraverso
-l’autorità centrale vale a dire l’amministrazione di giustizia o il presidente della
-«Batllia».
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 la dichiarazione trasmessa allo Stato di
-Andorra deve essere redatta o tradotta in catalano, spagnolo, francese o inglese.
-Riserva all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 le informazioni o le prove fornite dallo
-Stato andorriano in virtù del presente capitolo non possono, senza suo preventivo
-consenso, essere usate o trasmesse dalle autorità della Parte richiedente per fini di
-indagini o procedure diverse da quelle specificate nella richiesta.
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 paragrafo 2 l’autorità centrale è:
-L’administration de justice ou le Président de la «Batllia»
-Edifici de les Columnes
-Avinguda Tarragona
-Andorra la Vella
-Principat d’Andorra
-téléphone: + 861 661
-fax:
-+ 867 661
-Dichiarazione
-Il sistema giuridico andorriano contempla quasi tutte le misure elencate nella
-Convenzione di Strasburgo per cui l’adesione alla medesima richiede solo lievi
-adeguamenti del proprio sistema giuridico che saranno presi in considerazione nei
-prossimi sviluppi legislativi. Dal profilo del rispetto dei diritti e degli obblighi che
-implica l’adesione alla Convenzione, senza pertanto rinunciare alle caratteristiche
-specifiche della legislazione interna, in particolare per quanto concerne la tutela
-delle libertà individuali e dei diritti di terzi in buona fede nonché la preservazione
-della sovranità nazionale e dell’interesse generale, lo Stato di Andorra si impegna ad
-assumere gli obblighi derivanti dalla Convenzione di Strasburgo nella lotta contro il
-riciclaggio di denaro e i proventi di reato e a collaborare attraverso le proprie autorità giudiziarie con gli altri Stati che aderiscono alla Convenzione.
-
-21
-
-0.311.53
-
-Repressione di taluni reati
-
-Australia
-Riserva all’articolo 21
-Conformemente all’articolo 21 paragrafo 2 l’Australia dichiara che i documenti
-giudiziari devono essere notificati unicamente attraverso la propria autorità centrale.
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 l’Australia dichiara di riservarsi la
-facoltà di esigere che le richieste e gli allegati siano accompagnati da una traduzione
-in inglese.
-Riserva all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 l’Australia dichiara che le informazioni o
-gli elementi di prova da essa forniti a norma del capitolo III della Convenzione non
-possono, senza il proprio consenso, essere usati o trasmessi dalle autorità della Parte
-richiedente per fini di indagini o procedure diverse da quelle specificate nella richiesta.
-Dichiarazione – articolo 23
-In conformità dell’articolo 23 paragrafo 2 il Governo australiano dichiara che l’autorità centrale designata in applicazione dell’articolo 23 paragrafo 1 è la seguente:
-Mutual Assistance Unit
-International Branch
-Criminal Law Division
-Attorney-General’s Department
-Robert Garran Offices
-National Circuit
-Barton Act 2600 – Australia
-Austria
-Riserva all’articolo 6
-In conformità dell’articolo 6 paragrafo 4 la Repubblica d’Austria dichiara che
-il paragrafo 1 del presente articolo si applica soltanto ai reati principali («Verbrechen») in virtù della legislazione penale austriaca (par. 17 del Codice penale austriaco).
-Riserva all’articolo 21
-Le modalità di notificazione dei documenti giudiziari, previste nell’articolo 21
-paragrafo 2, sono applicate in Austria soltanto se contemplate da altri trattati bilaterali o multilaterali.
-Dichiarazione – articolo 23
-L’autorità centrale ai sensi dell’articolo 23 è la seguente:
-Bundesministerium für Justiz
-Museumsstrasse 7
-1070 Wien
-22
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-Belgio
-Dichiarazione – articolo 23
-In virtù dell’articolo 23 paragrafo 1 il Belgio dichiara che l’autorità centrale
-designata è il
-Ministère de la Justice
-Administration de la légalisation pénale et des droits de l’homme
-Service des cas individuels en matière de coopération judiciaire internationale
-115 Bd de Waterloo
-B-1000 Bruxelles
-Bulgaria
-Riserva all’articolo 14
-Conformemente all’articolo 14 paragrafo 3 la Repubblica di Bulgaria dichiara che le
-disposizioni del paragrafo 2 del presente articolo si applicano soltanto subordinatamente ai principi costituzionali e ai concetti fondamentali del proprio sistema giuridico.
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 della Convenzione la Repubblica di
-Bulgaria dichiara di esigere, in ogni caso particolare, che le richieste e gli allegati a
-essa trasmessi in virtù del paragrafo 1 del presente articolo, siano accompagnati da
-una traduzione in lingua bulgara o in una delle lingue ufficiali del Consiglio
-d’Europa o in quella di tali lingue che indicherà.
-Riserva all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 della Convenzione la Repubblica di
-Bulgaria dichiara che le informazioni o gli elementi di prova da essa forniti in virtù
-del capitolo III della Convenzione non possono, senza il proprio consenso, essere
-utilizzati o trasmessi dalle autorità della Parte richiedente per fini di indagini o
-procedure diverse da quelle specificate nella richiesta.
-Dichiarazione – articolo 15
-Per quanto concerne l’applicazione dell’articolo 15 della Convenzione la Repubblica di Bulgaria dichiara di auspicare la conclusione di accordi di reciprocità che
-prevedano la restituzione dei valori patrimoniali sui quali può rivendicare diritti e
-che sono stati confiscati da una Parte.
-
-23
-
-0.311.53
-
-Repressione di taluni reati
-
-Cipro
-Riserva all’articolo 25
-Confisca
-Conformemente all’articolo 2 paragrafo 2 della Convenzione la Repubblica di Cipro
-dichiara che il paragrafo 1 di questo articolo si applica ai reati principali passibili di
-una pena di oltre un anno di detenzione.
-Riserva all’articolo 66
-Reati di riciclaggio
-Conformemente all’articolo 6 paragrafo 4 della Convenzione la Repubblica di Cipro
-dichiara che il paragrafo 1 di questo articolo si applica ai reati principali specificati
-nella propria legislazione interna pertinente, vale a dire i reati passibili di una pena
-di oltre un anno di detenzione.
-Riserva all’articolo 14
-Conformemente all’articolo 14 paragrafo 3 il paragrafo 2 del presente articolo si
-applica soltanto subordinatamente ai principi costituzionali e ai concetti fondamentali del proprio sistema giuridico.
-Riserva all’articolo 21
-Conformemente al paragrafo 2 dell’articolo 21 i documenti giudiziari devono essere
-trasmessi soltanto per il tramite dell’autorità centrale cipriota, vale a dire il Ministero della Giustizia e dell’Ordine Pubblico.
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 la Repubblica di Cipro si riserva la
-facoltà di esigere che le richieste e gli allegati siano accompagnati da una traduzione
-in lingua inglese che è una delle lingue ufficiali del Consiglio d’Europa.
-Riserva all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 le informazioni o gli elementi di prova
-trasmessi dalla Repubblica di Cipro in virtù della Convenzione non possono, senza
-il proprio consenso, essere usati o trasmessi dalle autorità della Parte richiedente per
-fini di indagini o procedure diverse da quelle specificate nella richiesta.
-
-5
-
-6
-
-24
-
-La riserva qui di seguito, formulata il 15.11.1996 all’atto del deposito dello strumento di
-ratifica:
-«Conformemente al par. 2 dell’art. 2, il par. 1 di detto articolo si applica soltanto ai reati
-specificati nella propria legislazione interna pertinente.»
-è stata emendata/ritirata parzialmente con effetto a decorrere dal 7.11.2001.
-La riserva qui di seguito, formulata il 15.11.1996, all’atto del deposito dello strumento di
-ratifica:
-«Conformemente al par. 4 dell’art. 6, il par. 1 del detto articolo si applica soltanto ai reati
-principali specificati nella propria legislazione interna pertinente.»
-è stata emendata/ritirata parzialmente con effetto a decorrere dal 7.11.2001.
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-Dichiarazione – articolo 23
-Conformemente al paragrafo 2 dell’articolo 23 l’autorità designata in applicazione
-del paragrafo 1 di questo articolo è il:
-Ministère de la Justice et de l’Ordre Public
-Nicosie - Chypre
-Croazia
-Dichiarazione – articolo 23
-la Repubblica di Croazia dichiara che l’autorità centrale designata in applicazione
-dell’articolo 23 paragrafo 1 della Convenzione è il
-Ministère de l’Intérieur de la République de Croatie
-Ulica grada Vukovara 33
-10000 Zagreb
-Danimarca
-Riserva all’articolo 67
-Riserva all’articolo 21
-Per quanto concerne l’articolo 21 paragrafo 2 la Danimarca si riserva il diritto di
-applicare le disposizioni della Convenzione europea di assistenza giudiziaria in
-materia penale.
-Riserva all’articolo 25
-Per quanto concerne l’articolo 25 paragrafo 3 le richieste e gli allegati provenienti
-da Paesi diversi da Germania, Austria, Francia, Irlanda, Norvegia, Regno Unito e
-Svezia devono essere accompagnati da una traduzione in lingua danese o in una
-delle lingue ufficiali del Consiglio d’Europa; per quanto concerne i documenti
-voluminosi, la Danimarca si riserva il diritto di esigere, secondo i casi, una traduzione in danese o di far tradurre detti documenti addossandone le spese alla Parte
-richiedente.
-
-7
-
-La riserva qui di seguito, formulata il 19.11.1996 all’atto del deposito dello strumento di
-ratifica:
-«L’art. 6 par. 1 si applica soltanto ai reati qualificati che, ai sensi del diritto danese,
-possono dar luogo in ogni momento a ricettazione non da ultimo la ricettazione di
-stupefacenti ai sensi dell’art. 191 A della legge penale tra cui la ricettazione in relazione
-con il furto, possesso illegale di oggetti trovati, sottrazione di denaro, truffa, frode
-informatica, abuso di fiducia, ricatto, appropriazione indebita, furto qualificato e
-importazione fraudolenta qualificata ai sensi dell’art. 284 della legge penale.»
-è stata ritirata con effetto a decorrere dal 6.7.2001.
-
-25
-
-0.311.53
-
-Repressione di taluni reati
-
-Dichiarazione – articolo 23
-Il Governo della Danimarca ha designato il
-Ministère de la Justice
-Slotsholmsgade 10
-1216 Copenhague K - Danemark
-come autorità competente in virtù dell’articolo 23 della Convenzione.
-Dichiarazione – articolo 38
-Sino a nuovo avviso, la Convenzione non si applica alle Isole Féroé e Groenland.
-Estonia
-Riserva all’articolo 21
-Conformemente all’articolo 21 paragrafo 2 della Convenzione i documenti giudiziari devono essere notificati dal Ministero di Giustizia.
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 le richieste e gli allegati trasmessi alla
-Repubblica d’Estonia devono essere accompagnati da una traduzione in lingua
-inglese.
-Dichiarazione – articolo 23
-Conformemente all’articolo23 paragrafo 1 l’autorità centrale è il:
-Ministère de la Justice
-Tönismägi Street, 5a
-EE-15191 Tallinn
-Finlandia
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 le richieste e gli allegati devono essere
-redatti in finlandese, svedese, danese, norvegese o inglese, francese o tedesco o essere accompagnati da una traduzione in una di queste lingue.
-Dichiarazione – articolo 23
-Autorità centrale:
-Ministry of Justice
-Eteläesplanadi 10
-P.O. Box 1
-SF-00131 Helsinki - Finland
-téléphone: (19) 358-0-18251
-fax
-(19) 358-0-1825224
-Liaison Officer
-Senior Ministerial Secretary
-Hannu Taimisto
-
-26
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-Francia
-Dichiarazione – articolo 23
-Conformemente alle disposizioni dell’articolo 23 paragrafo 2 della Convenzione
-l’autorità centrale designata dalla Repubblica francese in applicazione dell’articolo
-23 paragrafo 1 è la seguente:
-Ministère de la Justice
-Direction des affaires criminelles et des grâces
-Bureau de l’entraide répressive internationale
-13 Place Vendôme
-75042 PARIS Cedex 01
-Dichiarazione – articolo 38
-Conformemente all’articolo 38 della Convenzione il Governo della Repubblica
-francese dichiara che la Convenzione si applica all’insieme del territorio della
-Repubblica con riserva, per quanto concerne i territori d’Oltremare, dell’entrata in
-vigore nei confronti di questi territori del nuovo codice penale che sarà oggetto di
-una notificazione trasmessa al Segretario Generale del Consiglio d’Europa.
-Germania
-Riserva all’articolo 6
-L’articolo 6 paragrafo 1 si applica unicamente ai reati principali o alle categorie di
-reati principali seguenti:
-1.
-
-i delitti (art. 12 par. 1 del Codice penale tedesco – StGB), vale a dire atti
-illeciti passibili di una pena privativa della libertà di almeno un anno;
-
-2.
-
-i delitti di corruttibilità (art. 332 par. 1 in connessione con il par. 3 StGB) e
-di corruzione (art. 334 StGB);
-
-3.
-
-i delitti ai sensi dell’articolo 29 paragrafo 1 primo periodo punto 1 della
-legge sugli stupefacenti (Betäubungsmittelgesetz) o ai sensi dell’articolo 29
-paragrafo 1 punto 1 della legge sul controllo dei prodotti di base (Grundstoffüberwachungsgesetz);
-
-4.
-
-i delitti di contrabbando professionale violento e commessi da associazioni
-a delinquere (art. 373 del codice fiscale tedesco – Abgabenordnung) o ricettazione professionale di merci non dichiarate alle imposte (art. 374 del codice fiscale), parimenti in connessione con l’articolo 12 paragrafo 1 della
-legge sull’organizzazione comune dei mercati (Gesetz zur Durchführung der
-Gemeinsamen Marktorganisationen);
-
-5.
-
-i delitti commessi a titolo professionale o da un membro di un’associazione
-a delinquere finalizzata a commettere in modo continuativo uno degli atti
-enumerati qui di seguito: tratta degli esseri umani (art. 180 b) StGB), prossenetismo (art. 181 a) StGB), furto (art. 242 StGB), appropriazione indebita
-(art. 246 StGB), ricatto (art. 253 StGB), ricettazione (art. 259 StGB), frode
-(art. 263 StGB), frode informatica (art. 263a StGB), frode alle sovvenzioni
-(art. 264 StGB), abuso di fiducia (art. 266 StGB), falso in scrittura (art. 267
-
-27
-
-0.311.53
-
-Repressione di taluni reati
-
-StGB), falsificazione di dati per l’accertamento della prova (art. 269 StGB),
-organizzazione illecita del gioco d’azzardo (art. 284 StGB), trattamento illecito dei rifiuti pericolosi (art. 326, par. 1, 2 e 4 StGB), trattamento illecito di
-materie radioattive e altre sostanze e merci pericolose (art. 328, par. 1, 2 e 4
-StGB), deposito illegale di domande d’asilo (art. 84 della legge sulla procedura d’asilo – AsylVfG), passaggio di clandestini (art. 92 a) della legge sugli
-stranieri – AuslG);
-6.
-
-I delitti (Vergehen) commessi da un membro di un’associazione criminale
-(art. 129 StGB). (I delitti sono atti illeciti passibili di una pena privativa
-della libertà di meno di un anno o di una multa, art. 12 par. 2 StGB).
-
-Riserva all’articolo 25
-Le richieste e gli allegati che non sono redatti in lingua tedesca devono essere
-accompagnati da una traduzione in lingua tedesca o in una delle lingue ufficiali del
-Consiglio d’Europa.
-Dichiarazione – articolo 23
-L’Ufficio federale di polizia criminale – (Bundeskriminalamt) – è designato come
-autorità centrale incaricata a trasmettere le richieste alle autorità competenti per
-l’esecuzione.
-Grecia
-Riserva agli articoli 2 e 6
-L’articolo 2 paragrafo 1 e l’articolo 6 paragrafo 1 della Convenzione si applicano
-soltanto ai seguenti reati:
-1.
-
-28
-
-Reati previsti dalla legge sulla lotta contro il traffico degli stupefacenti:
-1.a) L’importazione, esportazione o transito attraverso il Paese di stupefacenti.
-1.b) La vendita, l’acquisto, l’offerta, la messa a disposizione o distribuzione
-a terzi con tutti i mezzi, l’immagazzinamento o il deposito di stupefacenti, o la partecipazione alla commissione di uno di queste operazioni
-in veste di intermediario.
-1.c) L’introduzione di stupefacenti o manovre atte ad agevolare la loro
-introduzione negli accampamenti, nelle celle di polizia riservate ad ogni
-categoria di detenuti minorenni o nei locali di lavoro collettivo, alloggi
-collettivi, stabilimenti ospedalieri, infermerie.
-1.d) I raggiri volti a mescolare con ogni mezzo gli stupefacenti alle derrate
-alimentari, alle bibite, o ad altri articoli suscettibili di essere consumati
-dall’organismo umano.
-1.e) La preparazione di prodotti derivanti dagli stupefacenti o da qualsiasi
-sostanza soporifera, importazione illecita, fornitura, produzione, preparazione, vendita, messa a disposizione, trasporto, possesso o distribuzione di sostanze precursori oppure di apparecchi o utensili, che
-verranno utilizzati per la produzione, la coltura o la preparazione illecita degli stupefacenti, o comunque a fini diversi da quelli che hanno
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-giustificato in un primo momento l’importazione, l’esportazione, il
-trasporto o la trasformazione di questi precursori.
-1.f) La coltura o il raccolto di piante della varietà della canapa, del papavero
-soporifero, di ogni specie di pianta della varietà del legno del Brasile, e
-ogni altra pianta da cui si estraggono sostanze narcotiche.
-1.g) Il possesso o il trasporto di stupefacenti in qualsiasi modo e con
-qualsiasi mezzo sia lungo il territorio del Paese, sia navigando lungo la
-costa, sia attraverso il mare territoriale o lo spazio aereo ellenico.
-1.h) La spedizione o ricezione, a cui l’autore procede sistematicamente, di
-pacchi, campioni senza valore commerciale o lettere contenenti ogni
-sorta di droga, oppure delega a terzi di effettuare simili spedizioni o
-ricezioni.
-1.i) La messa a disposizione di terzi di ogni genere di locali per il consumo
-della droga o l’indicazione di un negozio dove si fa uso abituale di
-droga, oppure far parte del personale di un simile negozio pur conoscendone l’attività.
-1.j) La collaborzione, con ogni mezzo, alla diffusione dell’uso degli stupefacenti.
-1.k) La contraffazione o la vendita di preparati sofisticati del monopolio
-degli stupefacenti.
-1.l) La riproduzione di ricette mediche, la falsificazione o uso di una ricetta
-per la fornitura e il traffico di narcotici.
-1.m) L’organizzazione, finanziamento, orientamento o sorveglianza della
-commissione di uno di questi atti o il fatto di impartire istruzioni e
-relativi mandati.
-1.n) L’agevolazione o dissimulazione della commissione di altri delitti nella
-commissione dei delitti sopra elencati.
-1.o) La commissione dei delitti sopra elencati ad opera di una persona che,
-nel quadro delle sue funzioni si occupa di stupefacenti e, segnatamente,
-ne ha la custodia o deve promuovere un’azione penale contro coloro
-che hanno commesso tali delitti, o qualora il delitto sia legato alla sua
-funzione.
-1.p) Il fatto di introdurre gli stupefacenti o di agevolarne la loro introduzione o traffico negli ambienti scolastici di qualsiasi grado e negli istituti
-didattici, o in altre unità di insegnamento, formazione o apprendistato,
-salvo se la loro introduzione abbia avuto luogo ai fini dell’attuazione di
-un programma specifico di formazione o di ricerca.
-1.q) Il fatto di introdurre droghe, di agevolarne la loro introduzione o traffico nei locali sportivi, campeggi, orfanotrofi, istituti o locali destinati ai
-servizi sociali o al soggiorno delle forze armate, o nei locali dove si
-riuniscono allievi e studenti a fini educativi o sportivi o per esercitarvi
-un’attività sociale.
-1.r) La vendita, la messa a disposizione, la distribuzione di stupefacenti a
-terzi, in qualsiasi modo, nei locali direttamente attigui ai locali sopra
-citati o attività di intermediario nella commissione di uno di questi atti.
-29
-
-0.311.53
-
-Repressione di taluni reati
-
-1.s) Il rilascio, da parte di un medico, di una ricetta ai fini della fornitura di
-stupefacenti pur sapendo che non sussiste alcun indizio medico, effettivo e preciso, o fornitura da parte del medico curante di medicamenti
-contenenti stupefacenti sotto qualsiasi forma, pur sapendo che saranno
-utilizzati per la preparazione di droghe.
-1.t) La fornitura di stupefacenti senza la ricetta medica prevista dalla legge
-o mediante ricetta non conforme, o oltre la quantità prescritta sulla
-ricetta da parte di un farmacista e in maniera generale, da parte di un
-rappresentante di medicinali, del direttore o dell’assistente di una
-farmacia o di un’altra persona che si trova nella farmacia.
-1.u) La fornitura di sostanze finalizzate alla sostituzione della sindrome
-della dipendenza.
-1.v) La recidiva o il fatto di commettere professionalmente o sistematicamente i delitti elencati, l’istigazione all’uso delle droghe tra i minori,
-l’uso delle armi da fuoco nella commissione dei delitti menzionati o ai
-fini della fuga.
-1.x) Il fatto di incitare o invitare una terza persona a fare uso illecito di
-stupefacenti o pubblicizzarli, dare informazioni relative alla loro fabbricazione o distribuzione, oppure contribuire alla commissione dei delitti
-sopra elencati.
-2.
-
-Reati contemplati dal paragrafo 1 dell’articolo 15 della Legge no 2168/93,
-sulle «armi, munizioni…ecc.»: importazione, possesso, fabbricazione, trasformazione, montaggio, commercio, distribuzione, fornitura o trasporto di
-fucili da guerra, mitragliatrici automatiche, pistole, altro materiale bellico, ai
-fini della loro messa a disposizione di terzi per commettere un delitto, o ai
-fini del rifornimento illecito di gruppi, organizzazioni, associazioni o gruppi
-di persone nonché ricezione, dissimulazione, accettazione, in qualsiasi
-modo, degli oggetti citati per analoghi fini.
-
-3.
-
-Brigantaggio.
-
-4.
-
-Ricatto.
-
-5.
-
-Rapimento.
-
-6.
-
-Il furto di oggetti dal valore particolarmente elevato o furto qualificato.
-
-7.
-
-L’appropriazione indebita di un oggetto di grande valore, o l’appropriazione
-indebita che da luogo ad abuso di fiducia.
-
-8.
-
-La truffa, qualora causi un pregiudizio notevolmente importante o qualora il
-colpevole faccia uso di manovre fraudolente per professione o per abitudine,
-o se le circostanze in cui è stato commesso l’atto evidenziano il carattere
-particolarmente pericoloso dell’autore.
-
-9.
-
-Il traffico illecito di oggetti d’antiquariato.
-
-10. Il furto di un carico dal valore molto elevato.
-11. Il fatto di agire da da intermediario previa controparte ai fini del prelievo di
-tessuti o di organi o l’acquisizione, ai fini della rivendita, di tessuti o organi.
-
-30
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-12. Crimini e delitti a carattere economico nei confronti dello Stato o di persone
-giuridiche del settore pubblico in senso ampio.
-13. Il contrabbando qualificato.
-14. Le infrazioni alle leggi sulle radiazioni ionizzanti.
-15. Il prossenetismo.
-16. Le infrazioni alle leggi sul gioco d’azzardo o altre.
-17. La corruzione.
-18. L’usura.
-19. La migrazione clandestina.
-20. Il contrabbando di materiale nucleare.
-21. La corruzione di un funzionario pubblico cittadino straniero (ratifica della
-Convenzione dell’OCSE relativa alla lotta contro la corruzione di funzionari
-esteri nel quadro di transazioni di imprese internazionali8).
-22. a)
-b)
-c)
-
-La corruzione passiva e attiva di funzionari.
-Le manovre fraudolente che pregiudicano gli interessi economici della
-Comunità Europea.
-La fabbricazione e il rilascio di false dichiarazioni o documenti (ratifica/applicazione della Convenzione relativa alla tutela degli interessi
-finanziari delle Comunità Europee9 e Protocolli annessi).
-
-Il Governo ellenico si riserva il diritto di aggiungere altre categorie di attività delittuose.
-Riserva all’articolo 14
-Per quanto concerne l’articolo 14 paragrafo 3 il Governo Ellenico esegue l’ordine di
-confisca notificato dalla Parte richiedente alla condizione che non sia in contrasto
-con la Costituzione e con i principi fondamentali del sistema giuridico greco.
-Riserva all’articolo 25
-Le richieste e gli allegati devono essere trasmessi dallo Stato richiedente in lingua
-greca o tradotti in lingua inglese o francese.
-Riserva all’articolo 32
-Le informazioni o gli elementi di prova trasmessi dalla Repubblica Ellenica a norma
-del capitolo III della Convenzione non possono, senza previo consenso, essere usate
-o trasmesse dalle autorità della Parte richiedente per fini di indagini o procedure
-diverse da quelle specificate nella richiesta.
-
-8
-9
-
-Convenzione sulla lotta alla corruzione di pubblici ufficiali stranieri nelle operazioni
-economiche internazionali, FF 1999 4784.
-Convenzione relativa alla tutela degli interessi finanziari delle Comunità Europee.
-
-31
-
-0.311.53
-
-Repressione di taluni reati
-
-Dichiarazione all’articolo 23
-Conformemente all’articolo 23 paragrafo 1 della Convenzione l’autorità centrale è il
-Ministro della Giustizia del Governo della Repubblica Ellenica.
-Dichiarazione – articolo 13
-Conformemente al paragrafo 1b dell’articolo 13 l’Autorità competente è il Procuratore della Repubblica del Dipartimento interessato dalla richiesta di confisca.
-Irlanda
-Riserva all’articolo 2
-Conformemente all’articolo 2 paragrafo 2 l’Irlanda dichiara che l’articolo 2 paragrafo 1 si applica soltanto ai reati in materia di traffico di stupefacenti come definiti
-nella propria legislazione interna e ai reati suscettibili di essere rinviati a giudizio
-secondo la procedura detta «indictment».
-Riserva all’articolo 14
-Conformemente all’articolo 14 paragrafo 3 l’Irlanda dichiara che l’articolo 14 paragrafo 2 si applica con riserva dei principi costituzionali e concetti fondamentali del
-proprio sistema giuridico.
-Riserva all’articolo 21
-Conformemente all’articolo 21 paragrafo 2 l’Irlanda dichiara che i documenti giudiziari devono essere notificati per il tramite delle proprie autorità centrali.
-Riserva all’artiocolo 25
-Conformemente all’articolo 25 paragrafo 3 l’Irlanda dichiara di riservarsi la facoltà
-di esigere che le domande e gli allegati siano accompagnati da una traduzione in
-irlandese o in inglese.
-Dichiarazione – articolo 23
-L’Irlanda dichiara che l’autorità centrale designata in applicazione dell’articolo 23
-paragrafo 1 è il
-Department of Justice
-72-76 St. Stephen’s Green
-Dublin 2
-
-(Ministère de la Justice)
-
-Islanda
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 paragrafo 1 della Convenzione l’autorità competente
-in Islanda è il
-Ministère de la Justice
-Arnarhváli
-150 Reykjavík
-
-32
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-Italia
-Riserva all’articolo 6
-Conformemente all’articolo 6 paragrafo 4 della Convenzione la Repubblica italiana
-dichiara che il paragrafo 1 di questo articolo si applica soltanto ai reati principali
-(«predicate offences») qualificati come «delitti» secondo la legge italiana ad esclusione dei «delitti» non intenzionali.
-Riserva all’articolo 21
-Ai sensi dell’articolo 21 paragrafo 2 della Convenzione la Repubblica italiana
-dichiara che le procedure di cui ai capoversi a - b del detto paragrafo, relative alla
-trasmissione e alla notificazione di documenti giudiziari a persone interessate da
-misure provvisorie e da ordini di confisca che si trovano sul territorio italiano sono
-concesse solo qualora, nelle relazioni dell’Italia con l’altro Stato, siano previste
-dalle disposizioni della legge italiana o dagli accordi internazionali che disciplinano
-in generale l’assistenza giudiziaria reciproca in materia penale.
-Riserva all’articolo 25
-Ai sensi dell’articolo 25 paragrafo 3 della Convenzione la Repubblica italiana
-dichiara di riservarsi il diritto di esigere che le richieste e gli allegati siano accompagnati da una traduzione in lingua italiana o in una delle lingue ufficiali del Consiglio
-d’Europa.
-Riserva all’articolo 32
-Ai sensi dell’articolo 32 paragrafo 2 le informazioni o gli elementi di prova forniti
-dall’Italia a norma del presente capitolo non possono, senza previo consenso, essere
-usate o trasmesse dalle autorità della Parte richiedente per fini di indagini o procedure diverse da quelle specificate nella richiesta.
-Dichiarazione – articolo 23
-Ai sensi dell’articolo 23 paragrafo 2 della Convenzione la Repubblica italiana
-dichiara che l’autorità centrale designata in virtù del paragrafo 1 del presente
-articolo è il Ministro della Giustizia e che tutte le richieste possono essere trasmesse
-al
-Ministero di Grazia e Giustizia
-Direzione Generale degli Affari Penali
-Via Arenula 70
-00186 Roma
-Lettonia
-Riserva all’articolo 6
-In applicazione dell’articolo 6 paragrafo 4 della Convenzione la Repubblica di Lettonia dichiara che il paragrafo 1 dell’articolo 6 si applica soltanto ai reati principali
-specificati nella Legge della Repubblica lettone sul "riciclaggio dei proventi di
-reato" adottata il 18 dicembre 1997:
-
-33
-
-0.311.53
-
-Repressione di taluni reati
-
-1.
-
-distribuzione illegale di sostanze tossiche fortemente inebrianti, narcotici o
-psicotropi;
-
-2.
-
-banditismo;
-
-3.
-
-contrabbando;
-
-4.
-
-passaggio illegale di persone attraverso la frontiera;
-
-5.
-
-stampa o diffusione di banconote o valori contraffatti, o atti illegali concernenti valori o documenti monetari;
-
-6.
-
-presa di ostaggi, rapimento, rapimento di fanciulli;
-
-7.
-
-violazione dei diritti d’autore o dei diritti societari;
-
-8.
-
-atti criminali di notevole portata contro beni o qualora sono commessi da un
-gruppo organizzato;
-
-9.
-
-esercizio di un’attività senza un permesso speciale (licenza), fallimento fraudolento, frode nelle agevolazioni di credito;
-
-10. corruzione, accettazione di corruzione, mediazione in una corruzione;
-11. violazione delle norme sull’importazione, produzione o distribuzione di
-materiale pornografico;
-12. acquisto, detenzione, utilizzo, consegna o distruzione illegale di sostanze
-radioattive;
-13. produzione non autorizzata o vendita di oggetti speciali, armi da fuoco,
-munizioni o esplosivi;
-14. espianto illegale di organi o di tessuti di esseri umani viventi o deceduti.
-Riserva all’articolo 14
-In applicazione dell’articolo 14 paragrafo 3 della Convenzione la Repubblica di
-Lettonia dichiara che il paragrafo 2 del presente articolo si applica subordinatamente
-ai principi costituzionali e ai concetti fondamentali del sistema giuridico della Repubblica di Lettonia.
-Riserva all’articolo 21
-In applicazione dell’articolo 21 paragrafo 2 della Convenzione la Repubblica di
-Lettonia dichiara che le autorità competenti per la notificazione dei documenti
-giudiziari sono:
-–
-
-durante l’inchiesta preliminare:
-General Prosecutor’s office O
-Kalpaka blvd 6
-Riga, LV - 1801, Latvia
-téléphone: 371.7.320085
-fax:
-371.7.212231
-
-34
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-–
-
-0.311.53
-
-durante il processo:
-The Ministry of Justice
-Brivibas blvd 36
-Riga, LV - 1536, Latvia
-téléphones: 371.7.280437/282607
-fax:
-371.7.285575
-
-Riserva all’articolo 25
-In applicazione dell’articolo 25 paragrafo 3 della Convenzione la Repubblica della
-Lettonia dichiara che le richieste e gli allegati devono essere accompagnati da una
-traduzione in lingua lettone o inglese.
-Riserva all’articolo 32
-Ai sensi dell’articolo 32 paragrafo 2 la Repubblica di Lettonia dichiara che le informazioni e gli elementi di prova da essa forniti a norma del capitolo III della
-Convenzione non possono, senza suo preventivo consenso, essere usate o trasmesse
-dalle autorità della Parte richiedente per fini di indagini o procedure diverse da
-quelle specificate nella richiesta.
-Dichiarazione – articolo 23
-In applicazione dell’articolo 23 paragrafo 2 della Convenzione la Repubblica di
-Lettonia dichiara, in virtù del paragrafo 1 del presente articolo, che le autorità
-centrali della Repubblica di Lettonia sono:
-–
-
-durante le indagini preliminari sino al procedimento penale:
-The State Police
-Brivibas blvd 61
-Riga, LV - 1010, Latvia
-téléphone: 371.7.075300
-fax:
-371.7.376156
-
-–
-
-durante le indagini preliminari sino alla presentazione della causa davanti
-alla Corte:
-General Prosecutor’s office O
-Kalpaka blvd 6
-Riga, LV - 1801, Latvia
-téléphone: 371.7.320085
-fax:
-371.7.212231
-
-–
-
-durante il processo:
-The Ministry of Justice
-Brivibas blvd 36
-Riga, LV - 1536, Latvia
-téléphones: 371.7.280437/282607
-fax:
-371.7.285575
-
-35
-
-0.311.53
-
-Repressione di taluni reati
-
-Liechtenstein
-Riserva all’articolo 610
-Conformemente all’articolo 6 paragrafo 4 della Convenzione il Principato del
-Liechtenstein dichiara che il paragrafo 1 dell’articolo 6 si applica soltanto ai reati
-principali che sono qualificati come crimine secondo la legislazione del Liechtenstein (§ 17 del Codice penale del Liechtenstein), ai reati in conformità della Legge
-del Liechtenstein sui Narcotici o ai reati in conformità degli articoli 304–308 del
-Codice penale del Liechtenstein (reati di corruzione).
-Riserva all’articolo 14
-Conformemente all’articolo 14 paragrafo 3 della Convenzione il Principato del
-Liechtenstein dichiara che il paragrafo 2 del presente articolo si applica subordinatamente ai principi costituzionali e ai concetti fondamentali del sistema giuridico del
-Principato del Liechtenstein.
-Riserva all’articolo 21
-Conformemente all’articolo 21 paragrafo 2 il Principato del Liechtenstein dichiara
-che i documenti giudiziari trasmessi a persone domiciliate nel Principato del Liechtenstein saranno loro notificati per il tramite dell’autorità competente del Liechtenstein (Rechtsdienst der Regierung).
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 della Convenzione il Principato del
-Liechtenstein dichiara che le richieste e gli allegati che non sono redatti in lingua
-tedesca devono essere accompagnati da una traduzione in tedesco o in inglese.
-Riserva all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 il Principato Liechtenstein dichiara che
-le informazioni o gli elementi di prova forniti dal Principato del Liechtenstein in
-applicazione della Convenzione non possono, senza previo consenso dell’autorità
-centrale del Liechtenstein (Rechtsdienst der Regierung), essere utilizzati o trasmessi
-dalle autorità della Parte richiedente per fini di indagini o procedure diverse da
-quelle specificate nella richiesta.
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 paragrafo 1 della Convenzione l’autorità centrale del
-Principato del Liechtenstein è la seguente:
-
-10
-
-36
-
-La seguente riserva formulata al momento del deposito dello strumento di ratifica il
-9.11.2000:
-«Conformemente all’art. 6 par. 4 della Convenzione il Principato del Liechtenstein
-dichiara che il par. 1 dell’art. 6 si applica soltanto ai reati principali che sono qualificati
-come crimine secondo la legislazione del Liechtenstein (§ 17 del Codice penale del
-Liechtenstein).»
-è stata ritirata con effetto a decorrere dall’11.7.2001.
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-Ressort Justiz
-Regierungsgebäude
-FL-9490 Vaduz - Liechtenstein
-Lituania
-Riserva all’articolo 2
-Le disposizioni dell’articolo 2 paragrafo 2 si applicano soltanto ai reati commessi
-intenzionalmente e previsti all’articolo 6 paragrafo 1 della Convenzione.
-Riserva all’articolo 14
-L’articolo 14 paragrafo 2 si applica subordinatamente ai principi costituzionali della
-Repubblica di Lituania e ai concetti fondamentali del proprio sistema giuridico.
-Riserva all’articolo 21
-I documenti giudiziari devono essere trasmessi al Ministero della Giustizia della
-Repubblica di Lituania o all’Ufficio del Procuratore Generale della Repubblica di
-Lituania.
-Riserva all’articolo 25
-Le richieste e gli allegati trasmessi alla Repubblica di Lituania devono essere tradotti
-in inglese o in lituano.
-Riserva all’articolo 32
-Le informazioni o gli elementi di prova forniti dalla Repubblica di Lituania non
-possono, senza previo consenso delle proprie autorità, essere utilizzati o trasmessi
-dalle autorità della Parte richiedente per fini di indagini o procedure diverse da
-quelle specificate nella richiesta.
-Dichiarazione– articolo 23
-Il Ministero degli Affari esteri della Repubblica di Lituania informa che le autorità
-menzionate nella riserva all’articolo 21 della Convenzione formulata al momento
-della ratifica della Convenzione il 20 giugno 1995, assumono anche le funzioni in
-virtù dell’articolo 23 della Convenzione. Gli indirizzi delle autorità menzionate
-sono:
-Ministry of Justice
-Gedimino av. 30/1
-2600 Vilnius - Lithuania
-téléphones: (3702) 624.670/616.662
-fax:
-(3702) 625.940
-Prosecutor General’s Office
-A. Smetonos str.
-2709 Vilnius - Lithuania
-téléphones: (3702) 612.131
-fax:
-(3702) 611.826/618.563/224.734
-
-37
-
-0.311.53
-
-Repressione di taluni reati
-
-Lussemburgo
-Riserva agli articoli 2 e 6
-In virtù degli articoli 2 paragrafo 2 e 6 paragrafo 4 della Convenzione, gli articoli 2
-paragrafo 1 e 6 paragrafo 1 si applicano soltanto ai reati di cui al punto 1) articolo 8-1 della legge del 19 febbraio 1973 sulla vendita di sostanze medicamentose e
-sulla lotta contro la tossicomania nonché al punto 1) dell’articolo 506-1 del Codice
-penale.
-Riserva all’articolo 21
-Conformemente all’articolo 21 paragrafo 2 della Convenzione le procedure previste
-nei capoversi a - b di questo paragrafo, relative alla trasmissione e alla notificazione
-di documenti giudiziari alle persone interessate da misure provvisorie e da ordini di
-confisca che si trovano sul territorio del Lussemburgo sono concesse solo qualora,
-nelle relazioni del Lussemburgo con l’altro Stato, sono previste da un trattato di assistenza giudiziaria internazionale in materia penale.
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 della Convenzione le richieste e gli
-allegati devono essere redatti in francese o in tedesco o essere accompagnati da una
-traduzione in francese o in tedesco.
-Riserva all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 della Convenzione le informazioni o gli
-elementi di prova trasmessi dal Lussemburgo in applicazione del capitolo III della
-Convenzione non possono, senza previo consenso, essere utilizzati o trasmessi dalle
-autorità della Parte richiedente per fini di indagini o procedure diverse da quelle
-precisate nella richiesta.
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 paragrafo 2 della Convenzione il Procuratore generale dello Stato è designato come autorità centrale competente a trasmettere le
-richieste formulate ai sensi del capitolo III della Convenzione, a rispondere a quelle
-inviate al Lussemburgo in virtù del medesimo capitolo e a eseguirle o trasmetterle
-alle autorità competenti per l’esecuzione, in applicazione dell’articolo 23 paragrafo 1.
-Macedonia
-Dichiarazione – articolo 23
-In virtù dell’articolo 23 della Convenzione il Governo della Repubblica di Macedonia ha designato il Ministero della Giustizia della Repubblica di Macedonia come
-autorità centrale competente a trasmettere le richieste, a rispondervi e a eseguirle o
-trasmetterle alle autorità competenti per l’esecuzione.
-
-38
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-Malta
-Riserva all’articolo 2
-In virtù dell’articolo 2 paragrafo 2 Malta dichiara che il paragrafo 1 del presente
-articolo si applica soltanto ai reati previsti nell’articolo 6 come sancito dalla legislazione interna e qualificati come crimini secondo la legge maltese.
-Riserva all’articolo 6
-In virtù dell’articolo 6 paragrafo 4 Malta dichiara che il paragrafo 1 di questo articolo si applica soltanto ai reati principali stabiliti dalla propria legislazione interna.
-Riserva all’articolo 14
-In virtù dell’articolo 14 paragrafo 3 Malta dichiara che il paragrafo 2 del presente
-articolo si applica subordinatamente ai principi costituzionali e ai concetti fondamentali del proprio sistema giuridico.
-Riserva all’articolo 21
-In virtù dell’articolo 21 paragrafo 2 Malta dichiara che i documenti giudiziari
-devono essere notificati soltanto all’autorità centrale vale a dire all’Ufficio del Procuratore Generale.
-Riserva all’articolo 25
-In virtù dell’articolo 25 paragrafo 3 Malta dichiara di riservarsi la facoltà di esigere
-che le richieste e gli allegati siano accompagnati da una traduzione in lingua inglese.
-Riserve all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 Malta dichiara che le informazioni e gli
-elementi di prova da essa forniti a norma della presente Convenzione non possono,
-senza previo consenso, essere utilizzati o trasmessi dalle autorità della Parte richiedente per fini di indagini o procedure diverse da quelle specificate nella richiesta.
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 paragrafo 2 l’autorità centrale designata in applicazione del paragrafo 1 di questo articolo è:
-The Office of the Attorney General
-Attorney General’s Chambers
-The Palace
-Valletta - Malta
-Moldavia
-Dichiarazione
-La Repubblica di Moldavia dichiara che la Convenzione non si applica al territorio
-effettivamente controllato dagli organi della Repubblica autoproclamata moldavoniestrina fino al regolamento finale del conflitto in questa regione.
-
-39
-
-0.311.53
-
-Repressione di taluni reati
-
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 della Convenzione la Repubblica di Moldavia designa come autorità centrale competente a trasmettere le richieste, a rispondervi e a
-eseguirle:
-Bureau du Procureur Général
-Str. Mitropolit Banulescu-Bodoni, 26
-MD 2005, Chisinau - République de Moldova
-téléphone / fax: 22 86 35
-Monaco
-Riserva all’articolo 2
-Conformemente all’articolo 2 paragrafo 2 della Convenzione il Principato di Monaco dichiara che il paragrafo 1 del presente articolo si applica soltanto al riciclaggio
-di un provento di reato previsto e punito dagli articoli 218–218-3 del Codice Penale
-del Principato e al riciclaggio del provento del traffico di stupefacenti e repressi dagli articoli 4-1 b, 4-3 e 4-4 della legge no 890 del 1° luglio 1970 sugli stupefacenti
-modificata dalla legge no 1.157 del 23 dicembre 1992.
-Riserva all’articolo 6
-Conformemente all’articolo 6 paragrafo 4 della Convenzione il Principato di Monaco dichiara che il paragrafo 1 del presente articolo si applica al riciclaggio dei proventi di reato previsto e punito dagli articoli 218–218-3 del Codice Penale del Principato e al riciclaggio dei proventi del traffico di stupefacenti previsto e punito dagli
-articoli 4-1 b, 4-3 e 4-4 della legge no 890 del 1° luglio 1970 sugli stupefacenti modificata dalla legge no 1.157 del 23 dicembre 1992.
-Riserva all’articolo 14
-Conformemente all’articolo 14 paragrafo 3 della Convenzione il Principato di
-Monaco dichiara che il paragrafo 2 del presente articolo si applica subordinatamente
-ai principi costituzionali e ai concetti fondamentali del proprio sistema giudiziario.
-Riserva all’articolo 21
-Conformemente all’articolo 21 paragrafo 2b della Convenzione il Principato di
-Monaco dichiara che i documenti giudiziari devono essere notificati attraverso le
-competenti Autorità monegasche.
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 della Convenzione le richieste previste
-nella sezione 7 della presente Convenzione e gli allegati devono essere accompagnati da una traduzione in lingua francese.
-Riserva all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 della Convenzione il Principato di
-Monaco dichiara che le informazioni e gli elementi di prova forniti in virtù della
-sezione 7 della presente Convenzione non possono, senza previo consenso, essere
-
-40
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-utilizzati o trasmessi dalle autorità della Parte richiedente per fini di indagini o procedure diverse da quelle precisate nella richiesta.
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 paragrafo 2 della Convenzione l’autorità centrale del
-Principato di Monaco è:
-Direction des Services Judiciaires
-5, rue Colonel Bellando de Castro
-Principauté de Monaco
-Norvegia
-Riserva all’articolo 2
-La Norvegia dichiara che l’articolo 2 paragrafo 1 si applica soltanto ai reati che
-sarebbero punibili qualora fossero commessi nel quadro della competenza penale
-norvegese.
-Riserva all’articolo 6
-La Norvegia dichiara che l’articolo 6 paragrafo 1 si applica ai reati che sarebbero
-punibili qualora fossero commessi nel quadro della competenza penale norvegese.
-Riserva all’articolo 25
-La Norvegia dichiara che si riserva la facoltà di esigere che le richieste e gli allegati
-siano accompagnati da una traduzione in norvegese, svedese, danese o inglese.
-Riserva all’articolo 32
-La Norvegia dichiara che le informazioni o gli elementi di prova da essa forniti in
-applicazione del capitolo III non possono, senza suo preventivo consenso, essere
-utilizzati o trasmessi dalle autorità della Parte richiedente salvo per fini di indagini o
-procedure diverse da quelle specificate nella richiesta.
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 paragrafo 2 della Convenzione la
-Central Authority for Investigation and Prosecution
-of Economic and Environmental Crime (ØKOKRIM)
-Postbox 8193, Dept
-0034 Oslo - Norvège
-téléphone: (0047) 22.29.10.00
-fax:
-(0047) 22.29.10.01
-e-mail:
-okokrim@okokrim.no
-è stata designata come autorità norvegese competente a trasmettere e a rispondere
-alle richieste formulate nel quadro di questo capitolo, a eseguire dette richieste o a
-trasmetterle alle autorità competenti per l’esecuzione.
-
-41
-
-0.311.53
-
-Repressione di taluni reati
-
-Paesi Bassi
-Riserva all’articolo 2
-Conformemente alle disposizioni dell’articolo 2 paragrafo 2 della Convenzione il
-Regno dei Paesi Bassi dichiara di riservarsi il diritto di non applicare le disposizioni
-dell’articolo 2 paragrafo 1 della Convenzione per quanto concerne la confisca del
-provento di reati puniti in virtù della legislazione sulla fiscalità o sulla dogana e le
-accise.
-Riserva all’articolo 6
-Conformemente all’articolo 6 paragrafo 4 della Convenzione il Regno dei Paesi
-Bassi dichiara di applicare l’articolo 6 paragrafo 1 della Convenzione soltanto ai
-reati principali qualificati di «misdrijven» (crimini) secondo il proprio diritto interno
-(Regno in Europa).
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 della Convenzione il Regno dei Paesi
-Bassi dichiara che le richieste trasmesse ai Paesi Bassi (Regno in Europa) e gli allegati redatti in lingua diversa dall’olandese, francese, inglese o tedesco devono essere
-accompagnati da una traduzione in una di queste lingue.
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 paragrafo 2 della Convenzione l’autorità centrale
-designata dai Paesi Bassi in virtù dell’articolo 23 paragrafo 1 è la seguente (Regno
-in Europa):
-Afdeling Internationale Rechtshulp
-Postbus 20301
-2500 EH ’s-Gravenhage - Nederland
-Dichiarazione – articolo 38 paragrafo 1
-Conformemente all’articolo 38 paragrafo 1 della Convenzione il Regno dei Paesi
-Bassi dichiara che la Convenzione si applica ai Paesi Bassi (Regno in Europa).
-Dichiarazione – articolo 38 paragrafo 2
-Conformemente all’articolo 38 paragrafo 2 della Convenzione il Governo del Regno
-dei Paesi Bassi dichiara di accettare detta Convenzione anche per le Antille olandesi
-e per Aruba e che le relative disposizioni saranno subordinate alle riserve e dichiarazioni seguenti:
-Dichiarazione – articolo 2 – per quanto concerne le Antille olandesi ed Aruba
-Conformemente alle disposizioni dell’articolo 2 paragrafo 2 della Convenzione, il
-Regno dei Paesi Bassi dichiara di riservarsi il diritto di non applicare l’articolo 2
-paragrafo 1 per quanto concerne la confisca del provento di reati puniti in virtù
-della legislazione sulla fiscalità o sulla dogana e le accise.
-
-42
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-Riserva all’articolo 6 – per quanto concerne le Antille olandesi ed Aruba
-Per quanto concerne le Antille olandesi ed Aruba: in virtù dell’articolo 6 paragrafo 4
-della Convenzione il Regno dei Paesi Bassi dichiara che l’articolo 6 paragrafo 1 si
-applica soltanto ai reati principali qualificati di «misdrijven» (crimini) dal diritto
-interno delle Antille olandesi e di Aruba.
-Riserva all’articolo 25 – per quanto concerne le Antille olandesi ed Aruba
-Per quanto concerne le Antille olandesi ed Aruba: in virtù delll’articolo 25 paragrafo 3 della Convenzione il Regno dei Paesi Bassi dichiara che le richieste trasmesse
-alle Antille olandesi e ad Aruba come anche gli allegati redatti in una lingua diversa
-dall’olandese, dall’inglese o dallo spagnolo devono essere accompagnati da una
-traduzione in una di queste lingue.
-Dichiarazione – articolo 23 – per quanto concerne le Antille olandesi ed Aruba
-Conformemente all’articolo 23 paragrafo 2 della Convenzione le autorità centrali
-delle Antille olandesi ed Aruba, designate in virtù dell’articolo 23 paragrafo 1, sono:
-de Procureur Generaal van de Nederlandse Antillen
-Wilhelminaplein 4 (Stadhuis)
-Willemstad, Curaçao
-Netherlands Antilles
-téléphones: 5999 – 4634233/4634333
-fax:
-5999 – 4611888
-de Procureur Generaal van Aruba
-L.G. Smith Boulevard 42
-Oranjestad - Aruba
-téléphones: 297 – 829132/834387
-fax:
-297 – 838891
-Polonia
-Riserva all’articolo 21
-La Repubblica di Polonia dichiara, in conformità dell’articolo 21 paragrafo 2 della
-Convenzione, che i metodi di trasmissione a cui è fatto riferimento nell’articolo 21
-paragrafo 2 sono applicabili sul proprio territorio unicamente se previsti da accordi
-internazionali adeguati riguardanti l’assistenza giudiziaria tra la Repubblica di Polonia e la Parte che trasmette un documento giudiziario.
-Riserva all’articolo 25
-In virtù dell’articolo 25 paragrafo 3 della Convenzione la Repubblica di Polonia
-dichiara che tutte le richieste e gli allegati trasmessi alle proprie autorità conformemente al capitolo III devono essere accompagnati da una traduzione in lingua polacca o in una delle lingue ufficiali del Consiglio d’Europa.
-
-43
-
-0.311.53
-
-Repressione di taluni reati
-
-Riserva all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 della Convenzione la Repubblica di
-Polonia dichiara che le informazioni o gli elementi di prova da essa forniti in applicazione del capitolo III della Convenzione non possono, senza previo consenso,
-essere utilizzati a fini di procedure diverse da quelle precisate nella richiesta.
-Dichiarazione – articolo 23
-La Repubblica di Polonia dichiara, in virtù dell’articolo 23 paragrafo 1, che
-l’autorità centrale è il:
-Ministère de la Justice de la République de Pologne
-Al. Ujazdowskie 11
-00-950 Varsovie
-Conformemente all’articolo 23 paragrafo 1 della Convenzione il Governo della Repubblica di Polonia dichiara che il
-Ministère des Finances de la République de Pologne
-12 rue Swietokrzyska
-00-916 Varsovie
-svolge, oltre al Ministero della Giustizia, le funzioni di autorità centrale.
-Portogallo
-Riserva all’articolo 6
-Ai fini dell’articolo 6 della Convenzione la punibilità del reato di riciclaggio è limitata ai crimini per traffico di droga e a tutte le attività illecite in relazione con il terrorismo, il traffico d’armi, l’estorsione di fondi, il rapimento, l’incitamento alla prostituzione (Lenocínio), la corruzione, le malversazioni (Peculato), la partecipazione
-economica in un affare, l’amministrazione pregiudizievole di una unità economica
-del settore pubblico, la frode nell’ottenimento o nell’appropriazione indebita di sussidi, sovvenzione o credito, i reati economici e finanziari commessi in modo organizzato con ricorso alla tecnologia informatica e i reati economici e finanziari di dimensione internazionale qualora commessi in una qualsiasi forma di copartecipazione come definiti dalla propria legislazione interna.
-Riserva all’articolo 21
-L’applicazione delle disposizioni dell’articolo 21 della Convenzione è subordinata
-all’esistenza di convenzioni bilaterali o multilaterali di assistenza giudiziaria tra il
-Portogallo e la Parte richiedente.
-Riserva all’articolo 25
-Ai sensi delle disposizioni dell’articolo 25 della Convenzione il Portogallo dichiara
-che le richieste e gli allegati che gli saranno trasmessi devono essere accompagnati
-da una traduzione in portoghese o in francese.
-
-44
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-Riserva all’articolo 32
-Ai sensi delle disposizioni dell’articolo 32 della Convenzione il Portogallo dichiara
-che le informazioni o gli elementi di prova trasmessi dallo Stato portoghese non
-possono, senza previo consenso, essere utilizzati a fini di procedure diverse da
-quelle specificate nella richiesta.
-Dichiarazione – articolo 23
-Ai sensi delle disposizioni dell’articolo 23 della Convenzione il Portogallo dichiara
-che l’autorità centrale è la
-Procuradoria Geral da República
-rua da Escola Politécnica, 140
-1200 Lisboa
-Repubblica Ceca
-Dichiarazione - articolo 23
-Ai sensi dell’articolo 23 paragrafo 1 della Convenzione sul riciclaggio, la ricerca, il
-sequestro e la confisca dei proventi di reato, la Repubblica Ceca designa le seguenti
-autorità:
-1.
-
-Nei procedimenti penali:
-– l’Ufficio del Procuratore Generale della Repubblica Ceca per i procedimenti anteriori all’imputazione, e
-– il Ministero della Giustizia della Repubblica Ceca per i procedimenti
-successivi a un’imputazione;
-
-2.
-
-Negli altri casi:
-– il Ministero delle Finanze della Repubblica Ceca.
-
-Indirizzi delle autorità centrali menzionate:
-Nejvyšši státni zastupitelství
-Ceské republiky
-Jezuitská 4
-660 55 Brno
-
-(Bureau du Procureur Général
-de la République tchèque)
-
-Ministerstvo spravedìnosti
-Ceské republiky
-Vyšehradská 16
-128 10 Praha 2
-
-(Ministère de la Justice
-de la République tchèque)
-
-Ministerstvo financí
-Ceské republiky
-Letenská 15
-118 10 Praha 1
-
-(Ministère des Finances
-de la République tchèque)
-
-45
-
-0.311.53
-
-Repressione di taluni reati
-
-Romania
-Riserva all’articolo 14
-Ai sensi dell’articolo 14 paragrafo 3 della Convenzione la Romania dichiara che il
-paragrafo 2 del presente articolo si applica subordinatamente ai principi costituzionali e concetti fondamentali del proprio sistema giuridico.
-Riserva all’articolo 21
-Ai sensi dell’articolo 21 paragrafo 2 della Convenzione la Romania dichiara che la
-notificazione di documenti giudiziari deve essere effettuata direttamente attraverso
-l’autorità centrale che è il Ministero della Giustizia. Per quanto concerne le richieste
-di assistenza formulate durante le indagini preliminari al processo, la notificazione
-deve essere effettuata per il tramite dell’Ufficio del Procuratore Generale presso la
-Corte Suprema di Giustizia.
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 della Convenzione la Romania dichiara
-che le domande e gli allegati trasmessi alle autorità romene devono essere accompagnati da una traduzione in lingua romena o in una delle lingue ufficiali del Consiglio
-d’Europa.
-Riserva all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 della Convenzione la Romania dichiara
-che le informazioni o gli elementi di prova forniti dalla Romania in applicazione del
-capitolo III della Convenzione non possono, senza previo consenso, essere utilizzati
-dalla Parte richiedente a fini di procedure diverse da quelle specificate nella richiesta.
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 paragrafo 2 della Convenzione le autorità centrali
-della Romania competenti a trasmettere le richieste formulate ai sensi del capitolo III
-della Convenzione sono:
-
-46
-
-Ministerul Justitiei
-Str. Apollodor nr. 17, sectorul 5
-Bucuresti - Roumanie
-
-(Ministère de la Justice)
-
-Oficiul National de Prevenire si
-Combatere a Spalarii Banilor
-Str. Splaiul independentei
-nr. 202 A, sectorul 6
-Bucuresti - Roumanie
-
-(Bureau National pour la Prévention et
-la Lutte contre le Blanchiment d’Argent)
-
-Ministerul de Interne
-Inspectoratul General al Politiei
-Sos. Stefan cel Mare nr. 13-15,
-sectorul 2
-Bucuresti - Roumanie
-
-(Ministère de l’Intérieur)
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-Ministerul Finantelor Publice
-Str. Apollodor nr. 17, sectorul 5
-Bucuresti - Roumanie
-
-(Ministère des Finances Publiques)
-
-Parchetul General de pe langa
-Curtea Suprema de Justitie
-Bd. Libertatii nr. 14, sectorul 5
-Bucuresti - Roumanie
-
-(Bureau du Procureur Général près la
-Cour Suprême de Justice)
-
-Regno Unito
-Riserva all’articolo 211
-Riserva all’articolo 612
-Riserva all’articolo 14
-Conformemente all’articolo 14 paragrafo 3 il Regno Unito dichiara che il paragrafo 2 del presente articolo si applica subordinatamente ai principi costituzionali e ai
-concetti fondamentali del proprio sistema giuridico.
-Riserva all’articolo 21
-Conformemente all’articolo 21 paragrafo 2 il Regno Unito dichiara che i documenti
-giudiziari devono essere notificati soltanto attraverso la propria autorità centrale
-competente, vale a dire:
-Autorité Centrale du Royaume-Uni (Central Authority for Mutual Legal
-pour l’entraide judiciaire en matière Assistance in Criminal Matters)
-pénale
-C7 Division
-Home Office
-50 Queen Anne’s Gate
-London SW1H 9AT
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 il Regno Unito si riserva la facoltà
-di esigere che le domande e gli allegati siano accompagnati da una traduzione in
-inglese.
-
-11
-
-12
-
-La seguente riserva formulata all’atto del deposito dello strumento di ratifica il 28.9.1992
-(RU 1993 2405):
-«Conformemente all’art. 2 par. 2 il Regno Unito dichiara, per quanto riguarda la Scozia,
-che intende applicare l’art. 2 par. 1 unicamente per i reati inerenti al traffico di droga
-come definito dalla legislazione scozzese.»
-è stata ritirata con effetto a decorrere dal 16.9.1999.
-La seguente riserva formulata all’atto del deposito dello strumento di ratifica il
-28.9.1992 (RU 1993 2405):
-«Conformemente all’art. 6 par. 4 il Regno Unito dichiara che l’art. 6 par. 1 si applica
-unicamente ai reati inerenti al traffico di droga come definito dalla propria legislazione
-interna.»
-è stata ritirata con effetto a decorrere dal 1.9.1995.
-
-47
-
-0.311.53
-
-Repressione di taluni reati
-
-Dichiarazione – articolo 23
-L’autorità centrale ddel Regno Unito designata in virtù dell’articolo 23 paragrafo 1 è
-la seguente:
-Autorité Centrale du Royaume-Uni (Central Authority for Mutual Legal
-pour l’entraide judiciaire en matière Assistance in Criminal Matters)
-pénale
-C7 Division
-Home Office
-50 Queen Anne’s Gate
-London SW1H 9AT
-Dichiarazione all’articolo 38 – per quanto concerne l’Isola di Man
-Conformemente all’articolo 38 il Regno Unito dichiara che la Convenzione si applica all’Isola di Man con le riserve e le dichiarazioni seguenti:
-Riserva all’articolo 6 – per quanto concerne l’Isola di Man13
-Riserva all’articolo 14 – per quanto concerne l’Isola di Man
-Conformemente all’articolo 14 paragrafo 3 il Regno Unito dichiara che il paragrafo 2 del presente articolo si applica all’Isola di Man subordinatamente ai principi
-costituzionali e ai concetti fondamentali del proprio sistema giuridico.
-Riserva all’articolo 21 – per quanto concerne l’Isola di Man
-Conformemente all’articolo 21 paragrafo 2 il Regno Unito dichiara che i documenti
-giudiziari destinati all’Isola di Man devono essere notificati unicamente per il
-tramite dell’autorità centrale competente, vale a dire:
-Le Procureur Général de Sa Majesté
-Attorney General’s Chambers
-Douglas
-Isle of Man
-Riserva all’articolo 25 – per quanto concerne l’Isola di Man
-Conformemente all’articolo 25 paragrafo il Regno Unito dichiara che si riserva la
-facoltà di esigere che le richieste e gli allegati trasmessi all’autorità centrale
-dell’Isola di Man siano accompagnati da una traduzione in inglese.
-Dichiarazione – articolo 23 – per quanto concerne l’Isola di Man
-L’autorità centrale competente del Regno Unito designata in virtù dell’articolo 23
-paragrafo 1per l’Isola di Man è la seguente:
-
-13
-
-48
-
-La seguente riserva formulata all’atto dell’estensione territoriale all’Isola di Man il
-19.1.1995:
-«Conformemente all’art. 6 par. 4 il Regno Unito dichiara che l’art. 6 par. 1 si applica
-all’Isola di Man unicamente ai reati inerenti al traffico di droga come definito dalla
-propria legislazione interna.»
-è stata ritirata con effetto a decorrere dal 18.6.1999
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-Le Procureur Général de Sa Majesté
-Attorney General’s Chambers
-Douglas
-Isle of Man
-Dichiarazione – articolo 38 – per quanto concerne il baliaggio di Guernesey
-Conformemente alle disposizioni dell’articolo 38 della Convenzione il Governo del
-Regno Unito dichiara che l’applicazione della Convenzione è estesa al baliaggio di
-Guernesey con riserva delle dichiarazioni seguenti:
-Riserva all’articolo 14 – per quanto concerne il baliaggio di Guernesey
-Conformemente all’articolo 14 paragrafo 3 della Convenzione il Regno Unito
-dichiara che il paragrafo 2 del presente articolo si applica al baliaggio di Guernesey
-con riserva dei principi costituzionali e dei concetti fondamentali del proprio sistema
-giuridico.
-Riserva all’articolo 21 – per quanto concerne il baliaggio di Guernesey
-Conformemente all’articolo 21 paragrafo 2 il Regno Unito dichiara che i documenti
-giudiziari trasmessi al baliaggio di Guernesey devono essere notificati unicamente
-per il tramite dell’autorità centrale competente. L’autorità centrale competente per il
-baliaggio di Guernesey è la seguente:
-Le Procureur Général de Sa Majesté
-St. James Chambers
-St. Peter Port
-Guernsey, GY1 2PA
-Riserva all’articolo 25 – per quanto concerne il baliaggio di Guernesey
-Conformemente all’articolo 25 paragrafo 3 della Convenzione il Regno Unito
-dichiara che si riserva il diritto di esigere che le richieste e gli allegati trasmessi
-all’autorità centrale del Baliaggio di Guernesey siano accompagnati da una traduzione in lingua inglese.
-Dichiarazione – articolo 23 – per quanto concerne il Baliaggio di Guernesey
-L’autorità centrale del Regno Unito designata in applicazione dell’articolo 23 paragrafo 1della Convenzione per il Baliaggio di Guernesey è:
-Le Procureur Général de Sa Majesté
-St. James Chambers
-St. Peter Port
-Guernsey, GY1 2PA
-Russia
-Riserva all’articolo 14
-Conformemente all’articolo 14 paragrafo 3 della Convenzione la Federazione di
-Russia dichiara che il paragrafo 2 del presente articolo si applica subordinatamente
-ai principi costituzionali e ai concetti fondamentali del proprio sistema giuridico.
-
-49
-
-0.311.53
-
-Repressione di taluni reati
-
-Riserva all’articolo 21
-Conformemente all’articolo 21 paragrafo 2 della Convenzione la Federazione di
-Russia dichiara che la notificazione dei documenti giudiziari deve essere effettuata
-per il tramite del Ministero della Giustizia della Federazione di Russia.
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 della Convenzione la Federazione di
-Russia dichiara di riservarsi la facoltà di esigere che le richieste e gli allegati siano
-accompagnati da una traduzione in russo o in inglese.
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 paragrafo 2 della Convenzione la Federazione di
-Russia dichiara che le autorità centrali designate in applicazione dell’articolo 23
-paragrafo 1 sono le seguenti:
-le Ministère de la Justice de la Fédération de Russie
-Vorontsovo pole 4
-109830, Moscou - Fédération de Russie
-nelle cause di diritto civile, inclusi gli aspetti di diritto civile nelle cause di diritto
-penale; e
-le Bureau du Procureur Général de la Fédération de Russie
-ul. Bolshaya Dmitrovka, 15a
-103793, Moscou - Fédération de Russie
-nelle cause di diritto penale.
-San Marino
-Riserva all’articolo 6
-Conformemente all’articolo 6 paragrafo 4 la Repubblica di San Marino dichiara che
-l’articolo 6 paragrafo 1 si applica ai reati penali principali o alle categorie di tali
-reati specificati nella propria legislazione interna in materia di riciclaggio e proventi
-di reato (legge n° 123 del 1998).
-Riserva all’articolo 14
-Conformemente all’articolo 14 paragrafo 3 della Convenzione la Repubblica di San
-marino dichiara che il paragrafo 2 del presente articolo si applica subordinatamente
-ai principi costituzionali e ai concetti fondamentali del proprio sistema giuridico.
-Riserva all’articolo 21
-Conformemente all’articolo 21 paragrafo 2 la Repubblica di San Marino dichiara
-che i documenti giudiziari possono essere notificati soltanto per il tramite della
-propria autorità centrale senza pregiudicare quanto previsto negli accordi bilaterali.
-
-50
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-Riserva all’articolo 2514
-Conformemente all’articolo 25 paragrafo 3 la Repubblica di San Marino dichiara
-che si riserva la facoltà di esigere che le richieste e gli allegati siano accompagnati
-da una traduzione in lingua italiana o in una delle lingue ufficiali del Consiglio
-d’Europa la cui esattezza deve essere ufficialmente certificata. Per quanto concerne i
-documenti voluminosi che non fossero tradotti in lingua italiana, la Repubblica di
-San Marino si riserva la facoltà di esigere, all’occorrenza, una traduzione in italiano
-o di farli tradurre addossandone le spese alla Parte richiedente.
-Riserva all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 la Repubblica di San Marino dichiara
-che le informazioni e gli elementi di prova forniti da San Marino in applicazione del
-capitolo III della Convenzione non possono, senza previo consenso dell’autorità di
-San Marino, essere utilizzati dalla Parte richiedente a fini di procedure diverse da
-quelle specificate nella richiesta.
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 paragrafo 2, l’autorità centrale della Repubblica di
-San Marino, senza pregiudizio per le disposizioni di accordi bilaterali che autorizzano relazioni dirette con le autorità giudiziarie di San Marino, è la seguente:
-Segreteria di Stato per gli Affari Esteri
-Palazzo Begni
-Contrada Omerelli, 31
-47890 San Marino - Repubblica di San Marino
-Slovacchia
-Riserva all’articolo 6
-La Repubblica slovacca dichiara che l’articolo 6 paragrafo 1 si applica soltanto ai
-reati principali secondo la legge penale slovacca (art. 17–20a del Codice penale).
-Riserva all’articolo 14
-La Republica slovacca dichiara di applicare l’articolo 14 paragrafo 3 subordinatamente ai principi costituzionali e ai concetti fondamentali del sistema giuridico
-slovacco.
-Riserva all’articolo 21
-La Republica slovacca dichiara che la notificazione di documenti scritti alle persone
-presenti sul territorio della Repubblica secondo le modalità previste nell’articolo 21
-14
-
-La riserva qui di seguito formulata all’atto del deposito dello strumento di ratifica il
-12.10.2000:
-«Conformemente all’art. 25 par. 3 la Repubblica di San Marino si riserva la facoltà di
-esigere che le richieste e gli allegati siano accompagnati da una traduzione in lingua
-italiana la cui esattezza deve essere ufficialmente certificata. Sarà proposto al Parlamento
-nazionale (Consiglio Grande e Generale) di introdurre la possibilità che le richieste e gli
-allegati siano accompagnati da una traduzione in una delle lingue ufficiali del Consiglio
-d’Europa.»
-è stata emendata con effetto a decorrere dal 15.4.2002.
-
-51
-
-0.311.53
-
-Repressione di taluni reati
-
-paragrafo 2 lettere a - b si applica soltanto se dette modalità sono previste in altri
-trattati internazionali bilaterali e multinazionali, coercitivi per la Repubblica slovacca e per la Parte che trasmette il documento scritto.
-Riserva all’articolo 25
-La Repubblica slovacca dichiara di riservarsi la facoltà di esigere che le richieste e
-gli allegati siano accompagnati da una traduzione in lingua slovacca, inglese o
-francese.
-Riserva all’articolo 32
-La Repubblica slovacca dichiara che le informazioni e gli elementi di prova da essa
-forniti conformemente alla Convenzione non possono, senza previo consenso, essere
-utilizzati dalla Parte richiedente per fini di indagini o procedure diverse da quelle
-specificate nella richiesta.
-Dichiarazioni
-1.
-
-Le domande previste nel capitolo III devono essere trasmesse alle autorità
-seguenti della Repubblica slovacca:
-a)
-
-Domande previste nella Sezione 2
-Prezídium Policajného zboru
-Správa kriminálnej a
-ILQDQþQHMSROtFLH
-ÒUDGILQDQþQHM3ROtFLH
-Vajnorská 25
-812 72 Bratislava
-
-b)
-
-Domande previste nella Sezione 3
-Generálna prokuratúra
-Slovenskej republiky
-äXSQpQiPHVWLH
-812 85 Bratislava
-
-c)
-
-52
-
-(Bureau du Procureur Général
-de la République slovaque)
-
-Domande previste nella Sezione 4
-Ministerstvo spravodlivosti
-Slovenskej republiky
-äXSQpQiPHVWLH
-813 11 Bratislava
-
-d)
-
-(Presidium de la Force de Police
-Département de la Police criminelle et
-financière
-Bureau de la Police financière)
-
-(Ministère de la Justice de la République
-slovaque)
-
-Altre domande di assistenza
-– in materia criminale, che, nello Stato richiedente, sono allo stadio di
-procedura preliminare all’introduzione di un’azione, all’Ufficio del
-Procuratore Generale della Repubblica slovacca (par. b) indicato qui
-innanzi),
-– in materia criminale, che, nello Stato richiedente, sono allo stadio di
-procedura posteriore all’introduzione di un’azione, al Ministero della
-Giustizia della Repubblica slovacca (par. c) indicato qui innanzi).
-
-Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
-
-0.311.53
-
-2. Ogni autorità citata sotto il punto 1. è un’autorità centrale per la trasmissione
-all’estero di richieste delle autorità slovacche di assistenza giudiziaria ai sensi
-del capitolo III.
-Slovenia
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 della Convenzione il Governo della
-Slovenia si riserva il diritto di esigere che le richieste e gli allegati trasmessi
-all’autorità centrale competente siano accompagnati da una traduzione in lingua slovena o in lingua inglese.
-Riserva all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 della Convenzione le informazioni e gli
-elementi di prova forniti dal Governo della Slovenia in applicazione del capitolo III
-della Convenzione non possono, senza consenso, essere utilizzati dalla Parte richiedente per fini di indagini o procedure diverse da quelle specificate nella richiesta.
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 paragrafo 2 l’autorità centrale della Repubblica di
-Slovenia designata in applicazione del paragrafo 1 di questo articolo è la seguente:
-Bureau de Prévention du Blanchiment de l’Argent
-Cankarjeva 5
-1000 Ljubljana
-téléphone 00 386 61 125 41 89
-fax
-00 386 61 125 20 87
-Spagna
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 la Spagna si riserva la facoltà di esigere
-che le richieste e gli allegati siano accompagnati da una traduzione in una delle
-lingue ufficiali del Consiglio d’Europa.
-Riserva all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 la Spagna dichiara che le informazioni o
-gli elementi di prova da essa trasmessi in applicazione del presente capitolo non
-possono, senza suo preventivo consenso, essere usate o trasmesse dalle autorità della
-Parte richiedente per fini di indagini o procedure diverse da quelle specificate nella
-richiesta.
-Dichiarazione – articolo 23
-L’autorità centrale designata è la seguente:
-Ministerio de Justicia
-Secretaría General Técnica
-San Bernardo, 45
-28071 Madrid - España
-53
-
-0.311.53
-
-Repressione di taluni reati
-
-Svezia
-Riserva all’articolo 2
-Conformemente all’articolo 2 paragrafo 2 la Svezia dichiara che la disposizione
-dell’articolo 2 paragrafo 2 si applica ai pronventi del crimine e agli strumenti utilizzati per commettere un reato e che possono essere confiscati secondo le disposizioni
-del Codice Penale e della Legge penale sugli stupefacenti (1968:64) o in virtù della
-Legge che vieta taluni prodotti dopanti (1991:1969). Per quanto concerne gli altri
-reati la Svezia si riserva il diritto, qualora giustificato a motivo del genere di reato,
-di ordinare la confisca in misura più limitata.
-Riserva all’articolo 615
-Riserva all’articolo 21
-Conformemente all’articolo 21 paragrafo 2 la Svezia formula una riserva alle disposizioni dell’articolo 21 paragrafo 2b.
-Riserva all’articolo 25
-Conformemente all’articolo 25 paragrafo 3 la Svezia dichiara che una richiesta trasmessa alla Svezia in virtù della Convenzione deve essere formulata in svedese,
-danese, norvegese o inglese oppure tradotta in una di queste lingue.
-Dichiarazione – articolo 23
-Conformemente all’articolo 23 paragrafo 2 della Convenzione l’autorità centrale
-è il:
-Ministère de la Justice
-Département des affaires pénales et de l’entraide judiciaire internationale
-Autorité centrale
-S-103 33 Stockholm - Suède
-téléphone: +46 8 405 45 00 (Secrétariat)
-fax:
-+46 8 405 46 76
-e-mail:
-birs@justice.ministry.se
-Svizzera16
-Riserva all’articolo 6
-L’articolo 6 paragrafo 1 della Convenzione si applica soltanto se il reato principale è
-qualificato come crimine secondo il diritto svizzero (art. 9 cpv. 1del CP svizzero17 in
-connessione con le fattispecie penali del Codice penale e del diritto penale accessorio).
-15
-
-16
-17
-
-54
-
-La seguente riserva formulata all’atto del deposito dello strumento di ratifica il
-15.7.1996:
-«Conformemente all’art. 6 par. 4 la Svezia dichiara che le disposizioni dell’art. 6 par. 1
-si applicano unicamente ai casi in cui i beni in questione provengono da un acquisto
-criminale.»
-è stata ritirata con effetto a decorrere dal 1.7.1999.
 Art. 2 del DF del 2 mar. 1993 (RU 1993 2384)
 RS 311.0
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modificazione è stato tenuto conto in tutto il presente testo.
 
 Riciclaggio, ricerca, sequestro e confisca dei proventi di reato
 
 0.311.53
 
-Riserva all’articolo 21
-La notificazione di documenti giudiziari a persone in Svizzera deve essere effettuata
-per il tramite delle autorità svizzere competenti (Ufficio federale di giustizia18).
 Riserva all’articolo 25
 Le richieste e gli allegati devono essere presentati in lingua tedesca, francese o
 italiana, o essere accompagnate da una traduzione ufficiale certificata conforme in
@@ -2981,62 +1340,11 @@ CH-3003 Berne
 téléphone: +41.31.322.11.20
 fax:
 +41.31.322.53.80
-Ucraina
-Riserva all’articolo 14
-L’articolo 14 paragrafo 2 della Convenzione si applica subordinatamente ai principi
-costituzionali e ai concetti fondamentali del sistema giuridico ucraino.
-Riserva all’articolo 25
-Le richieste e gli allegati di cui all’articolo 25 paragrafo 3 della Convenzione, qualora non fossero redatti in lingua ucraina, devono essere accompagnati da una traduzione in lingua ucraina o in una delle lingue ufficiali del Consiglio d’Europa.
-Riserva all’articolo 32
-Conformemente all’articolo 32 paragrafo 2 della Convenzione l’Ucraina dichiara
-che le informazioni e gli elementi di prova da essa forniti in applicazione del capitolo III della Convenzione non possono, senza il proprio consenso, essere utilizzati
-dalla Parte richiedente per fini di indagini o procedure diverse da quelle specificate
-nella richiesta.
 
-18
-
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è stato tenuto
-conto in tutto il presente testo.
-
-55
+21
 
 0.311.53
 
+22
+
 Repressione di taluni reati
-
-Dichiarazione – articolo 23
-In conformità dell’articolo 23 paragrafo 1 della Convenzione, le autorità centrali
-competenti designate dall’Ucraina sono il Ministero della Giustizia d’Ucraina (per
-quanto concerne le decisioni giudiziarie) e l’Ufficio del Procuratore Generale
-dell’Ucraina (per quanto concerne le istanze procedurali nel quadro di indagini
-criminali).
-Ungheria
-Riserva all’articolo 6
-In virtù dell’articolo 6 paragrafo 4 l’Ungheria si riserva il diritto di applicare il paragrafo 1 di questo articolo ai reati principali definiti dal proprio Codice Penale.
-Riserva all’articolo 14
-In virtù dell’articolo 14 paragrafo 3 l’Ungheria dichiara che il paragrafo 2 del presente articolo si applica soltanto subordinatamente ai principi costituzionali e ai
-concetti fondamentali del proprio sistema giuridico.
-Riserva all’articolo 21
-In virtù dell’articolo 21 paragrafo 2 l’Ungheria dichiara che i documenti giudiziari
-devono essere notificati unicamente per il tramite della propria autorità centrale.
-Riserva all’articolo 25
-In virtù dell’articolo 25 paragrafo 3 le richieste e gli allegati devono essere redatti in
-lingua ungherese o in una delle lingue ufficiali del Consiglio d’Europa oppure
-accompagnate da una traduzione in una di queste lingue. Tuttavia, l’Ungheria
-dichiara di essere disposta ad accettare le richieste e gli allegati in lingua tedesca.
-Riserva all’articolo 32
-In virtù dell’articolo 32 paragrafo 2 l’Ungheria dichiara che le informazioni o gli
-elementi di prova da essa trasmessi in applicazione del capitolo III della Convenzione non possono, senza previo consenso, essere usate o trasmesse dalle autorità della
-Parte richiedente per fini di indagini o procedure diverse da quelle specificate nella
-richiesta.
-Dichiarazione – articolo 23
-In virtù dell’articolo 23 paragrafo 2 la Repubblica d’Ungheria designa il
-Ministère de la Justice de la République de Hongrie
-(1055 Budapest, Kossuth Lajos tér 4.)
-e il
-Parquet Général de la République de Hongrie
-(1055 Budapest, Markó u. 16.)
-come autorità centrali.
-
-56
