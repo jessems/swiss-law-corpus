@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Rotterdamer Übereinkommen vom 10. September 1998 über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pestizide im internationalen Handel (mit Anlagen)"
 lang: "de"
-version: "2005-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20050617/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20050617-de-pdf-a.pdf"
+version: "2005-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20051130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20051130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 26. September 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 2002
 In Kraft getreten für die Schweiz am 24. Februar 2004
 
-(Stand am 20. September 2005)
+(Stand am 14. März 2006)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Bewusstsein der schädlichen Wirkungen bestimmter gefährlicher Chemikalien
@@ -1249,7 +1249,8 @@ bieten, wobei zu berücksichtigen ist,
 mengen- oder zahlenmässigen Verringerung der Verwendung der Chemikalie geführt haben oder aller Voraussicht nach führen werden;
 2. ob die unmittelbar geltenden Rechtsvorschriften zu einer konkreten
 Risikominderung geführt haben oder aller Voraussicht nach zu einer
-erheblichen Minderung des Risikos für die menschliche Gesundheit oder die Umwelt der notifizierenden Vertragspartei führen werden;
+erheblichen Minderung des Risikos für die menschliche Gesundheit
+oder die Umwelt der notifizierenden Vertragspartei führen werden;
 3. ob die Überlegungen, die zum Erlass der staatlichen Rechtsvorschriften
 führten, nur in einem begrenzten geografischen Gebiet oder unter anderen begrenzten Umständen zutreffen;
 4. ob Hinweise auf einen bestehenden internationalen Handel mit der
@@ -1398,17 +1399,17 @@ Formulierung
 ([Z]-Isomer)
 97-99-4
 ([E]-Isomer)
+Methylparathion
 298-00-0
-Sehr gefährliche PflanzenschutzMethylparathion
-(bestimmte Formulierungen emulgierund Schädlingsbekämpfungsmittelbarer Parathion-methyl-Konzentrate mit
+Sehr gefährliche Pflanzenschutz(bestimmte Formulierungen emulgierund Schädlingsbekämpfungsmittelbarer Parathion-methyl-Konzentrate mit
 Formulierung
 einem Wirkstoffgehalt von 19,5 %, 40 %,
 50 %, 60 % und Stäuben mit einem
 Wirkstoffgehalt von 1,5 %, 2 % und 3 %)
+Parathion
 56-38-2
-Sehr gefährliche PflanzenschutzParathion
-und Schädlingsbekämpfungsmittel(alle Formulierungen – Aerosole,
-verstäubbares Pulver, emulgierbares
+Sehr gefährliche Pflanzenschutz(alle Formulierungen – Aerosole,
+und Schädlingsbekämpfungsmittelverstäubbares Pulver, emulgierbares
 Formulierung
 Konzentrat, Granulat und Spritzpulver –
 dieses Stoffes sind eingeschlossen, jedoch
@@ -1620,13 +1621,13 @@ weiteren Informationen bereitzustellen.
 
 Landwirtschaft
 
-Geltungsbereich am 17. Juni 2005
+Geltungsbereich am 30. November 20053
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Äquatorialguinea
 Argentinien
@@ -1668,9 +1669,6 @@ Italien
 Jamaika
 Japan
 Jordanien
-Kamerun
-Kanada
-Katar
 
 7. Februar
 2003 B
@@ -1786,11 +1784,6 @@ Katar
 2004
 22. Juli
 2002 B
-20. Mai
-2002
-26. August
-2002 B
-10. Dezember 2004 B
 
 24. Februar
 2004
@@ -1818,14 +1811,13 @@ Katar
 13. September 2004
 24. Februar
 2004
-24. Februar
-2004
-24. Februar
-2004
-10. März
-2005
+
+3
 
 28
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 0.916.21
 
@@ -1836,8 +1828,11 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kamerun
+Kanada
+Katar
 Kenia
 Kirgisistan
 Kongo (Kinshasa)
@@ -1853,17 +1848,23 @@ Madagaskar
 Malaysia
 Mali
 Marshallinseln
+Mauretanien
+Mauritius
 Mexiko
 Moldau*
 Mongolei
+Namibia
 Neuseelandb
-Niederlande
+Niederlandec
 Nigeria
 Norwegen*
 Oman
 Österreich*
+Pakistan
 Panama
 Paraguay
+Peru
+Polen
 Portugal
 Ruanda
 Rumänien
@@ -1874,16 +1875,12 @@ Schweiz
 Senegal
 Singapur
 Slowenien
-Spanien
-Südafrika
-Sudan
-Suriname
-Syrien*
-Tansania
-Thailand
-Togo
-Tschad
 
+20. Mai
+2002
+26. August
+2002 B
+10. Dezember 2004 B
 3. Februar
 2005
 25. Mai
@@ -1911,12 +1908,18 @@ Tschad
 2003
 27. Januar
 2003 B
+22. Juli
+2005
+5. August
+2005 B
 4. Mai
 2005 B
 27. Januar
 2005 B
 8. März
 2001
+24. Juni
+2005
 23. September 2003
 20. April
 2000
@@ -1928,10 +1931,14 @@ Tschad
 2000 B
 27. August
 2002
+14. Juli
+2005
 18. August
 2000
 18. August
 2003
+14. September 2005
+14. September 2005 B
 16. Februar
 2005
 7. Januar
@@ -1949,23 +1956,13 @@ Tschad
 24. Mai
 2005 B
 17. November 1999
-2. März
+
+24. Februar
 2004
-4. September 2002 B
-17. Februar
-2005 B
-30. Mai
-2000 B
-24. September 2003
-26. August
-2002
-19. Februar
-2002 B
-23. Juni
+24. Februar
 2004
 10. März
-2004
-
+2005
 4. Mai
 2005
 24. Februar
@@ -1993,12 +1990,16 @@ Tschad
 2004
 24. Februar
 2004
+20. Oktober
+2005
+3. November 2005
 2. August
 2005
 27. April
 2005
 24. Februar
 2004
+22. September 2005
 24. Februar
 2004
 24. Februar
@@ -2011,10 +2012,14 @@ Tschad
 2004
 24. Februar
 2004
+12. Oktober
+2005
 24. Februar
 2004
 24. Februar
 2004
+13. Dezember 2005
+13. Dezember 2005
 17. Mai
 2005
 6. April
@@ -2035,6 +2040,67 @@ Tschad
 2005
 24. Februar
 2004
+29
+
+0.916.21
+
+Landwirtschaft
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Spanien
+Südafrika
+Sudan
+Suriname
+Syrien*
+Tansania
+Thailand
+Togo
+Tschad
+Tschechische Republik
+Ukraine
+Ungarn
+Uruguay
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigtes Königreich
+Zypern
+
+2. März
+2004
+4. September 2002 B
+17. Februar
+2005 B
+30. Mai
+2000 B
+24. September 2003
+26. August
+2002
+19. Februar
+2002 B
+23. Juni
+2004
+10. März
+2004
+12. Juni
+2000
+6. Dezember 2002 B
+31. Oktober
+2000
+4. März
+2003
+19. April
+2005 B
+10. September 2002 B
+17. Juni
+2004
+17. Dezember 2004
+
 31. Mai
 2004
 24. Februar
@@ -2052,42 +2118,6 @@ Tschad
 21. September 2004
 8. Juni
 2004
-29
-
-0.916.21
-
-Landwirtschaft
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-In-Kraft-Treten
-
-Tschechische Republik
-Ukraine
-Ungarn
-Uruguay
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigtes Königreich
-Zypern
-
-12. Juni
-2000
-6. Dezember 2002 B
-31. Oktober
-2000
-4. März
-2003
-19. April
-2005 B
-10. September 2002 B
-17. Juni
-2004
-17. Dezember 2004
-
 24. Februar
 2004
 24. Februar
@@ -2108,6 +2138,7 @@ Zypern
 
 a
 b
+c
 
 30
 
@@ -2117,5 +2148,5 @@ und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. gilt weder für die Färöer-Inseln noch für Grönland.
-Die Ratifikation gilt so lange nicht für Tokelau, bis die neuseeländische Regierung eine
-entsprechende Erklärung abgibt.
+Das Übereink. gilt nicht für Tokelau.
+Für das Königreich in Europa.

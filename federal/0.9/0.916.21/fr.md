@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes)"
 lang: "fr"
-version: "2005-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20050617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20050617-fr-pdf-a.pdf"
+version: "2005-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20051130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20051130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 26 septembre 20011
 Instrument de ratification déposé par la Suisse le 10 janvier 2002
 Entrée en vigueur pour la Suisse le 24 février 2004
 
-(Etat le 20 septembre 2005)
+(Etat le 14 mars 2006)
 
 Les Parties à la Convention,
 conscientes des incidences néfastes qu’ont sur la santé des personnes et sur
@@ -411,17 +411,20 @@ l’importation, que les conditions en aient été précisées ou non, ou que
 l’on n’y consent pas durant la période provisoire;
 2. une déclaration indiquant qu’une décision définitive est activement à
 l’étude;
-3. une demande de renseignements, complémentaires adressée au Secrétariat ou à la Partie ayant notifié la mesure de réglementation finale;
+
 7
 
 0.916.21
 
 Agriculture
 
-4.
+3.
 
+une demande de renseignements, complémentaires adressée au Secrétariat ou à la Partie ayant notifié la mesure de réglementation finale;
 une demande d’assistance adressée au Secrétariat aux fins de
 l’évaluation du produit chimique.
+
+4.
 
 5 Une réponse au titre des al. a ou b du par. 4 s’applique à la catégorie ou aux caté-
 
@@ -477,23 +480,19 @@ décisions figurant dans chaque réponse dans les six mois suivant la date à
 laquelle le Secrétariat a communiqué pour la première fois cette réponse aux
 Parties conformément au par. 10 de l’art. 10;
 
-c.
-
-conseiller et assister les Parties importatrices, sur demande et selon qu’il
-convient, afin:
-
 Produits chimiques et pesticides dangereux qui font l’objet du commerce
 international. Procédure de consentement préalable
 
-1.
-2.
+c.
 
 0.916.21
 
-qu’elles puissent obtenir des renseignements supplémentaires pour les
+conseiller et assister les Parties importatrices, sur demande et selon qu’il
+convient, afin:
+1. qu’elles puissent obtenir des renseignements supplémentaires pour les
 aider à prendre des mesures conformément au par. 4 de l’art. 10 et à
 l’al. c du par. 2 ci-dessous;
-qu’elles développent leurs capacités et leurs moyens afin de gérer les
+2. qu’elles développent leurs capacités et leurs moyens afin de gérer les
 produits chimiques en toute sécurité durant la totalité de leur cycle de
 vie.
 
@@ -536,7 +535,6 @@ première exportation de l’année civile. L’autorité nationale désignée d
 adopté une mesure de réglementation finale qui entraîne un important changement
 en ce qui concerne l’interdiction ou la stricte réglementation du produit chimique
 considéré.
-
 9
 
 0.916.21
@@ -668,14 +666,16 @@ Application de la Convention
 
 d’infrastructures et d’institutions nationales ou les renforcer afin d’appliquer efficacement la présente Convention. Ces mesures pourront consister, le cas échéant,
 l’adoption d’une législation nationale ou de mesures administratives, ou leur modification, et aussi avoir pour but:
-a.
 
-d’établir des bases de données et des registres nationaux contenant des renseignements sur la sécurité des produits chimiques;
 11
 
 0.916.21
 
 Agriculture
+
+a.
+
+d’établir des bases de données et des registres nationaux contenant des renseignements sur la sécurité des produits chimiques;
 
 b.
 
@@ -724,12 +724,6 @@ Art. 18
 Conférence des Parties
 
 1 Il est institué par les présentes une Conférence des Parties.
-2 La première réunion de la Conférence des Parties est convoquée conjointement par
-
-le Directeur exécutif du Programme des Nations Unies pour l’environnement et le
-Directeur général de l’Organisation des Nations Unies pour l’alimentation et
-l’agriculture un an au plus tard après l’entrée en vigueur de la Convention. Par la
-suite, la Conférence des Parties tient des réunions ordinaires à des intervalles réguliers déterminés par elle.
 
 12
 
@@ -738,6 +732,12 @@ international. Procédure de consentement préalable
 
 0.916.21
 
+2 La première réunion de la Conférence des Parties est convoquée conjointement par
+
+le Directeur exécutif du Programme des Nations Unies pour l’environnement et le
+Directeur général de l’Organisation des Nations Unies pour l’alimentation et
+l’agriculture un an au plus tard après l’entrée en vigueur de la Convention. Par la
+suite, la Conférence des Parties tient des réunions ordinaires à des intervalles réguliers déterminés par elle.
 3 Des réunions extraordinaires de la Conférence des Parties ont lieu à tout autre moment si celle-ci le juge nécessaire ou à la demande écrite d’une Partie, sous réserve
 qu’un tiers au moins des Parties appuie cette demande.
 4 A sa première réunion, la Conférence des Parties arrête et adopte par consensus
@@ -789,18 +789,18 @@ dernier recours, par un vote à la majorité des deux tiers des membres présent
 
 nationale de l’énergie atomique, ainsi que tout Etat non Partie à la Convention, peuvent être représentés aux réunions de la Conférence des Parties en tant
 qu’observateurs. Tout organe ou institution, à caractère national ou international,
+13
+
+0.916.21
+
+Agriculture
+
 gouvernemental ou non gouvernemental, compétent dans les domaines traités par la
 Convention et ayant informé le Secrétariat de son souhait d’être représenté à une
 réunion de la Conférence des Parties en tant qu’observateur, peut être admis à moins
 qu’un tiers au moins des Parties présentes ne s’y opposent. L’admission et la participation d’observateurs sont régies par le règlement intérieur de la Conférence des
 Parties.
-
-13
-
-0.916.21
 Art. 19
-
-Agriculture
 
 Secrétariat
 
@@ -855,10 +855,14 @@ l’application de la Convention par voie de négociation ou par tout autre moye
 
 tout autre moment par la suite, toute Partie qui n’est pas une organisation régionale
 d’intégration économique peut déclarer, dans un instrument écrit soumis au Dépositaire, que pour tout différend touchant à l’interprétation ou à l’application de la
-Convention, elle admet comme obligatoires, dans ses relations avec toute Partie acceptant la même obligation, l’un ou l’autre ou les deux modes de règlement des différends consistant à:
+Convention, elle admet comme obligatoires, dans ses relations avec toute Partie ac14
 
-14
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
 
+0.916.21
+
+ceptant la même obligation, l’un ou l’autre ou les deux modes de règlement des différends consistant à:
 a.
 
 recourir à un arbitrage conformément aux procédures qui seront adoptées
@@ -867,11 +871,6 @@ dès que possible par la Conférence des Parties dans une annexe;
 b.
 
 porter le différend devant la Cour internationale de Justice.
-
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
-
-0.916.21
 
 3 Toute organisation régionale d’intégration économique Partie à la Convention peut
 
@@ -914,18 +913,18 @@ d’acceptation ou d’approbation.
 5 La ratification, l’acceptation ou l’approbation d’un amendement est notifiée par
 
 écrit au Dépositaire. Un amendement adopté conformément au par. 3 entre en vigueur pour les Parties l’ayant accepté le quatre-vingt-dixième jour à compter de la
+15
+
+0.916.21
+
+Agriculture
+
 date du dépôt des instruments de ratification, d’acceptation ou d’approbation par les
 trois quarts au moins des Parties. Par la suite, l’amendement entre en vigueur pour
 toute autre Partie le quatre-vingt-dixième jour à compter de la date du dépôt par
 cette Partie de son instrument de ratification, d’acceptation ou d’approbation de
 l’amendement.
-
-15
-
-0.916.21
 Art. 22
-
-Agriculture
 
 Adoption des annexes et des amendements aux annexes
 
@@ -962,6 +961,9 @@ d’amendements aux annexes à la présente Convention sont soumises à la même
 5 La proposition, l’adoption et l’entrée en vigueur d’amendements à l’annexe III sont
 
 régies par la procédure suivante:
+
+16
+
 a.
 
 les amendements à l’annexe III sont proposés et adoptés conformément à la
@@ -978,20 +980,17 @@ toute décision de modifier l’annexe III est immédiatement communiquée aux
 Parties par le Dépositaire. L’amendement entre en vigueur pour toutes les
 Parties à la date indiquée dans la décision.
 
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
+
+0.916.21
+
 6 Si une annexe supplémentaire ou un amendement à une annexe se rapporte à un
 
 amendement à la Convention, ladite annexe supplémentaire ou ledit amendement
 n’entre en vigueur que lorsque l’amendement à la Convention entre lui-même en
 vigueur.
-
-16
-
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
-
 Art. 23
-
-0.916.21
 
 Droit de vote
 
@@ -1037,7 +1036,13 @@ cas, l’organisation et ses Etats membres ne sont pas habilités à exercer con
 
 les organisations régionales d’intégration économique indiquent l’étendue de leur
 compétence à l’égard des questions régies par la Convention. En outre, ces organisations informent le Dépositaire, qui en informe à son tour les Parties, de toute modification pertinente de l’étendue de leur compétence.
+
+17
+
+0.916.21
 Art. 26
+
+Agriculture
 
 Entrée en vigueur
 
@@ -1045,12 +1050,6 @@ Entrée en vigueur
 
 date du dépôt du cinquantième instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion.
-17
-
-0.916.21
-
-Agriculture
-
 2 A l’égard de chaque Etat ou organisation régionale d’intégration économique qui
 ratifie, accepte ou approuve la Convention, ou y adhère, après le dépôt du cinquantième instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la
 Convention entrera en vigueur le quatre-vingt-dixième jour suivant la date du dépôt,
@@ -1090,7 +1089,6 @@ l’Organisation des Nations Unies.
 En foi de quoi, les soussignés, à ce dûment habilités, ont signé la présente Convention.
 Fait à Rotterdam, le dix septembre mil neuf cent quatre-vingt dix-huit.
 (Suivent les signatures)
-
 18
 
 Produits chimiques et pesticides dangereux qui font l’objet du commerce
@@ -1581,13 +1579,11 @@ international. Procédure de consentement préalable
 
 0.916.21
 
-Champ d’application le 17 juin 2005
+Champ d’application le 30 novembre 20052
 Etats parties
 
 Ratification
 Adhésion (A)
-
-Entrée en vigueur
 
 Afrique du Sud
 Allemagne
@@ -1628,9 +1624,6 @@ Finlande
 France
 Gabon
 Gambie
-Ghana
-Grèce
-Guinée
 
 4 septembre
 11 janvier
@@ -1740,9 +1733,6 @@ Guinée
 17 février
 18 décembre
 26 février
-30 mai
-23 décembre
-7 septembre
 
 2005
 2004 A
@@ -1760,9 +1750,6 @@ Guinée
 2004
 2003 A
 2002 A
-2003
-2003
-2000 A
 
 21 juin
 6 mai
@@ -1780,9 +1767,6 @@ Guinée
 17 mai
 17 mars
 24 février
-24 février
-22 mars
-24 février
 
 2005
 2004
@@ -1800,9 +1784,14 @@ Guinée
 2004
 2004
 2004
-2004
-2004
-2004
+
+2
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html
+
 27
 
 0.916.21
@@ -1814,6 +1803,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Ghana
+Grèce
+Guinée
 Guinée équatoriale
 Hongrie
 Iles Cook
@@ -1836,30 +1828,30 @@ Madagascar
 Malaisie
 Mali
 Marshall, Iles
+Maurice
+Mauritanie
 Mexique
 Moldova*
 Mongolie
+Namibie
 Nigéria
 Norvège*
 Nouvelle-Zélandeb
 Oman
+Pakistan
 Panama
 Paraguay
-Pays-Bas
+Pays-Basc
+Pérou
+Pologne
 Portugal
 Qatar
 République tchèque
 Roumanie
-Royaume-Uni
-Rwanda
-Samoa
-Sénégal
-Singapour
-Slovénie
-Soudan
-Suède
-Suisse
 
+30 mai
+23 décembre
+7 septembre
 7 février
 31 octobre
 29 juin
@@ -1882,34 +1874,34 @@ Suisse
 4 septembre
 5 juin
 27 janvier
+5 août
+22 juillet
 4 mai
 27 janvier
 8 mars
+24 juin
 28 juin
 25 octobre
 23 septembre
 31 janvier
+14 juillet
 18 août
 18 août
 20 avril
+14 septembre
+14 septembre
 16 février
 10 décembre
 12 juin
 2 septembre
-17 juin
-7 janvier
-30 mai
-20 juillet
-24 mai
-17 novembre
-17 février
-10 octobre
-10 janvier
 
 28
 
 Entrée en vigueur
 
+2003
+2003
+2000 A
 2003 A
 2000
 2004 A
@@ -1933,29 +1925,29 @@ Entrée en vigueur
 2003
 2003 A
 2005 A
+2005
+2005 A
 2005 A
 2001
+2005
 2001 A
 2001
 2003
 2000 A
+2005
 2000
 2003
 2000
 2005
+2005 A
+2005
 2004 A
 2000
 2003 A
-2004
-2004
-2002 A
-2001
-2005 A
-1999
-2005 A
-2003
-2002
 
+24 février
+22 mars
+24 février
 24 février
 24 février
 27 septembre
@@ -1978,54 +1970,44 @@ Entrée en vigueur
 24 février
 24 février
 24 février
+3 novembre
+20 octobre
 2 août
 27 avril
 24 février
+22 septembre
 24 février
 24 février
 24 février
 24 février
+12 octobre
 24 février
 24 février
 24 février
+13 décembre
+13 décembre
 17 mai
 10 mars
-24 février
-24 février
-15 septembre
-6 avril
-24 février
-24 février
-22 août
-24 février
-18 mai
 24 février
 24 février
 
 2004
 2004
 2004
-2005
-2004
-2005
-2004
 2004
 2004
 2004
 2005
 2004
-2004
-2004
-2004
-2004
-2004
-2004
+2005
 2004
 2004
 2004
 2004
 2005
-2005
+2004
+2004
+2004
 2004
 2004
 2004
@@ -2036,14 +2018,21 @@ Entrée en vigueur
 2004
 2005
 2005
+2005
+2005
 2004
-2004
+2005
 2004
 2004
 2004
 2004
 2005
 2004
+2004
+2004
+2005
+2005
+2005
 2005
 2004
 2004
@@ -2056,6 +2045,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Royaume-Uni
+Rwanda
+Samoa
+Sénégal
+Singapour
+Slovénie
+Soudan
+Suède
+Suisse
 Suriname
 Syrie*
 Tanzanie
@@ -2066,6 +2064,15 @@ Ukraine
 Uruguay
 Venezuela
 
+17 juin
+7 janvier
+30 mai
+20 juillet
+24 mai
+17 novembre
+17 février
+10 octobre
+10 janvier
 30 mai
 24 septembre
 26 août
@@ -2077,15 +2084,24 @@ Venezuela
 19 avril
 
 *
-*
 
 a
 b
+c
 
 0.916.21
 
 Entrée en vigueur
 
+2004
+2004
+2002 A
+2001
+2005 A
+1999
+2005 A
+2003
+2002
 2000 A
 2003
 2002
@@ -2096,6 +2112,15 @@ Entrée en vigueur
 2003
 2005 A
 
+15 septembre
+6 avril
+24 février
+24 février
+22 août
+24 février
+18 mai
+24 février
+24 février
 24 février
 24 février
 24 février
@@ -2106,6 +2131,15 @@ Entrée en vigueur
 24 février
 18 juillet
 
+2004
+2004
+2004
+2004
+2005
+2004
+2005
+2004
+2004
 2004
 2004
 2004
@@ -2124,6 +2158,7 @@ Section des traités internationaux, 3003 Berne.
 Exclusion territoriale à l’égard des îles Féroé et du Groenland.
 Exclusion territoriale; la présente ratification ne visera pas les Tokélaou tant que le
 Gouvernement néo-zélandais n’aura pas déposé une déclaration à cet effet.
+Pour le Royaume en Europe
 
 29
 
