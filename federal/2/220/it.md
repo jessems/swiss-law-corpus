@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20050701-it-pdf-a.pdf"
+version: "2005-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20051201/it/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20051201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di complemento del Codice civile svizzero
 220
 
 (Libro quinto: Diritto delle obbligazioni)
-del 30 marzo 1911 (Stato 3 maggio 2005)
+del 30 marzo 1911 (Stato 29 novembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto i messaggi del Consiglio federale del 3 marzo 1905 e del 1° giugno 1909,
@@ -3152,7 +3152,7 @@ cui è destinata.
 39
 40
 
-Introdotto dall'art. 32 n. 2 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in
+Introdotto dall’art. 32 n. 2 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in
 vigore dal 1° giu. 2005 (RS 444.1).
 RS 444.1
 
@@ -3358,7 +3358,7 @@ vizio, ma in ogni caso in 30 anni dopo la conclusione del contratto.42
 48
 
 RS 444.1
-Introdotto dall'art. 32 n. 2 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in
+Introdotto dall’art. 32 n. 2 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in
 vigore dal 1° giu. 2005 (RS 444.1).
 
 Codice delle obbligazioni
@@ -12062,20 +12062,17 @@ il consenso scritto del coniuge, dato nel singolo caso, anticipatamente
 o al più tardi simultaneamente, a meno che i coniugi siano separati da
 sentenza giudiziale.
 
-2 Questo consenso non è richiesto per la fideiussione prestata da una
-
-persona iscritta nel registro di commercio in qualità di titolare di una
-ditta individuale, di socio di una società in nome collettivo, di socio
-illimitatamente responsabile di una società in accomandita, di amministratore o di direttore di una società anonima, di amministratore di
-una società in accomandita per azioni o di socio gerente di una società
-a garanzia limitata.
+2 ...183
 3 Per le modificazioni successive di una fideiussione, il consenso del
 
 coniuge è richiesto soltanto se la somma garantita deve essere aumentata o una fideiussione semplice trasformata in solidale o se la modificazione ha per effetto di diminuire notevolmente le garanzie.
-4 ...183
+4 ...184
+
 183
 
-Abrogato dal n. II della LF del 5 ott. 1984 che modifica il CC
+Abrogato dal n. I della LF del 17 giu. 2005 (Fideiussione. Consenso del coniuge),
+con effetto dal 1° dic. 2005 (RU 2005 5097 5098; FF 2004 4383 4393).
+184 Abrogato dal n. II della LF del 5 ott. 1984 che modifica il CC
 (RU 1986 122; FF 1979 II 1119).
 
 173
@@ -12310,7 +12307,7 @@ pagato.
 tratto individuale di lavoro, il creditore è inoltre responsabile se per
 aver omessa la sorveglianza sul lavoratore alla quale era tenuto o la
 diligenza che si poteva pretendere da lui, il debito sia nato o abbia
-raggiunto una cifra che altrimenti non si sarebbe verificata.184
+raggiunto una cifra che altrimenti non si sarebbe verificata.185
 3 Il creditore deve consegnare al fideiussore, che lo paga, i documenti
 
 atti all’esercizio dei suoi diritti e dargli le informazioni occorrenti. Egli
@@ -12318,7 +12315,7 @@ deve altresì consegnare i pegni e le altre garanzie che esistevano allorché fu
 in seguito specialmente per il credito assicurato, oppure fare quanto
 occorre per il loro trasferimento. Sono riservati i diritti di pegno e di
 
-184
+185
 
 Nuovo testo giusta il n. II art. 1 n. 12 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972
 (in fine al presente Codice, disp. fin. e trans. tit. X).
@@ -12543,7 +12540,7 @@ Art. 511
 III. Fideiussione
 senza termine
 
-1 Se la fideiussione fu stipulata a tempo indeterminato185 e il debito
+1 Se la fideiussione fu stipulata a tempo indeterminato186 e il debito
 
 principale è scaduto, il fideiussore può pretendere che il creditore,
 entro il termine di quattro settimane, faccia valere in via giuridica il
@@ -12579,7 +12576,7 @@ ha lo stesso diritto di disdetta come in materia di fideiussioni senza
 termine per pubblici uffici.
 4 Sono riservate le convenzioni contrarie.
 
-185
+186
 
 RU 1958 748
 
@@ -12632,13 +12629,13 @@ zioni sui debiti di giuoco.
 
 nella Svizzera protezione, solo quando la competente autorità svizzera
 abbia permesso la vendita dei biglietti.
-Art. 515a186
+Art. 515a187
 D. Gioco nelle
 case da gioco,
 prestiti delle
 case da gioco
 
-186
+187
 
 182
 
@@ -12693,12 +12690,12 @@ tendere un capitale eguale a quello, che si richiederebbe al momento
 della dichiarazione di fallimento per la costituzione di un’eguale
 rendita vitalizia presso un accreditato istituto di assicurazioni.
 Art. 519
-2. Cedibilità 187
+2. Cedibilità 188
 
 1 Il creditore della rendita vitalizia può ceder l’esercizio dei suoi diritti
 
 salvo patto in contrario.
-2 ...188
+2 ...189
 
 Art. 520
 IV. Rendite vitalizie secondo la
@@ -12706,15 +12703,15 @@ legge sul contratto di assicurazione
 
 Le disposizioni di questa legge sul contratto di rendita vitalizia non si
 applicano ai contratti di rendita vitalizia regolati dalla legge federale
-del 2 aprile 1908189 sul contratto di assicurazione, salvo quanto è
+del 2 aprile 1908190 sul contratto di assicurazione, salvo quanto è
 prescritto circa la pignorabilità della rendita.
 
-187
+188
 
 Nuovo testo giusta il n. 6 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997
 (RU 1995 1227 1307; FF 1991 III 1).
-188 Abrogato dal n. 6 dell’all. alla LF del 16 dic. 1995 (RU 1995 1227 ; FF 1991 III 1).
-189 RS 221.229.1
+189 Abrogato dal n. 6 dell’all. alla LF del 16 dic. 1995 (RU 1995 1227 ; FF 1991 III 1).
+190 RS 221.229.1
 
 183
 
@@ -13202,7 +13199,7 @@ Codice delle obbligazioni
 220
 
 Parte terza:
-Delle società commerciali e della società cooperativa190
+Delle società commerciali e della società cooperativa191
 Titolo ventesimoquarto: Della società in nome collettivo
 Capo primo: Nozione e costituzione
 Art. 552
@@ -13258,7 +13255,7 @@ la menzione d’ogni disposizione che limitasse la facoltà di rappresentare la 
 Art. 555
 II. Rappresentanza
 
-190
+191
 
 Delle disposizioni riguardanti la facoltà di rappresentare la società,
 possono essere menzionate nel registro di commercio solo quelle che
@@ -13492,7 +13489,7 @@ tà.
 3 I diritti dei creditori della società nel fallimento del singolo socio
 
 sono determinati dalle disposizioni della legge federale dell’11 aprile
-1889191 sulla esecuzione e sul fallimento.
+1889192 sulla esecuzione e sul fallimento.
 Art. 572
 D. Condizione
 dei creditori
@@ -13536,7 +13533,7 @@ dev’essere notificato dai soci per l’iscrizione nel registro di commercio.
 
 può, ad istanza d’una parte, ordinare misure provvisionali.
 
-191
+192
 
 RS 281.1
 
@@ -14127,14 +14124,14 @@ Codice delle obbligazioni
 
 220
 
-Titolo ventesimosesto: Della società anonima192
+Titolo ventesimosesto: Della società anonima193
 Capo primo: Disposizioni generali
 Art. 620
 A. Nozione
 
 1 La società anonima è quella che si forma sotto una ditta propria, il
 
-cui capitale (capitale azionario193), anticipatamente determinato, si
+cui capitale (capitale azionario194), anticipatamente determinato, si
 divide in parti (azioni) e per i debiti della quale non risponde se non il
 patrimonio sociale.
 2 Gli azionisti sono tenuti soltanto alle prestazioni statutarie e non sono
@@ -14142,7 +14139,7 @@ patrimonio sociale.
 personalmente responsabili dei debiti della società.
 3 La società anonima può proporsi anche un fine non economico.
 
-Art. 621194
+Art. 621195
 B. Capitale
 minimo
 
@@ -14162,21 +14159,21 @@ essere convertite nella forma al portatore o azioni al portatore nella
 forma nominativa.
 4 Il valore nominale dell’azione non può essere inferiore a 1 cente-
 
-simo.195
+simo.196
 5 I titoli delle azioni devono essere sottoscritti da almeno un ammini-
 
 stratore. La società può stabilire che, anche ove si tratti d’azioni emesse in gran numero, una firma almeno sia autografa.
 
-192
 193
+194
 
 Vedi le disp. fin. di detto Titolo alla fine del presente testo.
 Nuovo termine giusta il n. II 1 della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713). Di detta modificazione è tenuto conto in tutto il
 presente testo.
-194 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+195 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-195 Nuovo testo giusta il n. I della LF del 15 dic. 2000, in vigore dal 1° mag. 2001
+196 Nuovo testo giusta il n. I della LF del 15 dic. 2000, in vigore dal 1° mag. 2001
 (RU 2001 1047; FF 2000 3765 n. 2.2.1 4798).
 
 205
@@ -14202,7 +14199,7 @@ di emissione
 1 Le azioni possono emettersi solo per il loro valore nominale o per
 
 somma superiore. Rimane riservata l’emissione di nuove azioni destinate a sostituire quelle annullate.
-2 e 3 196
+2 e 3 197
 
 Art. 625
 D. Numero degli
@@ -14211,7 +14208,7 @@ azionisti
 1 All’atto
 
 della costituzione della società, il numero degli azionisti
-deve raggiungere almeno quello necessario alla composizione del consiglio d’amministrazione197 e dell’ufficio di revisione in conformità
+deve raggiungere almeno quello necessario alla composizione del consiglio d’amministrazione198 e dell’ufficio di revisione in conformità
 dello statuto, esso non può, in nessun caso, essere inferiore a tre.
 
 2 Quando in seguito il numero degli azionisti scenda sotto questo mi-
@@ -14221,14 +14218,14 @@ istanza d’un azionista o d’un creditore, pronunciare lo scioglimento
 della società, a meno che questa entro un congruo termine si ponga in
 consonanza alla legge. Qualora sia proposta l’azione, il giudice può, ad
 istanza d’una parte, ordinare misure provvisionali.
-Art. 626198
+Art. 626199
 E. Statuto
 I. Disposizioni
 richieste dalla
 legge
 
-196
 197
+198
 
 Lo statuto deve contenere disposizioni sui punti seguenti:
 1.
@@ -14260,7 +14257,7 @@ Abrogati dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
 Nuovo termine giusta il n. II 3 della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713). Di detta modificazione è tenuto conto in tutto il
 presente testo.
-198 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+199 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 206
@@ -14273,7 +14270,7 @@ Codice delle obbligazioni
 
 la forma nella quale devono essere fatte le pubblicazioni sociali.
 
-Art. 627199
+Art. 627200
 II. Altre
 disposizioni
 1. In genere
@@ -14336,13 +14333,13 @@ speciali
 1 Qualora un azionista conferisca una quota in natura, lo statuto deve
 
 indicare l’oggetto e la stima di questo conferimento come pure il nome
-del conferente e le azioni che gli sono attribuite.200
+del conferente e le azioni che gli sono attribuite.201
 
-199
+200
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-200 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+201 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 207
@@ -14354,7 +14351,7 @@ Codice delle obbligazioni
 2 Qualora la società assuma o si proponga di assumere beni da azio-
 
 nisti o da terzi, lo statuto deve indicare l’oggetto di questa assunzione,
-il nome dell’alienante e la controprestazione della società.201
+il nome dell’alienante e la controprestazione della società.202
 3 Qualora, al momento della costituzione della società, siano pattuiti
 
 speciali vantaggi a favore dei promotori o d’altre persone, lo statuto
@@ -14362,8 +14359,8 @@ deve indicare i nomi dei beneficiari e, in modo preciso, il contenuto ed
 il valore di siffatti vantaggi.
 4 L’assemblea generale può decidere, dopo dieci anni, di abrogare le
 
-disposizioni statutarie concernenti i conferimenti in natura o le assunzioni di beni.202
-Art. 629203
+disposizioni statutarie concernenti i conferimenti in natura o le assunzioni di beni.203
+Art. 629204
 F. Costituzione
 I. Atto
 costitutivo
@@ -14389,7 +14386,7 @@ missione;
 i conferimenti sono stati effettuati conformemente a quanto
 richiesto dalla legge e dallo statuto.
 
-Art. 630204
+Art. 630205
 2. Sottoscrizione
 delle azioni
 
@@ -14403,15 +14400,15 @@ della categoria e del prezzo d’emissione delle azioni;
 
 l’impegno incondizionato di effettuare un conferimento corrispondente al prezzo d’emissione.
 
-Art. 631205
+Art. 631206
 II. Documenti
 giustificativi
 
-201
 202
 203
 204
 205
+206
 
 208
 
@@ -14437,7 +14434,7 @@ Codice delle obbligazioni
 2 All’atto costitutivo devono essere acclusi lo statuto, la relazione sulla
 
 costituzione, l’attestazione di verifica, i contratti riguardanti i conferimenti in natura e i contratti esistenti di assunzione di beni.
-Art. 632206
+Art. 632207
 III. Conferimenti
 1. Conferimento
 minimo
@@ -14448,20 +14445,20 @@ liberato almeno il 20 per cento del valore nominale di ogni azione.
 2 In ogni caso, la somma dei conferimenti effettuati non deve essere
 
 inferiore a 50 000 franchi.
-Art. 633207
+Art. 633208
 2. Prestazione
 dei conferimenti
 a. Versamenti
 
 1 I conferimenti in denaro devono essere depositati presso un istituto
 
-soggetto alla legge federale su le banche e le casse di risparmio208 ed
+soggetto alla legge federale su le banche e le casse di risparmio209 ed
 essere tenuti a disposizione esclusiva della società.
 2 L’istituto
 
 può consegnare questa somma alla società solo dopo
 l’iscrizione di quest’ultima nel registro di commercio.
-Art. 634209
+Art. 634210
 
 b. Conferimenti
 in natura
@@ -14483,7 +14480,7 @@ registro fondiario;
 
 sia stata esibita una relazione sulla costituzione con attestazione di verifica.
 
-Art. 634a210
+Art. 634a211
 c. Conferimenti
 ulteriori
 
@@ -14493,11 +14490,11 @@ ferimenti ulteriori relativi alle azioni non interamente liberate.
 2 Il conferimento ulteriore può essere effettuato in denaro, in natura o
 
 mediante compensazione.
-206
 207
 208
 209
 210
+211
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
@@ -14515,7 +14512,7 @@ Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 
 Codice delle obbligazioni
 
-Art. 635211
+Art. 635212
 3. Verifica dei
 conferimenti
 a. Relazione
@@ -14535,20 +14532,20 @@ l’esistenza del debito e la sua compensabilità;
 
 le ragioni e l’adeguatezza dei vantaggi speciali accordati a promotori o ad altri.
 
-Art. 635a212
+Art. 635a213
 b. Attestazione
 di verifica
 
 Un revisore verifica la relazione sulla costituzione e attesta per scritto
 che è completa e conforme alla realtà.
-Art. 636 a 639213
+Art. 636 a 639214
 Art. 640
 
 G. Iscrizione nel
 registro di
 commercio
 I.
-Notificazione214
+Notificazione215
 
 1 La società dev’essere iscritta nel registro di commercio del luogo in
 
@@ -14571,18 +14568,18 @@ l’atto costitutivo e i suoi allegati;
 
 la prova che sono stati nominati gli amministratori e i membri
 dell’ufficio di revisione, con l’indicazione del domicilio o della
-sede e, per gli amministratori, della cittadinanza.215
+sede e, per gli amministratori, della cittadinanza.216
 
 4 Le persone incaricate di rappresentare la società devono essere noti-
 
 ficate. Se esse sono state designate dal consiglio d’amministrazione,
 alla notificazione sarà unito l’originale o la copia autentica del processo verbale.
 
-211
 212
 213
 214
 215
+216
 
 210
 
@@ -14600,7 +14597,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 641216
+Art. 641217
 II. Contenuto
 dell’iscrizione
 
@@ -14659,13 +14656,13 @@ luogo dove si trovano, con richiamo all’iscrizione della sede principale.
 2 La notificazione per l’iscrizione dev’essere fatta dagli amministratori
 
 incaricati di rappresentare la società.
-3 ...217
+3 ...218
 
-216
+217
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-217 Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro (RS 272).
+218 Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro (RS 272).
 
 211
 
@@ -14678,7 +14675,7 @@ H. Acquisto
 della personalità
 I. Momento;
 mancanza dei
-requisiti218
+requisiti219
 
 1 La società acquista la personalità giuridica soltanto con l’iscrizione
 
@@ -14721,7 +14718,7 @@ solido.
 società anonima da costituire e se la società stessa le assume nel termine di tre mesi dall’iscrizione nel registro di commercio, coloro che
 le hanno contratte ne sono liberati e la sola società anonima ne è responsabile.
 
-218
+219
 
 212
 
@@ -14732,14 +14729,14 @@ Codice delle obbligazioni
 
 220
 
-Art. 646219
+Art. 646220
 Art. 647
 J. Modificazione
-dello statuto220
+dello statuto221
 
 1 Ogni deliberazione dell’assemblea generale o del consiglio d’ammi-
 
-nistrazione che modifichi lo statuto deve risultare da un atto pubblico.221
+nistrazione che modifichi lo statuto deve risultare da un atto pubblico.222
 2 La deliberazione dev’essere notificata dal consiglio d’amministrazio-
 
 ne all’ufficio del registro di commercio; questo deve iscriverla sulla
@@ -14748,8 +14745,8 @@ conto.
 3 La deliberazione ha effetto, anche in confronto dei terzi, già con la
 
 sua iscrizione nel registro di commercio.
-Art. 648 e 649222
-Art. 650223
+Art. 648 e 649223
+Art. 650224
 K. Aumento del
 capitale
 azionario
@@ -14793,16 +14790,16 @@ che gli sono attribuite;
 
 in caso di assunzione di beni, il suo oggetto, il nome dell’alienante e la controprestazione della società;
 
-219
 220
+221
 
 Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-221 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+222 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-222 Abrogati dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
-223 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+223 Abrogati dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
+224 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 213
@@ -14831,7 +14828,7 @@ le condizioni per l’esercizio di diritti d’opzione acquistati contrattualmen
 3 Qualora l’aumento del capitale non sia iscritto nel registro di com-
 
 mercio nel termine di tre mesi, la deliberazione dell’assemblea generale decade.
-Art. 651224
+Art. 651225
 2. Aumento
 autorizzato
 a. Base statutaria
@@ -14854,7 +14851,7 @@ dal quale le nuove azioni danno diritto a un dividendo.
 4 Entro i limiti dell’autorizzazione, il consiglio d’amministrazione può
 procedere ad aumenti del capitale azionario. Esso emana le disposizioni necessarie che non fossero contenute nella deliberazione dell’assemblea generale.
 
-Art. 651a225
+Art. 651a226
 b. Adeguamento
 dello statuto
 
@@ -14865,11 +14862,11 @@ zione riduce in misura corrispondente nello statuto l’ammontare nominale del c
 
 strazione decide l’abrogazione della relativa disposizione statutaria.
 
-224
+225
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-225 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+226 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 214
@@ -14878,7 +14875,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 652226
+Art. 652227
 3. Disposizioni
 comuni
 a. Sottoscrizione
@@ -14898,7 +14895,7 @@ riferisce parimenti.
 3 La scheda di sottoscrizione che non fissa un termine perde il suo
 
 carattere vincolante tre mesi dopo che sia stata firmata.
-Art. 652a227
+Art. 652a228
 b. Prospetto
 d’emissione
 
@@ -14945,11 +14942,11 @@ la deliberazione relativa all’emissione di nuove azioni.
 
 limitata di persone.
 
-226
+227
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-227 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+228 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 215
@@ -14958,7 +14955,7 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 
 Codice delle obbligazioni
 
-Art. 652b228
+Art. 652b229
 c. Diritto
 d’opzione
 
@@ -14973,7 +14970,7 @@ Nessuno dev’essere avvantaggiato o svantaggiato in modo incongruo
 dalla soppressione del diritto d’opzione.
 3 La società non può, in seguito a limitazione statutaria della trasferibilità delle azioni nominative, impedire l’esercizio del diritto di acquistare azioni all’azionista cui lo abbia concesso.
 
-Art. 652c229
+Art. 652c230
 d. Prestazione
 dei conferimenti
 
@@ -14986,18 +14983,18 @@ capitale proprio
 
 1 Il capitale azionario può essere aumentato anche mediante conver-
 
-Art. 652d230
+Art. 652d231
 sione di capitale proprio liberamente disponibile.
 2 La prova della copertura dell’ammontare dell’aumento è addotta con
 
 il conto annuale nella versione approvata dagli azionisti o, se questo
 conto risale a più di sei mesi, con un bilancio intermedio verificato.
-Art. 652e231
+Art. 652e232
 f. Relazione
 sull’aumento
 del capitale
 
-228
+229
 
 Il consiglio d’amministrazione dà in una relazione scritta ragguagli su:
 1.
@@ -15021,11 +15018,11 @@ esercitati o soppressi;
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-229 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 230 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 231 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+232 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 216
@@ -15039,7 +15036,7 @@ Codice delle obbligazioni
 le ragioni e l’adeguatezza dei vantaggi speciali accordati a
 singoli azionisti o ad altri.
 
-Art. 652f232
+Art. 652f233
 g. Attestazione
 di verifica
 
@@ -15051,7 +15048,7 @@ attesta per scritto che è completa e conforme alla realtà.
 nuovo capitale azionario sono effettuati in denaro, il capitale azionario
 non è aumentato al fine di procedere ad un’assunzione di beni e i diritti
 d’opzione non sono limitati o soppressi.
-Art. 652g233
+Art. 652g234
 h. Modificazione
 dello statuto
 e accertamenti
@@ -15082,7 +15079,7 @@ pubblico devono essere acclusi lo statuto modificato, la
 relazione sull’aumento, l’attestazione di verifica, come pure i contratti
 riguardanti i conferimenti in natura e i contratti esistenti di assunzione
 di beni.
-Art. 652h234
+Art. 652h235
 
 i. Iscrizione nel
 registro di
@@ -15098,13 +15095,13 @@ commercio la modificazione dello statuto e gli accertamenti da lui
 fatti.
 2 Alla notificazione si devono unire:
 
-232
+233
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-233 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 234 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+235 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 217
@@ -15126,7 +15123,7 @@ una copia autentica dello statuto modificato.
 azioni emesse prima dell’iscrizione dell’aumento del capitale
 sono nulle; la nullità non influisce sugli obblighi derivanti dalla loro
 sottoscrizione.
-Art. 653235
+Art. 653236
 
 II. Aumento
 condizionale
@@ -15145,7 +15142,7 @@ di acquistare nuove azioni (diritti di conversione o d’opzione).
 cui tali diritti di conversione o d’opzione sono esercitati e in cui gli
 obblighi di conferimento sono adempiuti mediante compensazione o in
 denaro.
-Art. 653a236
+Art. 653a237
 2. Limiti
 
 1 L’ammontare nominale di cui il capitale azionario può essere aumen-
@@ -15155,10 +15152,10 @@ esistente.
 2 Il conferimento effettuato deve corrispondere almeno al valore nomi-
 
 nale.
-Art. 653b237
+Art. 653b238
 3. Base statutaria 1 Lo statuto deve indicare:
 
-235
+236
 
 1.
 
@@ -15186,9 +15183,9 @@ la limitazione della trasferibilità delle nuove azioni nominative.
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-236 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 237 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+238 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 218
@@ -15214,7 +15211,7 @@ i criteri secondo i quali va calcolato il prezzo d’emissione.
 nulli i diritti di conversione o d’opzione accordati prima
 dell’iscrizione nel registro di commercio della disposizione statutaria
 sull’aumento condizionale del capitale.
-Art. 653c238
+Art. 653c239
 4. Tutela degli
 azionisti
 
@@ -15231,7 +15228,7 @@ soppresso in caso di gravi motivi.
 aumento condizionale del capitale, e la limitazione o soppressione del
 diritto preferenziale di sottoscrizione non devono avvantaggiare o
 svantaggiare alcuno in modo incongruo.
-Art. 653d239
+Art. 653d240
 5. Tutela dei
 titolari di un
 diritto di
@@ -15252,11 +15249,11 @@ di conversione è abbassato o una compensazione adeguata è accordata
 in altro modo ai titolari oppure se anche gli azionisti subiscono lo
 stesso pregiudizio.
 
-238
+239
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-239 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+240 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 219
@@ -15265,7 +15262,7 @@ Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 
 Codice delle obbligazioni
 
-Art. 653e240
+Art. 653e241
 6. Attuazione
 dell’aumento
 a. Esercizio
@@ -15279,11 +15276,11 @@ dichiarazione vi si riferisce parimenti.
 2 I conferimenti in denaro o mediante compensazione si effettuano
 
 presso un istituto bancario soggetto alla legge federale su le banche e
-le casse di risparmio241.
+le casse di risparmio242.
 3 I diritti dell’azionista nascono non appena sia stato adempiuto l’ob-
 
 bligo del conferimento.
-Art. 653f 242
+Art. 653f 243
 b. Attestazione
 di verifica
 
@@ -15294,7 +15291,7 @@ l’emissione delle nuove azioni sia avvenuta conformemente alla legge,
 allo statuto e, qualora fosse necessario, al prospetto d’emissione.
 2 Egli attesta per scritto tale conformità.
 
-Art. 653g243
+Art. 653g244
 c. Adeguamento
 dello statuto
 
@@ -15309,16 +15306,16 @@ necessari.
 2 Il pubblico ufficiale accerta nell’atto pubblico che l’attestazione di
 
 verifica contiene le indicazioni richieste.
-Art. 653h244
+Art. 653h245
 d. Iscrizione nel
 registro di
 commercio
 
-240
 241
 242
 243
 244
+245
 
 220
 
@@ -15339,7 +15336,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 653i245
+Art. 653i246
 7. Abrogazione
 
 1 Dopo che un revisore particolarmente qualificato abbia accertato per
@@ -15352,7 +15349,7 @@ revisore contiene le indicazioni richieste.
 Art. 654
 III. Azioni
 privilegiate
-1. Condizioni246
+1. Condizioni247
 
 1 L’assemblea
 
@@ -15367,11 +15364,11 @@ di tutti gli azionisti. Rimane riservato allo statuto di disporre diversamente.
 3 La stessa norma vale in caso di modificazione o di soppressione d’un
 
 privilegio accordato dallo statuto ad una categoria d’azioni.
-Art. 655247
+Art. 655248
 Art. 656
 2. Diritti inerenti
 alle azioni
-privilegiate248
+privilegiate249
 
 1 Le azioni privilegiate danno diritto ai vantaggi che loro sono espres-
 
@@ -15383,14 +15380,14 @@ alle azioni ordinarie.
 dividendi, con o senza diritto a sopraddividendi, e in quella dell’avanzo della liquidazione, come pure a proposito della offerta in opzione di
 nuove azioni che fossero emesse.
 
-245
+246
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-246 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+247 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-247 Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733 784; FF 1983 II 713).
-248 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+248 Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733 784; FF 1983 II 713).
+249 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 221
@@ -15399,7 +15396,7 @@ Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 
 Codice delle obbligazioni
 
-Art. 656a249
+Art. 656a250
 L. Buoni di
 partecipazione
 I. Nozione;
@@ -15417,7 +15414,7 @@ nario, sull’azione e sull’azionista sono applicabili anche al capitale di
 partecipazione, al buono di partecipazione e al partecipante.
 3 I buoni di partecipazione devono essere designati come tali.
 
-Art. 656b250
+Art. 656b251
 II. Capitale di
 partecipazione
 e capitale
@@ -15441,7 +15438,7 @@ somma del capitale azionario e del capitale di partecipazione esistenti.
 5 Il capitale di partecipazione può essere creato mediante la procedura
 
 dell’aumento autorizzato o condizionale.
-Art. 656c251
+Art. 656c252
 III. Statuto
 giuridico del
 partecipante
@@ -15459,13 +15456,13 @@ ottenere ragguagli, di consultare documenti e di proposta.
 generale di ottenere ragguagli, di consultare documenti o di istituire
 una verifica speciale.
 
-249
+250
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-250 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 251 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+252 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 222
@@ -15474,7 +15471,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 656d252
+Art. 656d253
 1 La convocazione all’assemblea generale è comunicata ai partecipanti
 2. Comunicazione della convocazione e delle con l’indicazione degli oggetti all’ordine del giorno e le proposte.
 deliberazioni
@@ -15486,7 +15483,7 @@ disposizione dei partecipanti presso la sede della società e presso
 quella delle sue succursali iscritte nel registro di commercio perché ne
 possano prendere conoscenza. Tale deposito deve essere segnalato
 nella comunicazione destinata ai partecipanti.
-Art. 656e253
+Art. 656e254
 3. Rappresentanza in seno al
 consiglio d’amministrazione
 
@@ -15498,7 +15495,7 @@ a. In genere
 
 1 Lo statuto non deve discriminare i partecipanti rispetto agli azionisti
 
-Art. 656f254
+Art. 656f255
 nella ripartizione dell’utile risultante dal bilancio e dell’avanzo della
 liquidazione, come pure nella sottoscrizione di nuove azioni.
 2 Se vi sono diverse categorie di azioni, i buoni di partecipazione
@@ -15513,7 +15510,7 @@ partecipanti sono assimilati.
 statutari dei partecipanti possono essere soppressi o limitati soltanto
 con il consenso di una speciale assemblea dei partecipanti interessati e
 dell’assemblea generale degli azionisti.
-Art. 656g255
+Art. 656g256
 b. Diritti
 d’opzione
 
@@ -15522,15 +15519,15 @@ d’opzione
 hanno lo stesso diritto d’opzione di cui dispongono in occasione
 dell’emissione di nuove azioni.
 
-252
+253
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
-253 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 254 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 255 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+256 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 223
@@ -15549,7 +15546,7 @@ azionario, o se uno di essi è aumentato in misura maggiore dell’altro, i
 diritti d’opzione devono essere ripartiti in modo da permettere agli
 azionisti e ai partecipanti di conservare la proporzione del capitale
 complessivo che possedevano sino allora.
-Art. 657256
+Art. 657257
 M. Buoni di
 godimento
 
@@ -15573,14 +15570,14 @@ con la maggioranza assoluta di tutti i buoni in circolazione.
 5 Buoni di godimento a favore dei promotori possono essere deliberati
 
 solo nei limiti stabiliti dallo statuto primitivo.
-Art. 658257
-Art. 659258
+Art. 658258
+Art. 659259
 N. Azioni
 proprie
 I. Limitazione
 dell’acquisto
 
-256
+257
 
 1 La società può acquistare azioni proprie solo se possiede capitale
 
@@ -15588,8 +15585,8 @@ proprio liberamente disponibile equivalente all’ammontare dei mezzi
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-257 Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
-258 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+258 Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
+259 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 224
@@ -15606,7 +15603,7 @@ della trasferibilità, il limite massimo è del 20 per cento. Nella misura
 in cui eccedono il 10 per cento del capitale azionario, le azioni proprie
 devono, nel termine di due anni, essere alienate o annullate mediante
 una riduzione del capitale.
-Art. 659a259
+Art. 659a260
 II. Conseguenze
 dell’acquisto
 
@@ -15616,7 +15613,7 @@ sospesi.
 2 La società è tenuta a costituire per le azioni proprie una riserva a sé
 
 stante il cui ammontare corrisponde al loro valore d’acquisto.
-Art. 659b260
+Art. 659b261
 III. Acquisto da
 parte di filiali
 
@@ -15634,7 +15631,7 @@ ultime azioni sono considerate azioni proprie della società acquirente.
 partecipazione maggioritaria.
 
 Capo secondo: Diritti ed obblighi degli azionisti
-Art. 660261
+Art. 660262
 A. Diritto alla
 quota degli utili
 e dell’avanzo
@@ -15651,13 +15648,13 @@ statuto, essi siano destinati ad essere ripartiti fra gli azionisti.
 nale dell’avanzo della liquidazione, in quanto lo statuto non disponga
 un diverso impiego del patrimonio della società disciolta.
 
-259
+260
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-260 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+261 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-261 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+262 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 225
@@ -15675,7 +15672,7 @@ II. Computo
 Salvo diversa disposizione dello statuto, le quote d’utili netti e
 d’avanzo della liquidazione devono essere calcolate in proporzione dei
 versamenti eseguiti sul capitale azionario.
-Art. 662262
+Art. 662263
 
 B. Relazione
 sulla gestione
@@ -15690,7 +15687,7 @@ annuale e, in quanto la legge lo esiga, del conto di gruppo.
 2 Il conto annuale si compone del conto economico, del bilancio e
 
 dell’allegato.
-Art. 662a263
+Art. 662a264
 2. Rendiconto
 regolare
 
@@ -15723,20 +15720,20 @@ la continuità nell’articolazione e nella valutazione;
 6.
 
 il divieto di compensare attivi e passivi, come pure ricavi e
-costi264.
+costi265.
 
 3 In casi fondati, sono ammissibili deroghe ai principi della continuità
 dell’esercizio, della continuità nell’articolazione e nella valutazione, e
 del divieto della compensazione. Esse vanno illustrate nell’allegato.
 4 Valgono inoltre le disposizioni sulla contabilità commerciale.
 
-262
+263
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-263 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+264 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-264 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+265 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 
 226
 
@@ -15744,7 +15741,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 663265
+Art. 663266
 II. Conto
 economico;
 articolazione
@@ -15752,18 +15749,18 @@ minima
 
 1 Il conto economico comprende i ricavi e i costi d’esercizio, quelli
 
-estranei all’esercizio e quelli straordinari266.
+estranei all’esercizio e quelli straordinari267.
 2 Nei ricavi vanno indicati separatamente il ricavo da forniture e pre-
 
 stazioni, il reddito finanziario, nonché l’utile risultante dall’alienazione
-di attivo fisso267.
-3 Nei costi268 vanno indicati separatamente le spese per materiali e
+di attivo fisso268.
+3 Nei costi269 vanno indicati separatamente le spese per materiali e
 merci, le spese per il personale, gli oneri finanziari e gli oneri per
 ammortamenti.
 4 Il conto economico deve far apparire l’utile o la perdita dell’eser-
 
 cizio.
-Art. 663a269
+Art. 663a270
 III. Bilancio;
 articolazione
 minima
@@ -15784,18 +15781,18 @@ come pure nell’utile risultante dal bilancio.
 
 versato, l’ammontare globale delle partecipazioni, dei crediti e dei debiti nei confronti di altre società del gruppo o di azionisti che detengono una partecipazione nella società, i ratei e risconti e la perdita
 risultante dal bilancio.
-Art. 663b270
+Art. 663b271
 IV. Allegato
 
 L’allegato contiene:
 1.
 
-265
 266
 267
 268
 269
 270
+271
 
 l’ammontare globale delle fideiussioni, degli impegni di garanzia e delle costituzioni di pegni a favore di terzi;
 
@@ -15862,13 +15859,13 @@ maggioritaria; da indicare sono altresì le condizioni a cui la
 società ha acquistato o alienato le proprie azioni;
 11. l’ammontare dell’aumento autorizzato e dell’aumento condizionale del capitale;
 12. le altre indicazioni prescritte dalla legge.
-Art. 663c271
+Art. 663c272
 1 Le società con azioni quotate in borsa sono tenute, in quanto li conoV. Rapporti di
 partecipazione in
 scano o li dovrebbero conoscere, ad indicare, nell’allegato del bilancio,
 caso di società
-con azioni 272
-gli azionisti importanti e le loro partecipazioni273.
+con azioni 273
+gli azionisti importanti e le loro partecipazioni274.
 quotate in borsa
 2 Sono azionisti importanti gli azionisti e i gruppi di azionisti legati da
 
@@ -15876,13 +15873,13 @@ convenzioni di voto, la cui partecipazione eccede il 5 per cento
 dell’insieme dei voti. Se lo statuto prevede un limite inferiore, in per
 cento, del numero di azioni nominative (art. 685d cpv. 1), questo limite è determinante per l’obbligo di indicare.
 
-271
+272
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-272 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+273 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-273 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+274 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 
 228
 
@@ -15890,7 +15887,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 663d274
+Art. 663d275
 VI. Rapporto
 annuale
 
@@ -15900,7 +15897,7 @@ situazione economica e finanziaria della società.
 2 Esso menziona gli aumenti del capitale intervenuti nell’esercizio e
 
 riproduce l’attestazione di verifica.
-Art. 663e275
+Art. 663e276
 VII. Conto di
 gruppo
 1. Allestimento
@@ -15945,7 +15942,7 @@ capitale azionario lo richiedano;
 sia necessario per rilevare il più esattamente possibile lo stato
 del patrimonio e i risultati d’esercizio della società.
 
-Art. 663f276
+Art. 663f277
 2. Società
 intermedie
 
@@ -15959,13 +15956,13 @@ non è tenuta ad allestire un proprio conto di gruppo.
 care il proprio conto annuale o azionisti rappresentanti insieme almeno
 il 10 per cento del capitale azionario lo richiedano.
 
-274
+275
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-275 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1993
-(RU 1992 733 784; FF 1983 II 713).
 276 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1993
+(RU 1992 733 784; FF 1983 II 713).
+277 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1993
 (RU 1992 733 784; FF 1983 II 713).
 
 229
@@ -15974,7 +15971,7 @@ Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 
 Codice delle obbligazioni
 
-Art. 663g277
+Art. 663g278
 3. Allestimento
 
 1 Il conto di gruppo è soggetto ai principi del rendiconto regolare.
@@ -15982,7 +15979,7 @@ Art. 663g277
 
 consolidamento e le regole di valutazione. Ove se ne scosti, deve indicarlo nell’allegato e fornire in altro modo i dati necessari per conoscere
 lo stato del patrimonio e i risultati d’esercizio del gruppo.
-Art. 663h278
+Art. 663h279
 VIII. Protezione
 e adeguamento
 
@@ -15995,7 +15992,7 @@ dei motivi.
 
 essere adeguato alle particolarità dell’impresa. Esso deve nondimeno
 avere il contenuto minimo prescritto dalla legge.
-Art. 664279
+Art. 664280
 IX. Valutazione
 1. Spese di
 costituzione,
@@ -16005,7 +16002,7 @@ d’organizzazione
 
 Possono essere iscritte nel bilancio le spese di costituzione, d’aumento
 del capitale e d’organizzazione necessarie per la costituzione, l’ampliamento o la trasformazione dell’impresa. Esse vanno indicate separatamente e devono essere ammortizzate nel termine di cinque anni.
-Art. 665280
+Art. 665281
 
 2. Attivi fissi
 a. In genere
@@ -16013,7 +16010,7 @@ a. In genere
 L’attivo fisso non può essere valutato con un importo superiore al
 prezzo d’acquisto o di costo, da cui vanno dedotti gli ammortamenti
 necessari.
-Art. 665a281
+Art. 665a282
 
 b. Partecipazioni
 
@@ -16024,11 +16021,11 @@ stimenti finanziari.
 
 sono possedute a titolo d’investimento durevole e che procurano
 un’influenza determinante.
-277
 278
 279
 280
 281
+282
 
 230
 
@@ -16050,7 +16047,7 @@ Codice delle obbligazioni
 3 Quote rappresentanti almeno il 20 per cento dei diritti di voto sono
 
 considerate come partecipazioni.
-Art. 666282
+Art. 666283
 3. Scorte
 
 1 Le materie gregge, i prodotti in corso di fabbricazione e quelli finiti,
@@ -16059,7 +16056,7 @@ come pure le merci, non possono essere valutati con un importo superiore al loro
 2 Se tali prezzi sono superiori a quello corrente nel giorno determinan-
 
 te per il bilancio, va considerato quest’ultimo prezzo.
-Art. 667283
+Art. 667284
 4. Titoli
 
 1 I titoli quotati in borsa non possono essere valutati con un importo
@@ -16069,10 +16066,10 @@ il giorno determinante per il bilancio.
 2 I titoli non quotati in borsa non possono essere valutati con un impor-
 
 to superiore al loro prezzo d’acquisto, da cui vanno dedotte le correzioni di valore necessarie.
-Art. 668284
+Art. 668285
 5. ...
 
-Art. 669285
+Art. 669286
 5. Ammortamenti, correzioni
 di valore e
 accantonamenti
@@ -16093,14 +16090,14 @@ garantire durevolmente la prosperità dell’impresa o la ripartizione di
 un dividendo quanto costante possibile, tenendo conto degli interessi
 degli azionisti.
 
-282
+283
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-283 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+284 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-284 Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
-285 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+285 Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
+286 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 231
@@ -16113,7 +16110,7 @@ Codice delle obbligazioni
 
 riori riserve latenti devono essere comunicati in modo dettagliato
 all’ufficio di revisione.
-Art. 670286
+Art. 670287
 6. Rivalutazione
 
 1 Se la metà del capitale azionario e delle riserve legali non è più
@@ -16127,7 +16124,7 @@ deve figurare separatamente nel bilancio come riserva di rivalutazione.
 
 per scritto, a destinazione dell’assemblea generale, che sono adempiute
 le condizioni legali.
-Art. 671287
+Art. 671288
 C. Riserve
 I. Riserve legali
 1. Riserva
@@ -16166,11 +16163,11 @@ andamento degli affari, d’evitare la disoccupazione dei propri dipendenti o d�
 
 3 non si applicano alle società il cui scopo consiste prevalentemente
 nella partecipazione ad altre imprese (società holding).
-286
+287
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-287 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+288 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 232
@@ -16185,13 +16182,13 @@ concessionarie non sono soggette all’obbligo di costituire la riserva.
 6 Gli istituti d’assicurazione costituiscono la riserva in conformità del
 
 piano d’esercizio approvato dalla competente autorità di vigilanza.
-Art. 671a288
+Art. 671a289
 2. Riserva per
 azioni proprie
 
 La riserva per azioni proprie può essere sciolta nella misura dei valori
 d’acquisto se le azioni sono alienate od annullate.
-Art. 671b289
+Art. 671b290
 
 3. Riserva
 di rivalutazione
@@ -16199,7 +16196,7 @@ di rivalutazione
 La riserva di rivalutazione può essere sciolta soltanto se trasformata in
 capitale azionario, nonché mediante riammortamento o alienazione
 degli attivi rivalutati.
-Art. 672290
+Art. 672291
 
 II. Riserve
 statutarie
@@ -16213,7 +16210,7 @@ azionario versato.
 2 Esso può prevedere la costituzione di altre riserve e determinarne la
 
 destinazione e l’impiego.
-Art. 673291
+Art. 673292
 2. A scopo di
 previdenza a
 favore di
@@ -16221,17 +16218,17 @@ lavoratori
 
 Lo statuto può in particolare prevedere anche la costituzione di riserve
 destinate a creare e sostenere istituzioni di previdenza a favore di lavoratori dell’impresa.
-Art. 674292
+Art. 674293
 
 III. Relazione tra
 il dividendo e le
 riserve
 
-288
 289
 290
 291
 292
+293
 
 1 Il dividendo non può essere determinato prima che siano state asse-
 
@@ -16277,7 +16274,7 @@ interessi per il
 periodo
 d’avviamento e
 tantièmes
-I. Dividendi293
+I. Dividendi294
 
 1 Non possono essere attribuiti interessi a favore del capitale azionario.
 
@@ -16289,7 +16286,7 @@ d’avviamento
 
 2 Possono essere prelevati dividendi solo sopra l’utile risultante dal
 
-bilancio e sulle riserve all’uopo costituite.294
+bilancio e sulle riserve all’uopo costituite.295
 Art. 676
 pianto dell’impresa e fino al principio dell’esercizio normale della
 medesima, possono essere espressamente attribuiti agli azionisti interessi, in una misura determinata, da iscriversi nel conto d’impianto.
@@ -16300,11 +16297,11 @@ questi interessi non potranno più essere pagati.
 deliberazione d’aumento del capitale sociale può attribuire alle nuove
 azioni interessi, in una misura determinata, da iscriversi nel conto
 d’impianto, fino ad una data esattamente indicata e che non potrà essere posteriore al principio dell’esercizio dell’impresa ampliata.
-Art. 677295
+Art. 677296
 III. Partecipazione agli utili
 (tantièmes)
 
-293
+294
 
 Quote di utili possono essere attribuite agli amministratori solo se
 prelevate sull’utile risultante dal bilancio, dopo l’assegnazione alla
@@ -16313,9 +16310,9 @@ per cento o della percentuale superiore che fosse prevista nello statuto.
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-294 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 295 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+296 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 234
@@ -16324,7 +16321,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 678296
+Art. 678297
 E. Restituzione
 di prestazioni
 I. In genere
@@ -16342,7 +16339,7 @@ società.
 4 L’obbligo di restituzione si prescrive in cinque anni dal momento in
 
 cui la prestazione è stata ricevuta.
-Art. 679297
+Art. 679298
 II. Partecipazioni 1 Nel fallimento della società gli amministratori devono restituire tutte
 agli utili in caso
 le quote di utili ricevute nel corso dei tre anni che hanno preceduto la
@@ -16383,11 +16380,11 @@ ripetere i parziali versamenti già fatti, ed emettere nuove azioni in
 luogo di quelle così annullate. Qualora i titoli già emessi per le azioni
 annullate non siano restituiti, l’annullamento deve essere pubblicato
 
-296
+297
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-297 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+298 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 235
@@ -16438,13 +16435,13 @@ versato l’intiero valore nominale.
 2 I titoli emessi prima del versamento dell’intiero loro valore nominale
 
 sono nulli. Rimangono riservate le azioni di risarcimento.
-Art. 684298
+Art. 684299
 dello statuto, liberamente trasferibili.
 2 Il trasferimento in virtù di un negozio giuridico può farsi mediante
 
 consegna all’acquirente del titolo girato.
 
-298
+299
 
 236
 
@@ -16455,7 +16452,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 685299
+Art. 685300
 H. Limitazione
 della trasferibilità
 I. Limitazione
@@ -16471,7 +16468,7 @@ forzata.
 
 rente è dubbia e se non sono state fornite le garanzie chieste dalla
 società.
-Art. 685a300
+Art. 685a301
 II. Limitazione
 statutaria
 1. Principi
@@ -16482,7 +16479,7 @@ richieda l’approvazione della società.
 3 Se la società entra in liquidazione, la limitazione della trasferibilità
 
 decade.
-Art. 685b301
+Art. 685b302
 2. Azioni
 nominative non
 quotate in borsa
@@ -16509,13 +16506,13 @@ ria, in virtù del regime matrimoniale dei beni o in un procedimento
 d’esecuzione forzata, la società può respingere la domanda d’approvazione soltanto se offre all’acquirente di assumere le azioni al loro
 valore reale.
 
-299
+300
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-300 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 301 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+302 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 237
@@ -16524,7 +16521,7 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 
 Codice delle obbligazioni
 
-5 L’acquirente302
+5 L’acquirente303
 
 può richiedere che il giudice del luogo in cui la
 società ha la propria sede determini il valore reale. Le spese di stima
@@ -16536,7 +16533,7 @@ mese da quando ha avuto conoscenza del valore reale, l’offerta si considera ac
 7 Lo statuto non può stabilire condizioni che rendano più difficile la
 
 trasferibilità.
-Art. 685c303
+Art. 685c304
 b. Effetti
 
 1 L’alienante conserva la proprietà delle azioni e tutti i diritti connessi
@@ -16550,7 +16547,7 @@ dell’approvazione da parte della società.
 3 L’approvazione si considera accordata se la società non respinge la
 
 relativa domanda entro tre mesi dalla ricezione o se la respinge a torto.
-Art. 685d304
+Art. 685d305
 3. Azioni
 nominative
 quotate
@@ -16566,20 +16563,20 @@ deve essere riconosciuto come azionista, e questo limite è superato.
 2 La società può inoltre rifiutare l’iscrizione nel libro delle azioni se, su
 
 sua domanda, l’acquirente non dichiara espressamente che ha acquistato le azioni in proprio nome e per proprio conto.
-3 Se azioni nominative quotate305 in borsa sono state acquistate per
+3 Se azioni nominative quotate306 in borsa sono state acquistate per
 
 successione, divisione ereditaria o in virtù del regime matrimoniale dei
 beni, l’acquirente non può essere rifiutato come azionista.
 
-302
 303
+304
 
 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-304 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+305 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-305 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+306 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 
 238
 
@@ -16587,7 +16584,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 685e306
+Art. 685e307
 b. Obbligo di
 annunciare
 
@@ -16599,7 +16596,7 @@ dei diritti
 
 1 Se azioni nominative quotate in borsa sono acquistate in borsa, i di-
 
-Art. 685f307
+Art. 685f308
 ritti passano all’acquirente con il trasferimento. Se azioni nominative
 quotate in borsa sono acquistate al di fuori di essa, i diritti passano
 all’acquirente soltanto quando egli ha presentato alla società la
@@ -16619,12 +16616,12 @@ società è tenuta a riconoscere a decorrere dalla decisione giudiziale il
 suo diritto di voto e gli altri diritti connessi con il diritto di voto. Essa è
 inoltre tenuta a risarcire l’acquirente per il danno cagionato in quanto
 non provi che non gli incombe nessuna colpa.
-Art. 685g308
+Art. 685g309
 d. Termine di
 rifiuto
 
 Se la società non rifiuta il riconoscimento entro venti giorni, l’acquirente è riconosciuto come azionista.
-Art. 686309
+Art. 686310
 
 4. Libro delle
 azioni
@@ -16637,15 +16634,15 @@ dei proprietari e degli usufruttuari delle azioni nominative.
 
 l’acquisto in proprietà dell’azione o la costituzione di un usufrutto su
 di essa.
-306
+307
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-307 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 308 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-309 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+309 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+310 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 239
@@ -16659,7 +16656,7 @@ Codice delle obbligazioni
 
 confronti della società si considera azionista o usufruttuario
 soltanto chi è iscritto nel libro delle azioni.
-Art. 686a310
+Art. 686a311
 
 b. Cancellazione
 
@@ -16708,7 +16705,7 @@ alla società solo ove le sia notificato.
 visori nominativi. Il trasferimento di tali certificati soggiace alle norme
 sul trasferimento delle azioni nominative.
 
-310
+311
 
 240
 
@@ -16719,7 +16716,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 689311
+Art. 689312
 1 Negli affari sociali l’azionista esercita i suoi diritti nell’assemblea
 J. Diritti
 personali inerenti
@@ -16734,7 +16731,7 @@ generale
 2 Egli può rappresentare personalmente le proprie azioni nell’assembl1. Principio
 
 ea generale, o farle rappresentare da un terzo, il quale, salvo disposizione contraria dello statuto, non deve necessariamente essere azionista.
-Art. 689a312
+Art. 689a313
 
 2. Legittimazione nei confronti
 della società
@@ -16746,7 +16743,7 @@ scritta dell’azionista.
 2 Può esercitare i diritti sociali inerenti all’azione al portatore chi si
 
 legittima esibendo l’azione. Il consiglio d’amministrazione può stabilire un altro modo di provare il possesso.
-Art. 689b313
+Art. 689b314
 3. Rappresentanza
 dell’azionista
 a. In genere
@@ -16757,7 +16754,7 @@ istruzioni del rappresentato.
 2 Il possessore di un’azione al portatore costituita in pegno, depositata
 
 o prestata può esercitare i diritti sociali soltanto se ne è stato autorizzato dall’azionista con speciale scrittura.
-Art. 689c314
+Art. 689c315
 b. Da parte di un
 membro di un
 organo della
@@ -16768,15 +16765,15 @@ essa dipendente per rappresentarli in un’assemblea generale, la società
 è tenuta a designare altresì una persona indipendente che gli azionisti
 possano scegliere come loro rappresentante.
 
-311
+312
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
-312 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 313 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 314 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+315 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 241
@@ -16785,7 +16782,7 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 
 Codice delle obbligazioni
 
-Art. 689d315
+Art. 689d316
 c. Da parte di un
 depositario
 
@@ -16801,9 +16798,9 @@ del consiglio d’amministrazione.
 3 Sono
 
 considerati rappresentanti depositari gli istituti soggetti alla
-legge federale su le banche e le casse di risparmio316, come pure gli
+legge federale su le banche e le casse di risparmio317, come pure gli
 amministratori professionali di beni.
-Art. 689e317
+Art. 689e318
 d. Comunicazione
 
 1 Gli organi, i rappresentanti indipendenti e i rappresentanti depositari
@@ -16819,7 +16816,7 @@ Art. 690
 4. In caso di
 proprietà
 collettiva e
-d’usufrutto318
+d’usufrutto319
 
 1 Se un’azione è oggetto di proprietà collettiva, le persone che ne sono
 
@@ -16832,7 +16829,7 @@ interessi del medesimo.
 Art. 691
 II. Partecipazione illecita
 
-315
+316
 
 1 Non è lecito rimettere azioni in vista dell’esercizio del diritto di voto,
 
@@ -16840,10 +16837,10 @@ se ciò sia fatto nell’intenzione d’eludere una restrizione di tale diritto.
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-316 RS 952.0
-317 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+317 RS 952.0
+318 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-318 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+319 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 242
@@ -16892,7 +16889,7 @@ nominale, di modo che ogni azione dia diritto ad un voto.
 della società possono essere emesse solo come azioni nominative e il
 loro prezzo d’emissione dev’essere interamente versato. Il valore
 nominale delle altre azioni non può essere più di dieci volte superiore a
-quello delle azioni con diritto di voto privilegiato.319
+quello delle azioni con diritto di voto privilegiato.320
 3 La determinazione del diritto di voto secondo il numero delle azioni
 
 non vale per:
@@ -16912,13 +16909,13 @@ la deliberazione sulla proposta di istituire una verifica speciale;
 4.
 
 la deliberazione sulla questione se debba essere promossa
-un’azione di responsabilità.320
+un’azione di responsabilità.321
 
-319
+320
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-320 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+321 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 243
@@ -16944,7 +16941,7 @@ degli affari non possono dare il voto nelle deliberazioni riguardanti il
 discarico al consiglio d’amministrazione.
 2 Questo divieto non si applica ai revisori.
 
-Art. 696321
+Art. 696322
 IV. Diritti di
 controllo degli
 azionisti
@@ -16962,7 +16959,7 @@ forma prescritta dallo statuto.
 3 Ogni azionista può ancora, nell’anno seguente l’assemblea generale,
 
 esigere dalla società la relazione sulla gestione nella versione approvata dall’assemblea generale e la relazione dei revisori.
-Art. 697322
+Art. 697323
 2. Ragguagli e
 consultazione
 
@@ -16980,11 +16977,11 @@ l’esercizio dei diritti dell’azionista. Possono essere rifiutati se comprome
 di un’autorizzazione espressa dell’assemblea generale o di una decisione del consiglio d’amministrazione, sempreché i segreti d’affari
 siano salvaguardati.
 
-321
+322
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-322 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+323 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 244
@@ -16997,7 +16994,7 @@ Codice delle obbligazioni
 
 richiesta, che i ragguagli siano forniti o la consultazione autorizzata, se
 sono stati rifiutati in modo ingiustificato.
-Art. 697a323
+Art. 697a324
 V. Diritto
 all’istituzione di
 una verifica
@@ -17014,7 +17011,7 @@ suo diritto di ottenere ragguagli o di consultare documenti.
 2 Se l’assemblea generale accede alla proposta, la società od ogni azio-
 
 nista può, entro trenta giorni, chiedere al giudice di designare un controllore speciale.
-Art. 697b324
+Art. 697b325
 2. In caso di
 rifiuto da parte
 dell’assemblea
@@ -17029,7 +17026,7 @@ cento del capitale azionario o azioni per un valore nominale di 2 milioni di fra
 
 ove rendano verosimile che promotori od organi hanno violato la legge
 o lo statuto e danneggiato in tal guisa la società o gli azionisti.
-Art. 697c325
+Art. 697c326
 3. Istituzione
 
 1 Il giudice decide dopo aver sentito la società e la persona che ha pro-
@@ -17042,21 +17039,21 @@ richiesta.
 3 Il giudice può altresì deferire la verifica speciale a più periti congiun-
 
 tamente.
-Art. 697d326
+Art. 697d327
 4. Attività
 
 1 La verifica speciale deve essere effettuata entro un termine utile e
 
 senza perturbare l’andamento degli affari.
-323
+324
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
-324 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 325 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 326 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+327 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 245
@@ -17074,7 +17071,7 @@ fatti rilevanti. In caso di disaccordo, decide il giudice.
 ciale.
 4 Egli è soggetto al dovere di discrezione.
 
-Art. 697e327
+Art. 697e328
 5. Rapporto
 
 1 Il controllore speciale riferisce in modo dettagliato, ma salvaguar-
@@ -17088,7 +17085,7 @@ pertanto sottratti alla consultazione dei richiedenti.
 3 Egli dà alla società e ai richiedenti l’occasione di esprimersi sul rap-
 
 porto appurato e di presentare domande complementari.
-Art. 697f328
+Art. 697f329
 6. Deliberazione
 e comunicazione
 
@@ -17098,7 +17095,7 @@ all’assemblea generale successiva.
 2 Ogni azionista può, nell’anno seguente l’assemblea generale, esigere
 
 dalla società un esemplare del rapporto e delle osservazioni.
-Art. 697g329
+Art. 697g330
 7. Onere delle
 spese
 
@@ -17111,13 +17108,13 @@ parte ai richiedenti.
 
 ne sopporta le spese.
 
-327
+328
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-328 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 329 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+330 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 246
@@ -17126,7 +17123,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 697h330
+Art. 697h331
 K. Pubblicazione 1 Dopo essere stati approvati dall’assemblea generale, il conto annuale
 del conto annuale e del conto e il conto di gruppo, accompagnati dalle relazioni dei revisori, devono
 di gruppo
@@ -17184,13 +17181,13 @@ il discarico agli amministratori;
 6.
 
 le deliberazioni sopra le materie ad essa riservate dalla legge o
-dallo statuto.331
+dallo statuto.332
 
-330
+331
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-331 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+332 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 247
@@ -17207,7 +17204,7 @@ all’ordine del
 giorno
 anche ai liquidatori ed ai rappresentanti degli obbligazionisti.
 1. Diritto
-2 L’assemblea generale ha luogo ogni anno, entro sei mesi dalla chiue obbligo332
+2 L’assemblea generale ha luogo ogni anno, entro sei mesi dalla chiue obbligo333
 
 sura dell’esercizio annuale; ogni qualvolta lo richieda il bisogno, si
 convocano assemblee straordinarie.
@@ -17217,11 +17214,11 @@ cento del capitale azionario, possono pure chiedere per scritto la convocazione 
 per un valore nominale di 1 milione di franchi possono chiedere
 l’iscrizione di un oggetto all’ordine del giorno. La convocazione e
 l’iscrizione all’ordine del giorno devono essere chieste per scritto,
-indicando l’oggetto e le proposte.333
+indicando l’oggetto e le proposte.334
 4 Qualora il consiglio d’amministrazione non dia seguito entro un congruo termine a siffatta domanda, la convocazione sarà ordinata dal
 giudice ad istanza dei richiedenti.
 
-Art. 700334
+Art. 700335
 2. Forma
 
 1 La convocazione dell’assemblea generale deve farsi nella forma pre-
@@ -17243,13 +17240,13 @@ occorre comunicare anticipatamente le proposte che entrano
 nell’ambito degli oggetti all’ordine del giorno né le discussioni non
 seguite da un voto.
 
-332
+333
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-333 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 334 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+335 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 248
@@ -17269,7 +17266,7 @@ suno vi si opponga, tenere un’assemblea generale anche senza osservare le form
 
 ti, siffatta assemblea può validamente trattare tutti gli argomenti di
 spettanza dell’assemblea generale e deliberare su di essi.
-Art. 702335
+Art. 702336
 III. Misure
 preparatorie;
 processo verbale
@@ -17300,7 +17297,7 @@ le dichiarazioni date a verbale dagli azionisti.
 
 Art. 703
 IV. Deliberazioni e nomine
-1. In genere336
+1. In genere337
 
 Salvo contraria disposizione della legge o dello statuto, l’assemblea
 generale prende le sue deliberazioni e fa le nomine di sua competenza
@@ -17311,7 +17308,7 @@ importanti
 
 1 Una deliberazione dell’assemblea generale approvata da almeno due
 
-Art. 704337
+Art. 704338
 terzi dei voti rappresentati e dalla maggioranza assoluta dei valori
 nominali rappresentati è necessaria per:
 1.
@@ -17330,13 +17327,13 @@ la limitazione della trasferibilità delle azioni nominative;
 
 l’aumento autorizzato o condizionale del capitale;
 
-335
+336
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-336 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 337 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+338 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 249
@@ -17360,7 +17357,7 @@ il trasferimento della sede della società;
 
 8.
 
-... 338
+... 339
 
 2 Le disposizioni statutarie che prevedono, per talune deliberazioni,
 
@@ -17375,7 +17372,7 @@ Art. 705
 V. Revoca del
 consiglio d’amministrazione
 e dell’ufficio
-di revisione339
+di revisione340
 
 1 L’assemblea generale può revocare gli amministratori ed i revisori,
 
@@ -17391,9 +17388,9 @@ dell’assemblea
 generale
 1.
 Legittimazione e
-motivi340
+motivi341
 
-338
+339
 
 1 Il consiglio d’amministrazione ed ogni azionista hanno il diritto di
 
@@ -17418,15 +17415,15 @@ un pregiudizio non giustificati dallo scopo della società;
 4.
 
 sopprimono lo scopo lucrativo della società senza il consenso
-di tutti gli azionisti.341
+di tutti gli azionisti.342
 
 Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal
 1° lug. 2004 (RS 221.301).
-339 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 340 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 341 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+342 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 250
@@ -17435,11 +17432,11 @@ Codice delle obbligazioni
 
 220
 
-3 e 4 ...342
+3 e 4 ...343
 5 L’annullamento per sentenza delle deliberazioni ha effetto per tutti
 
 gli azionisti.
-Art. 706a343
+Art. 706a344
 2. Procedura
 
 1 Il diritto di contestare le deliberazioni si estingue se l’azione non e
@@ -17451,7 +17448,7 @@ designa un rappresentante della società.
 3 In caso di reiezione dell’azione, il giudice, secondo il proprio apprez-
 
 zamento, ripartisce le spese tra la società e l’attore.
-Art. 706b344
+Art. 706b345
 VII. Nullità
 
 Sono nulle in particolare le deliberazioni dell’assemblea generale che:
@@ -17471,10 +17468,10 @@ ammessa dalla legge; o
 non rispettano le strutture fondamentali della società anonima
 o violano le disposizioni sulla protezione del capitale.
 
-B. Il consiglio d’amministrazione345
+B. Il consiglio d’amministrazione346
 Art. 707
 I. In genere
-1. Eleggibilità346
+1. Eleggibilità347
 
 1 Il consiglio d’amministrazione della società si compone di uno o più
 
@@ -17483,17 +17480,17 @@ membri che devono essere azionisti.
 
 loro ufficio, se prima non abbiano acquistato la qualità di azionista.
 
-342
 343
+344
 
 Abrogati dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-344 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
-345 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+345 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 346 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+347 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 251
@@ -17506,7 +17503,7 @@ Codice delle obbligazioni
 
 azionisti, essere membri del consiglio d’amministrazione, ma sono
 eleggibili, in luogo d’esse, i loro rappresentanti.
-Art. 708347
+Art. 708348
 2. Cittadinanza
 e domicilio
 
@@ -17526,7 +17523,7 @@ sere domiciliata in Svizzera ed avere la cittadinanza svizzera.
 
 di commercio assegna alla società un termine per ripristinare la situazione legale; trascorso infruttuosamente tale termine, l’ufficiale la
 dichiara sciolta d’ufficio.
-Art. 709348
+Art. 709349
 3. Rappresentanza di
 categorie e di
 gruppi di
@@ -17540,7 +17537,7 @@ d’amministrazione.
 2 Lo statuto può prevedere disposizioni particolari a protezione delle
 
 minoranze o di singoli gruppi di azionisti.
-Art. 710349
+Art. 710350
 4. Durata del
 mandato
 
@@ -17550,13 +17547,13 @@ traria dello statuto. La durata del mandato non può tuttavia superare i
 sei anni.
 2 È ammessa la rielezione.
 
-347
+348
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-348 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 349 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+350 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 252
@@ -17565,7 +17562,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 711350
+Art. 711351
 5. Uscita di un
 amministratore
 
@@ -17575,7 +17572,7 @@ sia iscritta, l’uscita di un amministratore.
 2 Ove tale notificazione non sia fatta entro trenta giorni, l’amministra-
 
 tore uscente può chiedere direttamente la cancellazione.
-Art. 712351
+Art. 712352
 II. Organizzazione
 1. Presidente
 e segretario
@@ -17586,7 +17583,7 @@ tario. Questi non deve necessariamente appartenere al consiglio.
 2 Lo statuto può disporre che il presidente sia eletto dall’assemblea
 
 generale.
-Art. 713352
+Art. 713353
 2. Decisioni
 
 1 Le decisioni del consiglio d’amministrazione sono prese a maggio-
@@ -17599,21 +17596,21 @@ un amministratore.
 3 Sulle discussioni e decisioni è tenuto un processo verbale, firmato dal
 
 presidente e dal segretario.
-Art. 714353
+Art. 714354
 3. Decisioni
 nulle
 
 I motivi di nullità delle deliberazioni dell’assemblea generale si applicano per analogia alle decisioni del consiglio di amministrazione.
-Art. 715354
+Art. 715355
 
 4. Diritto di
 convocazione
 
-350
 351
 352
 353
 354
+355
 
 Ogni amministratore può esigere dal presidente, indicando i motivi, la
 convocazione immediata di una seduta.
@@ -17635,7 +17632,7 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 
 Codice delle obbligazioni
 
-Art. 715a355
+Art. 715a356
 5. Diritto di ottenere ragguagli
 e di consultare
 documenti
@@ -17660,7 +17657,7 @@ consultazione, decide il consiglio d’amministrazione.
 
 ministrazione che ampliano il diritto degli amministratori di ottenere
 ragguagli e di consultare i documenti.
-Art. 716356
+Art. 716357
 III. Attribuzioni
 1. In genere
 
@@ -17670,11 +17667,11 @@ non siano attribuiti all’assemblea generale dalla legge o dallo statuto.
 2 Esso gestisce gli affari della società nella misura in cui non abbia
 
 delegato la gestione.
-Art. 716a357
+Art. 716a358
 2. Attribuzioni
 inalienabili
 
-355
+356
 
 1 Il consiglio d’amministrazione ha le attribuzioni inalienabili e irrevo-
 
@@ -17700,9 +17697,9 @@ della rappresentanza;
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-356 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+357 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-357 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+358 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 254
@@ -17717,7 +17714,7 @@ l’alta vigilanza sulle persone incaricate della gestione, in particolare per q
 
 6.
 
-l’allestimento della relazione sulla gestione358, la preparazione
+l’allestimento della relazione sulla gestione359, la preparazione
 dell’assemblea generale e l’esecuzione delle sue deliberazioni;
 
 7.
@@ -17727,7 +17724,7 @@ l’avviso al giudice in caso di eccedenza dei debiti.
 2 Il consiglio d’amministrazione può attribuire la preparazione e l’ese-
 
 cuzione delle sue decisioni o la vigilanza su determinati affari a comitati di amministratori o a singoli amministratori. Provvede per un’adeguata informazione dei suoi membri.
-Art. 716b359
+Art. 716b360
 3. Delega della
 gestione
 
@@ -17742,7 +17739,7 @@ o di creditori della società che giustificano un interesse degno di protezione,
 3 Nella misura in cui non sia stata delegata, la gestione è esercitata
 
 dagli amministratori congiuntamente.
-Art. 717360
+Art. 717361
 IV. Obbligo
 di diligenza e
 di fedeltà
@@ -17754,7 +17751,7 @@ secondo buona fede gli interessi della società.
 2 Devono trattare allo stesso modo gli azionisti che si trovano nella
 
 stessa situazione.
-Art. 718361
+Art. 718362
 V. Rappresentanza
 1. In genere
 
@@ -17764,15 +17761,15 @@ dei terzi. Salvo disposizione contraria dello statuto o del regolamento
 d’organizzazione, ogni amministratore ha il potere di rappresentare la
 società.
 
-358
 359
+360
 
 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-360 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 361 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+362 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 255
@@ -17787,7 +17784,7 @@ tanza a uno o più amministratori (delegati) o a terzi (direttori).
 3 Almeno un amministratore dev’essere autorizzato a rappresentare la
 
 società.
-Art. 718a362
+Art. 718a363
 2. Estensione e
 limitazione
 
@@ -17811,18 +17808,18 @@ Il Consiglio d’amministrazione deve notificare per l’iscrizione all’uffici
 società, producendo una copia autenticata della deliberazione che
 conferisce loro tale facoltà. Esse devono fare la loro firma davanti
 all’ufficio del registro di commercio o produrla autenticata.
-Art. 721363
+Art. 721364
 
 5. Procuratori
 e mandatari
 
 Il consiglio d’amministrazione può nominare procuratori e altri mandatari.
-Art. 722364
+Art. 722365
 
 VI. Responsabilità per il fatto
 degli organi
 
-362
+363
 
 La società risponde del danno che una persona, a cui è affidata la sua
 gestione o rappresentanza, ha cagionato con atti illeciti commessi
@@ -17830,9 +17827,9 @@ nell’esercizio d’incombenze sociali.
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-363 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 364 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+365 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 256
@@ -17841,8 +17838,8 @@ Codice delle obbligazioni
 
 220
 
-Art. 723 e 724365
-Art. 725366
+Art. 723 e 724366
+Art. 725367
 VII. Perdita di
 capitale ed
 eccedenza dei
@@ -17861,8 +17858,8 @@ dell’ufficio di revisione. Ove risulti da tale bilancio che i debiti sociali
 non sono coperti né stimando i beni secondo il valore d’esercizio, né
 stimandoli secondo il valore di alienazione, il consiglio d’amministrazione ne avvisa il giudice, salvo che creditori della società accettino,
 per questa insufficienza d’attivo, di essere relegati a un grado inferiore
-a quello di tutti gli altri creditori della società.367
-Art. 725a368
+a quello di tutti gli altri creditori della società.368
+Art. 725a369
 2. Dichiarazione
 o differimento
 del fallimento
@@ -17879,7 +17876,7 @@ ministrazione del suo potere di disposizione o subordinare le sue decisioni all�
 esige.
 Art. 726
 VIII. Revoca e
-sospensione369
+sospensione370
 
 1 Il consiglio d’amministrazione può in ogni tempo revocare i comitati,
 
@@ -17888,16 +17885,16 @@ i delegati, i direttori e gli altri procuratori e mandatari da esso nominati.
 
 e mandatari nominati dall’assemblea generale, convocando immediatamente quest’ultima.
 
-365
 366
+367
 
 Abrogati dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-367 RU 1993 2766
-368 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+368 RU 1993 2766
+369 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-369 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+370 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 257
@@ -17911,7 +17908,7 @@ Codice delle obbligazioni
 persone revocate o sospese dal loro ufficio.
 
 C. L’ufficio di revisione
-Art. 727370
+Art. 727371
 I. Nomina
 1. In genere
 
@@ -17921,7 +17918,7 @@ l’ufficio di revisione. Essa può eleggere dei supplenti.
 2 Almeno un revisore deve avere in Svizzera il proprio domicilio, la
 
 propria sede o una succursale iscritta nel registro di commercio.
-Art. 727a371
+Art. 727a372
 2. Requisiti
 a. In genere
 
@@ -17933,14 +17930,14 @@ qualificati
 
 1 I revisori devono soddisfare a particolari requisiti professionali se:
 
-Art. 727b372
+Art. 727b373
 1.
 
 la società è debitrice di un prestito in obbligazioni;
 
 2.
 
-le sue azioni sono quotate in borsa373, o
+le sue azioni sono quotate in borsa374, o
 
 3.
 
@@ -17953,14 +17950,14 @@ c. media annua di 200 dipendenti.
 2 Il Consiglio federale fissa i requisiti professionali dei revisori parti-
 
 colarmente qualificati.
-Art. 727c374
+Art. 727c375
 3. Indipendenza
 
-370
 371
 372
 373
 374
+375
 
 258
 
@@ -17984,11 +17981,11 @@ Codice delle obbligazioni
 220
 
 re, né eseguire per essa lavori incompatibili con il mandato di verifica.
-Non possono inoltre accettare vantaggi particolari.375
+Non possono inoltre accettare vantaggi particolari.376
 2 Se un azionista o un creditore lo esige, essi devono altresì essere
 
 indipendenti dalle società che appartengono allo stesso gruppo.
-Art. 727d376
+Art. 727d377
 4. Nomina
 di una società
 commerciale
@@ -18003,7 +18000,7 @@ piano i requisiti professionali prescritti.
 3 Il requisito dell’indipendenza vale sia per tali società sia per tutte le
 
 persone che procedono alla verifica.
-Art. 727e377
+Art. 727e378
 1 La durata del mandato è di tre anni al massimo; essa termina con
 II. Durata del
 mandato,
@@ -18028,22 +18025,22 @@ adempia le condizioni prescritte per le sue funzioni.
 commercio la fine del mandato. Ove tale notificazione non sia fatta
 entro trenta giorni, il revisore uscente può chiedere direttamente la
 cancellazione.
-Art. 727f378
+Art. 727f379
 III. Designazione 1 L’ufficiale del registro di commercio, se apprende che la società non
 da parte del
 dispone di un ufficio di revisione, le assegna un termine per ripristinagiudice
 
 re la situazione legale.
 
-375
+376
 
 Nuovo testo giusta il n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
 1° lug. 2004 (RS 221.301).
-376 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 377 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 378 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+379 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 259
@@ -18060,7 +18057,7 @@ un esercizio. Egli decide secondo il proprio libero apprezzamento.
 4 In caso di gravi motivi, la società può chiedere al giudice la revoca
 
 del revisore da lui nominato.
-Art. 728379
+Art. 728380
 IV. Attribuzioni
 1. Verifica
 
@@ -18072,7 +18069,7 @@ conformi alla legge e allo statuto.
 
 documenti necessari e gli fornisce i ragguagli di cui abbia bisogno; se
 così richiesto, anche per scritto.
-Art. 729380
+Art. 729381
 2. Relazione
 
 1 L’ufficio di revisione riferisce per scritto all’assemblea generale sul
@@ -18081,7 +18078,7 @@ risultato della sua verifica. Esso raccomanda, con o senza riserve, l’approvaz
 2 La relazione menziona il nome delle persone che hanno diretto la
 
 verifica e attesta che sono adempiuti i requisiti professionali e d’indipendenza.
-Art. 729a381
+Art. 729a382
 3. Relazione
 esplicativa
 
@@ -18089,12 +18086,12 @@ L’ufficio di revisione delle società che devono essere verificate da
 revisori particolarmente qualificati allestisce una relazione destinata al
 consiglio d’amministrazione, nel quale commenta l’esecuzione e il
 risultato della verifica.
-Art. 729b382
+Art. 729b383
 
 4. Avvisi
 obbligatori
 
-379
+380
 
 1 Se, nell’ambito della verifica, accerta violazioni della legge o dello
 
@@ -18102,11 +18099,11 @@ statuto, l’ufficio di revisione ne informa per scritto il consiglio d’ammini
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-380 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
-381 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+381 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 382 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+383 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 260
@@ -18118,7 +18115,7 @@ Codice delle obbligazioni
 2 In caso di manifesta eccedenza dei debiti, esso ne dà avviso al giudi-
 
 ce se il consiglio d’amministrazione omette di farlo.
-Art. 729c383
+Art. 729c384
 5. Condizioni
 relative alle
 deliberazioni
@@ -18136,7 +18133,7 @@ zioni sopra menzionate sono nulle; ove nessun revisore sia stato presente, esse 
 
 deliberazione presa all’unanimità l’assemblea generale può
 rinunciare alla presenza di un revisore.
-Art. 730384
+Art. 730385
 
 6. Salvaguardia
 dei segreti
@@ -18150,7 +18147,7 @@ tenuti a salvaguardare i segreti d’affari della società.
 
 abbiano accertato od appreso nell’esecuzione del loro mandato. È fatto
 salvo l’obbligo di ragguagliare un controllore speciale.
-Art. 731385
+Art. 731386
 V. Norme
 speciali
 
@@ -18163,7 +18160,7 @@ l’indipendenza dell’ufficio di revisione.
 2 L’assemblea generale può nominare periti per l’esame della gestione
 
 o di singole parti di essa.
-Art. 731a386
+Art. 731a387
 VI. Verifica del
 conto di gruppo
 
@@ -18172,15 +18169,15 @@ conto di gruppo
 colarmente qualificato ne verifica la conformità con la legge e con le
 regole di consolidamento.
 
-383
+384
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-384 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 385 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-386 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+386 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+387 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 261
@@ -18208,7 +18205,7 @@ modificare conformemente lo statuto.
 
 ciale relazione di revisione che i debiti della società rimarranno interamente coperti nonostante la riduzione del capitale azionario. La relazione di revisione dev’essere allestita da un revisore particolarmente
 qualificato. Questi deve essere presente all’assemblea generale che
-prende la deliberazione.387
+prende la deliberazione.388
 3 Nella deliberazione dev’essere riprodotto il risultato della relazione
 
 di revisione e indicato in che modo dev’essere eseguita la riduzione
@@ -18218,7 +18215,7 @@ del capitale.
 le, dovrà servire esclusivamente ad ammortamenti.
 5 In nessun caso il capitale azionario può essere ridotto ad una somma
 
-inferiore a 100 000 franchi.388
+inferiore a 100 000 franchi.389
 Art. 733
 B. Diffida ai
 creditori
@@ -18233,14 +18230,14 @@ Art. 734
 C. Attuazione
 della riduzione
 
-387
+388
 
 La riduzione del capitale azionario può essere attuata solo dopo che il
 termine assegnato ai creditori sia spirato e che i crediti notificati siano
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-388 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+389 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 262
@@ -18282,7 +18279,7 @@ pubblico;
 
 per la dichiarazione del suo fallimento;
 
-4.389 per sentenza del giudice, quando azionisti che rappresentino
+4.390 per sentenza del giudice, quando azionisti che rappresentino
 insieme il 10 per cento almeno del capitale azionario chiedano
 per gravi motivi lo scioglimento. Il giudice può anche decidere
 un’altra soluzione adeguata e sopportabile dagli interessati;
@@ -18290,14 +18287,14 @@ un’altra soluzione adeguata e sopportabile dagli interessati;
 
 per gli altri motivi previsti dalla legge.
 
-Art. 737390
+Art. 737391
 II. Notificazione
 al registro di
 commercio
 
 Lo scioglimento della società, eccetto che avvenga per fallimento o
 sentenza del giudice, dev’essere notificato dal consiglio d’amministrazione per l’iscrizione nel registro di commercio.
-Art. 738391
+Art. 738392
 
 III. Conseguenze
 
@@ -18305,13 +18302,13 @@ La società sciolta entra in liquidazione, tranne nei casi di fusione, di
 scissione o di trasferimento del suo patrimonio a una corporazione di
 diritto pubblico.
 
-389
+390
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-390 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+391 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-391 Nuovo testo giusta il n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
+392 Nuovo testo giusta il n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
 1° lug. 2004 (RS 221.301).
 
 263
@@ -18334,7 +18331,7 @@ liquidazione
 II. Nomina e
 revoca dei
 liquidatori
-1. Nomina392
+1. Nomina393
 
 1 La
 
@@ -18357,15 +18354,15 @@ curata dall’amministrazione.
 
 avere la facoltà di rappresentare la società. Se nessuno dei liquidatori
 autorizzati a rappresentare la società è domiciliato in Svizzera, il giudice nomina, ad istanza di un azionista o di un creditore, un liquidatore
-che adempia questa condizione.393
+che adempia questa condizione.394
 4 Se la società è sciolta per sentenza del giudice, questi nomina i liqui-
 
-datori.394
+datori.395
 5 In caso di fallimento, la liquidazione spetta all’amministrazione di
 
 questo in conformità delle norme sul fallimento. Gli organi della
 società conservano la facoltà di rappresentarla solo in quanto una rappresentanza da parte loro sia ancora necessaria.
-Art. 741395
+Art. 741396
 2. Revoca
 
 1 L’assemblea generale può revocare in ogni momento i liquidatori da
@@ -18376,15 +18373,15 @@ essa nominati.
 istanza di un azionista il giudice può, quando esistano gravi
 motivi, revocare i liquidatori e, quando occorra, nominarne altri.
 
-392
+393
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
-393 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 394 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 395 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+396 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 264
@@ -18460,7 +18457,7 @@ del patrimonio
 
 zione contraria dello statuto, ripartito tra gli azionisti nella misura dei
 versamenti da essi eseguiti e tenuto conto dei privilegi inerenti a
-determinate categorie di azioni.396
+determinate categorie di azioni.397
 2 La ripartizione non può farsi prima che sia trascorso un anno dal
 
 giorno in cui la diffida ai creditori fu pubblicata per la terza volta.
@@ -18468,7 +18465,7 @@ giorno in cui la diffida ai creditori fu pubblicata per la terza volta.
 
 sore particolarmente qualificato confermi che i debiti sono estinti e
 dalle circostanze può essere dedotto che non è messo in pericolo alcun
-interesse di terzi.397
+interesse di terzi.398
 Art. 746
 IV. Cancellazione nel registro
 di commercio
@@ -18481,7 +18478,7 @@ V. Conservazione dei libri
 
 I libri della società disciolta saranno conservati, per la durata di dieci
 anni, in un luogo sicuro designato dai liquidatori o, in mancanza d’accordo tra di essi, dall’ufficio del registro di commercio.
-Art. 748 a 750398
+Art. 748 a 750399
 
 C. Scioglimento
 senza
@@ -18504,13 +18501,13 @@ esclusa col consenso dell’assemblea generale.
 mità delle norme riguardanti lo scioglimento e dev’essere notificata
 all’ufficio del registro di commercio.
 
-396
+397
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-397 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+398 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-398 Abrogati dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal
+399 Abrogati dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal
 1° lug. 2004 (RS 221.301).
 
 266
@@ -18523,7 +18520,7 @@ Codice delle obbligazioni
 passivo della società è compiuto e la ditta sociale dev’essere cancellata.
 
 Capo sesto: Responsabilità
-Art. 752399
+Art. 752400
 A. Fattispecie
 I. Responsabilità
 per prospetti
@@ -18533,7 +18530,7 @@ Chiunque, in occasione della costituzione di una società o dell’emissione di 
 d’emissione o documenti analoghi indicazioni inesatte, suscettibili
 d’indurre in errore o non conformi ai requisiti legali, è responsabile,
 verso gli acquirenti dei titoli, del danno loro cagionato.
-Art. 753400
+Art. 753401
 
 II. Responsabilità per la
 costituzione
@@ -18560,7 +18557,7 @@ documento contenenti indicazioni inesatte;
 
 contribuendo scientemente a far accettare sottoscrizioni da persone insolventi.
 
-Art. 754401
+Art. 754402
 III. Responsabilità per
 l’amministrazione,
 la gestione e la
@@ -18573,13 +18570,13 @@ singoli azionisti e creditori della stessa, del danno loro cagionato
 mediante la violazione, intenzionale o dovuta a negligenza, dei doveri
 loro incombenti.
 
-399
+400
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-400 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 401 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+402 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 267
@@ -18593,7 +18590,7 @@ Codice delle obbligazioni
 tribuzione è responsabile del danno da questo cagionato, in quanto non
 provi di aver adoperato tutta la diligenza richiesta dalle circostanze
 nello sceglierlo, nell’istruirlo e nel vigilarlo.
-Art. 755402
+Art. 755403
 IV. Responsabilità per la
 revisione
 
@@ -18602,7 +18599,7 @@ gruppo, della costituzione, dell’aumento o della riduzione del capitale
 sono responsabili, sia verso la società sia verso i singoli azionisti e
 creditori della stessa, del danno loro cagionato mediante la violazione,
 intenzionale o dovuta a negligenza, dei doveri loro incombenti.
-Art. 756403
+Art. 756404
 
 B. Danno subito
 dalla società
@@ -18619,7 +18616,7 @@ società.
 dato motivo d’agire in giudizio, il giudice ripartisce le spese, nella
 misura in cui non siano poste a carico del convenuto, tra l’attore e la
 società, secondo il proprio apprezzamento.
-Art. 757404
+Art. 757405
 II. Pretese nel
 fallimento
 
@@ -18631,20 +18628,20 @@ Incombe nondimeno in primo luogo all’amministrazione del fallimento di far val
 
 ogni azionista o creditore della società è legittimato ad esercitarle. Il
 ricavo è destinato dapprima a coprire, secondo le disposizioni della
-legge federale sull’esecuzione e sul fallimento405, le pretese dei creditori che hanno agito in giudizio. All’eccedenza partecipano gli azionisti che hanno agito in giudizio nella misura della loro partecipazione
+legge federale sull’esecuzione e sul fallimento406, le pretese dei creditori che hanno agito in giudizio. All’eccedenza partecipano gli azionisti che hanno agito in giudizio nella misura della loro partecipazione
 alla società; il resto entra nella massa.
 3 È fatta salva la cessione delle pretese della società, giusta l’articolo
 
 260 della legge federale sull’esecuzione e sul fallimento.
-402
+403
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-403 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
-(RU 1992 733 784; FF 1983 II 713).
 404 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-405 RS 281.1
+405 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+(RU 1992 733 784; FF 1983 II 713).
+406 RS 281.1
 
 268
 
@@ -18652,7 +18649,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 758406
+Art. 758407
 III. Effetti del
 discarico
 
@@ -18663,7 +18660,7 @@ conoscenza del discarico.
 2 Il diritto d’agire degli altri azionisti si estingue sei mesi dopo la deli-
 
 berazione di discarico.
-Art. 759407
+Art. 759408
 C. Solidarietà
 e regresso
 
@@ -18694,15 +18691,15 @@ il danno.
 
 zione penale stabilisca una prescrizione più lunga, questa si applica
 anche all’azione civile.
-Art. 761408
+Art. 761409
 
-406
+407
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-407 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+408 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-408 Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro (RS 272).
+409 Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro (RS 272).
 
 269
 
@@ -18716,7 +18713,7 @@ Art. 762
 1 Nelle società anonime nelle quali una corporazione di diritto pubbli-
 
 co, come la Confederazione, un Cantone, un distretto o un Comune, ha
-un interesse pubblico, lo statuto può concedere alla corporazione, anche non azionista, il diritto di delegare una o più persone a rappresentarla nel consiglio d’amministrazione o nell’ufficio di revisione.409
+un interesse pubblico, lo statuto può concedere alla corporazione, anche non azionista, il diritto di delegare una o più persone a rappresentarla nel consiglio d’amministrazione o nell’ufficio di revisione.410
 2 In siffatte società, come pure nelle imprese miste, alle quali una cor-
 
 porazione di diritto pubblico partecipa come azionista, il diritto di
@@ -18725,7 +18722,7 @@ diritto pubblico spetta soltanto a quest’ultima.
 3 Gli amministratori ed i revisori designati dalla corporazione di diritto
 
 pubblico hanno gli stessi diritti e gli stessi doveri di quelli nominati
-dall’assemblea generale.410
+dall’assemblea generale.411
 4 Per gli amministratori ed i revisori designati dalla corporazione di
 
 diritto pubblico, questa risponde verso la società, gli azionisti e i creditori, salvo il regresso secondo il diritto federale o cantonale.
@@ -18745,11 +18742,11 @@ cantonali e amministrati con la cooperazione di pubbliche autorità,
 sebbene il Cantone non assuma la responsabilità sussidiaria per i debiti
 della società.
 
-409
+410
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-410 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+411 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
 
 270
@@ -18851,7 +18848,7 @@ civile o del fallimento di tutti i soci illimitatamente responsabili.
 resto alle disposizioni che reggono lo scioglimento della società anonima; tuttavia solo col consenso dell’amministrazione la società può
 essere sciolta mediante una deliberazione dell’assemblea generale
 prima del termine fissato nello statuto.
-3 ...411
+3 ...412
 
 Art. 771
 E. Disdetta
@@ -18877,7 +18874,7 @@ anticipatamente il capitale sociale.
 socio partecipa al capitale sociale conferendo una quota
 (quota sociale), senza che questa possa considerarsi come una azione.
 
-411
+412
 
 272
 
@@ -19048,7 +19045,7 @@ ch’essi hanno assunto tutte le quote sociali;
 
 che su ogni quota il percento legale o il percento superiore
 determinato dallo statuto è stato versato, a libera disposizione
-della società, alla cassa di depositi designata dal Cantone412 o è
+della società, alla cassa di depositi designata dal Cantone413 o è
 coperto dai conferimenti in natura statutari;
 
 3.
@@ -19105,7 +19102,7 @@ sociali sono state assunte, che su ogni quota il percento legale o il percento s
 conferimenti in natura statutari, e che i versamenti ed i conferimenti in
 natura si trovano a libera disposizione della società.
 
-412
+413
 
 Nei testi tedesco e francese la locuzione «alla cassa di depositi designata dal Cantone»
 manca.
@@ -19168,7 +19165,7 @@ III. Succursali
 
 luogo dove si trovano, con richiamo all’iscrizione della sede principale.
 2 La notificazione per l’iscrizione dev’essere fatta da tutti i gerenti.
-3 ...413
+3 ...414
 
 Art. 783
 H. Acquisto
@@ -19187,7 +19184,7 @@ società da costituire e se la società stessa le assume nel termine di tre
 mesi dall’iscrizione nel registro di commercio, coloro che le hanno
 contratte ne sono liberati e la sola società ne è responsabile.
 
-413
+414
 
 276
 
@@ -19887,7 +19884,7 @@ D. Liquidazione
 
 Alla nomina e alla revoca di liquidatori, alla procedura di liquidazione,
 alla cancellazione della società nel registro di commercio ed alla conservazione dei libri si applicano le disposizioni sulla società anonima.
-Art. 824 a 826414
+Art. 824 a 826415
 
 Capo quinto: Responsabilità
 Art. 827
@@ -19895,7 +19892,7 @@ La responsabilità delle persone che hanno preso parte alla costituzione
 della società, di quelle incaricate della gestione e della revisione, e dei
 liquidatori è regolata dalle disposizioni sulla società anonima.
 
-414
+415
 
 Abrogati dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal
 1° lug. 2004 (RS 221.301).
@@ -20104,7 +20101,7 @@ luogo dove si trovano, con richiamo all’iscrizione della sede principale.
 2 La notificazione per l’iscrizione dev’essere fatta dagli amministratori
 
 incaricati di rappresentare la società.
-3 ...415
+3 ...416
 
 Art. 838
 V. Acquisto della personalità
@@ -20116,7 +20113,7 @@ nel registro di commercio.
 
 zione nel registro di commercio sono responsabili personalmente ed in
 solido.
-415
+416
 
 290
 
@@ -20168,9 +20165,9 @@ proposta d’assicurazione da parte dell’organo competente.
 2 I contratti d’assicurazione conchiusi con i propri soci da una società
 
 di mutua assicurazione al beneficio d’una concessione sono sottoposti
-alle norme della legge del 2 aprile 1908416 sul contratto d’assicurazione nello stesso modo che quelli da essa conchiusi con terzi.
+alle norme della legge del 2 aprile 1908417 sul contratto d’assicurazione nello stesso modo che quelli da essa conchiusi con terzi.
 
-416
+417
 
 RS 221.229.1
 
@@ -20479,13 +20476,13 @@ speciali garanzie, deve parimente essere versato al fondo di riserva un
 decimo di detta eccedenza.
 Art. 862
 5. Fondi di
-previdenza417
+previdenza418
 
 1 Lo statuto può in ispecie prevedere la costituzione di fondi destinati a
 
-creare ed a sostenere istituzioni di previdenza418 a favore d’impiegati e
+creare ed a sostenere istituzioni di previdenza419 a favore d’impiegati e
 d’operai dell’impresa o di soci.
-2 a 4 ...419
+2 a 4 ...420
 
 Art. 863
 6. Altre riserve
@@ -20500,13 +20497,13 @@ non previste né dalla legge né dallo statuto o che eccedano le esigenze
 della legge e dello statuto, quando ciò sembri opportuno per assicurare
 la durevole prosperità dell’impresa.
 
-417
+418
 
 Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958
 (RU 1958 393 395).
-418 Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958
+419 Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958
 (RU 1958 393 395).
-419 Abrogati dal n. I lett. b della LF del 21 mar. 1958 (RU 1958 393).
+420 Abrogati dal n. I lett. b della LF del 21 mar. 1958 (RU 1958 393).
 
 296
 
@@ -20517,8 +20514,8 @@ Codice delle obbligazioni
 3 Essa può parimente prelevare sopra gli utili netti, anche quando ciò
 
 non sia previsto dallo statuto, somme per creare e sostenere istituzioni
-di previdenza420 a favore d’impiegati, d’operai o di soci ovvero destinate ad altri scopi di previdenza421; questi prelevamenti soggiacciono
-alle norme riguardanti i fondi statutari di previdenza422.
+di previdenza421 a favore d’impiegati, d’operai o di soci ovvero destinate ad altri scopi di previdenza422; questi prelevamenti soggiacciono
+alle norme riguardanti i fondi statutari di previdenza423.
 Art. 864
 IV. Diritti sul
 patrimonio
@@ -20562,13 +20559,13 @@ I. Buona fede
 I soci sono tenuti a salvaguardare in buona fede gl’interessi della
 società.
 
-420
+421
 
 Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958
 (RU 1958 393 395).
-421 Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958
-(RU 1958 393 395).
 422 Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958
+(RU 1958 393 395).
+423 Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958
 (RU 1958 393 395).
 
 297
@@ -20685,11 +20682,11 @@ stessa proporzione tra gli altri soci; le somme riscosse in troppo sono
 restituite dopo che lo stato di ripartizione è divenuto definitivo. Rimane riservato il regresso dei soci tra di loro.
 3 Contro la determinazione provvisoria degli obblighi dei soci e contro
 
-lo stato di ripartizione è ammesso il reclamo in conformità delle disposizioni della legge federale dell’11 aprile 1889423 sulla esecuzione e
+lo stato di ripartizione è ammesso il reclamo in conformità delle disposizioni della legge federale dell’11 aprile 1889424 sulla esecuzione e
 sul fallimento.
 4 La procedura sarà stabilita da un’ordinanza del Tribunale federale.
 
-423
+424
 
 RS 281.1
 
@@ -20933,7 +20930,7 @@ deliberazioni prese ed alle nomine fatte per corrispondenza.
 2 Per lo scioglimento della società cooperativa e la modificazione del
 
 suo statuto è necessario che la maggioranza favorevole sia costituita
-dai due terzi dei voti emessi. Lo statuto può porre, per siffatte deliberazioni, requisiti anche più rigorosi.424
+dai due terzi dei voti emessi. Lo statuto può porre, per siffatte deliberazioni, requisiti anche più rigorosi.425
 Art. 889
 2. Aumento delle 1 Le deliberazioni che introducono o aggravano la responsabilità perprestazioni dei
 sonale dei soci o il loro obbligo d’eseguire versamenti suppletivi possoci
@@ -20948,7 +20945,7 @@ momento dell’attuazione della deliberazione.
 
 d’una indennità.
 
-424
+425
 
 Nuovo testo giusta il n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
 1° lug. 2004 (RS 221.301).
@@ -21031,7 +21028,7 @@ Codice delle obbligazioni
 220
 
 menti suppletivi, lo scioglimento della società, la sua fusione, la sua
-scissione e la trasformazione della sua forma giuridica.425
+scissione e la trasformazione della sua forma giuridica.426
 Art. 894
 B. Amministrazione
 I. Eleggibilità
@@ -21089,7 +21086,7 @@ limitazione
 
 Art. 899
 
-425
+426
 
 fare, in nome di essa, tutti gli atti conformi al fine sociale.
 
@@ -21360,7 +21357,7 @@ berata dall’assemblea generale.
 
 Codice delle obbligazioni
 
-Art. 914426
+Art. 914427
 D. ...
 
 Art. 915
@@ -21413,7 +21410,7 @@ solido.
 
 grado della colpa di ciascuno di essi.
 
-426
+427
 
 310
 
@@ -21518,7 +21515,7 @@ ed i creditori, salvo il regresso secondo il diritto federale o cantonale.
 
 Parte quarta:
 Del registro di commercio, delle ditte commerciali
-e della contabilità commerciale427
+e della contabilità commerciale428
 Titolo trentesimo: Del registro di commercio
 Art. 927
 A. Scopo e
@@ -21538,7 +21535,7 @@ Art. 928
 II.
 Responsabilità
 
-427
+428
 
 312
 
@@ -21565,7 +21562,7 @@ responsabilità delle autorità di vigilanza è stabilita conformemente alle pre
 risponde sussidiariamente dell’ammanco.
 Art. 929
 III. Ordinanze
-1. In genere428
+1. In genere429
 
 1 Il Consiglio federale determina per via d’ordinanza l’organizzazione,
 
@@ -21575,7 +21572,7 @@ tasse e le vie di ricorso.
 
 tasse devono essere proporzionate all’importanza economica
 dell’impresa.
-Art. 929a429
+Art. 929a430
 
 2.Tenuta informatizzata
 del registro
@@ -21611,11 +21608,11 @@ di commercio
 la legge o un’ordinanza ne prescriva la pubblicazione parziale o per
 estratto.
 
-428
+429
 
 Nuovo testo giusta il n. 2 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in
 vigore dal 1° gen. 2005 (RS 943.03).
-429 Introdotto dal n. 2 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1°
+430 Introdotto dal n. 2 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1°
 gen. 2005 (RS 943.03).
 
 313
@@ -21630,7 +21627,7 @@ Foglio ufficiale svizzero di commercio.
 2bis Il Consiglio federale può mettere a disposizione del pubblico anche
 
 sotto un’altra forma i dati pubblicati sul Foglio ufficiale svizzero di
-commercio.430
+commercio.431
 3 Le norme riguardanti l’organizzazione del Foglio ufficiale svizzero di
 
 commercio sono emanate dal Consiglio federale.
@@ -21686,7 +21683,7 @@ Art. 935
 1 Le succursali svizzere di ditte, la cui sede principale si trova nella
 
 Svizzera, devono essere iscritte nella loro sede dopo essere state iscritte nella sede principale.
-430
+431
 
 314
 
@@ -21718,7 +21715,7 @@ identificazione
 
 1 Alle ditte individuali, alle società in nome collettivo, alle società in
 
-Art. 936a431
+Art. 936a432
 accomandita, alle società di capitali, alle società cooperative, alle
 associazioni, alle fondazioni e agli istituti di diritto pubblico iscritti nel
 registro di commercio è assegnato un numero di identificazione.
@@ -21756,7 +21753,7 @@ dichiarazione di fallimento gli è stata ufficialmente comunicata, iscrivere lo 
 2 Se il fallimento è revocato, l’iscrizione dello scioglimento deve esse-
 
 re cancellata sulla base della comunicazione della revoca.
-431
+432
 
 Introdotto dal n. 2dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
 (RS 221.301).
@@ -21847,7 +21844,7 @@ essenziale
 1 Chiunque esercita da solo un’azienda deve assumere come elemento
 
 essenziale della ditta il suo cognome, con o senza nomi.
-2 ...432
+2 ...433
 3 Non sono permesse aggiunte che accennino ad un rapporto di società.
 
 Art. 946
@@ -21905,7 +21902,7 @@ espresso mediante una relazione di parentela, purché almeno due soci
 illimitatamente responsabili siano consanguinei o affini ed uno di essi
 abbia il cognome che fa parte della ditta.
 
-432
+433
 
 Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
 
@@ -22011,7 +22008,7 @@ cedere affinché cessi l’abuso e si faccia luogo, in caso di colpa, al
 risarcimento dei danni.
 
 Titolo trentesimosecondo: Della contabilità commerciale
-Art. 957433
+Art. 957434
 A. Obbligo di
 tenere e conservare i libri di
 commercio
@@ -22040,7 +22037,7 @@ d’affari conservati su supporto elettronico o in modo analogo hanno la
 stessa forza probante di quelli leggibili senza mezzi ausiliari.
 
 5 Il Consiglio federale può precisare le condizioni.
-433
+434
 
 Nuovo testo giusta il n. I delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002
 (RU 2002 949 952; FF 1999 4457).
@@ -22090,14 +22087,14 @@ superiore a quello che rappresentano per l’azienda alla data del bilancio.
 delle società anonime, delle società in accomandita per azioni, delle
 società a garanzia limitata, delle società mutue d’assicurazione e delle
 società cooperative di credito.
-Art. 961434
+Art. 961435
 III. Firma
 
 Il conto d’esercizio e il bilancio devono essere sottoscritti dal titolare
 della ditta o, dato il caso, da tutti i soci personalmente responsabili;
 nelle società anonime o in accomandita per azioni o a garanzia limitata
 o cooperative, essi devono essere sottoscritti dalle persone cui è affidata la gestione.
-Art. 962435
+Art. 962436
 
 C. Durata
 dell’obbligo di
@@ -22110,11 +22107,11 @@ fari devono essere conservati per dieci anni.
 
 nel quale sono state fatte le ultime iscrizioni, sono stati stesi i documenti contabili ed è stata ricevuta o spedita la corrispondenza d’affari.
 
-434
+435
 
 Nuovo testo giusta il n. I delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002
 (RU 2002 949 952; FF 1999 4457).
-435 Nuovo testo giusta il n. I delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002
+436 Nuovo testo giusta il n. I delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002
 (RU 2002 949 952; FF 1999 4457).
 
 320
@@ -22123,7 +22120,7 @@ Codice delle obbligazioni
 
 220
 
-Art. 963436
+Art. 963437
 D. Obbligo di
 edizione
 
@@ -22144,9 +22141,9 @@ siano prodotti in modo da essere leggibili senza mezzi ausiliari; o
 
 siano resi disponibili i mezzi atti a renderli leggibili.
 
-Art. 964437
+Art. 964438
 
-Parte quinta: Dei titoli di credito (cartevalori)438
+Parte quinta: Dei titoli di credito (cartevalori)439
 Titolo trentesimoterzo:
 Dei titoli nominativi, dei titoli al portatore
 e dei titoli all’ordine
@@ -22170,12 +22167,12 @@ titolo di credito
 
 libera soddisfacendo alla scadenza il creditore che risulta dal titolo.
 
-436
+437
 
 Nuovo testo giusta il n. I delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002
 (RU 2002 949 952; FF 1999 4457).
-437 Abrogato dal n. I delIa LF del 22 dic. 1999 (RU 2002 949; FF 1999 4457).
-438 Nuovo testo giusta la LF del 18 dic. 1936, in vigore dal 1° lug. 1937 (RU 53 189;
+438 Abrogato dal n. I delIa LF del 22 dic. 1999 (RU 2002 949; FF 1999 4457).
+439 Nuovo testo giusta la LF del 18 dic. 1936, in vigore dal 1° lug. 1937 (RU 53 189;
 FF 1931 539, 1932 201). Vedi le disp. fin. e trans. tit. XXIV–XXXIII, alla fine del
 presente Codice.
 
@@ -22365,21 +22362,21 @@ Art. 981
 C.
 Ammortamento
 I. In generale
-1. Domanda439
+1. Domanda440
 
 1 L’ammortamento dei titoli al portatore, come azioni, obbligazioni,
 
 buoni di godimento, fogli di cedole, scontrini per il rinnovo di tali fogli
 (talloni), è pronunciato dal giudice ad istanza di chi ha diritto al titolo;
 non possono essere ammortizzate singole cedole.
-2 ...440
+2 ...441
 3 L’istante deve render verosimili il possesso e la perdita del titolo.
 
-439
+440
 
 Nuovo testo giusta il n. 5 dell’all. della LF del 24 mar. 2000 sul foro, in vigore dal
 1° gen. 2001 (RS 272).
-440 Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro (RS 272).
+441 Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro (RS 272).
 
 324
 
@@ -23042,7 +23039,7 @@ pagabile o in uno dei due giorni feriali successivi.
 2 La presentazione della cambiale ad una stanza di compensazione
 
 riconosciuta dalla Banca Nazionale Svizzera equivale a presentazione
-per il pagamento.441
+per il pagamento.442
 Art. 1029
 2. Diritto alla
 quietanza.
@@ -23088,7 +23085,7 @@ del pagamento.
 pagamento. Il traente può tuttavia stabilire che la somma da pagare sia
 calcolata secondo il corso indicato nella cambiale.
 
-441
+442
 
 Nuovo testo giusta il n. II 2 dell’all. alla L sulla Banca nazionale del 3 ott. 2003, in vigore
 dal 1° mag. 2004 (RS 951.11).
@@ -23117,7 +23114,7 @@ del titolo.
 
 VII. Del regresso per mancata accettazione
 o per mancato pagamento
-Art. 1033442
+Art. 1033443
 1. Regresso del
 portatore
 
@@ -23153,7 +23150,7 @@ fissati per la presentazione all’accettazione. Se la prima presentazione,
 nel caso previsto dall’articolo 1014 capoverso 1, è stata fatta nell’ultimo giorno del termine, il protesto può essere levato anche il giorno
 successivo.
 
-442
+443
 
 336
 
@@ -23846,7 +23843,7 @@ provvisionali
 
 1 Chi ha smarrito una cambiale può chiedere al giudice che vieti al
 
-trattario di pagarla.443
+trattario di pagarla.444
 2 Pronunciando questo divieto, il giudice autorizza il trattario a deposi-
 
 tare alla scadenza la somma della cambiale e designa il luogo del
@@ -23877,7 +23874,7 @@ il tenore essenziale.
 Art. 1075
 b. Diffida
 
-443
+444
 
 Qualora siano resi verosimili il possesso e lo smarrimento della cambiale, il giudice diffida, mediante pubblico avviso, lo sconosciuto
 
@@ -23959,14 +23956,14 @@ a. Giorni festivi
 
 1 Il pagamento della cambiale che scade in domenica o altro giorno
 
-riconosciuto dallo Stato come festivo444 non si può chiedere che il
+riconosciuto dallo Stato come festivo445 non si può chiedere che il
 primo giorno feriale successivo. Ugualmente tutti gli altri atti relativi
 alla cambiale, e in particolare la presentazione per l’accettazione e il
 protesto, non possono essere fatti che in giorno feriale.
 2 Se uno di questi atti deve essere fatto entro un termine il cui ultimo
 
 giorno è una domenica o un altro giorno riconosciuto dallo Stato come
-festivo445 , il termine è prorogato fino al primo giorno feriale successivo. I giorni festivi intermedi sono compresi nel computo del termine.
+festivo446 , il termine è prorogato fino al primo giorno feriale successivo. I giorni festivi intermedi sono compresi nel computo del termine.
 Art. 1082
 b. Computo dei
 termini
@@ -24010,12 +24007,12 @@ mano.
 riproduzione meccanica della firma autografa né da segni a mano,
 neppure se autenticati, né da un’attestazione pubblica.
 
-444
+445
 
 Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora
 parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963
 sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
-445 Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora
+446 Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora
 parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963
 sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
 
@@ -24482,7 +24479,7 @@ Codice delle obbligazioni
 
 220
 
-tanta giorni446, a seconda che il luogo di emissione e quello di pagamento siano nello stesso o in diversi continenti.
+tanta giorni447, a seconda che il luogo di emissione e quello di pagamento siano nello stesso o in diversi continenti.
 3 A questo effetto gli assegni bancari emessi in un Paese di Europa e
 
 pagabili in un Paese litoraneo del Mediterraneo o viceversa sono considerati come assegni bancari emessi e pagabili nello stesso continente.
@@ -24497,7 +24494,7 @@ vecchio stile
 Se un assegno bancario è tratto fra due piazze che hanno calendari
 diversi, il giorno dell’emissione è sostituito con quello corrispondente
 del calendario del luogo di pagamento.
-Art. 1118447
+Art. 1118448
 
 4. Presentazione
 a una stanza di
@@ -24533,8 +24530,8 @@ Art. 1121
 6. Verifica delle
 girate
 
-446
 447
+448
 
 Il trattario che paga un assegno bancario trasferibile per girata è tenuto
 ad accertare la regolare continuità delle girate, ma non a verificare
@@ -24659,7 +24656,7 @@ di esigere dal trattario il pagamento in contanti e di esercitare, in mancanza d
 pagamenti o è stato inutilmente escusso.
 2 Lo stesso vale se il portatore non può disporre dei suoi fondi presso il
 
-trattario a seguito di misure ordinate in applicazione della legge federale dell’8 novembre 1934448 su le banche e le casse di risparmio.
+trattario a seguito di misure ordinate in applicazione della legge federale dell’8 novembre 1934449 su le banche e le casse di risparmio.
 Art. 1127
 c. Diritti del portatore in caso di
 rifiuto
@@ -24667,7 +24664,7 @@ dell’accreditamento, del giro o
 della
 compensazione
 
-448
+449
 
 Il portatore di un assegno bancario da accreditare ha inoltre il diritto di
 esercitare il regresso, quando provi che il trattario rifiuti l’incondizionato regolamento per scritturazione contabile o che la stanza di compensazione del luogo di pagamento non riconosca il titolo come atto a
@@ -24807,7 +24804,7 @@ Art. 1135
 del «banchiere»
 
 Nel presente capo sotto il nome di «banchiere» si comprendono le ditte
-che soggiacciono alla legge federale dell’8 novembre 1934449 su le
+che soggiacciono alla legge federale dell’8 novembre 1934450 su le
 banche e le casse di risparmio.
 
 2. Termini
@@ -24821,7 +24818,7 @@ farsi che in giorno feriale.
 
 relativi all’assegno bancario e in particolare per la presentazione, per
 levare il protesto o per ottenere un atto equivalente è una domenica o
-un altro giorno riconosciuto dallo Stato come festivo450, il termine è
+un altro giorno riconosciuto dallo Stato come festivo451, il termine è
 prorogato fino al primo giorno feriale successivo. I giorni festivi
 intermedi sono compresi nel computo del termine.
 Art. 1137
@@ -24847,8 +24844,8 @@ causa della persona sulla quale fu tratto, sono nondimeno validi gli
 obblighi derivanti dalle firme che vi furono apposte in altri Paesi, le
 cui leggi non contengono detta disposizione.
 
-449
 450
+451
 
 362
 
@@ -25036,7 +25033,7 @@ protesto può essere sostituito dalla dichiarazione prevista nell’articolo
 
 XIII. Riserva della legislazione speciale
 Art. 1144
-Restano riservate le disposizioni speciali che reggono l’assegno451
+Restano riservate le disposizioni speciali che reggono l’assegno452
 postale.
 
 Capo sesto:
@@ -25052,7 +25049,7 @@ Art. 1146
 II. Eccezioni del
 debitore
 
-451
+452
 
 1 Il debitore non può opporre al credito fondato sopra un titolo all’or-
 
@@ -25115,7 +25112,7 @@ Art. 1150
 dell’esecuzione
 cambiaria
 
-Le disposizioni della legge federale dell’11 aprile 1889452 sulla esecuzione e sul fallimento riguardanti l’esecuzione cambiaria non sono
+Le disposizioni della legge federale dell’11 aprile 1889453 sulla esecuzione e sul fallimento riguardanti l’esecuzione cambiaria non sono
 applicabili all’assegno all’ordine.
 Art. 1151
 
@@ -25132,7 +25129,7 @@ questi.
 
 le disposizioni sul pagamento per intervento.
 
-452
+453
 
 366
 
@@ -25142,7 +25139,7 @@ Codice delle obbligazioni
 
 220
 
-3 Le disposizioni della legge federale dell’11 aprile 1889453 sulla ese-
+3 Le disposizioni della legge federale dell’11 aprile 1889454 sulla ese-
 
 cuzione e sul fallimento riguardanti l’esecuzione cambiaria non sono
 applicabili alle promesse di pagamento all’ordine.
@@ -25168,7 +25165,7 @@ Capo settimo: Dei titoli rappresentanti merci
 Art. 1153
 A. Requisiti
 
-453
+454
 
 I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere o da un vetturale, devono contenere:
 1.
@@ -25264,7 +25261,7 @@ Codice delle obbligazioni
 
 220
 
-Capo secondo: Della comunione degli obbligazionisti454
+Capo secondo: Della comunione degli obbligazionisti455
 Art. 1157
 A. Requisiti
 
@@ -25311,7 +25308,7 @@ Art. 1160
 2. Controllo del
 debitore
 
-454
+455
 
 1 Finché il debitore è in mora nell’adempimento degli obblighi che gli
 
@@ -25415,7 +25412,7 @@ istanza per iscritto, indicando lo scopo ed i motivi della convocazione.
 3 Se il debitore non ottempera a siffatta istanza, il giudice può autoriz-
 
 zare gli istanti a provvedere alla convocazione.
-4 ...455
+4 ...456
 
 Art. 1166
 2. Moratoria
@@ -25427,7 +25424,7 @@ procedura dinanzi all’autorità dei concordati, il debitore è al beneficio
 d’una moratoria per i crediti degli obbligazionisti che fossero scaduti.
 2 Questa moratoria non equivale ad una sospensione dei pagamenti
 
-a’sensi della legge federale dell’11 aprile 1889456 sulla esecuzione e
+a’sensi della legge federale dell’11 aprile 1889457 sulla esecuzione e
 sul fallimento; non può essere chiesta una dichiarazione di fallimento
 senza preventiva esecuzione.
 3 Finché dura la moratoria, il corso delle prescrizioni o perenzioni che
@@ -25442,8 +25439,8 @@ Art. 1167
 III. Riunione
 1. Diritto di voto
 
-455
 456
+457
 
 1 Il diritto di voto spetta al proprietario di un’obbligazione o al suo rap-
 
@@ -25777,7 +25774,7 @@ II. Concordato
 
 stiti garantiti da pegno, gli obbligazionisti non prendono deliberazione
 alcuna sul concordato e per la loro adesione valgono unicamente le
-disposizioni della legge federale dell’11 aprile 1889457 sulla esecuzione e sul fallimento.
+disposizioni della legge federale dell’11 aprile 1889458 sulla esecuzione e sul fallimento.
 2 Le norme sulla comunione degli obbligazionisti si applicano agli
 
 obbligazionisti garantiti da pegno, in quanto i loro diritti fossero lesi in
@@ -25796,7 +25793,7 @@ norme speciali seguenti.
 
 deve essere diretta al Tribunale federale.
 
-457
+458
 
 376
 
@@ -25828,20 +25825,20 @@ sono assoggettare a requisiti più rigorosi le deliberazioni dell’assemblea de
 
 Disposizioni transitorie della legge federale
 del 30 marzo 1911
-I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907458 è
+I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907459 è
 modificato come segue:
 Gli articoli 58 e 59 sono abrogati.
 Gli articoli 60 e 61 diventano gli articoli 58 e 59.
 L’articolo 62 diventa articolo 60 e riceve la seguente redazione:
-...459
+...460
 L’articolo 63 capoversi 1 e 2 diventa articolo 61.
 II. La presente legge entrerà in vigore col 1° gennaio 1912. Conforme
-alla legge federale del 17 giugno 1874460 concernente le votazioni
+alla legge federale del 17 giugno 1874461 concernente le votazioni
 popolari su leggi e risoluzioni federali, il Consiglio federale è incaricato di pubblicare la presente legge.
 
-458
 459
 460
+461
 
 RS 210
 Testo inserito nel CC.
@@ -25853,20 +25850,20 @@ Testo inserito nel CC.
 
 Codice delle obbligazioni
 
-Disposizioni finali della modificazione del 23 marzo 1962461
+Disposizioni finali della modificazione del 23 marzo 1962462
 Art. 1
 A. Privilegio nel
 fallimento
 
-Nell’articolo 219 della legge federale dell’11 aprile 1889462 sulla esecuzione e sul fallimento è aggiunta la disposizione seguente:
-Terza classe463
+Nell’articolo 219 della legge federale dell’11 aprile 1889463 sulla esecuzione e sul fallimento è aggiunta la disposizione seguente:
+Terza classe464
 d. ...
 Art. 2
 
 B. Concorrenza
 sleale
 
-Negli articoli 1 e 13 della legge federale del 30 settembre 1943464 sulla
+Negli articoli 1 e 13 della legge federale del 30 settembre 1943465 sulla
 concorrenza sleale, sono aggiunte le disposizioni seguenti (art. 1 lett. i
 e k; art. 13 lett. h e i):
 Art. 3
@@ -25891,17 +25888,17 @@ in vigore
 Il Consiglio federale stabilisce il giorno in cui la presente legge entra
 in vigore.
 
-Disposizioni finali dei titoli ottavo e ottavobis 465
+Disposizioni finali dei titoli ottavo e ottavobis 466
 Art. 1
-Il decreto federale del 30 giugno 1972466 concernente provvedimenti
+Il decreto federale del 30 giugno 1972467 concernente provvedimenti
 contro gli abusi in materia di locazione è abrogato.
 
-461
 462
 463
 464
 465
 466
+467
 
 378
 
@@ -25919,21 +25916,21 @@ Codice delle obbligazioni
 220
 
 Art. 2
-La legge federale del 4 ottobre 1985467 sull’affitto agricolo è modificata come segue:
+La legge federale del 4 ottobre 1985468 sull’affitto agricolo è modificata come segue:
 Art. 1 cpv. 4
 ...
-Sezione 7 (del capitolo 2):468
+Sezione 7 (del capitolo 2):469
 ...
-Art. 22a Migliorie e modificazioni da parte dell’affittuario469
+Art. 22a Migliorie e modificazioni da parte dell’affittuario470
 ...
 Sezione 7bis (del capitolo 2):
 ...
 Art. 25b
 ...
 Art. 3
-La legge federale sull’esecuzione e sul fallimento470 è modificata
+La legge federale sull’esecuzione e sul fallimento471 è modificata
 come segue:
-Art. 23 cpv. 1 n. 2471
+Art. 23 cpv. 1 n. 2472
 Abrogato
 Titolo nono:
 ...
@@ -25941,11 +25938,11 @@ Art. 282
 Abrogato
 Art. 283 cpv. 1
 ...
-467
 468
 469
 470
 471
+472
 
 RS 221.213.2. Le modificazioni qui appresso sono inserite nella L menzionata.
 Questo tit. ha ora un nuovo testo.
@@ -25960,10 +25957,10 @@ Questo art. ha ora un nuovo testo.
 Codice delle obbligazioni
 
 Art. 4
-Il Codice penale svizzero472 è modificato come segue:
+Il Codice penale svizzero473 è modificato come segue:
 Art. 325bis
 ...
-Art. 326, marginale473
+Art. 326, marginale474
 ...
 Art. 326bis
 ...
@@ -25982,23 +25979,23 @@ Art. 6
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Disposizioni finali e transitorie del titolo X474
+Disposizioni finali e transitorie del titolo X475
 Art. 1
 Modificazione
 del CO
 
-472
 473
 474
+475
 
 Il Codice delle obbligazioni del 30 marzo 1911 è modificato come
-segue:475
+segue:476
 
 RS 311.0. Le modificazioni qui appresso sono inserite nel Codice menzionato.
 Questo tit. ha ora un nuvo testo.
 Introdotte dal n. II della LF del 25 giu. 1971, in vigore dal 1° gen. 1972
 (RU 1971 1461 1504; FF 1968 II 177).
-475 Le modificazioni qui appresso sono inserite nel presente Codice.
+476 Le modificazioni qui appresso sono inserite nel presente Codice.
 
 380
 
@@ -26024,13 +26021,13 @@ Codice delle obbligazioni
 ...
 9. Articolo 418a capoverso 1:
 ...
-10. Articolo 464 capoverso 1476
-11. Articolo 465 capoverso 1477
+10. Articolo 464 capoverso 1477
+11. Articolo 465 capoverso 1478
 12. Articolo 503 capoverso 2:
 ...
 
-476
 477
+478
 
 Modificazione del testo tedesco.
 Modificazione dei testi tedesco e francese.
@@ -26045,11 +26042,11 @@ Art. 2
 Modificazione
 del CC
 
-Il Codice civile svizzero del 10 dicembre 1907478 è modificato come
+Il Codice civile svizzero del 10 dicembre 1907479 è modificato come
 segue:
-1. Articolo 89bis marginale e capoverso 1: 479
+1. Articolo 89bis marginale e capoverso 1: 480
 ...
-2. Articolo 331 capoverso 2480:
+2. Articolo 331 capoverso 2481:
 ...
 Art. 3
 
@@ -26058,7 +26055,7 @@ della legge sul
 contratto di
 assicurazione
 
-La legge federale del 2 aprile 1908481 sul contratto d’assicurazione è
+La legge federale del 2 aprile 1908482 sul contratto d’assicurazione è
 modificata come segue:
 Articolo 87:
 ...
@@ -26068,7 +26065,7 @@ Modificazione
 della legge
 sull’agricoltura
 
-La legge federale del 3 ottobre 1951482 concernente il promovimento
+La legge federale del 3 ottobre 1951483 concernente il promovimento
 dell’agricoltura e la conservazione del ceto rurale (Legge sull’agricoltura) è modificata come segue:
 Articolo 100 capoverso 1:
 ...
@@ -26078,11 +26075,11 @@ Modificazione
 della legge sul
 lavoro
 
-478
 479
 480
+481
 
-La legge federale del 13 marzo 1964483 sul lavoro nell’industria,
+La legge federale del 13 marzo 1964484 sul lavoro nell’industria,
 nell’artigianato e nel commercio (Legge sul lavoro) è modificata come
 segue:
 
@@ -26090,13 +26087,13 @@ RS 210. Le modificazioni qui appresso sono inserite nel CC.
 Questo cpv. è ora abrogato.
 Questa disp. ha ora un nuovo testo; per quello quivi modificato vedi RU 1971 1461 n. II
 art. 2.
-481 RS 221.229.1. La modificazione qui appresso è inserita nella L menzionata.
-482 [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1974 763, 1975 1204,
+482 RS 221.229.1. La modificazione qui appresso è inserita nella L menzionata.
+483 [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1974 763, 1975 1204,
 1977 2249 I 921 942 931, 1979 2060, 1982 1676 all n. 6, 1988 640, 1989 504 art. 33
 lett. c, 1991 362 II 51 857 all. n. 25 2611, 1992 1986 art. 36 cpv. 1 1860 art. 75 n. 5,
 1993 1410 art. 92 n. 4 1571 2080 all. n. 11, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2,
 1996 2588 all. n. 2, 1997 1187 1190, 1998 1822 art. 15. RU 1988 3033 all. lett. c]
-483 RS 822.11. Le modificazioni qui appresso sono inserite nella L menzionata.
+484 RS 822.11. Le modificazioni qui appresso sono inserite nella L menzionata.
 
 382
 
@@ -26115,15 +26112,15 @@ Abrogazione
 di disposizioni
 di diritto federale
 
-484
-
 485
+
 486
 487
 488
 489
-
 490
+
+491
 
 All’entrata in vigore della presente legge sono abrogati:
 1.
@@ -26132,37 +26129,39 @@ gli articoli 159 e 463 del Codice delle obbligazioni;
 
 2.
 
-l’articolo 130 della legge federale del 13 giugno 1911484 sul
+l’articolo 130 della legge federale del 13 giugno 1911485 sul
 l’assicurazione contro le malattie e gli infortuni;
 
 3.
 
 gli articoli 20 a 26, 28, 29 e 69 capoversi 2 e 5 della legge
-federale del 18 giugno 1914485 sul lavoro nelle fabbriche;
+federale del 18 giugno 1914486 sul lavoro nelle fabbriche;
 
 4.
 
 gli articoli 4, 8 capoversi 1, 2 e 5, 9 e 19 della legge federale
-del 12 dicembre 1940486 sul lavoro a domicilio;
+del 12 dicembre 1940487 sul lavoro a domicilio;
 
 5.
 
-la legge federale del 13 giugno 1941487 sulle condizioni d’impiego dei commessi viaggiatori;
+la legge federale del 13 giugno 1941488 sulle condizioni d’impiego dei commessi viaggiatori;
 
 6.
 
-la legge federale del 1° aprile 1949488 che limita il diritto di
+la legge federale del 1° aprile 1949489 che limita il diritto di
 disdire i rapporti d’impiego in caso di servizio militare;
 
 7.
 
-gli articoli 96 e 97 della legge federale del 3 ottobre 1951489
+gli articoli 96 e 97 della legge federale del 3 ottobre 1951490
 concernente il promovimento dell’agricoltura e la conservazione del ceto rurale (Legge sull’agricoltura);
 
 8.
 
-l’articolo 32 della legge federale del 25 settembre 1952490 sulla
+l’articolo 32 della legge federale del 25 settembre 1952491 sulla
 indennità di perdita di guadagno per gli obbligati al servizio
+militare e di protezione civile (Ordinamento delle indennità per
+perdita di guadagno);
 
 [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1977 2249 n. I 611, 1978 1837 all. n. 4,
 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091, 1991 362 n. II 412, 1992 288 all. n. 37,
@@ -26185,18 +26184,16 @@ protezione civile.
 
 Codice delle obbligazioni
 
-militare e di protezione civile (Ordinamento delle indennità per
-perdita di guadagno);
 9.
 
-l’articolo 19 della legge federale del 28 settembre 1956491 concernente il conferimento del carattere obbligatorio generale al
+l’articolo 19 della legge federale del 28 settembre 1956492 concernente il conferimento del carattere obbligatorio generale al
 contratto collettivo di lavoro;
 
-10. l’articolo 49 della legge federale del 23 marzo 1962492 sulla
+10. l’articolo 49 della legge federale del 23 marzo 1962493 sulla
 protezione civile;
-11. gli articoli 20 capoverso 2 e 59 della legge federale del 20 settembre 1963493 sulla formazione professionale;
+11. gli articoli 20 capoverso 2 e 59 della legge federale del 20 settembre 1963494 sulla formazione professionale;
 12. gli articoli 64 e 72 capoverso 2 lettera a della legge federale
-del 13 marzo 1964494 sul lavoro nell’industria, nell’artigianato
+del 13 marzo 1964495 sul lavoro nell’industria, nell’artigianato
 e nel commercio (Legge sul lavoro).
 Art. 7
 Adattamento di
@@ -26211,20 +26208,20 @@ adattati alle sue disposizioni entro un anno; trascorso questo termine,
 la nuova legge si applica a tutti i contratti di lavoro.
 2 Le istituzioni di previdenza a favore del personale già esistenti al
 
-momento dell’entrata in vigore495 devono, al più tardi entro il 1° gennaio 1977, adattare i loro statuti o regolamenti alle disposizioni degli
+momento dell’entrata in vigore496 devono, al più tardi entro il 1° gennaio 1977, adattare i loro statuti o regolamenti alle disposizioni degli
 articoli 331a, 331b e 331c osservando le prescrizioni formali vigenti
 per simili modificazioni; con il 1° gennaio 1977 queste disposizioni
-sono applicabili a tutte le istituzioni di previdenza del personale.496
+sono applicabili a tutte le istituzioni di previdenza del personale.497
 Art. 8
 Entrata in vigore
 
-491
 492
-
 493
+
 494
 495
 496
+497
 
 384
 
@@ -26246,7 +26243,7 @@ Codice delle obbligazioni
 
 220
 
-Disposizioni finali dei capo quarto del titolo XIII497
+Disposizioni finali dei capo quarto del titolo XIII498
 Art. 1
 A. Regime
 transitorio
@@ -26270,8 +26267,8 @@ Art. 2
 B. Privilegio nel
 fallimento
 
-L’articolo 219 della legge federale dell’11 aprile 1889498 sulla esecuzione e sul fallimento è completato con la disposizione seguente:
-Terza classe499
+L’articolo 219 della legge federale dell’11 aprile 1889499 sulla esecuzione e sul fallimento è completato con la disposizione seguente:
+Terza classe500
 c. ...
 Art. 3
 
@@ -26280,7 +26277,7 @@ C. Attuazione
 Il Consiglio federale fissa la data dell’entrata in vigore della presente
 legge.
 
-Disposizioni transitorie del titolo XX500
+Disposizioni transitorie del titolo XX501
 1 Le disposizioni del nuovo diritto sono applicabili a tutte le fideiussioni contratte dopo l’attuazione della presente legge.
 2 Esse non sono applicabili alle fideiussioni contratte anteriormente
 
@@ -26290,13 +26287,13 @@ che per i fatti verificatisi posteriormente e con le restrizioni seguenti:
 i nuovi articoli 492 capoverso 3, 496 capoverso 2, 497 capoversi 3 e 4, 499, 500, 501 capoverso 4, 507 capoversi 4 e 6,
 511 capoverso 1 non sono loro applicabili;
 
-497
+498
 
 Introdotte dal n. II della LF del 4 feb. 1949, in vigore dal 1° gen. 1950
 (RU 1949 I 815 821).
-498 RS 281.1
-499 Questa sezione ha ora un nuovo testo..
-500 Introdotte dal n. II della LF del 10 dic. 1941, in vigore dal 1° lug. 1942
+499 RS 281.1
+500 Questa sezione ha ora un nuovo testo..
+501 Introdotte dal n. II della LF del 10 dic. 1941, in vigore dal 1° lug. 1942
 (RU 58 303 314; FF 1940 149).
 
 385
@@ -26333,17 +26330,17 @@ dall’attuazione della legge.
 
 3 Sono riservati gli articoli 67 a 71 della legge federale del 1° ottobre
 
-1925501 sulle dogane.
+1925502 sulle dogane.
 4 Il Consiglio federale fissa il giorno in cui la presente legge entra in
 
 vigore.
 
-Disposizioni finali e transitorie dei titoli XXIV a XXXIII502
+Disposizioni finali e transitorie dei titoli XXIV a XXXIII503
 Art. 1
 A. Riferimento
 al titolo finale
 
-Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907503 valgono anche per la presente legge.
+Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907504 valgono anche per la presente legge.
 
 B. Adattamento
 al nuovo diritto
@@ -26361,9 +26358,9 @@ statuto in consonanza alle nuove disposizioni.
 
 quanto il loro statuto sia incompatibile con le nuove disposizioni.
 
-501
 502
 503
+504
 
 386
 
@@ -26386,12 +26383,12 @@ del diritto anteriore. La domanda dev’essergli presentata entro tre anni
 dall’attuazione della legge.
 Art. 3
 II. Fondi di
-beneficenza504
+beneficenza505
 
 Le società anonime, le società in accomandita per azioni e le società
-cooperative che abbiano, prima dell’attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza505 a favore d’impiegati, di operai o, nel caso della cooperativa,
-anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673506 e 862.
-Art. 4507
+cooperative che abbiano, prima dell’attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza506 a favore d’impiegati, di operai o, nel caso della cooperativa,
+anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673507 e 862.
+Art. 4508
 Art. 5
 
 C. Norme
@@ -26407,7 +26404,7 @@ presente legge. La decisione del Consiglio federale dev’essere pubblicata.
 2 Se nell’allestimento d’un bilancio fu applicata una siffatta decisione
 
 del Consiglio federale, deve esserne fatta menzione nel bilancio.
-Art. 6508
+Art. 6509
 II. Perdite anteriori sulle valute
 estere
 
@@ -26424,17 +26421,17 @@ soci delle società cooperative non menomano i diritti dei creditori esistenti a
 2 Le società cooperative, i cui soci rispondono personalmente degli
 
 obblighi sociali soltanto in applicazione dell’articolo 689 del Codice
-504
 505
 506
 507
+508
 
 Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393).
 Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393).
 Questo art. ha ora un nuovo testo.
 Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal
 1° lug. 2004 (RS 221.301).
-508 Privo d’oggetto.
+509 Privo d’oggetto.
 
 387
 
@@ -26442,7 +26439,7 @@ Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto
 
 Codice delle obbligazioni
 
-delle obbligazioni fin qui in vigore509, rimangono per cinque anni sottoposte ad esso codice.
+delle obbligazioni fin qui in vigore510, rimangono per cinque anni sottoposte ad esso codice.
 3 Durante questo periodo, l’assemblea generale può, a maggioranza
 
 assoluta dei suoi voti, escludere totalmente o parzialmente o constatare
@@ -26494,7 +26491,7 @@ dell’articolo 683 e dei capoversi 1 e 3 dell’articolo 688.
 
 sono regolati dal diritto anteriore.
 
-509
+510
 
 388
 
@@ -26515,10 +26512,10 @@ Art. 13
 G. Comunione
 dei creditori
 
-Le disposizioni dell’ordinanza del 20 febbraio 1918510 concernente la
-comunione dei creditori nei prestiti in obbligazioni e dei decreti completivi del Consiglio federale511 rimangono in vigore per i casi ai quali
+Le disposizioni dell’ordinanza del 20 febbraio 1918511 concernente la
+comunione dei creditori nei prestiti in obbligazioni e dei decreti completivi del Consiglio federale512 rimangono in vigore per i casi ai quali
 esse furono applicate.
-Art. 14512
+Art. 14513
 
 H. Trasferimento
 di sede di società
@@ -26530,8 +26527,8 @@ della legge sulla
 esecuzione e sul
 fallimento
 
-La legge federale dell’11 aprile 1889513 sulla esecuzione e sul fallimento è modificata come segue:
-...514
+La legge federale dell’11 aprile 1889514 sulla esecuzione e sul fallimento è modificata come segue:
+...515
 Art. 16
 
 K. Rapporto
@@ -26541,26 +26538,26 @@ I. Riserva
 generale
 
 Rimangono riservate le norme della legge federale dell’8 novembre
-1934515 su le banche e le casse di risparmio.
+1934516 su le banche e le casse di risparmio.
 
 Art. 17
 II.
 Modificazione di
 alcune norme
 
-La legge federale dell’8 novembre 1934516 su le banche e le casse di
+La legge federale dell’8 novembre 1934517 su le banche e le casse di
 risparmio è modificata come segue:
-...517
+...518
 
-510
 511
 512
 513
 514
-
 515
+
 516
 517
+518
 
 [RU 34 249, 35 396, 36 599 933. CS 2 193 in fine, disp. fin. cap. II tit. XXXIV n. 4]
 [RU 51 779, 53 459, 57 1595, 58 978, 62 1105, 63 1348]
@@ -26589,7 +26586,7 @@ federale
 
 Con l’attuazione della presente legge rimangono abrogate le disposizioni del diritto civile federale incompatibili con essa, in ispecie la
 parte terza del Codice federale delle obbligazioni del 14 giugno
-1881518, intitolata: «Delle società di commercio, delle cartevalori e
+1881519, intitolata: «Delle società di commercio, delle cartevalori e
 delle ditte commerciali (art. 552 a 715 e 720 a 880).
 Art. 19
 
@@ -26601,15 +26598,15 @@ legge
 2 È fatta eccezione per il capo sulla comunione degli obbligazionisti
 
 (art. 1157 a 1182); il Consiglio federale stabilirà il giorno della sua
-attuazione519.
+attuazione520.
 3 Il Consiglio federale è incaricato d’eseguire la presente legge.
 
-Disposizioni finali del titolo XXVI520
+Disposizioni finali del titolo XXVI521
 Art. 1
 A. Titolo finale
 del Codice civile
 
-Il titolo finale del Codice civile521 è applicabile parimenti alla presente
+Il titolo finale del Codice civile522 è applicabile parimenti alla presente
 legge.
 Art. 2
 
@@ -26633,15 +26630,15 @@ dell’ufficiale del registro di commercio. Il giudice può assegnare un
 termine supplementare di sei mesi al massimo. Le società costituite
 innanzi il 1° gennaio 1985 non sono tenute ad adeguare le loro disposizioni statutarie relative al capitale minimo. Le società il cui capitale
 
-518
 519
+520
 
 [RU 5 577, 11 490; CS 2 770 art. 103 cpv. 1. CS 2 3 tit. fin. art. 60 cpv. 2]
 Questo capo è stato messo in vigore nel testo del 1° apr. 1949. Per il testo primitivo vedi
 RU 53 189.
-520 Introdotte dal n. III della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+521 Introdotte dal n. III della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-521 RS 210
+522 RS 210
 
 390
 
@@ -26691,11 +26688,11 @@ Art. 5
 diritto di voto
 privilegiato
 
-522
+523
 
 Le società che, in applicazione dell’articolo 10 delle disposizioni finali
 e transitorie della legge federale del 18 dicembre 1936 sulla revisione
-dei titoli XXIV–XXXIII del Codice delle obbligazioni522, hanno
+dei titoli XXIV–XXXIII del Codice delle obbligazioni523, hanno
 mantenuto azioni con diritto di voto privilegiato aventi un valore
 nominale inferiore a 10 franchi, come pure le società in cui le azioni
 più grandi hanno un valore nominale superiore a dieci volte quello
@@ -26727,8 +26724,8 @@ Modificazione di
 leggi federali
 
 Sono modificate:
-1. Legge federale del 27 giugno 1973523 sulle tasse di bollo
-Art. 1 cpv. 1 lett. a e b524
+1. Legge federale del 27 giugno 1973524 sulle tasse di bollo
+Art. 1 cpv. 1 lett. a e b525
 ...
 Art. 5 cpv. 1 lett. a, quinto trattino e cpv. 2 lett. b
 ...
@@ -26736,15 +26733,15 @@ Art. 6 cpv. 1 lett. g
 ...
 Art. 7 cpv. 1 lett. a e abis
 ...
-Art. 9 cpv. 1 lett. c525 e d
+Art. 9 cpv. 1 lett. c526 e d
 ...
-Art. 11 lett. b526
+Art. 11 lett. b527
 ...
 
-523
 524
 525
 526
+527
 
 392
 
@@ -26757,18 +26754,18 @@ Codice delle obbligazioni
 
 220
 
-13 cpv. 2 lett. a527 , secondo trattino
+13 cpv. 2 lett. a528 , secondo trattino
 ...
-Art. 14 cpv. 1 lett. a528 e b
+Art. 14 cpv. 1 lett. a529 e b
 ...
-2. Legge federale del 13 ottobre 1965529 sull’imposta preventiva
+2. Legge federale del 13 ottobre 1965530 sull’imposta preventiva
 Art. 4 cpv. 1 lett. b
 ...
-3. Legge del 23 giugno 1978530 sulla sorveglianza degli assicuratori
+3. Legge del 23 giugno 1978531 sulla sorveglianza degli assicuratori
 privati
-Art. 21 cpv. 2, 3 e 4531
+Art. 21 cpv. 2, 3 e 4532
 ...
-Art. 42 cpv. 1 lett. a532
+Art. 42 cpv. 1 lett. a533
 ...
 Art. 8
 D. Referendum
@@ -26779,12 +26776,12 @@ Art. 9
 E. Entrata
 in vigore
 
-527
 528
 529
 530
 531
 532
+533
 
 Il Consiglio federale determina l’entrata in vigore.
 
@@ -26801,14 +26798,14 @@ Questa disposizione ha ora un nuovo testo.
 
 Codice delle obbligazioni
 
-Disposizioni finali del capo secondo del titolo XXXIV533
-1. L’articolo 657 capoverso 3534 del Codice delle obbligazioni è soppresso; come ultimo capoverso è aggiunta la disposizione seguente:
-...535
+Disposizioni finali del capo secondo del titolo XXXIV534
+1. L’articolo 657 capoverso 3535 del Codice delle obbligazioni è soppresso; come ultimo capoverso è aggiunta la disposizione seguente:
+...536
 2. Gli articoli 71 capoverso 1, 72 capoverso 1, e 73 della legge del
-28 settembre 1944536 che istituisce misure giuridiche a favore
+28 settembre 1944537 che istituisce misure giuridiche a favore
 dell’industria degli alberghi e di quella dei ricami sono abrogati e
 sostituiti dalle disposizioni seguenti:
-...537
+...538
 3. Le decisioni della comunione votata durante il periodo di validità
 del precedente diritto rimangono valide con la introduzione delle
 nuove disposizioni legislative.
@@ -26823,16 +26820,16 @@ Inoltre, sono applicabili le disposizioni finali e transitorie della legge
 federale del 18 dicembre 1936 che riforma i titoli XXIV a XXXIII del
 Codice delle obbligazioni.
 4. La presente legge abroga tutte le disposizioni ad essa contrarie, in
-particolare l’ordinanza del Consiglio federale del 20 febbraio 1918538
+particolare l’ordinanza del Consiglio federale del 20 febbraio 1918539
 sulla comunione dei creditori nei prestiti per obbligazioni.
 5. Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-533
 534
 535
 536
 537
 538
+539
 
 394
 
