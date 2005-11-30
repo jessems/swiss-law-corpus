@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/76475/de"
+version: "2005-12-01"
+source: "https://www.lexfind.ch/tolv/76476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "pdf"
 ---
@@ -416,30 +416,41 @@ Das Finanzvermögen besteht aus den Vermögenswerten, die nicht
 unmittelbar der Erfüllung staatlicher Aufgaben dienen.
 2
 Es wird nach kaufmännischen Grundsätzen bewertet und verwaltet.
+d) Eigenkapital
+Art. 46bis.20
+1 Das Eigenkapital besteht aus freiem und besonderem Eigenkapital.
+2
+Das besondere Eigenkapital ist Kapital, auf das nur im Rahmen
+planmässiger Vorgaben Zugriff genommen werden kann. Ihm werden
+ausserordentliche Erträge zugewiesen, wenn deren kurzfristiger Verzehr
+verhindert werden soll.
+3
+Der Kantonsrat entscheidet über die Bildung von besonderem Eigenkapital
+und über die Möglichkeiten des Zugriffs durch allgemein verbindlichen
+Beschluss.
 Verwaltungsrechnung
 a) Inhalt
-Art. 47. 20
+Art. 47. 21
 1 Die Verwaltungsrechnung enthält Einnahmen und Ausgaben eines
 Kalenderjahres, die unmittelbar der Erfüllung staatlicher Aufgaben dienen.
-2 Sie setzt sich zusammen aus der laufenden und der Investitionsrechnung.
+2
+Sie setzt sich zusammen aus der laufenden und der Investitionsrechnung.
 b) laufende Rechnung
-Art. 48. 21
+Art. 48. 22
 1
 Die laufende Rechnung enthält Ertrag und Aufwand einschliesslich
 Abschreibungen.
+
 c) Investitionsrechnung
-Art. 49. 22
-1
-Die Investitionsrechnung enthält:
+Art. 49. 23
+1 Die Investitionsrechnung enthält:
 a) Investitionen und Investitionsbeiträge, welche die für das allgemeine
-fakultative Finanzreferendum massgebende Betragsgrenze23 erreichen;
+fakultative Finanzreferendum massgebende Betragsgrenze24 erreichen;
 b) Aufwendungen für den Staatsstrassenbau;
 c) Finanzierung.
 d) Abschreibungen
-Art. 50. 24
-1
-Das Verwaltungsvermögen wird planmässig abgeschrieben. Gleichzeitig mit
-
+Art. 50. 25
+1 Das Verwaltungsvermögen wird planmässig abgeschrieben. Gleichzeitig mit
 der Beschlussfassung über Investitionen wird der Abschreibungsplan
 festgelegt. Mit dem Voranschlag können zusätzliche Abschreibungen
 vorgesehen werden.
@@ -449,9 +460,8 @@ Verpflichtungen des Staates. Ihre Dauer darf in der Regel 25 Jahre nicht
 übersteigen.
 3 Darlehen und Beteiligungen im Verwaltungsvermögen werden nach
 kaufmännischen Grundsätzen abgeschrieben.
-
 e) Spezialfinanzierung
-Art. 51. 25
+Art. 51. 26
 1 Eine Spezialfinanzierung entsteht durch Bindung staatlicher Mittel an einen
 bestimmten Zweck.
 2 Sie bedarf einer gesetzlichen Grundlage.
@@ -470,8 +480,7 @@ ein Kalenderjahr entfallenden Ausgaben aus Sonderkrediten werden in den
 Voranschlag aufgenommen.
 b) Verwendung
 Art. 53.
-1
-Ein Kredit darf nur seiner Bestimmung gemäss und im vorgesehenen
+1 Ein Kredit darf nur seiner Bestimmung gemäss und im vorgesehenen
 zeitlichen Rahmen verwendet werden.
 2 Voranschlagskredite können ausnahmsweise für ein Jahr reserviert werden.
 Sind wesentliche Vollzugsmassnahmen bereits getroffen, kann die
@@ -486,7 +495,8 @@ dem Grossen Rat mit der Staatsrechnung zur Genehmigung zu unterbreiten.
 Jahresbetreffnis eines Sonderkredites übersteigen.
 Dringliche Ausgaben
 Art. 55.
-1 Zur Abwendung drohenden Schadens oder bei unvorhersehbaren
+1
+Zur Abwendung drohenden Schadens oder bei unvorhersehbaren
 Ereignissen können dringliche Ausgaben beschlossen werden.
 Verpflichtungen
 a) ohne zeitlichen Spielraum
@@ -497,11 +507,13 @@ zugesichert und ausgerichtet werden, auch wenn der erforderliche Kredit noch
 nicht gewährt ist.
 b) mit zeitlichem Spielraum
 Art. 57.
-1
-Leistungen an Dritte, auf die ein gesetzlicher Rechtsanspruch besteht, für
+
+1 Leistungen an Dritte, auf die ein gesetzlicher Rechtsanspruch besteht, für
+
 deren Ausrichtung aber ein zeitlicher Ermessensspielraum offengelassen ist,
 werden unter Vorbehalt der Kreditgewährung zugesichert und im Rahmen der
 gewährten Kredite ausgerichtet.
+
 Freiwillige Leistungen
 Art. 58.
 1 Leistungen an Dritte, auf die kein gesetzlicher Rechtsanspruch besteht,
@@ -509,53 +521,53 @@ dürfen im Rahmen der gewährten Kredite zugesichert und ausgerichtet
 werden.
 
 3. Finanzplan, Voranschlag und Staatsrechnung
-
 Finanzplan
-Art. 59. 26
+Art. 59. 27
 1 Der Finanzplan enthält für den Planungszeitraum die erwarteten Einnahmen
 und Ausgaben der Verwaltungsrechnung. Er wird periodisch erstellt.
 Voranschlag
 a) Inhalt
-Art. 60. 27
+Art. 60. 28
 1 Für die Verwaltungsrechnung wird ein jährlicher Voranschlag der laufenden
 und der Investitionsrechnung erstellt.
 b) Ausgleich
-Art. 61. 28
+Art. 61.29
 1 Der Staatssteuerfuss wird so festgesetzt, dass der Aufwandüberschuss im
 Voranschlag der laufenden Rechnung den geschätzten Ertrag von 3 Prozent
-der einfachen Steuer nicht übersteigt.
+der einfachen Steuer nicht übersteigt. Der Beizug von Eigenkapital ist
+zulässig, derjenige von besonderem Eigenkapital jedoch höchstens im
+Umfang der vorgesehenen Zugriffsmöglichkeiten.
 2
-Er kann gesenkt werden, wenn das Eigenkapital den geschätzten Ertrag von
-20 Prozent der einfachen Steuer übersteigt.
+Der Staatssteuerfuss kann gesenkt werden, wenn das freie Eigenkapital den
+geschätzten Ertrag von 20 Prozent der einfachen Steuer übersteigt.
 c) Stellenplan
-Art. 62. 29
-1
-Über Schaffung oder Aufhebung von Personalstellen wird mit dem
+Art. 62. 30
+1 Über Schaffung oder Aufhebung von Personalstellen wird mit dem
 Voranschlag, mit einer Sachvorlage oder durch Nachtragskredit entschieden.
 Staatsrechnung
 a) Inhalt
-Art. 63. 30
-1 Die Staatsrechnung enthält für ein Kalenderjahr insbesondere:
+Art. 63. 31
+1
+Die Staatsrechnung enthält für ein Kalenderjahr insbesondere:
 a) den Abschluss der Verwaltungsrechnung mit Ausweis der Abweichungen
 vom Voranschlag;
 b) die reservierten Kredite;
 c) die Bestandesrechnung;
 d) die Rechnungen der vom Staat verwalteten Vermögensbestände.
 b) Überschüsse
-Art. 64. 31
-1
-Der Ertragsüberschuss der laufenden Rechnung wird zur Bildung von
-Eigenkapital verwendet. Er kann auch für zusätzliche Abschreibungen
+Art. 64.32
+1 Der Ertragsüberschuss der laufenden Rechnung wird zur Bildung von
+freiem Eigenkapital verwendet. Er kann auch für zusätzliche Abschreibungen
 eingesetzt werden.
-2
-Der Aufwandüberschuss der laufenden Rechnung wird dem Voranschlag
-des übernächsten Jahres belastet, soweit er nicht durch Eigenkapital gedeckt
-werden kann.
+2 Der Aufwandüberschuss der laufenden Rechnung wird dem Voranschlag
+des übernächsten Jahres belastet, soweit er nicht durch freies Eigenkapital
+gedeckt werden kann.
 
 4. Zuständigkeit
 Grosser Rat
 Art.65.
-1 Der Grosse Rat beschliesst unter Vorbehalt der Volksrechte über:
+1
+Der Grosse Rat beschliesst unter Vorbehalt der Volksrechte über:
 a) Voranschlag und Nachtragskredite;
 b) Sonderkredite;
 c) die Genehmigung der Staatsrechnung einschliesslich
@@ -565,21 +577,20 @@ e) Erwerb und Veräusserung von Grundstücken im Verwaltungsvermögen,
 soweit nicht die Regierung zuständig ist;
 f) Darlehen und Beteiligungen im Verwaltungsvermögen.
 2 Er nimmt Kenntnis vom Finanzplan.
+
 Regierung
 Art. 66.
 1 Die Regierung beschliesst über:
 a) dringliche Ausgaben und Kreditüberschreitungen;
 b) Erwerb und Veräusserung von Grundstücken im Verwaltungsvermögen,
 wenn deren Preis die Betragsgrenze des allgemeinen fakultativen
-Finanzreferendums32 nicht erreicht;
+Finanzreferendums33 nicht erreicht;
 c) Zweckänderung von Verwaltungsvermögen, wenn damit keine Ausgabe
 verbunden ist.
 2 Sie wacht über die Verwaltung des Finanzvermögens und ordnet die
 Beschaffung fremder Mittel.
-3
-Sie bestimmt durch Verordnung die Zuständigkeit der Departemente und
+3 Sie bestimmt durch Verordnung die Zuständigkeit der Departemente und
 der Staatskanzlei sowie weiterer Dienststellen bei:
-
 1. Vorbereitung und Vollzug des Voranschlags;
 2. Zusicherung und Ausrichtung von Staatsbeiträgen;
 3. Geltendmachung sowie Stundung und Erlass von Forderungen des Staates.
@@ -587,7 +598,7 @@ der Staatskanzlei sowie weiterer Dienststellen bei:
 IV. Staatsdienst
 1. Allgemeine Bestimmungen
 Dienstpflichten
-Art. 67. 33
+Art. 67. 34
 1 Wer im Staatsdienst steht:
 a) erfüllt seine Aufgaben bürgernah, zielgerichtet, wirtschaftlich und
 zweckmässig;
@@ -598,7 +609,7 @@ beeinträchtigen oder der Vertrauenswürdigkeit der Staatsverwaltung
 schaden könnte.
 Amtsgeheimnis
 a) Grundsatz
-Art. 68. 34
+Art. 68. 35
 1
 Wer im Staatsdienst steht, unterliegt dem Amtsgeheimnis.
 2 Geheimgehalten werden Angelegenheiten, die nach ihrer Natur oder nach
@@ -606,30 +617,28 @@ besonderer Vorschrift geheim sind.
 3
 Das Amtsgeheimnis besteht nach Auflösung des Dienstverhältnisses weiter.
 b) Ausnahmen
-Art. 69. 35
-1
-Der zuständige Departementsvorsteher oder der Staatssekretär kann die
+Art. 69. 36
+1 Der zuständige Departementsvorsteher oder der Staatssekretär kann die
 Bekanntgabe von Angelegenheiten, die dem Amtsgeheimnis unterliegen,
 bewilligen oder anordnen.
 Verbot der Annahme von Geschenken
-Art. 70. 36
+Art. 70. 37
 1
 Wer im Staatsdienst steht, darf für seine amtliche Tätigkeit keine Geschenke
 oder anderen Vorteile beanspruchen oder annehmen.
 Streikverbot
-Art. 71. 37
-1
-Wer im Staatsdienst steht, darf weder selbst in Streik treten noch andere
+Art. 71. 38
+1 Wer im Staatsdienst steht, darf weder selbst in Streik treten noch andere
 Angehörige der Staatsverwaltung dazu veranlassen.
 Arbeitsbedingungen
-Art. 72. 38
-1
-Der Staat sorgt für zeitgemässe Arbeitsbedingungen.
-2 Er fördert die berufliche Fort- und Weiterbildung des Personals.
+Art. 72. 39
+1 Der Staat sorgt für zeitgemässe Arbeitsbedingungen.
+2
+Er fördert die berufliche Fort- und Weiterbildung des Personals.
 3 Er schützt die Angehörigen der Staatsverwaltung gegen ungerechtfertigte
 Angriffe.
 Mitwirkung
-Art. 73. 39
+Art. 73. 40
 1 Der Staat pflegt die Sozialpartnerschaft.
 2
 Die Regierung informiert die Vertretung des Personals und hört diese an,
@@ -640,28 +649,28 @@ Personals betreffen.
 a) Magistratspersonen
 
 Amtsträger
-Art. 74. 40
+Art. 74. 41
 1 Magistratspersonen sind die Regierungsräte und der Staatssekretär.
 Vereidigung
-Art. 75. 41
-1
-Regierungsräte und Staatssekretär leisten den Amtseid oder das
+Art. 75. 42
+1 Regierungsräte und Staatssekretär leisten den Amtseid oder das
 Amtsgelübde vor dem Grossen Rat zu Beginn jeder Amtsdauer gemeinsam.
 b) Beamte
 
 Begriff
-Art. 76. 42
-1 Die Regierung bezeichnet durch Verordnung die durch Beamtung zu
+Art. 76. 43
+1
+Die Regierung bezeichnet durch Verordnung die durch Beamtung zu
 besetzenden Stellen.
-2 Die Wahl erfolgt auf Amtsdauer. Vorbehalten bleibt eine von der
+2
+Die Wahl erfolgt auf Amtsdauer. Vorbehalten bleibt eine von der
 Wahlbehörde festgesetzte Probezeit von längstens einem Jahr nach der ersten
 Wahl. Während der Probezeit kann das Dienstverhältnis auf zwei Monate
 aufgelöst werden.
 Auflösung des Beamtenverhältnisses
 a) im allgemeinen
-Art. 77. 43
-1
-Die Wahlbehörde kann das Beamtenverhältnis vorzeitig auflösen:
+Art. 77. 44
+1 Die Wahlbehörde kann das Beamtenverhältnis vorzeitig auflösen:
 a) auf Gesuch des Beamten;
 b) bei Aufhebung der Stelle, wenn keine andere Aufgabe zugewiesen werden
 kann;
@@ -669,85 +678,83 @@ c) bei ungenügender Arbeitsleistung;
 d) aus gesundheitlichen Gründen, wenn diese Dienstuntauglichkeit bewirken
 und keine andere Aufgabe zugewiesen werden kann;
 e) bei Ausübung zeitraubender Nebenbeschäftigung ohne Bewilligung.
-2
-Die vorzeitige Auflösung durch die Wahlbehörde erfolgt in der Regel auf
+2 Die vorzeitige Auflösung durch die Wahlbehörde erfolgt in der Regel auf
 Ende eines Monats und wird dem Beamten spätestens drei Monate vorher
 eröffnet.
-3
-Das Gesuch um vorzeitige Auflösung des Beamtenverhältnisses wird wenn
+3 Das Gesuch um vorzeitige Auflösung des Beamtenverhältnisses wird wenn
 möglich spätestens drei Monate vorher der Wahlbehörde eingereicht. Diese
 entscheidet, ob und auf welchen Zeitpunkt die Auflösung erfolgt.
 b) fristlose Auflösung
-Art. 78. 44
-1
-Die Wahlbehörde kann das Beamtenverhältnis aus wichtigem Grund fristlos
+Art. 78. 45
+1 Die Wahlbehörde kann das Beamtenverhältnis aus wichtigem Grund fristlos
 auflösen, namentlich wenn der Wahlbehörde nach Treu und Glauben die
 Fortsetzung des Dienstverhältnisses nicht zugemutet werden kann.
 c) Übertritt in den Ruhestand
-Art. 79. 45
-1
-Das Beamtenverhältnis endet mit dem Übertritt in den Ruhestand.
+Art. 79. 46
+1 Das Beamtenverhältnis endet mit dem Übertritt in den Ruhestand.
 Wiederwahl
-Art. 80. 46
-1
-Das Beamtenverhältnis wird auf eine weitere Amtsdauer erneuert, wenn
+Art. 80. 47
+1 Das Beamtenverhältnis wird auf eine weitere Amtsdauer erneuert, wenn
 nicht:
 a) die Wahlbehörde die Nichtwiederwahl spätestens drei Monate vor Ablauf
 der Amtsdauer eröffnet;
 b) der Beamte drei Monate vor Ablauf der Amtsdauer auf die Wiederwahl
 verzichtet.
-2 Die Wahlbehörde kann die Wiederwahl mit Auflagen verbinden oder von
+2
+Die Wahlbehörde kann die Wiederwahl mit Auflagen verbinden oder von
 Bedingungen abhängig machen.
 c) Angestellte
 
 Begriff
-Art. 81. 47
-1
-Angestellt ist, wer im Staatsdienst steht, ohne beamtet zu sein.
+Art. 81. 48
+1 Angestellt ist, wer im Staatsdienst steht, ohne beamtet zu sein.
 Auflösung des Angestelltenverhältnisses
-Art. 82. 48
-1
-Das Angestelltenverhältnis kann unter Einhaltung einer Kündigungsfrist
+Art. 82. 49
+1 Das Angestelltenverhältnis kann unter Einhaltung einer Kündigungsfrist
+
 von drei Monaten auf das Ende eines Kalendermonats gekündigt werden.
 Vorbehalten bleibt die Auflösung aus wichtigen Gründen.
-2 Während einer Probezeit beträgt die Kündigungsfrist vierzehn Tage.
-3
-Das Angestelltenverhältnis endet mit dem Übertritt in den Ruhestand.
+2
+Während einer Probezeit beträgt die Kündigungsfrist vierzehn Tage.
+3 Das Angestelltenverhältnis endet mit dem Übertritt in den Ruhestand.
+
 Kündigungsschutz
-Art. 83. 49
+Art. 83. 50
 1
 Soweit durch Verordnung keine weitergehenden
 Kündigungsschutzbestimmungen vorgesehen sind, werden die Bestimmungen
-des Schweizerischen Obligationenrechts50 sachgemäss angewendet.
+des Schweizerischen Obligationenrechts51 sachgemäss angewendet.
 d) Gemeinsame Bestimmungen
 
 Besoldung
-
-Art. 84. 51
-1
-Der Grosse Rat erlässt eine Besoldungsordnung für die Magistratspersonen.
-2 Die Regierung erlässt eine Besoldungsverordnung für Beamte und
+Art. 84. 52
+1 Der Grosse Rat erlässt eine Besoldungsordnung für die Magistratspersonen.
+2
+Die Regierung erlässt eine Besoldungsverordnung für Beamte und
 Angestellte. Sie bedarf der Genehmigung des Grossen Rates.
 Vorsorge
-Art. 85. 52
+Art. 85. 53
 1 Der Staat versichert Magistratspersonen, Beamte und Angestellte gegen:
 a) wirtschaftliche Folgen von Alter, Invalidität und Tod. Die Versicherten
 bezahlen angemessene Beiträge;
 b) Berufs- und Nichtberufsunfälle. Die Versicherten kommen für die Prämien
 der Nichtberufsunfallversicherung auf.
-2 Wer vom Volk oder vom Grossen Rat gewählt ist, kann gegen
+2
+Wer vom Volk oder vom Grossen Rat gewählt ist, kann gegen
 wirtschaftliche Folgen der unverschuldeten Nichtwiederwahl versichert
 werden.
-3 Die Regierung erlässt eine Versicherungsverordnung. Sie bedarf der
+3
+Die Regierung erlässt eine Versicherungsverordnung. Sie bedarf der
 Genehmigung des Grossen Rates.
 Sonderregelungen
-Art. 86. 53
+Art. 86. 54
 1 Eine von den allgemeinen Vorschriften abweichende Regelung kann durch
 Vertrag getroffen werden, wenn besondere Umstände es rechtfertigen.
-2 Das Dienstverhältnis untersteht im übrigen der Gesetzgebung über den
+2
+Das Dienstverhältnis untersteht im übrigen der Gesetzgebung über den
 Staatsdienst.
 Wohnsitz
-Art. 87. 54
+Art. 87. 55
 1
 Wenn es für die Amtsausübung wichtig ist, kann die Wahlbehörde bei der
 Wahl:
@@ -755,20 +762,19 @@ a) Wohnsitz im Kanton St.Gallen verlangen;
 b) Wohnsitz an einem Wohnort verlangen, von wo aus der Arbeitsort in
 kurzer Zeit erreichbar ist.
 Zuteilung neuer Aufgaben
-Art. 88. 55
+Art. 88. 56
 1 Die Wahlbehörde kann zusätzliche oder neue Aufgaben zuweisen, wenn die
 dienstlichen Bedürfnisse es erfordern und die Übernahme zumutbar erscheint.
 Nebenbeschäftigung
-Art. 89. 56
+Art. 89. 57
 1 Zeitraubende Nebenbeschäftigungen bedürfen einer Bewilligung der
 Wahlbehörde. Hat das Volk oder der Grosse Rat gewählt, ist die Regierung
 zuständig.
-2
-Die Bewilligung wird verweigert, wenn die Nebenbeschäftigung die
+2 Die Bewilligung wird verweigert, wenn die Nebenbeschäftigung die
 Erfüllung der Dienstpflichten beeinträchtigen kann.
 Wahlbehörden
 a) Regierung
-Art. 90.57
+Art. 90.58
 1 Die Regierung wählt:
 a) die Generalsekretäre;
 b) die Leiter von Ämtern und Anstalten;
@@ -777,25 +783,25 @@ das Präsidium des Grossen Rates;
 d) den Leiter des Dienstes für Verwaltungscontrolling;
 e) Chefärzte und leitende Ärzte der kantonalen psychiatrischen Dienste und
 Laboratorien.
+
 2 Sie kann sich weitere Wahlen vorbehalten.
+
 b) Departemente und Staatskanzlei
-Art. 91. 58
+Art. 91. 59
 1 Departemente und Staatskanzlei wählen, soweit keine andere Behörde
 zuständig ist.
 Dienstrechtliche Verfügungen
 a) Grundsatz
-Art. 92. 59
-1
-Die Wahlbehörde erlässt die das Dienstverhältnis betreffenden
+Art. 92. 60
+1 Die Wahlbehörde erlässt die das Dienstverhältnis betreffenden
 Verfügungen.
 2 Hat das Volk oder der Grosse Rat gewählt, ist die Regierung zuständig.
-
 b) Delegation
-Art. 93. 60
+Art. 93. 61
 1 Die Regierung kann dienstrechtliche Befugnisse durch Verordnung den
 Departementen und der Staatskanzlei übertragen.
 c) Zustimmung
-Art. 94. 61
+Art. 94. 62
 1 Dienstrechtliche Verfügungen der Departemente und der Staatskanzlei
 können durch Verordnung von der Zustimmung des Finanzdepartementes
 abhängig gemacht werden.
@@ -816,19 +822,19 @@ g) den Staatsdienst und die Mitwirkung.
 Änderung bisherigen Rechts
 a) Gemeindegesetz
 Art. 96.
-Das Gemeindegesetz vom 23. August 1979 62 wird wie folgt geändert:
+Das Gemeindegesetz vom 23. August 1979 63 wird wie folgt geändert:
 Datenschutz
 
-Art. 9bis. 63
-1
-Die Vorschriften über den Datenschutz in der Staatsverwaltung
+Art. 9bis. 64
+1 Die Vorschriften über den Datenschutz in der Staatsverwaltung
 gelten sachgemäss für die Gemeinden. Der Regierungsrat legt
 Ausnahmen fest.
 Art. 230 lit. c wird aufgehoben.
 c) Einreichung von Unterlagen
 
 Art. 233bis.
-1 Die Gemeinden reichen dem zuständigen Departement ein:
+1
+Die Gemeinden reichen dem zuständigen Departement ein:
 a)Beschlüsse über Jahresrechnung, Voranschlag und Steuerfuss;
 b)Protokoll der Bürgerversammlung.
 Art. 234 bis 236 und Art. 237 Abs. 2 werden aufgehoben.
@@ -836,36 +842,38 @@ b) Verantwortlichkeitsgesetz
 Art. 97.
 Das Gesetz über die Haftung der öffentlich-rechtlichen Körperschaften und
 Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen
-Angestellten (Verantwortlichkeitsgesetz) vom 7. Dezember 195964 wird wie
+Angestellten (Verantwortlichkeitsgesetz) vom 7. Dezember 195965 wird wie
 folgt geändert:
 
 Art. 10 Abs. 2.
+
 1 Gegenüber den Regierungsräten und dem Staatssekretär sowie
+
 gegenüber Mitgliedern des Kassationsgerichtes, des
 Kantonsgerichtes, der Anklagekammer und des
 Verwaltungsgerichtes bleibt die Geltendmachung dem Grossen
 Rat vorbehalten.
+
 c) Volksschulgesetz
 Art. 98.
-Das Volksschulgesetz vom 13. Januar 1983 65 wird wie folgt geändert:
+Das Volksschulgesetz vom 13. Januar 1983 66 wird wie folgt geändert:
 
 Art. 106 Abs. 1 lit. a wird aufgehoben.
 d) Polizeigesetz
-
 Art. 99.
-Das Polizeigesetz vom 10. April 1980 66 wird wie folgt geändert:
+Das Polizeigesetz vom 10. April 1980 67 wird wie folgt geändert:
 
 Art. 5 Abs. 2.
 1
 Notverordnungen werden längstens ein Jahr angewendet.
 e) Gastwirtschaftsgesetz
 Art. 100.
-Das Gastwirtschaftsgesetz vom 1. Dezember 1983 67 wird wie folgt geändert:
+Das Gastwirtschaftsgesetz vom 1. Dezember 1983 68 wird wie folgt geändert:
 
 Art. 11 wird aufgehoben.
 f) G über das Pfandleihgewerbe
 Art. 101.
-Das Gesetz über das Pfandleihgewerbe vom 1. Juli 1912 68 wird wie folgt
+Das Gesetz über das Pfandleihgewerbe vom 1. Juli 1912 69 wird wie folgt
 geändert:
 
 In Art. 3 werden die Worte «dem Bezirksammann zuhanden des
@@ -874,19 +882,19 @@ Departement».
 g) EG zum ZGB
 Art. 102.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 194269 wird wie folgt geändert:
+1911/22. Juni 194270 wird wie folgt geändert:
 
 In Art. 7 Abschnitt «im Personenrecht» wird «EG 45 Abs. 4
 (Aufsicht über privatrechtliche Korporationen)» gestrichen.
 Art. 63 Abs. 2 wird aufgehoben.
 h) Gerichtsgesetz
 Art. 103.
-Das Gerichtsgesetz vom 2. April 1987 70 wird wie folgt geändert:
+Das Gerichtsgesetz vom 2. April 1987 71 wird wie folgt geändert:
 
 Art. 36 Abs. 1 wird aufgehoben.
 i) G über die Verwaltungsrechtspflege
 Art. 104.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 71 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 72 wird wie
 folgt geändert:
 
 Art. 59 Abs. 1 lit. c Ziff. 13bis wird aufgehoben.
@@ -900,6 +908,7 @@ d)Verfügungen und Entscheide über öffentlich-rechtliche
 Dienstverhältnisse und Disziplinarmassnahmen.
 Art. 72 lit. b wird aufgehoben.
 Art. 79 Randtitel. Klagefälle a) im allgemeinen
+
 b) vermögensrechtliche Ansprüche
 
 Art. 79bis (neu).
@@ -913,7 +922,6 @@ c) Ausnahmen
 
 Art. 97bis.
 1 Keine amtlichen Kosten werden erhoben:
-
 a)in Klagefällen betreffend fürsorgerische Freiheitsentziehung,
 wenn sich der Betroffene in ungünstigen wirtschaftlichen
 Verhältnissen befindet;
@@ -922,10 +930,9 @@ Dienstverhältnis; Art. 343 Abs. 3 des Schweizerischen
 Obligationenrechts wird sachgemäss angewendet.
 2 Vorbehalten bleiben die Bestimmungen von Art. 95 Abs. 2
 dieses Gesetzes.
-
 k) G über die Strafrechtspflege
 Art. 105.
-Das Gesetz über die Strafrechtspflege vom 9. August 1954 72 wird wie folgt
+Das Gesetz über die Strafrechtspflege vom 9. August 1954 73 wird wie folgt
 geändert:
 
 Art. 19 Abs. 2.
@@ -939,15 +946,14 @@ Aufhebung bisherigen Rechts
 Art. 106.
 1 Aufgehoben werden:
 a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und
-Bezirke (Organisationsgesetz) vom 29. Dezember 194773;
-74
-b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 1929 75;
+Bezirke (Organisationsgesetz) vom 29. Dezember 194774;
+75
+b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 1929 76;
 c) der Grossratsbeschluss über die Ermächtigung des Regierungsrates zum
-Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 197576.
+Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 197577.
 Vollzugsbeginn
 Art. 107.
-1
-Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes. 77
+1 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes. 78
 
 1 nGS 29-68. Vom Grossen Rat erlassen am 4. Mai 1994; nach unbenützter
 Referendumsfrist rechtsgültig geworden am 16. Juni 1994; in Vollzug ab 1.
@@ -956,7 +962,8 @@ und Art. 106 lit. b dieses Gesetzes. Art. 8 bis 11, 40 bis 42 und 96 Abs. 1 in
 Vollzug ab 1. Januar 1996; Art. 67 bis 94 in Vollzug ab 1. Juli 1996; Art. 43
 bis 51, 59 bis 64 und 106 lit. b in Vollzug ab 1. Januar 1997. Geändert durch
 Abschnitt II Ziff. 32 des III. NG zum VRP vom 9. November 1995, nGS 3127 sGS 951.1); NG vom 1. Juli 1999, nGS 35-15; Art. 19 des G über die
-Spitalverbunde vom 22. September 2002, nGS 37-84 (sGS 320.2).
+Spitalverbunde vom 22. September 2002, nGS 37-84 (sGS 320.2); II.
+Nachtrag vom 24. Januar 2006, nGS 41-45.
 2 ABl 1993, 758.
 3 nGS 25-61 (sGS 111.1).
 4 nGS 18-2 (sGS 111.11).
@@ -968,6 +975,7 @@ Spitalverbunde vom 22. September 2002, nGS 37-84 (sGS 320.2).
 10 Geändert durch III. NG zum VRP.
 11 Fassung gemäss NG.
 12 Aufgehoben durch NG.
+
 13 In Vollzug ab 1. Januar 1996.
 14 In Vollzug ab 1. Januar 1996.
 15 In Vollzug ab 1. Januar 1996.
@@ -975,21 +983,20 @@ Spitalverbunde vom 22. September 2002, nGS 37-84 (sGS 320.2).
 17 In Vollzug ab 1. Januar 1997.
 18 In Vollzug ab 1. Januar 1997.
 19 In Vollzug ab 1. Januar 1997.
-20 In Vollzug ab 1. Januar 1997.
+20 Eingefügt durch II. Nachtrag.
 21 In Vollzug ab 1. Januar 1997.
 22 In Vollzug ab 1. Januar 1997.
-23 Art. 7 Abs. 1 RIG, sGS 125.1.
-24 In Vollzug ab 1. Januar 1997.
+23 In Vollzug ab 1. Januar 1997.
+24 Art. 7 Abs. 1 RIG, sGS 125.1.
 25 In Vollzug ab 1. Januar 1997.
 26 In Vollzug ab 1. Januar 1997.
-
 27 In Vollzug ab 1. Januar 1997.
 28 In Vollzug ab 1. Januar 1997.
-29 In Vollzug ab 1. Januar 1997.
+29 Fassung gemäss II. Nachtrag.
 30 In Vollzug ab 1. Januar 1997.
 31 In Vollzug ab 1. Januar 1997.
-32 Art. 7 Abs. 1 RIG, sGS 125.1.
-33 In Vollzug ab 1. Juli 1996.
+32 Fassung gemäss II. Nachtrag.
+33 Art. 7 Abs. 1 RIG, sGS 125.1.
 34 In Vollzug ab 1. Juli 1996.
 35 In Vollzug ab 1. Juli 1996.
 36 In Vollzug ab 1. Juli 1996.
@@ -1006,36 +1013,37 @@ Spitalverbunde vom 22. September 2002, nGS 37-84 (sGS 320.2).
 47 In Vollzug ab 1. Juli 1996.
 48 In Vollzug ab 1. Juli 1996.
 49 In Vollzug ab 1. Juli 1996.
-50 Art. 336 ff. des BG betreffend die Ergänzung des Schweizerischen
+50 In Vollzug ab 1. Juli 1996.
+51 Art. 336 ff. des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-51 In Vollzug ab 1. Juli 1996.
 52 In Vollzug ab 1. Juli 1996.
 53 In Vollzug ab 1. Juli 1996.
 54 In Vollzug ab 1. Juli 1996.
 55 In Vollzug ab 1. Juli 1996.
 56 In Vollzug ab 1. Juli 1996.
-57 Geändert durch G über die Spitalverbunde.
-58 In Vollzug ab 1. Juli 1996.
+57 In Vollzug ab 1. Juli 1996.
+58 Geändert durch G über die Spitalverbunde.
 59 In Vollzug ab 1. Juli 1996.
 60 In Vollzug ab 1. Juli 1996.
 61 In Vollzug ab 1. Juli 1996.
-62 sGS 151.2.
-63 In Vollzug ab 1. Januar 1996.
-64 sGS 161.1.
-65 sGS 213.1.
-66 sGS 451.1.
-67 sGS 553.1.
-68 sGS 555.1.
-69 sGS 911.1.
-70 sGS 941.1.
-71 sGS 951.1.
-72 sGS 962.1.
-73 nGS 16-52 (sGS 151.1).
-74 Art. 106 lit. b in Vollzug ab 1. Januar 1997.
-75 nGS 11-105 (sGS 831.1).
-76 nGS 22-50 (sGS 831.5).
-77 In Vollzug ab 1. Januar 1995 ausser Art. 8 bis 11, 40 bis 51, 59 bis 64, 67
+62 In Vollzug ab 1. Juli 1996.
+63 sGS 151.2.
+64 In Vollzug ab 1. Januar 1996.
+65 sGS 161.1.
+66 sGS 213.1.
+67 sGS 451.1.
+68 sGS 553.1.
+69 sGS 555.1.
+70 sGS 911.1.
+71 sGS 941.1.
+72 sGS 951.1.
+73 sGS 962.1.
+74 nGS 16-52 (sGS 151.1).
+75 Art. 106 lit. b in Vollzug ab 1. Januar 1997.
+76 nGS 11-105 (sGS 831.1).
+77 nGS 22-50 (sGS 831.5).
+78 In Vollzug ab 1. Januar 1995 ausser Art. 8 bis 11, 40 bis 51, 59 bis 64, 67
 bis 94, 96 Abs. 1 und Art. 106 lit. b dieses Gesetzes. Art. 8 bis 11, 40 bis 42
 und 96 Abs. 1 in Vollzug ab 1. Januar 1996; Art. 67 bis 94 in Vollzug ab 1.
 Juli 1996; Art. 43 bis 51, 59 bis 64 und 106 lit. b in Vollzug ab 1. Januar
