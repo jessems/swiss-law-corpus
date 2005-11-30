@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 13.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques (LIPP-III) - Impôt sur la fortune"
 lang: "fr"
-version: "2004-12-07"
-source: "https://www.lexfind.ch/tolv/175850/fr"
+version: "2005-12-01"
+source: "https://www.lexfind.ch/tolv/175851/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31459"
 format: "pdf"
 ---
@@ -67,12 +67,12 @@ Art. 3 Principes
 sur le marché immobilier entre le 1er janvier de l'année précédant l'année fiscale et le 30 juin de l'année fiscale.
 2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi générale sur le logement et la protection des locataires (LGL - I 4 05),
 pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l'année fiscale, par l'office financier du logement.
-Art. 4 (3) Taux de capitalisation
-Pour l'année fiscale 2004, les taux de capitalisation des immeubles locatifs sont les suivants :
-a) 6,70% pour les immeubles de logements dont l'âge est inférieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
-b) 8,24% pour les immeubles de logements dont l'âge est égal ou supérieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
+Art. 4 (4) Taux de capitalisation
+Pour l'année fiscale 2005, les taux de capitalisation des immeubles locatifs sont les suivants :
+a) 6,51% pour les immeubles de logements dont l'âge est inférieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
+b) 7,77% pour les immeubles de logements dont l'âge est égal ou supérieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
 c) 6,75% pour les immeubles HBM, HLM, HCM, et HM;
-d) 7,08% pour les immeubles commerciaux et les autres immeubles locatifs.
+d) 6,20% pour les immeubles commerciaux et autres immeubles locatifs.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 5 Entrée en vigueur
@@ -98,14 +98,15 @@ Entrée en vigueur
 18.12.2002
 26.11.2003
 29.11.2004
+23.11.2005
 
 31.12.2002
 04.12.2003
 07.12.2004
+01.12.2005
 
 Modifications :
 1. n.t. : 4
 2. n.t. : 4
 3. n.t. : 4
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : 4
