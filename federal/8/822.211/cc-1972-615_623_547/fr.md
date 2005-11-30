@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Ordonnance du 26 janvier 1972 sur le travail dans les entreprises de transports publics (Ordonnance relative à la loi sur la durée du travail, OLDT)"
 short: "OLDT"
 lang: "fr"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20041001-fr-pdf-a.pdf"
+version: "2005-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20051201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20051201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de transports publics
 822.211
 
 (Ordonnance relative à la loi sur la durée du travail, OLDT)1
-du 26 janvier 1972 (Etat le 21 septembre 2004)
+du 26 janvier 1972 (Etat le 22 novembre 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 21 et 23 de la loi fédérale du 8 octobre 1971
@@ -98,9 +98,8 @@ Travailleurs
 1 Est considérée comme travailleur toute personne qui est tenue à une prestation de
 
 service personnelle dans une entreprise.
-2 Sont
+2 Sont également considérés comme travailleurs les apprentis, les stagiaires, les
 
-également considérés comme travailleurs les apprentis, les stagiaires, les
 volontaires et toutes les personnes qui sont occupées dans l’entreprise en vue de leur
 formation.
 3 Sont tenus à un service personnel les travailleurs qui, en raison de leurs rapports de
@@ -112,11 +111,9 @@ tiers.
 la loi si, dans une période de vingt-huit jours, il ne travaille pas plus de trois heures
 par jour en moyenne. Les prescriptions de la loi s’appliquent par analogie à ces
 travailleurs.
-
 5 Les autorités de surveillance mentionnées à l’art. 27 de la présente ordonnance
 
-déterminent dans quelle mesure la loi est applicable aux travailleurs qui sont occupés
-dans une entreprise pour le compte d’un tiers.
+déterminent dans quelle mesure la loi est applicable aux travailleurs qui sont occupés dans une entreprise pour le compte d’un tiers.
 Art. 4
 
 Aides privés
@@ -126,7 +123,6 @@ Aides privés
 ordonnance, la loi est applicable aux aides privés qui sont occupés par des buralistes
 postaux, des titulaires d’agences postales, ainsi que par des porteurs d’exprès et de
 télégrammes.
-
 2 Les exceptions mentionnées aux art. 5 et suivants doivent être convenues avec les
 
 aides privés et approuvées préalablement par l’autorité de surveillance.
@@ -221,10 +217,8 @@ c.8 le supplément de temps selon l’art. 4bis de la loi, à savoir au moins:
 – 10 % pour le service entre 22 et 24 heures,
 – 30 % pour le service entre 24 et 4 heures, ainsi qu’entre 4 et 5 heures,
 lorsque le travailleur a pris son service avant 4 heures,
-– 40 % au lieu de 30 %, dès le début de l’année civile au cours de laquelle
-le travailleur atteint sa 55e année.9
+– 40 % au lieu de 30 %, dès le début de l’année civile au cours de laquelle le travailleur atteint sa 55e année.9
 2bis L’entreprise convient avec les travailleurs ou leurs représentants des moyens
-
 permettant de compenser la durée du travail résultant du supplément de temps selon
 l’al. 2, let. c.10
 3 Les jours de congé qui doivent être accordés au travailleur pour respecter les pres-
@@ -234,7 +228,6 @@ présente ordonnance. En règle générale, les jours de compensation doivent pr
 ou suivre des jours de repos. Le jour de compensation est d’au moins vingt-quatre
 heures consécutives. Des dérogations peuvent être convenues entre l’entreprise et les
 travailleurs ou leurs représentants.11
-
 4 La semaine de cinq jours est observée partout où les conditions d’exploitation le
 
 permettent. Dans les autres cas, on accordera, dans la mesure du possible, des jours
@@ -245,18 +238,11 @@ et pour des raisons de service, être prolongée du temps de déplacement sans p
 6 En cas de dépassement de la durée maximale du travail du fait de la prise en
 
 compte des temps de déplacement sans prestation de service, la compensation est
-réglée conformément à l’art. 5, al. 2 de la loi14
-
-Art. 7
-
-Durée moyenne du travail quotidien
-
-1 On obtient la durée moyenne du travail quotidien, selon l’art. 4, al. 1 et 2, de la loi,
-
-en additionnant les temps de travail accomplis dans une période de vingt-huit jours
-ou dans une rotation complète de tours de service et en divisant ce total par le nombre des jours de travail. S’il est nécessaire, pour atteindre la moyenne prescrite,
-d’insérer des jours de compensation, ceux-ci ne sont pas comptés comme jours de
-repos, mais comme jours de travail.
+réglée conformément à l’art. 5, al. 2 de la loi.14
+7 Pour assurer le trafic saisonnier estival du 1er mai au 31 octobre, les entreprises de
+navigation et les représentants des employés peuvent conclure par écrit des conventions permettant de prolonger la durée maximale du travail au sens de l’art. 4, al. 3,
+de la loi de trois heures au plus par tour de service. Toutefois, sur une durée de sept
+jours de travail consécutifs, la durée maximale de travail ne peut dépasser 72 heures.15
 
 8
 9
@@ -265,6 +251,7 @@ repos, mais comme jours de travail.
 12
 13
 14
+15
 
 4
 
@@ -282,22 +269,34 @@ Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1
 (RO 1987 738).
 Introduit par le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
+Introduit par le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
 
 Durée du travail dans les entreprises de transports publics – O
 
+Art. 7
+
 822.211
 
+Durée moyenne du travail quotidien
+
+1 On obtient la durée moyenne du travail quotidien, selon l’art. 4, al. 1 et 2, de la loi,
+
+en additionnant les temps de travail accomplis dans une période de vingt-huit jours
+ou dans une rotation complète de tours de service et en divisant ce total par le nombre des jours de travail. S’il est nécessaire, pour atteindre la moyenne prescrite,
+d’insérer des jours de compensation, ceux-ci ne sont pas comptés comme jours de
+repos, mais comme jours de travail.
 2 Dans les entreprises ayant un important trafic saisonnier, la durée moyenne du tra-
 
 vail quotidien selon l’art. 4, al. 1 et 2, de la loi peut être dépassée d’une heure pendant six mois au plus dans l’année, à condition qu’elle soit respectée pour toute
 l’année.
-3 La durée moyenne du travail quotidien pour les entreprises ayant une durée de
+3 Pour les entreprises dont le temps de travail annuel est réglementé par une conven-
 
-travail annuelle réglée dans une convention de travail collective peut être de sept
-heures en moyenne annuelle.15
+tion collective de travail et pour les entreprises de navigation, le temps de travail
+quotidien peut être de sept heures en moyenne annuelle.16
 4 La durée moyenne du travail des aides privés occupés par les buralistes postaux,
+
 par les titulaires d’agences postales, ainsi que par les porteurs d’exprès et de télégrammes peut être portée à huit heures par jour au cours d’une période de vingt-huit
-jours, à condition qu’elle ne dépasse pas sept heures, calculée sur toute l’année.16 En
+jours, à condition qu’elle ne dépasse pas sept heures, calculée sur toute l’année.17 En
 cas de circonstances spéciales, la disposition sur la prolongation d’une heure de la
 durée du travail, prévue à l’al. 2, peut être invoquée.
 5 La durée moyenne du travail des conducteurs de véhicules à moteur occupés dans
@@ -305,14 +304,14 @@ durée du travail, prévue à l’al. 2, peut être invoquée.
 une entreprise concessionnaire d’automobiles assurant un service public de lignes
 (sans les services de transports en commun locaux et suburbains) ou dans une entreprise selon l’art. 1, al. 1, let. f, de la loi peut être portée à huit heures par jour au
 cours d’une période de vingt-huit jours à condition qu’elle ne dépasse pas sept
-heures, calculée sur toute l’année.17
-6 La durée moyenne du travail des agents des chemins de fer à crémaillère à vocation
+heures, calculée sur toute l’année.18
+6 Le temps de travail quotidien des employés des chemins de fer à crémaillère à
 
-essentiellement touristique, des funiculaires, des téléphériques, des téléskis et des
-services de navigation peut être portée à huit heures par jour au cours d’une période
-de vingt-huit jours, à condition qu’elle ne dépasse pas sept heures, calculée sur toute
-l’année.18 En cas de circonstances spéciales, la disposition sur la prolongation d’une
-heure de la durée du travail, prévue à l’al. 2, peut être invoquée.
+caractère expressément touristique, des funiculaires, des téléphériques et des téléskis
+peut être prolongé jusqu’à huit heures sur une moyenne de 28 jours, mais il ne peut
+dépasser sept heures en moyenne annuelle. Dans les cas présentant des circonstances
+particulières, il est possible d’augmenter d’une heure supplémentaire la prolongation
+du temps de travail prévue à l’al. 2.19
 Art. 8
 
 Temps de présence
@@ -320,29 +319,20 @@ Temps de présence
 1 Le temps de présence est le temps que le travailleur passe au poste qui lui est assi-
 
 gné sans fournir de prestations.
+2 Il n’est tenu compte que des temps de présence d’au moins trente minutes consécu-
 
-2 Il n’est tenu compte que des temps de présence d’au moins trente minutes consécutives et d’au moins vingt minutes dans le service de gardes-barrières.
-3 Si, dans un même tour de service, s’ajoutent des temps de présence et des temps de
-
-déplacement au sens de l’art. 6, al. 2, let. a, la durée moyenne du travail quotidien
-peut être prolongée au total de quarante minutes au plus.19
-
-15
+tives et d’au moins vingt minutes dans le service de gardes-barrières.
 16
 17
 18
 19
 
-Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
-(RO 2004 4175).
+Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
 Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
 Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
-(RO 1987 738).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
-(RO 1987 738).
+Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
 
 5
 
@@ -350,6 +340,10 @@ Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1
 
 Protection des travailleurs
 
+3 Si, dans un même tour de service, s’ajoutent des temps de présence et des temps de
+
+déplacement au sens de l’art. 6, al. 2, let. a, la durée moyenne du travail quotidien
+peut être prolongée au total de quarante minutes au plus.20
 4 La prolongation de la durée du travail conformément à l’art. 4, al. 2, de la loi est
 autorisée dans les services suivants:
 
@@ -377,7 +371,7 @@ d.
 pour les entreprises d’automobiles
 service du roulement;
 
-e.20 pour les entreprises accessoires
+e.21 pour les entreprises accessoires
 service des wagons-restaurants,
 service de buffet ambulant dans les trains,
 pour les téléskis, dans tous les services.
@@ -389,25 +383,13 @@ Travail supplémentaire
 
 six jours par des congés de même durée. L’entreprise et le travailleur conviennent de
 la date de la compensation, avec, le cas échéant, une prolongation du. délai prescrit.
-Si la compensation ne peut s’opérer dans ce délai, l’indemnisation se fera en espèces.21
-
+Si la compensation ne peut s’opérer dans ce délai, l’indemnisation se fera en espèces.22
 2 Le temps de travail supplémentaire accompli dans une période de vingt-huit jours
 
 doit être additionné et compensé conformément à l’al. 1. En cas de faible dépassement du temps de travail prévu au tableau de service, une autre forme de compensation peut être convenue entre l’entreprise et les travailleurs ou leurs représentants.
-
 3 L’indemnité en espèces est calculée sur la base du salaire horaire avec un supplé-
 
 ment d’au moins 25 %.
-
-4 Le salaire horaire se calcule sur la base de trois cents jours de travail de sept heu-
-
-res.22
-
-5 Les aides privés occupés par les buralistes postaux, les titulaires d’agences postales
-
-ainsi que par les porteurs d’exprès et de télégrammes ne peuvent être indemnisés en
-espèces que pour trois cents heures de travail supplémentaire au maximum dans
-l’année civile.
 
 20
 21
@@ -415,10 +397,10 @@ l’année civile.
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 1993, en vigueur depuis le 1er janv. 1994
-(RO 1993 2918).
 Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 2918).
 Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
 
@@ -426,6 +408,12 @@ Durée du travail dans les entreprises de transports publics – O
 
 822.211
 
+4 Le salaire horaire se calcule sur la base de trois cents jours de travail de sept heures.23
+5 Les aides privés occupés par les buralistes postaux, les titulaires d’agences postales
+
+ainsi que par les porteurs d’exprès et de télégrammes ne peuvent être indemnisés en
+espèces que pour trois cents heures de travail supplémentaire au maximum dans
+l’année civile.
 6 Les conducteurs de véhicules à moteur qui sont occupés dans une entreprise con-
 
 cessionnaire d’automobiles assurant un service public de lignes (sans les services de
@@ -440,8 +428,9 @@ Tour de service
 
 prescrite soit atteinte ne doivent pas être pris en considération pour le calcul de la
 moyenne du tour de service.
-2 Le tour de service peut être prolongé exceptionnellement jusqu’à quinze heures:
+2 Le tour de service peut être exceptionnellement prolongé jusqu’à quinze heures,
 
+moyennant l’accord des employés concernés ou de leurs représentants:24
 a.
 
 en cas de manque de personnel dû au service militaire ou au service de protection civile, à la maladie ou aux accidents;
@@ -452,11 +441,21 @@ en vue d’accomplir des tâches extraordinaires et passagères;
 
 c.
 
-avec l’assentiment des travailleurs intéressés ou de leurs représentants.
+... 25
 
+2bis Les tours de service des entreprises de navigation peuvent être prolongés jusqu’à
+
+quinze heures si cela est nécessaire pour assurer le trafic saisonnier estival du 1er mai
+au 31 octobre, moyennant une convention écrite entre l’entreprise et les représentants des employés.26
 3 Dans les cas suivants, le tour de service ne doit pas dépasser treize heures en
 
 moyenne pour vingt-huit jours, ni excéder quatorze heures à des jours isolés:
+
+23
+24
+25
+26
+
 a.
 
 sur certaines lignes exploitées par des entreprises dont la durée
@@ -464,14 +463,24 @@ d’exploitation quotidienne est de plus de douze, mais au maximum de quatorze h
 
 b.
 
-dans les entreprises de transports en commun locaux ou suburbains, pour
-assurer, avec le même personnel, le trafic de pointe du matin et du soir;
+dans les entreprises de transports en commun locaux ou suburbains, pour assurer, avec le même personnel, le trafic de pointe du matin et du soir;
 
 c.
 
 dans les petites entreprises, pour assurer des courses indispensables du matin
 et du soir. Sont considérées comme petites entreprises celles qui, dans le service public de lignes, n’occupent pas plus de trois travailleurs pendant toute
 l’année pour le service du roulement;
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+(RO 1987 738).
+Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
+Abrogée par le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
+Introduit par le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
+
+7
+
+822.211
+
+Protection des travailleurs
 
 d.
 
@@ -495,32 +504,23 @@ Pauses
 1 L’entreprise et les travailleurs ou leurs représentants peuvent convenir de réduire à
 
 moins d’une heure les pauses selon l’art. 7, al. 1, de la loi.
-
-7
-
-822.211
-
-Protection des travailleurs
-
 2 Si possible, le travailleur doit pouvoir prendre ses repas à son domicile, aux heures
 
 usuelles. A la demande des travailleurs ou de leurs représentants, les pauses prises
 au lieu du domicile à l’heure de midi doivent être portées si possible à plus d’une
 heure.
-
 3 Entre 23 heures et 5 heures, aucune pause ne peut être fixée sans l’assentiment des
+
 travailleurs ou de leurs représentants, exception faite de la pause selon l’art. 7, al. 1,
 de la loi et de la pause pour la nuit.
 4 Une durée de travail ininterrompue de plus de cinq heures doit, si possible, être
 
 évitée. L’art. 7, al. 4, de la loi est réservé.
-
 5 Avec l’assentiment des travailleurs ou de leurs représentants, les entreprises de
 
 navigation peuvent insérer dans un tour de service des pauses à bord d’au moins
 trente minutes mais ne dépassant pas une heure au total, pour permettre aux agents
 de prendre les repas principaux.
-
 6 Il y a des circonstances spéciales permettant de porter le nombre des pauses à qua-
 
 tre au sens de l’art. 7, al. 2, de la loi lorsque:
@@ -547,6 +547,13 @@ dans le service des barrières.
 
 l’entreprise attribue à l’agent. Dans les communes comptant plusieurs services
 éloignés les uns des autres, ainsi que dans le secteur des travaux, le lieu de service
+
+8
+
+Durée du travail dans les entreprises de transports publics – O
+
+822.211
+
 devra être précisé par l’entreprise après entente avec les travailleurs ou leurs représentants.
 8 Si les conditions de l’art. 7, al. 4, de la loi sont remplies, une interruption de travail
 
@@ -560,18 +567,10 @@ Tour de repos
 
 1 Les jours de compensation qui sont accordés pour que la durée moyenne du travail
 
-prescrite soit atteinte ne sont pas pris en considération dans le calcul du tour de repos
-moyen.
+prescrite soit atteinte ne sont pas pris en considération dans le calcul du tour de repos moyen.
+2 Le tour de repos peut exceptionnellement être restreint à neuf heures dans les cas
 
-8
-
-Durée du travail dans les entreprises de transports publics – O
-
-822.211
-
-2 Dans les cas suivants, le tour de repos peut être réduit exceptionnellement à neuf
-
-heures:
+suivants, moyennant l’accord des employés concernés ou de leurs représentants:27
 a.
 
 une fois par semaine, lors du passage du service du soir ou de nuit à celui du
@@ -591,13 +590,17 @@ en vue de l’accomplissement de tâches extraordinaires et passagères;
 
 e.
 
-avec l’assentiment des travailleurs intéressés ou de leurs représentants.
+... 28
 
+2bis Pour assurer le trafic saisonnier estival du 1er mai au 31 octobre, les entreprises
+de navigation peuvent, certains jours, réduire le tour de repos à neuf heures moyennant une convention écrite entre l’entreprise et les représentants des employés.
+Toutefois, le tour de repos doit être d’au moins douze heures sur une moyenne de
+cinq jours de travail consécutifs.29
 3 Lorsque le tour de service est prolongé conformément à l’art. 10, al. 3, le tour de
-
 repos peut être de onze heures en moyenne dans une période de vingt-huit jours; à
 certains jours isolés, il peut être réduit à dix heures.
 4 Dans le service du roulement des entreprises de transports en commun locaux et
+
 suburbains, le tour de repos peut être réduit à neuf heures conformément à l’al. 2. Il
 doit cependant être d’au moins douze heures en moyenne dans une période de cinq
 jours de travail consécutifs.
@@ -606,15 +609,29 @@ jours de travail consécutifs.
 nécessitent une réduction de plus de dix minutes du tour de repos minimum prévu à
 l’art. 8, al. 2, de la loi, la compensation devra s’opérer dans les trois tours de repos
 suivants.
+27
+28
+29
+
+Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
+Abrogée par le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
+Introduit par le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
+
+9
+
+822.211
 Art. 13
+
+Protection des travailleurs
 
 Travail de nuit
 
 Pour les travaux de construction ou d’entretien des constructions qui, pour des
 raisons d’exploitation, ne peuvent être effectués que pendant la nuit, le travailleur
 peut exceptionnellement se voir attribuer du travail de nuit pendant quatre semaines
-consécutives au maximum; il a alors droit, chaque semaine, à un jour de repos précédé ou suivi d’un jour de compensation.23 Les travailleurs doivent être informés, au
-moins trois semaines avant le premier tour de service de nuit, du début et de la fin
+consécutives au maximum; il a alors droit, chaque semaine, à un jour de repos
+précédé ou suivi d’un jour de compensation.30 Les travailleurs doivent être informés,
+au moins trois semaines avant le premier tour de service de nuit, du début et de la fin
 présumée du travail nocturne prolongé. Le travailleur qui accomplit deux semaines
 consécutives de travail de nuit ou plus ne doit pas être astreint à un travail nocturne
 pendant les quatorze jours qui suivent.
@@ -630,44 +647,47 @@ l’art. 10, al. 1, de la loi se règle d’après la durée moyenne du travail 
 
 l’art. 10, al. 1, de la loi seront fixés d’une façon générale par chaque entreprise en
 accord avec les travailleurs ou leurs représentants.
-23
-
-Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
-(RO 2004 4175).
-
-9
-
-822.211
-
-Protection des travailleurs
-
 3 Les dimanches et les jours fériés qui tombent sur les vacances ne sont pas considé-
 
 rés comme dimanche de repos au sens de l’art. 10, al. 1 et 2, de la loi.
-
 4 Si le travail de nuit empiète sur un dimanche ou un jour férié, ce jour ne peut pas
 
 être considéré comme dimanche de repos.
-
 5 Les jours de repos pris en trop ne peuvent être compensés par des Jours de vacan-
 
 ces non encore utilisés que lorsque le travailleur quitte l’entreprise de son plein gré
 ou par sa propre faute.
-
 6 En cas d’absence du travailleur par suite de service militaire, de service civil, de
 
-service de protection civile, de maladie, d’accident, de congé non payé ou de suspension de service, son droit aux jours de repos est réduit comme il suit:24
-a.25 sept jours d’absence comptent pour un jour de repos et deux jours de repos
+service de protection civile, de maladie, d’accident, de congé non payé ou de suspension de service, son droit aux jours de repos est réduit comme il suit:31
+a.32 sept jours d’absence comptent pour un jour de repos et deux jours de repos
 supplémentaires sont déduits pour chaque tranche de 72 jours d’absence
 dans l’année civile, ou
 b.
 
-les dimanches compris dans l’interruption du service, ainsi que les jours
-fériés qui, aux termes de l’art. 10, al. 1, de la loi sont assimilés à des dimanches, sont considérés comme jour de repos pris.
+les dimanches compris dans l’interruption du service, ainsi que les jours fériés qui, aux termes de l’art. 10, al. 1, de la loi sont assimilés à des dimanches, sont considérés comme jour de repos pris.
 
 La réduction du droit aux jours de repos en vertu des let. a et b doit être convenue
 entre l’entreprise et les travailleurs ou leurs représentants.
+
+30
+31
+32
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4175).
+Nouvelle teneur selon le ch. 6 de l’appendice 3 à l’O du 11 sept. 1996 sur le service civil
+(RS 824.01).
+Nouvelle teneur selon le ch. I de l’O du 12 août 1981, en vigueur depuis le 1er janv. 1981
+(RO 1981 1122).
+
+Durée du travail dans les entreprises de transports publics – O
+
 Art. 15
+
+822.211
 
 Fixation des jours de repos
 
@@ -679,38 +699,21 @@ Avec l’assentiment des travailleurs ou de leurs représentants, les entreprise
 de transports en commun et les chemins de fer à caractère touristique, y compris les
 chemins de fer sans crémaillère, peuvent fixer, au lieu de l’intervalle de 21 jours
 entre deux jours de repos, au moins deux dimanches de repos dans une période de
-42 jours.26
-
+42 jours.33
 3 Les jours de repos doivent être fixés à l’avance dans la répartition des services.
 4 Les époux travaillant dans la même entreprise peuvent demander à prendre simul-
 
 tanément les dimanches de repos et, si possible, les autres jours de repos qui leur
 sont accordés.
-5 Dans les périodes de trafic saisonnier intense, les chemins de fer à crémaillère à
-
-vocation essentiellement touristique, les funiculaires, les téléphériques, les téléskis,
-les entreprises de navigation et les entreprises d’automobiles assurant un service public de lignes (sans les transports en commun locaux et suburbains) peuvent exceptionnellement rester en dessous des normes minimales fixées à l’al. 1 et prolonger de
-
-24
-25
-26
-
-10
-
-Nouvelle teneur selon le ch. 6 de l’appendice 3 à l’O du 11 sept. 1996 sur le service civil
-(RS 824.01).
-Nouvelle teneur selon le ch. I de l’O du 12 août 1981, en vigueur depuis le 1er janv. 1981
-(RO 1981 1122).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le
-1er oct. 2004 (RO 2004 4175).
-
-Durée du travail dans les entreprises de transports publics – O
-
-822.211
-
-sept jours les intervalles prescrits à l’al. 2. Trois jours de repos au moins doivent
-cependant être fixés pour chaque mois civil.
+5 Lorsque le trafic est important en raison de la saison, les chemins de fer à crémaillère a caractère expressément touristique, les funiculaires, les téléphériques, les
+téléskis et les entreprises automobiles assurant un trafic de ligne public (sans les
+entreprises de transport local et de banlieue) peuvent exceptionnellement ne pas
+atteindre les chiffres minimaux fixés à l’al. 1, mais le mois civil doit comprendre au
+moins trois jours de repos. Lorsque le trafic est important en raison de la saison, ces
+entreprises et les entreprises de navigation peuvent, à titre exceptionnel, prolonger
+de sept jours les périodes fixées à l’al. 2.34
 6 Dans les entreprises de chemins de fer, il est aussi admis, avec l’assentiment des
+
 travailleurs ou de leurs représentants, de prolonger de sept jours l’intervalle entre
 deux dimanches de repos même si les conditions de l’al. 5 ne sont pas remplies.
 7 Lorsqu’il faut assurer un trafic touristique particulièrement intense, le nombre des
@@ -730,7 +733,20 @@ respectées.
 
 jours de repos fixés, ceux-ci seront remplacés conformément aux dispositions de
 l’art. 15, al. 1, 2, 5 et 6, et, si possible, compte tenu des désirs du travailleur.
+
+33
+34
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le
+1er oct. 2004 (RO 2004 4175).
+Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
+
+11
+
+822.211
 Art. 17
+
+Protection des travailleurs
 
 Jours de repos en cas de changement des rapports de service
 
@@ -767,13 +783,7 @@ plus.
 l’art. 11, al. 2, de la loi, la durée moyenne du travail quotidien de huit heures, déterminante en vertu de la législation fédérale sur la durée du travail et du repos des
 chauffeurs professionnels, doit être réduite de dix minutes pour chaque heure entière
 ou commencée d’activité dans le service public de lignes, mais elle ne sera en tout
-11
-
-822.211
-
-Protection des travailleurs
-
-cas pas inférieure à la durée du travail selon l’art. 4, al. 1, de la loi.27 L’art. 4, al. 2,
+cas pas inférieure à la durée du travail selon l’art. 4, al. 1, de la loi.35 L’art. 4, al. 2,
 de la loi n’est applicable qu’au service public de lignes et seulement dans le cadre de
 la durée maximum du travail pour les conducteurs professionnels de véhicules à
 moteur.
@@ -787,10 +797,22 @@ avec représentation graphique de la durée du travail quotidien, selon le modè
 l’annexe A (tableau de service). En cas de durée régulière du travail, il est possible
 de renoncer à la représentation graphique. Le tableau contiendra les indications sur
 la durée quotidienne et moyenne du travail, les tours de service et de repos, ainsi
-que, si possible, sur les lieux où doivent être passés les temps de repos pris au
-dehors.
-2 Avant le début d’une année civile ou d’une année d’horaire, on tiendra, dans chaque service, un tableau de répartition des services selon l’annexe B (répartition annuelle) à disposition de tous les travailleurs. Il doit en ressortir:
+que, si possible, sur les lieux où doivent être passés les temps de repos pris au dehors.
 
+35
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+(RO 1987 738).
+
+Durée du travail dans les entreprises de transports publics – O
+
+822.211
+
+2 Avant le début d’une année civile ou d’une année d’horaire, on tiendra, dans cha-
+
+que service, un tableau de répartition des services selon l’annexe B (répartition annuelle) à disposition de tous les travailleurs. Il doit en ressortir:
 a.
 
 nom et fonction du travailleur;
@@ -807,7 +829,9 @@ d.
 
 si possible, le service à accomplir.
 
-3 Lorsque, pour des raisons de service, il n’est pas possible de procéder à une répartition annuelle selon l’al. 2, on établira une répartition mensuelle selon l’annexe C.
+3 Lorsque, pour des raisons de service, il n’est pas possible de procéder à une répar-
+
+tition annuelle selon l’al. 2, on établira une répartition mensuelle selon l’annexe C.
 Dans ces cas, on communiquera à chaque travailleur, avant le début de l’année
 civile, la date des vacances et le nombre des jours de repos et des dimanches de
 repos pour toute l’année.
@@ -822,26 +846,14 @@ Art. 20
 
 Durée du travail et du repos dans les services administratifs
 
-1 Pour régler la durée du travail et du repos des agents des services administratifs, les
+1 Pour régler la durée du travail et du repos des agents des services administratifs,
 
-prescriptions des art. 9 à 22 de la loi fédérale du 13 mars 1964 sur le travail dans
-l’industrie, l’artisanat et le commerce (loi sur le travail)28 ainsi que les dispositions
+les prescriptions des art. 9 à 22 de la loi fédérale du 13 mars 1964 sur le travail dans
+l’industrie, l’artisanat et le commerce (loi sur le travail)36 ainsi que les dispositions
 d’exécution y relatives sont applicables par analogie. Si, en vertu de ces prescriptions, des autorisations sont nécessaires celles-ci sont accordées par les autorités
 de surveillance mentionnées à l’art. 27.
-27
-28
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
-(RO 1987 738).
-RS 822.11
-
-Durée du travail dans les entreprises de transports publics – O
-
-822.211
-
 2 La durée du travail et le travail supplémentaire sont réglés d’après les prescriptions
+
 des art. 4 et 5 de la loi et d’après les dispositions correspondantes de la présente
 ordonnance.
 
@@ -856,6 +868,16 @@ qui ne le sont pas pendant toute la durée du travail, les vacances prescrites p
 l’art. 14 de la loi et par le al. 2 ci-après se règlent d’après la durée moyenne du
 travail quotidien.
 
+36
+
+RS 822.11
+
+13
+
+822.211
+
+Protection des travailleurs
+
 2 Le travailleur a droit, par année civile, à des vacances payées d’une durée de
 
 a.
@@ -868,7 +890,7 @@ b.
 
 c.
 
-6 semaines à partir du début de l’année civile dans laquelle il a 60 ans révolus.29
+6 semaines à partir du début de l’année civile dans laquelle il a 60 ans révolus.37
 
 Art. 22
 
@@ -885,35 +907,42 @@ service le permet.
 ne pourront être divisées en plus de deux tranches. A la demande du travailleur, une
 semaine de vacances pourra cependant être prise sous forme de jours isolés ou de
 demi journées.
-
 3 Lorsque le travailleur entre en service ou quitte le service au cours de l’année ci-
 
 vile, ses vacances seront proportionnées à la période d’activité. Lorsqu’il quitte le
 service, les jours de vacances pris en trop ne peuvent être compensés par des jours
 de repos qu’il n’a pas encore pris ou par une retenue sur son salaire que s’il doit
 quitter l’entreprise par sa propre faute.
-4 S’ils le demandent, les époux travaillant dans la même entreprise doivent, si possible, pouvoir prendre leurs vacances ensemble.
+4 S’ils le demandent, les époux travaillant dans la même entreprise doivent, si pos-
 
-29
-
-Nouvelle teneur selon le ch. I de l’O du 24 sept. 1984, en vigueur depuis le
-1er juillet 1984 (RO 1984 1045).
-
-13
-
-822.211
+sible, pouvoir prendre leurs vacances ensemble.
 Art. 23
-
-Protection des travailleurs
 
 Réduction des vacances
 
-Les vacances sont réduites en proportion de la durée de l’absence du service si, pendant l’année civile, cette absence s’est prolongée au-delà:30
-a.31 de nonante jours par suite de maladie, d’accident, de service militaire, de service civil ou de service de protection civile; pour la réduction des vacances,
-les nonante premiers jours d’absence n’entrent pas en ligne de compte;
+Les vacances sont réduites en proportion de la durée de l’absence du service si, pendant l’année civile, cette absence s’est prolongée au-delà:38
+a.39 de nonante jours par suite de maladie, d’accident, de service militaire, de
+service civil ou de service de protection civile; pour la réduction des vacances, les nonante premiers jours d’absence n’entrent pas en ligne de compte;
 b.
 
+37
+38
+39
+
+14
+
 de trente jours de congé non payés.
+
+Nouvelle teneur selon le ch. I de l’O du 24 sept. 1984, en vigueur depuis le
+1er juillet 1984 (RO 1984 1045).
+Nouvelle teneur selon le ch. 6 de l’appendice 3 à l’O du 11 sept. 1996 sur le service civil
+(RS 824.01).
+Nouvelle teneur selon le ch. 6 de l’appendice 3 à l’O du 11 sept. 1996 sur le service civil
+(RS 824.01).
+
+Durée du travail dans les entreprises de transports publics – O
+
+822.211
 
 IV. Hygiène et prévention des accidents
 Art. 24
@@ -923,13 +952,13 @@ Hygiène, prévention des accidents et des maladies professionnelles
 1 Sont applicables, sous réserve de l’al. 2, aux entreprises soumises à la loi et à leurs
 
 agents:
-a.32 la loi fédérale du 20 mars 1981 sur l’assurance-accidents33, en particulier ses
+a.40 la loi fédérale du 20 mars 1981 sur l’assurance-accidents41, en particulier ses
 art. 81 à 87, ainsi que les ordonnances concernant la prévention des accidents et maladies professionnels qui ont été édictées sur la base de cette loi;
-b.34 par analogie, l’art. 6 de la loi du 13 mars 1964 sur le travail35, ainsi que
-l’ordonnance 3 du 18 août 1993 relative à la loi sur le travail36.
+b.42 par analogie, l’art. 6 de la loi du 13 mars 1964 sur le travail43, ainsi que
+l’ordonnance 3 du 18 août 1993 relative à la loi sur le travail44.
 2 Sont réservées:
 
-a.37 la législation fédérale sur les transports publics, notamment les prescriptions
+a.45 la législation fédérale sur les transports publics, notamment les prescriptions
 sur la garantie de la sécurité ainsi que les prescriptions sur l’hygiène;
 b.
 
@@ -940,23 +969,23 @@ protection contre les radiations.
 3 Les entreprises sont tenues de mettre, dans la mesure où le besoin s’en fait sentir, à
 
 la disposition des travailleurs qui ne peuvent prendre les pauses ou les tours de repos
-a leur domicile ou qui sont obliges de prendre leurs repas a proximité du lieu de travail des locaux chauffables pourvus d’installations permettant de préparer des ali-
+a leur domicile ou qui sont obliges de prendre leurs repas a proximité du lieu de travail des locaux chauffables pourvus d’installations permettant de préparer des aliments. Les locaux de séjour et appartements de service doivent répondre aux exigences de l’hygiène et du confort moderne.
+4 En cas de besoin, les entreprises sont tenues de communiquer de façon appropriée
 
-30
-31
-32
-33
-34
-35
-36
-37
+aux travailleurs les prescriptions fédérales concernant l’hygiène et la prévention des
+accidents et maladies professionnelles.
+5 La Caisse nationale suisse d’assurance en cas d’accidents est chargée d’appliquer
 
-14
+les prescriptions visées à l’al. 1, let. a.46
 
-Nouvelle teneur selon le ch. 6 de l’appendice 3 à l’O du 11 sept. 1996 sur le service civil
-(RS 824.01).
-Nouvelle teneur selon le ch. 6 de l’appendice 3 à l’O du 11 sept. 1996 sur le service civil
-(RS 824.01).
+40
+41
+42
+43
+44
+45
+46
+
 Nouvelle teneur selon l’art. 106 al. 2 de l’O du 19 déc. 1983 sur la prévention des
 accidents (RS 832.30).
 RS 832.20
@@ -966,68 +995,6 @@ RS 822.11
 RS 822.113
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4228).
-
-Durée du travail dans les entreprises de transports publics – O
-
-822.211
-
-ments. Les locaux de séjour et appartements de service doivent répondre aux exigences de l’hygiène et du confort moderne.
-4 En cas de besoin, les entreprises sont tenues de communiquer de façon appropriée
-
-aux travailleurs les prescriptions fédérales concernant l’hygiène et la prévention des
-accidents et maladies professionnelles.
-5 La Caisse nationale suisse d’assurance en cas d’accidents est chargée d’appliquer
-
-les prescriptions visées à l’al. 1, let. a.38
-6 Après avoir entendu les entreprises intéressées, ainsi que les travailleurs ou leurs
-
-représentants, le Département fédéral de l’environnement, des transports de l’énergie
-et de la communication39 et peut édicter, en collaboration avec la Caisse nationale
-suisse d’assurance en cas d’accidents et en accord avec le Département fédéral de
-l’intérieur et celui de l’économie40, des dispositions d’exécution de cet article.
-
-V. Protection spéciale41
-Art. 25
-
-Protection spéciale des jeunes gens
-
-1 Les jeunes gens n’ayant pas atteint l’âge de 17 ans révolus ne peuvent pas être
-
-occupés entre 23 heures et 5 heures, si ce n’est à des fins de formation.
-
-2 Les jeunes gens ne peuvent être affectés de façon indépendante au service d’expé-
-
-dition des trains qu’après l’âge de 17 ans révolus.
-
-3 Dans le service de manoeuvre et dans celui d’accompagnement des trains, les jeu-
-
-nes gens ne peuvent être employés de façon indépendante qu’à partir de l’âge de
-18 ans révolus.
-Art. 2642
-
-VI. Exécution de la loi
-Art. 2743
-
-Surveillance
-
-1 Sous réserve de l’art. 24, al. 5, la surveillance et l’exécution de la loi incombent à
-
-l’Office fédéral des transports.
-
-38
-39
-40
-41
-42
-43
-
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4228).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
-(RO 1987 738).
-Abrogé par le ch. I de l’O du 1er sept. 2004, avec effet au 1er oct. 2004 (RO 2004 4175).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4228).
 
@@ -1037,6 +1004,37 @@ Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er
 
 Protection des travailleurs
 
+6 Après avoir entendu les entreprises intéressées, ainsi que les travailleurs ou leurs
+représentants, le Département fédéral de l’environnement, des transports de l’énergie
+et de la communication47 et peut édicter, en collaboration avec la Caisse nationale
+suisse d’assurance en cas d’accidents et en accord avec le Département fédéral de
+l’intérieur et celui de l’économie48, des dispositions d’exécution de cet article.
+
+V. Protection spéciale49
+Art. 25
+
+Protection spéciale des jeunes gens
+
+1 Les jeunes gens n’ayant pas atteint l’âge de 17 ans révolus ne peuvent pas être
+
+occupés entre 23 heures et 5 heures, si ce n’est à des fins de formation.
+2 Les jeunes gens ne peuvent être affectés de façon indépendante au service d’expé-
+
+dition des trains qu’après l’âge de 17 ans révolus.
+3 Dans le service de manoeuvre et dans celui d’accompagnement des trains, les jeu-
+
+nes gens ne peuvent être employés de façon indépendante qu’à partir de l’âge de
+18 ans révolus.
+Art. 2650
+
+VI. Exécution de la loi
+Art. 2751
+
+Surveillance
+
+1 Sous réserve de l’art. 24, al. 5, la surveillance et l’exécution de la loi incombent à
+
+l’Office fédéral des transports.
 2 L’Office fédéral des transports est habilité à tout moment à vérifier sur place
 
 auprès des entreprises et des services accessoires si les prescriptions de la loi et de
@@ -1044,14 +1042,35 @@ l’ordonnance sont appliquées correctement.
 3 Afin d’appliquer la législation fédérale sur le travail dans l’industrie, l’artisanat et
 
 le commerce, ainsi que sur les heures de travail et de repos des conducteurs professionnels de véhicules, il peut associer aux contrôles les services fédéraux et cantonaux compétents.
+
+47
+48
+49
+50
+51
+
+16
+
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+(RO 1987 738).
+Abrogé par le ch. I de l’O du 1er sept. 2004, avec effet au 1er oct. 2004 (RO 2004 4175).
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4228).
+
+Durée du travail dans les entreprises de transports publics – O
+
 Art. 28
+
+822.211
 
 Dérogations aux prescriptions légales
 
 Les entreprises sont tenues de porter à la connaissance des travailleurs les dérogations aux prescriptions légales qui sont autorisées par l’autorité de surveillance.
 
 VII. Dispositions d’exception
-Art. 2944
+Art. 2952
 Art. 30
 
 Funiculaires et téléphériques
@@ -1062,14 +1081,16 @@ relatives à la durée moyenne maximum du travail dans une période de sept jour
 qui concernent la fixation de dimanches de repos (art. 15, al. 1 et 5). Ces exceptions
 doivent recevoir l’assentiment des travailleurs en cause ou de leurs représentants;
 elles doivent être approuvées au préalable par l’autorité de surveillance.
-Art. 31
+Art. 3153
 
 Entreprises de navigation
 
-Pour les travailleurs des entreprises de navigation, il est admissible, en raison de circonstances extraordinaires, de faire des exceptions aux prescriptions de la loi relatives à la durée du travail (art. 4, al. 1 et 3), au tour de service (art. 6), au tour de repos
-(art. 8), ainsi qu’aux dispositions de la présente ordonnance qui concernent la fixation de dimanches de repos (art. 15, al. 1 et 5). Ces exceptions doivent recevoir
-l’assentiment des travailleurs en cause ou de leurs représentants; elles doivent être
-approuvées au préalable par l’autorité de surveillance.
+Pour tenir compte de circonstances extraordinaires, on peut, pour huit jours de
+travail au plus par année, déroger aux dispositions de la loi et de la présente ordonnance concernant le temps de travail, les tours de service et de repos ainsi que la
+répartition des dimanches de repos. Ces dérogations doivent être approuvées par les
+représentants des employés; elles doivent être autorisées au préalable par l’autorité
+de surveillance. La durée maximale du travail ne peut en aucun cas dépasser
+quinze heures par jour.
 Art. 32
 
 Entreprises de wagons-lits
@@ -1077,28 +1098,29 @@ Entreprises de wagons-lits
 1 Les prescriptions de la loi qui concernent la durée maximum du travail (art. 4,
 
 al. 3) et le tour de service (art. 6) ne s’appliquent pas au personnel d’accompagnement des wagons-lits et des voitures-couchettes.
-
-44
-
-16
-
-Abrogé par le ch. I de l’O du 6 nov. 2002 (RO 2002 4228).
-
-Durée du travail dans les entreprises de transports publics – O
-
-822.211
-
 2 Les tableaux de service de ce personnel sont établis par l’entreprise sur la base du
 
 programme de circulation de ces voitures et doivent être acceptés par la majorité des
 travailleurs en cause. La durée moyenne du travail quotidien (art. 4, al. 1 et 2, de la
 loi), calculée sur toute l’année, doit être respectée.
-3 Les interruptions de service de neuf heures ou plus à la station terminus des courses des voitures sont considérées comme tour de repos, alors que celles de moins de
-neuf heures sont traitées comme pauses.
+3 Les interruptions de service de neuf heures ou plus à la station terminus des cour-
 
+ses des voitures sont considérées comme tour de repos, alors que celles de moins de
+neuf heures sont traitées comme pauses.
 4 Après les services qui ont duré plus de deux jours, on accordera un jour de repos
 
 ou de compensation.
+52
+53
+
+Abrogé par le ch. I de l’O du 6 nov. 2002 (RO 2002 4228).
+Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
+
+17
+
+822.211
+
+Protection des travailleurs
 
 5 Avec l’assentiment des travailleurs en cause, il peut être dérogé à la disposition de
 
@@ -1110,90 +1132,89 @@ Entreprises de wagons-restaurants et service de buffet ambulant
 dans les trains
 
 1 Pour le personnel roulant (personnel de cuisine, du service et auxiliaire), la durée
+
 maximum du travail quotidien peut être portée à treize heures, à condition que la
 durée quotidienne moyenne selon l’art. 4 de la loi, calculée sur toute l’année, soit
-respectée.45
+respectée.54
 2 Pour le personnel roulant, le tour de service peut être porté à dix-sept heures, à
 
 condition que la durée moyenne de douze heures, calculée sur toute l’année, soit
 respectée. L’art. 10, al. 1, est applicable.
 
 VIII. Commission de la loi sur la durée du travail
-Art. 3446
+Art. 3455
 
 Commission de la loi sur la durée du travail
 
 1 La Commission fédérale de la loi sur la durée du travail comprend le président, un
 
 représentant de la Poste Suisse, un représentant des Chemins de fer fédéraux, quatre
-représentants des autres entreprises assujetties à la loi, ainsi que six représentants des
-employés.
+représentants des autres entreprises assujetties à la loi, ainsi que six représentants
+des employés.
 2 Le président et les douze membres sont nommés par le Conseil fédéral. Ce dernier
 
-nomme en même temps un suppléant pour chaque membre. La période administrative est régie par l’art. 14 de l’ordonnance du 3 juin 1996 sur les commissions47.
+nomme en même temps un suppléant pour chaque membre. La période administrative est régie par l’art. 14 de l’ordonnance du 3 juin 1996 sur les commissions56.
 3 La Commission de la loi sur la durée du travail est convoquée par le président
 
 lorsque les circonstances l’exigent. Elle doit être convoquée si trois de ses membres
 au moins le demandent. Les membres doivent être avisés d’une telle demande.
-45
-46
-47
+L’Office fédéral des transports présente à la commission un mémoire lorsque les
+autorités fédérales demandent l’étude d’une affaire.57
+4 La Commission de la loi sur la durée du travail édicte un règlement relatif à son
+
+activité.58
+
+54
+55
+56
+57
+58
+
+18
 
 Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4228).
 RS 172.31
+Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4175).
+Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4175).
 
-17
+Durée du travail dans les entreprises de transports publics – O
 
 822.211
 
-Protection des travailleurs
-
-L’Office fédéral des transports présente à la commission un mémoire lorsque les
-autorités fédérales demandent l’étude d’une affaire.48
-4 La Commission de la loi sur la durée du travail édicte un règlement relatif à son
-
-activité.49
-
 IX. Dispositions transitoires et finales
-Art. 3550
+Art. 3559
 Art. 36
 
 Abrogation de dispositions antérieures
 
 1 Dès l’entrée en vigueur de la présente ordonnance, toutes les dispositions contrai-
 
-res sont abrogées, notamment les ordonnances I51 et II52 du 12 août 1921 concernant
+res sont abrogées, notamment les ordonnances I60 et II61 du 12 août 1921 concernant
 la loi sur la durée du travail dans l’exploitation des chemins de fer et autres entreprises de transport et de communications et l’ordonnance du 5 juillet 1923 concernant
-l’emploi de jeunes gens dans les entreprises de transport53.
+l’emploi de jeunes gens dans les entreprises de transport62.
 2 Dés l’entrée en vigueur de la présente ordonnance, l’art. 13 de l’ordonnance II du 3
 
-décembre 1917 sur l’assurance-accidents54 cesse d’être applicable aux entreprises
+décembre 1917 sur l’assurance-accidents63 cesse d’être applicable aux entreprises
 soumises à la loi.
 Art. 37
 
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 28 mai 1972.
-2 et 3 ...55
+2 et 3 ...64
 
-48
-49
-50
-51
-52
-53
-54
-55
+59
+60
+61
+62
+63
+64
 
-18
-
-Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
-(RO 2004 4175).
-Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
-(RO 2004 4175).
 Abrogé par le ch. I de l’O du 27 oct. 1993 (RO 1993 2918).
 [RS 8 161; RO 1951 1049, 1956 1339, 1957 176]
 [RS 8 182; RO 1951 1051, 1956 1341]
@@ -1202,10 +1223,6 @@ Abrogé par le ch. I de l’O du 27 oct. 1993 (RO 1993 2918).
 Abrogés par le ch. I de l’O du 12 août 1981 (RO 1981 1122).
 
 19
-
-Durée du travail dans les entreprises de transports publics – O
-
-822.211
 
 20
 
@@ -1217,13 +1234,13 @@ Protection des travailleurs
 
 Durée du travail dans les entreprises de transports publics – O
 
-∪
-
 822.211
 
 22
 
 Protection des travailleurs
+
+∪
 
 822.211
 
@@ -1233,8 +1250,8 @@ Durée du travail dans les entreprises de transports publics – O
 
 822.211
 
-822.211
-
 24
 
 Protection des travailleurs
+
+822.211
