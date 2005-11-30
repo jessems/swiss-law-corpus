@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20051101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20051101-fr-pdf-a.pdf"
+version: "2005-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20051201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20051201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 15 novembre 2005)
+du 20 septembre 1999 (Etat le 27 décembre 2005)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -167,7 +167,7 @@ du 30 juin 2004 (RO 2004 3381), du 30 août 2004 (RO 2004 4127), du 30 sept. 200
 (RO 2005 1247), du 6 avril 2005 (RO 2005 1827), du 29 avril 2005 (RO 2005 2125), le
 ch. II de l’O du DFF du 21 juin 2005 (RO 2005 2509), le ch. I des O du DFF du
 18 août 2005 (RO 2005 4237), du 31 août 2005 (RO 2005 4567), du 28 sept. 2005
-(RO 2005 4729) et du 31 oct. 2005 (RO 2005 4955).
+(RO 2005 4729), du 31 oct. 2005 (RO 2005 4955) et du 30 nov. 2005 (RO 2005 5733).
 RS 632.10 annexe
 
 631.146.31
@@ -562,7 +562,7 @@ l’affouragement
 exempt
 2.—
 28.—
-25.––
+23.––
 1.85
 —.50
 6.50
@@ -699,7 +699,7 @@ pour usages techniques
 
 10.—
 40.—
-28.––
+26.––
 
 1102.
 
@@ -911,7 +911,7 @@ corn flakes
 10.—
 10.—
 
-16.20
+15.—
 
 —.60
 
@@ -2218,8 +2218,8 @@ ou synthèse
 
 1.50
 
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 19
 
