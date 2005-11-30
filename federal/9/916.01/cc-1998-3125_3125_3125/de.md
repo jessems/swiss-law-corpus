@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2005-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20051114/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20051114-de-pdf-a.pdf"
+version: "2005-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20051201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20051201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 15. November 2005)
+vom 7. Dezember 1998 (Stand am 6. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -497,9 +497,9 @@ KZA zugelassen.
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
 (AS 2000 384).
 Fassung gemäss Anhang 2 Ziff. 2 der V vom 30. Jan. 2002 über den Reisendenverkehr,
-in Kraft seit 1. März 2002 (RS 631.251.1).
+in Kraft seit 1. März 2002 (SR 631.251.1).
 Fassung gemäss Anhang 2 Ziff. 2 der V vom 30. Jan. 2002 über den Reisendenverkehr,
-in Kraft seit 1. März 2002 (RS 631.251.1).
+in Kraft seit 1. März 2002 (SR 631.251.1).
 
 Agrareinfuhrverordnung
 
@@ -676,7 +676,7 @@ Ziff. II 1 der V vom 26. Nov. 2003 (AS 2003 5397), Ziff. II Abs. 1 der V vom
 Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang
 zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom
 26. Okt. 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. I der V vom 10. Juni 2005 (AS 2005 2533) sowie Ziff. I
-der V des BLW vom 24. Okt. 2005 (AS 2005 4927).
+der V des BLW vom 23. Nov. 2005 (AS 2005 5263).
 
 12
 
@@ -1883,7 +1883,7 @@ Tarif-Nr. Zollansatz
 0.95
 51.00
 0.95
-2.75
+2.00 *
 45.90
 7.00
 14.00
@@ -1892,12 +1892,12 @@ Tarif-Nr. Zollansatz
 0.95
 28.35
 25.00
-30.00 *
-10.00
+28.00 *
+9.00 *
 30.00
 28.00
-30.00 *
-11.00
+29.00 *
+10.00 *
 28.00
 33.00
 28.00
@@ -1982,16 +1982,16 @@ Tarif-Nr. Zollansatz
 0.35
 2.00
 19.00
-9.65
-6.90
+7.90 *
+5.65 *
 7.00
 14.00
 23.00
 23.00
-24.00 *
+22.00 *
 10.00
 20.00
-2.00
+1.45 *
 49.00
 21.00
 0.95
@@ -1999,10 +1999,10 @@ Tarif-Nr. Zollansatz
 0.40
 0.95
 16.00
-24.00 *
+24.00
 0.75
-27.00 *
-10.00
+25.00 *
+9.00 *
 4.85
 4.85
 10.35
@@ -2017,8 +2017,8 @@ Tarif-Nr. Zollansatz
 31.00
 14.00
 19.00
-21.00 *
-23.00 *
+21.00
+23.00
 0.00
 
 Tarif-Nr. Zollansatz
@@ -2097,29 +2097,29 @@ Tarif-Nr. Zollansatz
 1.00
 2.30
 2.30
-2.40 *
+2.20 *
 0.60
 3.00
 45.90
 0.85
 2.10
 8.00
-7.00
+5.00 *
 0.95
 3.00
 0.50
-2.40 *
+2.40
 28.00
 23.00
-28.00 *
+28.00
 28.00
 26.00
-24.00
+22.00 *
 33.00
-30.00 *
-27.00
+29.00 *
+25.00 *
 28.00
-27.00
+25.00 *
 27.00
 28.00
 74.10
@@ -2200,8 +2200,8 @@ Tarif-Nr. Zollansatz
 4.85
 20.00
 16.00
-9.65
-6.90
+7.90 *
+5.65 *
 14.00
 11.90
 46.00
@@ -2209,7 +2209,7 @@ Tarif-Nr. Zollansatz
 56.50
 4.60
 48.00
-11.00
+8.00 *
 5.25
 0.95
 3.35
@@ -2234,8 +2234,8 @@ Tarif-Nr. Zollansatz
 42.85
 10.35
 22.00
-20.00 *
-22.00 *
+20.00
+22.00
 0.00
 0.00
 
@@ -2355,7 +2355,7 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 9.00
-6.00 *
+6.00
 0.00
 0.00
 17.00
@@ -2428,7 +2428,7 @@ Tarif-Nr. Zollansatz
 18.00
 0.10
 83.95
-0.00
+3.00 *
 0.10
 53.60
 11.00
@@ -2588,7 +2588,7 @@ Tarif-Nr. Zollansatz
 37.00
 37.00
 17.00
-11.00 *
+11.00
 0.00
 8.00
 0.00
@@ -2697,7 +2697,7 @@ Tarif-Nr. Zollansatz
 31.00
 0.00
 19.00
-3.00 *
+5.00 *
 0.00
 15.00
 0.00
@@ -2731,11 +2731,11 @@ Tarif-Nr. Zollansatz
 2309.9082
 3809.1010
 
-15.00 *
-15.00 *
+15.00
+15.00
 0.00
 14.00
-6.00
+4.00 *
 8.00
 16.00
 13.00
@@ -2757,9 +2757,9 @@ Tarif-Nr. Zollansatz
 3823.1110
 
 17.00
-15.00 *
-21.00
-11.00
+15.00
+19.00 *
+9.00 *
 13.00
 15.00
 9.00
@@ -2782,7 +2782,7 @@ Tarif-Nr. Zollansatz
 3823.1210
 
 17.00
-15.00 *
+15.00
 0.00
 10.00
 12.00
@@ -2806,9 +2806,9 @@ Tarif-Nr. Zollansatz
 3505.2010
 3823.1910
 
-15.00 *
-15.00 *
-19.00 *
+15.00
+15.00
+19.00
 1.00
 12.00
 2.00
@@ -6983,4 +6983,8 @@ Eingefügt durch Ziff. II Abs. 3 der V vom 23. Juni 2004 (AS 2004 3055).
 
 59
 
+916.01
+
 60
+
+Landwirtschaft

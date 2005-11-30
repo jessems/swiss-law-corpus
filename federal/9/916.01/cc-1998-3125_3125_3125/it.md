@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2005-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20051114/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20051114-it-pdf-a.pdf"
+version: "2005-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20051201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20051201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 15 novembre 2005)
+del 7 dicembre 1998 (Stato 6 dicembre 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -702,7 +702,7 @@ dell’O del 10 nov. 2004 (RU 2004 5473), dal n. 5 dell’all. all’ O del 22 d
 concernente la modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e
 altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti
 i prodotti agricoli trasformati (RU 2005 503), dal n. I dell’O del 10 giu. 2005
-(RU 2005 2533) e dal n. I dell’O dell’UFAG del 24 ott. 2005 (RU 2005 4927).
+(RU 2005 2533) e dal n. I dell’O dell’UFAG del 23 nov. 2005 (RU 2005 5263).
 
 Importazione di prodotti agricoli
 
@@ -1834,24 +1834,6 @@ di dazio
 Voce di
 tariffa
 
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
 0505.9011
 0511.9919
 0713.1011
@@ -1906,6 +1888,10 @@ di dazio
 0802.3120
 0813.4092
 
+Aliquota
+di dazio
+[1]
+
 14.00
 20.00
 2.00
@@ -1920,9 +1906,19 @@ di dazio
 0.35
 2.00
 19.00
-9.65
-6.90
+7.90 *
+5.65 *
 7.00
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
 
 0511.9110
 0709.9091
@@ -1978,6 +1974,10 @@ di dazio
 0802.3220
 0813.5021
 
+Aliquota
+di dazio
+[1]
+
 15.00
 21.00
 20.00
@@ -1992,8 +1992,8 @@ di dazio
 4.85
 20.00
 16.00
-9.65
-6.90
+7.90 *
+5.65 *
 14.00
 
 21
@@ -2075,7 +2075,7 @@ di dazio
 0.95
 51.00
 0.95
-2.75
+2.00 *
 45.90
 7.00
 14.00
@@ -2084,12 +2084,12 @@ di dazio
 0.95
 28.35
 25.00
-30.00 *
-10.00
+28.00 *
+9.00 *
 30.00
 28.00
-30.00 *
-11.00
+29.00 *
+10.00 *
 28.00
 33.00
 28.00
@@ -2192,10 +2192,10 @@ di dazio
 14.00
 23.00
 23.00
-24.00 *
+22.00 *
 10.00
 20.00
-2.00
+1.45 *
 49.00
 21.00
 0.95
@@ -2203,10 +2203,10 @@ di dazio
 0.40
 0.95
 16.00
-24.00 *
+24.00
 0.75
-27.00 *
-10.00
+25.00 *
+9.00 *
 4.85
 4.85
 10.35
@@ -2221,8 +2221,8 @@ di dazio
 31.00
 14.00
 19.00
-21.00 *
-23.00 *
+21.00
+23.00
 0.00
 3.00
 5.00
@@ -2232,7 +2232,7 @@ di dazio
 18.00
 0.10
 83.95
-0.00
+3.00 *
 0.10
 53.60
 11.00
@@ -2313,29 +2313,29 @@ di dazio
 1.00
 2.30
 2.30
-2.40 *
+2.20 *
 0.60
 3.00
 45.90
 0.85
 2.10
 8.00
-7.00
+5.00 *
 0.95
 3.00
 0.50
-2.40 *
+2.40
 28.00
 23.00
-28.00 *
+28.00
 28.00
 26.00
-24.00
+22.00 *
 33.00
-30.00 *
-27.00
+29.00 *
+25.00 *
 28.00
-27.00
+25.00 *
 27.00
 28.00
 74.10
@@ -2437,7 +2437,7 @@ di dazio
 56.50
 4.60
 48.00
-11.00
+8.00 *
 5.25
 0.95
 3.35
@@ -2462,8 +2462,8 @@ di dazio
 42.85
 10.35
 22.00
-20.00 *
-22.00 *
+20.00
+22.00
 0.00
 0.00
 5.00
@@ -2576,15 +2576,15 @@ di dazio
 0.00
 0.00
 9.00
-6.00 *
+6.00
 0.00
 0.00
 17.00
-15.00 *
-15.00 *
+15.00
+15.00
 0.00
 14.00
-6.00
+4.00 *
 8.00
 16.00
 13.00
@@ -2680,15 +2680,22 @@ di dazio
 0.00
 27.00
 17.00
-15.00 *
-21.00
-11.00
+15.00
+19.00 *
+9.00 *
 13.00
 15.00
 9.00
 20.00
 20.00
 17.00
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
 
 Voce di
 tariffa
@@ -2739,10 +2746,6 @@ tariffa
 3505.1010
 3823.1210
 
-Aliquota
-di dazio
-[1]
-
 0.10
 57.90
 0.10
@@ -2773,13 +2776,13 @@ di dazio
 37.00
 37.00
 17.00
-11.00 *
+11.00
 0.00
 8.00
 0.00
 27.00
 17.00
-15.00 *
+15.00
 0.00
 10.00
 12.00
@@ -2788,9 +2791,6 @@ di dazio
 0.00
 0.00
 17.00
-
-Voce di
-tariffa
 
 1207.3010
 1207.3026
@@ -2864,7 +2864,7 @@ di dazio
 31.00
 0.00
 19.00
-3.00 *
+5.00 *
 0.00
 15.00
 0.00
@@ -2877,9 +2877,9 @@ di dazio
 0.00
 0.00
 0.00
-15.00 *
-15.00 *
-19.00 *
+15.00
+15.00
+19.00
 1.00
 12.00
 2.00
