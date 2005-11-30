@@ -4,8 +4,8 @@ sr: "741.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/474"
 title: "Verordnung vom 18. Oktober 2000 über das automatisierte Administrativmassnahmen-Register (ADMAS-Register-Verordnung)"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20050101-de-pdf-a.pdf"
+version: "2005-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20051201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20051201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Administrativmassnahmen-Register
 741.55
 
 (ADMAS-Register-Verordnung)
-vom 18. Oktober 2000 (Stand am 15. Juni 2004)
+vom 18. Oktober 2000 (Stand am 21. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 104b des Strassenverkehrsgesetzes vom 19. Dezember 19581
@@ -164,53 +164,76 @@ Verweigerung und Entzug von:
 3.4 Bewilligung zur Ausbildung von Lastwagenführer-Lehrlingen (Art. 20
 VZV);
 
-b.
-
-vorsorglicher Entzug von Lernfahr- und Führerausweisen (Art. 35 Abs. 3
-VZV);
-
-c.
-
-Fahrverbot (Art. 19 und 21 SVG sowie Art. 36 VZV);
-
-d.
+b.5 vorsorglicher Entzug von Lernfahr- und Führerausweisen (Art. 30 VZV);
+c.6 Entzug des Führerausweises auf Probe mit Verlängerung der Probezeit
+(Art. 15a Abs. 3 SVG);
+d.7 Annullierung des Führerausweises auf Probe (Art. 15a Abs. 4 SVG);
+e.8 Fahrverbot (Art. 19 Abs. 2–4 und 21 SVG sowie Art. 36 VZV);
+f.9
 
 Aberkennung des ausländischen Führerausweises (Art. 45 VZV);
 
-e.
+g.10
 
-Verwarnung (Art. 16 Abs. 2 SVG und Art. 31 Abs. 2 VZV);
+Verwarnung (Art. 16 Abs. 2 SVG);
 
-f.5
-
-Anordnung einer medizinischen oder verkehrspsychologischen Untersuchung (Art. 7 Abs. 1, 9 Abs. 1, 11a, 11b Abs. 1 Bst. a und b sowie 27
+h.11 Anordnung einer medizinischen oder verkehrspsychologischen Untersuchung (Art. 7 Abs. 1, 9 Abs. 1, 11a, 11b Abs. 1 Bst. a und b sowie 27
 Abs. 1 VZV) im Rahmen eines Administrativverfahrens;
+i.12 Anordnung von Auflagen (Art. 24d VZV) im Rahmen eines Administrativverfahrens;
 
-g.
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
 
-Anordnung von Auflagen (Art. 10 Abs. 3 SVG) im Rahmen eines Administrativverfahrens;
+SR 741.51
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3320).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
+(AS 2004 5073).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
+(AS 2004 5073).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
+(AS 2004 5073).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
+(AS 2004 5073).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
+(AS 2004 5073).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
+(AS 2004 5073).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
+(AS 2004 5073).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
+(AS 2004 5073).
 
-h.6 Anordnung einer neuen Führerprüfung (Art. 14 Abs. 3 SVG und Art. 28
+3
+
+741.55
+
+Strassenverkehr
+
+j.13 Anordnung einer neuen Führerprüfung (Art. 14 Abs. 3 SVG und Art. 28
 Abs. 1 und 2 VZV);
-i.
-
-Aufgebot zur Teilnahme am Verkehrsunterricht zur Nachschulung
-(Art. 40 VZV);
-
-j.
-
-Aufhebung oder Änderung von Massnahmen nach den Buchstaben a–i.
-
+k.14 Aufgebot zur Teilnahme am Verkehrsunterricht zur Nachschulung (Art. 40
+VZV);
+l.15 Aufhebung oder Änderung von Massnahmen nach den Buchstaben a–k.
 Art. 8
 
 Daten
 
 Folgende Daten werden in ADMAS erfasst:
 
-3
+13
+14
+15
+
 4
-5
-6
 
 a.
 
@@ -219,20 +242,6 @@ ADMAS-Nummer;
 b.
 
 kantonale Referenznummer;
-
-SR 741.51
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3320).
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3320).
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3320).
-
-3
-
-741.55
-
-Strassenverkehr
 
 c.
 
@@ -269,10 +278,20 @@ als Massnahmedaten:
 5. Angabe, ob es sich um einen Rückfall handelt,
 6. Angabe, mit welcher Fahrzeugart die Widerhandlung begangen wurde,
 7. Datum der Widerhandlung,
-8. verfügende Behörde und Verfügungsdatum,
-9.7 Angabe, ob die Widerhandlung als schwer, mittelschwer oder leicht
-beurteilt wurde.
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
+(AS 2004 5073).
+Eingefügt durch Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
+(AS 2004 5073).
+Eingefügt durch Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
+(AS 2004 5073).
 
+ADMAS-Register-Verordnung
+
+741.55
+
+8. verfügende Behörde und Verfügungsdatum,
+9.16 Angabe, ob die Widerhandlung als schwer, mittelschwer oder leicht
+beurteilt wurde.
 Art. 9
 
 Datenerfassung und Korrektur fehlerhafter Einträge
@@ -286,18 +305,6 @@ oder vernichten sie die entsprechenden Daten selbst.
 3 Das Bundesamt kontrolliert die eingegebenen Daten auf Vollständigkeit und Plau-
 
 sibilität.
-
-7
-
-4
-
-Eingefügt durch Ziff. I der V vom 28. April 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 2871).
-
-ADMAS-Register-Verordnung
-
-741.55
-
 4 Bei unvollständigen oder unplausiblen Einträgen veranlasst das Bundesamt deren
 
 Berichtigung, Ergänzung oder Vernichtung durch die Entzugsbehörden oder nimmt
@@ -318,6 +325,8 @@ b.
 
 als Warnungsmassnahme wegen Fahrens in angetrunkenem Zustand, Vereitelung der Blutprobe oder Fahrens unter Betäubungs- oder Arzneimitteleinfluss.
 
+1bis Die Annullierung des Führerausweises auf Probe wird zehn Jahre nach der
+Wiedererteilung eines Führerausweises entfernt.17
 2 Andere als die in Absatz 1 erwähnten Verweigerungen, Entzüge und Aberkennun-
 
 gen des Lernfahr-, Führer-, oder Fahrlehrerausweises sowie Fahrverbote werden
@@ -325,6 +334,10 @@ fünf Jahre nach deren Aufhebung oder Ablauf aus ADMAS entfernt.
 3 Folgende Massnahmen sind fünf Jahre nach Eintreten der Rechtskraft aus ADMAS
 
 zu entfernen:
+
+16
+17
+
 a.
 
 Aufgebot zum Verkehrsunterricht;
@@ -344,6 +357,16 @@ Anordnung einer Auflage im Rahmen eines Administrativverfahrens;
 e.
 
 Verwarnung.
+Eingefügt durch Ziff. I der V vom 28. April 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 2871).
+Eingefügt durch Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
+(AS 2004 5073).
+
+5
+
+741.55
+
+Strassenverkehr
 
 4 Die Entfernung von registrierten Massnahmen wird gehemmt, wenn eine neue
 
@@ -366,12 +389,7 @@ c.
 
 die zuständige Behörde ihr Ableben meldet.
 
-5
-
-741.55
 Art. 12
-
-Strassenverkehr
 
 Übernahme von Daten aus ADMAS in andere
 automatisierte Register
@@ -409,7 +427,14 @@ bei der zuständigen Behörde einreichen.
 4 Auskunfts- und Berichtigungsbegehren von Privatpersonen mit Wohnsitz im Aus-
 
 land werden vom Bundesamt an die zuletzt verfügende Behörde weitergeleitet.
+
+6
+
+ADMAS-Register-Verordnung
+
 Art. 14
+
+741.55
 
 Ansprüche und Verfahren
 
@@ -422,14 +447,7 @@ Bekanntgabe von Daten an Polizeibehörden
 
 Die mit der Überwachung des Strassenverkehrs beauftragten Polizeibehörden erhalten von der kantonalen oder liechtensteinischen Entzugsbehörde in Einzelfällen
 Auskunft darüber, ob der Lernfahr-, Führer- oder Fahrlehrerausweis einer verdächtigten Person aktuell entzogen, aberkannt oder verweigert ist.
-
-6
-
-ADMAS-Register-Verordnung
-
 Art. 16
-
-741.55
 
 Bekanntgabe von Daten an ausländische Behörden
 
@@ -459,11 +477,23 @@ Daten vor Verlust und gegen jegliche unbefugte Bearbeitung, Kenntnisnahme oder
 Entwendung geschützt sind. Sie regeln insbesondere den Zugang zu den Datenstationen und sichern die Arbeitsräume wirksam gegen den Zutritt unbefugter Personen.
 2 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-19938 zum Bundesgesetz über den Datenschutz und die Artikel 14 und 15 der Bundesinformatikverordnung vom 23. Februar 20009.
+199318 zum Bundesgesetz über den Datenschutz und die Artikel 14 und 15 der Bundesinformatikverordnung vom 23. Februar 200019.
 3 Das Bundesamt für Informatik und Telekommunikation ist für den technischen
 Unterhalt und die Einhaltung der Sicherheitsanforderungen sowie für die Verwaltung der Zugriffsberechtigungen verantwortlich.
 
+18
+19
+
+SR 235.11
+[AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Siehe heute: die V vom 26. Sept. 2003
+(SR 172.010.58).
+
+7
+
+741.55
 Art. 19
+
+Strassenverkehr
 
 Automatische Protokollierung
 
@@ -476,31 +506,19 @@ Art. 20
 Statistik über ADMAS
 
 Das Bundesamt veröffentlicht jährlich eine Statistik über die Administrativmassnahmen im Strassenverkehr.
-8
-9
-
-SR 235.11
-[AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Siehe heute: die V vom 26. Sept. 2003
-(SR 172.010.58).
-
-7
-
-741.55
 Art. 21
-
-Strassenverkehr
 
 Bekanntgabe von Daten zu Statistik- oder Forschungszwecken
 
 Die Bekanntgabe von in ADMAS erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der Verordnung vom
-14. Juni 199310 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199211.
+14. Juni 199320 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199221.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 22
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 27. Oktober 197612 über die Zulassung von Personen und
+Die Verordnung vom 27. Oktober 197622 über die Zulassung von Personen und
 Fahrzeugen zum Strassenverkehr wird wie folgt geändert:
 Art. 118 und 129
 Aufgehoben
@@ -510,9 +528,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-10
-11
-12
+20
+21
+22
 
 8
 

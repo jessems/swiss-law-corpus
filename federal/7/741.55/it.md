@@ -4,8 +4,8 @@ sr: "741.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/474"
 title: "Ordinanza del 18 ottobre 2000 concernente il registro automatizzato delle misure amministrative (Ordinanza sul registro ADMAS)"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20050101-it-pdf-a.pdf"
+version: "2005-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20051201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20051201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ amministrative
 741.55
 
 (Ordinanza sul registro ADMAS)
-del 18 ottobre 2000 (Stato 15 giugno 2004)
+del 18 ottobre 2000 (Stato 21 dicembre 2004)
 
 Il Consiglio federale svizzero,
-visto l’articolo 104b della legge federale del 19 dicembre 19581 sulla circolazione
-stradale (LCStr);
+visto l’articolo 104b della legge federale del 19 dicembre 19581
+sulla circolazione stradale (LCStr);
 visti gli articoli 7 capoverso 2, 16 capoverso 2 e 36 capoverso 1 della legge
 federale del 19 giugno 19922 sulla protezione dei dati (LPD),
 ordina:
@@ -65,7 +65,8 @@ a.
 
 registrare:
 
-riportare i dati allo schermo (online) o trasmetterli e iscriverli in modo automatizzato nel registro (file-transfer);
+riportare i dati allo schermo (online) o trasmetterli e
+iscriverli in modo automatizzato nel registro (file-transfer);
 
 RU 2000 2800
 1
@@ -92,7 +93,8 @@ c.
 
 eliminare:
 
-sovrascrivere o distruggere singoli dati concernenti una persona.
+sovrascrivere o distruggere singoli dati concernenti una
+persona.
 
 Sezione 2: Autorità abilitate
 Art. 4
@@ -170,55 +172,74 @@ art. 16 LCStr3),
 sull’ammissione alla circolazione di persone e veicoli, OAC),
 3.5 permessi per formare apprendisti conducenti di autocarri (art. 20 OAC);
 
-b.
-
-revoca a titolo preventivo della licenza per allievo conducente e della licenza
-di condurre (art. 35 cpv. 3 OAC);
-
-c.
-
-divieto di circolare (art. 19 e 21 LCStr e art. 36 OAC);
-
-d.
-
-divieto di far uso di licenze di condurre straniere (art. 45 OAC);
-
-e.
-
-ammonimento (art. 16 cpv. 2 LCStr e art. 31 cpv. 2 OAC);
-
-f.6
-
-prescrizione di un esame medico o psicologico in materia di circolazione
+b.6 revoca a titolo preventivo della licenza per allievo conducente e della licenza
+di condurre (art. 30 OAC);
+c.7 revoca della licenza di condurre in prova con proroga del periodo di prova
+(art. 15a cpv. 3 LCStr);
+d.8 annullamento della licenza di condurre in prova (art. 15a cpv. 4 LCStr);
+e.9 divieto di circolare (art. 19 cpv. 2–4 e 21 LCStr e art. 36 OAC);
+f.10 divieto di far uso di licenze di condurre straniere (art. 45 OAC);
+g.11 ammonimento (art. 16 cpv. 2 LCStr);
+h.12 prescrizione di un esame medico o psicologico in materia di circolazione
 stradale (art. 7 cpv. 1, 9 cpv. 1, 11a, 11b cpv. 1 lett. a e b nonché 27 cpv. 1
 OAC) nell’ambito di un procedimento amministrativo;
-
-g.
-
-imposizione di condizioni speciali (art. 10 cpv. 3 LCStr) nell’ambito di un
-procedimento amministrativo;
-
-h.7 ordine di sottoporsi ad un nuovo esame di conducente (art. 14 cpv. 3 LCStr e
-art. 28 cpv. 1 e 2 OAC);
-i.
-
-convocazione a partecipare ad un corso d’educazione stradale come formazione complementare (art. 40 OAC);
-
-j.
-
-revoca o modifica delle misure ai sensi delle lettere a-i.
-
-Art. 8
-
-Dati
-
-In ADMAS sono raccolti i seguenti dati:
+i.13 imposizione di condizioni (art. 24d OAC) nell’ambito di un procedimento
+amministrativo;
 
 3
 4
 5
 6
 7
+8
+9
+10
+11
+12
+13
+
+RS 741.01
+RS 741.51
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3320).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
+
+3
+
+741.55
+
+Circolazione stradale
+
+j.14 ordine di sottoporsi ad un nuovo esame di conducente (art. 14 cpv. 3 LCStr
+e art. 28 cpv. 1 e 2 OAC);
+k.15 convocazione a partecipare ad un corso d’educazione stradale come formazione complementare (art. 40 OAC);
+l.16 revoca o modifica delle misure di cui alle lettere a–k.
+Art. 8
+
+Dati
+
+In ADMAS sono raccolti i seguenti dati:
+
+14
+15
+16
+
+4
 
 a.
 
@@ -227,21 +248,6 @@ numero ADMAS;
 b.
 
 numero di riferimento cantonale;
-
-RS 741.01
-RS 741.51
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3320).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3320).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3320).
-
-3
-
-741.55
-
-Circolazione stradale
 
 c.
 
@@ -278,17 +284,27 @@ dati relativi alle misure amministrative:
 5. menzione se trattasi di recidiva,
 6. menzione del tipo di veicolo con cui è stata commessa l’infrazione,
 7. data dell’infrazione,
-8. autorità cui compete la decisione e data della stessa,
-9.8 menzione se l’infrazione è stata giudicata grave, mediamente grave o
-leggera.
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
+Introdotta dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
+Introdotta dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
 
+O sul registro ADMAS
+
+741.55
+
+8. autorità cui compete la decisione e data della stessa,
+9.17 menzione se l’infrazione è stata giudicata grave, mediamente grave o
+leggera.
 Art. 9
 
 Raccolta dei dati e correzione delle registrazioni lacunose
 
-1 I dati sono registrati in ADMAS dalle autorità cantonali e del Principato del Lie-
+1 I dati sono registrati in ADMAS dalle autorità cantonali e del Principato del Liech-
 
-chtenstein competenti per la revoca delle licenze.
+tenstein competenti per la revoca delle licenze.
 2 Se le autorità competenti per la revoca delle licenze constatano registrazioni lacu-
 
 nose, esse correggono, completano o eliminano i dati corrispondenti.
@@ -298,17 +314,7 @@ nose, esse correggono, completano o eliminano i dati corrispondenti.
 tenti per la revoca delle licenze di procedere alla correzione, al completamento o
 all’eliminazione oppure, dopo aver consultato tali autorità, effettua esso stesso i
 necessari adeguamenti.
-8
-
-4
-
-Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2871).
-
-O sul registro ADMAS
-
 Art. 10
-
-741.55
 
 Rimozione di misure
 
@@ -326,6 +332,8 @@ b.
 quale misura di ammonimento a seguito di guida in stato di ebrietà, elusione
 del prelievo del sangue o guida sotto l’effetto di stupefacenti o medicinali.
 
+1bis L’annullamento della licenza di condurre in prova è rimosso dieci anni dopo il
+nuovo rilascio di una licenza di condurre.18
 2 Rifiuti, revoche e divieti di fare uso della licenza per allievo conducente, della
 
 licenza di condurre o della licenza per maestro conducente, diversi da quelli menzionati nel capoverso 1, nonché i divieti di circolare sono rimossi da ADMAS cinque
@@ -333,6 +341,10 @@ anni dopo la loro abrogazione o scadenza.
 3 Le seguenti misure devono essere rimosse da ADMAS cinque anni dopo che sono
 
 passate in giudicato:
+
+17
+18
+
 a.
 
 convocazione a un corso di educazione stradale;
@@ -345,6 +357,16 @@ c.
 
 prescrizione di un esame medico o psicologico in materia di circolazione
 stradale nell’ambito di un procedimento amministrativo;
+
+Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2871).
+Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
+
+5
+
+741.55
+
+Circolazione stradale
 
 d.
 
@@ -391,11 +413,6 @@ b.
 
 il rilascio di informazioni alle autorità preposte al perseguimento penale e
 alle autorità giudiziarie penali in merito ai precedenti di un conducente.
-5
-
-741.55
-
-Circolazione stradale
 
 Sezione 4: Diritto all’informazione
 Art. 13
@@ -419,7 +436,14 @@ vengano corretti, completati o rimossi dal registro. Esse devono presentare la r
 
 richieste di informazione e di correzione presentate da privati domiciliati
 all’estero sono inoltrate dall’Ufficio federale all’autorità che ha deciso per ultima.
+
+6
+
+O sul registro ADMAS
+
 Art. 14
+
+741.55
 
 Diritti e procedura
 
@@ -448,13 +472,6 @@ Sorveglianza del trattamento dei dati
 1 Le autorità abilitate assicurano che nel loro settore il trattamento dei dati si svolga
 
 conformemente alle prescrizioni.
-
-6
-
-O sul registro ADMAS
-
-741.55
-
 2 Esse garantiscono in particolare che solo dati esatti e completamente aggiornati
 
 siano registrati in ADMAS o notificati all’organo competente.
@@ -469,15 +486,26 @@ protetti contro la perdita, il trattamento, la consultazione o la sottrazione da
 persone non autorizzate. Esse disciplinano in particolare l’accesso alle sedi in cui
 sono trattati i dati e controllano che i locali di lavoro non siano accessibili a persone
 non autorizzate.
-2 Per garantire la sicurezza dei dati si applicano l’ordinanza del 14 giugno 19939
+2 Per garantire la sicurezza dei dati si applicano l’ordinanza del 14 giugno 199319
 
 relativa alla legge federale sulla protezione dei dati e gli articoli 14 e 15
-dell’ordinanza del 23 febbraio 200010 sull’informatica nell’Amministrazione federale.
+dell’ordinanza del 23 febbraio 200020 sull’informatica nell’Amministrazione federale.
 3 L’Ufficio federale dell’informatica e della telecomunicazione è responsabile per la
 
 manutenzione tecnica e per l’osservanza dei requisiti di sicurezza nonché per la
 gestione delle autorizzazioni di accesso.
+19
+20
+
+RS 235.11
+[RU 2000 1227. RU 2003 3687 all. I 1]. Vedi ora l’O del 26 set. 2003 (RS 172.010.58).
+
+7
+
+741.55
 Art. 19
+
+Circolazione stradale
 
 Aggiornamento automatico
 
@@ -496,30 +524,14 @@ Art. 21
 Comunicazione di dati a fini statistici o di ricerca
 
 La comunicazione dei dati raccolti nel registro ADMAS a fini statistici o di ricerca
-si basa sulle disposizioni della LPD, dell’ ordinanza del 14 giugno 199311 sulla protezione dei dati e della legge federale del 9 ottobre 199212 sulla statistica federale.
-
-9
-10
-11
-12
-
-RS 235.11
-[RU 2000 1227. RU 2003 3687 all. I 1]. Vedi ora l’O del 26 set. 2003 (RS 172.010.58).
-RS 235.11
-RS 431.01
-
-7
-
-741.55
-
-Circolazione stradale
+si basa sulle disposizioni della LPD, dell’ ordinanza del 14 giugno 199321 sulla protezione dei dati e della legge federale del 9 ottobre 199222 sulla statistica federale.
 
 Sezione 7: Disposizioni finali
 Art. 22
 
 Modifica del diritto vigente
 
-L’ordinanza del 27 ottobre 197613 sull’ammissione alla circolazione di persone e
+L’ordinanza del 27 ottobre 197623 sull’ammissione alla circolazione di persone e
 veicoli è modificata come segue:
 Art. 118 e 129
 Abrogati
@@ -529,8 +541,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
-13
+21
+22
+23
 
 8
 
+RS 235.11
+RS 431.01
 RS 741.51
