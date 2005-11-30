@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20051101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20051101-it-pdf-a.pdf"
+version: "2005-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20051201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20051201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 15 novembre 2005)
+del 20 settembre 1999 (Stato 27 dicembre 2005)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -161,8 +161,8 @@ del 30 nov. 2004 (RU 2004 4969), del 28 ott. 2004 (RU 2004 4563), del 20 gen. 20
 (RU 2005 501), del 28 gen. 2005 (RU 2005 727), del 28 feb. 2005 (RU 2005 1247),
 del 6 apr. 2005 (RU 2005 1827), del 29 apr. 2005 (RU 2005 2125), dal n. II dell’O del
 DFF del 21 giu. 2005 (RU 2005 2509), dal n. I delle O del DFF del 18 ago. 2005
-(RU 2005 4237), del 31 ago. 2005 (RU 2005 4567), del 28 set. 2005 (RU 2005 4729) e
-del 31 ott. 2005 (RU 2005 4955).
+(RU 2005 4237), del 31 ago. 2005 (RU 2005 4567), del 28 set. 2005 (RU 2005 4729), del
+31 ott. 2005 (RU 2005 4955) e del 30 nov. 2005 (RU 2005 5733).
 RS 632.10, Allegato
 
 631.146.31
@@ -552,7 +552,7 @@ foraggiamento
 esenti
 2.—
 28.—
-25.––
+23.––
 1.85
 —.50
 6.50
@@ -696,7 +696,7 @@ peso lordo
 
 10.—
 40.—
-28.––
+26.––
 20.—
 20.—
 40.—
@@ -909,7 +909,7 @@ per usi tecnici
 
 1.—
 
-16.20
+15.00
 
 —.60
 
@@ -2216,9 +2216,6 @@ suina ed equina nonché
 per conigli e volatili da
 cortile
 
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-
 Dazio di
 favore
 Fr. / 100 kg
@@ -2241,6 +2238,9 @@ peso lordo
 70.—
 70.—
 esenti
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
 631.146.31
 

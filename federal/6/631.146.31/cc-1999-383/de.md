@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20051101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20051101-de-pdf-a.pdf"
+version: "2005-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20051201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20051201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 15. November 2005)
+vom 20. September 1999 (Stand am 27. Dezember 2005)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -161,7 +161,8 @@ Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 20
 28. Febr. 2005 (AS 2005 1247), vom 6. April 2005 (AS 2005 1827), vom 29. April 2005
 (AS 2005 2125), Ziff. II der V des EFD vom 21. Juni 2005 (AS 2005 2509), Ziff. I der V
 des EFD vom 18. Aug. 2005 (AS 2005 4237), vom 31. Aug. 2005 (AS 2005 4567), vom
-28. Sept. 2005 (AS 2005 4729) und vom 31. Okt. 2005 (AS 2005 4955).
+28. Sept. 2005 (AS 2005 4729), vom 31. Okt. 2005 (AS 2005 4955) und vom
+30. Nov. 2005 (AS 2005 5733).
 SR 632.10 Anhang
 
 631.146.31
@@ -301,7 +302,7 @@ Konfitüre
 zur Herstellung von
 Spirituosen
 
-3.—
+2.—
 
 zur Herstellung von
 Spirituosen
@@ -402,8 +403,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-2.—
-
+3.—
 2.—
 
 3.—
@@ -500,23 +500,10 @@ Kaffeesurrogaten
 zur Herstellung von
 Stärke
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
-3.—
-
-24.––
-2.—
-–.10
-
 zu technischen Zwecken
 zu Futterzwecken in
 Biobetrieben
 zu Grünschnittzwecken
-
-28.—
-
 zur Herstellung von
 Kaffeesurrogaten
 zu technischen Zwecken
@@ -537,13 +524,22 @@ zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
 
-2.—
+Zollansatz
+Fr. je 100 kg
+brutto
+
+3.—
 
 24.––
-frei
+2.—
+–.10
 
 28.—
-25.––
+24.––
+frei
+2.—
+28.—
+23.––
 1.85
 —.50
 6.50
@@ -636,6 +632,29 @@ nicht denaturiert
 
 6
 
+zu technischen
+Zwecken
+zu Futterzwecken in
+Biobetrieben
+
+zu technischen Zwecken
+zu technischen Zwecken
+zu Futterzwecken in
+Biobetrieben
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen Zwecken
+zu Futterzwecken in
+Biobetrieben
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen Zwecken
+
 Zollansatz
 Fr. je 100 kg
 brutto
@@ -647,37 +666,12 @@ brutto
 12.50
 —.60
 
-zu technischen
-Zwecken
-zu Futterzwecken in
-Biobetrieben
-
 40.—
-
-zu technischen Zwecken
-zu technischen Zwecken
-zu Futterzwecken in
-Biobetrieben
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen Zwecken
-zu Futterzwecken in
-Biobetrieben
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen Zwecken
-
-10.—
-
 26.––
 
+10.—
 40.—
-28.––
+26.––
 20.—
 20.—
 40.—
@@ -784,10 +778,6 @@ brutto
 
 Tarifnummer
 
-1104.
-
-8
-
 Zollordnung im allgemeinen
 
 Warenbezeichnung
@@ -830,6 +820,12 @@ ungeschälte Körner enthaltend
 fertigen Haferprodukten
 für die menschliche
 Ernährung
+1104.
+Anders bearbeitete Körner von Hafer
+zur Herstellung von
+22 20
+Nahrungsmitteln mit
+Futtermittelanfall
 23 90 – – von Mais
 zur menschlichen
 Ernährung ohne
@@ -846,14 +842,14 @@ zur menschlichen
 Ernährung
 29 19 – – – Weizen, Roggen, Mengkorn oder zu technischen ZweTriticale, geschält oder gerollt
 cken
-29 22 – – – von Hirse
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
 
 Zollansatz
 Fr. je 100 kg
 brutto
+
+1104.
+
+8
 
 10.—
 
@@ -865,13 +861,13 @@ brutto
 16.20
 —.60
 
+15.––
 10.—
 4.50
 1.—
 
 110.—
 40.—
-4.—
 
 631.146.31
 
@@ -881,6 +877,7 @@ Tarifnummer
 
 Warenbezeichnung
 
+29 22 – – – von Hirse
 29 22 – – – von Hirse
 29 32 – – – von Gerste
 29 32 – – – von Gerste
@@ -901,19 +898,18 @@ Malz, auch geröstet
 20 93 – – anderes
 1107.
 1107.
-1107.
 
-10 12
-20 12
 10 12
 20 12
 
 Malz, nicht geröstet
 Malz, geröstet
-Malz, auch geröstet
 
 Verwendung
 
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
@@ -953,14 +949,12 @@ Futtermittelanfall
 zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
-zur Herstellung von
-Malzextrakten für
-Nahrungsmittel
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
+4.—
 10.—
 16.80
 10.—
@@ -977,19 +971,70 @@ brutto
 10.—
 8.50
 9.55
-1.85
 
 9
 
 631.146.31
 
+Zollordnung im allgemeinen
+
 Tarifnummer
+
+Warenbezeichnung
+
+Verwendung
+
+1107.
+
+Malz, auch geröstet
+
+zur Herstellung von
+Malzextrakten für
+Nahrungsmittel
+
+1.85
+
+zur Herstellung von
+Dextrin und Glukose
+zu anderen technischen
+Zwecken
+zur Herstellung von
+Dextrin und Glukose
+zu anderen technischen
+Zwecken
+zu technischen Zwecken
+
+1.—
+
+zu technischen Zwecken
+zu technischen Zwecken
+zur Ölgewinnung und
+Herstellung von
+Produkten der
+Tarifnummer
+2103.9000
+zur Ölgewinnung und
+Herstellung von
+Produkten der
+Tarifnummer
+2103.9000
+als Einstreue für Ställe
+oder zur Herstellung
+von Einstreue
+für die Spinnerei oder
+Papierfabrikation, zur
+Herstellung von Explosivstoffen, Kollodiumwolle, Celluloid,
+Cellulose-Azetat und
+Viskose
+zur Herstellung von
+Speisefetten
+
+1.—
 
 1108.
 
-Zollordnung im allgemeinen
-
-Warenbezeichnung
+10 12
+20 12
 
 Stärke
 11 90 – Weizenstärke
@@ -1041,53 +1086,14 @@ Schweinefett (einschliesslich Schweine00 18 schmalz) und Geflügelfett
 
 10
 
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-zur Herstellung von
-Dextrin und Glukose
-zu anderen technischen
-Zwecken
-zur Herstellung von
-Dextrin und Glukose
-zu anderen technischen
-Zwecken
-zu technischen Zwecken
-
-1.—
-
-zu technischen Zwecken
-zu technischen Zwecken
-zur Ölgewinnung und
-Herstellung von
-Produkten der
-Tarifnummer
-2103.9000
-zur Ölgewinnung und
-Herstellung von
-Produkten der
-Tarifnummer
-2103.9000
-als Einstreue für Ställe
-oder zur Herstellung
-von Einstreue
-für die Spinnerei oder
-Papierfabrikation, zur
-Herstellung von Explosivstoffen, Kollodiumwolle, Celluloid,
-Cellulose-Azetat und
-Viskose
-zur Herstellung von
-Speisefetten
-
-1.—
-
 als Hilfsmittel bei der
 Schinkenherstellung
 zu technischen
 Zwecken
+
+Zollansatz
+Fr. je 100 kg
+brutto
 
 1.70
 1.—
@@ -2237,7 +2243,7 @@ Beschriften
 
 10.—
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 631.146.31
@@ -2499,7 +2505,6 @@ Synthetische Monofile in Längen von
 10 00 höchstens 1,5 m, auch in Bündeln mit
 anderen Fasern gemischt
 5404.
-
 5407.
 
 90 00
