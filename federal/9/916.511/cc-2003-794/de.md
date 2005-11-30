@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Verordnung des BLW vom 2. Dezember 2003 über die von der Deklarationspflicht befreiten Länder nach landwirtschaftlicher Deklarationsverordnung (LDV-Länderliste)"
 lang: "de"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20041101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20041101-de-pdf-a.pdf"
+version: "2005-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20051201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20051201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über die von der Deklarationspflicht befreiten Länder
 nach landwirtschaftlicher Deklarationsverordnung
 (LDV-Länderliste)
-vom 2. Dezember 2003 (Stand am 9. November 2004)
+vom 2. Dezember 2003 (Stand am 20. Dezember 2005)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 7 Absatz 1 der landwirtschaftlichen Deklarationsverordnung
@@ -115,6 +115,8 @@ Schalenwild, Perlhuhn,
 Gans, Ente, Taube,
 Zucht-Wachtel
 
+Argentinien
+
 Richtlinie 96/22/EG des Rates
 vom 29. April 1996 über das
 Verbot der Verwendung
@@ -125,9 +127,6 @@ tierischen Erzeugung und zur
 Aufhebung der
 Richtlinien 81/602/EWG,
 88/146/EWG und 88/299/EWG
-
-Gleichwertiges
-Verbot für
 
 Richtlinie 96/22/EG des Rates
 Schwein, Mast- und
@@ -151,23 +150,31 @@ Hormone
 Truthühner aus biologi- und AML
 scher Produktion
 
-Argentinien
+Resolución N° 345/1994
 
-Resolution N° 447/2004
+Pferd, ZuchtSchalenwild
 
-Rind, Pferd, Schaf,
-Ziege, Schwein,
-Hausgeflügel,
-Hauskaninchen,
-Zucht-Schalenwild
-
-Hormone
+Resolución N° 447/2004
 
 Australien
+
+2
+
+2
+
+Gleichwertiges
+Verbot für
 
 National Registration Authority
 (NRA)
 
+Hormone
+und AML
+
+Rind, Schaf, Ziege,
+Hormone
+Schwein, Hausgeflügel,
+Hauskaninchen
 Pferd, Schaf, Ziege,
 Hauskaninchen,
 Zucht-Schalenwild
@@ -179,25 +186,9 @@ Hausgeflügel
 
 Hormone
 
-Rind, Pferd, Schaf,
-Ziege, Schwein,
-Hausgeflügel,
-Hauskaninchen,
-Zucht-Schalenwild
-
-Hormone
-
-Botsuana
-
-2
-
-2
-
-Statutory Instrument
-No. 103 of 1987
-
 Bereinigt gemäss Ziff. I der V des BLW vom 1. Juni 2004 (AS 2004 2977), 1. Juli 2004
-(AS 2004 3533), 29. Juli 2004 (AS 2004 3647) und 29. Okt. 2004 (AS 2004 4547).
+(AS 2004 3533), 29. Juli 2004 (AS 2004 3647), 29. Okt. 2004 (AS 2004 4547) und vom
+1. Dez. 2005 (AS 2005 5653).
 
 916.511
 
@@ -211,6 +202,19 @@ Tierkategorie
 
 Gleichwertiges
 Verbot für
+
+Botsuana
+
+Statutory Instrument
+No. 103 of 1987
+
+Rind, Pferd, Schaf,
+Ziege, Schwein,
+Hausgeflügel,
+Hauskaninchen,
+Zucht-Schalenwild
+
+Hormone
 
 Brasilien
 
@@ -249,7 +253,7 @@ Mast- und Truthühner,
 Hauskaninchen
 Chile
 
-Resolucion No 1.856 de
+Resolución No 1.856 de
 11.7.1997 del Servicio
 Agricola y Ganadero
 
@@ -321,20 +325,6 @@ Hausgeflügel
 
 Hormone
 
-Rind, Pferd, Schaf,
-Ziege, Schwein,
-Hausgeflügel,
-Hauskaninchen,
-Zucht-Schalenwild
-
-Hormone
-
-Kroatien
-
-Tierschutzgesetz
-(«Official Gazette»
-Nr. 19/1999, 25. Februar)
-
 3
 
 916.511
@@ -349,6 +339,20 @@ Tierkategorie
 
 Gleichwertiges
 Verbot für
+
+Kroatien
+
+Tierschutzgesetz
+(«Official Gazette»
+Nr. 19/1999, 25. Februar)
+
+Rind, Pferd, Schaf,
+Ziege, Schwein,
+Hausgeflügel,
+Hauskaninchen,
+Zucht-Schalenwild
+
+Hormone
 
 Namibia
 
@@ -453,9 +457,17 @@ Hormone
 Schwein, Hausgeflügel,
 Hauskaninchen, ZuchtSchalenwild
 
-USA
-
 4
+
+916.511
+
+Deklarationspflicht befreiter Länder
+
+Land
+
+Gesetzesgrundlage
+
+USA
 
 Center for Veterinary Medicine, Ziegen, Pferd,
 FDA «Green Book»;
@@ -468,25 +480,18 @@ Hausgeflügel
 
 Hormone
 und AML
-Hormone
-
-916.511
-
-Deklarationspflicht befreiter Länder
-
-Land
-
-Gesetzesgrundlage
-
-Tierkategorie
-
-Zimbabwe
 
 Control of Goods (Livestock
 Rind, Schaf, Ziege,
 Hormones) Regulations 1988
 Hausgeflügel
 [Statutory instrument 24 of 1988]
+
+Hormone
+
+Zimbabwe
+
+Tierkategorie
 
 Gleichwertiges
 Verbot für

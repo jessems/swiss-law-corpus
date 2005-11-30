@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordinanza dell'UFAG del 2 dicembre 2003 concernente i Paesi esentati dall'obbligo di dichiarazione in virtù dell'ordinanza sulle dichiarazioni agricole (Elenco dei Paesi ODAgr)"
 lang: "it"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20041101-it-pdf-a.pdf"
+version: "2005-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20051201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20051201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’UFAG
 concernente i Paesi esentati dall’obbligo di dichiarazione
 in virtù dell’ordinanza sulle dichiarazioni agricole
 (Elenco dei Paesi ODAgr)
-del 2 dicembre 2003 (Stato 9 novembre 2004)
+del 2 dicembre 2003 (Stato 20 dicembre 2005)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 7 capoverso 1 dell’ordinanza del 26 novembre 20031 sulle
@@ -118,11 +118,17 @@ Ungheria
 Regolamento (CEE) 2092/91
 del Consiglio, del 24 giugno
 1991
+Argentina
+
+Resolución N° 345/1994
+Resolución N° 447/2004
+
+Australia
+
+National Registration
+Authority (NRA)
 
 Categoria di animali
-
-Divieto
-equiparabile per
 
 Bovini, equini, ovini, Ormoni e ASAM
 caprini, selvaggina da
@@ -138,51 +144,28 @@ conigli domestici
 Suini, polli da ingrasso, Ormoni e ASAM
 tacchini da ingrasso di
 produzione biologica
-
-Argentina
-
-Risoluzione N. 447/2004
-
-Bovini, equini, ovini, Ormoni
-caprini, suini, pollame
-domestico, conigli
-domestici, selvaggina da
+Equini, selvaggina da Ormoni e ASAM
 allevamento biungulata
-
-Australia
-
-National Registration
-Authority (NRA)
-
+Bovini, ovini, caprini, Ormoni
+suini, pollame domestico, conigli domestici
 Equini, ovini, caprini, Ormoni e ASAM
 conigli domestici,
 selvaggina da
 allevamento biungulata
-
-Botswana
-
-2
-
-2
-
-Statutory Instrument
-No. 103 of 1987
-
 Pollame domestico
 
+2
+
+2
+
+Divieto
+equiparabile per
+
 Ormoni
 
-Bovini, equini,
-ovini, caprini, suini,
-pollame domestico,
-conigli domestici,
-selvaggina da allevamento biungulata
-
-Ormoni
-
-Aggiornato giusta il n. I delle O dell’UFAG del 1° giu. 2004 (RU 2004 2977), del 1° lug.
-2004 (RU 2004 3533), del 29 lug. 2004 (RU 2004 3647) e del 29 ott. 2004 (RU 2004
-4547).
+Aggiornato giusta i n. I delle O dell’UFAG del 1° giu. 2004 (RU 2004 2977),
+del 1° lug. 2004 (RU 2004 3533), del 29 lug. 2004 (RU 2004 3647), del 29 ott. 2004
+(RU 2004 4547) e del 1° dic. 2005 (RU 2005 5653).
 
 916.511
 
@@ -196,6 +179,19 @@ Categoria di animali
 
 Divieto
 equiparabile per
+
+Botswana
+
+Statutory Instrument
+No. 103 of 1987
+
+Bovini, equini,
+ovini, caprini, suini,
+pollame domestico,
+conigli domestici,
+selvaggina da allevamento biungulata
+
+Ormoni
 
 Brasile
 
@@ -250,7 +246,7 @@ Ormoni
 
 Cile
 
-Resolucion No 1.856 de
+Resolución No 1.856 de
 11.7.1997 del Servicio
 Agricola y Ganadero
 
@@ -284,17 +280,6 @@ domestico, conigli
 domestici, selvaggina da
 allevamento biungulata
 
-Israele
-
-Control of goods and services
-order (Poultry treated with
-hormones or fed chemical
-substances), 5920–1959
-
-Pollame domestico
-
-Ormoni
-
 3
 
 916.511
@@ -309,6 +294,17 @@ Categoria di animali
 
 Divieto
 equiparabile per
+
+Israele
+
+Control of goods and services
+order (Poultry treated with
+hormones or fed chemical
+substances), 5920–1959
+
+Pollame domestico
+
+Ormoni
 
 Islanda
 
@@ -527,4 +523,4 @@ Ungheria
 
 6
 
-Nuovo testo giusta il n. I dell'O dell'UFAG del 29 ott. 2004 (RU 2004 4547).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 29 ott. 2004 (RU 2004 4547).
