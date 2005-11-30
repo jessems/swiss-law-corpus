@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordonnance de l'OFAG du 2 décembre 2003 concernant les pays exemptés de la déclaration obligatoire selon l'ordonnance agricole sur la déclaration (Liste des pays OAgrD)"
 lang: "fr"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20041101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20041101-fr-pdf-a.pdf"
+version: "2005-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20051201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20051201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OFAG
 concernant les pays exemptés de la déclaration obligatoire
 selon l’ordonnance agricole sur la déclaration
 (Liste des pays OAgrD)
-du 2 décembre 2003 (Etat le 9 novembre 2004)
+du 2 décembre 2003 (Etat le 20 décembre 2005)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 7, al. 1, de l’ordonnance agricole du 26 novembre 2003 sur la déclaration1,
@@ -147,6 +147,20 @@ SPAM
 
 Argentine
 
+Fertilizers, farm feeds,
+agricultural remedies and stock
+remedies act 36 of 1947
+
+chevaux, gibier
+d’élevage à onglons
+
+Résolution N° 345/1994
+
+chevaux, gibier
+d’élevage à onglons
+
+Résolution N° 447/2004
+
 2
 
 2
@@ -156,29 +170,21 @@ hormones
 hormones et
 SPAM
 
-Fertilizers, farm feeds,
-agricultural remedies and stock
-remedies act 36 of 1947
-
-chevaux, gibier
-d’élevage à onglons
-
-Résolution N° 447/2004
-
-bovins, chevaux, mou- hormones
-tons, chèvres, porcs,
-volaille domestique,
-lapins domestiques,
-gibier d’élevage à
-onglons
-
 chèvres, porcs, volaille hormones
+domestique, lapins
+domestiques
+hormones et
+SPAM
+
+bovins, moutons,
+hormones
+chèvres, porcs, volaille
 domestique, lapins
 domestiques
 
 Mise à jour selon le ch. I des O de l’OFAG du 1er juin 2004 (RO 2004 2977),
-du 1er juillet 2004 (RO 2004 3533), du 29 juillet 2004 (RO 2004 3647) et du 29 oct. 2004
-(RO 2004 4547).
+du 1er juillet 2004 (RO 2004 3533), du 29 juillet 2004 (RO 2004 3647), du 29 oct. 2004
+(RO 2004 4547) et du 1er déc. 2005 (RO 2005 5653).
 
 916.511
 
@@ -574,4 +580,4 @@ biologique
 Interdiction
 équivalente pour
 
-Nouvelle teneur selon le ch. I de l'O de l'OFAG du 29 oct. 2004 (RO 2004 4547).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 29 oct. 2004 (RO 2004 4547).
