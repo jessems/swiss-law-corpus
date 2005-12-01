@@ -4,8 +4,8 @@ sr: "0.457"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/930_930_930"
 title: "Convention européenne du 18 mars 1986 sur la protection des animaux vertébrés utilisés à des fins expérimentales ou à d'autres fins scientifiques (avec annexes)"
 lang: "fr"
-version: "2004-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20040804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20040804-fr-pdf-a.pdf"
+version: "2005-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20051202/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20051202-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ Texte original
 
 Convention européenne
 sur la protection des animaux vertébrés utilisés
-à des fins expérimentales ou à d’autres fins scientifiques
+à des fins expérimentales ou à d’autres fins scientifiques1
 Conclue à Strasbourg le 18 mars 1986
-Approuvée par l’Assemblée fédérale le 17 juin 19931
+Approuvée par l’Assemblée fédérale le 17 juin 19932
 Instrument de ratification déposé par la Suisse le 3 novembre 1993
 Entrée en vigueur pour la Suisse le 1er juin 1994
 
-(Etat le 14 décembre 2004)
+(Etat le 28 novembre 2006)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
@@ -46,6 +46,9 @@ Sont convenus de ce qui suit:
 
 RO 1994 930; FF 1992 V 953
 1
+Voir aussi les art. 30 à 38 modifiés par les art. 1 à 3 du prot. d'amendement
+du 22 juin 1998, en vigueur pour la Suisse depuis le 2 déc. 2005 (RS 0.457.1).
+2
 Art. 1 al. 1 let. b de l’AF du 17 juin 1993 (RO 1994 918).
 
 1
@@ -196,7 +199,7 @@ apportée à sa capacité de satisfaire ses besoins physiologiques et éthologiq
 limitée autant que possible. Pour la mise en œuvre de cette disposition, il conviendrait de s’inspirer des lignes directrices relatives à l’hébergement et aux soins des
 animaux figurant à l’annexe A à la présente Convention.
 2. Les conditions d’environnement dans lesquelles un animal est élevé, détenu ou
-utilisé font l’objet d'un contrôle journalier.
+utilisé font l’objet d’un contrôle journalier.
 3. Le bien-être et l’état de santé des animaux sont observés avec une attention et une
 fréquence suffisantes pour prévenir tout dommage durable, toutes douleurs, souffrances inutiles ou angoisse.
 4. Chaque Partie prend les mesures nécessaires pour assurer l’élimination de toute
@@ -554,9 +557,9 @@ Art. 33
 1. Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
 Conseil de l’Europe pourra inviter tout Etat non membre du Conseil à adhérer à la
 présente Convention, par une décision prise à la majorité prévue à l’article 20.d du
-Statut du Conseil de l’Europe2, et à l’unanimité des représentants des Etats contractants ayant le droit de siéger au Comité.
+Statut du Conseil de l’Europe3, et à l’unanimité des représentants des Etats contractants ayant le droit de siéger au Comité.
 
-2
+3
 
 RS 0.192.030
 
@@ -796,7 +799,7 @@ Protection des animaux vertébrés utilisés à des fins expérimentales
 1.2.3. Les locaux destinés à héberger des animaux de ferme (bovins, moutons,
 chèvres, cochons, chevaux, volailles, etc.) devraient au moins respecter les normes
 établies dans la Convention européenne sur la protection des animaux dans les
-élevages3 et par les autorités nationales vétérinaires et autres.
+élevages4 et par les autorités nationales vétérinaires et autres.
 1.2.4. La majorité des locaux destinés aux animaux est habituellement conçue pour
 héberger des rongeurs. Très souvent ces locaux peuvent également être utilisés pour
 héberger des espèces plus volumineuses. Il conviendrait de veiller à ne pas faire
@@ -814,7 +817,7 @@ Laboratoires et salles générales et spéciales de procédure
 d’installations de laboratoire permettant d’établir des diagnostics simples,
 d’effectuer des examens post-mortem, et/ou de recueillir des échantillons en vue
 d’examens de laboratoire plus approfondis qui seront effectués ailleurs.
-1.3.3. Des dispositions devraient être prises pour la réception des animaux de telles
+1.3.3. Des dispositions devraient être prises pour la réception des animaux de telle
 sorte que ceux-ci, lors de leur arrivée, ne mettent pas en danger les animaux déjà
 présents dans l’installation, par exemple par la mise en quarantaine. Des salles
 générales et spéciales de procédure devraient être disponibles pour les cas où il n’est
@@ -835,7 +838,7 @@ l’abri de la vermine et des insectes et ceux utilisés pour les litières devr
 secs et à l’abri de la vermine et des insectes. Les autres matières qui pourraient être
 contaminées ou qui pourraient présenter un risque devraient être conservées séparément.
 1.4.2. Il faudrait disposer de locaux pour entreposer les cages propres, les instruments et autres équipements.
-3
+4
 
 RS 0.454
 
@@ -999,7 +1002,7 @@ Protection des animaux vertébrés utilisés à des fins expérimentales
 0.457
 
 des documents de transport afin de garantir une manutention et une livraison rapides
-au lieu de destination. Même dans le cas d’Etats non parties à la Convention européenne sur la protection des animaux en transport international4, il est recommandé
+au lieu de destination. Même dans le cas d’Etats non parties à la Convention européenne sur la protection des animaux en transport international5, il est recommandé
 de respecter strictement les dispositions de celle-ci. Il est également recommandé de
 respecter strictement les lois et règlements nationaux, ainsi que les règlements relatifs aux animaux vivants de l’Association internationale des transports aériens et de
 l’Association pour le transport aérien des animaux (Animal Air Transport Association).
@@ -1048,7 +1051,7 @@ pourraient présenter des risques pour l’homme ou pour d’autres animaux.
 pratique zootechnique de leur faire subir une période d’acclimatation avant de les
 utiliser dans une procédure. Le temps nécessaire dépend de plusieurs facteurs, tel le
 stress subi par l’animal qui est lui-même fonction de plusieurs facteurs, comme la
-4
+5
 
 RS 0.452
 
@@ -2291,9 +2294,9 @@ Nombre d’animaux utilisés dans des procédures exigées par la législation
 La colonne «Partie concernée seulement» n’est remplie que lorsque la procédure est
 exigée par la législation de la Partie dans laquelle la procédure est effectuée, y
 compris les obligations internationales auxquelles cette Partie est soumise (par
-exemple en tant que Partie à la Convention relative à l’élaboration d’une Pharmacopée européenne5 ou en tant qu’Etat membre des Communautés européennes).
+exemple en tant que Partie à la Convention relative à l’élaboration d’une Pharmacopée européenne6 ou en tant qu’Etat membre des Communautés européennes).
 
-5
+6
 
 RS 0.812.21
 
@@ -2321,7 +2324,7 @@ Autres simiens (Cercopithecoidea e Ceboidea)
 Prosimiens (Prosimia)
 Chiens (Canis Familiaris)
 Chats (Felis Catus)
-Autres carnivores (autres Carnivora)
+Autres carnivores (altri Carnivora)
 Chevaux, ânes et croisements (Equidae)
 Porcs (Sus)
 Caprins et ovins (Capra e Ovis)
@@ -2562,7 +2565,7 @@ Suisse
 
 Entrée en vigueur
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction
