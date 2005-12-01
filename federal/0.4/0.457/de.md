@@ -4,8 +4,8 @@ sr: "0.457"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/930_930_930"
 title: "Europäisches Übereinkommen vom 18. März 1986 zum Schutz der für Versuche und andere wissenschaftliche Zwecke verwendeten Wirbeltiere (mit Anhängen)"
 lang: "de"
-version: "2004-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20040804/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20040804-de-pdf-a.pdf"
+version: "2005-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20051202/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20051202-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ format: "pdf"
 
 Europäisches Übereinkommen
 zum Schutz der für Versuche und andere
-wissenschaftliche Zwecke verwendeten Wirbeltiere
+wissenschaftliche Zwecke verwendeten Wirbeltiere2
 Abgeschlossen in Strassburg am 18. März 1986
-Von der Bundesversammlung genehmigt am 17. Juni 19932
+Von der Bundesversammlung genehmigt am 17. Juni 19933
 Schweizerische Ratifikationsurkunde hinterlegt am 3. November 1993
 Inkrafttreten für die Schweiz am 1. Juni 1994
 
-(Stand am 14. Dezember 2004)
+(Stand am 28. November 2006)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen –
@@ -48,6 +48,9 @@ AS 1994 930; BBl 1992 V 1003
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
 2
+Siehe jedoch die Art. 30-38, geändert durch die Art. 1-3 des Prot. vom 22. Juni 1998, in
+Kraft für die Schweiz seit 2. Dez. 2005 (SR 0.457.1).
+3
 Art. 1 Abs. 1 Bst b des BB vom 17. Juni 1993 (AS 1994 918).
 
 1
@@ -68,7 +71,7 @@ landwirtschaftliche oder tierärztliche Praxis.
 a.
 
 «Tier», soweit nichts anderes bestimmt ist, jedes lebende Wirbeltier ausser
-dem Menschen, einschliesslich freilebender und/oder fortpflanzungsfähiger
+dem Menschen, einschliesslich frei lebender und/oder fortpflanzungsfähiger
 Larven, jedoch ausschliesslich sonstiger fötaler oder embryonaler Formen;
 
 b.
@@ -142,8 +145,7 @@ b.
 Verhütung von Krankheiten, Gesundheitsbeeinträchtigungen oder
 anderen Anomalien oder deren Folgen bei Menschen, Wirbeltieren,
 Wirbellosen oder Pflanzen, einschliesslich der Herstellung sowie der
-Qualitäts-, Wirksamkeits- und Unbedenklichkeitsprüfung von
-Arzneimitteln, Stoffen oder Produkten;
+Qualitäts-, Wirksamkeits- und Unbedenklichkeitsprüfung von Arzneimitteln, Stoffen oder Produkten;
 Diagnose oder Behandlung von Krankheiten, Gesundheitsbeeinträchtigungen oder anderen Anomalien oder deren Folgen bei Menschen,
 Wirbeltieren, Wirbellosen oder Pflanzen;
 
@@ -547,7 +549,7 @@ des Europarats nach Artikel 31 ihre Zustimmung ausgedrückt haben, durch das
 auf einen Zeitabschnitt von sechs Monaten nach Hinterlegung der Ratifikations-,
 Annahme- oder Genehmigungsurkunde folgt.
 Art. 33
-1. Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats durch einen mit der in Artikel 20 Buchstabe d der Satzung des Europarats3
+1. Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats durch einen mit der in Artikel 20 Buchstabe d der Satzung des Europarats4
 vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter der Vertragsparteien, die Anspruch auf einen Sitz im Komitee haben, gefassten Beschluss jeden
 Nichtmitgliedstaat des Rates einladen, dem Übereinkommen beizutreten.
 2. Für jeden beitretenden Staat tritt das Übereinkommen am ersten Tag des Monats
@@ -570,7 +572,7 @@ Art. 35
 seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne
 oder mehrere Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
 
-3
+4
 
 12
 
@@ -775,7 +777,7 @@ gegebenenfalls Massnahmen ergriffen werden, durch die der Zugang für die Öffen
 1.2.3. Räume, die für die Haltung landwirtschaftlicher Nutztiere (Rinder, Schafe,
 Ziegen, Schweine, Pferde, Hühner usw.) bestimmt sind, sollen zumindest den
 Richtwerten entsprechen, die im Europäischen Übereinkommen zum Schutz von
-Tieren in landwirtschaftlichen Tierhaltungen4 sowie von den einzelstaatlichen Veterinär- und anderen Behörden festgelegt wurden.
+Tieren in landwirtschaftlichen Tierhaltungen5 sowie von den einzelstaatlichen Veterinär- und anderen Behörden festgelegt wurden.
 1.2.4. Die meisten für die Tierhaltung vorgesehenen Räume sind in der Regel für
 die Haltung von Nagetieren konzipiert. Häufig können diese Räume auch für die
 Unterbringung grösserer Tierarten genutzt werden. Es soll darauf geachtet werden,
@@ -808,7 +810,7 @@ Insekten gesichert und Lagerräume für Einstreu trocken sowie gegen Ungeziefer 
 Insekten gesichert sein. Andere Stoffe, die verunreinigt sein oder eine Gefahr bedeuten könnten, sollen getrennt gelagert werden.
 1.4.2. Es sollen Lagerräume für saubere Käfige, Instrumente und andere Geräte
 vorhanden sein.
-4
+5
 
 SR 0.454
 
@@ -852,9 +854,7 @@ Temperatur
 
 2.2.1. Tabelle 1 gibt den empfohlenen Temperaturbereich an, der eingehalten werden soll. Ausserdem sollte darauf hingewiesen werden, dass diese Werte nur für
 ausgewachsene, normale Tiere gelten. Neugeborene und junge Tiere benötigen
-häufig viel höhere Temperaturen. Die Temperatur in den Räumen soll in
-Übereinstimmung mit möglichen Veränderungen im Wärmehaushalt der Tiere
-geregelt werden, die auf bestimmten physiologischen Bedingungen basieren oder auf
+häufig viel höhere Temperaturen. Die Temperatur in den Räumen soll in Übereinstimmung mit möglichen Veränderungen im Wärmehaushalt der Tiere geregelt
 18
 
 Schutz der für Versuche und andere wissenschaftliche Zwecke
@@ -883,8 +883,7 @@ Beleuchtung
 In fensterlosen Räumen ist eine künstliche Beleuchtung sowohl zur Befriedigung der
 biologischen Bedürfnisse der Tiere als auch zur Gewährleistung ausreichender
 Arbeitsbedingungen erforderlich. Ausserdem ist eine Regelung der Lichtstärke und
-des Tag-Nacht-Rhythmus notwendig. Bei der Haltung von Albinos soll die
-Lichtempfindlichkeit dieser Tiere berücksichtigt werden (vgl. Nummer 2.6).
+des Tag-Nacht-Rhythmus notwendig. Bei der Haltung von Albinos soll die Lichtempfindlichkeit dieser Tiere berücksichtigt werden (vgl. Nummer 2.6).
 2.5.
 
 Lärm
@@ -968,7 +967,7 @@ verwendeten Wirbeltiere – Europäisches Übereink.
 
 0.457
 
-Schutz von Tieren auf internationalen Transporten5 sind, wird empfohlen, die Bestimmungen jenes Übereinkommens strikt einzuhalten. Ausserdem wird die strikte
+Schutz von Tieren auf internationalen Transporten6 sind, wird empfohlen, die Bestimmungen jenes Übereinkommens strikt einzuhalten. Ausserdem wird die strikte
 Einhaltung innerstaatlicher Gesetze und sonstiger Vorschriften sowie der Vorschriften des Internationalen Luftverkehrsverbands (IATA) und des Tier-Lufttransportverbands (Animal Air Transport Association) für lebende Tiere empfohlen.
 3.4.
 
@@ -1019,7 +1018,7 @@ eine Krankheit besteht und die eine Gefahr für den Menschen oder andere Tiere
 darstellen können.
 3.5.3. Selbst wenn Tiere offensichtlich gesund sind, ist es aus der Sicht der Tierhaltung vorteilhaft, wenn man ihnen eine Zeit der Eingewöhnung gewährt, bevor sie in
 einem Verfahren verwendet werden. Die hierfür erforderliche Zeit hängt von verschiedenen Faktoren ab, beispielsweise der Belastung, der die Tiere ausgesetzt
-5
+6
 
 SR 0.452
 
@@ -2291,7 +2290,7 @@ Anzahl der in gesetzlich vorgesehenen Verfahren verwendeten Tiere
 Die Spalte «Nur Vertragspartei» ist nur auszufüllen, wenn das Verfahren in den
 Rechtsvorschriften der Vertragspartei vorgeschrieben ist, in der das Verfahren
 durchgeführt wird; dies gilt auch in den Fällen, in denen für diese Vertragspartei
-internationale Verpflichtungen bestehen (z.B. als Vertragspartei des Übereink.6)
+internationale Verpflichtungen bestehen (z.B. als Vertragspartei des Übereink.7)
 über die Ausarbeitung einer Europäischen Pharmakopöe oder als Mitgliedstaat der
 Europäischen Gemeinschaften).
 Die Spalte «Nur andere Vertragsparteien» ist auszufüllen, wenn das Verfahren
@@ -2300,7 +2299,7 @@ Handelserfordernissen dient; dies gilt auch für Erfordernisse in Übereinkommen
 denen die betroffene Vertragspartei nicht Vertragspartei ist.
 Die Spalte «Beides» ist auszufüllen, wenn das Verfahren Erfordernisse beider Gruppen erfüllen soll; in diesem Fall werden die anderen beiden Spalten nicht ausgefüllt.
 
-6
+7
 
 SR 0.812.21
 

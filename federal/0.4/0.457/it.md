@@ -4,8 +4,8 @@ sr: "0.457"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/930_930_930"
 title: "Convenzione europea del 18 marzo 1986 sulla protezione degli animali vertebrati usati a fini sperimentali o ad altri fini scientifici"
 lang: "it"
-version: "2004-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20040804/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20040804-it-pdf-a.pdf"
+version: "2005-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20051202/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20051202-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ Traduzione1
 
 Convenzione europea
 sulla protezione degli animali vertebrati
-usati a fini sperimentali o ad altri fini scientifici
+usati a fini sperimentali o ad altri fini scientifici2
 Conclusa a Strasburgo il 18 maggio 1986
-Approvata dall’Assemblea federale il 17 giugno 19932
+Approvata dall’Assemblea federale il 17 giugno 19933
 Istrumento di ratificazione depositato dalla Svizzera il 3 novembre 1993
 Entrata in vigore per la Svizzera il 1° giugno 1994
 
-(Stato 14 dicembre 2004)
+(Stato 28 novembre 2006)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -46,6 +46,9 @@ RU 1994 930; FF 1992 V 778
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
+Vedi anche gli art. 30–38 modificati dagli art. 1–3 du Prot. d'emendamento
+del 22 giu. 1998, in vigore per la Svizezra dal 2 dic. 2005 (RS 0.457.1).
+3
 Art. 1 cpv. 1 lett. b del DF dei 17 giu. 1993 (RU 1994 918).
 
 1
@@ -547,7 +550,7 @@ Art. 33
 1. Dopo l’entrata in vigore della presente Convenzione, il Comitato dei Ministri dei
 Consiglio d’Europa potrà invitare ogni Stato non membro del Consiglio ad aderire
 alla presente Convenzione, mediante decisione presa a maggioranza secondo
-l’articolo 20d dello Statuto del Consiglio d’Europa3, e all’unanimità dei rappresentanti degli Stati contraenti con diritto di seggio in seno al Comitato.
+l’articolo 20d dello Statuto del Consiglio d’Europa4, e all’unanimità dei rappresentanti degli Stati contraenti con diritto di seggio in seno al Comitato.
 2. La Convenzione entrerà in vigore per ogni Stato membro il primo giorno del
 mese successivo alla scadenza di un periodo di sei mesi dopo la data del deposito
 dello strumento di adesione presso il Segretario Generale del Consiglio d’Europa.
@@ -555,7 +558,7 @@ Art. 34
 1. Ogni Stato firmatario può, all’atto della firma o del deposito del proprio strumento di ratifica, di accettazione, di approvazione o di adesione, formulare una o più
 riserve; tuttavia, nessuna riserva potrà essere formulata in merito agli articoli 1 a 14
 e 18 a 20.
-3
+4
 
 RS 0. 192.030
 
@@ -606,17 +609,17 @@ b.
 
 il deposito di ogni strumento di ratifica, accettazione, approvazione o adesione;
 
+Protezione degli animali vertebrati usati a fini sperimentali
+o ad altri fini scientifici – Conv. europea
+
+0.457
+
 c.
 
 ogni data di entrata in vigore della presente Convenzione conformemente
 agli articoli 32, 33 e 35 della medesima;
 
-Protezione degli animali vertebrati usati a fini sperimentali
-o ad altri fini scientifici – Conv. europea
-
 d.
-
-0.457
 
 ogni altro atto, notifica o comunicazione relativo alla presente Convenzione.
 
@@ -770,7 +773,7 @@ stessi. Nei recinti esterni si dovrebbero adottare le debite misure per impedire
 l’eventuale accesso del pubblico e di altri animali.
 1.2.3 I locali destinati ad ospitare animali di allevamento (bovini, ovini, caprini,
 suini, equini, pollame, ecc.) dovrebbero rispettare almeno le norme stabilite dalla
-Convenzione europea sulla protezione degli animali negli allevamenti4 e quelle
+Convenzione europea sulla protezione degli animali negli allevamenti5 e quelle
 emanate dalle autorità nazionali veterinarie o altre.
 1.2.4 La maggioranza dei locali destinati agli animali è generalmente concepita per
 ospitare i roditori. Spesso, questi locali possono ospitare anche specie di taglia
@@ -778,7 +781,7 @@ maggiore. Occorrerebbe evitare una coabitazione di specie incompatibili.
 1.2.5 I locali di ricovero degli animali dovrebbero essere dotati di impianti che
 consentano, all’occorrenza, di praticare manipolazioni ed esperimenti minori.
 
-4
+5
 
 16
 
@@ -822,9 +825,8 @@ attrezzi.
 contenere gli apparecchi per la disinfestazione e la pulitura del materiale utilizzato.
 Le operazioni di pulizia dovrebbero essere organizzate in modo da separare
 l’afflusso del materiale sporco da quello pulito per non infettare attrezzi appena
-lavati. Muri e pavimento dovrebbero essere ricoperti da un rivestimento
-adeguatamente resistente e l’impianto di ventilazione sufficientemente potente per
-eliminare calore ed umidità eccessivi.
+lavati. Muri e pavimento dovrebbero essere ricoperti da un rivestimento adeguatamente resistente e l’impianto di ventilazione sufficientemente potente per eliminare
+calore ed umidità eccessivi.
 1.4.4 Si dovrebbero adottare disposizioni per un’igiene soddisfacente nelle operazioni di magazzinaggio e di eliminazione delle carcasse e degli scarti d’animali. Se
 l’incenerimento sul posto non è possibile né opportuno, occorrerà prendere adeguate
 disposizioni per eliminare queste sostanze conformemente ai regolamenti ed ai
@@ -975,7 +977,7 @@ l’esposizione a temperature estreme, la mancanza di cibo o di acqua, ritardi p
 sui documenti di trasporto, affinché le operazioni di consegna e di ricezione sul
 luogo di destinazione possano svolgersi rapidamente. Si raccomanda di rispettare
 rigorosamente le disposizioni della Convenzione europea sulla protezione degli
-animali nel trasporto internazionale5 anche nel caso di Stati che non vi fanno parte.
+animali nel trasporto internazionale6 anche nel caso di Stati che non vi fanno parte.
 Si raccomanda altresì di rispettare rigorosamente le leggi ed i regolamenti nazionali,
 nonché i regolamenti relativi agli animali vivi, emessi dall’«Associazione internazionale dei trasporti aerei» e dall’«Associazione del trasporto aereo di animali»
 (Animal Air Transport Association).
@@ -1005,7 +1007,7 @@ a)
 
 proteggere gli altri animali ospitati,
 
-5
+6
 
 20
 
@@ -1550,9 +1552,8 @@ o ad altri fini scientifici – Conv. europea
 
 0.457
 
-dovrebbero essere sufficientemente vaste affinché i cani possano muoversi
-liberamente. Non si dovrebbero utilizzare pavimenti a griglia nelle gabbie per cani
-se non qualora sia necessario per l’esperimento.
+dovrebbero essere sufficientemente vaste affinché i cani possano muoversi liberamente. Non si dovrebbero utilizzare pavimenti a griglia nelle gabbie per cani se non
+qualora sia necessario per l’esperimento.
 Date le grandi differenze di altezza e data la limitata interdipendenza tra misura e
 peso delle varie razze di cani, l’altezza della gabbia dovrebbe essere stabilita in
 funzione dell’altezza dei corpo dei singoli animali, misurando a partire dall’altezza
@@ -1641,8 +1642,7 @@ animali di utilizzare la parte superiore della gabbia.
 primati non possono essere alloggiati a due, le gabbie dovrebbero essere disposte in
 modo che i primati possano vedersi ma, anche, se necessario, non vedersi.
 Tenendo presente quanto sopra, la tabella seguente costituisce un orientamento
-generale per la permanenza in gabbia di gruppi delle specie più comunemente
-utilizzate (super famiglie dei Ceboidei e Cercopitecidi).
+generale per la permanenza in gabbia di gruppi delle specie più comunemente utilizzate (super famiglie dei Ceboidei e Cercopitecidi).
 
 kg
 
@@ -2277,7 +2277,7 @@ Tavola 5
 Numero di animali utilizzati in esperimenti richiesti per legge
 La colonna «Solo Parte interessata» va compilata unicamente quando l’esperimento
 è richiesto dalla legislazione della Parte nel quale l’esperimento è effettuato, compresi gli obblighi internazionali ai quali questa Parte è soggetta (p. es. in quanto
-Parte nella Convenzione concernente l’elaborazione di una Farmacopea europea6 o
+Parte nella Convenzione concernente l’elaborazione di una Farmacopea europea7 o
 in quanto Stato membro delle Comunità europee).
 La colonna «Solo altre Parti» va riempita se l’esperimento è destinato in particolare
 a soddisfare le esigenze di altri Stati, comprese le esigenze commerciali e dì convenzioni, alle quali la Parte non appartiene.
@@ -2285,7 +2285,7 @@ La rubrica «Entrambi i gruppi» va utilizzata quando l’esperimento è destina
 soddisfare le esigenze dei due gruppi: in tal caso vanno lasciate in bianco le altre due
 colonne.
 
-6
+7
 
 RS 0.812.21
 
@@ -2439,7 +2439,7 @@ Entrambi i gruppi
 
 Protezione della natura e del paesaggio
 
-Campo d'applicazione della Convenzione il 4 agosto 2004
+Campo d’applicazione il 4 agosto 2004
 Stati partecipanti
 
 Ratifica
@@ -2540,8 +2540,8 @@ Entrata in vigore
 
 52
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
 Le riserve e dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito Internet del Consiglio d’Europa:
+consultare sul sito Internet del Consiglio d’Europa:
 http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
