@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "786.160"
 title: "Verordnung über Abfallgebühren"
 lang: "de"
-version: "2004-08-22"
-source: "https://www.lexfind.ch/tolv/17839/de"
+version: "2005-12-04"
+source: "https://www.lexfind.ch/tolv/17841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4155"
 format: "pdf"
 ---
@@ -69,7 +69,7 @@ durch denselben RRB wurde der bisherige § 5 zu § 6.
 3)
 
 1
-1. 10. 2004 68
+1. 1. 2006 72
 
 786.160
 
@@ -176,7 +176,7 @@ Die Kriterien für die Einordnung in die Tarifstufe III oder IV werden zusammen 
 das Zulassungsverfahren einfliessen. (Fussnote ist Bestandteil des Erlasses.)
 
 3
-1. 10. 2004 68
+1. 1. 2006 72
 
 786.160
 
@@ -187,16 +187,43 @@ ausgelastet, kann sie ihre Verbrennungspreise für vorsortierte, geschredderte A
 flexibel festlegen. Richtgrösse ist dabei die Tarifstufe I. Diese Preisgestaltung unterliegt der Genehmigung durch die Aufsichtsbehörde.
 § 6b.12) Von Anfang Oktober bis Ende März kann die KVA heizwertreiche Abfälle als Brennstoffersatz zu Marktpreisen annehmen. Diese
 Preisgestaltung obliegt der Genehmigung der Aufsichtsbehörde.
+§ 6c.13) Werden mehr Abfälle angeliefert, als die KVA Basel verbrennen kann, so kann sie für Abfälle aus Industrie und Gewerbe einen Zuschlag zum regulären Verbrennungspreis erheben.
+2
+Die KVA Basel legt den Zuschlag in Absprache mit der Aufsichtsbehörde so fest, dass er die Kosten für die Umleitung der überschüssigen
+Abfälle in andere Anlagen deckt.
+3
+Von einem solchen Zuschlag ausgenommen sind Anlieferungen von
+Abfällen aus kommunalen Sammlungen sowie von Betrieben, die eine
+mehrjährige Liefervereinbarung mit der KVA Basel unterzeichnet
+haben.
 
-iv. gebühr bei widerhandlungen13)
-§ 7.14) Die Gebühr für die Ermittlung des Verursachers und die
+iv. gebühr bei widerhandlungen14)
+§ 7.15) Die Gebühr für die Ermittlung des Verursachers und die
 Entsorgung nicht ordnungsgemäss bereitgestellten Abfalls beträgt
 Fr. 200.–.
 2
 Das Tiefbauamt kann in begründeten Fällen die Gebühr reduzieren.
 
-v. mahngebühren15)
-§ 8.15) Das Tiefbauamt ist berechtigt, für nicht rechtzeitig bezahlte
+11)
+
+§§ 6a und 6b eingefügt durch RRB vom 6. 7. 2004 (wirksam seit 11. 7. 2004).
+§ 6b: Siehe Fussnote 11.
+§ 6c eingefügt durch RRB vom 29. 11. 2005 (wirksam seit 4. 12. 2005).
+14)
+Abschn. IV beigefügt durch RRB vom 30. 11. 1993 (wirksam seit 1. 1. 1994).
+15)
+§ 7 beigefügt durch RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
+12)
+13)
+
+4
+
+Abfallgebühren: V
+
+786.160
+
+v. mahngebühren16)
+§ 8.16) Das Tiefbauamt ist berechtigt, für nicht rechtzeitig bezahlte
 Rechnungen Mahngebühren und Umtriebsgebühren für Inkassomassnahmen zu erheben.
 Diese betragen:
 a) Erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -208,17 +235,10 @@ Fr. 50.–
 Vorbehalten bleibt die Einforderung von Verzugszinsen und weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 Diese Verordnung ist zu publizieren; sie wird am 1. Juli 1993 wirksam.
 
-11)
+16)
 
-§§ 6a und 6b eingefügt durch RRB vom 6. 7. 2004 (wirksam seit 11. 7. 2004).
-§ 6b: Siehe Fussnote 11.
-Abschn. IV beigefügt durch RRB vom 30. 11. 1993 (wirksam seit 1. 1. 1994).
-14)
-§ 7 beigefügt durch RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-15)
 Abschn. V mit § 8 eingefügt durch RRB vom 5. 8. 2003 (wirksam seit 10. 8.
 2003).
-12)
-13)
 
-4
+5
+1. 1. 2006 72
