@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.110"
 title: "Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2001-11-25"
-source: "https://www.lexfind.ch/tolv/180661/de"
+version: "2005-12-04"
+source: "https://www.lexfind.ch/tolv/180662/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32082"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Für Pikettdienstleistende können weitere Auflagen festgelegt werden.
 SG 510.100.
 
 1
-1. 1. 2002 60
+1. 1. 2006 72
 
 510.110
 
@@ -122,7 +122,7 @@ Publikation
 § 13. Kann die berechtigte Person nicht erreicht werden, wird die Abholungsaufforderung mit Androhung der Verwertungsfolge im Kantonsblatt publiziert.
 
 3
-1. 1. 2002 60
+1. 1. 2006 72
 
 510.110
 
@@ -214,11 +214,12 @@ bis 500.–, je nach Aufwand;
 3)
 
 § 18: Titel, Einleitungssatz, Abs. 1 Ziff. 7 und Abs. 3 in der Fassung des RRB
-vom 3. 8. 1999 (wirksam seit 8. 8. 1999); Abs. 1 Ziff. 8 eingefügt durch RRB vom
-20. 11. 2001 (wirksam seit 25. 11. 2001).
+vom 3. 8. 1999 (wirksam seit 8. 8. 1999); Abs. 1 Ziff. 8 (eingefügt durch RRB
+vom 20. 11. 2001) in der Fassung des RRB vom 22. 11. 2005 (wirksam seit 4. 12.
+2005).
 
 5
-1. 1. 2002 60
+1. 1. 2006 72
 
 510.110
 
@@ -255,24 +256,25 @@ Charakter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100%
 separatem
 Entscheid
 8. – Zustellung von Betreibungsurkunden (gem. Art. 64 Abs. 2
-SchKG): Fr. 30.–;
-– polizeiliche Vorführung von Schuldnern im Pfändungs- und
-Konkursverfahren (gem. Art. 91 Abs. 2 und 229 Abs. 1 SchKG):
-Fr. 60.–.
+SchKG): CHF 40.–;
+– polizeiliche Vorführungen von Schuldnerinnen und Schuldnern
+im Pfändungs- und Konkursverfahren (gemäss Art. 91 Abs. 2
+und 229 Abs. 1 SchKG): CHF 75.– pro Vorführung.
 2
 Für verkehrspolizeiliche Leistungen gelten die in der Strassenverkehrsordnung aufgeführten Gebühren.
-3
-Der Regierungsrat kann bei der Festsetzung der Kosten für die allgemeinen staatlichen Dienstleistungen ausnahmsweise von den Ansätzen
-gemäss Abs. 1 Ziff. 7 lit. a und lit. b hiervor abweichen und über Gesuche um Ermässigung oder Erlass entscheiden. Dieser Entscheid steht
-der Departementsvorsteherin oder dem Departementsvorsteher zu,
-sofern ausserhalb des Polizei- und Militärdepartements keine oder nur
-geringe Kosten anfallen.
 
 6
 
 Polizeiverordnung
 
 510.110
+
+3
+
+Der Regierungsrat kann bei der Festsetzung der Kosten für die allgemeinen staatlichen Dienstleistungen ausnahmsweise von den Ansätzen
+gemäss Abs. 1 Ziff. 7 lit. a und lit. b hiervor abweichen und über Gesuche um Ermässigung oder Erlass entscheiden. Dieser Entscheid steht
+der Departementsvorsteherin oder dem Departementsvorsteher zu,
+sofern ausserhalb des Sicherheitsdepartements3a) keine oder nur geringe Kosten anfallen.
 
 v. schlussbestimmungen
 Aufhebung bisherigen Rechts
@@ -288,9 +290,12 @@ Wirksamkeit
 § 20. Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 1997
 wirksam.4)
 
-4)
+3a)
 
+§ 18 Ziff. 8 Abs. 3: Umbenennung «Polizei- und Militärdepartement des Kantons Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch
+RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
+4)
 § 20: § 9 infolge staatsrechtlicher Beschwerde gleichzeitig mit § 33 des Polizeigesetzes auf den 1. 7. 1999 wirksam erklärt.
 
 7
-1. 1. 2002 60
+1. 1. 2006 72
