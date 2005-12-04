@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "271.52"
 title: "Verordnung über das Strahlen"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/74944/de"
+version: "2005-12-05"
+source: "https://www.lexfind.ch/tolv/74950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14890"
 format: "pdf"
 ---
@@ -26,76 +26,74 @@ Art. 1*
 
 Schutzvorschriften5
 
-1
-
 Die politische Gemeinde erlässt zum Schutz der Landschaft und zur Sicherung
 von Naturkörpern durch Reglement einschränkende Vorschriften über das Wegnehmen und den Abbau von Mineralien und Kristallen (Strahlen) auf ihrem Gebiet.
-2
+1
 
 Sie kann das Wegnehmen und den Abbau von Mineralien und Kristallen an bestimmten Orten ganz verbieten.
+2
+
 Art. 2*
 
 Bewilligung
 a) Pflicht
 
-1
-
 Bestehen keine weitergehenden Gemeindevorschriften, so bedürfen das Wegnehmen und der Abbau von Mineralien und Kristallen einer Bewilligung der politischen Gemeinde.
-Art. 3
-
-b) Erfordernisse
-
 1
 
-Die Bewilligung ist auf das Wegnehmen oder den Abbau geringer Mengen zu beschränken oder ganz zu verweigern, soweit der Naturschutz 6 es erfordert.
 1
 2
 3
 4
 5
-6
 
 sGS 731.1.
 sGS 911.1.
 sGS 731.1.
 nGS 8, 189; nGS 21–12. In Vollzug ab 1. August 1972.
 Vgl. V betreffend den Schutz von Naturkörpern und Altertümern, sGS 271.51.
-Vgl. BG über Natur- und Heimatschutz, SR 45.
 
 nGS 36–37
 
 271.52
-2
+Art. 3
+
+b) Erfordernisse
+
+Die Bewilligung ist auf das Wegnehmen oder den Abbau geringer Mengen zu beschränken oder ganz zu verweigern, soweit der Naturschutz 6 es erfordert.
+1
 
 Die Bewilligung darf überdies nur erteilt werden, wenn der Bewerber Gewähr
 bietet, beim Wegnehmen und beim Abbau die notwendigen Sicherheitsvorkehren
 zu beachten, damit Menschen, Tiere und Pflanzen nicht gefährdet werden.
+2
+
 Art. 4
 
 c) Werkzeuge
 
-1
-
 Das Wegnehmen und der Abbau von Mineralien und Kristallen dürfen nur mit
 leichten Werkzeugen (Hammer, Handmeissel, Strahlstock usw.) erfolgen.
-2
+1
 
 Für die Verwendung von Bohr- und Abbaumaschinen sowie von Sprengstoff bedarf es einer besonderen Bewilligung.
+2
+
 Art. 5
 
 d) Entzug
 
+Bewilligungen können entzogen werden, wenn die Voraussetzungen zur Erteilung nicht oder nicht mehr bestehen oder wenn die Vorschriften über das Wegnehmen und den Abbau von Mineralien und Kristallen missachtet worden sind.
 1
 
-Bewilligungen können entzogen werden, wenn die Voraussetzungen zur Erteilung nicht oder nicht mehr bestehen oder wenn die Vorschriften über das Wegnehmen und den Abbau von Mineralien und Kristallen missachtet worden sind.
 Art. 6
 
 Strafen
 
-1
-
 Widerhandlungen gegen die Bestimmungen dieser Verordnung oder der gestützt
 darauf erlassenen Gemeindereglemente werden gemäss Art. 72 des Einführungsgesetzes zum Strafgesetzbuch 7 bestraft.
+1
+
 2
 
 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
@@ -104,14 +102,26 @@ Art. 7*
 
 Einziehung
 
-1
-
 Widerrechtlich weggenommene oder abgebaute Mineralien und Kristalle sind
 durch die zuständige Gemeindebehörde einzuziehen.
-2
+1
 
 Sie bestimmt, was mit den eingezogenen Mineralien und Kristallen zu geschehen
 hat.8
+2
+
+6
+7
+8
+
+2
+
+Vgl. BG über Natur- und Heimatschutz, SR 45.
+Aufgehoben; siehe nunmehr UeStG, sGS 921.1.
+Vgl. jedoch Art. 1 und 2 der V betreffend den Schutz von Naturkörpern und Altertümern,
+sGS 271.51.
+
+271.52
 Art. 8
 
 9
@@ -122,18 +132,13 @@ Vollzugsbeginn
 
 1
 
-7
-8
-9
-
-2
-
 Diese Verordnung wird ab 1. August 1972 angewendet.
 
-Aufgehoben; siehe nunmehr UeStG, sGS 921.1.
-Vgl. jedoch Art. 1 und 2 der V betreffend den Schutz von Naturkörpern und Altertümern,
-sGS 271.51.
+9
+
 Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+3
 
 271.52
 
@@ -187,6 +192,8 @@ Erlassdatum
 05.12.2000
 05.12.2000
 
+4
+
 Vollzugsbeginn
 01.08.1972
 keine Angabe
@@ -198,5 +205,3 @@ Erlass
 Art. 1
 Art. 2
 Art. 7
-
-3
