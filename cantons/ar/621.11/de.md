@@ -3,207 +3,214 @@ jurisdiction: "AR"
 number: "621.11"
 title: "Steuergesetz"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/187003/de"
+version: "2005-12-06"
+source: "https://www.lexfind.ch/tolv/187006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2059"
 format: "pdf"
 ---
 
-915
+927
 
-Auserrhodische Gesetzessammlung
+Ausserrhodische Gesetzessammlung
 
-621.11
+621.12
 
-Steuergesetz
-Änderung vom 20. Juni 2005
-Der Kantonsrat des Kantons Appenzell A.Rh.
-beschliesst:
+Vorläufige Verordnung
+zur Änderung des Steuergesetzes
+vom 6. Dezember 2005
 
-I.
-Das Steuergesetz vom 21. Mai 2000 wird wie folgt geändert:
+Der Regierungsrat von Appenzell Ausserrhoden,
+gestützt auf Art. 87 Abs. 4 der Kantonsverfassung1),
+verordnet:
+Art. 1
+Das Steuergesetz2) wird wie folgt geändert:
 
-Art. 4
-(Abs. 1 – 3 unverändert)
-Abs. 4, aufgehoben.
+Art. 38
 
-Art. 22
-1
-Stille Reserven einer Personenunternehmung (Einzelunternehmen, Personengesellschaft) werden bei Umstrukturierungen, insbesondere im Fall der
-Fusion, Spaltung oder Umwandlung, nicht besteuert, soweit die Steuerpflicht
-in der Schweiz fortbesteht und die bisher für die Einkommenssteuer massgeblichen Werte übernommen werden:
-a) bei der Übertragung von Vermögenswerten auf eine andere Personenunternehmung;
-b) bei der Übertragung eines Betriebs oder eines Teilbetriebs auf eine juristische Person;
-c) beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich
-von Umstrukturierungen im Sinne von Art. 72 Abs. 1 oder von fusionsähnlichen Zusammenschlüssen.
-2
-Bei einer Umstrukturierung nach Abs. 1 lit. b werden die übertragenen stillen Reserven im Verfahren nach Art. 193 ff. nachträglich besteuert, soweit
-während der der Umstrukturierung nachfolgenden fünf Jahre Beteiligungs-
+IV. Sozialabzüge
 
 1
+Vom Reineinkommen werden für die Steuerberechnung abgezogen:
+a) als Kinderabzug:
+für jedes minderjährige Kind unter der elterlichen Sorge oder Obhut der
+steuerpflichtigen Person Fr. 4000.–;
+für jedes Kind unter der elterlichen Sorge oder Obhut der steuerpflichtigen
+Person oder für volljährige Kinder, die in der beruflichen oder schulischen
+Ausbildung stehen Fr. 5500.–;
+für jedes Kind unter der elterlichen Sorge oder Obhut der steuerpflichtigen
+Person oder für volljährige Kinder, die in der beruflichen oder schulischen
+Ausbildung stehen und sich dafür zwingend ständig am auswärtigen Ausbildungsort aufhalten müssen Fr. 10 000.–;
+sofern die steuerpflichtige Person den Unterhalt zur Hauptsache bestreitet
+und für das Kind keine Unterhaltsbeiträge nach Art. 35 lit. c abgezogen werden. Der Betrag wird um erhaltene Stipendien bis minimal Fr. 4000.– gekürzt.
 
-621.11
-
-Steuergesetz
-
-915
-
-oder Mitgliedschaftsrechte zu einem über dem übertragenen steuerlichen Eigenkapital liegenden Preis veräussert werden; die juristische Person kann in
-diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend
-machen.
-Art. 26
-(lit. a–e unverändert)
-f) Unterhaltsbeiträge, die eine steuerpflichtige Person bei Scheidung, gerichtlicher oder tatsächlicher Trennung für sich erhält, sowie Unterhaltsbeiträge,
-die ein Elternteil für die unter seiner elterlichen Sorge oder Obhut stehenden
-Kinder erhält.
-Art. 30
-(Abs. 1 und 2 unverändert)
-Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von
-Bestechungsgeldern im Sinn des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
-3
-
-Art. 36
-
-6. Weitere Abzüge
-
-Von den Einkünften werden ferner abgezogen:
-a) die Krankheits- und Unfallkosten der steuerpflichtigen Person und der von
-ihr unterhaltenen Personen, soweit die steuerpflichtige Person die Kosten
-selber trägt und diese 5 Prozent der um die Aufwendungen gemäss Art.
-28–35 verminderten steuerbaren Einkünfte übersteigen;
-abis) die behinderungsbedingten Kosten der steuerpflichtigen Person und der
-von ihr unterhaltenen Personen mit Behinderungen im Sinne des Bundesgesetzes über die Beseitigung von Benachteiligungen von Menschen
-mit Behinderungen, soweit die steuerpflichtige Person die Kosten selber
-trägt;
-(lit. b unverändert)
-Art. 64
-(Abs. 1 – 3 unverändert)
-Für die durch Fusion, Vereinigung, Umwandlung oder Übernahme aufgelöste
-juristische Person treten die Rechtsnachfolger in deren Rechte und Pflichten
-ein.
-4
+lit. b, aufgehoben
+Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgelegt.
 
 2
 
-915
-
-Steuergesetz
-
-621.11
-
-Art. 70
-Zum geschäftsmässig begründeten Aufwand gehören auch:
-(lit. a – e unverändert)
-1
-
-2
-Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von
-Bestechungsgeldern im Sinn des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
-
-Art. 72
-Stille Reserven einer juristischen Person werden bei Umstrukturierungen,
-insbesondere im Fall der Fusion, Spaltung oder Umwandlung, nicht besteuert, soweit die Steuerpflicht in der Schweiz fortbesteht und die bisher für die
-Gewinnsteuer massgeblichen Werte übernommen werden:
-a) bei der Umwandlung in eine Personenunternehmung oder in eine andere
-juristische Person;
-b) bei der Auf- oder Abspaltung einer juristischen Person, sofern ein oder
-mehrere Betriebe oder Teilbetriebe übertragen werden und soweit die nach
-der Spaltung bestehenden juristischen Personen einen Betrieb oder Teilbetrieb weiterführen;
-c) beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich
-von Umstrukturierungen oder von fusionsähnlichen Zusammenschlüssen;
-d) bei der Übertragung von Betrieben oder Teilbetrieben sowie von Gegenständen des betrieblichen Anlagevermögens auf eine inländische Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder Genossenschaft, an der die übertragende Kapitalgesellschaft oder Genossenschaft zu mindestens 20 Prozent am Grund- oder Stammkapital beteiligt ist.
-1
-
-Bei einer Übertragung auf eine Tochtergesellschaft nach Abs. 1 lit. d werden
-die übertragenen stillen Reserven im Verfahren nach Art. 193 ff. nachträglich
-besteuert, soweit während den der Umstrukturierung nachfolgenden fünf
-Jahren die übertragenen Vermögenswerte oder Beteiligungs- oder Mitgliedschaftsrechte an der Tochtergesellschaft veräussert werden; die Tochtergesellschaft kann in diesem Fall entsprechende, als Gewinn versteuerte stille
-Reserven geltend machen.
-3
-Zwischen inländischen Kapitalgesellschaften und Genossenschaften, welche nach dem Gesamtbild der tatsächlichen Verhältnisse durch Stimmenmehrheit oder auf andere Weise unter einheitlicher Leitung einer Kapitalgesellschaft oder Genossenschaft zusammengefasst sind, können direkt oder
-indirekt gehaltene Beteiligungen von mindestens 20 Prozent am Grund- oder
-2
-
-3
-
-621.11
-
-Steuergesetz
-
-915
-
-Stammkapital einer anderen Kapitalgesellschaft oder Genossenschaft, Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Gewinnsteuer massgeblichen Werten übertragen
-werden. Vorbehalten bleiben:
-a) die Übertragung auf eine Tochtergesellschaft nach Abs. 1 lit. d;
-b) die Übertragung von Gegenständen des betrieblichen Anlagevermögens
-auf eine Gesellschaft, die nach Art. 80 und 81 besteuert wird.
-Werden im Fall einer Übertragung nach Abs. 3 während der nachfolgenden
-fünf Jahre die übertragenen Vermögenswerte veräussert oder wird während
-dieser Zeit die einheitliche Leitung aufgegeben, so werden die übertragenen
-stillen Reserven im Verfahren nach Art. 193 ff. nachträglich besteuert. Die begünstigte juristische Person kann in diesem Fall entsprechende, als Gewinn
-versteuerte stille Reserven geltend machen. Die im Zeitpunkt der Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für die Nachsteuer solidarisch.
-4
-
-Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft oder einer Genossenschaft, deren Beteiligungsrechte der übernehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust
-auf der Beteiligung, kann dieser steuerlich nicht abgezogen werden; ein allfälliger Buchgewinn auf der Beteiligung wird besteuert.
-
-5
-
-Art. 74
-(Abs. 1 – 3 unverändert)
-Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue Beteiligung übertragen werden, sofern die veräusserte Beteiligung mindestens
-20 Prozent des Grund- oder Stammkapitals der anderen Gesellschaft ausmacht und als solche während mindestens eines Jahres im Besitz der Kapitalgesellschaft oder Genossenschaft war.
-4
-
-Art. 82
-
-Besondere Bestimmungen für Holding- und
-Verwaltungsgesellschaften
-
-Werden Aktiven, die zu Buchwerten in eine nach Art. 80 oder 81 besteuerte
-Kapitalgesellschaft oder Genossenschaft gelangt sind, innert zehn Jahren
-veräussert oder aufgewertet, wird eine Jahressteuer zum ordentlichen Tarif erhoben. Es werden keine Abzüge gewährt. Vorbehalten bleiben die besonderen Bestimmungen bezüglich Liegenschaften und Beteiligungen.
-
-1
-
-4
-
-915
-
-Steuergesetz
-
-621.11
-
-2
-Eine Sitzverlegung ins Ausland oder in einen anderen Kanton gilt als Veräusserung beziehungsweise als Aufwertung.
-
-Art. 105
-Bei Erhalt der Niederlassungsbewilligung oder bei Heirat mit einer Person,
-die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt,
-unterliegen bisher der Quellensteuer unterworfene ausländische Arbeitnehmerinnen und Arbeitnehmer ab Beginn des folgenden Monats der ordentlichen Veranlagung.
-1
-
-Bei rechtlicher oder tatsächlicher Trennung einer Ehe oder Scheidung von
-einer Person, welche das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen ausländische Arbeitnehmerinnen und Arbeitnehmer, welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, ab Beginn des folgenden Monats dem Steuerabzug an der Quelle.
-
-2
-
-Art. 220
-Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 SchKG. Der
-Arrest wird durch das zuständige Betreibungsamt vollzogen.
-1
-
-Die Einsprache gegen den Arrestbefehl nach Art. 278 SchKG ist nicht zulässig.
-
-2
-
-II.
-Diese Änderung untersteht dem fakultativen Referendum.1)
-Der Regierungsrat bestimmt das Inkrafttreten.2)
-
-Die Referendumsfrist ist am 23. August 2005 unbenützt abgelaufen (RRB vom 30. August 2005).
-2)
-1. September 2005 (RRB vom 30. August 2005)
 1)
+2)
 
-5
+bGS 111.1
+bGS 621.11
+
+1
+
+621.12
+
+Vorläufige Verordnung Steuergesetz
+
+927
+
+Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, werden
+die Sozialabzüge anteilmässig gewährt; für die Satzbestimmung werden sie
+voll angerechnet.
+
+3
+
+Art. 39
+
+V. Steuerberechnung
+1. Steuertarife
+
+1
+Die Einkommenssteuer beträgt (Grundtarif):
+a) Für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten (Verheiratetentarif):
+
+Franken
+0,0 Prozent für die ersten
+15 000
+0,5 Prozent für die weiteren
+2 500
+1,2 Prozent für die weiteren
+2 500
+1,4 Prozent für die weiteren
+4 500
+1,7 Prozent für die weiteren
+8 500
+2,0 Prozent für die weiteren
+12 000
+2,3 Prozent für die weiteren
+25 000
+2,6 Prozent für die weiteren
+35 000
+2,7 Prozent für die weiteren
+65 000
+2,9 Prozent für die weiteren
+230 000
+über 400 000: 2,6 Prozent des steuerbaren Einkommens
+b) für die übrigen steuerpflichtigen Personen (Alleinstehendentarif):
+Franken
+0,0 Prozent für die ersten
+7 500
+0,8 Prozent für die weiteren
+2 500
+1,4 Prozent für die weiteren
+2 500
+1,7 Prozent für die weiteren
+5 000
+2,0 Prozent für die weiteren
+7 500
+2,2 Prozent für die weiteren
+10 000
+2,4 Prozent für die weiteren
+20 000
+2,6 Prozent für die weiteren
+30 000
+2,7 Prozent für die weiteren
+20 000
+2,8 Prozent für die weiteren
+15 000
+2,9 Prozent für die weiteren
+130 000
+über 250 000: 2,6 Prozent des steuerbaren Einkommens
+2
+
+927
+
+Vorläufige Verordnung Steuergesetz
+
+621.12
+
+2
+Restbeträge von weniger als Fr. 100.– fallen bei der Festsetzung des steuerbaren Einkommens ausser Betracht.
+
+Der Tarif wird nach den Verhältnissen am Ende der Steuerperiode oder der
+Steuerpflicht festgelegt.
+
+3
+
+Art. 41
+
+3. Kapitalleistungen aus Vorsorge
+
+Kapitalleistungen gemäss Art. 25 sowie Zahlungen bei Tod und für bleibende körperliche oder gesundheitliche Nachteile werden gesondert zu dem
+Steuersatz berechnet, der sich ergäbe, wenn anstelle der einmaligen Leistung
+eine entsprechende jährliche Leistung ausgerichtet würde. Der Satz der einfachen Steuer berechnet sich wie folgt:
+1
+
+a) für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten (Verheiratetentarif):
+0,8000 Prozent für die ersten
+1,5000 Prozent für die weiteren
+1,6500 Prozent für die weiteren
+1,8000 Prozent für die weiteren
+1,9500 Prozent für die weiteren
+2,0250 Prozent für die weiteren
+2,1000 Prozent für die weiteren
+2,1750 Prozent für die weiteren
+über Fr. 250 000.–: 1,95 Prozent
+
+Franken
+22 500
+2 500
+10 000
+20 000
+30 000
+20 000
+15 000
+130 000
+
+b) für die übrigen steuerpflichtigen Personen (Alleinstehendentarif):
+1,0667 Prozent für die ersten
+2,0000 Prozent für die weiteren
+2,2000 Prozent für die weiteren
+2,4000 Prozent für die weiteren
+2,6000 Prozent für die weiteren
+2,7000 Prozent für die weiteren
+2,8000 Prozent für die weiteren
+2,9000 Prozent für die weiteren
+über Fr. 250 000.–: 2,6 Prozent
+
+Franken
+22 500
+2 500
+10 000
+20 000
+30 000
+20 000
+15 000
+130 000
+3
+
+621.12
+
+Vorläufige Verordnung Steuergesetz
+
+927
+
+2
+
+Die Sozialabzüge werden nicht gewährt.
+
+3
+
+Der Steueranspruch entsteht zum Zeitpunkt des Zuflusses der Leistung.
+
+Art. 2
+Diese Verordnung wird auf alle noch nicht rechtskräftigen Veranlagungen ab
+der Steuerperiode 2001 angewendet.
+
+Art. 3
+Diese Verordnung tritt am 6. Dezember 2005 in Kraft.
+
+4
