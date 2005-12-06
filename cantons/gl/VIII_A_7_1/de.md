@@ -3,414 +3,450 @@ jurisdiction: "GL"
 number: "VIII A/7/1"
 title: "Verordnung über das Bestattungswesen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/33585/de"
+version: "2005-12-07"
+source: "https://www.lexfind.ch/tolv/33593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6841"
 format: "pdf"
 ---
 
-Kanton Glarus
-2004
-
 VIII A/7/1
-
 Verordnung über das Bestattungswesen
-(Erlassen vom Landrat am 16. Dezember 1963)
+Vom 16. Dezember 1963 (Stand 7. Dezember 2005)
 
-Der Landrat erlässt, gestützt auf Artikel 32 des Gesetzes vom
-5. Mai 1963 über das Gesundheitswesen, folgende Verordnung:
+Der Landrat,
+gestützt auf Artikel 32 des Gesetzes vom 5. Mai 1963 1) über das Gesundheitswesen2),
+erlässt folgende Verordnung:
 
-I. Bereitstellung von Friedhöfen
-Art. 1*
+1. Bereitstellung von Friedhöfen
+Art. 1 *
+
 Grundsatz
 
-Die Bestattung sämtlicher im Zeitpunkt des Ablebens im Kanton wohnhafter Personen sowie der auf Kantonsgebiet aufgefundenen Leichen wird durch die Gemeinderäte bzw. die
-Friedhofkommissionen angeordnet.
+1
+
+Die Bestattung sämtlicher im Zeitpunkt des Ablebens im Kanton wohnhafter Personen sowie der auf Kantonsgebiet aufgefundenen Leichen wird
+durch die Gemeinderäte bzw. die Friedhofkommissionen angeordnet.
 Art. 2
 
 Umfang
 
-Jede Ortsgemeinde oder einige Ortsgemeinden zusammen
-stellen für die Erdbestattung oder für die Beisetzung von Urnen
-einen Friedhof zur Verfügung.
+1
+
+Jede Ortsgemeinde oder einige Ortsgemeinden zusammen stellen für die
+Erdbestattung oder für die Beisetzung von Urnen einen Friedhof zur Verfügung.
 Art. 3
 
 Ruhepflicht
 
-An der nämlichen Stelle eines Friedhofs darf im Zeitraum von
-20 Jahren nicht mehr als einmal beerdigt werden. Dagegen ist
-die Urnenbeisetzung in ein bestehendes Grab gestattet, wodurch die gesetzlich festgelegte Ruhezeit nicht beeinflusst
-wird.
+1
+
+An der nämlichen Stelle eines Friedhofs darf im Zeitraum von 20 Jahren
+nicht mehr als einmal beerdigt werden. Dagegen ist die Urnenbeisetzung in
+ein bestehendes Grab gestattet, wodurch die gesetzlich festgelegte Ruhezeit nicht beeinflusst wird.
 Art. 4
 
 Friedhofeinteilung
 
+1
+
 Der Friedhof ist eingeteilt in:
-a. Reihengräber für Erdbestattung;
-b. Urnenreihengräber.
+a.
+Reihengräber für Erdbestattung;
+b.
+Urnenreihengräber.
 Art. 5 *
 
-Grösse der
-Gräber
+Grösse der Gräber
 
-Die Gräber sind in folgenden Ausmassen zu erstellen:
-Länge
-Breite
-– für Kinder bis zum erfüllten
-11. Altersjahr
-1,2 m 0,6 m
-– für Personen vom
-12. Altersjahr an
-1,8 m 0,8 m
-– für Urnengräber maximal
-1,2 m 1,2 m
+1
 
-Tiefe
+Die Gräber sind in folgenden Ausmassen zu erstellen (Länge x Breite x Tiefe):
+a.
+für Kinder bis zum erfüllten 11. Lebensjahr: 1,2 x 0,6 x 1 m;
+b.
+für Personen vom 12. Lebensjahr an: 1,8 x 0,8 x 1,2 m;
+c.
+für Urnengräber maximal: 1,2 x 1,2 x 0,8 m.
 
-1,0 m
-1,2 m
-0,8 m
+1)
+2)
 
-Art. 6
-Pietät
+nun vom 6. Mai 2007, Art. 58ff.
+GS VIII A/1/1
 
-Die noch vorhandenen Gebeine früher beerdigter Leichen müssen wieder in die Erde resp. in neue Gräber gelegt werden. Die
-Anlage von sog. Beinhäusern ist untersagt.
-1. 7. 2004 – 29
+N 28 1829
 
 1
 
 VIII A/7/1
+Art. 6
 
-Bestattungswesen – V
+Pietät
 
+1
+
+Die noch vorhandenen Gebeine früher beerdigter Leichen müssen wieder
+in die Erde resp. in neue Gräber gelegt werden. Die Anlage von sogenannten
+Beinhäusern ist untersagt.
 Art. 7
-Meldepflicht
-Prüfung
-Eignung
 
-Wenn die Gemeinden Friedhöfe anlegen oder erweitern müssen, sind die Gemeinderäte verpflichtet, dies im Amtsblatt
-öffentlich bekanntzumachen. Der Sanitätsdirektion ist ein
-genauer Plan über die beabsichtigte Neuanlage oder Erweiterung einzureichen. Diese prüft die projektierte Anlage nach
-Grösse, sanitarischen Anforderungen und nach den Bestimmungen des Gewässerschutzes. Bis dieser Plan endgültig genehmigt ist, haben alle bezüglichen Arbeiten zu unterbleiben.
-Art. 8 **
-......
+Meldepflicht, Prüfung, Eignung
 
-II. Die Friedhofverwaltung
-Art. 9
+1
+
+Wenn die Gemeinden Friedhöfe anlegen oder erweitern müssen, sind die
+Gemeinderäte verpflichtet, dies im Amtsblatt öffentlich bekanntzumachen.
+Dem Departement Finanzen und Gesundheit (Departement) ist ein genauer
+Plan über die beabsichtigte Neuanlage oder Erweiterung einzureichen. Es
+prüft die projektierte Anlage nach Grösse, sanitarischen Anforderungen und
+nach den Bestimmungen des Gewässerschutzes. Bis dieser Plan endgültig
+genehmigt ist, haben alle bezüglichen Arbeiten zu unterbleiben.
+Art. 8 *
+
+……
+
+2. Die Friedhofverwaltung
+Art. 9 *
+
 Aufsicht
 
-Die Aufsicht über die Friedhöfe obliegt den Gemeinderäten
-bzw. den Friedhofkommissionen. Die von den Gemeinden
-erlassenen Friedhofverordnungen sind der Sanitätsdirektion zur
-Genehmigung zu unterbreiten.
+1
+
+Die Aufsicht über die Friedhöfe obliegt den Gemeinderäten bzw. den Fried hofkommissionen.
 Art. 10
 
 Organisation
 
-Jede Gemeinde wählt einen Friedhofverwalter und einen Stellvertreter. Wo mehrere Gemeinden einen gemeinsamen Friedhof
-haben, kann die Verwaltung auch einem einzigen Verwalter und
-Stellvertreter übertragen werden. Dem Friedhofverwalter
-obliegt die Anordnung und Ueberwachung der Bestattungen.
+1
+
+Jede Gemeinde wählt einen Friedhofverwalter und einen Stellvertreter. Wo
+mehrere Gemeinden einen gemeinsamen Friedhof haben, kann die Verwaltung auch einem einzigen Verwalter und Stellvertreter übertragen werden.
+Dem Friedhofverwalter obliegt die Anordnung und Überwachung der Bestattungen.
 Art. 11
 
 Bewilligung
 
-Für Erdbegräbnisse oder Feuerbestattungen ist die ausdrückliche Bewilligung des Zivilstandsamtes des Sterbe- bzw. des
-Beerdigungsortes erforderlich, das die notwendigen Anordnungen zu treffen hat.
+1
+
+Für Erdbegräbnisse oder Feuerbestattungen ist die ausdrückliche Bewilligung des Zivilstandsamtes des Sterbe- bzw. des Beerdigungsortes erforderlich, das die notwendigen Anordnungen zu treffen hat.
 Art. 12
+1
 
 Bestattung
 
-Für die Erdbegräbnisse sowie für die Beisetzung der Urnen
-haben die Gemeinden das erforderliche Personal zu stellen.
-Den Auftrag zur Erstellung der Gräber gibt der Friedhofverwalter. Er ist auch dafür verantwortlich, dass diese rechtzeitig und
-in den vorgeschriebenen Ausmassen erstellt werden.
-**Art. 8 aufgehoben B LR vom 2. Dezember 1987 per 1. Januar 1988
+Für die Erdbegräbnisse sowie für die Beisetzung der Urnen haben die Gemeinden das erforderliche Personal zu stellen. Den Auftrag zur Erstellung
+der Gräber gibt der Friedhofverwalter. Er ist auch dafür verantwortlich, dass
+diese rechtzeitig und in den vorgeschriebenen Ausmassen erstellt werden.
 
 2
 
-Bestattungswesen – V
-
 VIII A/7/1
-
 Art. 13
-Ueberführung
-der Leiche
 
-Der Friedhofverwalter entscheidet darüber, ob die Leichen im
-Leichenwagen auf den Friedhof zu fahren oder ob sie bei nur
-kurzen Wegstrecken dorthin zu tragen sind. Wird eine Leiche
-getragen, so sind an Trägern aufzubieten: Bei Kindern bis zu
-einem Jahr ein bis zwei Träger, bei Kindern von zwei bis dreizehn Jahren zwei, bei älteren Kindern und Erwachsenen vier
-oder nötigenfalls auch mehr Träger. Wird die Leiche gefahren,
-avisiert der Friedhofverwalter das nötige Bestattungspersonal.
+Überführung der Leiche
+
+1
+
+Der Friedhofverwalter entscheidet darüber, ob die Leichen im Leichenwagen auf den Friedhof zu fahren oder ob sie bei nur kurzen Wegstrecken
+dorthin zu tragen sind. Wird eine Leiche getragen, so sind an Trägern aufzu bieten: Bei Kindern bis zu einem Jahr ein bis zwei Träger, bei Kindern von
+zwei bis dreizehn Jahren zwei, bei älteren Kindern und Erwachsenen vier
+oder nötigenfalls auch mehr Träger. Wird die Leiche gefahren, avisiert der
+Friedhofverwalter das nötige Bestattungspersonal.
 Art. 14 *
 
-Kennzeichnung 1 Nach der Bestattung wird das Grab mit einer Nummer beder Gräber
+Kennzeichnung der Gräber
 
-zeichnet.
-2 Ueber sämtliche Gräber wird vom Friedhofverwalter ein Verzeichnis geführt, das Name und Alter der Verstorbenen, die
-Daten der Bestattung und die Grabnummern enthält.
+1
+
+Nach der Bestattung wird das Grab mit einer Nummer bezeichnet.
+Über sämtliche Gräber wird vom Friedhofverwalter ein Verzeichnis geführt,
+das Name und Alter der Verstorbenen, die Daten der Bestattung und die
+Grabnummern enthält.
+2
+
 Art. 15 *
 
 Kostentragung
 
-1 Die Kosten für das Bestattungswesen fallen in erster Linie
-zulasten der Gemeinden. Es sind dies:
-a. die Besoldung des Friedhofverwalters;
-b. die Anlage und der allgemeine Unterhalt des Friedhofes;
-c. die Anschaffung der erforderlichen Geräte und Werkzeuge;
-d. die Leichenschau;
-e. die Lieferung des Sarges und die Einsargung der Leiche;
-f. die Verbringung der Leiche auf den Friedhof;
-g. das Oeffnen und Zudecken des Grabes;
-h. die Grabnummern, die Bezeichnung des Grabes und dessen
-Unterhalt während zehn Jahren.
-2 Die Gemeinden verrechnen der Nachlassenschaft des/der
-Verstorbenen die Kosten weiter. Einzelheiten werden in der
-Friedhofverordnung geregelt.
+1
 
-III. Leichenschau
+Die Kosten für das Bestattungswesen fallen in erster Linie zulasten der Gemeinden. Es sind dies:
+a.
+die Besoldung des Friedhofverwalters;
+b.
+die Anlage und der allgemeine Unterhalt des Friedhofes;
+c.
+die Anschaffung der erforderlichen Geräte und Werkzeuge;
+d.
+die Leichenschau;
+e.
+die Lieferung des Sarges und die Einsargung der Leiche;
+f.
+die Verbringung der Leiche auf den Friedhof;
+g.
+das Öffnen und Zudecken des Grabes;
+h.
+die Grabnummern, die Bezeichnung des Grabes und dessen Unterhalt
+während zehn Jahren.
+2
+Die Gemeinden verrechnen der Nachlassenschaft des / der Verstorbenen
+die Kosten weiter. Einzelheiten werden in der Friedhofverordnung geregelt.
+
+3. Leichenschau
 Art. 16
-Einholung der
-Bewilligung
 
-Innerhalb von 48 Stunden nach dem Eintritt des Todes muss
-jeder Sterbefall beim Zivilstandsamt des Sterbeortes durch
-Aushändigung einer ärztlichen Todesbescheinigung angezeigt
-und um die Bewilligung zum Erdbegräbnis oder zur Feuerbestattung nachgesucht werden.
-Art. 17 *
+Einholung der Bewilligung
 
-Angabe der
-Todesursache
+1
 
-Für Totgeborene ist eine Arztbescheinigung beizubringen. Für
-Feuerbestattungen ist zusätzlich eine ärztliche Bescheinigung
-1. 7. 2004 – 29
+Innerhalb von 48 Stunden nach dem Eintritt des Todes muss jeder Sterbefall beim Zivilstandsamt des Sterbeortes durch Aushändigung einer ärztlichen Todesbescheinigung angezeigt und um die Bewilligung zum Erdbegräbnis oder zur Feuerbestattung nachgesucht werden.
 
 3
 
 VIII A/7/1
+Art. 17 *
 
-Bestattungswesen – V
+Angabe der Todesursache
 
-des Bezirksarztes mit Angabe der Todesursache erforderlich,
-wenn der Tod die Folge eines Unfalles, einer Vergiftung, einer
-Selbstmordhandlung oder einer strafbaren Handlung ist, ferner
-in allen Fällen, in denen die Todesursache unklar ist.
+1
+
+Für Totgeborene ist eine Arztbescheinigung beizubringen. Für Feuerbestattungen ist zusätzlich eine ärztliche Bescheinigung des Bezirksarztes mit Angabe der Todesursache erforderlich, wenn der Tod die Folge eines Unfalles,
+einer Vergiftung, einer Selbstmordhandlung oder einer strafbaren Handlung
+ist, ferner in allen Fällen, in denen die Todesursache unklar ist.
 Art. 18
+
 Todesbescheinigungen
 
-Die Todesbescheinigung muss auf gedrucktem einheitlichem
-Formular ausgefertigt werden. Diese Formulare sind bei der
-Regierungskanzlei zu beziehen.
+1
+
+Die Todesbescheinigung muss auf gedrucktem einheitlichem Formular
+ausgefertigt werden. Diese Formulare sind beim Zivilstandsamt zu beziehen.
 Art. 19
 
-Aufbahrung bei
-Epidemien
+Aufbahrung bei Epidemien
 
-Wo die Aufbahrung einer Leiche für die Gesundheit von Personen sich nachteilig auswirken könnte, insbesondere wenn die
-Ausbreitung einer ansteckenden Krankheit zu befürchten wäre,
-ist der Arzt verpflichtet, hievon dem Polizeivorsteher sofort
-Kenntnis zu geben. Dieser hat im Einverständnis mit dem Arzt
-die Entfernung der Leiche und deren Unterbringung in ein passendes Lokal anzuordnen.
+1
 
-IV. Bestattung
+Wo die Aufbahrung einer Leiche für die Gesundheit von Personen sich
+nachteilig auswirken könnte, insbesondere wenn die Ausbreitung einer ansteckenden Krankheit zu befürchten wäre, ist der Arzt verpflichtet, hievon
+dem Polizeivorsteher sofort Kenntnis zu geben. Dieser hat im Einverständnis
+mit dem Arzt die Entfernung der Leiche und deren Unterbringung in ein passendes Lokal anzuordnen.
+
+4. Bestattung
 Art. 20
-Recht auf
-Bestattung
 
-Der Friedhof ist die Bestattungsstätte der verstorbenen Gemeindeeinwohner, einschliesslich der innerhalb des Gemeindebannes aufgefundenen Leichen, sofern diese nicht an ihrem
-Wohnort bestattet werden. Die Bestattung auswärts verstorbener Nichteinwohner kann gegen Entrichtung der Bestattungskosten und der Grabgebühr auf Gesuch hin durch den
-Gemeinderat bzw. die Friedhofkommission bewilligt werden.
+Recht auf Bestattung
+
+1
+
+Der Friedhof ist die Bestattungsstätte der verstorbenen Gemeindeeinwohner, einschliesslich der innerhalb des Gemeindebannes aufgefundenen Leichen, sofern diese nicht an ihrem Wohnort bestattet werden. Die Bestattung
+auswärts verstorbener Nichteinwohner kann gegen Entrichtung der Bestattungskosten und der Grabgebühr auf Gesuch hin durch den Gemeinderat
+bzw. die Friedhofkommission bewilligt werden.
 Art. 21
 
 Leichentransporte
 
-Der Transport einer Leiche aus einer Gemeinde in eine andere
-kann aus gesundheitspolizeilichen Gründen untersagt werden.
+1
+
+Der Transport einer Leiche aus einer Gemeinde in eine andere kann aus
+gesundheitspolizeilichen Gründen untersagt werden.
 Art. 22
 
-Zeitpunkt der
-Bestattung
+Zeitpunkt der Bestattung
 
-Vor Ablauf von zweimal 24 Stunden, vom Zeitpunkt des eingetretenen Todes an gerechnet, ist das Erdbegräbnis oder die
-Feuerbestattung untersagt, dagegen darf damit nicht länger als
-viermal 24 Stunden zugewartet werden.
+1
+
+Vor Ablauf von zweimal 24 Stunden, vom Zeitpunkt des eingetretenen Todes an gerechnet, ist das Erdbegräbnis oder die Feuerbestattung untersagt,
+dagegen darf damit nicht länger als viermal 24 Stunden zugewartet werden.
 Art. 23
+1
 
 Ausnahmen
 
-1 Ueber Ausnahmen entscheidet das Zivilstandsamt in Verbindung mit dem Präsidenten der betreffenden Ortsgemeinde.
-
+Über Ausnahmen entscheidet das Zivilstandsamt in Verbindung mit dem
+Präsidenten der betreffenden Ortsgemeinde.
 4
 
-Bestattungswesen – V
-
 VIII A/7/1
+2
 
-2 Frühere Bestattung darf nur stattfinden:
-
-a. wenn durch längeres Aufbewahren einer Leiche die Gesundheit von Personen gefährdet wird;
-b. wenn die Sektion der Leiche vorgenommen wurde;
-c. wenn wegen ansteckender Krankheiten oder aus andern
-sanitätspolizeilichen Gründen dies angeordnet werden muss.
+Frühere Bestattung darf nur stattfinden:
+a.
+wenn durch längeres Aufbewahren einer Leiche die Gesundheit von
+Personen gefährdet wird;
+b.
+wenn die Sektion der Leiche vorgenommen wurde;
+c.
+wenn wegen ansteckender Krankheiten oder aus andern sanitätspolizeilichen Gründen dies angeordnet werden muss.
 Art. 24
+
 Totgeborene
 
-Das Zivilstandsamt ist ermächtigt, aufgrund der Bescheinigung
-eines Arztes die Bestattung totgeborener Kinder in aller Stille
-vornehmen zu lassen.
+1
+
+Das Zivilstandsamt ist ermächtigt, aufgrund der Bescheinigung eines Arztes die Bestattung totgeborener Kinder in aller Stille vornehmen zu lassen.
 Art. 25
 
 Särge
 
 1
 
-Die Särge sind nach einem vom Regierungsrat zu bestimmenden Modell aus geeignetem Tannenholz anzufertigen. Der Preis
-ist für alle Gemeinden einheitlich. Der Auftrag zur Anfertigung
-des Sarges wird, ausgenommen bei im Spital oder in Heimen
-Verstorbenen, vom Zivilstandsbeamten oder Friedhofverwalter
-erteilt.
-2 Stellen die Hinterbliebenen in Bezug auf die Ausführung des
-Sarges weitergehende Ansprüche, so haben sie für die Mehrkosten aufzukommen.
+Die Särge sind nach einem vom Regierungsrat zu bestimmenden Modell
+aus geeignetem Tannenholz anzufertigen. Der Preis ist für alle Gemeinden
+einheitlich. Der Auftrag zur Anfertigung des Sarges wird, ausgenommen bei
+im Spital oder in Heimen Verstorbenen, vom Zivilstandsbeamten oder Friedhofverwalter erteilt.
+2
+Stellen die Hinterbliebenen in Bezug auf die Ausführung des Sarges weitergehende Ansprüche, so haben sie für die Mehrkosten aufzukommen.
 Art. 26
 
-Einsargen und
-Einkleidung
+Einsargen und Einkleidung
 
 1
 
 Die Leichen sind bis spätestens am Vorabend des Bestattungstages einzusargen.
-2 Die Einkleidung der Leiche ist Sache der betreffenden
-Angehörigen, bei gefundenen unbekannten Leichen, soweit
-nötig, Sache der Gemeinde, welcher die Kosten vom Kanton
-zurückerstattet werden.
+2
+Die Einkleidung der Leiche ist Sache der betreffenden Angehörigen, bei
+gefundenen unbekannten Leichen, soweit nötig, Sache der Gemeinde, welcher die Kosten vom Kanton zurückerstattet werden.
 Art. 27
 
-Oeffentliche
-und stille
-Bestattungen
+Öffentliche und stille Bestattungen
 
-Man unterscheidet öffentliche und stille Bestattungen, deren
-Abgrenzung den Gemeinden überlassen bleibt.
+1
+
+Man unterscheidet öffentliche und stille Bestattungen, deren Abgrenzung
+den Gemeinden überlassen bleibt.
 Art. 28
 
 Ritus
 
-Die kirchliche oder religiöse Mitwirkung bei den Bestattungen
-steht, Ausnahmen vorbehalten, derjenigen Religionsgemeinschaft zu, welcher der Verstorbene zur Zeit des Todes angehört
-hat. Gehörte der Verstorbene keiner Konfession an, oder hat er
-durch letzte Willensäusserung eine kirchliche oder religiöse
-Mitwirkung abgelehnt, so sind vom Zivilstandsbeamten unmittelbar vor dem Versenken des Sarges ins Grab den Anwesenden die Personalien des Verstorbenen zu verlesen.
-1. 7. 2004 – 29
+1
+
+Die kirchliche oder religiöse Mitwirkung bei den Bestattungen steht, Ausnahmen vorbehalten, derjenigen Religionsgemeinschaft zu, welcher der Verstorbene zur Zeit des Todes angehört hat. Gehörte der Verstorbene keiner
+Konfession an, oder hat er durch letzte Willensäusserung eine kirchliche
+oder religiöse Mitwirkung abgelehnt, so sind vom Zivilstandsbeamten unmittelbar vor dem Versenken des Sarges ins Grab den Anwesenden die Personalien des Verstorbenen zu verlesen.
+Art. 29 *
+
+……
 
 5
 
 VIII A/7/1
-
-Bestattungswesen – V
-
-Art. 29 **
-......
 Art. 30 *
+
 Vergütungen
 
-Die Aushandlung der Vergütungen für Leistungen, die nicht
-durch gemeindeeigenes Personal erbracht werden, ist Sache
-der Gemeinden.
+1
+
+Die Aushandlung der Vergütungen für Leistungen, die nicht durch gemein deeigenes Personal erbracht werden, ist Sache der Gemeinden.
 Art. 31
 
 Grabschmuck
 
-Das Schmücken der Gräber und das Anbringen von Denkmälern bleibt den Angehörigen überlassen. Ueber die Beschaffenheit und die Grösse der Denkmäler können die Gemeinden
-in ihren Friedhofverordnungen spezielle Bestimmungen erlassen.
+1
 
-V. Exhumierung
+Das Schmücken der Gräber und das Anbringen von Denkmälern bleibt den
+Angehörigen überlassen. Über die Beschaffenheit und die Grösse der Denkmäler können die Gemeinden in ihren Friedhofverordnungen spezielle Bestimmungen erlassen.
+
+5. Exhumierung
 Art. 32
+
 Fristen
 
-Eine beerdigte Leiche kann innert einer Frist von fünf Jahren
-seit dem Todestag wieder ausgegraben werden, wenn
-a. bei einer gerichtsärztlichen Untersuchung davon ein erhebliches Ergebnis zu erwarten ist;
-b. Angehörige ein berechtigtes Interesse an der Ueberführung
-in einen andern Kanton oder ins Ausland haben.
+1
+
+Eine beerdigte Leiche kann innert einer Frist von fünf Jahren seit dem Todestag wieder ausgegraben werden, wenn
+a.
+bei einer gerichtsärztlichen Untersuchung davon ein erhebliches Ergebnis zu erwarten ist;
+b.
+Angehörige ein berechtigtes Interesse an der Überführung in einen andern Kanton oder ins Ausland haben.
 Art. 33
 
 Bewilligung
 
 1
-Die Exhumierung einer Leiche ist nur mit der Bewilligung der
-Sanitätsdirektion statthaft. Sie hat auf Anordnung der Friedhofverwaltung und im Beisein eines Arztes und eines Mitgliedes
-der örtlichen Gesundheitskommission bzw. der Polizeibehörden zu geschehen.
-2
-Für eine Exhumierung aus strafrechtlichen Gründen gelten die
-Bestimmungen der Strafprozessordnung1).
 
+Die Exhumierung einer Leiche ist nur mit der Bewilligung des Departements statthaft. Sie hat auf Anordnung der Friedhofverwaltung und im Beisein eines Arztes und eines Mitgliedes der örtlichen Gesundheitskommission bzw. der Polizeibehörden zu geschehen.
+2
+Für eine Exhumierung aus strafrechtlichen Gründen gelten die Bestimmungen der Strafprozessordnung 1).
 Art. 34
+
 Protokollaufnahme
 
-Diese Zeugen haben die Identität der Leiche bzw. des Sarges
-durch Vergleichung der Grabnummer mit der Friedhofkontrolle
-festzustellen, die Ausgrabung sowohl als die Wiedereinsargung
-zu leiten und zu überwachen und darüber ein Protokoll aufzunehmen und zu unterzeichnen.
-** Art. 29 aufgehoben LR 14. Januar 2004
-1) GS III F/1
+1
+
+Diese Zeugen haben die Identität der Leiche bzw. des Sarges durch Vergleichung der Grabnummer mit der Friedhofkontrolle festzustellen, die Ausgrabung sowohl als die Wiedereinsargung zu leiten und zu überwachen und
+darüber ein Protokoll aufzunehmen und zu unterzeichnen.
+Art. 35
+
+Wiederbestattung
+
+1
+
+Für die Wiederbestattung nach erfolgter gerichtsmedizinischer Untersuchung hat der betreffende Gemeinderat bzw. die Friedhofkommission das
+Nötige anzuordnen.
+
+1)
 
 6
 
-Bestattungswesen – V
+inzwischen aufgehoben
 
 VIII A/7/1
-
-Art. 35
-Wiederbestattung
-
-Für die Wiederbestattung nach erfolgter gerichtsmedizinischer
-Untersuchung hat der betreffende Gemeinderat bzw. die Friedhofkommission das Nötige anzuordnen.
 Art. 36
 
 Wegtransport
 
-Für den Wegtransport exhumierter Leichen gelten die eidgenössischen Vorschriften über den Leichentransport.
+1
 
-VI. Rechtsschutz
-Art. 36 a
-1 Gegen Verfügungen der Gemeindeorgane und der Zivilstands-
+Für den Wegtransport exhumierter Leichen gelten die eidgenössischen
+Vorschriften über den Leichentransport.
 
-ämter kann binnen 30 Tagen bei der Sanitätsdirektion Beschwerde erhoben werden.
-2 Gegen erstinstanzliche Verfügungen der Sanitätsdirektion
-kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
+6. Rechtsschutz *
+Art. 36a *
+1
+
+Gegen Verfügungen der Gemeindeorgane und der Zivilstandsämter kann
+binnen 30 Tagen beim Departement Beschwerde erhoben werden.
+2
+Gegen erstinstanzliche Verfügungen des Departements kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
 3
-Die Beschwerdeentscheide der Sanitätsdirektion und des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes1) der Beschwerde an das Verwaltungsgericht.
+Die Beschwerdeentscheide des Departements und des Regierungsrates
+unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes 1) der Beschwerde an das Verwaltungsgericht.
 
-VII. Schlussbestimmungen
+7. Schlussbestimmungen *
 Art. 37
-Bisheriges
-Recht
+
+Bisheriges Recht
+
+1
 
 Durch diese Verordnung werden aufgehoben:
-a. Vollziehungsverordnung zum Gesetz betr. die unentgeltliche
-Beerdigung vom 7. Mai 1893, erlassen vom Landrat am
-29. Januar 19302);
-b. Verordnung betr. Leichenschau, Beerdigung und Friedhöfe,
-erlassen vom Regierungsrat am 24. Juli 19193).
+a.
+Vollziehungsverordnung zum Gesetz betr. die unentgeltliche Beerdigung vom 7. Mai 1893, erlassen vom Landrat am 29. Januar 19302);
+b.
+Verordnung betr. Leichenschau, Beerdigung und Friedhöfe, erlassen
+vom Regierungsrat am 24. Juli 19193).
 Art. 38
+1
 
 Inkrafttreten
 
 Vorstehende Verordnung tritt auf den 1. Januar 1964 in Kraft.
 
-Uebergangsbestimmungen
-für die Aenderung vom
-14. Januar 2004
+Art. 39 *
+
+Übergangsbestimmungen für die Änderung vom 14. Januar
+2004
 
 1
 
-Art. 39
-Die Gemeinden haben ihre Friedhofverordnungen bis Ende
-2004 mit Bestimmungen über die Finanzierung des Bestattungswesens zu ergänzen.
+Die Gemeinden haben ihre Friedhofverordnungen bis Ende 2004 mit Bestimmungen über die Finanzierung des Bestattungswesens zu ergänzen.
+2
+Zwischen dem 1. Januar 2004 und dem 31. Dezember 2004 gelten die Taxen für unentgeltliche Beerdigungen, wie sie vom Regierungsrat am
+18. März 2003 genehmigt wurden.
+3
+Bis zum Erlass einer neuen Friedhofverordnung können die Gemeinden gestützt auf einen entsprechenden Beschluss des Gemeinderates diejenigen
+Kosten, die bis anhin durch den Kanton getragen wurden, der Nachlassenschaft weiter verrechnen.
 1)
 2)
 3)
@@ -419,34 +455,321 @@ GS III G/1
 LB 5 390
 LB 3 137
 
-1. 7. 2004 – 29
-
 7
 
 VIII A/7/1
-
-Bestattungswesen – V
-
-2 Zwischen dem 1. Januar 2004 und dem 31. Dezember 2004
-
-gelten die Taxen für unentgeltliche Beerdigungen, wie sie vom
-Regierungsrat am 18. März 2003 genehmigt wurden.
-3 Bis zum Erlass einer neuen Friedhofverordnung können die
-Gemeinden gestützt auf einen entsprechenden Beschluss des
-Gemeinderates diejenigen Kosten, die bis anhin durch den
-Kanton getragen wurden, der Nachlassenschaft weiter verrechnen.
 4
-Ist die Nachlassenschaft nachweislich nicht in der Lage für die
-Kosten aufzukommen, so gehen diese zulasten der Gemeinde.
-Aenderungen der Verordnung:
-LR 18. Dez. 1967 (N 32 2244)
-Art. 5, (29 Abs. 2 [n])
-LR 24. April 1974 (N 38 2867)
-Art. 17
-LR 2. Dez. 1987 (SBE 3. Bd. Heft 4 S. 338)
-Art. 8 (+), bisheriger Abschnitt VI wird neu zu Abschnitt VII, Abschnitt VI Art. 36a (n) in Kraft ab 1. Januar 1988
-LR 14. Jan. 2004 (SBE 9. Bd. Heft 2 S. 61)
-Art. 1, 14, 15, 29 (+), 30, 39 (n) in Kraft ab 1. Januar
-2004
+
+Ist die Nachlassenschaft nachweislich nicht in der Lage für die Kosten aufzukommen, so gehen diese zulasten der Gemeinde.
 
 8
+
+VIII A/7/1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+18.12.1967
+
+01.01.1968
+
+Art. 5
+
+totalrevidiert
+
+N 32 2244
+
+18.12.1967
+
+01.01.1968
+
+Art. 29 Abs. 2
+
+geändert
+
+N 32 2244
+
+24.04.1974
+
+01.05.1974
+
+Art. 17
+
+totalrevidiert
+
+N 38 2867
+
+02.12.1987
+
+01.01.1988
+
+Art. 8
+
+aufgehoben
+
+SBE III/4 338
+
+02.12.1987
+
+01.01.1988
+
+Titel 6.
+
+geändert
+
+SBE III/4 338
+
+02.12.1987
+
+01.01.1988
+
+Art. 36a
+
+eingefügt
+
+SBE III/4 338
+
+02.12.1987
+
+01.01.1988
+
+Titel 7.
+
+eingefügt
+
+SBE III/4 338
+
+14.01.2004
+
+01.01.2004
+
+Art. 1
+
+totalrevidiert
+
+SBE IX/2 61
+
+14.01.2004
+
+01.01.2004
+
+Art. 14
+
+totalrevidiert
+
+SBE IX/2 61
+
+14.01.2004
+
+01.01.2004
+
+Art. 15
+
+totalrevidiert
+
+SBE IX/2 61
+
+14.01.2004
+
+01.01.2004
+
+Art. 29
+
+aufgehoben
+
+SBE IX/2 61
+
+14.01.2004
+
+01.01.2004
+
+Art. 30
+
+totalrevidiert
+
+SBE IX/2 61
+
+14.01.2004
+
+01.01.2004
+
+Art. 39
+
+eingefügt
+
+SBE IX/2 61
+
+07.12.2005
+
+07.12.2005
+
+Art. 9
+
+totalrevidiert
+
+SBE IX/5 268
+
+9
+
+VIII A/7/1
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 1
+
+14.01.2004
+
+01.01.2004
+
+totalrevidiert
+
+SBE IX/2 61
+
+Art. 5
+
+18.12.1967
+
+01.01.1968
+
+totalrevidiert
+
+N 32 2244
+
+Art. 8
+
+02.12.1987
+
+01.01.1988
+
+aufgehoben
+
+SBE III/4 338
+
+Art. 9
+
+07.12.2005
+
+07.12.2005
+
+totalrevidiert
+
+SBE IX/5 268
+
+Art. 14
+
+14.01.2004
+
+01.01.2004
+
+totalrevidiert
+
+SBE IX/2 61
+
+Art. 15
+
+14.01.2004
+
+01.01.2004
+
+totalrevidiert
+
+SBE IX/2 61
+
+Art. 17
+
+24.04.1974
+
+01.05.1974
+
+totalrevidiert
+
+N 38 2867
+
+Art. 29
+
+14.01.2004
+
+01.01.2004
+
+aufgehoben
+
+SBE IX/2 61
+
+Art. 29 Abs. 2
+
+18.12.1967
+
+01.01.1968
+
+geändert
+
+N 32 2244
+
+Art. 30
+
+14.01.2004
+
+01.01.2004
+
+totalrevidiert
+
+SBE IX/2 61
+
+Titel 6.
+
+02.12.1987
+
+01.01.1988
+
+geändert
+
+SBE III/4 338
+
+Art. 36a
+
+02.12.1987
+
+01.01.1988
+
+eingefügt
+
+SBE III/4 338
+
+Titel 7.
+
+02.12.1987
+
+01.01.1988
+
+eingefügt
+
+SBE III/4 338
+
+Art. 39
+
+14.01.2004
+
+01.01.2004
+
+eingefügt
+
+SBE IX/2 61
+
+10
