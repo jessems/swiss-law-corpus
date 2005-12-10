@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/163"
 title: "Ausführungsbestimmungen vom 7. Juni 1999 zur Eisenbahn-Netzzugangsverordnung (AB-NZV)"
 short: "AB-NZV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20020101-de-pdf-a.pdf"
+version: "2005-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20051211/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20051211-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ zur Eisenbahn-Netzzugangsverordung
 742.122.4
 
 (AB-NZV)
-vom 7. Juni 1999 (Stand am 29. Januar 2002)
+vom 7. Juni 1999 (Stand am 13. September 2005)
 
 Das Bundesamt für Verkehr (Bundesamt),
 gestützt auf die Artikel 10 und 19 der Eisenbahn-Netzzugangsverordnung
 vom 25. November 19981 (NZV),
 verordnet:
-
 Art. 1
 
 Mindestpreis
@@ -36,8 +35,7 @@ dem Anteil für den Energieverbrauch, berechnet wie folgt:
 (Hochtarif),
 2. 7 Rp./kWh für den Bezug ab Fahrdraht zwischen 22 Uhr und 6 Uhr
 (Niedertarif),
-3. 0,3 Rp./Bruttotonnenkilometer (Btkm) für Züge mit thermischer Traktion auf elektrifizierten Strecken, ausgenommen Versuchsfahrten,
-Fahrten mit historischen Fahrzeugen und Dienstzüge von Infrastrukturbetreiberinnen;
+3. 0,3 Rp./Bruttotonnenkilometer (Btkm) für Züge mit thermischer Traktion auf elektrifizierten Strecken, ausgenommen Versuchsfahrten, Fahrten mit historischen Fahrzeugen und Dienstzüge von Infrastrukturbetreiberinnen;
 
 b.
 
@@ -48,8 +46,7 @@ dem Anteil für den leistungsabhängigen Unterhalt, berechnet wie folgt:
 c.
 
 dem Anteil Personalkosten für den Fahrdienst, der 40 Rp./Zugskilometer
-(Zkm) beträgt und für Strecken im Strassenbahnbetrieb (Fahrt auf Sicht)
-entfällt;
+(Zkm) beträgt und für Strecken im Strassenbahnbetrieb (Fahrt auf Sicht) entfällt;
 
 d.
 
@@ -67,12 +64,11 @@ Energieverbrauch wird durch die Netzbenutzerin gemessen. Sie muss die
 Kalibrierung und Überwachung der Messeinrichtungen auf ihren Fahrzeugen, die
 
 AS 2000 1037
+1
 SR 742.122
+2
 Fassung gemäss Ziff. I der V des BAV vom 9. Okt. 2001, unter dem Vorbehalt gemäss
 Art. 4a in Kraft seit 1. Jan. 2002 (AS 2002 196).
-
-1
-2
 
 1
 
@@ -85,7 +81,8 @@ auf Hoch- und Niedertarifzeiten in nachweisbarer Form gewährleisten. Für Züge
 in gleicher Zusammensetzung zu gleichen Fahrzeiten wiederholt geführt werden,
 können Referenzmessungen im Normalbetrieb durchgeführt werden. Unterbleibt
 eine Messung, so legt die Infrastrukturbetreiberin die Verbrauchssätze je Zugskategorie bezogen auf die Btkm fest. Sie kann einen einheitlichen Satz je Zugskategorie
-und Netzbenutzerin festlegen, der die Verteilung auf die Hoch- und Niedertarifzeiten berücksichtigt.3
+und Netzbenutzerin festlegen, der die Verteilung auf die Hoch- und Niedertarifzeiten
+berücksichtigt.3
 Art. 2
 
 Knotenbahnhöfe
@@ -118,11 +115,10 @@ Zusatzleistungen
 1 Die Rangierbahnhöfe (RB/SM), in welchen Rangierleistungen als Zusatzleistungen
 
 angeboten werden, sind in Anhang 2 aufgeführt.
-2
+2 Die Betriebszeit für die Zusatzleistung Rangieren in Rangierbahnhöfen ist 12.00
 
-Die Betriebszeit für die Zusatzleistung Rangieren in Rangierbahnhöfen ist
-12.00 bis 04.00 Uhr. In den Grenzrangierbahnhöfen wird die Zusatzleistung Rangieren im 24-Stunden-Betrieb angeboten.
-
+bis 04.00 Uhr. In den Grenzrangierbahnhöfen wird die Zusatzleistung Rangieren im
+24-Stunden-Betrieb angeboten.
 3 Als übliche Betriebszeit einer Strecke gilt die Zeitspanne zwischen dem ersten und
 
 dem letzten in der offiziellen Fahrplanpublikation verzeichneten Reisezug. Von
@@ -181,8 +177,8 @@ Kraft.
 4
 5
 
-Eingefügt durch. Ziff. I der V des BAV vom 9. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS
-2002 196).
+Eingefügt durch. Ziff. I der V des BAV vom 9. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2002 196).
 SR 742.101.1
 
 3
@@ -191,7 +187,7 @@ SR 742.101.1
 
 Eisenbahnen
 
-Anhang 1
+Anhang 16
 (Art. 2 Abs.3)
 Als grosse Knoten im Sinne von Artikel 2 Absatz 2 gelten:
 Normalspur:
@@ -258,6 +254,7 @@ Martigny (N)
 Morges (N)
 Payerne
 Pfäffikon SZ
+6
 
 4
 
@@ -289,15 +286,19 @@ Zweisimmen (N)
 Schmalspur:
 Chur (S)
 Interlaken Ost (S)
+Landquart (S)
 Luzern (S)
 Samedan (S)
 
-742.122.4
+Fassung gemäss Ziff. I der V des BAV vom 19. Aug. 2005, in Kraft seit 11. Dez. 2005
+(AS 2005 4521)
 
 Ausführungsbestimmungen zur Netzzugangsverordung
 
-Anhang 2
+742.122.4
+Anhang 27
 (Art. 3 Abs. 1)
+
 Als Rangierbahnhöfe gelten:
 Basel RB
 Biel RB
@@ -305,8 +306,13 @@ Buchs (SG)
 Chiasso SM
 Lausanne Triage
 RB Limmattal (einschliesslich Rangieranlage Zürich Mülligen)
-Olten RB (einschliesslich Rangieranlagen in Olten Hammer und Däniken)
+Olten RB (einschliesslich Rangieranlage Däniken)
 Rotkreuz
+
+7
+
+Fassung gemäss Ziff. I der V des BAV vom 19. Aug. 2005, in Kraft seit 11. Dez. 2005
+(AS 2005 4521)
 
 5
 
@@ -314,7 +320,7 @@ Rotkreuz
 
 Eisenbahnen
 
-Anhang 36
+Anhang 38
 (Art. 3 Abs. 3)
 Ein 24-Stunden-Betrieb gilt für die Strecken:
 La Plaine (Grenze) – Lausanne Triage – Biel/Bienne – Olten – Othmarsingen –
@@ -325,7 +331,7 @@ Basel (Grenze) – Olten – Bern – Thun – Brig
 Basel (Grenze) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – Chiasso (Grenze)
 Giubiasco – Pino (Grenze)
 
-6
+8
 
 6
 
