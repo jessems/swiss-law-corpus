@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/163"
 title: "Disposizioni esecutive del 7 giugno 1999 dell'ordinanza sull'accesso alla rete ferroviaria (DE-OARF)"
 short: "DE-OARF"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20020101-it-pdf-a.pdf"
+version: "2005-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20051211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20051211-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ dell’ordinanza sull’accesso alla rete ferroviaria
 742.122.4
 
 (DE-OARF)
-del 7 giugno 1999 (Stato 29 gennaio 2002)
+del 7 giugno 1999 (Stato 13 settembre 2005)
 
 L’Ufficio federale dei trasporti (Ufficio federale),
 visti gli articoli 10 e 19 dell’ordinanza del 25 novembre 19981 sull’accesso alla rete
 ferroviaria (OARF),
 ordina:
-
 Art. 1
 
 Prezzo minimo
@@ -64,12 +63,11 @@ calcolata nel modo seguente:
 corrente continua qualora sia attestata la differenza dei costi.
 
 RU 2000 1037
-RS 742.122
-Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002 fatta
-salva la riserva dell'art. 4a (RU 2002 196).
-
 1
+RS 742.122
 2
+Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002 fatta
+salva la riserva dell’art. 4a (RU 2002 196).
 
 1
 
@@ -77,7 +75,9 @@ salva la riserva dell'art. 4a (RU 2002 196).
 
 Ferrovie
 
-3 Il consumo dell’energia viene rilevato dall’utente della rete. Quest’ultimo deve garantire la calibrazione e la sorveglianza dei dispositivi di misurazione installati sui
+3 Il consumo dell’energia viene rilevato dall’utente della rete. Quest’ultimo deve
+
+garantire la calibrazione e la sorveglianza dei dispositivi di misurazione installati sui
 propri veicoli, dimostrare la correttezza del rilevamento e della registrazione dei
 valori nonché la ripartizione di questi ultimi tra le fasce orarie a tariffa alta e bassa.
 Per i treni che circolano più volte con la stessa composizione e agli stessi orari è
@@ -85,7 +85,6 @@ sufficiente procedere a misurazioni di riferimento durante il servizio normale. 
 mancanza di misurazioni, il gestore dell’infrastruttura determina i tassi di consumo
 di energia per ogni categoria di treno in funzione delle tkmL. Può determinare un
 tasso unico per categoria di treno e per utente della rete, che tenga conto della ripartizione tra le fasce orarie a tariffa alta e bassa.3
-
 Art. 2
 
 Stazioni nodali
@@ -148,7 +147,7 @@ b.
 presso l’Ufficio federale; e
 
 Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002 fatta
-salva la riserva dell'art. 4a (RU 2002 196).
+salva la riserva dell’art. 4a (RU 2002 196).
 
 Disposizioni esecutive dell’ordinanza sull’accesso alla rete ferroviaria
 
@@ -158,18 +157,17 @@ c.
 
 a richiesta degli interessati, devono essere loro inviate o messe a disposizione su un sito Internet da parte dell’impresa.
 
-2 Gli indirizzi dei siti devono essere comunicati all’Ufficio federale, che li pubbli-
-
-cherà come links nel proprio sito.
+2 Gli indirizzi dei siti devono essere comunicati all’Ufficio federale, che li pubblicherà come links nel proprio sito.
 3 Deve essere resa nota la base per il calcolo dei prezzi che devono essere fissati dal
-gestore dell’infrastruttura.
 
+gestore dell’infrastruttura.
 Art. 4a4
 
 Disposizioni transitorie della modifica del 9 ottobre 2001
 
 La modifica del 9 ottobre 2001 si applica dal 1° gennaio 2002; per le prestazioni del
-traffico viaggiatori commissionate ai sensi dell’articolo 6 dell’ordinanza del 18 dicembre 19955 sulle indennità, dal 1° gennaio 2003.
+traffico viaggiatori commissionate ai sensi dell’articolo 6 dell’ordinanza del
+18 dicembre 19955 sulle indennità, dal 1° gennaio 2003.
 Art. 5
 
 Entrata in vigore
@@ -180,8 +178,8 @@ Le presenti disposizioni esecutive entrano in vigore con effetto retroattivo il
 4
 5
 
-Introdotto dal n. I dell’O dell’Ufficio federale dei trasporti del 9 ott. 2001, in vigore dal
-1° gen. 2002 (RU 2002 196).
+Introdotto dal n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2002 196).
 RS 742.101.1
 
 3
@@ -190,7 +188,7 @@ RS 742.101.1
 
 Ferrovie
 
-Allegato 1
+Allegato 16
 (art. 2 cpv. 3)
 Si considerano grandi stazioni nodali ai sensi dell’articolo 2 capoverso 2:
 Scartamento normale:
@@ -257,6 +255,7 @@ Martigny (N)
 Morges (N)
 Payerne
 Pfäffikon SZ
+6
 
 4
 
@@ -288,14 +287,18 @@ Zweisimmen (N)
 Scartamento ridotto:
 Chur (S)
 Interlaken Ost (S)
+Landquart (S)
 Luzern (S)
 Samedan (S)
+
+Nuovo testo giusta il n. I dell'O dell’UFT del 19 ago. 2005, in vigore dall'11 dic. 2005
+(RU 2005 4521).
 
 742.122.4
 
 Disposizioni esecutive dell’ordinanza sull’accesso alla rete ferroviaria
 
-Allegato 2
+Allegato 27
 (art. 3 cpv. 1)
 Si considerano stazioni di smistamento:
 Basel RB
@@ -304,8 +307,13 @@ Buchs (SG)
 Chiasso SM
 Lausanne Triage
 RB Limmattal (compreso l’impianto di smistamento di Zürich Mülligen)
-Olten RB (compresi gli impianti di smistamento di Olten Hammer e di Däniken)
+Olten RB (compreso l’impianto di smistamento di Däniken)
 Rotkreuz
+
+7
+
+Nuovo testo giusta il n. I dell'O dell’UFT del 19 ago. 2005, in vigore dall'11 dic. 2005
+(RU 2005 4521).
 
 5
 
@@ -313,7 +321,7 @@ Rotkreuz
 
 Ferrovie
 
-Allegato 36
+Allegato 38
 (art. 3 cpv. 3)
 Il servizio si effettua 24 ore su 24 sulle tratte seguenti:
 La Plaine (frontiera) – Lausanne Triage – Biel/Bienne – Olten – Othmarsingen –
@@ -325,9 +333,9 @@ Basel (frontiera) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – C
 (frontiera)
 Giubiasco – Pino (frontiera)
 
-6
+8
 
 6
 
 Nuovo testo giusta il n. II dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002 fatta
-salva la riserva dell'art. 4a (RU 2002 196).
+salva la riserva dell’art. 4a (RU 2002 196).

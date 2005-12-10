@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/163"
 title: "Dispositions d'exécution du 7 juin 1999 de l'ordonnance sur l'accès au réseau ferroviaire (DE-OARF)"
 short: "DE-OARF"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20020101-fr-pdf-a.pdf"
+version: "2005-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20051211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20051211-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ de l’ordonnance sur l’accès au réseau ferroviaire
 742.122.4
 
 (DE-OARF)
-du 7 juin 1999 (Etat le 29 janvier 2002)
+du 7 juin 1999 (Etat le 13 septembre 2005)
 
 L’Office fédéral des transports (office fédéral),
-vu les art. 10 et 19 de l’ordonnance du 25 novembre 1998 sur l’accès au réseau ferroviaire (OARF)1,
+vu les art. 10 et 19 de l’ordonnance du 25 novembre 1998 sur l’accès au réseau
+ferroviaire (OARF)1,
 arrête:
-
 Art. 1
 
 Prix minimal
@@ -58,29 +58,29 @@ jonction, calculée de la manière suivante:
 1. 5 fr. dans les grandes gares de jonction,
 2. 3 fr. dans les autres gares de jonction.2
 
-2 L’office fédéral approuve un autre prix de l’énergie pour les chemins de fer à courant continu lorsque la différence des coûts est attestée.
+2 L’office fédéral approuve un autre prix de l’énergie pour les chemins de fer à cou-
 
+rant continu lorsque la différence des coûts est attestée.
+3 La consommation d’énergie est mesurée par l’utilisateur du réseau. Celui-ci doit
+
+garantir le calibrage et la surveillance des dispositifs de mesure installés sur ses
 RO 2000 1037
 1
 RS 742.122
 2
 Nouvelle teneur selon le ch. I de l’O de l’OFT du 9 oct. 2001, en vigueur depuis le
-1er janv. 2002, sous réserve prévue à l'art. 4a (RO 2002 196).
-
-1
+1er janv. 2002, sous réserve prévue à l’art. 4a (RO 2002 196).
 
 742.122.4
 
 Chemins de fer
 
-3 La consommation d’énergie est mesurée par l’utilisateur du réseau. Celui-ci doit
-garantir le calibrage et la surveillance des dispositifs de mesure installés sur ses véhicules, et prouver que les valeurs sont enregistrés et relevés correctement et que
+véhicules, et prouver que les valeurs sont enregistrés et relevés correctement et que
 leur répartition entre les heures à haut et bas tarif est exacte. S’agissant de trains qui
 circulent plusieurs fois dans la même composition et avec les mêmes temps de parcours, il suffit de procéder aux mesurages de référence durant le service normal.
 Faute de mesurages, le gestionnaire de l’infrastructure fixe le taux de consommation
 par catégorie de train en fonction des tbkm. Il peut fixer un taux unitaire par catégorie de train et par utilisateur du réseau qui prenne en compte la répartition du trafic
 entre les tarifs diurne et nocturne.3
-
 Art. 2
 
 Gares de jonction
@@ -120,6 +120,7 @@ prestations supplémentaires sont mentionnées à l’annexe 2.
 
 à 4 h; dans les gares-frontière de triage, ces prestations s’effectuent 24 heures sur 24.
 3 Les heures d’exploitation usuelles d’un tronçon sont comprises entre le premier et
+
 le dernier train voyageurs enregistré dans l’horaire officiel. Du lundi au vendredi, les
 tronçons convenant au trafic marchandises doivent, en règle générale, être ouverts
 dès 4 heures. Le service est assuré 24 heures sur 24 sur les tronçons figurant à
@@ -130,7 +131,7 @@ l’annexe 3.
 2
 
 Nouvelle teneur selon le ch. I de l’O de l’OFT du 9 oct. 2001, en vigueur depuis le
-1er janv. 2002, sous réserve prévue à l'art. 4a (RO 2002 196).
+1er janv. 2002, sous réserve prévue à l’art. 4a (RO 2002 196).
 
 Accès au réseau ferroviaire - Dispositions d'exécution de l'O
 
@@ -189,7 +190,7 @@ RS 742.101.1
 
 Chemins de fer
 
-Annexe 1
+Annexe 16
 (art. 2, al. 3)
 Sont réputées grandes gares de jonction au sens de l’art. 2, al. 2:
 Voie normale:
@@ -197,7 +198,7 @@ Basel PB
 Basel RB
 Bellinzona
 Bern
-Biel/Bienne (PB/RB) (N)
+Biel (PB/RB) (N)
 Brugg AG
 Chiasso (PB/RB)
 Genève
@@ -256,12 +257,13 @@ Martigny (N)
 Morges (N)
 Payerne
 Pfäffikon SZ
-Pratteln
-Rapperswil
-Renens
+6
 
 4
 
+Pratteln
+Rapperswil
+Renens
 Rotkreuz
 Sargans
 Sissach
@@ -287,24 +289,33 @@ Zweisimmen (N)
 Voie étroite:
 Chur (S)
 Interlaken Ost (S)
+Landquart (S)
 Luzern (S)
 Samedan (S)
+
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 19 août 2005, en vigueur depuis le
+11 déc. 2005 (RO 2005 4521).
 
 Accès au réseau ferroviaire - Dispositions d'exécution de l'O
 
 742.122.4
-
-Annexe 2
+Annexe 27
 (art. 3, al. 1)
+
 Sont réputées gares de triage:
 Basel RB
 Biel/Bienne RB
 Buchs (SG)
 Chiasso SM
 Lausanne Triage
-RB Limmattal (y compris l’installation de triage de Zurich Mülligen)
-Olten RB (y compris les installations de triage d’Olten Hammer et de Däniken)
+RB Limmattal (y compris l’installation de triage de Zürich Mülligen)
+Olten RB (y compris l’installation de triage de Däniken)
 Rotkreuz
+
+7
+
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 19 août 2005, en vigueur depuis le
+11 déc. 2005 (RO 2005 4521).
 
 5
 
@@ -312,21 +323,20 @@ Rotkreuz
 
 Chemins de fer
 
-Annexe 36
+Annexe 38
 (art. 3, al. 3)
 Les tronçons suivants sont exploités 24 heures sur 24:
 La Plaine (frontière) – Lausanne Triage – Biel/Bienne – Olten – Othmarsingen – Heitersberg –
-RB Limmattal
-– Winterthur – Frauenfeld – Rorschach – Chur
+RB Limmattal – Winterthur – Frauenfeld – Rorschach – Chur
 Lausanne Triage – Bern
 Vallorbe (frontière) – Lausanne – Brig – Iselle (frontière)
 Basel (frontière) – Olten – Bern – Thun – Brig
 Basel (frontière) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – Chiasso (frontière)
 Giubiasco – Pino (frontière)
 
-6
+8
 
 6
 
-Nouvelle teneur selon le ch. II de l'O de l'OFT du 9 oct. 2001, en vigueur depuis le
-1er janv. 2002, sous réserve prévue à l'art. 4a (RO 2002 196).
+Nouvelle teneur selon le ch. II de l’O de l’OFT du 9 oct. 2001, en vigueur depuis le
+1er janv. 2002, sous réserve prévue à l’art. 4a (RO 2002 196).
