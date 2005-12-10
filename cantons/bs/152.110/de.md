@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/10419/de"
+version: "2005-12-11"
+source: "https://www.lexfind.ch/tolv/10421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "pdf"
 ---
@@ -95,7 +95,7 @@ Resolution § 30 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 12
 
 1
-1. 5. 2005 70
+1. 1. 2006 72
 
 152.110
 
@@ -166,7 +166,7 @@ im Protokoll vermerkt.
 SG 152.100.
 
 3
-1. 5. 2005 70
+1. 1. 2006 72
 
 152.110
 
@@ -270,7 +270,7 @@ c) übrige Ratsmitglieder . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Büros Nr. 9418).
 
 5
-1. 5. 2005 70
+1. 1. 2006 72
 
 152.110
 
@@ -334,8 +334,8 @@ Medien
 § 12. Den Medien wird die Berichterstattung über die Verhandlungen des Grossen Rates nach Möglichkeit erleichtert. Diese Erleichterungen und die Voraussetzungen, unter welchen sie gewährt werden,
 regelt das Büro in einem besonderen Reglement.
 Zutritt
-§ 13. Zum Ratssaal haben nur die an den Ratsarbeiten Beteiligten
-Zutritt, zum Vorzimmer überdies die Medienvertreter.
+§ 13.8a) Das Büro erlässt ein Reglement, in welchem der Zutritt zu
+den vom Grossen Rat benutzten Räumen des Rathauses geregelt wird.
 
 ii. behandlung der geschäfte
 Versand der Berichte
@@ -349,11 +349,14 @@ nicht für dringliche ausserordentliche Sitzungen gemäss § 37 der Kantonsverfa
 
 § 10: Titel in der Fassung des GRB vom 19. 3. 2003 (wirksam seit 4. 5. 2003);
 Abs. 1 und 2 aufgehoben durch denselben GRB.
+§ 13 in der Fassung des GRB vom 7. 12. 2005 (wirksam seit 11. 12.12005; Bericht Nr. 05.8376.01).
 9)
 § 14 in der Fassung des GRB vom 19. 9. 1991 (wirksam seit 3. 11. 1991).
 
+8a)
+
 7
-1. 5. 2005 70
+1. 1. 2006 72
 
 152.110
 
@@ -437,7 +440,7 @@ und Bürgeraufnahmen sind immer durch Abmehrung durchzuführen.
 § 19 Abs. 2 beigefügt durch GRB vom 2. 6. 2004 (wirksam seit 6. 6. 2004).
 
 9
-1. 5. 2005 70
+1. 1. 2006 72
 
 152.110
 
@@ -533,7 +536,7 @@ Abs. 5 geändert durch GRB vom 10. 1. 2001 (wirksam seit 14. 1. 2001) und
 durch GRB vom 19. 3. 2003 (wirksam seit 4. 5. 2003).
 
 11
-1. 5. 2005 70
+1. 1. 2006 72
 
 152.110
 
@@ -628,7 +631,7 @@ Kommissionspräsidenten Verwaltungspersonal zur Mitarbeit in Kommissionen zur Ve
 geändert durch GRB vom 19. 3. 2003 (wirksam seit 4. 5. 2003).
 
 13
-1. 5. 2005 70
+1. 1. 2006 72
 
 152.110
 
@@ -704,4 +707,4 @@ mit dem Amtsjahr 1989/90 wirksam23) und ersetzen die Ausführungsbestimmungen vo
 Wirksam seit 10. 5. 1989.
 
 15
-1. 5. 2005 70
+1. 1. 2006 72
