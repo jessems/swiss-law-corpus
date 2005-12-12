@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2005-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20050719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20050719-de-pdf-a.pdf"
+version: "2005-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20051213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20051213-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 19. Juli 2005)
+vom 2. Oktober 2000 (Stand am 13. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -181,7 +181,8 @@ Buchstabe b;
 
 Eingefügt durch Ziff. I der V vom 11. April 2001 (AS 2001 1353).
 Fassung gemäss Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3
+der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
 Fassung gemäss Ziff. I der V vom 30. Nov. 2001 (AS 2002 155).
 Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
@@ -290,8 +291,9 @@ ebenfalls in alphabetischer Reihenfolge aufgeführt. Alle Ortsangaben werden una
 
 Fassung gemäss Ziff. I der V des EVD vom 19. April 2005 (AS 2005 1989).
 Der aktualisierte Anhang 2 wird alle sechs Monate in der Amtlichen Sammlung
-veröffenlicht (siehe AS 2005 3331). Der vollständige Text des Anhangs 2 in der letzten
-aktualisierten Fassung sowie nachfolgende Änd. sind beim Staatssekretariat für Wirtschaft (seco), Ressort Exportkontrollpolitik und Sanktionen, Effingerstrasse 27, 3003
+veröffenlicht (siehe AS 2005 3331 5591). Der vollständige Text des Anhangs 2 in der
+letzten aktualisierten Fassung sowie nachfolgende Änd. sind beim Staatssekretariat für
+Wirtschaft (seco), Ressort Exportkontrollpolitik und Sanktionen, Effingerstrasse 27, 3003
 Bern, erhältlich. Anhang 2 und seine Änd. sind auch im Internet über folgende Adresse
 abrufbar: http://www.seco.admin.ch, Zugriff via: Aussenwirtschaft, Sanktionen/
 Embargos, Sanktionsmassnahmen. Verbindlich ist die gedruckte Fassung.
