@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.110"
 title: "Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/13417/de"
+version: "2005-12-15"
+source: "https://www.lexfind.ch/tolv/13418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3254"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ SR 211.222.338.
 2)
 
 1
-1. 1. 2004 66
+1. 1. 2006 72
 
 815.110
 
@@ -118,7 +118,7 @@ Auskünfte zu erteilen.
 Gefährdungen des Kindes sind der Vormundschaftsbehörde zu melden.
 
 3
-1. 1. 2004 66
+1. 1. 2006 72
 
 815.110
 
@@ -193,7 +193,7 @@ Tagesbetreuungsgesetz muss im Quartier der Stadt bzw. der Gemeinde
 bestehen.
 
 5
-1. 1. 2004 66
+1. 1. 2006 72
 
 815.110
 
@@ -281,7 +281,7 @@ Die Trägerschaft ist zuständig für die Suche, Eignungsabklärung, Begleitung 
 Die Trägerschaft vermittelt in enger Zusammenarbeit mit der zentralen Informations- und Vermittlungsstelle Tagesfamilien.
 
 7
-1. 1. 2004 66
+1. 1. 2006 72
 
 815.110
 
@@ -367,7 +367,7 @@ für die Dauer von zwölf Monaten festgelegt und einmal jährlich neu berechnet.
 § 36. Für die Betreuung in Tagesheimen, Tagesfamilien und Tagesschulen werden die gleichen, vom Betreuungsumfang abhängigen Beiträge in Rechnung gestellt.
 
 9
-1. 1. 2004 66
+1. 1. 2006 72
 
 815.110
 
@@ -462,7 +462,7 @@ der Ansatz prozentual entsprechend dem Betreuungsverhältnis.
 Für die Betreuung in Tagesfamilien wird ein Stundenansatz berechnet, indem der jährliche Beitrag durch 1920 dividiert wird.
 
 11
-1. 1. 2004 66
+1. 1. 2006 72
 
 815.110
 
@@ -489,6 +489,9 @@ Eltern bzw. Sorgeberechtigten um je 15% pro Betreuungsverhältnis.
 2
 Wenn drei und mehr Kinder der gleichen Eltern bzw. Sorgeberechtigten Angebote der Tagesbetreuung nutzen, reduzieren sich die Beiträge
 der Eltern bzw. Sorgeberechtigten um je 25% pro Betreuungsverhältnis.
+3
+Basis für die Berechnung der Reduktion ist der gemäss § 42 berechnete Beitrag ohne Berücksichtigung des Maximalbeitrages gemäss
+§ 44.4)
 Ausserordentliche Reduktion des Beitrages der Eltern
 bzw. Sorgeberechtigten
 § 46. Ist der errechnete ordentliche Beitrag der Eltern bzw. Sorgeberechtigten nicht tragbar, weil die effektiv verfügbaren Mittel gegenüber
@@ -502,6 +505,10 @@ Gemeindeverwaltung einen abweichenden Elternbeitrag fest, so gilt
 dieser Beitrag ab dem dem Gesuchseingang folgenden Monat für maximal 12 Monate.
 3
 Das Erziehungsdepartement erlässt entsprechende Richtlinien.
+
+4)
+
+§ 45 Abs. 3 beigefügt durch RRB vom 6. 12. 2005 (wirksam seit 15. 12. 2005).
 
 12
 
@@ -542,7 +549,7 @@ Die zuständige Stelle des Erziehungsdepartementes erlässt Richtlinien für die
 Diese Trägerschaften unterstehen nicht den zusätzlichen Bedingungen an nicht gewinnorientierte Trägerschaften gemäss § 19 dieser Verordnung.
 
 13
-1. 1. 2004 66
+1. 1. 2006 72
 
 815.110
 
@@ -604,20 +611,24 @@ Widerhandlungen
 Art. 26 der Bundesverordnung über die Aufnahme von Kindern zur
 Pflege und zur Adoption (PAVO) sowie den Vorschriften des kantonalen Übertretungsstrafgesetzes geahndet.
 Rekursverfahren
-§ 60. Betroffene können gegen Verfügungen, welche gemäss dieser
+§ 60.5) Betroffene können gegen Verfügungen, welche gemäss dieser
 Verordnung und deren Ausführungsbestimmungen ergehen, nach den
 Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom 22. April
 1976 an die zuständige Departementsvorsteherin oder den zuständigen
-Departementsvorsteher rekurrieren. Diese oder dieser entscheidet
-endgültig.
+Departementsvorsteher rekurrieren.
 
 xi. übergangsbestimmungen
 § 61. Bestehende Leistungsvereinbarungen bleiben bis zu deren zeitlichem Ablauf bestehen.
 § 62. Die Aufgaben der Informations- und Vermittlungsstelle wechseln nach Ablauf der entsprechenden Leistungsvereinbarung an die
 von der zuständigen Stelle des Erziehungsdepartementes geführte Informations- und Vermittlungsstelle.
 
+5)
+
+§ 60 letzter Satz gestrichen durch RRB vom 6. 12. 2005 (wirksam seit 15. 12.
+2005).
+
 15
-1. 1. 2004 66
+1. 1. 2006 72
 
 815.110
 
@@ -631,22 +642,22 @@ und verfügt.
 werden ab dem dem Gesuchseingang folgenden Monat angerechnet.
 
 xii. änderung und aufhebung bisherigen rechts
-1. Die Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen (Kinderbetreuungsverordnung) vom 25. Oktober 19884) wird
-wie folgt geändert:5)
+1. Die Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen (Kinderbetreuungsverordnung) vom 25. Oktober 19886) wird
+wie folgt geändert:7)
 2. Die Verordnung über die Aufnahme von Kindern in Familien- und
-Heimpflege vom 9. September 19976) wird wie folgt geändert:7)
+Heimpflege vom 9. September 19978) wird wie folgt geändert:9)
 3. Die Verordnung betreffend die Erhebung von Gebühren für den Besuch von öffentlichen Tagesschulen und Mittagshorten vom 26. Juli 1983
 wird aufgehoben.
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2004 wirksam.
 
-4)
+6)
 
 SG 212.470.
-Die Änderungen werden hier nicht abgedruckt.
-6)
-SG 212.250.
-7)
 Die Änderungen werden hier nicht abgedruckt
-5)
+8)
+SG 212.250.
+9)
+Die Änderungen werden hier nicht abgedruckt.
+7)
 
 16
