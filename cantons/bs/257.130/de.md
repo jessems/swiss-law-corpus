@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.130"
 title: "Verordnung über die erkennungsdienstliche Behandlung gemäss § 76 der Strafprozessordnung"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/18918/de"
+version: "2005-12-22"
+source: "https://www.lexfind.ch/tolv/18920/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4404"
 format: "pdf"
 ---
@@ -53,9 +53,7 @@ Die erkennungsdienstliche Behandlung aus anderen als strafprozessualen Gründen 
 SG 257.100.
 
 1
-1. 5. 1998
-
-49
+1. 1. 2006 72
 
 257.130
 
@@ -69,7 +67,7 @@ dringend notwendig erscheinen lässt.
 Behandlung ist auf den Gesundheitszustand der zu behandelnden Person angemessen Rücksicht zu nehmen.
 § 7. Würde die Durchführung der erkennungsdienstlichen Behandlung in einem offensichtlichen Missverhältnis zu ihrem Nutzen stehen
 oder eine besondere Härte bedeuten, so ist darauf zu verzichten.
-§ 8. Erkennungsdienstliches Material wird nach Ablauf der Lauffristen AUTINFOS (EDV-System «Automatisierung der Informationsverarbeitung in der Strafverfolgung») von Amtes wegen vernichtet.
+§ 8.2) Erkennungsdienstliches Material wird nach Ablauf der Lauffristen INPOS (Integriertes Polizeisystem) von Amtes wegen vernichtet.
 2
 Erkennungsdienstliches Material wird auf Gesuch der betroffenen
 Person vorzeitig sofort vernichtet, wenn sie nachweist, dass das Verfahren, in dem die erkennungsdienstlichen Daten erhoben worden sind,
@@ -94,4 +92,8 @@ Strafprozessordnung vom 8. Januar 1997 auf den 1. Januar 1998 wirksam.
 Auf den gleichen Zeitpunkt werden die Ausführungsbestimmungen
 vom 22. August 1995 zu § 63 der Strafprozessordnung (Erkennungsdienstliche Behandlung) aufgehoben.
 
+2)
+
 2
+
+§ 8 Abs. 1 in der Fassung des RRB vom 13. 12. 2005 (wirksam seit 22. 12. 2005).
