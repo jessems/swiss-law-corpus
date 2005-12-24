@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "590.110"
 title: "Verordnung betreffend die Feuerwehr des Kantons Basel-Stadt"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/10088/de"
+version: "2005-12-25"
+source: "https://www.lexfind.ch/tolv/10090/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2770"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ SG 590.100.
 am 30. 10. 2004).
 
 1
-1. 10. 2004 68
+1. 1. 2006 72
 
 590.110
 
@@ -148,7 +148,7 @@ Einführungskurs
 mindestens vier Tage dauernden kantonalen Einführungskurses.
 
 3
-1. 10. 2004 68
+1. 1. 2006 72
 
 590.110
 
@@ -190,19 +190,7 @@ Feuerwehrverordnung
 590.110
 
 Kostenfreie Hilfe- und Dienstleistungen
-§ 17. Folgende Hilfe- und Dienstleistungen sind kostenfrei:
-– Hilfeleistungen bei Brandfällen und Explosionen;
-– Hilfeleistungen, wo sich Menschen oder Tiere in Not befinden;
-– Hilfeleistungen bei Elementarschäden;
-– Die Bewässerung von öffentlichen Grünanlagen bei aussergewöhnlicher Trockenheit;
-– Einsätze im Zoologischen Garten oder im Tierpark Lange Erlen;
-– Einsätze bei gemeinnützigen Anlässen;
-– Sicherheitswachen im Stadttheater und in der Komödie;
-– Transporte für die Basler Museen innerhalb des Kantons;
-– Einsätze für die öffentlichen industriellen Werke;
-– Einsätze in den Betrieben mit staatlich anerkannten Werkfeuerwehren;
-– Einsätze bei aussergewöhnlichen Schadenereignissen in Frankreich
-und in Deutschland (Grenzregion), mit Ausnahme der Löschbooteinsätze und der Materialkosten.
+§ 17.4)
 Gebührenpflichtige Hilfe- und Dienstleistungen
 § 18. Die gebührenpflichtigen Hilfe- und Dienstleistungen werden in
 einer separaten Gebührenverordnung festgelegt.
@@ -217,19 +205,8 @@ Personen an.
 Die Feuerwehr erstattet der Steuerverwaltung jeweils zu Beginn des
 Jahres die für die Erhebung der Ersatzabgabe erforderlichen Meldungen.
 Fälligkeit und Zinsausgleich
-§ 21.4) Für die Fälligkeit und den Zinsausgleich gelten die Bestimmungen des Gesetzes und der Verordnung über die direkten Steuern
+§ 21.5) Für die Fälligkeit und den Zinsausgleich gelten die Bestimmungen des Gesetzes und der Verordnung über die direkten Steuern
 sinngemäss.
-
-4)
-
-§ 21 in der Fassung des RRB vom 19. 12. 2000 (wirksam seit 1. 1. 2001).
-
-5
-1. 10. 2004 68
-
-590.110
-
-Feuerwehr / Feuerpolizei
 
 vi. schlussbestimmungen
 Aufhebung bisheriger Vorschriften
@@ -241,4 +218,12 @@ b) das Reglement betreffend die Löschkommission vom 25. Oktober
 Diese Verordnung ist zu publizieren; sie tritt rückwirkend auf den
 1. Januar 1981 in Wirksamkeit.
 
-6
+4)
+
+§ 17 aufgehoben durch Ziff. II des RRB vom 20. 12. 2005 (wirksam seit 25. 12.
+2005).
+5)
+§ 21 in der Fassung des RRB vom 19. 12. 2000 (wirksam seit 1. 1. 2001).
+
+5
+1. 1. 2006 72
