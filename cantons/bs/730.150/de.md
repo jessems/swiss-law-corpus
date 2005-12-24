@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2005-06-26"
-source: "https://www.lexfind.ch/tolv/16776/de"
+version: "2005-12-25"
+source: "https://www.lexfind.ch/tolv/16782/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ sowie Bau- und Strassenlinien im Plan einzutragen sind.
 
 I
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -120,7 +120,7 @@ Systematischen Gesetzessammlung
 
 III
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 leere Seite
 
@@ -206,7 +206,7 @@ Hardstrasse und der Sevogelstrasse (rote Punkte im Zonenplan). Vom 13. August 19
 
 V
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -359,7 +359,7 @@ Seite
 
 VII
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -495,7 +495,7 @@ Seite
 
 IX
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -664,7 +664,7 @@ Titel gekürzt.
 
 XI
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -837,7 +837,7 @@ Schwarzpark. Vom 5. Juni 1996 . . . . . . . . . . . . . . . . . . . . . .
 134
 XIII
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -943,6 +943,7 @@ Nr.
 172
 
 173
+174
 
 730.150
 Seite
@@ -967,6 +968,9 @@ Erlenstrasse, Riehenring, Wiese. Vom 9. Juni 2004 . . . . . .
 GRB betreffend Erlass eines Bebauungsplans für das
 Areal Markthalle Steinentorberg, Viaduktstrasse, Innere
 Margarethenstrasse. Vom 11. Mai 2005 . . . . . . . . . . . . . . .
+GRB betreffend Zonenänderung, Änderung der Lärmempfindlichkeitsstufen und Festsetzung eines Bebauungsplans im Bereich Flughafen-, Neudorfstrasse und Im
+Wasenboden (Areal Flughafenstrasse).
+Vom 9. November 2005 . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 159
 161
@@ -979,9 +983,11 @@ Margarethenstrasse. Vom 11. Mai 2005 . . . . . . . . . . . . . . .
 169
 178
 
+180
+
 XV
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 leer
 
@@ -1044,7 +1050,7 @@ Nr.
 
 XVII
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -1181,7 +1187,7 @@ Nr.
 
 XIX
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -1254,6 +1260,7 @@ Spezielle Bauvorschriften / Bebauungspläne: Alphabetisches Register Basel
 Flughafenstrasse / Friedmattweglein / Milchsuppenfeld, vorderes Luzernerring / Lachenstrasse . . . . . . . . . . . . . . . . . . . . . . . .
 Flughafenstrasse / Friedrich Miescher-Strasse / Im Burgfelderhof / Psychiatrische Universitätsklinik (Areal) / Milchsuppe
 (Areal) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Flughafenstrasse / Neudorfstrasse / Im Wasenboden (Areal) . .
 Friedmattweglein / Milchsuppenfeld, vorderes / Luzernerring /
 Lachenstrasse / Flughafenstrasse . . . . . . . . . . . . . . . . . . . . . . .
 Friedrichstrasse / Karger AG (Areal) / Allschwilerstrasse . . . . .
@@ -1292,6 +1299,7 @@ Nr.
 53
 
 145
+174
 53
 170
 145
@@ -1316,7 +1324,7 @@ Nr.
 
 XXI
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -1423,6 +1431,7 @@ Im Spitzacker / Seltisbergerstrasse / Seltisbergerweglein / Zur
 Gempenfluh / Vorderer Jakobsberg (Gebiet) / Birseckstrasse
 / Birseckweglein / Hofweglein / Bürenfluhstrasse / Emil
 Angst-Strasse / Giornicostrasse / Hochwaldstrasse . . . . . . . . .
+Im Wasenboden / Flughafenstrasse / Neudorfstrasse (Areal) . .
 
 5)
 
@@ -1452,12 +1461,13 @@ Nr.
 94
 
 149
+174
 
 Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
 2004 (wirksam seit 24. 6. 2004).
 XXIII
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -1601,7 +1611,7 @@ Messeplatz / Riehenring / Riehenstrasse / Rosentalstrasse /Mattenstrasse / Messe
 
 XXV
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -1678,6 +1688,7 @@ Spezielle Bauvorschriften / Bebauungspläne: Alphabetisches Register Basel
 Nauenstrasse / Münchensteinerstrasse / Gleisareal / Bahnhof
 SBB Masterplan / Peter Merian-Strasse . . . . . . . . . . . . . . . . . .
 Neubadstrasse / Bundesstrasse / Paulusgasse (Westseite) / Arnold Böcklin-Strasse / Steinenring / Bundesplatz (Südseite) .
+Neudorfstrasse / Im Wasenboden / Flughafenstrasse (Areal) . .
 Oberer Batterieweg / Oscar Frey-Strasse / Arbedostrasse / Beim
 Buremichelskopf / Faidostrasse / Friedrich Oser-Strasse / Marignanostrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Oberwilerstrasse / Rümelinbach / SNCF: Bahneinschnitt / Dorenbachviadukt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1702,8 +1713,7 @@ Lindenhofstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Petersgraben / Spitalstrasse / Schanzenstrasse / Hebelstrasse /
 Universitätsspital7) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 7)
-Picassoplatz
-(Liegenschaft Nr. 8) / Dufourstrasse / Brunngässlein . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Picassoplatz (Liegenschaft Nr. 8) / Dufourstrasse / Brunngässlein . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Postbetriebsgebäude Basel 2 / Nauenstrasse / Gartenstrasse /
 Peter Merian-Strasse / Centralbahnstrasse / Bahnhof SBB
 (Areal) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1721,6 +1731,7 @@ Nr.
 
 135
 118
+174
 129
 13
 97a
@@ -1744,7 +1755,7 @@ Nr.
 Siehe Fussnote 5.
 XXVII
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -1890,7 +1901,7 @@ Nr.
 Siehe Fussnote 5.
 XXIX
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -2035,7 +2046,7 @@ Nr.
 Siehe Fussnote 5.
 XXXI
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -2149,7 +2160,7 @@ Nr.
 
 XXXIII
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -2264,7 +2275,7 @@ Nr.
 
 XXXV
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -2377,7 +2388,7 @@ Nr.
 
 XXXVII
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -2498,7 +2509,7 @@ Nr.
 
 XXXIX
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -2613,7 +2624,7 @@ Nr.
 
 XLI
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -2715,7 +2726,7 @@ Nr.
 
 XLIII
 
-1. 10. 2005 71
+1. 1. 2006 72
 
 Spezielle Bauvorschriften
 
@@ -5101,6 +5112,31 @@ Amtes für Kantons- und Stadtplanung vom 31. Mai 1966 für die
 Überbauung verbindlich. Die blau schraffierten Flächen sind öffentlich zugänglich. Das zuständige Departement wird ermächtigt, Abweichungen von diesem Plan zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.2)
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
+69
+1. 5. 1998
+1)
+
+49
+
+Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz
+
+Spezielle Bauvorschriften
+
+730.150
+
+98a
+Basel
+Stadttheater Basel / Theaterstrasse
+GRB vom 11. Mai 1967
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission,
+1.
+2.
+erklärt:
+3. gestützt auf § 8 des Hochbautengesetzes1), den Plan Nr. 9150 des
+Amtes für Kantons- und Stadtplanung vom 31. Mai 1966 für die
+Überbauung verbindlich. Die blau schraffierten Flächen sind öffentlich zugänglich. Das zuständige Departement wird ermächtigt, Abweichungen von diesem Plan zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.2)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
+
 1)
 
 Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz
@@ -7378,7 +7414,7 @@ SG 730.100.
 Wirksam seit 7. 6. 1998.
 
 139
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -7410,16 +7446,16 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-157
+1571)
 Basel
 Messe Basel (Areal Messeturm), Messeplatz, Riehenring,
 Riehenstrasse, Rosentalstrasse, Mattenstrasse
 GRB vom 16. Dezember 1999
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai
-19391), beschliesst:
-1.2) Der Bebauungsplan Nr. 12623 in der Fassung des Hochbau- und
+19392), beschliesst:
+1.3) Der Bebauungsplan Nr. 12623 in der Fassung des Hochbau- und
 Planungsamtes vom 27. August 2001 wird innerhalb des bezeichneten Perimeters festgesetzt.
-2.3) Zum Überbauungsplan werden folgende speziellen Bauvorschriften erlassen:
+2.4) Zum Überbauungsplan werden folgende speziellen Bauvorschriften erlassen:
 2.1. Im Baubereich A darf ein Gebäude für das Service Center der
 Messe Basel, Büro- und Hotelnutzung mit 31 Vollgeschossen und
 einer maximalen Gebäudehöhe von 105 m (inkl. sämtlicher Dachaufbauten) erstellt werden.
@@ -7433,22 +7469,23 @@ erstellt werden. Ein Dachgeschoss ist nicht zulässig. Das Erdgeschoss ist für 
 2.7. Das zuständige Departement wird ermächtigt, Abweichungen von
 den Bauvorschriften zuzulassen, sofern dadurch das Gesamtkonzept der Bebauung nicht beeinträchtigt wird.
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
-und wird nach Eintritt der Rechtskraft wirksam.4)
-
+und wird nach Eintritt der Rechtskraft wirksam.5)
 1)
 
+Gegen den Bebauungsplan Nr. 157 ist beim Verwaltungsgericht ein Beschwerdeverfahren hängig.
+2)
 SG 730.100.
+3)
 Ziff. 1 in der Fassung des GRB vom 8. 5. 2002 (wirksam seit 27. 6. 2002).
+4)
 Ziff. 2.4 und 2.5 in der Fassung des GRB vom 8. 5. 2002 (wirksam seit 27. 6.
 2002); Ziff. 2.6 eingefügt durch denselben GRB; dadurch wurde die bisherige
 Ziff. 2.6 zu Ziff. 2.7.
-4)
+5)
 Wirksam seit 3. 2. 2000.
-2)
-3)
 
 141
-1. 10. 2005 71
+1. 5. 2006 73
 
 730.150
 
@@ -7514,7 +7551,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird nach Eintritt der Rechtskraft wirksam.2)
 
 143
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -7589,7 +7626,7 @@ SG 730.100.
 GRB Nr. 146.
 
 145
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -7663,7 +7700,7 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 4. 3. 2001.
 
 147
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -7728,7 +7765,7 @@ Referendum.2)
 Wirksam seit 26. 11. 2001.
 
 149
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -7818,7 +7855,7 @@ Nahwärmeverbundes ein Gesamtenergiekonzept einzureichen.
 SG 730.100.
 
 151
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -7875,7 +7912,7 @@ SG 730.100.
 SG 780.100.
 
 153
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -7940,7 +7977,7 @@ der mindestens ihrer Tiefe entspricht.
 SG 730.100.
 
 155
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -8018,7 +8055,7 @@ des zuständigen Departements nicht gelöscht werden darf, im
 Grundbuch einzutragen.
 
 157
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -8077,7 +8114,7 @@ brückenartigen Rampen zu erschliessen. Die Rampen dürfen maximal die Breite de
 SG 730.150.
 
 159
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -8143,7 +8180,7 @@ SG 730.100.
 Wirksam seit 9. 9. 2004.
 
 161
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -8231,7 +8268,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 5. 12. 2004.
 
 163
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -8298,7 +8335,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 23. 1. 2005.
 
 165
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -8356,7 +8393,7 @@ und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 6. 3. 2005.
 
 167
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -8432,7 +8469,7 @@ SG 730.100.
 SG 780.100.
 
 169
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -8499,7 +8536,7 @@ und 10 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des
 BPG zulässig. Ebenso darf im Bereich J4 das Erdgeschoss des Baubereichs J1 mit maximal 5 m Gebäudehöhe vergrössert werden.
 
 171
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -8570,7 +8607,7 @@ Zwischen den Baufeldern E und F ist ein öffentlicher Durchgang
 vom Stadtterminal zum Stadtpark anzuordnen und durch eine Dienstbarkeit zu sichern, welche ohne Zustimmung der Baubewilligungsbehörde weder geändert noch aufgehoben werden darf.
 
 173
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -8644,7 +8681,7 @@ Hochbau» sind einzuhalten.
 dem dannzumal aktuellen Stand des Wissens, des technisch Machbaren
 und des wirtschaftlich Zumutbaren im Rahmen eines Zielvereinbarungsprozesses festgelegt.
 175
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -8698,7 +8735,7 @@ Angenommen in der Volksabstimmung vom 27. Februar 2005.
 Wirksam seit 28. 2. 2005.
 
 177
-1. 10. 2005 71
+1. 1. 2006 72
 
 730.150
 
@@ -8751,4 +8788,65 @@ unterliegt dem fakultativen Referendum.2)
 Wirksam seit 26. 6. 2005.
 
 179
-1. 10. 2005 71
+1. 1. 2006 72
+
+730.150
+
+Hochbauten
+
+174
+Basel
+Flughafen-, Neudorfstrasse und Im Wasenboden (Areal
+Flughafenstrasse)
+GRB vom 9. November 2005
+Der Grosse Rat des Kantons Basel Stadt, nach Einsichtnahme in den
+Ratschlag des Regierungsrates Nr. 05.0203.01 vom 22. Februar 2005,
+gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes vom
+17. November 19991) und § 11 Abs. 5 des Umweltschutzgesetzes BaselStadt vom 13. März 19912) und nach dem mündlichen Antrag der Bauund Raumplanungskommission vom 9. November 2005, beschliesst:
+I. Zonenänderung
+Der Zonenänderungsplan Nr. 13 042 des Hochbau- und Planungsamts vom 25. März 2004 wird verbindlich erklärt.
+II.
+III. Festsetzung eines Bebauungsplans
+1. Der Bebauungsplan Nr. 13 043 des Hochbau- und Planungsamts vom
+25. März 2004 wird verbindlich erklärt.
+2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
+a) Im gesamten Bereich des Bebauungsplans gelten die Höhenbeschränkungen der Zone 4.
+b) Hochbauten müssen gegen die Grundstücksgrenze entlang der
+Flughafen- und Neudorfstrasse einen Abstand von mindestens
+2,5 Metern einhalten. Davon ausgenommen sind Dachvorsprünge
+mit einer Lichtraumhöhe von mindestens 4,5 Metern. Diese dürfen bis maximal einen Meter an die Grundstücksgrenze heran gebaut werden.
+c) Im Bereich der Nationalstrasse N2 Nordtangente (C) dürfen Bauten und Anlagen bis zur Höhenkote von 258,5 m ü. M. erstellt werden. Die Art. 22 bis 24 des Nationalstrassengesetzes (NSG) und
+die ergänzenden Bestimmungen in der Nationalstrassenverordnung bleiben vorbehalten, insbesondere die Bewilligung zu Baugesuchen.
+d) Im Bereich der Leitungstunnel (D) dürfen keine Bauten erstellt
+werden. Anlagen dürfen den Betrieb und Unterhalt des Leitungstunnels nicht beeinträchtigen. Unterirdische Bauten und Anlagen
+müssen zum Leitungstunnel (D) einen Abstand von mindestens
+einem Meter einhalten.
+
+1)
+2)
+
+SG 730.100.
+SG 780.100.
+
+180
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+e) Zwischen den im Bebauungsplan bezeichneten Punkten A und B
+muss ein mindestens zwei Meter breiter Fussweg vorhanden sein.
+Bei Punkt A muss der Weg an den bestehenden Fussweg zur
+Hagenaustrasse anknüpfen, bei Punkt B an das vorhandene Trottoir entlang der Flughafenstrasse.
+3. Das zuständige Departement kann ausnahmsweise Abweichungen
+vom Bebauungsplan zulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
+IV.
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
+und wird nach Eintritt der Rechtskraft wirksam.3)
+
+3)
+
+Wirksam seit 25. 12. 2005.
+
+181
+1. 1. 2006 72
