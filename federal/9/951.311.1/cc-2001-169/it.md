@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/169"
 title: "Ordinanza della CFB del 24 gennaio 2001 sui fondi d'investimento (OFI-CFB)"
 short: "OFI-CFB"
 lang: "it"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/169/20050401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-169-20050401-it-pdf-a.pdf"
+version: "2005-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/169/20051231/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-169-20051231-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui fondi d’investimento
 951.311.1
 
 (OFI-CFB)
-del 24 gennaio 2001 (Stato 22 marzo 2005)
+del 24 gennaio 2001 (Stato 29 novembre 2005)
 
 La Commissione federale delle banche (CFB),
 visti gli articoli 43 capoverso 2 e 53 capoverso 4 della legge federale del 18 marzo
@@ -55,13 +55,13 @@ RS 951.31
 2
 RS 951.311
 3
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 4
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 5
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 1
@@ -125,13 +125,13 @@ oppure destinatario della garanzia in un credit default swap); in caso di
 
 2
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 Fondi d'investimento - O della CFB
@@ -195,11 +195,11 @@ r.
 Fuori borsa (OTC, Over The Counter): operazioni fuori borsa o su un altro
 mercato regolamentato e accessibile al pubblico.
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Introdotta dal n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Introdotta dal n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 3
@@ -281,9 +281,9 @@ c.
 
 Politica del rischio:
 1. derivati che possono essere utilizzati,
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 Fondi d'investimento - O della CFB
@@ -350,9 +350,9 @@ un contratto quadro standardizzato che risponda agli standard internazionali vig
 15
 16
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 5
@@ -496,13 +496,13 @@ a.
 per opzioni call, future e forward venduti, nonché per swap: al prodotto del
 numero di contratti per il valore contrattuale;
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Introdotto dal n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Introdotto dal n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 7
@@ -589,11 +589,11 @@ dei rischi ivi connessi.
 
 8
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Abrogato dal n. I dell'O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
+Abrogato dal n. I dell’O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
 (RU 2005 1449).
 
 Fondi d'investimento - O della CFB
@@ -658,11 +658,11 @@ la modified duration del portafoglio obbligazionario, compresi i derivati su
 tassi d’interesse utilizzati, non supera mai l’8 per cento. Il regolamento del
 fondo può stabilire un valore più alto o più basso.
 
-Introdotto dal n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Introdotto dal n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 9
@@ -741,11 +741,11 @@ b.
 Le posizioni in derivati ad aumento d’impegno di una combinazione non
 devono essere coperte da mezzi monetari.
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Introdotto dal n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Introdotto dal n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 Fondi d'investimento - O della CFB
@@ -898,11 +898,11 @@ a.33 per future e forward acquistati o swap (parte ad aumento d’impegno): il p
 
 12
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 Fondi d'investimento - O della CFB
@@ -972,13 +972,13 @@ colati sulla base dei valori di rimpiazzo attuali.
 35
 36
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 13
@@ -1002,7 +1002,7 @@ Pareggio
 quantità e le specifiche contrattuali sono identiche, per tali posizioni in derivati non
 sussiste alcun obbligo di copertura ai sensi degli articoli 9 e 11 ed esse non devono
 essere considerate nelle limitazioni d’investimento legali e regolamentari.
-2 Per la controparte di tali derivati restano validi gli articoli 16-18.
+2 Per la controparte di tali derivati restano validi gli articoli 16–18.
 
 Art. 2039
 
@@ -1039,11 +1039,11 @@ maturati durante il prestito.
 14
 
 RS 952.02
-Abrogato dal n. I dell'O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
+Abrogato dal n. I dell’O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 Fondi d'investimento - O della CFB
@@ -1101,7 +1101,7 @@ feriali bancari.
 
 41
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 15
@@ -1178,9 +1178,9 @@ f.
 è escluso il rischio di compensazione dei valori mobiliari prestati con crediti
 del mutuatario o dell’intermediario.
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 Fondi d'investimento - O della CFB
@@ -1247,11 +1247,11 @@ i seguenti obblighi:
 45
 46
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 17
@@ -1323,11 +1323,11 @@ d.
 Interesse repo: differenza fra il prezzo di vendita e quello d’acquisto di
 valori mobiliari.
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 Fondi d'investimento - O della CFB
@@ -1389,7 +1389,7 @@ a.
 valori mobiliari a interesse fisso o variabile della Confederazione, dei
 Cantoni e dei Comuni;
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 19
@@ -1451,13 +1451,13 @@ effettiva del repo è illimitata.
 
 20
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 Fondi d'investimento - O della CFB
@@ -1526,7 +1526,7 @@ a.
 Provvede a un’esecuzione, sicura e conforme al contratto, dell’operazione di
 pensione.
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 21
@@ -1596,7 +1596,7 @@ patrimoniale, sotto la posta «Impegni da operazioni di pensione» al valore che
 
 22
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
 
 Fondi d'investimento - O della CFB
@@ -1631,7 +1631,7 @@ sono applicabili per analogia anche agli altri fondi d’investimento.
 singoli casi motivati, l’autorità di vigilanza può ammettere eccezioni a tali
 prescrizioni.
 
-Titolo 2: Contabilità e conto annuale
+Titolo 2: Rendiconto e obblighi di pubblicazione57
 Capitolo 1: Contabilità
 Art. 46
 
@@ -1654,24 +1654,29 @@ l’autorità di vigilanza possano ricostituirle e verificarle.
 4 Essa garantisce che i valori base vincolati a operazioni su strumenti finanziari deri-
 
 vati, al prestito di valori mobiliari e a operazioni di pensione siano riconoscibili.
-5 Essa presenta il conto patrimoniale e il conto economico secondo il principio del
+57
 
-giorno di chiusura del conto.
+Nuovo testo giusta il n. I dell’O della CFB del 27 set. 2005, in vigore dal 31 dic. 2005
+(RU 2005 5217).
+
 23
 
 951.311.1
 
 Credito
 
-6 Gli attivi e i passivi nonché i redditi e le uscite non possono, salvo prescrizioni
-particolari, essere compensati.
+5 Essa presenta il conto patrimoniale e il conto economico secondo il principio del
 
+giorno di chiusura del conto.
+6 Gli attivi e i passivi nonché i redditi e le uscite non possono, salvo prescrizioni
+
+particolari, essere compensati.
 Art. 47
 
 Struttura minima dei piani contabili
 
 Entro i limiti delle disposizioni dell’articolo 46, la direzione è libera di organizzare i
-piani contabili. Questi devono tuttavia contenere almeno le voci previste negli articoli 48-50.
+piani contabili. Questi devono tuttavia contenere almeno le voci previste negli articoli 48–50.
 Art. 48
 
 Fondi in valori mobiliari
@@ -1680,11 +1685,11 @@ I piani contabili dei fondi in valori mobiliari contengono almeno le seguenti vo
 1.
 1.1
 1.2
-1.357
+1.358
 
 1.3.2
 1.3.3
-1.458
+1.459
 1.5
 1.6
 1.7
@@ -1699,7 +1704,7 @@ nonché altri titoli e diritti di credito
 Azioni e altri titoli e diritti di partecipazione
 Quote di altri fondi di investimento
 Altri investimenti
-...59
+...60
 Strumenti finanziari derivati
 Utile e perdite di capitale realizzati, accumulati (saldo debitore)
 
@@ -1728,36 +1733,37 @@ Operazioni fuori bilancio
 4.
 4.1
 4.2
-4.3
-4.4
 
 Redditi
 Redditi degli investimenti
 Altri redditi
-Pagamenti dei sottoscrittori per acquisizione del diritto ai redditi trascorsi
-Utile e perdite di capitale realizzati (saldo creditore)
-
-5.
-
-Uscite
 
 1.3.1
 
-57
 58
 59
+60
 
 24
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Abrogato dal n. I dell'O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
+Abrogato dal n. I dell’O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
 (RU 2005 1449).
 
 Fondi d'investimento - O della CFB
 
+951.311.1
+
+4.3
+4.4
+
+Pagamenti dei sottoscrittori per acquisizione del diritto ai redditi trascorsi
+Utile e perdite di capitale realizzati (saldo creditore)
+
+5.
 5.1
 5.2
 5.3
@@ -1765,10 +1771,8 @@ Fondi d'investimento - O della CFB
 5.5
 5.6
 5.7
-Art. 49
 
-951.311.1
-
+Uscite
 Interessi passivi
 Spese di revisione
 Rimunerazioni regolamentari alla direzione del fondo
@@ -1776,6 +1780,9 @@ Rimunerazioni regolamentari alla banca depositaria
 Altre uscite
 Redditi pagati ai partecipanti uscenti, al momento del riscatto
 Utile e perdite di capitale realizzati (saldo debitore)
+
+Art. 49
+
 Altri fondi d’investimento
 
 La struttura minima dei piani contabili per i fondi in valori mobiliari (art. 48) è
@@ -1839,21 +1846,26 @@ Pigioni
 Interessi per il periodo d’avviamento, portati all’attivo
 Redditi delle partecipazioni
 Interessi sugli anticipi fatti alle società immobiliari
-Altri redditi
-Pagamenti dei sottoscrittori per acquisizione del diritto ai redditi trascorsi
-Utile e perdite di capitale realizzati (saldo creditore)
 
 3.2
 3.3
 3.4
 3.5
-3.6
-3.7
-3.8
 
 25
 
 951.311.1
+
+Credito
+
+3.6
+3.7
+3.8
+
+Altri redditi
+Pagamenti dei sottoscrittori per acquisizione del diritto ai redditi trascorsi
+Utile e perdite di capitale realizzati (saldo creditore)
+
 4.
 4.1
 4.2
@@ -1869,8 +1881,6 @@ Utile e perdite di capitale realizzati (saldo creditore)
 4.12
 4.13
 4.14
-
-Credito
 
 Uscite
 Interessi ipotecari (compresi gli interessi di prestiti garantiti da ipoteca)
@@ -1910,6 +1920,9 @@ quello corrispondente al valore contabile degli attivi di detta società, non è
 3 Nel conto economico non sono ammessi né la rivalutazione degli investimenti, né
 
 il loro ammortamento, salvo per:
+
+26
+
 a.
 
 le azioni gratuite che possono essere rivalutate fino ad un massimo determinato dal corso in vigore alla fine dell’anno contabile;
@@ -1926,18 +1939,17 @@ c.
 gli ammortamenti adeguati alle circostanze sugli immobili, compresi gli
 accessori.
 
+Fondi d'investimento - O della CFB
+
 Art. 53
+
+951.311.1
 
 Controllo delle quote e dei certificati
 
 1 La banca depositaria registra l’emissione e il riscatto di quote (comprese le fra-
 
 zioni) in un giornale, nel quale iscrive i seguenti dati:
-
-26
-
-Fondi d'investimento - O della CFB
-
 a.
 
 la data dell’emissione, rispettivamente del riscatto;
@@ -1945,8 +1957,6 @@ la data dell’emissione, rispettivamente del riscatto;
 b.
 
 il numero delle quote emesse, rispettivamente riscattate;
-
-951.311.1
 
 c.
 
@@ -2006,7 +2016,13 @@ Struttura minima del conto patrimoniale ed economico
 La direzione pubblica il conto patrimoniale al valore venale e il conto economico nel
 rapporto annuale e semestrale. Essi devono contenere almeno le posizioni di cui agli
 articoli 56-58.
+
+27
+
+951.311.1
 Art. 56
+
+Credito
 
 Fondi in valori mobiliari
 
@@ -2015,28 +2031,17 @@ almeno le seguenti posizioni:
 1.
 1.1
 
-Conto patrimoniale
-Averi bancari (compresi gli investimenti fiduciari presso banche terze),
-suddivisi in
-27
-
-951.311.1
-1.1.1
-1.1.2
-1.2
-1.3
-1.460
-
-Credito
-
 1.4.2
 1.4.3
-1.561
+1.562
 1.6
 1.7
 1.8
 1.9
 
+Conto patrimoniale
+Averi bancari (compresi gli investimenti fiduciari presso banche terze),
+suddivisi in
 Averi bancari a vista
 Averi bancari a termine
 Strumenti del mercato monetario
@@ -2048,7 +2053,7 @@ nonché altri titoli e diritti di credito
 Azioni e altri titoli e diritti di partecipazione
 Quote di altri fondi di investimento
 Altri investimenti
-...62
+...63
 Strumenti finanziari derivati
 Altri valori patrimoniali
 Patrimonio globale del fondo
@@ -2066,6 +2071,11 @@ Patrimonio netto del fondo
 Numero di quote in circolazione
 Valore d’inventario di ogni quota
 
+1.1.1
+1.1.2
+1.2
+1.3
+1.461
 1.4.1
 
 2.
@@ -2075,11 +2085,9 @@ Valore d’inventario di ogni quota
 2.4
 2.5
 2.6
-2.7
-
-60
 61
 62
+63
 
 28
 
@@ -2096,31 +2104,32 @@ Indicazioni sugli impegni gravanti, alla data del bilancio, il patrimonio
 del fondo, compresi i depositi di margine per contratti sugli strumenti
 finanziari derivati (art. 35 OFI)
 Indicazioni sul genere e sulla quantità di valori mobiliari prestati, alla
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Abrogato dal n. I dell’O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
+(RU 2005 1449).
+
+Fondi d'investimento - O della CFB
+
+951.311.1
+
 data del bilancio, e sull’ammontare delle commissioni incassate, durante
 l’esercizio, mediante il prestito di valori mobiliari
 Indicazioni sul genere e sulla quantità dei valori mobiliari dati in pensione
 alla data del bilancio.
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
-(RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
-(RU 2005 1449).
-Abrogato dal n. I dell'O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
-(RU 2005 1449).
-
-Fondi d'investimento - O della CFB
-
+2.7
 3.
 3.1
 3.2
 3.3
-3.463
+3.464
 3.4.1
 
-951.311.1
-
 3.4.3
-3.564
+3.565
 3.6
 3.7
 3.8
@@ -2137,7 +2146,7 @@ Azioni e altri titoli e diritti di partecipazione, compresi i redditi delle azio
 gratuite
 Quote di altri fondi di investimento
 Redditi di altri investimenti
-...65
+...66
 Altri redditi
 Pagamenti dei sottoscrittori per acquisizione del diritto ai redditi trascorsi
 Totale dei redditi
@@ -2179,20 +2188,21 @@ economico (comprese le operazioni fuori bilancio) per i fondi in valori mobiliar
 conto patrimoniale e nel loro conto economico anche gli investimenti per loro
 ammissibili (art. 43 OFI).
 
-63
 64
 65
+66
 
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1449).
-Abrogato dal n. I dell'O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
+Abrogato dal n. I dell’O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
 (RU 2005 1449).
 
 29
 
 951.311.1
+
 Art. 58
 
 Credito
@@ -2278,19 +2288,18 @@ Totale dei redditi
 3.9
 3.10
 3.11
-3.11.1
 
 meno:
 Interessi ipotecari (compresi gli interessi di prestiti garantiti da ipoteca)
 Alti interessi passivi
 Manutenzione e riparazioni
 Amministrazione di immobili, suddivisa in:
-spese per immobili
 
 30
 
 Fondi d'investimento - O della CFB
 
+3.11.1
 3.11.2
 3.12
 3.13
@@ -2308,6 +2317,7 @@ Fondi d'investimento - O della CFB
 
 951.311.1
 
+spese per immobili
 spese d’amministrazione
 Spese di stima e di revisione
 Ammortamenti su immobili
@@ -2328,6 +2338,71 @@ Art. 59
 Utilizzazione del risultato economico
 
 La direzione del fondo presenta l’utilizzazione del risultato economico conformemente alle prescrizioni dell’articolo 70 OFI.
+
+Capitolo 3:67 Prospetto semplificato per fondi in valori mobiliari
+Art. 59a
+
+Contenuto
+
+1 Il prospetto semplificato per fondi in valori mobiliari contiene, oltre alle infor-
+
+mazioni di cui all’Allegato II dell’articolo 77a OFI, le indicazioni seguenti:
+a.
+
+l’impiego previsto delle commissioni di gestione suddiviso nelle componenti
+direzione, gestione di fortuna (Asset Management) e distribuzione;
+
+b.
+
+l’eventuale commissione di performance (Performance Fee);
+
+c.
+
+il coefficiente dei costi totali imputati man mano al patrimonio del fondo
+(TER68);
+
+d.
+
+la frequenza di rotazione del portafoglio (PTR69).
+
+2 Le indicazioni del capoverso 1 lettere a–c sono pubblicate per ogni classe di quote
+
+di fondi in valori mobiliari o segmenti di fondi in valori mobiliari con più classi di
+quote.
+
+67
+68
+69
+
+Introdotto dal n. I dell’O della CFB del 27 set. 2005, in vigore dal 31 dic. 2005
+(RU 2005 5217).
+Total Expense Ratio
+Portfolio Turnover Rate
+
+31
+
+951.311.1
+Art. 59b
+
+Credito
+
+Fondi in valori mobiliari con segmenti multipli rispettivamente
+con diverse classi di quote
+
+1 I fondi in valori mobiliari a segmenti multipli possono pubblicare per ogni segmen-
+
+to un prospetto semplificato separato. Se tutti i segmenti figurano in un prospetto
+semplificato, le indicazioni secondo l’articolo 59a capoverso 1 devono essere riportate per ogni segmento.
+2 I fondi in valori mobiliari o i segmenti di fondi in valori mobiliari con più classi di
+
+quote pubblicano nello stesso prospetto semplificato le indicazioni relative a ogni
+classe di quote.
+Art. 59c
+
+Modifiche
+
+La direzione adegua il prospetto semplificato a ogni modifica essenziale, ma almeno
+una volta all’anno.
 
 Titolo 3: Revisione e rapporto di revisione
 Capitolo 1: Revisione
@@ -2360,17 +2435,18 @@ Revisione intermedia
 
 di revisione deve effettuare, senza preavviso, almeno una revisione
 intermedia l’anno.
-31
-
-951.311.1
-
-Credito
 
 2 Esso deve in particolare verificare se:
 
 a.
 
+32
+
 la contabilità è tenuta regolarmente;
+
+Fondi d'investimento - O della CFB
+
+951.311.1
 
 b.
 
@@ -2422,7 +2498,7 @@ ordinanze e al regolamento del fondo.
 
 servanza delle condizioni per l’autorizzazione quale banca depositaria e segnatamente su:
 
-32
+70
 
 a.
 
@@ -2438,14 +2514,18 @@ c.
 
 le persone della banca depositaria responsabili per le attività inerenti al fondo (art. 17 LFI; art. 19 OFI);
 
-Fondi d'investimento - O della CFB
-
-951.311.1
-
 d.
 
 l’adeguatezza dell’organizzazione dell’amministrazione dei depositi (art. 19
-LFI, art. 44 lett. p dell’Ordinanza del 17 maggio 197266 sulle banche);
+LFI, art. 44 lett. p dell’Ordinanza del 17 maggio 197270 sulle banche);
+
+RS 952.02
+
+33
+
+951.311.1
+
+Credito
 
 e.
 
@@ -2471,7 +2551,7 @@ h.
 la correttezza delle emissioni e dei riscatti delle quote del fondo (art. 19
 cpv. 3 LFI);
 
-i.67 la correttezza del controllo delle quote e dei certificati di quote (art. 53 OFICFB);
+i.71 la correttezza del controllo delle quote e dei certificati di quote (art. 53 OFICFB);
 j.
 
 la sicurezza della custodia dei certificati non emessi (art. 19 cpv. 3 LFI);
@@ -2503,25 +2583,22 @@ revisione della direzione del fondo.
 2 L’ufficio di revisione della banca depositaria consegna annualmente all’ufficio di
 
 revisione della direzione del fondo un rapporto alla data di chiusura del fondo
-
-66
-67
-
-RS 952.02
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
-(RU 2005 1449).
-
-33
-
-951.311.1
-
-Credito
-
 d’investimento sui risultati dei controlli effettuati; le eventuali irregolarità e riserve
 devono essere contenute nel rapporto concernente la revisione della banca.
 3 L’ufficio di revisione della direzione prende in considerazione i risultati di questo
 
 rapporto nell’ambito dei propri controlli.
+71
+
+34
+
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+Fondi d'investimento - O della CFB
+
+951.311.1
+
 4 Esso può richiedere all’ufficio di revisione della banca depositaria informazioni
 
 complementari a quelle prescritte dall’articolo 62 capoverso 2.
@@ -2563,9 +2640,6 @@ Devono contenere tutte le constatazioni essenziali per le persone destinatarie.
 2 I rapporti di revisione contengono all’inizio un riassunto dei risultati della revisio-
 
 ne intermedia e di quella finale riguardo a:
-
-34
-
 a.
 
 irregolarità e riserve con indicazione dei corrispondenti passaggi del rapporto;
@@ -2578,14 +2652,16 @@ c.
 
 irregolarità o riserve, assegnazione di termini dell’anno precedente.
 
-Fondi d'investimento - O della CFB
-
-951.311.1
-
 3 L’ufficio di revisione menziona nel rapporto se ha ottenuto senza difficoltà le in-
 
 formazioni e i documenti richiesti alla direzione del fondo, alla banca depositaria e
 alle società immobiliari facenti parte del fondo di investimento immobiliare.
+
+35
+
+951.311.1
+
+Credito
 
 Sezione 2: Rapporto di revisione sul fondo d’investimento
 Art. 66
@@ -2614,6 +2690,9 @@ Indicazioni di conformità
 
 di tavola sinottica con gli apprezzamenti «sì», «no» o «n/a» (non applicabile) sulle
 seguenti specifiche fattispecie riguardanti i fondi d’investimento:
+
+36
+
 a.
 
 l’osservanza del dovere di lealtà (art. 12 e 20 LFI; art. 14 e 51 OFI);
@@ -2633,23 +2712,19 @@ LFI; art. 33 OFI; .art. 31 e seguenti OFI-CFB);
 art. 35 OFI);
 7. l’ammissibilità di tecniche e strumenti d’investimento (art. 34 cpv. 2
 lett. e LFI; art. 36 OFI, art. 1 segg.);
-8. la ripartizione degli investimenti (art. 33 e 37 LFI; art. 29, 37-41 e 46
+8. la ripartizione degli investimenti (art. 33 e 37 LFI; art. 29, 37–41 e 46
 OFI);
-
-35
-
-951.311.1
-
-Credito
-
-9.
-
-l’ammissibilità degli investimenti per gli altri fondi d’investimento
+9. l’ammissibilità degli investimenti per gli altri fondi d’investimento
 e l’indicazione del rischio particolare nella pubblicità (art. 35 LFI;
 art. 42, 43 e 45 OFI);
 10. l’ammissibilità degli investimenti per i fondi immobiliari (art. 36 e 40
-LFI; art. 46-48 OFI);
-11. la conclusione di operazioni con strumenti finanziari derivati (art. 5-7);
+LFI; art. 46–48 OFI);
+11. la conclusione di operazioni con strumenti finanziari derivati (art. 5–7);
+
+Fondi d'investimento - O della CFB
+
+951.311.1
+
 c.
 
 la limitazione della cerchia degli investitori esclusivamente agli investitori
@@ -2709,17 +2784,23 @@ cpv. 1);
 2. l’esistenza dei valori iscritti nel conto patrimoniale del fondo d’investimento;
 3. la proprietà della direzione del fondo per quanto concerne i valori;
 n.
-36
+
+72
 
 la completezza e l’esattezza :
+1.72 del prospetto e, per i fondi in valori mobiliari, del prospetto semplificato (art. 50 LFI; art. 77 e 77a OFI),
+2. del prezzo d’emissione e del prezzo di riscatto (art. 51 LFI; art. 78
+OFI);
 
-Fondi d'investimento - O della CFB
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+37
 
 951.311.1
 
-1.68 del prospetto e, per i fondi in valori mobiliari, del prospetto semplificato (art. 50 LFI; art. 77 e 77a OFI),
-2. del prezzo d’emissione e del prezzo di riscatto (art. 51 LFI; art. 78
-OFI);
+Credito
+
 o.
 
 l’osservanza delle disposizioni relative al rapporto annuale e a quello semestrale (art. 48 LFI; art. 67 e segg. OFI);
@@ -2753,8 +2834,9 @@ posizioni del bilancio, del conto economico e dell’allegato nonché delle rela
 connessioni.
 2 Esso si pronuncia inoltre sulla:
 
-68
-69
+73
+
+38
 
 a.
 
@@ -2766,7 +2848,7 @@ b.
 razionalità e l’adeguatezza dell’organizzazione, in particolare per quanto
 riguarda:
 1. lo svolgimento dei compiti (art. 9 cpv. 4 e 11 LFI; art. 12 OFI);
-2.69 il Risk Management, il sistema di controllo interno (SCI), il servizio
+2.73 il Risk Management, il sistema di controllo interno (SCI), il servizio
 «Compliance» (art. 12 cpv. 2 OFI) e, per quanto esistente, la revisione
 interna;
 3. la separazione delle funzioni;
@@ -2774,17 +2856,6 @@ interna;
 cpv. 2 LFI);
 5. la collaborazione fra la direzione del fondo, i suoi mandatari e la banca
 depositaria (art. 9, 11, 17 e 19 LFI);
-
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
-(RU 2005 1449).
-Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
-(RU 2005 1449).
-
-37
-
-951.311.1
-
-Credito
 
 c.
 
@@ -2798,7 +2869,14 @@ e.
 
 eventuali reclami della clientela o processi pendenti.
 
+Nuovo testo giusta il n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+Fondi d'investimento - O della CFB
+
 Art. 69
+
+951.311.1
 
 Indicazioni di conformità
 
@@ -2867,22 +2945,12 @@ vigilanza (art. 22 cpv. 1 LFI);
 2. sono stati conclusi contratti scritti di distribuzione (art. 22 cpv. 1 OFI);
 
 m. la pubblicazione del rapporto dell’ufficio di revisione sul rendiconto annuale
-della direzione del fondo, senza riserva (Art. 729 CO70);
+della direzione del fondo, senza riserva (Art. 729 CO74);
 n.
-
-70
-
-38
 
 la ricezione di una dichiarazione di integralità per la revisione;
 
-RS 220
-
-Fondi d'investimento - O della CFB
-
 o.
-
-951.311.1
 
 la presa d’atto del rapporto di revisione dell’anno precedente, attestata dalle
 firme dei membri del consiglio di amministrazione della direzione del fondo.
@@ -2892,12 +2960,22 @@ firme dei membri del consiglio di amministrazione della direzione del fondo.
 plementari immediatamente dopo la tavola sinottica o, se segnalate con un rinvio, in
 un altro punto del rapporto di revisione.
 
+74
+
+RS 220
+
+39
+
+951.311.1
+
+Credito
+
 Titolo 4: Disposizioni finali
 Art. 70
 
 Circolari previgenti: abrogazione
 
-L’ordinanza della CFB del 27 ottobre 199471 sui fondi d’investimento è abrogata.
+L’ordinanza della CFB del 27 ottobre 199475 sui fondi d’investimento è abrogata.
 Art. 71
 
 Disposizioni transitorie
@@ -2910,7 +2988,7 @@ zioni dei fondi e le banche depositarie devono inoltrare congiuntamente i regola
 
 nuali, revisioni e rapporti di revisione si applicano alle chiusure di conti annuali
 successive all’entrata in vigore dell’ordinanza.
-Art. 71a72
+Art. 71a76
 
 Disposizioni transitorie delle modifiche del 24 novembre 2004
 
@@ -2924,23 +3002,46 @@ modificate.
 
 regolamenti di cui al capoverso 1, pubblicare e inoltrare all’autorità di vigilanza i
 prospetti dei fondi in valori mobiliari esistenti, adeguati alle disposizioni modificate.
+Art. 71b77
+
+Disposizioni transitorie relative alle modifiche
+del 27 settembre 2005
+
+1 I fondi in valori mobiliari, a prescindere dalla loro autorizzazione prima o dopo il
+
+1° agosto 2004, inoltrano per la prima volta entro il 31 dicembre 2005 un prospetto
+semplificato all’autorità di vigilanza. Le informazioni secondo l’articolo 59a capoverso 1 lettera a devono essere riportate nel prospetto semplificato se sono pubblicate per la prima volta nel prospetto completo, ma al più tardi entro il 31 dicembre
+2006.
+2 I fondi in valori mobiliari la cui richiesta di autorizzazione è pendente al momento
+
+dell’entrata in vigore delle presenti modifiche inoltrano tempestivamente un prospetto semplificato all’autorità di vigilanza dopo la loro entrata in vigore.
+
+75
+76
+77
+
+40
+
+[RU 1994 3125, 1996 711]
+Introdotto dal n. I dell’O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Introdotto dal n. I dell’O della CFB del 27 set. 2005, in vigore dal 31 dic. 2005
+(RU 2005 5217).
+
+Fondi d'investimento - O della CFB
+
 Art. 72
+
+951.311.1
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2001.
 
-71
-72
-
-[RU 1994 3125, 1996 711]
-Introdotto dal n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
-(RU 2005 1449).
-
-39
+41
 
 951.311.1
 
-40
+42
 
 Credito
