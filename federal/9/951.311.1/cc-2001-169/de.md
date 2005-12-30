@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/169"
 title: "Verordnung der EBK vom 24. Januar 2001 über die Anlagefonds (AFV-EBK)"
 short: "AFV-EBK"
 lang: "de"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/169/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-169-20050401-de-pdf-a.pdf"
+version: "2005-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/169/20051231/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-169-20051231-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung der EBK
 951.311.1
 
 (AFV-EBK)
-vom 24. Januar 2001 (Stand am 22. März 2005)
+vom 24. Januar 2001 (Stand am 29. November 2005)
 
 Die Eidgenössische Bankenkommission (EBK),
 gestützt auf die Artikel 43 Absatz 2 und 53 Absatz 4 des Bundesgesetzes
@@ -1575,7 +1575,7 @@ Derivate, Effektenleihe und Pensionsgeschäft
 
 Vorschriften zulassen.
 
-2. Titel: Buchführung und Jahresrechnung
+2. Titel: Rechenschaftsablage und Publikationspflichten55
 1. Kapitel: Buchführung
 Art. 46
 
@@ -1606,6 +1606,11 @@ Mindestgliederung der Kontenpläne
 Die Fondsleitung ist im Rahmen der Bestimmungen von Artikel 46 in der Gestaltung der Kontenpläne frei. Die Kontenpläne haben jedoch mindestens die Konten
 nach den Artikeln 48 - 50 zu umfassen.
 
+55
+
+Fassung gemäss Ziff. I der V der EBK vom 27. Sept. 2005, in Kraft seit 31. Dez. 2005
+(AS 2005 5217).
+
 23
 
 951.311.1
@@ -1623,7 +1628,7 @@ Die Kontenpläne für Effektenfonds weisen folgende Mindestgliederung auf:
 Geldmarktinstrumente
 Forderungen aus Pensionsgeschäften
 
-1.355
+1.356
 1.3.1
 
 Effekten (inkl. ausgeliehene und pensionierte Effekten), aufgeteilt in:
@@ -1638,8 +1643,8 @@ Angesammelte realisierte Kapitalgewinne und -verluste (Sollsaldo)
 
 1.3.2
 1.3.3
-1.456
-1.557
+1.457
+1.558
 1.6
 1.7
 
@@ -1681,9 +1686,9 @@ Realisierte Kapitalgewinne und -verluste (Habensaldo)
 5.6
 5.7
 
-55
 56
 57
+58
 
 24
 
@@ -1957,12 +1962,12 @@ Forderungen aus Pensionsgeschäften
 
 951.311.1
 
-1.458
+1.459
 1.4.1
 1.4.2
 1.4.3
-1.559
-1.660
+1.560
+1.661
 1.7
 1.8
 1.9
@@ -2019,9 +2024,9 @@ Angaben über Art und Umfang der am Bilanzstichtag in Pension gegebenen Effekten
 3.1
 3.2
 3.3
-58
 59
 60
+61
 
 28
 
@@ -2040,8 +2045,8 @@ Anlagefonds - V der EBK
 951.311.1
 
 3.4.3
-3.562
-3.663
+3.563
+3.664
 3.7
 3.8
 3.9
@@ -2083,7 +2088,7 @@ Realisierter Erfolg
 Nicht realisierte Kapitalgewinne und -verluste
 Gesamterfolg
 
-3.461
+3.462
 3.4.1
 3.4.2
 
@@ -2103,9 +2108,9 @@ Die Vermögens- und Erfolgsrechnung für Immobilienfonds weist folgende Mindestg
 1.1
 1.2
 1.3
-61
 62
 63
+64
 
 Kasse, Post- und Bankguthaben auf Sicht (einschliesslich Treuhandanlagen bei Drittbanken)
 Bankguthaben auf Zeit (einschliesslich Treuhandanlagen bei Drittbanken)
@@ -2225,16 +2230,85 @@ Anlagefonds - V der EBK
 3.22
 3.23
 3.24
-Art. 59
 
 951.311.1
 
 Realisierter Erfolg
 Nicht realisierte Kapitalgewinne und –verluste
 Gesamterfolg
+
+Art. 59
+
 Verwendung des Erfolges
 
 Die Fondsleitung weist die Verwendung des Erfolges gemäss den Gliederungsvorschriften nach Artikel 70 der AFV aus.
+
+3. Kapitel:65 Vereinfachter Prospekt für Effektenfonds
+Art. 59a
+
+Inhalt
+
+1 Der
+
+vereinfachte Prospekt für Effektenfonds enthält neben den Informationen
+gemäss Anhang II zu Artikel 77a der AFV folgende Angaben:
+a.
+
+die beabsichtigte Verwendung der Verwaltungskommission, aufgeschlüsselt
+nach den Bestandteilen Leitung, Vermögensverwaltung (Asset Management)
+und Vertrieb;
+
+b.
+
+eine allfällige erfolgsabhängige Kommission (Performance Fee);
+
+c.
+
+den Koeffizienten der gesamten, laufend dem Fondsvermögen belasteten
+Kosten (TER66);
+
+d.
+
+die Umschlagshäufigkeit des Portfolios (PTR67).
+
+2 Die Angaben nach Absatz 1 Buchstaben a–c sind für Effektenfonds oder Segmente
+
+von Effektenfonds mit mehreren Anteilsklassen für jede Anteilsklasse einzeln offen
+zu legen.
+Art. 59b
+
+Effektenfonds mit mehreren Segmenten bzw. mehreren
+Anteilsklassen
+
+1 Effektenfonds mit mehreren Segmenten dürfen für jedes Segment einen separaten
+
+vereinfachten Prospekt veröffentlichen. Werden alle Segmente in einem vereinfachten Prospekt wiedergegeben, so sind die Angaben nach Artikel 59a Absatz 1 für
+jedes Segment einzeln offen zu legen.
+2 Effektenfonds
+
+oder Segmente von Effektenfonds mit mehreren Anteilsklassen
+veröffentlichen im gleichen vereinfachten Prospekt die Angaben sämtlicher Anteilsklassen.
+
+65
+66
+67
+
+Eingefügt durch Ziff. I der V der EBK vom 27. Sept. 2005, in Kraft seit 31. Dez. 2005
+(AS 2005 5217).
+für Total Expense Ratio
+für Portfolio Turnover Rate
+
+31
+
+951.311.1
+Art. 59c
+
+Kredit
+
+Änderungen
+
+Die Fondsleitung passt den vereinfachten Prospekt bei wesentlichen Änderungen an,
+mindestens jedoch einmal jährlich.
 
 3. Titel: Revision und Revisionsbericht
 1. Kapitel: Revision
@@ -2267,6 +2341,8 @@ Revisionsstelle führt mindestens jährlich eine unangemeldete Zwischenrevision 
 
 2 Dabei prüft sie insbesondere, ob:
 
+32
+
 a.
 
 die Buchhaltung ordnungsgemäss geführt wird;
@@ -2289,12 +2365,6 @@ e.
 
 die Anlagevorschriften eingehalten werden;
 
-31
-
-951.311.1
-
-Kredit
-
 f.
 
 der Informationsfluss zwischen der Fondsleitung, der Depotbank und den
@@ -2303,6 +2373,10 @@ Beauftragten ordnungsgemäss funktioniert;
 g.
 
 die unbelehnten Schuldbriefe unbelastet von der Depotbank aufbewahrt werden.
+
+Anlagefonds - V der EBK
+
+951.311.1
 
 3 Ergibt die Zwischenrevision uneingeschränkte Ordnungsmässigkeit, so ist das Er-
 
@@ -2326,9 +2400,7 @@ Pflichten gemäss Gesetz, Verordnungen und Fondsreglement einhält.
 tung der Voraussetzungen für die Bewilligung als Depotbank, und zwar namentlich
 über:
 
-64
-
-32
+68
 
 a.
 
@@ -2347,7 +2419,7 @@ AFG; Art. 19 AFV);
 d.
 
 die Zweckmässigkeit der Organisation der Depotverwaltung (Art. 19 AFG;
-Art. 44 Bst. p der Bankenverordnung vom 17. Mai 197264);
+Art. 44 Bst. p der Bankenverordnung vom 17. Mai 197268);
 
 e.
 
@@ -2356,31 +2428,29 @@ AFG; Art. 20 AFV);
 
 f.
 
-die Zweckmässigkeit der Organisation der Depotbank hinsichtlich der Effektenleihe und des Pensionsgeschäfts und der Erfüllung der diesbezüglich
-übernommenen Pflichten (Art. 34 AFG; Art. 33 AFV; Art. 21 ff. AFVEBK);
+die Zweckmässigkeit der Organisation der Depotbank hinsichtlich der Effektenleihe und des Pensionsgeschäfts und der Erfüllung der diesbezüglich übernommenen Pflichten (Art. 34 AFG; Art. 33 AFV; Art. 21 ff. AFV-EBK);
 
 g.
 
 die Angemessenheit der Vorkehrungen, mit denen die Depotbank sicherstellt, dass die Fondsleitung das Gesetz, die Verordnungen und das Fondsreglement beachtet, namentlich hinsichtlich (Art. 19 Abs. 2 AFG):
 1. der Anlageentscheide,
+2. der Berechnung des Wertes der Anteile,
+3. der Verwendung der Erträge des Fondsvermögens;
 
-SR 952.02
-
-Anlagefonds - V der EBK
-
-2.
-3.
 h.
-
-951.311.1
-
-der Berechnung des Wertes der Anteile,
-der Verwendung der Erträge des Fondsvermögens;
 
 die Ordnungsmässigkeit der Ausgabe und Rücknahme der Fondsanteile
 (Art. 19 Abs. 3 AFG);
 
-i.65 die Ordnungsmässigkeit der Anteil- und Anteilscheinkontrolle (Art. 53
+SR 952.02
+
+33
+
+951.311.1
+
+Kredit
+
+i.69 die Ordnungsmässigkeit der Anteil- und Anteilscheinkontrolle (Art. 53
 AFV-EBK);
 j.
 
@@ -2419,16 +2489,16 @@ tes im Rahmen ihrer eigenen Prüfungen.
 
 festgelegten Punkten zusätzliche Angaben anfordern.
 
-65
+69
+
+34
 
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
 (AS 2005 1449).
 
-33
+Anlagefonds - V der EBK
 
 951.311.1
-
-Kredit
 
 2. Kapitel:
 Revisionsbericht über den Anlagefonds und die Fondsleitung
@@ -2482,11 +2552,11 @@ Beanstandungen, Vorbehalte und Fristansetzungen des Vorjahres.
 Depotbank und den Immobiliengesellschaften, die zum Immobilienfonds gehören,
 ohne weiteres die verlangten Aufschlüsse und Unterlagen erhalten hat.
 
-34
-
-Anlagefonds - V der EBK
+35
 
 951.311.1
+
+Kredit
 
 2. Abschnitt: Revisionsbericht über den Anlagefonds
 Art. 66
@@ -2514,6 +2584,9 @@ Bestätigungsvermerke
 1 Die Revisionsstelle äussert sich im Revisionsbericht vorerst in tabellarischer Dar-
 
 stellung mit «Ja», «Nein» oder «n/a» (nicht anwendbar) über folgende anlagefondsspezifischen Sachverhalte:
+
+36
+
 a.
 
 die Einhaltung der Treuepflicht (Art. 12 und 20 AFG; Art. 14 und 51 AFV);
@@ -2541,11 +2614,9 @@ das besondere Risiko in den Veröffentlichungen (Art. 35 AFG; Art. 42,
 10. der Zulässigkeit der Anlagen für Immobilienfonds (Art. 36 und 40
 AFG; Art. 46–48 AFV),
 
-35
+Anlagefonds - V der EBK
 
 951.311.1
-
-Kredit
 
 11. des Abschlusses von Geschäften mit derivativen Finanzinstrumenten
 (Art. 5-7 AFV-EBK);
@@ -2608,26 +2679,17 @@ m. die Ordnungsmässigkeit der Rechnungslegung, namentlich hinsichtlich:
 2. des Vorhandenseins der in der Vermögensrechnung des Anlagefonds
 aufgeführten Werte,
 3. des Eigentums der Fondsleitung an den Werten;
-n.66 die Vollständigkeit und Richtigkeit:
 
-66
-
-36
-
-Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
-(AS 2005 1449).
-
-Anlagefonds - V der EBK
-
-1.
-2.
+37
 
 951.311.1
 
-des Prospekts und bei Effektenfonds des vereinfachten Prospekts
-(Art. 50 AFG; Art. 77 und 77a AFV),
-der Ausgabe- und Rücknahmepreise (Art. 51 AFG; Art. 78 AFV);
+Kredit
 
+n.70 die Vollständigkeit und Richtigkeit:
+1. des Prospekts und bei Effektenfonds des vereinfachten Prospekts
+(Art. 50 AFG; Art. 77 und 77a AFV),
+2. der Ausgabe- und Rücknahmepreise (Art. 51 AFG; Art. 78 AFV);
 o.
 
 die Einhaltung der Vorschriften über den Jahres- und Halbjahresbericht
@@ -2661,7 +2723,10 @@ Grundsätze
 zelnen Positionen der Bilanz, der Erfolgsrechnung, des Anhangs sowie zu den entsprechenden Zusammenhängen.
 2 Sie äussert sich ferner über:
 
-67
+70
+71
+
+38
 
 a.
 
@@ -2672,7 +2737,7 @@ b.
 
 die Zweckmässigkeit und Angemessenheit der Organisation, namentlich hinsichtlich:
 1. der Erfüllung der Aufgaben (Art. 9 Abs. 4 und 11 AFG; Art. 12 AFV),
-2.67 des Risk Management, des internen Kontrollsystems (IKS) und der
+2.71 des Risk Management, des internen Kontrollsystems (IKS) und der
 Compliance (Art. 12 Abs. 2 AFV) sowie, wenn vorhanden, der internen
 Revision,
 3. der Funktionentrennung,
@@ -2681,18 +2746,18 @@ Dritte und der Instruktion, Überwachung und Kontrolle der Beauftragten (Art. 11
 5. der Zusammenarbeit zwischen der Fondsleitung, derer Beauftragten
 und der Depotbank (Art. 9, 11, 17 und 19 AFG);
 
-c.
-
-die Einhaltung der einschlägigen Rundschreiben der Aufsichtsbehörde;
-
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
 (AS 2005 1449).
 
-37
+Anlagefonds - V der EBK
 
 951.311.1
 
-Kredit
+c.
+
+die Einhaltung der einschlägigen Rundschreiben der Aufsichtsbehörde;
 
 d.
 
@@ -2767,26 +2832,24 @@ die Einhaltung der Voraussetzungen für die Zusammenarbeit mit Vertriebsträgern
 2. des Abschlusses von schriftlichen Vertriebsverträgen (Art. 22 Abs. 1
 AFV);
 
-m. die Abgabe des Berichtes der Revisionsstelle zur Jahresrechnung der Fondsleitung ohne Einschränkung (Art. 729 Obligationenrecht68);
-
-68
-
-38
-
+m. die Abgabe des Berichtes der Revisionsstelle zur Jahresrechnung der Fondsleitung ohne Einschränkung (Art. 729 Obligationenrecht72);
 n.
+
+72
 
 den Erhalt einer Vollständigkeitserklärung für die Revision;
 
+SR 220
+
+39
+
+951.311.1
 o.
+
+Kredit
 
 die unterschriftliche Kenntnisnahme vom Revisionsbericht des Vorjahres
 durch die Verwaltungsräte der Fondsleitung.
-
-SR 220
-
-Anlagefonds - V der EBK
-
-951.311.1
 
 2 Die Revisionsstelle bringt Zusatzangaben oder ergänzende Bemerkungen unmittel-
 
@@ -2797,7 +2860,7 @@ Art. 70
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung der EBK vom 27. Oktober 199469 über die Anlagefonds wird
+Die Verordnung der EBK vom 27. Oktober 199473 über die Anlagefonds wird
 aufgehoben.
 Art. 71
 
@@ -2812,7 +2875,7 @@ Gesetzes.
 
 sowie die Revision und den Revisionsbericht gelten für die Jahresrechnungen, die
 nach dem Inkrafttreten dieser Verordnung abschliessen.
-Art. 71a70
+Art. 71a74
 
 Übergangsbestimmungen zu den Änderungen vom
 24. November 2004
@@ -2825,23 +2888,47 @@ schriften angepassten Fondsreglemente bestehender Effektenfonds bis spätestens
 
 bestehender Effektenfonds mit dem Inkrafttreten der Reglementsänderungen gemäss
 Absatz 1 veröffentlichen und bei der Aufsichtsbehörde einreichen.
+Art. 71b75
+
+Übergangsbestimmungen zu den Änderungen
+vom 27. September 2005
+
+1 Bestehende Effektenfonds, unabhängig davon, ob sie vor oder nach dem 1. August
+
+2004 genehmigt wurden, reichen der Aufsichtsbehörde bis 31. Dezember 2005
+erstmals einen vereinfachten Prospekt ein. Die Information gemäss Artikel 59a
+73
+74
+75
+
+40
+
+[AS 1994 3125, 1996 711]
+Eingefügt durch Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Eingefügt durch Ziff. I der V der EBK vom 27. Sept. 2005, in Kraft seit 31. Dez. 2005
+(AS 2005 5217).
+
+Anlagefonds - V der EBK
+
+951.311.1
+
+Absatz 1 Buchstabe a ist anzugeben, wenn diese erstmals im ausführlichen Prospekt
+veröffentlicht wird, spätestens jedoch bis 31. Dezember 2006.
+2 Effektenfonds, deren Gesuche um Genehmigung bei Inkrafttreten dieser Änderun-
+
+gen hängig sind, reichen der Aufsichtsbehörde unverzüglich nach deren Inkrafttreten
+einen vereinfachten Prospekt ein.
 Art. 72
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2001 in Kraft.
 
-69
-70
-
-[AS 1994 3125, 1996 711]
-Eingefügt durch Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
-(AS 2005 1449).
-
-39
+41
 
 951.311.1
 
-40
+42
 
 Kredit
