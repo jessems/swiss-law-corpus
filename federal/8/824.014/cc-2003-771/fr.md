@@ -4,8 +4,8 @@ sr: "824.014"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/771"
 title: "Ordonnance du DFE du 22 décembre 2003 sur les indemnités des membres des commissions du service civil"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/771/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-771-20040101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/771/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-771-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ du service civil
 
 824.014
 
-du 22 décembre 2003 (Etat le 30 décembre 2003)
+du 22 décembre 2003 (Etat le 9 mai 2006)
 
 Le Département fédéral de l’économie,
 vu l’art. 17, al. 2, de l’ordonnance du 3 juin 1996 sur les commissions1,
@@ -25,9 +25,7 @@ en accord avec le Département fédéral des finances,
 arrête:
 
 Section 1
-
 Indemnités des membres de la commission d’admission
-
 (art. 18 de la LF du 6 oct. 1995 sur le service civil3)
 
 Art. 1
@@ -86,9 +84,10 @@ Travail d'intérêt général
 
 3 L’indemnité journalière couvre la préparation des auditions, des réunions, des
 
-séances des groupes de travail et de celles de la présidence, la préparation des
-forums, de la formation de base et de la formation continue et l’exécution de toutes
-les tâches liées à la présidence d’une sous-commission; elle ne couvre pas les travaux préparatoires des personnes qui dirigent les journées de formation et les séances, ni ceux des conférenciers.
+séances des groupes de travail et de celles de la présidence, la préparation des forums, de la formation de base et de la formation continue et l’exécution de toutes les
+tâches liées à la présidence d’une sous-commission; elle ne couvre pas les travaux
+préparatoires des personnes qui dirigent les journées de formation et les séances, ni
+ceux des conférenciers.
 Art. 2
 
 Indemnités horaires
@@ -102,10 +101,8 @@ particulier l’étude de dossiers spéciaux, la préparation et la présentatio
 d’exposés, la rédaction de rapports et de procès-verbaux et la participation à
 des entretiens avec les membres de la présidence);
 
-b.
-
-les travaux accomplis en qualité de président, de responsable d’un groupe régional ou de représentant de la commission au sein du cercle de qualité.
-
+b.4 les travaux accomplis en qualité de responsable d’un groupe régional et de
+représentant de la commission au sein du cercle de qualité.
 2 Quiconque accomplit pendant plus de sept heures par jour, des travaux visés l’al. 1
 
 reçoit une indemnité journalière conformément à l’art. 1.
@@ -123,7 +120,7 @@ b.
 4 Les membres reçoivent une indemnité correspondant à la moitié du tarif horaire
 
 pour chaque prise de position sur la question de savoir si la commission peut renoncer à l’audition personnelle d’un requérant (art. 18a, al. 2, de la LF du 6 oct. 1995
-sur le service civil4).
+sur le service civil5).
 5 Pour la préparation de l’audition d’un requérant qui a déjà été entendu une fois, ils
 
 reçoivent une indemnité correspondant à deux fois le tarif horaire.
@@ -142,42 +139,55 @@ Autres indemnités
 1 Les membres reçoivent une indemnité forfaitaire de 150 francs par année civile
 
 pour l’utilisation de l’infrastructure informatique personnelle nécessaire à l’accomplissement de leurs tâches.
-
 4
+5
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 avril 2006, en vigueur depuis le
+1er janv. 2006 (RO 2006 1715).
 RS 824.0
 
 Indemnités des membres des commissions du service civil
 
 824.014
 
-2 Les membres de la présidence reçoivent en outre par année civile les indemnités
+2 Hormis le président, les membres de la présidence reçoivent en outre par année
 
-forfaitaires suivantes:
-a.
+civile une indemnité forfaitaire de 500 francs.6
+3 Pour les membres qui, afin d’accomplir leurs tâches au sein de la commission,
 
-800 francs pour le président;
-
-b.
-
-500 francs pour les autres membres de la présidence.
-
-3 Pour les membres qui, afin d’accomplir leurs tâches au sein de la commission, doi-
-
-vent prendre des dispositions entraînant des dépenses supplémentaires pour
-l’encadrement d’enfants âgés de douze ans au maximum ou de proches parents nécessitant des soins, l’indemnité journalière prévue à l’art. 1 est augmentée à raison
+doivent prendre des dispositions entraînant des dépenses supplémentaires pour
+l’encadrement d’enfants âgés de douze ans au maximum ou de proches parents
+nécessitant des soins, l’indemnité journalière prévue à l’art. 1 est augmentée à raison
 des dépenses supplémentaires dûment attestées, mais tout au plus de 70 francs par
-personne encadrée et par jour, à condition:
+personne encadrée.7
+Art. 4a8
+
+Indemnité versée au président
+
+1 Pour accomplir ses tâches, le président touche une indemnité de 80 000 francs par
+
+année civile.
+2 Sont indemnisées en sus:
+
 a.
 
-qu’ils n’exercent aucune activité lucrative, ou
+la participation à des journées d’auditions (art. 1, al. 1, let. a);
 
 b.
 
-qu’ils exercent exclusivement une activité lucrative dépendante à un taux
-d’occupation inférieur à 50 %.
+la prise de position sur la question de savoir si la commission peut renoncer à
+l’audition personnelle d’un requérant (art. 2, al. 4);
+
+c.
+
+la préparation de l’audition d’un requérant qui a déjà été entendu une fois
+(art. 2, al. 5);
+
+d.
+
+la collaboration à la procédure de recours (art. 3).
 
 Art. 5
 
@@ -187,6 +197,10 @@ Décomptes
 
 vice civil (organe d’exécution), dans la mesure où celui-ci ne les établit pas luimême.
 2 Les services suivants visent les décomptes avant le versement:
+
+6
+7
+8
 
 a.
 
@@ -201,9 +215,22 @@ c.
 
 le président vise les décomptes des membres de la présidence.
 
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 avril 2006, en vigueur depuis le
+1er janv. 2006 (RO 2006 1715).
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 avril 2006, en vigueur depuis le
+1er janv. 2006 (RO 2006 1715).
+Introduit par le ch. I de l’O du DFE du 20 avril 2006, en vigueur depuis le 1er janv. 2006
+(RO 2006 1715).
+
+3
+
+824.014
+
+Travail d'intérêt général
+
 Section 2
 Indemnités des membres de la commission de reconnaissance
-(art. 43 de la LF du 6 oct. 1995 sur le service civil5)
+(art. 43 de la LF du 6 oct. 1995 sur le service civil9)
 
 Art. 6
 
@@ -216,16 +243,6 @@ Indemnités journalières
 
 nies en dehors des séances des indemnités journalières déterminées selon le travail
 accompli.
-5
-
-RS 824.0
-
-3
-
-824.014
-
-Travail d'intérêt général
-
 5 Le président décide, en accord avec l’organe d’exécution, s’il y a lieu d’accorder à
 
 certains membres des indemnités journalières supplémentaires pour l’étude de dossiers spéciaux, la préparation d’exposés ou encore la rédaction de rapports; le cas
@@ -264,6 +281,14 @@ Indemnités versées au président
 
 Les indemnités versées au président de chaque commission sont fixées selon les tarifs appliqués aux membres qui exercent une activité lucrative indépendante.
 
+9
+
+4
+
+RS 824.0
+
+Indemnités des membres des commissions du service civil
+
 Section 4
 
 Dispositions finales
@@ -272,16 +297,24 @@ Art. 12
 
 Abrogation du droit en vigueur
 
+824.014
+
 L’ordonnance du 18 juin 1996 sur les indemnités des membres des commissions du
-service civil6 est abrogée.
+service civil10 est abrogée.
 Art. 13
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-6
-
-4
+10
 
 [RO 1996 2114, 1998 2632, 1999 1107]
+
+5
+
+824.014
+
+6
+
+Travail d'intérêt général
