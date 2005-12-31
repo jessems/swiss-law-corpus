@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Verordnung des EFD vom 10. Dezember 1992 über Fälligkeit und Verzinsung der direkten Bundessteuer"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der direkten Bundessteuer
 
 642.124
 
-vom 10. Dezember 1992 (Stand am 23. November 2004)
+vom 10. Dezember 1992 (Stand am 22. November 2005)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 161–164 und 168 des Bundesgesetzes
@@ -39,7 +39,8 @@ Betrag verzichten.3
 und 4 DBG.
 3 Für juristische Personen, bei denen das Geschäftsjahr nicht mit dem Kalenderjahr
 
-übereinstimmt (Steuerperiode nach Art. 79 Abs. 2 DBG), kann die kantonale Verwaltung für die direkte Bundessteuer den Fälligkeitstermin bis frühestens zwei Monate nach dem Abschluss des Geschäftsjahres vorverlegen.
+übereinstimmt (Steuerperiode nach Art. 79 Abs. 2 DBG), kann die kantonale Verwaltung für die direkte Bundessteuer den Fälligkeitstermin bis frühestens zwei
+Monate nach dem Abschluss des Geschäftsjahres vorverlegen.
 Art. 2
 
 Ratenweiser Vorausbezug
@@ -60,7 +61,7 @@ SR 642.11
 SR 642.118
 3
 Satz eingefügt durch Ziff. I der V des EFD vom 23. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1057). Diese Änderung findet erstmals auf die Steuern der Steuerperiode 2001
+(AS 2001 1057). Diese Änd. findet erstmals auf die Steuern der Steuerperiode 2001
 Anwendung (Ziff. II der genannten Änd.).
 
 1
@@ -125,7 +126,8 @@ Rückerstattungszins
 
 1 Auf zuviel bezogenen Beträgen, die auf eine nachträglich herabgesetzte definitive
 
-oder provisorische Rechnung zurückzuführen sind, wird der Rückerstattungszins gewährt.
+oder provisorische Rechnung zurückzuführen sind, wird der Rückerstattungszins
+gewährt.
 2 Der Zinssatz für Steuerrückerstattungen entspricht dem Verzugszinssatz nach Arti-
 
 kel 3 Absatz 2.
@@ -146,7 +148,7 @@ Fälligkeit und Verzinsung der direkten Bundessteuer
 
 Anhang4
 (Art. 3 Abs. 2, 4 Abs. 3 und 5 Abs. 2)
-Für das Kalenderjahr 2005 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
+Für das Kalenderjahr 2006 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
 Gültig für
 
 Verzugs- und
@@ -157,18 +159,20 @@ Vergütungszins
 für Vorauszahlungen
 (in Prozenten)
 
-2005
-20046
-20037
-20028
-20019
-200010
-199911
-199812
-199713
-199614
-199515
+2006
+20056
+20047
+20038
+20029
+200110
+200011
+199912
+199813
+199714
+199615
+199516
 
+3,5
 3,5
 3,5
 4,0
@@ -181,6 +185,7 @@ für Vorauszahlungen
 5,0
 5,0
 
+1,0
 1,0
 1,0
 1,5
@@ -206,22 +211,24 @@ für Vorauszahlungen
 13
 14
 15
+16
 
 Eingefügt durch Ziff. I der V des EFD vom 29. Nov. 1994 (AS 1994 2786). Fassung
-gemäss Ziff. I der V des EFD vom 2. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4621).
+gemäss Ziff. I der V des EFD vom 21. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5027).
 Die Tabelle enthält pro memoria auch früher festgelegte, noch häufig zur Anwendung
 gelangende Zinssätze.
-Änderung vom 19. Nov. 2003, AS 2003 4287
-Änderung vom 19. Nov. 2002, AS 2002 4055
-Änderung vom 28. Nov. 2001, AS 2001 3088
-Änderung vom 27. Nov. 2000, AS 2000 2862
-Änderung vom 26. Nov. 1999, AS 1999 3136
-Änderung vom 3. Nov. 1998, AS 1998 2724
-Änderung vom 8. Dez. 1997, AS 1997 3015
-Änderung vom 4. Dez. 1996, AS 1996 3430
-Änderung vom 7. Dez. 1995, AS 1995 5460
-Änderung vom 29. Nov. 1994, AS 1994 2786
+Änd. vom 2. Nov. 2004, AS 2004 4621
+Änd. vom 19. Nov. 2003, AS 2003 4287
+Änd. vom 19. Nov. 2002, AS 2002 4055
+Änd. vom 28. Nov. 2001, AS 2001 3088
+Änd. vom 27. Nov. 2000, AS 2000 2862
+Änd. vom 26. Nov. 1999, AS 1999 3136
+Änd. vom 3. Nov. 1998, AS 1998 2724
+Änd. vom 8. Dez. 1997, AS 1997 3015
+Änd. vom 4. Dez. 1996, AS 1996 3430
+Änd. vom 7. Dez. 1995, AS 1995 5460
+Änd. vom 29. Nov. 1994, AS 1994 2786
 
 3
 
