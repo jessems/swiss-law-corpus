@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20051001-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 27 settembre 2005)
+del 14 giugno 2002 (Stato 29 novembre 2005)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -334,6 +334,9 @@ impianti di radiocomunicazione del sistema
 d’identificazione automatico (AIS) installati su
 imbarcazioni che non sottostanno alla convenzione
 SOLAS.
+Prescrizioni tecniche e amministrative per garantire
+l’accesso alle luci di localizzazione Cospas-Sarsat ai
+servizi d’emergenza.
 
 Impianti di radiocomunicazione per le vie di
 navigazione interna/
@@ -350,7 +353,10 @@ Ed. 2
 PTA 04
 Ed. 2
 
+PTA 05
+
 8
+
 9
 
 6
@@ -361,8 +367,14 @@ OIT
 Impianti del sistema
 d’identificazione automatico
 (AIS)/art. 7 cpv. 4 lett. e OIT
+Luci di localizzazione
+Cospas-Sarsat, Personal
+Location Beacon (PLB)/
+art. 7 cpv. 4 lett. e OIT
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFCOM del 19 mag. 2005 (RU 2005 2219).
+Aggiornato giusta il n. I dell’O dell’UFCOM del 21 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5139).
 GU n. L 46 del 17.2.1997. Il testo di questa direttiva è ottenibile presso l’Ufficio federale
 delle comunicazioni, Rue de l’Avenir 44, casella postale, 2501 Bienne.
 
@@ -409,7 +421,6 @@ RIR1009
 RIR1010
 RIR1011
 RIR1012
-RIR1013
 
 Guida delle prescrizioni tecniche d’interfaccia
 Comunicazione aeronautica
@@ -442,7 +453,6 @@ Microfoni senza filo (SRD)
 Reti locali senza filo (SRD)
 Identificazione per frequenze radio (SRD)
 Telematica dei trasporti e del traffico stradali (SRD)
-Applicazioni audio senza filo (SRD)
 
 9
 
@@ -462,23 +472,24 @@ Edizione
 
 2
 3
+2
 3
 2
 3
 3
 2
-3
+4
 3
 3
 4
 2
-3
 
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 19 mag. 2003 (RU 2003 1490).
 Aggiornato giusta il n. II cpv. 2 dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193),
 il n. I dell’O dell’UFCOM del 20 gen. 2005 (RU 2005 681), il n. I cpv. 2 dell’O
-dell’UFCOM del 19 mag. 2005 (RU 2005 2219) ed il n. I dell’O dell’UFCOM del
-7 set. 2005 (RU 2005 4627).
+dell’UFCOM del 19 mag. 2005 (RU 2005 2219), i n. I dell’O dell’UFCOM del
+7 set. 2005 (RU 2005 4627) e del 21 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5139).
 
 7
 
@@ -488,6 +499,7 @@ Numero
 
 Titolo del documento
 
+RIR1013
 RIR1020
 RIR1021
 RIR1022
@@ -495,6 +507,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Applicazioni audio senza filo (SRD)
 Trasmissione video senza filo (SRD)
 Telecomando, trasmissione di dati e telemetria a potenza elevata
 Applicazioni di bio telemetria (SRD)
@@ -508,5 +521,7 @@ Telecomunicazioni
 
 Edizione
 
+4
 2
-2
+3
+3
