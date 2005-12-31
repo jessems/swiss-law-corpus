@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/30"
 title: "Verordnung des EVD vom 7. Dezember 1998 über besonders tierfreundliche Stallhaltungssysteme (BTS-Verordnung)"
 short: "BTS"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/30/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-30-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/30/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-30-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EVD
 über besonders tierfreundliche Stallhaltungssysteme
 (BTS-Verordnung)
-vom 7. Dezember 1998 (Stand am 28. Dezember 2004)
+vom 7. Dezember 1998 (Stand am 13. Dezember 2005)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 59 Absatz 4 und 60 Absätze 2 und 3 der Direktzahlungsverordnung vom 7. Dezember 19981,
@@ -210,9 +210,9 @@ Landwirtschaft
 Anhang 19
 (Art. 2 Abs. 4)
 
-Weitere Anforderungen an die Stallbereiche, besondere
-Haltungserfordernisse sowie Bestimmungen im Zusammenhang
-mit der Kontrolle
+Weitere Anforderungen an die Stallbereiche,
+besondere Haltungserfordernisse sowie Bestimmungen
+im Zusammenhang mit der Kontrolle
 1
 
 Tiere der Rindergattung
@@ -223,13 +223,14 @@ Besondere Bestimmungen
 
 Alle Kategorien
 
-Die Tiere müssen
+Die Tiere müssen:
 – frei in Gruppen gehalten werden;
 – dauernd Zugang zu einem Liegebereich und einem nicht
 eingestreuten Bereich haben.
 Liegebereich: Strohmatratze oder für das Tier gleichwertige
 Unterlage ohne Perforierung.
-Werden bei weiblichen Tieren verformbare Liegematten eingesetzt, sind die unten stehenden Bestimmungen massgebend.
+Werden verformbare Liegematten eingesetzt, sind die unten
+stehenden Bestimmungen massgebend.
 Fress- und Tränkebereich: befestigter Boden, mit oder ohne
 Perforierung.
 
@@ -237,12 +238,18 @@ Kontrolle von verformbaren Liegematten im Stall
 Bei der Kontrolle muss der Landwirt zur Identifikation der Liegematte einen Beleg
 vorweisen können, auf dem der Mattenverkäufer deklariert, welches Fabrikat im
 betreffenden Stall zu welchem Zeitpunkt installiert wurde und wie die BVETBewilligungsnummer der Matte lautet.
-Die BTS-Anforderung an die Liegematte gilt als erfüllt, wenn
+Die BTS-Anforderung an die Liegematte gilt als erfüllt, wenn:
+
+9
+
+4
+
 –
 
 das betreffende Fabrikat den FokusTest «BTS-Rindvieh» der Deutschen
-Landwirtschafts-Gesellschaft bestanden hat, in dem die nachfolgend unter
-1. und 2. aufgeführten Anforderungen geprüft werden; oder
+Landwirtschafts-Gesellschaft für die Verwendung bei weiblichen bzw.
+männlichen Tieren bestanden hat, in dem die nachfolgend unter 1. und 2.
+aufgeführten Anforderungen geprüft werden; oder
 
 –
 
@@ -250,39 +257,32 @@ wenn der Landwirt durch den Untersuchungsbericht einer nach EN
 ISO 17025 akkreditierten Prüfstelle nachweist, dass die nachfolgenden
 Anforderungen 1.a.–1.e. in seinem Stall erfüllt sind.
 
+Fassung gemäss Ziff. II der V des EVD vom 15. Dez. 2004 (AS 2004 5445).
+Bereinigt gemäss Ziff. I der V des EVD vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5523).
+
+Besonders tierfreundliche Stallhaltungssysteme
+
+910.132.4
+
 Anforderungen an verformbare Liegematten:
 1.
 
 Tiergesundheit
-Bei mindestens 100 untersuchten Kühen, die auf mindestens 3 Betrieben
+Bei mindestens 100 untersuchten Tieren, die auf mindestens 3 Betrieben
 gehalten werden, dürfen:
 a. höchstens 25 % der Tarsi (Sprunggelenke) Krusten oder offene Wunden
 aufweisen;
-
-9
-
-4
-
-Fassung gemäss Ziff. II der V des EVD vom 15. Dez. 2004 (AS 2004 5445).
-
-Besonders tierfreundliche Stallhaltungssysteme
-
-b.
-c.
-d.
-e.
-2.
-
-910.132.4
-
-höchstens 8 % der Tarsi Krusten oder offene Wunden mit mehr als
+b. höchstens 8 % der Tarsi Krusten oder offene Wunden mit mehr als
 2 cm Durchmesser aufweisen;
-höchstens 1 % der Tarsi andere gravierende Veränderungen, wie
+c. höchstens 1 % der Tarsi andere gravierende Veränderungen, wie
 Umfangsvermehrungen aufweisen;
-keine weiteren, gravierenden körperlichen Schäden feststellbar sein, die
+d. keine weiteren, gravierenden körperlichen Schäden feststellbar sein, die
 durch die Liegematte verursacht sein könnten;
-keine Verhaltensanomalien feststellbar sein, die durch die Liegematte
+e. keine Verhaltensanomalien feststellbar sein, die durch die Liegematte
 verursacht sein könnten.
+
+2.
 
 Verformbarkeit und Elastizität
 a. Eine Stahlkalotte (r = 120 mm), die mit einer Kraft von 2000 N gegen
@@ -356,11 +356,11 @@ Tiere
 Tiere der Schweinegattung
 Besondere Bestimmungen
 
-Zuchtschweine
 Die Tiere müssen:
-(Zuchtsauen,
-– frei in Gruppen gehalten werden. Eber und säugende ZuchtEber und Ferkel)
+Zuchtschweine
+– frei in Gruppen gehalten werden. Eber und säugende Zucht(Zuchtsauen,
 sauen dürfen in Einzelbuchten gehalten werden;
+Eber und Ferkel)
 – dauernd Zugang zu einem Liegebereich und einem weiteren
 Remonten und
 Bereich haben.
@@ -374,8 +374,7 @@ Der Liegebereich:
 sein;
 – muss bei Vorrats-Fütterung vom Fress- und vom Tränkebereich getrennt sein.
 – In Kompost-Systemen muss den Tieren ausserhalb des
-Kompostbereiches ein genügend grosser Liegebereich zur
-Verfügung stehen.
+Kompostbereiches ein genügend grosser Liegebereich zur Verfügung stehen.
 Ausnahme: Buchten, in denen abgesetzte Ferkel gehalten
 werden, wenn die Buchtenfläche im Stallinnern mindestens
 0,6 m2 je Tier beträgt.
@@ -489,7 +488,7 @@ ausreichend einzustreuen.
 Im Stall müssen den Tieren Sitzgelegenheiten auf verschiedenen
 Höhen zur Verfügung stehen, die dem Verhalten und den physischen Fähigkeiten der Tiere angepasst sind.
 Im Stall müssen den Tieren genügend Rückzugsmöglichkeiten
-(z.B. aus Strohballen) zur Verfügung stehen.
+(z. B. aus Strohballen) zur Verfügung stehen.
 Die Tiere müssen vom 43. Lebenstag an während des ganzen
 Tages Zugang zu einem Aussenklimabereich haben.
 Der Zugang zum Aussenklimabereich darf bei starkem Wind, bei
