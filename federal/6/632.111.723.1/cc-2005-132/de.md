@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20051001-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 11. Oktober 2005)
+vom 27. Januar 2005 (Stand am 27. Dezember 2005)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -126,17 +126,12 @@ und Inlandbeihilfen6:
 
 Kurzbezeichnung
 
-Preisunterschied
-Schweiz – EU
-Fr./100 kg7
-
-Preisunterschied
-Schweiz –
-andere Länder
-Fr./100 kg
-
-Inlandbeihilfe
+Preisunterschied Preisunterschied Inlandbeihilfe
 Fr./100 kg8
+Schweiz – EU Schweiz –
+andere Länder
+Fr./100 kg7
+Fr./100 kg
 
 Summe
 Preisunterschied
@@ -159,25 +154,18 @@ BUT
 195.00
 449.00
 
-190.10
-305.60
-649.20
-
-0.00
-68.00
-231.00
-
 135.60
-263.00
-680.00
+262.00
+658.00
 
-190.10
-373.60
-880.20
+175.90
+368.30
+849.50
 
 EU
 
 4
+
 5
 6
 7
@@ -186,8 +174,17 @@ EU
 
 2
 
-Bereinigt durch Ziff. I der V des EFD vom 9. Mai 2005 (AS 2005 2255) und vom 28.
-Sept. 2005 (AS 2005 4685).
+175.90
+301.30
+640.50
+
+0.00
+67.00
+209.00
+
+Bereinigt durch Ziff. I der V des EFD vom 9. Mai 2005 (AS 2005 2255), vom
+28. Sept. 2005 (AS 2005 4685) und vom 30. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5735).
 SR 632.10 Anhang
 Ziff. 1 des Anhangs zur V des EVD vom 7. Dez. 1998 über die Höhe der Beihilfen für
 Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver (SR 916.350.21).
@@ -230,7 +227,7 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-636.60
+632.70
 
 =
 
@@ -264,15 +261,15 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-911.40
+931.20
 
 =
 
-546.50
+504.80
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
-Ausfuhren nach EU-Mitgliedsstaaten
+Ausfuhren nach EU-Mitgliedstaaten
 
 Ansatz Milchfett EU =
 
@@ -301,11 +298,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-826.90
+799.80
 
 =
 
-192.00
+216.20
 
 Andere Ausfuhren
 
@@ -333,11 +330,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-1068.70
+1031.10
 
 =
 
-382.90
+400.90
 
 3
 
@@ -498,27 +495,11 @@ Ansatz in Fr. je 100 kg
 Für Ausfuhren
 nach EU-Mitgliedsstaaten
 
-Für Ausfuhren
-nach anderen Ländern
-
 9031
 9032
 9033
 9034
 9038
-
-0
-0
-0
-0
-0
-
-53.55c
-35.31c
-19.31c
-11.00c
-11.00c
-
 1703. 1010
 1090
 9010
@@ -528,7 +509,20 @@ nach anderen Ländern
 0
 0
 0
+0
+0
+0
+0
+0
 
+Für Ausfuhren
+nach anderen Ländern
+
+53.55c
+35.31c
+19.31c
+11.00c
+11.00c
 53.55c
 10.50c
 53.55c
