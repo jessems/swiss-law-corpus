@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordinanza del 7 marzo 2003 sull'organizzazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (OOrg-DDPS)"
 short: "OOrg-DDPS"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20050101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sull’organizzazione del Dipartimento federale della difesa,
 della protezione della popolazione e dello sport
 (OOrg-DDPS)
-del 7 marzo 2003 (Stato 28 dicembre 2004)
+del 7 marzo 2003 (Stato 13 dicembre 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 e 47 capoverso 2 della legge federale del
@@ -34,8 +34,7 @@ Il Dipartimento federale della difesa, della protezione della popolazione e dell
 protezione della popolazione e lo sport, gli obiettivi seguenti:
 a.
 
-contribuisce, con l’esercito, a proteggere la popolazione e lo Stato dalla
-violenza di portata strategica e agli sforzi internazionali per il mantenimento
+contribuisce, con l’esercito, a proteggere la popolazione e lo Stato dalla violenza di portata strategica e agli sforzi internazionali per il mantenimento
 della pace. A tale scopo persegue una politica di sicurezza e di difesa a lungo
 termine e fornisce contributi in campo militare a favore del promovimento
 della pace in ambito internazionale;
@@ -81,9 +80,8 @@ le istituzioni attive negli ambiti dipartimentali di sua competenza;
 
 b.
 
-fornisce i suoi contributi per la promozione della pace d’intesa con il
-Dipar-timento federale degli affari esteri (DFAE) e coopera, in collaborazione
-con il DFAE, con gli Stati esteri e le organizzazioni internazionali in questioni
+fornisce i suoi contributi per la promozione della pace d’intesa con il Dipartimento federale degli affari esteri (DFAE) e coopera, in collaborazione con il
+DFAE, con gli Stati esteri e le organizzazioni internazionali in questioni
 concernenti la politica di sicurezza e di difesa;
 
 c.
@@ -103,8 +101,7 @@ Art. 3
 Obiettivi delle unità amministrative
 
 Gli obiettivi di cui agli articoli 5–15 costituiscono, per le unità amministrative del
-Dipartimento, le linee direttive per l’esecuzione dei compiti e l’esercizio delle
-competenze stabilite dalla legislazione federale.
+Dipartimento, le linee direttive per l’esecuzione dei compiti e l’esercizio delle competenze stabilite dalla legislazione federale.
 Art. 4
 
 Competenze particolari
@@ -147,7 +144,7 @@ d.
 
 assicura la gestione strategica delle risorse;
 
-Introdotto dal n. I dell'O del 10 dic. 2004 (RU 2004 5257).
+Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5257).
 
 Organizzazione del DDPS
 
@@ -164,8 +161,7 @@ Dipartimento e nell’esercito;
 
 g.
 
-provvede alla legislazione, all’applicazione del diritto e alla consulenza
-giuridica.
+provvede alla legislazione, all’applicazione del diritto e alla consulenza giuridica.
 
 Art. 6
 
@@ -368,7 +364,7 @@ tecnico alla gestione delle crisi a livello nazionale, prestazioni negli ambiti
 delle tecnologie dell’informazione e della comunicazione (TIC), dell’infrastruttura di condotta, dei metodi di condotta, della condotta della guerra elettronica, della crittologia e delle reti radio d’ambasciata; fornisce parimenti
 5
 
-Introdotta dal n. I dell'O del 10 dic. 2004 (RU 2004 5257).
+Introdotta dal n. I dell’O del 10 dic. 2004 (RU 2004 5257).
 
 5
 
@@ -429,35 +425,33 @@ assicura la valutazione preliminare, la valutazione, l’acquisto, l’introduzi
 la vendita e l’eliminazione nei settori specialistici assegnati e offre le proprie
 competenze ai responsabili dei sistemi nelle fasi di pianificazione, d’utilizzo e
 di messa fuori servizio;
-b.9 l’Ufficio federale dei sistemi d’arma, dei veicoli e del materiale:
-assicura la valutazione preliminare, la valutazione, l’acquisto, l’introduzione,
-la vendita e l’eliminazione nei settori specialistici assegnati e offre le proprie
+
 6
 7
 8
-9
 
 6
 
-Introdotto dal n. I dell'O del 10 dic. 2004 (RU 2004 5257).
-Nuovo testo giusta il n. I dell'O del 10 dic. 2004 (RU 2004 5257).
-Nuovo testo giusta il n. I dell'O del 10 dic. 2004 (RU 2004 5257).
-Nuovo testo giusta il n. I dell'O del 10 dic. 2004 (RU 2004 5257).
+Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5257).
+Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5257).
+Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5257).
 
 Organizzazione del DDPS
 
 172.214.1
 
+b.9 l’Ufficio federale dei sistemi d’arma, dei veicoli e del materiale:
+assicura la valutazione preliminare, la valutazione, l’acquisto, l’introduzione,
+la vendita e l’eliminazione nei settori specialistici assegnati e offre le proprie
 competenze ai responsabili dei sistemi nelle fasi di pianificazione, d’utilizzo e
 di messa fuori servizio;
-c.
-
-l’Ufficio federale di topografia (swisstopo):
+c.10 Ufficio federale di topografia (swisstopo):
 esegue la misurazione geodetica e topografica nazionale, allestisce le carte
 nazionali, esercita la direzione generale e l’alta vigilanza sulla misurazione
-ufficiale e fornisce prestazioni commerciali nel suo ambito specifico. Coordina i fabbisogni di dati dell’Amministrazione federale nel settore dei sistemi
-di informazione geografica mediante la gestione di un centro di competenza;
-quest’ultimo ha la facoltà di emanare istruzioni.
+ufficiale, provvede ai rilevamenti geologici nazionali e fornisce prestazioni
+commerciali nel suo ambito specifico. Coordina i fabbisogni di dati
+dell’Amministrazione federale nel settore dei sistemi di informazione geografica mediante la gestione di un centro di competenza; quest’ultimo ha la
+facoltà di emanare istruzioni.
 
 Sezione 7: Ufficio federale della protezione della popolazione
 Art. 14
@@ -467,8 +461,7 @@ popolazione persegue gli obiettivi seguenti:
 a.
 
 contribuisce, in collaborazione con i Cantoni e i Comuni, alla protezione
-globale della popolazione, delle sue basi vitali e dei beni culturali dalle
-conseguenze di catastrofi, situazioni d’emergenza e conflitti armati;
+globale della popolazione, delle sue basi vitali e dei beni culturali dalle conseguenze di catastrofi, situazioni d’emergenza e conflitti armati;
 
 b.
 
@@ -477,6 +470,10 @@ contribuisce, unitamente ai suoi partner, a far fronte a detti eventi.
 2 Per perseguire gli obiettivi di cui al capoverso 1, l’Ufficio federale della protezione
 
 della popolazione assume le funzioni seguenti:
+
+9
+10
+
 a.
 
 individua le minacce e i pericoli per la popolazione, per le sue basi vitali e i
@@ -496,24 +493,22 @@ elabora le basi per l’organizzazione e l’amministrazione della protezione
 civile, per l’istruzione nella protezione civile nonché per il materiale e
 l’edilizia di protezione civile;
 
-d.
-
-sorveglia l’esecuzione da parte dei Cantoni delle prescrizioni federali
-concernenti la protezione civile e fornisce loro assistenza nell’istruzione e
-nell’impiego delle organizzazioni della protezione della popolazione;
-
-e.10 rende possibile la diffusione di informazioni in situazioni straordinarie mettendo a disposizione le infrastrutture tecniche necessarie nel caso di mancato
-funzionamento dei mezzi civili ordinari.
-
-10
-
-Nuovo testo giusta il n. I dell'O del 10 dic. 2004 (RU 2004 5257).
+Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5257).
+Nuovo testo giusta il n. II 2 dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5441).
 
 7
 
 172.214.1
+d.
 
 Cancelleria federale e Dipartimenti federali
+
+sorveglia l’esecuzione da parte dei Cantoni delle prescrizioni federali concernenti la protezione civile e fornisce loro assistenza nell’istruzione e
+nell’impiego delle organizzazioni della protezione della popolazione;
+
+e.11 rende possibile la diffusione di informazioni in situazioni straordinarie mettendo a disposizione le infrastrutture tecniche necessarie nel caso di mancato
+funzionamento dei mezzi civili ordinari.
 
 Sezione 8: Ufficio federale dello sport
 Art. 15
@@ -552,7 +547,7 @@ Art. 17
 
 Diritto previgente: abrogazione e modifica
 
-1 L’ordinanza del 13 dicembre 199911 sull’organizzazione del Dipartimento federale
+1 L’ordinanza del 13 dicembre 199912 sull’organizzazione del Dipartimento federale
 
 della difesa, della protezione della popolazione e dello sport è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
@@ -562,11 +557,12 @@ Art. 18
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
-
 11
+12
 
 8
 
+Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5257).
 [RU 2000 330, 2001 124 art. 12 cpv. 1, 2002 723 All. 2 n. 1 1453, 2003 237]
 
 Organizzazione del DDPS
@@ -576,10 +572,10 @@ Allegato
 (art. 17 cpv. 2)
 
 Modifica del diritto vigente
-L’allegato dell’OLOGA12 è modificato come segue:
+L’allegato dell’OLOGA13 è modificato come segue:
 ...
 
-12
+13
 
 RS 172.010.1. Questa modificazione é stata inserita nell’O menzionata.
 
