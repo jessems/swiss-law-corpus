@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordonnance du 28 octobre 1998 sur la protection des eaux (OEaux)"
 short: "OEaux"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20050801-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des eaux
 814.201
 
 (OEaux)
-du 28 octobre 1998 (Etat le 12 juillet 2005)
+du 28 octobre 1998 (Etat le 23 août 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 9, 14, al. 7, 16, 19, al. 1, 27, al. 2, 46, al. 2, 47, al. 1, 57, al. 4, et 62, al. 4,
@@ -308,7 +308,8 @@ fortes de substances soient autorisées, ou
 
 b.
 
-si le déversement de substances non valorisables présentes dans les eaux industrielles pollue globalement moins l’environnement qu’un autre mode
+si le déversement de substances non valorisables présentes dans les eaux
+industrielles pollue globalement moins l’environnement qu’un autre mode
 d’élimination; les exigences de qualité des eaux définies dans l’annexe 2 et
 les décisions ou accords internationaux doivent être respectés.
 
@@ -764,10 +765,7 @@ preneurs de boues, la quantité remise, la destination et le moment de la remise
 indications sont conservées pendant dix ans au minimum et mises à la disposition de
 l’autorité à la demande de cette dernière.
 2 S’il remet des boues comme engrais, l’annexe 2.6 ORRChim11 s’applique.12
-3 S’il remet des boues qui sont réputées déchets spéciaux au sens de l’ordonnance du
-
-12 novembre 1986 sur les mouvements des déchets spéciaux (ODS)13, l’ODS
-s’applique.
+3 ...13
 4 Il ne peut éliminer les boues d’une manière autre que celle prévue par le plan can-
 
 tonal qu’avec l’accord de l’autorité cantonale. Si les boues sont éliminées dans un
@@ -809,7 +807,8 @@ RS 814.81
 Nouvelle teneur selon le ch. II 9 de l’O du 18 mai 2005 sur l’abrogation et la modification
 du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
-RS 814.610
+Abrogé par le ch. II 4 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de déchets,
+avec effet au 1er janv. 2006 (RS 814.610).
 
 11
 
@@ -1471,10 +1470,6 @@ Coordination avec l’aménagement du territoire et d’autres exigences
 
 nent compte du PREE et du PGEE ainsi que des secteurs de protection des eaux et
 des zones et périmètres de protection des eaux souterraines.
-2 Lorsqu’ils élaborent les plans d’approvisionnement en eau potable, ils recensent les
-
-nappes d’eaux souterraines exploitées ou destinées à l’être et veillent à ce que les
-prélèvements d’eau soient coordonnés de sorte qu’aucun prélèvement excessif ne
 
 17
 
@@ -1487,6 +1482,10 @@ Ordonnance sur la protection des eaux
 
 814.201
 
+2 Lorsqu’ils élaborent les plans d’approvisionnement en eau potable, ils recensent les
+
+nappes d’eaux souterraines exploitées ou destinées à l’être et veillent à ce que les
+prélèvements d’eau soient coordonnés de sorte qu’aucun prélèvement excessif ne
 soit effectué et que les nappes d’eaux souterraines soient exploitées de manière économe.
 3 Lorsqu’elle délivre les autorisations de déversement ou d’infiltration visées aux art.
 
@@ -1535,14 +1534,6 @@ de normalisation)21 ou d’autres normes qui permettent d’obtenir des résulta
 
 mode et la fréquence des prélèvements ainsi que sur la manière de procéder pour
 déterminer si les exigences sont respectées, l’autorité fixe elle-même des prescriptions au cas par cas.
-Art. 49
-
-Information
-
-1 L’office informe la population de l’état des eaux et de leur protection, pour autant
-
-que cela présente un intérêt national; en particulier, il rédige et publie des rapports
-sur l’état de la protection des eaux en Suisse. Les cantons lui fournissent les indications nécessaires.
 
 18
 19
@@ -1558,9 +1549,16 @@ Commande: Association Suisse de Normalisation, Bürglistrasse 29,
 21
 
 814.201
+Art. 49
 
 Protection de l'équilibre écologique
 
+Information
+
+1 L’office informe la population de l’état des eaux et de leur protection, pour autant
+
+que cela présente un intérêt national; en particulier, il rédige et publie des rapports
+sur l’état de la protection des eaux en Suisse. Les cantons lui fournissent les indications nécessaires.
 2 Les cantons informent la population de l’état des eaux et de leur protection sur leur
 
 territoire, ainsi que des mesures prises et des lieux de baignade qui ne remplissent
@@ -1603,6 +1601,8 @@ la communication augmente la probabilité d’atteintes nuisibles aux eaux.
 
 3 L’autorité peut refuser une demande:
 
+22
+
 a.
 
 si celle-ci abuse manifestement du droit ou est trop générale, ou si
@@ -1611,7 +1611,11 @@ b.
 
 la communication de données non encore exploitées peut entraîner des conclusions erronées.
 
+Ordonnance sur la protection des eaux
+
 Art. 51
+
+814.201
 
 Décisions, recommandations et commissions internationales22
 
@@ -1621,21 +1625,8 @@ communication (département) est habilité à approuver, avec l’accord du Dép
 internationaux suivants:
 a.
 
-22
-23
-
-22
-
 Convention du 22 septembre 1992 sur la protection du milieu marin de
 l’Atlantique du Nord-Est (OSPAR)23;
-
-Nouvelle teneur selon le ch. II 12 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
-FF 1993 III 873
-
-Ordonnance sur la protection des eaux
-
-814.201
 
 b.
 
@@ -1678,7 +1669,28 @@ Installations d’élimination des déchets
 S’agissant des installations d’élimination des déchets qui sont subventionnées
 (art. 62, al. 1 et 2, LEaux), des indemnités sont allouées pour leur planification, leur
 première construction et leur agrandissement.
+
+22
+23
+24
+25
+26
+
+Nouvelle teneur selon le ch. II 12 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
+coordination et la simplification des procédures de décision (RO 2000 703).
+FF 1993 III 873
+[RO 1965 395, 1979 93 art. 2. RO 2003 1934 art. 19 ch. 1 let. a]. Voir actuellement la
+conv. du 12 avril 1999 pour la protection du Rhin (RS 0.814.284).
+[RO 1979 96, 1983 323, 1989 161. RO 2003 1934 art. 19 ch. 1 let. c]
+Introduit par le ch. II 12 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+et la simplification des procédures de décision (RO 2000 703).
+
+23
+
+814.201
 Art. 54
+
+Protection de l'équilibre écologique
 
 Planification communale et régionale de l’évacuation des eaux
 
@@ -1690,23 +1702,7 @@ de base.
 
 les coûts imputables sont calculés sur une base forfaitaire en fonction du nombre
 d’habitants de la commune.
-
-24
-25
-26
-
-[RO 1965 395, 1979 93 art. 2. RO 2003 1934 art. 19 ch. 1 let. a]. Voir actuellement la
-conv. du 12 avril 1999 pour la protection du Rhin (RS 0.814.284).
-[RO 1979 96, 1983 323, 1989 161. RO 2003 1934 art. 19 ch. 1 let. c]
-Introduit par le ch. II 12 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703).
-
-23
-
-814.201
 Art. 55
-
-Protection de l'équilibre écologique
 
 Etudes de base
 
@@ -1751,6 +1747,8 @@ Coûts imputables
 subventionné. En font partie les coûts des installations pilotes.
 2 Ne sont notamment pas imputables:
 
+24
+
 a.
 
 les coûts de l’achat du terrain;
@@ -1758,6 +1756,10 @@ les coûts de l’achat du terrain;
 b.
 
 les taxes et les impôts.
+
+Ordonnance sur la protection des eaux
+
+814.201
 
 Section 2
 Montant des aides et des indemnités fédérales et procédure
@@ -1768,9 +1770,6 @@ Montant des indemnités
 1 Les indemnités allouées pour des mesures prises dans le domaine agricole (art. 62a
 
 LEaux) se montent à:
-
-24
-
 a.
 
 50 % des coûts imputables pour les mesures portant sur les techniques de
@@ -1780,10 +1779,6 @@ b.
 
 80 % des coûts imputables pour les modifications du mode d’exploitation et
 les adaptations structurelles de l’exploitation.
-
-Ordonnance sur la protection des eaux
-
-814.201
 
 2 Les indemnités allouées pour les études de base (art. 64, al. 1, LEaux) s’élèvent à
 
@@ -1835,7 +1830,13 @@ ne soient pas imputables au détenteur lui-même.
 3 La garantie contre les risques se monte à 20 % au moins, mais à 60 % au plus, des
 
 coûts mentionnés à l’al. 2.
+
+25
+
+814.201
 Art. 61
+
+Protection de l'équilibre écologique
 
 Procédure
 
@@ -1850,12 +1851,6 @@ b.
 
 pour un montant supérieur à 3 millions de francs par l’office, avec l’accord
 de l’Administration fédérale des finances.
-
-25
-
-814.201
-
-Protection de l'équilibre écologique
 
 3 L’office édicte des directives relatives à la présentation des demandes, au calcul
 
@@ -2055,7 +2050,7 @@ b.
 que les concentrations de nitrite et d’ammoniac n’entravent pas la reproduction ni le développement des organismes sensibles tels que les salmonidés.
 
 Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 23 juin 1999 sur les produits
-phytosanitaires, en vigueur depuis le 1er août 1999 (RS 916.161) et le ch. II 9 de l’O du
+phytosanitaires, en vigueur depuis le 1er août 1999 [RO 1999 2045] et le ch. II 9 de l’O du
 18 mai 2005 sur l’abrogation et la modification du droit en vigueur du fait de la loi sur les
 produits chimiques, en vigueur depuis le 1er août 2005 (RO 2005 2695).
 
@@ -3811,7 +3806,7 @@ partie de la pollution des eaux superficielles.
 50
 
 Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 23 juin 1999 sur les produits
-phytosanitaires, en vigueur depuis le 1er août 1999 (RS 916.161) et le ch. II 9 de l’O du
+phytosanitaires, en vigueur depuis le 1er août 1999 [RO 1999 2045] et le ch. II 9 de l’O du
 18 mai 2005 sur l’abrogation et la modification du droit en vigueur du fait de la loi sur les
 produits chimiques, en vigueur depuis le 1er août 2005 (RO 2005 2695).
 
@@ -4184,9 +4179,6 @@ Préambule, deuxième partie
 ...
 Art. 2, al. 3, dernière partie de la phrase
 ...
-Art. 21, al. 1, let. c, phrase introductive et rubrique «Service de réception
-des notifications»
-...
 
 36
 37
@@ -4202,13 +4194,19 @@ des notifications»
 [RO 1981 1738]
 [RO 1972 1737]
 RS 721.100.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 814.013. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+[RO 1986 1254, 1988 911, 1989 270 1214 2420, 1991 169 art. 47 ch. 2 1981 2106,
+1992 1749, 1994 678, 1995 1491 art. 440 ch. 2 4425 annexe 1 ch. II 14 5505, 1997 697,
+1998 2009, 1999 39 1362 2045 annexe 2 ch. 3, 2000 703 ch. II 9 1949 art. 22 al. 2,
+2001 522 annexe ch. 2 1758 3294 ch. II 6, 2003 940 1345 5421 ch. II 2,
+2004 3209 4037 ch I 7. RO 2005 2695 ch. I 1]
 
 Ordonnance sur la protection des eaux
 
 814.201
 
+Art. 21, al. 1, let. c, phrase introductive et rubrique «Service de réception
+des notifications»
+...
 Art. 36, al. 4
 Abrogé
 Annexe 3.1, ch. 3, let. h
