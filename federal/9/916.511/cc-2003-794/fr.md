@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordonnance de l'OFAG du 2 décembre 2003 concernant les pays exemptés de la déclaration obligatoire selon l'ordonnance agricole sur la déclaration (Liste des pays OAgrD)"
 lang: "fr"
-version: "2005-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20051201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20051201-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OFAG
 concernant les pays exemptés de la déclaration obligatoire
 selon l’ordonnance agricole sur la déclaration
 (Liste des pays OAgrD)
-du 2 décembre 2003 (Etat le 20 décembre 2005)
+du 2 décembre 2003 (Etat le 17 janvier 2006)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 7, al. 1, de l’ordonnance agricole du 26 novembre 2003 sur la déclaration1,
@@ -80,72 +80,49 @@ Interdiction
 équivalente pour
 
 Allemagne
-Directive 70/524/CEE du
-bovins, chevaux,
 Autriche
-Conseil du 23 novembre 1970
-moutons, chèvres,
 Belgique
-gibier d’élevage à
-Chypre DaneDirective 96/22/CE du Conseil, onglons, pintades,
-mark
-du 29 avril 1996, concernant
-oies, canards, pigeons,
+Chypre
+Danemark
 Espagne
-l’interdiction d’utilisation de
-cailles d’élevage
 Estonie
-certaines substances à effet
 Finlande
-hormonal ou thyréostatique et
 France
-des substances β-agonistes dans
 Grèce
-les spéculations animales et abroHongrie
-geant les directives 81/602/CEE,
+Hongrie
 Irlande
-88/146/CEE et 88/299/CEE
 Italie
 Lettonie
-Directive 96/22/CE du Conseil, porcs, poules à
-Lituanie Luxem- du 29 avril 1996, concernant
-l’engrais, dindes à
-bourg
-l’interdiction d’utilisation de
-l’engrais, lapins
+Lituanie
+Luxembourg
 Malte
-certaines substances à effet
-domestiques
 Pays-Bas
-hormonal ou thyréostatique et
 Pologne
-des substances β-agonistes dans
 Portugal
-les spéculations animales et abroRoyaume-Uni
-geant les directives 81/602/CEE,
+Royaume-Uni
 Slovaquie
-88/146/CEE et 88/299/CEE
 Slovénie
 Suède
-Règlement (CEE) n° 2092/91
-porcs,
 République
-du Conseil du 24 juin 1991
-poules à l’engrais,
 tchèque
-dindes à l’engrais,
-issus de la production
-biologique
+
+Règlement (CE) n° 1831/2003
+du Parlement européen et du
+Conseil du 22 septembre 2003
+relatif aux additifs destinés à
+l’alimentation des animaux
+
+bovins, chevaux,
+moutons, chèvres,
+porcs, volaille
+domestique, lapins
+domestiques, gibier
+d’élevage à onglons
 
 hormones et
 SPAM
 
 Afrique du Sud
-
-hormones et
-SPAM
-
-Argentine
 
 Fertilizers, farm feeds,
 agricultural remedies and stock
@@ -154,21 +131,32 @@ remedies act 36 of 1947
 chevaux, gibier
 d’élevage à onglons
 
+hormones et
+SPAM
+
 Résolution N° 345/1994
 
 chevaux, gibier
 d’élevage à onglons
+
+Argentine
+
+Directive 96/22/CE du Conseil,
+du 29 avril 1996, concernant
+l’interdiction d’utilisation de
+certaines substances à effet
+hormonal ou thyréostatique et
+des substances β-agonistes dans
+les spéculations animales et
+abrogeant les directives
+81/602/CEE, 88/146/CEE et
+88/299/CEE
 
 Résolution N° 447/2004
 
 2
 
 2
-
-hormones
-
-hormones et
-SPAM
 
 chèvres, porcs, volaille hormones
 domestique, lapins
@@ -184,7 +172,7 @@ domestiques
 
 Mise à jour selon le ch. I des O de l’OFAG du 1er juin 2004 (RO 2004 2977),
 du 1er juillet 2004 (RO 2004 3533), du 29 juillet 2004 (RO 2004 3647), du 29 oct. 2004
-(RO 2004 4547) et du 1er déc. 2005 (RO 2005 5653).
+(RO 2004 4547), du 1er déc. 2005 (RO 2005 5653) et du 20 déc. 2005 (RO 2006 65).
 
 916.511
 
