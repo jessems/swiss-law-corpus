@@ -4,8 +4,8 @@ sr: "172.220.111.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/808"
 title: "Verordnung vom 10. Dezember 2004 über eine Lohnzulage für das Bundespersonal im Jahr 2007"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/808/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-808-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/808/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-808-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über einmalige Lohnzulagen für das Bundespersonal
 in den Jahren 2005 und 2006
-vom 10. Dezember 2004 (Stand am 28. Dezember 2004)
+vom 10. Dezember 2004 (Stand am 17. Januar 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15 des Bundespersonalgesetzes vom 24. März 20001,
@@ -55,8 +55,9 @@ b.
 
 Angestellte in einem befristeten Arbeitsverhältnis, wenn dieses vor dem
 1. Januar des Jahres der Fälligkeit bestand und die Frist bis mindestens
-31. Dezember dauert.
+31. Dezember dauert;
 
+c.3 Lernende.
 Art. 2
 
 Höhe
@@ -64,16 +65,14 @@ Höhe
 1 Die Höhe der Zulage wird nach den Verhandlungen mit den Personalverbänden
 
 und im Rahmen der vom Parlament für Lohnmassnahmen bewilligten Kredite festgelegt.
-2 Zur
-
-Bemessung der Zulage werden folgende Leistungen des Arbeitgebers im
-Zeitpunkt der Auszahlung herangezogen:
 
 AS 2004 5261
 1
 SR 172.220.1
 2
 SR 172.010.1
+3
+Eingefügt durch Ziff. I der V vom 9. Dez. 2005 (AS 2006 19).
 
 1
 
@@ -81,9 +80,13 @@ SR 172.010.1
 
 Bundespersonal
 
+2 Zur
+
+Bemessung der Zulage werden folgende Leistungen des Arbeitgebers im
+Zeitpunkt der Auszahlung herangezogen:
 a.
 
-der Lohn nach Artikel 36 der Bundespersonalverordnung vom 3. Juli 20013
+der Lohn nach Artikel 36 der Bundespersonalverordnung vom 3. Juli 20014
 (BPV);
 
 b.
@@ -119,11 +122,8 @@ b.
 Angestellte, deren Leistung der Beurteilung B entspricht und deren Lohn
 den Höchstbetrag der Beurteilungsstufe B übersteigt;
 
-c.
-
-Angestellte, denen bei tieferer Funktionsbewertung oder Ortszuschlagsstufe
-der bisherige Lohn nominal garantiert ist (Besitzstand);
-
+c.5 Angestellte, denen bei tieferer Funktionsbewertung der bisherige Lohn
+nominal garantiert ist (Besitzstand);
 d.
 
 von ausserhalb der Bundesverwaltung eingetretene Angestellte während der
@@ -139,7 +139,13 @@ Praktikantinnen und Praktikanten, einschliesslich Hochschul- und Fachhochschul-P
 
 g.
 
-wiederbeschäftigte Rentenbezügerinnen und -bezüger.
+wiederbeschäftigte Rentenbezügerinnen und -bezüger;
+
+h.6
+
+Angestellte, welche sich zum Auszahlungszeitpunkt im unbezahlten Urlaub
+befinden, sind grundsätzlich von der Zulage ausgeschlossen. Es liegt im
+Ermessen der Dienststellen Ausnahmen zu gewähren.
 
 Art. 4
 
@@ -149,34 +155,39 @@ Auszahlung
 2 Sie wird vom Arbeitgeber ausbezahlt, mit dem die angestellte Person im Zeitpunkt
 der Auszahlung im Arbeitsverhältnis steht.
 
-Art. 5
-
-Änderung bisherigen Rechts
-
-Die Verordnung vom 18. Dezember 20024 über die Versicherung der Angestellten
-der Bundesverwaltung in der Pensionskasse des Bundes PUBLICA wird wie folgt
-geändert:
-Art. 3
-...
-
-3
 4
+5
+6
 
 2
 
 SR 172.220.111.3
-SR 172.222.020. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Fassung gemäss Ziff. I der V vom 9. Dez. 2005 (AS 2006 19).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2005 (AS 2006 19).
 
 Einmalige Lohnzulagen für das Bundespersonal
 in den Jahren 2005 und 2006
 
-Art. 6
+Art. 5
 
 172.220.111.8
+
+Änderung bisherigen Rechts
+
+Die Verordnung vom 18. Dezember 20027 über die Versicherung der Angestellten
+der Bundesverwaltung in der Pensionskasse des Bundes PUBLICA wird wie folgt
+geändert:
+Art. 3
+...
+Art. 6
 
 Inkrafttreten und Geltungsdauer
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft und gilt bis 31. Dezember 2006.
+
+7
+
+SR 172.222.020. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 3
 
