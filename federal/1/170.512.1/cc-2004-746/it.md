@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/746"
 title: "Ordinanza del 17 novembre 2004 sulle raccolte del diritto federale e sul Foglio federale (Ordinanza sulle pubblicazioni ufficiali, OPubl)"
 short: "OPubl"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/746/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-746-20050101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/746/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-746-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sul Foglio federale
 170.512.1
 
 (Ordinanza sulle pubblicazioni ufficiali, OPubl)
-del 17 novembre 2004 (Stato 14 dicembre 2004)
+del 17 novembre 2004 (Stato 13 dicembre 2005)
 
 Il Consiglio federale svizzero,
 vista la legge del 18 giugno 20041 sulle pubblicazioni ufficiali (LPubl),
@@ -676,9 +676,8 @@ Ottenimento di dati a fini di sfruttamento
 
 nel Foglio federale può, contro il versamento di un emolumento, richiederne la
 consegna in forma elettronica elaborata e strutturata alla Cancelleria federale. La
-riscossione di emolumenti è retta dall’ordinanza della Cancelleria federale del
-24 giugno 19999 concernente gli emolumenti per la consegna di dati giuridici. Non vi
-è diritto a una strutturazione dei dati a fini specifici.
+riscossione di emolumenti è retta dall’ordinanza del 23 novembre 20059 sugli emolumenti per le pubblicazioni.10 Non vi è diritto a una strutturazione dei dati a fini
+specifici.
 2 Lo scaricamento in linea di dati a fini di sfruttamento è gratuito.
 
 Art. 37
@@ -690,6 +689,7 @@ Condizioni per lo sfruttamento di dati
 zioni:
 
 9
+10
 
 10
 
@@ -702,7 +702,9 @@ b.
 i dati devono essere presentati in modo che visualmente si distinguano in
 modo chiaro da commenti o da aggiunte analoghe;
 
-RS 172.041.12
+RS 172.041.11
+Nuovo testo del per. giusta il cpv. 2 dell’art.dell’O del 23 nov. 2005 sugli emolumenti per le
+pubblicazioni, in vigore dal 1° gen. 2006 (RS 172.041.11).
 
 170.512.1
 
@@ -788,7 +790,7 @@ Pubblicazioni ufficiali
 
 Emolumenti
 
-L’ordinanza del 21 dicembre 199410 sulle tasse dell’UCFSM è applicabile ai canoni
+L’ordinanza del 21 dicembre 199411 sulle tasse dell’UCFSM è applicabile ai canoni
 d’abbonamento per l’edizione stampata della RU, della RS e del Foglio federale,
 nonché alla vendita di tirature separate.
 Art. 42
@@ -856,11 +858,12 @@ tirature separate soltanto in casi precisi e per singoli esemplari.
 
 capoversi 1–3.
 
-10
+11
 
 12
 
-RS 172.041.11
+[RU 1995 153. RU 2005 5433 art. 8 al. 1 lett. a]. Vedi ora l’O del 23 nov. 2005 sugli
+emolumenti per le pubblicazioni (RS 172.041.11).
 
 170.512.1
 
@@ -930,29 +933,29 @@ I
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 15 giugno 199811 sulle pubblicazioni ufficiali;
+ordinanza del 15 giugno 199812 sulle pubblicazioni ufficiali;
 
 2.
 
-ordinanza dell’8 aprile 199812 concernente la pubblicazione elettronica di dati
+ordinanza dell’8 aprile 199813 concernente la pubblicazione elettronica di dati
 giuridici.
 
 II
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 7 giugno 193713 sul registro di commercio
+1. Ordinanza del 7 giugno 193714 sul registro di commercio
 Art. 119
 ...
 
-2. Ordinanza del 3 dicembre 195414 sulle tasse in materia di registro
+2. Ordinanza del 3 dicembre 195415 sulle tasse in materia di registro
 di commercio
 Art. 15 cpv. 1 n. 6 e 7 nonché cpv. 3
 ...
 
-11
 12
 13
 14
+15
 
 14
 
