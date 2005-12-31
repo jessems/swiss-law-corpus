@@ -1,70 +1,99 @@
 ---
 jurisdiction: "GL"
 number: "VI E/331/5"
-title: "Vertrag zwischen den Kantonen Uri und Glarus über die Ausübung der Fischerei im Staubecken des Fätschbachwerkes auf dem Urnerboden"
+title: "Interkantonale Vereinbarung zwischen den Kantonen Uri und Glarus über die Ausübung der Fischerei im Staubecken des Fätschbachwerks auf dem Urnerboden"
 lang: "de"
-version: "1984-03-29"
-source: "https://www.lexfind.ch/tolv/36014/de"
+version: "2006-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/331/5/versions/1047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7209"
-format: "pdf"
+format: "lexwork"
 ---
 
 VI E/331/5
-Vertrag zwischen den Kantonen Uri und Glarus
-über die Ausübung der Fischerei im Staubecken des
-Fätschbachwerkes auf dem Urnerboden
-(Regierungsrat des Kantons Glarus 2. August 1977, Regierungsrat des Kantons Uri
-19. September 1977)
-(Genehmigt vom Bundesrat am 11. November 1977)
 
-Art. 1
-Die Ausübung der Fischerei im Staubecken des Fätschbachwerkes auf dem
-Urnerboden ist den Inhabern der Urner und Glarner Fischereipatente gestattet.
-Art. 2
-Die Grenzen der gegenseitigen Fischereiberechtigung bildet einerseits die
-Staumauer, anderseits die Eigentumsgrenze der NOK, bezeichnet durch
-Marksteine. Die Grenze der Fischereiberechtigung der Glarner Fischer
-gegen den Urnerboden wird gebildet durch die Linie zwischen den letzten
-Marksteinen auf beiden Ufern.
-Art. 3
-Für die Ausübung der Fischerei im Staubecken sind folgende Geräte zugelassen:
-a. die von Hand geführte Angelrute mit natürlichem oder künstlichem Köder
-vom Ufer aus;
-b. die Fliegenfischerei mit maximal drei Fliegen.
-Verboten sind:
-a. die Verwendung von lebenden und toten Fischen als Köder;
-b. die Verwendung jeder Art von Schwimmeinrichtungen (Boule d’eau, Zapfen usw.).
-Art. 4 *
-In der Zeit vom 1. Oktober bis 31. Mai (Schonzeit für Forellen) ist die Ausübung der Fischerei verboten, ebenso an den gesetzlichen Schontagen in
-der Zeit vom 1. Juni bis 30. September, d.h. Pfingstsonntag und Eidgenössischer Bettag.
-Art. 5 *
-Das Mindestmass für Forellen beträgt 24 cm. Von einem Fischer dürfen pro
-Tag nicht mehr als 10 Forellen gefangen werden.
-1. 7.1991–16
+Interkantonale Vereinbarung zwischen den Kantonen Uri und Glarus über die Ausübung der Fischerei im Staubecken des Fätschbachwerks auf dem Urnerboden
 
-1
+Vom 03.01.2006 (Stand 01.01.2006)
 
-VI E/331/5
+Die Kantone Uri und Glarus vereinbaren:
 
-Ausübung der Fischerei im Stausee des Fätschbachwerkes
+###### Art. 1 Fischereiberechtigung
 
-Art. 6
-Uebertretungen dieser Fischereivorschriften werden vom zuständigen Richter des Kantons, in welchem die Uebertretung erfolgt ist, gebüsst.
-Art. 7
-Ueber das Ausmass des Einsatzes von Jungbrut und Sömmerlingen verständigen sich die Fischereisachverständigen von Fall zu Fall, wobei die
-sich ergebenden Kosten je zur Hälfte von den beiden vertragsschliessenden
-Kantonen übernommen werden.
-Art. 8
-Dieser Vertrag tritt nach Annahme durch die beiden Kantone und nach
-Genehmigung durch den Bundesrat in Kraft; er ersetzt denjenigen vom 31. Mai
-1951, und gilt vorläufig für drei Jahre. Der Vertrag kann jeweilen auf den
-30. September gekündigt werden. Er gilt für weitere drei Jahre, sofern er nicht
-sechs Monate vor Ablauf der Vertragsdauer durch einen Kanton gekündigt
-wird.
-Aenderung des Vertrages:
-RR 24. Jan. 1984 (SBE 2. Bd. Heft 7 S. 310)
-Art. 4, 5 in Kraft getreten mit der Annahme durch die Kantone Glarus
-(24. 1. 1984) und Uri (21. 2. 1984) sowie der Genehmigung durch den
-Bundesrat (29. 3. 1984).
+<sup>1</sup> Zur Ausübung der Fischerei im Staubecken des Fätschbachwerks auf dem Urnerboden sind die Inhaberinnen und Inhaber eines Urner oder Glarner Fischerpatentes berechtigt.
 
-2
+###### Art. 2 Abgrenzung der Fischereiberechtigung
+
+<sup>1</sup> Die Grenzen der gegenseitigen Fischereiberechtigung bilden einerseits die Staumauer, anderseits die Eigentumsgrenze der NOK, bezeichnet durch Marksteine. Die Grenze der Fischereiberechtigung der Glarner Fischerinnen und Fischer gegen den Urnerboden wird gebildet durch die Linie zwischen den letzten Marksteinen auf beiden Ufern.
+
+###### Art. 3 Fanggeräte und Fangmethoden
+
+<sup>1</sup> Erlaubt ist das Fischen vom Ufer aus mit einer von der Hand geführten Angelrute je Patentinhaberin oder Patentinhaber, unter Verwendung eines natürlichen oder künstlichen Köders, nämlich:
+
+- a. das Fliegenfischen mit maximal einer Fliege, Nymphe oder Streamer, mit oder ohne Schwimmkörper;
+- b. das Grund- oder Zapfenfischen;
+- c. das Spinnfischen.
+
+<sup>2</sup> Folgende Fangmethoden oder -geräte sind verboten:
+
+- a. die Verwendung von lebenden oder toten Köderfischen;
+- b. die Verwendung von Angeln mit Widerhaken.
+
+###### Art. 4 Schonzeiten
+
+<sup>1</sup> Die Ausübung der Fischerei ist vom 1. Mai bis 30. September erlaubt. Während dieser Zeit gelten keine besonderen Schontage.
+
+<sup>2</sup> Die übrige Zeit gilt als Schonzeit.
+
+###### Art. 5 Fangmindestmass für Forellen
+
+<sup>1</sup> Das Fangmindestmass für Forellen beträgt 25 cm, gemessen von der Kopfspitze bis zu den Spitzen der natürlich ausgebreiteten Schwanzflossen.
+
+###### Art. 6 Tagesfangbeschränkung
+
+<sup>1</sup> Im Tag dürfen insgesamt nicht mehr als sechs Fische gefangen werden.
+
+###### Art. 7 Fischbesatz
+
+<sup>1</sup> Der Fischbesatz wird zwischen den zuständigen Amtsstellen der Kantone Uri und Glarus abgesprochen.
+
+###### Art. 8 Ergänzende Vorschriften
+
+<sup>1</sup> Im Übrigen gelten für die Ausübung der Fischerei die einschlägigen Fischereivorschriften der Kantone Uri und Glarus.
+
+###### Art. 9 Strafbestimmungen
+
+<sup>1</sup> Übertretungen der Fischereivorschriften im Staubecken des Fätschbachwerks auf dem Urnerboden werden von der zuständigen Behörde desjenigen Kantons geahndet, in dem die Übertretung erfolgt ist.
+
+<sup>2</sup> Die Strafbestimmungen richten sich nach dem kantonalen Fischereirecht.
+
+###### Art. 10 Dauer und Kündigung der Vereinbarung
+
+<sup>1</sup> Die Vereinbarung gilt auf unbestimmte Dauer.
+
+<sup>2</sup> Sie kann unter Einhaltung einer Kündigungsfrist von sechs Monaten auf das Ende eines Kalenderjahres gekündigt werden.
+
+###### Art. 11 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Der Vertrag zwischen den Kantonen Uri und Glarus vom 2. August 1977 über die Ausübung der Fischerei im Staubecken des Fätschbachwerks auf dem Urnerboden wird aufgehoben.
+
+###### Art. 12 Inkrafttreten
+
+<sup>1</sup> Diese Vereinbarung tritt am 1. Januar 2006 in Kraft.
+
+<sup>2</sup> Sie ist vom Bund zu genehmigen[^1].
+
+SBE IX/6 273
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 03.01.2006 | 01.01.2006 | Erlass | Erstfassung | SBE IX/6 273 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.01.2006 | 01.01.2006 | Erstfassung | SBE IX/6 273 |
+
+[^1]: Genehmigt vom Bundesrat am 27. Februar 2006
