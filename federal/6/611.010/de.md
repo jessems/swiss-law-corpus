@@ -4,8 +4,8 @@ sr: "611.010"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/65_65_65"
 title: "Bundesgesetz vom 4. Oktober 1974 über Massnahmen zur Verbesserung des Bundeshaushaltes"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundeshaushaltes
 
 611.010
 
-vom 4. Oktober 1974 (Stand am 6. April 2004)
+vom 4. Oktober 1974 (Stand am 13. Dezember 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 42bis der Bundesverfassung1,2
@@ -72,7 +72,7 @@ Finanzhaushalt
 Art. 48
 Art. 4a9
 
-Sparauftrag
+Sparaufträge10
 
 1 Der
 
@@ -111,9 +111,10 @@ Ausländerinnen und Ausländer
 16. beim Nationalstrassenbau
 17. beim Unterhalt der Nationalstrassen
 18. bei den Hauptstrassen
-
 8
 9
+
+10
 
 2
 
@@ -194,6 +195,8 @@ Eingefügt durch Ziff. I 4 des BG vom 19. März 1999 über das Stabilisierungspr
 1998 (AS 1999 2374; BBl 1999 4). Fassung gemäss Ziff. I 7 des BG vom 19. Dez. 2003
 über das Entlastungsprogramm 2003, in Kraft seit 1. April 2004 (AS 2004 1633 1647;
 BBl 2003 5615).
+Fassung gemäss Ziff. I 3 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
+in Kraft seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
 
 611.010
 
@@ -212,8 +215,9 @@ in Millionen Franken
 Beiträgen im Bereich Strasse
 20. bei den allgemeinen Strassenbeiträgen
 20,0
-21. bei der Verkehrstrennung, den technischen Verbesserungen und Umstellungen
-des Betriebs
+21. bei der Verkehrstrennung, den technischen
+Verbesserungen und Umstellungen des
+Betriebs
 22. bei den Einlagen in den Fonds für
 50,0
 Eisenbahngrossprojekte
@@ -246,11 +250,15 @@ keitsarbeit
 36. in weiteren Bereichen der allgemeinen
 32,7
 Verwaltung
-37. bei den Funktionsausgaben des BUWAL
-1,0
+37. bei den Funktionsausgaben des Bundes1,0
+amtes für Umwelt11
 38. bei der fliegerischen Ausbildung Dritter
 4,0
-(Integration im VBS)
+(Integration im Eidgenössischen
+Departement für Verteidigung,
+Bevölkerungsschutz und Sport)
+
+11
 
 20,0
 15,0
@@ -288,13 +296,11 @@ Verwaltung
 16,0
 
 3,0
-
-5,0
-
 186,5
 80,0
 9,0
 
+5,0
 382,1
 80,0
 20,0
@@ -304,15 +310,14 @@ Verwaltung
 50,5
 
 4,0
-3,0
 
 6,0
+
 3,0
 
-2 Der Bundesrat kann im Rahmen der Budgetierung zwischen den einzelnen Entlas-
+3,0
 
-tungsmassnahmen Verschiebungen beantragen, sofern dadurch die gesamthaft
-erzielten Einsparungen nicht unterschritten werden.
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 
 3
 
@@ -320,12 +325,131 @@ erzielten Einsparungen nicht unterschritten werden.
 
 Finanzhaushalt
 
-3 Der Bundesrat kann zwischen den in Absatz 1 Ziffer 6 vorgesehenen Kürzungen
+1bis Der Bundesrat sieht gegenüber dem Finanzplan vom 24. September 2004 die
+folgenden Einsparungen vor:
+2006
 
-Verschiebungen vornehmen, sofern dadurch der Ausgabenplafond von 15,938 Milliarden Franken für die Jahre 2004–2007 nicht überschritten wird.
-4 Die Beiträge nach Absatz 1 Ziffer 22 werden im Rahmen der Budgetierung dem
+2007
 
-Finöv-Fonds bis 2009 wieder gutgeschrieben.
+2008
+
+in Millionen Franken
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+
+in der Entwicklungs- und Osthilfe
+67
+bei der Armee
+117
+bei den universitären Hochschulen
+30
+beim Schweizerischen Nationalfonds
+80
+in der Forschung
+20
+im Asyl- und Flüchtlingsbereich
+31
+beim Nationalstrassenbau
+88
+beim Nationalstrassenunterhalt
+65
+bei der Leistungsvereinbarung
+25
+Bund – SBB AG
+beim regionalen Personenverkehr
+10
+in der Landwirtschaft
+95
+beim Personal
+50
+durch die Verwaltungsreform
+bei den Sachausgaben
+25
+beim Bundesamt für Bevölkerungsschutz 5
+beim Bundesamt für Bauten und Logistik 10
+
+127
+165
+60
+100
+20
+80
+100
+75
+25
+20
+60
+50
+30
+25
+5
+15
+
+102
+165
+120
+20
+102
+40
+25
+
+60
+50
+40
+25
+5
+20.12
+
+2 Der Bundesrat kann im Rahmen der Budgetierung zwischen den einzelnen Entlas-
+
+tungsmassnahmen Verschiebungen beantragen, sofern dadurch die gesamthaft
+erzielten Einsparungen nicht unterschritten werden.
+3 Der Bundesrat kann zwischen den in den Absätzen 1 Ziffer 6 (Entlastungspro-
+
+gramm 2003) und 1bis Ziffer 2 (Entlastungsprogramm 2004) vorgesehenen Kürzungen Verschiebungen vornehmen, sofern dadurch der Ausgabenplafond von
+15,398 Milliarden Franken für die Jahre 2005–2008 nicht überschritten wird.13
+3bis Die Kürzung nach Absatz 1bis Ziffer 2 im Jahr 2008 steht unter dem Vorbehalt,
+
+dass die Bundesversammlung bis spätestens 2006 über allfällige Änderungen der
+Rechtsgrundlagen zu Organisation, Einsatz und Ausbildung der Armee entscheiden
+kann.14
+
+12
+13
+14
+
+4
+
+Eingefügt durch Ziff. I 3 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
+in Kraft seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
+Fassung gemäss Ziff. I 3 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
+in Kraft seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
+Eingefügt durch Ziff. I 3 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
+in Kraft seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
+
+Massnahmen zur Verbesserung des Bundeshaushaltes
+
+611.010
+
+3ter Die Kürzung nach Absatz 1bis Ziffer 12, ist unter Einschluss von Anpassungen in
+
+den bestehenden Rechtsgrundlagen vorzunehmen.15
+4 ...16
 5 Die Zuständigkeit der Bundesversammlung zur Festlegung der Zahlungskredite im
 
 Voranschlag und seinen Nachträgen bleibt vorbehalten.
@@ -336,4 +460,19 @@ Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt am 1. Januar 1975 in Kraft.
 
-4
+15
+16
+
+Eingefügt durch Ziff. I 3 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
+in Kraft seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
+Aufgehoben durch Ziff. II des BG vom 17. Juni 2005 über die Änderung des
+Bundesbeschlusses betreffend das Konzept BAHN 2000, mit Wirkung seit 1. Jan. 2005
+(AS 2005 4773; BBl 2004 5313).
+
+5
+
+611.010
+
+6
+
+Finanzhaushalt
