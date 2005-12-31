@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/50"
 title: "Ordinanza del 7 dicembre 1998 concernente provvedimenti a favore del mercato della frutta e della verdura (Ordinanza sulla frutta e la verdura)"
 lang: "it"
-version: "2005-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20051207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20051207-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,36 +19,29 @@ della frutta e della verdura
 del 7 dicembre 1998 (Stato 6 dicembre 2005)
 
 Il Consiglio federale svizzero,
-visti gli articoli 10, 177 capoverso 1 e 185 capoverso 3 della legge del
-29 aprile 19982 sull’agricoltura (LAgr),3
+visti gli articoli 10, 177 capoverso 1 e 185 capoverso 3 della legge
+del 29 aprile 19982 sull’agricoltura (LAgr),3
 ordina:
 
 Sezione 1:
 Contributi per provvedimenti di sgravio per il mercato delle ciliegie4
-Art. 1
-
-Contributi a provvedimenti interni
-
-1 La Confederazione può versare contributi per provvedimenti di sgravio del mercato
-
-delle ciliegie e delle prugne da tavola, soprattutto per forniture nelle regioni di montagna.
-2I
-
-contributi stanziati dall’Ufficio federale dell’agricoltura (Ufficio federale)
-mediante decisione sono commisurati all’onere per le spese di imballaggio, trasporto
-e smercio.
+Art. 15
 Art. 2
 
 Contributi all’esportazione
 
 1 La Confederazione può versare contributi all’esportazione di ciliegie da conserva
 
-trasformate.5
-2 ...6
+trasformate.6
+2 ...7
 3 I contributi all’esportazione delle ciliegie nere da conserva trasformate sono versati
 
 soltanto se i raccolti delle ciliegie da conserva sono ritirati. Questi contributi sono
 versati in funzione dei ritiri indigeni comprovati dalle aziende.
+4 I contributi all’esportazione concessi dall’Ufficio federale dell’agricoltura (Ufficio
+
+federale) mediante decisione sono fissati secondo criteri unitari e dipendono dalla
+differenza tra il prezzo indigeno e quello estero.
 
 RU 1999 415
 1
@@ -63,22 +56,19 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4909).
 5
+Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2006 (RU 2003 4909).
+6
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4909).
-6
+7
 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4909).
 
 1
 
 916.131.11
+Art. 3
 
 Agricoltura
-
-4 I contributi all’esportazione concessi dall’Ufficio federale mediante decisione sono
-
-fissati secondo criteri unitari e dipendono dalla differenza tra il prezzo indigeno e
-quello estero.
-Art. 3
 
 Prezzi di ritiro
 
@@ -96,13 +86,12 @@ capitale nell’ambito dell’immagazzinamento della riserva di mercato sotto fo
 succo concentrato di mele e pere. L’Ufficio federale stanzia i contributi mediante
 decisione.
 2 Per riserva di mercato a livello d’azienda s’intende, per le mele da sidro e le pere
-da sidro, un quantitativo destinato alla valorizzazione eccedente l’approvvigionamento normale, ma al massimo pari al 50 per cento dell’approvvigionamento
-normale.
+da sidro, un quantitativo destinato alla valorizzazione eccedente l’approvvigionamento normale, ma al massimo pari al 50 per cento dell’approvvigionamento normale.
 3 L’approvvigionamento normale di una fabbrica di sidro corrisponde al 110 per
 
 cento del quantitativo medio immesso sul mercato di prodotti di mele e pere, riferito
 agli ultimi tre anni.
-Art. 4a7
+Art. 4a8
 
 Contributi per la fabbricazione di prodotti di frutta a granella
 
@@ -123,22 +112,24 @@ concentrato sia prodotto da eccedenze di mele da sidro e pere da sidro.
 2 Per eccedenza s’intende il quantitativo destinato alla trasformazione che eccede
 
 l’approvvigionamento normale e la riserva di mercato.
+3 La Confederazione può versare contributi all’esportazione di prodotti di mele e
 
-7
+pere diversi da quelli di cui al capoverso 1. I contributi possono corrispondere al
+massimo ai contributi all’esportazione di succo concentrato di mele o pere.9
+4 L’Ufficio federale stanzia i contributi mediante decisione.
+
+8
+9
 
 2
 
 Introdotto dal n. I dell'O del 23 nov. 2005 (RU 2005 5267).
+Per. introdotto dal n. I dell’O del 10 giu. 2005, in vigore dal 1° ago. 2005
+(RU 2005 2539).
 
 916.131.11
 
 Frutta e verdura
-
-3 La Confederazione può versare contributi all’esportazione di prodotti di mele e
-
-pere diversi da quelli di cui al capoverso 1. I contributi possono corrispondere al
-massimo ai contributi all’esportazione di succo concentrato di mele o pere.8
-4 L’Ufficio federale stanzia i contributi mediante decisione.
 
 Art. 6
 
@@ -152,7 +143,7 @@ fabbricazione per il succo concentrato di mele e pere, effettuato tenendo conto 
 aspetti economico-aziendali.
 2 L’Ufficio federale stanzia i contributi mediante decisione.
 
-Art. 79
+Art. 710
 
 Calcolo dei contributi all’esportazione
 
@@ -192,14 +183,18 @@ all’esportazione.
 
 3 Le aziende di trasformazione ricevono contributi per la fabbricazione di prodotti di
 
-frutta a granella ai sensi dell’articolo 4a. 10
+frutta a granella ai sensi dell’articolo 4a.11
 
-8
-9
+Sezione 3: Obbligo di tenere una contabilità e di fare rapporto
+Art. 9
+Le fabbriche di sidro industriali che chiedono i contributi sono tenute ad annunciare
+all’Ufficio federale, entro il termine da esso impartito, i dati necessari riguardo
+all’entrata e alla trasformazione di frutta nonché riguardo all’utilizzazione e alle
+scorte di prodotti di frutta. Questo vale per analogia anche per le ditte commerciali
+che chiedono i contributi all’esportazione.
 10
+11
 
-Per. introdotto dal n. I dell’O del 10 giu. 2005, in vigore dal 1° ago. 2005
-(RU 2005 2539).
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ago. 2005
 (RU 2005 2539).
 Introdotto dal n. I dell'O del 23 nov. 2005 (RU 2005 5267).
@@ -210,15 +205,7 @@ Introdotto dal n. I dell'O del 23 nov. 2005 (RU 2005 5267).
 
 Agricoltura
 
-Sezione 3: Obbligo di tenere una contabilità e di fare rapporto
-Art. 9
-Le fabbriche di sidro industriali che chiedono i contributi sono tenute ad annunciare
-all’Ufficio federale, entro il termine da esso impartito, i dati necessari riguardo
-all’entrata e alla trasformazione di frutta nonché riguardo all’utilizzazione e alle
-scorte di prodotti di frutta. Questo vale per analogia anche per le ditte commerciali
-che chiedono i contributi all’esportazione.
-
-Sezione 3a:11
+Sezione 3a:12
 Contributi per provvedimenti coordinati in seno a gruppi di produttori
 per gli anni 2004–2011
 Art. 9a
@@ -249,17 +236,11 @@ Contributi per le riconversioni
 
 1 Sono concessi contributi per la riconversione di colture di mele, pere, prugne e
 
-ciliegie comprendenti il numero minimo di alberi previsto all’articolo 22 capoverso 2 dell’ordinanza del 7 dicembre 199812 sulla terminologia agricola.
+ciliegie comprendenti il numero minimo di alberi previsto all’articolo 22 capoverso 2 dell’ordinanza del 7 dicembre 199813 sulla terminologia agricola.
 2 Per riconversione si intendono l’estirpazione di una coltura di mele, pere, prugne e
 
 ciliegie e il reimpianto di una coltura di prugne o di ciliegie su una superficie di
 dimensioni uguali durante lo stesso anno o l’anno successivo. Sono concessi contributi per l’impianto di colture:
-
-11
-12
-
-4
-
 a.
 
 di almeno 300 alberi per ha per le prugne e 500 alberi per ha per le ciliegie;
@@ -269,14 +250,6 @@ b.
 i cui frutti sono raccolti prevalentemente prima o dopo un periodo nel quale,
 nella media quadriennale, il grado di autoapprovvigionamento del mercato
 svizzero con prodotti indigeni supera l’80 per cento;
-
-Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 fino al 31 dic. 2011
-(RU 2003 4909).
-RS 910.91
-
-916.131.11
-
-Frutta e verdura
 
 c.
 
@@ -293,6 +266,20 @@ Contributi per le colture innovatrici
 1 Possono essere concessi contributi per l’impianto di colture innovatrici di frutta e
 
 di verdura delle quali è stata prevista la commercializzazione.
+
+12
+13
+
+4
+
+Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 fino al 31 dic. 2011
+(RU 2003 4909).
+RS 910.91
+
+916.131.11
+
+Frutta e verdura
+
 2 Per colture innovatrici si intendono:
 
 a.
@@ -316,7 +303,7 @@ d.
 ogni altra coltura perenne di frutta o verdura da tavola per la quale non vi è
 una protezione alla frontiera.
 
-3 L’impianto deve avvenire entro 18 mesi dall’inoltro della domanda.13
+3 L’impianto deve avvenire entro 18 mesi dall’inoltro della domanda.14
 4 Non vengono concessi contributi qualora la domanda di un gruppo di produttori
 
 concerna superfici di riconversione inferiori a 1 ha.
@@ -347,10 +334,14 @@ Colture di asparagi
 14 000
 22 000
 37 000
-12 000.14
+12 000.15
 
-13
+2 Per le colture innovatrici di cui all’articolo 9c capoverso 2 lettera d l’ammontare
+
+dei contributi viene fissato in base al 30 per cento del valore standard dei frutteti.
+
 14
+15
 
 Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4909).
@@ -360,13 +351,9 @@ Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 200
 5
 
 916.131.11
+Art. 9e
 
 Agricoltura
-
-2 Per le colture innovatrici di cui all’articolo 9c capoverso 2 lettera d l’ammontare
-
-dei contributi viene fissato in base al 30 per cento del valore standard dei frutteti.
-Art. 9e
 
 Domande
 
@@ -447,7 +434,7 @@ Art. 11
 Rilevazioni statistiche
 
 L’Ufficio federale accorda contributi per le rilevazioni statistiche nell’ambito della
-frutta conformemente all’ordinanza del 30 giugno 199315 sull’esecuzione di rilevazioni statistiche federali.
+frutta conformemente all’ordinanza del 30 giugno 199316 sull’esecuzione di rilevazioni statistiche federali.
 
 Sezione 5: Organizzazioni
 Art. 12
@@ -497,7 +484,7 @@ vedimenti di sgravio del mercato e di valorizzazione e li valuta.
 
 concentrato di mele e pere, l’Ufficio federale sente l’organizzazione coinvolta.
 
-15
+16
 
 RS 431.012.1
 
@@ -508,13 +495,12 @@ RS 431.012.1
 Agricoltura
 
 Sezione 6: Disposizioni finali
-Art. 1616
-Art. 16a17
+Art. 1617
+Art. 16a18
 
 Disposizioni transitorie della modifica del 26 novembre 2003
 
-Le colture di frutta di cui all’articolo 9b capoverso 1 che vengono estirpate tra il
-raccolto del 2003 e l’inoltro della domanda, possono essere prese in considerazione
+Le colture di frutta di cui all’articolo 9b capoverso 1 che vengono estirpate tra il raccolto del 2003 e l’inoltro della domanda, possono essere prese in considerazione
 nelle domande di contributi di riconversione qualora queste pervengano all’Ufficio
 federale entro il 30 aprile 2004.
 Art. 17
@@ -523,8 +509,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-16
 17
+18
 
 8
 

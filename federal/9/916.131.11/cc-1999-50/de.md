@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/50"
 title: "Verordnung vom 7. Dezember 1998 über Massnahmen zu Gunsten des Obst- und Gemüsemarktes (Obst- und Gemüseverordnung)"
 lang: "de"
-version: "2005-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20051207/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20051207-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,28 +24,24 @@ verordnet:
 
 1. Abschnitt:
 Beiträge an Entlastungsmassnahmen für den Kirschenmarkt4
-Art. 1
-
-Beiträge an Inlandmassnahmen
-
-1 Der Bund kann Beiträge ausrichten an Marktentlastungsmassnahmen bei Tafel-
-
-kirschen und Tafelzwetschgen, namentlich für Lieferungen ins Berggebiet.
-2 Die vom Bundesamt für Landwirtschaft (Bundesamt) durch Verfügung gewährten
-
-Beiträge bemessen sich nach dem Aufwand für Gebinde-, Transport- und Abwicklungskosten.
+Art. 15
 Art. 2
 
 Beiträge an den Export
 
 1 Der Bund kann an den Export verarbeiteter Konservenkirschen Beiträge ausrich-
 
-ten.5
-2 ...6
+ten.6
+2 ...7
 3 Exportbeiträge für verarbeitete schwarze Konservenkirschen werden nur ausge-
 
 richtet, wenn die anfallende Konservenkirschenernte übernommen wird. Diese Beiträge werden entsprechend der von den Betrieben ausgewiesenen Inlandübernahme
 ausgerichtet.
+4 Die vom Bundesamt für Landwirtschaft (Bundesamt) durch Verfügung gewährten
+
+Exportbeiträge werden einheitlich festgesetzt und richten sich nach der Differenz
+zwischen dem inländischen und ausländischen Preis.
+
 AS 1999 415
 1
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -59,23 +55,21 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4909).
 5
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2006
 (AS 2003 4909).
 6
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4909).
+7
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 4909).
 
 1
 
 916.131.11
+Art. 3
 
 Landwirtschaft
-
-4 Die vom Bundesamt durch Verfügung gewährten Exportbeiträge werden einheit-
-
-lich festgesetzt und richten sich nach der Differenz zwischen dem inländischen und
-ausländischen Preis.
-Art. 3
 
 Übernahmepreise
 
@@ -98,7 +92,7 @@ der Normalversorgung.
 3 Die Normalversorgung einer Mosterei entspricht 110 Prozent des durchschnitt-
 
 lichen Ausstosses von Apfel- und Birnenprodukten der letzten drei Jahre.
-Art. 4a7
+Art. 4a8
 
 Beiträge zur Herstellung von Kernobstprodukten
 
@@ -121,10 +115,11 @@ Export von Apfel- und Birnensaftkonzentrat, soweit das Konzentrat aus Übermenge
 die Marktreserve übersteigt.
 3 Der Bund kann Beiträge ausrichten an den Export von anderen als in Absatz 1
 
-erwähnten Apfel- und Birnenprodukten. Die Beiträge dürfen höchstens den Beiträgen an den Export für Apfel- oder Birnensaftkonzentrat entsprechen.8
+erwähnten Apfel- und Birnenprodukten. Die Beiträge dürfen höchstens den Beiträgen an den Export für Apfel- oder Birnensaftkonzentrat entsprechen.9
 4 Die Beiträge werden vom Bundesamt durch Verfügung gewährt.
-7
+
 8
+9
 
 2
 
@@ -145,7 +140,7 @@ Berechnung der Beiträge an die Lager- und Kapitalzinskosten
 zentrat werden berechnet auf Grund einer unter betriebswirtschaftlichen Gesichtspunkten erstellten neutralen Berechnung des Einstandspreises für Apfel- und Birnensaftkonzentrat.
 2 Die Beiträge werden vom Bundesamt durch Verfügung gewährt.
 
-Art. 79
+Art. 710
 
 Berechnung der Beiträge an den Export
 
@@ -177,7 +172,7 @@ Beitragsberechtigte Betriebe
 2 Beiträge an den Export erhalten gewerbliche Mostereien sowie Handelsfirmen.
 3 Beiträge zur Herstellung von Kernobstprodukten nach Artikel 4a erhalten Verar-
 
-beitungsbetriebe.10
+beitungsbetriebe.11
 
 3. Abschnitt: Buchführungs- und Berichtspflicht
 Art. 9
@@ -187,8 +182,8 @@ sowie die Verwendung und die Vorratshaltung von Obstprodukten innert der von
 ihm festgelegten Frist zu melden. Dies gilt sinngemäss auch für Handelsfirmen, die
 Exportbeiträge beanspruchen.
 
-9
 10
+11
 
 Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Aug. 2005
 (AS 2005 2539).
@@ -200,7 +195,7 @@ Eingefügt durch Ziff. I der V vom 23. Nov. 2005 (AS 2005 5267).
 
 Landwirtschaft
 
-Abschnitt 3a:11
+Abschnitt 3a:12
 Beiträge für im Rahmen von Produzentengruppen koordinierte
 Massnahmen in den Jahren 2004–2011
 Art. 9a
@@ -231,7 +226,7 @@ Umstellungsbeiträge
 
 können gewährt werden für die Umstellung von Apfel-, Birnen-,
 Zwetschgen- und Kirschenkulturen, die mindestens die in Artikel 22 Absatz 2 der
-landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199812 vorgesehene
+landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199813 vorgesehene
 Anzahl Bäume umfassen.
 2 Als Umstellung gilt die Rodung einer Apfel-, Birnen-, Zwetschgen- oder Kir-
 
@@ -260,8 +255,8 @@ gen.
 
 Umstellungsflächen von weniger als 1,5 ha gestellt wurde.
 
-11
 12
+13
 
 4
 
@@ -269,11 +264,11 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft vom 1. Jan. 2004 bis
 31. Dez. 2011 (AS 2003 4909).
 SR 910.91
 
-916.131.11
-
 Massnahmen zu Gunsten des Obst- und Gemüsemarktes
 
 Art. 9c
+
+916.131.11
 
 Beiträge für innovative Kulturen
 
@@ -284,8 +279,8 @@ sekulturen, deren Vermarktung geplant wurde.
 
 a.
 
-für maschinelles Pflücken geeignete Kulturen von Konservenkirschen, Pfirsich- und Nektarinenkulturen sowie Pflaumenkulturen der Art Prunus salicina (amerikanisch-japanische Pflaumen) und der Unterarten Prunus domestica syriaca (Mirabellen) und Italica (Reineclauden), die mindestens
-300 Bäume pro ha umfassen;
+für maschinelles Pflücken geeignete Kulturen von Konservenkirschen, Pfirsich- und Nektarinenkulturen sowie Pflaumenkulturen der Art Prunus salicina (amerikanisch-japanische Pflaumen) und der Unterarten Prunus domestica syriaca (Mirabellen) und Italica (Reineclauden), die mindestens 300
+Bäume pro ha umfassen;
 
 b.
 
@@ -302,7 +297,7 @@ jede andere Dauerkultur von Tafelobst oder -gemüse, für die kein Grenzschutz b
 
 3 Die Pflanzung muss innerhalb von höchstens 18 Monaten nach Einreichung des
 
-Gesuchs erfolgen.13
+Gesuchs erfolgen.14
 4 Keine Beiträge werden gewährt, wenn das Gesuch einer Produzentengruppe für
 
 Umstellungsflächen von weniger als 1 ha gestellt wurde.
@@ -316,30 +311,29 @@ Fr./ha
 Umstellung:
 Kirschenkulturen
 Zwetschgenkulturen
-
-14 000
-14 000
-
 Innovative Kulturen:
 Kulturen von Konservenkirschen
 Pfirsich- und Nektarinenkulturen
 Mirabellen- und Reineclaudenkulturen
-Kulturen von amerikanisch-japanischen Pflaumen
+Kulturen von amerikanisch-japanischen
+Pflaumen
 Reben für Tafeltrauben
 Spargelkulturen
 
 14 000
 14 000
 14 000
+14 000
+14 000
 22 000
 37 000
-12 000.14
+12 000.15
 
 2 Für innovative Kulturen nach Artikel 9c Absatz 2 Buchstabe d wird die Höhe der
 Beiträge auf Grund von 30 % des Standardobstanlagewertes festgesetzt.
 
-13
 14
+15
 
 Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4909).
@@ -429,7 +423,7 @@ Art. 11
 Statistische Erhebungen
 
 Das Bundesamt leistet Beiträge an statistische Erhebungen im Obstbereich nach der
-Verordnung vom 30. Juni 199315 über die Durchführung von statistischen Erhebungen des Bundes.
+Verordnung vom 30. Juni 199316 über die Durchführung von statistischen Erhebungen des Bundes.
 
 5. Abschnitt: Organisationen
 Art. 12
@@ -478,7 +472,7 @@ erforderlichen betriebsspezifischen Daten und wertet diese aus.
 
 Birnensaftkonzentraten hört das Bundesamt die beigezogene Organisation an.
 
-15
+16
 
 SR 431.012.1
 
@@ -489,8 +483,8 @@ SR 431.012.1
 Landwirtschaft
 
 6. Abschnitt: Schlussbestimmungen
-Art. 1616
-Art. 16a17
+Art. 1617
+Art. 16a18
 
 Übergangsbestimmungen zur Änderung vom 26. November 2003
 
@@ -503,8 +497,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-16
 17
+18
 
 8
 
