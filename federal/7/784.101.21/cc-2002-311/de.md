@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20051001-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 27. September 2005)
+vom 14. Juni 2002 (Stand am 29. November 2005)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom
@@ -352,6 +352,9 @@ Technische und administrative Anforderungen
 betreffend Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS), die auf nicht dem
 SOLAS-Übereinkommen unterliegenden Schiffen
 installiert sind.
+Technische und administrative Anforderungen
+betreffend die Sicherstellung des Zugangs von
+Cospas-Sarsat-Ortungsbaken zu Notfalldiensten.
 
 Funkanlagen für die Binnenschifffahrt/Art. 7 Abs. 4
 Bst. e FAV
@@ -364,7 +367,10 @@ Ed. 2
 PTA 04
 Ed. 2
 
+PTA 05
+
 8
+
 9
 
 6
@@ -376,8 +382,14 @@ Lawinenverschüttetensuchgeräte/Art. 7 Abs. 4 Bst. e
 FAV
 Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS)/Art. 7
 Abs. 4 Bst. e FAV
+Cospas-Sarsat-Ortungsbaken,
+Personal Location Beacon
+(PLB)/Art. 7 Abs. 4 Bst. e
+FAV
 
 Fassung gemäss Ziff. I Abs. 1 der V des BAKOM vom 19. Mai 2005 (AS 2005 2219).
+Bereinigt gemäss Ziff. I der V des BAKOM vom 21. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5139).
 Abl. Nr. L 46 vom 17. 2.1997. Der Text der Richtlinie kann beim Bundesamt für
 Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
 
@@ -476,23 +488,24 @@ Ausgabe
 
 2
 3
+2
 3
 2
 3
 3
 2
-3
+4
 3
 3
 4
 2
-3
+4
 
 Fassung gemäss Ziff. II der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Bereinigt
 gemäss Ziff. II Abs. 2 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193), Ziff. I der
 V des BAKOM vom 20. Jan. 2005 (AS 2005 681), Ziff. I Abs. 2 der V des BAKOM vom
-19. Mai 2005 (AS 2005 2219) und Ziff. I der V des BAKOM vom 7. Sept. 2005
-(AS 2005 4627).
+19. Mai 2005 (AS 2005 2219), Ziff. I der V des BAKOM vom 7. Sept. 2005
+(AS 2005 4627) und vom 21. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5139).
 
 7
 
@@ -517,5 +530,5 @@ Fernmeldeverkehr
 Ausgabe
 
 2
-
-2
+3
+3

@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20051001-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 27 septembre 2005)
+du 14 juin 2002 (Etat le 29 novembre 2005)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -335,6 +335,9 @@ travail de 457 kHz.
 Prescriptions techniques et administratives concernant les équipements hertziens destinés à équiper des
 navires non-SOLAS et à participer au système
 d’identification automatique (AIS).
+Prescriptions techniques et administratives
+concernant la garantie de l’accès des balises de
+localisation Cospas-Sarsat aux services d’urgence.
 
 Installations de radiocommunication pour la
 navigation intérieure/
@@ -350,8 +353,10 @@ PTA 03
 Ed. 2
 PTA 04
 Ed. 2
+PTA 05
 
 8
+
 9
 
 6
@@ -361,8 +366,14 @@ let. e, OIT
 Equipements du système
 d’identification automatique
 (AIS)/art. 7, al. 4, let. e, OIT
+Balises de localisation
+Cospas-Sarsat, Personal
+Location Beacon (PLB)/
+art. 7, al. 4, let. e, OIT
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OFCOM du 19 mai 2005 (RO 2005 2219).
+Mise à jour selon le ch. I de l’O de l’OFCOM du 21 nov. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 5139).
 JO no L46 du 17.2.1997. Le texte de cette directive peut être obtenu auprès de l’Office
 fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
 
@@ -408,7 +419,6 @@ RIR1009
 RIR1010
 RIR1011
 RIR1012
-RIR1013
 
 Guide des prescriptions techniques d’interface
 Communication aéronautique
@@ -422,7 +432,7 @@ Téléphonie digitale cellulaire
 Téléphones sans fil
 Equipements radio pour services d’urgence
 Installations de recherche de personnes (pager)
-Installations de radiocommunication PMR / PAMR
+Installations de radiocommunication PMR/PAMR
 Terminaux pour le système global de détresse et de sûreté maritime
 Communication maritime
 Navigation maritime
@@ -441,7 +451,6 @@ Microphones sans fil (SRD)
 Réseaux locaux sans fil (SRD)
 Identification par fréquence radio (SRD)
 Télématique des transports et du trafic routiers (SRD)
-Applications audio sans fil (SRD)
 
 10
 
@@ -461,23 +470,24 @@ Edition
 
 2
 3
+2
 3
 2
 3
 3
 2
-3
+4
 3
 3
 4
 2
-3
 
 Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 19 mai 2003 (RO 2003 1490).
 Mise à jour selon le ch. II al. 2 de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193),
 le ch. I de l’O de l’OFCOM du 20 janv. 2005 (RO 2005 681), le ch. I al. 2 de l’O de
-l’OFCOM du 19 mai 2005 (RO 2005 2219) et le ch. I de l’O de l’OFCOM du
-7 sept. 2005 (RO 2005 4627).
+l’OFCOM du 19 mai 2005 (RO 2005 2219), le ch. I de l’O de l’OFCOM du
+7 sept. 2005 (RO 2005 4627) et du 21 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5139).
 
 7
 
@@ -489,6 +499,7 @@ Nº
 
 Titre du document
 
+RIR1013
 RIR1020
 RIR1021
 RIR1022
@@ -496,11 +507,14 @@ RIR1101
 RIR1102
 RIR1108
 
+Applications audio sans fil (SRD)
+4
 Transmission vidéo sans fil (SRD)
-Télécommande, transmission de données et télémétrie à puissance élevée 2
+2
+Télécommande, transmission de données et télémétrie à puissance élevée 3
 Applications de biotélémétrie (SRD)
 Equipements radioamateurs
-2
+3
 Equipements radio CB
 Radiolocalisation (civil)
 
