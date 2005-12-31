@@ -4,8 +4,8 @@ sr: "0.232.142.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1711_1711_1711"
 title: "Übereinkommen vom 5. Oktober 1973 über die Erteilung Europäischer Patente (Europäisches Patentübereinkommen)"
 lang: "de"
-version: "2003-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1711_1711_1711/20030124/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1711_1711_1711-20030124-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1711_1711_1711/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1711_1711_1711-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 29. November 19761
 Schweizerische Ratifikationsurkunde hinterlegt am 20. April 1977
 In Kraft getreten für die Schweiz am 7. Oktober 1977
 
-(Stand am 29. Juli 2003)
+(Stand am 27. Juni 2007)
 
 Präambel
 Die Vertragsstaaten,
@@ -51,7 +51,7 @@ die Erteilung von Erfindungspatenten geschaffen.
 
 AS 1971 1711; BBl 1976 II 1
 1
-Art. 1 Ziff. 3 des BB vom 29. Nov. 1976 (AS 1971 1709)
+Art. 1 Ziff. 3 des BB vom 29. Nov. 1976 (AS 1971 1709).
 2
 [AS 7 517, 16 358]
 3
@@ -62,7 +62,6 @@ SR 0.232.141.1
 1
 
 0.232.142.2
-
 Art. 2
 
 Gewerblicher Rechtsschutz
@@ -71,7 +70,9 @@ Europäisches Patent
 
 (1) Die nach diesem Übereinkommen erteilten Patente werden als europäische Patente bezeichnet.
 (2) Das europäische Patent hat in jedem Vertragsstaat, für den es erteilt worden ist,
-dieselbe Wirkung und unterliegt denselben Vorschriften wie ein in diesem Staat erteiltes nationales Patent, soweit sich aus diesem Übereinkommen nichts anderes ergibt.
+dieselbe Wirkung und unterliegt denselben Vorschriften wie ein in diesem Staat
+erteiltes nationales Patent, soweit sich aus diesem Übereinkommen nichts anderes
+ergibt.
 Art. 3
 
 Territoriale Wirkung
@@ -133,7 +134,8 @@ Art. 8
 Vorrechte und Immunitäten
 
 Die Organisation, die Mitglieder des Verwaltungsrats, die Bediensteten des Europäischen Patentamts und die sonstigen Personen, die in dem diesem Übereinkommen beigefügten Protokoll5 über Vorrechte und Immunitäten bezeichnet sind und an
-der Arbeit der Organisation teilnehmen, geniessen in den Hoheitsgebieten der Vertragsstaaten die zur Durchführung ihrer Aufgaben erforderlichen Vorrechte und Immunitäten nach Massgabe dieses Protokolls.
+der Arbeit der Organisation teilnehmen, geniessen in den Hoheitsgebieten der Vertragsstaaten die zur Durchführung ihrer Aufgaben erforderlichen Vorrechte und
+Immunitäten nach Massgabe dieses Protokolls.
 Art. 9
 
 Haftung
@@ -141,7 +143,8 @@ Haftung
 (1) Die vertragliche Haftung der Organisation bestimmt sich nach dem Recht, das
 auf den betreffenden Vertrag anzuwenden ist.
 (2) Die ausservertragliche Haftung der Organisation für Schäden, die durch sie oder
-die Bediensteten des Europäischen Patentamts in Ausübung ihrer Amtstätigkeit verursacht worden sind, bestimmt sich nach dem in der Bundesrepublik Deutschland
+die Bediensteten des Europäischen Patentamts in Ausübung ihrer Amtstätigkeit
+verursacht worden sind, bestimmt sich nach dem in der Bundesrepublik Deutschland
 geltenden Recht. Ist der Schaden durch die Zweigstelle in Den Haag oder eine
 Dienststelle oder durch Bedienstete, die einer dieser Stellen angehören, verursacht
 worden, so ist das Recht des Vertragsstaats anzuwenden, in dem sich die betreffende
@@ -163,7 +166,7 @@ b)
 bei einer Streitigkeit nach Absatz 2, je nach Lage des Falls, entweder das in
 der Bundesrepublik Deutschland zuständige Gericht oder das zuständige Gericht des Staats, in dem sich die Zweigstelle oder die Dienststelle befindet.
 
-Dieses Protokoll findet sich in SR 0.192.110.923.2.
+Dieses Prot. findet sich in SR 0.192.110.923.2.
 
 3
 
@@ -179,7 +182,6 @@ Leitung
 
 (1) Die Leitung des Europäischen Patentamts obliegt dem Präsidenten, der dem
 Verwaltungsrat gegenüber für die Tätigkeit des Amts verantwortlich ist.
-
 (2) Zu diesem Zweck hat der Präsident insbesondere folgende Aufgaben und Befugnisse:
 a)
 
@@ -211,7 +213,8 @@ er übt das Weisungsrecht und die Aufsicht über das Personal aus;
 
 g)
 
-vorbehaltlich Artikel 11 ernennt er die Bediensteten und entscheidet über ihre Beförderung;
+vorbehaltlich Artikel 11 ernennt er die Bediensteten und entscheidet über
+ihre Beförderung;
 
 h)
 
@@ -233,6 +236,7 @@ Ernennung hoher Beamter
 (2) Die Vizepräsidenten werden nach Anhörung des Präsidenten vom Verwaltungsrat ernannt.
 (3) Die Mitglieder der Beschwerdekammern und der Grossen Beschwerdekammer
 einschliesslich der Vorsitzenden werden auf Vorschlag des Präsidenten des Europäischen Patentamts vom Verwaltungsrat ernannt. Sie können vom Verwaltungsrat
+nach Anhörung des Präsidenten des Europäischen Patentamts wieder ernannt werden.
 
 4
 
@@ -240,7 +244,6 @@ Europäisches Patentübereinkommen
 
 0.232.142.2
 
-nach Anhörung des Präsidenten des Europäischen Patentamts wiederernannt werden.
 (4) Der Verwaltungsrat übt die Disziplinargewalt über die in den Absätzen 1 bis 3
 genannten Bediensteten aus.
 Art. 12
@@ -267,14 +270,16 @@ Sprachen des Europäischen Patentamts
 (1) Die Amtssprachen des Europäischen Patentamts sind Deutsch, Englisch und
 Französisch. Europäische Patentanmeldungen sind in einer dieser Sprachen einzureichen.
 (2) Natürliche oder juristische Personen mit Wohnsitz oder Sitz im Hoheitsgebiet
-eines Vertragsstaats, in dem eine andere Sprache als Deutsch, Englisch oder Französisch Amtssprache ist, und die Angehörigen dieses Staats mit Wohnsitz im Ausland können europäische Patentanmeldungen in einer Amtssprache dieses Staats einreichen. Sie müssen jedoch eine Übersetzung in einer der Amtssprachen des Europäischen Patentamts innerhalb einer in der Ausführungsordnung6 vorgeschriebenen Frist einreichen; diese Übersetzung kann während des gesamten Verfahrens vor
+eines Vertragsstaats, in dem eine andere Sprache als Deutsch, Englisch oder Französisch Amtssprache ist, und die Angehörigen dieses Staats mit Wohnsitz im Ausland können europäische Patentanmeldungen in einer Amtssprache dieses Staats
+einreichen. Sie müssen jedoch eine Übersetzung in einer der Amtssprachen des Europäischen Patentamts innerhalb einer in der Ausführungsordnung6 vorgeschriebenen Frist einreichen; diese Übersetzung kann während des gesamten Verfahrens vor
 dem Europäischen Patentamt mit der Anmeldung in der ursprünglich eingereichten
 Fassung in Übereinstimmung gebracht werden.
 (3) Die Amtssprache des Europäischen Patentamts, in der die europäische Patentanmeldung eingereicht oder in die sie im Fall des Absatzes 2 übersetzt worden ist,
 ist in allen Verfahren vor dem Europäischen Patentamt, die diese Anmeldung oder
 das darauf erteilte Patent betreffen, als Verfahrenssprache zu verwenden, soweit in
 der Ausführungsordnung nichts anderes bestimmt ist.
-
+(4) Die in Absatz 2 genannten Personen können auch fristgebundene Schriftstücke in
+einer Amtssprache des betreffenden Vertragsstaats einreichen. Sie müssen jedoch
 6
 
 SR 0.232.142.21
@@ -285,10 +290,9 @@ SR 0.232.142.21
 
 Gewerblicher Rechtsschutz
 
-(4) Die in Absatz 2 genannten Personen können auch fristgebundene Schriftstücke
-in einer Amtssprache des betreffenden Vertragsstaats einreichen. Sie müssen jedoch
 innerhalb einer in der Ausführungsordnung vorgeschriebenen Frist eine Übersetzung
-in der Verfahrenssprache einreichen; in den in der Ausführungsordnung vorgesehenen Fällen können sie auch eine Übersetzung in einer anderen Amtssprache des Europäischen Patentamts einreichen.
+in der Verfahrenssprache einreichen; in den in der Ausführungsordnung vorgesehenen Fällen können sie auch eine Übersetzung in einer anderen Amtssprache des
+Europäischen Patentamts einreichen.
 (5) Wird ein Schriftstück, das nicht zu den Unterlagen der europäischen Patentanmeldung gehört, nicht in der in diesem Übereinkommen vorgeschriebenen Sprache
 eingereicht oder wird eine Übersetzung, die in diesem Übereinkommen vorgeschrieben ist, nicht rechtzeitig eingereicht, so gilt das Schriftstück als nicht eingegangen.
 (6) Die europäischen Patentanmeldungen werden in der Verfahrenssprache veröffentlicht.
@@ -303,7 +307,8 @@ b)
 
 das Amtsblatt des Europäischen Patentamts.
 
-(9) Die Eintragungen in das europäische Patentregister werden in den drei Amtssprachen des Europäischen Patentamts vorgenommen. In Zweifelsfällen ist die Eintragung in der Verfahrenssprache massgebend.
+(9) Die Eintragungen in das europäische Patentregister werden in den drei Amtssprachen des Europäischen Patentamts vorgenommen. In Zweifelsfällen ist die
+Eintragung in der Verfahrenssprache massgebend.
 Art. 15
 
 Organe im Verfahren
@@ -345,6 +350,7 @@ Die Eingangsstelle gehört zur Zweigstelle in Den Haag. Sie ist für die Eingang
 Formalprüfung europäischer Patentanmeldungen bis zu dem Zeitpunkt zuständig, zu
 dem Prüfungsantrag gestellt worden ist oder der Anmelder nach Artikel 96 Absatz 1
 erklärt hat, dass er die Anmeldung aufrechterhält. Ausserdem obliegt ihr die Veröffentlichung der europäischen Patentanmeldungen und europäischen Recherchenberichte.
+
 6
 
 Europäisches Patentübereinkommen
@@ -365,17 +371,21 @@ Prüfungsabteilungen
 von dem Zeitpunkt an zuständig, von dem an die Eingangsstelle nicht mehr zuständig ist.
 (2) Eine Prüfungsabteilung setzt sich aus drei technisch vorgebildeten Prüfern zusammen. Bis zum Erlass der Entscheidung über die europäische Patentanmeldung
 wird jedoch in der Regel ein Prüfer der Prüfungsabteilung mit der Bearbeitung der
-Anmeldung beauftragt. Die mündliche Verhandlung findet vor der Prüfungsabteilung selbst statt. Hält es die Prüfungsabteilung nach Art der Entscheidung für erforderlich, so wird sie durch einen rechtskundigen Prüfer ergänzt. Im Fall der Stimmengleichheit gibt die Stimme des Vorsitzenden der Prüfungsabteilung den Ausschlag.
+Anmeldung beauftragt. Die mündliche Verhandlung findet vor der Prüfungsabteilung selbst statt. Hält es die Prüfungsabteilung nach Art der Entscheidung für erforderlich, so wird sie durch einen rechtskundigen Prüfer ergänzt. Im Fall der Stimmengleichheit gibt die Stimme des Vorsitzenden der Prüfungsabteilung den
+Ausschlag.
 Art. 19
 
 Einspruchsabteilungen
 
 (1) Die Einspruchsabteilungen sind für die Prüfung von Einsprüchen gegen europäische Patente zuständig.
-(2) Eine Einspruchsabteilung setzt sich aus drei technisch vorgebildeten Prüfern zusammen, von denen mindestens zwei in dem Verfahren zur Erteilung des europäischen Patents, gegen das sich der Einspruch richtet, nicht mitgewirkt haben dürfen. Ein Prüfer, der in dem Verfahren zur Erteilung des europäischen Patents mitgewirkt hat, kann nicht den Vorsitz führen. Bis zum Erlass der Entscheidung über den
-Einspruch kann die Einspruchsabteilung eines ihrer Mitglieder mit der Bearbeitung
-des Einspruchs beauftragen. Die mündliche Verhandlung findet vor der Einspruchsabteilung selbst statt. Hält es die Einspruchsabteilung nach Art der Entscheidung für
-erforderlich, so wird sie durch einen rechtskundigen Prüfer ergänzt, der in dem
-Verfahren zur Erteilung des Patents nicht mitgewirkt haben darf. Im Fall der Stimmengleichheit gibt die Stimme des Vorsitzenden der Einspruchsabteilung den Ausschlag.
+(2) Eine Einspruchsabteilung setzt sich aus drei technisch vorgebildeten Prüfern
+zusammen, von denen mindestens zwei in dem Verfahren zur Erteilung des europäischen Patents, gegen das sich der Einspruch richtet, nicht mitgewirkt haben
+dürfen. Ein Prüfer, der in dem Verfahren zur Erteilung des europäischen Patents
+mitgewirkt hat, kann nicht den Vorsitz führen. Bis zum Erlass der Entscheidung über
+den Einspruch kann die Einspruchsabteilung eines ihrer Mitglieder mit der Bearbeitung des Einspruchs beauftragen. Die mündliche Verhandlung findet vor der Einspruchsabteilung selbst statt. Hält es die Einspruchsabteilung nach Art der Entscheidung für erforderlich, so wird sie durch einen rechtskundigen Prüfer ergänzt, der in
+dem Verfahren zur Erteilung des Patents nicht mitgewirkt haben darf. Im Fall der
+Stimmengleichheit gibt die Stimme des Vorsitzenden der Einspruchsabteilung den
+Ausschlag.
 Art. 20
 
 Rechtsabteilung
@@ -389,22 +399,21 @@ getroffen.
 7
 
 0.232.142.2
-
 Art. 21
 
 Gewerblicher Rechtsschutz
 
 Beschwerdekammern
 
-(1) Die Beschwerdekammern sind für die Prüfung von Beschwerden gegen Entscheidungen der Eingangsstelle, der Prüfungsabteilungen, der Einspruchsabteilungen und der Rechtsabteilung zuständig.
+(1) Die Beschwerdekammern sind für die Prüfung von Beschwerden gegen Entscheidungen der Eingangsstelle, der Prüfungsabteilungen, der Einspruchsabteilungen
+und der Rechtsabteilung zuständig.
 (2) Bei Beschwerden gegen die Entscheidung der Eingangsstelle und der Rechtsabteilung setzt sich eine Beschwerdekammer aus drei rechtskundigen Mitgliedern zusammen.
 (3) Bei Beschwerden gegen die Entscheidung einer Prüfungsabteilung setzt sich eine
 Beschwerdekammer zusammen aus:
 a)
 
-zwei technisch vorgebildeten Mitgliedern und einem rechtskundigen Mitglied, wenn die Entscheidung die Zurückweisung einer europäischen Patentanmeldung oder die Erteilung eines europäischen Patents betrifft und
-von einer aus weniger als vier Mitgliedern bestehenden Prüfungsabteilung
-gefasst worden ist;
+zwei technisch vorgebildeten Mitgliedern und einem rechtskundigen Mitglied, wenn die Entscheidung die Zurückweisung einer europäischen Patentanmeldung oder die Erteilung eines europäischen Patents betrifft und von einer aus weniger als vier Mitgliedern bestehenden Prüfungsabteilung gefasst
+worden ist;
 
 b)
 
@@ -456,7 +465,8 @@ Art. 23
 Unabhängigkeit der Mitglieder der Kammern
 
 (1) Die Mitglieder der Grossen Beschwerdekammer und der Beschwerdekammern
-werden für einen Zeitraum von fünf Jahren ernannt und können während dieses Zeitraums ihrer Funktion nicht enthoben werden, es sei denn, dass schwerwiegende
+werden für einen Zeitraum von fünf Jahren ernannt und können während dieses
+Zeitraums ihrer Funktion nicht enthoben werden, es sei denn, dass schwerwiegende
 Gründe vorliegen und der Verwaltungsrat auf Vorschlag der Grossen Beschwerdekammer einen entsprechenden Beschluss fasst.
 (2) Die Mitglieder der Kammern dürfen nicht der Eingangsstelle, den Prüfungsabteilungen, den Einspruchsabteilungen oder der Rechtsabteilung angehören.
 (3) Die Mitglieder der Kammern sind für ihre Entscheidungen an Weisungen nicht
@@ -479,12 +489,14 @@ können von jedem Beteiligten aus einem der in Absatz 1 genannten Gründe oder
 wegen Besorgnis der Befangenheit abgelehnt werden. Die Ablehnung ist nicht zulässig, wenn der Beteiligte im Verfahren Anträge gestellt oder Stellungnahmen abgegeben hat, obwohl er bereits den Ablehnungsgrund kannte. Die Ablehnung kann
 nicht mit der Staatsangehörigkeit der Mitglieder begründet werden.
 (4) Die Beschwerdekammern und die Grosse Beschwerdekammer entscheiden in
-den Fällen der Absätze 2 und 3 ohne Mitwirkung des betroffenen Mitglieds. Bei dieser Entscheidung wird das abgelehnte Mitglied durch seinen Vertreter ersetzt.
+den Fällen der Absätze 2 und 3 ohne Mitwirkung des betroffenen Mitglieds. Bei
+dieser Entscheidung wird das abgelehnte Mitglied durch seinen Vertreter ersetzt.
 Art. 25
 
 Technische Gutachten
 
-Auf Ersuchen des mit einer Verletzungs- oder Nichtigkeitsklage befassten zuständigen nationalen Gerichts ist das Europäische Patentamt verpflichtet, gegen eine angemessene Gebühr ein technisches Gutachten über das europäische Patent zu erstatten, das Gegenstand des Rechtsstreits ist. Für die Erstattung der Gutachten sind
+Auf Ersuchen des mit einer Verletzungs- oder Nichtigkeitsklage befassten zuständigen nationalen Gerichts ist das Europäische Patentamt verpflichtet, gegen eine
+angemessene Gebühr ein technisches Gutachten über das europäische Patent zu erstatten, das Gegenstand des Rechtsstreits ist. Für die Erstattung der Gutachten sind
 die Prüfungsabteilungen zuständig.
 
 7
@@ -551,7 +563,8 @@ Teilnahme von Beobachtern
 (1) Die Weltorganisation für geistiges Eigentum ist auf den Tagungen des Verwaltungsrats nach Massgabe eines Abkommens vertreten, das die Europäische Patentorganisation mit der Weltorganisation für geistiges Eigentum schliesst.
 (2) Andere zwischenstaatliche Organisationen, die mit der Durchführung internationaler patentrechtlicher Verfahren beauftragt sind und mit denen die Organisation
 ein Abkommen geschlossen hat, sind, wenn dieses Abkommen entsprechende Vorschriften enthält, nach Massgabe dieser Vorschriften auf den Tagungen des Verwaltungsrats vertreten.
-(3) Alle anderen zwischenstaatlichen und nichtstaatlichen internationalen Organisationen, die eine die Organisation betreffende Tätigkeit ausüben, können vom Verwaltungsrat eingeladen werden, sich auf seinen Tagungen bei der Erörterung von
+(3) Alle anderen zwischenstaatlichen und nichtstaatlichen internationalen Organisationen, die eine die Organisation betreffende Tätigkeit ausüben, können vom
+Verwaltungsrat eingeladen werden, sich auf seinen Tagungen bei der Erörterung von
 Fragen, die von gemeinsamem Interesse sind, vertreten zu lassen.
 Art. 31
 
@@ -636,9 +649,9 @@ Abstimmungen
 (1) Der Verwaltungsrat fasst seine Beschlüsse vorbehaltlich Absatz 2 mit der einfachen Mehrheit der vertretenen Vertragsstaaten, die eine Stimme abgeben.
 (2) Dreiviertelmehrheit der vertretenen Vertragsstaaten, die eine Stimme abgeben,
 ist für die Beschlüsse erforderlich, zu denen der Verwaltungsrat nach den Artikeln 7,
-11 Absatz 1, 33, 39 Absatz 1, 40 Absätze 2 und 4, 46, 87, 95, 134, 151 Absatz 3,
-154 Absatz 2, 155 Absatz 2, 156, 157 Absätze 2 bis 4, 160 Absatz 1 Satz 2, 162,
-163, 166, 167 und 172 befugt ist.
+11 Absatz 1, 33, 39 Absatz 1, 40 Absätze 2 und 4, 46, 87, 95, 134, 151 Absatz 3, 154
+Absatz 2, 155 Absatz 2, 156, 157 Absätze 2 bis 4, 160 Absatz 1 Satz 2, 162, 163,
+166, 167 und 172 befugt ist.
 (3) Stimmenthaltung gilt nicht als Stimmabgabe.
 Art. 36
 
@@ -710,8 +723,10 @@ Art. 39
 
 Zahlungen der Vertragsstaaten aufgrund der für die Aufrechterhaltung der europäischen Patente erhobenen Gebühren
 
-(1) Jeder Vertragsstaat zahlt an die Organisation für jedes in diesem Staat aufrechterhaltene europäische Patent einen Betrag in Höhe eines vom Verwaltungsrat festzusetzenden Anteils an der Jahresgebühr, der 75% nicht übersteigen darf und für alle
-Vertragsstaaten gleich ist. Liegt der Betrag unter einem vom Verwaltungsrat festgesetzten einheitlichen Mindestbetrag, so hat der betreffende Vertragsstaat der Organisation diesen Mindestbetrag zu zahlen.
+(1) Jeder Vertragsstaat zahlt an die Organisation für jedes in diesem Staat aufrechterhaltene europäische Patent einen Betrag in Höhe eines vom Verwaltungsrat festzusetzenden Anteils an der Jahresgebühr, der 75 % nicht übersteigen darf und für
+alle Vertragsstaaten gleich ist. Liegt der Betrag unter einem vom Verwaltungsrat
+festgesetzten einheitlichen Mindestbetrag, so hat der betreffende Vertragsstaat der
+Organisation diesen Mindestbetrag zu zahlen.
 (2) Jeder Vertragsstaat teilt der Organisation alle Angaben mit, die der Verwaltungsrat für die Feststellung der Höhe dieser Zahlungen für notwendig erachtet.
 (3) Die Fälligkeit der Zahlungen wird vom Verwaltungsrat festgelegt.
 (4) Sind die genannten Zahlungen nicht fristgerecht in voller Höhe geleistet worden,
@@ -720,7 +735,6 @@ so hat der Vertragsstaat den ausstehenden Betrag vom Fälligkeitstag an zu verzi
 13
 
 0.232.142.2
-
 Art. 40
 
 Gewerblicher Rechtsschutz
@@ -787,7 +801,8 @@ Bewilligung der Ausgaben
 (1) Die in den Haushaltsplan eingesetzten Ausgaben werden für ein Haushaltsjahr
 bewilligt, soweit die Finanzordnung nichts anderes bestimmt.
 (2) Nach Massgabe der Finanzordnung dürfen Mittel, die bis zum Ende eines Haushaltsjahrs nicht verbraucht worden sind, lediglich auf das nächste Haushaltsjahr
-übertragen werden; eine Übertragung von Mitteln, die für personelle Ausgaben vorgesehen sind, ist nicht zulässig.
+übertragen werden; eine Übertragung von Mitteln, die für personelle Ausgaben
+vorgesehen sind, ist nicht zulässig.
 (3) Die vorgesehenen Mittel werden nach Kapiteln gegliedert, in denen die Ausgaben nach Art oder Bestimmung zusammengefasst sind; soweit erforderlich werden
 die Kapitel nach der Finanzordnung unterteilt.
 Art. 44
@@ -827,7 +842,8 @@ Gewerblicher Rechtsschutz
 (3) Die im Artikel 37 Buchstabe b genannten Zahlungen werden einstweilen weiter
 nach Massgabe der Bedingungen geleistet, die nach Artikel 39 für das vorausgegangene Haushaltsjahr festgelegt worden sind.
 (4) Jeden Monat zahlen die Vertragsstaaten einstweilen nach dem in Artikel 40 Absätze 3 und 4 festgelegten Aufbringungsschlüssel besondere Finanzbeiträge, sofern
-dies notwendig ist, um die Durchführung der Absätze 1 und 2 zu gewährleisten. Artikel 39 Absatz 4 ist auf diese Beiträge entsprechend anzuwenden.
+dies notwendig ist, um die Durchführung der Absätze 1 und 2 zu gewährleisten.
+Artikel 39 Absatz 4 ist auf diese Beiträge entsprechend anzuwenden.
 Art. 48
 
 Ausführung des Haushaltsplans
@@ -840,7 +856,8 @@ Art. 49
 
 Rechnungsprüfung
 
-(1) Die Rechnung über alle Einnahmen und Ausgaben des Haushaltsplans sowie eine Übersicht über das Vermögen und die Schulden der Organisation werden von
+(1) Die Rechnung über alle Einnahmen und Ausgaben des Haushaltsplans sowie
+eine Übersicht über das Vermögen und die Schulden der Organisation werden von
 Rechnungsprüfern geprüft, die volle Gewähr für ihre Unabhängigkeit bieten müssen
 und vom Verwaltungsrat für einen Zeitraum von fünf Jahren bestellt werden; die
 Bestellung kann verlängert oder erneuert werden.
@@ -927,7 +944,6 @@ d)
 die Wiedergabe von Informationen.
 
 (3) Absatz 2 steht der Patentfähigkeit der in dieser Vorschrift genannten Gegenstände oder Tätigkeiten nur insoweit entgegen, als sich die europäische Patentanmeldung oder das europäische Patent auf die genannten Gegenstände oder Tätigkeiten als solche bezieht.
-
 17
 
 0.232.142.2
@@ -935,8 +951,11 @@ die Wiedergabe von Informationen.
 Gewerblicher Rechtsschutz
 
 (4) Verfahren zur chirurgischen oder therapeutischen Behandlung des menschlichen
-oder tierischen Körpers und Diagnostizierverfahren, die am menschlichen oder tierischen Körper vorgenommen werden, gelten nicht als gewerblich anwendbare Erfindungen im Sinn des Absatzes 1. Dies gilt nicht für Erzeugnisse, insbesondere Stoffe
-oder Stoffgemische, zur Anwendung in einem der vorstehend genannten Verfahren.
+oder tierischen Körpers und Diagnostizierverfahren, die am menschlichen oder
+tierischen Körper vorgenommen werden, gelten nicht als gewerblich anwendbare
+Erfindungen im Sinn des Absatzes 1. Dies gilt nicht für Erzeugnisse, insbesondere
+Stoffe oder Stoffgemische, zur Anwendung in einem der vorstehend genannten
+Verfahren.
 Art. 53
 
 Ausnahmen von der Patentierbarkeit
@@ -950,7 +969,7 @@ nicht allein aus der Tatsache hergeleitet werden, dass die Verwertung der Erfind
 
 b)
 
-Pflanzensorten oder Tierarten sowie für im wesentlichen biologische Verfahren zur Züchtung von Pflanzen oder Tieren; diese Vorschrift ist auf mikrobiologische Verfahren und auf die mit Hilfe dieser Verfahren gewonnenen
+Pflanzensorten oder Tierarten sowie für im Wesentlichen biologische Verfahren zur Züchtung von Pflanzen oder Tieren; diese Vorschrift ist auf mikrobiologische Verfahren und auf die mit Hilfe dieser Verfahren gewonnenen
 Erzeugnisse nicht anzuwenden.
 
 Art. 54
@@ -989,15 +1008,18 @@ auf die Tatsache, dass der Anmelder oder sein Rechtsvorgänger die Erfindung auf
 1972 revidierten Übereinkommens über internationale Ausstellungen zur
 Schau gestellt hat.
 
-(2) Im Fall des Absatzes 1 Buchstabe b ist Absatz 1 nur anzuwenden, wenn der Anmelder bei Einreichung der europäischen Patentanmeldung angibt, dass die Erfindung tatsächlich zur Schau gestellt worden ist, und innerhalb der Frist und unter
+(2) Im Fall des Absatzes 1 Buchstabe b ist Absatz 1 nur anzuwenden, wenn der
+Anmelder bei Einreichung der europäischen Patentanmeldung angibt, dass die Erfindung tatsächlich zur Schau gestellt worden ist, und innerhalb der Frist und unter
 den Bedingungen, die in der Ausführungsordnung10 vorgeschrieben sind, eine entsprechende Bescheinigung einreicht.
 Art. 56
 
 Erfinderische Tätigkeit
 
 Eine Erfindung gilt als auf einer erfinderischen Tätigkeit beruhend, wenn sie sich für
-den Fachmann nicht in naheliegender Weise aus dem Stand der Technik ergibt. Gehören zum Stand der Technik auch Unterlagen im Sinn des Artikels 54 Absatz 3, so
-werden diese bei der Beurteilung der erfinderischen Tätigkeit nicht in Betracht gezogen.
+den Fachmann nicht in nahe liegender Weise aus dem Stand der Technik ergibt.
+Gehören zum Stand der Technik auch Unterlagen im Sinn des Artikels 54 Absatz 3,
+so werden diese bei der Beurteilung der erfinderischen Tätigkeit nicht in Betracht
+gezogen.
 Art. 57
 
 Gewerbliche Anwendbarkeit
@@ -1013,7 +1035,8 @@ Art. 58
 Recht zur Anmeldung europäischer Patente
 
 Jede natürliche oder juristische Person und jede einer juristischen Person nach dem
-für sie massgebenden Recht gleichgestellte Gesellschaft kann die Erteilung eines europäischen Patents beantragen.
+für sie massgebenden Recht gleichgestellte Gesellschaft kann die Erteilung eines
+europäischen Patents beantragen.
 Art. 59
 
 Mehrere Anmelder
@@ -1030,7 +1053,6 @@ SR 0.232.142.21
 19
 
 0.232.142.2
-
 Art. 60
 
 Gewerblicher Rechtsschutz
@@ -1039,7 +1061,8 @@ Recht auf das europäische Patent
 
 (1) Das Recht auf das europäische Patent steht dem Erfinder oder seinem Rechtsnachfolger zu. Ist der Erfinder ein Arbeitnehmer, so bestimmt sich das Recht auf das
 europäische Patent nach dem Recht des Staats, in dem der Arbeitnehmer überwiegend beschäftigt ist; ist nicht festzustellen, in welchem Staat der Arbeitnehmer
-überwiegend beschäftigt ist, so ist das Recht des Staats anzuwenden, in dem der Arbeitgeber den Betrieb unterhält, dem der Arbeitnehmer angehört.
+überwiegend beschäftigt ist, so ist das Recht des Staats anzuwenden, in dem der
+Arbeitgeber den Betrieb unterhält, dem der Arbeitnehmer angehört.
 (2) Haben mehrere eine Erfindung unabhängig voneinander gemacht, so steht das
 Recht auf das europäische Patent demjenigen zu, dessen europäische Patentanmeldung den früheren Anmeldetag hat; dies gilt jedoch nur, wenn diese frühere Anmeldung nach Artikel 93 veröffentlicht worden ist und nur mit Wirkung für die in der
 veröffentlichten früheren Anmeldung benannten Vertragsstaaten.
@@ -1051,7 +1074,7 @@ Anmeldung europäischer Patente durch Nichtberechtigte
 
 (1) Wird durch rechtskräftige Entscheidung der Anspruch auf Erteilung eines europäischen Patents einer in Artikel 60 Absatz 1 genannten Person, die nicht der Anmelder ist, zugesprochen, so kann diese Person, sofern das europäische Patent noch
 nicht erteilt worden ist, innerhalb von drei Monaten nach Eintritt der Rechtskraft der
-Entscheidung in bezug auf die in der europäischen Patentanmeldung benannten
+Entscheidung in Bezug auf die in der europäischen Patentanmeldung benannten
 Vertragsstaaten, in denen die Entscheidung ergangen oder anerkannt worden ist oder
 aufgrund des diesem Übereinkommen beigefügten Anerkennungsprotokolls11 anzuerkennen ist
 a)
@@ -1082,7 +1105,7 @@ das Recht, vor dem Europäischen Patentamt als Erfinder genannt zu werden.
 
 20
 
-Dieses Protokoll findet sich in SR 0.232.142.22.
+Dieses Prot. findet sich in SR 0.232.142.22.
 SR 0.232.142.21
 
 Europäisches Patentübereinkommen
@@ -1090,7 +1113,8 @@ Europäisches Patentübereinkommen
 0.232.142.2
 
 Kapitel III
-Wirkungen des europäischen Patents und der europäischen Patentanmeldung
+Wirkungen des europäischen Patents und der europäischen
+Patentanmeldung
 Art. 6313
 
 Laufzeit des europäischen Patents
@@ -1098,7 +1122,8 @@ Laufzeit des europäischen Patents
 (1) Die Laufzeit des europäischen Patents beträgt zwanzig Jahre, gerechnet vom
 Anmeldetag an.
 (2) Absatz 1 lässt das Recht eines Vertragsstaats unberührt, die Laufzeit eines europäischen Patents im Kriegsfall oder in einer vergleichbaren Krisenlage dieses Staats
-zu den gleichen Bedingungen zu verlängern, die für die Laufzeit der nationalen Patente dieses Staats gelten.
+zu den gleichen Bedingungen zu verlängern, die für die Laufzeit der nationalen
+Patente dieses Staats gelten.
 Art. 64
 
 Rechte aus dem europäischen Patent
@@ -1115,22 +1140,24 @@ Art. 65
 
 (1) Jeder Vertragsstaat kann für den Fall, dass die Fassung, in der das Europäische
 Patentamt für diesen Staat ein europäisches Patent zu erteilen oder in geänderter
-Fassung aufrechtzuerhalten beabsichtigt, nicht in einer seiner Amtssprachen vorliegt, vorschreiben, dass der Anmelder oder Patentinhaber bei der Zentralbehörde
-für den gewerblichen Rechtsschutz eine Übersetzung der Fassung nach seiner Wahl
-in einer der Amtssprachen dieses Staats oder, soweit der betreffende Staat die Verwendung einer bestimmten Amtssprache vorgeschrieben hat, in dieser Amtssprache
-einzureichen hat. Die Frist für die Einreichung der Übersetzung endet drei Monate,
-nachdem der Hinweis auf die Erteilung des europäischen Patents oder die Aufrechterhaltung des europäischen Patents in geändertem Umfang im Europäischen
-Patentblatt bekanntgemacht worden ist, sofern nicht der betreffende Staat eine längere Frist vorschreibt.14
+Fassung aufrechtzuerhalten beabsichtigt, nicht in einer seiner Amtssprachen vorliegt,
+vorschreiben, dass der Anmelder oder Patentinhaber bei der Zentralbehörde für den
+gewerblichen Rechtsschutz eine Übersetzung der Fassung nach seiner Wahl in einer
+der Amtssprachen dieses Staats oder, soweit der betreffende Staat die Verwendung
+einer bestimmten Amtssprache vorgeschrieben hat, in dieser Amtssprache einzureichen hat. Die Frist für die Einreichung der Übersetzung endet drei Monate, nachdem
+der Hinweis auf die Erteilung des europäischen Patents oder die Aufrechterhaltung
+des europäischen Patents in geändertem Umfang im Europäischen Patentblatt bekannt gemacht worden ist, sofern nicht der betreffende Staat eine längere Frist
+vorschreibt.14
 (2) Jeder Vertragsstaat, der eine Vorschrift nach Absatz 1 erlassen hat, kann vorschreiben, dass der Anmelder oder Patentinhaber innerhalb einer von diesem Staat
 bestimmten Frist die Kosten für eine Veröffentlichung der Übersetzung ganz oder
 teilweise zu entrichten hat.
 13
 14
 
-Siehe Art. 1 der Akte vom 17. Dez. 1991, welche die Revision von Art. 63 enthält (SR
-0.232.142.201).
-Fassung des zweiten Satzes gemäss des Beschlusses vom 13. Dez. 1994 , in Kraft seit 1.
-Jan. 1996 (AS 1995 4187).
+Siehe Art. 1 der Akte vom 17. Dez. 1991, welche die Revision von Art. 63 enthält
+(SR 0.232.142.201).
+Fassung des zweiten Satzes gemäss des Beschlusses vom 13. Dez. 1994 , in Kraft seit
+1. Jan. 1996 (AS 1995 4187).
 
 21
 
@@ -1156,11 +1183,13 @@ Veröffentlichung
 (2) Jeder Vertragsstaat kann vorsehen, dass die europäische Patentanmeldung nicht
 den Schutz nach Artikel 64 gewährt. Der Schutz, der mit der Veröffentlichung der
 europäischen Patentanmeldung verbunden ist, darf jedoch nicht geringer sein als der
-Schutz, der sich aufgrund des Rechts des betreffenden Staats aus der zwingend vorgeschriebenen Veröffentlichung der ungeprüften nationalen Patentanmeldungen ergibt. Zumindest hat jeder Vertragsstaat vorzusehen, dass der Anmelder für die Zeit
-von der Veröffentlichung der europäischen Patentanmeldung an von demjenigen,
-der die Erfindung in diesem Vertragsstaat unter Voraussetzungen benutzt hat, die
-nach dem nationalen Recht im Fall der Verletzung eines nationalen Patents sein
-Verschulden begründen würden, eine den Umständen nach angemessene Entschädigung verlangen kann.
+Schutz, der sich aufgrund des Rechts des betreffenden Staats aus der zwingend
+vorgeschriebenen Veröffentlichung der ungeprüften nationalen Patentanmeldungen
+ergibt. Zumindest hat jeder Vertragsstaat vorzusehen, dass der Anmelder für die Zeit
+von der Veröffentlichung der europäischen Patentanmeldung an von demjenigen, der
+die Erfindung in diesem Vertragsstaat unter Voraussetzungen benutzt hat, die nach
+dem nationalen Recht im Fall der Verletzung eines nationalen Patents sein Verschulden begründen würden, eine den Umständen nach angemessene Entschädigung
+verlangen kann.
 (3) Jeder Vertragsstaat kann für den Fall, dass eine seiner Amtssprachen nicht die
 Verfahrenssprache ist, vorsehen, dass der einstweilige Schutz nach den Absätzen 1
 und 2 erst von dem Tag an eintritt, an dem eine Übersetzung der Patentansprüche
@@ -1175,7 +1204,10 @@ b)
 
 demjenigen übermittelt worden ist, der die Erfindung in diesem Vertragsstaat benutzt.
 
-(4) Die in den Absätzen 1 und 2 vorgesehenen Wirkungen der europäischen Patentanmeldung gelten als von Anfang an nicht eingetreten, wenn die europäische Patentanmeldung zurückgenommen worden ist, als zurückgenommen gilt oder rechtskräftig zurückgewiesen worden ist. Das gleiche gilt für die Wirkungen der europäischen Patentanmeldung in einem Vertragsstaat, dessen Benennung zurückgenommen worden ist oder als zurückgenommen gilt.
+(4) Die in den Absätzen 1 und 2 vorgesehenen Wirkungen der europäischen Patentanmeldung gelten als von Anfang an nicht eingetreten, wenn die europäische
+Patentanmeldung zurückgenommen worden ist, als zurückgenommen gilt oder
+rechtskräftig zurückgewiesen worden ist. Das gleiche gilt für die Wirkungen der
+europäischen Patentanmeldung in einem Vertragsstaat, dessen Benennung zurückgenommen worden ist oder als zurückgenommen gilt.
 
 22
 
@@ -1188,17 +1220,21 @@ Art. 68
 Wirkung des Widerrufs des europäischen Patents
 
 Die in den Artikeln 64 und 67 vorgesehenen Wirkungen der europäischen Patentanmeldung und des darauf erteilten europäischen Patents gelten in dem Umfang, in
-dem das Patent im Einspruchsverfahren widerrufen ist, als von Anfang an nicht eingetreten.
+dem das Patent im Einspruchsverfahren widerrufen ist, als von Anfang an nicht
+eingetreten.
 Art. 6915
 
 Schutzbereich
 
 (1) Der Schutzbereich des europäischen Patents und der europäischen Patentanmeldung wird durch den Inhalt der Patentansprüche bestimmt. Die Beschreibung und
 die Zeichnungen sind jedoch zur Auslegung der Patentansprüche heranzuziehen.
-(2) Für den Zeitraum bis zur Erteilung des europäischen Patents wird der Schutzbereich der europäischen Patentanmeldung durch die zuletzt eingereichten Patentansprüche, die in der Veröffentlichung nach Artikel 93 enthalten sind, bestimmt. Jedoch bestimmt das europäische Patent in seiner erteilten oder im Einspruchsverfahren geänderten Fassung rückwirkend den Schutzbereich der Anmeldung, soweit dieser Schutzbereich nicht erweitert wird.
+(2) Für den Zeitraum bis zur Erteilung des europäischen Patents wird der Schutzbereich der europäischen Patentanmeldung durch die zuletzt eingereichten Patentansprüche, die in der Veröffentlichung nach Artikel 93 enthalten sind, bestimmt.
+Jedoch bestimmt das europäische Patent in seiner erteilten oder im Einspruchsverfahren geänderten Fassung rückwirkend den Schutzbereich der Anmeldung, soweit
+dieser Schutzbereich nicht erweitert wird.
 Art. 70
 
-Verbindliche Fassung einer europäischen Patentanmeldung oder eines europäischen Patents
+Verbindliche Fassung einer europäischen Patentanmeldung oder
+eines europäischen Patents
 
 (1) Der Wortlaut einer europäischen Patentanmeldung oder eines europäischen Patents in der Verfahrenssprache stellt in Verfahren vor dem Europäischen Patentamt
 sowie in jedem Vertragsstaat die verbindliche Fassung dar.
@@ -1207,8 +1243,8 @@ Patentamt der ursprüngliche Text für die Feststellung massgebend, ob der Gegen
 den Inhalt der Anmeldung in der eingereichten Fassung hinausgeht.
 (3) Jeder Vertragsstaat kann vorsehen, dass in seinem Staat eine im Übereinkommen
 vorgeschriebene Übersetzung in einer seiner Amtssprachen für den Fall massgebend
-ist, dass der Schutzbereich der europäischen Patentanmeldung oder des europäischen Patents in der Sprache der Übersetzung enger ist als der Schutzbereich in
-der Verfahrenssprache; dies gilt nicht für Nichtigkeitsverfahren.
+ist, dass der Schutzbereich der europäischen Patentanmeldung oder des europäischen
+Patents in der Sprache der Übersetzung enger ist als der Schutzbereich in der Verfahrenssprache; dies gilt nicht für Nichtigkeitsverfahren.
 (4) Jeder Vertragsstaat, der eine Vorschrift nach Absatz 3 erlässt,
 
 15
@@ -1223,9 +1259,9 @@ sind;
 b)
 
 kann vorsehen, dass derjenige, der in diesem Staat in gutem Glauben eine
-Erfindung in Benutzung genommen oder wirkliche und ernsthafte Veranstaltungen zur Benutzung einer Erfindung getroffen hat, deren Benutzung
+Erfindung in Benutzung genommen oder wirkliche und ernsthafte Veranstaltungen zur Benutzung einer Erfindung getroffen hat, deren Benutzung keine
 
-Siehe auch das Auslegungsprotokoll zu diesem Artikel (SR 0.232.142.25).
+Siehe auch das Auslegungsprotokoll zu diesem Art. (SR 0.232.142.25).
 
 23
 
@@ -1233,9 +1269,9 @@ Siehe auch das Auslegungsprotokoll zu diesem Artikel (SR 0.232.142.25).
 
 Gewerblicher Rechtsschutz
 
-keine Verletzung der Anmeldung oder des Patents in der Fassung der ursprünglichen Übersetzung darstellen würde, nach Eintritt der rechtlichen
-Wirkung der berichtigten Übersetzung die Benutzung in seinem Betrieb oder
-für die Bedürfnisse seines Betriebs unentgeltlich fortsetzen darf.
+Verletzung der Anmeldung oder des Patents in der Fassung der ursprünglichen Übersetzung darstellen würde, nach Eintritt der rechtlichen Wirkung
+der berichtigten Übersetzung die Benutzung in seinem Betrieb oder für die
+Bedürfnisse seines Betriebs unentgeltlich fortsetzen darf.
 
 Kapitel IV
 Die europäische Patentanmeldung als Gegenstand des Vermögens
@@ -1304,7 +1340,8 @@ bestimmen, dass Patentanmeldungen zuerst bei einer nationalen Behörde
 eingereicht werden müssen, oder die die unmittelbare Einreichung bei einer
 anderen Behörde von einer vorherigen Zustimmung abhängig machen.
 
-(3) Ein Vertragsstaat darf weder vorschreiben noch zulassen, dass europäische Teilanmeldungen bei einer in Absatz 1 Buchstabe b genannten Behörde eingereicht
+(3) Ein Vertragsstaat darf weder vorschreiben noch zulassen, dass europäische
+Teilanmeldungen bei einer in Absatz 1 Buchstabe b genannten Behörde eingereicht
 werden.
 Art. 76
 
@@ -1314,7 +1351,8 @@ Europäische Teilanmeldung
 München oder seiner Zweigstelle in Den Haag einzureichen. Sie kann nur für einen
 Gegenstand eingereicht werden, der nicht über den Inhalt der früheren Anmeldung
 in der ursprünglich eingereichten Fassung hinausgeht; soweit diesem Erfordernis
-entsprochen wird, gilt die Teilanmeldung als an dem Anmeldetag der früheren Anmeldung eingereicht und geniesst deren Prioritätsrecht.
+entsprochen wird, gilt die Teilanmeldung als an dem Anmeldetag der früheren
+Anmeldung eingereicht und geniesst deren Prioritätsrecht.
 (2) In der europäischen Teilanmeldung dürfen nur Vertragsstaaten benannt werden,
 die in der früheren Anmeldung benannt worden sind.
 (3) Das Verfahren zur Durchführung des Absatzes 1, die besonderen Erfordernisse
@@ -1328,8 +1366,8 @@ Art. 77
 (1) Die Zentralbehörde für den gewerblichen Rechtsschutz eines Vertragsstaats hat
 die bei ihr oder bei anderen zuständigen Behörden dieses Staats eingereichten europäischen Patentanmeldungen innerhalb der kürzesten Frist, die mit der Anwendung der nationalen Vorschriften über die Geheimhaltung von Erfindungen im Interesse des Staats vereinbar ist, an das Europäische Patentamt weiterzuleiten.
 (2) Die Vertragsstaaten ergreifen alle geeigneten Massnahmen, damit die europäischen Patentanmeldungen, deren Gegenstand offensichtlich im Sinn der in Absatz 1
-genannten Vorschriften nicht geheimhaltungsbedürftig ist, innerhalb von sechs Wochen nach Einreichung der Anmeldung an das Europäische Patentamt weitergeleitet
-werden.
+genannten Vorschriften nicht geheimhaltungsbedürftig ist, innerhalb von sechs
+Wochen nach Einreichung der Anmeldung an das Europäische Patentamt weitergeleitet werden.
 (3) Europäische Patentanmeldungen, bei denen näher geprüft werden muss, ob sie
 geheimhaltungsbedürftig sind, sind so rechtzeitig weiterzuleiten, dass sie innerhalb
 16
@@ -1342,7 +1380,8 @@ SR 0.232.142.21
 
 Gewerblicher Rechtsschutz
 
-von vier Monaten nach Einreichung der Anmeldung oder, wenn eine Priorität in Anspruch genommen worden ist, innerhalb von vierzehn Monaten nach dem Prioritätstag beim Europäischen Patentamt eingehen.
+von vier Monaten nach Einreichung der Anmeldung oder, wenn eine Priorität in
+Anspruch genommen worden ist, innerhalb von vierzehn Monaten nach dem Prioritätstag beim Europäischen Patentamt eingehen.
 (4) Eine europäische Patentanmeldung, deren Gegenstand unter Geheimschutz gestellt worden ist, wird nicht an das Europäische Patentamt weitergeleitet.
 (5) Europäische Patentanmeldungen, die nicht bis zum Ablauf des vierzehnten Monats nach Einreichung der Anmeldung oder, wenn eine Priorität in Anspruch genommen worden ist, nach dem Prioritätstag dem Europäischen Patentamt zugehen,
 gelten als zurückgenommen. Die Anmeldegebühr, die Recherchengebühr und die
@@ -1366,8 +1405,7 @@ einen oder mehrere Patentansprüche;
 
 d)
 
-die Zeichnungen, auf die sich die Beschreibung oder die Patentansprüche
-beziehen;
+die Zeichnungen, auf die sich die Beschreibung oder die Patentansprüche beziehen;
 
 e)
 
@@ -1383,19 +1421,19 @@ Benennung von Vertragsstaaten
 (1) Im Antrag auf Erteilung eines europäischen Patents sind der Vertragsstaat oder
 die Vertragsstaaten, in denen für die Erfindung Schutz begehrt wird, zu benennen.
 (2) Für die Benennung eines Vertragsstaats ist die Benennungsgebühr zu entrichten.
-Die Benennungsgebühren sind innerhalb von zwölf Monaten nach Einreichung der
-europäischen Patentanmeldung oder, wenn eine Priorität in Anspruch genommen
-worden ist, nach dem Prioritätstag zu entrichten; im letztgenannten Fall kann die
-Zahlung noch bis zum Ablauf der in Artikel 78 Absatz 2 genannten Frist erfolgen,
-wenn diese Frist später abläuft.
+Die Benennungsgebühren sind innerhalb von sechs Monaten nach dem Tag zu
+entrichten, an dem in Europäischen Patentblatt auf die Veröffentlichung des europäischen Recherchenberichts hingewiesen worden ist.18
 (3) Die Benennung eines Vertragsstaats kann bis zur Erteilung des europäischen
 Patents zurückgenommen werden. Die Zurücknahme der Benennung aller Vertragsstaaten gilt als Zurücknahme der europäischen Patentanmeldung. Die Benennungsgebühren werden nicht zurückgezahlt.
 
 17
+18
 
 26
 
 SR 0.232.142.21
+Fassung gemäss Art. 1 des Beschlusses vom 5. Dez. 1996, in Kraft seit 1. Juli 1997
+(AS 2007 3673).
 
 Europäisches Patentübereinkommen
 
@@ -1435,8 +1473,9 @@ Art. 82
 
 Einheitlichkeit der Erfindung
 
-Die europäische Patentanmeldung darf nur eine einzige Erfindung enthalten oder eine Gruppe von Erfindungen, die untereinander in der Weise verbunden sind, dass sie
-eine einzige allgemeine erfinderische Idee verwirklichen.
+Die europäische Patentanmeldung darf nur eine einzige Erfindung enthalten oder
+eine Gruppe von Erfindungen, die untereinander in der Weise verbunden sind, dass
+sie eine einzige allgemeine erfinderische Idee verwirklichen.
 Art. 83
 
 Offenbarung der Erfindung
@@ -1461,14 +1500,13 @@ werden.
 27
 
 0.232.142.2
-
 Art. 86
 
 Gewerblicher Rechtsschutz
 
 Jahresgebühren für die europäische Patentanmeldung
 
-(1) Für die europäische Patentanmeldung sind nach Massgabe der Ausführungsordnung18 Jahresgebühren an das Europäische Patentamt zu entrichten. Sie werden für
+(1) Für die europäische Patentanmeldung sind nach Massgabe der Ausführungsordnung19 Jahresgebühren an das Europäische Patentamt zu entrichten. Sie werden für
 das dritte und jedes weitere Jahr, gerechnet vom Anmeldetag an, geschuldet.
 (2) Erfolgt die Zahlung einer Jahresgebühr nicht bis zum Fälligkeitstag, so kann die
 Jahresgebühr noch innerhalb von sechs Monaten nach Fälligkeit wirksam entrichtet
@@ -1476,7 +1514,8 @@ werden, sofern gleichzeitig die Zuschlagsgebühr entrichtet wird.
 (3) Werden die Jahresgebühr und gegebenenfalls die Zuschlagsgebühr nicht rechtzeitig entrichtet, so gilt die europäische Patentanmeldung als zurückgenommen. Das
 Europäische Patentamt ist allein befugt, hierüber zu entscheiden.
 (4) Die Verpflichtung zur Zahlung von Jahresgebühren endet mit der Zahlung der
-Jahresgebühr, die für das Jahr fällig ist, in dem der Hinweis auf die Erteilung des europäischen Patents bekanntgemacht wird.
+Jahresgebühr, die für das Jahr fällig ist, in dem der Hinweis auf die Erteilung des
+europäischen Patents bekannt gemacht wird.
 
 Kapitel II
 Priorität
@@ -1485,23 +1524,24 @@ Art. 87
 Prioritätsrecht
 
 (1) Jedermann, der in einem oder mit Wirkung für einen Vertragsstaat der Pariser
-Verbandsübereinkunft zum Schutz des gewerblichen Eigentums19 eine Anmeldung
+Verbandsübereinkunft zum Schutz des gewerblichen Eigentums20 eine Anmeldung
 für ein Patent, ein Gebrauchsmuster, ein Gebrauchszertifikat oder einen Erfinderschein vorschriftsmässig eingereicht hat, oder sein Rechtsnachfolger geniesst für die
 Anmeldung derselben Erfindung zum europäischen Patent während einer Frist von
 zwölf Monaten nach der Einreichung der ersten Anmeldung ein Prioritätsrecht.
 (2) Als prioritätsbegründend wird jede Anmeldung anerkannt, der nach dem nationalen Recht des Staats, in dem die Anmeldung eingereicht worden ist, oder nach
 zwei- oder mehrseitigen Verträgen unter Einschluss dieses Übereinkommens die
 Bedeutung einer vorschriftsmässigen nationalen Anmeldung zukommt.
-(3) Unter vorschriftsmässiger nationaler Anmeldung ist jede Anmeldung zu verstehen, die zur Festlegung des Tags ausreicht, an dem die Anmeldung eingereicht worden ist, wobei das spätere Schicksal der Anmeldung ohne Bedeutung ist.
+(3) Unter vorschriftsmässiger nationaler Anmeldung ist jede Anmeldung zu verstehen, die zur Festlegung des Tags ausreicht, an dem die Anmeldung eingereicht
+worden ist, wobei das spätere Schicksal der Anmeldung ohne Bedeutung ist.
 (4) Als erste Anmeldung, von deren Einreichung an die Prioritätsfrist läuft, wird
 auch eine jüngere Anmeldung angesehen, die denselben Gegenstand betrifft wie eine
 erste ältere in demselben oder für denselben Staat eingereichte Anmeldung, sofern
 diese ältere Anmeldung bis zur Einreichung der jüngeren Anmeldung zurückgenommen, fallengelassen oder zurückgewiesen worden ist, und zwar bevor sie
-öffentlich ausgelegt worden ist und ohne dass Rechte bestehen geblieben sind; ebensowenig darf diese ältere Anmeldung schon Grundlage für die Inanspruchnahme des
-Prioritätsrechts gewesen sein. Die ältere Anmeldung kann in diesem Fall nicht mehr
-als Grundlage für die Inanspruchnahme des Prioritätsrechts dienen.
-18
+öffentlich ausgelegt worden ist und ohne dass Rechte bestehen geblieben sind;
+ebenso wenig darf diese ältere Anmeldung schon Grundlage für die Inanspruchnahme des Prioritätsrechts gewesen sein. Die ältere Anmeldung kann in diesem Fall
+nicht mehr als Grundlage für die Inanspruchnahme des Prioritätsrechts dienen.
 19
+20
 
 28
 
@@ -1513,7 +1553,8 @@ Europäisches Patentübereinkommen
 0.232.142.2
 
 (5) Ist die erste Anmeldung in einem nicht zu den Vertragsstaaten der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums gehörenden Staat eingereicht worden, so sind die Absätze 1 bis 4 nur insoweit anzuwenden, als dieser
-Staat nach einer Bekanntmachung des Verwaltungsrats aufgrund einer ersten Anmeldung beim Europäischen Patentamt und aufgrund einer ersten Anmeldung in jedem oder für jeden Vertragsstaat gemäss zwei- oder mehrseitigen Verträgen ein
+Staat nach einer Bekanntmachung des Verwaltungsrats aufgrund einer ersten Anmeldung beim Europäischen Patentamt und aufgrund einer ersten Anmeldung in
+jedem oder für jeden Vertragsstaat gemäss zwei- oder mehrseitigen Verträgen ein
 Prioritätsrecht gewährt, und zwar unter Voraussetzungen und mit Wirkungen, die
 denen der Pariser Verbandsübereinkunft vergleichbar sind.
 Art. 88
@@ -1522,11 +1563,13 @@ Inanspruchnahme der Priorität
 
 (1) Der Anmelder, der die Priorität einer früheren Anmeldung in Anspruch nehmen
 will, hat eine Prioritätserklärung, eine Abschrift der früheren Anmeldung und, wenn
-die Sprache der früheren Anmeldung nicht eine Amtssprache des Europäischen Patentamts ist, eine Übersetzung der früheren Anmeldung in einer der Amtssprachen
-einzureichen. Das Verfahren zur Durchführung dieser Vorschrift ist in der Ausführungsordnung20 vorgeschrieben.
+die Sprache der früheren Anmeldung nicht eine Amtssprache des Europäischen
+Patentamts ist, eine Übersetzung der früheren Anmeldung in einer der Amtssprachen
+einzureichen. Das Verfahren zur Durchführung dieser Vorschrift ist in der Ausführungsordnung21 vorgeschrieben.
 (2) Für eine europäische Patentanmeldung können mehrere Prioritäten in Anspruch
 genommen werden, selbst wenn sie aus verschiedenen Staaten stammen. Für einen
-Patentanspruch können mehrere Prioritäten in Anspruch genommen werden. Werden mehrere Prioritäten in Anspruch genommen, so beginnen Fristen, die vom Prioritätstag an laufen, vom frühesten Prioritätstag an zu laufen.
+Patentanspruch können mehrere Prioritäten in Anspruch genommen werden. Werden
+mehrere Prioritäten in Anspruch genommen, so beginnen Fristen, die vom Prioritätstag an laufen, vom frühesten Prioritätstag an zu laufen.
 (3) Werden eine oder mehrere Prioritäten für die europäische Patentanmeldung in
 Anspruch genommen, so umfasst das Prioritätsrecht nur die Merkmale der europäischen Patentanmeldung, die in der Anmeldung oder den Anmeldungen enthalten
 sind, deren Priorität in Anspruch genommen worden ist.
@@ -1537,9 +1580,10 @@ Art. 89
 Wirkung des Prioritätsrechts
 
 Das Prioritätsrecht hat die Wirkung, dass der Prioritätstag als Tag der europäischen
-Patentanmeldung für die Anwendung des Artikels 54 Absätze 2 und 3 sowie des Artikels 60 Absatz 2 gilt.
+Patentanmeldung für die Anwendung des Artikels 54 Absätze 2 und 3 sowie des
+Artikels 60 Absatz 2 gilt.
 
-20
+21
 
 SR 0.232.142.21
 
@@ -1571,7 +1615,7 @@ c)
 im Fall des Artikels 14 Absatz 2 die Übersetzung der europäischen Patentanmeldung in der Verfahrenssprache rechtzeitig eingereicht worden ist.
 
 (2) Kann ein Anmeldetag nicht zuerkannt werden, so gibt die Eingangsstelle dem
-Anmelder nach Massgabe der Ausführungsordnung21 Gelegenheit, die festgestellten
+Anmelder nach Massgabe der Ausführungsordnung22 Gelegenheit, die festgestellten
 Mängel zu beseitigen. Werden die Mängel nicht rechtzeitig beseitigt, so wird die
 Anmeldung nicht als europäische Patentanmeldung behandelt.
 (3) Sind die Anmeldegebühr und die Recherchengebühr nicht rechtzeitig entrichtet
@@ -1582,7 +1626,8 @@ Art. 91
 
 Formalprüfung
 
-(1) Steht der Anmeldetag einer europäischen Patentanmeldung fest und gilt die Anmeldung nicht nach Artikel 90 Absatz 3 als zurückgenommen, so prüft die Eingangsstelle, ob
+(1) Steht der Anmeldetag einer europäischen Patentanmeldung fest und gilt die
+Anmeldung nicht nach Artikel 90 Absatz 3 als zurückgenommen, so prüft die Eingangsstelle, ob
 a)
 
 den Erfordernissen des Artikels 133 Absatz 2 entsprochen worden ist;
@@ -1590,7 +1635,7 @@ den Erfordernissen des Artikels 133 Absatz 2 entsprochen worden ist;
 b)
 
 die Anmeldung den Formerfordernissen genügt, die zur Durchführung dieser
-Vorschrift in der Ausführungsordnung22 vorgeschrieben sind;
+Vorschrift in der Ausführungsordnung23 vorgeschrieben sind;
 
 c)
 
@@ -1615,8 +1660,8 @@ die in Artikel 78 Absatz 1 Buchstabe d genannten Zeichnungen am Anmeldetag einge
 
 (2) Stellt die Eingangsstelle behebbare Mängel fest, so gibt sie dem Anmelder nach
 Massgabe der Ausführungsordnung Gelegenheit, diese Mängel zu beseitigen.
-21
 22
+23
 
 30
 
@@ -1631,8 +1676,10 @@ Europäisches Patentübereinkommen
 Patentanmeldung zurückgewiesen; betreffen die in Absatz 1 Buchstabe d genannten
 Vorschriften den Prioritätsanspruch, so erlischt der Prioritätsanspruch für die Anmeldung.
 (4) Wird im Fall des Absatzes 1 Buchstabe e die Benennungsgebühr für einen Vertragsstaat nicht rechtzeitig entrichtet, so gilt die Benennung dieses Staats als zurückgenommen.
-(5) Wird im Fall des Absatzes 1 Buchstabe f die Erfindernennung nicht nach Massgabe der Ausführungsordnung vorbehaltlich der darin vorgesehenen Ausnahmen innerhalb von sechzehn Monaten nach dem Anmeldetag oder, wenn eine Priorität in
-Anspruch genommen worden ist. nach dem Prioritätstag nachgeholt, so gilt die europäische Patentanmeldung als zurückgenommen.
+(5) Wird im Fall des Absatzes 1 Buchstabe f die Erfindernennung nicht nach Massgabe der Ausführungsordnung vorbehaltlich der darin vorgesehenen Ausnahmen
+innerhalb von sechzehn Monaten nach dem Anmeldetag oder, wenn eine Priorität in
+Anspruch genommen worden ist. nach dem Prioritätstag nachgeholt, so gilt die
+europäische Patentanmeldung als zurückgenommen.
 (6) Werden im Fall des Absatzes 1 Buchstabe g die Zeichnungen nicht am Anmeldetag eingereicht und wird der Mangel nicht nach Massgabe der Ausführungsordnung beseitigt, so tritt nach der vom Anmelder aufgrund der Ausführungsordnung
 getroffenen Wahl die Rechtsfolge ein, dass entweder der Anmeldetag neu auf den
 Tag der Einreichung der Zeichnungen festgesetzt wird oder die Bezugnahmen auf
@@ -1641,7 +1688,12 @@ Art. 92
 
 Erstellung des europäischen Recherchenberichts
 
-(1) Steht der Anmeldetag einer europäischen Patentanmeldung fest und gilt die Anmeldung nicht nach Artikel 90 Absatz 3 als zurückgenommen, so erstellt die Recherchenabteilung den europäischen Recherchenbericht auf der Grundlage der Patentansprüche unter angemessener Berücksichtigung der Beschreibung und der vorhandenen Zeichnungen in der in der Ausführungsordnung23 vorgeschriebenen Form.
+(1) Steht der Anmeldetag einer europäischen Patentanmeldung fest und gilt die
+Anmeldung nicht nach Artikel 90 Absatz 3 als zurückgenommen, so erstellt die
+Recherchenabteilung den europäischen Recherchenbericht auf der Grundlage der
+Patentansprüche unter angemessener Berücksichtigung der Beschreibung und der
+vorhandenen Zeichnungen in der in der Ausführungsordnung24 vorgeschriebenen
+Form.
 (2) Der europäische Recherchenbericht wird unmittelbar nach seiner Erstellung dem
 Anmelder zusammen mit den Abschriften aller angeführten Schriftstücke übersandt.
 Art. 93
@@ -1656,9 +1708,7 @@ durch die das europäische Patent erteilt worden ist, vor Ablauf dieser Frist wi
 so wird die Anmeldung gleichzeitig mit der europäischen Patentschrift veröffentlicht.
 (2) Die Veröffentlichung enthält die Beschreibung, die Patentansprüche und gegebenenfalls die Zeichnungen jeweils in der ursprünglich eingereichten Fassung sowie
 als Anlage den europäischen Recherchenbericht und die Zusammenfassung, sofern
-diese vor Abschluss der technischen Vorbereitungen für die Veröffentlichung vor-
-
-23
+diese vor Abschluss der technischen Vorbereitungen für die Veröffentlichung vor24
 
 SR 0.232.142.21
 
@@ -1675,7 +1725,8 @@ Art. 94
 Prüfungsantrag
 
 (1) Das Europäische Patentamt prüft auf schriftlichen Antrag, ob die europäische
-Patentanmeldung und die Erfindung, die sie zum Gegenstand hat, den Erfordernissen dieses Übereinkommens genügen.
+Patentanmeldung und die Erfindung, die sie zum Gegenstand hat, den Erfordernissen
+dieses Übereinkommens genügen.
 (2) Der Prüfungsantrag kann vom Anmelder bis zum Ablauf von sechs Monaten
 nach dem Tag gestellt werden, an dem im Europäischen Patentblatt auf die Veröffentlichung des europäischen Recherchenberichts hingewiesen worden ist. Der Antrag gilt erst als gestellt, wenn die Prüfungsgebühr entrichtet worden ist. Der Antrag
 kann nicht zurückgenommen werden.
@@ -1690,8 +1741,9 @@ wenn feststeht, dass die europäischen Patentanmeldungen nicht in angemessener
 Zeit geprüft werden können.
 (2) Verlängert der Verwaltungsrat die Frist, so kann er beschliessen, dass auch ein
 Dritter die Prüfung beantragen kann. In diesem Fall legt der Verwaltungsrat in der
-Ausführungsordnung24 die Vorschriften zur Durchführung dieses Beschlusses fest.
-(3) Ein Beschluss des Verwaltungsrats, die Frist zu verlängern, ist nur auf die europäischen Patentanmeldungen anzuwenden, die nach der Veröffentlichung dieses Beschlusses im Amtsblatt des Europäischen Patentamts eingereicht werden.
+Ausführungsordnung25 die Vorschriften zur Durchführung dieses Beschlusses fest.
+(3) Ein Beschluss des Verwaltungsrats, die Frist zu verlängern, ist nur auf die europäischen Patentanmeldungen anzuwenden, die nach der Veröffentlichung dieses
+Beschlusses im Amtsblatt des Europäischen Patentamts eingereicht werden.
 (4) Verlängert der Verwaltungsrat die Frist, so hat er Massnahmen zu treffen, um die
 ursprüngliche Frist so schnell wie möglich wiederherzustellen.
 Art. 96
@@ -1702,11 +1754,11 @@ Prüfung der europäischen Patentanmeldung
 Übersendung des Berichts auf, innerhalb einer zu bestimmenden Frist zu erklären,
 ob er die europäische Patentanmeldung aufrechterhält.
 (2) Ergibt die Prüfung, dass die europäische Patentanmeldung oder die Erfindung,
-die sie zum Gegenstand hat, den Erfordernissen dieses Übereinkommens nicht genügt, so fordert die Prüfungsabteilung den Anmelder nach Massgabe der Ausführungsordnung25 so oft wie erforderlich auf, innerhalb einer von ihr zu bestimmenden
+die sie zum Gegenstand hat, den Erfordernissen dieses Übereinkommens nicht genügt, so fordert die Prüfungsabteilung den Anmelder nach Massgabe der Ausführungsordnung26 so oft wie erforderlich auf, innerhalb einer von ihr zu bestimmenden
 Frist eine Stellungnahme einzureichen.
-(3) Unterlässt es der Anmelder, auf eine Aufforderung nach Absatz 1 oder 2 rechtzeitig zu antworten, so gilt die europäische Patentanmeldung als zurückgenommen.
-24
+
 25
+26
 
 32
 
@@ -1715,9 +1767,10 @@ SR 0.232.142.21
 
 Europäisches Patentübereinkommen
 
-Art. 97
-
 0.232.142.2
+
+(3) Unterlässt es der Anmelder, auf eine Aufforderung nach Absatz 1 oder 2 rechtzeitig zu antworten, so gilt die europäische Patentanmeldung als zurückgenommen.
+Art. 97
 
 Zurückweisung oder Erteilung
 
@@ -1729,7 +1782,7 @@ und die Erfindung, die sie zum Gegenstand hat, den Erfordernissen dieses Überei
 benannten Vertragsstaaten, vorausgesetzt, dass
 a)
 
-gemäss der Ausführungsordnung26 feststeht, dass der Anmelder mit der Fassung, in der die Prüfungsabteilung das europäische Patent zu erteilen beabsichtigt, einverstanden ist,
+gemäss der Ausführungsordnung27 feststeht, dass der Anmelder mit der Fassung, in der die Prüfungsabteilung das europäische Patent zu erteilen beabsichtigt, einverstanden ist,
 
 b)
 
@@ -1742,36 +1795,42 @@ die bereits fälligen Jahresgebühren und Zuschlagsgebühren entrichtet worden s
 (3) Werden die Erteilungsgebühr und die Druckkostengebühr nicht rechtzeitig entrichtet, so gilt die europäische Patentanmeldung als zurückgenommen.
 (4) Die Entscheidung über die Erteilung des europäischen Patents wird erst an dem
 Tag wirksam, an dem im Europäischen Patentblatt auf die Erteilung hingewiesen
-worden ist. Dieser Hinweis wird frühestens drei Monate nach Beginn der in Absatz
-2 Buchstabe b genannten Frist bekanntgemacht.
+worden ist. Dieser Hinweis wird frühestens zwei Monate nach Beginn der in Absatz 2 Buchstabe b genannten Frist bekannt gemacht.28
 (5) In der Ausführungsordnung kann vorgesehen werden, dass der Anmelder eine
-Übersetzung der Fassung der Patentansprüche, in der die Prüfungsabteilung das europäische Patent zu erteilen beabsichtigt, in den beiden Amtssprachen des Europäischen Patentamts einzureichen hat, die nicht die Verfahrenssprache sind. In diesem
-Fall beträgt die in Absatz 4 vorgesehene Frist mindestens fünf Monate. Wird die
+Übersetzung der Fassung der Patentansprüche, in der die Prüfungsabteilung das
+europäische Patent zu erteilen beabsichtigt, in den beiden Amtssprachen des Europäischen Patentamts einzureichen hat, die nicht die Verfahrenssprache sind. In diesem
+Fall beträgt die in Absatz 4 vorgesehene Frist mindestens drei Monate. Wird die
 Übersetzung nicht rechtzeitig eingereicht, so gilt die europäische Patentanmeldung
-als zurückgenommen.
+als zurückgenommen. 29
 (6) Auf Antrag des Anmelders wird der Hinweis auf die Erteilung des europäischen
-Patents vor Ablauf der Frist nach Absatz 4 oder 5 bekanntgemacht. Der Antrag kann
-erst gestellt werden, wenn die Erfordernisse nach den Absätzen 2 und 5 erfüllt
-sind.27
+Patents vor Ablauf der Frist nach Absatz 4 oder 5 bekannt gemacht. Der Antrag
+kann erst gestellt werden, wenn die Erfordernisse nach den Absätzen 2 und 5 erfüllt
+sind.30
+
+27
+28
+29
+30
+
+SR 0.232.142.21
+Fassung gemäss Art. 1 des Beschlusses vom 27. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2007 3674).
+Fassung gemäss Art. 1 des Beschlusses vom 27. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2007 3674).
+Eingefügt durch Beschluss vom 20. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 793).
+
+33
+
+0.232.142.2
 Art. 98
+
+Gewerblicher Rechtsschutz
 
 Veröffentlichung der europäischen Patentschrift
 
 Das Europäische Patentamt gibt gleichzeitig mit der Bekanntmachung des Hinweises auf die Erteilung des europäischen Patents eine europäische Patentschrift heraus,
 in der die Beschreibung, die Patentansprüche und gegebenenfalls die Zeichnungen
 enthalten sind.
-
-26
-27
-
-SR 0.232.142.21
-Eingefügt durch Beschluss vom 20. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 793).
-
-33
-
-0.232.142.2
-
-Gewerblicher Rechtsschutz
 
 Fünfter Teil
 Einspruchsverfahren
@@ -1782,14 +1841,14 @@ Einspruch
 (1) Innerhalb von neun Monaten nach der Bekanntmachung des Hinweises auf die
 Erteilung des europäischen Patents kann jedermann beim Europäischen Patentamt
 gegen das erteilte europäische Patent Einspruch einlegen. Der Einspruch ist schriftlich einzureichen und zu begründen. Er gilt erst als eingelegt, wenn die Einspruchsgebühr entrichtet worden ist.
-(2) Der Einspruch erfasst das europäische Patent für alle Vertragsstaaten, in denen
-es Wirkung hat.
+(2) Der Einspruch erfasst das europäische Patent für alle Vertragsstaaten, in denen es
+Wirkung hat.
 (3) Der Einspruch kann auch eingelegt werden, wenn für alle benannten Vertragsstaaten auf das europäische Patent verzichtet worden ist oder wenn das europäische
 Patent für alle diese Staaten erloschen ist.
 (4) Am Einspruchsverfahren sind neben dem Patentinhaber die Einsprechenden beteiligt.
 (5) Weist jemand nach, dass er in einem Vertragsstaat aufgrund einer rechtskräftigen
 Entscheidung anstelle des bisherigen Patentinhabers in das Patentregister dieses
-Staats eingetragen ist, so tritt er auf Antrag in bezug auf diesen Staat an die Stelle
+Staats eingetragen ist, so tritt er auf Antrag in Bezug auf diesen Staat an die Stelle
 des bisherigen Patentinhabers. Abweichend von Artikel 118 gelten der bisherige
 Patentinhaber und derjenige, der sein Recht geltend macht, nicht als gemeinsame
 Inhaber, es sei denn, dass beide dies verlangen.
@@ -1798,6 +1857,9 @@ Art. 100
 Einspruchsgründe
 
 Der Einspruch kann nur darauf gestützt werden, dass
+
+34
+
 a)
 
 der Gegenstand des europäischen Patents nach den Artikeln 52 bis 57 nicht
@@ -1813,21 +1875,17 @@ der Gegenstand des europäischen Patents über den Inhalt der Anmeldung in
 der ursprünglich eingereichten Fassung oder, wenn das Patent auf einer europäischen Teilanmeldung oder einer nach Artikel 61 eingereichten neuen
 europäischen Patentanmeldung beruht, über den Inhalt der früheren Anmeldung in der ursprünglich eingereichten Fassung hinausgeht.
 
-Art. 101
-
-Prüfung des Einspruchs
-
-(1) Ist der Einspruch zulässig, so prüft die Einspruchsabteilung, ob die in Artikel
-100 genannten Einspruchsgründe der Aufrechterhaltung des europäischen Patents
-entgegenstehen.
-
-34
-
 Europäisches Patentübereinkommen
+
+Art. 101
 
 0.232.142.2
 
-(2) Bei der Prüfung des Einspruchs, die nach Massgabe der Ausführungsordnung28
+Prüfung des Einspruchs
+
+(1) Ist der Einspruch zulässig, so prüft die Einspruchsabteilung, ob die in Artikel 100
+genannten Einspruchsgründe der Aufrechterhaltung des europäischen Patents entgegenstehen.
+(2) Bei der Prüfung des Einspruchs, die nach Massgabe der Ausführungsordnung31
 durchzuführen ist, fordert die Einspruchsabteilung die Beteiligten sooft wie erforderlich auf, innerhalb einer von ihr zu bestimmenden Frist eine Stellungnahme zu
 ihren Bescheiden oder zu den Schriftsätzen anderer Beteiligter einzureichen.
 Art. 102
@@ -1845,7 +1903,7 @@ vom Patentinhaber im Einspruchsverfahren vorgenommenen Änderungen das europäis
 dieses Übereinkommens genügen, so beschliesst sie die Aufrechterhaltung des Patents in dem geänderten Umfang, vorausgesetzt, dass
 a)
 
-gemäss der Ausführungsordnung29 feststeht, dass der Patentinhaber mit der
+gemäss der Ausführungsordnung32 feststeht, dass der Patentinhaber mit der
 Fassung, in der die Einspruchsabteilung das Patent aufrechtzuerhalten beabsichtigt, einverstanden ist, und
 
 b)
@@ -1865,14 +1923,8 @@ Ist das europäische Patent nach Artikel 102 Absatz 3 geändert worden, so gibt 
 Europäische Patentamt gleichzeitig mit der Bekanntmachung des Hinweises auf dieEntscheidung über den Einspruch eine neue europäische Patentschrift heraus, in der
 die Beschreibung, die Patentansprüche und gegebenenfalls die Zeichnungen in der
 geänderten Form enthalten sind.
-Art. 104
-
-Kosten
-
-(1) Im Einspruchsverfahren trägt jeder Beteiligte die ihm erwachsenen Kosten
-selbst, soweit nicht die Einspruchsabteilung oder die Beschwerdekammer, wenn und
-28
-29
+31
+32
 
 SR 0.232.142.21
 SR 0.232.142.21
@@ -1880,15 +1932,22 @@ SR 0.232.142.21
 35
 
 0.232.142.2
+Art. 104
 
 Gewerblicher Rechtsschutz
 
+Kosten
+
+(1) Im Einspruchsverfahren trägt jeder Beteiligte die ihm erwachsenen Kosten
+selbst, soweit nicht die Einspruchsabteilung oder die Beschwerdekammer, wenn und
 soweit dies der Billigkeit entspricht, über eine Verteilung der Kosten, die durch eine
 mündliche Verhandlung oder eine Beweisaufnahme verursacht worden sind, nach
-Massgabe der Ausführungsordnung30 anders entscheidet.
-(2) Die Geschäftsstelle der Einspruchsabteilung setzt auf Antrag den Betrag der Kosten fest, die aufgrund einer Entscheidung über die Verteilung zu erstatten sind. Gegen die Kostenfestsetzung der Geschäftsstelle ist der Antrag auf Entscheidung durch
-die Einspruchsabteilung innerhalb einer in der Ausführungsordnung vorgeschriebenen Frist zulässig.
-(3) Jede unanfechtbare Entscheidung des Europäischen Patentamts über die Festsetzung der Kosten wird in jedem Vertragsstaat in bezug auf die Vollstreckung wie ein
+Massgabe der Ausführungsordnung33 anders entscheidet.
+(2) Die Geschäftsstelle der Einspruchsabteilung setzt auf Antrag den Betrag der
+Kosten fest, die aufgrund einer Entscheidung über die Verteilung zu erstatten sind.
+Gegen die Kostenfestsetzung der Geschäftsstelle ist der Antrag auf Entscheidung
+durch die Einspruchsabteilung innerhalb einer in der Ausführungsordnung vorgeschriebenen Frist zulässig.
+(3) Jede unanfechtbare Entscheidung des Europäischen Patentamts über die Festsetzung der Kosten wird in jedem Vertragsstaat in Bezug auf die Vollstreckung wie ein
 rechtskräftiges Urteil eines Zivilgerichts des Staats behandelt, in dessen Hoheitsgebiet die Vollstreckung stattfindet. Eine Überprüfung dieser Entscheidung darf sich
 lediglich auf ihre Echtheit beziehen.
 Art. 105
@@ -1901,8 +1960,8 @@ wenn er den Beitritt innerhalb von drei Monaten nach dem Tag erklärt, an dem di
 Verletzungsklage erhoben worden ist. Das gleiche gilt für jeden Dritten, der nachweist, dass er nach einer Aufforderung des Patentinhabers, eine angebliche Patentverletzung zu unterlassen, gegen diesen Klage auf gerichtliche Feststellung erhoben
 hat, dass er das Patent nicht verletze.
 (2) Der Beitritt ist schriftlich zu erklären und zu begründen. Er ist erst wirksam,
-wenn die Einspruchsgebühr entrichtet worden ist. Im übrigen wird der Beitritt als
-Einspruch behandelt, soweit in der Ausführungsordnung31 nichts anderes bestimmt
+wenn die Einspruchsgebühr entrichtet worden ist. Im Übrigen wird der Beitritt als
+Einspruch behandelt, soweit in der Ausführungsordnung34 nichts anderes bestimmt
 ist.
 
 Sechster Teil
@@ -1913,11 +1972,9 @@ Beschwerdefähige Entscheidungen
 
 (1) Die Entscheidungen der Eingangsstelle, der Prüfungsabteilungen, der Einspruchsabteilungen und der Rechtsabteilung sind mit der Beschwerde anfechtbar.
 Die Beschwerde hat aufschiebende Wirkung.
-(2) Beschwerde gegen die Entscheidung der Einspruchsabteilung kann auch eingelegt werden, wenn für alle benannten Vertragsstaaten auf das europäische Patent
-verzichtet worden ist oder wenn das europäische Patent für alle diese Staaten erloschen ist.
 
-30
-31
+33
+34
 
 36
 
@@ -1928,6 +1985,8 @@ Europäisches Patentübereinkommen
 
 0.232.142.2
 
+(2) Beschwerde gegen die Entscheidung der Einspruchsabteilung kann auch eingelegt werden, wenn für alle benannten Vertragsstaaten auf das europäische Patent
+verzichtet worden ist oder wenn das europäische Patent für alle diese Staaten erloschen ist.
 (3) Eine Entscheidung, die ein Verfahren gegenüber einem Beteiligten nicht abschliesst, ist nur zusammen mit der Endentscheidung anfechtbar, sofern nicht in der
 Entscheidung die gesonderte Beschwerde zugelassen ist.
 (4) Die Verteilung der Kosten des Einspruchsverfahrens kann nicht einziger Gegenstand einer Beschwerde sein.
@@ -1959,15 +2018,11 @@ Art. 110
 
 Prüfung der Beschwerde
 
-(1) Ist die Beschwerde zulässig, so prüft die Beschwerdekammer, ob die Beschwerde
-begründet ist.
-(2) Bei der Prüfung der Beschwerde, die nach Massgabe der Ausführungsordnung32
+(1) Ist die Beschwerde zulässig, so prüft die Beschwerdekammer, ob die Beschwerde begründet ist.
+(2) Bei der Prüfung der Beschwerde, die nach Massgabe der Ausführungsordnung35
 durchzuführen ist, fordert die Beschwerdekammer die Beteiligten so oft wie erforderlich auf, innerhalb einer von ihr zu bestimmenden Frist eine Stellungnahme zu
 ihren Bescheiden oder zu den Schriftsätzen anderer Beteiligter einzureichen.
-(3) Unterlässt es der Anmelder, auf eine Aufforderung nach Absatz 2 rechtzeitig zu
-antworten, so gilt die europäische Patentanmeldung als zurückgenommen, es sei
-denn, dass die mit der Beschwerde angefochtene Entscheidung von der Rechtsabteilung erlassen worden ist.
-32
+35
 
 SR 0.232.142.21
 
@@ -1975,15 +2030,17 @@ SR 0.232.142.21
 
 0.232.142.2
 
-Art. 111
-
 Gewerblicher Rechtsschutz
+
+(3) Unterlässt es der Anmelder, auf eine Aufforderung nach Absatz 2 rechtzeitig zu
+antworten, so gilt die europäische Patentanmeldung als zurückgenommen, es sei
+denn, dass die mit der Beschwerde angefochtene Entscheidung von der Rechtsabteilung erlassen worden ist.
+Art. 111
 
 Entscheidung über die Beschwerde
 
-(1) Nach der Prüfung, ob die Beschwerde begründet ist, entscheidet die Beschwerdekammer über die Beschwerde. Die Beschwerdekammer wird entweder im Rahmen
-der Zuständigkeit des Organs tätig, das die angefochtene Entscheidung erlassen hat,
-oder verweist die Angelegenheit zur weiteren Entscheidung an dieses Organ zurück.
+(1) Nach der Prüfung, ob die Beschwerde begründet ist, entscheidet die Beschwerdekammer über die Beschwerde. Die Beschwerdekammer wird entweder im Rahmen der Zuständigkeit des Organs tätig, das die angefochtene Entscheidung erlassen
+hat, oder verweist die Angelegenheit zur weiteren Entscheidung an dieses Organ zurück.
 (2) Verweist die Beschwerdekammer die Angelegenheit zur weiteren Entscheidung
 an das Organ zurück, das die angefochtene Entscheidung erlassen hat, so ist dieses
 Organ durch die rechtliche Beurteilung der Beschwerdekammer, die der Entscheidung zugrunde gelegt ist, gebunden, soweit der Tatbestand derselbe ist. Ist die angefochtene Entscheidung von der Eingangsstelle erlassen worden, so ist die Prüfungsabteilung ebenfalls an die rechtliche Beurteilung der Beschwerdekammer gebunden.
@@ -1991,8 +2048,7 @@ Art. 112
 
 Entscheidung oder Stellungnahme der Grossen Beschwerdekammer
 
-(1) Zur Sicherung einer einheitlichen Rechtsanwendung oder wenn sich eine
-Rechtsfrage von grundsätzlicher Bedeutung stellt,
+(1) Zur Sicherung einer einheitlichen Rechtsanwendung oder wenn sich eine Rechtsfrage von grundsätzlicher Bedeutung stellt,
 a)
 
 befasst die Beschwerdekammer, bei der ein Verfahren anhängig ist, von
@@ -2005,8 +2061,15 @@ b)
 kann der Präsident des Europäischen Patentamts der Grossen Beschwerdekammer eine Rechtsfrage vorlegen, wenn zwei Beschwerdekammern über
 diese Frage voneinander abweichende Entscheidungen getroffen haben.
 
-(2) In den Fällen des Absatzes 1 Buchstabe a sind die am Beschwerdeverfahren Beteiligten am Verfahren vor der Grossen Beschwerdekammer beteiligt.
+(2) In den Fällen des Absatzes 1 Buchstabe a sind die am Beschwerdeverfahren
+Beteiligten am Verfahren vor der Grossen Beschwerdekammer beteiligt.
 (3) Die in Absatz 1 Buchstabe a vorgesehene Entscheidung der Grossen Beschwerdekammer ist für die Entscheidung der Beschwerdekammer über die anhängige Beschwerde bindend.
+
+38
+
+Europäisches Patentübereinkommen
+
+0.232.142.2
 
 Siebenter Teil
 Gemeinsame Vorschriften
@@ -2020,14 +2083,7 @@ Rechtliches Gehör
 werden, zu denen die Beteiligten sich äussern konnten.
 (2) Bei der Prüfung der europäischen Patentanmeldung oder des europäischen Patents und bei den Entscheidungen darüber hat sich das Europäische Patentamt an die
 vom Anmelder oder Patentinhaber vorgelegte oder gebilligte Fassung zu halten.
-
-38
-
-Europäisches Patentübereinkommen
-
 Art. 114
-
-0.232.142.2
 
 Ermittlung von Amts wegen
 
@@ -2044,7 +2100,8 @@ Einwendungen Dritter
 Einwendungen gegen die Patentierbarkeit der angemeldeten Erfindung erheben. Die
 Einwendungen sind schriftlich einzureichen und zu begründen. Der Dritte ist am
 Verfahren vor dem Europäischen Patentamt nicht beteiligt.
-(2) Die Einwendungen werden dem Anmelder oder Patentinhaber mitgeteilt, der dazu Stellung nehmen kann.
+(2) Die Einwendungen werden dem Anmelder oder Patentinhaber mitgeteilt, der
+dazu Stellung nehmen kann.
 Art. 116
 
 Mündliche Verhandlung
@@ -2052,12 +2109,19 @@ Mündliche Verhandlung
 (1) Eine mündliche Verhandlung findet entweder auf Antrag eines Beteiligten oder,
 sofern das Europäische Patentamt dies für sachdienlich erachtet, von Amts wegen
 statt. Das Europäische Patentamt kann jedoch einen Antrag auf erneute mündliche
-Verhandlung vor demselben Organ ablehnen, wenn die Parteien und der dem Verfahren zugrundeliegende Sachverhalt unverändert geblieben sind.
+Verhandlung vor demselben Organ ablehnen, wenn die Parteien und der dem Verfahren zugrunde liegende Sachverhalt unverändert geblieben sind.
 (2) Vor der Eingangsstelle findet eine mündliche Verhandlung auf Antrag des Anmelders nur statt, wenn die Eingangsstelle dies für sachdienlich erachtet oder beabsichtigt, die europäische Patentanmeldung zurückzuweisen.
 (3) Die mündliche Verhandlung vor der Eingangsstelle, den Prüfungsabteilungen
 und der Rechtsabteilung ist nicht öffentlich.
 (4) Die mündliche Verhandlung, einschliesslich der Verkündung der Entscheidung,
 ist vor den Beschwerdekammern und der Grossen Beschwerdekammer nach Veröffentlichung der europäischen Patentanmeldung sowie vor der Einspruchsabteilung
+
+39
+
+0.232.142.2
+
+Gewerblicher Rechtsschutz
+
 öffentlich, sofern das angerufene Organ nicht in Fällen anderweitig entscheidet, in
 denen insbesondere für eine am Verfahren beteiligte Partei die Öffentlichkeit des
 Verfahrens schwerwiegende und ungerechtfertigte Nachteile zur Folge haben könnte.
@@ -2078,12 +2142,6 @@ Einholung von Auskünften;
 c)
 
 Vorlegung von Urkunden;
-
-39
-
-0.232.142.2
-
-Gewerblicher Rechtsschutz
 
 d)
 
@@ -2123,8 +2181,15 @@ Wohnsitzstaat des Betroffenen hierum ersuchen.
 (6) Ersucht das Europäische Patentamt das zuständige Gericht um Vernehmung, so
 kann es das Gericht ersuchen, die Vernehmung unter Eid oder in gleichermassen
 verbindlicher Form vorzunehmen und es einem Mitglied des betreffenden Organs zu
-gestatten, der Vernehmung beizuwohnen und über das Gericht oder unmittelbar Fragen an die Beteiligten, Zeugen oder Sachverständigen zu richten.
+gestatten, der Vernehmung beizuwohnen und über das Gericht oder unmittelbar
+Fragen an die Beteiligten, Zeugen oder Sachverständigen zu richten.
+40
+
+Europäisches Patentübereinkommen
+
 Art. 118
+
+0.232.142.2
 
 Einheit der europäischen Patentanmeldung oder des europäischen
 Patents
@@ -2133,14 +2198,7 @@ Verschiedene Anmelder oder Inhaber eines europäischen Patents für verschiedene
 benannte Vertragsstaaten gelten im Verfahren vor dem Europäischen Patentamt als
 gemeinsame Anmelder oder gemeinsame Patentinhaber. Die Einheit der Anmeldung
 oder des Patents im Verfahren vor dem Europäischen Patentamt wird nicht beeinträchtigt; insbesondere ist die Fassung der Anmeldung oder des Patents für alle benannten Vertragsstaaten einheitlich, sofern in diesem Übereinkommen nichts anderes vorgeschrieben ist.
-
-40
-
-Europäisches Patentübereinkommen
-
 Art. 119
-
-0.232.142.2
 
 Zustellung
 
@@ -2148,17 +2206,18 @@ Das Europäische Patentamt stellt von Amts wegen alle Entscheidungen und Ladunge
 wird oder die nach anderen Vorschriften des Übereinkommens zuzustellen sind oder
 für die der Präsident des Europäischen Patentamts die Zustellung vorgeschrieben
 hat. Die Zustellungen können, soweit dies aussergewöhnliche Umstände erfordern,
-durch Vermittlung der Zentralbehörden für den gewerblichen Rechtsschutz der Vertragsstaaten bewirkt werden.
+durch Vermittlung der Zentralbehörden für den gewerblichen Rechtsschutz der
+Vertragsstaaten bewirkt werden.
 Art. 120
 
 Fristen
 
-In der Ausführungsordnung33 wird bestimmt:
+In der Ausführungsordnung36 wird bestimmt:
 a)
 
 die Art der Berechnung der Fristen sowie die Voraussetzungen, unter denen
 Fristen verlängert werden können, wenn das Europäische Patentamt oder die
-in Artikel 75 Absatz 1 Buchstabe b genannten Behörden zur Entgegennahme
+in Artikel 75 Absatz 1 Buchstabe b genannten Behörden zur Entgegennähme
 von Schriftstücken nicht geöffnet sind oder Postsendungen am Sitz des Europäischen Patentamts oder der genannten Behörden nicht zugestellt werden
 oder die Postzustellung allgemein unterbrochen oder im Anschluss an eine
 solche Unterbrechung gestört ist;
@@ -2178,7 +2237,17 @@ wird, falls sie bereits eingetreten ist, rückgängig gemacht, wenn der Anmelder
 Weiterbehandlung der Anmeldung beantragt.
 (2) Der Antrag ist innerhalb von zwei Monaten nach dem Tag, an dem die Entscheidung über die Zurückweisung der europäischen Patentanmeldung oder an dem die
 Mitteilung, dass die Anmeldung als zurückgenommen gilt, zugestellt worden ist,
-schriftlich einzureichen. Die versäumte Handlung ist innerhalb dieser Frist nachzuholen. Der Antrag gilt erst als gestellt, wenn die Weiterbehandlungsgebühr entrichtet
+schriftlich einzureichen. Die versäumte Handlung ist innerhalb dieser Frist nachzu36
+
+SR 0.232.142.21
+
+41
+
+0.232.142.2
+
+Gewerblicher Rechtsschutz
+
+holen. Der Antrag gilt erst als gestellt, wenn die Weiterbehandlungsgebühr entrichtet
 worden ist.
 (3) Über den Antrag entscheidet das Organ, das über die versäumte Handlung zu
 entscheiden hat.
@@ -2189,16 +2258,6 @@ Wiedereinsetzung in den vorigen Stand
 (1) Der Anmelder oder Patentinhaber, der trotz Beachtung aller nach den gegebenen
 Umständen gebotenen Sorgfalt verhindert worden ist, gegenüber dem Europäischen
 Patentamt eine Frist einzuhalten, wird auf Antrag wieder in den vorigen Stand eingesetzt, wenn die Verhinderung nach dem Übereinkommen zur unmittelbaren Folge
-33
-
-SR 0.232.142.21
-
-41
-
-0.232.142.2
-
-Gewerblicher Rechtsschutz
-
 hat, dass die europäische Patentanmeldung oder ein Antrag zurückgewiesen wird,
 die Anmeldung als zurückgenommen gilt, das europäische Patent widerrufen wird
 oder der Verlust eines sonstigen Rechts oder eines Rechtsmittels eintritt.
@@ -2210,8 +2269,8 @@ zulässig. Im Fall der Nichtzahlung einer Jahresgebühr wird die in Artikel 86 A
 glaubhaft zu machen sind. Er gilt erst als gestellt, wenn die Wiedereinsetzungsgebühr entrichtet worden ist.
 (4) Über den Antrag entscheidet das Organ, das über die versäumte Handlung zu
 entscheiden hat.
-(5) Dieser Artikel ist nicht anzuwenden auf die Fristen des Absatzes 2 sowie der Artikel 61 Absatz 3, 76 Absatz 3, 78 Absatz 2, 79 Absatz 2, 87 Absatz 1 und 94 Absatz
-2.
+(5) Dieser Artikel ist nicht anzuwenden auf die Fristen des Absatzes 2 sowie der
+Artikel 61 Absatz 3, 76 Absatz 3, 78 Absatz 2, 79 Absatz 2, 87 Absatz 1 und 94 Absatz 2.
 (6) Wer in einem benannten Vertragsstaat in gutem Glauben die Erfindung, die Gegenstand einer veröffentlichten europäischen Patentanmeldung oder eines europäischen Patents ist, in der Zeit zwischen dem Eintritt eines Rechtsverlusts nach Absatz
 1 und der Bekanntmachung des Hinweises auf die Wiedereinsetzung in den vorigen
 Stand in Benutzung genommen oder wirkliche und ernsthafte Veranstaltungen zur
@@ -2224,15 +2283,8 @@ Art. 123
 
 (1) Die Voraussetzungen, unter denen eine europäische Patentanmeldung oder ein
 europäisches Patent im Verfahren vor dem Europäischen Patentamt geändert werden
-kann, sind in der Ausführungsordnung34 geregelt. In jedem Fall ist dem Anmelder
-zumindest einmal Gelegenheit zu geben, von sich aus die Beschreibung, die Patentansprüche und die Zeichnungen zu ändern.
-(2) Eine europäische Patentanmeldung und ein europäisches Patent dürfen nicht in
-der Weise geändert werden, dass ihr Gegenstand über den Inhalt der Anmeldung in
-der ursprünglich eingereichten Fassung hinausgeht.
-(3) Im Einspruchsverfahren dürfen die Patentansprüche des europäischen Patents
-nicht in der Weise geändert werden, dass der Schutzbereich erweitert wird.
-
-34
+kann, sind in der Ausführungsordnung37 geregelt. In jedem Fall ist dem Anmelder
+37
 
 42
 
@@ -2240,9 +2292,15 @@ SR 0.232.142.21
 
 Europäisches Patentübereinkommen
 
-Art. 124
-
 0.232.142.2
+
+zumindest einmal Gelegenheit zu geben, von sich aus die Beschreibung, die Patentansprüche und die Zeichnungen zu ändern.
+(2) Eine europäische Patentanmeldung und ein europäisches Patent dürfen nicht in
+der Weise geändert werden, dass ihr Gegenstand über den Inhalt der Anmeldung in
+der ursprünglich eingereichten Fassung hinausgeht.
+(3) Im Einspruchsverfahren dürfen die Patentansprüche des europäischen Patents
+nicht in der Weise geändert werden, dass der Schutzbereich erweitert wird.
+Art. 124
 
 Angaben über nationale Patentanmeldungen
 
@@ -2255,7 +2313,7 @@ Art. 125
 
 Heranziehung allgemeiner Grundsätze
 
-Soweit dieses Übereinkommen Vorschriften über das Verfahren nicht enthält, berücksichtigt das Europäische Patentamt die in den Vertragsstaaten im allgemeinen
+Soweit dieses Übereinkommen Vorschriften über das Verfahren nicht enthält, berücksichtigt das Europäische Patentamt die in den Vertragsstaaten im Allgemeinen
 anerkannten Grundsätze des Verfahrensrechts.
 Art. 126
 
@@ -2265,11 +2323,18 @@ Beendigung von Zahlungsverpflichtungen
 (2) Ansprüche gegen die Organisation auf Rückerstattung von Gebühren oder von
 Geldbeträgen, die bei der Entrichtung einer Gebühr zuviel gezahlt worden sind,
 durch das Europäische Patentamt erlöschen nach vier Jahren nach Ablauf des Kalenderjahrs, in dem der Anspruch entstanden ist.
-(3) Die in den Absätzen 1 und 2 vorgesehene Frist wird im Fall des Absatzes 1
-durch eine Aufforderung zur Zahlung der Gebühr und im Fall des Absatzes 2 durch
-eine schriftliche Geltendmachung des Anspruchs unterbrochen. Diese Frist beginnt
-mit der Unterbrechung erneut zu laufen und endet spätestens sechs Jahre nach Ablauf des Jahrs, in dem sie ursprünglich zu laufen begonnen hat, es sei denn, dass der
+(3) Die in den Absätzen 1 und 2 vorgesehene Frist wird im Fall des Absatzes 1 durch
+eine Aufforderung zur Zahlung der Gebühr und im Fall des Absatzes 2 durch eine
+schriftliche Geltendmachung des Anspruchs unterbrochen. Diese Frist beginnt mit
+der Unterbrechung erneut zu laufen und endet spätestens sechs Jahre nach Ablauf
+des Jahrs, in dem sie ursprünglich zu laufen begonnen hat, es sei denn, dass der
 Anspruch gerichtlich geltend gemacht worden ist; in diesem Fall endet die Frist frühestens ein Jahr nach der Rechtskraft der Entscheidung.
+
+43
+
+0.232.142.2
+
+Gewerblicher Rechtsschutz
 
 Kapitel II
 Unterrichtung der Öffentlichkeit und Behörden
@@ -2280,14 +2345,7 @@ Europäisches Patentregister
 Das Europäische Patentamt führt ein Patentregister mit der Bezeichnung europäisches Patentregister, in dem alle Angaben vermerkt werden, deren Eintragung in
 diesem Übereinkommen vorgeschrieben ist. Vor der Veröffentlichung der europäischen Patentanmeldung erfolgt keine Eintragung in das Patentregister. Jedermann
 kann in das Patentregister Einsicht nehmen.
-
-43
-
-0.232.142.2
-
 Art. 128
-
-Gewerblicher Rechtsschutz
 
 Akteneinsicht
 
@@ -2297,8 +2355,10 @@ Patentanmeldung berufen hat, kann vor der Veröffentlichung dieser Anmeldung und
 ohne Zustimmung des Anmelders Akteneinsicht verlangen.
 (3) Nach der Veröffentlichung einer europäischen Teilanmeldung oder einer nach
 Artikel 61 Absatz 1 eingereichten neuen europäischen Patentanmeldung kann jedermann Einsicht in die Akten der früheren Anmeldung ungeachtet deren Veröffentlichung und ohne Zustimmung des Anmelders verlangen.
-(4) Nach der Veröffentlichung der europäischen Patentanmeldung wird vorbehaltlich der in der Ausführungsordnung35 vorgeschriebenen Beschränkungen auf Antrag
-Einsicht in die Akten der europäischen Patentanmeldung und des darauf erteilten europäischen Patents gewährt.
+(4) Nach der Veröffentlichung der europäischen Patentanmeldung wird vorbehaltlich
+der in der Ausführungsordnung38 vorgeschriebenen Beschränkungen auf Antrag
+Einsicht in die Akten der europäischen Patentanmeldung und des darauf erteilten
+europäischen Patents gewährt.
 (5) Das Europäische Patentamt kann folgende Angaben bereits vor der Veröffentlichung der europäischen Patentanmeldung Dritten gegenüber machen oder veröffentlichen:
 a)
 
@@ -2326,6 +2386,17 @@ Art. 129
 Regelmässig erscheinende Veröffentlichungen
 
 Das Europäische Patentamt gibt regelmässig folgende Veröffentlichungen heraus:
+
+38
+
+44
+
+SR 0.232.142.21
+
+Europäisches Patentübereinkommen
+
+0.232.142.2
+
 a)
 
 ein Europäisches Patentblatt, das die Eintragungen in das europäische Patentregister wiedergibt sowie sonstige Angaben enthält, deren Veröffentlichung in diesem Übereinkommen vorgeschrieben ist;
@@ -2341,17 +2412,7 @@ Gegenseitige Unterrichtung
 
 (1) Das Europäische Patentamt und vorbehaltlich der Anwendung der in Artikel 75
 Absatz 2 genannten Rechts- und Verwaltungsvorschriften die Zentralbehörden für
-den gewerblichen Rechtsschutz der Vertragsstaaten übermitteln einander auf Ersu35
-
-44
-
-SR 0.232.142.21
-
-Europäisches Patentübereinkommen
-
-0.232.142.2
-
-chen sachdienliche Angaben über die Einreichung europäischer oder nationaler Patentanmeldungen und über Verfahren, die diese Anmeldungen und die darauf erteilten Patente betreffen.
+den gewerblichen Rechtsschutz der Vertragsstaaten übermitteln einander auf Ersuchen sachdienliche Angaben über die Einreichung europäischer oder nationaler Patentanmeldungen und über Verfahren, die diese Anmeldungen und die darauf erteilten Patente betreffen.
 (2) Absatz 1 gilt nach Massgabe von Arbeitsabkommen auch für die Übermittlung
 von Angaben zwischen dem Europäischen Patentamt und
 a)
@@ -2383,7 +2444,13 @@ Akteneinsicht, so unterliegt diese nicht den Beschränkungen des Artikels 128.
 (2) Die Gerichte oder andere zuständige Behörden der Vertragsstaaten nehmen für
 das Europäische Patentamt auf dessen Ersuchen um Rechtshilfe Beweisaufnahmen
 oder andere gerichtliche Handlungen innerhalb ihrer Zuständigkeit vor.
+
+45
+
+0.232.142.2
 Art. 132
+
+Gewerblicher Rechtsschutz
 
 Austausch von Veröffentlichungen
 
@@ -2392,12 +2459,6 @@ Rechtsschutz der Vertragsstaaten übermitteln einander auf entsprechendes Ersuch
 kostenlos für ihre eigenen Zwecke ein oder mehrere Exemplare ihrer Veröffentlichungen.
 (2) Das Europäische Patentamt kann Vereinbarungen über den Austausch oder die
 Übermittlung von Veröffentlichungen treffen.
-
-45
-
-0.232.142.2
-
-Gewerblicher Rechtsschutz
 
 Kapitel III
 Vertretung
@@ -2410,7 +2471,7 @@ lassen.
 (2) Natürliche oder juristische Personen, die weder Wohnsitz noch Sitz in einem
 Vertragsstaat haben, müssen in jedem durch dieses Übereinkommen geschaffenen
 Verfahren durch einen zugelassenen Vertreter vertreten sein und Handlungen mit
-Ausnahme der Einreichung einer europäischen Patentanmeldung durch ihn vornehmen; in der Ausführungsordnung36 können weitere Ausnahmen zugelassen werden.
+Ausnahme der Einreichung einer europäischen Patentanmeldung durch ihn vornehmen; in der Ausführungsordnung39 können weitere Ausnahmen zugelassen werden.
 (3) Natürliche oder juristische Personen mit Wohnsitz oder Sitz in einem Vertragsstaat können in jedem durch dieses Übereinkommen geschaffenen Verfahren durch
 einen ihrer Angestellten handeln, der kein zugelassener Vertreter zu sein braucht,
 aber einer Vollmacht nach Massgabe der Ausführungsordnung bedarf. In der Ausführungsordnung kann vorgeschrieben werden, ob und unter welchen Voraussetzungen Angestellte einer juristischen Person für andere juristische Personen mit Sitz
@@ -2426,7 +2487,17 @@ Zugelassene Vertreter
 werden, die folgende Voraussetzungen erfüllt:
 a)
 
+39
+
+46
+
 sie muss die Staatsangehörigkeit eines Vertragsstaats besitzen;
+
+SR 0.232.142.21
+
+Europäisches Patentübereinkommen
+
+0.232.142.2
 
 b)
 
@@ -2440,30 +2511,23 @@ sie muss die europäische Eignungsprüfung bestanden haben.
 ergibt.
 (4) Die Personen, die in der Liste der zugelassenen Vertreter eingetragen sind, sind
 berechtigt, in den durch dieses Übereinkommen geschaffenen Verfahren aufzutreten.
-
-36
-
-46
-
-SR 0.232.142.21
-
-Europäisches Patentübereinkommen
-
-0.232.142.2
-
 (5) Jede Person, die in der Liste der zugelassenen Vertreter eingetragen ist, ist berechtigt, zur Ausübung ihrer Tätigkeit als zugelassener Vertreter einen Geschäftssitz
-in jedem Vertragsstaat zu begründen, in dem die Verfahren durchgeführt werden,
-die durch dieses Übereinkommen unter Berücksichtigung des dem Übereinkommen
-beigefügten Zentralisierungsprotokolls37 geschaffen worden sind. Die Behörden dieses Staats können diese Berechtigung nur im Einzelfall in Anwendung der zum
+in jedem Vertragsstaat zu begründen, in dem die Verfahren durchgeführt werden, die
+durch dieses Übereinkommen unter Berücksichtigung des dem Übereinkommen
+beigefügten Zentralisierungsprotokolls40 geschaffen worden sind. Die Behörden dieses Staats können diese Berechtigung nur im Einzelfall in Anwendung der zum
 Schutz der öffentlichen Sicherheit und Ordnung erlassenen Rechtsvorschriften entziehen. Vor einer solchen Massnahme ist der Präsident des Europäischen Patentamts
 zu hören.
 (6) Der Präsident des Europäischen Patentamts kann in besonders gelagerten Fällen
 von der Voraussetzung nach Absatz 2 Buchstabe a Befreiung erteilen.
 (7) Die Vertretung in den durch dieses Übereinkommen geschaffenen Verfahren
-kann wie von einem zugelassenen Vertreter auch von jedem Rechtsanwalt, der in einem Vertragsstaat zugelassen ist und seinen Geschäftssitz in diesem Staat hat, in
+kann wie von einem zugelassenen Vertreter auch von jedem Rechtsanwalt, der in
+einem Vertragsstaat zugelassen ist und seinen Geschäftssitz in diesem Staat hat, in
 dem Umfang wahrgenommen werden, in dem er in diesem Staat die Vertretung auf
 dem Gebiet des Patentwesens ausüben kann. Absatz 5 ist entsprechend anzuwenden.
 (8) Der Verwaltungsrat kann folgende Vorschriften erlassen:
+
+40
+
 a)
 
 über die Vorbildung und Ausbildung, die eine Person besitzen muss, um zu
@@ -2478,6 +2542,14 @@ c)
 
 über die Disziplinargewalt, die dieses Institut oder das Europäische Patentamt über diese Personen besitzt.
 
+Dieses Prot. findet sich in SR 0.232.142.24.
+
+47
+
+0.232.142.2
+
+Gewerblicher Rechtsschutz
+
 Achter Teil
 Auswirkungen auf das nationale Recht
 Kapitel I
@@ -2489,9 +2561,6 @@ Umwandlungsantrag
 (1) Die Zentralbehörde für den gewerblichen Rechtsschutz eines benannten Vertragsstaats leitet das Verfahren zur Erteilung eines nationalen Patents nur auf Antrag
 des Anmelders oder Inhabers eines europäischen Patents in den folgenden Fällen
 ein:
-
-37
-
 a)
 
 wenn die europäische Patentanmeldung nach Artikel 77 Absatz 5 oder Artikel 162 Absatz 4 als zurückgenommen gilt;
@@ -2500,17 +2569,9 @@ b)
 
 in den sonstigen vom nationalen Recht vorgesehenen Fällen, in denen nach
 diesem Übereinkommen die europäische Patentanmeldung zurückgewiesen
-
-Dieses Protokoll findet sich in SR 0.232.142.24
-
-47
-
-0.232.142.2
-
-Gewerblicher Rechtsschutz
-
 oder zurückgenommen worden ist oder als zurückgenommen gilt oder das
 europäische Patent widerrufen worden ist.
+
 (2) Der Umwandlungsantrag muss innerhalb von drei Monaten nach dem Tag eingereicht werden, an dem die europäische Patentanmeldung zurückgenommen worden ist oder die Mitteilung, dass die Anmeldung als zurückgenommen gilt, oder die
 Entscheidung über die Zurückweisung der Anmeldung oder über den Widerruf des
 europäischen Patents zugestellt worden ist. Die in Artikel 66 vorgeschriebene Wirkung erlischt, wenn der Antrag nicht rechtzeitig eingereicht worden ist.
@@ -2526,12 +2587,19 @@ wenn die Umwandlungsgebühr entrichtet worden ist. Das Europäische Patentamt
 Rechtsschutz der im Antrag bezeichneten Vertragsstaaten und fügt eine Kopie der
 Akten der europäischen Patentanmeldung oder des europäischen Patents bei.
 (2) Ist dem Anmelder die Mitteilung zugestellt worden, dass die europäische Patentanmeldung nach Artikel 77 Absatz 5 als zurückgenommen gilt, so ist der Umwandlungsantrag bei der Zentralbehörde für den gewerblichen Rechtsschutz zu stellen,
-bei der die Anmeldung eingereicht worden ist. Diese Behörde leitet vorbehaltlich
-der Vorschriften über die nationale Sicherheit den Antrag mit einer Kopie der europäischen Patentanmeldung unmittelbar an die Zentralbehörden für den gewerblichen
+bei der die Anmeldung eingereicht worden ist. Diese Behörde leitet vorbehaltlich der
+Vorschriften über die nationale Sicherheit den Antrag mit einer Kopie der europäischen Patentanmeldung unmittelbar an die Zentralbehörden für den gewerblichen
 Rechtsschutz der vom Anmelder in dem Antrag bezeichneten Vertragsstaaten weiter.
 Die in Artikel 66 vorgeschriebene Wirkung erlischt, wenn der Antrag nicht innerhalb von zwanzig Monaten nach dem Anmeldetag oder, wenn eine Priorität in
 Anspruch genommen worden ist, nach dem Prioritätstag weitergeleitet wird.
+
+48
+
+Europäisches Patentübereinkommen
+
 Art. 137
+
+0.232.142.2
 
 Formvorschriften für die Umwandlung
 
@@ -2541,9 +2609,6 @@ die von denen abweichen, die im Übereinkommen vorgesehen sind oder über sie
 hinausgehen.
 (2) Die Zentralbehörde für den gewerblichen Rechtsschutz, der die europäische Patentanmeldung übermittelt worden ist, kann verlangen, dass der Anmelder innerhalb
 einer Frist, die nicht weniger als zwei Monate betragen darf,
-
-48
-
 a)
 
 die nationale Anmeldegebühr entrichtet und
@@ -2553,17 +2618,15 @@ b)
 eine Übersetzung der europäischen Patentanmeldung in einer der Amtssprachen des betreffenden Staats einreicht, und zwar in der ursprünglichen Fassung der Anmeldung und gegebenenfalls in der im Verfahren vor dem Europäischen Patentamt geänderten Fassung, die der Anmelder dem nationalen
 Verfahren zugrunde zu legen wünscht.
 
-Europäisches Patentübereinkommen
-
-0.232.142.2
-
 Kapitel II
 Nichtigkeit und ältere Rechte
 Art. 138
 
 Nichtigkeitsgründe
 
-(1) Vorbehaltlich Artikel 139 kann aufgrund des Rechts eines Vertragsstaats das europäische Patent mit Wirkung für das Hoheitsgebiet dieses Staats nur für nichtig erklärt werden, wenn
+(1) Vorbehaltlich Artikel 139 kann aufgrund des Rechts eines Vertragsstaats das
+europäische Patent mit Wirkung für das Hoheitsgebiet dieses Staats nur für nichtig
+erklärt werden, wenn
 a)
 
 der Gegenstand des europäischen Patents nach den Artikeln 52 bis 57 nicht
@@ -2591,10 +2654,15 @@ der Inhaber des europäischen Patents nicht nach Artikel 60 Absatz 1 berechtigt 
 (2) Betreffen die Nichtigkeitsgründe nur einen Teil des europäischen Patents, so
 wird die Nichtigkeit durch entsprechende Beschränkung dieses Patents erklärt.
 Wenn es das nationale Recht zulässt, kann die Beschränkung in Form einer Änderung der Patentansprüche, der Beschreibung oder der Zeichnung erfolgen.
+
+49
+
+0.232.142.2
 Art. 139
 
-Ältere Rechte und Rechte mit gleichem Anmelde- oder
-Prioritätstag
+Gewerblicher Rechtsschutz
+
+Ältere Rechte und Rechte mit gleichem Anmelde- oder Prioritätstag
 
 (1) In jedem benannten Vertragsstaat haben eine europäische Patentanmeldung und
 ein europäisches Patent gegenüber einer nationalen Patentanmeldung und einem nationalen Patent die gleiche Wirkung als älteres Recht wie eine nationale Patentanmeldung und ein nationales Patent.
@@ -2602,13 +2670,9 @@ ein europäisches Patent gegenüber einer nationalen Patentanmeldung und einem n
 haben gegenüber einem europäischen Patent, soweit dieser Vertragsstaat benannt ist,
 die gleiche Wirkung als älteres Recht wie gegenüber einem nationalen Patent.
 (3) Jeder Vertragsstaat kann vorschreiben, ob und unter welchen Voraussetzungen
-eine Erfindung, die sowohl in einer europäischen Patentanmeldung oder einem europäischen Patent als auch in einer nationalen Patentanmeldung oder einem nationalen Patent mit gleichem Anmeldetag oder, wenn eine Priorität in Anspruch genommen worden ist, mit gleichem Prioritätstag offenbart ist, gleichzeitig durch europäische und nationale Anmeldungen oder Patente geschützt werden kann.
-
-49
-
-0.232.142.2
-
-Gewerblicher Rechtsschutz
+eine Erfindung, die sowohl in einer europäischen Patentanmeldung oder einem
+europäischen Patent als auch in einer nationalen Patentanmeldung oder einem nationalen Patent mit gleichem Anmeldetag oder, wenn eine Priorität in Anspruch genommen worden ist, mit gleichem Prioritätstag offenbart ist, gleichzeitig durch
+europäische und nationale Anmeldungen oder Patente geschützt werden kann.
 
 Kapitel III
 Sonstige Auswirkungen
@@ -2617,7 +2681,8 @@ Art. 140
 Nationale Gebrauchsmuster und Gebrauchszertifikate
 
 Die Artikel 66, 124, 135 bis 137 und 139 sind in den Vertragsstaaten, deren Recht
-Gebrauchsmuster oder Gebrauchszertifikate vorsieht, auf diese Schutzrechte und deren Anmeldungen entsprechend anzuwenden.
+Gebrauchsmuster oder Gebrauchszertifikate vorsieht, auf diese Schutzrechte und
+deren Anmeldungen entsprechend anzuwenden.
 Art. 141
 
 Jahresgebühren für das europäische Patent
@@ -2634,7 +2699,15 @@ Art. 142
 
 Einheitliche Patente
 
-(1) Eine Gruppe von Vertragsstaaten, die in einem besonderen Übereinkommen bestimmt hat, dass die für diese Staaten erteilten europäischen Patente für die Gesamtheit ihrer Hoheitsgebiete einheitlich sind, kann vorsehen, dass europäische Patente nur für alle diese Staaten gemeinsam erteilt werden können.
+(1) Eine Gruppe von Vertragsstaaten, die in einem besonderen Übereinkommen
+bestimmt hat, dass die für diese Staaten erteilten europäischen Patente für die Gesamtheit ihrer Hoheitsgebiete einheitlich sind, kann vorsehen, dass europäische Patente nur für alle diese Staaten gemeinsam erteilt werden können.
+
+50
+
+Europäisches Patentübereinkommen
+
+0.232.142.2
+
 (2) Hat eine Gruppe von Vertragsstaaten von der Ermächtigung in Absatz 1 Gebrauch gemacht, so sind die Vorschriften dieses Teils anzuwenden.
 Art. 143
 
@@ -2652,14 +2725,7 @@ Vertretung vor den besonderen Organen
 
 Die Gruppe von Vertragsstaaten kann die Vertretung vor den in Artikel 143 Absatz
 2 genannten Organen besonders regeln.
-
-50
-
-Europäisches Patentübereinkommen
-
 Art. 145
-
-0.232.142.2
 
 Engerer Ausschuss des Verwaltungsrats
 
@@ -2688,7 +2754,13 @@ Patents erhobenen Gebühren
 Hat die Gruppe von Vertragsstaaten für das europäische Patent einheitliche Jahresgebühren festgesetzt, so bezieht sich der Anteil nach Artikel 39 Absatz 1 auf diese
 einheitlichen Gebühren; der Mindestbetrag nach Artikel 39 Absatz 1 bezieht sich auf
 das einheitliche Patent. Artikel 39 Absätze 3 und 4 ist entsprechend anzuwenden.
+
+51
+
+0.232.142.2
 Art. 148
+
+Gewerblicher Rechtsschutz
 
 Die europäische Patentanmeldung als Gegenstand des Vermögens
 
@@ -2704,13 +2776,9 @@ Gemeinsame Benennung
 (1) Die Gruppe von Vertragsstaaten kann vorschreiben, dass ihre Benennung nur
 gemeinsam erfolgen kann und dass die Benennung eines oder mehrerer der Vertragsstaaten der Gruppe als Benennung aller dieser Vertragsstaaten gilt.
 (2) Ist das Europäische Patentamt nach Artikel 153 Absatz 1 Bestimmungsamt, so ist
-Absatz 1 anzuwenden, wenn der Anmelder in der internationalen Anmeldung mitgeteilt hat, dass er für einen oder mehrere der benannten Staaten der Gruppe ein eu51
-
-0.232.142.2
-
-Gewerblicher Rechtsschutz
-
-ropäisches Patent begehrt. Das gleiche gilt, wenn der Anmelder in der internationalen Anmeldung einen dieser Gruppe angehörenden Vertragsstaat benannt hat, dessen Recht vorschreibt, dass eine Bestimmung dieses Staats die Wirkung einer Anmeldung für ein europäisches Patent hat.
+Absatz 1 anzuwenden, wenn der Anmelder in der internationalen Anmeldung mitgeteilt hat, dass er für einen oder mehrere der benannten Staaten der Gruppe ein europäisches Patent begehrt. Das gleiche gilt, wenn der Anmelder in der internationalen
+Anmeldung einen dieser Gruppe angehörenden Vertragsstaat benannt hat, dessen
+Recht vorschreibt, dass eine Bestimmung dieses Staats die Wirkung einer Anmeldung für ein europäisches Patent hat.
 
 Zehnter Teil
 Internationale Anmeldung nach dem Vertrag über die
@@ -2723,10 +2791,18 @@ auf dem Gebiet des Patentwesens
 (1) Der Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens vom 19. Juni 1970, im folgenden Zusammenarbeitsvertrag genannt, ist
 nach Massgabe dieses Teils anzuwenden.
 (2) Internationale Anmeldungen nach dem Zusammenarbeitsvertrag können Gegenstand von Verfahren vor dem Europäischen Patentamt sein. In diesen Verfahren
-sind der Zusammenarbeitsvertrag und ergänzend dieses Übereinkommen anzuwenden. Stehen die Vorschriften dieses Übereinkommens denen des Zusammenarbeitsvertrags entgegen, so sind die Vorschriften des Zusammenarbeitsvertrags massgebend. Insbesondere läuft die in Artikel 94 Absatz 2 dieses Übereinkommens genannte Frist zur Stellung des Prüfungsantrags für eine internationale Anmeldung
+sind der Zusammenarbeitsvertrag und ergänzend dieses Übereinkommen anzuwenden. Stehen die Vorschriften dieses Übereinkommens denen des Zusammenarbeitsvertrags entgegen, so sind die Vorschriften des Zusammenarbeitsvertrags massgebend. Insbesondere läuft die in Artikel 94 Absatz 2 dieses Übereinkommens
+genannte Frist zur Stellung des Prüfungsantrags für eine internationale Anmeldung
 nicht vor der in Artikel 22 oder 39 des Zusammenarbeitsvertrags genannten Frist ab.
 (3) Eine internationale Anmeldung, für die das Europäische Patentamt als Bestimmungsamt oder ausgewähltes Amt tätig wird, gilt als europäische Patentanmeldung.
-(4) Soweit in diesem Übereinkommen auf den Zusammenarbeitsvertrag Bezug genommen ist, erstreckt sich die Bezugnahme auch auf dessen Ausführungsordnung38.
+
+52
+
+Europäisches Patentübereinkommen
+
+0.232.142.2
+
+(4) Soweit in diesem Übereinkommen auf den Zusammenarbeitsvertrag Bezug genommen ist, erstreckt sich die Bezugnahme auch auf dessen Ausführungsordnung41.
 Art. 151
 
 Das Europäische Patentamt als Anmeldeamt
@@ -2741,17 +2817,6 @@ jedoch Vertragsstaat des Zusammenarbeitsvertrags ist und der mit der Organisatio
 eine Vereinbarung geschlossen hat, nach der das Europäische Patentamt nach Massgabe des Zusammenarbeitsvertrags anstelle des nationalen Amts dieses Staats als
 Anmeldeamt tätig wird; das gleiche gilt, wenn der Anmelder in diesem Staat seinen
 Wohnsitz oder Sitz hat.
-
-38
-
-52
-
-SR 0.232.141.11
-
-Europäisches Patentübereinkommen
-
-0.232.142.2
-
 (3) Vorbehaltlich der vorherigen Zustimmung des Verwaltungsrats wird das Europäische Patentamt aufgrund einer zwischen der Organisation und dem Internationalen
 Büro der Weltorganisation für geistiges Eigentum geschlossenen Vereinbarung auch
 für andere Anmelder als Anmeldeamt tätig.
@@ -2762,7 +2827,7 @@ Einreichung und Weiterleitung der internationalen Anmeldung
 (1) Wählt der Anmelder das Europäische Patentamt als Anmeldeamt für seine internationale Anmeldung, so hat er diese unmittelbar beim Europäischen Patentamt einzureichen. Artikel 75 Absatz 2 ist jedoch entsprechend anzuwenden.
 (2) Die Vertragsstaaten ergreifen im Fall der Einreichung einer internationalen Anmeldung beim Europäischen Patentamt durch Vermittlung der zuständigen Zentralbehörde für den gewerblichen Rechtsschutz alle geeigneten Massnahmen, um sicherzustellen, dass die Anmeldungen so rechtzeitig an das Europäische Patentamt
 weitergeleitet werden, dass dieses den Übermittlungspflichten nach dem Zusammenarbeitsvertrag rechtzeitig genügen kann.
-(3) Für die internationale Anmeldung ist die Übermittlungsgebühr zu zahlen, die innerhalb eines Monats nach Eingang der Anmeldung zu entrichten ist.39
+(3) Für die internationale Anmeldung ist die Übermittlungsgebühr zu zahlen, die innerhalb eines Monats nach Eingang der Anmeldung zu entrichten ist.42
 Art. 153
 
 Das Europäische Patentamt als Bestimmungsamt
@@ -2770,6 +2835,19 @@ Das Europäische Patentamt als Bestimmungsamt
 (1) Das Europäische Patentamt ist Bestimmungsamt im Sinn des Artikels 2 Ziffer
 xiii des Zusammenarbeitsvertrags für die in der internationalen Anmeldung benannten Vertragsstaaten dieses Übereinkommens, für die der Zusammenarbeitsvertrag in
 Kraft getreten ist, wenn der Anmelder in der internationalen Anmeldung dem Anmeldeamt mitgeteilt hat, dass er für diese Staaten ein europäisches Patent begehrt.
+41
+42
+
+SR 0.232.141.11
+Fassung gemäss Art. 1 des Beschlusses vom 21. Dez. 1978, in Kraft seit 1. März 1979
+(AS 1979 621).
+
+53
+
+0.232.142.2
+
+Gewerblicher Rechtsschutz
+
 Das gleiche gilt, wenn der Anmelder in der internationalen Anmeldung einen Vertragsstaat benannt hat, dessen Recht vorschreibt, dass eine Bestimmung dieses Staats
 die Wirkung einer Anmeldung für ein europäisches Patent hat.
 (2) Für Entscheidungen, die das Europäische Patentamt als Bestimmungsamt nach
@@ -2780,23 +2858,13 @@ Art. 154
 Das Europäische Patentamt als Internationale Recherchenbehörde
 
 (1) Vorbehaltlich einer zwischen der Organisation und dem Internationalen Büro der
-Weltorganisation für geistiges Eigentum geschlossenen Vereinbarung wird das Europäische Patentamt für Anmelder, die Staatsangehörige eines Vertragsstaats sind,
+Weltorganisation für geistiges Eigentum geschlossenen Vereinbarung wird das
+Europäische Patentamt für Anmelder, die Staatsangehörige eines Vertragsstaats sind,
 für den der Zusammenarbeitsvertrag in Kraft getreten ist, als Internationale Recherchenbehörde im Sinn des Kapitels I des Zusammenarbeitsvertrags tätig; das gleiche
 gilt, wenn der Anmelder in diesem Staat seinen Wohnsitz oder Sitz hat.
-(2) Vorbehaltlich der vorherigen Zustimmung des Verwaltungsrats wird das Europäische Patentamt aufgrund einer zwischen der Organisation und dem Interna-
-
-39
-
-Fassung gemäss Art. 1 des Beschlusses vom 21. Dez. 1978, in Kraft seit 1. März 1979
-(AS 1979 621).
-
-53
-
-0.232.142.2
-
-Gewerblicher Rechtsschutz
-
-tionalen Büro der Weltorganisation für geistiges Eigentum geschlossenen Vereinbarung auch für andere Anmelder als Internationale Recherchenbehörde tätig.
+(2) Vorbehaltlich der vorherigen Zustimmung des Verwaltungsrats wird das Europäische Patentamt aufgrund einer zwischen der Organisation und dem Internationalen
+Büro der Weltorganisation für geistiges Eigentum geschlossenen Vereinbarung auch
+für andere Anmelder als Internationale Recherchenbehörde tätig.
 (3) Für Entscheidungen über einen Widerspruch des Anmelders gegen eine vom Europäischen Patentamt nach Artikel 17 Absatz 3 Buchstabe a des Zusammenarbeitsvertrags für die internationale Recherche festgesetzte zusätzliche Gebühr sind die
 Beschwerdekammern zuständig.
 Art. 155
@@ -2805,13 +2873,24 @@ Das Europäische Patentamt als mit der internationalen vorläufigen
 Prüfung beauftragte Behörde
 
 (1) Vorbehaltlich einer zwischen der Organisation und dem Internationalen Büro der
-Weltorganisation für geistiges Eigentum geschlossenen Vereinbarung wird das Europäische Patentamt für Anmelder, die Staatsangehörige eines Vertragsstaats sind,
+Weltorganisation für geistiges Eigentum geschlossenen Vereinbarung wird das
+Europäische Patentamt für Anmelder, die Staatsangehörige eines Vertragsstaats sind,
 für den Kapitel II des Zusammenarbeitsvertrags verbindlich ist, als mit der internationalen vorläufigen Prüfung beauftragte Behörde im Sinn des Kapitels II des Zusammenarbeitsvertrags tätig; das gleiche gilt, wenn der Anmelder in diesem Staat
 seinen Wohnsitz oder Sitz hat.
-(2) Vorbehaltlich der vorherigen Zustimmung des Verwaltungsrats wird das Europäische Patentamt aufgrund einer zwischen der Organisation und dem Internationalen Büro der Weltorganisation für geistiges Eigentum geschlossenen Vereinbarung auch für andere Anmelder als mit der internationalen vorläufigen Prüfung beauftragte Behörde tätig.
+(2) Vorbehaltlich der vorherigen Zustimmung des Verwaltungsrats wird das Europäische Patentamt aufgrund einer zwischen der Organisation und dem Internationalen
+Büro der Weltorganisation für geistiges Eigentum geschlossenen Vereinbarung auch
+für andere Anmelder als mit der internationalen vorläufigen Prüfung beauftragte
+Behörde tätig.
 (3) Für Entscheidungen über einen Widerspruch des Anmelders gegen eine vom Europäischen Patentamt nach Artikel 34 Absatz 3 Buchstabe a des Zusammenarbeitsvertrags für die internationale vorläufige Prüfung festgesetzte zusätzliche Gebühr
 sind die Beschwerdekammern zuständig.
+
+54
+
+Europäisches Patentübereinkommen
+
 Art. 156
+
+0.232.142.2
 
 Das Europäische Patentamt als ausgewähltes Amt
 
@@ -2830,12 +2909,6 @@ Art. 157
 Internationaler Recherchenbericht
 
 (1) Unbeschadet der nachstehenden Absätze treten der internationale Recherchenbericht nach Artikel 18 des Zusammenarbeitsvertrags oder eine Erklärung nach Artikel 17 Absatz 2 Buchstabe a des Vertrags und deren Veröffentlichung nach Artikel
-54
-
-Europäisches Patentübereinkommen
-
-0.232.142.2
-
 21 des Vertrags an die Stelle des europäischen Recherchenberichts und des Hinweises auf dessen Veröffentlichung im Europäischen Patentblatt.
 (2) Vorbehaltlich der Beschlüsse des Verwaltungsrats nach Absatz 3
 a)
@@ -2866,8 +2939,16 @@ Veröffentlichung der internationalen Anmeldung und ihre
 Übermittlung an das Europäische Patentamt
 
 (1) Die Veröffentlichung einer internationalen Anmeldung nach Artikel 21 des Zusammenarbeitsvertrags, für die das Europäische Patentamt Bestimmungsamt ist, tritt
-vorbehaltlich Absatz 3 an die Stelle der Veröffentlichung der europäischen Patentanmeldung und wird im Europäischen Patentblatt bekanntgemacht. Eine solche Anmeldung gilt jedoch nicht als Stand der Technik nach Artikel 54 Absatz 3, wenn die
-in Absatz 2 genannten Voraussetzungen nicht erfüllt sind.
+vorbehaltlich Absatz 3 an die Stelle der Veröffentlichung der europäischen Patentanmeldung und wird im Europäischen Patentblatt bekannt gemacht. Eine solche
+Anmeldung gilt jedoch nicht als Stand der Technik nach Artikel 54 Absatz 3, wenn
+die in Absatz 2 genannten Voraussetzungen nicht erfüllt sind.
+
+55
+
+0.232.142.2
+
+Gewerblicher Rechtsschutz
+
 (2) Die internationale Anmeldung ist dem Europäischen Patentamt in einer seiner
 Amtssprachen zuzuleiten. Der Anmelder hat die nationale Gebühr nach Artikel 22
 Absatz 1 oder Artikel 39 Absatz 1 des Zusammenarbeitsvertrags an das Europäische
@@ -2883,15 +2964,7 @@ Art. 159
 Verwaltungsrat während einer Übergangszeit
 
 (1) Die in Artikel 169 Absatz 1 genannten Staaten bestellen ihre Vertreter im Verwaltungsrat; auf Einladung der Regierung der Bundesrepublik Deutschland tritt der
-Verwaltungsrat nicht später als zwei Monate nach Inkrafttreten des Übereinkom-
-
-55
-
-0.232.142.2
-
-Gewerblicher Rechtsschutz
-
-mens zusammen, um insbesondere den Präsidenten des Europäischen Patentamts zu
+Verwaltungsrat nicht später als zwei Monate nach Inkrafttreten des Übereinkommens zusammen, um insbesondere den Präsidenten des Europäischen Patentamts zu
 ernennen.
 (2) Die Amtszeit des ersten nach Inkrafttreten des Übereinkommens ernannten Präsidenten des Verwaltungsrats beträgt vier Jahre.
 (3) Die Amtszeit eines gewählten Mitglieds des ersten nach Inkrafttreten des Übereinkommens gebildeten Präsidiums des Verwaltungsrats beträgt fünf Jahre und die
@@ -2910,8 +2983,15 @@ Mitgliedern der Grossen Beschwerdekammer oder der Beschwerdekammern auch
 technisch vorgebildete oder rechtskundige Mitglieder nationaler Gerichte und Behörden der Vertragsstaaten ernennen, die ihre Tätigkeit in den nationalen Gerichten
 oder Behörden weiterhin ausüben können. Sie können für einen Zeitraum ernannt
 werden, der weniger als fünf Jahre beträgt, jedoch mindestens ein Jahr betragen
-muss; sie können wiederernannt werden.
+muss; sie können wieder ernannt werden.
+
+56
+
+Europäisches Patentübereinkommen
+
 Art. 161
+
+0.232.142.2
 
 Erstes Haushaltsjahr
 
@@ -2930,13 +3010,6 @@ Patentamts
 
 (1) Europäische Patentanmeldungen können von dem Tag an beim Europäischen
 Patentamt eingereicht werden, den der Verwaltungsrat auf Vorschlag des Präsidenten des Europäischen Patentamts bestimmt.
-
-56
-
-Europäisches Patentübereinkommen
-
-0.232.142.2
-
 (2) Der Verwaltungsrat kann auf Vorschlag des Präsidenten des Europäischen Patentamts die Behandlung europäischer Patentanmeldungen von dem in Absatz 1 genannten Zeitpunkt an beschränken. Die Beschränkung kann sich auf bestimmte Gebiete der Technik beziehen. Jedoch sind die Anmeldungen in jedem Fall daraufhin
 zu prüfen, ob sie einen Anmeldetag haben.
 (3) Ist ein Beschluss nach Absatz 2 ergangen, so kann der Verwaltungsrat die Behandlung europäischer Patentanmeldungen nicht mehr weiter beschränken.
@@ -2960,9 +3033,15 @@ sie muss ihren Geschäftssitz oder Arbeitsplatz im Hoheitsgebiet eines Vertragss
 
 c)
 
-sie muss befugt sein, natürliche oder juristische Personen auf dem Gebiet
-des Patentwesens vor der Zentralbehörde für den gewerblichen Rechtsschutz
-des Vertragsstaats zu vertreten, in dem sie ihren Geschäftssitz oder Arbeitsplatz hat.
+sie muss befugt sein, natürliche oder juristische Personen auf dem Gebiet des
+Patentwesens vor der Zentralbehörde für den gewerblichen Rechtsschutz des
+Vertragsstaats zu vertreten, in dem sie ihren Geschäftssitz oder Arbeitsplatz
+hat.
+57
+
+0.232.142.2
+
+Gewerblicher Rechtsschutz
 
 (2) Die Eintragung erfolgt auf Antrag, dem eine Bescheinigung der Zentralbehörde
 für den gewerblichen Rechtsschutz beizufügen ist, aus der sich die Erfüllung der in
@@ -2984,12 +3063,6 @@ b)
 
 in besonders gelagerten Fällen vom Erfordernis nach Absatz 1 Buchstabe a.
 
-57
-
-0.232.142.2
-
-Gewerblicher Rechtsschutz
-
 (5) Der Präsident des Europäischen Patentamts hat von dem Erfordernis des Absatzes 1 Buchstabe a Befreiung zu erteilen, wenn der Antragsteller am 5. Oktober 1973
 die Voraussetzungen des Absatzes 1 Buchstaben b und c erfüllt hat.
 (6) Personen, die ihren Geschäftssitz oder Arbeitsplatz in einem Staat haben, der
@@ -2998,7 +3071,9 @@ Absatz 1 oder nach Ablauf der Übergangszeit beitritt, können während eines Ze
 des genannten Staats an, unter den Voraussetzungen der Absätze 1 bis 5 in die Liste
 der zugelassenen Vertreter eingetragen werden.
 (7) Nach Ablauf der Übergangszeit bleiben unbeschadet der in Anwendung von Artikel 134 Absatz 8 Buchstabe c getroffenen Disziplinarmassnahmen Personen, die
-während der Übergangszeit in die Liste der zugelassenen Vertreter eingetragen worden sind, in der Liste eingetragen oder werden auf Antrag in die Liste wieder eingetragen, sofern sie die Voraussetzungen des Absatzes 1 Buchstabe b erfüllen.
+während der Übergangszeit in die Liste der zugelassenen Vertreter eingetragen
+worden sind, in der Liste eingetragen oder werden auf Antrag in die Liste wieder
+eingetragen, sofern sie die Voraussetzungen des Absatzes 1 Buchstabe b erfüllen.
 
 Zwölfter Teil
 Schlussbestimmungen
@@ -3006,9 +3081,21 @@ Art. 164
 
 Ausführungsordnung und Protokolle
 
-(1) Die Ausführungsordnung40, das Anerkennungsprotokoll41, das Protokoll über
-Vorrechte und Immunitäten42, das Zentralisierungsprotokoll43 sowie das Protokoll
-über die Auslegung des Artikels 6944 sind Bestandteile des Übereinkommens.
+(1) Die Ausführungsordnung43, das Anerkennungsprotokoll44, das Protokoll über
+Vorrechte und Immunitäten45, das Zentralisierungsprotokoll46 sowie das Protokoll
+über die Auslegung des Artikels 6947 sind Bestandteile des Übereinkommens.
+43
+44
+
+58
+
+SR 0.232.142.21
+SR 0.232.142.22
+
+Europäisches Patentübereinkommen
+
+0.232.142.2
+
 (2) Im Fall mangelnder Übereinstimmung zwischen Vorschriften des Übereinkommens und Vorschriften der Ausführungsordnung gehen die Vorschriften des Übereinkommens vor.
 Art. 165
 
@@ -3021,25 +3108,7 @@ denen die Möglichkeit der Teilnahme geboten worden ist, bis zum 5. April 1974 z
 Unterzeichnung auf.
 (2) Dieses Übereinkommen bedarf der Ratifikation; die Ratifikationsurkunden werden bei der Regierung der Bundesrepublik Deutschland hinterlegt.
 
-40
-41
-42
-43
-44
-
-58
-
-SR 0.232.142.21
-SR 0.232.142.22
-SR 0.192.110.923.2
-SR 0.232.142.24
-SR 0.232.142.25
-
-Europäisches Patentübereinkommen
-
 Art. 166
-
-0.232.142.2
 
 Beitritt
 
@@ -3062,10 +3131,24 @@ Vorbehalte
 (2) Jeder Vertragsstaat kann sich vorbehalten zu bestimmen:
 a)
 
+45
+46
+47
+
 dass europäische Patente übereinstimmend mit den für nationale Patente geltenden Vorschriften unwirksam sind oder für nichtig erklärt werden können,
 soweit sie Schutz für chemische Erzeugnisse als solche oder für Nahrungsoder Arzneimittel als solche gewähren; ein solcher Vorbehalt berührt nicht
 den Schutz aus dem Patent, soweit es ein Verfahren zur Herstellung oder
 Verwendung eines chemischen Erzeugnisses oder ein Verfahren zur Herstellung eines Nahrungs- oder Arzneimittels betrifft;
+
+SR 0.192.110.923.2
+SR 0.232.142.24
+SR 0.232.142.25
+
+59
+
+0.232.142.2
+
+Gewerblicher Rechtsschutz
 
 b)
 
@@ -3078,7 +3161,7 @@ dass europäische Patente übereinstimmend mit den für nationale Patente gelten
 
 d)
 
-dass das Anerkennungsprotokoll45 für ihn nicht verbindlich sein soll.
+dass das Anerkennungsprotokoll48 für ihn nicht verbindlich sein soll.
 
 (3) Alle von einem Vertragsstaat gemachten Vorbehalte sind für einen Zeitraum von
 höchstens zehn Jahren vom Inkrafttreten dieses Übereinkommens an wirksam. Hat
@@ -3089,16 +3172,6 @@ stellt, der es dem Verwaltungsrat erlaubt zu entscheiden, dass dieser Vertragsst
 am Ende des Zeitraums von zehn Jahren nicht in der Lage ist, den Vorbehalt zurückzunehmen.
 (4) Jeder Vertragsstaat, der einen Vorbehalt gemacht hat, nimmt ihn zurück, sobald
 es die Umstände gestatten. Die Zurücknahme des Vorbehalts erfolgt durch eine an
-45
-
-SR 0.232.142.22
-
-59
-
-0.232.142.2
-
-Gewerblicher Rechtsschutz
-
 die Regierung der Bundesrepublik Deutschland gerichtete Notifikation und wird einen Monat nach dem Tag des Eingangs der Notifikation wirksam.
 (5) Ein nach Absatz 2 Buchstabe a, b oder c gemachter Vorbehalt erstreckt sich auf
 die europäischen Patente, die aufgrund von europäischen Patentanmeldungen erteilt
@@ -3120,9 +3193,21 @@ enthalten, so wird sie gleichzeitig mit der Ratifikation oder dem Beitritt wirks
 wird die Erklärung nach der Hinterlegung der Ratifikations- oder Beitrittsurkunde in
 einer Notifikation abgegeben, so wird diese Notifikation sechs Monate nach dem
 Tag ihres Eingangs bei der Regierung der Bundesrepublik Deutschland wirksam.
+
+48
+
+60
+
+SR 0.232.142.22
+
+Europäisches Patentübereinkommen
+
+0.232.142.2
+
 (3) Jeder Vertragsstaat kann jederzeit erklären, dass das Übereinkommen für alle
 oder einzelne Hoheitsgebiete, für die er nach Absatz 1 eine Notifikation vorgenommen hat, nicht mehr anzuwenden ist. Diese Erklärung wird ein Jahr nach dem Tag
-wirksam, an dem sie der Regierung der Bundesrepublik Deutschland notifiziert worden ist.
+wirksam, an dem sie der Regierung der Bundesrepublik Deutschland notifiziert
+worden ist.
 Art. 169
 
 Inkrafttreten
@@ -3141,14 +3226,8 @@ Aufnahmebeitrag
 (1) Jeder Staat, der nach Inkrafttreten dieses Übereinkommens das Übereinkommen
 ratifiziert oder ihm beitritt, hat der Organisation einen Aufnahmebeitrag zu zahlen,
 der nicht zurückgezahlt wird.
-(2) Der Aufnahmebeitrag beträgt 5% des Betrags, der sich ergibt, wenn der für den
-betreffenden Staat nach dem in Artikel 40 Absätze 3 und 4 vorgesehenen Aufbrin60
-
-Europäisches Patentübereinkommen
-
-0.232.142.2
-
-gungsschlüssel ermittelte Prozentsatz, der zu dem Zeitpunkt gilt, zu dem die Ratifikation oder der Beitritt wirksam wird, auf die Summe der von den übrigen Vertragsstaaten bis zum Abschluss des diesem Zeitpunkt vorangehenden Haushaltsjahr
+(2) Der Aufnahmebeitrag beträgt 5 % des Betrags, der sich ergibt, wenn der für den
+betreffenden Staat nach dem in Artikel 40 Absätze 3 und 4 vorgesehenen Aufbringungsschlüssel ermittelte Prozentsatz, der zu dem Zeitpunkt gilt, zu dem die Ratifikation oder der Beitritt wirksam wird, auf die Summe der von den übrigen Vertragsstaaten bis zum Abschluss des diesem Zeitpunkt vorangehenden Haushaltsjahr
 geschuldeten besonderen Finanzbeiträge angewendet wird.
 (3) Werden besondere Finanzbeiträge für das Haushaltsjahr, das dem in Absatz 2
 genannten Zeitpunkt vorausgeht, nicht mehr gefordert, so ist der in Absatz 2 genannte Aufbringungsschlüssel derjenige, der auf den betreffenden Staat auf der
@@ -3169,8 +3248,15 @@ beschlussfähig, wenn mindestens drei Viertel der Vertragsstaaten auf ihr vertre
 sind. Die revidierte Fassung des Übereinkommens bedarf zu ihrer Annahme der
 Dreiviertelmehrheit der auf der Konferenz vertretenen Vertragsstaaten, die eine
 Stimme abgeben. Stimmenthaltung gilt nicht als Stimmabgabe.
-(3) Die revidierte Fassung des Übereinkommens tritt nach Hinterlegung der Ratifikations- oder Beitrittsurkunden durch die von der Konferenz festgesetzte Anzahl
-von Vertragsstaaten und zu dem von der Konferenz bestimmten Zeitpunkt in Kraft.
+
+61
+
+0.232.142.2
+
+Gewerblicher Rechtsschutz
+
+(3) Die revidierte Fassung des Übereinkommens tritt nach Hinterlegung der Ratifikations- oder Beitrittsurkunden durch die von der Konferenz festgesetzte Anzahl von
+Vertragsstaaten und zu dem von der Konferenz bestimmten Zeitpunkt in Kraft.
 (4) Die Staaten, die die revidierte Fassung des Übereinkommens im Zeitpunkt ihres
 Inkrafttretens weder ratifiziert haben noch ihr beigetreten sind, gehören von diesem
 Zeitpunkt dem Übereinkommen nicht mehr an.
@@ -3181,8 +3267,9 @@ Streitigkeiten zwischen Vertragsstaaten
 (1) Jede Streitigkeit zwischen Vertragsstaaten über die Auslegung oder Anwendung
 dieses Übereinkommens, die nicht im Verhandlungsweg beigelegt worden ist, wird
 auf Ersuchen eines beteiligten Staats dem Verwaltungsrat unterbreitet, der sich bemüht, eine Einigung zwischen diesen Staaten herbeizuführen.
-(2) Wird eine solche Einigung nicht innerhalb von sechs Monaten nach dem Tag erzielt, an dem der Verwaltungsrat mit der Streitigkeit befasst worden ist, so kann jeder beteiligte Staat die Streitigkeit dem Internationalen Gerichtshof zum Erlass einer
-bindenden Entscheidung unterbreiten.
+(2) Wird eine solche Einigung nicht innerhalb von sechs Monaten nach dem Tag
+erzielt, an dem der Verwaltungsrat mit der Streitigkeit befasst worden ist, so kann
+jeder beteiligte Staat die Streitigkeit dem Internationalen Gerichtshof zum Erlass einer bindenden Entscheidung unterbreiten.
 Art. 174
 
 Kündigung
@@ -3190,14 +3277,7 @@ Kündigung
 Jeder Vertragsstaat kann dieses Übereinkommen jederzeit kündigen. Die Kündigung
 wird der Regierung der Bundesrepublik Deutschland notifiziert. Sie wird ein Jahr
 nach dem Tag dieser Notifikation wirksam.
-
-61
-
-0.232.142.2
-
 Art. 175
-
-Gewerblicher Rechtsschutz
 
 Aufrechterhaltung wohlerworbener Rechte
 
@@ -3205,10 +3285,12 @@ Aufrechterhaltung wohlerworbener Rechte
 dieses Übereinkommens zu sein, so berührt dies nicht die nach diesem Übereinkommen bereits erworbenen Rechte.
 (2) Die europäischen Patentanmeldungen, die zu dem Zeitpunkt anhängig sind, zu
 dem ein benannter Staat aufhört, Vertragspartei dieses Übereinkommens zu sein,
-werden in bezug auf diesen Staat vom Europäischen Patentamt so weiterbehandelt,
-als ob das Übereinkommen in der nach diesem Zeitpunkt geltenden Fassung auf diesen Staat anzuwenden wäre.
-(3) Absatz 2 ist auf europäische Patente anzuwenden, für die zu dem in Absatz 2 genannten Zeitpunkt ein Einspruchsverfahren anhängig oder die Einspruchsfrist noch
-nicht abgelaufen ist.
+werden in Bezug auf diesen Staat vom Europäischen Patentamt so weiterbehandelt,
+als ob das Übereinkommen in der nach diesem Zeitpunkt geltenden Fassung auf
+diesen Staat anzuwenden wäre.
+(3) Absatz 2 ist auf europäische Patente anzuwenden, für die zu dem in Absatz 2
+genannten Zeitpunkt ein Einspruchsverfahren anhängig oder die Einspruchsfrist
+noch nicht abgelaufen ist.
 (4) Das Recht eines ehemaligen Vertragsstaats, ein europäisches Patent nach der
 Fassung des Übereinkommens zu behandeln, die auf ihn anzuwenden war, wird
 durch diesen Artikel nicht berührt.
@@ -3219,10 +3301,18 @@ Vertragsstaats
 
 (1) Jeder Staat, der nach Artikel 172 Absatz 4 oder Artikel 174 nicht mehr dem
 Übereinkommen angehört, erhält die von ihm nach Artikel 40 Absatz 2 geleisteten
-besonderen Finanzbeiträge von der Organisation erst zu dem Zeitpunkt und den Bedingungen zurück, zu denen die Organisation besondere Finanzbeiträge, die im gleichen Haushaltsjahr von anderen Staaten gezahlt worden sind, zurückzahlt.
+62
+
+Europäisches Patentübereinkommen
+
+0.232.142.2
+
+besonderen Finanzbeiträge von der Organisation erst zu dem Zeitpunkt und den
+Bedingungen zurück, zu denen die Organisation besondere Finanzbeiträge, die im
+gleichen Haushaltsjahr von anderen Staaten gezahlt worden sind, zurückzahlt.
 (2) Der in Absatz 1 bezeichnete Staat hat den in Artikel 39 genannten Anteil an den
-Jahresgebühren für die in diesem Staat aufrechterhaltenen europäischen Patente
-auch in der Höhe weiterzuzahlen, die zu dem Zeitpunkt massgebend war, zu dem er
+Jahresgebühren für die in diesem Staat aufrechterhaltenen europäischen Patente auch
+in der Höhe weiterzuzahlen, die zu dem Zeitpunkt massgebend war, zu dem er
 aufgehört hat, Vertragspartei zu sein.
 Art. 177
 
@@ -3230,8 +3320,7 @@ Sprachen des Übereinkommens
 
 (1) Dieses Übereinkommen ist in einer Urschrift in deutscher, englischer und französischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich ist,
 und wird im Archiv der Regierung der Bundesrepublik Deutschland hinterlegt.
-(2) Fassungen des Übereinkommens in anderen als den in Absatz 1 genannten
-Amtssprachen von Vertragsstaaten, die der Verwaltungsrat genehmigt hat, gelten als
+(2) Fassungen des Übereinkommens in anderen als den in Absatz 1 genannten Amtssprachen von Vertragsstaaten, die der Verwaltungsrat genehmigt hat, gelten als
 amtliche Fassungen. Bei Meinungsverschiedenheiten über die Auslegung der verschiedenen Fassungen sind die in Absatz 1 genannten Fassungen massgebend.
 Art. 178
 
@@ -3240,13 +3329,6 @@ Art. 178
 (1) Die Regierung der Bundesrepublik Deutschland stellt beglaubigte Abschriften
 des Übereinkommens her und übermittelt sie den Regierungen aller anderen Staaten,
 die das Übereinkommen unterzeichnet haben oder ihm beigetreten sind.
-
-62
-
-Europäisches Patentübereinkommen
-
-0.232.142.2
-
 (2) Die Regierung der Bundesrepublik Deutschland notifiziert den in Absatz 1 genannten Regierungen:
 a)
 
@@ -3278,7 +3360,6 @@ beim Sekretariat der Vereinten Nationen registrieren.
 Zu Urkund dessen haben die hierzu ernannten Bevollmächtigten nach Vorlage ihrer
 in guter und gehöriger Form befundenen Vollmachten dieses Übereinkommen unterschrieben.
 Geschehen zu München am fünften Oktober neunzehnhundertdreiundsiebzig.
-(Es folgen die Unterschriften)
 
 63
 
@@ -3286,13 +3367,15 @@ Geschehen zu München am fünften Oktober neunzehnhundertdreiundsiebzig.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich des Übereinkommens am 1. März 2003
+(Es folgen die Unterschriften)
+
+Geltungsbereich am 27. Juni 200749
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Belgien
 Bulgarien
@@ -3301,16 +3384,98 @@ Deutschland
 Estland
 Finnland
 Frankreich
-Überseeische Departemente
-und Gebiete
+Überseeische Departemente und
+Gebiete
 Griechenland*
 Irland
+Island
 Italien
+Lettland
 Liechtenstein
+
+14. Juli
+1977
+30. April
+2002 B
+30. Oktober
+1989
+7. Juli
+1976
+30. April
+2002 B
+29. Dezember 1995 B
+1. Juli
+1977
+
+7. Oktober
+1. Juli
+1. Januar
+7. Oktober
+1. Juli
+1. März
+7. Oktober
+
+1. Juli
+1977
+24. Juli
+1986
+11. Mai
+1992
+31. August
+2004 B
+29. September 1978
+5. April
+2005 B
+21. Januar
+1980
+
+7. Oktober
+1977
+1. Oktober
+1986
+1. August
+1992
+1. November 2004
+1. Dezember 1978
+1. Juli
+2005
+1. April
+1980
+
+49
+
+64
+
+1977
+2002
+1990
+1977
+2002
+1996
+1977
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+0.232.142.2
+
+Europäisches Patentübereinkommen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Litauen
 Luxemburg
+Malta
 Monaco
 Niederlande
+Niederländische Antillen
 Österreich*
+Polen
 Portugal
 Rumänien
 Schweden
@@ -3325,159 +3490,107 @@ Vereinigtes Königreich
 Insel Man
 Zypern
 
-14. Juli
-30. April
-30. Oktober
+3. September 2004 B
 7. Juli
-30. April
-29. Dezember
-1. Juli
-
 1977
-2002 B
-1989
-1976
-2002 B
-1995 B
-1977
-
-7. Oktober
-1. Juli
-1. Januar
-7. Oktober
-1. Juli
-1. März
-7. Oktober
-
-1977
-2002
-1990
-1977
-2002
-1996
-1977
-
-1. Juli
-24. Juli
-11. Mai
-29. September
-21. Januar
-7. Juli
-27. September
+1. Dezember 2006 B
+27. September 1991
 28. Februar
+1977
+4. Oktober
+2006 B
 27. Februar
-14. Oktober
-12. Dezember
-17. Februar
-20. April
-17. April
-18. September
-24. Juli
-30. April
-16. August
-28. Oktober
-3. März
-3. März
-14. Januar
-
-1977
-1986
-1992
-1978
-1980
-1977
-1991
-1977
 1979
+30. Dezember 2003 B
+14. Oktober
 1991 B
-2002 B
+12. Dezember 2002 B
+17. Februar
 1978
+20. April
 1977
+17. April
 2002 B
-2002 B
+18. September 2002 B
+24. Juli
 1986 B
+30. April
 2002 B
+16. August
 2000 B
+28. Oktober
 2002 B
+3. März
 1977
+3. März
 1977
+14. Januar
 1998 B
 
+1. Dezember 2004
 7. Oktober
-1. Oktober
-1. August
-1. Dezember
-1. April
-7. Oktober
-1. Dezember
-7. Oktober
-1. Mai
-1. Januar
+1977
 1. März
-1. Mai
+2007
+1. Dezember 1991
 7. Oktober
-1. Juli
-1. Dezember
-1. Oktober
-1. Juli
-1. November
+1977
 1. Januar
-7. Oktober
-7. Oktober
-1. April
-
-1977
-1986
-1992
-1978
-1980
-1977
-1991
-1977
+2007
+1. Mai
 1979
+1. März
+2004
+1. Januar
 1992
+1. März
 2003
+1. Mai
 1978
+7. Oktober
 1977
+1. Juli
 2002
-2002
+1. Dezember 2002
+1. Oktober
 1986
+1. Juli
 2002
-2000
+1. November 2000
+1. Januar
 2003
+7. Oktober
 1977
+7. Oktober
 1977
+1. April
 1998
 
-* Vorbehalte und Erklärung siehe hiernach.
+*
+
+Vorbehalte und Erklärungen siehe hiernach.
 
 Vorbehalte und Erklärung
 Dänemark
 Nach Artikel 168 des Übereinkommens erklärt Dänemark, dass dieses Übereinkommen, die Ausführungsordnung und die Protokolle weder für die Färöer-Inseln
 noch für Grönland gelten.
-
-64
-
-Europäisches Patentübereinkommen
-
-0.232.142.2
-
 Griechenland
-Nach Artikel 167 Absatz 2 Buchstabe a bringt Griechenland einen Vorbehalt lediglich in bezug auf Arzneimittel an.
+Nach Artikel 167 Absatz 2 Buchstabe a bringt Griechenland einen Vorbehalt lediglich in Bezug auf Arzneimittel an.
 Österreich
 1. Gemäss Artikel 167 Absatz 2 Buchstabe a:
 Europäische Patente können für das Gebiet der Republik Österreich übereinstimmend mit den für nationale Patente geltenden Vorschriften für nichtig erklärt werden, soweit sie Schutz für chemische Erzeugnisse als solche oder für Nahrungs- oder
 Arzneimittel als solche gewähren.
 2. Gemäss Artikel 167 Absatz 2 Buchstabe d:
-Das Anerkennungsprotokoll ist für die Republik Österreich nicht verbindlich.
-Spanien
-Nach Artikel 167 Absatz 2 Buchstabe a sind europäische Patente, soweit sie Schutz
-für chemische Erzeugnisse als solche oder Arzneimittel als solche gewähren, in Spanien unwirksam.
-
 65
 
 0.232.142.2
 
-66
-
 Gewerblicher Rechtsschutz
+
+Das Anerkennungsprotokoll ist für die Republik Österreich nicht verbindlich.
+Spanien
+Nach Artikel 167 Absatz 2 Buchstabe a sind europäische Patente, soweit sie Schutz
+für chemische Erzeugnisse als solche oder Arzneimittel als solche gewähren, in
+Spanien unwirksam.
+
+66
