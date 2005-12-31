@@ -4,8 +4,8 @@ sr: "817.49"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3465_3465_3465"
 title: "Verordnung des EDI vom 26. Juni 1995 über die Anforderungen an ausgewiesene Pilzfachleute (Pilzfachleute-Verordnung)"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3465_3465_3465/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3465_3465_3465-20020501-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3465_3465_3465/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3465_3465_3465-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,29 +13,28 @@ format: "pdf"
 Verordnung des EDI
 über die Anforderungen an ausgewiesene Pilzfachleute
 (Pilzfachleute-Verordnung)1
-vom 26. Juni 1995 (Stand am 30. April 2002)
+vom 26. Juni 1995 (Stand am 27. Dezember 2005)
 
 Das Eidgenössische Departement des Innern,
-gestützt auf Artikel 201 Buchstabe f der Lebensmittelverordnung vom
-1. März 19952 (LMV),
+gestützt auf Artikel 66 Buchstabe e der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20052 (LGV),3
 verordnet:
-
-Art. 13
+Art. 14
 
 Ausgewiesene Pilzfachleute
 
 Als ausgewiesene Pilzfachleute gelten Personen, die eine Prüfung nach dieser Verordnung bestanden und dafür den entsprechenden Ausweis bekommen haben.
-Art. 1a4
+Art. 1a5
 
 Pilzfachleute in amtlicher Funktion
 
-Wer nach Artikel 40 des Lebensmittelgesetzes vom 9. Oktober 19925 in amtlicher
+Wer nach Artikel 40 des Lebensmittelgesetzes vom 9. Oktober 19926 in amtlicher
 Funktion Pilzarten bestimmt, muss eine ausgewiesene Pilzfachfrau oder ein ausgewiesener Pilzfachmann sein.
 Art. 2
 
 Zulassung zur Prüfung
 
-Zur Prüfung zugelassen wird, wer einen Einführungskurs der Schweizerischen Vereinigung amtlicher Pilzkontrollorgane (VAPKO) oder eine gleichwertige Ausbildung absolviert hat.
+Zur Prüfung zugelassen wird, wer einen Einführungskurs der Schweizerischen
+Vereinigung amtlicher Pilzkontrollorgane (VAPKO) oder eine gleichwertige Ausbildung absolviert hat.
 Art. 3
 
 Anmeldung zur Prüfung
@@ -54,21 +53,23 @@ Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2
 2
 SR 817.02
 3
+Fassung gemäss Ziff. I der V des EDI vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 6641).
+4
 Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 677).
-4
+5
 Eingefügt durch Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 677).
-5
+6
 SR 817.0
 
 1
 
 817.49
-
 Art. 4
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 Prüfungsgebühr
 
@@ -120,8 +121,7 @@ der Präsidentin oder dem Präsidenten und einem weiteren Mitglied des entsprech
 c.
 
 der Leiterin oder dem Leiter des in der betreffenden Region durchgeführten
-Einführungskurses der VAPKO oder einer Mykologie-Fachperson eines
-botanischen Hochschul-Instituts;
+Einführungskurses der VAPKO oder einer Mykologie-Fachperson eines botanischen Hochschul-Instituts;
 
 d.
 
@@ -132,6 +132,7 @@ zwei amtlichen Pilzkontrolleurinnen oder Pilzkontrolleuren der VAPKO.
 Die VAPKO hat das Vorschlagsrecht für die Kommissionsmitglieder nach Absatz 2
 Buchstaben b und d.
 4 Die Präsidentin oder der Präsident der entsprechenden Regionalkommission der
+
 VAPKO hat den Vorsitz.
 5 Die Regionalkommissionen bereiten die Prüfungen vor, beurteilen die Prüfungsre-
 
@@ -165,10 +166,17 @@ sechs der gefährlichsten Giftpilze nach ihren Strukturen (Hut- und Stielform, B
 Lamellen- und Sporenstaubfarbe). Literatur und Pilzgut dürfen nicht als Prüfungshilfe verwendet werden.
 4 Die mündliche Prüfung umfasst folgende Fächer:
 
-a.6 Gesetzgebung: Kenntnis der Bestimmungen der Artikel 13, 15, 23, 27, 28
-und 30 des Lebensmittelgesetzes vom 9. Oktober 19927, der Bestimmungen
-der Artikel 1–3, 5, 7–14, 16–22a, 23 sowie des 19. Kapitels der LMV und
-der Bestimmungen der Pilzverordnung vom 26. Juni 19958;
+a.7 Gesetzgebung: Kenntnis folgender Bestimmungen:
+1. Artikel 13, 15, 23, 27, 28 und 30 des Lebensmittelgesetzes vom
+9. Oktober 19928,
+2. Artikel 1, 2, 4–6, 8–10, 14–17, 19, 20, 26–29, 47 und 49–55 LGV,
+3. Artikel 2, 3, 8–10, 15–18 und 36 der Verordnung des EDI vom
+23. November 20059 über die Kennzeichnung und Anpreisung von
+Lebensmitteln,
+4. Artikel 22, 23 und 25–28 der Hygieneverordnung des EDI vom
+23. November 200510,
+5. Verordnung des EDI vom 23. November 200511 über Speisepilze und
+Hefe;
 b.
 
 Mykotoxikologie: Elementare Kenntnisse über die Toxikologie der höheren
@@ -203,28 +211,35 @@ ausführliche und zutreffende Beschreibung nach Artikel 7 Absatz 3 ergibt
 
 2 Jede richtige Benennung und Bewertung nach Artikel 7 Absatz 4 Buchstabe c gibt
 
-einen Punkt, eine unvollständige Benennung mit richtiger Bewertung gibt einen halben Punkt. Wird ein ungeniessbarer oder giftiger Pilz nicht richtig benannt oder bewertet, so werden 5 Punkte abgezogen. Die Regionalkommissionen geben den Kandidatinnen und Kandidaten vor der Prüfung diejenigen Pilze, deren unrichtige Benennung oder Bewertung zu einem Abzug von 5 Punkten führt, bekannt.
-3 Zur Bewertung der Leistungen in den Fächern nach Artikel 7 Absatz 4 Buchsta-
-
-ben a, b und d werden Noten zwischen 6 (sehr gut) und 1 (sehr schlecht) erteilt.
-Halbe Noten sind zulässig.
-
-6
+einen Punkt, eine unvollständige Benennung mit richtiger Bewertung gibt einen
 7
 8
+9
+10
+11
 
-Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 677).
+Fassung gemäss Ziff. I der V des EDI vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 6641).
 SR 817.0
-SR 817.022.291
+SR 817.022.21
+SR 817.024.1
+SR 817.022.106
 
 3
 
 817.49
 
-Art. 9
+Lebensmittel und Gebrauchsgegenstände
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+halben Punkt. Wird ein ungeniessbarer oder giftiger Pilz nicht richtig benannt oder
+bewertet, so werden 5 Punkte abgezogen. Die Regionalkommissionen geben den
+Kandidatinnen und Kandidaten vor der Prüfung diejenigen Pilze, deren unrichtige
+Benennung oder Bewertung zu einem Abzug von 5 Punkten führt, bekannt.
+3 Zur Bewertung der Leistungen in den Fächern nach Artikel 7 Absatz 4 Buchsta-
+
+ben a, b und d werden Noten zwischen 6 (sehr gut) und 1 (sehr schlecht) erteilt.
+Halbe Noten sind zulässig.
+Art. 9
 
 Beurteilung der Prüfung
 
@@ -304,15 +319,24 @@ p.
 
 Tricholoma pardinum (Quél.).
 
-3 Die Regionalkommissionen eröffnen den Bewerberinnen und Bewerbern das Er-
+3 Die
 
-gebnis schriftlich. Vorgängig kann das Prüfungsergebnis mündlich eröffnet werden.
+Regionalkommissionen eröffnen den Bewerberinnen und Bewerbern das
+Ergebnis schriftlich. Vorgängig kann das Prüfungsergebnis mündlich eröffnet werden.
+
+4
+
+Pilzfachleute-Verordnung
+
 Art. 10
+
+817.49
 
 Unzulässige Mittel
 
 Wurde die Zulassung zur Prüfung durch unrichtige oder unvollständige Angaben
-bewirkt oder wurden bei der Prüfung unzulässige Mittel verwendet, können die Regionalkommissionen die Prüfung als nicht bestanden erklären.
+bewirkt oder wurden bei der Prüfung unzulässige Mittel verwendet, können die
+Regionalkommissionen die Prüfung als nicht bestanden erklären.
 Art. 11
 
 Prüfungsausweis
@@ -322,15 +346,9 @@ Prüfungsausweis
 Dieser wird unterzeichnet von:
 a.
 
-4
-
 der Präsidentin oder dem Präsidenten der zuständigen Regionalkommission;
 
-Pilzfachleute-Verordnung
-
 b.
-
-817.49
 
 der Kursleiterin oder dem Kursleiter.
 
@@ -355,19 +373,32 @@ werden.
 2 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über
 
 die Bundesverwaltungsrechtspflege.
-Art. 149
-Art. 1510
+Art. 1412
+Art. 1513
 
 Entzug des Prüfungsausweises
 
 Ausgewiesenen Pilzfachleuten, welche die Voraussetzungen für die Pilzkontrolle
 nicht mehr erfüllen, wird der Ausweis durch die zuständige Regionalkommission
 entzogen.
+
+12
+13
+
+Aufgehoben durch Ziff. I der V des EDI vom 27. März 2002 (AS 2002 677).
+Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 677).
+
+5
+
+817.49
 Art. 16
+
+Lebensmittel und Gebrauchsgegenstände
 
 Schlussbestimmungen
 
-1 Das Reglement vom 1. August 197211 über die Ortspilzexperten wird aufgehoben.
+1 Das Reglement vom 1. August 197214 über die Ortspilzexperten wird aufgehoben.
 2 Die
 
 Prüfungen für amtliche Pilzkontrolleurinnen oder Pilzkontrolleure können
@@ -375,27 +406,17 @@ noch bis zum 31. Dezember 1995 nach altem Recht durchgeführt werden.
 
 3 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
-Schlussbestimmung der Änderung vom 27. März 200212
+Schlussbestimmung der Änderung vom 27. März 200215
 Personen, welche vor dem Inkrafttreten der Änderung vom 27. März 2002 dieser
-Verordnung die Prüfung als Ortspilzexpertin oder Ortspilzexperte nach dem Reglement vom 1. August 197213 über die Ortspilzexperten oder als amtliche Pilzkontrolleurin oder amtlicher Pilzkontrolleur bestanden haben, gelten als ausgewiesene
+Verordnung die Prüfung als Ortspilzexpertin oder Ortspilzexperte nach dem Reglement vom 1. August 197216 über die Ortspilzexperten oder als amtliche Pilzkontrolleurin oder amtlicher Pilzkontrolleur bestanden haben, gelten als ausgewiesene
 Pilzfachleute.
-9
-10
-11
-12
-13
 
-Aufgehoben durch Ziff. I der V des EDI vom 27. März 2002 (AS 2002 677).
-Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 677).
-[AS 1972 1711]
-AS 2002 677
-[AS 1972 1711]
-
-5
-
-817.49
+14
+15
+16
 
 6
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+[AS 1972 1711]
+AS 2002 677
+[AS 1972 1711]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3465_3465_3465"
 title: "Ordinanza del DFI del 26 giugno 1995 sui requisiti per micologi provvisti di attestato (Ordinanza sui micologi)"
 short: "OCfung"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3465_3465_3465/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3465_3465_3465-20020501-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3465_3465_3465/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3465_3465_3465-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,30 +16,30 @@ sui requisiti per micologi provvisti di attestato
 817.49
 
 (Ordinanza sui micologi)1
-del 26 giugno 1995 (Stato 30 aprile 2002)
+del 26 giugno 1995 (Stato 27 dicembre 2005)
 
 Il Dipartimento federale dell’interno,
-visto l’articolo 201 lettera f dell’ordinanza sulle derrate alimentari (ODerr)
-del 1° marzo 19952,
+visto l’articolo 66 lettera e dell’ordinanza del 23 novembre 20052 sulle derrate
+alimentari e gli oggetti d’uso (ODerr),3
 ordina:
-
-Art. 13
+Art. 14
 
 Micologi provvisti di attestato
 
 Per micologi provvisti di attestato si intendono le persone che hanno superato
 l’esame ai sensi della presente ordinanza e che hanno ricevuto il pertinente attestato.
-Art. 1a4
+Art. 1a5
 
 Micologi in veste ufficiale
 
 Chi determina in veste ufficiale le specie di funghi secondo l’articolo 40 della legge
-federale del 9 ottobre 19925 sulle derrate alimentari deve essere un micologo provvisto di attestato.
+federale del 9 ottobre 19926 sulle derrate alimentari deve essere un micologo provvisto di attestato.
 Art. 2
 
 Ammissione all’esame
 
-Può essere ammesso all’esame solo chi ha seguito un corso d’introduzione dell’Associazione svizzera degli organi ufficiali di controllo dei funghi (Schweizerische Vereinigung amtlicher Pilzkontrollorgane, VAPKO) oppure una formazione equivalente.
+Può essere ammesso all’esame solo chi ha seguito un corso d’introduzione dell’Associazione svizzera degli organi ufficiali di controllo dei funghi (Schweizerische
+Vereinigung amtlicher Pilzkontrollorgane, VAPKO) oppure una formazione equivalente.
 Art. 3
 
 Iscrizione all’esame
@@ -58,21 +58,24 @@ Nuovo testo giusta il n. I dell’O del DFI del 27 mar. 2002, in vigore dal 1° 
 2
 RS 817.02
 3
+Nuovo testo giusta il n. I dell’O del DFI del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 6641).
+4
 Nuovo testo giusta il n. I dell’O del DFI del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 677).
-4
+5
 Introdotto dal n. I dell’O del DFI del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 677).
-5
+6
 RS 817.0
 
 1
 
 817.49
 
-Art. 4
+Derrate alimentari e oggetti d'uso
 
-Polizia degli alimenti e degli oggetti d’uso e consumo
+Art. 4
 
 Tassa d’esame
 
@@ -156,12 +159,15 @@ Art. 7
 Esame
 
 1 La commissione regionale competente esegue l’esame.
-2 L’esame comprende una parte scritta ed una parte orale. Per essere ammesso
+2 L’esame
+
+comprende una parte scritta ed una parte orale. Per essere ammesso
 all’esame orale, il candidato deve aver superato l’esame scritto.
+
 3 L’esame scritto comprende una descrizione dettagliata e precisa di sei dei funghi
+
 velenosi più pericolosi, secondo la loro struttura (forma del cappello e del gambo,
 aspetto, attacco delle lamelle rispettivamente dei tubuli) ed i loro colori (colori del
-
 2
 
 817.49
@@ -171,9 +177,15 @@ O sui micologi
 cappello, del gambo, delle lamelle e delle spore). Questo compito dev’essere eseguito senza l’aiuto di bibliografia o di campioni di funghi.
 4 L’esame orale comprende le materie seguenti:
 
-a.6 Legislazione: conoscenza degli articoli 13, 15, 23, 27, 28 e 30 della legge federale del 9 ottobre 19927 sulle derrate alimentari, degli articoli 1–3, 5,
-7–14, 16–22a, 23 nonché del capitolo 19 dell’ODerr e delle disposizioni
-dell’ordinanza del 26 giugno 19958 sui funghi;
+a.7 Legislazione: conoscenza delle disposizioni seguenti:
+1. articoli 13, 15, 23, 27, 28 e 30 della legge del 9 ottobre 19928 sulle
+derrate alimentari,
+2. articoli 1, 2, 4–6, 8–10, 14–17, 19, 20, 26–29, 47 e 49–55 ODerr,
+3. articoli 2, 3, 8–10, 15–18 e 36 dell’ordinanza del DFI del 23 novembre
+20059 sulla caratterizzazione e la pubblicità delle derrate alimentari,
+4. articoli 22, 23 e 25–28 dell’ordinanza del DFI del 23 novembre 200510
+sull’igiene,
+5. ordinanza del DFI del 23 novembre 200511 concernente i funghi commestibili e il lievito;
 b.
 
 Micotossicologia: conoscenze elementari di tossicologia dei funghi superiori
@@ -193,9 +205,9 @@ funghi raccolti da privati (modo di procedere nel controllo sul mercato o del
 contenuto di cesti, consigli alla clientela, indicazioni di precauzioni da osservare per certe specie di funghi).
 
 5 Le parti d’esame secondo il capoverso 4 lettere a e b possono anche avvenire in
+
 forma scritta. Le commissioni regionali decidono preventivamente sulle modalità
 dell’esame.
-
 Art. 8
 
 Assegnazione dei voti e valutazione
@@ -208,6 +220,26 @@ didato riceve cinque punti.
 ogni denominazione e valutazione giusta secondo l’articolo 7 capoverso 4
 lettera c, il candidato riceve un punto, una denominazione incompleta con valutazione giusta vale mezzo punto. Se un fungo non commestibile o velenoso non è stato
 denominato o valutato correttamente, allora vengono dedotti cinque punti. Le commissioni di esame comunicano al candidato, prima dell’esame, quali funghi giustificano una deduzione di cinque punti.
+
+7
+8
+9
+10
+11
+
+Nuovo testo giusta il n. I dell’O del DFI del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 6641).
+RS 817.0
+RS 817.022.21
+RS 817.024.1
+RS 817.022.106
+
+3
+
+817.49
+
+Derrate alimentari e oggetti d'uso
+
 3 Per la valutazione dei risultati nelle materie secondo l’articolo 7 capoverso 4 lettere
 
 a, b e c vengono dati voti dal 6 (ottimo) ad 1 (nullo). Sono ammessi mezzi voti.
@@ -219,22 +251,7 @@ Apprezzamento dell’esame
 
 a.
 
-6
-7
-8
-
 almeno 25 punti nell’esame secondo l’articolo 7 capoverso 3;
-
-Nuovo testo giusta il n. I dell’O del DFI del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 677).
-RS 817.0
-RS 817.022.291
-
-3
-
-817.49
-
-Polizia degli alimenti e degli oggetti d’uso e consumo
 
 b.
 
@@ -245,9 +262,10 @@ c.
 un voto medio di 4 per gli esami, secondo l’articolo 7 capoverso 4 lettere a,
 b e d.
 
-2 L’esame non è superato, comunque siano gli altri risultati, se uno dei seguenti funghi velenosi non è stato riconosciuto negli esami secondo l’articolo 7 capoverso 4
-lettere c e d:
+2 L’esame non è superato, comunque siano gli altri risultati, se uno dei seguenti fun-
 
+ghi velenosi non è stato riconosciuto negli esami secondo l’articolo 7 capoverso 4
+lettere c e d:
 a.
 
 Amanita muscaria (L.: Fr.) Hook.;
@@ -313,6 +331,13 @@ Art. 10
 Mezzi illeciti
 
 Qualora la domanda di ammissione risultasse incompleta od inesatta, oppure se, durante l’esame, il candidato ricorresse a mezzi non autorizzati, le commissioni regionali possono dichiarare l’esame nullo.
+
+4
+
+817.49
+
+O sui micologi
+
 Art. 11
 
 Certificato d’esame
@@ -322,14 +347,8 @@ Certificato d’esame
 Quest’ultimo è firmato dal presidente della commissione regionale competente e dal
 direttore del corso.
 2 Il certificato d’esame è rilasciato previo pagamento delle tasse secondo l’articolo 4
+
 capoverso 1.
-
-4
-
-817.49
-
-O sui micologi
-
 Art. 12
 
 Ripetizione dell’esame
@@ -343,34 +362,34 @@ Rimedi giuridici
 
 1 Le decisioni delle commissioni regionali possono essere impugnate con ricorso.
 2 La procedura di ricorso è retta dalle disposizioni generali sull’organizzazione della
-giustizia federale.
 
-Art. 149
-Art. 1510
+giustizia federale.
+Art. 1412
+Art. 1513
 
 Ritiro del certificato d’esame
 
-La commissione regionale competente ritira la patente ai micologi provvisti di attestato che non adempiono più alle condizioni per il controllo dei funghi.
+La commissione regionale competente ritira la patente ai micologi provvisti di
+attestato che non adempiono più alle condizioni per il controllo dei funghi.
 Art. 16
 
 Disposizioni finali
 
-1 Il regolamento del 1° agosto 197211 sugli esperti locali dei funghi è abrogato.
+1 Il regolamento del 1° agosto 197214 sugli esperti locali dei funghi è abrogato.
 2 Gli esami per controllori ufficiali di funghi possono ancora essere eseguiti secondo
 
 il diritto previgente fino al 31 dicembre 1995.
 3 La presente ordinanza entra in vigore il 1° luglio 1995.
 
-Disposizioni finali della modificazione del 27 marzo 200212
+Disposizioni finali della modificazione del 27 marzo 200215
 Le persone che prima dell’entrata in vigore della modifica del 27 marzo 2002 della
 presente ordinanza hanno superato l’esame di esperto locale dei funghi secondo il
-regolamento del 1° agosto 197213 sugli esperti locali dei funghi o l’esame di controllore ufficiale di funghi sono considerate micologi provvisti di attestato.
-
-9
-10
-11
+regolamento del 1° agosto 197216 sugli esperti locali dei funghi o l’esame di controllore ufficiale di funghi sono considerate micologi provvisti di attestato.
 12
 13
+14
+15
+16
 
 Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 677).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
@@ -385,4 +404,4 @@ RU 2002 667
 
 6
 
-Polizia degli alimenti e degli oggetti d’uso e consumo
+Derrate alimentari e oggetti d'uso
