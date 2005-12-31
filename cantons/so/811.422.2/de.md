@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.422.2"
 title: "Verordnung über die Lehrverhältnisse am kantonalen Bildungszentrum für Gesundheitsberufe (BZG Kanton Solothurn) und bei den öffentlichen solothurnischen Spitälern"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/80103/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/80104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16183"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ am kantonalen Bildungszentrum für
 Gesundheitsberufe (BZG Kanton
 Solothurn) und bei den öffentlichen
 solothurnischen Spitälern
-RRB vom 27. März 2001
+RRB vom 27. März 2001 (Stand 1. Januar 2006)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 1 Absatz 3 und § 111 Absatz 3 des Gesetzes über
@@ -138,11 +138,12 @@ Der Anspruch auf Feiertage richtet sich nach den gesetzlichen Bestimmungen des K
 In die praktische Ausbildung fallende Feiertage müssen während des
 entsprechenden Praktikums bezogen werden.
 § 12. 2. Ferien
-1
 Die Auszubildenden haben Anspruch auf jährlich 5 Wochen Ferien.
 2
 Die Ferien dürfen nicht während des beruflichen Unterrichts am BZG
 bezogen werden.
+1
+
 § 13. 3. Urlaub
 Die Verordnung
 über die Urlaube des Staatspersonals vom 8. Dezember
@@ -261,7 +262,8 @@ schutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) ), soweit
 die vorliegende Verordnung nichts anderes bestimmt.
 2
 Beschwerden gegen Verfügungen der Schulleitung beurteilt die Schulkommission. Die Entscheide der Schulkommission können unter Vorbehalt
-des Absatzes 3 an das Departement des Innern weitergezogen werden.
+2
+des Absatzes 3 an das Departement ) weitergezogen werden.
 3
 Entscheide der Schulkommission über Verfügungen, die Leistungen der
 Auszubildenden zum Gegenstand haben, wie Entscheide über Aufnahme,
@@ -269,7 +271,7 @@ Promotion und Prüfungen, sind endgültig und können nicht an eine höhere kant
 § 23. Zivilrechtliche Streitigkeiten
 1
 Soweit diese Verordnung nichts
-anderes bestimmt, gilt für das Lehrver2
+anderes bestimmt, gilt für das Lehrver3
 hältnis das Obligationenrecht ).
 2
 Gerichtsstand ist der Standort der Anstellungsinstitution.
@@ -282,9 +284,11 @@ Mit dem Inkrafttreten dieser Verordnung treten alle damit in Widerspruch stehend
 Insbesondere wird das Reglement über das Ausbildungsverhältnis an den
 kantonalen
 Bildungszentren für Gesundheitsberufe vom 7. Dezember
-3
+4
 1998 ) aufgehoben.
-§ 25. II. Inkrafttreten
+5
+
+§ 25. II. Inkrafttreten )
 Diese Verordnung tritt am 1. Juli 2001 in Kraft. Vorbehalten bleibt das
 Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 31. Mai 2001 unbenutzt abgelaufen.
@@ -296,12 +300,18 @@ ________________
 )
 )
 )
-
+4
+)
+5
+)
 2
 3
 
 BGS 124.1
+Bezeichnung vom 12. Juli 2005.
 SR 220.
 BGS 811.422.2.
+Inkrafttreten der Änderungen vom:
+- 12. Juli 2005 am 1. Januar 2006.
 
 5
