@@ -4,8 +4,8 @@ sr: "741.817"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/709"
 title: "Regolamento del 9 giugno 2004 concernente l'organizzazione del Fondo di sicurezza stradale"
 lang: "it"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/709/20041201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-709-20041201-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/709/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-709-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ di sicurezza stradale
 
 741.817
 
-del 9 giugno 2004 (Stato 23 novembre 2004)
+del 9 giugno 2004 (Stato 1° gennaio 2006)
 Approvato dal Consiglio federale il 1° ottobre 2004
 
 La Commissione amministrativa del Fondo di sicurezza stradale,
 visto l’articolo 6 capoverso 2 della legge del 25 giugno 19761 sul contributo alla
 prevenzione degli infortuni,
 ordina:
+
 Art. 1
 
 Organi
@@ -144,33 +145,35 @@ potrebbero essere prevenuti nell’affare per altri motivi.
 2 Se la ricusazione è contestata, decide la Commissione amministrativa ad esclusione
 
 del membro in questione.
+Art. 7
 
+Compiti del Presidente
+
+1 Il Presidente dirige le sedute della Commissione e controlla i lavori del Segreta-
+
+riato.
 2
 
 2
 
 RS 741.811
 
-Organizzazione del Fondo di sicurezza stradale
-
-Art. 7
+Organizzazione del Fondo di sicurezza stradale. Regolamento
 
 741.817
 
-Compiti del Presidente
-
-1 Il Presidente dirige le sedute della Commissione e controlla i lavori del Segretariato.
 2 Il Presidente è il diretto superiore del Segretario.
 3 Il Presidente è autorizzato a conferire mandati fino ad un ammontare di 30 000
 
 franchi e ad approvare domande di aiuto finanziario.
-4 Il Presidente è responsabile degli investimenti finanziari effettuati a breve e a medio
+4 Il Presidente è responsabile degli investimenti finanziari effettuati a breve e a
 
-termine, possibilmente senza rischi, con i contributi accumulati e non ancora versati.
-Esso informa regolarmente la Commissione amministrativa sulla situazione attuale.
-5 Il Presidente può ordinare una verifica dei conti relativi alle domande accolte presso
+medio termine, possibilmente senza rischi, con i contributi accumulati e non ancora
+versati. Esso informa regolarmente la Commissione amministrativa sulla situazione
+attuale.
+5 Il Presidente può ordinare una verifica dei conti relativi alle domande accolte
 
-una società fiduciaria.
+presso una società fiduciaria.
 Art. 8
 
 Comitato
@@ -236,9 +239,9 @@ Circolazione stradale
 
 Conto annuale/Rapporto annuale
 
-1 Il conto annuale del Fondo è esaminato da una società fiduciaria riconosciuta. Essa è
+1 Il conto annuale del Fondo è esaminato da una società fiduciaria riconosciuta. Essa
 
-nominata per la durata di una legislatura.
+è nominata per la durata di una legislatura.
 2 Dopo la revisione dei conti, il conto annuale e il rapporto annuale sono sottoposti
 
 alla Commissione amministrativa e, in seguito, al Consiglio federale per approvazione.
@@ -246,8 +249,7 @@ Art. 11
 
 Modifiche del presente regolamento
 
-Qualsiasi modifica del presente regolamento deve essere approvata dalla maggioranza
-dei membri della Commissione amministrativa e dal Consiglio federale.
+Qualsiasi modifica del presente regolamento deve essere approvata dalla maggioranza dei membri della Commissione amministrativa e dal Consiglio federale.
 Art. 12
 
 Entrata in vigore

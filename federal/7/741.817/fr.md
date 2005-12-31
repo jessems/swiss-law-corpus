@@ -4,18 +4,15 @@ sr: "741.817"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/709"
 title: "Règlement du 9 juin 2004 concernant l'organisation du Fonds de sécurité routière"
 lang: "fr"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/709/20041201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-709-20041201-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/709/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-709-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Règlement
-concernant l’organisation
-du Fonds de sécurité routière
-
 741.817
-
-du 9 juin 2004 (Etat le 23 novembre 2004)
+Règlement
+concernant l’organisation du Fonds de sécurité routière
+du 9 juin 2004 (Etat le 1er janvier 2006)
 Approuvé par le Conseil fédéral le 1er octobre 2004
 
 La Commission administrative du Fonds de sécurité routière,
@@ -68,6 +65,14 @@ b.
 à nommer un rapporteur parmi les membres de la commission ou à faire
 appel à des spécialistes externes pour examiner les demandes.
 
+Art. 3
+
+Tâches de la commission administrative
+
+1 Les attributions et les devoirs de la commission administrative émanent de l’art. 6
+
+de la loi du 25 juin 1976 sur une contribution à la prévention des accidents et de
+
 RO 2004 4629
 1
 RS 741.81
@@ -75,15 +80,9 @@ RS 741.81
 1
 
 741.817
-Art. 3
 
 Circulation routière
 
-Tâches de la commission administrative
-
-1 Les attributions et les devoirs de la commission administrative émanent de l’art. 6
-
-de la loi du 25 juin 1976 sur une contribution à la prévention des accidents et de
 l’art. 5 de l’ordonnance du 13 décembre 1976 sur une contribution financière à la
 prévention des accidents de la route2.
 2 La commission administrative assume en particulier les tâches suivantes:
@@ -142,17 +141,7 @@ motif.
 2 Si la récusation est contestée, la commission administrative décide en l’absence du
 membre concerné.
 
-2
-
-2
-
-RS 741.811
-
-Organisation du Fonds de sécurité routière
-
 Art. 7
-
-741.817
 
 Tâches du président
 
@@ -162,6 +151,17 @@ reau.
 2 Le responsable du bureau est subordonné directement au président.
 3 Le président a la compétence d’attribuer des mandats et d’agréer des demandes de
 d’aides financières jusqu’à concurrence de 30 000 francs.
+
+2
+
+2
+
+RS 741.811
+
+Organisation du Fonds de sécurité routière. R
+
+741.817
+
 4 Le président est responsable des placements financiers effectués à court et moyen
 
 termes, sans risque dans toute la mesure du possible, avec les sommes réunies et non
@@ -224,13 +224,7 @@ exécution des décisions de la commission administrative.
 2 Le bureau opère de façon autonome dans le cadre du budget prévu pour les frais
 
 administratifs.
-
-3
-
-741.817
 Art. 10
-
-Circulation routière
 
 Comptes et rapport annuels
 
@@ -241,7 +235,13 @@ Celle-ci est nommée pour une législature.
 
 sont soumis à l’approbation de la commission administrative, puis à celle du Conseil
 fédéral.
+
+3
+
+741.817
 Art. 11
+
+Circulation routière
 
 Modifications du règlement
 
