@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Ordinanza del 20 dicembre 1982 sull'assicurazione contro gli infortuni (OAINF)"
 short: "OAINF"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20050701-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione contro gli infortuni
 832.202
 
 (OAINF)
-del 20 dicembre 1982 (Stato 15 marzo 2005)
+del 20 dicembre 1982 (Stato 6 dicembre 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
@@ -46,8 +46,6 @@ alla scelta di una professione sono pure assicurate obbligatoriamente.
 in casa di educazione al lavoro nonché di rieducazione sono soggette all’obbligo
 assicurativo solamente per il periodo durante il quale sono occupate da terzi dietro
 compenso, fuori dell’istituto o della casa.
-3 I membri di comunità religiose sono soggetti all’obbligo assicurativo solamente per
-il periodo durante il quale sono occupati da terzi dietro compenso, fuori della comunità.
 
 RU 1983 38
 1
@@ -55,7 +53,10 @@ RS 830.1
 2
 RS 832.20
 3
-RS 961.01
+[RU 1978 1836, 1988 414, 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3 2363 all. n. 2,
+1993 3204, 1995 1328 all. n. 2 3517 I 12 5679, 2000 2355 all. n. 28, 2003 232, 2004 1677
+all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3]. Vedi ora la L del 17 dic. 2004
+(RS 961.01).
 4
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3914).
@@ -71,6 +72,8 @@ Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151).
 
 Assicurazione contro gli infortuni
 
+3 I membri di comunità religiose sono soggetti all’obbligo assicurativo solamente per
+il periodo durante il quale sono occupati da terzi dietro compenso, fuori della comunità.
 4 Sono infortuni professionali quelli di cui sono vittima gli assicurati giusta i capo-
 
 versi 2 e 3, occorsi sul tragitto per recarsi al lavoro o sulla via del ritorno.
@@ -100,14 +103,7 @@ essere assicurate per questa attività in particolare, a condizione che la loro 
 194715 sull’assicurazione per la vecchiaia e per i superstiti (OAVS). La rinuncia,
 munita dell’approvazione del datore di lavoro, deve essere inoltrata per iscritto
 all’assicuratore competente prima che l’assicurazione produca i suoi effetti.16
-Art. 3
 
-Persone al beneficio di privilegi secondo il diritto internazionale
-
-1 Non sono assicurati i membri del personale diplomatico delle missioni diplomati-
-
-che in Svizzera e delle missioni permanenti presso le organizzazioni internazionali
-con sede in Svizzera, i funzionari consolari di carriera in Svizzera e i familiari di
 7
 8
 9
@@ -138,6 +134,14 @@ Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151).
 
 O
 
+Art. 3
+
+Persone al beneficio di privilegi secondo il diritto internazionale
+
+1 Non sono assicurati i membri del personale diplomatico delle missioni diplomati-
+
+che in Svizzera e delle missioni permanenti presso le organizzazioni internazionali
+con sede in Svizzera, i funzionari consolari di carriera in Svizzera e i familiari di
 queste persone che fanno parte della stessa economia domestica e non sono cittadini
 svizzeri.17
 2 Se dette persone esercitano in Svizzera un’attività dipendente per conseguire un
@@ -172,16 +176,27 @@ Art. 5
 Aziende di trasporto e amministrazioni pubbliche
 
 È assicurato per un’attività temporanea o permanente all’estero:
+a.
 
 17
 18
 19
 20
 
-a.
-
 il personale delle imprese ferroviarie svizzere occupato su una delle loro
 linee;
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+RU 1983 1160
+Nuovo testo del per. giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
+
+3
+
+832.202
+
+Assicurazione contro gli infortuni
 
 b.
 
@@ -192,18 +207,8 @@ c.
 
 il personale delle amministrazioni pubbliche svizzere e delle centrali svizzere per la promozione del commercio e del turismo, occupato secondo il
 diritto svizzero.
-Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-RU 1983 1160
-Nuovo testo del per. giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 
-3
-
-832.202
 Art. 6
-
-Assicurazione contro gli infortuni
 
 Personale di datori di lavoro con sede all’estero
 
@@ -248,13 +253,6 @@ le indennità versate allo scioglimento del rapporto di lavoro, in caso di chius
 
 b.26 le rimunerazioni quali gratifiche, indennità natalizie, partecipazioni agli utili
 d’esercizio, le azioni al personale, i tantièmes, i premi di fedeltà e d’anzianità di servizio.
-Art. 827
-
-Prolungamento dell’assicurazione mediante convenzione
-
-Le convenzioni individuali o collettive con l’assicuratore relative al prolungamento
-dell’assicurazione contro gli infortuni non professionali devono essere concluse
-prima della scadenza del rapporto d’assicurazione.
 
 21
 22
@@ -262,7 +260,6 @@ prima della scadenza del rapporto d’assicurazione.
 24
 25
 26
-27
 
 4
 
@@ -273,11 +270,18 @@ guadagno, in vigore dal 1° lug. 2005 (RS 834.11).
 RS 834.1
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
-Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 
 832.202
 
 O
+
+Art. 827
+
+Prolungamento dell’assicurazione mediante convenzione
+
+Le convenzioni individuali o collettive con l’assicuratore relative al prolungamento
+dell’assicurazione contro gli infortuni non professionali devono essere concluse
+prima della scadenza del rapporto d’assicurazione.
 
 Titolo secondo: Oggetto dell’assicurazione
 Capitolo 1: In generale
@@ -328,35 +332,33 @@ Altre lesioni corporali
 
 L’assicurato ha diritto alle prestazioni anche per lesioni corporali occorsegli durante
 un esame medico ordinato dall’assicuratore o reso necessario da altre circostanze.
-Art. 11
 
-Ricadute e conseguenze tardive33
-
-Le prestazioni assicurative sono accordate anche in caso di ricadute o conseguenze
-tardive34 , i beneficiari di rendite d’invalidità dovendo tuttavia soddisfare le condizioni previste all’articolo 21 della legge.
-
+27
 28
 29
 30
 31
 32
-33
-34
 
+Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3914).
 Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3914).
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151).
-RU 1983 1160
-RU 1983 1160
 
 5
 
 832.202
+Art. 11
 
 Assicurazione contro gli infortuni
+
+Ricadute e conseguenze tardive33
+
+Le prestazioni assicurative sono accordate anche in caso di ricadute o conseguenze
+tardive34 , i beneficiari di rendite d’invalidità dovendo tuttavia soddisfare le condizioni previste all’articolo 21 della legge.
 
 Capitolo 2: Infortuni e malattie professionali
 Art. 12
@@ -408,11 +410,15 @@ Art. 1436
 Le sostanze nocive e le malattie provocate da determinati lavori ai sensi dell’articolo
 9 capoverso 1 della legge figurano nell’allegato 1.
 
+33
+34
 35
 36
 
 6
 
+RU 1983 1160
+RU 1983 1160
 Nuovo testo giusta il n. I dell’O del 20 set. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2879).
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
@@ -2165,11 +2171,11 @@ Art. 101
 
 Obbligo alle prestazioni in caso di morte di ambedue i genitori
 
-Se il padre e la madre muoiono per postumi d’infortuni assicurati, l’orfano di padre e di
-madre riceve la rendita prevista all’articolo 42 dall’assicuratore tenuto alle prestazioni
-per il secondo infortunio o, in caso di decessi simultanei, per il decesso del padre. L’assicuratore che paga la rendita riceve dall’altro assicuratore un importo corrispondente
-al valore capitalizzato della rendita, senza indennità di rincaro, dovuto per la morte
-dell’altro genitore. L’altro assicuratore si libera in tal modo dal proprio obbligo.
+Se il padre e la madre muoiono per postumi d’infortuni assicurati, l’orfano di padre e
+di madre riceve la rendita prevista all’articolo 42 dall’assicuratore tenuto alle prestazioni per il secondo infortunio o, in caso di decessi simultanei, per il decesso del
+padre. L’assicuratore che paga la rendita riceve dall’altro assicuratore un importo
+corrispondente al valore capitalizzato della rendita, senza indennità di rincaro, dovuto per la morte dell’altro genitore. L’altro assicuratore si libera in tal modo dal
+proprio obbligo.
 Art. 102
 
 Obbligo alle prestazioni in caso di malattia professionale
@@ -2199,7 +2205,6 @@ Adempimento di obblighi internazionali
 
 nell’assicurazione contro gli infortuni conformemente agli obblighi assunti dalla
 Svizzera in campo internazionale.
-
 135
 
 Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151).
@@ -2440,19 +2445,17 @@ gradi del tariffario dei premi ai sensi dell’articolo 92 capoverso 5 della leg
 nuovo esercizio contabile. Le proposte dei titolari d’azienda in vista della modifica
 della ripartizione per il prossimo esercizio contabile devono essere inoltrate entro gli
 stessi termini.146
-Art. 114
+Art. 114147
 
 Premi supplementari per le spese amministrative
 
-1 Il supplemento per le spese amministrative serve a coprire i costi ordinari degli
+1 I premi supplementari per le spese amministrative servono a coprire i costi ordinari
 
-assicuratori per la pratica dell’assicurazione contro gli infortuni, ivi compresi quelli
-per prestazioni di terzi non destinati alla cura medica, quali spese di giustizia, di
-consulenze e perizie.
-2 I supplementi per le spese amministrative degli assicuratori designati all’articolo
-68 della legge coprono le spese conformemente al capoverso 1 e non possono superare quelli dell’INSAI di oltre 15 punti percentuali.147
-3 L’Ufficio federale può chiedere agli assicuratori informazioni sulla riscossione dei
-supplementi per le spese amministrative.148
+degli assicuratori per la pratica dell’assicurazione contro gli infortuni, ivi compresi
+quelli per prestazioni di terzi non destinati alla cura medica, quali spese di giustizia,
+di consulenze e di perizie.
+2 L’Ufficio federale può chiedere agli assicuratori informazioni sulla riscossione dei
+premi supplementari per le spese amministrative.
 
 Art. 115
 
@@ -2463,19 +2466,20 @@ Salario determinante
 2. Sono riservate le deroghe seguenti:
 a.
 
-145
-146
-147
-148
-
 nessun premio va prelevato sugli assegni familiari accordati come assegni
 per i figli, per la formazione o per l’economia domestica secondo gli usi
 locali o professionali;
 
+b.148 per i praticanti, i volontari, le persone che si preparano alla scelta d’una professione e le persone occupate in centri d’apprendistato, i premi sono calcolati, dal compimento del 20° anno d’età, sulla base di un importo del 20 per
+145
+146
+147
+
 Nuovo testo del per. giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
-Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
-Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5261).
+148 Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 
 37
 
@@ -2483,29 +2487,28 @@ Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151).
 
 Assicurazione contro gli infortuni
 
-b.149 per i praticanti, i volontari, le persone che si preparano alla scelta d’una professione e le persone occupate in centri d’apprendistato, i premi sono calcolati, dal compimento del 20° anno d’età, sulla base di un importo del 20 per
 cento almeno del guadagno massimo giornaliero assicurato e, prima del
 compimento del 20° anno d’età, del 10 per cento almeno;
-c.150 per le persone occupate in centri professionali d’integrazione e nei laboratori
+c.149 per le persone occupate in centri professionali d’integrazione e nei laboratori
 per l’occupazione permanente degli invalidi, i premi sono calcolati sulla base
 di un importo corrispondente almeno a dodici volte l’importo del guadagno
 massimo giornaliero assicurato;
-d.151 nessun premio va prelevato sull’indennità giornaliera dell’assicurazione per
+d.150 nessun premio va prelevato sull’indennità giornaliera dell’assicurazione per
 l’invalidità, le indennità giornaliere dell’assicurazione militare e le indennità
-secondo la legge del 25 settembre 1952152 sulle indennità di perdita di guadagno.
+secondo la legge del 25 settembre 1952151 sulle indennità di perdita di guadagno.
 2 Per gli assicurati occupati presso più datori di lavoro, il salario è preso in conside-
 
 razione per ogni rapporto di lavoro, complessivamente comunque solo fino al raggiungimento del guadagno massimo assicurato. Se la somma dei salari supera l’importo massimo, questo deve essere ripartito tra i singoli rapporti di lavoro in base
-alla quota percentuale del guadagno.153
+alla quota percentuale del guadagno.152
 3 Se
 
 la durata dell’occupazione è inferiore ad un anno, l’importo massimo del
-guadagno assicurato è calcolato proporzionalmente.154
+guadagno assicurato è calcolato proporzionalmente.153
 
 4 Se l’assicurazione contro la disoccupazione versa indennità per lavoro ridotto,
 
 indennità per intemperie, assegni per il periodo d’introduzione o assegni di formazione, il datore di lavoro è tenuto a pagare il totale del premio dell’assicurazione
-contro gli infortuni corrispondente alla durata normale del lavoro.155
+contro gli infortuni corrispondente alla durata normale del lavoro.154
 Art. 116
 
 Annotazioni salariali e contabilità
@@ -2522,18 +2525,17 @@ malati, liquidano i conti unicamente con quest’ultima.
 salariali, i documenti contabili che ne permettano la revisione ed altri giustificativi.
 Questo termine decorre dalla fine dell’anno civile per il quale sono state eseguite le
 ultime registrazioni.
+
 149
 150
-151
 
+151
 152
 153
 154
-155
 
 38
 
-Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 Introdotta dal n. I dell’O del 21 ott. 1987 (RU 1987 1498). Nuovo testo giusta il n. I
 dell’O del 15 dic. 1997 (RU 1998 151).
 Introdotta dal n. I dell’O del 15 dic. 1997 (RU 1998 151). Nuovo testo giusta l’art. 45 n. 2
@@ -2548,7 +2550,7 @@ Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151).
 
 O
 
-Art. 117156
+Art. 117155
 
 Supplemento per pagamento rateale dei premi e interessi di mora
 
@@ -2561,7 +2563,7 @@ questo termine, deve essere prelevato un interesse mensile di mora dello 0,5 per
 3 Supplementi e interessi di mora non possono essere dedotti dal salario del lavora-
 
 tore.
-Art. 117a157
+Art. 117a156
 
 Interessi compensativi
 
@@ -2592,16 +2594,16 @@ Agricoltura, piccole aziende ed economie domestiche
 di lavoro possono, d’intesa con gli assicuratori iscritti nel registro, effettuare i
 conteggi negli uguali periodi nonché secondo le identiche regole e sulla scorta degli
 stessi documenti valevoli per l’AVS. Non è riscosso il supplemento per pagamento
-rateale dei premi158.
+rateale dei premi157.
 2 Le casse cantonali di compensazione, d’intesa con i datori di lavoro loro affiliati e
 gli assicuratori, possono, contro equo indennizzo, riscuotere i premi unitamente ai
 contributi dell’AVS. Gli articoli 131 e 132 OAVS sono applicabili per le casse di
-compensazione professionali.159
+compensazione professionali.158
 
+155
 156
 157
 158
-159
 
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
@@ -2611,15 +2613,14 @@ Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 39
 
 832.202
-Art. 119
+Art. 119159
 
 Assicurazione contro gli infortuni
 
-Premio annuo forfettario
+Premio minimo
 
-Se il datore di lavoro occupa personale unicamente a titolo occasionale o regolare
-per breve tempo, gli assicuratori possono prevedere un premio annuo forfettario. Ne
-definiscono le modalità nei tariffari.
+Gli assicuratori possono prevedere un premio minimo di 100 franchi all’anno al
+massimo per ciascuna branca dell’assicurazione obbligatoria. Tale importo comprende i premi supplementari menzionati all’articolo 92 capoverso 1 della legge.
 Art. 120
 
 Determinazione dei premi
@@ -2650,15 +2651,18 @@ Diritto di accesso
 Il diritto di accesso della persona assicurata si basa sulla legislazione concernente la
 protezione dei dati.
 
-160
-161
+159
 
+Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5261).
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3914).
 162 Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2913).
 163 Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3914).
 164 Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151).
+160
+161
 
 40
 
@@ -2776,11 +2780,11 @@ Prestazioni in caso d’infortunio e malattia
 infortuni è tenuto a versare, per la durata del trattamento ospedaliero dei postumi
 dell’infortunio, le spese di cura, il rimborso delle spese e le indennità giornaliere per
 tutto il danno alla salute. L’assicuratore-malattie versa, a titolo sussidiario, le indennità giornaliere purché non vi sia sovrassicurazione.175
-2 Se un assicurato malato s’infortuna in uno stabilimento di cura, l’assicuratore-ma-
+2 Se un assicurato malato s’infortuna in uno stabilimento di cura, l’assicuratore-
 
-lattie fornisce, per la durata del trattamento ospedaliero della malattia, le prestazioni
-assicurate per tutto il danno alla salute. L’assicuratore contro gli infortuni è liberato
-dall’obbligo di versare prestazioni per l’importo pari a quello dell’assicuratoremalattie.176
+malattie fornisce, per la durata del trattamento ospedaliero della malattia, le prestazioni assicurate per tutto il danno alla salute. L’assicuratore contro gli infortuni è
+liberato dall’obbligo di versare prestazioni per l’importo pari a quello
+dell’assicuratore-malattie.176
 170
 171
 172
@@ -3034,6 +3038,10 @@ L’ordinanza del 17 gennaio 1961197 sull’assicurazione per l’invalidità è
 come segue:
 F.
 ...
+Art. 39 bis
+...
+Art. 66
+...
 195
 196
 197
@@ -3048,10 +3056,6 @@ RS 831.201. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 O
 
-Art. 39 bis
-...
-Art. 66
-...
 Art. 76 cpv. 1 lett. e
 ...
 
@@ -3086,25 +3090,27 @@ avvertire convenientemente gli assicurati in merito al diritto di disdetta.
 
 disdetta secondo il capoverso 2 può essere data per il rischio infortunio, salvo si
 tratti d’assicurazioni sulla vita.
-
-198
-199
-
-[RU 1974 47]
-Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
-
-47
-
-832.202
 Art. 147a200
-
-Assicurazione contro gli infortuni
 
 Disposizioni transitorie relative alla modifica del 15 dicembre 1997
 
 Le prestazioni assicurative versate per gli infortuni sopraggiunti prima dell’entrata in
 vigore della presente modifica e per le malattie professionali sopravvenute prima di
 questa data sono assegnate in base al diritto previgente.
+
+198
+199
+200
+
+[RU 1974 47]
+Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
+Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151).
+
+47
+
+832.202
+
+Assicurazione contro gli infortuni
 
 Capitolo 4: Entrata in vigore
 Art. 148
@@ -3121,13 +3127,11 @@ rendite in corso dell’AVS e dell’AI sono sostituite da rendite di vecchiaia 
 d’invalidità del nuovo diritto, non si procede a un nuovo calcolo delle rendite
 complementari.
 
-200
 201
 202
 
 48
 
-Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151).
 RU 1996 3456
 RS 831.10
 
@@ -3208,6 +3212,7 @@ Glicoli nitrati (esteri nitrici die glicoli)
 Cadmio e suoi composti
 Carbammati e i loro composti
 Carburo di calcio
+Iodio
 203
 
 Diazometano
@@ -3230,13 +3235,13 @@ Idrazina e suoi derivati
 Idrogeno solforato
 Idrosilammina
 Immine di etilene
+Piombo, suoi composti e leghe
 
 Nuovo testo giusta il n. II dell’O del 15 dic. 1997 (RU 1998 151).
 
 49
 
 832.202
-Iodio
 Isocianati
 Lattice
 Manganese e suoi composti
@@ -3246,7 +3251,6 @@ Metil-etil-chetone
 
 Assicurazione contro gli infortuni
 
-Piombo, suoi composti e leghe
 Polvere d’amianto (asbesto)
 Piridina e suoi omologhi
 Polvere d’amianto (asbesto)
@@ -3308,6 +3312,8 @@ effetti radiologicamente provabili sulle ossa
 ed articolazioni, effetti sulla circolazione
 periferica)
 Malattie cagionate da radiazioni ionizzanti
+Malattie cagionate da radiazioni non
+ionizzanti (laser, microonde, raggi ultravioletti, raggi infrarossi, ecc.)
 
 50
 
@@ -3325,19 +3331,13 @@ tutti i lavori
 tutti i lavori
 
 tutti i lavori
+tutti i lavori
 
 832.202
 
 O
 
 Malattie
-
-Lavori
-
-Malattie cagionate da radiazioni non
-ionizzanti (laser, microonde, raggi ultravioletti, raggi infrarossi, ecc.)
-
-tutti i lavori
 
 b. altre malattie:
 Pneumoconiosi
@@ -3353,6 +3353,8 @@ emorragica, filariasi, lebbra, leishmaniosi,
 oncocercosi, salmonellosi, schistosomiasi,
 shigellosi, strongiloidosi, tracoma, tripanosiomasi
 
+Lavori
+
 lavori nella polvere di alluminio, di silicati, di
 grafite e di silice (quarzo), di metalli duri
 lavori nella polvere di cotone, di canapa, di
@@ -3367,7 +3369,8 @@ prodotti di animali, espongono a malattie;
 carico, scarico o trasporto di merci
 contratte durante un soggiorno fuori
 dell’Europa, per ragioni di lavoro
-contratte durante un soggiorno in regioni tropicali e subtropicali, per ragioni di lavoro
+contratte durante un soggiorno in regioni
+tropicali e subtropicali, per ragioni di lavoro
 
 51
 
@@ -3381,7 +3384,7 @@ Allegato 2204
 Calcolo dell’indennità giornaliera
 L’indennità giornaliera è calcolata conformemente alla formula seguente:
 Guadagno annuale assicurato
-× 80%
+× 80 %
 365
 
 Esempi
@@ -3411,7 +3414,7 @@ fr. 51 830.—
 Indennità giornaliera
 
 51 830
-× 80% =
+× 80 % =
 365
 
 Numero di giorni: 13
@@ -3440,7 +3443,7 @@ fr. 50 642.30
 Indennità giornaliera
 
 50 642.30
-× 80% =
+× 80 % =
 365
 
 Numero di giorni: 22
@@ -3453,7 +3456,7 @@ Totale: 22 × 111.– =
 Salario orario
 Salario di base orario
 Assegni familiari mensili
-Tredicesima mensilità 8,33%
+Tredicesima mensilità 8,33 %
 Orario di lavoro: 45 ore la settimana
 
 204
