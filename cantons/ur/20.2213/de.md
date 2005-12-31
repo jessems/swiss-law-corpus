@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "20.2213"
 title: "REGLEMENT über die Prämienverbilligung für die Krankenpflege-Grundversicherung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/90185/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/90187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18173"
 format: "pdf"
 ---
@@ -26,18 +26,21 @@ Artikel 1
 Dieses Reglement vollzieht die Vorschriften des Bundes über die Prämienverbilligung für die Krankenpflege-Grundversicherung an Versicherte in bescheidenen wirtschaftlichen Verhältnissen (Art. 65 KVG1)).
 2. Abschnitt: Zuständigkeiten
 Artikel 2
+
 Regierungsrat
-1 Der Regierungsrat übt die Aufsicht über den Vollzug der Prämienverbilligung für die Krankenpflege-Grundversicherung aus.
+
+1 Der Regierungsrat übt die Aufsicht über den Vollzug der Prämienverbilli-
+
+gung für die Krankenpflege-Grundversicherung aus.
 2 Darüber hinaus erlässt er die erforderlichen Weisungen.
+
 Artikel 3
 Amt für Gesundheit
-Das Amt für Gesundheit vollzieht die Vorschriften über die Prämienverbilligung für die Krankenpflege-Grundversicherung, soweit der Kanton hiefür zuständig ist und dieses Reglement die Aufgabe nicht einer anderen Behörde
-überträgt.
+Das Amt für Gesundheit vollzieht die Vorschriften über die Prämienverbilligung für die Krankenpflege-Grundversicherung, soweit der Kanton hiefür
+zuständig ist und dieses Reglement die Aufgabe nicht einer anderen Behörde überträgt.
 Artikel 4
 Amt für Steuern
-Das Amt für Steuern stellt dem Amt für Gesundheit für die Ermittlung des
-Anspruches auf Prämienverbilligung die Angaben über das steuerbare Einkommen und das steuerbare Vermögen der im Kanton Uri wohnhaften und
-versicherungspflichtigen natürlichen Personen zur Verfügung.
+Das Amt für Steuern stellt dem Amt für Gesundheit für die Ermittlung des Anspruches auf Prämienverbilligung die Angaben über das steuerbare Einkommen und das steuerbare Vermögen der im Kanton Uri wohnhaften und versicherungspflichtigen natürlichen Personen zur Verfügung.
 1) AB vom 22. Dezember 2000.
 2) SR 832.10
 3) RB 20.2202
@@ -50,7 +53,6 @@ versicherungspflichtigen natürlichen Personen zur Verfügung.
 Artikel 5
 Gemeindeverwaltungen
 Die zuständigen Verwaltungen der Einwohnergemeinden (Gemeindeverwaltungen) wirken im Rahmen dieses Reglementes beim Vollzug der Prämienverbilligung für die Krankenpflege-Grundversicherung mit.
-
 3. Abschnitt: Anspruchsvoraussetzungen und
 Bemessungsgrundlagen
 Artikel 6
@@ -66,8 +68,8 @@ c) die Voraussetzungen dieses Reglementes erfüllen.
 2 Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämienverbilligung.
 3 Bei Personen unter 25 Jahren, die in Ausbildung stehen und bei ihren unterhaltspflichtigen Eltern wohnen, wird der Anspruch auf Prämienverbilligung
 gemeinsam mit den Eltern berechnet.
-4 Massgebend sind die persönlichen und familiären Verhältnisse am 1. Januar des Antragsjahres. Änderungen der Verhältnisse werden in der Regel auf
-Antrag der versicherten Person ab dem Datum des Ereignisses berücksichtigt, sofern der Antrag innerhalb des anspruchbegründenden Jahres erfolgt.
+4 Massgebend sind die persönlichen und familiären Verhältnisse am 1. Januar des Antragsjahres. Änderungen der Verhältnisse werden in der Regel
+auf Antrag der versicherten Person ab dem Datum des Ereignisses berücksichtigt, sofern der Antrag innerhalb des anspruchbegründenden Jahres erfolgt.
 5 Für die Dauer der Sistierung der Versicherungspflicht (Art. 3 Abs. 4 KVG1))
 besteht kein Anspruch auf Prämienverbilligung.
 Artikel 7
@@ -172,12 +174,12 @@ Antragsformulare auf Vollständigkeit und kontrolliert die Personalien der antra
 4
 
 20. 2213
-(Mai 2004)
-2 Sie
+(Mai 2006)
+2 Sie veranlasst die antragstellenden Personen, unvollständig ausgefüllte
 
-veranlasst die antragstellenden Personen, unvollständig ausgefüllte
 Antragsformulare zu ergänzen und fehlende Beilagen beizubringen.
 3 Sie leitet die Antragsformulare an das Amt für Gesundheit weiter.
+
 Artikel 16
 
 Prüfung und Berechnung
@@ -222,28 +224,50 @@ sich nach der Verordnung über die Verwaltungsrechtspflege2).
 5
 
 20. 2213
-(Mai 2004)
+(Mai 2006)
 
-Artikel 20 Auszahlung
+Artikel 201) Auszahlung
+a) Grundsatz
 1 Ist der Entscheid des Amtes für Gesundheit rechtskräftig, veranlasst dieses die Auszahlung der Prämienverbilligung.
-2 Die Auszahlung der Prämienverbilligung erfolgt an die antragstellende Person in einem Betrag und bargeldlos an eine inländische Zahlungsadresse.
-Bei Personen, die Ergänzungsleistungen zur AHV/IV beziehen, wird die Prämienverbilligung der Ausgleichskasse des Kantons Uri, und bei jenen, die
-wirtschaftliche Sozialhilfe beziehen, der entsprechenden Sozialhilfebehörde
-ausgerichtet.
+2 Die Auszahlung erfolgt grundsätzlich an die antragstellende Person in einem Betrag und bargeldlos an eine inländische Zahlungsadresse.
 3 Personen, die der Quellensteuer unterliegen, können die Auszahlung auf
 den Zeitpunkt des Erlöschens der Aufenthaltsbewilligung verlangen.
 4 Für Leistungen, die nach diesem Reglement ausgerichtet werden, sind
-weder Vergütungs- noch Verzugszinsen geschuldet. Beträge unter 50 Franken werden nicht ausbezahlt.1)
+weder Vergütungs- noch Verzugszinsen geschuldet.
+5 Beiträge unter 50 Franken werden nicht ausbezahlt.
+Artikel 20a2) b) an den Versicherer
+1 Zur Gewährleistung der zweckmässigen Verwendung der Prämienverbilli-
+
+gung kann der Versicherer, bei dem fällige Prämien für die KrankenpflegeGrundversicherung ausstehen, beim Amt für Gesundheit die Auszahlung im
+Einzelfall an sich beantragen.
+2 Die Auszahlung an den Versicherer kann nur insoweit erfolgen, als ausstehende Prämien für die Krankenpflege-Grundversicherung erfolglos gemahnt
+wurden und das Betreibungsbegehren hiefür gestellt worden ist.
+Artikel 20b2) c) an andere Dritte
+1 Bei Personen, die Ergänzungsleistungen zur AHV/IV beziehen, wird die
+Prämienverbilligung an die Ausgleichskasse des Kantons Uri ausbezahlt.
+2 Die Auszahlung für Personen, die wirtschaftliche Sozialhilfe beziehen, erfolgt an die entsprechende Sozialhilfebehörde.
 Artikel 21
 
 Mitwirkungspflicht
 a) der anspruchsberechtigten Personen
 Personen, die Anspruch auf Prämienverbilligung erheben, sowie ihre gesetzlichen oder bevollmächtigten Vertreter haben den mit dem Vollzug dieses Reglementes beauftragten Behörden die nötigen Auskünfte vollständig
 und wahrheitsgetreu zu erteilen, nötigenfalls zu belegen und eingetretene
-Änderungen umgehend mitzuteilen. Soweit erforderlich, haben sie Behörden
-und Institutionen zur Auskunftserteilung zu ermächtigen.
+Änderungen umgehend mitzuteilen. Soweit erforderlich, haben sie Behörden und Institutionen zur Auskunftserteilung zu ermächtigen.
 Artikel 22 b) der Versicherer
 Die Versicherer geben dem Amt für Gesundheit auf Anfrage kostenlos Auskünfte und Unterlagen, die für die Festsetzung der Prämienverbilligung notwendig sind.
+
+1) Fassung gemäss RRB vom 29. November 2005, in Kraft gesetzt auf den 1. Januar 2006
+
+(AB vom 16. Dezember 2005).
+2) Eingefügt durch RRB vom 29. November 2005, in Kraft gesetzt auf den 1. Januar 2006
+
+(AB vom 16. Dezember 2005).
+
+6
+
+20. 2213
+(Mai 2006)
+
 5. Abschnitt: Weitere Bestimmungen
 Artikel 23 Übergang des Rechtsanspruchs
 Soweit im Rahmen der Sozialhilfe Krankenkassen-Prämien bezahlt werden,
@@ -251,22 +275,10 @@ geht der Anspruch auf Prämienverbilligung auf das zuständige Gemeinwesen über
 Artikel 24 Rückerstattung
 1 Leistungen aufgrund dieses Reglementes, die zu Unrecht ausgerichtet
 wurden, sind vom Amt für Gesundheit bei den Personen, Behörden oder Institutionen, die sie bezogen haben, zurückzufordern.
-1) Fassung gemäss RRB vom 2. Dezember 2003, in Kraft gesetzt auf den 1. Januar 2004
-
-(AB vom 12. Dezember 2003).
-
-6
-
-20. 2213
-(Mai 2004)
-2 Der Rückforderungsanspruch verjährt innert eines Jahres nach dem Zeit-
-
-punkt, in dem das Amt für Gesundheit vom Sachverhalt Kenntnis erhielt.
+2 Der Rückforderungsanspruch verjährt innert eines Jahres nach dem Zeitpunkt, in dem das Amt für Gesundheit vom Sachverhalt Kenntnis erhielt.
 3 Der Rückforderungsanspruch verwirkt in der Regel fünf Jahre nach der
-
 Auszahlung. Wurde die unrechtmässige Auszahlung durch eine strafbare
-Handlung verursacht, für welche eine längere strafrechtliche Verjährungsfrist
-gilt, so ist diese Frist auch für die Verwirkung des Anspruches auf Rückforderung der Prämienverbilligung massgebend.
+Handlung verursacht, für welche eine längere strafrechtliche Verjährungsfrist gilt, so ist diese Frist auch für die Verwirkung des Anspruches auf Rückforderung der Prämienverbilligung massgebend.
 
 6. Abschnitt: Übergangs- und Schlussbestimmungen
 Artikel 25 Aufhebung bisherigen Rechts
