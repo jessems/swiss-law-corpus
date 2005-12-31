@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.17"
 title: "Vereinbarung über die Erfüllung polizeilicher Aufgaben auf dem Gebiet der Stadt St.Gallen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/78230/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/78232/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15693"
 format: "pdf"
 ---
@@ -84,25 +84,24 @@ Art. 10. 8
 1 Die Änderung bestehender Zuständigkeiten und die Übertragung neuer
 Aufgaben bedürfen der vorherigen Absprache zwischen der Regierung des
 Kantons St.Gallen und dem Stadtrat St.Gallen.
-Art. 11. 9
+Art. 11.9
 1 Der Kanton St.Gallen leistet der Stadt St.Gallen für die Erfüllung der
 übertragenen kantonalen Polizeiaufgaben eine jährliche Entschädigung von
-Fr. 8 639 400.-.
+Fr. 8 402 700.-.
 2
-Die Entschädigung wird jährlich um die prozentuale Veränderung des
-durchschnittlichen Besoldungsaufwandes für die Kantonspolizei je
-Personaleinheit angepasst.
-3 Der Kanton St.Gallen überweist 90 Prozent der Entschädigung gemäss dem
-Voranschlag bis Ende Juni des laufenden Jahres, den Rest gemäss
-Rechnungsabschluss bis Ende Januar des folgenden Jahres.
+Massgebend ist der Stand des Landesindexes der Konsumentenpreise vom
+Juni 200510. Die Entschädigung wird jährlich dem Indexstand vom Juni des
+der Fälligkeit vorangehenden Jahres angepasst.
+3 Der Kanton St.Gallen überweist die Entschädigung bis 30. Juni.
 4
-Die Entschädigung wird alle vier Jahre überprüft, erstmals auf den
-Voranschlag 2006 hin. Vorbehalten bleibt eine vorzeitige Anpassung der
+Die Entschädigung wird alle vier Jahre überprüft, nächstmals mit dem
+Voranschlag 2010. Vorbehalten bleibt eine vorzeitige Anpassung der
 Entschädigung bei Änderungen nach Art. 10 dieser Vereinbarung.
 
 IV. Übertritt von Angehörigen der Stadtpolizei in die Kantonspolizei
 Art. 12.
-1 Geeigneten Angehörigen der Stadtpolizei steht bei Bedarf der Übertritt in
+1
+Geeigneten Angehörigen der Stadtpolizei steht bei Bedarf der Übertritt in
 die Dienststelle Stadtfahndung der Kantonspolizei offen.
 2
 Der Anteil ehemaliger Angehöriger der Stadtpolizei in der Dienststelle
@@ -114,7 +113,7 @@ Angehörige der Stadtpolizei können auf bestimmte Zeit als Praktikanten bei
 der Kriminalpolizei der Kantonspolizei beschäftigt werden.
 2 Sie unterstehen in den dienstlichen Belangen dem kantonalen
 Polizeikommando. Für den Schaden, den sie Dritten widerrechtlich zufügen,
-haftet der Kanton nach Verantwortlichkeitsgesetz10.
+haftet der Kanton nach Verantwortlichkeitsgesetz11.
 3
 Im übrigen untersteht das Dienstverhältnis der Praktikanten dem städtischen
 Personalrecht. Die Entlöhnung erfolgt durch die Stadt.
@@ -128,16 +127,17 @@ zweijährigen Frist auf Ende eines Jahres gekündigt werden, erstmals auf den
 Art. 15.
 1
 Die Vereinbarung betreffend das Verhältnis zwischen der Kantonspolizei
-und der Stadtpolizei St.Gallen vom 28. Dezember 197811 wird aufgehoben.
+und der Stadtpolizei St.Gallen vom 28. Dezember 197812 wird aufgehoben.
 Art. 16.
 1 Diese Vereinbarung wird rückwirkend ab 1. Juli 1980 angewendet.
 2 Die Vergütung für die Durchführung des Verkehrsunterrichts in den
 städtischen Schulen, die Führung des Bezirksgefängnisses St.Gallen und die
 Erfüllung der in der Einführungsverordnung zum Bundesgesetz über den
-Strassenverkehr12 übertragenen Aufgaben wird rückwirkend ab 1. Januar
+Strassenverkehr13 übertragenen Aufgaben wird rückwirkend ab 1. Januar
 1980 entrichtet.
 
-Schlussbestimmung des II. Nachtrags vom 5. September 199513
+Schlussbestimmung des II. Nachtrags vom 5. September 199514
+
 II.
 Angewendet werden:
 a) Art. 11 Abs. 1 erster Satz sowie Abs. 2 und 3 ab 1. Januar 1991;
@@ -145,7 +145,8 @@ b) Art. 11 Abs. 1 zweiter Satz und Abs. 4 ab 1. Januar 1994.
 
 1 nGS 16-66. In Vollzug ab 1. Juli 1980. Geändert durch Nachtrag vom
 9. August 1983, nGS 19-8; II. Nachtrag vom 5. September 1995, nGS 30-98;
-III. Nachtrag vom 26. Juni 2001, nGS 36-70.
+III. Nachtrag vom 26. Juni 2001, nGS 36-70; IV. Nachtrag vom
+30. November 2006, nGS 42-18.
 2 sGS 451.1.
 3 Fassung gemäss Nachtrag.
 4 Strassenverkehr, SR 741; EV zum eidg Strassenverkehrsgesetz, sGS
@@ -159,8 +160,9 @@ Strassenverkehrsgesetz, sGS 711.1; Art. 4 der VV zur eidgenössischen
 Sprengstoffgesetzgebung, sGS 452.4; Art. 4 der VV zur Gesetzgebung über
 die Arbeit in Industrie, Gewerbe und Handel, sGS 511.11.
 8 Fassung gemäss III. Nachtrag.
-9 Fassung gemäss III. Nachtrag.
-10 sGS 161.1.
-11 nGS 13-120 (sGS 451.17).
-12 sGS 711.1.
-13 nGS 30-98.
+9 Fassung gemäss IV. Nachtrag.
+10 99,5 Punkte (Basis Dezember 2005).
+11 sGS 161.1.
+12 nGS 13-120 (sGS 451.17).
+13 sGS 711.1.
+14 nGS 30-98.
