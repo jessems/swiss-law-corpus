@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20050701-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 12 luglio 2005)
+del 25 novembre 1998 (Stato 13 dicembre 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43 e 47 della legge del 21 marzo 19971 sull’organizzazione del
@@ -66,9 +66,9 @@ Organizzazione dell’Amministrazione federale
 Proposte, dibattiti e annotazioni su informazioni
 (art. 14, 15, 17 LOGA)
 
-1 Di massima, il Consiglio federale decide in base a proposte scritte e dopo la
+1 Di massima, il Consiglio federale decide in base a proposte scritte e dopo la con-
 
-conclusione della procedura di corapporto (art. 5).
+clusione della procedura di corapporto (art. 5).
 2 Il diritto di proposta spetta ai membri del Consiglio federale, nonché, per gli affari
 
 della Cancelleria federale, al cancelliere.
@@ -290,8 +290,7 @@ dirigono negoziando gli obiettivi e i risultati da conseguire;
 
 b.
 
-valutano periodicamente le prestazioni delle unità amministrative e dei
-collaboratori;
+valutano periodicamente le prestazioni delle unità amministrative e dei collaboratori;
 
 c.
 
@@ -324,8 +323,7 @@ federale centrale
 funzione dell’importanza dell’affare.
 2 Di massima, l’attribuzione è effettuata all’unità presso cui è concentrata la necessa-
 
-ria competenza politica e materiale. L’attribuzione a unità al di sotto del livello
-dell’ufficio è effettuata soltanto in casi eccezionali, debitamente motivati.
+ria competenza politica e materiale. L’attribuzione a unità al di sotto del livello dell’ufficio è effettuata soltanto in casi eccezionali, debitamente motivati.
 3 Eccezionalmente, un affare viene sottoposto all’unità superiore per decisione o per
 ottenere istruzioni se la sua importanza o la sua complessità particolare lo richiede.
 
@@ -400,8 +398,7 @@ Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
-rie previste dalla legge federale del 6 ottobre 19899 sulle finanze della
-Confederazione e dalla relativa ordinanza dell’11 giugno 199010;
+rie previste dalla legge federale del 6 ottobre 19899 sulle finanze della Confederazione e dalla relativa ordinanza dell’11 giugno 199010;
 b.
 
 pianificazioni specifiche relative a singoli ambiti della politica della Confederazione o a settori di questi ambiti;
@@ -410,12 +407,10 @@ c.
 
 se necessario, ulteriori pianificazioni.
 
-3 Le
+3 Le pianificazioni materiali e le pianificazioni finanziarie vengono armonizzate nel-
 
-pianificazioni materiali e le pianificazioni finanziarie vengono armonizzate
-nella misura del possibile dal punto di vista temporale e materiale. Le singole sfere
-di competenza sono raggruppate in ambiti politici.
-
+la misura del possibile dal punto di vista temporale e materiale. Le singole sfere di
+competenza sono raggruppate in ambiti politici.
 4 La Cancelleria federale prepara i piani materiali secondo il capoverso 2 lettera a.
 
 L’Amministrazione federale delle finanze prepara il preventivo e il piano finanziario. A tal fine, collaborano con i dipartimenti.
@@ -814,11 +809,9 @@ completi e un rapporto.
 2 Nel rapporto, oltre a descrivere lo svolgimento e i risultati dell’inchiesta, formula
 
 proposte sul seguito del procedimento.
-3 L’autorità
+3 L’autorità che ordina l’inchiesta informa del risultato le autorità e le persone coin-
 
-che ordina l’inchiesta informa del risultato le autorità e le persone
-coinvolte nell’inchiesta amministrativa.
-
+volte nell’inchiesta amministrativa.
 21
 22
 
@@ -971,7 +964,6 @@ Art. 31
 
 autorizzazioni secondo l’articolo 271 numero 1 del Codice penale27 a compiere atti
 per conto di uno Stato estero.
-
 24
 25
 26
@@ -980,7 +972,8 @@ per conto di uno Stato estero.
 14
 
 Abrogata dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
-RS 172.062
+[RU 1991 1632, 1996 1651 art. 22. RU 2005 4103 art. 22]. Vedi ora l’O del 17 ago. 2005
+sulla consultazione (RS 172.061.1).
 Nuovo testo giusta il n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 433).
 RS 311.0
@@ -1008,9 +1001,9 @@ Gestione con mandato di prestazioni e budget globale (GEMAP)
 (art. 44 LOGA)
 
 Art. 33
-1 Per le unità GEMAP secondo l’articolo 7 capoverso 3 si applicano le seguenti
+1 Per le unità GEMAP secondo l’articolo 7 capoverso 3 si applicano le seguenti con-
 
-condizioni quadro minime:
+dizioni quadro minime:
 a.
 
 in base al mandato di prestazioni del Consiglio federale, i dipartimenti concludono con ogni unità GEMAP una convenzione annuale sulle prestazioni.
@@ -1114,11 +1107,12 @@ in vigore dal 1° feb. 2001 (RS 172.215.1), l’art. 13 n. 1 dell’O del 28 set
 concernente l’organizzazione dell’Istituto svizzero per gli agenti terapeutici (RS 812.216),
 dal n. II delle O del 10 apr. 2002 (RU 2002 1155) del 21 ago. 2002 (RU 2002 2827),
 dal n. II 1 dell’O del 25 giu. 2003 (RU 2003 2122), dall’all. all’O del 7 mar. 2003
-sull’Organizzazione del DDPS (RS 172.214.1), dal n. I dell’O del 19 dic. 2003
-(RU 2004 301) dal n. II 1 dell’all. all’O del 19 nov. 2003 sul settore dei PF
+sull’Organizzazione del DDPS (RS 172.214.1), dall’art. 2 dell’O del 19 dic. 2003
+(RU 2004 301), dal n. II 1 dell’all. all’O del 19 nov. 2003 sul settore dei PF
 (RS 414.110.3), dal n. II dell’O del 18 ago. 2004 (RU 2004 4123), dal n. 7 dell’all. all’O
-del 3 nov. 2004 (RU 2004 4813), dal n. I 1 dell’O del 10 dic. 2004 (RU 2004 5257) e dal
-n. 2 dell'all. all'O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+del 3 nov. 2004 (RU 2004 4813), dal n. II 1 dell’O del 10 dic. 2004 (RU 2004 5257), dal
+n. 2 dell’all. all’O del 27 apr. 2005 (RU 2005 2885) e dal n. II 1 dell’O del 26 ott. 2005,
+in vigore dal 1° gen. 2006 (RU 2005 5441).
 
 17
 
@@ -1561,10 +1555,6 @@ Ufficio federale dell’aviazione civile
 Bundesamt für Zivilluftfahrt
 Office fédéral de l’aviation civile
 Uffizi federal d’aviatica civila
-Ufficio federale delle acque e della geologia
-Bundesamt für Wasser und Geologie
-Office fédéral des eaux et de la géologie
-Uffizi federal per aua e geologia
 Ufficio federale dell’energia
 Bundesamt für Energie
 Office fédéral de l’énergie
@@ -1577,10 +1567,14 @@ Ufficio federale delle comunicazioni
 Bundesamt für Kommunikation
 Office fédéral de la communication
 Uffizi federal da communicaziun
-Ufficio federale dell’ambiente, delle foreste e del paesaggio
-Bundesamt für Umwelt, Wald und Landschaft
-Office fédéral de l’environnement, des forêts et du paysage
-Uffizi federal d’ambient, guaud e cuntrada
+Ufficio federale dell’ambiente
+Bundesamt für Umwelt
+Office fédéral de l’environnement
+Uffizi federal d’ambient
+Ufficio federale dello sviluppo territoriale
+Bundesamt für Raumentwicklung
+Office fédéral du développement territorial
+Uffizi federal da svilup dal territori
 
 28
 
@@ -1588,10 +1582,6 @@ Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
-Ufficio federale dello sviluppo territoriale
-Bundesamt für Raumentwicklung
-Office fédéral du développement territorial
-Uffizi federal da svilup dal territori
 2. Unità dell’Amministrazione federale decentralizzata:
 Ne fanno parte segnatamente:
 Ufficio d’inchiesta sugli infortuni aeronautici e Ufficio d’inchiesta sugli
