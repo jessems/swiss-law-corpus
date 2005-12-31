@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/746"
 title: "Ordonnance du 17 novembre 2004 sur les recueils du droit fédéral et la Feuille fédérale (Ordonnance sur les publications officielles, OPubl)"
 short: "OPubl"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/746/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-746-20050101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/746/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-746-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et la Feuille fédérale
 170.512.1
 
 (Ordonnance sur les publications officielles, OPubl)
-du 17 novembre 2004 (Etat le 14 décembre 2004)
+du 17 novembre 2004 (Etat le 13 décembre 2005)
 
 Le Conseil fédéral suisse,
 vu la loi du 18 juin 2004 sur les publications officielles (LPubl)1,
@@ -45,9 +45,9 @@ Art. 2
 
 Traités internationaux de portée mineure
 
-Les traités internationaux de portée mineure (art. 7a, al. 2, de la loi du 21.3.1997 sur
-l’organisation du gouvernement et de l’administration2) sont publiés dans le RO à
-titre exceptionnel (art. 3, al. 3, LPubl):
+Les traités internationaux de portée mineure (art. 7a, al. 2, de la loi du 21 mars 1997
+sur l’organisation du gouvernement et de l’administration2) sont publiés dans le RO
+à titre exceptionnel (art. 3, al. 3, LPubl):
 a.
 
 s’ils concernent les droits et les devoirs de particuliers;
@@ -172,7 +172,7 @@ Section 3
 Informations sur les textes juridiques non publiés
 
 Art. 8
-1 La Délégation des Commissions de gestion (art. 53 de la loi du 13.12.2002 sur le
+1 La Délégation des Commissions de gestion (art. 53 de la loi du 13 déc. 2002 sur le
 
 Parlement3) doit recevoir des informations sur les titres et sur le contenu des actes et
 des traités internationaux qui, en vertu de l’art. 6 LPubl, ne sont pas publiés.
@@ -238,9 +238,8 @@ En cas de publication sous la forme d’un renvoi au sens de l’art. 5 LPubl, l
 compétent quant au fond doit:
 a.
 
-veiller à ce que les textes auxquels on renvoie soient disponibles à tout
-moment dans les langues officielles requises à compter de la date de la
-publication dans le RO et à ce qu’une éventuelle version en ligne soit accessible gratuitement;
+veiller à ce que les textes auxquels on renvoie soient disponibles à tout moment dans les langues officielles requises à compter de la date de la publication dans le RO et à ce qu’une éventuelle version en ligne soit accessible
+gratuitement;
 
 b.
 
@@ -354,9 +353,9 @@ Art. 15
 
 Non-publication du tarif des douanes
 
-1 Le tarif des douanes (annexe de la loi du 9.10.1986 sur le tarif des douanes4) et les
+1 Le tarif des douanes (annexe de la loi du 9 oct. 1986 sur le tarif des douanes4) et
 
-autres actes qui contiennent pour l’essentiel des parties de ce tarif peuvent ne pas
+les autres actes qui contiennent pour l’essentiel des parties de ce tarif peuvent ne pas
 être publiés dans le RS, ou n’y être publiés qu’en partie.
 2 Lorsqu’on ne publie pas un acte dans le RS, on le mentionne dans ce dernier en
 
@@ -541,9 +540,7 @@ Art. 26
 
 Editions distinctes dans chacune des langues officielles
 
-Les publications dans le RO, dans le RS, dans la Feuille fédérale ainsi que les
-répertoires, les tables des matières et les index correspondants paraissent dans des
-éditions distinctes, dans chacune des trois langues officielles.
+Les publications dans le RO, dans le RS, dans la Feuille fédérale ainsi que les répertoires, les tables des matières et les index correspondants paraissent dans des éditions distinctes, dans chacune des trois langues officielles.
 Art. 27
 
 Instructions destinées aux utilisateurs de publications électroniques
@@ -607,20 +604,18 @@ Textes du droit interne
 vent être disponibles:
 a.
 
-au début de la consultation des offices (art. 4 de l’O du 25.11.1998 sur
+au début de la consultation des offices (art. 4 de l’O du 25 nov. 1998 sur
 l’organisation du gouvernement et de l’administration, OLOGA7), en allemand et en français: les projets d’actes qui font l’objet d’une consultation ou
 à l’appui desquels un message est rédigé;
 
 b.
 
 à l’ouverture de la procédure de co-rapport (art. 5 OLOGA), en allemand et
-en français: les autres projets d’actes et les autres textes qui doivent être
-publiés en vertu de la LPubl;
+en français: les autres projets d’actes et les autres textes qui doivent être publiés en vertu de la LPubl;
 
 c.
 
-le jour où le Conseil fédéral prend sa décision: la version italienne des
-textes.
+le jour où le Conseil fédéral prend sa décision: la version italienne des textes.
 
 2 Afin que les textes visés à l’al. 2, let. e, LPubl puissent être publiés à temps, ils
 
@@ -671,10 +666,10 @@ Art. 33
 
 cantons sont publiées dans le RO à la même date que l’arrêté de validation, qui
 paraît dans la Feuille fédérale.
-2 Les lois fédérales et les arrêtés fédéraux sujets ou soumis au référendum sont pu-
+2 Les lois fédérales et les arrêtés fédéraux sujets ou soumis au référendum sont
 
-bliés dans le RO à l’expiration du délai référendaire, s’il n’a pas été utilisé, ou après
-leur acceptation par le peuple.
+publiés dans le RO à l’expiration du délai référendaire, s’il n’a pas été utilisé, ou
+après leur acceptation par le peuple.
 3 Les ordonnances de l’Assemblée fédérale sont publiées dans le RO immédiatement
 
 après leur adoption.
@@ -708,10 +703,7 @@ Art. 34
 
 Desserte de base
 
-La desserte de base visée à l’art. 17 LPubl porte sur les textes qui doivent être
-publiés en vertu de la LPubl et sur les outils de recherche essentiels comme les
-répertoires, les tables des matières, les index et les systèmes de recherche en texte
-intégral.
+La desserte de base visée à l’art. 17 LPubl porte sur les textes qui doivent être publiés en vertu de la LPubl et sur les outils de recherche essentiels comme les répertoires, les tables des matières, les index et les systèmes de recherche en texte intégral.
 Art. 35
 
 Obtention de données pour un usage personnel
@@ -726,9 +718,9 @@ Obtention de données à des fins d’exploitation
 1 Quiconque entend exploiter des textes publiés dans les recueils du droit fédéral ou
 
 dans la Feuille fédérale (données) peut se faire fournir les données en question par la
-Chancellerie fédérale, contre le paiement d’un émolument, sous une forme électronique structurée. La perception des émoluments est régie par l’ordonnance de la
-Chancellerie fédérale du 24 juin 1999 concernant les taxes de transmission de données juridiques9. Nul n’a le droit d’exiger une mise en forme des données conforme
-à ses besoins.
+Chancellerie fédérale, contre le paiement d’un émolument, sous une forme électronique structurée. La perception des émoluments est régie par l’ordonnance du
+23 novembre 2005 sur les émoluments des publications9.10 Nul n’a le droit d’exiger
+une mise en forme des données conforme à ses besoins.
 2 Le téléchargement de données en ligne à des fins d’exploitation est gratuit.
 
 Art. 37
@@ -740,6 +732,7 @@ Exigences relatives à l’exploitation de données
 ces suivantes:
 
 9
+10
 
 a.
 
@@ -753,26 +746,26 @@ distinguent clairement des commentaires ou des adjonctions analogues;
 c.
 
 les données doivent être assorties de la remarque suivante: «Ceci n’est pas
-une publication officielle. Seule la publication opérée par la Chancellerie
-fédérale fait foi»;
+une publication officielle. Seule la publication opérée par la Chancellerie fédérale fait foi»;
 
 d.
 
 les indications données par la Chancellerie fédérale au sujet de la qualité des
 données fournies doivent aussi être publiées;
 
-e.
-
-ni la publicité, ni l’emballage, pas plus que le support de données et le média
-électronique, ne doivent donner l’impression qu’il s’agit d’une publication
-officielle.
-RS 172.041.12
+RS 172.041.11
+Nouvelle teneur de la phrase selon l’art. 8 al. 2 de l’O du 23 nov. 2005 sur les émoluments des publications, en vigueur le 1er janv. 2006 ( RS 172.041.11).
 
 11
 
 170.512.1
+e.
 
 Publications officielles
+
+ni la publicité, ni l’emballage, pas plus que le support de données et le média
+électronique, ne doivent donner l’impression qu’il s’agit d’une publication
+officielle.
 
 2 Quiconque se procure des données conformément à l’art. 36 ne peut les retrans-
 
@@ -835,23 +828,20 @@ ment.
 2 La version imprimée du RS est vendue par l’OFCL sous forme de collection com-
 
 plète ou de parties distinctes. Les abonnés reçoivent également les suppléments.
+
+12
+
+170.512.1
+
+Ordonnance
+
 Art. 41
 
 Emoluments
 
 La perception des émoluments pour les abonnements à l’édition imprimée du RO, du
 RS et de la Feuille fédérale ainsi que pour la vente de tirés à part est régie par
-l’ordonnance du 21 décembre 1994 sur les émoluments de l’OCFIM10.
-10
-
-12
-
-RS 172.041.11
-
-170.512.1
-
-Ordonnance
-
+l’ordonnance du 21 décembre 1994 sur les émoluments de l’OCFIM11.
 Art. 42
 
 Remise gratuite
@@ -871,8 +861,7 @@ Confédération en accord avec la Chancellerie fédérale;
 
 c.
 
-les services de l’administration du Parlement désignés en accord avec la
-direction des Services du Parlement;
+les services de l’administration du Parlement désignés en accord avec la direction des Services du Parlement;
 
 d.
 
@@ -909,8 +898,7 @@ Confédération en accord avec la Chancellerie fédérale;
 
 d.
 
-les services de l’administration du Parlement désignés en accord avec la
-direction des Services du Parlement;
+les services de l’administration du Parlement désignés en accord avec la direction des Services du Parlement;
 
 e.
 
@@ -923,6 +911,17 @@ les tirés à part qu’un par un et que dans des cas précis.
 4 La Chancellerie fédérale autorise d’autres remises gratuites au sens des al. 1 à 3 si
 
 les circonstances le justifient.
+
+11
+
+[RO 1995 153. RO 2005 5433 art. 8 al. 1 let. a]. Voir actuellement l’O du 23 nov. 2005
+sur les émoluments des publications (RS 172.041.11).
+
+13
+
+170.512.1
+
+Publications officielles
 
 Chapitre 6
 
@@ -942,11 +941,6 @@ a.
 b.
 
 à respecter les principes énoncés aux art. 9 et 10.
-13
-
-170.512.1
-
-Publications officielles
 
 2 Elle désigne le service chargé des publications au sens de la LPubl et fixe ses attri-
 
@@ -994,29 +988,29 @@ I
 Sont abrogées:
 1.
 
-l’ordonnance du 15 juin 1998 sur les publications officielles11;
+l’ordonnance du 15 juin 1998 sur les publications officielles12;
 
 2.
 
 l’ordonnance du 8 avril 1998 concernant la publication électronique de
-données juridiques12.
+données juridiques13.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-1. Ordonnance du 7 juin 1937 sur le registre du commerce13
+1. Ordonnance du 7 juin 1937 sur le registre du commerce14
 Art. 119
 ...
 
 2. Ordonnance du 3 décembre 1954 sur les émoluments en matière
-de registre du commerce14
+de registre du commerce15
 Art. 15, al. 1, ch. 6 et 7, et al. 3
 ...
 
-11
 12
 13
 14
+15
 
 [RO 1998 1526, 2000 1294]
 [RO 1998 1492]
