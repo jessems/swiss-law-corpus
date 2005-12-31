@@ -4,8 +4,8 @@ sr: "784.106.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/514_514_514"
 title: "Verordnung des Bundesamtes für Kommunikation vom 22. Dezember 1997 über Gebühren im Fernmeldebereich"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/514_514_514/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-514_514_514-20040101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/514_514_514/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-514_514_514-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.106.11
 
-vom 22. Dezember 1997 (Stand am 22. Dezember 2003)
+vom 22. Dezember 1997 (Stand am 29. November 2005)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 29 der Verordnung vom 6. Oktober 19971 über Gebühren im
@@ -54,11 +54,11 @@ SR 784.106.12
 3
 Fassung gemäss Ziff. I der V des BAKOM vom 10. Dez. 2003 (AS 2003 4779).
 4
-Eingefügt durch Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 385). Fassung
-gemäss Ziff. I der V des BAKOM vom 10. Dez. 2003 (AS 2003 4779).
+Eingefügt durch Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 385).
+Fassung gemäss Ziff. I der V des BAKOM vom 10. Dez. 2003 (AS 2003 4779).
 5
-Eingefügt durch Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 385). Fassung
-gemäss Ziff. I der V des BAKOM vom 10. Dez. 2003 (AS 2003 4779).
+Eingefügt durch Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 385).
+Fassung gemäss Ziff. I der V des BAKOM vom 10. Dez. 2003 (AS 2003 4779).
 
 1
 
@@ -91,6 +91,14 @@ Prüfung zum Erwerb des beschränkt gültigen Betriebszeugnisses
 für die Sportschifffahrt (Short Range Certificate)8
 
 Die Prüfungsgebühren betragen:
+
+6
+7
+8
+9
+
+2
+
 a.
 
 Grundgebühr 90 Franken;
@@ -112,7 +120,16 @@ e.
 theoretisches Fach «Abgabe und Aufnahme von GMDSS-Meldungen»
 35 Franken.
 
+SR 784.102.1
+Aufgehoben durch Ziff. I der V des BAKOM vom 10. Dez. 2003 (AS 2003 4779).
+Fassung gemäss Ziff. I der V des BAKOM vom 14. Juni 2002 (AS 2002 2128).
+Fassung gemäss Ziff. I der V vom 17. April 2000 (AS 2000 1099).
+
+Gebühren im Fernmeldebereich - V des BAKOM
+
 Art. 7
+
+784.106.11
 
 Prüfung zum Erwerb des Allgemeinen Betriebszeugnisses für die
 Sportschifffahrt (Long Range Certificate)10
@@ -121,27 +138,7 @@ Sportschifffahrt (Long Range Certificate)10
 
 a.
 
-6
-7
-8
-9
-10
-
-2
-
 Grundgebühr 90 Franken;
-
-SR 784.102.1
-Aufgehoben durch Ziff. I der V des BAKOM vom 10. Dez. 2003 (AS 2003 4779).
-Fassung gemäss Ziff. I der V des BAKOM vom 14. Juni 2002 (AS 2002 2128).
-Fassung gemäss Ziff. I der V vom 17. April 2000 (AS 2000 1099).
-Fassung gemäss Ziff. I der V des BAKOM vom 6. Dez. 2000 (AS 2000 3034).
-
-Gebühren im Fernmeldebereich - V des BAKOM
-
-2
-
-784.106.11
 
 b.
 
@@ -149,50 +146,42 @@ praktische Prüfung 100 Franken;
 
 c.
 
-theoretisches Fach “Reglemente und Bestimmungen“ 40 Franken;
+theoretisches Fach «Reglemente und Bestimmungen» 40 Franken;
 
 d.
 
-theoretisches Fach “GMDSS-Verfahren, Verbindungsaufnahme, Verkehrsabwicklung“ 35 Franken;
+theoretisches Fach «GMDSS-Verfahren, Verbindungsaufnahme, Verkehrsabwicklung» 35 Franken;
 
 e.
 
-theoretisches Fach “Abgabe und Aufnahme von GMDSS-Meldungen“
-35 Franken. 11
+theoretisches Fach «Abgabe und Aufnahme von GMDSS-Meldungen»
+35 Franken.11
 
-Die Gebühren für die Zusatzprüfung betragen:
-a.
+2 Die Gebühren für die Zusatzprüfung betragen:
 
-Grundgebühr 30 Franken;
-
+a.12 Grundgebühr 90 Franken;
 b.
 
 praktische Prüfung 100 Franken;
 
-c.12 theoretisches Fach «GMDSS-Verfahren, Verbindungsaufnahme, Verkehrsabwicklung» 35 Franken.
-Art. 813
+c.13 theoretisches Fach «GMDSS-Verfahren, Verbindungsaufnahme, Verkehrsabwicklung» 35 Franken.
+Art. 814
 
 Prüfung zum Erwerb des UKW-Sprechfunkausweises
 für den Binnenschifffahrtsfunk
 
-Die Grundgebühr beträgt 30 Franken und die Gebühr für die theoretische Prüfung 40
-Franken.
-Art. 914
+Die Grundgebühr beträgt 30 Franken und die Gebühr für die theoretische Prüfung
+40 Franken.
+Art. 915
 
 Prüfung zum Erwerb des Einsteiger-, Radiotelefonisten- und
 Radiotelegrafistenausweises für Funkamateurinnen und
-Funkamateure15
+Funkamateure16
 
 Die Grundgebühr beträgt 75 Franken und die Gebühr je Fach 20 Franken.
-Art. 9a16
-Art. 10
+Art. 9a17
 
-Ausweisdoppel
-
-Die Gebühr für die Erstellung eines Doppels eines Ausweises nach Artikel 12 Absatz 1 Buchstaben a–f der Verordnung des Bundesamtes für Kommunikation vom
-9. Dezember 199717 über Frequenzmanagement und Funkkonzessionen beträgt
-40 Franken.
-
+10
 11
 12
 13
@@ -202,6 +191,9 @@ Die Gebühr für die Erstellung eines Doppels eines Ausweises nach Artikel 12 Ab
 17
 
 Fassung gemäss Ziff. I der V des BAKOM vom 6. Dez. 2000 (AS 2000 3034).
+Fassung gemäss Ziff. I der V des BAKOM vom 6. Dez. 2000 (AS 2000 3034).
+Fassung gemäss Ziff. I der V des BAKOM vom 21. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5147).
 Eingefügt durch Ziff. I der V des BAKOM vom 14. Juni 2002 (AS 2002 2128).
 Fassung gemäss Ziff. I der V des BAKOM vom 14. Juni 2002 (AS 2002 2128).
 Fassung gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998, in Kraft seit 1. Febr. 1999
@@ -209,19 +201,25 @@ Fassung gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998, in Kraft seit 1. Febr
 Fassung gemäss Ziff. I der V des BAKOM vom 6. Dez. 2000 (AS 2000 3034).
 Eingefügt durch Ziff. I der V des BAKOM vom 14. Juni 2002 (AS 2002 2128).
 Aufgehoben durch Ziff. I der V des BAKOM vom 10. Dez. 2003 (AS 2003 4779).
-SR 784.102.11
 
 3
 
 784.106.11
-Art. 11
+Art. 10
 
 Fernmeldeverkehr
 
+Ausweisdoppel
+
+Die Gebühr für die Erstellung eines Doppels eines Ausweises nach Artikel 12
+Absatz 1 Buchstaben a–f der Verordnung des Bundesamtes für Kommunikation vom
+9. Dezember 199718 über Frequenzmanagement und Funkkonzessionen beträgt
+40 Franken.
+Art. 11
+
 Abgabe von Drucksachen
 
-Für die Abgabe von Drucksachen, die nicht beim Bundesamt für Bauten und Logistik, Vertrieb Publikationen18, bestellt werden können, deckt die Verwaltungsgebühr
-die Produktions- und Verteilkosten.
+Für die Abgabe von Drucksachen, die nicht beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen19, bestellt werden können, deckt die Verwaltungsgebühr die Produktions- und Verteilkosten.
 Art. 12
 
 Inkrafttreten
@@ -229,7 +227,9 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
 18
+19
 
 4
 
+SR 784.102.11
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
