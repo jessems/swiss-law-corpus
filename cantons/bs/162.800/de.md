@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.800"
 title: "Verordnung betreffend die Anstellungsbedingungen der Hilfsassistentinnen bzw. -assistenten sowie der Assistentinnen und Assistenten in der Kantonalen Verwaltung Basel-Stadt"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/17916/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/17918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4179"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ SG 162.100.
 SG 164.100.
 
 1
-1. 1. 2004 66
+1. 1. 2006 72
 
 162.800
 
@@ -105,66 +105,75 @@ iv. lohn
 § 9.3) Die Assistentinnen und Assistenten mit Abschlussexamen wie
 Diplom, Lizentiat oder Doktorat der Philosophisch-Historischen oder
 Philosophisch-Naturwissenschaftlichen Fakultäten oder mit einem anderen als äquivalent anerkannten Examen werden wie folgt entlöhnt
-(Wert 1. Januar 2004):
+(Wert 1. Januar 2006):
 Ansatz
 
-Bruttolohn/
-Jahr
+Im 1. halben Dienstjahr
+(Jahresansatz) . . . . . . . . . . . . . . .
+Im 2. halben Dienstjahr
+(Jahresansatz) . . . . . . . . . . . . . . .
+Im 2. Dienstjahr . . . . . . . . . . . . . .
+Im 3. Dienstjahr . . . . . . . . . . . . . .
+Im 4. Dienstjahr . . . . . . . . . . . . . .
+Im 5. Dienstjahr . . . . . . . . . . . . . .
 
-Im 1. halben Dienstjahr (Jahresansatz) . 61 218.–
-Im 2. halben Dienstjahr (Jahresansatz) . 67 710.–
-Im 2. Dienstjahr . . . . . . . . . . . . . . . . . . . . 74 100.–
-Im 3. Dienstjahr . . . . . . . . . . . . . . . . . . . . 79 269.–
-Im 4. Dienstjahr . . . . . . . . . . . . . . . . . . . . 82 677.–
-Im 5. Dienstjahr . . . . . . . . . . . . . . . . . . . . 86 826.–
+Bruttolohn/Jahr
 
 inkl.
 13. Monatslohn
 
-66 319.50
-73 352.50
-80 275.––
-85 874.75
-89 566.75
-94 061.50
+61'707.00
+
+66'849.25
+
+68'253.00
+74'694.00
+79'902.00
+83'337.00
+87'522.00
+
+73'940.75
+80'918.50
+86'560.50
+90'281.75
+94'815.50
 
 § 10.4) Die Assistentinnen und Assistenten mit Doktor- bzw. Staatsexamen in Zahnheilkunde werden an den Öffentlichen Zahnkliniken
-wie folgt entlöhnt (Wert 1. Januar 2004):
+wie folgt entlöhnt (Wert 1. Januar 2006):
 Ansatz
 
-Im 1. Dienstjahr
-Im 2. Dienstjahr
-Im 3. Dienstjahr
-Im 4. Dienstjahr
-im 5. Dienstjahr
-
-Bruttolohn/
-Jahr
-
-. . . . . . . . . . . . . . . . . . . . 64 353.–
-. . . . . . . . . . . . . . . . . . . . 73 920.–
-. . . . . . . . . . . . . . . . . . . . 83 112.–
-. . . . . . . . . . . . . . . . . . . . 90 387.–
-. . . . . . . . . . . . . . . . . . . . 93 612.–
+Bruttolohn/Jahr
 
 inkl.
 13. Monatslohn
 
-69 715.75
-80 080.––
-90 038.–
-97 919.25
-101 413.––
+Im 1. Dienstjahr . . . . . . . . . . . . . .
+Im 2. Dienstjahr . . . . . . . . . . . . . .
+Im 3. Dienstjahr . . . . . . . . . . . . . .
+Im 4. Dienstjahr . . . . . . . . . . . . . .
+Im 5. Dienstjahr . . . . . . . . . . . . . .
+
+64'869.00
+74'511.00
+83'778.00
+91'110.00
+94'362.00
+
+70'274.75
+80'720.25
+90'759.50
+98'702.50
+102'225.50
 
 3)
 
-§§ 9, 10 und 13 in der Fassung des RRB vom 6. 1. 2004 (wirksam seit 1. 1. 2004,
-publiziert am 14. 1. 2004).
+§§ 9, 10 und 13 in der Fassung des RRB vom 3. 1. 2006 (wirksam seit 1. 1. 2006,
+publiziert am 18. 1. 2006).
 4)
 § 10: Siehe Fussnote 3.
 
 3
-1. 1. 2004 66
+1. 1. 2006 72
 
 162.800
 
@@ -180,7 +189,7 @@ Der Lohn wird entsprechend der für das übrige Staatspersonal geltenden Regelun
 Lohnfestsetzung
 § 12. Die Lohnfestsetzung der Assistentinnen bzw. Assistenten erfolgt durch die zuständigen dezentralen Personaldienste.
 Entlöhnung der Hilfsassistentinnen bzw. -assistenten
-§ 13.5) Die Hilfsassistentinnen bzw. -assistenten erhalten einen Stundenlohn von Fr. 19.56 (Wert 1. Januar 2004) zuzüglich Ferienentschädigung (Fr. 1.63) und Anteil 13. Monatslohn (Fr. 1.77). Dazu kommen allfällige Kinder- sowie Unterhaltszulagen.
+§ 13.5) Die Hilfsassistentinnen bzw. -assistenten erhalten einen Stundenlohn von Fr. 19.72 (Wert 1. Januar 2006) zuzüglich Ferienentschädigung (Fr. 1.64) und Anteil 13. Monatslohn (Fr. 1.78). Dazu kommen allfällige Kinder- sowie Unterhaltszulagen.
 
 v. schlussbestimmungen
 § 14. Übersteigt der bisherige Lohnanspruch den Lohn gemäss den
