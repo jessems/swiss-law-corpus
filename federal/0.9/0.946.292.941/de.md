@@ -4,8 +4,8 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Handelsabkommen vom 30. März 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kuba"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ und der Republik Kuba
 Abgeschlossen am 30. März 1954
 Inkrafttreten am 14. April 1954
 
-(Stand am 21. Juni 2005)
+(Stand am 3. Januar 2007)
 
 Die Regierung der Schweizerischen Eidgenossenschaft
 und
@@ -30,7 +30,8 @@ Form zu gewährenden Gleichbehandlung enger zu gestalten,
 haben vereinbart, ihre Handelsbeziehungen auf folgende Grundlage zu stellen.
 Art. I
 1. Die hohen vertragschliessenden Parteien verpflichten sich, einander gegenseitig
-unbedingt und uneingeschränkt die Behandlung der meistbegünstigten Nation in bezug auf die Zölle, einschliesslich ihrer Zuschlagstaxen, Konsulargebühren und
+unbedingt und uneingeschränkt die Behandlung der meistbegünstigten Nation in
+Bezug auf die Zölle, einschliesslich ihrer Zuschlagstaxen, Konsulargebühren und
 anderen Steuern und Abgaben jeder Art, die bei der Ein- und Ausfuhr von Waren,
 bei der Erhebungsart dieser Zölle sowie für das Verfahren und die Formalitäten bei
 der Verzollung angewendet werden oder angewendet werden könnten, zu gewähren.
@@ -82,7 +83,7 @@ Die Bestimmungen dieses Abkommens sind auch auf das Fürstentum Liechtenstein
 anwendbar, solange letzteres durch einen Zollanschlussvertrag2 mit der Schweiz
 verbunden bleibt.
 Art. V
-In bezug auf alle den Transit betreffenden Abgaben oder Steuern, Regelungen und
+In Bezug auf alle den Transit betreffenden Abgaben oder Steuern, Regelungen und
 Formalitäten wird jede der hohen vertragschliessenden Parteien dem Transitverkehr
 für Waren, die aus dem andern Vertragsland stammen oder für dieses bestimmt sind,
 eine nicht weniger günstige Behandlung zugestehen als dem Transitverkehr für
@@ -129,8 +130,8 @@ Miguel Angel Campa
 
 3
 
-Letzte Verlängerung - bis zum 31. Dez. 2005 - durch Briefwechsel vom 31. Dez. 2004
-(AS 2005 2467).
+Letzte Verlängerung - bis zum 31. Dez. 2006 - durch Briefwechsel vom 24. Jan./18. Aug.
+2006 (AS 2007 31).
 
 3
 
