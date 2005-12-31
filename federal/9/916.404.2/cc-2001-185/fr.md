@@ -4,15 +4,15 @@ sr: "916.404.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/185"
 title: "Ordonnance du 28 mars 2001 concernant les émoluments liés au trafic des animaux"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/185/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-185-20040101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/185/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-185-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.404.2
 Ordonnance
 concernant les émoluments liés au trafic des animaux
-du 28 mars 2001 (Etat le 22 décembre 2003)
+du 28 mars 2001 (Etat le 13 décembre 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 15b de la loi du 1er juillet 1966 sur les épizooties1,
@@ -49,11 +49,11 @@ b.
 les rappels des factures non payées.
 
 3 Les frais d’expédition des marques auriculaires sont facturés séparément.
-4 L’exploitant de la banque de données centrale (exploitant) au sens de l’art. 4 de
+4 L’exploitant de la banque de données sur le trafic des animaux (exploitant) au sens
 
-l’ordonnance du 18 août 1999 concernant la banque de données sur le trafic des
-animaux4 facture les émoluments aux détenteurs d’animaux sur mandat de l’Office
-fédéral de l’agriculture.
+de l’ordonnance du 23 novembre 2005 concernant la banque de données sur le trafic
+des animaux4 facture les émoluments aux détenteurs d’animaux sur mandat de
+l’Office fédéral de l’agriculture.5
 
 RO 2001 1349
 1
@@ -66,6 +66,9 @@ Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1e
 (RO 2002 4323).
 4
 RS 916.404
+5
+Nouvelle teneur selon l’art. 19 de l’O du 23 nov. 2005 sur la BDTA, en vigueur depuis le
+1er janv. 2006 (RS 916.404).
 
 1
 
@@ -78,7 +81,7 @@ Voies de droit
 
 1 Quiconque conteste la facture peut, dans un délai de 30 jours, demander à l’Office
 
-fédéral de l’agriculture de rendre une décision d’émolument.5
+fédéral de l’agriculture de rendre une décision d’émolument.6
 2 La décision d’émolument peut être déférée dans les 30 jours à la Commission de
 
 recours du Département fédéral de l’économie.
@@ -120,38 +123,31 @@ Art. 7
 Modification du droit en vigueur
 
 L’ordonnance du 18 août 1999 concernant la banque de données sur le trafic des
-animaux6 est modifiée comme suit:
+animaux7 est modifiée comme suit:
 Art. 2, al. 1, let. m, et al. 3, let. b
 ...
 Art. 7
 ...
-
-5
-6
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4323).
-RS 916.404. Les dispositions mentionnées ci-dessous sont insérées dans ladite ordonnance.
-
-Trafic des animaux. Emoluments
-
 Art. 8
-
-916.404.2
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 avril 2001.
 
-3
+6
+7
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4323).
+[RO 1999 2622, 2002 4321. RO 2005 5573 art. 18].
 
 916.404.2
 
-Agriculture
+Trafic des animaux. Emoluments
 
-Annexe7
+Annexe8
 (art. 2)
 
 Emoluments liés au trafic des animaux
@@ -194,12 +190,11 @@ a.
 
 5 jours ouvrables
 
-5.—
-
 b.
 
 24 heures
 
+5.—
 7.50
 Francs
 
@@ -228,34 +223,36 @@ de 75 francs
 4. Forfait pour la facturation,
 frais de port en sus selon le tarif postal
 
-7
-
-4
+8
 
 1.50
 
-Mise à jour selon le ch. II de l’O du 20 nov. 2002 (RO 2002 4323) et le ch. I de l'O du
-26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4953).
+Mise à jour selon le ch. II de l’O du 20 nov. 2002 (RO 2002 4323), le ch. I de l’O du
+26 nov. 2003 (RO 2003 4953) et l’art. 19 de l’O du 23 nov. 2005 sur la BDTA, en vigueur
+depuis le 1er janv. 2006 (RS 916.404).
 
-Trafic des animaux. Emoluments
-
-5. Emoluments pour les renseignements visés
-à l’art. 7 de l’ordonnance du 18 août 1999
-concernant la banque de données sur le trafic
-des animaux8
-
-8
+3
 
 916.404.2
+
+Agriculture
+
+5. Emoluments pour les renseignements visés
+à l’art. 6 de l’ordonnance du 23 novembre 2005
+concernant la banque de données sur le trafic
+des animaux9
 
 selon le temps consacré
 
+6. Pour les extraits non disponibles sur Internet
+ou leur évaluation à l’attention des services officiels
+autorisés, pour autant que les coûts par demande
+dépassent 500 francs
+
+75.– l’heure
+
+9
+
+4
+
 RS 916.404
-
-5
-
-916.404.2
-
-6
-
-Agriculture
