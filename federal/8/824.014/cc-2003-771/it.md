@@ -4,8 +4,8 @@ sr: "824.014"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/771"
 title: "Ordinanza del DFE del 22 dicembre 2003 sulle indennità ai membri delle commissioni del servizio civile"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/771/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-771-20040101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/771/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-771-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ del servizio civile
 
 824.014
 
-del 22 dicembre 2003 (Stato 30 dicembre 2003)
+del 22 dicembre 2003 (Stato 9 maggio 2006)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 17 capoverso 2 dell’ordinanza del 3 giugno 19961 sulle commissioni;
@@ -97,11 +97,7 @@ i lavori dei membri su mandato della commissione (in particolare lo studio
 di atti speciali, la preparazione e la tenuta di conferenze, la redazione di
 rapporti e verbali e i colloqui con i membri della presidenza);
 
-b.
-
-l’adempimento dei compiti di presidente, di responsabile di un gruppo
-regionale della commissione e di rappresentante in seno al circolo di qualità.
-
+b.4 l’adempimento dei compiti di responsabile di un gruppo regionale e di rappresentante della commissione in seno al circolo di qualità.
 2 Chi
 
 in un giorno ha lavorato più di sette ore secondo il capoverso 1 riceve
@@ -120,7 +116,7 @@ b.
 
 4 Per ogni parere sulla possibilità di rinunciare all’audizione personale di un richie-
 
-dente (art. 18a cpv. 2 LF del 6 ott. 19954 sul servizio civile) i membri ricevono
+dente (art. 18a cpv. 2 LF del 6 ott. 19955 sul servizio civile) i membri ricevono
 un’indennità pari alla metà di un’indennità oraria.
 5 Per la preparazione di un’audizione di un richiedente che è già stato sentito una
 
@@ -139,40 +135,61 @@ Altre indennità
 1 I membri hanno diritto a un’indennità forfettaria annua di 150 franchi per la messa
 
 a disposizione della loro infrastruttura informatica personale, necessaria all’adempimento dei loro compiti.
-2 I membri della presidenza hanno diritto a un’indennità forfettaria supplementare
+2 Ad
 
-annua di:
-a.
+eccezione del presidente, i membri della presidenza hanno diritto a
+un’indennità forfettaria supplementare annua di 500 franchi.6
 
-800 franchi per il presidente;
-
-b.
-
-500 franchi per gli altri membri della presidenza.
-
-3 Ai membri che, per adempiere la loro attività in seno alla commissione devono
+3 Ai membri che, per adempiere la loro attività in seno alla commissione, devono
 
 prendere disposizioni organizzative particolari con spese supplementari per la cura
-di bambini fino ai 12 anni compiuti o di parenti bisognosi di cure mediche, l’indennità giornaliera di cui all’articolo 1 viene aumentata dell’onere finanziario
-supplementare comprovato, tuttavia fino a un massimo di 70 franchi per persona
-assistita e per giorno, se i membri:
+di bambini fino ai 12 anni compiuti o di parenti bisognosi di cure mediche,
+l’indennità giornaliera di cui all’articolo 1 viene aumentata dell’onere finanziario
+comprovato, tuttavia fino a un massimo di 70 franchi per persona assistita.7
 4
+5
+6
+7
 
 2
 
+Nuovo tetsto giusta il n. I dell'O del DFE del 20 apr. 2006, in vigore dal 1° gen. 2006
+(RU 2006 1715).
 RS 824.0
+Nuovo tetsto giusta il n. I dell'O del DFE del 20 apr. 2006, in vigore dal 1° gen. 2006
+(RU 2006 1715).
+Nuovo tetsto giusta il n. I dell'O del DFE del 20 apr. 2006, in vigore dal 1° gen. 2006
+(RU 2006 1715).
 
 Indennità ai membri delle commissioni del servizio civile
 
+Art. 4a8
+
 824.014
+
+Indennità versate al presidente
+
+1 Per l’adempimento dei suoi compiti, il presidente riceve un’indennità annua di
+
+80 000 franchi.
+2 Sono inoltre indennizzati:
 
 a.
 
-non esercitano un’attività lucrativa o
+la partecipazione a giornate d’audizione (art. 1 cpv. 1 lett. a);
 
 b.
 
-esercitano unicamente un’attività lucrativa dipendente a un tasso d’occupazione inferiore al 50 per cento.
+la formulazione di un parere sulla possibilità di rinunciare all’audizione personale di un richiedente (art. 2 cpv. 4);
+
+c.
+
+la preparazione dell’audizione di un richiedente che è già stato sentito una
+volta (art. 2 cpv. 5);
+
+d.
+
+la collaborazione alla procedura di ricorso (art. 3).
 
 Art. 5
 
@@ -197,7 +214,7 @@ c.
 il presidente vista i conteggi dei membri della presidenza.
 
 Sezione 2: Indennità ai membri della commissione di riconoscimento
-(art. 43 LF del 6 ott. 19955 sul servizio civile)
+(art. 43 LF del 6 ott. 19959 sul servizio civile)
 
 Art. 6
 
@@ -214,6 +231,19 @@ le prestazioni fornite al di fuori delle riunioni, d’intesa con l’organo
 d’esecuzione il presidente riceve indennità giornaliere calcolate sulla base del lavoro
 svolto.
 
+8
+9
+
+Introdotto dal n. I dell'O del DFE del 20 apr. 2006, in vigore dal 1° gen. 2006
+(RU 2006 1715).
+RS 824.0
+
+3
+
+824.014
+
+Prestazione di lavoro di pubblico interesse
+
 5 Il presidente decide, sentito l’organo d’esecuzione, quando è possibile accordare ai
 
 membri indennità giornaliere supplementari per lo studio di atti speciali, la preparazione di conferenze e la redazione di rapporti; vista i conti relativi a queste attività.
@@ -228,15 +258,6 @@ Art. 8
 Conteggi
 
 I membri presentano semestralmente i loro conteggi all’organo d’esecuzione.
-5
-
-RS 824.0
-
-3
-
-824.014
-
-Prestazione di lavoro di pubblico interesse
 
 Sezione 3: Disposizioni comuni
 Art. 9
@@ -263,7 +284,7 @@ Art. 12
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 18 giugno 19966 sulle indennità ai membri delle commissioni del
+L’ordinanza del 18 giugno 199610 sulle indennità ai membri delle commissioni del
 servizio civile è abrogata.
 Art. 13
 
@@ -271,7 +292,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-6
+10
 
 4
 
