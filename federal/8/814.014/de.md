@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Verordnung vom 3. Juni 2005 über die Gebühren des Bundesamtes für Umwelt (Gebührenverordnung BAFU, GebV-BAFU)"
 short: "GebV-BAFU"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20050801-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Wald und Landschaft
 814.014
 
 (Gebührenverordnung BUWAL, GebV-BUWAL)
-vom 3. Juni 2005 (Stand am 5. Juli 2005)
+vom 3. Juni 2005 (Stand am 23. August 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 48 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 19831,
@@ -184,7 +184,7 @@ SR 916.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang
+Anhang9
 (Art. 4 Abs. 1 Bst. a und b)
 
 Feste Gebührenansätze und Gebührenrahmen
@@ -194,27 +194,25 @@ Franken
 
 Stellungnahmen bei Anhörungen sowie Zustimmungen
 nach folgenden Erlassen:
-– dem Bundesgesetz vom 1. Juli 19669 über den Naturund Heimatschutz (Art. 3 Abs. 4)
-– dem Luftfahrtgesetz vom 21. Dezember 194810
+– dem Bundesgesetz vom 1. Juli 196610 über den Naturund Heimatschutz (Art. 3 Abs. 4)
+– dem Luftfahrtgesetz vom 21. Dezember 194811
 (Art. 42 Abs. 3)
-– der Luftfahrtverordnung vom 14. November 197311
+– der Luftfahrtverordnung vom 14. November 197312
 (Art. 86 Abs. 1)
-– dem Umweltschutzgesetz vom 7. Oktober 198312
+– dem Umweltschutzgesetz vom 7. Oktober 198313
 (Art. 41 Abs. 2)
-– der Verordnung vom 19. Oktober 198813 über die
+– der Verordnung vom 19. Oktober 198814 über die
 Umweltverträglichkeitsprüfung (Art. 12 Abs. 2)
-– dem Gewässerschutzgesetz vom 24. Januar 199114
+– dem Gewässerschutzgesetz vom 24. Januar 199115
 (Art. 35 Abs. 3 und 48 Abs. 1)
-– dem Gentechnikgesetz vom 21. März 200315
+– dem Gentechnikgesetz vom 21. März 200316
 (Art. 21 Abs. 1)
-– der Freisetzungsverordnung vom 25. August 199916
+– der Freisetzungsverordnung vom 25. August 199917
 (Art. 24 Abs. 1)
-– der Einschliessungsverordnung 25. August 199917
+– der Einschliessungsverordnung 25. August 199918
 (Art. 17 Abs. 1 und 3 sowie Art. 18 Abs. 1)
-– der Verordnung des EDI vom 26. Juni 199518 über
+– der Verordnung des EDI vom 26. Juni 199519 über
 Druckgaspackungen (Art. 13 Abs. 1)
-– der Pflanzenschutzmittel-Verordnung vom 23. Juni 199919
-(Art. 9 Abs. 5 und 10 Abs. 3)
 
 9
 10
@@ -230,6 +228,8 @@ Druckgaspackungen (Art. 13 Abs. 1)
 
 4
 
+Bereinigt gemäss Anhang 3 Ziff. II 3 der V vom 22. Juni 2005 über den Verkehr mit
+Abfällen, in Kraft seit 1. Jan. 2006 (SR 814.610).
 SR 451
 SR 748.0
 SR 748.01
@@ -240,7 +240,6 @@ SR 814.91
 SR 814.911
 SR 814.912
 SR 817.045.1
-SR 916.161
 
 Gebührenverordnung BUWAL
 
@@ -250,20 +249,22 @@ Franken
 
 –
 
-der Dünger-Verordnung vom 10. Januar 200120
-(Art. 18 Abs. 3)
+der Pflanzenschutzmittel-Verordnung vom 23. Juni 199920
+(Art. 9 Abs. 5 und 10 Abs. 3)
 
-– der Pflanzenschutzverordnung vom 28. Februar 200121
+– der Dünger-Verordnung vom 10. Januar 200121
+(Art. 18 Abs. 3)
+– der Pflanzenschutzverordnung vom 28. Februar 200122
 (Art. 7 Abs. 2)
-– der Futtermittel-Verordnung vom 26. Mai 199922
+– der Futtermittel-Verordnung vom 26. Mai 199923
 (Art. 26 Abs. 2)
-– der Tierseuchenverordnung vom 27. Juni 199523
+– der Tierseuchenverordnung vom 27. Juni 199524
 (Art. 279 Abs. 1)
-– der Verordnung vom 20. April 198824 über die Ein-,
+– der Verordnung vom 20. April 198825 über die Ein-,
 Durch- und Ausfuhr von Tieren und Tierprodukten
 (Art. 25 Abs. 3 Bst. e und 50 Abs. 2 Bst. c)
-– dem Waldgesetz vom 4. Oktober 199125 (Art. 49 Abs. 2)
-– dem Fischereigesetz vom 21. Juni 199126 (Art. 21 Abs. 4)
+– dem Waldgesetz vom 4. Oktober 199126 (Art. 49 Abs. 2)
+– dem Fischereigesetz vom 21. Juni 199127 (Art. 21 Abs. 4)
 200
 a. wenig aufwändige Stellungnahmen
 2 000
@@ -276,15 +277,16 @@ höchstens aber
 
 Widerruf von Verfügungen über Bundesbeiträge
 
-3.
+2a.
 
-Verwaltungshandlungen nach der Freisetzungsverordnung
-vom 25. August 199927:
-a. Bewilligung von Freisetzungsversuchen
-
-4.
+Verwaltungshandlungen nach der Verordnung vom 22. Juni
+200528 über den Verkehr mit Abfällen:
+a. Bewilligung für die Ausfuhr von Abfällen
+b. Bezug von 20 oder mehr elektronischen Begleitscheinen
+pro Kalenderjahr, pro Begleitschein
 
 20
+
 21
 22
 23
@@ -295,6 +297,35 @@ a. Bewilligung von Freisetzungsversuchen
 28
 
 500
+
+350–2 500
+0.90
+
+[AS 1999 2045 2748 Anhang 5 Ziff. 4, 2003 4793 Ziff. I 6 5421 I, III, 2004 627 4089,
+2005 81. AS 2005 3035 Art. 68]. Heute: die Pflanzenschutzmittelverordnung vom
+18. Mai 2005 (SR 916.161).
+SR 916.171
+SR 916.20
+SR 916.307
+SR 916.401
+SR 916.443.11
+SR 921.0
+SR 923.0
+SR 814.610
+
+5
+
+814.014
+
+Schutz des ökologischen Gleichgewichts
+
+Franken
+
+3.
+
+Verwaltungshandlungen nach der Freisetzungsverordnung
+vom 25. August 199929:
+a. Bewilligung von Freisetzungsversuchen
 
 1000–20 000
 
@@ -309,43 +340,25 @@ c. Bewilligung für das Inverkehrbringen
 
 d. Verfügung weiterer Massnahmen
 
-1000 –5 000
+1000– 5 000
+
+4.
 
 Kontrolle der Betriebsführung im Bereich des forstlichen
 Vermehrungsguts nach der Waldverordnung
-vom 30. November 199228
+vom 30. November 199230
 
-200 –1 000
-
-–900
-
-SR 916.171
-SR 916.20
-SR 916.307
-SR 916.401
-SR 916.443.11
-SR 921.0
-SR 923.0
-SR 814.911
-SR 921.01
-
-5
-
-814.014
-
-Schutz des ökologischen Gleichgewichts
-
-Franken
+200– 1 000
 
 5.
 
 Bewilligungen nach der Jagdverordnung vom
-29. Februar 198829
+29. Februar 198831
 
 6.
 
 Bewilligung für das Einsetzen von landes- und standortfremden Fischen und Krebsen nach der Verordnung vom
-24. November 199330 zum Bundesgesetz über die Fischerei
+24. November 199332 zum Bundesgesetz über die Fischerei
 
 500
 
@@ -358,10 +371,16 @@ je Person und Tag
 
 29
 30
+31
+32
 
 6
 
+SR 814.911
+SR 921.01
 SR 922.01
 SR 923.01
+
+–900
 
 500

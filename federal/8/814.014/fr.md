@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordonnance du 3 juin 2005 sur les émoluments de l'Office fédéral de l'environnement (Ordonnance sur les émoluments de l'OFEV, OEmol-OFEV)"
 short: "OEmol-OFEV"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20050801-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur les émoluments de l’Office fédéral de l’environnement,
 des forêts et du paysage
 (Ordonnance sur les émoluments de l’OFEFP)
-du 3 juin 2005 (Etat le 5 juillet 2005)
+du 3 juin 2005 (Etat le 23 août 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 2, de la loi fédérale du 7 octobre 1983 sur la protection
@@ -161,8 +161,7 @@ Art. 8
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 25 août 1999 sur la dissémination
-dans l’environnement7
+1. Ordonnance du 25 août 1999 sur la dissémination dans l’environnement7
 Section 6 (art. 36 à 39)
 Abrogée
 2. Ordonnance du 28 février 2001 sur la protection des végétaux8
@@ -186,7 +185,7 @@ RS 916.20. La modification mentionnée ci-dessous est insérée dans ladite ordo
 
 Protection de l'équilibre écologique
 
-Annexe
+Annexe9
 (art. 4, al. 1, let. a et b)
 
 Taux d’émoluments fixes et tarif-cadre
@@ -197,27 +196,27 @@ Francs
 Prises de position en cas de consultation et approbations
 selon les actes législatifs suivants:
 – loi fédérale du 1er juillet 1966 sur la protection de la
-nature et du paysage9 (art. 3, al. 4)
-– loi fédérale du 21 décembre 1948 sur l’aviation10
+nature et du paysage10 (art. 3, al. 4)
+– loi fédérale du 21 décembre 1948 sur l’aviation11
 (art. 42, al. 3)
-– ordonnance du 14 novembre 1973 sur l’aviation11
+– ordonnance du 14 novembre 1973 sur l’aviation12
 (art. 86, al. 1)
 – loi fédérale du 7 octobre 1983 sur la protection de
-l’environnement12 (art. 41, al. 2)
+l’environnement13 (art. 41, al. 2)
 – ordonnance du 19 octobre 1988 relative à l’étude de
-l’impact sur l’environnement13 (art. 12, al. 2)
-– loi fédérale du 24 janvier 1991 sur la protection des eaux14
+l’impact sur l’environnement14 (art. 12, al. 2)
+– loi fédérale du 24 janvier 1991 sur la protection des eaux15
 (art. 35, al. 3, et 48, al. 1)
-– loi fédérale du 21 mars 2003 sur le génie génétique15
+– loi fédérale du 21 mars 2003 sur le génie génétique16
 (art. 21, al. 1)
 – ordonnance du 25 août 1999 sur la dissémination dans
-l’environnement16 (art. 24, al. 1)
-– ordonnance du 25 août 1999 sur l’utilisation confinée17
+l’environnement17 (art. 24, al. 1)
+– ordonnance du 25 août 1999 sur l’utilisation confinée18
 (art. 17, al. 1 et 3, et 18, al. 1)
 – ordonnance du DFI du 26 juin 1995 sur les générateurs
-d’aérosols18 (art. 13, al. 1)
+d’aérosols19 (art. 13, al. 1)
 – ordonnance du 23 juin 1999 sur les produits
-phytosanitaires19 (art. 9, al. 5, et 10, al. 3)
+phytosanitaires20 (art. 9, al. 5, et 10, al. 3)
 
 9
 10
@@ -230,9 +229,12 @@ phytosanitaires19 (art. 9, al. 5, et 10, al. 3)
 17
 18
 19
+20
 
 4
 
+Mise à jour selon le ch. II 3 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de
+déchets, en vigueur depuis le 1er janv. 2006 (RS 814.610).
 RS 451
 RS 748.0
 RS 748.01
@@ -243,7 +245,8 @@ RS 814.91
 RS 814.911
 RS 814.912
 RS 817.045.1
-RS 916.161
+[RO 1999 2045 2748 annexe 5 ch. 4, 2003 4793 ch. I 6 5421, 2004 627 4089, 2005 81.
+RO 2005 3035 art. 68]. Voir actuellement l’O du 18 mai 2005 (RS 916.161).
 
 Emoluments de l'OFEFP
 
@@ -253,21 +256,21 @@ Francs
 
 –
 
-ordonnance du 10 janvier 2001 sur les engrais20
+ordonnance du 10 janvier 2001 sur les engrais21
 (art. 18, al. 3)
 
 – ordonnance du 28 février 2001 sur la protection
-des végétaux21 (art. 7, al. 2)
+des végétaux22 (art. 7, al. 2)
 – ordonnance du 26 mai 1999 sur les aliments pour
-animaux22 (art. 26, al. 2)
-– ordonnance du 27 juin 1995 sur les épizooties23
+animaux23 (art. 26, al. 2)
+– ordonnance du 27 juin 1995 sur les épizooties24
 (art. 279, al. 1)
 – ordonnance du 20 avril 1988 concernant l’importation,
 le transit et l’exportation d’animaux et de produits
-d’animaux24 (art. 25, al. 3, let. e, et 50, al. 2, let. c)
-– loi fédérale du 4 octobre 1991 sur les forêts25
+d’animaux25 (art. 25, al. 3, let. e, et 50, al. 2, let. c)
+– loi fédérale du 4 octobre 1991 sur les forêts26
 (art. 49, al. 2)
-– loi fédérale du 21 juin 1991 sur la pêche26 (art. 21, al. 4)
+– loi fédérale du 21 juin 1991 sur la pêche27 (art. 21, al. 4)
 a. prises de position nécessitant peu d’investissement
 b. prises de position nécessitant un investissement
 important
@@ -278,13 +281,14 @@ important
 
 Révocation de décisions de subventionnement
 
-3.
+2a.
 
-Actes administratifs selon l’ordonnance du 25 août 1999
-sur la dissémination dans l’environnement27:
-a. autorisation de disséminations expérimentales
+Actes administratifs selon l’ordonnance du 22 juin 2005 sur
+les mouvements de déchets28:
+a. autorisation d’exporter des déchets
+b. retrait de 20 documents de suivi électroniques ou plus par
+an, par document de suivi
 
-20
 21
 22
 23
@@ -292,6 +296,7 @@ a. autorisation de disséminations expérimentales
 25
 26
 27
+28
 
 200
 2000
@@ -300,6 +305,32 @@ l’investissement, mais au
 maximum
 20 000
 500
+
+350–2 500
+0,90
+
+RS 916.171
+RS 916.20
+RS 916.307
+RS 916.401
+RS 916.443.11
+RS 921.0
+RS 923.0
+RS 814.610
+
+5
+
+814.014
+
+Protection de l'équilibre écologique
+
+Francs
+
+3.
+
+Actes administratifs selon l’ordonnance du 25 août 1999
+sur la dissémination dans l’environnement29:
+a. autorisation de disséminations expérimentales
 
 1000–20 000
 
@@ -314,38 +345,19 @@ c. autorisation de mise dans le commerce
 
 d. décision relative à d’autres mesures
 
-1000 –5 000
-
-–900
-
-RS 916.171
-RS 916.20
-RS 916.307
-RS 916.401
-RS 916.443.11
-RS 921.0
-RS 923.0
-RS 814.911
-
-5
-
-814.014
-
-Protection de l'équilibre écologique
-
-Francs
+1000– 5 000
 
 4.
 
 Contrôle de la gestion du matériel forestier de reproduction
-selon l’ordonnance du 30 novembre 1992 sur les forêts28
+selon l’ordonnance du 30 novembre 1992 sur les forêts30
 
-200 –1 000
+200– 1 000
 
 5.
 
 Autorisations selon l’ordonnance du 29 février 1988 sur la
-chasse29
+chasse31
 
 500
 
@@ -353,7 +365,7 @@ chasse29
 
 Autorisation pour l’introduction de poissons et d’écrevisses
 étrangers au pays ou à la région selon l’ordonnance
-du 24 novembre 1993 relative à la loi fédérale sur la pêche30
+du 24 novembre 1993 relative à la loi fédérale sur la pêche32
 
 500
 
@@ -364,12 +376,16 @@ par personne et par jour
 
 7.
 
-28
 29
 30
+31
+32
 
 6
 
+RS 814.911
 RS 921.01
 RS 922.01
 RS 923.01
+
+–900
