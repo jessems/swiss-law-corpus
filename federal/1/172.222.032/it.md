@@ -4,8 +4,8 @@ sr: "172.222.032"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/455"
 title: "Ordinanza del 29 agosto 2001 sulla Commissione della Cassa pensioni della Confederazione PUBLICA (Ordinanza sulla Commissione della Cassa PUBLICA)"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20020101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ della Confederazione PUBLICA
 172.222.032
 
 (Ordinanza sulla Commissione della Cassa PUBLICA)
-del 29 agosto 2001 (Stato 18 dicembre 2001)
+del 29 agosto 2001 (Stato 6 dicembre 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 11 capoverso 2 della legge federale del 23 giugno 20001
@@ -52,7 +52,8 @@ lett. c legge sulla CPC) e le organizzazioni affiliate (art. 3 lett. d legge sul
 designano ciascuna un rappresentante comune e lo annunciano a PUBLICA.
 4 Se non sono annunciati entro il giorno dell’elezione per la rappresentanza degli
 
-assicurati attivi, i due rappresentanti di cui all’articolo 3 sono designati dal Consiglio federale.
+assicurati attivi, i due rappresentanti di cui all’articolo 3 sono designati dal Consiglio
+federale.
 Art. 3
 
 Rappresentanza degli assicurati attivi
@@ -74,8 +75,8 @@ Personale federale
 
 a.
 
-l’Amministrazione federale, i servizi del Parlamento, le commissioni federali
-di ricorso e d’arbitrato nonché i Tribunali federali secondo l’articolo 1 capoverso 1 lettere a, b, e e f della legge sulla CPC (circoscrizione I);
+l’Amministrazione federale, i servizi del Parlamento, le commissioni federali di ricorso e d’arbitrato nonché i Tribunali federali secondo l’articolo 1
+capoverso 1 lettere a, b, e e f della legge sulla CPC (circoscrizione I);
 
 b.
 
@@ -87,30 +88,50 @@ c.
 le organizzazioni affiliate secondo l’articolo 1 capoverso 1 lettera g della
 legge sulla CPC (circoscrizione III).
 
-3 Nella circoscrizione I sono elette sei persone, nelle circoscrizioni II e III una persona ciascuno.
+3 Nella circoscrizione I sono elette sei persone, nelle circoscrizioni II e III una per-
+
+sona ciascuno.
 4 Gli assicurati facoltativamente hanno il diritto di voto nella circoscrizione I.
 
 Art. 4
 
 Durata del mandato
 
-La durata del mandato di rappresentanza in seno alla Commissione della Cassa è di
+1 La durata del mandato di rappresentanza in seno alla Commissione della Cassa è di
+
 quattro anni. Alla scadenza del primo mandato i membri possono essere rieletti al
 massimo due volte. I periodi di mandato incompleti non sono considerati.
+2 In deroga al capoverso 1, la durata del primo mandato di rappresentanza in seno
+
+alla Commissione della Cassa è di sei anni.2
 
 Capitolo 2: Elezione della rappresentanza degli assicurati attivi
 Sezione 1: Diritto di voto e eleggibilità
 Art. 5
 1 Hanno diritto di voto le persone che trenta giorni prima della data delle elezioni
+
 sono assicurati attivi presso un datore di lavoro ai sensi dell’articolo 3 lettere a, c e d
 della legge sulla CPC e che hanno compiuto il diciottesimo anno di età.
 2 Possono essere eletti tutti gli aventi diritto di voto nonché i beneficiari di pensione
 
 che non hanno ancora compiuto il settantesimo anno di età.
 3 Nella circoscrizione I possono essere elette in seno alla Commissione della Cassa
+
 al massimo due persone non assicurate presso PUBLICA in qualità di rappresentanti
 esterni delle associazioni del personale della Confederazione.
-4 I membri della Commissione della Cassa possono esercitare la loro funzione fintantoché adempiono le condizioni di cui ai capoversi 2 e 3.
+4 I membri della Commissione della Cassa possono esercitare la loro funzione fin-
+
+tantoché adempiono le condizioni di cui ai capoversi 2 e 3.
+
+2
+
+2
+
+Introdotto dal n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5243).
+
+Commissione della PUBLICA
+
+172.222.032
 
 Sezione 2: Procedura elettorale
 Art. 6
@@ -121,11 +142,6 @@ Ufficio elettorale
 
 costituito un ufficio elettorale. Questo si compone di sette persone provenienti dalle
 circoscrizioni seguenti:
-
-2
-
-Commissione della PUBLICA
-
 a.
 
 cinque persone dalla circoscrizione I;
@@ -138,8 +154,6 @@ c.
 
 una persona dalla circoscrizione III.
 
-172.222.032
-
 2 I membri dell’ufficio elettorale sono designati dai datori di lavoro, nella circoscri-
 
 zione I dal capo del Dipartimento federale delle finanze.
@@ -147,6 +161,7 @@ zione I dal capo del Dipartimento federale delle finanze.
 
 elettorale.
 4 L’ufficio elettorale si costituisce autonomamente. Esso nomina al suo interno un
+
 presidente.
 5 L’ufficio elettorale può ricorrere a consulenti esterni e a persone ausiliarie.
 
@@ -169,7 +184,6 @@ Liste dei candidati
 
 coscrizione nonché le associazioni del personale a depositare presso l’ufficio elettorale le loro liste dei candidati.
 2 Le liste dei candidati della circoscrizione I non possono contenere più di nove
-
 candidati per lista; le liste dei candidati delle altre circoscrizioni non più di due. I
 membri della Commissione della Cassa che si ripresentano alle elezioni sono designati uscenti.
 3 La lista dei candidati deve essere depositata mediante il modulo ufficiale. Nella
@@ -177,11 +191,16 @@ membri della Commissione della Cassa che si ripresentano alle elezioni sono desi
 circoscrizione I essa deve portare la firma autografa di almeno 200 persone aventi
 diritto di voto; nella circoscrizione II sono sufficienti 100 firme e nella circoscrizione III 50. Ogni avente diritto di voto può firmare soltanto una volta su una sola
 lista. Esso non può ritirare la propria firma dopo che la lista è stata depositata.
-4 Il primo firmatario della lista riceve conferma scritta del deposito della lista. I pri-
-
-mi tre firmatari di ogni lista sono riconosciuti d’ufficio come persone di contatto e
+4 Il primo firmatario della lista riceve conferma scritta del deposito della lista. I
+primi tre firmatari di ogni lista sono riconosciuti d’ufficio come persone di contatto e
 rappresentano gli altri firmatari della lista.
+
+3
+
+172.222.032
 Art. 9
+
+Personale federale
 
 Contenuto della lista dei candidati
 
@@ -198,11 +217,6 @@ lingua madre;
 c.
 
 anno di nascita;
-3
-
-172.222.032
-
-Personale federale
 
 d.
 
@@ -231,8 +245,8 @@ Liste elettorali
 arrivo. Le liste non conformi alle prescrizioni sono respinte.
 2 A ogni candidato è attribuito un numero di quattro cifre (numero individuale).
 3 In base alle liste dei candidati depositate e controllate, l’ufficio elettorale prepara
-
 liste elettorali prestampate con le indicazioni seguenti:
+
 a.
 
 designazione della lista;
@@ -255,32 +269,33 @@ Elezione tacita
 
 1 L’ufficio elettorale rinuncia al voto e dichiara i candidati proposti eletti tacita-
 
-mente, se il numero dei candidati eleggibili proposti in una circoscrizione non è superiore a quello dei seggi vacanti.
+mente, se il numero dei candidati eleggibili proposti in una circoscrizione non è
+superiore a quello dei seggi vacanti.
 2 Se è depositata una sola lista dei candidati, si rinuncia parimenti al voto. Se tale
-lista contiene un numero di nomi superiore a quello dei seggi accordati alla circoscrizione:
 
+lista contiene un numero di nomi superiore a quello dei seggi accordati alla circoscrizione:
 a.
 
-sono elette le persone nell’ordine della lista fino a che tutti i seggi sono assegnati;
+4
+
+sono elette le persone nell’ordine della lista fino a che tutti i seggi sono
+assegnati;
+
+Commissione della PUBLICA
 
 b.
 
-per la circoscrizione I occorre inoltre tenere conto dell’articolo 16 capoverso 2.
-
 Art. 12
 
+172.222.032
+
+per la circoscrizione I occorre inoltre tenere conto dell’articolo 16 capoverso 2.
 Registro elettorale
 
 1 I datori di lavoro giusta l’articolo 3 lettere a, c e d della legge sulla CPC allesti-
 
 scono, al più tardi 30 giorni prima delle elezioni e in collaborazione con l’ufficio
 elettorale, un registro elettorale per il controllo dell’eleggibilità e del diritto di voto.
-4
-
-Commissione della PUBLICA
-
-172.222.032
-
 2 Il registro elettorale contiene per ogni persona le indicazioni seguenti:
 
 a.
@@ -332,8 +347,8 @@ f.
 le istruzioni di voto.
 
 3 Chi non è in possesso del materiale elettorale dieci giorni prima delle elezioni può
-chiederlo all’ufficio elettorale.
 
+chiederlo all’ufficio elettorale.
 Art. 14
 
 Elezioni
@@ -354,6 +369,12 @@ b.
 la busta neutra chiusa (art. 13 cpv. 2 lett. d) contenente una lista elettorale
 prestampata o la lista elettorale neutra (art. 13 cpv. 2 lett. a o b).
 
+5
+
+172.222.032
+
+Personale federale
+
 3 Ogni avente diritto di voto può consegnare una sola lista elettorale. Esso può stral-
 
 ciare dalle liste elettorali prestampate i nomi di singoli candidati e sostituirli, scrivendo di proprio pugno, con quelli di altre liste. Il nome di una persona può comparire una sola volta nella lista elettorale.
@@ -362,12 +383,6 @@ ciare dalle liste elettorali prestampate i nomi di singoli candidati e sostituir
 delle elezioni o, tempestivamente, a una rappresentanza diplomatica o consolare. Le
 buste-risposta che giungono all’ufficio elettorale dopo più di due giorni feriali dalla
 data delle votazioni non sono più considerate.
-
-5
-
-172.222.032
-
-Personale federale
 
 Sezione 3: Determinazione dei risultati dello scrutinio
 Art. 15
@@ -404,7 +419,8 @@ una busta-risposta contiene più liste elettorali;
 
 f.
 
-la lista elettorale non è stata compilata o modificata scrivendo di proprio pugno;
+la lista elettorale non è stata compilata o modificata scrivendo di proprio
+pugno;
 
 g.
 
@@ -414,6 +430,8 @@ la lista elettorale contiene osservazioni ingiuriose.
 
 servati separatamente. Tali liste non sono prese in considerazione per la determinazione dei risultati dello scrutinio.
 3 Un singolo voto sullo lista elettorale è nullo se:
+
+6
 
 a.
 
@@ -429,9 +447,14 @@ il nome non è chiaro o illeggibile;
 
 d.
 
-sulla lista elettorale compaiono più nomi di quanti possano candidarsi secondo l’articolo 8 capoverso 2; in questo caso gli ultimi nomi della lista sono stralciati fino all’ottenimento del numero consentito.
+sulla lista elettorale compaiono più nomi di quanti possano candidarsi secondo l’articolo 8 capoverso 2; in questo caso gli ultimi nomi della lista sono
+stralciati fino all’ottenimento del numero consentito.
+
+Commissione della PUBLICA
 
 Art. 17
+
+172.222.032
 
 Persone elette
 
@@ -439,31 +462,26 @@ Persone elette
 
 sentare gli assicurati attivi della circoscrizione I.
 2 Se tra gli eletti secondo il capoverso 1 non vi sono almeno due persone di lingua
+
 madre francese o italiana e almeno due persone di ciascun sesso, in deroga al capoverso 1 sono elette le persone che, soddisfacendo tali condizioni, hanno ottenuto il
-maggior numero di voti. Esse sostituiscono le persone elette conformemente al capoverso 1 che hanno totalizzato meno voti e non adempiono ai requisiti.
+maggior numero di voti. Esse sostituiscono le persone elette conformemente al
+capoverso 1 che hanno totalizzato meno voti e non adempiono ai requisiti.
 3 Quale rappresentanza degli assicurati attivi delle circoscrizioni II e III è eletta la
 
 persona che ha ottenuto il maggior numero di voti della sua circoscrizione.
 4 In caso di parità del numero dei voti, si procede a un sorteggio.
 
-6
-
-Commissione della PUBLICA
-
 Art. 18
-
-172.222.032
 
 Processo verbale
 
 1 L’ufficio elettorale redige un processo verbale che deve essere firmato da tutti i
 
 membri dell’ufficio.
-2 Esso determina i risultati delle elezioni e informa immediatamente le persone elet-
+2 Esso determina i risultati delle elezioni e informa immediatamente le persone
 
-te, quelle non elette e i datori di lavoro.
+elette, quelle non elette e i datori di lavoro.
 3 Al più tardi una settimana dalla data delle elezioni, i datori di lavoro informano gli
-
 assicurati attivi, nella forma appropriata, in merito all’esito delle elezioni. Entro lo
 stesso termine, PUBLICA ne informa i beneficiari di pensione e gli assicurati facoltativamente.
 
@@ -474,7 +492,9 @@ Art. 19
 curati attivi è sostituito dalla persona della sua stessa lista che ha ottenuto il maggior
 numero di voti. Se su tale lista non v’è alcuna persona disponibile, è sostituito dalla
 persona che ha ottenuto il maggior numero di voti nella stessa circoscrizione.
-2 Il subentrante può rifiutare l’elezione. In questo caso non se ne terrà conto in occasione di un’ulteriore vacanza.
+2 Il subentrante può rifiutare l’elezione. In questo caso non se ne terrà conto in occa-
+
+sione di un’ulteriore vacanza.
 3 Se la Commissione della Cassa è stata designata con elezione tacita (art. 11) e la
 
 lista dei candidati non propone candidati di riserva che possano essere definiti eletti
@@ -486,6 +506,12 @@ della seduta successiva della Commissione della Cassa.
 
 di lavoro, il datore di lavoro giusta l’articolo 2 designa un sostituto.
 
+7
+
+172.222.032
+
+Personale federale
+
 Capitolo 3: Organizzazione e compiti della Commissione della Cassa
 Sezione 1: Costituzione e decisioni
 Art. 20
@@ -495,45 +521,49 @@ Costituzione
 1 La Commissione della Cassa si costituisce autonomamente. Essa nomina al suo
 
 interno il presidente e il vicepresidente (presidenza).
-2 La presidenza è composta di un rappresentante dei datori di lavoro e uno degli assicurati attivi. Le due rappresentanze si alternano a ritmo biennale nella carica di
+2 La presidenza è composta di un rappresentante dei datori di lavoro e uno degli
+
+assicurati attivi. Le due rappresentanze si alternano a ritmo biennale nella carica di
 presidente.
 3 La Commissione della Cassa designa le persone autorizzate a firmare e le modalità
 
 della firma.
-
-7
-
-172.222.032
-
 Art. 21
-
-Personale federale
 
 Decisioni
 
-1 La Commissione della Cassa delibera validamente se alla seduta sono presenti al-
+1 La Commissione della Cassa delibera validamente se alla seduta sono presenti
 
-meno cinque rappresentanti dei datori di lavoro e cinque degli assicurati attivi.
+almeno cinque rappresentanti dei datori di lavoro e cinque degli assicurati attivi.
 2 Essa decide alla maggioranza semplice dei presenti.
 3 A parità di voti non è presa alcuna decisione. In questi casi l’affare è riproposto
 
 alla Commissione della Cassa in una delle sedute successive.
 4 Le decisioni possono essere adottate tramite circolazione degli atti. Le proposte su
+
 cui si intende decidere mediante tale procedura sono inviate a tutti i membri. Affinché siano approvate, le proposte presentate in questo modo necessitano del consenso
 scritto di 11 membri della Commissione della Cassa. Se tale quorum non è raggiunto
 alla prima circolazione, l’oggetto è trattato nella seduta successiva.
 5 I voti per le decisioni tramite circolazione degli atti sono espressi in forma scritta.
+
 In tale contesto sono considerati scritti anche i voti espressi per via telematica, sotto
-forma di messaggi di posta elettronica. In occasione dell’invio della proposta occorre indicare esplicitamente se la validità dei messaggi di posta elettronica presuppone una firma elettronica o se basta un messaggio semplice.
+forma di messaggi di posta elettronica. In occasione dell’invio della proposta
+occorre indicare esplicitamente se la validità dei messaggi di posta elettronica presuppone una firma elettronica o se basta un messaggio semplice.
 6 È allestito un processo verbale delle decisioni prese durante le sedute. Le decisioni
+
 adottate tramite circolazione degli atti sono comunicate immediatamente in forma
 scritta a tutti i membri e integrate nel processo verbale della seduta successiva.
-
 Art. 22
 
 Segreteria
 
 La segreteria della Commissione della Cassa è gestita da PUBLICA.
+
+8
+
+Commissione della PUBLICA
+
+172.222.032
 
 Sezione 2: Compiti
 Art. 23
@@ -550,11 +580,6 @@ Art. 24
 Competenze in materia finanziaria
 
 La Commissione della Cassa:
-
-2
-
-8
-
 a.
 
 emana direttive d’investimento;
@@ -570,15 +595,9 @@ decide in merito alla rimunerazione del conto speciale di risparmio;
 d.
 
 decide in merito al tasso d’interesse relativo all’avere di vecchiaia secondo
-l’articolo 26 capoverso 2 dell’ordinanza del 25 aprile 20012 concernente
-
-RS 172.222.034.2
-
-Commissione della PUBLICA
-
-172.222.032
-
+l’articolo 26 capoverso 2 dell’ordinanza del 25 aprile 20013 concernente
 l’assicurazione nel piano integrativo della Cassa pensioni della Confederazione (OCPC 2);
+
 e.
 
 decide in merito all’impiego dei fondi liberi;
@@ -598,6 +617,10 @@ Art. 25
 Altre competenze
 
 La Commissione della Cassa:
+
+3
+4
+
 a.
 
 può istituire comitati; ne determina i compiti e le indennità; i membri dei
@@ -616,9 +639,17 @@ personali concernenti gli assicurati e i loro congiunti, necessari per l’esecu
 d.
 
 esegue le liquidazioni parziali conformemente agli statuti del 29 agosto
-20013 della Cassa pensioni della Confederazione PUBLICA.
+20014 della Cassa pensioni della Confederazione PUBLICA.
 
+RS 172.222.034.2
+RS 172.222.034.3
+
+9
+
+172.222.032
 Art. 26
+
+Personale federale
 
 Indennità
 
@@ -646,27 +677,18 @@ Art. 27
 Obbligo del segreto
 
 L’obbligo del segreto cui sono sottoposti i membri della Commissione della Cassa
-secondo l’articolo 86 della legge federale del 25 giugno 19824 sulla previdenza
+secondo l’articolo 86 della legge federale del 25 giugno 19825 sulla previdenza
 professionale per la vecchiaia, i superstiti e l’invalidità si protrae oltre l’abbandono
 della carica.
-
-3
-4
-
-RS 172.222.034.3
-RS 831.40
-
-9
-
-172.222.032
-
 Art. 28
-
-Personale federale
 
 Entrata in vigore
 
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° ottobre 2001.
 2 L’articolo 24 lettera d entra in vigore il 1° gennaio 2002.
 
+5
+
 10
+
+RS 831.40
