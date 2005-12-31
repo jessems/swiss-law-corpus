@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893"
 title: "Ordonnance du DFI du 26 juin 1995 sur les substances étrangères et les composants dans les denrées alimentaires (Ordonnance sur les substances étrangères et les composants, OSEC)"
 short: "OSEC"
 lang: "fr"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20050301-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,12 +18,11 @@ dans les denrées alimentaires1
 
 (Ordonnance sur les substances étrangères
 et les composants, OSEC)
-du 26 juin 1995 (Etat le 22 février 2005)
+du 26 juin 1995 (Etat le 27 décembre 2005)
 
-Le Département fédéral de l’intérieur,
-vu les art. 7, 9, al. 2, et 16, al. 3, de l’ordonnance du 1er mars 19952
-sur les denrées alimentaires (ODAl);
-vu l’art. 108 de l’ordonnance du 22 juin 1994 sur la radioprotection3,
+Le Département fédéral de l’intérieur (DFI),
+vu les art. 14, 16, al. 2, et 48, al. 1, let. e, de l’ordonnance du 23 novembre 2005
+sur les denrées alimentaires et les objets usuels (ODAlOUs)2,3
 arrête:
 Art. 1
 
@@ -53,9 +52,6 @@ mentaire est jugée impropre à l’alimentation humaine.
 5 Lorsque les circonstances le justifient, une valeur de tolérance et une valeur limite
 
 sont établies pour une même substance.
-6 Les valeurs de tolérance et les valeurs limites sont fixées dans les listes annexées à
-
-la présente ordonnance.
 
 RO 1995 2893
 1
@@ -64,14 +60,19 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 27 mars 2002, en vigueur depui
 2
 RS 817.02
 3
-RS 814.501
+Nouvelle teneur selon le ch. I de l'O du DFI du 23 nov. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 5749).
 
 1
 
 817.021.23
-Art. 3
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
+
+6 Les valeurs de tolérance et les valeurs limites sont fixées dans les listes annexées à
+
+la présente ordonnance.
+Art. 3
 
 Détermination de la concentration maximale
 
@@ -112,73 +113,63 @@ d’autorisation doit présenter à l’office la documentation nécessaire à l
 
 d’une appréciation doit communiquer de son propre chef à l’office toute nouvelle
 donnée relative à ces substances.
-Art. 5
+Art. 54
 
-Directives aux autorités cantonales d’exécution; mise à jour des
-listes
+Adaptation des listes; directives aux autorités cantonales d’exécution
 
-Si les listes annexées à la présente ordonnance ne sont plus adaptées aux derniers
-développements et connaissances scientifiques et que des mesures d’urgence pour la
-protection de la santé s’imposent, l’office peut donner des instructions provisoires à
-l’intention des autorités cantonales d’exécution en attendant que les listes soient modifiées par le Département fédéral de l’intérieur. Ces instructions doivent être publiées dans la Feuille officielle suisse du commerce.
+1 L’office adapte régulièrement l’annexe de la présente ordonnance selon l’évolution
+
+des connaissances scientifiques et techniques et des législations des principaux
+partenaires commerciaux de la Suisse.
+2 Si les listes annexées à la présente ordonnance ne sont plus adaptées aux derniers
+
+développements et connaissances et que des mesures d’urgence pour la protection de
+la santé s’imposent, l’office peut donner des directives provisoires aux autorités
+cantonales d’exécution jusqu’à la modification des listes annexées. Ces instructions
+doivent être publiées dans la Feuille officielle suisse du commerce.
+
+4
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 23 nov. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 5749).
+
+Ordonnance sur les substances étrangères et les composants
+
 Art. 6
+
+817.021.23
 
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-4
-5
-
-2
-
 a.
 
-l’ordonnance du 27 février 19864 sur les substances étrangères et les composants dans les denrées alimentaires;
+l’ordonnance du 27 février 19865 sur les substances étrangères et les composants dans les denrées alimentaires;
 
 b.
 
-la liste du 1er juillet 19815 des solvants d’extraction autorisés pour la décaféination du café.
-
-[RO 1986 647, 1987 1288, 1988 1235, 1989 1197, 1990 1094, 1991 1878, 1994 2051
-art. 2].
-[RO 1981 969]
-
-Substances étrangères et composants
+la liste du 1er juillet 19816 des solvants d’extraction autorisés pour la décaféination du café.
 
 Art. 7
-
-817.021.23
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1995.
 
-Dispositions finales de la modification du 31 janvier 20006
-1 La valeur de tolérance de 2 mg/kg est applicable à la fumonisine dans le maïs
-
-(annexe liste 5) jusqu’au 31 décembre 2001.
-2 Les valeurs de tolérance suivantes sont applicables à la streptomycine dans le miel
-
-(annexe liste 3) jusqu’au 31 décembre 2000:
-
+5
 6
 
-a.
-
-streptomycine dans le miel industriel: 0,1 mg/kg;
-
-b.
-
-streptomycine dans le miel vendu au détail: 0,05 mg/kg.
-
-RO 2000 352
+[RO 1986 647, 1987 1288, 1988 1235, 1989 1197, 1990 1094, 1991 1878, 1994 2051
+art. 2].
+[RO 1981 969]
 
 3
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 Annexe7
 (art. 2, al. 6)
@@ -186,9 +177,9 @@ Annexe7
 1
 
 Liste des concentrations maximales (valeurs de tolérance,
-valeurs limites) des produits phytosanitaires, des produits de
-protection des denrées emmagasinées et des régulateurs de
-croissance des plantes
+valeurs limites) pour les produits phytosanitaires, les produits de
+protection des denrées emmagasinées et les régulateurs
+de croissance des plantes
 
 Explications
 1.1
@@ -197,13 +188,13 @@ Explications
 
 4
 
-Les concentrations maximales sont fixées, sauf indication contraire dans
-la liste, pour la denrée à l’état frais ou non travaillée.
+Les concentrations maximales sont fixées, sauf indication contraire dans la
+liste, pour la denrée à l’état frais ou non travaillée.
 Pour les denrées sèches, lorsqu’elles ne sont pas expressément déclarées
 comme telles, les concentrations maximales se rapportent aux denrées
 reconstituées.
-Les concentrations maximales s’appliquent notamment aux parties du
-produit indiquées ci-après:
+Les concentrations maximales s’appliquent aux parties du produit indiquées
+ci-après:
 agrumes, épices, graines de cacao,
 produit entier
 de café et de céréales, graines
@@ -230,88 +221,93 @@ brocolis, choux-fleurs:
 uniquement les inflorescences
 légumineuses potagères
 produit entier sans les gousses,
-ou avec les gousses s’il se
-mange tel quel
+ou avec les gousses s’il se mange
+tel quel
 racines et tubercules, choux-raves
 produit entier sans fane ni
 (éventuellement) terre
+
+Nouvelle teneur selon le ch. II de l’O du DFI du 23 nov. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 5749).
+
+Ordonnance sur les substances étrangères et les composants
+
 légumes-bulbes
-produit entier sans les pelures
-facilement détachables et
-(éventuellement) sans terre ni
-racines
-
-Nouvelle teneur selon le ch. II de l’O du DFI du 27 mars 2002 (RO 2002 955).
-Mise à jour selon le ch. I de l'O du DFI du 7 fév. 2005 (RO 2005 1069).
-
-Substances étrangères et composants
 
 champignons
 
 817.021.23
 
+produit entier sans les pelures
+facilement détachables et
+(éventuellement) sans terre ni
+racines
 produit entier sans terre ni
 milieu de culture
 
 1.2
 
-Pour les denrées alimentaires transformées (mélanges, extraits, concentrés, etc.), il y a lieu de prendre en considération, sauf indication contraire
-dans la liste, la concentration maximale fixée pour chacun des constituants, au prorata de sa présence dans le produit.
+Pour les denrées alimentaires transformées (mélanges, extraits, concentrés,
+etc.), il y a lieu de prendre en considération, sauf indication contraire dans la
+liste, la concentration maximale fixée pour chacun des constituants, au
+prorata de sa présence dans le produit.
 
 1.3
 
-Pour les préparations pour nourrissons et préparations de suite ainsi que
-pour les préparations à base de céréales et les aliments pour nourrissons et
-enfants en bas âge, la valeur de tolérance est de 0,01 mg/kg, rapportée à la
-préparation prête à la consommation, si aucune concentration maximale
-particulière n’est fixée. Cette disposition ne s’applique pas aux substances
-naturellement présentes dans les matières premières (p. ex. ions de bromure, cuivre, soufre).
+Pour les préparations pour nourrissons et préparations de suite ainsi que pour
+les préparations à base de céréales et les aliments pour nourrissons et enfants
+en bas âge, la valeur de tolérance est de 0,01 mg/kg, rapportée à la préparation prête à la consommation, si aucune concentration maximale particulière
+n’est fixée. Cette disposition ne s’applique pas aux substances naturellement
+présentes dans les matières premières (p. ex. ions de bromure, cuivre, soufre).
 
 1.4
 
-Les concentrations maximales pour les épices, le thé, le maté, les plantes
-et les fruits à infusion se rapportent à la matière sèche. Si pour ces produits, ainsi que pour les champignons comestibles sauvages secs, aucune
-valeur particulière n’est fixée, la concentration maximale à prendre en
-considération est la valeur la plus élevée fixée dans la catégorie des fruits
-et des légumes.
+Les concentrations maximales pour les épices, le thé, le maté, les plantes et
+les fruits à infusion se rapportent à la matière sèche. Si pour ces produits,
+ainsi que pour les champignons comestibles sauvages secs, aucune valeur
+particulière n’est fixée, la concentration maximale à prendre en considération est la valeur la plus élevée fixée dans la catégorie des fruits et des légumes.
 
 1.5
 
-On entend par «fruits» les espèces végétales non travaillées définies à
-l’art. 185 ODAl.
+On entend par «fruits» les espèces végétales non travaillées définies à l’art. 2
+de l’ordonnance du DFI du 23 novembre 2005 sur les fruits, les légumes et
+leurs dérivés8.
 
 1.6
 
-On entend par «légumes» les plantes et parties de plantes définies à
-l’art. 188 ODAl. On entend par «salade» les légumes à feuilles et les
-chicorées à consommer crus qui appartiennent à la famille des composées
-(telles que salades pommées, laitues, chicorées, etc.) ainsi que la mâche
-(doucette, rampon), le cresson, le pourpier et la roquette (rucola). Le
-terme «choux» recouvre les différentes variétés de Brassica oleracea L.
-(chou rouge, chou blanc, chou frisé, chou-fleur, chou de Bruxelles, brocoli, chou-rave, etc.).
+On entend par «légumes» les plantes et parties de plantes définies à l’art. 5
+de l’ordonnance du DFI sur les fruits, légumes et leurs dérivés. On entend
+par «salade» les légumes à feuilles et les chicorées à consommer crus qui
+appartiennent à la famille des composées (telles que salades pommées,
+laitues et chicorées) ainsi que la mâche (doucette, rampon), le cresson, le
+pourpier et la roquette (rucola). Le terme «choux» recouvre les différentes
+variétés de Brassica oleracea L. (chou rouge, chou blanc, chou frisé, choufleur, chou de Bruxelles, brocoli, chou-rave, etc.).
 
 1.7
 
 Les métabolites des produits mentionnés sont compris, sauf indication
 contraire dans la liste, dans la valeur des concentrations maximales fixées.
 
-1.8
+8
 
-Les concentrations maximales fixées pour les «denrées non spécifiées»
-(cf. colonne 3), qui figurent dans les colonnes 4 ou 5 de la liste, concernent les quantités de substances étrangères provenant de l’utilisation non
-agricole de ces substances (substances utilisées pour lutter contre les
-parasites et la vermine dans les locaux destinés aux denrées alimentaires,
-substances utilisées pour la protection du bois, etc.). Ne sont pas incluses
-les concentrations maximales définies pour l’eau de boisson, incorporées
-à la liste 4.
+RS 817.022.107
 
 5
 
 817.021.23
 
-1.9
+Denrées alimentaires et divers objets usuels
 
-Police des denrées alimentaires et de divers objets usuels
+1.8
+
+Les concentrations maximales fixées pour les «denrées non spécifiées» (cf.
+colonne 3), qui figurent dans les colonnes 4 ou 5 de la liste, concernent les
+quantités de substances étrangères provenant de l’utilisation non agricole de
+ces substances (substances utilisées pour lutter contre les parasites et la
+vermine dans les locaux destinés aux denrées alimentaires, substances utilisées pour la protection du bois, etc.). Ne sont pas incluses les concentrations
+maximales définies pour l’eau de boisson, incorporées à la liste 4.
+
+1.9
 
 Liste des abréviations mentionnées dans la colonne 2:
 A = Acaricide
@@ -320,7 +316,7 @@ H = Herbicide
 I = Insecticide
 N = Nématicide
 R = Régulateur de croissance
-V = Produit pour la protection des denrées emmagasinées
+V = Produit de protection des denrées emmagasinées
 P = Phéromone
 B = Désinfectant des semences
 M = Molluscicide
@@ -343,84 +339,58 @@ mg/kg
 Abamectine
 Abamectine
 Abamectine
+Abamectine
+Abamectine
+Abamectine
+Abamectine
+Abamectine
+Abamectine
+Abamectine
+Abamectine
 
 A/I
 A/I
 A/I
+A/I
+A/I
+A/I
+A/I
+A/I
+A/I
+A/I
+A/I
 
-laitues pommées
-céleri en branches
+fraises
 salade
-
-0.3
-0.05
-0.05
-
-Abamectine
-Abamectine
-Abamectine
-Abamectine
-Abamectine
-Abamectine
-Abamectine
-Abamectine
-Abamectine
-Abamectine
-Abamectine
-Acephate
-Acephate
-Acephate
-Acephate
-Acephate
-Acephate
-
-A/I
-A/I
-A/I
-A/I
-A/I
-A/I
-A/I
-A/I
-A/I
-A/I
-A/I
-I
-I
-I
-I
-I
-I
-
-haricots
+céleri en branches
+poivrons
 aubergines
 concombres
-fraises
-oignons
-petits radis
-poireaux
-poires
-poivrons
-raisins
+graines oléagineuses
 tomates
-choux de Bruxelles
-choux pommés
-agrumes
-laitues pommées
-fruits à pépins
+céréales
+fruits
 légumes
 
+0.1
+0.1
+0.05
+0.05
+0.02
+0.02
+0.02
 0.02
 0.01
 0.01
 0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
+
+Acephate
+
+I
+
+légumes
+
+0.5
 
 6
 
@@ -433,24 +403,17 @@ légumes
 6
 Remarques
 
-sauf laitues
-pommées
-
-2
-2
-1
-1
-0.5
-0.5
-
-sauf choux de
-Bruxelles, choux
-pommés, laitues
-pommées, légumesracines, légumestubercules
+sauf fraises
+sauf aubergines,
+céleri en branches,
+concombres,
+poivrons, salade,
+tomates
+sauf légumesracines, légumestubercules
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -467,81 +430,95 @@ mg/kg
 mg/kg
 
 Acephate
-
-I
-
-0.5
-
 Acephate
 Acephate
 Acephate
 Acephate
+Acephate
+Acephate
+Acephate
+Acequinocyl
+Acetamiprid
+Acetamiprid
+Acetamiprid
+Acetamiprid
+Acetamiprid
+Acetamiprid
+Acetamiprid
+Acetamiprid
+Acétochlore
+Acibenzolar-S-methyl
+Acibenzolar-S-methyl
+Acibenzolar-S-methyl
+Acibenzolar-S-methyl
+Acibenzolar-S-methyl
+Acibenzolar-S-methyl
+Acibenzolar-S-methyl
+Acibenzolar-S-methyl
 
 I
 I
 I
 I
+I
+I
+I
+I
+A
+I
+I
+I
+I
+I
+I
+I
+I
+H
+F
+F
+F
+F
+F
+F
+F
+F
 
-prunes (quetsches
-incluses)
 raisins
+graines oléagineuses
 thé
 céréales
 fruits
-
-Acephate
-Acephate
-Acephate
-Acephate
-Acetamiprid
-Acetamiprid
-Acetamiprid
-Acetamiprid
-Acetamiprid
-Acetamiprid
-Acetamiprid
-Acetamiprid
-
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-
-graines oléagineuses
 légumes-racines
 légumes-tubercules
 légumineuses séchées
+fruits à pépins
 salade
 cerises
 fruits à pépins
 poireaux
 pois
+fruits à noyau
 oignons
 pommes de terre
-prunes (quetsches
-incluses)
 maïs
+tomates
 épinards
 mangues
 salade
 bananes
+noisettes
 céréales
-fruits à pépins
-petits radis
-aubergines
+fruits
 
+0.5
+0.05
+0.05
 0.02
 0.02
 0.02
 0.02
+0.02
+0.1
 0.5
 0.1
 0.1
@@ -550,6 +527,27 @@ aubergines
 0.05
 0.05
 0.05
+0.02
+1
+0.5
+0.5
+0.2
+0.1
+0.1
+0.05
+0.02
+
+Acibenzolar-S-methyl
+
+F
+
+légumes
+
+0.02
+
+aubergines
+
+0.02
 
 tomates
 
@@ -564,15 +562,6 @@ distiller
 
 1
 
-Acétochlore
-H
-Acibenzolar-S-methyl F
-Acibenzolar-S-methyl F
-Acibenzolar-S-methyl F
-Acibenzolar-S-methyl F
-Acibenzolar-S-methyl F
-Acibenzolar-S-methyl F
-Acibenzolar-S-methyl F
 Acide 4-chlorphénoxy- R
 acétique
 Acide 4-chlorphénoxy- R
@@ -586,45 +575,14 @@ R
 
 4
 
-0.5
-0.1
-0.02
-0.02
-
-0.02
-0.5
-0.5
-0.2
-0.1
-0.05
-0.02
-0.02
-0.02
-
-Acide gibbérellique
-
-R
-
-pommes
-
-1
-
-Aclonifène
-
-H
-
-oignons
-
-0.05
-
 5
 
 6
 Remarques
 
-sauf agrumes, fruits
-à pépins, prunes,
-raisins
+sauf raisins
+
+sauf cerises
 
 acide libre inclus
 acide libre inclus
@@ -633,10 +591,13 @@ acide libre inclus
 acide libre inclus
 acide libre inclus
 acide libre inclus
+sauf bananes, mangues, noisettes;
+acide libre inclus
+sauf épinards,
+salade, tomates;
+acide libre inclus
 
-seul ou avec alphanaphthyl-acétamide
-somme de tous les
-acides gibbérelliques
+seul ou avec alphanaphthylacétamide
 somme de tous les
 acides gibbérelliques
 
@@ -644,7 +605,7 @@ acides gibbérelliques
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -660,6 +621,34 @@ tolérance limite
 mg/kg
 mg/kg
 
+Remarques
+
+Acide gibbérellique
+
+R
+
+pommes
+
+1
+
+somme de tous les
+acides gibbérelliques
+
+Acide phosphonique
+Acide phosphonique
+Acide phosphonique
+
+F
+F
+F
+
+vin
+raisins
+
+100
+50
+
+Aclonifène
 Aclonifène
 Aclonifène
 Aclonifène
@@ -673,9 +662,11 @@ H
 H
 H
 H
+H
 I
 I/N
 
+oignons
 pois
 pommes de terre
 graines de tournesol
@@ -683,12 +674,6 @@ choux
 maïs
 raisins
 pommes de terre
-
-0.05
-0.05
-0.02
-0.02
-0.02
 
 Aldicarbe
 
@@ -778,38 +763,6 @@ graines oléagineuses
 
 0.05
 
-Aldicarbe
-
-I/N
-
-légumes
-
-0.05
-
-Aldicarbe
-
-I/N
-
-légumineuses séchées
-
-0.05
-
-Aldicarbe
-
-I/N
-
-thé
-
-0.05
-
-Alloxydim
-
-H
-
-fraises
-
-0.2
-
 8
 
 3
@@ -818,52 +771,48 @@ fraises
 
 5
 
+6
+
+cf. aussi fosetylaluminium
+0.05
+0.05
+0.05
+0.02
+0.02
+0.02
 0.5
 
-6
-Remarques
-
 cf. methomyl
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
+sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
 sauf agrumes,
 bananes, noix de
 pécan; sulfoxyde et
 sulfone inclus
-sulfoxyde et sulfone
-inclus
-sauf carottes, choux
-de Bruxelles,
-choux-fleurs,
-panais, pommes de
-terre; sulfoxyde et
+sulfoxyde et
 sulfone inclus
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -885,78 +834,74 @@ mg/kg
 
 5
 
+6
 Remarques
 
-Alloxydim
+Aldicarbe
 
-H
+I/N
 
 légumes
 
-0.1
+0.05
+
+Aldicarbe
+
+I/N
+
+légumineuses séchées
+
+0.05
+
+Aldicarbe
+
+I/N
+
+thé
+
+0.05
 
 sauf carottes,
-laitues pommées,
-tomates
+choux de Bruxelles, choux-fleurs,
+panais, pommes de
+terre; sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
 
-Alloxydim
-Alloxydim
-Alloxydim
 Amidosulfuron
 Amidosulfuron
 Amitraze
 
 H
 H
-H
-H
-H
 A
 
-betteraves sucrières
-carottes
-graines de colza
 céréales
 pommes de terre
-fruits à pépins
-
-0.01
-0.01
-0.01
-0.05
-0.05
-
-Amitraze
-
-A
-
-nectarines
-
-1
-
-Amitraze
-
-A
-
-oranges
-
-1
-
-Amitraze
-
-A
-
-pêches
-
-1
-
-Amitraze
-
-A
-
 graines de coton
 
+0.05
+0.05
 1
+
+Amitraze
+
+A
+
+aubergines
+
+0.5
+
+Amitraze
+
+A
+
+fruits à pépins
+
+0.5
 
 Amitraze
 
@@ -974,42 +919,32 @@ thé
 
 0.1
 
-1
-
-6
-
 somme d’amitraze
-et de tous les
-métabolites contenant le groupe 2,4diméthylaniline;
+et de tous les métabolites contenant le
+groupe 2,4diméthylaniline,
 calculé en amitraze
 somme d’amitraze
-et de tous les
-métabolites contenant le groupe 2,4diméthylaniline;
+et de tous les métabolites contenant le
+groupe 2,4diméthylaniline,
 calculé en amitraze
 somme d’amitraze
-et de tous les
-métabolites contenant le groupe 2,4diméthylaniline;
+et de tous les métabolites contenant le
+groupe 2,4diméthylaniline,
 calculé en amitraze
 somme d’amitraze
-et de tous les
-métabolites contenant le groupe 2,4diméthylaniline;
+et de tous les métabolites contenant le
+groupe 2,4diméthylaniline,
 calculé en amitraze
 somme d’amitraze
-et de ses métabolites; mesurés comme
-2,4-diméthylaniline
-somme d’amitraze
-et de tous les
-métabolites contenant le groupe 2,4diméthylaniline;
+et de tous les métabolites contenant le
+groupe 2,4diméthylaniline,
 calculé en amitraze
-somme d’amitraze
-et de ses métabolites; mesurés comme
-2,4-diméthylaniline
 
 9
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -1031,17 +966,9 @@ Amitraze
 
 A
 
-céréales
-
-0.02
-
-Amitraze
-
-A
-
 fruits
 
-0.02
+0.05
 
 Amitraze
 
@@ -1049,13 +976,21 @@ A
 
 graines oléagineuses
 
-0.02
+0.05
 
 Amitraze
 
 A
 
 légumes
+
+0.05
+
+Amitraze
+
+A
+
+céréales
 
 0.02
 
@@ -1067,56 +1002,144 @@ légumineuses séchées
 
 0.02
 
-somme d’amitraze
-et de ses métabolites; mesurés comme
-2,4-diméthylaniline
-sauf fruits à pépins,
-nectarines, oranges,
-pêches; somme
+sauf fruits à
+pépins; somme
 d’amitraze et de
-tous les métabolites
-contenant le groupe
-2,4-diméthylaniline;
+tous les métabolites contenant le
+groupe 2,4diméthylaniline,
 calculé en amitraze
 sauf graines de
 coton; somme
 d’amitraze et de
-tous les métabolites
-contenant le groupe
-2,4-diméthylaniline;
+tous les métabolites contenant le
+groupe 2,4diméthylaniline,
 calculé en amitraze
-sauf tomates;
-somme d’amitraze
-et de tous les
-métabolites contenant le groupe 2,4diméthylaniline;
+sauf aubergines,
+tomates; somme
+d’amitraze et de
+tous les métabolites contenant le
+groupe 2,4diméthylaniline,
 calculé en amitraze
 somme d’amitraze
-et de ses métabolites; mesurés comme
-2,4-diméthylaniline
+et de tous les métabolites contenant le
+groupe 2,4diméthylaniline,
+calculé en amitraze
+somme d’amitraze
+et de tous les métabolites contenant le
+groupe 2,4diméthylaniline,
+calculé en amitraze
 
+Amitrole
+Amitrole
+Amitrole
+Amitrole
+Amitrole
 Anilazine
 Asulame
 Asulame
 Asulame
 Atrazine
-Azamethiphos
-Azinphos-ethyl
-Azinphos-ethyl
+Azadirachtine
 
+H
+H
+H
+H
+H
 F
 H
 H
 H
 H
 I
+
+olives
+graines oléagineuses
+céréales
+fruits
+légumes
+céréales
+baies
+fruits à noyau
+fruits à pépins
+maïs
+fines herbes
+
+0.05
+0.02
+0.01
+0.01
+0.01
+0.1
+0.1
+0.1
+0.1
+0.1
+1
+
+10
+
+3
+
+4
+
+5
+
+6
+
+sauf olives
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Azadirachtine
+Azadirachtine
+Azadirachtine
+Azadirachtine
+Azadirachtine
+Azadirachtine
+Azadirachtine
+Azamethiphos
+Azinphos-ethyl
+Azinphos-ethyl
+
+I
+I
+I
+I
+I
+I
+I
+I
 I
 I
 
+0.2
 0.1
 0.1
 0.1
 0.1
 0.1
+0.02
 0.02
 0.1
 0.05
@@ -1129,11 +1152,13 @@ I
 I
 I
 
-céréales
-baies
-fruits à noyau
+salade
+carottes
+choux pommés
+cucurbitacées
+pommes de terre
+tomates
 fruits à pépins
-maïs
 lait
 thé
 denrées alimentaires
@@ -1142,6 +1167,10 @@ agrumes
 raisins
 fruits
 
+1
+1
+0.5
+
 Azinphos-methyl
 
 I
@@ -1152,73 +1181,23 @@ légumes
 
 Azinphos-methyl
 Aziprotryne
-
-I
-H
-
-pommes de terre
-choux
-
-0.05
-0.2
-
-10
-
-3
-
-4
-
-1
-1
-0.5
-
-5
-
-6
-
-sauf thé
-
-sauf agrumes,
-raisins
-sauf pommes de
-terre
-
-817.021.23
-
-Substances étrangères et composants
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-3
-
-4
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-5
-
-Remarques
-
 Aziprotryne
 Azocyclotin
 
+I
+H
 H
 A
 
+pommes de terre
+choux
 légumes
-kiwis
+agrumes
 
+0.05
+0.2
 0.1
+0.2
 
 Azocyclotin
 
@@ -1244,153 +1223,70 @@ raisins
 
 0.2
 
-sauf choux
-seul ou avec
-cyhexatin; calculé
-en cyhexatin
-seul ou avec
-cyhexatin; calculé
-en cyhexatin
-seul ou avec
-cyhexatin; calculé
-en cyhexatin
-seul ou avec
-cyhexatin; calculé
-en cyhexatin
+Azocyclotin
 
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
-Azoxystrobine
+A
 
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
+fruits à coque
 
-riz
-aubergines
-baies
-bananes
-cerises
-poivrons
-tomates
-concombres
-courgettes
-fruits à noyau
-laitues pommées
-céleri en branches
-courges
-fraises
-melons
-pastèques
-pois
-vin
+0.1
+
+Azocyclotin
+
+A
+
+thé
+
+0.1
+
+Azocyclotin
+
+A
+
 céréales
-graines de colza
-pois
-ail
-carottes
-ciboulette
-haricots
-oignons
-persil
-poireaux
+
+0.05
 
 5
-2
-2
-2
-2
-2
-2
-1
-1
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.3
-0.3
-0.2
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-
-3
 
 6
+Remarques
 
-sauf fraises
+sauf thé
 
-sauf cerises
+sauf agrumes,
+raisins
+sauf pommes de
+terre
 
-frais, non écossés
-sauf riz
-frais, écossés
+sauf choux
+seul ou avec
+cyhexatin, calculé
+en cyhexatin
+seul ou avec
+cyhexatin, calculé
+en cyhexatin
+seul ou avec
+cyhexatin, calculé
+en cyhexatin
+seul ou avec
+cyhexatin, calculé
+en cyhexatin
+seul ou avec
+cyhexatin, calculé
+en cyhexatin
+seul ou avec
+cyhexatin, calculé
+en cyhexatin
+seul ou avec
+cyhexatin, calculé
+en cyhexatin
 
 11
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -1408,6 +1304,298 @@ mg/kg
 
 Remarques
 
+Azocyclotin
+
+A
+
+fruits
+
+0.05
+
+Azocyclotin
+
+A
+
+graines oléagineuses
+
+0.05
+
+Azocyclotin
+
+A
+
+légumes
+
+0.05
+
+autres; seul ou
+avec cyhexatin,
+calculé en cyhexatin
+seul ou avec
+cyhexatin, calculé
+en cyhexatin
+seul ou avec
+cyhexatin, calculé
+en cyhexatin
+
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+
+F
+F
+F
+F
+F
+F
+F
+
+céleri en branches
+choux à feuilles
+riz
+fines herbes
+framboises
+mûres
+salade
+
+5
+5
+5
+3
+3
+3
+3
+
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+
+F
+F
+F
+F
+F
+
+2
+2
+2
+2
+2
+
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+aubergines
+bananes
+cerises
+fraises
+groseilles (rouges,
+blanches ou nories cassis)
+groseilles à maquereau
+oignons de printemps
+poivrons
+raisins
+tomates
+agrumes
+artichauts
+concombres
+cornichons
+courgettes
+fruits à noyau
+haricots
+brocolis
+choux-fleurs
+courges
+fèves de soja
+
+12
+
+3
+
+4
+
+2
+2
+2
+2
+2
+1
+1
+1
+1
+1
+1
+1
+0.5
+0.5
+0.5
+0.5
+
+5
+
+6
+
+sauf chicorée
+Witloof
+
+sauf cerises
+non écossés
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+0.5
+0.5
+0.5
+0.5
+0.5
+0.3
+0.3
+0.3
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+Azoxystrobine
+
+F
+F
+F
+F
+F
+
+graines de colza
+melons
+pastèques
+pois
+vin
+céleris-raves
+céréales
+chou pomme
+carottes
+chicorée Witloof
+haricots
+navets
+panais
+persil à grosse racine
+pois
+raifort
+rutabagas
+scorsonères (salsifis
+noirs)
+ail
+choux de Bruxelles
+fruits à coque
+légumineuses séchées
+oignons
+
+Azoxystrobine
+Azoxystrobine
 Azoxystrobine
 Azoxystrobine
 Benalaxyl
@@ -1420,6 +1608,94 @@ Benalaxyl
 Benalaxyl
 Benalaxyl
 Benalaxyl
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+poireaux
+thé
+fenouil
+pommes de terre
+laitue romaine
+laitues pommées
+aubergines
+oignons
+poivrons
+raisins
+tomates
+melons
+pastèques
+thé
+
+0.1
+0.1
+0.05
+0.05
+0.5
+0.5
+0.2
+0.2
+0.2
+0.2
+0.2
+0.1
+0.1
+0.1
+
+0.1
+0.1
+0.1
+0.1
+0.1
+
+5
+
+6
+Remarques
+
+frais, non écossés
+
+sauf riz
+
+écossés
+
+frais, écossés
+
+sauf oignons de
+printemps
+
+13
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
 Benalaxyl
 Benalaxyl
 Benalaxyl
@@ -1438,78 +1714,40 @@ F
 F
 F
 F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
 H
-I
-I
-I
 I/V
 I
 I
+I
+I
+I
 
-pois
-pommes de terre
-laitue romaine
-laitues pommées
-aubergines
-oignons
-poivrons
-raisins
-tomates
-melons
-pastèques
-thé
 céréales
 fruits
 graines oléagineuses
 légumes
 légumineuses séchées
 graines de colza
+denrées non spécifiées
 betteraves sucrières
 maïs
 lait
-denrées non spécifiées
 thé
 denrées alimentaires
 végétales
 
-0.1
 0.05
-0.5
-0.5
+0.05
+0.05
+0.05
+0.05
+0.05
 0.2
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
 0.05
 0.05
 0.005
-0.2
 0.1
 0.05
-
-séchés
 
 Benomyl
 Bensultap
@@ -1549,6 +1787,15 @@ Bentazone
 Bentazone
 Bentazone
 Bentazone
+Bentazone
+Bentazone
+Bentazone
+Bentazone
+Benthiavalicarbisopropyl
+Benthiavalicarbisopropyl
+Benthiavalicarbisopropyl
+Benthiavalicarbisopropyl
+Benzoximate
 Benzoximate
 Benzoximate
 
@@ -1556,24 +1803,63 @@ H
 H
 H
 H
-A
-A
+H
+H
+H
+H
+F
 
+pois
+pois
 céréales
-haricots
-pois à battre
+fruits
+graines de lin
+graines oléagineuses
+légumes
+légumineuses séchées
+raisins
+
+0.5
+0.2
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.2
+
+F
+
+carottes
+
+0.02
+
+F
+
+oignons
+
+0.02
+
+F
+
 pommes de terre
+
+0.01
+
+A
+A
+A
+
 baies
 fruits à noyau
+fruits à pépins
 
-0.1
-0.1
-0.1
-0.1
+0.5
 0.5
 0.5
 
-12
+14
 
 3
 
@@ -1582,6 +1868,7 @@ fruits à noyau
 5
 
 6
+Remarques
 
 sauf raisins
 autres
@@ -1596,10 +1883,14 @@ dosé comme
 nereistoxine
 dosé comme
 nereistoxine
+frais, non écossés
+frais, écossés
+
+sauf pois
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -1614,14 +1905,6 @@ ne d’application
 
 4
 
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-5
-
-Benzoximate
 Benzthiazuron
 Bifenox
 Bifenthrine
@@ -1629,8 +1912,16 @@ Bifenthrine
 Bifenthrine
 Bifenthrine
 Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
 
-A
 H
 H
 I
@@ -1638,49 +1929,235 @@ I
 I
 I
 I
+I
+I
+I
+I
+I
+I
+I
+I
+I
 
-fruits à pépins
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
+
+I
+I
+I
+I
+I
+I
+
 légumes
+0.05
 céréales
+0.01
 thé
-baies
-fruits à noyau
-fruits à pépins
-légumes
-
+5
+salade
+2
+choux pommés
+1
+avoine
 0.5
+blé
+0.5
+fraises
+0.5
+haricots
+0.5
+orge
+0.5
+triticale
+0.5
+framboises
+0.3
+fruits à pépins
+0.3
+mûres
+0.3
+aubergines
+0.2
+choux à développement 0.2
+d’inflorescence
+fruits à noyau
+0.2
+poivrons
+0.2
+raisins
+0.2
+tomates
+0.2
+agrumes
+0.1
+baies
+0.1
+
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
+
+I
+I
+I
+I
+
+bananes
+graines oléagineuses
+légumes
+viandes
+
+0.1
+0.1
+0.1
+0.1
+
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Bifenthrine
+Binapacryl
+Biphényle
+Bitertanol
+Bitertanol
+
+I
+I
+I
+I
+I
+I
+F/A
+F/V
+F
+F
+
+betteraves sucrières
+céréales
+fruits à coque
+pommes de terre
+lait
+oeufs
+céréales
+agrumes
+bananes
+tomates
+
+0.05
+0.05
+0.05
 0.05
 0.01
-5
-0.1
-0.1
-0.1
-0.1
+0.01
 
-Bifenthrine
-Bifenthrine
-Bifenthrine
-Bifenthrine
-Biphenyl
+5
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+6
+Remarques
+
+frais, non écossés
+
+sauf fraises,
+framboises, mûres,
+raisins
+
+autres
+exprimé sur la
+matière grasse
+autres
+
+0.01
+70
+3
+3
+
+15
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Bitertanol
+Bitertanol
+
+F
+F
+
 Bitertanol
 Bitertanol
 Bitertanol
+
+F
+F
+F
+
+Bitertanol
+Bitertanol
+Bitertanol
+Bitertanol
+Bitertanol
+Bitertanol
+Bitertanol
+Bitertanol
+
+F
+F
+F
+F
+F
+F
+F
+F
+
+fruits à pépins
+prunes (quetsches
+incluses)
+abricots
+cerises
+pêches (y compris les
+nectarines et hybrides
+similaires)
+concombres
+cornichons
+courgettes
+fruits à coque
+graines oléagineuses
+céréales
+fruits
+légumes
+
+Boscalid
+Boscalid
+Boscalid
 Bromophénoxime
 Bromophénoxime
 Bromophénoxime
 Bromophos
 Bromopropylate
 Bromopropylate
-Bromopropylate
-Bromopropylate
-Bromopropylate
-Bromopropylate
 
-I
-I
-I
-I
-F/V
 F
 F
 F
@@ -1688,111 +2165,126 @@ H
 H
 H
 I
-A
-A
-A
-A
 A
 A
 
-betteraves sucrières
-céréales
+raisins
+vin
 graines de colza
-pommes de terre
-agrumes
-fruits à noyau
-fruits à pépins
-céréales
 céréales
 oignons
 poireaux
 lait
 agrumes
-bananes
 baies
+
+5
+1
+0.05
+0.1
+0.1
+0.1
+0.05
+2
+2
+
+Bromopropylate
+Bromopropylate
+Bromopropylate
+Bromopropylate
+Bromopropylate
+Bromopropylate
+Bromopropylate
+Bromopropylate
+Bromopropylate
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
 fruits à noyau
 fruits à pépins
+haricots
+tomates
+graines oléagineuses
+thé
+céréales
+fruits
 légumes
 
-0.05
-0.01
-0.01
-0.01
-
-Bromopropylate
-Bromopropylate
-Bromopropylate
-Bromoxynil
-Bromoxynil
-Bromure de méthyle
-
-A
-A
-A
-H
-H
-V
-
-thé
-fruits
-pommes de terre
-maïs
-céréales
-fruits à coque
-
+2
+2
+1
+1
+0.1
 0.1
 0.05
 0.05
 0.05
-0.02
 
-Bromure de méthyle
+Bromopropylate
+Bromoxynil
 
-V
+A
+H
 
-fruits secs
+légumineuses séchées
+maïs
+
+0.05
+0.05
+
+16
+
+3
+
+4
+
+5
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
 
 6
 Remarques
 
-sauf pommes de
-terre
-
-70
-0.6
-0.6
-0.05
-0.1
-0.1
-0.1
-0.05
-3
-3
-2
 2
 2
 1
+1
+1
+0.5
+0.5
+0.5
+0.1
+0.1
+0.05
+0.05
+0.05
+
+autres
+sauf concombres,
+cornichons, courgettes, tomates
 
 sauf baies sauvages
 
-sauf pommes de
-terre
+non écossés
+
 autres
-
-0.01
-0.01
-
-sauf maïs
-au moment de la
-remise au consommateur
-au moment de la
-remise au consommateur
-
-13
+sauf haricots non
+écossés, tomates
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -1803,17 +2295,29 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+5
+
+Remarques
+
+Bromoxynil
 Bromure de méthyle
 
+H
 V
 
-Bromure de méthyle
-
-V
-
-produits céréaliers
-destinés à être consommés crus
 céréales
+céréales
+
+0.02
 0.01
 
 Bromure de méthyle
@@ -1836,7 +2340,7 @@ Bromure de méthyle
 
 V
 
-grains de café
+fruits à coque
 
 0.01
 
@@ -1844,150 +2348,149 @@ Bromure de méthyle
 
 V
 
-légumes secs
-
-0.01
-
-Bromure de méthyle
-
-V
-
-œufs en poudre
-
-0.01
-
-Bromure de méthyle
-
-V
-
-plantes à infusion
-
-0.01
-
-Bromure de méthyle
-
-V
-
-thé
-
-0.01
-
-Bromure ionique
-Bromure ionique
-Bromure ionique
-Bromure ionique
-Bromure ionique
-Bromure ionique
-Bromure ionique
-Bromure ionique
-Bromure ionique
-Bromure ionique
-Bromure ionique
-Bromure ionique
-Bupirimate
-Bupirimate
-Bupirimate
-Buprofézine
-Buprofézine
-
-V
-V
-V
-V
-V
-V
-V
-V
-V
-V
-V
-V
-F
-F
-F
-I
-I
-
-salade
-bolets
-épices
-légumes secs
-plantes à infusion
-céréales
-fèves de cacao
 fruits secs
-grains de café
-oeufs en poudre
-produits céréaliers
-thé
-groseilles à maquereau
-pommes
-fraises
-aubergines
-cucurbitacées
 
-100
+0.01
+
+Bromure de méthyle
+
+V
+
+grains de café
+
+0.01
+
+Bromure de méthyle
+
+V
+
+légumes secs
+
+0.01
+
+Bromure de méthyle
+
+V
+
+oeufs en poudre
+
+0.01
+
+Bromure de méthyle
+
+V
+
+plantes à infusion
+
+0.01
+
+Bromure de méthyle
+
+V
+
+Bromure de méthyle
+
+V
+
+produits céréaliers
+destinés à être
+consommés crus
+thé
+
+0.01
+
+Bromure ionique
+Bromure ionique
+Bromure ionique
+Bromure ionique
+Bromure ionique
+Bromure ionique
+Bromure ionique
+Bromure ionique
+Bromure ionique
+Bromure ionique
+
+V
+V
+V
+V
+V
+V
+V
+V
+V
+V
+
+bolets
+salade
+épices
+légumes secs
+plantes à infusion
+céréales
+fèves de cacao
+fruits à coque
+fruits secs
+graines oléagineuses
+
 400
 100
 100
 100
+100
 50
 50
 50
 50
 50
-50
-50
-2
-1
-0.5
-0.3
-0.3
 
-14
-
-3
-
-4
-
-5
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
+sauf maïs
+au moment de la
+remise au
+consommateur
+au moment de la
+remise au
+consommateur
+au moment de la
+remise au
+consommateur
+au moment de la
+remise au
+consommateur
+au moment de la
+remise au
+consommateur
+au moment de la
+remise au
+consommateur
+au moment de la
+remise au
+consommateur
+au moment de la
+remise au
+consommateur
+au moment de la
+remise au
+consommateur
+au moment de la
+remise au
+consommateur
+au moment de la
+remise au
+consommateur
+secs
 
 0.01
 
 6
-Remarques
-
-au moment de la
-remise au consommateur
-au moment de la
-remise au consommateur
-au moment de la
-remise au consommateur
-au moment de la
-remise au consommateur
-au moment de la
-remise au consommateur
-au moment de la
-remise au consommateur
-au moment de la
-remise au consommateur
-au moment de la
-remise au consommateur
-au moment de la
-remise au consommateur
 
 200
-secs
 sauf bolets
+
+17
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -1998,17 +2501,42 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
-3
-
-4
-
 Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
 
-5
+Bromure ionique
+Bromure ionique
+Bromure ionique
 
+V
+V
+V
+
+grains de café
+légumes-racines
+légumes-tubercules
+
+50
+50
+50
+
+Bromure ionique
+Bromure ionique
+Bromure ionique
+Bromure ionique
+Bromure ionique
+Bromure ionique
+Bromure ionique
+Bromure ionique
+Bupirimate
+Bupirimate
+Bupirimate
+Buprofézine
+Buprofézine
+Buprofézine
+Buprofézine
 Buprofézine
 Buprofézine
 Buprofézine
@@ -2017,44 +2545,184 @@ Butafenacil
 Butafenacil
 Butafenacil
 Butraline
-Captane
-Captane
-Captane
-Captane
-Captane
-Captane
-Captane
-Captane
-Captane
-Captane
+Cadusafos
+
+V
+V
+V
+V
+V
+V
+V
+V
+F
+F
+F
+I
+I
+I
+I
+I
+I
+I
+I
+H
+H
+H
+H
+I
+
+50
+50
+50
+50
+30
+30
+20
+10
+2
+1
+0.5
+0.3
+0.3
+0.3
+0.3
+0.1
+0.1
+0.1
+0.05
+0.02
+0.02
+0.02
+0.02
+
+Cadusafos
 
 I
-I
-I
-I
-H
-H
-H
-H
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
 
+Camphéchlore
+
+I
+
+légumineuses séchées
+oeufs en poudre
+produits céréaliers
+thé
+agrumes
+légumes
+fraises
+fruits
+groseilles à maquereau
+pommes
+fraises
+aubergines
+cucurbitacées
 poivrons
 tomates
+framboises
+mûres
 raisins
 vin
 fruits à noyau
 fruits à pépins
 raisins
 haricots
+préparations à base de
+céréales et autres
+aliments pour bébés
+préparations pour
+nourrissons et
+préparations de suite
+céréales
+
+18
+
+3
+
+4
+
+5
+
+6
+Remarques
+
+sauf pommes de
+terre
+
+autres, frais
+autres, frais
+
+0.006
+0.006
+0.1
+
+exprimé sur la
+préparation telle
+que consommée
+exprimé sur la
+préparation telle
+que consommée
+camphène chloré
+contenant 67 à
+69 % de chlore
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+5
+
+Camphéchlore
+
+I
+
+viandes
+
+0.05
+
+Camphéchlore
+
+I
+
+lait
+
+0.01
+
+Captane
+Captane
+Captane
+Captane
+Captane
+Captane
+Captane
+Captane
+Captane
+Captane
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
 aubergines
 baies
 fruits à pépins
@@ -2066,14 +2734,6 @@ pois
 salade
 fruits
 
-0.3
-0.3
-0.1
-0.05
-0.02
-0.02
-0.02
-0.02
 3
 3
 3
@@ -2096,6 +2756,11 @@ légumes
 Carbaryl
 Carbaryl
 Carbaryl
+
+I
+I
+I
+
 Carbaryl
 Carbaryl
 Carbaryl
@@ -2103,16 +2768,6 @@ Carbaryl
 I
 I
 I
-I
-I
-I
-
-3
-3
-3
-3
-3
-3
 
 Carbaryl
 Carbaryl
@@ -2124,7 +2779,9 @@ I
 
 abricots
 choux
-pêches
+pêches (y compris les
+nectarines et hybrides
+similaires)
 poires
 pommes
 prunes (quetsches
@@ -2133,23 +2790,24 @@ raisins
 salade
 fruits
 
-Carbaryl
-
-I
-
-légumes
-
-1
-
-Carbaryl
-
-I
-
-céréales
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
 
 6
 Remarques
 
+sauf viande de
+volaille, poissons;
+exprimé sur la
+matière grasse;
+somme des composés des trois
+indicateurs Parlar
+nos 26, 50 et 62
+somme des composés des trois
+indicateurs Parlar
+nos 26, 50 et 62
 seul ou avec folpet
 seul ou avec folpet
 seul ou avec folpet
@@ -2161,8 +2819,8 @@ seul ou avec folpet
 seul ou avec folpet
 sauf baies, fruits à
 noyau, fruits à
-pépins; seul ou avec
-folpet
+pépins; seul ou
+avec folpet
 sauf aubergines,
 haricots, poireaux,
 pois, salade,
@@ -2171,23 +2829,24 @@ avec folpet
 
 3
 3
+3
+3
+3
+3
+3
+3
 1
 
 sauf abricots,
 pêches, poires,
 pommes, prunes,
 raisins
-sauf choux,
-pommes de terre,
-salade
 
-0.5
-
-15
+19
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -2199,8 +2858,14 @@ Domai- Denrées alimentaires
 ne d’application
 
 Carbaryl
+
+I
+
+légumes
+
 Carbaryl
-Carbendazime
+Carbaryl
+Carbaryl
 Carbendazime
 Carbendazime
 Carbendazime
@@ -2219,7 +2884,7 @@ Carbendazime
 
 I
 I/V
-F
+I
 F
 F
 F
@@ -2236,9 +2901,15 @@ F
 F
 F
 
+Carbendazime
+
+F
+
+céréales
+0.5
+denrées non spécifiées 0.02
 lait
 0.02
-denrées non spécifiées 0.02
 agrumes
 5
 laitues pommées
@@ -2266,8 +2937,9 @@ bananes
 champignons de culture 1
 concombres
 1
-pêches
-1
+pêches (y compris les 1
+nectarines et hybrides
+similaires)
 salade
 1
 
@@ -2283,12 +2955,6 @@ F
 F
 F
 
-0.5
-0.5
-0.5
-0.5
-0.5
-
 Carbendazime
 Carbendazime
 Carbendazime
@@ -2302,12 +2968,16 @@ F
 Carbendazime
 Carbetamide
 Carbetamide
-Carbofuran
+Carbetamide
 
 F
 H
 H
-I
+H
+
+20
+
+3
 
 aubergines
 choux de Bruxelles
@@ -2323,19 +2993,7 @@ végétales
 graines oléagineuses
 graines de colza
 pois
-champignons de Paris
-
-Carbofuran
-
-I
-
-petits radis
-
-0.5
-
-16
-
-3
+chicorée Witloof
 
 4
 
@@ -2346,6 +3004,25 @@ tolérance limite
 mg/kg
 mg/kg
 
+1
+
+6
+Remarques
+
+sauf choux,
+pommes de terre,
+salade
+
+séchés
+
+sauf laitues
+pommées
+
+0.5
+0.5
+0.5
+0.5
+0.5
 0.5
 0.3
 0.2
@@ -2353,26 +3030,13 @@ mg/kg
 0.1
 0.05
 0.05
-0.8
-
-6
-Remarques
-
-séchés
-
-sauf laitues
-pommées
+0.02
 
 autres
 
-3-hydroxycarbofuran inclus;
-calculé en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -2396,6 +3060,22 @@ mg/kg
 
 6
 Remarques
+
+Carbofuran
+
+I
+
+champignons de Paris
+
+0.8
+
+Carbofuran
+
+I
+
+petits radis
+
+0.5
 
 Carbofuran
 
@@ -2433,14 +3113,6 @@ Carbofuran
 
 I
 
-échalotes
-
-0.3
-
-Carbofuran
-
-I
-
 oignons
 
 0.3
@@ -2458,14 +3130,6 @@ Carbofuran
 I
 
 brocolis
-
-0.2
-
-Carbofuran
-
-I
-
-choux-navets
 
 0.2
 
@@ -2517,52 +3181,27 @@ pastèques
 
 0.2
 
-Carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
 
-I
-
-thé
-
-0.2
-
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-
-17
+21
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -2579,6 +3218,22 @@ mg/kg
 mg/kg
 
 Remarques
+
+Carbofuran
+
+I
+
+rutabagas
+
+0.2
+
+Carbofuran
+
+I
+
+thé
+
+0.2
 
 Carbofuran
 
@@ -2628,19 +3283,17 @@ légumineuses séchées
 
 0.1
 
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
 sauf agrumes; 3hydroxycarbofuran
-inclus; calculé en
+inclus, calculé en
 carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
-autres; 3-hydroxycarbofuran inclus;
+3-hydroxycarbofuran inclus, calculé en carbofuran
+autres; 3-hydroxycarbofuran inclus,
 calculé en carbofuran
-3-hydroxycarbofuran inclus; calculé
-en carbofuran
+3-hydroxycarbofuran inclus, calculé en carbofuran
 
 Carbosulfan
 Carbosulfan
@@ -2699,24 +3352,19 @@ Chlorbufame
 H
 H
 
+thé
+denrées alimentaires
+végétales
+thé
+denrées alimentaires
+végétales
+
 0.1
 0.05
 
 sauf thé
 
-Chlordane
-
-I
-
-thé
-denrées alimentaires
-végétales
-thé
-denrées alimentaires
-végétales
-lait et produits laitiers
-
-18
+22
 
 3
 
@@ -2729,8 +3377,6 @@ lait et produits laitiers
 0.3
 0.3
 
-0.05
-
 5
 
 6
@@ -2740,15 +3386,9 @@ autres
 sauf pommes de
 terre
 
-exprimé sur la
-matière grasse;
-somme des isomères cis et trans et
-oxychlordane;
-calculé en chlordane
-
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -2777,6 +3417,14 @@ Chlordane
 
 I
 
+lait et produits laitiers
+
+0.05
+
+Chlordane
+
+I
+
 viandes
 
 0.05
@@ -2789,25 +3437,47 @@ céréales
 
 0.02
 
+exprimé sur la
+matière grasse;
+somme des isomères cis et trans
+et oxychlordane,
+calculé en chlordane
+exprimé sur la
+matière grasse;
+somme des isomères cis et trans
+et oxychlordane,
+calculé en chlordane
+somme des isomères cis et trans
+et oxychlordane,
+calculé en chlordane
+
+Chlordane
+Chlordane
+Chlordane
+Chlordane
+Chlordane
 Chlordane
 
 I
+I
+I
+I
+I
+I
 
+graines oléagineuses
+thé
+fruits
+légumes
+légumineuses séchées
 oeufs
 
+0.02
+0.02
+0.01
+0.01
+0.01
 0.005
-
-exprimé sur la
-matière grasse;
-somme des isomères cis et trans et
-oxychlordane;
-calculé en chlordane
-somme des isomères cis et trans et
-oxychlordane;
-calculé en chlordane
-somme des isomères cis et trans et
-oxychlordane;
-calculé en chlordane
 
 Chlorfenson
 Chlorfenson
@@ -2859,54 +3529,9 @@ persil
 
 0.5
 
-Chlorfenvinphos
-
-I
-
-légumes
-
-0.1
-
-Chlorfenvinphos
-
-I
-
-fruits
-
-0.05
-
-Chloridazone
-Chloridazone
-Chlormequat
-Chlormequat
-Chlormequat
-Chlormequat
-
-H
-H
-R
-R
-R
-R
-
-Chlormequat
-
-R
-
-betteraves rouges
-0.1
-betteraves sucrières
-0.1
-champignons de culture
-avoine
-blé
-2
-épeautre (Triticum
-2
-spelta)
-orge
-2
-
+somme des isomères cis et trans
+et oxychlordane,
+calculé en chlordane
 sauf thé
 1
 
@@ -2915,20 +3540,12 @@ somme des isomères E et Z
 somme des isomères E et Z
 somme des isomères E et Z
 somme des isomères E et Z
-sauf céleri en
-branches, légumesracines, persil;
-somme des isomères E et Z
-sauf agrumes;
-somme des isomères E et Z
 
-10
-5
-
-19
+23
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -2944,78 +3561,126 @@ tolérance limite
 mg/kg
 mg/kg
 
-Chlormequat
-Chlormequat
-Chlormequat
-Chlormequat
-Chlormequat
-Chlormequat
-Chlormequat
-Chlormequat
-Chlormequat
-Chlormequat
-Chlormequat
+Remarques
 
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
+Chlorfenvinphos
 
-seigle
-triticale
-poires
-rognons de bovins
-foie de bovins
-fruits à coque
-graines oléagineuses
-olives
-thé
-céréales
+I
+
+légumes
+
+0.1
+
+Chlorfenvinphos
+
+I
+
 fruits
 
+0.05
+
+sauf céleri en
+branches, légumesbulbes, légumesracines, persil;
+somme des isomères E et Z
+sauf agrumes;
+somme des isomères E et Z
+
+Chloridazone
+Chloridazone
+Chlormequat
+Chlormequat
+Chlormequat
+Chlormequat
+
+H
+H
+R
+R
+R
+R
+
+Chlormequat
+Chlormequat
+Chlormequat
+Chlormequat
+Chlormequat
+Chlormequat
+Chlormequat
+Chlormequat
+Chlormequat
+Chlormequat
+Chlormequat
+Chlormequat
+
+R
+R
+R
+R
+R
+R
+R
+R
+R
+R
+R
+R
+
+betteraves rouges
+0.1
+betteraves sucrières
+0.1
+champignons de culture
+avoine
+blé
 2
+épeautre (Triticum
 2
-0.5
+spelta)
+orge
+2
+seigle
+2
+triticale
+2
+poires
+0.3
+rognons de bovins
 0.2
+foie de bovins
 0.1
+fruits à coque
 0.1
+graines oléagineuses
 0.1
+olives
 0.1
+thé
 0.1
+céréales
 0.05
+fruits
 0.05
 
 Chlormequat
 Chlormequat
+Chlormequat
+Chlormequat
+Chlormequat
 
+R
+R
+R
 R
 R
 
 lait
 légumes
-
-0.05
-0.05
-
-Chlormequat
-Chlormequat
-Chlormequat
-
-R
-R
-R
-
 légumineuses séchées
 oeufs
 viandes
 
+0.05
+0.05
 0.05
 0.05
 0.05
@@ -3032,40 +3697,10 @@ A
 Chlorobromuron
 Chlorobromuron
 Chlorobromuron
-Chlorobromuron
-Chlorobromuron
-Chlorothalonil
-Chlorothalonil
-Chlorothalonil
 
 H
 H
 H
-H
-H
-F
-F
-F
-
-Chlorothalonil
-Chlorothalonil
-Chlorothalonil
-Chlorothalonil
-Chlorothalonil
-Chlorothalonil
-Chlorothalonil
-Chlorothalonil
-Chlorothalonil
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
 
 thé
 denrées alimentaires
@@ -3073,65 +3708,36 @@ végétales
 carottes
 céleri en branches
 céleris-raves
-persil
-raisins
-céleri en branches
-framboises
-groseilles (rouges,
-blanches ou noirescassis)
-groseilles à maquereau
-mûres
-poireaux
-cornichons
-fines herbes
-oignons de printemps
-brocolis
-choux pommés
-choux-fleurs
 
-20
+24
 
 3
 
 4
 
+0.05
+0.05
+0.05
+
 5
 
-Remarques
+6
+
+10
+5
 
 autres
 sauf fruits à coque,
 olives, poires
-sauf champignons
-de culture
 
-sauf foie de bovins,
-rognons de bovins
+sauf foie de
+bovins, rognons de
+bovins
 sauf thé
-
-0.05
-0.05
-0.05
-0.05
-0.05
-10
-10
-10
-10
-10
-10
-5
-5
-5
-3
-3
-3
-
-6
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -3144,6 +3750,18 @@ ne d’application
 
 3
 
+Chlorobromuron
+Chlorobromuron
+Chlorothalonil
+Chlorothalonil
+Chlorothalonil
+
+H
+H
+F
+F
+F
+
 Chlorothalonil
 Chlorothalonil
 Chlorothalonil
@@ -3167,6 +3785,161 @@ Chlorothalonil
 Chlorothalonil
 Chlorothalonil
 Chlorothalonil
+Chlorothalonil
+Chlorothalonil
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+Chlorothalonil
+Chlorothalonil
+Chlorothalonil
+Chlorothalonil
+Chlorothalonil
+Chlorothalonil
+
+F
+F
+F
+F
+F
+F
+
+4
+
+5
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+persil
+0.05
+raisins
+0.05
+céleri en branches
+framboises
+groseilles (rouges,
+blanches ou noirescassis)
+groseilles à maquereau
+mûres
+poireaux
+cornichons
+5
+fines herbes
+5
+oignons de printemps 5
+brocolis
+3
+choux pommés
+3
+choux-fleurs
+3
+fraises
+3
+airelles rouges
+2
+aubergines
+2
+champignons de culture 2
+pois
+2
+poivrons
+2
+tomates
+2
+abricots
+1
+carottes
+1
+céleris-raves
+1
+concombres
+1
+courges
+1
+fruits à pépins
+1
+melons
+1
+pastèques
+1
+pêches (y compris les 1
+nectarines et hybrides
+similaires)
+raisins
+1
+ail
+0.5
+choux de Bruxelles
+0.5
+oignons
+0.5
+pois
+0.3
+bananes
+0.2
+
+6
+Remarques
+
+10
+10
+10
+10
+10
+10
+
+frais, non écossés
+
+frais, écossés
+
+25
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Remarques
+
 Chlorothalonil
 Chlorothalonil
 Chlorothalonil
@@ -3193,190 +3966,92 @@ F
 F
 F
 F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
 H
 H
 H
+
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+0.05
+0.01
+0.01
+0.01
+0.01
+0.1
+0.1
+0.05
+
+sauf maïs
 
 Chlorprophame
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
 
 H/V
+I
+I
+I
+I
+I
+I
+
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+
+26
+
+3
 
 4
 
-5
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
 
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-fraises
-3
-airelles rouges
-2
-aubergines
-2
-champignons de culture 2
-pois
-2
-poivrons
-2
-tomates
-2
-abricots
-1
-carottes
-1
-concombres
-1
-courges
-1
-fruits à pépins
-1
-melons
-1
-pastèques
-1
-pêches
-1
-raisins
-1
-ail
-0.5
-céleris-raves
-0.5
-choux de Bruxelles
-0.5
-échalotes
-0.5
-oignons
-0.5
-pois
-0.3
-bananes
-0.2
 céréales
-0.1
 thé
-0.1
 arachides
-0.05
 betteraves sucrières
-0.05
 haricots
-0.05
 maïs
-0.05
 pommes de terre
-0.05
 fruits
-0.01
 graines oléagineuses
-0.01
 légumes
-0.01
-légumineuses séchées 0.01
+légumineuses séchées
 céréales
-0.1
 thé
-0.1
 denrées alimentaires
-0.05
 végétales
 pommes de terre
-5
-
-6
-Remarques
-
-frais, non écossés
-
-frais, écossés
-sauf maïs
-
-frais, écossés
-
-autres
-sauf arachides
-autres
-
-sauf thé
-crues, lavées
-
-21
-
-817.021.23
-
-Police des denrées alimentaires et de divers objets usuels
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-
-I
-I
-I
-I
-I
-I
-
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-
 bananes
 kiwis
 mandarines
@@ -3395,44 +4070,17 @@ raisins
 tomates
 agrumes
 
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos
-Chlorpyriphos-methyl
-Chlorpyriphos-methyl
-Chlorpyriphos-methyl
-Chlorpyriphos-methyl
-Chlorpyriphos-methyl
-Chlorpyriphos-methyl
-Chlorpyriphos-methyl
-Chlorpyriphos-methyl
-Chlorpyriphos-methyl
+1
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.3
 
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I/V
-I/V
-I/V
-I
-I
 I
 I
 I
@@ -3440,92 +4088,49 @@ I
 I
 
 cerises
+citrons
 fraises
 fruits à noyau
 oignons
-orge
-radis
-carottes
-thé
-fruits
-légumes
-lait
-denrées non spécifiées
-céréales
-huile de germe de blé
-mandarines
-aubergines
-fraises
-fruits à pépins
-oranges
-pêches
-poivrons
 
-22
+0.3
+0.2
+0.2
+0.2
+0.2
 
-3
-
-4
+10
 
 5
 
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
 6
-Remarques
 
+frais, écossés
+
+autres
+sauf arachides
+autres
+
+sauf thé
+30
 3
 2
 2
+
+crues, lavées
+
 1
 1
 1
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.3
-0.3
-0.2
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
-0.05
-0.05
-0.01
-0.05
-3
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
 
 sauf citrons,
 mandarines
 
 sauf cerises
 
-autres
-autres
-
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -3545,6 +4150,58 @@ tolérance limite
 mg/kg
 mg/kg
 
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos
+Chlorpyriphos-methyl
+Chlorpyriphos-methyl
+Chlorpyriphos-methyl
+Chlorpyriphos-methyl
+Chlorpyriphos-methyl
+Chlorpyriphos-methyl
+Chlorpyriphos-methyl
+Chlorpyriphos-methyl
+
+I
+I
+I
+I
+I/V
+I
+I
+I
+I/V
+I/V
+I
+I
+I
+I
+I
+I
+
+0.2
+0.2
+0.1
+0.1
+0.05
+0.05
+0.05
+0.01
+3
+1
+1
+0.5
+0.5
+0.5
+0.5
+0.5
+
+Chlorpyriphos-methyl
 Chlorpyriphos-methyl
 Chlorpyriphos-methyl
 Chlorpyriphos-methyl
@@ -3563,6 +4220,7 @@ Chlozolinate
 
 I
 I
+I
 I/V
 I
 I
@@ -3577,6 +4235,25 @@ F
 F
 F
 
+orge
+radis
+carottes
+thé
+denrées non spécifiées
+fruits
+légumes
+lait
+céréales
+huile de germe de blé
+mandarines
+aubergines
+fraises
+fruits à pépins
+oranges
+pêches (y compris les
+nectarines et hybrides
+similaires)
+poivrons
 tomates
 citrons
 produits céréaliers
@@ -3593,22 +4270,6 @@ fruits à noyau
 fruits à pépins
 légumes
 
-0.5
-0.3
-0.3
-0.2
-0.1
-0.05
-0.05
-0.05
-0.05
-1
-1
-0.1
-0.1
-0.1
-0.1
-
 Chlozolinate
 Chlozolinate
 
@@ -3619,22 +4280,8 @@ F
 0.05
 
 Cinidon-ethyl
-Clétodime
-Clétodime
-Clétodime
-Clétodime
-Clétodime
-Clétodime
-Clétodime
-Clodinafop-propargyl
+Cinidon-ethyl
 
-H
-H
-H
-H
-H
-H
-H
 H
 H
 
@@ -3642,77 +4289,32 @@ thé
 denrées alimentaires
 végétales
 céréales
-fèves de soja
-fraises
-pois
-graines de tournesol
-graines de colza
-légumes
-betteraves sucrières
-céréales
+graines oléagineuses
 
-Clofentezine
-Clofentezine
-Clofentezine
-Clofentezine
-Clofentezine
-Clomazone
-Clomazone
-Clopyralid
-Clopyralid
-Cuivre (dérivés de)
-Cuivre (dérivés de)
-
-A
-A
-A
-A
-A
-H
-H
-H
-H
-F
-F
-
-baies
-concombres
-fruits à noyau
-fruits à pépins
-raisins
-fraises
-graines de colza
-betteraves sucrières
-graines de colza
-baies
-betteraves sucrières
-
-0.3
-0.3
-0.3
-0.3
-0.1
-0.01
-0.01
-0.5
-0.1
-15
-15
-
-0.05
 0.5
 0.5
-0.5
+0.3
+0.3
 0.2
 0.1
+0.05
+0.05
+0.05
+0.05
+1
+1
 0.1
-0.05
-0.05
+0.1
+0.1
+0.1
 
 5
 
 6
 Remarques
+
+autres
+autres
 
 autres
 autres
@@ -3723,19 +4325,14 @@ sauf pommes de
 terre
 autres
 
-sauf pois
-dosé comme acide
-libre
-sauf raisins
+0.1
+0.1
 
-dosé comme cuivre
-dosé comme cuivre
-
-23
+27
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -3751,106 +4348,269 @@ tolérance limite
 mg/kg
 mg/kg
 
-Remarques
+Cinidon-ethyl
+Cinidon-ethyl
+Clétodime
+Clétodime
+Clétodime
+Clétodime
+Clétodime
+Clétodime
+Clétodime
 
-Cuivre (dérivés de)
-Cuivre (dérivés de)
-Cuivre (dérivés de)
-Cyanamide (H2NCN)
-Cyanamide (H2NCN)
-Cyanazine
-Cyanazine
-Cyanure d’hydrogène
-Cyanure d’hydrogène
-Cycloxydime
-
-F
-F
-F
-H/R
-H/R
 H
 H
-V
-V
+H
+H
+H
+H
+H
+H
 H
 
-15
-15
-15
+fruits
+légumes
+choux pommés
+fèves de soja
+fraises
+pois
+graines de tournesol
+graines de colza
+légumes
+
 0.05
 0.05
-0.02
-0.02
+0.5
+0.5
+0.5
+0.5
+0.2
+0.1
+0.1
 
-dosé comme cuivre
-dosé comme cuivre
-dosé comme cuivre
-
-Cycloxydime
-Cycloxydime
-Cycloxydime
-Cycloxydime
-Cycloxydime
-Cycloxydime
-Cycloxydime
-Cycluron
-Cycluron
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
+Clétodime
+Clétodime
+Clétodime
+Clodinafop-propargyl
 
 H
 H
 H
 H
-H
-H
-H
-H
-H
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
 
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
+betteraves sucrières
+fruits à pépins
+raisins
+céréales
 
-I
-I
-I
-I
-I
-I
-I
-I
+0.05
+0.05
+0.05
+0.05
 
-24
+Clofentezine
+Clofentezine
+Clofentezine
+Clofentezine
+Clofentezine
+Clofentezine
+
+A
+A
+A
+A
+A
+A
+
+3
+3
+2
+0.5
+0.5
+0.5
+
+Clofentezine
+Clofentezine
+Clofentezine
+Clofentezine
+Clofentezine
+Clofentezine
+Clofentezine
+Clofentezine
+Clofentezine
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+framboises
+mûres
+fraises
+agrumes
+fruits à pépins
+groseilles (rouges,
+blanches ou noirescassis)
+baies
+concombres
+tomates
+fruits à noyau
+melons
+raisins
+céréales
+fruits
+légumes
+
+Clomazone
+Clomazone
+Clomazone
+Clomazone
+Clomazone
+Clomazone
+Clopyralid
+
+H
+H
+H
+H
+H
+H
+H
+
+fèves de soja
+fraises
+graines de colza
+graines de tournesol
+pois
+pommes de terre
+betteraves sucrières
+
+0.01
+0.01
+0.01
+0.01
+0.01
+0.01
+0.5
+
+28
 
 3
 
+4
+
+0.3
+0.3
+0.3
+0.2
+0.1
+0.1
+0.02
+0.02
+0.02
+
+5
+
+6
+Remarques
+
+sauf choux
+pommés, pois
+
+dosé comme acide
+libre
+
+autres
+
+autres
+sauf concombres,
+melons, tomates
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+5
+
+Clopyralid
+Clothianidin
+Clothianidin
+Clothianidin
+Cuivre (dérivés de)
+Cuivre (dérivés de)
+Cuivre (dérivés de)
+Cuivre (dérivés de)
+Cuivre (dérivés de)
+Cyanamide (H2NCN)
+Cyanamide (H2NCN)
+Cyanazine
+Cyanazine
+Cyanure d’hydrogène
+Cyanure d’hydrogène
+Cyazofamid
+Cyazofamid
+Cyazofamid
+Cyazofamid
+Cyazofamid
+Cyazofamid
+Cyazofamid
+Cyclanilide
+Cyclopropene, 1MethylCycloxydime
+
+H
+I/B
+I
+I
+F
+F
+F
+F
+F
+H/R
+H/R
+H
+H
+V
+V
+F
+F
+F
+F
+F
+F
+F
+R
+R
+
+graines de colza
+betteraves sucrières
+céréales
+graines de colza
+baies
+betteraves sucrières
 fruits à noyau
 fruits à pépins
 légumes
@@ -3858,13 +4618,67 @@ légumes-bulbes
 raisins
 fèves de soja
 pois
-farine de céréales
 céréales
+farine de céréales
+raisins
+tomates
+concombres
+melons
+céréales
+fruits
+légumes
+céréales
+pommes
+
+0.1
+0.01
+0.01
+0.01
+15
+15
+15
+15
+15
+0.05
+0.05
+0.02
+0.02
+15
+
+H
+
+5
+
+Cycloxydime
+Cycloxydime
+Cycloxydime
+Cycloxydime
+Cycloxydime
+Cycloxydime
+Cycloxydime
+Cycloxydime
+Cycluron
+Cycluron
+Cyfluthrine
+
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+I
+
 haricots fourragers
 (féveroles)
 graines de colza
 fèves de soja
 légumes
+maïs
 baies
 betteraves sucrières
 fruits à noyau
@@ -3872,7 +4686,137 @@ fruits à pépins
 céréales
 légumes
 abricots
-pêches
+
+6
+Remarques
+
+dosé comme cuivre
+dosé comme cuivre
+dosé comme cuivre
+dosé comme cuivre
+dosé comme cuivre
+
+6
+0.5
+0.2
+0.1
+0.1
+0.02
+0.01
+0.01
+0.05
+0.01
+
+autres
+autres
+
+0.5
+0.3
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.5
+
+29
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Cyfluthrine
+
+I
+
+0.5
+
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+
+I
+I
+I
+I
+I
+I
+I
+I
+I
+
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyfluthrine
+Cyhalofop-butyl
+Cyhalofop-butyl
+Cyhalofop-butyl
+Cyhalofop-butyl
+Cyhexatin
+
+I
+I
+I
+I
+I/V
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+H
+H
+H
+H
+A
+
+pêches (y compris les
+nectarines et hybrides
+similaires)
 salade
 choux à feuilles
 poivrons
@@ -3887,52 +4831,88 @@ concombres
 thé
 brocolis
 choux-fleurs
+denrées non spécifiées
 graines de colza
 haricots
 maïs
 pois
+tomates
+viandes
+betteraves sucrières
+céréales
+fruits
+lait
+légumes
+oeufs
+graines oléagineuses
+céréales
+fruits
+légumes
+agrumes
+
+Cyhexatin
+
+A
+
+fruits à noyau
+
+0.2
+
+30
+
+3
 
 4
 
 5
 
 6
-15
-5
-0.5
-0.3
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.2
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
+Remarques
 
-6
+0.5
+0.3
+0.3
+0.3
+0.2
+0.2
+0.2
+0.2
+0.2
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.02
+0.02
+0.02
+0.02
+0.02
+0.02
+0.05
+0.02
+0.02
+0.02
+0.2
+
+sauf maïs
+autres, frais
+autres, frais
+
+seul ou avec
+azocyclotin, calculé en cyhexatin
+seul ou avec
+azocyclotin, calculé en cyhexatin
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -3954,52 +4934,8 @@ mg/kg
 
 5
 
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyfluthrine
-Cyhexatin
-
-I
-I
-I
-I
-I
-I
-I
-I/V
-A
-
-tomates
-viandes
-céréales
-fruits
-lait
-légumes
-oeufs
-denrées non spécifiées
-kiwis
-
-0.05
-0.05
-0.02
-0.02
-0.02
-0.02
-0.02
-0.05
-
-Cyhexatin
-
-A
-
-fruits à noyau
-
-0.2
+6
+Remarques
 
 Cyhexatin
 
@@ -4017,19 +4953,79 @@ raisins
 
 0.2
 
+Cyhexatin
+
+A
+
+fruits à coque
+
+0.1
+
+Cyhexatin
+
+A
+
+thé
+
+0.1
+
+Cyhexatin
+
+A
+
+céréales
+
+0.05
+
+Cyhexatin
+
+A
+
+fruits
+
+0.05
+
+Cyhexatin
+
+A
+
+graines oléagineuses
+
+0.05
+
+Cyhexatin
+
+A
+
+légumes
+
+0.05
+
+seul ou avec
+azocyclotin, calculé en cyhexatin
+seul ou avec
+azocyclotin, calculé en cyhexatin
+seul ou avec
+azocyclotin, calculé en cyhexatin
+seul ou avec
+azocyclotin, calculé en cyhexatin
+seul ou avec
+azocyclotin, calculé en cyhexatin
+autres; seul ou
+avec azocyclotin,
+calculé en cyhexatin
+seul ou avec
+azocyclotin, calculé en cyhexatin
+seul ou avec
+azocyclotin, calculé en cyhexatin
+
 Cymoxanil
 Cymoxanil
 Cymoxanil
 Cymoxanil
 Cymoxanil
 Cymoxanil
-Cyperméthrine
-Cyperméthrine
-Cyperméthrine
-Cyperméthrine
-Cyperméthrine
-Cyperméthrine
-Cyperméthrine
+Cymoxanil
 Cyperméthrine
 Cyperméthrine
 Cyperméthrine
@@ -4043,15 +5039,19 @@ F
 F
 F
 F
+F
 I
 I
 I
 I
 I
 I
-I
-I
-I
+
+Cyperméthrine
+Cyperméthrine
+Cyperméthrine
+Cyperméthrine
+
 I
 I
 I
@@ -4060,6 +5060,8 @@ I
 épinards
 0.05
 oignons
+0.05
+pois
 0.05
 pommes de terre
 0.05
@@ -4078,10 +5080,9 @@ artichauts
 baies et fruits sauvages 2
 fines herbes
 2
-nectarines
-2
-pêches
-2
+pêches (y compris les 2
+nectarines et hybrides
+similaires)
 salade
 2
 cerises
@@ -4089,35 +5090,12 @@ cerises
 champignons sauvages 1
 choux à feuilles
 1
-fruits à pépins
-1
-prunes (quetsches
-1
-incluses)
 
-6
-Remarques
-
-sauf maïs
-autres; frais
-autres; frais
-
-3
-
-seul ou avec azocyclotin; calculé en
-cyhexatin
-seul ou avec azocyclotin; calculé en
-cyhexatin
-seul ou avec azocyclotin; calculé en
-cyhexatin
-seul ou avec azocyclotin; calculé en
-cyhexatin
-
-25
+31
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -4133,34 +5111,39 @@ tolérance limite
 mg/kg
 mg/kg
 
-Remarques
+Cyperméthrine
+Cyperméthrine
+
+I
+I
+
+1
+1
 
 Cyperméthrine
 
 I
 
+fruits à pépins
+prunes (quetsches
+incluses)
 baies
 
+Cyperméthrine
+
+I
+
 0.5
 
 Cyperméthrine
 
 I
 
+bettes à cardes (côtes
+de bettes)
 choux
 
-0.5
-
-sauf airelles rouges,
-baies et fruits
-sauvages, fraises,
-groseilles (rouges,
-blanches ou noirescassis), groseilles à
-maquereau,
-myrtilles
-sauf choux à
-feuilles, chouxraves
-
+Cyperméthrine
 Cyperméthrine
 Cyperméthrine
 Cyperméthrine
@@ -4172,6 +5155,7 @@ Cyperméthrine
 Cyperméthrine
 Cyperméthrine
 
+I
 I
 I
 I
@@ -4184,6 +5168,7 @@ I
 I
 
 épinards
+feuilles de bettes
 haricots
 légumes-fruits
 poireaux
@@ -4200,6 +5185,7 @@ graines oléagineuses
 0.5
 0.5
 0.5
+0.5
 0.2
 0.2
 0.2
@@ -4209,60 +5195,54 @@ Cyperméthrine
 Cyperméthrine
 Cyperméthrine
 Cyperméthrine
-Cyperméthrine
-Cyperméthrine
-Cyperméthrine
-Cyproconazole
-Cyproconazole
-Cyproconazole
-Cyproconazole
-Cyproconazole
-Cyproconazole
-Cyproconazole
-Cyproconazole
-Cyproconazole
-Cyprodinil
-Cyprodinil
 
 I
 I
 I
 I
-I
-I
-I
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
 
 orge
+ail
+asperges
+oignons
+
+0.2
+0.1
+0.1
+0.1
+
+Cyperméthrine
+Cyperméthrine
+Cyperméthrine
+Cyperméthrine
+Cyperméthrine
+Cyperméthrine
+Cyperméthrine
+Cyperméthrine
+Cyproconazole
+
+I
+I
+I
+I
+I
+I
+I
+I
+F
+
 arachides
 céréales
 fèves de soja
 fruits
 graines de moutarde
 légumes
+légumineuses séchées
+oignons de printemps
 poireaux
-extrait de café
-fruits à noyau
-fruits à pépins
-grains de café
-céréales
-betteraves rouges
-betteraves sucrières
-raisins
-raisins
-framboises
 
-0.2
+0.05
+0.05
 0.05
 0.05
 0.05
@@ -4270,26 +5250,30 @@ framboises
 0.05
 0.05
 0.5
-0.1
-0.1
-0.1
-0.1
-0.05
-0.02
-0.02
-0.02
-3
-2
 
-26
+32
 
 3
 
 4
 
+0.5
+
+0.5
+
 5
 
 6
+Remarques
+
+sauf airelles
+rouges, baies et
+fruits sauvages,
+fraises, groseilles,
+groseilles à maquereau, myrtilles
+
+sauf choux à
+feuilles, chouxraves
 
 frais, non écossés
 sauf cucurbitacées
@@ -4300,13 +5284,15 @@ fèves de soja,
 graines de
 moutarde
 
+sauf oignons de
+printemps
 sauf avoine, orge
 autres
 autres
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -4319,164 +5305,180 @@ ne d’application
 
 3
 
+Cyproconazole
+Cyproconazole
+Cyproconazole
+Cyproconazole
+Cyproconazole
+Cyproconazole
+Cyproconazole
+Cyproconazole
+Cyproconazole
+Cyprodinil
+Cyprodinil
+Cyprodinil
+Cyprodinil
+Cyprodinil
+Cyprodinil
+Cyprodinil
+Cyprodinil
+Cyprodinil
+Cyprodinil
+Cyprodinil
+Cyprodinil
+Cyprodinil
+Cyprodinil
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+
 4
+
+5
 
 Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
 
-5
-
-Cyprodinil
-Cyprodinil
-Cyprodinil
-Cyprodinil
-Cyprodinil
-Cyprodinil
-Cyprodinil
-Cyprodinil
-Cyprodinil
-Cyprodinil
-Cyprodinil
-Cyprodinil
-Cyprodinil
-Cyromazine
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-I
-
-mûres
-salade
-aubergines
-concombres
-fraises
+extrait de café
+0.1
 fruits à noyau
-tomates
-vin
-blé
-orge
+0.1
 fruits à pépins
-haricots
-oignons
-champignons de Paris
-
-2
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.3
-0.3
 0.1
+grains de café
 0.1
+céréales
 0.05
-10
-
-Cyromazine
-
-I
-
-bettes
-
-5
-
-Cyromazine
-
-I
-
-épinards
-
-5
-
-Cyromazine
-
-I
-
-salade
-
-5
-
-Cyromazine
-
-I
-
-concombres
-
-1
-
-Cyromazine
-
-I
-
 tomates
-
+0.05
+betteraves rouges
+0.02
+betteraves sucrières
+0.02
+raisins
+0.02
+raisins
+3
+salade
+3
+framboises
+2
+mûres
+2
+fraises
 1
-
-Cyromazine
-
-I
-
-oeufs
-
+aubergines
+0.5
+concombres
+0.5
+fruits à noyau
+0.5
+tomates
+0.5
+vin
+0.5
+céréales
+0.3
+fruits à pépins
 0.1
-
-Cyromazine
-
-I
-
-viandes
-
-0.025
+haricots
+0.1
+oignons
+0.05
+salade
+champignons de culture 5
+épinards
+5
+feuilles de bettes
+5
+artichauts
+2
+céleri en branches
+2
+fenouil
+2
+aubergines
+1
+concombres
+1
+cornichons
+1
+courgettes
+1
+pommes de terre
+1
+tomates
+1
+melons
+0.3
+pastèques
+0.3
 
 6
 Remarques
 
-somme de cyromazine et mélamine;
-en équivalant de
-cyromazine
-somme de cyromazine et mélamine;
-en équivalant de
-cyromazine
-somme de cyromazine et mélamine;
-en équivalant de
-cyromazine
-somme de cyromazine et mélamine;
-en équivalant de
-cyromazine
-somme de cyromazine et mélamine;
-en équivalant de
-cyromazine
-somme de cyromazine et mélamine;
-en équivalant de
-cyromazine
-somme de cyromazine et mélamine;
-en équivalant de
-cyromazine
-somme de cyromazine et mélamine;
-en équivalant de
-cyromazine
+sauf maïs
 
-27
+15
+
+33
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -4492,52 +5494,46 @@ tolérance limite
 mg/kg
 mg/kg
 
-Remarques
-
 Cyromazine
-
-I
-
-lait
-
-0.01
-
-somme de cyromazine et mélamine;
-en équivalant de
-cyromazine
-
-D, 2,4D, 2,4D, 2,4Daminozide
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+Cyromazine
+D, 2,4D, 2,4D, 2,4D, 2,4D, 2,4D, 2,4Daminozide
 Daminozide
 
+I
+I
+I
+I
+I
+I
+H
+H
+H
 H
 H
 H
 R
 R
 
-céréales
-fruits à noyau
-fruits à pépins
-thé
-denrées alimentaires
-végétales
-foie de poisson
-
+0.2
+0.05
+0.05
+0.05
+0.05
+0.02
+1
+0.1
+0.1
 0.05
 0.05
 0.05
 0.1
 0.02
 
-DDT (somme de tous I
-les isomères et du DDE
-+ TDE)
-DDT (somme de tous I
-les isomères et du DDE
-+ TDE)
-DDT (somme de tous I
-les isomères et du DDE
-+ TDE)
+DB, 2,4H
 DDT (somme de tous I
 les isomères et du DDE
 + TDE)
@@ -4566,29 +5562,45 @@ DDT (somme de tous I
 les isomères et du DDE
 + TDE)
 
-28
+34
 
 3
 
+oeufs
+céréales
+fruits
+légumes
+viandes
+lait
+agrumes
+graines oléagineuses
+thé
+céréales
+fruits
+légumes
+thé
+denrées alimentaires
+végétales
+céréales
+foie de poisson
+
 4
-
-6
-
-sauf thé
-4
-
-oeufs de poisson
-lait et produits laitiers
 
 5
 
+6
+Remarques
+
+autres
+
+sauf thé
+
+0.05
 4
-0.125
 
-1
+oeufs de poisson
 
-exprimé sur la
-matière grasse
+4
 
 crustacés
 
@@ -4604,7 +5616,10 @@ partie comestible
 exprimé sur la
 partie comestible
 
-mollusques
+1
+
+exprimé sur la
+matière grasse
 
 1
 
@@ -4622,32 +5637,22 @@ viandes
 
 1
 
-préparations pour
-0.005
-nourrissons et préparations de suite
-plantes à infusion
-1
-
-0.01
-
 sauf poissons;
 exprimé sur la
 matière grasse
-exprimé sur la
-préparation telle
-que consommée
 
-champignons sauvages 0.5
-épices
+lait et produits laitiers
 
-0.5
+0.125
 
-exprimé sur la
-matière sèche
+mollusques
+plantes à infusion
+
+1
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -4682,6 +5687,21 @@ les isomères et du DDE
 DDT (somme de tous I
 les isomères et du DDE
 + TDE)
+DDT (somme de tous I
+les isomères et du DDE
++ TDE)
+DDT (somme de tous I
+les isomères et du DDE
++ TDE)
+DDT (somme de tous I
+les isomères et du DDE
++ TDE)
+DDT (somme de tous I
+les isomères et du DDE
++ TDE)
+DDT (somme de tous I
+les isomères et du DDE
++ TDE)
 Deltaméthrine
 I/V
 Deltaméthrine
@@ -4695,29 +5715,6 @@ I
 Deltaméthrine
 I
 Deltaméthrine
-I
-Deltaméthrine
-I
-Deltaméthrine
-I
-Deltaméthrine
-I
-Deltaméthrine
-I
-Deltaméthrine
-I
-Deltaméthrine
-Deltaméthrine
-Deltaméthrine
-Deltaméthrine
-Deltaméthrine
-Deltaméthrine
-
-I
-I
-I
-I
-I
 I
 
 3
@@ -4726,14 +5723,22 @@ I
 
 5
 
-6
-
 Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
 
+champignons sauvages 0.5
+
+6
 Remarques
+
+exprimé sur la
+matière sèche
+
+épices
+
+0.5
 
 beurre de cacao
 
@@ -4761,7 +5766,15 @@ fruits
 
 0.05
 
+graines oléagineuses
+
+0.05
+
 légumes
+
+0.05
+
+légumineuses séchées
 
 0.05
 
@@ -4769,10 +5782,11 @@ oeufs
 
 0.05
 
+préparations pour
+0.005
+nourrissons et préparations de suite
 produits céréaliers
-
 0.01
-
 thé
 céréales
 légumineuses séchées
@@ -4780,6 +5794,81 @@ choux à feuilles
 épinards
 fines herbes
 framboises
+
+0.01
+
+exprimé sur la
+préparation telle
+que consommée
+
+5
+1
+1
+0.5
+0.5
+0.5
+0.5
+
+35
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Deltaméthrine
+Deltaméthrine
+Deltaméthrine
+Deltaméthrine
+Deltaméthrine
+
+I
+I
+I
+I
+I
+
+0.5
+0.5
+0.5
+0.2
+0.2
+
+Deltaméthrine
+Deltaméthrine
+Deltaméthrine
+Deltaméthrine
+Deltaméthrine
+Deltaméthrine
+Deltaméthrine
+Deltaméthrine
+
+I
+I
+I
+I
+I
+I
+I
+I
+
 mûres
 pommes de terre
 salade
@@ -4792,55 +5881,15 @@ poireaux
 poivrons
 tomates
 ail
+artichauts
+choux
 
-5
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.2
-0.2
 0.2
 0.2
 0.2
 0.2
 0.2
 0.1
-
-29
-
-817.021.23
-
-Police des denrées alimentaires et de divers objets usuels
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Deltaméthrine
-Deltaméthrine
-
-I
-I
-
-artichauts
-choux
-
 0.1
 0.1
 
@@ -4914,40 +5963,37 @@ légumes-tubercules
 
 Deltaméthrine
 Deltaméthrine
-Demeton-S-methyl
+Desmédiphame
+Desmédiphame
+Diafenthiuron
+Diafenthiuron
+Diafenthiuron
 
-I
 I/V
 I
+H
+H
+A/I
+A/I
+A/I
 
+denrées non spécifiées
 lait
-0.03
-denrées non spécifiées 0.03
+betteraves rouges
 betteraves sucrières
+aubergines
+poivrons
+tomates
 
-0.4
+0.03
+0.03
+0.1
+0.1
+0.6
+0.6
+0.6
 
-Demeton-S-methyl
-
-I
-
-fruits
-
-0.4
-
-Demeton-S-methyl
-
-I
-
-légumes
-
-0.4
-
-30
-
-3
-
-4
+36
 
 5
 
@@ -4965,21 +6011,9 @@ poireaux
 sauf pommes de
 terre
 
-seul ou avec
-demeton-S-methylsulfone et oxydemeton-methyl;
-calculé en demetonS-methyl-sulfone
-seul ou avec
-demeton-S-methylsulfone et oxydemeton-methyl;
-calculé en demetonS-methyl-sulfone
-sauf carottes,
-pommes de terre;
-seul ou avec
-demeton-S-methylsulfone et oxydemeton-methyl;
-calculé en demetonS-methyl-sulfone
-
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -4992,43 +6026,35 @@ ne d’application
 
 3
 
-4
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
 
-5
-
-Demeton-S-methylsulfone
-
-I
-
-fruits
-
-0.4
-
-Demeton-S-methylsulfone
-
-I
-
-légumes
-
-0.4
-
-Desmédiphame
-Desmédiphame
-Di-allate
-Di-allate
-
-H
-H
-H
-H
-
-Diafenthiuron
-Diafenthiuron
-Diafenthiuron
 Diafenthiuron
 Diafenthiuron
 Dialiphos
 Dialiphos
+Di-allate
+Di-allate
+
+A/I
+A/I
+I
+I
+H
+H
+
+0.3
+0.2
+0.05
+0.05
+0.1
+0.05
+
+Diazinon
+Diazinon
+Diazinon
 Diazinon
 Diazinon
 Diazinon
@@ -5047,11 +6073,7 @@ Diazinon
 Diazinon
 Diazinon
 
-A/I
-A/I
-A/I
-A/I
-A/I
+I
 I
 I
 I
@@ -5072,24 +6094,42 @@ I
 I
 I
 
-betteraves rouges
-betteraves sucrières
-thé
-denrées alimentaires
-végétales
-aubergines
-poivrons
-tomates
+Diazinon
+Diazinon
+Diazinon
+Diazinon
+Diazinon
+Diazinon
+Diazinon
+Diazinon
+Diazinon
+Diazinon
+
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+
 concombres
 choux
 graines de colza
 pommes de terre
+thé
+denrées alimentaires
+végétales
 oranges
 pamplemousses
 pomélos
 aubergines
 choux
 épinards
+fines herbes
 poivrons
 salade
 tomates
@@ -5099,55 +6139,47 @@ poires
 pommes
 carottes
 choux-raves
+fenouil
 framboises
 fruits à noyau
+groseilles (rouges,
+blanches ou noirescassis)
+groseilles à maquereau
+haricots
+kiwis
+myrtilles
+poireaux
+pois
+asperges
+concombres
+fraises
+mûres
 
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
+4
 
-0.1
-0.1
-0.1
-0.05
+5
 
 6
 Remarques
 
-seul ou avec
-demeton-S-methyl
-et oxydemetonmethyl; calculé en
-demeton-S-methylsulfone
-sauf carottes,
-pommes de terre;
-seul ou avec
-demeton-S-methyl
-et oxydemetonmethyl; calculé en
-demeton-S-methylsulfone
-
 sauf thé
+1
+1
+1
 
-0.6
-0.6
-0.6
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.3
+0.3
+0.3
 0.3
 0.2
-0.05
-0.05
-1
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.3
+0.2
 0.2
 0.2
 0.2
@@ -5157,11 +6189,22 @@ sauf choux-raves
 
 sauf cerises
 
-31
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.1
+0.1
+0.1
+0.1
+
+37
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -5178,11 +6221,6 @@ mg/kg
 mg/kg
 
 Diazinon
-
-I
-
-0.2
-
 Diazinon
 Diazinon
 Diazinon
@@ -5190,18 +6228,7 @@ Diazinon
 Diazinon
 Diazinon
 Diazinon
-Diazinon
-Diazinon
-Diazinon
-Diazinon
-Diazinon
-Diazinon
-Diazinon
-Diazinon
-Diazinon
-Diazinon
-Diazinon
-Dicamba
+Dibromo-éthane, 1,2Dicamba
 Dichlobenil
 
 I
@@ -5209,44 +6236,35 @@ I
 I
 I
 I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
+I/V
 I
 I
 I
 H
 H
 
-groseilles (rouges,
-blanches ou noirescassis)
-groseilles à maquereau
-haricots
-kiwis
-myrtilles
-poireaux
-pois
-asperges
-concombres
-fraises
-mûres
 thé
 graines oléagineuses
 légumineuses séchées
 oignons
 céréales
+denrées non spécifiées
 pommes de terre
 lait
-denrées non spécifiées
+céréales
 céréales
 raisins
+
+0.1
+0.05
+0.05
+0.05
+0.02
+0.02
+0.02
+0.01
+0.05
+1.5
 
 Dichlobenil
 
@@ -5288,78 +6306,6 @@ légumes
 
 5
 
-32
-
-3
-
-4
-
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.02
-0.02
-0.01
-0.02
-0.05
-1.5
-
-5
-
-6
-Remarques
-
-dichlorobenzamide
-inclus
-sauf raisins; dichlorobenzamide inclus
-diméthylaminosulfanilide inclus;
-calculé en dichlofluanide
-diméthylaminosulfanilide inclus;
-calculé en dichlofluanide
-sauf baies; diméthylaminosulfanilide
-inclus; calculé en
-dichlofluanide
-sauf salade; diméthylaminosulfanilide inclus; calculé
-en dichlofluanide
-
-817.021.23
-
-Substances étrangères et composants
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-3
-
-4
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-5
-
-6
-Remarques
-
 Dichlofluanide
 
 F
@@ -5376,76 +6322,140 @@ vin
 
 1
 
-diméthylaminosulfanilide inclus;
-calculé en dichlofluanide
-diméthylaminosulfanilide inclus;
-calculé en dichlofluanide
-
 Dichlormid
-Dichlorprop
-Dichlorprop
+Dichloroéthane, 1,2Dichloroéthane, 1,2-
 
 S
 I
 I
 
-0.05
-0.1
-0.05
-
-Dichlorvos
-Dichlorvos
-Dichlorvos
-Dichlorvos
-Dichlorvos
-Dichlorvos
-Dichlorvos
-Diclofop-méthyl
-Diclofop-méthyl
-Dicofol
-Dicofol
-Dicofol
-Dicofol
-Dicofol
-Dicofol
-Dicofol
-Dicofol
-Dicofol
-Dicofol
-Dicofol
-
-I/V
-I/V
-I/V
-I
-I
-I
-I/V
-H
-H
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
 maïs
+oeufs
+viandes
+
+0.05
+
+38
+
+3
+
+4
+
+5
+
+6
+Remarques
+
+0.01
+dichlorobenzamide
+inclus
+sauf raisins; dichlorobenzamide
+inclus
+diméthylaminosulfanilide inclus,
+calculé en dichlofluanide
+diméthylaminosulfanilide inclus,
+calculé en dichlofluanide
+sauf baies; diméthylaminosulfanilide inclus,
+calculé en dichlofluanide
+sauf salade; diméthylaminosulfanilide inclus,
+calculé en dichlofluanide
+diméthylaminosulfanilide inclus,
+calculé en dichlofluanide
+diméthylaminosulfanilide inclus,
+calculé en dichlofluanide
+0.1
+0.1
+
+exprimé sur la
+matière grasse
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Dichloroéthane, 1,2Dichloroéthane, 1,2Dichloroéthane, 1,2Dichloroéthane, 1,2Dichloroéthane, 1,2Dichloroéthane, 1,2Dichlorprop
+Dichlorprop
+
+I
+I
+I
+I
+I
+I
+I
+I
+
+Dichlorvos
+Dichlorvos
+Dichlorvos
+Dichlorvos
+Dichlorvos
+Dichlorvos
+Dichlorvos
+Diclofop-méthyl
+Diclofop-méthyl
+Dicofol
+Dicofol
+Dicofol
+Dicofol
+Dicofol
+Dicofol
+Dicofol
+Dicofol
+Dicofol
+Dicofol
+Dicofol
+
+I/V
+I/V
+I/V
+I/V
+I
+I
+I
+H
+H
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+graines oléagineuses
+thé
+céréales
+fruits
+légumes
+légumineuses séchées
 thé
 denrées alimentaires
 végétales
 céréales
 fèves de cacao
 produits céréaliers
+denrées non spécifiées
 fruits
 légumes
 lait
-denrées non spécifiées
 légumes
 céréales
 thé
@@ -5458,7 +6468,7 @@ tomates
 courges
 melons
 pastèques
-viande de bœuf
+viande de boeuf
 
 Dicofol
 
@@ -5480,7 +6490,9 @@ Dicofol
 Dicofol
 Dicofol
 Dicofol
+Dicofol
 
+A
 A
 A
 A
@@ -5490,11 +6502,32 @@ concombres
 cornichons
 courgettes
 graines de coton
+viande de volaille
 
 0.2
 0.2
 0.2
 0.1
+0.1
+
+5
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+6
+Remarques
+
+0.02
+0.02
+0.01
+0.01
+0.01
+0.01
+0.1
+0.05
 
 sauf thé
 
@@ -5503,8 +6536,8 @@ sauf thé
 0.3
 0.1
 0.1
-0.01
 0.1
+0.01
 0.05
 0.02
 20
@@ -5526,11 +6559,14 @@ matière grasse
 exprimé sur la
 matière grasse
 
-33
+exprimé sur la
+matière grasse
+
+39
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -5545,19 +6581,6 @@ Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
-
-Remarques
-
-Dicofol
-
-A
-
-viande de volaille
-
-0.1
-
-exprimé sur la
-matière grasse
 
 Dicofol
 Dicofol
@@ -5597,37 +6620,37 @@ légumes
 
 Dicofol
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 
 A
@@ -5666,10 +6689,9 @@ I
 
 lait et produits laitiers
 
-0.15
+I
 
-exprimé sur la
-matière grasse
+beurre de cacao
 
 I
 
@@ -5691,35 +6713,13 @@ partie comestible
 
 I
 
+masse de cacao
+
+I
+
 mollusques
 
-0.05
-
-exprimé sur la
-partie comestible
-
-I
-
-poissons
-
-0.05
-
-exprimé sur la
-partie comestible
-
-I
-
-préparations à base de
-céréales et autres
-aliments pour bébés
-
-0.006
-
-exprimé sur la
-préparation telle
-que consommée
-
-34
+40
 
 3
 
@@ -5727,14 +6727,14 @@ que consommée
 
 0.03
 
-0.002
-
 5
 
 6
+Remarques
 
-sauf agrumes, fruits
-à coque, raisins
+sauf agrumes,
+fruits à coque,
+raisins
 sauf graines de
 coton
 sauf cucurbitacées,
@@ -5746,10 +6746,27 @@ exprimé sur la
 matière grasse
 
 0.15
+0.15
+
+0.05
+
+exprimé sur la
+matière grasse
+exprimé sur la
+matière grasse
+
+0.05
+
+exprimé sur la
+matière grasse
+0.05
+
+exprimé sur la
+partie comestible
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -5760,80 +6777,105 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
-3
-
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
 calculé en dieldrine)
 Dieldrine (somme
-aldrine/dieldrine;
+aldrine/dieldrine,
+calculé en dieldrine)
+Dieldrine (somme
+aldrine/dieldrine,
+calculé en dieldrine)
+Dieldrine (somme
+aldrine/dieldrine,
+calculé en dieldrine)
+Dieldrine (somme
+aldrine/dieldrine,
+calculé en dieldrine)
+Dieldrine (somme
+aldrine/dieldrine,
+calculé en dieldrine)
+Dieldrine (somme
+aldrine/dieldrine,
+calculé en dieldrine)
+Dieldrine (somme
+aldrine/dieldrine,
+calculé en dieldrine)
+Dieldrine (somme
+aldrine/dieldrine,
 calculé en dieldrine)
 Diétofencarb
 Diétofencarb
-Diétofencarb
-Diétofencarb
-Diétofencarb
-Diétofencarb
-Diétofencarb
-Difénoconazole
-Difénoconazole
-Difénoconazole
-Difénoconazole
-Difénoconazole
-Difénoconazole
-Difénoconazole
-Difénoconazole
-Difénoconazole
-Difénoconazole
-Difénoconazole
-Difénoconazole
-
-I
-
-4
-
-5
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
 
 I
 
-préparations pour
-0.002
-nourrissons et préparations de suite
-beurre de cacao
+poissons
+
 0.05
 
 I
 
-masse de cacao
+courges
 
-0.05
+0.03
+
+I
+
+melons
+
+0.03
+
+I
+
+pastèques
+
+0.03
+
+I
+
+concombres
+
+0.02
+
+I
+
+courgettes
+
+0.02
+
+I
+
+graines oléagineuses
+
+0.02
 
 I
 
 oeufs
+
+0.02
+
+I
+
+panais
 
 0.02
 
@@ -5861,84 +6903,61 @@ légumes
 
 0.01
 
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
+I
 
+préparations à base de
+céréales et autres
+aliments pour bébés
+préparations pour
+nourrissons et
+préparations de suite
 raisins
 tomates
-vin
-fraises
-haricots
-oignons
-salade
-chicorée
-ciboulette
-feuilles de céleri
-mâche
-persil
-céleri en branches
-choux
-poireaux
-tomates
-betteraves rouges
-carottes
-céleris-raves
 
-0.5
-0.5
-0.5
-0.2
-0.1
-0.1
-0.1
-1
-1
-1
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.2
-0.2
-0.2
+I
+F
+F
 
-0.006
+3
+
+4
+
+5
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
 
 6
 Remarques
 
 exprimé sur la
+partie comestible
+
+sauf graines de
+courges
+
+sauf cucurbitacées,
+panais
+0.003
+0.003
+
+exprimé sur la
 préparation telle
 que consommée
 exprimé sur la
-matière grasse
-exprimé sur la
-matière grasse
+préparation telle
+que consommée
 
-35
+0.5
+0.5
+
+41
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -5954,6 +6973,22 @@ tolérance limite
 mg/kg
 mg/kg
 
+Diétofencarb
+Diétofencarb
+Diétofencarb
+Diétofencarb
+Diétofencarb
+Difénoconazole
+Difénoconazole
+Difénoconazole
+Difénoconazole
+Difénoconazole
+Difénoconazole
+Difénoconazole
+Difénoconazole
+Difénoconazole
+Difénoconazole
+Difénoconazole
 Difénoconazole
 Difénoconazole
 Difénoconazole
@@ -5982,10 +7017,42 @@ F
 F
 F
 F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
 H
 H
 I
 
+vin
+fraises
+haricots
+oignons
+salade
+ciboulette
+feuilles de céleri
+persil
+salade
+céleri en branches
+choux
+poireaux
+tomates
+betteraves rouges
+carottes
+céleris-raves
 cerises
 fraises
 fruits à pépins
@@ -6002,6 +7069,22 @@ oignons
 poireaux
 champignons de Paris
 
+0.5
+0.2
+0.1
+0.1
+0.1
+1
+1
+1
+1
+0.5
+0.5
+0.5
+0.5
+0.2
+0.2
+0.2
 0.2
 0.2
 0.2
@@ -6026,6 +7109,53 @@ framboises
 
 1
 
+42
+
+3
+
+4
+
+5
+
+6
+Remarques
+
+sauf cerises
+
+4-chlorphénylurée
+et acide 2,6difluorobenzoïque
+inclus
+4-chlorphénylurée
+et acide 2,6difluorobenzoïque
+inclus
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+5
+
+6
+Remarques
+
 Diflubenzuron
 
 I
@@ -6066,81 +7196,25 @@ lait
 
 0.05
 
+4-chlorphénylurée
+et acide 2,6difluorobenzoïque
+inclus
+4-chlorphénylurée
+et acide 2,6difluorobenzoïque
+inclus
+4-chlorphénylurée
+et acide 2,6difluorobenzoïque
+inclus
+4-chlorphénylurée
+et acide 2,6difluorobenzoïque
+inclus
+4-chlorphénylurée
+et acide 2,6difluorobenzoïque
+inclus
+
 Diflufenican
 Diflufenzopyr
 Dimefuron
-
-H
-H
-H
-
-céréales
-maïs
-graines de colza
-
-0.02
-0.01
-0.05
-
-36
-
-3
-
-4
-
-5
-
-6
-Remarques
-
-sauf cerises
-
-4-chlorphénylurée
-et acide 2,6-difluorobenzoïque
-inclus
-4-chlorphénylurée
-et acide 2,6-difluorobenzoïque
-inclus
-4-chlorphénylurée
-et acide 2,6-difluorobenzoïque
-inclus
-4-chlorphénylurée
-et acide 2,6-difluorobenzoïque
-inclus
-4-chlorphénylurée
-et acide 2,6-difluorobenzoïque
-inclus
-4-chlorphénylurée
-et acide 2,6-difluorobenzoïque
-inclus
-4-chlorphénylurée
-et acide 2,6-difluorobenzoïque
-inclus
-
-817.021.23
-
-Substances étrangères et composants
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-3
-
-4
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-5
-
 Dimefuron
 Diméthachlore
 Dimethenamide
@@ -6151,7 +7225,14 @@ Dimethenamide
 Dimethenamide-P
 Dimethoate
 Dimethoate
+Dimethoate
+Dimethoate
+Dimethoate
+Dimethoate
 
+H
+H
+H
 H
 H
 H
@@ -6162,7 +7243,14 @@ H
 H
 I
 I
+I
+I
+I
+I
 
+céréales
+maïs
+graines de colza
 pois
 graines de colza
 betteraves sucrières
@@ -6171,6 +7259,9 @@ graines de tournesol
 haricots
 maïs
 
+0.02
+0.01
+0.05
 0.05
 0.02
 0.01
@@ -6179,10 +7270,124 @@ maïs
 0.01
 0.01
 
+oignons de printemps
+olives
+cerises
+choux pommés
+pois
+fruits
+
+0.5
+
+Dimethoate
+Dimethoate
+Dimethoate
+
+I
+I
+I
+
+salade
+blé
+choux
+
+0.5
+0.3
+0.3
+
+Dimethoate
+
+I
+
+poireaux
+
+0.3
+
+cf. dimethenamide
+2
+2
+1
+1
+1
+
+non écossés
+sauf cerises, fruits
+à coque, olives
+
+sauf choux
+pommés
+
+43
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
 Dimethoate
 Dimethoate
 Dimethoate
 Dimethoate
+Dimethoate
+Dimethoate
+Dimethoate
+Dimethoate
+Dimethoate
+
+I
+I
+I
+I
+I
+I
+I
+I
+I
+
+seigle
+triticale
+betteraves sucrières
+fruits à coque
+graines oléagineuses
+huile d’olive vierge
+oignons
+thé
+céréales
+
+0.3
+0.3
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.02
+
+Dimethoate
+
+I
+
+légumes
+
+0.02
+
+Dimethoate
+Dimethoate
+Diméthomorphe
 Diméthomorphe
 Diméthomorphe
 Diméthomorphe
@@ -6197,8 +7402,7 @@ Dinosèbe
 
 I
 I
-I
-I
+F
 F
 F
 F
@@ -6210,6 +7414,36 @@ F
 F
 F
 H
+
+légumineuses séchées
+lait
+raisins
+concombres
+épinards
+laitues pommées
+mûres
+tomates
+vin
+oignons
+pommes de terre
+concombres
+fruits
+denrées alimentaires
+végétales
+
+0.02
+0.005
+2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.05
+0.02
+0.05
+0.05
 
 Dinoterbe
 
@@ -6220,100 +7454,65 @@ Dioxacarbe
 Dioxathion
 Dioxathion
 
-I
 I/V
 I
 I
+I
 
-Diphénylamine
 Diphénylamine
 Diphénylamine
 
 F
 F
-F
 
-thé
-betteraves sucrières
-huile d’olive vierge
-lait
-raisins
-concombres
-épinards
-laitues pommées
-tomates
-vin
-oignons
-pommes de terre
-concombres
-fruits
 denrées alimentaires
 végétales
-denrées alimentaires
-végétales
-lait
 denrées non spécifiées
+lait
 thé
 denrées alimentaires
 végétales
 poires
 pommes
-denrées alimentaires
-végétales
+
+44
+
+3
+
+4
+
+5
 
 6
 Remarques
 
-cf. dimethenamide
-fruits
-légumes
+sauf blé, seigle,
+triticale
+sauf choux,
+oignons, oignons
+de printemps,
+poireaux, pois non
+écossés, salade
 
-1
-1
-
-sauf pommes de
-terre
-
-0.2
-0.05
-0.05
-0.005
-2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.05
-0.02
-0.05
 0.05
 0.05
 0.05
 0.01
-0.05
 0.1
 0.05
 
-seul ou avec DNOC
-et dinoterbe
-seul ou avec DNOC
-et dinosèbe
+seul ou avec
+DNOC et dinoterbe
+seul ou avec
+DNOC et dinosèbe
 
 sauf thé
 10
 5
 
-0.05
-
-sauf poires,
-pommes
-
-37
-
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -6324,6 +7523,10 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
+3
+
+4
+
 Valeur de Valeur
 tolérance limite
 mg/kg
@@ -6331,11 +7534,79 @@ mg/kg
 
 Remarques
 
+Diphénylamine
+
+F
+
+0.05
+
+Diquat
+
+sauf poires,
+pommes
+exprimé en cation
+diquat
+exprimé en cation
+diquat
+exprimé en cation
+diquat
+sauf graines de
+colza; exprimé en
+cation diquat
+exprimé en cation
+diquat
+exprimé en cation
+diquat
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+disulfoton
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+disulfoton
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+disulfoton
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+disulfoton
+autres; O-analogue, sulfoxyde et
+sulfone inclus, calculé en disulfoton
+exprimé sur la
+préparation telle
+que consommée;
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+disulfoton
+
+H
+
+denrées alimentaires
+végétales
+graines de colza
+
+0.5
+
 Diquat
 
 H
 
-légumes
+haricots sechés
+
+0.2
+
+Diquat
+
+H
+
+pois sechées
+
+0.2
+
+Diquat
+
+H
+
+graines oléagineuses
 
 0.1
 
@@ -6344,6 +7615,14 @@ Diquat
 H
 
 fruits
+
+0.05
+
+Diquat
+
+H
+
+légumes
 
 0.05
 
@@ -6386,41 +7665,40 @@ végétales
 
 0.02
 
-exprimé en cation
-diquat
-exprimé en cation
-diquat
-O-analogue,
-sulfoxyde et sulfone
-inclus; calculé en
-disulfoton
-O-analogue,
-sulfoxyde et sulfone
-inclus; calculé en
-disulfoton
-O-analogue,
-sulfoxyde et sulfone
-inclus; calculé en
-disulfoton
-O-analogue,
-sulfoxyde et sulfone
-inclus; calculé en
-disulfoton
-autres; O-analogue,
-sulfoxyde et sulfone
-inclus; calculé en
-disulfoton
+Disulfoton
 
-cerises
-quetsches
-raisins
-fruits à pépins
-agrumes
+A/I
 
-3
-3
-1.5
-0.6
+préparations à base de
+céréales et autres
+aliments pour bébés
+
+5
+
+0.2
+
+0.003
+
+6
+
+45
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Disulfoton
+
+A/I
 
 Dithianon
 F
@@ -6432,24 +7710,39 @@ Dithianon
 F
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
+Dithiocarbamates
+F
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
+F
+Dithiocarbamates
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
+F
+Dithiocarbamates
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
+Dithiocarbamates
+F
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
+Dithiocarbamates
+F
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 
-38
+46
 
 3
 
@@ -6457,9 +7750,26 @@ F
 
 5
 
-0.2
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+préparations pour
+nourrissons et
+préparations de suite
 
 6
+Remarques
+
+0.003
+
+exprimé sur la
+préparation telle
+que consommée;
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+disulfoton
 
 5
 
@@ -6493,14 +7803,54 @@ salade
 
 5
 
+fruits à pépins
+
+3
+
 sauf chicorée
 Witloof, cresson
 d’eau; dosé comme
 CS2
+dosé comme CS2
+
+poireaux
+
+3
+
+dosé comme CS2
+
+tomates
+
+3
+
+dosé comme CS2
+
+cerises
+quetsches
+raisins
+fruits à pépins
+agrumes
+
+3
+3
+1.5
+0.6
+
+avoine
+
+2
+
+dosé comme CS2
+
+chou vert
+
+2
+
+dosé comme CS2
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -6517,62 +7867,27 @@ ne d’application
 
 5
 
+6
+
 Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
 
-6
 Remarques
 
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
-Dithiocarbamates
-F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
-Dithiocarbamates
-F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
-Dithiocarbamates
-F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
-Dithiocarbamates
-F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
-
-fruits à pépins
-
-3
-
-dosé comme CS2
-
-poireaux
-
-3
-
-dosé comme CS2
-
-tomates
-
-3
-
-dosé comme CS2
-
-avoine
-
-2
-
-dosé comme CS2
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 
 épinards
 
@@ -6596,32 +7911,50 @@ légumes-fruits
 
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
+Dithiocarbamates
+F
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
+Dithiocarbamates
+F
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 
 orge
 
 2
 
-sauf cerises, prunes,
-quetsches; dosé
-comme CS2
+sauf cerises,
+prunes, quetsches;
+dosé comme CS2
 sauf concombres,
-courges, maïs doux,
-melons, pastèques,
-tomates; dosé
-comme CS2
+courges, maïs
+doux, melons,
+pastèques, tomates;
+dosé comme CS2
+dosé comme CS2
+
+petits radis
+
+2
+
+dosé comme CS2
+
+radis
+
+2
+
 dosé comme CS2
 
 raisins
@@ -6646,13 +7979,6 @@ choux
 
 1
 
-Dithiocarbamates
-F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
-Dithiocarbamates
-F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
-
 haricots
 
 1
@@ -6663,6 +7989,12 @@ CS2
 frais, non écossés;
 dosé comme CS2
 
+oignons de printemps
+
+1
+
+dosé comme CS2
+
 pois
 
 1
@@ -6670,11 +8002,21 @@ pois
 frais, non écossés;
 dosé comme CS2
 
-39
+Dithiocarbamates
+F
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
+Dithiocarbamates
+F
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
+Dithiocarbamates
+F
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
+
+47
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -6687,54 +8029,51 @@ ne d’application
 
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
+F
+Dithiocarbamates
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
+F
+Dithiocarbamates
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
+F
+Dithiocarbamates
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
-Dithiocarbamates
-F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
-Dithiocarbamates
-F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
-Dithiocarbamates
-F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
-Dithiocarbamates
-F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 
-40
+48
 
 3
 
@@ -6780,6 +8119,7 @@ choux à feuilles
 
 0.5
 
+sauf chou vert;
 dosé comme CS2
 
 concombres
@@ -6810,12 +8150,13 @@ oignons
 
 0.5
 
-dosé comme CS2
-
 pastèques
 
 0.5
 
+sauf oignons de
+printemps; dosé
+comme CS2
 dosé comme CS2
 
 cresson d’eau
@@ -6842,15 +8183,9 @@ chicorée Witloof
 
 dosé comme CS2
 
-petits radis
-
-0.2
-
-dosé comme CS2
-
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -6863,43 +8198,40 @@ ne d’application
 
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Dithiocarbamates
 F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
-Dithiocarbamates
-F
-(Diméthyle-; Ethylènebis-; Propylènebis-)
+(Diméthyle-, Ethylènebis-, Propylène-bis-)
 Diuron
 H
 Diuron
@@ -6910,8 +8242,7 @@ Diuron
 H
 DNOC
 H
-Dodécadiènol,
-(E,E)-8,10-
+Dodécadiènol, (E,E)8,10-
 
 P
 
@@ -6929,12 +8260,6 @@ mg/kg
 mg/kg
 
 Remarques
-
-radis
-
-0.2
-
-dosé comme CS2
 
 scorsonères (salsifis
 noirs)
@@ -6959,12 +8284,13 @@ graines oléagineuses
 
 0.1
 
-dosé comme CS2
-
 haricots
 
 0.1
 
+sauf graines de
+colza; dosé comme
+CS2
 frais, écossés; dosé
 comme CS2
 
@@ -6974,6 +8300,12 @@ pois
 
 frais, écossés; dosé
 comme CS2
+
+pommes de terre
+
+0.1
+
+dosé comme CS2
 
 thé
 
@@ -6985,30 +8317,24 @@ céréales
 
 0.05
 
-autres; dosé comme
-CS2
+autres; dosé
+comme CS2
 
 fruits
 
 0.05
 
-autres; dosé comme
-CS2
+autres; dosé
+comme CS2
 
 légumes
 
 0.05
 
-autres; dosé comme
-CS2
+autres; dosé
+comme CS2
 
 légumineuses séchées
-
-0.05
-
-dosé comme CS2
-
-pommes de terre
 
 0.05
 
@@ -7020,23 +8346,27 @@ fruits à noyau
 fruits à pépins
 denrées alimentaires
 végétales
-pommes
 
 1
 0.05
 0.05
 0.05
+
+pommes
+
 0.05
 
-seul ou avec dinosèbe et dinoterbe
-
 0.05
 
-41
+seul ou avec
+dinosèbe et
+dinoterbe
+
+49
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -7087,6 +8417,13 @@ Endosulfan
 Endosulfan
 Endosulfan
 Endosulfan
+
+I
+I
+I
+I
+I
+
 Endosulfan
 Endosulfan
 Endosulfan
@@ -7099,11 +8436,6 @@ Endosulfan
 Endosulfan
 Endosulfan
 
-I
-I
-I
-I
-I
 I
 I
 I
@@ -7120,7 +8452,9 @@ thé
 poivrons
 agrumes
 fèves de soja
-pêches
+pêches (y compris les
+nectarines et hybrides
+similaires)
 raisins
 tomates
 courges
@@ -7133,10 +8467,6 @@ fruits à coque
 fruits à noyau
 graines oléagineuses
 
-1
-0.5
-0.5
-0.5
 0.5
 0.5
 0.3
@@ -7175,18 +8505,21 @@ Endrine
 I
 I
 
+légumineuses séchées
+viandes
+
+0.05
+0.05
+
 Endrine
 
 I
 
-légumineuses séchées 0.05
-préparations à base de 0.001
-céréales et autres
-aliments pour bébés
-préparations pour
-nourrissons et préparations de suite
+lait et produits laitiers
 
-42
+0.02
+
+50
 
 5
 
@@ -7204,31 +8537,31 @@ sauf pommes de
 terre
 30
 
+1
+0.5
+0.5
+0.5
+
 sauf raisins
 sauf pêches
 sauf fèves de soja,
 graines de coton
-sauf agrumes, baies,
-fruits à
-coque, fruits à
-noyau, fruits à
-pépins
+sauf agrumes,
+baies, fruits
+à coque, fruits
+à noyau, fruits
+à pépins
 sauf courges,
 melons, pastèques,
 poivrons, tomates
-0.003
-0.001
-
 exprimé sur la
-préparation telle
-que consommée
+matière grasse
 exprimé sur la
-préparation telle
-que consommée
+matière grasse
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -7248,36 +8581,36 @@ tolérance limite
 mg/kg
 mg/kg
 
-Remarques
+5
+
+Endrine
+Endrine
+Endrine
+Endrine
+Endrine
+Endrine
+
+I
+I
+I
+I
+I
+I
+
+0.01
+0.01
+0.01
+0.01
+0.005
 
 Endrine
 
 I
 
-viandes
-
-0.05
-
-Endrine
-
-I
-
-lait et produits laitiers
-
-0.02
-
-exprimé sur la
-matière grasse
-exprimé sur la
-matière grasse
-
-Endrine
-Endrine
-Endrine
-Endrine
-Endrine
 Epoxiconazole
 Epoxiconazole
+Epoxiconazole
+Esfenvalerate
 Esfenvalerate
 Esfenvalerate
 Esfenvalerate
@@ -7287,13 +8620,10 @@ Esfenvalerate
 Esfenvalerate
 Ethephon
 
-I
-I
-I
-I
-I
 F
 F
+F
+I
 I
 I
 I
@@ -7303,22 +8633,7 @@ I
 I
 R
 
-0.01
-0.01
-0.01
-0.01
-0.005
-0.1
-0.05
-0.1
-0.1
-0.1
-0.1
-0.01
-0.01
-0.01
-5
-
+Ethephon
 Ethephon
 Ethephon
 Ethephon
@@ -7332,6 +8647,7 @@ Ethephon
 Ethephon
 Ethephon
 
+R
 R
 R
 R
@@ -7350,88 +8666,94 @@ champignons
 fruits
 légumes
 oeufs
+préparations à base de
+céréales et autres
+aliments pour bébés
+préparations pour
+nourrissons et préparations de suite
 céréales
+betteraves rouges
 betteraves sucrières
+avoine
+orge
 baies
 fruits à noyau
 fruits à pépins
+graines oléagineuses
 légumes
-blé
-graines de colza
-maïs
+céréales
 groseilles (rouges,
 blanches ou noirescassis)
 cerises
 fruits à pépins
 poivrons
 tomates
-graines de coton
 ananas
+graines de coton
 orge
 seigle
 blé
 triticale
+fruits à coque
 thé
 céréales
 
 Ethephon
-Ethephon
 
-R
 R
 
 fruits
-graines oléagineuses
 
+0.003
+0.003
+0.1
 0.05
 0.05
-
-Ethephon
-
-R
-
-légumes
-
+0.2
+0.2
+0.1
+0.1
+0.1
+0.1
+0.1
 0.05
-
-Ethephon
-
-R
-
-légumineuses séchées
-
-0.05
-
+5
 3
 3
 3
 3
 2
-0.5
+2
 0.5
 0.5
 0.2
 0.2
 0.1
+0.1
+0.05
 0.05
 
-5
-
 6
+Remarques
+
+exprimé sur la
+préparation telle
+que consommée
+exprimé sur la
+préparation telle
+que consommée
+
+sauf avoine, orge
 
 sauf blé, orge,
 seigle, triticale
 autres
-sauf graines de
-coton
-sauf poivrons,
-tomates
 
-43
+51
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -7449,12 +8771,37 @@ mg/kg
 
 Remarques
 
-Ethiofencarbe
+Ethephon
 
-I
+R
+
+graines oléagineuses
+
+0.05
+
+Ethephon
+
+R
 
 légumes
 
+0.05
+
+sauf graines de
+coton
+sauf poivrons,
+tomates
+
+Ethephon
+Ethiofencarbe
+
+R
+I
+
+légumineuses séchées
+légumes
+
+0.05
 1
 
 Ethiofencarbe
@@ -7489,131 +8836,84 @@ céréales
 
 0.02
 
-sauf épinards;
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
-sulfoxyde et sulfone
-inclus
-
 Ethion
 Ethion
-Ethion
-Ethion
-Ethion
-Ethion
-Ethion
+Ethofumesate
+Ethofumesate
+Ethofumesate
+Ethofumesate
+Ethofumesate
+Ethofumesate
+Ethofumesate
 
 I
 I
-I
-I
-I
-I
-I
+H
+H
+H
+H
+H
+H
+H
 
-agrumes
 thé
-fruits à noyau
-fruits à pépins
-raisins
-baies
+agrumes
+betteraves rouges
+betteraves sucrières
+épinards
+graines oléagineuses
+céréales
+fruits
 légumes
 
-2
-0.5
-0.5
-0.5
-0.1
-0.1
+Éthoprophos
 
-Ethofumesate
-Ethofumesate
-Ethofumesate
+I
+
+Éthoprophos
+
+I
+
 Ethoxyquine
 Ethyrimol
+Etofenprox
+Etoxazole
 Etoxazole
 Famoxadone
 Famoxadone
 Famoxadone
 Famoxadone
 Famoxadone
-Fenamidone
-Fenamidone
-Fenamidone
 
-H
-H
-H
 V
 F
+I
+A
 A
 F
 F
 F
 F
 F
-F
-F
-F
 
-betteraves rouges
-betteraves sucrières
-épinards
+préparations à base de
+céréales et autres
+aliments pour bébés
+préparations pour
+nourrissons et
+préparations de suite
 fruits à pépins
 céréales
+graines de colza
 fruits à pépins
 raisins
-orge
-blé
-seigle
-triticale
-laitues pommées
 raisins
-vin
+tomates
+melons
+aubergines
+concombres
 
-0.1
-0.1
-0.1
-0.05
-0.1
-0.02
-2
-0.2
-0.1
-0.1
-0.1
-2
-0.5
-0.5
-
-Fenarimol
-Fenarimol
-
-F
-F
-
-1
-1
-
-Fenarimol
-Fenarimol
-
-F
-F
-
-cerises
-groseilles (rouges,
-blanches ou noirescassis)
-groseilles à maquereau
-abricots
-
-44
+52
 
 3
 
@@ -7623,20 +8923,51 @@ abricots
 
 6
 
+sauf épinards; sulfoxyde et sulfone
+inclus
+sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
+sulfoxyde et
+sulfone inclus
+3
 2
 
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+0.05
+0.008
+0.008
+0.05
+0.1
+0.01
+0.02
+0.02
+2
 1
-0.5
+0.3
+0.2
+0.2
 
-sauf raisins
-sauf pommes de
-terre
-
-5-Methyl-5-phényl3-phénylaminoimidazolidin-2,4dione inclus
+sauf betteraves
+rouges, épinards
+exprimé sur la
+préparation telle
+que consommée
+exprimé sur la
+préparation telle
+que consommée
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -7649,36 +8980,29 @@ ne d’application
 
 3
 
+4
+
 Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
 
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenarimol
-Fenazaquine
-Fenazaquine
-Fenazaquine
-Fenazaquine
-Fenazaquine
+5
+
+Famoxadone
+Famoxadone
+Famoxadone
+Famoxadone
+Famoxadone
+Famoxadone
+Famoxadone
+Famoxadone
+Famoxadone
+Famoxadone
+Fenamidone
+Fenamidone
+Fenamidone
+Fenamidone
 
 F
 F
@@ -7694,69 +9018,94 @@ F
 F
 F
 F
-F
-F
-F
-F
-F
-F
-A
-A
-A
-A
-A
 
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.3
+cornichons
+courgettes
+orge
+céréales
+graines oléagineuses
+thé
+fruits
+légumes
+maïs
+riz
+salade
+raisins
+tomates
+vin
+
 0.2
 0.2
 0.2
 0.1
 0.05
 0.05
-0.05
-0.05
 0.02
 0.02
 0.02
 0.02
-0.02
+2
 0.5
-0.2
-0.2
-0.2
-0.2
+0.5
+0.5
 
-Fenbutatin-oxyde
-Fenbutatin-oxyde
-Fenbutatin-oxyde
-Fenbutatin-oxyde
-Fenbutatin-oxyde
-Fenbutatin-oxyde
-Fenbutatin-oxyde
-Fenbutatin-oxyde
-Fenbutatin-oxyde
-Fenbutatin-oxyde
-Fenbutatin-oxyde
+Fenamidone
+Fenarimol
+Fenarimol
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+F
+F
+F
 
-pêches
+0.01
+1
+1
+
+Fenarimol
+Fenarimol
+Fenarimol
+
+F
+F
+F
+
+Fenarimol
+Fenarimol
+Fenarimol
+Fenarimol
+Fenarimol
+Fenarimol
+Fenarimol
+Fenarimol
+Fenarimol
+Fenarimol
+Fenarimol
+Fenarimol
+Fenarimol
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+pommes de terre
+cerises
+groseilles (rouges,
+blanches ou noirescassis)
+groseilles à maquereau
+abricots
+pêches (y compris les
+nectarines et hybrides
+similaires)
 poivrons
 tomates
 bananes
@@ -7770,6 +9119,119 @@ framboises
 courges
 melons
 pastèques
+
+6
+Remarques
+
+sauf maïs, orge, riz
+
+sauf raisins
+autres
+
+5-methyl-5phényl-3-phénylaminoimidazolidin-2,4-dione
+inclus
+
+1
+0.5
+0.5
+0.5
+0.5
+0.3
+0.3
+0.3
+0.3
+0.2
+0.2
+0.2
+0.1
+0.05
+0.05
+0.05
+
+53
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Fenarimol
+Fenarimol
+Fenarimol
+Fenarimol
+Fenarimol
+Fenarimol
+Fenazaquine
+Fenazaquine
+Fenazaquine
+Fenazaquine
+Fenazaquine
+
+F
+F
+F
+F
+F
+F
+A
+A
+A
+A
+A
+
+0.05
+0.02
+0.02
+0.02
+0.02
+0.02
+0.5
+0.2
+0.2
+0.2
+0.2
+
+Fenbutatin-oxyde
+Fenbutatin-oxyde
+Fenbutatin-oxyde
+Fenbutatin-oxyde
+Fenbutatin-oxyde
+Fenbutatin-oxyde
+Fenbutatin-oxyde
+Fenbutatin-oxyde
+Fenbutatin-oxyde
+Fenbutatin-oxyde
+Fenbutatin-oxyde
+Fenbutatin-oxyde
+Fenbutatin-oxyde
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
 thé
 céréales
 fruits
@@ -7788,70 +9250,13 @@ fruits à pépins
 raisins
 aubergines
 fraises
+poivrons
 tomates
 concombres
 courgettes
 thé
 céréales
-
-4
-
-5
-
-6
-Remarques
-
-autres
-autres
-
-sauf fraises
-
-5
-3
-2
-2
-1
-1
-1
-0.5
-0.5
-0.1
-0.05
-
-45
-
-817.021.23
-
-Police des denrées alimentaires et de divers objets usuels
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Remarques
-
-Fenbutatin-oxyde
-
-A
-
 fruits
-
-0.05
-
-sauf agrumes,
-bananes, fraises,
-fruits à pépins,
-raisins
 
 Fenbutatin-oxyde
 Fenbutatin-oxyde
@@ -7881,154 +9286,70 @@ Fenfurame
 Fenhexamid
 Fenhexamid
 Fenhexamid
-Fenhexamid
-Fenhexamid
-Fenitrothion
-Fenitrothion
-Fenitrothion
-Fenitrothion
 
 F
 F
 F
 F
-F
-F
-I
-I/V
-I
-I
 
 légumineuses séchées
 thé
 denrées alimentaires
 végétales
 céréales
-baies
-cerises
-vin
-fruits à noyau
-tomates
-agrumes
-céréales
-fruits
-légumes
+laitues pommées
+framboises
+kiwis
 
-Fenitrothion
-Fenitrothion
-Fenitrothion
-Fenoxaprop-ethyl
-Fenoxaprop-ethyl
-Fenoxaprop-ethyl
-Fenoxaprop-ethyl
-Fenoxaprop-ethyl
-
-I
-I
-I/V
-H
-H
-H
-H
-H
-
-thé
-lait
-denrées non spécifiées
-pommes de terre
-céréales
-graines de colza
-betteraves sucrières
-légumes
-
-0.5
-0.005
-0.1
-0.05
-0.02
-0.02
-0.01
-0.01
-
-Fenoxycarb
-Fenoxycarb
-Fenoxycarb
-Fenoxycarb
-Fenoxycarb
-Fenpiclonil
-Fenpiclonil
-Fenpropathrine
-Fenpropathrine
-
-I
-I
-I
-I
-I/V
-B
-B
-I
-I
-
-agrumes
-fruits à noyau
-fruits à pépins
-raisins
-denrées non spécifiées
-céréales
-pommes de terre
-choux
-haricots
-
-0.3
-0.3
-0.3
-0.3
-0.05
-0.02
-0.02
-0.5
-0.5
-
-46
+54
 
 3
 
 4
 
-0.05
+5
 3
 2
-1.5
+2
 1
 1
-2
-2
+1
+1
 0.5
 0.5
+0.1
+0.05
+0.05
+
+0.05
+30
+10
+10
 
 5
 
 6
+Remarques
 
+autres
+autres
+
+sauf fraises
+
+sauf agrumes,
+bananes, fraises,
+fruits à pépins,
+raisins
 sauf aubergines,
 concombres,
-courgettes, tomates
+courgettes,
+poivrons, tomates
 
 sauf thé
 
-sauf cerises
-
-sauf agrumes
-sauf pommes de
-terre
-
-sauf pommes de
-terre
-
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -8050,6 +9371,208 @@ mg/kg
 
 5
 
+Fenhexamid
+Fenhexamid
+
+F
+F
+
+mûres
+baies
+
+10
+5
+
+Fenhexamid
+Fenhexamid
+Fenhexamid
+Fenhexamid
+Fenhexamid
+Fenhexamid
+Fenhexamid
+Fenhexamid
+
+F
+F
+F
+F
+F
+F
+F
+F
+
+5
+2
+1.5
+1
+1
+1
+1
+1
+
+Fenhexamid
+Fenhexamid
+Fenhexamid
+Fenhexamid
+Fenhexamid
+Fenhexamid
+Fenitrothion
+Fenitrothion
+Fenitrothion
+Fenitrothion
+
+F
+F
+F
+F
+F
+F
+I
+I/V
+I
+I
+
+fruits à noyau
+poivrons
+vin
+aubergines
+concombres
+cornichons
+courgettes
+prunes (quetsches
+incluses)
+tomates
+graines oléagineuses
+thé
+céréales
+fruits
+légumes
+agrumes
+céréales
+fruits
+légumes
+
+1
+0.1
+0.1
+0.05
+0.05
+0.05
+2
+2
+0.5
+0.5
+
+Fenitrothion
+Fenitrothion
+Fenitrothion
+Fenoxaprop-ethyl
+Fenoxaprop-ethyl
+Fenoxaprop-ethyl
+Fenoxaprop-ethyl
+Fenoxaprop-ethyl
+
+I
+I/V
+I
+H
+H
+H
+H
+H
+
+thé
+denrées non spécifiées
+lait
+pommes de terre
+céréales
+graines de colza
+betteraves sucrières
+légumes
+
+0.5
+0.1
+0.005
+0.05
+0.02
+0.02
+0.01
+0.01
+
+Fenoxycarb
+Fenoxycarb
+Fenoxycarb
+Fenoxycarb
+Fenoxycarb
+Fenpiclonil
+Fenpiclonil
+Fenpropathrine
+
+I
+I
+I
+I
+I/V
+B
+B
+I
+
+agrumes
+fruits à noyau
+fruits à pépins
+raisins
+denrées non spécifiées
+céréales
+pommes de terre
+choux
+
+0.3
+0.3
+0.3
+0.3
+0.05
+0.02
+0.02
+0.5
+
+6
+Remarques
+
+sauf framboises,
+mûres
+sauf prunes
+
+autres
+autres
+
+sauf agrumes
+sauf pommes de
+terre
+
+sauf pommes de
+terre
+
+55
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Fenpropathrine
 Fenpropathrine
 Fenpropathrine
 Fenpropathrine
@@ -8058,51 +9581,202 @@ Fenpropidine
 Fenpropidine
 Fenpropimorphe
 Fenpropimorphe
-Fenpyroximate
-Fenpyroximate
-Fenpyroximate
-Fenthion
-Fentine, dérivés de
 
 I
 I
 I
 I
-F
-F
-F
-F
-A
-A
-A
 I
 F
+F
+F
+F
 
+haricots
 baies
 concombres
 fruits à noyau
 fruits à pépins
 raisins
 vin
-céréales
-betteraves sucrières
+bananes
 baies
-fruits à noyau
-fruits à pépins
-huile d’olive vierge
-pommes de terre
 
+0.5
 0.02
 0.02
 0.02
 0.02
 1
 0.1
+2
+1
+
+Fenpropimorphe
+Fenpropimorphe
+Fenpropimorphe
+Fenpropimorphe
+Fenpropimorphe
+Fenpropimorphe
+Fenpropimorphe
+Fenpropimorphe
+Fenpropimorphe
+Fenpropimorphe
+Fenpropimorphe
+Fenpropimorphe
+Fenpropimorphe
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+avoine
+blé
+choux de Bruxelles
+orge
+poireaux
+seigle
+triticale
+thé
+betteraves sucrières
+céréales
+fruits
+graines oléagineuses
+légumes
+
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
 0.1
+0.05
+0.05
+0.05
+0.05
+0.05
+
+Fenpropimorphe
+Fenpyroximate
+Fenpyroximate
+Fenpyroximate
+Fenpyroximate
+Fenpyroximate
+Fenpyroximate
+Fenpyroximate
+Fenpyroximate
+Fensulfothion
+
+F
+A
+A
+A
+A
+A
+A
+A
+A
+I
+
+légumineuses séchées
+aubergines
+baies
+fruits à noyau
+fruits à pépins
+haricots
+poivrons
+tomates
+concombres
+préparations à base de
+céréales et autres
+aliments pour bébés
+
 0.05
 0.2
 0.2
 0.2
+0.2
+0.2
+0.2
+0.2
+0.1
+
+56
+
+3
+
+4
+
+5
+
+6
+Remarques
+
+sauf baies
+sauvages, raisins
+
+autres
+autres
+sauf choux de
+Bruxelles,
+poireaux
+
+0.003
+
+exprimé sur la
+préparation telle
+que consommée;
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+fensulfothion
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+5
+
+Fensulfothion
+
+I
+
+préparations pour
+nourrissons et préparations de suite
+
+Fenthion
+Fentine, dérivés de
+
+I
+F
+
+huile d’olive vierge
+graines oléagineuses
+
 0.3
 0.1
 
@@ -8123,12 +9797,33 @@ végétales
 
 0.05
 
+Fentine, dérivés de
+
+F
+
+préparations à base de
+céréales et autres
+aliments pour bébés
+
+0.003
+
+Fentine, dérivés de
+
+F
+
+préparations pour
+nourrissons et préparations de suite
+
+0.003
+
+Fenvalerate
 Fenvalerate
 
+I/V
 I
 
+denrées non spécifiées 0.5
 viandes
-
 0.25
 
 Fenvalerate
@@ -8147,93 +9842,73 @@ viande de volaille
 0.05
 0.05
 
-Fenvalerate
 Fipronil
 Fipronil
-Flazasulfuron
-Florasulam
-Fluazifop-butyl
-Fluazifop-butyl
-Fluazifop-butyl
-Fluazifop-butyl
-Fluazifop-butyl
-Fluazifop-butyl
-Fluazifop-butyl
 
-I/V
 I/B
 I/B
-H
-H
-H
-H
-H
-H
-H
-H
-H
 
-0.5
-0.01
-0.002
-0.01
-0.01
-1
-0.5
-0.3
-0.3
-0.3
-0.3
-0.3
-
-Fluazifop-butyl
-
-H
-
-denrées non spécifiées
 maïs
-céréales
-raisins
-céréales
-graines de colza
-épinards
-carottes
-céleris-raves
-pois
-pommes de terre
-scorsonères (salsifis
-noirs)
-betteraves rouges
+préparations à base de
+céréales et autres
+aliments pour bébés
+
+0.01
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+0.003
 
 6
 Remarques
 
+exprimé sur la
+préparation telle
+que consommée;
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+fensulfothion
 sulfoxyde inclus
-somme; calculé en
+somme, calculé en
 fentine hydroxyde
-somme; calculé en
+somme, calculé en
 fentine hydroxyde
-sauf pommes de
-terre, thé; somme;
-calculé en fentine
-hydroxyde
-sauf viande de
-volaille; exprimé
-sur la matière
-grasse
+sauf graines
+oléagineuses, thé,
+somme, calculé en
+fentine hydroxyde
+exprimé sur la
+préparation telle
+que consommée;
+somme, calculé en
+fentine hydroxyde
+exprimé sur la
+préparation telle
+que consommée;
+somme, calculé en
+fentine hydroxyde
+sauf viande de volaille; exprimé sur
+la matière grasse
 
 exprimé sur la
 matière grasse
+0.004
 
-sauf maïs
+exprimé sur la
+préparation telle
+que consommée;
+somme de fipronil
+et de fipronil-désulfinyl, exprimée
+en fipronil
 
-0.2
-
-47
+57
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -8244,11 +9919,44 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
+Fipronil
 
+I/B
+
+préparations pour
+nourrissons et préparations de suite
+
+Fipronil
+Flazasulfuron
+Florasulam
+Florasulam
+Florasulam
+Florasulam
+Florasulam
+Fluazifop-butyl
+Fluazifop-butyl
+Fluazifop-butyl
+Fluazifop-butyl
+Fluazifop-butyl
+Fluazifop-butyl
+Fluazifop-butyl
+
+I/B
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+
+Fluazifop-butyl
 Fluazifop-butyl
 Fluazifop-butyl
 Fluazifop-butyl
@@ -8263,7 +9971,11 @@ Fluaziname
 Flucythrinate
 Flucythrinate
 Flucythrinate
+Flucythrinate
+Flucythrinate
+Fludioxonil
 
+H
 H
 H
 H
@@ -8278,7 +9990,26 @@ F
 I
 I
 I
+I
+I
+F
 
+céréales
+raisins
+fruits à coque
+graines oléagineuses
+céréales
+fruits
+légumes
+graines de colza
+épinards
+carottes
+céleris-raves
+pois
+pommes de terre
+scorsonères (salsifis
+noirs)
+betteraves rouges
 betteraves sucrières
 fraises
 fenouil
@@ -8290,10 +10021,43 @@ baies
 fruits à pépins
 raisins
 pommes de terre
-fruits à noyau
-fruits à pépins
+thé
+céréales
+fruits
+graines oléagineuses
 légumes
+raisins
 
+58
+
+3
+
+4
+
+5
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+0.004
+
+0.002
+0.01
+0.1
+0.1
+0.01
+0.01
+0.01
+1
+0.5
+0.3
+0.3
+0.3
+0.3
+0.3
+0.2
 0.2
 0.2
 0.1
@@ -8305,15 +10069,52 @@ légumes
 0.02
 0.5
 0.01
-0.3
-0.3
-0.3
+0.1
+0.05
+0.05
+0.05
+0.05
+3
 
-Flucythrinate
-Flucythrinate
-Flucythrinate
-Flucythrinate
-Flucythrinate
+6
+Remarques
+
+exprimé sur la
+préparation telle
+que consommée;
+somme de fipronil
+et de fipronil-désulfinyl, exprimée
+en fipronil
+sauf maïs
+
+sauf fruits à coque
+
+sauf fraises
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+5
+
 Fludioxonil
 Fludioxonil
 Fludioxonil
@@ -8328,17 +10129,28 @@ Fludioxonil
 Fludioxonil
 Fludioxonil
 Flufenacet
+Flufenacet
+Flufenacet
+Flumioxazin
+Flumioxazin
+Flumioxazin
 Flumioxazin
 Fluoroglicofène
+Fluorure de sulfuryle
+Fluorure de sulfuryle
+Fluoxastrobin
+Fluoxastrobin
+Fluoxastrobin
+Fluoxastrobin
+Flupyrsulfuron-methyl
 Flupyrsulfuron-methyl
 Fluquinconazole
 Fluquinconazole
+Fluquinconazole
+Fluquinconazole
+Fluquinconazole
+Fluquinconazole
 
-I
-I
-I
-I
-I
 F
 F
 F
@@ -8346,7 +10158,7 @@ F
 F
 F
 F/B
-F/B
+F
 F
 F
 F
@@ -8356,39 +10168,61 @@ H
 H
 H
 H
+H
+H
+H
+H
+V
+V
+F/B
+F/B
+F/B
+F/B
+H
+H
+F
+F
+F
+F
 F
 F
 
-pommes de terre
-thé
-baies
-céréales
-graines de colza
-raisins
+salade
+fraises
 framboises
 mûres
-salade
 aubergines
 concombres
-fraises
 fruits à noyau
 tomates
 vin
 haricots
 oignons
+pois
+céréales
+pommes de terre
+céréales
+fèves de soja
+graines oléagineuses
+céréales
+fruits
+légumes
 céréales
 céréales
-raisins
-céréales
+produits céréaliers
+orge
+blé
+seigle
+triticale
+graines oléagineuses
 céréales
 fruits à pépins
 blé
+orge
+seigle
+triticale
+céréales
 
-0.1
-0.1
-0.05
-0.05
-0.05
 3
 1
 1
@@ -8398,18 +10232,208 @@ blé
 0.5
 0.5
 0.5
-0.5
 0.1
 0.05
+0.05
 0.02
+0.1
+0.05
+0.05
+0.1
+0.05
 0.05
 0.05
 0.005
+0.01
+0.01
+0.5
+0.05
+0.05
+0.05
+0.05
 0.02
 0.2
 0.1
+0.1
+0.1
+0.1
+0.05
 
-48
+Flurenol
+Flurenol
+Flurenol
+
+H
+H
+H
+
+baies
+céréales
+fruits à noyau
+
+0.05
+0.05
+0.05
+
+6
+Remarques
+
+sauf blé, orge,
+seigle, triticale
+
+59
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Flurenol
+Flurochloridone
+Flurochloridone
+Fluroxypyr
+
+H
+H
+H
+H
+
+fruits à pépins
+graines de tournesol
+pommes de terre
+avoine
+
+0.05
+0.05
+0.05
+0.1
+
+Fluroxypyr
+
+H
+
+blé
+
+0.1
+
+Fluroxypyr
+
+H
+
+orge
+
+0.1
+
+Fluroxypyr
+
+H
+
+seigle
+
+0.1
+
+Fluroxypyr
+
+H
+
+triticale
+
+0.1
+
+Fluroxypyr
+
+H
+
+céréales
+
+0.05
+
+Fluroxypyr
+
+H
+
+fruits
+
+0.05
+
+Fluroxypyr
+
+H
+
+graines oléagineuses
+
+0.05
+
+Fluroxypyr
+
+H
+
+légumes
+
+0.05
+
+Fluroxypyr
+
+H
+
+légumineuses séchées
+
+0.05
+
+Flusilazole
+Flusilazole
+Flusilazole
+Flusilazole
+Flusilazole
+Flutolanil
+Flutriafol
+Flutriafol
+Folpet
+
+F
+F
+F
+F
+F
+F/B
+F
+F
+F
+
+fruits à pépins
+raisins
+bananes
+céréales
+graines de colza
+pommes de terre
+céréales
+betteraves sucrières
+aubergines
+
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+0.1
+0.02
+3
+
+60
 
 3
 
@@ -8420,14 +10444,42 @@ blé
 6
 Remarques
 
-sauf fraises
+y compris ses
+esters, exprimés en
+fluroxypyr
+y compris ses
+esters, exprimés en
+fluroxypyr
+y compris ses
+esters, exprimés en
+fluroxypyr
+y compris ses
+esters, exprimés en
+fluroxypyr
+y compris ses
+esters, exprimés en
+fluroxypyr
+autres; y compris
+ses esters, exprimés en fluroxypyr
+y compris ses
+esters, exprimés en
+fluroxypyr
+y compris ses
+esters, exprimés en
+fluroxypyr
+y compris ses
+esters, exprimés en
+fluroxypyr
+y compris ses
+esters, exprimés en
+fluroxypyr
 
-sauf pommes de
-terre
+seul ou avec
+captane
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -8449,81 +10501,8 @@ mg/kg
 
 5
 
-Fluquinconazole
-Fluquinconazole
-Flurenol
-Flurenol
-Flurenol
-Flurenol
-Flurochloridone
-Flurochloridone
-Fluroxypyr
-
-F
-F
-H
-H
-H
-H
-H
-H
-H
-
-seigle
-céréales
-baies
-céréales
-fruits à noyau
-fruits à pépins
-graines de tournesol
-pommes de terre
-céréales
-
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.1
-
-Flusilazole
-Flusilazole
-Flusilazole
-Flusilazole
-Flusilazole
-Flutriafol
-Flutriafol
-Folpet
-
-F
-F
-F
-F
-F
-F
-F
-F
-
-fruits à pépins
-raisins
-bananes
-céréales
-graines de colza
-céréales
-betteraves sucrières
-aubergines
-
-0.1
-0.1
-0.05
-0.05
-0.05
-0.1
-0.02
-3
+6
+Remarques
 
 Folpet
 
@@ -8597,60 +10576,6 @@ fruits
 
 0.1
 
-6
-Remarques
-
-sauf blé, seigle
-
-provenant de
-l’utilisation de
-fluroxypyr-meptyl
-
-seul ou avec
-captane
-seul ou avec
-captane
-seul ou avec
-captane
-seul ou avec
-captane
-seul ou avec
-captane
-seul ou avec
-captane
-seul ou avec
-captane
-seul ou avec
-captane
-seul ou avec
-captane
-sauf baies, fruits à
-noyau, fruits à
-pépins; seul ou avec
-captane
-
-49
-
-817.021.23
-
-Police des denrées alimentaires et de divers objets usuels
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Remarques
-
 Folpet
 
 F
@@ -8659,6 +10584,26 @@ légumes
 
 0.1
 
+seul ou avec
+captane
+seul ou avec
+captane
+seul ou avec
+captane
+seul ou avec
+captane
+seul ou avec
+captane
+seul ou avec
+captane
+seul ou avec
+captane
+seul ou avec
+captane
+sauf baies, fruits
+à noyau, fruits
+à pépins; seul ou
+avec captane
 sauf aubergines,
 haricots, poireaux,
 pois, salade,
@@ -8672,6 +10617,14 @@ Fonofos
 Fonofos
 Fonofos
 Foramsulfuron
+Foramsulfuron
+Foramsulfuron
+Foramsulfuron
+Foramsulfuron
+Formothion
+Formothion
+Formothion
+Formothion
 Formothion
 Formothion
 Formothion
@@ -8683,6 +10636,14 @@ I
 I
 I
 H
+H
+H
+H
+H
+I
+I
+I
+I
 I
 I
 I
@@ -8693,10 +10654,18 @@ fraises
 petits radis
 raisins
 salade
-maïs
-agrumes
+céréales
+fruits
+graines oléagineuses
+légumes
+légumineuses séchées
+fruits à coque
+graines oléagineuses
+thé
+céréales
 fruits
 légumes
+légumineuses séchées
 
 0.05
 0.05
@@ -8705,51 +10674,95 @@ légumes
 0.05
 0.05
 0.01
-0.2
-0.1
-0.1
+0.01
+0.01
+0.01
+0.01
+0.05
+0.05
+0.05
+0.02
+0.02
+0.02
+0.02
+
+sauf fruits à coque
+
+61
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Remarques
 
 Fosetyl-aluminium
-Fosetyl-aluminium
-Fosetyl-aluminium
-Fosetyl-aluminium
-Fosetyl-aluminium
-Fosetyl-aluminium
-Fosetyl-aluminium
-Fosetyl-aluminium
 
 F
-F
-F
-F
-F
-F
-F
-F
 
-agrumes
-chicorée Witloof
-concombres
-fraises
-raisins
-salade
-framboises
 agrumes
 
 50
-25
-25
-25
-25
-25
-4
-1.5
 
 Fosetyl-aluminium
 
 F
 
-chicorée Witloof
+raisins
+
+50
+
+Fosetyl-aluminium
+
+F
+
+concombres
+
+25
+
+Fosetyl-aluminium
+
+F
+
+fraises
+
+25
+
+Fosetyl-aluminium
+
+F
+
+salade
+
+25
+
+Fosetyl-aluminium
+
+F
+
+framboises
+
+4
+
+Fosetyl-aluminium
+
+F
+
+agrumes
 
 1.5
 
@@ -8792,6 +10805,19 @@ F
 framboises
 
 0.2
+
+acide phosphonique
+acide phosphonique
+acide phosphonique
+acide phosphonique
+acide phosphonique
+acide phosphonique
+acide O-éthylphosphonique
+acide O-éthylphosphonique
+acide O-éthylphosphonique
+acide O-éthylphosphonique
+acide O-éthylphosphonique
+acide O-éthylphosphonique
 
 Fuberidazole
 Furathiocarb
@@ -8805,20 +10831,54 @@ I
 I
 I
 
+0.05
+0.1
+0.1
+0.1
+0.05
+
+Glufosinate
+Glufosinate
+Glufosinate
+Glufosinate
+
+H
+H
+H
+H
+
 céréales
 brocolis
 choux-fleurs
 thé
 denrées alimentaires
 végétales
+pommes de terre
+betteraves sucrières
+fruits
+légumes
 
+Glufosinate
+Glufosinate
+Glyphosate
+Glyphosate
+
+H
+H
+H
+H
+
+maïs
+vin
+champignons sauvages
+avoine
+
+0.05
 0.05
 0.1
 0.1
-0.1
-0.05
 
-50
+62
 
 3
 
@@ -8828,29 +10888,22 @@ végétales
 
 6
 
-sauf agrumes
+autres
+
+0.5
+0.05
+0.05
+0.05
+
 sauf pommes de
 terre
-acide phosphonique
-acide phosphonique
-acide phosphonique
-acide phosphonique
-acide phosphonique
-acide phosphonique
-acide phosphonique
-acide O-éthylphosphonique
-acide O-éthylphosphonique
-acide O-éthylphosphonique
-acide O-éthylphosphonique
-acide O-éthylphosphonique
-acide O-éthylphosphonique
-acide O-éthylphosphonique
 
-autres
+50
+20
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -8861,64 +10914,14 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
-3
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Glufosinate
-Glufosinate
-Glufosinate
-Glufosinate
-
-H
-H
-H
-H
-
-pommes de terre
-betteraves sucrières
-fruits
-légumes
-
-0.5
-0.05
-0.05
-0.05
-
-Glufosinate
-Glufosinate
-Glyphosate
-Glyphosate
-Glyphosate
-Glyphosate
 Glyphosate
 
 H
-H
-H
-H
-H
-H
-H
 
-maïs
-vin
-champignons sauvages
-avoine
-orge
-sorgho
 fèves de soja
 
-0.05
-0.05
-0.1
-0.1
-0.1
-0.1
-
+Glyphosate
+Glyphosate
 Glyphosate
 Glyphosate
 Glyphosate
@@ -8940,7 +10943,11 @@ H
 H
 H
 H
+H
+H
 
+orge
+sorgho
 graines de colza
 graines de coton
 graines de lin
@@ -8959,46 +10966,35 @@ olives
 0.1
 0.1
 0.1
+0.1
+0.1
 3
 2
 2
 
 Glyphosate
-H
 Glyphosate
-H
 Guazatine
-F
 Haloxyfop
-H
 Haloxyfop
-H
 Haloxyfop
-H
 Haloxyfop
-H
 Haloxyfop
-H
 Haloxyfop
-H
 Haloxyfop
-H
-HCH (isomère gamma- I
-HCH, lindane)
-HCH (isomère gamma- I
-HCH, lindane)
+Haloxyfop
 
-fruits
-légumes
-céréales
-betteraves sucrières
-huile de colza
-graines de colza
-légumes
-baies
-fruits à noyau
-fruits à pépins
-légumes-feuilles
+H
+H
+F
+H
+H
+H
+H
+H
+H
+H
+H
 
 0.1
 0.1
@@ -9011,62 +11007,40 @@ légumes-feuilles
 0.02
 0.02
 
-viande de mouton
+Haloxyfop
 
-4
+H
 
-5
+fruits
+légumes
+céréales
+betteraves sucrières
+huile de colza
+graines de colza
+légumes
+baies
+fruits à noyau
+fruits à pépins
+préparations à base de
+céréales et autres
+aliments pour bébés
+préparations pour
+nourrissons et préparations de suite
+viande de volaille
+beurre de cacao
 
-6
-Remarques
+0.25
 
-sauf pommes de
-terre
+masse de cacao
 
-50
-20
-20
-20
-20
+0.25
 
-sèches; somme de
-glyphosate et
-AMPA (acide
-aminométhyl-phosphonique); calculé
-en glyphosate
-
-10
-10
-10
-10
-5
-5
-5
-séchées
-séchés
-pour la production
-d’huile
-
-2
-2
-
-exprimé sur la
-matière grasse
-
-51
-
-817.021.23
-
-Police des denrées alimentaires et de divers objets usuels
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
+HCH (isomère gamma- I
+HCH, lindane)
+HCH (isomère gamma- I
+HCH, lindane)
+HCH (isomère gamma- I
+HCH, lindane)
 
 3
 
@@ -9079,32 +11053,63 @@ tolérance limite
 mg/kg
 mg/kg
 
-HCH (isomère gamma- I
-HCH, lindane)
-HCH (isomère gamma- I
-HCH, lindane)
+20
 
-fruits
+6
+Remarques
+
+séchées, somme de
+glyphosate et
+AMPA (acide
+aminométhylphosphonique),
+calculé en glyphosate
+
+20
+20
+10
+10
+10
+10
+5
+5
+5
+séchés
+séchés
+pour la production
+d’huile
+
+0.003
+0.003
+0.7
+
+exprimé sur la
+préparation telle
+que consommée
+exprimé sur la
+préparation telle
+que consommée
+exprimé sur la
+matière grasse
+exprimé sur la
+matière grasse
+exprimé sur la
+matière grasse
+
+63
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
 
 1
 
-légumes
+2
 
-1
+Substance active
 
-HCH (isomère gamma- I
-HCH, lindane)
+Domai- Denrées alimentaires
+ne d’application
 
-viandes
-
-1
-
-HCH (isomère gamma- I
-HCH, lindane)
-HCH (isomère gamma- I
-HCH, lindane)
-HCH (isomère gamma- I
-HCH, lindane)
 HCH (isomère gamma- I
 HCH, lindane)
 HCH (isomère gamma- I
@@ -9133,48 +11138,36 @@ gamma-HCH)
 HCH (somme de tous I
 les isomères sans
 gamma-HCH)
+HCH (somme de tous I
+les isomères sans
+gamma-HCH)
+HCH (somme de tous I
+les isomères sans
+gamma-HCH)
+HCH (somme de tous I
+les isomères sans
+gamma-HCH)
+HCH (somme de tous I
+les isomères sans
+gamma-HCH)
+HCH (somme de tous I
+les isomères sans
+gamma-HCH)
 
-fruits à noyau
+64
 
-0.5
+3
 
-raisins
+4
 
-0.5
+5
 
-tomates
-
-0.5
-
-beurre de cacao
-
-0.25
-
-masse de cacao
-
-0.25
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
 
 huile de germe de blé
-
-0.2
-
-lait et produits laitiers
-
-0.2
-
-plantes à infusion
-
-0.2
-
-thé
-
-0.2
-
-carottes
-
-0.1
-
-céréales
 
 0.1
 
@@ -9182,35 +11175,49 @@ oeufs
 
 0.1
 
-graines de colza
+plantes à infusion
+
+0.1
+
+thé
 
 0.05
 
-produits céréaliers
+lait et produits laitiers
 
-0.05
+0.025
 
-52
+viandes
+
+0.02
+
+céréales
+
+0.01
+
+fruits
+
+0.01
+
+graines oléagineuses
+
+0.01
+
+légumes
+
+0.01
+
+légumineuses séchées
+
+0.01
 
 6
 Remarques
 
-sauf fruits à noyau,
-raisins
-sauf carottes,
-légumes-feuilles,
-pommes de terre,
-tomates
+exprimé sur la
+matière grasse
 sauf poissons,
-viande d’ovins;
-exprimé sur la
-matière grasse
-
-exprimé sur la
-matière grasse
-exprimé sur la
-matière grasse
-
+viande de volaille;
 exprimé sur la
 matière grasse
 
@@ -9218,16 +11225,49 @@ morilles
 
 1
 
+exprimé sur la
+matière sèche
+
 épices
 
 0.5
 
+viandes
+
+0.3
+
+champignons sauvages
+
+0.2
+
+plantes à infusion
+
+0.2
+
+lait et produits laitiers
+
+0.175
+
+exprimé sur la
+matière grasse
+
+beurre de cacao
+
+0.1
+
+exprimé sur la
+matière grasse
+
+sauf poissons;
+exprimé sur la
+matière grasse
+sauf morilles;
 exprimé sur la
 matière sèche
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -9269,9 +11309,6 @@ HCH (somme de tous
 les isomères sans
 gamma-HCH)
 HCH (somme de tous
-les isomères sans
-gamma-HCH)
-HCH (somme de tous
 les isomères)
 HCH (somme de tous
 les isomères)
@@ -9285,57 +11322,12 @@ HCH (somme de tous
 les isomères)
 HCH (somme de tous
 les isomères)
-
-I
-
-viandes
-
-0.3
-
-I
-
-champignons sauvages
-
-0.2
-
-I
-
-plantes à infusion
-
-0.2
-
-I
-
-thé
-
-0.2
-
-I
-
-lait et produits laitiers
-
-0.175
-
-exprimé sur la
-matière grasse
-
-I
-
-beurre de cacao
-
-0.1
-
-exprimé sur la
-matière grasse
 
 I
 
 masse de cacao
 
 0.1
-
-exprimé sur la
-matière grasse
 
 I
 
@@ -9351,6 +11343,36 @@ céréales
 
 I
 
+graines oléagineuses
+
+0.02
+
+I
+
+thé
+
+0.02
+
+I
+
+fruits
+
+0.01
+
+I
+
+légumes
+
+0.01
+
+I
+
+légumineuses séchées
+
+0.01
+
+I
+
 foie de poisson
 
 0.5
@@ -9394,7 +11416,8 @@ les isomères)
 
 I
 
-Heptachlore / Heptachlore époxyde
+Heptachlore/Heptachlore époxyde
+Heptachlore/Heptachlore époxyde
 
 I
 
@@ -9404,6 +11427,12 @@ aliments pour bébés
 préparations pour
 nourrissons et préparations de suite
 foie de poisson
+
+I
+
+oeufs de poisson
+
+0.2
 
 Valeur de Valeur
 tolérance limite
@@ -9416,12 +11445,8 @@ mg/kg
 6
 Remarques
 
-sauf poissons;
 exprimé sur la
 matière grasse
-sauf morilles;
-exprimé sur la
-matière sèche
 
 exprimé sur la
 partie comestible
@@ -9438,12 +11463,13 @@ exprimé sur la
 préparation telle
 que consommée
 calculé en heptachlore
+calculé en heptachlore
 
-53
+65
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -9454,14 +11480,7 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
-Heptachlore / Heptachlore époxyde
-Heptachlore / Heptachlore époxyde
-
-I
-
-oeufs de poisson
-
-0.2
+Heptachlore/Heptachlore époxyde
 
 I
 
@@ -9469,7 +11488,7 @@ viandes
 
 0.2
 
-Heptachlore / Heptachlore époxyde
+Heptachlore/Heptachlore époxyde
 
 I
 
@@ -9477,7 +11496,13 @@ lait et produits laitiers
 
 0.1
 
-Heptachlore / Heptachlore époxyde
+Heptachlore/Heptachlore époxyde
+
+I
+
+beurre de cacao
+
+Heptachlore/Heptachlore époxyde
 
 I
 
@@ -9485,7 +11510,7 @@ crustacés
 
 0.05
 
-Heptachlore / Heptachlore époxyde
+Heptachlore/Heptachlore époxyde
 
 I
 
@@ -9493,7 +11518,13 @@ I
 
 0.05
 
-Heptachlore / Heptachlore époxyde
+Heptachlore/Heptachlore époxyde
+
+I
+
+masse de cacao
+
+Heptachlore/Heptachlore époxyde
 
 I
 
@@ -9501,7 +11532,7 @@ mollusques
 
 0.05
 
-Heptachlore / Heptachlore époxyde
+Heptachlore/Heptachlore époxyde
 
 I
 
@@ -9509,53 +11540,18 @@ poissons
 
 0.05
 
-Heptachlore / Heptachlore époxyde
-Heptachlore / Heptachlore époxyde
+Heptachlore/Heptachlore époxyde
+Heptachlore/Heptachlore époxyde
+Heptachlore/Heptachlore époxyde
+Heptachlore/Heptachlore époxyde
+Heptachlore/Heptachlore époxyde
+Heptachlore/Heptachlore époxyde
 
 I
 
 oeufs
 
 0.02
-
-I
-
-préparations à base de
-céréales et autres
-aliments pour bébés
-
-0.002
-
-0.004
-
-Heptachlore / Heptachlore époxyde
-
-I
-
-préparations pour
-0.002
-nourrissons et préparations de suite
-
-0.004
-
-Heptachlore / Heptachlore époxyde
-
-I
-
-beurre de cacao
-
-0.05
-
-Heptachlore / Heptachlore époxyde
-
-I
-
-masse de cacao
-
-0.05
-
-Heptachlore / Heptachlore époxyde
-Heptachlore / Heptachlore époxyde
 
 I
 
@@ -9568,95 +11564,6 @@ I
 céréales
 
 0.01
-
-54
-
-3
-
-4
-
-5
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-6
-Remarques
-
-calculé en heptachlore
-sauf poissons;
-exprimé sur la
-matière grasse;
-calculé en heptachlore
-calculé en heptachlore; exprimé sur
-la matière grasse
-exprimé sur la
-partie comestible;
-calculé en heptachlore
-exprimé sur la
-partie comestible;
-calculé en heptachlore
-exprimé sur la
-partie comestible;
-calculé en heptachlore
-exprimé sur la
-partie comestible;
-calculé en heptachlore
-calculé en heptachlore
-exprimé sur la
-préparation telle
-que consommée;
-calculé en heptachlore
-exprimé sur la
-préparation telle
-que consommée;
-calculé en heptachlore
-calculé en heptachlore; exprimé sur
-la matière grasse
-calculé en heptachlore; exprimé sur
-la matière grasse
-calculé en heptachlore
-calculé en heptachlore
-
-817.021.23
-
-Substances étrangères et composants
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-3
-
-4
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Remarques
-
-Heptachlore / Heptachlore époxyde
-Heptachlore / Heptachlore époxyde
-Heptachlore / Heptachlore époxyde
-Heptenophos
-Heptenophos
-Heptenophos
-Heptenophos
-Heptenophos
-Heptenophos
-Heptenophos
-Hexachlorobenzene
-Hexachlorobenzene
-Hexachlorobenzene
 
 I
 
@@ -9672,13 +11579,106 @@ légumes
 
 I
 
+préparations à base de
+céréales et autres
+aliments pour bébés
+
+66
+
+3
+
+4
+
+5
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+0.05
+
+0.05
+
+0.003
+
+6
+Remarques
+
+sauf poissons;
+exprimé sur la
+matière grasse; calculé en heptachlore
+exprimé sur la
+matière grasse; calculé en heptachlore
+exprimé sur la
+matière grasse; calculé en heptachlore
+exprimé sur la
+partie comestible;
+calculé en heptachlore
+exprimé sur la
+partie comestible;
+calculé en heptachlore
+exprimé sur la
+matière grasse; calculé en heptachlore
+exprimé sur la
+partie comestible;
+calculé en heptachlore
+exprimé sur la
+partie comestible;
+calculé en heptachlore
+calculé en heptachlore
+calculé en heptachlore
+calculé en heptachlore
+calculé en heptachlore
+calculé en heptachlore
+exprimé sur la
+préparation telle
+que consommée;
+calculé en heptachlore
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+5
+
+Heptachlore/Heptachlore époxyde
+
+I
+
+préparations pour
+nourrissons et préparations de suite
+
+Heptachlore/Heptachlore époxyde
+Heptenophos
+Heptenophos
+Heptenophos
+Heptenophos
+Heptenophos
+Heptenophos
+Heptenophos
+Hexachlorobenzene
+Hexachlorobenzene
+Hexachlorobenzene
+
+I
+
 produits céréaliers
 
 0.002
-
-calculé en heptachlore
-calculé en heptachlore
-calculé en heptachlore
 
 I
 I
@@ -9775,35 +11775,50 @@ masse de cacao
 
 0.03
 
-Hexachlorobenzene
+Hexachlorobenzène
+
+F
+
+graines oléagineuses
+
+0.02
+
 Hexachlorobenzene
 Hexachlorobenzene
 Hexachlorobenzene
 Hexachlorobenzene
 
-F
 F
 F
 F
 F
 
 oeufs
-céréales
-produits céréaliers
 thé
-préparations à base de
-céréales et autres
-aliments pour bébés
+céréales
+fruits
 
+0.02
 0.02
 0.01
 0.01
-0.01
-0.004
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+0.003
 
 0.1
 
-5
+Remarques
+
+exprimé sur la
+préparation telle
+que consommée;
+calculé en heptachlore
+calculé en heptachlore
 
 0.5
 0.5
@@ -9835,16 +11850,14 @@ exprimé sur la
 matière grasse
 exprimé sur la
 matière grasse
+sauf graines de
+courges
 
-exprimé sur la
-préparation telle
-que consommée
-
-55
+67
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -9855,61 +11868,43 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
+3
+
+Hexachlorobenzene
+Hexachlorobenzene
+Hexachlorobenzene
 Hexachlorobenzene
 
 F
+F
+F
+F
+
+Hexachlorobenzène
+
+F
 
 Hexaconazole
 Hexaconazole
 Hexaconazole
 Hexaconazole
-Hexaflumuron
-Hexaflumuron
-Hexythiazox
-Hexythiazox
-Hexythiazox
-Hydrazide maléique
-Hydrazide maléique
-Hydrazide maléique
-Hydrazide maléique
-Imazalil
-Imazalil
-Imazalil
-Imazalil
-Imazalil
-Imazalil
-Imazalil
-Imazalil
-Imazalil
-Imazalil
-Imazalil
-Imazalil
-Imazalil
-Imazamox
-Imazamox
-Imazamox
-Imidaclopride
-Imidaclopride
-Imidaclopride
-Indoxacarb
-Indoxacarb
-Indoxacarb
-Indoxacarb
-Indoxacarb
+Hexaconazole
+Hexaconazole
+Hexaconazole
+Hexaconazole
+Hexaconazole
+Hexaconazole
+Hexaconazole
+Hexaconazole
+Hexaconazole
+Hexaconazole
+
+4
 
 F
 F
 F
 F
-I
-I
-A
-A
-A
-R
-R
-R
-R
 F
 F
 F
@@ -9920,31 +11915,82 @@ F
 F
 F
 F
-F
-F
-F
-H
-H
-H
-I
-I/B
-I/B
-I
-I
-I
-I
-I
 
-56
-
-3
-
+légumes
+légumineuses séchées
+produits céréaliers
+préparations à base de
+céréales et autres
+aliments pour bébés
 préparations pour
-nourrissons et préparations de suite
-céréales
-fruits à pépins
+nourrissons et
+préparations de suite
+fraises
+bananes
+blé
 légumes-bulbes
+orge
+poires
+pommes
+raisins
 tomates
+fruits à coque
+graines oléagineuses
+thé
+céréales
+fruits
+
+0.2
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+0.05
+0.02
+0.02
+
+Hexaconazole
+
+F
+
+légumes
+
+0.02
+
+Hexaflumuron
+Hexaflumuron
+Hexythiazox
+Hexythiazox
+Hexythiazox
+Hydrazide maléique
+Hydrazide maléique
+Hydrazide maléique
+Hydrazide maléique
+Imazalil
+Imazalil
+Imazalil
+Imazalil
+
+I
+I
+A
+A
+A
+R
+R
+R
+R
+F
+F
+F
+F
+
 fruits à pépins
 pommes de terre
 baies
@@ -9954,10 +12000,148 @@ pommes de terre
 carottes
 panais
 oignons
-pommes de terre
 agrumes
 fruits à pépins
+pommes de terre
 bananes
+
+0.5
+0.02
+0.05
+0.05
+0.05
+
+68
+
+5
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+0.01
+0.01
+0.01
+0.003
+0.003
+
+Remarques
+
+exprimé sur la
+préparation telle
+que consommée
+exprimé sur la
+préparation telle
+que consommée
+
+sauf blé, orge
+sauf bananes,
+fraises, fruits
+à coque, poires,
+pommes, raisins
+sauf légumesbulbes, tomates
+
+50
+30
+30
+10
+5
+5
+0.02
+2
+
+6
+
+5
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+5
+
+Imazalil
+Imazalil
+Imazalil
+Imazalil
+Imazalil
+Imazalil
+Imazalil
+Imazalil
+Imazalil
+Imazamox
+Imazamox
+Imazamox
+Imazamox
+Imazamox
+Imidaclopride
+Imidaclopride
+Imidaclopride
+Imidaclopride
+Indoxacarb
+Indoxacarb
+Indoxacarb
+Indoxacarb
+Indoxacarb
+Indoxacarb
+Indoxacarb
+Iodofenphos
+Iodofenphos
+Iodosulfuron-methylsodium
+Ioxynil
+Ioxynil
+Ioxynil
+Ioxynil
+Iprodione
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+H
+H
+H
+H
+H
+I
+I/B
+I/B
+I/B
+I
+I
+I
+I
+I
+I
+I
+I/V
+I
+H
+
 melons
 tomates
 cucurbitacées
@@ -9967,53 +12151,26 @@ fruits
 graines oléagineuses
 légumes
 légumineuses séchées
-fèves de soja
-haricots
-pois
+céréales
+fruits
+graines oléagineuses
+légumes
+légumineuses séchées
 fruits à pépins
 betteraves sucrières
+graines de colza
 maïs
 brocolis
 choux-fleurs
 fruits à pépins
 raisins
 choux pommés
+cerises
+quetsches
+denrées non spécifiées
+lait
+céréales
 
-4
-
-5
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-0.004
-
-6
-Remarques
-
-exprimé sur la
-préparation telle
-que consommée
-
-0.1
-0.1
-0.1
-0.1
-0.5
-0.02
-0.05
-0.05
-0.05
-50
-30
-30
-10
-0.02
-5
-5
-2
 2
 0.5
 0.2
@@ -10027,6 +12184,9 @@ que consommée
 0.05
 0.05
 0.05
+0.05
+0.05
+0.01
 0.01
 0.01
 0.5
@@ -10034,61 +12194,6 @@ que consommée
 0.5
 0.5
 0.3
-
-5
-
-sauf melons
-
-autres
-autres
-
-817.021.23
-
-Substances étrangères et composants
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-3
-
-4
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-5
-
-Indoxacarb
-Indoxacarb
-Iodofenphos
-Iodofenphos
-Iodosulfuron-methylsodium
-Ioxynil
-Ioxynil
-Ioxynil
-Ioxynil
-Iprodione
-
-I
-I
-I
-I/V
-H
-
-cerises
-quetsches
-lait
-denrées non spécifiées
-céréales
-
 0.2
 0.1
 0.05
@@ -10123,6 +12228,49 @@ F
 fines herbes
 fruits à pépins
 salade
+
+6
+Remarques
+
+sauf melons
+
+autres
+autres
+
+O-analogue inclus
+O-analogue inclus
+
+10
+10
+10
+10
+
+sauf baies
+sauvages, fruits de
+ronces
+
+sauf chicorée
+Witloof
+
+69
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
 
 Iprodione
 Iprodione
@@ -10205,7 +12353,37 @@ Iprodione
 Iprodione
 Iprodione
 Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
 
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
 F
 F
 F
@@ -10217,104 +12395,6 @@ vin
 orge
 pois
 betteraves rouges
-
-2
-2
-1
-1
-0.5
-
-6
-Remarques
-
-O-analogue inclus
-O-analogue inclus
-
-10
-10
-10
-10
-
-sauf baies
-sauvages, fruits de
-ronces
-
-sauf chicorée
-Witloof
-
-non écossés
-sauf oignon de
-printemps
-
-sauf courges,
-melons, pastèques
-
-non écossés
-
-57
-
-817.021.23
-
-Police des denrées alimentaires et de divers objets usuels
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-Iprodione
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
 blé
 choux de Bruxelles
 graines de colza
@@ -10330,112 +12410,29 @@ choux-raves
 graines de lin
 panais
 raifort
-thé
-brocolis
-choux-fleurs
-céréales
-fruits
-graines oléagineuses
 
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.3
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-0.02
-0.02
-0.02
-
-Iprodione
-Iprovalicarb
-Iprovalicarb
-Isazofos
-Isoproturon
-Isoxaflutole
-Kresoxim-methyl
-Kresoxim-methyl
-Kresoxim-methyl
-Kresoxim-methyl
-
-F
-F
-F
-I
-H
-H
-F
-F
-F
-F
-
-légumes
-raisins
-vin
-maïs
-céréales
-maïs
-baies
-poivrons
-aubergines
-cucurbitacées
-
-0.02
+2
 2
 1
-0.02
-0.05
-0.02
-1
 1
 0.5
 0.5
-
-Kresoxim-methyl
-Kresoxim-methyl
-Kresoxim-methyl
-Kresoxim-methyl
-Kresoxim-methyl
-Kresoxim-methyl
-Kresoxim-methyl
-
-F
-F
-F
-F
-F
-F
-F
-
-tomates
-courges
-fraises
-fruits à pépins
-melons
-olives
-pastèques
-
 0.5
+0.5
+0.3
+0.3
+0.3
+0.3
 0.2
 0.2
 0.2
 0.2
-0.2
-0.2
+0.1
+0.1
+0.1
+0.1
 
-58
+70
 
 3
 
@@ -10446,22 +12443,20 @@ pastèques
 6
 Remarques
 
-écossés
-
-sauf blé, orge, riz
-autres
-sauf graines de
-colza, graines de lin
-autres
-
-sauf fraises
+non écossés
+sauf oignons de
+printemps
 
 sauf courges,
 melons, pastèques
 
+non écossés
+
+écossés
+
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -10483,10 +12478,209 @@ mg/kg
 
 5
 
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+Iprodione
+
+F
+F
+F
+F
+F
+F
+
+thé
+brocolis
+choux-fleurs
+céréales
+fruits
+graines oléagineuses
+
+0.1
+0.05
+0.05
+0.02
+0.02
+0.02
+
+Iprodione
+Iprovalicarb
+Iprovalicarb
+Iprovalicarb
+Iprovalicarb
+Iprovalicarb
+Iprovalicarb
+Iprovalicarb
+
+F
+F
+F
+F
+F
+F
+F
+F
+
+légumes
+raisins
+salade
+tomates
+vin
+melons
+pastèques
+cucurbitacées
+
+0.02
+2
+1
+1
+1
+0.2
+0.2
+0.1
+
+Iprovalicarb
+Iprovalicarb
+Iprovalicarb
+Iprovalicarb
+Iprovalicarb
+Iprovalicarb
+
+F
+F
+F
+F
+F
+F
+
+graines oléagineuses
+oignons
+thé
+céréales
+fruits
+légumes
+
+0.1
+0.1
+0.1
+0.05
+0.05
+0.05
+
+Isazofos
+Isoproturon
+Isoproturon
+Isoproturon
+Isoproturon
+Isoproturon
+Isoxaflutole
 Kresoxim-methyl
 Kresoxim-methyl
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
+Kresoxim-methyl
+Kresoxim-methyl
+
+I
+H
+H
+H
+H
+H
+H
+F
+F
+F
+F
+
+maïs
+graines oléagineuses
+céréales
+fruits
+légumes
+légumineuses séchées
+maïs
+baies
+poivrons
+aubergines
+cucurbitacées
+
+0.02
+0.1
+0.05
+0.05
+0.05
+0.05
+0.02
+1
+1
+0.5
+0.5
+
+Kresoxim-methyl
+Kresoxim-methyl
+Kresoxim-methyl
+
+F
+F
+F
+
+tomates
+courges
+fruits à pépins
+
+0.5
+0.2
+0.2
+
+6
+Remarques
+
+sauf blé, orge, riz
+autres
+sauf graines de
+colza, graines de
+lin
+autres
+
+sauf melons,
+pastèques
+
+sauf raisins
+sauf cucurbitacées,
+salade, oignons,
+tomates
+
+sauf courges,
+melons, pastèques
+
+71
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Kresoxim-methyl
+Kresoxim-methyl
+Kresoxim-methyl
+Kresoxim-methyl
+Kresoxim-methyl
+Kresoxim-methyl
 Lambda-Cyhalothrine
 Lambda-Cyhalothrine
 Lambda-Cyhalothrine
@@ -10502,8 +12696,10 @@ Lambda-Cyhalothrine
 
 F
 F
-I
-I
+F
+F
+F
+F
 I
 I
 I
@@ -10517,38 +12713,75 @@ I
 I
 I
 
+melons
+olives
+pastèques
+betteraves rouges
 betteraves sucrières
 céréales
+choux à feuilles
 fines herbes
 salade
 thé
 aubergines
+champignons sauvages
+épinards
 fraises
-tomates
 céleri en branches
+poireaux
 abricots
-choux pommés
-haricots
-pêches
-pois
-raisins
-baies
+agrumes
 
+0.2
+0.2
+0.2
 0.05
 0.05
+0.05
 1
 1
 1
+1
+0.5
 0.5
 0.5
 0.5
 0.3
+0.3
 0.2
 0.2
+
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+
+I
+I
+I
+I
+
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+
+I
+I
+I
+
+baies et fruits sauvages 0.2
+chou pomme
 0.2
+haricots
 0.2
+pêches (y compris les 0.2
+nectarines et hybrides
+similaires)
+pois
 0.2
+raisins
 0.2
+baies
 0.1
 
 Lambda-Cyhalothrine
@@ -10583,84 +12816,235 @@ légumes à tiges
 0.1
 0.1
 
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
+72
 
-I
-I
+3
 
-légumes-feuilles
-légumes-fruits
+4
 
-0.1
-0.1
-
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
-
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-
-radis
-0.1
-choux de Bruxelles
-0.05
-fruits à coque
-0.05
-orge
-0.05
-agrumes
-0.02
-baies et fruits sauvages 0.02
-betteraves sucrières
-0.02
-céréales
-0.02
-champignons
-0.02
-choux-raves
-0.02
+5
 
 6
 Remarques
 
+sauf oranges,
+pamplemousses,
+pomélos
+
 sauf baies et fruits
 sauvages, fraises,
 raisins
-sauf choux de
-Bruxelles, choux
-pommés, chouxraves
+sauf choux
+à feuilles, chou
+pomme
 sauf abricots,
 pêches
 sauf céleri en
-branches
-sauf choux, salade
-sauf aubergines,
-tomates
-
-sauf orge
-
-59
+branches, poireaux
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+5
+
+6
+Remarques
+
+Lambda-Cyhalothrine
+
+I
+
+légumes-feuilles
+
+0.1
+
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+
+légumes-fruits
+oranges
+pamplemousses
+petits radis
+pomélos
+radis
+fruits à coque
+maïs doux
+oignons de printemps
+orge
+betteraves sucrières
+céréales
+graines oléagineuses
+légumes-bulbes
+
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+0.02
+0.02
+0.02
+0.02
+
+sauf choux à
+feuilles, épinards,
+fines herbes,
+salade
+sauf aubergines
+
+Lambda-Cyhalothrine
+
+I
+
+légumes-racines
+
+0.02
+
+Lambda-Cyhalothrine
+Lambda-Cyhalothrine
+Lenacile
+Lenacile
+Lenacile
+Linuron
+Linuron
+Linuron
+Linuron
+Linuron
+Linuron
+Linuron
+Linuron
+Linuron
+Linuron
+Linuron
+Linuron
+Linuron
+Linuron
+
+I
+I
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+
+légumes-tubercules
+légumineuses séchées
+betteraves sucrières
+fraises
+légumes
+feuilles de céleri
+persil
+céleris-raves
+carottes
+panais
+persil à grosse racine
+céleri en branches
+graines oléagineuses
+haricots
+pois
+céréales
+fruits
+légumes
+légumineuses séchées
+
+0.02
+0.02
+0.1
+0.1
+0.1
+1
+1
+0.5
+0.2
+0.2
+0.2
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+
+sauf orge
+sauf oignons de
+printemps
+sauf petits radis,
+radis
+sauf céleris-raves
+
+autres
+
+73
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -10676,70 +13060,29 @@ tolérance limite
 mg/kg
 mg/kg
 
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
-Lambda-Cyhalothrine
-Lenacile
-Lenacile
-Lenacile
-Linuron
-Linuron
-Linuron
 Lufénuron
 Malathion
 Malathion
 
 I
-I
-I
-I
-I
-H
-H
-H
-H
-H
-H
-I
 I/V
 I
 
-graines oléagineuses
-légumes-bulbes
-légumes-racines
-légumes-tubercules
-oeufs
-betteraves sucrières
-fraises
-légumes
-céréales
-légumes
-raisins
 fruits à pépins
 céréales
 légumes
 
-0.02
-0.02
-0.02
-0.02
-0.02
-0.1
-0.1
-0.1
-0.01
-0.01
-0.01
 0.05
+3
 
+Malathion
 Malathion
 Malathion
 Malathion
 Malathion
 
 I
+I/V
 I/V
 I/V
 I
@@ -10747,19 +13090,37 @@ I
 agrumes
 huile de germe de blé
 semoule de maïs brute
+denrées non spécifiées
 fruits
 
 2
 2
 2
 0.5
+0.5
 
 Malathion
 Malathion
 Malathion
-Malathion
 Mancozèbe
+
+I
+I
+I
+F
+
+légumes-racines
+plantes à infusion
+thé
+
+0.5
+0.5
+0.5
+
 Manèbe
+
+F
+
 MCPA et ester de
 MCPA
 MCPB
@@ -10768,23 +13129,7 @@ MCPB
 Mecarbame
 Mecarbame
 
-I
-I
-I
-I/V
-F
-F
 H
-
-légumes-racines
-plantes à infusion
-thé
-denrées non spécifiées
-
-0.5
-0.5
-0.5
-0.5
 
 céréales
 
@@ -10807,11 +13152,29 @@ Mecoprop
 Mecoprop
 Mecoprop
 Mépanipyrime
+Mépanipyrime
+Mépanipyrime
+Mépanipyrime
+Mépanipyrime
+Mépanipyrime
+Mépanipyrime
+Mépanipyrime
+Mépanipyrime
+Mepronil
 
 H
 H
 H
 H
+F
+F
+F
+F
+F
+F
+F
+F
+F
 F
 
 céréales
@@ -10825,8 +13188,17 @@ céréales
 fruits à noyau
 fruits à pépins
 raisins
+fraises
+framboises
+fruits à pépins
+mûres
+salade
+haricots
+ail
+oignons
+salade
 
-60
+74
 
 3
 
@@ -10834,31 +13206,35 @@ raisins
 
 5
 
+8
+
 0.01
 0.01
 0.01
 0.01
 1
-
-Remarques
-
-sauf radis
-sauf céleris-raves
-
-8
-3
+0.5
+0.5
+0.5
+0.5
+0.5
+0.2
+0.1
+0.1
+2
 
 6
+Remarques
 
 malaoxon inclus
-sauf légumesracines, pommes de
-terre; malaoxon
+sauf légumesracines, pommes
+de terre; malaoxon
 inclus
 malaoxon inclus
 malaoxon inclus
 malaoxon inclus
-sauf agrumes;
 malaoxon inclus
+sauf agrumes;
 malaoxon inclus
 malaoxon inclus
 malaoxon inclus
@@ -10870,7 +13246,7 @@ sauf thé
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -10892,81 +13268,77 @@ mg/kg
 
 5
 
-Mépanipyrime
-Mépanipyrime
-Mépanipyrime
-Mépanipyrime
-Mépanipyrime
-Mépanipyrime
-Mépanipyrime
-Mépanipyrime
 Mepronil
-Mepronil
+Mesosulfuron-methyl
+Mesosulfuron-methyl
+Mesosulfuron-methyl
 Mesotrione
 Metalaxyl
 Metalaxyl
-Metalaxyl
-Metalaxyl
-Metalaxyl
-Metalaxyl
-Metalaxyl
 
-F
-F
-F
-F
-F
-F
-F
-F
-F
 B
+H
+H
+H
 H
 F
 F
-F
-F
-F
-F
-F
 
-fraises
-framboises
-fruits à pépins
-mûres
-salade
-haricots
-ail
-oignons
-salade
 pommes de terre
+blé
+seigle
+triticale
 maïs
 raisins
-choux pommés
-fruits à pépins
-laitue romaine
-laitues pommées
-vin
-baies
+salade
 
-0.5
-0.5
-0.5
-0.5
-0.5
-0.2
-0.1
-0.1
-2
 0.05
 0.01
+0.01
+0.01
+0.01
 2
+2
+
+Metalaxyl
+Metalaxyl
+Metalaxyl
+Metalaxyl
+Metalaxyl
+Metalaxyl
+Metalaxyl
+Metalaxyl
+Metalaxyl
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+chicorée
+chou pomme
+fines herbes
+fruits à pépins
+vin
+agrumes
+baies
+concombres
+légumes-bulbes
+
 1
 1
 1
 1
 0.6
 0.5
+0.5
+0.5
+0.5
 
 Metalaxyl
 Metalaxyl
@@ -10985,69 +13357,73 @@ Metalaxyl
 Metalaxyl
 Metalaxyl
 Metalaxyl
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+poivrons
+chicorée Witloof
+épinards
+chou vert
+melons
+oignons de printemps
+pastèques
+poireaux
+tomates
+brocolis
+carottes
+choux-fleurs
+graines oléagineuses
+panais
+thé
+céréales
+fruits
+
+0.5
+0.3
+0.3
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+
 Metalaxyl
 Metalaxyl
 Métamitrone
 
 F
 F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
 H
 
-concombres
-échalotes
-oignons
-oranges
-pamplemousses
-pomélos
-melons
-pastèques
-poireaux
-brocolis
-carottes
-choux-fleurs
-panais
-thé
-céréales
-fruits
-graines oléagineuses
 légumes
 légumineuses séchées
 betteraves rouges
 
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.2
-0.2
-0.2
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
 0.05
 0.05
 0.05
@@ -11055,17 +13431,23 @@ betteraves rouges
 6
 Remarques
 
-sauf baies
-sauvages, raisins
+sauf chicorée,
+chicorée Witloof
 
-autres
+sauf raisins
+sauf oignons de
+printemps
+
+sauf agrumes,
+fruits à pépins,
+raisins, baies
 autres
 
-61
+75
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -11127,13 +13509,23 @@ H
 0.05
 
 Methabenzthiazuron
+Methacrifos
+Methacrifos
+
+H
+A/I
+A/I
+
+Methacrifos
+
+A/I
+
 Methamidophos
 Methamidophos
 Methamidophos
 Methamidophos
 Methamidophos
 
-H
 I
 I
 I
@@ -11170,6 +13562,11 @@ fruits à pépins
 haricots fourragers
 (féveroles)
 pois
+thé
+denrées alimentaires
+végétales
+denrées alimentaires
+d’origine animale
 concombres
 choux de Bruxelles
 choux pommés
@@ -11184,30 +13581,14 @@ graines de coton
 légumes
 
 Methamidophos
-Methamidophos
-Methamidophos
-Methamidophos
-Methamidophos
 
-I
-I
-I
-I
 I
 
 raisins
-thé
-fruits à pépins
-pêches
-céréales
 
 0.1
-0.1
-0.05
-0.05
-0.01
 
-62
+76
 
 3
 
@@ -11215,10 +13596,16 @@ céréales
 
 5
 
+0.05
+0.1
+0.05
+
 6
 Remarques
 
-0.05
+sauf thé
+
+0.01
 1
 0.5
 0.5
@@ -11232,14 +13619,17 @@ Remarques
 0.1
 
 sauf aubergines,
-choux de Bruxelles,
-choux pommés,
-concombres, laitues
-pommées, légumesracines, légumestubercules, tomates
+choux de
+Bruxelles, choux
+pommés,
+concombres,
+laitues pommées,
+légumes-racines,
+légumes-tubercules, tomates
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -11261,21 +13651,31 @@ mg/kg
 
 5
 
-6
-Remarques
-
+Methamidophos
+Methamidophos
 Methamidophos
 
 I
+I
+I
 
+0.1
+0.05
+0.05
+
+Methamidophos
+Methamidophos
+
+I
+I
+
+thé
+fruits à pépins
+pêches (y compris les
+nectarines et hybrides
+similaires)
+céréales
 fruits
-
-0.01
-
-sauf abricots,
-agrumes, fruits à
-pépins, pêches,
-prunes, raisins
 
 Methamidophos
 Methamidophos
@@ -11313,10 +13713,10 @@ légumineuses séchées
 agrumes
 olives
 huile d’olive vierge
+plantes à infusion
 raisins
 fruits à pépins
 fruits à noyau
-plantes à infusion
 thé
 betteraves sucrières
 graines de colza
@@ -11325,6 +13725,11 @@ légumes
 0.01
 0.01
 0.01
+
+0.1
+0.05
+0.05
+0.05
 
 Methidathion
 Methidathion
@@ -11367,15 +13772,63 @@ Methomyl
 
 I
 
-bettes
+épinards
+
+0.01
+0.01
+
+6
+Remarques
+
+sauf abricots,
+agrumes, fruits
+à pépins, pêches,
+prunes, raisins
 
 2
+1
+0.5
+0.5
+0.5
+0.3
+0.2
+
+sauf pommes de
+terre
+sauf agrumes,
+fruits à noyau,
+fruits à pépins,
+olives, raisins
+sauf graines de
+colza
+
+2
+
+sulfoxyde et sulfone inclus, calculé
+en methiocarbe
+somme de methomyl et thiodicarbe,
+calculé en methomyl
+
+77
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
 
 Methomyl
 
 I
 
-épinards
+feuilles de bettes
 
 2
 
@@ -11386,52 +13839,6 @@ I
 fines herbes
 
 2
-
-2
-1
-0.5
-0.5
-0.3
-0.2
-0.5
-0.1
-0.05
-0.05
-0.05
-
-sauf pommes de
-terre
-sauf agrumes, fruits
-à noyau, fruits à
-pépins, olives,
-raisins
-sauf graines de
-colza
-
-sulfoxyde et sulfone
-inclus; calculé en
-methiocarbe
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-
-63
-
-817.021.23
-
-Police des denrées alimentaires et de divers objets usuels
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
 
 Methomyl
 
@@ -11506,23 +13913,7 @@ radis
 
 0.5
 
-Methomyl
-
-I
-
-tomates
-
-0.5
-
-Methomyl
-
-I
-
-fruits
-
-0.2
-
-64
+78
 
 3
 
@@ -11538,40 +13929,34 @@ mg/kg
 6
 Remarques
 
-somme de methomyl et thiodicarbe;
+somme de methomyl et thiodicarbe,
+calculé en methomyl
+somme de methomyl et thiodicarbe,
+calculé en methomyl
+somme de methomyl et thiodicarbe,
 calculé en methomyl
 sauf oranges,
 pamplemousses;
-somme de methomyl et thiodicarbe;
+somme de methomyl et thiodicarbe,
 calculé en methomyl
-somme de methomyl et thiodicarbe;
+somme de methomyl et thiodicarbe,
 calculé en methomyl
-somme
-d’alanycarbe,
-methomyl et
-thiodicarbe; calculé
-en methomyl
-somme de methomyl et thiodicarbe;
+somme d’alanycarbe, methomyl et
+thiodicarbe, calculé en methomyl
+somme de methomyl et thiodicarbe,
 calculé en methomyl
-somme de methomyl et thiodicarbe;
+somme de methomyl et thiodicarbe,
 calculé en methomyl
-somme de methomyl et thiodicarbe;
+somme de methomyl et thiodicarbe,
 calculé en methomyl
-somme de methomyl et thiodicarbe;
+somme de methomyl et thiodicarbe,
 calculé en methomyl
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-sauf agrumes,
-cerises, fruits à
-coque, prunes;
-somme de methomyl et thiodicarbe;
+somme de methomyl et thiodicarbe,
 calculé en methomyl
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -11595,6 +13980,22 @@ mg/kg
 
 6
 Remarques
+
+Methomyl
+
+I
+
+tomates
+
+0.5
+
+Methomyl
+
+I
+
+fruits
+
+0.2
 
 Methomyl
 
@@ -11652,6 +14053,58 @@ céréales
 
 0.05
 
+somme de methomyl et thiodicarbe,
+calculé en methomyl
+sauf agrumes,
+cerises, fruits
+à coque, prunes,
+raisins; somme de
+methomyl et thiodicarbe, calculé en
+methomyl
+sauf aubergines,
+bettes, choux,
+épinards, fines
+herbes, laitues
+pommées, légumes-racines,
+légumes-tubercules, radis,
+tomates; somme de
+methomyl et thiodicarbe, calculé en
+methomyl
+somme de methomyl et thiodicarbe,
+calculé en methomyl
+somme de methomyl et thiodicarbe,
+calculé en methomyl
+somme de methomyl et thiodicarbe,
+calculé en methomyl
+somme de methomyl et thiodicarbe,
+calculé en methomyl
+somme de methomyl et thiodicarbe,
+calculé en methomyl
+somme de methomyl et thiodicarbe,
+calculé en methomyl
+
+79
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Remarques
+
 Methomyl
 
 I
@@ -11675,59 +14128,6 @@ I
 légumes-racines
 
 0.05
-
-sauf aubergines,
-bettes, choux,
-épinards, fines
-herbes, laitues
-pommées, légumesracines, légumestubercules, radis,
-tomates; somme de
-methomyl et
-thiodicarbe; calculé
-en methomyl
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-sauf arachides,
-fèves de soja,
-graines de coton;
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-somme de methomyl et thiodicarbe;
-calculé en methomyl
-
-65
-
-817.021.23
-
-Police des denrées alimentaires et de divers objets usuels
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Remarques
 
 Methomyl
 
@@ -11753,15 +14153,25 @@ lait
 
 0.02
 
-somme de methomyl et thiodicarbe;
+somme de methomyl et thiodicarbe,
 calculé en methomyl
-somme de methomyl et thiodicarbe;
+sauf arachides,
+fèves de soja,
+graines de coton,
+somme de methomyl et thiodicarbe,
 calculé en methomyl
-somme de methomyl et thiodicarbe;
+sauf radis; somme
+de methomyl et
+thiodicarbe, calculé en methomyl
+somme de methomyl et thiodicarbe,
+calculé en methomyl
+somme de methomyl et thiodicarbe,
+calculé en methomyl
+somme de methomyl et thiodicarbe,
 calculé en methomyl
 
-Methoxychlor
-Methoxychlor
+Méthoxychlore
+Méthoxychlore
 
 I
 I
@@ -11769,9 +14179,9 @@ I
 0.1
 0.01
 
-Methoxychlor
-Methoxychlor
-Methoxychlor
+Méthoxychlore
+Méthoxychlore
+Méthoxychlore
 
 I
 I
@@ -11784,101 +14194,53 @@ lait
 oeufs
 viandes
 
+Methoxyfenozide
+Methoxyfenozide
+Methoxyfenozide
+Methoxyfenozide
+Methoxyfenozide
+
+I
+I
+I
+I
+I
+
+raisins
+vin
+abricots
+fruits à pépins
+pêches (y compris les
+nectarines et hybrides
+similaires)
+
+1
+0.5
+0.3
+0.3
+0.3
+
 Métirame zinc
+
+F
+
 Metobromuron
 Métolachlore
 Métolachlore
-Métolachlore
-Métolachlore
-Métolachlore
-Métolachlore
-Metosulam
-
-F
-H
-H
-H
-H
-H
-H
-H
-H
-
-légumes
-betteraves sucrières
-fèves de soja
-graines de courges
-graines de tournesol
-haricots
-maïs
-maïs
-
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.01
-
-Metoxuron
-Metoxuron
-Metoxuron
-Metoxuron
-Métribuzine
-Métribuzine
-Métribuzine
-Métribuzine
-Métribuzine
 
 H
 H
 H
-H
-H
-H
-H
-H
-H
 
-0.05
-0.05
-0.05
-0.05
-0.1
-0.1
-0.1
-0.02
-0.02
-
-Métribuzine
-Metsulfuron-méthyl
-Mevinphos
-
-H
-H
-I
-
-carottes
-céréales
-raisins
-vin
-carottes
-pommes de terre
-tomates
-fèves de soja
-haricots fourragers
-(féveroles)
-pois
-céréales
-fruits à noyau
-
-66
+80
 
 3
 
 4
+
+0.01
+0.01
+0.01
 
 5
 
@@ -11886,23 +14248,21 @@ fruits à noyau
 
 sauf thé
 
-0.01
-0.01
-0.01
-
 exprimé sur la
 matière grasse
+
 cf. dithiocarbamates
+légumes
+betteraves sucrières
+fèves de soja
 
-0.02
-0.02
-0.5
-
-sauf abricots
+0.1
+0.05
+0.05
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -11915,8 +14275,67 @@ ne d’application
 
 3
 
-4
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
 
+Métolachlore
+Métolachlore
+Métolachlore
+Métolachlore
+Metosulam
+Metoxuron
+Metoxuron
+Metoxuron
+Metoxuron
+Métribuzine
+Métribuzine
+Métribuzine
+Métribuzine
+Métribuzine
+Métribuzine
+
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+
+0.05
+0.05
+0.05
+0.05
+0.01
+0.05
+0.05
+0.05
+0.05
+0.1
+0.1
+0.1
+0.05
+0.02
+0.02
+
+Métribuzine
+Metsulfuron-méthyl
+Metsulfuron-méthyl
+Metsulfuron-méthyl
+Metsulfuron-méthyl
+Metsulfuron-méthyl
+Metsulfuron-méthyl
+Mevinphos
 Mevinphos
 Mevinphos
 Mevinphos
@@ -11924,6 +14343,14 @@ Mevinphos
 Mevinphos
 Mevinphos
 
+H
+H
+H
+H
+H
+H
+H
+I
 I
 I
 I
@@ -11931,147 +14358,88 @@ I
 I
 I
 
+Monocrotophos
+Monocrotophos
+Monolinuron
+Monolinuron
+
+I
+I
+H
+H
+
+Myclobutanil
+Myclobutanil
+Myclobutanil
+
+F
+F
+F
+
+graines de courges
+graines de tournesol
+haricots
+maïs
+maïs
+carottes
+céréales
+raisins
+vin
+carottes
+pommes de terre
+tomates
+céréales
+fèves de soja
+haricots fourragers
+(féveroles)
+pois
+graines oléagineuses
+thé
+céréales
+fruits
+légumes
+légumineuses séchées
+fruits à noyau
 légumes-feuilles
 abricots
 agrumes
 fruits à pépins
 baies
 légumes
-
-Monocrotophos
-Monocrotophos
-Monolinuron
-Monolinuron
-
-I
-I
-H
-H
-
-Myclobutanil
-Myclobutanil
-Myclobutanil
-Myclobutanil
-Myclobutanil
-Naphthyl-acétamide,
-alpha-
-
-F
-F
-F
-F
-F
-R
-
 agrumes
 thé
 thé
 denrées alimentaires
 végétales
-baies
-cucurbitacées
-fruits à noyau
-fruits à pépins
-tomates
-cerises
-
-Naphthyl-acétamide,
-alpha-
-
-R
-
-fruits à pépins
-
-0.1
-
-Napropamide
-Napropamide
-Napropamide
-Napropamide
-
-H
-H
-H
-H
-
-choux
-fraises
-graines de colza
-haricots
-
-0.1
-0.1
-0.1
-0.1
-
-Neburon
-Neburon
-Nicosulfuron
-Nicotine
-Nicotine
-Nicotine
-Nicotine
-Nitrothal-isopropyl
-Nuarimol
-o-Phénylphénol
-Ofurace
-Ofurace
-Ofurace
-
-H
-H
-H
-I
-I
-I
-I
-F
-F
-F/V
-F
-F
-F
-
-céréales
-pommes de terre
-maïs
-baies
-fruits à noyau
-fruits à pépins
-légumes
-fruits à pépins
-fruits à pépins
+mâche
 agrumes
-raisins
-vin
-pommes de terre
+bananes
 
-0.05
-0.05
-0.01
-0.5
-0.5
-0.5
-0.5
-0.3
-0.1
+4
 
 5
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
 
 6
 Remarques
 
+sauf maïs
+
+0.02
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+0.5
 0.5
 0.2
 0.2
 0.2
 0.1
 0.1
+
+sauf abricots
 
 sauf légumesfeuilles
 0.2
@@ -12082,28 +14450,15 @@ sauf légumesfeuilles
 
 sauf thé
 
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
+5
+3
+2
 
-seul ou avec l’acide
-alpha-naphthylacétique
-seul ou avec l’acide
-alpha-naphthylacétique
-
-12
-0.3
-0.3
-0.05
-
-67
+81
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -12114,6 +14469,252 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Remarques
+
+Myclobutanil
+
+F
+
+baies
+
+1
+
+sauf baies
+sauvages
+
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+
+F
+F
+F
+F
+
+1
+0.5
+0.5
+0.5
+
+Myclobutanil
+Myclobutanil
+
+F
+F
+
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Myclobutanil
+Naphthyl-acétamide,
+alpha-
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+R
+
+cerises
+artichauts
+fruits à pépins
+pêches (y compris les
+nectarines et hybrides
+similaires)
+poivrons
+prunes (quetsches
+incluses)
+abricots
+aubergines
+tomates
+carottes
+courges
+melons
+panais
+pastèques
+persil à grosse racine
+raifort
+concombres
+cornichons
+courgettes
+céréales
+fruits
+légumes
+cerises
+
+0.3
+0.3
+0.3
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.1
+0.1
+0.1
+0.02
+0.02
+0.02
+0.1
+
+Naphthyl-acétamide,
+alpha-
+
+R
+
+fruits à pépins
+
+0.1
+
+Napropamide
+Napropamide
+Napropamide
+Napropamide
+Neburon
+Neburon
+Nicosulfuron
+Nicotine
+
+H
+H
+H
+H
+H
+H
+H
+I
+
+choux
+fraises
+graines de colza
+haricots
+céréales
+pommes de terre
+maïs
+baies
+
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+0.01
+0.5
+
+82
+
+3
+
+4
+
+5
+
+6
+
+0.5
+0.5
+
+autres
+autres
+seul ou avec
+l’acide alphanaphthylacétique
+seul ou avec
+l’acide alphanaphthylacétique
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+5
+
+Nicotine
+Nicotine
+Nicotine
+Nitrofène
+Nitrofène
+Nitrofène
+
+I
+I
+I
+H
+H
+H
+
+0.5
+0.5
+0.5
+
+Nitrofène
+
+H
+
+Nitrofène
+
+H
+
+Nitrothal-isopropyl
+Novaluron
+Novaluron
+Novaluron
+Novaluron
+Novaluron
+Nuarimol
+Ofurace
+Ofurace
+Ofurace
 Omethoate
 Omethoate
 Omethoate
@@ -12121,6 +14722,16 @@ Omethoate
 Omethoate
 Omethoate
 
+F
+I
+I
+I
+I
+I
+F
+F
+F
+F
 I
 I
 I
@@ -12128,6 +14739,28 @@ I
 I
 I
 
+fruits à noyau
+fruits à pépins
+légumes
+graines oléagineuses
+thé
+toutes denrées alimentaires
+préparations à base de
+céréales et autres
+aliments pour bébés
+préparations pour
+nourrissons et
+préparations de suite
+fruits à pépins
+brocolis
+choux pommés
+choux-fleurs
+fruits à pépins
+pommes de terre
+fruits à pépins
+raisins
+vin
+pommes de terre
 artichauts
 cerises
 chicorée Witloof
@@ -12142,10 +14775,6 @@ Omethoate
 Omethoate
 Omethoate
 Omethoate
-Orbencarb
-Orbencarb
-Orbencarb
-Orbencarb
 
 I
 I
@@ -12154,6 +14783,94 @@ I
 I
 I
 I
+
+baies
+légumes-racines
+oignons
+poireaux
+thé
+betteraves sucrières
+huile d’olive vierge
+
+0.02
+0.02
+0.01
+0.003
+0.003
+
+6
+Remarques
+
+autres
+exprimé sur la
+préparation telle
+que consommée
+exprimé sur la
+préparation telle
+que consommée
+
+0.3
+0.5
+0.5
+0.5
+0.3
+0.01
+0.1
+0.3
+0.3
+0.05
+0.4
+0.4
+0.4
+0.4
+0.2
+0.2
+
+sauf baies, cerises
+sauf artichauts,
+chicorée Witloof,
+épinards, légumesracines, oignons,
+poireaux, pommes
+de terre
+
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+
+83
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Omethoate
+
+I
+
+Omethoate
+
+I
+
+o-Phénylphénol
+Orbencarb
+Orbencarb
+Orbencarb
+Orbencarb
+
+F/V
 H
 H
 H
@@ -12174,6 +14891,7 @@ Oxadixyl
 Oxadixyl
 Oxadixyl
 Oxasulfuron
+Oxyde d’éthylène
 
 H
 H
@@ -12190,14 +14908,15 @@ F
 F
 F
 H
+I
 
-baies
-légumes-racines
-oignons
-poireaux
-thé
-betteraves sucrières
-huile d’olive vierge
+préparations à base de
+céréales et autres
+aliments pour bébés
+préparations pour
+nourrissons et
+préparations de suite
+agrumes
 céréales
 carottes
 fèves de soja
@@ -12218,8 +14937,25 @@ tomates
 framboises
 pommes de terre
 fèves de soja
+graines oléagineuses
 
-68
+Oxyde d’éthylène
+
+I
+
+thé
+
+0.2
+
+Oxyde d’éthylène
+
+I
+
+fruits
+
+0.1
+
+84
 
 3
 
@@ -12232,20 +14968,20 @@ tolérance limite
 mg/kg
 mg/kg
 
-0.4
-0.4
-0.4
-0.4
-0.2
-0.2
+0.003
+0.003
 
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
+6
+Remarques
+
+exprimé sur la
+préparation telle
+que consommée
+exprimé sur la
+préparation telle
+que consommée
+
+12
 0.05
 0.01
 0.01
@@ -12265,20 +15001,257 @@ mg/kg
 0.05
 0.05
 0.02
+0.2
+
+somme d’oxyde
+d’éthylène et de 2chloro-éthanol
+exprimé en oxyde
+d’éthylène
+somme d’oxyde
+d’éthylène et de 2chloro-éthanol
+exprimé en oxyde
+d’éthylène
+somme d’oxyde
+d’éthylène et de 2chloro-éthanol
+exprimé en oxyde
+d’éthylène
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+5
+
+Oxyde d’éthylène
+
+I
+
+légumes
+
+0.1
+
+Oxyde d’éthylène
+
+I
+
+légumineuses séchées
+
+0.1
+
+Oxyde d’éthylène
+
+I
+
+céréales
+
+0.02
+
+Oxydemeton-methyl
+
+I
+
+avoine
+
+0.1
+
+Oxydemeton-methyl
+
+I
+
+orge
+
+0.1
+
+Oxydemeton-methyl
+
+I
+
+choux de Bruxelles
+
+0.05
+
+Oxydemeton-methyl
+
+I
+
+choux pommés
+
+0.05
+
+Oxydemeton-methyl
+
+I
+
+choux-raves
+
+0.05
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
 
 6
 Remarques
 
-sauf baies, cerises
-sauf artichauts,
-chicorée Witloof,
-épinards, légumesracines, oignons,
-poireaux, pommes
-de terre
+somme d’oxyde
+d’éthylène et de 2chloro-éthanol
+exprimé en oxyde
+d’éthylène
+somme d’oxyde
+d’éthylène et de 2chloro-éthanol
+exprimé en oxyde
+d’éthylène
+somme d’oxyde
+d’éthylène et de 2chloro-éthanol
+exprimé en oxyde
+d’éthylène
+somme de Oxydemeton-methyl et
+Demeton-Smethyl-sulfone,
+calculé en Oxydemeton-methyl
+somme de Oxydemeton-methyl et
+Demeton-Smethyl-sulfone,
+calculé en Oxydemeton-methyl
+somme de Oxydemeton-methyl et
+Demeton-Smethyl-sulfone,
+calculé en Oxydemeton-methyl
+somme de Oxydemeton-methyl et
+Demeton-Smethyl-sulfone,
+calculé en Oxydemeton-methyl
+somme de Oxydemeton-methyl et
+Demeton-Smethyl-sulfone,
+calculé en Oxydemeton-methyl
+
+85
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Remarques
+
+Oxydemeton-methyl
+
+I
+
+graines oléagineuses
+
+0.05
+
+Oxydemeton-methyl
+
+I
+
+salade
+
+0.05
+
+Oxydemeton-methyl
+
+I
+
+thé
+
+0.05
+
+Oxydemeton-methyl
+
+I
+
+céréales
+
+0.02
+
+Oxydemeton-methyl
+
+I
+
+fruits
+
+0.02
+
+Oxydemeton-methyl
+
+I
+
+légumes
+
+0.02
+
+Oxydemeton-methyl
+
+I
+
+légumineuses séchées
+
+0.02
+
+somme de Oxydemeton-methyl et
+Demeton-Smethyl-sulfone,
+calculé en Oxydemeton-methyl
+somme de Oxydemeton-methyl et
+Demeton-Smethyl-sulfone,
+calculé en Oxydemeton-methyl
+somme de Oxydemeton-methyl et
+Demeton-Smethyl-sulfone,
+calculé en Oxydemeton-methyl
+sauf avoine, orge;
+somme de Oxydemeton-methyl et
+Demeton-Smethyl-sulfone,
+calculé en Oxydemeton-methyl
+somme de Oxydemeton-methyl et
+Demeton-Smethyl-sulfone,
+calculé en Oxydemeton-methyl
+sauf choux de
+Bruxelles, choux
+pommés, chouxraves, salade;
+somme de Oxydemeton-methyl et
+Demeton-Smethyl-sulfone,
+calculé en Oxydemeton-methyl
+somme de Oxydemeton-methyl et
+Demeton-Smethyl-sulfone,
+calculé en Oxydemeton-methyl
+
+86
+
+3
+
+4
+
+5
+
+6
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -12299,29 +15272,27 @@ Oxydemeton-methyl
 
 I
 
-betteraves sucrières
+préparations à base de
+céréales et autres
+aliments pour bébés
 
-0.4
-
-Oxydemeton-methyl
-
-I
-
-fruits
-
-0.4
+0.006
 
 Oxydemeton-methyl
 
 I
 
-légumes
+préparations pour
+nourrissons et
+préparations de suite
 
-0.4
+0.006
 
 Oxyfluorfène
 Oxyfluorfène
 Paclobutrazol
+Parathion
+Parathion
 Parathion
 Parathion
 
@@ -12330,11 +15301,15 @@ H
 R
 I
 I
+I
+I
 
 fruits
 oignons
 pommes
-fruits
+choux
+légumes-feuilles
+raisins
 légumes
 
 0.01
@@ -12343,16 +15318,36 @@ légumes
 
 Parathion
 Parathion
-Parathion-methyl
+Parathion
 
 I
 I
 I
 
+thé
 céréales
-graines de colza
 fruits
 
+0.1
+0.05
+0.05
+
+Parathion
+Parathion
+Parathion
+Parathion-methyl
+
+I
+I
+I
+I
+
+graines oléagineuses
+légumineuses séchées
+pommes de terre
+pois
+
+0.05
 0.05
 0.05
 0.2
@@ -12361,61 +15356,25 @@ Parathion-methyl
 
 I
 
-légumes
+raisins
 
 0.2
 
-Penconazole
-Penconazole
-Penconazole
-Penconazole
-Penconazole
-Pencycuron
-Pendiméthaline
+Parathion-methyl
 
-F
-F
-F
-F
-F
-B
-H
-
-concombres
-tomates
-baies
-fruits à noyau
-fruits à pépins
-pommes de terre
-légumes
-
-0.2
-0.2
-0.1
-0.1
-0.1
-0.01
-0.15
-
-Pendiméthaline
-Pendiméthaline
-Perméthrine
-Perméthrine
-
-H
-H
 I
-I/V
 
-céréales
-pommes de terre
-céleri en branches
-céréales
+graines oléagineuses
 
 0.05
-0.05
-2
-2
+
+Parathion-methyl
+
+I
+
+céréales
+
+0.02
 
 Valeur de Valeur
 tolérance limite
@@ -12424,46 +15383,53 @@ mg/kg
 
 0.5
 0.5
+0.5
+0.1
 
 6
 Remarques
 
-seul ou avec
-demeton-S-methyl
-et demeton-Smethyl-sulfone;
-calculé en demetonS-methyl-sulfone
-seul ou avec
-demeton-S-methyl
-et demeton-Smethyl-sulfone;
-calculé en demetonS-methyl-sulfone
-sauf carottes,
+exprimé sur la
+préparation telle
+que consommée;
+somme de Oxydemeton-methyl,
+Demeton-S-methyl
+et Demeton-Smethyl-sulfone,
+calculé en Demeton-S-methyl
+exprimé sur la
+préparation telle
+que consommée;
+somme de Oxydemeton-methyl,
+Demeton-S-methyl
+et Demeton-Smethyl-sulfone,
+calculé en Demeton-S-methyl
+
+paraoxon inclus
+paraoxon inclus
+paraoxon inclus
+sauf choux, légumes-feuilles,
 pommes de terre;
-seul ou avec
-demeton-S-methyl
-et demeton-Smethyl-sulfone;
-calculé en demetonS-methyl-sulfone
-
-paraoxon inclus
-sauf pommes de
-terre; paraoxon
-inclus
 paraoxon inclus
 paraoxon inclus
+paraoxon inclus
+sauf raisins;
+paraoxon inclus
+paraoxon inclus
+paraoxon inclus
+paraoxon inclus
+séchés; paraoxonmethyl inclus
 paraoxon-methyl
 inclus
 paraoxon-methyl
 inclus
+paraoxon-methyl
+inclus
 
-sauf pommes de
-terre
-
-sauf maïs
-
-69
+87
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -12479,47 +15445,254 @@ tolérance limite
 mg/kg
 mg/kg
 
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Perméthrine
-Phenmédiphame
-Phenmédiphame
-Phenmédiphame
-Phenmédiphame
-Phenthoate
-Phorate
+Remarques
+
+Parathion-methyl
 
 I
+
+fruits
+
+0.02
+
+Parathion-methyl
+
+I
+
+légumes
+
+0.02
+
+Parathion-methyl
+
+I
+
+légumineuses séchées
+
+0.02
+
+sauf raisins;
+paraoxon-methyl
+inclus
+paraoxon-methyl
+inclus
+sauf pois; paraoxon-methyl inclus
+
+Penconazole
+
+F
+
+0.5
+
+Penconazole
+Penconazole
+Penconazole
+Penconazole
+Penconazole
+
+F
+F
+F
+F
+F
+
+groseilles (rouges,
+blanches ou noirescassis)
+artichauts
+fruits à pépins
+raisins
+tomates
+baies
+
+0.2
+0.2
+0.2
+0.2
+0.1
+
+Penconazole
+Penconazole
+Penconazole
+Penconazole
+
+F
+F
+F
+F
+
+cucurbitacées
+fruits à noyau
+céréales
+légumes
+
+0.1
+0.1
+0.05
+0.05
+
+Pencycuron
+Pendiméthaline
+Pendiméthaline
+Pendiméthaline
+
+B
+H
+H
+H
+
+pommes de terre
+haricots
+légumes-racines
+légumes-tubercules
+
+0.01
+0.2
+0.2
+0.2
+
+Pendiméthaline
+Pendiméthaline
+Pendiméthaline
+Pendiméthaline
+Pendiméthaline
+Pendiméthaline
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+
+H
+H
+H
+H
+H
+H
+I
+I/V
 I
 I
 I
 I
 I
 I
-I
-I
-I
-I
-I
+
+pois
+céréales
+fruits
+graines oléagineuses
+légumes
+légumineuses séchées
+céleri en branches
+céréales
+fines herbes
+rhubarbe
+salade
+thé
+asperges
+choux
+
+0.2
+0.05
+0.05
+0.05
+0.05
+0.05
+2
+2
+2
+2
+2
+2
+1
+1
+
+88
+
+3
+
+4
+
+5
+
+6
+
+sauf groseilles,
+raisins
+
+sauf artichauts,
+cucurbitacées,
+tomates
+
+sauf pommes de
+terre
+
+autres
+
+sauf maïs
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Perméthrine
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phénamiphos
+Phenmédiphame
+Phenmédiphame
+Phenmédiphame
+Phenmédiphame
+
 I
 I
 I
@@ -12530,53 +15703,43 @@ I
 I
 I
 I/V
-H
-H
-H
-H
 I
 I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+H
+H
+H
+H
 
-fines herbes
-rhubarbe
-salade
-thé
-choux
-épinards
-fraises
-fruits à noyau
-fruits à pépins
-kiwis
-raisins
-agrumes
-aubergines
-haricots
-poireaux
-poivrons
-tomates
-maïs
-lait
-oeufs
-pommes de terre
-denrées non spécifiées
-épinards
-betteraves rouges
-betteraves sucrières
-fraises
-lait
-arachides
-
-2
-2
-2
-2
 1
 1
 1
 1
 1
 1
-1
+0.5
+0.5
 0.5
 0.5
 0.5
@@ -12587,11 +15750,105 @@ arachides
 0.05
 0.05
 0.05
+0.1
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.02
+0.02
+0.02
 0.5
-0.5
 0.1
 0.1
 0.1
+
+épinards
+fraises
+fruits à noyau
+fruits à pépins
+kiwis
+raisins
+agrumes
+aubergines
+cucurbitacées
+denrées non spécifiées
+haricots
+poireaux
+poivrons
+tomates
+maïs
+lait
+oeufs
+pommes de terre
+poivrons
+aubergines
+bananes
+carottes
+choux de Bruxelles
+chou pomme
+concombres
+courgettes
+graines oléagineuses
+melons
+pastèques
+thé
+tomates
+céréales
+fruits
+légumes
+épinards
+betteraves rouges
+betteraves sucrières
+fraises
+
+4
+
+5
+
+6
+Remarques
+
+sauf bananes
+autres
+
+89
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Phenthoate
+Phorate
+
+I
+I
+
+lait
+arachides
+
 0.05
 0.1
 
@@ -12618,59 +15875,18 @@ Phosalone
 I
 I
 
-fruits à pépins
-pêches
-
-70
-
-3
-
-4
-
-5
-
-6
-Remarques
-
-O-analogue, sulfoxyde et sulfone
-inclus; calculé en
-phorate
-O-analogue, sulfoxyde et sulfone
-inclus; calculé en
-phorate
-sauf arachides, thé;
-O-analogue, sulfoxyde et sulfone
-inclus; calculé en
-phorate
 2
 2
-
-817.021.23
-
-Substances étrangères et composants
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-3
-
-4
-
-5
 
 Phosalone
 
 I
 
+fruits à pépins
+pêches (y compris les
+nectarines et hybrides
+similaires)
 fruits
-
-1
 
 Phosalone
 
@@ -12696,7 +15912,6 @@ Phosmet
 Phosphamidon
 Phosphamidon
 
-I
 I
 I
 I
@@ -12711,14 +15926,15 @@ I
 I
 I
 I
+I
 
 céréales
 graines de colza
 légumes-racines
 olives
 pommes de terre
-lait
 denrées non spécifiées
+lait
 kiwis
 agrumes
 fruits à pépins
@@ -12727,6 +15943,52 @@ pommes de terre
 thé
 fruits
 légumes
+
+1
+0.1
+0.1
+0.1
+0.15
+0.15
+
+Phosphamidon
+Phosphamidon
+Phosphamidon
+
+I
+I
+I
+
+céréales
+betteraves sucrières
+pommes de terre
+
+0.05
+0.02
+0.02
+
+90
+
+3
+
+4
+
+5
+
+Remarques
+
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+phorate
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+phorate
+sauf arachides, thé;
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+phorate
+
+1
 
 0.1
 0.1
@@ -12737,108 +15999,16 @@ légumes
 0.03
 10
 
-Phosphamidon
-Phosphamidon
-Phosphamidon
-Phosphine
-Phosphine
-Phosphine
-Phosphine
-Phosphine
-Phosphine
-Phosphine
-Phosphine
-Phosphine
-
-I
-I
-I
-V
-V
-V
-V
-V
-V
-V
-V
-V
-
-céréales
-betteraves sucrières
-pommes de terre
-céréales
-champignons
-épices
-fèves de cacao
-fruits à coque
-fruits secs
-grains de café
-légumes secs
-produits céréaliers
-
-0.05
-0.02
-0.02
-0.1
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-
-Picoxystrobin
-Picoxystrobin
-Piperonyl butoxyde
-Piperonyl butoxyde
-Piperonyl butoxyde
-Piperonyl butoxyde
-
-F
-F
-S
-S
-S
-S
-
-orge
-céréales
-céréales
-fruits à coque
-fruits secs
-graines oléagineuses
-
-0.3
-0.1
-20
-8
-8
-8
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-1
-0.1
-0.1
-0.1
-0.15
-0.15
+6
 
 15
 5
 
-6
-Remarques
-
-sauf fruits à pépins,
-olives, pêches
-sauf légumesracines, pommes de
-terre
+sauf fruits
+à pépins, olives,
+pêches
+sauf légumesracines, pommes
+de terre
 
 O-analogue inclus
 O-analogue inclus
@@ -12849,17 +16019,9 @@ O-analogue inclus
 sauf pommes de
 terre
 
-secs
-
-destinés à la
-cuisson
-sauf maïs, orge
-
-71
-
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -12870,11 +16032,63 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
+3
+
+4
+
 Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
 
+5
+
+Phosphine
+Phosphine
+Phosphine
+Phosphine
+Phosphine
+Phosphine
+Phosphine
+Phosphine
+Phosphine
+
+V
+V
+V
+V
+V
+V
+V
+V
+V
+
+céréales
+champignons
+épices
+fèves de cacao
+fruits à coque
+fruits secs
+grains de café
+légumes secs
+produits céréaliers
+
+0.1
+0.01
+0.01
+0.01
+0.01
+0.01
+0.01
+0.01
+0.01
+
+Phosphite
+
+F
+
+Picoxystrobin
+Picoxystrobin
 Piperonyl butoxyde
 Piperonyl butoxyde
 Piperonyl butoxyde
@@ -12885,11 +16099,19 @@ Piperonyl butoxyde
 Piperonyl butoxyde
 Piperonyl butoxyde
 Piperonyl butoxyde
+Piperonyl butoxyde
+Piperonyl butoxyde
+Piperonyl butoxyde
+Piperonyl butoxyde
+Pirimicarbe
+Pirimicarbe
 Pirimicarbe
 Pirimicarbe
 Pirimicarbe
 Pirimicarbe
 
+F
+F
 S
 S
 S
@@ -12900,26 +16122,23 @@ S
 S
 S
 S/V
+S
+S
+S
+S
+I
+I
 I
 I
 I
 I
 
-légumes secs
-plantes à infusion
-thé
-produits céréaliers
-baies
-fruits à noyau
-fruits à pépins
-légumes
-lait
-denrées non spécifiées
-baies
-fruits à noyau
-fruits à pépins
-légumes
-
+0.3
+0.1
+20
+8
+8
+8
 8
 3
 3
@@ -12928,19 +16147,12 @@ légumes
 0.5
 0.5
 0.5
-0.02
 0.5
+0.02
 1
 1
 1
 1
-
-Pirimicarbe
-Pirimicarbe
-
-I
-I
-
 0.01
 0.01
 
@@ -12948,40 +16160,182 @@ Pirimicarbe
 Prochloraz
 Prochloraz
 Prochloraz
-Prochloraz
-Prochloraz
-Procymidone
-Procymidone
-Procymidone
-Procymidone
-Procymidone
 
 I
 F
 F
 F
-F
-F
-F
-F
-F
-F
-F
 
+orge
+céréales
+céréales
+fruits à coque
+fruits secs
+graines oléagineuses
+légumes secs
+plantes à infusion
+thé
+produits céréaliers
+baies
+denrées non spécifiées
+fruits à noyau
+fruits à pépins
+légumes
+lait
+baies
+fruits à noyau
+fruits à pépins
+légumes
 céréales
 haricots fourragers
 (féveroles)
 pois
-champignons de Paris
-céréales
-fruits à noyau
-fruits à pépins
-graines de colza
-framboises
-fraises
-kiwis
-raisins
+agrumes
+ananas
+avocats
+
+6
+Remarques
+
+séchés
+
+destinés à la
+cuisson
+cf. acide phosphonique
+sauf maïs, orge
+
+sauf pois
+
+0.01
+10
+5
+5
+
+91
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Prochloraz
+Procymidone
+Procymidone
+Procymidone
+Procymidone
+Procymidone
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+échalotes
+fines herbes
+mangues
+5
+papayes
+5
 salade
+champignons de culture 2
+avoine
+1
+orge
+1
+riz
+1
+ail
+0.5
+blé
+0.5
+graines de colza
+0.5
+graines de lin
+0.5
+graines de tournesol
+0.5
+seigle
+0.5
+triticale
+0.5
+pois
+0.3
+fruits à noyau
+0.2
+fruits à pépins
+0.2
+fruits à coque
+0.1
+céréales
+0.05
+fruits
+0.05
+légumes
+0.05
+framboises
+10
+fraises
+5
+kiwis
+5
+raisins
+5
+salade
+5
 
 Procymidone
 Procymidone
@@ -13016,42 +16370,41 @@ cucurbitacées
 fèves de soja
 graines de colza
 
-2
-2
-2
-2
-2
-2
-2
-1
-1
-1
-
-72
+92
 
 3
 
 4
 
-0.01
-0.5
-0.2
-0.2
-0.2
-0.2
-10
-5
-5
-5
 5
 
-5
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+2
+2
+2
+2
+2
+2
+2
+1
+1
+1
 
 6
 Remarques
 
-sauf haricots
-fourragers, pois
+5
+5
+
+5
+
+autres
+autres
+autres
 
 sauf chicorée
 Witloof
@@ -13061,7 +16414,7 @@ frais, non écossés
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -13134,7 +16487,7 @@ graines oléagineuses
 0.05
 0.05
 
-non écalés
+non écalées
 
 Procymidone
 Procymidone
@@ -13145,24 +16498,6 @@ Propachlore
 Propamocarbe
 Propamocarbe
 Propamocarbe
-Propaquizafop
-Propaquizafop
-Propaquizafop
-Propaquizafop
-Propaquizafop
-Propaquizafop
-Propaquizafop
-Propaquizafop
-Propargite
-Propargite
-Propargite
-Propargite
-Propargite
-Propargite
-Propetamphos
-Propetamphos
-Prophame
-Prophame
 
 F
 F
@@ -13173,24 +16508,6 @@ H
 F
 F
 F
-H
-H
-H
-H
-H
-H
-H
-H
-A
-A
-A
-A
-A
-A
-I
-I/V
-V
-H/R
 
 céréales
 fruits
@@ -13198,9 +16515,54 @@ légumes
 légumineuses séchées
 céréales
 légumes
-laitues pommées
+salade
 concombres
-pommes de terre
+légumes
+
+0.02
+0.02
+0.02
+0.02
+0.2
+0.05
+10
+1.5
+0.2
+
+Propaquizafop
+Propaquizafop
+Propaquizafop
+Propaquizafop
+Propaquizafop
+Propaquizafop
+Propaquizafop
+Propaquizafop
+Propargite
+Propargite
+Propargite
+Propargite
+Propargite
+Propargite
+Propetamphos
+Propetamphos
+
+H
+H
+H
+H
+H
+H
+H
+H
+A
+A
+A
+A
+A
+A
+I/V
+I
+
 épinards
 baies
 betteraves sucrières
@@ -13215,20 +16577,9 @@ baies
 fruits à noyau
 fruits à pépins
 légumes
-lait
 denrées non spécifiées
-pommes de terre
-thé
+lait
 
-0.02
-0.02
-0.02
-0.02
-0.2
-0.05
-10
-1.5
-0.2
 0.2
 0.05
 0.05
@@ -13243,15 +16594,11 @@ thé
 1.5
 1.5
 0.5
-0.005
-0.2
-5
-0.1
 
 frais, non écossés
 frais, écossés
 
-séchées
+séchés
 
 sauf fèves de soja,
 graines de colza,
@@ -13260,17 +16607,21 @@ autres
 autres
 sauf pois
 
+sauf concombres,
+salade
+
 sauf épinards
 
 sauf raisins
 
-crues, lavées
+0.1
+0.005
 
-73
+93
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -13286,22 +16637,15 @@ tolérance limite
 mg/kg
 mg/kg
 
-Remarques
-
+Prophame
 Prophame
 
 H/R
+H/R
 
+0.1
 0.05
 
-sauf pommes de
-terre, thé
-
-Propiconazole
-Propiconazole
-Propiconazole
-Propiconazole
-Propiconazole
 Propiconazole
 Propiconazole
 Propiconazole
@@ -13309,17 +16653,27 @@ Propiconazole
 F
 F
 F
+
+Propiconazole
+Propiconazole
+Propiconazole
+Propiconazole
+Propiconazole
+
 F
 F
 F
 F
 F
 
+thé
 denrées alimentaires
 végétales
 raisins
 abricots
-pêches
+pêches (y compris les
+nectarines et hybrides
+similaires)
 bananes
 thé
 betteraves sucrières
@@ -13330,44 +16684,40 @@ Propiconazole
 Propiconazole
 Propiconazole
 Propinèbe
-Propoxur
-Propoxur
-Propoxur
-Propoxur
-Propoxur
-Propoxur
-Propoxur
-Propoxur
 
 F
 F
 F
 F
-I
-I
-I
-I
-I
-I
-I
-I
 
 graines oléagineuses
 légumes
 légumineuses séchées
+préparations à base de
+céréales et autres
+aliments pour bébés
 
 0.05
 0.05
 0.05
-1
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.2
 
+Propinèbe
+
+F
+
+préparations pour
+nourrissons et
+préparations de suite
+
+Propinèbe
+
+F
+
+Propoxur
+Propoxur
+Propoxur
+Propoxur
+Propoxur
 Propoxur
 Propoxur
 Propoxur
@@ -13375,6 +16725,19 @@ Propoxur
 I
 I
 I
+I
+I
+I
+I
+I
+
+Propoxur
+
+I
+
+94
+
+3
 
 poireaux
 brocolis
@@ -13386,41 +16749,15 @@ mandarines
 groseilles (rouges,
 blanches ou noirescassis)
 groseilles à maquereau
-thé
-fruits
-
-Propoxur
-
-I
-
-légumes
-
-0.05
-
-Propoxur
-Propoxur
-Propoxycarbazonesodium
-Propyzamide
-
-I
-I/V
-H
-
-lait
-0.005
-denrées non spécifiées 0.05
-céréales
-0.05
-
-H
-
-fines herbes
-
-74
-
-3
 
 4
+
+5
+
+6
+Remarques
+
+sauf thé
 
 0.5
 0.2
@@ -13431,33 +16768,426 @@ fines herbes
 0.05
 0.05
 
+sauf abricots,
+bananes, pêches,
+raisins
+
+0.006
+
+0.006
+
+1
+0.5
+0.5
+0.5
+0.3
+0.3
+0.3
+0.2
+0.2
+
+exprimé sur la
+préparation telle
+que consommée;
+somme de propinèbe et de
+propylènethiourée
+exprimé sur la
+préparation telle
+que consommée;
+somme de propinèbe et de
+propylènethiourée
+cf. dithiocarbamates
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Propoxur
+Propoxur
+Propoxur
+
+I
+I/V
+I
+
+thé
+0.1
+denrées non spécifiées 0.05
+fruits
+0.05
+
+Propoxur
+
+I
+
+légumes
+
+0.05
+
+Propoxur
+Propoxycarbazonesodium
+Propyzamide
+Propyzamide
+Propyzamide
+Propyzamide
+
+I
+H
+
+lait
+céréales
+
+0.005
+0.05
+
+H
+H
+H
+H
+
+fines herbes
+salade
+graines de colza
+graines oléagineuses
+
+1
+1
+0.1
+0.05
+
+Propyzamide
+Propyzamide
+Propyzamide
+Propyzamide
+
+H
+H
+H
+H
+
+thé
+céréales
+fruits
+légumes
+
+0.05
+0.02
+0.02
+0.02
+
+Propyzamide
+Proquinazid
+Proquinazid
+Prosulfocarb
+Prosulfocarb
+Prosulfuron
+Prosulfuron
+Prosulfuron
+Prosulfuron
+Prosulfuron
+Prothioconazole
+
+H
+F
+F
+H
+H
+H
+H
+H
+H
+H
+F/B
+
+légumineuses séchées
+raisins
+céréales
+céréales
+pommes de terre
+graines oléagineuses
+légumineuses séchées
+céréales
+fruits
+légumes
+graines de colza
+
+0.02
+0.3
+0.02
+0.05
+0.05
+0.1
+0.05
+0.02
+0.02
+0.02
+0.02
+
+Prothioconazole
+
+F/B
+
+orge
+
+0.02
+
+Prothioconazole
+
+F/B
+
+blé
+
+0.01
+
 5
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+6
+Remarques
+
+sauf citrons,
+groseilles, groseilles à maquereau,
+limettes,
+mandarines
+sauf brocolis,
+choux pommés,
+choux-fleurs,
+poireaux
+
+sauf graines de
+colza
+
+sauf fines herbes,
+salade
+
+sauf maïs
+
+dosé comme
+prothioconazoledesthio
+dosé comme
+prothioconazoledesthio
+dosé comme
+prothioconazoledesthio
+
+95
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Remarques
+
+Prothioconazole
+
+F/B
+
+seigle
+
+0.01
+
+Prothioconazole
+
+F/B
+
+triticale
+
+0.01
+
+dosé comme
+prothioconazoledesthio
+dosé comme
+prothioconazoledesthio
+
+Pymetrozine
+Pymetrozine
+Pymetrozine
+Pymetrozine
+Pymetrozine
+Pymetrozine
+Pymetrozine
+Pymetrozine
+Pymetrozine
+Pymetrozine
+Pymetrozine
+Pymetrozine
+Pymetrozine
+Pymetrozine
+Pymetrozine
+Pymetrozine
+
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+
+1
+1
+1
+0.5
+0.5
+0.5
+0.5
+0.3
+0.2
+0.2
+0.2
+0.1
+0.05
+0.05
+0.05
+0.05
+
+Pymetrozine
+
+I
+
+fines herbes
+poivrons
+salade
+aubergines
+concombres
+courgettes
+tomates
+agrumes
+courges
+melons
+pastèques
+thé
+abricots
+chou pomme
+graines de coton
+pêches (y compris les
+nectarines et hybrides
+similaires)
+fruits
+
+Pymetrozine
+Pyraclostrobine
+Pyraclostrobine
+Pyraclostrobine
+Pyraclostrobine
+Pyraflufen-ethyl
+Pyraflufen-ethyl
+Pyraflufen-ethyl
+Pyraflufen-ethyl
+Pyraflufen-ethyl
+Pyraflufen-ethyl
+Pyrazophos
+Pyrazophos
+Pyrazophos
+
+I
+F
+F
+F
+F
+H
+H
+H
+H
+H
+H
+F
+F
+F
+
+légumes
+raisins
+orge
+céréales
+betteraves sucrières
+fruits à coque
+graines oléagineuses
+céréales
+fruits
+légumes
+légumineuses séchées
+céréales
+concombres
+pommes
+
+0.02
+
+96
+
+3
+
+4
+
+5
+
+0.02
 
 6
 
 sauf abricots,
-pêches, raisins
+agrumes, pêches
+autres
+2
 
-cf. dithiocarbamates
-
-0.2
+0.5
 0.1
 0.05
+0.1
+0.05
+0.02
+0.02
+0.02
+0.02
+0.1
+0.1
+0.1
 
-1
+sauf maïs, orge
 
-sauf citrons,
-groseilles (rouges,
-blanches ou noirescassis), groseilles à
-maquereau,
-limettes, mandarines
-sauf brocolis, choux
-pommés, chouxfleurs,
-poireaux
+sauf fruits à coque
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -13479,101 +17209,6 @@ mg/kg
 
 5
 
-Propyzamide
-Propyzamide
-Propyzamide
-
-H
-H
-H
-
-salade
-graines de colza
-graines oléagineuses
-
-1
-0.1
-0.05
-
-Propyzamide
-Propyzamide
-Propyzamide
-Propyzamide
-
-H
-H
-H
-H
-
-thé
-céréales
-fruits
-légumes
-
-0.05
-0.02
-0.02
-0.02
-
-Propyzamide
-Prosulfocarb
-Prosulfocarb
-Prosulfuron
-Pymetrozine
-Pymetrozine
-Pymetrozine
-Pymetrozine
-Pymetrozine
-Pymetrozine
-Pymetrozine
-Pymetrozine
-
-H
-H
-H
-H
-I
-I
-I
-I
-I
-I
-I
-I
-
-légumineuses séchées
-céréales
-pommes de terre
-maïs
-tomates
-aubergines
-concombres
-salade
-choux
-haricots
-pois
-pommes de terre
-
-0.02
-0.05
-0.05
-0.01
-0.5
-0.1
-0.1
-0.1
-0.02
-0.02
-0.02
-0.02
-
-Pyraclostrobin
-Pyraclostrobin
-Pyraclostrobin
-Pyraflufen-ethyl
-Pyrazophos
-Pyrazophos
-Pyrazophos
 Pyrèthres
 Pyrèthres
 Pyrèthres
@@ -13585,14 +17220,16 @@ Pyrèthres
 Pyrèthres
 Pyrèthres
 Pyrèthres
+Pyrèthres
+Pyridate
+Pyridate
+Pyridate
+Pyridate
+Pyridate
+Pyridate
+Pyridate
+Pyridate
 
-F
-F
-F
-H
-F
-F
-F
 I/V
 I/V
 I/V
@@ -13602,16 +17239,18 @@ I/V
 I
 I/V
 I/V
+I/V
 I
 I
+H
+H
+H
+H
+H
+H
+H
+H
 
-raisins
-orge
-céréales
-pommes de terre
-céréales
-concombres
-pommes
 céréales
 plantes à infusion
 thé
@@ -13620,45 +17259,126 @@ fruits secs
 graines oléagineuses
 légumes
 légumes secs
+denrées non spécifiées
 produits céréaliers
 champignons de Paris
 lait
+poireaux
+chou vert
+choux
+thé
+céréales
+fruits
+graines oléagineuses
+légumes
 
+3
+3
+3
+1
+1
+1
+1
+1
 0.5
-0.1
-0.01
-0.1
-0.1
-0.1
-3
-3
-3
-1
-1
-1
-1
-1
 0.3
 0.1
 0.02
+1
+0.2
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+
+Pyridate
+Pyrifenox
+Pyrifenox
+Pyrifenox
+Pyrifenox
+Pyriméthanil
+Pyriméthanil
+Pyriméthanil
+Pyriméthanil
+Pyriméthanil
+Pyriméthanil
+Pyriméthanil
+Pyriméthanil
+Pyriméthanil
+Pyriméthanil
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+
+H
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+I/V
+I/V
+I
+
+légumineuses séchées 0.05
+baies
+0.2
+fruits à noyau
+0.2
+fruits à pépins
+0.2
+raisins
+0.05
+baies
+3
+salade
+3
+aubergines
+2
+concombres
+2
+poivrons
+2
+tomates
+2
+fruits à pépins
+1
+vin
+1
+haricots
+0.05
+oignons
+0.05
+céréales
+5
+huile de germe de blé 4
+champignons de culture 2
 
 6
 Remarques
 
-sauf graines de
-colza
+sauf chou vert
 
-sauf fines herbes,
-salade
+sauf choux,
+poireaux
+sauf raisins
 
-2
-sauf maïs, orge
-
-75
+97
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -13674,136 +17394,93 @@ tolérance limite
 mg/kg
 mg/kg
 
-Pyrèthres
-Pyridate
-Pyridate
-Pyridate
-Pyridate
-Pyridate
-Pyridate
-Pyrifenox
-Pyrifenox
-Pyrifenox
-Pyrifenox
-Pyriméthanil
-Pyriméthanil
-Pyriméthanil
-Pyriméthanil
-Pyriméthanil
-Pyriméthanil
-Pyriméthanil
-Pyriméthanil
-Pyriméthanil
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Pyrimiphos-méthyl
+Quassine
+Quassine
+Quassine
 
 I/V
-H
-H
-H
-H
-H
-H
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
+I
+I/V
+I
+I/V
+I/V
+I/V
+I/V
+I
+I
+I
+I/V
+I
+I
+I
+I/V
+I
+I/V
+I/V
+I
+I
+I
 
-denrées non spécifiées
-céréales
-choux
-graines de colza
-légumes-bulbes
-poireaux
-raisins
-baies
-fruits à noyau
-fruits à pépins
-raisins
-baies
-laitues pommées
-concombres
-poivrons
-tomates
-fruits à pépins
-vin
-haricots
-oignons
-
+2
+2
+2
+2
+1
+1
+1
+1
+1
+1
+1
 0.5
 0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.2
-0.2
-0.2
-0.05
-3
-3
-2
-2
-2
-1
-1
 0.05
 0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.02
+0.02
 
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
+Quinalphos
+Quinalphos
 
-I/V
-I/V
-I
+I/A
+I/A
 
-5
-4
-2
+Quinoxyfen
+Quinoxyfen
+Quinoxyfen
+Quinoxyfen
+Quintozene
 
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
+F
+F
+F
+F
+F
 
-I/V
-I
-I/V
-I
-I/V
-I/V
-I/V
-I/V
-I
-I
-I
-I/V
-I
-I
-
-céréales
-huile de germe de blé
-champignons de
-culture
 choux de Bruxelles
 kiwis
 mandarines
@@ -13818,132 +17495,11 @@ tomates
 produits céréaliers
 concombres
 fruits
-
-76
-
-3
-
-4
-
-2
-2
-2
-2
-1
-1
-1
-1
-1
-1
-1
-0.5
-0.1
-0.05
-
-5
-
-6
-Remarques
-
-sauf raisins
-
-sauf mandarines
-
-autres
-
-817.021.23
-
-Substances étrangères et composants
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-3
-
-4
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-Pyrimiphos-méthyl
-
-I
-I/V
-I
-I/V
-I/V
-
 graines oléagineuses
 lait
 légumes
 légumineuses séchées
 viandes
-
-0.05
-0.05
-0.05
-0.05
-0.05
-
-Quassine
-Quassine
-Quassine
-
-F
-I
-I
-
-0.05
-0.02
-0.02
-
-Quinalphos
-Quinalphos
-
-H
-H
-
-Quinoxyfen
-Quinoxyfen
-Quinoxyfen
-Quinoxyfen
-Quizalofop-éthyle
-Quizalofop-éthyle
-Quizalofop-éthyle
-Quizalofop-éthyle
-Quizalofop-éthyle
-Résine de coumaroneindène
-Rimsulfuron
-Rimsulfuron
-Rotenone
-Rotenone
-Rotenone
-Rotenone
-Séthoxydime
-Séthoxydime
-
-F
-F
-F
-F
-H
-H
-H
-H
-H
-
 légumes
 fruits à pépins
 prunes (quetsches
@@ -13954,78 +17510,161 @@ végétales
 fraises
 raisins
 orge
-blé
+céréales
+arachides
+
+Quintozene
+
+F
+
+thé
+
+0.05
+
+98
+
+3
+
+4
+
+0.1
+0.05
+0.5
+0.5
+0.2
+0.05
+0.05
+
+5
+
+6
+Remarques
+
+sauf mandarines
+
+autres
+
+autres
+
+sauf thé
+
+sauf orge
+somme du quintozene et de la
+pentachoro-aniline,
+exprimée en quintozene
+somme du quintozene et de la
+pentachoro-aniline,
+exprimée en quintozene
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+5
+
+6
+Remarques
+
+Quintozene
+
+F
+
+céréales
+
+0.02
+
+Quintozene
+
+F
+
+fruits
+
+0.02
+
+Quintozene
+
+F
+
+graines oléagineuses
+
+0.02
+
+Quintozene
+
+F
+
+légumes
+
+0.02
+
+Quintozene
+
+F
+
+légumineuses séchées
+
+0.02
+
+somme du quintozene et de la
+pentachoro-aniline,
+exprimée en quintozene
+somme du quintozene et de la
+pentachoro-aniline,
+exprimée en quintozene
+sauf arachides;
+somme du quintozene et de la
+pentachoro-aniline,
+exprimée en quintozene
+somme du quintozene et de la
+pentachoro-aniline,
+exprimée en quintozene
+somme du quintozène et de la
+pentachoro-aniline,
+exprimée en quintozene
+
+Quizalofop-éthyle
+Quizalofop-éthyle
+Quizalofop-éthyle
+Quizalofop-éthyle
+Quizalofop-éthyle
+Quizalofop-éthyle
+Résine de coumaroneindène
+Resmethrine
+
+H
+H
+H
+H
+H
+H
+V
+
 betteraves sucrières
 fraises
 graines de colza
+graines de lin
 graines de tournesol
 légumes
 agrumes
 
-H
-H
-I
-I
-I
-I
-H
-H
-
-maïs
-pommes de terre
-baies
-fruits à noyau
-fruits à pépins
-légumes
-fraises
-légumes
-
-0.05
-0.05
-0.04
-0.04
-0.04
-0.04
-0.2
-0.2
-
-Séthoxydime
-Séthoxydime
-Simazine
-Simazine
-Simazine
-Simazine
-Simazine
-
-H
-H
-H
-H
-H
-H
-H
-
-betteraves sucrières
-pommes de terre
-asperges
-céréales
-baies
-fruits à pépins
-rhubarbe
-
-0.05
-0.05
-0.1
-0.1
-0.05
-0.05
-0.05
-
-0.1
-0.05
-0.5
-0.5
-0.2
 0.05
 0.05
 0.05
@@ -14034,28 +17673,66 @@ rhubarbe
 0.05
 140
 
-5
+I
 
-6
-Remarques
+fruits
 
-autres
-exprimé sur la
-matière grasse
+0.1
 
-sauf thé
+Resmethrine
+
+I
+
+légumes
+
+0.1
+
+Resmethrine
+
+I
+
+céréales
+
+0.05
+
+Rimsulfuron
+Rimsulfuron
+Rotenone
+Rotenone
+Rotenone
+
+H
+H
+I
+I
+I
+
+maïs
+pommes de terre
+baies
+fruits à noyau
+fruits à pépins
+
+0.05
+0.05
+0.04
+0.04
+0.04
 
 traitement de
 surface
+somme de tous les
+isomères
+somme de tous les
+isomères
+somme de tous les
+isomères
 
-sauf pommes de
-terre
-
-77
+99
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -14071,21 +17748,65 @@ tolérance limite
 mg/kg
 mg/kg
 
+Rotenone
+Séthoxydime
+Séthoxydime
+
+I
+H
+H
+
+légumes
+fraises
+légumes
+
+0.04
+0.2
+0.2
+
+Séthoxydime
+Séthoxydime
+Simazine
+Simazine
+Simazine
+Simazine
+Simazine
 Soufre
 Soufre
 Soufre
 Soufre
 
+H
+H
+H
+H
+H
+H
+H
 F
 F
 F
 F
 
+betteraves sucrières
+pommes de terre
+asperges
+céréales
+baies
+fruits à pépins
+rhubarbe
 baies
 fruits à noyau
 fruits à pépins
 légumes
 
+0.05
+0.05
+0.1
+0.1
+0.05
+0.05
+0.05
 50
 50
 50
@@ -14096,11 +17817,139 @@ Spinosad
 Spinosad
 Spinosad
 Spinosad
+Spinosad
+Spinosad
+Spinosad
+Spinosad
+Spinosad
+Spinosad
+Spinosad
+Spinosad
+Spinosad
+Spinosad
+Spirodiclofen
+Spirodiclofen
+Spirodiclofen
 Spiroxamine
 Spiroxamine
 Spiroxamine
 Spiroxamine
 Spiroxamine
+
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+A
+A
+A
+F
+F
+F
+F
+F
+
+épinards
+choux
+poivrons
+aubergines
+tomates
+fraises
+ciboulette
+cucurbitacées
+poireaux
+ail
+fruits à pépins
+oignons
+raisins
+framboises
+pommes de terre
+fraises
+fruits à pépins
+raisins
+raisins
+vin
+avoine
+orge
+céréales
+
+1
+1
+0.5
+0.5
+0.3
+0.2
+0.2
+0.2
+0.1
+0.1
+0.1
+0.1
+0.02
+0.02
+0.3
+0.1
+0.1
+1
+1
+0.3
+0.3
+0.05
+
+100
+
+3
+
+4
+
+5
+
+6
+Remarques
+
+sauf pommes de
+terre
+
+sauf légumesracines
+10
+
+sauf avoine, orge
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+5
+
 Sulcotrione
 Sulfosate (Glyphosatetrimesium)
 Sulfosate (Glyphosatetrimesium)
@@ -14109,56 +17958,40 @@ Sulfosate (Glyphosatetrimesium)
 Sulfosate (Glyphosatetrimesium)
 Sulfosulfuron
 Sulfosulfuron
+Sulfosulfuron
+Sulfosulfuron
+Sulfosulfuron
 Sulfotep
 Tébuconazole
 Tébuconazole
 Tébuconazole
 Tébuconazole
+Tébuconazole
+Tébuconazole
+Tébuconazole
+Tébuconazole
+Tébuconazole
+Tébuconazole
 Tebufenozide
 Tebufenozide
 Tebufenozide
 Tebufenozide
 Tebufenozide
 Tebufenozide
-Tebufenpyrad
-Tebufenpyrad
+Tébufenpyrad
+Tébufenpyrad
+Tébufenpyrad
+Tébufenpyrad
+Tébufenpyrad
+Tébutame
+Tecnazene
 
-I
-I
-I
-I
-I
-F
-F
-F
-F
-F
 H
 H
 
-choux
-poivrons
-tomates
-cucurbitacées
-raisins
-raisins
-vin
-avoine
-orge
-céréales
 maïs
 baies
 
-1
-1
-0.5
-0.2
-0.1
-1
-1
-0.3
-0.3
-0.05
 0.05
 0.05
 
@@ -14188,7 +18021,16 @@ légumes
 
 H
 H
+H
+H
+H
 I
+F
+F
+F
+F
+F
+F
 F
 F
 F
@@ -14201,44 +18043,61 @@ I
 I
 A
 A
+A
+A
+A
+H
+F/R
 
-blé
-triticale
+graines oléagineuses
+céréales
+fruits
+légumes
+légumineuses séchées
 légumes
 raisins
 jus de raisins
 vin
+orge
+haricots
 céréales
+framboises
+graines de colza
+graines de lin
+mûres
 épinards
 salade
 choux
 fruits à pépins
 raisins
 vin
+fraises
 fruits à noyau
 fruits à pépins
+raisins
+baies
+graines de colza
+thé
 
-0.01
-0.01
+0.1
+0.05
+0.05
+0.05
+0.05
 
-78
-
-3
-
-4
-
-5
-
+6
 Remarques
-
-sauf légumesracines
-
-sauf avoine, orge
 
 0.2
 1
 0.3
 0.3
+0.2
+0.1
+0.05
+0.05
+0.05
+0.05
 0.05
 1
 1
@@ -14248,12 +18107,22 @@ sauf avoine, orge
 0.1
 0.2
 0.2
+0.2
+0.2
+0.1
+0.05
+0.1
 
-6
+frais, non écossés
+sauf orge
+
+sauf fraises, raisins
+
+101
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -14264,43 +18133,25 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
-3
-
-4
-
 Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
 
-5
+Remarques
 
-Tebufenpyrad
-Tebufenpyrad
-Tébutame
-Tecnazene
 Tecnazene
 
-A
-A
-H
-F/R
 F/R
 
-raisins
-baies
-graines de colza
-thé
-denrées alimentaires
-végétales
+0.05
 
-0.2
-0.1
-0.05
-0.1
-0.05
+sauf thé
 
 Tecoram
+
+F
+
 Teflubenzuron
 Teflubenzuron
 Teflubenzuron
@@ -14316,7 +18167,6 @@ Tepraloxydim
 Tepraloxydim
 Tepraloxydim
 
-F
 I
 I
 I
@@ -14367,13 +18217,31 @@ Tepraloxydim
 Tepraloxydim
 Tepraloxydim
 Tepraloxydim
+
+H
+H
+H
+H
+H
+
+0.5
+0.5
+0.5
+0.5
+0.5
+
+Tepraloxydim
+Tepraloxydim
+Tepraloxydim
+Tepraloxydim
+Tepraloxydim
+Tepraloxydim
 Tepraloxydim
 Tepraloxydim
 Terbacil
 Terbacil
 Terbacil
 Terbacil
-Terbufos
 
 H
 H
@@ -14386,68 +18254,65 @@ H
 H
 H
 H
-I
+H
 
 haricots
+panais
 pois
 pommes de terre
+scorsonères (salsifis
+noirs)
+topinambours
+céleri en branches
+céleris-raves
 légumes-bulbes
 poireaux
+asperges
 betteraves sucrières
 pois
 asperges
 baies
 fruits à noyau
 fruits à pépins
-betteraves sucrières
 
-0.5
-0.5
-0.5
-0.2
-0.2
-0.1
-0.1
-0.02
-0.02
-0.02
-0.02
-0.05
+102
 
-Terbufos
+3
 
-I
+denrées alimentaires
+végétales
 
-maïs
+4
 
-0.05
+5
 
 6
-Remarques
 
-sauf raisins
-
-sauf thé
 cf. dithiocarbamates
+
+0.5
+0.2
+0.2
+0.2
+0.2
+0.1
+0.1
+0.1
+0.02
+0.02
+0.02
+0.02
 
 sauf choux à
 feuilles
+
 non écossés
 
 écossés
 
-O-analogue, sulfoxyde et sulfone
-inclus; calculé en
-terbufos
-O-analogue, sulfoxyde et sulfone
-inclus; calculé en
-terbufos
-
-79
-
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -14458,6 +18323,10 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
+3
+
+4
+
 Valeur de Valeur
 tolérance limite
 mg/kg
@@ -14465,6 +18334,41 @@ mg/kg
 
 Remarques
 
+Terbufos
+
+I
+
+betteraves sucrières
+
+0.05
+
+Terbufos
+
+I
+
+maïs
+
+0.05
+
+Terbufos
+
+I
+
+préparations à base de
+céréales et autres
+aliments pour bébés
+
+0.003
+
+Terbufos
+
+I
+
+préparations pour
+nourrissons et préparations de suite
+
+0.003
+
 Terbuthylazine
 Terbuthylazine
 Terbuthylazine
@@ -14472,12 +18376,6 @@ Terbuthylazine
 H
 H
 H
-
-0.1
-0.1
-0.1
-
-sauf maïs
 
 Terbuthylazine
 Terbuthylazine
@@ -14503,10 +18401,6 @@ Tetradifon
 Tetradifon
 Tetradifon
 Tétraméthrine
-Tétraméthrine
-Thiabendazole
-Thiabendazole
-Thiabendazole
 
 H
 I
@@ -14519,43 +18413,7 @@ A
 A
 A
 A
-I
 I/V
-F/V
-F/V
-F/V
-
-Thiabendazole
-Thiabendazole
-Thiabendazole
-Thiabendazole
-Thiabendazole
-Thiabendazole
-Thiabendazole
-Thiabendazole
-Thiabendazole
-Thiabendazole
-Thiabendazole
-Thiabendazole
-Thiabendazole
-
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-
-80
-
-3
 
 céréales
 fruits à pépins
@@ -14578,27 +18436,31 @@ baies
 fruits à noyau
 fruits à pépins
 concombres
-lait
 denrées non spécifiées
-pommes de terre
-avocats
-champignons de
-culture
-papaye
-agrumes
-bananes
-brocolis
-mangues
-poires
-pommes
-fruits à coque
-thé
-baies
-céréales
-fruits à noyau
-graines oléagineuses
 
-4
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+terbufos
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+terbufos
+exprimé sur la
+préparation telle
+que consommée;
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+terbufos
+exprimé sur la
+préparation telle
+que consommée;
+O-analogue, sulfoxyde et sulfone
+inclus, calculé en
+terbufos
+sauf maïs
+
+0.1
+0.1
+0.1
 
 5
 
@@ -14620,32 +18482,208 @@ graines oléagineuses
 3
 3
 0.2
-0.02
 0.2
-0.05
-15
-10
-10
-5
-5
-5
-5
-5
-5
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
 
 sauf raisins
 
-15
+103
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Tétraméthrine
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+Thiabendazole
+
+I
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+
+lait
+0.02
+avocats
+15
+pommes de terre
+0.05
+champignons de culture 10
+papayes
+10
+agrumes
+5
+bananes
+5
+brocolis
+5
+mangues
+5
+poires
+5
+pommes
+5
+fruits à coque
+0.1
+thé
+0.1
+baies
+0.05
+céréales
+0.05
+fruits à noyau
+0.05
+graines oléagineuses
+0.05
+légumes
+0.05
+
+Thiabendazole
+Thiacloprid
+Thiacloprid
+Thiacloprid
+Thiacloprid
+Thiacloprid
+Thiacloprid
+Thiacloprid
+Thiacloprid
+Thiamethoxam
+Thiamethoxam
+Thiamethoxam
+Thiamethoxam
+Thiamethoxam
+Thifensulfuron-méthyl
+Thifensulfuron-méthyl
+Thifensulfuron-méthyl
+Thifensulfuron-méthyl
+Thifensulfuron-méthyl
+Thifensulfuron-méthyl
+
+F/V
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+H
+H
+H
+H
+H
+H
+
+légumineuses séchées
+baies
+fruits à noyau
+fruits à pépins
+tomates
+graines de colza
+orge
+blé
+pommes de terre
+agrumes
+salade
+fruits à pépins
+céréales
+pommes de terre
+céréales
+fruits
+graines oléagineuses
+légumes
+légumineuses séchées
+thé
+
+104
+
+3
+
+4
+
+5
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+0.05
+0.3
+0.3
+0.3
+0.3
+0.2
+0.05
+0.02
+0.02
+0.2
+0.2
+0.1
+0.02
+0.02
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+
+6
+Remarques
+
+15
+
+sauf brocolis,
+pommes de terre
+sauf raisins
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -14660,135 +18698,112 @@ ne d’application
 
 4
 
-sauf brocolis
-
-légumes
-légumineuses séchées
-fruits à noyau
-fruits à pépins
-fèves de soja
-céréales
-choux
-
-0.05
-0.05
-0.3
-0.3
-0.05
-0.02
-0.3
-
-Thiocyclamehydrogén- I
-oxalate
-
-concombres
-
-0.3
-
-Thiocyclamehydrogén- I
-oxalate
-
-légumes-feuilles
-
-0.3
-
-Thiocyclamehydrogén- I
-oxalate
-
-poireaux
-
-0.3
-
-Thiocyclamehydrogén- I
-oxalate
-
-tomates
-
-0.3
-
-Thiocyclamehydrogén- I
-oxalate
-
-baies
-
-0.02
-
-Thiocyclamehydrogén- I
-oxalate
-
-céréales
-
-0.02
-
-Thiocyclamehydrogén- I
-oxalate
-
-fruits à noyau
-
-0.02
-
-Thiocyclamehydrogén- I
-oxalate
-
-fruits à pépins
-
-0.02
-
-Thiocyclamehydrogén- I
-oxalate
-
-graines de colza
-
-0.02
-
-Thiocyclamehydrogen- I
-oxalate
-
-pommes de terre
-
-0.02
-
-baies
-fraises
-
-5
-3
-
-I
-F
-F
-F
-F
-
-6
-Remarques
-
-Thiabendazole
-F/V
-Thiabendazole
-F/V
-Thiacloprid
-I
-Thiacloprid
-I
-Thifensulfuron-méthyl H
-Thifensulfuron-méthyl H
-Thiocyclamehydrogén- I
-oxalate
-
-Thiodicarbe
-Thiophanate-methyl
-Thirame
-Tolylfluanide
-Tolylfluanide
-
-5
-
 Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
 
+5
+
+6
+Remarques
+
+Thiocyclamehydrogénoxalate
+
+I
+
+choux
+
+0.3
+
+Thiocyclamehydrogénoxalate
+
+I
+
+concombres
+
+0.3
+
+Thiocyclamehydrogénoxalate
+
+I
+
+légumes-feuilles
+
+0.3
+
+Thiocyclamehydrogénoxalate
+
+I
+
+poireaux
+
+0.3
+
+Thiocyclamehydrogénoxalate
+
+I
+
+tomates
+
+0.3
+
+Thiocyclamehydrogénoxalate
+
+I
+
+baies
+
+0.02
+
+Thiocyclamehydrogénoxalate
+
+I
+
+céréales
+
+0.02
+
+Thiocyclamehydrogénoxalate
+
+I
+
+fruits à noyau
+
+0.02
+
+Thiocyclamehydrogénoxalate
+
+I
+
+fruits à pépins
+
+0.02
+
+Thiocyclamehydrogénoxalate
+
+I
+
+graines de colza
+
+0.02
+
+Thiocyclamehydrogénoxalate
+
+I
+
+pommes de terre
+
+0.02
+
+Thiodicarbe
+Thiophanate-methyl
+Thirame
+
+I
+F
+F
+
 somme de thiocyclamehydrogénoxalate et nereistoxine
 somme de thiocyclamehydrogénoxalate et nereistoxine
 somme de thiocyclamehydrogénoxalate et nereistoxine
@@ -14799,17 +18814,16 @@ somme de thiocyclamehydrogénoxalate et nereistoxine
 somme de thiocyclamehydrogénoxalate et nereistoxine
 somme de thiocyclamehydrogénoxalate et nereistoxine
 somme de thiocyclamehydrogénoxalate et nereistoxine
-somme de thiocyclamehydrogenoxalate et nereistoxine
+somme de thiocyclamehydrogénoxalate et nereistoxine
 cf. methomyl
 cf. carbendazime
 cf. dithiocarbamates
-sauf fraises
 
-81
+105
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -14825,6 +18839,10 @@ tolérance limite
 mg/kg
 mg/kg
 
+Remarques
+
+Tolylfluanide
+Tolylfluanide
 Tolylfluanide
 Tolylfluanide
 Tolylfluanide
@@ -14838,7 +18856,11 @@ F
 F
 F
 F
+F
+F
 
+baies
+fraises
 cerises
 concombres
 fruits à pépins
@@ -14846,6 +18868,8 @@ tomates
 salade
 vin
 
+5
+3
 2
 2
 2
@@ -14853,59 +18877,338 @@ vin
 1
 1
 
+sauf fraises
+
 Tralkoxydime
 Triadiméfone
-Triadiméfone
-Triadiméfone
-Triadiméfone
 Triadimenol
+
+H
+F
+F
+
+céréales
+
+0.02
+
+ananas
+
+3
+
 Triadimenol
+
+F
+
+raisins
+
+2
+
 Triadimenol
+
+F
+
+artichauts
+
+1
+
 Triadimenol
+
+F
+
+oignons de printemps
+
+1
+
+Triadimenol
+
+F
+
+fraises
+
+0.5
+
+Triadimenol
+
+F
+
+oignons
+
+0.5
+
+Triadimenol
+
+F
+
+poivrons
+
+0.5
+
+Triadimenol
+
+F
+
+vin
+
+0.5
+
+Triadimenol
+
+F
+
+tomates
+
+0.3
+
+Triadimenol
+
+F
+
+avoine
+
+0.2
+
+106
+
+3
+
+4
+
+5
+
+6
+
+N,N-diméthyl-N’p-tolylsulfamide
+(DMST) inclus
+cf. triadimenol
+somme du triadimefone et triadimenol
+somme du triadimefone et triadimenol
+somme du triadimefone et triadimenol
+somme du triadimefone et triadimenol
+somme du triadimefone et triadimenol
+sauf oignons de
+printemps; somme
+du triadimefone et
+triadimenol
+somme du triadimefone et triadimenol
+somme du triadimefone et triadimenol
+somme du triadimefone et triadimenol
+somme du triadimefone et triadimenol
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+5
+
+6
+Remarques
+
+Triadimenol
+
+F
+
+bananes
+
+0.2
+
+Triadimenol
+
+F
+
+blé
+
+0.2
+
+Triadimenol
+
+F
+
+fruits à coque
+
+0.2
+
+Triadimenol
+
+F
+
+graines oléagineuses
+
+0.2
+
+Triadimenol
+
+F
+
+orge
+
+0.2
+
+Triadimenol
+
+F
+
+seigle
+
+0.2
+
+Triadimenol
+
+F
+
+triticale
+
+0.2
+
+Triadimenol
+
+F
+
+céréales
+
+0.1
+
+Triadimenol
+
+F
+
+fruits
+
+0.1
+
+Triadimenol
+
+F
+
+légumes
+
+0.1
+
+Triadimenol
+
+F
+
+légumineuses séchées
+
+0.1
+
+somme du triadimefone et triadimenol
+somme du triadimefone et triadimenol
+somme du triadimefone et triadimenol
+somme du triadimefone et triadimenol
+somme du triadimefone et triadimenol
+somme du triadimefone et triadimenol
+somme du triadimefone et triadimenol
+autres; somme du
+triadimefone et
+triadimenol
+autres; somme du
+triadimefone et
+triadimenol
+autres; somme du
+triadimefone et
+triadimenol
+somme du triadimefone et triadimenol
+
+Triasulfuron
+Triasulfuron
+Triasulfuron
+Triasulfuron
+Triasulfuron
 Triasulfuron
 Triazamate
 Triazamate
 Triazamate
 Triazamate
 Triazamate
-Triazophos
-Triazophos
-Triazophos
 
 H
-F
-F
-F
-F
-F
-F
-F
-F
+H
+H
+H
+H
 H
 I
 I
 I
 I
 I
-I
-I
-I
 
-0.02
+thé
+céréales
+fruits
+graines oléagineuses
+légumes
+légumineuses séchées
+choux pommés
+pois
+betteraves sucrières
+fruits à pépins
+graines de tournesol
+
+0.1
+0.05
+0.05
+0.05
+0.05
+0.05
+0.5
+0.1
+0.05
+0.05
+0.05
+
+acide libre inclus
+acide libre inclus
+acide libre inclus
+acide libre inclus
+acide libre inclus
+
+107
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
 1
-0.5
-0.1
-0.1
-0.2
-0.1
-0.1
-0.05
-0.02
-0.5
-0.1
-0.05
-0.05
-0.05
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Triazophos
+Triazophos
+Triazophos
+
+I
+I
+I
+
 0.1
 0.05
 0.02
@@ -14918,21 +19221,6 @@ H
 I
 I
 
-céréales
-raisins
-vin
-céréales
-pommes
-raisins
-céréales
-pommes
-vin
-céréales
-choux pommés
-pois
-betteraves sucrières
-fruits à pépins
-graines de tournesol
 graines de coton
 thé
 denrées alimentaires
@@ -14945,6 +19233,28 @@ Trichlorfon
 Trichlorfon
 Trichlorfon
 Tridémorphe
+Tridémorphe
+Tridémorphe
+Tridémorphe
+Tridémorphe
+Tridémorphe
+Tridémorphe
+Tridémorphe
+Tridémorphe
+Trifloxystrobine
+Trifloxystrobine
+Trifloxystrobine
+Trifloxystrobine
+Trifloxystrobine
+Trifloxystrobine
+Trifloxystrobine
+Trifloxystrobine
+Trifloxystrobine
+Trifloxystrobine
+Trifloxystrobine
+Trifloxystrobine
+Trifloxystrobine
+Trifloxystrobine
 Trifloxystrobine
 Trifloxystrobine
 Trifloxystrobine
@@ -14954,6 +19264,28 @@ Trifloxystrobine
 I
 I
 I
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
 F
 F
 F
@@ -14964,187 +19296,20 @@ F
 céréales
 betteraves sucrières
 lait
+thé
+avoine
+orge
+fruits à coque
+graines oléagineuses
 céréales
+fruits
+légumes
+légumineuses séchées
 raisins
 baies
 céleri en branches
 choux
 fruits à noyau
-
-0.1
-0.05
-0.05
-0.05
-3
-2
-0.5
-0.5
-0.5
-
-82
-
-3
-
-4
-
-0.01
-0.5
-0.5
-
-5
-
-6
-Remarques
-
-N,N-diméthyl-N’-ptolylsulfamide
-(DMST) inclus
-
-acide libre inclus
-acide libre inclus
-acide libre inclus
-acide libre inclus
-acide libre inclus
-
-sauf graines de
-coton, thé
-
-sauf pommes de
-terre
-
-sauf raisins
-
-sauf cerises
-
-817.021.23
-
-Substances étrangères et composants
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-3
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Trifloxystrobine
-Triflumizole
-Triflumizole
-Triflumizole
-Trifluraline
-Trifluraline
-Trifluraline
-Trifluraline
-Trifluraline
-Triflusulfuron
-Triflusulfuron
-Triforine
-Triforine
-Triforine
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-H
-H
-H
-H
-H
-H
-H
-F
-F
-F
-
-0.5
-0.5
-0.3
-0.2
-0.2
-0.2
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.02
-0.02
-0.02
-0.02
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.02
-0.01
-2
-2
-2
-
-Triforine
-Triforine
-
-F
-F
-
-Triforine
-Triforine
-Triforine
-Triforine
-
-F
-F
-F
-F
-
-Triforine
-
-F
-
 fruits à pépins
 poireaux
 vin
@@ -15159,11 +19324,189 @@ seigle
 triticale
 bananes
 betteraves rouges
+
+0.1
+0.05
+0.05
+
+108
+
+3
+
+4
+
+5
+
+6
+Remarques
+
+sauf graines de
+coton, thé
+
+0.01
+0.5
+0.5
+
+sauf pommes de
+terre
+
+20
+0.2
+0.2
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+3
+2
+0.5
+0.5
+0.5
+0.5
+0.5
+0.3
+0.2
+0.2
+0.2
+0.1
+0.1
+0.1
+0.05
+0.05
+0.05
+0.02
+0.02
+
+autres
+sauf fruits à coque
+
+sauf raisins
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Trifloxystrobine
+Trifloxystrobine
+Triflumizole
+Triflumizole
+Triflumizole
+Triflumuron
+Triflumuron
+Triflumuron
+Trifluraline
+Trifluraline
+Trifluraline
+Trifluraline
+Trifluraline
+Triflusulfuron
+Triflusulfuron
+Triforine
+Triforine
+Triforine
+
+F
+F
+F
+F
+F
+I
+I
+I
+H
+H
+H
+H
+H
+H
+H
+F
+F
+F
+
+0.02
+0.02
+0.1
+0.05
+0.05
+0.01
+0.01
+0.01
+0.05
+0.05
+0.05
+0.05
+0.05
+0.02
+0.01
+2
+2
+2
+
+Triforine
+Triforine
+
+F
+F
+
+Triforine
+Triforine
+Triforine
+Triforine
+
+F
+F
+F
+F
+
+Triforine
+Triforine
+Triforine
+Triforine
+Triforine
+Triforine
+Triforine
+Trinexapac-éthyl
+Triticonazole
+Vamidothion
+
+F
+F
+F
+F
+F
+F
+F
+R
+F
+I
+
 betteraves sucrières
 oignons
 raisins
 fruits à noyau
 fruits à pépins
+lait
+oeufs
+viandes
 céréales
 choux
 graines de colza
@@ -15184,6 +19527,15 @@ courgettes
 scorsonères (salsifis
 noirs)
 céréales
+thé
+tomates
+fruits
+graines oléagineuses
+légumes
+légumineuses séchées
+céréales
+céréales
+fruits à pépins
 
 4
 
@@ -15201,12 +19553,26 @@ sauf prunes
 0.5
 0.3
 0.1
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+0.2
+0.01
+0.5
 
-83
+autres
+autres
+
+sulfoxyde inclus
+
+109
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -15222,48 +19588,14 @@ tolérance limite
 mg/kg
 mg/kg
 
-Triforine
-Triforine
-Triforine
-Triforine
-Triforine
-Triforine
-Trinexapac-éthyl
-Triticonazole
-Vamidothion
+Remarques
+
 Vamidothion
 
-F
-F
-F
-F
-F
-F
-R
-F
-I
 I
 
-thé
-tomates
-fruits
-graines oléagineuses
-légumes
-légumineuses séchées
-céréales
-céréales
-fruits à pépins
 fruits
 
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-0.2
-0.01
-0.5
 0.05
 
 Vamidothion
@@ -15286,6 +19618,11 @@ blanches ou noirescassis)
 kiwis
 baies
 
+sauf fruits à
+pépins; sulfoxyde
+inclus
+sulfoxyde inclus
+
 Vinclozoline
 
 F
@@ -15329,7 +19666,23 @@ Vinclozoline
 Vinclozoline
 Vinclozoline
 Vinclozoline
+Vinclozoline
+Vinclozoline
+Vinclozoline
+Vinclozoline
+Vinclozoline
+Vinclozoline
+Vinclozoline
+Vinclozoline
 
+F
+F
+F
+F
+F
+F
+F
+F
 F
 F
 F
@@ -15356,8 +19709,16 @@ oignons
 vin
 carottes
 cerises
+haricots
+haricots
+pois
+pois
+thé
+céréales
+fruits
+graines oléagineuses
 
-84
+110
 
 3
 
@@ -15366,15 +19727,7 @@ cerises
 5
 
 6
-Remarques
 
-autres
-autres
-
-sulfoxyde inclus
-sauf fruits à pépins;
-sulfoxyde inclus
-sulfoxyde inclus
 10
 10
 5
@@ -15387,22 +19740,36 @@ sulfoxyde inclus
 1
 0.5
 0.5
+0.5
+0.5
+0.5
+0.3
+0.1
+0.05
+0.05
+0.05
 
-sauf airelles rouges,
-baies sauvages,
-groseilles (rouges,
-blanches ou noirescassis), groseilles à
-maquereau,
-myrtilles
+sauf airelles
+rouges, baies sauvages, groseilles,
+groseilles à maquereau, myrtilles
 sauf chicorée
 Witloof
 
 frais, non écossés
 frais, non écossés
 
+séchés
+frais, écossés
+séchés
+frais, écossés
+
+autres
+sauf graines de
+colza
+
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -15422,51 +19789,8 @@ Remarques
 
 Vinclozoline
 Vinclozoline
-Vinclozoline
-Vinclozoline
-Vinclozoline
-Vinclozoline
-Vinclozoline
-Vinclozoline
-
-F
-F
-F
-F
-F
-F
-F
-F
-
-haricots
-haricots
-pois
-pois
-thé
-céréales
-fruits
-graines oléagineuses
-
-0.5
-0.5
-0.5
-0.3
-0.1
-0.05
-0.05
-0.05
-
-séchés
-frais, écossés
-séchées
-frais, écossés
-
-Vinclozoline
-Vinclozoline
 Zinèbe
-Zirame
 
-F
 F
 F
 F
@@ -15476,6 +19800,15 @@ légumineuses séchées
 
 0.05
 0.05
+
+Zirame
+
+F
+
+autres
+sauf haricots, pois
+cf. dithiocarbamates
+cf. dithiocarbamates
 
 Zoxamid
 Zoxamid
@@ -15507,15 +19840,7 @@ pommes de terre
 
 6
 
-autres
-sauf graines de
-colza
-autres
-sauf haricots, pois
-cf. dithiocarbamates
-cf. dithiocarbamates
-
-RH 150’721 (3Amino-3-méthyl-2oxopentyl-3,5dichloro-p-toluate)
+RH 150’721 (3amino-3-méthyl-2oxopentyl-3,5dichloro-p-toluate)
 inclus
 acide 3,5-dichloro4-hydroxybenzoïque et acide
 3,5-dichlorotéréphthalique
@@ -15527,30 +19852,34 @@ valeurs limites) pour les métaux et les métalloïdes
 Explications
 2.1
 
-Les concentrations maximales sont fixées, sauf indication contraire dans
-la liste, sur la partie consommable de la denrée bien lavée ou nettoyée
-(poussière, terre). Pour les denrées sèches, lorsqu’elles ne sont pas expressément déclarées comme telles, les concentrations maximales se rapportent aux denrées reconstituées.
+Les concentrations maximales sont fixées, sauf indication contraire dans la
+liste, pour la partie consommable de la denrée bien lavée ou nettoyée (poussière, terre). Pour les denrées sèches, lorsqu’elles ne sont pas expressément
+déclarées comme telles, les concentrations maximales se rapportent aux
+denrées reconstituées.
 
 2.2
 
-Pour les denrées alimentaires transformées (mélanges, extraits, concentrés, etc.), il y a lieu de prendre en considération, sauf indication contraire
-dans la liste, la concentration maximale fixée pour chacun des constituants, au prorata de sa présence dans le produit.
-
-85
-
-817.021.23
-
-Police des denrées alimentaires et de divers objets usuels
+Pour les denrées alimentaires transformées (mélanges, extraits, concentrés,
+etc.), il y a lieu de prendre en considération, sauf indication contraire dans la
+liste, la concentration maximale fixée pour chacun des constituants, au
+prorata de sa présence dans le produit.
 
 2.3
 
-On entend par «fruits» les espèces végétales non travaillées définies à
-l’art. 185 ODAl.
+On entend par «fruits» les espèces végétales non travaillées définies à l’art. 2
+de l’ordonnance du DFI du 23 novembre 2005 sur les fruits, les légumes et
+leurs dérivés.
 
 2.4
 
-On entend par «légumes» les plantes et parties de plantes définies à
-l’art. 188 ODAl.
+On entend par «légumes» les plantes et parties de plantes définies à l’art. 5
+de l’ordonnance du DFI sur les fruits, les légumes et leurs dérivés.
+
+111
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -15572,6 +19901,8 @@ Aluminium
 Arsenic
 Arsenic
 Arsenic
+Bore
+Cadmium
 
 articles de boulangerie 15
 ou de biscuiterie traités
@@ -15585,6 +19916,8 @@ eau potable
 0.2
 eau potable
 0.1
+collagène
+gélatine
 sel alimentaire
 cidres sans alcool
 jus de fruits, jus de
@@ -15599,15 +19932,9 @@ comestibles
 margarines
 minarines
 eau potable
-
-Bore
-Cadmium
-
 vin
 80
 champignons de culture
-
-5
 
 Cadmium
 
@@ -15620,18 +19947,33 @@ Cadmium
 Cadmium
 Cadmium
 Cadmium
+Cadmium
+
+1
+1
+1
+1
+1
+0.5
+
+Cadmium
+Cadmium
 
 mollusques
-rognon de mouton
-rognon de porc
-rognon de volaille
 rognons de bovins
+rognons de mouton
+rognons de porc
+rognons de volaille
+champignons de Paris,
+de culture
+collagène
+crustacés
 
-1
-1
-1
-1
-1
+Cadmium
+
+foie de bovins
+
+0.5
 
 Aluminium
 Aluminium
@@ -15644,14 +19986,18 @@ Arsenic
 Arsenic
 Arsenic
 Arsenic
+Arsenic
+Arsenic
 
-86
+112
 
 4
 
 5
 Remarques
 
+1
+1
 1
 0.2
 0.2
@@ -15665,17 +20011,28 @@ autres
 0.1
 0.1
 0.05
+5
+
+0.5
+0.5
+
 calculé en acide borique
 autres; exprimé sur la
 matière sèche
-autres; sauf les graines
+autres, sauf les graines
 oléagineuses utilisées pour
 l’obtention d’huiles
 comestibles
 
+exprimé sur la matière
+sèche
+sauf Nephropidae,
+Palinuridae et chair brune
+de crabe
+
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -15693,16 +20050,6 @@ mg/kg
 mg/kg
 
 Cadmium
-
-0.5
-
-Cadmium
-
-champignons de Paris,
-de culture
-crustacés
-
-Cadmium
 Cadmium
 Cadmium
 Cadmium
@@ -15711,13 +20058,15 @@ Cadmium
 Cadmium
 Cadmium
 
-foie de bovins
 foie de mouton
 foie de porc
 foie de volaille
+gélatine
 sel alimentaire
 germes de blé
 son de blé
+poissons: Xiphias
+gladius
 arachides
 
 0.5
@@ -15727,17 +20076,7 @@ arachides
 0.5
 0.4
 0.4
-0.2
-
-Cadmium
-Cadmium
-Cadmium
-Cadmium
-Cadmium
-Cadmium
-Cadmium
-Cadmium
-Cadmium
+0.3
 
 blé
 céleris-raves
@@ -15750,23 +20089,25 @@ son
 viande musculaire de
 cheval
 céréales
-chair musculaire de
-poisson: anchois,
-anguille, bonite, céteau
-ou langue d’avocat,
-chinchard, louvereau,
-mulet lippu, sar à tête
-noire, sardine,
-sardinops, thons,
-thonines
 légumes à tiges
 légumes-racines,
 légumes-bulbes,
 légumes-tubercules
-chair musculaire de
-poisson
-fruits
-légumes
+poissons: Anguilla
+anguilla
+poissons: Chelon
+labrosus (Mugil
+labrosus)
+poissons:
+Dicologoglossa cuneata
+poissons: Diplodus
+vulgaris
+poissons: Engraulis
+spp.
+poissons: Euthynnus
+spp.
+poissons: Katsuwonus
+pelamis
 
 0.2
 0.2
@@ -15779,8 +20120,21 @@ légumes
 0.2
 
 Cadmium
-Cadmium
 
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
 Cadmium
 Cadmium
 Cadmium
@@ -15789,17 +20143,14 @@ Cadmium
 
 4
 
-0.5
+0.2
 
+0.1
 0.1
 0.1
 
 5
 Remarques
-
-exprimé sur la matière
-sèche
-sauf Nephropidae, Palinuridae et chair brune de crabe
 
 sauf les arachides utilisées
 pour l’obtention d’huiles
@@ -15812,26 +20163,21 @@ en grains
 autres
 
 autres; en grains
+autres
 
 0.1
 0.1
+0.1
+0.1
+0.1
+0.1
+0.1
 
-autres
-
-0.05
-
-autres poissons
-
-0.05
-0.05
-
-autres
-
-87
+113
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -15850,6 +20196,20 @@ mg/kg
 
 Cadmium
 
+poissons: Luvarus
+imperialis
+poissons: Sarda sarda
+poissons: Sardina
+pilchardus
+poissons: Sardinops
+spp.
+poissons: Thunnus spp.
+poissons: Trachurus
+spp.
+pommes de terre
+fruits
+légumes
+poissons
 viande musculaire de
 bovin
 viande musculaire de
@@ -15864,16 +20224,22 @@ fruits dilués, nectars de
 fruits et sirops de fruits
 vermouth et bitter sans
 alcool
-vinaigre de fermentation
-et acide acétique comestible
+vinaigre de
+0.02
+fermentation et acide
+acétique comestible
 boissons sans alcool
 vin
 eau potable
+collagène
+gélatine
 eau potable
 bières
 bières sans alcool
-boissons spiritueuses
-25
+collagène
+30
+gélatine
+30
 
 Cadmium
 Cadmium
@@ -15885,25 +20251,103 @@ Cadmium
 Cadmium
 Cadmium
 Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Cadmium
+Chrome
+Chrome
 Chrome (VI)
 Cobalt
 Cobalt
 Cuivre
 Cuivre
+
+114
+
+4
+
+5
+Remarques
+
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+
+pelées
+autres
+autres
+
+0.05
+0.05
+0.05
+0.03
+0.03
+0.03
+
+0.01
+0.01
+0.005
+10
+10
+0.02
+0.2
+0.2
+
+autres
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+3
+
+Substance
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Remarques
+
 Cuivre
-Cuivre
-Cuivre
-Cuivre
-Cuivre
-Cuivre
-Cuivre
-Cuivre
-Cuivre
+
+boissons spiritueuses
+
+25
+
+exprimé sur l’alcool pur;
+somme du cuivre, du fer,
+du zinc en mg/l
+
 Cuivre
 Cuivre
 Cuivre
 
-88
+Cuivre
+Cuivre
+Etain
 
 bourru
 5
@@ -15934,38 +20378,112 @@ margarines
 0.1
 minarines
 0.1
+champignons
+
+200
+
+Etain
+
+fruits
+
+200
+
+Etain
+
+légumes
+
+200
+
+Etain
+
+bières sans alcool
+
+100
+
+Etain
+
+boissons alcooliques
+
+100
+
+Etain
+
+boissons sans alcool
+
+100
+
+Etain
+
+cidres sans alcool
+
+100
+
+Etain
+
+jus de fruits, jus de
+fruits dilués, nectars de
+fruits et sirops de fruits
+vermouth et bitter sans
+alcool
+boissons sans alcool
+50
+cidres sans alcool
+50
+jus de fruits, jus de
+50
+fruits dilués, nectars de
+fruits et sirops de fruits
+
+100
+
+Cuivre
+Cuivre
+Cuivre
+Cuivre
+Cuivre
+Cuivre
+Cuivre
+Cuivre
+
+Etain
+Etain
+Etain
+Etain
 
 4
 
 5
-Remarques
-
-0.05
-0.05
-0.05
-0.05
-0.03
-0.03
-0.03
-0.02
-0.01
-0.01
-0.005
-0.02
-0.2
-0.2
 
 autres
 
-somme du cuivre, du fer, du
-zinc en mg/l, exprimé sur
-l’alcool pur
+100
 
+en boîtes de conserve qui
+cèdent de l’étain
+en boîtes de conserve qui
+cèdent de l’étain
+en boîtes de conserve qui
+cèdent de l’étain
+en boîtes de conserve qui
+cèdent de l’étain
+en boîtes de conserve qui
+cèdent de l’étain
+autres; en boîtes de conserve qui cèdent de l’étain
+en boîtes de conserve qui
+cèdent de l’étain
+en boîtes de conserve qui
+cèdent de l’étain
+en boîtes de conserve qui
+cèdent de l’étain
 autres
+autres
+autres
+
+115
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -15984,74 +20502,30 @@ mg/kg
 
 Etain
 
-boissons sans alcool
-
-150
-
-Etain
-
-cidres sans alcool
-
-150
-
-Etain
-
-150
-
-Etain
-
-jus de fruits, jus de
-fruits dilués, nectars de
-fruits et sirops de fruits
-vermouth et bitter sans
-alcool
-baies
-150
-
-Etain
-
-champignons
-
-150
-
-Etain
-
-fruits à noyau
-
-150
-
-Etain
-
-fruits à pépins
-
-150
-
-Etain
-
-légumes
-
-150
-
-Etain
-Etain
-Etain
+préparations à base de
+céréales et autres
+aliments pour bébés
 
 50
+
+Etain
+
+préparations pour
+nourrissons et
+préparations de suite
+
 50
+
+Etain
+
 50
 
 Etain
 Etain
 Fer
 
-boissons sans alcool
-cidres sans alcool
-jus de fruits, jus de
-fruits dilués, nectars
-de fruits et sirops de
-fruits
-vermouth et bitter
-sans alcool
+vermouth et bitter sans
+alcool
 bières
 bières sans alcool
 boissons spiritueuses
@@ -16065,53 +20539,95 @@ eau potable
 0.3
 0.05
 
-Etain
+Mercure
 
-Etain
+poissons: Acipenser
+spp.
+poissons: Anarhichas
+lupus
+poissons: Anguilla
+anguilla
+poissons: Aphanopus
+carbo
+poissons:
+Centroscymnus
+coelolepis
+poissons:
+Coryphaenoides
+rupestris
+poissons: Esox lucius
+poissons: Euthynnus
+spp.
+poissons: Gempylus
+serpens
+poissons: Hippoglossus
+hippoglossus
+poissons: Hoplostethus
+spp.
+poissons: Istiophorus
+platypterus
+poissons: Katsuwonus
+pelamis
+
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+
+116
 
 4
 
-150
+0.1
+0.1
+25
 
 5
 Remarques
 
 en boîtes de conserve qui
-cèdent de l’étain
+cèdent de l’étain; exprimé
+sur la préparation telle que
+consommée
 en boîtes de conserve qui
-cèdent de l’étain
-en boîtes de conserve qui
-cèdent de l’étain
-en boîtes de conserve qui
-cèdent de l’étain
-en boîtes de conserve qui
-cèdent de l’étain
-en boîtes de conserve qui
-cèdent de l’étain
-en boîtes de conserve qui
-cèdent de l’étain
-en boîtes de conserve qui
-cèdent de l’étain
-en boîtes de conserve qui
-cèdent de l’étain
+cèdent de l’étain; exprimé
+sur la préparation telle que
+consommée
 autres
-
-50
-0.1
-0.1
-25
-
-somme du cuivre, du fer, du
-zinc en mg/l, exprimé sur
-l’alcool pur
+autres
+autres
+exprimé sur l’alcool pur;
+somme du cuivre, du fer,
+du zinc en mg/l
 total
-total
+n’est pas applicable aux
+eaux minérales
 
-89
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -16130,43 +20646,144 @@ mg/kg
 
 Mercure
 
-Nickel
+poissons: Lepidopus
+caudatus
+poissons:
+Lepidorhombus spp.
+poissons: Lophius spp.
+poissons: Makaira spp.
+poissons: Mullus spp.
+poissons: Orcynopsis
+unicolor
+poissons: Pagellus spp.
+poissons: Raja spp.
+poissons: Sarda sarda
+poissons: Sebastes
+marinus
+poissons: Sebastes
+mentella
+poissons: Sebastes
+viviparus
+poissons: Thunnus spp.
+poissons: Trisopterus
+minutus
+poissons: Xiphias
+gladius
+requins (toutes espèces)
+champignons de culture 0.5
 
-poissons: anguille, bar,
-baudroies ou lottes,
-bonite, brochet, escolier
-noir, escolier serpent,
-espadon, esturgeon,
-flétan de l’Atlantique,
-grande sébaste,
-grenadier de roche,
-hoplostète orange,
-lingue bleue ou lingue
-espagnole, loup de
-l’Atlantique, marlin,
-pailona cummun,
-palomète, petite sébaste,
-raies, requins, rouvet,
-sabre argent, sabre noir,
-thon, thonine, voilier
+1
+
 crustacés
 mollusques
 poissons
+collagène
+gélatine
 sel alimentaire
 cidres sans alcool
 jus de fruits, jus de
-fruits dilués, nectars
-de fruits et sirops de
-fruits
+fruits dilués, nectars de
+fruits et sirops de fruits
 vermouth et bitter sans
 alcool
 boissons sans alcool
 eau potable
-champignons de
-0.5
-culture
 graisses comestibles
 0.2
+
+0.5
+0.5
+0.5
+0.15
+0.15
+0.1
+0.01
+0.01
+
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Mercure
+Nickel
+
+4
+
+5
+Remarques
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+exprimé sur la matière
+sèche
+
+autres
+
+0.01
+0.005
+0.001
+
+autres
+catalysateur
+d’hydrogénation
+
+117
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+3
+
+Substance
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Remarques
 
 Nickel
 
@@ -16179,6 +20796,11 @@ Nickel
 minarines
 
 0.2
+
+catalysateur
+d’hydrogénation
+catalysateur
+d’hydrogénation
 
 Nickel
 Nickel
@@ -16194,123 +20816,35 @@ oreille de Judas
 Plomb
 Plomb
 Plomb
+Plomb
+Plomb
+Plomb
 
+collagène
+gélatine
 sel alimentaire
 mollusques bivalves
 mollusques
-
-Mercure
-Mercure
-Mercure
-Mercure
-Mercure
-Mercure
-
-Mercure
-Mercure
-Mercure
-Mercure
-
-90
-
-4
+champignons de culture
 
 5
-Remarques
-
-1
-
-0.5
-0.5
-0.5
-0.1
-0.01
-0.01
-
-autres
-
-0.01
-0.005
-0.001
-
-autres
-exprimé sur la matière
-sèche
-catalysateur
-d’hydrogénation
-catalysateur
-d’hydrogénation
-catalysateur
-d’hydrogénation
-
-10
+5
 2
 1.5
 1
-
-champignons cultivés
-plein air; exprimé sur la
-matière sèche
-
-autres
-
-817.021.23
-
-Substances étrangères et composants
-
-1
-
-2
-
-3
-
-Substance
-
-Denrées alimentaires
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Plomb
-
-agrumes
-
 0.5
 
-Plomb
-
-autres fruits exotiques
-
-0.5
-
-Plomb
-
-baies
-
-0.5
-
-Plomb
-
-champignons
-
-0.5
-
-Plomb
 Plomb
 
 crustacés
-fruits à noyau
 
-0.5
 0.5
 
 Plomb
+Plomb
 
-fruits à pépins
-
-0.5
+fines herbes
+fruits
 
 Plomb
 
@@ -16328,26 +20862,18 @@ viande de boeuf
 viande de mouton
 viande de porc
 viande de volaille
-chair musculaire de
-poisson: anguille, bar
-tacheté, bonite, céteau
-ou langue d’avocat,
-chinchard, grondeur,
-mulet lippu, sar à tête
-noire, sardine,
-sardinops, thons,
-thonines
-champignons de culture
-choux
-légumes-feuilles
-baies
-céréales
-chair musculaire de
-poisson
-cidres sans alcool
-légumineuses
-vermouth et bitter sans
-alcool
+poissons: Anguilla
+anguilla
+poissons: Chelon
+labrosus (Mugil
+labrosus)
+poissons:
+Dicentrarchus
+punctatus
+poissons:
+Dicologoglossa cuneata
+poissons: Diplodus
+vulgaris
 
 0.5
 0.5
@@ -16359,23 +20885,34 @@ Plomb
 Plomb
 Plomb
 Plomb
-Plomb
-Plomb
-Plomb
-Plomb
-Plomb
+
+118
 
 4
 
-0.3
-0.3
-0.3
-0.2
-0.2
-0.2
+10
 
 5
-Remarques
+
+champignons cultivés en
+plein air; exprimé sur la
+matière sèche
+
+autres
+en boîtes de conserve qui
+cèdent du plomb; denrée
+égouttée
+sauf Nephropidae,
+Palinuridae et chair brune
+de crabe
+
+0.5
+0.5
+
+0.4
+0.4
+0.4
+0.4
 
 en boîtes de conserve qui
 cèdent du plomb; denrée
@@ -16383,41 +20920,14 @@ cèdent du plomb; denrée
 en boîtes de conserve qui
 cèdent du plomb; denrée
 égouttée
-en boîtes de conserve qui
-cèdent du plomb; denrée
-égouttée
-en boîtes de conserve qui
-cèdent du plomb; denrée
-égouttée
-sauf chair brune de crabe
-en boîtes de conserve qui
-cèdent du plomb; denrée
-égouttée
-en boîtes de conserve qui
-cèdent du plomb; denrée
-égouttée
-en boîtes de conserve qui
-cèdent du plomb; denrée
-égouttée
 autres
 autres
 autres
 autres
-
-autres
-autres
-en grains
-autres poissons
-
-0.2
-0.2
-0.2
-
-91
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -16436,23 +20946,39 @@ mg/kg
 
 Plomb
 
+poissons: Pomadasys
+incisus (Pomadasys
+bennetti)
+poissons: Sardina
+pilchardus
+poissons: Sardinops
+spp.
+poissons: Trachurus
+spp.
+champignons de culture
+choux
+légumes-feuilles
+baies
+céréales
+cidres sans alcool
+légumineuses
+poissons
+vermouth et bitter sans
+alcool
 vin
 
-0.2
+0.4
 
-Plomb
-
-0.2
-
-Plomb
-
-vinaigre de fermentation
-et acide acétique comestible
+vinaigre de
+fermentation et acide
+acétique comestible
 fruits
-graisses et huiles comestibles
+graisses et huiles
+comestibles
 légumes
 margarines
 minarines
+pommes de terre
 viande musculaire de
 bovin
 viande musculaire de
@@ -16463,46 +20989,8 @@ viande musculaire de
 volaille
 boissons sans alcool
 lait
-préparations pour
-nourrissons et préparations de suite
-eau potable
 
-Plomb
-Sélénium
-Sodium
-
-fines herbes
-eau potable
-vin
-
-0.5
-
-Thallium
-Thallium
-Thallium
-Thallium
-Zinc
-
-baies
-fruits à noyau
-fruits à pépins
-légumes
-boissons spiritueuses
-
-0.1
-0.1
-0.1
-0.1
-25
-
-Zinc
-Zinc
-
-cidres sans alcool
-eau potable
-
-5
-5
+0.2
 
 Plomb
 Plomb
@@ -16516,18 +21004,52 @@ Plomb
 Plomb
 Plomb
 Plomb
-
-92
+Plomb
+Plomb
+Plomb
+Plomb
+Plomb
+Plomb
+Plomb
+Plomb
+Plomb
+Plomb
+Plomb
+Plomb
+Plomb
+Plomb
 
 4
 
 5
 Remarques
 
+0.4
+0.4
+0.4
+0.3
+0.3
+0.3
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+
+autres
+
+0.2
+
 valeur limite de 0.3 mg/kg
 valable pour les récoltes
 jusqu’en 1997
 
+autres
+en grains
+
+autres
+
 0.1
 0.1
 
@@ -16537,40 +21059,25 @@ autres
 0.1
 0.1
 0.1
+0.1
 
 autres
+
+pelées
 
 0.1
 0.1
 0.1
 0.05
 0.02
-0.02
 
 autres
 
-0.01
-
-eau du robinet après l’avoir
-laissé couler pendant
-5 minutes
-
-exprimé sur la préparation
-telle que consommée
-
-0.01
-60
-
-sodium excédentaire, non
-lié au chlorure
-
-somme du cuivre, du fer, du
-zinc en mg/l, exprimé sur
-l’alcool pur
+119
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -16587,41 +21094,96 @@ tolérance limite
 mg/kg
 mg/kg
 
+Plomb
+Plomb
+
+préparations pour
+nourrissons et
+préparations de suite
+eau potable
+
+Sélénium
+Sodium
+
+eau potable
+vin
+
+60
+
+Thallium
+Thallium
+Thallium
+Thallium
+Zinc
+Zinc
 Zinc
 
+baies
+fruits à noyau
+fruits à pépins
+légumes
+collagène
+gélatine
+boissons spiritueuses
+
+0.1
+0.1
+0.1
+0.1
+50
+50
+25
+
+Zinc
+Zinc
+Zinc
+
+cidres sans alcool
+5
+eau potable
+5
 jus de fruits, jus de
-fruits dilués, nectars
-de fruits et sirops de
-fruits
-vermouth et bitter sans
+5
+fruits dilués, nectars de
+fruits et sirops de fruits
+vermouth et bitter sans 5
 alcool
 vin
-boissons sans alcool
-
 5
+boissons sans alcool
+2
 
 Zinc
 Zinc
 Zinc
+
+3
 
 4
 
 5
 Remarques
 
-5
-5
-2
+0.02
+
+exprimé sur la préparation
+telle que consommée
+
+0.01
+
+eau du robinet après
+l’avoir laissé couler
+pendant 5 minutes
+
+0.01
+sodium excédentaire, non
+lié au chlorure
+
+exprimé sur l’alcool pur;
+somme du cuivre, du fer,
+du zinc en mg/l
 
 autres
-
-93
-
-817.021.23
-
-3
-
-Police des denrées alimentaires et de divers objets usuels
 
 Liste des concentrations maximales (valeurs de tolérance,
 valeurs limites) des substances pharmacologiquement
@@ -16631,14 +21193,20 @@ des désinfectants pour trayons
 Explications
 3.1
 
-Les concentrations maximales sont fixées pour la denrée à l’état frais ou
-non travaillée. Pour les denrées sèches, à l’exception de celles qui sont
-consommées en l’état, les concentrations maximales se rapportent aux
-denrées reconstituées.
+Les concentrations maximales sont fixées pour la denrée à l’état frais ou non
+travaillée. Pour les denrées sèches, à l’exception de celles qui sont consommées en l’état, les concentrations maximales se rapportent aux denrées
+reconstituées.
 
 3.2
 
-Lorsque seul le terme viande est mentionné dans la liste, les concentrations maximales sont valables pour toutes les parties du corps animal.
+Lorsque seul le terme viande est mentionné dans la liste, les concentrations
+maximales sont valables pour toutes les parties du corps animal.
+
+120
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
 
 Domaine d’application:
 Aa = antiallergiques
@@ -16671,54 +21239,90 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
+3
+
+4
+
+5
+
 Acide oxolinique
 Acide oxolinique
 Acide oxolinique
+Acide tolfénamique
+Acide tolfénamique
+Acide tolfénamique
+Acide tolfénamique
 Albendazole
 
 C
 C
 C
+Tr
+Tr
+Tr
+Tr
 Ap
 
-94
-
-3
-
 lait
-œufs
+oeufs
 viandes
 foie
+rognons
+lait
+viande musculaire
+foie
 
-4
+0.01
+0.01
+0.01
+0.4
+0.1
+0.05
+0.05
+1
 
-5
+Albendazole
+
+Ap
+
+oeufs
+
+0.5
+
+Albendazole
+
+Ap
+
+rognons
+
+0.5
 
 Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
 
-0.01
-0.01
-0.01
-1
-
 6
 Remarques
 
-somme
+somme d’albendazole sulfoxyde,
 d’albendazole
-sulfoxyde,
+sulfone et d’albendazole 2-aminosulfone, mesurés
+comme albendazole
+somme d’albendazole sulfoxyde,
 d’albendazole
-sulfone et
-d’albendazole 2amino-sulfone,
-mesurés comme
-albendazole
+sulfone et d’albendazole 2-aminosulfone, mesurés
+comme albendazole
+somme d’albendazole sulfoxyde,
+d’albendazole
+sulfone et d’albendazole 2-aminosulfone, mesurés
+comme albendazole
+
+121
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -16728,28 +21332,6 @@ Substance active
 
 Domai- Denrées alimentaires
 ne d’application
-
-3
-
-4
-
-5
-
-Albendazole
-
-Ap
-
-œufs
-
-0.5
-
-Albendazole
-
-Ap
-
-rognon
-
-0.5
 
 Albendazole
 
@@ -16781,65 +21363,103 @@ Ap
 
 foie
 
+0.2
+
+Amitraze
+
+Ap
+
+miel
+
+0.2
+
+Amitraze
+
+Ap
+
+rognons
+
+0.2
+
+Amitraze
+
+Ap
+
+viande musculaire
+
+0.05
+
+Amitraze
+
+Ap
+
+lait
+
+0.01
+
+Amoxicilline
+Amoxicilline
+Amoxicilline
+
+C
+C
+C
+
+viandes
+oeufs
+lait
+
+122
+
+3
+
+4
+
+5
+
 Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
 
-0.2
+0.05
+0.01
+0.004
 
 6
 Remarques
 
-somme
+somme d’albendazole sulfoxyde,
 d’albendazole
-sulfoxyde,
+sulfone et d’albendazole 2-aminosulfone, mesurés
+comme albendazole
+somme d’albendazole sulfoxyde,
 d’albendazole
-sulfone et
-d’albendazole 2amino-sulfone,
-mesurés comme
-albendazole
-somme
+sulfone et d’albendazole 2-aminosulfone, mesurés
+comme albendazole
+somme d’albendazole sulfoxyde,
 d’albendazole
-sulfoxyde,
-d’albendazole
-sulfone et
-d’albendazole 2amino-sulfone,
-mesurés comme
-albendazole
-somme
-d’albendazole
-sulfoxyde,
-d’albendazole
-sulfone et
-d’albendazole 2amino-sulfone,
-mesurés comme
-albendazole
-somme
-d’albendazole
-sulfoxyde,
-d’albendazole
-sulfone et
-d’albendazole 2amino-sulfone,
-mesurés comme
-albendazole
-somme
-d’albendazole
-sulfoxyde,
-d’albendazole
-sulfone et
-d’albendazole 2amino-sulfone,
-mesurés comme
-albendazole
+sulfone et d’albendazole 2-aminosulfone, mesurés
+comme albendazole
 somme d’amitraze
-et de ses métabolites; mesurés comme
-2,4-diméthylaniline
-
-95
+et de ses métabolites; mesurés
+comme 2,4diméthylaniline
+somme d’amitraze
+et de ses métabolites; mesurés
+comme 2,4diméthylaniline
+somme d’amitraze
+et de ses métabolites; mesurés
+comme 2,4diméthylaniline
+somme d’amitraze
+et de ses métabolites; mesurés
+comme 2,4diméthylaniline
+somme d’amitraze
+et de ses métabolites; mesurés
+comme 2,4diméthylaniline
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -16854,57 +21474,18 @@ ne d’application
 
 4
 
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
 5
 
-Remarques
-
-Amitraze
-
-Ap
-
-miel
-
-0.2
-
-Amitraze
-
-Ap
-
-rognon
-
-0.2
-
-Amitraze
-
-Ap
-
-viande musculaire
-
-0.05
-
-somme d’amitraze
-et de ses métabolites; mesurés comme
-2,4-diméthylaniline
-somme d’amitraze
-et de ses métabolites; mesurés comme
-2,4-diméthylaniline
-somme d’amitraze
-et de ses métabolites; mesurés comme
-2,4-diméthylaniline
-
-Amoxicilline
-Amoxicilline
 Ampicilline
 Ampicilline
+Apramycine
+Apramycine
+Apramycine
 Avermectine B1a
 Avermectine B1a
 Azapérone
 
+C
 C
 C
 C
@@ -16915,12 +21496,14 @@ Tr
 
 viandes
 lait
-viandes
-lait
+rognons
+foie
+viande musculaire
 foie
 tissu adipeux animal
 viandes
 
+1
 0.02
 0.01
 0.1
@@ -16937,7 +21520,7 @@ Baquiloprime
 
 C
 
-rognon
+rognons
 
 0.2
 
@@ -16949,10 +21532,106 @@ viande musculaire
 
 0.02
 
+Benzylpénicilline
+Benzylpénicilline
+Bromopropylate
+Bromure de butylscopolamine
+Bromure de butylscopolamine
+Carazolol
+Carazolol
+Carazolol
+Carazolol
+Carprofène
+
+C
+C
+Ap
+Tr
+
+viandes
+lait
+miel
+lait
+
+0.1
+0.1
+
+Tr
+
+viandes
+
+0.1
+
+Bb
+Bb
+Bb
+Bb
+Tr
+
+foie
+rognons
+viande musculaire
+lait
+foie
+
+1
+
+Carprofène
+
+Tr
+
+rognons
+
+1
+
+Carprofène
+
+Tr
+
+tissu adipeux animal
+
+1
+
+Carprofène
+
+Tr
+
+viande musculaire
+
+0.5
+
+Céfacétrile
+Céfapirine
+
+C
+C
+
+lait
+rognons
+
+0.125
+0.1
+
+Céfapirine
+
+C
+
+foie
+
+0.05
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+6
+Remarques
+
 0.05
 0.004
-0.05
-0.004
+20
+10
 
 somme d’azapérone
 et azapérol
@@ -16962,49 +21641,40 @@ tous métabolites
 incl.
 tous métabolites
 incl.
-
-Benzylpénicilline
-C
-Benzylpénicilline
-C
-Bromopropylate
-Ap
-Bromure de butylscopo- Tr
-lamine
-Carazolol
-Bb
-Carazolol
-Bb
-Carazolol
-Bb
-Carazolol
-Bb
-Céfapirine
-C
-
-viandes
-lait
-miel
-viandes
-foie
-rognon
-viande musculaire
-lait
-rognon
+0.05
+0.004
 
 0.01
 0.01
 0.005
 0.001
-0.1
+pas pour les vaches
+laitières
+pas pour les vaches
+laitières
+pas pour les vaches
+laitières
+pas pour les vaches
+laitières
+somme de céfapirine et céfapirine
+désacétylée
+somme de céfapirine et céfapirine
+désacétylée
 
-Céfapirine
+123
 
-C
+817.021.23
 
-foie
+Denrées alimentaires et divers objets usuels
 
-0.05
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
 
 Céfapirine
 
@@ -17014,14 +21684,117 @@ tissu adipeux animal
 
 0.05
 
-96
+Céfapirine
 
-6
+C
+
+viande musculaire
 
 0.05
-0.004
+
+Céfapirine
+
+C
+
+lait
+
+0.01
+
+Cefquinome
+Cefquinome
+Cefquinome
+Cefquinome
+Cefquinome
+Cefquinome
+Ceftiofur
+
+C
+C
+C
+C
+C
+C
+C
+
+rognons
+foie
+peau de porc
+tissu adipeux animal
+viande musculaire
+lait
+rognons
+
+0.2
 0.1
+0.05
+0.05
+0.05
+0.02
+6
+
+Ceftiofur
+
+C
+
+foie
+
+2
+
+Ceftiofur
+
+C
+
+tissu adipeux animal
+
+2
+
+Ceftiofur
+
+C
+
+viande musculaire
+
+1
+
+Ceftiofur
+
+C
+
+lait
+
 0.1
+
+Chloramphénicole
+Chloramphénicole
+Chloramphénicole
+
+C
+C
+C
+
+lait
+oeufs
+viandes
+
+0.001
+0.001
+0.001
+
+124
+
+3
+
+4
+
+5
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+6
+Remarques
 
 somme de céfapirine et céfapirine
 désacétylée
@@ -17029,10 +21802,31 @@ somme de céfapirine et céfapirine
 désacétylée
 somme de céfapirine et céfapirine
 désacétylée
+
+somme de tous les
+résidus contenant la
+structure bétalactame exprimés
+comme desfuroylceftiofur
+somme de tous les
+résidus contenant la
+structure bétalactame exprimés
+comme desfuroylceftiofur
+somme de tous les
+résidus contenant la
+structure bétalactame exprimés
+comme desfuroylceftiofur
+somme de tous les
+résidus contenant la
+structure bétalactame exprimés
+comme desfuroylceftiofur
+somme de tous les
+résidus contenant la
+structure bétalactame exprimés
+comme desfuroylceftiofur
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -17047,161 +21841,8 @@ ne d’application
 
 4
 
-5
-
-Céfapirine
-
-C
-
-viande musculaire
-
-0.05
-
-Céfapirine
-
-C
-
-lait
-
-0.01
-
-Cefquinome
-Cefquinome
-Cefquinome
-Cefquinome
-Cefquinome
-Cefquinome
-Ceftiofur
-
-C
-C
-C
-C
-C
-C
-C
-
-rognon
-foie
-peau de porc
-tissu adipeux animal
-viande musculaire
-lait
-rognon
-
-0.2
-0.1
-0.05
-0.05
-0.05
-0.02
-6
-
-Ceftiofur
-
-C
-
-foie
-
-2
-
-Ceftiofur
-
-C
-
-tissu adipeux animal
-
-2
-
-Ceftiofur
-
-C
-
-viande musculaire
-
-1
-
-Ceftiofur
-
-C
-
-lait
-
-0.1
-
-Chloramphénicole
-Chloramphénicole
-Chloramphénicole
 Clenbutérol
 Clenbutérol
-
-C
-C
-C
-Ex
-Ex
-
-lait
-oeufs
-viandes
-foie
-rognon
-
-0.001
-0.001
-0.001
-0.0005
-0.0005
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-6
-Remarques
-
-somme de céfapirine et céfapirine
-désacétylée
-somme de céfapirine et céfapirine
-désacétylée
-
-somme de tous les
-résidus contenant la
-structure bétalactame exprimés
-comme desfuroylceftiofur
-somme de tous les
-résidus contenant la
-structure bétalactame exprimés
-comme desfuroylceftiofur
-somme de tous les
-résidus contenant la
-structure bétalactame exprimés
-comme desfuroylceftiofur
-somme de tous les
-résidus contenant la
-structure bétalactame exprimés
-comme desfuroylceftiofur
-somme de tous les
-résidus contenant la
-structure bétalactame exprimés
-comme desfuroylceftiofur
-
-97
-
-817.021.23
-
-Police des denrées alimentaires et de divers objets usuels
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
 Clenbutérol
 Clenbutérol
 Clopidol
@@ -17225,6 +21866,8 @@ Cyperméthrine
 
 Ex
 Ex
+Ex
+Ex
 K
 Ap
 Ap
@@ -17244,20 +21887,22 @@ Ap
 Ap
 Ap
 
+foie
+rognons
 viande musculaire
 lait
 viandes
-rognon
+rognons
 foie
 viande musculaire
-rognon
+rognons
 tissu adipeux animal
 foie
 viande musculaire
 viandes
 lait
 oeufs
-rognon
+rognons
 foie
 viande musculaire
 lait
@@ -17301,7 +21946,7 @@ Cyperméthrine
 
 Ap
 
-rognon
+rognons
 
 0.02
 
@@ -17319,8 +21964,6 @@ Danofloxacine
 Danofloxacine
 Danofloxacine
 Danofloxacine
-Decoquinate
-Detomidine
 
 C
 C
@@ -17328,23 +21971,13 @@ C
 C
 C
 C
-C
-Tr
 
 foie
-rognon
+rognons
 viande musculaire
 peau
 tissu adipeux animal
 lait
-viandes
-foie
-
-98
-
-3
-
-4
 
 5
 
@@ -17356,6 +21989,8 @@ mg/kg
 6
 Remarques
 
+0.0005
+0.0005
 0.0001
 0.00005
 5
@@ -17377,26 +22012,32 @@ Remarques
 0.5
 0.2
 
-somme des isomères
-somme des isomères
-somme des isomères
-somme des isomères
-somme des isomères
-somme des isomères
-somme des isomères
+somme des
+isomères
+somme des
+isomères
+somme des
+isomères
+somme des
+isomères
+somme des
+isomères
+somme des
+isomères
+somme des
+isomères
 0.4
 0.4
 0.2
 0.1
 0.1
 0.03
-0.5
 
-0.005
+125
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -17409,6 +22050,8 @@ ne d’application
 
 3
 
+Decoquinate
+Detomidine
 Detomidine
 Detomidine
 Dexaméthasone
@@ -17420,6 +22063,8 @@ Diazinon
 Dibromhexaminol
 Dibromhexaminol
 
+C
+Tr
 Tr
 Tr
 Tr
@@ -17440,6 +22085,10 @@ tolérance limite
 mg/kg
 mg/kg
 
+Difloxacine
+
+C
+
 Dimétridazole
 Doramectine
 Doramectine
@@ -17454,46 +22103,37 @@ Ap
 Ap
 C
 
-viande musculaire
-0.001
-lait
-0.0005
+viandes
 foie
-rognon
+viande musculaire
+lait
+foie
+rognons
 viande musculaire
 lait
 viandes
-0.2
 lait
-0.01
 foie de cheval
-2
-viande musculaire de 0.5
+viande musculaire de
 cheval
 miel
-0.1
 foie
-0.5
 viandes
-0.1
 viandes
 lait
 foie de volaille
-rognon de volaille
+rognons de volaille
 peau de volaille
-tissu adipeux de volaille
+tissu adipeux de
+volaille
 viande musculaire de
 volaille
 viandes
 tissu adipeux animal
-0.1
 foie
-0.05
-rognon
-0.03
+rognons
 viande musculaire
-0.02
-rognon
+rognons
 
 Enrofloxacine
 
@@ -17519,14 +22159,6 @@ peau
 
 0.1
 
-Enrofloxacine
-
-C
-
-tissu adipeux animal
-
-0.1
-
 Dibromobenzophénone Ap
 Diclazuril
 K
@@ -17544,17 +22176,27 @@ Difloxacine
 C
 Difloxacine
 C
-Difloxacine
-C
+
+126
 
 6
 Remarques
 
+0.5
+0.005
+0.001
+0.0005
 0.002
 0.00075
 0.00075
 0.0003
-
+0.2
+0.01
+2
+0.5
+0.1
+0.5
+0.1
 0.3
 0.03
 1.9
@@ -17563,30 +22205,20 @@ Remarques
 0.4
 0.3
 0.01
-
+0.1
+0.05
+0.03
+0.02
 0.3
 
-somme
-d’enrofloxacine et
-ciprofloxacine
-somme
-d’enrofloxacine et
-ciprofloxacine
-somme
-d’enrofloxacine et
-ciprofloxacine
-somme
-d’enrofloxacine et
-ciprofloxacine
-somme
-d’enrofloxacine et
-ciprofloxacine
-
-99
+somme d’enrofloxacine et ciprofloxacine
+somme d’enrofloxacine et ciprofloxacine
+somme d’enrofloxacine et ciprofloxacine
+somme d’enrofloxacine et ciprofloxacine
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -17596,6 +22228,20 @@ Substance active
 
 Domai- Denrées alimentaires
 ne d’application
+
+3
+
+4
+
+5
+
+Enrofloxacine
+
+C
+
+tissu adipeux animal
+
+0.1
 
 Enrofloxacine
 
@@ -17609,7 +22255,7 @@ Enrofloxacine
 
 C
 
-œufs
+oeufs
 
 0.03
 
@@ -17625,7 +22271,7 @@ Eprinomectine B1a
 
 Ap
 
-rognon
+rognons
 
 0.3
 
@@ -17677,7 +22323,7 @@ Fébantel
 
 Ap
 
-œufs
+oeufs
 
 0.5
 
@@ -17685,7 +22331,7 @@ Fébantel
 
 Ap
 
-rognon
+rognons
 
 0.05
 
@@ -17705,14 +22351,6 @@ viande musculaire
 
 0.05
 
-100
-
-3
-
-4
-
-5
-
 Valeur de Valeur
 tolérance limite
 mg/kg
@@ -17721,12 +22359,9 @@ mg/kg
 6
 Remarques
 
-somme
-d’enrofloxacine et
-ciprofloxacine
-somme
-d’enrofloxacine et
-ciprofloxacine
+somme d’enrofloxacine et ciprofloxacine
+somme d’enrofloxacine et ciprofloxacine
+somme d’enrofloxacine et ciprofloxacine
 résidu marqueur
 pour Eprinomectine
 résidu marqueur
@@ -17740,29 +22375,30 @@ pour Eprinomectine
 
 somme de tous les
 résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
+extraits et oxydés
+en oxfendazolesulfone
 somme de tous les
 résidus pouvant être
-extraits et
-oxydés en
-oxfendazolesulfone
+extraits et oxydés
+en oxfendazolesulfone
 somme de tous les
 résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
+extraits et oxydés
+en oxfendazolesulfone
 somme de tous les
 résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
+extraits et oxydés
+en oxfendazolesulfone
 somme de tous les
 résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
+extraits et oxydés
+en oxfendazolesulfone
+
+127
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -17773,12 +22409,6 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
-3
-
-4
-
-5
-
 Fébantel
 
 Ap
@@ -17799,7 +22429,7 @@ Fenbendazole
 
 Ap
 
-œufs
+oeufs
 
 0.5
 
@@ -17807,7 +22437,7 @@ Fenbendazole
 
 Ap
 
-rognon
+rognons
 
 0.05
 
@@ -17847,7 +22477,7 @@ Florfénicol
 
 C
 
-rognon
+rognons
 
 0.3
 
@@ -17859,6 +22489,14 @@ viande musculaire
 
 0.2
 
+128
+
+3
+
+4
+
+5
+
 Valeur de Valeur
 tolérance limite
 mg/kg
@@ -17869,44 +22507,42 @@ Remarques
 
 somme de tous les
 résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
+extraits et oxydés
+en oxfendazolesulfone
 somme de tous les
 résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
+extraits et oxydés
+en oxfendazolesulfone
 somme de tous les
 résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
+extraits et oxydés
+en oxfendazolesulfone
 somme de tous les
 résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
+extraits et oxydés
+en oxfendazolesulfone
 somme de tous les
 résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
+extraits et oxydés
+en oxfendazolesulfone
 somme de tous les
 résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
+extraits et oxydés
+en oxfendazolesulfone
 somme de tous les
 résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
+extraits et oxydés
+en oxfendazolesulfone
 somme de florfénicol et de ses métabolites, déterminée
 comme florfénicolamine
 somme de florfénicol et de ses métabolites, déterminée
 comme florfénicolamine
 somme de florfénicol et de ses métabolites, déterminée
 comme florfénicolamine
-
-101
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -17917,18 +22553,25 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
+3
+
+4
+
 Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
 
+5
+
+6
 Remarques
 
 Flubendazole
 
 Ap
 
-œufs
+oeufs
 
 0.5
 
@@ -17948,17 +22591,107 @@ lait
 
 0.01
 
+benzimidazole; seul
+ou somme des substances d’origine
+benzimidazole; seul
+ou somme des substances d’origine
+benzimidazole; seul
+ou somme des substances d’origine
+
+Fluméquine
+Fluméquine
+Fluméquine
+Fluméquine
+Fluméquine
+Fluméquine
+Fluméquine
+
+C
+C
+C
+C
+C
+C
+C
+
+rognons de bovins
+rognons de chèvre
+rognons de mouton
+rognons de porc
+rognons de volaille
+foie de volaille
+viande musculaire des
+salmonidés (avec peau)
+
+1.5
+1.5
+1.5
+1.5
+1
+0.8
+0.6
+
+Fluméquine
+Fluméquine
+Fluméquine
+Fluméquine
+Fluméquine
+
+C
+C
+C
+C
+C
+
+0.5
+0.5
+0.5
+0.5
+0.4
+
 Fluméquine
 
 C
 
-viande musculaire des
-salmonidés (avec peau)
+Fluméquine
 
+C
+
+Fluméquine
+
+C
+
+Fluméquine
+
+C
+
+Fluméquine
+Fluméquine
+Fluméquine
 Fluméthrine
 
+C
+C
+C
 Ap
 
+foie de bovins
+foie de chèvre
+foie de mouton
+foie de porc
+viande musculaire de
+volaille
+viande musculaire de
+bovin
+viande musculaire de
+chèvre
+viande musculaire de
+mouton
+viande musculaire de
+porc
+lait
+lait de brebis
+lait de chèvre
 tissu adipeux animal
 
 0.15
@@ -17983,130 +22716,36 @@ Fluméthrine
 
 Ap
 
-rognon
+rognons
 
 0.01
 
-Fluméthrine
-
-Ap
-
-viande musculaire
-
-0.01
-
-Fluméthrine
-
-Ap
-
-miel
-
-0.005
-
-benzimidazole; seul
-ou sommes des
-substances
-d’origine
-benzimidazole; seul
-ou sommes des
-substances
-d’origine
-benzimidazole; seul
-ou sommes des
-substances
-d’origine
 peau et viande
 musculaire dans des
-proportions naturelles
-somme des isomères trans-Z
-somme des isomères trans-Z
-somme des isomères trans-Z
-somme des isomères trans-Z
-somme des isomères trans-Z
-somme des isomères trans-Z
+proportions
+naturelles
 
-Fluvalinate
-Furazolidon
-
-Ap
-C
-
-miel
-viandes
-
-0.05
-0.005
-
-Gentamicine
-Gentamicine
-Gentamicine
-Gentamicine
-Iode
-Ivermectine
-Ivermectine
-Kétamine
-
-C
-C
-C
-C
-Z
-Ap
-Ap
-Tr
-
-rognon
-foie
-lait
-viande musculaire
-lait
-foie
-viande musculaire
-lait
-
-0.5
-0.1
-0.02
-0.01
-
-Kétamine
-
-Tr
-
-viandes
-
-0.01
-
-102
-
-3
-
-4
-
-5
-
-0.6
-
-6
-
-tous résidus
-présentant une
-structure 5-nitro
-intacte
-1
 0.2
-0.1
-0.1
-métabolite-H2B1a
-métabolite-H2B1a
-tous métabolites
-incl.
-tous métabolites
-incl.
+0.2
+0.2
+0.2
+0.05
+0.05
+0.05
+somme des
+isomères trans-Z
+somme des
+isomères trans-Z
+somme des
+isomères trans-Z
+somme des
+isomères trans-Z
+
+129
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -18122,14 +22761,199 @@ tolérance limite
 mg/kg
 mg/kg
 
+Remarques
+
+Fluméthrine
+
+Ap
+
+viande musculaire
+
+0.01
+
+Fluméthrine
+
+Ap
+
+miel
+
+0.005
+
+somme des
+isomères trans-Z
+somme des
+isomères trans-Z
+
+Fluvalinate
+Furaltadone
+
+Ap
+C
+
+miel
+viandes
+
+0.05
+
+Furazolidone
+
+C
+
+viandes
+
+0.001
+
+Gentamicine
+Gentamicine
+Gentamicine
+Gentamicine
+Halofuginone
+Halofuginone
+Halofuginone
+Halofuginone
+Iode
+Ivermectine
+Ivermectine
+Kétamine
+
+C
+C
+C
+C
+K
+K
+K
+K
+Z
+Ap
+Ap
+Tr
+
+rognons
+foie
+lait
+viande musculaire
+foie
+rognons
+tissu adipeux animal
+viande musculaire
+lait
+foie
+viande musculaire
+lait
+
+1.0
+0.2
+0.1
+0.1
+0.03
+0.03
+0.025
+0.01
+0.5
+0.1
+0.02
+0.01
+
+Kétamine
+
+Tr
+
+viandes
+
+0.01
+
 Lambda-Cyhalothrine
 Lambda-Cyhalothrine
 Lévamisole
 Lévamisole
 Lévamisole
 Lévamisole
+
+Ap
+Ap
+Ap
+Ap
+Ap
+Ap
+
+viandes
+lait
+oeufs
+foie
+lait
+rognons
+
+0.5
+0.05
+1
+0.1
+0.01
+0.01
+
+130
+
+3
+
+4
+
+5
+
+0.001
+
+6
+
+somme de la furaltadone et des métabolites présentant
+une structure 5nitrofurane intacte
+ainsi que 3-aminomorpholinométhyl2-oxazolidinone
+(AMOZ), calculé en
+furaltadone
+somme de la furazolidone et des
+métabolites présentant une structure 5nitrofurane intacte
+ainsi que 3-amino2-oxazolidinone
+(AOZ), calculé en
+furazolidone
+
+métabolite-H2B1a
+métabolite-H2B1a
+tous métabolites
+incl.
+tous métabolites
+incl.
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+4
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+5
+
 Lévamisole
 Lévamisole
+Lincomycine
+Lincomycine
+Lincomycine
+Lincomycine
+Lincomycine
+Lincomycine
+Lincomycine
 Maduramicineammonium
 Marbofloxacine
 Marbofloxacine
@@ -18141,30 +22965,26 @@ Mebendazole
 
 Ap
 Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
+C
+C
+C
+C
+C
+C
+C
 K
 
-viandes
-lait
-oeufs
-foie
-lait
-rognon
 tissu adipeux animal
 viande musculaire
+rognons
+foie
+lait
+viande musculaire
+oeufs
+peau
+tissu adipeux animal
 viande de volaille
 
-0.5
-0.05
-1
-0.1
-0.01
-0.01
 0.01
 0.01
 
@@ -18177,7 +22997,7 @@ C
 Ap
 
 foie
-rognon
+rognons
 viande musculaire
 lait
 peau de porc
@@ -18210,50 +23030,59 @@ lait
 
 0.01
 
-viande musculaire de
-bovin
-foie
-rognon
-viande musculaire
-lait
-viandes
-foie
-rognon
-lait
-peau de porc
-
-0.002
-
-Melengestrol, acétate de Ho
+Melengestrol, acétate
+de
 Meloxicame
 Meloxicame
 Meloxicame
 Meloxicame
 Metamizol
-Morantel
-Morantel
-Morantel
-Morantel
+
+Ho
+
+0.002
 
 Tr
 Tr
 Tr
 Tr
 Tr
-Ap
-Ap
+
+viande musculaire de
+bovin
+foie
+rognons
+viande musculaire
+lait
+viandes
+
+Metamizol
+
+Tr
+
+lait
+
+0.05
+
+Morantel
+Morantel
+
 Ap
 Ap
 
-3
-
-4
-
-5
+foie
+rognons
 
 6
 Remarques
 
+1.5
+0.5
+0.15
+0.1
+0.05
+0.05
+0.05
 0.025
 0.15
 0.15
@@ -18262,37 +23091,32 @@ Remarques
 0.05
 0.05
 benzimidazole; seul
-ou somme des
-substances
-d’origine
+ou somme des substances d’origine
 benzimidazole; seul
-ou somme des
-substances
-d’origine
+ou somme des substances d’origine
 benzimidazole; seul
-ou somme des
-substances
-d’origine
+ou somme des substances d’origine
 benzimidazole; seul
-ou somme des
-substances
-d’origine
+ou somme des substances d’origine
 
 0.065
 0.065
 0.02
 0.015
 0.1
+
+résidu marqueur:
+4-Méthylaminoantipyrine
+résidu marqueur:
+4-Méthylaminoantipyrine
 0.8
 0.2
-0.1
-0.1
 
-103
+131
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -18305,10 +23129,16 @@ ne d’application
 
 Morantel
 Morantel
+Morantel
+Morantel
 Moxidectine
 Moxidectine
 Moxidectine
 Moxidectine
+Moxidectine
+Nafcilline
+Nafcilline
+Néomycine
 Néomycine
 Néomycine
 Néomycine
@@ -18322,6 +23152,12 @@ Ap
 Ap
 Ap
 Ap
+Ap
+Ap
+Ap
+C
+C
+C
 C
 C
 C
@@ -18329,18 +23165,24 @@ C
 C
 Ap
 
-tissu adipeux animal
-viande musculaire
-tissu adipeux animal
-foie
-rognon
-viande musculaire
-rognon
-foie
 lait
-œufs
+peau de porc
+tissu adipeux animal
 viande musculaire
-œufs
+tissu adipeux animal
+foie
+rognons
+viande musculaire
+lait
+viandes
+lait
+rognons
+lait
+foie
+oeufs
+tissu adipeux animal
+viande musculaire
+oeufs
 
 Nétobimine
 
@@ -18358,54 +23200,35 @@ lait
 
 0.01
 
-Nonoxinol 15
+Nitrofurantoïne
+
+C
+
+viandes
+
+0.001
+
+Nitrofurazone
+
+C
+
+viandes
+
+0.001
+
+Nonoxynol-15
 Oxacilline
 Oxacilline
-Oxfendazole
 
 Z
 C
 C
-Ap
 
 lait
 viandes
 lait
-foie
 
-Oxfendazole
-
-Ap
-
-œufs
-
-0.5
-
-Oxfendazole
-
-Ap
-
-rognon
-
-0.05
-
-Oxfendazole
-
-Ap
-
-tissu adipeux animal
-
-0.05
-
-Oxfendazole
-
-Ap
-
-viande musculaire
-
-0.05
-
-104
+132
 
 3
 
@@ -18423,53 +23246,45 @@ Remarques
 
 0.1
 0.1
+0.1
+0.1
 0.5
 0.1
 0.05
 0.05
-5
+0.04
+0.3
+0.03
+5.0
+1.5
 0.5
 0.5
 0.5
 0.5
 0.5
-
-métabolites
-sulfoxydés incl.
-métabolites
-sulfoxydés incl.
-métabolites
-sulfoxydés incl.
 
 2
 0.3
 0.03
-0.5
 
-somme de tous les
-résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
-somme de tous les
-résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
-somme de tous les
-résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
-somme de tous les
-résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
-somme de tous les
-résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
+métabolites
+sulfoxydés incl.
+métabolites
+sulfoxydés incl.
+métabolites
+sulfoxydés incl.
+somme de la nitrofurantoïne et des
+métabolites présentant une structure 5nitrofurane intacte
+ainsi que 1-aminohydantoïne (AHD),
+calculé en nitrofurantoïne
+somme de la nitrofurazone et des
+métabolites présentant une structure 5nitrofurane intacte
+ainsi que semicarbazide (SEM),
+calculé en nitrofurazone
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -18484,17 +23299,61 @@ ne d’application
 
 4
 
+5
+
+Oxfendazole
+
+Ap
+
+foie
+
+0.5
+
+Oxfendazole
+
+Ap
+
+oeufs
+
+0.5
+
+Oxfendazole
+
+Ap
+
+rognons
+
+0.05
+
+Oxfendazole
+
+Ap
+
+tissu adipeux animal
+
+0.05
+
+Oxfendazole
+
+Ap
+
+viande musculaire
+
+0.05
+
 Oxfendazole
 
 Ap
 
 lait
 
+0.01
+
 Oxibendazole
 
 Ap
 
-œufs
+oeufs
 
 0.5
 
@@ -18554,11 +23413,82 @@ lait
 
 0.05
 
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+6
+Remarques
+
+somme de tous les
+résidus pouvant être
+extraits et oxydés
+en oxfendazolesulfone
+somme de tous les
+résidus pouvant être
+extraits et oxydés
+en oxfendazolesulfone
+somme de tous les
+résidus pouvant être
+extraits et oxydés
+en oxfendazolesulfone
+somme de tous les
+résidus pouvant être
+extraits et oxydés
+en oxfendazolesulfone
+somme de tous les
+résidus pouvant être
+extraits et oxydés
+en oxfendazolesulfone
+somme de tous les
+résidus pouvant être
+extraits et oxydés
+en oxfendazolesulfone
+benzimidazole; seul
+ou somme des substances d’origine
+benzimidazole; seul
+ou somme des substances d’origine
+benzimidazole; seul
+ou somme des substances d’origine
+somme des
+isomères
+somme des
+isomères
+somme des
+isomères
+somme des
+isomères
+somme des
+isomères
+
+133
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Remarques
+
 Perméthrine
 
 Ap
 
-œufs
+oeufs
 
 0.05
 
@@ -18566,7 +23496,7 @@ Perméthrine
 
 Ap
 
-rognon
+rognons
 
 0.05
 
@@ -18586,6 +23516,19 @@ viandes
 
 0.2
 
+somme des
+isomères
+somme des
+isomères
+exprimé sur la
+matière grasse
+exprimé sur la
+matière grasse
+
+Piperazine
+Piperazine
+Piperazine
+Piperazine
 Propetamphos
 Propetamphos
 Propetamphos
@@ -18595,10 +23538,22 @@ Sarafloxacine
 Ap
 Ap
 Ap
+Ap
+Ap
+Ap
+Ap
 C
 C
 
-œufs
+foie
+2
+oeufs
+2
+rognons
+1
+viande musculaire
+0.4
+oeufs
 0.05
 viandes
 0.05
@@ -18614,64 +23569,99 @@ Sarafloxacine
 C
 C
 
+0.01
+0.01
+
+Sarafloxacine
+
+C
+
+Spectinomycine
+Spectinomycine
+Spectinomycine
+Spectinomycine
+Spectinomycine
+Spectinomycine
+Spiramycine
+
+C
+C
+C
+C
+C
+C
+C
+
 peau de volaille
 tissu adipeux de volaille
+viande musculaire de
+volaille
+rognons
+foie
+peau
+tissu adipeux animal
+viande musculaire
+lait
+foie
+
+Spiramycine
+
+C
+
+rognons
+
+0.3
+
+Spiramycine
+
+C
+
+tissu adipeux animal
+
+0.3
+
+Spiramycine
+
+C
+
+lait
+
+0.2
+
+134
+
+3
+
+4
 
 5
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-0.01
 
 0.1
 0.03
 
 6
-Remarques
-
-somme de tous les
-résidus pouvant être
-extraits et
-oxydés en oxfendazole-sulfone
-benzimidazole; seul
-ou somme des
-substances
-d’origine
-benzimidazole; seul
-ou somme des
-substances
-d’origine
-benzimidazole; seul
-ou somme des
-substances
-d’origine
-somme des isomères
-somme des isomères
-somme des isomères
-somme des isomères
-somme des isomères
-somme des isomères
-somme des isomères
-exprimé sur la
-matière grasse
-exprimé sur la
-matière grasse
 
 peau et viande
 musculaire dans des
 proportions naturelles
 
 0.01
-0.01
+5
+2
+0.5
+0.5
+0.3
+0.2
+0.6
 
-105
+somme de spiramycine et néospiramycine
+somme de spiramycine et néospiramycine
+somme de spiramycine et néospiramycine
+somme de spiramycine et néospiramycine
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -18684,52 +23674,9 @@ ne d’application
 
 3
 
-Sarafloxacine
-
-C
-
-Spiramycine
-
 4
 
 5
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-0.01
-
-C
-
-viande musculaire de
-volaille
-foie
-
-Spiramycine
-
-C
-
-rognon
-
-0.3
-
-Spiramycine
-
-C
-
-tissu adipeux animal
-
-0.3
-
-Spiramycine
-
-C
-
-lait
-
-0.2
 
 Spiramycine
 
@@ -18753,14 +23700,14 @@ C
 C
 C
 
-rognon
+rognons
 foie
 viande musculaire
 lait
 miel
 lait
 
-1
+1.0
 0.5
 0.5
 0.2
@@ -18771,7 +23718,7 @@ Sulfamidés
 
 C
 
-œufs
+oeufs
 
 0.1
 
@@ -18796,190 +23743,83 @@ Tétracyclines
 Tétracyclines
 Tétracyclines
 Tétracyclines
+Tétracyclines
 
 C
 C
 C
 C
 C
+C
 
-rognon
+rognons
 foie
-œufs
+oeufs
 lait
 viande musculaire
+miel
 
-106
+Thiabendazole
 
-0.6
+Ap
+
+oeufs
+
+0.5
+
+Thiabendazole
+
+Ap
+
+lait
+
+0.1
+
+Thiabendazole
+
+Ap
+
+viandes
+
+0.1
+
+Thiamphénicol
+
+C
+
+lait
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
 
 6
 Remarques
 
 somme de spiramycine et néospiramycine
-somme de spiramycine et néospiramycine
-somme de spiramycine et néospiramycine
-somme de spiramycine et néospiramycine
-somme de spiramycine et néospiramycine
 
-somme des
-substances
-d’origine
-somme des
-substances
-d’origine
-somme des
-substances
-d’origine
+somme des substances d’origine
+somme des substances d’origine
+somme des substances d’origine
 la somme des
 résidus provenant
-de toutes les
-substances du
-groupe des
-sulfamidés ne doit
-pas dépasser
+de toutes les substances du groupe
+des sulfamidés ne
+doit pas dépasser
 0.05 mg/kg
 0.6
 0.3
 0.2
 0.1
 0.1
-
-817.021.23
-
-Substances étrangères et composants
-
-1
-
-2
-
-Substance active
-
-Domai- Denrées alimentaires
-ne d’application
-
-3
-
-4
-
-Tétracyclines
-
-C
-
-miel
-
-Thiabendazole
-
-Ap
-
-œufs
-
-0.5
-
-Thiabendazole
-
-C
-
-lait
-
-0.1
-
-Thiabendazole
-
-Ap
-
-viandes
-
-0.1
-
-Thiamphénicol
-Thiamphénicol
-Thymol
-Tilmicosine
-Tilmicosine
-Tilmicosine
-Tilmicosine
-Trenbolone, beta-
-
-C
-C
-Ap
-C
-C
-C
-C
-Ho
-
-Trichlorfon
-Trichlorfon
-Triclabendazole
-
-Ap
-Ap
-Ap
-
-lait
-viandes
-miel
-foie
-rognon
-tissu adipeux animal
-viande musculaire
-viande musculaire de
-bovin
-viandes
-lait
-œufs
-
-Triclabendazole
-
-Ap
-
-viandes
-
-0.1
-
-Triclabendazole
-
-Ap
-
-lait
-
-0.01
-
-Triméthoprime
-Triméthoprime
-Tylosin
-
-C
-C
-C
-
-lait
-viandes
-viandes
-
-0.05
-0.05
-
-5
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
 0.02
-
-6
-Remarques
 
 la somme des
 résidus provenant
-de toutes les
-substances du
-groupe des tétracyclines ne doit pas
-dépasser
+de toutes les substances du groupe
+des tétracyclines ne
+doit pas dépasser
 0.02 mg/kg
 somme de thiabendazole et de
 5-hydroxythiabendazole
@@ -18989,37 +23829,12 @@ somme de thiabendazole et de
 5-hydroxythiabendazole
 
 0.05
-0.05
-0.8
-1
-1
-0.05
-0.05
-0.002
-0.1
-0.05
-0.5
 
-benzimidazole; seul
-ou somme des
-substances
-d’origine
-benzimidazole; seul
-ou somme des
-substances
-d’origine
-benzimidazole; seul
-ou somme des
-substances
-d’origine
-
-0.1
-
-107
+135
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -19030,7 +23845,242 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Thiamphénicol
+Thymol
+Tiamuline
+
+C
+Ap
+C
+
+viandes
+miel
+foie
+
+0.8
+
+Tiamuline
+
+C
+
+oeufs
+
+1
+
+Tiamuline
+
+C
+
+viande musculaire
+
+0.1
+
+Tilmicosine
+Tilmicosine
+Tilmicosine
+Tilmicosine
+Toltrazuril
+
+C
+C
+C
+C
+K
+
+foie
+rognons
+tissu adipeux animal
+viande musculaire
+foie
+
+1
+1
+0.05
+0.05
+0.6
+
+Toltrazuril
+
+K
+
+rognons
+
+0.4
+
+Toltrazuril
+
+K
+
+tissu adipeux animal
+
+0.2
+
+Toltrazuril
+
+K
+
+peau
+
+0.2
+
+Toltrazuril
+
+K
+
+viande musculaire
+
+0.1
+
+Trenbolone, beta-
+
+Ho
+
+0.002
+
+Trichlorfon
+Trichlorfon
+Triclabendazole
+
+Ap
+Ap
+Ap
+
+viande musculaire de
+bovin
+viandes
+lait
+oeufs
+
+Triclabendazole
+
+Ap
+
+viandes
+
+0.1
+
+Triclabendazole
+
+Ap
+
+lait
+
+0.01
+
+Triméthoprime
+Triméthoprime
+Tulathromycine
+
+C
+C
+C
+
+lait
+viandes
+foie
+
+0.05
+0.05
+
+136
+
+3
+
+4
+
+5
+
+6
+Remarques
+
+0.05
+1
+
+0.1
+0.05
+0.5
+
+somme des métabolites pouvant être
+hydrolysés en 8alpha-hydroxymutiline
+résidu marqueur:
+Tiamuline
+somme des métabolites pouvant être
+hydrolysés en 8alpha-hydroxymutiline
+
+dosé comme toltrazurilsulfone
+dosé comme toltrazurilsulfone
+dosé comme toltrazurilsulfone
+dosé comme toltrazurilsulfone
+dosé comme toltrazurilsulfone
+
+benzimidazole; seul
+ou somme des substances d’origine
+benzimidazole; seul
+ou somme des substances d’origine
+benzimidazole; seul
+ou somme des substances d’origine
+
+3
+
+pas pour les vaches
+laitières
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Substance active
+
+Domai- Denrées alimentaires
+ne d’application
+
+3
+
+Tulathromycine
+
+C
+
+rognons
+
+Tulathromycine
+
+C
+
+viande musculaire
+
 Tylosin
+
+C
+
+oeufs
+
+0.2
+
+Tylosin
+
+C
+
+viandes
+
+0.1
+
+Tylosin
+
+C
+
+lait
+
+0.05
+
 Valnémuline
 Valnémuline
 Valnémuline
@@ -19041,14 +24091,26 @@ Vedaprofen
 C
 C
 C
-C
 Tr
 Tr
 Tr
+
+0.5
+0.1
+0.05
 
 Vert de malachite
 
 C
+
+foie
+rognons
+viande musculaire
+rognons de cheval
+foie de cheval
+viande musculaire de
+cheval
+poissons
 
 Xylazine
 Xylazine
@@ -19058,19 +24120,6 @@ Tr
 Tr
 Ho
 
-108
-
-3
-
-lait
-foie
-rognon
-viande musculaire
-rognon de cheval
-foie de cheval
-viande musculaire de
-cheval
-poissons
 lait
 viandes
 viande musculaire de
@@ -19085,30 +24134,43 @@ tolérance limite
 mg/kg
 mg/kg
 
+3
+0.1
+
 6
 Remarques
 
-0.05
-0.5
-0.1
-0.05
+pas pour les vaches
+laitières
+pas pour les vaches
+laitières
+résidu marqueur:
+Tylosine A
+résidu marqueur:
+Tylosine A
+résidu marqueur:
+Tylosine A
+
 1
 0.1
 0.05
 0.01
+
+résidu marqueur,
+leucobase du vert
+de malachite
+
 0.01
 0.01
 0.002
 
-résidu marqueur:
-leucobase du vert
-de malachite
+137
 
 817.021.23
 
-Substances étrangères et composants
-
 4
+
+Denrées alimentaires et divers objets usuels
 
 Liste des concentrations maximales (valeurs de tolérance,
 valeurs limites) pour d’autres substances étrangères ou
@@ -19117,25 +24179,28 @@ composants
 Explications
 4.1
 
-Les concentrations maximales concernent, sauf indication contraire dans
-la liste, la partie comestible de la denrée alimentaire. Pour les denrées
-sèches, lorsqu’elles ne sont pas expressément déclarées comme telles, les
-concentrations maximales se rapportent aux denrées reconstituées.
+Les concentrations maximales concernent, sauf indication contraire dans la
+liste, la partie comestible de la denrée alimentaire. Pour les denrées sèches,
+lorsqu’elles ne sont pas expressément déclarées comme telles, les concentrations maximales se rapportent aux denrées reconstituées.
 
 4.2
 
-Pour les denrées alimentaires transformées (mélanges, extraits, concentrés, etc.), il y a lieu de prendre en considération, sauf indication contraire
-dans la liste, la concentration maximale fixée pour chacun des constituants, au prorata de sa présence dans le produit.
+Pour les denrées alimentaires transformées (mélanges, extraits, concentrés,
+etc.), il y a lieu de prendre en considération, sauf indication contraire dans la
+liste, la concentration maximale fixée pour chacun des constituants, au
+prorata de sa présence dans le produit.
 
 4.3
 
-On entend par «fruits» les espèces végétales non travaillées définies à
-l’art. 185 ODAl.
+On entend par «fruits» les espèces végétales non travaillées définies à l’art. 2
+de l’ordonnance du DFI du 23 novembre 2005 sur les fruits, les légumes et
+leurs dérivés.
 
 4.4
 
-On entend par «légumes» les plantes et parties de plantes définies à
-l’art. 188 ODAl.
+On entend par «légumes» les plantes et parties de plantes définies à l’art. 5
+de l’ordonnance du DFI du 23 novembre 2005 sur les fruits, les légumes et
+leurs dérivés.
 
 1
 
@@ -19170,15 +24235,6 @@ Acétate de méthyle
 Acide agarique
 Acide agarique
 
-1
-100
-100
-20
-
-autres; provenant d’arômes
-
-Acide érucique
-
 mélasse
 boissons alcooliques
 denrées alimentaires
@@ -19190,29 +24246,34 @@ graisses et huiles
 comestibles
 margarines
 
+1
+100
+100
+
 vert, torréfié ou extrait;
-provenant de l’extraction de
-la caféine, des substances
-irritantes ou amères; exprimé sur la matière
-sèche
-vert ou extrait; provenant de
-l’extraction de la
-caféine, des substances
-irritantes ou amères;
 exprimé sur la matière
-sèche
+sèche; provenant de
+l’extraction de la caféine,
+des substances irritantes ou
+amères
+vert ou extrait; exprimé sur
+la matière sèche; provenant
+de l’extraction de la
+caféine, des substances
+irritantes ou amères
 sucre de mélasse
 provenant d’arômes
 provenant d’arômes
 
-Acide érucique
+20
 
-minarines
-
-50000
+autres; provenant d’arômes
 
 Acide agarique
 Acide érucique
+Acide érucique
+
+138
 
 50000
 50000
@@ -19225,14 +24286,10 @@ exprimé sur la teneur totale
 en acides gras
 exprimé sur la teneur totale
 en acides gras
-exprimé sur la teneur totale
-en acides gras
-
-109
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -19251,10 +24308,24 @@ mg/kg
 
 4
 
-Acide éthylènediamine- eau potable
-tétracétique (EDTA)
+Remarques
+
+Acide érucique
+
+minarines
+
+50000
+
+exprimé sur la teneur totale
+en acides gras
+
+Acide
+eau potable
+éthylènediaminetétracétique (EDTA)
 Acide nitrilotriacétique eau potable
-Acide sulfureux
+Acides, volatils
+vins doux, naturels
+Acides, volatils
 boissons spiritueuses
 
 0.005
@@ -19262,36 +24333,10 @@ boissons spiritueuses
 0.2
 
 0.003
-50
-
-0.2
-
-Acide sulfureux
-
-mélasse
-
-40
-
-Acide sulfureux
-
-sirop de glucose
-
-20
-
-Acide sulfureux
-
-sucres
-
-15
-
-Acides, volatils
-Acides, volatils
-
-vins doux, naturels
-boissons spiritueuses
-
 1600
 1500
+
+0.2
 
 Acides, volatils
 Acides, volatils
@@ -19360,29 +24405,36 @@ levure sèche
 
 0.05
 
+Benzo[a]pyrène
+
+plantes à infusion
+
+0.05
+
+Benzo[a]pyrène
+
+thé
+
+0.05
+
+Benzo[a]pyrène
+
+produits à base de
+poisson
+
+0.005
+
 Azarone, betaAzarone, beta-
 
-110
-
 5
-Remarques
 
 50
 0.1
 
-calculé en SO2 en mg/l,
-exprimé sur l’alcool pur
-calculé en SO2; exprimé sur
-la matière sèche
-calculé en SO2; exprimé sur
-la matière sèche
-sauf sirop de glucose;
-calculé en SO2; exprimé sur
-la matière sèche
 calculé en acide acétique
-calculé en acide acétique en
-mg/l, exprimé sur l’alcool
-pur
+exprimé sur l’alcool pur;
+calculé en acide acétique
+en mg/l
 calculé en acide acétique
 calculé en acide acétique
 calculé en acide acétique
@@ -19410,14 +24462,21 @@ autres; provenant d’arômes
 
 fumé; exprimé sur la
 matière sèche
-secs; exprimé sur la matière
+séchés; exprimé sur la
+matière sèche
+exprimé sur la matière
 sèche
 exprimé sur la matière
 sèche
+sauf thé fumé; exprimé sur
+la matière sèche
+fumés
+
+139
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -19434,37 +24493,18 @@ tolérance limite
 mg/kg
 mg/kg
 
-Remarques
-
 Benzo[a]pyrène
 
-plantes à infusion
-
-0.05
+0.002
 
 Benzo[a]pyrène
-
-thé
-
-0.05
-
-exprimé sur la matière
-sèche
-sauf thé fumé; exprimé sur
-la matière sèche
-
 Benzo[a]pyrène
-
-0.01
-
 Benzo[a]pyrène
 
 graisses et huiles
 comestibles
 margarines
 minarines
-produits à base de
-poisson
 baies
 
 Benzo[a]pyrène
@@ -19496,29 +24536,39 @@ légumes
 
 Benzo[a]pyrène
 
+préparations à base de
+céréales et autres
+aliments pour bébés
+préparations pour
+nourrissons et
+préparations de suite
 produits à base de
 viande
 produits céréaliers
 
-0.001
+Benzo[a]pyrène
+Benzo[a]pyrène
+Benzo[a]pyrène
+Benzo[a]pyrène
 
-Benzo[a]pyrène
-Benzo[a]pyrène
-Benzo[a]pyrène
-
-Benzo[a]pyrène
+toutes denrées
+alimentaires
+Berbérine
+boissons alcooliques
+Berbérine
+toutes denrées
+alimentaires
+Biphényles polychlorés foie de poisson
+Biphényles polychlorés oeufs de poisson
+Biphényles polychlorés viandes
 
 4
 
-0.01
-0.01
-0.005
-
-5
-
-fumés
-
+0.002
+0.002
 0.001
+
+Remarques
 
 provenant de
 l’environnement
@@ -19531,27 +24581,26 @@ provenant de
 l’environnement
 provenant de
 l’environnement
+0.001
+0.001
+
+0.001
+
 fumés
 
 0.001
 
-Benzo[a]pyrène
+provenant de
+l’environnement
+provenant d’arômes
 
-toutes denrées
 0.00003
-alimentaires
-Berbérine
-boissons alcooliques
 10
-Berbérine
-toutes denrées alimen0.1
-taires
-Biphényles polychlorés foie de poisson
+0.1
 3
-Biphényles polychlorés œufs de poisson
 3
-Biphényles polychlorés viandes
 2.5
+
 Biphényles polychlorés crustacés
 Biphényles polychlorés échinodermes
 Biphényles polychlorés mollusques
@@ -19564,16 +24613,17 @@ Biphényles polychlorés lait et produits laitiers
 1
 0.5
 
-Biphényles polychlorés œufs
+Biphényles polychlorés oeufs
 Biphényles polychlorés denrées alimentaires
 végétales
 
 0.2
 0.1
 
-provenant de
-l’environnement
-provenant d’arômes
+140
+
+5
+
 provenant d’arômes
 autres; provenant d’arômes
 
@@ -19584,11 +24634,9 @@ exprimé sur la matière
 grasse
 entiers
 
-111
-
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -19605,45 +24653,28 @@ tolérance limite
 mg/kg
 mg/kg
 
-4
-
-5
-Remarques
-
 Biphényles polychlorés préparations à base de
 céréales et autres
 aliments pour bébés
 Biphényles polychlorés préparations pour
-nourrissons et préparations de suite
+nourrissons et
+préparations de suite
 Bromate
 eau potable
-0.01
-
-0.03
-
-exprimé sur la préparation
-telle que consommée
-
-0.01
-
-exprimé sur la préparation
-telle que consommée
-
-Bromo-dichlorométhane eau potable
-Bromure ionique
+eau potable
 vin
-Butanol-1
 toutes denrées
 alimentaires
 
-0.015
 1
 1
 
 Butanol-2
 
-toutes denrées alimen- 1
-taires
+toutes denrées
+alimentaires
+
+1
 
 Carbamate d’éthyle
 
@@ -19664,11 +24695,6 @@ eau potable
 0.1
 0.2
 
-Chloro-3-propanediol- condiments liquides
-1,2
-Composés polaires
-graisses et huiles
-comestibles à friture
 Coumarine
 Coumarine
 Coumarine
@@ -19677,16 +24703,14 @@ Cyanure d’hydrogène
 Cyanure d’hydrogène
 Cyanure d’hydrogène
 Cyanure d’hydrogène
-
-112
 
 gomme à mâcher
 boissons alcooliques
 confiseries au caramel
 toutes denrées
 alimentaires
-eaux-de-vie de fruits à
-noyau
+eaux-de-vie de fruits
+à noyau
 eaux-de-vie de marc de
 fruits à noyau
 massepain, ses
@@ -19694,23 +24718,51 @@ succédanés ou produits
 similaires
 nougat
 
+5
+Remarques
+
+0.03
+
+exprimé sur la préparation
+telle que consommée
+
+0.01
+
+exprimé sur la préparation
+telle que consommée
+
+0.01
+
+Bromodichlorométhane
+Bromure ionique
+Butanol-1
+
+Chloro-3-propanediol- condiments liquides
+1,2
+Composés polaires
+graisses et huiles
+comestibles à friture
+
+4
+
 provenant du traitement de
 l’eau potable
+0.015
 
 1
 
 sauf spiritueux; provenant
-de l’obtention d’arôme à
+de l’obtention d’arômes à
 partir de sources naturelles
 d’arômes
 sauf spiritueux; provenant
-de l’obtention d’arôme à
+de l’obtention d’arômes à
 partir de sources naturelles
 d’arômes
-n’est pas applicable aux
-spiritueux produits avant
-2003 (date de distillation);
-en mg/l
+en mg/l; n’est pas
+applicable aux spiritueux
+produits avant 2003 (date
+de distillation)
 provenant du traitement de
 l’eau potable
 provenant du traitement de
@@ -19734,10 +24786,10 @@ autres; provenant d’arômes
 
 50
 
-total en HCN en mg/l,
-exprimé sur l’alcool pur
-total en HCN en mg/l,
-exprimé sur l’alcool pur
+exprimé sur l’alcool pur;
+total en HCN en mg/l
+exprimé sur l’alcool pur;
+total en HCN en mg/l
 provenant d’arômes
 
 50
@@ -19746,9 +24798,11 @@ provenant d’arômes
 
 100
 
+141
+
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -19790,45 +24844,35 @@ alimentaires
 Cyanure d’hydrogène
 Cyclohexane
 
-Dibromo-chloroeau potable
-méthane
-Dichloro-1,1-éthylène eau potable
-Dichloro-1,2-éthane
-eau potable
-Dichloro-1,2-éthylène eau potable
-Dichloro-1,3-propanol-2condiments liquides
-Dichlorobenzène, 1,4- miel
-Dichlorométhane
-eau potable
-Dichlorométhane
-thé
-
-4
-
 5
 Remarques
 
 conserves; provenant
 d’arômes
 1 mg/kg par % en volume
-d’alcool; provenant
+d’alcool, provenant
 d’arômes
 autres; provenant d’arômes
 
 0.05
 1
 
-provenant de l’obtention
-d’arôme à partir de sources
-naturelles d’arômes
-0.1
-0.03
-0.003
-0.05
+Dibromo-chlorométhane
+Dichlorobenzène, 1,4Dichloroéthane, 1,2Dichloroéthylène, 1,1Dichloroéthylène, 1,2Dichloropropanol-2, 1,3-
 
-0.05
+eau potable
+miel
+eau potable
+eau potable
+eau potable
+condiments liquides
+
 0.01
-0.02
+
+Dichlorométhane
+
+thé
+
 5
 
 Dichlorométhane
@@ -19838,7 +24882,9 @@ café
 2
 
 Dichlorométhane
+Dichlorométhane
 
+eau potable
 toutes denrées
 alimentaires
 
@@ -19857,42 +24903,46 @@ alimentaires
 0.05
 2
 
-Ethylméthylcétone
+142
 
-café
+4
 
-20
+provenant de l’obtention
+d’arômes à partir de
+sources naturelles
+d’arômes
+0.1
 
-vert ou extrait; provenant de
-l’extraction de la
+0.003
+0.03
+0.05
+0.05
+
+vert ou extrait; exprimé sur
+la matière sèche; provenant
+de l’extraction de la
 caféine, des substances
-irritantes ou amères;
-exprimé sur la matière
-sèche
+irritantes ou amères
 vert, torréfié ou extrait;
-provenant de l’extraction de
-la caféine, des substances
-irritantes ou amères; exprimé sur la matière
-sèche
+exprimé sur la matière
+sèche; provenant de
+l’extraction de la caféine,
+des substances irritantes ou
+amères
+0.02
 autres; provenant de
-l’obtention d’arôme à partir
-de sources naturelles
+l’obtention d’arômes à
+partir de sources naturelles
 d’arômes
 
 provenant de l’obtention
-d’arôme à partir de sources
-naturelles d’arômes
-vert, torréfié ou extrait;
-provenant de l’extraction de
-la caféine, des substances
-irritantes ou amères; exprimé sur la matière
-sèche
-
-113
+d’arômes à partir de
+sources naturelles
+d’arômes
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -19910,6 +24960,12 @@ mg/kg
 mg/kg
 
 Remarques
+
+Ethylméthylcétone
+
+café
+
+20
 
 Ethylméthylcétone
 
@@ -19940,20 +24996,24 @@ alimentaires
 
 1
 
-vert ou extrait; provenant de
-l’extraction de la
-caféine, des substances
-irritantes ou amères;
+vert, torréfié ou extrait;
 exprimé sur la matière
-sèche
+sèche; provenant de
+l’extraction de la caféine,
+des substances irritantes ou
+amères
+vert ou extrait; exprimé sur
+la matière sèche; provenant
+de l’extraction de la
+caféine, des substances
+irritantes ou amères
 fractionnement de la
 matière grasse
 fractionnement de la
 matière grasse
 fractionnement de la
 matière grasse
-autres; provenant de
-l’obtention d’arôme à partir
+autres; provenant de l’obtention d’arômes à partir
 de sources naturelles
 d’arômes
 
@@ -19975,12 +25035,12 @@ Hexane
 
 denrées alimentaires
 10
-contenant des produits à
-base de protéines ou de
-farine dégraissée
-germes de
+contenant des produits
+à base de protéines ou
+de farine dégraissée
+germes de céréales,
 5
-céréales, dégraissés
+dégraissés
 
 Hexane
 
@@ -20013,51 +25073,40 @@ minarines
 
 1
 
-Hexane
-
-toutes denrées
-alimentaires
-
-1
-
-114
-
 4
 
 5
 
 en grains; échantillon de
 1 kg
-dégraissées; solvant
-d’extraction; évalué en
+dégraissés; évalué en
 fonction de la présentation
-du produit
-solvant d’extraction;
+du produit; solvant
+d’extraction
 exprimé sur la denrée telle
-que vendue
-solvant d’extraction;
+que vendue; solvant
+d’extraction
+solvant d’extraction,
 fractionnement de la
 matière grasse
-solvant d’extraction;
+solvant d’extraction,
 fractionnement de la
 matière grasse
-solvant d’extraction;
+solvant d’extraction,
 fractionnement de la
 matière grasse
-solvant d’extraction;
+solvant d’extraction,
 fractionnement de la
 matière grasse
-solvant d’extraction;
+solvant d’extraction,
 fractionnement de la
 matière grasse
-autres; provenant de
-l’obtention d’arôme à partir
-de sources naturelles
-d’arômes
+
+143
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -20074,70 +25123,91 @@ tolérance limite
 mg/kg
 mg/kg
 
+4
+
 Remarques
+
+Hexane
+
+toutes denrées
+alimentaires
+
+1
 
 Histamine
 
 poissons
 
-100
-
-comme indicateur
-d’altération
-
-Histamine
-vin
-Hydrazine
-eau potable
-Hydrocarbures aliphati- fruits à coque
-ques et aromatiques
-Hydrocarbures aromati- eau potable
-ques polycycliques
-
-10
-
-Hydrocarbures halogé- toutes denrées
-nés, volatils
-alimentaires
-
-0.05
-
-Hydrocarbures halogé- eau potable
-nés, volatils
-
-0.02
-
-Hydrocarbures halogé- eau potable
-nés, volatils
-
-0.008
-
-Hydrocarbures, hydrosolubles
-Hydrocarbures,
-peu solubles
-Hypéricine
-Hypéricine
-Hypéricine
-
-eau potable
-
-0.001
-
-eau potable
-
-0.02
-
-4
+200
 
 500
 
-5
+autres; provenant de
+l’obtention d’arômes à
+partir de sources naturelles
+d’arômes
+les poissons qui ont subi
+un traitement de
+maturation enzymatique
+dans la saumure; p. ex.
+conserves d’anchois
 
-0.005
+Histamine
+Histamine
+
+poissons
+sauce de poisson
+
+100
+
+500
+500
+
+Histamine
+Hydrazine
+Hydrocarbures
+aliphatiques et
+aromatiques
+Hydrocarbures
+aromatiques
+polycycliques
+
+vin
+eau potable
+fruits à coque
+
+10
 10
 
 provenant du matériel
 d’emballage (sacs de jute)
+
+eau potable
+
+0.0002
+
+Hydrocarbures
+halogénés, volatils
+
+toutes denrées
+alimentaires
+
+0.05
+
+Hydrocarbures
+halogénés, volatils
+
+eau potable
+
+0.02
+
+Hydrocarbures
+halogénés, volatils
+
+eau potable
+
+0.008
+
 somme de benzo[a]pyrène,
 fluoranthène,
 benzo[b]fluoranthène,
@@ -20154,18 +25224,54 @@ somme, calculée en chlore;
 provenant de
 l’environnement
 
-0.0002
+Hydrocarbures,
+hydrosolubles
+Hydrocarbures, peu
+solubles
+Hypéricine
+Hypéricine
+Hypéricine
+
+eau potable
+
+0.001
+
+eau potable
+
+0.02
+
+fermentée; exprimé sur un
+teneur d’azote de 20g/L
+
+0.005
+
+Méthanol
 
 boissons alcooliques
 articles de confiserie
 toutes denrées
 alimentaires
-eau-de-vie de marc de 15000
-fruit
-eau-de-vie de poires
-13500
-williams
-eau-de-vie d’ arbouses 12000
+boissons spiritueuses
+
+Méthanol
+
+brandy
+
+2000
+
+20000
+
+Méthanol
+
+eau-de-vie d’arbouses
+
+12000
+
+20000
+
+144
+
+5
 
 10
 1
@@ -20177,71 +25283,16 @@ autres; provenant d’arômes
 
 20000
 
-20000
-
-Méthanol
-
-eau-de-vie de
-12000
-mirabelles
-eau-de-vie de pommes 12000
-
-Méthanol
-
-eau-de-vie de prunes
-
-12000
-
-20000
-
-Méthanol
-
-eau-de-vie de
-quetsches
-eau-de-vie de cidre
-
-12000
-
-20000
-
-10000
-
-20000
-
-mg/l, exprimé sur l’alcool
-pur
-mg/l, exprimé sur l’alcool
-pur
-mg/l, exprimé sur l’alcool
-pur
-mg/l, exprimé sur l’alcool
-pur
-mg/l, exprimé sur l’alcool
-pur
-mg/l, exprimé sur l’alcool
-pur
-mg/l, exprimé sur l’alcool
-pur
-mg/l, exprimé sur l’alcool
-pur
-
-Méthanol
-Méthanol
-Méthanol
-Méthanol
-
-Méthanol
-
-20000
-20000
-
-20000
-
-115
+autres; exprimé sur l’alcool
+pur; mg/l
+exprimé sur l’alcool pur;
+mg/l
+exprimé sur l’alcool pur;
+mg/l
 
 817.021.23
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -20262,6 +25313,14 @@ Remarques
 
 Méthanol
 
+eau-de-vie de cidre
+
+10000
+
+20000
+
+Méthanol
+
 eau-de-vie de fruit
 
 10000
@@ -20270,25 +25329,49 @@ eau-de-vie de fruit
 
 Méthanol
 
-10000
-
-20000
-
-Méthanol
-
+eau-de-vie de marc de
+fruit
 eau-de-vie de marc de
 raisin
+eau-de-vie de
+mirabelles
 eau-de-vie de poiré
+
+15000
+
+20000
 
 10000
 
 20000
 
+12000
+
+20000
+
+10000
+
+20000
+20000
+
 Méthanol
 
-brandy
+eau-de-vie de poires
+13500
+williams
+eau-de-vie de pommes 12000
 
-2000
+Méthanol
+
+eau-de-vie de prunes
+
+12000
+
+20000
+
+Méthanol
+
+eau-de-vie de quetsches 12000
 
 20000
 
@@ -20300,60 +25383,50 @@ eau-de-vie de vin
 
 20000
 
-Méthanol
+exprimé sur l’alcool pur;
+mg/l
+autre; exprimé sur l’alcool
+pur; mg/l
+exprimé sur l’alcool pur;
+mg/l
+exprimé sur l’alcool pur;
+mg/l
+exprimé sur l’alcool pur;
+mg/l
+exprimé sur l’alcool pur;
+mg/l
+exprimé sur l’alcool pur;
+mg/l
+exprimé sur l’alcool pur;
+mg/l
+exprimé sur l’alcool pur;
+mg/l
+exprimé sur l’alcool pur;
+mg/l
+exprimé sur l’alcool pur;
+mg/l
 
-boissons spiritueuses
+Méthanol
+Méthanol
+Méthanol
+Nitrate
+Nitrate
 
-autre; mg/l, exprimé sur
-l’alcool pur
-mg/l, exprimé sur l’alcool
-pur
-mg/l, exprimé sur l’alcool
-pur
-mg/l, exprimé sur l’alcool
-pur
-mg/l, exprimé sur l’alcool
-pur
-autres; mg/l, exprimé sur
-l’alcool pur
+300
+150
+150
+4500
+4500
 
-Méthanol
-Méthanol
-Méthanol
 Nitrate
 
 vin rouge
 vin blanc
 vin rosé
-préparations à base de
-céréales et autres
-aliments pour bébés
-
-Nitrate
-
-préparations de suite
-
-250
-
-Nitrate
-
-préparations pour
-nourrissons
-
-40
-
-Nitrate
-
-salade, Lactuca sativa L.4500
-
-Nitrate
-Nitrate
-
 mâche
+salade, Lactuca sativa
+L.
 betteraves rouges
-
-4500
-3000
 
 Nitrate
 
@@ -20374,26 +25447,29 @@ Nitrate
 2500
 
 Nitrate
-Nitrate
-Nitrate
 
 fenouil
 jus de betteraves
 rouges
 laitue Iceberg
+
+Nitrate
+Nitrate
+
 épinards
 choux
 
-Nitrate
-Nitrate
+2000
+1500
 
-eau potable
-fromage aux herbes
+Méthanol
+Méthanol
+Méthanol
+Méthanol
 
-40
-40
+3000
 
-116
+2500
 
 4
 
@@ -20401,43 +25477,30 @@ fromage aux herbes
 
 5
 
-300
-150
-150
-400
-
-2500
-2000
-1500
-
-produit prêt à la consommation (sans les nitrates
-contenus dans l’eau
-potable)
-produit prêt à la consommation (sans les nitrates
-contenus dans l’eau
-potable)
-produit prêt à la consommation (sans les nitrates
-contenus dans l’eau
-potable)
+denrée telle que vendue
 autre; denrée telle que
 vendue
+crues ou cuites, denrée
+telle que vendue
+denrée fraîche, crue,
 denrée telle que vendue
-crues ou cuites, denrée telle
-que vendue
-denrée fraîche, crue, denrée
-telle que vendue
-Brassica pekinensis; denrée
-telle que vendue
+Brassica pekinensis,
+denrée telle que vendue
 denrée telle que vendue
 
-denrée telle que vendue
+sans feuille externe,
+numéro du tarif 0705
+1111; denrée telle que
+vendue
 conserves ou congelés
-sauf choux-raves, denrée
+sauf choux-raves; denrée
 telle que vendue
+
+145
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -20454,33 +25517,89 @@ tolérance limite
 mg/kg
 mg/kg
 
-Remarques
+Nitrate
+
+préparations à base de
+céréales et autres
+aliments pour bébés
+
+400
+
+Nitrate
+
+préparations de suite
+
+250
+
+Nitrate
+Nitrate
+Nitrate
+
+eau potable
+fromage aux herbes
+préparations pour
+nourrissons
+
+40
+40
 
 Nitrate
 Nitrite
+Nitrite
 
 fromage
+eau potable
 préparations pour
 nourrissons
 
 10
+0.1
 
+40
+
+5
+Remarques
+
+produit prêt à la
+consommation (sans les
+nitrates contenus dans
+l’eau potable)
+produit prêt à la
+consommation (sans les
+nitrates contenus dans
+l’eau potable)
+
+produit prêt à la
+consommation (sans les
+nitrates contenus dans
+l’eau potable)
 sauf fromage aux herbes
-produit prêt à la consommation (sans les nitrites
-contenus dans l’eau
-potable)
 
-Nitrite
-Nitrosamines volatiles
+0.1
+
+produit prêt à la
+consommation (sans les
+nitrites contenus dans l’eau
+potable)
+0.0005 somme
+
+Nitrosamines volatiles bières
 Ozone
+eau potable
+peroxyde d’hydrogène collagène
+
+0.05
+10
+
+peroxyde d’hydrogène gélatine
+
+10
+
 Pesticides
 
 eau potable
-bières
-eau potable
-eau potable
 
-0.1
+0.0005
 
 Pesticides
 
@@ -20502,6 +25621,53 @@ eau potable
 eau potable
 
 1
+
+146
+
+4
+
+calculé en H2O2, méthode
+Pharmacopée européenne,
+gélatine
+calculé en H2O2, méthode
+Pharmacopée européenne,
+gélatine
+somme de tous les
+pesticides organiques et de
+leurs métabolites, produits
+de dégradation et de
+réaction pertinents
+par substance, est
+applicable aux pesticides
+organiques et individuellement à leurs métabolites,
+produits de dégradation et
+de réaction pertinents
+par substance
+calculé en phénol
+uniquement dans l’eau
+potable chaude; calculé en
+phosphore
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+3
+
+Substance
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Remarques
 
 Propanol-1
 
@@ -20530,6 +25696,12 @@ boissons alcooliques
 250
 
 Pulégone
+
+boissons sans alcool
+
+250
+
+Pulégone
 Pulégone
 Pulégone
 
@@ -20544,88 +25716,53 @@ articles de confiserie
 100
 25
 
-toutes denrées
-alimentaires
+sauf spiritueux; provenant
+de l’obtention d’arômes
+à partir de sources
+naturelles d’arômes
+sauf spiritueux; provenant
+de l’obtention d’arômes
+à partir de sources
+naturelles d’arômes
+aromatisés à la menthe;
+provenant d’arômes
+aromatisées à la menthe;
+provenant d’arômes
+aromatisées à la menthe;
+provenant d’arômes
+autres; provenant d’arômes
+autres; provenant d’arômes
+autres; provenant d’arômes
+
+5
+15
+
+provenant d’arômes
 
 5
 
-Quassine
-Quassine
-Quassine
-
-4
-
-0.1
-
-5
-
-0.0005 somme
-0.05
-0.0005
-
-somme de tous les
-pesticides organiques et de
-leurs métabolites, produits
-de dégradation et de
-réaction pertinents
-par substance, est applicable aux pesticides
-organiques et individuellement à leurs métabolites,
-produits de dégradation et
-de réaction pertinents
-par substance
-calculé en phénol
-
-50
-10
-
-uniquement dans l’eau
-potable chaude; calculé en
-phosphore
-sauf spiritueux; provenant
-de l’obtention d’arôme à
-partir de sources naturelles
-d’arômes
-sauf spiritueux; provenant
-de l’obtention d’arôme à
-partir de sources naturelles
-d’arômes
-aromatisés à la menthe;
 provenant d’arômes
-aromatisés à la menthe;
-provenant d’arômes
-provenant d’arômes
-provenant d’arômes
-autres; provenant d’arômes
-provenant d’arômes
-sous forme de pastilles;
-provenant d’arômes
-autres; provenant d’arômes
-
-117
-
-817.021.23
-
-Police des denrées alimentaires et de divers objets usuels
-
-1
 
 2
 
-3
+provenant d’arômes
 
-Substance
+1
 
-Denrées alimentaires
+autres; provenant d’arômes
 
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
+1
 
-Safrol et isosafrol
+provenant d’arômes
+
+0.1
+
+autres; provenant d’arômes
 
 Silicates
 
+toutes denrées
+alimentaires
 denrées alimentaires
 contenant du macis ou
 de la noix muscade
@@ -20645,124 +25782,48 @@ alimentaires
 eau potable
 10
 
+provenant d’arômes
+sous forme de pastilles;
+provenant d’arômes
+autres; provenant d’arômes
+
 Silicates
 Sitostérols
 
 eau potable
 beurre
 
-5
-600
-
-Stigmastadiène-3,5
-
-huile comestible
-
-1
-
+Quassine
+Quassine
+Quassine
+Safrol et isosafrol
 Safrol et isosafrol
 Safrol et isosafrol
 Safrol et isosafrol
 Santonine
 Santonine
-
-Substances en suspen- eau potable
-sion (turbidité)
-Sulfate
-vin
-Sulfure
-eau potable
-
-0.2
-0.2
-
-Tétrachloroéthylène
-
-volaille domestique
-
-0.2
-
-Tétrachlorométhane
-Tétrafluoro-1,1,1,2éthane
-
-eau potable
-toutes denrées
-alimentaires
-
-0.02
-
-118
-
-Remarques
-
-provenant d’arômes
-
-5
-
-provenant d’arômes
-
-2
-
-provenant d’arômes
-
-1
-
-autres; provenant d’arômes
-
-1
-
-provenant d’arômes
-
-0.1
-
-autres; provenant d’arômes
-ajoutés; calculé en silicium,
-pendant 3 mois au maximum, pour la formation
-d’une couche protectrice
-ajoutés; calculé en silicium
-pour usage artisanal ou
-industriel
-portant l’inscription
-«raffinée avec ménagement»; ou teneur correspondant à 0.1 % du sitostérol libre
-exprimée en UT/F 90°
-
-2000
-
-eau potable
-graisses animales
-viande de porc
-
-5
-
-15
-
-1
-
-Tétrachloroéthylène
-Tétrachloroéthylène
-Tétrachloroéthylène
-
-Tétrahydrocannabinol, huile de graines de
-Delta 9chanvre
 
 4
 
-calculé en K2SO4
-non décelable organoleptiquement
-0.04
-exprimé sur la matière
-grasse
-exprimé sur la matière
-grasse
-0.002
-provenant de l’obtention
-d’arôme à partir de sources
-naturelles d’arômes
 50
+10
+
+5
+600
+
+5
+
+ajoutés, pendant 3 mois au
+maximum, pour la formation d’une couche protectrice; calculé en silicium
+ajoutés; calculé en silicium
+pour usage artisanal ou
+industriel
+
+147
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -20781,9 +25842,89 @@ mg/kg
 
 4
 
-Tétrahydrocannabinol, graines de chanvre
-Delta 9Tétrahydrocannabinol, articles de boulangerie,
-Delta 9articles de biscuiterie et
+Remarques
+
+Stigmastadiène-3,5
+
+huile comestible
+
+1
+
+Substances en
+suspension (turbidité)
+Sulfate
+Sulfure
+
+eau potable
+
+1
+
+portant l’inscription
+«raffinée avec
+ménagement»; ou teneur
+correspondant à 0.1 % du
+sitostérol libre
+exprimé en UT/F 90°
+
+vin
+eau potable
+
+2000
+
+Tétrachloroéthylène
+Tétrachloroéthylène
+
+graisses animales
+viande de porc
+
+0.2
+0.2
+
+Tétrachloroéthylène
+
+volaille domestique
+
+0.2
+
+Tétrachloroéthylène
+Tétrachlorométhane
+Tétrafluoro-1,1,1,2éthane
+
+eau potable
+eau potable
+toutes denrées
+alimentaires
+
+Tétrahydrocannabinol,
+Delta 9Tétrahydrocannabinol,
+Delta 9Tétrahydrocannabinol,
+Delta 9-
+
+huile de graines de
+chanvre
+graines de chanvre
+
+calculé en K2SO4
+non décelable
+organoleptiquement
+exprimé sur la matière
+grasse
+exprimé sur la matière
+grasse
+0.04
+0.002
+
+0.02
+
+provenant de l’obtention
+d’arômes à partir de
+sources naturelles
+d’arômes
+50
+20
+
+articles de boulangerie,
+articles de biscuiterie et
 de biscotterie
 Tétrahydrocannabinol, boissons spiritueuses
 Delta 9Tétrahydrocannabinol, pâtes
@@ -20794,36 +25935,75 @@ Delta 9Tétrahydrocannabinol, boissons sans alcool
 Delta 9Tétrahydrocannabinol, plantes et fruits à
 Delta 9infusion
 
-20
+5
 
-Thuyone
-(alpha et beta)
-Thuyone
-(alpha et beta)
-Thuyone
-(alpha et beta)
+Thuyone (alpha et beta) Absinthe
 
 35
 
-Absinthe
+148
 
-amers (boissons
+5
+
+5
+5
+2
+0.2
+0.2
+0.2
+
+exprimé sur la matière
+sèche
+exprimé sur la matière
+sèche
+exprimé sur l’alcool pur;
+mg/l
+exprimé sur la matière
+sèche
+autres; exprimé sur la
+matière sèche
+sauf boissons spiritueuses
+exprimé sur la préparation
+telle que consommée
+exprimé sur la préparation
+telle que consommée, 15 g
+de plantes par kg d’eau,
+verser de l’eau bouillante
+et maintenir pendant
+30 minutes à plus de 85 °C
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+3
+
+Substance
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Thuyone (alpha et beta) amers (boissons
 spiritueuses)
-denrées alimentaires
-contenant des préparations à base de sauge
-Thuyone
-boissons alcooliques
-(alpha et beta)
+Thuyone (alpha et beta) denrées alimentaires
+contenant des
+préparations à base de
+sauge
+Thuyone (alpha et beta) boissons alcooliques
 titrant plus de 25 %
 d’alcool en volume
-Thuyone
-boissons alcooliques
-(alpha et beta)
+Thuyone (alpha et beta) boissons alcooliques
 titrant jusqu’à 25 %
 d’alcool en volume
-Thuyone
-toutes denrées
-(alpha et beta)
+Thuyone (alpha et beta) toutes denrées
 alimentaires
 Tribromométhane
 eau potable
@@ -20833,36 +26013,10 @@ Trichloro-1,1,1-éthane eau potable
 Trichlorométhane
 eau potable
 
-5
-5
-5
-2
-0.2
-0.2
-0.2
+4
 
 5
 Remarques
-
-exprimé sur la matière
-sèche
-exprimé sur la matière
-sèche
-mg/l, exprimé sur l’alcool
-pur
-exprimé sur la matière
-sèche
-autres; exprimé sur la
-matière sèche
-sauf boissons spiritueuses
-exprimé sur la préparation
-telle que consommée
-exprimé sur la préparation
-telle que consommée: 15 g
-de plantes par kg d’eau,
-verser de l’eau bouillante et
-maintenir pendant
-30 minutes à plus de 85 °C
 
 35
 
@@ -20889,13 +26043,13 @@ autres; provenant d’arômes
 2
 0.04
 
-119
+149
 
 817.021.23
 
 5
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 Liste des concentrations maximales (valeurs de tolérance,
 valeurs limites) pour les toxines microbiennes
@@ -20909,17 +26063,22 @@ ingrédients prêts à l’usage, par exemple la farine de boulangerie.
 
 5.2
 
-Pour les denrées alimentaires transformées (mélanges, extraits, concentrés, etc.), il y a lieu de prendre en considération, sauf indication contraire
-dans la liste, la concentration maximale fixée pour chacun des constituants, au prorata de sa présence dans le produit.
+Pour les denrées alimentaires transformées (mélanges, extraits, concentrés,
+etc.), il y a lieu de prendre en considération, sauf indication contraire dans la
+liste, la concentration maximale fixée pour chacun des constituants, au
+prorata de sa présence dans le produit.
 
 5.3
 
 Liste des abréviations mentionnées dans les colonnes 2, 4 et 5 de la liste:
-B: Toxines bactériennes
-M: Mycotoxines
-S:
-Sclérotes
-n.d.: non décelable
+BT:
+toxines bactériennes
+MB: biotoxines marines
+MY: mycotoxines
+SK:
+sclérotes
+nd:
+non décelable
 
 1
 
@@ -20940,13 +26099,25 @@ tolérance limite
 mg/kg
 mg/kg
 
+Acide domoïque
+Acide okadaïque
+
+MB
+MB
+
+mollusques bivalves
+mollusques bivalves
+
+20
+0.16
+
 Aflatoxine B1
 Aflatoxine B1
 Aflatoxine B1
 
-M
-M
-M
+MY
+MY
+MY
 
 0.01
 0.005
@@ -20956,15 +26127,22 @@ Aflatoxine M1
 Aflatoxine M1
 Aflatoxine M1
 
-M
-M
-M
+MY
+MY
+MY
 
 Aflatoxine M1
 
-M
+MY
 
-muscade
+Aflatoxines (somme
+de B1+B2+G1+G2)
+Aflatoxines (somme
+de B1+B2+G1+G2)
+
+MY
+
+noix de muscade
 épices
 toutes denrées
 alimentaires
@@ -20974,49 +26152,29 @@ préparations à base de
 céréales et autres
 aliments pour bébés
 préparations pour
-nourrissons et préparations de suite
-muscade
+nourrissons et
+préparations de suite
+noix de muscade
+
+MY
+
 épices
 
 0.01
 
-autres
-
-toutes denrées
-alimentaires
-préparations à base de
-céréales et autres
-aliments pour bébés
-préparations pour
-nourrissons et préparations de suite
-céréales
-1
-
-0.004
-
-autres
-
-Aflatoxines (somme de M
-B1+B2+G1+G2)
-Aflatoxines (somme de M
-B1+B2+G1+G2)
-Aflatoxines (somme de M
-B1+B2+G1+G2)
-Aflatoxines (somme de M
-B1+B2+G1+G2)
-Aflatoxines (somme de M
-B1+B2+G1+G2)
-Déoxynivalénol
-
-120
-
-M
+150
 
 5
 
 6
 Remarques
 
+l’acide okadaïque,
+les dinophysistoxines et les
+pectenotoxines pris
+ensemble, en
+équivalent d’acide
+okadaïque
 autres
 autres
 
@@ -21029,19 +26187,11 @@ que consommée
 préparation telle
 que consommée
 0.02
-
-0.00001 exprimé sur la
-préparation telle
-que consommée
-0.00001 exprimé sur la
-préparation telle
-que consommée
-exprimé sur la
-matière sèche
+autres
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -21062,70 +26212,17 @@ tolérance limite
 mg/kg
 mg/kg
 
-5
+Aflatoxines (somme
+de B1+B2+G1+G2)
+Aflatoxines (somme
+de B1+B2+G1+G2)
 
-Entérotoxines de
-staphylocoques
-Ergot
+MY
 
-B
-S
+Aflatoxines (somme
+de B1+B2+G1+G2)
 
-toutes denrées
-alimentaires
-céréales
-
-500
-
-Ergot
-
-S
-
-céréales
-
-200
-
-Fumonisines
-(somme de B1+B2)
-Ochratoxine A
-
-M
-
-maïs
-
-M
-
-épices
-
-0.02
-
-Ochratoxine A
-
-M
-
-fruits secs
-
-0.02
-
-Ochratoxine A
-
-M
-
-0.005
-
-Ochratoxine A
-
-M
-
-Ochratoxine A
-
-M
-
-Patuline
-Toxines botuliniques
-
-M
-B
+MY
 
 toutes denrées
 alimentaires
@@ -21133,81 +26230,174 @@ préparations à base de
 céréales et autres
 aliments pour bébés
 préparations pour
-nourrissons et préparations de suite
-jus de fruits
-toutes denrées
-alimentaires
+nourrissons et
+préparations de suite
+mollusques bivalves
+
+MY
+
+ASP (amnesic shellfish MB
+poison)
+Azaspiracides
+MB
+
+5
+
+0.004
+
+mollusques bivalves
+1
 
 6
 Remarques
 
-n.d.; test ELISA
+autres
+
+0.00001 exprimé sur la
+préparation telle
+que consommée
+0.00001 exprimé sur la
+préparation telle
+que consommée
+voir acide
+domoïque
+0.16
+en équivalent
+d’azaspiracide
+exprimé sur la
+matière sèche
+voir acide
+okadaïque
+nd; test ELISA
+
+Déoxynivalénol
+
+MY
+
+céréales
+
+Dinophysistoxines
+
+MB
+
+mollusques bivalves
+
+Entérotoxines de
+staphylocoques
+Ergot
+
+BT
+SK
+
+toutes denrées
+alimentaires
+céréales
+
+Ergot
+
+SK
+
+céréales
+
+Fumonisines (somme
+de B1+B2)
+Ochratoxine A
+
+MY
+
+maïs
+
+MY
+
+épices
+
+0.02
+
+Ochratoxine A
+
+MY
+
+fruits secs
+
+0.02
+
+Ochratoxine A
+Ochratoxine A
+
+MY
+MY
+
+extrait de café
+raisins
+
+0.01
+0.01
+
+Ochratoxine A
+Ochratoxine A
+
+MY
+MY
+
+0.005
+0.005
+
+Ochratoxine A
+Ochratoxine A
+Ochratoxine A
+Ochratoxine A
+
+MY
+MY
+MY
+MY
+
+café torréfié
+toutes denrées
+alimentaires
+céréales
+jus de raisins
+moût de raisin
+vin
+
+500
+
+200
 
 1
 
 destinées à la
-meunerie; prélèvement d’un
+meunerie;
+prélèvement d’un
 échantillon de 1 kg
-graines; destinées
-aux consommateurs; prélèvement
-d’un échantillon de
-1 kg
+en grains;
+destinées aux
+consommateurs;
+prélèvement d’un
+échantillon de 1 kg
 exprimé sur la
 matière sèche
 exprimé sur la
 matière sèche
-exprimé sur la
-matière sèche
+autres; exprimé sur
+la matière sèche
+café soluble
+secs: raisins de
+Corinthe,
+sultanines, autres
+raisins secs
 autres
 
-0.0005 exprimé sur la
-matière sèche
-0.0005 exprimé sur la
-matière sèche
-0.05
-n.d.; méthode la
-plus sensible
+0.003
+0.002
+0.002
+0.002
 
-121
+151
 
 817.021.23
 
-6
-
-Police des denrées alimentaires et de divers objets usuels
-
-Liste des concentrations maximales admissibles
-(valeurs de tolérance, valeurs limites) des radionucléides
-
-Explications
-6.1
-
-Les concentrations maximales sont fixées, sauf indication contraire dans
-la liste, sur la partie consommable de la denrée bien lavée ou nettoyée
-(poussière, terre). Pour les denrées sèches, lorsqu’elles ne sont pas expressément déclarées comme telles dans la liste, les concentrations maximales
-se rapportent aux denrées reconstituées. Pour les denrées alimentaires
-transformées (mélanges, extraits, concentrés, etc.), il y a lieu de prendre
-en considération, sauf indication contraire dans la liste, la concentration
-maximale fixée pour chacun des constituants au prorata de sa présence
-dans le produit.
-
-6.2
-
-Les valeurs limites sont applicables aux groupes de nucléides respectifs.
-A l’intérieur d’un groupe, elles sont applicables à la somme des activités.
-
-6.3
-
-Les valeurs limites sont applicables aux radionucléides d’origine naturelle. Elles ne sont toutefois pas applicables aux nucléides naturels régulés
-homéostatiquement, tel le potassium-40, car la dose est indépendante de
-l’activité incorporée.
-
-6.4
-
-Parmi les denrées alimentaires de moindre importance figurent notamment les denrées suivantes: épices; tisanes; fruits, écorces de fruits et
-autres parties de plantes confits au sucre; levures et autres microorganismes monocellulaires morts; cônes de houblon; câpres; caviar et substitutions; ail; herbes potagères, manioc et ses produits; maranta; noix du
-Brésil; algues; topinambours; truffes; salep; écorces d’agrumes ou de
-melons; patates douces; vitamines et provitamines; gélifiants, épaississants et substances de couverture d’origine végétale (additifs).
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -21215,18 +26405,195 @@ melons; patates douces; vitamines et provitamines; gélifiants, épaississants e
 
 3
 
+4
+
+Substance
+
+Type
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Ochratoxine A
+
+MY
+
+Ochratoxine A
+
+MY
+
+Patuline
+Patuline
+Patuline
+Patuline
+Patuline
+
+MY
+MY
+MY
+MY
+MY
+
+préparations à base de
+céréales et autres
+aliments pour bébés
+préparations pour
+nourrissons et
+préparations de suite
+boissons spiritueuses
+cidres
+cidres sans alcool
+jus de fruits
+produits à base de
+pommes
+
+Patuline
+
+MY
+
+Pectenotoxines
+
+MB
+
+PSP (paralytic shellfish MB
+poison)
+saxitoxine
+MB
+Toxines botuliniques
+BT
+Yessotoxines
+
+152
+
+MB
+
+5
+
+Remarques
+
+0.0005 exprimé sur la
+matière sèche
+0.0005 exprimé sur la
+matière sèche
+0.05
+0.05
+0.05
+0.05
+0.025
+
+solides et semisolides, destinés
+à la consommation
+directe
+
+préparations à base de
+céréales et autres
+aliments pour bébés
+mollusques bivalves
+
+0.01
+
+mollusques bivalves
+
+0.8
+
+mollusques bivalves
+toutes denrées
+alimentaires
+mollusques bivalves
+
+6
+
+1
+
+voir acide
+okadaïque
+somme
+voir PSP
+nd; méthode la
+plus sensible
+en équivalent deyessotoxine
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+6
+
+Liste des concentrations maximales
+(valeurs de tolérance, valeurs limites) pour les radionucléides
+
+Explications
+6.1
+
+Les concentrations maximales sont fixées, sauf indication contraire dans la
+liste, pour la partie consommable de la denrée bien lavée ou nettoyée (poussière, terre). Pour les denrées sèches, lorsqu’elles ne sont pas expressément
+déclarées comme telles dans la liste, les concentrations maximales se rapportent aux denrées reconstituées. Pour les denrées alimentaires transformées
+(mélanges, extraits, concentrés, etc.), il y a lieu de prendre en considération,
+sauf indication contraire dans la liste, la concentration maximale fixée pour
+chacun des constituants au prorata de sa présence dans le produit.
+
+6.2
+
+Les valeurs limites sont applicables aux groupes de nucléides respectifs. A
+l’intérieur d’un groupe, elles sont applicables à la somme des activités.
+
+6.3
+
+Les valeurs limites sont applicables aux radionucléides d’origine naturelle.
+Elles ne sont toutefois pas applicables aux nucléides naturels régulés
+homéostatiquement, tel le potassium-40, car la dose est indépendante de
+l’activité incorporée.
+
+6.4
+
+Parmi les denrées alimentaires de moindre importance figurent notamment
+les denrées suivantes: épices; tisanes; fruits, écorces de fruits et autres parties de plantes confits au sucre; levures et autres microorganismes monocellulaires morts; cônes de houblon; câpres; caviar et substitutions; ail; herbes
+potagères, manioc et ses produits; maranta; noix du Brésil; algues; topinambours; truffes; salep; écorces d’agrumes ou de melons; patates douces;
+vitamines et provitamines; gélifiants, épaississants et substances de couverture d’origine végétale (additifs).
+
+1
+
+2
+
+3
+
+4
+
+5
+
 Radionucléide
 ou groupe de
 radionucléides
 
 Denrées alimentaires
 
-Valeur de Valeur
-tolérance limite
-Bq/kg
+Valeur de
+tolérance
 Bq/kg
 
+Valeur
+limite
+Bq/kg
+
+Remarques
+
 Carbone-14
+
+denrées alimentaires de moindre
+importance
+préparations pour nourrissons
+toutes denrées alimentaires
+denrées alimentaires de moindre
+importance
+toutes denrées alimentaires
+denrées alimentaires liquides
+champignons sauvages
+gibier
+préparations pour nourrissons
 
 200
 
@@ -21236,16 +26603,152 @@ Carbone-14
 200
 10
 
-10000
 1000
-20000
+10000
+12500
 
+10
+10
+600
+600
+10
+
+1250
+1000
+1250
+1250
+400
+
+Carbone-14
+Carbone-14
+Isotopes de césium
+Isotopes de césium
+Isotopes de césium
+Isotopes de césium
+Isotopes de césium
+Isotopes de césium
+
+autres
+
+autres
+
+153
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Radionucléide
+ou groupe de
+radionucléides
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+Bq/kg
+
+Valeur
+limite
+Bq/kg
+
+Remarques
+
+Isotopes de
+plutonium et
+éléments de
+transplutonium
+
+denrées alimentaires de moindre
+importance
+
+0.1
+
+800
+
+Isotopes de
+plutonium et
+éléments de
+transplutonium
+
+toutes denrées alimentaires
+
+0.1
+
+80
+
+Isotopes de
+plutonium et
+éléments de
+transplutonium
+
+denrées alimentaires liquides
+
+0.1
+
+20
+
+Isotopes de
+plutonium et
+éléments de
+transplutonium
+
+préparations pour nourrissons
+
+0.1
+
+1
+
+Isotopes de
+strontium
+Isotopes de
+strontium
+Isotopes de
+strontium
+Isotopes de
+strontium
 Isotopes d’iode
 
 denrées alimentaires de moindre
 importance
 toutes denrées alimentaires
+
+1
+
+7500
+
+1
+
+750
+
+denrées alimentaires liquides
+
+1
+
+125
+
 préparations pour nourrissons
+
+1
+
+75
+
+10
+
+20000
+
+Isotopes d’iode
+
 denrées alimentaires de moindre
 importance
 toutes denrées alimentaires
@@ -21270,26 +26773,56 @@ préparations pour nourrissons
 
 150
 
-Carbone-14
-Carbone-14
-Isotopes d’iode
-
-122
-
-4
-
-5
-Remarques
-
-autres
-notamment I131
+émettant des
+particules
+alpha, notamment Pu-239
+et Am-241
+autres;
+émettant des
+particules
+alpha, notamment Pu-239
+et Am-241
+émettant des
+particules
+alpha, notamment Pu-239
+et Am-241
+émettant des
+particules
+alpha, notamment Pu-239
+et Am-241
+notamment
+Sr-90
+autres; notamment Sr-90
+notamment
+Sr-90
+notamment
+Sr-90
+notamment
+I-131
 autres; notamment I-131
-notamment I131
-notamment I131
+notamment
+I-131
+notamment
+I-131
+
+Radionucléides des
+séries de l’uranium
+et du thorium
+Groupe I
+Ra-224, Th-228,
+U-234, U-235,
+U-238
+
+denrées alimentaires de moindre
+importance
+
+154
+
+500
 
 817.021.23
 
-Substances étrangères et composants
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -21297,183 +26830,49 @@ Substances étrangères et composants
 
 3
 
+4
+
+5
+
 Radionucléide
 ou groupe de
 radionucléides
 
 Denrées alimentaires
 
-Valeur de Valeur
-tolérance limite
+Valeur de
+tolérance
 Bq/kg
+
+Valeur
+limite
 Bq/kg
 
-Isotopes de césium
-
-4
-
-denrées alimentaires de moindre
-importance
-Isotopes de césium champignons sauvages
-Isotopes de césium gibier
-Isotopes de césium toutes denrées alimentaires
-Isotopes de césium denrées alimentaires liquides
-Isotopes de césium préparations pour nourrissons
-Isotopes de plutodenrées alimentaires de moindre
-nium et éléments de importance
-transplutonium
-
-10
-
-12500
-
-600
-600
-10
-10
-10
-0.1
-
-1250
-1250
-1250
-1000
-400
-800
-
-Isotopes de plutotoutes denrées alimentaires
-nium et éléments de
-transplutonium
-
-0.1
-
-80
-
-Isotopes de plutodenrées alimentaires liquides
-nium et éléments de
-transplutonium
-
-0.1
-
-20
-
-Isotopes de plutopréparations pour nourrissons
-nium et éléments de
-transplutonium
-
-0.1
-
-1
-
-Isotopes de
-denrées alimentaires de moindre
-strontium
-importance
-Isotopes de
-toutes denrées alimentaires
-strontium
-Isotopes de
-denrées alimentaires liquides
-strontium
-Isotopes de
-préparations pour nourrissons
-strontium
-Radionucléides des denrées alimentaires de moindre
-séries de l’uranium importance
-et du thorium
-Groupe I
-Ra-224, Th-228,
-U-234, U-235, U-238
-Radionucléides des toutes denrées alimentaires
-séries de l’uranium
-et du thorium
-Groupe I
-Ra-224, Th-228,
-U-234, U-235, U-238
-
-1
-
-7500
-
-1
-
-750
-
-1
-
-125
-
-1
-
-75
-
-5
 Remarques
-
-autres
-
-émettant des
-particules
-alpha; notamment Pu-239 et
-Am-241
-autres; émettant
-des particules
-alpha, notamment Pu-239 et
-Am-241
-émettant des
-particules
-alpha; notamment Pu-239 et
-Am-241
-émettant des
-particules
-alpha: notamment Pu-239 et
-Am-241
-notamment Sr90
-autres; notamment Sr-90
-notamment Sr90
-notamment Sr90
-
-500
 
 50
 
 autres
 
-123
-
-817.021.23
-
-Police des denrées alimentaires et de divers objets usuels
-
-1
-
-2
-
-3
-
-Radionucléide
-ou groupe de
-radionucléides
-
-Denrées alimentaires
-
-Valeur de Valeur
-tolérance limite
-Bq/kg
-Bq/kg
-
+Radionucléides des toutes denrées alimentaires
+séries de l’uranium
+et du thorium
+Groupe I
+Ra-224, Th-228,
+U-234, U-235,
+U-238
 Radionucléides des denrées alimentaires liquides
 séries de l’uranium
 et du thorium
 Groupe I
 Ra-224, Th-228,
-U-234, U-235, U-238
+U-234, U-235,
+U-238
 Radionucléides des préparations pour nourrissons
 séries de l’uranium
 et du thorium
 Groupe I
-Ra-224, Th-228,
-U-234, U-235, U-238
+Ra-224, Th-228, U234, U-235, U-238
 Radionucléides des animaux marins
 séries de l’uranium
 et du thorium
@@ -21494,10 +26893,7 @@ Radionucléides des toutes denrées alimentaires
 séries de l’uranium
 et du thorium
 Groupe II
-Pb-210, Po-210,
-Ra-226, Ra-228,
-Th-230, Th-232,
-Pa-231
+Pb-210, Po-210, Ra226, Ra-228, Th230, Th-232, Pa-231
 Radionucléides des denrées alimentaires liquides
 séries de l’uranium
 et du thorium
@@ -21506,13 +26902,6 @@ Pb-210, Po-210,
 Ra-226, Ra-228,
 Th-230, Th-232,
 Pa-231
-
-124
-
-4
-
-5
-Remarques
 
 10
 
@@ -21524,13 +26913,15 @@ Remarques
 
 5
 
+autres
+
 1
 
-autres
+155
 
 817.021.23
 
-Substances étrangères et composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -21538,16 +26929,25 @@ Substances étrangères et composants
 
 3
 
+4
+
+5
+
 Radionucléide
 ou groupe de
 radionucléides
 
 Denrées alimentaires
 
-Valeur de Valeur
-tolérance limite
+Valeur de
+tolérance
 Bq/kg
+
+Valeur
+limite
 Bq/kg
+
+Remarques
 
 Radionucléides des
 séries de l’uranium
@@ -21572,10 +26972,7 @@ préparations pour nourrissons
 Tritium
 Tritium
 
-4
-
-5
-Remarques
+156
 
 1
 
@@ -21622,10 +27019,269 @@ autres
 
 autres
 
-125
+Ordonnance sur les substances étrangères et les composants
+
+7
 
 817.021.23
 
-126
+Liste des concentrations maximales (valeurs de tolérance,
+valeurs limites) pour les dioxines et les PCB de type dioxine
 
-Police des denrées alimentaires et de divers objets usuels
+Explications
+7.1
+
+«Dioxines» désigne le groupe des dibenzo-p-dioxines polychlorées (PCDD)
+et des dibenzofurannes polychlorés (PCDF).
+
+7.2
+
+Les concentrations maximales concernent, sauf indication contraire dans la
+liste, la partie comestible de la denrée alimentaire.
+
+7.3
+
+Pour les denrées alimentaires transformées (mélanges, extraits, concentrés,
+etc.), il y a lieu de prendre en considération, sauf indication contraire dans la
+liste, la concentration maximale fixée pour chacun des constituants, au
+prorata de sa présence dans le produit.
+
+7.4
+
+La concentration maximale est calculée comme somme de PCDD et de
+PCDF, exprimée en équivalent toxique (TEQ), en utilisant la notion de
+facteurs d’équivalence toxique (TEF) de l’OMS de 1998.
+La concentration maximale doit être calculée comme concentration supérieure en supposant que toutes les valeurs des différents congénères audessous du seuil de quantification sont égales au seuil de quantification.
+Si la valeur TEQ calculée de cette manière dépasse la concentration maximale, le pourcentage des congénères au-dessous du seuil de quantification ne
+doit pas dépasser 20% de la teneur totale.
+
+7.5
+
+Les denrées alimentaires qui dépassent la concentration maximale ne doivent
+pas être mélangées avec d’autres aliments ou utilisées pour la fabrication
+d’autres denrées alimentaires.
+
+Concentrations maximales pour les dibenzo-p-dioxines polychlorées (PCDD) et les
+dibenzofurannes polychlorés (PCDF)
+1
+
+2
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolerance limite
+pg/g
+pg/g
+OMS98- OMS98TEQ
+TEQ
+
+3
+
+viande de boeuf
+
+3
+
+viande de mouton
+
+3
+
+viande de volaille
+
+2
+
+viande de gibier d’élevage
+
+2
+
+4
+Remarques
+
+sauf abats comestibles; ne s’applique pas aux
+denrées alimentaires contenant moins de 1 %
+de graisses; exprimé sur la matière grasse
+sauf abats comestibles; ne s’applique pas aux
+denrées alimentaires contenant moins de 1 %
+de graisses; exprimé sur la matière grasse
+sauf abats comestibles; ne s’applique pas aux
+denrées alimentaires contenant moins de 1 %
+de graisses; exprimé sur la matière grasse
+sauf abats comestibles; ne s’applique pas aux
+denrées alimentaires contenant moins de 1 %
+de graisses; exprimé sur la matière grasse
+
+157
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolerance limite
+pg/g
+pg/g
+OMS98- OMS98TEQ
+TEQ
+
+3
+
+Remarques
+
+viande de porc
+
+1
+
+foie de bovins
+
+6
+
+foie de mouton
+
+6
+
+foie de volaille
+
+6
+
+foie de gibier d’élevage
+
+6
+
+foie de porc
+
+6
+
+sauf abats comestibles; ne s’applique pas aux
+denrées alimentaires contenant moins de 1 %
+de graisses; exprimé sur la matière grasse
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+exprimé sur le poids frais
+sauf chair brune de crabe; exprimé sur le
+poids frais
+exprimé sur le poids frais
+autres que crustacés et mollusques; exprimé
+sur le poids frais
+exprimé sur le poids frais
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+
+chair musculaire de poisson
+crustacés
+
+4
+4
+
+mollusques
+invertébrés aquatiques
+
+4
+4
+
+produits de la pêche
+lait
+
+4
+3
+
+lait de brebis
+
+3
+
+lait de bufflonne
+
+3
+
+oeufs de poule
+
+3
+
+lait de chèvre
+graisses de ruminants
+graisses de volailles
+graisses de gibier d’élevage
+graisses de porcs
+
+158
+
+3
+3
+2
+2
+1
+
+4
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolerance limite
+pg/g
+pg/g
+OMS98- OMS98TEQ
+TEQ
+
+3
+
+Remarques
+
+graisses animales
+huiles et graisses végétales
+huile de poisson destinée à
+l’alimentation humaine
+
+1
+0.75
+2
+
+mixtes
+
+817.021.23
+
+4
+
+159
+
+817.021.23
+
+160
+
+Denrées alimentaires et divers objets usuels
