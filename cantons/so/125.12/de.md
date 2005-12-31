@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/77399/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/77400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "pdf"
 ---
 
 125.12
 Gesetz über die Gerichtsorganisation
-Vom 13. März 1977 (Stand 1. August 2005)
+Vom 13. März 1977 (Stand 1. Januar 2006)
 
 Der Kantonsrat von Solothurn
 1
@@ -446,14 +446,13 @@ f) Beschwerdekammer. )
 3
 Die Kammern werden für die Dauer von 2 Jahren bestellt.
 § 25. 3. Präsidium
+1
 Der Kantonsrat wählt auf Antrag des Gesamtgerichts für die Dauer von 4
 Jahren den Präsidenten und den Vizepräsidenten des Obergerichtes. Wie4
 derwahl ist zulässig. )
 2
 Die Präsidenten der Kammern werden für die Dauer von 2 Jahren vom
 Gesamtgericht gewählt.
-1
-
 § 26.
 4. Berichterstattung
 Das Gesamtgericht bezeichnet alljährlich die Berichterstatter für die Aufsicht über die verschiedenen Zweige der Justizpflege und für die Herausgabe der wichtigen Entscheide.
@@ -863,7 +862,7 @@ die Nutzung öffentlicher Sachen und die Unterschutzstellung nach der
 Gesetzgebung über den Natur- und Heimatschutz; )
 e) nach der Schulgesetzgebung;
 3
-f) ... )
+f) nach der Bürgerrechtsgesetzgebung; )
 4
 g) in Militär- und Zivilschutzangelegenheiten; )
 5
@@ -923,7 +922,7 @@ ________________
 
 § 50 Absatz 2 litera c Fassung vom 4. Mai 1997.
 § 50 Absatz 2 litera d Fassung vom 4. Mai 1997.
-§ 50 Absatz 2 litera f aufgehoben am 8. November 2000.
+§ 50 Absatz 2 litera f Fassung vom 24. September 2006 Bürgerrechtsgesetz.
 Litera h a.F. neu litera g.
 § 50 Absatz 2 litera h eingefügt durch § 17 ÖVG vom 27. September 1992;
 GS 92, 620.
@@ -1398,7 +1397,7 @@ IV. Gerichtsschreiber des Obergerichtes, des
 Verwaltungsgerichtes und des Versicherungsgerichtes )
 2
 
-§ 64. ) Anstellung und Stellvertretung
+§ 64. ) 1. Anstellung und Stellvertretung
 Die Gerichtsverwaltungskommission stellt den Obergerichtsschreiber,
 dessen Stellvertreter und die übrigen Gerichtsschreiber des Obergerichts
 an.
@@ -1510,7 +1509,7 @@ damit einen Staatsanwalt beauftragen.
 
 7
 
-§ 73. ) Gerichtsstandsverhandlungen
+§ 73. ) 3. Gerichtsstandsverhandlungen
 1
 Der Oberstaatsanwalt führt in strittigen Fällen die Gerichtsstandsverhandlungen.
 2
@@ -2119,7 +2118,8 @@ bis 2
 bis
 
 § 105 . )3. Gerichtsverwaltungskommission
-a) Aufsicht allgemein
+bis
+a ) Aufsicht allgemein
 1
 Die Gerichtsverwaltungskommission übt die administrative und die fachliche Aufsicht über alle Gerichte aus mit Ausnahme des Obergerichtes, der
 unter der Aufsicht des Obergerichtes stehenden Gerichte und Kammern (§
@@ -2364,7 +2364,7 @@ bis 2
 
 bis
 
-) 7 . Übergangsbestimmung zur Gesetzesänderung vom 23. Juni
+) 6 . Übergangsbestimmung zur Gesetzesänderung vom 23. Juni
 2004 (Selbständige Gerichtsverwaltung)
 1
 Verfahren, die bei Inkrafttreten dieses Gesetzes hängig sind, werden von
@@ -2434,4 +2434,5 @@ gilt § 122;
 - 8. November 2000 am 1. August 2001;
 - 28. Januar 2004 am 1. August 2004;
 - 5. November 2003 am 1. August 2005;
-- 23. Juni 2004 am 1. August 2005.
+- 23. Juni 2004 am 1. August 2005;
+- 24. September 2006 am 1. Januar 2006.
