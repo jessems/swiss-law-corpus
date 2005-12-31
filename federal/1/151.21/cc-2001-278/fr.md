@@ -4,8 +4,8 @@ sr: "151.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/278"
 title: "Ordonnance du 27 juin 2001 sur l'aide aux projets de sensibilisation et de prévention en faveur des droits de l'homme et de la lutte contre l'antisémitisme, le racisme et la xénophobie (Ordonnance sur les projets en faveur des droits de l'homme et de la lutte contre le racisme)"
 lang: "fr"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/278/20010801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-278-20010801-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/278/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-278-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,15 +18,14 @@ en faveur des droits de l’homme et de la lutte contre l’antisémitisme,
 le racisme et la xénophobie
 (Ordonnance sur les projets en faveur des droits de l’homme et
 de la lutte contre le racisme)
-du 27 juin 2001 (Etat le 7 août 2001)
+du 27 juin 2001 (Etat le 27 décembre 2005)
 
 Le Conseil fédéral suisse,
-vu l’art. 10 de la loi du 21 mars 1997 sur l’organisation du gouvernement et
-de l’administration1,
-en application de l’art. 7 de la Convention internationale du 21 décembre 1965
-sur l’élimination de toutes les formes de discrimination raciale2
-et de l’art. 29, al. 1, de la Convention du 20 novembre 1989 relative aux droits de
-l’enfant3,
+vu l’art. 10 de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
+l’administration1,
+vu l’art. 386 du code pénal2,
+en application de l’art. 7 de la Convention internationale du 21 décembre 1965 sur
+l’élimination de toutes les formes de discrimination raciale3,4
 arrête:
 
 Section 1
@@ -43,29 +42,31 @@ fins de soutenir des projets visant à sensibiliser l’opinion publique aux dro
 l’homme ou à prévenir l’antisémitisme, le racisme et la xénophobie.
 2 Ce soutien concerne les projets relevant des domaines suivants: école, formation
 
-(enfants, adolescents et adultes), sensibilisation, prévention, conseils aux victimes
-ou en cas de conflit.
-Art. 2
+(enfants, adolescents et adultes), sensibilisation, prévention, conseils aux victimes ou
+en cas de conflit.
+Art. 25
 
-Octroi des subsides et crédit-cadre
+Octroi des subsides
 
-1 Les subsides sont octroyés dans les limites des crédits accordés.
-2 Pour la période allant de 2001 à 2005, l’Assemblée fédérale a fixé un crédit-cadre
-
-de 15 millions de francs.
+Les subsides sont octroyés dans les limites des crédits de paiement accordés annuellement chaque année.
 
 RO 2001 1785
 1
 RS 172.010
 2
-RS 0.104
+RS 311.0
 3
-RS 0.107
+RS 0.104
+4
+Nouvelle teneur selon le ch. I de l'O du 23 fév. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5675).
+5
+Nouvelle teneur selon le ch. I de l'O du 23 fév. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5675).
 
 1
 
 151.21
-
 Art. 3
 
 Droits fondamentaux
@@ -91,29 +92,26 @@ d.
 pouvoir être évalués quant à leur réalisation et leur impact.
 
 2 Les subsides peuvent également être destiné à la mise en place ou au renforcement
+
 des structures nécessaires.
 3 Les projets peuvent être gérés par des tiers ou par des services fédéraux en collabo-
 
 ration avec des tiers.
-Art. 4
+Art. 46
 
-Montant des subsides
+Genres de subsides
 
-Dans les limites des crédits, les montants annuels suivants peuvent être versés:
+Dans les limites des crédits de paiement accordés, les montants annuels suivants
+peuvent être versés:
 a.
 
-pour les projets de courte durée, au maximum 50 000 francs par projet et au
-total 1/6 du montant annuel partiel à disposition;
+pour les projets ne relevant pas du domaine scolaire, environ deux tiers du
+montant annuel partiel à disposition;
 
 b.
 
-pour les projets s’étendant sur plusieurs années, au maximum 500 000 francs
-par projet et au total 2/3 du montant annuel partiel à disposition;
-
-c.
-
-pour les projets relevant du domaine scolaire, au total 1/6 du montant annuel
-partiel à disposition.
+pour les projets relevant du domaine scolaire, environ un tiers du montant
+annuel partiel à disposition.
 
 Art. 5
 
@@ -134,15 +132,24 @@ Dépôt des demandes
 racisme (service) du secrétariat général du Département fédéral de l’intérieur (DFI).
 2 Elles doivent comporter les documents suivants:
 
-a.
+6
 
 2
+
+a.
 
 un descriptif du projet;
 
 b.
 
 un budget;
+
+Nouvelle teneur selon le ch. I de l'O du 23 fév. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5675).
+
+Projets en faveur des droits de l’homme et de la lutte contre le racisme
+
+151.21
 
 c.
 
@@ -152,10 +159,6 @@ des tiers;
 d.
 
 une méthode d’évaluation.
-
-Projets en faveur des droits de l’homme et de la lutte contre le racisme
-
-151.21
 
 3 Le service peut exiger d’autres documents.
 4 Il peut édicter des directives relatives aux modalités du dépôt des demandes.
@@ -172,9 +175,12 @@ Art. 8
 Programme annuel et directives du groupe de travail
 interdépartemental
 
-1 Un groupe de travail interdépartemental composé de représentants du DFI (responsable du dossier), du Département fédéral des affaires étrangères, du Département
-fédéral de justice et police et du Département fédéral de l’économie établit un programme annuel pour la sélection des demandes de subsides concernant les projets
-allant de 50 000 à 500 000 francs.
+1 Un groupe de travail interdépartemental composé de représentants du Département
+
+fédéral de l’intérieur (responsable du dossier), du Département fédéral des affaires
+étrangères, du Département fédéral de justice et police, du Département fédéral de la
+défense, de la protection de la population et des sports ainsi que du Département fédéral de l’économie établit un programme annuel pour la sélection des demandes de
+subsides.7
 2 Il édicte des directives concernant le traitement des demandes relatives à des pro-
 
 jets relevant du domaine scolaire.
@@ -198,19 +204,26 @@ Art. 10
 Décision
 
 1 Le DFI se prononce sur l’octroi des subsides.
-2 Les décisions portant sur les subsides de 50 000 à 500 000 francs sont prises sur la
-base du programme annuel établi par le groupe de travail interdépartemental.
-3 Les décisions portant sur les subsides octroyés à des projets relevant du domaine
+2 ...8
 
-scolaire sont prises sur la base des propositions de la fondation Education et développement. Les décisions divergeant des propositions doivent être motivées.
+7
+8
+
+Nouvelle teneur selon le ch. I de l'O du 23 fév. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5675).
+Abrogé par le ch. I de l'O du 23 fév. 2005, avec effet au 1er janv. 2006 (RO 2005 5675).
 
 3
 
 151.21
 
-Section 3
-
 Droits fondamentaux
+
+3 Les décisions portant sur les subsides octroyés à des projets relevant du domaine
+
+scolaire sont prises sur la base des propositions de la fondation Education et développement. Les décisions divergeant des propositions doivent être motivées.
+
+Section 3
 
 Contrôle de gestion et relations publiques
 
@@ -234,8 +247,7 @@ Art. 12
 
 Voies de droit
 
-Les voies de droit sont régies par les dispositions générales de l’organisation
-judiciaire fédérale.
+Les voies de droit sont régies par les dispositions générales de l’organisation judiciaire fédérale.
 Art. 13
 
 Entrée en vigueur

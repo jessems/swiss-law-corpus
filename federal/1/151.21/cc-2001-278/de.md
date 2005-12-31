@@ -4,8 +4,8 @@ sr: "151.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/278"
 title: "Verordnung vom 27. Juni 2001 über die Unterstützung von Sensibilisierungs- und Präventionsprojekten für Menschenrechte sowie gegen Antisemitismus, Rassismus und Fremdenfeindlichkeit (Menschenrechts- und Antirassismusprojekte-Verordnung)"
 lang: "de"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/278/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-278-20010801-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/278/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-278-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,14 @@ Verordnung
 Präventionsprojekten für Menschenrechte sowie gegen
 Antisemitismus, Rassismus und Fremdenfeindlichkeit
 (Menschenrechts- und Antirassismusprojekte-Verordnung)
-vom 27. Juni 2001 (Stand am 7. August 2001)
+vom 27. Juni 2001 (Stand am 27. Dezember 2005)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 10 des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 19971
+gestützt auf Artikel 10 des Regierungs- und Verwaltungsorganisationsgesetzes
+vom 21. März 19971 und
+Artikel 386 des Strafgesetzbuches2
 sowie in Ausführung von Artikel 7 des Internationalen Übereinkommens vom
-21. Dezember 19652 zur Beseitigung jeder Form von Rassendiskriminierung und
-von Artikel 29 Absatz 1 des Übereinkommens vom 20. November 19893 über die
-Rechte des Kindes,
+21. Dezember 19653 zur Beseitigung jeder Form von Rassendiskriminierung,4
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -37,30 +36,31 @@ für Projekte zur Sensibilisierung für die Menschenrechte sowie zur Prävention
 Antisemitismus, Rassismus und Fremdenfeindlichkeit.
 2 Die Unterstützung von Projekten erfolgt in den Bereichen Schule und Bildung
 
-(Kinder, Jugendliche und Erwachsene), Sensibilisierung und Prävention sowie Opfer- und Konfliktberatung.
-Art. 2
+(Kinder, Jugendliche und Erwachsene), Sensibilisierung und Prävention sowie
+Opfer- und Konfliktberatung.
+Art. 25
 
-Gewährung der Unterstützungsbeiträge und Rahmenkredit
+Gewährung von Unterstützungsbeiträgen
 
-1 Die Unterstützungsbeiträge werden im Rahmen der bewilligten Kredite ausgerich-
-
-tet.
-2 Für die Jahre 2001–2005 hat die Bundesversammlung einen Zahlungsrahmen von
-
-15 Millionen Franken festgesetzt.
+Die Unterstützungsbeiträge werden im Rahmen der jährlich bewilligten Zahlungskredite ausgerichtet.
 
 AS 2001 1785
 1
 SR 172.010
 2
-SR 0.104
+SR 311.0
 3
-SR 0.107
+SR 0.104
+4
+Fassung gemäss Ziff. I der V vom 23. Febr. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5675).
+5
+Fassung gemäss Ziff. I der V vom 23. Febr. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5675).
 
 1
 
 151.21
-
 Art. 3
 
 Grundrechte
@@ -85,39 +85,32 @@ d.
 
 eine Evaluation ihrer Durchführung und Wirkung ermöglichen.
 
-2 Die Unterstützung kann auch Beiträge für den Aufbau und die Konsolidierung er-
+2 Die Unterstützung kann auch Beiträge für den Aufbau und die Konsolidierung
 
-forderlicher Strukturen beinhalten.
+erforderlicher Strukturen beinhalten.
 3 Die Projekte können von Dritten oder von Bundesstellen zusammen mit Dritten
 
 getragen werden.
-Art. 4
+Art. 46
 
-Höhe der Unterstützungsbeiträge
+Arten der Unterstützungsbeiträge
 
 Im Rahmen der bewilligten Zahlungskredite können pro Jahr ausgerichtet werden:
 a.
 
-für Projekte mit kurzer Laufzeit höchstens 50 000 Franken je Projekt und
-insgesamt ein Sechstel des jährlich zur Verfügung stehenden Teilbetrags;
+für Projekte im nichtschulischen Bereich rund zwei Drittel des jährlich zur
+Verfügung stehenden Teilbetrags;
 
 b.
 
-für Projekte mit einer Laufzeit von mehreren Jahren höchstens 500 000
-Franken je Projekt und insgesamt zwei Drittel des jährlich zur Verfügung
-stehenden Teilbetrags;
-
-c.
-
-für Projekte im schulischen Bereich insgesamt ein Sechstel des jährlich zur
-Verfügung stehenden Teilbetrags.
+für Projekte im schulischen Bereich insgesamt rund ein Drittel des jährlich
+zur Verfügung stehenden Teilbetrags.
 
 Art. 5
 
 Ausrichtung der Unterstützungsbeiträge
 
-Für ein Projekt wird in der Regel nur ein Beitrag zugesprochen. In begründeten
-Ausnahmefällen können weitere Beiträge zugesprochen werden.
+Für ein Projekt wird in der Regel nur ein Beitrag zugesprochen. In begründeten Ausnahmefällen können weitere Beiträge zugesprochen werden.
 
 2. Abschnitt:
 Einreichung und Prüfung der Gesuche für Menschenrechtsund Antirassismusprojekte
@@ -125,11 +118,13 @@ Art. 6
 
 Einreichung der Gesuche
 
-1
+1 Gesuche um Unterstützungsbeiträge sind bei der Fachstelle für Rassismusbekämp-
 
-Gesuche um Unterstützungsbeiträge sind bei der Fachstelle für Rassismusbekämpfung (Fachstelle) im Generalsekretariat des Eidgenössischen Departements des
+fung (Fachstelle) im Generalsekretariat des Eidgenössischen Departements des
 Innern (EDI) einzureichen.
 2 Sie müssen folgende Unterlagen enthalten:
+
+6
 
 2
 
@@ -140,6 +135,9 @@ einen Projektbeschrieb;
 b.
 
 ein Budget;
+
+Fassung gemäss Ziff. I der V vom 23. Febr. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5675).
 
 Menschenrechts- und Antirassismusprojekte
 
@@ -172,10 +170,12 @@ Arbeitsgruppe
 
 1 Eine interdepartementale Arbeitsgruppe (IDA), bestehend aus Vertretungen des
 
-EDI (Federführung), des Eidgenössischen Departements für äuswärtige Angelegenheiten, des Eidgenössischen Justiz- und Polizeidepartements sowie des Eidgenössischen Volkswirtschaftsdepartements, erarbeitet ein Jahresprogramm zur Auswahl
-der Gesuche um Unterstützung von Projekten über 50 000 bis 500 000 Franken.
+Eidgenössischen Departements des Innern (Federführung), des Eidgenössischen
+Departements für auswärtige Angelegenheiten, des Eidgenössischen Justiz- und
+Polizeidepartements, des Departements für Verteidigung, Bevölkerungsschutz und
+Sport sowie des Eidgenössischen Volkswirtschaftsdepartements, erarbeitet ein
+Jahresprogramm zur Auswahl der Gesuche um Unterstützung von Projekten.7
 2 Sie erlässt Richtlinien zur Behandlung der Gesuche für Projekte im schulischen
-
 Bereich.
 3 Sie konsultiert innerhalb und ausserhalb der Bundesverwaltung Fachpersonen und
 
@@ -185,9 +185,9 @@ Art. 9
 
 Stiftung Bildung und Entwicklung
 
-1 Mit der Prüfung der Gesuche sowie mit der Begleitung und Evaluation der Pro-
+1 Mit der Prüfung der Gesuche sowie mit der Begleitung und Evaluation der Projek-
 
-jekte im schulischen Bereich wird die Stiftung Bildung und Entwicklung beauftragt.
+te im schulischen Bereich wird die Stiftung Bildung und Entwicklung beauftragt.
 2 Sie prüft die Gesuche gestützt auf die Richtlinien der IDA sowie unter deren Ober-
 
 aufsicht. Sie überweist die Gesuche mit ihrem Antrag an das EDI zum Entscheid.
@@ -196,15 +196,15 @@ Art. 10
 Entscheid
 
 1 Über die Gewährung von Unterstützungsbeiträgen entscheidet das EDI.
-2
+2 ...8
 
-Entscheide über Beiträge von über 50 000 bis 500 000 Franken erfolgen auf Grund
-des Jahresprogramms der IDA.
+7
+8
 
-3 Entscheide über Beiträge an Projekte im schulischen Bereich erfolgen auf Grund
-
-des Antrags der Stiftung Bildung und Entwicklung. Von deren Antrag abweichende
-Entscheide sind zusätzlich zu begründen.
+Fassung gemäss Ziff. I der V vom 23. Febr. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5675).
+Aufgehoben durch Ziff. I der V vom 23. Febr. 2005, mit Wirkung seit 1. Jan. 2006
+(AS 2005 5675).
 
 3
 
@@ -212,9 +212,16 @@ Entscheide sind zusätzlich zu begründen.
 
 Grundrechte
 
+3 Entscheide über Beiträge an Projekte im schulischen Bereich erfolgen auf Grund
+
+des Antrags der Stiftung Bildung und Entwicklung. Von deren Antrag abweichende
+Entscheide sind zusätzlich zu begründen.
+
 3. Abschnitt: Controlling und Öffentlichkeitsarbeit
 Art. 11
-1 Die Fachstelle ist für die Betreuung und Überwachung des Fortschritts der Projekte, für deren Koordination und Evaluation sowie für die begleitende Öffentlichkeitsarbeit zuständig.
+1 Die Fachstelle ist für die Betreuung und Überwachung des Fortschritts der Projek-
+
+te, für deren Koordination und Evaluation sowie für die begleitende Öffentlichkeitsarbeit zuständig.
 2 Die Fachstelle kann die Unterstützungsbeiträge gestaffelt nach dem Fortschritt des
 
 jeweiligen Projekts auszahlen.
