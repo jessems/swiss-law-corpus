@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Bundesgesetz vom 4. Oktober 1991 über die Eidgenössischen Technischen Hochschulen (ETH-Gesetz)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20040101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 414.110
 
 (ETH-Gesetz)
-vom 4. Oktober 1991 (Stand am 9. Dezember 2003)
+vom 4. Oktober 1991 (Stand am 13. Dezember 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 27 und 27sexies der Bundesverfassung1,2
@@ -64,8 +64,6 @@ d.
 
 wissenschaftliche und technische Dienstleistungen erbringen;
 
-e.5 Öffentlichkeitsarbeit leisten;
-
 AS 1993 210
 1
 [BS 1 3; AS 1973 1051, 1985 1648]. Diesen Bestimmungen entsprechen die Art. 63 und
@@ -78,23 +76,22 @@ BBl 1988 I 741
 4
 Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265 4277; BBl 2002 3465).
-5
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
 
 1
 
 414.110
-f.6
 
 Hochschule
+
+e.5 Öffentlichkeitsarbeit leisten;
+f.6
 
 ihre Forschungsergebnisse verwerten.
 
 2 Sie berücksichtigen die Bedürfnisse des Landes.
-3 Sie erfüllen ihre Aufgabe auf international anerkannten Stand und pflegen die in-
+3 Sie erfüllen ihre Aufgabe auf international anerkannten Stand und pflegen die
 
-ternationale Zusammenarbeit.
+internationale Zusammenarbeit.
 4 Die Achtung vor der Würde des Menschen, die Verantwortung gegenüber seinen
 
 Lebensgrundlagen und der Umwelt sowie die Abschätzung von Technologiefolgen
@@ -115,11 +112,11 @@ barungen ab.
 bungen zur Koordination und Planung nach der Gesetzgebung über die Hochschulförderung und die Forschung mit.
 Art. 3a7
 
-Beteiligung an Unternehmungen
+Zusammenarbeit mit Dritten
 
-Die ETH und die Forschungsanstalten können sich im Rahmen ihrer gesetzlichen
-Aufgaben zwecks Verwertung von Immaterialgüterrechten an juristischen Personen
-des öffentlichen und privaten Rechts beteiligen.
+Die ETH und die Forschungsanstalten können im Rahmen des Leistungsauftrages
+und der Weisungen des ETH-Rates zur Erfüllung ihrer Aufgaben Gesellschaften
+gründen, sich an solchen beteiligen oder auf andere Art mit Dritten zusammenarbeiten.
 Art. 48
 
 Aufbau und Autonomie des ETH-Bereichs
@@ -132,8 +129,10 @@ zugeordnet. Er regelt seine Belange im Rahmen des Gesetzes selbstständig.
 
 ausdrücklich dem ETH-Rat übertragen sind.
 
+5
 6
 7
+
 8
 
 2
@@ -142,6 +141,9 @@ Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265 4277; BBl 2002 3465).
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265 4277; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4265 4277; BBl 2002 3465).
+Fassung gemäss Ziff. I 2 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
+in Kraft seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
 Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265 4277; BBl 2002 3465).
 
@@ -155,16 +157,16 @@ Art. 5
 
 Autonomie
 
-1 Die ETH Zürich und die ETH Lausanne sind autonome öffentlichrechtliche An-
+1 Die ETH Zürich und die ETH Lausanne sind autonome öffentlichrechtliche Anstal-
 
-stalten des Bundes mit Rechtspersönlichkeit.
+ten des Bundes mit Rechtspersönlichkeit.
 2 Sie
 
 regeln und verwalten ihre Angelegenheiten selbständig. Sie sind einander
 gleichgestellt; ihre Eigenart bleibt gewahrt.
 
 3 An den ETH besteht Lehr-, Lern- und Forschungsfreiheit.
-4 ... 9
+4 ...9
 
 Art. 6
 
@@ -323,9 +325,9 @@ d.
 
 die administrativen und die technischen Mitarbeiter.
 
-2 Der ETH-Rat kann weitere Kategorien von Mitgliedern des Lehrkörpers festle-
+2 Der
 
-gen.17
+ETH-Rat kann weitere Kategorien von Mitgliedern des Lehrkörpers festlegen.17
 Art. 1418
 
 Mitglieder des Lehrkörpers
@@ -501,9 +503,10 @@ Titularprofessoren und Ehrendoktoren
 1 Der ETH-Rat kann besonders verdienten Privatdozenten, Maîtres d’enseignement
 
 et de recherche und Lehrbeauftragten den Titel eines Professors verleihen.28
-2 Die ETH können Personen, die sich um die Wissenschaft besonders verdient ge-
+2 Die
 
-macht haben, die Würde eines Ehrendoktors verleihen.
+ETH können Personen, die sich um die Wissenschaft besonders verdient
+gemacht haben, die Würde eines Ehrendoktors verleihen.
 
 3. Kapitel: Forschungsanstalten
 Art. 21
@@ -698,7 +701,8 @@ Hochschule
 
 3 Die Schulpräsidenten werden auf Antrag des ETH-Rates vom Bundesrat gewählt;
 
-der ETH-Rat wählt die übrigen Mitglieder der Schulleitungen. Die Amtsdauer beträgt vier Jahre; Wiederwahl ist möglich.36
+der ETH-Rat wählt die übrigen Mitglieder der Schulleitungen. Die Amtsdauer
+beträgt vier Jahre; Wiederwahl ist möglich.36
 Art. 2837
 Art. 29
 
@@ -748,9 +752,6 @@ zu Struktur- und Mitwirkungsfragen.
 
 Schulpräsidenten, überwacht die Mitwirkung und gibt sich eine Geschäftsordnung.
 Der ETH-Rat kann ihr durch Verordnung weitere Befugnisse zuteilen.39
-4 Anträge der Hochschulversammlung, die in die Entscheidungskompetenz überge-
-
-ordneter Organe fallen, werden diesen über die Schulleitung zugeleitet. Im ETH-Rat
 
 36
 37
@@ -774,7 +775,8 @@ Fassung des zweiten Satzes gemäss Ziff. I des BG vom 21. März 2003, in Kraft s
 
 ETH-Gesetz
 
-kann die Hochschulversammlung ihre Anträge durch einen Vertreter begründen lassen.
+4 Anträge der Hochschulversammlung, die in die Entscheidungskompetenz übergeordneter Organe fallen, werden diesen über die Schulleitung zugeleitet. Im ETHRat kann die Hochschulversammlung ihre Anträge durch einen Vertreter begründen
+lassen.
 5 Schulleitung und ETH-Rat fassen die Beschlüsse, die von allgemeinem Interesse
 
 für die Hochschule sind, nach Konsultierung der Hochschulversammlung und der
@@ -820,7 +822,6 @@ des ETH-Bereichs.
 
 chung der einzelnen Ziele überprüft wird und bestimmt die Grundsätze, nach denen
 die Mittel den ETH und den Forschungsanstalten zugewiesen werden.
-
 40
 41
 
@@ -891,7 +892,6 @@ Gebühren
 
 1 Die ETH und die Forschungsanstalten erheben für ihre Leistungen Gebühren.
 2 Die Studiengebühren sind sozialverträglich zu bemessen.
-3 Der ETH-Rat erlässt die Gebührenordnung.
 
 12
 
@@ -899,6 +899,7 @@ Gebühren
 
 ETH-Gesetz
 
+3 Der ETH-Rat erlässt die Gebührenordnung.
 4 Für Dienstleistungen setzen die ETH und Forschungsanstalten marktübliche Preise
 
 fest.
@@ -1075,7 +1076,7 @@ verliehen worden.
 1. Abschnitt: Oberaufsicht, Ausführungsbestimmungen49
 Art. 39
 
-... 50
+...50
 
 1 Der Bundesrat übt die Oberaufsicht über die ETH und die Forschungsanstalten aus.
 2 Er erlässt die Ausführungsvorschriften. Er kann die Regelung von Einzelheiten an
@@ -1143,6 +1144,7 @@ Art. 16 Abs. 1
 3. Bundesgesetz vom 20. Dezember 196862 über das Verwaltungsverfahren
 Art. 71d Bst. i
 ...
+
 51
 52
 53
@@ -1216,9 +1218,11 @@ Art. 40d
 
 Übergangsbestimmungen zum Rechtsschutz
 
-1 Der ETH-Rat erlässt innert eines Jahres seit Inkrafttreten dieses Gesetzes die Ge-
+1 Der
 
-schäftsordnung der ETH-Beschwerdekommission.
+ETH-Rat erlässt innert eines Jahres seit Inkrafttreten dieses Gesetzes die
+Geschäftsordnung der ETH-Beschwerdekommission.
+
 2 Bis zum Inkrafttreten der Geschäftsordnung bleibt für Beschwerden nach Artikel
 
 37 Absatz 1 der ETH-Rat zuständig.
@@ -1240,7 +1244,7 @@ Hochschule
 4. Abschnitt: Referendum und Inkrafttreten64
 Art. 41
 
-... 65
+...65
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
