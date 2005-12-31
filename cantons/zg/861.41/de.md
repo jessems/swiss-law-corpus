@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.41"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/113840/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/113844/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20984"
 format: "pdf"
 ---
@@ -36,14 +36,14 @@ BGS 861.4
 3)
 BGS 111.1
 4)
-Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251)
+Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 5)
 SR 851.1
 1)
 2)
 
 1
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 861.41
 §2
@@ -84,7 +84,7 @@ a) Arbeitsentgelt oder erzielbares Arbeitsentgelt,
 
 2
 
-Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251)
+Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 
 861.41
 b) Vermögen und Vermögensertrag unter Einrechnung von Ansprüchen
@@ -116,7 +116,7 @@ und Bemessung der Sozialhilfe der Schweizerischen Konferenz für Sozialhilfe (SK
 
 2. Abtretung von Ansprüchen gegenüber Dritten
 §7
-Im allgemeinen
+Im Allgemeinen
 Als abzutretende vermögensrechtliche Ansprüche gegenüber Dritten
 (§ 19 Abs. 3 SHG) gelten auch mutmassliche, noch nicht rechtskräftig festgelegte Ansprüche.
 §8
@@ -130,7 +130,7 @@ SHG nicht anwendbar.
 Fassung gemäss Änderung vom 3. Dez. 2002 (GS 27, 585); in Kraft am Jan. 2003.
 
 3
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 861.41
 3. Ausmass und Arten der Unterstützung
@@ -140,8 +140,8 @@ Ausmass
 Das Ausmass der Unterstützung (§§ 20 und 29 SHG) richtet sich nach
 den jeweils gültigen Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien).
 2
-Beim Grundbedarf II für den Lebensunterhalt der SKOS-Richtlinien wird der mittlere Ansatz verwendet.
-§ 102)
+…2)
+§ 103)
 Nothilfe
 1
 Personen, die sich illegal in der Schweiz aufhalten und in Not geraten,
@@ -157,6 +157,7 @@ geleistet werden.
 4
 Die Art, der Umfang und die Dauer der Nothilfe richten sich im Einzelnen nach den jeweils geltenden Empfehlungen der Konferenz der kantonalen
 Sozialdirektoren und Sozialdirektorinnen (SODK).
+
 § 11
 Arten
 1
@@ -169,13 +170,14 @@ Zahlungen an Dritte, gewährt werden.
 Bei stationärer Unterbringung sind subsidiäre oder definitive Gutsprachen zu erteilen, soweit die Kostendeckung nicht aus eigenen Mitteln
 (§ 19 SHG, § 5 SHV) gesichert ist. Zahlungen haben direkt an die betreffende Institution zu erfolgen.
 
+Fassung gemäss Änderung vom 3. Dez. 2002 (GS 27, 585); in Kraft am 1. Jan. 2003.
+Aufgehoben durch Änderung vom 6. Juni 2006 (GS 28, 707); in Kraft am 1. Jan. 2006.
+3)
+Fassung gemäss Änderung vom 1. Febr. 2005 (GS 28, 273); in Kraft am 1. März 2005.
 1)
 2)
 
 4
-
-Fassung gemäss Änderung vom 3. Dez. 2002 (GS 27, 585); in Kraft am 1. Jan. 2003.
-Fassung gemäss Änderung vom 1. Febr. 2005 (GS 28, 273); in Kraft am 1. März 2005.
 
 861.41
 4. Meldung von Unterstützungsfällen
@@ -220,7 +222,7 @@ Z.U.G.).
 Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 
 5
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 861.41
 4. Abschnitt
@@ -306,7 +308,7 @@ Organisation und Durchführung
 Ein Heim ist so oft als nötig, in der Regel alle zwei Jahre, durch die von
 der Direktion des Innern bestimmten Aufsichtsorgane (§ 40 Abs. 3 SHG) zu
 7
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 861.41
 besuchen. Sie haben abzuklären, ob die Voraussetzungen für die Bewilligung
