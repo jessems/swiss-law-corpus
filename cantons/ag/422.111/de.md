@@ -1,0 +1,1112 @@
+---
+jurisdiction: "AG"
+number: "422.111"
+title: "Verordnung über den Vollzug der Berufsbildungsgesetzgebung"
+lang: "de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/1134/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/385"
+format: "pdf"
+---
+
+422.111
+
+Verordnung
+über den Vollzug der Berufsbildungsgesetzgebung
+(Berufsbildungsverordnung)
+Vom 23. Dezember 1985
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf das Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG BBG) vom 8. November 1983 1), insbesondere die §§ 1, 3, 4,
+8, 11, 12, 15, 16, 17, 23, 26, 27, 28, 29, 34, 35, 37, 38, 41 und 43, sowie
+auf das Dekret über die Berufsbildung (Berufsbildungsdekret) vom 5.
+November 1985 2), insbesondere die §§ 1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13, 14,
+16, 17, 18, 22, 29, 30 und 31,
+beschliesst:
+
+A. … 3)
+§ 1 4)
+§ 1a 5)
+Die in dieser Verordnung verwendeten Personenbezeichnungen beziehen Personenbezeichnungen
+sich auf beide Geschlechter.
+
+1) SAR 422.100
+2) SAR 422.110
+3) Aufgehoben durch Verordnung vom 16. November 2005, in Kraft seit 1. Januar
+
+2006 (AGS 2005 S. 702).
+4) Aufgehoben durch Verordnung vom 16. November 2005, in Kraft seit 1. Januar
+
+2006 (AGS 2005 S. 702).
+5) Eingefügt durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar
+
+1999 (AGS 1998 S. 310).
+
+1
+
+422.111
+
+V Berufsbildung
+
+§ 2–4 1)
+
+B. Berufslehre
+I. Allgemeines
+
+Lehrvertragsformular
+
+Lehrmeisterkurse
+
+Urlaub der
+Lehrlinge mit
+Leiterfunktionen
+in Jugendorganisationen
+
+§ 5
+Für die Ausfertigung der Lehrverträge sind die vom Amt für Berufsbildung genehmigten Formulare zu verwenden.
+§ 6
+1
+Das Amt für Berufsbildung bezeichnet die Instruktoren und erstellt das
+Programm für Kurse, die es in Zusammenarbeit mit Berufsverbänden
+organisiert.
+2
+Soweit Kurse von Verbänden im Kanton Aargau stattfinden, sind dem
+Amt für Berufsbildung das Kursprogramm sowie die Verzeichnisse der
+Instruktoren und Kursabsolventen zuzustellen.
+3
+Das Amt für Berufsbildung führt ein Verzeichnis der Lehrmeister, welche den Ausbildungskurs absolviert haben und im Kanton Aargau als
+Ausbildner tätig sind.
+§ 7
+1
+Als Jugendorganisationen gelten nicht gewinnorientierte Vereinigungen,
+welche sich mit Jugendarbeit und -sport befassen. Ihre Ziele und ihre
+Organisationsform müssen schriftlich formuliert und vom Regierungsrat
+anerkannt sein.
+2
+Von der Jugendorganisation müssen die Eignung zum Leiter bestätigt
+und die Leiterfunktion umschrieben werden.
+3
+Die Urlaubswoche wird vom Lehrbetrieb ein Mal pro Lehrjahr gewährt.
+4
+Im Streitfall entscheidet das Amt für Berufsbildung. Sein Entscheid kann
+innert 20 Tagen mit Beschwerde an den Regierungsrat weitergezogen
+werden. Der Beschwerde kommt keine aufschiebende Wirkung zu.
+
+1) Aufgehoben durch Verordnung vom 16. November 2005, in Kraft seit 1. Januar
+
+2006 (AGS 2005 S. 702).
+
+2
+
+V Berufsbildung
+
+422.111
+
+II. Beruflicher Unterricht
+§ 8
+1
+Zur Führung einer gewerblich-industriellen Berufsschule sind berechtigt: Träger der
+Berufsschulen
+a) 1) die Gemeinden Aarau, Baden, Brugg, Lenzburg, Rheinfelden, Wohlen, Zofingen;
+b) 2) der Aargauische Verein Grafischer Betriebe, der Schweizerische
+Gemeinnützige Frauenverein, die Stiftung des Schweizerischen
+Pestalozziheims Neuhof Birr.
+2
+Zur Führung einer Kaufmännischen Berufsschule mit den zugeordneten
+Ausbildungsgängen sind berechtigt:
+a) die Sektionen des Schweizerischen Kaufmännischen Verbands
+Aarau, Baden, Lenzburg-Reinach;
+b) die Gemeinden Brugg, Rheinfelden, Wohlen und Zofingen. 3)
+3
+Der Kanton führt gewerblich-industrielle Berufsschulen an der Kantonalen Schule für Berufsbildung, im Erziehungsheim Aarburg und in der
+Strafanstalt Lenzburg.
+§ 9
+1
+Die Lehrkräfte der gewerblich-industriellen und der kaufmännischen Kantonale
+LehrerBerufsschulen bilden je eine Konferenz.
+konferenzen
+2
+Diese sind begutachtende Organe für Unterrichtsfragen. Sie behandeln
+die ihnen zur Vernehmlassung unterbreiteten Geschäfte und können
+Antrag stellen. Sie sorgen für die Weiterbildung ihrer Mitglieder.
+3
+Die Konferenzstatuten bedürfen der Genehmigung durch das Departement Bildung, Kultur und Sport. 4)
+§ 10
+1
+Die Rektoren der gewerblich-industriellen und der kaufmännischen RektorenBerufsschulen bilden je eine Konferenz, die zu grundsätzlichen und orga- konferenzen
+nisatorischen Fragen der Berufsbildung Stellung nehmen.
+
+1) Fassung gemäss Verordnung vom 4. März 1998, in Kraft seit 1. August 1998
+
+(AGS 1998 S. 145).
+2) Fassung gemäss Verordnung vom 4. März 1998, in Kraft seit 1. Januar 1999
+
+(AGS 1998 S. 145).
+3) Fassung gemäss Verordnung vom 22. Juni 2005, in Kraft seit 1. September 2005
+
+(AGS 2005 S. 304).
+gemäss Ziff. 59 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 407).
+
+4) Fassung
+
+3
+
+422.111
+
+V Berufsbildung
+
+Die Konferenzstatuten bedürfen der Genehmigung durch das Departement Bildung, Kultur und Sport. 1)
+
+2
+
+§§ 11–15 2)
+
+Berufsschulinspektorat
+a) Organisation
+
+b) Aufgaben
+
+Lehrpläne,
+Lehrmittel
+
+§ 16
+Die Aufsicht über den beruflichen Unterricht erfolgt durch Inspektoren
+des Amtes für Berufsbildung.
+2
+Das Amt für Berufsbildung kann bei Bedarf Fachleute beiziehen.
+1
+
+§ 17
+1
+Die Inspektoren beraten Lehrkräfte, Schulleitungen und Schulvorstände
+in allen schulischen Belangen und überwachen die Einhaltung der Vorschriften für den Unterricht.
+2
+Sie haben insbesondere
+a) die Einhaltung der Lehrpläne, die Unterrichtsführung und die
+Gestaltung der Stundenpläne zu überprüfen,
+b) an Lehrerbildungskursen mitzuwirken,
+c) 3) den Unterricht der besuchten Lektion zu besprechen und darüber
+schriftlichen Bericht zu erstatten,
+d) bei der Wahl von Hauptlehrern als Experten mitzuwirken.
+3
+Sie haben Zutritt zu den Lehrabschlussprüfungen. Sie können den Einsatz eines Betreuers für einen Lehrer beantragen und Lehrkräfte ausserhalb der Unterrichtszeit zu Gruppengesprächen oder Arbeitstreffen einladen.
+§ 18 4)
+Das Departement Bildung, Kultur und Sport ist befugt, nach Anhören der
+Lehrerkonferenzen und der interessierten Berufsverbände im Rahmen der
+
+1) Fassung
+
+gemäss Ziff. 59 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 408).
+2) Aufgehoben durch Verordnung über die Anstellung und Löhne der
+Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 261).
+3) Fassung gemäss Verordnung vom 9. Februar 1987, in Kraft seit 1. Mai 1987
+(AGS Bd. 12 S. 201).
+4) Fassung gemäss Ziff. 59 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 408).
+
+4
+
+V Berufsbildung
+
+422.111
+
+Bundesvorschriften Lehrpläne zu erlassen sowie Lehrmittel allgemein
+verbindlich zu erklären.
+§ 19
+1
+Freifächer
+Für den Besuch von Freifächern ist die Wahl der Berufsschule frei.
+2
+Die Freifächer sind in der Regel in Blöcken von drei Lektionen anzubieten.
+
+III. Schulärztlicher Dienst
+§ 20
+1
+Schularzt
+Der ärztliche Dienst an den Berufsschulen hat zum Ziele,
+a) beruflich bedingte Krankheiten bei Lehrlingen zu erkennen und
+Massnahmen zu deren Behebung zu beantragen,
+b) den Lehrbetrieben Hinweise zur Vermeidung von beruflich bedingten
+Krankheiten zu geben,
+c) die ärztliche Versorgung in der Berufsschule sicherzustellen.
+2
+Zu diesem Zweck trifft der ärztliche Dienst folgende Massnahmen:
+a) Er sorgt für die Vermittlung des notwendigen Wissens über die
+berufsbedingten Erkrankungen bei den Lehrlingen und über die Mittel zur Vorbeugung.
+b) Er untersucht Lehrlinge in Berufen mit hoher berufsbedingter
+Gesundheitsgefährdung gegen Ende des ersten Lehrjahres.
+c) 1) Er kann beim Departement Bildung, Kultur und Sport den Antrag
+einreichen, es seien alle Lehrlinge eines Lehrberufes vor Antritt der
+Lehre ärztlich untersuchen zu lassen.
+
+IV. Schüler
+§ 21
+1
+Repetenten ohne Lehrvertrag und Personen, welche sich nach Art. 41 Unentgeltlichkeit
+Abs. 1 des Bundesgesetzes über die Berufsbildung (BBG) vom 19. April des Unterrichts
+1978 2) an einer Berufsschule auf die Lehrabschlussprüfung vorbereiten,
+haben Anspruch auf unentgeltlichen Schulbesuch.
+2
+Die Lastenverteilung erfolgt wie bei den Lehrlingen.
+1) Fassung
+
+gemäss Ziff. 59 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 408).
+2) SR 412.10
+
+5
+
+422.111
+
+Semesterzeugnisse,
+Beschwerderecht
+
+Beurlaubung
+
+Absenzen
+
+V Berufsbildung
+
+§ 22
+1
+Am Schluss jedes Semesters sind den Schülern Zeugnisse über die
+Leistungen auszustellen.
+2
+Die Semesternoten werden auf Vorschlag des Lehrers von der Lehrerkonferenz festgesetzt.
+3
+Gegen die Festsetzung der Semesternoten, die für das Fähigkeitszeugnis
+zählen, kann innert 20 Tagen seit Eröffnung beim Schulvorstand
+Beschwerde erhoben werden. Dieser entscheidet endgültig.
+§ 23
+Die Schulleitung kann einen Schüler höchstens während zwei Wochen pro
+Schuljahr vom Unterricht beurlauben.
+§ 24
+1
+Als Entschuldigungsgründe für Schulversäumnisse gelten:
+a) Krankheit und Unfall, wenn dadurch der Schulbesuch verunmöglicht
+wird,
+b) Todesfall in der Familie,
+c) Erfüllung gesetzlicher Pflichten,
+d) auswärtige Arbeit, wenn zufolge der Entfernung des Arbeitsortes der
+Schulbesuch nicht zugemutet werden kann, jedoch höchstens während zwei Schultagen pro Semester.
+2
+Arbeitsandrang im Betrieb gilt nicht als Entschuldigungsgrund.
+3
+Während der Einführungskurse sind die Pflichtfächer zu besuchen.
+
+Behandlung
+der Absenzen
+
+§ 25 1)
+Entschuldigungen für das Fernbleiben vom Unterricht müssen schriftlich
+abgefasst und mit den Unterschriften des gesetzlichen Vertreters und des
+Lehrmeisters versehen sein.
+
+Anlehrklassen
+
+§ 25a 2)
+Die Klassen von Anlehrlingen können geteilt werden, wenn die Schülerzahl 12 übersteigt und die zuständigen Bundesbehörden die Subventionierung zusichern.
+
+1) Fassung gemäss Verordnung vom 9. Februar 1987, in Kraft seit 1. Mai 1987
+
+(AGS Bd. 12 S. 201).
+2) Eingefügt durch Verordnung vom 9. Februar 1987, in Kraft seit 1. Mai 1987
+
+(AGS Bd. 12 S. 201).
+
+6
+
+V Berufsbildung
+
+422.111
+
+V. Lehrabschlussprüfungen
+§ 26
+Die Lehrabschlussprüfungen stehen unter der Leitung des Amtes für Leitung
+Berufsbildung.
+§ 27
+Das Amt für Berufsbildung kann Fachkommissionen mit der Durchfüh- Durchführung der
+in
+rung von Prüfungen beauftragen. Es legt deren Aufgaben fest und wählt Prüfungen
+gewerblichdie Mitglieder und den Präsidenten. In der Fachkommission vertreten sind industriellen
+in der Regel die Lehrbetriebe, die Arbeitnehmer und das Amt für Berufs- Berufen
+a) Durch das Amt
+bildung.
+für Berufsbildung
+
+§ 28
+Das Amt für Berufsbildung kann einer Organisation die Durchführung b) Durch
+von Prüfungsteilen übertragen. In einer Vereinbarung sind insbesondere Verbände
+die Zusammensetzung der Fachkommission, ihre Aufgaben und Kompetenzen sowie die Zuordnung der Kosten des Verbandes zu regeln. Die
+Vereinbarung kann sechs Monate vor einem Prüfungstermin gekündigt
+werden.
+§ 29
+1
+Das Amt für Berufsbildung ist befugt, Experten vom Einsatz bei den Experten
+Lehrabschlussprüfungen auszuschliessen.
+2
+Die Experten haben über ihre Tätigkeit Stillschweigen zu wahren.
+3
+In Zusammenarbeit mit den Prüfungsgremien ordnet das Amt für
+Berufsbildung die Durchführung von kantonalen Instruktionskursen für
+Prüfungsexperten an.
+§ 30
+1
+Für Teile von Prüfungen ernennt das Amt für Berufsbildung Prüfungs- Prüfungsleiter
+leiter.
+2
+Die Prüfungsleiter sind berechtigt, den Experten verbindliche Weisungen über die Abnahme der Prüfung und die Korrektur der Prüfungsarbeiten zu erteilen.
+
+7
+
+422.111
+
+V Berufsbildung
+
+§ 31
+Durchführung der 1 Der Schweizerische Kaufmännische Verband führt im Gebiet des KanPrüfungen in den
+tons Aargau die Lehrabschlussprüfungen in den Berufen des Handels und
+kaufmännischen
+des Verkaufs durch.
+und Verkaufsberufen
+2
+Die Prüfungskreise und -termine werden nach Anhören der Prüfungsträger durch das Amt für Berufsbildung festgelegt.
+
+Prüfungslokale
+
+§ 32
+Die Räumlichkeiten und Einrichtungen von Berufsschulen und Einführungskurswerkstätten sind für die Durchführung der Prüfungen und der
+Schlussfeiern sowie für die Ausstellung der Prüfungsarbeiten unentgeltlich zur Verfügung zu stellen.
+§ 33
+
+Prüfungspflicht
+
+Notengebung
+
+An den Prüfungen haben teilzunehmen: 1)
+a) Lehrlinge in gewerblich-industriellen Berufen
+– im Sommer, wenn die Lehre zwischen dem 1. Juni und dem
+30. November endet,
+– im Winter, wenn die Lehre zwischen dem 1. Dezember und dem
+31. Mai endet.
+b) Lehrlinge in kaufmännischen und Handelsberufen
+– im Sommer des Kalenderjahres, in welchem die Lehrzeit endet.
+2
+Das Amt für Berufsbildung entscheidet über die Zulassung zur Prüfung.
+1
+
+§ 34
+1
+Die Notengebung erfolgt durch zwei Experten.
+2
+Im Zweifelsfall setzen die Leiter der Fachkommissionen oder die Prüfungsleiter nach Rücksprache mit den Experten die Noten fest.
+
+§ 35 2)
+Fähigkeitszeugnis 1 Die Abteilung Berufsbildung und Mittelschule stellt die Fähigkeitszeugnisse für gewerblich-industrielle Berufe den Lehrbetrieben zu. Sie kann
+die Zustellung der Fähigkeitszeugnisse auf Gesuch hin auch dem zuständigen Amt für Berufsbildung eines anderen Kantons oder im Einverständ-
+
+1) Fassung gemäss Verordnung vom 28. November 1988, in Kraft seit 1. Januar
+
+1993 (AGS Bd. 12 S. 715).
+2) Fassung gemäss Verordnung vom 9. Februar 1987, in Kraft seit 1. Mai 1987
+
+(AGS Bd. 12 S. 201).
+
+8
+
+V Berufsbildung
+
+422.111
+
+nis der Mehrheit der Lehrbetriebe den entsprechenden Berufsverbänden
+übertragen. 1)
+2
+Die Kreiskommissionen stellen das Fähigkeitszeugnis für die ihnen
+zugeteilten Berufe aus.
+§ 36
+Gegen den Entscheid über das Nichtbestehen der Prüfung kann innert 20 Beschwerderecht
+Tagen seit der Eröffnung beim Regierungsrat Beschwerde geführt werden.
+
+C. Organisation
+§ 37
+1
+Die Berufsbildungskommission setzt sich aus 11–15 Mitgliedern zu- Berufsbildungssammen und wird vom Vorsteher des Departements Bildung, Kultur und kommission
+Sport präsidiert. 2)
+2
+Sie nimmt insbesondere Stellung zu folgenden Geschäften:
+a) Ausbildungsreglemente für Berufe, welche nur im Kanton Aargau
+ausgeübt werden (Art. 12 Abs. 2 BBG),
+b) Aushändigung des Fähigkeitszeugnisses ohne Prüfung (Art. 43 Abs.
+2 BBG),
+c) Richtplan für die Zuteilung von Berufsgruppen an die Berufsschulen,
+d) Änderungen der Verordnung zur Berufsbildung,
+e) 3) weitere Fragen, die ihr vom Departement Bildung, Kultur und Sport
+unterbreitet.
+§ 38 4)
+Die Amtsdauer des Schulvorstandes der Berufsschulen endet jeweils am Amtsdauer des
+Schulvorstandes
+31. Juli des auf die Wahlen des Grossen Rates folgenden Jahres.
+
+1) Fassung gemäss Verordnung vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
+
+(AGS 2004 S. 279).
+gemäss Ziff. 59 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 408).
+3) Fassung gemäss Ziff. 59 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 408).
+4) Fassung gemäss Verordnung vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AGS 2002 S. 127).
+2) Fassung
+
+9
+
+422.111
+
+V Berufsbildung
+
+§§ 39 und 39a 1)
+
+D. Kantonsbeiträge
+I. Beiträge an Bauten der Berufsbildung
+
+Anrechenbare
+Baukosten für
+Berufsschulen,
+Lehrwerkstätten
+und Einführungskurswerkstätten
+
+Anrechenbare
+Land- und
+Erschliessungskosten
+
+§ 40
+1
+Anrechenbar sind die für den Zweck notwendigen Ausgaben für Bauten.
+2
+Mehrkosten als Folge von Projektänderungen, für die keine Genehmigung erteilt wurde, sind nicht anrechenbar.
+3
+Nicht anrechenbar sind weiter:
+a) Verwaltungskosten, Sitzungsgelder, Provisionen, Trinkgelder, Kosten der Aufrichte und Einweihung,
+b) Planungs- und Vorbereitungskosten für nicht ausgeführte Projekte,
+c) bei Um- und Erweiterungsbauten jener Teil der Kosten, der dem
+Gebäudeunterhalt dient,
+d) Kosten für Mobiliar.
+4
+Werden die Bauten durch die Berufsschule, die Lehrwerkstätte oder die
+Einführungskurse nur teilweise belegt, können die Kosten anteilmässig
+anerkannt werden.
+5
+Zur Ermittlung der Bauschuld (Restschuld) sowie des Beitrages an die
+Einführungskurswerkstätten werden die öffentlich-rechtlichen Beiträge,
+insbesondere die Bundesbeiträge, sowie Entschädigungsansprüche abgezogen.
+§ 41
+Anrechenbar sind:
+a) die ausgewiesenen Landerwerbskosten, zuzüglich der Zinsen auf der
+Basis des Hypothekarzinsfusses der Aargauischen Kantonalbank vom
+Zeitpunkt der Zahlung bis zum Baubeginn, höchstens jedoch der
+Verkehrswert,
+b) der Verkehrswert, abzüglich 20 % für Grundstücke, die sich seit
+mehr als 10 Jahren vor Baubeginn im Besitze der Bauherrschaft
+befinden,
+1
+
+1) Aufgehoben
+
+durch Verordnung über die Anstellung und Löhne der
+Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 261).
+
+10
+
+V Berufsbildung
+
+422.111
+
+c)
+
+die erforderlichen Erschliessungskosten. Der Regierungsrat entscheidet im Einzelfall, wie weit Kosten für die Erschliessung ausserhalb des Baugrundstückes anerkannt werden.
+2
+Nicht anrechenbar sind die Kosten für jenen Teil der Grundstücke, der
+für die Bauten und Anlagen der Berufsbildung nicht erforderlich ist.
+3
+Dienen die Bauten und Anlagen auch anderen Zwecken, sind die Grundstück- und Erschliessungskosten anteilmässig anrechenbar.
+§ 42
+1
+Für die Verzinsung der Restschuld sowie der Landerwerbskosten ist der Verzinsung und
+der
+am 30. Juni des Rechnungsjahres geltende Zinsfuss der Aargauischen Amortisation
+Restschuld bei
+Kantonalbank für Darlehen an öffentlich-rechtliche Körperschaften mass- Berufsschulbauten und Lehrgebend. 1)
+werkstätten
+2
+Die jährliche Abzahlungsquote für die anerkannte Restschuld beträgt
+3½ %.
+3
+Bei Bauten mit einer anerkannten Restschuld von weniger als
+Fr. 400'000.– kann das Amt für Berufsbildung im Einvernehmen mit der
+Finanzverwaltung eine kürzere Amortisationsdauer bewilligen.
+§ 43
+1
+Als zweckgebunden gelten Grundstücke, Bauten, Mobiliar und Lehr- Zweckbindung
+Bauten der
+mittel, die durch Leistungen von Bund, Kanton und Gemeinden finanziert von
+Berufsbildung
+oder auf Grund öffentlich-rechtlicher Verpflichtungen zur Verfügung
+gestellt wurden.
+2
+Private Eigentümer haben die Zweckbindung auf ihre Kosten im Grundbuch eintragen zu lassen.
+§ 44
+1
+Eine dauernde Zweckentfremdung von Bauten und Anlagen der Berufs- Zweckentfremdung
+bildung bedarf der Zustimmung des Regierungsrates.
+a) Allgemeines
+2
+Bei zweckfremder Beanspruchung von Gebäude- und Anlageteilen
+sowie Einrichtungen ist eine angemessene Miete zu verrechnen. Der
+Kanton hat Anspruch auf einen Anteil entsprechend seinem Baubeitrag.
+3
+Nicht als Zweckentfremdung gilt die Benützung für Bildungszwecke
+und kulturelle Anlässe ausserhalb der Unterrichtszeit.
+
+1) Fassung gemäss Verordnung vom 9. Februar 1987, in Kraft seit 1. Mai 1987
+
+(AGS Bd. 12 S. 201).
+
+11
+
+422.111
+
+b) Erlös
+
+Beitragsverfahren
+
+V Berufsbildung
+
+§ 45
+1
+Bei Verkauf von Grundstücken, Gebäuden und Einrichtungen der
+Berufsschulen ist der Erlös, bei anderer Zweckentfremdung der Verkehrswert für den Ersatzanspruch gemäss § 6 des Berufsbildungsdekretes
+massgebend.
+2
+Grundstücke für Berufsschulbauten, bei denen die Projektgenehmigung
+nach dem 1. Januar 1986 erfolgt, sind von der Zweckbindung ausgenommen.
+3
+Bei Bauten, die von privaten Trägern ohne Beiträge der Gemeinden
+erstellt wurden, ist der Verkaufserlös oder der Verkehrswert im Verhältnis
+der Kantonsbeiträge zu den seinerzeitigen Anlagekosten zurückzuerstatten.
+4
+Vom Erlös wird eine Rückforderung von Bundesbeiträgen und bei
+Berufsschulbauten die Restschuld abgezogen.
+§ 46
+Vor der Ausarbeitung von Projekten für Neu-, Um- und Erweiterungsbauten sind das Raumprogramm und bei Neubauten zusätzlich der Standort vom Regierungsrat zu genehmigen.
+2
+Vor Ausführung der Bauten ist das Gesuch um Genehmigung des Projektes und Zusicherung des Kantonsbeitrages zu stellen. Für Bauten, die
+ohne Genehmigung erstellt wurden, besteht kein Anspruch auf einen
+Beitrag. Die Beitragszusicherung ist auf zwei Jahre befristet. Sie kann auf
+Gesuch hin erneuert werden.
+3
+Auf Grund der geprüften Bauabrechnung setzt das Amt für Berufsbildung in Zusammenarbeit mit der Finanzverwaltung den Kantonsbeitrag
+oder die Restschuld fest.
+4
+Bei der Miete von Bauten oder Räumen ist vor Abschluss des Mietvertrages die Zusicherung des Kantonsbeitrages einzuholen. Das Gesuch hat
+den Bedürfnisnachweis und den Entwurf des Mietvertrages zu enthalten.
+1
+
+II. Beiträge an Betriebskosten von Einrichtungen der
+Berufsbildung
+
+Berufsschulen,
+Lehrmittel
+
+12
+
+§ 47
+Der Kantonsbeitrag wird an die für den Ausbildungszweck erforderlichen
+und vom Bund anerkannten Lehrmittel gewährt.
+
+V Berufsbildung
+
+422.111
+
+§ 48
+Für den Kantonsbeitrag sind die vom Bund anerkannten Besoldungs- Einführungskurse,
+ansätze massgebend.
+Besoldungen der
+Instruktoren
+
+§ 49
+1
+Als Lehrlingsheime gelten Institutionen, die auf gemeinnütziger Basis Lehrlingsheime
+Lehrlingen preisgünstige Wohngelegenheiten anbieten.
+2
+Der Regierungsrat entscheidet über die Anerkennung.
+3
+Anrechenbar sind die Besoldungen der hauswirtschaftlichen Angestellten.
+§ 50
+Der Kantonsbeitrag an die Kosten des Besuchs von Ausbildungskursen Ausbildungsan
+des Schweizerischen Instituts für Berufspädagogik SIBP und weiterer beiträge
+Berufsschullehrer
+gleichwertiger Ausbildungsstätten für Fachlehrer wird gewährt, wenn die
+Berufsschule einen gleich hohen Beitrag leistet.
+§ 51
+1
+Der Kantonsbeitrag beträgt 20 % der vom Bund anerkannten Lehrer- Fort- und
+Weiterbildung
+besoldungen, deckt jedoch höchstens das Kursdefizit. 1)
+von Berufsleuten
+2
+Über höhere Beiträge in besonderen Fällen entscheidet der Regierungsrat.
+3
+Für Kurse, die an Berufsschulen durchgeführt werden, sind die entsprechenden Aufwendungen und Erträge separat auszuweisen.
+§ 52
+Führt ein Berufsverband Lehrabschlussprüfungen durch, werden folgende Lehrabschlussprüfungen
+Kosten anerkannt:
+a) die ausgewiesenen Expertenentschädigungen im Rahmen der kantonalen Ansätze,
+b) die übrigen Kosten nach Aufwand bis zu einem Höchstbetrag je
+Lehrling, der vom Regierungsrat festgelegt wird.
+§ 53
+Bei Zwischenprüfungen, für die der Kanton die Kosten trägt, setzt der Zwischenprüfungen
+Regierungsrat die Entschädigungen für die Experten fest.
+
+1) Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar
+
+1999 (AGS 1998 S. 310).
+
+13
+
+422.111
+
+Beitragsgesuche
+
+V Berufsbildung
+
+§ 54
+1
+Das Gesuch soll den Zweck und die Organisation der Veranstaltung
+darstellen und einen Voranschlag über die Ausgaben und die Kostendeckung enthalten.
+2
+Gesuche um Ausrichtung von Kantons- und Bundesbeiträgen sind dem
+Amt für Berufsbildung einzureichen.
+§ 55
+Für ständige Veranstaltungen, wie Berufsschulen, Berufsberatungen,
+sind die Beitragsgesuche bis zum 1. April des Rechnungsjahres, die
+Abrechnungen bis drei Monate nach Abschluss der Rechnungsperiode
+einzureichen.
+2
+Für nicht ständige Veranstaltungen sind die Beitragsgesuche spätestens
+einen Monat vor deren Beginn, die Abrechnungen bis spätestens drei
+Monate nach deren Abschluss einzureichen.
+3
+Werden die Fristen von drei Monaten nicht eingehalten, wird auf die
+Dauer eines Monates gemahnt; bleibt die Mahnung erfolglos, besteht kein
+Anspruch auf einen Kantonsbeitrag.
+
+Fristen
+
+1
+
+Auszahlung des
+Kantonsbeitrages
+
+1
+
+Rückforderung
+des
+Kantonsbeitrages
+Gemeindebeiträge
+
+Wohnsitz
+
+14
+
+§ 56
+Die Auszahlung des Kantonsbeitrages erfolgt nach Prüfung der Abrechnung.
+2
+Bei ständigen Veranstaltungen können Teilzahlungen im Rahmen der
+zur Verfügung stehenden Kredite geleistet werden.
+§ 57
+Ein zu Unrecht erwirkter Kantonsbeitrag kann zurückgefordert werden.
+§ 58
+Der Schulvorstand stellt den Gemeinden das Schulgeld gemäss § 34
+Abs. 2 EG BBG für das ganze Schuljahr in Rechnung. Bei Schulaustritt
+im ersten Semester wird das Schulgeld für das zweite Semester zurückerstattet.
+2
+Das Schulgeld ist drei Monate nach Schulbeginn zur Zahlung fällig.
+3
+Die Gemeinden sind befugt, Einsicht in die Voranschläge und Rechnungen der Berufsschulen zu nehmen.
+1
+
+§ 59
+Stichtag für die Bestimmung der Wohnsitzgemeinde ist der erste Tag des
+Schuljahres.
+
+V Berufsbildung
+
+422.111
+
+§ 60
+Lehrort ist jene Gemeinde, in welcher die Betriebsstätte liegt, die den Lehrort
+Lehrling mindestens während der Hälfte eines Lehrjahres beschäftigt. Bei
+kürzerer Beschäftigungsdauer gilt die Sitzgemeinde des Unternehmens als
+Lehrort.
+§ 61
+Für Voranschlag und Rechnung gelten die Vorschriften des Gemeinde- Grundsätze für
+die Rechnungsgesetzes vom 19. Dezember 1978 1).
+führung
+
+III. Beiträge an Besoldungen
+1. Berufsberatung
+§ 62 2)
+§ 63 3)
+Für Leiter von Berufsberatungsstellen mit drei und mehr Beratern kann Beitragseine Zulage von höchstens Fr. 7'570.–, zuzüglich der jeweiligen Teue- berechtigte
+Funktionszulage
+rungszulage, als beitragsberechtigt anerkannt werden.
+für Leiter von
+Berufsberatungsstellen
+
+2. Berufsschulen
+a) ... 4)
+§ 64 5)
+1
+Als maximal subventionsberechtigte Löhne der Lehrpersonen an Subventions
+gewerblich-industriellen und kaufmännischen Berufsschulen gelten die berechtigte
+Löhne
+1) SAR 171.100
+2) Aufgehoben durch Verordnung vom 16. November 2005, in Kraft seit 1. Januar
+
+2006 (AGS 2005 S. 702).
+3) Fassung gemäss Verordnung vom 9. Februar 1987, in Kraft seit 1. Mai 1987
+
+(AGS Bd. 12 S. 201).
+durch Verordnung über die Anstellung und Löhne der
+Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 261).
+5) Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen
+(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 261).
+4) Aufgehoben
+
+15
+
+422.111
+
+V Berufsbildung
+
+Löhne folgender Lohnstufen gemäss Einreihungsplan des Dekrets über
+die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom
+24. August 2004 1):
+a) Lohnstufe 8
+für Lehrpersonen in hauptberuflicher
+Bildungstätigkeit;
+b) Lohnstufe 7
+für Lehrpersonen in nebenberuflicher
+Bildungstätigkeit;
+c) Lohnstufe 6
+für Lehrpersonen in nebenberuflicher
+Bildungstätigkeit mit Verpflichtung
+nur in einem Teilbereich
+2
+Als maximal subventionsberechtigte Löhne der Berufsbildnerinnen und
+Berufsbildner in überbetrieblichen Kursen und vergleichbaren dritten
+Lernorten sowie in Lehrwerkstätten und anderen für die Bildung
+beruflicher Praxis anerkannten Institutionen gelten die Löhne folgender
+Lohnstufen gemäss Einreihungsplan des LDLP:
+a) Lohnstufe 4
+für Berufsbildnerinnen und
+Berufsbildner in hauptberuflicher
+Bildungstätigkeit;
+b) Lohnstufe 3
+für Berufsbildnerinnen und
+Berufsbildner in nebenberuflicher
+Bildungstätigkeit.
+§ 65 2)
+
+b) ... 3)
+§ 66 4)
+
+1) SAR 411.210
+2) Aufgehoben
+
+durch Verordnung über die Anstellung und Löhne der
+Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 262).
+3) Aufgehoben durch Verordnung über die Anstellung und Löhne der
+Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 262).
+4) Aufgehoben durch Verordnung vom 21. Februar 1991, in Kraft seit 1. Januar
+1991 (AGS Bd. 13 S. 459).
+
+16
+
+V Berufsbildung
+
+422.111
+
+3. Berufsmittelschulen 1)
+§ 66a 2)
+Als maximal subventionsberechtigte Löhne der Lehrpersonen von SubventionsBerufsmaturitätsfächern gelten die Löhne folgender Lohnstufen gemäss berechtigte
+Löhne
+Einreihungsplan des LDLP:
+a)
+Lohnstufe 10
+für Lehrpersonen in hauptberuflicher
+Bildungstätigkeit;
+b)
+Lohnstufe 9
+für Lehrpersonen in nebenberuflicher
+Bildungstätigkeit;
+c)
+Lohnstufe 8
+für Lehrpersonen in nebenberuflicher
+Bildungstätigkeit mit Verpflichtung
+nur in einem Teilbereich.
+
+4. Schulleitungen 3)
+§ 66b 4)
+1
+Als maximal subventionsberechtigte Löhne der Schulleiterinnen und SubventionsSchulleiter gelten die Löhne der Lohnstufen 14–19 gemäss Ziff. 3 berechtigte
+Löhne
+(Schulleiter(in) Sekundarstufe II und Höhere Fachschule, Führungsebene
+1) der Verordnung zum Einreihungsplan.
+2
+Als maximal subventionsberechtigte Löhne weiterer Mitglieder der
+Schulleitung gelten die Löhne der Lohnstufen 14–17 gemäss Ziff. 3
+(Schulleiter(in) Sekundarstufe II und Höhere Fachschule, Führungsebene 2) der Verordnung zum Einreihungsplan.
+3
+Für weitere Funktionen zur Unterstützung des Schulbetriebs, des
+Qualitätsmanagements und der Infrastruktur leistet der Kanton einen
+Staatsbeitrag von 1 % der anrechenbaren Bruttolohnsumme für die
+Unterrichtslektionen der Berufsschule.
+
+1) Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen
+
+(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 262).
+2) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
+
+(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 262).
+3) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
+
+(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 262).
+4) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
+
+(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 262).
+
+17
+
+422.111
+
+V Berufsbildung
+
+Anrechenbarer
+Beschäftigungsgrad
+
+§ 66c 1)
+1
+Der für den Staatsbeitrag anrechenbare Beschäftigungsgrad für die
+Entlöhnung der Schulleitung wird wie folgt festgesetzt:
+Beschäftigungsgrad
+25 %
+
+Schülerzahl
+bis
+200
+
+35 %
+
+bis
+
+300
+
+45 %
+
+bis
+
+400
+
+55 %
+
+bis
+
+500
+
+65 %
+
+bis
+
+600
+
+75 %
+
+bis
+
+700
+
+85 %
+
+bis
+
+800
+
+95 %
+
+bis
+
+900
+
+100 %
+
+bis
+
+1'000
+
+110 %
+
+bis
+
+1'300
+
+120 %
+
+bis
+
+1'600
+
+130 %
+
+bis
+
+2'000
+
+140 %
+
+ab
+
+2'001
+
+An die Entlöhnung von Mitgliedern der Schulleitung, die mit der
+Führung einer Berufsmittelschule beauftragt sind, sind überdies bis zu 8
+Anstellungsprozente anrechenbar.
+3
+Auf Antrag des Schulvorstands kann das Departement Bildung, Kultur
+und Sport zur Erfüllung einer zeitlich begrenzten und ausserhalb des
+Berufs- beziehungsweise Schulleitungsauftrags stehenden Aufgabe bis zu
+8 Anstellungsprozente als anrechenbar erklären.
+2
+
+5. Referenten 2)
+
+Subventionsberechtigte
+Entschädigung
+
+§ 66d 3)
+1
+Vom Departement Bildung, Kultur und Sport genehmigte Referenteneinsätze sind beitragsberechtigt.
+
+1) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
+
+(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 263).
+2) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
+
+(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 264).
+3) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
+
+(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 264).
+
+18
+
+V Berufsbildung
+
+422.111
+
+2
+Als maximal subventionsberechtigte Entschädigung gelten die im Sinne
+von § 3 Abs. 3 umgerechneten Löhne der Lohnstufe 8 gemäss
+Einreihungsplan des LDLP.
+
+6. Gemeinsame Bestimmungen 1)
+§ 67 2)
+Die Staatsbeiträge werden nur unter Einhaltung der Rahmenbedingungen Vorbehalt der
+der kantonalen Gesetzgebung, insbesondere der Personalgesetzgebung, Staatsbeiträge
+ausbezahlt.
+§§ 68–82 3)
+
+E. Schlussbestimmungen
+§ 83
+1
+Inkrafttreten
+Diese Verordnung ist in der Gesetzessammlung zu publizieren.
+2
+Sie tritt am 1. Januar 1986 in Kraft, zusammen mit dem Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 8. November
+1983 4) sowie dem Berufsbildungsdekret vom 5. November 1985 5).
+§ 84
+Für Aufwendungen, die vor dem 1. Januar 1986 erfolgt sind, werden die ÜbergangsKantonsbeiträge nach bisheriger Gesetzgebung ausgerichtet. Beiträge an bestimmungen
+Bauten, die vor dem 1. Januar 1986 zugesichert worden sind, richten sich
+nach der bisherigen Gesetzgebung.
+2
+Die Gemeinden übernehmen die Betriebskosten der Berufsschulen
+gemäss § 34 Abs. 2 des Berufsbildungsgesetzes vom 1. Mai 1986 an.
+3
+Die Zusammensetzung des Schulvorstandes (gemäss § 21 Abs. 1 des
+Berufsbildungsdekretes) ist bis spätestens 1. Mai 1990 anzupassen.
+1
+
+1) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
+
+(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 264).
+2) Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen
+
+(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 264).
+durch Verordnung über die Anstellung und Löhne der
+Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 264).
+4) SAR 422.100
+5) SAR 422.110
+3) Aufgehoben
+
+19
+
+422.111
+
+V Berufsbildung
+
+Die Berufsschulen haben ihre Organisationsstatute dem Regierungsrat
+bis zum 1. Mai 1987 zur Genehmigung zu unterbreiten.
+5
+Die Einrichtungen eines schulärztlichen Dienstes und die Wahl eines
+Schularztes an den Berufsschulen haben bis zum 1. Mai 1987 zu erfolgen.
+4
+
+Aufhebung
+bisherigen Rechts
+
+Weitergeltung
+bisherigen Rechts
+
+§ 85
+Mit dem Inkrafttreten dieser Verordnung sind aufgehoben:
+a) die Verordnung über die Berufsbildung vom 15. April 1971 1),
+b) die Verordnung über die beitragsberechtigten Besoldungen des in der
+Berufsberatung und an den Berufsschulen tätigen Personals vom
+10. April 1972 2),
+c) die Verordnung über die Beiträge des Staates an Bauten und Einrichtungen für die Berufsbildung vom 17. September 1973 3),
+d) die Verordnung über die Ferien für Lehrlinge vom 10. Dezember
+1971 4).
+§ 86
+Die Fahrtkostenbeiträge gemäss § 13 des Dekretes über die Beiträge des
+Staates an die Berufsbildung vom 16. Februar 1971 5) werden für Fahrtkosten ausgerichtet, welche bis zum Ende des Schuljahres 1985/86 entstanden sind.
+
+1) AGS Bd. 7 S. 651; Bd. 8 S. 702; Bd. 10 S. 47
+2) AGS Bd. 8 S. 117; Bd. 10 S. 21
+3) AGS Bd. 8 S. 616
+4) AGS Bd. 7 S. 764
+5) AGS Bd. 7 S. 600; Bd. 8 S. 761
+
+20
