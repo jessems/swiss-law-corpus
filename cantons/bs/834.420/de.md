@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/10516/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/10518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ SG 834.410.
 Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005 (wirksam seit 1. 7. 2005).
 
 1
-1. 5. 2005 70
+1. 1. 2006 72
 
 834.420
 
@@ -57,18 +57,25 @@ Heim
 
 Adresse
 
-Adullam
+Plätze
 
+Adullam-Stiftung Basel
 Pflegeheim
+
 Mittlere Strasse 15
 4003 Basel
 
 200
 
-Alterszentrum
-Alban-Breite
+Adullam-Stiftung Basel
+Passerelle
 
-Zürcherstrasse 143
+Mittlere Strasse 15
+4003 Basel
+
+15
+
+Alterszentrum Alban-Breite Zürcherstrasse 143
 4052 Basel
 
 87
@@ -90,14 +97,10 @@ Bruderholzweg 21
 58
 
 Bürgerspital Basel
-Hegenheimerstrasse
-ab Sept. 2005 «Falkenstein»
+Falkensteinerstrasse 30
+Pflegewohnheim Falkenstein 4053 Basel
 
-c/o Felix Platter-Spital
-Postfach
-4012 Basel
-
-49
+86
 
 Bürgerspital Basel
 Lindenhof
@@ -159,7 +162,7 @@ CasaVita
 Vincentianum
 
 Nonnenweg 3
-4055 Basel
+4054 Basel
 
 47
 
@@ -182,24 +185,24 @@ Sperrstrasse 100
 
 2
 
-Plätze
-
-Anhang in der Fassung des RRB vom 22. 3. 2005 (wirksam seit 1. 1. 2005, publiziert am 31. 3. 2005).
+Anhang in der Fassung des RRB vom 17. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 21. 1. 2006).
 
 834.420
 
 Pflegeheimliste: RRB
+5)
+
 Heim
 
 Adresse
-
-Plätze
 
 Diakonissenhaus Riehen
 Pflegeheim
 
 Schützengasse 37
 4125 Riehen
+
+Plätze
 
 40
 
@@ -222,10 +225,12 @@ Passerelle
 Burgfelderstrasse 101
 4012 Basel
 
-60
+50
 
 Gemeindespital Riehen
 Pflegeabteilung
+(Schliessung bis
+spätestens 31. 12. 06)
 
 Schützengasse 37
 4125 Riehen
@@ -268,16 +273,6 @@ Inzlingerstrasse 50
 
 67
 
-Hildegard-Hospiz
-Pflegeheim
-(wird voraussichtlich Ende
-Juni 2005 geschlossen)
-
-Rennweg 28
-4052 Basel
-
-10
-
 Hirzbrunnenhaus
 
 Hirzbrunnenstrasse 50
@@ -297,7 +292,7 @@ Humanitas
 Inzlingerstrasse 230
 4125 Riehen
 
-90
+87
 
 Johanniter
 
@@ -313,44 +308,45 @@ St. Alban-Vorstadt 85
 
 40
 
-5)
+Marienhaus
+
+Horburgstrasse 54
+4057 Basel
+
+87
+
+Marienhaus
+PWG5) Markgräflerstrasse 47/49
+
+c/o Marienhaus
+Horburgstrasse 54, 4057
+Basel
+
+20
 
 5)
 
 PWG: Pflegewohngruppe.
 
 3
-1. 5. 2005 70
+1. 1. 2006 72
 
 834.420
 
 Kranken- und Unfallversicherung
 
+6)
+
 Heim
 
 Adresse
-
-Marienhaus
-
-Horburgstrasse 54
-4057 Basel
-
-Plätze
-
-87
-
-Marienhaus
-PWG6) Markgräflerstrasse
-
-Markgräflerstrasse 47/49
-4057 Basel
-
-20
 
 Marthastift
 
 Peterskirchplatz 1
 4051 Basel
+
+Plätze
 
 39
 
@@ -399,7 +395,7 @@ Sternengasse 27
 58
 
 Sternenhof
-PWG5) Hirschgässlein
+PWG6) Hirschgässlein
 
 c/o Sternenhof
 4010 Basel
@@ -407,23 +403,23 @@ c/o Sternenhof
 15
 
 Sternenhof
-PWG5) Laufenstrasse
+PWG6) Laufenstrasse
 
 Laufenstrasse 46
-4010 Basel
+4053 Basel
 
 28
 
 Sternenhof
-PWG5) Vogesenstrasse
+PWG6) Vogesenstrasse
 
 Vogesenstrasse 111
 4056 Basel
 
-23
+28
 
 Sternenhof
-PWG5) Glögglihof
+PWG6) Glögglihof
 
 Im Glögglihof 14
 4125 Riehen
@@ -438,7 +434,7 @@ Hammerstrasse 88
 66
 
 Wesley-Haus
-PWG5) Bethesda
+PWG6) Bethesda
 
 Gellertstrasse 144
 4020 Basel
@@ -458,9 +454,7 @@ Giornicostrasse 144
 4059 Basel
 
 56
-Total 2698
-
-6)
+Total 2732
 
 6)
 
@@ -481,7 +475,7 @@ Basel Lighthouse
 Heim für pflegebedürftige
 Aidspatienten/-innen
 
-Hebelstrasse 90
+Gustav Wenk-Strasse 40
 4056 Basel
 
 Plätze
@@ -493,14 +487,13 @@ Heim
 
 Adresse
 
-Plätze
-
 Alban-Breite
 
 Tagespflegeheim
 Zürcherstrasse 143
 4052 Basel
 
+Plätze
 18
 
 Atrium
@@ -552,4 +545,4 @@ Inzlingerstrasse 50
 Total 162
 
 5
-1. 5. 2005 70
+1. 1. 2006 72
