@@ -4,8 +4,8 @@ sr: "818.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2296_2296_2296"
 title: "Bundesbeschluss vom 22. März 1996 über die Kontrolle von Transplantaten"
 lang: "de"
-version: "2002-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2296_2296_2296/20021018/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2296_2296_2296-20021018-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2296_2296_2296/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2296_2296_2296-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Bundesbeschluss
 
 818.111
 
-vom 22. März 1996 (Stand am 29. Oktober 2002)
+vom 22. März 1996 (Stand am 25. Oktober 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 2 und 69 der Bundesverfassung2,3
@@ -71,19 +71,20 @@ Fassung gemäss Anhang Ziff. II 7 des Heilmittelgesetzes vom 15. Dez. 2000, in K
 1
 
 818.111
-
 c.
 
 Krankheitsbekämpfung
 
 Inverkehrbringen: die entgeltliche oder unentgeltliche Übertragung oder
-Überlassung mit Ausnahme der Transplantation auf Patientinnen und Patienten.
+Überlassung mit Ausnahme der Transplantation auf Patientinnen und
+Patienten.
 
 Art. 3a8
 
 Besondere Vorschriften für Stammzellen
 
-Für den Umgang mit Stammzellen sind zusätzlich zu den Vorschriften dieses Beschlusses die Artikel 37, 39 Absätze 1, 2, 4 und 5 sowie 40 des Heilmittelgesetzes
+Für den Umgang mit Stammzellen sind zusätzlich zu den Vorschriften dieses
+Beschlusses die Artikel 37, 39 Absätze 1, 2, 4 und 5 sowie 40 des Heilmittelgesetzes
 vom 15. Dezember 20009 sinngemäss anwendbar.
 Art. 410
 
@@ -184,8 +185,11 @@ a.
 
 die Pflichten der melde- oder bewilligungspflichtigen Person;
 
-b.15 die Voraussetzungen für die Bewilligung (Art. 18 Abs. 2 sowie 18a) sowie
+b.15
+
+die Voraussetzungen für die Bewilligung (Art. 18 Abs. 2 sowie 18a) sowie
 das Bewilligungsverfahren;
+
 c.
 
 welche Krankheitserreger oder Hinweise auf solche von den Tests nach Artikel 19 erfasst werden müssen;
@@ -217,8 +221,8 @@ Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juli 2001
 Krankheitsbekämpfung
 
 3 Der Bundesrat regelt die Pflichten der Inhaberin oder des Inhabers der Bewilligung
-bei der Übertragung von tierischen Transplantaten auf den Menschen. Er legt insbesondere fest:
 
+bei der Übertragung von tierischen Transplantaten auf den Menschen. Er legt insbesondere fest:
 a.
 
 die Pflicht, die Empfängerin oder den Empfänger eines tierischen Transplantats regelmässig medizinisch zu untersuchen;
@@ -271,11 +275,11 @@ sie damit beauftragen.
 
 4
 
-Eingefügt durch Art. 1 des BG vom 21. Juni 2002, in Kraft seit 18. Okt. 2002 (AS 2002
-3335; BBl 2002 4377 5516).
+Eingefügt durch Art. 1 des BG vom 21. Juni 2002, in Kraft seit 18. Okt. 2002
+(AS 2002 3335; BBl 2002 4377 5516).
 Ursprünglich Abs. 3. Eingefügt durch Ziff. I des BG vom 8. Okt. 1999 (AS 2001 1505;
-BBl 1998 3645). Fassung gemäss Anhang Ziff. II 7 des Heilmittelgesetzes vom 15. Dez.
-2000, in Kraft seit 1. Jan. 2002 (SR 812.21).
+BBl 1998 3645). Fassung gemäss Anhang Ziff. II 7 des Heilmittelgesetzes vom
+15. Dez. 2000, in Kraft seit 1. Jan. 2002 (SR 812.21).
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juli 2001
 (AS 2001 1505 1507; BBl 1998 3645).
 Fassung gemäss Anhang Ziff. II 7 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
@@ -297,8 +301,8 @@ Die Kontrolle erfolgt in der Regel stichprobenweise.
 
 organe mit der Beschaffung von Probenmaterial beauftragen.
 3 Die Vollzugsorgane können im Rahmen ihrer Aufgaben Grundstücke, Betriebe,
-Räume und Fahrzeuge betreten.
 
+Räume und Fahrzeuge betreten.
 Art. 2321
 
 Mitwirkungspflicht
@@ -329,12 +333,14 @@ c.
 
 auf Kosten der Betroffenen eingezogen und beseitigt werden.
 
-2 Die zuständige Bundesstelle kann Entnahme- und Herstellungsverfahren, die Be-
+2 Die
 
-nützung von Räumen, Einrichtungen oder Fahrzeugen dauernd oder für eine bestimmte Zeit verbieten.24
-3 Gefährden die Verhältnisse in einem Betrieb die öffentliche Gesundheit unmittel-
+zuständige Bundesstelle kann Entnahme- und Herstellungsverfahren, die
+Benützung von Räumen, Einrichtungen oder Fahrzeugen dauernd oder für eine
+bestimmte Zeit verbieten.24
 
-bar und in erheblichem Masse, so kann die zuständige Bundesstelle den Betrieb sofort schliessen.
+3 Gefährden die Verhältnisse in einem Betrieb die öffentliche Gesundheit unmittelbar und in erheblichem Masse, so kann die zuständige Bundesstelle den Betrieb
+sofort schliessen.
 
 20
 21
@@ -356,7 +362,6 @@ Fassung gemäss Anhang Ziff. II 7 des Heilmittelgesetzes vom 15. Dez. 2000, in K
 5
 
 818.111
-
 Art. 2625
 
 Krankheitsbekämpfung
@@ -370,8 +375,8 @@ für den Schutz der Gesundheit erforderlich ist.
 
 beschlagnahmen.
 3 Sie ordnet die amtliche Verwahrung der beschlagnahmten Transplantate an, wenn
-besondere Risiken es als notwendig erscheinen lassen.
 
+besondere Risiken es als notwendig erscheinen lassen.
 Art. 27
 
 Schweigepflicht
@@ -435,8 +440,8 @@ Gebühren im einzelnen fest.
 
 4. Abschnitt: Verfahren und Rechtsschutz
 Art. 31
-Verfahren und Rechtsschutz richten sich nach dem Verwaltungsverfahrensgesetz28
-und nach dem Bundesrechtspflegegesetz29.
+Verfahren und Rechtsschutz richten sich nach dem Verwaltungsverfahrensgesetz
+vom 20. Dezember 196828 und nach dem Bundesrechtspflegegesetz vom 16. Dezember 194329.
 
 5. Kapitel: Strafbestimmungen
 Art. 32
@@ -447,7 +452,8 @@ Vergehen
 
 wird mit Gefängnis oder Busse bis 200 000 Franken bestraft, wer vorsätzlich:
 a.31 mit Transplantaten umgeht und dabei die Massnahmen unterlässt, die erforderlich sind, um die Gesundheit der betroffenen Personen nicht zu gefährden;
-b.32 beim Umgang mit Transplantaten diese nicht auf die vom Bundesrat bezeichneten Krankheitserreger hin testet;
+b.32 beim Umgang mit Transplantaten diese nicht auf die vom Bundesrat
+bezeichneten Krankheitserreger hin testet;
 c.
 
 menschliche Transplantate gegen Entgelt in der Schweiz oder von der
@@ -469,7 +475,6 @@ Art. 33
 50 000 Franken bestraft, wer vorsätzlich oder fahrlässig:
 a.33 bewilligungspflichtige Handlungen ohne Bewilligung vornimmt oder an eine
 Bewilligung geknüpfte Auflagen nicht erfüllt (Art. 18 Abs. 2 und 18a);
-
 28
 29
 30
@@ -484,8 +489,8 @@ Fassung gemäss Anhang Ziff. II 7 des Heilmittelgesetzes vom 15. Dez. 2000, in K
 1. Jan. 2002 (SR 812.21).
 Fassung gemäss Anhang Ziff. II 7 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
 1. Jan. 2002 (SR 812.21).
-Fassung gemäss Art. 1 des BG vom 21. Juni 2002, in Kraft seit 18. Okt. 2002 (AS 2002
-3335; BBl 2002 4377 5516).
+Fassung gemäss Art. 1 des BG vom 21. Juni 2002, in Kraft seit 18. Okt. 2002
+(AS 2002 3335; BBl 2002 4377 5516).
 
 7
 
@@ -493,7 +498,7 @@ Fassung gemäss Art. 1 des BG vom 21. Juni 2002, in Kraft seit 18. Okt. 2002 (AS
 
 Krankheitsbekämpfung
 
-b.-d. ...34
+b.–d. ...34
 e.
 
 die Meldepflicht nach Artikel 18 missachtet;
@@ -510,14 +515,15 @@ dieses Artikels an ihn gerichtete Verfügung verstösst.
 
 2 Versuch und Gehilfenschaft sind strafbar.
 3 Eine Übertretung und die Strafe für eine Übertretung verjähren in fünf Jahren.
-4 In besonders leichten Fällen kann auf Strafanzeige, Strafverfolgung und Bestrafung verzichtet werden.
+4 In besonders leichten Fällen kann auf Strafanzeige, Strafverfolgung und Bestrafung
 
+verzichtet werden.
 Art. 34
 
 Verwaltungsstrafrecht
 
 Die Artikel 6, 7 (Widerhandlung in Geschäftsbetrieben) und 15 (Urkundenfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes über das
-Verwaltungsstrafrecht35 gelten auch für kantonale Behörden.
+Verwaltungsstrafrecht vom 22. März 197435 gelten auch für kantonale Behörden.
 Art. 35
 
 Zuständigkeit
@@ -534,10 +540,14 @@ Referendum, Inkrafttreten und Geltungsdauer
 
 dum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
+3 Dieser Beschluss gilt bis zum Inkrafttreten eines Transplantationsgesetzes, längs-
+
+tens jedoch bis zum 31. Dezember 2005.37
 
 34
 35
 36
+37
 
 8
 
@@ -546,22 +556,28 @@ Aufgehoben durch Anhang Ziff. II 7 des Heilmittelgesetzes vom 15. Dez. 2000
 SR 313.0
 Aufgehoben durch Anhang Ziff. II 7 des Heilmittelgesetzes vom 15. Dez. 2000
 (SR 812.21).
+Fassung gemäss Anhang Ziff. II 7 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
+1. Jan. 2002 (SR 812.21).
 
 Kontrolle von Transplantaten - BB
 
 818.111
 
-3 Dieser Beschluss gilt bis zum Inkrafttreten eines Transplantationsgesetzes, längs-
+4 Die Geltungsdauer dieses Bundesbeschlusses wird bis zum Inkrafttreten des Trans-
 
-tens jedoch bis zum 31. Dezember 2005.37
+plantationsgesetzes vom 8. Oktober 200438, längstens jedoch bis zum 31. Dezember
+2007 verlängert.39
+Datum des Inkrafttretens: 1. August 199640
 
-Datum des Inkrafttretens: 1. August 199638
-
-37
 38
+39
 
-Fassung gemäss Anhang Ziff. II 7 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
-1. Jan. 2002 (SR 812.21).
+40
+
+SR 810.21; BBl 2004 5453
+Eingefügt durch Ziff. I des BG vom 17. Juni 2005 über die Verlängerung des
+Bundesbeschlusses über die Kontrolle von Transplantaten, in Kraft seit 1. Jan. 2006
+(AS 2005 4779; BBl 2004 6685).
 BRB vom 26. Juni 1996 (AS 1996 2305)
 
 9
@@ -570,9 +586,9 @@ BRB vom 26. Juni 1996 (AS 1996 2305)
 
 Krankheitsbekämpfung
 
-Anhang39
+Anhang41
 
-39
+41
 
 10
 
