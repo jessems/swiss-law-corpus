@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "329.500"
 title: "Beschluss des Regierungsrates betreffend Genehmigung des Pflegeheim-Rahmenvertrages"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/15834/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/15836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3698"
 format: "pdf"
 ---
@@ -31,16 +31,19 @@ Zwischen dem Verband der gemeinnützigen Basler Alters- und
 Pflegeheime (VAP), vertreten durch den Vorstand, handelnd unter
 dem Vorbehalt der Genehmigung durch die Mitgliederversammlung
 des Verbandes, als Subventionsnehmer, einerseits, sowie dem Kanton
-Basel-Stadt, nachfolgend Kanton genannt, vertreten durch das Sanitätsdepartement, handelnd unter dem Vorbehalt der Genehmigung
-durch den Regierungsrat, als Subventionsgeber, andererseits, wird gestützt auf das Subventionsgesetz vom 18. Oktober 19841) hinsichtlich
+Basel-Stadt, nachfolgend Kanton genannt, vertreten durch das Sanitätsdepartement1), handelnd unter dem Vorbehalt der Genehmigung
+durch den Regierungsrat, als Subventionsgeber, andererseits, wird gestützt auf das Subventionsgesetz vom 18. Oktober 19841a) hinsichtlich
 der Subventionierung der Vertragsheime folgendes vereinbart:
 
 1)
 
+Jetzt Gesundheitsdepartement infolge Umbenennung «Sanitätsdepartement
+des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons BaselStadt» durch RRB vom 21. 6. 2005 (wirksam seit 1. 7. 2005).
+1a)
 SG 610.500.
 
 1
-1. 10. 2004 68
+1. 5. 2006 73
 
 329.500
 
@@ -127,7 +130,7 @@ Das Vertragsheim bietet Aktivierung und Freizeitgestaltung an, die
 den Bedürfnissen der Bewohnerinnen und Bewohner entsprechen. Dadurch sollen deren Ressourcen erhalten und gefördert werden.
 
 3
-1. 10. 2004 68
+1. 5. 2006 73
 
 329.500
 
@@ -212,7 +215,7 @@ jeweils auf den Anfang des nächsten Monats nach der Bedarfsabklärung in Kraft,
 17. 8. 2004 (wirksam seit 1. 9. 2004).
 
 5
-1. 10. 2004 68
+1. 5. 2006 73
 
 329.500
 
@@ -306,7 +309,7 @@ VAP und Amt für Alterspflege regeln die notwendigen Einzelheiten,
 insbesondere die vorläufig anwendbaren Verteilschlüssel.
 
 7
-1. 10. 2004 68
+1. 5. 2006 73
 
 329.500
 
@@ -375,32 +378,28 @@ Mietzinses sowie des Gebäudeversicherungswertes (jeweils mit Stichtag 31. März
 Die Auszahlung der Liegenschaftsbeiträge erfolgt in der Regel jährlich in zwei Raten. Anfang Jahr erfolgt eine Akontozahlung, in der Jahresmitte die Differenzzahlung.
 
 9
-1. 10. 2004 68
+1. 5. 2006 73
 
 329.500
 
 Ärztliche Versorgung/Spitalexterne Kranken- und Betagtenpflege
 
 Hotel- und Betreuungskosten
-§ 21. Für die Taxkalkulation werden nachstehende Aufwandpositionen berücksichtigt:
+§ 21.4) Für die Taxkalkulation werden nachstehende Aufwandpositionen berücksichtigt:
 – Personalkosten des Hotelpersonals oder der entsprechenden Fremdleistungen (Leitung und Verwaltung, Qualitätsbeauftragte, Küche,
 Hausdienst und Reinigung);
-– Personalkosten des Aktivierungspersonals von maximal 2 Stellen
-auf 100 Pflegeplätze;
 – Aufwendungen für eine angemessene Fort- und Weiterbildung und/
 oder Supervision (Fachbegleitung) des gesamten Personals sowie
-Personalnebenkosten (Kontogruppe 39);
-– Medizinischer Bedarf (Kontogruppe 40);
+Personalnebenkosten (Kontogruppe 38);
 – Lebensmittelaufwand (Kontogruppe 41);
 – Haushaltaufwand (Kontogruppe 42);
 – Aufwand für Energie und Wasser (Kontogruppe 45);
 – Büro- und Verwaltungsaufwand (Kontogruppe 47);
-– Entsorgung (Kontogruppe 48);
+– Entsorgung (Kontogruppe 49);
 – Versicherungsprämien, Gebühren, Abgaben und übriger Sachaufwand (Kontogruppe 49);
 – Liegenschaftsnebenkosten und Mietnebenkosten;
 – Unterhalt, Reparatur, Ersatz und Abschreibung des Mobiliars und
-der Geräte (entsprechend Kontogruppen 433–435) mit maximal
-CHF 2000.– pro Pflegeplatz und Jahr;
+der Geräte mit maximal CHF 2000 pro Pflegeplatz und Jahr;
 – Abgeltung von Einnahmeausfällen im Rahmen der Wiederbelegung
 pauschal CHF 2.20 pro kalkuliertem Pflegetag (§ 10);
 – Personal- und Sachkosten, die zur Erbringung von separat verrechenbaren Nebenleistungen gemäss Anhang 1 entstehen.
@@ -414,16 +413,11 @@ Betriebsüberschüsse gebildet wurden.
 3
 Heimspezifische Besonderheiten, insbesondere die Anrechnung von
 Eigenleistungen, werden im Einzelvertrag geregelt.
-Pflegekosten
-§ 22. Massgebend für die Berechnung der Pflegekosten sind die im
-Einzelvertrag vereinbarten Personalkosten des Pflegepersonals inkl.
-Stations- resp. Gruppenleitungen und Pflegedienstleitung. Die Pflegepersonaldotation richtet sich nach Abs. 2 und 3.
-2
-Da in der Übergangszeit vom bisherigen BAK- zum neuen RAI/
-RUG-System keine Personaldotation nach RAI/RUG definiert werden kann, wird die Personaldotation zu Vertragsbeginn als Richtwert
-nach dem bisherigen BAK-System mit Stichtag 30. September 2001
-sowie gemäss dem Personalschlüssel im Rahmenvertrag vom 23. Mai
-1995, § 18, Abs. 2, übernommen.
+
+4)
+
+§ 21 Abs. 1 in der Fassung des Beschlusses der Vertragsparteien vom 2. 1./12. 5.
+2006 (wirksam seit 1. 1. 2006, publiziert am 20. 5. 2006).
 
 10
 
@@ -431,8 +425,19 @@ Subventionierung von Pflegeheimen und -wohngruppen: Rahmenvertrag
 
 329.500
 
+Pflegekosten
+§ 22.5) Massgebend für die Berechnung der Pflegekosten sind die im
+Einzelvertrag vereinbarten Personalkosten des Pflegepersonals inkl.
+Stations- resp. Gruppenleitungen und Pflegedienstleitung sowie der
+Medizinische Bedarf (Kontogruppe 40). Einnahmen aus Bedarfsabklärungen und medizinischen Nebenleistungen werden als Aufwandminderung angerechnet. Die Pflegepersonaldotation richtet sich nach
+Abs. 2 und 3.
+2
+Da in der Übergangszeit vom bisherigen BAK- zum neuen RAI/
+RUG-System keine Personaldotation nach RAI/RUG definiert werden kann, wird die Personaldotation zu Vertragsbeginn als Richtwert
+nach dem bisherigen BAK-System mit Stichtag 30. September 2001
+sowie gemäss dem Personalschlüssel im Rahmenvertrag vom 23. Mai
+1995, § 18, Abs. 2, übernommen.
 3
-
 Die Vertragspartner vereinbaren im Laufe des Jahres 2002 eine neue
 Personaldotation pro RAI-Pflegestufe.
 4
@@ -452,45 +457,48 @@ im jeweils gültigen Pflegeheim-Tarifvertrag zwischen VAP, Verband
 der Krankenversicherer Beider Basel (VKBB) und Kanton BaselStadt geregelt.
 6
 Von den Personalkosten des Pflegepersonals gemäss Abs. 1 werden
-zehn Prozent als Gemeinkosten-Anteil für den Bereitschaftsdienst Tag
-und Nacht bezeichnet, welche auf alle Bewohnerinnen und Bewohner
-(inkl. Stufe 0) mittels Division durch die kalkulierte Anzahl Pflegetage
-(§ 10) gleichmässig verteilt werden. 90% werden gemäss dem Pflegeaufwand-Index auf die Pflegestufen 1–12 verteilt.
+25% als Betreuungsleistungen sowie als Gemeinkosten-Anteil für den
+Bereitschaftsdienst Tag und Nacht bezeichnet und deshalb zu den
+Betreuungskosten umgelegt. 75% werden gemäss dem PflegeaufwandIndex auf die Pflegestufen 1–12 verteilt.
 7
-Die Personalkosten des Pflegepersonals pro RUG-Punkt und Tag ergeben sich aus
-– der Mulitiplikation der budgetierten Anzahl der Bewohnerinnen
-resp. Bewohner pro Pflegestufe mit dem Pflegeaufwand-Index (=
-Anzahl RUG-Punkte pro Tag und Pflegestufe) und der Addition dieser Werte über alle Pflegestufen (= Total RUG-Punkte pro Tag);
+Die Pflegekosten pro RUG-Punkt und Tag ergeben sich aus
+– der Multiplikation der budgetierten Anzahl der Bewohnerinnen
+resp. Bewohner pro Pflegestufe mit dem Pflegeaufwand-Index
+(= Anzahl RUG-Punkte pro Tag und Pflegestufe) und der Addition
+dieser Werte über alle Pflegestufen (= Total RUG-Punkte pro Tag);
 – dem Hochrechnen auf das Total der RUG-Punkte pro Jahr bei 98%
 Auslastung;
-– der Division von 90% der jährlichen Personalkosten gemäss Abs. 1
+– der Division von 75% der jährlichen Pflegekosten gemäss Abs. 1
 durch das Total der RUG-Punkte pro Jahr bei 98% Auslastung.
-8
-Die täglichen Pflegekosten pro Pflegestufe und Person ergeben sich
-aus der Summe der folgenden Werte
-– dem Gemeinkostenanteil gemäss Abs. 6;
-– der Multiplikation der Personalkosten des Pflegepersonals pro
-RUG-Punkt und Tag gemäss Abs. 7 mit dem Pflegeaufwand-Index.
+5)
+
+§ 22 Abs. 1, 6 und 7 in der Fassung des Beschlusses der Vertragsparteien vom
+2. 1./12. 5. 2006 (wirksam seit 1. 1. 2006, publiziert am 20. 5. 2006); Abs. 8 aufgehoben durch dieselbe Änderung.
 
 11
-1. 10. 2004 68
+1. 5. 2006 73
 
 329.500
 
 Ärztliche Versorgung/Spitalexterne Kranken- und Betagtenpflege
 
+Betreuungskosten
+§ 22bis.6) Für die Taxkalkulation werden nachstehende Positionen berücksichtigt:
+– Umlage von 25% Betreuungsanteil der Pflegepersonalkosten;
+– Personalkosten des Aktivierungspersonals von maximal 2 Stellen
+auf 100 Pflegeplätze;
+– Sachkosten Betreuung;
+– Spezielle Einnahmen aus Betreuungsleistungen (Minusaufwand).
 Referenzwertbetrachtung, Taxrevision
-§ 23.4) Die effektiven Hotel- und Betreuungskosten pro Tag gemäss
-§ 21 sowie die effektiven Personalkosten des Pflegepersonals pro erbrachten RUG-Punkt und Tag gemäss § 22 Abs. 7 bilden die Masszahl
-für Kostenvergleiche. Als Referenzwert dient der mit dem jährlichen
-Total der RUG-Punkte pro Heim gewichtete Durchschnitt der Kosten
-pro RUG-Punkt aller Vertragsheime sowie die mit den Pflegetagen gewichteten Hotel- und Betreuungskosten. Diese Daten werden jährlich
-gemeinsam von VAP und Sanitätsdepartement (Amt für Alterspflege)
-auf der Basis der Vorjahreszahlen analysiert. Für die Datenermittlung
-kann ein neutrales Treuhandbüro beigezogen werden.
+§ 23.7) Die effektiven Hotel- und Betreuungskosten pro Tag gemäss
+§ 21 und § 22bis sowie die effektiven Pflegekosten pro erbrachten RUGPunkt und Tag gemäss § 22, Abs. 7, bilden die Masszahl für Kostenvergleiche. Als Referenzwert dient der mit dem jährlichen Total der RUGPunkte pro Heim gewichtete Durchschnitt der Kosten pro RUG-Punkt
+aller Vertragsheime sowie die mit den Pflegetagen gewichteten Hotelund Betreuungskosten. Diese Daten werden jährlich gemeinsam von
+VAP und Gesundheitsdepartement (Abteilung Langzeitpflege) auf der
+Basis der Vorjahreszahlen analysiert. Für die Datenermittlung kann
+ein neutrales Treuhandbüro beigezogen werden.
 2
-Liegen die Hotel- und Betreuungskosten pro Tag oder die Personalkosten des Pflegepersonals pro RUG-Punkt und Tag eines Vertragsheimes wesentlich unter dem Referenzwert, verpflichten sich beide Vertragsparteien, zu Verhandlungen über eine Taxrevision gemäss § 14
-Hand zu bieten. Allfällige Verhandlungen können frühestens bei Vorliegen der Halbjahresergebnisse 2002 erfolgen mit Wirkung ab 1. Januar 2003.
+Liegen die Hotel-, die Betreuungskosten pro Tag oder die Pflegekosten pro RUG-Punkt und Tag eines Vertragsheimes wesentlich unter
+dem Referenzwert, verpflichten sich beide Vertragsparteien zu Verhandlungen über eine Taxrevision gemäss § 14 Hand zu bieten. Allfällige Verhandlungen können frühestens bei Vorliegen der Halbjahresergebnisse 2002 erfolgen mit Wirkung ab 1. Januar 2003.
 3
 Für Taxsteigerungen gemäss vorstehendem Abs. 2 steht für die Jahre
 2003 bis 2006 jährlich eine Maximalsumme von insgesamt 0,8 Mio.
@@ -499,16 +507,14 @@ Franken zur Verfügung.
 Das Sanitätsdepartement (Amt für Alterspflege) prüft die eingegangenen Anträge auf der Basis objektiver Kennzahlen (Analyseergebnisse gemäss vorstehendem Abs. 1) sowie allfälliger heimindividueller
 Gesichtspunkte. Bei ausgewiesenem Nachholbedarf erfolgen entsprechende Taxrevisionen jeweils per 1. Januar des Folgejahres (erstmals
 im Jahre 2003). Ein Anspruch auf Taxrevision besteht nicht.
-Hilflosenentschädigung der IV/AHV
-§ 24. Die Vertragsheime melden anspruchsberechtige Bewohnerinnen und Bewohner für den Bezug einer Hilflosenentschädigung mittleren oder schweren Grades an, sofern nicht bereits eine solche bezogen
-wird.
-2
-Unterlässt ein Vertragsheim die Anmeldung, können der Bewohnerin oder dem Bewohner nach Ablauf der Karenzfrist keine Pflegekosten mehr in Rechnung gestellt werden, d. h. die Tagestaxe ist entsprechend zu korrigieren.
 
-4)
+6)
 
-§ 23 Abs. 1 und Abs. 2 Satz 1 in der Fassung des Beschlusses der Regierungsräte
-BS und BL vom 17. 8. 2004 (wirksam seit 1. 9. 2004).
+§ 22bis eingefügt durch Beschluss der Vertragsparteien vom 2. 1./12. 5. 2006
+(wirksam seit 1. 1. 2006, publiziert am 20. 5. 2006).
+7)
+§ 23 Abs. 1 und 2 in der Fassung des Beschlusses der Vertragsparteien vom
+2. 1./12. 5. 2006 (wirksam seit 1. 1. 2006, publiziert am 20. 5. 2006).
 
 12
 
@@ -516,6 +522,11 @@ Subventionierung von Pflegeheimen und -wohngruppen: Rahmenvertrag
 
 329.500
 
+Hilflosenentschädigung der IV/AHV
+§ 24. Die Vertragsheime melden anspruchsberechtige Bewohnerinnen und Bewohner für den Bezug einer Hilflosenentschädigung mittleren oder schweren Grades an, sofern nicht bereits eine solche bezogen
+wird.
+2
+Unterlässt ein Vertragsheim die Anmeldung, können der Bewohnerin oder dem Bewohner nach Ablauf der Karenzfrist keine Pflegekosten mehr in Rechnung gestellt werden, d. h. die Tagestaxe ist entsprechend zu korrigieren.
 Vorübergehende Abwesenheit oder Austritt
 § 25. Bei vorübergehender Abwesenheit der Bewohnerin oder des
 Bewohners darf maximal die Tagestaxe der Pflegestufe 0 in Rechnung
@@ -545,7 +556,7 @@ Mitwirkung bei der Ausbildung
 auszubilden.
 
 13
-1. 10. 2004 68
+1. 5. 2006 73
 
 329.500
 
@@ -610,7 +621,7 @@ und beauftragt, den offenen Ratschlagsverweis sowie den Eintritt oder
 Nichteintritt der Bedingung von Abs. 1 hievor den Parteien zu notifizieren.
 
 15
-1. 10. 2004 68
+1. 5. 2006 73
 
 329.500
 
@@ -670,4 +681,4 @@ durch Billag [EL resp. HE mittleren oder schweren Grades])
 – Vermögensverwaltungen, Steuererklärungen etc.
 
 17
-1. 10. 2004 68
+1. 5. 2006 73
