@@ -1,0 +1,465 @@
+---
+jurisdiction: "OW"
+number: "133.111"
+title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
+lang: "de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/65654/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
+format: "pdf"
+---
+
+133.111
+Ausführungsbestimmungen
+über die Aufgaben und Gliederung der
+Departemente
+vom 4. Juni 20021
+
+Der Regierungsrat des Kantons Obwalden,
+gestützt auf Artikel 30, 31 und 38 der Organisationsverordnung, Fassung
+vom 2. Dezember 20012,
+beschliesst:
+
+1. Aufgaben
+Art. 1
+
+Staatskanzlei
+
+Der Staatskanzlei sind folgende Aufgabenbereiche zugeteilt:
+a. Kanzlei:
+1. Sekretariat von Regierungsrat und Kantonsrat,
+2. Information der Öffentlichkeit,
+3. Protokoll und offizielle Anlässe,
+4. Amtsblatt,
+5. Pässe und Beglaubigungen,
+6. Weibel- und Kurierdienste;
+b. Rechtsdienst:
+1. Rechtsberatung und -vertretung von Regierungsrat und Kantonsrat,
+2. Gesetzessammlung und Gesetzestechnik,
+3. Beschwerdeinstruktion,
+4. Wahlen und Abstimmungen (Durchführung);
+c. Staatsarchiv:
+1. Archivierung der Unterlagen und archivische Information und
+Dokumentation von Kantonsrat, Regierungsrat und kantonaler
+Verwaltung sowie (teilweise) der Gerichte,
+2. Sammeln von Quellen zur Kantonsgeschichte und von Amtsdruckschriften,
+3. Beratung von Gemeinden und Korporationen in der Schriftgutverwaltung und Übernahme von Deposita von öffentlich-rechtlichen
+Körperschaften und Privaten;
+d. Finanzkontrolle:
+1. Organ der allgemeinen Finanzaufsicht von Kantonsrat, Regierungsrat und Gerichte,
+2. Buchprüfung und Revisionen,
+3. Mitwirkung bei der Aufsicht und beim Controlling über die
+Geschäftsführung von Regierungsrat und kantonaler Verwaltung,
+4. Sekretariat der Geschäfts- und Rechnungsprüfungskommission.
+Art. 2
+1
+
+Finanzdepartement
+
+Dem Finanzdepartement (FD) sind folgende Aufgabenbereiche zugeteilt:
+a. Departementssekretariat:
+1. Lotterien;3
+
+AB über die Aufgaben und Gliederung der Departemente
+
+133.111
+
+b. Personalamt:
+1. Personalwesen u.a. mit:
+– Personaladministration und -rekrutierung,
+– Personalrecht,
+– Personalentwicklung, Lehrlinge,
+– Personenversicherungen, berufliche Vorsorge,
+2. Verwaltungsorganisation mit:
+– Führungsstruktur und -instrumente,
+– Organisationsentwicklung;
+c. Finanzverwaltung:
+1. Finanz- und Rechnungswesen (eingeschlossen Finanzplanung),
+2. Lohnbuchhaltung,
+3. Finanzausgleich,
+4. Staatshaftung, Verantwortlichkeit, Sach- und Haftpflichtversicherungen,
+5. allgemeine Kantonsbeiträge und Vergabungen (eingeschlossen Entwicklungshilfe und humanitäre Hilfe),
+6. Beschaffung von Büromaterial und -maschinen,
+7. Verwaltung des Lotterie-Fonds,
+8. allgemeine Verwaltungsgebühren, Salzregal,
+9. Steuerbezug,
+10. Postdienstleistungen,
+11. Banken, Bankdienstleistungen;
+d. Steuerverwaltung:
+1. Steuern,
+2. Grundstückschätzung,4
+3. Prämienverbilligung in der Krankenversicherung (Auszahlung).
+2
+
+Dem Finanzdepartement ist zugewiesen:
+Informatikleistungszentrum Obwalden/Nidwalden (ILZ):
+1. Informatikdienstleistungen,
+2. Telekommunikationsdienstleistungen.5
+Art. 3
+1
+
+Sicherheits- und Gesundheitsdepartement
+
+Dem Sicherheits- und Gesundheitsdepartement (SGD) sind folgende
+Aufgabenbereiche zugeteilt:
+a. Departementssekretariat;
+b. Justizverwaltung:
+1. Verfassungsrecht,
+2. Volksrechte mit:
+– Initiative und Referendum,
+– Wahl- und Abstimmungsrecht (Durchführung durch Staatskanzlei),
+3. Gleichstellung von Mann und Frau,
+4. Enteignungsrecht,
+5. Datenschutz,
+6. Gerichtsorganisation mit:
+– Zivil-, Straf- und Verwaltungsrechtsverfahren (ohne Gerichtsverwaltung),
+7. Beurkundungsrecht, Amtsnotariat und Anwaltsrecht (unter Vorbehalt
+der Aufsicht durch das Obergericht),
+
+AB über die Aufgaben und Gliederung der Departemente
+
+8.
+
+133.111
+
+Strafrecht mit:
+– Straf- und Massnahmenvollzug,
+– Bewährungshilfe,6
+– Gefängnis,
+– Begnadigungen,
+– Inkasso in Strafsachen,
+9. Bürgerrecht,
+10. Aufsicht über Gemeinden, Korporationen, Teilsamen und Alpgenossenschaften, Flurgenossenschaften (ohne technische Aufsicht)
+und Wasserversorgungsgenossenschaften (ohne technische Aufsicht), ohne Wuhrgenossenschaften,7
+11. Zivilrecht mit:
+– zivilrechtliche Verhältnisse (Zivilstand, Namensänderung),
+– Miete und Pacht,
+12. Einwohnerkontrolle,
+13. Schuldbetreibung und Konkurs (unter Vorbehalt der Aufsicht durch
+die Obergerichtskommission),
+14. öffentliche Versteigerung,
+15. Sekretariat Steuerrekurskommission;
+c. Kantonspolizei:
+1. Kantonspolizei mit:
+– Kriminal- sowie Verkehrs- und Sicherheitspolizei,
+– Handel mit Waffen, Munition und Sprengstoffen,
+2. Militär und Bevölkerungsschutz mit:8
+– Koordination der Partnerorganisationen im Bevölkerungsschutz,
+– kantonalem Führungsstab,
+– Militärverwaltung mit:
+– Kreiskommando,
+– Wehrpflichtersatz,
+– Zeughausverwaltung,
+– Zivilschutz,
+– Feuerwehr, Feuerpolizei (ohne baulicher Brandschutz), Feuerwehrkasse, Kaminfeger;
+9
+d. ...
+e. Gesundheitsamt:
+1. Gesundheitsvorsorge (eingeschlossen Krankheitsbekämpfung, Gesundheitsförderung und Prävention, Schulgesundheitsdienst),
+2. koordinierter Sanitätsdienst,
+3. Heilmittel, Betäubungsmittel (eingeschlossen Tierheilmittel),
+4. Giftinspektorat,
+5. Spitalversorgung,
+6. Pflege- und Betagtenheime,
+7. Kranken- und Unfallversicherung,
+8. Bewilligungen für Berufe der Gesundheitspflege,
+9. Bestattungen,
+10. Tierschutz,
+11. Kontrolle Lebensmittel und Gebrauchsgegenstände (eingeschlossen
+Tierhaltung und Schlachtung, Laboratorium),
+12. Tierseuchenbekämpfung (eingeschlossen Viehhandel, Hundehaltung), Fleischhygiene, Tierseuchenkasse;10
+
+AB über die Aufgaben und Gliederung der Departemente
+
+133.111
+
+f. Sozialamt:
+1. Sozialhilfe mit:
+– Koordination privater und öffentlicher sozialer Tätigkeiten,
+– fürsorgerischer Freiheitsentzug,
+– Aufsicht über die öffentliche Sozialhilfe,
+– Beiträge aus dem Alkoholzehntel,
+2. Beratungen mit:
+– Suchtberatung,
+– Jugend- und Elternberatung,
+– Opferhilfe (Anlaufstelle),11
+– Ehe- und Lebensberatung,
+– Beratung Betagter, Behinderter und psychisch Kranker,
+3. Kinder- und Jugendheime (Heimvereinbarung), Behinderteneinrichtungen, Pflegekinderaufsicht,
+4. Familienfragen, Adoption,
+5. Vormundschaftsaufsicht,
+6. Betreuung für Asylsuchende und Flüchtlinge.
+2
+
+Dem Sicherheits- und Gesundheitsdepartement sind zugewiesen:
+a. Verhöramt:
+1. Staatsanwaltschaft, Jugendanwaltschaft,
+2. Strafuntersuchung, Opferhilfe (Entschädigung und Genugtuung),
+3. Administrativmassnahmen im Strassenverkehr;
+b. Kantonsspital:
+1. Spitalmässige Grundversorgung;
+c. Verkehrssicherheitszentrum Obwalden/Nidwalden (ab 1. Januar 2003)
+1. Zulassung von Personen und Fahrzeugen zum Strassenverkehr und
+zur Schifffahrt,
+2. Erhebung der Fahrzeug- und der Schiffssteuer.
+Art. 412
+
+Volkswirtschaftsdepartement
+
+1
+
+Dem Volkswirtschaftsdepartement (VD) sind folgende Aufgabenbereiche
+zugeteilt:
+a. Departementssekretariat:
+1. Aussenbeziehungen:
+– Konferenz der Kantonsregierungen (KdK),
+– Zentralschweizer Regierungskonferenz (ZRK),
+– Regierungskonferenz der Gebirgskantone (RKGK),
+– Europa,
+2. Wirtschaftsförderung,
+3. wirtschaftliche Landesversorgung;13
+b. Volkswirtschaftsamt:
+1. Regionalpolitik, Investitionshilfe für das Berggebiet,
+2. Binnenmarkt (mit GATT/WTO [Welthandelsabkommen]), Submissionsvorschriften,
+3. Tourismus,
+4. Wohnbau- und Eigentumsförderung,
+5. Wohnbausanierung im Berggebiet,
+6. Statistik,
+7. Handelsregister, Stiftungsaufsicht,14
+8. Grundstückerwerb durch Personen im Ausland,15
+
+AB über die Aufgaben und Gliederung der Departemente
+
+133.111
+
+9. Grundbuch und Vermessung,16
+10. GIS-Koordination, Landinformationssystem.17
+c. Amt für Arbeit:
+1. Arbeitsrecht, Arbeitsmarkt,
+2. Arbeitsvermittlung, Arbeitslosenversicherung, Zivildiensteinsätze,
+3. Aufenthalt und Niederlassung von ausländischen Personen mit
+Zwangsmassnahmen im Ausländerrecht, Integrationsfragen und
+Fahrende,
+4. Transnationale Ehe- und Partnerschaftsvermittlung,
+5. Markt- und Reisendengewerbe mit:
+– Geschicklichkeitsspielautomaten,
+– Spielbanken und Spiellokale;
+6. Gastgewerbe, Handel mit alkoholischen Getränken, Campingplätze,
+7. Arbeitsinspektorat, Heimarbeit,
+8. baulicher Brandschutz,
+9. Sonntagsruhe, Ladenöffnung,
+10. Eich- und Messwesen,
+11. Preiskontrolle,
+12. Konsumkredit;
+d. Amt für Landwirtschaft und Umwelt:
+1. Agrarpolitik
+2. Beratung mit:
+– Betriebswirtschaft/Marketing,
+– Tierhaltung,
+– Milchwirtschaft,
+– Alpwirtschaft,
+– Pflanzenbau,
+– Ökologie,
+– Tier- und Gewässerschutz in der Landwirtschaft,
+– Bodenschutz in der Landwirtschaft,
+– Hauswirtschaft (Beratung im ländlichen Raum),
+3. Strukturverbesserungen und Fördermassnahmen mit:
+– Finanzhilfen (Beiträge, Investitionskredite, Betriebshilfedarlehen,
+Umschulungsbeiträge, Wohnungsbau im ländlichen Raum
+[WEG-LA]),
+4. Starthilfe zur Absatzförderung,
+5. Bodenrecht und Pachtrecht,
+6. Allgemeine und ökologische Direktzahlungen mit:
+– Agrardatenerhebung,
+7. Umweltschutz mit:
+– Luftreinhaltung,
+– Lärmschutz,
+– Störfallvorsorge, nichtionisierende Strahlen,
+– Abfallbewirtschaftung, Sonderabfälle,
+– wassergefährdende Flüssigkeiten,
+– qualitativer und quantitativer Gewässerschutz,
+– Bodenschutz,
+– umweltgefährdende Stoffe, Organismen,
+8. Fischerei,
+9. Gewässernutzung, Wärmenutzung aus Wasser und Boden.
+
+AB über die Aufgaben und Gliederung der Departemente
+
+133.111
+
+2
+
+Dem Volkswirtschaftsdepartement ist zugewiesen:
+a. Ausgleichskasse:
+Sozialversicherung (AHV, IV, EO, eingeschlossen Ergänzungsleistungen
+und Familienausgleichskasse);
+b. Betriebskommission LIS/GIS.18
+Art. 5
+
+Bildungs- und Kulturdepartement
+
+Dem Bildungs- und Kulturdepartement (BKD) sind folgende Aufgabenbereiche zugeteilt:
+a. Departementssekretariat:
+1. höhere Fachschulen, Fachhochschulen, Hochschulen, Lehrerinnenund Lehrerbildung,
+2. Ausbildungsbeiträge (Stipendien und Darlehen),
+3. kirchliche Angelegenheiten;
+b. Kulturabteilung:
+1. Kulturförderung, Kulturpflege, Denkmalpflege, Kulturgüterschutz,
+2. Kantonsbibliothek,
+3. Medienfragen;
+c. Sportabteilung:
+1. Jugend und Sport, Schulsport, Vereinssport,
+2. Sport-Toto-Beiträge;
+d. Amt für Volks- und Mittelschulen:
+1. Kindergarten, Volksschule, Sonderschulen,
+2. Schulaufsicht,
+3. Lehrmittel, Lehrerinnen- und Lehrerweiterbildung,
+4. Privatschulen und Privatunterricht (Aufsicht),
+5. Schulpsychologischer Dienst, Psychomotoriktherapie,
+6. Logopädischer Dienst,
+7. Lehrerinnen- und Lehrerberatung,
+8. Kantonsschule, Mittelschulen;
+e. Amt für Berufsbildung:
+1. Lehraufsicht,
+2. berufliche Grundausbildung, Berufsmaturität,
+3. berufsorientierte und allgemeine Weiterbildung,
+4. Berufs- und Weiterbildungsberatung.
+Art. 619
+
+Bau- und Raumentwicklungsdepartement
+
+Dem Bau- und Raumentwicklungsdepartement (BRD) sind folgende
+Aufgabenbereiche zugeteilt:
+a. Departementssekretariat:
+1. departementaler Rechtsdienst;20
+b. Hoch und Tiefbauamt:
+1. Liegenschaftsverwaltung mit:
+– Miete, Pacht, Erwerb und Verkauf von Liegenschaften,
+– Rechtsgeschäfte mit dinglichem Charakter,
+– Inanspruchnahme öffentlicher Plätze;
+2. Hochbau mit:
+– Planung und Bau,
+
+AB über die Aufgaben und Gliederung der Departemente
+
+3.
+4.
+5.
+
+6.
+7.
+
+133.111
+
+– Gebäudebewirtschaftung (baulicher Unterhalt, Mobiliar und
+Ausstattung),
+– Hauswart- und Reinigungsdienst,
+Energie,
+Bergregal,
+Kantons- und Nationalstrassen mit:
+– Projektierung, Bau, Betrieb und Unterhalt,
+– Landerwerb,
+Strassenbeiträge (aus Treibstoffzollanteilen und Verkehrsabgaben),
+Radwege, Fuss- und Wanderwege;
+
+c. Amt für Wald und Raumentwicklung:
+1. Waldentwicklung,
+2. Waldnutzung und Waldpflege,
+3. Strukturverbesserungen,
+4. Aus- und Weiterbildung des Forstpersonals, Beratung der Waldeigentümer,
+5. Förderungsmassnahmen (forstliche Beiträge und Investitionskredite),
+6. Forstschutz, Vollzug Stoffverordnung, Bodenschutz im Wald,
+7. Natur- und Landschaftsschutz (eingeschlossen Pilzschutz),
+8. Wildtiere (Artenschutz und Jagd),
+9. Schutz vor Naturgefahren (Gefahrenkartierung und -beurteilung,
+forstlicher Bach- und Hangverbau, Steinschlagverbau, Lawinenverbau),
+10. Wasserbau (mit Wuhrgenossenschaften) und Gewässeraufsicht
+(eingeschlossen Aufsicht über Stauanlagen, Gewässerraum und
+Gewässerrevitalisierung);
+11. Forstpolizei, Walderhaltung,
+12. Bau- und Planungsrecht (eingeschlossen Genehmigung von Bauund Erschliessungsreglementen),
+13. Richtplanung, Nutzungs-, Quartier- und Spezialplanungen,
+14. Baukoordination,
+15. Verkehrsplanung mit:
+– Leistungsangebot im öffentlichen und privaten Verkehr (Schiene
+und Strasse),
+– Konzessionen,
+16. Transportanlagen (Seilbahnen und Skilifte), Leitungen, Luftfahrt
+(Flugeinrichtungen und -hindernisse, Aussenlandungen im Gebirge),
+17. Telekommunikationsanlagen.
+
+2. Gliederung
+Art. 7
+
+Organigramme
+
+Die Gliederung der Departemente bis Stufe Dienststelle wird einheitlich in
+Organigrammen festgelegt, welche jeweils im Staatskalender veröffentlicht
+werden.
+
+3. Schlussbestimmungen
+Art. 8
+
+Aufhebung bisherigen Rechts
+
+Die Ausführungsbestimmungen über die Aufgaben und Gliederung der
+Departemente vom 15. September 199821 werden aufgehoben.
+
+AB über die Aufgaben und Gliederung der Departemente
+
+Art. 9
+
+133.111
+
+Inkrafttreten
+
+Diese Ausführungsbestimmungen treten auf den 1. Juli 2002 in Kraft.
+
+1
+
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+
+ABl 2002, 859; geändert durch Nachtrag vom 16. Juni 2003, in Kraft rückwirkend seit
+1. Juni 2003 (ABl 2003, 719), Nachtrag vom 16. Dezember 2003, in Kraft seit 1. Januar
+2004 (ABl 2003, 1526), Nachtrag vom 21. September 2004, in Kraft seit 1. Januar
+2005, Art. 2 Abs. 1 Bst. a seit 1. Juli 2004 (ABl 2004, 1199), und Nachtrag vom
+18. Oktober 2005, in Kraft seit 1. Januar 2006 (ABl 2005, 1358)
+GDB 133.11
+Eingefügt durch Nachtrag vom 21. September 2004
+Eingefügt durch Nachtrag vom 21. September 2004
+Fassung von Abs. 2 gemäss Nachtrag vom 18. Oktober 2005
+Geändert durch Nachtrag vom 21. September 2004
+Geändert durch Nachtrag vom 21. September 2004
+Fassung von Ziff. 2 gemäss Nachtrag vom 21. September 2004
+Aufgehoben durch Nachtrag vom 16. Juni 2003
+Geändert durch Nachtrag vom 21. September 2004
+Geändert durch Nachtrag vom 21. September 2004
+Fassung gemäss Nachtrag vom 21. September 2004
+Eingefügt durch Nachtrag vom 18. Oktober 2005
+Geändert durch Nachtrag vom 18. Oktober 2005
+Geändert durch Nachtrag vom 18. Oktober 2005
+Eingefügt durch Nachtrag vom 18. Oktober 2005
+Eingefügt durch Nachtrag vom 18. Oktober 2005
+Eingefügt durch Nachtrag vom 18. Oktober 2005
+Fassung gemäss Nachtrag vom 21. September 2004
+Fassung von Bst. a gemäss Nachtrag vom 18. Oktober 2005
+LB XXV, 113
