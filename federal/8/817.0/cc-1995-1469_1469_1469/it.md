@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Legge federale del 9 ottobre 1992 sulle derrate alimentari e gli oggetti d'uso (Legge sulle derrate alimentari, LDerr)"
 short: "LDerr"
 lang: "it"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20050301-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle derrate alimentari e gli oggetti d’uso
 817.0
 
 (Legge sulle derrate alimentari, LDerr1)
-del 9 ottobre 1992 (Stato 15 febbraio 2005)
+del 9 ottobre 1992 (Stato 13 dicembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 32ter, 64 e 69bis della Costituzione federale2;3
@@ -494,8 +494,8 @@ contrassegnate o offerte in modo da poter essere confuse con derrate alimentari.
 
 14
 
-Introdotto dal n. I della LF dell’8 ott. 1999, non ancora in vigore
-(RU 2002 775 776; FF 1999 5092).
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2006
+(RU 2002 775 776, 2005 5449; FF 1999 5092).
 
 7
 
@@ -1378,7 +1378,10 @@ Art. 52 cpv. 2 e 2bis
 3. La legge sull’agricoltura del 3 ottobre 195139 è modificata come segue:
 Art. 39a
 ...
-
+Art. 47 cpv. 3
+...
+Art. 70 cpv. 1
+...
 34
 35
 36
@@ -1404,10 +1407,6 @@ Legge sulle derrate alimentari
 
 817.0
 
-Art. 47 cpv. 3
-...
-Art. 70 cpv. 1
-...
 Art. 71 cpv. 1
 ...
 Art. 73
