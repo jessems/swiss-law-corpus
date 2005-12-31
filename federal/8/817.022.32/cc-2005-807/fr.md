@@ -1,0 +1,411 @@
+---
+jurisdiction: "CH"
+sr: "817.022.32"
+eli: "https://fedlex.data.admin.ch/eli/cc/2005/807"
+title: "Ordonnance du DFI du 23 novembre 2005 sur l'addition de substances essentielles ou physiologiquement utiles aux denrées alimentaires"
+lang: "fr"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/807/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-807-20060101-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+817.022.32
+Ordonnance du DFI
+sur l’addition de substances essentielles
+ou physiologiquement utiles aux denrées alimentaires
+du 23 novembre 2005 (Etat le 27 décembre 2005)
+
+Le Département fédéral de l’intérieur (DFI),
+vu l’art. 18, al. 2, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires
+et les objets usuels (ODAlOUs)1,
+arrête:
+Art. 1
+
+Objet et champ d’application
+
+1 La présente ordonnance définit les conditions s’appliquant à l’addition de substan-
+
+ces essentielles ou physiologiquement utiles telles que vitamines ou sels minéraux
+aux denrées alimentaires, ainsi que les modalités d’étiquetage et de publicité qui s’y
+rapportent.
+2 L’utilisation de substances essentielles ou physiologiquement utiles à titre d’addi-
+
+tifs est régie par les dispositions de l’ordonnance du 23 novembre 2005 sur les
+additifs2.
+Art. 2
+
+Principe
+
+1 Les vitamines et les sels minéraux énumérés à l’annexe 1 peuvent être ajoutés aux
+
+denrées alimentaires dans le but d’en maintenir ou d’en améliorer la valeur nutritive
+ou pour des raisons de santé publique.
+2 Les associations de vitamines et de sels minéraux énumérés à l’annexe 2 sont
+
+admises.
+3 Les dispositions spécifiques s’appliquant aux diverses catégories de denrées ali-
+
+mentaires sont réservées.
+Art. 3
+
+Quantités maximales admises
+
+L’adjonction des substances doit être calculée de telle manière que la ration quotidienne fixée à l’annexe 3 n’excède pas l’apport journalier recommandé pour les
+adultes selon l’annexe 1.
+
+RO 2005 6345
+1
+RS 817.02
+2
+RS 817.022.31
+
+1
+
+817.022.32
+Art. 4
+
+Denrées alimentaires et divers objets usuels
+
+Surdosage
+
+Afin de compenser les pertes en vitamines survenues lors de l’entreposage, la teneur
+initiale d’une ration quotidienne peut être augmentée, pour chaque vitamine, jusqu’à
+concurrence de 300 % de l’apport journalier recommandé. Pour la vitamine A le
+surdosage maximal admis est de 200 %, et pour la vitamine D de 150 % de l’apport
+journalier recommandé.
+Art. 5
+
+Addition de substances au sel comestible et à l’eau potable
+
+1 L’addition de fluorure, d’iodure ou d’iodate au sel comestible est admise pour
+
+autant qu’elle se justifie sur le plan de la santé publique.
+2 Le sel comestible additionné de fluorure, d’iodure ou d’iodate doit contenir, par kg,
+
+250 mg de fluorure calculé en fluor ou 20 à 30 mg d’iodure ou d’iodate calculé en
+iode.
+3 L’addition de fluorure à l’eau potable est admise pour autant qu’elle se justifie sur
+
+le plan de la santé publique.
+4 L’eau potable additionnée de fluorure doit contenir, par litre, au maximum 1 mg de
+
+fluorure calculé en fluor.
+Art. 6
+
+Etiquetage
+
+1 Toute addition de substances essentielles ou physiologiquement utiles à une denrée
+
+alimentaire doit être signalée dans la liste des ingrédients de la denrée alimentaire.
+2 La teneur en vitamines déclarée ne doit pas être supérieure à l’apport journalier
+
+recommandé, même en cas de surdosage au sens de l’art. 4.
+3 Dans le cas des aliments spéciaux et des compléments alimentaires, l’étiquetage
+
+doit mentionner la teneur en vitamines au terme du délai de conservation.
+4 Le sel iodé ou fluoré doit être déclaré comme tel.
+5 Pour le sel comestible, les mentions suivantes sont admises:
+
+a.
+
+pour le sel iodé: «Un apport suffisant d’iode empêche la formation d’un goitre»;
+
+b.
+
+pour le sel fluoré: «Le fluorure est efficace contre les caries».
+
+Art. 7
+
+Autorisation de substances au cas par cas
+
+1 L’Office
+
+fédéral de la santé publique (OFSP) peut, sur demande, autoriser
+l’adjonction d’autres substances essentielles ou physiologiquement utiles ne figurant
+pas à l’annexe 1.
+
+2 Il examine l’innocuité de la substance ajoutée, l’opportunité de l’ajout, l’étiquetage
+
+et la publicité correspondante.
+3 La procédure d’autorisation, la durée de l’autorisation et sa révocation sont régies
+
+par analogie par les art. 5, al. 3 et 4, et art. 6, al. 1, 2 et 4, ODAlOUs.
+
+2
+
+Addition de substances essentielles ou physiologiquement utiles
+
+Art. 8
+
+817.022.32
+
+Modification des annexes
+
+L’OFSP adapte régulièrement les annexes de la présente ordonnance selon
+l’évolution des connaissances scientifiques et techniques et des législations des
+principaux partenaires commerciaux de la Suisse.
+Art. 9
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2006.
+
+3
+
+817.022.32
+
+Denrées alimentaires et divers objets usuels
+
+Annexe 1
+(art. 2, al. 1, art. 3)
+
+Vitamines et sels minéraux admis,
+apports journaliers recommandés pour les adultes
+Nutriments
+
+Apport journalier
+recommandé aux adultes
+
+Vitamine A
+β-carotène (provitamine A)
+Vitamine D
+Vitamine E
+Vitamine C
+Vitamine K
+Vitamine B1 (Thiamine)
+Vitamine B2 (Riboflavine)
+Niacine (vitamine PP)
+Vitamine B6
+Acide folique/folacine
+Vitamine B12
+Biotine
+Acide pantothénique
+Calcium
+Phosphore
+Fer
+Magnésium
+Zinc
+Iode
+Sélénium
+
+800 μg
+4,8 mg
+5 μg
+10 mg
+60 mg
+0,1 mg
+1,4 mg
+1,6 mg
+18 mg
+2 mg
+200 μg
+1 μg
+150 μg
+6 mg
+800 mg
+800 mg
+14 mg
+300 mg
+15 mg
+150 μg
+50 μg
+
+4
+
+Addition de substances essentielles ou physiologiquement utiles
+
+817.022.32
+Annexe 2
+(art. 2, al. 2)
+
+Associations admises de vitamines et de sels minéraux
+Catégorie 1: Vitamines
+Vitamine A
+Rétinol
+Acétate de rétinyl
+Palmitate de rétinyl
+Bêta-carotène
+Vitamine D
+Vitamine D3 (= cholécalciférol)
+Vitamine D2 (= ergocalciférol)
+Vitamine E
+D-alpha-tocophérol
+DL-alpha-tocophérol
+Acétate de D-alpha-tocophérol
+Acétate de DL-alpha-tocophérol
+Succinate acide de D-alpha-tocophérol
+Succinate de D-alpha-tocophéryl polyéthylène glycol 1000
+Vitamine K
+Phylloquinone (phytoménadione)
+Vitamine B1
+Chlorhydrate de thiamine
+Nitrate de thiamine
+Vitamine B2
+Riboflavine
+Riboflavine-5-phosphate de sodium
+Niacine
+Acide nicotinique
+Nicotinamide
+Acide pantothénique
+D-pantothénate de calcium
+D-pantothénate de sodium
+D-pantothénol
+
+5
+
+817.022.32
+Vitamine B6
+Chlorhydrate de pyridoxine
+Pyridoxine-5-phosphate
+Dipalmitate de pyridoxine
+Acide folique
+Acide ptéroylglutamique
+Vitamine B12
+Cyanocobalamine
+Hydroxocobalamine
+Biotine
+D-biotine
+Vitamine C
+Acide L-ascorbique
+L-ascorbate de sodium
+L-ascorbate de calcium
+Ascorbate de potassium
+L-ascorbyl 6-palmitate
+
+Catégorie 2: Sels minéraux
+Calcium
+Carbonate
+Chlorure
+Citrates
+Gluconate
+Glycérophosphate
+Lactate
+Orthophosphates
+Hydroxyde
+Oxyde
+Chélate d’acides aminés
+Pidolate
+Magnésium
+Acétate
+Carbonate
+Chlorure
+Citrates
+Gluconate
+Glycérophosphate
+Orthophosphates
+6
+
+Denrées alimentaires et divers objets usuels
+
+Addition de substances essentielles ou physiologiquement utiles
+
+817.022.32
+
+Lactate
+Hydroxyde
+Oxyde
+Sulfate
+Chélate d’acides aminés
+Pidolate
+Fer
+Carbonate de fer
+Citrate de fer
+Citrate de fer ammoniacal
+Gluconate de fer
+Fumarate de fer
+Diphosphate sodique de fer
+Lactate de fer
+Sulfate de fer
+Diphosphate de fer (pyrophosphate de fer)
+Saccharate de fer
+Fer élémentaire (carbonylé + électrolytique + réduit à l’hydrogène)
+Hydroxyde ferreux
+Pidolate ferreux
+Chélate d’acides aminés
+Iode
+Iodure de potassium
+Iodate de potassium
+Iodure de sodium
+Iodate de sodium
+Zinc
+Acétate
+Chlorure
+Citrate
+Gluconate
+Lactate
+Oxyde
+Carbonate
+Sulfate
+Chélate d’acides aminés
+Sélénium
+Sélénate de sodium
+Hydrogénosélénite de sodium
+Sélénite de sodium
+Levure enrichie
+
+7
+
+817.022.32
+
+Denrées alimentaires et divers objets usuels
+
+Annexe 3
+(art. 3)
+
+Rations quotidiennes
+Denrées alimentaires
+
+Ration quotidienne en g
+
+Laits, indépendamment de la teneur en matière grasse
+Laits acidulés, toutes catégories
+Fromage, produits à base de fromage
+Beurre, margarine, minarine
+Huiles et graisses comestibles
+Extraits de levure, levure sèche
+Céréales, produits de mouture
+– consommés secs comme les germes de blé
+– pour des préparations hydratées
+Boissons de petit-déjeuner (préparations déshydratées)
+Céréales pour petit-déjeuner
+Pain, articles de boulangerie
+Articles de biscuiterie et de biscotterie
+Pâtes (produits déshydratés)
+Fruits et légumes transformés
+Pommes de terre transformées
+Jus de fruits, nectars
+Jus de citron
+Limonades, thé froid, boissons de table, etc.
+Jus de légumes
+Confitures, gelées, produits à tartiner
+Produits à base de viande
+Articles de confiserie
+Thé, infusions de plantes ou de fruits et boissons chaudes
+analogues
+
+500
+250
+100
+50
+30
+10
+
+8
+
+30
+100
+40
+50
+100
+100
+100
+200
+150
+300
+30
+500
+200
+50
+150
+25
+300
