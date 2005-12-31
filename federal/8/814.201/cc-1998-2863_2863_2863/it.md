@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordinanza del 28 ottobre 1998 sulla protezione delle acque (OPAc)"
 short: "OPAc"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20050801-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione delle acque
 814.201
 
 (OPAc)
-del 28 ottobre 1998 (Stato 12 luglio 2005)
+del 28 ottobre 1998 (Stato 23 agosto 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9, 14 capoverso 7, 16, 19 capoverso 1, 27 capoverso 2, 46
@@ -78,10 +78,6 @@ i.
 
 la concessione di sussidi federali.
 
-2 La presente ordinanza si applica alle sostanze radioattive nella misura in cui queste
-
-provocano effetti biologici a causa delle loro proprietà chimiche. Se tali sostanze
-
 RU 1998 2863
 1
 RS 814.20
@@ -92,6 +88,9 @@ RS 814.20
 
 Protezione dell'equilibrio ecologico
 
+2 La presente ordinanza si applica alle sostanze radioattive nella misura in cui queste
+
+provocano effetti biologici a causa delle loro proprietà chimiche. Se tali sostanze
 provocano effetti biologici a causa delle loro radiazioni, si applica la legislazione
 sulla radioprotezione e sull’energia nucleare.
 
@@ -145,7 +144,6 @@ bisogna tenere conto del rischio di incidenti;
 
 c.3 da strade ferrate per le quali è garantito che si rinuncerà a lungo termine
 all’impiego di prodotti fitosanitari o, in caso di infiltrazione, prodotti fitosanitari sufficientemente trattenuti e degradati da uno strato di terreno microbiologicamente attivo.
-
 2
 3
 
@@ -762,9 +760,7 @@ Protezione delle acque - O
 
 814.201
 
-3 Se i fanghi di depurazione forniti sono rifiuti speciali ai sensi dell’ordinanza del
-
-12 novembre 198613 sul traffico dei rifiuti speciali (OTRS), si applicano le prescrizioni dell’OTRS.
+3 ...13
 4 I fanghi di depurazione possono essere smaltiti in modo diverso da quanto previsto
 
 dal relativo piano cantonale soltanto con l’accordo dell’autorità cantonale. Se si
@@ -824,7 +820,8 @@ all’utilizzazione del loro concime aziendale.
 Nuovo testo giusta il n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
 dal 1° ago. 2005 (RU 2005 2695).
-RS 814.610
+Abrogato dal n. II 4 dell'all. 3 all'O del 22 giu. 2005 sul traffico di rifiuti, in vigore dal
+1° gen. 2006 (RS 814.610).
 
 11
 
@@ -2020,26 +2017,27 @@ Esigenze particolari relative ai corsi d’acqua
 
 1 La qualità delle acque deve essere tale che:
 
+a.
+
 27
 
 28
 
-a.
-
 sul fondo dei corsi d’acqua non si formino chiazze di solfuro ferrico visibili
 a occhio nudo; restano riservate condizioni naturali particolari;
 
-b.
-
-le concentrazioni di nitriti e di ammoniaca non devono pregiudicare la riproduzione e lo sviluppo di organismi sensibili, come i salmonidi.
-
-Aggiornato dal n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+Aggiornato giusta il n. 4 dell’all. 2 all’O del 23 giu. 1999 sui prodotti fitosanitari
+[RU 1999 2045] e dal n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
 dal 1° ago. 2005 (RU 2005 2695).
 
 814.201
 
 Protezione delle acque - O
+
+b.
+
+le concentrazioni di nitriti e di ammoniaca non devono pregiudicare la riproduzione e lo sviluppo di organismi sensibili, come i salmonidi.
 
 2 Il tenore di ossigeno sul fondo dei corsi d’acqua non deve essere ridotto:
 
@@ -2106,9 +2104,6 @@ Rame (Cu)
 Nichel (Ni)
 0.01 mg/l Ni (totale)a
 0.005 mg/l Ni (disciolto)
-Mercurio (Hg)
-0.03 μg/l Hg (totale)a
-0.01 μg/l Hg (disciolto)
 
 2
 3
@@ -2119,7 +2114,6 @@ Mercurio (Hg)
 7
 8
 9
-10
 
 Esigenze
 
@@ -2134,6 +2128,13 @@ N.
 Parametro
 
 Esigenze
+
+10
+
+Mercurio (Hg)
+
+0.03 μg/l Hg (totale)a
+0.01 μg/l Hg (disciolto)
 
 11
 
@@ -2196,16 +2197,15 @@ Esigenze generali
 
 valori numerici, di cui alla tabella della cifra 22, non deve aumentare continuamente
 nelle acque sotterranee.
-2 La qualità delle acque sotterranee deve essere tale che, in caso di un loro affiora-
-
-mento, le acque superficiali non ne siano contaminate.
-
 30
 
 814.201
 
 Protezione delle acque - O
 
+2 La qualità delle acque sotterranee deve essere tale che, in caso di un loro affiora-
+
+mento, le acque superficiali non ne siano contaminate.
 3 L’apporto o il prelievo termico non deve provocare una variazione della tempera-
 
 tura di più di 3° C rispetto allo stato più prossimo a quello naturale; restano riservate
@@ -2268,15 +2268,11 @@ Nitrato (NO3– - N)
 5
 6
 7
-8
 
 Solfato (SO42–)
 Cloruro (Cl–)
 Idrocarburi alifatici
 Idrocarburi aromatici monociclici
-Idrocarburi aromatici policiclici
-(PAH)
-Idrocarburi alogenati volatili
 
 2 mg/l C
 In condizioni ossidanti:
@@ -2291,11 +2287,6 @@ nitrato-)
 40 mg/l Cl–
 0.001 mg/l per ogni singola sostanza
 0.001 mg/l per ogni singola sostanza
-0.1 μg/l per ogni singola sostanza
-
-9
-
-0.001 mg/l per ogni singola sostanza
 
 31
 
@@ -2309,19 +2300,26 @@ Parametro
 
 Esigenze
 
-10
+8
 
+Idrocarburi aromatici policiclici
+(PAH)
+Idrocarburi alogenati volatili
 Composti organici alogenati adsorbibili
 (AOX)
 Pesticidi organici
 (biocidi e prodotti fitosanitari)
 
-0.01 mg/l X
+0.1 μg/l per ogni singola sostanza
 
+9
+10
 11
 
 32
 
+0.001 mg/l per ogni singola sostanza
+0.01 mg/l X
 0,1 µg/l per ogni singola sostanza.
 Sono fatti salvi altri valori in base alla
 valutazione di singole sostanze
@@ -3183,7 +3181,9 @@ Richiesta chimica di ossigeno
 (COD)/Carbonio organico
 disciolto (DOC):
 – a seconda del tipo di carta:
-2.5-5 kg COD/t di carta o cartone prodotti in media giornalmente oppure
+2.5-5 kg COD/t di carta o
+cartone prodotti in media
+giornalmente oppure
 1.5-2.5 kg DOC/t di carta o
 cartone prodotti in media
 giornalmente
@@ -3235,8 +3235,9 @@ se la correlazione fra COD e TOC è nota e dimostrata.
 Sostanze totali non disciolte:
 – 4.5 kg/t di cellulosa seccata all’aria prodotta in media
 mensilmente Per gli impianti entrati in funzione prima
-dell’1.1.1997 e che dopo tale data non hanno aumentato la loro capacità di produzione di più del 50 %, a
-partire dall’1.1.2000 vale:
+dell’1.1.1997 e che dopo tale data non hanno
+aumentato la loro capacità di produzione di più del
+50 %, a partire dall’1.1.2000 vale:
 8.0 kg/t di cellulosa seccata all’aria prodotta in media
 mensilmente
 Composti alogenati organici adsorbibili (AOX) per gli
@@ -3765,7 +3766,7 @@ imbrifero.
 50
 
 Aggiornato giusta il n. 4 dell’all. 2 all’O del 23 giu. 1999 sui prodotti fitosanitari
-(RS 916.161) e dal n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+[RU 1999 2045] e dal n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
 dal 1° ago. 2005 (RU 2005 2695).
 
@@ -4147,7 +4148,6 @@ Art. 2 cpv. 3 ultima parte della frase
 ...
 Art. 21 cpv. 1 lett. c
 ...
-
 36
 37
 38
@@ -4162,7 +4162,10 @@ Art. 21 cpv. 1 lett. c
 [RU 1981 1738]
 [RU 1972 1708]
 RS 721.100.1. La modificazione qui appresso è inserita nell’O menzionata.
-RS 814.013. Le modificazioni qui appresso sono inserite nell’O menzionata.
+[RU 1986 1254, 1988 911, 1989 270 2420, 1991 1981 2653, 1992 364 1749, 1994 678,
+1995 1491 art. 440 n. 2 4425 all. 1 n. II 14 5505, 1997 697, 1998 2009,
+1999 39 1362 2045 all. 2 n. 3, 2000 703 II9 1949 art. 22 cpv. 2, 2001 522 all. n. 2 1758
+3294 II6, 2003 940 1345 5421 II2, 2004 3209 4037 I7. RU 2005 2695 I1]
 
 Protezione delle acque - O
 
