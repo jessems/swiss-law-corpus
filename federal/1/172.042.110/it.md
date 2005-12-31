@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordinanza del 27 ottobre 1999 sugli emolumenti in materia di stato civile (OESC)"
 short: "OESC"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20040701-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti in materia di stato civile
 172.042.110
 
 (OESC)
-del 27 ottobre 1999 (Stato 22 giugno 2004)
+del 27 ottobre 1999 (Stato 27 dicembre 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 del Codice civile1 (CC);
@@ -66,12 +66,12 @@ RS 210
 RS 611.010
 3
 Nuovo testo giusta l’art. 27 dell’O del 4 dic. 2000 sulla medicina della procreazione
-(RS 814.902.2).
+(RS 810.112.2).
 4
-RS 814.902.2
+RS 810.112.2
 5
 Per. introdotto dall’art. 27 dell’O del 4 dic. 2000 sulla medicina della procreazione
-(RS 814.902.2).
+(RS 810.112.2).
 
 1
 
@@ -226,9 +226,9 @@ Introdotta dal n. I dell’O del 28 apr. 2004, in vigore dal 1° lug. 2004 (RU 2
 RS 211.112.2
 Nuovo testo del per. giusta il n. I dell’O del 28 apr. 2004, in vigore dal 1° lug. 2004
 (RU 2004 2903).
-RS 814.90
+RS 810.11
 Introdotto dall’art. 27 dell’O del 4 dic. 2000 sulla medicina della procreazione
-(RS 814.902.2).
+(RS 810.112.2).
 
 3
 
@@ -312,8 +312,7 @@ Art. 17
 
 Modifica del diritto vigente
 
-1. L’ordinanza del 30 ottobre 198512 sulle tasse per le prestazioni dell’Ufficio
-federale di giustizia è modificata come segue:
+1. L’ordinanza del 30 ottobre 198512 sulle tasse per le prestazioni dell’Ufficio federale di giustizia è modificata come segue:
 Art. 1 cpv. 1 lett. d.
 Abrogata
 Art. 2
@@ -343,7 +342,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2000.
 RS 172.041.14
 [RU 1985 294, 1988 1910, 1989 220, 1996 2976, 2000 1480, 2001 1370,
 2002 3151 art. 60 n. 4. RU 2004 815 art. 16].
-RS 211.112.1
+[RU 1953 645, 1977 265, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006,
+1999 3028, 2001 3068, 2004 2915 art. 99 cpv. 1 n. 2]
 
 5
 
@@ -375,10 +375,19 @@ Documenti tratti dalla banca dati centrale Infostar
 25
 
 Certificato relativo allo stato di famiglia registrato
+– Emolumento di base
 
-100
+30-100
+30
 
 1.2
+1.2.1
+1.2.2
+
+– Per ogni persona supplementare diversa dal titolare, suo padre e
+sua madre (emolumento massimo: 70 franchi)
+
+10
 
 1.3-1.5 ...
 1.6
@@ -441,6 +450,20 @@ A partire dalla seconda pagina, per pagina
 
 2
 
+15
+
+6
+
+Aggiornato dall’art. 60 n. 1 dell’O del 20 set. 2002 sui documenti d’identità (RS 143.11),
+dal n. II dell’O del 28 apr. 2004 (RU 2004 2903) e dal n. III 2 dell'O del 9 dic. 2005
+(RU 2005 5679).
+
+In materia di stato civile
+
+172.042.110
+
+Fr.
+
 5
 
 Certificato di famiglia
@@ -450,26 +473,15 @@ Certificato di famiglia
 Rilascio del primo esemplare in relazione con il matrimonio;
 rilascio di un duplicato o di un esemplare sostitutivo
 
-15
-
-6
-
 30
-
-Aggiornato dall’art. 60 n. 1 dell’O del 20 set. 2002 sui documenti d’identità (RS 143.11) e
-dal n. II dell’O del 28 apr. 2004, in vigore dal 1° lug. 2004 (RU 2004 2903).
-
-In materia di stato civile
-
-172.042.110
-
-Fr.
-
-5.2
 
 Verifica ed eventuale aggiornamento di un certificato di famiglia,
 effettuati indipendentemente dalla corrispondente iscrizione nel
 registro
+
+25
+
+5.2
 
 6
 
@@ -515,8 +527,6 @@ Ricevimento e registrazione del riconoscimento di un figlio
 Ricevimento del consenso dei rappresentanti legali se l’autore del
 riconoscimento è minore o interdetto
 
-25
-
 50
 25
 
@@ -551,20 +561,7 @@ preparatoria del matrimonio
 8.2
 8.3
 
-9
-
-Prove di dati non controversi, compresa, se del caso,
-la domanda d’autorizzazione indirizzata all’autorità cantonale di
-vigilanza
-
-9.1
-
-Ricevimento di dichiarazioni come prove di dati non controversi
-effettuate conformemente all’articolo 41 CC
-
 16
-
-50–150
 
 RS 211.112.2
 
@@ -576,6 +573,17 @@ Tasse e spese riscosse dall'Amministrazione federale
 
 Fr.
 
+9
+
+Prove di dati non controversi, compresa, se del caso,
+la domanda d’autorizzazione indirizzata all’autorità cantonale di
+vigilanza
+
+9.1
+
+Ricevimento di dichiarazioni come prove di dati non controversi
+effettuate conformemente all’articolo 41 CC
+
 III.
 
 Rettifica di iscrizioni
@@ -584,6 +592,8 @@ Rettifica di iscrizioni
 
 Rettifica, aggiunta e cancellazione di iscrizioni rese necessarie
 per colpa dell’assoggettato
+
+50–150
 
 50
 
@@ -652,6 +662,14 @@ preparatoria del matrimonio
 
 20
 
+8
+
+In materia di stato civile
+
+172.042.110
+
+Fr.
+
 11.7
 
 Ricevimento e trasmissione all’autorità cantonale di vigilanza
@@ -661,18 +679,6 @@ capoverso 2 della legge federale del 18 dicembre 198717 sul
 diritto internazionale privato
 
 20
-
-17
-
-8
-
-RS 291
-
-In materia di stato civile
-
-172.042.110
-
-Fr.
 
 11.8
 
@@ -703,14 +709,10 @@ a tal fine
 
 50
 
-12.2
-
 Celebrazione del matrimonio fuori degli orari normali previsti
 a tal fine
 
 100
-
-12.3
 
 Esame delle condizioni per celebrare un matrimonio di necessità
 ai sensi dell’articolo 100 capoverso 2 CC
@@ -729,6 +731,9 @@ Celebrazione in una lingua diversa da quella ufficiale del circondario dello sta
 
 50
 
+12.2
+12.3
+
 V.
 
 Altre prestazioni
@@ -739,14 +744,13 @@ Spostamenti effettuati in relazione a una prestazione soggetta a
 un emolumento, per mezz’ora di spostamento
 
 14
-15
-
-35
 
 Esame di casi in cui il diritto estero è o potrebbe essere
 applicabile al cognome
 
 30–150
+
+15
 
 Esame di documenti esteri che provoca un dispendio di lavoro di
 parecchio superiore rispetto all’esame di documenti svizzeri
@@ -761,19 +765,32 @@ all’interprete o al traduttore)
 
 20
 
-17
-
 Legalizzazione di una firma (eseguita indipendentemente dalla
 fornitura di un documento soggetto a emolumento)
 
 15
 
-18
-
 Preparazione di fotocopie (non certificate conformi) indipendentemente dalla confezione di documenti dello stato civile o di
 copie di documenti giustificativi, per pagina
 
 2
+
+17
+18
+
+17
+
+35
+
+RS 291
+
+9
+
+172.042.110
+
+Tasse e spese riscosse dall'Amministrazione federale
+
+Fr.
 
 19
 
@@ -791,15 +808,6 @@ pagina
 
 10
 
-9
-
-172.042.110
-
-Tasse e spese riscosse dall'Amministrazione federale
-
-Fr.
-
-21
 21.1
 21.2
 
@@ -821,6 +829,9 @@ Invio di documenti per telecopia, oltre all’invio postale
 23
 
 Recupero degli emolumenti non pagati
+
+21
+
 Diffida scritta all’assoggettato alla scadenza del termine di
 pagamento, per diffida (invio di tre diffide al massimo)
 
@@ -936,7 +947,7 @@ civile, per incartamento
 50
 
 Aggiornato dal n. II dell’O del 28 apr. 2004, in vigore dal 1° lug. 2004 (RU 2004 2903).
-RS 211.112.2; RU 2004 2915
+RS 211.112.2
 
 11
 
@@ -995,8 +1006,8 @@ all’interprete o al traduttore)
 8.4
 
 Allestimento di un preventivo o di un conteggio dettagliato delle
-spese su domanda dell’assoggettato secondo l’articolo 8, per
-pagina
+spese su domanda dell’assoggettato secondo l’articolo 8,
+per pagina
 
 10
 
@@ -1038,9 +1049,9 @@ Supplemento in caso di onere lavorativo straordinario
 60–80
 
 120
-60-80
+60–80
 50
-30-150
+30–150
 
 172.042.110
 
@@ -1119,7 +1130,7 @@ dopo lo scioglimento del matrimonio
 20
 
 Aggiornato giusta l’art. 17 dell’O del 28 gen. 2004 sulle tasse delle rappresentanze
-diplomatiche e consolari svizzere (RS 191.1)e dal n. II dell’O del 28 apr. 2004, in vigore
+diplomatiche e consolari svizzere (RS 191.1) e dal n. II dell’O del 28 apr. 2004, in vigore
 dal 1° lug. 2004 (RU 2004 2903).
 
 13
@@ -1188,10 +1199,9 @@ sono state assegnate incombenze di ufficiali dello stato civile
 
 50
 
-172.042.110
-
 In materia di stato civile
 
+172.042.110
 Allegato 421
 (art. 4 lett. d)
 
@@ -1271,8 +1281,8 @@ Trasmissione di decisioni o di documenti svizzeri sullo stato
 civile
 Questo emolumento può essere soppresso se la stessa decisione
 da trasmettere è resa gratuitamente
-Estratto di registri tenuti da rappresentanze svizzere all’estero, o
-loro duplicati, rilasciato su modulo svizzero o internazionale
+Estratto di registri tenuti da rappresentanze svizzere all’estero,
+o loro duplicati, rilasciato su modulo svizzero o internazionale
 
 4
 4.1
@@ -1286,7 +1296,7 @@ loro duplicati, rilasciato su modulo svizzero o internazionale
 ...
 
 Aggiornato giusta l’art. 27 dell’O del 4 dic. 2000 sulla medicina della procreazione
-(RS 814.902.2), l’art. 60 n. 1 dell’O del 20 set. 2002 sui documenti d’identità (RS 143.11)
+(RS 810.112.2), l’art. 60 n. 1 dell’O del 20 set. 2002 sui documenti d’identità (RS 143.11)
 e dal n. II dell’O del 28 apr. 2004, in vigore dal 1° lug. 2004 (RU 2004 2903).
 
 15
@@ -1325,8 +1335,8 @@ all’interprete o al traduttore)
 6.3
 
 Allestimento di un preventivo o di un conteggio dettagliato delle
-spese su domanda dell’assoggettato secondo l’articolo 8, per
-pagina
+spese su domanda dell’assoggettato secondo l’articolo 8,
+per pagina
 
 10
 
