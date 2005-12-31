@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario (Ordinanza sui medicamenti veterinari, OMVet)"
 short: "OMvet"
 lang: "it"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20040901-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sui medicamenti per uso veterinario
 812.212.27
 
 (Ordinanza sui medicamenti veterinari, OMVet)
-del 18 agosto 2004 (Stato 7 settembre 2004)
+del 18 agosto 2004 (Stato 13 dicembre 2005)
 
 Il Consiglio federale svizzero,
-visti gli articoli 5 capoverso 2 lettera b, 42 capoverso 3, 44 e 82 capoverso 2 della
-legge del 15 dicembre 20001 sugli agenti terapeutici (LATer);
+visti gli articoli 5 capoverso 2 lettera b, 42 capoverso 3, 44 e 82 capoverso 2
+della legge del 15 dicembre 20001 sugli agenti terapeutici (LATer);
 visto l’articolo 9 della legge del 9 ottobre 19922 sulle derrate alimentari (LDerr),
 ordina:
 
@@ -32,7 +32,8 @@ Scopo
 La presente ordinanza si prefigge di:
 a.
 
-garantire un’utilizzazione corretta dei medicamenti per uso veterinario (medicamenti veterinari);
+garantire un’utilizzazione corretta dei medicamenti per uso veterinario
+(medicamenti veterinari);
 
 b.
 
@@ -92,12 +93,11 @@ Sostanze terapeutiche
 
 Definizioni
 
-1 Ai sensi della presente ordinanza, s’intende per:
+1 Ai sensi della presente ordinanza si intende per:
 
-a.
-
-animali da reddito: animali delle specie indicate nell’articolo 121 dell’ordinanza del 1° marzo 19953 sulle derrate alimentari, come pure le api;
-
+a.3 animali da reddito: animali delle specie che possono essere utilizzate per
+produrre derrate alimentari secondo la legislazione sulle derrate alimentari,
+come pure le api;
 b.
 
 animali domestici: animali di specie non ammesse per la produzione di derrate alimentari, come pure le seguenti specie, sempre che non servano alla
@@ -163,18 +163,19 @@ d.
 
 il dosaggio e la durata dell’utilizzazione;
 
-e.
-
-i termini d’attesa;
-
-RS 817.02
+Nuovo testo giusta il n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e
+gli oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
 RS 812.212.1
 
 Medicamenti veterinari
 
-f.
-
 812.212.27
+
+e.
+
+i termini d’attesa;
+
+f.
 
 altre informazioni come prescrizioni di deposito, sempre che queste ultime
 non figurino sul contenitore (imballaggio primario).
@@ -235,7 +236,6 @@ glio rilasciata dal Cantone competente può importare senza autorizzazione medic
 di animali domestici, purché questi medicamenti siano omologati in un Paese con un
 controllo equivalente dei medicamenti e in Svizzera non sia omologato un medicamento alternativo. L’operatore sanitario responsabile dell’importazione tiene un
 registro a questo riguardo.
-
 3
 
 812.212.27
@@ -268,18 +268,19 @@ prime settimane o in caso di castrazione precoce possono essere dispensati a una
 determinata persona solo per il proprio effettivo di animali e solo se questa persona
 ha seguito un corso per l’esecuzione di simili interventi, riconosciuto dall’Ufficio
 federale dell’agricoltura (UFAG) e dall’UFV.
-3 Medicamenti considerati come sostanze stupefacenti non possono essere dispensa-
+3 I medicamenti considerati sostanze stupefacenti non possono essere dispensati per
 
-ti. Sono fatti salvi medicamenti veterinari, omologati specificatamente dall’Istituto
-per le indicazioni menzionate nel capoverso 2.
+animali da reddito.6 Sono fatti salvi medicamenti veterinari, omologati specificatamente dall’Istituto per le indicazioni menzionate nel capoverso 2.
 Art. 9
 
 Dispensazione di medicamenti in commerci zoologici e di apicoltura
 
-1 Chi intende dispensare medicamenti veterinari in un commercio zoologico deve
+1 Chi può tenere e vendere animali vivi in un commercio zoologico, può dispensare,
 
-possedere una formazione approvata dall’UFV. Possono essere dispensati medicamenti per pesci ornamentali, uccelli canori e ornamentali, piccioni viaggiatori, rettili
-e anfibi nonché per piccoli mammiferi.
+in virtù dell’autorizzazione cantonale concessa secondo l’articolo 30 della legge del
+15 dicembre 20007 sugli agenti terapeutici, medicamenti per pesci ornamentali,
+uccelli canori e ornamentali, piccioni viaggiatori, rettili, anfibi e piccoli mammiferi,
+se possiede una formazione approvata dall’UFV.8
 2 Chi
 
 intende dispensare medicamenti per api ad apicoltori, necessita di
@@ -291,22 +292,29 @@ di inviare ad apicoltori medicamenti antiparassitari per le api senza ricetta.
 3 Gli ispettorati cantonali degli apiari sono autorizzati anche a dispensare medica-
 
 menti.
-4 l’Istituto stabilisce i medicamenti che possono essere dispensati. Esso può anche
-
-designare medicamenti secondo l’articolo 25 dell’ordinanza del 17 ottobre 20016 sui
-medicamenti.
 
 5
 6
+7
+8
 
 4
 
 RS 0.811.119.136/.163/.349/.454.1
-RS 812.212.21
+Nuovo testo giusta il n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e
+gli oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
+RS 812.21
+Nuovo testo giusta il n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e
+gli oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
 
 Medicamenti veterinari
 
 812.212.27
+
+4 l’Istituto stabilisce i medicamenti che possono essere dispensati. Esso può anche
+
+designare medicamenti secondo l’articolo 25 dell’ordinanza del 17 ottobre 20019 sui
+medicamenti.
 
 Sezione 2:
 Prescrizione e dispensazione di medicamenti veterinari per animali
@@ -327,6 +335,12 @@ dispensare medicamenti veterinari anche senza una visita preliminare dell’effe
 4 I criteri di valutazione, la frequenza delle visite e il contenuto della convenzione
 
 Mvet sono disciplinati nell’allegato 1.
+Art. 10a10
+
+Sostanze e preparati vietati
+
+È vietato somministrare ad animali da reddito le sostanze e i preparati di cui
+all’allegato 4.
 Art. 11
 
 Quantità di medicamenti veterinari prescritti o dispensati
@@ -339,6 +353,10 @@ trattamento degli animali interessati dall’indicazione data.
 
 determinata indicazione medicamenti veterinari in funzione delle dimensioni
 dell’effettivo, anche per la scorta:
+
+9
+10
+
 a.
 
 a scopo di profilassi: il fabbisogno per quattro mesi al massimo;
@@ -347,6 +365,16 @@ b.
 
 per il trattamento di un singolo animale o di un piccolo gruppo: il fabbisogno
 per tre mesi al massimo;
+
+RS 812.212.21
+Introdotto dal n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e gli
+oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
+
+5
+
+812.212.27
+
+Sostanze terapeutiche
 
 c.
 
@@ -362,29 +390,36 @@ per trattamenti antiparassitari: il fabbisogno per dodici mesi al massimo.
 Mvet può prescrivere o dispensare medicamenti veterinari solo per l’indicazione
 data, il trattamento scelto e il seguito del trattamento nonché il numero degli animali
 da trattare.
-Art. 12
+Art. 1211
 
 Cambiamento di destinazione di medicamenti omologati
 
-1 Nel caso di animali da reddito possono essere utilizzati per una diversa destinazio-
+1 Nel caso di animali da reddito, possono essere utilizzati per una diversa destinazio-
 
-ne solo medicamenti contenenti esclusivamente sostanze attive per le quali la legislazione sulle derrate alimentari prevede concentrazioni massime o che figurano
-nelle liste a e b dell’allegato 2.
+ne solo medicamenti,
+a.
 
-5
+che contengono esclusivamente sostanze attive per le quali la legislazione
+sulle derrate alimentari prevede concentrazioni massime;
 
-812.212.27
+b.
 
-Sostanze terapeutiche
+che figurano nelle liste a e b dell’allegato 2, oppure
 
-2 Medicamenti con sostanze attive, che non possono essere somministrate ad animali
+c.
 
-da reddito, non possono essere utilizzati diversamente dalla loro destinazione.
-3 Nel caso di animali addomesticati delle famiglie zoologiche degli Equidi e dei
+le cui sostanze attive, nel caso di medicamenti omeopatici e antroposofici,
+presentano un potenziamento D6 o più.
 
-Camelidi e di selvaggina tenuta in cattività ammessa per la produzione di derrate
-alimentari possono essere prescritti o dispensati anche medicamenti con sostanze
-attive che non soddisfano le esigenze di cui al capoverso 1. Sono eccettuati i medicamenti con sostanze attive vietate per gli animali destinati alla produzione di derrate alimentari.
+2 Le sostanze e i preparati vietati (art. 10a) non possono essere utilizzati diversamen-
+
+te dalla loro destinazione.
+3 Per gli animali addomesticati delle famiglie zoologiche delle Equidae, Camelidae e
+
+per la selvaggina tenuta in cattività ammessa per la produzione di derrate alimentari
+possono anche essere prescritti o dispensati medicamenti con sostanze attive che non
+soddisfano i requisiti del capoverso 1. Sono esclusi i medicamenti con sostanze
+attive secondo l’articolo 10a.
 Art. 13
 
 Termini d’attesa per medicamenti utilizzati per una diversa
@@ -395,9 +430,12 @@ destinazione
 indicazione, si applicano, in presenza dello stesso dosaggio e della stessa utilizzazione, gli stessi termini d’attesa previsti per l’indicazione ammessa.
 2 I medicamenti veterinari omologati per un’altra specie animale nonché i medica-
 
-menti per uso umano possono essere utilizzati solo conformemente
-all’omologazione. Per questi medicamenti sono applicabili i seguenti termini
-d’attesa:
+menti per uso umano possono essere utilizzati solo conformemente all’omologazione. Per questi medicamenti sono applicabili i seguenti termini d’attesa:
+
+11
+
+6
+
 a.
 
 se le sostanze attive contenute nel medicamento figurano nella lista a
@@ -410,11 +448,19 @@ dell’allegato 2 e il medicamento è somministrato a un animale della stessa
 classe zoologica dell’animale per il quale è stato omologato, si applica il
 termine d’attesa più lungo valido per questa classe;
 
+Nuovo testo giusta il n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e
+gli oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
+
+Medicamenti veterinari
+
 c.
 
-se, per le sostanze attive di un medicamento, la legislazione sulle derrate alimentari prevede concentrazioni massime o il medicamento è somministrato
-ad animali di una classe zoologica per la quale non è stato omologato, per
-ogni singola derrata alimentare ottenuta dall’animale occorre rispettare almeno i seguenti termini d’attesa:
+812.212.27
+
+se, per le sostanze attive di un medicamento, la legislazione sulle derrate
+alimentari prevede concentrazioni massime o il medicamento è somministrato ad animali di una classe zoologica per la quale non è stato omologato, per
+ogni singola derrata alimentare ottenuta dall’animale occorre rispettare
+almeno i seguenti termini d’attesa:
 1. 7 giorni per il latte e le uova;
 2. 28 giorni per tessuti commestibili e
 3. 500 giorni diviso per la temperatura media dell’acqua in °C per i pesci.
@@ -428,9 +474,6 @@ rispettate mediante i termini d’attesa minimi, il veterinario prescrittore dev
 
 medicamenti omeopatici, antroposofici e fitoterapeutici omologati si può
 rinunciare ai termini d’attesa, se le sostanze attive contenute nel medicamento:
-
-6
-
 a.
 
 figurano nella lista a dell’allegato 2; o
@@ -439,16 +482,14 @@ b.
 
 presentano un potenziamento D6 o più.
 
-Medicamenti veterinari
-
-Art. 14
-
-812.212.27
+Art. 1412
 
 Formula magistralis
 
 Per fabbricare un medicamento veterinario secondo la formula magistralis (art. 9
-cpv. 2 lett. a LATer) possono essere prescritte unicamente sostanze attive che figurano nella lista a dell’allegato 2.
+cpv. 2 lett. a LATer) possono essere prescritte unicamente sostanze attive che
+figurano nella lista a dell’allegato 2 oppure che presentano un potenziamento D6 o
+più. È fatto salvo l’articolo 12 capoverso 3.
 Art. 15
 
 Disposizioni speciali per cavalli e asini
@@ -469,6 +510,17 @@ Prescrizione e istruzione per l’uso
 
 nale per una terapia di gruppo per via orale, deve avvalersi del modulo ufficiale della
 ricetta dell’Istituto e fornire le seguenti indicazioni:
+12
+
+Nuovo testo giusta il n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e
+gli oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
+
+7
+
+812.212.27
+
+Sostanze terapeutiche
+
 a.
 
 nome e indirizzo del detentore;
@@ -508,12 +560,7 @@ di animali, il veterinario e il veterinario cantonale ne ricevono ciascuno una c
 veterinario conserva la copia nella cartella medica.
 4 L’Istituto può mettere a disposizione il modulo in formato elettronico.
 
-7
-
-812.212.27
 Art. 17
-
-Sostanze terapeutiche
 
 Ricetta
 
@@ -547,6 +594,9 @@ di medicamenti
 
 Un’azienda agricola, nei cui impianti tecnici sono aggiunti medicamenti ai foraggi o
 nella quale sono somministrati foraggi medicinali, deve soddisfare i seguenti requisiti:
+
+8
+
 a.
 
 deve aver stipulato un contratto scritto con un responsabile tecnico;
@@ -554,6 +604,10 @@ deve aver stipulato un contratto scritto con un responsabile tecnico;
 b.
 
 deve disporre di impianti adeguati;
+
+Medicamenti veterinari
+
+812.212.27
 
 c.
 
@@ -594,12 +648,6 @@ un’azienda, che ha concluso una convenzione Mvet con un veterinario,
 quest’ultimo funge da responsabile tecnico, sempre che abbia assolto la formazione
 supplementare.
 
-8
-
-Medicamenti veterinari
-
-812.212.27
-
 4 L’Istituto definisce il contenuto della formazione supplementare e del perfezionamento.
 
 Art. 21
@@ -630,7 +678,17 @@ sia facile da pulire.
 l’impianto prima della messa in esercizio e istruisce il detentore di animali da reddito circa la corretta utilizzazione.
 3 Sono salve le condizioni per la messa in circolazione secondo le disposizioni della
 
-legge federale del 19 marzo 19767 sulla sicurezza delle installazioni e degli apparecchi tecnici.
+legge federale del 19 marzo 197613 sulla sicurezza delle installazioni e degli apparecchi tecnici.
+
+13
+
+RS 819.1
+
+9
+
+812.212.27
+
+Sostanze terapeutiche
 
 Capitolo 3:
 Obbligo di diligenza e di comunicazione dei detentori di animali
@@ -653,18 +711,10 @@ addomesticato delle famiglie zoologiche dei Bovidi, Suidi, Camelidi, Cervidi ed
 Equidi o selvaggina tenuta in cattività ammessa per la produzione di derrate alimentari, devono confermare per scritto che:
 a.
 
-7
-
 l’animale non è stato malato né si è ferito o infortunato negli ultimi dieci
 giorni;
-RS 819.1
 
-9
-
-812.212.27
 b.
-
-Sostanze terapeutiche
 
 tutti i termini d’attesa dopo un trattamento con medicamenti veterinari sono
 scaduti.
@@ -674,7 +724,7 @@ scaduti.
 nale dei trattamenti e indicarvi per scritto il tipo di malattia o ferita.
 3 Queste indicazioni devono figurare, nel caso di animali ad unghia fessa, nel certifi-
 
-cato d’accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 19958
+cato d’accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 199514
 sulle epizoozie e, nel caso di cavalli considerati animali da reddito, nel passaporto
 equino, se esiste. Negli altri casi, i terzi devono poter identificare chiaramente
 l’animale.
@@ -683,12 +733,29 @@ Art. 24
 Particolari obblighi di diligenza nella produzione di derrate
 alimentari
 
-1 La carne, il latte, le uova e il miele nonché i prodotti che ne derivano non possono
+1
 
+La carne, il latte, le uova e il miele, nonché i prodotti che ne derivano non possono
 essere utilizzati quali derrate alimentari, fintanto che per gli animali interessati non è
 scaduto il termine d’attesa per il medicamento veterinario utilizzato. Sono fatte salve
-le disposizioni dell’articolo 20 capoverso 2 dell’ordinanza del 1° marzo 19959
-sull’igiene delle carni.
+le disposizioni dell’articolo 10 capoverso 2 dell’ordinanza del 23 novembre 200515
+concernente la macellazione e il controllo delle carni.16
+
+14
+15
+16
+
+10
+
+RS 916.401
+RS 817.190
+Nuovo testo giusta il n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e
+gli oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
+
+Medicamenti veterinari
+
+812.212.27
+
 2 Il latte raccolto prima della scadenza del termine d’attesa può essere utilizzato
 
 quale foraggio per animali da reddito. Per gli animali abbeverati, ogni utilizzazione
@@ -708,12 +775,6 @@ Art. 26
 Oggetto del registro
 
 Vanno iscritti a registro:
-
-8
-9
-
-10
-
 a.
 
 i medicamenti veterinari soggetti a prescrizione;
@@ -722,10 +783,8 @@ b.
 
 i medicamenti veterinari per i quali occorre rispettare un termine d’attesa;
 
-c.
-
-i medicamenti utilizzati secondo gli articoli 6 e 12;
-
+c.17 i medicamenti utilizzati secondo gli articoli 6 e 12, eccettuati quelli di cui
+all’articolo 13 capoverso 5;
 d.
 
 i medicamenti veterinari non soggetti a omologazione (art. 9 cpv. 2 LATer),
@@ -734,14 +793,7 @@ e.
 
 i medicamenti importati secondo l’articolo 7.
 
-RS 916.401
-RS 817.190
-
-Medicamenti veterinari
-
 Art. 27
-
-812.212.27
 
 Persone autorizzate a dispensare medicamenti
 
@@ -774,6 +826,17 @@ quantità rispettive di medicamenti somministrati.
 
 devono inoltre allegare la prescrizione veterinaria o, nel caso non sia necessaria una
 prescrizione, indicare il nome e l’indirizzo del destinatario.
+17
+
+Nuovo testo giusta il n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e
+gli oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
+
+11
+
+812.212.27
+
+Sostanze terapeutiche
+
 4 Chi dispensa medicamenti secondo l’articolo 26 deve conservare in ordine crono-
 
 logico i bollettini di consegna di tutti i medicamenti acquistati nonché i documenti
@@ -823,13 +886,6 @@ il nome della persona autorizzata a dispensare medicamenti che ha prescritto, di
 
 distruzione di medicamenti secondo l’articolo 26, ad annotare in maniera chiara le
 seguenti indicazioni:
-
-11
-
-812.212.27
-
-Sostanze terapeutiche
-
 a.
 
 la data;
@@ -855,6 +911,12 @@ Durata di conservazione
 scrizione di foraggi medicinali e premiscele di medicamenti vanno conservati durante tre anni, ma almeno sino alla conclusione di una procedura in corso.
 2 Sono fatti salvi termini di conservazione più lunghi secondo altri testi legislativi.
 
+12
+
+Medicamenti veterinari
+
+812.212.27
+
 Capitolo 5: Esecuzione
 Sezione 1: Controllo
 Art. 30
@@ -878,8 +940,6 @@ c.
 aziende con animali da reddito.
 
 2 Essi possono in particolare:
-
-12
 
 a.
 
@@ -905,16 +965,10 @@ foraggi;
 
 e.
 
-mettere al sicuro, sequestrare, custodire ufficialmente all’indirizzo
-dell’autorità competente o distruggere medicamenti veterinari nocivi per la
-salute, vietati, non conformi alle prescrizioni della legislazione sugli agenti
-terapeutici o acquisiti illecitamente;
-
-Medicamenti veterinari
+mettere al sicuro, sequestrare, custodire ufficialmente all’indirizzo dell’autorità competente o distruggere medicamenti veterinari nocivi per la salute,
+vietati, non conformi alle prescrizioni della legislazione sugli agenti terapeutici o acquisiti illecitamente;
 
 f.
-
-812.212.27
 
 controllare aziende e persone che riforniscono i detentori di animali da reddito di prodotti per il trattamento e la cura di animali.
 
@@ -927,7 +981,13 @@ medicamenti veterinari consegnati ai singoli acquirenti nel loro settore di cont
 Servizio d’accreditamento svizzero (SAS) e gli organi di controllo, l’Istituto fissa in
 una direttiva tecnica forma e contenuto dei controlli. Con gli uffici federali competenti provvede a far sì che i controlli effettuati in virtù della presente ordinanza siano
 coordinati con i controlli nel settore di competenza di questi uffici.
+
+13
+
+812.212.27
 Art. 31
+
+Sostanze terapeutiche
 
 Frequenza dei controlli
 
@@ -988,12 +1048,7 @@ sulle denunce penali depositate.
 
 2 L’Istituto valuta i rapporti e li pubblica in forma adeguata.
 
-13
-
-812.212.27
 Art. 34
-
-Sostanze terapeutiche
 
 Requisiti posti agli organi di controllo
 
@@ -1001,14 +1056,26 @@ Requisiti posti agli organi di controllo
 
 presente ordinanza devono disporre di un sistema di gestione della qualità secondo
 norme internazionali riconosciute ed essere accreditati conformemente all’ordinanza
-del 17 giugno 199610 sull’accreditamento e sulla designazione.
+del 17 giugno 199618 sull’accreditamento e sulla designazione.
 2 Gli ispettori devono disporre, nel loro settore specifico, di una qualifica sufficiente
 
 e di esperienza; devono inoltre perfezionarsi costantemente.
 3 Gli ispettori devono essere indipendenti dalle aziende che ispezionano. Nei casi di
 
-cui all’articolo 10 della legge federale del 20 dicembre 196811 sulla procedura
+cui all’articolo 10 della legge federale del 20 dicembre 196819 sulla procedura
 amministrativa devono ricusarsi.
+
+18
+19
+
+14
+
+RS 946.512
+RS 172.021
+
+Medicamenti veterinari
+
+812.212.27
 
 Sezione 2:
 Requisiti in materia di trattamento di dati sul consumo di medicamenti
@@ -1048,20 +1115,7 @@ autonomamente dati personali.
 
 rilevati.
 4 I dati possono essere pubblicati in forma anonima.
-5 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199212 sulla protezione dei dati.
-10
-11
-12
-
-14
-
-RS 946.512
-RS 172.021
-RS 235.1
-
-Medicamenti veterinari
-
-812.212.27
+5 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199220 sulla protezione dei dati.
 
 Capitolo 6: Disposizioni finali
 Art. 37
@@ -1075,21 +1129,24 @@ Modifica dell’allegato 2
 
 Il Dipartimento dell’interno adegua regolarmente l’allegato 2 allo stato attuale della
 tecnica e della scienza.
+
+20
+
+RS 235.1
+
+15
+
+812.212.27
 Art. 39
+
+Sostanze terapeutiche
 
 Disposizione transitoria
 
-1I
-
-Cantoni possono continuare a esercitare le loro attività d’ispezione finché
-l’Istituto non prende una decisione in merito al riconoscimento degli ispettorati.
-
+1 ...21
 2 Gli organi di controllo devono soddisfare i requisiti di cui all’articolo 34 al più
 tardi entro cinque anni dall’entrata in vigore della presente ordinanza.
-3 Sino all’adozione di requisiti specifici in materia di omologazione, le disposizioni
-
-sull’obbligo di tenere un registro e sulla documentazione si applicano anche ai
-medicamenti veterinari della medicina complementare.
+3 ...22
 4 Le premiscele di medicamenti, la cui informazione sul medicamento non contiene
 
 indicazioni sull’idoneità della miscela nel processo di lavorazione previsto (art. 19
@@ -1111,12 +1168,19 @@ Entrata in vigore
 
 2006.
 
-15
+21
+22
+
+16
+
+Abrogato dal n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e gli
+oggetti d’uso, con effetto al 1° gen. 2006 (RS 817.02).
+Abrogato dal n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e gli
+oggetti d’uso, con effetto al 1° gen. 2006 (RS 817.02).
+
+Medicamenti veterinari
 
 812.212.27
-
-Sostanze terapeutiche
-
 Allegato 1
 (art. 10 cpv. 2)
 
@@ -1178,11 +1242,11 @@ rio per almeno tre anni.
 2 Il veterinario deve conservare le copie di questi documenti nella documentazione
 
 di cui all’articolo 27 capoverso 2. Vanno pure iscritte ulteriori visite dell’azienda.
-16
+17
 
 812.212.27
 
-Medicamenti veterinari
+Sostanze terapeutiche
 
 Allegato 2
 (art. 12–14)
@@ -1273,13 +1337,13 @@ orale
 orale
 orale
 
-Osservazioni
+18
 
-17
+Osservazioni
 
 812.212.27
 
-Sostanze terapeutiche
+Medicamenti veterinari
 
 Sostanza attiva
 
@@ -1416,13 +1480,13 @@ D
 
 orale, parenterale
 
-18
-
 Osservazioni
+
+19
 
 812.212.27
 
-Medicamenti veterinari
+Sostanze terapeutiche
 
 Sostanza attiva
 
@@ -1553,17 +1617,17 @@ standardizzati)
 Semi di trigonella
 Simeticone (Dimeticone)
 
+20
+
 Osservazioni
 
 Per la profilassi
 della mastite
 nelle vacche
 
-19
-
 812.212.27
 
-Sostanze terapeutiche
+Medicamenti veterinari
 
 Sostanza attiva
 
@@ -1695,20 +1759,21 @@ antitussivi e parenterale
 come parasimpatolitico
 Per applicazione intramammaria; termine d’attesa
 conformemente
-all’omologazione di Swissmedic
+all’omologazione di
+Swissmedic
 Disinfettante per pesci;
 termine d’attesa conformemente all’omologazione di
 Swissmedic
 Come stimolante dell’appetito a scopi terapeutici nei
 bovini
 
-20
-
 parenterale
+
+21
 
 812.212.27
 
-Medicamenti veterinari
+Sostanze terapeutiche
 
 Sostanza attiva
 
@@ -1831,6 +1896,8 @@ D
 
 parenterale
 
+22
+
 parenterale
 
 Osservazioni
@@ -1860,11 +1927,9 @@ Anestetico; termine di attesa
 conformemente all’omologazione di Swissmedic
 Rilassante uterino
 
-21
-
 812.212.27
 
-Sostanze terapeutiche
+Medicamenti veterinari
 
 Sostanza attiva
 
@@ -1884,7 +1949,8 @@ parenterale
 
 Anestetico locale; termine
 d’attesa conformemente
-all’omologazione di Swissmedic
+all’omologazione di
+Swissmedic
 
 Manganese come
 V
@@ -1947,11 +2013,18 @@ D
 
 orale
 
+Antidolorifico e anestetico
+per equini; termine d’attesa
+conformemente all’omologazione di Swissmedic
+Antimicotico per bovini ed
+equini
+
 Termine d’attesa conformemente all’omologazione di
 Swissmedic
 Anestetico; termine d’attesa
 conformemente
-all’omologazione di Swissmedic
+all’omologazione di
+Swissmedic
 
 intrauterino, topico
 intraoculare
@@ -1966,7 +2039,8 @@ antibiotici alla penicillina
 parenterale
 Luteolisi; termine d’attesa
 conformemente
-all’omologazione di Swissmedic
+all’omologazione di
+Swissmedic
 
 Prostaglandina F2 alfa e
 analoghe:
@@ -1996,21 +2070,15 @@ V
 orale, parenterale,
 topico
 
-22
-
-Antidolorifico e anestetico
-per equini; termine d’attesa
-conformemente all’omologazione di Swissmedic
-Antimicotico per bovini ed
-equini
-
 Antelmintico per equini;
 termine d’attesa conformemente all’omologazione di
 Swissmedic
 
+23
+
 812.212.27
 
-Medicamenti veterinari
+Sostanze terapeutiche
 
 Sostanza attiva
 
@@ -2037,7 +2105,8 @@ orale, topico
 Sedativo e preanestetico per
 equini; termine d’attesa
 conformemente
-all’omologazione di Swissmedic
+all’omologazione di
+Swissmedic
 Esclusa la somministrazione
 orale per vacche in
 lattazione
@@ -2076,29 +2145,28 @@ Ai
 
 topico
 
+24
+
 Anestetico locale;
 termine d’attesa conformemente all’omologazione di
 Swissmedic
 Termine d’attesa conformemente all’omologazione di
 Swissmedic
 
-23
+Medicamenti veterinari
 
 812.212.27
-
-Sostanze terapeutiche
-
 Allegato 3
 (art. 37)
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 17 ottobre 200113 sui medicamenti
+1. Ordinanza del 17 ottobre 200123 sui medicamenti
 Art. 29 cpv. 3
 ...
 
-2. Ordinanza del 1° marzo 199514 sull’igiene delle carni
+2. Ordinanza del 1° marzo 199524 sull’igiene delle carni
 Ingresso
 ...
 Art. 13
@@ -2109,19 +2177,71 @@ Art. 18a
 Abrogato
 Art. 20
 ...
-
 Art. 47 cpv. 2
 Abrogato
 
-3. Ordinanza del 27 giugno 199515 sulle epizoozie
-Art. 302 cpv. 3 lett. c
-Abrogata
-13
-14
-15
-
+23
 24
 
-RS 812.212.21. La modificazione qui appresso è stata inserita nell'O menzionata.
-RS 817.190. Le modificazioni qui appresso sono state inserite nell'O menzionata.
+RS 812.212.21. La modificazione qui appresso è stata inserita nell’O menzionata.
+[RU 1995 1666, 1998 1575 all. n. 1, 1999 1523 all. n.1, 2003 4955 art. 5, 2004 3079
+art. 43 cpv. 2 n.1. RU 2005 5493 all. n. 1]
+
+25
+
+812.212.27
+
+3. Ordinanza del 27 giugno 199525 sulle epizoozie
+Art. 302 cpv. 3 lett. c
+Abrogata
+
+25
+
+26
+
 RS 916.401
+
+Sostanze terapeutiche
+
+Medicamenti veterinari
+
+812.212.27
+Allegato 426
+(art. 10a)
+
+Sostanze e preparati che non possono essere somministrati ad
+animali da reddito
+Le sostanze e i preparati seguenti non possono essere somministrati ad animali da
+reddito:
+
+26
+
+a.
+
+stilbeni, loro derivati, sali ed esteri, nonché tireostatici;
+
+b.
+
+sostanze ad azione estrogena, androgena o gestagena, nonché beta-agoniste
+che favoriscono l’ingrassamento, nella misura in cui non siano accordate
+eccezioni nell’omologazione di medicamenti ad uso veterinario;
+
+c.
+
+sostanze che rendono la carne tenera («tenderizer»);
+
+d.
+
+aristolochia spp. e i suoi preparati, cloranfenicolo, cloroformio, cloropromazina, colchicina, dapsone, dimetridazolo, metronidazolo, nitrofurani (incluso
+il furazolidone), ronidazolo.
+
+Introdotto dal n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e gli
+oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
+
+27
+
+812.212.27
+
+28
+
+Sostanze terapeutiche
