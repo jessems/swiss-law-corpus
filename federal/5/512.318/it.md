@@ -4,22 +4,21 @@ sr: "512.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/680"
 title: "Ordinanza del DDPS dell' 11 dicembre 2002 sul prezzo della munizione per il tiro fuori del servizio"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/680/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-680-20030101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/680/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-680-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 512.318
 Ordinanza del DDPS
 sul prezzo della munizione per il tiro fuori del servizio
-dell’11 dicembre 2002 (Stato 24 dicembre 2002)
+dell’11 dicembre 2002 (Stato 27 dicembre 2005)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport,
-visto l’articolo 35 capoverso 2 dell’ordinanza del 27 febbraio 19911 sul tiro fuori del
-servizio (Ordinanza sul tiro),
+visto l’articolo 41 capoverso 2 dell’ordinanza del 5 dicembre 20031 sul tiro fuori
+del servizio (Ordinanza sul tiro),2
 ordina:
-
 Art. 1
 
 Prezzo di vendita della munizione per fucile e pistola
@@ -29,12 +28,20 @@ Art. 2
 
 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 1º gennaio 2003 con effetto sino al
+1 La presente ordinanza entra in vigore il 1º gennaio 2003 con effetto sino al
+
 31 dicembre 2005.
+2 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
+
+2008.3
 
 RU 2002 4204
 1
 RS 512.31
+2
+Nuovo testo giusta il n. I dell'O del DDPS del 9 dic. 2005 (RU 2005 5729).
+3
+Introdotto dal n. I dell'O del DDPS del 9 dic. 2005 (RU 2005 5729).
 
 1
 
