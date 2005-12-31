@@ -1,0 +1,162 @@
+---
+jurisdiction: "ZG"
+number: "153.2"
+title: "Verordnung über die Ämterzuteilung"
+lang: "de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/108312/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
+format: "pdf"
+---
+
+153.2
+
+Verordnung
+über die Ämterzuteilung
+vom 9. Dezember 19981)
+Der Regierungsrat des Kantons Zug,
+gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 19982),
+beschliesst:
+§1
+Zweck
+Die Verordnung bezweckt die Zuweisung der Ämter zu den einzelnen
+Direktionen.
+§2
+Direktion des Innern
+Die Direktion des Innern gliedert sich in folgende Ämter:
+1. Direktionssekretariat
+2. … 3)
+3. Grundbuchamt
+4. Vermessungsamt
+5. Sozialamt
+6. Amt für Denkmalpflege und Archäologie
+7. Kantonsforstamt
+8. Amt für Fischerei und Jagd
+GS 26, 251
+BGS 153.1
+3)
+Aufgehoben durch Änderung V betr. Aufsicht über die Stiftungen vom 14. Nov. 2005 (GS 28, 519).
+1)
+2)
+
+1
+1. 1. 2006 - 30
+
+153.2
+§3
+Direktion für Bildung und Kultur
+Die Direktion für Bildung und Kultur gliedert sich in folgende Ämter:
+1. Direktionssekretariat
+2. Amt für gemeindliche Schulen
+3. Berufsvorbereitungsschule
+4. Diplommittelschule
+5. Kantonsschule
+6. Kantonales Gymnasium Menzingen1)
+7. Amt für Berufsberatung
+8. Amt für Sport1)
+9. Amt für Kultur
+§4
+Volkswirtschaftsdirektion
+1
+Die Volkswirtschaftsdirektion gliedert sich in folgende Ämter:
+1. Direktionssekretariat
+2. Amt für Wirtschaft und Arbeit
+3. Landwirtschaftsamt
+4. Amt für Berufsbildung
+5. Gewerblich-industrielles Bildungszentrum1)
+6. Kaufmännisches Bildungszentrum1)
+7. Landwirtschaftliches Bildungs- und Beratungszentrum
+8. Arbeitslosenkasse
+9. Amt für Wohnungswesen
+10. Amt für öffentlichen Verkehr
+11. Handelsregisteramt
+12. Amt für wirtschaftliche Landesversorgung
+13. Berufsschule für Gesundheits- und Krankenpflege2)
+2
+Administrativ zugeteilt sind der Volkswirtschaftsdirektion das Konkursamt, die Ausgleichskasse Zug und die IV-Stelle des Kantons Zug.
+§5
+Baudirektion
+Die Baudirektion gliedert sich in folgende Ämter:
+1. Direktionssekretariat
+2. Amt für Raumplanung
+3. Tiefbauamt
+4. Hochbauamt
+5. Amt für Umweltschutz
+1)
+2)
+
+2
+
+Fassung gemäss Änderung vom 17. Dez. 2002 (GS 27, 611); in Kraft am 1. Jan. 2003.
+Fassung gemäss Änderung vom 8. Juni 2004 (GS 28, 107); in Kraft rückwirkend am 1. Jan. 2004.
+
+153.2
+§6
+Sicherheitsdirektion
+1
+Die Sicherheitsdirektion gliedert sich in folgende Ämter:
+1. Direktionssekretariat
+2. Kantonspolizei
+3. Amt für Ausländerfragen
+4. Amt für Straf- und Massnahmenvollzug
+5. Strafanstalt1)
+6. Amt für Feuerschutz
+7. Strassenverkehrsamt
+8. Amt für Militär
+9. Amt für Zivilschutz
+2
+Administrativ zugeteilt ist der Sicherheitsdirektion die kantonale Gebäudeversicherung.
+3
+Das Amt für Militär untersteht während der Legislaturperiode 2003/
+2006 dem Stellvertreter des Vorstehers der Sicherheitsdirektion. Dies gilt
+nicht für die Stabsstelle der Notorganisation.1)
+§7
+Gesundheitsdirektion
+1
+Die Gesundheitsdirektion gliedert sich in folgende Ämter:
+1. Direktionssekretariat
+2. Medizinalamt
+3. Ambulante Psychiatrische Dienste2)
+4. Gesundheitsamt
+5. … 2)
+6. Amt für Lebensmittelkontrolle
+7. Rettungsdienst
+8. Veterinäramt
+2
+… 2)
+§8
+Finanzdirektion
+1
+Die Finanzdirektion gliedert sich in folgende Ämter:
+1. Direktionssekretariat
+2. Finanzverwaltung
+3. Steuerverwaltung
+4. Personalamt
+5. Amt für Informatik und Organisation (AIO)3).
+Fassung gemäss Änderung vom 17. Dez. 2002 (GS 27, 611); in Kraft am 1. Jan. 2003.
+Fassung resp. Aufhebung gemäss Änderung vom 8. Juni 2004 (GS 28, 107); in Kraft rückwirkend am 1. Jan.
+2004.
+3)
+Fassung gemäss Änderung vom 6. April 2004 (GS 28, 73); in Kraft am 1. Mai 2004.
+1)
+2)
+
+3
+1. 1. 2006 - 30
+
+153.2
+2
+Administrativ zugeteilt sind der Finanzdirektion die Pensionskasse und
+die Finanzkontrolle, die im Übrigen dem Regierungsrat direkt unterstellt ist.
+
+§9
+Staatskanzlei
+Die Staatskanzlei umfasst:
+1. Kanzlei
+2. Staatsarchiv
+§ 10
+Inkrafttreten
+Diese Verordnung tritt gleichzeitig mit dem Organisationsgesetz am
+1. Januar 1999 in Kraft.
+
+4
