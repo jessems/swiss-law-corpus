@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.143"
 title: "Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/91706/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/91708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18401"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Teuerungsanpassung
 
 1. Januar 2004.
 
-1/2006
+1/2007
 
 1
 
@@ -81,24 +81,37 @@ Supervision:
 Zentralfonds: 50 %, Kirchgemeinde: 50 %
 c. für übrige Kurse und Supervision:
 Zentralfonds: 30 %, Kirchgemeinde: 50 bis 70 %
-2. Verpflegung und Unterkunft:
-Kursteilnehmende leisten einen Selbstbehalt von Fr. 35.– pro Kurstag.
-Der Restbetrag, höchstens aber Fr. 130.– für die Vollpension pro Tag,
-wird aufgeteilt wie die reinen Kurskosten.
-2
-Kursteilnehmende übernehmen die Kosten für Reise und Kursmaterial.
+d. 2) für Overheadkosten, die von den Trägerkirchen der
+Vereinbarung über die Weiterbildung für Pfarrerinnen und
+Pfarrer in der Schweiz den Kursteilnehmenden in Rechnung
+gestellt werden:
+Zentralfonds: 70 %
 
 1) Fassung gemäss Verordnung vom 24. November 2003, in Kraft gesetzt auf den
 
 1. Januar 2004.
 
+2) Fassung gemäss Verordnung vom 26. Juni 2006, rückwirkend in Kraft gesetzt
+
+auf den 1. Januar 2006.
+
 2
 
-1/2006
+1/2007
 
 Entschädigungen in der Evangelischen Landeskirche - V der Synode
 
 187.143
+
+2.
+
+Verpflegung und Unterkunft:
+Kursteilnehmende leisten einen Selbstbehalt von Fr. 35.– pro Kurstag.
+Der Restbetrag, höchstens aber Fr. 130.– für die Vollpension pro Tag,
+wird aufgeteilt wie die reinen Kurskosten.
+1)1bis Absatz 1 Ziffer 1 litera d gilt bis 31. Dezember 2007.
+2
+Kursteilnehmende übernehmen die Kosten für Reise und Kursmaterial.
 
 4. Abgeltung von Leistungen zwischen Kirchgemeinden
 § 6
@@ -133,32 +146,21 @@ Jeder weitere Gottesdienst am gleichen Tag
 2. Jugendgottesdienst
 Jeder weitere Jugendgottesdienst am gleichen Tag
 3. Ordination / Installation
-4. Trauung (inklusive Kasualgespräche)
-5. Abdankung (inklusive Kasualgespräche)
-6. Konfirmationsunterricht, Einzellektion
 
 Fr.0200.–
 Fr.0140.–
 Fr.0120.–
 Fr.0080.–
 Fr.0200.–
-Fr.0250.–
-Fr.0250.–
-Fr.0070.–
 
 Pfarramtliche
 Stellvertretung
 
-6. Tätigkeit in Sitzungen
-§ 9
-1
-Die Sitzungsgelder richten sich nach folgenden Ansätzen:
-Tarif A: 1/1 Tag (über 5 Std.) Fr. 140.– 1/2 Tag (bis 5 Std.) Fr. 95.–
-Tarif B: 1/1 Tag (über 5 Std.) Fr. 110.– 1/2 Tag (bis 5 Std.) Fr. 80.–
+1) Fassung gemäss Verordnung vom 26. Juni 2006, rückwirkend in Kraft gesetzt
 
-1/2006
+auf den 1. Januar 2006.
 
-Sitzungsgelder
+1/2007
 
 3
 
@@ -166,12 +168,20 @@ Sitzungsgelder
 
 Entschädigungen in der Evangelischen Landeskirche - V der Synode
 
-Zwei Halbtagessitzungen am gleichen Tag und in der gleichen Gemeinde
-gelten als Ganztagessitzung. Aktenstudium gehört zum Kommissionsauftrag.
-3
-Sitzungsgelder werden nur an die im Protokoll aufgeführten Teilnehmenden ausgerichtet. Der Aktuar oder die Aktuarin der entsprechenden
-Kommission führt eine Präsenzliste.
-2
+4.
+5.
+6.
+
+Trauung (inklusive Kasualgespräche)
+Abdankung (inklusive Kasualgespräche)
+Konfirmationsunterricht, Einzellektion
+
+Fr.0250.–
+Fr.0250.–
+Fr.0070.–
+
+6. Tätigkeit in Sitzungen
+Sitzungsgelder
 
 Tarif A
 
@@ -180,9 +190,17 @@ Tarif B
 Präsidialzulage,
 Protokollführung
 
-Berichte,
-Referate
-
+§ 9
+1
+Die Sitzungsgelder richten sich nach folgenden Ansätzen:
+Tarif A: 1/1 Tag (über 5 Std.) Fr. 140.– 1/2 Tag (bis 5 Std.) Fr. 95.–
+Tarif B: 1/1 Tag (über 5 Std.) Fr. 110.– 1/2 Tag (bis 5 Std.) Fr. 80.–
+2
+Zwei Halbtagessitzungen am gleichen Tag und in der gleichen Gemeinde
+gelten als Ganztagessitzung. Aktenstudium gehört zum Kommissionsauftrag.
+3
+Sitzungsgelder werden nur an die im Protokoll aufgeführten Teilnehmenden ausgerichtet. Der Aktuar oder die Aktuarin der entsprechenden
+Kommission führt eine Präsenzliste.
 § 10
 Gemäss Tarif A werden entschädigt:
 1. Mitglieder des Kirchenrates für Sitzungen oder Delegationen soweit
@@ -198,10 +216,24 @@ Gemäss Tarif B werden entschädigt:
 § 12
 Wer eine Sitzung der Synode leitet oder deren Protokoll erstellt, erhält
 eine Zulage von zwei Sitzungsgeldern gemäss § 9 Tarif B.
-2
+1
+
+1) Fassung gemäss Verordnung vom 24. November 2003, in Kraft gesetzt auf den
+
+1. Januar 2004.
+
+4
+
+1/2007
+
+Entschädigungen in der Evangelischen Landeskirche - V der Synode
+
+187.143
+
 Wer eine Sitzung des Synodalbüros, einer Kommission oder Arbeitsgruppe vorbereitet und leitet oder deren Protokoll erstellt, erhält eine
 Zulage von einem halben Sitzungsgeld gemäss § 9 Tarif B.
-1
+
+2
 
 § 13
 Besondere Entschädigungen für Aktenstudium, Berichte oder Referate:
@@ -212,19 +244,11 @@ Berichterstattung, Jahrespauschale
 Fr.01000.–
 3. Für besondere Aufträge oder Referate legt der Kirchenrat die Entschädigung fest.
 
-1) Fassung gemäss Verordnung vom 24. November 2003, in Kraft gesetzt auf den
+Berichte,
+Referate
 
-1. Januar 2004.
-
-4
-
-1/2006
-
-Entschädigungen in der Evangelischen Landeskirche - V der Synode
-
-187.143
-
-6a. Entschädigung Rekurs- und Beschwerdekommission 1)
+6a. Entschädigung Rekurs- und
+Beschwerdekommission 1)
 § 13bis 1)
 1
 Die Mitglieder der Rekurs- und Beschwerdekommission haben
@@ -251,6 +275,18 @@ In diesen Ansätzen ist die Büroentschädigung inbegriffen.
 Rekurs- und
 Beschwerdekommission
 
+1) Fassung gemäss Verordnung vom 24. November 2003, in Kraft gesetzt auf den
+
+1. Januar 2004.
+
+1/2007
+
+5
+
+187.143
+
+Entschädigungen in der Evangelischen Landeskirche - V der Synode
+
 § 13ter 1)
 Der Aktuar oder die Aktuarin erstellt die Abrechnung für die Entschädigung sämtlicher Mitglieder der Kommission. Diese wird durch den
 Präsidenten oder die Präsidentin visiert und dem Kirchenrat weiter
@@ -258,6 +294,9 @@ geleitet.
 
 6b. Entschädigung Tätigkeit der Dekane und
 Dekaninnen 1)
+Dekane und
+Dekaninnen
+
 § 13quater 1)
 1
 Die Dekane und Dekaninnen werden für ihre Tätigkeit mit einer
@@ -267,26 +306,8 @@ der Dekan oder die Dekanin ein 100 %-Pfarramt oder -Diakonenamt innehat, geht di
 Dem Dekan oder der Dekanin steht für die Spesen (inkl. Fahrspesen und
 Porti) eine Jahrespauschale von Fr. 500.– zu.
 
-Dekane und
-Dekaninnen
-
-1) Fassung gemäss Verordnung vom 24. November 2003, in Kraft gesetzt auf den
-
-1. Januar 2004.
-
-1/2006
-
-5
-
-187.143
-
-Entschädigungen in der Evangelischen Landeskirche - V der Synode
-
 7. Reiseentschädigungen
 Fahrtentschädigung
-
-Unterkunft und
-Verpflegung
 
 § 14
 Für Reisen zum Sitzungs- oder Tätigkeitsort wird eine Fahrtentschädigung nach folgenden Ansätzen ausgerichtet:
@@ -295,6 +316,17 @@ Bahn / Post:
 1/1 Billet 2. Klasse für einzelne Fahrten pro Jahr
 Auto:
 Fr. –.60 pro km für unvermeidliche Autofahrten
+
+1) Fassung gemäss Verordnung vom 24. November 2003, in Kraft gesetzt auf den
+
+1. Januar 2004.
+
+6
+
+1/2007
+
+Entschädigungen in der Evangelischen Landeskirche - V der Synode
+
 § 15
 Bei ausserkantonalen Verpflichtungen werden für Unterkunft und Verpflegung ausgerichtet:
 Übernachtung / Frühstück: Effektive Kosten, maximal
@@ -302,18 +334,22 @@ Fr.0130.–
 Pro Hauptmahlzeit
 Fr.0025.–
 
+187.143
+
+Unterkunft und
+Verpflegung
+
 8. Übergangs- und Schlussbestimmungen
 § 16 1)
 § 17 2)
-
-Inkraftsetzung
-
 § 18
 Diese Verordnung tritt auf den 1. Januar 2002 in Kraft.
+
+Inkraftsetzung
 
 1) Ersetzt durch die Anstellungsrichtlinien vom 24. November 2003.
 2) Aufhebung bisherigen Rechtes, ABl. 2001, Seite 2791.
 
-6
+1/2007
 
-1/2006
+7
