@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "637.20"
 title: "Loi concernant la répartition de la part du canton au produit de l'impôt fédéral direct"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/57465/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/57468/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10880"
 format: "pdf"
 ---
@@ -16,52 +16,31 @@ juin
 
 Loi
 concernant la répartition de la part du canton
-au produit de l'impôt fédéral direct
+au produit de l'impôt fédéral direct (LRIFD)
 
-Tiré à part
-de janvier 2001
+Etat au
+er
+1 janvier 2006
+
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 10 mai 1995,
 décrète:
 
-Article premier1) Le produit net, frais déduits, de la part du canton à
-l'impôt fédéral direct est réparti chaque année comme suit:
-a) 97% à l'Etat;
-b) 3% au fonds de compensation destiné à venir en aide aux communes
-dont la situation financière est difficile.
+Article premier1) Le produit net, frais déduits, de la part du canton à l'impôt
+fédéral direct est réparti chaque année comme suit:
+a) 96% à l'Etat;
+b) 3% au fonds d'aide aux communes;
+c) 1% au même fonds, pour financer la péréquation verticale des ressources
+en faveur des communes.
 Art. 22)
 Art. 33)
-
 Art. 4 L'article 2, lettre a, de la loi concernant la création et l'utilisation du
-fonds de compensation destiné à venir en aide aux communes dont la
-situation financière est difficile, du 20 mars 19514), est abrogé et remplacé
-par la disposition suivante:
-Art. 2
-
-5)
-
-Art. 5 Le décret concernant la répartition de la part du canton au produit
-de l'impôt fédéral pour la défense nationale, du 24 avril 19676), est abrogé.
-o
-
-FO 1995 N 51
-1)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-2)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-3)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-4)
-RSN 172.41
-5)
-Texte inséré dans ladite loi
-6)
-RLN III 818
-
-1
-
-637.20
-
+fonds de compensation destiné à venir en aide aux communes dont la situation
+financière est difficile, du 20 mars 19514), est abrogé et remplacé par la
+disposition suivante:
+Art. 2 5)
+Art. 5 Le décret concernant la répartition de la part du canton au produit de
+l'impôt fédéral pour la défense nationale, du 24 avril 19676), est abrogé.
 Art. 6
 
 1
@@ -74,11 +53,35 @@ Elle entre en vigueur avec effet au 1er janvier 1996.
 
 3
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son
-exécution.
+Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d'Etat le 23 août 1995.
-er
-L'entrée en vigueur est fixée avec effet au 1 janvier 1996.
+FO 1995 No 51
+1)
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49) et L du 24 janvier 2006 (FO 2006 N° 9) avec
+effet rétroactif au 1er janvier 2006
+2)
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+3)
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+4)
+RSN 172.41
+5)
+Texte inséré dans ladite L
+6)
+RLN III 818
+
+1
+
+637.20
+L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
+
+Disposition transitoire à la modification du 24 janvier 20067)
+Pour l'année 2006, l'attribution prévue à l'article premier, lettre c, n'est pas
+effectuée. Elle est prélevée sur le fonds d'aide aux communes.
+
+7)
 
 2
+
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
