@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.29"
 title: "Convention collective de travail pour les métiers de la serrurerie et constructions métalliques dans le canton de Genève"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/177324/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/177325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31592"
 format: "pdf"
 ---
@@ -246,29 +246,29 @@ Une pause de 10 minutes est accordée le matin à 9 h sur le lieu de travail.
 III. SALAIRES ET INDEMNITES DIVERSES
 Art. 3.01
 
-Salaires
+Salaires(1)
 
 Le salaire est payé à l'heure. Il est fixé, au plus tard, après un mois d'essai. Si un accord n'intervient pas, les salaires minimaux indiqués ci-après sont obligatoirement applicables.
 Les salaires minimaux sont fixés comme suit :
 Travailleur détenteur du certificat de capacité professionnelle :
 Pendant la 1 re année après la fin de l'apprentissage
 
-24,80 F
+25,22 F
 
 Pendant la 2 e année après la fin de l'apprentissage
 
-25,32 F
+25,74 F
 
 Dès la 3 e année après la fin de l'apprentissage
 
-26,65 F
+27,07 F
 
 Aide monteur
 
-22,63 F
+23,05 F
 
-(Valeur au 01.01.2005)
-Les salaires effectifs sont augmentés de 50 F par mois dès le 1 er janvier 2005.
+(Valeur au 01.01.2006)
+Les salaires effectifs sont augmentés de 72 F par mois dès le 1 er janvier 2006.
 Si pour une raison valable un monteur ne pouvait exécuter un travail suffisant, le salaire serait établi par la Commission paritaire prévue à l'article 6.01.
 Le travail à la tâche est interdit. Des dérogations à ce principe peuvent être admises par la Commission paritaire.
 Aucune dérogation de salaire ne peut intervenir si les travailleurs au montage doivent occasionnellement travailler à l'atelier ou au magasin.
@@ -1432,6 +1432,9 @@ canton de Genève
 
 01.01.2005
 
-Modifications : néant
+22.03.2006
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+01.01.2006
+
+Modification :
+1. n.t. : 3.01
