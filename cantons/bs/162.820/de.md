@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.820"
 title: "Verordnung betreffend die Anstellungsbedingungen der Assistenzärztinnen und Assistenzärzte und der Oberärztinnen und Oberärzte an staatlichen Spitälern und in Dienststellen der kantonalen Verwaltung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/14429/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/14430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3454"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ SG 162.100.
 SG 164.100.
 
 1
-1. 1. 2005 69
+1. 1. 2006 72
 
 162.820
 
@@ -123,7 +123,7 @@ Ausgenommen bleiben Entschädigungen für die Teilnahme am Unterricht der Berufs
 § 12 Abs. 1: Verweis redaktionell berichtigt.
 
 3
-1. 1. 2005 69
+1. 1. 2006 72
 
 162.820
 
@@ -214,7 +214,7 @@ nach den Erfordernissen des Betriebes über die Einreichung von Dispensationsges
 § 16: Diese V ist aufgehoben. Massgebend ist jetzt die Ferien- und Urlaubsverordnung vom 6. 7. 2004 (SG 162.410).
 
 5
-1. 1. 2005 69
+1. 1. 2006 72
 
 162.820
 
@@ -276,23 +276,23 @@ Fr.
 7
 8
 
-74 448
-80 142
-86 373
-90 297
-94 224
-98 151
-102 078
-105 999
+75'045
+80'784
+87'063
+91'020
+94'977
+98'937
+102'894
+106'848
 
-80 652.––
-86 820.50
-93 570.75
-97 821.75
-102 076.––
-106 330.25
-110 584.50
-114 832.25
+81'298.75
+87'516.00
+94'318.25
+98'605.00
+102'891.75
+107'181.75
+111'468.50
+115'752.00
 
 Lohnskala für stellvertretende Oberärzte
 Ansatz
@@ -315,25 +315,25 @@ Fr.
 8
 9
 
-109 617
-114 183
-118 749
-123 318
-126 744
-130 170
-132 450
-134 736
-137 019
+110'493
+115'095
+119'700
+124'305
+127'758
+131'211
+133'509
+135'813
+138'114
 
-118 751.75
-123 698.25
-128 644.75
-133 594.50
-137 306.––
-141 017.50
-143 487.50
-145 964.––
-148 437.25
+119'700.75
+124'686.25
+129'675.00
+134'663.75
+138'404.50
+142'145.25
+144'634.75
+147'130.75
+149'623.50
 
 Lohnskala für Oberärzte
 Ansatz
@@ -356,29 +356,29 @@ Fr.
 8
 9
 
-114 183
-118 749
-123 318
-126 744
-130 170
-132 450
-134 736
-137 019
-139 302
+115'095
+119'700
+124'305
+127'758
+131'211
+133'509
+135'813
+138'114
+140'415
 
-123 698.25
-128 644.75
-133 594.50
-137 306.––
-141 017.50
-143 487.50
-145 964.––
-148 437.25
-150 910.50
+124'686.25
+129'675.00
+134'663.75
+138'404.50
+142'145.25
+144'634.75
+147'130.75
+149'623.50
+152'116.25
 
 5)
 
-Anhang I in der Fassung des RRB vom 6. 1. 2004 (wirksam seit 1. 1. 2004).
+Anhang I in der Fassung des RRB vom 3. 1. 2006 (wirksam seit 1. 1. 2006).
 
 7
-1. 1. 2005 69
+1. 1. 2006 72
