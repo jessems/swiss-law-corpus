@@ -3,86 +3,70 @@ jurisdiction: "GL"
 number: "I C/12/3"
 title: "Gebührentarif zum Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/33634/de"
+version: "2006-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20C/12/3/versions/845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6847"
-format: "pdf"
+format: "lexwork"
 ---
 
 I C/12/3
-Gebührentarif zum Gesetz über das Kantons- und
-Gemeindebürgerrecht
-(Vom 24. November 1993)
+
+Gebührentarif zum Gesetz über das Kantons- und Gemeindebürgerrecht
+
+Vom 26.04.2006 (Stand 01.01.2006)
 
 Der Landrat,
-gestützt auf Artikel 30 des Gesetzes vom 2. Mai 1993 über das Kantons- und
-Gemeindebürgerrecht (Bürgerrechtsgesetz)1),
+
+gestützt auf Artikel 30 des Gesetzes vom 2. Mai 1993 über das Kantons- und Gemeindebürgerrecht (Bürgerrechtsgesetz),[^1]
+
 beschliesst:
-Art. 1
-Grundsatz
-1 Für die Aufnahme in das Bürgerrecht des Kantons und der Gemeinden ist
 
-eine Gebühr zu entrichten; dasselbe gilt für die Entlassung aus dem Bürgerrecht.
-2
-Die zu entrichtenden Gebühren richten sich nach dem Verfahrensaufwand.
-Art. 2
-Aufnahme ins Gemeindebürgerrecht
-1 Für die Aufnahme eines Kantonsbürgers oder einer Kantonsbürgerin ins
+###### Art. 1 Grundsatz
 
-Gemeindebürgerrecht erheben die Gemeinden eine Gebühr von 100 – 200
-Franken.
-2
-Die Gebühr ist vor der Erteilung des Gemeindebürgerrechts bei der
-Gemeindeverwaltung zu hinterlegen.
-Art. 3 *
-Aufnahme ins Kantons- und Gemeindebürgerrecht
-1
+<sup>1</sup> Entscheide in Bürgerrechtsangelegenheiten sind gebührenpflichtig.
 
-Für die Erteilung des Kantons- und Gemeindebürgerrechts erhebt der Kanton eine Gebühr von 300 –1200 Franken.
-2
-Die Gebühr ist vor der Erteilung des Kantonsbürgerrechts bei der Staatskasse zu hinterlegen und fällt nach Erteilung des Bürgerrechts zur Hälfte an
-die betreffende Gemeinde.
-Art. 4
-Ehrenbürgerrecht
-Für die Verleihung des Ehrenbürgerrechts werden keine Gebühren erhoben.
+<sup>2</sup> Die Gebühren richten sich nach dem Verfahrensaufwand und sind kostendeckend.
 
-1)
+<sup>3</sup> Für mit eingebürgerte, minderjährige Kinder und die Verleihung des Ehrenbürgerrechts werden keine Gebühren erhoben.
 
-GS I C/12/2
+<sup>4</sup> Für die Berechnung sind die Verhältnisse im Zeitpunkt der Gebührenfestsetzung massgebend.
 
-1. 7. 2003 – 28
+###### Art. 2 Aufnahme ins Kantons- und Gemeindebürgerrecht
 
-1
+<sup>1</sup> Für die Behandlung eines Gesuches durch den kantonalen Bürgerrechtsdienst und die betreffende Gemeinde um Erteilung des Kantons- und Gemeindebürgerrechts erhebt der Kanton eine Gebühr von maximal 2500 Franken je Person. Für Gesuche von Schweizer Bürgerinnen und Bürgern beträgt die Gebühr maximal 800 Franken je Person.
 
-I C/12/3
+<sup>2</sup> Die Gebühr ist vor der Behandlung des Gesuches um Erteilung des Kantonsbürgerrechts bei der Staatskasse zu hinterlegen. Der Anteil der betreffenden Gemeinde wird ihr nach Abschluss des Verfahrens überwiesen.
 
-Kantons- und Gemeindebürgerrecht – Gebührentarif
+###### Art. 3 Entlassung aus dem Bürgerrecht
 
-Art. 5 *
-Entlassung aus dem Bürgerrecht
-1 Für die Behandlung des Gesuches eines Kantonsbürgers oder einer Kan-
+<sup>1</sup> Für die Behandlung des Gesuches eines Kantonsbürgers oder einer Kantonsbürgerin auf Entlassung aus dem Gemeindebürgerrecht erheben die Gemeinden eine Gebühr von 100 Franken; für die Behandlung des Gesuches auf Entlassung aus dem Kantons- und Gemeindebürgerrecht erhebt der Kanton eine Gebühr von 100 Franken.
 
-tonsbürgerin auf Entlassung aus dem Gemeindebürgerrecht erheben die
-Gemeinden eine Gebühr von 100 Franken; für die Behandlung des Gesuches
-auf Entlassung aus dem Kantons- und Gemeindebürgerrecht erhebt der
-Kanton eine Gebühr von 100 Franken.
-2 Für die Behandlung eines Gesuches auf Entlassung aus dem Schweizer
-Bürgerrecht erhebt der Kanton eine Gebühr von 100 Franken.
-3
-Die Gebühr ist vor der Behandlung des Gesuches bei der Gemeindeverwaltung bzw. bei der Staatskasse zu hinterlegen.
-Art. 6
-Ausnahmen
-Die in diesem Tarif vorgesehenen Gebühren können in sozialen Härtefällen
-ermässigt oder gänzlich erlassen werden; anderseits können sie bis auf den
-doppelten Betrag erhöht werden, wenn die Behandlung des Gesuches einen
-ungewöhnlich hohen Arbeitsaufwand erfordert.
-Art. 7
-Inkrafttreten, Aufhebung bisherigen Rechts
-1 Dieser Gebührentarif tritt am 1. Januar 1994 in Kraft.
-2 Der Gebührentarif vom 17. Dezember 1975 wird damit aufgehoben.
+<sup>2</sup> Für die Behandlung eines Gesuches auf Entlassung aus dem Schweizer Bürgerrecht erhebt der Kanton eine Gebühr von 100 Franken.
 
-Aenderung des Gebührentarifs:
-LR 25. Juni 2003 (SBE 8. Bd. Heft 8 S. 488)
-Art. 3 Abs. 1, 5 in Kraft ab 1. Juli 2003
+<sup>3</sup> Die Gebühr ist vor der Behandlung des Gesuches bei der Gemeindeverwaltung bzw. bei der Staatskasse zu hinterlegen.
 
-2
+###### Art. 4 Ausnahmen
+
+<sup>1</sup> Die in diesem Tarif vorgesehenen Gebühren können in sozialen Härtefällen ermässigt oder gänzlich erlassen werden; anderseits können sie bis auf den doppelten Betrag erhöht werden, wenn die Behandlung des Gesuches einen ungewöhnlich hohen Arbeitsaufwand erfordert.
+
+###### Art. 5 Inkrafttreten, Aufhebung bisherigen Rechts
+
+<sup>1</sup> Dieser Gebührentarif tritt am 1. Januar 2006 in Kraft.
+
+<sup>2</sup> Der Gebührentarif vom 24. November 1993 wird damit aufgehoben.
+
+SBE IX/7 419
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 26.04.2006 | 01.01.2006 | Erlass | Erstfassung | SBE IX/7 419 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.04.2006 | 01.01.2006 | Erstfassung | SBE IX/7 419 |
+
+[^1]: GS I C/12/2
