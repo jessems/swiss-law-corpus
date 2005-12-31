@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Legge federale dell'8 novembre 1934 sulle banche e le casse di risparmio (Legge sulle banche, LBCR)"
 short: "LBCR"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20050101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle banche e le casse di risparmio
 952.0
 
 (Legge sulle banche, LBCR)1
-dell’8 novembre 1934 (Stato 1° giugno 2004)
+dell’8 novembre 1934 (Stato 6 dicembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 34ter, 64 e 64bis della Costituzione federale2;
@@ -79,7 +79,7 @@ fatto salvo l’articolo 2 capoverso 3.6
 5 La Banca nazionale svizzera e le centrali d’emissione di obbligazioni fondiarie
 
 soggiacciono alla presente legge soltanto in quanto quest’ultima lo disponga esplicitamente.
-Art. 1bis7
+Art. 1bis 7
 1 La Commissione delle banche può assoggettare alla legge sulle banche singoli
 
 esercenti dei sistemi di cui all’articolo 19 della legge del 3 ottobre 20038 sulla Banca
@@ -116,7 +116,7 @@ l’autorizzazione della Commissione delle banche, aprendo una succursale, un’
 
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
-Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla sulla Banca nazionale,
+Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
 in vigore dal 1° mag. 2004 (RS 951.11).
 RS 951.11
 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
@@ -150,7 +150,7 @@ c.
 le persone incaricate dell’amministrazione e direzione della banca godono di
 ottima reputazione e garantiscono un’attività irreprensibile;
 
-c.bis14 15 le persone fisiche e giuridiche che partecipano direttamente o indirettamente alla banca con almeno il 10 per cento del capitale o dei diritti di voto
+c.bis 14 15 le persone fisiche e giuridiche che partecipano direttamente o indirettamente alla banca con almeno il 10 per cento del capitale o dei diritti di voto
 o possono influenzare notevolmente in altro modo la gestione della banca
 (partecipazione qualificata), devono fornire la garanzia che tale influsso non
 viene esercitato a danno di una gestione sana e prudente;
@@ -208,12 +208,9 @@ Art. 3a23
 È considerata banca cantonale ogni banca costituita in forma di istituto o di società
 anonima mediante un atto legislativo cantonale. Il Cantone deve detenere una partecipazione superiore a un terzo del capitale e disporre di più di un terzo dei diritti di
 voto. Può garantire integralmente o in parte gli impegni della banca.
-Art. 3bis 24
-1 L’autorizzazione per l’istituzione di una banca che, organizzata secondo il diritto
-
-svizzero, è nondimeno dominata da stranieri, come anche l’autorizzazione per l’istituzione di una sede, succursale o agenzia di una banca straniera o in mano straniera e
-l’autorizzazione per la designazione di un rappresentante permanente di una banca
-estera possono inoltre soggiacere completamente o in parte alle seguenti condizioni:25
+Art. 3b24
+Se una banca fa parte di un gruppo finanziario o di un conglomerato finanziario, la
+Commissione delle banche può subordinare il rilascio dell’autorizzazione all’esistenza di una sorveglianza consolidata adeguata da parte di un’autorità di sorveglianza dei mercati finanziari.
 
 18
 19
@@ -223,7 +220,6 @@ estera possono inoltre soggiacere completamente o in parte alle seguenti condizi
 23
 
 24
-25
 
 4
 
@@ -240,16 +236,137 @@ Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609). Nuovo testo giusta il n. I della LF del 22 apr. 1999,
 in vigore dal 1° ott. 1999 (RU 1999 2405 2407; FF 1998 3007 ). Vedi anche le disp. fin.
 di questa modificazione alla fine del presente testo.
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 2109 2110; FF 1994 IV 923).
+Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 2006 (RS 961.01).
 
 Banche e casse di risparmio - LF
 
 952.0
 
-a.26 garanzia della reciprocità da parte degli Stati nei quali hanno domicilio o
+Art. 3c25
+1 Due o più imprese sono considerate gruppo finanziario se:
+
+a.
+
+almeno una è attiva come banca o commerciante di valori mobiliari;
+
+b.
+
+operano prevalentemente nel settore finanziario; e
+
+c.
+
+formano un’unità economica o a causa di altre circostanze si può presumere
+che una o più imprese sottoposte alla sorveglianza individuale sono giuridicamente obbligate o di fatto costrette a sostenere altre società del gruppo.
+
+2 È considerato conglomerato finanziario dominato dal settore bancario o da quello
+del commercio di valori mobiliari un gruppo finanziario ai sensi del capoverso 1 che
+opera prevalentemente nel settore bancario o in quello del commercio dei valori
+mobiliari e comprende almeno un’impresa di assicurazione di notevole importanza
+economica.
+
+Art. 3d26
+1 La Commissione delle banche può assoggettare alla sorveglianza di gruppi o di
+
+conglomerati un gruppo finanziario o un conglomerato finanziario dominato dal
+settore bancario o da quello del commercio di valori mobiliari se esso:
+a.
+
+gestisce in Svizzera una banca organizzata secondo il diritto svizzero o un
+commerciante di valori immobiliari; oppure
+
+b.
+
+è effettivamente diretto a partire dalla Svizzera.
+
+2 Se altre autorità svizzere o estere rivendicano contemporaneamente la sorveglianza
+
+integrale o parziale del gruppo finanziario o del conglomerato finanziario, la Commissione delle banche, salvaguardando le sue competenze, si accorda con tali autorità sulle competenze, le modalità e l’oggetto della sorveglianza di gruppi o di conglomerati. Prima di pronunciarsi, consulta le imprese del gruppo finanziario o del
+conglomerato finanziario incorporate in Svizzera.
+Art. 3e27
+1 La sorveglianza di gruppi da parte della Commissione delle banche è esercitata a
+
+titolo complementare rispetto alla sorveglianza individuale di una banca.
+2 La sorveglianza di conglomerati da parte della Commissione delle banche è eserci-
+
+tata a titolo complementare rispetto alla sorveglianza individuale di una banca o di
+un’impresa di assicurazione e rispetto alla sorveglianza di gruppi finanziari o assicurativi da parte delle autorità di sorveglianza competenti nel caso specifico.
+
+25
+26
+27
+
+Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 2006 (RS 961.01).
+Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 2006 (RS 961.01).
+Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 2006 (RS 961.01).
+
+5
+
+952.0
+
+Credito
+
+Art. 3f28
+1 Le persone incaricate della gestione, da un lato, e quelle responsabili della direzio-
+
+ne generale, della sorveglianza e del controllo del gruppo finanziario o del conglomerato finanziario, dall’altra, devono godere di buona reputazione e offrire garanzia
+di un’attività irreprensibile.
+2 Il gruppo finanziario o il conglomerato finanziario dev’essere organizzato in modo
+
+da essere in grado, in particolare, di individuare, limitare e controllare tutti i rischi
+essenziali.
+Art. 3g29
+1 La Commissione delle banche è autorizzata a emanare, per i gruppi finanziari,
+
+prescrizioni concernenti i fondi propri, la liquidità, la ripartizione dei rischi, le poste
+rischio interne al gruppo e la contabilità.
+2 La Commissione delle banche è autorizzata a emanare, per i conglomerati finanzia-
+
+ri dominati dal settore bancario o da quello del commercio di valori mobiliari, prescrizioni concernenti i fondi propri, la liquidità, la ripartizione dei rischi, le poste
+rischio interne al gruppo e la contabilità oppure a stabilirle nel singolo caso. Per
+quanto concerne i fondi propri necessari, essa considera le regole vigenti nel settore
+finanziario e assicurativo nonché l’importanza relativa dei due settori all’interno del
+conglomerato finanziario e i rischi connessi.
+Art. 3h30
+1 I gruppi finanziari e i conglomerati finanziari devono disporre di un ufficio di
+
+revisione esterno riconosciuto, indipendente e qualificato. La Commissione delle
+banche disciplina le esigenze specifiche inerenti all’ufficio di revisione e al contenuto del rapporto di revisione.
+2 La Commissione delle banche può incaricare l’ufficio di revisione esterno o terzi
+
+qualificati di eseguire controlli particolari. Le spese sono a carico delle imprese del
+gruppo finanziario o del conglomerato finanziario incorporate in Svizzera.
+3 Le imprese del gruppo finanziario o del conglomerato finanziario e i loro organi
+devono fornire e produrre alla Commissione delle banche tutte le informazioni e i
+documenti di cui essa necessita per adempiere il suo compito.
+
+28
+29
+30
+
+6
+
+Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 2006 (RS 961.01).
+Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 2006 (RS 961.01).
+Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 2006 (RS 961.01).
+
+Banche e casse di risparmio - LF
+
+952.0
+
+Art. 3bis 31
+1 L’autorizzazione per l’istituzione di una banca che, organizzata secondo il diritto
+
+svizzero, è nondimeno dominata da stranieri, come anche l’autorizzazione per l’istituzione di una sede, succursale o agenzia di una banca straniera o in mano straniera e
+l’autorizzazione per la designazione di un rappresentante permanente di una banca
+estera possono inoltre soggiacere completamente o in parte alle seguenti condizioni:32
+a.33 garanzia della reciprocità da parte degli Stati nei quali hanno domicilio o
 sede gli stranieri che detengono partecipazioni qualificate, sempre che non vi
 si oppongano obblighi internazionali di diverso tenore;
 b.
@@ -259,23 +376,21 @@ banca né lo lasci presumere;
 
 c.
 
-...27
+...34
 
-1bis Se la banca fa parte di un gruppo operante nel settore finanziario, l’autorizza-
-
-zione può essere subordinata alla condizione che la stessa sia sottoposta a vigilanza
-adeguata e consolidata da parte di autorità straniere di vigilanza e sia titolare di
-un’autorizzazione, rilasciata da quest’ultime, per l’esercizio dell’attività bancaria.28
+1bis Se una banca fa parte di un gruppo finanziario o di un conglomerato finanziario,
+la Commissione delle banche può subordinare il rilascio dell’autorizzazione al
+consenso delle competenti autorità di sorveglianza estere.35
 2 La banca deve dare informazioni alla Banca nazionale svizzera, quanto alla sfera
 
 d’affari e ai rapporti con l’estero.
 3 Le disposizioni del capoverso 1 si applicano alla banca organizzata secondo il
 
-diritto svizzero le cui partecipazioni qualificate straniere, dirette o indirette, ammontano a più della metà dei diritti di voto29 oppure a quella dominata in altro modo da
-stranieri.30 Si considerano straniere:
+diritto svizzero le cui partecipazioni qualificate straniere, dirette o indirette, ammontano a più della metà dei diritti di voto36 oppure a quella dominata in altro modo da
+stranieri.37 Si considerano straniere:
 a.
 
-le persone fisiche che non hanno nè la cittadinanza svizzera nè il permesso di
+le persone fisiche che non hanno né la cittadinanza svizzera né il permesso di
 residenza in Svizzera;
 
 b.
@@ -283,48 +398,50 @@ b.
 le persone giuridiche o le società di persone che hanno sede all’estero o che,
 se hanno sede in Svizzera, dominate dagli stranieri di cui alla lettera a.
 
-Art. 3ter 31
+Art. 3ter 38
 1 Le banche passate in dominio straniero devono sollecitare una autorizzazione sup-
 
 pletiva, conformemente all’articolo 3bis.
-2 È necessaria una nuova autorizzazione completiva qualora, in una banca sotto
-
-dominio straniero, vi siano modificazioni nella composizione degli stranieri con
-partecipazioni qualificate.32
-3 I membri dell’amministrazione e della direzione della banca devono informare la
-
-Commissione delle banche di tutti i fatti che inducono a presumere un dominio straniero nella banca o una modificazione nella composizione degli stranieri con partecipazioni qualificate.33
-26
-27
-28
-29
-30
 31
 32
 33
+34
+35
 
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 2109 2110; FF 1994 IV 923).
-Abrogata dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
-Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 2109 2110; FF 1994 IV 923).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
-Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
+36
+37
+38
+
 Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
 (RU 1995 2109 2110; FF 1994 IV 923).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
 (RU 1995 2109 2110; FF 1994 IV 923).
+Abrogata dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
+Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
+(RU 1995 2109 2110; FF 1994 IV 923). Nuovo testo giusta il n. II 6 dell’all. alla LF del
+17 dic. 2004 sulla sorveglianza degli assicuratori, in vigore dal 1° gen. 2006 (RS 961.01).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
+Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
+(RU 1995 246 252; FF 1993 I 609).
+Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
 
-5
+7
 
 952.0
 
 Credito
 
-Art. 3quater 34
+2 È necessaria una nuova autorizzazione completiva qualora, in una banca sotto
+
+dominio straniero, vi siano modificazioni nella composizione degli stranieri con
+partecipazioni qualificate.39
+3 I membri dell’amministrazione e della direzione della banca devono informare la
+
+Commissione delle banche di tutti i fatti che inducono a presumere un dominio straniero nella banca o una modificazione nella composizione degli stranieri con partecipazioni qualificate.40
+Art. 3quater 41
 1 Il Consiglio federale può dichiarare nei trattati internazionali che le esigenze parti-
 
 colari di autorizzazione conformemente agli articoli 3bis e 3ter non sono in parte
@@ -337,8 +454,8 @@ parte dell’altro Stato contraente.
 dominata direttamente o indirettamente da cittadini di uno Stato terzo e da persone
 giuridiche con sede in uno Stato terzo.
 
-Capo terzo: Fondi propri, liquidità e altre prescrizioni sulla gestione35
-Art. 436
+Capo terzo: Fondi propri, liquidità e altre prescrizioni sulla gestione42
+Art. 443
 1 Le banche devono disporre, su base individuale e consolidata, di fondi propri e
 
 liquidità adeguati.
@@ -346,62 +463,93 @@ liquidità adeguati.
 
 lisce le esigenze minime tenendo conto del genere di attività e dei rischi. La Commissione delle banche è autorizzata a emanare prescrizioni di esecuzione.
 3 In casi particolari la Commissione delle banche può alleviare o inasprire le esigenze minime.
+
+39
+40
+41
+42
+43
+
+8
+
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
+(RU 1995 2109 2110; FF 1994 IV 923).
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
+(RU 1995 2109 2110; FF 1994 IV 923).
+Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
+(RU 1995 246 252; FF 1993 I 609).
+Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
+in vigore dal 1° gen. 2005 (RS 951.11).
+
+Banche e casse di risparmio - LF
+
+952.0
+
 4 La partecipazione qualificata di una banca in un’impresa estranea al suo settore
 
 finanziario o assicurativo non deve superare il 15 per cento dei suoi fondi propri.
 L’importo totale di queste partecipazioni non deve superare il 60 per cento dei fondi
 propri. Il Consiglio federale disciplina le eccezioni.
-Art. 4bis 37 38
+Art. 4bis 44 45
 1 I prestiti e le anticipazioni concessi da una banca a singoli clienti come anche le
 
 partecipazioni a singole imprese devono essere proporzionati ai fondi propri.
 2 Il regolamento d’esecuzione stabilisce tale proporzione, tenuto conto dei prestiti e
 
 delle anticipazioni a corporazioni di diritto pubblico e del tipo di copertura.
-3 ...39
-34
-35
-36
-37
-38
+3 ...46
 
-6
-
-Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla sulla Banca nazionale,
-in vigore dal 1° gen. 2005 (RS 951.11).
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Vedi anche le disp. fin. della modificazione del 18 mar. 1994 (RU 1995 246) alla fine del
-presente testo.
-
-Banche e casse di risparmio - LF
-
-952.0
-
-Art. 4ter 40 41
+Art. 4ter 47 48
 1 I crediti ai membri degli organi della banca, agli azionisti determinanti come anche
 
 alle persone e società a loro vicine possono essere concessi soltanto secondo i criteri
 generalmente riconosciuti dal ramo bancario.
-2 ...42
+2 ...49
 
-Art. 4quater 43
+Art. 4quater 50
 Le banche devono astenersi, in Svizzera o all’estero, dal fare una pubblicità fallace o
 insistente, ostentando la loro sede in Svizzera o le istituzioni svizzere.
-Art. 4quinquies 44
+Art. 4quinquies 51
 1 Le banche sono autorizzate a comunicare alle loro società madri, a loro volta sot-
 
 toposte alla vigilanza da parte di un’autorità di sorveglianza sulle banche o sui mercati finanziari, le informazioni e i documenti non accessibili al pubblico e necessari
 alla vigilanza su base consolidata, alle seguenti condizioni:
 a.
 
+44
+45
+46
+47
+48
+49
+50
+51
+
 le informazioni sono utilizzate unicamente a scopi di controllo interno o di
 vigilanza diretta sulle banche o su altri mediatori finanziari sottoposti al
-regime d’autorizzazione45;
+regime d’autorizzazione52;
+Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+Vedi anche le disp. fin. della modificazione del 18 mar. 1994 (RU 1995 246) alla fine del
+presente testo.
+Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
+Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+Vedi anche le disp. fin. della modificazione del 18 mar. 1994 (RU 1995 246) alla fine del
+presente testo.
+Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
+Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
+(RU 1995 246 252; FF 1993 I 609).
+
+9
+
+952.0
+
+Credito
 
 b.
 
@@ -419,32 +567,6 @@ Art. 5
 
 un fondo di riserva destinato a sopperire alle perdite e di eseguire degli ammortamenti. I versamenti al fondo di riserva devono continuare fino a che esse abbia raggiunto un quinto del capitale sociale o, trattandosi di banche senza capitale proprio
 versato, un ventesimo dei capitali affidati ad esse da terzi.
-39
-40
-41
-42
-43
-44
-45
-
-Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Vedi anche le disp. fin. della modificazione del 18 mar. 1994 (RU 1995 246) alla fine del
-presente testo.
-Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
-
-7
-
-952.0
-
-Credito
-
 1bis Al fondo di riserva, ancorché raggiunto l’importo legale, devono essere devoluti:
 
 a.
@@ -456,51 +578,78 @@ b.
 
 un decimo degli importi distribuiti agli aventi diritto all’utile netto, dopo la
 devoluzione ordinaria al fondo di riserva e il versamento d’un dividendo o di
-un interesse del 5 per cento sui certificati di quota.46
+un interesse del 5 per cento sui certificati di quota.53
 
 2 Il presente articolo non si applica ai banchieri privati che non si rivolgono al pub-
 
-blico per raccogliere depositi di capitali.47
+blico per raccogliere depositi di capitali.54
 
 Capo quarto: Conti annuali e bilanci
 Art. 6
 1 Le banche devono allestire per ogni esercizio un rapporto di gestione che com-
 
 prenda i conti annuali ed il rapporto annuale. Il Consiglio federale stabilisce in quali
-casi debba inoltre essere allestito un conto di gruppo.48
-2 Il rapporto di gestione deve essere allestito conformemente alle disposizioni del
-Codice delle obbligazioni49 e a quelle della presente legge. Ove la situazione generale lo esiga, il Consiglio federale può autorizzare deroghe. La sua decisione verrà
-pubblicata.50
-3 Il Consiglio federale designa le banche che devono allestire una chiusura interme-
+casi debba inoltre essere allestito un conto di gruppo.55
 
-dia.51
-4 I conti annuali, i conti di gruppo e le chiusure intermedie devono essere pubblicati
-
-o resi accessibili al pubblico.52
-5 Il Consiglio federale stabilisce quali elementi devono figurare nei conti annuali, nei
-conti di gruppo e nelle chiusure intermedie e prescrive in quale forma ed entro quali
-termini essi debbano essere pubblicati o resi accessibili al pubblico.53
-6 I capoversi 3 e 4 non si applicano ai banchieri privati che non si rivolgono al pub-
-
-blico per raccogliere depositi di capitali.
-
-46
-47
-48
-49
-50
-51
 52
 53
+54
+55
 
-8
+10
 
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
 Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 Nuovo testo giusta il n. I della LF del 22 apr. 1999, in vigore dal 1° ott. 1999
 (RU 1999 2405 2407; FF 1998 3007).
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
+
+Banche e casse di risparmio - LF
+
+952.0
+
+2 Il rapporto di gestione deve essere allestito conformemente alle disposizioni del
+Codice delle obbligazioni56 e a quelle della presente legge. Ove la situazione generale lo esiga, il Consiglio federale può autorizzare deroghe. La sua decisione verrà
+pubblicata.57
+3 Il Consiglio federale designa le banche che devono allestire una chiusura interme-
+
+dia.58
+4 I conti annuali, i conti di gruppo e le chiusure intermedie devono essere pubblicati
+
+o resi accessibili al pubblico.59
+5 Il Consiglio federale stabilisce quali elementi devono figurare nei conti annuali, nei
+
+conti di gruppo e nelle chiusure intermedie e prescrive in quale forma ed entro quali
+termini essi debbano essere pubblicati o resi accessibili al pubblico.60
+6 I capoversi 3 e 4 non si applicano ai banchieri privati che non si rivolgono al pub-
+
+blico per raccogliere depositi di capitali.
+
+Capo quinto: ...
+Art. 7 a 961
+Art. 1062
+
+Capo sesto:
+Rimborso del capitale sociale; disposizioni speciali sulle banche
+cooperative
+Art. 11
+1 Per la riduzione del capitale sociale mediante il riscatto di azioni, le banche costi-
+
+tuite in società anonime o in società in accomandita per azioni, devono osservare le
+disposizioni a ciò relative del Codice delle obbligazioni63, con riserva delle norme
+seguenti:
+
+56
+57
+58
+59
+60
+61
+62
+63
+
 RS 220
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
@@ -510,24 +659,17 @@ Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 199
 (RU 1995 246 252; FF 1993 I 609).
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
+Abrogato dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
+con effetto dal 1° mag. 2004 (RS 951.11).
+Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
+RS 220
 
-Banche e casse di risparmio - LF
+11
 
 952.0
 
-Capo quinto: ...
-Art. 7 a 954
-Art. 1055
+Credito
 
-Capo sesto:
-Rimborso del capitale sociale; disposizioni speciali sulle banche
-cooperative
-Art. 11
-1 Per la riduzione del capitale sociale mediante il riscatto di azioni, le banche costi-
-
-tuite in società anonime o in società in accomandita per azioni, devono osservare le
-disposizioni a ciò relative del Codice delle obbligazioni56, con riserva delle norme
-seguenti:
 a.
 
 l’assemblea generale non può decidere la riduzione del capitale, se non
@@ -548,36 +690,18 @@ pericolanti o dalla costituzione di riserve per tali attivi.
 
 2 Le disposizioni del capoverso 1 si applicano per analogia alla riduzione del capitale
 
-sociale d’una società a garanzia limitata, come pure alla riduzione o alla soppressione dei certificati di quota di una società cooperativa.57
+sociale d’una società a garanzia limitata, come pure alla riduzione o alla soppressione dei certificati di quota di una società cooperativa.64
 Art. 12
 1 Le banche costituite in forma di società cooperative non possono rimborsare le
 
 quote dei soci uscenti se non dopo che siano stati approvati i conti del quarto anno
 d’esercizio successivo alla dichiarazione di recesso. È equiparata a questa dichiarazione qualsiasi altra causa di perdita della qualità di socio.
-54
-55
-56
-57
-
-Abrogato dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla sulla Banca nazionale,
-con effetto dal 1° mag. 2004 (RS 951.11).
-Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
-RS 220
-Introdotto dall’art. 17 n. 1 disp. fin. e trans. tit. XXIV - XXXIII CO, in vigore dal
-1° lug. 1937 (RS 220 in fine).
-
-9
-
-952.0
-
-Credito
-
 2 Fino a che siano rimborsate, le quote dei soci uscenti rispondono dei debiti della
 
 società.
 3 Il rimborso può essere eseguito soltanto se i crediti risultano pienamente coperti ed
 
-è garantita la liquidità.58
+è garantita la liquidità.65
 Art. 13
 1 Una banca commerciale non può più essere istituita in forma di società coopera-
 
@@ -585,53 +709,42 @@ tiva.
 2 Allorché una società cooperativa già esistente assume in seguite il carattere di una
 
 banca commerciale, la Commissione delle banche le assegna un termine per trasformarsi in società anonima, in società in accomandita per azioni o in società a garanzia
-limitata.59
+limitata.66
 3 Nel dubbio, spetta alla Commissione delle banche decidere se una banca abbia il
 
 carattere di una banca commerciale.
-Art. 1460
 
-Capo settimo: Depositi a risparmio e valori depositati61
-Art. 15
-1 I depositi designati con l’espressione «risparmio»62 in qualunque combinazione di
-parole possono essere accettati soltanto dalle banche che pubblicano i loro conti.
-Tutte le altre imprese non sono legittimate ad accettare depositi a risparmio e non
-hanno il diritto di utilizzare l’espressione «risparmio» nella ragione sociale, nella
-designazione dello scopo sociale e nella pubblicità d’affari in relazione con i depositi
-effettuati presso di loro.63
-2 e 3 64
-
-58
-59
-60
-
-61
-62
-63
 64
+65
+66
 
-10
+12
 
+Introdotto dall’art. 17 n. 1 disp. fin. e trans. tit. XXIV - XXXIII CO, in vigore dal
+1° lug. 1937 (RS 220 in fine).
 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 Nuovo testo giusta l’art. 17 n. 2 disp. fin. e trans. tit. XXIV - XXXIII CO, in vigore dal
 1° lug. 1937 (RS 220 in fine).
-Abrogato dal n. 11 dell’all. alla L del 3 ott. 2003 sulla fusione, con effetto dal 1° lug.
-2004
-(RS 221.301).
-Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227 1307; FF 1991 III 1).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
-Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-Abrogati dal n. 17 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
 
 Banche e casse di risparmio - LF
 
 952.0
 
-Art. 1665
-Per valori depositati secondo l’articolo 37b della legge si intendono:
+Art. 1467
+
+Capo settimo: Depositi a risparmio e valori depositati68
+Art. 15
+1 I depositi designati con l’espressione «risparmio»69 in qualunque combinazione di
+parole possono essere accettati soltanto dalle banche che pubblicano i loro conti.
+Tutte le altre imprese non sono legittimate ad accettare depositi a risparmio e non
+hanno il diritto di utilizzare l’espressione «risparmio» nella ragione sociale, nella
+designazione dello scopo sociale e nella pubblicità d’affari in relazione con i depositi
+effettuati presso di loro.70
+2 e 3 71
+
+Art. 1672
+Per valori depositati ai sensi dell’articolo 37d della legge si intendono:73
 1.
 
 le cose mobili e i titoli depositati dai clienti;
@@ -652,7 +765,35 @@ Art. 17
 
 in pegno o di darli a riporto, deve procurarsi, mediante atto speciale, il consenso di
 chi li ha costituiti in pegno.
-2 La banca non deve mai dare in pegno ad altri valori impegnati nè darli a riporto per
+
+67
+68
+69
+70
+71
+72
+73
+
+Abrogato dal n. 11 dell’all. alla L del 3 ott. 2003 sulla fusione, con effetto dal
+1° lug. 2004 (RS 221.301).
+Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227 1307; FF 1991 III 1).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
+Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
+(RU 1995 246 252; FF 1993 I 609).
+Abrogati dal n. 17 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
+Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227 1307; FF 1991 III 1).
+Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
+
+13
+
+952.0
+
+Credito
+
+2 La banca non deve mai dare in pegno ad altri valori impegnati né darli a riporto per
 
 una somma superiore a quella di cui era essa stessa creditrice verso il suo proprio
 debitore pignoratizio. Essa deve inoltre aver cura che nessun altro diritto venga
@@ -662,36 +803,19 @@ Capo nono: Vigilanza e revisione
 Art. 18
 1 Le banche hanno l’obbligo di far verificare ogni anno i loro conti annuali da revi-
 
-sori estranei all’istituto.66
-2 ...67
+sori estranei all’istituto.74
+2 ...75
 
 Art. 19
 1 I revisori accertano se i conti annuali sono allestiti, tanto dal lato formale quanto da
 
 quello materiale, in conformità delle norme legali, degli statuti e dei regolamenti,
 delle disposizioni della presente legge e del regolamento esecutivo nonché delle
-
-65
-66
-67
-
-Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227 1307; FF 1991 III 1).
-Vedi anche le disp. fin. della modificazione del 18 mar. 1994 (RU 1995 246) alla fine del
-presente testo.
-Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
-
-11
-
-952.0
-
-Credito
-
-disposizioni di diritto cantonale sul privilegio legale in favore dei depositi a risparmio e se sono state rispettate le condizioni d’autorizzazione.68
+disposizioni di diritto cantonale sul privilegio legale in favore dei depositi a risparmio e se sono state rispettate le condizioni d’autorizzazione.76
 2 La banca ha l’obbligo di mettere in ogni momento a disposizione dei revisori tutti i
 
 libri, i documenti giustificativi e gli atti usualmente impiegati nel sistema bancario
-svizzero per la verificazione e valutazione degli attivi e passivi, come anche di fornire i ragguagli di cui hanno bisogno per l’adempimento del loro compito.69
+svizzero per la verificazione e valutazione degli attivi e passivi, come anche di fornire i ragguagli di cui hanno bisogno per l’adempimento del loro compito.77
 3 Se la banca possiede già un organo di controllo che presenti garanzie sufficienti di
 
 competenza, i rapporti di quest’ultimo devono essere sottoposti ai revisori. Si eviterà, per quanto possibile, un doppio controllo.
@@ -703,10 +827,32 @@ Commissione delle banche decidere se i requisiti esistano nei singoli casi.
 2 I sindacati di revisione e le società fiduciarie riconosciute come uffici di revisione
 devono unicamente occuparsi di revisioni e di affari che siano in diretta relazione
 con questo genere di attività, come operazioni di controllo, di liquidazione, di assestamento finanziario. È loro vietato di assumere operazioni bancarie vere e proprie e
-l’amministrazione di beni. La Commissione delle banche delimiterà in un regolamento la sfera d’attività degli uffici di revisione.
-3 L’ufficio incaricato della revisione dev’essere indipendente dalla direzione e dal-
 
-l’amministrazione della banca da verificarsi.
+74
+75
+76
+77
+
+14
+
+Vedi anche le disp. fin. della modificazione del 18 mar. 1994 (RU 1995 246) alla fine del
+presente testo.
+Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
+Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+
+Banche e casse di risparmio - LF
+
+952.0
+
+l’amministrazione di beni. La Commissione delle banche delimiterà in un regolamento la sfera d’attività degli uffici di revisione.
+3 L’ufficio
+
+incaricato della revisione dev’essere indipendente dalla direzione e
+dall’amministrazione della banca da verificarsi.
+
 4 La revisione sarà compiuta con tutta la diligenza che si richiede da un revisore
 
 serio e qualificato.
@@ -725,56 +871,24 @@ norme particolareggiate circa gli elementi che devono figurare in questi rapport
 
 vigilanza e del controllo, responsabili secondo la legge, lo statuto, il contratto di
 società o il regolamento. Se la banca è una persona giuridica, il rapporto di revisione
-68
-69
-
-12
-
-Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-
-Banche e casse di risparmio - LF
-
-952.0
-
-è consegnato anche all’organo di controllo previsto dal Codice delle obbligazioni70.71
+è consegnato anche all’organo di controllo previsto dal Codice delle obbligazioni78.79
 3 I revisori, ove accertino infrazioni alle prescrizioni legali o altre irregolarità, devono invitare la banca a rimediare alla situazione entro un termine adeguato. Trascorso
-invano questo termine, essi devono far rapporto alla Commissione delle banche.72
+invano questo termine, essi devono far rapporto alla Commissione delle banche.80
 4 Se appare inutile stabilire un termine giusta il capoverso 3 o se i revisori accertano
 
 reati, irregolarità gravi, la perdita della metà dei fondi propri o altri fatti tali da compromettere la sicurezza dei creditori oppure se non possono più confermare che i
-crediti sono ancora coperti dagli attivi, ne riferiscono senz’indugio alla Commissione delle banche.73
-Art. 2274
+crediti sono ancora coperti dagli attivi, ne riferiscono senz’indugio alla Commissione delle banche.81
+Art. 2282
 1 Le spese della revisione sono sostenute dalla banca interessata. Il calcolo avviene
 
 secondo le tariffe approvate dalla Commissione delle banche.
-2 ...75
-
-Capo decimo: Commissione federale delle banche
-Art. 2376
-1 Il Consiglio federale nomina una Commissione federale delle banche, composta di
-
-sette a undici membri, e ne designa il presidente e il o i vicepresidenti. Ad essa compete autonomamente la vigilanza sulle banche, i fondi di investimento, le borse, la
-pubblicazione delle partecipazioni importanti e le offerte pubbliche di acquisto. La
-commissione dispone di una segreteria permanente.77
-2 La commissione, che può articolarsi in più camere, emana un regolamento sulla
-
-sua organizzazione e gestione che deve essere approvato dal Consiglio federale.78
-3 Essa presenta almeno una volta ogni anno al Consiglio federale un rapporto sulla
-
-propria attività. Essa tratta con il Consiglio federale per il tramite del Dipartimento
-federale delle finanze79.80
-70
-71
-72
-73
-74
-75
-76
-77
+2 ...83
 78
+79
+80
+81
+82
+83
 
 RS 220
 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
@@ -786,28 +900,34 @@ Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 
 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 Abrogato dal n. 17 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
-Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Nuovo testo giusta l’art. 47 della LF del 25 mar. 1995 sulle borse e il commercio di valori
-mobiliari, in vigore dal 1° feb. 1997 (RS 954.1).
-Nuovo testo giusta l’art. 47 della LF del 25 mar. 1995 sulle borse e il commercio di valori
-mobiliari, in vigore dal 1° feb. 1997 (RS 954.1).
 
-13
+15
 
 952.0
 
 Credito
 
-4 Le spese della commissione e della sua segreteria sono coperte con emolumenti. Il
+Capo decimo: Commissione federale delle banche
+Art. 2384
+1 Il Consiglio federale nomina una Commissione federale delle banche, composta di
 
-Consiglio federale disciplina i dettagli.81
+sette a undici membri, e ne designa il presidente e il o i vicepresidenti. Ad essa compete autonomamente la vigilanza sulle banche, i fondi di investimento, le borse, la
+pubblicazione delle partecipazioni importanti e le offerte pubbliche di acquisto. La
+commissione dispone di una segreteria permanente.85
+2 La commissione, che può articolarsi in più camere, emana un regolamento sulla
+
+sua organizzazione e gestione che deve essere approvato dal Consiglio federale.86
+3 Essa presenta almeno una volta ogni anno al Consiglio federale un rapporto sulla
+
+propria attività. Essa tratta con il Consiglio federale per il tramite del Dipartimento
+federale delle finanze87.88
+4 ...89
 5 I membri della Commissione devono essere esperti in materia. Essi non possono
 
 essere presidenti, vicepresidenti, delegati o membri del comitato direttivo del consiglio d’amministrazione di una banca, di una borsa o di un commerciante di valori
 mobiliari come neppure membri della direzione di simili istituti, della direzione di
-un fondo di investimento o di un ufficio di revisione riconosciuto.82
-Art. 23bis 83
+un fondo di investimento o di un ufficio di revisione riconosciuto.90
+Art. 23bis 91
 1 La Commissione delle banche prende le decisioni necessarie all’applicazione della
 
 legge e vigila sull’osservanza delle prescrizioni legali.
@@ -818,39 +938,31 @@ di chiedere rapporti ai revisori, segnatamente il rapporto di revisione d’una 
 di ordinare revisioni straordinarie.
 3 La Commissione delle banche è autorizzata a trasmettere alle altre autorità svizzere
 
-di vigilanza sui mercati finanziari e alla Banca nazionale le informazioni e i documenti non accessibili al pubblico necessari all’adempimento dei loro compiti.84
-4 Essa collabora con la Banca nazionale alla vigilanza sui sistemi di pagamento e sui
-
-sistemi di gestione delle operazioni su titoli sottoposti alla presente legge. Coordina
-le sue attività con quelle della Banca nazionale e sente quest’ultima prima di pronunciare una decisione.85
-Art. 23ter 86
-1 La Commissione delle banche, se accerta violazioni della legge o viene a cono-
-
-scenza di altre irregolarità, ingiunge i provvedimenti necessari al ripristino dell’ordine legale e alla soppressione delle irregolarità.
-
-79
-80
-81
-82
-83
+di vigilanza sui mercati finanziari e alla Banca nazionale le informazioni e i documenti non accessibili al pubblico necessari all’adempimento dei loro compiti.92
 84
 85
 86
+87
+88
+89
+90
+91
 
-14
+16
 
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modificazione è stato tenuto conto in tutto il presente testo.
-RU 1971 1960
-Nuovo testo giusta l’art. 47 della LF del 25 mar. 1995 sulle borse e il commercio di valori
-mobiliari, in vigore dal 1° feb. 1997 (RS 954.1).
-Nuovo testo giusta l’art. 47 della LF del 25 mar. 1995 sulle borse e il commercio di valori
-mobiliari, in vigore dal 1° feb. 1997 (RS 954.1).
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
-Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla sulla Banca nazionale,
-in vigore dal 1° mag. 2004 (RS 951.11).
-Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla sulla Banca nazionale,
-in vigore dal 1° mag. 2004 (RS 951.11).
+Nuovo testo giusta l’art. 47 della LF del 25 mar. 1995 sulle borse e il commercio di valori
+mobiliari, in vigore dal 1° feb. 1997 (RS 954.1).
+Nuovo testo giusta l’art. 47 della LF del 25 mar. 1995 sulle borse e il commercio di valori
+mobiliari, in vigore dal 1° feb. 1997 (RS 954.1).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
+modificazione è stato tenuto conto in tutto il presente testo.
+RU 1971 1960
+Abrogato dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2004
+(RU 2004 2767; FF 2002 7175).
+Nuovo testo giusta l’art. 47 della LF del 25 mar. 1995 sulle borse e il commercio di valori
+mobiliari, in vigore dal 1° feb. 1997 (RS 954.1).
 Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 
@@ -858,9 +970,18 @@ Banche e casse di risparmio - LF
 
 952.0
 
+4 Essa collabora con la Banca nazionale alla vigilanza sui sistemi di pagamento e sui
+
+sistemi di gestione delle operazioni su titoli sottoposti alla presente legge. Coordina
+le sue attività con quelle della Banca nazionale e sente quest’ultima prima di pronunciare una decisione.93
+Art. 23ter 94
+1 La Commissione delle banche, se accerta violazioni della legge o viene a cono-
+
+scenza di altre irregolarità, ingiunge i provvedimenti necessari al ripristino dell’ordine legale e alla soppressione delle irregolarità.
 1bis Ai fini dell’esecuzione dell’articolo 3 capoverso 2 lettera cbis e capoverso 5 della
-presente legge, la Commissione delle banche87 può in particolare sospendere il diritto di voto vincolato alle azioni o alle quote di un azionista o di un socio avente una
-partecipazione qualificata.88
+presente legge, la Commissione delle banche95 può in particolare sospendere il
+diritto di voto vincolato alle azioni o alle quote di un azionista o di un socio avente
+una partecipazione qualificata.96
 2 La Commissione può prendere essa stessa, a spese della banca in mora, i provve-
 
 dimenti prescritti qualora, nonostante l’ingiunzione, una sua decisione esecutiva non
@@ -874,19 +995,53 @@ modo. Siffatto provvedimento deve essere dapprima comminato.
 50 della presente legge, ne informa senz’indugio il Dipartimento federale delle
 finanze. Se essa viene a conoscenza di violazioni degli articoli 47 e 48 della presente
 legge o di crimini o delitti di diritto comune, ne informa l’autorità cantonale competente.
-Art. 23quater 89
-1 La Commissione delle banche può delegare un perito come osservatore presso una
+Art. 23quater 97
+1 La Commissione delle banche può incaricare uno specialista indipendente di chia-
 
-banca i cui creditori rischiano d’essere seriamente lesi nei propri interessi da gravi
-irregolarità. Il compito può essere affidato all’ufficio di revisione previsto nella presente legge. Le spese sono a carico della banca.
-2 L’osservatore vigila sull’attività degli organi direttivi della banca, segnatamente
+rire in una banca una fattispecie rilevante per il diritto di vigilanza o di attuarvi
+misure relative al diritto di vigilanza da essa ordinate (incaricato dell’inchiesta).
+2 Nella
 
-sull’esecuzione dei provvedimenti ordinati dalla Commissione che egli tiene costantemente informata. Per tale scopo egli gode del diritto illimitato di prendere visione
-degli affari, dei libri e degli atti della banca senza pertanto essere autorizzato a
-intervenire nell’attività dell’istituto.
-3 ...90
+decisione di nomina, la Commissione delle banche definisce i compiti
+dell’incaricato dell’inchiesta. Stabilisce in che misura questi possa operare al posto
+degli organi della banca.
 
-Art. 23quinquies 91
+92
+93
+94
+95
+96
+97
+
+Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
+in vigore dal 1° mag. 2004 (RS 951.11).
+Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
+in vigore dal 1° mag. 2004 (RS 951.11).
+Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
+Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
+(RU 1995 246 252; FF 1993 I 609).
+Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885).
+Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
+
+17
+
+952.0
+
+Credito
+
+3 La
+
+banca deve garantire all’incaricato dell’inchiesta l’accesso ai suoi locali e
+fornirgli tutta la documentazione e le informazioni di cui ha bisogno per adempiere i
+suoi compiti.
+
+4 Le spese dell’incaricato dell’inchiesta sono a carico della banca. Essa deve versare
+un anticipo su domanda della Commissione delle banche.
+
+Art. 23quinquies 98
 1 La Commissione delle banche revoca l’autorizzazione d’esercitare alla banca che
 non adempie più le condizioni richieste o che viola gravemente i propri obblighi
 legali.
@@ -895,28 +1050,9 @@ legali.
 delle società in nome collettivo e di quelle in accomandita e la cancellazione delle
 ditte individuali dal registro di commercio. La Commissione designa il liquidatore e
 vigila sull’attività di quest’ultimo.
-87
-88
-89
-90
-91
+3 Sono fatte salve le misure di cui al capo undicesimo.99
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
-Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Abrogato dal n. 17 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-
-15
-
-952.0
-
-Credito
-
-Art. 23sexies 92
+Art. 23sexies 100
 1 Ai fini dell’esecuzione della presente legge, la Commissione delle banche può
 
 chiedere informazioni e documenti alle autorità estere di vigilanza delle banche e dei
@@ -924,6 +1060,8 @@ mercati finanziari.
 2 La Commissione delle banche può trasmettere alle autorità estere di vigilanza sulle
 banche o sui mercati finanziari informazioni e documenti non accessibili al pubblico,
 a condizione che tali autorità:
+
+98
 
 a.
 
@@ -938,12 +1076,29 @@ c.
 queste informazioni non vengano trasmesse a autorità competenti e a organismi incaricati di compiti di vigilanza nell’interesse pubblico senza il consenso della Commissione delle banche o in virtù di un’autorizzazione generale fondata su un trattato internazionale. La trasmissione di informazioni
 alle autorità penali non è ammessa quando l’assistenza giudiziaria in materia
 penale è esclusa. La Commissione delle banche decide d’intesa con l’Ufficio
-federale di giustizia93.
+federale di giustizia101.
 
-3 La legge federale del 20 dicembre 196894 sulla procedura amministrativa è applicabile se le informazioni che devono essere trasmesse dalla Commissione delle
+Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+99
+Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
+100 Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
+(RU 1995 246 252; FF 1993 I 609).
+101 La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+
+18
+
+Banche e casse di risparmio - LF
+
+952.0
+
+3 La legge federale del 20 dicembre 1968102 sulla procedura amministrativa è appli-
+
+cabile se le informazioni che devono essere trasmesse dalla Commissione delle
 banche concernono singoli clienti di una banca.
-
-Art. 23septies 95
+Art. 23septies 103
 1 Ai fini dell’esecuzione della presente legge, la Commissione delle banche può
 
 effettuare o far effettuare da uffici di revisione verifiche dirette presso le succursali
@@ -951,14 +1106,6 @@ estere di banche della cui vigilanza su base consolidata essa è responsabile ne
 2 La Commissione delle banche può permettere alle autorità estere di vigilanza sulle
 
 banche o sui mercati finanziari di effettuare verifiche dirette presso succursali svizzere di banche estere, a condizione che tali autorità:
-
-92
-93
-94
-95
-
-16
-
 a.
 
 siano responsabili, nel quadro del controllo nel Paese d’origine, della vigilanza su base consolidata sulle banche sottoposte a verifica;
@@ -973,19 +1120,7 @@ c.
 
 siano vincolate al segreto d’ufficio o al segreto professionale; e
 
-Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
-RS 172.021
-Introdotto dal n. I della LF del 22 apr. 1999, in vigore dal 1° ott. 1999
-(RU 1999 2405 2407; FF 1998 3007).
-
-Banche e casse di risparmio - LF
-
 d.
-
-952.0
 
 non trasmettano le informazioni ricevute a autorità competenti e a organismi
 incaricati di compiti di vigilanza nell’interesse pubblico senza il consenso
@@ -1023,8 +1158,21 @@ adempia in modo corretto gli obblighi di riferire alle autorità di vigilanza.
 lanza sulle banche o sui mercati finanziari intendono accedere a informazioni legate
 direttamente o indirettamente alle operazioni relative all’amministrazione di beni o
 ai depositi di singoli clienti di una banca, la Commissione delle banche rileva essa
+102
+103
+
+RS 172.021
+Introdotto dal n. I della LF del 22 apr. 1999, in vigore dal 1° ott. 1999
+(RU 1999 2405 2407; FF 1998 3007).
+
+19
+
+952.0
+
+Credito
+
 stessa le informazioni e le trasmette alle autorità richiedenti. La procedura è retta
-dalla legge federale del 20 dicembre 196896 sulla procedura amministrativa.
+dalla legge federale del 20 dicembre 1968104 sulla procedura amministrativa.
 5 La Commissione delle banche può accompagnare le autorità estere di vigilanza
 
 sulle banche e sui mercati finanziari nel corso delle loro verifiche dirette eseguite in
@@ -1046,213 +1194,124 @@ da un’autorità di vigilanza sulle banche o sui mercati finanziari.
 estere di vigilanza sulle banche o sugli intermediari finanziari nonché alla Commissione delle banche le informazioni necessarie all’esecuzione delle verifiche dirette o
 dell’assistenza amministrativa da parte della Commissione delle banche e devono
 consentire loro l’accesso alle proprie scritture contabili.
+Art. 23octies 105
+1 La Commissione delle banche riscuote emolumenti per ogni procedura di vigilanza
 
-96
+e per i servizi che fornisce. Riscuote inoltre annualmente presso gli istituti vigilati
+una tassa di vigilanza forfettaria per i costi non coperti dagli emolumenti.
+2 La tassa di vigilanza forfettaria si compone di una tassa di base fissa e di una tassa
+
+complementare variabile.
+3 La tassa di base copre i costi di vigilanza risultanti regolarmente per tutti gli istituti
+
+vigilati, indipendentemente dalla loro dimensione.
+4 La tassa complementare copre i costi non coperti dai proventi della tassa di base
+
+e dagli emolumenti. È prelevata in base ai costi sostenuti dalla Commissione
+nell’anno precedente. È stabilita secondo determinati criteri come il totale del bilancio, la cifra d’affari realizzata con i valori mobiliari e il patrimonio netto del fondo.
+5
+
+Il Consiglio federale disciplina i particolari; stabilisce segnatamente:
+
+104
+105
+
+20
+
+a.
+
+le aliquote degli emolumenti;
+
+b.
+
+la ripartizione della tassa di vigilanza forfettaria tra gli istituti vigilati;
+
+c.
+
+l’ammontare della tassa di base.
 
 RS 172.021
+Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
 
-17
+Banche e casse di risparmio - LF
 
 952.0
 
-Credito
-
-Art. 2497
-Contro le decisioni della Commissione delle banche è ammesso il ricorso di diritto
+Art. 24106
+1 Contro le decisioni della Commissione delle banche è ammesso il ricorso di diritto
 amministrativo al Tribunale federale, in conformità del titolo quinto della legge
-federale del 16 dicembre 194398 sull’organizzazione giudiziaria.
+federale del 16 dicembre 1943107 sull’organizzazione giudiziaria.
+2 Nelle procedure previste nei capi undicesimo e dodicesimo della presente legge
 
-Capo undicesimo: Proroga delle scadenze
+i creditori e i proprietari di una banca possono interporre ricorso solo contro
+l’omologazione del piano di risanamento e contro atti di realizzazione. In queste
+procedure è escluso il ricorso secondo l’articolo 17 della legge federale
+dell’11 aprile 1889108 sulla esecuzione e sul fallimento (LEF).109
+
+Capo undicesimo:110 Misure in caso di rischio d’insolvenza
 Art. 25
-1 Le banche che devono far fronte in modo prolungato a ritiri di denaro straordina-
 
-riamente forti, possono chiedere al Consiglio federale d’essere messe al beneficio di
-una proroga delle scadenze.
-2 Le scadenze non possono essere prorogate in favore di banche se non quando sia
+Condizioni
 
-stabilito, da un rapporto speciale di revisione, che i creditori sono interamente coperti e che il servizio degli interessi sui capitali affidati da terzi potrà essere continuato
-durante la proroga.
+1 Se vi sono fondati timori che una banca presenti un’eccedenza di debiti o seri
+
+problemi di liquidità o se essa non adempie le prescrizioni relative ai fondi propri
+alla scadenza del termine fissato dalla Commissione delle banche, quest’ultima può
+ordinare:
+a.
+
+misure di protezione conformemente all’articolo 26;
+
+b.
+
+una procedura di risanamento conformemente agli articoli 28–32;
+
+c.
+
+la liquidazione della banca (fallimento della banca) conformemente agli articoli 33–37g.
+
+2 Le misure di protezione possono essere ordinate indipendentemente o in relazione
+
+a un risanamento o a una liquidazione.
+3 Le disposizioni concernenti la procedura concordataria (art. 293–336 LEF111), la
+
+moratoria nel diritto della società anonima (art. 725–725a del CO112) e l’avviso al
+giudice (art. 729b cpv. 2 del CO) non sono applicabili alle banche.
 Art. 26
-La proroga può essere concessa per il complesso degli impegni della banca o per
-certe categorie di essi, ad eccezione degli interessi sui capitali affidati da terzi; essa
-può estendersi all’importo totale o ad importi parziali degli impegni.
-Art. 27
-Prima di pronunciarsi su di una domanda di proroga, il Consiglio federale consulta la
-Banca nazionale e la Commissione delle banche.99 Le misure di protezione da prendere sono fissate in ogni singolo caso, applicando per analogia gli articoli 29 a 35.
-La proroga dev’essere limitata.
-Art. 28
-Ove risulti, successivamente, che la banca non adempie più alle condizioni per
-ottenere la proroga delle scadenze, il Consiglio federale revoca questa proroga e la
-banca può iniziare la procedura prevista negli articoli 29 o 35 capoverso 2.
 
-97
-98
-99
+Misure di protezione
 
-18
+1 La Commissione delle banche può decidere misure di protezione; in particolare
+
+può:
+
+106
+107
+108
+109
+110
+111
+112
+
+a.
+
+impartire istruzioni agli organi della banca;
+
+b.
+
+designare un incaricato dell’inchiesta conformemente all’articolo 23quater;
 
 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 RS 173.110
-Nuovo testo del per. 1 giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-
-Banche e casse di risparmio - LF
-
-952.0
-
-Capo dodicesimo: Moratoria
-Art. 29
-1 Una banca che non è in grado di soddisfare alla scadenza i propri impegni può
-
-chiedere al giudice competente di concederle una moratoria. A questo scopo, essa
-deve allegare alla domanda uno stato della situazione, i conti annuali, i rapporti di
-gestione e i processi verbali esistenti degli ultimi cinque anni.
-1bis Il giudice designa un commissario provvisorio al quale è attribuita la medesima
-competenza di quello ordinario fino alla decisione sulla domanda di moratoria o
-all’apertura del fallimento. L’ufficio di revisione previsto nella presente legge può
-essere designato commissario provvisorio. Gli atti giuridici compiuti dalla banca nel
-periodo fra la chiusura degli sportelli o la presentazione della domanda di moratoria
-e la designazione del commissario provvisorio sono considerati nulli nei confronti
-dei creditor.100
-1ter Se una banca ha chiesto la moratoria, il giudice del fallimento differisce la
-
-dichiarazione di fallimento finché la domanda di moratoria sia decisa.101
-2 Il giudice concede la moratoria per un anno, a condizione che risulti dallo stato
-
-della situazione che i crediti sono coperti. Ove le circostanze lo giustifichino, la
-moratoria può essere dal giudice prorogata di un anno.
-3 Il giudice rende pubblica la moratoria e notifica la sua decisione all’ufficio d’esecuzione, al giudice del fallimento e alla Commissione delle banche.
-4 I Governi cantonali istituiranno un’unica istanza cantonale come giudice della
-
-moratoria.
-Art. 30
-1 Se il giudice concede la moratoria, designa una o più persone idonee per le fun-
-
-zioni di commissario. Può essere designata come commissario anche una persona
-giuridica, in particolar modo una banca o una società fiduciaria.
-2 Il commissario è posto sotto la vigilanza del giudice, che può revocarlo per motivi
-
-gravi.
-3 Contro le decisioni illegali del commissario, i creditori e la banca possono ricorrere
-
-al giudice; il ricorso dev’essere presentato in iscritto entro dieci giorni da che hanno
-avuto notizia della decisione. Contro la decisione del giudice è ammesso il ricorso al
-Tribunale federale.
-
-100
-
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-101 Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-
-19
-
-952.0
-
-Credito
-
-Art. 31
-Immediatamente dopo nominato, il commissario stabilisce la situazione patrimoniale
-della banca col concorso d’un ufficio di revisione. Ne riferisce il risultato al giudice
-e alla banca e prende le misure necessarie per la continuazione dell’esercizio dell’istituto.
-Art. 32
-1 La moratoria ha gli effetti enunciati nell’articolo 297 della legge federale dell’11
-
-aprile 1889102 sulla esecuzione e sul fallimento.103
-2 Durante la moratoria, la banca continua le sue operazioni sotto la vigilanza del
-commissario e conformandosi alle sue istruzioni; è però ad essa vietato di compiere
-atti giuridici tali da nuocere agli interessi legittimi dei creditori o da favorire certi
-creditori a detrimento degli altri. Qualsiasi rimborso ai creditori è subordinato al
-consenso del commissario. Questi può ordinare, secondo il suo prudente criterio, dei
-rimborsi di crediti scaduti che non eccedano un certo limite; in questo caso si dovrà
-tener conto, in adeguata misura, degli interessi dei creditori privilegiati in virtù d’una
-legge o d’un contratto, come pure di quelli dei piccoli creditori. Questi pagamenti
-non dovranno essere superiori alla metà delle somme che sono coperte secondo lo
-stato patrimoniale allestito dal commissario.
-3 Durante la moratoria, il giudice può in ogni tempo prendere altre misure determinate dalla situazione e conformi agli interessi della banca o dei creditori. Può, in
-modo particolare, disporre che la conclusione di nuovi affari, l’alienazione di fondi,
-la costituzione di pegni o la presentazione di fideiussioni abbisognino, per la loro
-validità, del consenso del commissario; siffatte misure devono essere pubblicate.
-4 La banca ha l’obbligo di presentare al giudice tutti i suoi registri e documenti giu-
-
-stificativi, nonché di fornirgli tutti gli schiarimenti che le sono richiesti. Il commissario deve essere per tempo invitato a prendere parte alle deliberazioni degli organi
-della banca. Egli stesso può provocare queste deliberazioni.
-Art. 33
-1 Allorché la banca intenda operare un risanamento stragiudiziale o concludere un
-
-concordato, il commissario deve allegare il suo preavviso alle proposte destinate agli
-organi della società, ai creditori o all’autorità dei concordati.
-2 Ove il commissario reputi che la moratoria non è più necessaria, può proporre al
-
-giudice di dichiararla estinta; questa decisione dev’essere pubblicata.
-Art. 34
-Su proposta del commissario o di un creditore, il giudice deve revocare la moratoria
-e pubblicare la sua decisione:
-102
-103
-
-20
-
 RS 281.1
-Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-
-Banche e casse di risparmio - LF
-
-952.0
-
-a.
-
-allorché la banca ha ottenuto la moratoria allegando dei fatti inesatti;
-
-b.
-
-allorché la banca contravviene alle istruzioni del commissario o lede gli interessi legittimi dei creditori o favorisce certi creditori a detrimento degli altri.
-
-Art. 35
-1 Qualora, durante la moratoria, un risanamento stragiudiziale risulti attuabile, il
-
-giudice può, eccezionalmente, prorogare di sei mesi la moratoria.
-2 Al contrario, ove risulti, durante la moratoria, che la banca è oberata o che allo spi-
-
-rare della moratoria essa non sarà in grado di soddisfare alla scadenza i propri impegni o di attuare un risanamento extragiudiziale, il giudice incarica il commissario
-di chiedere al giudice competente l’immediata dichiarazione di fallimento, salvo che
-la banca presenti una domanda di concordato. Non è ammesso il differimento della
-dichiarazione di fallimento, previsto negli articoli 725 capoverso 4104 e 903 capoverso 5 del Codice delle obbligazioni105.106
-3 Nel caso di fallimento, il commissario esercita le funzioni attribuite all’amministrazione del fallimento; nel caso di concordato, egli ne è il commissario.
-
-Capo tredicesimo:
-Norme speciali in materia di fallimento e di concordato
-Art. 36
-1 Nel caso di fallimento, il giudice che ne pronuncia la dichiarazione, nomina l’am-
-
-ministrazione della massa, a meno che non sia già stato designato a questo scopo un
-commissario.
-2 L’amministrazione del fallimento esercita tutti i diritti, compresi quelli dell’assem-
-
-blea dei creditori. Contro le sue decisioni è ammesso, entro dieci giorni a contare da
-che se ne ha avuto notizia, il ricorso al giudice del fallimento che è l’unica istanza
-cantonale di ricorso. Contro la decisione di questo ultimo è ammesso il ricorso al
-Tribunale federale.
-3 I crediti risultanti dai libri della banca sono considerati come notificati.107
-4 I Governi cantonali istituiscono un’unica istanza cantonale come giudice del falli-
-
-mento.108
-
-104
-105
-106
-
-Ora: art. 725a cpv. 1 e 2.
+Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
+Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
+RS 281.1
 RS 220
-Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-107 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-108 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
 
 21
 
@@ -1260,117 +1319,150 @@ Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 
 
 Credito
 
-5 Il Tribunale federale può emanare, per la procedura di fallimento, altre norme che
+c.
 
-deroghino alla legge federale dell’11 aprile 1889109 sulla esecuzione e sul fallimento.110
-Art. 37
-1 Se
+privare gli organi della facoltà di rappresentanza o revocarli;
 
-una banca presenta domanda di concordato, l’autorità competente nomina
-un’amministrazione provvisoria cui è attribuita la medesima competenza dell’amministrazione ordinaria, fino alla decisione sulla domanda o all’apertura del fallimento.
-L’ufficio di revisione previsto nella presente legge può essere designato come amministrazione provvisoria. Se è già stato designato un commissario, egli fungerà anche
-da amministratore provvisorio. Gli atti giuridici compiuti dalla banca nel periodo fra
-la chiusura degli sportelli o la presentazione di una domanda di concordato e la
-designazione dell’amministrazione provvisoria sono considerati nulli nei confronti
-dei creditori.111
+d.
 
-1bis Se una banca ha chiesto il concordato, il giudice del fallimento differisce la dichiarazione di fallimento finché la domanda di moratoria sia decisa.112
-1ter L’autorità
+revocare l’ufficio di revisione secondo la presente legge o secondo il CO;
 
-competente, se concede il concordato, nomina definitivamente un
-amministratore, a meno che non sia già stato designato a questo scopo un commissario.113
+e.
 
-2 Contro le decisioni dell’amministrazione è ammesso, entro dieci giorni da che se
+limitare l’attività operativa della banca;
 
-ne ha avuto notizia, il ricorso all’autorità dei concordati, come unica istanza cantonale di ricorso. Contro le decisioni di quest’autorità cantonale è ammesso il ricorso
-al Tribunale federale.
-3 La moratoria in materia di concordato è di sei mesi; ove occorra, essa può essere
+f.
 
-prorogata di altri sei mesi.
-4 I crediti risultanti dai libri della banca sono considerati come notificati.
-5 Non vi è assemblea di creditori. I creditori devono essere invitati mediante pubblicazione a far valere le loro obiezioni contro il progetto di concordato depositato.
-6 Il concordato non sarà omologato se non quando le condizioni stabilite nell’arti-
+vietare alla banca di effettuare versamenti, di accettare pagamenti o di effettuare transazioni di valori mobiliari;
 
-colo 306 della legge federale dell’11 aprile 1889114 sulla esecuzione e sul fallimento
-siano adempite e risulti inoltre da tutte le circostanze concomitanti che gli interessi
-del complesso dei creditori saranno meglio salvaguardati col concordato che con la
-liquidazione in via di fallimento.
-7 Il concordato può prorogare per una durata adeguata i crediti coperti da pegni.
+g.
 
-109
-110
-111
-112
+chiudere la banca;
+
+h.
+
+concedere una moratoria e una proroga delle scadenze, tranne che per i crediti coperti da pegno delle centrali di emissione di obbligazioni fondiarie.
+
+2 La Commissione delle banche provvede a una pubblicazione adeguata delle misure
+
+se è necessario per attuarle o per proteggere terzi.
+3 Se la Commissione delle banche non decide altrimenti circa il corso degli interessi,
+
+una moratoria ha gli effetti previsti nell’articolo 297 LEF113.
+Art. 27
+
+Protezione del sistema
+
+1 La Commissione delle banche informa, se possibile, i gestori di sistemi svizzeri ed
+
+esteri di pagamento o di regolamento di transazioni di valori mobiliari sulle misure
+che intende prendere conformemente all’articolo 26 capoverso 1 lettere f–h e sul
+momento preciso della loro entrata in vigore.
+2 Gli ordini di pagamento e di transazioni di valori mobiliari inseriti in un sistema
+prima che la Commissione delle banche abbia ordinato misure o prima che il gestore
+del sistema ne abbia preso atto o ne avrebbe dovuto prendere atto possono essere
+revocati solo se non sono irrevocabili secondo le regole del sistema.
+3 La vincolatività giuridica di precedenti accordi di compensazione o di realizzazio-
+
+ne mediante trattative private di garanzie sotto forma di valori mobiliari o di altri
+strumenti finanziari negoziati su un mercato rappresentativo rimane impregiudicata
+dalle misure di cui all’articolo 26 capoverso 1 lettere f–h.
+Art. 28
+
+Incaricato del risanamento e direzione durante la procedura
+
+1 Se vi sono buone prospettive di risanamento, la Commissione delle banche può
+
+incaricare una persona di risanare la banca (incaricato del risanamento). Essa ne
+definisce i compiti.
+2 La Commissione delle banche regola la direzione della banca per tutta la durata
+
+della procedura di risanamento.
+Art. 29
+
+Piano di risanamento
+
+1 L’incaricato del risanamento elabora un piano di risanamento che tuteli al meglio
+
+gli interessi dei creditori e dei proprietari.
+
 113
-114
 
 22
 
-RS 281.1
-Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
 RS 281.1
 
 Banche e casse di risparmio - LF
 
 952.0
 
-8 I Governi cantonali istituiranno un’unica istanza come autorità dei concordati.
-9 Il Tribunale federale può emanare, per la procedura di concordato, altre norme che
+2 Se prevede un’ingerenza nei diritti dei creditori o dei proprietari, il piano di risa-
 
-deroghino alla legge federale sulla esecuzione e sul fallimento.115
-Art. 37a1161 In caso di fallimento o di concordato con abbandono dell’attivo, i
-crediti sono collocati conformemente all’articolo 219 della legge federale dell’11
-aprile 1889117 sulla esecuzione e sul fallimento , fatte salve le disposizioni seguenti.
-2 Sono collocati in una classe speciale tra la seconda e la terza classe, ma soltanto
+namento viene reso noto dall’incaricato del risanamento ai creditori e proprietari
+interessati. Essi possono sollevare obiezioni entro 20 giorni presso l’incaricato del
+risanamento.
+3 Il piano di risanamento deve essere sottoposto alla Commissione delle banche per
 
-sino a concorrenza di un importo massimo di 30 000 franchi per creditore:
-1.
+omologazione. Non abbisogna dell’approvazione dell’assemblea generale della
+banca.
+Art. 30
 
-i crediti risultanti da conti sui quali sono versati regolarmente il reddito proveniente da un’attività lucrativa, le rendite o pensioni di lavoratori oppure i
-contributi di mantenimento o d’assistenza in virtù del diritto di famiglia;
+Rifiuto del piano di risanamento
 
-2.
+Se creditori che rappresentano più della metà dell’ammontare complessivo dei
+crediti allibrati che rientrano nella terza classe secondo l’articolo 219 capoverso 4
+LEF114 rifiutano il piano di risanamento entro il termine di notifica delle obiezioni,
+la Commissione delle banche ordina la liquidazione conformemente agli articoli 33–37g.
+Art. 31
 
-i crediti risultanti da libretti o conti di risparmio, di deposito o di investimento, come pure quelli derivanti da obbligazioni di cassa, ad eccezione dei
-depositi di altre banche.
+Omologazione del piano di risanamento
 
-3 Il capoverso 2 è applicabile ai titoli al portatore solo in quanto sia provato che era-
+La Commissione delle banche omologa il piano di risanamento se esso:
+a.
 
-no già in possesso del creditore interessato al momento della chiusura degli sportelli.
-4 Qualora di un credito siano titolari più persone, il privilegio può essere esercitato
+si basa su una valutazione prudente degli attivi della banca;
 
-una sola volta.
-5 Il Consiglio federale può adeguare l’importo massimo di cui al capoverso 2 alla
+b.
 
-nuova situazione finanziaria.
-Art. 37b118
-1 In caso di fallimento della banca, i valori depositati ai sensi dell’articolo 16 sono
+pone presumibilmente i creditori in una posizione migliore che non con una
+liquidazione della banca;
 
-defalcati dalla massa, a favore del deponente, fatti salvi i diritti della banca nei confronti di quest’ultimo.
-2 Se la banca in fallimento è essa stessa deponente presso un terzo, si presume che i
+c.
 
-valori depositati appartengano ai clienti deponenti; i valori sono dunque defalcati
-dalla massa conformemente al capoverso 1.
-3 L’amministrazione del fallimento della banca deve adempire nei confronti di un
+tiene conto adeguatamente delle obiezioni dei creditori e dei proprietari;
 
-terzo depositario gli obblighi relativi al deposito e quelli derivanti da operazioni giusta l’articolo 16 numero 3.
+d.
 
+tiene conto della priorità degli interessi dei creditori rispetto a quelli dei proprietari e del grado dei creditori;
+
+e.
+
+garantisce l’osservanza delle condizioni di autorizzazione e delle altre disposizioni legali dopo l’esecuzione del risanamento.
+
+Art. 32
+
+Esercizio di pretese
+
+1 Non appena la Commissione delle banche ha omologato il piano di risanamento, la
+
+banca ha il diritto di domandare la revocazione di negozi giuridici conformemente
+agli articoli 285–292 LEF115.
+2 Se il piano di risanamento esclude per la banca il diritto di domandare la revoca-
+
+zione di negozi giuridici conformemente al capoverso 1, tale revocazione può essere
+chiesta da ogni creditore nella misura in cui il piano di risanamento attenti ai suoi
+diritti.
+3 Per il calcolo dei termini conformemente agli articoli 286–288 LEF è determinante
+
+il momento dell’omologazione del piano di risanamento. Se la Commissione della
+banche ha precedentemente deciso una misura di protezione conformemente
+all’articolo 26 capoverso 1 lettere e–h, fa stato il momento dell’emanazione di
+questa decisione.
+114
 115
 
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-116 Introdotto dal n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227 1307; FF 1991 III 1).
-117 RS 281.1
-118 Introdotto dal n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227 1307; FF 1991 III 1).
+RS 281.1
+RS 281.1
 
 23
 
@@ -1378,102 +1470,264 @@ Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 
 Credito
 
-Capo quattordicesimo: Responsabilità e disposizioni penali
-Art. 38
-1 ...119
-2 Per i banchieri privati la responsabilità civile è retta dal Codice delle obbligazioni120.
-3 Per le altre banche si applicano le disposizioni degli articoli 39 a 45.
+4 Per l’esercizio di pretese fondate sulla responsabilità conformemente all’articolo 39, i capoversi 1 e 2 si applicano per analogia.
 
-Art. 39121
-Chiunque, all’atto della fondazione di una banca o dell’emissione di azioni di quote
-sociali, di certificati di quota o di obbligazioni della banca, ha, sia intenzionalmente
-sia per negligenza cooperato a dare o a diffondere in programmi, manifesti, circolari
-o pubblicazioni analoghe, notizie inesatte o non conformi alle disposizioni legali, è
-responsabile verso i singoli soci (azionisti, soci d’una società a garanzia limitata
-cooperativisti) od obbligazionisti del danno loro cagionato.
-Art. 40
-Chiunque ha preso parte alla fondazione di una banca è tenuto al risarcimento dei
-danni sia verso la banca stessa, sia verso i singoli soci e creditori:
-1. se abbia intenzionalmente o per negligenza contribuito a che nello statuto o in una
-relazione dei promotori fossero incompletamente o inesattamente indicati, taciuti o
-dissimulati dei conferimenti ovvero delle assunzioni di beni o dei vantaggi accordati
-a singoli soci o ad altre persone, o se abbia in altro modo violato la legge all’atto
-dell’approvazione di una misura di tal genere;
-2. se abbia intenzionalmente o per negligenza cooperato a far iscrivere la banca nel
-registro di commercio sulla base d’una attestazione o d’un documento contenente
-indicazioni non vere;
-3. se abbia intenzionalmente cooperato a far accettare sottoscrizioni di persone
-insolventi.
-Art. 41
-Le persone incaricate della direzione vera e propria degli affari, o della direzione
-superiore, della vigilanza e del controllo d’una banca, rispondono sia verso la banca
-stessa sia verso i singoli soci e creditori del danno che ad essi hanno cagionato mancando, intenzionalmente o per negligenza, ai loro doveri.
+Capo dodicesimo:116
+Liquidazione di banche insolventi (fallimento di banche)
+Art. 33
 
-119
-120
-121
+Ordine di liquidazione e nomina dei liquidatori
+
+1 Se non vi è alcuna prospettiva di risanamento o se il risanamento è fallito, la Com-
+
+missione delle banche revoca alla banca l’autorizzazione a esercitare, ordina la
+liquidazione e la rende pubblicamente nota.
+2 La Commissione delle banche nomina uno o più liquidatori. Essi sottostanno alla
+
+sua vigilanza e su richiesta le fanno rapporto.
+3 I liquidatori informano i creditori almeno una volta l’anno sullo stato della proce-
+
+dura.
+Art. 34
+
+Effetti e svolgimento
+
+1 L’ordine di liquidazione ha gli effetti di una dichiarazione di fallimento secondo gli
+
+articoli 197–220 LEF117.
+2 Fatte salve le disposizioni seguenti, la liquidazione deve essere effettuata confor-
+
+memente agli articoli 221–270 LEF.
+3 La Commissione delle banche può prendere decisioni e disposizioni derogatorie.
+
+Art. 35
+
+Assemblea dei creditori e comitato dei creditori
+
+1 Ha luogo un’assemblea dei creditori solo se i liquidatori lo ritengono opportuno.
+2 La Commissione delle banche può designare un comitato di creditori. Ne stabilisce
+
+i compiti.
+Art. 36
+
+Trattamento dei crediti; graduatoria
+
+1 Nella formazione della graduatoria, i crediti allibrati sono considerati insinuati.
+2 Per quanto sia necessario per tutelare i loro diritti, i creditori possono prendere
+
+visione della graduatoria; al riguardo deve essere salvaguardato nella misura del
+possibile il segreto professionale secondo l’articolo 47.
+
+116
+
+Originario avanti art. 29. Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal
+1° lug. 2004 (RU 2004 2767 2776; FF 2002 7175).
+117 RS 281.1
 
 24
 
-Abrogato dal n. I della LF del 22 apr. 1999 (RU 1999 2405; FF 1999 3007).
-RS 220
-Nuovo testo giusta l’art. 17 n. 4 disp. fin. e trans. tit. XXIV–XXXIII CO, in vigore dal
-1° lug. 1937 (RS 220 in fine).
-
 Banche e casse di risparmio - LF
+
+Art. 37
 
 952.0
 
-Art. 42
-I liquidatori o i commissari di una banca che, intenzionalmente o per negligenza,
-mancano ai doveri che sono loro imposti dalla legge o dallo statuto, rispondono nello
-stesso modo degli organi della banca del danno cagionato a quest’ultima, ai suoi soci
-o ai suoi creditori.
-Art. 43
-1 Quando la responsabilità di cui agli articoli 40 a 42 si riferisce ad un danno sofferto
+Impegni assunti con le misure di protezione
 
-dalla banca e che non lede se non indirettamente un socio o un creditore di essa,
-questi non può chiedere se non il risarcimento dovuto alla banca.
-2 I creditori della banca non possono far valere i loro diritti se non dopo la dichia-
+Gli impegni che la banca ha legittimamente assunto per la durata delle misure di cui
+all’articolo 26 capoverso 1 lettere e–h sono soddisfatti, in caso di liquidazione, prima
+di tutti gli altri.
+Art. 37a
 
-razione di fallimento.
-3 Nel fallimento della banca, i diritti dei soci e dei creditori sono esercitati in primo
+Piccoli depositi
 
-luogo dall’amministrazione della massa. Se questa vi rinuncia, ogni socio o creditore
-può chiedere di esercitare egli stesso il proprio diritto. Ciò ch’egli ricava dev’essere
-attribuito in conformità della legge federale dell’11 aprile 1889122 sulla esecuzione e
-sul fallimento.
-4 Allorché l’assemblea generale ha liberato dalla responsabilità coloro che potreb-
+1 Se sono raggiungibili, i depositanti di cui all’articolo 37b con un credito comples-
 
-bero essere azionati per risarcimento di danni, questa decisione non è opponibile
-all’azione di responsabilità di un socio se non quando questi vi abbia aderito, od
-abbia acquistato la sua qualità di socio posteriormente alla decisione e con perfetta
-conoscenza di causa, o quando non abbia intentato azione entro sei mesi a contare
-dalla decisione.
-Art. 44
-Le persone che rispondono di uno stesso danno rimangono obbligate solidalmente. Il
-diritto di regresso tra più interessati sarà determinato dal giudice secondo il grado di
-colpa di ciascuno di essi.
-Art. 45
-1 Le azioni di responsabilità di cui agli articoli 39 a 42 si prescrivono in cinque anni
+sivo esigibile fino a 5000 franchi vengono soddisfatti il più rapidamente possibile
+fuori dalla graduatoria ed escludendo qualsiasi compensazione.
+2 La Commissione delle banche può ridurre questo importo.
 
-a contare dal giorno in cui la parte lesa è venuta a conoscenza del danno e di chi ne è
-l’autore, e, in ogni caso, in dieci anni dal giorno in cui il fatto dannoso si è verificato.
-2 Se il risarcimento del danno deriva da un’infrazione sottoposta dalla legge ad una
+Art. 37b
 
-più lunga prescrizione, quest’ultima si applica all’azione civile.
+Depositi privilegiati
 
-122
+1 I depositi che non sono al portatore, comprese le obbligazioni di cassa, depositati
+
+presso una banca a nome del depositante, sono collocati, sino all’importo massimo
+di 30 000 franchi per creditore, nella seconda classe secondo l’articolo 219 capoverso 4 LEF118.
+2 I depositi presso imprese che operano in qualità di banche senza autorizzazione da
+
+parte della Commissione delle banche non sono privilegiati.
+3 Qualora di un credito siano titolari più persone, il privilegio può essere esercitato
+
+una sola volta.
+Art. 37c
+
+Adeguamento alla svalutazione monetaria
+
+Il Consiglio federale può adeguare gli importi di cui agli articoli 37a e 37b alla
+svalutazione monetaria.
+Art. 37d
+
+Trattamento dei valori depositati
+
+1 In caso di liquidazione della banca, i valori depositati ai sensi dell’articolo 16 sono
+
+defalcati dalla massa, a favore del depositante, fatti salvi i diritti della banca nei
+confronti di costui.
+2 Se la banca in liquidazione è essa stessa depositante presso un terzo, si presume
+
+che i valori depositati appartengano ai clienti depositanti; essi sono quindi defalcati
+dalla massa conformemente al capoverso 1.
+3 Il liquidatore della banca deve adempiere nei confronti di un terzo depositario gli
+obblighi relativi al deposito e quelli derivanti da operazioni giusta l’articolo 16
+numero 3.
+
+118
 
 RS 281.1
 
 25
 
 952.0
+Art. 37e
 
 Credito
 
-Art. 46123
+Ripartizione e chiusura della procedura
+
+1 Lo stato di ripartizione non è depositato.
+2 Dopo la ripartizione, i liquidatori presentano un rapporto finale alla Commissione
+
+delle banche.
+3 La Commissione delle banche prende le disposizioni necessarie per chiudere la
+
+procedura. Rende pubblicamente nota la chiusura.
+Art. 37f
+
+Coordinamento con le procedure estere
+
+1 Se la banca è oggetto di una procedura di esecuzione forzata anche all’estero, la
+
+Commissione delle banche coordina il fallimento della banca per quanto possibile
+con i competenti organi esteri.
+2 Se un creditore è già stato parzialmente tacitato in una procedura estera connessa al
+
+fallimento della banca, tale parte, dedotte le spese, è imputata al dividendo che gli
+spetta nella procedura svizzera.
+Art. 37g
+
+Riconoscimento di decreti di fallimento e di misure esteri
+
+1 La Commissione delle banche decide in merito al riconoscimento di decreti di
+
+fallimento e di misure di liquidazione e di risanamento pronunciati all’estero nei
+confronti di banche.
+2 La Commissione delle banche può riconoscere anche decreti di fallimento e misure
+che sono stati pronunciati nello Stato in cui la banca ha la sua sede effettiva.
+3 Nella graduatoria possono essere menzionati anche creditori privilegiati con domi-
+
+cilio all’estero.
+4 Per
+
+il rimanente si applicano gli articoli 166–175 della legge federale del
+18 dicembre 1987119 sul diritto internazionale privato.
+
+Capo tredicesimo:120 Garanzia dei depositi
+Art. 37h
+
+Principio
+
+1 Le banche si impegnano a garantire i depositi privilegiati conformemente all’arti-
+
+colo 37b presso le succursali svizzere. Le banche che possiedono tali depositi sono
+obbligate ad aderire a tal fine all’autodisciplina delle banche.
+2 L’autodisciplina deve essere approvata dalla Commissione delle banche.
+
+119
+120
+
+26
+
+RS 291
+Originario avanti art. 36. Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal
+1° lug. 2004 (RU 2004 2767 2776; FF 2002 7175).
+
+Banche e casse di risparmio - LF
+
+952.0
+
+3 L’autodisciplina è approvata se:
+
+a.
+
+assicura il pagamento dei depositi garantiti entro tre mesi dall’avvio delle
+misure di cui all’articolo 26 capoverso 1 lettere e–h o della procedura di
+liquidazione di cui agli articoli 33–37g.;
+
+b.
+
+prevede un importo massimo di 4 miliardi di franchi per tutti gli impegni
+contributivi in sospeso;
+
+c.
+
+assicura che ogni banca tenga, per la metà dei suoi impegni contributivi, una
+liquidità costante che supera la liquidità legale.
+
+4 Il Consiglio federale può adeguare l’importo di cui al capoverso 3 lettera b se
+
+particolari circostanze lo esigono.
+5 Se l’autodisciplina non soddisfa le condizioni di cui ai capoversi 1–3, il Consiglio
+
+federale disciplina la garanzia dei depositi in un’ordinanza. Stabilisce in particolare
+il responsabile della garanzia dei depositi e fissa i contributi delle banche.
+Art. 37i
+
+Cessione legale
+
+I responsabili della garanzia di cui all’articolo 37h, stabiliti nell’ambito dell’autodisciplina, subentrano nei diritti dei depositanti per l’ammontare dei loro pagamenti.
+
+Capo quattordicesimo: Responsabilità e disposizioni penali
+Art. 38
+1 ...121
+2 Per i banchieri privati la responsabilità civile è retta dal CO122.
+3 Per le altre banche si applicano le disposizioni degli articoli 39 a 45.
+
+Art. 39123
+1 La responsabilità dei fondatori di una banca, degli organi di gestione, direzione
+generale, vigilanza e controllo come pure dei liquidatori e degli uffici di revisione
+nominati dalla banca è retta dalle disposizioni del diritto della società anonima
+(art. 752–760 del CO124).
+2 Lo stesso vale per:
+
+a.
+
+gli incaricati delle inchieste, gli incaricati del risanamento e i liquidatori
+designati dalla Commissione delle banche;
+
+b.
+
+gli uffici di revisione incaricati di una revisione straordinaria dalla Commissione delle banche.
+
+121
+122
+123
+
+Abrogato dal n. I della LF del 22 apr. 1999 (RU 1999 2405; FF 1999 3007).
+RS 220
+Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
+124 RS 220
+
+27
+
+952.0
+
+Credito
+
+Art. 40 a 45125
+Art. 46126
 1 Chiunque intenzionalmente:
 
 a.
@@ -1500,76 +1754,75 @@ e.
 fa una pubblicità fallace o insistente ostentando la sede svizzera della banca
 o istituzioni svizzere;
 
-f.124 accetta indebitamente depositi del pubblico o depositi a risparmio;
+f.127 accetta indebitamente depositi del pubblico o depositi a risparmio;
 g.
 
 impegna i valori ricevuti in pegno o li dà a riporto, contrariamente all’articolo 17;
 
 h.
 
-...;125
+...;128
 
 i.
 
-dà informazioni false alla Commissione delle banche o all’ufficio di revisione;126
+dà informazioni false alla Commissione delle banche o all’ufficio di revisione;129
 
 k.
 
-quale ufficio di revisione riconosciuto viola gravemente, eseguendo il controllo o allestendo il rispettivo rapporto, gli obblighi impostigli dalla presente legge o dalle disposizioni d’esecuzione segnatamente fornisce, nel rapporto di revisione, indicazioni false, dissimula fatti importanti, omette d’ingiungere alla banca sottoposta a revisione l’avvertimento prescritto dalla
+quale ufficio di revisione riconosciuto viola gravemente, eseguendo il controllo o allestendo il rispettivo rapporto, gli obblighi impostigli dalla
+presente legge o dalle disposizioni d’esecuzione segnatamente fornisce, nel
+rapporto di revisione, indicazioni false, dissimula fatti importanti, omette
+d’ingiungere alla banca sottoposta a revisione l’avvertimento prescritto dalla
 legge o non allestisce il rapporto che deve presentare alla Commissione delle
 banche;
 
 l.
 
 non tiene regolarmente i libri della banca o non conserva conformemente alle prescrizioni i libri e i documenti giustificativi;
-è punito con la detenzione fino a sei mesi o con la multa fino a 50000 franchi.
 
+è punito con la detenzione fino a sei mesi o con la multa fino a 50000 franchi.
 2 Se il colpevole ha agito per negligenza, la pena è della multa fino a 30000 franchi.
 
-123
+125
+126
+127
+128
+129
 
+28
+
+Abrogati dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
-124 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
+Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
-125 Abrogata dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla sulla Banca nazionale,
+Abrogata dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
 in vigore dal 1° mag. 2004 (RS 951.11).
-126 Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla sulla Banca nazionale,
+Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
 in vigore dal 1° mag. 2004 (RS 951.11).
-
-26
 
 Banche e casse di risparmio - LF
 
 952.0
 
-Art. 47127
-1.
-
-Chiunque rivela un segreto, che gli è confidato o di cui ha notizia nella sua
-qualità di membro di un organo, impiegato, mandatario, liquidatore o commissario, osservatore della Commissione delle banche o membro di un organo o impiegato di un ufficio di revisione riconosciuto,
-ovvero tenta di indurre a siffatta violazione del segreto professionale, è punito con la detenzione fino a sei mesi o con la multa fino a 50000 franchi.
-
-2.
-
-Se il colpevole ha agito per negligenza, la pena è della multa fino a 30000
-franchi.
-
-3.
-
-La rivelazione del segreto è punibile anche dopo la cessazione della carica,
-della funzione o dell’esercizio della professione.
-
-4.
-
-Restano riservate le disposizioni delle legislazioni federali e cantonali
+Art. 47130
+1.131 Chiunque rivela un segreto, che gli è confidato o di cui ha notizia nella sua
+qualità di membro di un organo, impiegato, mandatario o liquidatore di una banca,
+incaricato di un’inchiesta o incaricato del risanamento dalla Commissione delle
+banche, membro di un organo o impiegato di un ufficio di revisione riconosciuto,
+ovvero tenta di indurre a siffatta violazione del segreto professionale,
+è punito con la detenzione fino a sei mesi o con la multa fino a 50 000 franchi.
+2. Se il colpevole ha agito per negligenza, la pena è della multa fino a 30000 franchi.
+3. La rivelazione del segreto è punibile anche dopo la cessazione della carica, della
+funzione o dell’esercizio della professione.
+4. Restano riservate le disposizioni delle legislazioni federali e cantonali
 sull’obbligo di dare informazioni all’autorità o di testimoniare in giudizio.
-
-Art. 48128
+Art. 48132
 Chiunque, in mala fede, danneggia o compromette il credito d’una banca o delle
 Centrali d’emissione di obbligazioni fondiarie asserendo o divulgando cose non vere
 è punito, su querela di parte, con la detenzione o la multa.
-Art. 49129
+Art. 49133
 1 Chiunque, intenzionalmente:
 
 a.
@@ -1591,63 +1844,69 @@ d.
 non ottempera a un’ingiunzione della Commissione delle banche intesa a
 ripristinare l’ordine legale o a sopprimere le irregolarità;
 
-e.130 omette di dare alla Commissione delle banche le debite informazioni;
+e.134 omette di dare alla Commissione delle banche le debite informazioni;
+
+130
+131
+132
+133
+134
+
+Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
+Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
+in vigore dal 1° mag. 2004 (RS 951.11).
+Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
+in vigore dal 1° mag. 2004 (RS 951.11).
+
+29
+
+952.0
 f.
+
+Credito
 
 rimborsa quote dei soci contrariamente alle disposizioni dell’articolo 12;
 è punito con l’arresto o la multa fino a 20000 franchi.
 
 2 Se il colpevole ha agito per negligenza, la pena è della multa fino a 10000 franchi.
 
-127
-
-Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-128 Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla sulla Banca nazionale,
-in vigore dal 1° mag. 2004 (RS 951.11).
-129 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-130 Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla sulla Banca nazionale,
-in vigore dal 1° mag. 2004 (RS 951.11).
-
-27
-
-952.0
-
-Credito
-
-Art. 50131
+Art. 50135
 Chiunque, nonostante diffida con comminatoria della pena prevista nel presente
 articolo, disattende una norma della presente legge o di una pertinente ordinanza o
 una decisione ufficiale presa in virtù di norme siffatte, è punito con una multa disciplinare fino a 5000 franchi.
-Art. 50bis132
-Le disposizioni speciali della legge federale del 22 marzo 1974133 sul diritto penale
+Art. 50bis 136
+Le disposizioni speciali della legge federale del 22 marzo 1974137 sul diritto penale
 amministrativo (art. 14 a 18) sono applicabili.
-Art. 51134
+Art. 51138
 1 Alle infrazioni contemplate negli articoli 47 e 48 si applicano le disposizioni gene-
 
-rali del Codice penale svizzero135.
-2 Alle infrazioni contemplate negli articoli 46, 49, 50 e 50bis si applicano le disposizioni generali della legge federale del 22 marzo 1974136 sul diritto penale amministrativo (art. 2 a 13).
+rali del Codice penale svizzero139.
+2 Alle infrazioni contemplate negli articoli 46, 49, 50 e 50bis si applicano le disposizioni generali della legge federale del 22 marzo 1974140 sul diritto penale amministrativo (art. 2 a 13).
 3 L’azione penale per le contravvenzioni si prescrive in cinque anni. In caso d’inter-
 
 ruzione della prescrizione, il termine della stessa non può essere prolungato di più
 della metà.
-Art. 51bis137
+Art. 51bis 141
 1 Il procedimento e il giudizio per le azioni punibili in conformità degli articoli 47 e
 
 48 incombono ai Cantoni.
 2 Le infrazioni contemplate negli articoli 46, 49, 50 e 50bis sono perseguite e giudi-
 
 cate dal Dipartimento federale delle finanze, secondo le norme procedurali della
-legge federale del 22 marzo 1974138 sul diritto penale amministrativo.
+legge federale del 22 marzo 1974142 sul diritto penale amministrativo.
 
-131
-132
-133
-134
 135
 136
 137
+138
+139
+140
+141
 
 Nuovo testo giusta il n. 22 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
 Introdotto dal n. 22 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
@@ -1657,44 +1916,44 @@ RS 311.0
 RS 313.0
 Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885). Nuovo testo
 giusta il n. 22 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-138 RS 313.0
+142 RS 313.0
 
-28
+30
 
 Banche e casse di risparmio - LF
 
 952.0
 
 Capo quindicesimo: Disposizioni transitorie e finali
-Art. 52139
+Art. 52143
 Art. 53
 1 Con l’entrata in vigore della presente legge sono abrogati:
 
-a.140 le disposizioni cantonali sulle banche, ad eccezione di quelle che si riferiscono alle banche cantonali, le disposizioni che disciplinano il commercio, a
+a.144 le disposizioni cantonali sulle banche, ad eccezione di quelle che si riferiscono alle banche cantonali, le disposizioni che disciplinano il commercio, a
 titolo professionale, delle cartevalori, come anche le disposizioni concernenti
 la vigilanza sul rispetto delle norme di diritto cantonale contro gli abusi in
 materia d’interesse;
 b.
 
-l’articolo 57 del titolo finale del Codice civile svizzero141.
+l’articolo 57 del titolo finale del Codice civile svizzero145.
 
 2 Le disposizioni cantonali sul privilegio legale in favore dei depositi a risparmio
 
 cessano di essere valide se, entro tre anni a contare dall’entrata in vigore della presente legge, non sono state sostituite da nuove disposizioni che siano conformi agli
 articoli 15 e 16.
-Art. 54142
-Art. 55143
+Art. 54146
+Art. 55147
 Art. 56
 Il Consiglio federale fissa il giorno in cui la presente legge entra in vigore ed emana
 le disposizioni necessarie per la sua esecuzione.
-Data dell’entrata in vigore: 1° marzo 1935144
+Data dell’entrata in vigore: 1° marzo 1935148
 
-139
-140
-141
-142
 143
 144
+145
+146
+147
+148
 
 Disp. trans. priva d’oggetto.
 Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
@@ -1704,30 +1963,30 @@ Abrogato dal n. 17 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 
 Abrogato dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885).
 DCF del 26 feb. 1935 (RU 51 151).
 
-29
+31
 
 952.0
 
 Credito
 
-Disposizioni finali della modificazione del 21 marzo 1971145
+Disposizioni finali della modificazione del 21 marzo 1971149
 1 Le banche e le società finanziarie fondate prima dell’entrata in vigore della presen-
 
-te legge146 non devono sollecitare una nuova autorizzazione per continuare l’attività.
+te legge150 non devono sollecitare una nuova autorizzazione per continuare l’attività.
 2 Le società finanziarie che d’ora in poi soggiacciono alla presente legge devono
 
 notificarsi alla Commissione delle banche entro tre mesi a contare dall’entrata in
 vigore della legge.
 3 Le banche e le società finanziarie devono adeguarsi, nel biennio successivo all’en-
 
-trata in vigore della presente legge, alle prescrizioni dell’articolo 3 capoverso 2 lettere a, c e d e a quelle dell’articolo 3bis capoverso 1 lettera c147, altrimenti
+trata in vigore della presente legge, alle prescrizioni dell’articolo 3 capoverso 2 lettere a, c e d e a quelle dell’articolo 3bis capoverso 1 lettera c151, altrimenti
 l’autorizzazione può essere revocata.
 4 Per tener conto del carattere particolare delle società finanziarie e delle casse di
 
 credito a termine differito, il Consiglio federale è autorizzato a emanare prescrizioni
 speciali.
 
-Disposizioni finali della modificazione del 18 marzo 1994148
+Disposizioni finali della modificazione del 18 marzo 1994152
 1 Le persone fisiche o giuridiche che, al momento dell’entrata in vigore della modi-
 
 ficazione del 18 marzo 1994 della presente legge, detengono depositi del pubblico
@@ -1747,23 +2006,23 @@ no soddisfare le disposizioni dell’articolo 3 capoverso 2 lettere cbis e d e d
 4 capoverso 2bis.
 4 Entro tre anni dall’entrata in vigore della presente modificazione, i Cantoni devono
 
-garantire l’osservanza delle disposizioni dell’articolo 3a149 capoverso 1 e
+garantire l’osservanza delle disposizioni dell’articolo 3a153 capoverso 1 e
 dell’articolo 18 capoverso 1. Ove la vigilanza ai sensi dell’articolo 3a capoverso 2
 fosse trasferita alla Commissione delle banche prima dello spirare di questo termine,
 la condizione posta dall’articolo 18 capoverso 1 deve essere soddisfatta al momento
 del trasferimento.
 
-145
-146
+149
+150
 
 RU 1971 809; FF 1970 I 885
 Questa legge è entrata in vigore il 1° luglio 1971 (art. 1 del DCF del 24 giugno 1971 –
 RU 1971 825).
-147 Questa disposizione è abrogata.
-148 RU 1995 246; FF 1993 I 609
-149 Oggi, questo articolo ha un nuovo testo.
+151 Questa disposizione è abrogata.
+152 RU 1995 246; FF 1993 I 609
+153 Oggi, questo articolo ha un nuovo testo.
 
-30
+32
 
 Banche e casse di risparmio - LF
 
@@ -1783,7 +2042,7 @@ nizzate secondo il diritto svizzero devono annunciare alla Commissione delle ban
 tutte le filiali, succursali, agenzie ed uffici di rappresentanza che hanno istituito
 all’estero.
 
-Disposizioni finali della modificazione del 22 aprile 1999150
+Disposizioni finali della modificazione del 22 aprile 1999154
 1 Le banche cantonali già sottoposte integralmente alla vigilanza della Commissione
 
 delle banche al momento dell’entrata in vigore della presente legge sono considerate
@@ -1797,7 +2056,7 @@ l’assenso del Cantone.
 assimilata alla partecipazione del Cantone secondo l’articolo 3a purché questi non
 riduca la sua partecipazione.
 
-Disposizioni finali della modificazione del 3 ottobre 2003151
+Disposizioni finali della modificazione del 3 ottobre 2003155
 1 Entro un anno dall’entrata in vigore della presente modifica, l’autodisciplina deve
 
 essere presentata alla Commissione delle banche per approvazione.
@@ -1806,16 +2065,33 @@ essere presentata alla Commissione delle banche per approvazione.
 trata in vigore della presente modifica, per la liquidazione così come per la moratoria
 per le banche o la moratoria concordataria è determinante il diritto anteriore.
 
-150
-151
+154
+155
 
 RU 1999 2405; FF 1998 3007
 RU 2004 2767; FF 2002 7175
 
-31
+33
 
 952.0
 
-32
-
 Credito
+
+Disposizioni finali della modificazione del 17 dicembre 2004156
+1 Chiunque gestisce effettivamente a partire dalla Svizzera un gruppo finanziario o
+
+un conglomerato finanziario senza gestire una banca in Svizzera deve annunciarsi
+alla Commissione delle banche entro tre mesi dall’entrata in vigore della presente
+modifica.
+2 I gruppi finanziari e i conglomerati finanziari esistenti devono conformarsi alle
+
+nuove prescrizioni entro due anni dall’entrata in vigore della presente modifica.
+3 La Commissione delle banche può prorogare tali termini su domanda tempestiva e
+
+motivata.
+
+156
+
+34
+
+RU 2005 5269; FF 2003 3233
