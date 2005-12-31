@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07.01"
 title: "Règlement d'application de la loi instituant une assurance en cas de maternité et d'adoption"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/178252/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/178253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ Genève pour le compte d'employeurs assujettis.
 activité salariée dans le canton.
 Art. 2 Cotisations
 1 Les cotisations sont uniquement destinées à couvrir les prestations de l'assurance en cas de maternité et d'adoption et les frais d'administration.
-2 Le taux de cotisation des assurés exerçant une activité lucrative salariée est fixé à 0,26 %. Ces cotisations sont réparties en parts égales entre l'employeur et le salarié. Il incombe
-toutefois à l'employeur de payer l'intégralité des cotisations à la caisse de compensation à laquelle il est affilié.
+2 Le taux de cotisation des assurés exerçant une activité lucrative salariée est fixé à 0,04%. Ces cotisations sont réparties en parts égales entre l'employeur et le salarié. Il incombe
+toutefois à l'employeur de payer l'intégralité des cotisations à la caisse de compensation à laquelle il est affilié.(1)
 3 Pour les personnes de condition indépendante et les salariés d'employeurs non tenus de cotiser à l'AVS, les cotisations sont assumées uniquement par la personne de condition
 indépendante ou par le salarié d'un employeur non tenu de cotiser. Ces cotisations sont en principe calculées sur la base du revenu d'indépendant taxé fiscalement dans le canton de
 Genève. En cas de revenu taxé par un autre canton, la personne de condition indépendante peut apporter la preuve de son revenu réalisé exclusivement dans le canton de Genève.
@@ -58,7 +58,7 @@ Art. 7 Frais d'administration
 1 Conformément à l'article 132, alinéa 1, du règlement sur l'assurance-vieillesse et survivants, du 31 octobre 1947, les frais d'administration résultant de l'application de la loi instituant
 une assurance en cas de maternité et d'adoption par les caisses de compensation doivent être intégralement couverts.
 2 Le fonds cantonal de compensation de l'assurance-maternité rembourse les frais de gestion de chaque caisse pratiquant l'assurance cantonale en cas de maternité et d'adoption.
-3 Le taux de participation aux frais d'administration est le même pour toutes les caisses de compensation. Il est à 6 % des cotisations perçues.
+3 Le taux de participation aux frais d'administration est le même pour toutes les caisses de compensation. Il est à 13% des cotisations perçues. (1)
 4 Il est adapté par le Conseil d'Etat sur proposition du conseil d'administration du fonds cantonal de compensation de l'assurance-maternité.
 Art. 8 Fonds cantonal de compensation de l'assurance-maternité
 1 Le fonds cantonal de compensation de l'assurance-maternité encaisse les excédents provenant de l'assurance cantonale en cas de maternité et d'adoption pratiquée par les caisses
@@ -90,7 +90,7 @@ Art. 12 Paiement des prestations
 paiement par les soins de la caisse de compensation.
 Art. 13 Dénonciation
 Les caisses de compensation autorisées à pratiquer l'assurance cantonale en cas de maternité et d'adoption et le fonds de compensation de l'assurance-maternité ont le devoir de
-dénoncer les infractions dont ils ont connaissance au département de l'action sociale et de la santé.
+dénoncer les infractions dont ils ont connaissance au département de la solidarité et de l'emploi.
 
 Chapitre VI Voies de droit
 
@@ -130,14 +130,19 @@ Intitulé
 
 J 5 07.01
 
-R d'application de la loi instituant une assurance en cas de maternité et d’adoption
-
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+R d'application de la loi instituant une assurance en cas de maternité et d'adoption
 
 Date d'adoption
-11.05.2005
 
 Entrée en vigueur
+
+11.05.2005
+
 01.07.2005
+
+09.11.2005
+
+01.01.2006
+
+Modifications :
+1. n.t. : 2/2, 7/3
