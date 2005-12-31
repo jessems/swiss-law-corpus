@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050"
 title: "Legge federale del 24 marzo 1995 sullo statuto e sui compiti dell'Istituto federale della proprietà intellettuale (LIPI)"
 short: "LIPI"
 lang: "it"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20040201-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della proprietà intellettuale
 172.010.31
 
 (LIPI)
-del 24 marzo 1995 (Stato 20 gennaio 2004)
+del 24 marzo 1995 (Stato 13 dicembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64 e 85 numero 1 della Costituzione federale1,2
@@ -44,12 +44,9 @@ Compiti
 1 L’Istituto adempie i seguenti compiti:
 
 a.4 cura la preparazione e l’esecuzione di atti legislativi concernenti i brevetti
-d’invenzione, la protezione di design, i diritti d’autore e diritti affini, le topografie di semi-conduttori, i marchi e le indicazioni di provenienza, gli
+d’invenzione, la protezione di design, i diritti d’autore e diritti affini, le
+topografie di semi-conduttori, i marchi e le indicazioni di provenienza, gli
 stemmi e altri segni pubblici nonché di altri atti legislativi in materia di proprietà intellettuale sempre che non siano di competenza di altre unità amministrative della Confederazione;
-b.
-
-esegue, in base alla legislazione speciale, gli atti di cui alla lettera a nonché i
-trattati internazionali in materia di proprietà intellettuale;
 
 RU 1995 5050
 1
@@ -70,6 +67,11 @@ Nuovo testo giusta il n. II 2 dell’all. alla L del 5 ott. 2001 sul design, in 
 
 Organizzazione dell'Amministrazione federale
 
+b.
+
+esegue, in base alla legislazione speciale, gli atti di cui alla lettera a nonché i
+trattati internazionali in materia di proprietà intellettuale;
+
 c.
 
 offre la sua consulenza al Consiglio federale e alle altre autorità federali su
@@ -83,9 +85,7 @@ nel settore della proprietà intellettuale;
 
 e.
 
-collabora nell’ambito della rappresentanza della Svizzera presso altre
-organizzazioni o altri accordi internazionali, sempre che questi riguardino la
-proprietà intellettuale;
+collabora nell’ambito della rappresentanza della Svizzera presso altre organizzazioni o altri accordi internazionali, sempre che questi riguardino la proprietà intellettuale;
 
 f.
 
@@ -97,9 +97,8 @@ fornisce, nel suo settore di competenze, prestazioni di servizi sulla base del
 diritto privato; in particolare diffonde informazioni sui sistemi di protezione
 dei beni immateriali e sullo stato della tecnica.
 
-2 Il Consiglio federale può assegnare altri compiti all’Istituto; gli articoli 13-15 sono
-
-applicabili.
+2 Il Consiglio federale può assegnare altri compiti all’Istituto; gli articoli 13 e 14
+sono applicabili.5
 3 L’Istituto collabora con l’Organizzazione europea dei brevetti, con altre organiz-
 
 zazioni internazionali nonché con organizzazioni svizzere ed estere.
@@ -127,28 +126,37 @@ c.
 l’organo di revisione.
 
 2 Essi vengono designati dal Consiglio federale.
+3 Presenta al Consiglio federale una domanda d’approvazione riguardante il regola-
 
+mento delle tasse.6
 Art. 4
 
 Consiglio d’istituto
 
 1 Il consiglio d’istituto si compone del presidente e di otto altri membri.
 2 Approva il rapporto di gestione, il conto d’esercizio e il preventivo dell’Istituto.
-3 Presenta al Consiglio federale una domanda d’approvazione riguardante il regola-
-
-mento delle tasse e propone le indennità che la Confederazione deve versare per prestazioni economiche generali dell’Istituto.
-4 Determina la composizione della direzione.
+5
+6
 
 2
+
+Nuovo testo giusta il n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004,
+in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+Intrototto dal n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore
+dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
 
 Statuto e compiti dell'Istituto federale della proprietà intellettuale
 
 172.010.31
 
-5 L’articolo 6a capoversi 1–5 della legge del 24 marzo 20005 sul personale federale
+3 Presenta al Consiglio federale una domanda d’approvazione riguardante il regola-
+
+mento delle tasse.7
+4 Determina la composizione della direzione.
+5 L’articolo 6a capoversi 1–5 della legge del 24 marzo 20008 sul personale federale
 
 si applica per analogia all’onorario dei membri del consiglio d’istituto e alle altre
-condizioni contrattuali convenute con queste persone.6
+condizioni contrattuali convenute con queste persone.9
 Art. 5
 
 Direttore
@@ -184,33 +192,29 @@ Personale
 
 federale emana le necessarie prescrizioni.
 2 Nell’assunzione del personale l’Istituto gode di ampie competenze.
-3 Le condizioni d’assunzione dei membri della direzione sono fissate dal consiglio
-
-d’istituto. L’articolo 6a capoversi 1–5 della legge del 24 marzo 20007 sul personale
-federale si applica per analogia.8
-
-5
-6
 
 7
 8
+9
 
+Nuovo testo giusta il n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004,
+in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
 RS 172.220.1
 Introdotto dal n. I 1 della LF del 20 giu. 2003 sulla rimunerazione e su altre
 condizioni contrattuali convenute con i quadri di grado più elevato e i membri
 degli organi dirigenti di aziende e di stabilimenti della Confederazione, in vigore
 dal 1° feb. 2004 (RU 2004 297 300; FF 2002 6688 6705).
-RS 172.220.1
-Per. introdotto dal n. I 1 della LF del 20 giu. 2003 sulla rimunerazione e su altre
-condizioni contrattuali convenute con i quadri di grado più elevato e i membri degli
-organi dirigenti di aziende e di stabilimenti della Confederazione, in vigore dal
-1° feb. 2004 (RU 2004 297 300; FF 2002 6688 6705).
 
 3
 
 172.010.31
 
 Organizzazione dell'Amministrazione federale
+
+3 Le condizioni d’assunzione dei membri della direzione sono fissate dal consiglio
+
+d’istituto. L’articolo 6a capoversi 1–5 della legge del 24 marzo 200010 sul personale
+federale si applica per analogia.11
 
 Sezione 3: Vigilanza
 Art. 9
@@ -249,14 +253,34 @@ assicurargli la liquidità.
 3 L’Istituto investe il denaro eccedente presso la Confederazione a tassi d’interesse
 
 di mercato.
-Art. 12
+Art. 1212
 
 Mezzi d’esercizio
 
 I mezzi d’esercizio dell’Istituto sono composti dalle tasse riscosse per l’esecuzione
-dei compiti derivanti dalla sovranità, dalle rimunerazioni per prestazioni di servizi
-nonché dalle indennità per prestazioni economiche generali.
+dei suoi compiti derivanti dalla sovranità dello Stato, nonché dalle rimunerazioni per
+prestazioni di servizi.
+
+10
+11
+
+12
+
+4
+
+RS 172.220.1
+Per. introdotto dal n. I 1 della LF del 20 giu. 2003 sulla rimunerazione e su altre
+condizioni contrattuali convenute con i quadri di grado più elevato e i membri degli
+organi dirigenti di aziende e di stabilimenti della Confederazione, in vigore dal
+1° feb. 2004 (RU 2004 297 300; FF 2002 6688 6705).
+Nuovo testo giusta il n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004,
+in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+
+Statuto e compiti dell'Istituto federale della proprietà intellettuale
+
 Art. 13
+
+172.010.31
 
 Tasse per attività in virtù della sovranità
 
@@ -264,29 +288,15 @@ Tasse per attività in virtù della sovranità
 
 zione nell’ambito del diritto dei beni immateriali, alla tenuta e all’edizione di registri, al rilascio di autorizzazioni e alla sorveglianza sulle società di gestione nonché
 alle pubblicazioni prescritte legalmente.
-2 Le tasse devono essere fissate in modo tale che, con le rimunerazioni e le inden-
-
-nità, coprano, nella media quadriennale, i costi per ogni settore di diritti di protezione.
+2 ...13
 3 Il regolamento delle tasse dell’Istituto sottostà all’approvazione del Consiglio federale.
 
-4
-
-Statuto e compiti dell'Istituto federale della proprietà intellettuale
-
 Art. 14
-
-172.010.31
 
 Rimunerazioni per prestazioni di servizi
 
 Le rimunerazioni per prestazioni di servizi dell’Istituto sono fissate secondo il mercato; l’Istituto rende note, di volta in volta, le tariffe valide.
-Art. 15
-
-Indennità per prestazioni economiche generali
-
-Le prestazioni economiche generali di cui all’articolo 2 capoverso 1 lettere a e c-f,
-nonché capoverso 2, ordinate dalla Confederazione nell’ambito di una pianificazione
-quadriennale sono indennizzate.
+Art. 1514
 Art. 16
 
 Riserve
@@ -319,30 +329,39 @@ Diritto transitorio
 
 rale).
 2 Esso riceve in proprietà l’inventario dell’Ufficio federale.
+
+13
+14
+
+Abrogato dal n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004, con effetto
+dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+Abrogato dal n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004, con effetto
+dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+
+5
+
+172.010.31
+
+Organizzazione dell'Amministrazione federale
+
 3 I rapporti d’impiego saranno sottoposti al più tardi il 1° gennaio 1997 al nuovo di-
 
 ritto del personale conformemente all’articolo 8, alle condizioni esistenti.
 4 Tasse e rimunerazioni, divenute esigibili prima dell’entrata in vigore del nuovo
 
 diritto, sono determinate secondo il vecchio diritto.
-
-5
-
-172.010.31
 Art. 19
-
-Organizzazione dell'Amministrazione federale
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 9 1° gennaio 1996
+Data dell’entrata in vigore: 15 1° gennaio 1996
 art. 3 e 4 cpv. 1, 2 e 4: 15 novembre 1995
 art. 4 cpv. 3 e 13 cpv. 3: 1° gennaio 1997
 
-9
+15
 
 6
 
@@ -354,15 +373,15 @@ Statuto e compiti dell'Istituto federale della proprietà intellettuale
 Appendice
 
 Modificazione di altri atti legislativi
-1. La legge sull’organizzazione dell’amministrazione10 è modificata come segue:
+1. La legge sull’organizzazione dell’amministrazione
+del 19 settembre 197816 è modificata come segue:
 Art. 58 cpv. 1 lett. c
-stralciare
-Ufficio federale della proprietà intellettuale
-Bundesamt für geistiges Eigentum
-Office fédéral de la propriété intellectuel
+...
 Art. 58 cpv. 1 lett. e
 ...
-2. La legge federale del 28 agosto 199211 sulla protezione dei marchi e delle indicazioni di provenienza è modificata come segue:
+
+2. La legge federale del 28 agosto 199217 sulla protezione dei marchi e
+delle indicazioni di provenienza è modificata come segue:
 Art. 10 cpv. 2 e 4
 2 ...
 4 Abrogato
@@ -378,9 +397,9 @@ Art. 41 cpv. 2
 Art. 43 cpv. 2
 Abrogato
 
-10
+16
 
-11
+17
 
 [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 allegato n. 2 510
@@ -396,7 +415,9 @@ Organizzazione dell'Amministrazione federale
 
 Art. 45 cpv. 2
 ...
-3. La legge federale del 30 marzo 190012 sui disegni e modelli industriali è modificata come segue:
+
+3. La legge federale del 30 marzo 190018 sui disegni e modelli industriali
+è modificata come segue:
 Art. 10 cpv. 1 e 2
 1 ...
 2 Abrogato
@@ -405,20 +426,21 @@ Art. 15 cpv. 2 n. 2
 ...
 Art. 22 cpv. 2
 Abrogato
-4. La legge federale del 25 giugno 195413 sui brevetti d’invenzione è modificata
-come segue:
+
+4. La legge federale del 25 giugno 195419 sui brevetti d’invenzione
+è modificata come segue:
 Art. 41
 ...
 Art. 42–44
 Abrogati
 Art. 48 cpv. 1 lett. a
-Stralciare il rinvio (art. 42 cpv. 3)
+...
 Art. 49 cpv. 3 e 4, art. 55a, art. 59a cpv. 2, art. 96 cpv. 1bis, art. 97 lett. c, art. 98
 cpv. 2, art. 105 cpv. 2 e art. 119
 Abrogati
 
-12
-13
+18
+19
 
 8
 
