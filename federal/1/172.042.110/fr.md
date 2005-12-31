@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordonnance du 27 octobre 1999 sur les émoluments en matière d'état civil (OEEC)"
 short: "OEEC"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20040701-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les émoluments en matière d’état civil
 172.042.110
 
 (OEEC)
-du 27 octobre 1999 (Etat le 22 juin 2004)
+du 27 octobre 1999 (Etat le 27 décembre 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 48 du code civil (CC)1,
@@ -66,12 +66,12 @@ RS 210
 RS 611.010
 3
 Nouvelle teneur selon l’art. 27 de l’O du 4 déc. 2000 sur la procréation médicalement
-assistée (RS 814.902.2).
+assistée (RS 810.112.2).
 4
-RS 814.902.2
+RS 810.112.2
 5
 Phrase introduite par l’art. 27 de l’O du 4 déc. 2000 sur la procréation médicalement
-assistée (RS 814.902.2).
+assistée (RS 810.112.2).
 
 1
 
@@ -231,9 +231,9 @@ Introduite par le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er juil
 RS 211.112.2
 Nouvelle teneur de la phrase le ch. I de l’O du 28 avril 2004, en vigueur depuis le
 1er juillet 2004 (RO 2004 2903).
-RS 814.90
+RS 810.11
 Introduit par l’art. 27 de l’O du 4 déc. 2000 sur la procréation médicalement assistée
-(RS 814.902.2).
+(RS 810.112.2).
 
 3
 
@@ -261,7 +261,8 @@ Art. 13
 
 Réduction ou remise d’émoluments
 
-L’émolument et les débours peuvent être réduits ou remis pour de justes motifs, notamment:
+L’émolument et les débours peuvent être réduits ou remis pour de justes motifs,
+notamment:
 a.
 
 lorsque l’assujetti est dans le besoin;
@@ -325,8 +326,7 @@ Art. 5, al. 3
 Abrogé
 Annexe
 Abrogée
-2. L’ordonnance du 30 janvier 1985 sur les émoluments à percevoir par les
-représentations diplomatiques et consulaires suisses13 est modifiée comme suit:
+2. L’ordonnance du 30 janvier 1985 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses13 est modifiée comme suit:
 Art. 18, al. 3
 ...
 3. L’ordonnance du 1er juin 1953 sur l’état civil14 est modifiée comme suit:
@@ -345,7 +345,8 @@ La présente ordonnance entre en vigueur le 1er janvier 2000.
 RS 172.041.14. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
 [RO 1985 294, 1988 1910, 1989 220 ch. II, 1996 2976, 2000 1480, 2001 1370,
 2002 3151 art. 60 ch.4. RO 2004 815 art. 16]
-RS 211.112.1
+[RO 1953 815, 1977 2065, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006,
+1999 3028 3480, 2004 2915 art. 99 al. 1 ch. 2. RO 2005 1823].
 
 5
 
@@ -376,13 +377,19 @@ Documents établis sur formule suisse ou internationale
 Documents tirés de la banque de données centrale Infostar
 (à l’exception du ch. 1.2)
 
-25
-
 1.2
+1.2.1
+1.2.2
 
-Certificat relatif au statut familial enregistré
+Certificat relatif à l’état de famille enregistré
+– Emolument de base
+– Par personne supplémentaire autre que le titulaire, ses père
+et mère (émolument maximal: 70 francs)
 
-100
+25
+30–100
+30
+10
 
 1.3 à 1.5 ...
 1.6
@@ -424,11 +431,6 @@ Copie complète d’un feuillet du registre des familles
 – Par personne supplémentaire autre que le titulaire
 du feuillet du registre des familles, en sus
 
-40
-
-40
-5
-
 4
 
 Copies de pièces justificatives et de traductions, y compris le
@@ -438,27 +440,32 @@ certificat de conformité à l’original
 
 Pour la première page
 
-30
-
-4.2
-
-Dès la deuxième page, par page
-
-2
-
 15
 
 6
 
+40
+
+40
+5
+
+30
+
 Mise à jour selon l’art. 60 ch. 1 de l’O du 20 sept. 2002 sur les documents d’identité
-(RS 143.11) et le ch. II de l’O du 28 avril 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 2903).
+(RS 143.11), le ch. II de l’O du 28 avril 2004 (RO 2004 2903) et le ch. III al. 2 de l'O du
+9 déc. 2005 (RO 2005 5679).
 
 En matière d’état civil
 
 172.042.110
 
 Francs
+
+4.2
+
+Dès la deuxième page, par page
+
+2
 
 5
 
@@ -471,13 +478,13 @@ remise d’un duplicata ou d’un exemplaire de substitution
 
 30
 
+5.2
+
 Vérification et mise à jour éventuelle du certificat de famille
 effectuées indépendamment d’une inscription au registre
 correspondant
 
 25
-
-5.2
 
 6
 
@@ -499,8 +506,9 @@ Vérification de l’état civil, par personne
 
 6.4
 
-Renseignements sur l’identité des parents biologiques, en application de l’art. 268c CC (sont applicables les ch. 8.7 et 8.8, de
-l’annexe 2)
+Renseignements sur l’identité des parents biologiques,
+en application de l’art. 268c CC (sont applicables les ch. 8.7 et
+8.8, de l’annexe 2)
 
 II.
 
@@ -542,10 +550,14 @@ préparatoire du mariage
 
 50
 
+8.2
+
 Réception de déclarations concernant le nom porté après la
 dissolution du mariage
 
 50
+
+8.3
 
 Réception de déclarations de soumission du nom au droit
 national, lorsqu’elles sont faites indépendamment d’une
@@ -553,9 +565,6 @@ déclaration concernant le nom ou de l’annonce d’une naissance
 ou après la clôture de la procédure préparatoire du mariage
 
 50
-
-8.2
-8.3
 
 16
 
@@ -929,7 +938,9 @@ du dossier de mariage
 
 Mise à jour selon le ch. II de l’O du 28 avril 2004, en vigueur depuis le 1er juillet 2004
 (RO 2004 2903).
-RS 211.112.2
+[RO 1953 815, 1977 2065, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006,
+1999 3028 3480, 2004 2915 art. 99 al. 1 ch. 2. RO 2005 1823]. Voir actuellement l'O du
+28 avril 2004 sur l'état civil (RS 211.112.2).
 
 11
 
@@ -1069,10 +1080,12 @@ Echange d’actes entre la Suisse et l’étranger
 1
 
 Transmission de documents d’état civil étrangers
-Il n’est pas perçu d’émolument pour la traduction et la légalisation de documents transmis d’office pour saisie dans la banque
-de données centrale Infostar lorsque ces opérations peuvent être
-effectuées par le personnel de la représentation. Les frais relatifs
-à l’intervention de tiers sont remboursés à titre de débours.
+Il n’est pas perçu d’émolument pour la traduction et la
+légalisation de documents transmis d’office pour saisie dans la
+banque de données centrale Infostar lorsque ces opérations
+peuvent être effectuées par le personnel de la représentation.
+Les frais relatifs à l’intervention de tiers sont remboursés à titre
+de débours.
 
 1.1
 
@@ -1086,8 +1099,6 @@ suffit pas, par demi-heure
 
 75
 
-1.3
-
 Expertises effectuées sur instruction d’offices de l’état civil,
 d’autorités cantonales de surveillance ou de l’Office fédéral de
 l’état civil (recherche de documentation, investigations menées
@@ -1095,6 +1106,8 @@ pour élucider un état de fait, entremise pour l’obtention
 d’expertises, etc.), par demi-heure
 
 75
+
+1.3
 
 2
 
@@ -1120,12 +1133,12 @@ mariage ou des déclarations relatives aux conditions du mariage
 
 50
 
+3.2
+
 Réception de déclarations concernant le nom porté après
 la dissolution du mariage
 
 50
-
-3.2
 
 20
 
@@ -1156,7 +1169,8 @@ Préparation du mariage
 
 Mariage prévu en Suisse
 Réception de demandes d’exécution de la procédure préparatoire du mariage présentées par un fiancé ou les deux ensemble;
-sont compris les informations et conseils aux fiancés, la réception des déclarations relatives aux conditions du mariage
+sont compris les informations et conseils aux fiancés,
+la réception des déclarations relatives aux conditions du mariage
 (reçues conformément à l’art. 98, al. 3, CC), des déclarations
 concernant le nom après le mariage et des déclarations de
 soumission du nom au droit national
@@ -1270,6 +1284,8 @@ Transmission de documents
 3.2
 
 Certificat de capacité matrimoniale suisse
+
+15
 
 3.3
 
