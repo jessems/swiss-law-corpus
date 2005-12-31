@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379"
 title: "Ordinanza del 3 ottobre 1994 sulla promozione della proprietà d'abitazioni mediante i fondi della previdenza professionale (OPPA)"
 short: "OPPA"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20050101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mediante i fondi della previdenza professionale
 831.411
 
 (OPPA)
-del 3 ottobre 1994 (Stato 23 novembre 2004)
+del 3 ottobre 1994 (Stato 30 agosto 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30c capoverso 7, 30f e 97 capoverso 1 della legge federale del
@@ -247,8 +247,8 @@ il pagamento della prestazione di previdenza;
 c.
 
 il trasferimento di una parte della prestazione di libero passaggio a seguito di
-divorzio ad un istituto di previdenza dell’altro coniuge (art. 22 della legge del
-17 dicembre 19936 sul libero passaggio).
+divorzio ad un istituto di previdenza dell’altro coniuge (art. 22 della L del 17
+dic. 19936 sul libero passaggio).
 
 2 Se il creditore pignoratizio rifiuta il suo consenso, l’istituto di previdenza deve
 
@@ -330,10 +330,7 @@ Art. 14
 
 Trattamento fiscale
 
-1 I riscatti di anni di contribuzione possono essere dedotti dal reddito imponibile,
-
-sempre che non superino, con i prelievi anticipati, le pretese massime autorizzate dal
-regolamento della previdenza.
+1 ...7
 2 In caso di restituzione del prelievo anticipato, le imposte pagate vengono rimborsate
 
 senza interessi. Se vi sono stati diversi prelievi anticipati, in caso di restituzione di
@@ -365,6 +362,11 @@ sono considerati gli impegni risultanti da mutui contratti nel corso dei due ann
 precedono la vendita della proprietà d’abitazione, a condizione che l’assicurato provi
 che questi erano necessari per il finanziamento della sua proprietà.
 
+7
+
+Abrogato dal n. 1 dell’all. all’O del 10 giu. 2005, con effetto dal 1° gen. 2006
+(RU 2005 4279).
+
 5
 
 831.411
@@ -380,9 +382,9 @@ fondi della previdenza versati dall’assicurato per l’acquisto di quote di pa
 vengano trasferiti, in caso di uscita dalla cooperativa, ad un’altra cooperativa di
 costruzione d’abitazioni o ad un altro organismo di costruzione di cui l’assicurato
 stesso usa un’abitazione oppure ad un istituto di previdenza professionale.
-2 Il capoverso 1 si applica per analogia alle partecipazioni di cui all’articolo 3 lettere
+2 Il capoverso 1 si applica per analogia alle partecipazioni di cui all’articolo 3 lette-
 
-b–c.
+re b–c.
 Quote e partecipazioni simili vanno depositate presso il corrispondente istituto di
 previdenza fino al rimborso, all’insorgere del caso di previdenza o al pagamento in
 contanti.
@@ -404,29 +406,26 @@ Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 maggio 19867 che promuove la proprietà di abitazioni per mezzo
+L’ordinanza del 7 maggio 19868 che promuove la proprietà di abitazioni per mezzo
 della previdenza professionale per la vecchiaia è abrogata.
 Art. 20
 
 Modificazione del diritto vigente
 
-L’ordinanza del 13 novembre 19858 sulla legittimazione alle deduzioni fiscali per i
+L’ordinanza del 13 novembre 19859 sulla legittimazione alle deduzioni fiscali per i
 contributi a forme di previdenza riconosciute (OPP 3) è modificata come segue:
 Art. 3 cpv. 3, 4 e 5
-...9
+...
 Art. 4 cpv. 1 e 2
-...10
-7
+...
+
 8
 9
-10
 
 6
 
 [RU 1986 864]
-RS 831.461.3
-Testo inserito nell’O menzionata.
-Testo inserito nell’O menzionata.
+RS 831.461.3. Le modificazioni qui appresso sono state inserite nell’O menzionata.
 
 Promozione della proprietà d'abitazioni mediante i fondi
 della previdenza professionale
@@ -439,15 +438,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-Disposizione finale della modificazione del 27 ottobre 200411
+Disposizione finale della modificazione del 27 ottobre 200410
 Per quel che riguarda la limitazione o il rifiuto del versamento in caso di copertura
 insufficiente, le richieste di prelievo anticipato inoltrate prima del 1° gennaio 2005
-sottostanno alle disposizioni del diritto vigente.12
+sottostanno alle disposizioni del diritto vigente.
 
-11
-12
+10
 
-RS 831.441.1
 RU 2004 4643 all. 2
 
 7

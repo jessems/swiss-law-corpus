@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379"
 title: "Verordnung vom 3. Oktober 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge (WEFV)"
 short: "WEFV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit Mitteln der beruflichen Vorsorge
 831.411
 
 (WEFV)
-vom 3. Oktober 1994 (Stand am 23. November 2004)
+vom 3. Oktober 1994 (Stand am 30. August 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30c Absatz 7, 30f und 97 Absatz 1 des Bundesgesetzes
@@ -331,12 +331,7 @@ Art. 14
 
 Steuerliche Behandlung
 
-1 Einkäufe
-
-von Beitragsjahren können vom steuerbaren Einkommen abgezogen
-werden, soweit sie zusammen mit den Vorbezügen die reglementarisch maximal
-zulässigen Vorsorgeansprüche nicht überschreiten.
-
+1 ...7
 2 Bei Rückzahlung des Vorbezugs wird der bezahlte Steuerbetrag ohne Zins zurück-
 
 erstattet. Liegen mehrere Vorbezüge vor, so erfolgt bei deren Rückzahlung die
@@ -358,12 +353,6 @@ c.
 den für den Bund, den Kanton und die Gemeinde aufgrund eines Vorbezugs
 oder einer Pfandverwertung bezahlten Steuerbetrag.
 
-5
-
-831.411
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
 4. Kapitel: Besondere Bestimmungen
 Art. 15
 
@@ -371,6 +360,17 @@ Berechnung des Verkaufserlöses
 
 Für die Berechnung des Verkaufserlöses nach Artikel 30d Absatz 5 BVG werden die
 innerhalb von zwei Jahren vor dem Verkauf des Wohneigentums eingegangenen
+7
+
+Aufgehoben durch Anhang Ziff. 1 der V vom 10. Juni 2005, mit Wirkung seit
+1. Jan. 2006 (AS 2005 4279).
+
+5
+
+831.411
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
 Darlehensverpflichtungen nicht berücksichtigt, es sei denn, die versicherte Person
 weise nach, dass diese zur Finanzierung ihres Wohneigentums notwendig gewesen
 sind.
@@ -406,47 +406,42 @@ Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Mai 19867 über die Wohneigentumsförderung mit den
+Die Verordnung vom 7. Mai 19868 über die Wohneigentumsförderung mit den
 Mitteln der beruflichen Altersvorsorge wird aufgehoben.
+Art. 20
 
-7
+Änderung bisherigen Rechts
+
+Die Verordnung vom 13. November 19859 über die steuerliche Abzugsberechtigung
+für Beiträge an anerkannte Vorsorgeformen (BVV 3) wird wie folgt geändert:
+Art. 3 Abs. 3–5
+...
+Art. 4 Abs. 1 und 2
+...
+8
+9
 
 6
 
 [AS 1986 864]
+SR 831.461.3. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge
 
-Art. 20
+Art. 21
 
 831.411
-
-Änderung bisherigen Rechts
-
-Die Verordnung vom 13. November 19858 über die steuerliche Abzugsberechtigung
-für Beiträge an anerkannte Vorsorgeformen (BVV 3) wird wie folgt geändert:
-Art. 3 Abs. 3–5
-...9
-Art. 4 Abs. 1 und 2
-...10
-Art. 21
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-Schlussbestimmung der Änderung vom 27. Oktober 200411
+Schlussbestimmung der Änderung vom 27. Oktober 200410
 Für Gesuche um einen Vorbezug, die vor dem 1. Januar 2005 eingereicht wurden,
 gelten bezüglich der Einschränkung oder Verweigerung der Auszahlung bei Unterdeckung die Bestimmungen des bisherigen Rechts.
 
-8
-9
 10
-11
 
-SR 831.461.3
-Text eingefügt in der genannten V.
-Text eingefügt in der genannten V.
 AS 2004 4643 Anhang Ziff. 2
 
 7
