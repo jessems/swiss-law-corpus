@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV)"
 short: "OMédv"
 lang: "fr"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20040901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20040901-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments vétérinaires
 812.212.27
 
 (OMédV)
-du 18 août 2004 (Etat le 7 septembre 2004)
+du 18 août 2004 (Etat le 13 décembre 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 2, let. b, 42, al. 3, 44 et 82, al. 2, de la loi du 15 décembre 2000
@@ -99,12 +99,9 @@ Définitions
 
 1 Au sens de la présente ordonnance, on entend par:
 
-a.
-
-animaux de rente: les animaux appartenant aux espèces visées à l’art. 121 de
-l’ordonnance du 1er mars 1995 sur les denrées alimentaires3, ainsi que les
-abeilles;
-
+a.3 animaux de rente: les animaux appartenant aux espèces autorisées pour la
+production de denrées alimentaires en vertu de la législation sur les denrées
+alimentaires, ainsi que les abeilles;
 b.
 
 animaux de compagnie: les animaux appartenant aux espèces non autorisées
@@ -173,8 +170,8 @@ le dosage et la durée d’utilisation;
 e.
 
 les délais d’attente;
-
-RS 817.02
+Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
+alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
 RS 812.212.1
 
 Médicaments vétérinaires
@@ -273,20 +270,22 @@ doivent être administrés exclusivement en présence du vétérinaire.
 
 précoce, les médicaments vétérinaires doivent être remis uniquement pour le cheptel
 d’un détenteur donné, et uniquement si celui-ci a suivi un cours reconnu par l’Office
-fédéral de l’agriculture (OFAG) et par l’OVF et l’habilitant à effectuer de telles interventions.
-3 Il est interdit de remettre des médicaments réputés stupéfiants. Sont réservés les
+fédéral de l’agriculture (OFAG) et par l’OVF et l’habilitant à effectuer de telles
+interventions.
+3 Il est interdit de remettre à des animaux de rente des médicaments réputés stupé-
 
-médicaments vétérinaires autorisés par l’institut spécifiquement pour les indications
-mentionnées à l’al. 2.
+fiants.6 Sont réservés les médicaments vétérinaires autorisés par l’institut spécifiquement pour les indications mentionnées à l’al. 2.
 Art. 9
 
 Remise de médicaments dans les commerces zoologiques
 ou apicoles
 
-1 Toute personne qui entend remettre des médicaments vétérinaires dans un com-
+1 Toute personne habilitée à détenir et à vendre des animaux vivants dans un com-
 
-merce zoologique doit suivre une formation ad hoc approuvée par l’OVF. Cette personne n’a le droit de remettre que des médicaments destinés aux poissons d’ornement, aux oiseaux chanteurs et aux oiseaux d’ornement, aux pigeons-voyageurs, aux
-reptiles, aux amphibiens et aux petits mammifères.
+merce zoologique a le droit, en vertu de l’autorisation cantonale qui lui a été accordée conformément à l’art. 30 de la loi du 15 décembre 2000 sur les produits thérapeutiques7, de remettre des médicaments destinés aux poissons d’ornement, aux
+oiseaux chanteurs et aux oiseaux d’ornement, aux pigeons voyageurs, aux reptiles,
+aux amphibiens et aux petits mammifères, si elle a suivi une formation approuvée
+par l’OVF.8
 2 Toute personne qui entend remettre à des apiculteurs des médicaments destinés aux
 
 abeilles doit être titulaire d’une autorisation cantonale de commerce de détail. Une
@@ -294,24 +293,31 @@ telle autorisation peut être délivrée à tout requérant ayant suivi un cours
 par l’OVF et suivant régulièrement une formation continue. L’autorisation habilite
 également son titulaire à envoyer sans ordonnance à un apiculteur des médicaments
 destinés à la lutte antiparasitaire chez les abeilles.
-3 Les services d’inspection cantonaux des ruchers sont également habilités à remet-
-
-tre des médicaments destinés aux abeilles.
-
 5
+6
+7
+8
 
 4
 
 RS 0.811.119.136/.163/.349/.454.1
+Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
+alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
+RS 812.21
+Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
+alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
 
 Médicaments vétérinaires
 
 812.212.27
 
+3 Les services d’inspection cantonaux des ruchers sont également habilités à remet-
+
+tre des médicaments destinés aux abeilles.
 4 L’institut détermine les médicaments qui peuvent être remis. Il peut aussi prendre
 
 en compte les médicaments visés à l’art. 25 de l’ordonnance du 17 octobre 2001 sur
-les médicaments6.
+les médicaments9.
 
 Section 2
 Prescription et remise de médicaments destinés aux animaux de rente
@@ -334,6 +340,12 @@ cheptel.
 4 Les critères d’évaluation, la fréquence des visites et le contenu de la convention
 
 Médvét sont réglés à l’annexe 1.
+Art. 10a10
+
+Substances et préparations interdites
+
+Il est interdit d’administrer aux animaux de rente les substances et les préparations
+visées à l’annexe 4.
 Art. 11
 
 Quantité de médicaments vétérinaires prescrits ou remis
@@ -346,6 +358,10 @@ l’après-traitement des animaux concernés.
 
 selon l’indication et la taille du cheptel, des médicaments vétérinaires à titre de
 stocks, compte tenu des besoins suivants:
+
+9
+10
+
 a.
 
 prophylaxie: pour quatre mois au maximum;
@@ -354,6 +370,16 @@ b.
 
 traitement d’un animal ou d’un petit groupe d’animaux: pour trois mois au
 maximum;
+
+RS 812.212.21
+Introduit par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires et
+les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
+
+5
+
+812.212.27
+
+Substances thérapeutiques
 
 c.
 
@@ -370,44 +396,52 @@ représente la personne ou le cabinet vétérinaire ayant conclu une
 convention Médvét ne peut prescrire ou remettre des médicaments que pour
 l’indication en cours, le traitement et l’après-traitement choisis ainsi que pour le
 nombre d’animaux à traiter.
-
-6
-
-RS 812.212.21
-
-5
-
-812.212.27
-Art. 12
-
-Substances thérapeutiques
+Art. 1211
 
 Reconversion de médicaments autorisés
 
-1 Dans le cas des animaux de rente, seule est autorisée la reconversion de médica-
+1 Dans le cas des animaux de rente, seule est autorisée la reconversion:
 
-ments contenant exclusivement des principes actifs pour lesquels des concentrations
-maximales sont prévues dans la législation sur les denrées alimentaires ou qui figurent dans les listes a ou b de l’annexe 2.
-2 Est exclue toute reconversion de médicaments contenant des principes actifs dont
+a.
 
-l’administration aux animaux de rente n’est pas autorisée.
+des médicaments contenant exclusivement des principes actifs pour lesquels
+la législation sur les denrées alimentaires prévoit des concentrations maximales;
+
+b.
+
+des médicaments figurant dans les listes a ou b de l’annexe 2, ou
+
+c.
+
+des médicaments homéopathiques et anthroposophiques dont les principes
+actifs présentent une dilution D6 ou supérieure.
+
+2 Est
+
+exclue toute reconversion des substances et les préparations interdites
+(art. 10a).
+
 3 Dans le cas des animaux domestiqués des familles zoologiques des Equidae et des
 
 Camelidae ainsi que du gibier détenu en enclos et autorisé pour l’obtention de denrées alimentaires, il est aussi possible de prescrire ou de remettre des médicaments
 contenant des principes actifs qui ne satisfont pas aux exigences fixées à l’al. 1. Font
-exception les médicaments contenant des principes actifs interdits pour les animaux
-destinés à l’obtention de denrées alimentaires.
+exception les médicaments contenant les principes actifs visés à l’art. 10a.
 Art. 13
 
 Délais d’attente pour médicaments reconvertis
 
 1 Les médicaments vétérinaires autorisés pour une espèce de destination et une indi-
 
-cation données, mais utilisés pour une autre indication, sont soumis aux mêmes délais d’attente que pour l’indication autorisée, le dosage et le mode d’administration
-devant être par ailleurs les mêmes.
-2 Les médicaments vétérinaires autorisés pour une espèce de destination donnée ain-
+cation données, mais utilisés pour une autre indication, sont soumis aux mêmes
+délais d’attente que pour l’indication autorisée, le dosage et le mode d’administration devant être par ailleurs les mêmes.
+2 Les médicaments vétérinaires autorisés pour une espèce de destination donnée
 
-si que les médicaments à usage humain ne peuvent être administrés que conformément à leur autorisation. Les délais d’attente valables pour ces médicaments doivent être les suivants:
+ainsi que les médicaments à usage humain ne peuvent être administrés que conformément à leur autorisation. Les délais d’attente valables pour ces médicaments doivent être les suivants:
+
+11
+
+6
+
 a.
 
 si les principes actifs présents dans le médicament figurent dans la liste a de
@@ -418,9 +452,16 @@ b.
 si les principes actifs présents dans le médicament figurent dans la liste b de
 l’annexe 2 et que le médicament est administré à un animal de la même
 classe zoologique que l’animal pour lequel il est autorisé, le délai d’attente à
+
+Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
+alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
+
+Médicaments vétérinaires
+
+812.212.27
+
 respecter est le plus long délai d’attente prévu pour la classe zoologique de
 l’animal considéré;
-
 c.
 
 si les principes actifs d’un médicament font l’objet de concentrations maximales dans la législation sur les denrées alimentaires ou que le médicament
@@ -435,13 +476,6 @@ poissons.
 3 Si des indices permettent de déduire que les concentrations maximales ne peuvent
 
 pas être respectées du fait des délais d’attente fixés à l’al. 2, le vétérinaire prescripteur doit prolonger le délai d’attente.
-
-6
-
-Médicaments vétérinaires
-
-812.212.27
-
 4 Dans le cas des médicaments reconvertis en vertu de l’art. 12, al. 3, le délai
 
 d’attente est de 6 mois.
@@ -456,13 +490,14 @@ b.
 
 présentent une dilution D6 ou supérieure.
 
-Art. 14
+Art. 1412
 
 Formule magistrale
 
 Dans le cas des médicaments vétérinaires fabriqués selon une formule magistrale
-(art. 9, al. 2, let. a, LPTh), seuls peuvent être prescrits les principes actifs figurant
-dans la liste a de l’annexe 2.
+pour les animaux de rente (art. 9, al. 2, let. a, LPTh), seuls peuvent être prescrits les
+principes actifs figurant dans la liste a de l’annexe 2 ou présentant une dilution D6
+ou supérieure. L’art. 12, al. 3, est réservé.
 Art. 15
 
 Dispositions particulières pour les chevaux et les ânes
@@ -470,6 +505,17 @@ Dispositions particulières pour les chevaux et les ânes
 Un animal de la famille zoologique des Equidae est réputé animal de compagnie à
 vie s’il est accompagné d’un passeport stipulant qu’il n’est pas destiné à l’obtention
 de denrées alimentaires. Le passeport doit être conservé avec l’animal.
+
+12
+
+Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
+alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
+
+7
+
+812.212.27
+
+Substances thérapeutiques
 
 Section 3
 Fabrication d’aliments médicamenteux, prescription et
@@ -515,12 +561,6 @@ g.
 
 la date de la prescription.
 
-7
-
-812.212.27
-
-Substances thérapeutiques
-
 2 Les instructions d’utilisation pour le traitement d’un groupe d’animaux par voie
 
 orale doivent comporter les données visées à l’al. 1. Elles doivent être consignées
@@ -551,6 +591,13 @@ installations d’exploitation
 
 à l’aide de ses propres installations techniques doit être titulaire d’une autorisation
 de fabrication de l’institut.
+
+8
+
+Médicaments vétérinaires
+
+812.212.27
+
 2 Aucune autorisation de fabrication n’est requise pour l’exploitation agricole qui,
 
 pour son propre cheptel:
@@ -570,9 +617,6 @@ et l’administration de médicaments
 Toute exploitation agricole qui ajoute des médicaments aux aliments pour animaux
 ou qui administre des aliments médicamenteux à l’aide de ses propres installations
 techniques doit satisfaire aux exigences suivantes:
-
-8
-
 a.
 
 elle doit avoir conclu un contrat écrit avec un responsable technique;
@@ -593,11 +637,7 @@ elle doit disposer d’un système de documentation comportant les instructions
 de travail, le descriptif des procédures et le compte rendu des principaux
 processus.
 
-Médicaments vétérinaires
-
 Art. 20
-
-812.212.27
 
 Responsable technique
 
@@ -606,9 +646,9 @@ Responsable technique
 et veille en particulier à ce que les médicaments soient manipulés de manière appropriée au sein de l’exploitation. Il est responsable de la qualité et de l’administration
 correcte des aliments médicamenteux fabriqués dans l’exploitation. Il est habilité à
 donner des instructions dans son domaine d’activité.
-2 Il doit disposer des connaissances techniques nécessaires et doit en particulier sa-
+2 Il doit disposer des connaissances techniques nécessaires et doit en particulier
 
-tisfaire aux exigences professionnelles suivantes:
+satisfaire aux exigences professionnelles suivantes:
 a.
 
 il doit être au bénéfice d’une formation universitaire en médecine vétérinaire
@@ -616,7 +656,8 @@ ou en pharmacie;
 
 b.
 
-il doit avoir suivi une formation complémentaire de trois jours, qu’il doit rafraîchir tous les cinq ans dans le cadre d’un cours de formation continue
+il doit avoir suivi une formation complémentaire de trois jours, qu’il doit
+rafraîchir tous les cinq ans dans le cadre d’un cours de formation continue
 d’un jour.
 
 3 Si une exploitation a conclu une convention Médvét avec un vétérinaire, ce dernier
@@ -625,7 +666,13 @@ fait office de responsable technique pour autant qu’il ait suivi la formation 
 4 L’institut définit le contenu de la formation complémentaire et de la formation
 
 continue.
+
+9
+
+812.212.27
 Art. 21
+
+Substances thérapeutiques
 
 Exigences relatives aux installations d’adjonction et d’administration
 de médicaments
@@ -654,17 +701,7 @@ instructions nécessaires à son utilisation correcte.
 3 Sont réservées les conditions de mise en circulation conformément aux disposi-
 
 tions de la loi fédérale du 19 mars 1976 sur la sécurité d’installations et d’appareils
-techniques7.
-
-7
-
-RS 819.1
-
-9
-
-812.212.27
-
-Substances thérapeutiques
+techniques13.
 
 Chapitre 3
 Devoir de diligence et devoir de communication des détenteurs
@@ -698,12 +735,22 @@ sont échus.
 2 Si une telle confirmation ne peut être établie, il y a lieu de joindre une copie du
 
 journal des traitements et d’y consigner la maladie ou la blessure dont il s’agit.
-3 S’agissant des animaux à onglons, ces données doivent être consignées dans le do-
+13
 
-cument d’accompagnement au sens de l’art. 12 de l’ordonnance du 27 juin 1995 sur
-les épizooties8; s’agissant des chevaux de rente, elles doivent être consignées dans le
-passeport du cheval, pour autant qu’un tel passeport existe. Dans les autres cas,
-l’animal doit pouvoir être identifié sans équivoque par des tiers.
+10
+
+RS 819.1
+
+Médicaments vétérinaires
+
+812.212.27
+
+3 S’agissant des animaux à onglons, ces données doivent être consignées dans le
+
+document d’accompagnement au sens de l’art. 12 de l’ordonnance du 27 juin 1995
+sur les épizooties14; s’agissant des chevaux de rente, elles doivent être consignées
+dans le passeport du cheval, pour autant qu’un tel passeport existe. Dans les autres
+cas, l’animal doit pouvoir être identifié sans équivoque par des tiers.
 Art. 24
 
 Devoirs de diligence particuliers pour l’obtention de denrées
@@ -713,22 +760,11 @@ alimentaires
 
 être utilisés comme denrées alimentaires tant que le délai d’attente du médicament
 vétérinaire utilisé n’est pas échu pour les animaux correspondants. Sont réservées les
-dispositions de l’art. 20, al. 2 de l’ordonnance du 1er mars 1995 sur l’hygiène des
-viandes9.
+dispositions de l’art. 10, al. 2, de l’ordonnance du 23 novembre 2005 concernant
+l’abattage d’animaux et le contrôle des viandes15.16
 2 Le lait produit avant l’échéance du délai d’attente peut être utilisé comme aliment
 
 pour animaux de rente. Toute utilisation de ce lait doit être consignée à titre de traitement médicamenteux pour les animaux abreuvés. Il y a lieu de respecter les mêmes délais d’attente que pour le médicament correspondant.
-8
-9
-
-10
-
-RS 916.401
-RS 817.190
-
-Médicaments vétérinaires
-
-812.212.27
 
 Chapitre 4
 
@@ -754,9 +790,13 @@ b.
 
 les médicaments vétérinaires pour lesquels un délai d’attente doit être respecté;
 
-c.
+c.17 les médicaments utilisés selon les art. 6 et 12, sauf les médicaments visés à
+l’art. 13, al. 5;
 
-les médicaments utilisés selon les art. 6 et 12;
+14
+15
+16
+17
 
 d.
 
@@ -765,8 +805,19 @@ les médicaments vétérinaires non soumis à l’autorisation de mise sur le ma
 e.
 
 les médicaments importés au sens de l’art. 7.
+RS 916.401
+RS 817.190
+Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
+alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
+Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
+alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
 
+11
+
+812.212.27
 Art. 27
+
+Substances thérapeutiques
 
 Personne habilitée à remettre des médicaments
 
@@ -803,13 +854,7 @@ n’est requise, les nom et adresse du destinataire.
 ordre chronologique les bulletins de livraison pour tous les médicaments remis ainsi
 que les justificatifs pour chaque restitution ou destruction de médicaments. Elle doit
 également documenter les instructions d’utilisation correspondantes.
-
-11
-
-812.212.27
 Art. 28
-
-Substances thérapeutiques
 
 Détenteurs d’animaux de rente
 
@@ -855,6 +900,11 @@ le nom de la personne habilitée qui a prescrit, remis ou administré le médica
 
 chaque entrée à titre de stocks et chaque restitution ou destruction des médicaments
 visés à l’art. 26, les données suivantes:
+
+12
+
+Médicaments vétérinaires
+
 a.
 
 la date;
@@ -862,6 +912,8 @@ la date;
 b.
 
 la dénomination commerciale;
+
+812.212.27
 
 c.
 
@@ -885,10 +937,6 @@ procédure correspondante.
 
 slatifs.
 
-12
-
-Médicaments vétérinaires
-
 Chapitre 5
 Section 1
 
@@ -898,8 +946,6 @@ Contrôle
 Art. 30
 
 Compétences et attributions
-
-812.212.27
 
 1 Les vétérinaires cantonaux sont responsables des contrôles et des inspections ainsi
 
@@ -939,6 +985,12 @@ d.
 à prélever des échantillons d’animaux vivants ou abattus, de médicaments et
 d’aliments pour animaux;
 
+13
+
+812.212.27
+
+Substances thérapeutiques
+
 e.
 
 à confisquer, à saisir ou à garder en dépôt à l’intention de l’autorité compétente, voire à détruire tout médicament vétérinaire dangereux pour la santé,
@@ -961,22 +1013,15 @@ une directive technique la forme et le contenu des contrôles. En collaboration 
 les offices fédéraux compétents, il veille à ce que les contrôles prévus par la présente
 ordonnance soient coordonnés avec les contrôles relevant de la compétence desdits
 offices.
-
-13
-
-812.212.27
 Art. 31
-
-Substances thérapeutiques
 
 Fréquence des contrôles
 
-1 S’agissant des commerces de détail et des pharmacies vétérinaires privées qui dé-
+1 S’agissant des commerces de détail et des pharmacies vétérinaires privées qui
 
-tiennent des médicaments pour animaux de rente, ils doivent être contrôlés au moins
-tous les cinq ans; s’agissant des cabinets vétérinaires pour animaux de compagnie et
-des détenteurs d’animaux de rente, ils doivent être contrôlés au moins tous les dix
-ans.
+détiennent des médicaments pour animaux de rente, ils doivent être contrôlés au
+moins tous les cinq ans; s’agissant des cabinets vétérinaires pour animaux de compagnie et des détenteurs d’animaux de rente, ils doivent être contrôlés au moins tous
+les dix ans.
 2 Tout contrôle supplémentaire est fonction des risques.
 
 Art. 32
@@ -1011,6 +1056,8 @@ Comptes rendus périodiques à l’institut
 
 1 Les organes de contrôle rendent compte périodiquement à l’institut:
 
+14
+
 a.
 
 du nombre d’exploitations contrôlées;
@@ -1019,6 +1066,8 @@ b.
 
 du nombre et du type de contestations;
 
+Médicaments vétérinaires
+
 c.
 
 des mesures administratives ordonnées;
@@ -1026,6 +1075,8 @@ des mesures administratives ordonnées;
 d.
 
 des plaintes pénales déposées.
+
+812.212.27
 
 2 L’institut évalue ces comptes rendus et les publie sous une forme appropriée.
 
@@ -1037,7 +1088,7 @@ Exigences auxquelles doivent satisfaire les organes de contrôle
 
 sente ordonnance doivent disposer d’un système d’assurance-qualité conforme aux
 normes internationales reconnues et être accrédités conformément à l’ordonnance du
-17 juin 1996 sur l’accréditation et la désignation10.
+17 juin 1996 sur l’accréditation et la désignation18.
 2 Les inspecteurs doivent justifier de qualifications professionnelles adéquates et
 
 d’une expérience pratique; ils doivent en outre suivre régulièrement une formation
@@ -1045,18 +1096,7 @@ continue.
 3 Les inspecteurs doivent être indépendants des exploitations qu’ils inspectent. Ils
 
 sont tenus de se récuser lorsqu’ils se trouvent dans l’un des cas prévus par l’art. 10
-de la loi fédérale du 20 décembre 1968 sur la procédure administrative11.
-10
-11
-
-14
-
-RS 946.512
-RS 172.021
-
-Médicaments vétérinaires
-
-812.212.27
+de la loi fédérale du 20 décembre 1968 sur la procédure administrative19.
 
 Section 2
 Exigences relatives au traitement des données de consommation
@@ -1092,13 +1132,26 @@ Collections de données
 2 Les organes de contrôle compétents en vertu de la présente ordonnance sont autori-
 
 sés à traiter les données personnelles de leur propre chef.
+
+18
+19
+
+RS 946.512
+RS 172.021
+
+15
+
+812.212.27
+
+Substances thérapeutiques
+
 3 L’institut peut mettre les données recueillies à la disposition de l’OFSP, de l’OVF
 
 et de l’OFAG.
 4 Les données peuvent être publiées sous forme anonymisée.
 5 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
 
-sur la protection des données12.
+sur la protection des données20.
 
 Chapitre 6
 
@@ -1115,32 +1168,15 @@ Modification de l’annexe 2
 
 Le Département fédéral de l’intérieur procède régulièrement à l’adaptation de
 l’annexe 2 en fonction des connaissances techniques et scientifiques.
-
-12
-
-RS 235.1
-
-15
-
-812.212.27
 Art. 39
-
-Substances thérapeutiques
 
 Dispositions transitoires
 
-1 Les
-
-cantons peuvent continuer d’effectuer leurs inspections jusqu’à ce que
-l’institut ait statué sur la reconnaissance des services d’inspection.
-
+1 ...21
 2 Les organes de contrôle doivent satisfaire aux exigences fixées à l’art. 34 dans un
 
 délai de cinq ans à compter de l’entrée en vigueur de la présente ordonnance.
-3 Les dispositions relatives à l’obligation de tenir un registre et à l’obligation de do-
-
-cumenter sont également applicables aux médicaments vétérinaires de la médecine
-complémentaire jusqu’à ce que des conditions d’autorisation spécifiques soient édictées.
+3 ...22
 4 Les prémélanges pour aliments médicamenteux dont l’information n’indique pas si
 
 le mélange est adapté au procédé de préparation prévu (art. 19, let. c) peuvent encore
@@ -1160,7 +1196,17 @@ al. 2 à 4.
 3 Les art. 9 et 18 à 21 entrent en vigueur le 1er juillet 2005.
 4 Les art. 8, al. 2, et 11, al. 2, let. c, entrent en vigueur le 1er janvier 2006.
 
+20
+21
+22
+
 16
+
+RS 235.1
+Abrogé par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires et
+les objets usuels, avec effet au 1er janv. 2006 (RS 817.02).
+Abrogé par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires et
+les objets usuels, avec effet au 1er janv. 2006 (RS 817.02).
 
 Médicaments vétérinaires
 
@@ -1201,8 +1247,10 @@ Fréquence des visites des exploitations
 2 Les exploitations d’estivage doivent être visitées au moins une fois par saison.
 3 Les visites des exploitations doivent être judicieusement réparties sur toute l’année.
 
-Dans la mesure du possible, elles devront être opérées lors des visites du cheptel effectuées en vertu de raisons médicales. Dans les exploitations d’animaux à l’engrais
-fonctionnant par rotation, les visites doivent être réparties en fonction des rotations.
+Dans la mesure du possible, elles devront être opérées lors des visites du cheptel
+effectuées en vertu de raisons médicales. Dans les exploitations d’animaux à
+l’engrais fonctionnant par rotation, les visites doivent être réparties en fonction des
+rotations.
 
 3
 
@@ -1220,15 +1268,23 @@ Obligation d’archiver
 1 Le détenteur d’animaux de rente est tenu d’archiver les documents établis par le
 
 vétérinaire pendant au moins trois ans.
-2 Le vétérinaire est tenu d’archiver les copies de ces documents dans la documenta-
 
-tion visée à l’art. 27, al. 2. Toute autre visite de l’exploitation doit également y être
-consignée.
 17
 
 812.212.27
 
 Substances thérapeutiques
+
+2 Le vétérinaire est tenu d’archiver les copies de ces documents dans la documenta-
+
+tion visée à l’art. 27, al. 2. Toute autre visite de l’exploitation doit également y être
+consignée.
+
+18
+
+812.212.27
+
+Médicaments vétérinaires
 
 Annexe 2
 (art. 12 à 14)
@@ -1328,13 +1384,13 @@ V
 
 oral, parentéral
 
-18
-
 Remarques
+
+19
 
 812.212.27
 
-Médicaments vétérinaires
+Substances thérapeutiques
 
 Principe actif
 
@@ -1472,13 +1528,13 @@ Ag
 oral
 topique
 
-Remarques
+20
 
-19
+Remarques
 
 812.212.27
 
-Substances thérapeutiques
+Médicaments vétérinaires
 
 Principe actif
 
@@ -1511,82 +1567,98 @@ topique
 topique
 
 Iode sous forme de
-Ai
 – polyvidone iodée
 – iodure de potassium
 Kaolin (argile blanche, bolus alba)
-D
 Lactose
-D
 Magnésium sous forme de
-V
 – chlorure
 – hydroxyde
 – hypophosphate
 Menthol
-D
 Méthionine sous forme de
-D
 – acétylméthionine
 Nicotinamide (vitamine PP)
-V
 Nonivamide
-Ag
 Pepsine
-D
 Phénol liquéfié
-Ai
 (acide carbolique)
 Phosphate sous forme de
-V
 – aminoéthylphosphate
-Phytoménadione (vitamine K1) et ména- V
-dione (vitamine K3)
+Phytoménadione (vitamine K1) et
+ménadione (vitamine K3)
 Potassium sous forme de
-D
 – carbonate
 – chlorure
 – dihydrogénophosphate
 – gluconate
 Propylène glycol
-D
 Pyridoxine (vitamine B6)
-V
 Racine de gentiane
-D
 (extraits et préparations titrés)
 Racines de gingembre
-D
 (extraits et préparations titrés)
 Riboflavine (vitamine B2)
-V
 Salicylate de méthyle
-Ag
 Siméthicone (diméticone)
-D
 
-20
+Ai
 
 intra-utérin
 et topique
+
+D
+D
+V
+
 oral, topique
 oral, parentéral
 oral, parentéral
 
+D
+D
+
 oral, topique
 parentéral
+
+V
+Ag
+D
+Ai
+
 oral, parentéral
 topique
 oral
 topique
+
+V
+
 parentéral
+
+V
+
 parentéral
+
+D
+
 oral, parentéral
+
+D
+V
+D
 
 oral
 oral, parentéral
 oral
+
+D
+
 oral
+
+V
+Ag
+D
+
 oral, parentéral
 topique
 oral
@@ -1598,9 +1670,11 @@ infections
 mammaires chez la
 vache
 
+21
+
 812.212.27
 
-Médicaments vétérinaires
+Substances thérapeutiques
 
 Principe actif
 
@@ -1716,20 +1790,16 @@ Bismuth sous forme de
 – aluminate
 Bronopol
 
+topique
+intramammaire, oral et
+topique
+
+22
+
 Ai
 D
 
-topique
-intramamPour usage intramammaire;
-maire, oral et topi- délai d’attente selon
-que
-Swissmedic
-
 Ai
-
-Désinfectant pour poissons;
-délai d’attente selon
-Swissmedic
 
 oral, parentéral
 
@@ -1737,12 +1807,16 @@ En association avec des
 antitussifs par voie orale et
 comme parasympatholytique
 par voie parentérale
-
-21
+Pour usage intramammaire;
+délai d’attente selon
+Swissmedic
+Désinfectant pour poissons;
+délai d’attente selon
+Swissmedic
 
 812.212.27
 
-Substances thérapeutiques
+Médicaments vétérinaires
 
 Principe actif
 
@@ -1760,9 +1834,9 @@ D
 
 parentéral
 
-Stimulant de l’appétit à
-des fins thérapeutiques chez
-le boeuf
+Stimulant de l’appétit
+à des fins thérapeutiques
+chez le boeuf
 
 Buséréline
 Carbétocine
@@ -1844,8 +1918,6 @@ Gonadoréline et D-PHE6gonadoréline
 Gonadotrophine
 Goudron de bois résineux
 
-22
-
 Tonique utérin post-partum
 pour les vaches et les truies
 Désinfectant pour trayons
@@ -1894,9 +1966,11 @@ Swissmedic
 Maladies des onglons chez
 les ruminants et les porcs
 
+23
+
 812.212.27
 
-Médicaments vétérinaires
+Substances thérapeutiques
 
 Principe actif
 
@@ -1986,15 +2060,10 @@ Ap
 Ai
 
 topique
-intra-utérin, topique
+intra-utérin,
+topique
 oral
 oral
-Stimulant de la respiration
-pour nouveaux-nés
-parentéral
-Lutéolytique;
-délai d’attente selon
-Swissmedic
 
 Praziquantel
 Ap
@@ -2017,6 +2086,10 @@ V
 Romifidine
 
 Tr
+
+24
+
+parentéral
 
 oral
 
@@ -2043,7 +2116,13 @@ Anesthésique;
 délai d’attente selon
 Swissmedic
 
-Anthelminthique pour chevaux;
+Stimulant de la respiration
+pour nouveaux-nés
+Lutéolytique;
+délai d’attente selon
+Swissmedic
+Anthelminthique pour
+chevaux;
 délai d’attente selon
 Swissmedic
 
@@ -2052,11 +2131,9 @@ pour chevaux;
 délai d’attente selon
 Swissmedic
 
-23
-
 812.212.27
 
-Substances thérapeutiques
+Médicaments vétérinaires
 
 Principe actif
 
@@ -2103,26 +2180,27 @@ D
 
 oral, topique
 
-24
-
 Usage ophtalmique
 délai d’attente selon
 Swissmedic
 
-Médicaments vétérinaires
+25
 
 812.212.27
+
+Substances thérapeutiques
+
 Annexe 3
 (art. 37)
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-1. Ordonnance du 17 octobre 2001 sur les médicaments13
+1. Ordonnance du 17 octobre 2001 sur les médicaments23
 Art. 29, al. 3
 ...
 
-2. Ordonnance du 1er mars 1995 sur l’hygiène des viandes14
+2. Ordonnance du 1er mars 1995 sur l’hygiène des viandes24
 Préambule
 ...
 Art. 13
@@ -2136,26 +2214,66 @@ Art. 20
 Art. 47, al. 2
 Abrogé
 
-13
-14
-
-RS 812.212.21. La modification mentionnée ci-dessous est insérée dans ladite
-ordonnance.
-RS 817.190. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-25
-
-812.212.27
-
-3. Ordonnance du 27 juin 1995 sur les épizooties15
-Art. 302, al. 3, let. c
-Abrogé
-
-15
+23
+24
 
 26
 
+RS 812.212.21. La modification mentionnée ci-dessous est insérée dans ladite
+ordonnance.
+[RO 1995 1666, 1998 1575 annexe ch. 1, 1999 1523 annexe ch. 1, 2003 4955 art. 5,
+2004 3079 art. 43 al. 2 ch. 1. RO 2005 5493 annexe ch. 1]
+
+Médicaments vétérinaires
+
+812.212.27
+
+3. Ordonnance du 27 juin 1995 sur les épizooties25
+Art. 302, al. 3, let. c
+Abrogé
+
+25
+
 RS 916.401
 
+27
+
+812.212.27
+
 Substances thérapeutiques
+
+Annexe 426
+(art. 10a)
+
+Substances et préparations dont l’administration
+aux animaux de rente est interdite
+Il est interdit d’administrer aux animaux de rente les substances et les préparations
+suivantes:
+
+26
+
+28
+
+a.
+
+les stilbènes, les dérivés de stilbènes, leurs sels ou leurs esters ainsi que les
+thyréostatiques;
+
+b.
+
+les substances à action oestrogène, androgène, ou gestagène ainsi que les
+bêta-agonistes stimulant la performance carnée, à moins que des exceptions
+n’aient été prévues lors de l’autorisation des médicaments vétérinaires;
+
+c.
+
+les attendrisseurs (tenderizer);
+
+d.
+
+Aristolochia spp. et l’ensemble de leurs préparations, le chloramphénicol, le
+chloroforme, la chlorpromazine, la colchicine, la dapsone, le dimétridazole,
+le métronidazole, les nitrofuranes (y compris la furazolidone), le ronidazole.
+
+Introduite par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires
+et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
