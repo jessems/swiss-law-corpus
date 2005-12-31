@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/211/3"
 title: "Beschluss über die Spitalfinanzierung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/35129/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/35130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7068"
 format: "pdf"
 ---
@@ -46,14 +46,14 @@ gesetzlichen Grundlagen oder vom Bund. Die Leistungsbereitschaft basiert
 ebenfalls auf dem Leistungsauftrag.
 6 Die zu vergütenden Leistungseinheiten sowie allfällige Leistungspakete
 werden jährlich im Rahmen des Budgetierungsprozesses nach Anhörung
-des KSG durch die Sanitätsdirektion festgelegt.
+des KSG durch das Departement für Finanzen und Gesundheit (Departement) festgelegt.
 1)
 
 GS VIII A/211/1
 
-2) GS VIII A 211/2
+2) GS VIII A/211/2
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 1
 
@@ -65,34 +65,35 @@ Art. 3
 Kantonsbeitrag für Leistungseinheiten (LE)
 1 Für die Leistungseinheiten wird im Rahmen der Budgetierung jährlich zwi-
 
-schen der Sanitätsdirektion und dem KSG ein Kantonsbeitrag ausgehandelt.
+schen dem Departement und dem KSG ein Kantonsbeitrag ausgehandelt.
 Dieser wird durch vier Faktoren bestimmt:
 – durch die Entstehungskosten,
 – durch Vergleiche mit anderen Spitälern,
 – durch den Beitrag des Vorjahres,
 – durch die Beiträge der Krankenversicherer.
-2
-Steht zum Zeitpunkt der Budgetierung der Tarif der Krankenversicherer
+2 Steht zum Zeitpunkt der Budgetierung der Tarif der Krankenversicherer
 noch nicht fest, so wird aufgrund des Tarifs des Vorjahres budgetiert.
 Abweichende Einnahmen eines veränderten Tarifs werden automatisch ausgeglichen.
-3 Vorbehalten bleibt jeweils die Genehmigung des Budgets durch den Regierungsrat und den Landrat.
+3
+Vorbehalten bleibt jeweils die Genehmigung des Budgets durch den Regierungsrat und den Landrat.
 Art. 4
 Kantonsbeitrag für Leistungspakete (LP)
 1 Der Kantonsbeitrag für Leistungspakete wird als Globalbetrag im Rahmen
-
 der Budgetierung jährlich festgelegt.
-2
-Die Ermittlung der Beiträge für Leistungspakete erfolgt auf Basis der Entstehungskosten. Faktoren zur jährlichen Festsetzung des Beitrages sind die
+2 Die Ermittlung der Beiträge für Leistungspakete erfolgt auf Basis der Entstehungskosten. Faktoren zur jährlichen Festsetzung des Beitrages sind die
 Teuerung sowie allenfalls ausgewiesene ausserordentliche Kosten.
 3 Für den effektiven Globalbeitrag des Kantons werden von den Entstehungskosten die geplanten Einnahmen abgezogen.
-4 Vorbehalten bleibt jeweils die Genehmigung des Budgets durch den Regierungsrat und den Landrat.
-Art. 5
+4
+Vorbehalten bleibt jeweils die Genehmigung des Budgets durch den Regierungsrat und den Landrat.
+
+Art. 5*
 Abrechnungsverfahren
 1
 Der Kantonsbeitrag für die Staatsrechnung setzt sich gemäss den Artikeln
 3 und 4 aus zwei Komponenten zusammen:
 1. Für die Vergütung der effektiv erbrachten Leistungseinheiten wird deren
-Anzahl mit dem ausgehandelten Kantonsbeitrag pro erbrachte Leistungseinheit multipliziert.
+Anzahl mit dem ausgehandelten Kantonsbeitrag pro erbrachte Leistungseinheit multipliziert. Für Leistungseinheiten, welche über die Planmenge erbracht werden, werden lediglich die Grenzkosten, welche im
+Rahmen der Budgetierung festgelegt werden, vergütet.
 2. Für die Leistungspakete wird ein Globalbetrag pro Leistungspaket ausbezahlt.
 2
 Der Kanton leistet die Zahlungen grundsätzlich quartalsweise und in Form
@@ -117,33 +118,31 @@ a. den Spitalbetrieb nach den Bestimmungen der Verordnung, des Beschlusses über
 zu führen;
 b. die zur Budgetierung notwendigen Unterlagen bereitzustellen;
 c. eine geeignete Kostenrechnung (je nach Bedarf Kostenarten-, Kostenstellen-, Kostenträgerrechnung) zu führen;
-d. die Kostenrechnung durch eine von der Sanitätsdirektion und den Krankenversicherern anerkannte Stelle überprüfen zu lassen;
+d. die Kostenrechnung durch eine vom Departement und den Krankenversicherern anerkannte Stelle überprüfen zu lassen;
 e. die geeigneten Massnahmen zwecks Optimierung der Betriebsrechnung
 zu treffen;
-f. bei Anwendungsproblemen dieses Beschlusses die erforderlichen Absprachen mit der Sanitätsdirektion zu treffen;
-g. der Sanitätsdirektion und der Finanzkontrolle vierteljährlich die erforderlichen Kennzahlen und jährlich einen Schlussbericht zu erstatten;
+f. bei Anwendungsproblemen dieses Beschlusses die erforderlichen Absprachen mit dem Departement zu treffen;
+g. dem Departement und der Finanzkontrolle vierteljährlich die erforderlichen Kennzahlen und jährlich einen Schlussbericht zu erstatten;
 h. die Statistiken gemäss KVG zu erstellen;
 i. alljährlich eine Jahresrechnung inkl. Bilanz sowie einen Jahresbericht
 zuhanden von Regierungsrat und Landrat zu erstellen.
 Art. 7
 Aufgaben des Kantons
 1
-
 Der Kanton hat dem KSG einen jährlichen Betriebsbeitrag im Rahmen der
 Artikel 1– 4 dieses Beschlusses zu gewähren.
 2 Er finanziert die Investitionen gemäss Artikel 11.
-Art. 8
-Aufgaben der Sanitätsdirektion
-1 Die Sanitätsdirektion legt den Kantonsbeitrag nach Anhörung des KSG pro
 
-Leistungseinheit fest.
-2 Sie legt den Kantonsbeitrag für Leistungspakete nach Anhörung des KSG
-fest.
-Art. 9
+Art. 8 *
+Aufgaben des Departements
+1 Das Departement handelt das Budget gemäss Artikel 9 mit dem KSG aus.
+2 Kommt kein Konsens zustande, legt es den Kantonsbeitrag pro Leistungseinheit und Leistungspaket sowie die Leistungsmengen zuhanden des Budgets fest.
+
+Art. 9 *
 Budgetierung
 1 Im Budget enthalten sind die erwartete Anzahl der zu vergütenden Leistungseinheiten, der Kantonsbeitrag pro Leistungseinheit sowie der Globalbeitrag an die zu vergütenden Leistungspakete.
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 3
 
@@ -151,37 +150,65 @@ VIII A/211/3
 
 Spitalfinanzierung – B
 
-2 Die Sanitätsdirektion kann in Zusammenarbeit mit der Spitalleitung norma-
+2 Zur Budgetierung werden folgende Formeln verwendet:
 
-tive Werte wie Aufenthaltsdauer, Bettenbelegung, Anzahl Patienten oder
+– Planmenge = 2x Leistungsmenge Vorjahr + Leistungsmenge Vorvorjahr : 3
++/– definierte Abweichungen;
+– Plankosten = Kosten Vorjahr – definierte Einsparung + definierte Mehrkosten;
+– Kantonsbeitrag = Ergebnis Vorjahr – definierte Einsparung + definierte
+Mehrkosten.
+3
+Das Departement kann in Zusammenarbeit mit der Spitalleitung normative
+Werte wie Aufenthaltsdauer, Bettenbelegung, Anzahl Patienten oder
 Bereitschaftsgrad vorgeben.
 Art. 10
 Stellenplan/Personalkosten
-1
-
-Das KSG legt den Stellenplan fest. Es bestimmt Besoldungen und Beförderungen autonom, soweit im Gesetz nichts anderes bestimmt ist.
+1 Das KSG legt den Stellenplan fest. Es bestimmt Besoldungen und Beförderungen autonom, soweit im Gesetz nichts anderes bestimmt ist.
 2 Die Bestimmungen der Besoldungsverordnung des Kantons1) sind jedoch
 auch für das KSG verbindlich.
-Art. 11
+
+Art. 11*
 Investitionen
 1 Das KSG ist ermächtigt, Investitionen unter 50 000 Franken zulasten der
 
 Betriebsrechnung im durch die Bestimmungen der Verordnung über die
 Organisation des Kantonsspitals vorgesehenen Rahmen selbstständig vorzunehmen.
-2
-Investitionsbegehren von mehr als 50 000 Franken pro Projekt sind jährlich
-mit dem ordentlichen Budget via Sanitätsdirektion dem Regierungsrat bzw.
-dem Landrat zu unterbreiten.
-3 Für den baulichen Unterhalt des KSG, inkl. Personalhäuser und geschützte
+2 Investitionsbegehren für Ersatzinvestitionen von mehr als 50 000 Franken
+pro Projekt sind jährlich dem Departement zur Kenntnis zu bringen.
+3 Die Ersatzinvestitionen werden aus einem durch das KSG verwalteten
+Fonds finanziert. Zur Speisung des Fonds genehmigt der Landrat einen
+jährlichen Pauschalbetrag, der es dem KSG ermöglicht, die Ersatzanschaffungen über Jahre hinweg zu planen.
+4 Mit dem Pauschalbetrag sind sämtliche Ersatzanschaffungen zu tätigen.
+Einzige Ausnahme bilden Investitionen am Bau.
+5 Die Fondsabrechnung ist jeweils zusammen mit der Jahresrechnung zuhanden von Regierungsrat und Landrat zu erstellen.
+6
+Für den baulichen Unterhalt des KSG, inkl. Personalhäuser und geschützte
 Operationsstelle, stellt der Kanton die finanziellen Mittel zur Verfügung. Bei
-Bedarf können personelle Kapazitäten der Baudirektion beigezogen werden.
-Art. 12
-Inkrafttreten
-Dieser Beschluss tritt am 1. Januar 2002 in Kraft. Er ersetzt den Beschluss
-vom 25. September 1996 über die Spitalfinanzierung.
+Bedarf können personelle Kapazitäten des Departements für Bau und Umwelt beigezogen werden.
 
 1)
 
 4
 
 GS II C/2/1
+
+Spitalfinanzierung – B
+
+VIII A/211/3
+
+Art. 12
+Inkrafttreten
+Dieser Beschluss tritt am 1. Januar 2002 in Kraft. Er ersetzt den Beschluss
+vom 25. September 1996 über die Spitalfinanzierung.
+Änderungen des Beschlusses:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 2 Abs. 6, 3 Abs. 1, 6 Bst. d und g, 8, 9 Abs. 2, 11 Abs. 2 und 3 in Kraft
+ab LG 2006
+LR 28. Sept. 2005 (SBE 9. Bd. Heft 5 S. 258)
+Art. 5 Abs. 1 Ziff. 1, 8, 9 Abs. 2 und 3, 11 Abs. 2, 3, 4 (n), 5 (n) und 6 (n);
+Inkrafttreten: Art. 5, 8 und 9 auf den 1. Januar 2005, Art. 11 auf den
+1. Januar 2006
+
+7. 5. 2006 – 30/31
+
+5
