@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/688"
 title: "Ordinanza del 27 ottobre 2004 sui prodotti del tabacco e gli articoli per fumatori con succedanei del tabacco (Ordinanza sul tabacco, OTab)"
 short: "OTab"
 lang: "it"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20041101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ con succedanei del tabacco
 817.06
 
 (Ordinanza sul tabacco, OTab)
-del 27 ottobre 2004 (Stato 9 novembre 2004)
+del 27 ottobre 2004 (Stato 13 dicembre 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 capoverso 2 e 37 della legge del 9 ottobre 19921 sulle derrate
@@ -25,11 +25,12 @@ alimentari,
 ordina:
 
 Sezione 1: Disposizioni generali
-Art. 1
+Art. 12
 
 Oggetto
 
-La presente ordinanza si applica ai prodotti del tabacco e agli articoli per fumatori
+1 La presente ordinanza si applica ai prodotti del tabacco e agli articoli per fumatori
+
 con succedanei del tabacco, dei quali disciplina:
 a.
 
@@ -43,6 +44,11 @@ c.
 
 la pubblicità e la consegna.
 
+2 I capitoli 5–7 dell’ordinanza del 23 novembre 20053 sulle derrate alimentari e gli
+
+oggetti d’uso (ODerr) e le ordinanze del DFI emanate in base alla stessa si applicano
+per analogia ai prodotti del tabacco e agli articoli per fumatori con succedanei del
+tabacco.
 Art. 2
 
 Definizioni
@@ -62,9 +68,25 @@ c.
 tabacco ricostituito (tabacco omogeneizzato): le foglie, i prodotti in forma di
 foglie o i fiocchi fabbricati con tabacco greggio, finemente macinato indi
 agglomerato, o con cascami di fabbricazione puliti, trattati in modo analogo,
-nei quali le singole parti vegetali non sono più riconoscibili macroscopicamente; il tabacco ricostituito deve contenere almeno il 70 per cento in massa
-di tabacco greggio riferito alla sostanza secca;
+nei quali le singole parti vegetali non sono più riconoscibili macroscopica-
 
+RU 2004 4533
+1
+RS 817.0
+2
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli
+oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
+3
+RS 817.02
+
+1
+
+817.06
+
+Polizia degli alimenti e degli oggetti d'uso e consumo
+
+mente; il tabacco ricostituito deve contenere almeno il 70 per cento in massa
+di tabacco greggio riferito alla sostanza secca;
 d.
 
 prodotti del tabacco: i prodotti costituiti interamente o in parte di tabacco e
@@ -75,16 +97,6 @@ e.
 
 succedanei del tabacco: le sostanze destinate ad essere fumate, escluso il
 tabacco.
-
-RU 2004 4533
-1
-RS 817.0
-
-1
-
-817.06
-
-Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Sezione 2: Prodotti soggetti ad autorizzazione e prodotti vietati
 Art. 3
@@ -148,6 +160,13 @@ prescrizioni.
 5 Nell’autorizzazione l’UFSP stabilisce la denominazione specifica e le avvertenze
 
 adeguate per il prodotto.
+
+2
+
+817.06
+
+O sul tabacco
+
 6 L’autorizzazione dev’essere limitata a un massimo di 10 anni. Essa si estingue se
 
 non è inoltrata un’istanza di rinnovo prima della scadenza.
@@ -160,13 +179,6 @@ adempiute.
 8 L’UFSP pubblica sul Foglio ufficiale svizzero di commercio un elenco dei prodotti
 
 autorizzati.
-
-2
-
-817.06
-
-O sul tabacco
-
 Art. 5
 
 Prodotti vietati
@@ -188,21 +200,38 @@ oltre al tabacco greggio, contengono unicamente le seguenti sostanze, e questo f
 concorrenza delle percentuali in massa indicate (le quantità si riferiscono alla
 sostanza secca del prodotto finito, senza eventuali involucri in materiali estranei al
 tabacco):
-
-2
-
 a.
+
+4
+5
+6
+7
 
 sostanze sapide: fino ad un quantitativo totale di 15 per cento in massa e, per
 il tabacco tagliato o in rotoli, di 20 per cento in massa. Per sostanze sapide si
 intendono:
-1. gli aromi di cui all’Allegato 6 numero 24 dell’ordinanza del 27 marzo
-20022 sugli additivi (OAdd),
+1.4 gli aromi di cui all’allegato 3 numero 24 dell’ordinanza del DFI del
+23 novembre 20055 sulla caratterizzazione delle derrate alimentari
+(OCDerr),
 2. la Folia liatris; il tenore totale di cumarina non deve superare lo 0,1 per
 cento in massa;
 3. le sorte di zuccheri, il miele e le spezie nonché altre parti innocue di
 vegetali e i loro estratti,
-4. gli edulcoranti giusta l’Allegato 1 sezione c numero 1 OAdd (edulcoranti che non forniscono calorie);
+4.6 gli edulcoranti di cui all’allegato 1 sezione c numero 1 dell’ordinanza
+del DFI del 23 novembre 20057 sugli additivi (OAdd) ad eccezione del
+sucralosio E 955 e del sale di aspartame-acesulfame E 962;
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli
+oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
+RS 817.022.21
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli
+oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
+RS 817.022.31
+
+3
+
+817.06
+
+Polizia degli alimenti e degli oggetti d'uso e consumo
 
 b.
 
@@ -224,30 +253,17 @@ d.
 sostanze conservanti (se si usano combinazioni di dette sostanze, la somma
 dei singoli quozienti tra la quantità aggiunta e quella massima non
 dev’essere superiore a 1):
-
-RS 817.021.22
-
-3
-
-817.06
-
-Polizia degli alimenti e degli oggetti d'uso e consumo
-
-1.
-
-2.
-
-e.
-
-per le sigarette:
+1. per le sigarette:
 – acido benzoico e suoi sali di sodio, potassio e calcio, acido sorbico
 e suoi sali di potassio e calcio fino a 3 g/kg,
 – esteri etilico e propilico dell’acido p-idrossibenzoico ed i loro sali
 di sodio fino ad 1 g/kg,
-per i sigari, il tabacco tagliato, in rotoli e ricostituito:
+2. per i sigari, il tabacco tagliato, in rotoli e ricostituito:
 – acido benzoico ed i suoi sali di sodio, potassio e calcio, acido sorbico ed i suoi sali di potassio e di calcio, esteri etilico e propilico
 dell’acido p-idrossi- benzoico ed i loro sali di sodio fino a 5 g/kg
 – 2(tiazolil-4-)-2 benzimidazolo e acido formico fino a 1,5 g/kg,
+
+e.
 
 sostanze adesive e leganti: sono autorizzati sostanze gelificanti ed addensanti conformemente all’Allegato 3 OAdd, nonché gelatina, gommalacca, collodio, etilcellulosa, acetilcellulosa, idrossietilcellulosa, idrossietilmetilcellulosa, idrossipropilguar e gliossale. Inoltre, per le colle degli involucri:
 dispersioni acquose di acetato di polivinile e di copolimeri di acetato di polivinile.
@@ -270,9 +286,16 @@ Opacizzazione di sigari
 umido di sigari e di prodotti simili con polvere di tabacco e con piccole quantità di
 estratto di legno blu, di legno giallo, di grani di Persia, di succo di liquirizia, di
 umato di sodio e di estratto di mallo di noci.
+4
+
+817.06
+
+O sul tabacco
+
 2 Possono inoltre venir usati a tale scopo i coloranti ammessi nelle derrate alimentari
 
-conformemente all’Allegato 1 sezione a OAdd3.
+conformemente all’Allegato 1 sezione a dell'ordinanza del 27 marzo 20028 sugli
+additivi (OAdd).
 Art. 8
 
 Sigarette: tenore massimo di catrame, nicotina e monossido di
@@ -280,11 +303,6 @@ carbonio
 
 Il fumo delle sigarette consegnate in Svizzera non può superare, per sigaretta, i
 seguenti valori:
-
-3
-
-4
-
 a.
 
 10 mg di catrame;
@@ -297,12 +315,6 @@ c.
 
 10 mg di monossido di carbonio.
 
-RS 817.021.22
-
-817.06
-
-O sul tabacco
-
 Art. 9
 
 Laboratorio di analisi e metodi di misurazione
@@ -313,7 +325,7 @@ misurato da un laboratorio di analisi che per questo settore specifico:
 a.
 
 è accreditato in Svizzera conformemente alle disposizioni dell’ordinanza del
-17 giugno 19964 sull’accreditamento e sulla designazione;
+17 giugno 19969 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -351,7 +363,18 @@ Obbligo di notifica
 
 dati relativi ai prodotti del tabacco consegnati in Svizzera:
 
-4
+8
+9
+
+[RU 2002 1201, 2004 1843 3039, 2005 1065. RU 2005 ... art. 7]. Vedi ora l’O del DFI del
+23 nov. 2005 (RS 817.022.31).
+RS 946.512
+
+5
+
+817.06
+
+Polizia degli alimenti e degli oggetti d'uso e consumo
 
 a.
 
@@ -377,14 +400,6 @@ d.
 elenco 4 delle sostanze nocive nelle sigarette: enumerazione, per marca, del
 tenore di catrame, nicotina e monossido di carbonio per ogni sigaretta.
 
-RS 946.512
-
-5
-
-817.06
-
-Polizia degli alimenti e degli oggetti d'uso e consumo
-
 2 Vanno allegati i dati tossicologici delle sostanze utilizzate, sotto forma combusta o
 
 incombusta, sempre che siano noti alla persona soggetta all’obbligo di notifica.
@@ -400,15 +415,19 @@ Obbligo di caratterizzazione
 
 Al momento della consegna al consumatore, sui pacchetti dei prodotti del tabacco
 devono figurare le seguenti indicazioni:
-a.
+a.10 la denominazione specifica di cui all’articolo 2 capoverso 1 lettera a della
+OCDerr11;
 
-la denominazione specifica secondo gli articoli 20 e 22 capoverso 1 lettera a
-dell’ordinanza del 1° marzo 19955 sulle derrate alimentari;
+10
+11
+12
+
+6
 
 b.
 
 la designazione della ditta secondo l’articolo 16 capoverso 1 lettera b della
-legge federale del 21 marzo 19696 sull’imposizione del tabacco oppure il
+legge federale del 21 marzo 196912 sull’imposizione del tabacco oppure il
 numero dell’impegno di garanzia (revers) assegnato dalla Direzione generale
 delle dogane;
 
@@ -419,6 +438,15 @@ il Paese di produzione, qualora non risulti già dall’indicazione di cui alla 
 d.
 
 per gli articoli a colorazione opaca: l’indicazione «colorazione opaca»;
+
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli
+oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
+RS 817.022.21
+RS 641.31
+
+817.06
+
+O sul tabacco
 
 e.
 
@@ -447,11 +475,6 @@ b.
 
 3 Le avvertenze complementari sono le seguenti:
 
-5
-6
-
-6
-
 a.
 
 «I fumatori muoiono prima»;
@@ -471,12 +494,6 @@ d.
 e.
 
 «Proteggi i bambini – non fumare in loro presenza»;
-RS 817.02
-RS 641.31
-
-817.06
-
-O sul tabacco
 
 f.
 
@@ -526,6 +543,13 @@ internet) destinate alla prevenzione del tabagismo.
 
 avvertenza: «Questo prodotto del tabacco può nuocere alla tua salute e provoca
 dipendenza».
+
+7
+
+817.06
+
+Polizia degli alimenti e degli oggetti d'uso e consumo
+
 Art. 13
 
 Posizione, forma e lingua delle indicazioni
@@ -550,13 +574,6 @@ stampato su una delle fasce laterali del pacchetto di sigarette.
 
 indicazioni devono coprire almeno il 15 per cento della corrispondente
 superficie.
-
-7
-
-817.06
-
-Polizia degli alimenti e degli oggetti d'uso e consumo
-
 Art. 15
 
 Posizione e dimensioni delle avvertenze
@@ -591,6 +608,8 @@ avvertenze
 1 Il testo delle indicazioni relative al tenore di catrame, nicotina e monossido di
 carbonio e delle avvertenze deve essere apposto come segue:
 
+8
+
 a.
 
 in caratteri Helvetica, in grassetto, in nero su fondo bianco e in lettere minuscole, ad eccezione dei casi in cui l’ortografia esiga lettere maiuscole;
@@ -603,6 +622,10 @@ pacchetto;
 c.
 
 separato visivamente dalle altre lingue ufficiali;
+
+817.06
+
+O sul tabacco
 
 d.
 
@@ -626,13 +649,6 @@ Protezione dall’inganno
 
 inserzioni o nella pubblicità per i prodotti del tabacco devono corrispondere ai fatti.
 Esse devono escludere ogni possibilità di inganno quanto alla natura, alla provenienza, alla fabbricazione, alla composizione, al modo di produzione o agli effetti.
-
-8
-
-817.06
-
-O sul tabacco
-
 2 Per i prodotti del tabacco è vietata la propaganda che faccia allusione alla salute.
 3 Sull’imballaggio dei prodotti del tabacco non possono essere utilizzati diciture,
 
@@ -683,28 +699,21 @@ Consegna di sigarette
 Le sigarette devono essere preimballate e possono essere consegnate ai consumatori
 soltanto in pacchetti contenenti almeno 20 pezzi.
 
-Sezione 6: Disposizioni finali
-Art. 20
-
-Abrogazione e modifica del diritto vigente
-
-1 L’ordinanza del 1° marzo 19957 sul tabacco è abrogata.
-2 L’ordinanza del 1° marzo 19958 concernente gli emolumenti per il controllo delle
-
-derrate alimentari è modificata come segue:
-
-7
-8
-
-[RU 1995 1659, 1998 149]
-RS 817.51. La modificazione qui appresso è stata inserita nell'O menzionata.
-
 9
 
 817.06
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
+Sezione 6: Disposizioni finali
+Art. 20
+
+Abrogazione e modifica del diritto vigente
+
+1 L’ordinanza del 1° marzo 199513 sul tabacco è abrogata.
+2 L’ordinanza del 1° marzo 199514 concernente gli emolumenti per il controllo delle
+
+derrate alimentari è modificata come segue:
 Allegato lett. B n. 4
 ...
 Art. 21
@@ -734,4 +743,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2004.
 
+13
+14
+
 10
+
+[RU 1995 1659, 1998 149]
+[RU 1995 1759, 2002 679, 2004 1115 4533 art. 20 cpv. 2. RU 2005 5451 all. 2 n. I 8]
