@@ -1,0 +1,266 @@
+---
+jurisdiction: "AG"
+number: "837.111"
+title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
+lang: "de"
+version: "2006-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.111/versions/755/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/971"
+format: "lexwork"
+---
+
+837.111
+
+Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
+
+(V EG KVG)
+
+Vom 20.03.1996 (Stand 01.01.2006)
+
+Der Regierungsrat des Kantons Aargau,
+
+gestützt auf §§ 6, 8, 15 Abs. 3 und 21 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG) vom 5. September 1995[^1] sowie Art. 10a Abs. 4 der Asylverordnung 2 vom 22. Mai 1991[^2],
+
+beschliesst:
+
+# 1. Versicherungspflicht
+
+###### § 1 Asylsuchende und vorläufig Aufgenommene
+
+<sup>1</sup> Der Kantonale Sozialdienst sorgt für die Einhaltung der Versicherungspflicht bei voll- und teilunterstützten Asylsuchenden und vorläufig Aufgenommenen, soweit sie durch ihn betreut werden.
+
+<sup>2</sup> Für sie wird die Wahl des Versicherers eingeschränkt. Der Kantonale Sozialdienst schliesst für diese Personen einen Vertrag mit einem Krankenversicherer ab.
+
+# 2. Spitalliste
+
+###### § 2 Kategorien
+
+<sup>1</sup> Die Spitalliste enthält folgende Kategorien:
+
+- a) Anstalten oder deren Abteilungen, die der stationären Behandlung akuter Krankheiten dienen;
+- b) Anstalten oder deren Abteilungen, die der stationären Durchführung von Massnahmen der medizinischen Rehabilitation dienen;
+- c) Anstalten, Einrichtungen oder ihre Abteilungen, die der Pflege und medizinischen Betreuung sowie der Rehabilitation von Langzeitpatientinnen und -patienten dienen (Pflegeheimliste).
+
+###### § 3 Aufnahmevoraussetzungen
+
+<sup>1</sup> Die in § 2 genannten Anstalten, Einrichtungen oder ihre Abteilungen werden auf die Spitalliste aufgenommen, wenn sie die Bedingungen von Art. 39 Abs. 1 lit. a–d des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^3] erfüllen und Bestandteil der kantonalen Spital- oder Altersheimkonzeption sind.
+
+###### § 4 Zuständigkeit und Verfahren
+
+<sup>1</sup> Der Regierungsrat entscheidet auf Gesuch über die Aufnahme auf der Spitalliste.
+
+<sup>2</sup> Die Spitalliste und deren Änderungen sind im Amtsblatt mit Rechtsmittelbelehrung zu publizieren.
+
+# 3. Ausserkantonale Hospitalisation
+
+###### § 5 Umfang des Anspruchs
+
+<sup>1</sup> Die Kostenübernahme beschränkt sich auf die Pflichtleistungen gemäss KVG.
+
+<sup>2</sup> Davon sind ausgenommen:
+
+- a) die Kosten für Behandlungen im Ausland;
+- b) die Kosten für Aufenthalt, Untersuchungen, Behandlungen und Pflegemassnahmen, die ambulant oder in einem Pflegeheim durchgeführt werden.
+
+<sup>3</sup> Die Kostenübernahme erfolgt bis zum Zeitpunkt, ab dem die Hospitalisierung im eigenen Kanton aus medizinischen Gründen wieder möglich ist.
+
+<sup>4</sup> Die Leistungspflicht Dritter bleibt vorbehalten.
+
+###### § 6 Verfahren; Gesuch
+
+<sup>1</sup> Der Anspruch ist durch ein Gesuch der Patientin bzw. des Patienten oder in ihrer Vertretung durch das ausserkantonale Spital oder die einweisende Ärztin bzw. den einweisenden Arzt, unter Verwendung des amtlichen Formulars, bei der Abteilung Gesundheitsdienste geltend zu machen. \*
+
+<sup>2</sup> Das Gesuch hat alle zur Beurteilung des Anspruchs erforderlichen Angaben zu enthalten. Dazu gehören insbesondere
+
+- a) Angaben zu den medizinischen Gründen der ausserkantonalen Hospitalisierung;
+- b) Angaben über die mögliche Leistungspflicht Dritter;
+- c) das ärztliche Zeugnis oder eine Kopie des Überweisungsberichts.
+
+<sup>3</sup> Die Abteilung Gesundheitsdienste setzt für unvollständige Gesuche eine angemessene Nachfrist mit dem Hinweis, dass bei Versäumnis auf das Gesuch nicht eingetreten wird. \*
+
+<sup>4</sup> Der oder die Anspruchsberechtigte trägt die Kosten für den Nachweis des Anspruchs.
+
+###### § 7 Fristen
+
+<sup>1</sup> Das Gesuch ist vor der Hospitalisierung, in Notfällen sofort nach Spitaleintritt einzureichen.
+
+<sup>2</sup> Der Abteilung Gesundheitsdienste sind durch den Leistungserbringer innerhalb eines Jahres seit Ende der ausserkantonalen Hospitalisierung die vollständigen Abrechnungsunterlagen einzureichen. Aus wichtigen Gründen kann diese Frist verlängert werden. \*
+
+###### § 8 \*
+
+<sup>1</sup> Die Abteilung Gesundheitsdienste entscheidet über das Vorliegen medizinischer Gründe. Der gutheissende Entscheid gilt als Kostengutsprache. Die Kostengutsprache kann befristet werden.
+
+<sup>2</sup> Über die definitive Höhe der Kostenübernahme entscheidet die Abteilung Gesundheitsdienste nach Eingang der vollständigen Abrechnungsunterlagen.
+
+# 4. Prämienverbilligung
+
+###### § 9 Massgebende Prämie
+
+<sup>1</sup> Der Regierungsrat setzt die Richtprämien alljährlich auf Grund des gewogenen Mittels der am 1. Januar geltenden Prämien der Versicherer von mindestens 90 Prozent der am 31. Dezember des Vorjahres versicherten Personen fest.
+
+<sup>2</sup> Er kann vom gewogenen Mittel abweichen, wenn dies zur Erreichung der Zielsetzung der Prämienverbilligung des Bundes oder der kantonalen Prämienverbilligungspolitik erforderlich ist. \*
+
+###### § 10 Anspruchsberechtigung
+
+<sup>1</sup> § 14 EG KVG gilt sinngemäss auch für Ausländerinnen und Ausländer gemäss Art. 1 Abs. 2 lit. a der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^4], die im Jahr der Prämienverbilligung während der Dauer ihres bewilligten Aufenthaltes im Kanton Aargau wohnhaft sind.
+
+<sup>2</sup> Für die Fristen zur Geltendmachung der Prämienverbilligung gelten § 17 Abs. 1 und 2 EG KVG respektive § 15 dieser Verordnung sinngemäss.
+
+###### § 10a \* Prämienverbilligung für Versicherte mit Wohnsitz in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder in Norwegen; Bezugsberechtigung
+
+<sup>1</sup> Zum Bezug einer Prämienverbilligung berechtigt sind Personen, die
+
+- a) Wohnsitz in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder in Norwegen haben,
+- b) nach Art. 1 Abs. 2 lit. d und e KVV in der Schweiz obligatorisch für Krankenpflege versichert sind, und
+- c) deren in- und ausländisches Gesamteinkommen und -vermögen die nach § 14 Abs. 1 EG KVG festgesetzten Grenzbeträge nicht überschreiten.
+
+###### § 10b \* Bemessungsgrundlage
+
+<sup>1</sup> Bei Grenzgängerinnen und Grenzgängern und ihren nicht erwerbstätigen Familienangehörigen mit Bezugsberechtigung gemäss § 10a dieser Verordnung ist für die Bemessung der Prämienverbilligung das quellensteuerpflichtige Einkommen massgebend. Dieses wird auf ein steuerbares Gesamteinkommen, wie es sich im ordentlichen Einschätzungsverfahren ergeben würde, sowie in die Kaufkraft des Wohnsitzstaates umgerechnet.
+
+<sup>2</sup> Bei Bezügerinnen und Bezügern einer Leistung der schweizerischen Arbeitslosenversicherung und ihren nicht erwerbstätigen Familienangehörigen ist für die Bemessung der Prämienverbilligung die Höhe der bezogenen Leistung massgebend. Bei zusätzlich quellensteuerpflichtigen Einkommen ist dieses im Sinne von Absatz 1 hinzu zu rechnen.
+
+<sup>3</sup> Bei bezugsberechtigten nicht erwerbstätigen Familienangehörigen von Personen mit einer Aufenthaltsbewilligung in der Schweiz sind die Steuerdaten oder das quellensteuerpflichtige Einkommen des oder der sich in der Schweiz aufhaltenden Familienangehörigen massgebend.
+
+###### § 10c \* Höhe der Prämienverbilligung
+
+<sup>1</sup> Die Prämien werden gemäss den allgemeinen Bestimmungen zur Prämienverbilligung verbilligt.
+
+###### § 10d \* Geltendmachung des Anspruchs
+
+<sup>1</sup> Der Antrag auf Prämienverbilligung ist mit den erforderlichen Unterlagen der SVA Aargau einzureichen. Er ist nur für das Antragsjahr gültig.
+
+###### § 10e \* Durchführung
+
+<sup>1</sup> Die Durchführung der Prämienverbilligung für Personen in bescheidenen wirtschaftlichen Verhältnissen mit Wohnsitz in einem EU-Mitgliedstaat, in Island oder in Norwegen gemäss Art. 65a KVG obliegt der SVA Aargau.
+
+###### § 11 Mindestbetrag
+
+<sup>1</sup> Der Mindestbetrag im Sinne von § 15 Abs. 1 EG KVG beträgt Fr. 120.– pro Jahr.
+
+###### § 12 \* Gemeinsam besteuerte Personen
+
+<sup>1</sup> Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämienverbilligung, der im Verhältnis der effektiven Prämien aufgeteilt wird.
+
+###### § 13 Selbstständig besteuerte Personen in Ausbildung
+
+<sup>1</sup> Der Anspruch auf Prämienverbilligung steht der selbstständig besteuerten Person in Ausbildung nur zu, wenn sie zur Hauptsache selber für ihren Unterhalt aufkommt.
+
+<sup>2</sup> Kommt hingegen eine Drittperson zur Hauptsache für den Unterhalt der selbstständig besteuerten Person in Ausbildung auf, so kann sie sich deren Prämien anrechnen lassen und gegebenenfalls die Prämienverbilligung beanspruchen.
+
+<sup>3</sup> Für die Beurteilung, wer zur Hauptsache für den Unterhalt aufkommt, ist insbesondere die Gewährung respektive Geltendmachung des steuerrechtlichen Kinderabzuges sowie die Steuererklärung der gesuchstellenden Person massgebend.
+
+<sup>4</sup> Im Gesuch ist unter Hinweis auf die Strafandrohung gemäss § 33 EG KVG eigenhändig zu bescheinigen, dass die gesuchstellende Person zur Hauptsache für ihren Unterhalt aufkommt.
+
+###### § 14 Nachvergütung
+
+<sup>1</sup> Wesentlich im Sinne von § 16 Abs. 4 EG KVG ist, wenn das auf den definitiven Steuerfaktoren beruhende massgebende Einkommen um mindestens 20 % von dem auf den provisorischen Steuerfaktoren beruhenden abweicht.
+
+<sup>2</sup> Der Anspruch auf Nachvergütung ist innert 90 Tagen seit Rechtskraft der massgebenden Steuerveranlagung geltend zu machen.
+
+###### § 15 Zuzügerinnen und Zuzüger
+
+<sup>1</sup> § 21 Abs. 3 EG KVG gilt für Personen, die nach dem 31. März und bis spätestens am 31. Dezember im Vorjahr der Auszahlung im Kanton Aargau Wohnsitz begründet haben.
+
+<sup>2</sup> Sie haben den Anspruch auf Prämienverbilligung bis spätestens 31. März des Auszahlungsjahres geltend zu machen. Nach Ablauf der Frist verfällt der Anspruch.
+
+###### § 16 Vergütung
+
+<sup>1</sup> Sofern die Prämienverbilligung ausbezahlt wird, erfolgt dies in der Regel spätestens im 3. Quartal.
+
+# 5. Schluss- und Übergangsbestimmungen
+
+###### § 17 Änderung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung zum Sozialhilfegesetz (Sozialhilfeverordnung) vom 18. April 1983[^5] wird wie folgt geändert:
+
+*Text im betreffenden Erlass eingefügt.*
+
+<sup>2</sup> Die Verordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen vom 2. Juni 1980[^6] wird wie folgt geändert:
+
+*Text im betreffenden Erlass eingefügt.*
+
+###### § 17a \* Besitzstand für Bezügerinnen und Bezüger von Ergänzungsleistungen
+
+<sup>1</sup> Personen, die wegen der Änderung vom 18. März 1994 von Art. 3 Abs. 4 Bst. d des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^7] ihren Anspruch auf Ergänzungsleistungen verloren haben, erhalten für das Jahr 1996 eine Prämienverbilligung von Amtes wegen im Umfang der bezogenen Ergänzungsleistung.
+
+###### § 18 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+
+- a) die Verordnung über die kantonalen Vollzugsmassnahmen zum revidierten Bundesgesetz über die Kranken- und Unfallversicherung vom 7. Dezember 1967[^8];
+- b) die Verordnung über den Rahmentarif für ärztliche Leistungen vom 8. September 1986[^9];
+- c) die Verordnung über den Rahmentarif für zahnärztliche Leistungen (Zahnarzttarif) vom 17. Mai 1995[^10];
+- d) der Hebammentarif vom 4. Februar 1980[^11];
+- e) die Verordnung über die Beiträge an die ausserkantonale Hospitalisierung vom 29. September 1986[^12];
+- f) § 5 Abs. 5 der Verordnung über die Drogenhilfe[^13].
+
+###### § 19 Publikation und Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren.
+
+<sup>2</sup> Sie tritt am 1. Mai 1996 in Kraft.
+
+Aarau, den 20. März 1996
+
+Regierungsrat Aargau
+
+Landammann
+
+Wertli
+
+Staatsschreiber
+
+Gut
+
+1996 S. 69
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 20.03.1996 | 01.05.1996 | Erlass | Erstfassung | 1996 S. 69 |
+| 10.07.1996 | 01.08.1996 | § 17a | eingefügt | 1996 S. 140 |
+| 18.02.2003 | 30.03.2003 | § 9 Abs. 2 | geändert | 2003 S. 65 |
+| 10.08.2005 | 01.09.2005 | § 6 Abs. 1 | geändert | 2005 S. 445 |
+| 10.08.2005 | 01.09.2005 | § 6 Abs. 3 | geändert | 2005 S. 445 |
+| 10.08.2005 | 01.09.2005 | § 7 Abs. 2 | geändert | 2005 S. 445 |
+| 10.08.2005 | 01.09.2005 | § 8 | totalrevidiert | 2005 S. 445 |
+| 11.01.2006 | 01.01.2006 | § 10a | eingefügt | 2006 S. 13 |
+| 11.01.2006 | 01.01.2006 | § 10b | eingefügt | 2006 S. 13 |
+| 11.01.2006 | 01.01.2006 | § 10c | eingefügt | 2006 S. 13 |
+| 11.01.2006 | 01.01.2006 | § 10d | eingefügt | 2006 S. 13 |
+| 11.01.2006 | 01.01.2006 | § 10e | eingefügt | 2006 S. 13 |
+| 11.01.2006 | 01.01.2006 | § 12 | totalrevidiert | 2006 S. 13 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.03.1996 | 01.05.1996 | Erstfassung | 1996 S. 69 |
+| § 6 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 445 |
+| § 6 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 445 |
+| § 7 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 445 |
+| § 8 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 445 |
+| § 9 Abs. 2 | 18.02.2003 | 30.03.2003 | geändert | 2003 S. 65 |
+| § 10a | 11.01.2006 | 01.01.2006 | eingefügt | 2006 S. 13 |
+| § 10b | 11.01.2006 | 01.01.2006 | eingefügt | 2006 S. 13 |
+| § 10c | 11.01.2006 | 01.01.2006 | eingefügt | 2006 S. 13 |
+| § 10d | 11.01.2006 | 01.01.2006 | eingefügt | 2006 S. 13 |
+| § 10e | 11.01.2006 | 01.01.2006 | eingefügt | 2006 S. 13 |
+| § 12 | 11.01.2006 | 01.01.2006 | totalrevidiert | 2006 S. 13 |
+| § 17a | 10.07.1996 | 01.08.1996 | eingefügt | 1996 S. 140 |
+
+[^1]: SAR 837.100
+[^2]: AS 1991 1166; aufgehoben (AS 1999 2318)
+[^3]: SR 832.10
+[^4]: SR 832.102
+[^5]: AGS Bd. 11 S. 29; aufgehoben (AGS 2006 S. 216)
+[^6]: SAR 320.111
+[^7]: AS 1965 537; aufgehoben (AS 2007 6055); AS 1995 1364
+[^8]: AGS Bd. 6 S. 709; Bd. 7 S. 689; Bd. 9 S. 80; Bd. 10 S. 609; Bd. 12 S. 103; Bd. 14 S. 103
+[^9]: AGS Bd. 12 S. 85
+[^10]: AGS 1995 S. 62
+[^11]: AGS Bd. 10 S. 118
+[^12]: AGS Bd. 12 S. 87
+[^13]: AGS Bd. 14 S. 637; aufgehoben (AGS 2009 S. 419)
