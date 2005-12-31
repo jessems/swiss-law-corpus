@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20050701-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente l’emanazione della farmacopea
 
 812.214.11
 
-del 9 novembre 2001 (Stato 14 giugno 2005)
+del 9 novembre 2001 (Stato 11 ottobre 2005)
 
 L’Istituto svizzero per gli agenti terapeutici (Istituto),
 visto l’articolo 52 capoverso 1 della legge del 15 dicembre 20001 sugli agenti
@@ -29,7 +29,7 @@ Per farmacopea si intendono le seguenti edizioni:
 a.
 
 Pharmacopoea Europaea, 5a edizione (Ph. Eur. 5), del novembre 20033, il
-supplemento 5.1 alla Pharmacopoea Europaea del marzo 20043 e il supplemento 5.2 alla Pharmacopoea Europaea del marzo 20043;
+supplemento 5.1 alla Pharmacopoea Europaea del marzo 20043, il supplemento 5.2 alla Pharmacopoea Europaea del marzo 20043 e il supplemento 5.3 alla Pharmacopoea Europaea del marzo 20043;
 
 b.
 
@@ -47,19 +47,19 @@ RU 2001 3008
 1
 RS 812.21
 2
-Nuovo testo giusta il n. I dell’O dell’Istituto del 12 mag. 2005, in vigore dal 1° lug. 2005
-(RU 2005 2329).
+Nuovo testo giusta il n. I dell’O dell’Istituto del 22 set. 2005, in vigore dal 1° gen. 2006
+(RU 2005 4693).
 3
-È edito in versione originale dal Consiglio d’Europa. L’edizione originale francese può
-essere ottenuta presso l’UFCL, Distribuzione pubblicazioni, 3003 Berna, alle condizioni
-previste dall’ordinanza del 21 dicembre 1994 sulle tasse UCFSM (RS 172.041.11).
-Fino alla pubblicazione della versione tedesca, le bozze dei singoli testi in lingua tedesca
-sono ottenibili presso la divisione della Farmacopea di Swissmedic, Istituto svizzero per
-gli agenti terapeutici.
+È edito, in versione originale, dal Consiglio d’Europa. L’edizione originale francese può
+essere ottenuta presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, alle
+condizioni previste dall’O del 21 dic. 1994 sulle tasse UCFSM (RS 172.041.11). Fino alla
+pubblicazione della versione tedesca, le bozze dei singoli testi in lingua tedesca sono
+ottenibili presso la divisione della Farmacopea di Swissmedic, Istituto svizzero per gli
+agenti terapeutici.
 4
 Edita della Swissmedic, Istituto svizzero per gli agenti terapeutici, può essere ottenuta
-presso l’UFCL, Distribuzione pubblicazioni, 3003 Berna, alle condizioni previste
-dall’ordinanza del 21 dicembre 1994 sulle tasse UCFSM (RS 172.041.11).
+presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, alle condizioni previste
+dall’O del 21 dic. 1994 sulle tasse UCFSM (RS 172.041.11).
 
 1
 
