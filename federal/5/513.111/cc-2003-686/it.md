@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Ordinanza del DDPS del 28 novembre 2003 sull'organizzazione dell'esercito (OOE-DDPS)"
 short: "OOE-DDPS"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20050101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,14 @@ sull’organizzazione dell’esercito
 513.111
 
 (OOE-DDPS)
-del 28 novembre 2003 (Stato 28 dicembre 2004)
+del 28 novembre 2003 (Stato 13 dicembre 2005)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
 visto l’articolo 9 capoverso 2 dell’ordinanza dell’Assemblea federale
 del 4 ottobre 20021 sull’organizzazione dell’esercito (OEs);
-visti gli articoli 2 capoversi 2 e 3, 4 capoverso 4 e 7 dell’ordinanza del 26 novembre
-20032 sull’organizzazione dell’esercito (OOE),
+visti gli articoli 2 capoversi 2 e 3, 4 capoverso 4 e 7 dell’ordinanza del
+26 novembre 20032 sull’organizzazione dell’esercito (OOE),
 ordina:
 Art. 1
 
@@ -114,22 +114,29 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 2002 892 art. 24 cpv. 2 ch. 2]
 Non pubblicata nella RU.
 
-513.111
-
 Ordinanza del DDPS
 
-Appendici5
-(art. 1 cpv. 2, 2 e 3)
+513.111
+Appendici 1–25
+(art. 1, 2)
 
 5
 
-Le appendici 1–3, e le loro modifiche, non sono pubblicate nella RU
-(vedi anche RU 2004 5385).
+Le appendici, e le loro modifiche, non sono pubblicate nella RU
+(vedi anche RU 2004 5385, 2005 5445).
 
 3
 
 513.111
 
+Organizzazione dell'esercito
+
+Appendice 36
+(art. 3)
+
+6
+
 4
 
-Organizzazione dell'esercito
+L’appendice, e le sue modifiche, non sono pubblicate nella RU
+(vedi anche RU 2004 5385).
