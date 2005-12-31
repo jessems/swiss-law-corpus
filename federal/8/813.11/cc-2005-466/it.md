@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/466"
 title: "Ordinanza del 18 maggio 2005 sulla protezione contro le sostanze e i preparati pericolosi (Ordinanza sui prodotti chimici, OPChim)"
 short: "OPChim"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20050801-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,15 +14,15 @@ format: "pdf"
 Ordinanza
 sulla protezione contro le sostanze e i preparati pericolosi
 (Ordinanza sui prodotti chimici, OPChim)
-del 18 maggio 2005 (Stato 12 luglio 2005)
+del 18 maggio 2005 (Stato 23 agosto 2005)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
 visti gli articoli 26 capoverso 3, 29, 30a–30d, 38 capoverso 3, 39 capoverso 1, 41
 capoverso 3, 44 capoversi 2 e 3, 46 capoversi 2 e 3, 48 capoverso 2 e 63 capoverso 2
 della legge del 7 ottobre 19832 sulla protezione dell’ambiente (LPAmb);
-visti gli articoli 9 capoverso 2 lettera c, 27 capoverso 2 e 48 capoverso 2 della legge
-federale del 24 gennaio 19913 sulla protezione delle acque;
+visti gli articoli 9 capoverso 2 lettera c, 27 capoverso 2 e 48 capoverso 2
+della legge federale del 24 gennaio 19913 sulla protezione delle acque;
 in esecuzione della legge federale del 6 ottobre 19954 sugli ostacoli tecnici
 al commercio,
 ordina:
@@ -102,8 +102,7 @@ alle sostanze e ai preparati sotto forma dei seguenti prodotti finiti destinati 
 consumatori finali:
 1. derrate alimentari secondo l’articolo 3 della legge del 9 ottobre 19927
 sulle derrate alimentari,
-2. medicamenti secondo l’articolo 4 capoverso 1 lettera a e dispositivi
-medici secondo l’articolo 4 capoverso 1 lettera b della legge del 15 dicembre 20008 sugli agenti terapeutici,
+2. medicamenti secondo l’articolo 4 capoverso 1 lettera a e dispositivi medici secondo l’articolo 4 capoverso 1 lettera b della legge del 15 dicembre 20008 sugli agenti terapeutici,
 3. alimenti per animali ai sensi dell’articolo 2 capoverso 1 dell’ordinanza
 del 26 maggio 19999 sugli alimenti per animali;
 
@@ -156,13 +155,11 @@ Ordinanza
 c.
 
 fabbricante: ogni persona fisica o giuridica avente il domicilio, la sede
-sociale o una succursale in Svizzera che, a titolo professionale o commerciale, fabbrica, ottiene o importa sostanze, preparati od oggetti; per fabbricante
-si intende anche chi acquista sostanze, preparati od oggetti in Svizzera e, a
-titolo professionale o commerciale, li fornisce in una composizione invariata
-con un nome commerciale proprio o per un altro impiego; una persona che
-fa fabbricare una sostanza, un preparato o un oggetto da un terzo in Svizzera
-è considerata fabbricante esclusivo se ha il domicilio o la sede sociale in
-Svizzera.
+sociale o una succursale in Svizzera che, a titolo professionale o commerciale, fabbrica, ottiene o importa sostanze, preparati od oggetti; per fabbricante si intende anche chi acquista sostanze, preparati od oggetti in Svizzera
+e, a titolo professionale o commerciale, li fornisce in una composizione invariata con un nome commerciale proprio o per un altro impiego; una persona
+che fa fabbricare una sostanza, un preparato o un oggetto da un terzo in
+Svizzera è considerata fabbricante esclusivo se ha il domicilio o la sede
+sociale in Svizzera.
 
 2 Nella presente ordinanza si intende inoltre per:
 
@@ -193,9 +190,9 @@ almeno un’altra unità monomerica o altro reagente e che
 
 2.
 
-sia costituita da meno di una maggioranza ponderale semplice di molecole dello stesso peso molecolare; tali molecole devono essere distribuite su una gamma di pesi molecolari in cui le differenze di peso molecolare siano principalmente attribuibili a differenze nel numero di unità
-monomeriche; per «unità monomerica» s’intende la forma sottoposta a
-reazione di un monomero in un polimero;
+sia costituita da meno di una maggioranza ponderale semplice di molecole dello stesso peso molecolare; tali molecole devono essere distribuite su una gamma di pesi molecolari in cui le differenze di peso
+molecolare siano principalmente attribuibili a differenze nel numero di
+unità monomeriche; per «unità monomerica» s’intende la forma sottoposta a reazione di un monomero in un polimero;
 
 d.
 
@@ -241,15 +238,14 @@ i.
 ricerca e sviluppo di produzione: l’ulteriore sviluppo di una sostanza, consistente nella sperimentazione dei suoi campi d’applicazione a livello di
 impianti pilota o nell’ambito di esperimenti di produzione.
 
-3 Per il rimanente, nella presente ordinanza si utilizzano ai sensi della LPChim i
+3 Per il rimanente, nella presente ordinanza si utilizzano ai sensi della LPChim i termini impiegati in maniera divergente nelle leggi che reggono la presente ordinanza.
 
-termini impiegati in maniera divergente nelle leggi che reggono la presente ordinanza.
 Art. 3
 
 Proprietà pericolose
 
-Le sostanze e i preparati sono pericolosi se presentano una delle proprietà menzionate negli articoli 4–6 e meglio definiti nell’allegato VI della direttiva 67/548/CEE del
-Consiglio del 27 giugno 196713 concernente il ravvicinamento delle disposizioni
+Le sostanze e i preparati sono pericolosi se presentano una delle proprietà menzionate negli articoli 4–6 e meglio definiti nell’allegato VI della direttiva 67/548/CEE
+del Consiglio del 27 giugno 196713 concernente il ravvicinamento delle disposizioni
 legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose (direttiva 67/548/CEE).
 Art. 4
 
@@ -352,17 +348,15 @@ danni;
 
 i.
 
-tossici per la riproduzione: se in caso di inalazione, ingestione o penetrazione cutanea possono provocare effetti nocivi non ereditari nella discendenza,
-aumentarne la frequenza o pregiudicare le funzioni o le capacità riproduttive
-maschili o femminili.
+tossici per la riproduzione: se in caso di inalazione, ingestione o penetrazione cutanea possono provocare effetti nocivi non ereditari nella discendenza, aumentarne la frequenza o pregiudicare le funzioni o le capacità
+riproduttive maschili o femminili.
 
 Art. 6
 
 Proprietà che costituiscono un rischio per l’ambiente
 
 Le sostanze e i preparati hanno proprietà che costituiscono un rischio per l’ambiente
-se, in caso di immissione nell’ambiente, comportano o possono comportare un
-pericolo immediato o tardivo per una o più componenti ambientali.
+se, in caso di immissione nell’ambiente, comportano o possono comportare un pericolo immediato o tardivo per una o più componenti ambientali.
 
 5
 
@@ -382,8 +376,7 @@ prescrizioni della presente ordinanza.
 2 Se gli oggetti contengono sostanze pericolose (componenti pericolose), il fabbri-
 
 cante verifica ai fini del controllo autonomo ai sensi dell’articolo 26 LPAmb se in
-caso di impiego degli oggetti conforme allo scopo o prevista o in caso di smaltimento conforme alle prescrizioni le componenti pericolose possono mettere in pericolo
-l’ambiente o, indirettamente, l’essere umano.
+caso di impiego degli oggetti conforme allo scopo o prevista o in caso di smaltimento conforme alle prescrizioni le componenti pericolose possono mettere in pericolo l’ambiente o, indirettamente, l’essere umano.
 3 Il fabbricante deve fornire tutti i dati accessibili rilevanti per adempiere gli obbli-
 
 ghi di cui ai capoversi 1 e 2.
@@ -397,9 +390,9 @@ Art. 8
 
 Classificazione da parte del fabbricante
 
-1 Il fabbricante di una sostanza che non è classificata ufficialmente procede alla
+1 Il fabbricante di una sostanza che non è classificata ufficialmente procede alla clas-
 
-classificazione secondo i criteri dell’allegato VI della direttiva 67/548/CEE.
+sificazione secondo i criteri dell’allegato VI della direttiva 67/548/CEE.
 2 La classificazione ha luogo:
 
 a.
@@ -454,10 +447,10 @@ Art. 11
 Classificazione in funzione delle proprietà fisico-chimiche
 pericolose
 
-1 Il fabbricante di un preparato procede alla classificazione in funzione delle proprie-
+1 Il fabbricante di un preparato procede alla classificazione in funzione delle pro-
 
-tà fisico-chimiche pericolose secondo i criteri definiti nell’allegato VI punto 2 della
-direttiva 67/548/CEE.
+prietà fisico-chimiche pericolose secondo i criteri definiti nell’allegato VI punto 2
+della direttiva 67/548/CEE.
 2 L’accertamento delle proprietà comburenti e infiammabili dei preparati gassosi
 
 deve essere effettuato secondo l’allegato VI punto 9.1.1 della direttiva 67/548/CEE.
@@ -484,9 +477,9 @@ Classificazione in funzione delle proprietà pericolose per la salute
 
 1
 
-Il fabbricante di un preparato procede alla classificazione in funzione delle proprietà pericolose per la salute mediante il metodo di calcolo di cui all’allegato II della
-direttiva 1999/45/CE del Parlamento europeo e del Consiglio del 31 maggio 199914
-concernente il ravvicinamento delle disposizioni legislative, regolamentari ed ammi-
+Il fabbricante di un preparato procede alla classificazione in funzione delle proprietà pericolose per la salute mediante il metodo di calcolo di cui all’allegato II
+della direttiva 1999/45/CE del Parlamento europeo e del Consiglio del 31 maggio
+199914 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed
 
 14
 
@@ -499,7 +492,8 @@ GU L 200 del 30 lug. 1999 pag. 1, modificata l’ultima volta dalla direttiva 20
 
 Prodotti chimici
 
-nistrative degli Stati membri relative alla classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi (direttiva 1999/45/CE).
+amministrative degli Stati membri relative alla classificazione, all’imballaggio e
+all’etichettatura dei preparati pericolosi (direttiva 1999/45/CE).
 2 La classificazione può avvenire anche in base a risultati di esami se:
 
 a.
@@ -526,9 +520,8 @@ dell’allegato VI della direttiva 67/548/CEE.
 risultati di esami, fa stato la classificazione sulla base dei risultati di esami.
 5 Un preparato che comporta effetti nocivi per la salute dell’essere umano diversi da
 
-quelli rilevati in base alla classificazione secondo i capoversi 1 e 3 deve essere
-classificato in funzione dei suoi effetti sull’essere umano. La prova deve essere
-fornita mediante:
+quelli rilevati in base alla classificazione secondo i capoversi 1 e 3 deve essere classificato in funzione dei suoi effetti sull’essere umano. La prova deve essere fornita
+mediante:
 a.
 
 studi epidemiologici;
@@ -592,7 +585,8 @@ vi sostituisce o aggiunge una sostanza; oppure
 
 b.
 
-la composizione del preparato cambia in modo tale che diverge dalle seguenti concentrazioni originali:
+la composizione del preparato cambia in modo tale che diverge dalle
+seguenti concentrazioni originali:
 1. per le componenti pericolose per la salute, come indicato nell’articolo 6
 numero 4 primo trattino della direttiva 1999/45/CE,
 2. per le componenti pericolose per l’ambiente, come indicato nell’articolo 7 numero 3 primo trattino della direttiva 1999/45/CE.
@@ -755,7 +749,8 @@ VII A della direttiva 67/548/CEE;
 
 b.
 
-per i quantitativi compresi tra 100 kg e una tonnellata: le indicazioni secondo l’allegato VII B della direttiva 67/548/CEE;
+per i quantitativi compresi tra 100 kg e una tonnellata: le indicazioni
+secondo l’allegato VII B della direttiva 67/548/CEE;
 
 c.
 
@@ -778,7 +773,8 @@ Impiego di dati di precedenti notificanti
 cedente notificante se:
 a.
 
-il nuovo notificante prova che il precedente notificante, mediante un attestato di accesso, è d’accordo che l’organo di notifica utilizzi i suoi dati; oppure
+il nuovo notificante prova che il precedente notificante, mediante un attestato di accesso, è d’accordo che l’organo di notifica utilizzi i suoi dati;
+oppure
 
 b.
 
@@ -795,8 +791,8 @@ b.
 modalità per rendere innocua la sostanza.
 
 3 Le normative del diritto della concorrenza e del diritto dei beni immateriali non
-sono toccate dalle disposizioni della presente sezione.
 
+sono toccate dalle disposizioni della presente sezione.
 11
 
 813.11
@@ -975,9 +971,7 @@ per le sostanze pericolose: una proposta di scheda di dati di sicurezza.
 
 3 Per le sostanze molto tossiche, tossiche, cancerogene, mutagene o tossiche per la
 
-riproduzione occorre comunicare, oltre alle indicazioni di cui al capoverso 2, le
-indicazioni relative alle raccomandazioni e ai provvedimenti d’urgenza di cui
-all’allegato VII A punti 2.3–2.5 della direttiva 67/548/CEE.
+riproduzione occorre comunicare, oltre alle indicazioni di cui al capoverso 2, le indicazioni relative alle raccomandazioni e ai provvedimenti d’urgenza di cui all’allegato VII A punti 2.3–2.5 della direttiva 67/548/CEE.
 
 Sezione 4: Procedura per la notifica e la comunicazione
 Art. 27
@@ -1016,11 +1010,9 @@ Art. 29
 
 Completamento della documentazione
 
-1 Se
+1 Se constata che la documentazione è manifestamente incompleta, l’organo di noti-
 
-constata che la documentazione è manifestamente incompleta, l’organo di
-notifica ne informa senza indugio il fabbricante o il rappresentante esclusivo.
-
+fica ne informa senza indugio il fabbricante o il rappresentante esclusivo.
 2 I servizi di valutazione informano l’organo di notifica se constata che la documen-
 
 tazione è incompleta o scorretta oppure che per valutare i pericoli connessi con la
@@ -1040,9 +1032,8 @@ Art. 30
 Accettazione della notifica o della comunicazione
 
 L’organo di notifica decide l’accettazione della notifica o la comunicazione d’intesa
-con i servizi di valutazione se dalla verifica risulta che i documenti relativi alla
-notifica o alla comunicazione sono completi e sufficienti per valutare i rischi e i
-pericoli connessi con la sostanza.
+con i servizi di valutazione se dalla verifica risulta che i documenti relativi alla notifica o alla comunicazione sono completi e sufficienti per valutare i rischi e i pericoli
+connessi con la sostanza.
 
 Sezione 5: Legittimazione all’immissione sul mercato
 Art. 31
@@ -1100,9 +1091,9 @@ Principio
 
 fabbricante assicura che l’esecuzione degli esami e i metodi usati nonché
 l’analisi dei risultati degli esami corrispondano allo stato della scienza e della tecnica.
-2 Il DFI, il DATEC e il DFE possono disciplinare i dettagli tecnici nei rispettivi
+2 Il DFI, il DATEC e il DFE possono disciplinare i dettagli tecnici nei rispettivi set-
 
-settori.
+tori.
 15
 
 813.11
@@ -1140,10 +1131,9 @@ b.
 
 in caso di esperimenti su animali si tiene debitamente conto della loro protezione.
 
-4 Le prove devono essere eseguite nel rispetto dei principi della buona prassi di
+4 Le prove devono essere eseguite nel rispetto dei principi della buona prassi di labo-
 
-laboratorio (BPL) secondo l’ordinanza del 18 maggio 200516 sulla buona prassi di
-laboratorio; sono eccettuati:
+ratorio (BPL) secondo l’ordinanza del 18 maggio 200516 sulla buona prassi di laboratorio; sono eccettuati:
 a.
 
 gli esami clinici;
@@ -1155,8 +1145,7 @@ gli esami intesi a determinare le proprietà fisico-chimiche di preparati.
 5 Se in alcune prove non sono rispettati i principi della BPL o lo sono solo parzial-
 
 mente, la persona che presenta i rapporti d’esame deve darne una motivazione.
-L’organo di notifica decide, d’intesa con i servizi di valutazione, se accettare i
-risultati ottenuti mediante tali prove.
+L’organo di notifica decide, d’intesa con i servizi di valutazione, se accettare i risultati ottenuti mediante tali prove.
 
 Capitolo 4: Imballaggio, etichettatura e scheda di dati di sicurezza
 Sezione 1: Imballaggio
@@ -1179,7 +1168,7 @@ OECD Guidelines for the Testing of Chemicals - nov. 2004. I testi delle direttiv
 sono ottenibili dietro fattura o possono essere visionati gratuitamente presso l’Organo di
 notifica per i prodotti chimici, 3003 Berna o possono essere consultati all’indirizzo
 Internet www.cheminfo.ch.
-RS 813.121.1
+RS 813.112.1
 
 813.11
 
@@ -1206,9 +1195,8 @@ devono resistere in modo affidabile alle sollecitazioni che si possono presentar
 
 3 I requisiti di cui ai capoversi 1 e 2 sono considerati adempiuti se gli imballaggi
 
-interni soddisfano le prescrizioni della presente ordinanza e gli imballaggi per il
-trasporto soddisfano le disposizioni sul trasporto per posta, per ferrovia, su strada,
-per via aerea o navigabile e attraverso gli impianti di trasporto in condotta.
+interni soddisfano le prescrizioni della presente ordinanza e gli imballaggi per il trasporto soddisfano le disposizioni sul trasporto per posta, per ferrovia, su strada, per
+via aerea o navigabile e attraverso gli impianti di trasporto in condotta.
 Art. 36
 
 Struttura degli imballaggi
@@ -1255,9 +1243,9 @@ devono recare indicazioni di pericolo riconoscibili al tatto. Sono eccettuati gl
 3 I dettagli tecnici delle chiusure di sicurezza a prova di bambino e delle indicazioni di
 
 pericolo riconoscibili al tatto sono retti dall’allegato IX della direttiva 67/548/CEE.
-4 Per le confezioni spray che non rientrano nel campo d’applicazione della legge
+4 Per le confezioni spray che non rientrano nel campo d’applicazione della legge del
 
-sulle derrate alimentari del 9 ottobre 199918 si applicano, oltre alle prescrizioni
+9 ottobre 199218 sulle derrate alimentari si applicano, oltre alle prescrizioni
 17
 18
 
@@ -1383,8 +1371,7 @@ Protezione del segreto della ricetta di un preparato
 sostanza pericolosa è suscettibile di mettere in pericolo la segretezza della ricetta del
 preparato, il fabbricante può denominare la sostanza in questione, conformemente
 all’allegato VI parte B della direttiva 1999/45/CE, sia con un nome che designa i
-principali gruppi funzionali sia con un nome sostitutivo, qualora la sostanza sia
-etichettata come segue:
+principali gruppi funzionali sia con un nome sostitutivo, qualora la sostanza sia etichettata come segue:
 a.
 
 esclusivamente come irritante, senza che le sia stata attribuita la frase R 41;
@@ -1588,11 +1575,11 @@ Prodotti chimici
 Art. 53
 
 sostanza per la quale è stato fissato un valore limite d’esposizione sul
-luogo di lavoro nella direttiva 2000/39/CE della Commissione dell’8
-giugno 200022 relativa alla messa a punto di un primo elenco di valori
-limite indicativi in applicazione della direttiva 98/24/CE del Consiglio
-sulla protezione dei lavoratori contro i rischi derivanti da agenti chimici
-sul luogo di lavoro.
+luogo di lavoro nella direttiva 2000/39/CE della Commissione
+dell’8 giugno 200022 relativa alla messa a punto di un primo elenco di
+valori limite indicativi in applicazione della direttiva 98/24/CE del
+Consiglio sulla protezione dei lavoratori contro i rischi derivanti da
+agenti chimici sul luogo di lavoro.
 Requisiti per le schede di dati di sicurezza e la loro stesura
 
 1 La scheda di dati di sicurezza deve adempiere i requisiti di cui all’allegato 2.
@@ -1603,10 +1590,10 @@ Art. 54
 
 Obbligo di consegna
 
-1 Chi fornisce a titolo commerciale sostanze o preparati secondo l’articolo 52 a
+1 Chi fornisce a titolo commerciale sostanze o preparati secondo l’articolo 52 a per-
 
-persone che li utilizzano a titolo professionale o commerciale deve consegnare loro
-una scheda di dati di sicurezza.
+sone che li utilizzano a titolo professionale o commerciale deve consegnare loro una
+scheda di dati di sicurezza.
 2 La scheda di dati di sicurezza deve essere consegnata:
 
 a.
@@ -1762,13 +1749,13 @@ h.
 
 il notificante può procurarsi altri rapporti d’esame che esulano dalla descrizione tecnica secondo l’articolo 19.
 
-2 Il rappresentante esclusivo deve accertarsi che disponga di dati aggiornati, in
-particolare circa le quantità delle sostanze importate annualmente dagli importatori
-da esso rappresentati.
-3 Gli importatori che nel notificare una nuova sostanza sono rappresentati da un
+2 Il rappresentante esclusivo deve accertarsi che disponga di dati aggiornati, in parti-
 
-rappresentante esclusivo sono tenuti a informarlo annualmente circa la quantità
-importata della sostanza in questione.
+colare circa le quantità delle sostanze importate annualmente dagli importatori da
+esso rappresentati.
+3 Gli importatori che nel notificare una nuova sostanza sono rappresentati da un rap-
+
+presentante esclusivo sono tenuti a informarlo annualmente circa la quantità importata della sostanza in questione.
 Art. 60
 
 Ulteriori indicazioni e rapporti d’esame
@@ -1779,9 +1766,9 @@ rapporti d’esame complementari se le quantità globali immesse sul mercato in 
 determinato fabbricante straniero ammontano verosimilmente:
 24
 
-813.11
-
 Ordinanza
+
+813.11
 
 a.
 
@@ -1796,11 +1783,12 @@ a oltre una tonnellata all’anno o complessivamente a 5 tonnellate: le indicazi
 
 di una sostanza le seguenti indicazioni e rapporti d’esame complementari, se le
 quantità globali immesse sul mercato in Svizzera e nello SEE da un determinato
-fabbricante o, in caso d’importazione, da un determinato fabbricante straniero ammontano:
+fabbricante o, in caso d’importazione, da un determinato fabbricante straniero
+ammontano:
 a.
 
-a oltre 10 tonnellate all’anno o complessivamente a oltre 50 tonnellate: alcuni o tutti i rapporti d’esame secondo l’allegato VIII livello 1 della direttiva
-67/548/CEE;
+a oltre 10 tonnellate all’anno o complessivamente a oltre 50 tonnellate:
+alcuni o tutti i rapporti d’esame secondo l’allegato VIII livello 1 della direttiva 67/548/CEE;
 
 b.
 
@@ -1818,10 +1806,10 @@ alcuni o tutti i rapporti d’esame secondo l’allegato VIII livello 2 della di
 3 Se la sostanza è fabbricata all’estero, sono determinanti le quantità di cui ai capo-
 
 versi 1 e 2 per ogni fabbricante straniero.
-4 A titolo di complemento alle indicazioni e ai rapporti d’esame secondo i capover-
+4 A titolo di complemento alle indicazioni e ai rapporti d’esame secondo i capo-
 
-si 1 e 2, l’organo di notifica esige dal notificante, su richiesta di un servizio di valutazione, alcuni o tutti i rapporti d’esame secondo l’articolo 59 capoverso 1 lettere g e
-h.
+versi 1 e 2, l’organo di notifica esige dal notificante, su richiesta di un servizio di
+valutazione, alcuni o tutti i rapporti d’esame secondo l’articolo 59 capoverso 1 lettere g e h.
 5 Qualora il notificante non ottemperi entro i termini all’obbligo di presentare ulteriori rapporti d’esame, l’organo di notifica può far effettuare gli esami necessari a
 spese del notificante e, se necessario, vietare che la sostanza continui ad essere
 immessa sul mercato.
@@ -1830,6 +1818,12 @@ immessa sul mercato.
 ciente, l’organo di notifica esige dal notificante, su richiesta di un servizio di valutazione, ulteriori informazioni o esami in relazione alla sostanza o ai suoi prodotti di
 trasformazione.
 
+25
+
+813.11
+
+Prodotti chimici
+
 Capitolo 3: Obbligo di annuncio
 Art. 61
 
@@ -1837,13 +1831,6 @@ Obbligo di annuncio per vecchie sostanze e preparati pericolosi
 
 Il fabbricante di vecchie sostanze e preparati pericolosi deve annunciarli all’organo
 di notifica entro tre mesi dalla prima immissione sul mercato se:
-
-25
-
-813.11
-
-Prodotti chimici
-
 a.
 
 verosimilmente saranno immessi sul mercato in quantità superiori ai 100 kg
@@ -1874,6 +1861,8 @@ Contenuto dell’annuncio
 
 1 L’annuncio deve contenere i seguenti dati:
 
+26
+
 a.
 
 il nome e l’indirizzo del fabbricante;
@@ -1896,24 +1885,21 @@ alla scheda di dati di sicurezza,
 4. gli impieghi previsti,
 5. lo stato dell’aggregato.
 
-2 Per i preparati notificati o annunciati secondo le disposizioni del diritto anteriore
-
-prima dell’entrata in vigore della presente ordinanza occorre notificare soltanto l’etichettatura e la quantità annuale di consegna secondo le categorie di cui all’articolo 65 capoverso 4.
-
-26
-
 813.11
 
 Ordinanza
 
+2 Per i preparati notificati o annunciati secondo le disposizioni del diritto anteriore
+
+prima dell’entrata in vigore della presente ordinanza occorre notificare soltanto l’etichettatura e la quantità annuale di consegna secondo le categorie di cui all’articolo 65 capoverso 4.
 Art. 65
 
 Annuncio esaustivo
 
-1 Per i preparati pericolosi venduti al pubblico è necessario annunciare la com-
+1 Per i preparati pericolosi venduti al pubblico è necessario annunciare la composi-
 
-posizione completa all’organo di notifica. Gli elementi costitutivi non pericolosi
-possono essere denominati, conformemente all’allegato VI parte B della direttiva
+zione completa all’organo di notifica. Gli elementi costitutivi non pericolosi possono
+essere denominati, conformemente all’allegato VI parte B della direttiva
 1999/45/CE, sia con un nome che designa i principali gruppi funzionali sia con un
 nome sostitutivo.
 2 Per le nuove sostanze molto tossiche, tossiche, cancerogene, mutagene o tossiche
@@ -1960,6 +1946,12 @@ b.
 
 in una lingua ufficiale o in inglese.
 
+27
+
+813.11
+
+Prodotti chimici
+
 Art. 67
 
 Modifiche
@@ -1973,13 +1965,6 @@ losi per l’ambiente effettivamente consegnata all’anno diverge dalla categor
 annunciata della quantità di consegna (art. 65 cpv. 4), occorre comunicare entro il
 31 marzo dell’anno successivo la quantità di consegna effettivamente realizzata
 l’anno precedente secondo le categorie menzionate nell’articolo 65 capoverso 4.
-
-27
-
-813.11
-
-Prodotti chimici
-
 Art. 68
 
 Forma particolare dell’adempimento dell’obbligo di annuncio
@@ -2004,6 +1989,12 @@ Art. 69
 Eccezioni all’obbligo di annuncio
 
 Sono eccettuati dagli obblighi di annuncio secondo il presente capitolo:
+
+23
+24
+
+28
+
 a.
 
 le sostanze e i preparati classificati esclusivamente come facilmente infiammabili o infiammabili;
@@ -2028,6 +2019,13 @@ e.
 i concimi che secondo l’ordinanza del 10 gennaio 200124 sui concimi necessitano di un’autorizzazione dell’Ufficio federale dell’agricoltura (UFAG) o
 devono essere notificati all’UFAG.
 
+RS 814.81
+RS 916.171
+
+813.11
+
+Ordinanza
+
 Titolo quarto: Utilizzazione di sostanze, preparati e oggetti
 Capitolo 1: Disposizioni generali
 Art. 70
@@ -2041,19 +2039,6 @@ smaltimento indicati dal fabbricante.
 2 Le informazioni che figurano sull’imballaggio e sulla scheda di dati di sicurezza
 
 devono essere rispettate.
-
-23
-24
-
-28
-
-RS 814.81
-RS 916.171
-
-813.11
-
-Ordinanza
-
 Art. 71
 
 Immissione nell’ambiente
@@ -2090,20 +2075,25 @@ Custodia
 1 Per la custodia di sostanze e preparati devono essere rispettate le indicazioni che
 
 figurano sull’imballaggio ed eventualmente sulla scheda di dati di sicurezza.
-2 Le sostanze e i preparati pericolosi, nonché i loro contenitori, devono essere protet-
+2 Le sostanze e i preparati pericolosi, nonché i loro contenitori, devono essere pro-
 
-ti da effetti pericolosi, in particolare di tipo meccanico.
+tetti da effetti pericolosi, in particolare di tipo meccanico.
 3 Le sostanze e i preparati pericolosi devono essere custoditi in maniera ordinata e
+
 separandoli dall’altra merce. È proibito depositare derrate alimentari, alimenti per
 animali o agenti terapeutici in prossimità immediata di tali sostanze e preparati.
-4 I capoversi 1–3 si applicano anche agli oggetti da cui sono emessi sostanze o
-
-preparati in quantità tali che potrebbero mettere in pericolo l’essere umano o
+4 I capoversi 1–3 si applicano anche agli oggetti da cui sono emessi sostanze o preparati in quantità tali che potrebbero mettere in pericolo l’essere umano o
 l’ambiente.
 5 Le sostanze e i preparati che, combinandosi, possono suscitare reazioni pericolose
 
 devono essere custoditi separatamente.
+
+29
+
+813.11
 Art. 73
+
+Prodotti chimici
 
 Obblighi particolari in caso di fornitura di sostanze e preparati
 pericolosi
@@ -2121,13 +2111,6 @@ cantonali la persona di contatto per i prodotti chimici da designare ai sensi de
 2 Il DFI disciplina l’obbligo di comunicazione di cui al capoverso 1; stabilisce la
 
 forma e il contenuto della comunicazione.
-
-29
-
-813.11
-
-Prodotti chimici
-
 3 Il DFI stabilisce i requisiti che la persona di contatto per i prodotti chimici deve
 
 soddisfare, in particolare in materia di qualifiche professionali e di competenze
@@ -2152,6 +2135,9 @@ Art. 76
 Sostanze e preparati particolarmente pericolosi
 
 Sono considerati particolarmente pericolosi le sostanze e i preparati che:
+
+30
+
 a.
 
 devono essere etichettati:
@@ -2160,12 +2146,16 @@ devono essere etichettati:
 3. come corrosivi,
 4. come esplosivi,
 5. come facilmente infiammabili con le frasi R 15 o R 17,
-6. con una delle seguenti frasi R che indicano ulteriori pericoli fisicochimici: R 1, R 4, R 5, R 6, R 16, R 19 o R 44, o
+6. con una delle seguenti frasi R che indicano ulteriori pericoli fisico-chimici: R 1, R 4, R 5, R 6, R 16, R 19 o R 44, o
 7. come pericolosi per l’ambiente con la frase R 50/53; oppure
 
 b.
 
 sono destinati all’autodifesa.
+
+813.11
+
+Ordinanza
 
 Art. 77
 
@@ -2178,20 +2168,13 @@ affinché non siano accessibili a persone non autorizzate.
 
 nitori originali, gli imballaggi devono adempiere i requisiti di cui agli articoli 35–37
 e l’etichettatura deve adempiere i requisiti di cui all’articolo 39 capoverso 1 lettera a.
-
-30
-
-813.11
-
-Ordinanza
-
 Art. 78
 
 Esclusione del servisol
 
-1 Per le sostanze e i preparati particolarmente pericolosi deve essere esclusa la
+1 Per le sostanze e i preparati particolarmente pericolosi deve essere esclusa la pos-
 
-possibilità del servisol.
+sibilità del servisol.
 2 Il capoverso 1 non si applica ai carburanti.
 
 Art. 79
@@ -2204,9 +2187,9 @@ pubblico.
 2 Le sostanze e i preparati particolarmente pericolosi possono essere forniti soltanto
 
 a persone maggiorenni.
-3 Il capoverso 2 non si applica ai minorenni che devono impiegare tali sostanze,
+3 Il capoverso 2 non si applica ai minorenni che devono impiegare tali sostanze, pre-
 
-preparati o prodotti a titolo professionale o commerciale.
+parati o prodotti a titolo professionale o commerciale.
 4 I capoversi 1 e 2 non si applicano ai carburanti.
 
 Art. 80
@@ -2240,6 +2223,13 @@ di protezione necessarie e lo smaltimento conforme alle prescrizioni.
 sostanze e preparati etichettati come tossici, esplosivi o corrosivi con la frase R 35,
 nonché di preparati destinati all’autodifesa, il fornitore deve, oltre a rispettare gli
 obblighi di cui al capoverso 2:
+
+31
+
+813.11
+
+Prodotti chimici
+
 a.
 
 verificare l’identità dell’acquirente mediante passaporto o carta d’identità e
@@ -2254,12 +2244,6 @@ b.
 farsi confermare per scritto che l’acquirente impiega le sostanze e i preparati
 in modo appropriato rispettando le indicazioni del fabbricante in materia di
 sicurezza.
-
-31
-
-813.11
-
-Prodotti chimici
 
 4 Il fornitore è tenuto a conservare la registrazione dei dati di cui al capoverso 3 per
 
@@ -2299,9 +2283,7 @@ Furto, perdita, erronea immissione sul mercato
 molto tossici, tossici, corrosivi o esplosivi, la persona vittima del furto, della perdita
 o responsabile dell’erronea immissione sul mercato deve annunciarlo senza indugio
 alla polizia.
-2 La polizia informa l’autorità cantonale competente per l’applicazione della presen-
-
-te ordinanza e l’Ufficio federale di polizia.
+2 La polizia informa l’autorità cantonale competente per l’applicazione della presente ordinanza e l’Ufficio federale di polizia.
 3 L’autorità cantonale decide se avvertire l’opinione pubblica su eventuali pericoli.
 
 Art. 83
@@ -2311,6 +2293,12 @@ Campioni
 Le sostanze e i preparati molto tossici, tossici o corrosivi possono essere distribuiti a
 scopi pubblicitari soltanto a utilizzatori professionali o commerciali.
 
+32
+
+813.11
+
+Ordinanza
+
 Titolo quinto: Trattamento dei dati
 Art. 84
 
@@ -2319,13 +2307,6 @@ Registro dei prodotti
 1 L’organo di notifica tiene un registro delle sostanze e dei preparati che rientrano
 
 nel campo d’applicazione di un’ordinanza elencata qui appresso:
-
-32
-
-813.11
-
-Ordinanza
-
 a.
 
 la presente ordinanza;
@@ -2359,8 +2340,7 @@ Dati confidenziali
 
 1 Le autorità esecutive trattano in modo confidenziale i dati che vanno tenuti segreti
 
-in virtù di un interesse degno di protezione, sempre che non vi sia un interesse
-pubblico preponderante alla loro pubblicazione.
+in virtù di un interesse degno di protezione, sempre che non vi sia un interesse pubblico preponderante alla loro pubblicazione.
 2 L’organo di notifica, d’intesa con i servizi di valutazione, designa i dati confiden-
 
 ziali. Li designa prima di trasmetterli alle autorità cantonali e federali competenti
@@ -2397,6 +2377,16 @@ d.
 le procedure ai fini di uno smaltimento conforme alle prescrizioni, di una
 possibile riutilizzazione e di altri metodi di neutralizzazione;
 
+RS 814.81
+RS 813.12
+RS 916.161
+
+33
+
+813.11
+
+Prodotti chimici
+
 e.
 
 la sintesi dei risultati degli esami tossicologici ed ecotossicologici;
@@ -2409,16 +2399,6 @@ g.
 
 le raccomandazioni relative alle misure cautelative durante l’utilizzazione e
 alle misure d’urgenza in caso di incidenti;
-
-RS 814.81
-RS 813.12
-RS 916.161
-
-33
-
-813.11
-
-Prodotti chimici
 
 h.
 
@@ -2439,6 +2419,15 @@ Trasmissione di dati all’organo di notifica e ai servizi di valutazione
 Se necessario ai fini dell’esecuzione della presente ordinanza e su loro richiesta,
 occorre trasmettere all’organo di notifica e ai servizi di valutazione i seguenti dati
 relativi a sostanze, preparati e oggetti:
+
+28
+29
+30
+31
+32
+
+34
+
 a.
 
 i dati rilevati dall’UFAG in base:
@@ -2472,25 +2461,7 @@ dell’ORRPChim 32;
 
 g.
 
-i dati rilevati dai Cantoni nel quadro dell’esecuzione della presente ordinanza o di altri atti normativi che disciplinano la protezione dell’essere umano o
-dell’ambiente da sostanze, preparati od oggetti.
-
-Art. 87
-
-Scambio di informazioni e di dati
-
-1 L’organo di notifica e i servizi di valutazione mettono reciprocamente a disposi-
-
-zione, per quanto necessario per adempiere i loro compiti, i dati che hanno rilevato o
-fatto rilevare sulla base della presente ordinanza o di altri atti normativi che discipli-
-
-28
-29
-30
-31
-32
-
-34
+i dati rilevati dai Cantoni nel quadro dell’esecuzione della presente ordinanza o di altri atti normativi che disciplinano la protezione dell’essere umano o dell’ambiente da sostanze, preparati od oggetti.
 
 RS 916.171
 RS 916.307
@@ -2502,7 +2473,14 @@ RS 814.81
 
 Ordinanza
 
-nano la protezione dell’essere umano o dell’ambiente da sostanze, preparati od
+Art. 87
+
+Scambio di informazioni e di dati
+
+1 L’organo di notifica e i servizi di valutazione mettono reciprocamente a disposi-
+
+zione, per quanto necessario per adempiere i loro compiti, i dati che hanno rilevato o
+fatto rilevare sulla base della presente ordinanza o di altri atti normativi che disciplinano la protezione dell’essere umano o dell’ambiente da sostanze, preparati od
 oggetti. A tal fine possono allestire procedure di richiamo automatizzate.
 2 L’organo di notifica e i servizi di valutazione mettono a disposizione delle autorità
 cantonali e federali competenti per l’esecuzione di atti normativi che disciplinano la
@@ -2513,15 +2491,13 @@ richiamo automatizzate.
 
 relativi a sostanze, preparati e oggetti a servizi diversi da quelli menzionati nel
 capoverso 2, se ne hanno bisogno per adempiere i loro compiti.
-4 La trasmissione secondo i capoversi 2 e 3 di dati confidenziali concernenti la
+4 La trasmissione secondo i capoversi 2 e 3 di dati confidenziali concernenti la com-
 
-composizione di preparati è ammessa soltanto se è richiesta da un’autorità preposta
-al perseguimento penale o se serve a rispondere a quesiti di carattere medico, in
-particolare nei casi d’urgenza, o per far fronte a un pericolo che minaccia immediatamente la vita o la salute dell’essere umano o l’ambiente.
-5 I Cantoni informano l’organo di notifica circa i risultati di rilevamenti e chiarimen-
+posizione di preparati è ammessa soltanto se è richiesta da un’autorità preposta al
+perseguimento penale o se serve a rispondere a quesiti di carattere medico, in particolare nei casi d’urgenza, o per far fronte a un pericolo che minaccia immediatamente la vita o la salute dell’essere umano o l’ambiente.
+5 I Cantoni informano l’organo di notifica circa i risultati di rilevamenti e chiari-
 
-ti relativi alla qualità dell’aria all’interno di locali e gli trasmettono i dati pertinenti a
-loro disposizione.
+menti relativi alla qualità dell’aria all’interno di locali e gli trasmettono i dati pertinenti a loro disposizione.
 Art. 88
 
 Trasmissione di dati all’estero e a organizzazioni internazionali
@@ -2529,9 +2505,9 @@ Trasmissione di dati all’estero e a organizzazioni internazionali
 1 L’organo di notifica e i servizi di valutazione possono trasmettere dati non confi-
 
 denziali ad autorità ed istituzioni estere nonché a organizzazioni internazionali.
-2 L’organo di notifica e i servizi di valutazione possono trasmettere dati confidenzia-
+2 L’organo di notifica e i servizi di valutazione possono trasmettere dati confiden-
 
-li quando:
+ziali quando:
 a.
 
 lo richiedono accordi internazionali o decisioni di organizzazioni internazionali; o
@@ -2540,6 +2516,12 @@ b.
 
 è necessario per sventare un pericolo imminente per la vita o la salute
 dell’essere umano o per l’ambiente.
+
+35
+
+813.11
+
+Prodotti chimici
 
 Titolo sesto: Esecuzione
 Capitolo 1: Confederazione
@@ -2552,13 +2534,6 @@ Organo di notifica e comitato di direzione
 2 Per l’organo di notifica è istituito un comitato di direzione. Questo è composto dei
 
 direttori dei seguenti uffici federali:
-
-35
-
-813.11
-
-Prodotti chimici
-
 a.
 
 UFSP;
@@ -2620,6 +2595,13 @@ svizzero d’informazione tossicologica (CSIT).
 
 indennizzi per le prestazioni da esso fornite secondo l’articolo 30 capoverso 2
 LPChim.
+
+36
+
+813.11
+
+Ordinanza
+
 Art. 92
 
 Commissione di esperti per i prodotti chimici
@@ -2636,21 +2618,14 @@ consumatori e delle cerchie interessate.
 nelle questioni essenziali della legislazione e dell’esecuzione nel settore delle
 sostanze e dei preparati ed è autorizzata a formulare proposte. Per la consulenza può
 avvalersi di periti esterni.
-
-36
-
-813.11
-
-Ordinanza
-
 Art. 93
 
 Commissione di esperti in ecotossicologia
 
 1 Il DATEC può nominare una commissione di esperti in ecotossicologia.
-2 La commissione di esperti in ecotossicologia si compone di periti di servizi federa-
+2 La commissione di esperti in ecotossicologia si compone di periti di servizi fede-
 
-li e cantonali, della scienza, dell’economia, della protezione dell’ambiente e delle
+rali e cantonali, della scienza, dell’economia, della protezione dell’ambiente e delle
 cerchie interessate.
 3 La commissione di esperti in ecotossicologia offre consulenza all’UFAFP nelle
 
@@ -2692,8 +2667,12 @@ i dati relativi alle quantità immesse sul mercato dal fabbricante.
 
 3 Su domanda di un servizio di valutazione, l’organo di notifica esige da uno dei
 
-fabbricanti chiarimenti o esami. Dei costi sopportati dal fabbricante rispondono
-solidalmente tutti i fabbricanti.
+fabbricanti chiarimenti o esami. Dei costi sopportati dal fabbricante rispondono solidalmente tutti i fabbricanti.
+37
+
+813.11
+
+Prodotti chimici
 
 Sezione 3: Verifica del controllo autonomo e sorveglianza
 Art. 95
@@ -2710,12 +2689,6 @@ la valutazione e la classificazione;
 b.
 
 le indicazioni che figurano nella scheda di dati di sicurezza.
-
-37
-
-813.11
-
-Prodotti chimici
 
 2 I servizi di valutazione possono incaricare l’organo di notifica di:
 
@@ -2759,8 +2732,7 @@ LPChim.
 richiesta di un servizio di valutazione, l’ulteriore fornitura delle sostanze, dei preparati o degli oggetti in questione.
 7 Per i cosmetici e le sostanze di partenza e gli additivi esclusivamente destinati a tal
 
-fine, il servizio competente per tali prodotti decide le misure necessarie. La partecipazione dell’UFAFP è retta dagli articoli 62a e 62b della legge federale del 21
-marzo 199733 sull’organizzazione del Governo e dell’Amministrazione.
+fine, il servizio competente per tali prodotti decide le misure necessarie. La partecipazione dell’UFAFP è retta dagli articoli 62a e 62b della legge federale del 21 marzo 199733 sull’organizzazione del Governo e dell’Amministrazione.
 Art. 96
 
 Sorveglianza in relazione alla difesa nazionale
@@ -2768,17 +2740,6 @@ Sorveglianza in relazione alla difesa nazionale
 Per le questioni che riguardano la difesa nazionale, l’organo di notifica verifica,
 d’intesa con i servizi di valutazione, se le disposizioni della presente ordinanza sono
 rispettate.
-Art. 97
-
-Controllo delle importazioni e delle esportazioni
-
-1 Su richiesta dell’organo di notifica, gli uffici doganali controllano se le sostanze, i
-
-preparati o gli oggetti sono conformi alle disposizioni della presente ordinanza.
-2 I servizi di valutazione possono invitare l’organo di notifica a presentare una
-
-richiesta secondo il capoverso 1.
-
 33
 
 38
@@ -2789,6 +2750,16 @@ RS 172.010
 
 Ordinanza
 
+Art. 97
+
+Controllo delle importazioni e delle esportazioni
+
+1 Su richiesta dell’organo di notifica, gli uffici doganali controllano se le sostanze, i
+
+preparati o gli oggetti sono conformi alle disposizioni della presente ordinanza.
+2 I servizi di valutazione possono invitare l’organo di notifica a presentare una
+
+richiesta secondo il capoverso 1.
 3 Qualora vi sia il sospetto di un’infrazione, gli uffici doganali sono autorizzati a
 
 fermare la merce alla dogana e a ricorrere alle altre autorità esecutive secondo la
@@ -2835,9 +2806,17 @@ Compiti delle autorità esecutive cantonali
 1 Le autorità esecutive cantonali controllano mediante sondaggi le sostanze, i prepa-
 
 rati e gli oggetti che si trovano sul mercato.
-2 Nell’ambito di tali controlli le autorità esecutive cantonali verificano se:
-
 34
+
+RS 813.153.1
+
+39
+
+813.11
+
+Prodotti chimici
+
+2 Nell’ambito di tali controlli le autorità esecutive cantonali verificano se:
 
 a.
 
@@ -2848,14 +2827,6 @@ sono stati adempiuti;
 b.
 
 l’imballaggio è conforme alle disposizioni pertinenti (art. 35–37);
-
-RS 913.153.1
-
-39
-
-813.11
-
-Prodotti chimici
 
 c.
 
@@ -2877,11 +2848,9 @@ Collaborazione tra le autorità esecutive cantonali e federali
 1 L’organo di notifica ordina alle autorità esecutive cantonali, di propria iniziativa o
 
 su richiesta di un servizio di valutazione, di controllare determinate sostanze, preparati o oggetti, in particolare anche secondo l’articolo 95 capoverso 1.
-2 Le
+2 Le autorità esecutive cantonali rilevano campioni su domanda dell’organo di noti-
 
-autorità esecutive cantonali rilevano campioni su domanda dell’organo di
-notifica.
-
+fica.
 3 Se i controlli danno adito a contestazioni di rilievo, l’autorità preposta al controllo
 
 ne informa l’organo di notifica e le autorità competenti per le decisioni secondo
@@ -2905,6 +2874,12 @@ colari relative all’utilizzazione (art. 70–74 e 76–82). L’articolo 25 ca
 secondo periodo LPChim si applica per analogia.
 2 I Cantoni promuovono il comportamento ecologico.
 
+40
+
+813.11
+
+Ordinanza
+
 Titolo settimo: Disposizioni finali
 Capitolo 1: Disposizioni transitorie
 Art. 104
@@ -2913,13 +2888,6 @@ Immissione sul mercato di sostanze, preparati e oggetti
 
 All’entrata in vigore della presente ordinanza, le sostanze, i preparati e gli oggetti
 fabbricati prima dell’entrata in vigore della presente ordinanza per i quali è stato
-
-40
-
-813.11
-
-Ordinanza
-
 effettuato un controllo autonomo secondo l’articolo 26 LPAmb e che sono imballati
 ed etichettati secondo il diritto anteriore possono essere:
 a.
@@ -2985,7 +2953,12 @@ c.
 
 un elenco e la sintesi degli esami effettuati;
 
+41
+
+813.11
 d.
+
+Prodotti chimici
 
 se il fabbricante ha importato la nuova sostanza dall’estero e quest’ultima è
 notificata in uno Stato membro dell’UE:
@@ -2999,29 +2972,21 @@ presentati nell’ambito della procedura di notifica dell’UE.
 valutazione, rapporti sugli esami nel quadro della descrizione tecnica secondo
 l’articolo 18 capoverso 2 lettera e, nonché rapporti d’esame secondo l’articolo 18
 capoverso 2 lettera f.
-41
-
-813.11
-
-Prodotti chimici
-
 Art. 108
 
 Obbligo di comunicazione per le nuove sostanze non assoggettate
 all’obbligo di notifica
 
-Per le sostanze immesse sul mercato prima dell’entrata in vigore della presente
-ordinanza e che secondo il nuovo diritto sottostanno all’obbligo di comunicazione
+Per le sostanze immesse sul mercato prima dell’entrata in vigore della presente ordinanza e che secondo il nuovo diritto sottostanno all’obbligo di comunicazione
 secondo l’articolo 25, entro due anni dall’entrata in vigore della presente ordinanza
-il fabbricante deve comunicare all’organo di notifica, su supporto elettronico o
-cartaceo, i dati secondo l’articolo 26.
+il fabbricante deve comunicare all’organo di notifica, su supporto elettronico o cartaceo, i dati secondo l’articolo 26.
 Art. 109
 
 Obbligo di annuncio per vecchie sostanze e per preparati
 
-1 Per le vecchie sostanze immesse sul mercato prima dell’entrata in vigore della
+1 Per le vecchie sostanze immesse sul mercato prima dell’entrata in vigore della pre-
 
-presente ordinanza secondo le disposizioni del diritto anteriore, il fabbricante deve
+sente ordinanza secondo le disposizioni del diritto anteriore, il fabbricante deve
 adempiere gli obblighi di annuncio secondo gli articoli 61 e 64–67 entro sei mesi
 dalla prima immissione sul mercato conformemente al nuovo diritto.
 2 Per
@@ -3046,7 +3011,6 @@ le disposizioni sulla persona di contatto per i prodotti chimici.
 Capitolo 2: Entrata in vigore
 Art. 111
 La presente ordinanza entra in vigore il 1° agosto 2005.
-
 42
 
 813.11
@@ -3646,8 +3610,7 @@ R 48/23/24/25 Tossico: pericolo di gravi danni alla salute in caso di esposizion
 prolungata per inalazione, a contatto con la pelle e per ingestione.
 R 50/53
 
-Molto tossico per gli organismi acquatici, a lungo termine può
-provocare effetti negativi per l’ambiente acquatico.
+Molto tossico per gli organismi acquatici, a lungo termine può provocare effetti negativi per l’ambiente acquatico.
 
 R 51/53
 
@@ -3703,11 +3666,9 @@ Attribuzione delle frasi R
 1 Le sostanze e i preparati pericolosi devono essere etichettati, conformemente alla
 
 loro classificazione, con le frasi R appropriate.
-2 Le
+2 Le sostanze classificate ufficialmente devono essere etichettate con le frasi R attri-
 
-sostanze classificate ufficialmente devono essere etichettate con le frasi R
-attribuite ufficialmente.
-
+buite ufficialmente.
 3 Per principio non devono figurare più di sei frasi R. Per ogni proprietà pericolosa
 
 risultante da una classificazione di una sostanza o di un preparato, occorre tuttavia
@@ -3931,9 +3892,7 @@ In caso di incendio e/o esplosione non respirare i fumi.
 
 S 42
 
-Durante le fumigazioni/polimerizzazioni usare un apparecchio
-respiratorio adatto (termine/i appropriato/i da precisare da parte del
-fabbricante).
+Durante le fumigazioni/polimerizzazioni usare un apparecchio respiratorio adatto (termine/i appropriato/i da precisare da parte del fabbricante).
 
 S 43
 
@@ -3979,17 +3938,15 @@ Non utilizzare su grandi superfici in locali abitati.
 S 53
 
 Evitare l’esposizione – procurarsi speciali istruzioni prima dell’uso.
-
 51
 
 813.11
 
-Prodotti chimici
-
 S 56
 
-Smaltire questo materiale e i relativi contenitori in un punto di
-raccolta dei rifiuti pericolosi o speciali autorizzati.
+Prodotti chimici
+
+Smaltire questo materiale e i relativi contenitori in un punto di raccolta dei rifiuti pericolosi o speciali autorizzati.
 
 S 57
 
@@ -3997,7 +3954,8 @@ Usare contenitori adeguati per evitare l’inquinamento ambientale.
 
 S 59
 
-Chiedere informazioni al fabbricante/fornitore per il ricupero/riciclaggio.
+Chiedere informazioni
+pero/riciclaggio.
 
 S 60
 
@@ -4029,6 +3987,16 @@ Combinazioni delle frasi S
 S 1/2
 
 Conservare sotto chiave e fuori della portata dei bambini.
+
+al
+
+fabbricante/fornitore
+
+per
+
+il
+
+ricu-
 
 S 3/7
 
@@ -4095,8 +4063,7 @@ recipiente se non con le dovute precauzioni.
 S 29/56
 
 Non gettare i residui nelle fognature; smaltire questo materiale e i
-relativi contenitori in un punto di raccolta dei rifiuti pericolosi o
-speciali.
+relativi contenitori in un punto di raccolta dei rifiuti pericolosi o speciali.
 
 S 36/37
 
@@ -4123,9 +4090,9 @@ superiore a ... °C (da precisare da parte del fabbricante).
 
 Attribuzione delle frasi S
 
-1 Le sostanze e i preparati pericolosi devono essere contrassegnati con le frasi S
+1 Le sostanze e i preparati pericolosi devono essere contrassegnati con le frasi S ade-
 
-adeguate, conformemente alla loro classificazione. La scelta delle frasi S è retta
+guate, conformemente alla loro classificazione. La scelta delle frasi S è retta
 dall’allegato VI della direttiva 67/548/CEE del Consiglio del 27 giugno 196735
 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose (direttiva 67/548/CEE).
 2 Le sostanze classificate ufficialmente devono essere contrassegnate con le frasi S
@@ -4215,6 +4182,9 @@ quali si possano ricondurre le proprietà pericolose più importanti del prepara
 2 In ogni caso, occorre indicare le sostanze pericolose che giustificano la seguente
 
 classificazione del preparato:
+
+54
+
 a.
 
 cancerogeno;
@@ -4241,15 +4211,13 @@ f.
 
 sensibilizzante.
 
-3 Fatto salvo il capoverso 2, non vanno indicate le sostanze pericolose che giustifi-
-
-cano la seguente classificazione del preparato:
-54
-
 813.11
 
 Ordinanza
 
+3 Fatto salvo il capoverso 2, non vanno indicate le sostanze pericolose che giustifi-
+
+cano la seguente classificazione del preparato:
 a.
 
 esplosivo;
@@ -4294,9 +4262,10 @@ valore limite Xn secondo l’allegato II parte B della direttiva 1999/45/CE del
 Parlamento europeo e del Consiglio del 31 maggio 199936 concernente il
 ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati membri relative alla classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi (direttiva 1999/45/CE).
 
-5 Per i preparati che recano il simbolo di pericolo C devono essere presi in consi-
+5 Per i preparati che recano il simbolo di pericolo C devono essere presi in conside-
 
-derazione e indicati con riserva del capoverso 3 soltanto le sostanze recanti il simbolo C la cui concentrazione è pari o superiore al seguente valore limite (valore limite
+razione e indicati con riserva del capoverso 3 soltanto le sostanze recanti il simbolo
+C la cui concentrazione è pari o superiore al seguente valore limite (valore limite
 Xi):
 a.
 
@@ -4335,8 +4304,7 @@ Prodotti chimici
 Preparati contenenti isocianati
 
 I preparati contenenti isocianati (monomero, oligomero, prepolimero ecc., come tali
-o in miscuglio) devono essere etichettati con la seguente indicazione: «Contiene
-isocianati. Attenersi alle indicazioni del fabbricante».
+o in miscuglio) devono essere etichettati con la seguente indicazione: «Contiene isocianati. Attenersi alle indicazioni del fabbricante».
 
 5.3
 
@@ -4414,8 +4382,7 @@ venduti al pubblico
 
 I preparati non classificati come pericolosi ma che contengono almeno una sostanza
 pericolosa e non sono venduti al pubblico devono essere etichettati con la seguente
-indicazione: «Gli utilizzatori professionali possono chiedere la scheda di dati di
-sicurezza».
+indicazione: «Gli utilizzatori professionali possono chiedere la scheda di dati di sicurezza».
 
 5.10
 
@@ -4447,9 +4414,9 @@ Prodotti chimici
 
 Preparati pericolosi venduti al pubblico
 
-1 I preparati pericolosi venduti al pubblico devono recare, oltre ai consigli di pruden-
+1 I preparati pericolosi venduti al pubblico devono recare, oltre ai consigli di pru-
 
-za di cui al numero 33, la frase S 1, S 2, S 45 o S 46.
+denza di cui al numero 33, la frase S 1, S 2, S 45 o S 46.
 2 Per i preparati classificati come tossici (T) o corrosivi (C), sull’imballaggio o sulle
 
 istruzioni per l’uso occorre fornire informazioni circa la possibilità di eliminare
@@ -4529,10 +4496,10 @@ rischi (frasi R) figurano in modo chiaro sull’imballaggio stesso.
 7 Il colore e la presentazione dell’etichetta o – nel caso del capoverso 6 – dell’im-
 
 ballaggio devono essere tali che il simbolo di pericolo e il suo sfondo siano chiaramente visibili.
-8 Per le bombole mobili per il gas, le prescrizioni relative all’etichettatura sono
+8 Per le bombole mobili per il gas, le prescrizioni relative all’etichettatura sono con-
 
-considerate rispettate se corrispondono alle pertinenti prescrizioni dell’allegato VI
-della direttiva 67/548/CEE.
+siderate rispettate se corrispondono alle pertinenti prescrizioni dell’allegato VI della
+direttiva 67/548/CEE.
 
 7
 7.1
@@ -4604,7 +4571,8 @@ raccolta degli oli esausti
 Osservazione: la dicitura deve indicare il
 modo di eliminazione raccomandato
 Non versare i residui nelle canalizzazioni o
-nel WC, ma consegnarli al servizio di nettezza urbana
+nel WC, ma consegnarli al servizio di
+nettezza urbana
 
 7.2.3
 
@@ -4623,7 +4591,7 @@ modo di eliminazione raccomandato
 
 Ordinanza
 
-Allegato 2
+Allegato 239
 (art. 53)
 
 Esigenze relative alla scheda di dati di sicurezza
@@ -4648,6 +4616,9 @@ Elementi identificatori della sostanza o del preparato e
 della ditta
 
 Devono essere indicati:
+
+39
+
 a.
 
 gli elementi identificatori della sostanza o del preparato. La denominazione
@@ -4676,6 +4647,9 @@ chiamata urgente della persona responsabile menzionata nella lettera c. Per
 informazioni di carattere medico può essere indicato il numero telefonico di
 chiamata urgente del centro d’informazione tossicologica (art. 91).
 
+Aggiornato giusta il n. II 1 dell’all. 3 all’O del 22 giu. 2005 sul traffico di rifiuti,
+in vigore dal 1° gen. 2006 (RS 814.610).
+
 61
 
 813.11
@@ -4698,7 +4672,7 @@ a.
 
 le sostanze pericolose per la salute e per l’ambiente, qualora il loro tenore
 nel preparato raggiunga o superi i valori limite stabiliti nell’articolo 3 paragrafo 3 della direttiva 1999/45/CE del Parlamento europeo e del Consiglio
-del 31 maggio 199939 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati membri relative alla
+del 31 maggio 199940 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati membri relative alla
 classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi
 (direttiva 1999/45/CE), a meno che non siano stati definiti limiti più bassi
 nella classificazione ufficiale (art. 9) o nell’allegato II, III o V della direttiva
@@ -4707,7 +4681,7 @@ nella classificazione ufficiale (art. 9) o nell’allegato II, III o V della dir
 b.
 
 le sostanze per le quali è fissato un valore limite di esposizione sul luogo di
-lavoro nella direttiva 2000/39/CE della Commissione dell’8 giugno 200040
+lavoro nella direttiva 2000/39/CE della Commissione dell’8 giugno 200041
 relativa alla messa a punto di un primo elenco di valori limite indicativi in
 applicazione della direttiva 98/24/CE del Consiglio sulla protezione dei
 lavoratori contro i rischi derivanti da esposizione ad agenti chimici sul luogo
@@ -4731,9 +4705,9 @@ lavoro nella direttiva 2000/39/CE.
 di sicurezza, occorre indicare:
 a.
 
-39
-
 40
+
+41
 
 62
 
@@ -4757,8 +4731,8 @@ le proprietà fisico-chimiche pericolose;
 
 c.
 
-se del caso, i numeri CAS41, EINECS42 o ELINCS43 e la nomenclatura
-IUPAC44.
+se del caso, i numeri CAS42, EINECS43 o ELINCS44 e la nomenclatura
+IUPAC45.
 
 5 Se l’indicazione del nome chimico delle sostanze che in virtù dei capoversi 2 e 3
 
@@ -4787,19 +4761,19 @@ sintomi che possono presentarsi durante l’impiego e in caso di eventuali abusi
 
 Misure di pronto soccorso
 
-1 Vanno indicate le misure di pronto soccorso necessarie. In particolare occorre
+1 Vanno indicate le misure di pronto soccorso necessarie. In particolare occorre spe-
 
-specificare i casi in cui è necessario consultare immediatamente un medico.
-2 Le istruzioni per il pronto soccorso devono essere formulate in modo chiaro, conci-
+cificare i casi in cui è necessario consultare immediatamente un medico.
+2 Le istruzioni per il pronto soccorso devono essere formulate in modo chiaro, con-
 
-so e comprensibile per l’infortunato, gli astanti e coloro che prestano i primi soccorsi. I sintomi e gli effetti vanno descritti in modo conciso. Le indicazioni devono
+ciso e comprensibile per l’infortunato, gli astanti e coloro che prestano i primi soccorsi. I sintomi e gli effetti vanno descritti in modo conciso. Le indicazioni devono
 rilevare le misure urgenti da adottare in caso di incidenti e se sono possibili effetti
 ritardati conseguenti all’esposizione.
-41
 42
-
 43
+
 44
+45
 
 Numero stabilito dal Chemical Abstract Service (CAS) allo scopo di facilitare
 l’identificazione delle sostanze.
@@ -4819,13 +4793,12 @@ International Union of Pure and Applied Chemistry.
 
 Prodotti chimici
 
-3 Le informazioni devono essere suddivise secondo le diverse modalità di esposizio-
+3 Le informazioni devono essere suddivise secondo le diverse modalità di esposi-
 
-ne, ossia per inalazione, a contatto con la pelle o gli occhi e ingestione.
-4 Se
+zione, ossia per inalazione, a contatto con la pelle o gli occhi e ingestione.
+4 Se uno specifico trattamento urgente richiede un rimedio particolare, occorre indi-
 
-uno specifico trattamento urgente richiede un rimedio particolare, occorre
-indicare che tale rimedio deve essere disponibile sul luogo di lavoro.
+care che tale rimedio deve essere disponibile sul luogo di lavoro.
 
 5
 
@@ -4909,8 +4882,8 @@ Stoccaggio
 
 1 Occorre indicare le condizioni per uno stoccaggio sicuro, fra cui la progettazione
 
-specifica dei locali e dei contenitori (incluse le paratie di contenimento e la ventilazione), i materiali incompatibili, le condizioni di stoccaggio (limiti/intervalli di
-temperatura e di umidità, luce, gas inerte ecc.), impianto elettrico speciale, prevenzione dell’accumulo di elettricità statica.
+specifica dei locali e dei contenitori (incluse le paratie di contenimento e la ventilazione), i materiali incompatibili, le condizioni di stoccaggio (limiti/intervalli di temperatura e di umidità, luce, gas inerte ecc.), impianto elettrico speciale, prevenzione
+dell’accumulo di elettricità statica.
 2 Occorre indicare, se necessario, i limiti quantitativi in condizioni di stoccaggio.
 3 Occorre fornire indicazioni sul tipo di materiale impiegato per l’imballaggio e i
 
@@ -4930,12 +4903,12 @@ Controllo dell’esposizione e protezione individuale
 1 Occorre indicare i parametri specifici da verificare, quali i valori limite per l’espo-
 
 sizione sul luogo di lavoro e i valori limite biologici. Vanno indicati i valori limite
-delle sostanze pericolose per la salute iscritte nella lista dei valori limite45
+delle sostanze pericolose per la salute iscritte nella lista dei valori limite46
 dell’INSAI. Occorre informare sulle procedure di controllo e di monitoraggio
 attualmente raccomandate. In caso di preparati, indicare i valori delle componenti
 che, ai sensi del numero 2 capoverso 2, devono essere indicati nella scheda di dati di
 sicurezza.
-45
+46
 
 L’opuscolo «Valori limite d’esposizione sui posti di lavoro» (disponibile solo in tedesco e
 francese) è ottenibile dietro fattura presso l’INSAI, Casella postale, 6002 Lucerna o può
@@ -4947,22 +4920,16 @@ essere consultato all’indirizzo Internet www.suva.ch.
 
 Prodotti chimici
 
-2 Le
+2 Le misure che vanno indicate per limitare e controllare l’esposizione devono comprendere tutte le precauzioni da prendere durante l’impiego della sostanza o del preparato per ridurre al minimo l’esposizione dei lavoratori e dell’ambiente.
+3 Occorre dare indicazioni appropriate che consentano al datore di lavoro di proce-
 
-misure che vanno indicate per limitare e controllare l’esposizione devono
-comprendere tutte le precauzioni da prendere durante l’impiego della sostanza o del
-preparato per ridurre al minimo l’esposizione dei lavoratori e dell’ambiente.
-
-3 Occorre dare indicazioni appropriate che consentano al datore di lavoro di procede-
-
-re, in base alla legislazione in materia di tutela dei lavoratori, alla necessaria analisi
-dei rischi e di prendere le misure del caso. Tali indicazioni completano le misure
+dere, in base alla legislazione in materia di tutela dei lavoratori, alla necessaria analisi dei rischi e di prendere le misure del caso. Tali indicazioni completano le misure
 raccomandate nel numero 7.1.
 4 Nel caso in cui occorra adottare una protezione individuale, va specificato quale
 
 equipaggiamento garantisce una protezione adeguata. Al riguardo, occorre tener
-conto dell’ordinanza del 12 luglio 199546 sulla sicurezza delle installazioni e degli
-apparecchi tecnici (OSIT) e rinviare alle relative norme CEN47:
+conto dell’ordinanza del 12 giugno 199547 sulla sicurezza delle installazioni e degli
+apparecchi tecnici (OSIT) e rinviare alle relative norme CEN48:
 a.
 
 protezione delle vie respiratorie: in caso di gas, vapori o polvere pericolosi,
@@ -4995,8 +4962,8 @@ Proprietà fisico-chimiche
 
 che si possano prendere misure protettive adeguate, in particolare:
 
-46
 47
+48
 
 66
 
@@ -5074,23 +5041,20 @@ la temperatura di autoaccensione.
 
 2 Se nelle proprietà di cui al capoverso 1 lettere f-h non si accenna a una proprietà
 
-pericolosa, occorre indicare se vi sono informazioni in proposito o se esistono risultati di esami negativi. Per i preparati occorre di regola indicare le proprietà del
-preparato stesso. Se si rivelano necessarie indicazioni relative alle proprietà di
-alcune componenti, va indicato con precisione a che cosa si riferiscono i dati.
+pericolosa, occorre indicare se vi sono informazioni in proposito o se esistono risultati di esami negativi. Per i preparati occorre di regola indicare le proprietà del preparato stesso. Se si rivelano necessarie indicazioni relative alle proprietà di alcune
+componenti, va indicato con precisione a che cosa si riferiscono i dati.
 
 10
 
 Stabilità e reattività
 
-Occorre indicare la stabilità della sostanza o del preparato e la possibilità che si
-producano reazioni in determinate circostanze nonché in caso di emissione nell’ambiente.
+Occorre indicare la stabilità della sostanza o del preparato e la possibilità che si producano reazioni in determinate circostanze nonché in caso di emissione nell’ambiente.
 
 10.1
 
 Condizioni da evitare
 
-Occorre elencare le condizioni quali temperatura, pressione, luce, urti ecc. che
-possono provocare una reazione pericolosa. Se possibile, descrivere brevemente tale
+Occorre elencare le condizioni quali temperatura, pressione, luce, urti ecc. che possono provocare una reazione pericolosa. Se possibile, descrivere brevemente tale
 reazione.
 
 10.2
@@ -5146,15 +5110,14 @@ contatto con la sostanza o il preparato.
 indicare gli effetti nocivi che possono derivare dall’esposizione alla
 sostanza o al preparato, sulla base dell’esperienza o dei risultati di esperimenti
 scientifici. Gli effetti vanno descritti in funzione delle proprietà fisiche, chimiche e
-tossicologiche, distinguendo fra le diverse modalità di esposizione (inalazione,
-ingestione, a contatto con la pelle o con gli occhi).
+tossicologiche, distinguendo fra le diverse modalità di esposizione (inalazione, ingestione, a contatto con la pelle o con gli occhi).
 
 3 Va tenuto conto degli effetti immediati o ritardati e di quelli cronici in seguito a
 
 esposizione breve o prolungata, quali gli effetti sensibilizzanti, narcotizzanti, cancerogeni, mutageni e tossici per la riproduzione (danni allo sviluppo e alla fertilità).
-4 Tenuto conto delle indicazioni di cui al numero 2, può essere necessario fare
+4 Tenuto conto delle indicazioni di cui al numero 2, può essere necessario fare rife-
 
-riferimento agli effetti specifici di determinate componenti del preparato.
+rimento agli effetti specifici di determinate componenti del preparato.
 
 12
 
@@ -5171,21 +5134,22 @@ risultati di esami, occorre indicarli (p. es. LC50 pesce ≤ 1 mg/l).
 seconda della natura e dei possibili tipi di impiego della sostanza o del preparato.
 Queste indicazioni devono essere fornite anche per i prodotti pericolosi che si formano dalla degradazione di tali sostanze o preparati. Occorre tener conto delle
 seguenti proprietà:
-a.
 
 68
-
-ecotossicità: in questa voce, occorre fornire i dati disponibili sulla tossicità
-acquatica, acuta e cronica, per pesci, dafnie, alghe e altre piante acquatiche.
-Se disponibili, occorre fornire anche i dati sulla tossicità per microrganismi e
-macrorganismi nel suolo nonché per altri organismi rilevanti per l’ambiente,
 
 813.11
 
 Ordinanza
 
+a.
+
+ecotossicità: in questa voce, occorre fornire i dati disponibili sulla tossicità
+acquatica, acuta e cronica, per pesci, dafnie, alghe e altre piante acquatiche.
+Se disponibili, occorre fornire anche i dati sulla tossicità per microrganismi e
+macrorganismi nel suolo nonché per altri organismi rilevanti per l’ambiente,
 quali per esempio uccelli, api e vegetali. Se la sostanza o il preparato impedisce l’attività dei microrganismi, occorre indicare i possibili effetti sugli
 impianti di depurazione delle acque di scarico;
+
 b.
 
 mobilità: il potenziale di una sostanza o delle relative componenti di un
@@ -5219,8 +5183,8 @@ di effetto serra (GWP - global warming potential).
 
 3 Occorre assicurare che le informazioni rilevanti per l’ambiente siano fornite anche
 
-in altre voci della scheda di dati di sicurezza, in particolare le avvertenze per le
-fuoriuscite controllate, le misure in caso di fuoriuscita accidentale e le considerazioni relative al trasporto e allo smaltimento di cui ai numeri 6, 7, 13, 14 e 15.
+in altre voci della scheda di dati di sicurezza, in particolare le avvertenze per le fuoriuscite controllate, le misure in caso di fuoriuscita accidentale e le considerazioni
+relative al trasporto e allo smaltimento di cui ai numeri 6, 7, 13, 14 e 15.
 
 13
 
@@ -5232,10 +5196,6 @@ un impiego programmato, compreso il materiale d’imballaggio) comporta il risch
 che in caso di trattamento non appropriato possano prodursi effetti nocivi o molesti,
 occorre fornire la descrizione di detti residui e vanno date istruzioni per il loro
 impiego sicuro.
-2 Occorre indicare i metodi di smaltimento appropriati per la sostanza o per il prepa-
-
-rato, compresi quelli per il materiale d’imballaggio contaminato (riciclaggio, incenerimento, messa in discarica ecc.). In merito devono essere osservate le disposizioni
-della legislazione sulla protezione dell’ambiente, segnatamente l’ordinanza tecnica
 
 69
 
@@ -5243,8 +5203,11 @@ della legislazione sulla protezione dell’ambiente, segnatamente l’ordinanza 
 
 Prodotti chimici
 
-del 10 dicembre 199048 sui rifiuti e l’ordinanza del 12 novembre 198649 sul traffico
-dei rifiuti speciali.
+2 Vanno indicati metodi di smaltimento appropriati per la sostanza o per il preparato,
+
+compresi quelli per il materiale d’imballaggio contaminato (riciclaggio, incenerimento, messa in discarica ecc.). In merito vanno osservate le disposizioni della legislazione sulla protezione dell’ambiente, segnatamente l’ordinanza tecnica del
+10 dicembre 199049 sui rifiuti e l’ordinanza del 22 giugno 200550 sul traffico di
+rifiuti.
 
 14
 
@@ -5276,8 +5239,8 @@ Altre indicazioni
 
 Vanno fornite tutte le altre informazioni che potrebbero essere rilevanti per la sicurezza, la tutela della salute e la protezione dell’ambiente, segnatamente:
 
-48
 49
+50
 
 70
 

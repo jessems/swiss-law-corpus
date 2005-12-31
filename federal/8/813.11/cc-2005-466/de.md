@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/466"
 title: "Verordnung vom 18. Mai 2005 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"
 short: "ChemV"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20050801-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Zubereitungen
 813.11
 
 (Chemikalienverordnung, ChemV)
-vom 18. Mai 2005 (Stand am 12. Juli 2005)
+vom 18. Mai 2005 (Stand am 23. August 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -1421,7 +1421,14 @@ entzündlich, entzündlich, hochentzündlich, reizend oder umweltgefährlich.
 
 tung in Anspruch nehmen, so muss sie bei der Anmeldestelle ein schriftliches
 Gesuch stellen.
+
+20
+
+Chemikalienverordnung
+
 Art. 44
+
+813.11
 
 Gesuch um Schutz der Geheimhaltung der Rezeptur einer
 Zubereitung
@@ -1429,12 +1436,6 @@ Zubereitung
 1 Das Gesuch um Schutz der Geheimhaltung der Rezeptur einer Zubereitung muss
 
 enthalten:
-20
-
-Chemikalienverordnung
-
-813.11
-
 a.
 
 den Namen, die Adresse und die Telefonnummer der Herstellerin;
@@ -1506,7 +1507,13 @@ Schutzmassnahmen nach Anhang 1 Ziffer 7 verwenden.
 2 Legt Anhang 1 Ziffer 7 ein bestimmtes Piktogramm fest, so darf sie kein anderes
 
 verwenden, ausser sie weist nach, dass das von ihr verwendete Piktogramm international gebräuchlich ist.
+
+21
+
+813.11
 Art. 47
+
+Chemikalien
 
 Ausführung der Kennzeichnung
 
@@ -1517,11 +1524,6 @@ fest verbundenen Etikette angebracht werden; sie muss in mindestens zwei Amtsspr
 
 Einzelheiten der Ausführung richten sich nach den Bestimmungen von
 Anhang 1 Ziffer 6.
-21
-
-813.11
-
-Chemikalien
 
 3 Die Herstellerin kann im Einvernehmen mit einzelnen gewerblichen Endverbrau-
 
@@ -1565,6 +1567,9 @@ Art. 50
 Ausnahmen
 
 Die Kennzeichnungsvorschriften gelten nicht für:
+
+22
+
 a.
 
 Sprengmittel und pyrotechnische Gegenstände (Art. 38); ausgenommen sind
@@ -1577,6 +1582,10 @@ oder Elastomere enthalten, wenn sie in der in Verkehr gebrachten Form
 weder für die Gesundheit des Menschen durch Einatmen, Verschlucken oder
 Hautkontakt noch für die Gewässer eine Gefahr darstellen.
 
+Chemikalienverordnung
+
+813.11
+
 3. Abschnitt: Sicherheitsdatenblatt
 Art. 51
 
@@ -1586,14 +1595,7 @@ Das Sicherheitsdatenblatt dient dazu, Personen, die beruflich oder gewerblich mi
 Stoffen oder Zubereitungen umgehen, in den Stand zu versetzen, die für den
 Gesundheitsschutz und die Sicherheit am Arbeitsplatz sowie den Umweltschutz
 erforderlichen Massnahmen zu treffen.
-
-22
-
-Chemikalienverordnung
-
 Art. 52
-
-813.11
 
 Pflicht zur Erstellung eines Sicherheitsdatenblatts
 
@@ -1632,6 +1634,8 @@ mit ihnen beruflich oder gewerblich umgehen, muss diesen ein Sicherheitsdatenbla
 abgeben.
 2 Die Abgabe des Sicherheitsdatenblattes muss erfolgen:
 
+22
+
 a.
 
 bei der Abgabe eines gefährlichen Stoffes oder einer gefährlichen Zubereitung: spätestens bei der ersten und auf Wunsch bei weiteren Abgaben;
@@ -1639,6 +1643,14 @@ bei der Abgabe eines gefährlichen Stoffes oder einer gefährlichen Zubereitung:
 b.
 
 bei der Abgabe einer Zubereitung nach Artikel 52 Buchstabe b: auf Verlangen.
+
+ABl. L 142 vom 16.6.2000, S. 47.
+
+23
+
+813.11
+
+Chemikalien
 
 3 Werden
 
@@ -1652,17 +1664,7 @@ einer anderen Sprache abgegeben werden.
 5 Das Sicherheitsdatenblatt kann auf Papier oder, in gegenseitigem Einvernehmen,
 
 elektronisch übermittelt werden.
-
-22
-
-ABl. L 142 vom 16.6.2000, S. 47.
-
-23
-
-813.11
 Art. 55
-
-Chemikalien
 
 Nachlieferungspflicht
 
@@ -1690,6 +1692,9 @@ Art. 57
 Neubeurteilung von Stoffen, Zubereitungen und Gegenständen
 
 Die Herstellerin muss Stoffe und Zubereitungen sowie Gegenstände mit gefährlichen Inhaltsstoffen neu oder ergänzend beurteilen und sie gegebenenfalls neu einstufen, wenn:
+
+24
+
 a.
 
 sie für andere Zwecke abgegeben werden sollen;
@@ -1712,7 +1717,11 @@ die Gefährdung des Menschen oder die Umweltverträglichkeit auf Grund der
 bisherigen Erfahrungen bei der praktischen Anwendung, auf Grund neuer
 Angaben oder auf Grund neuer Erkenntnisse anders beurteilt werden muss.
 
+Chemikalienverordnung
+
 Art. 58
+
+813.11
 
 Ergänzung und Aufbewahrung der Unterlagen
 
@@ -1726,11 +1735,6 @@ lagen zusammen mit dem Ergebnis der Beurteilung und der Einstufung während
 mindestens 10 Jahren nach dem letztmaligen Inverkehrbringen aufbewahren oder für
 ihre Verfügbarkeit sorgen. Muster und Proben muss sie so lange aufbewahren, wie
 deren Zustand eine Auswertung zulässt.
-24
-
-Chemikalienverordnung
-
-813.11
 
 2. Kapitel:
 Folgeinformationen und zusätzliche Prüfberichte bei neuen Stoffen
@@ -1784,6 +1788,13 @@ h.
 sie weitere Prüfberichte beschaffen kann, die über die technische Beschreibung nach Artikel 19 hinausgehen.
 
 2 Die Alleinvertreterin muss sicherstellen, dass sie über aktualisierte Angaben verfügt, insbesondere über die Stoffmengen, die von den von ihr vertretenen Importeurinnen jährlich eingeführt werden.
+
+25
+
+813.11
+
+Chemikalien
+
 3 Importeurinnen, die bei der Anmeldung eines neuen Stoffes durch eine Allein-
 
 vertreterin vertreten werden, müssen diese jährlich über die eingeführte Menge des
@@ -1797,13 +1808,6 @@ Zusätzliche Angaben und Prüfberichte
 Angaben und Prüfberichte einreichen, wenn die von einer bestimmten Herstellerin
 oder, im Falle der Einfuhr, von einer bestimmten ausländischen Herstellerin, in der
 Schweiz und im EWR insgesamt in Verkehr gebrachte Menge voraussichtlich:
-
-25
-
-813.11
-
-Chemikalien
-
 a.
 
 mehr als 100 kg pro Jahr oder insgesamt mehr als 500 kg beträgt: Angaben
@@ -1855,6 +1859,12 @@ den, so verlangt die Anmeldestelle auf Antrag einer Beurteilungsstelle von der
 Anmelderin zusätzliche Auskünfte oder Prüfungen in Bezug auf den Stoff oder seine
 Umwandlungsprodukte.
 
+26
+
+Chemikalienverordnung
+
+813.11
+
 3. Kapitel: Meldepflicht
 Art. 61
 
@@ -1863,13 +1873,6 @@ Zubereitungen
 
 Die Herstellerin von gefährlichen alten Stoffen und von gefährlichen Zubereitungen
 muss diese innert 3 Monaten nach dem erstmaligen Inverkehrbringen der Anmeldestelle melden, wenn sie:
-
-26
-
-Chemikalienverordnung
-
-813.11
-
 a.
 
 voraussichtlich in Mengen von mehr als 100 kg pro Jahr in Verkehr gebracht
@@ -1922,21 +1925,24 @@ Zubereitungen nach Artikel 63:
 2. die Angaben zu den Bestandteilen nach den Bestimmungen über das
 Sicherheitsdatenblatt,
 3. die Einstufung und die Kennzeichnung,
-4. die Verwendungszwecke,
-5. den Aggregatszustand.
+27
+
+813.11
+
+Chemikalien
+
+4.
+5.
+
+die Verwendungszwecke,
+den Aggregatszustand.
 
 2 Bei
 
 Zubereitungen, die bereits vor Inkrafttreten dieser Verordnung nach den
 Bestimmungen des bisherigen Rechts angemeldet oder mitgeteilt wurden, muss nur
 die Kennzeichnung sowie die jährliche Abgabemenge nach den Kategorien in Artikel 65 Absatz 4 gemeldet werden.
-
-27
-
-813.11
 Art. 65
-
-Chemikalien
 
 Erweiterte Meldung
 
@@ -1990,18 +1996,18 @@ Art. 67
 1 Änderungen der Angaben nach den Artikeln 64 Absatz 1 und 65 Absätze 1–3
 
 müssen innert 3 Monaten gemeldet werden.
-2 Weicht die jährlich tatsächlich abgegebene Menge umweltgefährlicher alter Stoffe
-
-und umweltgefährlicher Zubereitungen von der gemeldeten Kategorie der Abgabemenge (Art. 65 Abs. 4) ab, so ist bis zum 31. März des Folgejahres die für das
-Vorjahr tatsächlich erzielte Abgabemenge nach den in Artikel 65 Absatz 4 genannten Kategorien zu melden.
 
 28
 
 Chemikalienverordnung
 
-Art. 68
-
 813.11
+
+2 Weicht die jährlich tatsächlich abgegebene Menge umweltgefährlicher alter Stoffe
+
+und umweltgefährlicher Zubereitungen von der gemeldeten Kategorie der Abgabemenge (Art. 65 Abs. 4) ab, so ist bis zum 31. März des Folgejahres die für das
+Vorjahr tatsächlich erzielte Abgabemenge nach den in Artikel 65 Absatz 4 genannten Kategorien zu melden.
+Art. 68
 
 Besondere Form der Erfüllung der Meldepflicht
 
@@ -2026,6 +2032,10 @@ Art. 69
 Ausnahmen von der Meldepflicht
 
 Von den Meldepflichten nach diesem Kapitel ausgenommen sind:
+
+23
+24
+
 a.
 
 Stoffe und Zubereitungen, die ausschliesslich als leicht entzündlich oder entzündlich eingestuft sind;
@@ -2049,6 +2059,15 @@ Dünger, die nach der Dünger-Verordnung vom 10. Januar 200124 einer
 Bewilligung des Bundesamtes für Landwirtschaft (BLW) bedürfen oder
 beim BLW angemeldet werden müssen.
 
+SR 814.81
+SR 916.171
+
+29
+
+813.11
+
+Chemikalien
+
 4. Titel: Umgang mit Stoffen, Zubereitungen und Gegenständen
 1. Kapitel: Allgemeine Bestimmungen
 Art. 70
@@ -2062,19 +2081,6 @@ angepriesen, angeboten oder abgegeben werden.
 2 Die auf der Verpackung und dem Sicherheitsdatenblatt angegebenen Hinweise
 
 müssen berücksichtigt werden.
-
-23
-24
-
-SR 814.81
-SR 916.171
-
-29
-
-813.11
-
-Chemikalien
-
 Art. 71
 
 Ausbringen in die Umwelt
@@ -2126,7 +2132,14 @@ können.
 5 Stoffe und Zubereitungen, die miteinander gefährliche Reaktionen eingehen kön-
 
 nen, sind getrennt aufzubewahren.
+
+30
+
+Chemikalienverordnung
+
 Art. 73
+
+813.11
 
 Besondere Pflichten bei der Abgabe von Stoffen
 und Zubereitungen
@@ -2143,13 +2156,6 @@ bezeichnende Chemikalien-Ansprechperson den kantonalen Vollzugsbehörden mitteil
 2 Das EDI regelt die Mitteilungspflicht nach Absatz 1; es legt Form und Inhalt der
 
 Mitteilung fest.
-
-30
-
-Chemikalienverordnung
-
-813.11
-
 3 Es legt die Anforderungen an die Chemikalien-Ansprechperson fest, insbesondere
 
 an deren fachliche Qualifikationen und betriebliche Kompetenzen.
@@ -2183,16 +2189,23 @@ zu kennzeichnen sind:
 3. als ätzend,
 4. als explosionsgefährlich,
 5. als leicht entzündlich mit den R-Sätzen R 15 oder R 17,
-6. mit einem der folgenden R-Sätze, die auf weitere physikalisch-chemische Gefahren hinweisen: R 1, R 4, R 5, R 6, R 16, R 19 oder R 44,
-oder
-7. als umweltgefährlich mit dem R-Satz R 50/53; oder
 
+31
+
+813.11
+
+Chemikalien
+
+6.
+7.
 b.
-
-bestimmungsgemäss der Selbstverteidigung dienen.
-
 Art. 77
 
+mit einem der folgenden R-Sätze, die auf weitere physikalisch-chemische Gefahren hinweisen: R 1, R 4, R 5, R 6, R 16, R 19 oder R 44,
+oder
+als umweltgefährlich mit dem R-Satz R 50/53; oder
+
+bestimmungsgemäss der Selbstverteidigung dienen.
 Aufbewahrung
 
 1 Wer
@@ -2205,13 +2218,7 @@ sorgen, dass sie für Unbefugte unzugänglich sind.
 wahrt, so müssen die Verpackungen die Anforderungen nach den Artikeln 35–37
 und die Kennzeichnung die Anforderungen nach Artikel 39 Absatz 1 Buchstabe a
 erfüllen.
-
-31
-
-813.11
 Art. 78
-
-Chemikalien
 
 Ausschluss der Selbstbedienung
 
@@ -2261,11 +2268,15 @@ explosionsgefährlich.
 tung gewerblich abgibt und der Bezügerin kein Sicherheitsdatenblatt abgeben muss,
 muss die Bezügerin bei der Abgabe über die erforderlichen Schutzmassnahmen und
 die vorschriftsgemässe Entsorgung angemessen informieren.
+32
+
+Chemikalienverordnung
+
+813.11
+
 3 Bei der gewerblichen Abgabe ohne Sicherheitsdatenblatt von Stoffen und Zubereitungen, die als giftig, explosionsgefährlich oder ätzend mit dem R-Satz R 35
 gekennzeichnet sind, sowie von Zubereitungen, die bestimmungsgemäss der Selbstverteidigung dienen, muss die Abgeberin zusätzlich zu den in Absatz 2 genannten
 Pflichten:
-
-32
 
 a.
 
@@ -2279,10 +2290,6 @@ b.
 
 sich schriftlich bestätigen lassen, dass die Bezügerin die Stoffe und Zubereitungen unter Berücksichtigung der sicherheitsrelevanten Hinweise der
 Herstellerin sachgerecht verwendet.
-
-Chemikalienverordnung
-
-813.11
 
 4 Die abgebende Person hat die Aufzeichnungen nach Absatz 3 während 3 Jahren
 seit der letzten Abgabe aufzubewahren.
@@ -2325,6 +2332,13 @@ benachrichtigen.
 2 Die Polizei setzt die für den Vollzug dieser Verordnung zuständige kantonale
 
 Behörde sowie das Bundesamt für Polizei davon in Kenntnis.
+
+33
+
+813.11
+
+Chemikalien
+
 3 Die kantonale Behörde entscheidet, ob die Öffentlichkeit auf eine Gefährdung
 
 aufmerksam gemacht wird.
@@ -2333,12 +2347,6 @@ Art. 83
 Warenmuster
 
 Sehr giftige, giftige oder ätzende Stoffe und Zubereitungen dürfen zu Werbezwecken nur an berufliche oder gewerbliche Verwenderinnen abgegeben werden.
-
-33
-
-813.11
-
-Chemikalien
 
 5. Titel: Datenbearbeitung
 Art. 84
@@ -2397,13 +2405,21 @@ die Anmeldestelle davon Kenntnis, dass als vertraulich geltende Daten
 nachträglich rechtmässig bekannt gegeben wurden, so sind diese Angaben nicht
 mehr vertraulich zu behandeln.
 
-5 In keinem Fall als vertraulich gelten:
-
 25
 26
 27
 
 34
+
+SR 814.81
+SR 813.12
+SR 916.161
+
+Chemikalienverordnung
+
+813.11
+
+5 In keinem Fall als vertraulich gelten:
 
 a.
 
@@ -2418,14 +2434,6 @@ c.
 
 die physikalisch-chemischen Eigenschaften nach den Anhängen VII A, VII
 B, VII C und VII D der Richtlinie 67/548/EWG;
-
-SR 814.81
-SR 813.12
-SR 916.161
-
-Chemikalienverordnung
-
-813.11
 
 d.
 
@@ -2469,7 +2477,6 @@ Zubereitungen und Gegenstände weiterzugeben:
 29
 30
 31
-32
 
 a.
 
@@ -2488,6 +2495,17 @@ c.
 
 Daten der Eidgenössischen Zollverwaltung aus den Zolldeklarationen;
 
+SR 916.171
+SR 916.307
+SR 916.161
+SR 817.02
+
+35
+
+813.11
+
+Chemikalien
+
 d.
 
 Daten, die vom seco, von der Schweizerischen Unfallversicherungsanstalt
@@ -2502,23 +2520,14 @@ f.
 
 Daten, die von Prüfungsstellen nach Artikel 12 Absatz 3 der ChemRRV32
 erhoben werden;
-SR 916.171
-SR 916.307
-SR 916.161
-SR 817.02
-SR 814.81
 
-35
-
-813.11
 g.
-
-Art. 87
-
-Chemikalien
 
 Daten, die von den Kantonen erhoben werden beim Vollzug dieser Verordnung oder anderer Erlasse, die den Schutz des Menschen oder der Umwelt
 vor Stoffen, Zubereitungen oder Gegenständen regeln.
+
+Art. 87
+
 Austausch von Informationen und Daten
 
 1 Die Anmeldestelle und die Beurteilungsstellen stellen sich, soweit dies zur Erfül-
@@ -2552,8 +2561,15 @@ Organisationen
 
 sind, an ausländische Behörden und Institutionen sowie internationale Organisationen weitergeben.
 2 Sie dürfen vertrauliche Daten weitergeben, wenn:
+32
 
 36
+
+SR 814.81
+
+Chemikalienverordnung
+
+813.11
 
 a.
 
@@ -2563,10 +2579,6 @@ b.
 
 es zur Abwendung unmittelbar drohender Gefahr für Leben oder Gesundheit
 des Menschen oder für die Umwelt erforderlich ist.
-
-Chemikalienverordnung
-
-813.11
 
 6. Titel: Vollzug
 1. Kapitel: Bund
@@ -4659,7 +4671,7 @@ empfohlene Beseitigung ersichtlich sein.
 
 Chemikalien
 
-Anhang 2
+Anhang 239
 (Art. 53)
 
 Anforderungen an das Sicherheitsdatenblatt
@@ -4685,6 +4697,8 @@ che Angaben hinzugefügt, gestrichen oder geändert wurden.
 Stoff-/Zubereitungs- und Firmenbezeichnung
 
 Anzugeben sind:
+
+39
 
 64
 
@@ -4714,6 +4728,9 @@ genannten verantwortlichen Person. Für medizinische Auskünfte kann die
 Notfallnummer der Auskunftsstelle für Vergiftungen (Art. 91) angegeben
 werden.
 
+Bereinigt gemäss Anhang 3 Ziff. II 1 der V vom 22. Juni 2005 über den Verkehr mit
+Abfällen, in Kraft seit 1. Jan. 2006 (SR 814.610).
+
 Chemikalienverordnung
 
 2
@@ -4734,7 +4751,7 @@ a.
 
 gesundheitsgefährdende und umweltgefährliche Stoffe, sobald ihr Gehalt in
 der Zubereitung die in Artikel 3 Absatz 3 der Richtlinie 1999/45/EG des
-Europäischen Parlaments und des Rates vom 31. Mai 199939 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die
+Europäischen Parlaments und des Rates vom 31. Mai 199940 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die
 Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen
 (Richtlinie 1999/45/EG) festgelegten Grenzwerte erreicht oder übersteigt,
 falls nicht in der offiziellen Einstufung (Art. 9) oder in Anhang II, III oder V
@@ -4743,7 +4760,7 @@ der Richtlinie 1999/45/EG niedrigere Grenzwerte vorgegeben sind;
 b.
 
 Stoffe, für die ein Grenzwert für die Exposition am Arbeitsplatz festgelegt
-ist in der Richtlinie 2000/39/EG der Kommission vom 8. Juni 200040 zur
+ist in der Richtlinie 2000/39/EG der Kommission vom 8. Juni 200041 zur
 Festlegung einer ersten Liste von Arbeitsplatz-Richtgrenzwerten in Durchführung der Richtlinie 98/24/EG des Rates zum Schutz von Gesundheit und
 Sicherheit der Arbeitnehmer vor der Gefährdung durch chemische Arbeitsstoffe bei der Arbeit (Richtlinie 2000/39/EG).
 
@@ -4765,9 +4782,9 @@ ist in der Richtlinie 2000/39/EG.
 
 sind, muss angegeben werden:
 
-39
-
 40
+
+41
 
 a.
 
@@ -4790,8 +4807,8 @@ c.
 
 Chemikalien
 
-gegebenenfalls die CAS41-, EINECS42- oder ELINCS43-Nummer und die
-IUPAC44-Bezeichnung.
+gegebenenfalls die CAS42-, EINECS43- oder ELINCS44-Nummer und die
+IUPAC45-Bezeichnung.
 
 5 Gefährdet
 
@@ -4835,12 +4852,12 @@ für Erste-Hilfe-Leistende kurz, klar und verständlich formuliert sein. Symptom
 Auswirkungen sind kurz zu beschreiben. Aus den Angaben muss hervorgehen,
 welche Sofortmassnahmen bei Unfällen zu ergreifen sind und ob mit möglichen
 verzögerten Wirkungen der Exposition gerechnet werden muss.
-41
 42
-
 43
 
 44
+
+45
 
 66
 
@@ -4861,7 +4878,7 @@ Chemikalienverordnung
 
 813.11
 
-3 Die Informationen sind nach den verschiedenen Expositionswegen, d.h. Einatmen,
+3 Die Informationen sind nach den verschiedenen Expositionswegen, d. h. Einatmen,
 
 Haut- und Augenkontakt und Verschlucken, zu unterteilen.
 4 Ist für eine gezielte und sofortige Behandlung ein besonderes Mittel erforderlich,
@@ -4972,10 +4989,10 @@ Expositionsbegrenzung und persönliche Schutzausrüstung
 1 Anzugeben sind spezifische zu überwachende Parameter wie Grenzwerte für die
 
 Exposition am Arbeitsplatz und biologische Grenzwerte. Die Grenzwerte der in der
-Grenzwertliste45 der SUVA aufgeführten gesundheitsgefährdenden Stoffe müssen
+Grenzwertliste46 der SUVA aufgeführten gesundheitsgefährdenden Stoffe müssen
 angegeben werden. Es ist über die aktuellen empfohlenen Überwachungs- bzw.
 Beobachtungsverfahren zu informieren. Im Falle von Zubereitungen müssen die
-45
+46
 
 68
 
@@ -5002,8 +5019,8 @@ in Ziffer 7.1 empfohlenen Massnahmen ergänzen.
 4 Ist eine persönliche Schutzausrüstung erforderlich, so ist genau anzugeben, welche
 
 Ausrüstung einen angemessenen Schutz gewährleistet. Dabei ist die Verordnung
-vom 12. Juli 199546 über die Sicherheit von technischen Einrichtungen und Geräten
-zu berücksichtigen und auf die entsprechenden CEN47-Normen Bezug zu nehmen:
+vom 12. Juni 199547 über die Sicherheit von technischen Einrichtungen und Geräten
+zu berücksichtigen und auf die entsprechenden CEN48-Normen Bezug zu nehmen:
 a.
 
 Atemschutz: Bei gefährlichen Gasen, Dämpfen oder Staub ist auf die geeignete Schutzausrüstung wie beispielsweise umluftunabhängige Atemschutzgeräte, geeignete Masken und Filter hinzuweisen.
@@ -5033,8 +5050,8 @@ Physikalisch-chemische Eigenschaften
 
 reitung, sodass geeignete Schutzmassnahmen ergriffen werden können, insbesondere:
 
-46
 47
+48
 
 a.
 
@@ -5276,9 +5293,8 @@ Chemikalienverordnung
 2 Anzugeben sind die geeigneten Entsorgungsverfahren für den Stoff oder die Zube-
 
 reitung sowie für verunreinigtes Verpackungsmaterial (stoffliche Verwertung,
-Verbrennung, Deponie usw.). Dabei sind die Bestimmungen der Umweltschutzgesetzgebung, namentlich der Technischen Verordnung vom 10. Dezember 199048
-über Abfälle und der Verordnung vom 12. November 198649 über den Verkehr mit
-Sonderabfällen, zu beachten.
+Verbrennung, Deponie usw.). Dabei sind die Bestimmungen der Umweltschutzgesetzgebung, namentlich der Technischen Verordnung vom 10. Dezember 199049
+über Abfälle und der Verordnung vom 22. Juni 200550 über den Verkehr mit Abfällen, zu beachten.
 
 14
 
@@ -5314,8 +5330,8 @@ Sonstige Angaben
 
 Anzugeben sind alle sonstigen Informationen, die für die Sicherheit, den Gesundheitsschutz und den Umweltschutz von Bedeutung sein können, insbesondere:
 
-48
 49
+50
 
 a.
 
