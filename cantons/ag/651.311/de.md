@@ -1,0 +1,160 @@
+---
+jurisdiction: "AG"
+number: "651.311"
+title: "Verordnung über Skonto, Vergütungs- und Verzugszinsen"
+lang: "de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/2950/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/937"
+format: "pdf"
+---
+
+651.311
+
+Verordnung
+über Skonto, Vergütungs- und Verzugszinsen
+(Zinsverordnung)
+Vom 22. November 2000
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf § 224 Abs. 4 des Steuergesetzes (StG) vom 15. Dezember
+1998 1),
+beschliesst:
+§ 1
+1
+Die Skonto- und Zinssätze werden im Anhang dieser Verordnung festgelegt.
+2
+Die Verzinsung der Steuerforderungen, Bussen und Guthaben der Steuerpflichtigen erfolgt nach Massgabe der in den einzelnen Kalenderjahren
+geltenden Verzugs- und Vergütungszinssätze.
+§ 2
+Für die Gewinn- und Kapitalsteuern gilt der volle Skontosatz bei einer
+Vorauszahlung von 360 Tagen.
+§ 3
+Der Verzugszinssatz zu Beginn eines Betreibungsverfahrens gilt bis zu
+dessen Abschluss.
+
+1) SAR 651.100
+
+1
+
+651.311
+
+Zinsverordnung
+
+§ 4
+Die Verordnung über Skonto, Vergütungs- und Verzugszinsen (Zinsverordnung) vom 18. März 1985 1) ist aufgehoben.
+§ 5
+1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
+am 1. Januar 2001 in Kraft und gilt für die Steuern ab Steuerjahr 2001.
+2
+Für die periodisch geschuldeten Steuern der früheren Steuerjahre gilt das
+bisherige Recht.
+3
+Bei den Grundstückgewinnsteuern, den Erbschafts- und Schenkungssteuern sowie den Nach- und Strafsteuern betragen der Verzugs- und der
+Vergütungszins bis zum Ende des Kalenderjahres 2000 5 %. Ab dem
+Kalenderjahr 2001 gelten für diese Steuern die Zinssätze dieser Verordnung.
+
+1) AGS Bd. 11 S. 473; Bd. 13 S. 351; Bd. 14 S. 494; 1995 S. 13, 210; 1996 S. 364;
+
+1998 S. 15; 1999 S. 31, 379 (SAR 651.311)
+
+2
+
+651.311
+
+Zinsverordnung
+
+Anhang 1)
+zur Verordnung über Skonto, Vergütungsund Verzugszinsen
+Kalenderjahr
+
+Skonto
+
+Verzugszins
+
+Vergütungszins
+
+Einkommensund Vermögenssteuern
+
+Gewinn- und
+Kapitalsteuern
+
+bei einer Vorauszahlung bis zum
+30. April
+
+bei einer
+Vorauszahlung
+von 360 Tagen
+
+pro Jahr
+
+pro Jahr
+
+2001
+
+1,5 %
+
+3%
+
+5%
+
+3%
+
+2002
+
+1%
+
+2%
+
+5%
+
+3%
+
+2003
+
+1%
+
+2%
+
+4%
+
+2%
+
+2004
+
+0.75 %
+
+1.5 %
+
+3.5 %
+
+1.5 %
+
+2005
+
+0.75 %
+
+1.5 %
+
+5.5 %
+
+1.5 %
+
+2006
+
+0.75 %
+
+1.5 %
+
+5.5 %
+
+1.5 %
+
+1) Fassung gemäss Verordnung vom 23. November
+
+2005, in Kraft seit 1. Januar
+
+2006 (AGS 2005 S. 740).
+
+3
