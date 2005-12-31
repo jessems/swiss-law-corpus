@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/399"
 title: "Verordnung vom 23. Juni 2004 über die Entsorgung von tierischen Nebenprodukten (VTNP)"
 short: "VTNP"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/399/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-399-20040701-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/399/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-399-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Entsorgung von tierischen Nebenprodukten
 (VTNP)
-vom 23. Juni 2004 (Stand am 29. Juni 2004)
+vom 23. Juni 2004 (Stand am 23. August 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 1, 10a, 22 und 53 des Tierseuchengesetzes
@@ -82,18 +82,19 @@ SR 814.01
 1
 
 916.441.22
-g.
+g.3
 
 Landwirtschaft
 
-tierische Nebenprodukte, die der Verordnung vom 12. November 19863 über
-den Verkehr mit Sonderabfällen unterstehen.
+tierische Nebenprodukte, die im Abfallverzeichnis, das nach Artikel 2 der
+Verordnung vom 22. Juni 20054 über den Verkehr mit Abfällen erlassen
+wurde, als Sonderabfälle bezeichnet sind.
 
 3 Für tierische Nebenprodukte, die gentechnisch veränderte oder pathogene Orga-
 
 nismen sind, welche mittels einer medizinisch-mikrobiologischen Diagnostik untersucht worden sind oder von Tieren stammen, die gentechnisch verändert waren oder
 mit gentechnisch veränderten oder pathogenen Organismen behandelt worden sind,
-gilt zusätzlich die Einschliessungsverordnung vom 25. August 19994.
+gilt zusätzlich die Einschliessungsverordnung vom 25. August 19995.
 4 Vorbehalten bleiben spezielle Regelungen über die Bekämpfung von Tierseuchen
 
 sowie über die Ein-, Durch- und Ausfuhr von tierischen Nebenprodukten.
@@ -128,6 +129,7 @@ Tierische Nebenprodukte der Kategorie 1 sind:
 3
 4
 5
+6
 
 2
 
@@ -141,9 +143,11 @@ Schlachttierkörper oder Teile davon:
 1. bei denen eine Transmissible Spongiforme Enzephalopathie festgestellt
 worden ist,
 2. bei denen das spezifizierte Risikomaterial nach den Artikeln 179d und
-180c der Tierseuchenverordnung vom 27. Juni 19955 nicht entfernt
+180c der Tierseuchenverordnung vom 27. Juni 19956 nicht entfernt
 worden ist,
 
+Fassung gemäss Anhang 3 Ziff. II 9 der V vom 22. Juni 2005 über den Verkehr mit
+Abfällen, in Kraft seit 1. Jan. 2006 (SR 814.610).
 SR 814.610
 SR 814.912
 SR 916.401
@@ -156,9 +160,9 @@ Entsorgung von tierischen Nebenprodukten
 
 916.441.22
 
-von Tieren, denen Stoffe verabreicht wurden, die gemäss der Verordnung vom 22. Dezember 20006 über die Verwendung von Tierarzneimitteln bei Tieren, die der Lebensmittelgewinnung dienen, verboten
+von Tieren, denen Stoffe verabreicht wurden, die gemäss der Verordnung vom 22. Dezember 20007 über die Verwendung von Tierarzneimitteln bei Tieren, die der Lebensmittelgewinnung dienen, verboten
 sind,
-bei denen Grenzwertüberschreitungen gemäss der Fremd- und Inhaltsstoffverordnung vom 26. Juni 19957 festgestellt worden sind;
+bei denen Grenzwertüberschreitungen gemäss der Fremd- und Inhaltsstoffverordnung vom 26. Juni 19958 festgestellt worden sind;
 
 c.
 
@@ -208,10 +212,11 @@ Art. 6
 Tierische Nebenprodukte der Kategorie 3
 
 Tierische Nebenprodukte der Kategorie 3 sind:
-a.
 
-6
 7
+8
+
+a.
 
 Schlachttierkörper oder Teile davon, die nicht zu den Kategorien 1 und 2
 gehören und die von der Fleischkontrolle:
@@ -219,6 +224,11 @@ gehören und die von der Fleischkontrolle:
 als Lebensmittel bestimmt sind, oder
 2. als ungeniessbar bezeichnet worden sind, jedoch keine Anzeichen einer
 für Menschen oder Tiere ansteckenden Krankheit aufweisen;
+
+b.
+
+Schlachttierkörper von Hauskaninchen, Hausgeflügel und Zuchtschalenwild
+oder Teile davon, die nicht zu den Kategorien 1 und 2 gehören, und die:
 
 SR 817.021.24
 SR 817.021.23
@@ -229,15 +239,14 @@ SR 817.021.23
 
 Landwirtschaft
 
-b.
+1.
 
-Schlachttierkörper von Hauskaninchen, Hausgeflügel und Zuchtschalenwild
-oder Teile davon, die nicht zu den Kategorien 1 und 2 gehören, und die:
-1. geniessbar, jedoch nicht zur Verwendung als Lebensmittel bestimmt
+geniessbar, jedoch nicht zur Verwendung als Lebensmittel bestimmt
 sind, oder
-2. ungeniessbar sind, jedoch keine Anzeichen einer für Menschen oder
+ungeniessbar sind, jedoch keine Anzeichen einer für Menschen oder
 Tiere ansteckenden Krankheit aufweisen;
 
+2.
 c.
 
 Blut, Häute, Felle, Pelze, Hufe, Hörner, Borsten, Federn und Haare von Tieren, die keine Anzeichen einer für Menschen oder Tiere ansteckenden
@@ -254,7 +263,8 @@ Vermischte und nicht zugeordnete tierische Nebenprodukte
 
 1 Für
 
-Mischungen von tierischen Nebenprodukten verschiedener Kategorien bestimmt sich die Zuteilung nach der Kategorie mit dem höchsten Risiko.
+Mischungen von tierischen Nebenprodukten verschiedener Kategorien
+bestimmt sich die Zuteilung nach der Kategorie mit dem höchsten Risiko.
 
 2 Tierische Nebenprodukte, die in den Artikeln 4–6 nicht erwähnt sind, fallen unter
 
@@ -308,15 +318,15 @@ c.
 
 den nichtgewerblichen Transport von tierischen Nebenprodukten zur Sammelstelle;
 
-Entsorgung von tierischen Nebenprodukten
-
-916.441.22
-
 d.
 
 das Sammeln und Zwischenlagern von in der eigenen Schlachtanlage anfallenden tierischen Nebenprodukten;
 
+Entsorgung von tierischen Nebenprodukten
+
 e.
+
+916.441.22
 
 die Abgabe, den Bezug und die Verfütterung von rohen Tierkörpern oder
 Teilen davon an Fleischfresser (Art. 13 Abs. 2).
@@ -371,17 +381,16 @@ Anhang 4.
 2 Das Bundesamt für Veterinärwesen (Bundesamt) kann weitere Verarbeitungsme-
 
 thoden zulassen, wenn sie in der Wirkung mindestens den in Anhang 4 umschriebenen Methoden entsprechen.
+3 Es erlässt Vorschriften technischer Art über die Überwachung der Hitzebehand-
+
+lung von tierischen Nebenprodukten.
 
 5
 
 916.441.22
+Art. 13
 
 Landwirtschaft
-
-3 Es erlässt Vorschriften technischer Art über die Überwachung der Hitzebehand-
-
-lung von tierischen Nebenprodukten.
-Art. 13
 
 Entsorgen von tierischen Nebenprodukten der Kategorie 1
 
@@ -417,10 +426,10 @@ Heimtieren;
 d.
 
 Tieren, denen Stoffe verabreicht wurden, die nach der Verordnung vom
-22. Dezember 20008 über die Verwendung von Tierarzneimitteln bei Tieren,
+22. Dezember 20009 über die Verwendung von Tierarzneimitteln bei Tieren,
 die der Lebensmittelgewinnung dienen, verboten sind oder bei denen
 Grenzwertüberschreitungen nach der Fremd- und Inhaltsstoffverordnung
-vom 26. Juni 19959 festgestellt worden sind;
+vom 26. Juni 199510 festgestellt worden sind;
 
 e.
 
@@ -428,7 +437,7 @@ Tieren, die radioaktiv kontaminiert sein könnten.
 
 3 Tierische Nebenprodukte der Kategorie 1, die kein spezifiziertes Risikomaterial
 
-nach den Artikeln 179d und 180c der Tierseuchenverordnung vom 27. Juni 199510
+nach den Artikeln 179d und 180c der Tierseuchenverordnung vom 27. Juni 199511
 enthalten, dürfen zu Diagnose-, Lehr- und Forschungszwecken sowie zur Herstellung von Trophäen verwendet werden. Tierische Nebenprodukte der Kategorie 1,
 die solches Risikomaterial enthalten, dürfen nur mit Bewilligung des Bundesamtes
 zu diesen Zwecken verwendet werden.
@@ -438,9 +447,9 @@ Entsorgen von tierischen Nebenprodukten der Kategorie 2
 
 1 Tierische Nebenprodukte der Kategorie 2 sind zu entsorgen:
 
-8
 9
 10
+11
 
 6
 
@@ -454,6 +463,7 @@ nach Drucksterilisation gemäss Anhang 4 durch Verwertung:
 1. in einer Biogas- oder Kompostierungsanlage,
 2. des ausgeschmolzenen Fettes in organischen Düngern oder in anderen
 technischen Erzeugnissen, ausgenommen in pharmazeutischen, kosmetischen oder medizinischen Produkten,
+3. der eiweiss- und knochenhaltigen Materialien in organischen Düngern.
 
 SR 817.021.24
 SR 817.021.23
@@ -461,11 +471,7 @@ SR 916.401
 
 Entsorgung von tierischen Nebenprodukten
 
-3.
-
 916.441.22
-
-der eiweiss- und knochenhaltigen Materialien in organischen Düngern.
 
 2 Stoffwechselprodukte dürfen direkt in einer Biogas- oder Kompostierungsanlage
 
@@ -490,7 +496,8 @@ durch Verwertung in einer Biogas- oder Kompostierungsanlage;
 
 c.
 
-durch Verwertung als Tierfutter, Kauspielzeug für Tiere oder technische Erzeugnisse.
+durch Verwertung als Tierfutter, Kauspielzeug für Tiere oder technische
+Erzeugnisse.
 
 2 Die Anforderungen an die Verarbeitungsmethoden finden sich in Anhang 4.
 
@@ -529,17 +536,21 @@ der Aufbruch von Wild.
 2 Die Anforderungen an Plätze, die zum Vergraben von Tierkörpern nach Absatz 1
 
 Buchstaben b, c und e vorgesehen sind, finden sich in Anhang 5.
-Art. 17
+Art. 1712
 
 Entsorgung von Verbrennungsrückständen
 
-Die Entsorgung von Rückständen aus der Verbrennung richtet sich nach der Umweltschutzgesetzgebung, insbesondere nach der Technischen Verordnung vom
-10. Dezember 199011 über Abfälle und der Verordnung vom 12. November 198612
-über der Verkehr mit Sonderabfällen.
+Die Entsorgung von Rückständen aus der Verbrennung richtet sich nach der
+Umweltschutzgesetzgebung, insbesondere nach der Technischen Verordnung vom
+10. Dezember 199013 über Abfälle und der Verordnung vom 22. Juni 200514 über
+den Verkehr mit Abfällen.
 
-11
 12
+13
+14
 
+Fassung gemäss Anhang 3 Ziff. II 9 der V vom 22. Juni 2005 über den Verkehr mit
+Abfällen, in Kraft seit 1. Jan. 2006 (SR 814.610).
 SR 814.600
 SR 814.610
 
@@ -628,12 +639,12 @@ Fütterung von Schweinen
 Zur Fütterung von Schweinen dürfen verwendet werden:
 a.
 
-13
+15
 
 8
 
 tote Fische und Teile davon, die keine Anzeichen einer für Menschen oder
-Tiere ansteckenden Krankheit aufweisen, nach Behandlung gemäss Artikel 43 der Tierseuchenverordnung vom 27. Juni 199513;
+Tiere ansteckenden Krankheit aufweisen, nach Behandlung gemäss Artikel 43 der Tierseuchenverordnung vom 27. Juni 199515;
 SR 916.401
 
 Entsorgung von tierischen Nebenprodukten
@@ -663,7 +674,8 @@ geniessbare tierische Nebenprodukte der Kategorie 3 in rohem Zustand;
 
 c.
 
-die in Artikel 18 Absatz 2 genannten Produkte nach Drucksterilisation gemäss Anhang 4, sofern sie:
+die in Artikel 18 Absatz 2 genannten Produkte nach Drucksterilisation
+gemäss Anhang 4, sofern sie:
 1. aus tierischen Nebenprodukten der Kategorie 3 hergestellt sind,
 2. aus Anlagen stammen, die ausschliesslich Futter für Tiere, deren
 Fleisch nicht als Lebensmittel zugelassen ist, herstellen, und
@@ -686,7 +698,7 @@ Fütterung von Fischen
 1 Tote Fische und Teile davon, die keine Anzeichen einer für Menschen oder Tiere
 
 ansteckenden Krankheit aufweisen, dürfen nach Behandlung gemäss Artikel 43 der
-Tierseuchenverordnung vom 27. Juni 199514 zur Fütterung von Fischen verwendet
+Tierseuchenverordnung vom 27. Juni 199516 zur Fütterung von Fischen verwendet
 werden.
 2 Artikel 21 Absätze 1 Buchstabe a und 2 gelten sinngemäss für die Fütterung von
 
@@ -700,7 +712,7 @@ Voraussetzungen
 1 Wer eine Anlage für die Entsorgung von tierischen Nebenprodukten bauen oder
 
 umbauen will, muss die Pläne vor Baubeginn genehmigen lassen.
-14
+16
 
 SR 916.401
 
@@ -727,9 +739,12 @@ Anforderungen an die Anlagen
 
 reinen Arbeitsgängen getrennt sind und eine Verunreinigung der verarbeiteten
 tierischen Nebenprodukte ausgeschlossen ist.
-2 Sie müssen in einem von der Nutztierhaltung, der Schlachtanlage oder dem Le-
+2 Sie
 
-bensmittelbetrieb getrennten Gebäudeteil untergebracht und von öffentlichen Strassen getrennt sein.
+müssen in einem von der Nutztierhaltung, der Schlachtanlage oder dem
+Lebensmittelbetrieb getrennten Gebäudeteil untergebracht und von öffentlichen
+Strassen getrennt sein.
+
 3 Jede Anlage ist für die Entsorgung nur einer bestimmten Kategorie von tierischen
 
 Nebenprodukten zugelassen und darf keinen räumlichen oder betrieblichen Zusammenhang mit Anlagen anderer Kategorien haben.
@@ -764,8 +779,7 @@ einen Kartenausschnitt 1:50 000;
 b.
 
 Grundrisse 1:100 des gesamten Areals und aller Stockwerke mit Angaben
-über die vorgesehenen Einrichtungen und die Zweckbestimmung der
-Räume;
+über die vorgesehenen Einrichtungen und die Zweckbestimmung der Räume;
 
 c.
 
@@ -811,7 +825,8 @@ der Gesuchstellerin oder dem Gesuchsteller; und
 
 b.
 
-der kantonalen Behörde, wenn das Bundesamt für die Plangenehmigung zuständig ist.
+der kantonalen Behörde, wenn das Bundesamt für die Plangenehmigung
+zuständig ist.
 
 Art. 28
 
@@ -823,9 +838,11 @@ chend der Plangenehmigung erstellt worden ist. Sie teilt der Anlage eine Kontrol
 2 Die Betriebsbewilligung gilt für höchstens zehn Jahre. Sie wird auf Gesuch hin
 
 erneuert, wenn die Überprüfung der Anlage ergibt, dass die baulichen und betrieblichen Anforderungen erfüllt sind.
-3 Sie gilt für die betreffende Anlage und bleibt auch nach einem Wechsel des Be-
+3 Sie
 
-triebsinhabers oder der Betriebsinhaberin gültig.
+gilt für die betreffende Anlage und bleibt auch nach einem Wechsel des
+Betriebsinhabers oder der Betriebsinhaberin gültig.
+
 4 Sie ist mit der Auflage zu verbinden, dass die Gesamtmenge der in einem Jahr
 
 entsorgten tierischen Nebenprodukte, aufgeschlüsselt nach Kategorien, Warengruppen, Lieferanten und Empfänger, der kantonalen Behörde bis am 31. Januar des
@@ -868,7 +885,7 @@ Landwirtschaft
 Beurteilung erforderlichen Unterlagen an das Bundesamt.
 3 Das Bundesamt erteilt die Bewilligung, wenn die Anlage den Anforderungen an
 
-die Seuchensicherheit genügt, und veröffentlicht sie in den «Mitteilungen des Bundesamtes für Veterinärwesen»15.
+die Seuchensicherheit genügt, und veröffentlicht sie in den «Mitteilungen des Bundesamtes für Veterinärwesen»17.
 4 Für den Betrieb der Anlage ist eine Bewilligung des Kantons erforderlich.
 5 Vorbehalten
 
@@ -913,13 +930,15 @@ Anordnungen des Bundesamtes
 
 Wird eine hochansteckende Seuche festgestellt, kann das Bundesamt anordnen, dass:
 
-15
+17
 
 12
 
 a.
 
-sämtliche tierischen Nebenprodukte innerhalb der vom Seuchenausbruch betroffenen Region oder verseuchte tierische Nebenprodukte aus mehreren betroffenen Regionen in derselben Anlage entsorgt werden müssen;
+sämtliche tierischen Nebenprodukte innerhalb der vom Seuchenausbruch
+betroffenen Region oder verseuchte tierische Nebenprodukte aus mehreren
+betroffenen Regionen in derselben Anlage entsorgt werden müssen;
 
 b.
 
@@ -967,7 +986,7 @@ jährlich.
 Hitzebehandlung von tierischen Nebenprodukten.
 3 Die Kontrolle über die Herstellung und das Inverkehrbringen von Futtermitteln
 
-richtet sich nach der Futtermittel-Verordnung vom 26. Mai 199916.
+richtet sich nach der Futtermittel-Verordnung vom 26. Mai 199918.
 
 7. Abschnitt: Verantwortung für die Entsorgung
 Art. 35
@@ -982,8 +1001,9 @@ anfallenden tierischen Nebenprodukte entsorgen oder entsorgen lassen.
 Kanton durch Vorlegen schriftlicher Vereinbarungen nachweisen, dass die Entsorgung für mindestens zwei Jahre gesichert ist. Die Vereinbarungen enthalten Angaben zu den Mengen und den Ausstiegskonditionen.
 3 Der Kanton kann nötigenfalls einen Schlacht- oder Lebensmittelbetrieb schliessen,
 
-wenn eine vorschriftsgemässe Entsorgung der tierischen Nebenprodukte nicht gewährleistet ist.
-16
+wenn eine vorschriftsgemässe Entsorgung der tierischen Nebenprodukte nicht
+gewährleistet ist.
+18
 
 SR 916.307
 
@@ -1057,7 +1077,7 @@ Entsorgung von tierischen Nebenprodukten
 
 4 Im Übrigen richtet sich die Ausfuhr von tierischen Nebenprodukten nach Arti-
 
-kel 77 der Verordnung vom 20. April 198817 über die Ein-, Durch- und Ausfuhr von
+kel 77 der Verordnung vom 20. April 198819 über die Ein-, Durch- und Ausfuhr von
 Tieren und Tierprodukten.
 Art. 40
 
@@ -1094,7 +1114,7 @@ tierischen Nebenprodukte von Schlacht- und Lebensmittelbetrieben nicht günstige
 entsorgen als Entsorgungsbetriebe, die keine staatliche Unterstützung erhalten.
 3 Der Entsorgungsbetrieb muss:
 
-17
+19
 
 a.
 
@@ -1102,11 +1122,14 @@ dem Kanton jährlich Aufschluss über den Betriebsaufwand und den Verwertungserl
 
 b.
 
-die Mengen und die Herkunft der verbrannten tierischen Nebenprodukte erfassen und aufzeichnen; die Aufzeichnungen sind dem Kanton jährlich zuzustellen;
+die Mengen und die Herkunft der verbrannten tierischen Nebenprodukte
+erfassen und aufzeichnen; die Aufzeichnungen sind dem Kanton jährlich
+zuzustellen;
 
 c.
 
-jährlich bekannt geben, in welchem Umfang für Entsorgungskosten einerseits den Kantonen und anderseits den privaten Lieferanten Rechnung gestellt worden ist.
+jährlich bekannt geben, in welchem Umfang für Entsorgungskosten einerseits den Kantonen und anderseits den privaten Lieferanten Rechnung
+gestellt worden ist.
 
 SR 916.443.11
 
@@ -1126,35 +1149,34 @@ Art. 43
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 3. Februar 199318 über die Entsorgung tierischer Abfälle
+1 Die Verordnung vom 3. Februar 199320 über die Entsorgung tierischer Abfälle
 
 wird aufgehoben.
 2 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Fleischhygieneverordnung vom 1. März 199519
+1. Fleischhygieneverordnung vom 1. März 199521
 Ersatz eines Ausdrucks:
 In den Artikeln 9, 30, 33, 38, 40 und in den Anhängen 1.2 Ziffer 2 und 1.3 wird der
 Begriff «...» durch «...» ersetzt.
 Art. 4 Abs. 6 Bst. b
-6 ...
-
-b.
-
 ...
-
 Art. 24 Abs. 1
 ...
 Anhang 1.1 Ziff. 9 und 10
 ...
 Übergangsbestimmung zur Änderung vom 23. Juni 2004
 ...
-2. Technische Verordnung über Abfälle vom 10. Dezember 199020
+2. Technische Verordnung über Abfälle vom 10. Dezember 199022
 Art. 16 Abs. 2
 ...
+Art. 30
+...
+Art. 32 Abs. 2 Bst. d
+...
 
-18
-19
 20
+21
+22
 
 16
 
@@ -1165,17 +1187,10 @@ SR 814.600. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass
 
 Entsorgung von tierischen Nebenprodukten
 
-916.441.22
-
-Art. 30
-...
-Art. 32 Abs. 2 Bst. d
-2 ...
-
-d.
 Art. 44
 
-...
+916.441.22
+
 Übergangsbestimmungen
 
 1 Flüssigfutter, das tierisches Eiweiss von Schweinen enthält, darf Schweinen bis
@@ -1241,7 +1256,8 @@ Fahrzeuge und Behälter
 21
 
 Tierische Nebenprodukte sind in fest verschlossenen Verpackungen oder
-abgedeckten dichten, korrosionsbeständigen und leicht zu reinigenden Behältnissen bzw. Fahrzeugen zu befördern.
+abgedeckten dichten, korrosionsbeständigen und leicht zu reinigenden
+Behältnissen bzw. Fahrzeugen zu befördern.
 
 22
 
@@ -1260,19 +1276,19 @@ Behälter für tierische Nebenprodukte dürfen nicht für Schlachttierkörper un
 Schlachterzeugnisse, die zur Verwendung als Lebensmittel bestimmt sind,
 verwendet werden.
 
-25
-
-Rohe tierische Nebenprodukte der Kategorie 3, welche für die Herstellung
-von Futtermitteln oder Heimtierfutter verwendet werden, müssen gekühlt
-
 18
 
 Entsorgung von tierischen Nebenprodukten
 
 916.441.22
 
+25
+
+Rohe tierische Nebenprodukte der Kategorie 3, welche für die Herstellung
+von Futtermitteln oder Heimtierfutter verwendet werden, müssen gekühlt
 oder gefroren transportiert werden, ausser wenn sie binnen 24 Stunden ab
 Versendung verarbeitet oder erneut gekühlt werden.
+
 26
 
 Für Kühltransporte verwendete Fahrzeuge müssen so konzipiert sein, dass
@@ -1505,17 +1521,18 @@ Anforderungen an Verbrennungsanlagen
 
 221
 
-Die tierischen Nebenprodukte müssen so verbrannt werden, dass die Überreste nach der Technischen Verordnung vom 10. Dezember 199021 über Abfälle entsorgt werden können.
+Die tierischen Nebenprodukte müssen so verbrannt werden, dass die Überreste nach der Technischen Verordnung vom 10. Dezember 199023 über
+Abfälle entsorgt werden können.
 
 222
 
 Die Anlagen müssen baulich, technisch und betrieblich so angelegt sein,
 dass daraus keine Krankheitserreger verbreitet werden; im Übrigen gelten
 die Artikel 38–42 der Technischen Verordnung vom 10. Dezember 1990
-über Abfälle und die Luftreinhalte-Verordnung vom 16. Dezember 198522.
+über Abfälle und die Luftreinhalte-Verordnung vom 16. Dezember 198524.
 
-21
-22
+23
+24
 
 22
 
@@ -1532,7 +1549,9 @@ Anforderungen an Biogas- und Kompostierungsanlagen
 
 231
 
-Die Anforderungen gemäss den Artikeln 43–45 der Technischen Verordnung vom 10. Dezember 1990 über Abfälle sowie diejenigen gemäss Anhang 4.5 der Stoffverordnung vom 9. Juni 198623 müssen eingehalten werden. Zudem sind die Weisungen und Empfehlungen der zuständigen
+Die Anforderungen gemäss den Artikeln 43–45 der Technischen Verordnung vom 10. Dezember 1990 über Abfälle sowie diejenigen gemäss
+Anhang 4.5 der Stoffverordnung vom 9. Juni 198625 müssen eingehalten
+werden. Zudem sind die Weisungen und Empfehlungen der zuständigen
 Forschungsanstalten agroscope bezüglich Abfalldünger massgebend.
 
 232
@@ -1546,9 +1565,13 @@ oder Haare der Kategorie 3 verarbeiten. Eine Kontamination des Endproduktes ist 
 Das Bundesamt kann Mindestkapazitäten und Mindestmengen für Anlagen
 vorschreiben.
 
-23
+25
 
-SR 814.013
+[AS 1986 1254, 1988 911, 1989 270 2420, 1991 169 Art. 47 Ziff. 2 1981, 1992 1749,
+1994 678, 1995 1491 Art. 440 Ziff. 2 4425 Anhang 1 Ziff. II 14 5505, 1997 697 Ziff. II 1,
+1998 2009 2863 Anhang 5 Ziff. 3, 1999 39 1362 2045 Anhang 2 Ziff. 3,
+2000 703 Ziff. II 9 1949 Art. 22 Abs. 2, 2001 522 Anhang Ziff. 2 1758 3294 Ziff. II 6,
+2003 940 Ziff. I, II 1345 5421 Ziff. II 2, 2004 3209 4037 Ziff I 7. AS 2005 2695 Ziff. I 1]
 
 23
 
@@ -1639,8 +1662,8 @@ Zeit, müssen ständig erhoben und aufgezeichnet werden.
 
 23
 
-Der ordnungsgemässe Einbau und das Funktionieren automatischer Überwachungsgeräte müssen kontrolliert werden, und jedes Jahr ist ein Überwachungstest durchzuführen. Die Kalibrierung muss mindestens alle drei Jahre
-anhand von parallelen Messungen nach den Referenzmethoden erfolgen.
+Der ordnungsgemässe Einbau und das Funktionieren automatischer Überwachungsgeräte müssen kontrolliert werden, und jedes Jahr ist ein Überwachungstest durchzuführen. Die Kalibrierung muss mindestens alle drei
+Jahre anhand von parallelen Messungen nach den Referenzmethoden erfolgen.
 
 3
 
@@ -1806,7 +1829,8 @@ Mindestmass gehalten wird. Hydrolisiertes Eiweiss muss ein Molekulargewicht unte
 
 Hydrolisiertes Eiweiss, das ganz oder teilweise von Fellen und Häuten von
 Wiederkäuern stammt, ist in einer Anlage zu erzeugen, die ausschliesslich
-der Produktion von hydrolisiertem Eiweiss vorbehalten ist, nach einem Verfahren, bei dem das Rohmaterial durch Salzen, Kalken und intensives Waschen vorbereitet wird und anschliessend:
+der Produktion von hydrolisiertem Eiweiss vorbehalten ist, nach einem Verfahren, bei dem das Rohmaterial durch Salzen, Kalken und intensives
+Waschen vorbereitet wird und anschliessend:
 a. mehr als 3 Stunden lang bei einer Temperatur von über 80 °C einem
 pH-Wert von über 11 ausgesetzt und danach 30 Minuten lang bei einer
 Temperatur von über 140 °C und einem Druck von über 3,6 bar hitzebehandelt wird; oder
@@ -1832,7 +1856,8 @@ c. das Präzipitat abschliessend bei einer Eintrittstemperatur von 65 °C bis
 372
 
 Wird Dicalciumphosphat aus entfetteten Knochen gewonnen, so muss es aus
-Knochen gewonnen werden, die von der Fleischkontrolle als geniessbar bezeichnet wurden.
+Knochen gewonnen werden, die von der Fleischkontrolle als geniessbar
+bezeichnet wurden.
 
 28
 
@@ -1891,7 +1916,7 @@ Die vergrabenen Tierkörper müssen mindestens 2 m über dem Grundwasserspiegel 
 22
 
 Werden grosse Mengen von Tierkörpern vergraben, so muss der Standort in
-den übrigen vom Kanton nach Artikel 29 Absatz 1 der Gewässerschutzverordnung vom 28. Oktober 199824 bezeichneten Bereichen gewählt werden. Der Platz muss während zweier Jahre eingezäunt werden und darf nicht
+den übrigen vom Kanton nach Artikel 29 Absatz 1 der Gewässerschutzverordnung vom 28. Oktober 199826 bezeichneten Bereichen gewählt werden. Der Platz muss während zweier Jahre eingezäunt werden und darf nicht
 genutzt werden.
 
 23
@@ -1899,7 +1924,7 @@ genutzt werden.
 Tierfriedhöfe müssen eingezäunt oder sonst in geeigneter Weise von der
 Umgebung abgegrenzt sein.
 
-24
+26
 
 30
 
@@ -1923,8 +1948,7 @@ ausgeschaltet oder vermindert werden kann (Critical Control Points,
 CCP);
 c. Festlegen von Standardwerten und Toleranzbereichen (CCP-Bedingungen), die einzuhalten sind und die bei der Überwachung der CCP
 verbindlich sind;
-d. Einrichten eines Überwachungssystems (Monitoring), mit dem die
-Einhaltung der CCP-Bedingungen überprüft werden kann;
+d. Einrichten eines Überwachungssystems (Monitoring), mit dem die Einhaltung der CCP-Bedingungen überprüft werden kann;
 e. Festlegen von Massnahmen, wenn durch das Monitoring eine Abweichung von den CCP-Bedingungen festgestellt wird;
 f. Festlegen von Verfahren zur Überprüfung der Funktionstüchtigkeit des
 Kontrollsystems (Verifikation);
@@ -1933,7 +1957,8 @@ g. Dokumentieren der Massnahmen nach den Buchstaben a–f.
 2
 
 Das Kontrollsystem nach Ziffer 1 ist in einer dem Sicherheitsrisiko und dem
-Produktionsumfang angepassten Form anzuwenden. So haben kleine Sammelstellen lediglich den Anforderungen von Ziffer 1 Buchstaben a–c zu genügen.
+Produktionsumfang angepassten Form anzuwenden. So haben kleine Sammelstellen lediglich den Anforderungen von Ziffer 1 Buchstaben a–c zu
+genügen.
 
 3
 
