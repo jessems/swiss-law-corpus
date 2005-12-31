@@ -4,21 +4,21 @@ sr: "923.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417"
 title: "Verordnung des UVEK vom 9. Oktober 1997 über die Fischerei im Bodensee-Obersee"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20040101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über die Fischerei im Bodensee-Obersee
+Verordnung des UVEK
+über die Fischerei im Bodensee-Obersee1
 
 923.31
 
-vom 9. Oktober 1997 (Stand am 30. Dezember 2003)
+vom 9. Oktober 1997 (Stand am 8. November 2005)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation1,
-gestützt auf Artikel 14 Absatz 3 der Verordnung vom 24. November 19932
+Kommunikation2,
+gestützt auf Artikel 14 Absatz 3 der Verordnung vom 24. November 19933
 zum Bundesgesetz über die Fischerei,
 verordnet:
 
@@ -45,9 +45,12 @@ Art. 2
 
 Berufsfischerei
 
-1 Zur Ausübung der Berufsfischerei im Gebiete der schweizerischen Halde ist be-
+1 Zur
 
-rechtigt, wer ein durch die zuständige Behörde ausgegebenes Haldenpatent besitzt.
+Ausübung der Berufsfischerei im Gebiete der schweizerischen Halde ist
+berechtigt, wer ein durch die zuständige Behörde ausgegebenes Haldenpatent
+besitzt.
+
 2 Zur Ausübung der Berufsfischerei im Gebiet des Hohen Sees ist berechtigt, wer
 
 zusätzlich zu einem Haldenpatent ein durch die zuständige Behörde ausgegebenes
@@ -58,16 +61,15 @@ Patentinhaberin nach den Absätzen 1 bzw. 1 und 2 sind Personen berechtigt, die 
 durch die zuständige Behörde ausgegebenes Gehilfenpatent besitzen. Sie dürfen nur
 tätig werden, wenn gleichzeitig der Patentinhaber oder die Patentinhaberin anwesend
 ist.
-4 Die Kantone St. Gallen und Thurgau legen im Einvernehmen mit dem Eidgenös-
-
-sischen Departement für Umwelt, Verkehr, Energie und Kommunikation die
-Höchstzahl der von ihnen abzugebenden Patente nach den Absätzen 1 und 2 fest.
 
 AS 1997 2417
 1
-Ausdruck gemäss Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221). Diese
-Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V des UVEK vom 24. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4935).
 2
+Ausdruck gemäss Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
+Diese Änd. ist im ganzen Erlass berücksichtigt.
+3
 SR 923.01
 
 1
@@ -76,6 +78,10 @@ SR 923.01
 
 Fischerei
 
+4 Die Kantone St. Gallen und Thurgau legen im Einvernehmen mit dem Eidgenös-
+
+sischen Departement für Umwelt, Verkehr, Energie und Kommunikation die
+Höchstzahl der von ihnen abzugebenden Patente nach den Absätzen 1 und 2 fest.
 5 Die Kantone St. Gallen und Thurgau bestimmen je für die von ihnen abgegebenen
 
 Patente insbesondere:
@@ -89,7 +95,8 @@ die Gebiete der Halde, für die ihre Haldenpatente zur Ausübung der Fischerei b
 
 c.
 
-die für jede der beiden Patentarten zugelassenen, nach dieser Verordnung erlaubten Fanggeräte und Fangarten;
+die für jede der beiden Patentarten zugelassenen, nach dieser Verordnung
+erlaubten Fanggeräte und Fangarten;
 
 d.
 
@@ -100,9 +107,10 @@ e.
 die Möglichkeiten der Übertragung eines Patentes auf eine stellvertretende
 Person;
 
-f.3
+f.4
 
-die gesetzlichen Sonn- und Feiertage, an denen diese Verordnung die Berufsfischerei einschränkt.
+die gesetzlichen Sonn- und Feiertage, an denen diese Verordnung die
+Berufsfischerei einschränkt.
 
 Art. 3
 
@@ -136,7 +144,6 @@ Sonderfänge
 
 ben:
 
-3
 4
 
 2
@@ -149,17 +156,6 @@ b.
 
 für die Erhaltung eines artenreichen Fischbestandes;
 
-c.
-
-in aussergewöhnlichen Situationen bei der fischereilichen Nutzung, wenn
-die Internationale Bevollmächtigtenkonferenz einen entsprechenden Beschluss gefasst hat, der längstens drei Monate gültig ist und wegen Dringlichkeit nicht anders umgesetzt werden kann;
-
-d.
-
-zum Laichfischfang für die künstliche Fischzucht.4
-
-Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3581).
 Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3581).
 
@@ -167,20 +163,31 @@ Im Bodensee-Obersee
 
 923.31
 
+c.
+
+in aussergewöhnlichen Situationen bei der fischereilichen Nutzung, wenn
+die Internationale Bevollmächtigtenkonferenz einen entsprechenden
+Beschluss gefasst hat, der längstens drei Monate gültig ist und wegen Dringlichkeit nicht anders umgesetzt werden kann;
+
+d.
+
+zum Laichfischfang für die künstliche Fischzucht.5
+
 2 In
 
 den Fällen nach Absatz 1 Buchstaben a–c sind die Kantone St. Gallen und
 Thurgau unter Vorbehalt der Artikel 22–24 nicht an die Bestimmungen über die
-erlaubten Fanggeräte, Fangarten und Fangzeiten (Art. 10–21), die Fangmindestmasse (Art. 27) und die Schonzeiten (Art. 27) gebunden.5
+erlaubten Fanggeräte, Fangarten und Fangzeiten (Art. 10–21), die Fangmindestmasse (Art. 27) und die Schonzeiten (Art. 27) gebunden.6
 
 3 Die Sonderbewilligung nach Absatz 1 Buchstabe d wird nur an Personen abgege-
 
 ben, die ein vom Kanton St. Gallen oder Thurgau ausgestelltes Berufsfischereipatent
 besitzen. Der Kanton erteilt unter Vorbehalt des jederzeitigen Widerrufs eine solche
-Sonderbewilligung nur unter der Auflage, dass:6
+Sonderbewilligung nur unter der Auflage, dass:7
 a.
 
-die gewonnenen Fortpflanzungsprodukte zur Erbrütung an die durch die zuständige Fischereiaufsicht bezeichnete Fischbrutanlage abgeliefert werden;
+die gewonnenen Fortpflanzungsprodukte zur Erbrütung an die durch die
+zuständige Fischereiaufsicht bezeichnete Fischbrutanlage abgeliefert werden;
 
 b.
 
@@ -207,33 +214,25 @@ Zulässige Fanggeräte für die Berufsfischerei
 
 1 Die Berufsfischerei darf nur mit den nachstehenden Fanggeräten ausgeübt werden:
 
+a.
+
 5
 6
 7
-
-a.
+8
 
 auf der Halde mit:
 1. Spannsätzen (Art. 12),
-2. ...7
+2. ...8
 3. Bodennetzen (Art. 14),
-4. Trappnetzen (Art. 15),
-5. Reusen (Art. 16),
-6. Legschnüren (Art. 17),
-7. den für die Angelfischerei zugelassenen Geräten (Art. 6);
-
-b.
-
-auf dem Hohen See mit:
-1. freitreibenden Schwebsätzen (Art. 10),
-2. verankerten Schwebsätzen (Art. 11),
-
 Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3581).
 Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3581).
-Aufgehoben durch Ziff. I der V des UVEK vom 28. Nov. 2003, mit Wirkung seit 1. Jan.
-2004 (AS 2003 5507).
+Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3581).
+Aufgehoben durch Ziff. I der V des UVEK vom 28. Nov. 2003, mit Wirkung seit
+1. Jan. 2004 (AS 2003 5507).
 
 3
 
@@ -241,27 +240,33 @@ Aufgehoben durch Ziff. I der V des UVEK vom 28. Nov. 2003, mit Wirkung seit 1. J
 
 Fischerei
 
-3.
 4.
 5.
 6.
 7.
+b.
 
-Forellensatz (Art. 13),
-Bodennetzen (Art. 14),
+Trappnetzen (Art. 15),
 Reusen (Art. 16),
 Legschnüren (Art. 17),
-den für die Angelfischerei zugelassenen Geräten (Art. 6).
+den für die Angelfischerei zugelassenen Geräten (Art. 6);
 
-2 Wird die Anzahl der pro Patent zugelassenen Fanggeräte in dieser Verordnung be-
+auf dem Hohen See mit:
+1. freitreibenden Schwebsätzen (Art. 10),
+2. verankerten Schwebsätzen (Art. 11),
+3. Forellensatz (Art. 13),
+4. Bodennetzen (Art. 14),
+5. Reusen (Art. 16),
+6. Legschnüren (Art. 17),
+7. den für die Angelfischerei zugelassenen Geräten (Art. 6).
 
-grenzt, gelten ein Hochseepatent und das als Voraussetzung zu diesem abgegebene
-Haldenpatent zusammen als ein Patent.
+2 Wird die Anzahl der pro Patent zugelassenen Fanggeräte in dieser Verordnung
+
+begrenzt, gelten ein Hochseepatent und das als Voraussetzung zu diesem abgegebene Haldenpatent zusammen als ein Patent.
 3 Die Kantone St. Gallen und Thurgau sind ermächtigt, den Personen, die ein von
 
-ihnen ausgestelltes Patent besitzen, hinsichtlich der zulässigen Fanggeräte, Fangarten und Fangzeiten durch Einzelverfügungen weitere Einschränkungen aufzuerlegen,
-wenn dies der Erhaltung eines wertvollen und artenreichen Fischbestandes dienlich
-ist.
+ihnen ausgestelltes Patent besitzen, hinsichtlich der zulässigen Fanggeräte, Fangarten und Fangzeiten durch Einzelverfügungen weitere Einschränkungen aufzuerlegen, wenn dies der Erhaltung eines wertvollen und artenreichen Fischbestandes
+dienlich ist.
 Art. 6
 
 Zulässige Fanggeräte für die Angelfischerei
@@ -297,7 +302,15 @@ alle übrigen Netze an beiden Enden der Oberähre mit je einer Plombe zu versehe
 Nach der Plombierung dürfen die Netze und Reusen keinerlei Behandlung unterzogen werden, durch welche die bei den einzelnen Fanggeräten vorgeschriebenen
 Höchst- oder Mindestmasse über- oder unterschritten werden. Ergibt eine spätere
 Nachprüfung, dass ein Netz oder eine Reuse nicht mehr den Vorschriften entspricht,
-sind die Plomben zu entfernen. Vor dem Anschlagen können Netze nach der Prüfung der Maschenweite, Höhe und Fadenstärke von der staatlichen Fischereiaufsicht
+sind die Plomben zu entfernen. Vor dem Anschlagen können Netze nach der Prü-
+
+4
+
+Im Bodensee-Obersee
+
+923.31
+
+fung der Maschenweite, Höhe und Fadenstärke von der staatlichen Fischereiaufsicht
 vorplombiert werden.
 2 Die Maschenweite ist am nassen Netz zu ermitteln, indem die Fäden von jeweils
 
@@ -306,12 +319,6 @@ Maschen zusammengefasst und mit einem Gewicht von 1 kg belastet werden. Die
 Mindestmaschenweite ist eingehalten, wenn der Durchschnitt der gemessenen
 Maschenschenkel das Mass der Mindestmaschenweite ergibt oder übersteigt. In
 nassem Zustand ist ein Netz, wenn es unmittelbar vor der Messung während mindestens zwölf Stunden gewässert wurde.
-4
-
-Im Bodensee-Obersee
-
-923.31
-
 3 Die Höhe der Netze berechnet sich nach der Anzahl der Maschen entsprechend der
 
 Tabelle im Anhang.
@@ -327,11 +334,14 @@ Mitführen und Verwenden von Fanggeräten
 
 1 Es dürfen am oder auf dem Bodensee nur Fanggeräte fangfertig mitgeführt werden,
 
-die nach ihrer Art, Beschaffenheit und Anzahl den Vorschriften entsprechen und deren Verwendung im betreffenden Zeitpunkt zulässig ist. Ein Angelgerät ist fangfertig, wenn die Anbissstellen (Angelhaken) mit der Schnur fest verbunden sind. Zusammengelegte Ruten sowie vollständig aufgewickelte Schnüre mit oder ohne Anbissstellen (Angelhaken) gelten nicht als fangfertige Fanggeräte.
+die nach ihrer Art, Beschaffenheit und Anzahl den Vorschriften entsprechen und
+deren Verwendung im betreffenden Zeitpunkt zulässig ist. Ein Angelgerät ist fangfertig, wenn die Anbissstellen (Angelhaken) mit der Schnur fest verbunden sind.
+Zusammengelegte Ruten sowie vollständig aufgewickelte Schnüre mit oder ohne
+Anbissstellen (Angelhaken) gelten nicht als fangfertige Fanggeräte.
 2 Das Setzen und Heben der Fanggeräte für die Berufsfischerei (Art. 5) sowie die
 
 Ausübung der Fischerei mit Angelgeräten (Art. 6) sind von einer Stunde vor Sonnenaufgang bis eine Stunde nach Sonnenuntergang erlaubt. Bezugsort für die Sonnenaufgangs- und Sonnenuntergangszeiten ist die Wetterstation Konstanz. Vom
-15. September bis 15. Oktober gilt die Sonnenaufgangszeit vom 15. September.8
+15. September bis 15. Oktober gilt die Sonnenaufgangszeit vom 15. September.9
 3 Der Aalfang vom Ufer aus ist bis 01.00 Uhr gestattet.
 
 Art. 9
@@ -343,6 +353,16 @@ die Berufsfischerei verwenden will, hat der zuständigen Fischereiaufsicht Angab
 über die Geräte und deren Senderfrequenzen zu machen. Die fernmelderechtlichen
 Bestimmungen bleiben vorbehalten.
 
+9
+
+Dritter Satz eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
+
+5
+
+923.31
+
+Fischerei
+
 2. Abschnitt: Besondere Bestimmungen über die einzelnen Fanggeräte
 Art. 10
 
@@ -351,13 +371,7 @@ Freitreibende Schwebsätze
 1 Für das freitreibende Schwebnetz gelten die nachstehenden Höchst- und Mindest-
 
 masse:
-
-8
-
-a.
-
-Maschenweite mindestens 44 mm;
-
+a.10 Maschenweite mindestens 40 mm;
 b.
 
 Fadenstärke mindestens 0,12 mm;
@@ -370,23 +384,14 @@ d.
 
 Netzhöhe höchstens 7 m.
 
-Dritter Satz eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
-
-5
-
-923.31
-
-Fischerei
-
 2 Schwimmfähige
 
 Oberähren sind nicht zugelassen. Die Anfänge der Netze im
-Schwebsatz sind als solche zu kennzeichnen.9
+Schwebsatz sind als solche zu kennzeichnen.11
 
-3 Freitreibende Schwebsätze dürfen vom 31. März, 12 Uhr, bis 15. Oktober, 12 Uhr,
+3 Freitreibende Schwebsätze dürfen vom 31. März, 12.00 Uhr, bis 15. Oktober,
 
-sowie in den sechs Fangnächten vor Karfreitag verwendet werden. Artikel 25 findet
-in den sechs Fangnächten vor Karfreitag keine Anwendung.10
+12.00 Uhr, verwendet werden.12
 4 Vom 1. Juli, 12.00 Uhr, bis 15. September, 12.00 Uhr, muss die Schnurlänge min-
 
 destens 5 m betragen.
@@ -395,26 +400,51 @@ destens 5 m betragen.
 dürfen nur während einer Nacht gesetzt bleiben.
 6 Vor dem 1. Juni sowie vom 1. Oktober bis 15. Oktober dürfen die Netze frühestens
 
-um 15.00 Uhr, vom 1. Juni bis 30. September frühestens um 17.00 Uhr gesetzt werden.11
+um 15.00 Uhr, vom 1. Juni bis 30. September frühestens um 17.00 Uhr gesetzt werden.13
 7 Pro Patent dürfen gleichzeitig höchstens drei Netze verwendet werden, die zu
 
-einem Satz zu verbinden sind.12
-8 Vom 31. März, 12 Uhr, bis 15. Oktober, 12 Uhr, sowie in den sechs Fangnächten
+einem Satz zu verbinden sind. Dabei muss beim dritten Netz die Maschenweite
+mindestens 44 mm betragen.14
+8 ...15
+9 ...16
 
-vor Karfreitag, dürfen ein Netz mit mindestens 44 mm Maschenweite und, in Abweichung von Absatz 1, zwei Netze mit mindestens 40 mm Maschenweite verwendet werden.13
-9 ...14
+10
+11
+12
+13
+14
+15
+16
+
+6
+
+Fassung gemäss Ziff. I der V des UVEK vom 24. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4935).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2675).
+Fassung gemäss Ziff. I der V des UVEK vom 24. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4935).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2675).
+Fassung gemäss Ziff. I der V des UVEK vom 24. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4935).
+Aufgehoben durch Ziff. I der V des UVEK vom 24. Okt. 2005, mit Wirkung seit
+1. Jan. 2006 (AS 2005 4935).
+Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
+Aufgehoben durch Ziff. I der V des UVEK vom 30. Aug. 2002 (AS 2002 3952).
+
+Im Bodensee-Obersee
 
 Art. 11
+
+923.31
 
 Verankerte Schwebsätze
 
 1 Für das verankerte Schwebnetz gelten die nachstehenden Höchst- und Mindest-
 
 masse:
-a.
-
-Maschenweite mindestens 44 mm;
-
+a.17 Maschenweite mindestens 40 mm;
 b.
 
 Fadenstärke mindestens 0,12 mm;
@@ -428,45 +458,19 @@ d.
 Netzhöhe höchstens 7 m.
 
 2 Schwimmfähige Oberähren sind nicht zugelassen.
-3 Verankerte Schwebsätze dürfen vom 10. Januar, 12 Uhr, bis 31. März, 12 Uhr,
+3 Verankerte
 
-verwendet werden; dies gilt nicht für die Zeit, in der freitreibende Schwebsätze nach
-Artikel 10 Absatz 3 vor dem 31. März verwendet werden dürfen.15
+Schwebsätze dürfen vom 10. Januar, 12.00 Uhr, bis 31. März,
+12.00 Uhr, verwendet werden.18
+
 4 Sie dürfen an Sonn- und Feiertagen nicht gehoben werden.
-9
-10
-11
-12
-13
-14
-15
-
-6
-
-Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2675).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 2002 (AS 2002 3952).
-Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2675).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 2002 (AS 2002 3952).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 2002 (AS 2002 3952).
-Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
-Aufgehoben durch Ziff. I der V des UVEK vom 30. Aug. 2002 (AS 2002 3952).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 2002 (AS 2002 3952).
-
-Im Bodensee-Obersee
-
-923.31
-
 5 Sie sind an beiden Enden zu verankern; zu anderen verankerten Schwebsätzen
 
 sowie zu Spann- und Forellensätzen ist ein Abstand von mindestens 200 m einzuhalten.
-6 Pro Patent dürfen gleichzeitig höchstens zwei Netze mit mindestens 44 mm Ma-
+6 Pro Patent dürfen gleichzeitig höchstens zwei Netze verwendet werden, die zu
 
-schenweite verwendet werden, wobei ab dem 10. Februar, in Abweichung von
-Absatz 1, ein Netz mit mindestens 44 mm Maschenweite durch ein Netz mit mindestens 40 mm Maschenweite ersetzt werden darf. Die Netze sind zu einem Satz zu
-verbinden.16
-7 ...17
+einem Satz zu verbinden sind.19
+7...20
 
 Art. 12
 
@@ -496,6 +500,27 @@ Netzhöhe höchstens 2 m.
 wendet werden. In der Zeit vom 1. Juni, 12.00 Uhr, bis 15. Oktober, 12.00 Uhr, ist
 den Inhabern und Inhaberinnen von Hochseepatenten das Setzen von Spannsätzen
 nicht gestattet. Während der übrigen Zeit ist das gleichzeitige Verwenden von freitreibenden oder verankerten Schwebsätzen und Spannsätzen untersagt.
+
+17
+18
+19
+20
+
+Fassung gemäss Ziff. I der V des UVEK vom 24. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4935).
+Fassung gemäss Ziff. I der V des UVEK vom 24. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4935).
+Fassung gemäss Ziff. I der V des UVEK vom 24. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4935).
+Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
+Aufgehoben durch Ziff. I der V des UVEK vom 16. Okt. 2000 (AS 2000 2675).
+
+7
+
+923.31
+
+Fischerei
+
 4 Spannsätze dürfen:
 
 a.
@@ -515,19 +540,7 @@ Schwebsätzen ist ein Abstand von mindestens 200 m einzuhalten.
 6 Pro Patent dürfen gleichzeitig höchstens fünf Netze verwendet werden, die zu
 
 einem Satz zu verbinden sind.
-
-16
-17
-
-Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 2002 (AS 2002 3952).
-Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221). Aufgehoben durch Ziff. I der V des UVEK vom 16. Okt. 2000 (AS 2000 2675).
-
-7
-
-923.31
 Art. 13
-
-Fischerei
 
 Forellensatz
 
@@ -556,9 +569,9 @@ verwendet werden. Sie dürfen an Sonn- und Feiertagen nicht gehoben werden.
 4 Sie sind an beiden Enden zu verankern; zu anderen Forellensätzen sowie zu Spann-
 
 und verankerten Schwebsätzen ist ein Abstand von mindestens 200 m einzuhalten.
-5 Pro Patent dürfen gleichzeitig höchstens drei Netze verwendet werden, die zu ei-
+5 Pro Patent dürfen gleichzeitig höchstens drei Netze verwendet werden, die zu
 
-nem Satz zu verbinden sind.
+einem Satz zu verbinden sind.
 Art. 14
 
 Bodennetze
@@ -566,6 +579,9 @@ Bodennetze
 1 Für am Boden aufstehende Netze (Bodennetze) gelten die nachstehenden Höchst-
 
 und Mindestmasse:
+
+8
+
 a.
 
 Maschenweite
@@ -585,6 +601,10 @@ d.
 
 Netzhöhe höchstens 2 m.
 
+923.31
+
+Im Bodensee-Obersee
+
 2 Bodennetze dürfen wie folgt verwendet werden:
 
 a.
@@ -594,7 +614,7 @@ Barschnetze:
 vom 10. Januar bis 1. Mai, 12.00 Uhr, und
 vom 20. Mai, 12.00 Uhr, bis 14. November;
 
-b.18 Felchennetze:
+b.21 Felchennetze:
 
 vom 10. Januar, 12.00 Uhr, bis 1. Mai und vom
 20. Mai, 12.00 Uhr, bis 15. Oktober, 12.00 Uhr;
@@ -603,26 +623,13 @@ c.
 
 vom 10. Januar bis 1. April, 12.00 Uhr,
 vom 31. Mai, 12.00 Uhr, bis 15. Juli und
-vom 15. September bis 14. November.19
+vom 15. September bis 14. November.22
 
 Hecht-/Zandernetze:
 
 3 Bei der Verwendung der Bodennetze nach den Absätzen 1 und 2 gelten folgende
 
 Einschränkungen:
-18
-19
-
-8
-
-Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3581).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
-
-Im Bodensee-Obersee
-
-923.31
-
 a.
 
 vom 21. Mai bis 30. September müssen sie täglich gehoben werden;
@@ -637,7 +644,7 @@ c.
 
 vom 1. Oktober bis 30. April dürfen sie an Sonn- und Feiertagen nicht gehoben werden, ausgenommen ist der Laichfischfang auf Gangfische;
 
-d.20 vom 21. Mai bis 30. September dürfen sie an Sonn- und Feiertagen erst ab
+d.23 vom 21. Mai bis 30. September dürfen sie an Sonn- und Feiertagen erst ab
 17.00 Uhr gesetzt werden.
 4 Pro Patent dürfen gleichzeitig höchstens verwendet werden:
 
@@ -645,7 +652,7 @@ a.
 
 sechs Barsch- oder Felchennetze;
 
-b.21
+b.24
 
 zwei Hecht-/Zandernetze sowie in der Zeit vom 10. Januar bis 1. April,
 12.00 Uhr, zwei weitere Hecht-/Zandernetze.
@@ -659,6 +666,12 @@ gesetzt werden. Absatz 3 Buchstaben c und d sind anzuwenden.
 6 Abweichend von den Absätzen 1, 2 und 4 können vom 10. Januar bis 31. März
 
 zum gezielten Trüschenfang im Hohen See maximal drei Bodennetze durch die doppelte Anzahl Spiegelnetze (dreiwandige Bodennetze) ersetzt werden. Für die Spiegelnetze gelten folgende Höchst- und Mindestmasse:
+
+21
+22
+23
+24
+
 a.
 
 Maschenweite Aussengarn mindestens 180 mm;
@@ -675,15 +688,24 @@ d.
 
 Netzhöhe höchstens 2 m (im eingestellten Zustand).
 
+Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3581).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
+Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3581).
+
+9
+
+923.31
+
+Fischerei
+
 7 Ergänzend zu den Absätzen 1, 2 und 4 können ausserhalb der Halde vom 21. Mai
 
 bis 31. März sowie auf der Halde vom 21. Mai bis 14. November und vom
 10. Januar bis 31. März zur Durchführung gezielter Brachsenfänge höchstens vier
 Bodennetze mit nachstehenden Höchst- und Mindestmassen verwendet werden:
-
-20
-21
-
 a.
 
 Maschenweite mindestens 80 mm;
@@ -696,16 +718,7 @@ c.
 
 Höhe höchstens 4 m.
 
-Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
-Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3581).
-
-9
-
-923.31
 Art. 15
-
-Fischerei
 
 Trappnetze
 
@@ -726,9 +739,9 @@ Art. 16
 
 Reusen
 
-1 Es dürfen nur Reusen verwendet werden, deren Höhe oder Durchmesser beim er-
+1 Es dürfen nur Reusen verwendet werden, deren Höhe oder Durchmesser beim
 
-sten Reusenbügel 60 cm nicht überschreitet. Die Maschenweite von Garnreusen
+ersten Reusenbügel 60 cm nicht überschreitet. Die Maschenweite von Garnreusen
 muss mindestens 10 mm betragen. Die Höchstlänge des Leitgarns beträgt maximal
 6 m, diejenige vorhandener Seitenflügel maximal 3 m pro Reuse. Drahtreusen sind
 nicht zugelassen.
@@ -754,26 +767,23 @@ Angelgeräte
 Anbissstellen (Angelhaken) haben, die beim Fang mit natürlichen oder künstlichen
 Ködern versehen sein müssen. Für die Hegene sind höchstens fünf Anbissstellen
 (Angelhaken) zulässig.
-2 Es dürfen gleichzeitig höchstens zwei Angeln auslegt werden. Neben der Hegene
-
-darf gleichzeitig kein weiteres Angelgerät verwendet werden.
-3 Bei der Schleppangelfischerei dürfen pro Patent und pro Boot insgesamt höchstens
-
-acht Anbissstellen (Angelhaken) verwendet werden.22 Vom 1. November,
-12.00 Uhr, bis 10. Januar, 12.00 Uhr, sowie von einem unter Segel fahrenden Boot
-aus ist die Schleppangelfischerei untersagt.
-4 Wer Angelgeräte einsetzt, muss sie ständig beaufsichtigen.
-
-22
 
 10
-
-Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
 
 Im Bodensee-Obersee
 
 923.31
 
+2 Es dürfen gleichzeitig höchstens zwei Angeln auslegt werden. Neben der Hegene
+
+darf gleichzeitig kein weiteres Angelgerät verwendet werden.
+3 Bei der Schleppangelfischerei dürfen pro Patent und pro Boot insgesamt höchstens
+
+acht Anbissstellen (Angelhaken) verwendet werden.25 Zugelassen sind Einerhaken
+mit oder ohne Widerhaken sowie Zwei- und Dreiangel ohne Widerhaken. Vom
+1. November, 12.00 Uhr, bis 10. Januar, 12.00 Uhr, sowie von einem unter Segel
+fahrenden Boot aus ist die Schleppangelfischerei untersagt.
+4 Wer Angelgeräte einsetzt, muss sie ständig beaufsichtigen.
 5 Das Reissen (Schlenzen oder Schränzen) sowie das Werfen mit der Hegene sind
 
 untersagt.
@@ -819,6 +829,16 @@ betragen. An einem Netz müssen mindestens vier Bauchen in gleichen Abständen
 und Netzzahl können von den Kantonen St. Gallen und Thurgau angeordnet werden,
 wenn die ordnungsgemässe Ausübung des Laichfischfanges dies erfordert.
 
+25
+
+Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
+
+11
+
+923.31
+
+Fischerei
+
 2 Jedes Boot, von dem aus der Laichfischfang ausgeübt wird, muss mit mindestens
 
 zwei Personen besetzt sein, die Gewähr für die sachgemässe Durchführung des
@@ -831,13 +851,7 @@ Laichfischfang auf andere Felchen
 
 (Art. 14 Abs. 1 Bst. a) verwendet werden. Abweichungen hinsichtlich der Netzzahl
 und der Maschenweite können von den Kantonen St. Gallen und Thurgau angeordnet werden, wenn die ordnungsgemässe Ausübung des Laichfischfanges dies erfordert.
-11
-
-923.31
-
-Fischerei
-
-2-3 ...23
+2–3 ...26
 
 Art. 24
 
@@ -863,6 +877,12 @@ Ausschuss.
 3 Die durch den Sonderausschuss einzeln oder in Kombination angeordneten Mass-
 
 nahmen können sich beziehen auf:
+
+26
+27
+
+12
+
 a.
 
 Netzzahlreduktion;
@@ -875,10 +895,19 @@ c.
 
 Festlegung der Schnurlänge;
 
-d.24
+d.27
 
 Ersatz der Netze mit mindestens 40 mm Maschenweite nach den Artikeln 10
-Absatz 8 und 11 Absatz 6 durch Netze mit mindestens 44 mm Maschenweite.
+Absatz 1 und 11 Absatz 1 durch Netze mit mindestens 44 mm Maschenweite.
+
+Aufgehoben durch Ziff. I der V des UVEK vom 28. Nov. 2003, mit Wirkung seit
+1. Jan. 2004 (AS 2003 5507).
+Fassung gemäss Ziff. I der V des UVEK vom 24. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4935).
+
+923.31
+
+Im Bodensee-Obersee
 
 4 Die Massnahmen sind mit einer Geltungsdauer zu versehen; sie sind aufzuheben,
 
@@ -890,19 +919,6 @@ Beschränkungen vorbehalten.
 6 Die Kantone St. Gallen und Thurgau unterrichten die Bevollmächtigte oder den
 
 Bevollmächtigten des Bundes für die Bodenseefischerei unverzüglich über die angeordneten Massnahmen.
-23
-24
-
-12
-
-Aufgehoben durch Ziff. I der V des UVEK vom 28. Nov. 2003, mit Wirkung seit 1. Jan.
-2004 (AS 2003 5507).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 2002 (AS 2002 3952).
-
-923.31
-
-Im Bodensee-Obersee
-
 Art. 26
 
 Beifänge
@@ -933,7 +949,7 @@ die Beurteilung des Felchenbeifangs in Barschnetzen im Zeitraum vom
 durch den Sonderausschuss (Art. 25 Abs. 2) sinngemäss zur Anwendung. Wird die
 Beifangzahl von durchschnittlich 50 Felchen pro Patent und Tag überschritten, sind
 die Barschnetze durch Felchennetze (Art. 14 Abs. 1) zu ersetzen; sie sind wieder
-zuzulassen, sobald die Beifangsituation es erlaubt.25
+zuzulassen, sobald die Beifangsituation es erlaubt.28
 
 3. Kapitel: Schonbestimmungen
 Art. 27
@@ -945,19 +961,19 @@ Schonzeiten, Schonmasse und andere Schonbestimmungen
 masse:
 Fischart
 
-25
+28
 
 Schonzeit
 
 Fangmindestmass
-
-35 cm
 
 a.
 
 Blaufelchen
 
 15. Oktober–10. Januar
+
+35 cm
 
 b.
 
@@ -975,9 +991,23 @@ Aesche
 
 30 cm
 
+Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 2002 (AS 2002 3952).
+
+13
+
+923.31
+
+Fischerei
+
+Fischart
+
 d.
 
 Forellen
+
+Schonzeit
+
+Fangmindestmass
 
 15. Juli–15. September und
 1. November–10. Januar
@@ -1036,25 +1066,11 @@ l.
 
 Schleie
 
+m. Aal
+
 –
 
 20 cm
-
-Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 2002 (AS 2002 3952).
-
-13
-
-923.31
-
-Fischerei
-
-Fischart
-
-m. Aal
-
-Schonzeit
-
-Fangmindestmass
 
 –
 
@@ -1065,15 +1081,17 @@ Fangmindestmass
 Schonzeiten beginnen und enden an den angegebenen Tagen jeweils um
 12.00 Uhr.
 
-3 Als Fangmindestmass gilt der Abstand von der Kopfspitze bis zum Ende der zu-
+3 Als Fangmindestmass gilt der Abstand von der Kopfspitze bis zum Ende der
 
-sammengelegten Schwanzflosse.
+zusammengelegten Schwanzflosse.
 4 Mit Angelgeräten, Reusen und Trappnetzen gefangene untermassige oder während
 
-der Schonzeit gefangene Fische sind sofort und mit aller Sorgfalt in das Wasser zurückzuversetzen. Vorbehalten bleiben die Absätze 5 und 8 zweiter Satz.
-5 Gefangene Weissfische, für die weder Fangmindestmass noch Schonzeit festge-
+der Schonzeit gefangene Fische sind sofort und mit aller Sorgfalt in das Wasser
+zurückzuversetzen. Vorbehalten bleiben die Absätze 5 und 8 zweiter Satz.
+5 Gefangene
 
-setzt sind, sowie Kaulbarsche sind anzulanden.
+Weissfische, für die weder Fangmindestmass noch Schonzeit festgesetzt sind, sowie Kaulbarsche sind anzulanden.
+
 6 Gefangene laichreife oder kurz vor der Laichreife stehende Hechte, in der Schon-
 
 zeit gefangene laichreife Forellen sowie die Laichprodukte der während der Schonzeit gefangenen Blaufelchen, Gangfische und Sandfelchen sind der zuständigen
@@ -1086,7 +1104,7 @@ mindestmasse mitgeführt werden.
 
 Fischerin und jeder Fischer darf mit Angelgeräten pro Tag höchstens
 50 Barsche fangen. In der Zeit vom 20. Mai bis 15. Oktober sind gefangene Barsche
-über 13 cm Länge, in der übrigen Zeit alle gefangenen Barsche anzulanden.26
+über 13 cm Länge, in der übrigen Zeit alle gefangenen Barsche anzulanden.29
 
 Art. 28
 
@@ -1097,9 +1115,20 @@ Schongebiete
 deren Fischbestände aus fischereibiologischen Gründen geschont werden müssen.
 Zu diesem Zwecke kann in diesen Gebieten das Fischen während einer bestimmten
 Zeitdauer oder während des ganzen Jahres eingeschränkt oder untersagt werden.
+29
+
+14
+
+Fassung des zweiten Satzes gemäss Ziff. I der V des UVEK vom 30. Aug. 1999
+(AS 1999 2221).
+
+Im Bodensee-Obersee
+
+923.31
+
 2 Die Kantone St. Gallen und Thurgau können mit Zustimmung der Internationalen
 
-Bevollmächtigtenkonferenz Schongebiete auch auf dem Hohen See ausscheiden.27
+Bevollmächtigtenkonferenz Schongebiete auch auf dem Hohen See ausscheiden.30
 Art. 29
 
 Verwendung von Köderfischen
@@ -1108,23 +1137,7 @@ Verwendung von Köderfischen
 
 aus dem Bodensee stammen und für die weder Fangmindestmass noch Schonzeit
 festgesetzt sind.
-2 Es ist verboten, lebende Köderfische zu verwenden.28
-
-26
-27
-28
-
-14
-
-Fassung des zweiten Satzes gemäss Ziff. I der V des UVEK vom 30. Aug. 1999
-(AS 1999 2221).
-Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
-Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2003
-(AS 2001 3581).
-
-Im Bodensee-Obersee
-
-923.31
+2 Es ist verboten, lebende Köderfische zu verwenden.31
 
 4. Kapitel: Vollzug
 Art. 30
@@ -1162,7 +1175,20 @@ oder der Fischende angehört.
 
 sind verpflichtet, der Fischereiaufsicht die Kontrolle gefangener Fische zu gestatten,
 Auskünfte über die Herkunft der Fische zu erteilen und entsprechende Belege vorzuweisen.
+
+30
+31
+
+Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
+Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2003
+(AS 2001 3581).
+
+15
+
+923.31
 Art. 31
+
+Fischerei
 
 Besatz- und Fangstatistik
 
@@ -1175,20 +1201,16 @@ mitzuteilen.
 
 Gewicht jeweils am gleichen Tag in das dafür vorgesehene Formular einzutragen
 und dieses jeweils bis zum fünften Tag des folgenden Monats der zuständigen
-Fischereiaufsicht abzuliefern. Die zuständige Fischereiaufsicht fasst die Monatsergebnisse aus der Berufsfischerei ihres Aufsichtskreises vierteljährlich auf dem dafür
-vorgesehenen Formular zusammen und überweist dieses bis am 10. Tag des auf das
-Quartal folgenden Monats der zuständigen kantonalen Behörde. Diese leitet die
-vierteljährliche Fangstatistik bis am 15. Tag des auf das Quartal folgenden Monats
-an das Bundesamt für Umwelt, Wald und Landschaft weiter.
-3 Wer mit der Angel fischt, führt eine Fangstatistik nach den Vorschriften der zu-
+Fischereiaufsicht abzuliefern. Die zuständige Fischereiaufsicht fasst die Monatsergebnisse aus der Berufsfischerei ihres Aufsichtskreises vierteljährlich auf dem
+dafür vorgesehenen Formular zusammen und überweist dieses bis am 10. Tag des
+auf das Quartal folgenden Monats der zuständigen kantonalen Behörde. Diese leitet
+die vierteljährliche Fangstatistik bis am 15. Tag des auf das Quartal folgenden
+Monats an das Bundesamt für Umwelt, Wald und Landschaft weiter.
+3 Wer
 
-ständigen kantonalen Behörde. Diese übermittelt die Zusammenstellung bis am
+mit der Angel fischt, führt eine Fangstatistik nach den Vorschriften der
+zuständigen kantonalen Behörde. Diese übermittelt die Zusammenstellung bis am
 31. Januar dem Bundesamt für Umwelt, Wald und Landschaft.
-15
-
-923.31
-
-Fischerei
 
 4 Das Bundesamt für Umwelt, Wald und Landschaft erstellt jährlich einen Bericht
 
@@ -1214,15 +1236,21 @@ Art. 33
 
 Bodennetze mit einer Netzhöhe von höchstens 2 m, einer Maschenweite von 42 mm
 und einer Maschenzahl von 28 (vgl. Anhang), welche vor dem 26. Juni 1996 plombiert wurden, dürfen weiter verwendet werden.
-Art. 33a29
+
+16
+
+Im Bodensee-Obersee
+
+Art. 33a32
+
+923.31
 
 Sondermassnahmen für den Fang von Hechten
 
-Bis 31. Dezember 2006 gelten für den Fang von Hechten folgende Sondermassnahmen:30
+Bis 31. Dezember 2006 gelten für den Fang von Hechten folgende Sondermassnahmen:33
 a.
 
-abweichend von Artikel 14 Absätze 2 Buchstabe c, 4 Buchstabe b und 7
-dürfen vom 1. April, 12.00 Uhr, bis 31. Mai, 12.00 Uhr, auf der Halde pro
+abweichend von Artikel 14 Absätze 2 Buchstabe c, 4 Buchstabe b und 7 dürfen vom 1. April, 12.00 Uhr, bis 31. Mai, 12.00 Uhr, auf der Halde pro
 Patent vier Hecht-/Zandernetze und vier Brachsennetze verwendet werden.
 Die Kantone St. Gallen und Thurgau sorgen dafür, dass dadurch Zanderlaichplätze nicht gefährdet werden;
 
@@ -1238,7 +1266,8 @@ abweichend von Artikel 27 Absatz 4 sind gefangene Hechte anzulanden;
 d.
 
 abweichend von Artikel 27 Absatz 6 müssen laichreife oder kurz vor der
-Laichreife stehende Hechte der zuständigen Stelle nicht zur Verfügung gestellt werden.
+Laichreife stehende Hechte der zuständigen Stelle nicht zur Verfügung
+gestellt werden.
 
 Art. 34
 
@@ -1246,20 +1275,20 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. November 1997 in Kraft.
 
-29
-30
-
-16
+32
+33
 
 Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
 Fassung gemäss Ziff. I der V des UVEK vom 28. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5507).
 
+17
+
 923.31
 
-Im Bodensee-Obersee
+Fischerei
 
-Anhang31
+Anhang34
 
 Tabelle zur Berechnung der Netzhöhe nach der Anzahl
 der Maschen
@@ -1273,7 +1302,9 @@ Netzhöhe höchstens
 
 7m
 
-31
+34
+
+18
 
 Maschenweite in mm
 
@@ -1352,11 +1383,3 @@ Anzahl der Maschen
 78
 
 Bereinigt gemäss Ziff. II der V des UVEK vom 30. Aug. 1999 (AS 1999 2221).
-
-17
-
-923.31
-
-18
-
-Fischerei
