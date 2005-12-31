@@ -4,8 +4,8 @@ sr: "0.748.127.192.68"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (avec annexe et acte final)"
 lang: "fr"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20050901-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 18 octobre 2005)
+(Etat le 25 avril 2006)
 
 La Confédération suisse, ci-après dénommée «la Suisse»,
 la Communauté européenne, ci-après dénommée «la Communauté»,
@@ -333,7 +333,10 @@ Suisse et qui concernent les autorités ou des entreprises suisses, les autorit�
 sont pleinement informées et bénéficient de la possibilité de présenter leurs observations avant qu’une décision définitive soit prise.
 Art. 20
 Toutes les questions concernant la validité des décisions prises par les institutions de
-la Communauté sur la base de leurs compétences aux termes du présent Accord relèvent de la compétence exclusive de la Cour de justice des Communautés européennes.
+la Communauté sur la base de leurs compétences aux termes du présent Accord relèvent de la compétence exclusive de la Cour de justice des Communautés européennes2.
+2
+
+CJCE
 
 7
 
@@ -374,7 +377,6 @@ formalité. Si à l’expiration d’une période de douze mois après l’adopt
 mutatis mutandis.
 5. Sans préjudice du par. 2, si le Comité mixte ne peut prendre une décision sur une
 question qui lui a été soumise dans les six mois qui suivent la date de la saisine, les
-
 8
 
 Transport aérien - Ac. avec la CE
@@ -523,12 +525,12 @@ procédures qui leur sont propres. Il entrera en vigueur le premier jour du deux
 mois suivant la dernière notification du dépôt des instruments de ratification ou
 d’approbation de tous les sept accords suivants:
 
-2
 3
 4
 5
 6
 7
+8
 
 12
 
@@ -538,35 +540,35 @@ Accord sur le transport aérien;
 
 –
 
-Accord sur la libre circulation des personnes2;
+Accord sur la libre circulation des personnes3;
 
 –
 
 Accord sur le transport de marchandises et de voyageurs par rail et par
-route3;
+route4;
 
 –
 
-Accord relatif aux échanges de produits agricoles4;
+Accord relatif aux échanges de produits agricoles5;
 
 –
 
-Accord sur la reconnaissance mutuelle en matière d’évaluation de la conformité5;
+Accord sur la reconnaissance mutuelle en matière d’évaluation de la conformité6;
 
 –
 
-Accord sur certains aspects relatifs aux marchés publics6;
+Accord sur certains aspects relatifs aux marchés publics7;
 
 –
 
-Accord sur la coopération scientifique et technologique7.
+Accord sur la coopération scientifique et technologique8.
 
 RS 0.142.112.681
 RS 0.740.72
 RS 0.916.026.81
 RS 0.946.526.81
 RS 0.172.052.68
-RS 0.420.513.1
+[RO 2002 1998]
 
 Transport aérien - Ac. avec la CE
 
@@ -601,11 +603,11 @@ Hans van den Broek
 
 Aviation
 
-Annexe8
+Annexe9
 Aux fins du présent Accord:
 –
 
-Dans tous les cas où les actes auxquels il est fait référence dans la présente
+dans tous les cas où les actes auxquels il est fait référence dans la présente
 annexe mentionnent les Etats membres de la Communauté européenne ou
 l’exigence d’un lien de rattachement avec ceux-ci, ces mentions sont réputées, aux fins de l’accord, renvoyer également à la Suisse ou à l’exigence
 d’un lien identique de rattachement avec celle-ci;
@@ -631,24 +633,29 @@ Règlement du Conseil du 23 juillet 1992 concernant l’accès des transporteurs
 communautaires aux liaisons aériennes intracommunautaires.
 (Art. 1–10, 12–15)
 (Les annexes seront modifiées afin d’y intégrer les aéroports suisses.)
-No 2409/92
-Règlement du 23 juillet 1992 sur les tarifs passagers et de fret aérien.
-(Art. 1–11)
-
-8
+(Les modifications de l’annexe I, issues de l’annexe II, chap. 8 (Politique des transports), section G (Transport aérien), numéro 1 de l’acte relatif aux conditions
+d’adhésion de la République tchèque, de la République d’Estonie, de la République
+de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la
+République de Slovénie et de la République slovaque, et aux adaptations des traités
+sur lesquels est fondée l’Union européenne, sont applicables).
+9
 
 14
 
 Mise à jour selon les art. 1 à 3 de la D no 1/2004 du Comité des transports aériens
 communauté/Suisse du 6 avril 2004 (RO 2004 2895), les art. 1 et 2 des D no 3/2004 du
-Comité des transports aériens Communauté/Suisse du 22 avril 2004 (RO 2004 2899) et
-n° 1/2005 du Comité des transports aériens du 12 juillet 2005, en vigueur pour la Suisse
-depuis le 1er sept. 2005 (RO 2005 4767).
+Comité des transports aériens Communauté/Suisse du 22 avril 2004 (RO 2004 2899),
+n° 1/2005 du Comité des transports aériens du 12 juillet 2005 (RO 2005 4767) et les
+art. 1 à 3 de la D no 2/2005 du Comité des transports aériens Communauté/Suisse du
+25 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2006 1413).
 
 Transport aérien - Ac. avec la CE
 
 0.748.127.192.68
 
+No 2409/92
+Règlement du 23 juillet 1992 sur les tarifs passagers et de fret aérien.
+(Art. 1–11)
 No 295/91
 Règlement du Conseil du 4 février 1991 établissant des règles communes relatives à
 un système de compensation pour refus d’embarquement dans les transports aériens
@@ -662,12 +669,18 @@ l’utilisation de systèmes informatisés de réservation, tel que modifié par
 N° 2002/30
 Directive du Parlement européen et du Conseil du 26 mars 2002 relative à
 l’établissement de règles et procédures concernant l’introduction de restrictions
-d’exploitation liées au bruit dans les aéroports de la Communauté (art. 1–12, 14–18)
+d’exploitation liées au bruit dans les aéroports de la Communauté
+(Art. 1–12, 14–18)
 Aux fins de l’accord, il convient d’entendre les dispositions de la directive avec
 l’adaptation suivante:
 La Suisse applique la directive après une période transitoire d’une longueur égale à
 celle du délai de mise en œuvre prévu par la directive pour les États membres de la
 Communauté.
+(Les modifications de l’annexe I, issues de l’annexe II, chap. 8 (Politique des transports), section G (Transport aérien), numéro 2 de l’acte relatif aux conditions
+d’adhésion de la République tchèque, de la République d’Estonie, de la République
+de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la
+République de Slovénie et de la République slovaque, et aux adaptations des traités
+sur lesquels est fondée l’Union européenne, sont applicables).
 N° 2000/79
 Directive du Conseil du 27 novembre 2000 concernant la mise en œuvre de l’accord
 européen relatif à l’aménagement du temps de travail du personnel mobile dans
@@ -675,15 +688,6 @@ l’aviation civile, conclu par l’Association des compagnies européennes de n
 l’Association européenne des personnels navigants techniques (ECA), l’Association
 européenne des compagnies d’aviation des régions d’Europe (ERA) et l’Association
 internationale des charters aériens (AICA)
-Aux fins de l’accord, il convient d’entendre les dispositions de la directive avec
-l’adaptation suivante:
-La Suisse applique la directive après une période transitoire d’une longueur égale à
-celle du délai de mise en œuvre prévu par la directive pour les États membres de la
-Communauté.
-N° 93/104
-Directive 93/104/CE du Conseil, du 23 novembre 1993, concernant certains aspects
-de l’aménagement du temps de travail, modifiée par la directive 2000/34/CE du
-25 juin 2002.
 Aux fins de l’accord, il convient d’entendre les dispositions de la directive avec
 l’adaptation suivante:
 
@@ -696,6 +700,28 @@ Aviation
 La Suisse applique la directive après une période transitoire d’une longueur égale à
 celle du délai de mise en œuvre prévu par la directive pour les États membres de la
 Communauté.
+N° 93/104
+Directive 93/104/CE du Conseil, du 23 novembre 1993, concernant certains aspects
+de l’aménagement du temps de travail, modifiée par la directive 2000/34/CE du
+25 juin 2002.
+Aux fins de l’accord, il convient d’entendre les dispositions de la directive avec
+l’adaptation suivante:
+La Suisse applique la directive après une période transitoire d’une longueur égale à
+celle du délai de mise en œuvre prévu par la directive pour les États membres de la
+Communauté.
+No 437/2003
+Règlement (CE) no 437/2003 du Parlement européen et du Conseil du 27 février
+2003 sur les données statistiques relatives au transport de passagers, de fret et de
+courrier par voie aérienne
+No 1358/2003
+Règlement (CE) no 1358/2003 de la Commission du 31 juillet 2003 concernant la
+mise en oeuvre du règlement (CE) no 437/2003 du Parlement européen et du Conseil
+sur les données statistiques relatives au transport de passagers, de fret et de courrier
+par voie aérienne et modifiant les annexes I et II dudit règlement.
+No 785/2004
+Règlement (CE) no 785/2004 du Parlement européen et du Conseil du 21 avril 2004
+relatif aux exigences en matière d’assurance applicables aux transporteurs aériens et
+aux exploitants d’aéronefs.
 No 80/51
 Directive du Conseil du 20 décembre 1979 relative à la limitation des émissions sonores des aéronefs subsoniques, telle que modifiée par la directive 83/206/CEE.
 (Art. 1–9)
@@ -707,6 +733,13 @@ No 92/14
 Directive du Conseil du 2 mars 1992 relative à la limitation de l’exploitation des
 avions relevant de l’annexe 16 de la convention relative à l’aviation civile internationale, volume 1, chap. 2, partie II, deuxième édition (1988).
 (Art. 1–11)
+
+16
+
+Transport aérien - Ac. avec la CE
+
+0.748.127.192.68
+
 No 91/670
 Directive du Conseil du 16 décembre 1991 sur l’acceptation mutuelle des licences
 du personnel pour exercer des fonctions dans l’aviation civile.
@@ -723,12 +756,6 @@ No 2027/97
 Règlement du Conseil du 9 octobre 1997 relatif à la responsabilité des transporteurs
 aériens en cas d’accident.
 (Art. 1–8)
-
-16
-
-Transport aérien - Ac. avec la CE
-
-0.748.127.192.68
 
 2. Règles de concurrence
 Toute référence dans les textes suivants aux art. 81 et 82 du traité est interprétée
@@ -748,6 +775,13 @@ No 3385/94
 Règlement de la Commission du 21 décembre 1994 concernant la forme, la teneur et
 les autres modalités des demandes et notifications présentées en application du règlement no 17 du Conseil.
 (Art. 1–5)
+
+17
+
+0.748.127.192.68
+
+Aviation
+
 No 99/63
 Règlement de la Commission du 25 juillet 1963 relatif aux auditions prévues à
 l’art. 19, par. 1 et 2, du règlement no 17 du Conseil.
@@ -761,13 +795,6 @@ Règlement du Conseil du 14 décembre 1987 déterminant les modalités d’appli
 des règles de concurrence applicables aux entreprises de transports aériens, tel que
 modifié par le règlement n° 1284/91 du Conseil du 14 mai 1991 (art. 1) et par le règlement n° 2410/92 du Conseil du 23 juillet 1992 (art. 1).
 (Art. 1–7, 8, par. 1 et 2, 9–11, 12, par. 2, 4, 5, 13, par. 1, 2, 14–19)
-
-17
-
-0.748.127.192.68
-
-Aviation
-
 No 3976/87
 Règlement du Conseil du 14 décembre 1987 concernant l’application de l’art. 81,
 par. 3, du traité à des catégories d’accords et de pratiques concertées dans le domaine des transports aériens, tel que modifié par le règlement n° 2344/90 du Conseil
@@ -792,6 +819,13 @@ Commission du 24 juillet 1996 (art. 1 et 2), par le règlement (CE) n° 1083/99 
 Commission du 26 mai 1999, par le règlement (CE) n° 1324/2001 du Conseil du 29
 juin 2001 et par le règlement (CE) n° 1105/2002 de la Commission du 25 juin 2002.
 (Art. 1–7)
+
+18
+
+Transport aérien - Ac. avec la CE
+
+0.748.127.192.68
+
 Aux fins de l’accord, il convient d’entendre les dispositions du règlement avec
 l’adaptation suivante:
 La Suisse applique le règlement après une période transitoire d’une longueur égale à
@@ -807,13 +841,6 @@ No 4064/89
 Règlement du Conseil du 21 décembre 1989 relatif au contrôle des opérations de
 concentration entre entreprises.
 (Art. 1–8, 9, par. 1– 8, 10–18, 19, par. 1 et 2, 20–23)
-
-18
-
-Transport aérien - Ac. avec la CE
-
-0.748.127.192.68
-
 No 1310/97
 Règlement du Conseil du 30 juin 1997 modifiant le règlement (CEE) 4064/89 relatif
 au contrôle des opérations de concentration entre entreprises.
@@ -834,6 +861,13 @@ Conseil relatif au contrôle des opérations de concentration entre entreprises.
 N° 2842/98
 Règlement (CE) nº 2842/98 de la Commission du 22 décembre 1998 relatif à
 l’audition dans certaines procédures fondées sur les art. 85 et 86 du traité CE.
+
+19
+
+0.748.127.192.68
+
+Aviation
+
 N° 2843/98
 Règlement (CE) nº 2843/98 de la Commission du 22 décembre 1998 concernant la
 forme, la teneur et les autres modalités des demandes et notifications prévues par les
@@ -844,21 +878,22 @@ portant application des règles de concurrence au secteur des transports.
 No 3922/91
 Règlement du Conseil du 16 décembre 1991 relatif à l’harmonisation de règles techniques et de procédures administratives dans le domaine de l’aviation civile.
 (Art. 1–3, 4, par. 2, 5–11, 13)
-
-19
-
-0.748.127.192.68
-
-Aviation
-
 No 93/65
 Directive du Conseil du 19 juillet 1993 relative à la définition et à l’utilisation de
 spécifications techniques compatibles pour l’acquisition d’équipements et de systèmes pour la gestion du trafic aérien.
 (Art. 1–5, 7–10)
 (Cette annexe doit être modifiée pour inclure «Swisscontrol» et toute autre organisation suisse visée à l’art. 5.)
+(Les modifications de l’annexe I, issues de l’annexe II, chapitre 8 (Politique des
+transports), section G (Transport aérien), numéro 2 de l’acte relatif aux conditions
+d’adhésion de la République tchèque, de la République d’Estonie, de la République
+de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la
+République de Slovénie et de la République slovaque, et aux adaptations des traités
+sur lesquels est fondée l’Union européenne, sont applicables).
 No 97/15
-Directive de la Commission du 25 mars 1997 portant adoption de normes Eurocontrol et modification de la directive 93/65/CEE du Conseil relative à la définition et à
-l’utilisation de spécifications techniques compatibles pour l’acquisition d’équipements et de systèmes pour la gestion du trafic aérien.
+Directive de la Commission du 25 mars 1997 portant adoption de normes
+Eurocontrol et modification de la directive 93/65/CEE du Conseil relative à la
+définition et à l’utilisation de spécifications techniques compatibles pour
+l’acquisition d’équipements et de systèmes pour la gestion du trafic aérien.
 (Art. 1–4, 6)
 
 4. Sécurité aérienne
@@ -866,6 +901,17 @@ No 94/56/CE
 Directive du Conseil du 21 novembre 1994 établissant les principes fondamentaux
 régissant les enquêtes sur les accidents et les incidents dans l’aviation civile.
 (Art. 1–13)
+
+20
+
+Transport aérien - Ac. avec la CE
+
+0.748.127.192.68
+
+No 36/2004
+Directive 2004/36/CE du Parlement européen et du Conseil du 21 avril 2004
+concernant la sécurité des aéronefs des pays tiers empruntant les aéroports communautaires
+(Art. 1 à 9 et 11 à 14)
 
 5. Sûreté aérienne
 N° 2320/2002
@@ -881,13 +927,6 @@ N° 1217/2003
 Règlement (CE) de la Commission, du 4 juillet 2003, arrêtant les spécifications
 communes des programmes nationaux de contrôle de la qualité en matière de sûreté
 de l’aviation civile.
-
-20
-
-Transport aérien - Ac. avec la CE
-
-0.748.127.192.68
-
 N° 1486/2003
 Règlement (CE) de la Commission, du 22 août 2003, définissant les modalités des
 inspections effectuées par la Commission dans le domaine de la sûreté de l’aviation
@@ -897,6 +936,12 @@ N° 1138/2004
 Règlement (CE) de la Commission, du 21 juin 2004, établissant une définition
 commune des parties critiques des zones de sûreté à accès réglementé dans les aéroports.
 
+21
+
+0.748.127.192.68
+
+Aviation
+
 6. Divers
 No 90/314
 Directive du Conseil du 13 juin 1990 concernant les voyages, vacances et circuits à
@@ -905,12 +950,6 @@ forfait.
 No 93/13
 Directive du Conseil du 5 avril 1993 concernant les clauses abusives dans les contrats conclus avec les consommateurs.
 (Art. 1–11)
-
-21
-
-0.748.127.192.68
-
-Aviation
 
 Acte final
 
@@ -956,7 +995,7 @@ Déclaration commune
 relative à de futures négociations additionnelles
 La Confédération suisse et la Communauté européenne déclarent leur intention
 d’engager des négociations en vue de conclure des accords dans les domaines
-d’intérêt commun tels que la mise à jour du Protocole 29 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
+d’intérêt commun tels que la mise à jour du Protocole 210 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
 pour la formation, la jeunesse, les médias, les statistiques et l’environnement. Ces
 négociations devraient être préparées rapidement après la conclusion des négociations bilatérales actuelles.
 
@@ -988,10 +1027,10 @@ votes.
 En ce qui concerne les autres comités traitant des domaines couverts par les présents
 Accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit
 l’applique par équivalence, la Commission consultera les experts de la Suisse selon
-la formule de l’art. 100 de l’accord EEE10.
+la formule de l’art. 100 de l’accord EEE11.
 
-9
 10
+11
 
 RS 0.632.401.2
 FF 1992 IV 655
