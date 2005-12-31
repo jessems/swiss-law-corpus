@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.04"
 title: "Règlement fixant le tarif des prestations fournies par les Hôpitaux universitaires de Genève aux assurés selon la loi fédérale sur l'assurance-maladie en cas d'hospitalisation en division commune (régime sans convention)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/170609/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/170610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30962"
 format: "pdf"
 ---
@@ -33,8 +33,8 @@ arrête :
 Chapitre I Dispositions générales
 Art. 1 Principes
 1 Le présent règlement a pour objet de fixer le tarif des prestations fournies par les Hôpitaux universitaires de Genève en cas de régime sans convention.
-2 Le tarif vise les prestations fournies aux assurés hospitalisés en division commune, pour plus de 24 heures pour des traitements ou des soins au sens de l'article 39 de la loi fédérale,
-sous réserve de celles énoncées à l'article 5.
+2 Le tarif vise les prestations fournies aux assurés hospitalisés en division commune, en hospitalisation de jour (HDJ) ou au centre de thérapie brève (CTB) au sein des Hôpitaux
+universitaires de Genève pour des traitements ou des soins au sens de l'article 39 de la loi fédérale, sous réserve de celles énoncées à l'article 5. (3)
 3 Les Hôpitaux universitaires de Genève veillent au caractère économique du traitement administré et assument une prise en charge conforme à l'intérêt des assurés et au but du
 traitement.
 Art. 2 Définitions
@@ -102,32 +102,34 @@ Forfait d'examens applicable une fois par séjour
 630 F
 
 Lorsqu'une réadmission à date déterminée est fixée dans les 15 jours qui suivent une sortie des Hôpitaux universitaires de Genève, le forfait d'examens n'est pas facturé à nouveau.
-Art. 14(2) Forfaits journaliers hospitaliers et semi-hospitaliers des Hôpitaux universitaires de Genève
+Art. 14(3) Forfaits journaliers hospitaliers et semi-hospitaliers des Hôpitaux universitaires de Genève
 Forfaits
 
 Résidents
 
 Hôpital Cantonal
-dès le 1 er jour
 
 Forfaits
 
 Confédérés
 
 Hôpital Cantonal
-472 F dès le 1 er jour
-
-Gériatrie et Cesco
-
-1 225 F
-
-Gériatrie et Cesco
 
 dès le 1 er jour
 
-315 F dès le 1 er jour
+495 F dès le 1 er jour
 
-709 F
+Gériatrie et Cesco
+
+1 310 F
+
+Gériatrie et Cesco
+
+dès le 1er jour
+
+327 F dès le 1 er jour
+
+715 F
 
 Poliger
 
@@ -141,9 +143,7 @@ HDJdès le 181 ème jour
 
 222 F
 
-CTB/HDJdu 1 er au 30 ème jour
-CTB/HDJdu 31ème au 180 ème jour
-CTB/HDJdès le 181 ème jour
+HDJ (dès le 1 er jour)
 
 460 F
 
@@ -151,15 +151,20 @@ CTB/HDJdès le 181 ème jour
 200 F
 
 Psychiatrie
-dès le 1 er jour
-
-HDJ (dès le 1 er jour)
 
 Psychiatrie
+
+dès le 1 er jour
+
 372 F dès le 1 er jour
+
+CTB/HDJdu 1 er au 30 ème jour
+CTB/HDJdu 31ème au 180 ème jour
+CTB/HDJdès le 181 ème jour
+
 223 F
 
-926 F
+850 F
 
 CTB/HDJdès le 1 er jour
 
@@ -170,14 +175,14 @@ CTB/HDJdès le 1 er jour
 
 Loëx
 
-285 F Loëx
+314 F Loëx
 
 Petit Beaulieu
 
-429 F Petit Beaulieu
+501 F Petit Beaulieu
 
-699 F
-1 059 F
+700 F
+1 120 F
 
 Art. 15 Soins des nouveau-nés en bonne santé
 Résidents Confédérés
@@ -188,7 +193,7 @@ néonatologie avec son jumeau malade :
 
 60 F
 
-Art. 16 Suppléments ou prestations spéciales
+Art. 16(3) Suppléments ou prestations spéciales
 Liste des prestations spéciales
 
 Résidents
@@ -205,11 +210,12 @@ Les prestations énumérées ci-après sont facturées en sus du forfait journal
 prestations différentes sont cumulables durant le même séjour.
 Liste des prestations spéciales
 
-Résidents Confédérés
+Résidents
+
+Confédérés
 
 II. Suppléments par jour
 Grands brûlés (en plus des soins intensifs)
-
 600 F
 
 1 200 F
@@ -246,31 +252,13 @@ Soins intensifs
 
 III. Suppléments par séjour
 
-Liste des prestations spéciales
-
-Résidents
-
-Confédérés
-
+IV. Suppléments par prestation
 Angioplastie percutanée transluminale (PTA)
-
 3 650 F
 
 7 300 F
 
-Cathéter d'ablation d'électrophysiologie
-
-550 F
-
-1 100 F
-
-Chirurgie cardiaque avec implant (y.c. valves)
-
-13 650 F
-
-27 300 F
-
-Chirurgie cardiaque sans implant (+CEC)
+Chirurgie cardiaque (+ CEC)
 
 10 850 F
 
@@ -282,13 +270,11 @@ Coronaro-ventriculographie
 
 5 100 F
 
-Craniotomie
+Crâniotomie
 
 7 400 F
 
 14 800 F
-
-IV. Suppléments par prestation
 
 Culture de peau (par 40 cm 2 )
 Dialyses
@@ -301,24 +287,18 @@ selon SVK
 
 selon SVK
 
-Dilatation périphérique et pose de stents
-
-4 550 F
-
-9 100 F
-
 Exérèse tumorale et reconstruction faciale
-
 20 700 F
-
-41 400 F
-
 Facteur VII, facteur VIII et autres facteurs combinés (feiba)
 
-prix selon la LS prix selon la LS
+prix selon
+la LS
+
+41 400 F
+prix selon
+la LS
 
 Fibre laser pour la prostate, vessie, urètre
-
 500 F
 
 1 000 F
@@ -341,21 +321,17 @@ Hépatectomie partielle
 
 18 000 F
 
-Intervention stéréotaxique neurochirurgicale et opération d'anévrisme
-
 4 400 F
 
 8 800 F
+
+Intervention stéréotaxique neurochirurgicale et opération d'anévrisme
 
 IRM
 
 400 F
 
 800 F
-
-Liste des prestations spéciales
-
-Résidents Confédérés
 
 Lithotripsie
 
@@ -370,7 +346,6 @@ Néphrectomie
 20 900 F
 
 Pneumonectomie et lobectomie pulmonaire
-
 7 300 F
 
 14 600 F
@@ -381,49 +356,17 @@ Pontage coronarien
 
 17 000 F
 
-Pose de défibrillateur permanent ou remplacement 28 650 F
-
-57 300 F
-
-Pose d'endo-prothèse vasculaire
-
-7 250 F
-
-Pose de filtre cave
-
-3 900 F
-
-7 800 F
-
-Pose de pacemaker permanent ou remplacement
-
-6 850 F
-
-13 700 F
-
 PTCA avec dilatation
 
 3 750 F
 
 7 500 F
 
-PTCA avec dilatation et pose de stents
-
-5 150 F
-
-10 300 F
-
 Résection oesophagienne
 
 18 400 F
 
 36 800 F
-
-Stents urétraux, prostatiques
-
-1 750 F
-
-3 500 F
 
 Thrombectomie
 
@@ -443,117 +386,33 @@ Thyroïdectomie
 
 7 500 F
 
+5 000 F
+
+10 000 F
+
 TIPS (Transjugular Intra-hepatic Stent Shunt)
-
-5 000 F
-
-10 000 F
-
-Liste des prestations spéciales
-
-14 500 F
-
-Résidents Confédérés
-
-V. Suppléments par implant posé
-Anévrisme aortique avec prothèse vasculaire
-
-675 F
-
-1 350 F
-
-Electrode pour l'épilepsie (par électrode)
-
-1 000 F
-
-2 000 F
-
-Implant colonne
-
-1 650 F
-
-3 300 F
-
-Pompe implantable
-
-6 500 F
-
-13 000 F
-
-Prothèse fémorale
-
-550 F
-
-1 100 F
-
-Pontage fémoral et prothèse vasculaire
-
-910 F
-
-1 820 F
-
-Prothèse du genou
-
-2 450 F
-
-4 900 F
-
-Prothèse totale de hanche
-
-1 550 F
-
-3 100 F
-
-Prothèse mammaire
-
-750 F
-
-1 500 F
-
-Stimulateur médullaire, implantation de batterie
-
-5 000 F
-
-10 000 F
-
-Stimulateur médullaire, implantation d'électrode
-
-1 000 F
-
-2 000 F
-
-Implant cochléaire
-
-29 800 F
-
-29 800 F
-
-Liste des prestations spéciales
-
-Résidents
-
-Confédérés
-
-VI. Règle relative au matériel d'implant (1)
+V. Règle relative au matériel d'implant
 Matériel d'implantation
 
-Prix d'achat plus 10% Prix d'achat plus 10%
+Prix d'achat plus 10% Prix d'achat
+plus 10%
 
-Matériel à usage unique d'un prix facturable supérieur à 500 F Prix d'achat plus 10% Prix d'achat plus 10%
-Liste des prestations spéciales
+Matériel à usage unique d'un prix facturable supérieur à 500 F
 
-Résidents Confédérés
+Prix d'achat plus 10% Prix d'achat
+plus 10%
 
-VII.Evaluation préchirurgicale épilepsie(2)
+VI. Evaluation préchirurgicale épilepsie
 PHASE I enfant
 
 1 330 F
+
+2 660 F
 
 PHASE I adulte
 
 1 580 F
 
-2 660 F
 3 160 F
 
 PHASE II électrodes profondes
@@ -596,7 +455,7 @@ Intitulé
 J 3 05.04
 
 R fixant le tarif des prestations fournies par les Hôpitaux universitaires de Genève aux assurés selon la loi
-fédérale sur l’assurance-maladie en cas d’hospitalisation en division commune (régime sans convention)
+fédérale sur l'assurance-maladie en cas d'hospitalisation en division commune (régime sans convention)
 
 Date
 d'adoption
@@ -609,8 +468,8 @@ vigueur
 Modifications :
 1. n.t. : intitulé du règlement, 5/4, 11/2, 14, 16 point VI
 2. n. : 16 point VII; n.t. : 14
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : 1/2, 14, 16
 
 07.04.2004 01.01.2004
 23.03.2005 01.01.2005
+21.06.2006 01.01.2006
