@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778"
 title: "Ordonnance du 13 novembre 1985 sur les déductions admises fiscalement pour les cotisations versées à des formes reconnues de prévoyance (OPP 3)"
 short: "OPP 3"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20050101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ reconnues de prévoyance
 831.461.3
 
 (OPP 3)
-du 13 novembre 1985 (Etat le 23 novembre 2004)
+du 13 novembre 1985 (Etat le 30 août 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 82, al. 2, de la loi fédérale du 25 juin 1982 sur la prévoyance
@@ -98,9 +98,12 @@ de plusieurs enfants communs,
 3. les parents,
 4. les frères et sœurs,
 5. les autres héritiers.
-2 Le preneur de prévoyance a le droit de modifier l’ordre des bénéficiaires selon le
+2 Le preneur de prévoyance peut désigner un ou plusieurs bénéficiaires parmi les
 
-l’al 1, let. b, ch. 3 à 5, et de préciser les droits de chacune de ces personnes.
+personnes mentionnées à l’al. 1, let. b, ch. 2 et préciser leurs droits.5
+3 Le preneur de prévoyance a le droit de modifier l’ordre des bénéficiaires selon
+
+l’al. 1, let. b, ch. 3 à 5, et de préciser leurs droits.6
 Art. 3
 
 Versement des prestations
@@ -108,8 +111,8 @@ Versement des prestations
 1 Les prestations de vieillesse peuvent être versées au plus tôt cinq ans avant que
 
 l’assuré n’atteigne l’âge ordinaire de la retraite de l’AVS (art. 21, al. 1, de la LF du
-20 déc. 1946 sur l’assurance-vieillesse et survivants, LAVS5). Elles sont échues au
-plus tard lorsque l’assuré atteint l’âge ordinaire de la retraite de l’AVS.6
+20 déc. 1946 sur l’assurance-vieillesse et survivants, LAVS7). Elles sont échues au
+plus tard lorsque l’assuré atteint l’âge ordinaire de la retraite de l’AVS.8
 2 Le versement anticipé des prestations de vieillesse est possible lorsque le rapport
 
 de prévoyance est résilié pour l’une des raisons suivantes:
@@ -136,23 +139,21 @@ c.
 
 le preneur de prévoyance change d’activité lucrative indépendante;
 
-d.7
-
-l’institution de prévoyance est tenue, conformément à l’art. 5 de la loi fédérale du 17 décembre 1993 sur le libre passage8, de s’acquitter de son obligation par un versement en espèces.
-
-Nouvelle teneur selon le ch. 4 de l'annexe à l'O du 27 oct. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4643).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 10 juin 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 4279).
+Introduit par le ch. 2 de l’annexe à l’O du 10 juin 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 4279).
 RS 831.10
 Nouvelle teneur selon le ch. I de l’O du 21 fév. 2001, en vigueur depuis le 1er janv. 2001
 (RO 2001 1068). Voir aussi la disp. fin. de cette modification, à la fin du présent texte.
-Nouvelle teneur selon l’art. 22 ch. 2 de l’O du 3 oct. 1994 sur le libre passage, en vigueur
-depuis le 1er janv. 1995 (RS 831.425).
-RS 831.42
 
 831.461.3
 
 OPP 3
 
+d.9 l’institution de prévoyance est tenue, conformément à l’art. 5 de la loi fédérale du 17 décembre 1993 sur le libre passage10, de s’acquitter de son obligation par un versement en espèces.
 3 La prestation de vieillesse peut, en outre, être versée par anticipation pour:
 
 a.
@@ -166,12 +167,12 @@ besoins;
 
 c.
 
-rembourser des prêts hypothécaires.9
+rembourser des prêts hypothécaires.11
 
-4 Un tel versement ne peut être demandé que tous les cinq ans.10
+4 Un tel versement ne peut être demandé que tous les cinq ans.12
 5 Les notions de propriété du logement, de participations et de propres besoins sont
 définies aux art. 2 à 4 de l’ordonnance du 3 octobre 1994 sur l’encouragement à la
-propriété du logement au moyen de la prévoyance professionnelle11.12
+propriété du logement au moyen de la prévoyance professionnelle13.14
 
 Art. 4
 
@@ -179,36 +180,36 @@ Cession, mise en gage et compensation
 
 1 L’art. 39 LPP s’applique par analogie à la cession, à la mise en gage et à la com-
 
-pensation des droits aux prestations.13
-2 L’art. 30b LPP, l’art. 331d du code des obligations14 ainsi que les art. 8 à 10 de
+pensation des droits aux prestations.15
+2 L’art. 30b LPP, l’art. 331d du code des obligations16 ainsi que les art. 8 à 10 de
 
 l’ordonnance du 3 octobre 1994 sur l’encouragement à la propriété du logement au
-moyen de la prévoyance professionnelle15 s’appliquent par analogie à la mise en
+moyen de la prévoyance professionnelle17 s’appliquent par analogie à la mise en
 gage du capital de prévoyance ou des droits aux prestations de prévoyance pour la
-propriété du logement de la personne assurée.16
+propriété du logement de la personne assurée.18
 3 En cas de dissolution du régime matrimonial pour une cause autre que le décès, la
 
 totalité ou une partie des droits aux prestations de vieillesse peut être cédée par le
 preneur de prévoyance à son conjoint ou être attribuée à ce dernier par le juge. Sous
 réserve de l’art. 3, l’institution du preneur de prévoyance doit verser le montant à
-transférer à l’institution au sens de l’art. 1, al. 1, indiquée par le conjoint ou à une
-institution de prévoyance.17
-
 9
-
 10
-
 11
+
 12
 
 13
-
 14
+
 15
+
 16
-
 17
+18
 
+Nouvelle teneur selon l’art. 22 ch. 2 de l’O du 3 oct. 1994 sur le libre passage, en vigueur
+depuis le 1er janv. 1995 (RS 831.425).
+RS 831.42
 Introduit par le ch. I de l’O du 18 sept. 1989 (RO 1989 1903). Nouvelle teneur selon
 l’art. 20 de l’O du 3 oct. 1994 sur l’encouragement à la propriété du logement au moyen
 de la prévoyance professionnelle, en vigueur depuis le 1er janv. 1995 (RS 831.411).
@@ -227,27 +228,29 @@ RS 831.411
 Introduit par l’art. 20 de l’O du 3 oct. 1994 sur l’encouragement à la propriété du
 logement au moyen de la prévoyance professionnelle, en vigueur depuis le 1er janv. 1995
 (RS 831.411).
-Introduit par le ch. I de l’O du 9 déc. 1996 (RO 1996 3455).
 
 3
 
 831.461.3
-Art. 5
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
+
+transférer à l’institution au sens de l’art. 1, al. 1, indiquée par le conjoint ou à une
+institution de prévoyance.19
+Art. 5
 
 Dispositions en matière de placement
 
 1 Les fonds accumulés à titre de convention de prévoyance liée ne peuvent être pla-
 
-cés qu’auprès ou par l’intermédiaire d’une banque régie par la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne18.
+cés qu’auprès ou par l’intermédiaire d’une banque régie par la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne20.
 2 Les placements faits par une fondation bancaire en son propre nom auprès d’une
 
 banque sont considérés comme dépôts d’épargne, au sens de la loi fédérale sur les
 banques et les caisses d’épargne, de chacun des preneurs de prévoyance.
 3 L’art. 71, al. 1, LPP et les art. 49 à 60 de l’ordonnance du 18 avril 1984 sur la
 
-prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)19 s’appliquent
+prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)21 s’appliquent
 aux placements. Les limites prévues à l’art. 54, let. b, OPP 2 ne s’appliquent toutefois pas à l’octroi et à la reprise de prêts hypothécaires destinés à financer la propriété d’un logement pour les propres besoins du preneur de prévoyance.
 
 Section 2
@@ -270,26 +273,27 @@ Déduction des cotisations
 pôts directs de la Confédération, des cantons et des communes, leurs cotisations versées à des formes reconnues de prévoyance dans la mesure suivante:
 a.
 
-par année, jusqu’à 8 pour cent du montant-limite supérieur fixé à l’art. 8,
-al. 1, LPP, s’ils sont affiliés à une institution de prévoyance au sens de l’art.
-80 LPP;
+par année, jusqu’à 8 % du montant-limite supérieur fixé à l’art. 8, al. 1, LPP,
+s’ils sont affiliés à une institution de prévoyance au sens de l’art. 80 LPP;
 
 b.
 
-par année, jusqu’à 20 pour cent du revenu provenant d’une activité lucrative,
-mais au maximum jusqu’à 40 pour cent du montant-limite supérieur fixé à
-l’art. 8, al. 1, LPP, s’ils ne sont pas affiliés à une institution de prévoyance
-au sens de l’art. 80 LPP.
+par année, jusqu’à 20 % du revenu provenant d’une activité lucrative, mais
+au maximum jusqu’à 40 % du montant-limite supérieur fixé à l’art. 8, al. 1,
+LPP, s’ils ne sont pas affiliés à une institution de prévoyance au sens de
+l’art. 80 LPP.
 
 2 Lorsque les deux époux exercent une activité lucrative et versent des cotisations à
 
 une forme reconnue de prévoyance, ils peuvent prétendre ces déductions pour chacun d’eux.
 
-18
 19
+20
+21
 
 4
 
+Introduit par le ch. I de l’O du 9 déc. 1996 (RO 1996 3455).
 RS 952.0
 RS 831.441.1
 
@@ -299,10 +303,10 @@ OPP 3
 
 3 Les cotisations à des formes reconnues de prévoyance peuvent être versées au plus
 
-tard jusqu’à l’âge ordinaire de la retraite de l’AVS (art. 21, al. 1, LAVS20).21
+tard jusqu’à l’âge ordinaire de la retraite de l’AVS (art. 21, al. 1, LAVS22).23
 4 Au cours de l’année civile où il atteint l’âge ordinaire de la retraite, l’assuré peut
 
-verser la totalité de la cotisation.22
+verser la totalité de la cotisation.24
 Art. 8
 
 Obligation d’attester
@@ -317,15 +321,15 @@ Art. 9
 1 La présente ordonnance, l’art. 6 excepté, entre en vigueur le 1er janvier 1987.
 2 L’art. 6 prend effet le 1er janvier 1985.
 
-Disposition finale de la modification du 21 février 200123
+Disposition finale de la modification du 21 février 200125
 Les femmes nées en 1944, 1945 et 1946 peuvent percevoir les prestations de vieillesse au plus tôt six ans avant d’atteindre l’âge ordinaire de la retraite de l’AVS
-(art. 21, al. 1, LAVS24).
+(art. 21, al. 1, LAVS26).
 
-20
-21
 22
 23
 24
+25
+26
 
 RS 831.10
 Introduit par le ch. I de l’O du 21 fév. 2001, en vigueur depuis le 1er janv. 2001
