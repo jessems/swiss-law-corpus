@@ -1,0 +1,251 @@
+---
+jurisdiction: "NE"
+number: "213.221.1"
+title: "Arrêté concernant le recouvrement et l'avance des contributions d'entretien"
+lang: "fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/62499/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/11815"
+format: "pdf"
+---
+
+213.221.1
+8
+juin
+1998
+
+Arrêté
+concernant le recouvrement et l'avance
+des contributions d'entretien (ARACE)
+
+Tiré à part
+er
+du 1 janvier 2006
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi sur le recouvrement et l'avance des contributions d'entretien, du
+19 juin 19781);
+sur la proposition du conseiller d'Etat, chef du Département des finances et
+des affaires sociales,
+arrête:
+
+Principe
+
+Article premier L'office de recouvrement et d'avance des contributions
+d'entretien, ci-après dénommé "l'office", est à disposition des personnes
+domiciliées dans le canton qui ne peuvent obtenir régulièrement le
+paiement des contributions d'entretien auxquelles elles ont droit.
+
+Attribution
+
+Art. 2
+
+1
+
+L'office a les attributions suivantes:
+
+a) il renseigne les requérants sur leurs droits et les démarches à
+entreprendre pour les faire valoir;
+b) sur demande, il rédige lettres, sommations, réquisitions de poursuites,
+demandes d'avis au débiteur, demandes d'application de la convention
+de New York ou plaintes pénales nécessaires;
+c) sur procuration, et en qualité de mandataire, il entreprend toutes
+démarches qu'il juge utiles;
+d) en matière de poursuites, il entreprend toute démarche concernant
+l'arriéré accumulé dans les douze mois précédant la date de la
+signature de la procuration.
+2
+
+Il accorde des avances aux conditions fixées par la loi et le présent arrêté
+et il entreprend toute démarche utile, civile, pénale ou administrative, pour
+recouvrer les créances de l'Etat qui en résultent.
+o
+
+FO 1998 N 43
+1)
+RSN 213.221
+
+1
+
+213.221.1
+
+Demandes
+
+Art. 3
+hoc".
+
+1
+
+Les demandes d'avances sont établies par l'office sur formules "ad
+
+2
+
+En ce qui concerne les contributions dues aux enfants en vertu des
+articles 276 et suivants du code civil suisse, elles doivent être présentées
+par leurs représentants légaux ou curateurs.
+Obligation de
+renseigner
+
+1
+
+Art. 4 Le requérant est tenu de fournir toutes pièces utiles, notamment
+son dernier bordereau d'impôt direct ou un certificat de salaire.
+2
+
+Il est également tenu de fournir toutes informations de nature à faciliter les
+interventions auprès du débiteur.
+3
+
+Les avances peuvent être refusées ou supprimées si le requérant tait des
+faits importants ou dissimule des pièces utiles.
+
+Art. 5 Les avances sont en principe accordées pour les contributions
+d'entretien dues dès le mois au cours duquel la demande est déposée.
+Limites de revenus Art. 62)
+et de fortune
+
+1
+
+Des avances ne peuvent être accordées que si:
+
+a) le revenu annuel effectif du requérant, tel qu’il ressort du chiffre 6.8
+(colonne revenu) de la déclaration fiscale courante, ne dépasse pas s’il
+est seul 29.400 francs, ce montant étant augmenté de 7200 francs par
+enfant à charge;
+b) le revenu annuel effectif, tel qu’il ressort du chiffre 6.8 (colonne revenu)
+de la déclaration fiscale courante, cumulé à celui de la personne avec
+laquelle il fait ménage commun, ne dépasse pas 43.700 francs, ce
+montant étant augmenté de 7200 francs par enfant à charge;
+c) la fortune effective du requérant, telle qu'elle ressort du chiffre 6.8.
+(colonne fortune) de la déclaration fiscale courante ne dépasse pas
+50.000 francs. Ce montant est doublé lorsque la fortune est représentée
+en tout ou partie par des biens immobiliers habités par le requérant ou
+des biens commerciaux exploités par lui et constituant une source de
+ses revenus;
+d) la fortune effective du requérant, telle qu'elle ressort du chiffre 6.8.
+(colonne fortune) de la déclaration fiscale courante, cumulée à celle de
+la personne avec laquelle il fait ménage commun, ne dépasse pas
+80.000 francs. Ce montant est doublé lorsque la fortune est représentée
+2)
+
+2
+
+Teneur selon A du 12 août 1998 (FO 1998 N° 62)
+
+213.221.1
+en tout ou partie par des biens immobiliers habités par le requérant et la
+personne avec laquelle il fait ménage commun ou des biens
+commerciaux exploités par lui ou la personne avec laquelle il fait
+ménage commun et constituant une source de revenus.
+2
+
+Le revenu effectif comprend, dans leur intégralité, toutes les rentes issues
+des assurances sociales que perçoit le requérant.
+3
+
+Du revenu effectif, déduction est faite des pensions alimentaires payées
+ou reçues, cas échéant, des avances versées.
+4
+
+Le requérant dont la situation financière s'est durablement détériorée par
+rapport à sa taxation de référence peut demander la reconsidération de
+son droit aux avances sur la base de sa situation réelle.
+Montant des
+avances
+
+Art. 73) 1Le montant des avances correspond, en règle générale, à la
+somme fixée par la décision judiciaire, mais ne peut dépasser 384 francs
+par mois et par contribution.
+2
+
+Dans le cadre des mesures provisionnelles, le montant de l'avance
+représente l'équivalent d'une rente simple d'orphelin minimale complète.
+Octroi,
+renouvellement et
+suppression des
+avances
+
+4)
+
+1
+
+Art. 8
+Les avances sont en principe accordées une première fois pour
+une période de douze mois.
+2
+
+Elles sont ensuite renouvelables de 6 mois en 6 mois.
+
+3
+
+Les avances sont supprimées dès l’instant où l’une des conditions légales
+fait défaut.
+4
+
+Le débiteur est considéré comme durablement insolvable et le
+recouvrement de la créance comme exclu, notamment, lorsque l’arriéré
+des contributions est égal à 24 mensualités.
+
+Limites
+
+Art. 9 L'office n'accorde des avances que dans la mesure où le requérant
+et les enfants bénéficiaires résident effectivement en Suisse.
+
+Restitution
+
+Art. 10 Le créancier est tenu de restituer les avances indûment perçues.
+
+3)
+
+4)
+
+Teneur selon A du 11 janvier 2006 (FO 2006 N° 4) avec effet rétroactif au 1er
+janvier 2006
+Teneur selon A du 8 mars 1999 (FO 1999 N° 20)
+
+3
+
+213.221.1
+Affectation des
+montants
+recouvrés
+
+Art. 11 Les pensions arriérées recouvrées sont utilisées en premier lieu
+pour rembourser les avances accordées et, le cas échéant, les frais
+engagés.
+
+Réciprocité
+
+Art. 12 L'office peut également intervenir au sens de l'article 2, lettres a, b
+et c, à la demande d'une autorité compétente suisse ou étrangère qui
+accorde la réciprocité, à l'encontre d'un débiteur domicilié dans le canton.
+
+Dispositions
+transitoires
+
+Art. 13 1Les demandes en cours lors de l'entrée en vigueur du présent
+arrêté sont soumises au nouveau droit.
+2
+
+Les décisions d'avances rendues en application de l'ancien droit restent
+en vigueur jusqu'à leur échéance.
+Abrogation
+
+Art. 14 L'arrêté concernant le recouvrement et l'avance des contributions
+d'entretien, du 11 décembre 19965), est abrogé.
+
+Exécution,
+Art. 15 Le Département des finances et des affaires sociales est chargé
+publication, entrée
+de l'exécution du présent arrêté, qui entre en vigueur le 1er juillet 1998,
+en vigueur
+
+sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+5)
+
+4
+
+o
+
+FO 1996 N 95
