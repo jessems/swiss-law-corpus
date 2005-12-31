@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Ordonnance du 15 janvier 1971 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (OPC-AVS/AI)"
 short: "OPC-AVS/AI"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20050101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur les prestations complémentaires
 831.301
 
 (OPC-AVS/AI)1 2
-du 15 janvier 1971 (Etat le 23 novembre 2004)
+du 15 janvier 1971 (Etat le 20 décembre 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -575,7 +575,7 @@ Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 
 RS 831.20
 Introduit par le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999
 (RO 1998 2582).
-Introduit par le ch. 1 de l'annexe à l'O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005
+Introduit par le ch. 1 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4643).
 RS 831.40
 Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992
@@ -634,9 +634,6 @@ l’impôt cantonal direct du canton du domicile.
 
 comprise dans le calcul de la prestation complémentaire, ils seront pris en compte à
 la valeur vénale.
-5 En cas de
-
-dessaisissement d’un immeuble, à titre onéreux ou gratuit, est déterminante la valeur vénale pour savoir s’il y a renonciation à des parts de fortune au sens
 
 53
 54
@@ -662,8 +659,12 @@ Abrogés par le ch. I de l’O du 16 sept. 1998 (RO 1998 2582).
 
 Prestations complémentaires à l'AVS et à l'AI
 
+5 En cas de
+
+dessaisissement d’un immeuble, à titre onéreux ou gratuit, est déterminante la valeur vénale pour savoir s’il y a renonciation à des parts de fortune au sens
 de l’art. 3c, al. 1, let. g, LPC. La valeur vénale n’est pas applicable si, légalement, il
 existe un droit d’acquérir l’immeuble à une valeur inférieure.59
+
 6 En lieu et place de la valeur vénale, les cantons peuvent appliquer uniformément la
 
 valeur de répartition déterminante pour les répartitions intercantonales.60
@@ -691,14 +692,6 @@ Tant que le conjoint survivant n’a pas fait usage de son droit d’option sur 
 considéré comme fortune du conjoint survivant et les trois quarts répartis en parts
 égales entre les enfants.
 
-III. Remboursement de frais de maladie et d’invalidité66
-Art. 1967
-
-Frais remboursables
-
-1 Le Département fédéral de l’intérieur (ci-après «département») détermine les frais
-
-qui peuvent être remboursés à titre:
 59
 60
 61
@@ -707,8 +700,6 @@ qui peuvent être remboursés à titre:
 63
 64
 65
-66
-67
 
 10
 
@@ -726,15 +717,19 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1e
 Abrogé par le ch. I de l’O du 26 sept. 1994 (RO 1994 2174).
 Nouvelle teneur selon le ch. I de l’O du 12 juin 1989, en vigueur depuis le 1er janv. 1990
 (RO 1989 1238).
-Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2961).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2961).
 
 831.301
 
 OPC – AVS/AI
 
+III. Remboursement de frais de maladie et d’invalidité66
+Art. 1967
+
+Frais remboursables
+
+1 Le Département fédéral de l’intérieur (ci-après «département») détermine les frais
+
+qui peuvent être remboursés à titre:
 a.
 
 de frais de dentiste;
@@ -790,29 +785,16 @@ de soins et d’assistance ne sont pas couverts par l’allocation pour impotent
 l’AI ou de l’assurance-accidents, le montant prévu à l’art. 3d, al. 2, let. b, LPC, est
 augmenté comme suit dans la mesure où les frais de soins et d’assistance ne sont pas
 couverts par l’allocation pour impotent:
-Nombre de personnes
-
-Degré d’impotence
-
-Montant maximal
-Francs
-
-deux conjoints
-
-grave tous deux
-
-180 000
-
-deux conjoints
-
-moyen tous deux
-
-120 000
-
+66
+67
 68
 69
 70
 
+Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2961).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2961).
 RS 832.10
 Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2961).
@@ -831,6 +813,18 @@ Degré d’impotence
 
 Montant maximal
 Francs
+
+deux conjoints
+
+grave tous deux
+
+180 000
+
+deux conjoints
+
+moyen tous deux
+
+120 000
 
 un conjoint
 un conjoint
@@ -878,22 +872,11 @@ remplie.
 3 Dans tous les cas, une seule prestation complémentaire est due pour un même
 
 mois.
-Art. 21a75
-
-Versement aux couples ayant chacun un droit propre à la rente
-
-1 La prestation complémentaire annuelle est versée mensuellement, séparément et
-
-par moitié à chacun des conjoints si chacun d’eux a un droit propre à une rente de
-l’AVS ou de l’AI. En cas de remboursement unique, les organes des PC peuvent
-verser la totalité du montant au conjoint concerné.76
 
 71
 72
 73
 74
-75
-76
 
 12
 
@@ -903,15 +886,20 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1e
 RS 831.101
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2961).
-Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1996 695).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2961).
 
 831.301
 
 OPC – AVS/AI
 
+Art. 21a75
+
+Versement aux couples ayant chacun un droit propre à la rente
+
+1 La prestation complémentaire annuelle est versée mensuellement, séparément et
+
+par moitié à chacun des conjoints si chacun d’eux a un droit propre à une rente de
+l’AVS ou de l’AI. En cas de remboursement unique, les organes des PC peuvent
+verser la totalité du montant au conjoint concerné.76
 2 Par une requête commune, les époux peuvent en tout temps exiger un versement du
 
 montant total de la prestation complémentaire en mains de l’un d’eux seulement;
@@ -946,19 +934,18 @@ Revenu et fortune déterminants; période de calcul
 
 taire annuelle, les revenus déterminants obtenus au cours de l’année civile précédente et l’état de la fortune le 1er janvier de l’année pour laquelle la prestation est
 servie.
-2 Pour les assurés dont la fortune et les revenus déterminants à prendre en compte au
-
-sens de la LPC peuvent être établis à l’aide d’une taxation fiscale, les organes cantonaux d’exécution sont autorisés à retenir, comme période de calcul, celle sur laquelle
-se fonde la dernière taxation fiscale, si aucune modification de la situation économique de l’assuré n’est intervenue entre-temps.
-3 La prestation complémentaire annuelle doit toujours être calculée compte tenu des
-rentes, pensions et autres prestations périodiques en cours (art. 3c, al. 1, let. d, LPC).
-
+75
+76
 77
 78
 79
 80
 81
 
+Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
+(RO 1996 695).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2961).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2961).
 Nouvelle teneur selon le ch. I de l’O du 27 sept. 1993, en vigueur depuis le 1er janv. 1994
@@ -976,6 +963,12 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1e
 
 Prestations complémentaires à l'AVS et à l'AI
 
+2 Pour les assurés dont la fortune et les revenus déterminants à prendre en compte au
+
+sens de la LPC peuvent être établis à l’aide d’une taxation fiscale, les organes cantonaux d’exécution sont autorisés à retenir, comme période de calcul, celle sur laquelle
+se fonde la dernière taxation fiscale, si aucune modification de la situation économique de l’assuré n’est intervenue entre-temps.
+3 La prestation complémentaire annuelle doit toujours être calculée compte tenu des
+rentes, pensions et autres prestations périodiques en cours (art. 3c, al. 1, let. d, LPC).
 4 Si la personne qui sollicite l’octroi d’une prestation complémentaire annuelle peut
 
 rendre vraisemblable que, durant la période pour laquelle elle demande la prestation,
@@ -1009,9 +1002,6 @@ ou de l’assurance-invalidité;
 c.86 lorsque les dépenses reconnues, les revenus déterminants et la fortune subissent une diminution ou une augmentation pour une durée qui sera vraisemblablement longue; sont déterminants les dépenses nouvelles et les revenus
 nouveaux et durables, convertis sur une année, ainsi que la fortune existant à
 la date à laquelle le changement intervient; on peut renoncer à adapter la
-prestation complémentaire annuelle, lorsque la modification est inférieure à
-120 francs par an;
-
 82
 83
 84
@@ -1035,6 +1025,8 @@ OPC – AVS/AI
 
 831.301
 
+prestation complémentaire annuelle, lorsque la modification est inférieure à
+120 francs par an;
 d.87 lors d’un contrôle périodique, si l’on constate un changement des dépenses
 reconnues, des revenus déterminants et de la fortune; on pourra renoncer à
 rectifier la prestation complémentaire annuelle, lorsque la modification est
@@ -1210,11 +1202,6 @@ Examen des conditions économiques
 Les services chargés de fixer et de verser les prestations complémentaires doivent
 réexaminer périodiquement, mais tous les quatre ans au moins, les conditions économiques des bénéficiaires.
 Art. 31103
-Art. 32
-
-Frais d’administration
-
-1 Les frais d’administration sont supportés par les cantons.
 
 102
 
@@ -1225,9 +1212,13 @@ Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueu
 17
 
 831.301
+Art. 32
 
 Prestations complémentaires à l'AVS et à l'AI
 
+Frais d’administration
+
+1 Les frais d’administration sont supportés par les cantons.
 2 Lorsqu’un canton charge sa caisse de compensation de fixer et de verser les pres-
 
 tations complémentaires, il doit lui rembourser les frais d’administration qui en
@@ -1430,13 +1421,13 @@ Pro Juventute.
 tiendront une comptabilité séparée des subventions et des prestations financées par
 celles-ci. D’éventuels intérêts seront affectés aux mêmes buts que les subventions.118
 3 Les subventions peuvent être utilisées jusqu’à concurrence de 10 % pour couvrir
-
-les frais d’application dont l’existence est prouvée. Pour celles qui dépassent le
-montant de 2 millions de francs, le taux maximum est de 5 %. Sont réputés frais
-d’application les salaires et les charges sociales, les frais de locaux, de secrétariat et
-de transport. L’office fédéral peut déterminer les frais à prendre en considération et
-autoriser une participation aux frais plus élevée lorsque les preuves correspondantes
-sont apportées.119
+les frais d’application dont l’existence est prouvée, à condition que ces frais ne
+soient pas déjà couverts par un contrat de prestations passé avec l’AVS ou l’AI. Pour
+celles qui dépassent le montant de 2 millions de francs, le taux maximum est de 5 %.
+Sont réputés frais d’application les salaires et les charges sociales, les frais de
+locaux, de secrétariat et de transport. L’office fédéral peut déterminer les frais à
+prendre en considération et autoriser une participation aux frais plus élevée lorsque
+les preuves correspondantes sont apportées.119
 4 L’art. 42 est applicable par analogie.
 
 Art. 44
@@ -1469,8 +1460,8 @@ Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le
 1er janv. 1979 (RO 1978 420).
 Nouvelle teneur selon le ch. V de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973
 (RO 1972 2560).
-Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987
-(RO 1986 1204).
+Nouvelle teneur selon le ch. I de l'O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5637).
 Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1204).
 Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le

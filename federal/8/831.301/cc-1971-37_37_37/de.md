@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Verordnung vom 15. Januar 1971 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)"
 short: "ELV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenen- und Invalidenversicherung
 831.301
 
 (ELV)1
-vom 15. Januar 1971 (Stand am 23. November 2004)
+vom 15. Januar 1971 (Stand am 20. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -866,22 +866,14 @@ Voraussetzungen erfüllt sind. Vorbehalten bleibt Artikel 22 Absatz 1.73
 2 Er erlischt auf Ende des Monats, in welchem eine der Voraussetzungen dahingefal-
 
 len ist.
-3 Für den nämlichen Monat ist in jedem Fall nur eine Ergänzungsleistung geschuldet.
+3 Für den nämlichen Monat ist in jedem Fall nur eine Ergänzungsleistung geschul-
 
-Art. 21a74
-
-Auszahlung bei Ehegatten mit je einem eigenen Rentenanspruch
-
-1 Die
-
-jährliche Ergänzungsleistung wird den beiden Ehegatten monatlich je zur
-Hälfte und getrennt ausbezahlt, wenn jeder Ehegatte einen Anspruch auf eine Rente
+det.
 
 70
 71
 72
 73
-74
 
 12
 
@@ -891,14 +883,21 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 SR 831.101
 Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 695).
 
 831.301
 
 Verordnung
 
+Art. 21a74
+
+Auszahlung bei Ehegatten mit je einem eigenen Rentenanspruch
+
+1 Die
+
+jährliche Ergänzungsleistung wird den beiden Ehegatten monatlich je zur
+Hälfte und getrennt ausbezahlt, wenn jeder Ehegatte einen Anspruch auf eine Rente
 der AHV oder IV hat. Bei einmaligen Vergütungen können die EL-Stellen den ganzen Betrag dem betroffenen Ehegatten ausrichten.75
+
 2 Die Ehegatten können jederzeit gemeinsam verlangen, dass die gesamte Ergän-
 
 zungsleistung nur einem von ihnen ausbezahlt wird; jeder Ehegatte kann jederzeit
@@ -926,23 +925,16 @@ Ergänzungsleistungen Vorschussleistungen für den Lebensunterhalt während eine
 Zeitspanne gewährt, für die rückwirkend Ergänzungsleistungen ausgerichtet werden,
 so kann ihr bei der Nachzahlung dieser Vorschuss direkt vergütet werden.78
 Art. 22a79
-Art. 2380
 
-Zeitlich massgebende Einnahmen und zeitlich massgebendes
-Vermögen
-
-1 Zeitlich massgebend für die Berechnung der jährlichen Ergänzungsleistung sind in
-
-der Regel die während des vorausgegangenen Kalenderjahres erzielten anrechenbaren Einnahmen sowie das am 1. Januar des Bezugsjahres vorhandene Vermögen.
-2 Bei Versicherten, deren anrechenbare Einnahmen und deren Vermögen im Sinne
-
-des ELG aufgrund einer Steuerveranlagung ermittelt werden kann, sind die kantonalen Durchführungsstellen befugt, als Berechnungsperiode die der letzten Steuer75
+74
+75
 76
 77
 78
 79
-80
 
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 695).
 Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
 Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
@@ -953,16 +945,23 @@ Eingefügt durch Ziff. I der V vom 12. Juni 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 1238).
 Eingefügt durch Ziff. I der V vom 16. Sept. 1998 (AS 1998 2582). Aufgehoben durch
 Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
 
 13
 
 831.301
+Art. 2380
 
 Ergänzungsleistungen zur AHV und IV
 
-veranlagung zugrundeliegende Berechnungsperiode zu wählen, falls inzwischen
+Zeitlich massgebende Einnahmen und zeitlich massgebendes
+Vermögen
+
+1 Zeitlich massgebend für die Berechnung der jährlichen Ergänzungsleistung sind in
+
+der Regel die während des vorausgegangenen Kalenderjahres erzielten anrechenbaren Einnahmen sowie das am 1. Januar des Bezugsjahres vorhandene Vermögen.
+2 Bei Versicherten, deren anrechenbare Einnahmen und deren Vermögen im Sinne
+
+des ELG aufgrund einer Steuerveranlagung ermittelt werden kann, sind die kantonalen Durchführungsstellen befugt, als Berechnungsperiode die der letzten Steuerveranlagung zugrundeliegende Berechnungsperiode zu wählen, falls inzwischen
 keine Änderung der wirtschaftlichen Verhältnisse der versicherten Person eingetreten ist.
 3 Bei der Bemessung der jährlichen Ergänzungsleistung sind die laufenden Renten,
 
@@ -992,21 +991,16 @@ Art. 2581
 1 Die jährliche Ergänzungsleistung ist zu erhöhen, herabzusetzen oder aufzuheben:83
 
 a.84 bei jeder Veränderung der der Berechnung der jährlichen Ergänzungsleistung zugrundeliegenden Personengemeinschaft;
-b.
-
-bei jeder Änderung der Rente der Alters-, Hinterlassenen- oder Invalidenversicherung;
-
-c.85 bei Eintritt einer voraussichtlich längere Zeit dauernden Verminderung oder
-Erhöhung der vom ELG anerkannten Ausgaben und anrechenbaren Einnahmen sowie des Vermögens; massgebend sind die neuen, auf ein Jahr umgerechneten dauernden Ausgaben und Einnahmen und das bei Eintritt der Veränderung vorhandene Vermögen; macht die Änderung weniger als
-120 Franken im Jahr aus, so kann auf eine Anpassung verzichtet werden;
+80
 81
 82
 83
 84
-85
 
 14
 
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
 Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 (AS 1978 420).
 Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
@@ -1015,13 +1009,18 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
 Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-
-831.301
 
 Verordnung
 
+b.
+
+831.301
+
+bei jeder Änderung der Rente der Alters-, Hinterlassenen- oder Invalidenversicherung;
+
+c.85 bei Eintritt einer voraussichtlich längere Zeit dauernden Verminderung oder
+Erhöhung der vom ELG anerkannten Ausgaben und anrechenbaren Einnahmen sowie des Vermögens; massgebend sind die neuen, auf ein Jahr umgerechneten dauernden Ausgaben und Einnahmen und das bei Eintritt der Veränderung vorhandene Vermögen; macht die Änderung weniger als
+120 Franken im Jahr aus, so kann auf eine Anpassung verzichtet werden;
 d.86 bei der periodischen Überprüfung, wenn eine Änderung der vom ELG anerkannten Ausgaben und anrechenbaren Einnahmen sowie des Vermögens
 festgestellt wird; macht die Änderung weniger als 120 Franken im Jahr aus,
 so kann auf eine Anpassung verzichtet werden.
@@ -1041,6 +1040,36 @@ folgt. Vorbehalten bleibt die Rückforderung bei Verletzung der Meldepflicht.
 3 Eine Neuberechnung der jährlichen Ergänzungsleistung wegen Vermögensverzehrs
 
 ist nur einmal jährlich möglich.91
+
+85
+86
+87
+88
+89
+90
+91
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3726).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3726).
+Eingefügt durch Ziff. I der V vom 16. Juni 1986 (AS 1986 1204). Fassung gemäss Ziff. I
+der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2961).
+
+15
+
+831.301
+
+Ergänzungsleistungen zur AHV und IV
+
 4 Die
 
 Herabsetzung einer laufenden Ergänzungsleistung infolge der Anrechnung
@@ -1055,37 +1084,7 @@ Bezügerinnen und Bezüger von jährlichen Ergänzungsleistungen erhalten einen
 Gesamtbetrag (Ergänzungsleistung und Differenzbetrag zur Prämienverbilligung),
 der mindestens der Höhe der Prämienverbilligung entspricht, auf die sie Anspruch
 haben.
-86
-87
-88
-89
-90
-91
-92
-93
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3726).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3726).
-Eingefügt durch Ziff. I der V vom 16. Juni 1986 (AS 1986 1204). Fassung gemäss Ziff. I
-der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2961).
-Eingefügt durch Ziff. I der V vom 7. Dez. 1987 (AS 1987 1797).
-Aufgehoben durch Ziff. II 2 der V vom 5. April 1978 (AS 1978 420). Fassung gemäss
-Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2961).
-
-15
-
-831.301
 Art. 26a94
-
-Ergänzungsleistungen zur AHV und IV
 
 Überschreitung des Höchstbetrages der jährlichen
 Ergänzungsleistung
@@ -1113,39 +1112,42 @@ Art. 27a97
 Streitigkeiten über Datenbekanntgaben98
 
 Artikel 209bis AHVV99 ist sinngemäss anwendbar.
+
+92
+93
+94
+95
+96
+97
+98
+99
+
+16
+
+Eingefügt durch Ziff. I der V vom 7. Dez. 1987 (AS 1987 1797).
+Aufgehoben durch Ziff. II 2 der V vom 5. April 1978 (AS 1978 420). Fassung gemäss
+Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2961).
+Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3726).
+Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2908).
+SR 831.101
+
+831.301
+
+Verordnung
+
 Art. 27b100
 
 Kosten der Bekanntgabe und Publikation von Daten
 
 Artikel 209ter AHVV101 ist sinngemäss anwendbar.
-
-94
-
-Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-95
-Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-96
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3726).
-97
-Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-98
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2908).
-99
-SR 831.101
-100 Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2908).
-101 SR 831.101
-
-16
-
-831.301
-
-Verordnung
 
 B. Die Organisation und das Verfahren
 I. Geschäftsführung und Verwaltungskosten
@@ -1183,20 +1185,23 @@ Art. 30
 Die mit der Festsetzung und Auszahlung der Ergänzungsleistungen betrauten Stellen
 haben die wirtschaftlichen Verhältnisse der Bezüger periodisch, mindestens aber alle
 vier Jahre zu überprüfen.
-Art. 31103
 
-102
+100
 
-Fassung des Satzes gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2908).
+101 SR 831.101
+102 Fassung des Satzes gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3726).
-103 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
 
 17
 
 831.301
-Art. 32
 
 Ergänzungsleistungen zur AHV und IV
+
+Art. 31103
+Art. 32
 
 Verwaltungskosten
 
@@ -1238,9 +1243,10 @@ AHVG107 revidiert.
 2 Für die Revision anderer Durchführungsstellen bezeichnet der Kanton die Revi-
 
 sionsstelle. Er kann die Aufgabe einer für die Revision von Ausgleichskassen zugelassenen Revisionsstelle oder einer geeigneten kantonalen Kontrollstelle übertragen.
-
+103
 104
 
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3726).
 105 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
@@ -1399,10 +1405,9 @@ die Beiträge und die daraus gewährten Leistungen ist gesondert Buch zu führen
 Allfällige Zinsen sind zu den gleichen Zwecken zu verwenden wie die Beiträge.118
 3 Zur Deckung der ausgewiesenen Durchführungskosten dürfen bis zu 10 Prozent
 
-der Beiträge verwendet werden; ab 2 Millionen Franken beträgt der Höchstansatz
-5 Prozent. Als Durchführungskosten gelten Löhne und Sozialaufwendungen, Raum-,
-Sekretariats- und Transportkosten. Das Bundesamt kann die anrechenbaren Kosten
-festlegen und einen höheren Kostenanteil bewilligen, wenn der entsprechende Nachweis erbracht wird.119
+der Beiträge verwendet werden, sofern diese Kosten nicht im Rahmen eines Leistungsvertrag mit der AHV oder der IV bereits abgegolten sind. Ab 2 Millionen
+Franken beträgt der Höchstansatz 5 Prozent. Als Durchführungskosten gelten Löhne
+und Sozialaufwendungen, Raum-, Sekretariats- und Transportkosten. Das Bundesamt kann die anrechenbaren Kosten festlegen und einen höheren Kostenanteil bewilligen, wenn der entsprechende Nachweis erbracht wird.119
 4 Artikel 42 ist sinngemäss anwendbar.
 
 Art. 44
@@ -1418,11 +1423,7 @@ Institution bezeichneten Organe in den Kantonen, während ein Viertel dem Zentra
 3 Vom Beitrag an die Stiftung Pro Juventute ist ein Viertel für die Verteilung in den
 
 Kantonen bestimmt, während drei Viertel dem Zentralsekretariat zur Verfügung stehen.121
-4 Die den Zentralorganen der gemeinnützigen Institutionen zur Verfügung stehenden
 
-Mittel sind, soweit sie nicht für besondere Leistungen bestimmt sind, denjenigen
-Organen in den Kantonen zuzuwenden, die mit ihrem festen Anteil ihre Aufgaben
-nicht zu erfüllen vermögen.
 117
 118
 119
@@ -1433,8 +1434,8 @@ Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 (AS 1978 420).
 Fassung gemäss Ziff. V der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
 (AS 1972 2507).
-Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1204).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5637).
 Fassung gemäss Ziff. V der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
 (AS 1972 2507).
 Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
@@ -1446,6 +1447,11 @@ Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 
 Ergänzungsleistungen zur AHV und IV
 
+4 Die den Zentralorganen der gemeinnützigen Institutionen zur Verfügung stehenden
+
+Mittel sind, soweit sie nicht für besondere Leistungen bestimmt sind, denjenigen
+Organen in den Kantonen zuzuwenden, die mit ihrem festen Anteil ihre Aufgaben
+nicht zu erfüllen vermögen.
 5 Die gemeinnützigen Institutionen stellen einen Schlüssel für die Verteilung der
 
 Bundesbeiträge an die Organe in den einzelnen Kantonen auf.
@@ -1487,11 +1493,6 @@ Angaben und teilen dem Gesuchsteller den Entscheid schriftlich mit.123
 2 Die Geldleistungen sind durch die Post oder persönlich gegen Quittung auszurich-
 
 ten.
-Art. 48
-
-Leitsätze
-
-Die Leitsätze der Stiftung Pro Senectute, der Vereinigung Pro Infirmis und der Stiftung Pro Juventute müssen Bestimmungen enthalten über124
 
 122
 
@@ -1499,8 +1500,6 @@ Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 (AS 1978 420).
 123 Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
 (AS 1986 1204).
-124 Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
-(AS 1978 420).
 
 22
 
@@ -1508,6 +1507,11 @@ Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 
 Verordnung
 
+Art. 48
+
+Leitsätze
+
+Die Leitsätze der Stiftung Pro Senectute, der Vereinigung Pro Infirmis und der Stiftung Pro Juventute müssen Bestimmungen enthalten über124
 a.125 die Verteilung der Beiträge an die Organe in den einzelnen Kantonen;
 b.
 
@@ -1561,16 +1565,11 @@ Kontrolle durch das Bundesamt
 
 Institutionen die gesetzmässige Verwendung der Bundesbeiträge; es kann bei den
 kantonalen Organen ergänzende Kontrollen durchführen.
-2 Das Ergebnis der Kontrolle wird in einem Bericht festgehalten, der den gemeinnüt-
-
-zigen Institutionen zur Stellungnahme unterbreitet wird.
-3 Zeigt es sich, dass die massgebenden Vorschriften nicht oder unrichtig angewendet
-
-worden sind, so hat das Bundesamt die Behebung der Mängel innert angemessener
-Frist zu verlangen.
-125
+124
 
 Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 420).
+125 Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 (AS 1978 420).
 126 Eingefügt durch Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 (AS 1978 420).
@@ -1580,9 +1579,17 @@ Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 23
 
 831.301
-Art. 51
 
 Ergänzungsleistungen zur AHV und IV
+
+2 Das Ergebnis der Kontrolle wird in einem Bericht festgehalten, der den gemeinnüt-
+
+zigen Institutionen zur Stellungnahme unterbreitet wird.
+3 Zeigt es sich, dass die massgebenden Vorschriften nicht oder unrichtig angewendet
+
+worden sind, so hat das Bundesamt die Behebung der Mängel innert angemessener
+Frist zu verlangen.
+Art. 51
 
 Jahresbericht und Jahresrechnung
 
@@ -1622,6 +1629,21 @@ Zwischen den Ausgleichskassen und den übrigen Stellen
 2 Das Bundesamt kann die Ausgleichskassen verpflichten, über Änderungen, die im
 
 Rentenanspruch eines ihnen bekannten Bezügers von Ergänzungsleistungen eintreten, laufend den Durchführungsstellen Meldung zu erstatten.
+
+128
+129
+130
+
+24
+
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
+
+831.301
+
+Verordnung
+
 Art. 54a131
 
 Koordination mit der Prämienverbilligung
@@ -1631,23 +1653,6 @@ in der Krankenversicherung
 
 rinnen und Bezüger von Ergänzungsleistungen gegenüber dem Bund diejenigen
 Prämien einsetzen, welche die sonstigen Empfängerinnen und Empfänger von Prämienverbilligungsbeiträgen gemäss den kantonalen Bestimmungen über die Prämienverbilligung in vergleichbaren Einkommenskategorien erhalten.
-128
-129
-130
-131
-
-24
-
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
-Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-
-831.301
-
-Verordnung
-
 2 Die Kantone können für die Abrechnung gegenüber dem Bund pauschalisierte
 
 Prämienverbilligungsbeiträge vorsehen, welche die Grundsätze von Absatz 1 beachten.
@@ -1686,6 +1691,21 @@ Genehmigung von Vorschriften
 
 weiterer kantonaler Vorschriften, die sich auf eine gesetzliche Ermächtigung stützen,
 steht dem Bund zu; die Erlasse und Vorschriften sind der Bundeskanzlei einzureichen.133
+131
+
+Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+132 Aufgehoben durch Ziff. I der V vom 24. Sept. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4369).
+133 Fassung gemäss Anhang Ziff. 17 der V vom 30. Jan. 1991 über die Genehmigung
+kantonaler Erlasse durch den Bund (SR 172.068).
+
+25
+
+831.301
+
+Ergänzungsleistungen zur AHV und IV
+
 2 Die
 
 gemeinnützigen Institutionen reichen ihre Leitsätze dem Bundesamt zur
@@ -1695,21 +1715,6 @@ Genehmigung ein.134
 
 Vorschriften über Ergänzungsleistungen, namentlich Weisungen und
 Richtlinien sowie Vereinbarungen im Sinne von Artikel 53 Absatz 3 sind dem Bundesamt zur Kenntnis zu bringen.
-
-132
-
-Aufgehoben durch Ziff. I der V vom 24. Sept. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4369).
-133 Fassung gemäss Anhang Ziff. 17 der V vom 30. Jan. 1991 über die Genehmigung
-kantonaler Erlasse durch den Bund (SR 172.068).
-134 Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1204).
-
-25
-
-831.301
-
-Ergänzungsleistungen zur AHV und IV
 
 Vierter Abschnitt: Übergangs- und Schlussbestimmungen
 Art. 58
@@ -1745,27 +1750,24 @@ b. Änderung der Artikel 1 und 2137
 Die Änderungen der Artikel 1 und 2 sind bei Ergänzungsleistungen, die im Zeitpunkt des Inkrafttretens schon laufen, spätestens ab der nächsten Überprüfung der
 wirtschaftlichen Verhältnisse (Art. 30) zu berücksichtigen.
 
-Schlussbestimmung der Änderung vom 29. November 1995138
-Bei laufenden Ehepaar-Altersrenten gemäss Übergangsbestimmungen der zehnten
-AHV-Revision139 hat bei Trennung der Ehe jeder Ehegatte einen eigenen Anspruch
-auf Ergänzungsleistungen.
-135
-136
-137
-138
-139
+134
+
+Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
+(AS 1986 1204).
+135 [AS 1965 1045, 1969 77 Ziff. II Bst. B Ziff. 6 125 Ziff. V Bst. a]
+136 AS 1989 1238
+137 Art. 2 hat eine neue Fassung.
 
 26
-
-[AS 1965 1045, 1969 77 Ziff. II Bst. B Ziff. 6 125 Ziff. V Bst. a]
-AS 1989 1238
-Artikel 2 hat eine neue Fassung.
-AS 1996 695
-AS 1996 2466
 
 831.301
 
 Verordnung
+
+Schlussbestimmung der Änderung vom 29. November 1995138
+Bei laufenden Ehepaar-Altersrenten gemäss Übergangsbestimmungen der zehnten
+AHV-Revision139 hat bei Trennung der Ehe jeder Ehegatte einen eigenen Anspruch
+auf Ergänzungsleistungen.
 
 Schlussbestimmungen der Änderung vom 26. November 1997140
 a. Änderung von Artikel 1a ELV
@@ -1804,8 +1806,12 @@ Betrag für Alleinstehende
 Betrag für Ehepaare
 +1200 Franken
 
+138
+139
 140
 
+AS 1996 695
+AS 1996 2466
 AS 1997 2961
 
 27
