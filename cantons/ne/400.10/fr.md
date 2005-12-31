@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.10"
 title: "Règlement d'application de la loi sur les structures d'accueil de la petite enfance"
 lang: "fr"
-version: "2005-11-28"
-source: "https://www.lexfind.ch/tolv/53670/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/53673/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10098"
 format: "pdf"
 ---
@@ -16,10 +16,11 @@ juin
 
 Règlement d'application
 de la loi sur les structures d'accueil de la petite enfance
-(RALSAPE)
 
-Tiré à part
-du 28 novembre 2005
+Etat au
+er
+1 janvier 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les structures d’accueil de la petite enfance, du 6 février 20011);
 sur la proposition du conseiller d'Etat, chef du Département de l’instruction
@@ -30,21 +31,19 @@ CHAPITRE PREMIER
 Principes
 Buts
 
-Article premier2) 1Le présent règlement fixe les dispositions d'application
-de la loi sur les structures d'accueil de la petite enfance, du 6 février 2001,
-(ci-après: la loi).
+Article premier2) 1Le présent règlement fixe les dispositions d'application de
+la loi sur les structures d'accueil de la petite enfance, du 6 février 2001, (ciaprès: la loi).
 2
 
-Il définit le rôle des communes et des structures d'accueil de la petite
-enfance, publiques ou privées.
+Il définit le rôle des communes et des structures d'accueil de la petite enfance,
+publiques ou privées.
 Structures
 d’accueil de la
 petite enfance
 
-Art. 2 Sont considérées comme structures d'accueil de la petite enfance,
-les institutions répondant aux critères de subventionnement prévus à
-l'article 6 du présent règlement et les places d'accueil offertes par les
-Mamans de jour.
+Art. 2 Sont considérées comme structures d'accueil de la petite enfance, les
+institutions répondant aux critères de subventionnement prévus à l'article 6 du
+présent règlement et les places d'accueil offertes par les Mamans de jour.
 
 Autorités
 d’application et
@@ -54,8 +53,24 @@ Art. 33) 1Le Département de la santé et des affaires sociales (ci-après: le
 département) est l'autorité compétente au sens de la loi.
 2
 
-L'office de l'accueil extrafamilial (ci-après: l'office) est chargé de
-l'application des présentes dispositions.
+L'office de l'accueil extra-familial (ci-après: l'office) est chargé de l'application
+des présentes dispositions.
+
+CHAPITRE 2
+Rôle de l’office
+Observatoire de la
+petite enfance
+
+Art. 4 1En collaboration avec les communes, l'office réalise périodiquement
+un inventaire des besoins des familles en matière de places d'accueil pour la
+petite enfance et les enfants en âge de scolarité.
+2
+
+Un inventaire de l'offre en matière de places d'accueil est tenu en
+collaboration avec l’autorité de surveillance.
+3
+
+L'office tient à jour les statistiques cantonales en matière de places d’accueil.
 
 FO 2002 No 42
 1)
@@ -68,27 +83,13 @@ Teneur selon A du 28 novembre 2005 (FO 2005 N° 93)
 1
 
 400.10
-CHAPITRE 2
-Rôle de l’office
-Observatoire de la
-petite enfance
-
-Art. 4 1En collaboration avec les communes, l'office réalise
-périodiquement un inventaire des besoins des familles en matière de places
-d'accueil pour la petite enfance et les enfants en âge de scolarité.
-2
-
-Un inventaire de l'offre en matière de places d'accueil est tenu en
-collaboration avec l’autorité de surveillance.
-3
-
-L'office tient à jour les statistiques cantonales en matière de places
-d’accueil.
-Plan d’équipement Art. 5 1Après consultation des communes, l'office établit un
+Plan d’équipement Art. 5
 cantonal
-l'équipement cantonal en places d'accueil et veille à sa réalisation.
 
-plan de
+1
+
+Après consultation des communes, l'office établit un plan de
+l'équipement cantonal en places d'accueil et veille à sa réalisation.
 
 2
 
@@ -98,47 +99,94 @@ subventionnées au sens de la loi est de 2000, réparties équitablement.
 
 En cas de nécessité, l'office se substitue aux communes en créant, à leurs
 frais, les institutions prévues par le plan d'équipement.
-Subventionnement Art. 6 1L'office octroie un subventionnement sous forme d'indemnité à une
+Subventionnement Art. 64)
 1. Octroi
-institution après s'être assuré qu'elle:
 
-a) est autorisée par l'autorité de surveillance et emploie au minimum deux
-tiers de personnel bénéficiant d'une formation reconnue par ladite
-autorité;
+1
+
+L'office octroie un subventionnement forfaitaire
+d'indemnités à une institution après s'être assuré qu'elle:
+
+sous
+
+forme
+
+a) est autorisée par l'autorité de surveillance et emploie au minimum deux tiers
+de personnel bénéficiant d'une formation reconnue par ladite autorité;
 b) fait partie du plan d'équipement cantonal;
 c) peut accueillir les enfants au moins 11 heures par jour ouvrable;
 d) garantit une prise en charge dans une autre institution, proche
 géographiquement, les jours ouvrables où elle n'accueille pas d'enfants;
-e) applique un plan comptable agréé par l'office et lui présente son budget
-et ses comptes;
-f) facture un prix de journée n’excédant pas le prix de référence fixé par le
-département, toutes subventions déduites.
+e) applique un plan comptable agréé par l'office et lui présente son budget et
+ses comptes;
+f) facture un prix de journée n'excédant pas le prix de référence fixé par le
+département, toutes subventions forfaitaires déduites.
 2
 
-Exceptionnellement, il peut octroyer un subventionnement à une institution
-qui ne remplit pas les conditions prévues sous lettre c.
+Exceptionnellement, il peut octroyer un subventionnement forfaitaire à une
+institution qui ne remplit pas les conditions prévues sous alinéa 1, lettre c.
+3
 
+L‘office requiert le préavis de la commune où l’institution déploie son activité.
+En cas de structure intercommunale, le préavis est requis des communes dont
+l’institution dépend.
+4
+
+Les conditions des alinéas 1 et 3 s'appliquent également aux institutions qui
+souhaitent augmenter leur capacité d'accueil.
+2. Taux du
+subventionnement forfaitaire
+
+Art. 75) 1Le département fixe les salaires maxima et définit les subventions
+forfaitaires.
 2
 
-400.10
-2. Taux
-
-Art. 7 1Le subventionnement correspond à la prise en charge de 20% de
-la masse salariale du personnel d'encadrement éducatif reconnu, calculé
-sur 13 mois au maximum.
-2
-
-Le département peut fixer un plafond aux salaires pris en compte pour
-déterminer la masse salariale du personnel reconnu.
+Les subventions forfaitaires sont payées au prorata temporis et en fonction du
+taux d'activité.
 3. Versement
 
-Art. 8 1Le versement de la subvention se fait deux fois par année, au
-cours des premier et troisième trimestres, sur la base du budget et des
-comptes de l'institution.
+Art. 86) 1Le versement des subventions forfaitaires se fait deux fois par
+année, au cours des premier et troisième trimestres, sur la base du budget et
+des comptes de l’institution.
 2
 
-Un éventuel réajustement par compensation de la subvention pourra être
-effectué lors du versement du premier trimestre.
+Un éventuel réajustement par compensation des subventions forfaitaires
+pourra être effectué lors du versement du premier trimestre.
+3
+
+En cas de circonstances spéciales, l'office peut réduire le subventionnement
+forfaitaire ou demander le remboursement partiel ou total des subventions
+forfaitaires déjà versées.
+
+4)
+5)
+6)
+
+2
+
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
+
+400.10
+Gestion de
+l’institution
+
+Art. 8a7) Seules sont reconnues les charges occasionnées par une gestion
+raisonnable de l’institution.
+
+Bénéfice
+d'exploitation
+
+Art. 8b8) 1Un éventuel bénéfice d'exploitation réalisé par l’institution est
+provisionné au fonds de fluctuation de recettes; le montant du fonds ne doit
+pas excéder 10% des recettes de l’année de référence.
+2
+
+Si le bénéfice d'exploitation excède le montant prévu à l'alinéa 1, il doit être
+remboursé par l’institution à la commune où elle déploie son activité. En cas de
+structure intercommunale, le bénéfice d’exploitation est remboursé aux
+communes dont l’institution dépend.
 Formation:
 1. Reconnaissance
 
@@ -155,10 +203,10 @@ directeur de
 crèche
 
 Art. 10 L'office encourage les personnes reconnues par l'autorité de
-surveillance aux fonctions d'éducatrices ou d'éducateurs de la petite
-enfance à effectuer une formation de directrice ou de directeur de crèche,
-en prenant en charge, sous forme d'indemnité, les frais y relatifs, à
-l'exception des frais de taxe et de matériel notamment.
+surveillance aux fonctions d'éducatrices ou d'éducateurs de la petite enfance à
+effectuer une formation de directrice ou de directeur de crèche, en prenant en
+charge, sous forme d'indemnité, les frais y relatifs, à l'exception des frais de
+taxe et de matériel notamment.
 
 3. Mise à niveau
 du personnel
@@ -173,33 +221,39 @@ Il finance cette formation, sous forme d'indemnité, à l'exception des frais de
 taxe et de matériel notamment.
 3
 
-Les connaissances acquises sont validées par un titre reconnu par
-l'autorité de surveillance.
+Les connaissances acquises sont validées par un titre reconnu par l'autorité
+de surveillance.
 4. Aide au
 perfectionnement
 
 Art. 12 L'office octroie, sous forme d'indemnité, une aide à toute institution
-subventionnée, en prenant en charge les 50% des frais de
-perfectionnement du personnel d'encadrement éducatif reconnu par
-l'autorité de surveillance, mais au maximum 500 francs par an, pour un
-poste complet et pour autant que ce perfectionnement soit utile à l'exercice
-de la fonction dans l'institution concernée.
+subventionnée, en prenant en charge les 50% des frais de perfectionnement
+du personnel d'encadrement éducatif reconnu par l'autorité de surveillance,
+mais au maximum 500 francs par an, pour un poste complet et pour autant que
+ce perfectionnement soit utile à l'exercice de la fonction dans l'institution
+concernée.
 
-3
-
-400.10
 Places d’accueil
 des Mamans de
 jour
 
 Art. 13 1L'office favorise la création de places d'accueil offertes par les
-Mamans de jour, en complément de l'offre des institutions prévue par le
-plan d'équipement.
+Mamans de jour, en complément de l'offre des institutions prévue par le plan
+d'équipement.
 2
 
 La gestion de ces places peut être déléguée à des tiers sous le contrôle de
 l'office.
 
+7)
+8)
+
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
+
+3
+
+400.10
 CHAPITRE 3
 Rôle des communes
 Equipement
@@ -207,66 +261,49 @@ communal,
 intercommunal et
 partenariat
 
-Art. 14 1Les communes veillent à satisfaire aux exigences du plan
-d'équipement.
-
 Barème de
 participation des
 représentants
 légaux
 
-Art. 154) 1Dans la limite du barème ci-après, les communes décident du
-taux de participation des responsables légaux au coût de l'accueil et des
-repas pris en institution.
-
+Art. 14 1Les communes veillent à satisfaire aux exigences du plan
+d'équipement.
 2
 
 Dans ce but, elles peuvent se regrouper ou s'associer avec d'autres
 partenaires.
-
+Art. 159) 1Dans la limite du barème ci-après, les communes décident du taux
+de participation des responsables légaux au coût de l'accueil et des repas pris
+en institution.
 Participation des parents au coût de l'accueil et des repas pris en institution
-Prix pour le Plafond Prix pour le Plafond Prix pour le Prix pour le Prix pour le Plafond
-Revenu
-er
-e
-e
-e
-e
-1 enfant
-mensuel
-2 enfant
-mensuel
-3 enfant
-4 enfant
-5 enfant
-mensuel
-imposable
-selon chiffre 11 A charge
-pour 1
-A charge
-pour 2
-A charge
-A charge
-A charge
-pour 3
-de la
-des parents
-enfant
-des parents enfants des parents des parents des parents enfants
-déclaration
-en % du prix
-placé
-en % du prix placés en % du prix en % du prix en % du prix placés ou
-de référence
-de référence
+Prix pour le
+
+Prix pour le
+
+Plafond
+
 de référence de référence de référence
+en Fr.
+Prix étudié au cas par cas
+
 plus
-fiscale
 en Fr.
+
+Plafond
+
+Prix pour le
+
+Prix pour le
+
+Prix pour le
+
+Plafond
+
+prix de
+référence
 
 en Fr.
 
-Inférieur à 40.000
 40.001 – 45.000
 
 24
@@ -589,19 +626,38 @@ dès 125.001
 
 3.300.–
 
-4)
+Revenu
+mensuel
+mensuel
+4e enfant
+5e enfant
+mensuel
+1er enfant
+2e enfant
+3e enfant
+imposable selon
+A charge
+pour 1
+A charge
+pour 2
+A charge
+A charge
+A charge
+pour 3
+chiffre 11 de la
+enfant
+des parents
+des parents enfants des parents des parents des parents enfants
+déclaration
+placé
+en % du
+en % du prix placés en % du prix en % du prix en % du prix placés ou
+fiscale
+de référence
 
-4
-
-en Fr.
-
-Prix étudié au cas par cas
-
-Teneur selon A du 28 novembre 2005 (FO 2005 N° 93)
+Inférieur à 40.000
 
 816.–
-
-400.10
 
 2
 
@@ -621,19 +677,27 @@ tarif horaire, 1/6 du prix de journée.
 
 3
 
-Le revenu imposable correspond à celui de la taxation fiscale la plus
-récente.
+Le revenu imposable correspond à celui de la taxation fiscale la plus récente.
+
 4
 
 En cas d'autorité parentale conjointe et de garde commune ou alternée, le
 taux de participation est déterminé par les revenus imposables cumulés des
 père et mère selon le chiffre 11 de leur déclaration fiscale.
+
+9)
+
+4
+
+Teneur selon A du 28 novembre 2005 (FO 2005 N° 93)
+
+400.10
 Modification du
 taux de
 participation en
 cours d'année
 
-Art. 15a5) 1Le taux de participation des responsables légaux peut être revu,
+Art. 15a10) 1Le taux de participation des responsables légaux peut être revu,
 sur demande, lorsque les circonstances l'exigent, en particulier en cas de
 modification notable et durable de la situation familiale ou financière des
 responsables légaux.
@@ -643,14 +707,14 @@ En cas de modification du taux de participation des responsables légaux, le
 revenu déterminant se fonde sur les données financières les plus actuelles.
 3
 
-La modification du taux de participation des responsables légaux prend
-effet à la date du dépôt de la demande.
+La modification du taux de participation des responsables légaux prend effet à
+la date du dépôt de la demande.
 Prise en charge
 des coûts de
 l'accueil
 
-Art. 16 1La commune prend en charge la part lui incombant des frais
-relatifs à l'accueil de ses administrés.
+Art. 16 1La commune prend en charge la part lui incombant des frais relatifs à
+l'accueil de ses administrés.
 2
 
 Dans le cadre de la collaboration intercommunale, elle facture aux autres
@@ -662,22 +726,14 @@ Facturation des
 coûts de l'accueil
 
 Art. 17 1Sur indication de la commune de domicile des enfants placés,
-l'institution subventionnée facture aux représentants légaux le coût de
-l'accueil qui leur incombe.
+l'institution subventionnée facture aux représentants légaux le coût de l'accueil
+qui leur incombe.
 2
 
-L’institution subventionnée facture à la commune où elle déploie son
-activité le coût de l’accueil non couvert par la participation des
-
-5)
-
-Introduit par A du 28 novembre 2005 (FO 2005 N° 93)
-
-5
-
-400.10
-représentants légaux. En cas de structure intercommunale, la facturation se
-fait aux communes dont l'institution dépend.
+L’institution subventionnée facture à la commune où elle déploie son activité
+le coût de l’accueil non couvert par la participation des représentants légaux.
+En cas de structure intercommunale, la facturation se fait aux communes dont
+l'institution dépend.
 3
 
 Aucune facturation supplémentaire au coût de l'accueil n'est admise.
@@ -686,8 +742,8 @@ CHAPITRE 5
 Dispositions finales
 Voies de droit
 
-Art. 18 1Les décisions de l'office peuvent faire l'objet d'un recours auprès
-du département.
+Art. 18 1Les décisions de l'office peuvent faire l'objet d'un recours auprès du
+département.
 2
 
 Les décisions du département peuvent faire l'objet d'un recours auprès du
@@ -695,19 +751,26 @@ Tribunal administratif.
 3
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives, du 27 juin 19796).
+administratives, du 27 juin 197911).
 Entrée en vigueur
 et publication
 
-Art. 19 1Le présent règlement entre en vigueur rétroactivement au 1er
-janvier 2002.
+Art. 19
+2002.
+
+1
+
+Le présent règlement entre en vigueur rétroactivement au 1er janvier
+
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
+10)
+11)
 
-6
-
+Introduit par A du 28 novembre 2005 (FO 2005 N° 93)
 RSN 152.130
+
+5
