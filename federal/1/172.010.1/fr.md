@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20050701-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 12 juillet 2005)
+du 25 novembre 1998 (Etat le 13 décembre 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration1 (LOGA),
+du gouvernement et de l’administration (LOGA)1,
 arrête:
 
 Chapitre 1
@@ -26,7 +26,7 @@ Art. 1
 
 Le Conseil fédéral
 Délibérations
-(Art. 13, 16, al. 1 et 4, 17 LOGA)
+(art. 13, 16, al. 1 et 4, 17 LOGA)
 
 1 Les séances du Conseil fédéral ont lieu en règle générale une fois par semaine.
 2 Les décisions portant sur des affaires de grande importance ou ayant une portée
@@ -46,7 +46,7 @@ séances. Les décisions présidentielles selon l’art. 26, al. 1 à 3, LOGA, s
 Art. 2
 
 Planification des affaires
-(Art. 25, al. 2, let. a, 32, let. b, et 33 LOGA)
+(art. 25, al. 2, let. a, 32, let. b, et 33 LOGA)
 
 1 La planification des affaires vise à assurer que les affaires sont traitées au Conseil
 
@@ -68,7 +68,7 @@ Art. 3
 Organisation de l'administration fédérale
 
 Propositions, discussions et notes d’information
-(Art. 14, 15 et 17 LOGA)
+(art. 14, 15 et 17 LOGA)
 
 1 En règle générale, le Conseil fédéral prend ses décisions en se fondant sur des pro-
 
@@ -111,7 +111,7 @@ formels.
 Art. 5
 
 Procédure de co-rapport
-(Art. 15 et 33 LOGA)
+(art. 15 et 33 LOGA)
 
 1 La procédure de co-rapport sert à préparer la décision du Conseil fédéral. Elle doit
 
@@ -156,7 +156,7 @@ Art. 6
 L’administration
 L’administration fédérale
 Composition
-(Art. 2, al. 1 à 3, LOGA)
+(art. 2, al. 1 à 3, LOGA)
 
 1 L’administration fédérale se compose des unités administratives suivantes:
 
@@ -217,7 +217,7 @@ sont énumérées en annexe.6
 Art. 7
 
 Administration fédérale centrale
-(Art. 2, 43 et 44 LOGA)
+(art. 2, 43 et 44 LOGA)
 
 1 Les unités de l’administration fédérale centrale exécutent les tâches requises par les
 
@@ -271,7 +271,7 @@ Principes
 Art. 11
 
 Principes régissant l’activité administrative
-(Art. 3 LOGA)
+(art. 3 LOGA)
 
 L’administration fédérale agit en se fondant sur le droit fédéral ainsi que sur les
 objectifs et les priorités fixés par le Conseil fédéral. Elle observe en particulier les
@@ -293,7 +293,7 @@ dans une perspective durable, d’une façon efficace et rentable.
 Art. 12
 
 Principes régissant la direction de l’administration
-(Art. 8, 35 et 36 LOGA)
+(art. 8, 35 et 36 LOGA)
 
 1 A tous les échelons, la direction se fonde sur les principes suivants:
 
@@ -313,8 +313,7 @@ elle adapte à temps les procédures et l’organisation aux nouveaux besoins;
 d.
 
 elle utilise la marge d’appréciation dont elle dispose, exerce ses compétences
-décisionnelles et permet à ses collaborateurs d’en faire autant dans leur
-domaine;
+décisionnelles et permet à ses collaborateurs d’en faire autant dans leur domaine;
 
 e.
 
@@ -325,15 +324,14 @@ f.
 elle veille à ce que l’activité soit orientée sur les résultats et tienne compte de
 la dimension interdisciplinaire des affaires.
 
-2 Au
+2 Au surplus, la législation relative au personnel et les principes directeurs en ma-
 
-surplus, la législation relative au personnel et les principes directeurs en
-matière de politique du personnel, édictés par le Conseil fédéral, sont applicables.
+tière de politique du personnel, édictés par le Conseil fédéral, sont applicables.
 Art. 13
 
 Attribution des compétences décisionnelles dans l’administration
 fédérale centrale
-(Art. 47, al. 1, LOGA)
+(art. 47, al. 1, LOGA)
 
 1 La compétence décisionnelle selon l’art. 47, al. 1, LOGA est attribuée en fonction
 
@@ -390,7 +388,7 @@ directement supérieures.
 Art. 16
 
 Conférence des secrétaires généraux
-(Art. 53 LOGA)
+(art. 53 LOGA)
 
 1 La Conférence des secrétaires généraux est l’organe de coordination suprême. Elle
 
@@ -411,7 +409,7 @@ Art. 17
 
 Planification et controlling
 Planification
-(Art. 6, al. 1, 25, al. 2, let. a, 32, let. a, 36, al. 1, 51 et 52 LOGA)
+(art. 6, al. 1, 25, al. 2, let. a, 32, let. a, 36, al. 1, 51 et 52 LOGA)
 
 1 Le Conseil fédéral fixe les priorités et les objectifs de la planification, ainsi que les
 moyens à utiliser.
@@ -421,8 +419,7 @@ a.
 
 des planifications générales portant sur l’ensemble des domaines de la politique fédérale, telles que les grandes lignes de la politique gouvernementale
 selon l’art. 18 et les objectifs annuels du Conseil fédéral selon l’art. 19
-(plans matériels généraux) ainsi que les plans financiers prévus par la loi
-fédérale du 6 octobre 1989 sur les finances de la Confédération8 et par
+(plans matériels généraux) ainsi que les plans financiers prévus par la loi fédérale du 6 octobre 1989 sur les finances de la Confédération8 et par
 l’ordonnance du 11 juin 1990 sur les finances de la Confédération9;
 
 b.
@@ -448,7 +445,7 @@ nistratives inférieures.
 Art. 18
 
 Grandes lignes de la politique gouvernementale
-(Art. 45bis de la loi du 23 mars 1962 sur les rapports entre les conseils, LREC10)
+(art. 45bis de la loi du 23 mars 1962 sur les rapports entre les conseils, LREC10)
 
 1 Les Grandes lignes de la politique gouvernementale indiquent l’orientation politique générale de l’activité gouvernementale pendant une législature.
 2 Elles dressent un bilan de la législature précédente.
@@ -479,7 +476,7 @@ Art. 19
 Organisation de l'administration fédérale
 
 Objectifs annuels du Conseil fédéral
-(Art. 51 LOGA)
+(art. 51 LOGA)
 
 1 Les
 
@@ -493,7 +490,7 @@ fédéral selon l’art. 2, du controlling selon l’art. 21, de la surveillance
 Art. 20
 
 Objectifs annuels des départements et de la Chancellerie fédérale
-(Art. 51 LOGA)
+(art. 51 LOGA)
 
 1 Les départements et la Chancellerie fédérale harmonisent leurs objectifs annuels
 
@@ -552,7 +549,7 @@ Section 4
 172.010.1
 
 Information et communication
-(Art. 10, 10a, 11, 34, 40 et 54 LOGA)14
+(art. 10, 10a, 11, 34, 40 et 54 LOGA)14
 
 Art. 23
 1 La Chancellerie fédérale est responsable, en collaboration avec les départements,
@@ -577,7 +574,7 @@ Art. 24
 
 Surveillance
 Surveillance exercée sur l’administration
-(Art. 8, al. 3 et 4, 36, al. 3, LOGA)
+(art. 8, al. 3 et 4, 36, al. 3, LOGA)
 
 1 Au moyen de la surveillance, le Conseil fédéral, les départements et la Chancellerie
 
@@ -604,7 +601,7 @@ Art. 25
 Organisation de l'administration fédérale
 
 Contrôle
-(Art. 8, al. 3 et 4, LOGA)
+(art. 8, al. 3 et 4, LOGA)
 
 1 En tant qu’instrument de la surveillance, le contrôle sert:
 
@@ -623,7 +620,7 @@ indépendant de celle-ci.
 Art. 2615
 
 Contrôle exercé par le Conseil fédéral
-(Art. 8, al. 3 et 4, 25, al. 2, let. c et d, 32, let. e, LOGA)
+(art. 8, al. 3 et 4, 25, al. 2, let. c et d, 32, let. e, LOGA)
 
 Dans l’exercice des tâches de contrôle prévues par la loi, le Conseil fédéral et le président de la Confédération sont assistés par la Chancellerie fédérale. S’il y a lieu
 d’approfondir une question interdépartementale, un groupe de travail selon l’art. 56
@@ -676,7 +673,7 @@ Art. 27b
 
 172.010.1
 
-Procédures concomittantes
+Procédures concomitantes
 
 1 Une enquête administrative ne doit pas gêner une enquête pénale ni une enquête
 
@@ -690,8 +687,7 @@ Autorité ordonnant l’ouverture de l’enquête
 
 1 Le chef du département ou le chancelier de la Confédération ordonne l’ouverture
 
-d’une enquête administrative dans les unités qui lui sont subordonnées. Il peut
-déléguer cette compétence aux unités qui lui sont subordonnées.
+d’une enquête administrative dans les unités qui lui sont subordonnées. Il peut déléguer cette compétence aux unités qui lui sont subordonnées.
 2 Le Conseil fédéral ordonne l’ouverture d’une enquête administrative si plus d’un
 
 département ou un département et la Chancellerie fédérale sont concernés.
@@ -795,11 +791,11 @@ Exécution de l’enquête
 
 1 Pour constater les faits, l’organe chargé de l’enquête procède à l’administration des
 
-preuves conformément à l’art. 12 de la loi fédérale du 20 décembre 1968 sur la
-procédure administrative20. L’audition de témoins n’est pas reconnue dans les enquêtes administratives.
-2 Les autorités et les employés de la Confédération touchés par une enquête adminis-
+preuves conformément à l’art. 12 de la loi fédérale du 20 décembre 1968 sur la procédure administrative20. L’audition de témoins n’est pas reconnue dans les enquêtes
+administratives.
+2 Les autorités et les employés de la Confédération touchés par une enquête admi-
 
-trative sont tenus de collaborer à la constatation des faits.
+nistrative sont tenus de collaborer à la constatation des faits.
 3 Si, au cours de l’enquête, il doit demander des informations visées par le secret de
 
 fonction à d’autres départements ou à la Chancellerie fédérale, l’organe chargé de
@@ -872,10 +868,13 @@ Art. 28
 
 Ordonnances du Conseil fédéral sur l’organisation des départements
 et de la Chancellerie fédérale
-(Art. 31, al. 3, 43 et 47 LOGA)
+(art. 31, al. 3, 43 et 47 LOGA)
 
 Le Conseil fédéral édicte une ordonnance sur l’organisation de chaque département
 et de la Chancellerie fédérale. Cette ordonnance règle notamment:
+
+21
+
 a.
 
 les objectifs, les principes et les compétences décisionnelles du département
@@ -892,11 +891,18 @@ l’attribution des unités administratives décentralisées et, pour autant qu�
 ne soient pas définis dans d’autres dispositions, leurs objectifs, leurs tâches
 et leurs compétences décisionnelles.
 
+RS 235.1
+
+13
+
+172.010.1
 Art. 29
+
+Organisation de l'administration fédérale
 
 Règlements d’organisation des départements et de la Chancellerie
 fédérale
-(Art. 37 et 43, al. 4, LOGA)
+(art. 37 et 43, al. 4, LOGA)
 
 1 Les
 
@@ -904,16 +910,7 @@ départements et la Chancellerie fédérale se donnent chacun un règlement
 d’organisation. Ce règlement peut notamment fixer:
 a.
 
-21
-
 les principes de direction du département ou de la Chancellerie fédérale;
-RS 235.1
-
-13
-
-172.010.1
-
-Organisation de l'administration fédérale
 
 b.
 
@@ -924,7 +921,10 @@ c.
 
 la délégation de signature;
 
-d.22 le recours des groupements et des offices à des consultants externes.
+d.22
+
+le recours des groupements et des offices à des consultants externes.
+
 2 Les
 
 départements responsables ou la Chancellerie fédérale peuvent arrêter un
@@ -942,6 +942,12 @@ Instructions et documents auxiliaires
 Chancellerie fédérale assurent le bon fonctionnement de l’administration au moyen
 d’instructions et de documents auxiliaires.
 2 Les instructions et les documents auxiliaires portent notamment sur:
+
+22
+23
+24
+
+14
 
 a.
 
@@ -979,6 +985,16 @@ la composition, la nomination, les mandats et les procédures des organes
 d’état-major, de planification et de coordination, ainsi que leurs rapports
 avec le reste de l’administration;
 
+Introduite par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 2827).
+Abrogée par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
+[RO 1991 1632, 1996 1651 art. 22. RO 2005 4103 art. 22]. Voir actuellement l’O du
+17 août 2005 sur la consultation (RS 172.061.1).
+
+Organisation du gouvernement et de l'administration - O
+
+172.010.1
+
 i.
 
 les relations de l’administration fédérale avec l’étranger;
@@ -996,20 +1012,6 @@ l.
 l’autorisation de régler seul des affaires donnée au président de la Confédération en vertu de l’art. 26, al. 4, LOGA;
 
 m. la coordination de l’information et de la communication.
-22
-23
-24
-
-14
-
-Introduite par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 2827).
-Abrogée par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
-RS 172.062
-
-Organisation du gouvernement et de l'administration - O
-
-172.010.1
 
 Section 2
 Autorisation de procéder à des actes pour un Etat étranger et pour
@@ -1036,28 +1038,12 @@ Section 3
 
 Art. 3230
 
-Section 4
-Gestion par mandats de prestations et enveloppes budgétaires (GMEB)
-(Art. 44 LOGA)
-
-Art. 33
-1 Les
-
-conditions-cadres minimales suivantes sont applicables aux unités GMEB
-visées à l’art. 7, al. 3:
-a.
-
 25
 26
 27
 28
 29
 30
-
-se fondant sur le mandat de prestations du Conseil fédéral, le département
-responsable conclut avec les unités GMEB une convention annuelle sur les
-prestations. Si une partie seulement d’un office est régie conformément aux
-principes GMEB, la conclusion de la convention peut être déléguée à
 
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le
 1er fév. 2004 (RO 2004 433).
@@ -1075,8 +1061,24 @@ Abrogé par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
 
 Organisation de l'administration fédérale
 
+Section 4
+Gestion par mandats de prestations et enveloppes budgétaires (GMEB)
+(art. 44 LOGA)
+
+Art. 33
+1 Les
+
+conditions-cadres minimales suivantes sont applicables aux unités GMEB
+visées à l’art. 7, al. 3:
+a.
+
+se fondant sur le mandat de prestations du Conseil fédéral, le département
+responsable conclut avec les unités GMEB une convention annuelle sur les
+prestations. Si une partie seulement d’un office est régie conformément aux
+principes GMEB, la conclusion de la convention peut être déléguée à
 l’office; l’approbation par le département de la convention sur les prestations
 est alors réservée;
+
 b.
 
 les unités GMEB présentent un rapport chaque année;
@@ -1105,7 +1107,17 @@ L’arrêté du Conseil fédéral du 7 juillet 1971 donnant pouvoir aux départe
 la chancellerie fédérale d’accorder l’autorisation prévue à l’art. 271, ch. 1, du code
 pénal31 est abrogé.
 
+31
+
+16
+
+[RO 1971 1053]
+
+Organisation du gouvernement et de l'administration - O
+
 Section 6
+
+172.010.1
 
 Entrée en vigueur
 
@@ -1117,17 +1129,16 @@ Art. 35
 
 1999 sur l’organisation de la chancellerie fédérale32.
 
-31
 32
 
-16
-
-[RO 1971 1053]
 RS 172.210.10. Cette ordonnance entre en vigueur le 1er juin 1999.
 
-Organisation du gouvernement et de l'administration - O
+17
 
 172.010.1
+
+Organisation de l'administration fédérale
+
 Annexe33
 (art. 6, al. 3)
 
@@ -1147,6 +1158,8 @@ Incumbensà federal per la protecziun da datas
 
 33
 
+18
+
 Mise à jour selon l’art. 17 al. 4 de l’O du 14 juin 1999 sur l’organisation du DFE
 (RS 172.216.1), le ch. 2 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du DETEC
 (RS 172.217.1), le ch. II 5 de l’annexe à l’O du 17 nov. 1999 sur l’organisation du DFJP
@@ -1162,14 +1175,12 @@ suisse des produits pharmaceutiques (RS 812.216), le ch. II des O du 10 avril 20
 (RS 172.214.1), l’art. 2 de l’O du 19 déc. 2003 (RO 2004 301), le ch. II 1 de l’annexe
 à l’O du 19 nov. 2003 sur le domaine des EPF ( RS 414.110.3), le ch. II de l’O
 du 18 août 2004 (RO 2004 4123), le ch. 7 de l’annexe à l’O du 3 nov. 2004
-(RO 2004 4813), le ch. II 1 de l’O du 10 déc. 2004 (RO 2004 5257) et selon le ch. 2 de
-l'annexe à l'O du 27 avril 2005, en vigueur depuis le 1er juillet 2005 (RO 2005 2885).
+(RO 2004 4813), le ch. II 1 de l’O du 10 déc. 2004 (RO 2004 5257), le ch. 2 de l’annexe à
+l’O du 27 avril 2005 (RO 2005 2885) et le ch. II 1 de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5441).
 
-17
+Organisation du gouvernement et de l'administration - O
 
 172.010.1
-
-Organisation de l'administration fédérale
 
 B. Départements:
 Die Departemente:
@@ -1211,11 +1222,11 @@ Präsenz Schweiz
 Presenza Svizzera
 Preschientscha Svizra
 
-18
-
-Organisation du gouvernement et de l'administration - O
+19
 
 172.010.1
+
+Organisation de l'administration fédérale
 
 Département fédéral de l’intérieur
 Eidgenössisches Departement des Innern
@@ -1259,11 +1270,11 @@ Staatssekretariat für Bildung und Forschung
 Segreteria di Stato per l’educazione e la ricerca
 Secretariat da stadi per furmaziun e perscrutaziun
 
-19
+20
+
+Organisation du gouvernement et de l'administration - O
 
 172.010.1
-
-Organisation de l'administration fédérale
 
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
@@ -1304,11 +1315,11 @@ Swissmedic, Istituto svizzero per gli agenti terapeutici
 Swissmedic, Institut svizzer per products terapeutics
 Swissmedic, Swiss Agency for Therapeutic Products
 
-20
-
-Organisation du gouvernement et de l'administration - O
+21
 
 172.010.1
+
+Organisation de l'administration fédérale
 
 Département fédéral de justice et police
 Eidgenössisches Justiz-und Polizeidepartement
@@ -1350,11 +1361,11 @@ Bundesanwaltschaft
 Ministero pubblico della Confederazione
 Procura publica federala
 
-21
+22
+
+Organisation du gouvernement et de l'administration - O
 
 172.010.1
-
-Organisation de l'administration fédérale
 
 Département fédéral de la défense, de la protection de la population
 et des sports
@@ -1399,14 +1410,14 @@ Instrucziun superiura dal cader da l’armada
 34
 35
 
-22
-
 état-major
 état-major
 
-Organisation du gouvernement et de l'administration - O
+23
 
 172.010.1
+
+Organisation de l'administration fédérale
 
 Forces terrestres
 Heer
@@ -1451,11 +1462,11 @@ Uffizi federal da sport
 2. Unités de l’administration fédérale décentralisée:
 Aucune
 
-23
+24
+
+Organisation du gouvernement et de l'administration - O
 
 172.010.1
-
-Organisation de l'administration fédérale
 
 Département fédéral des finances
 Eidgenössisches Finanzdepartement
@@ -1500,11 +1511,11 @@ Régie fédérale des alcools
 Eidgenössische Alkoholverwaltung
 Regia federale degli alcool
 Administraziun federala d’alcohol
-24
-
-Organisation du gouvernement et de l'administration - O
+25
 
 172.010.1
+
+Organisation de l'administration fédérale
 
 Contrôle fédéral des finances
 Eidgenössische Finanzkontrolle
@@ -1519,11 +1530,11 @@ Pensionskasse des Bundes PUBLICA
 Cassa pensioni della Confederazione PUBLICA
 Cassa federala da pensiun PUBLICA
 
-25
+26
+
+Organisation du gouvernement et de l'administration - O
 
 172.010.1
-
-Organisation de l'administration fédérale
 
 Département fédéral de l’économie
 Eidgenössisches Volkswirtschaftsdepartement
@@ -1568,11 +1579,11 @@ Commission de la concurrence
 Wettbewerbskommission
 Commissione della concorrenza
 Cummissiun da concurrenza
-26
-
-Organisation du gouvernement et de l'administration - O
+27
 
 172.010.1
+
+Organisation de l'administration fédérale
 
 Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication
@@ -1594,10 +1605,6 @@ Office fédéral de l’aviation civile
 Bundesamt für Zivilluftfahrt
 Ufficio federale dell’aviazione civile
 Uffizi federal d’aviatica civila
-Office fédéral des eaux et de la géologie
-Bundesamt für Wasser und Geologie
-Ufficio federale delle acque e della geologia
-Uffizi federal per aua e geologia
 Office fédéral de l’énergie
 Bundesamt für Energie
 Ufficio federale dell’energia
@@ -1610,21 +1617,21 @@ Office fédéral de la communication
 Bundesamt für Kommunikation
 Ufficio federale delle comunicazioni
 Uffizi federal da communicaziun
-Office fédéral de l’environnement, des forêts et du paysage
-Bundesamt für Umwelt, Wald und Landschaft
-Ufficio federale dell’ambiente, delle foreste e del paesaggio
-Uffizi federal d’ambient, guaud e cuntrada
-
-27
-
-172.010.1
-
-Organisation de l'administration fédérale
-
+Office fédéral de l’environnement
+Bundesamt für Umwelt
+Ufficio federale dell’ambiente
+Uffizi federal d’ambient
 Office fédéral du développement territorial
 Bundesamt für Raumentwicklung
 Ufficio federale dello sviluppo territoriale
 Uffizi federal da svilup dal territori
+
+28
+
+Organisation du gouvernement et de l'administration - O
+
+172.010.1
+
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
 Bureau d’enquête sur les accidents d’aviation et Bureau d’enquête sur les
@@ -1657,4 +1664,10 @@ Servizio di sorveglianza della corrispondenza postale e del traffico delle
 telecomunicazioni
 Servetsch da surveglianza de la correspundenza per posta e telecommunicaziun
 
-28
+29
+
+172.010.1
+
+30
+
+Organisation de l'administration fédérale
