@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/53/577_573_593"
 title: "Handelsregisterverordnung vom 7. Juni 1937 (HRegV)"
 short: "HRegV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/53/577_573_593/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-53-577_573_593-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/53/577_573_593/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-53-577_573_593-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Handelsregisterverordnung
 221.411
 
 (HRegV)1
-vom 7. Juni 1937 (Stand am 14. Dezember 2004)
+vom 7. Juni 1937 (Stand am 20. September 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 929, 936 und 936a des Obligationenrechts (OR)2
@@ -117,11 +117,16 @@ len, sind auf Verlangen des Departements zur Verantwortung zu ziehen und in schw
 3 Das eidgenössische Amt kann den kantonalen Behörden allgemeine
 
 Weisungen zwingender Natur in Handelsregistersachen erteilen.9
+Art. 510
+Rechtschutz
 
-6
+1 Gegen Entscheide und Verfügungen letzter kantonaler Instanzen und
+
+gegen Verfügungen des eidgenössischen Amtes kann Verwaltungs6
 7
 8
 9
+10
 
 2
 
@@ -132,17 +137,14 @@ Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2230).
 Fassung gemäss Anhang Ziff. 4 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
 (AS 2004 433).
+Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2230).
 
 Handelsregister
 
 221.411
 
-Art. 510
-Rechtschutz
-
-1 Gegen Entscheide und Verfügungen letzter kantonaler Instanzen und
-
-gegen Verfügungen des eidgenössischen Amtes kann Verwaltungsgerichtsbeschwerde erhoben werden (Art. 97 und 98 Bst. g OG11).
+gerichtsbeschwerde erhoben werden (Art. 97 und 98 Bst. g OG11).
 Vorbehalten bleibt die Beschwerde an die Eidgenössische Rekurskommission für geistiges Eigentum gegen Verfügungen des eidgenössischen Amtes über die Unzulässigkeit einer Firmenbezeichnung oder
 des Namens von Vereinen und Stiftungen (Art. 36 Abs. 2 des Markenschutzgesetzes vom 28. August 199212).
 2 Das Bundesamt für Justiz ist zur Verwaltungsgerichtsbeschwerde an
@@ -179,15 +181,16 @@ maschine vorzunehmen. Korrekturen auf chemischem oder mechanischem Wege oder dur
 2 Schriftfehler können am Rande berichtigt werden; Berichtigungen
 
 sind zu beglaubigen.
+3 Unrichtigkeiten, die nach Vornahme der Eintragung zutage treten,
 
-10
+sind durch eine neue Eintragung zu berichtigen, auf welche durch
+Randvermerk hinzuweisen ist.
+
 11
 12
 13
 14
 
-Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2230).
 SR 173.110
 SR 232.11
 SR 173.110
@@ -199,11 +202,6 @@ Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
 Ergänzungs- und Ausführungserlasse zum OR
 
 221.411
-
-3 Unrichtigkeiten, die nach Vornahme der Eintragung zutage treten,
-
-sind durch eine neue Eintragung zu berichtigen, auf welche durch
-Randvermerk hinzuweisen ist.
 Art. 9
 Öffentlichkeit
 
@@ -233,12 +231,6 @@ II. Das Register
 Art. 10
 Inhalt des
 Registers
-
-15
-16
-17
-
-4
 
 1 Das Handelsregister enthält Eintragungen über:16
 
@@ -274,20 +266,29 @@ h.
 
 Vereine (Art. 60 ff. des Zivilgesetzbuches17 – ZGB);
 
-Fassung gemäss Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-SR 210
-
-221.411
-
-Handelsregister
-
 i.
 
 Stiftungen (Art. 80 ff. ZGB);
 
 k.18 Institute des öffentlichen Rechts (Art. 2 Bst. d FusG);
+15
+16
+17
+18
+
+4
+
+Fassung gemäss Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+SR 210
+Fassung gemäss Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
+
+221.411
+
+Handelsregister
+
 l.
 
 Zweigniederlassungen (Art. 935 OR);
@@ -320,30 +321,6 @@ Strich abzuschliessen. Überdies wird, neben der Ordnungsnummer und
 dem Datum der Löschung, der Grund der letzteren erwähnt.
 Gegebenenfalls ist auf die Nachfolge und den Übergang von Aktiven
 und Passiven hinzuweisen.
-
-18
-19
-20
-21
-22
-23
-
-Fassung gemäss Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
-Eingefügt durch Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-Ursprünglich Bst. m.
-Fassung gemäss Ziff. I des BRB vom 6. Mai 1970, in Kraft seit 1. Juli 1970
-(AS 1970 733).
-Fassung gemäss Ziff. I des BRB vom 6. Mai 1970, in Kraft seit 1. Juli 1970
-(AS 1970 733).
-Fassung gemäss Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
-
-5
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 Art. 13
 Hauptregister in
 Buchform, Verwendung der
@@ -358,6 +335,33 @@ Raum beansprucht.25
 2 Beanspruchen die Eintragung und die nachfolgenden Änderungen
 
 einer Firma mehr als ein Blatt, so ist bei der Fortsetzung auf einem
+19
+20
+21
+22
+23
+24
+25
+
+Eingefügt durch Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+Ursprünglich Bst. m.
+Fassung gemäss Ziff. I des BRB vom 6. Mai 1970, in Kraft seit 1. Juli 1970
+(AS 1970 733).
+Fassung gemäss Ziff. I des BRB vom 6. Mai 1970, in Kraft seit 1. Juli 1970
+(AS 1970 733).
+Fassung gemäss Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
+Fassung gemäss Ziff. I des BRB vom 6. Mai 1970, in Kraft seit 1. Juli 1970
+(AS 1970 733).
+Fassung gemäss Ziff. I des BRB vom 6. Mai 1970, in Kraft seit 1. Juli 1970
+(AS 1970 733).
+
+5
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+
 neuen Blatt der letzte Totalbestand zu übertragen und auf dem neuen
 sowohl als auf dem alten Blatt durch eine bezügliche Verweisung der
 Zusammenhang herzustellen.
@@ -391,31 +395,8 @@ Verzeichnisse können als Aufzeichnungen auf elektronischen
 Datenträgern geführt werden, sofern die Eintragungen, einschliesslich
 die Änderungen und Löschungen, jederzeit lesbar gemacht und ausgedruckt werden können. Ausnahmsweise kann das eidgenössische
 Amt unter den gleichen Voraussetzungen die Führung des Hauptregisters mittels elektronischer Datenverarbeitung gestatten.
-
-24
-25
-26
-27
-28
-
-6
-
-Fassung gemäss Ziff. I des BRB vom 6. Mai 1970, in Kraft seit 1. Juli 1970
-(AS 1970 733).
-Fassung gemäss Ziff. I des BRB vom 6. Mai 1970, in Kraft seit 1. Juli 1970
-(AS 1970 733).
-Eingefügt durch Ziff. I des BRB vom 6. Mai 1970, in Kraft seit 1. Juli 1970
-(AS 1970 733).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-Eingefügt durch Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-
-Handelsregister
-
-221.411
-
 Art. 16
+
 Bücher
 
 Die beim Handelsregister verwendeten Bücher müssen gebunden und
@@ -428,8 +409,26 @@ Kartenregister
 1 Die
 
 Art. 17
+
+26
+27
+28
+
+6
+
 Führung von Kartenregistern bedarf der Genehmigung des
 eidgenössischen Amtes.
+
+Eingefügt durch Ziff. I des BRB vom 6. Mai 1970, in Kraft seit 1. Juli 1970
+(AS 1970 733).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+Eingefügt durch Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+
+Handelsregister
+
+221.411
 
 2 Wird ein Kartenregister nicht zuverlässig geführt, so kann das Eid-
 
@@ -469,16 +468,6 @@ Handelsregister.
 
 eingetragen werden, wenn das öffentliche Interesse es rechtfertigt,
 ihnen Wirkung gegenüber Dritten zu verleihen.
-
-29
-
-Fassung gemäss Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
-
-7
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 Art. 21
 Prüfungspflicht
 des Registerführers
@@ -495,9 +484,20 @@ Art. 22
 Anmeldende
 Personen
 
+29
+
 1 Gesetz und Verordnung bestimmen, wem die Anmeldung einer Ein-
 
 tragung in das Handelsregister obliegt.
+
+Fassung gemäss Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
+
+7
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+
 2 Bei juristischen Personen erfolgt die Anmeldung durch die Verwal-
 
 tung. Besteht diese aus mehreren Personen, so hat der Präsident oder
@@ -535,10 +535,18 @@ Stellvertreter zeichnen, die nach den Umständen als hiezu bevollmächtigt zu be
 2 Der Registerführer kann sich im Falle des Todes des Inhabers einer
 
 Einzelfirma zur Löschung dieser Firma mit der Anmeldung eines einzigen Erben begnügen, wenn der Geschäftsbetrieb aufgehört hat.
+Art. 25
+b. Geschäftslokal, Angaben
+persönlicher
+Natur
 
 30
 
 8
+
+Die Änderung des Geschäftslokals (der Adresse) bei gleich bleibendem Sitz kann durch einen im Handelsregister eingetragenen Unterschriftsberechtigten der Firma und die Änderung der Angaben über
+Namen, Heimatort (Staatsangehörigkeit) oder Wohnort einer im Handelsregister eingetragenen Person durch letztere selbst angemeldet
+werden.
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2380).
@@ -547,16 +555,7 @@ Handelsregister
 
 221.411
 
-Art. 25
-b. Geschäftslokal, Angaben
-persönlicher
-Natur
-
-Die Änderung des Geschäftslokals (der Adresse) bei gleich bleibendem Sitz kann durch einen im Handelsregister eingetragenen Unterschriftsberechtigten der Firma und die Änderung der Angaben über
-Namen, Heimatort (Staatsangehörigkeit) oder Wohnort einer im Handelsregister eingetragenen Person durch letztere selbst angemeldet
-werden.
 Art. 25a31
-
 Ausscheiden
 einer eintragungspflichtigen
 Person
@@ -592,29 +591,35 @@ Firma in
 verschiedenen
 Sprachen
 
-31
-
 Wird eine Firma in mehreren Sprachen geführt, so ist nur eine Firmaunterschrift in jeder Sprache der Anmeldung beizusetzen. Die
 Erfüllung dieses Erfordernisses vorbehalten, braucht ein Zeichnungsberechtigter seinen Namenszug nur einmal abzugeben.
 
-Eingefügt durch Ziff. I der V vom 21. April 1982 (AS 1982 558). Fassung gemäss Ziff. I
-der V vom 9. Juni 1992 (AS 1992 1213).
-
-9
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
-Art. 2832
 Anmeldungsbelege
 
 1 Am Schluss der Eintragung sind die Belege einzeln aufzuführen.
+
+Art. 2832
 2 Beruhen die einzutragenden Tatsachen auf Beschlüssen oder Wahlen
 
 von Organen einer juristischen Person, so ist, sofern das Gesetz nicht
 eine öffentliche Urkunde vorschreibt, das Protokoll oder ein Auszug
 aus dem Protokoll des Organs als Beleg zur Anmeldung einzureichen.
 Das Protokoll oder der Auszug aus dem Protokoll muss vom Vorsitzenden und vom Protokollführer des Organs unterzeichnet sein.
+
+31
+32
+
+Eingefügt durch Ziff. I der V vom 21. April 1982 (AS 1982 558). Fassung gemäss Ziff. I
+der V vom 9. Juni 1992 (AS 1992 1213).
+Fassung gemäss Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
+
+9
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+
 Anstelle von Originalen können von einer Urkundsperson beglaubigte
 Fotokopien eingereicht werden.
 3 Das Handelsregisteramt kann die Übereinstimmung des Auszuges
@@ -645,20 +650,26 @@ errichtete
 öffentliche
 Urkunde
 
-32
-33
-
-10
-
 Eine im Ausland errichtete öffentliche Urkunde kann entgegengenommen werden, wenn sie mit einer Bescheinigung der für den Errichtungsort zuständigen Behörde versehen ist, aus welcher sich ergibt,
 dass sie von der zuständigen öffentlichen Urkundsperson errichtet
 worden ist. Ferner sind, unter Vorbehalt abweichender Bestimmungen
 von Staatsverträgen, die Beglaubigungen der ausländischen Regierung
 und der zuständigen diplomatischen oder konsularischen Vertretung
 der Schweiz beizufügen.
+Art. 31
 
-Fassung gemäss Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
+Unvollständige
+Anmeldung
+
+33
+
+10
+
+Ist eine Anmeldung nicht vorschriftsgemäss unterzeichnet oder können
+nicht alle vorgeschriebenen Anmeldungsbelege beigebracht werden, so
+kann die kantonale Aufsichtsbehörde die Ermächtigung zur Eintragung
+erteilen, wenn besondere Umstände eine Ausnahme rechtfertigen.
+
 Fassung gemäss Ziff. I des BRB vom 6. Mai 1970, in Kraft seit 1. Juli 1970
 (AS 1970 733).
 
@@ -666,22 +677,13 @@ Handelsregister
 
 221.411
 
-Art. 31
-Unvollständige
-Anmeldung
-
-Ist eine Anmeldung nicht vorschriftsgemäss unterzeichnet oder können
-nicht alle vorgeschriebenen Anmeldungsbelege beigebracht werden, so
-kann die kantonale Aufsichtsbehörde die Ermächtigung zur Eintragung
-erteilen, wenn besondere Umstände eine Ausnahme rechtfertigen.
-
+Art. 32
 Privatrechtlicher
 Einspruch gegen
 eine Eintragung
 
 1 Erheben Dritte wegen Verletzung ihrer Rechte beim Handelsregister-
 
-Art. 32
 führer Einspruch gegen eine vollzogene Eintragung, so sind sie an den
 Richter zu weisen, es sei denn, dass sie sich auf Vorschriften berufen,
 die von der Registerbehörde von Amtes wegen zu beobachten sind.
@@ -719,24 +721,23 @@ aufzubewahren, dass sie jederzeit zur Hand sind.
 
 geschehen, dass die Lostrennung eines einzelnen Aktenstückes ohne
 Beschädigung möglich ist.
-
-11
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 Art. 35
 Beschlüsse der
-Gläubigerversammlungen von
-Anleihensobligationen
+Gläubigerversammlungen
+von Anleihensobligationen
 
 Die Urkunden über die Beschlüsse der Gläubigerversammlung von
 Anleihensobligationen werden beim Handelsregister aufbewahrt. Ihre
 Einreichung ist im Tagebuch und im Hauptregister unter der Firma des
 Schuldners einzutragen, im letzteren in der Kolonne «Bemerkungen»
 unter Erwähnung des Eingangsdatums.
-Art. 3634
 
+11
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+Art. 3634
 Aufbewahrung
 der Register
 und Akten
@@ -779,26 +780,28 @@ zu keinen Täuschungen Anlass geben und keinem öffentlichen Interesse widerspre
 2 Stellt sich nach dem Vollzug einer Eintragung heraus, dass sie diesen
 
 Anforderungen nicht entspricht, so ist sie im Verfahren gemäss Artikel 60 zu ändern oder zu löschen.
+Art. 3935
+Art. 40
+Personalangaben
 
 34
+35
 
 12
 
+Unter Vorbehalt der Vorschriften über die Firmenbildung ist bei allen
+in irgendeiner Eigenschaft im Handelsregister zu erwähnenden Personen neben dem Familiennamen mindestens ein ausgeschriebener Vor-
+
 Fassung gemäss Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
+Aufgehoben durch Ziff. I der V vom 29. Sept. 1997 (AS 1997 2230).
 
 Handelsregister
 
 221.411
 
-Art. 3935
-Art. 40
-Personalangaben
-
-Unter Vorbehalt der Vorschriften über die Firmenbildung ist bei allen
-in irgendeiner Eigenschaft im Handelsregister zu erwähnenden Personen neben dem Familiennamen mindestens ein ausgeschriebener Vorname, die Staatsangehörigkeit (bei Schweizerbürgern der Heimatort)
+name, die Staatsangehörigkeit (bei Schweizerbürgern der Heimatort)
 und der Wohnort zu nennen.
 Art. 41
-
 Gesellschaften
 als Mitglieder
 anderer Gesellschaften oder
@@ -810,7 +813,6 @@ können sich weder als unbeschränkt haftende Gesellschafter an Kollektiv- oder 
 der Verwaltung juristischer Personen oder zeichnungsberechtigten
 Vertretern bestellt werden. Vorbehalten bleiben die Artikel 811 und
 815 Absatz 2 OR und die Wahl zu Liquidatoren.
-Art. 42
 
 Natur des
 Geschäftes,
@@ -818,6 +820,7 @@ Geschäftslokal
 
 1 Bei Einzelfirmen, Kollektiv- und Kommanditgesellschaften ist die
 
+Art. 42
 Natur des Geschäftes und bei juristischen Personen ihr Zweck kurz
 und sachlich einzutragen.
 2 Ferner ist in allen Fällen in der Eintragung das Geschäftslokal oder
@@ -849,11 +852,21 @@ OR oder Art. 38 Abs. 1 HRegV).
 kann er von einer Dienststelle der öffentlichen
 Verwaltung oder von einer privaten Organisation eine Stellungnahme
 einholen.
+Art. 4537
 
-35
+Massgebliche
+Schreibweise für
+Firma und
+Namen
+
 36
+37
 
-Aufgehoben durch Ziff. I der V vom 29. Sept. 1997 (AS 1997 2230).
+Für die Eintragung der Firma oder des Namens ist für alle sprachlichen
+Fassungen die Schreibweise massgebend, die enthalten ist in:
+
+Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2230).
 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2230).
 
@@ -862,14 +875,6 @@ Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
 Ergänzungs- und Ausführungserlasse zum OR
 
 221.411
-Art. 4537
-Massgebliche
-Schreibweise für
-Firma und
-Namen
-
-Für die Eintragung der Firma oder des Namens ist für alle sprachlichen
-Fassungen die Schreibweise massgebend, die enthalten ist in:
 a.
 
 der Handelsregisteranmeldung bei Einzelunternehmen;
@@ -911,32 +916,12 @@ Art. 4840
 Geschäftsbezeichnung
 und Enseigne
 
-37
-38
-39
-40
-
-14
-
 Besondere Bezeichnungen des Geschäftsbetriebes (Geschäftsbezeichnungen) und besondere Bezeichnungen des Geschäftslokals
 (Enseignes) können im Handelsregister eingetragen werden. Die
 Eintragung gewährt kein Recht auf ausschliesslichen Gebrauch. Sie
 untersteht den Bestimmungen der Artikel 38 Absatz 1, 61 und 67.
-
-Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2230).
-Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2230).
-Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2230).
-Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2230).
-
-Handelsregister
-
-221.411
-
 Art. 49 41
+
 Verlegung des
 Sitzes
 1. Innerhalb der
@@ -948,7 +933,27 @@ andern Registerbezirk
 zuerst die Eintragung in das am neuen Sitz zuständige Register vorzunehmen. Neben den für eine Neueintragung vorgeschriebenen Angaben ist der bisherige Sitz zu erwähnen.
 2 Der Anmeldung am neuen Sitz ist ein Auszug aus dem Register des
 
-bisherigen Sitzes beizufügen. Handelt es sich um eine juristische Person, so ist ausserdem der Ausweis über die Statutenänderung und weitere Änderungen, ein vom Registerführer des bisherigen Sitzes beglaubigtes Exemplar der Statuten sowie ein Exemplar der neuen Statuten
+bisherigen Sitzes beizufügen. Handelt es sich um eine juristische Per38
+39
+40
+41
+
+14
+
+Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2230).
+Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2230).
+Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2230).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+
+221.411
+
+Handelsregister
+
+son, so ist ausserdem der Ausweis über die Statutenänderung und weitere Änderungen, ein vom Registerführer des bisherigen Sitzes beglaubigtes Exemplar der Statuten sowie ein Exemplar der neuen Statuten
 beizufügen.
 3 Der Registerführer am neuen Sitz übermittelt dem Registerführer am
 
@@ -973,31 +978,6 @@ Rechtsform möglich ist (Art. 161 Abs. 1 des BG vom 18. Dez. 198743
 stellung unter das schweizerische Recht auch ohne Berücksichtigung
 des ausländischen Rechts zulassen, insbesondere wenn erhebliche
 schweizerische Interessen es erfordern (Art. 161 Abs. 1 IPRG).45
-
-41
-42
-43
-44
-
-45
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-SR 291
-Fassung gemäss Ziff. I 36 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
-Fassung gemäss Ziff. I 36 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
-
-15
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 3 Eine
 
 Gesellschaft, die nach schweizerischem Recht eintragungspflichtig ist, untersteht schweizerischem Recht, sobald sie nachweist,
@@ -1011,9 +991,34 @@ Belege
 Die Anmeldungspflichtigen müssen dem Handelsregisteramt zusätzlich folgende besondere Belege einreichen:
 a.
 
+42
+43
+44
+
+45
+
+46
+
 einen Ausweis über den rechtlichen Bestand der Gesellschaft
 im Ausland;
 
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+SR 291
+Fassung gemäss Ziff. I 36 der V vom 26. Juni 1996 über die Neuzuordnung von
+Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
+(AS 1996 2243).
+Fassung gemäss Ziff. I 36 der V vom 26. Juni 1996 über die Neuzuordnung von
+Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
+(AS 1996 2243).
+Eingefügt durch Ziff. I der V vom 15. Nov. 1989 (AS 1989 2380). Fassung gemäss Ziff. I
+der V vom 21. April 2004, in Kraft seit 1. Juli 2004 (AS 2004 2669).
+
+15
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
 b.
 
 eine Bescheinigung der zuständigen ausländischen Behörde
@@ -1044,12 +1049,6 @@ in das Handelsregister
 ohne Neugründung schweizerischem Recht, so gelten für die Eintragung die Bestimmungen über die Neueintragung.
 2 Zusätzlich werden eingetragen:
 
-46
-47
-48
-
-16
-
 a.
 
 das Datum des Beschlusses, mit dem sich die Gesellschaft
@@ -1060,16 +1059,6 @@ b.
 
 die Firma oder der Name, die Rechtsform, der Sitz und die
 Registrierungsstelle, die zuständig war, bevor sich die Gesellschaft schweizerischem Recht unterstellt hat.
-
-Eingefügt durch Ziff. I der V vom 15. Nov. 1989 (AS 1989 2380). Fassung gemäss Ziff. I
-der V vom 21. April 2004, in Kraft seit 1. Juli 2004 (AS 2004 2669).
-Eingefügt durch Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
-SR 291
-
-221.411
-
-Handelsregister
 
 Art. 5149
 1 Eine schweizerische Gesellschaft kann sich ohne Liquidation und
@@ -1095,6 +1084,22 @@ FusG findet sinngemäss Anwendung.
 einer besonders befähigten Revisorin oder eines besonders befähigten
 Revisors bestätigt wird, dass die Forderungen der Gläubigerinnen und
 Gläubiger im Sinne von Artikel 46 FusG sichergestellt oder erfüllt
+47
+48
+49
+
+16
+
+Eingefügt durch Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
+SR 291
+Fassung gemäss Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
+
+221.411
+
+Handelsregister
+
 worden sind oder dass die Gläubigerinnen und Gläubiger mit der
 Löschung einverstanden sind (Art. 164 IPRG50).
 Art. 51a51
@@ -1130,24 +1135,6 @@ Eintragspflicht
 1 Wer ein Handels-, ein Fabrikations- oder ein anderes nach kaufmän-
 
 nischer Art geführtes Gewerbe betreibt, ist verpflichtet, sich am Ort
-49
-50
-51
-52
-
-Fassung gemäss Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
-SR 291
-Eingefügt durch Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
-SR 291
-
-17
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
-
 seiner Hauptniederlassung in das Handelsregister eintragen zu lassen
 (Art. 934 Abs. 1 OR).
 2 Die Eintragspflicht beginnt mit der Eröffnung des Betriebes.
@@ -1158,6 +1145,10 @@ Art. 53
 Die Arten der
 eintragspflichtigen Gewerbe
 
+50
+51
+52
+
 A. Zu den Handelsgewerben gehören insbesondere:
 1.
 
@@ -1166,6 +1157,16 @@ irgendwelcher Art und die Wiederveräusserung derselben in
 unveränderter oder veränderter Form (der Hausierhandel wird
 nicht zu den Handelsgewerben gerechnet);
 
+SR 291
+Eingefügt durch Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
+SR 291
+
+17
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
 2.
 
 der Betrieb von Geld-, Wechsel-, Effekten-, Börsen- und
@@ -1206,27 +1207,16 @@ Art. 5453
 Ausnahmen von
 der Eintragspflicht. Roheinnahmen
 
-53
-
-18
-
 Die im vorangehenden Artikel unter den Buchstaben A Ziffern 1, 5
 und 8 sowie B und C bezeichneten Gewerbe sind von der Eintragungspflicht befreit, wenn ihre jährliche Roheinnahme die Summe von
 100 000 Franken nicht erreicht.
-
-Fassung gemäss Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
-
-Handelsregister
-
-221.411
-
 Art. 55
+
 Bestimmung der
 Roheinnahmen
 a. zeitlich
 
 1 Massgebend ist die Roheinnahme in den zwölf, dem Zeitpunkt der
-
 Prüfung der Eintragspflicht unmittelbar vorangegangenen Monaten.
 2 Besteht ein Betrieb noch nicht ein Jahr, so ist die voraussichtliche
 
@@ -1236,18 +1226,28 @@ Art. 56
 b. bei mehreren
 Betrieben
 
+53
+
+18
+
 Betreibt der Inhaber eines seiner Natur nach eintragspflichtigen
 Gewerbes, das die in Artikel 54 vorgesehene Roheinnahme nicht
 erreicht, noch ein anderes Gewerbe, so ist, selbst wenn dieses an sich
 der Eintragungspflicht nicht unterliegen würde, in die massgebende
 jährliche Roheinnahme auch diejenige aus dem Nebengewerbe einzurechnen.
 
+Fassung gemäss Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
+
+Handelsregister
+
+221.411
+
+Art. 57
 Zwangsweise
 Eintragung
 
 1 Wer nach Artikel 934 Absatz 1 OR und den Artikeln 52–56 dieser
 
-Art. 57
 Verordnung zur Eintragung in das Handelsregister verpflichtet ist und
 diese Pflicht nicht erfüllt hat, ist vom Registerführer unter Hinweis auf
 die Vorschriften durch eingeschriebenen Brief oder amtliche Zustellung aufzufordern, binnen zehn Tagen die Eintragung anzumelden
@@ -1267,22 +1267,11 @@ Art. 58
 Entscheidung
 der Aufsichtsbehörde
 
-54
-
 1 Werden Weigerungsgründe geltend gemacht, so überweist der Regis-
 
 terführer die Angelegenheit der kantonalen Aufsichtsbehörde. Diese
 prüft die Verhältnisse und entscheidet unverzüglich. Sie teilt den
 Entscheid mit Begründung den Anmeldepflichtigen, den Dritten,
-
-Fassung gemäss Ziff. I der V vom 21. April 1982 (AS 1982 558).
-
-19
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
-
 welche die Eintragung verlangt haben, sowie dem eidgenössischen
 Amt mit.55 56
 2 ...57
@@ -1290,7 +1279,8 @@ Amt mit.55 56
 
 Art. 59
 Änderungen:
-a. im allgemeinen
+a. im
+allgemeinen
 
 1 Ist eine Tatsache im Handelsregister eingetragen, so muss auch jede
 
@@ -1299,6 +1289,26 @@ a. im allgemeinen
 
 Verwaltungsbehörde oder vom Richter verfügten Einschränkungen
 oder Änderungen in der Geschäftsführung oder Vertretung von Firmen
+
+54
+55
+56
+57
+58
+
+Fassung gemäss Ziff. I der V vom 21. April 1982 (AS 1982 558).
+Fassung des Satzes gemäss Ziff. I de V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2230).
+Fassung gemäss Ziff. I der V vom 21. April 1982 (AS 1982 558).
+Aufgehoben durch Ziff. I der V vom 29. Sept 1997 (AS 1997 2230).
+Aufgehoben durch Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
+
+19
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+
 zu veranlassen, sofern nicht die Verfügung den Registerführer zur
 unmittelbaren Eintragung anweist.
 Art. 60
@@ -1323,31 +1333,6 @@ Die Aufsichtsbehörde büsst den Fehlbaren.59
 terführer die Angelegenheit der kantonalen Aufsichtsbehörde. Diese
 prüft die Verhältnisse und entscheidet unverzüglich. Sie teilt den Entscheid mit Begründung den Anmeldepflichtigen, den Dritten, welche
 die Änderung oder die Löschung verlangt haben, sowie dem eidgenössischen Amt mit.60 61
-
-55
-56
-57
-58
-59
-60
-61
-
-20
-
-Fassung des Satzes gemäss Ziff. I de V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2230).
-Fassung gemäss Ziff. I der V vom 21. April 1982 (AS 1982 558).
-Aufgehoben durch Ziff. I der V vom 29. Sept 1997 (AS 1997 2230).
-Aufgehoben durch Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
-Fassung gemäss Ziff. I der V vom 21. April 1982 (AS 1982 558).
-Fassung des Satzes gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2230).
-Fassung gemäss Ziff. I der V vom 21. April 1982 (AS 1982 558).
-
-Handelsregister
-
-221.411
-
 Art. 6162
 Anpassung der
 Firmen an die
@@ -1368,11 +1353,28 @@ Art. 62
 Kosten des
 Verfahrens
 
+59
+60
+61
+62
+
+20
+
 1 Bei
 
 Eintragungen, die im Verfahren der Artikel 57–61 erfolgen,
 haben die Anmeldungspflichtigen sowohl die Handelsregistergebühr
 als allfällige Kosten des Verfahrens zu tragen.
+
+Fassung gemäss Ziff. I der V vom 21. April 1982 (AS 1982 558).
+Fassung des Satzes gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2230).
+Fassung gemäss Ziff. I der V vom 21. April 1982 (AS 1982 558).
+Fassung gemäss Ziff. I der V vom 21. April 1982 (AS 1982 558).
+
+Handelsregister
+
+221.411
 
 2 Hat
 
@@ -1409,19 +1411,6 @@ Kenntnis zu geben. Die kantonale Aufsichtsbehörde kann auch ein
 anderes Ermittlungsverfahren anordnen, das den nämlichen Zweck
 erfüllt.63
 
-62
-63
-
-Fassung gemäss Ziff. I der V vom 21. April 1982 (AS 1982 558).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-
-21
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
-
 IV. Konkurse und amtliche Löschungen
 Art. 64
 1 Fällt der Inhaber einer Einzelfirma in Konkurs oder wird eine Gesell1. Konkurs und
@@ -1437,8 +1426,18 @@ die Mitteilung des Konkursamtes einzutragen.
 
 Abschluss eines gerichtlichen Nachlassvertrages mit Vermögensabtretung wird ebenfalls eingetragen. Die Liquidationskommission hat die Eintragung anzumelden und der Anmeldung einen beglaubigten Auszug aus dem Nachlassvertrag und das Dispositiv des Urteils
 beizufügen. Die Eintragung soll das Datum der gerichtlichen Genehmigung des Nachlassvertrages, die Zusammensetzung der Liquidationskommission, die Vertreter und die Art der Zeichnung enthalten.
-Art. 65
 
+63
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+
+21
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+Art. 65
 b. Widerruf oder
 Einstellung des
 Konkurses
@@ -1446,12 +1445,12 @@ Konkurses
 Wird der Konkurs widerrufen oder das Konkursverfahren mangels
 Aktiven eingestellt, so hat dies der Registerführer auf die amtliche
 Mitteilung hin einzutragen, unter Aufhebung des den Konkurs betreffenden Eintrags.
+Art. 66
 
 c. Löschung
 
 1 Die Einzelfirma wird gelöscht, wenn der Geschäftsbetrieb aufgehört
 
-Art. 66
 hat, spätestens aber mit dem Schluss des Konkursverfahrens.64
 2 Eine Gesellschaft wird nach Schluss des Konkursverfahrens auf die
 
@@ -1466,21 +1465,6 @@ ist die Löschung unter allen Umständen vorzunehmen.65
 
 Liquidationskommission nach Beendigung der Liquidation die
 Löschung anzumelden.
-
-64
-65
-
-22
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-
-Handelsregister
-
-221.411
-
 Art. 6766
 2. Verfügung des 1 Verfügt der Richter die Änderung einer Firma, ohne den RegisterRichters
 
@@ -1509,6 +1493,22 @@ konnten.
 2 Eine Kollektiv- oder Kommanditgesellschaft ist von Amtes wegen zu
 
 löschen, wenn der Geschäftsbetrieb infolge Todes, Wegzugs, Konkurses oder Bevormundung sämtlicher Gesellschafter aufgehört hat und
+64
+65
+66
+
+22
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+Fassung gemäss Ziff. I der V vom 21. April 1982 (AS 1982 558).
+
+221.411
+
+Handelsregister
+
 die zur Veranlassung der Löschung Verpflichteten hiezu nicht
 angehalten werden konnten.
 3 Mit Zustimmung der Aufsichtsbehörde können diese Gesellschaften
@@ -1538,16 +1538,6 @@ beifügen, sofern diese nur für die Zweigniederlassung zutreffen.
 
 sich im Ausland befindet, muss überdies den Ort der Hauptniederlassung, den Ort der Zweigniederlassung und die ausdrückliche
 Bezeichnung als solche enthalten (Art. 952 OR).
-
-66
-
-Fassung gemäss Ziff. I der V vom 21. April 1982 (AS 1982 558).
-
-23
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 Art. 71
 Zweigniederlassung eines
 schweizerischen
@@ -1577,6 +1567,12 @@ e.
 
 besondere Bestimmungen, die nur für die Zweigniederlassung
 gelten;
+
+23
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
 
 f.67 die Vertreter der Zweigniederlassung und die Art der Führung
 der Unterschrift;
@@ -1610,33 +1606,21 @@ sämtliche Geschäftsführer (Art. 782 Abs. 2 OR).
 
 Hauptniederlassung einzureichen, bei juristischen Personen ausserdem
 ein vom Registerführer am Hauptsitz beglaubigtes Exemplar der Statuten sowie ein beglaubigter Auszug aus dem Protokoll des zuständigen
-Gesellschaftsorgans, das den Beschluss über die Errichtung der Zweig67
+Gesellschaftsorgans, das den Beschluss über die Errichtung der Zweigniederlassung, die Bestellung der Vertreter derselben und die Art ihrer
+Zeichnung enthält.72
+Art. 7373
+c. Anmeldung
+bei Änderungen
+
+67
 68
 69
 70
 71
+72
+73
 
 24
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-Fassung gemäss Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-
-221.411
-
-Handelsregister
-
-Zweigniederlassung, die Bestellung der Vertreter derselben und die
-Art ihrer Zeichnung enthält.72
-Art. 7373
-c. Anmeldung
-bei Änderungen
 
 Sollen Änderungen eingetragen werden, so ist die Anmeldung zu
 unterzeichnen:
@@ -1648,6 +1632,24 @@ b.
 
 bei Kollektiv- und Kommanditgesellschaften von sämtlichen
 zur Vertretung befugten Gesellschaftern;
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+Fassung gemäss Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+
+221.411
+
+Handelsregister
 
 c.
 
@@ -1671,23 +1673,6 @@ Statuten dem Registerführer am Ort der Zweigniederlassung zu übermitteln. Die 
 Hauptsitz ein Statutenexemplar zur Verfügung zu stellen. Der Registerführer am Ort der Zweigniederlassung merkt den Eingang der
 Statuten sowohl im Tagebuch als auch im Hauptregister vor, sofern die
 Akten nicht gemäss Artikel 34 Absatz 2 aufbewahrt werden.
-
-72
-73
-74
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-Aufgehoben durch Ziff. I des BRB vom 6. Mai 1970 (AS 1970 733). Fassung gemäss
-Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2380).
-
-25
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 Art. 74a75
 Fusion.
 Spaltung.
@@ -1709,11 +1694,29 @@ Zweigniederlassung eines
 ausländischen
 Unternehmens
 a. Erste Zweigniederlassung76
+74
+75
+76
 
 1 Die Eintragung der ersten schweizerischen Zweigniederlassung einer
 
 Firma, deren Hauptsitz sich im Ausland befindet, muss nach Form und
-Inhalt der Eintragung einer schweizerischen Hauptniederlassung entsprechen, soweit das ausländische Recht keine Abweichung nötig
+Inhalt der Eintragung einer schweizerischen Hauptniederlassung ent-
+
+Aufgehoben durch Ziff. I des BRB vom 6. Mai 1970 (AS 1970 733). Fassung gemäss
+Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2380).
+Eingefügt durch Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+
+25
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+
+sprechen, soweit das ausländische Recht keine Abweichung nötig
 macht.77
 2 Sofern am Orte der Hauptniederlassung keine dem Handelsregister
 
@@ -1734,33 +1737,10 @@ der Schweiz errichtet, finden die Vorschriften über die Zweigniederlassungen sc
 
 Anmeldung von Änderungen kann von einem hiezu bevollmächtigten Einzelzeichnungsberechtigten, der im schweizerischen
 Handelsregister eingetragen ist, vorgenommen werden. Die Änderung
-
-75
-76
-77
-78
-79
-
-26
-
-Eingefügt durch Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-Eingefügt durch Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-
-221.411
-
-Handelsregister
-
 betreffend die Vertretung der Zweigniederlassungen kann von den zur
 Erteilung der Vertretungsbefugnis Berechtigten vorgenommen werden.
 Art. 76
+
 Meldung an
 das Register der
 Hauptniederlassung
@@ -1780,10 +1760,31 @@ Art. 77
 Löschung von
 Zweigniederlassungen
 
+77
+78
+79
+80
+
+26
+
 1 Die zur Anmeldung verpflichteten Personen der Hauptniederlassung
 
 haben die Löschung einer Zweigniederlassung zu beantragen, wenn
 deren Geschäftsbetrieb aufgehört hat.
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+Eingefügt durch Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+Fassung gemäss Ziff. I des BRB vom 6. Mai 1970, in Kraft seit 1. Juli 1970
+(AS 1970 733).
+
+221.411
+
+Handelsregister
+
 2 Die Zweigniederlassungen werden von Amtes wegen gelöscht:
 
 a.
@@ -1803,10 +1804,6 @@ Art. 7882
 Gründung
 a. Belege
 
-80
-81
-82
-
 1 Mit
 
 der Anmeldung der Gründung einer Aktiengesellschaft
@@ -1819,17 +1816,6 @@ b.
 
 eine beglaubigte Ausfertigung der Statuten;
 
-Fassung gemäss Ziff. I des BRB vom 6. Mai 1970, in Kraft seit 1. Juli 1970
-(AS 1970 733).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-
-27
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 c.
 
 ein Nachweis, dass die Mitglieder des Verwaltungsrates und
@@ -1863,6 +1849,18 @@ Vorteile bestehen als die im Errichtungsakt genannten.
 
 tatbeständen oder besonderen Vorteilen sind mit der Anmeldung
 zusätzlich folgende Belege einzureichen:
+81
+82
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+
+27
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
 a.
 
 der von allen Gründern oder ihren Vertretern unterzeichnete
@@ -1884,11 +1882,6 @@ Art. 7983
 b. Errichtungsakt 1 Der Registerführer prüft, ob der öffentlich beurkundete Errichtungs-
 
 akt folgende Angaben enthält:
-
-83
-
-28
-
 a.
 
 die Gründer und gegebenenfalls ihre Vertreter;
@@ -1903,17 +1896,11 @@ die Bestätigung, dass die Statuten festgelegt sind;
 
 d.
 
-die Erklärung jedes Gründers über die Zeichnung seiner Aktien unter Angabe von Anzahl, Nennwert, Art, Kategorie und
-Ausgabebetrag der Aktien sowie seine bedingungslose Ver-
+die Erklärung jedes Gründers über die Zeichnung seiner
+Aktien unter Angabe von Anzahl, Nennwert, Art, Kategorie
+und Ausgabebetrag der Aktien sowie seine bedingungslose
+Verpflichtung, eine dem Ausgabebetrag entsprechende Bareinlage zu leisten;
 
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-
-221.411
-
-Handelsregister
-
-pflichtung, eine dem Ausgabebetrag entsprechende Bareinlage
-zu leisten;
 e.
 
 die Bestellung der Mitglieder des Verwaltungsrates;
@@ -1943,12 +1930,21 @@ die Unterschrift der Gründer oder ihrer Vertreter.
 2 Er prüft im Weiteren, ob die Nationalitäts- und Wohnsitzvorschriften
 
 für die Verwaltungsräte und die Wohnsitzvorschriften für die Revisoren erfüllt sind.
+
+83
+
+28
+
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+
+221.411
+
+Handelsregister
+
 Art. 8084
 Ordentliche
 Kapitalerhöhung
 a. Belege
-
-84
 
 1 Mit der Anmeldung der ordentlichen Kapitalerhöhung (Art. 650 OR)
 
@@ -1968,7 +1964,8 @@ eine beglaubigte Ausfertigung der geänderten Statuten;
 d.
 
 eine Erklärung des Verwaltungsrates, dass keine anderen Sacheinlagen, Sachübernahmen, Verrechnungstatbestände oder
-besonderen Vorteile bestehen als die in der Anmeldung genannten;
+besonderen Vorteile bestehen als die in der Anmeldung
+genannten;
 
 e.
 
@@ -1988,13 +1985,6 @@ h.
 
 die Sacheinlageverträge und, soweit vorhanden, die Sachübernahmeverträge mit Beilagen;
 
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-
-29
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 i.
 
 eine Bescheinigung, aus der ersichtlich wird, bei welchem
@@ -2015,6 +2005,9 @@ Art. 80a85
 b. Öffentliche
 Urkunden
 
+84
+85
+
 1 Der
 
 Registerführer prüft, ob die öffentliche Urkunde über den
@@ -2033,6 +2026,14 @@ c.
 
 den Ausgabebetrag oder die Ermächtigung an den Verwaltungsrat, diesen festzusetzen;
 
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+Eingefügt durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+
+29
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
 d.
 
 die Art der Einlagen (Geld, Sacheinlagen, Verrechnung oder
@@ -2061,11 +2062,6 @@ bei besonderen Vorteilen Inhalt und Wert des gewährten Vorteils und die Namen d
 2 Er prüft auch, ob die öffentliche Urkunde über die Feststellungen des
 
 Verwaltungsrates und die Statutenänderung festhält, dass:
-
-85
-
-30
-
 a.
 
 sämtliche Aktien gültig gezeichnet sind;
@@ -2078,12 +2074,6 @@ c.
 
 die Einlagen entsprechend den Anforderungen des Gesetzes,
 der Statuten oder des Generalversammlungsbeschlusses geleistet wurden;
-
-Eingefügt durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-
-221.411
-
-Handelsregister
 
 d.
 
@@ -2102,6 +2092,11 @@ beglaubigte Ausfertigung der Statuten einzureichen.
 2 Der Registerführer prüft, ob die von der Generalversammlung geän-
 
 derten Statuten folgende Angaben enthalten:
+
+86
+
+30
+
 a.
 
 den Nennbetrag des genehmigten Kapitals, der die Hälfte des
@@ -2123,6 +2118,12 @@ die mit einzelnen Aktienkategorien verbundenen Vorrechte
 (Stimmrechtsaktien, Vorzugsaktien) und die Beschränkung der
 Übertragbarkeit von neuen Namenaktien;
 
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+
+221.411
+
+Handelsregister
+
 e.
 
 bei besonderen Vorteilen Inhalt und Wert des gewährten Vorteils und die Namen der begünstigten Personen;
@@ -2135,9 +2136,6 @@ Zuweisung nicht ausgeübter oder entzogener Bezugsrechte.
 Art. 81a87
 b. Erhöhungsbeschlüsse des
 Verwaltungsrates
-
-86
-87
 
 Bei jedem Erhöhungsbeschluss des Verwaltungsrates prüft der Registerführer, ob darin folgende Angaben enthalten sind:
 a.
@@ -2160,14 +2158,6 @@ e.
 
 bei Sachübernahmen der Gegenstand, der Name des Veräusserers und die Gegenleistung der Gesellschaft.
 
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-Eingefügt durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-
-31
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 Art. 81b 88
 c. Feststellungen
 des Verwaltungsrates,
@@ -2189,6 +2179,17 @@ der vom Ermächtigungsbeschluss festgelegten Frist, spätestens aber
 innerhalb von zwei Jahren vollständig angemeldet wird und die
 Beschlüsse des Verwaltungsrates durch den Generalversammlungsbeschluss gedeckt sind.
 
+87
+88
+
+Eingefügt durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+Eingefügt durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+
+31
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
 Art. 8289
 Bedingte
 Kapitalerhöhung
@@ -2202,12 +2203,6 @@ Statuten einzureichen.
 2 Er prüft, ob die von der Generalversammlung geänderten Statuten
 
 folgende Angaben enthalten:
-
-88
-89
-
-32
-
 a.
 
 den Nennbetrag der bedingten Kapitalerhöhung, der die Hälfte
@@ -2233,13 +2228,6 @@ die mit einzelnen Aktienkategorien verbundenen Vorrechte;
 f.
 
 die Beschränkung der Übertragbarkeit neuer Namenaktien.
-
-Eingefügt durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-
-221.411
-
-Handelsregister
 
 Art. 82a90
 b. Feststellungen
@@ -2268,9 +2256,21 @@ stellungen des Verwaltungsrates und die Statutenänderungen folgende
 Angaben enthält:
 a.
 
+89
+90
+
+32
+
 die Feststellungen des Verwaltungsrates über:
 1. die Anzahl, den Nennwert und die Art der neu ausgegebenen Aktien und, soweit vorhanden, über die mit einzelnen Aktienkategorien verbundenen Vorrechte,
 2. die Höhe des Aktienkapitals am Schluss des Geschäftsjahres oder im Zeitpunkt der Prüfung;
+
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+Eingefügt durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+
+221.411
+
+Handelsregister
 
 b.
 
@@ -2289,9 +2289,6 @@ Art. 82b91
 c. Aufhebung
 der Statutenbestimmungen
 
-90
-91
-
 1 Mit der Anmeldung der Aufhebung der Statutenbestimmungen sind
 
 dem Registerführer folgende Belege einzureichen:
@@ -2306,15 +2303,6 @@ der Bericht des besonders befähigten Revisors;
 c.
 
 eine beglaubigte Ausfertigung der geänderten Statuten.
-
-Eingefügt durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-Eingefügt durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-
-33
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 
 2 Der Registerführer prüft, ob die öffentliche Urkunde folgende Anga-
 
@@ -2332,6 +2320,9 @@ besonders befähigten Revisors die verlangten Angaben enthält.
 Art. 8392
 Nachträgliche
 Liberierung
+
+91
+92
 
 1 Mit der Anmeldung einer nachträglichen Voll- oder Teilliberierung
 
@@ -2355,9 +2346,19 @@ d.
 
 bei Liberierung durch Sacheinlage oder Verrechnung einen
 von einem Mitglied des Verwaltungsrates unterzeichneten
-Bericht des Verwaltungsrates, eine uneingeschränkte Prüfungsbestätigung des Revisors und die Sacheinlageverträge mit
-Beilagen;
+Bericht des Verwaltungsrates, eine uneingeschränkte Prü-
 
+Eingefügt durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+
+33
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+
+fungsbestätigung des Revisors und die Sacheinlageverträge mit
+Beilagen;
 e.
 
 die Erklärung des Verwaltungsrates, dass keine anderen Sacheinlagen, Sachübernahmen, Verrechnungstatbestände oder
@@ -2368,11 +2369,6 @@ genannten.
 
 Registerführer prüft, ob die öffentliche Urkunde folgende
 Angaben enthält:
-
-92
-
-34
-
 a.
 
 den Beschluss des Verwaltungsrates über die Statutenänderung
@@ -2387,12 +2383,6 @@ Beschlusses des Verwaltungsrates geleistet wurden;
 c.
 
 die Nennung der einzelnen Belege mit Beilagen und die Bestätigung der Urkundsperson, dass sie dem Verwaltungsrat vorgelegen haben.
-
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-
-Handelsregister
-
-221.411
 
 Art. 84
 Herabsetzung
@@ -2416,6 +2406,23 @@ Unterbilanz erfolgt (Art. 735 OR).
 
 talherabsetzungsverfahren eingehalten und die Herabsetzung des Kapitals und der Zahl der Aktien selbst dann eingetragen werden, wenn ein
 entsprechender Betrag in die Passiven der Bilanz gestellt wird.96
+
+93
+94
+95
+96
+
+34
+
+Heute: des Aktienkapitals
+Heute: des Aktienkapitals
+Heute: des Aktienkapitals
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+
+Handelsregister
+
+221.411
+
 Art. 8597
 Bekanntmachungen
 
@@ -2441,31 +2448,6 @@ des Verwaltungsrates98
 schriften über die Nationalität und den Wohnsitz der Mitglieder des
 Verwaltungsrates von Holdinggesellschaften (Art. 708 Abs. 1 OR).99
 1bis Entspricht die Zusammensetzung des Verwaltungsrates einer Aktiengesellschaft oder die Ordnung ihrer Vertretung nicht mehr den Vorschriften von Artikel 708 OR, so fordert der Registerführer die Gesellschaft unter Androhung ihrer Auflösung durch eingeschriebenen Brief
-
-93
-94
-95
-96
-97
-98
-99
-
-Heute: des Aktienkapitals
-Heute: des Aktienkapitals
-Heute: des Aktienkapitals
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-Ursprünglich Art. 82
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-Eingefügt durch Ziff. I 36 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
-
-35
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
-
 oder amtliche Zustellung auf, innert einer angemessenen Frist, die
 wenigstens 30 Tage betragen muss, den gesetzmässigen Zustand wiederherzustellen.100 101
 2 Wird bis zum Ablauf der Frist der Aufforderung nicht Folge gege-
@@ -2486,6 +2468,32 @@ Revisionsstelle
 
 Unabhängigkeit im Sinne von Artikel 727c OR offensichtlich nicht
 aufweist.
+
+97
+98
+99
+
+100
+101
+102
+103
+
+Ursprünglich Art. 82
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+Eingefügt durch Ziff. I 36 der V vom 26. Juni 1996 über die Neuzuordnung von
+Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
+(AS 1996 2243).
+Ursprünglich Abs. 1
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+Heute: des Verwaltungsrates
+Eingefügt durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+
+35
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+
 2 Die nach Artikel 3 der Verordnung vom 15. Juni 1992104 über die
 
 fachlichen Anforderungen an besonders befähigte Revisoren vom
@@ -2508,44 +2516,45 @@ Art. 88
 Anmeldung
 der Auflösung
 
-100
-101
-102
-103
-104
-105
-
-36
-
 Ist die Verwaltung105 einer Aktiengesellschaft nicht in der Lage, deren
 Auflösung und die Bestellung der Liquidatoren gemäss den Artikeln 737 und 740 Absatz 2 OR zur Eintragung in das Handelsregister
 anzumelden, so hat die Generalversammlung, welche die Auflösung
 beschliesst, die Personen zu bezeichnen, die die Anmeldung einzureichen haben.
-
-Ursprünglich Abs. 1
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-Heute: des Verwaltungsrates
-Eingefügt durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-SR 221.302
-Heute: der Verwaltungsrat
-
-221.411
-
-Handelsregister
-
 Art. 88a106
+
 Verlust des
 Rechtsdomizils
 
 1 Besitzt eine juristische Person am Ort des statutarischen Sitzes kein
 
-Rechtsdomizil mehr, so fordert sie der Handelsregisterführer, sofern
-nicht Artikel 89 anwendbar ist, unter Androhung ihrer Auflösung
-durch eingeschriebenen Brief, amtliche Zustellung oder nötigenfalls
-öffentliche Bekanntmachung auf, innert einer angemessenen, wenigstens 30 Tage betragenden Frist den rechtmässigen Zustand wiederherzustellen.
-2 Im Übrigen findet Artikel 86 Absätze 2 und 3 sinngemässe Anwen-
+Rechtsdomizil mehr und ist Artikel 89 nicht anwendbar, so fordert das
+Handelsregisteramt sie unter Androhung ihrer Auflösung durch eingeschriebenen Brief, amtliche Zustellung oder nötigenfalls öffentliche
+Bekanntmachung auf, den rechtmässigen Zustand wiederherzustellen.
+Es setzt ihr dazu eine angemessene Frist von mindestens 30 Tagen.
+2 Handelt es sich bei der juristischen Person ohne Rechtsdomizil um
 
-dung.
+eine Stiftung, die der Aufsicht eines Gemeinwesens untersteht, so
+meldet dies das Handelsregisteramt der Stiftungsaufsichtsbehörde.
+3 Für juristische Personen nach Absatz 1 findet im Übrigen Artikel 86
+
+Absätze 2 und 3 sinngemässe Anwendung.
+
+104
+105
+106
+
+36
+
+SR 221.302
+Heute: der Verwaltungsrat
+Ursprünglich Art. 88bis. Eingefügt durch Ziff. I des BRB vom 6. Mai 1970 (AS 1970 733).
+Fassung gemäss Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+
+221.411
+
+Handelsregister
+
 Art. 89107
 Löschung von
 Amtes wegen
@@ -2587,19 +2596,6 @@ d.
 
 Form der Bekanntmachungen (Art. 85);
 
-106
-
-Ursprünglich Art. 88bis. Eingefügt durch Ziff. I des BRB vom 6. Mai 1970 (AS 1970 733).
-Fassung gemäss Ziff. I des BRB vom 20. Dez. 1971 (AS 1971 1839).
-107 Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-108 Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-109 Aufgehoben durch Ziff. I der V vom 29. Sept. 1997 (AS 1997 2230).
-
-37
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 e.
 
 Wohnsitz der Geschäftsführer (Art. 86);
@@ -2613,11 +2609,26 @@ Meldungen über
 den Bestand der
 Beteiligungen
 
+107
+108
+109
+
 1 Die gemäss Artikel 790 Absatz 2 OR dem Handelsregisteramt zu
 
 Beginn jedes Kalenderjahres einzureichende Liste der Namen der
 Gesellschafter, ihrer Stammeinlagen und der darauf erfolgten Leistungen, oder die Mitteilung, dass seit der letzten Einreichung keine
 Änderung vorgekommen sei, soll Ende Januar im Besitze des Registerführers sein.
+
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+Aufgehoben durch Ziff. I der V vom 29. Sept. 1997 (AS 1997 2230).
+
+37
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+
 2 Im Falle der Säumnis fordert dieser die Geschäftsführer unter Hin-
 
 weis auf die Folgen der Unterlassung durch eingeschriebenen Brief
@@ -2649,6 +2660,8 @@ Eintragung und
 Veröffentlichung
 a. das Datum der Statuten;
 
+110
+
 38
 
 b.
@@ -2663,10 +2676,6 @@ d.
 
 eine allfällige Verpflichtung der Genossenschafter zu Geldoder andern Leistungen sowie deren Art und Höhe;
 
-221.411
-
-Handelsregister
-
 e.
 
 die Ordnung der persönlichen Haftbarkeit und gegebenenfalls
@@ -2679,6 +2688,12 @@ die Form der von der Genossenschaft ausgehenden Bekanntmachungen gemäss Artikel
 g.
 
 die Namen der mit der Verwaltung und Vertretung beauftragten Personen und die Art der Vertretung.
+
+Heute: Art. 85.
+
+221.411
+
+Handelsregister
 
 2 Zur Veröffentlichung gelangt ein Auszug, der Aufschluss gibt über
 
@@ -2718,23 +2733,12 @@ sehen und bei den Akten der Genossenschaft aufbewahrt.
 4 Eine Veröffentlichung der Verzeichnisse und ihrer Nachträge findet
 
 nicht statt, und im Hauptregister wird keine Vormerkung angebracht.
-
-110
-111
-
-Heute: Art. 85.
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
-
-39
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 Art. 96
 Anwendung von
 Vorschriften
 über die Aktiengesellschaft
+
+111
 
 Auf die Genossenschaft finden ausserdem die nachfolgenden Vorschriften dieser Verordnung entsprechende Anwendung:
 a.
@@ -2743,6 +2747,14 @@ Artikel 86, wenn die Zusammensetzung der Verwaltung oder
 die Ordnung ihrer Vertretung nicht mehr den Vorschriften des
 Artikels 895 OR entspricht;
 
+Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2380).
+
+39
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
 b.
 
 Artikel 88 über die Anmeldung der Auflösung;
@@ -2810,13 +2822,12 @@ AS 53 676
 Wenn die Statuten eines Vereins bestimmen, dass die Mitglieder für
 dessen Verbindlichkeiten persönlich haften oder zu Nachschüssen verpflichtet werden können, so sind diese Statutenbestimmungen in der
 Eintragung zu erwähnen. Die Liste der Mitglieder ist dem Handelsregisteramt einzureichen, das ein Verzeichnis anzulegen hat. Auf die
-Meldungen von Änderungen im Mitgliederbestand und die Nach-
+Meldungen von Änderungen im Mitgliederbestand und die Nachführung des Verzeichnisses finden die für die Genossenschaft geltenden Vorschriften (Art. 94 und 95) entsprechende Anwendung.
 
 221.411
 
 Handelsregister
 
-führung des Verzeichnisses finden die für die Genossenschaft geltenden Vorschriften (Art. 94 und 95) entsprechende Anwendung.
 Art. 100
 Amtliche
 Löschung
@@ -2835,78 +2846,217 @@ Vorstandsmitglieder mehr vorhanden sind, die zur Anmeldung der
 Löschung angehalten werden können.
 
 5. Stiftungen
-Art. 101
+Art. 101113
 Eintragung
-
-Die Eintragung über die Stiftung soll enthalten:
-a.
-
-das Datum der Errichtung;
-
-b.
-
-den Namen;
-
-c.
-
-den Sitz;
-
-d.
-
-den Zweck;
-
-e.
-
-die Organisation, die Vertretung und die Art der Zeichnung.
-
-Art. 102
-Belege zur
-Eintragung
-
-1 Zu der von der Verwaltung zu unterzeichnenden Eintragung ist die
-
-Stiftungsurkunde in Original oder beglaubigter Abschrift einzureichen;
-ebenso allfällige Reglemente, welche die Organisation und Vertretung
-der Stiftung ordnen.
-2 Jede spätere Änderung der Stiftungsurkunde und solcher Reglemente
-
-ist beim Handelsregisteramt ebenfalls anzumelden. Vorbehalten bleiben Änderungen, die auf Anweisung der zuständigen Aufsichtsbehörde unmittelbar einzutragen sind.113
+a. Anmeldung,
+Belege
 
 113
 
-Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2380).
+Mit der Anmeldung zur Eintragung der Stiftung muss das oberste
+Stiftungsorgan die folgenden Belege einreichen:
+a.
+
+die Stiftungsurkunde beziehungsweise die Verfügung von
+Todes wegen im Original oder in beglaubigter Abschrift;
+
+b.
+
+die Einsetzungsverfügungen, Protokolle oder Protokollauszüge
+über die Bezeichnung der Mitglieder des obersten Stiftungsorgans und der zur Vertretung der Stiftung berechtigten Personen, sofern die Bezeichnung der Organe und der vertretungsberechtigten Personen nicht aus der Stiftungsurkunde oder der
+Verfügung von Todes wegen hervorgeht;
+
+c.
+
+das Protokoll des Beschlusses des obersten Stiftungsorgans
+über die Bezeichnung der Revisionsstelle;
+
+d.
+
+die Annahmeerklärungen der unter den Buchstaben b und c
+bezeichneten Organe und Personen, sofern die erforderlichen
+Erklärungen nicht aus anderen Belegen hervorgehen;
+
+e.
+
+die Bestätigung des Domizilhalters, wonach er der Stiftung das
+Rechtsdomizil am Sitzort gewährt, falls die Stiftung über kein
+eigenes Rechtsdomizil verfügt.
+
+Fassung gemäss Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
 
 41
 
 Ergänzungs- und Ausführungserlasse zum OR
 
 221.411
-Art. 103
-Aufsichtsbehörde
+Art. 102114
+b. Inhalt
 
-1 Der Registerführer gibt von der Eintragung der Stiftung derjenigen
+Bei Stiftungen werden eingetragen:
+a.
 
-Behörde Kenntnis, der die Stiftungsaufsicht zukommt, und holt von ihr
-die Bestätigung ein, dass sie die Aufsicht übernommen habe. Bestehen
-Zweifel darüber, welche Behörde zur Führung der Aufsicht zuständig
-ist, so hat der Registerführer die Abklärung der Frage herbeizuführen.
+der Name und die Identifikationsnummer;
+
+b.
+
+der Sitz und das Rechtsdomizil;
+
+c.
+
+die Rechtsform;
+
+d.
+
+das Datum der Stiftungsurkunde beziehungsweise der Verfügung von Todes wegen;
+
+e.
+
+der Zweck und gegebenenfalls der Hinweis auf einen Zweckänderungsvorbehalt zu Gunsten des Stifters gemäss Artikel 86a ZGB115;
+
+f.
+
+die Organisation;
+
+g.
+
+sämtliche zur Vertretung der Stiftung berechtigten Personen
+unter Hinweis auf die Zeichnungsart sowie alle nicht zeichnungsberechtigten Mitglieder des obersten Stiftungsorgans;
+
+h.
+
+die Revisionsstelle oder der Hinweis auf das Datum der Verfügung der Aufsichtsbehörde, wonach die Stiftung von der
+Pflicht zur Bezeichnung einer Revisionsstelle befreit ist.
+
+Art. 103116
+Meldung an
+die Aufsichtsbehörde
+
+1 Das Handelsregisteramt meldet der zuständigen Aufsichtsbehörde die
+
+Eintragung der Stiftung und übermittelt ihr eine Kopie der Stiftungsurkunde sowie einen Handelsregisterauszug.
 2 Die
 
-Bezeichnung der Aufsichtsbehörde ist im Hauptregister vorzumerken und dem eidgenössischen Amt mitzuteilen.
+Aufsichtsbehörde hat ohne Verzug, spätestens jedoch sechs
+Monate nach der Meldung zu bestätigen, dass sie die Aufsicht übernimmt. Sie erlässt daraufhin eine Übernahmeverfügung und stellt diese
+dem Handelsregisteramt zu. Dieses trägt die Aufsichtsbehörde unverzüglich ins Handelsregister ein.
 
-3 Dieses Amt führt ein nach Kantonen geordnetes Verzeichnis der Stif-
+3 Bestehen Zweifel darüber, wer die Aufsicht ausüben wird, so wirkt
 
-tungen.
-Art. 104
-Amtliche
+das Handelsregisteramt auf eine Klärung der Zuständigkeit hin.
+Art. 103a117
+Befreiung von
+der Pflicht zur
+Bezeichnung
+einer Revisionsstelle
+114
+115
+116
+117
+118
+
+42
+
+1 Hat die Aufsichtsbehörde die Stiftung gestützt auf Artikel 1 Absatz 2
+
+der Verordnung vom 24. August 2005118 über die Revisionsstelle von
+Stiftungen von der Pflicht zur Bezeichnung einer Revisionsstelle
+
+Fassung gemäss Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+SR 210
+Fassung gemäss Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+Eingefügt durch Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+SR 211.121.3
+
+Handelsregister
+
+221.411
+
+befreit, so muss die entsprechende Verfügung der Aufsichtsbehörde
+dem Handelsregisteramt eingereicht werden. Das Datum dieser Verfügung wird ins Handelsregister eingetragen.
+2 Widerruft
+
+die Aufsichtsbehörde die Befreiung gemäss Artikel 1
+Absatz 3 der Verordnung vom 24. August 2005 über die Revisionsstelle von Stiftungen, so teilt sie dies dem Handelsregisteramt unter Beilage ihrer Verfügung mit. Das Datum der Widerrufsverfügung wird ins
+Handelsregister eingetragen.
+Art. 103b119
+
+Anmeldung von
+Änderungen
+
+1 Das oberste Stiftungsorgan meldet Änderungen, die veröffentlicht
+
+werden müssen, unverzüglich zur Eintragung in das Handelsregister
+an. Es reicht dazu die erforderlichen Belege ein.
+2 Die Aufsichtsbehörde meldet Änderungen, die sie verfügt hat und die
+
+veröffentlicht werden müssen, zur Eintragung in das Handelsregister
+an. Sie reicht dazu die entsprechenden Belege ein.
+Art. 103c120
+Mängel in der
+Organisation
+
+Stellt das Handelsregisteramt Mängel in der gesetzlich zwingenden
+Organisation der Stiftung fest, so teilt es dies der Aufsichtsbehörde mit
+(Art. 941a OR). Dies gilt namentlich, wenn es feststellt, dass die
+Stiftung über keine rechtlich genügende Vertretung verfügt, keine
+Revisionsstelle bezeichnet hat, ohne von dieser Pflicht befreit zu sein,
+oder die erforderliche Revisionsstelle offensichtlich nicht im Sinne
+von Artikel 83a Absatz 2 ZGB121 unabhängig ist.
+Art. 104122
+
 Löschung
 
-Eine Stiftung wird, nachdem sie aufgehoben worden ist, gestützt auf
-eine Mitteilung der zuständigen Behörde oder des Richters (Art. 88
-und 89 ZGB 114) von Amtes wegen gelöscht.
+1 Das Handelsregisteramt nimmt die Löschung von Amtes wegen vor,
 
-VII.115 Fusion, Spaltung, Umwandlung und
+wenn die Stiftung durch die zuständige Bundes- oder Kantonsbehörde
+aufgehoben worden ist (Art. 88 Abs. 1 ZGB123) und die Liquidation
+des Stiftungsvermögens abgeschlossen ist (Art. 57 und 58 ZGB).
+2 Die zuständige Behörde hat dem Handelsregisteramt die Aufhebung
+
+der Stiftung sowie den Abschluss der Liquidation durch entsprechende
+Verfügungen mitzuteilen (Art. 89 Abs. 2 ZGB).
+
+119
+120
+121
+122
+123
+
+Eingefügt durch Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+Eingefügt durch Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+SR 210
+Fassung gemäss Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+SR 210
+
+43
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+3 Das
+
+Handelsregisteramt nimmt die Löschung von eingetragenen
+Familienstiftungen oder kirchlichen Stiftungen von Amtes wegen vor,
+wenn ein Gericht die Aufhebung verfügt hat (Art. 88 Abs. 2 ZGB) und
+die Liquidation des Stiftungsvermögens abgeschlossen ist.
+Art. 104a124
+
+Löschung
+im Konkurs
+
+Wird eine Stiftung infolge Konkurs aufgehoben, so setzt das Handelsregisteramt die Aufsichtsbehörde darüber in Kenntnis. Die Löschung
+der Stiftung darf im Konkurs erst vorgenommen werden, wenn die
+Aufsichtsbehörde bestätigt, dass sie kein Interesse mehr an der Aufrechterhaltung der Eintragung hat.
+
+VII.125 Fusion, Spaltung, Umwandlung und
 Vermögensübertragung
 1. Fusion von Gesellschaften
 Art. 105
@@ -2932,18 +3082,7 @@ b. Belege
 
 Gesellschaften die folgenden Belege einreichen:
 
-114
-115
-
-42
-
-SR 210
-Fassung gemäss Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
-
-221.411
-
-Handelsregister
+124
 
 a.
 
@@ -2957,6 +3096,17 @@ c.
 
 die Fusionsbeschlüsse der beteiligten Gesellschaften, soweit
 erforderlich, öffentlich beurkundet (Art. 18 und 20 FusG);
+
+Eingefügt durch Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+125 Fassung gemäss Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
+
+44
+
+221.411
+
+Handelsregister
 
 d.
 
@@ -3012,19 +3162,20 @@ a.
 
 die Firma oder der Name, der Sitz sowie die Identifikationsnummer der an der Fusion beteiligten Gesellschaften;
 
-43
+b.126 das Datum des Fusionsvertrages, der Fusionsbilanz und gegebenenfalls der Zwischenbilanz;
+c.
+126
+
+der gesamte Wert der übertragenen Aktiven und Passiven;
+
+Fassung gemäss Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+
+45
 
 Ergänzungs- und Ausführungserlasse zum OR
 
 221.411
-b.
-
-das Datum des Fusionsvertrages und der Fusionsbilanz;
-
-c.
-
-der gesamte Wert der übertragenen Aktiven und Passiven;
-
 d.
 
 gegebenenfalls die den Gesellschafterinnen und Gesellschaftern der übertragenden Gesellschaft zugesprochenen Anteilsoder Mitgliedschaftsrechte sowie eine allfällige Ausgleichszahlung (Art. 7 FusG);
@@ -3037,10 +3188,11 @@ f.
 
 gegebenenfalls die durch die Fusion bedingte Kapitalerhöhung;
 
-g.
-
-bei einer Kombinationsfusion zudem die für eine Neueintragung erforderlichen Angaben.
-
+g.127 der Hinweis auf die Bestätigung des besonders befähigten
+Revisors im Falle von Kapitalverlust oder von Überschuldung
+(Art. 6 Abs. 2 FusG);
+h.128 bei der Kombinationsfusion zudem die für eine Neueintragung
+erforderlichen Angaben.
 2 Bei der übertragenden Gesellschaft werden eingetragen:
 
 a.
@@ -3063,9 +3215,23 @@ Art. 105d
 
 e. Meldepflichtige Fusionen
 
+127
+
 Erfüllt eine Fusion die Anforderungen eines meldepflichtigen Zusammenschlusses gemäss Artikel 9 des Kartellgesetzes vom 6. Oktober
-1995116, so darf sie erst zur Eintragung in das Handelsregister angemeldet werden, wenn die kartellrechtlichen Voraussetzungen erfüllt
+1995129, so darf sie erst zur Eintragung in das Handelsregister angemeldet werden, wenn die kartellrechtlichen Voraussetzungen erfüllt
 sind (Art. 22 Abs. 1 FusG).
+
+Fassung gemäss Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+128 Eingefügt durch Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+129 SR 251
+
+46
+
+221.411
+
+Handelsregister
 
 2. Spaltung von Kapitalgesellschaften und
 Genossenschaften
@@ -3074,21 +3240,10 @@ a. Anmeldung.
 Zuständiges
 Handelsregisteramt
 
-116
-
-44
-
-SR 251
-
 1 Jede an der Spaltung beteiligte Gesellschaft muss die sie betreffen-
 
 den Tatsachen selber zur Eintragung in das Handelsregister anmelden
 (Art. 51 Abs. 1 FusG).
-
-221.411
-
-Handelsregister
-
 2 Befinden sich nicht alle an der Spaltung beteiligten Gesellschaften
 
 im selben Registerbezirk, so ist das Handelsregisteramt am Ort der
@@ -3132,11 +3287,24 @@ der übernehmenden Gesellschaft (Art. 33 FusG);
 f.
 
 die Belege für die Neugründung bei der neu eingetragenen
-übernehmenden Gesellschaft (Art. 34 FusG).
+übernehmenden Gesellschaft (Art. 34 FusG);
 
+g.130 sofern dies nicht aus anderen Belegen hervorgeht, den Nachweis, dass die Gläubigerschutzbestimmungen nach Artikel 45
+FusG erfüllt sind.
 2 Bei Spaltungen von kleinen und mittleren Unternehmen können die
 
-beteiligten Gesellschaften anstelle des Belegs nach Absatz 1 Buchstabe c eine von mindestens einem Mitglied des obersten Leitungsoder Verwaltungsorgans unterzeichnete Erklärung einreichen, in der
+beteiligten Gesellschaften anstelle des Belegs nach Absatz 1 Buchstabe c eine von mindestens einem Mitglied des obersten Leitungs130
+
+Eingefügt durch Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+
+47
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+
+oder Verwaltungsorgans unterzeichnete Erklärung einreichen, in der
 nachgewiesen wird, dass sämtliche Gesellschafterinnen und Gesellschafter auf die Erstellung des Spaltungsberichts oder auf die Prüfung
 verzichten und die Gesellschaft die Anforderungen nach Artikel 2
 Buchstabe e FusG erfüllt. In der Erklärung ist auf die massgeblichen
@@ -3154,11 +3322,6 @@ a.
 die Firma, der Sitz sowie die Identifikationsnummer der an der
 Spaltung beteiligten Gesellschaften;
 
-45
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 b.
 
 das Datum des Spaltungsvertrages bzw. des Spaltungsplans;
@@ -3202,6 +3365,8 @@ Abspaltung
 hang mit einer Abspaltung bestimmt sich nach Artikel 106b Absatz 1.
 2 Bei der übertragenden Gesellschaft werden eingetragen:
 
+48
+
 a.
 
 die Firma, der Sitz sowie die Identifikationsnummer aller an
@@ -3210,6 +3375,10 @@ der Abspaltung beteiligten Gesellschaften;
 b.
 
 gegebenenfalls die durch die Abspaltung bedingte Kapitalherabsetzung.
+
+221.411
+
+Handelsregister
 
 Art. 106d
 d. Zeitpunkt der
@@ -3222,19 +3391,9 @@ Art. 106e
 e. Meldepflichtige
 Spaltungen
 
-117
-
-46
-
-SR 251
-
 Erfüllt eine Spaltung die Anforderungen eines meldepflichtigen
 Zusammenschlusses gemäss Artikel 9 des Kartellgesetzes vom
-6. Oktober 1995117, so darf sie erst zur Eintragung in das Handelsregister angemeldet werden, wenn die kartellrechtlichen Voraussetzungen erfüllt sind (Art. 52 FusG).
-
-221.411
-
-Handelsregister
+6. Oktober 1995131, so darf sie erst zur Eintragung in das Handelsregister angemeldet werden, wenn die kartellrechtlichen Voraussetzungen erfüllt sind (Art. 52 FusG).
 
 3. Umwandlung von Gesellschaften
 Art. 107
@@ -3275,6 +3434,16 @@ Gesellschafterinnen und Gesellschafter auf die Erstellung des
 Umwandlungsberichts oder auf die Prüfung verzichten und die Gesellschaft die Anforderungen nach Artikel 2 Buchstabe e FusG erfüllt. In
 der Erklärung ist auf die massgeblichen Unterlagen wie Erfolgsrechnungen, Bilanzen, Jahresberichte, Verzichtserklärungen oder das
 Protokoll der Generalversammlung Bezug zu nehmen.
+
+131
+
+SR 251
+
+49
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
 Art. 107a
 b. Eintragung
 in das Handelsregister
@@ -3289,10 +3458,8 @@ b.
 
 das Datum der neuen Statuten bei juristischen Personen;
 
-c.
-
-das Datum des Umwandlungsplans und der Umwandlungsbilanz;
-
+c.132 das Datum des Umwandlungsplans, der Umwandlungsbilanz
+und gegebenenfalls der Zwischenbilanz;
 d.
 
 den gesamten Wert der Aktiven und Passiven;
@@ -3304,12 +3471,6 @@ die den Gesellschafterinnen und Gesellschaftern zugesprochenen Anteils- oder Mit
 f.
 
 die erforderlichen weiteren Angaben bei der neuen Rechtsform.
-
-47
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 
 4. Vermögensübertragung
 Art. 108
@@ -3334,6 +3495,10 @@ Art. 108a
 b. Eintragung
 in das Handelsregister
 
+132
+
+50
+
 Beim übertragenden Rechtsträger werden eingetragen:
 a.
 
@@ -3352,12 +3517,30 @@ d.
 
 die allfällige Gegenleistung.
 
-Art. 108b
-c. Meldepflichtige
+Fassung gemäss Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+
+221.411
+
+Handelsregister
+
+Art. 108b133
+c. Zeitpunkt der
+Eintragungen
+
+1 Wird eine Sacheinlage oder eine Sachübernahme mittels einer Ver-
+
+mögensübertragung durchgeführt, so müssen die Eintragungen beim
+übertragenden und beim übernehmenden Rechtsträger am gleichen
+Tag ins Tagebuch aufgenommen werden.
+2 Befinden sich nicht alle beteiligten Rechtsträger im selben Registerbezirk, so müssen die Handelsregisterämter ihre Eintragungen aufeinander abstimmen.
+Art. 108c134
+
+d. Meldepflichtige
 Vermögensübertragungen
 
 Erfüllt eine Vermögensübertragung die Anforderungen eines meldepflichtigen Zusammenschlusses gemäss Artikel 9 des Kartellgesetzes
-vom 6. Oktober 1995118, so darf sie erst zur Eintragung in das Handelsregister angemeldet werden, wenn die kartellrechtlichen Voraussetzungen erfüllt sind (Art. 73 Abs. 2 FusG).
+vom 6. Oktober 1995135, so darf sie erst zur Eintragung in das Handelsregister angemeldet werden, wenn die kartellrechtlichen Voraussetzungen erfüllt sind (Art. 73 Abs. 2 FusG).
 
 5. Fusion und Vermögensübertragung von Stiftungen
 Art. 109
@@ -3366,21 +3549,10 @@ Anmeldung.
 Belege. Eintragung in das
 Handelsregister
 
-118
-
-48
-
-SR 251
-
 1 Mit der Anmeldung zur Eintragung der Fusion (Art. 83 Abs. 3 FusG)
 
 muss die Aufsichtsbehörde der übertragenden Stiftung dem Handelsregisteramt am Sitz der übernehmenden Stiftung folgende Belege
 einreichen:
-
-221.411
-
-Handelsregister
-
 a.
 
 die Verfügung über die Genehmigung der Fusion (Art. 83
@@ -3409,6 +3581,18 @@ Fusionen von Familienstiftungen und kirchlichen Stiftungen
 muss die übernehmende Stiftung anstelle der Verfügung der Aufsichtsbehörde die Fusionsbeschlüsse der obersten Stiftungsorgane der
 beteiligten Stiftungen einreichen (Art. 84 Abs. 1 FusG).
 
+133
+
+Eingefügt durch Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+134 Ursprünglich Art. 108b mit Marginalie c.
+135 SR 251
+
+51
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
 3 Für
 
 die Eintragung der Fusion in das Handelsregister gilt Artikel 105b sinngemäss. Zusätzlich wird das Datum der Verfügung der
@@ -3443,12 +3627,6 @@ obersten Leitungs- oder Verwaltungsorgane der beteiligten Rechtsträger über de
 
 ter gilt Artikel 108a sinngemäss. Zusätzlich wird das Datum der Verfügung der Aufsichtsbehörde über die Genehmigung der Vermögensübertragung eingetragen.
 
-49
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
-
 6. Fusion, Umwandlung und Vermögensübertragung
 von Vorsorgeeinrichtungen
 Art. 109b
@@ -3457,6 +3635,8 @@ Anmeldung.
 Belege.
 Eintragung
 in das Handelsregister
+
+52
 
 1 Mit der Anmeldung zur Eintragung der Fusion (Art. 95 Abs. 4 FusG)
 
@@ -3490,6 +3670,10 @@ f.
 
 die Belege für die Neugründung bei einer Kombinationsfusion.
 
+221.411
+
+Handelsregister
+
 2 Für
 
 die Eintragung der Fusion in das Handelsregister gilt Artikel 105b sinngemäss. Zusätzlich wird das Datum der Verfügung der
@@ -3509,26 +3693,16 @@ Aufsichtsbehörde über die Genehmigung der Umwandlung einzureichen.
 2 Für die Eintragung in das Handelsregister gilt Artikel 107a sinngemäss. Zusätzlich ist das Datum der Verfügung der Aufsichtsbehörde
 einzutragen.
 
-Art. 109d
+Art. 109d136
 Vermögensübertragung.
 Anmeldung.
-Belege.
-Eintragung
+Belege. Eintrag
 in das Handelsregister
-
-50
 
 1 Für die Anmeldung und die Belege findet Artikel 108 sinngemäss
 
-Anwendung. Zusätzlich ist dem Handelsregisteramt die Verfügung der
-Aufsichtsbehörde über die Genehmigung der Vermögensübertragung
-einzureichen.
-2 Für die Eintragung in das Handelsregister gilt Artikel 108a sinngemäss. Zusätzlich ist das Datum der Verfügung der Aufsichtsbehörde
-einzutragen.
-
-221.411
-
-Handelsregister
+Anwendung.
+2 Für den Eintrag in das Handelsregister gilt Artikel 108a sinngemäss.
 
 7. Fusion, Umwandlung und Vermögensübertragung
 von Instituten des öffentlichen Rechts
@@ -3545,6 +3719,9 @@ in das Handelsregister
 
 der Vermögensübertragung muss das Institut des öffentlichen Rechts
 dem Handelsregisteramt einreichen:
+
+136
+
 a.
 
 die für eine Fusion, eine Umwandlung oder eine Vermögensübertragung vorgeschriebenen Belege, sofern sie auf Grund
@@ -3559,6 +3736,15 @@ c.
 den Beschluss oder andere Rechtsgrundlagen des öffentlichen
 Rechts, auf die sich die Fusion, Umwandlung oder Vermögensübertragung stützt (Art. 100 Abs. 3 FusG).
 
+Fassung gemäss Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+
+53
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+
 3 Die Handelsregistereintragung muss einen Hinweis auf das Inventar
 
 sowie auf den Beschluss oder die anderen Rechtsgrundlagen enthalten.
@@ -3570,11 +3756,9 @@ Belege.
 Eintragung
 in das Handelsregister
 
-119
-
 1 Mit der Anmeldung zur Eintragung einer Fusion vom Ausland in die
 
-Schweiz (Art. 163a IPRG119) sind dem Handelsregisteramt zusätzlich
+Schweiz (Art. 163a IPRG137) sind dem Handelsregisteramt zusätzlich
 zu den Belegen nach Artikel 105a einzureichen:
 a.
 
@@ -3590,14 +3774,6 @@ dem ausländischen Recht;
 c.
 
 der Nachweis der Kompatibilität der fusionierenden Gesellschaften.
-
-SR 291
-
-51
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 
 2 Mit der Anmeldung zur Eintragung der Löschung der übertragenden
 
@@ -3623,11 +3799,21 @@ der Bericht, der Nachweis und die Bestätigung nach Artikel 164 IPRG.
 und 105d. Zusätzlich muss die Eintragung erwähnen, dass es sich um
 eine grenzüberschreitende Fusion nach den Vorschriften des Bundesgesetzes über das internationale Privatrecht handelt.
 
+137
+
+54
+
+SR 291
+
+Handelsregister
+
+221.411
+
 9. Grenzüberschreitende Spaltung und
 Vermögensübertragung
-Art. 110a
+Art. 110a138
 Für die grenzüberschreitende Spaltung und Vermögensübertragung
-gelten die Artikel 106–106e, 108–108b sowie 110 sinngemäss.
+gelten die Artikel 106–106e, 108–108c sowie 110 sinngemäss.
 
 10. Prüfung durch die Handelsregisterbehörden
 Art. 111
@@ -3639,13 +3825,7 @@ Umwandlungen und Vermögensübertragungen richtet sich nach Artikel 21.
 gisteramt die Eintragung insbesondere dann ab, wenn die erfassten
 Gegenstände offensichtlich nicht frei übertragbar sind.
 
-52
-
-Handelsregister
-
-221.411
-
-VIII.120 Identifikationsnummer
+VIII.139 Identifikationsnummer
 Art. 111a
 a. Grundsatz
 
@@ -3665,6 +3845,21 @@ Identifikationsnummer.
 
 Identifikationsnummern bei. Dasselbe gilt für die übertragende Gesellschaft im Falle einer Abspaltung. Entsteht infolge der Spaltung eine
 neue Gesellschaft, so erhält sie eine neue Identifikationsnummer.
+
+138
+
+Fassung gemäss Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4557).
+139 Ursprünglich vor Art. 110. Aufgehoben durch Ziff. I des BRB vom 6. Mai 1970
+(AS 1970 733). Fassung gemäss Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
+
+55
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+
 3 Bei der Fortführung des Geschäfts einer Kollektiv- oder Komman-
 
 ditgesellschaft als Einzelunternehmen gemäss Artikel 579 OR bleibt
@@ -3674,7 +3869,7 @@ die Identifikationsnummer unverändert.
 neu vergeben werden. Wird der gelöschte Rechtsträger wieder im
 Handelsregister eingetragen, so erhält er seine frühere Identifikationsnummer.
 
-IX.121 Nichtkaufmännische Prokuren
+IX.140 Nichtkaufmännische Prokuren
 und Vertreter von Gemeinderschaften
 Art. 112
 Nichtkaufmännische
@@ -3688,19 +3883,6 @@ bestellen will (Art. 458 Abs. 3 OR), hat die Prokura beim Handelsregisteramt zur
 
 gen des Prokuristen enthalten (Art. 40). Sie ist durch den Vollmachtgeber zu unterzeichnen. Der Bevollmächtigte hat dem Namen des
 Vollmachtgebers seinen Namenszug mit einem die Prokura andeutenden Zusatz beizufügen.
-120
-
-Ursprünglich vor Art. 110. Aufgehoben durch Ziff. I des BRB vom 6. Mai 1970
-(AS 1970 733). Fassung gemäss Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
-121 Eingefügt durch Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
-
-53
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 Art. 112a
 b. Löschung von
 Amtes wegen
@@ -3728,10 +3910,23 @@ Vertreter
 von Gemeinderschaften
 a. Eintragung
 
+140
+
 1 Soll das Haupt einer Gemeinderschaft in das Handelsregister einge-
 
-tragen werden (Art. 341 Abs. 3 ZGB122), so hat es die Eintragung
+tragen werden (Art. 341 Abs. 3 ZGB141), so hat es die Eintragung
 anzumelden.
+
+Eingefügt durch Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
+141 SR 210
+
+56
+
+Handelsregister
+
+221.411
+
 2 Die
 
 Eintragung soll die Bezeichnung der Gemeinderschaft, das
@@ -3758,20 +3953,10 @@ Art. 112d
 c. Löschung von
 Amtes wegen
 
-122
-
-54
-
-SR 210
-
 Die Eintragung ist von Amtes wegen zu löschen, wenn die Vertretungsbefugnis des Hauptes dahingefallen oder die Gemeinderschaft
 aufgehoben worden ist.
 
-Handelsregister
-
-221.411
-
-X.123 Das Eidgenössische Amt für das Handelsregister
+X.142 Das Eidgenössische Amt für das Handelsregister
 Art. 113
 Publikation der
 Eintragungen
@@ -3793,7 +3978,19 @@ Eintragungen an
 von ihm unterzeichnete Abschrift derselben dem eidgenössischen Amt
 das eidgenössische Amt zu übermitteln; dieses kann die elektronische Datenübermittlung
 
-bewilligen.124
+bewilligen.143
+142
+143
+
+Ursprünglich Kapitel IX.
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
+
+57
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+
 2 Handelt es sich um Änderungen oder Löschungen, so ist in allen
 
 Fällen die Natur des Geschäftes, bei juristischen Personen der Zweck
@@ -3813,29 +4010,15 @@ erfüllt sind.
 unter der Voraussetzung der Genehmigung durch dieses Amt wirksam.
 Vor der Genehmigung dürfen keine Auszüge aus dem Handelsregister
 ausgestellt werden.
-Art. 116125
+Art. 116144
 Form der
 Veröffentlichung
-
-123
-124
-125
 
 Die Art und Weise der Veröffentlichung der Eintragungen im Schweizerischen Handelsamtsblatt wird vom eidgenössischen Amt nach
 Verständigung mit der Leitung des Blattes bestimmt. Über Begehren,
 die eine Änderung zum Gegenstande haben, entscheidet das Eidgenössische Justiz- und Polizeidepartement.
-
-Ursprünglich Kapitel IX.
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
-Im italienischen Text besteht dieser Artikel aus zwei Absätzen. Jeder Satz entspricht
-einem Absatz.
-
-55
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 Art. 117
+
 Beanstandung
 einer Eintragung
 
@@ -3852,6 +4035,18 @@ Eintragung gegeben sind, muss diese unter neuem Datum neu vorgenommen werden.
 nicht vor Ablauf von zwei Monaten angeordnet werden kann, darf ihr
 ursprüngliches Eintragsdatum nicht beibehalten. Sie ist zu streichen
 und erst unter dem Datum desjenigen Tages neu vorzunehmen, an welchem alle Voraussetzungen der Veröffentlichung erfüllt sind.
+
+144
+
+58
+
+Im italienischen Text besteht dieser Artikel aus zwei Absätzen. Jeder Satz entspricht
+einem Absatz.
+
+221.411
+
+Handelsregister
+
 Art. 118
 Veröffentlichung
 in kantonalen
@@ -3861,12 +4056,12 @@ Es ist den Kantonen gestattet, die Eintragungen im Handelsregister
 noch durch andere Publikationsorgane zu veröffentlichen, nachdem sie
 im Handelsamtsblatt erschienen sind; jedoch dürfen hiefür keine
 Gebühren erhoben werden.
+Art. 119145
 
 Zentralregister
 
 1 Das eidgenössische Amt führt ein Zentralregister sämtlicher recht-
 
-Art. 119126
 licher Einheiten (Einzelunternehmen, Kollektivgesellschaften, Kommanditgesellschaften, Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter Haftung, Genossenschaften,
 Vereine, Stiftungen, Zweigniederlassungen, Institute des öffentlichen
 Rechts), die im Handelsregister eingetragen sind.
@@ -3887,18 +4082,6 @@ Einrichtungen des öffentlichen Rechts, sofern deren identifizierende Daten öff
 
 scheidung und Lokalisation der aufgenommenen Einheiten notwendig
 sind.
-
-126
-
-56
-
-Fassung gemäss Anhang Ziff. II 1 der Publikationsverordnung vom
-17. Nov. 2004, in Kraft seit 1. Jan. 2005 (SR 170.512.1).
-
-221.411
-
-Handelsregister
-
 4 Die zur Veröffentlichung bestimmten Daten des Zentralregisters sind
 
 im elektronischen Abrufverfahren einzeln unentgeltlich zugänglich.
@@ -3921,6 +4104,17 @@ machen.
 lichung bestimmten Daten des Zentralregisters in elektronischer Form
 Privaten zugänglich machen, sofern die Verwendung der Daten mit
 dem Zweck des Zentralregisters nach Absatz 3 vereinbar ist.
+145
+
+Fassung gemäss Anhang Ziff. II 1 der Publikationsverordnung vom
+17. Nov. 2004, in Kraft seit 1. Jan. 2005 (SR 170.512.1).
+
+59
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
+
 8 Das Eidgenössische Justiz- und Polizeidepartement bestimmt:
 
 a.
@@ -3948,39 +4142,68 @@ Handelsamtsblatt kostenfrei.
 
 2 Die Registerführer haben es sorgfältig zu sammeln und eingebunden
 
-aufzubewahren.127
+aufzubewahren.146
 
-127
+XI.147 Schlussbestimmungen
+Art. 121148
+Anpassung an
+das neue Recht.
+Zeichnungsberechtigte und
+Mitglieder des
+obersten
+Stiftungsorgans.
+Revisionsstelle
+
+1 Stiftungen,
+
+die im Zeitpunkt des Inkrafttretens des revidierten
+Teils VI, Kapitel 5 dieser Verordnung im Handelsregister eingetragen
+sind, jedoch dem Artikel 102 Buchstaben g nicht entsprechen, müssen
+innert zwei Jahren sämtliche zur Vertretung der Stiftung berechtigten
+Personen sowie alle nicht zeichnungsberechtigten Mitglieder des
+obersten Stiftungsorgans zur Eintragung in das Handelsregister
+anmelden.
+2 Dasselbe gilt für die Eintragung der Revisionsstelle. Ist die Stiftung
+von der Pflicht zur Bezeichnung einer Revisionsstelle befreit, so muss
+die entsprechende Verfügung der Aufsichtsbehörde dem Handelsregisteramt eingereicht werden.
+Art. 122–125149
+
+146
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2380).
+147 Ursprünglich Kapitel X.
+148 Aufgehoben durch Ziff. I des BRB vom 6. Mai 1970 (AS 1970 733). Eingefügt durch
+Ziff. I der V vom 24. Aug. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4557).
+149 Aufgehoben durch Ziff. I des BRB vom 6. Mai 1970 (AS 1970 733).
 
-57
+60
 
-Ergänzungs- und Ausführungserlasse zum OR
+Handelsregister
 
 221.411
 
-XI.128 Schlussbestimmungen
-Art. 121–125129
 Art. 126
 Inkrafttreten
 
 1 Diese Verordnung tritt am 1. Juli 1937 in Kraft.
-2 Mit diesem Tage werden die Verordnung vom 6. Mai 1890130 sowie
-die Ergänzungsverordnungen I vom 27. Dezember 1910131 und II vom
-16. Dezember 1918132 aufgehoben.
+2 Mit diesem Tage werden die Verordnung vom 6. Mai 1890150 sowie
 
-128
-129
-130
-131
-132
+die Ergänzungsverordnungen I vom 27. Dezember 1910151 und II vom
+16. Dezember 1918152 aufgehoben.
 
-58
+150
+151
+152
 
-Ursprünglich Kapitel X.
-Aufgehoben durch Ziff. I des BRB vom 6. Mai 1970 (AS 1970 733).
 [AS 11 492]
 [AS 27 33]
 [AS 34 1226]
+
+61
+
+221.411
+
+62
+
+Ergänzungs- und Ausführungserlasse zum OR
