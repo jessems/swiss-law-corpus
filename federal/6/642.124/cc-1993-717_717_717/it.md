@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordinanza del DFF del 10 dicembre 1992 sulla scadenza e gli interessi nell'imposta federale diretta"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20050101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nell’imposta federale diretta
 
 642.124
 
-del 10 dicembre 1992 (Stato 23 novembre 2004)
+del 10 dicembre 1992 (Stato 22 novembre 2005)
 
 Il Dipartimento delle finanze,
 visti gli articoli 161 a 164 e 168 della legge federale del 14 dicembre 19901
@@ -141,7 +141,7 @@ Imposta federale diretta. Scadenza e interessi
 
 Appendice4
 (art. 3 cpv. 2, 4 cpv. 3 e 5 cpv. 2)
-Per l’anno civile 2005, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo
+Per l’anno civile 2006, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo
 (art. 4 cpv. 3) e agli interessi sulle eccedenze d’imposta da restituire (art. 5 cpv. 2) si
 applicano i tassi indicati nella seguente tabella5.
 In vigore per
@@ -154,18 +154,20 @@ Interesse rimunerativo
 sui pagamenti anticipati
 (in %)
 
-2005
-20046
-20037
-20028
-20019
-200010
-199911
-199812
-199713
-199614
-199515
+2006
+20056
+20047
+20038
+20029
+200110
+200011
+199912
+199813
+199714
+199615
+199516
 
+3,5
 3,5
 3,5
 4,0
@@ -178,6 +180,7 @@ sui pagamenti anticipati
 5,0
 5,0
 
+1,0
 1,0
 1,0
 1,5
@@ -202,11 +205,13 @@ sui pagamenti anticipati
 13
 14
 15
+16
 
 Introdotta dal n. I dell’O del DFF del 29 nov. 1994 (RU 1994 2786). Nuovo testo giusta il
-n. I dell’O del DFF del 2 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4621).
+n. I dell’O del DFF del 21 ott. 2005, in vigore dal 1° gen. 2006 (RU 2005 5027).
 La tabella contiene ugualmente, per memoria, i tassi d’interesse fissati precedentemente,
 che vengono ancora frequentemente utilizzati.
+Modifica del 2 nov. 2004, RU 2004 4621
 Modifica del 19 nov. 2003, RU 2003 4287
 Modifica del 19 nov. 2002, RU 2002 4055
 Modifica del 28 nov. 2001, RU 2001 3088
