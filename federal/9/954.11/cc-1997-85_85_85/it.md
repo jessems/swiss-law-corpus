@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordinanza del 2 dicembre 1996 sulle borse e il commercio di valori mobiliari (Ordinanza sulle borse, OBVM)"
 short: "OBVM"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20040701-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,11 @@ sulle borse e il commercio di valori mobiliari
 954.11
 
 (Ordinanza sulle borse, OBVM)
-del 2 dicembre 1996 (Stato 8 giugno 2004)
+del 2 dicembre 1996 (Stato 1° novembre 2005)
 
 Il Consiglio federale svizzero,
-vista la legge federale del 24 marzo 19951 sulle borse e il commercio di valori mobiliari (LBVM, detta qui di seguito legge),
+vista la legge federale del 24 marzo 19951 sulle borse e il commercio di valori
+mobiliari (LBVM, detta qui di seguito legge),
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -51,7 +52,8 @@ disposizioni relative all’esclusione di borse dall’assoggettamento e all’a
 f.
 
 condizioni di autorizzazione per i commercianti svizzeri di valori mobiliari,
-comprese le disposizioni sulla direzione, i fondi propri, la ripartizione dei rischi, il rendiconto e la revisione esterna (art. 17–37);
+comprese le disposizioni sulla direzione, i fondi propri, la ripartizione dei
+rischi, il rendiconto e la revisione esterna (art. 17–37);
 
 g.
 
@@ -144,20 +146,16 @@ dei clienti.
 
 6 Non sono considerati clientela ai sensi del capoverso 5:
 
+a.
+
 2
 3
 4
 
 2
 
-a.
-
 le banche e i commercianti svizzeri e esteri oppure altre imprese sottoposte a
 una sorveglianza da parte dello Stato;
-
-b.
-
-gli azionisti o i soci che vantano una partecipazione determinante nei confronti del debitore o le persone aventi vincoli economici o familiari con loro;
 
 RS 951.31
 RS 961.01
@@ -165,9 +163,13 @@ RS 831.40
 
 Borse e commercio di valori mobiliari. O
 
-c.
-
 954.11
+
+b.
+
+gli azionisti o i soci che vantano una partecipazione determinante nei confronti del debitore o le persone aventi vincoli economici o familiari con loro;
+
+c.
 
 gli investitori istituzionali aventi una tesoreria professionale.
 
@@ -221,7 +223,6 @@ Organo interno di vigilanza
 1 L’organo supremo di direzione, di sorveglianza e di controllo istituisce un organo
 interno di vigilanza. Tale organo deve essere personalmente e organizzativamente
 indipendente dalla direzione.
-2 L’organo interno di vigilanza deve disporre di personale sufficiente e competente.
 
 3
 
@@ -229,12 +230,13 @@ indipendente dalla direzione.
 
 Credito
 
+2 L’organo interno di vigilanza deve disporre di personale sufficiente e competente.
 3 La nomina del capo è sottoposta all’approvazione della Commissione federale
 
 delle banche (Commissione delle banche).
-4 La borsa stabilisce nel suo regolamento i compiti e le competenze dell’organo in-
+4 La borsa stabilisce nel suo regolamento i compiti e le competenze dell’organo
 
-terno di vigilanza.
+interno di vigilanza.
 Art. 9
 
 Collaboratori responsabili
@@ -284,16 +286,17 @@ Art. 13
 1 All’atto dell’approvazione dei regolamenti delle borse, la Commissione federale
 
 delle banche verifica in particolare se queste:
-a.
 4
-
-garantiscono la trasparenza e la parità di trattamento degli investitori; e
 
 Borse e commercio di valori mobiliari. O
 
-b.
-
 954.11
+
+a.
+
+garantiscono la trasparenza e la parità di trattamento degli investitori; e
+
+b.
 
 assicurano il buon funzionamento dei mercati di valori mobiliari.
 
@@ -340,9 +343,9 @@ b.
 il commercio disciplinato e trasparente dei valori mobiliari ammessi a questa
 borsa sarebbe pregiudicato dall’assoggettamento totale.
 
-2 La Commissione delle banche decide in merito all’esclusione totale o parziale
+2 La Commissione delle banche decide in merito all’esclusione totale o parziale dal-
 
-dall’assoggettamento.
+l’assoggettamento.
 
 5
 
@@ -440,7 +443,8 @@ Borse e commercio di valori mobiliari. O
 intende divenire membro.
 5 Se intende esercitare una filale, una succursale o una rappresentanza all’estero, il
 
-commerciante deve fornire alla Commissione delle banche tutte le indicazioni necessarie alla valutazione dell’attività all’estero, in particolare:
+commerciante deve fornire alla Commissione delle banche tutte le indicazioni
+necessarie alla valutazione dell’attività all’estero, in particolare:
 a.
 
 un piano di attività che descriva segnatamente il tipo di affari prospettati e le
@@ -473,7 +477,8 @@ commercio, gestione patrimoniale e esecuzione delle transazioni. In singoli casi
 di ulteriori funzioni.
 2 I market maker e i commercianti che operano per il conto di clienti ai sensi dell’ar-
 
-ticolo 2 capoverso 2 e che non sono principalmente attivi nel campo finanziario devono rendere giuridicamente autonomo il commercio di valori mobiliari.
+ticolo 2 capoverso 2 e che non sono principalmente attivi nel campo finanziario
+devono rendere giuridicamente autonomo il commercio di valori mobiliari.
 3 Per l’accertamento, la limitazione e la sorveglianza dei rischi ai sensi dell’articolo
 
 26 capoverso 1, il commerciante stabilisce in un regolamento o in direttive interne:
@@ -524,11 +529,12 @@ Art. 22
 Capitale minimo e garanzia
 (art. 10 cpv. 2 lett. b e cpv. 3 LBVM)
 
-1 Il commerciante deve disporre di un capitale minimo di 1,5 milioni di franchi, in-
+1 Il commerciante deve disporre di un capitale minimo di 1,5 milioni di franchi,
 
-teramente liberato. In caso di fondazione con conferimento di beni in natura, il valore degli attivi apportati e il volume dei passivi devono essere verificati da un organo
-di revisione riconosciuto dalla Commissione delle banche; tale procedura si applica
-anche in caso di trasformazione di un’impresa esistente in un commerciante.
+interamente liberato. In caso di fondazione con conferimento di beni in natura, il
+valore degli attivi apportati e il volume dei passivi devono essere verificati da un
+organo di revisione riconosciuto dalla Commissione delle banche; tale procedura si
+applica anche in caso di trasformazione di un’impresa esistente in un commerciante.
 2 Nel caso delle persone fisiche e delle società di persone il capitale si compone:
 
 a.
@@ -558,7 +564,7 @@ banche.
 
 8
 
-Nuovo testo giusta il n. I dell'O del 31 mar. 2004, in vigore dal 1° lug. 2004
+Nuovo testo giusta il n. I dell’O del 31 mar. 2004, in vigore dal 1° lug. 2004
 (RU 2004 2781).
 RS 952.02
 
@@ -578,7 +584,9 @@ collaboratori responsabili e sulle persone che possiedono partecipazioni determi
 a.
 
 nel caso delle persone fisiche: indicazioni sulla nazionalità, il domicilio, le
-partecipazioni determinanti ad altre società e le procedure giudiziarie e amministrative in corso, nonché un curriculum vitae firmato, referenze e un estratto del casellario giudiziario;
+partecipazioni determinanti ad altre società e le procedure giudiziarie e
+amministrative in corso, nonché un curriculum vitae firmato, referenze e un
+estratto del casellario giudiziario;
 
 b.
 
@@ -610,12 +618,10 @@ b.
 
 il capo dell’organo interno di revisione.
 
-4 Sono
+4 Sono persone che possiedono partecipazioni determinanti (qualificate) ai sensi del-
 
-persone che possiedono partecipazioni determinanti (qualificate) ai sensi
-dell’articolo 10 capoverso 2 lettera d della legge le persone fisiche e giuridiche che
-possiedono direttamente o indirettamente almeno il 10 per cento del capitale o dei
-diritti di voto di un commerciante o che possono influenzare altrimenti in modo determinante la sua attività.
+l’articolo 10 capoverso 2 lettera d della legge le persone fisiche e giuridiche che possiedono direttamente o indirettamente almeno il 10 per cento del capitale o dei diritti
+di voto di un commerciante o che possono influenzare altrimenti in modo determinante la sua attività.
 Art. 24
 
 Iscrizione nel registro di commercio
@@ -645,7 +651,8 @@ tutte le modificazioni degli statuti o dei contratti di società e dei regolamen
 
 b.
 
-l’intenzione di erigere una filiale, una succursale o una rappresentanza all’estero, unitamente alle indicazioni di cui all’articolo 18 capoverso 5;
+l’intenzione di erigere una filiale, una succursale o una rappresentanza
+all’estero, unitamente alle indicazioni di cui all’articolo 18 capoverso 5;
 
 c.
 
@@ -661,9 +668,9 @@ competente.
 2 Il cambiamento dei collaboratori responsabili deve unicamente essere notificato
 
 all’organo di revisione.
-3 Il commerciante può notificare le modificazioni degli statuti per iscrizione nel re-
+3 Il commerciante può notificare le modificazioni degli statuti per iscrizione nel
 
-gistro di commercio e mettere in vigore le modificazioni dei regolamenti soltanto
+registro di commercio e mettere in vigore le modificazioni dei regolamenti soltanto
 quand’esse sono state approvate dalla Commissione delle banche.
 Art. 26
 
@@ -704,15 +711,17 @@ viene in tal modo aumentata o diminuita, nel senso che supera, raggiunge o scend
 disotto della soglia del 20, del 33 o del 50 per cento del capitale o dei diritti di voto.
 2 Le persone che possiedono una partecipazione determinante devono dichiarare alla
 
-Commissione delle banche se acquistano la partecipazione per conto proprio o a titolo fiduciario per conto di terzi e se hanno concesso opzioni o diritti analoghi per
+Commissione delle banche se acquistano la partecipazione per conto proprio o a
+titolo fiduciario per conto di terzi e se hanno concesso opzioni o diritti analoghi per
 questa partecipazione.
 3 Il commerciante notifica alla Commissione delle banche le persone che adempiono
 
 le condizioni di cui al capoverso 1 non appena ne ha notizia.
 4 Entro il termine di 60 giorni dalla chiusura dell’esercizio commerciale, il commer-
 
-ciante trasmette alla Commissione delle banche un elenco delle partecipazioni determinanti. L’elenco contiene indicazioni sull’identità e la quota di partecipazione di
-tutte le persone che possiedono una partecipazione determinante il giorno della
+ciante trasmette alla Commissione delle banche un elenco delle partecipazioni
+determinanti. L’elenco contiene indicazioni sull’identità e la quota di partecipazione
+di tutte le persone che possiedono una partecipazione determinante il giorno della
 chiusura, nonché eventuali modificazioni rispetto all’anno precedente.
 5 Le notifiche ai sensi dei capoversi 3 e 4 contengono inoltre indicazioni e documen-
 
@@ -721,8 +730,11 @@ tazione ai sensi del capoverso 2 e dell’articolo 23 capoverso 1, sempre che la
 Sezione 3:
 Disposizioni sui fondi propri, la ripartizione dei rischi e il rendiconto
 Art. 29
-(art. 12-14, nonché art. 16 LBVM)
-1 Le disposizioni dell’ordinanza del 17 maggio 19727 sulle banche relative ai fondi
+
+Fondi propri, ripartizione dei rischi e rendiconto7
+(art. 12–14 e 16 LBVM)
+
+1 Le disposizioni dell’ordinanza del 17 maggio 19728 sulle banche relative ai fondi
 
 propri (art. 11 segg.), alla ripartizione dei rischi (art. 21 segg.) e al conto annuale
 (art. 23 segg.) si applicano anche ai commercianti.
@@ -739,17 +751,19 @@ ordinare aggravi in merito alle disposizioni sui fondi propri e sulla ripartizio
 
 3 I fondi propri dei commercianti di valori mobiliari non soggetti alla legge dell’8
 
-novembre 19348 sulle banche e le casse di risparmio devono ammontare almeno a un
+novembre 19349 sulle banche e le casse di risparmio devono ammontare almeno a un
 quarto dei costi complessivi annuali, qualora:
 a.
 
 7
 8
 9
+10
 
-le esigenze di cui all’articolo 12 dell’ordinanza del 17 maggio 19729 sulle
+le esigenze di cui all’articolo 12 dell’ordinanza del 17 maggio 197210 sulle
 banche siano inferiori; e
 
+Introdotta dal n. III dell’O del 30 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4849).
 RS 952.02
 RS 952.0
 RS 952.02
@@ -762,13 +776,26 @@ b.
 Credito
 
 i fondi propri di base secondo l’articolo 11a dell’ordinanza del 17 maggio
-1972 sulle banche non raggiungano 10 milioni di franchi.10
+1972 sulle banche non raggiungano 10 milioni di franchi.11
 
 4 Per costi complessivi s’intendono gli oneri iscritti, nel conto economico dell’ultimo
 
 esercizio, nelle poste 1.5.1 (spese per il personale), 1.5.2 (spese per il materiale), 2.2
 (ammortamenti sugli immobilizzi) e 2.3 (rettifiche di valore, accantonamenti e
-perdite) di cui all’articolo 25a capoverso 1 dell’ordinanza sulle banche.11
+perdite) di cui all’articolo 25a capoverso 1 dell’ordinanza sulle banche.12
+Art. 29a13
+
+Garanzia dei depositi
+(art. 17, 19 e 36a LBVM)
+
+1 L’articolo 19 dell’ordinanza del 17 maggio 197214 sulle banche è applicabile ai
+
+commercianti di valori mobiliari che devono garantire delle liquidità supplementari
+secondo l’articolo 37h capoverso 3 della legge dell’8 novembre 193415 sulle banche.
+2 Nell’ambito della sua attività di revisione, l’ufficio di revisione esamina se sono
+
+presenti le liquidità supplementari necessarie e indica il risultato di tale esame nel
+suo rapporto di revisione.
 
 Sezione 4: Revisione esterna
 Art. 30
@@ -784,16 +811,37 @@ di revisione riconosciuto di verificare la sua attività e il conto annuale.
 gnare per la prima volta un organo di revisione o di designarne uno nuovo. La
 Commissione delle banche nega l’accordo se l’organo di revisione previsto non offre
 le garanzie di una revisione conforme alle regole.
-3 Se intende cambiare l’organo di revisione, il commerciante ne deve indicare i mo-
+3 Se intende cambiare l’organo di revisione, il commerciante ne deve indicare i
 
-tivi alla Commissione delle banche.
+motivi alla Commissione delle banche.
 4 In caso di cambiamento dell’organo di revisione, il commerciante mette a disposi-
 
 zione del nuovo organo l’ultimo rapporto di revisione.
 5 Se un organo di revisione non effettua in modo conforme alle regole la revisione
 
-del commerciante, la Commissione delle banche può esigere che questi affidi la revisione a un altro organo di revisione all’inizio dell’esercizio contabile successivo.
+del commerciante, la Commissione delle banche può esigere che questi affidi la
+revisione a un altro organo di revisione all’inizio dell’esercizio contabile successivo.
+
+11
+12
+13
+14
+15
+
+12
+
+Introdotto dal n. II dell’O dell’8 dic. 1997 (RU 1998 16). Nuovo testo giusta il n. I dell’O
+del 27 ott. 1999, in vigore dal 31 dic. 1999 (RU 1999 3670).
+Introdotto dal n. II dell’O dell’8 dic. 1997 (RU 1998 16).
+Introdotto dal n. III dell’O del 30 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4849)
+RS 952.02
+RS 952.0
+
+Borse e commercio di valori mobiliari. O
+
 Art. 31
+
+954.11
 
 Revisioni straordinarie
 (art. 17 LBVM)
@@ -805,40 +853,26 @@ Art. 32
 Condizioni del riconoscimento
 (art. 18 cpv. 1 e 2, nonché art. 25 cpv. 1 LBVM)
 
-1 Possono essere organi di revisione ai sensi della legge soltanto gli organi ricono-
+1 Possono essere organi di revisione ai sensi della legge soltanto gli organi riconosciuti di revisione delle banche e delle società fiduciarie che:
 
-sciuti di revisione delle banche e delle società fiduciarie che:
 a.
 
 sono persone giuridiche; e
 
 b.
 
-documentano un capitale sociale o un capitale azionario di almeno un milione di franchi.
+documentano un capitale sociale o un capitale azionario di almeno un
+milione di franchi.
 
 2 Le società a garanzia limitata deve inoltre constare di almeno quattro soci.
-
-10
-11
-
-12
-
-Introdotto dal n. II dell’O dell’8 dic. 1997 (RU 1998 16). Nuovo testo giusta il n. I dell’O
-del 27 ott. 1999, in vigore dal 31 dic. 1999 (RU 1999 3670).
-Introdotto dal n. II dell’O dell’8 dic. 1997 (RU 1998 16).
-
-Borse e commercio di valori mobiliari. O
-
-954.11
-
 3 La Commissione delle banche riconosce un organo di revisione se adempie inoltre
 
 le seguenti condizioni:
 a.
 
 l’organo di revisione si dedica esclusivamente all’attività di revisione e ad
-attività in stretta relazione con la revisione, come controlli, liquidazioni e sanatorie. Non effettua operazioni bancarie o il commercio di valori mobiliari
-e non gestisce patrimoni;
+attività in stretta relazione con la revisione, come controlli, liquidazioni e
+sanatorie. Non effettua operazioni bancarie o il commercio di valori mobiliari e non gestisce patrimoni;
 
 b.
 
@@ -848,7 +882,8 @@ nel contratto di società o in un regolamento;
 
 c.
 
-i membri della direzione godono di buona reputazione e dispongono in maggioranza di conoscenze approfondite in materia di revisione, di banche, di finanza o di diritto, oppure in materia di commercio di valori mobiliari;
+i membri della direzione godono di buona reputazione e dispongono in maggioranza di conoscenze approfondite in materia di revisione, di banche, di
+finanza o di diritto, oppure in materia di commercio di valori mobiliari;
 
 d.
 
@@ -856,8 +891,9 @@ i revisori responsabili godono di buona reputazione e giustificano conoscenze ap
 
 e.
 
-l’organo di revisione si impegna a fornire servizi unicamente a terzi e a rinunciare a qualsiasi attività commerciale per proprio conto e rischio, sempre
-che essa non sia necessaria all’esercizio della società di revisione o della società fiduciaria (p. es. collocamento di fondi propri);
+l’organo di revisione si impegna a fornire servizi unicamente a terzi e a
+rinunciare a qualsiasi attività commerciale per proprio conto e rischio, sempre che essa non sia necessaria all’esercizio della società di revisione o della
+società fiduciaria (p. es. collocamento di fondi propri);
 
 f.
 
@@ -869,6 +905,12 @@ g.
 
 l’organo di revisione è coperto da un’assicurazione responsabilità professionale adeguata alla sua attività.
 
+13
+
+954.11
+
+Credito
+
 4 La Commissione delle banche può inoltre emanare ulteriori esigenze tecniche per
 gli organi di revisione se l’attività del commerciante lo esige.
 5 Essa allestisce un elenco degli organi di revisione riconosciuti e lo tiene a disposi-
@@ -879,9 +921,9 @@ Art. 33
 Indipendenza dell’organo di revisione
 (art. 18 cpv. 3 LBVM)
 
-1 I membri dell’amministrazione e della direzione e gli impiegati dell’organo di re-
+1 I membri dell’amministrazione e della direzione e gli impiegati dell’organo di
 
-visione devono essere indipendenti dai commercianti da controllare e dalle società
+revisione devono essere indipendenti dai commercianti da controllare e dalle società
 loro vincolate.
 2 L’organo di revisione non può assumere mandati di amministrazione e di contabi-
 
@@ -891,12 +933,7 @@ lità per conto del commerciante da controllare, né assumere altri mandati inco
 ciante e dalle imprese che gli sono vincolate non devono superare il 10 per cento
 degli onorari globali annuali dell’organo di revisione; la Commissione delle banche
 può ammettere eccezioni in singoli casi fondati.
-13
-
-954.11
 Art. 34
-
-Credito
 
 Obblighi dell’organo di revisione
 (art. 19 LBVM)
@@ -938,7 +975,15 @@ Obblighi in caso di avvenimenti speciali
 1 Se ha impartito al commerciante un termine per il ripristino della situazione nor-
 
 male, l’organo di revisione deve effettuare una nuova revisione immediatamente
-dopo la scadenza del termine. Se risulta che le esigenze poste non sono state osservate, l’organo di revisione presenta immediatamente alla Commissione delle banche
+dopo la scadenza del termine. Se risulta che le esigenze poste non sono state osser-
+
+14
+
+Borse e commercio di valori mobiliari. O
+
+954.11
+
+vate, l’organo di revisione presenta immediatamente alla Commissione delle banche
 un rapporto speciale sulla nuova revisione.
 2 Le notifiche dell’organo di revisione ai sensi dell’articolo 19 capoverso 5 della
 
@@ -948,10 +993,9 @@ Art. 36
 Rapporto con l’organo interno di revisione
 (art. 17 LBVM)
 
-1 L’organo interno di revisione del commerciante presenta all’organo esterno di re-
+1 L’organo interno di revisione del commerciante presenta all’organo esterno di
 
-visione i suoi rapporti e gli fornisce tutte le informazioni necessaire all’adempimento
-del mandato di controllo.
+revisione i suoi rapporti e gli fornisce tutte le informazioni necessaire all’adempimento del mandato di controllo.
 2 L’organo interno e esterno di revisione coordinano le loro attività evitando nelle
 
 misura del possibile i doppioni.
@@ -963,12 +1007,6 @@ Ritiro del riconoscimento
 Se l’organo di revisione non adempie più le condizioni del riconoscimento o se viola
 gravemente i suoi obblighi legali o le prescrizioni interne, la Commissione delle
 banche gli ritira il riconoscimento.
-
-14
-
-Borse e commercio di valori mobiliari. O
-
-954.11
 
 Capitolo 4: Commercianti esteri
 Sezione 1: Disposizioni generali
@@ -1006,10 +1044,18 @@ Obbligo di autorizzazione
 1 Il commerciante estero necessita dell’autorizzazione della Commissione delle ban-
 
 che se:
+
+15
+
+954.11
+
+Credito
+
 a.
 
 occupa in Svizzera persone che, a titolo professionale e permanente, in Svizzera e dalla Svizzera:
-1. negoziano per lui valori mobiliari, tengono conti della clientela o lo impegnano giuridicamente (succursale),
+1. negoziano per lui valori mobiliari, tengono conti della clientela o lo
+impegnano giuridicamente (succursale),
 2. sono attive per lui diversamente dal numero 1, in particolare gli trasmettono ordini della clientela e lo rappresentano a scopo pubblicitario
 o ad altri scopi (rappresentanza);
 
@@ -1028,13 +1074,6 @@ Diritto applicabile
 1 Alle attività in Svizzera dei commercianti esteri si applicano le disposizioni della
 
 legge e della presente ordinanza relative ai commercianti svizzeri, sempre che la presente ordinanza non disponga altrimenti.
-
-15
-
-954.11
-
-Credito
-
 2 La Commissione delle banche può assoggettare interamente i commercianti esteri
 
 alle disposizioni relative ai commercianti svizzeri, sempre che il diritto applicabile
@@ -1050,6 +1089,9 @@ Condizioni di autorizzazione
 1 La Commissione delle banche accorda ai commercianti esteri l’autorizzazione di
 
 erigere una succursale, se:
+
+16
+
 a.
 
 il commerciante estero dispone di un’organizzazione appropriata, di sufficienti mezzi finanziari e di personale qualificato per gestire una succursale in
@@ -1066,8 +1108,14 @@ all’apertura della succursale;
 
 d.
 
-le competenti autorità estere di sorveglianza si impegnano a comunicare immediatamente alla Commissione delle banche l’insorgere di avvenimenti che
-potrebbero seriamente pregiudicare gli averi della clientela presso la succursale;
+le competenti autorità estere di sorveglianza si impegnano a comunicare
+immediatamente alla Commissione delle banche l’insorgere di avvenimenti
+che potrebbero seriamente pregiudicare gli averi della clientela presso la
+succursale;
+
+Borse e commercio di valori mobiliari. O
+
+954.11
 
 e.
 
@@ -1075,7 +1123,9 @@ le competenti autorità estere di sorveglianza sono in grado di prestare assiste
 
 f.
 
-la succursale è organizzata in funzione della sua attività e dispone di un regolamento che ne descrive esattamente il campo di attività e prevede un’organizzazione amministrativa corrispondente a questa attività;
+la succursale è organizzata in funzione della sua attività e dispone di un
+regolamento che ne descrive esattamente il campo di attività e prevede
+un’organizzazione amministrativa corrispondente a questa attività;
 
 g.
 
@@ -1092,18 +1142,12 @@ della legge.
 3 Se il commerciante estero fa parte di un gruppo attivo nel campo finanziario, la
 
 Commissione delle banche può subordinare l’autorizzazione alla condizione del suo
-assoggettamento ad un’adeguata sorveglianza su base consolidata da parte delle autorità estere di sorveglianza.
+assoggettamento ad un’adeguata sorveglianza su base consolidata da parte delle
+autorità estere di sorveglianza.
 4 Gli articoli 12 a 14 della legge non sono applicabili alle succursali dei commer-
 
 cianti esteri.
-
-16
-
-Borse e commercio di valori mobiliari. O
-
 Art. 42
-
-954.11
 
 Iscrizione nel registro di commercio
 (art. 10 cpv. 3 e 4 LBVM)
@@ -1136,15 +1180,21 @@ Garanzie
 
 La Commissione delle banche può obbligare la succursale a fornire garanzie ove la
 protezione degli investitori lo esiga.
+
+17
+
+954.11
 Art. 45
+
+Credito
 
 Allestimento del conto annuale e delle chiusure intermedie della
 succursale
 (art. 10 cpv. 3 e 4 LBVM)
 
-1 La succursale può allestire il suo conto annuale e le sue chiusure intermedie se-
+1 La succursale può allestire il suo conto annuale e le sue chiusure intermedie secon-
 
-condo le prescrizioni applicabili al commerciante estero, sempre che soddisfino gli
+do le prescrizioni applicabili al commerciante estero, sempre che soddisfino gli
 standard internazionali in materia di rendiconto.
 2 Devono essere allibrati separatamente i crediti e gli impegni:
 
@@ -1157,27 +1207,20 @@ b.
 nei confronti di imprese o società immobiliari attive nel settore finanziario,
 se:
 1. il commerciante estero forma con esse un’entità economica; oppure
-2. si deve supporre che il commerciante estero è legalmente o di fatto tenuto a sostenere simili imprese.
+2. si deve supporre che il commerciante estero è legalmente o di fatto
+tenuto a sostenere simili imprese.
 
 3 Il capoverso 2 si applica anche alle operazioni fuori bilancio.
 4 La succursale trasmette tre esemplari dei suoi conti annuali e delle chiusure inter-
 
 medie alla Commissione delle banche. La pubblicazione non è richiesta.
-
-17
-
-954.11
-
-Credito
-
 Art. 46
 
 Pubblicazione del rapporto di gestione del commerciante estero
 (art. 10 cpv. 3 e 4 LBVM)
 
-1 Entro quattro mesi dalla fine dell’esercizio commerciale la succursale mette a di-
-
-sposizione della stampa o di qualsiasi interessato il rapporto di gestione del commerciante estero e ne trasmette una copia alla Commissione delle banche.
+1 Entro quattro mesi dalla fine dell’esercizio commerciale la succursale mette a
+disposizione della stampa o di qualsiasi interessato il rapporto di gestione del commerciante estero e ne trasmette una copia alla Commissione delle banche.
 2 Il rapporto di gestione del commerciante estero deve essere redatto in una lingua
 
 ufficiale svizzera o in inglese.
@@ -1197,7 +1240,14 @@ Art. 48
 Dissoluzione di una succursale
 (art. 10 cpv. 3 e 4 LBVM)
 
-Prima di procedere alla dissoluzione di una succursale, il commerciante estero richiede l’autorizzazione della Commissione delle banche.
+Prima di procedere alla dissoluzione di una succursale, il commerciante estero
+richiede l’autorizzazione della Commissione delle banche.
+
+18
+
+Borse e commercio di valori mobiliari. O
+
+954.11
 
 Sezione 3: Rappresentanze
 Art. 49
@@ -1234,15 +1284,10 @@ Rappresentanze multiple
 
 Se apre più rappresentanze in Svizzera, il commerciante estero deve:
 a.
-18
 
 richiedere l’autorizzazione per ognuna di esse;
 
-Borse e commercio di valori mobiliari. O
-
 b.
-
-954.11
 
 designare una delle rappresentanze come responsabile delle relazioni con la
 Commissione delle banche.
@@ -1268,6 +1313,12 @@ Art. 53
 1 La Commissione delle banche concede l’autorizzazione al commerciante estero
 
 che intende affiliarsi ad una borsa con sede in Svizzera, se:
+19
+
+954.11
+
+Credito
+
 a.
 
 il commerciante estero sottostà ad un’adeguata sorveglianza;
@@ -1302,17 +1353,13 @@ a.
 
 delle azioni i cui diritti di voto sono in sospeso;
 
-19
-
-954.11
 b.
-
-Art. 55
-
-Credito
 
 delle azioni che l’offerente possiede indirettamente o d’intesa con terzi al
 momento della richiesta di annullamento dei titoli restanti.
+
+Art. 55
+
 Procedura
 (art. 33 LBVM)
 
@@ -1321,9 +1368,9 @@ Procedura
 titoli restanti, il giudice ne informa il pubblico e comunica agli altri azionisti che
 possono partecipare alla procedura. A tale scopo il giudice fissa un termine minimo
 di tre mesi a contare del giorno della prima pubblicazione.
-2 La pubblicazione prevista dal capoverso 1 viene effettuata tre volte nel Foglio uf-
+2 La pubblicazione prevista dal capoverso 1 viene effettuata tre volte nel Foglio
 
-ficiale svizzero di commercio. Il giudice può prescrivere in via eccezionale altre
+ufficiale svizzero di commercio. Il giudice può prescrivere in via eccezionale altre
 forme adeguate di pubblicazione.
 3 Se partecipano alla procedura, gli altri azionisti sono liberi di agire indipendente-
 
@@ -1333,16 +1380,22 @@ mente dalla società convenuta.
 è pubblicato immediatamente del Foglio ufficiale svizzero di
 commercio o altrove, su apprezzamento del giudice.
 
+20
+
+Borse e commercio di valori mobiliari. O
+
+954.11
+
 Capitolo 6: Relazioni con l’estero
 Art. 56
 
 Dominazione estera
 (art. 37, art. 10 cpv. 6, nonché art. 35 cpv. 2 LBVM)
 
-1 Le borse e i commercianti organizzati secondo il diritto svizzero sono ritenuti do-
+1 Le borse e i commercianti organizzati secondo il diritto svizzero sono ritenuti
 
-minati dall’estero se persone straniere che possiedono partecipazioni determinanti vi
-partecipano direttamente o indirettamente con oltre la metà dei diritti di voto o vi
+dominati dall’estero se persone straniere che possiedono partecipazioni determinanti
+vi partecipano direttamente o indirettamente con oltre la metà dei diritti di voto o vi
 esercitano altrimenti un influsso determinante.
 2 Si considerano persone straniere:
 
@@ -1364,28 +1417,34 @@ dei commercianti dominati dall’estero in caso di cambiamento delle persone str
 comunicano alla Commissione delle banche tutti i fatti che lasciano presupporre una
 dominazione estera della borsa o del commerciante o un cambiamento delle persone
 straniere che possiedono partecipazioni determinanti.
-
-20
-
-Borse e commercio di valori mobiliari. O
-
-954.11
-
 5 Alle banche sotto dominazione estera si applicano esclusivamente le prescrizioni
-della legge federale su le banche e le casse di risparmio12.
+della legge federale su le banche e le casse di risparmio16.
 
 Capitolo 7: Disposizioni finali
 Art. 57
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 17 maggio 197213 sulle banche è modificata come segue:
+1. L’ordinanza del 17 maggio 197217 sulle banche è modificata come segue:
 Art. 2a lett. c
 Abrogata
 Art. 7 cpv. 1 e 2
 ...
 Art. 9
 ...
+
+16
+17
+
+RS 952.0
+RS 952.02. Le modificazioni qui appresso sono inserite nell’O menzionata.
+
+21
+
+954.11
+
+Credito
+
 Art. 40
 ...
 Art. 40a
@@ -1394,25 +1453,10 @@ Art. 50a cpv. 1
 ...
 Art. 51a cpv. 3
 ...
-2. L’ordinanza del 19 ottobre 199414 sui fondi di investimento è modificata come
+2. L’ordinanza del 19 ottobre 199418 sui fondi di investimento è modificata come
 segue:
 Art. 23
 ...
-
-12
-13
-14
-
-RS 952.0
-RS 952.02. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 951.311. Le modificazioni qui appresso sono inserite nell’O menzionata.
-
-21
-
-954.11
-
-Credito
-
 Art. 56 cpv. 4
 ...
 Art. 58
@@ -1431,7 +1475,8 @@ in vigore della legge se tali banche soddisfano le condizioni di autorizzazione 
 commercianti secondo la legge e la presente ordinanza.
 3 Gli organi legali di revisione ai sensi della legge su le banche e le casse di rispar-
 
-mio delle banche esistenti che non intendono mantenere il commercio di valori mobiliari conformemente alla legge devono confermare alla Commissione federale
+mio delle banche esistenti che non intendono mantenere il commercio di valori
+mobiliari conformemente alla legge devono confermare alla Commissione federale
 delle banche, entro il termine di due anni dall’entrata in vigore della legge, che tali
 banche non effettuano più il commercio di valori mobiliari.
 4 Per quanto concerne le banche Raiffeisen, la comunicazione e le dichiarazioni di
@@ -1442,32 +1487,34 @@ tramite dell’Unione svizzera delle banche Raiffeisen.
 
 sorveglianza le decisioni di autorizzazione concernenti commercianti sottoposti alla
 sorveglianza cantonale all’entrata in vigore della legge.
+18
+
+22
+
+RS 951.311. Le modificazioni qui appresso sono inserite nell’O menzionata.
+
+Borse e commercio di valori mobiliari. O
+
+954.11
+
 6 Tutte le persone fisiche o giuridiche che, all’entrata in vigore della legge, possie-
 
 dono una partecipazione determinante a un commerciante ai sensi dell’articolo 23
 capoverso 4, devono dichiararlo alla Commissione delle banche entro il termine
 massimo di un anno dall’entrata in vigore della legge e fornire le informazioni di cui
 all’articolo 28 capoversi 1 e 2.
-7 All’entrata in vigore della legge, gli organi di revisione e i revisori responsabili ri-
+7 All’entrata in vigore della legge, gli organi di revisione e i revisori responsabili
 
-conosciuti ai sensi della legge sulle banche e le casse di risparmio sono considerati
+riconosciuti ai sensi della legge sulle banche e le casse di risparmio sono considerati
 riconosciuti anche conformemente alla legge e alla presente ordinanza.
-8 Al prospetto di un’offerta pubblica di acquisto pubblicato dall’offerente prima
-
-dell’entrata in vigore della legge si applica unicamente l’articolo 54 della legge.
+8 Al prospetto di un’offerta pubblica di acquisto pubblicato dall’offerente prima dell’entrata in vigore della legge si applica unicamente l’articolo 54 della legge.
 9 Gli articoli 22 a 33, nonché gli articoli 42 e 52 della legge non sono applicabili ad
 
-alcuna offerta pubblica di acquisto se l’offerente ha pubblicato il prospetto di un’offerta pubblica di acquisto prima dell’entrata in vigore della legge e se l’offerta ha suscitato offerte concorrenziali di cui almeno un prospetto è stato pubblicato dopo
+alcuna offerta pubblica di acquisto se l’offerente ha pubblicato il prospetto di un’offerta pubblica di acquisto prima dell’entrata in vigore della legge e se l’offerta ha
+suscitato offerte concorrenziali di cui almeno un prospetto è stato pubblicato dopo
 detta entrata in vigore.
 10 La dichiarazione di annullamento dei titoli restanti ai sensi dell’articolo 54 della
 legge può anche essere richiesta da colui che ha rilevato i titoli di partecipazione di
-
-22
-
-Borse e commercio di valori mobiliari. O
-
-954.11
-
 una società fondandosi su un’offerta pubblica di un offerente e dispone di oltre il 98
 per cento di diritti di voto di detta società.
 11 Gli articoli 54 e 55 della presente ordinanza sono parimenti applicabili se viene
@@ -1478,14 +1525,14 @@ Art. 59
 
 Entrata in vigore
 
-1 La presente ordinanza entra in vigore il 1° febbraio 1997, fatto salvo il capoverso
+1 La presente ordinanza entra in vigore il 1° febbraio 1997, fatto salvo il capover-
 
-2.
+so 2.
 2 L’entrata in vigore degli articoli 54 e 55, nonché dell’articolo 58 capoversi 8 a 11
 
-sarà stabilita ulteriormente.15
+sarà stabilita ulteriormente.19
 
-15
+19
 
 L’entrata in vigore è stata fissata al 1° gen. 1998 dall’art. 2 dell’O del 13 ago. 1997
 (RU 1997 2044).
