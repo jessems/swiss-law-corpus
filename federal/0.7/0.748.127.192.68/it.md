@@ -4,8 +4,8 @@ sr: "0.748.127.192.68"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (con allegato e atto finale)"
 lang: "it"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20050901-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 18 ottobre 2005)
+(Stato 25 aprile 2006)
 
 La Confederazione Svizzera, in seguito denominata «Svizzera», e
 la Comunità europea, in seguito denominata «Comunità»,
@@ -587,7 +587,7 @@ RS 0.740.72
 RS 0.916.026.81
 RS 0.946.526.81
 RS 0.172.052.68
-RS 0.420.513.1
+[RU 2002 1998]
 
 Trasporto aereo - Acc. con la CE
 
@@ -648,10 +648,8 @@ Regolamento del Consiglio, del 23 luglio 1992, sull’accesso dei vettori aerei 
 Comunità alle rotte intracomunitarie.
 (Art. 1–10, 12–15)
 (Gli allegati saranno modificati per includervi gli aeroporti svizzeri.)
-n. 2409/92
-Regolamento del Consiglio, del 23 luglio 1992, sulle tariffe aeree per il trasporto di
-passeggeri e di merci.
-(Art. 1–11)
+(Si applicano le modifiche dell’allegato I, derivanti dall’allegato II capitolo 8 (Politica dei trasporti) sezione G (Trasporto aereo) numero 1 dell’Atto relativo alle condizioni di adesione della Repubblica Ceca, della Repubblica di Estonia, della Repubblica di Cipro, della Repubblica di Lettonia, della Repubblica di Lituania, della
+Repubblica di Ungheria, della Repubblica di Malta, della Repubblica di Polonia,
 
 8
 
@@ -659,14 +657,21 @@ passeggeri e di merci.
 
 Aggiornato dagli art. 1 a 3 della Dec. n° 1/2004 del Comitato per il trasporto aereo
 Comunità/Svizzera del 6 apr. 2004 (RU 2004 2895), dagli art. 1 e 2 della Dec. n° 3/2004 del
-Comitato per il trasporto aereo Comunità/Svizzera del 22 apr. 2004 (RU 2004 2988) e
-n° 1/2005 del Comitato per il trasporto aereo Comunità/Svizzera del 12 lug. 2005,
-in vigore per la Svizzera dal 1° set. 2005 (RU 2005 4767).
+Comitato per il trasporto aereo Comunità/Svizzera del 22 apr. 2004 (RU 2004 2988), dagli
+art. 1 e 2 della Dec. n° 1/2005 del Comitato per il trasporto aereo Comunità/Svizzera del 12
+lug. 2005 (RU 2005 4767) e dagli art.1 a 3 della Dec. n° 2/2005 del Comitato per il trasporto aereo Comunità/Svizzera del 25 nov. 2005, in vigore per la Svizzera dal 1° gen.
+2006 (RU 2006 1413).
 
 Trasporto aereo - Acc. con la CE
 
 0.748.127.192.68
 
+della Repubblica di Slovenia e della Repubblica Slovacca e agli adattamenti dei
+trattati sui quali si fonda l’Unione europea)
+n. 2409/92
+Regolamento del Consiglio, del 23 luglio 1992, sulle tariffe aeree per il trasporto di
+passeggeri e di merci.
+(Art. 1–11)
 n. 295/91
 Regolamento del Consiglio, del 4 febbraio 1991, che stabilisce norme comuni relative ad un sistema di compensazione per negato imbarco nei trasporti aerei di linea.
 (Art. 1–9)
@@ -683,6 +688,10 @@ Ai fini dell’accordo le disposizioni della direttiva si intendono adattate com
 appresso:
 La Svizzera applica la direttiva dopo un periodo di transizione di durata pari al
 periodo di attuazione previsto dalla direttiva per gli Stati membri della Comunità.
+(Si applicano le modifiche dell’allegato I, derivanti dall’allegato II capitolo 8 (Politica dei trasporti) sezione G (Trasporto aereo) numero 2 dell’Atto relativo alle condizioni di adesione della Repubblica Ceca, della Repubblica di Estonia, della Repubblica di Cipro, della Repubblica di Lettonia, della Repubblica di Lituania, della
+Repubblica di Ungheria, della Repubblica di Malta, della Repubblica di Polonia,
+della Repubblica di Slovenia e della Repubblica Slovacca e agli adattamenti dei
+trattati sui quali si fonda l’Unione europea)
 2000/79/CE
 Direttiva del Consiglio, del 27 novembre 2000, relativa all’attuazione dell’accordo
 europeo sull’organizzazione dell’orario di lavoro del personale di volo nell’ aviazione civile concluso da Association of European Airlines (AEA), European Transport Workers’ Federation (ETF), European Cockpit Association (ECA), European
@@ -691,6 +700,12 @@ Ai fini dell’accordo le disposizioni della direttiva si intendono adattate com
 appresso:
 La Svizzera applica la direttiva dopo un periodo di transizione di durata pari al
 periodo di attuazione previsto dalla direttiva per gli Stati membri della Comunità.
+15
+
+0.748.127.192.68
+
+Aviazione
+
 93/104/CE
 Direttiva del Consiglio, del 23 novembre 1993, concernente taluni aspetti
 dell’organizzazione dell’orario di lavoro, modificata dalla direttiva 2000/34/CE del
@@ -699,16 +714,22 @@ Ai fini dell’accordo le disposizioni della direttiva si intendono adattate com
 appresso:
 La Svizzera applica la direttiva dopo un periodo di transizione di durata pari al
 periodo di attuazione previsto dalla direttiva per gli Stati membri della Comunità.
+n. 437/2003
+Regolamento (CE) n. 437/2003 del Parlamento europeo e del Consiglio, del
+27 febbraio 2003, relativo alle statistiche sui trasporti aerei di passeggeri, merci e
+posta
+n. 1358/2003
+Regolamento (CE) n. 1358/2003 della Commissione, del 31 luglio 2003, recante
+attuazione del regolamento (CE) n. 437/2003 del Parlamento europeo e del Consiglio relativo alle statistiche sui trasporti aerei di passeggeri, merci e posta nonché
+modifica degli allegati I e II dello stesso
+n. 785/2004
+Regolamento (CE) n. 785/2004 del Parlamento europeo e del Consiglio, del
+21 aprile 2004, relativo ai requisiti assicurativi applicabili ai vettori aerei e agli
+esercenti di aeromobili
 n. 80/51
 Direttiva del Consiglio, del 20 dicembre 1979, per la limitazione delle emissioni sonore
 degli aeromobili subsonici, così come modificata dalla direttiva 83/206/CEE.
 (Art. 1–9)
-15
-
-0.748.127.192.68
-
-Aviazione
-
 n. 89/629
 Direttiva del Consiglio, del 4 dicembre 1989, sulla limitazione delle emissioni sonore degli aerei subsonici civili a reazione.
 (Art. 1–8)
@@ -720,6 +741,12 @@ n. 91/670
 Direttiva del Consiglio, del 16 dicembre 1991, concernente l’accettazione reciproca
 delle licenze per l’esercizio di funzioni nel settore dell’aviazione civile.
 (Art. 1–8)
+16
+
+Trasporto aereo - Acc. con la CE
+
+0.748.127.192.68
+
 n. 95/93
 Regolamento del Consiglio, del 18 gennaio 1993, relativo a norme comuni per
 l’assegnazione di bande orarie negli aeroporti della Comunità.
@@ -741,13 +768,6 @@ Regolamento del Consiglio del 6 febbraio 1962 di applicazione degli articoli 81 
 trattato, così come modificato dal regolamento n. 59, dal regolamento (CEE) n. 118/63,
 dal regolamento (CEE) n. 2822/71 e dal regolamento (CE) n. 1216/1999 del Consiglio, del 10 giugno 1999.
 (Art. 1–9, 10, par. 1– 2, 11–14, 15 par. 1–2, par. 4–6, 16, par. 1–2, 17–24)
-
-16
-
-Trasporto aereo - Acc. con la CE
-
-0.748.127.192.68
-
 n. 141/62
 Regolamento del Consiglio, del 26 novembre 1962, relativo alla non applicazione
 del regolamento n. 17 del Consiglio al settore dei trasporti, come modificato dai regolamenti nn. 165/65/CEE e 1002/67/CEE.
@@ -760,6 +780,13 @@ n. 99/63
 Regolamento della Commissione del 25 luglio 1963 relativo alle audizioni previste
 all’articolo 19, paragrafi 1 e 2, del regolamento n. 17 del Consiglio.
 (Art. 1–11)
+
+17
+
+0.748.127.192.68
+
+Aviazione
+
 n. 2988/74
 Regolamento del Consiglio, del 26 novembre 1974, relativo alla prescrizione in
 materia di azioni e di esecuzione nel settore del diritto dei trasporti e della concorrenza della Comunità economica europea.
@@ -783,12 +810,6 @@ dell’articolo 81, paragrafo 3 del trattato CE ad alcune categorie di accordi f
 Scaduto, ma da utilizzare a fini di orientamento politico sino all’adozione del regolamento
 che lo sostituirà.
 
-17
-
-0.748.127.192.68
-
-Aviazione
-
 n. 1617/93
 Regolamento della Commissione, del 25 giugno 1993, relativo all’applicazione
 dell’articolo 81, paragrafo 3 del Trattato CEE ad alcune categorie di accordi, decisioni e pratiche concordate aventi per oggetto, sui servizi aerei di linea, la programmazione congiunta e il coordinamento degli orari, gli esercizi congiunti, le consultazioni sulle tariffe per i passeggeri e le merci e l’assegnazione di bande orarie negli
@@ -798,6 +819,13 @@ giugno 2002.
 (Art. 1–7)
 Ai fini dell’accordo le disposizioni del regolamento si intendono adattate come in
 appresso.
+
+18
+
+Trasporto aereo - Acc. con la CE
+
+0.748.127.192.68
+
 La Svizzera applica il regolamento dopo un periodo di transizione di durata pari
 al periodo di attuazione previsto dal regolamento per gli Stati membri della Comunità.
 n. 4261/88
@@ -818,13 +846,6 @@ n. 80/723
 Direttiva della Commissione, del 25 giugno 1980, relativa alla trasparenza delle relazioni finanziarie fra gli Stati membri e le loro imprese pubbliche, modificata dalla
 direttiva n. 85/413 della Commissione, del 24 luglio 1985. (Art. 1–3)
 (Art. 1–9)
-
-18
-
-Trasporto aereo - Acc. con la CE
-
-0.748.127.192.68
-
 n. 447/98
 Regolamento della Commissione, del 1º marzo 1998, relativo alle notificazioni, ai
 termini e alle audizioni di cui al regolamento (CEE) n. 4064/89 del Consiglio relativo al controllo delle operazioni di concentrazione tra imprese.
@@ -834,6 +855,12 @@ taluni procedimenti a norma dell’articolo 85 e dell’articolo 86 del trattato
 n. 2843/98
 Regolamento della Commissione, del 22 dicembre 1998, relativo alla forma, al
 contenuto ed alle altre modalità delle domande e delle notificazioni di cui ai regolamenti (CEE) n. 1017/68, (CEE) n. 4056/86 e (CEE) n. 3975/87 del Consiglio, recanti applicazione delle regole di concorrenza al settore dei trasporti.
+
+19
+
+0.748.127.192.68
+
+Aviazione
 
 3. Armonizzazione tecnica
 n. 3922/91
@@ -846,6 +873,10 @@ traffico aereo.
 (Art. 1–5, 7–10)
 (L’allegato dovrebbe essere adattato in modo da includere «Swisscontrol» ed ogni
 altra organizzazione svizzera coperta dall’art. 5.)
+(Si applicano le modifiche dell’allegato I, derivanti dall’allegato II capitolo 8 (Politica dei trasporti) sezione G (Trasporto aereo) numero 2 dell’Atto relativo alle condizioni di adesione della Repubblica Ceca, della Repubblica di Estonia, della Repubblica di Cipro, della Repubblica di Lettonia, della Repubblica di Lituania, della
+Repubblica di Ungheria, della Repubblica di Malta, della Repubblica di Polonia,
+della Repubblica di Slovenia e della Repubblica Slovacca e agli adattamenti dei
+trattati sui quali si fonda l’Unione europea)
 n. 97/15
 Direttiva della Commissione, del 25 marzo 1997, che adotta le norme Eurocontrol e che
 modifica la direttiva del Consiglio 93/65/CEE relativa alla definizione e all’utilizzazione
@@ -858,11 +889,16 @@ n. 94/56/CE
 Direttiva del Consiglio, del 21 novembre 1994, che stabilisce i principi fondamentali
 in materia di inchieste su incidenti e inconvenienti nel settore dell’aviazione civile.
 (Art. 1–13)
-19
+n. 36/2004
+Direttiva 2004/36/CE del Parlamento europeo e del Consiglio sulla sicurezza degli
+aeromobili di Paesi terzi che utilizzano aeroporti comunitari.
+(Articoli da 1 a 9 e da 11 a 14)
+
+20
+
+Trasporto aereo - Acc. con la CE
 
 0.748.127.192.68
-
-Aviazione
 
 5. Sicurezza dell’aviazione
 n. 2320/2002
@@ -898,11 +934,11 @@ n. 93/13
 Direttiva del Consiglio, del 5 aprile 1993, concernente le clausole abusive nei contratti stipulati con i consumatori.
 (Art. 1–11)
 
-20
+21
 
 0.748.127.192.68
 
-Trasporto aereo - Acc. con la CE
+Aviazione
 
 Atto finale
 
@@ -930,11 +966,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-21
+22
+
+Trasporto aereo - Acc. con la CE
 
 0.748.127.192.68
-
-Aviazione
 
 Dichiarazione comune relativa agli accordi con i paesi terzi
 Le parti contraenti riconoscono che è opportuno prendere le misure necessarie per
@@ -978,14 +1014,14 @@ dell’articolo 100 dell’accordo SEE10.
 9
 10
 
-22
-
 RS 0.632.401.2
 FF 1992 IV 481
 
-Trasporto aereo - Acc. con la CE
+23
 
 0.748.127.192.68
+
+Aviazione
 
 Dichiarazione della Svizzera relativa ad un’eventuale modifica dello
 Statuto della Corte di giustizia delle Comunità europee
@@ -997,10 +1033,4 @@ patrocinio davanti ai tribunali svizzeri la possibilità di patrocinare davanti 
 di giustizia delle Comunità europee nelle cause riguardanti questioni deferite alla
 Corte ai sensi del presente Accordo.
 
-23
-
-0.748.127.192.68
-
 24
-
-Aviazione
