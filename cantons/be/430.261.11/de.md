@@ -1,0 +1,32 @@
+---
+jurisdiction: "BE"
+number: "430.261.11"
+title: "Vorsorgereglement über die Leistungen und Beiträge der Bernischen Lehrerversicherungskasse (BLVK)"
+lang: "de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/116097/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/21217"
+format: "pdf"
+---
+
+430.261.11
+4. Mai 2005
+
+Vorsorgereglement
+über die Leistungen und Beiträge der Bernischen
+Lehrerversicherungskasse (BLVK)
+Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes in der Bernischen Amtlichen
+Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
+
+Der Erlass kann bei folgender Stelle bezogen werden:
+Bernische Lehrerversicherungskasse (BLVK)
+Unterdorfstrasse 5
+Postfach
+3072 Ostermundigen 2
+Bern, 4. Mai 2005
+Anhang
+4.5.2005 R
+BAG 05–37, in Kraft am 1. 6. 2005
+Änderung
+5.7.2006 R
+BAG 06–80, in Kraft am 1. 6. 2005 bzw. 1. 1. 2006
