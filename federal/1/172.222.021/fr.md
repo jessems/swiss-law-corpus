@@ -4,8 +4,8 @@ sr: "172.222.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/669"
 title: "Ordonnance du 19 septembre 2002 relative à l'assurance des employés du domaine des EPF dans la Caisse fédérale de pensions PUBLICA (OAEP domaine des EPF)"
 lang: "fr"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/669/20050501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-669-20050501-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/669/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-669-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 relative à l’assurance des employés du domaine des EPF
 dans la Caisse fédérale de pensions PUBLICA
 (OAEP domaine des EPF)
-du 19 septembre 2002 (Etat le 24 mai 2005)
+du 19 septembre 2002 (Etat le 1er novembre 2005)
 
 Le Conseil des EPF,
 vu l’art. 4, al. 2, de la loi fédérale du 23 juin 2000 régissant la Caisse fédérale de
@@ -51,8 +51,8 @@ RS 172.222.034.1
 3
 RS 172.222.034.2
 4
-Nouvelle teneur selon l'art. 6 de l'O du Conseil des EPF du 24 mars 2005 concernant le
-versement d'une allocation unique en 2005 au personnel des EPF, approuvée par le CF le
+Nouvelle teneur selon l’art. 6 de l’O du Conseil des EPF du 24 mars 2005 concernant le
+versement d’une allocation unique en 2005 au personnel des EPF, approuvée par le CF le
 4 mai 2005 et en vigueur du 1er mai 2005 au 31 déc. 2005 (RS 172.220.113.44).
 5
 RS 172.220.113
@@ -120,23 +120,21 @@ plan de base
 
 a.
 
-Le salaire mensuel selon l’art. 24 et les augmentations de salaire selon les
-art. 27 et 28 de l’ordonnance sur le personnel du domaine des EPF10.
+Le salaire selon les art. 26, al. 1 et 3 let. b, et 27, al. 1 à 3 de l’ordonnance
+sur le personnel du domaine des EPF10.
 
 b.
 
-L’indemnité de résidence selon l’art. 31 de l’ordonnance sur le personnel du
-domaine des EPF.
+...
 
 c.
 
-La compensation du renchérissement selon l’art. 32 de l’ordonnance sur le
-personnel du domaine des EPF.
+...
 
 d.
 
-Le salaire et la compensation du renchérissement au sens des art. 16 à 18 de
-l’ordonnance sur le corps professoral des EPF11.
+Le salaire selon les art. 16 et 17 de l’ordonnance du 18 septembre 2003 sur
+le corps professoral des écoles polytechniques fédérales11.
 
 e.
 
@@ -144,8 +142,11 @@ Le salaire annuel déterminant coordonné selon l’art. 23, al. 1, let. c, des 
 moment de l’entrée en vigueur de la présente ordonnance (art. 71, al. 1,
 OCFP 1).
 
-Mise à jour selon l'art. 6 de l'O du Conseil des EPF du 24 mars 2005 concernant le versement d'une allocation unique en 2005 au personnel des EPF, approuvée par le CF le
-4 mai 2005 et en vigueur du 1er mai 2005 au 31 déc. 2005 (RS 172.220.113.44).
+Mise à jour selon l’art. 6 de l’O du Conseil des EPF du 24 mars 2005 concernant le
+versement d’une allocation unique en 2005 au personnel des EPF, approuvée par le CF le
+4 mai 2005 (RS 172.220.113.44) et le ch. II de l’O du Conseil des EPF du 29 juin 2005,
+adoptée par le Conseil fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006
+(RO 2005 4795).
 RS 172.220.113
 RS 172.220.113.40
 [RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
@@ -164,6 +165,7 @@ plan complémentaire
 Montant de coordination
 
 13
+
 14
 15
 16
@@ -173,11 +175,8 @@ Montant de coordination
 a.
 
 Pour les employés selon l’annexe 3,
-let. a, b et d: le salaire mensuel selon
-l’art. 24, les augmentations de salaire
-selon les art. 27 et 28, l’indemnité de
-résidence selon l’art. 31 et la compensation du renchérissement selon
-l’art. 32 de l’ordonnance sur le
+let. a, b et d: le salaire selon les art. 26 et
+27 de l’ordonnance sur le
 personnel du domaine des EPF14.
 
 b.
@@ -192,20 +191,22 @@ au sens de l’art. 12, al. 1, OCFP 2
 
 c.
 
+Comme pour la let. a
 Le salaire forfaitaire, horaire ou
 journalier selon l’art. 35 de
 l’ordonnance sur le personnel du
-domaine des EPF (annexe 3, let. e)
-
-Comme pour la let. a
+domaine des EPF (annexe 3, let. e) et le
+salaire selon les art. 26, al. 3, let. a, et 27,
+al. 5, let. a, de l’ordonnance sur le
+personnel du domaine des EPF.
 
 d.
 
-L’indemnité de fonction selon l’art. 29
-de l’ordonnance sur le personnel du
-domaine des EPF
-
+L’indemnité de fonction et l’allocation
 Pas de montant de coordination
+temporaire liée au marché de l’emploi
+selon les art. 29 et 31 de l’ordonnance sur
+le personnel du domaine des EPF
 
 e.
 
@@ -219,7 +220,9 @@ vigueur de la présente ordonnance.
 montant de coordination au sens
 de l’art. 12, al. 1, OCFP 2.
 
-Mise à jour selon le ch. I de l’O du Conseil des EPF du 16 déc. 2004 (RO 2005 11).
+Mise à jour selon le ch. I de l’O du Conseil des EPF du 16 déc. 2004 (RO 2005 11) et le
+ch. II de l’O du Conseil des EPF du 29 juin 2005, adoptée par le Conseil fédéral le
+23 sept. 2005 et en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
 RS 172.220.113
 RS 831.40
 [RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
@@ -256,7 +259,8 @@ contrat.
 
 e.
 
-Les employés travaillant de façon irrégulière et/ou rémunérés au forfait selon l’art. 35 de l’ordonnance sur le personnel du domaine des EPF.
+Les employés travaillant de façon irrégulière et/ou rémunérés au forfait
+selon l’art. 35 de l’ordonnance sur le personnel du domaine des EPF.
 
 f.
 
@@ -268,10 +272,10 @@ Les stagiaires ainsi que les diplômés d’une université ou d’une haute éc
 spécialisée engagés comme stagiaires.
 
 RS 172.220.113
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992
-288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822
-art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1].
-Actuellement "LF du 13 déc. 2002" (RS 412.10).
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
+1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
+1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557
+annexe ch. I 1]. Actuellement «LF du 13 déc. 2002» (RS 412.10).
 
 5
 
