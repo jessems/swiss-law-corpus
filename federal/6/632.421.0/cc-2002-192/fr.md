@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/192"
 title: "Ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises dans le trafic avec l'AELE et la CE (Ordonnance sur le libre-échange)"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20050201-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les droits de douane applicables aux marchandises
 dans le trafic avec l’AELE et la CE
 (Ordonnance sur le libre-échange)
-du 8 mars 2002 (Etat le 1er février 2005)
+du 8 mars 2002 (Etat le 13 décembre 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -33,7 +33,7 @@ Art. 1
 La présente ordonnance règle le régime douanier des marchandises qui, lors de leur
 importation depuis les Etats de l’Association européenne de libre-échange (AELE)
 et de la Communauté européenne (CE), bénéficient d’un régime préférentiel,
-notamment au sens des échanges de lettres, accords et protocoles additionnels suivants (marchandises bénéficiant d’un régime préférentiel): 5
+notamment au sens des échanges de lettres, accords et protocoles additionnels suivants (marchandises bénéficiant d’un régime préférentiel):5
 a.
 
 Convention du 4 janvier 1960 instituant l’Association européenne de libreéchange6;
@@ -72,7 +72,7 @@ RS 0.632.401
 8
 RS 0.632.402
 9
-RS 0.632.401.81 et s.
+RS 0.632.401.81 ss
 
 1
 
@@ -148,8 +148,8 @@ pour les petits envois et les importations occasionnelles.
 
 RS 0.632.401.813
 FF 1997 II 657
-FF 1999 5927
-Abrogée par le ch. I de l'O du 22 déc. 2004, avec effet au 1er fév. 2005 (RO 2005 569).
+RS 0.916.026.81
+Abrogée par le ch. I de l’O du 22 déc. 2004, avec effet au 1er fév. 2005 (RO 2005 569).
 FF 2001 4729
 Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4599).
@@ -166,12 +166,15 @@ Attribution des parts de contingents tarifaires
 
 taux préférentiels prévus par l’annexe 1 sont octroyés dans l’ordre d’acceptation des
 déclarations par l’Administration fédérale des douanes, jusqu’à épuisement du
-contingent. Sont exceptés les contingents tarifaires 117 et 118.
-2 Les parts des contingents tarifaires 101, 102, 104 à 112, 115, 116, 119 à 124, 126,
+contingent. Sont réservées les dispositions particulières prévues par l’ordonnance du
+7 décembre 1998 sur les importations agricoles (OIAgr)17 et celles des organisations
+de marché au sens de la législation agricole ainsi que l’attribution des contingents
+tarifaires 117 et 118.18
+2 Les parts des contingents tarifaires 101, 102, 105 à 112, 116, 119 à 124, 126, 129,
 
-129, 132 à 133 et 140 à 142 ne sont attribuées que si une part de contingent tarifaire
-a été attribuée au préalable en vertu de l’ordonnance du 7 décembre 1998 sur les
-importations agricoles (OIAgr)17 et des organisations de marché au sens de la législation agricole.18
+132, 133 et 140 à 142 ne sont attribuées que si une part de contingent tarifaire a été
+attribuée au préalable en vertu de l’OIAgr et des organisations de marché au sens de
+la législation agricole.19
 3 L’Office fédéral de l’agriculture peut, alors que le contingent tarifaire au sens de
 
 l’annexe 4 de l’OIAgr est épuisé, autoriser l’importation au taux préférentiel prévu à
@@ -183,7 +186,7 @@ Dédouanement avec remboursement
 
 1 A l’importation de marchandises relevant des contingents tarifaires 117 et 118, les
 
-droits de douane sont perçus conformément à l’annexe 1 de la loi fédérale du 9 octobre 1986 sur le tarif des douanes. 19
+droits de douane sont perçus conformément à l’annexe 1 de la loi fédérale du 9 octobre 1986 sur le tarif des douanes.20
 2 L’Administration fédérale des douanes attribue les parts de contingents tarifaires
 
 sur demande après l’importation.
@@ -195,7 +198,7 @@ prorata de ce qu’elles représentent dans la demande totale du jour.
 certificats nécessaires doivent être déposées auprès de l’Administration fédérale des
 douanes au plus tard dans les trois mois suivant l’épuisement du contingent.
 L’Administration fédérale des douanes n’entre pas en matière sur les demandes qui
-ne lui sont pas parvenues dans les délais. 20
+ne lui sont pas parvenues dans les délais.21
 5 L’Administration fédérale des douanes rembourse les droits de douane à l’importa-
 
 tion aux détenteurs de parts des contingents tarifaires.
@@ -205,12 +208,15 @@ tion aux détenteurs de parts des contingents tarifaires.
 18
 19
 20
+21
 
 Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4599).
 RS 916.01
-Nouvelle teneur selon le ch. I de l'O du 22 déc. 2004, en vigueur depuis le 1er fév. 2005
-(RO 2005 569).
+Nouvelle teneur de la phrase selon le ch. II de l’O du 23 nov. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 5551).
+Nouvelle teneur selon le ch. II de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5551).
 Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4599).
 Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
@@ -219,7 +225,7 @@ Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1
 3
 
 632.421.0
-Art. 5a21
+Art. 5a22
 
 Régime tarfaire selon les accords avec la CEE et la CECA
 
@@ -227,14 +233,14 @@ Préférence douanière selon l’emploi
 
 Si l’octroi d’une préférence douanière dépend de l’emploi auquel les marchandises
 sont destinées, l’art. 40 de l’ordonnance du 10 juillet 1926 relative à la loi sur les
-douanes22 s’applique.
-Art. 623
+douanes23 s’applique.
+Art. 624
 
 Publication de l’épuisement des contingents tarifaires
 
 La Direction générale des douanes publie pour information, par voie électronique, le
-solde des contingents tarifaires 101, 102, 105 à 112, 117 à 150 et 201 le jour de la
-modification.
+solde des contingents tarifaires 32, 101, 102, 104 à 112, 115 à 150 et 201 le jour de
+la modification.
 
 Section 3
 
@@ -248,13 +254,13 @@ Droits de douane à l’exportation
 
 être utilisées dans la Communauté même, dans les Etats membres de l’AELE ou
 dans d’autres Etats avec lesquels ont été conclus des accords de libre-échange, marchandises bénéficiant du régime préférentiel au sens de l’art. 7 de l’Accord du
-22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne24, sont passibles de droits de douane selon les taux indiqués dans la colonne
+22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne25, sont passibles de droits de douane selon les taux indiqués dans la colonne
 «Taux pour les produits CE» de l’annexe 3.
 2 Les marchandises exportées dans les Etats membres de l’AELE pour être utilisées
 
 dans ces Etats mêmes, marchandises bénéficiant du régime préférentiel au sens de
 l’art. 8 de la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange25, sont passibles de droits de douane selon les taux indiqués dans la
+libre-échange26, sont passibles de droits de douane selon les taux indiqués dans la
 colonne «Taux pour les produits AELE» de l’annexe 3 à la présente ordonnance.
 Art. 8
 Mesures de protection à l’exportation
@@ -265,19 +271,19 @@ afin d’empêcher que, par la réexportation vers des Etats non membres de la C
 de l’AELE ou avec lesquels aucun accord de libre-échange n’a été conclu, les droits
 de douane du tarif suisse d’exportation applicables à ces Etats soient éludés.
 
-21
 22
 23
 24
 25
+26
 
 4
 
 Introduit par le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4599).
 RS 631.01
-Nouvelle teneur selon le ch. I de l'O du 22 déc. 2004, en vigueur depuis le 1er fév. 2005
-(RO 2005 569).
+Nouvelle teneur selon le ch. II de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5551).
 RS 0.632.401
 RS 0.632.31
 
@@ -299,44 +305,45 @@ que, pour les denrées concernées, la CE a accordé des subventions à l’expo
 réduites ou n’en a pas accordé.
 2 Les marchandises relevant d’autres numéros tarifaires de l’annexe 1 bénéficient de
 taux préférentiels si elles remplissent les critères d’origine fixés dans le protocole
-numéro 326 de l’Accord entre la Confédération suisse et la Communauté économique européenne ou dans l’annexe B de la convention du 4 janvier 1960 instituant
-l’Association européenne de libre-échange27.
+numéro 327 de l’Accord du 22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne ou dans l’annexe B de la convention du 4 janvier
+1960 instituant l’Association européenne de libre-échange28.
 
 Section 5
 
 Dispositions finales
 
-Art. 1028
+Art. 1029
 
 Exécution
 
-L’Administration fédérale des douanes est chargée de l’exécution de la présente ordonnance.
+L’Administration fédérale des douanes est chargée de l’exécution de la présente
+ordonnance.
 Art. 11
 
 Abrogation du droit en vigueur
 
 Les ordonnances suivantes sont abrogées:
 
-26
 27
 28
 29
 30
 31
+32
 
 a.
 
 Ordonnance du 7 décembre 1998 sur la répartition du contingent tarifaire
-d’aliments pour chiens et chats provenant de la Communauté européenne29;
+d’aliments pour chiens et chats provenant de la Communauté européenne30;
 
 b.
 
-Ordonnance du 20 décembre 2000 sur les droits de douane applicables à certains produits dans le trafic avec la Communauté européenne30;
+Ordonnance du 20 décembre 2000 sur les droits de douane applicables à certains produits dans le trafic avec la Communauté européenne31;
 
 c.
 
 Ordonnance du 18 octobre 1989 sur les droits de douane applicables aux
-marchandises dans le trafic avec l’AELE et les CE (O sur le libreéchange)31.
+marchandises dans le trafic avec l’AELE et les CE (O sur le libreéchange)32.
 
 RS 0.632.401.3
 RS 0.632.31
@@ -361,7 +368,7 @@ Entrée en vigueur et dispositions transitoires
 1 La présente ordonnance entre en vigueur le 1er juin 2002, sous réserve de l’al. 2.
 2 Le DFE fixera l’entrée en vigueur des contingents tarifaires 101 et 102 à une date
 
-ultérieure.32
+ultérieure.33
 3 Le DFE fixe les volumes contingentaires pro rata temporis:
 
 a.
@@ -371,10 +378,9 @@ vigueur pendant la période contingentée;
 
 b.
 
-pour les autres contingents, au cas où cette ordonnance n’entrant pas en
-vigueur le 1er janvier.
+pour les autres contingents, au cas où cette ordonnance n’entrant pas en vigueur le 1er janvier.
 
-Dispositions finales de la modification du 18 août 200433
+Dispositions finales de la modification du 18 août 200434
 1 Les volumes des contingents tarifaires 119 à 153 pour la période allant du 1er mai
 
 au 31 décembre 2004 sont fixés à l’annexe 4.
@@ -385,7 +391,7 @@ douanes octroie les taux préférentiels dans l’ordre d’arrivée des demande
 forme de remboursement des droits de douane.
 3 Du 1er mai au 31 décembre 2004, les parts de contingents tarifaires 119 à 124, 126,
 129, 132 à 135 et 140 à 142 ne sont attribuées que si une part de contingent tarifaire
-a été attribuée au préalable en vertu de l’OIAgr34 et des organisations de marché au
+a été attribuée au préalable en vertu de l’OIAgr35 et des organisations de marché au
 sens de la législation agricole.
 4 Les demandes de remboursement des droits de douane acquittés sur des marchan-
 
@@ -397,9 +403,9 @@ ne lui sont pas parvenues dans les délais.
 5 Les demandes arrivées le jour de l’épuisement d’un contingent sont satisfaites au
 prorata de ce qu’elles représentent dans la demande totale du jour.
 
-32
 33
 34
+35
 
 6
 
@@ -412,7 +418,7 @@ RS 916.01
 
 Ordonnance sur le libre-échange
 
-Annexe 135
+Annexe 136
 Les textes relatifs aux numéros indiqués dans la colonne «Numéro de tarif» peuvent
 être consultés dans le tarif général suisse (publié sur Internet à l’adresse
 www.afd.admin.ch) ou dans le tarif douanier électronique (publié sur Internet à
@@ -461,12 +467,12 @@ applicable
 1991
 2010
 
-35
-[36]
+36
 [37]
 [38]
 [39]
 [40]
+[41]
 
 Etats de l’AELE
 Tarif normal moins
@@ -491,7 +497,7 @@ Tarif normal moins
 
 10.00
 
-[36]
+[37]
 
 10.00
 10.00
@@ -502,14 +508,14 @@ Tarif normal moins
 10.00
 9.00
 
-[37]
+[38]
 
 ct 128: exempt
-[38]
 [39]
 [40]
+[41]
 
-Nouvelle teneur selon le ch. II al. 1 de l'O du 22 déc. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. II al. 1 de l’O du 22 déc. 2004, en vigueur depuis le
 1er fév. 2005 (RO 2005 569).
 ex 0106.1900: animaux à fourrure = exempt
 ex 0208.4000: viande de baleine = exempt
@@ -577,8 +583,8 @@ applicable
 1030/1031
 1040/1041
 1050/1051
-[41]
 [42]
+[43]
 
 em
 em
@@ -607,10 +613,10 @@ em
 em
 em
 em
-[41]
-
 [42]
+
 [43]
+[44]
 
 exempt
 exempt
@@ -667,9 +673,9 @@ exempt
 exempt
 
 0406.1010/9099: ct 201 = exempt (pas de mesures de gestion pour le moment)
-ex 0407.0010: œufs d’oiseaux de consommation, en coquilles, frais, conservés ou cuits, ct
-129 = fr. 47.00
-[43] 0409.0000: miel naturel d’acacia, ct 130 = fr. 8.00; autre, ct 131 = fr. 26.00
+ex 0407.0010: œufs d’oiseaux de consommation, en coquilles, frais, conservés ou cuits,
+ct 129 = fr. 47.00
+[44] 0409.0000: miel naturel d’acacia, ct 130 = fr. 8.00; autre, ct 131 = fr. 26.00
 
 8
 
@@ -763,9 +769,9 @@ exempt
 exempt
 exempt
 
-[44]
-
 [45]
+
+[46]
 
 exempt
 ct 136: exempt
@@ -773,7 +779,7 @@ ct 137: exempt
 ct 139: exempt
 exempt
 exempt
-[47]
+[48]
 
 exempt
 exempt
@@ -786,25 +792,25 @@ ct 142: exempt
 exempt
 
 exempt
-[46]
+[47]
 
 ct 138: 0.90
 exempt
 exempt
 
-[47]
-
-exempt
-exempt
-
 [48]
-[49]
 
-[44]
+exempt
+exempt
+
+[49]
+[50]
+
 [45]
 [46]
 [47]
 [48]
+[49]
 
 ex 0710.8090: champignons = exempt
 ex 0711.2000: noires = exempt
@@ -812,7 +818,7 @@ ex 0712.9081/9089: aulx non mélangés = exempt
 ex 0802.9090: pignons = exempt
 ex 0811.1000: sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en
 œuvre, ct 143 = fr. 10.00
-[49] ex 0811.2090: sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en
+[50] ex 0811.2090: sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en
 œuvre, ct 144 = fr. 10.00
 
 9
@@ -868,8 +874,8 @@ applicable
 1515. 9021
 9028/9029
 
-[50]
 [51]
+[52]
 
 Etats de l’AELE
 Tarif normal moins
@@ -886,7 +892,7 @@ exempt
 
 exempt
 exempt
-ct 148: 0.60[50]
+ct 148: 0.60[51]
 ct 148: 0.60
 ct 149: 0.50
 
@@ -918,9 +924,9 @@ exempt
 54.55
 77.75
 
-[51]
-[51]
-[51]
+[52]
+[52]
+[52]
 
 exempt
 exempt
@@ -928,10 +934,10 @@ exempt
 exempt
 exempt
 exempt
-
-[51]
 
 [52]
+
+[53]
 
 exempt
 
@@ -940,7 +946,7 @@ exempt
 ex 1001.9039: pour l’alimentation des animaux dans des exploitations biologiques
 ex 1501.0018/0019, 0028/0029; 1502.0091/0099; 1506.0091/0099: pour usages
 techniques = exempt
-[52] ex 1510.0091/0099: huiles extraites des résidus d’olives à l’aide de produits chimiques,
+[53] ex 1510.0091/0099: huiles extraites des résidus d’olives à l’aide de produits chimiques,
 pour usages techniques = exempt
 
 10
@@ -1008,27 +1014,27 @@ Tarif normal moins
 applicable
 
 Tarif normal moins
-[53]
-
-[55]
-
-exempt
-exempt
-em
-em
-em
-em
-em
-em
-em
-em
-exempt
-em
-em
-exempt
-
 [54]
+
+[56]
+
+exempt
+exempt
+em
+em
+em
+em
+em
+em
+em
+em
+exempt
+em
+em
+exempt
+
 [55]
+[56]
 
 exempt
 exempt
@@ -1045,7 +1051,7 @@ exempt
 exempt
 exempt
 
-[56]
+[57]
 
 exempt
 exempt
@@ -1088,14 +1094,14 @@ exempt
 em
 em
 
-[53]
 [54]
+[55]
 
 ex 1516.1010: provenant exclusivement de poissons ou de mammifères marins = fr. 35.00
 ex 1516.1091/1099: provenant exclusivement de poissons ou de mammifères marins =
 exempt
-[55] ex 1516.2010: huile de ricin hydrogénée (résine opal)= exempt
-[56] ex 1603.0000: extraits de viande de baleine, extraits et jus de crustacés, de mollusques ou
+[56] ex 1516.2010: huile de ricin hydrogénée (résine opal)= exempt
+[57] ex 1603.0000: extraits de viande de baleine, extraits et jus de crustacés, de mollusques ou
 d’autres invertébrés aquatiques, jus de poissons = exempt
 
 11
@@ -1148,14 +1154,14 @@ applicable
 5090
 7010/7090
 
-[57]
 [58]
-
 [59]
+
 [60]
 [61]
 [62]
 [63]
+[64]
 
 12
 
@@ -1167,9 +1173,9 @@ Tarif normal moins
 
 applicable
 
-[57]
+[58]
 
-[57]
+[58]
 
 em
 em
@@ -1195,30 +1201,30 @@ exempt
 em
 em
 exempt
-[58]
-
-exempt
-
-exempt
-
-em
-exempt
-exempt
-exempt
-
-em
-
 [59]
-[60]
 
+exempt
+
+exempt
+
+em
+exempt
+exempt
+exempt
+
+em
+
+[60]
 [61]
+
 [62]
+[63]
 
 exempt
 exempt
 em
 
-[63]
+[64]
 
 Tarif normal moins
 
@@ -1318,67 +1324,29 @@ Tarif normal moins
 
 exempt
 
-[64]
-
-exempt
-em
-exempt
-em
-exempt
-em
-exempt
-em
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-em
-em
-em
-exempt
-exempt
-em
-exempt
-exempt
-exempt
-exempt
-em
-em
-exempt
-exempt
-exempt
-
-exempt
-em
-exempt
-em
-exempt
-exempt
-exempt
-em
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
 [65]
 
+exempt
+em
+exempt
+em
+exempt
+em
+exempt
+em
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+em
 em
 em
 exempt
@@ -1394,15 +1362,53 @@ exempt
 exempt
 exempt
 
+exempt
+em
+exempt
+em
+exempt
+exempt
+exempt
+em
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 [66]
 
-[64]
+em
+em
+exempt
+exempt
+em
+exempt
+exempt
+exempt
+exempt
+em
+em
+exempt
+exempt
+exempt
+
+[67]
+
 [65]
+[66]
 
 ex 2009.3920: concentrés = fr. 14.00
 ex 2104.2000: produits de ce numéro, à l’exclusion de ceux contenant de la viande ou des
 abats = exempt
-[66] ex 2202.9031: jus de pêches, de myrtilles, de mûres et de groseilles, dilués avec de l’eau,
+[67] ex 2202.9031: jus de pêches, de myrtilles, de mûres et de groseilles, dilués avec de l’eau,
 d’une teneur en jus naturel de 60 % ou moins, ainsi que les jus de cassis dilués avec de
 l’eau, d’une teneur en jus naturel de 35 % ou moins = fr. 4.00
 
@@ -1452,15 +1458,15 @@ applicable
 3301. 9010
 9090
 
-[67]
-
 [68]
+
 [69]
-
 [70]
-[71]
 
+[71]
 [72]
+
+[73]
 
 14
 
@@ -1471,32 +1477,32 @@ applicable
 
 Tarif normal moins
 
-[67]
-
-exempt
-exempt
-
-exempt
-exempt
-
-exempt
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
 [68]
+
+exempt
+exempt
+
+exempt
+exempt
+
+exempt
+exempt
+exempt
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
 [69]
-[68]
 [70]
-
+[69]
 [71]
+
 [72]
+[73]
 
 exempt
 exempt
@@ -1543,12 +1549,12 @@ ex 2204.2150:
 au sens de l’annexe 7 de l’accord)
 ex 2204.2950: = fr. 8.50 (ne sont couverts que les produits au sens de l’annexe 7 de
 l’accord)
-1. .... 2005 – 31. .... 2006 = 27.30;
-1. .... 2006 – 31. .... 2007 = 13.70;
-1. .... 2007 = exempt
-1. .... 2005 – 31. .... 2006 = 46.70;
-1. .... 2006 – 31. .... 2007 = 23.30;
-1. .... 2007 = exempt
+1.02.2005 – 31.01.2006 = 27.30;
+1.02.2006 – 31.01.2007 = 13.70;
+1.02.2007 = exempt
+1.02.2005 – 31.01.2006 = 46.70;
+1.02.2006 – 31.01.2007 = 23.30;
+1.02.2007 = exempt
 
 632.421.0
 
@@ -1705,7 +1711,7 @@ Tarif normal moins
 
 Régime tarfaire selon les accords avec la CEE et la CECA
 
-Annexe 273
+Annexe 274
 (art. 2)
 Numéro du
 contingent
@@ -1758,7 +1764,7 @@ ex 0210.2010 Viandes séchées de l’espèce bovine
 0603.1059
 106
 
-73
+74
 
 16
 
@@ -1816,7 +1822,7 @@ en tonnes
 net en tonnes
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 18 août 2004 (RO 2004 4599). Mise à jour
-selon le ch. II al. 2 de l'O du 22 déc. 2004, en vigueur depuis le 1er fév. 2005
+selon le ch. II al. 2 de l’O du 22 déc. 2004, en vigueur depuis le 1er fév. 2005
 (RO 2005 569).
 
 Ordonnance sur le libre-échange
@@ -1867,7 +1873,7 @@ du 21 octobre au 30 avril
 Salade iceberg sans feuille externe:
 du 1er janvier à la fin février
 Chicorées Witloof, à l’état frais ou réfrigéré:
-du 21 mars au 30 septembre
+du 21 mai au 30 septembre
 Aubergines, à l’état frais ou réfrigéré:
 du 16 octobre au 31 mai
 Courgettes (y compris les fleurs de courgettes), à
@@ -2168,8 +2174,7 @@ en œuvre
 0811.9010
 Myrtilles, non cuites ou cuites à l’eau ou à la
 vapeur, congelées, même additionnées de sucre
-ou d’autres édulcorants, en gros, pour la mise en
-œuvre
+ou d’autres édulcorants, en gros
 0811.9090
 Fruits comestibles, non cuits ou cuits à l’eau ou à
 la vapeur, congelés, même additionnés de sucre
@@ -2179,7 +2184,9 @@ des mûres-framboises, des groseilles à grappe ou
 à maquereaux, des myrtilles et des fruits
 tropicaux)
 0904.2090
-Piments du genre Capsicum ou du genre Pimenta, séchés ou broyés ou pulvérisés, travaillés
+Piments du genre Capsicum ou du genre
+Pimenta, séchés ou broyés ou pulvérisés,
+travaillés
 Froment (blé) et méteil (à l’exclusion du froment
 (blé) dur):
 ex 1001.9039 – pour l’alimentation des animaux dans des
@@ -2201,7 +2208,6 @@ Maïs pour l’alimentation des animaux
 144
 
 145
-
 146
 
 147
@@ -2349,7 +2355,7 @@ RS 632.10 annexe
 Ordonnance sur le libre-échange
 
 632.421.0
-Annexe 474
+Annexe 475
 
 Numéro du
 contingent
@@ -2450,7 +2456,7 @@ ex 0409.0000 Miel naturel autre (sauf acacia)
 128
 129
 
-74
+75
 
 Concombres pour la conserve, d’une longueur
 excédant 6 cm mais n’excédant pas 12 cm, frais
@@ -2584,8 +2590,7 @@ d’autres édulcorants, en gros, pour la mise en
 0811.9010
 Myrtilles, non cuites ou cuites à l’eau ou à la
 vapeur, congelées, même additionnés de sucre ou
-d’autres édulcorants, en gros, pour la mise en
-œuvre
+d’autres édulcorants, en gros
 0811.9090
 Fruits comestibles, non cuits ou cuits à l’eau ou à
 la vapeur, congelés, même additionnés de sucre
@@ -2602,15 +2607,17 @@ travaillés
 Froment (blé) et méteil (à l’exclusion du froment
 (blé) dur), dénaturés, pour l’alimentation des
 animaux
+1005.9030
+Maïs pour l’alimentation des animaux
 
 144
 
 145
-
 146
 
 147
 148
+149
 
 22
 
@@ -2640,6 +2647,8 @@ en tonnes
 en tonnes
 33 333 poids
 net en tonnes
+8667 poids net
+en tonnes
 
 Ordonnance sur le libre-échange
 
@@ -2657,15 +2666,12 @@ Désignation de la marchandise
 Contingent
 tarifaire
 
-149
-
-1005.9030
-
-Maïs pour l’alimentation des animaux
-
 150
 
 2003.1000
+
+1133 poids net
+en tonnes
 
 151
 
@@ -2689,10 +2695,6 @@ titres
 Vodka, en récipients d’une contenance
 n’excédant pas 2 l
 
-8667 poids net
-en tonnes
-1133 poids net
-en tonnes
 3333 poids net
 en tonnes
 1333 poids net
