@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordonnance du 4 novembre 1987 sur la tare"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20050201-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ sur la tare
 
 632.13
 
-du 4 novembre 1987 (Etat le 1er février 2005)
+du 4 novembre 1987 (Etat le 13 décembre 2005)
 
 Le Conseil fédéral suisse,
-vu l’art. 2, al. 2, de la loi du 9 octobre 19861 sur le tarif des douanes,
+vu l’art. 2, al. 2, de la loi du 9 octobre 1986 sur le tarif des douanes1,
 arrête:
 Art. 1
 
@@ -56,13 +56,13 @@ RO 1987 2652
 1
 RS 632.10
 2
-Nouvelle teneur selon le ch. I de l'O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2981).
 3
-Nouvelle teneur selon le ch. I de l'O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2981).
 4
-Nouvelle teneur selon le ch. I de l'O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2981).
 
 1
@@ -106,7 +106,8 @@ Dédouanement des emballages et des supports
 Les emballages et les supports sont dédouanés séparément:
 a.
 
-s’ils sont grevés de droits d’entrée sensiblement plus élevés que la marchandise même et que, eu égard à leur nature, leur réutilisation ultérieure ne paraisse pas exclue ou
+s’ils sont grevés de droits d’entrée sensiblement plus élevés que la marchandise même et que, eu égard à leur nature, leur réutilisation ultérieure ne
+paraisse pas exclue ou
 
 b.
 
@@ -141,9 +142,9 @@ l’annexe si des changements dans le mode d’emballage des marchandises le jus
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2981).
-Nouvelle teneur selon le ch. I de l'O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2981).
 
 Ordonnance sur la tare
@@ -159,8 +160,8 @@ Abrogation du droit en vigueur et entrée en vigueur
 
 7
 
-[RO 1959 1663, 1960 616, 1961 268 416, 1963 150, 1965 15, 1968 974, 1969 1281, 1972
-133 ch. Ib 1975 914, 1976 1121, 1977 2325 ch. I 11, 1979 2634 art. 2 ch. 1,
+[RO 1959 1663, 1960 616, 1961 268 416, 1963 150, 1965 15, 1968 974, 1969 1281,
+1972 133 ch. Ib 1975 914, 1976 1121, 1977 2325 ch. I 11, 1979 2634 art. 2 ch. 1,
 1981 335 ch. II 4 340 ch. II 4, 1985 870 ch. I 3, 1986 2131 ch. II 3]
 
 3
@@ -175,12 +176,14 @@ Annexe8
 
 4
 
-Nouvelle teneur selon le ch. II de l'O du 17 oct. 2001 (RO 2001 2981). Mise à jour selon
-le ch. 2 de l'annexe à l'O du 26 fév. 2003 (RO 2003 529) et le ch. 4 de l'annexe à l'O du 22
-déc. 2004 sur la modification du tarif des douanes annexé à la loi sur le tarif des douanes
-ainsi que d’autres actes législatifs en relation avec l’accord du 26 octobre 2004 entre la
-Suisse et la CE sur les produits agricoles transformés, en vigueur depuis le
-1er fév. 2005 (RO 2005 503).
+Nouvelle teneur selon le ch. II de l’O du 17 oct. 2001 (RO 2001 2981). Mise à jour selon
+le ch. 2 de l’annexe à l’O du 26 fév. 2003 (RO 2003 529), le ch. 4 de l’annexe à l’O du
+22 déc. 2004 sur la modification du tarif des douanes annexé à la loi sur le tarif des
+douanes ainsi que d’autres actes législatifs en relation avec l’accord du 26 oct. 2004 entre
+la Suisse et la CE sur les produits agricoles transformés (RO 2005 503) et le ch. 1 de
+l’annexe à l’O du 23 nov. 2005 sur la modification du tarif des douanes annexé à la loi sur
+le tarif des douanes ainsi que d’autres actes législatifs traitant du sucre candi, en vigueur
+depuis le 1er janv. 2006 (RO 2005 5447).
 
 632.13
 
@@ -258,7 +261,7 @@ de tare
 5
 10
 159
-201
+209
 10
 20
 10
@@ -405,16 +408,16 @@ de tare
 11
 
 10
-3
+11
 
 10
-3
+11
 
 10
-3
+11
 
 10
-3
+11
 
 10
 10
@@ -429,7 +432,7 @@ de tare
 5
 
 1701.1100/1200
-1701.9100
+1701.9110/9190
 1701.9991/9999
 1702.1100/1900
 1702.2010
@@ -656,12 +659,12 @@ de tare
 3
 3
 3015
-107
+1015
 16
 
-157
-37
-157
+1515
+315
+1515
 3
 10
 17
@@ -2229,7 +2232,6 @@ Ordonnance sur la tare
 
 30
 31
-1
 32
 33
 34
@@ -2254,11 +2256,11 @@ Produits des nos de tarif 7010.1000/9030, 7010.9092/9099, 7013.1000/9900, 7014.0
 empaquetés, soit en vrac dans de la paille ou de la laine de bois, etc., soit emballés dans
 des boîtes à 12 pièces: tare additionnelle de 5 % sur le poids brut.
 Fil léonique = 20 %; autre 0 %
-léonique = 20 %; autre 0 %
 Profilés creux = 5 %; autres = 0 %
-Cuves, citernes et autres récipients pour usages techniques ou pour véhicules = 0%; autres
-=5%
-Couperets et hachoirs de bouchers ou de cuisine ainsi que les forces et tondeuses à animaux = 0 %; autres = 10 %
+Cuves, citernes et autres récipients pour usages techniques ou pour véhicules = 0 %;
+autres = 5 %
+Couperets et hachoirs de bouchers ou de cuisine ainsi que les forces et tondeuses à
+animaux = 0 %; autres = 10 %
 Pièces détachées = 10 %; autres = 0 %
 D’un poids unitaire excédant 20 kg = 0 %; autres = 10 %
 Flûtes à bec = 10 %; autres = 40 %
