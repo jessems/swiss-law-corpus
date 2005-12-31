@@ -4,26 +4,25 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Traité du 11 avril 2000 entre la Confédération suisse et la Principauté de Liechtenstein relatif à la redevance sur le trafic des poids lourds liée aux prestations dans la Principauté de Liechtenstein (avec ac.)"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-112-20010101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-112-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduction1
 
-Traité
-
 0.641.851.41
 
+Traité
 entre la Confédération suisse et la Principauté de Liechtenstein
 relatif à la redevance sur le trafic des poids lourds liée aux prestations
 dans la Principauté de Liechtenstein
 Conclu le 11 avril 2000
-Approuvé par l’Assemblée fédérale le 11 décembre 2000 2
+Approuvé par l’Assemblée fédérale le 11 décembre 20002
 Instruments de ratification échangés le 18 décembre 2000
 Entré en vigueur le 1er janvier 2001
 
-(Etat le 13 mars 2001)
+(Etat le 27 février 2007)
 
 Le Conseil fédéral suisse
 et
@@ -36,11 +35,8 @@ ont décidé de conclure le présent Traité et ont désigné à cet effet leurs
 lesquels, après s’être fait connaître leurs pleins pouvoirs reconnus en bonne et due
 forme,
 sont convenus des dispositions suivantes:
-
 Art. 1
-1 La Confédération suisse et la Principauté de Liechtenstein perçoivent sur leur ter-
-
-ritoire une redevance commune sur le trafic des poids lourds liée aux prestations.
+1 La Confédération suisse et la Principauté de Liechtenstein perçoivent sur leur territoire une redevance commune sur le trafic des poids lourds liée aux prestations.
 2 Dans le respect de l’autonomie fiscale en matière de transport des deux Parties
 
 contractantes, le Conseil fédéral suisse et le Gouvernement de la Principauté de
@@ -51,10 +47,9 @@ poids lourds liée aux prestations et leur application en parallèle.
 3 La Confédération suisse informe en temps utile la Principauté de Liechtenstein des
 
 modifications prévues du droit relatif à la redevance sur le trafic des poids lourds
-liée aux prestations et de son application en vue de leur reprise par la Principauté.
 RO 2001 826; FF 2000 3493
 1
-Le texte original est publié, sous le même chiffre, dans l'édition allemande du présent
+Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent
 recueil.
 2
 RO 2001 825
@@ -65,7 +60,9 @@ RO 2001 825
 
 Impôts indirects
 
-En cas de conflits d’intérêts, les Parties contractantes s’efforcent de trouver des solutions communes.
+liée aux prestations et de son application en vue de leur reprise par la Principauté. En
+cas de conflits d’intérêts, les Parties contractantes s’efforcent de trouver des
+solutions communes.
 Art. 2
 Les Parties contractantes mettent en place une Commission mixte chargée de traiter
 les questions en rapport avec l’interprétation et l’application du Traité et de
@@ -97,7 +94,8 @@ Michael Ritter
 
 2
 
-Redevance sur le trafic des poids lourds liée aux prestations Tr. avec le Liechtenstein
+Redevance sur le trafic des poids lourds liée aux prestations –
+Tr. avec le Liechtenstein
 
 0.641.851.41
 
@@ -112,7 +110,6 @@ présent Accord et ont désigné dans ce but leurs plénipotentiaires, à savoir
 lesquels, après s’être fait connaître leurs pleins pouvoirs reconnus en bonne et due
 forme,
 sont convenus des dispositions suivantes:
-
 Art. 1
 
 Droit applicable
@@ -122,12 +119,13 @@ Droit applicable
 aux dispositions ci-après, les prescriptions matérielles du droit suisse concernant la
 redevance sur le trafic des poids lourds.
 2 La législation concernant la redevance sur le trafic des poids lourds en vigueur
-dans la Principauté de Liechtenstein au moment de l’entrée en vigueur du présent
-Accord est retranscrite dans les Appendices I à III. Des changements aux Appendices I à III sont communiqués aux autorités liechtensteinoises conformément à l’art.
-1, al. 3, du Traité.
-3 Pour assurer une application uniforme des règles de droit régissant la redevance
 
-sur le trafic des poids lourds, la Principauté de Liechtenstein édictera des peines au
+dans la Principauté de Liechtenstein au moment de l’entrée en vigueur du présent
+Accord est retranscrite dans les Appendices I à III. Des changements aux Appendices I à III sont communiqués aux autorités liechtensteinoises conformément à
+l’art. 1, al. 3, du Traité.
+3 Pour assurer une application uniforme des règles de droit régissant la redevance sur
+
+le trafic des poids lourds, la Principauté de Liechtenstein édictera des peines au
 moins équivalentes à celles du droit suisse pour les infractions dans le domaine de la
 redevance sur le trafic des poids lourds.
 Art. 2
@@ -159,15 +157,16 @@ Impôts indirects
 Elle applique le droit de la Principauté, mais le droit de procédure suisse. Les
 moyens de droit sont ceux du droit suisse.
 2 Les autorités compétentes de la Principauté appliquent la législation concernant la
+
 redevance sur le trafic des poids lourds par analogie aux compétences des autorités
 des cantons suisses pour les véhicules immatriculés au Liechtenstein.
 3 Dans la mesure où des véhicules liechtensteinois sont concernés, les infractions à
 
 la législation concernant la redevance sur le trafic des poids lourds sont poursuivies
 et jugées par les autorités de la Principauté.
-4 Dans la mesure où des véhicules étrangers sont concernés, les infractions à la lé-
+4 Dans la mesure où des véhicules étrangers sont concernés, les infractions à la
 
-gislation concernant la redevance sur le trafic des poids lourds sont poursuivies par
+législation concernant la redevance sur le trafic des poids lourds sont poursuivies par
 les autorités suisses et
 a)
 
@@ -189,7 +188,7 @@ Les véhicules à moteur immatriculés dans la Principauté de Liechtenstein et 
 à la redevance sur le trafic des poids lourds ainsi que les tracteurs à sellette légers
 admis pour tracter des remorques de transport soumises à la redevance sur le trafic
 des poids lourds doivent être équipés, conformément aux dispositions de
-l'Appendice II, d’un appareil électronique agréé par l’Administration fédérale des
+l’Appendice II, d’un appareil électronique agréé par l’Administration fédérale des
 douanes pour enregistrer les prestations.
 Art. 5
 
@@ -215,7 +214,8 @@ lourds qui est déterminée selon le mode de répartition fixé à l’appendice
 
 4
 
-Redevance sur le trafic des poids lourds liée aux prestations Tr. avec le Liechtenstein
+Redevance sur le trafic des poids lourds liée aux prestations –
+Tr. avec le Liechtenstein
 
 0.641.851.41
 
@@ -235,14 +235,22 @@ Art. 8
 
 Assistance mutuelle
 
-1 Les autorités compétentes des deux Etats contractants se prêtent mutuellement as-
+1 Les autorités compétentes des deux Etats contractants se prêtent mutuellement
 
-sistance dans l’accomplissement de leurs tâches.
-2 Elles se communiquent réciproquement les observations au sujet d’indications inexactes, incomplètes ou paraissant douteuses faites par des assujettis à la redevance.
-3 Les décisions entrées en force d’un des Etats contractants sont également exécutables dans l’autre Etat contractant.
-4 Les problèmes concernant l’assistance mutuelle sont soumis à la Commission
+assistance dans l’accomplissement de leurs tâches.
+2 Elles
+
+se communiquent réciproquement les observations au sujet d’indications
+inexactes, incomplètes ou paraissant douteuses faites par des assujettis à la redevance.
+
+3 Les décisions entrées en force d’un des Etats contractants sont également exécuta-
+
+bles dans l’autre Etat contractant.
+4 Les
+
+problèmes concernant l’assistance mutuelle sont soumis à la Commission
+
 mixte.
-
 Art. 9
 
 Protection des données
@@ -262,6 +270,7 @@ Commission mixte
 
 sentants liechtensteinois, qui peuvent se faire accompagner d’autres spécialistes.
 2 La Commission mixte se réunira en cas de nécessité, mais au moins une fois par
+
 année. Chaque chef de délégation peut demander à l’autre chef de délégation la convocation de la commission. Suite à une telle requête, cette commission doit se réunir
 au plus tard dans les deux mois qui suivent la demande de convocation.
 3 La Commission mixte établit son règlement intérieur.
@@ -269,7 +278,6 @@ au plus tard dans les deux mois qui suivent la demande de convocation.
 5
 
 0.641.851.41
-
 Art. 11
 
 Impôts indirects
@@ -284,18 +292,18 @@ deux Etats contractants doivent être convoqués dans les deux mois et le prési
 dans les trois mois après que l’un des Etats contractants ait communiqué à l’autre
 qu’il veut soumettre le problème litigieux à un tribunal arbitral.
 2 Si les délais mentionnés dans l’al. 1 ci-dessus ne sont pas respectés, chacun des
+
 Etats contractants peut, à défaut d’un accord, demander au président de la Cour européenne des Droits de l’homme de procéder aux nominations nécessaires. Si le président est de nationalité suisse ou liechtensteinoise, ou si pour un autre motif il doit
 se récuser, le vice-président doit procéder aux nominations. Si ce dernier est aussi de
 nationalité suisse ou liechtensteinoise, ou s’il doit aussi se récuser, c’est au représentant de la Cour européenne des Droits de l’homme, ayant le plus haut rang après
 le président ou le vice-président, qui n’est ni Suisse ni Liechtensteinois, de procéder
 aux nominations.
 3 Le Tribunal arbitral prend ses décisions, sur la base des contrats existants entre les
+
 deux Etats et conformément au droit international public, à la majorité des voix. Ses
 décisions sont sans appel. Chaque Etat contractant supporte les coûts occasionnés
 par son représentant; les honoraires du président et les autres coûts sont supportés en
-part égale par les deux Etats. Pour le reste, le Tribunal arbitral règle sa procédure
-lui-même.
-
+part égale par les deux Etats. Pour le reste, le Tribunal arbitral règle sa procédure luimême.
 Art. 12
 
 Abrogation du droit existant
@@ -311,9 +319,6 @@ Entrée en vigueur et durée de validité
 1 Le présent Accord entre en vigueur en même temps que le Traité.
 2 Le présent Accord restera en vigueur aussi longtemps que le Traité.
 
-En foi de quoi, les plénipotentiaires apposent leur signature au bas du présent
-Accord.
-
 3
 
 6
@@ -322,8 +327,11 @@ RS 0.741.751.4
 
 0.641.851.41
 
-Redevance sur le trafic des poids lourds liée aux prestations Tr. avec le Liechtenstein
+Redevance sur le trafic des poids lourds liée aux prestations –
+Tr. avec le Liechtenstein
 
+En foi de quoi, les plénipotentiaires apposent leur signature au bas du présent
+Accord.
 Fait à Berne, en double exemplaire, en langue allemande, le 11 avril 2000.
 
 Pour la
@@ -351,13 +359,15 @@ lourds liée aux prestations, art. 2 à 6, 8, 9, 11 à 13, 14, al. 1 et 2, art. 
 Appendice II
 Ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds
 liée aux prestations (ordonnance relative à une redevance sur le trafic des poids
-lourds), art. 1 à 36, 41 à 45, 47, 48, al. 1, 2 (première partie de la phrase) et 3, art.
-49, 50, 52 à 57, 59 (point 3, sous réserve des dispositions EEE), art. 61, et annexe 1.
+lourds), art. 1 à 36, 41 à 45, 47, 48, al. 1, 2 (première partie de la phrase) et 3,
+art. 49, 50, 52 à 57, 59 (point 3, sous réserve des dispositions EEE), art. 61, et
+annexe 1.
 ⇒ RS 641.811; RO 2000 1170
 Ordonnance du 23 décembre 1999 sur le montage d’appareils, durant l’année 2000,
 pour l’exécution de la loi sur la redevance sur le trafic des poids lourds.
 ⇒ RS 641.814.1; RO 2000 341 (abrogée le 31.12.2000)
-Ordonnance du 19 juin 1995 sur les exigences techniques requises pour les véhicules routiers (OETV), art. 110, al. 2, let. e.
+Ordonnance du 19 juin 1995 sur les exigences techniques requises pour les véhicules
+routiers (OETV), art. 110, al. 2, let. e.
 ⇒ RS 741.41; RO 1995 4425
 Appendice III
 Les ordonnances suivantes du Département concernant la redevance sur le trafic des
@@ -379,11 +389,12 @@ pour l’exécution de la législation sur la redevance poids lourds*.
 La date de l’entrée en vigueur des ordonnances sera communiquée aux autorités
 de la Principauté de Liechtenstein par la voie diplomatique.
 
-Redevance sur le trafic des poids lourds liée aux prestations Tr. avec le Liechtenstein
+Redevance sur le trafic des poids lourds liée aux prestations –
+Tr. avec le Liechtenstein
 
 0.641.851.41
 
-Appendice IV
+Appendice IV4
 1. La recette nette est répartie comme il suit:
 a.
 
@@ -406,68 +417,67 @@ d.
 quatre critères selon ch. 1 est opéré tous les cinq ans conformément au modèle selon
 ch. 3.
 3. Calcul du pourcentage de la part du Liechtenstein selon les quatre critères:
-1. Longueur des routes (1998)
-Suisse
-Liechtenstein
+3.1 Longueur des routes (2003)
+Suisse (d’après l’Annuaire statistique)
 
-71 211
-401
+71 293
 
-Total des deux pays
+Liechtenstein (d’après les annonces de l’Office
+des ponts et chaussées et des communes)
 
-71 612
-
-Part du Liechtenstein
-
-401: 71 612 x 100
-
-0,559 %
-
-2. Population résidente (selon la clé de répartition pour la TVA)
-Suisse (1997)
-Liechtenstein (1997)
-
-7 113 373
-31 246
+383
 
 Total des deux pays
 
-7 144 619
+71 676
 
 Part du Liechtenstein
 
-31 246: 7 144 619 x 100
+383: 71 676 × 100
 
-0,437 %
+0,534 %
 
-3. Véhicules pour le trafic lourd (camions y compris les tracteurs à sellette)
-Suisse (1998)
-Liechtenstein (1998)
+3.2 Population résidente (2003)
+Suisse (d’après l’Annuaire statistique)
 
-51 879
-795
+7 364 000
+
+Liechtenstein (d’après l’Annuaire statistique)
+
+34 294
 
 Total des deux pays
 
-52 674
+7 398 294
 
 Part du Liechtenstein
 
-795: 52 674 x 100
+34 294: 7 398 294 × 100
 
-1,509 %
+0,464 %
 
-4. Rapports de poids importation et exportation directes (commerce extérieur)
-Part totale de la Suisse en t (1997)
-Importation
-Exportation
+3.3 Véhicules pour le trafic lourd
+(camions y compris les tracteurs à sellette) (2003)
+Suisse (d’après l’Annuaire statistique)
+Liechtenstein (d’après l’Annuaire statistique)
 
-42 590 220
-11 107 314
+48 307
+652
 
-Total importation/exportation CH
+Total des deux pays
 
-53 697 534
+48 959
+
+Part du Liechtenstein
+
+652: 48 959 × 100
+
+4
+
+1,332 %
+
+Mis à jour selon l'échange de notes du 28 sept. 2006, en vigueur depuis le 1er janv. 2006
+(RO 2007 551).
 
 9
 
@@ -475,25 +485,39 @@ Total importation/exportation CH
 
 Impôts indirects
 
-Part totale du Liechtenstein en t (1997)
+3.4 Rapports de poids importation et exportation directes (commerce extérieur)
+Part totale de la Suisse en t (2003)
 Importation
 Exportation
 
-307 919
-141 561
+44 909 151
+14 507 538
+
+Total importation/exportation CH
+
+59 416 689
+
+Part totale du Liechtenstein en t (2003)
+Importation
+Exportation
+
+404 492
+232 543
 
 Total importation/exportation liechtensteinoises
 
-449 480
+637 035
 
 Total importation/exportation des deux pays:
 
-54 147 014
+60 053 724
 
+(source: statistiques de la Direction générale
+des douanes suisses)
 Part du Liechtenstein
 
 10
 
-449 480: 54 147 014
+637 035: 60 053 724 × 100
 
-0,830 %
+1,061 %
