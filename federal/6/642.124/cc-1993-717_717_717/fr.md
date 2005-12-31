@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordonnance du DFF du 10 décembre 1992 sur l'échéance et les intérêts en matière d'impôt fédéral direct"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20050101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ d’impôt fédéral direct
 
 642.124
 
-du 10 décembre 1992 (Etat le 23 novembre 2004)
+du 10 décembre 1992 (Etat le 22 novembre 2005)
 
 Le Département fédéral des finances,
-vu les art. 161 à 164 et 168 de la loi fédérale du 14 décembre 19901 sur l’impôt
-fédéral direct (LIFD);
-vu l’art. 1, let. c, de l’ordonnance du 18 décembre 19912 sur la délégation
-d’attributions au Département des finances en matière d’impôt fédéral direct,
+vu les art. 161 à 164 et 168 de la loi fédérale du 14 décembre 1990 sur l’impôt
+fédéral direct (LIFD)1,
+vu l’art. 1, let. c, de l’ordonnance du 18 décembre 1991 sur la délégation
+d’attributions au Département des finances en matière d’impôt fédéral direct2,
 arrête:
 Art. 1
 
@@ -81,8 +81,8 @@ LIFD);
 
 c.
 
-après la notification de prononcés d’amendes et de décisions sur frais au sens
-de l’art. 185 LIFD.
+après la notification de prononcés d’amendes et de décisions sur frais au
+sens de l’art. 185 LIFD.
 
 2 Le Département fédéral des finances fixe le taux d’intérêt moratoire pour chaque
 
@@ -141,7 +141,7 @@ Impôt fédéral direct. Echéance et intérêts
 
 Appendice4
 (art. 3, al. 2, 4, al. 3, et 5, al. 2)
-Le tableau5 ci-dessous indique, pour l’année civile 2005, les pourcentages applicables à l’intérêt moratoire (art. 3, al. 2), l’intérêt rémunératoire (art. 4, al. 3) et
+Le tableau5 ci-dessous indique, pour l’année civile 2006, les pourcentages applicables à l’intérêt moratoire (art. 3, al. 2), l’intérêt rémunératoire (art. 4, al. 3) et
 l’intérêt sur les montants à rembourser (art. 5, al. 2).
 En vigueur pour
 
@@ -152,6 +152,20 @@ Intérêt rémunératoire
 sur paiements préalables
 (en %)
 
+2006
+20056
+20047
+20038
+20029
+200110
+200011
+199912
+199813
+199714
+199615
+199516
+
+3,5
 3,5
 3.5
 4.0
@@ -164,6 +178,7 @@ sur paiements préalables
 5,0
 5,0
 
+1.0
 1,0
 1,0
 1.5
@@ -176,24 +191,10 @@ sur paiements préalables
 2,5
 3,5
 
-Année civile6
-2005
-20047
-20038
-20029
-200110
-200011
-199912
-199813
-199714
-199615
-199516
-
 4
 
 5
 6
-
 7
 8
 9
@@ -206,13 +207,11 @@ Année civile6
 16
 
 Introduit par le ch. I de l’O du DFF du 29 nov. 1994 (RO 1994 2786). Nouvelle teneur
-selon le ch. I de l’O du DFF du 2 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4621).
+selon le ch. I de l’O du DFF du 21 oct. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5027).
 Pour mémoire le tableau contient également les taux d’intérêts fixés antérieurement
 et auxquels on a encore souvent recours.
-Les taux d’intérêts sont dorénavant fixés par année civile, la première fois pour les impôts
-de l’année 1995. Jusqu’à et y compris la période de taxation 1993/94 ils étaient
-déterminés pour les impôts des périodes de taxation concernées.
+Modification du 2 nov. 2004 (RO 2004 4621)
 Modification du 19 nov. 2003 (RO 2003 4287
 Modification du 19 nov. 2002 (RO 2002 4055)
 Modification du 28 nov. 2001 (RO 2001 3088)
