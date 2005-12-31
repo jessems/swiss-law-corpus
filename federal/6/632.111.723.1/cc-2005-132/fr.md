@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20051001-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 11 octobre 2005)
+du 27 janvier 2005 (Etat le 27 décembre 2005)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -154,21 +154,21 @@ MMP
 VMP
 BUT
 
-135.60
-195.00
-449.00
+135,60
+195,00
+449,00
 
-190.10
-305.60
-649.20
+175,90
+301,30
+640,50
 
-0.00
-68.00
-231.00
+0,00
+67,00
+209,00
 
-190.10
-373.60
-880.20
+175,90
+368,30
+849,50
 
 4
 5
@@ -182,22 +182,21 @@ BUT
 
 (eUE = cUE + d )
 
-135.60
-263.00
-680.00
+135,60
+262,00
+658,00
 
 (e monde = c monde + d )
 
-Mise à jour selon le ch. I des O du DFF du 9 mai 2005 (RO 2005 2255)
-et du 28 sept. 2005 (RO 2005 4685).
+Mise à jour selon le ch. I des O du DFF du 9 mai 2005 (RO 2005 2255), du 28 sept. 2005
+(RO 2005 4685) et du 30 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5735).
 RS 632.10 annexe
-Ch. 1 de l’annexe à l’O du DFE du 7 déc. 1998 concernant le montant des aides
-pour les produits laitiers et les dispositions relatives à l’importation de poudre
-de lait entier (RS 916.350.21).
+Ch. 1 de l’annexe de l’O du DFE du 7 déc. 1998 concernant le montant des aides pour les
+produits laitiers et les dispositions relatives à l’importation de poudre de lait entier
+(RS 916.350.21).
 Les différences de prix Suisse – UE correspondent aux différences de prix pour la poudre
-de lait écrémé, la poudre de lait entier et le beurre reprises dans le Prot. no 2 concernant
-certains produits agricoles transformés de l’Ac. entre la Confédération suisse et la
-CEE du 22 juillet 1972 (RS 0.632.401.2)
+de lait écrémé, la poudre de lait entier et le beurre reprises dans le prot. n° 2 concernant
+certains produits agricoles transformés de l’Ac. entre la Confédération suisse et la Communauté économique européenne du 22 juillet 1972 (RS 0.632.401.2).
 Les taux correspondent à la valeur moyenne du montant des aides d’avril à juin 2005.
 
 632.111.723.1
@@ -235,7 +234,7 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-636.60
+632.70
 
 =
 
@@ -270,11 +269,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-911.40
+931,20
 
 =
 
-546.50
+504,80
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -305,11 +304,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-826.90
+799,80
 
 =
 
-192.00
+216,20
 
 Autres exportations
 
@@ -336,11 +335,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-1068.70
+1031,10
 
 =
 
-382.90
+400,90
 
 3
 
