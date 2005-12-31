@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.12"
 title: "Règlement fixant le statut des membres du corps enseignant du centre de formation professionnelle santé-social"
 lang: "fr"
-version: "2005-05-26"
-source: "https://www.lexfind.ch/tolv/172627/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/172628/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31162"
 format: "pdf"
 ---
@@ -375,9 +375,7 @@ devait être mis abusivement à contribution en payant le traitement entier.
 après cette période.
 
 Chapitre III(6) Assurances
-Art. 37E (6) Assurance-maladie
-1 L'Etat participe au paiement de la prime de l'assurance-maladie obligatoire versée par le membre du personnel dont l'engagement porte sur une année ou plus.
-2 Le personnel remplaçant et les vacataires font l'objet de dispositions particulières.
+Art. 37E (12)
 Art. 37F(6) Assurance-accidents
 1 L'Etat pourvoit à l'assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l'assuranceaccidents, du 20 mars 1981.
 2 La prime d'assurance contre les accidents non professionnels est à la charge du membre du personnel.
@@ -385,7 +383,6 @@ Art. 37F(6) Assurance-accidents
 aux magistrats et aux membres du personnel de l'Etat en cas d'accidents, du 21 décembre 1983.
 
 Chapitre IV(6) Résiliation en temps inopportun
-
 Art. 37G(6) Résiliation en temps inopportun
 Les articles 336c et 336d du code des obligations sont applicables par analogie.
 
@@ -438,7 +435,7 @@ Art. 47(6) Absences pour cause de maladie ou d'accident
 2 Moyennant une prime payée par le fonctionnaire, ou un membre du personnel autre que remplaçant dès la 2 e année d'activité, l'Etat garantit la totalité du traitement à concurrence de
 730 jours civils.
 3 Lorsqu'une absence a dépassé 30 jours civils sur une période de 3 mois, le médecin-conseil de l'Etat peut prendre contact avec le médecin traitant du fonctionnaire et décide de toute
-mesure pour respecter tant la mission du médecin traitant que l'intérêt de l'Etat. Le médecin-conseil remet à l'intéressé, au département et au supérieur direct, une attestation d'aptitude,
+mesure pour respecter tant la mission du médecin traitant que l'intérêt de l'Etat. Le médecin-conseil remet à l'intéressé,au département et au supérieur direct, une attestation d'aptitude,
 d'aptitude sous conditions ou d'inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.
 4 L'indemnité pour incapacité de travail peut être réduite ou supprimée en cas d'abus ou lorsque l'accident ou la maladie sont dus à une faute grave du fonctionnaire.
 5 La durée des prestations prévues à l'alinéa 2 ne peut dépasser 730 jours civils au total sur une période de 1 095 jours civils.
@@ -463,9 +460,9 @@ enquête administrative qu'il confie à un ou plusieurs magistrats ou fonctionna
 3 L'intéressé est informé de l'enquête dès son ouverture, et il peut se faire assister d'un conseil de son choix.
 4 Le dossier de l'enquête administrative, ainsi que la sanction proposée, sont communiqués au fonctionnaire.
 5 Une sanction prononcée par le Conseil d'Etat fait l'objet d'un arrêté motivé notifié à l'intéressé.
-
 Art. 55(8) Suspension provisoire pour enquête
 La suspension provisoire pour enquête est régie par l'article 130A de la loi sur l'instruction publique, du 6 novembre 1940.
+
 Art. 56 Autorité disciplinaire administrative, civile et pénale
 1 Lorsque les faits reprochés à un fonctionnaire relèvent également d'une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
 2 Lorsque les faits reprochés à un fonctionnaire peuvent faire l'objet d'une action civile ou pénale, l'autorité disciplinaire administrative applique, dans les meilleurs délais, les
@@ -546,9 +543,9 @@ g) le délai de non-renouvellement prévu à l'article 82, alinéa 3;
 h) l'affiliation à une caisse de prévoyance.
 Art. 68 Remise de pièces
 Chaque suppléant reçoit, au moment de son engagement :
-
 a) un exemplaire de toute loi et tout règlement fixant le statut et la rémunération du personnel enseignant ainsi que les prestations sociales;
 b) un exemplaire du cahier des charges des enseignants;
+
 c) un exemplaire des statuts de la CIA;
 d) tout autre document pouvant lui être utile pour l'accomplissement de sa tâche.
 
@@ -627,8 +624,8 @@ d) si ses prestations sont jugées insuffisantes sans que les carences, dûment 
 3 En cas de non-renouvellement de l'engagement par l'une ou l'autre des parties, avis doit en être donné par lettre recommandée, pour le 15 mai au plus tard avec effet à la rentrée
 scolaire suivante.
 4 Dans la mesure où leur engagement a duré d'une part plus d'une année scolaire et d'autre part a porté sur un taux d'activité de 50% au moins, les suppléants qui ont reçu un avis de
-
 non-renouvellement de l'employeur touchent, au mois de septembre suivant, une indemnité correspondant à leur salaire mensuel.
+
 Art. 83 Invalidité
 1 Le Conseil d'Etat peut mettre fin aux rapports de service lorsqu'un suppléant n'est plus en mesure, pour des raisons de santé ou d'invalidité, de remplir les devoirs de sa fonction.
 2 Il ne peut être mis fin aux rapports de service que s'il s'est avéré impossible de reclasser le suppléant dans une autre fonction.
@@ -696,8 +693,7 @@ ou le remplaçant faisant l'objet d'une rétribution mensuelle ont droit à une 
 2 Dans ce cas, les articles 37D et 73 s'appliquent.
 
 Chapitre III Assurances
-Art. 93(6) Assurance-maladie
-L'Etat participe au paiement de la prime d'assurance-maladie obligatoire versée par la remplaçante ou le remplaçant exerçant une activité faisant l'objet d'une rétribution mensuelle.
+Art. 93(12)
 Art. 94(6)
 
 Chapitre IV Fin des rapports de service
@@ -707,10 +703,10 @@ Art. 95 Fin des rapports de service
 
 Chapitre V Voie de recours
 Art. 96 Autorité de recours
-
 Les litiges éventuels pouvant naître entre un vacataire ou un remplaçant et l'Etat sont de la compétence des Tribunaux des prud'hommes.
 
 Titre V Commission paritaire
+
 Art. 97 Constitution
 Il est institué un organe paritaire sous la dénomination « commission paritaire ».
 Art. 98 Compétences
@@ -794,9 +790,11 @@ R fixant le statut des membres du corps enseignant du centre de formation profes
 
 11.05.2005
 18.05.2005
+23.11.2005
 
 01.07.2005
 26.05.2005
+01.01.2006
 
 a. ad 32/1e : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -810,12 +808,10 @@ Modifications :
 n.t. : 9B, 16, 19, 33/1n, 34/1-4, 37/2-5, 42, 47, 73, 92, 93;
 a. : 9C, 43, 48, chap. IV du titre II (49-51), 62, 72, 74, chap. IV du titre III (75-77), 94
 7. n. : 34/7; n.t. : 33/1c, 33/1k, 34/2, 34/6
-8. n. : 80A, ( d. : 81/2-3
-81/3-4) 81/2;
+8. n. : 80A, ( d. : 81/2-381/3-4) 81/2;
 n.t. : 54-55, 61, 63, 79, 80, 86
 9. n.t. : 7/3, 38-39, 42, 71;
 a. : 40/1a, 66/1b
 10. n.t. : 34/2a
 11. n.t. : intitulé du règlement, 1, 6/2, 10/3
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+12. a. : 37E, 93
