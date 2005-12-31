@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/172487/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/172488/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -371,7 +371,7 @@ Art. 35 Principe
 1 Le traitement des membres du corps enseignant est fixé conformément à la loi sur les traitements et à son règlement d'application, du 17 octobre 1979, sous réserve des dispositions
 du présent chapitre.
 2 Le membre du corps enseignant a droit à son traitement dès le jour où il occupe sa fonction et jusqu'au jour où il cesse de l'occuper, pour cause de démission ou de toute autre cause
-dans les limites des dispositions relatives aux congés, aux vacances, aux absences pour maladie, accident, maternité ou service obligatoire.
+dans les limites des dispositions relatives aux congés, aux vacances, aux absences pour maladie, accident, maternité ouservice obligatoire.
 Art. 36 Traitement initial - principes
 1 La candidate ou le candidat ayant acquis antérieurement à son engagement une expérience professionnelle ou artistique utile au poste bénéficie d'une majoration du traitement initial.
 Il en va de même pour la personne ayant consacré plusieurs années exclusivement à l'éducation des enfants.
@@ -629,8 +629,7 @@ Lorsque l'intérêt des étudiantes et étudiants l'exige, le département peut 
 diminution de traitement de l'intéressée ou de l'intéressé.
 
 Chapitre X Assurances
-Art. 54 Assurance-maladie
-L'Etat participe au paiement de la prime de l'assurance-maladie obligatoire versée par les membres du corps enseignant dont l'engagement porte sur une année ou plus.
+Art. 54(4)
 Art. 55 Assurance-accidents
 1 L'Etat pourvoit à l'assurance des membres du corps enseignant contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur
 l'assurance-accidents, du 20 mars 1981.
@@ -1044,24 +1043,19 @@ R fixant le statut du corps enseignant HES
 10.10.2001 01.10.2001
 
 Modifications :
-
-1. n. : (d.: 1/2c
-1/2d) 1/2c, (d.: 29/1e-g
-29/1f-h) 29/1e, 85A, chap. IIIA du titre II, 89A-89C, 103/2k;
+1. n. : (d.: 1/2c1/2d) 1/2c, ( d.: 29/1e-g29/1f-h) 29/1e, 85A, chap. IIIA du titre II, 89A-89C, 103/2k;
 n.t. : 4/2c, 5/2, 7/1 phr. 1, 7/1c, 8/c-d, 17/3, 18, 21/4, 34/1, 36/3, 38, 39/2, 40, 41/c-d, 56/2, 69, 70/2, 73/2b, 73/2e, 74,75/1, 75/2a, 75/2d-e, 77, 78/1, 90, 92/1, 93, 94/2,
 95/1, 95/2b, 99/1, 100/1, 101/1, 103/2b, 103/2d, 103/2i;
 a. : 39/5, 78/6
-
-22.10.2003 30.10.2003
-
-2. n. : (d.: 3°-8° cons.
-4°, 6°-10° cons.) 3° et 5° cons.;
+2. n. : (d.: 3°-8° cons.4°, 6°-10° cons.) 3° et 5° cons.;
 n.t. : 8° cons., 3/1, 5/1, 8d, 9/2, 11/2, 12/3, 13/2, 13/4, 33/3, 36/2b, 52/2, 70/2, 71, 72/1, 78/1 phr. 1, 78/5, 86/1, 89/1 phr. 1, 104/1, 104/ 3-4, 105/1, 105/3, 106;
 a. : 9° cons.
 3. n.t. : 31/2a
+4. a. : 54
+
+22.10.2003 30.10.2003
 
 04.10.2004 01.01.2005
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 11.05.2005 01.07.2005
+23.11.2005 01.01.2006
