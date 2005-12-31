@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Legge federale del 10 ottobre 1997 relativa alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo (Legge sul riciclaggio di denaro, LRD)"
 short: "LRD"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20000401-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel settore finanziario
 955.0
 
 (Legge sul riciclaggio di denaro, LRD)
-del 10 ottobre 1997 (Stato 21 marzo 2000)
+del 10 ottobre 1997 (Stato 6 dicembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2, 31quater, 34 capoverso 2 e 64bis
@@ -30,7 +30,9 @@ Art. 1
 
 Oggetto
 
-La presente legge disciplina la lotta contro il riciclaggio di denaro ai sensi dell’articolo 305bis del Codice penale (CP)3 e la diligenza richiesta in materia di operazioni finanziarie.
+La presente legge disciplina la lotta contro il riciclaggio di denaro ai sensi
+dell’articolo 305bis del Codice penale (CP)3 e la diligenza richiesta in materia di
+operazioni finanziarie.
 Art. 2
 
 Campo d’applicazione
@@ -40,7 +42,8 @@ Campo d’applicazione
 
 a.
 
-le banche conformemente alla legge federale sulle banche e le casse di risparmio4;
+le banche conformemente alla legge federale dell’8 novembre 19344 sulle
+banche e le casse di risparmio;
 
 b.
 
@@ -50,13 +53,12 @@ distribuiscono quote di fondi di investimento;
 
 c.
 
-gli istituti di assicurazione conformemente alla legge sulla sorveglianza degli
-assicuratori6 che praticano l’assicurazione diretta sulla vita oppure offrono o
-distribuiscono quote di fondi di investimento;
+gli istituti di assicurazione conformemente alla legge del 23 giugno 19786
+sulla sorveglianza degli assicuratori che praticano l’assicurazione diretta sulla vita oppure offrono o distribuiscono quote di fondi di investimento;
 
 RU 1998 892
 1
-[CS 13]. A queste disposizioni corrispondono ora gli art. 95, 98, 103, 123 della Cost.
+[CS 1 3]. A queste disposizioni corrispondono ora gli art. 95, 98, 103, 123 della Cost.
 federale del 18 apr. 1999 (RS 101).
 2
 FF 1996 III 993
@@ -67,7 +69,10 @@ RS 952.0
 5
 RS 951.31
 6
-RS 961.01
+[RU 1978 1836, 1988 414, 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3 2363 all. n. 2,
+1993 3204, 1995 1328 all. n. 2 3517 I 12 5679, 2000 2355 all. n. 28, 2003 232, 2004 1677
+all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3]. Vedi ora la L del 17 dic. 2004
+(RS 961.01).
 
 1
 
@@ -86,8 +91,7 @@ e.8 le case da gioco giusta la legge del 18 dicembre 19989 sulle case da gioco.
 o custodiscono valori patrimoniali di terzi o forniscono aiuto per investirli o trasferirli, in particolare le persone che:
 a.
 
-negoziano crediti (segnatamente sotto forma di crediti al consumo o di
-crediti ipotecari, di factoring, di finanziamento di transazioni commerciali
+negoziano crediti (segnatamente sotto forma di crediti al consumo o di crediti ipotecari, di factoring, di finanziamento di transazioni commerciali
 oppure di leasing finanziari);
 
 b.
@@ -98,15 +102,13 @@ amministrano mezzi di pagamento come carte di credito e assegni di viaggio;
 
 c.
 
-commerciano, per conto proprio o per conto di terzi, biglietti di banca e monete, strumenti del mercato monetario, divise, metalli preziosi, materie prime
-e valori mobiliari (cartevalori e diritti valori), nonché strumenti derivati;
+commerciano, per conto proprio o per conto di terzi, biglietti di banca e
+monete, strumenti del mercato monetario, divise, metalli preziosi, materie
+prime e valori mobiliari (cartevalori e diritti valori), nonché strumenti derivati;
 
 d.
 
-in qualità di distributori di un fondo di investimento svizzero o estero
-conformemente alla legge federale del 18 marzo 1994 sui fondi di investimento o in qualità di rappresentanti di un fondo d’investimento estero
-offrono o distribuiscono quote di un fondo di investimento, se non sono
-sottoposte ad una vigilanza prevista da una legge specifica;
+...10
 
 e.
 
@@ -125,6 +127,7 @@ custodiscono o gestiscono valori mobiliari.
 7
 8
 9
+10
 
 2
 
@@ -147,9 +150,11 @@ esclusivamente a intermediari finanziari conformemente al capoverso 2 o a
 intermediari finanziari esteri, sottoposti ad una vigilanza equivalente.
 
 RS 954.1
-Introdotta dal n. 4 dell'all. della LF del 18 dic. 1998 sulle case da gioco, in vigore dal 1°
-apr. 2000 (RS 935.52).
+Introdotta dal n. 4 dell’all. della LF del 18 dic. 1998 sulle case da gioco, in vigore dal
+1° apr. 2000 (RS 935.52).
 RS 935.52
+Abrogata dal n. II 8 dell'all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+con effetto dal 1° gen. 2006 (RS 961.01).
 
 Legge sul riciclaggio di denaro
 
@@ -169,6 +174,7 @@ tificare la controparte sulla scorta di un documento probante.
 all’obbligo di identificazione soltanto se una o più transazioni che sembrano legate
 tra di loro raggiungono un importo rilevante.
 3 Gli istituti di assicurazione devono identificare la controparte se l’importo di un
+
 premio unico, dei premi periodici o del volume complessivo dei premi raggiunge un
 importo rilevante.
 4 Se nei casi dei capoversi 2 e 3 vi sono elementi di sospetto di un eventuale rici-
@@ -198,14 +204,18 @@ c.
 viene effettuata un’operazione di cassa di valore rilevante secondo l’articolo
 3 capoverso 2.
 
-2 Nel caso di conti o depositi collettivi, l’intermediario deve esigere che la controparte gli fornisca un elenco completo degli aventi economicamente diritto e gli comunichi senza indugio ogni mutazione.
+2 Nel caso di conti o depositi collettivi, l’intermediario deve esigere che la contro-
 
+parte gli fornisca un elenco completo degli aventi economicamente diritto e gli
+comunichi senza indugio ogni mutazione.
 Art. 5
 
 Rinnovo dell’identificazione o accertamento dell’avente
 economicamente diritto
 
-1 Se nel corso della relazione d’affari sorgono dubbi in merito all’identità della controparte o dell’avente economicamente diritto, si deve procedere nuovamente a
+1 Se nel corso della relazione d’affari sorgono dubbi in merito all’identità della con-
+
+troparte o dell’avente economicamente diritto, si deve procedere nuovamente a
 un’identificazione o a un accertamento conformemente agli articoli 3 e 4.
 2 Nel caso di un’assicurazione riscattabile, l’istituto di assicurazione deve inoltre
 
@@ -227,33 +237,32 @@ L’intermediario finanziario deve chiarire le circostanze economiche e lo scopo
 una transazione o di una relazione d’affari se:
 a.
 
-la transazione o la relazione d’affari appare inusuale, a meno che la sua
-legalità sia manifesta;
+la transazione o la relazione d’affari appare inusuale, a meno che la sua legalità sia manifesta;
 
 b.
 
 vi sono sospetti che i valori patrimoniali provengano da un crimine o sottostiano alla facoltà di disporre di un’organizzazione criminale (art. 260ter n. 1
-CP10).
+CP11).
 
 Art. 7
 
 Obbligo di allestire e conservare documenti
 
-1 L’intermediario finanziario deve allestire i documenti relativi alle transazioni ef-
+1 L’intermediario
 
-fettuate e ai chiarimenti previsti dalla presente legge in modo da consentire a terzi
+finanziario deve allestire i documenti relativi alle transazioni
+effettuate e ai chiarimenti previsti dalla presente legge in modo da consentire a terzi
 con competenze specifiche di formarsi un giudizio attendibile sulle transazioni e
 sulle relazioni d’affari come pure sull’ottemperanza alle disposizioni della presente
 legge.
-2 Deve conservare i documenti in modo da soddisfare entro un
 
-congruo termine
+2 Deve conservare i documenti in modo da soddisfare entro un congruo termine
+
 eventuali richieste di informazioni e di sequestro da parte delle autorità di perseguimento penale.
-
 3 L’intermediario finanziario è tenuto a conservare i documenti per almeno dieci
+
 anni a contare dalla cessazione della relazione d’affari o dalla conclusione della
 transazione.
-
 Art. 8
 
 Provvedimenti organizzativi
@@ -270,12 +279,14 @@ Obbligo di comunicazione
 1 L’intermediario finanziario che sa o ha il sospetto fondato che i valori patrimoniali,
 
 oggetto di una relazione d’affari, sono in relazione con un reato conformemente
-all’articolo 305bis CP11, provengono da un crimine o sottostanno alla facoltà di disporre di un’organizzazione criminale (art. 260ter n. 1 CP), deve darne comunicazione senza indugio all’Ufficio di comunicazione in materia di riciclaggio di denaro
+all’articolo 305bis CP12, provengono da un crimine o sottostanno alla facoltà di
+disporre di un’organizzazione criminale (art. 260ter n. 1 CP), deve darne comunicazione senza indugio all’Ufficio di comunicazione in materia di riciclaggio di denaro
 secondo l’articolo 23 (Ufficio di comunicazione).
-2 Non soggiacciono all’obbligo di comunicazione gli avvocati e i notai che sottostanno al segreto professionale conformemente all’articolo 321 CP.
+2 Non soggiacciono all’obbligo di comunicazione gli avvocati e i notai che sotto-
 
-10
+stanno al segreto professionale conformemente all’articolo 321 CP.
 11
+12
 
 4
 
@@ -306,7 +317,7 @@ Esclusione della responsabilità penale e civile
 
 L’intermediario finanziario che ha agito con la diligenza richiesta dalle circostanze
 non può essere perseguito per violazione del segreto d’ufficio, del segreto professionale o del segreto d’affari, né essere reso responsabile di una violazione di contratto
-in relazione alla comunicazione di cui all’articolo 9 della presente legge o conformemente all’articolo 305ter capoverso 2 CP12 e in relazione al blocco dei beni corrispondente.
+in relazione alla comunicazione di cui all’articolo 9 della presente legge o conformemente all’articolo 305ter capoverso 2 CP13 e in relazione al blocco dei beni corrispondente.
 
 Capitolo 3: Vigilanza
 Sezione 1: Disposizioni generali
@@ -314,12 +325,16 @@ Art. 12
 
 Intermediari finanziari di cui all’articolo 2 capoverso 2
 
-La vigilanza relativa all’osservanza degli obblighi secondo il capitolo 2 da parte degli intermediari finanziari di cui all’articolo 2 capoverso 2 compete alle autorità designate dalle leggi specifiche.
+La vigilanza relativa all’osservanza degli obblighi secondo il capitolo 2 da parte
+degli intermediari finanziari di cui all’articolo 2 capoverso 2 compete alle autorità
+designate dalle leggi specifiche.
 Art. 13
 
 Intermediari finanziari di cui all’articolo 2 capoverso 3
 
-La vigilanza relativa all’osservanza degli obblighi secondo il capitolo 2 da parte degli intermediari finanziari di cui all’articolo 2 capoverso 3 compete:
+1 La vigilanza relativa all’osservanza degli obblighi secondo il capitolo 2 da parte
+
+degli intermediari finanziari di cui all’articolo 2 capoverso 3 compete:
 a.
 
 ai loro organismi di autodisciplina riconosciuti (art. 24);
@@ -330,16 +345,15 @@ all’autorità di controllo per la lotta contro il riciclaggio di denaro second
 l’articolo 17 (autorità di controllo), se gli intermediari finanziari non sono
 affiliati a un organismo di autodisciplina riconosciuto.
 
-Art. 14
+2 La sorveglianza può essere esercitata da un’autorità di sorveglianza designata da
 
-Obbligo di autorizzazione e di affiliazione
+una legge specifica se:
+a.
 
-1 Gli intermediari finanziari di cui all’articolo 2 capoverso 3 che non sono affiliati a
+13
 
-un organismo di autodisciplina riconosciuto devono richiedere all’autorità di controllo un’autorizzazione per l’esercizio della loro attività.
-2 L’autorizzazione viene rilasciata soltanto se l’intermediario finanziario:
-
-12
+l’intermediario finanziario appartiene a un gruppo che sottostà a una sorveglianza istituita da una legge speciale ai sensi dell’articolo 12, che comprende la sorveglianza relativa al rispetto degli obblighi conformemente a questa
+legge;
 
 RS 311.0
 
@@ -348,6 +362,32 @@ RS 311.0
 955.0
 
 Riciclaggio di denaro
+
+b.
+
+l’intermediario finanziario adempie le condizioni di cui all’articolo 14 capoverso 2 della presente legge;
+
+c.
+
+l’intermediario finanziario mette a disposizione dell’autorità di sorveglianza
+istituita da una legge speciale tutte le informazioni e i documenti di cui essa
+necessita per adempiere il suo compito; e
+
+d.
+
+il gruppo garantisce di controllare il rispetto, da parte dell’intermediario
+finanziario, degli obblighi conformemente alla presente legge e di vegliare
+alla loro applicazione.14
+
+Art. 14
+
+Obbligo di autorizzazione e di affiliazione
+
+1 Gli intermediari finanziari di cui all’articolo 2 capoverso 3 che non sono affiliati a
+
+un organismo di autodisciplina riconosciuto né sottostanno a una sorveglianza esercitata da un’autorità di sorveglianza istituita da una legge speciale ai sensi dell’articolo 13 capoverso 2 devono chiedere all’autorità di controllo un’autorizzazione per
+l’esercizio della loro attività.15
+2 L’autorizzazione viene rilasciata soltanto se l’intermediario finanziario:
 
 a.
 
@@ -361,12 +401,12 @@ l’osservanza degli obblighi derivanti dalla presente legge; e
 
 c.
 
-lui stesso e le persone incaricate della sua amministrazione e gestione
-godono di buona reputazione e offrono la garanzia dell’osservanza degli
-obblighi derivanti dalla presente legge.
+lui stesso e le persone incaricate della sua amministrazione e gestione godono di buona reputazione e offrono la garanzia dell’osservanza degli obblighi
+derivanti dalla presente legge.
 
-3 Gli avvocati e i notai che esercitano l’attività d’intermediari finanziari devono affiliarsi a un organismo di autodisciplina.
+3 Gli avvocati e i notai che esercitano l’attività d’intermediari finanziari devono affi-
 
+liarsi a un organismo di autodisciplina.
 Art. 15
 
 Coordinamento
@@ -378,11 +418,23 @@ Art. 16
 1 Le autorità di vigilanza designate da leggi specifiche definiscono, per gli interme-
 
 diari finanziari ad esse sottoposti, gli obblighi di diligenza disciplinati dal capitolo 2
+14
+15
+
+6
+
+Introdotto dal n. II 8 dell'all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 2006 (RS 961.01).
+Nuovo testo giusta il n. II 8 dell'all. alla LF del 17 dic. 2004 sulla sorveglianza degli
+assicuratori, in vigore dal 1° gen. 2006 (RS 961.01).
+
+Legge sul riciclaggio di denaro
+
+955.0
+
 e stabiliscono il modo in cui essi devono essere adempiuti, in quanto un organismo
 di autodisciplina non vi provveda da sè.
-2 Oltre ai provvedimenti di loro competenza conformemente alla specifica legisla-
-
-zione di vigilanza, esse possono prendere provvedimenti ai sensi dell’articolo 20.
+2 Oltre ai provvedimenti di loro competenza conformemente alla specifica legislazione di vigilanza, esse possono prendere provvedimenti ai sensi dell’articolo 20.
 3 Sporgono denuncia conformemente all’articolo 21.
 
 Sezione 3:
@@ -398,8 +450,6 @@ Compiti
 
 1 L’autorità di controllo ha i seguenti compiti:
 
-6
-
 a.
 
 riconosce gli organismi di autodisciplina e revoca loro il riconoscimento;
@@ -414,10 +464,6 @@ c.
 approva i regolamenti emanati dagli organismi di autodisciplina secondo
 l’articolo 25, come pure le relative modifiche;
 
-Legge sul riciclaggio di denaro
-
-955.0
-
 d.
 
 provvede affinché gli organismi di autodisciplina facciano applicare i loro
@@ -425,8 +471,8 @@ regolamenti;
 
 e.
 
-concretizza, per gli intermediari finanziari ad essa direttamente sottoposti,
-gli obblighi di diligenza disciplinati dal capitolo 2 e stabilisce il modo in cui
+concretizza, per gli intermediari finanziari ad essa direttamente sottoposti, gli
+obblighi di diligenza disciplinati dal capitolo 2 e stabilisce il modo in cui
 essi devono essere adempiuti;
 
 f.
@@ -435,7 +481,6 @@ tiene un registro degli intermediari finanziari ad essa direttamente sottoposti
 come pure delle persone cui ha rifiutato l’autorizzazione all’esercizio dell’attività di intermediario finanziario.
 
 2 Può effettuare controlli sul posto. Può delegare i controlli a un organo di revisione
-
 da essa designato.
 3 Deve delegare i controlli sugli organismi di autodisciplina di avvocati e notai a un
 
@@ -445,8 +490,15 @@ Art. 19
 
 Diritto di informazione
 
-L’autorità di controllo richiede agli organismi di autodisciplina, come pure agli intermediari finanziari ad essa direttamente sottoposti e ai rispettivi organi di revisione, tutte
-le informazioni e i documenti necessari all’adempimento del proprio compito.
+L’autorità di controllo richiede agli organismi di autodisciplina, come pure agli intermediari finanziari ad essa direttamente sottoposti e ai rispettivi organi di revisione,
+tutte le informazioni e i documenti necessari all’adempimento del proprio compito.
+
+7
+
+955.0
+
+Riciclaggio di denaro
+
 Art. 20
 
 Provvedimenti
@@ -456,13 +508,12 @@ Provvedimenti
 finanziari ad essa direttamente sottoposti, l’autorità di controllo prende i provvedimenti necessari al ripristino della legalità. In particolare può:
 a.
 
-in caso di disobbedienza ad una decisione esecutoria, pubblicare quest’ultima sul Foglio ufficiale svizzero di commercio o renderla nota in altra
-forma, purché il provvedimento sia stato preliminarmente comminato;
+in caso di disobbedienza ad una decisione esecutoria, pubblicare quest’ultima sul Foglio ufficiale svizzero di commercio o renderla nota in altra forma, purché il provvedimento sia stato preliminarmente comminato;
 
 b.
 
-revocare l’autorizzazione per l’esercizio dell’attività di intermediario finanziario secondo l’articolo 14, se l’intermediario finanziario o le persone
-incaricate della sua amministrazione o gestione non adempiono più le condizioni richieste o violano ripetutamente o gravemente i loro obblighi legali.
+revocare l’autorizzazione per l’esercizio dell’attività di intermediario finanziario secondo l’articolo 14, se l’intermediario finanziario o le persone incaricate della sua amministrazione o gestione non adempiono più le condizioni
+richieste o violano ripetutamente o gravemente i loro obblighi legali.
 
 2 Se l’autorizzazione è revocata a una persona giuridica, a una società in nome col-
 
@@ -474,39 +525,55 @@ Art. 21
 Obbligo di denuncia
 
 Se ha il sospetto fondato che sia stato commesso un reato ai sensi degli articoli 260ter
-numero 1, 305bis o 305ter CP13 oppure che i valori patrimoniali provengano da un
-crimine o sottostiano alla facoltà di disporre di un’organizzazione criminale, l’autorità di controllo sporge denuncia all’Ufficio di comunicazione, sempreché l’interme13
+numero 1, 305bis o 305ter CP16 oppure che i valori patrimoniali provengano da un
+crimine o sottostiano alla facoltà di disporre di un’organizzazione criminale, l’autorità di controllo sporge denuncia all’Ufficio di comunicazione, sempreché l’intermediario finanziario ad essa direttamente sottoposto o l’organismo di autodisciplina
+non l’abbiano già informato.
+Art. 2217
+
+Emolumenti e tassa di sorveglianza
+
+1 L’autorità di controllo riscuote emolumenti per le sue decisioni e i servizi che for-
+
+nisce. Riscuote inoltre ogni anno una tassa di sorveglianza dagli organismi di autodisciplina e dagli intermediari finanziari che le sono direttamente sottoposti.
+2 La tassa di sorveglianza copre i costi della sorveglianza non coperti dal ricavo
+
+degli emolumenti. Essa viene stabilita sulla base dei costi insorti l’anno precedente
+per l’autorità di controllo.
+3 Per gli organismi di autodisciplina, la tassa di sorveglianza è determinata in fun-
+
+zione del ricavo lordo e del numero di affiliati; per gli intermediari direttamente
+sottoposti all’autorità di controllo, in funzione del ricavo lordo e della grandezza
+dell’impresa.
+4 Il Consiglio federale disciplina i particolari, segnatamente la tariffa degli emolu-
+
+menti, i costi di sorveglianza computabili e la ripartizione della tassa di sorveglianza
+tra gli organismi di autodisciplina e gli intermediari finanziari direttamente sottoposti all’autorità di controllo.
+16
+17
+
+8
 
 RS 311.0
+Nuovo testo giusta il n. I 17 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° gen. 2006 (RU 2004 1633 1647; FF 2003 4857).
 
-7
+Legge sul riciclaggio di denaro
 
 955.0
-
-Riciclaggio di denaro
-
-diario finanziario ad essa direttamente sottoposto o l’organismo di autodisciplina
-non l’abbiano già informato.
-Art. 22
-
-Tasse
-
-1 L’autorità di controllo può riscuotere tasse per la sua attività dagli intermediari fi-
-
-nanziari ad essa direttamente sottoposti e dagli organismi di autodisciplina.
-2 Il Consiglio federale emana un tariffario.
 
 Sezione 4:
 Ufficio di comunicazione in materia di riciclaggio di denaro
 Art. 23
-1 L’Ufficio di comunicazione in materia di riciclaggio di denaro è gestito dall’Ufficio centrale per la lotta contro la criminalità organizzata.
-2 L’Ufficio di comunicazione verifica le informazioni ricevute e prende i provvedimenti conformemente alla legge federale del 7 ottobre 199414 sugli uffici centrali di
+1 L’Ufficio di comunicazione in materia di riciclaggio di denaro è gestito
+dall’Ufficio federale di polizia18.
+2 L’Ufficio di comunicazione verifica le informazioni ricevute e prende i provvedimenti conformemente alla legge federale del 7 ottobre 199419 sugli uffici centrali di
 polizia giudiziaria della Confederazione.
 3 L’Ufficio di comunicazione gestisce un proprio sistema di elaborazione dei dati in
+
 materia di riciclaggio di denaro.
 4 Se ha il sospetto fondato che sia stato commesso un reato ai sensi degli articoli
 
-260ter numero 1, 305bis o 305ter CP15 oppure che i valori patrimoniali provengano da
+260ter numero 1, 305bis o 305ter CP20 oppure che i valori patrimoniali provengano da
 un crimine o sottostiano alla facoltà di disporre di un’organizzazione criminale,
 l’Ufficio di comunicazione denuncia il fatto senza indugio alla competente autorità
 di perseguimento penale.
@@ -519,37 +586,48 @@ Riconoscimento
 1 Sono riconosciute quali organismi di autodisciplina le organizzazioni che:
 
 a.
-b.
-c.
-
-14
-15
-
-8
 
 dispongono di un regolamento conformemente all’articolo 25;
-vigilano affinché gli intermediari finanziari affiliati osservino gli obblighi disciplinati dal capitolo 2; e
+
+b.
+
+vigilano affinché gli intermediari finanziari affiliati osservino gli obblighi
+disciplinati dal capitolo 2; e
+
+c.
+
 assicurano che le persone e gli organi di revisione ai quali hanno affidato il
 controllo:
 1. dispongano delle conoscenze professionali necessarie;
 2. offrano la garanzia di un’attività di controllo ineccepibile; e
+3. siano indipendenti dalla direzione e dall’amministrazione degli intermediari finanziari da controllare.
 
-RS 172.213.71
+2 Gli organismi di autodisciplina dell’Azienda delle PTT21, conformemente alla
+legge federale del 6 ottobre 196022 sull’organizzazione delle PTT, e delle Ferrovie
+
+18
+19
+20
+21
+22
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+RS 360
 RS 311.0
+Ora: «La Posta Svizzera» .
+[RU 1961 17, 1970 706 1623, 1977 2117, 1979 114 art. 68 679, 1987 600 art. 17 n. 4,
+1992 288 all. n. 31 581 appendice n. 3, 1993 901 all. n. 16, 1995 3680 n. II 4 5489 n. II.
+RU 1997 2465 appendice n. 1]. Vedere ora «la legge del 30 aprile 1997
+sull’organizzazione della Posta» (RS 783.1).
 
-Legge sul riciclaggio di denaro
-
-3.
+9
 
 955.0
 
-siano indipendenti dalla direzione e dall’amministrazione degli intermediari finanziari da controllare.
+Riciclaggio di denaro
 
-organismi di autodisciplina dell’Azienda delle PTT16, conformemente alla
-legge federale del 6 ottobre 196017 sull’organizzazione delle PTT, e delle Ferrovie
-federali svizzere, conformemente alla legge federale del 23 giugno 194418 sulle Ferrovie federali svizzere, devono essere indipendenti dalla direzione.
-2 Gli
-
+federali svizzere, conformemente alla legge federale del 23 giugno 194423 sulle Ferrovie federali svizzere, devono essere indipendenti dalla direzione.
 Art. 25
 
 Regolamento
@@ -596,31 +674,24 @@ nell’ambito della presente legge.
 dimenti di sanzione, a destinazione dell’autorità di controllo.
 4 Se hanno il sospetto fondato che sia stato commesso un reato ai sensi dell’articolo
 
-260ter numero 1 o 305bis CP19 oppure che i valori patrimoniali provengano da un crimine o sottostiano alla facoltà di disporre di un’organizzazione criminale, gli orga16
-17
+260ter numero 1 o 305bis CP24 oppure che i valori patrimoniali provengano da un crimine o sottostiano alla facoltà di disporre di un’organizzazione criminale, gli organismi di autodisciplina sporgono senza indugio denuncia all’Ufficio di comunicazione, sempreché l’intermediario finanziario ad essi affiliato non l’abbia già informato.
 
-18
+23
 
-19
+24
 
-Ora: «La Posta Svizzera» .
-[RU 1961 17, 1970 706 1623, 1977 2117, 1979 114 art. 68 679, 1987 600 art. 17 n. 4,
-1992 288 all. n. 31 581 appendice n. 3, 1993 901 all. n. 16, 1995 3680 n. II 4 5489 n. II.
-RU 1997 2465 appendice n. 1]. Vedere ora «la legge del 30 aprile 1997
-sull’organizzazione della Posta» (RS 783.1).
+10
+
 [CS 7 195; RU 1962 371, 1968 1181 n. II cpv. 1, 1977 2249 n. I 813, 1979 114 art. 69,
 1982 1225, 1986 1974 art. 53 n. 6, 1987 263, 1997 3017. RU 1998 2847 allegato n. 1].
 Vedi ora la LF del 20 mar. 1998 sulle Ferrovie federali svizzere (RS 742.31).
 RS 311.0
 
-9
+Legge sul riciclaggio di denaro
+
+Art. 28
 
 955.0
-
-Riciclaggio di denaro
-
-nismi di autodisciplina sporgono senza indugio denuncia all’Ufficio di comunicazione, sempreché l’intermediario finanziario ad essi affiliato non l’abbia già informato.
-Art. 28
 
 Revoca del riconoscimento
 
@@ -628,22 +699,30 @@ Revoca del riconoscimento
 
 plina che non adempiono più le condizioni per il riconoscimento o violano i propri
 obblighi legali. Siffatto provvedimento dev’essere preliminarmente comminato.
-2 Gli intermediari finanziari affiliati a un organismo di autodisciplina a cui è revocato il riconoscimento sono sottoposti alla vigilanza diretta dell’autorità di controllo
-e devono richiedere un’autorizzazione secondo l’articolo 14 per l’esercizio della
-loro attività, a meno che non si affiglino entro due mesi a un altro organismo di autodisciplina.
-3 Gli avvocati e i notai che esercitano l’attività di intermediari finanziari devono affiliarsi entro due mesi a un altro organismo di autodisciplina se al loro attuale organismo di autodisciplina è revocato il riconoscimento.
+2 Gli intermediari finanziari affiliati a un organismo di autodisciplina a cui è revo-
+
+cato il riconoscimento sono sottoposti alla vigilanza diretta dell’autorità di controllo
+e devono richiedere un’autorizzazione secondo l’articolo 14 per l’esercizio della loro
+attività, a meno che non si affiglino entro due mesi a un altro organismo di autodisciplina.
+3 Gli avvocati e i notai che esercitano l’attività di intermediari finanziari devono
+
+affiliarsi entro due mesi a un altro organismo di autodisciplina se al loro attuale
+organismo di autodisciplina è revocato il riconoscimento.
 
 Capitolo 4: Assistenza amministrativa
 Sezione 1: Collaborazione tra autorità svizzere
 Art. 29
 1 Le autorità di vigilanza designate da leggi specifiche, l’autorità di controllo e
-l’Ufficio di comunicazione possono comunicarsi reciprocamente tutte le informazioni e trasmettersi tutti i documenti necessari all’applicazione della presente legge.
-2 Le autorità cantonali di perseguimento penale comunicano all’Ufficio di comunicazione tutte le procedure pendenti relative agli articoli 260ter numero 1, 305bis e
-305ter CP20 e gli inviano le proprie sentenze e decisioni di non luogo a procedere.
-3 L’Ufficio di comunicazione comunica all’autorità di controllo o all’autorità di vi-
 
-gilanza competente in virtù di leggi specifiche le decisioni delle autorità cantonali di
-perseguimento penale.
+l’Ufficio di comunicazione possono comunicarsi reciprocamente tutte le informazioni e trasmettersi tutti i documenti necessari all’applicazione della presente legge.
+2 Le autorità cantonali di perseguimento penale comunicano all’Ufficio di comuni-
+
+cazione tutte le procedure pendenti relative agli articoli 260ter numero 1, 305bis e
+305ter CP25 e gli inviano le proprie sentenze e decisioni di non luogo a procedere.
+3 L’Ufficio di comunicazione comunica all’autorità di controllo o all’autorità di
+
+vigilanza competente in virtù di leggi specifiche le decisioni delle autorità cantonali
+di perseguimento penale.
 
 Sezione 2: Collaborazione con autorità straniere
 Art. 30
@@ -651,24 +730,24 @@ Art. 30
 Autorità di vigilanza designate da leggi specifiche
 
 Per le autorità di vigilanza menzionate all’articolo 12, la collaborazione con le autorità estere è disciplinata dalle leggi federali specifiche loro applicabili.
-
-20
-
-10
-
-RS 311.0
-
-Legge sul riciclaggio di denaro
-
 Art. 31
-
-955.0
 
 Autorità di controllo
 
 1 Al fine di adempiere il proprio compito, l’autorità di controllo può chiedere alle
 
 autorità estere di vigilanza sui mercati finanziari di fornirle informazioni o di trasmetterle documenti.
+
+25
+
+RS 311.0
+
+11
+
+955.0
+
+Riciclaggio di denaro
+
 2 Può trasmettere alle autorità estere di vigilanza sui mercati finanziari informazioni
 
 e documenti non accessibili al pubblico, soltanto se dette autorità:
@@ -691,20 +770,20 @@ materia penale. L’autorità di controllo decide d’intesa con l’Ufficio fed
 di polizia.
 
 3 Se le informazioni che l’autorità di controllo deve trasmettere concernono singoli
-clienti di intermediari finanziari, è applicabile la legge federale sulla procedura amministrativa21.
 
+clienti di intermediari finanziari, è applicabile la legge federale del 20 dicembre
+196826 sulla procedura amministrativa.
 Art. 32
 
 Ufficio di comunicazione
 
 1 Per l’Ufficio di comunicazione, la collaborazione con le autorità estere di perse-
 
-guimento penale è disciplinata dall’articolo 13 capoverso 2 della legge federale del 7
-ottobre 199422 sugli uffici centrali di polizia giudiziaria della Confederazione.
-2 L’Ufficio
+guimento penale è disciplinata dall’articolo 13 capoverso 2 della legge federale del
+7 ottobre 199427 sugli uffici centrali di polizia giudiziaria della Confederazione.
+2 L’Ufficio di comunicazione può inoltre comunicare dati personali ad autorità estere
 
-di comunicazione può inoltre comunicare dati personali ad autorità
-estere analoghe, qualora una legge o un trattato internazionale lo preveda o se:
+analoghe, qualora una legge o un trattato internazionale lo preveda o se:
 a.
 
 l’informazione è chiesta esclusivamente ai fini della lotta contro il riciclaggio di denaro;
@@ -724,34 +803,36 @@ Art. 33
 Principio
 
 Il trattamento di dati personali è disciplinato dalla legge federale del 19 giugno
-199223 sulla protezione dei dati.
-21
-22
-23
-
-RS 172.021
-RS 172.213.71
-RS 235.1
-
-11
-
-955.0
-
+199228 sulla protezione dei dati.
 Art. 34
-
-Riciclaggio di denaro
 
 Collezioni di dati in rapporto con l’obbligo di comunicazione
 
-1 Gli intermediari finanziari tengono collezioni separate di dati che contengono tutti
+1 Gli intermediari finanziari tengono collezioni separate di dati che contengono tutti i
 
-i documenti relativi alla comunicazione.
+documenti relativi alla comunicazione.
+26
+27
+28
+
+12
+
+RS 172.021
+RS 360
+RS 235.1
+
+Legge sul riciclaggio di denaro
+
+955.0
+
 2 Possono trasmettere dati provenienti da tali collezioni unicamente ad autorità di
 
 vigilanza, a organismi di autodisciplina, all’Ufficio di comunicazione e alle autorità
 di perseguimento penale.
-3 Il diritto d’accesso delle persone interessate previsto dall’articolo 8 della legge federale del 19 giugno 199224 sulla protezione dei dati è escluso durante il blocco dei
-beni di cui all’articolo 10 capoversi 1 e 2.
+3 Il diritto d’accesso delle persone interessate previsto dall’articolo 8 della legge
+
+federale del 19 giugno 199229 sulla protezione dei dati è escluso durante il blocco
+dei beni di cui all’articolo 10 capoversi 1 e 2.
 4 I dati devono essere distrutti cinque anni dopo l’avvenuta comunicazione.
 
 Art. 35
@@ -760,20 +841,20 @@ Trattamento dei dati da parte dell’Ufficio di comunicazione
 
 1 Il trattamento dei dati personali da parte dell’Ufficio di comunicazione è discipli-
 
-nato dalla legge federale del 7 ottobre 199425 sugli uffici centrali di polizia giudiziaria della Confederazione.
+nato dalla legge federale del 7 ottobre 199430 sugli uffici centrali di polizia giudiziaria della Confederazione.
 2 Lo scambio di informazioni tra l’Ufficio di comunicazione e le autorità di vigilanza
-
 designate da leggi specifiche, l’autorità di controllo e le autorità di perseguimento
-penale può essere effettuato mediante una procedura di richiamo (collegamento online).
+penale può essere effettuato mediante una procedura di richiamo (collegamento
+online).
 
 Capitolo 6: Disposizioni penali e rimedi giuridici
 Art. 36
 
 Esercizio dell’attività senza autorizzazione
 
-1 Chiunque esercita l’attività di intermediario finanziario ai sensi dell’articolo 2 ca-
+1 Chiunque esercita l’attività di intermediario finanziario ai sensi dell’articolo 2
 
-poverso 3 senza disporre della necessaria autorizzazione secondo l’articolo 14 o
+capoverso 3 senza disporre della necessaria autorizzazione secondo l’articolo 14 o
 senza essere affiliato a un organismo di autodisciplina è punito con la multa sino a
 200 000 franchi. In caso di recidiva la multa ammonta almeno a 50 000 franchi.
 2 È punibile anche la negligenza.
@@ -791,28 +872,30 @@ Disobbedienza a decisioni
 Chiunque non ottempera a una decisione intimatagli dalle autorità di vigilanza designate da leggi specifiche o dall’autorità di controllo, sotto comminatoria della pena
 prevista nel presente articolo, è punito con la multa sino a 50 000 franchi.
 
-24
-25
-
-12
+29
+30
 
 RS 235.1
-RS 172.213.71
+RS 360
 
-Legge sul riciclaggio di denaro
-
-Art. 39
+13
 
 955.0
+Art. 39
+
+Riciclaggio di denaro
 
 Perseguimento penale e prescrizione
 
-1 Alle infrazioni ai sensi degli articoli 36-38 si applica la legge federale sul diritto
+1 Alle
 
-penale amministrativo26. Il Dipartimento federale delle finanze è autorità di perseguimento e di giudizio.
-2 L’azione penale per le contravvenzioni si prescrive in cinque anni. In caso di interruzione della prescrizione, il termine ordinario può essere prolungato al massimo
+infrazioni ai sensi degli articoli 36–38 si applica la legge federale del
+22 marzo 197431 sul diritto penale amministrativo. Il Dipartimento federale delle
+finanze è autorità di perseguimento e di giudizio.
+2 L’azione penale per le contravvenzioni si prescrive in cinque anni. In caso di inter-
+
+ruzione della prescrizione, il termine ordinario può essere prolungato al massimo
 della metà.
-
 Art. 40
 
 Rimedi giuridici
@@ -850,17 +933,17 @@ l’articolo 14.
 esercitano l’attività di intermediari finanziari devono affiliarsi a un organismo di
 autodisciplina.
 
-26
+31
+
+14
 
 RS 313.0
 
-13
-
-955.0
+Legge sul riciclaggio di denaro
 
 Art. 43
 
-Riciclaggio di denaro
+955.0
 
 Modifica del diritto vigente
 
@@ -872,10 +955,16 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 199827
+Data dell’entrata in vigore: 1° aprile 199832
 
-27
-
-14
+32
 
 DCF del 16 mar. 1998 (RU 1998 904).
+
+15
+
+955.0
+
+16
+
+Riciclaggio di denaro
