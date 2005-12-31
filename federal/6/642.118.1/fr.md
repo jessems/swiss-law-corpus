@@ -4,8 +4,8 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Ordonnance du DFF du 10 février 1993 sur la déduction des frais professionnels des personnes exerçant une activité lucrative dépendante en matière d'impôt fédéral direct (Ordonnance sur les frais professionnels)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20050101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dépendante en matière d’impôt fédéral direct
 
 642.118.1
 
-du 10 février 1993 (Etat le 3 août 2004)
+du 10 février 1993 (Etat le 1er novembre 2005)
 
 Le Département fédéral des finances,
 vu l’art. 26 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct
@@ -208,7 +208,7 @@ une activité lucrative dépendante
 
 Appendice4
 (art. 3)
-Les déductions forfaitaires selon l’art. 3 s’élèvent pour l’année de calcul 2005 à:
+Les déductions forfaitaires selon l’art. 3 s’élèvent pour l’année de calcul 2006 à:
 Frais de déplacement avec un véhicule privé
 (art. 5, al. 3)
 – vélos,
@@ -289,8 +289,8 @@ La déduction partielle doit être appliquée lorsque, conformément à l’art.
 seule une demi-déduction est admise pour l’un des repas principaux.
 
 Introduit par le ch. I de l’O du 29 juin 1994 (RO 1994 1673). Nouvelle teneur selon le
-ch. I de l’O du DFF du 22 juillet 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 3559).
+ch. I de l’O du DFF du 22 juillet 2004 (RO 2004 3559). Mise à jour selon le ch. I de l’O
+du DFF du 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4815.
 
 5
 
