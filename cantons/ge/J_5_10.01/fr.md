@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d'exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/178164/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/178167/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
 
 Règlement d'exécution de la loi sur les
 allocations familiales
+(RAF)
 
 J 5 10.01
 
@@ -23,13 +24,19 @@ arrête :
 
 Chapitre I Champ d'application
 Art. 1 Art. 2 LAF - Notion de salarié, indépendant et non actif; dérogations à la LAVS
-1 La personne qui, en raison d'une maladie, d'un accident ou d'une grossesse, a dû interrompre son activité lucrative, est considérée comme active, salariée ou indépendante, encore
-pendant 720 jours au plus après l'interruption de son activité.
+1 La personne qui, en raison d'une maladie, d'un accident, d'une grossesse ou d'une maternité, a dû interrompre son activité lucrative, est considérée comme active, salariée ou
+indépendante, encore pendant 720 jours au plus après l'interruption de son activité.(5)
 2 Il en va de même de la personne qui, pour l'une des raisons mentionnées à l'alinéa 1, a dû réduire son activité à moins de 50%.
+Maternité précédée d'une période de chômage
+
+3 La femme qui est au chômage au moment de l'accouchement et qui ne peut transférer son droit aux allocations familiales à un autre bénéficiaire au sens de l'article 3 de la loi sur les
+allocations familiales, du 1er mars 1996 (ci‑après : la loi) est considérée comme non active pour la période pendant laquelle elle touche des allocations de maternité en vertu de la loi
+fédérale sur les allocations pour perte de gain en cas de service et de maternité, du 25 septembre 1952, et/ou de la loi instituant une assurance en cas de maternité et d'adoption, du 21
+avril 2005.(5)
 Art. 45, al. 3 - Frontaliers
 
-3 Est considérée comme travailleur frontalier au sens de l'article 45, alinéa 3, de la loi toute personne salariée à laquelle l'autorité cantonale compétente a délivré une autorisation pour
-travailleur frontalier. Est également réputée travailleur frontalier toute personne salariée, de nationalité suisse, résidant en France, mais travaillant dans le canton.
+4 Est considérée comme travailleur frontalier au sens de l'article 45, alinéa 3, de la loi toute personne salariée à laquelle l'autorité cantonale compétente a délivré une autorisation pour
+travailleur frontalier. Est également réputée travailleur frontalier toute personne salariée, de nationalité suisse, résidant en France, mais travaillant dans le canton. (5)
 
 Chapitre II Bénéficiaires
 Art. 2 Art. 3 LAF - Concours de droits
@@ -89,10 +96,9 @@ f) la Fédération internationale des Sociétés de la Croix-Rouge et du Croissa
 
 Chapitre V Couverture financière
 Art. 13 Art. 27 LAF - Taux de contribution et taux de frais de gestion
-1 Le taux de contribution s'élève à 1,5% des salaires soumis à cotisation. (4)
-2 Le montant pouvant être affecté à la couverture des frais de gestion conformément à l'article 27, alinéa 4, lettre d, de la loi ne peut dépasser 7%. (1)
+1 Le taux de contribution s'élève à 1,4% des salaires soumis à cotisation. (5)
+2 Le montant pouvant être affecté à la couverture des frais de gestion conformément à l'article 27, alinéa 4, lettre d, de la loi ne peut dépasser 7,5%. (5)
 3 Le taux de frais de gestion est calculé sur la base des contributions encaissées, à l'exception de la Caisse d'allocations familiales pour personnes sans activité (la CAFNA), laquelle
-
 n'encaisse pas de contributions. Son taux de frais de gestion est calculé sur la base des prestations versées mais ne peut pas dépasser 9%.
 Art. 14 Art. 30 LAF - Fixation et perception des contributions
 1 Les contributions sont perçues selon les mêmes modalités et dans les mêmes intervalles que les cotisations dues à l'assurance-vieillesse et survivants fédérale. La caisse peut
@@ -163,7 +169,7 @@ Intitulé
 
 J 5 10.01
 
-R d'exécution de la loi sur les allocations familiales
+R d’exécution de la loi sur les allocations familiales
 
 Date d'adoption
 
@@ -182,8 +188,10 @@ Entrée en vigueur
 01.10.2004
 
 10.11.2004
+09.11.2005
 
 01.01.2005
+01.01.2006
 
 Modifications :
 1. n.t. : 13/2
@@ -192,7 +200,8 @@ Modifications :
 n.t. : 4, 8, 18, 23;
 a. : 10
 4. n.t. : 13/1
+5. n. : (d. : 1/3
 
 23-25) 19-21, 22;
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+1/4) 1/3; n.t. : 1/1, 13/1, 13/2
