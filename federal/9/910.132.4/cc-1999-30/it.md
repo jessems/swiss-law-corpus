@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/30"
 title: "Ordinanza del DFE del 7 dicembre 1998 concernente i sistemi di stabulazione particolarmente rispettosi degli animali (Ordinanza SSRA)"
 short: "SSRA"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/30/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-30-20050101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/30/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-30-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ particolarmente rispettosi degli animali
 910.132.4
 
 (Ordinanza SSRA)
-del 7 dicembre 1998 (Stato 28 dicembre 2004)
+del 7 dicembre 1998 (Stato 13 dicembre 2005)
 
 Il Dipartimento federale dell’economia,
-visti gli articoli 59 capoverso 4 e 60 capoversi 2 e 3 dell’ordinanza del 7 dicembre
-19981 sui pagamenti diretti,
+visti gli articoli 59 capoverso 4 e 60 capoversi 2 e 3 dell’ordinanza del
+7 dicembre 19981 sui pagamenti diretti,
 ordina:
 Art. 1
 
@@ -54,15 +54,15 @@ RU 1999 266
 1
 RS 910.13
 2
-Abrogata dal n. I dell'O del DFE del 15 dic. 2004 (RU 2004 5445).
+Abrogata dal n. I dell’O del DFE del 15 dic. 2004 (RU 2004 5445).
 3
-Nuovo testo giusta il n. I dell'O del DFE del 15 dic. 2004 (RU 2004 5445).
+Nuovo testo giusta il n. I dell’O del DFE del 15 dic. 2004 (RU 2004 5445).
 4
-Nuovo testo giusta il n. I dell'O del DFE del 15 dic. 2004 (RU 2004 5445).
+Nuovo testo giusta il n. I dell’O del DFE del 15 dic. 2004 (RU 2004 5445).
 5
-Abrogata dal n. I dell'O del DFE del 15 dic. 2004 (RU 2004 5445).
+Abrogata dal n. I dell’O del DFE del 15 dic. 2004 (RU 2004 5445).
 6
-Abrogata dal n. I dell'O del DFE del 15 dic. 2004 (RU 2004 5445).
+Abrogata dal n. I dell’O del DFE del 15 dic. 2004 (RU 2004 5445).
 
 1
 
@@ -135,7 +135,7 @@ dotata, se necessario, di reti di protezione dal vento.
 
 2
 
-Abrogato dal n. I dell'O del DFE del 15 dic. 2004 (RU 2004 5445).
+Abrogato dal n. I dell’O del DFE del 15 dic. 2004 (RU 2004 5445).
 
 Sistemi di stabulazione particolarmente rispettosi degli animali
 
@@ -237,10 +237,10 @@ Gli animali devono
 – essere tenuti liberi in gruppi;
 – avere permanentemente accesso a un’area di riposo e a un
 settore non coperto di lettiera.
-Area di riposo: pagliericcio o strato equivalente non perforato
+Area di riposo: pagliericcio o strato non perforato equivalente
 per l’animale.
-Se per le femmine vengono utilizzati stuoie deformabili, sono
-determinanti le disposizioni seguenti.
+Se vengono utilizzate stuoie deformabili, sono determinanti
+le disposizioni seguenti.
 Area di foraggiamento e di abbeveraggio: pavimento rivestito,
 perforato o non perforato.
 
@@ -251,18 +251,21 @@ nella pertinente stalla e il numero UFV di autorizzazione della stuoia.
 Le esigenze poste dai SSRA alla stuoia sono considerate soddisfatte, se
 –
 
-il modello in questione ha superato il test Fokus «bovini SSRA» della Deutsche Landwirtschafts-Gesellschaft (DLG), in cui vengono esaminate le esigenze elencate qui di seguito ai numeri 1 e 2; oppure
+il modello in questione ha superato il test Fokus «bovini SSRA» della
+Deutsche Landwirtschafts-Gesellschaft per gli animali femmine e maschi,
+secondo l’utilizzo previsto, in cui vengono esaminate le esigenze elencate qui
+di seguito ai numeri 1. e 2.; oppure
 
 –
 
 se l’agricoltore, mediante il rapporto steso da un ente di controllo accreditato
-secondo le norme EN ISO 17025, dimostra che nella sua stalla sono soddisfatte le seguenti esigenze dei numeri 1a.–1e.
+secondo le norme EN ISO 17025, dimostra che nella sua stalla sono soddisfatte le esigenze elencate qui di seguito ai numeri 1.a.–1.e.
 
 Esigenze poste alle stuoie deformabili:
 1.
 
 Salute degli animali
-Su almeno 100 vacche esaminate, detenute in almeno 3 aziende:
+Su almeno 100 animali esaminati, detenuti in almeno 3 aziende:
 a. al massimo 25 per cento dei tarsi (garretti) possono presentare croste o
 ferite aperte;
 
@@ -270,7 +273,8 @@ ferite aperte;
 
 4
 
-Nuovo testo giusta il n. II dell'O del DFE del 15 dic. 2004 (RU 2004 5445).
+Nuovo testo giusta il n. II dell’O del DFE del 15 dic. 2004 (RU 2004 5445). Aggiornato dal
+n. I dell’O del DFE del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5523).
 
 Sistemi di stabulazione particolarmente rispettosi degli animali
 
@@ -286,8 +290,7 @@ al massimo 8 per cento dei tarsi possono presentare croste o ferite aperte
 di diametro superiore a 2 cm;
 al massimo 1 per cento dei tarsi possono presentare altri cambiamenti
 importanti, come aumenti delle dimensioni;
-non è possibile constatare altri gravi danni fisici che potrebbero essere
-provocati dalla stuoia;
+non è possibile constatare altri danni fisici che potrebbero essere provocati dalla stuoia;
 non è possibile constatare comportamenti anomali che potrebbero essere
 provocati dalla stuoia.
 
@@ -296,8 +299,9 @@ a. Una calotta di acciaio (r = 120 mm) che viene compressa con una forza di
 2000 N contro la stuoia nuova deve poter penetrare di 10 mm o più
 profondamente nel materiale.
 b. Dopo una pressione prolungata con uno zoccolo artificiale di vacca,
-viene ripetuto il test conforme all’esigenza descritta al numero 2a. In
-questo caso la calotta di acciaio deve poter penetrare di 8 mm o più profondamente nella stuoia.
+viene ripetuto il test conformemente all’esigenza descritta al numero 2a.
+In questo caso la calotta di acciaio deve poter penetrare di 8 mm o più
+profondamente nella stuoia
 
 5
 
@@ -638,7 +642,7 @@ delle aperture; nonché
 
 il numero massimo di animali ammessi.
 
-Nuovo testo giusta il n. II dell'O del DFE del 15 dic. 2004 (RU 2004 5445).
+Nuovo testo giusta il n. II dell’O del DFE del 15 dic. 2004 (RU 2004 5445).
 
 Sistemi di stabulazione particolarmente rispettosi degli animali
 

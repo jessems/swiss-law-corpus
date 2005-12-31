@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/30"
 title: "Ordonnance du DFE du 7 décembre 1998 sur les systèmes de stabulation particulièrement respectueux des animaux (Ordonnance SST)"
 short: "SST"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/30/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-30-20050101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/30/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-30-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ respectueux des animaux
 910.132.4
 
 (Ordonnance SST)
-du 7 décembre 1998 (Etat le 28 décembre 2004)
+du 7 décembre 1998 (Etat le 13 décembre 2005)
 
 Le Département fédéral de l’économie,
 vu les art. 59, al. 4, et 60, al. 2 et 3, de l’ordonnance du 7 décembre 1998
@@ -59,13 +59,13 @@ RO 1999 266
 1
 RS 910.13
 2
-Abrogé par le ch. I de l'O du DFE du 15 déc. 2004 (RO 2004 5445).
+Abrogé par le ch. I de l’O du DFE du 15 déc. 2004 (RO 2004 5445).
 3
-Nouvelle teneur selon le ch. I de l'O du DFE du 15 déc. 2004 (RO 2004 5445).
+Nouvelle teneur selon le ch. I de l’O du DFE du 15 déc. 2004 (RO 2004 5445).
 4
-Nouvelle teneur selon le ch. I de l'O du DFE du 15 déc. 2004 (RO 2004 5445).
+Nouvelle teneur selon le ch. I de l’O du DFE du 15 déc. 2004 (RO 2004 5445).
 5
-Abrogés par le ch. I de l'O du DFE du 15 déc. 2004 (RO 2004 5445).
+Abrogés par le ch. I de l’O du DFE du 15 déc. 2004 (RO 2004 5445).
 
 1
 
@@ -147,7 +147,7 @@ b.
 
 se révèle impossible par manque de place.
 
-Abrogé par le ch. I de l'O du DFE du 15 déc. 2004 (RO 2004 5445).
+Abrogé par le ch. I de l’O du DFE du 15 déc. 2004 (RO 2004 5445).
 
 Systèmes de stabulation particulièrement respectueux des animaux
 
@@ -218,7 +218,10 @@ Annexe 19
 
 Autres exigences en matière d’aires de stabulation, exigences
 spécifiques pour la garde ainsi que dispositions liées au contrôle
-1 Bovins
+1
+
+Bovins
+
 Animaux
 
 Dispositions spéciales
@@ -229,8 +232,8 @@ Toutes les catégories Les animaux doivent:
 sans litière.
 Aire de repos: matelas de paille ou couche équivalente pour
 l’animal, sans perforation.
-Si des couches souples sont utilisées chez des bovins femelles,
-les conditions figurant ci-dessous sont déterminantes.
+Si des couches souples sont utilisées, les conditions figurant
+ci-dessous sont déterminantes.
 Aire d’alimentation et abreuvoirs: sol muni d’un revêtement
 en dur, avec ou sans perforation.
 Contrôle des couches souples dans l’étable
@@ -240,66 +243,65 @@ produit dans l’étable concernée ainsi que la date de l’installation et le 
 d’autorisation OVF de la couche souple.
 Les exigences SST en matière de couche souple sont considérées comme étant
 remplies:
-–
-
-lorsque le produit concerné a passé avec succès le FokusTest «Bovins SST»
-de la Deutsche Landwirtschafts-Gesellschaft, au cours duquel les exigences
-figurant aux points 1 et 2 ont été examinées; ou
-
-–
-
-lorsque l’agriculteur prouve au moyen d’un rapport établi par un institut de
-recherche accrédité selon EN ISO 17025 que les exigences visées aux points
-1a à 1e sont satisfaites dans son étable.
-
-Exigences auxquelles doivent satisfaire les couches souples:
-1.
-
-Santé des animaux
-L’examen de 100 vaches au moins, gardées dans 3 exploitations au moins ne
-doit pas révéler:
 
 9
 
 4
 
-Nouvelle teneur selon le ch. II de l’O du DFE du 15 déc. 2004 (RO 2004 5445).
+–
+
+lorsque le produit concerné a passé avec succès le FokusTest «Bovins SST»
+de la Deutsche Landwirtschafts-Gesellschaft, soit pour les bovins femelles
+soit pour les bovins mâles, selon l’emploi envisagé, au cours duquel les exigences figurant aux points 1 et 2 ont été examinées, ou
+
+–
+
+lorsque l’agriculteur prouve au moyen d’un rapport établi par un institut de
+recherche accrédité selon EN ISO 17025 que les exigences visées aux
+points 1a à 1e sont satisfaites dans son étable.
+
+Nouvelle teneur selon le ch. II de l’O du DFE du 15 déc. 2004 (RO 2004 5445). Mise à
+jour selon le ch. I de l’O du DFE du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5523).
 
 Systèmes de stabulation particulièrement respectueux des animaux
 
-a.
-b.
-c.
-d.
-e.
-2.
-
 910.132.4
 
-plus de 25 % de blessures ouvertes ou de croûtes au niveau du tarse
+Exigences auxquelles doivent satisfaire les couches souples:
+1.
+
+Santé des animaux
+L’examen de 100 animaux au moins, gardés dans 3 exploitations au moins
+ne doit pas révéler:
+a. plus de 25 % de blessures ouvertes ou de croûtes au niveau du tarse
 (jarret);
-plus de 8 % de blessures ouvertes ou de croûtes au niveau du tarse, présentant un diamètre de plus de 2 cm;
-plus de 1 % de tarses présentant une grave altération telle qu’une augmentation de la circonférence;
-d’autres dommages corporels graves qui pourraient être dus à la couche
+b. plus de 8 % de blessures ouvertes ou de croûtes au niveau du tarse, présentant un diamètre de plus de 2 cm;
+c. plus de 1 % de tarses présentant une grave altération telle qu’une augmentation de la circonférence;
+d. d’autres dommages corporels graves qui pourraient être dus à la couche
 souple;
-d’anomalies du comportement qui pourrait être causées par la couche
+e. d’anomalies du comportement qui pourraient être causées par la couche
 souple.
+
+2.
 
 Aptitude à la déformation et élasticité
 a. Une calotte d’acier (r = 120 mm), appliquée au moyen d’une pression
-de 2000 N exercée contre la couche souple à l’état neuf doit pouvoir
-pénétrer 10 mm ou plus dans le matériau.
+de 2000 N exercée contre la couche souple à l’état neuf, doit pouvoir
+pénétrer d’au moins 10 mm dans le matériau.
 b. Après l’application prolongée d’une pièce simulant le sabot d’une
 vache, le test visé au point 2a est répété. La calotte d’acier doit alors
-pouvoir pénétrer 8 mm ou plus dans la couche souple.
+pouvoir pénétrer d’au moins 8 mm dans la couche souple.
 
 5
 
 910.132.4
 
+2
+
 Agriculture
 
-2 Autres animaux consommant des fourrages grossiers
+Autres animaux consommant des fourrages grossiers
 Animaux
 
 Dispositions spéciales
@@ -328,8 +330,8 @@ accessible en permanence compte pour 100 %.
 Les animaux doivent être gardés librement, en groupes. Les lapins
 mâles destinés à la reproduction peuvent être gardés dans des
 compartiments individuels.
-Chaque compartiment hébergeant un groupe de reproduction (au
-max. un lapin mâle destiné à la reproduction par groupe) doit:
+Chaque compartiment hébergeant un groupe de reproduction
+(au max. un lapin mâle destiné à la reproduction par groupe) doit:
 – présenter une surface d’au moins 1,6 m2 par lapine (nid inclus);
 – être structuré;
 – être recouvert de litière à raison de 1/3 au moins, de manière que
@@ -352,9 +354,12 @@ les animaux puissent satisfaire leur besoin normal de gratter.
 
 Systèmes de stabulation particulièrement respectueux des animaux
 
+3
+
 910.132.4
 
-3 Porcins
+Porcins
+
 Animaux
 
 Dispositions spéciales
@@ -400,9 +405,12 @@ librement dans les box de mise bas.
 
 910.132.4
 
+4
+
 Agriculture
 
-4 Volaille de rente
+Volaille de rente
+
 Animaux
 
 Dispositions spéciales
