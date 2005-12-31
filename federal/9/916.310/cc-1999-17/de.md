@@ -4,8 +4,8 @@ sr: "916.310"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/17"
 title: "Verordnung vom 7. Dezember 1998 über die Tierzucht"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/17/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-17-20040101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/17/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-17-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 916.310
 
-vom 7. Dezember 1998 (Stand am 22. Dezember 2003)
+vom 7. Dezember 1998 (Stand am 13. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 24 Absatz 1, 144 Absatz 2, 145 Absatz 2, 146 und 177
@@ -101,7 +101,8 @@ Tätigkeit genügend gross ist;
 
 h.
 
-in personeller, technischer, organisatorischer und finanzieller Hinsicht Gewähr für eine rationelle Tätigkeit in den geförderten Bereichen bietet;
+in personeller, technischer, organisatorischer und finanzieller Hinsicht
+Gewähr für eine rationelle Tätigkeit in den geförderten Bereichen bietet;
 
 i.
 
@@ -132,10 +133,13 @@ kation, Leistungs- und Qualitätsmerkmale sowie Körperform der Zuchttiere einer
 Rasse oder Zuchtpopulation einzutragen.
 2 Im Herdebuch können neben reinrassigen und rassenkonformen Tieren in getrenn-
 
-ten Abteilungen oder Sektionen auch Kreuzungen sowie Tiere unbekannter Abstammung, die aber die typischen Rassenmerkmale aufweisen, aufgenommen werden.
+ten Abteilungen oder Sektionen auch Kreuzungen sowie Tiere unbekannter
+Abstammung, die aber die typischen Rassenmerkmale aufweisen, aufgenommen
+werden.
 3 Innerhalb einer Abteilung oder Sektion des Herdebuches können die Tiere nach
 
-Qualitätsstufen entsprechend ihrer Abstammung, Identifikation und Leistung getrennt eingetragen werden.
+Qualitätsstufen entsprechend ihrer Abstammung, Identifikation und Leistung
+getrennt eingetragen werden.
 4 Die Bestimmungen über die Herdebuchführung sind in Reglementen festzulegen
 
 und umfassen mindestens:
@@ -258,9 +262,11 @@ Art. 6
 
 Allgemeines
 
-1 Der Bund kann im Rahmen der bewilligten Kredite die in diesem Abschnitt ge-
+1 Der
 
-nannten Massnahmen unterstützen.
+Bund kann im Rahmen der bewilligten Kredite die in diesem Abschnitt
+genannten Massnahmen unterstützen.
+
 2 Die Beiträge des Bundes nach den Artikeln 7–13 (ausgenommen Art. 7 Abs. 4)
 
 werden nur ausbezahlt, wenn die Kantone sich im gleichen Umfang daran beteiligen.
@@ -335,10 +341,12 @@ Art. 8
 Beiträge an die Pferdezucht
 
 1 Der Bundesbeitrag für die Pferdezucht beträgt höchstens 1 100 000 Franken.
-2 Die Bundesbeiträge an die Pferdezuchtorganisationen sind abhängig von der An-
+2 Die
 
-zahl identifizierter und registrierter Fohlen, der Anzahl Leistungsprüfungen und der
-Anzahl durchgeführter Hengstprüfungen.
+Bundesbeiträge an die Pferdezuchtorganisationen sind abhängig von der
+Anzahl identifizierter und registrierter Fohlen, der Anzahl Leistungsprüfungen und
+der Anzahl durchgeführter Hengstprüfungen.
+
 3 Sie betragen höchstens je:
 
 a.
@@ -713,7 +721,8 @@ Landwirtschaft
 m. Abstammung: Herdebuchnummern der Eltern und Grosseltern;
 n.
 
-Ergebnisse der Leistungsprüfungen mit Angabe der auswertenden Stelle sowie die Zuchtwerte des Tieres, seiner Eltern und Grosseltern;
+Ergebnisse der Leistungsprüfungen mit Angabe der auswertenden Stelle
+sowie die Zuchtwerte des Tieres, seiner Eltern und Grosseltern;
 
 o.
 
@@ -765,8 +774,7 @@ andere Merkmale zur Sicherung der Identität);
 
 b.
 
-Informationen zur Kennzeichnung der Produkte, Besamungszeitpunkt, Zeitpunkt der Entnahme, Name und Adresse der Besamungsstation oder des
-ET-Zentrums sowie der Abnehmerin und des Abnehmers.
+Informationen zur Kennzeichnung der Produkte, Besamungszeitpunkt, Zeitpunkt der Entnahme, Name und Adresse der Besamungsstation oder des ETZentrums sowie der Abnehmerin und des Abnehmers.
 
 2 Befinden sich mehrere Embryonen im selben Behälter, so muss dies klar aus der
 Bescheinigung hervorgehen. Ferner müssen alle Embryonen von denselben Elterntieren stammen.
@@ -833,7 +841,8 @@ a.
 11
 12
 
-zur Verbesserung der eigenen Zucht (d.h. Tiere, die im Herdebuch einer anerkannten ausländischen Zuchtorganisation eingetragen sind);
+zur Verbesserung der eigenen Zucht (d.h. Tiere, die im Herdebuch einer
+anerkannten ausländischen Zuchtorganisation eingetragen sind);
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2639).
@@ -945,7 +954,7 @@ Ausfuhrbeiträge
 
 1 Im Rahmen der bewilligten Kredite können an die Ausfuhr von Zuchttieren aller
 
-Gattungen mit ausgewiesener Abstammung zeitlich begrenzt Beiträge geleistet werden.
+Gattungen mit ausgewiesener Abstammung sowie von Nutztieren der Rindviehgattung zeitlich begrenzt Beiträge geleistet werden.18
 2 Das Eidgenössische Volkswirtschaftsdepartement (Departement) legt die maxima-
 
 len Ausfuhrbeiträge nach der Marktlage im Inland und nach den im Ausland erzielbaren Preisen periodisch fest.
@@ -973,23 +982,27 @@ Tier Gebühren erheben; diese müssen durch das Departement genehmigt werden.
 
 probeweise Inspektionen an der Grenze durch.
 
+17
+18
+
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4931).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5565).
+
+13
+
+916.310
+
+Landwirtschaft
+
 6. Kapitel: Schlussbestimmungen
 Art. 30
 
 Vollzug
 
 Das Bundesamt ist mit dem Vollzug beauftragt, soweit das LwG oder diese Verordnung nichts anderes vorsehen.
-17
-
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4931).
-
-13
-
-916.310
 Art. 31
-
-Landwirtschaft
 
 Aufsicht über die Organisationen
 
@@ -1001,7 +1014,7 @@ Art. 32
 
 1 Die Beiträge an die Mast- und Schlachtleistungsprüfungsanstalt Sempach werden
 
-bis zu deren Auflösung, jedoch längstens bis am 31. Dezember 2000 nach der Tierzuchtverordnung vom 28. Januar 199818 ausgerichtet.
+bis zu deren Auflösung, jedoch längstens bis am 31. Dezember 2000 nach der Tierzuchtverordnung vom 28. Januar 199819 ausgerichtet.
 2 Die Beiträge an den Neuaufbau des Herdebuchwesens bei den Schweinen, Schafen
 
 und Ziegen werden bis am 31. Dezember 2000 nach der Tierzuchtverordnung vom
@@ -1009,7 +1022,7 @@ und Ziegen werden bis am 31. Dezember 2000 nach der Tierzuchtverordnung vom
 3 Die
 
 Propagandabeiträge an Zuchtorganisationen werden bis am 31. Dezember
-1999 nach der Viehabsatzverordnung vom 18. Juni 197919 ausgerichtet.
+1999 nach der Viehabsatzverordnung vom 18. Juni 197920 ausgerichtet.
 
 Art. 33
 
@@ -1017,8 +1030,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-18
 19
+20
 
 14
 
