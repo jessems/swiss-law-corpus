@@ -4,8 +4,8 @@ sr: "784.106.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/514_514_514"
 title: "Ordonnance de l'Office fédéral de la communication du 22 décembre 1997 sur les redevances dans le domaine des télécommunications"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/514_514_514/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-514_514_514-20040101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/514_514_514/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-514_514_514-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,12 @@ format: "pdf"
 Ordonnance
 de l’Office fédéral de la communication
 sur les redevances dans le domaine des télécommunications
-du 22 décembre 1997 (Etat le 22 décembre 2003)
+du 22 décembre 1997 (Etat le 29 novembre 2005)
 
 L’Office fédéral de la communication,
-vu l’article 29 de l’ordonnance du 6 octobre 19971 sur les redevances dans le
+vu l’art. 29 de l’ordonnance du 6 octobre 19971 sur les redevances dans le
 domaine des télécommunications (ORDT);
-vu l’article 46 de l’ordonnance du DETEC du 22 décembre 19972 sur les
+vu l’art. 46 de l’ordonnance du DETEC du 22 décembre 19972 sur les
 émoluments dans le domaine des télécommunications,
 arrête:
 Art. 13
@@ -69,21 +69,23 @@ Télécommunications
 Perturbations des télécommunications ou de la radiodiffusion
 
 Lorsqu’un contrôle technique est effectué sur mandat d’un tiers et pour autant qu’ils
-ne doivent pas être supportés par quelqu’un d’autre au sens de l’article 16 de
+ne doivent pas être supportés par quelqu’un d’autre au sens de l’art. 16 de
 l’ordonnance du 6 octobre 19976 sur la gestion des fréquences et les concessions de
 radiocommunication, les frais occasionnés peuvent être mis à la charge du mandant.
 Art. 3
 
 Indications non fournies par le concessionnaire
 
-Lorsque les redevances sont fixées en l’absence d’indications dans les délais prescrits au sens de l’article 3, 1er alinéa, ORDT, le concessionnaire doit payer un émolument pour les frais encourus selon les taux en vigueur de l’Office fédéral du personnel basés sur les coûts complets.
+Lorsque les redevances sont fixées en l’absence d’indications dans les délais prescrits au sens de l’art. 3, al. 1, ORDT, le concessionnaire doit payer un émolument
+pour les frais encourus selon les taux en vigueur de l’Office fédéral du personnel
+basés sur les coûts complets.
 Art. 4
 
 Redevance forfaitaire unique pour les radioamateurs
 
 La redevance forfaitaire unique pour les concessions de radioamateurs limitées à
-trois mois au plus au sens de l’article 22, 2e alinéa, ORDT et de l’article 16, 3e alinéa, de l’ordonnance du DETEC du 22 décembre 1997 sur les émoluments dans le
-domaine des télécommunications s’élève à 50 francs.
+trois mois au plus au sens de l’art. 22, al. 2, ORDT et de l’art. 16, al. 3, de l’ordonnance du DETEC du 22 décembre 1997 sur les émoluments dans le domaine des
+télécommunications s’élève à 50 francs.
 Art. 57
 Art. 6
 
@@ -91,6 +93,14 @@ Examen pour l’obtention du certificat restreint d’opérateur
 pour la navigation de plaisance (Short Range Certificate)8
 
 Les émoluments pour l’examen s’élèvent à:
+
+6
+7
+8
+9
+
+2
+
 a.
 
 90 francs au titre de l’émolument de base;
@@ -112,7 +122,16 @@ e.
 
 35 francs pour la discipline théorique «Remise et enregistrement de messages SMDSM».
 
+RS 784.102.1
+Abrogé par le ch. I de l’O de l’OFCOM du 10 déc. 2003 (RO 2003 4779).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 14 juin 2002 (RO 2002 2128).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1099).
+
+Redevances dans le domaine des télécommunications O de l’OFCOM
+
 Art. 7
+
+784.106.11
 
 Examen pour l’obtention du certificat général d’opérateur
 pour la navigation de plaisance (Long Range Certificate)10
@@ -121,27 +140,7 @@ pour la navigation de plaisance (Long Range Certificate)10
 
 a.
 
-6
-7
-8
-9
-10
-
-2
-
 90 francs au titre de l’émolument de base;
-
-RS 784.102.1
-Abrogé par le ch. I de l’O de l’OFCOM du 10 déc. 2003 (RO 2003 4779).
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 14 juin 2002 (RO 2002 2128).
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1099).
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3034).
-
-Redevances dans le domaine des télécommunications O de l’OFCOM
-
-2
-
-784.106.11
 
 b.
 
@@ -149,49 +148,42 @@ b.
 
 c.
 
-40 francs pour la discipline théorique “Règlements et dispositions”;
+40 francs pour la discipline théorique «Règlements et dispositions»;
 
 d.
 
-35 francs pour la discipline théorique “Procédure SMDSM, établissement
-d’une liaison, gestion des communications”;
+35 francs pour la discipline théorique «Procédure SMDSM, établissement
+d’une liaison, gestion des communications»;
 
 e.
 
-35 francs pour la discipline théorique “Remise et enregistrement de messages SMDSM”.11
+35 francs pour la discipline théorique «Remise et enregistrement de messages SMDSM».11
 
-Les émoluments pour l’examen complémentaire s’élèvent à:
-a.
+2 Les émoluments pour l’examen complémentaire s’élèvent à:
 
-30 francs au titre de l’émolument de base;
-
+a.12 90 francs au titre de l’émolument de base;
 b.
 
 100 francs pour l’examen pratique;
 
-c.12 35 francs pour la discipline théorique «Procédure SMDSM, établissement
+c.13 35 francs pour la discipline théorique «Procédure SMDSM, établissement
 d’une liaison, gestion des communications».
-Art. 813
+Art. 814
 
 Examen pour l’obtention du certificat de radiotéléphoniste OUC
 pour les radiocommunications de la navigation intérieure
 
 L’émolument de base s’élève à 30 francs et l’émolument pour l’examen théorique à
 40 francs.
-Art. 914
+Art. 915
 
 Examen pour l’obtention du certificat de radioamateur novice,
-de radiotéléphoniste ou de radiotélégraphiste pour radioamateurs15
+de radiotéléphoniste ou de radiotélégraphiste pour radioamateurs16
 
 L’émolument de base s’élève à 75 francs et l’émolument par discipline à 20 francs.
-Art. 9a16
-Art. 10
+Art. 9a17
 
-Duplicata
-
-Un émolument de 40 francs est perçu pour l’établissement d’un duplicata du certificat au sens de l’article 12, 1er alinéa, lettres a à f, de l’ordonnance de l’Office fédéral
-de la communication du 9 décembre 199717 sur la gestion des fréquences et les concessions de radiocommunication.
-
+10
 11
 12
 13
@@ -201,6 +193,9 @@ de la communication du 9 décembre 199717 sur la gestion des fréquences et les 
 17
 
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3034).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3034).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 21 nov. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 5147).
 Introduite par le ch. I de l’O de l’OFCOM du 14 juin 2002 (RO 2002 2128).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 14 juin 2002 (RO 2002 2128).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 15 déc. 1998, en vigueur depuis le
@@ -208,20 +203,25 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 15 déc. 1998, en vigueu
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3034).
 Introduit par le ch. I de l’O de l’OFCOM du 14 juin 2002 (RO 2002 2128). Abrogé par le
 ch. I de l’O de l’OFCOM du 10 déc. 2003 (RO 2003 4779).
-RS 784.102.11
 
 3
 
 784.106.11
-Art. 11
+Art. 10
 
 Télécommunications
+
+Duplicata
+
+Un émolument de 40 francs est perçu pour l’établissement d’un duplicata du certificat au sens de l’art. 12, al. 1, let. a à f, de l’ordonnance de l’Office fédéral de la
+communication du 9 décembre 199718 sur la gestion des fréquences et les concessions de radiocommunication.
+Art. 11
 
 Remise de documents imprimés
 
 Pour la remise de documents imprimés qui ne peuvent être commandés à l’Office
-fédéral constructions et de la logistique, diffusion des publications18, l’émolument
-perçu couvre les coûts de production et de diffusion.
+fédéral des constructions et de la logistique, Vente des publications fédérales19,
+l’émolument perçu couvre les coûts de production et de diffusion.
 Art. 12
 
 Entrée en vigueur
@@ -229,7 +229,9 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
 18
+19
 
 4
 
+RS 784.102.11
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
