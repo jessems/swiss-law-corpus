@@ -4,8 +4,8 @@ sr: "732.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1877_1877_1877"
 title: "Ordinanza del 28 novembre 1983 sulla protezione d'emergenza in prossimità degli impianti nucleari"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1877_1877_1877/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1877_1877_1877-20040101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1877_1877_1877/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1877_1877_1877-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -55,7 +55,7 @@ RS 732.0
 n. 1 ]. Vedi ora la LF del 4 ott. 2002 sulla protezione della popolazione e sulla protezione
 civile (RS 520.1).
 3
-Abrogata dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
+Abrogata dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
 
 1
 
@@ -103,12 +103,12 @@ del 31 ott. 198411 sulla Centrale nazionale d’allarme).
 
 2
 
-Abrogati dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
-Abrogato dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
-Abrogato dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
-Abrogata dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
-Abrogato dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
-Abrogate dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
+Abrogati dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
+Abrogato dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
+Abrogato dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
+Abrogata dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
+Abrogato dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
+Abrogate dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
 Nuovo testo giusta l’art. 21 n. 2 dell’O del 15 apr. 1987 concernente l’organizzazione di
 intervento in caso di aumento della radioattività [RU 1987 652].
 [RU 1984 1334, 1986 836, 1987 652 art. 21 n. 3. RU 1991 735 art. 9 cpv. 1]. Ora: O del
@@ -120,37 +120,31 @@ Protezione d'emergenza in prossimità degli impianti nucleari
 
 Art. 1412
 Art. 15
-
-Avvio, diffusione e trasmissione del preallarme e dell’allarme
-
-1 L’esercente di un impianto nucleare è responsabile di dare e diffondere, in tempo
-
-utile, il preallarme e l’allarme nella zona 1.
-2 ... 13
+1 ...13
+2 ...14
 
 Sezione 5: Compiti dei servizi federali
-Art. 1614
+Art. 1615
 
 Compiti dell’OIR e della CENAL
 
 I compiti della CENAL e dell’organizzazione di intervento in caso di aumento della
-radioattività (OIR) si regolano conformemente all’ordinanza del 3 dicembre 199015
-sulla centrale nazionale d’allarme e all’ordinanza del 26 giugno 199116 sull’organizzazione d’intervento in caso di aumento della radioattività.
-Art. 1717
+radioattività (OIR) si regolano conformemente all’ordinanza del 3 dicembre 199016
+sulla centrale nazionale d’allarme e all’ordinanza del 26 giugno 199117 sull’organizzazione d’intervento in caso di aumento della radioattività.
+Art. 1718
 Art. 18
 
 Compiti della Divisione principale della sicurezza degli impianti
 nucleari
 
-1 ...18
+1 ...19
 2 Presta consulenza ai Cantoni e ai Comuni nell’ambito dei propri lavori di pianifi-
 
 cazione e di preparazione delle misure necessarie all’adempimento dei compiti che
 loro incombono.
 3 Coordina, d’intesa con l’OIR, la preparazione dei provvedimenti di protezione.
 
-Essa fruisce dell’appoggio e della consulenza della Commissione federale per la
-protezione atomica e chimica (COPAC).19
+Essa fruisce dell’appoggio e della consulenza della Commissione federale per la protezione atomica e chimica (COPAC).20
 4 Quando la DSN è informata di un preallarme o di un allarme, si accerta che l’eser-
 
 cente dell’impianto nucleare abbia preso le necessarie misure per la protezione del
@@ -164,15 +158,19 @@ personale e dell’ambiente. Essa presta assistenza alla CS nella valutazione de
 17
 18
 19
+20
 
-Abrogato dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
-Abrogato dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
+Abrogato dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme, con effetto dal
+1° gen. 2006 (RS 520.12).
+Abrogato dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
+Abrogato dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
 Nuovo testo giusta l’art. 22 n. 1 dell’O del 26 giu. 1991 concernente l’organizzazione di
 intervento in caso di aumento della radioattività (RS 732.32).
 RS 732.34
 RS 732.32
-Abrogato dall’art. 21 n. 2 dell’O del 15 apr. 1987 concernente l’organizzazione di intervento in caso di aumento della radioattività [RU 1987 652].
-Abrogato dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
+Abrogato dall’art. 21 n. 2 dell’O del 15 apr. 1987 concernente l’organizzazione di
+intervento in caso di aumento della radioattività [RU 1987 652].
+Abrogato dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
 Nuovo testo giusta l’art. 21 n. 2 dell’O del 15 apr. 1987 concernente l’organizzazione di
 intervento in caso di aumento della radioattività [RU 1987 652].
 
@@ -191,28 +189,22 @@ di protezione
 1 I Cantoni con territorio nelle zone 1 o 2 sono responsabili della pianificazione,
 
 preparazione e realizzazione dei provvedimenti di protezione.
-2 e 3 ...20
+2 e 3 ...21
 4 D’intesa con i Comuni essi pianificano le deviazioni del traffico come anche
 l’impiego delle cantine e dei rifugi.
 5 Essi coordinano e controllano i provvedimenti che incombono ai Comuni.
 
-Art. 2021
+Art. 2022
 
-Sezione 7: Compiti dei Comuni
-Art. 21 a 2322
-Art. 24
-
-Allarme della popolazione nella zona 2
-
-Se i Comuni della zona 2 ricevono dal Cantone un avviso d’allarme, devono immediatamente allarmare la popolazione e porre in atto i necessari provvedimenti di
-protezione.
+Sezione 7: ...
+Art. 21 a 2423
+Art. 2424
 
 Sezione 8: Compiti comuni
 Art. 25
 1 Gli esercenti degli impianti nucleari come anche i servizi federali, cantonali e
 
-comunali organizzano l’intervento nel proprio campo di competenza. Essi allestiscono i propri piani in modo che, in caso d’allarme, i necessari provvedimenti
-possano essere attuati tempestivamente.
+comunali organizzano l’intervento nel proprio campo di competenza. Essi allestiscono i propri piani in modo che, in caso d’allarme, i necessari provvedimenti possano essere attuati tempestivamente.
 2 Ad essi spetta il compito di formare il personale e di procedere ad esercitazioni nel
 loro campo di competenza.
 3 L’impiego dei mezzi della protezione civile nell’adempimento dei compiti spettanti
@@ -220,15 +212,18 @@ loro campo di competenza.
 giusta la presente ordinanza ai Cantoni e ai Comuni è disciplinato dalle disposizioni
 della legislazione sulla protezione civile.
 
-20
 21
 22
+23
+24
 
 4
 
-Abrogati dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
-Abrogato dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
-Abrogati dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
+Abrogati dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
+Abrogato dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
+Abrogati dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
+Abrogato dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme, con effetto dal
+1° gen. 2006 (RS 520.12).
 
 Protezione d'emergenza in prossimità degli impianti nucleari
 
@@ -241,10 +236,10 @@ Costi a carico degli esercenti di impianti nucleari
 
 1 Gli esercenti di impianti nucleari devono sopportare i costi seguenti;
 
-a. e b. ...23
-c.24 l’acquisto e l’installazione di mezzi di trasmissione adeguati con i Comuni
+a. e b. ...25
+c.26 l’acquisto e l’installazione di mezzi di trasmissione adeguati con i Comuni
 della zona 1, con la DSN e la CENAL;
-d. e e. ...25
+d. e e. ...27
 f.
 
 acquisto e distribuzione di avvisi e spiegazioni destinati alle autorità e alla
@@ -257,13 +252,13 @@ alla periferia.
 
 h.
 
-...26
+...28
 
-2 e 3 ...27
+2 e 3 ...29
 4 Gli esercenti di centrali nucleari partecipano alla copertura dei costi d’esercizio
 della CENAL e dell’OIR nella misura in cui sono imputabili agli impianti nucleari. Il
 Dipartimento stabilisce la chiave di ripartizione dopo aver consultato il Dipartimento
-federale dell’interno.28
+federale dell’interno.30
 
 Art. 27
 
@@ -284,45 +279,45 @@ c.
 
 assicurazione contro gli infortuni e responsabilità civile dei direttori d’esercizio e dei partecipanti, quando tali persone non sono sufficientemente assicurate altrove.
 
-2 e 3 ...29
+2 e 3 ...31
 
-Art. 2830
+Art. 2832
 
-23
-24
 25
 26
 27
 28
 29
 30
+31
+32
 
-Abrogate dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
+Abrogate dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
 Nuovo testo giusta l’art. 22 n. 1 dell’O del 26 giu. 1991 concernente l’organizzazione di
 intervento in caso di aumento della radioattività (RS 732.32).
-Abrogate dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
-Abrogata dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
-Abrogati dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
+Abrogate dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
+Abrogata dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
+Abrogati dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
 Nuovo testo giusta l’art. 21 n. 2 dell’O del 15 apr. 1987 concernente l’organizzazione di
 intervento in caso di aumento della radioattività [RU 1987 652].
-Abrogati dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
-Abrogato dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
+Abrogati dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
+Abrogato dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
 
 5
 
 732.33
 
-Sezione 10: ...31
+Sezione 10: ...33
 Art. 29
 
 Sezione 11: Entrata in vigore
 Art. 30
 La presente ordinanza entra in vigore il 1° gennaio 1984.
 
-31
+33
 
 6
 
-Abrogata dall'art. 22 cpv. 2 n. 2. dell'O del 5 dic. 2003 sull'allarme (RS 520.12).
+Abrogata dall’art. 22 cpv. 2 n. 2. dell’O del 5 dic. 2003 sull’allarme (RS 520.12).
 
 Energia

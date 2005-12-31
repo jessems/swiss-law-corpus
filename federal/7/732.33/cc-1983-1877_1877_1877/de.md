@@ -4,8 +4,8 @@ sr: "732.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1877_1877_1877"
 title: "Verordnung vom 28. November 1983 über den Notfallschutz in der Umgebung von Kernanlagen (Notfallschutzverordnung)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1877_1877_1877/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1877_1877_1877-20040101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1877_1877_1877/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1877_1877_1877-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -89,8 +89,8 @@ Betreiber einer Kernanlage muss folgende Alarmanlagen beschaffen und
 installieren:
 a.–b. ...9
 c.10 geeignete Übermittlungseinrichtungen von der Kernanlage zu den Gemeinden der Zone 1, zur Hauptabteilung für die Sicherheit der Kernanlagen
-(HSK), den Standortkantonen und der Nationalen Alarmzentrale (NAZ;
-V vom 31. Okt. 198411 über die Nationale Alarmzentrale),
+(HSK), den Standortkantonen und der Nationalen Alarmzentrale (NAZ; V
+vom 31. Okt. 198411 über die Nationale Alarmzentrale),
 
 2 Er arbeitet mit der HSK, den Kantonen und den Gemeinden zusammen.
 4
@@ -127,39 +127,33 @@ Notfallschutzverordnung
 
 Art. 1412
 Art. 15
-
-Auslösung, Verbreitung und Übermittlung der Warnung und Alarme
-
-1 Der Betreiber einer Kernanlage ist verantwortlich für die rechtzeitige Auslösung
-
-und Verbreitung der Warnung und der Alarme in der Zone 1.
-2 ...13
+1 ...13
+2 ...14
 
 5. Abschnitt: Aufgaben der Bundesstellen
-Art. 1614
+Art. 1615
 
 Aufgaben der NAZ und der EOR
 
 Die Aufgaben der NAZ und der Einsatzorganisation bei erhöhter Radioaktivität
-(EOR) richten sich nach der Verordnung vom 3. Dezember 199015 über die Nationale Alarmzentrale und der VEOR16.
-Art. 1717
+(EOR) richten sich nach der Verordnung vom 3. Dezember 199016 über die Nationale Alarmzentrale und der Verordnung vom 26. Juni 199117 über die Einsatzorganisation bei erhöhter Radioaktivität (VEOR).
+Art. 1718
 Art. 18
 
 Aufgaben der Hauptabteilung für die Sicherheit der Kernanlagen
 
-1 ...18
+1 ...19
 2 Sie berät die Kantone und Gemeinden bei der Planung und Vorbereitung ihrer
 
 Aufgaben.
-3 Sie koordiniert zusammen mit der EOR19 die Vorbereitung der Schutzmassnahmen.
+3 Sie koordiniert zusammen mit der EOR20 die Vorbereitung der Schutzmassnahmen.
 
 Sie wird dabei von der Eidgenössischen Kommission für AC-Schutz (KOMAC)
-unterstützt und beraten.20
+unterstützt und beraten.21
 4 Nachdem die HSK eine Warn- oder Alarmmeldung erhalten hat, kontrolliert sie, ob
 
 der Betreiber der Kernanlage die erforderlichen Massnahmen zum Schutz des Personals und der Umgebung getroffen hat. Sie unterstützt die UWZ bei der Beurteilung
 des Störfallverlaufes und der zu erwartenden Folgen.
-
 12
 13
 14
@@ -169,9 +163,12 @@ des Störfallverlaufes und der zu erwartenden Folgen.
 18
 19
 20
+21
 
 Aufgehoben durch Art. 22 Abs. 2 Ziff. 2 der Alarmierungsverordnung vom 5. Dez. 2003
 (SR 520.12).
+Aufgehoben durch Art. 22 Abs. 2 Ziff. 2 der Alarmierungsverordnung vom 5. Dez. 2003,
+mit Wirkung seit 1. Jan. 2006 (SR 520.12).
 Aufgehoben durch Art. 22 Abs. 2 Ziff. 2 der Alarmierungsverordnung vom 5. Dez. 2003
 (SR 520.12).
 Fassung gemäss Art. 22 Ziff. 1 VEOR (SR 732.32).
@@ -200,23 +197,17 @@ Planung, Vorbereitung und Durchführung der Schutzmassnahmen
 1 Die Kantone mit Gebieten in den Zonen 1 oder 2 sind verantwortlich für die Pla-
 
 nung, Vorbereitung und Durchführung der Schutzmassnahmen.
-2–3 ...21
+2–3 ...22
 4 Sie planen zusammen mit den Gemeinden Verkehrsumleitungen und die Benützung
 
 von Keller- und Schutzräumen.
 5 Sie koordinieren und überwachen die Massnahmen der Gemeinden.
 
-Art. 2022
+Art. 2023
 
 7. Abschnitt: Aufgaben der Gemeinden
-Art. 21–2323
-Art. 24
-
-Alarmierung der Bevölkerung in der Zone 2
-
-Nachdem die Gemeinden der Zone 2 von der zuständigen kantonalen Stelle eine
-Alarmmeldung erhalten haben, müssen sie umgehend die Bevölkerung alarmieren
-und die erforderlichen Schutzmassnahmen ergreifen.
+Art. 21–2324
+Art. 2425
 
 8. Abschnitt: Gemeinsame Aufgaben
 Art. 25
@@ -232,9 +223,10 @@ verantwortlich.
 den Kantonen und Gemeinden durch diese Verordnung auferlegt werden, gelten die
 Bestimmungen der Zivilschutzgesetzgebung.
 
-21
 22
 23
+24
+25
 
 4
 
@@ -244,6 +236,8 @@ Aufgehoben durch Art. 22 Abs. 2 Ziff. 2 der Alarmierungsverordnung vom 5. Dez. 2
 (SR 520.12).
 Aufgehoben durch Art. 22 Abs. 2 Ziff. 2 der Alarmierungsverordnung vom 5. Dez. 2003
 (SR 520.12).
+Aufgehoben durch Art. 22 Abs. 2 Ziff. 2 der Alarmierungsverordnung vom 5. Dez. 2003,
+mit Wirkung seit 1. Jan. 2006 (SR 520.12).
 
 Notfallschutzverordnung
 
@@ -256,9 +250,9 @@ Kostentragung durch die Betreiber von Kernanlagen
 
 1 Die Betreiber von Kernanlagen haben die Kosten zu tragen für:
 
-a.–b. ...24
-c.25 die Beschaffung und Einrichtung von geeigneten Übermittlungseinrichtungen zu den Gemeinden der Zone 1, zur HSK und zur NAZ;
-d.–e. ...26
+a.–b. ...26
+c.27 die Beschaffung und Einrichtung von geeigneten Übermittlungseinrichtungen zu den Gemeinden der Zone 1, zur HSK und zur NAZ;
+d.–e. ...28
 f.
 
 die Beschaffung und Verteilung der Informationsschriften und Merkblätter
@@ -271,12 +265,12 @@ Zone 1;
 
 h.
 
-...27
+...29
 
-2–3 ...28
+2–3 ...30
 4 Die Betreiber von Kernanlagen haben sich an den Kosten für den Betrieb der NAZ
 und der EOR zu beteiligen, soweit deren Aufwendungen die Kernanlagen betreffen.
-Das Eidgenössische Verkehrs- und Energiewirtschaftsdepartement legt nach Anhören des Eidgenössischen Departements des Innern den Beteiligungsschlüssel fest.29
+Das Eidgenössische Verkehrs- und Energiewirtschaftsdepartement legt nach Anhören des Eidgenössischen Departements des Innern den Beteiligungsschlüssel fest.31
 
 Art. 27
 
@@ -298,15 +292,15 @@ c.
 Unfall- und Haftpflichtversicherung von Übungsleitern und Übungsteilnehmern, soweit diese Personen nicht bereits anderweitig genügend versichert
 sind.
 
-2–3 ...30
+2–3 ...32
 
-24
-25
 26
 27
 28
 29
 30
+31
+32
 
 Aufgehoben durch Art. 22 Abs. 2 Ziff. 2 der Alarmierungsverordnung vom 5. Dez. 2003
 (SR 520.12).
@@ -328,17 +322,17 @@ Aufgehoben durch Art. 22 Abs. 2 Ziff. 2 der Alarmierungsverordnung vom 5. Dez. 2
 
 Energie
 
-Art. 2831
+Art. 2833
 
-10. Abschnitt:32 ...
+10. Abschnitt:34 ...
 Art. 29
 
 11. Abschnitt: Inkrafttreten
 Art. 30
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
-31
-32
+33
+34
 
 6
 
