@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.800"
 title: "Verordnung über die Aufnahmebedingungen der Gymnasien"
 lang: "de"
-version: "2003-12-14"
-source: "https://www.lexfind.ch/tolv/19378/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/19379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4496"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ die Maturität spätestens in dem Kalenderjahr erreichen können, in welchem sie
 SG 410.100.
 
 1
-1. 1. 2004 66
+1. 1. 2006 72
 
 413.800
 
@@ -119,7 +119,7 @@ Aufnahmeprüfung
 für die prüfungsfreie Aufnahme nach § 11 dieser Verordnung nicht erfüllen, können eine Aufnahmeprüfung absolvieren.
 
 3
-1. 1. 2004 66
+1. 1. 2006 72
 
 413.800
 
@@ -147,11 +147,19 @@ Differenz zwischen einer ungenügenden Note und der Note 4 verstanden.
 Klassenwiederholung
 § 15. Die Übergangsklasse kann nicht wiederholt werden.
 
-v. rechtsmittel
-Rekurs
-§ 16. Gegen Verfügungen, die auf Grund dieser Verordnung von der
-zuständigen Stelle des Erziehungsdepartements oder von der Rektorin
-oder dem Rektor erlassen werden, kann nach den allgemeinen Bestimmungen an die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden; diese bzw. dieser entscheidet endgültig.
+iva. aufnahmen in die sportklassen2)
+§ 15a.3) In die Sportklassen werden auf Antrag Schülerinnen und
+Schüler aufgenommen, welche kumulativ folgende Voraussetzungen
+erfüllen:
+1. Sie erfüllen beim Eintritt in die 1. Klasse des Gymnasiums die schulischen Bedingungen für eine definitive Aufnahme gemäss § 6 dieser
+Verordnung. Bei ausserkantonalen Schülerinnen und Schülern entscheidet die Rektorin oder der Rektor, ob die schulischen Leistungen den Anforderungen genügen.
+
+2)
+
+Abschnitt IVa mit den §§ 15a, 15b und 15c eingefügt durch RRB vom 29. 11.
+2005 (wirksam seit 1. 1. 2006).
+3)
+§ 15a: Siehe Fussnote 2.
 
 4
 
@@ -159,17 +167,57 @@ Aufnahmeverordnung Gymnasien
 
 413.800
 
+2. Sie erfüllen die sportlichen Kriterien, welche vom Rektorat des
+Gymnasiums Bäumlihof in Absprache mit der verantwortlichen
+Stelle für Leistungssportförderung des Sportamts Basel-Stadt festgelegt werden
+oder
+sie weisen einen Leistungsausweis aus dem Bereich Tanz oder Ballett
+vor, der den Anforderungen genügt, die Rektorat und Leistungssportförderung festlegen.
+In Zweifelsfällen entscheidet eine Kommission aus Leistungssportförderung, Sportklassenbetreuerinnen und -betreuern und Schulleitung, ob die sportlichen Kriterien erfüllt sind.
+2
+Schülerinnen und Schüler, die in die Sportklassen aufgenommen
+werden wollen, unterzeichnen die Charta für die Sportklassen und verpflichten sich zur Einhaltung der Leitideen, zur Übernahme der Selbstverantwortung für schulische und sportliche Leistungen und zur Kooperation mit der Betreuerin oder dem Betreuer der Sportklassen.
+3.
+In einer Sportklasse removierte Schülerinnen und Schüler werden
+wie Neueintritte behandelt.
+§ 15b.4) Übersteigt die Zahl der Schülerinnen und Schüler, die die
+Voraussetzungen für den Eintritt in eine Sportklasse erfüllen, die Zahl
+der offenen Plätze, entscheidet die Schulleitung über die Reihenfolge
+der Aufnahme. Sie achtet dabei auf Ausgewogenheit der Sportarten,
+der Geschlechter sowie auf das sportliche und schulische Potenzial.
+§ 15c.5) Bei Nichterfüllung (§ 15a Abs. 1 Ziffer 1 bis 2) oder wiederholter Nichteinhaltung der Aufnahmevoraussetzungen (§ 15a Abs. 2)
+oder der übrigen gesetzlich vorgesehenen Pflichten kann die Schulleitung nach schriftlicher Verwarnung die Versetzung in eine Klasse der
+allgemeinen Richtung anordnen.
+
+4)
+5)
+
+§ 15b: Siehe Fussnote 2.
+§ 15c: Siehe Fussnote 2.
+
+5
+1. 1. 2006 72
+
+413.800
+
+Mittelschulen
+
+v. rechtsmittel
+Rekurs
+§ 16. Gegen Verfügungen, die auf Grund dieser Verordnung von der
+zuständigen Stelle des Erziehungsdepartements oder von der Rektorin
+oder dem Rektor erlassen werden, kann nach den allgemeinen Bestimmungen an die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden; diese bzw. dieser entscheidet endgültig.
+
 vi. schlussbestimmungen
 § 17. Durch diese Verordnung wird die Verordnung über die Aufnahmebedingungen der Gymnasien (Aufnahmeverordnung Gymnasien) vom 9. Mai 2000 aufgehoben.
 2
 Für Schülerinnen und Schüler, welche die WBS I am Ende des Schuljahres 2004/2005 abschliessen, gilt die Verordnung über die Aufnahmebedingungen der Gymnasien (Aufnahmeverordnung Gymnasien) vom
 9. Mai 2000 weiterhin.
 3
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.2)
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.6)
 
-2)
+6)
+
+6
 
 Wirksam seit 14. 12. 2003.
-
-5
-1. 1. 2004 66
