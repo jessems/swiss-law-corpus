@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Bundesgesetz vom 24. März 1995 über die Börsen und den Effektenhandel (Börsengesetz, BEHG)"
 short: "BEHG"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20040701-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 954.1
 
 (Börsengesetz, BEHG)
-vom 24. März 1995 (Stand am 8. Juni 2004)
+vom 24. März 1995 (Stand am 6. Dezember 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis, 31quater, 64 und 64bis der Bundesverfassung1,
@@ -39,7 +39,8 @@ Begriffe
 In diesem Gesetz gelten als:
 a.
 
-Effekten: vereinheitlichte und zum massenweisen Handel geeignete Wertpapiere, nicht verurkundete Rechte mit gleicher Funktion (Wertrechte) und Derivate;
+Effekten: vereinheitlichte und zum massenweisen Handel geeignete Wertpapiere, nicht verurkundete Rechte mit gleicher Funktion (Wertrechte) und
+Derivate;
 
 b.
 
@@ -53,10 +54,6 @@ d.
 
 Effektenhändler: natürliche und juristische Personen und Personengesellschaften, die gewerbsmässig für eigene Rechnung zum kurzfristigen Wiederverkauf oder für Rechnung Dritter Effekten auf dem Sekundärmarkt kaufen und verkaufen, auf dem Primärmarkt öffentlich anbieten oder selbst
 Derivate schaffen und öffentlich anbieten;
-
-e.
-
-öffentliche Kaufangebote: Angebote zum Kauf oder zum Tausch von Aktien, Partizipations- oder Genussscheinen oder von anderen Beteiligungs-
 
 AS 1997 68
 1
@@ -73,7 +70,9 @@ beider Geschlechter.
 
 Kredit
 
-papieren (Beteiligungspapiere), die sich öffentlich an Inhaber von Aktien
+e.
+
+öffentliche Kaufangebote: Angebote zum Kauf oder zum Tausch von Aktien, Partizipations- oder Genussscheinen oder von anderen Beteiligungspapieren (Beteiligungspapiere), die sich öffentlich an Inhaber von Aktien
 oder anderer Beteiligungspapiere von den schweizerischen Gesellschaften
 richten, deren Beteiligungspapiere mindestens teilweise an einer Börse in der
 Schweiz kotiert sind.
@@ -127,10 +126,6 @@ Organisation des Handels
 1 Die Börse erlässt ein Reglement zur Organisation eines leistungsfähigen und trans-
 
 parenten Handels.
-2 Sie
-
-führt ein Journal als chronologische Aufzeichnung über sämtliche bei ihr
-getätigten und über die ihr gemeldeten Geschäfte. Darin erfasst sie namentlich Zeitpunkt, beteiligte Händler, Effekten, Stückzahl oder Nominalwert und Preis der gehandelten Effekten.
 
 2
 
@@ -138,17 +133,25 @@ getätigten und über die ihr gemeldeten Geschäfte. Darin erfasst sie namentlic
 
 Börsengesetz
 
+2 Sie
+
+führt ein Journal als chronologische Aufzeichnung über sämtliche bei ihr
+getätigten und über die ihr gemeldeten Geschäfte. Darin erfasst sie namentlich Zeitpunkt, beteiligte Händler, Effekten, Stückzahl oder Nominalwert und Preis der
+gehandelten Effekten.
+
 3 Sie stellt sicher, dass alle Angaben, die für die Transparenz des Effektenhandels
 
-erforderlich sind, öffentlich bekanntgemacht werden. Dies gilt namentlich für Kursinformationen über die gehandelten Effekten, Angaben über den Umsatz der Effekten im börslichen und ausserbörslichen Handel, sowie die Bezeichnung der Gesellschaften, für welche die Angebotspflicht nach den Artikeln 32 und 52 nicht gilt
-oder der Grenzwert auf über 331/3 Prozent angehoben wurde.
+erforderlich sind, öffentlich bekanntgemacht werden. Dies gilt namentlich für Kursinformationen über die gehandelten Effekten, Angaben über den Umsatz der
+Effekten im börslichen und ausserbörslichen Handel, sowie die Bezeichnung der
+Gesellschaften, für welche die Angebotspflicht nach den Artikeln 32 und 52 nicht
+gilt oder der Grenzwert auf über 331/3 Prozent angehoben wurde.
 Art. 6
 
 Überwachung des Handels
 
-1 Die Börse überwacht die Kursbildung, den Abschluss und die Abwicklung der ge-
+1 Die Börse überwacht die Kursbildung, den Abschluss und die Abwicklung der
 
-tätigten Transaktionen in der Weise, dass die Ausnützung der Kenntnis einer vertraulichen Tatsache, Kursmanipulationen und andere Gesetzesverletzungen aufgedeckt werden können.
+getätigten Transaktionen in der Weise, dass die Ausnützung der Kenntnis einer vertraulichen Tatsache, Kursmanipulationen und andere Gesetzesverletzungen aufgedeckt werden können.
 2 Bei Verdacht auf Gesetzesverletzungen oder sonstige Missstände benachrichtigt
 
 die Börse die Aufsichtsbehörde. Diese ordnet die notwendigen Untersuchungen an.
@@ -181,15 +184,16 @@ der Zulassung eines Effektenhändlers oder der Effektenzulassung sowie bei Aussc
 2 Die Organisationsstruktur, die Verfahrensvorschriften und die Ernennung der Mit-
 
 glieder bedürfen der Genehmigung durch die Aufsichtsbehörde.
-3 Vorbehalten bleibt, nach Durchführung des Beschwerdeverfahrens, die Klage beim
-
-Zivilrichter.
 
 3
 
 954.1
 
 Kredit
+
+3 Vorbehalten bleibt, nach Durchführung des Beschwerdeverfahrens, die Klage beim
+
+Zivilrichter.
 
 3. Abschnitt: Effektenhändler
 Art. 10
@@ -227,47 +231,50 @@ Höhe der Sicherheit für natürliche Personen und Personengesellschaften fest.
 legt die Bewilligungsvoraussetzungen für Effektenhändler fest, die in der
 Schweiz tätig werden wollen, hier aber weder einen Sitz noch eine Zweigniederlassung haben.
 
-5 Bildet ein Effektenhändler Teil einer im Finanzbereich tätigen Gruppe, so kann die
+5 Ist ein Effektenhändler Teil einer Finanzgruppe oder eines Finanzkonglomerates,
 
-Aufsichtsbehörde eine angemessene konsolidierte Aufsicht durch ausländische Aufsichtsbehörden sowie deren Zustimmung zur Geschäftstätigkeit verlangen.
+so gelten die Bewilligungsvoraussetzungen des Bankengesetzes vom 8. November
+19344 über Finanzgruppen und Finanzkonglomerate sinngemäss.5
 6 Verändern sich die Bewilligungsvoraussetzungen nachträglich, so ist für die Wei-
 
 terführung der Geschäftstätigkeit die Genehmigung der Aufsichtsbehörde einzuholen.
 7 Der
 
-Ausdruck Effektenhändler darf in der Firma, in der Bezeichnung des Geschäftszwecks oder in der Geschäftsreklame nur von natürlichen und juristischen
+Ausdruck Effektenhändler darf in der Firma, in der Bezeichnung des
+Geschäftszwecks oder in der Geschäftsreklame nur von natürlichen und juristischen
 Personen und Personengesellschaften verwendet werden, die eine Bewilligung der
 Aufsichtsbehörde als Effektenhändler erhalten haben.
-Art. 10bis 4
-
-Zahlungs- und Effektenabwicklungssysteme
-
-1 Die Aufsichtsbehörde kann den Betreiber eines Systems nach Artikel 19 des Nati-
-
-onalbankgesetzes vom 3. Oktober 20035 dem Börsengesetz unterstellen und ihm
-eine Effektenhandelsbewilligung erteilen.
-2 Sie erteilt die Effektenhandelsbewilligung nur unter der Bedingung, dass sowohl
-
-die Bewilligungsvoraussetzungen dieses Gesetzes als auch die von der Nationalbank
 
 4
 5
 
 4
 
-Eingefügt durch Anhang Ziff. II 6 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
-seit 1. Mai 2004 (SR 951.11).
-SR 951.11
+SR 952.0
+Fassung gemäss Anhang Ziff. II 7 des Versicherungsaufsichtsgesetzes vom
+17. Dez. 2004, in Kraft seit 1. Jan. 2006 (SR 961.01).
 
 954.1
 
 Börsengesetz
 
+Art. 10bis 6
+
+Zahlungs- und Effektenabwicklungssysteme
+
+1 Die Aufsichtsbehörde kann den Betreiber eines Systems nach Artikel 19 des Natio-
+
+nalbankgesetzes vom 3. Oktober 20037 dem Börsengesetz unterstellen und ihm eine
+Effektenhandelsbewilligung erteilen.
+2 Sie erteilt die Effektenhandelsbewilligung nur unter der Bedingung, dass sowohl
+
+die Bewilligungsvoraussetzungen dieses Gesetzes als auch die von der Nationalbank
 festgelegten erweiterten Auskunftspflichten und Mindestanforderungen dauernd
 eingehalten werden.
 3 Sie kann einen Systembetreiber von bestimmten Vorschriften des Gesetzes befrei-
 
-en und Erleichterungen oder Verschärfungen anordnen, um seiner besonderen Geschäftstätigkeit und Risikolage Rechnung zu tragen.
+en und Erleichterungen oder Verschärfungen anordnen, um seiner besonderen
+Geschäftstätigkeit und Risikolage Rechnung zu tragen.
 Art. 11
 
 Verhaltensregeln
@@ -276,28 +283,30 @@ Verhaltensregeln
 
 a.
 
-eine Informationspflicht; er weist sie insbesondere auf die mit einer bestimmten Geschäftsart verbundenen Risiken hin;
+eine Informationspflicht; er weist sie insbesondere auf die mit einer
+bestimmten Geschäftsart verbundenen Risiken hin;
 
 b.
 
 eine Sorgfaltspflicht; er stellt insbesondere sicher, dass die Aufträge seiner
-Kunden bestmöglich erfüllt werden und diese die Abwicklung seiner Geschäfte nachvollziehen können;
+Kunden bestmöglich erfüllt werden und diese die Abwicklung seiner
+Geschäfte nachvollziehen können;
 
 c.
 
 eine Treuepflicht; er stellt insbesondere sicher, dass allfällige Interessenkonflikte seine Kunden nicht benachteiligen.
 
-2 Bei der Erfüllung dieser Pflichten sind die Geschäftserfahrenheit und die fachli-
+2 Bei der Erfüllung dieser Pflichten sind die Geschäftserfahrenheit und die fach-
 
-chen Kenntnisse der Kunden zu berücksichtigen.
+lichen Kenntnisse der Kunden zu berücksichtigen.
 Art. 12
 
 Eigenmittel
 
 1 Der Effektenhändler muss über ausreichende Eigenmittel verfügen.
-2 Der Bundesrat legt den Mindestbetrag an Eigenmitteln fest und berücksichtigt da-
+2 Der Bundesrat legt den Mindestbetrag an Eigenmitteln fest und berücksichtigt
 
-bei die Risiken, die mit der Tätigkeit der Effektenhändler, einschliesslich der Ausserbilanzgeschäfte, verbunden sind. Er bestimmt, inwieweit auch Banken über diesen Mindestbetrag verfügen müssen.
+dabei die Risiken, die mit der Tätigkeit der Effektenhändler, einschliesslich der Ausserbilanzgeschäfte, verbunden sind. Er bestimmt, inwieweit auch Banken über diesen Mindestbetrag verfügen müssen.
 Art. 13
 
 Risikoverteilung
@@ -306,13 +315,25 @@ Risikoverteilung
 2 Der Bundesrat legt die Grenzen und die zur Abdeckung notwendigen Eigenmittel-
 
 zuschläge fest und bestimmt, inwieweit sie auf Banken anwendbar sind.
+
+6
+7
+
+Eingefügt durch Anhang Ziff. II 6 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
+seit 1. Mai 2004 (SR 951.11).
+SR 951.11
+
+5
+
+954.1
 Art. 14
+
+Kredit
 
 Konsolidierung
 
-Der Effektenhändler hat die Vorschriften über Eigenmittel und Risikoverteilung auf
-konsolidierter Basis zu erfüllen, wenn er mit einer oder mit mehreren im Finanzbereich tätigen Gesellschaften eine wirtschaftliche Einheit bildet oder wenn aufgrund
-anderer Umstände anzunehmen ist, dass er rechtlich verpflichtet oder faktisch gezwungen ist, einer solchen Gesellschaft beizustehen.
+Die Vorschriften des Bankengesetzes vom 8. November 19348 über Finanzgruppen
+und Finanzkonglomerate gelten sinngemäss.9
 Art. 15
 
 Journalführungs- und Meldepflichten
@@ -321,15 +342,9 @@ Journalführungs- und Meldepflichten
 
 von ihm getätigten Geschäfte mit allen Angaben auf, die für deren Nachvollzug und
 für die Beaufsichtigung seiner Tätigkeit erforderlich sind.
-5
+2 Er muss die für die Transparenz des Effektenhandels erforderlichen Meldungen
 
-954.1
-
-Kredit
-
-2 Er muss die für die Transparenz des Effektenhandels erforderlichen Meldungen er-
-
-statten.
+erstatten.
 3 Die Aufsichtsbehörde legt fest, welche Informationen wem und in welcher Form
 
 weiterzuleiten sind.
@@ -345,27 +360,44 @@ Rechnungslegung
 1 Der Effektenhändler erstellt eine Jahresrechnung und veröffentlicht sie oder macht
 
 sie der Öffentlichkeit zugänglich.
-2 Die Jahresrechnung ist nach den Vorschriften des Aktienrechtes zu erstellen, so-
+2 Die
 
-weit der Bundesrat keine Abweichungen vorsieht.
+Jahresrechnung ist nach den Vorschriften des Aktienrechtes zu erstellen,
+soweit der Bundesrat keine Abweichungen vorsieht.
+
 3 Der Bundesrat kann detailliertere Gliederungsvorschriften, zusätzliche Angaben im
 
 Anhang, die Erstellung und Veröffentlichung von Zwischenergebnissen und -bilanzen und eine Pflicht zur Erstellung einer Konzernrechnung vorsehen.
 4 Für
 
 Banken gelten die Bestimmungen des Bankengesetzes vom 8. November
-19346.
+193410.
+
 Art. 17
 
 Revision
 
-1 Der Effektenhändler ist verpflichtet, seine Tätigkeit einmal jährlich durch eine an-
+1 Der Effektenhändler ist verpflichtet, seine Tätigkeit einmal jährlich durch eine
 
-erkannte Revisionsstelle prüfen zu lassen. Diese führt auch unangemeldete Zwischenrevisionen durch.
+anerkannte Revisionsstelle prüfen zu lassen. Diese führt auch unangemeldete Zwischenrevisionen durch.
 2 Er muss der Revisionsstelle Einsicht in alle Unterlagen gewähren und alle Auf-
 
 schlüsse erteilen, die sie zur Erfüllung der Prüfungspflicht benötigt.
 3 Der Effektenhändler trägt die Kosten der Revision.
+8
+9
+10
+
+6
+
+SR 952.0
+Fassung gemäss Anhang Ziff. II 7 des Versicherungsaufsichtsgesetzes vom
+17. Dez. 2004, in Kraft seit 1. Jan. 2006 (SR 961.01).
+SR 952.0
+
+954.1
+
+Börsengesetz
 
 Art. 18
 
@@ -373,30 +405,20 @@ Revisionsstelle
 
 1 Mit der Revision können die anerkannten Revisionsstellen für Banken sowie Treu-
 
-handgesellschaften, die von der Aufsichtsbehörde als Revisionsstellen für Effektenhändler anerkannt sind, beauftragt werden. Die Verordnung7 bestimmt die Voraussetzungen der Anerkennung.
+handgesellschaften, die von der Aufsichtsbehörde als Revisionsstellen für Effektenhändler anerkannt sind, beauftragt werden. Die Verordnung11 bestimmt die Voraussetzungen der Anerkennung.
 2 Die anerkannten Revisionsstellen dürfen nicht selber Effektenhändler sein.
 3 Die Revisionsstelle muss von der Geschäftsleitung und der Verwaltung des zu prü-
 
 fenden Effektenhändlers unabhängig sein.
-6
-7
-
-6
-
-SR 952.0
-SR 954.11
-
-954.1
-
-Börsengesetz
-
 Art. 19
 
 Pflichten der Revisionsstelle
 
-1 Die Revisionsstelle prüft, ob der Effektenhändler seine gesetzlichen Pflichten er-
+1 Die
 
-füllt und die Bewilligungsvoraussetzungen sowie die internen Vorschriften einhält.
+Revisionsstelle prüft, ob der Effektenhändler seine gesetzlichen Pflichten
+erfüllt und die Bewilligungsvoraussetzungen sowie die internen Vorschriften einhält.
+
 2 Sie verfasst einen Bericht über das Prüfungsergebnis und stellt ihn dem geprüften
 
 Effektenhändler und der Aufsichtsbehörde zu.
@@ -431,15 +453,25 @@ Art. 20
 
 Meldepflicht
 
-1 Wer direkt, indirekt oder in gemeinsamer Absprache mit Dritten Aktien einer Ge-
+1 Wer direkt, indirekt oder in gemeinsamer Absprache mit Dritten Aktien einer
 
-sellschaft mit Sitz in der Schweiz, deren Beteiligungspapiere mindestens teilweise in
-der Schweiz kotiert sind, für eigene Rechnung erwirbt oder veräussert und dadurch
-den Grenzwert von 5, 10, 20, 331/3, 50 oder 662/3 Prozent der Stimmrechte, ob ausübbar oder nicht, erreicht, unter- oder überschreitet, muss dies der Gesellschaft und
-den Börsen, an denen die Beteiligungspapiere kotiert sind, melden.
+Gesellschaft mit Sitz in der Schweiz, deren Beteiligungspapiere mindestens teilweise
+in der Schweiz kotiert sind, für eigene Rechnung erwirbt oder veräussert und
+dadurch den Grenzwert von 5, 10, 20, 331/3, 50 oder 662/3 Prozent der Stimmrechte,
+ob ausübbar oder nicht, erreicht, unter- oder überschreitet, muss dies der Gesellschaft und den Börsen, an denen die Beteiligungspapiere kotiert sind, melden.
 2 Die Umwandlung von Partizipations- oder Genussscheinen in Aktien und die Aus-
 
 übung von Wandel- oder Erwerbsrechten sind einem Erwerb gleichgestellt.
+11
+
+SR 954.11
+
+7
+
+954.1
+
+Kredit
+
 3 Eine vertraglich oder auf eine andere Weise organisierte Gruppe muss die Melde-
 
 pflicht nach Absatz 1 als Gruppe erfüllen und Meldung erstatten über:
@@ -463,13 +495,6 @@ die Vertretung.
 
 seiner Meldepflicht nicht nachgekommen ist, so teilen sie dies der Aufsichtsbehörde
 mit.
-
-7
-
-954.1
-
-Kredit
-
 5 Die Aufsichtsbehörde erlässt Bestimmungen über den Umfang der Meldepflicht,
 
 die Behandlung von Erwerbsrechten, die Berechnung der Stimmrechte sowie über
@@ -491,19 +516,17 @@ Art. 22
 
 Geltungsbereich
 
-1 Die
+1 Die Bestimmungen des 5. Abschnitts (Art. 22–33) sowie die Artikel 52 und 53
 
-Bestimmungen des 5. Abschnitts (Art. 22–33) sowie die Artikel 52 und 53
 gelten für öffentliche Kaufangebote für Beteiligungen an schweizerischen Gesellschaften, deren Beteiligungspapiere mindestens teilweise an einer Börse in der
 Schweiz kotiert sind (Zielgesellschaften).
-
 2 Die Gesellschaften können vor der Kotierung ihrer Beteiligungspapiere gemäss
 
 Absatz 1 in ihren Statuten festlegen, dass ein Übernehmer nicht zu einem öffentlichen Kaufangebot nach den Artikeln 32 und 52 verpflichtet ist.
 3 Eine Gesellschaft kann jederzeit eine Bestimmung gemäss Absatz 2 in ihre Statu-
 
 ten aufnehmen, sofern dies nicht eine Benachteiligung der Aktionäre im Sinne von
-Artikel 706 des Obligationenrechts8 bewirkt.
+Artikel 706 des Obligationenrechts12 bewirkt.
 Art. 23
 
 Übernahmekommission
@@ -511,6 +534,16 @@ Art. 23
 1 Die Aufsichtsbehörde bestellt nach Anhörung der Börsen eine Kommission für
 
 öffentliche Kaufangebote (Übernahmekommission). Diese Kommission setzt sich
+12
+
+8
+
+SR 220
+
+954.1
+
+Börsengesetz
+
 aus sachverständigen Vertretern der Effektenhändler, der kotierten Gesellschaften
 und der Anleger zusammen. Organisation und Verfahren der Übernahmekommission sind der Aufsichtsbehörde zur Genehmigung zu unterbreiten.
 2 Die Bestimmungen, die nach diesem Gesetz von der Übernahmekommission erlas-
@@ -522,19 +555,7 @@ sen werden, bedürfen der Genehmigung durch die Aufsichtsbehörde.
 öffentliche Kaufangebote im Einzelfall. Sie kann von Anbietern und Zielgesellschaften alle Auskünfte und Unterlagen einfordern. Sie erlässt gegenüber den Beteiligten
 Empfehlungen und kann diese veröffentlichen.
 
-8
-
-8
-
-SR 220
-
-954.1
-
-Börsengesetz
-
-4 Werden ihre Empfehlungen abgelehnt oder missachtet, so meldet sie dies der Auf-
-
-sichtsbehörde. Diese kann eine Verfügung erlassen.
+4 Werden ihre Empfehlungen abgelehnt oder missachtet, so meldet sie dies der Aufsichtsbehörde. Diese kann eine Verfügung erlassen.
 5 Die Börsen tragen die Kosten der Übernahmekommission. Diese kann von den
 
 Anbietern und Zielgesellschaften Gebühren erheben.
@@ -547,8 +568,8 @@ Pflichten des Anbieters
 Prospekt veröffentlichen.
 2 Er muss die Besitzer von Beteiligungspapieren derselben Art gleich behandeln.
 3 Die Pflichten des Anbieters gelten für alle, die mit ihm in gemeinsamer Absprache
-
 handeln.
+
 Art. 25
 
 Prüfung des Angebots
@@ -564,10 +585,12 @@ Art. 26
 Rücktrittsrecht des Verkäufers
 
 Der Verkäufer kann von Verträgen zurücktreten oder bereits abgewickelte Verkäufe
-rückgängig machen, wenn diese auf der Grundlage eines untersagten Angebots abgeschlossen oder getätigt worden sind.
+rückgängig machen, wenn diese auf der Grundlage eines untersagten Angebots
+abgeschlossen oder getätigt worden sind.
 Art. 27
 
-Veröffentlichung des Ergebnisses des Angebots und Fristverlängerung
+Veröffentlichung des Ergebnisses des Angebots und
+Fristverlängerung
 
 1 Der Anbieter muss das Ergebnis des öffentlichen Kaufangebotes nach Ablauf der
 
@@ -575,7 +598,13 @@ Angebotsfrist veröffentlichen.
 2 Werden die Bedingungen des Angebots erfüllt, so muss der Anbieter die Ange-
 
 botsfrist für diejenigen Inhaber von Aktien und anderen Beteiligungspapieren verlängern, die bisher das Angebot nicht angenommen haben.
+
+9
+
+954.1
 Art. 28
+
+Kredit
 
 Zusätzliche Bestimmungen
 
@@ -596,11 +625,6 @@ die Regeln der Lauterkeit für öffentliche Kaufangebote;
 d.
 
 die Prüfung des Angebots durch eine Revisionsstelle oder einen Effektenhändler;
-9
-
-954.1
-
-Kredit
 
 e.
 
@@ -620,9 +644,14 @@ Pflichten der Zielgesellschaften
 Beteiligungspapieren einen Bericht vor, in dem er zum Angebot Stellung nimmt. Die
 von der Zielgesellschaft abgegebenen Informationen müssen wahr und vollständig
 sein. Der Verwaltungsrat der Zielgesellschaft veröffentlicht den Bericht.
-2 Er darf von der Veröffentlichung des Angebots bis zur Veröffentlichung des Er-
+2 Er
 
-gebnisses keine Rechtsgeschäfte beschliessen, mit denen der Aktiv- oder Passivbestand der Gesellschaft in bedeutender Weise verändert würde. Beschlüsse der Generalversammlung unterliegen dieser Beschränkung nicht und dürfen ausgeführt werden unabhängig davon, ob sie vor oder nach der Veröffentlichung des Angebots gefasst wurden.
+darf von der Veröffentlichung des Angebots bis zur Veröffentlichung des
+Ergebnisses keine Rechtsgeschäfte beschliessen, mit denen der Aktiv- oder Passivbestand der Gesellschaft in bedeutender Weise verändert würde. Beschlüsse der
+Generalversammlung unterliegen dieser Beschränkung nicht und dürfen ausgeführt
+werden unabhängig davon, ob sie vor oder nach der Veröffentlichung des Angebots
+gefasst wurden.
+
 3 Die Übernahmekommission erlässt Bestimmungen über den Bericht des Verwal-
 
 tungsrates der Zielgesellschaft und über die Massnahmen, die unzulässigerweise
@@ -634,9 +663,10 @@ Konkurrierende Angebote
 1 Bei konkurrierenden Angeboten müssen die Inhaber von Beteiligungspapieren der
 
 Zielgesellschaft das Angebot frei wählen können.
-2 Die Übernahmekommission erlässt Bestimmungen über die konkurrierenden An-
+2 Die
 
-gebote und deren Auswirkungen auf das erste Angebot.
+Übernahmekommission erlässt Bestimmungen über die konkurrierenden
+Angebote und deren Auswirkungen auf das erste Angebot.
 Art. 31
 
 Meldepflicht
@@ -644,9 +674,17 @@ Meldepflicht
 1 Der Anbieter oder wer direkt, indirekt oder in gemeinsamer Absprache mit Dritten
 
 über eine Beteiligung von mindestens 5 Prozent der Stimmrechte, ob ausübbar oder
-nicht, der Zielgesellschaft oder gegebenenfalls einer andern Gesellschaft, deren Beteiligungspapiere zum Tausch angeboten werden, verfügt, muss von der Veröffentlichung des Angebots bis zum Ablauf der Angebotsfrist der Übernahmekommission
-und den Börsen, an denen die Papiere kotiert sind, jeden Erwerb oder Verkauf von
-Beteiligungspapieren dieser Gesellschaft melden.
+nicht, der Zielgesellschaft oder gegebenenfalls einer andern Gesellschaft, deren
+Beteiligungspapiere zum Tausch angeboten werden, verfügt, muss von der Veröffentlichung des Angebots bis zum Ablauf der Angebotsfrist der Übernahmekommis-
+
+10
+
+954.1
+
+Börsengesetz
+
+sion und den Börsen, an denen die Papiere kotiert sind, jeden Erwerb oder Verkauf
+von Beteiligungspapieren dieser Gesellschaft melden.
 2 Eine vertraglich oder auf eine andere Weise organisierte Gruppe untersteht der
 
 Meldepflicht gemäss Absatz 1 nur als Gruppe.
@@ -656,13 +694,6 @@ Angebots an bis zum Ablauf der Angebotsfrist direkt, indirekt oder in gemeinsame
 Absprache mit Dritten einen gewissen Prozentsatz von Beteiligungspapieren der
 Zielgesellschaft oder einer anderen Gesellschaft, deren Beteiligungspapiere zum
 Tausch angeboten werden, kauft oder verkauft, derselben Pflicht unterstellen.
-
-10
-
-954.1
-
-Börsengesetz
-
 4 Haben die Gesellschaft oder die Börsen Grund zur Annahme, dass ein Inhaber von
 
 Beteiligungspapieren seiner Meldepflicht nicht nachgekommen ist, so teilen sie dies
@@ -674,9 +705,9 @@ Art. 32
 
 Pflicht zur Unterbreitung des Angebots
 
-1 Wer direkt, indirekt oder in gemeinsamer Absprache mit Dritten Beteiligungspa-
+1 Wer direkt, indirekt oder in gemeinsamer Absprache mit Dritten Beteiligungs-
 
-piere erwirbt und damit zusammen mit den Papieren, die er bereits besitzt, den
+papiere erwirbt und damit zusammen mit den Papieren, die er bereits besitzt, den
 Grenzwert von 331/3 Prozent der Stimmrechte einer Zielgesellschaft, ob ausübbar
 oder nicht, überschreitet, muss ein Angebot unterbreiten für alle kotierten Beteiligungspapiere der Gesellschaft. Die Zielgesellschaften können in ihren Statuten den
 Grenzwert bis auf 49 Prozent der Stimmrechte anheben.
@@ -716,6 +747,13 @@ letzten Monaten für Beteiligungspapiere der Zielgesellschaft bezahlt hat.
 5 Hat die Gesellschaft mehrere Arten von Beteiligungspapieren ausgegeben, so müs-
 
 sen die Preise für die verschiedenen Arten von Beteiligungspapieren in einem angemessenen Verhältnis zueinander stehen.
+
+11
+
+954.1
+
+Kredit
+
 6 Die Aufsichtsbehörde erlässt Bestimmungen über die Angebotspflicht. Die Über-
 
 nahmekommission hat ein Antragsrecht.
@@ -729,12 +767,6 @@ Kraftloserklärung der restlichen Beteiligungspapiere
 1 Verfügt der Anbieter nach Ablauf der Angebotsfrist über mehr als 98 Prozent der
 
 Stimmrechte der Zielgesellschaft, so kann er binnen einer Frist von drei Monaten
-11
-
-954.1
-
-Kredit
-
 vom Richter verlangen, die restlichen Beteiligungspapiere für kraftlos zu erklären.
 Der Anbieter muss zu diesem Zweck gegen die Gesellschaft Klage erheben. Die
 restlichen Aktionäre können dem Verfahren beitreten.
@@ -749,8 +781,8 @@ Organisation
 
 Aufsichtsbehörde ist die Eidgenössische Bankenkommission (Aufsichtsbehörde).
 Ihre Organisation richtet sich nach Artikel 23 des Bankengesetzes vom 8. November
-19349.
-Art 34bis 10
+193413.
+Art 34bis 14
 
 Zusammenarbeit mit anderen Aufsichtsbehörden
 und der Schweizerischen Nationalbank
@@ -771,19 +803,28 @@ Aufgaben
 1 Die Aufsichtsbehörde trifft die zum Vollzug des Gesetzes und seiner Ausführungs-
 
 bestimmungen notwendigen Verfügungen und überwacht die Einhaltung der gesetzlichen und reglementarischen Vorschriften.
+
+13
+14
+
+12
+
+SR 952.0
+Eingefügt durch Anhang Ziff. II 6 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
+seit 1. Mai 2004 (SR 951.11).
+
+954.1
+
+Börsengesetz
+
 2 Personen und Gesellschaften, die der Aufsicht unterstehen, müssen der Aufsichts-
 
 behörde alle Auskünfte und Unterlagen geben, die sie zur Erfüllung ihrer Aufgabe
 verlangt. Dieser Pflicht unterstehen ausserdem:
-
-9
-10
-
-12
-
 a.
 
-Personen, die massgebend an einer Börse oder an einem Effektenhändler beteiligt sind;
+Personen, die massgebend an einer Börse oder an einem Effektenhändler
+beteiligt sind;
 
 b.
 
@@ -800,13 +841,6 @@ Anbieter von öffentlichen Kaufangeboten;
 e.
 
 Zielgesellschaften.
-SR 952.0
-Eingefügt durch Anhang Ziff. II 6 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
-seit 1. Mai 2004 (SR 951.11).
-
-954.1
-
-Börsengesetz
 
 3 Erhält die Aufsichtsbehörde Kenntnis von Verletzungen des Gesetzes oder von
 
@@ -821,8 +855,10 @@ droht;
 
 b.
 
-Personen, die als verantwortliche Mitarbeiter eines Effektenhändlers den Effektenhandel betreiben und dieses Gesetz, die Ausführungsvorschriften oder
-die betriebsinternen Vorschriften grob verletzen, die Tätigkeit im Effektenhandel dauernd oder vorübergehend verbieten.
+Personen, die als verantwortliche Mitarbeiter eines Effektenhändlers den
+Effektenhandel betreiben und dieses Gesetz, die Ausführungsvorschriften
+oder die betriebsinternen Vorschriften grob verletzen, die Tätigkeit im
+Effektenhandel dauernd oder vorübergehend verbieten.
 
 4 Wird eine vollstreckbare Verfügung der Aufsichtsbehörde nach vorausgegangener
 
@@ -831,7 +867,8 @@ auf Kosten der säumigen Person oder Gesellschaft gemäss Absatz 2 die angeordne
 Handlung selber vornehmen.
 5 Bei
 
-Widersetzlichkeit gegen vollstreckbare Verfügungen kann die Aufsichtsbehörde diese auch im Schweizerischen Handelsamtsblatt veröffentlichen oder in anderer Form bekanntmachen. Eine solche Massnahme ist zunächst anzudrohen.
+Widersetzlichkeit gegen vollstreckbare Verfügungen kann die Aufsichtsbehörde diese auch im Schweizerischen Handelsamtsblatt veröffentlichen oder in
+anderer Form bekanntmachen. Eine solche Massnahme ist zunächst anzudrohen.
 
 6 Erhält die Aufsichtsbehörde Kenntnis von strafbaren Handlungen, so benachrich-
 
@@ -849,22 +886,9 @@ gung, wenn sie die Voraussetzungen hiefür nicht mehr erfüllen oder ihre gesetz
 und Kommanditgesellschaften die Auflösung und bei Einzelfirmen die Löschung im
 Handelsregister. Die Aufsichtsbehörde bezeichnet den Liquidator und überwacht
 seine Tätigkeit. Bei Effektenhändlern, welche auch dem Bankengesetz vom
-8. November 193411 unterstehen, kann die Aufsichtsbehörde auf die Auflösung
-verzichten, sofern die Bewilligung zur Geschäftstätigkeit als Bank nicht ebenfalls
-entzogen werden muss.
-Art. 36a12
+8. November 193415 unterstehen, kann die Aufsichtsbehörde auf die Auflösung
+15
 
-Anwendung der Bestimmungen über die Bankinsolvenz
-
-Die Artikel 23quater und 25–39 des Bankengesetzes vom 8. November 193413 kommen auch auf die Effektenhändler zur Anwendung.
-
-11
-12
-13
-
-SR 952.0
-Eingefügt durch Ziff. II 2 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004
-2767 2776; BBl 2002 8060).
 SR 952.0
 
 13
@@ -872,6 +896,14 @@ SR 952.0
 954.1
 
 Kredit
+
+verzichten, sofern die Bewilligung zur Geschäftstätigkeit als Bank nicht ebenfalls
+entzogen werden muss.
+Art. 36a16
+
+Anwendung der Bestimmungen über die Bankinsolvenz
+
+Die Artikel 23quater und 25–39 des Bankengesetzes vom 8. November 193417 kommen auch auf die Effektenhändler zur Anwendung.
 
 7. Abschnitt: Verhältnis zum Ausland
 Art. 37
@@ -887,10 +919,19 @@ Amtshilfe
 
 1 Die Aufsichtsbehörde kann zur Durchsetzung dieses Gesetzes ausländische Auf-
 
-sichtsbehörden über Börsen und Effektenhändler um Auskünfte und Unterlagen ersuchen.
+sichtsbehörden über Börsen und Effektenhändler um Auskünfte und Unterlagen
+ersuchen.
 2 Sie darf ausländischen Aufsichtsbehörden über Börsen und Effektenhändler nicht
 
-öffentlich zugängliche Auskünfte und sachbezogene Unterlagen nur übermitteln, sofern diese Behörden:
+öffentlich zugängliche Auskünfte und sachbezogene Unterlagen nur übermitteln,
+sofern diese Behörden:
+
+16
+17
+18
+
+14
+
 a.
 
 solche Informationen ausschliesslich zur direkten Beaufsichtigung der Börsen und des Effektenhandels verwenden;
@@ -903,45 +944,37 @@ c.
 
 diese Informationen nicht ohne vorgängige Zustimmung der schweizerischen Aufsichtsbehörde oder aufgrund einer generellen Ermächtigung in
 einem Staatsvertrag an zuständige Behörden und an Organe, die mit im
-öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind,
-weiterleiten. Die Weiterleitung von Informationen an Strafbehörden ist
-unzulässig, wenn die Rechtshilfe in Strafsachen ausgeschlossen wäre. Die
-Aufsichtsbehörde entscheidet im Einvernehmen mit dem Bundesamt für
-14.
-3 SoweitJustiz
-die von
-der Aufsichtsbehörde zu übermittelnden Informationen einzelne
+öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind, weiterleiten. Die Weiterleitung von Informationen an Strafbehörden ist unzulässig,
+wenn die Rechtshilfe in Strafsachen ausgeschlossen wäre. Die Aufsichtsbehörde entscheidet im Einvernehmen mit dem Bundesamt für Justiz18.
+
+Eingefügt durch Ziff. II 2 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
+(AS 2004 2767 2776; BBl 2002 8060).
+SR 952.0
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+954.1
+
+Börsengesetz
+
+3 Soweit die von der Aufsichtsbehörde zu übermittelnden Informationen einzelne
+
 Kunden von Effektenhändlern betreffen, ist das Verwaltungsverfahrensgesetz vom
-20. Dezember 196815 anwendbar. Die Übermittlung von Informationen über Personen, die offensichtlich nicht in die zu untersuchende Angelegenheit verwickelt sind,
+20. Dezember 196819 anwendbar. Die Übermittlung von Informationen über Personen, die offensichtlich nicht in die zu untersuchende Angelegenheit verwickelt sind,
 ist unzulässig.
-Art. 38a16
+Art. 38a20
 
 Grenzüberschreitende Prüfungen
 
 1 Die Aufsichtsbehörde kann zur Durchsetzung dieses Gesetzes direkte Prüfungen
 
 bei ausländischen Niederlassungen von Börsen und Effektenhändlern, für deren
-
-14
-15
-16
-
-14
-
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
-SR 172.021
-Eingefügt durch Anhang des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999 (AS 1999
-2405 2408; BBl 1998 3847).
-
-Börsengesetz
-
-954.1
-
 konsolidierte Aufsicht sie im Rahmen der Herkunftslandkontrolle verantwortlich ist,
 selber vornehmen oder durch Revisionsstellen vornehmen lassen.
-2 Die Aufsichtsbehörde darf ausländischen Aufsichtsbehörden über Börsen und Ef-
+2 Die
 
-fektenhändler direkte Prüfungen bei schweizerischen Niederlassungen von ausländischen Börsen und Effektenhändlern erlauben, sofern diese Behörden:
+Aufsichtsbehörde darf ausländischen Aufsichtsbehörden über Börsen und
+Effektenhändler direkte Prüfungen bei schweizerischen Niederlassungen von ausländischen Börsen und Effektenhändlern erlauben, sofern diese Behörden:
 a.
 
 für die konsolidierte Aufsicht der geprüften Börsen und Effektenhändler im
@@ -967,13 +1000,18 @@ Rechtshilfe in Strafsachen ausgeschlossen wäre. Die Aufsichtsbehörde entscheid
 
 den, welche für eine konsolidierte Aufsicht über Börsen oder Effektenhändler notwendig sind. Dazu gehören in Bezug auf Effektenhändler insbesondere Angaben
 darüber, ob ein Effektenhändler konzernweit:
+
+19
+20
+
 a.
 
 angemessen organisiert ist;
 
 b.
 
-die in seiner Geschäftstätigkeit enthaltenen Risiken angemessen erfasst, begrenzt und überwacht;
+die in seiner Geschäftstätigkeit enthaltenen Risiken angemessen erfasst,
+begrenzt und überwacht;
 
 c.
 
@@ -982,27 +1020,17 @@ welche Gewähr für eine einwandfreie Geschäftstätigkeit bieten;
 
 d.
 
-Eigenmittel- und Risikoverteilungsvorschriften auf konsolidierter Basis erfüllt; und
+Eigenmittel- und Risikoverteilungsvorschriften auf konsolidierter Basis
+erfüllt; und
 
 e.
 
 seinen Berichterstattungspflichten gegenüber den Aufsichtsbehörden korrekt
 nachkommt.
 
-4 Soweit die ausländischen Aufsichtsbehörden über Börsen und Effektenhändler bei
-
-direkten Prüfungen in der Schweiz Informationen einsehen wollen, welche einzelne
-Kunden von Effektenhändlern betreffen, erhebt die Bankenkommission die Informationen selbst und übermittelt sie den ersuchenden Behörden. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196817. Die
-Übermittlung von Informationen über Personen, welche offensichtlich nicht in die
-zu untersuchende Angelegenheit verwickelt sind, ist unzulässig.
-5 Die Aufsichtsbehörde kann die ausländischen Aufsichtsbehörden über Börsen und
-
-Effektenhändler bei ihren direkten Prüfungen in der Schweiz begleiten oder durch
-eine börsengesetzliche Revisionsstelle begleiten lassen. Die betroffenen Börsen und
-Effektenhändler können eine Begleitung verlangen.
-17
-
 SR 172.021
+Eingefügt durch Anhang des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
+(AS 1999 2405 2408; BBl 1998 3847).
 
 15
 
@@ -1010,6 +1038,17 @@ SR 172.021
 
 Kredit
 
+4 Soweit die ausländischen Aufsichtsbehörden über Börsen und Effektenhändler bei
+
+direkten Prüfungen in der Schweiz Informationen einsehen wollen, welche einzelne
+Kunden von Effektenhändlern betreffen, erhebt die Bankenkommission die Informationen selbst und übermittelt sie den ersuchenden Behörden. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196821. Die
+Übermittlung von Informationen über Personen, welche offensichtlich nicht in die
+zu untersuchende Angelegenheit verwickelt sind, ist unzulässig.
+5 Die Aufsichtsbehörde kann die ausländischen Aufsichtsbehörden über Börsen und
+
+Effektenhändler bei ihren direkten Prüfungen in der Schweiz begleiten oder durch
+eine börsengesetzliche Revisionsstelle begleiten lassen. Die betroffenen Börsen und
+Effektenhändler können eine Begleitung verlangen.
 6 Als Niederlassungen im Sinne dieses Artikels gelten:
 
 a.
@@ -1039,6 +1078,11 @@ Art. 40
 Geschäftsführung ohne Bewilligung
 
 Mit Busse bis zu 200 000 Franken wird bestraft, wer vorsätzlich:
+
+21
+
+16
+
 a.
 
 ohne Bewilligung eine Börse betreibt;
@@ -1046,6 +1090,12 @@ ohne Bewilligung eine Börse betreibt;
 b.
 
 ohne Bewilligung als Effektenhändler tätig ist.
+
+SR 172.021
+
+954.1
+
+Börsengesetz
 
 Art. 41
 
@@ -1060,22 +1110,16 @@ seine qualifizierte Beteiligung an einer kotierten Gesellschaft nicht meldet
 
 b.
 
-als Inhaber einer qualifizierten Beteiligung an einer Zielgesellschaft den Erwerb oder Verkauf von Beteiligungspapieren dieser Gesellschaft nicht meldet (Art. 31).
+als Inhaber einer qualifizierten Beteiligung an einer Zielgesellschaft den
+Erwerb oder Verkauf von Beteiligungspapieren dieser Gesellschaft nicht
+meldet (Art. 31).
 
-2 Die
+2 Die Busse beträgt höchstens das Doppelte des Kauf- oder Verkaufspreises. Sie
 
-Busse beträgt höchstens das Doppelte des Kauf- oder Verkaufspreises. Sie
 wird berechnet aufgrund der Differenz zwischen dem Anteil, über den der Meldepflichtige neu verfügt, und dem letzten von ihm gemeldeten Grenzwert.
-
 3 Wer vorsätzlich oder fahrlässig die ihm in Artikel 15 auferlegten Meldepflichten
+
 verletzt, wird mit Busse bis zu 50 000 Franken bestraft.
-
-16
-
-954.1
-
-Börsengesetz
-
 Art. 42
 
 Pflichtverletzung durch die Zielgesellschaft
@@ -1119,7 +1163,19 @@ Strafverfolgung
 
 1 Für Widerhandlungen im Sinne der Artikel 40, 41 und 42 sind die Bestimmungen
 
-des zweiten Titels des Verwaltungsstrafrechtsgesetzes vom 22. März 197418 anwendbar.
+des zweiten Titels des Verwaltungsstrafrechtsgesetzes vom 22. März 197422
+anwendbar.
+
+22
+
+SR 313.0
+
+17
+
+954.1
+
+Kredit
+
 2 Verfolgung
 
 und Beurteilung obliegen dem Eidgenössischen Finanzdepartement
@@ -1135,28 +1191,19 @@ Art. 45
 Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-
-18
-
-SR 313.0
-
-17
-
-954.1
 Art. 46
-
-Kredit
 
 Änderung des Strafgesetzbuches
 
-Das Strafgesetzbuch19 wird wie folgt geändert:
+Das Strafgesetzbuch23 wird wie folgt geändert:
 Art. 161bis
+
 ...
 Art. 47
 
 Änderung des Bankengesetzes
 
-Das Bankengesetz vom 8. November 193420 wird wie folgt geändert:
+Das Bankengesetz vom 8. November 193424 wird wie folgt geändert:
 Art. 23 Abs. 1, 2, 4, und 5
 ...
 Art. 48
@@ -1183,21 +1230,9 @@ bei der Aufsichtsbehörde zu melden und ihre Reglemente einzureichen.
 2 Die Aufsichtsbehörde entscheidet über die Bewilligung grundsätzlich innert eines
 
 Jahres nach Inkrafttreten des Gesetzes.
-Art. 50
 
-Übergangsbestimmungen für Effektenhändler
-
-1 Bestehende Effektenhändler haben sich innert dreier Monate nach Inkrafttreten des
-
-Gesetzes bei der Aufsichtsbehörde zu melden und innert zweier Jahre nach Inkrafttreten den Anforderungen des Gesetzes zu genügen. Die Aufsichtsbehörde kann
-diese Frist im Einzelfall verlängern oder verkürzen, wenn besondere Verhältnisse
-vorliegen.
-2 Die Aufsichtsbehörde entscheidet über die Bewilligung grundsätzlich innert dreier
-
-Jahre nach Inkrafttreten des Gesetzes.
-
-19
-20
+23
+24
 
 18
 
@@ -1208,6 +1243,17 @@ SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Gesetz.
 
 Börsengesetz
 
+Art. 50
+
+Übergangsbestimmungen für Effektenhändler
+
+1 Bestehende Effektenhändler haben sich innert dreier Monate nach Inkrafttreten des
+
+Gesetzes bei der Aufsichtsbehörde zu melden und innert zweier Jahre nach Inkrafttreten den Anforderungen des Gesetzes zu genügen. Die Aufsichtsbehörde kann
+diese Frist im Einzelfall verlängern oder verkürzen, wenn besondere Verhältnisse
+vorliegen.
+2 Die Aufsichtsbehörde entscheidet über die Bewilligung grundsätzlich innert dreier
+Jahre nach Inkrafttreten des Gesetzes.
 3 Wer am 31. Dezember 1992 als Ausländer oder als ausländisch beherrschte Gesell-
 
 schaft an einer Schweizer Börse zugelassen war, braucht das Erfordernis des Gegenrechts nach Artikel 37 nicht nachzuweisen.
@@ -1217,7 +1263,8 @@ Offenlegung von Beteiligungen an Gesellschaften mit kotierten
 Beteiligungspapieren
 
 Wer bei Inkrafttreten dieses Gesetzes über eine Beteiligung von mindestens
-5 Prozent der Stimmrechte an einer Aktiengesellschaft mit Sitz in der Schweiz, deren Beteiligungspapiere kotiert sind, verfügt, hat der Gesellschaft und den Börsen,
+5 Prozent der Stimmrechte an einer Aktiengesellschaft mit Sitz in der Schweiz,
+deren Beteiligungspapiere kotiert sind, verfügt, hat der Gesellschaft und den Börsen,
 an denen die Beteiligungspapiere kotiert sind, innert dreier Jahre seinen Beteiligungsanteil mitzuteilen.
 Art. 52
 Pflicht zur Unterbreitung eines Angebots
@@ -1259,17 +1306,19 @@ Referendum und Inkrafttreten
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
 Datum des Inkrafttretens:
-1. Februar 199721
 Datum des Inkrafttretens der Art. 2 Bst. e, 20 Abs. 1–4 und 6, 21, 22, 23
 Abs. 3–5, 24–27, 29 Abs. 1 und 2, 30 Abs. 1, 31 Abs. 1–4, 32 Abs. 1–5
 und 7, 33, 35 Abs. 2 Bst. d und e, 41 Abs. 1 Bst. a und b sowie Abs. 2, 42
 und 51–54:
-1. Januar 199822
 
-21
-22
+25
+26
 
 20
 
 BRB vom 2. Dez. 1996 (AS 1997 84)
 Art. 1 der V vom 13. Aug. 1997 (AS 1997 2044)
+
+1. Februar 199725
+
+1. Januar 199826
