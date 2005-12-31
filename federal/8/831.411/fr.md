@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379"
 title: "Ordonnance du 3 octobre 1994 sur l'encouragement à la propriété du logement au moyen de la prévoyance professionnelle (OEPL)"
 short: "OEPL"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20050101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ au moyen de la prévoyance professionnelle
 831.411
 
 (OEPL)
-du 3 octobre 1994 (Etat le 23 novembre 2004)
+du 3 octobre 1994 (Etat le 30 août 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 30c, al. 7, 30f et 97, al. 1, de la loi fédérale du 25 juin 1982
@@ -160,7 +160,6 @@ Paiement
 1 L’institution de prévoyance paie le montant du versement anticipé au plus tard six
 
 mois après que la personne assurée a fait valoir son droit.3
-
 3
 
 2
@@ -222,7 +221,6 @@ montant maximal à concurrence de la prestation de libre passage est limité à 
 2 L’art. 5, al. 4, s’applique par analogie au droit de la personne assurée âgée de plus
 
 de 50 ans de mettre en gage sa prestation de libre passage.
-
 4
 5
 
@@ -345,10 +343,7 @@ Art. 14
 
 Traitement fiscal
 
-1 Les rachats d’années de cotisation peuvent être déduits du revenu imposable dans
-
-la mesure où, ajoutés aux versements anticipés, ils ne dépassent pas les prestations
-de prévoyance maximales prévues par le règlement.
+1 ...7
 2 En cas de remboursement du versement anticipé, le montant des impôts payés est
 
 restitué sans intérêts. Lorsque plusieurs versements anticipés ont été demandés puis
@@ -358,6 +353,9 @@ principe est applicable.
 
 d’adresser une demande écrite à l’autorité qui a prélevé ce montant. L’intéressé doit
 présenter une attestation concernant:
+
+7
+
 a.
 
 le remboursement;
@@ -370,6 +368,9 @@ c.
 
 le montant des impôts payés à la Confédération, au canton et à la commune
 en raison du versement anticipé ou de la réalisation du gage.
+
+Abrogé par le ch. 1 de l’annexe à l’O du 10 juin 2005, avec effet au 1er janv. 2006
+(RO 2005 4279).
 
 5
 
@@ -429,9 +430,9 @@ Art. 19
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 mai 1986 réglant l’encouragement de la propriété du logement au
-moyen de la prévoyance professionnelle vieillesse7 est abrogée.
+moyen de la prévoyance professionnelle vieillesse8 est abrogée.
 
-7
+8
 
 6
 
@@ -446,7 +447,7 @@ Art. 20
 Modification du droit en vigueur
 
 L’ordonnance du 13 novembre 1985 sur les déductions admises fiscalement pour les
-cotisations versées à des formes reconnues de prévoyance (OPP 3)8 est modifiée
+cotisations versées à des formes reconnues de prévoyance (OPP 3)9 est modifiée
 comme il suit:
 Art. 3, al. 3 à 5
 ...
@@ -458,12 +459,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-Disposition finale de la modification du 27 octobre 20049
+Disposition finale de la modification du 27 octobre 200410
 Les demandes de versement anticipé déposées avant le 1er janvier 2005 sont soumises aux dispositions de l’ancien droit en ce qui concerne la limitation ou le refus
 du versement en cas de découvert.
 
-8
 9
+10
 
 RS 831.461.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
