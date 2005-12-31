@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Loi du 9 octobre 1986 sur le tarif des douanes (LTaD)"
 short: "LTaD"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20050201-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur le tarif des douanes
 632.10
 
 (LTaD)
-du 9 octobre 1986 (Etat le 1er février 2005)
+du 9 octobre 1986 (Etat le 13 décembre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 28 et 29 de la constitution1,
@@ -32,8 +32,7 @@ Etendue de l’assujettissement aux droits
 
 1 Toutes les marchandises importées ou exportées à travers la ligne suisse des doua-
 
-nes doivent être dédouanées conformément au tarif général figurant dans les annexes
-1 et 2.3
+nes doivent être dédouanées conformément au tarif général figurant dans les annexes 1 et 2.3
 2 Sont réservées les exceptions prévues par des traités, par des dispositions spéciales
 
 de lois ou par des ordonnances du Conseil fédéral édictées en vertu de la présente
@@ -47,7 +46,8 @@ Calcul des droits
 de perception sont frappées de droits selon le poids brut.
 2 Le Conseil fédéral édicte des prescriptions en vue d’assurer le dédouanement selon
 
-le poids brut et d’empêcher les abus et les effets inéquitables que ce mode de dédouanement pourrait entraîner.
+le poids brut et d’empêcher les abus et les effets inéquitables que ce mode de
+dédouanement pourrait entraîner.
 3 Lorsque le taux est fixé par 100 kg, le poids déterminant pour le dédouanement est
 
 arrondi dans chaque cas aux 100 g supérieurs.
@@ -84,8 +84,8 @@ Tarif d’usage
 1 Lorsque les intérêts de l’économie suisse l’exigent, le Conseil fédéral peut appli-
 
 quer provisoirement les accords portant sur des droits de douane et mettre provisoirement en vigueur les taux du tarif qui en résultent. Il peut également mettre provisoirement en vigueur les taux du tarif qui résultent d’accords que le Conseil fédéral
-peut appliquer provisoirement selon l’art. 2 de la loi fédérale du 25 juin 19824 sur les
-mesures économiques extérieures.
+peut appliquer provisoirement selon l’art. 2 de la loi fédérale du 25 juin 1982 sur les
+mesures économiques extérieures4.
 2 Le Conseil fédéral est autorisé à abaisser dans la mesure correspondante les taux
 
 qui se révèlent excessifs par rapport aux taux réduits prévus par des traités tarifaires.
@@ -109,10 +109,11 @@ Tarif d’exportation
 1 Les marchandises qui ne figurent pas dans le tarif d’exportation sont exemptes de
 
 droits de sortie.
-2 Si, par suite de circonstances extraordinaires survenues à l’étranger, les taux du ta-
+2 Si, par suite de circonstances extraordinaires survenues à l’étranger, les taux du
 
-rif d’exportation se révèlent insuffisants pour empêcher l’exportation des marchandises énumérées dans ce tarif, le Conseil fédéral peut, aussi longtemps que les circonstances l’exigent, relever ces taux et frapper de droits les marchandises qui figurent
-dans le tarif mais pour lesquelles aucun taux n’est fixé.
+tarif d’exportation se révèlent insuffisants pour empêcher l’exportation des marchandises énumérées dans ce tarif, le Conseil fédéral peut, aussi longtemps que les
+circonstances l’exigent, relever ces taux et frapper de droits les marchandises qui
+figurent dans le tarif mais pour lesquelles aucun taux n’est fixé.
 3 Le Conseil fédéral réduira les taux du tarif d’exportation ou en suspendra l’applica-
 
 tion dans la mesure où la situation de l’approvisionnement du pays ne les justifie
@@ -151,10 +152,11 @@ Art. 7
 
 Conditions extraordinaires dans les relations avec l’étranger
 
-Lorsque les mesures prises à l’étranger ou les conditions extraordinaires qui y règnent influent sur le commerce extérieur de la Suisse au point que des intérêts majeurs de l’économie suisse sont compromis, le Conseil fédéral peut, aussi longtemps
-que les circonstances l’exigent, modifier les taux entrant en ligne de compte, frapper
-de droits les marchandises qui en sont exemptes ou prendre toute autre mesure qui
-lui paraît opportune.
+Lorsque les mesures prises à l’étranger ou les conditions extraordinaires qui y
+règnent influent sur le commerce extérieur de la Suisse au point que des intérêts
+majeurs de l’économie suisse sont compromis, le Conseil fédéral peut, aussi longtemps que les circonstances l’exigent, modifier les taux entrant en ligne de compte,
+frapper de droits les marchandises qui en sont exemptes ou prendre toute autre
+mesure qui lui paraît opportune.
 
 Section 47 8 Statistique du commerce extérieur
 Art. 89
@@ -170,8 +172,8 @@ Modifications dans le contexte du Système harmonisé13
 
 1 Le Conseil fédéral est autorisé à accepter les amendements recommandés par le
 
-Conseil de coopération douanière en vertu de l’art. 16 de la Convention internationale du 14 juin 198314 sur le Système harmonisé de désignation et de codification
-des marchandises et à adapter le tarif général en conséquence.
+Conseil de coopération douanière en vertu de l’art. 16 de la Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification
+des marchandises14 et à adapter le tarif général en conséquence.
 
 7
 8
@@ -228,7 +230,7 @@ indispensables pour fixer le taux du droit.
 peut déléguer cette compétence au Département fédéral de l’économie.18
 4 Sous réserve de l’art. 13, al. 1, let. c et d, de la présente loi, les art. 20 à 22 de la loi
 
-sur l’agriculture19 règlent les principes et compétences suivants:
+du 29 avril 1998 sur l’agriculture19 règlent les principes et compétences suivants:
 
 15
 16
@@ -256,9 +258,10 @@ agricoles prévus à l’art. 4, al. 3, let. c.20
 
 Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er octobre 1997
 (RO 1997 2236 2237; FF 1997 II 1).
-La liste LIX-Suisse-Liechtenstein n’a pas été publiée dans le Recueil officiel. On peut la
-consulter (état au 1er janvier 1996) ou s’en procurer un tiré à part auprès de
-l’Administration fédérale des douanes (Direction générale des douanes, Division principale Tarif douanier, 3003 Berne, fax 031/322 78 72).
+La liste LIX-Suisse-Liechtenstein n’a pas été publiée dans le Recueil officiel.
+On peut la consulter (état au 1er janvier 1996) ou s’en procurer un tiré à part
+auprès de l’Administration fédérale des douanes (Direction générale des douanes,
+Division principale Tarif douanier, 3003 Berne, fax 031/322 78 72).
 Introduite par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995
 (RO 1995 1826 1828; FF 1994 IV 995).
 Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 29 avril 1998 sur l’agriculture,
@@ -319,7 +322,8 @@ temps sont nouvellement fixées.
 
 2 L’Assemblée fédérale approuve les accords et décide si les mesures, pour autant
 
-qu’elles ne sont pas déjà abrogées, doivent rester en vigueur, être complétées ou modifiées.
+qu’elles ne sont pas déjà abrogées, doivent rester en vigueur, être complétées ou
+modifiées.
 
 21
 22
@@ -417,14 +421,14 @@ officielles – RS 170.512.1). Pour l’état actuel de ce tarif, voir RO 1987 1
 1993 955 annexe 2004 art. 1, 1994 1430 art. 1 1634 ch. I 9 2785 art. 1, 1995 1829
 art. 1 4932 art. 1 et 2 5366 art. 1, , 1996 3310 art. 1, 1997 2236 2632 art. 1 2633
 art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1,
-2001 2091 art. 1 2409 art. 1 al. 2, 2002 3643, 2003 529 art. 1, 2005 503;
+2001 2091 art. 1 2409 art. 1 al. 2, 2002 3643, 2003 529 art. 1, 2005 503 5447 art. 1;
 RS 641.51 annexe ch. 1, 641.61 annexe 2 ch. 3.
 Le texte de ces modifications peut être consulté auprès de la Direction générale des
 douanes, 3003 Berne. En outre, ces modifications sont reprises dans le tarif général qui
 est disponible sous le lien Internet www.douane.admin.ch.
 Les modifications seront également insérées dans le tarif d’usage (D.3), édité en vertu de
-l’art. 15 al. 2, du présent texte qui sera publié le 1er janv. 2002 par la Direction générale
-des douanes, 3003 Berne, où il pourra être consulté et commandé.
+l’art. 15 al. 2, du présent texte qui sera publié par la Direction générale des douanes,
+3003 Berne, où il pourra être consulté et commandé.
 
 7
 
