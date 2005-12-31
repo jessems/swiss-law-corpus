@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG)"
 short: "LMG"
 lang: "de"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20050301-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 817.0
 
 (Lebensmittelgesetz, LMG)
-vom 9. Oktober 1992 (Stand am 15. Februar 2005)
+vom 9. Oktober 1992 (Stand am 13. Dezember 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 32ter, 64 und 69bis der Bundesverfassung1,2
@@ -498,8 +498,8 @@ können.
 
 13
 
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999. Noch nicht in Kraft (AS 2002 775 776;
-BBl 1999 6128).
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2006
+(AS 2002 775, 2005 5449; BBl 1999 6128).
 
 7
 
@@ -1106,6 +1106,11 @@ Vergehen
 
 1 Mit Gefängnis oder Busse wird bestraft, wer vorsätzlich:
 
+23
+24
+
+16
+
 a.
 
 Nahrungsmittel so herstellt, behandelt, lagert, transportiert oder abgibt, dass
@@ -1132,14 +1137,6 @@ e.
 gesundheitsgefährdende Lebensmittel und Gebrauchsgegenstände ein- oder
 ausführt.
 
-2 Handelt der Täter gewerbsmässig oder aus Gewinnsucht, so ist die Strafe Gefäng-
-
-nis bis zu fünf Jahren oder Busse.
-23
-24
-
-16
-
 Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
 (AS 2002 775 776; BBl 1999 6128).
 Aufgehoben durch Ziff. I des BG vom 18. Juni 2004, mit Wirkung seit 1. März 2005
@@ -1149,6 +1146,9 @@ Lebensmittelgesetz
 
 817.0
 
+2 Handelt der Täter gewerbsmässig oder aus Gewinnsucht, so ist die Strafe Gefäng-
+
+nis bis zu fünf Jahren oder Busse.
 3 Handelt der Täter fahrlässig, ist die Strafe Gefängnis bis zu sechs Monaten oder
 
 Busse.
@@ -1395,6 +1395,9 @@ Art. 39a
 ...
 Art. 47 Abs. 3
 ...
+Art. 70 Abs. 1
+...
+
 33
 34
 35
@@ -1420,8 +1423,6 @@ Lebensmittelgesetz
 
 817.0
 
-Art. 70 Abs. 1
-...
 Art. 71 Abs. 1
 ...
 Art. 73

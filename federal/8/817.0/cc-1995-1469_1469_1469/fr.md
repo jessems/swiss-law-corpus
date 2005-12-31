@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (Loi sur les denrées alimentaires, LDAI)"
 short: "LDAl"
 lang: "fr"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20050301-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les denrées alimentaires et les objets usuels
 817.0
 
 (Loi sur les denrées alimentaires, LDAl)1
-du 9 octobre 1992 (Etat le 15 février 2005)
+du 9 octobre 1992 (Etat le 13 décembre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 32ter, 64 et 69bis de la constitution2,3
@@ -527,8 +527,8 @@ entreposées, distribuées, désignées ou présentées de manière à pouvoir �
 
 15
 
-Introduit par le ch. I de la LF du 8 oct. 1999, pas encore en vigueur (RO 2002 775 776;
-FF 1999 5440).
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2006
+(RO 2002 775, 2005 5449; FF 1999 5440).
 
 7
 
