@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV)"
 short: "StFV"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20050801-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.012
 
 (Störfallverordnung, StFV)
-vom 27. Februar 1991 (Stand am 12. Juli 2005)
+vom 27. Februar 1991 (Stand am 23. August 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 4 und 39 Absatz 1 des Bundesgesetzes vom
@@ -272,12 +272,6 @@ Schädigungen der Bevölkerung oder der Umwelt.
 3 Der Inhaber muss den Kurzbericht ergänzen, wenn sich die Verhältnisse wesent-
 
 lich geändert haben oder relevante neue Erkenntnisse vorliegen.
-Art. 6
-
-Beurteilung des Kurzberichts, Risikoermittlung
-
-1 Die Vollzugsbehörde prüft, ob der Kurzbericht vollständig und richtig ist.
-2 Insbesondere prüft sie:
 
 17
 
@@ -295,7 +289,14 @@ SR 814.912
 
 Störfallverordnung
 
+Art. 6
+
 814.012
+
+Beurteilung des Kurzberichts, Risikoermittlung
+
+1 Die Vollzugsbehörde prüft, ob der Kurzbericht vollständig und richtig ist.
+2 Insbesondere prüft sie:
 
 a.
 
@@ -360,7 +361,6 @@ Information über die Kontrollergebnisse
 
 Die Vollzugsbehörde gibt auf Anfrage die Zusammenfassung der Risikoermittlung
 nach Anhang 4 und den Kontrollbericht bekannt. Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
-
 5
 
 814.012
@@ -706,8 +706,11 @@ die übrigen Stoffe oder Zubereitungen ermittelt der Inhaber die Mengenschwelle 
 
 3 Die Kriterien sind in drei Bereiche zusammengefasst (Ziff. 41: Giftigkeit; Ziff. 42:
 
-Brand- und Explosionseigenschaften; Ziff. 43: Ökotoxizität). Innerhalb eines Bereichs
-darf nur eine Mengenschwelle ermittelt werden, wobei in der Reihenfolge der Kriterien (Buchstaben) vorgegangen werden muss. Ist in einem Bereich die Mengenschwelle bestimmt, so muss zum nächsten Bereich übergegangen werden. Massgebend ist die tiefste der so ermittelten Mengenschwellen.
+Brand- und Explosionseigenschaften; Ziff. 43: Ökotoxizität). Innerhalb eines
+Bereichs darf nur eine Mengenschwelle ermittelt werden, wobei in der Reihenfolge
+der Kriterien (Buchstaben) vorgegangen werden muss. Ist in einem Bereich die
+Mengenschwelle bestimmt, so muss zum nächsten Bereich übergegangen werden.
+Massgebend ist die tiefste der so ermittelten Mengenschwellen.
 4 Die Mengenschwelle für ein Kriterium oder für einen Bereich muss nicht ermittelt
 
 werden, wenn der Inhaber glaubhaft darlegen kann, dass die Daten nur mit unverhältnismässigem Aufwand beschafft werden können.
@@ -716,20 +719,16 @@ werden, wenn der Inhaber glaubhaft darlegen kann, dass die Daten nur mit unverh�
 
 Sonderabfälle
 
-1 Für Sonderabfälle, die in der Tabelle von Ziffer 5 aufgeführt sind, gelten die dort
-
-festgelegten Mengenschwellen.
-2 Der in der Tabelle verwendete Code entspricht dem Kategorien-Code nach Anhang
-
-3 der Verordnung vom 12. November 198634 über den Verkehr mit Sonderabfällen
-
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bezeichnet die Mengenschwellen für Sonderabfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 200534 über den Verkehr mit Abfällen erlassen wurde, als Sonderabfälle bezeichnet sind. Es
+berücksichtigt dabei insbesondere deren:
 33
 
 34
 
 Bereinigt gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes
+(AS 2005 2695) und Anhang 3 Ziff. II 2 der V vom 22. Juni 2005 über den Verkehr mit
+Abfällen, in Kraft seit 1. Jan. 2006 (SR 814.610).
 SR 814.610
 
 11
@@ -739,6 +738,18 @@ SR 814.610
 3
 
 Schutz des ökologischen Gleichgewichts
+
+a.
+
+Giftigkeit;
+
+b.
+
+Brand- und Explosionseigenschaften;
+
+c.
+
+Ökotoxizität.
 
 Stoffe und Zubereitungen mit festgelegten
 Mengenschwellen (Ausnahmeliste)
@@ -1010,6 +1021,10 @@ bis vier Tagen
 3
 4
 
+5
+
+14
+
 MS1 = 20 000 kg
 
 MS1 = 200 000 kg
@@ -1019,209 +1034,18 @@ Mittlere effektive Konzentration der Schwimmunfähigkeit für 50 % der Daphnien
 Die Bestimmungen der Tierschutzgesetzgebung sind zu beachten
 Mittlere letale Konzentration
 
-5
-
-Mengenschwellen für Sonderabfälle
-
-Code
-
-Beschreibung des Sonderabfalls
-
-MS (kg)35
-
-a. Anorganische Abfälle mit gelösten Metallen
-1010
-1011
-1012
-1013
-1014
-1015
-1016
-1020
-
-1052
-
-Saure und chromfreie Abwässer, Bäder, Schlämme
-Säuren, metallfrei oder nur eisenhaltig
-Säuren aus Anodisierung von Leichtmetallegierungen
-Säuren mit Magnesium
-Säuren mit Nichteisenmetallen, ohne Chrom VI
-Batteriesäuren
-Saure Ätz- und Beizbäder, kupferhaltig
-Alkalische, chrom- und cyanidfreie Abwässer, Bäder,
-Schlämme
-Alkalische Anodisierbäder
-Alkalische Bäder mit Nichteisenmetallen, cyanidfrei
-Ammoniakalische Kupferbäder
-Cadmiumcyanidhaltige Abwässer, Bäder, Schlämme
-Cadmiumhaltige, cyanidfreie Abwässer, Bäder, Schlämme
-Saure, chromhaltige Abwässer, Bäder, Schlämme
-Reinigungsbäder für Entwicklungsautomaten,
-mit Dichromat
-Säuren, Chrom VI-haltig
-
-20 000
-200
-
-1060
-
-Säurefreie, chromhaltige Abwässer, Bäder, Schlämme
-
-2 000
-
-1021
-1022
-1023
-1030
-1040
-1050
-1051
-
-35
-
-14
-
-MS(kg) = Mengenschwellen in kg
-
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-200
-200
-2 000
+...
 
 Störfallverordnung
 
-Code
-
-Beschreibung des Sonderabfalls
-
-1061
-1062
-1070
-1071
-1081
-1082
-1083
-
-Metallhydroxidschlämme mit Chrom VI
-Chromhaltige Gerbereischlämme
-Cyanidhaltige Abwässer, Bäder, Schlämme
-Cyanidhaltige Metallhydroxidschlämme
-Quecksilberhaltige Abwässer, Bäder, Schlämme
-Arsenhaltige Abwässer, Bäder, Schlämme
-Selenhaltige Abwässer, Bäder, Schlämme
-
 814.012
+Anhang 1.235
+(Art. 1 und 5)
 
-MS (kg)35
+35
 
-200
-2 000
-200
-200
-20 000
-20 000
-20 000
-
-b. Lösungsmittel und lösungsmittelhaltige Abfälle
-1210
-1211
-1212
-1220
-1221
-1222
-1230
-1250
-1260
-
-Halogenierte Lösungsmittel (Chlorgehalt > 2%)
-Chlorhaltige, leichtentzündliche Lösungsmittelgemische,
-auch stark verschmutzt
-Chlorhaltige, nicht leichtentzündliche Lösungsmittelgemische, auch stark verschmutzt
-Schwach halogenierte Lösungsmittel (Chlorgehalt ≤ 2%)
-Nicht od. schwach halogenierte Lösungsmittel
-(Chlorgehalt ≤ 1%)
-Chlorfreie Lösungsmittelgemische, auch stark verschmutzt
-Wässrige, mit halogenierten Lösungsmitteln verunreinigte
-Abfälle
-Nicht wässrige, halogenierte Destillationsrückstände aus der
-Aufbereitung von Lösungsmitteln
-Nicht wässrige, nicht halogenierte Destillationsrückstände
-aus der Aufbereitung von Lösungsmitteln
-
-2 000
-2 000
-2 000
-20 000
-20 000
-20 000
-20 000
-2000
-20 000
-
-c. Flüssige, ölige Abfälle
-1410
-1412
-1430
-1432
-1440
-1450
-1460
-1470
-1471
-1472
-1473
-1480
-1491
-1510
-
-36
-37
-
-Ölemulsionen, aus Mineralölen
-Ölemulsionen, nitrithaltig
-Bearbeitungsöle, nicht wassermischbar
-Chlorierte Schneid- und Bearbeitungsöle
-Hydrauliköle
-Chlorierte Isolieröle
-Nicht chlorierte Isolieröle
-Motoren- und Getriebeöle (weniger als 50 ppm PCB36
-enthaltend)
-Schmieröle, enthaltend max. 10 ppm PCB, 0,5% Cl und
-1,0% H2 O
-Ölabscheider- und Benzinabscheiderabfälle
-Tankreinigungs- und Ölschlämme
-Mineralölgemische
-Alkalische Entfettungsbäder
-Öle, PCB oder PCT37 haltig (mehr als 50 ppm PCB
-enthaltend)
-
-200 000
-20 000
-200 000
-2 000
-200 000
-2 000
-200 000
-20 000
-20 000
-20 000
-20 000
-200 000
-200 000
-200
-
-Polychlorierte Biphenyle
-Polychlorierte Terphenyle
+Aufgehoben durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999
+(SR 814.912).
 
 15
 
@@ -1229,223 +1053,10 @@ Polychlorierte Terphenyle
 
 Schutz des ökologischen Gleichgewichts
 
-Code
-
-Beschreibung des Sonderabfalls
-
-1511
-
-PCB- und PCT-haltige Isolieröle (mehr als 50 ppm PCB
-enthaltend)
-
-MS (kg)35
-
-200
-
-d. Mal-, Lack-, Kleb-, Kitt- und Druckabfälle
-1620
-1640
-
-Malerei-, Lack- und Klebstoffabfälle mit organischer Phase
-(mit Lösungsmittel)
-Abfälle von Druckfarben oder von Farbstoffen mit
-organischer Phase (mit Lösungsmittel)
-
-20 000
-20 000
-
-e. Abfälle und Schlämme aus der Herstellung, Zubereitung und Bearbeitung von
-Materialien (Metalle, Glas usw.)
-1711
-1730
-1740
-1741
-
-Schlämme, die Chrom, Kobalt, Kupfer, Molybdän, Nickel,
-andere Schwermetalle oder Beryllium enthalten
-Fette, Fettstoffe, Schmiermittel oder Filmbildner
-anorganischer Herkunft
-Seifen, Fettstoffe, Schmiermittel oder Filmbildner
-pflanzlicher oder tierischer Herkunft
-Speiseöl-, Speisefettabfälle, Abfälle aus Fettabscheidern
-
-20 000
-20 000
-200 000
-200 000
-
-f. Feste anorganische Abfälle von mechanischen oder thermischen Bearbeitungen
-und Behandlungen
-1810
-1830
-1831
-1832
-1840
-1841
-1842
-1843
-1844
-
-Magnesiumhaltige Späne und Teilchen
-Härtesalze und andere feste, cyanidhaltige Härtereiabfälle
-Härtesalz, cyanidhaltig
-Härtereischlamm, cyanidhaltig
-Härtesalze und andere feste, nicht cyanidhaltige Härtereiabfälle
-Warmbadsalze, nitrithaltig, cyanidfrei
-Härtereischlamm, nitrithaltig, cyanidfrei
-Nitritbäder
-Brüniersalzabfälle
-
-2 000
-200
-200
-200
-2 000
-2 000
-2 000
-2 000
-2 000
-
-g. Siede-, Schmelz- und Verbrennungsrückstände
-2031
-2033
-
-Tiegelausbruch und Salzschmelzen, cyanid- oder nitrithaltig
-Leichtmetallkrätze, magnesiumhaltig
-
-2 000
-2 000
-
-h. Abfälle von Synthesen und anderen Verfahren der organischen Chemie
-2230
-2231
-
-Flüssige Destillationsrückstände aus der Synthese
-organischer Produkte
-Feste Destillationsrückstände
-
-2 000
-2 000
-
-i. Feste anorganische Abfälle von chemischen Behandlungen
-2630
-2650
-2660
-
-16
-
-Feste anorganische Salzrückstände, cyanidhaltig
-Verbrauchte Katalysatoren aus chemischen Prozessen
-Schwefelrückstände
-
-200
-200
-200 000
-
-Störfallverordnung
-
-Code
-
-Beschreibung des Sonderabfalls
-
-814.012
-
-MS (kg)35
-
-k. Abfälle der Abwasserreinigung und der Wasseraufbereitung
-2810
-2811
-2820
-2821
-2871
-2880
-2890
-
-Entwässerte Metallhydroxidschlämme (mit Cyanid oder
-Chrom VI)
-Metallhydroxidschlämme, stichfest, frei von Cyanid und
-Chrom VI
-Nichtentwässerte Metallhydroxidschlämme (mit Cyanid
-oder Chrom VI)
-Metallhydroxidschlämme, nicht stichfest, frei von Cyanid
-und Chrom VI
-Säureteer
-Schlämme der Gaswaschung
-Schlämme der Entkarbonisierung
-
-200
-20 000
-200
-20 000
-20 000
-20 000
-20 000
-
-l. Verunreinigte Materialien und Geräte
-3061
-3063
-
-Geräte, die PCB38 enthalten
-PCB-haltige Schlämme
-
-200
-200
-
-m. Fehlchargen, Ausschusswaren sowie verbrauchte Waren, Geräte und Stoffe
-3230
-3240
-3241
-3251
-3252
-3253
-3262
-
-38
-
-Sprengstoffabfälle und Abfälle mit explosiven Eigenschaften
-Pestizidrückstände
-Pflanzenschutzmittel, einschliesslich Herbizide und Wachstumsregulatoren
-Holzschutzmittelreste, sofern Kresole oder
-Pentachlorphenol enthaltend
-Schlämme mit organischen Holzschutzmitteln, das heisst
-mit Kresolen oder Pentachlorphenol
-Schlämme mit anorganischen Holzschutzmitteln
-Chemikalienreste unbekannter Zusammensetzung
-
-200
-200
-200
-200
-200
-2 000
-200
-
-Polychlorierte Biphenyle
-
-17
-
-814.012
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 1.239
-(Art. 1 und 5)
-
-39
-
-18
-
-Aufgehoben durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999
-(SR 814.912).
-
-814.012
-
-Störfallverordnung
-
 Anhang 2
 
 Grundsätze beim Treffen allgemeiner Sicherheitsmassnahmen
-Anhang 2.140
+Anhang 2.136
 (Art. 3)
 
 Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
@@ -1453,7 +1064,9 @@ Der Inhaber eines Betriebs mit Stoffen, Zubereitungen oder Sonderabfällen muss
 beim Treffen der allgemeinen Sicherheitsmassnahmen insbesondere die folgenden
 Grundsätze berücksichtigen; er muss:
 
-40
+36
+
+16
 
 a.
 
@@ -1510,16 +1123,11 @@ Bereinigt gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änd
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
 in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
-19
+Störfallverordnung
 
 814.012
 
-Schutz des ökologischen Gleichgewichts
-
 m. genügend und geeignetes Personal einsetzen und es im Hinblick auf die Verhinderung, Begrenzung und Bewältigung von Störfällen ausbilden;
-
-20
-
 n.
 
 den Zutritt zum Betrieb regeln;
@@ -1529,18 +1137,23 @@ o.
 die zur Bewältigung von Störfällen erforderlichen Einsatzmittel bereitstellen
 und sich mit den Ereignisdiensten absprechen.
 
-Störfallverordnung
+17
 
 814.012
-Anhang 2.241
+
+Schutz des ökologischen Gleichgewichts
+
+Anhang 2.237
 (Art. 3)
 
 Betriebe mit Mikroorganismen
 Der Inhaber eines Betriebs, in dem eine Tätigkeit mit gentechnisch veränderten oder
 pathogenen Mikroorganismen durchgeführt wird, muss:
 
-41
-42
+37
+38
+
+18
 
 a.
 
@@ -1554,7 +1167,7 @@ ersetzen;
 c.
 
 die Sicherheitsmassnahmen nach Anhang 4 der Einschliessungsverordnung
-vom 25. August 199942 ergreifen;
+vom 25. August 199938 ergreifen;
 
 d.
 
@@ -1574,20 +1187,14 @@ Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999
 in Kraft seit 1. Nov. 1999 (SR 814.912).
 SR 814.912
 
-21
+Störfallverordnung
 
 814.012
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 2.3
 (Art. 3)
 
 Verkehrswege
 Der Inhaber eines Verkehrswegs muss beim Treffen der allgemeinen Sicherheitsmassnahmen insbesondere die folgenden Grundsätze berücksichtigen; er muss:
-
-22
-
 a.
 
 eine geeignete Linienführung und einen angemessenen Ausbaustandard
@@ -1624,20 +1231,24 @@ h.
 
 zusammen mit den Ereignisdiensten eine Einsatzplanung für Störfälle erarbeiten und auf der Basis dieser Einsatzplanung periodisch Übungen durchführen.
 
+19
+
 814.012
 
-Störfallverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 3
 
 Besondere Sicherheitsmassnahmen
-Anhang 3.143
+Anhang 3.139
 (Art. 4)
 
 Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
 Der Inhaber eines Betriebs mit Stoffen, Zubereitungen oder Sonderabfällen muss:
 
-43
+39
+
+20
 
 a.
 
@@ -1676,22 +1287,17 @@ Bereinigt gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änd
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
 in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
-23
+Störfallverordnung
 
 814.012
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 3.244
+Anhang 3.240
 (Art. 4)
 
 Betriebe mit Mikroorganismen
 Der Inhaber eines Betriebs, in dem eine Tätigkeit mit gentechnisch veränderten oder
 pathogenen Mikroorganismen durchgeführt wird, muss:
 
-44
-
-24
+40
 
 a.
 
@@ -1724,14 +1330,16 @@ geeigneter Weise über die Einsatzplanung und das Verhalten bei einem Störfall 
 Bereinigt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
 in Kraft seit 1. Nov. 1999 (SR 814.912).
 
+21
+
 814.012
 
-Störfallverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 4
 
 Risikoermittlung
-Anhang 4.145
+Anhang 4.141
 (Art. 6)
 
 Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
@@ -1759,7 +1367,9 @@ für die Vollzugsbehörde bereitzuhalten.
 2
 21
 
-45
+41
+
+22
 
 Grunddaten
 Betrieb und Umgebung
@@ -1785,11 +1395,11 @@ Bereinigt gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änd
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
 in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
-25
-
-814.012
+Störfallverordnung
 
 22
+
+814.012
 
 Liste der vorhandenen Stoffe, Zubereitungen oder
 Sonderabfälle pro Untersuchungseinheit
@@ -1869,18 +1479,14 @@ Beschreibung der verwendeten Methoden.
 Gefahrenpotentiale
 –
 
-26
-
-Schutz des ökologischen Gleichgewichts
-
 Übersicht über die wesentlichen Gefahrenpotentiale und deren Charakterisierung.
 
-Störfallverordnung
+23
+
+814.012
 
 33
 331
-
-814.012
 
 Wesentliche Störfallszenarien
 Freisetzungsvorgänge
@@ -1939,6 +1545,10 @@ Einschätzung des vom gesamten Betrieb ausgehenden Risikos.
 
 5
 
+24
+
+Schutz des ökologischen Gleichgewichts
+
 Zusammenfassung der Risikoermittlung
 –
 
@@ -1956,13 +1566,10 @@ Beschreibung der wesentlichen Störfallszenarien,
 
 Einschätzung des vom gesamten Betrieb ausgehenden Risikos.
 
-27
+Störfallverordnung
 
 814.012
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 4.246
+Anhang 4.242
 (Art. 6)
 
 Betriebe mit Mikroorganismen
@@ -2011,30 +1618,32 @@ Angaben zur Umgebung mit Übersichtsplan.
 Tätigkeiten mit Mikroorganismen
 –
 
-46
-47
-
-28
+42
+43
 
 Bezeichnung des Betriebs mit Situationsplan, einschliesslich vorhandener
 Bewilligungen oder Plangenehmigungen,
 
 Risikobewertung nach Artikel 8 der Einschliessungsverordnung vom
-25. August 199947, insbesondere Identität und Eigenschaften der Mikroorganismen sowie Art und Umfang der Tätigkeit:
+25. August 199943, insbesondere Identität und Eigenschaften der Mikroorganismen sowie Art und Umfang der Tätigkeit:
 
 Bereinigt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
 in Kraft seit 1. Nov. 1999 (SR 814.912).
 SR 814.912
 
-Störfallverordnung
+25
+
+814.012
+
+Schutz des ökologischen Gleichgewichts
 
 a.
-b.
 
 die verwendeten Ausgangsorganismen oder gegebenenfalls verwendetes Empfängervektorsystem,
 die Herkunft und beabsichtigte Funktion(en) des genetischen Materials,
 das für die Veränderung in Frage kommt,
 
+b.
 –
 
 Zweck der Verwendung in geschlossenen Systemen,
@@ -2088,7 +1697,7 @@ Sicherheitsmassnahmen
 –
 
 Klasse der Tätigkeit nach der Einschliessungsverordnung vom 25. August
-199948
+199944
 
 –
 
@@ -2109,18 +1718,18 @@ Analyse
 Methoden
 –
 
-48
+44
 
-814.012
+26
 
 Beschreibung der verwendeten Methoden.
 SR 814.912
 
-29
-
-814.012
+Störfallverordnung
 
 32
+
+814.012
 
 Gefahrenpotentiale
 –
@@ -2162,10 +1771,6 @@ Einschätzung des vom Betrieb ausgehenden Risikos.
 
 5
 
-30
-
-Schutz des ökologischen Gleichgewichts
-
 Zusammenfassung der Risikoermittlung
 –
 
@@ -2183,9 +1788,12 @@ Beschreibung der wesentlichen Störfallszenarien,
 
 Einschätzung des vom Betrieb ausgehenden Risikos.
 
-Störfallverordnung
+27
 
 814.012
+
+Schutz des ökologischen Gleichgewichts
+
 Anhang 4.3
 (Art. 6)
 
@@ -2237,6 +1845,8 @@ Angaben zur Umgebung mit Übersichtsplan.
 
 22
 
+28
+
 Verkehrsaufkommen, Verkehrsstruktur
 und Unfallgeschehen
 –
@@ -2251,11 +1861,11 @@ Angaben über Anteil des Transports gefährlicher Güter am gesamten Güterschwe
 
 Angaben über Unfallrate, Unfallschwerpunkte und generelles Unfallgeschehen.
 
-31
-
-814.012
+Störfallverordnung
 
 23
+
+814.012
 
 Sicherheitsmassnahmen
 –
@@ -2318,10 +1928,6 @@ Sicherheitsmassnahmen.
 
 4
 
-32
-
-Schutz des ökologischen Gleichgewichts
-
 Schlussfolgerungen
 –
 
@@ -2331,11 +1937,15 @@ Darlegung des Risikos unter Berücksichtigung der Sicherheitsmassnahmen,
 
 Einschätzung des vom Verkehrsweg ausgehenden Risikos.
 
-Störfallverordnung
+29
+
+814.012
 
 5
 
-814.012
+30
+
+Schutz des ökologischen Gleichgewichts
 
 Zusammenfassung der Risikoermittlung
 –
@@ -2353,11 +1963,3 @@ Beschreibung der wesentlichen Störfallszenarien,
 –
 
 Einschätzung des vom Verkehrsweg ausgehenden Risikos.
-
-33
-
-814.012
-
-34
-
-Schutz des ökologischen Gleichgewichts

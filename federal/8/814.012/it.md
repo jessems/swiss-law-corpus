@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordinanza del 27 febbraio 1991 sulla protezione contro gli incidenti rilevanti (OPIR)"
 short: "OPIR"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20050801-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione contro gli incidenti rilevanti
 814.012
 
 (OPIR)
-del 27 febbraio 1991 (Stato 12 luglio 2005)
+del 27 febbraio 1991 (Stato 23 agosto 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 4 e 39 capoverso 1 della legge federale del
@@ -130,10 +130,10 @@ loro sostanze, i loro preparati, i rifiuti speciali nonché le merci pericolose 
 2
 
 [RU 1983 678. RU 1992 341 art. 7]. Ora: ai sensi dell’O del 18 dic. 1991 (RS 741.272).
-[RU 1985 620, 1989 2482, 1994 3006 art. 36 n. 3, 1995 4425 all. 1 n. II 11 4866, 1997
-422 n. II, 1998 1796 art. 1 n. 18 e art. 6, 1999 751 n. II, 2002 419 1183. RU 2002 4212
-art. 29 cpv. 1]. Vedi ora l’O del 29 nov. 2002 (RS 741.621).
-[RU 1971 1965, 1983 486, 1987 1454, 1990 1356]. Vedi ora: il R del 15 feb. 1994
+[RU 1985 620, 1989 2482, 1994 3006 art. 36 n. 3, 1995 4425 all. 1 n. II 11 4866,
+1997 422 n. II, 1998 1796 art. 1 n. 18 e art. 6, 1999 751 n. II, 2002 419 1183.
+RU 2002 4212 art. 29 cpv. 1]. Vedi ora l’O del 29 nov. 2002 (RS 741.621).
+[RU 1971 1965, 1983 486, 1987 1454, 1990 1356]. Vedi ora: il R del 29 nov. 2001
 (ADNR) (RS 747.224.141).
 Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
@@ -199,13 +199,7 @@ seche, suscettibili di provocare un incidente rilevante, nonché degli intervent
 3 Nella messa in opera delle misure occorre tener conto segnatamente dei principi
 
 enunciati nell’allegato 2.
-Art. 4
 
-Misure particolari di sicurezza per le aziende
-
-Se, considerati la natura dell’azienda, il potenziale dei pericoli e quanto esiste nelle
-vicinanze dell’azienda, il detentore deve assumere per certo di dover eseguire
-un’analisi dei rischi oppure se questa gli è imposta dall’articolo 6, egli è tenuto a
 17
 
 Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
@@ -215,9 +209,15 @@ ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimic
 3
 
 814.012
+Art. 4
 
 Protezione dell'equilibrio ecologico
 
+Misure particolari di sicurezza per le aziende
+
+Se, considerati la natura dell’azienda, il potenziale dei pericoli e quanto esiste nelle
+vicinanze dell’azienda, il detentore deve assumere per certo di dover eseguire
+un’analisi dei rischi oppure se questa gli è imposta dall’articolo 6, egli è tenuto a
 mettere in opera, oltre alle misure generali di sicurezza, anche le misure particolari di
 sicurezza fissate nell’allegato 3.
 Art. 5
@@ -274,12 +274,6 @@ popolazione o all’ambiente.
 3 Il detentore è tenuto a completare il rapporto qualora le condizioni si siano modifi-
 
 cate in modo sostanziale o qualora egli sia in possesso di nuove conoscenze di rilievo.
-Art. 6
-
-Valutazione del rapporto, analisi dei rischi
-
-1 L’autorità esecutiva controlla che il rapporto sia completo e corretto.
-
 18
 
 19
@@ -296,8 +290,13 @@ RS 814.912
 
 Incidenti rilevanti
 
+Art. 6
+
 814.012
 
+Valutazione del rapporto, analisi dei rischi
+
+1 L’autorità esecutiva controlla che il rapporto sia completo e corretto.
 2 Essa controlla in particolare che:
 
 a.
@@ -609,13 +608,16 @@ Art. 101 cpv. 2 lett. e
 27
 28
 29
+
 30
 
 La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Introdotto dal n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato, in vigore dal
 1° nov. 1999 (RS 814.912).
-Nuovo testo giusta il n. II 8 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Nuovo testo giusta il n. II 8 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 RS 832.30. La modificazione qui appresso è inserita nell’O menzionata.
 
 9
@@ -717,33 +719,39 @@ stabiliti.
 per un settore, se riesce a dimostrare in modo credibile che i dati possono essere
 acquisiti soltanto con un impegno sproporzionato.
 
-22
-
-Rifiuti speciali
-
-1 Per i rifiuti speciali che figurano nella tabella del numero 5 valgono i quantitativi
-
-soglia ivi fissati.
-2 Il codice impiegato nella tabella corrisponde al codice della categoria secondo
-
-l’allegato 3 dell’ordinanza del 12 novembre 198635 sul traffico dei rifiuti speciali.
-
 34
 
-35
-
 Aggiornato dal n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
-in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
-1° ago. 2005 (RU 2005 2695).
-RS 814.610
+in relazione con l’entrata in vigore della legge sui prodotti chimici (RU 2005 2695) e dal
+n. II 2 dell’all. 3 dell’O del 22 giu. 2005 sul traffico di rifiuti, in vigore dal 1° gen. 2006
+(RS 814.610).
 
 11
 
 814.012
 
-3
+22
 
 Protezione dell'equilibrio ecologico
+
+Rifiuti speciali
+
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) stabilisce i quantitativi soglia per i rifiuti speciali designati come tali
+nell’elenco dei rifiuti emanato secondo l’articolo 2 dell’ordinanza del 22 giugno
+200535 sul traffico di rifiuti. Tiene segnatamente conto della loro:
+a.
+
+tossicità;
+
+b.
+
+infiammabilità ed esplosività;
+
+c.
+
+ecotossicità.
+
+3
 
 Sostanze e preparati per i quali è stato fissato
 il quantitativo soglia (elenco delle eccezioni)
@@ -797,23 +805,11 @@ Metilsocianato
 17
 18
 19
-20
-21
-22
-23
-24
-1
-2
+35
 
 12
 
-Policlorodibenzo-furano, calcolato in equivalenti
-TCDD
-Policlorodibenzo-diossina (ivi compresi
-TCDD), calcolato in equivalenti TCDD
-1,3-Propansultone
-Dicloruro di zolfo
-Idrogeno
+RS 814.610
 
 N. CAS1
 
@@ -852,26 +848,50 @@ QS (kg)2
 
 1
 150
+
+814.012
+
+Incidenti rilevanti
+
+N.
+
+Designazione della sostanza
+
+20
+
+Policlorodibenzo-furano, calcolato in equivalenti
+TCDD
+Policlorodibenzo-diossina (ivi compresi
+TCDD), calcolato in equivalenti TCDD
+1,3-Propansultone
+Dicloruro di zolfo
+Idrogeno
+
+21
+22
+23
+24
+1
+2
+
+4
+41
+
+QS (kg)2
+
 1
 
 1120-71-4
 10545-99-0
 1333-74-0
 
-Numero d’identificazione di una sostanza secondo il Chemical Abstract System
-QS(kg) = quantitativo soglia in kg
-
 1
 1
 1 000
 5 000
 
-814.012
-
-Incidenti rilevanti
-
-4
-41
+Numero d’identificazione di una sostanza secondo il Chemical Abstract System
+QS(kg) = quantitativo soglia in kg
 
 Criteri per determinare i quantitativi soglia
 Tossicità
@@ -895,7 +915,7 @@ SDR2
 2
 3
 
-42
+N. CAS1
 
 QS1 = 200 kg
 
@@ -934,9 +954,19 @@ GI3 II
 
 GI3 III
 
+GI3 III
+
 QS = quantitativo soglia
 RS 741.621
 GI = Gruppo d’imballaggio
+
+13
+
+814.012
+
+42
+
+Protezione dell'equilibrio ecologico
 
 Infiammabilità ed esplosività
 
@@ -956,7 +986,7 @@ SDR3
 3
 4
 
-GI3 III
+43
 
 QS1 = 2000 kg
 
@@ -985,14 +1015,6 @@ QS = quantitativo soglia
 Istituto di sicurezza
 RS 741.621
 Gruppo d’imballaggio
-
-13
-
-814.012
-
-43
-
-Protezione dell'equilibrio ecologico
 
 Ecotossicità
 
@@ -1027,412 +1049,26 @@ Vanno osservate le disposizioni della legislazione sulla protezione degli animal
 Concentrazione letale media.
 
 5
-Codice
 
-Quantitativi soglia per i rifiuti speciali
-Descrizione del rifiuto speciale
-
-QS(kg)a
-
-a. Rifiuti inorganici con metalli disciolti
-1010
-1011
-1012
-1013
-1014
-1015
-1016
-1020
-1021
-1022
-1023
-1030
-1040
-1050
-1051
-1052
-1060
-1061
-1062
-1070
 14
 
-Acque reflue, bagni e fanghi acidi ed esenti da cromo
-Acidi esenti da metalli o con solo ferro
-Acidi provenienti dall’anodizzazione di leghe di metalli
-leggeri
-Acidi con magnesio
-Acidi con metalli non ferrosi, senza cromo VI
-Acidi di pile
-Bagni corrosivi e di decapaggio acidi, contenenti rame
-Acque reflue, bagni e fanghi alcalini, esenti da cromo e da
-cianuro
-Bagni d’anodizzazione alcalini
-Bagni alcalini con metalli non ferrosi, esenti da cianuro
-Bagni cuproammoniacali
-Acque reflue, bagni e fanghi contenenti cianuro di cadmio
-Acque reflue, bagni e fanghi contenenti cadmio ed esenti da
-cianuro
-Acque reflue, bagni e fanghi contenenti cromo
-Bagni di pulizia per apparecchi di sviluppo automatico,
-con dicromato
-Acidi contenenti cromo VI
-Acque reflue, bagni e fanghi non acidi contenenti cromo
-Fanghi di idrossidi metallici con cromo VI
-Fanghi di conceria, contenenti cromo
-Acque reflue, bagni e fanghi contenenti cianuro
-
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-200
-200
-2 000
-20 000
-200
-2 000
-200
-2 000
-200
+...
 
 Incidenti rilevanti
 
-Codice
-
-Descrizione del rifiuto speciale
-
-1071
-1081
-1082
-1083
-
-Fanghi di idrossidi metallici contenenti cianuro
-Acque reflue, bagni e fanghi contenenti mercurio
-Acque reflue, bagni e fanghi contenenti arsenico
-Acque reflue, bagni e fanghi contenenti selenio
-
 814.012
+Allegato 1.236
 
-QS(kg)a
+36
 
-200
-20 000
-20 000
-20 000
-
-b. Solventi e rifiuti contenenti solventi
-1210
-1211
-1212
-1220
-1221
-1222
-1230
-1250
-1260
-
-Solventi alogenati (tenore in cloro > 2 %)
-Miscele di solventi facilmente infiammabili, contenenti cloro,
-anche molto sporche
-Miscele di solventi non facilmente infiammabili, contenenti
-cloro, anche molto sporche
-Solventi debolmente alogenati (tenore in cloro ≤ 2 %)
-Solventi non o debolmente alogenati (tenore in cloro ≤ 1 %)
-Miscele di solventi esenti da cloro, anche molto sporche
-Rifiuti acquosi frammisti a solventi alogenati
-Residui di distillazione alogenati, non acquosi, provenienti
-dalla preparazione dei solventi
-Residui di distillazione non alogenati, non acquosi,
-provenienti dalla preparazione dei solventi
-
-200
-200
-200
-2 000
-2 000
-2 000
-20 000
-2 000
-20 000
-
-c. Rifiuti liquidi, oleosi
-1410
-1412
-1430
-1432
-1440
-1450
-1460
-1470
-1471
-1472
-1473
-1480
-1491
-1510
-1511
-
-Emulsioni oleose provenienti da oli minerali
-Emulsioni oleose contenenti nitriti
-Oli di lavorazione, idrorepellenti
-Oli di taglio e di lavorazione contenenti cloro
-Oli idraulici
-Oli isolanti clorurati
-Oli isolanti non clorurati
-Oli per motori e cambi (contenenti meno di 50 ppm di PCBb
-Oli lubrificanti contenenti al mass. 10 ppm PCB, 0,5 % CI
-e 1,0 % H2O
-Rifiuti di separatori d’olio o di benzina
-Fanghi di pulizia dei serbatoi e fanghi oleosi
-Miscele di oli minerali
-Bagni di sgrassaggio alcalini
-Oli contenenti PCB o PCTc (contenenti più di 50 ppm PCB)
-Oli isolanti contenenti PCB o PCT (contenenti più di 50 ppm
-PCB)
-
-200 000
-20 000
-200 000
-2 000
-200 000
-2 000
-200 000
-20 000
-20 000
-20 000
-20 000
-200 000
-200 000
-200
-200
-
-d. Rifiuti di colori, vernici, colle, mastice e rifiuti di stampa
-1620
-1640
-
-Rifiuti di colori, vernici e colle con fase organica
-(con solventi)
-Rifiuti di colori per stampa o di colori con fase organica
-(con solventi)
-
-20 000
-20 000
+Abrogato dal n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato (RS 814.912).
 
 15
 
 814.012
 
-Codice
-
 Protezione dell'equilibrio ecologico
 
-Descrizione del rifiuto speciale
-
-QS(kg)a
-
-e. Rifiuti e fanghi provenienti dalla fabbricazione, preparazione e trattamento
-di materiali (metalli, vetro, ecc.)
-1711
-1730
-1740
-1741
-
-Fanghi contenenti cromo, cobalto, rame, molibdeno, nichel,
-altri metalli pesanti o berillio
-Grassi, sostanze grasse, lubrificanti o prodotti formanti
-pellicole, d’origine inorganica
-Saponi, sostanze grasse, lubrificanti o prodotti formanti
-pellicole, d’origine vegetale o animale
-Rifiuti di oli o grassi commestibili e rifiuti di separatori di
-grasso
-
-20 000
-20 000
-200 000
-200 000
-
-f. Rifiuti inorganici solidi provenienti da lavorazioni o da trattamenti meccanici
-o termici
-1810
-1830
-1831
-1832
-1840
-1841
-1842
-1843
-1844
-
-Trucioli e particelle contenenti magnesio
-Sali di tempera ed altri rifiuti di tempera solidi, contenenti
-cianuro
-Sali di tempera contenenti cianuro
-Fanghi di tempera contenenti cianuro
-Sali di tempera ed altri rifiuti di tempera solidi, non contenenti
-cianuro
-Sali per bagni termici, contenenti nitriti, esenti da cianuro
-Fanghi di tempera, contenenti nitriti, esenti da cianuro
-Bagni di nitriti
-Rifiuti di sali di brunitura
-
-2 000
-200
-200
-200
-2 000
-2 000
-2 000
-2 000
-2 000
-
-g. Residui di bollitura, di fusione e d’incenerimento
-2031
-2033
-
-Resti di crogioli e sali di fusione, contenenti cianuro o nitriti
-Scorie di metalli leggeri contenenti magnesio
-
-2 000
-2 000
-
-h. Rifiuti di sintesi e di altri procedimenti della chimica organica
-2230
-2231
-
-Residui liquidi di distillazione provenienti dalla sintesi di prodotti organici
-Residui solidi di distillazione
-
-2 000
-2 000
-
-i. Rifiuti inorganici solidi provenienti da trattamenti chimici
-2630
-2650
-2660
-
-Residui solidi di sali inorganici, contenenti cianuro
-Catalizzatori usati provenienti da processi chimici
-Residui di zolfo
-
-200
-200
-200 000
-
-k. Residui della depurazione delle acque di rifiuto e del trattamento delle acque
-2810
-2811
-
-16
-
-Fanghi di idrossidi metallici, disidratati, con cianuro o cromo
-VI
-Fanghi di idrossidi metallici, semisolidi, esenti da cianuro e da
-cromo VI
-
-200
-20 000
-
-Incidenti rilevanti
-
-Codice
-
-Descrizione del rifiuto speciale
-
-2820
-
-Fanghi di idrossidi metallici, non disidratati, con cianuro o
-cromo VI
-Fanghi di idrossidi metallici, non semisolidi, esenti da cianuro
-e da cromo VI
-Catrame acido
-Fanghi di lavaggio dei gas
-Fanghi di decarbonizzazione
-
-2821
-2871
-2880
-2890
-
-814.012
-
-QS(kg)a
-
-200
-20 000
-20 000
-20 000
-20 000
-
-l. Materiali e apparecchi sporchi
-3061
-3063
-
-Apparecchi che contengono PCB
-Fanghi contenenti PCB
-
-200
-200
-
-m. Cariche non riuscite, scarti come pure merci, apparecchi e sostanze usati
-3230
-3240
-3241
-3251
-3252
-3253
-3262
-a
-b
-c
-
-Rifiuti di esplosivi e rifiuti con proprietà esplosive
-Residui di antiparassitari
-Prodotti fitosanitari, compresi i diserbanti e i regolatori per lo
-sviluppo delle piante
-Resti di prodotti per il trattamento del legno, a patto che
-contengano cresoli o pentaclorofenolo
-Fanghi con prodotti organici per il trattamento del legno,
-ovvero con cresoli o pentaclorofenolo
-Fanghi con prodotti inorganici per il trattamento del legno
-Resti di sostanze chimiche di composizione ignota
-
-200
-200
-200
-200
-200
-2 000
-200
-
-QS(kg) = quantitativo soglia in kg.
-PCB = bifenili policlorurati.
-PCT = terfenili policlorurati.
-
-17
-
-814.012
-
-Protezione dell'equilibrio ecologico
-
-Allegato 1.236
-
-36
-
-18
-
-Abrogato dal n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato (RS 814.912).
-
-Incidenti rilevanti
-
-814.012
 Allegato 2
 
 Principi per prendere le misure generali di sicurezza
@@ -1498,17 +1134,15 @@ disponibili sui processi e metodi ad alto rischio nell’azienda;
 m. impiegare personale idoneo e sufficiente ed istruirlo sulle modalità di prevenzione, di circoscrizione e di lotta contro gli incidenti rilevanti;
 37
 
+16
+
 Aggiornato dal n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
 in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
 1° ago. 2005 (RU 2005 2695).
 
-19
+Incidenti rilevanti
 
 814.012
-
-20
-
-Protezione dell'equilibrio ecologico
 
 n.
 
@@ -1519,9 +1153,12 @@ o.
 tenere pronti i mezzi d’intervento necessari in caso di incidente rilevante e
 concordare le modalità con l’organizzazione di catastrofe.
 
-Incidenti rilevanti
+17
 
 814.012
+
+Protezione dell'equilibrio ecologico
+
 Allegato 2.238
 (art. 3)
 
@@ -1530,6 +1167,8 @@ Il detentore di un’azienda in cui vengono eseguite attività con microrganismi
 
 38
 39
+
+18
 
 a.
 
@@ -1563,21 +1202,15 @@ Nuovo testo giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impieg
 in vigore dal 1° nov. 1999 (RS 814.912).
 RS 814.912
 
-21
+Incidenti rilevanti
 
 814.012
-
-Protezione dell'equilibrio ecologico
-
 Allegato 2.3
 (art. 3)
 
 Vie di comunicazione
 Il detentore di una via di comunicazione deve, nel prendere le misure generali di
 sicurezza, tener conto dei seguenti principi; in particolare deve:
-
-22
-
 a.
 
 scegliere un tracciato idoneo e un tipo di costruzione adeguato e rispettare le
@@ -1620,9 +1253,12 @@ elaborare insieme all’organizzazione di catastrofe un piano d’intervento in
 caso di incidente rilevante e eseguire esercitazioni periodiche sulla base dello
 stesso.
 
-Incidenti rilevanti
+19
 
 814.012
+
+Protezione dell'equilibrio ecologico
+
 Allegato 3
 
 Misure particolari di sicurezza
@@ -1634,6 +1270,8 @@ Aziende con sostanze, preparati o rifiuti speciali
 Il detentore di un’azienda con sostanze, prodotti o rifiuti speciali deve:
 
 40
+
+20
 
 a.
 
@@ -1678,12 +1316,9 @@ Aggiornato dal n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modific
 in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
 1° ago. 2005 (RU 2005 2695).
 
-23
+Incidenti rilevanti
 
 814.012
-
-Protezione dell'equilibrio ecologico
-
 Allegato 3.241
 (art. 4)
 
@@ -1691,8 +1326,6 @@ Aziende con microrganismi
 Il detentore di un’azienda in cui vengono eseguite attività con microrganismi geneticamente modificati o patogeni deve:
 
 41
-
-24
 
 a.
 
@@ -1728,9 +1361,12 @@ essere colpita da un incidente rilevante sul piano d’intervento e sul comporta
 Aggiornato giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato,
 in vigore dal 1° nov. 1999 (RS 814.912).
 
-Incidenti rilevanti
+21
 
 814.012
+
+Protezione dell'equilibrio ecologico
+
 Allegato 4
 
 Analisi dei rischi
@@ -1765,6 +1401,8 @@ devono essere tenuti a disposizione dell’autorità esecutiva.
 
 42
 
+22
+
 Dati di base
 Azienda e adiacenze
 –
@@ -1788,11 +1426,11 @@ Aggiornato dal n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modific
 in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
 1° ago. 2005 (RU 2005 2695).
 
-25
-
-814.012
+Incidenti rilevanti
 
 22
+
+814.012
 
 Elenco dei preparati, sostanze o rifiuti speciali presenti
 per unità d’indagine
@@ -1872,18 +1510,14 @@ Descrizione dei metodi impiegati
 Potenziale di pericolo
 –
 
-26
-
-Protezione dell'equilibrio ecologico
-
 Ricapitolazione dei più importanti potenziali di pericolo e loro descrizione
 
-Incidenti rilevanti
+23
+
+814.012
 
 33
 331
-
-814.012
 
 Principali scenari di incidente rilevante
 Emanazioni
@@ -1944,6 +1578,10 @@ Valutazione dei rischi esistenti nell’intera azienda
 Riassunto dell’analisi del rischi
 –
 
+24
+
+Protezione dell'equilibrio ecologico
+
 Descrizione dell’azienda e dei potenziali di pericolo più importanti
 
 –
@@ -1958,12 +1596,9 @@ Descrizione dei principali scenari di incidente rilevante
 
 Valutazione dei rischi esistenti nell’intera azienda
 
-27
+Incidenti rilevanti
 
 814.012
-
-Protezione dell'equilibrio ecologico
-
 Allegato 4.243
 (art. 6)
 
@@ -2013,8 +1648,6 @@ Informazioni sulle adiacenze con piano della situazione
 43
 44
 
-28
-
 Designazione dell’azienda con piano topografico, comprese eventuali autorizzazioni, approvazioni di piani o concessioni
 
 Attività con microrganismi
@@ -2030,8 +1663,9 @@ Aggiornato giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego
 in vigore dal 1° nov. 1999 (RS 814.912).
 RS 814.912
 
-Incidenti rilevanti
+25
 
+814.012
 –
 
 Volumi di coltura
@@ -2113,17 +1747,19 @@ Potenziale dei pericoli
 
 45
 
-814.012
+26
+
+Protezione dell'equilibrio ecologico
 
 Ricapitolazione dei più importanti potenziali di pericolo e loro descrizione
 
 RS 814.912
 
-29
-
-814.012
+Incidenti rilevanti
 
 33
+
+814.012
 
 Principali scenari di incidente rilevante
 –
@@ -2160,10 +1796,6 @@ Valutazione dei rischi esistenti nell’azienda
 Riassunto dell’analisi dei rischi
 –
 
-30
-
-Protezione dell'equilibrio ecologico
-
 Descrizione dell’azienda e dei potenziali di pericolo più importanti
 
 –
@@ -2178,9 +1810,11 @@ Descrizione dei principali scenari di incidente rilevante
 
 Valutazione dei rischi esistenti nell’azienda
 
+27
+
 814.012
 
-Incidenti rilevanti
+Protezione dell'equilibrio ecologico
 
 Allegato 4.3
 (art. 6)
@@ -2232,6 +1866,8 @@ Informazioni sulle adiacenze con piano di situazione
 
 22
 
+28
+
 Volume e struttura del traffico e natura e frequenza
 degli incidenti
 –
@@ -2248,11 +1884,12 @@ traffico merci totale
 
 Informazioni sulla percentuale degli incidenti, sui tratti più pericolosi e sulla
 natura e frequenza degli incidenti
-31
 
-814.012
+Incidenti rilevanti
 
 23
+
+814.012
 
 Misure di sicurezza
 –
@@ -2310,7 +1947,8 @@ Illustrazione dell’entità degli eventuali danni alla popolazione o all’ambi
 
 –
 
-Valutazione delle probabilità di fuoriuscita, tenendo conto delle misure di sicurezza
+Valutazione delle probabilità di fuoriuscita, tenendo conto delle misure di
+sicurezza
 
 4
 
@@ -2323,22 +1961,25 @@ Illustrazione dei rischi, tenendo conto delle misure di sicurezza
 
 Valutazione dei rischi della via di comunicazione
 
+29
+
+814.012
+
 5
 
-32
+30
 
 Protezione dell'equilibrio ecologico
 
 Riassunto dell’analisi dei rischi
 –
 
-Descrizione della via di comunicazione e dei potenziali di pericolo più importanti
+Descrizione della via di comunicazione e dei potenziali di pericolo più
+importanti
 
 –
 
 Descrizione delle misure di sicurezza
-
-Incidenti rilevanti
 
 –
 
@@ -2347,13 +1988,3 @@ Descrizione dei principali scenari di incidente rilevante
 –
 
 Valutazione dei rischi derivanti dalla via di comunicazione
-
-814.012
-
-33
-
-814.012
-
-34
-
-Protezione dell'equilibrio ecologico
