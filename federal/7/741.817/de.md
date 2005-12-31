@@ -4,21 +4,22 @@ sr: "741.817"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/709"
 title: "Reglement vom 9. Juni 2004 über die Organisation des Fonds für Verkehrssicherheit"
 lang: "de"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/709/20041201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-709-20041201-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/709/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-709-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 741.817
 Reglement
 über die Organisation des Fonds für Verkehrssicherheit
-vom 9. Juni 2004 (Stand am 23. November 2004)
+vom 9. Juni 2004 (Stand am 1. Januar 2006)
 vom Bundesrat genehmigt am 1. Oktober 2004
 
 Die Verwaltungskommission des Fonds für Verkehrssicherheit,
 gestützt auf Artikel 6 Absatz 2 des Unfallverhütungsbeitragsgesetzes
 vom 25. Juni 19761 (UVBG),
 verordnet:
+
 Art. 1
 
 Organe
