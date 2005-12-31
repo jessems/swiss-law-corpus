@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20050101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 15 febbraio 2005)
+(Stato 11 aprile 2006)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione
@@ -559,10 +559,10 @@ Convenzione contro il doping
 
 Allegato5
 
-Elenco dei divieti 2005: agenti dopanti e metodi di doping vietati
+Elenco dei divieti 2006: agenti dopanti e metodi di doping vietati
 in permanenza (in e fuori competizione)
 
-Campo di applicazione della convenzione il 14 gennaio 2005
+Campo di applicazione il 14 gennaio 2005
 Stati partecipanti
 
 Ratifica
@@ -571,67 +571,51 @@ Firmato senza riserva
 di ratificazione (F)
 
 Albania
-15 novembre
 Armenia
-23 marzo
 Australia
-5 ottobre
 Austria
-10 luglio
 Azerbaigian
-4 novembre
 Belgio
-30 novembre
 Bosnia e Erzegovina
-29 dicembre
 Bulgaria
-1° giugno
 Canada
-6 marzo
 Cipro
-2 febbraio
 Croazia
-27 gennaio
 Danimarca*
-16 novembre
 Estonia
-20 novembre
 Finlandia
-26 aprile
 Francia*
-21 gennaio
 Dipartimenti europei e
-d'oltremare e territori d'oltremare*
-21 gennaio
+d’oltremare e territori
+d’oltremare*
 Georgia
-22 maggio
 Germania
-28 aprile
 Grecia
-6 marzo
 Irlanda
-29 gennaio
 Islanda
-25 marzo
 Italia
-12 febbraio
 Lettonia
-23 gennaio
 Liechtenstein
-22 maggio
 Lituania
-17 maggio
 Lussemburgo
-21 giugno
 Macedonia
-30 marzo
 Monaco
-28 novembre
-Norvegia
-16 novembre
-5
 
-Entrata in vigore
+15 novembre
+23 marzo
+5 ottobre
+10 luglio
+4 novembre
+30 novembre
+29 dicembre
+1° giugno
+6 marzo
+2 febbraio
+27 gennaio
+16 novembre
+20 novembre
+26 aprile
+21 gennaio
 
 2004
 2004
@@ -681,6 +665,20 @@ Entrata in vigore
 1990
 1991
 
+21 gennaio
+22 maggio
+28 aprile
+6 marzo
+29 gennaio
+25 marzo
+12 febbraio
+23 gennaio
+22 maggio
+17 maggio
+21 giugno
+30 marzo
+28 novembre
+
 1991
 2003
 1994
@@ -694,7 +692,6 @@ Entrata in vigore
 1996
 1994 A
 2003
-1989 F
 
 1° marzo
 1° luglio
@@ -709,7 +706,6 @@ Entrata in vigore
 1° agosto
 1° maggio
 1° gennaio
-1° marzo
 
 1991
 0200
@@ -724,10 +720,14 @@ Entrata in vigore
 1996
 1994
 2004
-1990
 
-Non pubblicato nella RU, questo allegato non figura nella presente Raccolta. Può essere
-chiesto all’Ufficio federale dello sport, 2532 Macolin (vedi RU 2005 1007).
+5
+
+Entrata in vigore
+
+Non pubblicato nella RU, questo allegato non figura nella presente Raccolta.
+L’elenco dei divieti 2006 è ottenibile presso l’Ufficio federale dello sport, 2532 Macolin
+(vedi RU 2006 1195).
 
 11
 
@@ -742,6 +742,7 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Norvegia
 Paesi Bassi*
 Polonia
 Portogallo
@@ -762,6 +763,7 @@ Turchia
 Ucraina
 Ungheria
 
+16 novembre
 11 aprile
 7 settembre
 17 marzo
@@ -786,6 +788,7 @@ Ungheria
 
 Entrata in vigore
 
+1989 F
 1995
 1990
 1994
@@ -806,6 +809,7 @@ Entrata in vigore
 2001
 1990 F
 
+1° marzo
 1° giugno
 1° novembre
 1° maggio
@@ -836,6 +840,7 @@ La convenzione è applicabile al Regno in Europa.
 
 12
 
+1990
 1995
 1990
 1994
