@@ -1,594 +1,930 @@
 ---
 jurisdiction: "BS"
 number: "428.100"
-title: "Grossratsbeschluss betreffend Genehmigung des Vertrages zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Fachhochschule beider Basel (Fachhochschulvertrag)"
+title: "Vertrag zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt und Solothurn über die Fachhochschule Nordwestschweiz (FHNW)"
 lang: "de"
-version: "1997-08-01"
-source: "https://www.lexfind.ch/tolv/14018/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/14025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3387"
 format: "pdf"
 ---
 
-Fachhochschulvertrag mit BL
+Fachhochschule Nordwestschweiz: Vertrag
 
 428.100
 
-Grossratsbeschluss betreffend Genehmigung des Vertrages
-zwischen den Kantonen Basel-Stadt und Basel-Landschaft
-über die Fachhochschule beider Basel (Fachhochschulvertrag)
-Vom 9. April 1997
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission, genehmigt den von den Regierungen der Kantone Basel-Stadt
-am 17. Dezember 1996 und Basel-Landschaft am 26. November 1996
-geschlossenen Vertrag über die Fachhochschule beider Basel FHBB.
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.1)
-
-Vertrag zwischen den Kantonen Basel-Landschaft
-und Basel-Stadt über die Fachhochschule beider Basel
-(Fachhochschulvertrag)
-Vom 26. November / 17. Dezember 19962)
-Die Regierungen der Kantone Basel-Landschaft und Basel-Stadt
-– in Anwendung und Ausführung des Bundesgesetzes vom 6. Oktober
-19953) über die Fachhochschulen (Fachhochschulgesetz, FHSG)
-– zum Zwecke der Schaffung einer gemeinsamen Fachhochschule
-schliessen den folgenden Vertrag:
+Vertrag zwischen den Kantonen Aargau, Basel-Landschaft,
+Basel-Stadt und Solothurn über die Fachhochschule
+Nordwestschweiz (FHNW) 1) 2) 3)
+Vom 9. November 2004 (Stand 1. Januar 2006)
+Die Kantone Aargau, Basel-Landschaft, Basel-Stadt und Solothurn
+vereinbaren:
 
 Erstes Kapitel: Allgemeine Bestimmungen
-Fachhochschule beider Basel
-§ 1. Die Kantone Basel-Landschaft und Basel-Stadt (nachfolgend
-Vertragskantone) führen gemeinsam eine Fachhochschule (Fachhochschule beider Basel; FHBB).
-2
-Die FHBB ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und mit dem Recht der Selbstverwaltung.
-3
-Soweit dieser Vertrag und das Ausführungsrecht nichts anderes bestimmen, untersteht die FHBB dem Recht des Kantons Basel-Landschaft.
-4
-Die Vertragskantone behalten sich die Beteiligung an anderen Fachhochschulen vor.
+§ 1.
 
+Fachhochschule Nordwestschweiz FHNW
+
+Die Kantone Aargau, Basel-Landschaft, Basel-Stadt und Solothurn
+(nachfolgend Vertragskantone) führen gemeinsam die Fachhochschule Nordwestschweiz (nachfolgend FHNW) im Sinne der Bundesgesetzgebung und der interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen 4).
+2
+Die FHNW ist eine interkantonale öffentlich-rechtliche Anstalt mit
+eigener Rechtspersönlichkeit und mit dem Recht auf Selbstverwaltung im Rahmen dieses Vertrags und des Leistungsauftrags.
+3
+Die FHNW hat ihren Sitz in Windisch.
+1
+
+§ 2.
+
+Verankerung der FHNW in den Vertragskantonen
+
+Die FHNW hat in jedem Vertragskanton mindestens einen Standort.
+2
+In jedem Vertragskanton liegt der Schwerpunkt mindestens eines
+Fachbereichs.
+3
+Die Zuordnung der Fachbereiche und Schwerpunkte auf die Vertragskantone erfolgt im Leistungsauftrag.
+1
+
+§ 3.
+
+Kooerdination und Zusammenarbeit
+
+Die FHNW arbeitet mit anderen in- und ausländischen Bildungsund Forschungseinrichtungen zusammen, insbesondere mit der Universität Basel und dem Paul Scherrer-Institut (PSI).
+2
+Sie koordiniert die Lehrangebote, die Forschungsbereiche und die
+Dienstleistungen mit anderen Institutionen der Bildung und Forschung auf Hochschulstufe.
+3
+Sie fördert den Austausch von studierenden, lehrenden und forschenden Personen aus dem In- und Ausland.
+1
+
+Vom Grossen Rat des Kantons Basel-Stadt genehmigt am 9. 3. 2005 (wirksam seit 24. 4. 2005; Geschäftsnr. 04.0142).
+Dieser Vertrag trägt ein Doppeldatum und zwar 27. 10. / 9. 11. 2004. Systembedingt kann nur ein Datum angezeigt werden.
+3)
+Die Erlasse der Fachhochschule werden im Internet unter
+http://www.fhnw.ch publiziert.
+4)
+§ 1 Abs. 1: Diese Vereinbarung ist aufgehoben.
 1)
 
-Wirksam seit 25. 5. 1997.
-Genehmigt: Vom GR des Kantons Basel-Stadt am 9. 4. 1997; vom Landrat des
-Kantons Basel-Landschaft am 10. 4. 1997.
-3)
-SR 417.71.
 2)
 
 1
-1. 5. 1998 49
 
 428.100
+§ 4.
 
-Fachhochschule
+Fachhochschulen
 
-Bestand und Erweiterung
-§ 2. Die FHBB besteht in einer ersten Etappe aus der Ingenieurschule beider Basel (IBB) und der Höheren Wirtschafts- und Verwaltungsschule (HWVB). Sie kann jederzeit durch Aufnahme weiterer
-Schulen oder durch Schaffung neuer Studiengänge erweitert werden.
-Aufgaben
+Förderung der Forschung und Entwicklung und des Wissenstransfers
+
+Die FHNW fördert den Wissenstransfer zu Unternehmen und Institutionen.
 2
+Die FHNW kann sich zur Förderung der Forschung und Entwicklung sowie des Wissenstransfers im Rahmen des Leistungsauftrages an
+Unternehmen beteiligen.
+1
 
-§ 3. Die FHBB bietet Fachausbildungen auf Hochschulstufe an.
-Sie erfüllt im Rahmen des Leistungsauftrages
-a) die im Fachhochschulgesetz genannten Aufgaben;
-b) die ihr vom Fachhochschulrat übertragenen weiteren Aufgaben.
+§ 5.
 
-Gliederung
-2
-
-§ 4. Die FHBB kann in Departemente gegliedert werden.
-Departemente können in Abteilungen untergliedert werden.
-
-Koordination und Zusammenarbeit
-§ 5. Die FHBB koordiniert die Lehrangebote, die Forschungsbereiche und die Dienstleistungen unter den Departementen sowie mit anderen Institutionen der Bildung und Forschung auf Fachhochschulund Hochschulstufe und arbeitet mit diesen zusammen.
-2
-Die FHBB fördert den Austausch von studierenden, lehrenden und
-forschenden Personen aus dem In- und Ausland.
 Freiheit von Lehre, Forschung und Kunst
-§ 6. Die Freiheit der Lehre und Forschung sowie der Kunst ist gewährleistet.
-Forschung und Entwicklung
-§ 7. Die FHBB betreibt im Rahmen des Leistungsauftrages anwendungsorientierte Forschung und Entwicklung und sichert damit die
-Verbindung zu Wissenschaft, Wirtschaft und Verwaltung.
+
+Die FHNW wahrt bei allen ihren Tätigkeiten ihre Unabhängigkeit
+sowie die Freiheit von Lehre, Forschung und Kunst.
+1
+
+§ 6.
+
+Leistungsauftrag
+
+Die Vertragskantone erteilen der FHNW einen mehrjährigen Leistungsauftrag.
 2
-Sie bringt die Forschungsergebnisse in die Lehre ein.
-Grundsätze für Dienstleistungen und für die Zusammenarbeit
-mit Wirtschaft und Verwaltung
-§ 8. Die FHBB kann zum Erbringen von Dienstleistungen und für
-die Zusammenarbeit mit Wirtschaft und Verwaltung alle erforderlichen privat- und öffentlich-rechtlichen Verträge abschliessen.
-2
-Dienstleistungen sind in der Regel kostendeckend und zu branchenüblichen Ansätzen zu erbringen.
+Der Leistungsauftrag legt insbesondere fest:
+a)
+die politischen Zielsetzungen und Entwicklungsschwerpunkte;
+b)
+die von der Fachhochschule zu erbringenden Leistungen sowie die Kriterien der Zielerfüllung;
+c)
+die zugeteilten Mittel für die Auftragsperiode;
+d)
+die jährlichen Beiträge;
+e)
+die Zuordnung der Fachbereiche und Schwerpunkte auf die
+Vertragskantone;
+f)
+allfällige besondere kantonale Vorgaben für den Fachbereich
+Pädagogik;
+g)
+die Modalitäten der Berichterstattung.
 3
-Die FHBB kann sich zur Förderung der Forschung und Entwicklung
-sowie des Wissenstransfers an Unternehmungen beteiligen.
+Wird der Leistungsauftrag nicht rechtzeitig vor Ablauf der vereinbarten Dauer von allen Vertragskantonen erneuert, gilt er mit den in
+Abs. 2 lit. a, b, e, f und g genannten Inhalten bis zur Erneuerung des
+Leistungsauftrages weiter. Bezüglich Finanzierung gilt § 26 Abs. 6.
+4
+Die FHNW kann Bildungsangebote im Auftrag eines einzelnen Vertragskantons führen.
+5
+Über die Erfüllung des Leistungsauftrages, die Verwendung der Finanzierungsbeiträge und den Rechnungsabschluss erstattet die
+FHNW den Vertragskantonen jährlich Bericht.
+1
+
+Zweites Kapitel: Diplomstudien und Weiterbildungsangebot der
+FHNW
+§ 7.
+
+Allgemeines
+
+Die Zulassung zum Fachhochschulstudium sowie Studienformen und
+-umfang, die erforderlichen Studienleistungen, Diplome und Titel
+richten sich nach den Bestimmungen des Bundesrechts und der interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen.
+1
 
 2
 
-Fachhochschulvertrag mit BL
+Fachhochschule Nordwestschweiz: Vertrag
+
+§ 8.
 
 428.100
 
-4
+Beschränkung der Zulassung
 
-Bei der Übernahme von Aufträgen und bei Beteiligungen sind die
-Unabhängigkeit der FHBB, die Freiheit von Lehre, Forschung und
-Kunst sowie die Wettbewerbsneutralität zu wahren.
-Statut und Leitbild
-§ 9. Die FHBB erlässt ein Statut und ein Leitbild.
-Qualitätsprüfung
-§ 10. Die FHBB überprüft laufend die Qualität ihres Ausbildungsangebotes sowie der Forschung und der Dienstleistungen.
-
-Zweites Kapitel:
-Diplomstudien sowie Weiter- und Fortbildung an der FHBB
-Diplomstudium; Studienformen und Studiendauer
-§ 11. Die FHBB bietet Vollzeitstudien an.
-Sie kann auch berufsbegleitende und gegliederte Studien anbieten.
-3
-Das Vollzeitstudium dauert mindestens drei Jahre, das berufsbegleitende Studium mindestens vier Jahre. Die reine Studienzeit des gegliederten Studiums beträgt mindestens drei Jahre.
-4
-Für Studiengänge im Zuständigkeitsbereich der Kantone kann eine
-kürzere Mindeststudiendauer vorgesehen werden.
-2
-
-Zulassung zum Diplomstudium
-§ 12. Zum Diplomstudium wird zugelassen, wer:
-a) eine eidgenössisch anerkannte Berufsmaturität der entsprechenden Studienrichtung besitzt;
-b) eine eidgenössisch anerkannte Maturität besitzt und die erforderlichen berufsspezifischen Kenntnisse nachweist;
-c) eine gleichwertige Vorbildung besitzt;
-d) bei Fehlen eines Ausweises im Sinne von lit. a–c eine Aufnahmeprüfung bestanden hat.
-2
-Für Studiengänge, welche eine spezifische Eignung oder Berufserfahrung erfordern, kann die Zulassung von zusätzlichen Ausweisen
-oder Prüfungen abhängig gemacht werden.
-3
-Für Studiengänge im Zuständigkeitsbereich der Kantone kann die
-Zulassung auch aufgrund nichtmaturitärer Ausweise vorgesehen werden.
-
-3
-1. 5. 1998 49
-
-428.100
-
-Fachhochschule
-
-Beschränkung der Zulassung zum Diplomstudium
-§ 13. Die FHBB kann die Zulassung zum Diplomstudium mit Zustimmung der Regierungen der Vertragskantone beschränken, wenn
-die Nachfrage nach Studienplätzen das Angebot übersteigt.
+Die FHNW kann mit Zustimmung des Regierungsausschusses die
+Zulassung zu den Diplomstudien beschränken, wenn die Nachfrage
+nach Studienplätzen das Angebot übersteigt.
 2
 Als Beschränkungsmassnahmen fallen insbesondere in Betracht:
-a) Zulassungsprüfungen in repräsentativen Fächern;
-b) Eignungstests;
-c) Erhöhung der zeitlichen Anforderung an die praktische Tätigkeit;
-d) Wartelisten, wobei Personen mit eidgenössisch anerkannter Berufsmaturität bevorzugt behandelt werden können;
-e) selektive Prüfungen nach dem ersten Studienjahr.
+a)
+Wartelisten, wobei Personen mit eidgenössisch anerkannter
+Berufsmaturität in den Studienrichtungen, wo eine einschlägige Berufsmaturität besteht, bevorzugt behandelt werden;
+b)
+Berücksichtigung der Dauer der praktischen Tätigkeit;
+c)
+Zulassungsprüfungen in repräsentativen Fächern;
+d)
+Eignungstests.
 3
-Zulassungsbeschränkungen dürfen erst eingeführt werden, wenn andere Entlastungsmassnahmen nicht ausreichen, insbesondere die Beratung der Studienbewerber und Studienbewerberinnen sowie deren
-Verteilung auf andere Fachhochschulen.
-Beratung und Unterstützung
-§ 14. Die FHBB berät und unterstützt die Studierenden im Hinblick
-auf die Wahl und Gestaltung des Studiums, die Suche nach Praktikumsstellen sowie die Perspektiven der Berufslaufbahn.
-Weiterbildung
-§ 15. Die FHBB bietet Nachdiplomstudien und -kurse an.
-Sie erbringt ein Angebot an Veranstaltungen für die Weiter- und
-Fortbildung.
+Zulassungsbeschränkungen dürfen erst eingeführt werden, wenn andere Entlastungsmassnahmen nicht ausreichen, insbesondere die Beratung der Studienbewerber und Studienbewerberinnen.
+1
 
-2
+§ 9.
 
-Studienabschlüsse, Diplome und Titel
-§ 16. Die FHBB erteilt nach Massgabe ihrer Prüfungsordnungen:
-a) Diplome;
-b) Ausweise von Nachdiplomstudien und -kursen;
-c) Bescheinigungen.
+Gebühren
+
+Die FHNW erlässt eine Gebührenordnung für ihr Studienangebot.
+Die Höhe der Gebühren richtet sich nach den Studiengebühren an
+anderen Hochschulen in der Schweiz.
 2
-Wer die Ausbildung mit dem Diplom abschliesst, ist zum Führen des
-entsprechenden geschützten Titels berechtigt.
-Gebühren und Beiträge
-§ 17. Die FHBB erhebt für ihr Studienangebot Gebühren. Dabei ist
-auf den chancengleichen Zugang zu achten.
-2
-Für die Fort- und Weiterbildung ist eine angemessene Kostenbeteiligung anzustreben.
+Für Studierende, die ihren Wohnsitz im Sinne der Interkantonalen
+Fachhochschulvereinbarung ausserhalb der Vertragskantone haben
+und für die kein Kanton oder Staat Lastenausgleichszahlungen leistet,
+kann die FHNW höhere Studiengebühren erheben.
 3
-Die FHBB kann von den Studierenden auch für soziale und kulturelle Leistungen Gebühren erheben. Sie kann von Studierenden, welche diese Leistungen nicht beanspruchen, angemessene Solidaritätsbeiträge erheben.
+Die Gebühren für die Diplomstudien bedürfen der Zustimmung des
+Regierungsausschusses.
 4
-Die Gebühren und Solidaritätsbeiträge werden in besonderen Reglementen festgesetzt. Bei Solidaritätsbeiträgen ist auch die Verwendung zu regeln.
+Die Gebühren für die Weiterbildung legt die FHNW fest.
+5
+Die FHNW kann von den Studierenden auch für soziale und kulturelle Leistungen Gebühren erheben.
+1
+
+Drittes Kapitel: Angehörige der FHNW
+§ 10.
+
+Angehörige und deren Mitwirkung
+
+Angehörige der FHNW sind Studierende und Mitarbeitende.
+2
+Die Angehörigen der FHNW haben Anspruch auf angemessene Information und Mitwirkung. Die Ausgestaltung erfolgt im Organisationsstatut der FHNW.
+1
+
+§ 11.
+
+Gleichstellung der Geschlechter
+
+Frauen und Männer sind auf allen Ebenen und in allen Prozessen
+der FHNW gleichberechtigt und auf allen Hierarchiestufen ausgewogen vertreten.
+2
+Die FHNW trifft geeignete Massnahmen zur Förderung der Gleichstellung der Geschlechter.
+3
+Die FHNW unterstützt die Vereinbarkeit von Studium, Beruf und
+Familie.
+1
+
+3
+
+428.100
+§ 12.
+
+Fachhochschulen
+
+Soziale und kulturelle Einrichtungen
+
+Die FHNW kann für ihre Angehörigen soziale und kulturelle Einrichtungen führen oder unterstützen.
+1
+
+§ 13.
+
+Anstellungsverhältnisse
+
+Die Anstellungsverhältnisse mit den Mitarbeitenden der FHNW
+werden durch öffentlich-rechtliche Verträge geregelt.
+2
+Die Anstellungsbedingungen werden in einem öffentlich-rechtlichen
+Gesamtarbeitsvertrag (GAV) festgelegt.
+3
+Einigen sich die Parteien nicht rechtzeitig auf einen GAV, erlässt der
+Fachhochschulrat provisorische Vorschriften für die Ausgestaltung der
+Arbeitsverträge.
+4
+Der Fachhochschulrat schliesst mit einer Pensionskasse eines Vertragskantons einen Anschlussvertrag zur Versicherung aller Mitarbeitenden der FHNW.
+1
+
+§ 14.
+
+Disziplinarordnung für Studierende
+
+Der Fachhochschulrat erlässt eine Disziplinarordnung, welche die
+Massnahmen bei disziplinarischen Verstössen von Studierenden regelt.
+2
+Als äusserste Massnahme ist in schwerwiegenden Fällen der dauernde Ausschluss vom Studium an der FHNW möglich.
+1
+
+Viertes Kapitel: Zustandigkeit kantonaler Behörden
+§ 15.
+
+Parlamente der Vertragskantone
+
+Die Parlamente der Vertragskantone haben die Oberaufsicht über
+die FHNW. Ihnen obliegen folgende Aufgaben:
+a)
+Genehmigung des mehrjährigen Leistungsauftrages;
+b)
+Bewilligung von ausserordentlichen Beiträgen;
+c)
+Genehmigung der Berichterstattung zum Leistungsauftrag;
+d)
+Wahl ihrer Mitglieder in der Interparlamentarischen Kommission.
+2
+Beschlüsse gemäss Abs. 1 lit. a-c kommen nur zustande, wenn ihnen
+alle Parlamente zustimmen.
+3
+... 5)
+1
+
+§ 16.
+
+Interparlamentarische Kommission
+
+Die Kantone setzen eine Interparlamentarische Kommission (IPK)
+ein.
+2
+Jeder Vertragskanton wählt für die Dauer der jeweiligen kantonalen
+Legislaturperiode fünf Parlamentsmitglieder in die Interparlamentarische Kommission.
+1
+
+5)
 
 4
 
-Fachhochschulvertrag mit BL
+§ 15 Abs. 3 aufgehoben durch Vereinbarung der Vertragskantone vom 18./19.
+1. 2005.
+
+Fachhochschule Nordwestschweiz: Vertrag
 
 428.100
 
-Drittes Kapitel: Angehörige der FHBB
-erster abschnitt: gemeinsame bestimmungen
-Mitbestimmung
-§ 18. Die Angehörigen der FHBB haben nach Massgabe des Statuts
-ein Recht auf angemessene Mitbestimmung in den sie betreffenden Belangen.
-Gleichstellung der Geschlechter
-§ 19. Frauen und Männer sind bei Ausbildung und Anstellung an der
-FHBB gleichgestellt.
-2
-Die FHBB trifft geeignete Massnahmen zur Gleichstellung der Geschlechter, insbesondere zur Erhöhung des Frauenanteils.
-Soziale und kulturelle Einrichtungen
-§ 20. Die FHBB kann für ihre Angehörigen soziale und kulturelle
-Einrichtungen führen oder unterstützen, wie namentlich Mensen und
-Kinderkrippen.
-
-zweiter abschnitt: lehrkörper sowie weiteres personal
-Kategorien
-§ 21. Das Personal der FHBB besteht aus:
-a) den Dozentinnen und Dozenten (Lehrkörper);
-b) den wissenschaftlichen Mitarbeiterinnen und Mitarbeitern;
-c) den Assistentinnen und Assistenten;
-d) den weiteren Mitarbeiterinnen und Mitarbeitern.
-Dozentinnen und Dozenten
-§ 22. Die Anforderungen an die Dozentinnen und Dozenten richten
-sich nach Art. 12 des Fachhochschulgesetzes.
-2
-Der Fachhochschulrat kann ergänzende Bestimmungen erlassen.
-3
-Die FHBB gewährt den Dozentinnen und Dozenten periodisch Forschungs- und Bildungsurlaub.
+Die Interparlamentarische Kommission berät die Geschäfte der
+FHNW zuhanden der in den Kantonen zuständigen parlamentarischen Kommissionen vor und erstattet ihnen Bericht.
 4
-Der Fachhochschulrat kann Dozentinnen und Dozenten den Professorentitel verleihen.
-Wissenschaftliche Mitarbeiterinnen und Mitarbeiter
-§ 23. Zur Betreuung und Weiterentwicklung von technischen Anlagen, Informatiksystemen und Bibliotheken stellt die FHBB wissenschaftliche Mitarbeiterinnen und Mitarbeiter an.
-2
-Die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter betreuen
-selbständig oder in Zusammenarbeit mit Dozentinnen und Dozenten
-Projekte.
+Die Interparlamentarische Kommission gibt sich eine Geschäftsordnung, die insbesondere die Organisation und das Abstimmungsverfahren regelt.
+5
+Die interparlamentarische Kommission ist Organ der gemeinsamen
+Oberaufsicht der Parlamente mit folgenden Aufgaben: 6)
+a)
+Sie überprüft den Vollzug des Staatsvertrages und erstattet
+den Parlamenten Bericht;
+b)
+sie prüft die Berichterstattung zum Leistungsauftrag durch
+die Staatsvertragskantone und nimmt den Geschäftsbericht
+und den Revisionsbericht zur Kenntnis;
+c)
+sie lässt sich von den Leitungs- und Aufsichtsorganen der
+FHNW rechtzeitig und umfassend informieren. Sie kann jederzeit Einsicht in die Akten nehmen und Auskünfte von Organen und Mitarbeitenden der Institution einholen;
+d)
+sie kann den Parlamenten Änderungen des Staatsvertrages
+oder besondere oberaufsichtsrechtliche Massnahmen beantragen;
+e)
+sie kann den Finanzkontrollen Aufträge erteilen.
+6
+Ihr können von jedem Parlament der Vertragskantone im Rahmen
+des Oberaufsichtsrechts weitere Aufgaben und Befugnisse übertragen
+werden. 7)
 3
-Sie können für weitere Aufgaben herangezogen werden.
+
+§ 17.
+
+Regierungen und Vertragskantone
+
+Die Regierungen der Vertragskantone haben die gemeinsame Aufsicht über die FHNW. Ihnen obliegen folgende Aufgaben:
+a)
+Wahl der kantonalen Vertreterinnen und Vertreter in den Regierungsausschuss;
+b)
+Beschluss über den mehrjährigen Leistungsauftrag zuhanden
+der Parlamente;
+c)
+Beschluss über ausserordentliche Beiträge zuhanden der Parlamente;
+d)
+Wahl der Mitglieder des Fachhochschulrates und der Präsidentin oder des Präsidenten auf Antrag des Regierungsausschusses;
+e)
+Festlegen der Vergütung des Fachhochschulrates;
+f)
+Wahl der Revisionsstelle;
+g)
+Wahl der Mitglieder der Beschwerdekommission;
+h)
+Festlegen der Vergütung der Beschwerdekommission;
+i)
+Beschluss über die Berichterstattung zum Leistungsauftrag;
+j)
+Genehmigung der Anstellungsbedingungen.
+2
+Beschlüsse gemäss lit. b-j kommen nur zustande, wenn ihnen alle Regierungen zustimmen.
+1
+
+6)
+
+7)
+
+§ 16 Abs. 5 beigefügt durch Vereinbarung der Vertragskantone vom 18./19. 1.
+2005.
+§ 16 Abs. 6 beigefügt durch Vereinbarung der Vertragskantone vom 18./19. 1.
+2005.
 
 5
-1. 5. 1998 49
 
 428.100
+§ 18.
 
-Fachhochschule
+Fachhochschulen
 
-Assistentinnen und Assistenten
-§ 24. Zur Unterstützung der Dozentinnen und Dozenten im Lehrbetrieb, bei den Forschungs- und Entwicklungsarbeiten sowie bei den
-Dienstleistungen stellt die FHBB Assistentinnen und Assistenten an.
-2
-Die Dauer ihrer Anstellung ist befristet.
-3
-Assistentinnen und Assistenten sind berechtigt, einen angemessenen
-Teil ihrer Arbeitszeit für die persönliche Weiterbildung zu verwenden.
-Weitere Mitarbeiterinnen und Mitarbeiter
-§ 25. Für die Direktionen, die Verwaltung, den Hausdienst, den Betrieb von Labors, Werkstätten sowie andere Einrichtungen stellt die
-FHBB weitere Mitarbeiterinnen und Mitarbeiter ein.
-Dienstrecht
-§ 26. Die FHBB begründet mit dem Personal öffentlich-rechtliche
-Dienstverhältnisse. Bei Vorliegen triftiger Gründe kann sie auch privatrechtliche Dienstverhältnisse begründen.
-2
-Das Personal der FHBB untersteht grundsätzlich dem Dienstrecht
-des Kantons Basel-Landschaft. Das Statut kann abweichende Bestimmungen vorsehen, soweit dies für die Erfüllung der Aufgaben der
-FHBB erforderlich ist. Dabei sind die zwingenden Bestimmungen des
-Obligationenrechts über den Arbeitsvertrag einzuhalten, soweit das
-Statut der FHBB Bestimmungen vorsieht, die vom Dienstrecht des
-Kantons Basel-Landschaft abweichen.
-3
-Die Dozentinnen und Dozenten stehen bei Bedarf auch für Aufgaben in einem anderen Departement der FHBB oder einer anderen
-Fachhochschule, an der ein Vertragspartner beteiligt ist, zur Verfügung.
+Regierungsausschuss der Vertragskantone
 
-dritter abschnitt: studentinnen und studenten
-Körperschaft der Studentinnen und Studenten
-§ 27. Die Studentinnen und Studenten der FHBB bilden zur Vertretung ihrer Interessen in der FHBB eine öffentlich-rechtliche Körperschaft nach dem Recht des Kantons Basel-Landschaft. Studierende,
-welche dieser Körperschaft nicht angehören wollen, teilen dies schriftlich der Fachhochschuldirektion mit.
+Der Regierungsausschuss setzt sich zusammen aus je einer Vertreterin oder einem Vertreter der Vertragskantone.
 2
-Die Körperschaft kann von den Mitgliedern eine Gebühr zur Finanzierung ihrer Aufgaben erheben.
+Der Regierungsausschuss konstituiert sich selbst.
 3
-Die Körperschaft gibt sich eine eigene Ordnung. Diese unterliegt der
-Genehmigung durch den Fachhochschulrat.
+Dem Regierungsausschuss obliegen folgende Aufgaben:
+a)
+Vorbereiten der Geschäfte, die von den Regierungen beschlossen werden und Antragstellen an diese;
+b)
+Stellungnahme zur Entwicklungs-, Finanz- und Investitionsplanung der FHNW;
+c)
+Genehmigung der Gebühren für die Diplomstudien;
+d)
+Genehmigung der Zulassungsbeschränkungen der FHNW zu
+den Diplomstudien.
+4
+Anträge an die Regierungen der Vertragskantone müssen einstimmig
+erfolgen. Beschlüsse gemäss Abs. 3 lit. b-d erfolgen mit einfachem
+Mehr.
+1
+
+§ 19.
+
+Finanzaufsicht
+
+Die Finanzkontrollen der Vertragskantone können in Ausübung der
+Finanzaufsicht jederzeit in alle Akten und Daten Einsicht nehmen.
+2
+Die Finanzkontrollen koordinieren ihre Kontrolltätigkeit.
+3
+Ihre Berichterstattung richtet sich nach den Bestimmungen im Vertragskanton.
+4
+Zusätzlich unterbreiten die Finanzkontrollen ihren Bericht den Regierungen, dem Fachhochschulrat, der Fachhochschulleitung und den
+Finanzkontrollen der Vertragskantone.
+1
+
+Fünftes Kapitel: Organe und ihre Aufgaben
+§ 20.
+
+Organe
+
+Obligatorische Organe der FHNW sind:
+a)
+der Fachhochschulrat;
+b)
+die Fachhochschulleitung;
+c)
+die Revisionsstelle.
+2
+Der Fachhochschulrat kann weitere Organe vorsehen.
+1
+
+§ 21.
+
+Fachhochschulrat
+
+Der Fachhochschulrat trägt die strategische Führungsverantwortung
+und übt die Aufsicht über die FHNW aus. Er wird jeweils für eine
+Amtsperiode gewählt, die der Dauer der Leistungsauftragsperiode
+entspricht.
+2
+Er besteht aus neun bis dreizehn Mitgliedern und setzt sich zusammen aus Persönlichkeiten aus Gesellschaft, Bildung und Wissenschaft,
+Wirtschaft und Kultur.
+3
+Aus wichtigen Gründen können die Regierungen der Vertragskantone den Fachhochschulrat oder einzelne Mitglieder jederzeit durch
+übereinstimmende Beschlüsse abberufen.
+1
 
 6
 
-Fachhochschulvertrag mit BL
+Fachhochschule Nordwestschweiz: Vertrag
+
+§ 22.
+1
 
 428.100
-
-Disziplinarordnung für die Studentinnen und Studenten
-§ 28. Der Fachhochschulrat erlässt eine Disziplinarordnung, welche
-die Massnahmen bei disziplinarischen Verstössen regelt.
-2
-Die Disziplinarordnung kann als Disziplinarmassnahmen insbesondere vorsehen:
-a) die Verwarnung und den Verweis;
-b) den vorübergehenden und in schwerwiegenden Fällen den dauernden Ausschluss von der FHBB.
-3
-Die Anwendung der Disziplinarordnung obliegt der Disziplinarkommission.
-
-Viertes Kapitel: Organisation der FHBB
-Organe
-§ 29. Obligatorische Organe der FHBB sind:
-a) der Fachhochschulrat;
-b) die Fachhochschuldirektion;
-c) die Revisionsstelle;
-d) die Disziplinarkommission.
-2
-Fakultative Organe der FHBB sind:
-a) Departementsdirektionen;
-b) Abteilungsleitungen.
-3
-Das Statut kann weitere Organe mit Beratungsfunktionen vorsehen.
-Fachhochschulrat
-§ 30. Als strategisches Führungsorgan sowie als Aufsichtsorgan wird
-jeweils für eine Amtsdauer von vier Jahren ein Fachhochschulrat gewählt.
-2
-Er besteht aus sieben bis elf Mitgliedern und setzt sich aus Persönlichkeiten aus Wissenschaft, Wirtschaft, Kultur und Politik zusammen,
-welche nicht der FHBB angehören. Es ist auf einen angemessenen
-Frauenanteil zu achten.
-3
-Der Regierungsrat des Kantons Basel-Landschaft ernennt vier bis
-sechs, der Regierungsrat des Kantons Basel-Stadt drei bis fünf Mitglieder. Der Präsident oder die Präsidentin wird vom Regierungsrat des
-Kantons Basel-Landschaft im Einvernehmen mit dem Regierungsrat
-des Kantons Basel-Stadt bestimmt.
-4
-Die Regierungen der Vertragskantone können von ihnen ernannte
-Mitglieder während der Amtsdauer abberufen.
-5
-Die Mitglieder der Fachhochschuldirektion nehmen an den Sitzungen des Fachhochschulrates mit beratender Stimme teil.
-
-7
-1. 5. 1998 49
-
-428.100
-
-Fachhochschule
 
 Aufgaben des Fachhochschulrates
-§ 31. Der Fachhochschulrat:
-a) entscheidet über die Gliederung der FHBB in Departemente und
-Abteilungen;
-b) erteilt der FHBB im Rahmen der von den politischen Behörden
-der Vertragskantone festgelegten Grundsätze periodisch den Leistungsauftrag;
-c) sorgt für die Koordination und Integration der Aufgaben der
-FHBB;
-d) überwacht die Qualität der Leistungen der FHBB;
-e) wählt die Fachhochschuldirektion, die Departementsdirektionen
-und Abteilungsleitungen;
-f) wählt die Mitglieder der Revisionsstelle;
-g) wählt die hauptamtlichen Dozentinnen und Dozenten;
-h) wählt die Mitglieder der Disziplinarkommission;
-i) entscheidet über Investitionen unter Vorbehalt der Genehmigung
-der entsprechenden Kosten für Amortisation und Verzinsung im
-Budget durch die Vertragskantone;
-k) genehmigt zuhanden der politischen Behörden der Vertragskantone den Voranschlag, die Jahresrechnung, den Geschäfts- und
-Leistungsbericht der FHBB;
-l) erlässt das Statut und das Leitbild der FHBB sowie die Ordnungen
-über die Studiengänge, die Weiter- und Fortbildung, Prüfungen
-und Gebühren;
-m) erlässt unter Vorbehalt der Zustimmung durch die Regierungen
-der Vertragskantone nötigenfalls Zulassungsbeschränkungen;
-n) bestimmt die Grundsätze für die sozialen und kulturellen Leistungen;
-o) bestimmt Abweichungen vom Dienstrecht des Kantons BaselLandschaft;
-p) koordiniert die Lehrangebote, die Forschungsbereiche und die
-Dienstleistungen mit anderen Institutionen der Bildung und Forschung auf Hochschulstufe;
-q) erfüllt die weiteren Aufgaben, die ihm durch diesen Vertrag und
-durch das Statut zugewiesen sind.
+
+Der Fachhochschulrat:
+a)
+ist verantwortlich für die Umsetzung des Leistungsauftrages
+und die Einhaltung des Budgets;
+b)
+regelt die Organisation der FHNW in einem Statut;
+c)
+überwacht die Qualität der Leistungen der FHNW;
+d)
+setzt die Fachhochschulleitung ein;
+e)
+verabschiedet zuhanden der Vertragskantone den Voranschlag, die Jahresrechnung und die Berichterstattung zum
+Leistungsauftrag;
+f)
+genehmigt den Geschäftsbericht und stellt den Revisionsbericht dem Regierungsausschuss und den Finanzkontrollen zu;
+g)
+erlässt die Ordnungen über die Studiengänge, Weiterbildung,
+Prüfungen, erforderlichen Studienleistungen und Gebühren;
+h)
+legt die Personalpolitik fest und unterbreitet den Regierungen die Vorschriften für die Ausgestaltung der Arbeitsverträge zur Genehmigung;
+i)
+legt das Verfahren für die Anstellung von Dozentinnen und
+Dozenten fest;
+j)
+erlässt die Zulassungsbeschränkungen zu den Diplomstudien;
+k)
+bestimmt die Grundsätze für die sozialen und kulturellen
+Leistungen;
+l)
+erfüllt die weiteren Aufgaben, die ihm durch diesen Vertrag
+zugewiesen sind.
+
+§ 23.
+
+Fachhochschulleitung der FHNW
+
+Die Fachhochschulleitung ist das operative Leitungsorgan der
+FHNW. Sie ist dem Fachhochschulrat für die Geschäftsführung verantwortlich.
+2
+Organisation und Aufgaben der Fachhochschulleitung regelt der
+Fachhochschulrat.
+1
+
+§ 24.
+
+Revisionsstelle
+
+Die Revisionsstelle prüft das Rechnungswesen der FHNW, erstattet
+dem Fachhochschulrat Bericht und stellt Antrag auf Genehmigung
+oder Rückweisung der Jahresrechnung.
+2
+Sie prüft im Weiteren
+a)
+die Ordnungsmässigkeit und Richtigkeit der Informationen,
+die von der FHNW über ihre Tätigkeit erarbeitet werden;
+b)
+das richtige und zweckmässige Funktionieren der Planungs-,
+Kontroll-, Steuerungs- und Berichtssysteme der FHNW und
+nimmt die vom Bund verlangten Prüfungen vor.
+1
+
+7
+
+428.100
+
+Fachhochschulen
+
+Sechstes Kapitel: Finanzierung, Rechnungswesen, Steuerfreiheit
+§ 25.
+
+Finanzierung
+
+Die FHNW finanziert ihre Aufwendungen durch:
+a)
+Beiträge der Vertragskantone;
+b)
+Beiträge des Bundes;
+c)
+Beiträge der Herkunftskantone von Studierenden aus NichtVertragskantonen;
+d)
+nationale, europäische und andere internationale Förderungsmittel;
+e)
+Gebühren der Studierenden;
+f)
+Entgelte für Leistungen an Dritte;
+g)
+Fonds, Schenkungen, Legate und weitere Drittmittel.
+2
+Dienstleistungen sind grundsätzlich kostendeckend und zu branchenüblichen Ansätzen zu erbringen.
+1
+
+§ 26.
+
+Finanzierungsbeiträge der Vertragskantone
+
+Der von den Vertragskantonen insgesamt zu leistende Beitrag ergibt
+sich aus dem geplanten Aufwand der FHNW abzüglich der geplanten
+Einnahmen gemäss § 25 Abs. 1 lit. b-g. Die von den Vertragskantonen
+im Leistungsauftrag festgelegten jährlichen Finanzierungsbeiträge bilden zusammen den Globalbeitrag der Vertragskantone. Der Globalbeitrag wird wie folgt unter den Vertragskantonen aufgeteilt:
+a)
+80% des Betrages werden nach Massgabe der Zahl der Studierenden der FHNW in den Diplomstudiengängen mit stipendienrechtlichem Wohnsitz in den Vertragskantonen aufgeteilt.
+b)
+20% des Betrages werden nach Massgabe der Studierenden
+in den Diplomstudiengängen in den einzelnen Vertragskantonen auf die Vertragskantone aufgeteilt.
+Für die Berechnung der in den Vertragskantonen ausgebildeten Studierenden werden die Studierenden in den Vertragskantonen BaselLandschaft und Basel-Stadt zusammengezählt und nach dem in lit. a
+definierten Schlüssel aufgeteilt.
+2
+Die Berechnung der Beiträge erfolgt pro Fachbereich und Diplomstudiengang.
+3
+Für die Ermittlung der Beitragsquote wird auf das Mittel der Werte
+der drei Kalenderjahre abgestellt, die dem Berechnungsjahr vorangehen.
+4
+Im Auftrag eines einzelnen Vertragskantons geführte Bildungsangebote finanziert dieser so, dass die zusätzlich entstehenden Kosten
+(Grenzkosten) gedeckt sind.
+5
+Die Beitragszahlungen der Vertragskantone erfolgen zu einem
+Zwölftel jeweils per Valuta 5. des Monats.
+6
+Wird der Leistungsauftrag nicht rechtzeitig erneuert, entrichten die
+Vertragskantone den letzten jährlichen Finanzierungsbeitrag für ein
+weiteres Jahr.
+1
 
 8
 
-Fachhochschulvertrag mit BL
+Fachhochschule Nordwestschweiz: Vertrag
+
+§ 27.
 
 428.100
 
-Fachhochschuldirektion
-§ 32. Die Fachhochschuldirektion ist das operative Führungsorgan
-der FHBB für gesamtschulische Angelegenheiten. Sie ist dem Fachhochschulrat für ihre Geschäftsführung verantwortlich.
+Finanzkompetenz der FHNW
+
+Der Fachhochschulrat verfügt im Rahmen des Leistungsauftrages
+über das Budget der FHNW.
 2
-Die Fachhochschuldirektion:
-a) vertritt die FHBB nach innen, insbesondere gegenüber dem Fachhochschulrat, und nach aussen;
-b) beantragt dem Fachhochschulrat Statut und Leitbild für die
-FHBB;
-c) behandelt alle Angelegenheiten von Bedeutung für die gesamte
-FHBB, wie insbesondere Finanz- und Rechnungswesen, Statistik,
-Personalwesen sowie Öffentlichkeitsarbeit;
-d) stimmt die Aktivitäten der Departemente und Abteilungen ab,
-wie insbesondere Aus- und Weiterbildung, angewandte Forschung
-und Entwicklung sowie Dienstleistungen für Dritte;
-e) entscheidet über die Anträge der Departemente und unterbreitet
-sie dem Fachhochschulrat;
-f) bestimmt das Angebot an sozialen und kulturellen Leistungen;
-g) sorgt für die Einhaltung des Leistungsauftrags und der bewilligten
-globalen Beiträge;
-h) richtet ein Controlling ein und sorgt für die Evaluation der Leistungen der FHBB;
-i) erfüllt die weiteren Aufgaben, die ihr durch diesen Vertrag, durch
-das Statut und vom Fachhochschulrat übertragen werden;
-k) ist im übrigen für alle gesamtschulischen Angelegenheiten zuständig, die nicht einem anderen Organ zugewiesen sind.
-Departementsdirektionen
-§ 33. Die Departementsdirektionen sind die operativen Führungsorgane der einzelnen Departemente der FHBB.
-2
-Sie sind der Fachhochschuldirektion für ihre Geschäftsführung verantwortlich.
+Die FHNW kann aus Ertragsüberschüssen zweckbestimmte Rücklagen bilden. Diese sind offen auszuweisen.
 3
-Sie:
-a) beantragen der Fachhochschuldirektion den Leistungsauftrag
-sowie den Voranschlag der Departemente;
-b) beantragen der Fachhochschuldirektion den Erlass der Ordnungen über die Studiengänge, die Aus- und Weiterbildung, Prüfungen und Gebühren der Departemente;
-c) erstellen die Jahresrechnung, den Geschäfts- und Leistungsbericht
-der Departemente;
-d) erfüllen die weiteren Aufgaben, die ihnen durch das Statut und
-vom Fachhochschulrat übertragen werden;
-e) sind im übrigen für alle departementalen Angelegenheiten zuständig, die nicht einem anderen Organ zugewiesen sind.
+Die FHNW kann Verpflichtungen über die Dauer einer Leistungsauftragsperiode hinaus eingehen, sofern dafür keine Erhöhung des
+Globalbeitrags nötig ist. Benötigt sie neben dem Globalbeitrag zusätzliche ausserordentliche Mittel, beantragt sie den Regierungen ausserordentliche Beiträge gemäss den kantonalen Vorschriften.
+1
+
+§ 28.
+
+Rechnungswesen
+
+Das Rechnungswesen der FHNW wird nach anerkannten kaufmännischen Grundsätzen geführt. Die FHNW richtet sich dabei nach den
+Vorgaben des Bundes.
+2
+Für die nur von einem einzelnen Vertragskanton finanzierten Leistungsangebote sind die Kosten und Erträge separat auszuweisen.
+1
+
+§ 29.
+
+Umgang mit Ertrags- und Aufwandüberschüssen
+
+Erzielt die FHNW einen Ertragsüberschuss, so werden daraus Rücklagen gebildet.
+2
+Kann ein Aufwandüberschuss nicht durch Auflösung von Rücklagen
+gedeckt werden, wird er auf das kommende Jahr vorgetragen. Er ist
+innerhalb von drei Jahren abzutragen.
+1
+
+§ 30.
+
+Steuerfreiheit
+
+Die FHNW ist in den Vertragskantonen von allen kantonalen und
+kommunalen Steuern befreit.
+1
+
+§ 31.
+
+Vermögensrechtliche Verantwortlichkeit
+
+Für die Verbindlichkeiten der FHNW haften die Kantone subsidiär.
+Gegenüber Dritten haften sie solidarisch, im internen Verhältnis haften sie gemäss dem Finanzierungsanteil im Zeitpunkt der Entstehung
+einer Verpflichtung.
+2
+Die FHNW ist verpflichtet, besondere Risiken zu versichern.
+3
+Die Organe der FHNW haften für Schäden, die sie der FHNW aus
+absichtlicher oder fahrlässiger Pflichtverletzung verursachen.
 4
-Beim Verzicht auf Departemente fallen die Zuständigkeiten der Departementsdirektionen an die Fachhochschuldirektion. Die Übertragung auf die Abteilungsleitungen bleibt vorbehalten.
+Die Mitarbeitenden haften für Schäden, die sie der FHNW aus absichtlicher oder grobfahrlässiger Pflichtverletzung verursachen.
+1
+
+Siebtes Kapitel: Rechtsschutz
+§ 32.
+1
+
+Verwaltungsverfahren
+
+Für den Erlass von Verfügungen gilt das Recht des Kantons Aargau.
 
 9
-1. 5. 1998 49
 
 428.100
+§ 33.
 
-Fachhochschule
+Fachhochschulen
 
-Abteilungsleitungen
-§ 34. Die Zusammensetzung, Aufgaben und Zuständigkeiten der
-Abteilungsleitungen richten sich nach dem Statut.
-Revisionsstelle
-§ 35. Die Revisionsstelle prüft das Rechnungswesen der FHBB, erstattet dem Fachhochschulrat Bericht und stellt Antrag über Genehmigung oder Rückweisung der Jahresrechnung.
+Beschwerdekommission 8)
+
+Die Regierungen der Vertragskantone wählen jeweils für eine Amtsperiode von vier Jahren eine Beschwerdekommission mit fünf Mitgliedern einschliesslich Präsidentin oder Präsident.
 2
-Sie prüft im weiteren
-a) die Ordnungsmässigkeit und Richtigkeit der Informationen, die
-von der FHBB über ihre Tätigkeit erarbeitet werden;
-b) das richtige und zweckmässige Funktionieren der Planungs-, Kontroll-, Steuerungs- und Berichtssysteme der FHBB.
+Die Vertragskantone werden je durch mindestens ein Mitglied in der
+Beschwerdekommission vertreten.
+3
+Für das Verfahren gilt das Recht des Kantons Aargau.
+4
+Die Beschwerdekommission befindet über Beschwerden gegen Verfügungen der FHNW und entscheidet in personalrechtlichen Streitigkeiten.
+5
+Mit der Beschwerde können alle Mängel des Verfahrens und der angefochtenen Verfügungen geltend gemacht werden. Bei Beschwerden
+gegen Prüfungsentscheide ist die Rüge der Unangemessenheit der Bewertung jedoch ausgeschlossen.
+6
+Beschwerdeentscheide über das Ergebnis von Prüfungen sind endgültig. Die übrigen Beschwerdeentscheide können mit verwaltungsgerichtlicher Beschwerde an das Verwaltungsgericht des Kantons Aargau weitergezogen werden.
+7
+Entscheide der Beschwerdekommission in personalrechtlichen Streitigkeiten können an das Personalrekursgericht des Kantons Aargau
+weitergezogen werden.
+8
+Die Beschwerdekommission informiert den Fachhochschulrat jährlich summarisch über die erledigten Verfahren.
+1
 
-Fünftes Kapitel: Berichterstattung und Aufsicht
-Berichterstattung an die Kantone
-§ 36. Die FHBB unterbreitet den Regierungen der Vertragskantone
-zuhanden der Parlamente jährlich einen Geschäftsbericht der FHBB.
-Dieser Bericht enthält auch Ausführungen über die Erfüllung des Leistungsauftrags gemäss § 31 lit. b.
-Aufsicht
-§ 37. Die Regierungen der Vertragskantone führen gemeinsam die
-Oberaufsicht über die FHBB.
+Achtes Kapitel: Schluss- und Übergangsbestimmungen
+§ 34.
 
-Sechstes Kapitel:
-Finanzierung, Rechnungswesen, Steuerfreiheit
-Finanzierung
-§ 38. Die FHBB finanziert ihre Aufwendungen durch:
-a) Beiträge der Vertragskantone;
-b) Beiträge des Bundes;
-c) Beiträge der Herkunftskantone ausserkantonaler Studierender;
-d) nationale, europäische und andere internationale Förderungsmittel;
-e) Gebühreneinnahmen;
-f) Entgelte für Dienstleistungen;
-g) Fonds, Schenkungen, Spenden und weitere Drittmittel.
+Übergang der bisherigen Fachhochschulen
+
+1
+
+Die FHNW besteht bei ihrer Gründung aus
+a)
+der Fachhochschule Aargau (FHA) mit den Fachbereichen
+Technik, Wirtschaft, Gestaltung und Kunst, Soziale Arbeit
+und Pädagogik;
+b)
+der Fachhochschule beider Basel (FHBB) mit den Fachbereichen Bau, Industrie (inkl. Chemie), Wirtschaft, Gestaltung
+und Kunst;
+c)
+der Fachhochschule Solothurn (FHSO) mit den Fachbereichen Technik, Wirtschaft und Soziale Arbeit (inkl. angewandte Psychologie);
+d)
+der Hochschule für Pädagogik und Soziale Arbeit beider Basel (HPSA-BB);
+e)
+der Pädagogischen Fachhochschule Solothurn (PHSO).
+
+8)
+
+§ 33: Betreffend der Organisation der Beschwerdekommission siehe das Reglement über die Organisation der Beschwerdekommission der Fachhochschule Nordwestschweiz (FHNW) vom 25. 9. 2007, publiziert im Internet unter http://www.fhnw.ch.
 
 10
 
-Fachhochschulvertrag mit BL
+Fachhochschule Nordwestschweiz: Vertrag
 
 428.100
 
+Die Verträge zwischen den Kantonen Basel-Landschaft und BaselStadt über die Fachhochschule beider Basel (Fachhochschulvertrag)
+in Kraft seit 1. August 1997 und über die Hochschule für Pädagogik
+und Soziale Arbeit beider Basel (HPSA-BB) in Kraft seit 1. Januar
+2004 werden mit Inkrafttreten dieses Vertrages aufgehoben.
+3
+Die Integration der Musikhochschule und der schola cantorum der
+Musikakademie der Stadt Basel erfolgt im Jahr 2008. Die Regierung
+des Kantons Basel-Stadt trifft alle dafür erforderlichen Vorkehrungen.
+4
+Auf das Gründungsdatum der FHNW hin erstellen die in
+Abs. 1 lit. a-e genannten Institutionen Übergabebilanzen, deren Aktiven und Passiven nach von den Regierungen der Trägerkantone
+gemeinsam festgelegten Grundsätzen zu bewerten und zu übernehmen sind. Mobilien, Einrichtungen und Informatikwerte werden der
+FHNW unentgeltlich übergeben. Die Immobilien bleiben im Besitz
+der Kantone. Für die Musikhochschule und die schola cantorum der
+Musikakademie der Stadt Basel erstellt die Musikakademie eine
+Übergabebilanz auf das Integrationsdatum hin.
+5
+Die Berechnung der für die erste Leistungsauftragsperiode gültigen
+Beitragsquote erfolgt auf der Basis der Studierendenzahlen pro Fachbereich im Jahr 2003.
+6
+Zur Abfederung der prognostizierten Mehrbelastung der Kantone
+Aargau und Solothurn verzichtet der Kanton Basel-Stadt in den
+Jahren 2008 bis 2011 auf einen Teil der berechneten Entlastung. Auf
+der Basis der im Jahr 2004 prognostizierten Entlastung für Basel-Stadt in der Höhe von 8,1 Millionen Franken im Jahr 2008 beträgt
+die Abfederung im Jahr 2008 Fr. 1,4 Mio., im Jahr 2009 Fr. 1,0 Mio., im
+Jahr 2010 Fr. 1,0 Mio. und im Jahr 2011 Fr. 0,4 Mio. Der Kanton Aargau wird im Jahr 2008 um Fr. 0,4 Mio. entlastet, die Entlastung für den
+Kanton Solothurn beträgt im Jahr 2008 Fr. 1,0 Mio., im Jahr 2009 Fr.
+1,0 Mio, im Jahr 2010 Fr. 1,0 Mio. und im Jahr 2011 Fr. 0,4 Mio. Ent spricht die tatsächliche Entlastung des Kantons Basel-Stadt nicht der
+Prognose von 8,1 Millionen Franken, erfolgt eine anteilsmässige Anpassung der Abfederung.
+7
+Der Fachhochschulrat der FHNW erlässt mit Zustimmung der Regierungen Übergangsbestimmungen, soweit die Inbetriebnahme der
+FHNW und die Überführung der bisherigen kantonalen Fachhochschulen dies erfordern.
+8
+Ist die Ausfertigung neuer Arbeitsverträge für die Mitarbeitenden
+der FHNW bis zum Gründungstermin der FHNW nicht möglich, gelten die zu diesem Zeitpunkt bestehenden Arbeitsverträge und die damit verbundenen Versicherungsverhältnisse mit den bisherigen Pensionskassen bis zu dem von den Regierungen gemeinsam festgelegten
+Termin weiter. Neu eintretende Mitarbeitende werden nach den bisher am Arbeitsort geltenden Bedingungen angestellt.
+9
+Mitarbeitenden, die ihre bisherige Funktion in der FHNW beibehalten, ist der nominelle Besitzstand gewährleistet.
+10
+Die FHNW übernimmt alle vertraglichen Verpflichtungen der in
+Abs. 1 und 2 genannten Vorgängerinstitutionen.
+11
+Die Einberufung der Eröffnungssitzung der IPK erfolgt durch das
+Parlamentsbüro desjenigen Kantons, in dem die FHNW ihren Sitz hat.
 2
-
-Die Vertragskantone entrichten Beiträge an sämtliche Kosten der
-FHBB aufgrund einer gemeinsam festgelegten Beitragsquotenformel.
-Deren Elemente sind insbesondere das Verhältnis der aus den Vertragskantonen stammenden Studierenden und die Berücksichtigung
-ihrer Verteilung auf die nach ihren Kosten gewichteten Studienrichtungen. Dabei wird auf das fünfjährige gleitende Mittel der Werte abgestellt. Die Beitragsquoten werden alle drei Jahre neu festgelegt. Für die
-ersten drei Betriebsjahre betragen die Quoten für den Kanton BaselStadt 33%, für den Kanton Basel-Landschaft 67%.
-Finanzkompetenzen
-§ 39. Die Parlamente der Vertragskantone bewilligen mit dem Budget des Kantons jährlich einen globalen Beitrag an die Betriebskosten,
-einschliesslich der Kosten für den laufenden Unterhalt und die Apparateanschaffungen, sowie die Amortisation und die Verzinsung des Kapitals für Investitionen. Die Kosten für Investitionen sind im Budget
-der FHBB gesondert auszuweisen.
-Rechnungswesen
-§ 40. Das Rechnungswesen der FHBB wird nach anerkannten kaufmännischen Grundsätzen geführt.
-Überschuss und Fehlbetrag
-§ 41. Erzielt die FHBB einen Überschuss, so werden daraus Reserven gebildet. Diese dienen der FHBB insbesondere zur Deckung allfälliger späterer Fehlbeträge und zur Finanzierung künftiger Investitionen.
-2
-Ein Fehlbetrag wird auf das kommende Jahr vorgetragen.
-Steuerfreiheit
-§ 42. Die FHBB ist in den Vertragskantonen von allen kantonalen
-und kommunalen Steuern befreit.
-
-Siebentes Kapitel: Rechtsschutz
-Verfügungsverfahren
-§ 43. Für den Erlass von Verfügungen der FHBB gilt das Recht des
-Kantons Basel-Landschaft.
 
 11
-1. 5. 1998 49
 
 428.100
 
-Fachhochschule
+Fachhochschulen
 
-Beschwerdekommission
-§ 44. Für die FHBB wird jeweils auf eine Amtsdauer von vier Jahren
-eine Beschwerdekommission mit fünf Mitgliedern gewählt.
+Mit dem Inkrafttreten dieses Vertrages bzw. mit der Integration der
+heutigen Fachhochschulen in die FHNW enden alle Amtsperioden
+der an den bisherigen Institutionen eingesetzten Gremien.
+12
+
+§ 35.
+
+Liegenschaften
+
+Für die bei Inkrafttreten dieses Vertrages von den Fachhochschulen
+genutzten Liegenschaften der Vertragskantone werden Mietverträge
+zwischen der FHNW und den Vertragskantonen zu marktgerechten
+Mietpreisen abgeschlossen.
 2
-Der Regierungsrat des Kantons Basel-Landschaft wählt drei, der
-Regierungsrat des Kantons Basel-Stadt zwei Mitglieder.
+Die Regierungen legen die Methodik für die Berechnung der Mietpreise und die Anpassungen an die Preisentwicklung für die neue
+Leistungsauftragsperiode fest.
 3
-Der Präsident oder die Präsidentin wird vom Regierungsrat des Kantons Basel-Landschaft im Einvernehmen mit dem Regierungsrat des
-Kantons Basel-Stadt bestimmt.
+Aus den bestehenden Mietverträgen zwischen den bisherigen Fachhochschulen oder Kantonen und Dritten übernimmt die FHNW die
+Rechte und Pflichten der Mieterin.
 4
-Für das Verfahren der Beschwerdekommission gilt das Recht des
-Kantons Basel-Landschaft.
+Abschreibungen des Mieterausbaus übernimmt die FHNW pro rata.
+Die Abschreibungsdauer richtet sich nach der vertraglichen Mindestmietdauer.
 5
-Bei der Beschwerdekommission kann gegen Verfügungen der FHBB
-Beschwerde geführt werden.
+Zur Optimierung von Standorten und zur Bereitstellung von Zusatzflächen auf Grund steigender Studierendenzahlen können die Vertragskantone der FHNW bis spätestens zehn Jahre nach Inkrafttreten
+dieses Vertrages und unter Vorbehalt von Abs. 6 Flächen im nachfolgend definierten Umfang vermieten:
+a)
+Kanton Aargau: 24'500 m² Hauptnutzfläche am Standort
+Brugg- Windisch als Ersatz von 20'000 m² Hauptnutzfläche;
+b)
+Kantone Basel-Landschaft und Basel-Stadt: 12'000 m² Hauptnutzfläche als Ersatz von 9'100 m² Hauptnutzfläche (Gestaltung und Kunst) und 16'800 m² Hauptnutzfläche als Ersatz
+von 15'070 m² (Pädagogik und Soziale Arbeit);
+c)
+Kanton Solothurn: 10'000 m² Hauptnutzfläche am Standort
+Olten, als Ersatz von 3'000 m² Hauptnutzfläche.
 6
-Beschwerdeentscheide über das Ergebnis von Prüfungen sind endgültig. Die übrigen Beschwerdeentscheide können nach dem Recht des
-Kantons Basel-Landschaft an das basellandschaftliche Verwaltungsgericht weitergezogen werden.
+Voraussetzung für die Vermietung der in Abs. 5 lit. a-c definierten
+Flächen ist:
+a)
+ein positiver Subventionsentscheid durch den Bund für diejenigen Bereiche, die der Bundesgesetzgebung unterstehen;
+b)
+der Nachweis, dass die massgebenden Kriterien des Bundes
+sinngemäss eingehalten werden für diejenigen Bereiche, die
+nicht der Bundesgesetzgebung unterstehen.
+7
+Ist die Voraussetzung in Abs. 6 erfüllt, ist die FHNW zum Abschluss
+von langfristigen Mietverträgen zu marktgerechten Mietpreisen mit
+den Vertragskantonen für die in Abs. 6 lit. a-c definierten neuen Flächen verpflichtet.
+1
 
-Achtes Kapitel: Strafbestimmungen
-Strafbestimmungen
-§ 45. Wer einen Titel nach § 16 Abs. 1 führt, ohne die erforderlichen
-Prüfungen bestanden zu haben, wird mit Haft oder Busse bestraft.
-2
-Widerhandlungen sind auch strafbar, wenn sie fahrlässig begangen
-werden.
+§ 36.
 
-Neuntes Kapitel: Übrige Zuständigkeiten kantonaler Behörden
-Parlamente der Vertragskantone
-§ 46. Die Parlamente der Vertragskantone entscheiden über die Erweiterung der FHBB im Sinne von § 2.
-Regierungen der Vertragskantone
-§ 47. Die Regierungen der Vertragskantone
-a) wählen die Mitglieder des Fachhochschulrates und der Beschwerdekommission;
-b) legen im Zusammenwirken mit den Parlamenten die Grundsätze
-für den Leistungsauftrag fest;
-c) bestimmen den Sitz der FHBB.
+Pensionskasse
+
+Für eine Übergangsfrist von höchstens 5 Jahren bleiben die Mitarbeitenden der FHNW bei ihrer bisherigen Pensionskasse versichert und
+neu eintretende Mitarbeitende werden bei derjenigen Pensionskasse
+versichert, die mit ihrer Arbeit die engste Verbindung aufweist.
+1
 
 12
 
-Fachhochschulvertrag mit BL
+Fachhochschule Nordwestschweiz: Vertrag
 
 428.100
 
-Zehntes Kapitel: Schluss- und Übergangsbestimmungen
-Übergang der IBB
-§ 48. Mit Inkrafttreten dieses Vertrages geht die IBB auf die FHBB
-über und wird das Abkommen vom 11./12. September 1989 zwischen
-den Kantonen Basel-Stadt und Basel-Landschaft zum Betrieb der Ingenieurschule beider Basel (HTL) in Muttenz (GS 30.241 bzw. SG
-422.100) aufgehoben.
-2
-Die Vertragskantone stellen der FHBB die vorhandenen Mobilien
-und Immobilien der IBB zur Verfügung.
+Im Zeitpunkt des Übertritts von der bisherigen Pensionskasse in diejenige Pensionskasse eines Vertragskantons, mit der die FHNW einen
+Anschlussvertrag für alle Mitarbeitenden abgeschlossen hat, gleichen
+alle Kantone eine allfällige Deckungslücke in der bisherigen Pensionskasse aus.
 3
-Für die Mitarbeiterinnen und Mitarbeiter der IBB bleibt der Besitzstand bis zum Ablauf der Amtsperiode gewahrt. Auf diesen Zeitpunkt
-vereinheitlicht der Fachhochschulrat die dienstrechtlichen Bedingungen.
-Übernahme der HWVB
-§ 49. Die Regierungen der Vertragskantone schliessen die Verträge
-zur Übernahme der HWVB durch die FHBB.
+Die Mitarbeitenden treten mit ihrer reglementarischen Austrittsleistung in diejenige Pensionskasse ein, mit der die FHNW einen Anschlussvertrag für alle Mitarbeitenden abgeschlossen hat.
+4
+Der Kanton Aargau gleicht der Aargauischen Pensionskasse die Deckungslücke für die aktiven Versicherten und für die Rentner der
+FHA aus. Die Kantone Basel-Landschaft und Basel-Stadt gleichen
+der Basellandschaftlichen Pensionskasse die Deckungslücke für die
+aktiven Versicherten und für die Rentner der FHBB und der HPSABB aus. Der Kanton Solothurn gleicht der Pensionskasse des Kantons
+Solothurn die Deckungslücke für die aktiven Versicherten der FHSO
+und der PHSO aus. Der Kanton Basel-Stadt gleicht der Pensionskasse
+des Kantons Basel-Stadt eine allfällige Deckungslücke für die aktiven
+Versicherten und für die Rentner der Musikakademie der Stadt Basel
+aus.
+5
+Die Kantone überweisen auf den Zeitpunkt der Überführung den
+Betrag für die geschätzte Deckungslücke. Die Differenz zwischen der
+geschätzten und der nach Vorliegen der Jahresrechnung der Pensionskasse definitiven Deckungslücke wird verzinst und ausgeglichen. Dabei gelangt der Zinssatz für Anleihen der Kantone gemäss Ausweis
+der Schweizerischen Nationalbank zur Anwendung.
+6
+Die Kantone Basel-Landschaft und Basel-Stadt einigen sich in einer
+separaten Vereinbarung über den Ausgleich der Deckungslücke der
+Basellandschaftlichen Pensionskasse für die aktiven Versicherten und
+Rentner der ehemaligen FHBB und HPSA-BB.
+7
+Der Anschlussvertrag zwischen der FHNW und der Pensionskasse
+legt fest, wie die Renten angepasst werden und wie die daraus entstehenden Kosten zwischen der FHNW und der Pensionskasse aufgeteilt
+werden.
+8
+Die Kantone Basel-Landschaft und Basel-Stadt übernehmen ab dem
+Zeitpunkt der Errichtung der FHNW die Kosten für die Gewährung
+des Teuerungsausgleichs auf die Renten der ehemaligen FHBB- und
+HPSA-Mitarbeitenden. Über die Aufteilung der Kosten einigen sich
+die beiden Kantone in einer separaten Vereinbarung.
+9
+Die Kantone stellen sicher, dass die Berechnung der Deckungslücken in den betroffenen Pensionskassen auf einer vergleichbaren
+Grundlage erfolgt.
 2
-Die bisherigen Mitarbeiterinnen und Mitarbeiter der HWVB können die Versicherung in der Pensionskasse des Kantons Basel-Stadt
-weiterführen.
-Anforderungen an die Lehrkräfte
-§ 50. Dozentinnen und Dozenten, welche die Anforderungen nach
-§ 22 im Zeitpunkt der Übernahme nicht erfüllen, können zur Fortbildung verpflichtet werden.
+
+§ 37.
+
 Beilegung von Streitigkeiten
-§ 51. Streitigkeiten zwischen den Vertragskantonen aus diesem Vertrag sollen womöglich einvernehmlich beigelegt werden.
+
+Streitigkeiten aus diesem Vertrag zwischen den Vertragskantonen
+sollen womöglich einvernehmlich beigelegt werden.
 2
-Ist eine Verständigung nicht möglich, so entscheidet ein aus drei Personen bestehendes Schiedsgericht endgültig.
-3
-Jede Partei bezeichnet im Streitfall eine Richterin oder einen Richter, die zusammen eine Vorsitzende oder einen Vorsitzenden bestimmen. Können sie sich nicht einigen, so wird die vorsitzende Richterperson von der Präsidentin oder vom Präsidenten des Schweizerischen
-Bundesgerichts bestimmt.
+Ist eine einvernehmliche Beilegung einer Streitigkeit nicht möglich,
+entscheidet ein aus fünf Personen bestehendes Schiedsgericht endgültig.
+1
 
 13
-1. 5. 1998 49
 
 428.100
 
-Fachhochschule
+Fachhochschulen
 
-Dauer des Vertrags
-§ 52. Dieser Vertrag tritt unter Vorbehalt der Genehmigung durch
-die Parlamente der Vertragskantone sowie der Annahme in einer allfälligen Volksabstimmung in Kraft. Den Zeitpunkt des Inkrafttretens
-bestimmen die Regierungen der Vertragskantone im gegenseitigen
-Einvernehmen.4)
-2
-Der Vertrag gilt ab Inkrafttreten für fünf Jahre fest. Er ist nachher mit
-einer zweijährigen Kündigungsfrist jeweils auf Ende eines Schuljahres
-kündbar.
+Die Regierungen der Vertragskantone bezeichnen im Streitfall je
+eine Richterin oder einen Richter, die zusammen eine Vorsitzende
+oder einen Vorsitzenden bestimmen. Können sie sich nicht einigen, so
+wird die vorsitzende Richterperson von der Präsidentin oder vom Präsidenten des Schweizerischen Bundesgerichts bestimmt.
 3
-Im Falle der Kündigung einigen sich die Vertragskantone über die
-Auflösung der FHBB. Dabei ist den Anteilen der von den Kantonen
-eingebrachten Güter Rechnung zu tragen.
-Basel, den 17. Dezember 1996
-Im Namen des Regierungsrates
-des Kantons Basel-Stadt
-Der Präsident: Jörg Schild
-Der Staatsschreiber: Dr. Robert Heuss
-Liestal, den 26. November 1996
-Im Namen des Regierungsrates
-des Kantons Basel-Landschaft
-Der Präsident: Eduard Belser
-Der 2. Landschreiber: Dr. Alex Achermann
 
-4)
+§ 38.
 
-Wirksam seit 1. 8. 1997.
+Vertragsbeginn und Ende
+
+Nach der Genehmigung des Vertrags durch die Parlamente der Vertragskantone und nach Annahme in allfälligen Volksabstimmungen
+sowie nach der Genehmigung des ersten Leistungsauftrags durch die
+Parlamente bestimmen die Regierungen der Vertragskantone im gegenseitigen Einvernehmen den Zeitpunkt des Inkrafttretens des Vertrags. 9)
+2
+Der Vertrag gilt ab Inkrafttreten für zwei Leistungsauftragsperioden
+fest. Anschliessend ist er jeweils auf das Ende einer Leistungsauftragsperiode kündbar. Einigen sich die Vertragskantone nach Ablauf einer
+Leistungsauftragsperiode nicht auf einen neuen Leistungsauftrag, ist
+er auf das Ende eines Kalenderjahres kündbar. Die Kündigungsfrist
+beträgt zwei Jahre.
+3
+Im Falle der Kündigung einigen sich die Regierungen der Vertragskantone über die Modalitäten der Auflösung der FHNW. Dabei ist
+den bestehenden Verpflichtungen und den Anteilen der von den
+Kantonen eingebrachten Güter Rechnung zu tragen.
+1
+
+Aarau, den 27. Oktober 2004
+Im Namen des Regierungsrates des Kantons Aargau
+Landammann Roland Brogli
+Staatsschreiber Dr. Peter Grünenfelder
+Liestal, den 9. November 2004
+Im Namen des Regierungsrates des Kantons Basel-Landschaft
+Regierungspräsident Adrian Ballmer
+Landschreiber Walter Mundschin
+Basel, den 9. November 2004
+Im Namen des Regierungsrates des Kantons Basel-Stadt
+Regierungspräsident Jörg Schild
+Staatsschreiber Dr. Robert Heuss
+Solothurn, den 9. November 2004
+Im Namen des Regierungsrates des Kantons Solothurn
+Frau Landammann Ruth Gisi
+9)
+
+Wirksam seit 1. 1. 2006.
 
 14
+
+Fachhochschule Nordwestschweiz: Vertrag
+
+428.100
+
+Staatsschreiber Dr. Konrad Schwaller
+
+15
