@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD)"
 short: "LTD"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20050201-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulla tariffa delle dogane
 632.10
 
 (LTD)
-del 9 ottobre 1986 (Stato 1° febbraio 2005)
+del 9 ottobre 1986 (Stato 13 dicembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 28 e 29 della Costituzione federale1;
@@ -30,9 +30,8 @@ Obbligo doganale generale
 1 Tutte le merci importate o esportate attraverso la linea doganale svizzera devono
 
 essere sdoganate conformemente alla tariffa generale degli allegati 1 e 2.3
-2 Sono salve le deroghe previste in trattati, in disposizioni speciali di leggi o in
+2 Sono salve le deroghe previste in trattati, in disposizioni speciali di leggi o in ordinanze emanate dal Consiglio federale in virtù della presente legge.
 
-ordinanze emanate dal Consiglio federale in virtù della presente legge.
 Art. 2
 
 Computo dei dazi
@@ -45,10 +44,9 @@ tà di misura per il loro sdoganamento.
 Consiglio federale emana prescrizioni intese ad assicurare lo sdoganamento
 secondo il peso lordo e a impedire gli abusi e le parzialità che possano risultare da
 questa modalità di computo dei dazi.
-3 Il
+3 Il peso determinante i dazi è arrotondato ai 100 grammi seguenti, quando l’aliquota
 
-peso determinante i dazi è arrotondato ai 100 grammi seguenti, quando
-l’aliquota è stabilita per 100 chilogrammi.
+è stabilita per 100 chilogrammi.
 
 Sezione 2: Tariffe doganali
 Art. 3
@@ -76,12 +74,11 @@ Tariffe doganali
 
 Tariffa d’uso
 
-1 Se gli interessi dell’economia svizzera lo esigono, il Consiglio federale può applicare
+1 Se gli interessi dell’economia svizzera lo esigono, il Consiglio federale può appli-
 
-provvisoriamente accordi relativi a dazi e mettere temporaneamente in vigore le aliquote
-di dazio che ne conseguono. Parimenti esso può mettere provvisoriamente in vigore le
-aliquote di dazio conseguenti da accordi ch’esso può applicare provvisoriamente in virtù
-dell’articolo 2 della legge federale del 25 giugno 19824 sulle misure economiche esterne.
+care provvisoriamente accordi relativi a dazi e mettere temporaneamente in vigore le
+aliquote di dazio che ne conseguono. Parimenti esso può mettere provvisoriamente
+in vigore le aliquote di dazio conseguenti da accordi ch’esso può applicare provvisoriamente in virtù dell’articolo 2 della legge federale del 25 giugno 19824 sulle misure economiche esterne.
 2 Il Consiglio federale può ridurre le aliquote di dazio che risultino troppo elevate
 
 rispetto a quelle diminuite da trattati internazionali.
@@ -121,9 +118,9 @@ Art. 6
 
 Stato di necessità
 
-In circostanze straordinarie, segnatamente nel caso di cataclismi, di carestia o di rincaro delle derrate alimentari e delle merci indispensabili, il Consiglio federale può accordare agevolazioni doganali temporanee o, eccezionalmente, anche la franchigia
+In circostanze straordinarie, segnatamente nel caso di cataclismi, di carestia o di rincaro delle derrate alimentari e delle merci indispensabili, il Consiglio federale può
+accordare agevolazioni doganali temporanee o, eccezionalmente, anche la franchigia
 doganale.
-
 4
 5
 6
@@ -144,10 +141,11 @@ Art. 7
 
 Condizioni straordinarie nelle relazioni con l’estero
 
-Se, per effetto di provvedimenti esteri o di condizioni straordinarie all’estero, le relazioni
-commerciali con l’estero fossero influenzate a tal punto da pregiudicare interessi economici svizzeri essenziali, il Consiglio federale può, fintanto che le condizioni lo esigano,
-mutare le relative aliquote, gravare di diritti doganali le merci esenti e prendere qualunque
-altra misura opportuna.
+Se, per effetto di provvedimenti esteri o di condizioni straordinarie all’estero, le
+relazioni commerciali con l’estero fossero influenzate a tal punto da pregiudicare
+interessi economici svizzeri essenziali, il Consiglio federale può, fintanto che le
+condizioni lo esigano, mutare le relative aliquote, gravare di diritti doganali le merci
+esenti e prendere qualunque altra misura opportuna.
 
 Sezione 4:
 Statistica del commercio esterno7
@@ -164,7 +162,8 @@ Modifiche nell’ambito del Sistema armonizzato12
 1 Il Consiglio federale è autorizzato a accettare gli emendamenti raccomandati dal
 
 Consiglio di cooperazione doganale in virtù dell’articolo 16 della Convenzione
-internazionale del 14 giugno 198313 sul sistema armonizzato di designazione e di codificazione delle merci e ad adattare la tariffa generale.
+internazionale del 14 giugno 198313 sul sistema armonizzato di designazione e di
+codificazione delle merci e ad adattare la tariffa generale.
 2 Esso può, giusta l’articolo 3 capoverso 1 lettera c di questa Convenzione, designare
 
 delle linee tariffarie della tariffa generale quali linee statistiche nella tariffa d’uso,
@@ -201,8 +200,7 @@ Art. 9a14
 Modifiche convenute nell’ambito dell’OMC
 
 Il Consiglio federale è abilitato a modificare temporaneamente la tariffa generale
-delle dogane quando una modifica della lista LIX-Svizzera-Liechtenstein15 si
-applica provvisoriamente.
+delle dogane quando una modifica della lista LIX-Svizzera-Liechtenstein15 si applica provvisoriamente.
 
 Sezione 6:16
 Applicazione di accordi internazionali nel settore agricolo
@@ -220,16 +218,17 @@ fissare le aliquote di dazio.
 3 Se le condizioni di mercato richiedono adeguamenti frequenti, il Consiglio federale
 
 può delegare questa competenza al Dipartimento federale dell’economia.17
-4 Fatto salvo l’articolo 13 capoverso 1 lettere c e d della presente legge, negli articoli
-20-22 della legge sull’agricoltura18 sono disciplinati i seguenti principi e competenze:
+4 Fatto salvo l’articolo 13 capoverso 1 lettere c e d della presente legge, negli artico-
 
+li 20–22 della legge sull’agricoltura18 sono disciplinati i seguenti principi e competenze:
 a.
 
 la determinazione di prezzi soglia;
 
 b.
 
-la determinazione, la modifica e la ripartizione dei contingenti doganali elencati nell’allegato 2;
+la determinazione, la modifica e la ripartizione dei contingenti doganali
+elencati nell’allegato 2;
 
 c.
 
@@ -240,12 +239,10 @@ Art. 11
 
 Clausole di salvaguardia
 
-1 Secondo
+1 Secondo le clausole di salvaguardia menzionate negli accordi internazionali relativi
 
-le clausole di salvaguardia menzionate negli accordi internazionali
-relativi al settore agricolo, il Consiglio federale può aumentare temporaneamente le
-aliquote della tariffa generale concernenti i prodotti agricoli.
-
+al settore agricolo, il Consiglio federale può aumentare temporaneamente le aliquote
+della tariffa generale concernenti i prodotti agricoli.
 14
 15
 
@@ -303,8 +300,10 @@ a.
 
 applica accordi a titolo provvisorio (art. 4 cpv. 1);
 
-b.26 sono adottati provvedimenti in base agli articoli 4–7 e 9a o in base alla
-sezione 6;
+b.26
+
+sono adottati provvedimenti in base agli articoli 4–7 e 9a o in base alla sezione 6;
+
 c.
 
 vengono fissati nuovi prezzi soglia;
@@ -356,11 +355,9 @@ Art. 15
 
 Esecuzione
 
-1 Il
+1 Il Consiglio federale è incaricato dell’esecuzione. Esso emana le disposizioni tran-
 
-Consiglio federale è incaricato dell’esecuzione. Esso emana le disposizioni
-transitorie.
-
+sitorie.
 2 L’Amministrazione delle dogane pubblica la tariffa d’uso.
 
 Art. 16
@@ -370,9 +367,9 @@ Modificazione e abrogazione del diritto federale vigente
 1 Il Consiglio federale adatta alla tariffa generale della presente legge le disposizioni
 
 della legislazione federale che recano voci tariffali e le mette in vigore simultaneamente alla presente legge.
-2 La legge federale del 19 giugno 195928 su la tariffa delle dogane svizzere è
-abrogata.
+2 La legge federale del 19 giugno 195928 su la tariffa delle dogane svizzere è abro-
 
+gata.
 Art. 17
 
 Referendum e entrata in vigore
@@ -383,8 +380,8 @@ Referendum e entrata in vigore
 Data dell’entrata in vigore: 1° gennaio 198829
 
 Disposizione finale30
-Il Consiglio federale è autorizzato ad adeguare la tariffa generale in seguito alla
-soppressione della denaturazione dei cereali panificabili nell’ambito dell’abrogazione della legge sui cereali.
+Il Consiglio federale è autorizzato ad adeguare la tariffa generale in seguito alla soppressione della denaturazione dei cereali panificabili nell’ambito dell’abrogazione
+della legge sui cereali.
 
 27
 28
@@ -412,14 +409,17 @@ La tariffa non è più pubblicata nella RS (art. 15 cpv. 1 dell’O del 17 nov. 
 pubblicazioni ufficiali – RS 170.512.1). Per lo stato attuale, vedi RU 1987 1876 2311,
 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232 art. 1,
 1993 955 all. 2004 art. 1, 1994 1430 art. 1 1634 n. I 9 2785 art. 1, 1995 1829 art. 1 4932
-art. 1 e 2 5366 art. 1, 1996 3310 art. 1, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998
-1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1
-cpv. 2, 2002 3643, 2003 529 art. 1, 2005 503; RS 641.51 allegato n. 1, 641.61 allegato 2
-n. 3.
-Il testo di queste modifiche può essere consultato presso la Direzione generale delle dogane, 3003 Berna. Inoltre queste modifiche sono riprese nella tariffa generale pubblicata su
-Internet sotto www.dogana.admin.ch.
+art. 1 e 2 5366 art. 1, 1996 3310 art. 1, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1,
+1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409
+art. 1 cpv. 2, 2002 3643, 2003 529 art. 1, 2005 503 5447 art. 1; RS 641.51 all. n. 1,
+641.61 all. 2 n. 3.
+Il testo di queste modifiche può essere consultato presso la Direzione generale delle
+dogane, 3003 Berna. Inoltre queste modifiche sono riprese nella tariffa generale
+pubblicata su Internet sotto www.dogana.admin.ch.
 Le modifiche saranno parimenti inserite nella tariffa d’uso delle dogane (documento D 3)
-pubblicata in virtù dell’art. 15 cpv. 2 del presente testo. La nuova tariffa d’uso verrà pubblicata il 1° gen. 2002 dalla Direzione generale delle dogane, 3003 Berna, dove potrà essere pure consultata e ordinata.
+pubblicata in virtù dell’art. 15 cpv. 2 del presente testo. La nuova tariffa d’uso verrà
+pubblicata dalla Direzione generale delle dogane, 3003 Berna, dove potrà essere pure
+consultata e ordinata.
 
 7
 
