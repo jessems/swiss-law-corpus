@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "953.100"
-title: "Gesetz betreffend Organisation und Verwaltung der Basler Verkehrs-Betriebe (BVB)"
+title: "Organisationsgesetz der Basler Verkehrs-Betriebe"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/18347/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/18350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4292"
 format: "pdf"
 ---
@@ -13,203 +13,363 @@ BVB: Organisationsgesetz
 
 953.100
 
-Gesetz betreffend Organisation und Verwaltung
-der Basler Verkehrs-Betriebe (BVB)
-Vom 16. Dezember 1971
-Der Grosse Rat des Kantons Basel-Stadt, auf den Antrag des Regierungsrates, erlässt folgendes Gesetz:
+Organisationsgesetz der Basler Verkehrs-Betriebe (BVB-OG)
+Vom 10. März 2004 (Stand 1. Januar 2006)
+Der Grosse Rat des Kantons Basel-Stadt,
+auf Antrag seiner Kommission,
+erlässt folgendes Gesetz:
 
-I. Allgemeines
+I. Rechtsform, Zweck und Aufgaben
+§ 1.
 
-§ 1. Der Kanton Basel-Stadt errichtet und betreibt auf seinem Gebiet
-Linien des öffentlichen Nahverkehrs; im Rahmen dieses Gesetzes
-überträgt er die Besorgung dieser Aufgabe den Basler Verkehrs-Betrieben (BVB).
-§ 2. Die Basler Verkehrs-Betriebe sind ein Unternehmen des Kantons und bilden einen Zweig der Kantonalen Verwaltung.
-§ 3. Gegen Ersatz der Selbstkosten können auch ausserhalb des Kantons Basel-Stadt Linien des öffentlichen Nahverkehrs zum Betrieb
-übernommen werden.
+Rechtsform
 
-II. Organisation
+Die Basler Verkehrs-Betriebe (BVB) sind ein Unternehmen des
+Kantons in der Form einer selbständigen öffentlich-rechtlichen Anstalt mit Sitz in Basel.
+2
+Die BVB sind ein marktorientiertes Unternehmen und werden soweit möglich nach unternehmerischen Grundsätzen geführt.
+1
 
-a. oberleitung und aufsicht
-§ 4. Dem Regierungsrat stehen Oberleitung und Aufsicht zu; ihm obliegen insbesondere:
-a) die Aufstellung des Voranschlages, die Prüfung des Jahresberichtes und der Jahresrechnung sowie deren Weiterleitung an den
-Grossen Rat;
-b) die Genehmigung der Beschlüsse des Verwaltungsrates gemäss § 9
-Abs. 1 lit. a und b;
-c)1) die Anstellung der Mitglieder der Geschäftsleitung.
-§ 5. Ein Mitglied des Regierungsrates übt als Vorsteher der Basler
-Verkehrs-Betriebe die unmittelbare Aufsicht aus.
-§ 6. Der Regierungsrat bezeichnet zur Prüfung der Rechnungsführung eine Kontrollstelle.
+§ 2.
 
-1)
+Geschäftszweck
 
-§ 4 lit. c in der Fassung von § 44 lit. p des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100).
+Die BVB errichten und betreiben Linien des öffentlichen Orts- und
+Regionalverkehrs.
+2
+Die BVB erstellen, unterhalten und betreiben Bahninfrastruktur und
+Nebenanlagen.
+3
+Die BVB erbringen ihre Leistungen im Auftrag des Kantons Basel-Stadt, anderer Gemeinwesen oder von Dritten.
+4
+Die BVB können Aufgaben an Dritte vergeben, Kooperationen mit
+anderen Unternehmen eingehen, an solchen Beteiligungen erwerben
+sowie allein oder mit Partnern Tochterunternehmen gründen.
+1
+
+§ 3.
+
+Weitere Aufgaben
+
+Die BVB nehmen im Rahmen ihres Geschäftszwecks Wartungs- und
+Unterhaltsaufgaben an Fahrzeugen und festen Anlagen wahr.
+2
+Die BVB können solche Aufgaben auch für Dritte wahrnehmen. Zudem können sie weitere Nebengeschäfte betreiben, sofern dadurch
+das Hauptgeschäft sinnvoll ergänzt oder durch Synergien Kosteneinsparungen beziehungsweise Gewinne erzielt werden können. Aufträge
+für Dritte sind zu mindestens kostendeckenden Bedingungen abzuwickeln.
+1
 
 1
-1. 9. 2000 56
 
 953.100
 
-Basler Verkehrs-Betriebe
+Öffentliche Verkehrsbetriebe
 
-b. die organe
-§ 7. Organe der Basler Verkehrs-Betriebe sind:
-a) der Verwaltungsrat,
-b) der Verwaltungsausschuss,
-c) der Direktor.
-a) Der Verwaltungsrat
-§ 8. Der Verwaltungsrat besteht aus 14 vom Grossen Rat auf dessen
-Amtsdauer zu wählenden Mitgliedern, aus 2 Vertretern des Kantons
-Basel-Landschaft und aus dem Vorsteher der BVB, der von Amtes
-wegen Präsident des Verwaltungsrates ist.2)
+II. Verhältnis zum Kanton Basel-Stadt
+§ 4.
+
+ÖV-Programm
+
+Die BVB unterstützen den Kanton bei der Erarbeitung des ÖV-Programms gemäss § 4 ÖVG und unterbreiten, gestützt auf ihre Marktkenntnisse, dem Kanton entsprechende Vorschläge.
+1
+
+§ 5.
+
+Leistungsvereinbarungen
+
+Die von den BVB für den Kanton zu erbringenden Verkehrsleistungen sowie die Leistungen im Bereich Betrieb und Unterhalt von
+Bahninfrastruktur und Nebenanlagen werden in Leistungsvereinbarungen gemäss § 5 ÖVG festgelegt. Um die mittelfristige Unternehmensplanung der BVB zu ermöglichen, kann der Kanton mit den
+BVB jeweils mehrjährige Rahmenvereinbarungen abschliessen.
+1
+
+§ 6.
+
+Koordination
+
+Die BVB koordinieren ihre Aktivitäten mit den betroffenen kantonalen und kommunalen Amtsstellen, insbesondere bei baulichen
+Massnahmen.
+1
+
+§ 7.
+1
+
+Mitgliedschaft in Verbünden
+
+Die BVB können Mitglied in Verkehrs- oder Tarifverbünden sein.
+
+III. Organe
+§ 8.
+1
+
+Organe der BVB
+
+Die Organe der BVB sind: 1)
+a)
+der Verwaltungsrat,
+b)
+die Geschäftsleitung,
+c)
+die Revisionsstelle.
+
+§ 9.
+
+Verwaltungsrat
+
+Der Verwaltungsrat besteht aus acht Mitgliedern. Von diesen werden
+drei durch den Grossen Rat, drei durch den Regierungsrat, eines
+durch die Mitarbeiterinnen und Mitarbeiter und eines durch den
+Kanton Basel-Landschaft gewählt. Die Amtsperiode beträgt jeweils
+vier Jahre. Die Präsidentin oder der Präsident wird durch den Regierungsrat bestimmt. Die Mitglieder des Verwaltungsrats können durch
+die für die Wahl zuständige Instanz abberufen werden.
+1
+
+1)
+
 2
-Eines der Mitglieder wird auf den Vorschlag des Personals gewählt.
-Es dürfen nicht mehr als zwei Mitglieder des Verwaltungsrates dem
-Personal angehören.
+
+Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
+-buchstaben.
+
+BVB: Organisationsgesetz
+
+953.100
+
+Der Verwaltungsrat tagt mindestens vierteljährlich und wird durch
+die Verwaltungsrats-Präsidentin/den Verwaltungsrats-Präsidenten, die
+Direktorin/den Direktor oder auf Antrag von drei Mitgliedern einberufen. Die Direktorin/der Direktor sowie die Vizedirektorin/der Vizedirektor nehmen mit beratender Stimme an den Sitzungen des Verwaltungsrats teil.
 3
-Der Verwaltungsrat bestimmt ein Mitglied zum Vizepräsidenten und
-ordnet im übrigen seinen Geschäftsgang gemäss der Geschäftsordnung
-des Regierungsrates.
+Der Verwaltungsrat konstituiert sich selbst und ist beschlussfähig,
+wenn die Präsidentin oder der Präsident oder die Vizepräsidentin
+oder der Vizepräsident und zusätzlich mindestens die Hälfte der Mitglieder anwesend sind. Der Verwaltungsrat entscheidet mit der Mehrheit der anwesenden Mitglieder; bei Stimmengleichheit entscheidet
+die Präsidentin oder der Präsident, bei deren oder dessen Abwesenheit die Vizepräsidentin oder der Vizepräsident.
+2
+
+§ 10.
+
+Aufgaben des Verwaltungsrats
+
+Der Verwaltungsrat ist das oberste Führungsorgan des Unternehmens BVB. Er und seine Mitglieder tragen die oberste unternehmerische Verantwortung.
+2
+Der Verwaltungsrat hat unter Vorbehalt der Kompetenzen des Regierungsrates und des Grossen Rates insbesondere folgende Aufgaben:
+a)
+Oberste Leitung des Unternehmens und Überwachung der
+Geschäftsleitung;
+b)
+Festlegung der langfristigen Unternehmensziele;
+c)
+Festlegung der Organisation sowie Erlass der Geschäftsordnung;
+d)
+Genehmigung der durch die Direktorin oder den Direktor
+vorgelegten Grundsätze des Angebotes und des Tarifs;
+e)
+Wahl der Direktorin oder des Direktors und der Mitglieder
+der Geschäftsleitung;
+f)
+Genehmigung des eventuellen Gesamtarbeitsvertrages und in
+einem solchen Fall die Festsetzung der Anstellungs- und Entlöhnungsbedingungen der Geschäftsleitungsmitglieder;
+g)
+Beschluss des Budgets inklusive Investitionen;
+h)
+Genehmigung von Jahresrechnung, Mehrjahresplanung und
+Revisionsbericht;
+i)
+Entscheid über die Verwendung des Jahres-Ergebnisses;
+j)
+Aufnahme von Darlehen gemäss § 17 Abs. 2;
+k)
+Festsetzung der Entschädigung der Verwaltungsratsmitglieder unter Vorbehalt der Genehmigung durch den Regierungsrat;
+l)
+Genehmigung von Gründungen von Tochterunternehmungen
+sowie von Beteiligungen an andern Unternehmungen;
+m)
+Beauftragung einer mit den Rechnungssystemen im öffentlichen Verkehr vertrauten Revisionsstelle.
+1
+
+3
+
+953.100
+§ 11.
+
+Öffentliche Verkehrsbetriebe
+
+Geschäftsleitung
+
+Die Geschäftsleitung besteht aus der Direktorin oder dem Direktor,
+der Vizedirektorin oder dem Vizedirektor sowie maximal sechs weiteren Mitgliedern. Sie fasst alle wichtigen operativen Beschlüsse und genehmigt die erforderlichen Weisungen.
+2
+Die Mitglieder der Geschäftsleitung treffen alle erforderlichen Massnahmen zur Erreichung der Unternehmensziele, zur Umsetzung der
+Beschlüsse des Verwaltungsrats sowie zur Einhaltung des genehmigten Budgets.
+3
+Die Mitglieder der Geschäftsleitung sind der Direktorin oder dem
+Direktor unterstellt.
 4
-Der Verwaltungsrat ist beschlussfähig bei Anwesenheit des Präsidenten oder seines Stellvertreters und sieben weitern Mitgliedern. Die
-Mitglieder werden wie die Mitglieder des Grossen Rates entschädigt.
+Die Direktorin oder der Direktor hat unter Vorbehalt der Kompetenzen vorgesetzter Instanzen insbesondere folgende Aufgaben:
+a)
+Führung der BVB;
+b)
+Einstellung des Personals;
+c)
+Vertretung der BVB nach aussen;
+d)
+Information des Verwaltungsrats über wichtige geschäftliche
+Angelegenheiten.
 5
-Der Verwaltungsrat versammelt sich wenigstens einmal im Vierteljahr sowie auf Einberufung des Präsidenten oder auf Verlangen von
-mindestens drei Verwaltungsratsmitgliedern.
-§ 9.3) Der Verwaltungsrat hat insbesondere folgende Befugnisse:
-a) er bestimmt die Betriebsorganisation;
-b) er beschliesst den Tarif und den Fahrplan;
-c) er stellt die vom Verwaltungsausschuss und dem Direktor zu befolgenden allgemeinen Richtlinien auf, soweit sie nicht durch dieses
-Gesetz oder Beschlüsse des Regierungsrates bestimmt werden;
-d) er stellt den Entwurf des Voranschlages des Jahresberichtes und
-der Jahresrechnung auf;
-e) er begutachtet alle die Basler Verkehrs-Betriebe betreffenden
-Fragen, die der Grosse Rat oder der Regierungsrat zu behandeln
-haben;
-f) er begutachtet die in die Beschlusskompetenz anderer Behörden
-und Verwaltungen fallenden Bauprojekte, sofern sie die Interessen und Bedürfnisse der Basler Verkehrs-Betriebe berühren;
-g) er wählt den Vizepräsidenten bzw. die Vizepräsidentin des Verwaltungsrates als Präsidenten bzw. Präsidentin des Verwaltungsausschusses, den Vizepräsidenten bzw. die Vizepräsidentin des Verwaltungsausschusses sowie die übrigen baselstädtischen Mitglieder des Verwaltungsausschusses;
+Die Vizedirektorin oder der Vizedirektor unterstützt die Direktorin
+oder den Direktor in seinen Aufgaben. Sie oder er vertritt sie oder ihn
+bei Abwesenheit.
+1
+
+§ 12.
+
+Revisionsstelle
+
+Zur Beurteilung der ordentlichen Geschäftsführung sowie der
+Jahresrechnung und der Bilanz wird jährlich eine Revision durchgeführt. Die Revisionsstelle berichtet an den Verwaltungsrat und an die
+Kantonale Finanzkontrolle.
+2
+Die Finanzaufsicht wird durch die Finanzkontrolle des Kantons Basel-Stadt wahrgenommen. Der Aufsichtsbereich richtet sich nach dem
+Finanzkontrollgesetz.
+1
+
+IV. Personal
+§ 13.
+
+Anstellungsverhältnis
+
+Entlöhnung und Anstellungsbedingungen entsprechen den personalrechtlichen Bestimmungen für das baselstädtische Staatspersonal. Der
+Verwaltungsrat kann im Einvernehmen mit der Personalkommission
+Verordnungen des Regierungsrates ergänzende oder von diesen abweichende Regelungen erlassen.
+2
+Im Einvernehmen mit den massgeblichen Personalverbänden kann
+in Abweichung von Abs. 1 ein Gesamtarbeitsvertrag abgeschlossen
+werden.
+1
+
+4
+
+BVB: Organisationsgesetz
+
+§ 14.
+
+953.100
+
+Berufliche Vorsorge
+
+Zur Gewährleistung der beruflichen Vorsorge ihres Personals schliessen sich die BVB der Pensionskasse des Basler Staatspersonals an.
+Die Bedingungen für das Personal entsprechen denjenigen, die für das
+Personal des Kantons Basel-Stadt gelten.
+2
+Im Einvernehmen mit den massgeblichen Personalverbänden und
+dem Regierungsrat können sich die BVB in Abweichung von Abs. 1
+einer anderen Vorsorgeeinrichtung anschliessen.
+1
+
+V. Finanzen
+§ 15.
+
+Dotationskapital
+
+Der Kanton stellt den BVB aus dem Verwaltungsvermögen ein unverzinsliches Dotationskapital zur Verfügung.
+1
+
+§ 16.
+
+Bahninfrastruktur
+
+Der Kanton finanziert Investitionen über CHF 300'000 in feste Anlagen auf dem Gebiet des Kantons Basel-Stadt, die Teil der Bahninfrastruktur darstellen (insbesondere Gleisunterbau, Gleisoberbau, Fahrleitungen und Bahnsignalisierungseinrichtungen), in Form von à fonds
+perdu Krediten gemäss den Kompetenzregelungen des Finanzhaushaltgesetzes.
+1
+
+§ 17.
+
+Übrige Investitionen und Betrieb
+
+Der Kanton finanziert andere Investitionen über CHF 300'000 sowie
+allgemeines Betriebskapital, die zum Betrieb rein baselstädtischer Linien sowie von grenzüberschreitenden Linien zum Kanton Basel-Landschaft erforderlich sind, in Form von rückzahlbaren Kontokorrent-Darlehen gemäss den Kompetenzregelungen des Finanzhaushaltgesetzes. Diese Darlehen werden zu den Durchschnittskosten des
+Schuldenportefeuilles des Kantons verzinst. Ausnahmsweise kann diese Finanzierung auch in Form von à fonds perdu Krediten erfolgen,
+wenn die Investitionen volkswirtschaftlich, aber nicht betrieblich, begründet sind.
+2
+Zur Finanzierung von Aktivitäten innerhalb des Geschäftszwecks
+(§ 2) und der in § 3 festgehaltenen weiteren Aufgaben, die nicht unter
+Abs. 1 fallen, können die BVB auch Darlehen aufnehmen. Der
+Kanton kann den BVB dazu entsprechende verzinsliche und rückzahlbare Darlehen aus dem Finanzvermögen zur Verfügung stellen.
+3
+Nicht zur Bahninfrastruktur im Kanton Basel-Stadt gehörende Investitionen können die BVB auch aus eigenen Mitteln finanzieren,
+wozu der Verwaltungsrat über abschliessende Kompetenz verfügt.
+4
+Die Finanzierung des laufenden Betriebs erfolgt aus Verkehrserlösen, Einnahmen aus Leistungsvereinbarungen sowie weiteren Erlösen.
+1
+
+5
+
+953.100
+§ 18.
+
+Öffentliche Verkehrsbetriebe
+
+Vermögen
+
+Die BVB verfügen über eigenes Vermögen. Zum Vermögen gehören
+insbesondere Fahrzeuge, Gleisunterbau, Gleisoberbau, Fahrleitungen,
+Bahnsignalisierungseinrichtungen, Depots, Garagen, Werkstätten sowie Nebenanlagen.
+1
+
+§ 19.
+
+Rechnungslegung
+
+Die Rechnung der BVB wird gemäss der Verordnung des Bundes
+über das Rechnungswesen der konzessionierten Transportunternehmungen (SR 742.221) geführt. Die BVB streben eine ausgeglichene
+Rechnung an.
+2
+Die BVB orientieren die Finanzkontrolle sowie den Grossen Rat
+über den Abschluss der Jahresrechnung.
+1
+
+§ 20.
+
+Verwendung des Jahresergebnisses
+
+Das Jahresergebnis steht den BVB zur Verfügung. Es erfolgt keine
+Ablieferung an den Kanton. Umgekehrt tragen die BVB ein allfälliges
+Defizit selbst.
+1
+
+§ 21.
+
+Steuerbefreiung
+
+Die BVB sind im Kanton Basel-Stadt von allen kantonalen und
+kommunalen Steuern befreit.
+1
+
+VI. Übergangs- und Schlussbestimmungen
+§ 22.
+
+Übergangsbestimmungen
+
+Das Dotationskapital gemäss § 15 im Zeitpunkt des Wirksamwerdens des Gesetzes ist gleich dem in der Bilanz der BVB zu diesem
+Zeitpunkt ausgewiesenen Anlagevermögen.
+2
+Die in der BVB-Bilanz im Zeitpunkt des Wirksamwerdens des Gesetzes enthaltenen restlichen Passiven sowie die Aktiven werden zu
+Buchwerten übernommen. Liegenschaften gehen ohne Grund und
+Boden an die BVB über. Der Kanton gewährt den BVB kostenloses
+Baurecht für 50 Jahre.
+1
+
+§ 23.
+
+Schlussbestimmungen
+
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. 2)
+Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 3) Auf den gleichen Zeitpunkt wird das Gesetz
+betreffend Organisation und Verwaltung der Basler Verkehrs-Betriebe (BVB) vom 16. Dezember 1971 aufgehoben.
+1
 
 2)
 3)
 
-2
+6
 
-§ 8 Abs. 1 in der Fassung des GRB vom 16. 12. 1982 (wirksam seit 30. 1. 1983).
-§ 9: Abs. 1 lit. g in der Fassung des GRB vom 9. 12. 1992 (wirksam seit 1. 1.
-1993); Abs. 1 lit. h in der Fassung von § 44 lit. p des Personalgesetzes vom 17. 11.
-1999 (wirksam seit 1. 7. 2000, SG 162.100).
-
-BVB: Organisationsgesetz
-
-953.100
-
-h) er schlägt die vom Regierungsrat anzustellenden Mitarbeiterinnen
-und Mitarbeiter zur Anstellung vor;
-i) er genehmigt alle wichtigen Verträge, vorbehältlich der Kompetenzen des Regierungsrates und des Grossen Rates.
-2
-Der Verwaltungsrat kann in allen die Basler Verkehrs-Betriebe betreffenden Fragen Antrag an den Regierungsrat stellen. Er kann zur
-Vorbereitung seiner Beschlüsse besondere Ausschüsse ernennen und
-Sachverständige beiziehen.
-b) Der Verwaltungsausschuss
-§ 10. Der Verwaltungsausschuss besteht aus dem Vizepräsidenten
-bzw. der Vizepräsidentin des Verwaltungsrates als Präsidenten bzw.
-Präsidentin, dem Vizepräsidenten bzw. der Vizepräsidentin des Verwaltungsausschusses und vier weiteren Verwaltungsratsmitgliedern,
-von denen eines vom Kanton Basel-Landschaft delegiert wird.4)
-2
-Der Verwaltungsausschuss versammelt sich in der Regel monatlich
-einmal. Für die Organisation und die Entschädigung des Verwaltungsausschusses gelten die gleichen Bestimmungen wie für den Verwaltungsrat. Der Verwaltungsausschuss ist beschlussfähig bei Anwesenheit von drei Mitgliedern.
-§ 11. Der Verwaltungsausschuss entscheidet über alle wichtigen laufenden Geschäfte, soweit der Entscheid nicht ausdrücklich übergeordneten Behörden vorbehalten ist. Er bereitet die Geschäfte des Verwaltungsrates vor.
-c) Der Direktor
-§ 12. Der Direktor leitet die Basler Verkehrs-Betriebe und vertritt
-diese nach aussen. Er vollzieht die im Voranschlag genehmigten oder
-vom Grossen Rat bewilligten Ausgaben.
-2
-Der Direktor nimmt an den Sitzungen des Verwaltungsrates und des
-Verwaltungsausschusses mit beratender Stimme teil.
-3
-Der Direktor stellt die Mitarbeiterinnen und Mitarbeiter an; er konsultiert bei der Anstellung von Mitarbeiterinnen und Mitarbeitern des
-oberen Kaders, welche gemäss § 4 lit. c nicht vom Regierungsrat angestellt werden, vorgängig den Verwaltungsausschuss.5)
-
-4)
-5)
-
-§ 10 Abs. 1 in der Fassung des GRB vom 9. 12. 1992 (wirksam seit 1. 1. 1993).
-§ 12 Abs. 3 in der Fassung von § 44 lit. p des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100).
-
-3
-1. 9. 2000 56
-
-953.100
-
-Basler Verkehrs-Betriebe
-
-c. mitarbeiterinnen und mitarbeiter6)
-§ 13.7) Für die Mitarbeiterinnen und Mitarbeiter der Basler Verkehrs-Betriebe gelten die bundesrechtlichen Bestimmungen über die
-Arbeits- und Ruhezeit der öffentlichen Verkehrsanstalten, doch sollen
-sie dadurch im ganzen nicht ungünstiger gestellt werden als die übrigen
-Mitarbeiterinnen und Mitarbeiter der kantonalen Verwaltung.
-§ 14.8) Zur Behandlung von Anregungen und Wünschen aus der
-Mitte des Personals sowie, falls ein Antrag gestellt wird, zur Meinungsäusserung über die verschiedenen die Verwaltung, den Bau, den Betrieb und das Personal betreffenden Geschäfte der Basler VerkehrsBetriebe besteht eine aus sieben Mitgliedern zusammengesetzte Personalkommission.
-2
-Die Kommission konstituiert sich selbst.
-3
-Die Personalkommission ist berechtigt, die von ihr gestellten, jedoch
-nicht berücksichtigten Wünsche an den Verwaltungsrat weiterzuleiten.
-4
-Das Nähere über Zusammensetzung, Wahlmodus und Organisation
-der Personalkommission wird nach Anhörung des Personals in einem
-besonderen, vom Regierungsrat zu genehmigenden Reglement niedergelegt.
-
-III. Finanzhaushalt
-
-§ 15. Die Basler Verkehrs-Betriebe führen eine eigene Betriebs- und
-Anlagerechnung.
-§ 16. Der Kanton Basel-Stadt stellt den Basler Verkehrs-Betrieben
-das erforderliche Anlagekapital zur Verfügung.
-2
-Anlagen, die eine Erhöhung des Anlagekapitals um mehr als
-Fr. 1 000 000.– erfordern, sind vom Grossen Rat zu beschliessen.
-3
-Das Anlagekapital ist zum durchschnittlichen Zinssatz der Anleihen
-des Kantons Basel-Stadt zu verzinsen.
-4
-Die Anlagen sind mindestens zu den Ansätzen abzuschreiben, die
-sich aus den eidgenössischen Vorschriften ergeben.
-5
-Die Abschreibungsbeträge sind zur Rückzahlung des Anlagekapitals
-zu verwenden.
-§ 17. Zur Abgeltung gemeinwirtschaftlicher Leistungen und unternehmensfremder Lasten leistet der Kanton jährlich ins Budget einzustellende Beiträge.
-
-6)
-
-Abschnittstitel C in der Fassung von § 44 lit. p des Personalgesetzes vom 17. 11.
-1999 (wirksam seit 1. 7. 2000, SG 162.100).
-§ 13 geändert durch § 44 lit. p des Personalgesetzes vom 17. 11. 1999 (wirksam
-seit 1. 7. 2000, SG 162.100).
-8)
-§ 14 letzter Satz aufgehoben durch § 44 lit. p des Personalgesetzes vom 17. 11.
-1999 (wirksam seit 1. 7. 2000, SG 162.100).
-7)
-
-4
-
-BVB: Organisationsgesetz
-
-953.100
-
-§ 18. Ein allfällig verbleibender Fehlbetrag der Gewinn- und Verlustrechnung wird durch den Kanton gedeckt. Ausgeschlossen ist der Vortrag des Fehlbetrages auf neue Rechnung.
-
-IV. Schluss- und Übergangsbestimmungen
-
-§ 19. Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz betreffend Organisation und Verwaltung der Basler Verkehrs-Betriebe
-(BVB) vom 11. April 1946 sowie die Grossratsbeschlüsse vom 26. Juni
-1969 und vom 29. April 1971 betreffend Ausrichtung einer Entschädigung an die Basler Verkehrs-Betriebe für die Abgabe verbilligter Fahrausweise an betagte Kantonseinwohner aufgehoben.
-2
-Der Regierungsrat setzt die erstmalige Höhe des Anlagekapitals fest.
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Es
-tritt sofort in Kraft und Wirksamkeit.
-
-5
-1. 9. 2000 56
+Angenommen in der Volksabstimmung vom 27. 2. 2005.
+Wirksam seit 1. 1. 2006.
