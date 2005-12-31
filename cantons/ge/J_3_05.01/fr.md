@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d'exécution de la loi d'application de la loi fédérale sur l'assurance-maladie (LAMal)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/176750/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/176751/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Département compétent
-1 Le département de l'action sociale et de la santé (ci-après : le département), soit pour lui le service de l'assurance-maladie (ci-après : le service) est chargé de l'exécution de la loi.
+1 Le département de la solidarité et de l'emploi (ci-après : le département), soit pour lui le service de l'assurance-maladie (ci-après : le service) est chargé de l'exécution de la loi.
 2 Sont réservées les compétences attribuées au Conseil d'Etat en vertu de l'article 3 de la loi.
 Art. 2 Champ d'application
 Le présent règlement détermine :
@@ -68,9 +68,9 @@ que sa situation justifie l'octroi de subsides.(8)
 Art. 10A(6) Revenu déterminant le droit aux subsides
 Le revenu déterminant au sens de l'article 21 de la loi est égal au revenu annuel net déterminant le taux d'impôt sur le plan des impôts cantonaux et communaux, augmenté d'un
 quinzième de la fortune nette. Est considérée comme fortune nette, la fortune nette déterminant le taux d'impôt.
-Art. 10B(6) Limites de revenu
+Art. 10B(9) Limites de revenu
 1 Le revenu annuel déterminant ne doit pas dépasser les montants suivants :
-- Groupe A
+a) Groupe A
 assuré seul, sans charge légale
 
 13 000 F
@@ -79,25 +79,26 @@ couple, sans charge légale
 
 19 000 F
 
-- Groupe B
+b) Groupe B
 assuré seul, sans charge légale
 
-25 000 F
+23 000 F
 
 couple, sans charge légale
-
-38 000 F
-
-- Groupe C
-assuré seul, sans charge légale
 
 35 000 F
 
+c) Groupe C
+assuré seul, sans charge légale
+
+30 000 F
+
 couple, sans charge légale
 
-50 000 F
+45 000 F
 
-2 Ces limites sont majorées de 6 000 F par charge légale.
+2 Pour les assurés des groupes A et B, ces limites sont majorées de 6 000 F par charge légale.
+3 Pour les assurés du groupe C, ces limites sont majorées de 7 000 F par charge légale.
 Art. 11 Montant des subsides
 1 Le montant des subsides est de :
 -
@@ -181,7 +182,7 @@ Intitulé
 
 J 3 05.01
 
-R d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie (LAMal)
+R d'exécution de la loi d'application de la loi fédérale sur l'assurance-maladie (LAMal)
 
 Date d'adoption
 
@@ -191,54 +192,41 @@ Entrée en vigueur
 
 01.01.1998
 
-10A) 10; n.t. : 10A
-
 10.10.2001
 23.10.2002
 26.03.2003
 19.11.2003
+07.04.2004
+26.05.2004
 
 01.01.2002
 01.01.2003
 03.04.2003
 01.01.2004
-
-14-15) 12-13
-
-07.04.2004
-
 15.04.2004
-
-26.05.2004
-
 01.07.2004
 
 20.09.2004
-
-01.10.2004
-
 23.02.2005
 
+01.10.2004
 01.01.2005
+
+05.12.2005
+
+01.01.2006
 
 Modifications :
 1. n.t. : 11/2
 2. n.t. : 11/2
 3. n.t. : 7/2
-4. n. : (d. : 10
-5. n. : (d. : 12-13
-6. n. : (d. : 10-10A
-(d. : 14-15
+4. n. : (d. : 1010A) 10; n.t. : 10A
+5. n. : (d. : 12-1314-15) 12-13
+6. n. : (d. : 10-10A10A-10B) 10,
+(d. : 14-1515-16) 14;
 n.t. : 10A
-7. n. : 11A, ( d. : chap. IV
+7. n. : 11A, ( d. : chap. IVchap. V) chap. IV, (d. : 15, 1619, 20) 15-16, 17-18
 8. n. : 10/3-4;
 n.t. : 7, 11/2, 11A/1;
 a. : 11A/3
-
-10A-10B) 10,
-15-16) 14;
-chap. V) chap. IV, (d. : 15, 16
-
-19, 20) 15-16, 17-18
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+9. n.t. : 10B
