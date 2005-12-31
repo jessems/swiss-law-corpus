@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Ordonnance du 20 décembre 1982 sur l'assurance-accidents (OLAA)"
 short: "OLAA"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20050701-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ sur l’assurance-accidents
 832.202
 
 (OLAA)
-du 20 décembre 1982 (Etat le 15 mars 2005)
+du 20 décembre 1982 (Etat le 6 décembre 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
 des assurances sociales (LPGA)1,
-vu la loi fédérale du 20 mars 19812 sur l’assurance-accidents (loi, LAA);
+vu la loi fédérale du 20 mars 1981 sur l’assurance-accidents (loi, LAA)2,
 vu les art. 5, al. 3, et 44 de la loi du 23 juin 1978 sur la surveillance des assurances3,4
 arrête:
 
@@ -52,14 +52,16 @@ contre rémunération par des tiers, hors de l’établissement ou de la maison 
 
 obligatoire que pour le temps durant lequel elles sont occupées contre rémunération
 par des tiers, hors de la communauté.
-
 RO 1983 38
 1
 RS 830.1
 2
 RS 832.20
 3
-RS 961.01
+[RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
+ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe ch. 28,
+29, 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3].
+Voir actuellement la loi du 17 déc. 2004 (RS 961.01).
 4
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3914).
@@ -92,10 +94,10 @@ b, de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’
 b. à d. ...9
 e.10 les agents de la Confédération soumis à l’assurance militaire conformément
 à l’art. 1a, al. 1, let. b, de la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)11;
-f.12 Les membres de conseils d’administration qui ne sont pas occupés dans l’entreprise, pour cette activité;
-g.13 Les personnes qui vivent en concubinage et qui sont tenues à ce titre de
-payer des cotisations à l’AVS;
-h.14 Les personnes, telles que les membres de parlements, d’autorités ou de commissions, qui exercent sans contrat de service une activité dans l’intérêt
+f.12 les membres de conseils d’administration qui ne sont pas occupés dans l’entreprise, pour cette activité;
+g.13 les personnes qui vivent en concubinage et qui sont tenues à ce titre de payer
+des cotisations à l’AVS;
+h.14 les personnes, telles que les membres de parlements, d’autorités ou de commissions, qui exercent sans contrat de service une activité dans l’intérêt
 public, pour cette activité.
 2 Les personnes qui exercent une activité accessoire ou qui assument une charge
 
@@ -196,18 +198,18 @@ Entreprises de transport et administrations publiques
 Est assuré pour une activité passagère ou permanente à l’étranger:
 a.
 
-Le personnel des entreprises suisses de chemins de fer occupé sur une de
+le personnel des entreprises suisses de chemins de fer occupé sur une de
 leurs lignes;
 
 b.
 
-Le personnel engagé en Suisse par une entreprise de transport aérien ayant
+le personnel engagé en Suisse par une entreprise de transport aérien ayant
 son siège principal en Suisse;
 
 c.
 
-Le personnel des administrations publiques suisses et des centrales suisses
-de promotion du commerce et du tourisme engagé en vertu du droit suisse.
+le personnel des administrations publiques suisses et des centrales suisses de
+promotion du commerce et du tourisme engagé en vertu du droit suisse.
 
 Art. 6
 
@@ -229,24 +231,24 @@ Fin de l’assurance à l’extinction du droit au salaire
 
 a.
 
-Le salaire déterminant au sens de la législation fédérale sur l’AVS;
+le salaire déterminant au sens de la législation fédérale sur l’AVS;
 
 b.21 les indemnités journalières de l’assurance-accidents obligatoire, de l’assurance militaire, de l’assurance-invalidité (AI) et celles des caisse-maladie et
 des assurances-maladie et accidents privées, qui sont versées en lieu et place
 du salaire, les allocations au titre de la loi du 25 septembre 1952 sur les allocations pour perte de gain22, de même que les allocations d’une assurancematernité cantonale;
 c.
 
-Les allocations familiales qui, au titre d’allocation pour enfants ou d’allocation de formation ou de ménage, sont versées conformément aux usages
+les allocations familiales qui, au titre d’allocation pour enfants ou d’allocation de formation ou de ménage, sont versées conformément aux usages
 locaux ou professionnels;
 
 d.
 
-Les salaires sur lesquels aucune cotisation de l’AVS n’est perçue en raison
-de l’âge de l’assuré.
+les salaires sur lesquels aucune cotisation de l’AVS n’est perçue en raison de
+l’âge de l’assuré.
 
 2 Ne comptent pas comme salaire:
 
-a.23 Les indemnités versées en cas de résiliation des rapports de travail, lors de la
+a.23 les indemnités versées en cas de résiliation des rapports de travail, lors de la
 fermeture ou de la fusion d’entreprise, ou dans des circonstances analogues;
 
 21
@@ -266,7 +268,7 @@ Ordonnance
 
 b.
 
-Les rémunérations telles que gratifications, primes de Noël, participations au
+les rémunérations telles que gratifications, primes de Noël, participations au
 résultat de l’exploitation, actions distribuées au personnel, tantièmes et primes de fidélité ou d’ancienneté.
 
 Art. 8
@@ -291,31 +293,31 @@ Lésions corporelles assimilées à un accident24
 des phénomènes dégénératifs, les lésions corporelles suivantes, dont la liste est
 exhaustive, sont assimilées à un accident, même si elles ne sont pas causées par un
 facteur extérieur de caractère extraordinaire:26
-a.27 Les fractures;
+a.27 les fractures;
 b.
 
-Les déboîtements d’articulations;
+les déboîtements d’articulations;
 
 c.
 
-Les déchirures du ménisque;
+les déchirures du ménisque;
 
 d.
 
-Les déchirures de muscles;
+les déchirures de muscles;
 
-e.28 Les élongations de muscles;
+e.28 les élongations de muscles;
 f.
 
-Les déchirures de tendons;
+les déchirures de tendons;
 
 g.
 
-Les lésions de ligaments;
+les lésions de ligaments;
 
 h.
 
-Les lésions du tympan.
+les lésions du tympan.
 
 3 Les dommages non imputables à un accident qui sont causés aux structures posées
 
@@ -369,21 +371,21 @@ Accidents professionnels
 dents subis:
 a.
 
-Pendant un voyage d’affaire ou de service, soit dès l’instant où l’assuré
+pendant un voyage d’affaire ou de service, soit dès l’instant où l’assuré
 quitte son domicile et jusqu’au moment où il le réintègre, à moins que
 l’accident ne se produise durant les loisirs;
 
 b.
 
-Pendant une sortie d’entreprise organisée ou financée par l’employeur;
+pendant une sortie d’entreprise organisée ou financée par l’employeur;
 
 c.
 
-Lors de la fréquentation d’une école ou d’un cours prévue par la loi ou un
+lors de la fréquentation d’une école ou d’un cours prévue par la loi ou un
 contrat ou autorisée par l’employeur, à moins que l’accident ne se produise
 durant les loisirs;
 
-d.31 Pendant les trajets effectués par les assurés dans des véhicules de l’entreprise
+d.31 pendant les trajets effectués par les assurés dans des véhicules de l’entreprise
 pour se rendre au travail ou en revenir, si le transport est organisé et financé
 par l’employeur.
 2 Le lieu de travail au sens de l’art. 7, al. 1, let. b, de la loi, comprend, pour les travailleurs agricoles, le domaine et tous les fonds qui s’y rattachent et, pour les travailleurs faisant ménage commun avec l’employeur, également les locaux servant au
@@ -538,18 +540,18 @@ compte tenu des dérogations suivantes:
 
 a.
 
-Sont également assurés les salaires non soumis aux cotisations de l’AVS en
+sont également assurés les salaires non soumis aux cotisations de l’AVS en
 raison de l’âge de l’assuré;
 
 b.
 
-Font également partie du gain assuré les allocations familiales qui, au titre
+font également partie du gain assuré les allocations familiales qui, au titre
 d’allocation pour enfants, d’allocation de formation ou d’allocation de
 ménage, sont versées conformément aux usages locaux ou professionnels;
 
 c.
 
-Pour les membres de la famille de l’employeur travaillant dans l’entreprise,
+pour les membres de la famille de l’employeur travaillant dans l’entreprise,
 les associés, les actionnaires ou les membres de sociétés coopératives, il est
 au moins tenu compte du salaire correspondant aux usages professionnels et
 locaux;
@@ -561,7 +563,7 @@ Ordonnance
 
 832.202
 
-d.38 Les indemnités versées en cas de résiliation des rapports de travail, lors de la
+d.38 les indemnités versées en cas de résiliation des rapports de travail, lors de la
 fermeture ou de la fusion d’entreprises ou en des circonstances analogues, ne
 sont pas prises en compte;
 e.
@@ -830,15 +832,15 @@ ble amélioration de l’état de santé de l’assuré, mais que la décision d
 base de l’incapacité de gain existant à ce moment-là. Le droit s’éteint:
 a.
 
-Dès la naissance du droit à une indemnité journalière de l’AI;
+dès la naissance du droit à une indemnité journalière de l’AI;
 
 b.
 
-Avec la décision négative de l’AI concernant la réadaptation professionnelle;
+avec la décision négative de l’AI concernant la réadaptation professionnelle;
 
 c.
 
-Avec la fixation de la rente définitive.
+avec la fixation de la rente définitive.
 
 2 Pour les assurés qui sont réadaptés professionnellement à l’étranger, la rente tran-
 
@@ -911,19 +913,18 @@ Adaptation des rentes complémentaires
 
 a.
 
-Des rentes complémentaires et des rentes pour enfants de l’AVS ou de l’AI
+des rentes complémentaires et des rentes pour enfants de l’AVS ou de l’AI
 sont supprimées ou viennent s’y ajouter;
 
 b.
 
-La rente de l’AVS ou de l’AI est augmentée ou réduite en raison d’une
-modification des bases de calcul;
+la rente de l’AVS ou de l’AI est augmentée ou réduite en raison d’une modification des bases de calcul;
 
-c.63 Le degré d’invalidité déterminant pour l’assurance-accidents est modifié de
+c.63 le degré d’invalidité déterminant pour l’assurance-accidents est modifié de
 manière importante;
 d.
 
-Le gain assuré visé à l’art. 24, al. 3, est modifié.
+le gain assuré visé à l’art. 24, al. 3, est modifié.
 
 Art. 34
 
@@ -1026,12 +1027,12 @@ Assurance-accidents
 
 a.
 
-D’une aide régulière et importante d’autrui pour accomplir la plupart des
+d’une aide régulière et importante d’autrui pour accomplir la plupart des
 actes ordinaires de la vie, ou
 
 b.
 
-D’une aide régulière et importante d’autrui pour accomplir au moins deux
+d’une aide régulière et importante d’autrui pour accomplir au moins deux
 actes ordinaires de la vie, et nécessite, en outre, une surveillance personnelle
 permanente.
 
@@ -1040,24 +1041,23 @@ permanente.
 besoin:
 a.
 
-De façon régulière et importante, de l’aide d’autrui pour accomplir au moins
+de façon régulière et importante, de l’aide d’autrui pour accomplir au moins
 deux actes ordinaires de la vie, ou
 
 b.
 
-D’une surveillance personnelle permanente, ou
+d’une surveillance personnelle permanente, ou
 
 c.
 
-De façon permanente, de soins particulièrement astreignants, nécessités par
+de façon permanente, de soins particulièrement astreignants, nécessités par
 son infirmité, ou
 
 d.
 
-Lorsqu’en raison d’une grave atteinte des organes sensoriels ou d’une grave
-infirmité corporelle, il ne peut entretenir des contacts sociaux avec son
-entourage que grâce à d’importants services fournis de façon régulière par
-des tiers.
+lorsqu’en raison d’une grave atteinte des organes sensoriels ou d’une grave
+infirmité corporelle, il ne peut entretenir des contacts sociaux avec son entourage que grâce à d’importants services fournis de façon régulière par des
+tiers.
 
 5 Si l’impotence n’est que partiellement imputable à un accident, l’assureur peut
 
@@ -1185,6 +1185,19 @@ l’AVS.
 
 rachetée est considérée comme maintenue.
 
+69
+70
+
+18
+
+Nouvelle teneur selon le ch. I de l’O du 24 juin 1992, en vigueur depuis le 1er janv. 1992
+(RO 1992 1290).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+832.202
+
+Ordonnance
+
 Chapitre 3
 
 Réduction et refus des prestations d’assurance
@@ -1196,23 +1209,6 @@ Concours de diverses causes de dommage
 
 L’ampleur de la réduction des rentes et des indemnités pour atteinte à l’intégrité, qui
 est opérée en raison de causes étrangères à l’accident, est déterminée en fonction du
-
-69
-70
-71
-
-18
-
-Nouvelle teneur selon le ch. I de l’O du 24 juin 1992, en vigueur depuis le 1er janv. 1992
-(RO 1992 1290).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3914).
-
-832.202
-
-Ordonnance
-
 rôle de celles-ci dans l’atteinte à la santé ou le décès; la situation personnelle et économique de l’ayant droit peut également être prise en considération.
 Art. 48
 
@@ -1232,25 +1228,24 @@ Dangers extraordinaires
 survenu dans les circonstances suivantes:
 a.
 
-Service militaire étranger;
+service militaire étranger;
 
 b.
 
-Participation à des actes de guerre ou à des actes de terrorisme ou de banditisme.
+participation à des actes de guerre ou à des actes de terrorisme ou de banditisme.
 
 2 Les prestations en espèces sont réduites au moins de moitié en cas d’accident non
 
 professionnel survenu dans les circonstances suivantes:
 a.
 
-Participation à une rixe ou à une bagarre, à moins que l’assuré ait été blessé
-par les protagonistes alors qu’il ne prenait aucune part à la rixe ou à la
-bagarre ou qu’il venait en aide à une personne sans défense;
+participation à une rixe ou à une bagarre, à moins que l’assuré ait été blessé
+par les protagonistes alors qu’il ne prenait aucune part à la rixe ou à la bagarre ou qu’il venait en aide à une personne sans défense;
 
-b.72 Dangers auxquels l’assuré s’expose en provoquant gravement autrui;
+b.72 dangers auxquels l’assuré s’expose en provoquant gravement autrui;
 c.
 
-Participation à des désordres.
+participation à des désordres.
 
 Art. 50
 
@@ -1259,6 +1254,20 @@ Entreprises téméraires
 1 En cas d’accidents non professionnels dus à une entreprise téméraire, les presta-
 
 tions en espèces sont réduites de moitié; elle sont refusées dans les cas particulièrement graves.
+
+71
+72
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3914).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+19
+
+832.202
+
+Assurance-accidents
+
 2 Les entreprises téméraires sont celles par lesquelles l’assuré s’expose à un danger
 
 particulièrement grave sans prendre de mesures destinées à ramener celui-ci à des
@@ -1273,18 +1282,6 @@ Concours avec les prestations d’autres assurances sociales
 
 tion toutes les prestations en espèces versées par d’autres assurances sociales suisses
 ou étrangères.
-72
-73
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-19
-
-832.202
-
-Assurance-accidents
-
 2 L’assureur tenu de fournir une prestation peut faire dépendre l’ampleur de celle-ci
 
 du fait que l’assuré communique ou non son cas à d’autres assurances sociales.
@@ -1310,21 +1307,37 @@ Déclaration d’accident
 dent à l’employeur ou à l’assureur et donner tous renseignements concernant:
 a.
 
-Le moment, le lieu, les circonstances et les suites de l’accident;
+le moment, le lieu, les circonstances et les suites de l’accident;
 
 b.
 
-Le médecin traitant ou l’établissement hospitalier;
+le médecin traitant ou l’établissement hospitalier;
 
 c.
 
-Les responsables et les assurances intéressés.
+les responsables et les assurances intéressés.
 
 2 L’employeur examine sans retard les causes et les circonstances des accidents pro-
 
 fessionnels; en cas d’accidents non professionnels, il consigne les renseignements
 fournis par l’assuré dans la déclaration d’accident. La victime de l’accident reçoit,
 sauf dans les cas bénins, une fiche d’accident; l’assuré conserve celle-ci jusqu’au
+73
+74
+75
+76
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
+Anciennement chap. 5.
+
+832.202
+
+Ordonnance
+
 terme du traitement médical et la rend ensuite à l’employeur, qui se chargera de la
 transmettre à l’assureur.
 3 Les assureurs remettent gratuitement des formules de déclaration d’accident
@@ -1334,36 +1347,20 @@ l’assureur compétent. 77 Ces formules doivent notamment contenir les indicati
 
 a.
 
-74
-75
-76
-77
-
-20
-
-Déterminer les circonstances de l’accident ou de l’apparition de la maladie
+déterminer les circonstances de l’accident ou de l’apparition de la maladie
 professionnelle;
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
-Anciennement chap. 5.
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-832.202
-
-Ordonnance
 
 b.
 
-Procéder à l’examen médical des suites de l’accident ou de la maladie professionnelle;
+procéder à l’examen médical des suites de l’accident ou de la maladie professionnelle;
 
 c.
 
-Fixer les prestations;
+fixer les prestations;
 
 d.
 
-Porter une appréciation sur la sécurité au travail et établir des statistiques.
+porter une appréciation sur la sécurité au travail et établir des statistiques.
 
 4 Les assureurs peuvent édicter, à l’intention des employeurs, des travailleurs et des
 
@@ -1389,7 +1386,19 @@ de l’accident et à fixer les prestations d’assurance, en particulier les ra
 
 reur en vue d’un diagnostic et de la fixation des prestations, en particulier aux examens médicaux que l’on peut raisonnablement lui imposer. Ne sont pas raisonnablement exigibles les mesures médicales qui représentent un danger pour la vie ou la
 santé de l’assuré.
+
+77
+78
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+21
+
+832.202
 Art. 56
+
+Assurance-accidents
 
 Collaboration de l’employeur
 
@@ -1397,19 +1406,7 @@ L’employeur doit fournir à l’assureur tous les renseignements nécessaires,
 disposition les pièces servant à établir les circonstances de l’accident et donner aux
 mandataires de l’assureur libre accès aux locaux de l’entreprise.
 Art. 5779
-
-78
-79
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
-
-21
-
-832.202
 Art. 58
-
-Assurance-accidents
 
 Indemnisation
 
@@ -1436,6 +1433,24 @@ pour les personnes mariées, le conjoint et, pour les personnes non mariées ou 
 telle sorte que les proches parents aient, dans des conditions normales, la possibilité
 de faire opposition, sans que le résultat de l’autopsie soit mis en cause.
 
+79
+80
+81
+82
+83
+
+22
+
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+832.202
+
+Ordonnance
+
 Section 2
 
 Allocation des prestations
@@ -1455,28 +1470,6 @@ Versement des rentes
 1 Les ordres de paiement des rentes et des allocations pour impotent sont donnés au
 
 plus tard le premier jour ouvrable du mois pour lequel la prestation est due.85
-
-80
-81
-82
-83
-84
-85
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3914).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-832.202
-
-Ordonnance
-
 2 Si le montant d’une rente de survivant ne peut être fixé dans le mois qui suit le
 
 décès de l’assuré, l’assureur verse, au besoin, des prestations provisoires, qui seront
@@ -1497,6 +1490,25 @@ En cas de compensation, l’assureur doit veiller à ce que l’assuré ou ses s
 disposent des moyens nécessaires à l’existence.
 Art. 6588
 
+84
+85
+86
+87
+88
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3914).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
+
+23
+
+832.202
+
+Assurance-accidents
+
 Section 3
 
 Arriérés89
@@ -1511,25 +1523,6 @@ il avait droit. Lorsque l’assureur apprend qu’un assuré n’a pas reçu de 
 n’a reçu que des prestations insuffisantes, il doit verser l’arriéré correspondant,
 même si l’ayant droit ne le réclame pas.
 Art. 6790
-
-86
-87
-88
-89
-90
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3914).
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
-
-23
-
-832.202
-
-Assurance-accidents
 
 Titre 4
 Droit régissant les activités dans le domaine médical et les tarifs
@@ -1558,7 +1551,27 @@ Les art. 44, et 46 à 54 de l’ordonnance du 27 juin 199592 sur l’assurance-m
 s’appliquent également au droit des chiropraticiens, des personnes prodiguant des
 soins sur prescription médicale et des organisations qui les emploient (personnel
 paramédical) et des laboratoires de pratiquer à la charge de l’assurance-accidents.93
-Le département peut désigner d’autres professions paramédicales qui, dans les limites d’une autorisation cantonale, peuvent être exercées à la charge de l’assuranceaccidents.
+Le département peut désigner d’autres professions paramédicales qui, dans les limi89
+90
+91
+92
+93
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3914).
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie,
+en vigueur depuis le 1er janv. 1996 (RS 832.102).
+RS 832.102
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+832.202
+
+Ordonnance
+
+tes d’une autorisation cantonale, peuvent être exercées à la charge de l’assuranceaccidents.
 
 Chapitre 1a94
 
@@ -1566,13 +1579,6 @@ Facturation
 
 Art. 69a
 1 Les fournisseurs de prestations doivent indiquer dans leurs factures:
-
-91
-92
-93
-94
-
-24
 
 a.
 
@@ -1586,16 +1592,6 @@ applicable;
 c.
 
 le diagnostic.
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie,
-en vigueur depuis le 1er janv. 1996 (RS 832.102).
-RS 832.102
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2913).
-
-832.202
-
-Ordonnance
 
 2 Les prestations prises en charge par l’assurance-accidents doivent être clairement
 
@@ -1629,31 +1625,29 @@ peuvent être appliqués également dans d’autres branches des assurances soci
 département peut édicter des directives.
 2 Les assureurs remboursent les médicaments, les spécialités pharmaceutiques et les
 analyses de laboratoire d’après les listes qui ont été établies conformément à
-l’art. 52, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie98
-(LAMal).99
-3 Le département peut établir un tarif pour le remboursement des moyens et appa-
 
-reils servant à la guérison.
-
+94
 95
 96
 97
-98
-99
 
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2913).
 Introduit par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3255).
 Abrogé par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-RS 832.10
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie,
-en vigueur depuis le 1er janv. 1996 (RS 832.102).
 
 25
 
 832.202
 
 Assurance-accidents
+
+l’art. 52, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie98 (LAMal).99
+3 Le département peut établir un tarif pour le remboursement des moyens et appa-
+
+reils servant à la guérison.
 
 Titre 5
 Chapitre 1
@@ -1682,6 +1676,29 @@ qui entraînent des frais, un émolument peut être perçu en application par an
 l’art. 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative102. L’art. 2 de l’ordonnance du 14 juin 1993 relative à la loi
 fédérale sur la protection des données103 est réservé.
 
+98
+99
+100
+101
+102
+103
+
+26
+
+RS 832.10
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie,
+en vigueur depuis le 1er janv. 1996 (RS 832.102).
+Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3914).
+Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3914).
+RS 172.041.0
+RS 235.11
+
+832.202
+
+Ordonnance
+
 Section 2
 
 Caisse nationale suisse d’assurance en cas d’accidents
@@ -1699,55 +1716,30 @@ Entreprises du bâtiment, d’installations et de pose de conduites
 
 Sont réputées entreprises de l’industrie du bâtiment, d’installations et de pose de
 conduites au sens de l’art. 66, al. 1, let. b, de la loi, celles qui ont pour objet:
-
-100
-101
-102
-103
-104
-105
-
-26
-
 a.
 
-Une activité dans l’industrie du bâtiment ou la fabrication d’éléments de
-construction;
+une activité dans l’industrie du bâtiment ou la fabrication d’éléments de construction;
 
 b.
 
-Le nettoyage de bâtiments, de chaussées, de places et jardins publics;
-
-Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3914).
-Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3914).
-RS 172.041.0
-RS 235.11
-Introduit par le ch. I de l’O du 25 juin 2003, en vigueur depuis le 1er août 2003
-(RO 2003 2184).
-RS 172.31
-
-832.202
-
-Ordonnance
+le nettoyage de bâtiments, de chaussées, de places et jardins publics;
 
 c.
 
-La location d’échafaudages et de machines de chantier;
+la location d’échafaudages et de machines de chantier;
 
 d.
 
-La pose, la transformation, la réparation ou l’entretien d’installations de
+la pose, la transformation, la réparation ou l’entretien d’installations de
 caractère technique situées sur les constructions ou à l’intérieur de celles-ci;
 
 e.
 
-Le montage, l’entretien ou le démontage de machines ou d’installations;
+le montage, l’entretien ou le démontage de machines ou d’installations;
 
 f.
 
-La pose, la modification, la réparation ou l’entretien de conduites aériennes
+la pose, la modification, la réparation ou l’entretien de conduites aériennes
 ou souterraines.
 
 Art. 74
@@ -1769,6 +1761,19 @@ Exploitations forestières
 1 Ne sont pas réputées exploitations forestières au sens de l’art. 66, al. 1, let. d, de la
 
 loi, les entreprises agricoles qui exécutent des travaux forestiers en utilisant la maind’oeuvre et les moyens de l’exploitation agricole.
+
+104
+
+Introduit par le ch. I de l’O du 25 juin 2003, en vigueur depuis le 1er août 2003
+(RO 2003 2184).
+105 RS 172.31
+
+27
+
+832.202
+
+Assurance-accidents
+
 2 Sont réputés travaux forestiers tous ceux qui ont trait à l’aménagement, à l’entre-
 
 tien et à l’exploitation de forêts publiques ou privées, en particulier la construction et
@@ -1789,59 +1794,62 @@ Production, utilisation ou dépôt de matières dangereuses
 Sont réputés entreprises qui produisent, emploient en grande quantité ou ont en
 dépôt en grande quantité des matières dangereuses au sens de l’art. 66, al. 1, let. f, de
 la loi:
+
+28
+
 a.
 
-Les entreprises qui produisent des substances chimiques de base ou élaborées, des produits chimiotechniques, des laques et des couleurs, ainsi que des
+les entreprises qui produisent des substances chimiques de base ou élaborées, des produits chimiotechniques, des laques et des couleurs, ainsi que des
 matières inflammables ou explosives, de même que celles qui les utilisent,
 les entreposent ou les transportent en grande quantité;
 
 b.
 
-Les entreprises qui produisent des substances nocives mentionnées à l’annexe 1, conformément à l’art. 14, et celles qui les utilisent, les entreposent
-ou les transportent en grande quantité;
-27
-
-832.202
-
-Assurance-accidents
+les entreprises qui produisent des substances nocives mentionnées à l’annexe
+1, conformément à l’art. 14, et celles qui les utilisent, les entreposent ou les
+transportent en grande quantité;
 
 c.
 
-Les entreprises ayant pour objet la désinfection, l’utilisation d’agents antiseptiques, la lutte contre les parasites ou le nettoyage intérieur de récipients;
+les entreprises ayant pour objet la désinfection, l’utilisation d’agents antiseptiques, la lutte contre les parasites ou le nettoyage intérieur de récipients;
 
 d.
 
-Les entreprises qui produisent ou traitent des matières radioactives et celles
+les entreprises qui produisent ou traitent des matières radioactives et celles
 qui les utilisent, les entreposent ou les transportent en grande quantité;
 
 e.
 
-Les entreprises qui utilisent à des fins industrielles des installations de soudage ou des récipients sous pression sujets à contrôle;
+les entreprises qui utilisent à des fins industrielles des installations de soudage ou des récipients sous pression sujets à contrôle;
 
 f.
 
-Les entreprises qui gardent, nettoient, réparent ou mettent en état des véhicules à moteur;
+les entreprises qui gardent, nettoient, réparent ou mettent en état des véhicules à moteur;
 
 g.
 
-Les entreprises qui exécutent des travaux de galvanisation, de trempe ou de
+les entreprises qui exécutent des travaux de galvanisation, de trempe ou de
 zingage;
 
 h.
 
-Les entreprises qui exécutent des travaux de peinture à titre industriel;
+les entreprises qui exécutent des travaux de peinture à titre industriel;
 
 i.
 
-Les entreprises de blanchissage chimique;
+les entreprises de blanchissage chimique;
 
 k.
 
-Les entreprises de distillation de goudron;
+les entreprises de distillation de goudron;
 
 l.
 
-Les cinémas et ateliers de prises de vues cinématographiques.
+les cinémas et ateliers de prises de vues cinématographiques.
+
+832.202
+
+Ordonnance
 
 Art. 78
 
@@ -1852,34 +1860,33 @@ Sont réputés entreprises de communications et de transports et entreprises en 
 directe avec l’industrie des transports au sens de l’art. 66, al. 1, let. g, de la loi:
 a.
 
-Les entreprises de transports par terre, par eau ou par air;
+les entreprises de transports par terre, par eau ou par air;
 
 b.
 
-Les entreprises qui sont reliées à une voie ferrée d’une entreprise de chemins
+les entreprises qui sont reliées à une voie ferrée d’une entreprise de chemins
 de fer concessionnaire ou à un débarcadère et qui chargent ou déchargent des
 marchandises directement ou au moyen de wagons ou de conduites;
 
 c.
 
-Les entreprises vers lesquelles des wagons de chemins de fer sont régulièrement acheminés par voie routière;
+les entreprises vers lesquelles des wagons de chemins de fer sont régulièrement acheminés par voie routière;
 
 d.
 
-Les entreprises qui exercent leur activité dans les voitures et wagons de chemins de fer ou sur les bateaux;
+les entreprises qui exercent leur activité dans les voitures et wagons de chemins de fer ou sur les bateaux;
 
 e.
 
-Les entrepôts et les entreprises de transbordement;
+les entrepôts et les entreprises de transbordement;
 
 f.
 
-Les entreprises qui exploitent un aérodrome ou qui assurent des services
-d’escale sur les aérodromes;
+les entreprises qui exploitent un aérodrome ou qui assurent des services d’escale sur les aérodromes;
 
 g.
 
-Les écoles de navigation aérienne.
+les écoles de navigation aérienne.
 
 Art. 79
 
@@ -1893,13 +1900,6 @@ stockés dans des récipients qui, une fois remplis, pèsent au moins 50 kilogra
 2 Est réputé grande quantité, le dépôt permanent de marchandises pondéreuses pour
 
 un poids total d’au moins 20 tonnes.
-
-28
-
-832.202
-
-Ordonnance
-
 3 Sont notamment réputés machines les monte-charge, les élévateurs, les grues, les
 
 treuils et les installations de transport.
@@ -1919,7 +1919,17 @@ plus de 27 heures au total.106
 deux moitiés de l’animal. Sont notamment réputés machines, les installations frigorifiques et de congélation, les monte-charge, les treuils à moteur, les grues et les
 engins fixes de manutention continue, comme les transporteurs à bande ou à rouleau
 et les voies de transport suspendues à l’exclusion des machines à traiter la viande.
+
+106
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+29
+
+832.202
 Art. 81
+
+Assurance-accidents
 
 Fabrication de boissons
 
@@ -1943,36 +1953,24 @@ Art. 83
 Organisations chargées de tâches de surveillance
 
 Sont également réputées entreprises de surveillance des travaux au sens de l’art. 66,
-al. 1, lettre m, de la loi, les organisations auxquelles la CNA a confié par contrat des
+al. 1, let. m, de la loi, les organisations auxquelles la CNA a confié par contrat des
 tâches spéciales en matière de prévention des accidents ou des maladies professionnels.
 Art. 84
 
 Ecoles de métiers et ateliers protégés
 
-Sont réputés écoles de métiers et ateliers protégés au sens de l’art. 66, al. 1, lettre n,
-de la loi:107
-106
-107
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-29
-
-832.202
-
-Assurance-accidents
-
+Sont réputés écoles de métiers et ateliers protégés au sens de l’art. 66, al. 1, let. n, de
+la loi:107
 a.
 
-Les écoles de métiers pour l’apprentissage des professions désignées à
+les écoles de métiers pour l’apprentissage des professions désignées à
 l’art. 66, al. 1, let. b à m, de la loi; l’assurance couvre non seulement les
 apprentis et les participants aux cours, mais également les enseignants et les
 autres membres du personnel;
 
 b.
 
-Les ateliers pour invalides et les ateliers de réadaptation; l’assurance couvre
+les ateliers pour invalides et les ateliers de réadaptation; l’assurance couvre
 non seulement les handicapés, mais aussi le personnel.
 
 Art. 85
@@ -1986,6 +1984,18 @@ Entreprises et établissements de la Confédération
 
 Sont également visés par l’art. 66, al. 1, let. p, de la loi, les tribunaux fédéraux et les
 institutions affiliées à la Caisse fédérale d’assurance.
+107
+108
+
+30
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+832.202
+
+Ordonnance
+
 Art. 87
 
 Services des administrations publiques
@@ -2016,16 +2026,6 @@ les travaux effectués pour ses propres besoins et dont l’exécution, compte n
 de la collaboration de l’employeur, exigera probablement au moins 500 heures de
 travail. Celui qui exécute de tels travaux doit déclarer ses travailleurs à la CNA.
 
-108
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-832.202
-
-Ordonnance
-
 Section 3
 
 Autres assureurs
@@ -2044,17 +2044,29 @@ l’office fédéral.
 Doivent y être joints:
 a.
 
-Pour les institutions privées d’assurance: les documents d’où ressort l’autorisation de pratiquer l’assurance-accidents;
+pour les institutions privées d’assurance: les documents d’où ressort l’autorisation de pratiquer l’assurance-accidents;
 
 b.
 
-Pour les caisses publiques d’assurance-accidents: les textes légaux et les
+pour les caisses publiques d’assurance-accidents: les textes légaux et les
 règlements, avec indication des modifications projetées en vue de la gestion
 de l’assurance conformément à la loi;
 
 c.109 pour les caisses-maladie au sens de la LAMal110: les dispositions statutaires
 et réglementaires qui concernent l’assurance-accidents, avec indication des
 modifications projetées en vue de la gestion de l’assurance conformément à
+109
+
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie,
+en vigueur depuis le 1er janv. 1996 (RS 832.102).
+110 RS 832.10
+
+31
+
+832.202
+
+Assurance-accidents
+
 la loi ainsi qu’un original de l’accord réglant leur collaboration avec un autre
 assureur au sens de l’art. 70, al. 2, de la loi.
 3 L’office fédéral examine si les conditions fixées sont remplies et si le requérant est
@@ -2078,19 +2090,7 @@ Choix de l’assureur
 
 Le choix d’une caisse-maladie implique celui de l’assureur avec lequel celle-ci a
 passé un accord au sens de l’art. 70, al. 2, de la loi.
-109
-
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie,
-en vigueur depuis le 1er janv. 1996 (RS 832.102).
-110 RS 832.10
-111 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-31
-
-832.202
 Art. 93
-
-Assurance-accidents
 
 Contrat-type
 
@@ -2114,6 +2114,21 @@ assureurs de verser des contributions. Elle fixe annuellement le montant de cell
 Si un assureur conteste le montant exigé de lui, la caisse supplétive statue par une
 décision au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure
 administrative112.113
+111
+112
+113
+
+32
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+RS 172.021
+Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3914).
+
+832.202
+
+Ordonnance
+
 Art. 95
 
 Attribution à un assureur
@@ -2134,23 +2149,6 @@ Autres tâches et rapport
 de la loi les frais occasionnés par l’entraide en matière de prestations conformément
 à l’art. 103a, al. 2.116
 2 L’art. 91 est applicable par analogie.
-
-112
-113
-
-RS 172.021
-Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3914).
-114 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3914).
-115 Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-116 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-32
-
-832.202
-
-Ordonnance
 
 Section 5
 
@@ -2180,7 +2178,26 @@ sont assurés par la CNA.
 4 Les administrations publiques exercent leur droit d’option en présentant à l’assu-
 
 reur choisi une proposition écrite d’assurance indiquant les unités à affilier.
+
+114
+115
+116
+117
+118
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3914).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+33
+
+832.202
 Art. 99
+
+Assurance-accidents
 
 Allocation des prestations en cas de pluralité d’employeurs
 
@@ -2208,20 +2225,6 @@ les prestations pour le nouvel accident.
 
 sieurs accidents, mais après qu’il a repris une activité soumise à l’assurance, l’assureur tenu de lui verser les prestations pour le nouvel accident alloue aussi les prestations pour les accidents précédents dans la mesure où le nouvel accident donne droit
 à des indemnités journalières. Les autres assureurs intéressés lui remboursent ces
-117
-118
-119
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-33
-
-832.202
-
-Assurance-accidents
-
 prestations, sans allocations de renchérissement, selon le dommage leur incombant;
 ils se libèrent ainsi de leur obligation d’allouer des prestations. Les assureurs intéressés peuvent déroger par convention à cette règle, notamment si le nouvel accident a
 des conséquences considérablement moins graves que le précédent.
@@ -2242,6 +2245,17 @@ décès du père. L’assureur qui verse la rente reçoit de l’autre assureur 
 correspondant à la valeur capitalisée de la rente, sans allocations de renchérissement,
 qui est due pour le décès de l’autre parent. L’autre assureur se libère ainsi de son
 obligation d’allouer des prestations.
+
+119
+
+34
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+832.202
+
+Ordonnance
+
 Art. 102
 
 Allocation des prestations en cas de maladie professionnelle
@@ -2270,17 +2284,6 @@ Exécution d’engagements internationaux
 1 La CNA est chargée de l’exécution de l’entraide en matière de prestations dans
 
 l’assurance-accidents, conformément aux engagements internationaux de la Suisse.
-
-120
-
-34
-
-Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-832.202
-
-Ordonnance
-
 2 Les frais occasionnés par l’entraide en matière de prestations sont pris en charge à
 
 raison de deux-tiers par la CNA et d’un tiers par les assureurs désignés à l’art. 68 de
@@ -2309,7 +2312,19 @@ d’assurance soumises à la loi du 23 juin 1978 sur la surveillance des assuran
 les limites de cette législation.
 4 Les deux offices coordonnent leur activité de surveillance.
 
+120
+121
+
+Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Phrase abrogée par le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie
+(RS 832.102).
+
+35
+
+832.202
 Art. 105
+
+Assurance-accidents
 
 Statistiques uniformes
 
@@ -2321,20 +2336,20 @@ sement de statistiques uniformes, conformément à l’art. 79, al. 1, de la loi
 culier sur:
 a.
 
-La mortalité des bénéficiaires de rentes d’invalidité et de rentes de survivants;
+la mortalité des bénéficiaires de rentes d’invalidité et de rentes de survivants;
 
 b.
 
-Les modifications de rentes d’invalidité, d’allocations pour impotent et de
+les modifications de rentes d’invalidité, d’allocations pour impotent et de
 rentes complémentaires;
 
 c.
 
-Le remariage des veuves et des veufs;
+le remariage des veuves et des veufs;
 
 d.
 
-L’âge des orphelins à l’expiration du droit à la rente et l’éventualité d’une
+l’âge des orphelins à l’expiration du droit à la rente et l’éventualité d’une
 rente pour orphelin de père et de mère.
 
 3 Aux fins d’obtenir des données concernant le calcul des primes, les assureurs tien-
@@ -2342,20 +2357,6 @@ rente pour orphelin de père et de mère.
 nent une statistique annuelle des risques par entreprises ou genres d’entreprises, par
 classes du tarif des primes et par branches d’assurance, conformément à l’art. 89,
 al. 2, de la loi.123
-
-121
-
-Phrase abrogée par le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie
-(RS 832.102).
-122 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-123 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-35
-
-832.202
-
-Assurance-accidents
-
 4 Aux fins de réunir les données nécessaires à la prévention des accidents et des
 
 maladies professionnelles, les assureurs doivent établir des statistiques sur les causes
@@ -2379,6 +2380,26 @@ Information sur l’obligation d’assurance
 Les cantons informent périodiquement et de manière appropriée les employeurs de
 leur obligation d’assurance. Ce faisant, ils attirent l’attention des intéressés sur les
 sanctions qui peuvent être prises si cette obligation n’est pas respectée.
+
+122
+123
+124
+125
+126
+
+36
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+RS 431.835
+RS 431.012.1
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1740).
+
+832.202
+
+Ordonnance
+
 Art. 107
 
 Surveillance de l’exécution de l’obligation d’assurance
@@ -2406,22 +2427,6 @@ Normes comptables
 
 tique de l’assurance-accidents et les soumettent à l’approbation du département. Une
 fois approuvées, ces normes sont obligatoires pour tous les assureurs. Si les assureurs ne peuvent pas se mettre d’accord sur l’établissement de telles normes, le
-
-124
-125
-126
-
-36
-
-RS 431.835
-RS 431.012.1
-Nouvelle teneur selon le ch. I de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1740).
-
-832.202
-
-Ordonnance
-
 Département fédéral de l’intérieur, d’entente avec le Département fédéral de justice
 et police, édicte des directives.
 2 Les normes comptables doivent être réexaminées périodiquement.
@@ -2434,15 +2439,15 @@ Comptabilité
 
 a.
 
-Un compte d’exploitation pour chaque branche d’assurance;
+un compte d’exploitation pour chaque branche d’assurance;
 
 b.
 
-Un aperçu des réserves;
+un aperçu des réserves;
 
 c.
 
-Un rapport annuel.
+un rapport annuel.
 
 2 Seront portés sur le compte d’exploitation de chaque branche d’assurance le pro-
 
@@ -2459,7 +2464,16 @@ prestations de courte durée pour des accidents déjà survenus. L’office féd
 établir des directives sur l’ampleur des ré serves; pour les assureurs désignés à
 l’art. 68, al. 1, let. a, de la loi, cette compétence appartient à l’Office fédéral des
 assurances privées.
+127
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+37
+
+832.202
 Art. 111
+
+Assurance-accidents
 
 Fonds de réserve
 
@@ -2483,19 +2497,6 @@ Changement d’assureur
 1 Pour les accidents antérieurs au changement d’assureur, l’assureur compétent jus-
 
 que-là le reste.
-
-127
-128
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-37
-
-832.202
-
-Assurance-accidents
-
 2 Pour les rentes se rapportant à des accidents antérieurs au changement d’assureur,
 
 l’assureur compétent jusque-là possède une créance contre la Caisse supplétive ou la
@@ -2527,89 +2528,69 @@ dans une mesure identique.129
 en vertu de l’art. 92, al. 5, de la loi et portant sur l’attribution des entreprises aux
 classes et degrés de celui-ci, doivent être communiquées aux entreprises intéressées
 au moins deux mois avant la fin de l’exercice comptable en cours. Les demandes des
-exploitants qui requièrent la modification de l’attribution pour le prochain exercice
-comptable doivent être déposées dans les mêmes délais.130
-Art. 114
 
-Suppléments de primes pour frais administratifs
-
-1 Le supplément pour les frais administratifs est destiné à couvrir les dépenses ordi-
-
-naires occasionnées aux assureurs par la pratique de l’assurance-accidents, y compris les dépenses pour des prestations de tiers qui ne servent pas au traitement médical telles que les frais de justice, de conseils et d’expertise.
-2 Les suppléments pour les frais administratifs des assureurs désignés à l’art. 68 de la
-
-loi sont destinés à couvrir les dépenses visées à l’al. 1 et ne peuvent dépasser de plus
-de 15 points ceux de la CNA.131
-3 L’office fédéral peut demander aux assureurs des renseignements sur le prélève-
-
-ment des suppléments pour les frais administratifs.132
-
+128
 129
-130
-131
-132
 
 38
 
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 832.202
 
 Ordonnance
 
+exploitants qui requièrent la modification de l’attribution pour le prochain exercice
+comptable doivent être déposées dans les mêmes délais.130
+Art. 114131
+
+Suppléments de primes pour frais administratifs
+
+1 Les suppléments de primes pour frais administratifs sont destinés à couvrir les
+
+dépenses ordinaires occasionnées aux assureurs par la pratique de l’assuranceaccidents, y compris les dépenses pour des prestations de tiers qui ne servent pas au
+traitement médical telles que les frais de justice, de conseils et d’expertise.
+2 L’office fédéral peut demander aux assureurs des renseignements sur le prélève-
+
+ment des suppléments de primes pour frais administratifs.
 Art. 115
 
-Gain soumis à une prime133
+Gain soumis à une prime132
 
 1 Les primes sont perçues sur le gain assuré au sens de l’art. 22, al. 1 et 2. Les excep-
 
 tions suivantes sont réservées:
 a.
 
-Aucune prime n’est prélevée sur les allocations familiales qui, au titre d’allocation pour enfants, d’allocation de formation ou d’allocation de ménage,
+aucune prime n’est prélevée sur les allocations familiales qui, au titre d’allocation pour enfants, d’allocation de formation ou d’allocation de ménage,
 sont versées conformément aux usages locaux ou professionnels;
 
-b.134 Pour les stagiaires, les volontaires et les personnes se préparant au choix
+b.133 pour les stagiaires, les volontaires et les personnes se préparant au choix
 d’une profession ou occupées dans des écoles de métiers, les primes sont
 calculées sur un montant s’élevant à au moins 20 % du maximum du gain
 journalier assuré, si ces personnes ont 20 ans révolus, et à au moins 10 % de
 ce maximum, si elles n’ont pas 20 ans révolus;
-c.135 Pour les personnes occupées dans des centres de réadaptation professionnelle ou dans des ateliers d’occupation permanente pour personnes handicapées, les primes sont calculées sur un montant s’élevant au moins à douze
-fois le montant maximum du gain journalier assuré;
-d.136 aucune prime n’est prélevée sur les indemnités journalières de l’AI, les
+c.134 pour les personnes occupées dans des centres de réadaptation professionnelle
+ou dans des ateliers d’occupation permanente pour personnes handicapées,
+les primes sont calculées sur un montant s’élevant au moins à douze fois le
+montant maximum du gain journalier assuré;
+d.135 aucune prime n’est prélevée sur les indemnités journalières de l’AI, les
 indemnités journalières de l’assurance militaire et les allocations au titre de
-la loi du 25 septembre 1952 sur les allocations pour perte de gain137.
-2 Pour les assurés au service de plusieurs employeurs, le salaire est pris en compte
+la loi du 25 septembre 1952 sur les allocations pour perte de gain136.
 
-dans chaque rapport de travail, au total jusqu’à concurrence du montant maximum
-du gain assuré. Si la somme des salaires dépasse ce montant maximum, il doit être
-réparti, au prorata des revenus, sur les divers rapports de travail.138
-3 Si la durée de l’occupation est inférieure à une année, le montant maximum du
-
-gain assuré est calculé en proportion des mois d’occupation.139
-4 Si des indemnités en cas de réduction de l’horaire de travail, en cas d’intempéries,
-
-des indemnités d’initiation au travail ou de formation sont allouées par l’assurancechômage, l’employeur doit l’entier de la prime de l’assurance-accidents correspondant à la durée normale du travail.140
-Art. 116
-
-Relevés de salaires et comptes
-
-1 Les employeurs doivent, suivant les directives des assureurs, tenir des relevés de
-
-salaires. Le salaire des travailleurs qui ne sont assurés que contre les accidents professionnels doit être signalé comme tel.
+130
+131
+132
 133
 134
 135
+
 136
 
-137
-138
-139
-140
-
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5261).
 Nouvelle teneur selon le ch. I de l’O du 21 oct. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1987 1498).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
@@ -2619,9 +2600,6 @@ Introduite par le ch. I de l’O du 15 déc. 1997 (RO 1998 151). Nouvelle teneur
 l’art. 45 ch. 2 de l’O du 24 nov. 2004 sur les allocations pour perte de gain, en vigueur
 depuis le 1er juillet 2005 (RS 834.11).
 RS 834.1
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 39
 
@@ -2629,6 +2607,24 @@ Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 Assurance-accidents
 
+2 Pour les assurés au service de plusieurs employeurs, le salaire est pris en compte
+
+dans chaque rapport de travail, au total jusqu’à concurrence du montant maximum
+du gain assuré. Si la somme des salaires dépasse ce montant maximum, il doit être
+réparti, au prorata des revenus, sur les divers rapports de travail.137
+3 Si la durée de l’occupation est inférieure à une année, le montant maximum du
+
+gain assuré est calculé en proportion des mois d’occupation.138
+4 Si des indemnités en cas de réduction de l’horaire de travail, en cas d’intempéries,
+
+des indemnités d’initiation au travail ou de formation sont allouées par l’assurancechômage, l’employeur doit l’entier de la prime de l’assurance-accidents correspondant à la durée normale du travail.139
+Art. 116
+
+Relevés de salaires et comptes
+
+1 Les employeurs doivent, suivant les directives des assureurs, tenir des relevés de
+
+salaires. Le salaire des travailleurs qui ne sont assurés que contre les accidents professionnels doit être signalé comme tel.
 2 Les employeurs dont le personnel est assuré contre les accidents par une caisse-
 
 maladie ne règlent de comptes qu’avec celle-ci.
@@ -2636,7 +2632,7 @@ maladie ne règlent de comptes qu’avec celle-ci.
 
 res ainsi que les pièces comptables et autres documents permettant de reviser les
 relevés. Ce délai commence à courir à la fin de l’année civile pour laquelle les
-dernières données ont été consignées.141
+dernières données ont été consignées.140
 Art. 117
 
 Majoration pour paiement échelonné des primes
@@ -2645,14 +2641,35 @@ et intérêts moratoires
 1 La majoration pour paiement échelonné des primes s’élève à 1,250 % de la prime
 
 annuelle pour le paiement par semestre et à 1,875 % le paiement par trimestre.
-L’assureur peut appliquer une majoration minimale de 10 francs par tranche.142
+L’assureur peut appliquer une majoration minimale de 10 francs par tranche.141
 2 Le délai de paiement des primes est d’un mois à compter de l’échéance. A l’expira-
 
-tion de ce délai, l’assureur prélève un intérêt moratoire de 0,5 % par mois.143
+tion de ce délai, l’assureur prélève un intérêt moratoire de 0,5 % par mois.142
 3 Les majorations et les intérêts moratoires ne doivent pas être imputés sur le salaire
 
 des travailleurs.
-Art. 117a144
+
+137
+138
+139
+140
+141
+142
+
+40
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+832.202
+
+Ordonnance
+
+Art. 117a143
 
 Intérêts rémunératoires
 
@@ -2676,23 +2693,6 @@ différence dans la somme des salaires, pour autant que les primes ne soient pas
 6 Le taux des intérêts rémunératoires s’élève à 5 % par année.
 7 Les intérêts sont calculés par jour. Les mois entiers sont comptés comme 30 jours.
 
-141
-142
-143
-144
-
-40
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3914).
-
-832.202
-
-Ordonnance
-
 Art. 118
 
 Agriculture, petites entreprises et ménages
@@ -2705,15 +2705,30 @@ mêmes pièces que pour l’AVS. Il n’est pas appliqué de majoration pour pai
 échelonné des primes.
 2 Les caisses cantonales de compensation peuvent convenir avec les employeurs qui
 
-leur sont affiliés et les assureurs de prélever les primes, contre indemnisation équitable, en même temps que les cotisations de l’AVS. Les art. 131 et 132 du RAVS145
+leur sont affiliés et les assureurs de prélever les primes, contre indemnisation équitable, en même temps que les cotisations de l’AVS. Les art. 131 et 132 du RAVS144
 sont applicables pour les caisses de compensation professionnelles.
-Art. 119
+Art. 119145
 
-Prime annuelle forfaitaire
+Prime minimale
 
-Si l’employeur n’occupe des travailleurs qu’à titre occasionnel ou de manière régulière mais pour de brèves périodes, les assureurs peuvent prévoir une prime annuelle
-forfaitaire. Ils fixent les modalités de détail dans les tarifs.
+Les assureurs peuvent prévoir pour chacune des branches de l’assurance obligatoire
+une prime minimale dont le montant ne dépasse pas 100 francs par année. Dans ce
+montant sont inclus les suppléments de primes mentionnés à l’art. 92, al. 1, de la loi.
+
+143
+
+Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3914).
+144 RS 831.101
+145 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5261).
+
+41
+
+832.202
 Art. 120
+
+Assurance-accidents
 
 Fixation des primes
 
@@ -2735,21 +2750,8 @@ Intérêts moratoires pour les primes spéciales
 Lorsque le montant des primes spéciales s’élève au montant simple des primes dues,
 un intérêt moratoire selon l’art. 117, al. 2, sera perçu.
 
-145
-146
-
-RS 831.101
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3914).
-
-41
-
-832.202
-
 Titre 7
 Chapitre 1
-
-Assurance-accidents
 
 Dispositions diverses
 Procédure
@@ -2766,32 +2768,47 @@ Art. 124
 Décisions
 
 Les assureurs doivent communiquer par écrit aux intéressés leurs décisions concernant notamment:
+
+146
+
 a.
 
-L’octroi d’une rente d’invalidité, d’une indemnité en capital, d’une indemnité pour atteinte à l’intégrité, d’une allocation pour impotent, d’une rente de
-survivant ou d’une indemnité en capital allouée à la veuve, ainsi que la révision d’une rente ou d’une allocation pour impotent;
+l’octroi d’une rente d’invalidité, d’une indemnité en capital, d’une indemnité
+pour atteinte à l’intégrité, d’une allocation pour impotent, d’une rente de survivant ou d’une indemnité en capital allouée à la veuve, ainsi que la révision
+d’une rente ou d’une allocation pour impotent;
 
 b.
 
-La réduction ou le refus de prestations d’assurance;
+la réduction ou le refus de prestations d’assurance;
 
 c.
 
-La restitution de prestations d’assurance;
+la restitution de prestations d’assurance;
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3914).
+147 Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2913).
+148 Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
+149 Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+42
+
+832.202
+
+Ordonnance
 
 d.
 
-Le classement initial d’une entreprise dans les classes et degrés du tarif des
+le classement initial d’une entreprise dans les classes et degrés du tarif des
 primes et la modification de ce classement;
 
 e.
 
-Le prélèvement de primes spéciales et l’attribution d’un employeur à un
-assureur par la caisse supplétive;
+le prélèvement de primes spéciales et l’attribution d’un employeur à un assureur par la caisse supplétive;
 
 f.
 
-La fixation des primes lorsque l’employeur n’a pas fourni les données requises.
+la fixation des primes lorsque l’employeur n’a pas fourni les données requises.
 
 Art. 125150
 
@@ -2802,27 +2819,6 @@ communication de données nécessite de nombreuses copies ou autres reproduction
 ou des recherches particulières.151 Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
 procédure administrative152.
-
-147
-148
-149
-150
-
-Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2913).
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
-Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2913).
-151 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3914).
-152 RS 172.041.0
-
-42
-
-832.202
-
-Ordonnance
-
 2 Un
 
 émolument couvrant les frais est perçu pour les publications au sens de
@@ -2854,7 +2850,32 @@ par l’assureur qui était tenu de verser les prestations pour l’accident ant
 time d’un nouvel accident qui modifie le degré d’invalidité, l’assureur tenu de lui
 verser les prestations pour le premier accident doit poursuivre le versement de la
 rente allouée jusque-là. Le deuxième assureur doit allouer une rente correspondant à
-la différence entre l’invalidité effective et celle qui existait avant le deuxième accident. Lorsque l’assurance militaire verse, en vertu de l’art. 4, al. 3, LAM156 une
+la différence entre l’invalidité effective et celle qui existait avant le deuxième acci-
+
+150
+151
+152
+153
+154
+155
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2913).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3914).
+RS 172.041.0
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3914).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+43
+
+832.202
+
+Assurance-accidents
+
+dent. Lorsque l’assurance militaire verse, en vertu de l’art. 4, al. 3, LAM156 une
 rente entière pour l’atteinte au second organe pair, l’assureur-accidents qui devrait
 allouer une rente pour cette seconde atteinte lui verse la valeur capitalisée de cette
 rente, sans allocation de renchérissement, calculée selon les dispositions légales
@@ -2867,27 +2888,6 @@ pour les suites de celui-ci.
 
 l’assureur-accidents communique le montant de la rente ou de la rente complémentaire à l’assurance militaire. Les deux assureurs fixent leur rente en fonction des dispositions légales qui leur sont applicables.
 6 ...158
-
-153
-154
-155
-156
-157
-158
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3914).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-RS 833.1
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
-
-43
-
-832.202
-
-Assurance-accidents
 
 Art. 127159
 Art. 128
@@ -2905,6 +2905,24 @@ libéré de son obligation d’allouer des prestations jusqu’à concurrence de
 de l’assureur-maladie.
 
 Art. 129160
+
+156
+157
+158
+159
+160
+
+44
+
+RS 833.1
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
+
+832.202
+
+Ordonnance
 
 Titre 8
 
@@ -2925,28 +2943,6 @@ matière d’assurance-accidents prévue à l’art. 109 de la loi doivent égal
 fédéral des assurances contre les décisions des tribunaux arbitraux cantonaux, des
 tribunaux cantonaux des assurances et de la commission fédérale de recours en
 matière d’assurance-accidents.
-
-159
-160
-161
-162
-163
-
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
-Abrogé par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 2483).
-164 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3914).
-
-44
-
-832.202
-
-Ordonnance
-
 Art. 133165
 
 Titre 9
@@ -2970,7 +2966,32 @@ préexistantes importantes et durables ainsi qu’en présence d’une menace s�
 sens de l’art. 78, al. 2, de l’ordonnance du 19 décembre 1983166 sur la prévention des
 accidents et des maladies professionnelles, refuser de conclure une assurance
 facultative.167
+
+161
+162
+163
+164
+165
+166
+167
+
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
+Abrogé par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 2483).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3914).
+Abrogé par le ch. 17 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
+procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
+RS 832.30
+Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+45
+
+832.202
 Art. 135
+
+Assurance-accidents
 
 Assureurs
 
@@ -2978,10 +2999,11 @@ Assureurs
 
 charge également d’assurer à titre facultatif ledit employeur ainsi que les membres
 de sa famille qui collaborent à son entreprise.
-2 La CNA se charge en outre d’assurer à titre facultatif les personnes qui, sans
+2 La CNA se charge en outre d’assurer à titre facultatif les personnes qui, sans em-
 
-employer de travailleurs, exercent une activité lucrative indépendante dans les secteurs professionnels désignés à l’art. 66, al. 1, de la loi, ainsi que les membres de
-leur famille qui collaborent à cette activité.
+ployer de travailleurs, exercent une activité lucrative indépendante dans les secteurs
+professionnels désignés à l’art. 66, al. 1, de la loi, ainsi que les membres de leur
+famille qui collaborent à cette activité.
 3 Les assureurs désignés à l’art. 68 de la loi se chargent d’assurer à titre facultatif les
 
 personnes qui, sans employer de travailleurs, exercent une autre activité lucrative
@@ -2992,20 +3014,7 @@ Fondement du rapport d’assurance
 
 Le rapport d’assurance se fonde sur un contrat écrit. Celui-ci fixe notamment le
 début, la durée minimale et la fin du rapport d’assurance.
-
-165
-
-Abrogé par le ch. 17 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
-procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
-166 RS 832.30
-167 Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-45
-
-832.202
 Art. 137
-
-Assurance-accidents
 
 Fin du rapport d’assurance
 
@@ -3013,13 +3022,13 @@ Fin du rapport d’assurance
 
 a.
 
-A la cessation de l’activité lucrative indépendante ou de la collaboration au
+à la cessation de l’activité lucrative indépendante ou de la collaboration au
 titre de membre de la famille, ou dès que l’assuré est soumis au régime de
 l’assurance obligatoire;
 
 b.
 
-Par suite de résiliation ou d’exclusion.
+par suite de résiliation ou d’exclusion.
 
 2 Le contrat peut prévoir que l’assurance continuera à produire ses effets pendant
 
@@ -3044,6 +3053,16 @@ civile. Pour les personnes exerçant une activité lucrative indépendante, ce m
 ne peut être inférieur à la moitié du montant maximum du gain assuré; pour les
 membres de la famille collaborant à cette activité, il ne peut être inférieur au tiers de
 ce même montant.
+168
+
+46
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+832.202
+
+Ordonnance
+
 Art. 139
 
 Primes
@@ -3062,16 +3081,6 @@ Allocations de renchérissement
 Dans l’assurance facultative, des allocations de renchérissement ne sont versées que
 si elles sont couvertes par des excédents d’intérêts.
 
-168
-
-46
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-832.202
-
-Ordonnance
-
 Titre 10
 Chapitre 1
 
@@ -3080,30 +3089,49 @@ Abrogation d’ordonnances
 
 Art. 141
 Sont abrogées:
+
+169
+170
+171
+172
+173
+
 a.
 
-L’ordonnance I du 25 mars 1916169 sur l’assurance-accidents;
+l’ordonnance I du 25 mars 1916169 sur l’assurance-accidents;
 
 b.
 
-L’ordonnance II du 3 décembre 1917170 sur l’assurance-accidents;
+l’ordonnance II du 3 décembre 1917170 sur l’assurance-accidents;
 
 c.
 
-L’ordonnance du 17 décembre 1973171 sur les maladies professionnelles;
+l’ordonnance du 17 décembre 1973171 sur les maladies professionnelles;
 
 d.
 
-L’ordonnance du 9 mars 1954172 concernant l’assurance contre les accidents
+l’ordonnance du 9 mars 1954172 concernant l’assurance contre les accidents
 professionnels et la prévention des accidents dans l’agriculture;
 
 e.
 
-L’ordonnance du 23 décembre 1966173 supprimant des restrictions relatives
-à la liberté des conventions en matière d’assurances cantonales obligatoires
+l’ordonnance du 23 décembre 1966173 supprimant des restrictions relatives à
+la liberté des conventions en matière d’assurances cantonales obligatoires
 contre les accidents.
 
+[RS 8 352; RO 1952 920 art. 3, 1953 1343, 1957 1013, 1960 1720 art. 29 al. 1]
+[RS 8 368; RO 1972 623 art. 36 al. 2, 1974 273, 1975 1456]
+[RO 1974 47]
+[RO 1954 480, 1970 342]
+[RO 1966 1742]
+
+47
+
+832.202
+
 Chapitre 2
+
+Assurance-accidents
 
 Modifications d’ordonnances
 
@@ -3117,29 +3145,6 @@ Art. 6, al. 2, let. f
 ...
 Art. 49, al. 1 à 3
 ...
-
-169
-170
-171
-172
-173
-174
-
-[RS 8 352; RO 1952 920 art. 3, 1953 1343, 1957 1013, 1960 1720 art. 29 al. 1]
-[RS 8 368; RO 1972 623 art. 36 al. 2, 1974 273, 1975 1456]
-[RO 1974 47]
-[RO 1954 480, 1970 342]
-[RO 1966 1742]
-Abrogé par le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie
-(RS 832.102).
-175 RS 831.101. Les modifications mentionnées ci-dessous sont insérées dans ledit règlement.
-
-47
-
-832.202
-
-Assurance-accidents
-
 E. Le rapport avec l’allocation pour impotent de l’assurance-accidents
 Art. 66quater
 ...
@@ -3153,12 +3158,28 @@ Art. 144
 
 Règlement sur l’assurance-invalidité
 
-Le règlement du 17 janvier 1961176 sur l’assurance-invalidité est modifié comme il suit:
+Le règlement du 17 janvier 1961176 sur l’assurance-invalidité est modifié comme il
+suit:
 F. Le rapport avec l’assurance-accidents et l’assurance militaire
 Art. 39bis
 ...
 Art. 66177
 ...
+
+174
+
+Abrogé par le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie
+(RS 832.102).
+175 RS 831.101. Les modifications mentionnées ci-dessous sont insérées dans ledit règlement.
+176 RS 831.201. La modification mentionnée ci-dessous est insérée dans ledit règlement.
+177 Cet art. a actuellement une nouvelle teneur.
+
+48
+
+832.202
+
+Ordonnance
+
 Art. 76, al. 1, let. e178
 ...
 
@@ -3171,23 +3192,6 @@ Art. 145
 Prestations pour maladies professionnelles
 
 Des prestations d’assurance pour les maladies mentionnées à l’annexe 1, qui ne donnaient droit à aucune prestation selon l’ordonnance du 17 décembre 1973179 sur les
-
-176
-177
-178
-179
-
-48
-
-RS 831.201. La modification mentionnée ci-dessous est insérée dans ledit règlement.
-Cet art. a actuellement une nouvelle teneur.
-Cet art. a actuellement une nouvelle teneur.
-[RO 1974 47]
-
-832.202
-
-Ordonnance
-
 maladies professionnelles, seront allouées à partir de l’entrée en vigueur de la présente ordonnance.
 Art. 146
 
@@ -3221,22 +3225,26 @@ du 15 décembre 1997
 Les prestations d’assurance allouées pour les accidents qui sont survenus avant l’entrée en vigueur de la présente modification et pour les maladies professionnelles qui
 se sont déclarées avant cette date sont régies par l’ancien droit.
 
-Chapitre 4
-
-Entrée en vigueur
-
-Art. 148
-La présente ordonnance entre en vigueur le 1er janvier 1984.
-
+178
+179
 180
 
+Cet art. a actuellement une nouvelle teneur.
+[RO 1974 47]
 Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 49
 
 832.202
 
+Chapitre 4
+
 Assurance-accidents
+
+Entrée en vigueur
+
+Art. 148
+La présente ordonnance entre en vigueur le 1er janvier 1984.
 
 Dispositions transitoires de la modification du 9 décembre 1996181
 1 Les rentes complémentaires visées aux art. 20, al. 2, et 31, al. 4, de la loi qui ont
@@ -3516,7 +3524,7 @@ Annexe 2184
 Calcul de l’indemnité journalière
 L’indemnité journalière est calculée conformément à la formule suivante:
 gain annuel assuré
-× 80%
+× 80 %
 365
 
 Exemples
@@ -3550,7 +3558,7 @@ Gain annuel
 Indemnité journalière:
 
 51 830.
-× 80% =
+× 80 % =
 365
 
 113.60
@@ -3564,7 +3572,7 @@ b.
 Salaire horaire
 Salaire de base par heure
 Allocations familiales par mois
-13e salaire mensuel 8,33%
+13e salaire mensuel 8,33 %
 Horaire de travail: 45 heures par
 semaine
 
@@ -3588,7 +3596,7 @@ Gain annuel
 
 50 642.30
 Indemnité journalière:
-× 80% =
+× 80 % =
 365
 
 Nombre de jours indemnisés: 22
