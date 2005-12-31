@@ -3,45 +3,18 @@ jurisdiction: "LU"
 number: "537"
 title: "Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft"
 lang: "de"
-version: "2003-01-20"
-source: "https://www.lexfind.ch/tolv/52805/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/52807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9923"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-537
-
-Titel
-
-Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft
-
-Abkürzung
-Datum
-
-30. Juni 1964 / 22. Juni 2001
-
-Inkrafttreten
-
-24. September 1964
-
-Fundstelle
-
-K 2003 203 und G 2006 1
-
-Änderungen
-Rechtstext
-
-HTML
-
-PDF (118KB)
-
-SRL Nr. 537
+Nr. 537
 Konkordat
 betreffend die Schweizerische Hochschule
 für Landwirtschaft
 vom 30. Juni 1964, Fassung vom 22. Juni 2001*
+(Stand 1. Januar 2006)
 
 In der Absicht, die Schweizerische Hochschule für Landwirtschaft (im Folgenden Hochschule genannt) als Fachhochschulinstitution gemäss Bundesgesetz vom 6. Oktober
 1995 über die Fachhochschulen1 zu betreiben, beschliessen die Kantone und das Fürstentum Liechtenstein das folgende Konkordat:
@@ -56,6 +29,7 @@ Die Kantone und das Fürstentum Liechtenstein verpflichten sich gestützt auf di
 
 Die Hochschule ist eine selbständige und autonome öffentlich-rechtliche Anstalt mit
 eigener Rechtspersönlichkeit. Sie hat ihren Sitz in Zollikofen/Bern.
+
 3
 
 Die Hochschule ist der Berner Fachhochschule angegliedert. Ein Angliederungsvertrag
@@ -65,7 +39,6 @@ Art. 2
 1
 
 Zweck und allgemeine Grundsätze
-
 Die Hochschule hat folgenden Zweck:
 
 * K 2003 203 und G 2006 1. Dieses Konkordat wurde am 30. Juni 1964 in Zürich abgeschlossen und
@@ -102,30 +75,29 @@ Möglichen, insbesondere durch ein fakultatives Internat, gemildert werden.
 
 Wer die gemäss Prüfungsreglement geforderten Leistungen erbracht hat, ist berechtigt,
 einen geschützten Titel gemäss Artikel 5 der Verordnung vom 11. September 1996 über
-den Aufbau und die Führung von Fachhochschulen2 zu tragen.
+den Aufbau und die Führung von Fachhochschulen 2 zu tragen.
 
 Art. 3
 
 Verwaltungsführung
-
+Die Hochschule wird nach den Grundsätzen der Kunden-, Leistungs- und Wirkungsorientierung geführt.
 1
 
-Die Hochschule wird nach den Grundsätzen der Kunden-, Leistungs- und Wirkungsorientierung geführt.
 2
 
 Die Hochschule wird mit einem Leistungsauftrag des Konkordatsrates an den Verwaltungsrat zuhanden der Direktion geführt. Der Konkordatsrat kann Leistungsaufträge mit
 mehrjähriger Verbindlichkeit erteilen.
 3
+
 Der Leistungsauftrag gliedert die Gesamtleistung der Hochschule in nicht mehr als sieben Teilbereiche, für die der Konkordatsrat bereichsbezogene Leistungs-, Wirkungsund finanzielle Vorgaben macht.
 
 Art. 4
 
 Finanzielle Führung
-
-1
-
 Die Hochschule wird nach betriebswirtschaftlichen Verfahrensweisen geführt. Sie verfügt über die dafür erforderlichen Instrumente, neben der Finanzbuchhaltung und den
 dazu gehörenden Nebenbüchern insbesondere über eine Betriebsbuchhaltung.
+1
+
 2
 Die Hochschule arbeitet mit einem Globalbudget, welches sich am Leistungsauftrag
 orientiert.
@@ -142,7 +114,9 @@ Nr. 537
 3
 
 4
+
 Die Hochschule trägt dem laufenden Wertverzehr der Gegenstände des Anlagevermögens durch angemessene Abschreibungen Rechnung.
+
 5
 
 Ein Hundertstel eines Jahresumsatzes wird den Reserven zugewiesen, bis diese ein
@@ -155,9 +129,6 @@ Der Verwaltungsrat kann Mehrerträge aus Weiterbildungsangeboten, den Forschungs
 Art. 5
 
 Sonderleistungen des Sitzkantons
-
-1
-
 Die Sonderleistungen des Kantons Bern als Sitzkanton der Hochschule bestehen aus:
 a. einem Grundbeitrag von 2,5 Millionen Franken, der an die Bau- und Einrichtungskosten geleistet wurde;
 b. der Überlassung einer Landparzelle von 400 a in der «Meielen», Gemeinde Zollikofen, die unentgeltlich für die Einrichtung der Hochschule und ihrer Nebengebäude
@@ -172,7 +143,10 @@ sowie Laboratorien und weitere Lokalitäten des Milch- und Lebensmittelzentrums
 Rütti und des Inforama Rütti zur Verfügung zu stellen, soweit dadurch der Unterrichtsablauf der Schulen nicht gestört wird. Die Benützung erfolgt im gegenseitigen
 Einvernehmen der Direktionen;
 f. der Befreiung der Hochschule von allen Kantons- und Gemeindesteuern.
+1
+
 2
+
 Dagegen verfügt der Gutsbetrieb des Inforama Rütti unentgeltlich (nach Vereinbarung
 mit der Direktion der Institution) über die Ernte der unter den Buchstaben b und c bezeichneten Parzellen oder über die Fläche, die von der Hochschule nicht benutzt wurde.
 
@@ -184,15 +158,15 @@ den letzten 10 Jahren vor dem Investitionsbeschluss belastet.
 
 4
 
+Nr. 537
+
 Art. 7
 
-Nr. 537
 Betriebskosten und ihre Deckung
-
-1
-
 Die Konkordatskantone und das Fürstentum Liechtenstein tragen die Betriebskosten
 sowie die darin eingeschlossenen Raumkosten und betrieblichen Investitionskosten mittels einer im Voraus festgelegten Leistungspauschale.
+1
+
 2
 
 In die Leistungspauschale wird ein Risikozuschlag einberechnet, damit Eigenkapital
@@ -210,6 +184,7 @@ Art. 8
 
 Besondere Fälle
 Tritt ein Kanton oder das Fürstentum Liechtenstein aus dem Konkordat aus, so bezahlen Studierende mit Wohnsitz im austretenden Kanton bzw. im Fürstentum Liechtenstein nebst dem Schulgeld und den üblichen Gebühren die Leistungspauschale.
+
 1
 
 2
@@ -219,13 +194,12 @@ werden eingeladen, die den Studierenden gemäss Absatz 1 auferlegte Leistungspau
 Art. 9
 
 Organe
-
-1
-
 Die Organe des Konkordats sind:
 a. der Konkordatsrat;
 b. der Verwaltungsrat;
 c. die Geschäftsprüfungskommission.
+1
+
 2
 Die Wahl der Mitglieder erfolgt auf vier Jahre. Eine Wiederwahl ist zulässig, ausgenommen wenn ein Vertreter bzw. eine Vertreterin das 68. Altersjahr im Zeitpunkt der
 Wahl überschritten hat.
@@ -262,20 +236,18 @@ bestimmt, welche sie delegieren.
 2
 
 Die Aufgaben des Konkordatsrates sind:
-Ernennung des Präsidenten bzw. der Präsidentin, des Vizepräsidenten bzw. der Vizepräsidentin und des Sekretärs bzw. der Sekretärin des Konkordatsrates;
+– Ernennung des Präsidenten bzw. der Präsidentin, des Vizepräsidenten bzw. der Vizepräsidentin und des Sekretärs bzw. der Sekretärin des Konkordatsrates;
 – Ernennung der Mitglieder des Verwaltungsrates;
 – alle zwei Jahre Ernennung eines Mitglieds der Geschäftsprüfungskommission und
 eines Stellvertreters bzw. einer Stellvertreterin, welche die Kantone und das Fürstentum Liechtenstein vertreten;
 – Genehmigung des Leistungsauftrags, des Globalbudgets und des Entwicklungs- und
 Finanzplans der Hochschule;
 – Festlegung der Leistungspauschale;
-– Beschlussfassung über nicht budgetierte Investitionen von über 100 000 Franken;
+– Beschlussfassung über nicht budgetierte Investitionen von über 100000 Franken;
 – Genehmigung des Tätigkeitsberichts und der Rechnung der Hochschule;
 – Erlass der Anstellungs- und Besoldungsordnung;
 – Entscheidungen über die Einführung und Abschaffung von Studiengängen;
 – Behandlung der übrigen Geschäfte, die Gegenstand einer ordnungsgemässen Traktandenliste bilden.
-–
-
 3
 Der Konkordatsrat vereinigt sich einmal im Jahr zu einer ordentlichen Sitzung und auf
 Verlangen von einem Viertel seiner Mitglieder oder auf Gesuch des Verwaltungsrates
@@ -289,9 +261,6 @@ der Tagesordnung der Einladung stehen.
 Art. 11
 
 Der Verwaltungsrat
-
-1
-
 Der Verwaltungsrat setzt sich wie folgt zusammen:
 a. Eidgenossenschaft
 b. Sitzkanton
@@ -300,6 +269,7 @@ wovon ein Mitglied aus einem Westschweizer Kanton
 oder dem Tessin
 d. Vertretung der Wirtschaft
 e. Schweizerischer Verband der Agro-Ingenieure HTL
+1
 
 1 Mitglied
 1 Mitglied
@@ -316,11 +286,11 @@ Der Verwaltungsrat konstituiert sich selbst.
 2
 
 Die Aufgaben des Verwaltungsrates sind:
-Ernennung des Direktors bzw. der Direktorin, der Vizedirektoren und Vizedirektorinnen und der Professoren und Professorinnen;
+– Ernennung des Direktors bzw. der Direktorin, der Vizedirektoren und Vizedirektorinnen und der Professoren und Professorinnen;
 – Festlegung der Besoldungen im Rahmen der Reglemente;
 – Vertretung der Hochschule gegen aussen;
 – Entscheidungen über die finanzielle Führung gemäss Artikel 4 Absätze 3 und 6;
-– Entscheide über nicht budgetierte Investitionen bis zu 100 000 Franken;
+– Entscheide über nicht budgetierte Investitionen bis zu 100000 Franken;
 – Festlegung des Umfangs und Zeitpunkts der Teilzahlungen gemäss Artikel 7 Absatz
 4 und Artikel 13;
 – Controlling;
@@ -329,22 +299,18 @@ Ernennung des Direktors bzw. der Direktorin, der Vizedirektoren und Vizedirektor
 – Erlass der internen Reglemente;
 – Genehmigung der Studienpläne;
 – Erledigung weiterer Aufgaben gemäss Konkordatstext und den internen Reglementen.
-–
 
 Art. 12
-1
-
-–
-–
 
 Die Geschäftsprüfungskommission
-
 Die Geschäftsprüfungskommission setzt sich wie folgt zusammen:
-Eidgenossenschaft
+– Eidgenossenschaft
 1 Mitglied
-Kantone und Fürstentum Liechtenstein
+– Kantone und Fürstentum Liechtenstein
 2 Mitglieder
 und 2 Stellvertreter.
+
+1
 
 2
 
@@ -353,19 +319,18 @@ des Fürstentums Liechtenstein im Verwaltungsrat und in der Geschäftsprüfungsk
 3
 
 Die Kommission hat folgende Aufgaben:
-Prüfung der Rechnung. Der Verwaltungsrat kann diese Aufgabe ganz oder teilweise
+– Prüfung der Rechnung. Der Verwaltungsrat kann diese Aufgabe ganz oder teilweise
 einer externen Institution übertragen;
 – Prüfung der Geschäftsführung nach Ermessen oder auf Antrag des Konkordatsrates
 oder des Verwaltungsrates;
 – Berichterstattung an den Konkordatsrat.
-–
 
 Art. 13
-1
 
 Interkantonale Lehrmittelzentrale für den landwirtschaftlichen Unterricht
-
 Das Konkordat stellt der Lehrmittelzentrale in den Gebäuden der Hochschule die notwendigen Räumlichkeiten kostenlos zur Verfügung. Sie wird durch den Schweizerischen Verband der Ingenieur-Agronomen und der Lebensmittelingenieure betrieben.
+
+1
 
 Nr. 537
 
@@ -378,11 +343,10 @@ Rechnung gestellt.
 Art. 14
 
 Beitritt und Kündigung
-
-1
-
 Die dem Konkordat angeschlossenen Kantone und das Fürstentum Liechtenstein haben
 das Recht, ihre Mitgliedschaft unter Beachtung einer dreijährigen Frist auf das Ende eines Schuljahres zu kündigen. Das einbezahlte Kapital wird nicht zurückerstattet.
+1
+
 2
 
 Aufnahmegesuche und Kündigungen sind an den Konkordatsrat zu richten.
@@ -392,6 +356,7 @@ Art. 15
 Inkraftsetzung
 Änderungen des Konkordats treten in Kraft, sobald sämtliche Mitglieder der Änderung
 zugestimmt und ihren Beschluss dem Bundesrat mitgeteilt haben.
+
 1
 
 2
