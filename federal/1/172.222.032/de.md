@@ -4,8 +4,8 @@ sr: "172.222.032"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/455"
 title: "Verordnung vom 29. August 2001 über die Kassenkommission der Pensionskasse des Bundes PUBLICA (Kassenkommissionsverordnung PUBLICA)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20020101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ des Bundes PUBLICA
 172.222.032
 
 (Kassenkommissionsverordnung PUBLICA)
-vom 29. August 2001 (Stand am 18. Dezember 2001)
+vom 29. August 2001 (Stand am 6. Dezember 2005)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 11 Absatz 2 des Bundesgesetzes vom 23. Juni 20001 über
-die Pensionskasse des Bundes (PKB-Gesetz),
+gestützt auf Artikel 11 Absatz 2 des Bundesgesetzes vom 23. Juni 20001
+über die Pensionskasse des Bundes (PKB-Gesetz),
 verordnet:
 
 1. Kapitel: Zusammensetzung
@@ -50,6 +50,7 @@ dezentralisierten Verwaltungseinheiten mit eigener Rechtspersönlichkeit
 (Art. 3 Bst. c PKB-Gesetz) und die angeschlossenen Organisationen (Art. 3 Bst. d
 PKB-Gesetz) bestimmen je eine gemeinsame Vertretung und melden diese an
 PUBLICA.
+
 4 Sind die beiden Vertreter oder Vertreterinnen nach Absatz 3 bis zum Wahltag für
 
 die Vertretung der aktiven versicherten Personen nicht gemeldet, bestimmt sie der
@@ -62,7 +63,6 @@ SR 172.222.0
 1
 
 172.222.032
-
 Art. 3
 
 Bundespersonal
@@ -96,24 +96,36 @@ Art. 4
 
 Amtsperiode
 
-Die Amtsperiode der Kassenkommission beträgt vier Jahre. Nach Ablauf der ersten
+1 Die Amtsperiode der Kassenkommission beträgt vier Jahre. Nach Ablauf der ersten
+
 Amtsperiode sind die Mitglieder höchstens zweimal wieder wählbar. Angebrochene
 Amtsperioden werden nicht angerechnet.
+2 Abweichend von Absatz 1 beträgt die erste Amtsperiode der Kassenkommission
+
+sechs Jahre.2
 
 2. Kapitel: Wahl der Vertretung der aktiven versicherten Personen
 1. Abschnitt: Wahlberechtigung
 Art. 5
 1 Aktiv wahlberechtigt sind die Personen, die 30 Tage vor dem Wahltag bei den
+
 Arbeitgebern nach Artikel 3 Buchstaben a, c und d des PKB-Gesetzes aktive Versicherte sind und das 18. Altersjahr vollendet haben.
 2 Passiv wahlberechtigt sind alle aktiv wahlberechtigten Personen sowie die Rentner
+
 und Rentnerinnen, die das 70. Altersjahr noch nicht vollendet haben.
 3 Im Wahlkreis I können höchstens zwei Personen, die nicht bei PUBLICA versi-
 
 chert sind, als externe Vertretung der Verbände des Bundespersonals in die Kassenkommission gewählt werden.
 4 Die Mitglieder der Kassenkommission können ihr Amt nur solange ausüben, als
+
 sie die Voraussetzungen nach den Absätzen 2 und 3 erfüllen.
 
 2
+
+2
+
+Eingefügt durch Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5243).
 
 Kassenkommissionsverordnung PUBLICA
 
@@ -144,6 +156,7 @@ eine Person aus dem Wahlkreis III.
 
 Vorsteher des Eidgenössischen Finanzdepartements bestimmt.
 3 Personen, die für die Kassenkommission kandidieren, können nicht Mitglied des
+
 Wahlbüros sein.
 4 Das Wahlbüro konstituiert sich selbst. Es wählt aus seiner Mitte einen Präsidenten
 
@@ -177,22 +190,23 @@ Wiederwahl stellen, sind als Bisherige zu bezeichnen.
 Wahlkreis I muss sie von mindestens 200 aktiv wahlberechtigten Personen eigenhändig unterzeichnet sein; im Wahlkreis II genügen 100 und im Wahlkreis III
 50 Unterschriften. Jede aktiv wahlberechtigte Person darf nur eine Liste und auf der
 gleichen Liste nur einmal unterzeichnen. Sie kann ihre Unterschrift nach Einreichung der Liste nicht mehr zurückziehen.
-4 Der ersten unterzeichnenden Person auf der Liste wird der Listeneingang schrift-
 
-lich bestätigt. Die drei Erstunterzeichnenden jeder Liste gelten als Ansprechpersonen und vertreten die übrigen aufgeführten Unterzeichnenden.
 3
 
 172.222.032
 
-Art. 9
-
 Bundespersonal
+
+4 Der ersten unterzeichnenden Person auf der Liste wird der Listeneingang schrift-
+
+lich bestätigt. Die drei Erstunterzeichnenden jeder Liste gelten als Ansprechpersonen und vertreten die übrigen aufgeführten Unterzeichnenden.
+Art. 9
 
 Inhalt der Wahlvorschlagslisten
 
-1 Auf der Liste sind folgende Angaben über die Kandidatinnen und Kandidaten auf-
+1 Auf der Liste sind folgende Angaben über die Kandidatinnen und Kandidaten
 
-zuführen:
+aufzuführen:
 a.
 
 Name, Vorname und Geschlecht;
@@ -260,14 +274,15 @@ Stille Wahl
 
 tinnen und Kandidaten als in stiller Wahl gewählt, wenn in einem Wahlkreis nicht
 mehr wählbare Mitglieder vorgeschlagen werden, als Sitze zu vergeben sind.
-2 Auf eine Wahl wird ebenfalls verzichtet, wenn nur eine Wahlvorschlagsliste eingereicht wurde. Enthält diese mehr Namen als im Wahlkreis Mitglieder der Kassenkommission zu wählen sind, gelten als gewählt:
-
 4
 
 Kassenkommissionsverordnung PUBLICA
 
 172.222.032
 
+2 Auf eine Wahl wird ebenfalls verzichtet, wenn nur eine Wahlvorschlagsliste ein-
+
+gereicht wurde. Enthält diese mehr Namen als im Wahlkreis Mitglieder der Kassenkommission zu wählen sind, gelten als gewählt:
 a.
 
 die Personen in der Reihenfolge der Wahlvorschlagsliste bis genügend Mitglieder im Wahlkreis gewählt sind;
@@ -349,6 +364,13 @@ fügung gestellten Wahlmaterial.
 2 Sie erfolgt ausschliesslich per Post mit dem offiziellen dafür vorgesehenen Ant-
 
 wortcouvert. Im Antwortcouvert müssen enthalten sein:
+
+5
+
+172.222.032
+
+Bundespersonal
+
 a.
 
 der eigenhändig unterschriebene Wahlrechtsausweis (Art. 13 Abs. 2 Bst. c)
@@ -358,14 +380,9 @@ b.
 
 der verschlossene neutrale Umschlag (Art. 13 Abs. 2 Bst. d) mit einer vorgedruckten oder der neutralen Wahlliste (Art. 13 Abs. 2 Bst. a oder b).
 
-5
+3 Jede wahlberechtigte Person darf nur eine Wahlliste abgeben. Sie darf auf vor-
 
-172.222.032
-
-Bundespersonal
-
-3 Jede wahlberechtigte Person darf nur eine Wahlliste abgeben. Sie darf auf vorgedruckten Wahllisten einzelne Kandidatinnen und Kandidaten streichen und handschriftlich durch solche anderer Listen ersetzen. Der Name einer Person darf nur
-einmal auf der Wahlliste stehen.
+gedruckten Wahllisten einzelne Kandidatinnen und Kandidaten streichen und handschriftlich durch solche anderer Listen ersetzen. Der Name einer Person darf nur einmal auf der Wahlliste stehen.
 4 Die Antwortcouverts müssen spätestens am Wahltag der schweizerischen Post oder
 
 rechtzeitig einer diplomatischen oder konsularischen Vertretung übergeben werden.
@@ -419,6 +436,7 @@ die Wahlliste ehrverletzende Bemerkungen enthält.
 Wahllisten werden protokolliert und die entsprechenden Unterlagen
 werden gesondert aufbewahrt. Sie werden bei der Ermittlung des Wahlergebnisses
 nicht berücksichtigt.
+
 3 Eine einzelne Stimme auf der Wahlliste ist ungültig, wenn:
 
 6
@@ -436,26 +454,26 @@ c.
 
 der Name nicht eindeutig oder unleserlich ist;
 
-d.
-
-auf der Wahlliste mehr gültige Namen stehen, als im nach Artikel 8 Absatz 2
-kandidieren können; in diesem Fall werden die letztgenannten Namen bis
-auf die zulässige Zahl gestrichen.
-
 Kassenkommissionsverordnung PUBLICA
+
+d.
 
 Art. 17
 
 172.222.032
 
+auf der Wahlliste mehr gültige Namen stehen, als im nach Artikel 8 Absatz 2
+kandidieren können; in diesem Fall werden die letztgenannten Namen bis
+auf die zulässige Zahl gestrichen.
 Gewählte Personen
 
-1 Als Vertretung der aktiven versicherten Personen
+1 Als Vertretung der aktiven versicherten Personen aus dem Wahlkreis I gelten
 
-aus dem Wahlkreis I gelten
 diejenigen sechs Kandidatinnen und Kandidaten als gewählt, welche am meisten
 Stimmen auf sich vereinigt haben.
-2 Sind unter den Gewählten nach Absatz 1 nicht mindestens zwei Personen französischer oder italienischer Muttersprache und ist nicht jedes Geschlecht mit mindestens
+2 Sind unter den Gewählten nach Absatz 1 nicht mindestens zwei Personen französi-
+
+scher oder italienischer Muttersprache und ist nicht jedes Geschlecht mit mindestens
 zwei Personen vertreten, so gelten in Abweichung von Absatz 1 diejenigen Personen
 als gewählt, die mit den meisten Stimmen diese Voraussetzungen erfüllen. Sie
 ersetzen die gewählten Personen nach Absatz 1, die am wenigsten Stimmen erhalten
@@ -491,7 +509,15 @@ ausscheidende Mitglied die meisten Stimmen erhalten hat. Steht auf dieser Liste
 keine Person mehr zur Verfügung, rückt diejenige Person nach, welche im selben
 Wahlkreis die meisten Stimmen erhalten hat.
 2 Das nachrückende Mitglied kann die Wahl ablehnen. Es wird bei einer späteren
+
 Vakanz nicht mehr berücksichtigt.
+
+7
+
+172.222.032
+
+Bundespersonal
+
 3 Wurde die Kassenkommission in stiller Wahl gewählt (Art. 11) und enthält die
 
 Wahlvorschlagsliste keine Kandidatinnen oder Kandidaten mehr, die nach Artikel 11 Absatz 2 nicht als gewählt bezeichnet werden können, rückt die erste Person
@@ -499,13 +525,8 @@ nach, welche die Wahlvorschlagsliste des ausscheidenden Mitglieds unterzeichnet.
 4 Das Ausscheiden und das Nachrücken eines Mitglieds ist im Protokoll der nächs-
 
 ten Sitzung der Kassenkommission festzuhalten.
-7
-
-172.222.032
-
-Bundespersonal
-
 5 Scheidet ein Mitglied, das die Arbeitgeber vertritt, aus der Kassenkommission aus,
+
 so bestimmt der Arbeitgeber nach Artikel 2 ein Ersatzmitglied.
 
 3. Kapitel: Organisation und Aufgaben der Kassenkommission
@@ -514,12 +535,15 @@ Art. 20
 
 Konstituierung
 
-1 Die Kassenkommission
+1 Die
 
-konstituiert sich selbst. Sie wählt aus ihrer Mitte den
+Kassenkommission konstituiert sich selbst. Sie wählt aus ihrer Mitte den
 Präsidenten oder die Präsidentin und den Vizepräsidenten oder die Vizepräsidentin
 (Präsidium).
-2 Das Präsidium muss aus je einer Vertretung der Arbeitgeber und der aktiven versicherten Personen bestehen. Das Präsidentenamt wechselt im Turnus von zwei Jahren
+
+2 Das Präsidium muss aus je einer Vertretung der Arbeitgeber und der aktiven versi-
+
+cherten Personen bestehen. Das Präsidentenamt wechselt im Turnus von zwei Jahren
 zwischen beiden Vertretungen.
 3 Die Kassenkommission bezeichnet die zeichnungsberechtigten Personen sowie die
 
@@ -532,8 +556,11 @@ Beschlussfassung
 
 geber sowie der aktiven versicherten Personen je mindestens fünf Personen an der
 Sitzung anwesend sind.
-2 Die Kassenkommission entscheidet mit einfacher Stimmenmehrheit der Anwesenden.
+2 Die Kassenkommission entscheidet mit einfacher Stimmenmehrheit der Anwesen-
+
+den.
 3 Bei Stimmengleichheit ist kein Entscheid zustande gekommen. Das Geschäft ist
+
 gegebenenfalls der Kassenkommission an einer nächsten Sitzung erneut vorzulegen.
 4 Beschlussfassungen auf dem Zirkulationsweg sind zulässig. Anträge, über die auf
 
@@ -546,6 +573,12 @@ betreffende Gegenstand an der nächsten Sitzung behandelt.
 abgegeben werden. Als schriftlich gelten in diesem Zusammenhang auch digital in
 Form von e-mails abgegebene Stimmen. Bei der Zustellung des Antrages ist immer
 ausdrücklich darauf hinzuweisen, ob für die Gültigkeit von e-mails eine digitale Signatur verlangt wird oder ein einfaches e-mail genügt.
+8
+
+Kassenkommissionsverordnung PUBLICA
+
+172.222.032
+
 6 Über die Sitzungen ist ein Beschlussprotokoll zu erstellen. Zirkulationsbeschlüsse
 
 sind allen Mitgliedern unverzüglich schriftlich zur Kenntnis zu bringen und ins Protokoll der darauffolgenden Sitzung aufzunehmen.
@@ -554,20 +587,13 @@ Art. 22
 Sekretariat
 
 Das Sekretariat der Kassenkommission wird von PUBLICA geführt.
-8
-
-Kassenkommissionsverordnung PUBLICA
-
-172.222.032
 
 2. Abschnitt: Aufgaben
 Art. 23
 
 Funktion
 
-1 Die Kassenkommission ist das strategische Führungsorgan von PUBLICA.
-
-Ihr
+1 Die Kassenkommission ist das strategische Führungsorgan von PUBLICA. Ihr
 
 obliegt die Aufsicht und die Kontrolle über die Geschäftsführung von PUBLICA.
 2 Sie genehmigt die Unternehmenspolitik und die Aufbauorganisation von PUB-
@@ -593,7 +619,7 @@ entscheidet über die Verzinsung des Sondersparkontos;
 d.
 
 entscheidet über den Zinssatz des Altersguthabens nach Artikel 26 Absatz 2
-der Verordnung vom 25. April 20012 über die Versicherung im Ergänzungsplan der Pensionskasse des Bundes;
+der Verordnung vom 25. April 20013 über die Versicherung im Ergänzungsplan der Pensionskasse des Bundes;
 
 e.
 
@@ -615,7 +641,6 @@ Weitere Befugnisse
 
 Die Kassenkommission:
 
-2
 3
 
 a.
@@ -627,6 +652,14 @@ b.
 
 kann externe Fachleute beiziehen und deren Entschädigung festlegen;
 
+SR 172.222.034.2
+
+9
+
+172.222.032
+
+Bundespersonal
+
 c.
 
 genehmigt das von der Direktion erlassene Reglement zur Bearbeitung von
@@ -635,18 +668,9 @@ Personendaten über die Versicherten und ihre Angehörige, die für den Vollzug 
 d.
 
 führt die Teilliquidationen nach den Statuten der Pensionskasse des Bundes
-PUBLICA vom 29. August 20013 durch.
-
-SR 172.222.034.2
-SR 172.222.034.3
-
-9
-
-172.222.032
+PUBLICA vom 29. August 20014 durch.
 
 Art. 26
-
-Bundespersonal
 
 Entschädigung
 
@@ -674,7 +698,7 @@ Art. 27
 Schweigepflicht
 
 Die den Mitgliedern der Kassenkommission gemäss Artikel 86 des Bundesgesetzes
-vom 25. Juni 19824 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge obliegende Schweigepflicht bleibt über die Amtszeit hinaus bestehen.
+vom 25. Juni 19825 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge obliegende Schweigepflicht bleibt über die Amtszeit hinaus bestehen.
 Art. 28
 
 Inkrafttreten
@@ -683,7 +707,9 @@ Inkrafttreten
 2 Artikel 24 Buchstabe d tritt am 1. Januar 2002 in Kraft.
 
 4
+5
 
 10
 
+SR 172.222.034.3
 SR 831.40

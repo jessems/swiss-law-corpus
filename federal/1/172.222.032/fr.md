@@ -4,8 +4,8 @@ sr: "172.222.032"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/455"
 title: "Ordonnance du 29 août 2001 régissant la Commission paritaire de la Caisse fédérale de pensions PUBLICA (Ordonnance sur la Commission de la caisse PUBLICA)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20020101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de la Caisse fédérale de pensions PUBLICA
 172.222.032
 
 (Ordonnance sur la Commission de la caisse PUBLICA)
-du 29 août 2001 (Etat le 18 décembre 2001)
+du 29 août 2001 (Etat le 6 décembre 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 11, al. 2, de la loi fédérale du 23 juin 2000 régissant la Caisse fédérale
@@ -31,11 +31,9 @@ Art. 1
 
 Membres
 
-1 La Commission de la caisse se compose de 16
+1 La Commission de la caisse se compose de 16 membres. Sa composition est pari-
 
-membres. Sa composition est
-
-paritaire.
+taire.
 2 Les personnes ayant des rapports de travail avec PUBLICA ne peuvent devenir
 
 membres de la Commission de la caisse.
@@ -43,11 +41,10 @@ Art. 2
 
 Représentation des employeurs
 
-1 Sur proposition du Département fédéral des finances, le Conseil fédéral désigne
+1 Sur proposition du Département fédéral des finances, le Conseil fédéral désigne six
 
-six personnes pour représenter l’employeur au sens de l’art. 3, let. a, de la loi sur
-la CFP. Au préalable, le Département fédéral des finances demande l’avis de la
-Conférence des secrétaires généraux.
+personnes pour représenter l’employeur au sens de l’art. 3, let. a, de la loi sur la
+CFP. Au préalable, le Département fédéral des finances demande l’avis de la Conférence des secrétaires généraux.
 2 Deux membres pour le moins doivent être de langue maternelle française ou ita-
 
 lienne; de même, chaque sexe doit être au moins représenté par deux personnes.
@@ -80,10 +77,9 @@ Personnel fédéral
 
 a.
 
-l’administration fédérale, les services du Parlement, les commissions
-fédérales de recours et d’arbitrage ainsi que les tribunaux fédéraux, au
-sens de l’art. 1, al. 1, let. a, b, e et f, de la loi sur la CFP (circonscription
-électorale I);
+l’administration fédérale, les services du Parlement, les commissions fédérales de recours et d’arbitrage ainsi que les tribunaux fédéraux, au sens de
+l’art. 1, al. 1, let. a, b, e et f, de la loi sur la CFP (circonscription électorale
+I);
 
 b.
 
@@ -95,7 +91,9 @@ c.
 les organisations affiliées au sens de l’art. 1, al. 1, let. g, de la loi sur la CFP
 (circonscription électorale III).
 
-3 La circonscription électorale I élit six personnes, les circonscriptions II et III élisent une personne chacune.
+3 La circonscription électorale I élit six personnes, les circonscriptions II et III éli-
+
+sent une personne chacune.
 4 Les personnes assurées volontaires ont le droit de vote au sein de la circonscrip-
 
 tion I.
@@ -103,9 +101,13 @@ Art. 4
 
 Durée du mandat
 
-La durée du mandat de représentant au sein de la Commission de la caisse est de
+1 La durée du mandat de représentant au sein de la Commission de la caisse est de
+
 quatre ans. Les membres peuvent être réélus deux fois au plus. Les périodes de
 mandat incomplètes ne sont pas prises en compte dans la durée.
+2 En dérogation à l’al. 1, la première durée du mandat de représentant au sein de la
+
+Commission de la caisse est de six ans.2
 
 Chapitre 2
 Section 1
@@ -114,21 +116,27 @@ Election des représentants des personnes assurées actives
 Droit de vote et éligibilité
 
 Art. 5
-1 Peuvent voter les personnes âgées de 18 ans révolus qui sont assurées actives au-
+1 Peuvent voter les personnes âgées de 18 ans révolus qui sont assurées actives
 
-près d’un employeur au sens de l’art. 3, let. a, c et d, de la loi sur la CFP depuis 30
-jours avant la date des élections.
+auprès d’un employeur au sens de l’art. 3, let. a, c et d, de la loi sur la CFP depuis
+30 jours avant la date des élections.
 2 Peuvent être élues toutes les personnes ayant le droit de vote ainsi que les rentiers
 
 âgés de moins de 70 ans révolus.
 3 Dans la circonscription électorale I deux personnes non assurées à PUBLICA peu-
 
-vent être élues au sein de la Commission de la caisse en qualité de représentants externes des associations du personnel de la Confédération.
+vent être élues au sein de la Commission de la caisse en qualité de représentants
+externes des associations du personnel de la Confédération.
 4 Les membres de la Commission de la caisse peuvent exercer leur fonction aussi
 
 longtemps qu’ils répondent aux conditions des al. 2 et 3.
 
 2
+
+2
+
+Introduit par le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5243).
 
 Commission de la caisse PUBLICA
 
@@ -186,8 +194,8 @@ Listes de candidats
 
 1 Les employeurs demandent, dans la forme appropriée, aux personnes assurées acti-
 
-ves de leur circonscription et aux associations du personnel de déposer leurs listes
-de candidats au bureau électoral.
+ves de leur circonscription et aux associations du personnel de déposer leurs listes de
+candidats au bureau électoral.
 2 Les listes de candidats de la circonscription électorale I ne peuvent porter plus de
 
 neuf noms par liste; les deux autres circonscriptions ne peuvent en porter plus de
@@ -197,15 +205,14 @@ deux. Les candidats à une réélection doivent être désignés sous le terme d
 circonscription électorale I doit porter la signature manuscrite de 200 personnes au
 moins disposant du droit de vote; 100 signatures suffisent pour la circonscription
 électorale II et 50 signatures pour la circonscription électorale III. Chaque électeur
-ne peut signer qu’une seule fois et sur une seule liste. Une fois la liste déposée, aucune signature ne peut être retirée.
+ne peut signer qu’une seule fois et sur une seule liste. Une fois la liste déposée,
+aucune signature ne peut être retirée.
 4 La personne ayant signé en tête de liste reçoit, par écrit, un accusé de réception de
-
 la liste. Les trois premiers signataires de chaque liste sont considérés comme interlocuteurs et représentent l’ensemble des autres signataires.
 
 3
 
 172.222.032
-
 Art. 9
 
 Personnel fédéral
@@ -307,8 +314,9 @@ Registre des électeurs
 
 c et d, de la loi sur la CFP établissent, au plus tard 30 jours avant les élections, un
 registre des électeurs pour le contrôle de l’éligibilité et de la qualité d’électeur.
-2 Le registre des électeurs mentionne pour chaque personne les indications suivantes:
+2 Le registre des électeurs mentionne pour chaque personne les indications suivan-
 
+tes:
 a.
 
 nom et prénom;
@@ -357,10 +365,9 @@ f.
 
 les instructions de vote.
 
-3 Toute personne qui, dix jours avant les
+3 Toute personne qui, dix jours avant les élections, n’est pas en possession du maté-
 
-élections, n’est pas en possession du
-matériel de vote, peut le réclamer auprès du bureau électoral.
+riel de vote, peut le réclamer auprès du bureau électoral.
 Art. 14
 
 Elections
@@ -370,11 +377,11 @@ Elections
 officiellement fourni est autorisé.
 2 Les enveloppes-réponses officiellement prévues à cet effet et envoyées par courrier
 
-postal sont seules admises. L’enveloppe-réponse doit contenir les documents
-suivants:
+postal sont seules admises. L’enveloppe-réponse doit contenir les documents suivants:
 a.
 
-la carte de légitimation de vote (art. 13, al. 2, let. c) portant la signature manuscrite du titulaire, et
+la carte de légitimation de vote (art. 13, al. 2, let. c) portant la signature
+manuscrite du titulaire, et
 
 b.
 
@@ -445,8 +452,8 @@ liste électorale contenant des remarques portant atteinte à l’honneur.
 
 2 Les listes électorales nulles font l’objet d’un relevé et les documents sont conser-
 
-vés séparément. Ces listes ne sont pas prises en considération pour la constatation
-du résultat du scrutin.
+vés séparément. Ces listes ne sont pas prises en considération pour la constatation du
+résultat du scrutin.
 3 Une voix individuelle figurant sur la liste électorale est déclarée nulle:
 
 a.
@@ -463,17 +470,16 @@ lorsque le nom est illisible ou que la personne n’est pas clairement identifia
 
 d.
 
-lorsque la liste électorale porte plus de noms valables que de candidats
-pouvant être proposés au sens de l’art. 8. al. 2, dans ce cas les derniers noms
+lorsque la liste électorale porte plus de noms valables que de candidats pouvant être proposés au sens de l’art. 8. al. 2, dans ce cas les derniers noms
 sont biffés jusqu’à obtention du nombre autorisé.
 
 Art. 17
-1 Les
 
 Personnes élues
 
-six candidats qui totalisent le plus grand nombre de suffrages sont élus
-représentants des personnes assurées actives de la circonscription I.
+1 Les six candidats qui totalisent le plus grand nombre de suffrages sont élus repré-
+
+sentants des personnes assurées actives de la circonscription I.
 
 6
 
@@ -485,8 +491,10 @@ Commission de la caisse PUBLICA
 
 personnes de langue maternelle française ou italienne) et des sexes (au minimum
 deux personnes de chaque sexe) n’est pas assurée, ce sont les personnes remplissant
-ces conditions et totalisant le plus grand nombre de suffrages qui sont élues, en dérogation à l’al. 1. Elles remplacent les personnes élues au sens de l’al. 1 qui totalisent le moins de suffrages et qui ne remplissent pas les conditions requises.
+ces conditions et totalisant le plus grand nombre de suffrages qui sont élues, en
+dérogation à l’al. 1. Elles remplacent les personnes élues au sens de l’al. 1 qui totalisent le moins de suffrages et qui ne remplissent pas les conditions requises.
 3 Pour les circonscriptions électorales II et III, est élue représentant la personne qui
+
 totalise le plus grand nombre de suffrages de sa circonscription.
 4 En cas d’égalité des suffrages, il est procédé par tirage au sort.
 
@@ -513,10 +521,10 @@ Art. 19
 1 Si l’un des représentants des personnes assurées actives se retire de la Commission
 
 de la caisse, il est remplacé par la personne ayant récolté le plus grand nombre de
-suffrages parmi les non-élus de la liste du représentant sortant. Si plus aucune
-personne ne figure sur cette liste, il est remplacé par la personne ayant récolté le plus
+suffrages parmi les non-élus de la liste du représentant sortant. Si plus aucune personne ne figure sur cette liste, il est remplacé par la personne ayant récolté le plus
 grande nombre de suffrages parmi les non-élus de la même circonscription.
 2 Le membre remplaçant peut refuser cette élection. Dans ce cas, son nom n’est plus
+
 retenu en cas de vacance ultérieure.
 3 Si la Commission de la caisse a été désignée par élection tacite (art. 11) et que la
 
@@ -549,15 +557,13 @@ Constitution
 1 La Commission de la caisse se constitue elle-même. Elle désigne parmi ses mem-
 
 bres le président et le vice-président (présidence).
-2 La
+2 La présidence doit être composée d’un représentant des employeurs et d’un repré-
 
-présidence doit être composée d’un représentant des employeurs et d’un
-représentant des personnes assurées actives. Ils exercent la présidence à tour de rôle,
-pour deux ans.
-
+sentant des personnes assurées actives. Ils exercent la présidence à tour de rôle, pour
+deux ans.
 3 La Commission de la caisse désigne les personnes autorisées à signer et le mode de
-signature.
 
+signature.
 Art. 21
 
 Décisions
@@ -568,20 +574,22 @@ des employeurs et cinq représentants des personnes assurées actives sont prés
 2 Elle prend ses décisions à la majorité simple des membres présents.
 3 En cas d’égalité des suffrages, la décision est reportée. Le cas échéant, l’affaire est
 
-présentée de nouveau devant la Commission de la caisse lors d’une séance
-ultérieure.
+présentée de nouveau devant la Commission de la caisse lors d’une séance ultérieure.
 4 Les décisions par correspondance sont autorisées. Les propositions faites par cor-
 
 respondance doivent être présentées à tous les membres. Elles sont acceptées si onze
 membres de la Commission de la caisse donnent leur consentement écrit. Si ce quorum n’est pas atteint du premier coup, l’affaire est traitée au cours de la séance suivante.
-5 Les suffrages des prises de décision par voie de correspondance doivent être ex-
+5 Les
 
-primés par écrit. Les suffrages transmis par courrier électronique sont également reconnus comme tels. Lors de la présentation de la proposition, il convient de signaler
-expressément si une signature électronique est requise ou non en cas de réponse par
-courrier électronique.
-6 Un procès-verbal des décisions doit être établi lors des séances. Les décisions prises par correspondance doivent immédiatement être portées à la connaissance des
+suffrages des prises de décision par voie de correspondance doivent être
+exprimés par écrit. Les suffrages transmis par courrier électronique sont également
+reconnus comme tels. Lors de la présentation de la proposition, il convient de signaler expressément si une signature électronique est requise ou non en cas de réponse
+par courrier électronique.
+
+6 Un procès-verbal des décisions doit être établi lors des séances. Les décisions pri-
+
+ses par correspondance doivent immédiatement être portées à la connaissance des
 membres par écrit et consignées dans le procès-verbal de la réunion suivante.
-
 Art. 22
 
 Secrétariat
@@ -628,7 +636,7 @@ d.
 
 décide du taux d’intérêt des bonifications de vieillesse au sens de l’art. 26,
 al. 2 de l’ordonnance du 25 avril 2001 relative à l’assurance dans le plan
-complémentaire de la Caisse fédérale de pensions2;
+complémentaire de la Caisse fédérale de pensions3;
 
 e.
 
@@ -661,14 +669,12 @@ peut s’assurer le concours d’experts externes et fixer leurs indemnités;
 
 c.
 
-adopte le règlement émis par la direction concernant le traitement des
-données personnelles des personnes assurées et de leurs proches qui sont
-nécessaires pour l’exécution de la loi sur la CFP;
+adopte le règlement émis par la direction concernant le traitement des données personnelles des personnes assurées et de leurs proches qui sont nécessaires pour l’exécution de la loi sur la CFP;
 
 d.
 
 exécute les liquidations partielles conformément aux statuts du 29 août 2001
-de la Caisse fédérale de pensions PUBLICA3.
+de la Caisse fédérale de pensions PUBLICA4.
 
 Art. 26
 
@@ -677,8 +683,8 @@ Indemnités
 1 Les indemnités forfaitaires ci-après sont versées annuellement pour la préparation
 
 et la participation aux séances:
-2
 3
+4
 
 RS 172.222.034.2
 RS 172.222.034.3
@@ -710,20 +716,17 @@ Art. 27
 
 Obligation de garder le secret
 
-Les membres de la Commission de la caisse sont soumis à l’obligation de garder
-le secret au sens de l’art. 86 de la loi fédérale du 25 juin 1982 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité4. Cette obligation s’étend au-delà
-de la durée de leur mandat.
+Les membres de la Commission de la caisse sont soumis à l’obligation de garder le
+secret au sens de l’art. 86 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité5. Cette obligation s’étend au-delà de
+la durée de leur mandat.
 Art. 28
 
 Entrée en vigueur
 
-1 Sous réserve de l’al. 2, la présente ordonnance entre en vigueur le 1er octobre
-
-2001.
+1 Sous réserve de l’al. 2, la présente ordonnance entre en vigueur le 1er octobre 2001.
 2 L’art. 24, let. d, entre en vigueur le 1er janvier 2002.
 
-4
+5
 
 10
 
