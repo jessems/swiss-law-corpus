@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371"
 title: "Verordnung vom 12. April 1995 über den Risikoausgleich in der Krankenversicherung (VORA)"
 short: "VORA"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Krankenversicherung
 832.112.1
 
 (VORA)1
-vom 12. April 1995 (Stand am 21. Dezember 2004)
+vom 12. April 1995 (Stand am 20. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 und 105 des Bundesgesetzes vom 18. März 1994
@@ -128,8 +128,9 @@ gelten im Rahmen des Risikoausgleichs nicht als neue Versicherer.9
 
 2
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Text vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 SR 832.102
 SR 0.831.107
 Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002 (AS 2002 925).
@@ -272,7 +273,10 @@ die Versicherer eine fehlerhafte Datenlieferung erst nach Ablauf von
 30 Tagen seit der Zustellung der Saldoabrechnungen nach Artikel 7 Absatz 2, so kann
 die gemeinsame Einrichtung die Neuberechnung des Risikoausgleichs verweigern.15
 
-Art. 1116
+4 Die Neuberechnung ist ausgeschlossen, wenn die Meldung mehr als 2 Jahre nach
+
+Ablauf der Frist nach Absatz 3 gemacht wird.16
+Art. 1117
 
 Kontrolle der Daten
 
@@ -282,7 +286,7 @@ Bericht über die Richtigkeit und Vollständigkeit der gelieferten Daten ein.
 2 Die gemeinsame Einrichtung überprüft mit ihrer Revisionsstelle die Richtigkeit
 
 und Vollständigkeit der nach Artikel 10 gelieferten Daten mittels Stichproben.
-Art. 1217
+Art. 1218
 
 Zahlungsfristen
 
@@ -313,7 +317,7 @@ für Risikoabgaben durch die Versicherer an den Risikoausgleich: bis zum
 b.
 
 für Ausgleichsbeiträge durch den Risikoausgleich an die Versicherer: bis
-zum 15. März des Ausgleichsjahres.18
+zum 15. März des Ausgleichsjahres.19
 
 3 Zahlungen aufgrund der provisorischen Berechnung des Risikoausgleichs sind zu
 
@@ -331,23 +335,15 @@ zum 15. September des Ausgleichsjahres.
 4 Zahlungen aufgrund der definitiven Berechnung des Risikoausgleichs sind zu leis-
 
 ten:
-
 15
 16
 17
 18
-
-a.
-
-für Risikoabgaben durch die Versicherer an den Risikoausgleich: bis zum
-15. November des Jahres, das dem Ausgleichsjahr folgt;
-
-b.
-
-für Ausgleichsbeiträge durch den Risikoausgleich an die Versicherer: bis
-zum 15. Dezember des Jahres, das dem Ausgleichsjahr folgt.
+19
 
 Eingefügt durch Ziff. I der V vom 11. Dez. 2000 (AS 2001 140).
+Eingefügt durch Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5643).
 Fassung gemäss Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Jan. 1999
 (AS 1998 1841).
 Fassung gemäss Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Jan. 1999
@@ -360,12 +356,22 @@ Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5079).
 
 Krankenversicherung
 
+a.
+
+für Risikoabgaben durch die Versicherer an den Risikoausgleich: bis zum
+15. November des Jahres, das dem Ausgleichsjahr folgt;
+
+b.
+
+für Ausgleichsbeiträge durch den Risikoausgleich an die Versicherer: bis
+zum 15. Dezember des Jahres, das dem Ausgleichsjahr folgt.
+
 5 Die an die Versicherer geschuldeten Zahlungen sind von der gemeinsamen Ein-
 
 richtung auch dann vorzunehmen, wenn nicht alle Versicherer ihre Zahlungen an
 den Risikoausgleich geleistet haben. Stehen am Stichtag noch Zahlungen der Versicherer aus, so kann die gemeinsame Einrichtung die Zahlungen aufgrund der
 eingegangenen Risikoabgaben vornehmen. Die ausstehenden Ausgleichsbeiträge
-sind nach deren Eingang zu entrichten und um die Einnahmen aus den Verzugszinsen nach Absatz 8 zu erhöhen.19
+sind nach deren Eingang zu entrichten und um die Einnahmen aus den Verzugszinsen nach Absatz 8 zu erhöhen.20
 6 Die
 
 Verrechnung von Forderungen und Schulden von Versicherern aus unterschiedlichen Risikoausgleichen (provisorische und definitive sowie Risikoausgleiche
@@ -385,8 +391,34 @@ folgt.
 8 Versicherer,
 
 welche die geschuldeten Zahlungen nicht fristgerecht vornehmen,
-schulden einen Verzugszins von 6 Prozent pro Jahr an die gemeinsame Einrichtung.20
-Art. 1321
+schulden einen Verzugszins von 6 Prozent pro Jahr an die gemeinsame Einrichtung.21
+Art. 12a22
+
+1 Die gemeinsame Einrichtung kann den Versicherern, die fehlerhafte Daten gelie-
+
+fert haben, die sich zu ihren Gunsten ausgewirkt haben, nach der Verweigerung der
+Neuberechnung nach Artikel 10 Absätze 3 und 4 den ihnen daraus entstandenen
+Vorteil in Rechung stellen. Der daraus erhaltene Betrag wird den anderen Versicherern gemäss deren umsatzmässigen Beteiligung (Abgaben und Beiträge) am entsprechenden Risikoausgleich ausbezahlt.
+2 Die Ansprüche von Versicherern, die fehlerhafte Daten geliefert haben, die sich zu
+
+ihren Ungunsten ausgewirkt haben, verwirken mit der Verweigerung der Neuberechnung nach Artikel 10 Absätze 3 und 4.
+
+20
+21
+22
+
+6
+
+Fassung gemäss Ziff. I der V vom 11. Dez. 2000 (AS 2001 140).
+Eingefügt durch Ziff. I der V vom 11. Dez. 2000 (AS 2001 140).
+Eingefügt durch Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5643).
+
+Risikoausgleich in der Krankenversicherung
+
+Art. 1323
+
+832.112.1
 
 Fonds
 
@@ -401,23 +433,7 @@ zurückvergütet.
 
 dere, wie die Mittel verwendet werden und wie deren Rückvergütung an die Versicherer im Falle der Aufhebung des Risikoausgleichs erfolgen wird. Das Reglement
 bedarf der Genehmigung durch das Eidgenössische Departement des Innern (Departement).
-
-19
-20
-21
-
-6
-
-Fassung gemäss Ziff. I der V vom 11. Dez. 2000 (AS 2001 140).
-Eingefügt durch Ziff. I der V vom 11. Dez. 2000 (AS 2001 140).
-Fassung gemäss Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 1841).
-
-Risikoausgleich in der Krankenversicherung
-
-Art. 13a22
-
-832.112.1
+Art. 13a24
 
 Zinserträge
 
@@ -443,18 +459,35 @@ Verfahren und Rechtspflege
 
 1 Bei Streitigkeiten zwischen einem Versicherer und der gemeinsamen Einrichtung
 
-über die Durchführung des Risikoausgleichs entscheidet die gemeinsame Einrichtung in der Form einer Verfügung im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196823 (VwVG).
-2 Gegen diese Verfügung kann der Versicherer beim Departement24 Beschwerde
+über die Durchführung des Risikoausgleichs entscheidet die gemeinsame Einrichtung in der Form einer Verfügung im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196825 (VwVG).
+2 Gegen diese Verfügung kann der Versicherer beim Departement26 Beschwerde
 nach den Artikeln 44 ff. VwVG erheben.
+23
+24
+25
+26
 
+Fassung gemäss Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 1841).
+Eingefügt durch Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 1841).
+SR 172.021
+Ausdruck gemäss Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 1841).
+
+7
+
+832.112.1
 Art. 16
+
+Krankenversicherung
 
 Schadenersatz und Ordnungsmassnahmen
 
 1 Die gemeinsame Einrichtung kann Versicherern, die ihrer Datenlieferungs- und
 
-Zahlungspflicht nicht in genügender Weise nachkommen, den daraus entstandenen
-Schaden in Rechnung stellen.
+Zahlungspflicht nicht in genügender Weise nachkommen oder fehlerhafte Daten
+liefern, den daraus entstandenen Schaden in Rechnung stellen.27
 2 Bei Versicherern, die trotz Aufforderung durch das BAG am Risikoausgleich nicht
 
 teilnehmen, kann das BAG dem Departement den Entzug der Bewilligung zur
@@ -464,27 +497,9 @@ Art. 17
 
 Schlussbestimmungen
 
-1 Die Verordnung IX vom 31. August 199225 über die Krankenversicherung betref-
+1 Die Verordnung IX vom 31. August 199228 über die Krankenversicherung betref-
 
 fend den Risikoausgleich unter den Krankenkassen (Verordnung IX) wird aufgehoben.
-22
-23
-24
-25
-
-Eingefügt durch Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 1841).
-SR 172.021
-Ausdruck gemäss Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 1841).
-[AS 1992 1738, 1993 2013]
-
-7
-
-832.112.1
-
-Krankenversicherung
-
 2 Die Risikoausgleiche 1994 und 1995 werden nach bisherigem Recht durchgeführt.
 
 Wird die Durchführung dieser Risikoausgleiche vom Konkordat der Schweizerischen Krankenversicherer an die gemeinsame Einrichtung übertragen, ist Artikel 15
@@ -496,18 +511,48 @@ die Durchführung des Risikoausgleichs zuständige Stelle sowohl nach den Artike
 4 Diese Verordnung tritt am 1. Januar 1996 in Kraft und gilt bis zum 31. Dezember
 
 2005.
+5 Die Geltungsdauer dieser Verordnung wird um 5 Jahre ab Ablauf der Frist nach
 
-Schlussbestimmung der Änderung vom 15. Juni 199826
+Absatz 4 verlängert.29
+
+Schlussbestimmung der Änderung vom 15. Juni 199830
 Der Risikoausgleich 1997 und der Risikoausgleich 1998 werden nach bisherigem
 Recht durchgeführt.
 
-Schlussbestimmung der Änderung vom 3. Dezember 200427
-Artikel 6 Absatz 4 gilt nicht für die Akontozahlung des provisorischen Risikoausgleichs für das Jahr 2005.
-
-26
 27
+28
+29
+30
 
 8
 
+Fassung gemäss Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5643).
+[AS 1992 1738, 1993 2013]
+Eingefügt durch Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5643).
 AS 1998 1841
+
+Risikoausgleich in der Krankenversicherung
+
+832.112.1
+
+Schlussbestimmung der Änderung vom 3. Dezember 200431
+Artikel 6 Absatz 4 gilt nicht für die Akontozahlung des provisorischen Risikoausgleichs für das Jahr 2005.
+
+Schlussbestimmung der Änderung vom 9. November 200532
+Diese Änderung gilt für den definitiven Risikoausgleich ab dem Jahre 2004.
+
+31
+32
+
 AS 2004 5079
+AS 2005 5643
+
+9
+
+832.112.1
+
+10
+
+Krankenversicherung

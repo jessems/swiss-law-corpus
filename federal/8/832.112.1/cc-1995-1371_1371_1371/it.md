@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371"
 title: "Ordinanza del 12 aprile 1995 sulla compensazione dei rischi nell'assicurazione malattie (OCoR)"
 short: "OCoR"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20050101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nell’assicurazione malattie
 832.112.1
 
 (OCoR)1
-del 12 aprile 1995 (Stato 21 dicembre 2004)
+del 12 aprile 1995 (Stato 20 dicembre 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 e 105 della legge federale del 18 marzo 19942 sull’assicurazione
@@ -113,13 +113,6 @@ b.7 gli assicurati di cui all’articolo 1 capoverso 2 lettera d ed e OAMal, ad 
 all’inizio dell’esercizio dell’assicurazione obbligatoria delle cure medico-sanitarie
 finché non siano noti i dati di cui ai capoversi 1 e 2. Gli assicuratori che cambiano la
 loro forma giuridica non sono considerati nuovi assicuratori nell’ambito della compensazione del rischio.9
-Art. 5
-
-Compensazione dei rischi
-
-1 Gli assicuratori pagano per tutti gli assicurati di un gruppo di rischio, i cui costi
-
-medi determinati conformemente all’articolo 3 e secondo il sesso sono inferiori alla
 
 3
 
@@ -133,9 +126,9 @@ medi determinati conformemente all’articolo 3 e secondo il sesso sono inferior
 
 2
 
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modificazione è stato tenuto
-conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modificazione
+è stato tenuto conto in tutto il presente testo.
 RS 832.102
 RS 0.831.107
 Nuovo testo giusta il n. I dell’O del 3 lug. 2001, in vigore dal 1° giu. 2002
@@ -148,8 +141,15 @@ Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5079).
 
 Compensazione dei rischi
 
+Art. 5
+
 832.112.1
 
+Compensazione dei rischi
+
+1 Gli assicuratori pagano per tutti gli assicurati di un gruppo di rischio, i cui costi
+
+medi determinati conformemente all’articolo 3 e secondo il sesso sono inferiori alla
 media generale, una tassa di rischio corrispondente alla differenza tra la media del
 gruppo e la media generale.
 2 Gli assicuratori ricevono per tutti gli assicurati di un gruppo di rischio, i cui costi
@@ -171,9 +171,9 @@ nell’anno di compensazione. Il calcolo provvisorio è effettuato in base agli 
 degli assicurati e dei costi dell’anno civile precedente di un anno quello di compensazione. Per la valutazione dei costi, il competente organo di gestione della compensazione dei rischi (art. 7) può computare un congruo supplemento al fine di tener
 conto di un probabile aumento dei costi sino all’anno di compensazione.10
 
-3 Le tasse di rischio e i contributi compensativi definitivi sono stabiliti nel corso del-
+3 Le tasse di rischio e i contributi compensativi definitivi sono stabiliti nel corso
 
-l’anno successivo a quello di compensazione.
+dell’anno successivo a quello di compensazione.
 4I
 
 dati degli assicuratori ai quali è stata revocata l’autorizzazione d’esercizio
@@ -187,6 +187,11 @@ Accantonamenti
 
 Gli assicuratori sono tenuti a costituire annualmente gli accantonamenti necessari
 per il pagamento delle tasse di rischio. A tal fine considerano segnatamente:
+
+10
+11
+12
+
 a.
 
 le modifiche dell’effettivo nei gruppi di rischio secondo l’articolo 5;
@@ -194,18 +199,6 @@ le modifiche dell’effettivo nei gruppi di rischio secondo l’articolo 5;
 b.
 
 le modifiche dei costi medi secondo l’articolo 3.
-
-Art. 7
-
-Organo di gestione
-
-1 La gestione della compensazione dei rischi è affidata all’istituzione comune previ-
-
-sta nell’articolo 18 della legge.
-
-10
-11
-12
 
 Nuovo testo giusta il n. I dell’O del 15 giu. 1998, in vigore dal 1° gen. 1999
 (RU 1998 1841).
@@ -216,9 +209,15 @@ Introdotta dal n. I dell’O del 15 giu. 1998, in vigore dal 1° gen. 1999 (RU 1
 3
 
 832.112.1
+Art. 7
 
 Assicurazione contro le malattie
 
+Organo di gestione
+
+1 La gestione della compensazione dei rischi è affidata all’istituzione comune previ-
+
+sta nell’articolo 18 della legge.
 2 L’istituzione comune determina l’ammontare delle tasse di rischio e dei contributi
 
 compensativi e comunica ad ogni assicuratore il corrispettivo saldo e all’UFSP i
@@ -261,7 +260,6 @@ degli assicurati.
 2 Questi dati devono essere forniti all’istituzione comune entro fine aprile dell’anno
 
 di compensazione e di quello che lo esegue.
-
 13
 14
 
@@ -279,17 +277,22 @@ Compensazione dei rischi
 
 tori solo dopo 30 giorni dalla comunicazione del saldo ai sensi dell’articolo 7 capoverso 2, l’istituzione comune può rifiutare di ricalcolare la compensazione dei
 rischi.15
-Art. 1116
+4 Il nuovo calcolo della compensazione dei rischi è escluso se la segnalazione è
+
+effettuata oltre 2 anni dopo la scadenza del termine giusta il capoverso 3.16
+Art. 1117
 
 Controllo dei dati
 
-1 Gli organi di revisione degli assicuratori riferiscono all’istituzione comune sul-
+1 Gli
 
-l’esattezza e la completezza dei dati forniti.
+organi di revisione degli assicuratori riferiscono all’istituzione comune
+sull’esattezza e la completezza dei dati forniti.
+
 2 L’istituzione comune, mediante il proprio organo di revisione, verifica con prove a
 
 saggio l’esattezza e la completezza dei dati forniti ai sensi dell’articolo 10.
-Art. 1217
+Art. 1218
 
 Termini di pagamento
 
@@ -318,11 +321,18 @@ dei rischi: entro il 15 febbraio dell’anno di compensazione;
 b.
 
 per i contributi compensativi pagati con la compensazione dei rischi agli
-assicuratori: entro il 15 marzo dell’anno di compensazione.18
+assicuratori: entro il 15 marzo dell’anno di compensazione.19
 
 3 I pagamenti risultanti dal calcolo provvisorio della compensazione dei rischi devo-
 
 no essere effettuati:
+
+15
+16
+17
+18
+19
+
 a.
 
 per le tasse di rischio pagate dagli assicuratori in favore della compensazione
@@ -333,15 +343,8 @@ b.
 per i contributi compensativi pagati tramite la compensazione dei rischi agli
 assicuratori: entro il 15 settembre dell’anno di compensazione.
 
-4 I pagamenti risultanti dal calcolo definitivo della compensazione dei rischi devono
-essere effettuati:
-
-15
-16
-17
-18
-
 Introdotto dal n. I dell’O dell’11 dic. 2000 (RU 2001 140).
+Introdotto dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5643).
 Nuovo testo giusta il n. I dell’O del 5 giu. 1998, in vigore dal 1° gen. 1999
 (RU 1998 1841).
 Nuovo testo giusta il n. I dell’O del 5 giu. 1998, in vigore dal 1° gen. 1999
@@ -353,6 +356,9 @@ Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5079).
 832.112.1
 
 Assicurazione contro le malattie
+
+4 I pagamenti risultanti dal calcolo definitivo della compensazione dei rischi devono
+essere effettuati:
 
 a.
 
@@ -369,7 +375,7 @@ assicuratori: entro il 15 dicembre dell’anno che segue quello di compensazione
 tuzione comune anche se non tutti gli assicuratori hanno eseguito i pagamenti in
 favore della compensazione dei rischi. Se alla data di scadenza sono ancora pendenti
 pagamenti degli assicuratori, l’istituzione comune può procedere ai pagamenti compensativi in base agli importi delle tasse di rischio già versate. I contributi compensativi pendenti vanno pagati dopo il loro incasso e maggiorati dell’interesse di mora
-di cui al capoverso 8.19
+di cui al capoverso 8.20
 6 È vietata la compensazione di crediti e debiti degli assicuratori tra diverse compen-
 
 sazioni di rischi (provvisorie, definitive o relative a differenti anni). È pure vietata la
@@ -381,8 +387,32 @@ definitiva dei rischi, come pure in considerazione dei contributi effettivamente
 degli interessi usuali di mercato. Accredita e richiede gli interessi entro il 31 dicembre dell’anno successivo alla compensazione del rischio.
 8 Gli assicuratori che non effettuano i pagamenti tempestivamente devono versare
 
-all’istituzione comune un interesse di mora del 6 per cento l’anno.20
-Art. 1321
+all’istituzione comune un interesse di mora del 6 per cento l’anno.21
+Art. 12a22
+1 Anche dopo aver rifiutato il nuovo calcolo secondo l’articolo 10 capoversi 3 e 4,
+
+l’istituzione comune può fatturare agli assicurati che hanno fornito dati erronei,
+traendone profitto, il vantaggio che ne è loro risultato. L’importo risultante viene
+versato tra gli altri assicurati conformemente alla loro partecipazione (tasse e contributi) alla corrispondente compensazione dei rischi.
+2 Le pretese degli assicurati che hanno fornito dati erronei a proprio svantaggio
+
+decadono con il rifiuto del nuovo calcolo secondo l’articolo 10 capoversi 3 e 4.
+
+20
+21
+22
+
+6
+
+Nuovo testo giusta il n. I dell’O dell’11 dic. 2000 (RU 2001 140).
+Introdotto dal n. I dell’O dell’11 dic. 2000 (RU 2001 140).
+Introdotto dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5643).
+
+Compensazione dei rischi
+
+Art. 1323
+
+832.112.1
 
 Fondi
 
@@ -398,23 +428,7 @@ rimborsato agli assicuratori dopo la soppressione della compensazione dei rischi
 definire l’utilizzo dei mezzi finanziari e il corrispettivo rimborso agli assicuratori in
 caso di soppressione della compensazione dei rischi. Il regolamento dev’essere
 approvato dal Dipartimento federale dell’interno (Dipartimento).
-
-19
-20
-21
-
-6
-
-Nuovo testo giusta il n. I dell’O dell’11 dic. 2000 (RU 2001 140).
-Introdotto dal n. I dell’O dell’11 dic. 2000 (RU 2001 140).
-Nuovo testo giusta il n. I dell’O del 5 giu. 1998, in vigore dal 1° gen. 1999
-(RU 1998 1841).
-
-Compensazione dei rischi
-
-Art. 13a22
-
-832.112.1
+Art. 13a24
 
 Provento degli interessi
 
@@ -440,50 +454,52 @@ Procedura e contenzioso
 1 In caso di contestazione tra un assicuratore e l’istituzione comune riguardo la
 
 gestione della compensazione dei rischi, l’istituzione comune emana una decisione
-ai sensi dell’articolo 5 della legge del 20 dicembre 196823 sulla procedura
-amministrativa (PA).
+ai sensi dell’articolo 5 della legge del 20 dicembre 196825 sulla procedura amministrativa (PA).
 2 L’assicuratore può interporre ricorso contro questa decisione presso il Diparti-
 
-mento24 ai sensi degli articoli 44 segg. PA.
+mento26 ai sensi degli articoli 44 segg. PA.
+
+23
+24
+25
+26
+
+Nuovo testo giusta il n. I dell’O del 5 giu. 1998, in vigore dal 1° gen. 1999
+(RU 1998 1841).
+Introdotto dal n. I dell’O del 5 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998 1841).
+RS 172.021
+Nuova espressione giusta il n. I dell’O del 15 giu. 1998, in vigore dal 1° gen. 1999
+(RU 1998 1841).
+
+7
+
+832.112.1
 Art. 16
+
+Assicurazione contro le malattie
 
 Riparazione del danno e misure disciplinari
 
-1 Se gli assicuratori disattendono l’obbligo di fornire i dati e di effettuare i paga-
+1 L’istituzione comune può fatturare il danno che ne risulta agli assicurati che non
 
-menti, l’istituzione comune può conteggiare loro i danni che ne risultano.
-2 L’UFSP può proporre al Dipartimento di ritirare l’autorizzazione d’esercizio del-
+ottemperano in modo sufficiente all’obbligo di fornitura dei dati e di pagamento o
+che forniscono dati erronei.27
+2 L’UFSP
 
-l’assicurazione sociale contro le malattie agli assicuratori che, malgrado avvertimento, non partecipano alla compensazione dei rischi. Analogo provvedimento vale
+può proporre al Dipartimento di ritirare l’autorizzazione d’esercizio
+dell’assicurazione sociale contro le malattie agli assicuratori che, malgrado avvertimento, non partecipano alla compensazione dei rischi. Analogo provvedimento vale
 riguardo gli assicuratori che, malgrado diffida scritta dell’istituzione comune, disattendono ripetutamente l’obbligo di fornire i dati e di effettuare i pagamenti.
 Art. 17
 
 Disposizioni finali
 
-1 L’ordinanza IX del 31 agosto 199225 sull’assicurazione contro le malattie concer-
+1 L’ordinanza IX del 31 agosto 199228 sull’assicurazione contro le malattie concer-
 
 nente la compensazione dei rischi tra le casse malati (ordinanza IX) è abrogata.
 2 La compensazione dei rischi 1994 e 1995 soggiace al diritto previgente. Se la
 
 gestione della compensazione dei rischi è trasferita dal Concordato degli assicuratori
 malattie svizzeri all’istituzione comune, l’articolo 15 della presente ordinanza è
-22
-23
-24
-25
-
-Introdotto dal n. I dell’O del 5 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998 1841).
-RS 172.021
-Nuova espressione giusta il n. I dell’O del 15 giu. 1998, in vigore dal 1° gen. 1999
-(RU 1998 1841).
-[RU 1992 1738, 1993 2013]
-
-7
-
-832.112.1
-
-Assicurazione contro le malattie
-
 applicabile anche alla compensazione dei rischi secondo il previgente diritto, per
 quanto l’UFSP non abbia ancora notificato alcuna decisione.
 3 Per gli anni civili 1995 e 1996, gli assicuratori trasmettono i dati all’organo di
@@ -491,18 +507,47 @@ quanto l’UFSP non abbia ancora notificato alcuna decisione.
 gestione della compensazione dei rischi ai sensi degli articoli 3 e 12 dell’ordinanza
 IX e degli articoli 2 e 10 della presente ordinanza.
 4 La presente ordinanza entra in vigore il 1° gennaio 1996 con effetto sino al 31 dicembre 2005.
+5 La durata di validità della presente ordinanza è prorogata di 5 anni alla scadenza
+del termine secondo il capoverso 4.29
 
-Disposizione finale della modificazione del 15 giugno 199826
+Disposizione finale della modificazione del 15 giugno 199830
 La compensazione dei rischi 1997 e la compensazione dei rischi 1998 sono effettuate secondo il diritto anteriore.
 
-Disposizione finale della modificazione del 3 dicembre 200427
+Disposizione finale della modificazione del 3 dicembre 200431
 L’articolo 6 capoverso 4 non si applica all’acconto per la compensazione provvisoria
 dei rischi 2005.
 
-26
 27
+28
+29
+30
+31
 
 8
 
+Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5643).
+[RU 1992 1738, 1993 2013]
+Introdotto dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5643).
 RU 1998 1841
 RU 2004 5079
+
+Compensazione dei rischi
+
+832.112.1
+
+Disposizione finale della modificazione del 9 novembre 200532
+La presente modifica è valida per la compensazione definitiva dei rischi a partire dal
+2004.
+
+32
+
+RU 2005 5643
+
+9
+
+832.112.1
+
+10
+
+Assicurazione contro le malattie
