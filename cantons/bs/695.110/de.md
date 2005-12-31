@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "695.110"
 title: "Verordnung zum Gebäudeversicherungsgesetz"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/19102/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/19103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4432"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ geändert durch V vom 10. 6. 1980.
 2)
 
 1
-1. 1. 2002 60
+1. 1. 2006 72
 
 695.110
 
@@ -80,22 +80,22 @@ Ausschluss von der Versicherung
 § 6. Die Verfügung über den Ausschluss eines Gebäudes von der Versicherung ist dem Eigentümer, den Grundpfandgläubigern und dem
 Grundbuchamt schriftlich mitzuteilen.
 Bauversicherung
-§ 7. Als wesentliche Ausbauten gelten Bauarbeiten, deren Kosten,
-soweit sie das Gebäude betreffen, voraussichtliche Mehrwerte von
-mindestens Fr. 50 000.– ergeben.
-2
-Für Bauvorhaben, die während der Bauzeit nicht versichert werden
-müssen, kann der Eigentümer eine Bauversicherung beantragen.
+§ 7.5) Als wesentliche Investitionen am Gebäude gelten Bauarbeiten,
+deren Kosten voraussichtliche Mehrwerte von mindestens Fr. 50 000.–
+ergeben.
 Anmeldung zur Versicherung
-§ 8. Die Bauversicherung ist schriftlich anzumelden. Die Gebäudeversicherung verlangt die nötigen Unterlagen.
+§ 8.6) Die Bauversicherung ist schriftlich anzumelden. Die Gebäudeversicherung verlangt die nötigen Unterlagen.
 2
 Als Beginn der Bauarbeiten gilt der Zeitpunkt, an dem erstmals Bauteile mit dem Baugrund oder einem bestehenden Gebäude endgültig
 verbunden werden.
-3
-Die freiwillige Bauversicherung beginnt mit der Einreichung des
-schriftlichen Antrages.
+
+5)
+6)
 
 2
+
+§ 7 in der Fassung des RRB vom 13. 9. 2005 (wirksam seit 1. 1. 2006).
+§ 8 Abs. 3 aufgehoben durch RRB vom 13. 9. 2005 (wirksam seit 1. 1. 2006).
 
 Gebäudeversicherungsgesetz: V
 
@@ -103,20 +103,45 @@ Gebäudeversicherungsgesetz: V
 
 iii. versicherungswerte
 Neuwert
-§ 9.5) Der Neuwert entspricht dem Kostenaufwand, der für die Wiederherstellung eines Gebäudes gleicher Art, gleicher Grösse und gleichen Ausbaues unter Verwendung möglichst gleichwertiger Materialien und Anwendung zeitgemässer Baumethoden erforderlich ist.
-Zeitwert
-§ 10. Der Zeitwert entspricht dem Neuwert abzüglich der Wertverminderung, die seit der Erstellung des Gebäudes zufolge Alters, Abnützung oder anderer Gründe eingetreten ist.
+§ 9.7) Der Neuwert entspricht dem Kostenaufwand, der für die Wiederherstellung eines Gebäudes gleicher Art, gleicher Grösse, gleichen
+Standards und gleichen Ausbaues unter Verwendung neuzeitlicher Materialien und Anwendung zeitgemässer Baumethoden erforderlich ist.
 Ausnahmen von der Neuwertversicherung
-§ 11. Wichtige Gründe im Sinne von § 6 des Gesetzes liegen beispielsweise vor:
+§ 9a.8) Wichtige Gründe im Sinne von § 6 des Gesetzes liegen beispielsweise vor:
 a) wenn gegen bau- oder feuerpolizeiliche Vorschriften verstossen
 wird;
 b) wenn ein Gebäude nicht wieder aufgebaut werden kann;
-c) wenn Kunst- oder Liebhaberwerte bestehen.
+c) wenn Kunst-, Historische oder Liebhaberwerte bestehen.
+Zeitwert
+§ 10. Der Zeitwert entspricht dem Neuwert abzüglich der Wertverminderung, die seit der Erstellung des Gebäudes zufolge Alters, Abnützung oder anderer Gründe eingetreten ist.
+Kunst-, Historischer, Liebhaberwert9)
+§ 11.9) Kunst-, Historische und Liebhaberwerte können auf Antrag
+des Gebäudeeigentümers durch Abschluss einer freiwilligen Zusatzversicherung (Kunstwertversicherung) gegen Feuer- und Elementarschäden gemäss § 17 und § 18 des Gebäudeversicherungsgesetzes versichert werden. Diese Zusatzversicherung ist eine Erstrisikoversicherung und wird nicht der Teuerung angepasst.
+2
+Der zu versichernde Wert wird durch den Gebäudeeigentümer festgelegt und muss der Gebäudeversicherung mittels Plänen, Fotografien,
+Expertisen oder anderweitig dokumentiert werden.
 Ermittlung der Versicherungswerte
-§ 12. Die Versicherungswerte werden ermittelt:
-a) für die Bauversicherung durch die Gebäudeversicherung;
-b) für die definitive Versicherung im Schatzungsverfahren oder bei
-Ausbauten, die während der Bauzeit nicht versichert werden müssen, durch die Gebäudeversicherung.
+§ 12.10) Die Versicherungswerte werden im Schatzungsverfahren
+durch zwei unabhängige Schatzungsexperten ermittelt.
+
+7)
+
+§ 9 in der Fassung des RRB vom 13. 9. 2005 (wirksam seit 1. 1. 2006).
+§ 11 wird zu § 9a durch RRB vom 13. 9. 2005 (wirksam seit 1. 1. 2006); lit. c in
+der Fassung desselben RRB.
+9)
+§ 11 samt Titel in der Fassung des RRB vom 13. 9. 2005 (wirksam seit 1. 1.
+2006).
+10)
+§ 12 in der Fassung des RRB vom 13. 9. 2005 (wirksam seit 1. 1. 2006).
+8)
+
+3
+1. 1. 2006 72
+
+695.110
+
+Gebäudeversicherung
+
 Überprüfung des Versicherungswertes
 § 13. Der Gebäudeeigentümer und die Gebäudeversicherung können jederzeit die Überprüfung des Versicherungswertes eines Gebäudes verlangen.
 2
@@ -130,18 +155,6 @@ Sonstige Gebühren
 für die Ausstellung eines Versicherungsauszuges und für sonstige
 schriftliche Bemühungen der Gebäudeversicherung wird eine Gebühr
 von Fr. 10.– bis 100.– erhoben.
-
-5)
-
-§ 9 in der Fassung des RRB vom 11. 12. 1990 (wirksam seit 1. 1. 1991).
-
-3
-1. 1. 2002 60
-
-695.110
-
-Gebäudeversicherung
-
 Anpassung der Versicherungswerte
 § 15. Die Anpassung der Versicherungswerte erfolgt in Anlehnung
 an einen allgemein anerkannten Baukostenindex.
@@ -151,37 +164,36 @@ geben.
 
 iv. finanzierung
 Prämienbezug
-§ 16.6) Die Gebäudeversicherung erhebt die Prämien für das laufende Jahr zu Beginn eines Kalenderjahres.
+§ 16.11) Die Gebäudeversicherung erhebt die Prämien für das laufende Jahr zu Beginn eines Kalenderjahres.
 2
 Entsprechend § 13 des Gesetzes erfolgen bei Handänderungen keine
 Prämienaufteilungen durch die Gebäudeversicherung.
 Prämienzahlung
-§ 17. Die Prämienrechnungen sind innert 30 Tagen seit Rechnungsstellung zu bezahlen. Nach dieser Frist sind die säumigen Eigentümer
+§ 17.12) Die Prämienrechnungen sind innert 30 Tagen seit Rechnungsstellung zu bezahlen. Nach dieser Frist sind die säumigen Eigentümer
 zu mahnen. Die Gebäudeversicherung verlangt einen Verzugszins von
-5,4% seit Ablauf der Mahnfrist.
+5% seit Ablauf der Mahnfrist.
+
+11)
+12)
+
+4
+
+§ 16 in der Fassung des RRB vom 11. 12. 1990 (wirksam seit 1. 1. 1991).
+§ 17 geändert durch RRB vom 13. 9. 2005 (wirksam seit 1. 1. 2006).
+
+Gebäudeversicherungsgesetz: V
+
+695.110
 
 v. reservefonds
 Reservefonds
-§ 18.7) Der Reservefonds ist zu äufnen, bis er 5,5‰ des Versicherungskapitals erreicht.
+§ 18.13) Der Reservefonds ist zu äufnen, bis er 5,5‰ des Versicherungskapitals erreicht.
 
 vi. versicherungsleistungen
 Begriff der Wiederherstellung
 § 19. Ein Gebäude gilt als wiederhergestellt, wenn es am alten Ort im
 gleichen Umfang und Ausbau wieder errichtet oder instandgestellt
 worden ist. Die Wiederherstellung kann auch in unmittelbarer Nähe erfolgen.
-
-6)
-7)
-
-4
-
-§ 16 in der Fassung des RRB vom 11. 12. 1990 (wirksam seit 1. 1. 1991).
-§ 18: Promillesatz erhöht durch RRB vom 25. 11. 1997 (wirksam seit 1. 1. 1998).
-
-Gebäudeversicherungsgesetz: V
-
-695.110
-
 Entschädigungsgrundsätze
 § 20. Mehrkosten für beschleunigte Wiederherstellung aus betrieblichen oder sonstigen Gründen werden nicht vergütet.
 2
@@ -192,7 +204,6 @@ in einem offensichtlichen Missverhältnis und erleidet das Gebäude
 oder der beschädigte Gebäudeteil durch Belassung des Schadens
 weder eine Beeinträchtigung in der Funktion noch eine Einbusse in seinem Gesamtaussehen, kann die Gebäudeversicherung die Übernahme
 der Behebungskosten teilweise oder ganz ablehnen.
-
 vii. verfahren im schadenfall
 Auszahlung der Entschädigung
 § 21. Bei der Wiederherstellung wird die Entschädigung ausbezahlt,
@@ -202,6 +213,17 @@ Bei grösseren Schäden können Teilzahlungen geleistet werden.
 3
 Bei Nichtwiederherstellung wird die Entschädigung erst ausbezahlt,
 wenn der Schadenplatz ordnungsgemäss geräumt ist.
+
+13)
+
+§ 18: Promillesatz erhöht durch RRB vom 25. 11. 1997 (wirksam seit 1. 1. 1998).
+
+5
+1. 1. 2006 72
+
+695.110
+
+Gebäudeversicherung
 
 viii. schadenverhütung und schadenbekämpfung
 Weitere Aufgaben der Gebäudeversicherung
@@ -215,22 +237,11 @@ Möglichkeiten an der Bearbeitung von Aufgaben der Schadenverhütung und -bekäm
 Die Gebäudeversicherung fördert auf geeignete Weise das Interesse
 der Öffentlichkeit an der Schadenverhütung.
 Aufwendungen – Feuerschutzfonds
-§ 23.8) Die jährlichen Aufwendungen an den Feuerschutzfonds betragen 35% der Prämieneinnahmen.
+§ 23.14) Die jährlichen Aufwendungen an den Feuerschutzfonds betragen 35% der Prämieneinnahmen.
 2
 Davon wird die Hälfte der Finanzverwaltung als Beitrag an die Kosten des Löschwesens überwiesen.
 3
 Das Fondsvermögen wird auf 10 Mio. Franken begrenzt. Die Prämienrabatte können dem Feuerschutzfonds belastet werden.
-
-8)
-
-§ 23 in der Fassung des RRB vom 11. 12. 1990 (wirksam seit 1. 1. 1991); der Prozentsatz in Abs. 1 erhöht durch RRB vom 25. 11. 1997 (wirksam seit 1. 1. 1998).
-
-5
-1. 1. 2002 60
-
-695.110
-
-Gebäudeversicherung
 
 ix. schluss- und übergangsbestimmungen
 Übertragung besonderer Aufgaben
@@ -239,7 +250,20 @@ Durchführung von Aufgaben ausserhalb ihres Tätigkeitsgebietes betrauen, wenn d
 2
 Die Gebäudeversicherung ist hiefür angemessen zu entschädigen.
 Verzicht auf rückwirkende Erhebung der Prämien
-§ 25.9)
+§ 25.15)
+
+14)
+
+§ 23 in der Fassung des RRB vom 11. 12. 1990 (wirksam seit 1. 1. 1991); der Prozentsatz in Abs. 1 erhöht durch RRB vom 25. 11. 1997 (wirksam seit 1. 1. 1998).
+15)
+§ 25 (Übergangsbestimmung) ist als hinfällig zu betrachten.
+
+6
+
+Gebäudeversicherungsgesetz: V
+
+695.110
+
 Aufhebung des bisherigen Rechts
 § 26. Durch diese Verordnung werden aufgehoben:
 a) die Verordnung zum Brandversicherungsgesetz vom 31. Oktober
@@ -254,8 +278,5 @@ Inkrafttreten
 § 27. Diese Verordnung ist zu publizieren; sie tritt mit dem Gesetz auf
 den 1. Januar 1974 in Wirksamkeit.
 
-9)
-
-6
-
-§ 25 (Übergangsbestimmung) ist als hinfällig zu betrachten.
+7
+1. 1. 2006 72
