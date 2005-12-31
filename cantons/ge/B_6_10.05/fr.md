@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 10.05"
 title: "Statuts du fonds d'équipement communal"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/171549/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/171550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31048"
 format: "pdf"
 ---
@@ -18,12 +18,13 @@ du 18 mars 1961
 (Entrée en vigueur : 1 er avril 1961)
 
 Titre I Dispositions générales
-Art. 1 But
+Art. 1 (17) But
 1 Le « fonds d'équipement communal », fondation de droit public (ci-après : fonds) a pour but de prendre en charge, totalement ou partiellement et dans la mesure de ses ressources,
-les intérêts des emprunts que les communes sont dans l'obligation de contracter pour faire face à leurs frais d'équipement.
+les intérêts des emprunts que les communes sont dans l'obligation de contracter pour faire face à leurs frais d'équipement. Il tient particulièrement compte durant les exercices 2006 et
+2007 de l'effet de la modification de l'article 370, alinéa 3, de la loi générale sur les contributions publiques, du 9 novembre 1887.
 2 Le fonds a également pour but de financer, dans la mesure de ses ressources et après pondération, les charges que l'ensemble des communes sont appelées à supporter dans le
-cadre de leurs responsabilités. Les domaines pris en charge sont fixés d'entente avec l'Association des communes genevoises.(4)
-3 Le fonds possède la personnalité juridique. (4)
+cadre de leurs responsabilités. Il peut aussi participer au financement de toute prestation publique intercommunale et également, pour les années 2006 et 2007, de nature cantonale.
+Les domaines pris en charge sont fixés d'entente avec l'Association des communes genevoises.
 Art. 2 Siège
 Le siège du fonds est à Genève.
 Art. 3 Durée
@@ -35,21 +36,29 @@ Art. 4 Validité des décisions et surveillance
 3 Le fonds est placé sous la surveillance du Conseil d'Etat, auquel le budget, le bilan, les comptes et le rapport de gestion sont soumis chaque année pour approbation.
 Art. 5 Ressources
 Le fonds est alimenté par :
-a) le tiers du droit sur les adjudications, ventes, imports et tous les autres actes civils et judiciaires translatifs, à titre onéreux, de la propriété ou de l'usufruit de biens immeubles
-prévus par l'article 48 de la loi sur les droits d'enregistrement. Pour la période du 1er janvier au 31 décembre 2005, la dotation au fonds est au maximum de 13 000 000 F. (16)
-b) toute autre recette qui lui est légalement affectée.
+le tiers du droit sur les adjudications, ventes, apports et tous les actes civils et judiciaires translatifs, à titre onéreux, de la propriété ou de l'usufruit de biens immeubles prévus par
+l'article 48 de la loi sur les droits d'enregistrement, du 9 octobre 1969. La dotation du fonds est supprimée pour la période du 1 er janvier 2006 au 31 décembre 2007;(17)
+les attributions annuelles suivantes, pour la période du 1 er janvier 2006 au 31 décembre 2007 :
+1° une part de 15% de l'impôt sur les bénéfices et gains immobiliers perçu par l'Etat, conformément à l'article 87, alinéas 4 et 5, de la loi générale sur les contributions
+publiques, du 9 novembre 1887;
+2° un tiers des revenus de l'Etat découlant de la participation des communes aux frais de perception prévue à l'article 370, alinéa 3, de la loi précitée;
+3° un quart des revenus de l'Etat découlant de la participation des communes prévue à l'article 3, alinéa 2, de la loi approuvant l'accord franco-suisse, conclu le 29 janvier
+1973, relatif à la compensation financière en faveur des communes frontalières françaises, du 5 octobre 1973;(17)
+c) toute autre recette qui lui est légalement affectée. (17)
 Art. 6 Biens du fonds
 1 L'avoir du fonds consiste en une créance contre l'Etat.
 2 Il porte intérêt à un taux fixé par le Conseil d'Etat.
 Capital actif
 
-3 La rémunération du capital actif est suspendue pour l'année 2005. (16)
+3 La rémunération du capital actif est suspendue pour les années 2006 et 2007. (17)
 Art. 7 Bénéficiaires
 1 Les communes du canton peuvent faire appel au fonds dans la mesure où le nombre et la valeur de leurs centimes additionnels ainsi que leur situation financière ne leur permettent
 pas de prendre en charge les intérêts des emprunts qu'elles doivent contracter pour faire face à leurs frais d'équipement.
 2 La prise en charge des intérêts a lieu pour une durée de 5 ans au maximum; elle est renouvelable par périodes successives de 5 ans au maximum.
 3 Le renouvellement est refusé ou n'est accordé que dans une mesure réduite, si la capacité fiscale ou la situation financière de la commune permet d'estimer que celle-ci est en
 mesure de reprendre totalement ou partiellement la charge des intérêts.
+4 Le fonds contribue en 2006 et en 2007 à hauteur de 17 000 000 F au minimum par année au financement des prestations mentionnées à l'article 1, alinéa 2, pour autant que les buts
+décrits à l'article 1, alinéa 1, des présents statuts soient respectés.(17)
 
 Titre II Administration
 Art. 8 Organes
@@ -85,6 +94,7 @@ Art. 12 Vote
 Art. 13 Séances
 1 Le conseil ou le bureau se réunit aussi souvent que cela est nécessaire à l'administration et à la gestion du fonds.
 2 L'un ou l'autre peut être en tout temps convoqué à la requête du Conseil d'Etat ou de deux de leurs membres.
+
 3 Les délibérations du conseil ou du bureau sont consignées dans des procès-verbaux succincts, mais faisant mention expresse de toutes les décisions, avec indication du vote. Ils
 sont signés par le président et le secrétaire.
 Art. 14 Responsabilité
@@ -92,7 +102,6 @@ Les administrateurs sont personnellement responsables envers le fonds et l'Etat 
 Art. 15 Démission d'office
 Est réputé de plein droit démissionnaire tout administrateur qui, sans excuse valable, est absent à plus de 3 séances consécutives de l'organe dont il fait partie.
 Art. 16 Compétences
-
 Conseil
 
 1 Sous réserve de l'article 4 des présents statuts, le conseil est le pouvoir supérieur du fonds. Il est investi des compétences les plus étendues pour la gestion et l'administration du
@@ -154,6 +163,7 @@ Entrée en vigueur
 02.03.1990
 02.03.1990
 19.09.1991
+—
 28.04.1994
 16.12.1994
 
@@ -172,6 +182,7 @@ Entrée en vigueur
 13.12.2002
 26.06.2004
 17.12.2004
+08.06.2006
 
 01.01.1996
 01.01.1998
@@ -181,6 +192,7 @@ Entrée en vigueur
 01.01.2003
 01.01.2004
 01.01.2005
+01.01.2006
 
 Modifications et commentaires :
 1. n.t. : 5/a dérogation temporaire (du 01.07.1978 au 31.12.1981) au taux applicable
@@ -202,7 +214,7 @@ n.t. : 5/a dérogation temporaire (du 01.01.1995 au 31.12.1997) au taux applicab
 14. n.t. : 5/a phr. 2, 6/3
 15. n.t. : 5/a, 6/3
 16. n.t. : 5/a, 6/3
+17. n. : (d.: 5/b
+n.t. : 1, 5/a, 6/3
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
--
+5/c) 5/b, 7/4;
