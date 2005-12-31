@@ -4,8 +4,8 @@ sr: "172.222.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/669"
 title: "Verordnung vom 19. September 2002 über die Versicherung der Angestellten des ETH-Bereichs in der Pensionskasse des Bundes PUBLICA (VVAP ETH-Bereich)"
 lang: "de"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/669/20050501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-669-20050501-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/669/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-669-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Versicherung der Angestellten des ETH-Bereichs
 in der Pensionskasse des Bundes PUBLICA
 (VVAP ETH-Bereich)
-vom 19. September 2002 (Stand am 24. Mai 2005)
+vom 19. September 2002 (Stand am 1. November 2005)
 
 Der ETH-Rat,
 gestützt auf Artikel 4 Absatz 2 des Bundesgesetzes vom 23. Juni 20001
@@ -122,20 +122,21 @@ Im Kernplan versicherte Löhne und Zulagen zum Lohn
 
 a.
 
-Der Monatslohn nach Artikel 24 und die Lohnerhöhungen nach Artikel 27
-und 28 Personalverordnung ETH-Bereich10.
+Der Lohn nach den Artikeln 26 Absätze 1 und 3 Buchstabe b und 27
+Absätze 1–3 der Personalverordnung ETH-Bereich10.
 
 b.
 
-Der Ortszuschlag nach Artikel 31 Personalverordnung ETH-Bereich.
+...
 
 c.
 
-Der Teuerungsausgleich nach Artikel 32 Personalverordnung ETH-Bereich.
+...
 
 d.
 
-Der Lohn und der Teuerungsausgleich nach den Artikeln 16–18 der Professorenverordnung ETH vom 18. September 200311.
+Der Lohn nach den Artikeln 16 und 17 der Professorenverordnung ETH vom
+18. September 200311.
 
 e.
 
@@ -145,7 +146,8 @@ haben (Art. 71 Abs. 1 PKBV 1).
 
 Bereinigt durch Art. 6 der V des ETH-Rates vom 24. März 2005 über die einmalige
 Lohnzulage für das Personal des ETH-Bereichs im Jahr 2005, vom BR genehmigt am
-4. Mai 2005 und in Kraft vom 1. Mai 2005 bis 31. Dez. 2005 (SR 172.220.113.44).
+4. Mai 2005 (SR 172.220.113.44) und durch Ziff. II der Personalverordnung ETHBereich vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit
+1. Jan. 2006 (AS 2005 4795).
 SR 172.220.113
 SR 172.220.113.40
 [AS 1995 533 3705, 1999 2451. AS 2004 301 Art.1]
@@ -163,56 +165,59 @@ Im Ergänzungsplan versicherte Löhne und Zulagen zum Lohn
 Koordinationsbetrag
 
 13
+
 14
 15
 16
 
 4
 
+30 % des massgebenden Jahreslohnes, höchstens aber der
+Koordinationsbetrag nach
+Artikel 12 Absatz 1 PKBV 2.
+
 a.
 
-Für Angestellte nach Anhang 3 Buchstaben a, b und d: der Monatslohn nach
-Artikel 24, die Lohnerhöhungen nach
-Artikel 27 und 28, der Ortszuschlag
-nach Artikel 31 und der Teuerungsausgleich nach Artikel 32 Personalverordnung ETH-Bereich14.
+Für Angestellte nach Anhang 3
+Buchstaben a, b und d: der Lohn nach
+den Artikeln 26 und 27 der Personalverordnung ETH-Bereich14.
 
 b.
 
-Der massgebende Lohn, der das Zweifache Kein Koordinationsbetrag
-des oberen Grenzbetrages von Artikel 8
-Absatz 1 des Bundesgesetzes vom 25. Juni
-198215 über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge (BVG),
-erhöht um den Koordinationsbetrag nach
-Artikel 12 Absatz 1 PKBV 2, übersteigt.
+Der massgebende Lohn, der das
+Kein Koordinationsbetrag
+Zweifache des oberen Grenzbetrages von
+Artikel 8 Absatz 1 des Bundesgesetzes
+vom 25. Juni 198215 über die berufliche
+Alters-, Hinterlassenen und Invalidenvorsorge (BVG), erhöht um den
+Koordinationsbetrag nach Artikel 12
+Absatz 1 PKBV 2, übersteigt.
 
 c.
 
-Pauschal-, Tages- und Stundenlöhne
-nach Artikel 35 Personalverordnung
-ETH-Bereich (Anhang 3 Buchstabe e).
-
-Wie bei Buchstabe a.
+Pauschal-, Tages- und Stundenlöhne nach Wie bei Buchstabe a.
+Artikel 35 der Personalverordnung ETHBereich (Anhang 3 Buchstabe e) und der
+Lohn nach den Artikeln 26 Absatz 3 Buchstabe a und 27 Absatz 5 Buchstabe a der
+Personalverordnung ETH-Bereich.
 
 d.
 
-Die Funktionszulage nach Artikel 29
-Personalverordnung ETH-Bereich.
-
-Kein Koordinationsbetrag
+Die Funktionszulage und die ArbeitsKein Koordinationsbetrag
+marktzulage nach den Artikeln 29 und 31
+der Personalverordnung ETH-Bereich.
 
 e.
 
-Kein Koordinationsbetrag
 Der nach Artikel 25 Absätze 2 und 3
+Kein Koordinationsbetrag
 der PKB-Statuten vom 24. August 199416
 vor dem Inkrafttreten dieser Verordnung
 beibehaltene Teil des versicherten
 Verdienstes.
 
-30 % des massgebenden Jahreslohnes, höchstens aber der
-Koordinationsbetrag nach Artikel 12 Absatz 1 PKBV 2.
-
-Bereinigt durch Ziff. I der V des ETH-Rates vom 16. Dez. 2004 (AS 2005 11).
+Bereinigt durch Ziff. I der V des ETH-Rates vom 16. Dez. 2004 (AS 2005 11) sowie
+durch Ziff. II der Personalverordnung ETH-Bereich vom 29. Juni 2005, vom BR
+genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
 SR 172.220.113
 SR 831.40
 [AS 1995 533 3705, 1999 2451. AS 2004 301 Art.1]
