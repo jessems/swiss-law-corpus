@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordonnance du 3 mars 1997 sur la prévoyance professionnelle obligatoire des chômeurs"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20020101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,13 @@ des chômeurs
 
 837.174
 
-du 3 mars 1997 (Etat le 29 janvier 2002)
+du 3 mars 1997 (Etat le 30 août 2005)
 
 Le Conseil fédéral suisse,
-vu l’article 22a, 3e alinéa, de la loi du 25 juin 1982 sur l’assurance-chômage1
-(LACI);
-vu l’article 97, 1er alinéa, de la loi fédérale du 25 juin 19822 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP),
+vu l’art. 22a, al. 3, de la loi du 25 juin 1982 sur l’assurance-chômage (LACI) 1,
+vu l’art. 97, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité (LPP)2,
 arrête:
-
 Art. 1
 
 Personnes assurées
@@ -33,39 +32,36 @@ chômeurs qui:
 a.
 
 ont droit aux indemnités journalières de l’assurance-chômage en vertu de
-l’article 8 LACI ou touchent des indemnités conformément à l’article 29
-LACI, et qui
+l’art. 8 LACI ou touchent des indemnités conformément à l’art. 29 LACI, et
+qui
 
 b.
 
-réalisent un salaire journalier coordonné selon l’article 4 ou 5.
+réalisent un salaire journalier coordonné selon l’art. 4 ou 5.
 
-2 Ne
+2 Ne sont pas assurées les personnes qui sont déjà assurées selon l’art. 47, al. 1, LPP,
 
-sont pas assurées les personnes qui sont déjà assurées selon l’article 47,
-1er alinéa, LPP, au moins dans la même mesure que si elles étaient assurées conformément à la présente ordonnance.
+au moins dans la même mesure que si elles étaient assurées conformément à la
+présente ordonnance.
 Art. 2
 
 Couverture d’assurance
 
-1 L’assurance
+1 L’assurance commence à l’échéance du délai d’attente prévu aux art. 11, al. 2, 14,
 
-commence à l’échéance du délai d’attente prévu aux articles 11,
-2e alinéa, 14, 4e alinéa, et 18, 1er alinéa, LACI.
+al. 4, et 18, al. 1, LACI.
 2 Les personnes pour lesquelles le droit à l’indemnité est suspendu sont assurées
-(art. 30 LACI).
 
+(art. 30 LACI).
 Art. 3
 
 Principes applicables au calcul du salaire coordonné
 
-1 Les montants-limites fixés aux articles 2, 7 et 8 LPP sont divisés par 260,4 (mon-
+1 Les montants-limites fixés aux art. 2, 7 et 8 LPP sont divisés par 260,4 (montants-
 
-tants-limites journaliers). S’agissant des personnes qui présentent un degré
-d’invalidité de 50 pour cent aux termes de la loi fédérale du 19 juin 1959 sur
-l’assurance-invalidité3, les montants-limites sont réduits de moitié.
-2 Les gains intermédiaires (art. 24 LACI) et les salaires provenant d’emplois à temps
-partiel (art. 10, al. 2, let. b, LACI) réalisés durant une période de contrôle sont divi-
+limites journaliers). Pour les personnes partiellement invalides au sens de la loi
+fédérale du 19 juin 1959 sur l’assurance-invalidité3, les montants-limites fixés aux
+art. 2, 7 et 8, al. 1, LPP sont réduits comme suit:
 
 RO 1997 1101
 1
@@ -81,63 +77,70 @@ RS 831.20
 
 Assurance-chômage
 
-sés par le nombre de jours contrôlés au cours de la période de contrôle (salaire journalier).4
+Droit à la rente en fraction
+d’une rente entière
+
+Réduction
+des montants-limites
+
+¼
+½
+¾
+
+¼
+½
+¾.4
+
+2 Les gains intermédiaires (art. 24 LACI) et les salaires provenant d’emplois à temps
+
+partiel (art. 10, al. 2, let. b, LACI) réalisés durant une période de contrôle sont divisés par le nombre de jours contrôlés au cours de la période de contrôle (salaire journalier).5
 Art. 4
 
 Salaire journalier coordonné
 
 1 Le salaire journalier coordonné doit être assuré.
-2 Le salaire journalier coordonné s’obtient en déduisant de l’indemnité journalière
-de chômage le montant de coordination calculé sur une base journalière selon
-l’article 3, 1er alinéa.
-3 Si le salaire journalier coordonné n’atteint pas le montant, calculé sur un jour, se-
+2 Le salaire journalier coordonné s’obtient en déduisant de l’indemnité journalière de
 
-lon l’article 8, 2e alinéa, LPP, il doit être arrondi à ce montant.
+chômage le montant de coordination calculé sur une base journalière selon l’art. 3,
+al. 1.
+3 Si le salaire journalier coordonné n’atteint pas le montant, calculé sur un jour,
+
+selon l’art. 8, al. 2, LPP, il doit être arrondi à ce montant.
+4 Le salaire minimal assuré prévu à l’al. 3 est aussi valable pour l’assurance obliga-
+
+toire des personnes pour lesquelles les montants-limites ont été réduits conformément à l’art. 3, al. 1.6
 Art. 5
 
 Salaire journalier coordonné en cas de gain intermédiaire et
-d’activité à temps partiel5
+d’activité à temps partiel7
 
 1 Le salaire journalier coordonné correspond à la somme:
 
-a.6 du salaire journalier provenant d’une activité intermédiaire ou d’une activité
+a.8 du salaire journalier provenant d’une activité intermédiaire ou d’une activité
 à temps partiel; et
-b.
-
-de la perte de gain donnant droit à une indemnité calculée par jour par analogie à l’article 3, 2e alinéa;
-
-c.
-
-moins le montant de coordination calculé par jour selon l’article 3, 1er alinéa.
-
-2 Si le salaire journalier provenant d’un gain intermédiaire ou d’une activité à temps
-partiel est assuré selon l’article 2, al. 1, LPP, il faut déduire du salaire coordonné
-journalier selon l’al. 1, le salaire journalier coordonné provenant d’un gain intermédiaire ou d’une activité à temps partiel.7
-
-Art. 6
-
-Salaire coordonné applicable au calcul des prestations de survivants
-et d’invalidité
-
-1 Les prestations versées en cas de décès ou d’invalidité se calculent sur la base du
-salaire coordonné de la période de contrôle au cours de laquelle l’événement assuré
-s’est produit. Si l’assuré ne peut se conformer aux prescriptions de contrôle, en raison de l’événement, les jours de chaque période de contrôle antérieurs à la survenance de l’événement sont considérés comme contrôlés.
-
-2 Le montant des rentes se calcule sur la base de l’avoir de vieillesse acquis par
-
-l’assuré avant le début de l’assurance et de la somme des bonifications de vieillesse
 
 4
 5
 6
 7
+8
 
 2
 
+b.
+
+de la perte de gain donnant droit à une indemnité calculée par jour par analogie à l’art. 3, al. 2;
+
+c.
+
+moins le montant de coordination calculé par jour selon l’art. 3, al. 1.
+
+Nouvelle teneur de la phrase selon le ch. 3 de l’annexe à l’O du 10 juin 2005, en vigueur
+depuis le 1er janv. 2006 (RO 2005 4279).
 Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 2551).
-Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 2551).
+Introduit par le ch. 3 de l’annexe à l’O du 10 juin 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 4279).
 Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 2551).
 Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
@@ -147,8 +150,24 @@ Prévoyance professionnelle obligatoire des chômeurs
 
 837.174
 
+2 Si le salaire journalier provenant d’un gain intermédiaire ou d’une activité à temps
+
+partiel est assuré selon l’art. 2, al. 1, LPP, il faut déduire du salaire coordonné journalier selon l’al. 1, le salaire journalier coordonné provenant d’un gain intermédiaire
+ou d’une activité à temps partiel.9
+Art. 6
+
+Salaire coordonné applicable au calcul des prestations de survivants
+et d’invalidité
+
+1 Les prestations versées en cas de décès ou d’invalidité se calculent sur la base du
+
+salaire coordonné de la période de contrôle au cours de laquelle l’événement assuré
+s’est produit. Si l’assuré ne peut se conformer aux prescriptions de contrôle, en raison de l’événement, les jours de chaque période de contrôle antérieurs à la survenance de l’événement sont considérés comme contrôlés.
+2 Le montant des rentes se calcule sur la base de l’avoir de vieillesse acquis par
+
+l’assuré avant le début de l’assurance et de la somme des bonifications de vieillesse
 afférentes aux années manquantes depuis le début de l’assurance jusqu’à l’âge
-ouvrant le droit à la retraite, sans intérêts.8
+ouvrant le droit à la retraite, sans intérêts.10
 Art. 7
 
 Cessation de l’affiliation des chômeurs à l’assurance obligatoire
@@ -158,12 +177,12 @@ al. 1bis, LPP), le maintien de la prévoyance pour les risques décès et invali
 possible que si les assurés:
 a.
 
-ne sont pas soumis à l’assurance obligatoire selon l’article 2, alinéa 1 ou 1bis,
-LPP; ou
+ne sont pas soumis à l’assurance obligatoire selon l’art. 2, al. 1 ou 1bis, LPP;
+ou
 
 b.
 
-ne peuvent se faire assurer à titre facultatif selon l’article 44 ou 46 LPP.
+ne peuvent se faire assurer à titre facultatif selon l’art. 44 ou 46 LPP.
 
 Art. 8
 
@@ -171,14 +190,34 @@ Fixation du taux de cotisation
 
 1 Pour les risques de décès et d’invalidité, le taux de cotisation des assurés se monte
 
-à 2,2 % du salaire journalier coordonné.9
+à 2,2 % du salaire journalier coordonné.11
 2 L’institution supplétive contrôle régulièrement si le taux de cotisation couvre les
+
 frais et fait rapport à l’organe de compensation de l’assurance-chômage, au moins
 une fois par an. Si le taux de cotisation doit être adapté en raison de l’évolution du
-risque, l’institution supplétive présente à l’organe de compensation de l’assurancechômage une proposition d’adaptation à transmettre au Conseil fédéral.10
+risque, l’institution supplétive présente à l’organe de compensation de l’assurancechômage une proposition d’adaptation à transmettre au Conseil fédéral.12
+
+9
+10
+11
+12
+
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 2551).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001 (RO 2002 202).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001 (RO 2002 202).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 2551).
+
+3
+
+837.174
+
+Assurance-chômage
+
 3 La proposition d’adaptation du taux de cotisation doit être transmise à l’organe de
 compensation de l’assurance-chômage au plus tard trois mois avant la date effective
-de l’adaptation.11
+de l’adaptation.13
 4 L’institution supplétive établit une statistique des risques de décès et d’invalidité
 des chômeurs.
 
@@ -196,29 +235,15 @@ Dispositions fiscales relatives à la prévoyance des chômeurs
 
 Les cotisations versées par les bénéficiaires d’indemnités journalières de
 l’assurance-chômage sont déductibles des revenus soumis aux impôts directs fédéraux, cantonaux et communaux.
-
-8
-9
-10
-11
-
-Nouvelle teneur selon le ch. I de l'O du 19 déc. 2001 (RO 2002 202).
-Nouvelle teneur selon le ch. I de l'O du 19 déc. 2001 (RO 2002 202).
-Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 2551).
-Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 2551).
-
-3
-
-837.174
-
 Art. 11
-
-Assurance-chômage
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1997.
 
+13
+
 4
+
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 2551).
