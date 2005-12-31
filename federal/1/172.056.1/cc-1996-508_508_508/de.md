@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 172.056.1
 
-vom 16. Dezember 1994 (Stand am 11. Januar 2005)
+vom 16. Dezember 1994 (Stand am 27. Dezember 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
@@ -127,28 +127,27 @@ die Beschaffung von Waffen, Munition oder Kriegsmaterial und die Erstellung von 
 2 Die Auftraggeberin braucht einen Auftrag nicht nach den Bestimmungen dieses
 
 Gesetzes zu vergeben, wenn:
+a.
 
 4
 
 2
 
-a.
-
 dadurch die Sittlichkeit oder die öffentliche Ordnung und Sicherheit gefährdet sind;
-
-b.
-
-der Schutz von Gesundheit und Leben von Mensch, Tier und Pflanzen dies
-erfordert; oder
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997, in
 Kraft seit 1. Jan. 1998 (SR 783.1).
 
 Öffentliches Beschaffungswesen - BG
 
-c.
-
 172.056.1
+
+b.
+
+der Schutz von Gesundheit und Leben von Mensch, Tier und Pflanzen dies
+erfordert; oder
+
+c.
 
 dadurch bestehende Schutzrechte des geistigen Eigentums verletzt würden.
 
@@ -202,7 +201,6 @@ Umfang des Auftrags
 öffentlichen Auftrages folgenden Schwellenwert ohne Mehrwertsteuer erreicht:
 
 5
-6
 
 a.
 
@@ -219,13 +217,10 @@ c.
 d.5
 
 806 000 Franken bei Lieferungen und Dienstleistungen im Auftrag einer
-Auftraggeberin nach Artikel 2 Absatz 2 oder für Aufträge, welche die Automobildienste der Schweizerischen Post zur Durchführung ihrer in der
-Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben.6
+Auftraggeberin nach Artikel 2 Absatz 2 oder für Aufträge, welche die Auto-
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997, in
 Kraft seit 1. Jan. 1998 (SR 783.1).
-Für das Jahr 2005 betragen die Schwellenwerte 248 950 Fr. bei Lieferungen und Dienstleistungen, 9,575 Millionen Fr. bei Bauwerken und 766 000 Fr. bei Organisationen nach
-Art. 2 Abs. 2 (Art. 1 der V vom 2. Nov. 2004 – SR 172.056.12).
 
 3
 
@@ -233,6 +228,8 @@ Art. 2 Abs. 2 (Art. 1 der V vom 2. Nov. 2004 – SR 172.056.12).
 
 Weisungen an die Verwaltung
 
+mobildienste der Schweizerischen Post zur Durchführung ihrer in der
+Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben.6
 2 Das Eidgenössische Volkswirtschaftsdepartement (EVD) passt die Schwellenwerte
 
 im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) periodisch
@@ -246,7 +243,9 @@ Auftragswert
 Gesetzes zu umgehen.
 2 Vergibt die Auftraggeberin für die Realisierung eines Bauwerkes mehrere Bauauf-
 
-träge, so ist deren Gesamtwert massgebend. Der Bundesrat legt den Wert der einzelnen Bauaufträge fest, die auf jeden Fall den Bestimmungen dieses Gesetzes unterstehen. Er bestimmt, welchen prozentualen Anteil sie am Gesamtbauwerk ausmachen müssen (Bagatellklausel).
+träge, so ist deren Gesamtwert massgebend. Der Bundesrat legt den Wert der einzelnen Bauaufträge fest, die auf jeden Fall den Bestimmungen dieses Gesetzes
+unterstehen. Er bestimmt, welchen prozentualen Anteil sie am Gesamtbauwerk
+ausmachen müssen (Bagatellklausel).
 3 Vergibt die Auftraggeberin mehrere gleichartige Liefer- oder Dienstleistungsauf-
 
 träge oder teilt sie einen Liefer- oder Dienstleistungsauftrag in mehrere gleichartige
@@ -270,6 +269,8 @@ Verfahrensgrundsätze
 
 1 Bei der Vergabe von öffentlichen Aufträgen sind folgende Grundsätze zu beachten:
 
+6
+
 4
 
 a.
@@ -286,16 +287,18 @@ gewährleisten. Massgebend sind die Bestimmungen am Ort der Leistung.
 c.
 
 Sie vergibt den Auftrag nur an Anbieter oder Anbieterinnen, welche für jene
-Arbeitnehmer und Arbeitnehmerinnen, die Leistungen in der Schweiz erbringen, die Gleichbehandlung von Frau und Mann in bezug auf die Lohngleichheit gewährleisten.
-
-d.
-
-Sie wahrt den vertraulichen Charakter sämtlicher vom Anbieter oder der Anbieterin gemachten Angaben. Vorbehalten bleiben die nach der Zuschlagserteilung zu publizierenden Mitteilungen und die im Rahmen von Artikel 23
-Absätze 2 und 3 zu erteilenden Auskünfte.
+Arbeitnehmer und Arbeitnehmerinnen, die Leistungen in der Schweiz erFür das Jahr 2006 betragen die Schwellenwerte 248 950 Fr. bei Lieferungen und Dienstleistungen, 9,575 Millionen Fr. bei Bauwerken und 766 000 Fr. bei Organisationen nach
+Art. 2 Abs. 2 (Art. 1 der V des EVD vom 30. Nov. 2005 – SR 172.056.12).
 
 Öffentliches Beschaffungswesen - BG
 
 172.056.1
+
+bringen, die Gleichbehandlung von Frau und Mann in bezug auf die Lohngleichheit gewährleisten.
+d.
+
+Sie wahrt den vertraulichen Charakter sämtlicher vom Anbieter oder der Anbieterin gemachten Angaben. Vorbehalten bleiben die nach der Zuschlagserteilung zu publizierenden Mitteilungen und die im Rahmen von Artikel 23
+Absätze 2 und 3 zu erteilenden Auskünfte.
 
 2 Der Auftraggeberin steht das Recht zu, die Einhaltung der Arbeitsschutzbestim-
 
@@ -362,15 +365,15 @@ Technische Spezifikationen
 1 Die Auftraggeberin bezeichnet die erforderlichen technischen Spezifikationen in
 
 den Ausschreibungs-, den Vergabe- und den Vertragsunterlagen.
-2 Sie berücksichtigt dabei soweit als möglich internationale Normen oder nationale
-
-Normen, die internationale Normen umsetzen.
-
 5
 
 172.056.1
 
 Weisungen an die Verwaltung
+
+2 Sie berücksichtigt dabei soweit als möglich internationale Normen oder nationale
+
+Normen, die internationale Normen umsetzen.
 
 4. Abschnitt: Vergabeverfahren
 Art. 13
@@ -427,7 +430,6 @@ wird, muss einzeln ausgeschrieben werden.
 2
 
 Auftraggeberinnen nach Artikel 2 Absatz 2 und die Automobildienste der Schweizerischen Post, soweit sie Aufträge zur Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben, dürfen statt dessen
-Aufträge, die für einen bestimmten Zeitraum geplant sind, gesamthaft in einer einzi-
 
 6
 
@@ -435,7 +437,7 @@ Aufträge, die für einen bestimmten Zeitraum geplant sind, gesamthaft in einer 
 
 172.056.1
 
-gen Publikation veröffentlichen. Sie dürfen diese Aufträge auch im Rahmen eines
+Aufträge, die für einen bestimmten Zeitraum geplant sind, gesamthaft in einer einzigen Publikation veröffentlichen. Sie dürfen diese Aufträge auch im Rahmen eines
 Prüfungssystems nach Artikel 10 ausschreiben.7
 Art. 19
 

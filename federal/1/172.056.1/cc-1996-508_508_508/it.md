@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20050101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli acquisti pubblici
 
 172.056.1
 
-del 16 dicembre 1994 (Stato 11 gennaio 2005)
+del 16 dicembre 1994 (Stato 27 dicembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;
@@ -141,7 +141,7 @@ c.
 
 sono lesi preesistenti diritti di protezione in materia di proprietà intellettuale.
 
-Nuovo testo giusta il n. 3 dell’all. alla Legge sull’organizzazione delle poste del
+Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
 
 172.056.1
@@ -220,11 +220,11 @@ d.5
 l’articolo 2 capoverso 2 o per commesse che i servizi automobilistici della
 Posta svizzera appaltano in esecuzione delle loro attività di trasporto passeggeri in Svizzera.6
 
-Nuovo testo giusta il n. 3 dell’all. alla Legge sull’organizzazione delle poste del
+Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
-Per l'anno 2005 questi valori soglia ammontano rispettivamente a 248 950 fr. per
-forniture e servizi, 9,575 milioni e 766 000 fr. (art. 1 dell'O del 2 nov. 2004 –
-RS 172.056.12).
+Per l’anno 2006 questi valori soglia ammontano rispettivamente a 248 950 fr. per
+forniture e servizi, 9,575 milioni e 766 000 fr. per le opere edili (art. 1 dell’O del DFE del
+30 nov. 2005 – RS 172.056.12).
 
 3
 
@@ -300,17 +300,17 @@ il committente aggiudica la commessa solo ad offerenti che garantiscono la
 parità tra uomo e donna, in ambito salariale, ai lavoratori che forniscono
 prestazioni in Svizzera;
 
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-
-172.056.1
-
-Acquisti pubblici
-
 d.
 
 il committente tutela la natura confidenziale di tutti i dati comunicatigli
 dall’offerente. Sono salve le comunicazioni che saranno pubblicate dopo
 l’aggiudicazione e le informazioni previste dall’articolo 23 capoversi 2 e 3.
+
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+
+172.056.1
+
+Acquisti pubblici
 
 2 Il committente ha il diritto di controllare o far controllare il rispetto delle disposi-
 
@@ -381,7 +381,7 @@ nazionali che traspongono norme internazionali.
 
 8
 
-Tremine rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974
+Termine rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974
 1051].
 
 5
@@ -404,7 +404,6 @@ consentono la scelta dell’aggiudicazione mediante trattativa privata.
 3 Il Consiglio federale emana norme di concorrenza in materia di progettazione e di
 
 prestazione globale.
-
 Art. 14
 
 Procedura libera
@@ -513,7 +512,7 @@ conclusione del contratto alla Commissione di ricorso.
 
 9
 
-Nuovo testo giusta il n. 3 dell’all. alla Legge sull’organizzazione delle poste del
+Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
 
 7

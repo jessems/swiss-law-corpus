@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Loi fédérale du 16 décembre 1994 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20050101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les marchés publics
 
 172.056.1
 
-du 16 décembre 1994 (Etat le 11 janvier 2005)
+du 16 décembre 1994 (Etat le 27 décembre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 85, ch. 1, de la constitution1;
@@ -224,9 +224,10 @@ automobiles de la Poste Suisse passent dans le cadre de l’activité qu’ils e
 
 Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
 la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
-Pour l’année 2005, ces valeurs seuils se montent respectivement à 248 950 fr. pour les
-fournitures et les services, 9,575 millions et 766 000 fr. (art. 1 de l’O du 2 nov. 2004 – RS
-172.056.12).
+Pour l’année 2006, ces valeurs seuils se montent respectivement à 248 950 fr. pour
+les fournitures et les services, 9,575 millions pour les ouvrages et 766 000 fr. pour les
+fournitures, les services et les marchés selon la let. d (art. 1 de l’O du DFE
+du 30 nov. 2005 – RS 172.056.12).
 
 3
 
@@ -501,8 +502,8 @@ selon le critère du prix le plus bas.
 
 8
 
-Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
-la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
+Nouvelle teneur selon le ch. 3 de l’appendice à la loi du 30 avril 1997 sur l’organisation
+de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
 
 7
 
