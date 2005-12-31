@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/77001/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/77003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif
-KRB vom 24. Oktober 1979 (Stand 1. August 2005)
+KRB vom 24. Oktober 1979 (Stand 1. Januar 2006)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 371 des Gesetzes über die Einführung des Schweizerischen
@@ -1216,16 +1216,11 @@ Bewilligung einer Namensänderung
 
 quinqies 5
 
-§44
+§43
 . ) Erteilen des Kantonsbürgerrechtes
-a) an Schweizer Bürgerinnen und Bürger, pro Gesuch
-b) an ausländische Staatsangehörige
-- im Falle von § 19 Buchstabe b des Bürgerrechtsgesetzes
-- in den anderen Fällen, pro Gesuch
+Erteilen des Kantonsbürgerrechts, pro Gesuch
 
-300-1'000
-300-1'000
-600-2'000
+200-3'000
 
 6
 
@@ -1288,7 +1283,7 @@ quater
 angefügt am 12. Juli 2005.
 quinquies
 § 43
-angefügt am 12. Juli 2005.
+Fassung vom 24. September 2006 Bürgerrechtsgesetz.
 Amt für Landwirtschaft, Volkswirtschaftsdepartement
 § 44 Fassung vom 2. April 1996; GS 93, 915.
 §§ 45 und 46 aufgehoben am 2. April 1996; GS 93, 915.
@@ -4002,4 +3997,5 @@ Inkrafttreten der Änderungen vom:
 - 23. Juni 2004 am 1. August 2005;
 - 26. Januar 2005 am 1. August 2005;
 - 6. Juli 2005 am 1. August 2005;
-- 12. Juli 2005 am 1. August 2005.
+- 12. Juli 2005 am 1. August 2005;
+- 24. September 2006 am 1. Januar 2006.
