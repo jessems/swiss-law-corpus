@@ -1,33 +1,33 @@
 ---
 jurisdiction: "GE"
 number: "E 3 60.04"
-title: "Normes d'insaisissabilité pour l'année 2020"
+title: "Normes d'insaisissabilité pour l'année 2006"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/172450/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/172451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31145"
 format: "pdf"
 ---
 
 Normes d'insaisissabilité
-pour l'année 2005
+pour l'année 2006
 
 E 3 60.04
 
 Tableau historique
-du 28 octobre 2004
-(Entrée en vigueur : 1 er janvier 2005)
+du 10 novembre 2005
+(Entrée en vigueur : 1 er janvier 2006)
 
 La Commission de surveillance des Offices des poursuites et des faillites de la République et canton de Genève,
 vu les « Lignes directrices pour le calcul du minimum d'existence en matière de poursuite (minimum vital) selon l'article 93 LP » établies le 24 novembre 2000 par la Conférence des
 préposés aux poursuites et faillites de Suisse (BlSchK 2001 p.19 ss),
 vu l'article 93, alinéa 1 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889,
-vu que l'indice suisse des prix à la consommation se situe en septembre 2004 à 103,3 points, qu'il était à 102,9 points en octobre 2003 et à 100,6 points en octobre 2000 lors de
+vu que l'indice suisse des prix à la consommation se situe en octobre 2005 à 105,7 points, qu'il était à 103,3 points en septembre 2004 et à 100,6 points en octobre 2000 lors de
 l'adoption des Lignes directrices précitées,
 considérant que l'évolution de cet indice n'est pas suffisamment significative pour que les montants fixés par les normes d'insaisissabilité en vigueur dans le canton de Genève depuis
 l'année 2002 soient modifiées,
 arrête :
-Les normes d'insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2005 sont les suivantes :
+Les normes d'insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2006 sont les suivantes :
 
 I. Montant de base mensuel
 Les frais pour l'alimentation, les vêtements et le linge y compris leur entretien, les soins corporels et de santé, l'entretien du logement, les frais culturels ainsi que les dépenses pour
@@ -44,14 +44,16 @@ avec obligation de soutien
 
 3.
 
-1 100 F
-
-1 250 F
+1250 F
 
 pour un couple ou deux adultes
-formant une communauté domestique durable 1 550 F
+formant une communauté domestique durable
 
 4.
+
+1100 F
+
+1550 F
 
 entretien des enfants
 par enfant
@@ -116,11 +118,11 @@ débiteur.
 
 III. Impôts
 Il ne peut en être tenu compte dans le calcul du minimum vital (ATF 95 III 42, consid. 3).
-
 Pour les débiteurs, travailleurs domiciliés à l'étranger auxquels les impôts sont prélevés à la source, il faut partir, pour le calcul du minimum vital, du montant du salaire effectivement
 perçu par le débiteur (ATF 90 III 34).
 
 IV. Dispositions particulières pour les ressources du débiteur
+
 1. Montantsselon l'article 163 CC
 Si le conjoint du débiteur dispose d'un propre revenu, le minimum d'existence commun des deux époux doit être réparti (sans le montant à libre disposition selon l'article 164 CC) en
 proportion du revenu net de chacun. Le minimum vital du débiteur est donc diminué d'une manière correspondante (ATF 114 III 12 et ss).
@@ -151,9 +153,9 @@ La saisie de gains (revenu de l'activité indépendante, pourboires dans la rest
 ***
 
 Ces lignes directrices sont calculées sur l'indice suisse des prix à la consommation (base mai 2000 = 100 points) sans les facteurs partiels du loyer, du mazout et de l'énergie à fin
-octobre 2000 au chiffre de 100.6. Ils correspondent au renchérissement futur jusqu'à ce que l'indice atteigne 105 points. Une nouvelle adaptation des montants n'est prévue que lorsque
-l'indice aura dépassé 110 points.
-Genève, le 28 octobre 2004.
+octobre 2000 au chiffre de 100.6. Elles correspondent au renchérissement futur jusqu'à ce que l'indice atteigne 105 points. Une nouvelle adaptation des montants n'est prévue que
+lorsque l'indice aura dépassé 110 points.
+Genève, le 10 novembre 2005
 Commission de surveillance des
 Offices des poursuites et des faillites
 La présidente : Ariane Weyeneth
@@ -164,14 +166,12 @@ Intitulé
 
 E 3 60.04
 
-Normes d'insaisissabilité pour l'année 2005
+Normes d'insaisissabilité pour l'année 2006
 
 Modification : néant
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-28.10.2004
+10.11.2005
 
 Entrée en vigueur
-01.01.2005
+01.01.2006
