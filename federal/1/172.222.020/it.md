@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/38"
 title: "Ordinanza del 18 dicembre 2002 sull'assicurazione degli impiegati dell'Amministrazione federale nella Cassa pensioni della Confederazione PUBLICA (OAIP)"
 short: "OAIP"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/38/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-38-20050101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/38/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-38-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione degli impiegati
 dell’Amministrazione federale nella Cassa pensioni
 della Confederazione PUBLICA
 (OAIP)
-del 18 dicembre 2002 (Stato 11 gennaio 2005)
+del 18 dicembre 2002 (Stato 20 dicembre 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 4 capoversi 2 e 3 della legge CPC del 23 giugno 20001;
@@ -71,7 +71,11 @@ c.
 
 occupati all’estero dal Dipartimento federale degli affari esteri (DFAE)
 (personale locale) e per i quali il DFAE è tenuto al versamento di contributi
-all’AVS.
+all’AVS,
+
+d.8 assunti conformemente all’ordinanza del 2 dicembre 2005 9 sul personale
+impiegato per la promozione della pace, il rafforzamento dei diritti dell’uomo
+e l’aiuto umanitario.
 
 Sezione 2: Assegnazione ai piani di previdenza
 Art. 2
@@ -79,13 +83,12 @@ Art. 2
 Principio
 
 Per l’assegnazione ai piani di previdenza si applicano gli articoli 7 OCPC 1 e OCPC 2.
-Art. 38
+Art. 310
 
 Stipendio annuo determinante
 
-Le prestazioni del datore di lavoro secondo il capitolo 4 OPers9 non menzionate nella
-presente ordinanza e le indennità secondo l’ordinanza del 10 dicembre 2004 10
-concernente il versamento di un’indennità unica al personale dell’Amministrazione
+Le prestazioni del datore di lavoro secondo il capitolo 4 OPers11 non menzionate nella
+presente ordinanza e le indennità secondo l’ordinanza del 10 dicembre 200412 concernente il versamento di un’indennità unica al personale dell’Amministrazione
 federale nel 2005 e nel 2006 non sono assicurate nei piani di previdenza.
 Art. 4
 
@@ -97,6 +100,32 @@ curati nel piano di base o nel piano complementare
 2 L’allegato 3 designa le categorie di impiegati assicurati esclusivamente nel piano
 
 complementare.
+
+7
+8
+9
+10
+
+11
+12
+
+2
+
+Nuovo testo giusta il n. 4 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
+personale del Tribunale penale federale, in vigore dal 1° nov. 2003 (RS 172.220.117).
+Introdotta dall’art. 42 n. 2 dell’O del 2 dic. 2005 sul personale impiegato per la promozione
+della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario (RS 172.220.111.9).
+RS 172.220.111.9
+Nuovo testo giusta l’art. 5 dell’O del 10 dic. 2004 concernente il versamento di
+un’indennità unica al personale dell’Amministrazione federale nel 2005 e nel 2006, in
+vigore fino al 31 dic. 2006 (RS 172.220.111.8).
+RS 172.220.111.3
+RS 172.220.111.8
+
+Assicurazione degli impiegati dell’Amministrazione federale
+nella Cassa pensioni della Confederazione PUBLICA
+
+172.222.020
 
 Sezione 3: Casi speciali
 Art. 5
@@ -110,28 +139,6 @@ contribuzione devono continuare nel piano di base o nel piano complementare.
 2 Se è stato convenuto che l’obbligo di contribuzione continua, i contributi vengono
 
 dedotti dallo stipendio dell’impiegato a decorrere dalla fine del congedo.
-
-7
-8
-
-9
-10
-
-2
-
-Nuovo testo giusta il n. 4 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
-personale del Tribunale penale federale, in vigore dal 1° nov. 2003 (RS 172.220.117).
-Nuovo testo giusta l’art. 5 dell’O del 10 dic. 2004 concernente il versamento di
-un’indennità unica al personale dell’Amministrazione federale nel 2005 e nel 2006, in
-vigore fino al 31 dic. 2006 (RS 172.220.111.8).
-RS 172.220.111.3
-RS 172.220.111.8
-
-Assicurazione degli impiegati dell’Amministrazione federale
-nella Cassa pensioni della Confederazione PUBLICA
-
-172.222.020
-
 3 Se il congedo è pagato in parte, i capoversi 1 e 2 sono applicati per analogia alla
 
 parte non pagata del congedo.
@@ -141,14 +148,14 @@ Notifica dello stipendio determinante
 
 1 Se a un impiegato non è versata alcuna indennità di rincaro secondo gli articolo 40
 
-capoversi 1 e 2 o 52a OPers11 oppure se gli viene diminuito lo stipendio secondo
+capoversi 1 e 2 o 52a OPers13 oppure se gli viene diminuito lo stipendio secondo
 l’articolo 56 capoversi 2 e 3 OPers, l’unità competente secondo l’articolo 1 capoverso
 2 notifica a PUBLICA il precedente stipendio determinante, fino a quando l’indennità
 di rincaro è di nuovo versata o il diritto allo stipendio cessa in caso di malattia o di
-infortunio.12
+infortunio.14
 2 In caso di scelta di una variante del modello della durata del lavoro secondo
 
-l’articolo 31 dell’ordinanza del DFF del 6 dicembre 200113 concernente l’ordinanza
+l’articolo 31 dell’ordinanza del DFF del 6 dicembre 200115 concernente l’ordinanza
 sul personale federale (O-OPers), l’unità competente giusta l’articolo 1 capoverso 2
 notifica a PUBLICA lo stipendio determinante che corrisponde alla durata normale
 del tempo di lavoro.
@@ -165,32 +172,30 @@ Esecuzione
 2 La responsabilità per la completezza e l’esattezza dei dati scambiati tra le unità
 
 secondo l’articolo 1 capoverso 2 e PUBLICA è assunta dal servizio che li trasmette.
-Art. 8
 
-Diritto previgente: modifica
-
-L’ordinanza del 30 novembre 200114 sulla conversione del sistema salariale è modificata come segue:
-Art. 3
-Abrogato
-Allegato 2
-Abrogato
-
-11
-12
 13
 14
+15
 
 RS 172.220.111.3
 Nuovo testo giusta il n. II dell’O del 22 dic. 2004 (RU 2005 3).
 RS 172.220.111.31
-RS 172.221.110
 
 3
 
 172.222.020
-Art. 9
+Art. 8
 
 Personale federale
+
+Diritto previgente: modifica
+
+L’ordinanza del 30 novembre 200116 sulla conversione del sistema salariale è modificata come segue:
+Art. 3
+Abrogato
+Allegato 2
+Abrogato
+Art. 9
 
 Disposizioni transitorie
 
@@ -207,28 +212,37 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2003.
 
+16
+
 4
+
+RS 172.221.110
 
 Assicurazione degli impiegati dell’Amministrazione federale
 nella Cassa pensioni della Confederazione PUBLICA
 
 172.222.020
 
-Allegato 1
+Allegato 117
 (art. 4 cpv. 1)
 
 Stipendi e indennità relative allo stipendio assicurati
 nel piano di base
 
-15
-16
+17
+
+18
+19
+20
 
 a.
 
-lo stipendio mensile secondo l’articolo 36 OPers 15 , l’evoluzione dello
-stipendio secondo l’articolo 39 capoversi 1–5 OPers e gli adeguamenti
-straordinari dello stipendio secondo l’articolo 40 capoverso 4 OPers, fino al
-massimo del livello di valutazione A
+lo stipendio mensile secondo l’articolo 36 OPers 18 e lo stipendio mensile
+degli impiegati della Confederazione di cui all’articolo 12 capoverso 2
+OPers-PRA19, ma al massimo lo stipendio versato dal dipartimento da cui
+proviene l’impiegato. L’evoluzione dello stipendio secondo l’articolo 39
+capoversi 1–5 OPers e gli adeguamenti straordinari di salario secondo
+l’articolo 40 capoverso 4 OPers fino al massimo del livello di valutazione A;
 
 b.
 
@@ -241,11 +255,15 @@ l’indennità di rincaro secondo l’articolo 44 capoverso 2 lettere a e b OPer
 d.
 
 lo stipendio annuo coordinato determinante secondo l’articolo 23 capoverso 1
-lettera c degli Statuti della CPC del 24 agosto 199416 di impiegati che al
+lettera c degli Statuti della CPC del 24 agosto 199420 di impiegati che al
 momento dell’entrata in vigore della presente ordinanza hanno compiuto il
-55° anno di età (art. 71 cpv. 1 OCPC 1).
+55° anno di età (art. 71 cpv. 1 OCPC 1)
 
+Aggiornato dall’art. 42 n. 2 dell’O del 2 dic. 2005 sul personale impiegato per la
+promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario
+(RS 172.220.111.9).
 RS 172.220.111.3
+RS 172.220.111.9
 [RU 1995 533 3705, 1999 2450 2451. RU 2004 301 art. 1]
 
 5
@@ -254,7 +272,7 @@ RS 172.220.111.3
 
 Personale federale
 
-Allegato 217
+Allegato 221
 (art. 4 cpv. 1)
 
 Stipendi e indennità relative allo stipendio assicurati
@@ -264,7 +282,7 @@ Importo di coordinamento
 
 a. per gli impiegati secondo l’Allegato 3 lettere a e b:
 1. lo stipendio versato mensilmente secondo
-l’articolo 36 OPers18, l’evoluzione dello stipendio
+l’articolo 36 OPers22, l’evoluzione dello stipendio
 secondo l’articolo 39 capoversi 1–5 OPers e gli
 adeguamenti straordinari dello stipendio secondo
 l’articolo 40 capoverso 4 OPers fino al massimo
@@ -295,35 +313,39 @@ d. lo stipendio determinante che superi il doppio
 nessun importo
 dell’importo limite superiore dell’articolo 8
 di coordinamento
-capoverso 1 della legge federale del 25 giugno 198219
+capoverso 1 della legge federale del 25 giugno 198223
 sulla previdenza professionale per la vecchiaia,
 i superstiti e l’invalidità (LPP), aumentato dell’importo
 di coordinamento secondo l’articolo 12 capoverso 1
 OCPC 2
 e. l’indennità di funzione secondo gli articoli 46 e 114
-capoverso 2 lettera f OPers
+capoverso 2 lettera f OPers e secondo l’articolo 17
+OPers-PRA24
 
 nessun importo
 di coordinamento
 
 f. i premi al merito secondo gli articoli 47 e 114 capoverso 2 lettera g OPers, nella misura in cui superino
-l’importo secondo l’articolo 14 O-OPers20
+l’importo secondo l’articolo 14 O-OPers25
 
 nessun importo
 di coordinamento
 
-17
-18
-19
-20
+21
+
+22
+23
+24
 
 6
 
-Aggiornato dal n. II dell’O del 22 dic. 2004 (RU 2005 3) e dal n. I dell'O del 22 dic. 2004
-(RU 2005 9).
+Aggiornato dal n. II dell’O del 22 dic. 2004 (RU 2005 3), dal n. I dell’O del 22 dic. 2004
+(RU 2005 9) e dall’art. 42 n. 2 dell’O del 2 dic. 2005 sul personale impiegato per la
+promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario
+(RS 172.220.111.9).
 RS 172.220.111.3
 RS 831.40
-RS 172.220.111.31
+RS 172.220.111.9
 
 Assicurazione degli impiegati dell’Amministrazione federale
 nella Cassa pensioni della Confederazione PUBLICA
@@ -351,11 +373,44 @@ di coordinamento
 nessun importo
 j. la parte conservata del guadagno assicurato secondo
 l’articolo 25 capoversi 2 e 3 degli statuti della CPC del di coordinamento
-24 agosto 199421 prima dell’entrata in vigore della
+24 agosto 199426 prima dell’entrata in vigore della
 presente ordinanza (art. 71 cpv. 2 OCPC 1)
+k. l’indennità d’impiego secondo l’articolo
+18 OPers-PRA
 
-21
+nessun importo
+di coordinamento
 
+l. l’indennità di rischio secondo l’articolo 19 OPers-PRA nessun importo
+di coordinamento
+m. lo stipendio mensile più alto degli impiegati della
+Confederazione di cui all’articolo 21 capoverso
+2 OPers-PRA
+
+nessun importo
+di coordinamento
+
+n. per gli impiegati secondo l’allegato 3 lettera i:
+
+come per la lettera a
+
+1.
+
+25
+26
+
+lo stipendio mensile,
+
+2.
+
+l’evoluzione dello stipendio,
+
+3.
+
+la compensazione del rincaro secondo l’articolo
+44 capoverso 2 lettere a–b OPers.
+
+RS 172.220.111.31
 [RU 1995 533 3705, 1999 2450 2451. RU 2004 301 art. 1]
 
 7
@@ -364,13 +419,17 @@ presente ordinanza (art. 71 cpv. 2 OCPC 1)
 
 Personale federale
 
-Allegato 3
+Allegato 327
 (art. 4 cpv. 2)
 
 Impiegati assicurati nel piano complementare
 
-22
-23
+27
+
+28
+29
+
+30
 
 8
 
@@ -384,7 +443,7 @@ gli impiegati con i quali è stata convenuta:
 b.
 
 gli impiegati che percepiscono una rendita di invalidità secondo la legge
-federale del 19 giugno 1959 22 sull’assicurazione per l’invalidità (casi di
+federale del 19 giugno 1959 28 sull’assicurazione per l’invalidità (casi di
 integrazione)
 
 c.
@@ -393,7 +452,7 @@ il personale dei servizi di pulizia impiegato irregolarmente
 
 d.
 
-gli apprendisti secondo la legge federale del 19 aprile 197823 sulla formazione
+gli apprendisti secondo la legge federale del 19 aprile 197829 sulla formazione
 professionale (LFPr) che hanno compiuto il 17° anno di età
 
 e.
@@ -411,10 +470,19 @@ gli apprendisti che hanno concluso la formazione e sono disoccupati
 h.
 
 le persone che hanno concluso una formazione universitaria o presso una
-scuola universitaria professionale e vengono assunte come praticanti.
+scuola universitaria professionale e vengono assunte come praticanti
 
+i.
+
+persone assunte in virtù dell’OPers-PRA30. Fa eccezione il personale di cui
+all’articolo 12 capoverso 2 OPers-PRA.
+
+Aggiornato dall’art. 42 n. 2 dell’O del 2 dic. 2005 sul personale impiegato per la
+promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario
+(RS 172.220.111.9).
 RS 831.20
 [RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 cpv. 3, 1991 857 all. n. 4,
 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2, all. n. 1,
-1998 1822 art. 2, 1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557
-all. n. I 1]. Vedi attualmente l’O del 13 dic. 2002 (RS 412.10).
+1998 1822 art. 2, 1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. n. I 1].
+Vedi attualmente l’O del 13 dic. 2002 (RS 412.10).
+RS 172.220.111.9
