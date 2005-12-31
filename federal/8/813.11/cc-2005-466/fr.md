@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/466"
 title: "Ordonnance du 18 mai 2005 sur la protection contre les substances et les préparations dangereuses (Ordonnance sur les produits chimiques, OChim)"
 short: "OChim"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20050801-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ les préparations dangereuses
 813.11
 
 (Ordonnance sur les produits chimiques, OChim)
-du 18 mai 2005 (Etat le 12 juillet 2005)
+du 18 mai 2005 (Etat le 23 août 2005)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -57,10 +57,10 @@ d.
 
 le traitement par les autorités d’exécution des données relatives aux substances et préparations.
 
-2 La présente ordonnance s’applique aux produits biocides et aux produits phytosa-
+2 La présente ordonnance s’applique aux produits biocides et aux produits phyto-
 
-nitaires dans la mesure où l’ordonnance du 18 mai 2005 sur les produits biocides5 ou
-l’ordonnance du 18 mai 2005 sur les produits phytosanitaires6 s’y réfère.
+sanitaires dans la mesure où l’ordonnance du 18 mai 2005 sur les produits biocides5
+ou l’ordonnance du 18 mai 2005 sur les produits phytosanitaires6 s’y réfère.
 RO 2005 2721
 1
 RS 813.1
@@ -2287,7 +2287,8 @@ Entreposage
 
 1 Toute personne qui entrepose des substances ou des préparations particulièrement
 
-dangereuses doit veiller à ce qu’elles soient hors d’accès pour les personnes non autorisées.
+dangereuses doit veiller à ce qu’elles soient hors d’accès pour les personnes non
+autorisées.
 2 Dans les cas où de telles substances ou préparations ne sont pas entreposées dans
 
 les récipients d’origine, les emballages doivent satisfaire aux exigences visées aux
@@ -4599,9 +4600,9 @@ professionnels.»
 Préparations contenant une substance affectée de
 la phrase R 67
 
-1 Les préparations contenant une substance affectée de la phrase R 67 et dont la te-
+1 Les préparations contenant une substance affectée de la phrase R 67 et dont la
 
-neur est égale ou supérieure à 15 % doivent être étiquetées avec la phrase R 67.
+teneur est égale ou supérieure à 15 % doivent être étiquetées avec la phrase R 67.
 2 L’indication exigée à l’al. 1 n’est pas requise:
 
 a.
@@ -4695,7 +4696,6 @@ liers (phrases R) sont clairement visibles sur l’emballage.
 7 La couleur et la présentation de l’étiquette ou, dans le cas de l’al. 6, de l’emballage
 
 doivent être telles que le symbole de danger se démarque clairement du support.
-
 60
 
 813.11
@@ -4764,7 +4764,8 @@ Déchets urbains
 
 Produits chimiques
 
-A confier à la maison … avec les déchets spéciaux.
+A confier à la maison … avec les déchets
+spéciaux.
 A rapporter au point de vente.
 A déposer au centre de collecte des toxiques.
 A remettre au centre de collecte des huiles
@@ -4796,7 +4797,7 @@ recommandé.
 
 Ordonnance
 
-Annexe 2
+Annexe 239
 (art. 53)
 
 Exigences relatives à la fiche de données de sécurité
@@ -4820,6 +4821,9 @@ Identification de la substance ou de la préparation et
 de l’entreprise
 
 Doivent figurer:
+
+39
+
 a.
 
 l’identification de la substance ou de la préparation. La désignation utilisée
@@ -4840,20 +4844,22 @@ c.
 l’identification de l’entreprise. Il convient d’indiquer ici la personne responsable de la mise sur le marché de la substance ou de la préparation, ainsi que
 l’adresse complète et le numéro de téléphone de ladite personne.
 
+Mise à jour selon le ch. II 1 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de
+déchets, en vigueur depuis le 1er janv. 2006 (RS 814.610).
+
+63
+
+813.11
 d.
+
+2
+
+Produits chimiques
 
 le numéro de téléphone d’appel d’urgence. Il convient d’indiquer ici le
 numéro d’appel de la personne responsable en vertu de la let. c pour les cas
 d’urgence. Pour tout renseignement d’ordre médical, on peut indiquer le
 numéro d’urgence du centre d’information toxicologique (art. 91).
-
-63
-
-813.11
-
-2
-
-Produits chimiques
 
 Composition/Informations sur les composants
 
@@ -4873,7 +4879,7 @@ fixées à l’art. 3, al. 3, de la Directive 1999/45/CE du Parlement européen 
 du Conseil, du 31 mai 1999, concernant le rapprochement des dispositions
 législatives, réglementaires et administratives des Etats membres relatives à
 la classification, à l’emballage et à l’étiquetage des préparations dangereuses
-(Directive 1999/45/CE)39, sauf si des limites inférieures sont fixées par la
+(Directive 1999/45/CE)40, sauf si des limites inférieures sont fixées par la
 classification officielle (art. 9), par les annexes II, III ou V de la Directive
 1999/45/CE;
 
@@ -4884,7 +4890,7 @@ travail a été fixée dans la Directive 2000/39/CE de la Commission du 8 juin
 2000 relative à l’établissement de valeurs limites d’exposition professionnelle de caractère indicatif en application de la directive 98/24/CE du
 Conseil concernant la protection de la santé et de la sécurité des travailleurs
 contre les risques liés à des agents chimiques sur le lieu de travail (Directive
-2000/39/CE)40.
+2000/39/CE)41.
 
 3 Dans le cas des préparations non classées comme dangereuses, il faut indiquer les
 
@@ -4903,21 +4909,11 @@ travail est fixée par la Directive 2000/39/CE.
 4 Dans le cas des substances qui doivent figurer sur la fiche de données de sécurité
 
 en vertu des al. 2 et 3, il faut indiquer:
-
-39
-
 40
 
+41
+
 64
-
-a.
-
-les indications de danger et les phrases R correspondant aux dangers pour la
-santé et l’environnement conformément à l’annexe 1;
-
-b.
-
-les propriétés physico-chimiques dangereuses;
 
 JOCE no L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par la Directive 2001/60/CE
 (JOCE no L 226 du 22.8.2001, p. 5). Les actes communautaires mentionnés dans la
@@ -4930,10 +4926,19 @@ JOCE no L 142 du 16.6.2000, p. 47.
 
 Ordonnance
 
+a.
+
+les indications de danger et les phrases R correspondant aux dangers pour la
+santé et l’environnement conformément à l’annexe 1;
+
+b.
+
+les propriétés physico-chimiques dangereuses;
+
 c.
 
-le cas échéant, le numéro CAS41, EINECS42 ou ELINCS43 et la désignation
-IUPAC44.
+le cas échéant, le numéro CAS42, EINECS43 ou ELINCS44 et la désignation
+IUPAC45.
 
 5 Si la mention de la désignation chimique des substances devant figurer sur la fiche
 
@@ -4969,17 +4974,12 @@ Premiers secours
 1 On indiquera les premiers secours à donner. En particulier, il importe de préciser
 
 dans quels cas un secours médical est requis.
-2 Les indications quant aux premiers secours doivent être claires, succinctes et faci-
 
-les à comprendre par la victime, les personnes présentes et les secouristes. Les
-symptômes et les effets doivent être brièvement décrits. Les instructions doivent
-indiquer les mesures à prendre d’urgence en cas d’accident et s’il y a lieu
-d’escompter d’éventuels effets différés en cas d’exposition.
-41
 42
-
 43
+
 44
+45
 
 Numéro attribué par le Chemical Abstract Service (CAS) pour faciliter l’identification des
 substances.
@@ -4999,6 +4999,12 @@ International Union of Pure and Applied Chemistry.
 
 Produits chimiques
 
+2 Les indications quant aux premiers secours doivent être claires, succinctes et faci-
+
+les à comprendre par la victime, les personnes présentes et les secouristes. Les
+symptômes et les effets doivent être brièvement décrits. Les instructions doivent
+indiquer les mesures à prendre d’urgence en cas d’accident et s’il y a lieu
+d’escompter d’éventuels effets différés en cas d’exposition.
 3 Il faut prévoir une rubrique par voie d’exposition, c’est-à-dire inhalation, contact
 
 avec la peau et les yeux, ingestion.
@@ -5114,8 +5120,8 @@ Contrôle de l’exposition et protection individuelle
 
 limites d’exposition sur le lieu de travail et les valeurs limites biologiques. Les
 valeurs limites des substances dangereuses pour la santé répertoriées dans la Liste
-des valeurs limites d’exposition45 publiée par la CNA doivent être indiquées. On
-45
+des valeurs limites d’exposition46 publiée par la CNA doivent être indiquées. On
+46
 
 La brochure «Valeurs limites d’exposition aux postes de travail» est disponible contre
 facture auprès de la CNA, case postale, 6002 Lucerne; elle peut également être consultée
@@ -5143,9 +5149,9 @@ viennent compléter les mesures déjà recommandées en vertu du ch. 7.1.
 4 Lorsqu’un équipement de protection personnel est nécessaire, on spécifiera de
 
 manière précise l’équipement requis pour garantir une protection adéquate. A cet
-égard, on se référera à l’ordonnance du 12 juillet 1995 sur la sécurité d’installations
-et d’appareils techniques (OSIT)46 et aux normes pertinentes du Comité européen de
-normalisation (CEN)47:
+égard, on se référera à l’ordonnance du 12 juin 1995 sur la sécurité d’installations et
+d’appareils techniques (OSIT)47 et aux normes pertinentes du Comité européen de
+normalisation (CEN)48:
 a.
 
 protection respiratoire: dans le cas de vapeurs, poussières ou gaz dangereux,
@@ -5177,8 +5183,8 @@ Propriétés physico-chimiques
 
 physico-chimiques de la substance ou de la préparation de manière à ce que les précautions nécessaires puissent être prises, en particulier:
 
-46
 47
+48
 
 68
 
@@ -5431,8 +5437,8 @@ que des informations sur la façon de les manipuler sans danger.
 ou de la préparation ainsi que des emballages contaminés (recyclage, incinération,
 mise à la décharge, etc.). On observera à cet égard les dispositions de la législation
 en matière de protection de l’environnement, notamment celles de l’ordonnance du
-10 décembre 1990 sur le traitement des déchets (OTD)48 et de l’ordonnance du
-12 novembre 1986 sur les mouvements de déchets spéciaux (ODS)49.
+10 décembre 1990 sur le traitement des déchets (OTD)49 et de l’ordonnance du
+22 juin 2005 sur les mouvements de déchets50.
 
 14
 
@@ -5460,8 +5466,8 @@ santé et de l’environnement (par ex. restrictions d’usage et de mise sur le
 valeurs limites d’exposition sur le lieu de travail, valeurs limites d’émission) applicables aux substances et aux préparations devant figurer dans la fiche de données de
 sécurité.
 
-48
 49
+50
 
 72
 
