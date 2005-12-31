@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordonnance du 7 décembre 1998 sur l'importation et l'exportation de légumes, de fruits et de plantes horticoles (OIELFP)"
 short: "OIELFP"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20050201-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de fruits et de plantes horticoles
 916.121.10
 
 (OIELFP)
-du 7 décembre 1998 (Etat le 1er février 2005)
+du 7 décembre 1998 (Etat le 13 décembre 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 21, al. 2 et 4, art. 177, 180, al. 3, art. 181, al. 3, et 185, al. 3,
@@ -337,6 +337,7 @@ d’un ayant droit est inférieur à 3000 kg bruts, les parts peuvent être util
 4 Les quantités supplémentaires prévues à l’art. 12, al. 3, sont réparties en fonction
 
 de:
+a.
 
 15
 16
@@ -345,6 +346,8 @@ de:
 19
 20
 21
+
+la procédure d’adjudication pour 200 tonnes brutes;
 
 RS 632.421.0
 Introduit par le ch. I de l’O du 8 mars 2002 (RO 2002 936). Nouvelle teneur selon le ch. I
@@ -362,14 +365,9 @@ Abrogé par le ch. I de l’O du 23 juin 2004, avec effet au 1er nov. 2004 (RO 2
 5
 
 916.121.10
+b.
 
 Agriculture
-
-a.
-
-la procédure d’adjudication pour 200 tonnes brutes;
-
-b.
 
 la prestation en faveur de la production suisse; l’office fixe un barème
 d’attribution des parts de contingent tarifaire pour les contrats d’achat de
@@ -407,10 +405,9 @@ Attribution des parts des contingents tarifaires nos 20 et 21
 aux enchères.
 2 Il
 
-attribue les parts du contingent tarifaire du contingent no 20 au cours du
-deuxième semestre. Le contingent tarifaire no 21 est réparti à parts égales sur les
-deux semestres.
-Art. 1724
+attribue les parts du contingent tarifaire du contingent n° 20 au cours du
+deuxième semestre.24
+Art. 1725
 
 Attribution des parts du contingent tarifaire no 31
 
@@ -418,11 +415,12 @@ Attribution des parts du contingent tarifaire no 31
 en faveur des marchandises suisses dans le domaine de l’exportation.
 2 Les parts du contingent tarifaire no 31 ne sont attribuées qu’aux requérants qui ont
 
-affectué au préalable et à compte propre les exportations compensatoires requises.
+effectué au préalable et à compte propre les exportations compensatoires requises.
 
 22
 23
 24
+25
 
 6
 
@@ -430,7 +428,9 @@ Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1e
 (RO 2004 3443).
 Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004
 (RO 2004 3443).
-Nouvelle teneur selon le ch. 7 de l'annexe à l'O du 22 déc. 2004 sur la modification du
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5551).
+Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 22 déc. 2004 sur la modification du
 tarif des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres actes
 législatifs en relation avec l’accord du 26 octobre 2004 entre la Suisse et la CE sur les
 produits agricoles transformés, en vigueur depuis le 1er fév. 2005 (RO 2005 503).
@@ -443,23 +443,33 @@ Section 5
 
 Plants d’arbres fruitiers
 
-Art. 1825
-Art. 18a26
+Art. 1826
+Art. 18a27
 
-Importations de plants d’arbres fruitiers dans le cadre du contingent
-tarifaire no 104
+Libération du contingent de plants d’arbres fruitiers
 
-1 Les parts du contingent tarifaire no 104 figurant à l’annexe 2 de l’ordonnance du
-8 mars 2002 sur le libre-échange27 sont attribuées par l’office dans l’ordre de réception des demandes d’autorisation. L’office fixe le délai dans lequel ces parts doivent
-être utilisées.28
-2 Les parts de contingent sont de 3000 plantes au maximum.
-3 Les titulaires d’une part peuvent déposer une nouvelle demande dès qu’ils ont
+Le contingent tarifaire n° 104 (plants d’arbres fruitiers) figurant à l’annexe 2 de
+l’ordonnance du 8 mars 2002 sur le libre-échange28 est libéré à raison des parties de
+contingent tarifaire suivantes:
+Partie de contingent tarifaire
 
-importé la part précédemment attribuée.
-4 Les parts non utilisées dans le délai imparti deviennent caduques. Elles font l’objet
+Période réservée à l’importation au taux du contingent
 
-d’une nouvelle attribution.
-5 ...29
+20 000 plants
+
+1er février au 31 décembre
+
+20 000 plants
+
+1er mars au 31 décembre
+
+10 000 plants
+
+1er novembre au 31 décembre
+
+10 000 plants
+
+1er décembre au 31 décembre
 
 Chapitre 3
 Section 1
@@ -473,12 +483,20 @@ Office fédéral de l’agriculture
 
 L’office fixe par voie d’ordonnance les dates prévues à l’art. 4, al. 1, let. b, à l’art. 6,
 al. 1, let. a, et à l’art. 14, al. 4, ainsi que les parties des contingents tarifaires prévues
-à l’art. 5, al. 1 et 3, let. b, et à l’art. 12, al. 3.30 Il publie le contenu de la présente
+à l’art. 5, al. 1 et 3, let. b, et à l’art. 12, al. 3.29 Il publie le contenu de la présente
 ordonnance et ses modifications dans les bureaux de douane. Il peut, de plus, les
 diffuser par des moyens électroniques. Les modifications de l’ordonnance ne sont
 pas publiées dans le Recueil officiel des lois fédérales; elles y sont mentionnées chaque mois. Le texte complet des modifications peut être consulté ou obtenu à l’office.
+Art. 20
 
-25
+Service du contrôle de conformité
+
+1 L’office charge une organisation privée de l’exécution du contrôle de conformité
+
+aux normes de la Communauté européenne.30
+2 Le mandat de prestation est attribué par contrat, pour une période maximum de
+
+quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de contrôle de conformité.
 26
 27
 28
@@ -486,31 +504,20 @@ pas publiées dans le Recueil officiel des lois fédérales; elles y sont mentio
 30
 
 Abrogé par le ch. I de l’O du 26 juin 2002 (RO 2002 2509).
-Introduit par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 936).
+Introduit par le ch. I de l’O du 8 mars 2002 (RO 2002 936). Nouvelle teneur selon le
+ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5551).
 RS 632.421.0
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004
-(RO 2004 3443).
-Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004
-(RO 2003 4907).
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
 (RO 2001 330).
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 936).
 
 7
 
 916.121.10
-Art. 20
 
 Agriculture
 
-Service du contrôle de conformité
-
-1 L’office charge une organisation privée de l’exécution du contrôle de conformité
-
-aux normes de la Communauté européenne.31
-2 Le mandat de prestation est attribué par contrat, pour une période maximum de
-
-quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de contrôle de conformité.
 3 Les frais du contrôle de conformité sont à la charge de l’office et de l’organisation.
 4 L’organisation est autorisée à percevoir un émolument pour couvrir les frais de
 
@@ -527,7 +534,7 @@ Art. 21
 Relevé des données
 
 Les cantons répondent du relevé des données prévues à l’art. 28 de l’ordonnance du
-7 décembre 1998 sur les importations agricoles32.
+7 décembre 1998 sur les importations agricoles31.
 Art. 22
 
 Services de coordination
@@ -538,7 +545,7 @@ l’art. 21 et d’effectuer d’autres tâches.
 2 Il
 
 peut charger les services de coordination de relever les données prévues à
-l’art. 28 de l’ordonnance du 7 décembre 1998 sur les importations agricoles33.
+l’art. 28 de l’ordonnance du 7 décembre 1998 sur les importations agricoles32.
 
 3 Le mandat de prestation est attribué par contrat, pour une période maximum de
 
@@ -554,22 +561,6 @@ Art. 23
 1 Le titulaire d’un PGI qui ne respecte pas les charges prescrites à l’art. 6, al. 2 et à
 
 l’art. 7 peut, sous réserves d’autres mesures, être tenu:
-
-31
-32
-33
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 936).
-RS 916.01
-RS 916.01
-
-Importation et exportation de légumes, de fruits et de plantes horticoles
-
-916.121.10
-
 a.
 
 de reprendre la marchandise importée en trop et de l’écarter du marché en
@@ -583,7 +574,19 @@ d’acquitter le THC sur la marchandise importée en trop.
 
 l’art. 7, al. 2, ne peut ou ne veut pas communiquer le nom du titulaire du PGI qui les
 a importées, il est tenu de les écarter lui-même du marché selon l’al. 1, let. a, ou
-d’acquitter le THC selon la let. b.34
+d’acquitter le THC selon la let. b.33
+31
+32
+33
+
+8
+
+RS 916.01
+RS 916.01
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4907).
+
+Importation et exportation de légumes, de fruits et de plantes horticoles
 
 Section 4
 
@@ -593,8 +596,10 @@ Art. 24
 
 Exécution
 
+916.121.10
+
 L’office est chargé de l’exécution de la présente ordonnance.
-Art. 2535
+Art. 2534
 
 Disposition transitoire de la modification du 23 juin 2004
 
@@ -607,10 +612,7 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
 34
-35
 
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4907).
 Abrogé par le ch. I de l’O du 26 nov. 2003 (RO 2003 4907). Nouvelle teneur selon le ch. I
 de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004 (RO 2004 3443).
 
@@ -620,7 +622,7 @@ de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004 (RO 2004 3443).
 
 Agriculture
 
-Annexe 136
+Annexe 135
 (art. 1 et 2)
 Organisation de
 marché
@@ -677,7 +679,7 @@ Fleurs coupées
 0603.1061
 0603.1069
 
-36
+35
 
 10
 
@@ -697,7 +699,7 @@ frais, séchés, blanchis, teints, imprégnés ou autrement préparés:
 
 Mise à jour selon le ch. II de l’O du 10 janv. 2001 (RO 2001 330), le ch. 16 de l’annexe
 à l’O du 3 juillet 2001 (RO 2001 2091), le ch. I de l’O du 26 juin 2002 (RO 2002 2509) et
-le ch. 7 de l'annexe à l'O du 22 déc. 2004 sur la modification du tarif des douanes annexé
+le ch. 7 de l’annexe à l’O du 22 déc. 2004 sur la modification du tarif des douanes annexé
 à la loi sur le tarif des douanes ainsi que d’autres actes législatifs en relation avec l’accord
 du 26 octobre 2004 entre la Suisse et la CE sur les produits agricoles transformés,
 en vigueur depuis le 1er fév. 2005 (RO 2005 503).
@@ -1095,7 +1097,7 @@ de boissons non alcooliques, non dénommés ni compris ailleurs:
 Importation et exportation de légumes, de fruits et de plantes horticoles
 
 916.121.10
-Annexe 237
+Annexe 236
 (art. 1 et 9)
 
 Organisation de marché
@@ -1154,12 +1156,13 @@ Règlement (CEE) no 1591/87 de la Commission du
 5 juin 1987 fixant des normes de qualité pour les choux
 pommés, les choux de Bruxelles, les céleris à côtes et
 les épinards (JO L 146 06.06.87 p. 36).
-Modifié en dernier lieu par le règlement no 907/2004
-(JO L 163 30.04.04 p. 50)
+Modifié en dernier lieu par le règlement no 386/2005
+(JO L 62 09.03.05 p. 3)
 
-37
+36
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 6 oct. 2004 (RO 2004 4379).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 12 oct. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 5203).
 
 15
 
@@ -1203,8 +1206,8 @@ Modifié en dernier lieu par le règlement no 907/2004
 Règlement (CEE) no 1677/88 de la Commission du
 15 juin 1988 fixant des normes de qualité pour les
 concombres (JO L 150 16.06.88 p. 21).
-Modifié en dernier lieu par le règlement no 907/2004
-(JO L 163 30.04.04 p. 50)
+Modifié en dernier lieu par le règlement no 386/2005
+(JO L 62 09.03.05 p. 3)
 
 0708.1010/1029
 
@@ -1217,8 +1220,8 @@ Modifié en dernier lieu par le règlement no 907/2004
 0708.2021/2099
 
 Règlement (CE) no 912/2001 de la Commission du
-10 mai 2001 fixant la norme de commercialisation pour les
-haricots (JO L 129 11.05.01 p. 4).
+10 mai 2001 fixant la norme de commercialisation pour
+les haricots (JO L 129 11.05.01 p. 4).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
 
@@ -1233,11 +1236,11 @@ Modifié en dernier lieu par le règlement no 907/2004
 
 0709.2010/2090
 
-Règlement (CE) n° 2377/1999 de la Commission du
+Règlement (CE) no 2377/1999 de la Commission du
 9 novembre 1999 fixant la norme de commercialisation
 applicable aux asperges (JO L 287 10.11.99 p. 6).
-Modifié en dernier lieu par le règlement no 907/2004
-(JO L 163 30.04.04 p. 50)
+Modifié en dernier lieu par le règlement no 1050/2005
+(JO L 173 06.07.05 p. 3)
 
 16
 
@@ -1253,18 +1256,17 @@ Normes communautaires concernant les légumes frais et les fruits frais
 0709.3010/3019
 
 Règlement (CEE) no 1292/81 de la Commission du
-12 mai 1981 fixant la norme de commercialisation pour les
-aubergines (JO L 129 15.05.81 p. 38).
+12 mai 1981 fixant la norme de commercialisation pour
+les aubergines (JO L 129 15.05.81 p. 38).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
 
 0709.5100
 
-Règlement (CE) no 982/2002 de la Commission du
-7 juin 2002 fixant la norme de commercialisation applicable
-aux champignons de couche (JO L 150 08.06.02 p. 45).
-Modifié en dernier lieu par le règlement no 907/2004
-(JO L 163 30.04.04 p. 50)
+Règlement (CE) no 1863/2004 de la Commission du
+26 octobre 2004 fixant la norme de commercialisation
+applicable aux champignons de couche
+(JO L 325 28.10.04 p. 23)
 
 0709.6011/6012
 
@@ -1280,7 +1282,7 @@ Modifié en dernier lieu par le règlement no 907/2004
 Règlement (CE) no 1757/2003 de la Commission du
 3 octobre 2003 fixant la norme de commercialisation
 applicable aux courgettes et modifiant le règlement (CEE)
-no 1292/81 (JO L 252 04.10.03 p. 11).
+n° 1292/81 (JO L 252 04.10.03 p. 11).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
 
@@ -1289,7 +1291,7 @@ Modifié en dernier lieu par le règlement no 907/2004
 Règlement (CE) no 1284/2002 de la Commission du
 15 juillet 2002 fixant la norme de commercialisation
 applicable aux noisettes en coques (JO L 187 16.07.02 p. 14).
-Modifié en dernier lieu par le règlement no 907/2004
+Modifié en dernier lieu par le règlement no° 907/2004
 (JO L 163 30.04.04 p. 50)
 
 0802.3190
@@ -1306,9 +1308,16 @@ Modifié en dernier lieu par le règlement no 907/2004
 Règlement (CE) no 831/97 de la Commission du 7 mai 1997
 fixant des normes de commercialisation applicables aux
 avocats (JO L 119 08.05.97 p. 13).
+Modifié en dernier lieu par le règlement no 387/2005
+(JO L 62 09.03.05 p. 5)
+
+0806.1011/1012
+
+Règlement (CE) no 2789/1999 de la Commission du
+22 décembre 1999 fixant la norme de commercialisation
+applicable aux raisins de table (JO L 336 29.12.99 p. 13).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
-
 17
 
 916.121.10
@@ -1320,21 +1329,11 @@ No du tarif
 
 Normes communautaires concernant les légumes frais et les fruits frais
 
-0806.1011/1012
-
-Règlement (CE) no 2789/1999 de la Commission du
-22 décembre 1999 fixant la norme de commercialisation
-applicable aux raisins de table (JO L 336 29.12.99 p. 13).
-Modifié en dernier lieu par le règlement no 907/2004
-(JO L 163 30.04.04 p. 50)
-
 0807.1100
 
-Règlement (CE) no 1093/97 de la Commission du
-16 juin 1997 fixant des normes de commercialisation
-applicables aux pastèques (JO L 158 17.06.97 p. 21).
-Modifié en dernier lieu par le règlement no 907/2004
-(JO L 163 30.04.04 p. 50)
+Règlement (CE) no 1862/2004 de la Commission du
+26 octobre 2004 fixant la norme de commercialisation
+applicable aux pastèques (JO L 325 28.10.04 p. 17)
 
 0807.1900
 
@@ -1350,8 +1349,8 @@ Modifié en dernier lieu par le règlement no 907/2004
 Règlement (CE) no 85/2004 de la Commission du
 15 janvier 2004 fixant la norme de commercialisation
 applicable aux pommes (JO L 13 20.01.04 p. 3).
-Modifié en dernier lieu par le règlement no 907/2004
-(JO L 163 30.04.04 p. 50)
+Modifié en dernier lieu par le règlement no 1238/2005
+(JO L 200 30.07.05 p. 22)
 
 0808.2021/2039
 
@@ -1379,12 +1378,18 @@ Modifié en dernier lieu par le règlement no 907/2004
 
 0809.3010/3020
 
-Règlement (CE) no 2335/1999 de la Commission du
-3 novembre 1999 fixant la norme de commercialisation
+Règlement (CE) no 1861/2004 de la Commission du
+26 octobre 2004 fixant la norme de commercialisation
 applicable aux pêches et aux nectarines
-(JO L 281 04.11.99 p. 11).
-Modifié en dernier lieu par le règlement no 907/2004
-(JO L 163 30.04.04 p. 50)
+(JO L 325 28.10.04 p. 10)
+
+0809.4012/4094
+
+Règlement (CE) no 1168/1999 de la Commission du
+3 juin 1999 fixant la norme de commercialisation applicable
+aux prunes (JO L 141 04.06.99 p. 5).
+Modifié en dernier lieu par le règlement no 379/2005
+(JO L 59 05.03.05 p. 16)
 
 18
 
@@ -1396,14 +1401,6 @@ Organisation de marché
 No du tarif
 
 Normes communautaires concernant les légumes frais et les fruits frais
-
-0809.4012/4094
-
-Règlement (CE) no 1168/1999 de la Commission du
-3 juin 1999 fixant la norme de commercialisation applicable
-aux prunes (JO L 141 04.06.99 p. 5).
-Modifié en dernier lieu par le règlement no 907/2004
-(JO L 163 30.04.04 p. 50)
 
 0810.1010/1019
 
