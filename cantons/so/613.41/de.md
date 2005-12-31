@@ -1,0 +1,304 @@
+---
+jurisdiction: "SO"
+number: "613.41"
+title: "Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer"
+lang: "de"
+version: "2006-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/613.41/versions/3398/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/15599"
+format: "lexwork"
+---
+
+613.41
+
+Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer
+
+Vom 12.05.1967 (Stand 01.01.2006)
+
+Der Regierungsrat des Kantons Solothurn
+
+gestützt auf Artikel 73 des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober 1965[^1] (VStG)
+
+beschliesst:
+
+# 1. Behörden
+
+###### § 1 Organisation
+
+<sup>1</sup> Der Vollzug der Vorschriften über die Verrechnungssteuer wird, soweit er dem Kanton obliegt, folgenden Organen übertragen :
+
+- a) dem Finanzdepartement;
+- b)\* dem Kantonalen Steueramt;
+- c)\* …
+- d)\* den Veranlagungsbehörden für natürliche Personen;
+- e)\* …
+
+###### § 2 Finanzdepartement
+
+<sup>1</sup> Das Finanzdepartement überwacht den Vollzug der Vorschriften über die Verrechnungssteuer.
+
+###### § 3\* Kantonales Steueramt
+
+<sup>1</sup> Das Kantonale Steueramt leitet das gesamte Rückerstattungswesen (Verrechnung und Barrückerstattung) und sorgt für die richtige und einheitliche Anwendung der Vorschriften im Kanton.
+
+###### § 4 Aufgaben im Einzelnen\*
+
+<sup>1</sup> Das Kantonale Steueramt trifft als ausführendes Organ alle erforderlichen Massnahmen und Entscheide, soweit sie nach den Bundesvorschriften und den Bestimmungen dieser Verordnung nicht einer andern Behörde vorbehalten sind.\*
+
+<sup>2</sup> Ihm obliegen insbesondere:\*
+
+- a)\* die Leitung und Überwachung des Rückerstattungswesens bei den Veranlagungsbehörden für natürliche Personen;
+- b) die Prüfung und der Entscheid über Anträge auf vorzeitige Rückerstattung;
+- c) der Verkehr mit der Eidgenössischen Steuerverwaltung in Rückerstattungsfragen;
+- d) die Rechnungsstellung an die Eidgenössische Steuerverwaltung über die bewilligten Rückerstattungen;
+- e) die Geltendmachung der Rückleistungsansprüche und die Erhebung der verwaltungsrechtlichen Klage nach Artikel 58 Absätze 1 und 4 des Verrechnungssteuergesetzes (VStG).
+
+###### § 5 Veranlagungsbehörden für natürliche Personen
+
+<sup>1</sup> Die Veranlagungsbehörden für natürliche Personen prüfen und entscheiden über die Anträge auf ordentliche Rückerstattung.\*
+
+###### § 6\* …
+
+###### § 7 Rekursbehörde
+
+<sup>1</sup> Kantonale Rekursbehörde nach Artikel 35 Absatz 2 VStG ist das Kantonale Steuergericht[^2].
+
+# 2. Verrechnung und Barrückerstattung
+
+###### § 8 Öffentliche Bekanntmachung
+
+<sup>1</sup> Das Kantonale Steueramt sorgt für die öffentliche Bekanntmachung der Rückerstattungsmöglichkeit.\*
+
+###### § 9\* Verrechnung
+
+<sup>1</sup> Die zurückzuerstattende Verrechnungssteuer wird mit der direkten Staatssteuer jener Steuerperiode verrechnet, in welcher der verrechnungssteuerbelastete Ertrag fällig geworden ist.
+
+<sup>2</sup> Verbleibt nach der Verrechnung gemäss Absatz 1 ein Überschuss, wird er mit anderen verfallenen Steuerausständen verrechnet.
+
+###### § 10\* Barrückerstattung
+
+<sup>1</sup> Der nicht zur Verrechnung gelangende Betrag wird ausbezahlt.
+
+# 3. Rückerstattungsverfahren
+
+## 3.1. Ordentliche Rückerstattung
+
+###### § 11 Antrag
+
+<sup>1</sup> Der Anspruch auf Rückerstattung der Verrechnungssteuer ist mit einem besonderen Antrag geltend zu machen.
+
+<sup>2</sup> Als Antragsformular dient das Wertschriftenverzeichnis, das allen Steuerpflichtigen für die Steuererklärung im Doppel zugestellt wird.\*
+
+###### § 12 Eingabefrist
+
+<sup>1</sup> Die Eingabefrist für den Rückerstattungsantrag entspricht jener für die Steuererklärung, auch wenn der Antragsteller nicht steuerpflichtig ist.
+
+###### § 13 Fristerstreckung
+
+<sup>1</sup> Begehren um Verlängerung der Eingabefrist sind im Sinne von § 51[^3] der Vollzugsverordnung zum kantonalen Steuergesetz (StG) an die zuständige Amtsstelle zu richten. Die von dieser Stelle gewährte Fristerstreckung für die Abgabe der Steuererklärung gilt auch für den Rückerstattungsantrag, soweit die Verwirkungsfrist nach Artikel 32 VStG gewahrt bleibt.\*
+
+###### § 14\* …
+
+###### § 15 Ergänzung
+
+<sup>1</sup> Die Veranlagungsbehörde für natürliche Personen überprüft die Rückerstattungsanträge auf Vollständigkeit und formelle Richtigkeit.\*
+
+<sup>2</sup> Ungenügende Anträge sind zur Ergänzung innert 8 Tagen zurückzusenden.
+
+<sup>3</sup> Antragsteller, die während der Steuerperiode, in der die verrechnungssteuerbelastete Leistung fällig wurde, aus einem andern Kanton zugezogen sind, haben auf Verlangen eine Bescheinigung beizubringen, dass die Steuer am früheren Wohnort nicht vorzeitig verrechnet oder ausbezahlt wurde.\*
+
+###### § 16 Prüfung und Entscheid
+
+<sup>1</sup> Nach ihrer Vervollständigung prüft die zuständige Veranlagungsbehörde für natürliche Personen die Anträge und fällt nach Abschluss der Untersuchung einen Entscheid nach Artikel 52 VStG.\*
+
+<sup>2</sup> Der Entscheid über den Rückerstattungsantrag wird, sofern eine Veranlagungsverfügung nach § 148 StG ergeht, mit dieser verbunden und eröffnet.\*
+
+<sup>3</sup> Wird dem Rückerstattungsantrag nicht oder nicht in vollem Umfange entsprochen, ist der Entscheid zu begründen.
+
+###### § 17 Einsprache
+
+<sup>1</sup> Gegen den Entscheid kann innert 30 Tagen nach der Eröffnung bei der zuständigen Veranlagungsbehörde für natürliche Personen schriftlich Einsprache eingereicht werden.\*
+
+<sup>2</sup> Das Einspracheverfahren richtet sich nach §§ 149 ff. StG. Ist jedoch der Entscheid über den Rückerstattungsanspruch nicht mit einer Veranlagungsverfügung verbunden worden, so finden auf das Verfahren die Artikel 42 und 44 VStG sinngemäss Anwendung.\*
+
+<sup>3</sup> Die Veranlagungsbehörde für natürliche Personen überprüft die Einsprache und trifft einen Entscheid, der dem Einsprecher unter Hinweis auf das Beschwerderecht, gegebenenfalls mit dem Einspracheentscheid in Staatssteuersachen, eröffnet wird.\*
+
+###### § 18 Rekurs
+
+<sup>1</sup> Gegen den Einspracheentscheid kann innert 30 Tagen nach der Eröffnung beim Kantonalen Steuergericht schriftlich Rekurs erhoben werden.\*
+
+<sup>2</sup> Das Rekursverfahren richtet sich nach Artikel 54 VStG. Im übrigen finden §§ 160-164 StG sinngemäss Anwendung.\*
+
+###### § 19 Verwaltungsgerichtsbeschwerde
+
+<sup>1</sup> Der Entscheid des Kantonalen Steuergerichtes kann nach Artikel 56 VStG innert 30 Tagen nach der Eröffnung durch Verwaltungsgerichtsbeschwerde beim Bundesgericht angefochten werden.\*
+
+## 3.2. Vorzeitige Rückerstattung
+
+###### § 20\* Voraussetzungen
+
+<sup>1</sup> Wo wichtige Gründe vorliegen oder wo besondere Härten es rechtfertigen, kann nach Artikel 29 Absatz 3 VStG der Antrag auf Rückerstattung der Verrechnungssteuer vor Ablauf der Steuerperiode gestellt werden, in der die verrechnungssteuerbelastete Leistung fällig wurde.
+
+<sup>2</sup> Pro Steuerperiode kann in der Regel nur ein Antrag auf vorzeitige Rückerstattung eingereicht werden.
+
+###### § 21\* Verfahren
+
+<sup>1</sup> Der Antrag ist auf besonderem amtlichen Formular beim Kantonalen Steueramt einzureichen.
+
+<sup>2</sup> Auf den Entscheid des Kantonalen Steueramtes und auf das Rechtsmittelverfahren finden die §§ 16 Absatz 3, 17 Absätze 1 und 3 sowie 18 und 19 sinngemäss Anwendung.
+
+###### § 22\* Vollzug
+
+<sup>1</sup> Das Kantonale Steueramt verrechnet die vorzeitig zurückzuerstattende Verrechnungssteuer mit der direkten Staatssteuer gemäss Vorbezugsrechnung jener Steuerperiode, in der die verrechnungssteuerbelastete Leistung fällig geworden ist. Im Übrigen gelten die §§ 9 und 10 sinngemäss. Die zurückzuerstattende Verrechnungssteuer wird nur soweit ausbezahlt, als sie die voraussichtliche Staatssteuer übersteigt.
+
+<sup>2</sup> Wer eine vorzeitige Rückerstattung erlangt hat, ist verpflichtet, im Wertschriftenverzeichnis dieser Steuerperiode darauf hinzuweisen.
+
+# 4. Aktenaufbewahrung
+
+###### § 23 Aktensicherung
+
+<sup>1</sup> Die Rückerstattungsanträge, Beweismittel und Entscheide werden mit den kantonalen Steuerakten aufbewahrt.
+
+# 5. Abrechnung
+
+###### § 24\* Grundlagen
+
+<sup>1</sup> Das Kantonale Steueramt führt über die verfügten Verrechnungen und Barrückerstattungen gemeindeweise Listen, welche die Grundlage für die Abrechnung mit der Eidgenössischen Steuerverwaltung bilden.
+
+###### § 25\* Rechnungsstellung
+
+<sup>1</sup> Das Kantonale Steueramt stellt der Eidgenössischen Steuerverwaltung periodisch Rechnung im Sinne von Artikel 57 Absatz 1 VStG.
+
+# 6. Widerhandlungen
+
+###### § 26 Anzeigepflicht
+
+<sup>1</sup> Die Beamten und Angestellten des Staates und die Staatssteuerregisterführer sind verpflichtet, jede Widerhandlung im Rückerstattungsverfahren, von der sie Kenntnis erhalten, dem Kantonalen Steueramt anzuzeigen, welches die Anzeigen an die Eidgenössische Steuerverwaltung weiterleitet.\*
+
+###### § 27 Bussen
+
+<sup>1</sup> Das Kantonale Steueramt kann nach Artikel 67 Absatz 3 VStG für Ordnungswidrigkeiten Bussen bis zu 500 Franken verhängen.\*
+
+<sup>2</sup> Das Verfahren richtet sich nach § 195 StG.\*
+
+# 7. Schlussbestimmungen
+
+###### § 28 Genehmigungen a) durch den Bundesrat
+
+<sup>1</sup> Diese Verordnung unterliegt der Genehmigung durch den Bundesrat.
+
+###### § 29 b) durch den Kantonsrat
+
+<sup>1</sup> Die Kompetenzdelegationen in den §§ 1 und 2 unterliegen der Genehmigung durch den Kantonsrat.
+
+###### § 30 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Vollzugsverordnung vom 9. Mai 1944 zum Bundesratsbeschluss über die Verrechnungssteuer wird aufgehoben.
+
+###### § 31 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt rückwirkend auf den 1. Januar 1967 in Kraft.
+
+###### § 32\* Übergangsbestimmung zur Änderung 2000
+
+<sup>1</sup> Die Verrechnungssteuer, die auf steuerbaren Leistungen erhoben wird, die im Jahr 2000 fällig geworden sind, wird im Jahr 2001 zurückerstattet.
+
+<sup>2</sup> Die zurückzuerstattende Verrechnungssteuer wird in erster Linie mit verfallenen Steuerausständen verrechnet. Verbleibt nach der Verrechnung ein Überschuss, wird dieser ausbezahlt.
+
+<sup>3</sup> Für das Rückerstattungsverfahren gelten die §§ 11 - 19 dieser Verordnung.
+
+Vom Schweizerischen Bundesrat am 21. Juni 1967 genehmigt.
+
+Kompetenzdelegation vom Kantonsrat am 30. Mai 1967 genehmigt.
+
+Inkrafttreten am 1. Januar 1967.
+
+GS 84, 38
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 12.05.1967 | 01.01.1967 | Erlass | Erstfassung | GS 84, 38 |
+| 28.01.1986 | 01.01.1986 | § 1 Abs. 1, d) | geändert | - |
+| 28.01.1986 | 01.01.1986 | § 4 Abs. 2, a) | geändert | - |
+| 28.01.1986 | 01.01.1986 | § 5 Abs. 1 | geändert | - |
+| 28.01.1986 | 01.01.1986 | § 13 Abs. 1 | geändert | - |
+| 28.01.1986 | 01.01.1986 | § 17 Abs. 1 | geändert | - |
+| 28.01.1986 | 01.01.1986 | § 17 Abs. 2 | geändert | - |
+| 28.01.1986 | 01.01.1986 | § 18 Abs. 1 | geändert | - |
+| 28.01.1986 | 01.01.1986 | § 18 Abs. 2 | geändert | - |
+| 28.01.1986 | 01.01.1986 | § 19 Abs. 1 | geändert | - |
+| 28.01.1986 | 01.01.1986 | § 27 Abs. 2 | geändert | - |
+| 04.07.2000 | 01.01.2000 | § 1 Abs. 1, b) | geändert | - |
+| 04.07.2000 | 01.01.2001 | § 1 Abs. 1, c) | aufgehoben | - |
+| 04.07.2000 | 01.01.2001 | § 3 | totalrevidiert | - |
+| 04.07.2000 | 01.01.2001 | § 4 | Sachüberschrift geändert | - |
+| 04.07.2000 | 01.01.2001 | § 4 Abs. 1 | geändert | - |
+| 04.07.2000 | 01.01.2001 | § 4 Abs. 2 | geändert | - |
+| 04.07.2000 | 01.01.2001 | § 8 Abs. 1 | geändert | - |
+| 04.07.2000 | 01.01.2001 | § 9 | totalrevidiert | - |
+| 04.07.2000 | 01.01.2001 | § 10 | totalrevidiert | - |
+| 04.07.2000 | 01.01.2001 | § 14 | aufgehoben | - |
+| 04.07.2000 | 01.01.2001 | § 15 Abs. 3 | geändert | - |
+| 04.07.2000 | 01.01.2001 | § 17 Abs. 3 | geändert | - |
+| 04.07.2000 | 01.01.2001 | § 20 | totalrevidiert | - |
+| 04.07.2000 | 01.01.2001 | § 21 | totalrevidiert | - |
+| 04.07.2000 | 01.01.2001 | § 22 | totalrevidiert | - |
+| 04.07.2000 | 01.01.2001 | § 24 | totalrevidiert | - |
+| 04.07.2000 | 01.01.2001 | § 25 | totalrevidiert | - |
+| 04.07.2000 | 01.01.2001 | § 26 Abs. 1 | geändert | - |
+| 04.07.2000 | 01.01.2001 | § 27 Abs. 1 | geändert | - |
+| 04.07.2000 | 01.01.2001 | § 32 | eingefügt | - |
+| 11.01.2005 | 01.01.2006 | § 1 Abs. 1, e) | aufgehoben | - |
+| 11.01.2005 | 01.01.2006 | § 6 | aufgehoben | - |
+| 11.01.2005 | 01.01.2006 | § 11 Abs. 2 | geändert | - |
+| 11.01.2005 | 01.01.2006 | § 15 Abs. 1 | geändert | - |
+| 11.01.2005 | 01.01.2006 | § 16 Abs. 1 | geändert | - |
+| 11.01.2005 | 01.01.2006 | § 16 Abs. 2 | geändert | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.05.1967 | 01.01.1967 | Erstfassung | GS 84, 38 |
+| § 1 Abs. 1, b) | 04.07.2000 | 01.01.2000 | geändert | - |
+| § 1 Abs. 1, c) | 04.07.2000 | 01.01.2001 | aufgehoben | - |
+| § 1 Abs. 1, d) | 28.01.1986 | 01.01.1986 | geändert | - |
+| § 1 Abs. 1, e) | 11.01.2005 | 01.01.2006 | aufgehoben | - |
+| § 3 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 4 | 04.07.2000 | 01.01.2001 | Sachüberschrift geändert | - |
+| § 4 Abs. 1 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 4 Abs. 2 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 4 Abs. 2, a) | 28.01.1986 | 01.01.1986 | geändert | - |
+| § 5 Abs. 1 | 28.01.1986 | 01.01.1986 | geändert | - |
+| § 6 | 11.01.2005 | 01.01.2006 | aufgehoben | - |
+| § 8 Abs. 1 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 9 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 10 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 11 Abs. 2 | 11.01.2005 | 01.01.2006 | geändert | - |
+| § 13 Abs. 1 | 28.01.1986 | 01.01.1986 | geändert | - |
+| § 14 | 04.07.2000 | 01.01.2001 | aufgehoben | - |
+| § 15 Abs. 1 | 11.01.2005 | 01.01.2006 | geändert | - |
+| § 15 Abs. 3 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 16 Abs. 1 | 11.01.2005 | 01.01.2006 | geändert | - |
+| § 16 Abs. 2 | 11.01.2005 | 01.01.2006 | geändert | - |
+| § 17 Abs. 1 | 28.01.1986 | 01.01.1986 | geändert | - |
+| § 17 Abs. 2 | 28.01.1986 | 01.01.1986 | geändert | - |
+| § 17 Abs. 3 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 18 Abs. 1 | 28.01.1986 | 01.01.1986 | geändert | - |
+| § 18 Abs. 2 | 28.01.1986 | 01.01.1986 | geändert | - |
+| § 19 Abs. 1 | 28.01.1986 | 01.01.1986 | geändert | - |
+| § 20 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 21 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 22 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 24 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 25 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 26 Abs. 1 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 27 Abs. 1 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 27 Abs. 2 | 28.01.1986 | 01.01.1986 | geändert | - |
+| § 32 | 04.07.2000 | 01.01.2001 | eingefügt | - |
+
+[^1]: SR 642.21.
+[^2]: Fassung nach § 74 VV StG.
+[^3]: Paragraph geändert am 4. Juli 2000.
