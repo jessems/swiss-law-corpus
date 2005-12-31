@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Organisationsverordnung vom 7. März 2003 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (OV-VBS)"
 short: "OV-VBS"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verteidigung, Bevölkerungsschutz und Sport
 172.214.1
 
 (OV-VBS)
-vom 7. März 2003 (Stand am 28. Dezember 2004)
+vom 7. März 2003 (Stand am 13. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -83,7 +83,8 @@ in Zusammenarbeit mit dem EDA, in sicherheits- und verteidigungspolitischen Frag
 c.
 
 Es unterstützt das Eidgenössische Justiz- und Polizeidepartement und das
-Eidgenössische Finanzdepartement in Fragen der inneren Sicherheit und kooperiert dabei, in Absprache mit diesen, mit den Kantonen und Gemeinden.
+Eidgenössische Finanzdepartement in Fragen der inneren Sicherheit und
+kooperiert dabei, in Absprache mit diesen, mit den Kantonen und Gemeinden.
 
 d.
 
@@ -100,9 +101,9 @@ Art. 4
 
 Besondere Zuständigkeiten
 
-1 Das Departement nimmt die Aktionärsrechte des Bundes an der Beteiligungsge-
+1 Das Departement nimmt die Aktionärsrechte des Bundes an der Beteiligungs-
 
-sellschaft der Rüstungsunternehmen des Bundes wahr.
+gesellschaft der Rüstungsunternehmen des Bundes wahr.
 2 Es erlässt Vorschriften zur Wahrung der militärischen Geheimhaltung.3
 
 2. Kapitel:
@@ -151,7 +152,8 @@ Es sorgt für die Informations- und Dokumentationsbeschaffung, die Informationsp
 
 f.
 
-Es koordiniert das Bibliotheks-, Dokumentations- und Archivwesen im Departement und in der Armee.
+Es koordiniert das Bibliotheks-, Dokumentations- und Archivwesen im
+Departement und in der Armee.
 
 g.
 
@@ -181,7 +183,8 @@ Geschäfte folgende Funktionen wahr:
 a.
 
 Sie leitet aus den strategischen Zielen des Bundesrates und des Departementschefs oder der Departementschefin die entsprechenden sicherheitspolitischen Vorgaben zuhanden der Departementsführung ab und unterstützt
-den Departementschef oder die Departementschefin in der Steuerung der inhaltlichen Umsetzung dieser Vorgaben durch die Gruppen und Ämter des
+den Departementschef oder die Departementschefin in der Steuerung der
+inhaltlichen Umsetzung dieser Vorgaben durch die Gruppen und Ämter des
 Departements.
 
 b.
@@ -230,11 +233,13 @@ der Militärgerichte aus.
 
 b.
 
-Es berät und unterstützt die Angehörigen der Militärjustiz und sorgt für deren fachliche Aus- und Weiterbildung.
+Es berät und unterstützt die Angehörigen der Militärjustiz und sorgt für
+deren fachliche Aus- und Weiterbildung.
 
 c.
 
-Es sorgt für den gesetzeskonformen und ordnungsgemässen Verlauf der militärischen Strafverfahren.
+Es sorgt für den gesetzeskonformen und ordnungsgemässen Verlauf der
+militärischen Strafverfahren.
 
 d.
 
@@ -267,7 +272,8 @@ b.
 
 172.214.1
 
-Sie stellt die Weiterentwicklung der Armee im Hinblick auf zukünftige Anforderungen sicher.
+Sie stellt die Weiterentwicklung der Armee im Hinblick auf zukünftige
+Anforderungen sicher.
 
 3 Zur Verfolgung dieser Ziele nimmt sie folgende Funktionen wahr:
 
@@ -328,7 +334,8 @@ der Milizoffiziere.
 e.
 
 Heer:
-Es stellt die Grund- und Einsatzbereitschaft der unterstellten Formationen sicher.
+Es stellt die Grund- und Einsatzbereitschaft der unterstellten Formationen
+sicher.
 
 f.
 
@@ -385,7 +392,8 @@ dem militärischen Inventar ausscheidende Systeme, Material und Bauten.
 
 b.
 
-Sie unterstützt die Armee und das Departement bei der Planung, beim Betrieb und bei der Instandhaltung von Systemen, Material und Bauten.
+Sie unterstützt die Armee und das Departement bei der Planung, beim
+Betrieb und bei der Instandhaltung von Systemen, Material und Bauten.
 
 c.
 
@@ -424,13 +432,12 @@ b.9 Bundesamt für Waffensysteme, Fahrzeuge und Material:
 Es stellt die Vorevaluation, die Evaluation, die Beschaffung, die Einführung
 sowie den Verkauf und die Entsorgung im zugewiesenen Fachbereich sicher
 und bringt seine Kompetenzen für die Systemverantwortlichen in der Planungs-, Nutzungs- und Ausserdienststellungsphase ein.
-c.
-
-Bundesamt für Landestopografie (swisstopo):
+c.10 Bundesamt für Landestopografie (swisstopo):
 Es führt die geodätische und die topografische Landesvermessung, erstellt
-das Landeskartenwerk, übt die Oberleitung und Oberaufsicht für die amtliche Vermessung aus und erbringt kommerzielle Dienstleistungen in seinem
-Fachgebiet. Es koordiniert die Datenbedürfnisse der Bundesverwaltung im
-Bereich der geografischen Informationssysteme, indem es ein Kompetenzzentrum führt; dieses ist weisungsberechtigt.
+das Landeskartenwerk, übt die Oberleitung und Oberaufsicht für die amtliche Vermessung aus, stellt die geologische Landesaufnahme sicher und
+erbringt kommerzielle Dienstleistungen in seinem Fachgebiet. Es koordiniert
+die Datenbedürfnisse der Bundesverwaltung im Bereich der geografischen
+Informationssysteme, indem es ein Kompetenzzentrum führt; dieses ist weisungsberechtigt.
 
 7. Abschnitt: Bundesamt für Bevölkerungsschutz
 Art. 14
@@ -440,7 +447,8 @@ Bundesamt für Bevölkerungsschutz verfolgt entsprechend den politischen
 Vorgaben folgende Ziele:
 a.
 
-Es trägt in Zusammenarbeit mit den Kantonen und Gemeinden zu einem umfassenden Schutz der Bevölkerung, ihrer Lebensgrundlagen und der Kulturgüter vor den Auswirkungen von Katastrophen, Notlagen und bewaffneten Konflikten bei.
+Es trägt in Zusammenarbeit mit den Kantonen und Gemeinden zu einem
+umfassenden Schutz der Bevölkerung, ihrer Lebensgrundlagen und der Kulturgüter vor den Auswirkungen von Katastrophen, Notlagen und bewaffneten Konflikten bei.
 
 b.
 
@@ -452,6 +460,7 @@ bei.
 gende Funktionen wahr:
 
 9
+10
 
 a.
 
@@ -470,22 +479,22 @@ c.
 
 Es erarbeitet die Grundlagen für die Organisation und Verwaltung des Zivilschutzes, für die Ausbildung im Zivilschutz sowie für das Material und die
 Schutzbauten.
+Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
+Fassung gemäss Ziff. II 2 der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5441).
 
+7
+
+172.214.1
 d.
+
+Bundeskanzlei und eidgenössische Departemente
 
 Es überwacht den Vollzug der Bundesvorschriften über den Zivilschutz
 durch die Kantone und unterstützt sie bei der Ausbildung und beim Einsatz
 der Organisationen des Bevölkerungsschutzes.
 
-Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
-
-7
-
-172.214.1
-
-Bundeskanzlei und eidgenössische Departemente
-
-e.10 Es ermöglicht die Verbreitung von Informationen in ausserordentlichen
+e.11 Es ermöglicht die Verbreitung von Informationen in ausserordentlichen
 Lagen, indem es beim Ausfall der zivilen ordentlichen Mittel die nötigen
 technischen Infrastrukturen zur Verfügung stellt.
 
@@ -529,7 +538,7 @@ Art. 17
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Organisationsverordnung vom 13. Dezember 199911 für das Eidgenössische
+1 Die Organisationsverordnung vom 13. Dezember 199912 für das Eidgenössische
 
 Departement für Verteidigung, Bevölkerungsschutz und Sport wird aufgehoben.
 2 Die Änderung bisherigen Rechts findet sich im Anhang.
@@ -539,9 +548,8 @@ Art. 18
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-
-10
 11
+12
 
 8
 
@@ -555,10 +563,10 @@ Anhang
 (Art. 17 Abs.2)
 
 Änderung bisherigen Rechts
-Der Anhang RVOV12 wird wie folgt geändert:
+Der Anhang RVOV13 wird wie folgt geändert:
 ...
 
-12
+13
 
 SR 172.010.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
