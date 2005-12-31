@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050"
 title: "Bundesgesetz vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum (IGEG)"
 short: "IGEG"
 lang: "de"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20040201-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Eidgenössischen Instituts für Geistiges Eigentum
 172.010.31
 
 (IGEG)
-vom 24. März 1995 (Stand am 20. Januar 2004)
+vom 24. März 1995 (Stand am 13. Dezember 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64 und 85 Ziffer 1 der Bundesverfassung1,2
@@ -43,8 +43,9 @@ Aufgaben
 
 1 Das Institut erfüllt folgende Aufgaben:
 
-a.4 Es besorgt die Vorbereitung der Erlasse über die Erfindungspatente, das Design, das Urheberrecht und verwandte Schutzrechte, die Topographien von
-Halbleitererzeugnissen, die Marken und Herkunftsangaben, öffentlichen
+a.4 Es besorgt die Vorbereitung der Erlasse über die Erfindungspatente, das
+Design, das Urheberrecht und verwandte Schutzrechte, die Topographien
+von Halbleitererzeugnissen, die Marken und Herkunftsangaben, öffentlichen
 Wappen und anderen öffentlichen Kennzeichen sowie der übrigen Erlasse
 auf dem Gebiet des geistigen Eigentums, soweit nicht andere Verwaltungseinheiten des Bundes zuständig sind.
 b.
@@ -96,12 +97,12 @@ g.
 Es erbringt in seinem Zuständigkeitsbereich auf der Grundlage des Privatrechts Dienstleistungen; insbesondere informiert es über die immaterialgüterrechtlichen Schutzsysteme, über Schutztitel und über den Stand der
 Technik.
 
-2 Der Bundesrat kann dem Institut weitere Aufgaben zuweisen; die Artikel 13–15
+2 Der Bundesrat kann dem Institut weitere Aufgaben zuweisen; die Artikel 13 und
 
-sind anwendbar.
-3 Das Institut arbeitet mit der Europäischen Patentorganisation, mit andern interna-
+14 sind anwendbar.5
+3 Das Institut arbeitet mit der Europäischen Patentorganisation, mit andern inter-
 
-tionalen sowie mit in- und ausländischen Organisationen zusammen.
+nationalen sowie mit in- und ausländischen Organisationen zusammen.
 4 Es kann gegen Entgelt Dienstleistungen anderer Verwaltungseinheiten des Bundes
 
 in Anspruch nehmen.
@@ -137,20 +138,23 @@ ren Mitgliedern zusammen.
 2 Er genehmigt den Geschäftsbericht, die Jahresrechnung und den Voranschlag des
 
 Instituts.
-3 Er stellt dem Bundesrat Antrag auf Genehmigung der Gebührenordnung und bean-
 
-tragt ihm die vom Bund für gemeinwirtschaftliche Leistungen des Instituts zu erbringenden Abgeltungen.
-4 Er bestimmt die Zusammensetzung der Direktion.
+5
 
 2
+
+Fassung gemäss Ziff. I 1 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
+in Kraft seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
 
 Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum
 
 172.010.31
 
+3 Er stellt dem Bundesrat Antrag auf Genehmigung der Gebührenordnung.6
+4 Er bestimmt die Zusammensetzung der Direktion.
 5 Für das Honorar der Mitglieder des Institutsrates und die weiteren mit diesen
 
-Personen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20005 sinngemäss.6
+Personen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20007 sinngemäss.8
 Art. 5
 
 Direktor oder Direktorin
@@ -172,31 +176,35 @@ Art. 7
 
 Geschäftsführung
 
-1 Die Direktion ist für die Geschäftsführung des Instituts verantwortlich, soweit nicht
+1 Die Direktion ist für die Geschäftsführung des Instituts verantwortlich, soweit
 
-nach Artikel 4 oder Artikel 8 Absatz 3 ausdrücklich der Institutsrat zuständig ist.
+nicht nach Artikel 4 oder Artikel 8 Absatz 3 ausdrücklich der Institutsrat zuständig
+ist.
 2 Sie erstellt jährlich den Geschäftsbericht, die Jahresrechnung und den Voranschlag.
 
 Art. 8
 
 Personal
 
-1 Das Institut stellt sein Personal öffentlichrechtlich an; der Bundesrat erlässt die er-
+1 Das Institut stellt sein Personal öffentlichrechtlich an; der Bundesrat erlässt die
 
-forderlichen Vorschriften.
+erforderlichen Vorschriften.
 2 Bei der Anstellung des Personals besitzt das Institut umfassende Kompetenzen.
 3 Die
 
 Anstellungsbedingungen der Direktionsmitglieder werden vom Institutsrat
-festgelegt. Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20007
-gilt sinngemäss.8
+festgelegt. Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20009
+gilt sinngemäss.10
 
-5
 6
-
 7
 8
 
+9
+10
+
+Fassung gemäss Ziff. I 1 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
+in Kraft seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
 SR 172.220.1
 Eingefügt durch Ziff. I 1 des BG vom 20. Juni 2003 über die Entlöhnung und weitere
 Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe von
@@ -205,8 +213,8 @@ BBl 2002 7496 7514).
 SR 172.220.1
 Zweiter Satz eingefügt durch Ziff. I 1 des BG vom 20. Juni 2003 über die Entlöhnung und
 weitere Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe
-von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004 (AS 2004 297
-300; BBl 2002 7496 7514).
+von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004
+(AS 2004 297 300; BBl 2002 7496 7514).
 
 3
 
@@ -251,13 +259,12 @@ Darlehen zu Marktzinsen.
 
 3 Das Institut legt überschüssige Gelder beim Bund zu Marktzinsen an.
 
-Art. 12
+Art. 1211
 
 Betriebsmittel
 
 Die Betriebsmittel des Instituts setzen sich zusammen aus den Gebühren für seine
-hoheitliche Tätigkeit, den Entgelten für Dienstleistungen sowie den Abgeltungen für
-gemeinwirtschaftliche Leistungen.
+hoheitliche Tätigkeit sowie den Entgelten für Dienstleistungen.
 Art. 13
 
 Gebühren für hoheitliche Tätigkeit
@@ -266,14 +273,18 @@ Gebühren für hoheitliche Tätigkeit
 
 erhalten von immaterialgüterrechtlichen Schutztiteln, dem Führen und Auflegen von
 Registern, der Bewilligungserteilung und der Aufsicht über die Verwertungsgesellschaften sowie den gesetzlich vorgeschriebenen Publikationen.
-2 Die Gebühren sind so festzusetzen, dass sie zusammen mit den Entgelten und Ab-
+2 ...12
+3 Die Gebührenordnung des Instituts unterliegt der Genehmigung durch den Bundesrat.
 
-geltungen pro Schutzrechtsbereich im Vierjahresdurchschnitt kostendeckend sind.
-3 Die Gebührenordnung des Instituts unterliegt der Genehmigung durch den Bun-
-
-desrat.
+11
+12
 
 4
+
+Fassung gemäss Ziff. I 1 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
+in Kraft seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
+Aufgehoben durch Ziff. I 1 des BG vom 17. Juni 2005 über das Entlastungsprogramm
+2004, mit Wirkuhg seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
 
 Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum
 
@@ -285,11 +296,7 @@ Entgelte für Dienstleistungen
 
 Die Entgelte für Dienstleistungen des Instituts richten sich nach dem Markt; das
 Institut gibt die jeweils geltenden Ansätze bekannt.
-Art. 15
-
-Abgeltung für gemeinwirtschaftliche Leistungen
-
-Die vom Bund im Rahmen einer Vierjahresplanung bestellten gemeinwirtschaftlichen Leistungen nach Artikel 2 Absatz 1 Buchstaben a und c–f sowie Absatz 2 werden abgegolten.
+Art. 1513
 Art. 16
 
 Reserven
@@ -303,9 +310,11 @@ Art. 17
 
 Steuerfreiheit
 
-1 Das Institut ist von jeder Besteuerung durch Bund, Kantone oder Gemeinden be-
+1 Das
 
-freit.
+Institut ist von jeder Besteuerung durch Bund, Kantone oder Gemeinden
+befreit.
+
 2 Vorbehalten bleibt das Bundesrecht über:
 
 a.
@@ -331,25 +340,30 @@ den Bedingungen dem neuen Personalrecht nach Artikel 8 unterstellt.
 4 Gebühren und Entgelte, die vor dem Inkrafttreten des neuen Rechts fällig gewor-
 
 den sind, bestimmen sich nach altem Recht.
+
+13
+
+Aufgehoben durch Ziff. I 1 des BG vom 17. Juni 2005 über das Entlastungsprogramm
+2004 mit Wirkuhg seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
+
+5
+
+172.010.31
 Art. 19
+
+Organisation der Bundesverwaltung
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-5
-
-172.010.31
-
-Organisation der Bundesverwaltung
-
-Datum des Inkrafttretens:9
+Datum des Inkrafttretens:14
 für die Artikel 3 und 4 Absätze 1, 2 und 4: 15. November 1995,
 für die Artikel 4 Absatz 3 und 13 Absatz 3: 1. Januar 1997
 für alle übrigen Bestimmungen: 1. Januar 1996.
 
-9
+14
 
 6
 
@@ -361,7 +375,7 @@ Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum
 Anhang
 
 Änderungen bisherigen Rechts
-1. Das Verwaltungsorganisationsgesetz10 wird wie folgt geändert:
+1. Das Verwaltungsorganisationsgesetz15 wird wie folgt geändert:
 Art. 58 Abs. 1 Bst. C
 Streichen
 Bundesamt für geistiges Eigentum
@@ -370,7 +384,9 @@ Ufficio federale della proprietà intellettuale
 Art. 58 Abs. 1 Bst. E
 Ergänzen
 ...
-2. Das Markenschutzgesetz vom 28. August 199211 wird wie folgt geändert:
+
+2. Das Markenschutzgesetz vom 28. August 199216
+wird wie folgt geändert:
 Art. 10 Abs. 2 und 4
 2 ...
 4 Aufgehoben
@@ -383,15 +399,15 @@ Art. 40
 Aufgehoben
 Art. 41 Abs. 2
 ...
-Art. 43 Abs. 2
-Aufgehoben
-10
 
-11
+15
 
-[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989
-2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362 Art.
-1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1997 2022 Art. 63]
+16
+
+[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808,
+1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
+Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
+Art. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1997 2022 Art. 63]
 SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 7
@@ -400,10 +416,13 @@ SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Organisation der Bundesverwaltung
 
+Art. 43 Abs. 2
+Aufgehoben
 Art. 45 Abs. 2
 ...
-3. Das Bundesgesetz vom 30. März 190012 betreffend die gewerblichen Muster und
-Modelle wird wie folgt geändert:
+
+3. Das Bundesgesetz vom 30. März 190017 betreffend die gewerblichen
+Muster und Modelle wird wie folgt geändert:
 Art. 10 Abs. 1 und 2
 1 ...
 2 Aufgehoben
@@ -412,8 +431,9 @@ Art. 15 Abs. 2 Ziff. 2
 ...
 Art. 22 Abs. 2
 Aufgehoben
-4. Das Bundesgesetz vom 25. Juni 195413 betreffend die Erfindungspatente wird wie
-folgt geändert:
+
+4. Das Bundesgesetz vom 25. Juni 195418 betreffend die
+Erfindungspatente wird wie folgt geändert:
 Art. 41
 ...
 Art. 42–44
@@ -423,9 +443,8 @@ Streichen des Verweises (Art. 42 Abs. 3)
 Art. 49 Abs. 3 und 4, Art. 55a, Art. 59a Abs. 2, Art. 96 Abs. 1bis, Art. 97 Bst. c,
 Art. 98 Abs. 2, Art. 105 Abs. 2 und Art. 119
 Aufgehoben
-
-12
-13
+17
+18
 
 8
 
