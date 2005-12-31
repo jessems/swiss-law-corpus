@@ -4,8 +4,8 @@ sr: "172.220.111.310.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/46"
 title: "Ordonnance du DFF du 10 décembre 2001 sur les prêts hypothécaires octroyés au moyen de fonds de la PUBLICA (Ordonnance du DFF sur les prêts hypothécaires)"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/46/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-46-20050701-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/46/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-46-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -179,30 +179,35 @@ Intérêts
 
 d’intérêt pratiqués par la Banque cantonale bernoise pour les hypothèques de
 1er rang à taux variable, augmenté de 0,25 point.9
-3 Si le taux d’intérêt de référence est inférieur à 5,75 %, les taux des prêts en premier
+3 Les taux d’intérêt des prêts en premier rang correspondent au maximum au taux
 
-et en deuxième rangs lui sont inférieurs à raison de respectivement 0,5 et 0,25 point.
-Si le taux d’intérêt de référence est égal ou supérieur à 5,75 %, les taux des prêts en
-premier et en deuxième rangs lui sont inférieurs à raison de respectivement 0,75 et
-0,5 point.
-4 Les modifications des taux d’intérêt interviennent au début du mois et sont annon-
+d’intérêt de référence.10
+3bis Les taux d’intérêt des prêts en deuxième rang correspondent aux taux d’intérêt
 
-cées par l’AFF par écrit deux mois à l’avance.10
+des prêts en premier rang augmentés de 0,25 point.11
 8
 9
 10
+11
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 18 mai 2005, en vigueur depuis le
 1er juillet 2005 (RO 2005 2321).
 Nouvelle teneur selon le ch. I de l’O du DFF du 19 mai 2004 (RO 2004 2615).
-Nouvelle teneur selon le ch. I de l’O du DFF du 19 mai 2004 (RO 2004 2615).
+Nouvelle teneur selon le ch. I de l’O du DFF du 18 mai 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 2321).
+Introduit par le ch. I de l’O du DFF du 18 mai 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 2321).
 
 3
 
 172.220.111.310.3
-Art. 13
 
 Personnel fédéral
+
+4 Les modifications des taux d’intérêt interviennent au début du mois et sont annon-
+
+cées par l’AFF par écrit deux mois à l’avance.12
+Art. 13
 
 Amortissement
 
@@ -214,10 +219,10 @@ Amortissement
 peut, après l’amortissement du prêt en deuxième rang, exiger le remboursement d’au
 maximum 80 % du prêt en premier rang. Elle accorde à cet effet à l’emprunteur un
 délai minimum de 40 ans à compter de la date de la notification de sa décision.
-3 Si le réexamen du prêt visé à l’art. 10 révèle que la limite du prêt au sens de l’art.
-8, al. 1, est dépassée ou que les charges dues aux intérêts et aux amortissements
-dépassent 30 % du revenu brut annuel (art. 9, al. 2), l’AFF peut exiger des amortissements extraordinaires.
+3 Si le réexamen du prêt visé à l’art. 10 révèle que la limite du prêt au sens de
 
+l’art. 8, al. 1, est dépassée ou que les charges dues aux intérêts et aux amortissements
+dépassent 30 % du revenu brut annuel (art. 9, al. 2), l’AFF peut exiger des amortissements extraordinaires.
 Art. 14
 
 Paiement des intérêts et amortissements
@@ -258,17 +263,20 @@ de résiliation de six mois.
 l’objet de mesures d’exécution forcée qui mettent en danger le remboursement ou le
 paiement des intérêts du prêt, le prêteur peut résilier le prêt avec effet immédiat. Le
 prêt et les intérêts accumulés sont exigibles immédiatement.
-3 Dans les cas de rigueur sociale, l’AFF peut, sur demande dûment motivée, prolon-
-
-ger le délai de résiliation à l’échéance du délai.
+12
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du DFF du 19 mai 2004 (RO 2004 2615).
+
 Ordonnance du DFF sur les prêts hypothécaires
 
-Art. 17
-
 172.220.111.310.3
+
+3 Dans les cas de rigueur sociale, l’AFF peut, sur demande dûment motivée, prolon-
+
+ger le délai de résiliation à l’échéance du délai.
+Art. 17
 
 Remboursement en cas de résiliation
 
@@ -276,7 +284,7 @@ Remboursement en cas de résiliation
 2 Si le prêt n’est pas remboursé dans le délai prescrit, le taux d’intérêt applicable au
 
 prêt en premier rang à partir de l’échéance du délai de résiliation équivaut au taux
-inférieur de la fourchette des taux d’intérêt pratiqués par la Banque cantonale bernoise pour les hypothèques de 1er rang à taux variable, augmenté de 0,25 point.11 Le
+inférieur de la fourchette des taux d’intérêt pratiqués par la Banque cantonale bernoise pour les hypothèques de 1er rang à taux variable, augmenté de 0,25 point.13 Le
 taux d’intérêt applicable au prêt en deuxième rang est celui qu’applique la Banque
 cantonale bernoise pour les hypothèques en deuxième rang.
 Art. 18
@@ -293,7 +301,7 @@ cessation des rapports de travail.
 
 travail. Si le prêt n’est pas remboursé dans le délai prescrit, le taux d’intérêt applicable au prêt en premier rang équivaut au taux inférieur de la fourchette des taux
 d’intérêt pratiqués par la Banque cantonale bernoise pour les hypothèques de
-1er rang à taux variable, augmenté de 0,25 point.12 Le taux d’intérêt applicable au
+1er rang à taux variable, augmenté de 0,25 point.14 Le taux d’intérêt applicable au
 prêt en deuxième rang est celui qu’applique la Banque cantonale bernoise pour les
 hypothèques en deuxième rang.
 4 Dans les cas de rigueur sociale, l’AFF peut, sur demande dûment motivée, accor-
@@ -305,11 +313,11 @@ Décès de l’emprunteur
 
 En cas de décès de l’emprunteur, le prêt peut, sur demande de ceux-ci, être reporté
 sur les survivants de l’emprunteur qui occupent le logement grevé et qui ont droit à
-une rente de survivant de la PUBLICA13.
+une rente de survivant de la PUBLICA15.
 
-11
-12
 13
+14
+15
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 19 mai 2004 (RO 2004 2615).
 Nouvelle teneur de la phrase selon le ch. I de l’O du DFF du 19 mai 2004
@@ -334,11 +342,11 @@ dernière met à sa disposition pour qu’elle octroie des prêts à taux bonifi
 gère ces fonds en vertu de cette convention.
 2 Elle gère les prêts. Elle édicte, en accord avec la PUBLICA, les directives requises
 
-à cet effet et exécute la présente ordonnance.14
+à cet effet et exécute la présente ordonnance.16
 2bis Elle peut charger un tiers, externe à l’administration, de gérer les prêts, mais elle
 
 garde la compétence de rendre les décisions dans les cas de litiges en rapport avec
-les prêts.15
+les prêts.17
 3 Les dispositions générales de la procédure administrative fédérale sont applicables
 
 aux décisions de l’AFF.
@@ -354,12 +362,12 @@ hypothécaires de la Caisse fédérale d’assurance
 
 1 Les prêts octroyés en vertu de l’ordonnance du 28 juin 1989 concernant les prêts
 
-hypothécaires de la Caisse fédérale d’assurance16 (O sur les prêts hypothécaires de
+hypothécaires de la Caisse fédérale d’assurance18 (O sur les prêts hypothécaires de
 la CFA) seront repris avec la même répartition par rang et seront soumis aux dispositions de la présente ordonnance, mis à part les exceptions suivantes:
 
-14
-15
 16
+17
+18
 
 6
 
@@ -380,6 +388,7 @@ survivants de l’emprunteur que :
 1. si le droit des survivants aux prestations de la PUBLICA s’est éteint
 définitivement,
 2. si les survivants ont vendu le logement,
+3. si le logement n’est plus occupé par les survivants, ou
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 18 mai 2005, en vigueur depuis le
 1er juillet 2005 (RO 2005 2321).
@@ -389,33 +398,31 @@ Introduit par le ch. I de l’O du DFF du 18 mai 2005, en vigueur depuis le 1er 
 
 Ordonnance du DFF sur les prêts hypothécaires
 
-3.
 4.
 
 172.220.111.310.3
 
-si le logement n’est plus occupé par les survivants, ou
 si l’emprunteur ou ses survivants ont enfreint les obligations liées à
 l’octroi de prêts.
 
-2 ...17
+2 ...19
 3 Les prêts octroyés à des assurés volontaires ou au personnel des organisations affi-
 
 liées pourront être reconduits pendant un délai de trois ans au plus à compter de la
 date d’entrée en vigueur des dispositions de la présente ordonnance, pour autant
 qu’ils ne soient pas repris par les employeurs ou par les caisses de pensions de ceuxci. Au terme de ce délai, ces prêts prendront fin sans qu’il y ait résiliation. Pour le
 remboursement, les dispositions de l’art. 18, al. 3 et 4, seront applicables par analogie.
-Art. 2218
-Art. 2319
+Art. 2220
+Art. 2321
 
 Entrée en vigueur et durée de validité
 
 La présente ordonnance entre en vigueur le 1er janvier 2002 et reste valable jusqu’au
 31 décembre 2006.
 
-17
-18
 19
+20
+21
 
 Abrogé par le ch. I de l’O du DFF du 19 mai 2004 (RO 2004 2615).
 Abrogé par le ch. I de l’O du DFF du 19 mai 2004 (RO 2004 2615).
