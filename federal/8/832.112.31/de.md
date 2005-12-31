@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20050701-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ Krankenpflegeversicherung1
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 12. Juli 2005)
+vom 29. September 1995 (Stand am 17. Januar 2006)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Artikel 33, 38 Absatz 2, 44 Absatz 1 Buchstabe a, 54 Absätze 2–4,
-59a, 62, 65 Absatz 3, 71 Absatz 4, 75 sowie 77 Absatz 4 der Verordnung vom
-27. Juni 19952 über die Krankenversicherung (KVV),3
+59a, 62, 65 Absatz 3, 71 Absatz 4, 75, 77 Absatz 4 sowie 105 Absatz 1bis
+der Verordnung vom 27. Juni 19952 über die Krankenversicherung (KVV),3
 verordnet:
 
 1. Titel: Leistungen
@@ -52,8 +52,7 @@ Fassung gemäss Ziff. I der V des EDI vom 7. Okt. 2002, in Kraft seit 1. Jan. 20
 2
 SR 832.102
 3
-Fassung gemäss Ziff. I der V des EDI vom 18. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2436).
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2005 (AS 2006 21).
 4
 Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3088).
@@ -1204,7 +1203,14 @@ b.66 Ultraschallkontrollen
 
 2.
 
+c.
+
 In der Risikoschwangerschaft
+
+Pränatale Untersuchungen mittels
+Kardiotokographie
+
+d.68 Amniozentese, Chorionbiopsie
 
 – Weitere Konsultationen: Kontrolle
 von Gewicht, Blutdruck, Fundusstand, Urinstatus und Auskultation
@@ -1227,45 +1233,44 @@ durch Ärzte oder Ärztinnen erbracht
 werden, die über eine Zusatzausbildung
 für diese Untersuchungsmethode und
 über die nötige Erfahrung verfügen.
-
-c.
-
-Pränatale Untersuchungen mittels
-Kardiotokographie
-
 Bei entsprechender Indikation in der
 Risikoschwangerschaft.
-
-d.
-
-Amniozentese, Chorionbiopsie
-
 Nach einem umfassenden Aufklärungsund Beratungsgespräch, das dokumentiert werden muss, in den folgenden
 Fällen:
 – Bei Schwangeren ab 35 Jahren.
 – Bei jüngeren Schwangeren mit einem
 vergleichbaren Risiko.
-
-e.
-
-Kontrolle post-partum eine Untersuchung
-
-Zwischen sechster und zehnter postpartum-Woche: Zwischenanamnese,
-klinische und gynäkologische Untersuchung inkl. Beratung.
+Laboranalysen gemäss Analysenliste
+(AL)
 
 66
 67
+68
 
 Fassung gemäss Ziff. I der V des EDI vom 26. April 1996 (AS 1996 1496).
 Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2150).
+Fassung gemäss Ziff. I der V des EDI vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2006 23).
 
 19
 
 832.112.31
-Art. 14
 
 Krankenversicherung
+
+Massnahme
+
+Voraussetzung
+
+e.
+
+Zwischen sechster und zehnter postpartum-Woche: Zwischenanamnese,
+klinische und gynäkologische Untersuchung inkl. Beratung.
+
+Kontrolle post-partum eine Untersuchung
+
+Art. 14
 
 Geburtsvorbereitung
 
@@ -1274,7 +1279,7 @@ Art. 15
 
 Stillberatung
 
-1 Die Stillberatung (Art. 29 Abs. 2 Bst. c KVG68) wird von der Versicherung über-
+1 Die Stillberatung (Art. 29 Abs. 2 Bst. c KVG69) wird von der Versicherung über-
 
 nommen, wenn sie durch Hebammen oder durch speziell in Stillberatung ausgebildete Krankenschwestern oder Krankenpfleger durchgeführt wird.
 2 Die Übernahme beschränkt sich auf drei Sitzungen.
@@ -1308,28 +1313,27 @@ pflege nach Artikel 7 Absatz 2 erbringen. Die Leistungen sind nach der Entbindun
 zu Hause, nach der ambulanten Geburt und nach der vorzeitigen Entlassung aus dem
 Spital oder aus der Einrichtung der teilstationären Krankenpflege durchzuführen.
 
-5. Kapitel: Zahnärztliche Behandlungen
-Art. 17
-
-Erkrankungen des Kausystems
-
-Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die
-durch eine der folgenden schweren, nicht vermeidbaren Erkrankungen des Kausystems bedingt sind (Art. 31 Abs. 1 Bst. a KVG69). Voraussetzung ist, dass das Lei-
-
-68
 69
 
 20
 
-SR 832.10
 SR 832.10
 
 Krankenpflege-Leistungsverordnung
 
 832.112.31
 
-den Krankheitswert erreicht; die Behandlung ist nur so weit von der Versicherung zu
+5. Kapitel: Zahnärztliche Behandlungen
+Art. 17
+
+Erkrankungen des Kausystems
+
+Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die
+durch eine der folgenden schweren, nicht vermeidbaren Erkrankungen des Kausystems bedingt sind (Art. 31 Abs. 1 Bst. a KVG70). Voraussetzung ist, dass das Leiden Krankheitswert erreicht; die Behandlung ist nur so weit von der Versicherung zu
 übernehmen, wie es der Krankheitswert des Leidens notwendig macht:
+
+70
+
 a.
 
 Erkrankungen der Zähne:
@@ -1372,30 +1376,23 @@ Dysgnathien, die zu folgenden Störungen mit Krankheitswert führen:
 2. Schwere Störungen des Schluckens,
 3. Schwere Schädel-Gesichts-Asymmetrien.
 
-Art. 18
-
-Allgemeinerkrankungen70
-
-1 Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die
-
-durch eine der folgenden schweren Allgemeinerkrankungen oder ihre Folgen
-bedingt und zur Behandlung des Leidens notwendig sind (Art. 31 Abs. 1 Bst. b
-KVG71):
-
-70
-71
-
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2923).
 SR 832.10
 
 21
 
 832.112.31
+Art. 18
 
 Krankenversicherung
 
-a.72 Erkrankungen des Blutsystems:
+Allgemeinerkrankungen71
+
+1 Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die
+
+durch eine der folgenden schweren Allgemeinerkrankungen oder ihre Folgen
+bedingt und zur Behandlung des Leidens notwendig sind (Art. 31 Abs. 1 Bst. b
+KVG72):
+a.73 Erkrankungen des Blutsystems:
 1. Neutropenie, Agranulozytose,
 2. Schwere aplastische Anämie,
 3. Leukämien,
@@ -1426,28 +1423,40 @@ Speicheldrüsenerkrankungen;
 
 e.
 
-...73
+...74
 
 2 Die Versicherung übernimmt die Kosten der in Absatz 1 aufgeführten Leistungen
 
 nur auf vorgängige besondere Gutsprache des Versicherers und mit ausdrücklicher
-Bewilligung des Vertrauensarztes oder der Vertrauensärztin.74
-Art. 1975
+Bewilligung des Vertrauensarztes oder der Vertrauensärztin.75
+
+71
+72
+73
+74
+75
+
+22
+
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 2923).
+SR 832.10
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 2923).
+Aufgehoben durch Ziff. I der V des EDI vom 9. Juli 1998 (AS 1998 2923).
+Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
+
+Krankenpflege-Leistungsverordnung
+
+Art. 1976
+
+832.112.31
 
 Allgemeinerkrankungen; Zahnherdbehandlung
 
 Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die zur
 Unterstützung und Sicherstellung der ärztlichen Behandlungen notwendig sind
-(Art. 31 Abs. 1 Bst. c KVG76):
-
-72
-73
-74
-75
-76
-
-22
-
+(Art. 31 Abs. 1 Bst. c KVG77):
 a.
 
 bei Herzklappenersatz, Gefässprothesenimplantation, kraniellen Shuntoperationen;
@@ -1455,16 +1464,6 @@ bei Herzklappenersatz, Gefässprothesenimplantation, kraniellen Shuntoperationen
 b.
 
 bei Eingriffen mit nachfolgender langdauernder Immunsuppression;
-
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2923).
-Aufgehoben durch Ziff. I der V des EDI vom 9. Juli 1998 (AS 1998 2923).
-Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2923).
-SR 832.10
-
-Krankenpflege-Leistungsverordnung
 
 c.
 
@@ -1474,22 +1473,20 @@ d.
 
 bei Endokarditis.
 
-Art. 19a77
-
-832.112.31
+Art. 19a78
 
 Geburtsgebrechen
 
 1 Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die
 
-durch ein Geburtsgebrechen nach Absatz 2 bedingt sind, wenn:78
+durch ein Geburtsgebrechen nach Absatz 2 bedingt sind, wenn:79
 a.
 
 die Behandlungen nach dem 20. Lebensjahr notwendig sind;
 
 b.
 
-die Behandlungen vor dem 20. Lebensjahr bei einer nach dem KVG79, nicht
+die Behandlungen vor dem 20. Lebensjahr bei einer nach dem KVG80, nicht
 aber bei der eidgenössischen Invalidenversicherung (IV) versicherten Person
 notwendig sind.
 
@@ -1536,23 +1533,19 @@ Angeborene Wirbelmissbildungen (hochgradige Keilwirbel, Blockwirbel
 wie Klippel-Feil, aplastische Wirbel und hochgradig dysplastische Wirbel);
 
 10. Arthromyodysplasia congenita (Arthrogryposis);
-11. Dystrophia musculorum progressiva und andere congenitale Myopathien;
-12. Myositis ossificans progressiva congenita;
-13. Cheilo-gnatho-palatoschisis (Lippen-, Kiefer-, Gaumenspalte);
-14. Mediane, schräge und quere Gesichtsspalten;
-15. Angeborene Nasen- und Lippenfistel;
-16.80Proboscis lateralis;
+76
 77
 78
 79
 80
 
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 2923).
+SR 832.10
 Eingefügt durch Ziff. I der V des EDI vom 13. Dez. 1996 (AS 1997 564).
 Fassung gemäss Ziff. I der V des EDI vom 4. Juli 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2697).
 SR 832.10
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1998
-(AS 1998 2923).
 
 23
 
@@ -1560,7 +1553,13 @@ Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 19
 
 Krankenversicherung
 
-17.81Angeborene Dysplasien der Zähne, sofern mindestens zwölf Zähne der zweiten Dentition nach Durchbruch hochgradig befallen sind und sofern bei diesen eine definitive Versorgung mittels zirkulärer Umfassungen voraussehbar
+11. Dystrophia musculorum progressiva und andere congenitale Myopathien;
+12. Myositis ossificans progressiva congenita;
+13. Cheilo-gnatho-palatoschisis (Lippen-, Kiefer-, Gaumenspalte);
+14. Mediane, schräge und quere Gesichtsspalten;
+15. Angeborene Nasen- und Lippenfistel;
+16.81Proboscis lateralis;
+17.82Angeborene Dysplasien der Zähne, sofern mindestens zwölf Zähne der zweiten Dentition nach Durchbruch hochgradig befallen sind und sofern bei diesen eine definitive Versorgung mittels zirkulärer Umfassungen voraussehbar
 ist;
 18. Anodontia totalis congenita oder Anodontia partialis congenita bei Nichtanlage von mindestens zwei nebeneinander liegenden bleibenden Zähnen
 oder vier bleibenden Zähnen pro Kiefer, exklusive Weisheitszähne;
@@ -1579,30 +1578,36 @@ und weniger bei Kombination mit einem Winkel ANB von mindestens
 7 Grad) ergibt;
 22. Prognathia inferior congenita, sofern:
 – die kephalometrische Beurteilung eine Diskrepanz der sagittalen Kieferbasenregulation mit einem Winkel ANB von mindestens –1 Grad
-ergibt und sich mindestens zwei Antagonistenpaare der zweiten Dentition in frontaler Kopf- oder Kreuzbissrelation befinden oder
-– eine Diskrepanz von +1 Grad und weniger bei Kombination mit einem
-Kieferbasenwinkel von mindestens 37 Grad und mehr respektive von
-15 Grad und weniger vorliegt;
-23. Epulis des Neugeborenen;
-24. Choanalatresie;
-25. Glossoschisis;
 81
+82
 
 24
 
 Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1998
 (AS 1998 2923).
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1998
+(AS 1998 2923).
 
 Krankenpflege-Leistungsverordnung
 
+–
+
 832.112.31
 
+ergibt und sich mindestens zwei Antagonistenpaare der zweiten Dentition in frontaler Kopf- oder Kreuzbissrelation befinden oder
+eine Diskrepanz von +1 Grad und weniger bei Kombination mit einem
+Kieferbasenwinkel von mindestens 37 Grad und mehr respektive von
+15 Grad und weniger vorliegt;
+
+23. Epulis des Neugeborenen;
+24. Choanalatresie;
+25. Glossoschisis;
 26. Makro- und Microglossia congenita, sofern Operation der Zunge notwendig
 ist;
 27. Angeborene Zungenzysten und -tumoren;
-28.82 Angeborene Speicheldrüsen- und Speichelgangaffektionen (Fisteln, Stenosen, Zysten, Tumoren, Ektasien und Hypo- oder Aplasien sämtlicher grossen
+28.83 Angeborene Speicheldrüsen- und Speichelgangaffektionen (Fisteln, Stenosen, Zysten, Tumoren, Ektasien und Hypo- oder Aplasien sämtlicher grossen
 Speicheldrüsen);
-28a.83 Kongenitale Retention oder Ankylose von Zähnen, sofern mehrere Molaren oder mindestens zwei nebeneinander liegende Zähne im Bereich der
+28a.84 Kongenitale Retention oder Ankylose von Zähnen, sofern mehrere Molaren oder mindestens zwei nebeneinander liegende Zähne im Bereich der
 Prämolaren und Molaren (exklusive Weisheitszähne) der zweiten Dentition
 betroffen sind; fehlende Anlagen (exklusive Weisheitszähne) sind retinierten
 und ankylosierten Zähnen gleichgestellt.
@@ -1619,15 +1624,8 @@ Ataxie, Leukodystrophien und progrediente Erkrankungen der grauen Substanz, spin
 36. Angeborene Epilepsie;
 37. Angeborene cerebrale Lähmungen (spastisch, athetotisch, ataktisch);
 38. Kongenitale Paralysen und Paresen;
-39. Ptosis palpebrae congenita;
-40. Aplasie der Tränenwege;
-41. Anophtalmus;
-42. Angeborene Tumoren der Augenhöhle;
-43. Atresia auris congenita inklusive Anotie und Microtie;
-44. Angeborene Missbildungen des Ohrmuschelskelettes;
-
-82
 83
+84
 
 Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2001
 (AS 2001 2150).
@@ -1640,6 +1638,12 @@ Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2001 (AS 2001 2150
 
 Krankenversicherung
 
+39. Ptosis palpebrae congenita;
+40. Aplasie der Tränenwege;
+41. Anophtalmus;
+42. Angeborene Tumoren der Augenhöhle;
+43. Atresia auris congenita inklusive Anotie und Microtie;
+44. Angeborene Missbildungen des Ohrmuschelskelettes;
 45. Angeborene Störungen des Mucopolysaccharid- und Glycoproteinstoffwechsels (wie Morbus Pfaundler-Hurler, Morbus Morquio);
 46. Angeborene Störungen des Knochen-Stoffwechsels (wie Hypophosphatasie,
 progressive diaphysäre Dysplasie Camurati-Engelmann, Osteodystrophia
@@ -1669,36 +1673,25 @@ welche die Versicherung eine Vergütung zu leisten hat, sind im Anhang 2 nach Pr
 
 nicht aufgeführt. Ihre Vergütung wird mit der entsprechenden Behandlung in den
 Tarifverträgen geregelt.
-3 Die Mittel- und Gegenstände-Liste wird in der Amtlichen Sammlung des Bundes-
-
-rechts (AS) und in der Systematischen Sammlung des Bundesrechts (SR) nicht
-veröffentlicht. Sie wird in der Regel jährlich herausgegeben84.85
-
-84
-
-85
 
 26
 
-Die Mittel- und Gegenstände-Liste kann beim Bundesamt für Bauten und Logistik (BBL),
-Verkauf Bundespublikationen, 3003 Bern, bestellt und beim Bundesamt für Gesundheit,
-Kranken- und Unfallversicherung, 3003 Bern oder unter der Internetadresse
-http://www.bag.admin.ch/kv/gesetze/d/index.htm eingesehen werden.
-Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5401).
-
 Krankenpflege-Leistungsverordnung
 
-Art. 21
-
 832.112.31
+
+3 Die Mittel- und Gegenständeliste wird in der Amtlichen Sammlung des Bundes-
+
+rechts (AS) und in der Systematischen Sammlung des Bundesrechts (SR) nicht
+veröffentlicht. Sie wird in der Regel jährlich herausgegeben85.86
+Art. 21
 
 Anmeldung
 
 Vorschläge für die Aufnahme von neuen Mitteln und Gegenständen in die Liste
-sowie für den Umfang der Vergütung sind beim BAG86 einzureichen. Das BAG
+sowie für den Umfang der Vergütung sind beim BAG87 einzureichen. Das BAG
 prüft den Vorschlag und unterbreitet ihn der Eidgenössischen Kommission für Mittel
-und Gegenstände.87
+und Gegenstände.88
 Art. 22
 
 Limitierungen
@@ -1728,13 +1721,20 @@ und durch andere Patienten und Patientinnen wieder verwendbare Mittel und Gegens
 4 Die Versicherung übernimmt die Kosten nach Anhang 2 nur für Mittel und Gegen-
 
 stände in gebrauchsfertigem Zustand. Bei Mitteln und Gegenständen, die durch Kauf
-erworben werden, kann in der Liste eine Vergütung an die Kosten für die notwendige Anpassung und den Unterhalt vorgesehen werden. Bei Miete sind Unterhaltsund Anpassungskosten im Mietpreis inbegriffen.
+erworben werden, kann in der Liste eine Vergütung an die Kosten für die notwen85
 
 86
-
 87
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+88
+
+Die Mittel- und Gegenständeliste kann beim Bundesamt für Bauten und Logistik (BBL),
+Verkauf Bundespublikationen, 3003 Bern, bestellt und beim Bundesamt für Gesundheit,
+Kranken- und Unfallversicherung, 3003 Bern oder unter der Internetadresse
+http://www.bag.admin.ch/kv/gesetze/d/index.htm eingesehen werden.
+Fassung gemäss Ziff. I der V des EDI vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2006 23).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 Fassung des Satzes gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit
@@ -1745,6 +1745,8 @@ Fassung des Satzes gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit
 832.112.31
 
 Krankenversicherung
+
+dige Anpassung und den Unterhalt vorgesehen werden. Bei Miete sind Unterhaltsund Anpassungskosten im Mietpreis inbegriffen.
 
 7. Kapitel:
 Beitrag an die Kosten von Badekuren sowie an Transport-und
@@ -1777,12 +1779,12 @@ Die Versicherung übernimmt für Rettungen in der Schweiz 50 Prozent der Rettung
 8. Kapitel: Analysen und Arzneimittel
 1. Abschnitt: Analysenliste
 Art. 28
-1 Die in Artikel 52 Absatz 1 Buchstabe a Ziffer 1 KVG88 vorgesehene Liste gehört
+1 Die in Artikel 52 Absatz 1 Buchstabe a Ziffer 1 KVG89 vorgesehene Liste gehört
 
-unter dem Titel Analysenliste (abgekürzt «AL») als Anhang 3 zu dieser Verordnung.89
+unter dem Titel Analysenliste (abgekürzt «AL») als Anhang 3 zu dieser Verordnung.90
 
-88
 89
+90
 
 28
 
@@ -1797,34 +1799,33 @@ Krankenpflege-Leistungsverordnung
 2 Die Analysenliste wird in der Amtlichen Sammlung des Bundesrechts (AS) und in
 
 der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht. Sie wird
-in der Regel jährlich herausgegeben90.91
+in der Regel jährlich herausgegeben91.92
 
 2. Abschnitt: Arzneimittelliste mit Tarif
-Art. 2992
-1 Die Liste nach Artikel 52 Absatz 1 Buchstabe a Ziffer 2 KVG93 gehört unter dem
+Art. 2993
+1 Die Liste nach Artikel 52 Absatz 1 Buchstabe a Ziffer 2 KVG94 gehört unter dem
 
 Titel Arzneimittelliste mit Tarif (abgekürzt «ALT») als Anhang 4 zu dieser Verordnung.
 2 Die Arzneimittelliste mit Tarif wird in der AS und in der SR des Bundesrechts
 
 nicht veröffentlicht. Sie wird in der Regel jährlich herausgegeben und kann beim
 Bundesamt für Bauten und Logistik, Vertrieb Publikationen, CH-3003 Bern, bestellt
-werden.94
+werden.95
 
 3. Abschnitt: Spezialitätenliste
 Art. 30
 
 Grundsatz
 
-1 Ein Arzneimittel wird in die Spezialitätenliste aufgenommen, wenn:95
+1 Ein Arzneimittel wird in die Spezialitätenliste aufgenommen, wenn:96
 
-a.96 seine Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit nachgewiesen
+a.97 seine Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit nachgewiesen
 sind;
-b.97 die Zulassung des Schweizerischen Heilmittelinstituts (Swissmedic) vorliegt.
-2 ... 98
-
-90
+b.98 die Zulassung des Schweizerischen Heilmittelinstituts (Swissmedic) vorliegt.
+2 ... 99
 
 91
+
 92
 93
 94
@@ -1832,6 +1833,7 @@ b.97 die Zulassung des Schweizerischen Heilmittelinstituts (Swissmedic) vorliegt
 96
 97
 98
+99
 
 Die Analysenliste kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf
 Bundespublikationen, 3003 Bern, bestellt und beim Bundesamt für Gesundheit,
@@ -1853,7 +1855,7 @@ Aufgehoben durch Ziff. II 2 der V des EDI vom 26. Okt. 2001 (AS 2001 3397).
 29
 
 832.112.31
-Art. 30a99
+Art. 30a100
 
 Krankenversicherung
 
@@ -1897,7 +1899,7 @@ Mehreinnahmen nach Artikel 67 Absatz 2ter KVV an die gemeinsame Einrichtung zu b
 
 die definitive Fachinformation mit Angabe allfälliger Änderungen und der definitive
 Zielpreis für die Europäische Gemeinschaft nachzureichen.
-Art. 31100
+Art. 31101
 
 Aufnahmeverfahren
 
@@ -1929,9 +1931,9 @@ unzweckmässig für die soziale Krankenversicherung.
 
 3 Folgende Gesuche werden der Kommission nicht unterbreitet:
 
-99
 100
 101
+102
 
 30
 
@@ -1942,7 +1944,7 @@ vergleichbare galenische Form, die bereits in der Spezialitätenliste ist;
 
 b.
 
-Arzneimittel, die gemäss Artikel 12 des Heilmittelgesetzes vom 15. Dezember 2000101 bei der Swissmedic zweitangemeldet wurden, wenn das Originalpräparat bereits in der Spezialitätenliste ist;
+Arzneimittel, die gemäss Artikel 12 des Heilmittelgesetzes vom 15. Dezember 2000102 bei der Swissmedic zweitangemeldet wurden, wenn das Originalpräparat bereits in der Spezialitätenliste ist;
 
 Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
 Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
@@ -1958,14 +1960,14 @@ Co-Marketing-Arzneimittel, wenn das Basispräparat bereits in der Spezialitäten
 
 4 Hat die Swissmedic die Durchführung eines beschleunigten Zulassungsverfahrens
 
-gemäss Artikel 5 der Arzneimittelverordnung vom 17. Oktober 2001102 bewilligt,
+gemäss Artikel 5 der Arzneimittelverordnung vom 17. Oktober 2001103 bewilligt,
 führt das BAG ein beschleunigtes Aufnahmeverfahren durch. Im beschleunigten
 Aufnahmeverfahren kann ein Gesuch bis spätestens 20 Tage vor der Sitzung der
 Kommission, an der es behandelt werden soll, eingereicht werden.
 5 Liegt die Zulassungsbescheinigung vor und beantragt die Kommission die Auf-
 
 nahme, verfügt das BAG diese in der Regel innert 30 Tagen.
-Art. 31a103
+Art. 31a104
 
 Aufnahme
 
@@ -1978,16 +1980,16 @@ die Preise in allen Vergleichsländern gemäss Artikel 35;
 b.
 
 Angaben zur Menge der seit der Aufnahme verkauften Packungen, bestätigt
-von der gemäss Obligationenrecht104 gewählten Revisionsstelle des für den
+von der gemäss Obligationenrecht105 gewählten Revisionsstelle des für den
 Vertrieb zuständigen Unternehmens oder von einer durch das BAG anerkannten Treuhandstelle.
 
-Art. 32105
+Art. 32106
 
 Wirksamkeit
 
 Das BAG stützt sich für die Beurteilung der Wirksamkeit auf die Unterlagen, die für
 die Registrierung durch die Swissmedic massgebend waren. Es kann weitere Unterlagen verlangen.
-Art. 33106
+Art. 33107
 
 Zweckmässigkeit
 
@@ -2000,13 +2002,13 @@ Verwendung beurteilt.
 2 Das BAG stützt sich für die Beurteilung der Zweckmässigkeit auf die Unterlagen,
 
 die für die Zulassung durch die Swissmedic massgebend waren. Es kann weitere
-Unterlagen verlangen.107
+Unterlagen verlangen.108
 
-102
 103
 104
 105
 106
+107
 
 SR 812.212.21
 Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
@@ -2014,7 +2016,7 @@ SR 220
 Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
 Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3088).
-107 Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
+108 Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
 
 31
 
@@ -2047,9 +2049,9 @@ d.
 
 bei einem Arzneimittel im Sinne von Artikel 31 Absatz 2 Buchstaben a
 und b ein Innovationszuschlag für die Dauer von höchstens 15 Jahren; in
-diesem Zuschlag sind die Kosten für Forschung und Entwicklung angemessen zu berücksichtigen.108
+diesem Zuschlag sind die Kosten für Forschung und Entwicklung angemessen zu berücksichtigen.109
 
-Art. 35109
+Art. 35110
 
 Preisvergleich mit dem Ausland
 
@@ -2067,7 +2069,7 @@ men, welches das Arzneimittel vertreibt, mitgeteilt. Das Unternehmen ermittelt i
 aufgrund von Regelungen von Behörden oder Verbänden und lässt ihn von einer
 Behörde oder einem Verband bestätigen. Er wird gestützt auf einen vom BAG
 ermittelten durchschnittlichen Wechselkurs über sechs Monate in Schweizer Franken umgerechnet.
-Art. 35a110
+Art. 35a111
 
 Vertriebsanteil
 
@@ -2075,9 +2077,9 @@ Vertriebsanteil
 
 verschreibungspflichtig sind, setzt sich zusammen aus einem im Verhältnis zur Höhe
 
-108
 109
 110
+111
 
 32
 
@@ -2091,7 +2093,7 @@ Krankenpflege-Leistungsverordnung
 832.112.31
 
 des Fabrikabgabepreises bemessenen Zuschlag (preisbezogener Zuschlag) und
-einem Zuschlag je Packung.111
+einem Zuschlag je Packung.112
 2 Der
 
 preisbezogene Zuschlag gemäss Absatz 1 berücksichtigt insbesondere die
@@ -2104,14 +2106,14 @@ und Personalkosten. Er kann nach der Höhe des Fabrikabgabepreises abgestuft wer
 
 nicht verschreibungspflichtig sind, besteht aus einem im Verhältnis zur Höhe des
 Fabrikabgabepreises bemessenen Zuschlag (preisbezogener Zuschlag). Dieser
-berücksichtigt alle Kosten, die mit dem Vertriebsanteil abgegolten werden.112
+berücksichtigt alle Kosten, die mit dem Vertriebsanteil abgegolten werden.113
 5 Das
 
 BAG kann den Vertriebsanteil je nach Leistungserbringer und Abgabekategorie unterschiedlich bemessen. Zudem kann es besondere Vertriebsverhältnisse
 berücksichtigen. Es hört die vom Vertrieb betroffenen Verbände an, bevor es den
-Vertriebsanteil festsetzt.113
+Vertriebsanteil festsetzt.114
 
-Art. 35b114
+Art. 35b115
 
 Überprüfung innert 24 Monaten nach der Aufnahme
 
@@ -2140,18 +2142,18 @@ danach wird diese Preisdifferenz multipliziert mit der Anzahl der seit der
 Aufnahme bis zur Preissenkung verkauften Packungen.
 
 6 Das BAG verfügt die Höhe der Mehreinnahmen und die Frist, innert der sie der
-gemeinsamen Einrichtung gemäss KVG115 zu bezahlen sind.
+gemeinsamen Einrichtung gemäss KVG116 zu bezahlen sind.
 
-111
 112
 113
+114
 
 Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
 Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
 Fassung gemäss Ziff. I der V des EDI vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5283).
-114 Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
-115 SR 832.10
+115 Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
+116 SR 832.10
 
 33
 
@@ -2180,17 +2182,17 @@ Art. 37
 1 Arzneimittel werden nach Ablauf des Patentschutzes, jedoch spätestens 15 Jahre
 
 nach ihrer Aufnahme in die Spezialitätenliste durch das BAG daraufhin überprüft,
-ob sie die Voraussetzungen nach den Artikeln 32–35a noch erfüllen. Verfahrenspatente werden bei der Überprüfung nicht berücksichtigt.116
+ob sie die Voraussetzungen nach den Artikeln 32–35a noch erfüllen. Verfahrenspatente werden bei der Überprüfung nicht berücksichtigt.117
 2 Ergibt die Überprüfung, dass der Preis zu hoch ist, verfügt das BAG eine Preissen-
 
 kung.
 3 Arzneimittel, die gleichzeitig in die Spezialitätenliste aufgenommen wurden, wer-
 
-den gleichzeitig überprüft.117
+den gleichzeitig überprüft.118
 4 Zur Beurteilung eines Arzneimittels ist der erste Eintrag einer Packungsgrösse,
 
 Dosierung oder galenischen Form massgebend. Wird eine Form überprüft, werden
-alle anderen Formen, die dieselbe Wirksubstanz enthalten, auch überprüft.118
+alle anderen Formen, die dieselbe Wirksubstanz enthalten, auch überprüft.119
 Art. 38
 
 Gebühren
@@ -2198,18 +2200,18 @@ Gebühren
 1 Mit jedem Gesuch um Neuaufnahme eines Arzneimittels ist für jede galenische
 
 Form eine Gebühr von 2000 Franken zu entrichten. Betrifft das Gesuch ein Arzneimittel, das in einem beschleunigten Verfahren zugelassen wurde und soll das Gesuch
-auch vom BAG beschleunigt behandelt werden, beträgt die Gebühr 2400 Franken.119
+auch vom BAG beschleunigt behandelt werden, beträgt die Gebühr 2400 Franken.120
 2 Mit jedem Gesuch um Preiserhöhung, um Erweiterung der Limitierung, um Ände-
 
-rung der Wirkstoffdosierung oder der Packungsgrösse sowie bei Wiedererwägungsgesuchen ist für jede galenische Form eine Gebühr von 400 Franken zu entrichten.120
+rung der Wirkstoffdosierung oder der Packungsgrösse sowie bei Wiedererwägungsgesuchen ist für jede galenische Form eine Gebühr von 400 Franken zu entrichten.121
 3 Für alle übrigen Verfügungen des BAG wird nach Massgabe des Aufwandes eine
 
 Gebühr von 100–1600 Franken erhoben.
-116
 117
 118
 119
 120
+121
 
 34
 
@@ -2234,17 +2236,63 @@ in Rechnung gestellt werden.
 
 aufgeführte Packung ist jährlich eine Gebühr von 20 Franken zu bezahlen.
 
+4. Abschnitt:122 Selbstbehalt bei Arzneimitteln
+Art. 38a123
+1 Der
+
+Selbstbehalt beträgt 20 Prozent der die Franchise übersteigenden Kosten
+
+bei:124
+a.125 Originalpräparaten, wenn in der Spezialitätenliste damit austauschbare
+Generika aufgeführt sind, deren Höchstpreise (Art. 67 Abs. 1bis KVV) mindestens 20 Prozent tiefer sind als der Höchstpreis des entsprechenden Originalpräparates;
+b.
+
+Co-Marketing-Präparaten im Sinne von Artikel 2 Buchstabe c der Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001126 über
+die vereinfachte Zulassung und die Meldepflicht von Arzneimitteln
+(VAZV), die einem Originalpräparat gemäss Buchstabe a entsprechen.
+
+2 Verschreibt der Arzt oder die Ärztin beziehungsweise der Chiropraktor oder die
+
+Chiropraktorin aus medizinischen Gründen ausdrücklich ein Originalpräparat,
+kommt Absatz 1 nicht zur Anwendung.127
+3 Der Arzt oder die Ärztin beziehungsweise der Chiropraktor oder die Chiroprakto-
+
+rin informiert den Patienten oder die Patientin, wenn in der Spezialitätenliste mindestens ein mit dem Originalpräparat austauschbares Generikum aufgeführt ist.128
+
 2. Titel: Voraussetzungen der Leistungserbringung
-1. Kapitel:121 ...
+1. Kapitel:129 ...
 Art. 39
+
+122
+123
+124
+125
+126
+127
+128
+129
+
+Eingefügt durch Ziff. I der V des EDI vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2006 23).
+Siehe die SchlB Änd. 12.12.2005 am Ende dieses Textes.
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2005 (AS 2006 21).
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2005 (AS 2006 21).
+SR 812.212.23
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2005 (AS 2006 21).
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2005 (AS 2006 21).
+Aufgehoben durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
+
+35
+
+832.112.31
+
+Krankenversicherung
 
 2. Kapitel: Schulen für Chiropraktik
 Art. 40
-Folgende Einrichtungen sind als Schulen für Chiropraktik nach Artikel 44 Absatz 1
+1 Folgende Einrichtungen sind als Schulen für Chiropraktik nach Artikel 44 Absatz 1
+
 Buchstabe a KVV anerkannt:
-
-121
-
 a.
 
 Canadian Memorial Chiropractic College
@@ -2291,24 +2339,36 @@ i.
 Palmer College of Chiropractic West
 1095 Dunford Way, Sunnyvale, California 94087, USA;
 
-k.
+j.
 
 Texas Chiropractic College
 5912 Spencer Highway, Pasadena, Texas 77505, USA;
 
-Aufgehoben durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
-
-35
-
-832.112.31
-l.
-
-Krankenversicherung
+k.
 
 Western States Chiropractic College
-2900 N. E. 132nd Avenue, Portland, Oregon 97230, USA.
+2900 N. E. 132nd Avenue, Portland, Oregon 97230, USA.130
 
-3. Kapitel:122 ...
+2 Die Kantone können zusätzlich zu den Einrichtungen nach Absatz 1 im Einzelfall
+
+eine andere Schule für Chiropraktik als gleichwertig anerkennen. Die Kantone
+überprüfen die Schule und stellen die Gleichwertigkeit mit den Einrichtungen nach
+Absatz 1 sicher.131
+
+130
+
+Fassung gemäss Ziff. I der V des EDI vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2006 23).
+131 Eingefügt durch Ziff. I der V des EDI vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2006 23).
+
+36
+
+Krankenpflege-Leistungsverordnung
+
+832.112.31
+
+3. Kapitel:132 ...
 Art. 41
 
 4. Kapitel: Laboratorien
@@ -2329,12 +2389,12 @@ Diplom.
 vom Schweizerischen Verband der Leiter medizinisch-analytischer Laboratorien
 (FAMH) anerkannte Weiterbildung in Hämatologie, klinischer Chemie, klinischer
 Immunologie und medizinischer Mikrobiologie. Das Eidgenössische Departement
-des Innern entscheidet über die Gleichwertigkeit einer Weiterbildung, die den Regelungen der FAMH nicht entspricht.123
+des Innern entscheidet über die Gleichwertigkeit einer Weiterbildung, die den Regelungen der FAMH nicht entspricht.133
 4 Das Eidgenössische Departement des Innern kann Laborleiter oder Laborleiterin-
 
 nen, die über eine Weiterbildung verfügen, welche den Anforderungen von Absatz 3
 nicht entspricht, für bestimmte Spezialanalysen zulassen. Es bezeichnet die Spezialanalysen.
-Art. 43124
+Art. 43134
 
 Weitergehende Anforderungen im Bereich der medizinischen
 Genetik
@@ -2344,25 +2404,25 @@ Genetik
 geführt werden, deren Leiter oder Leiterin sich über eine für die Leitung eines Laboratoriums anerkannte Ausbildung nach Artikel 42 Absatz 1 und eine von der FAMH
 anerkannte oder vom Eidgenössischen Departement des Innern als gleichwertig
 anerkannte Weiterbildung nach Artikel 42 Absatz 3 in medizinischer Genetik (Genetik des Menschen mit Ausrichtung auf Gesundheit und Krankheit) ausweist.
-122
-123
+2 Einzelne Analysen des Kapitels Genetik der Analysenliste dürfen auch in Labo-
+
+ratorien durchgeführt werden, deren Leiter oder Leiterin sich über eine von der
+FAMH anerkannte oder vom Eidgenössischen Departement des Innern als gleich132
+133
 
 Aufgehoben durch Ziff. I der V des EDI vom 29. Juni 1999 (AS 1999 2517).
 Fassung gemäss Ziff. I der V des EDI vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5283).
-124 Fassung gemäss Ziff. I der V des EDI vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004
+134 Fassung gemäss Ziff. I der V des EDI vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5283).
 
-36
-
-Krankenpflege-Leistungsverordnung
+37
 
 832.112.31
 
-2 Einzelne Analysen des Kapitels Genetik der Analysenliste dürfen auch in Labo-
+Krankenversicherung
 
-ratorien durchgeführt werden, deren Leiter oder Leiterin sich über eine von der
-FAMH anerkannte oder vom Eidgenössischen Departement des Innern als gleichwertig anerkannte Weiterbildung ausweist, welche die medizinische Genetik einschliesst. Die Anforderungen an die Weiterbildung für die einzelnen Analysen sind
+wertig anerkannte Weiterbildung ausweist, welche die medizinische Genetik einschliesst. Die Anforderungen an die Weiterbildung für die einzelnen Analysen sind
 in der Analysenliste festgelegt (Suffix).
 
 3. Titel: Schlussbestimmungen
@@ -2371,41 +2431,46 @@ Art. 44
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
+
+135
+136
+137
+138
+139
+
 a.
 
-die Verordnung 2 des EDI vom 16. Februar 1965125 über die Krankenversicherung betreffend die Beiträge der Versicherungsträger an die Kosten der
+die Verordnung 2 des EDI vom 16. Februar 1965135 über die Krankenversicherung betreffend die Beiträge der Versicherungsträger an die Kosten der
 zur Erkennung und Behandlung der Tuberkulose notwendigen Massnahmen;
 
 b.
 
-die Verordnung 3 des EDI vom 5. Mai 1965126 über die Krankenversicherung betreffend die Geltendmachung der Bundesbeiträge an die Krankenpflege Invalider;
+die Verordnung 3 des EDI vom 5. Mai 1965136 über die Krankenversicherung betreffend die Geltendmachung der Bundesbeiträge an die Krankenpflege Invalider;
 
 c.
 
-die Verordnung 4 des EDI vom 30. Juli 1965127 über die Krankenversicherung betreffend die Anerkennung und Überwachung von Präventorien zur
+die Verordnung 4 des EDI vom 30. Juli 1965137 über die Krankenversicherung betreffend die Anerkennung und Überwachung von Präventorien zur
 Aufnahme Minderjähriger;
 
 d.
 
-die Verordnung 6 des EDI vom 10. Dezember 1965128 über die Krankenversicherung betreffend die Anerkennung chiropraktischer Ausbildungsinstitute;
+die Verordnung 6 des EDI vom 10. Dezember 1965138 über die Krankenversicherung betreffend die Anerkennung chiropraktischer Ausbildungsinstitute;
 
 e.
 
-die Verordnung 7 des EDI vom 13. Dezember 1965129 über die Krankenversicherung betreffend die von den anerkannten Krankenkassen zu übernehmenden wissenschaftlich anerkannten Heilanwendungen;
+die Verordnung 7 des EDI vom 13. Dezember 1965139 über die Krankenversicherung betreffend die von den anerkannten Krankenkassen zu übernehmenden wissenschaftlich anerkannten Heilanwendungen;
 
 f.
 
-die Verordnung 8 des EDI vom 20. Dezember 1985130 über die Krankenversicherung betreffend die von der anerkannten Krankenkassen zu übernehmenden psychotherapeutischen Behandlungen;
+die Verordnung 8 des EDI vom 20. Dezember 1985140 über die Krankenversicherung betreffend die von der anerkannten Krankenkassen zu übernehmenden psychotherapeutischen Behandlungen;
 
 g.
 
-die Verordnung 9 des EDI vom 18. Dezember 1990131 über die Krankenversicherung über die Leistungspflicht der Krankenkassen für bestimmte diagnostische und therapeutische Massnahmen;
+die Verordnung 9 des EDI vom 18. Dezember 1990141 über die Krankenversicherung über die Leistungspflicht der Krankenkassen für bestimmte diagnostische und therapeutische Massnahmen;
 
-125
-126
-127
-128
-129
+h.
+
+die Verordnung 10 des EDI vom 19. November 1968142 über die Krankenversicherung betreffend die Aufnahme von Arzneimitteln in die Spezialitätenliste;
 
 [AS 1965 127, 1970 949, 1971 1714, 1986 1487 Ziff. II]
 [AS 1965 425, 1968 1012, 1974 688, 1986 891]
@@ -2413,58 +2478,56 @@ die Verordnung 9 des EDI vom 18. Dezember 1990131 über die Krankenversicherung 
 [AS 1965 1199, 1986 1487 Ziff. II, 1988 973]
 [AS 1965 1201, 1968 798, 1971 1262, 1986 1487 Ziff. II, 1988 2012, 1993 349,
 1995 890]
-130 [AS 1986 87]
-131 [AS 1991 519, 1995 891]
+140 [AS 1986 87]
+141 [AS 1991 519, 1995 891]
+142 [AS 1968 1496, 1986 1487]
 
-37
+38
+
+Krankenpflege-Leistungsverordnung
 
 832.112.31
 
-Krankenversicherung
-
-h.
-
-die Verordnung 10 des EDI vom 19. November 1968132 über die Krankenversicherung betreffend die Aufnahme von Arzneimitteln in die Spezialitätenliste;
-
 i.
 
-die Verordnung des EDI vom 28. Dezember 1989133 über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Arzneimittel;
+die Verordnung des EDI vom 28. Dezember 1989143 über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Arzneimittel;
 
 k.
 
-die Verordnung des EDI vom 23. Dezember 1988134 über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Analysen.
+die Verordnung des EDI vom 23. Dezember 1988144 über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Analysen.
 
-Art. 45135
+Art. 45145
 Art. 46
 
-Inkrafttreten136
+Inkrafttreten146
 
 1 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
-2 ...137
-3 ...138
+2 ...147
+3 ...148
 
-Schlussbestimmung der Änderung vom 17. November 2003139
+Schlussbestimmung der Änderung vom 17. November 2003149
 Laboratorien, deren Leiter oder Leiterin sich über eine von der FAMH anerkannte
 Weiterbildung ohne Einschluss der medizinischen Genetik ausweist und die vor dem
 Inkrafttreten dieser Verordnungsänderung bereits Analysen nach Artikel 43 Absatz 2
 durchgeführt haben, können diese weiterhin durchführen, sofern der Leiter oder die
 Leiterin über eine Bestätigung der FAMH über Erfahrung in medizinischer Genetik
 nach Punkt 8.4 der Übergangsbestimmungen des Reglements und Weiterbildungsprogramms zum Spezialisten für labormedizinische Analytik FAMH in der Fassung
-vom 1. März 2001 (Zusatz «inkl. DNS/RNS-Diagnostik») verfügt140.
+vom 1. März 2001 (Zusatz «inkl. DNS/RNS-Diagnostik») verfügt150.
 
-132
-133
-134
-135
-136
-137
-138
-139
-140
+Schlussbestimmung der Änderung vom 12. Dezember 2005151
+Die Versicherer setzen die in Artikel 38a vorgesehene Selbstbehaltsregelung bis
+spätestens zum 1. April 2006 um.
 
-38
+143
+144
+145
+146
+147
+148
+149
+150
+151
 
-[AS 1968 1496, 1986 1487]
 [AS 1990 127, 1991 959, 1994 765]
 [AS 1989 374, 1995 750 3688]
 Aufgehoben durch Ziff. I der V des EDI vom 27. Nov. 2000 (AS 2000 3088).
@@ -2475,11 +2538,15 @@ Aufgehoben durch Ziff. I der V des EDI vom 26. Febr. 1996 (AS 1996 1232).
 AS 2003 5283
 In der AS nicht veröffentlicht. Das Reglement kann beim Bundesamt für Gesundheit
 eingesehen werden.
+AS 2006 21
 
-Krankenpflege-Leistungsverordnung
+39
 
 832.112.31
-Anhang 1141
+
+Krankenversicherung
+
+Anhang 1152
 (Art. 1)
 
 Vergütungspflicht der obligatorischen
@@ -2488,28 +2555,30 @@ Einleitende Bemerkungen
 Dieser Anhang stützt sich auf Artikel 1 der Krankenpflege-Leistungsverordnung. Er
 enthält keine abschliessende Aufzählung der ärztlichen Pflicht- oder Nichtpflichtleistungen. Er enthält:
 
-141
+152
+
+40
 
 –
 
 Leistungen, deren Wirksamkeit, Zweckmässigkeit oder Wirtschaftlichkeit
 durch die Leistungskommission geprüft wurde und deren Kosten demgemäss
-übernommen, allenfalls nur unter bestimmten Voraussetzungen übernommen oder gar nicht übernommen werden
+übernommen, allenfalls nur unter bestimmten Voraussetzungen übernommen oder gar nicht übernommen werden,
 
 –
 
 Leistungen, deren Wirksamkeit, Zweckmässigkeit oder Wirtschaftlichkeit
-noch abgeklärt wird, für die jedoch die Kosten unter bestimmten Voraussetzungen und in einem festgelegten Umfang übernommen werden
+noch abgeklärt wird, für die jedoch die Kosten unter bestimmten Voraussetzungen und in einem festgelegten Umfang übernommen werden,
 
 –
 
 besonders kostspielige oder schwierige Leistungen, die von der obligatorischen Krankenpflegeversicherung nur vergütet werden, wenn sie von hierfür
-qualifizierten Leistungserbringern durchgeführt werden
+qualifizierten Leistungserbringern durchgeführt werden.
 
-Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 30. Nov. 2004 (AS 2004 5401).
-Bereinigt durch Ziff. II der V des EDI vom 2. Juni 2005 (AS 2005 2875).
+Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2006 23).
 
-39
+Krankenpflege-Leistungsverordnung
 
 832.112.31
 
@@ -2608,17 +2677,15 @@ Rehabilitation
 
 Alphabetischer Index
 
-40
-
-Krankenversicherung
+41
 
 832.112.31
-
-Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
 1
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -2647,7 +2714,7 @@ Erkrankungen
 Kontraindikationen:
 – tiefe intramyokardiale und schwer
 verkalkte oder diffuse sehr kleine
-(>1,5 mm) Gefässe
+(> 1,5 mm) Gefässe
 – peroperative hämodynamische Instabilität auf Grund der Manipulation am
 Herz oder aufgrund einer Ischämie
 Zur Herstellung der physischen und
@@ -2683,6 +2750,8 @@ Gastroplasty)
 Ja
 Ja
 
+42
+
 1.1.2002
 
 23.8.1984/
@@ -2711,13 +2780,11 @@ Sterilität mit Hyperandrogenismus;
 polyzystische Ovarien bei Frauen in
 gebärfähigem Alter.
 
-41
-
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -2782,8 +2849,6 @@ Lebertransplantation
 Erfahrung verfügt (Mindestfrequenz:
 durchschnittlich zehn Lebertransplantationen pro Jahr).
 
-42
-
 1.7.2002
 1.1.2004
 
@@ -2799,9 +2864,11 @@ durchschnittlich zehn Lebertransplantationen pro Jahr).
 31.8.1989/
 1.3.1995
 
+43
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -2822,15 +2889,11 @@ Ja
 bis
 30.6.2008
 
-Autotransplantation
-der Langerhansschen
-Inseln
-Isolierte Dünndarmtransplantation
-Leber-Dünndarmund multiviszerale
-Transplantation
-Hautautograft
-mit gezüchteten
-Keratinozyten
+Kombinierte
+(simultane) Pankreasund Nierentransplantation
+Isolierte PankreasTransplantation
+
+Ja
 
 Nein
 
@@ -2838,7 +2901,7 @@ In Evaluation
 Kostenübernahme nur auf vorgängige
 besondere Gutsprache des Versicherers
 und mit ausdrücklicher Bewilligung des
-Vertrauensarztes oder der Vertrauensärztin.
+Vertrauensarztes oder Vertrauensärztin.
 Durchführung in folgenden Zentren:
 Universitätsspital Zürich, Hôpital cantonal
 universitaire de Genève.
@@ -2851,10 +2914,27 @@ Ausgeschlossen ist eine Haftung des Versicherers des Empfängers oder der
 Empfängerin beim allfälligen Tod des
 Spenders oder der Spenderin.
 Die Leistungserbringer müssen ein einheitliches Evaluationsregister mit jährlichem Bericht an das BAG führen (Monitoring: Anzahl Fälle, Indikation, Verlauf
-bei Empfänger/innen und Spender/innen,
-Gesamtkosten separat für Empfänger/innen
-und Spender/innen).
+bei Empfängern/Spendern, Gesamtkosten
+bei Empfängern und Spendern separat).
+In folgenden Zentren: Universitätsspital
+Zürich, Hôpital cantonal universitaire de
+Genève, sofern sie am SwissTransplantRegister teilnehmen.
 In Evaluation
+
+Nein
+
+In Evaluation
+
+31.8.1989/
+1.4.1994/
+1.7.2002
+1.7.2002
+
+Nein
+
+In Evaluation
+
+1.7.2002
 
 Nein
 
@@ -2870,38 +2950,40 @@ In Evaluation
 
 Ja
 
-Allogene Transplantation mit zweischichtigem lebendem
-Hautäquivalent
-(bestehend aus
-Dermis und
-Epidermis)
-
-Nein
-
 Bei Erwachsenen:
-1.1.1997/
 – Verbrennungen von 70 % oder mehr
-1.1.2001
 der gesamten Körperoberfläche
 – tiefe Verbrennungen von 50 % oder
 mehr der gesamten Körperoberfläche
 Bei Kindern:
-– Verbrennungen von 50 % oder mehr der
-gesamten Körperoberfläche
+– Verbrennungen von 50 % oder mehr
+der gesamten Körperoberfläche
 – tiefe Verbrennungen von 40 % oder
 mehr der gesamten Körperoberfläche
-In Evaluation
-1.1.2001/
-1.7.2002/
-1.4.2003
 
-1.7.2002
+1.1.1997/
+1.1.2001
 
-43
+Allotransplantation
+der Langerhansschen
+Inseln
+Autotransplantation
+der Langerhansschen
+Inseln
+Isolierte Dünndarmtransplantation
+Leber-Dünndarmund multiviszerale
+Transplantation
+Hautautograft
+mit gezüchteten
+Keratinozyten
+
+44
+
+1.1.2003
 
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -2911,7 +2993,20 @@ Voraussetzungen
 
 gültig ab
 
+Allogene Transplantation mit zweischichtigem lebendem
+Hautäquivalent
+(bestehend aus
+Dermis und
+Epidermis)
 Autologes EpidermisÄquivalent aus ZweiSchritt-Verfahren
+
+Nein
+
+In Evaluation
+
+1.1.2001/
+1.7.2002/
+1.4.2003
 
 Ja
 
@@ -2965,16 +3060,6 @@ wellentherapie
 Bewegungsapparat
 Radiale StosswellenNein
 therapie
-Hüftprotektor zur
-Nein
-Verhinderung von
-Schenkelhalsfrakturen
-Osteochondrale
-Nein
-Mosaikplastik zur
-Deckung von KnorpelKnochen-Defekten
-
-44
 
 16.1.1969
 
@@ -2987,27 +3072,54 @@ Deckung von KnorpelKnochen-Defekten
 1.1.2000/
 1.1.2002
 1.1.2004
-1.1.1999/
-1.1.2000
-1.1.2002
+
+45
 
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
 Leistungspflicht
 
-Autologe ChondroNein
-zytentransplantation
-Viskosupplementation Ja
+Hüftprotektor zur
+Verhinderung von
+Schenkelhalsfrakturen
+Osteochondrale
+Mosaikplastik zur
+Deckung von KnorpelKnochen-Defekten
+Autologe Chondrozytentransplantation
+Viskosupplementation
 zur Gonarthrosebehandlung
+
+Nein
+
+1.1.1999/
+1.1.2000
+
+Nein
+
+1.1.2002
+
+Nein
+
+1.1.2002/
+1.1.2004
+1.7.2002/
+1.1.2003/
+1.1.2004
+bis
+31.12.2006
+
+Ja
 
 Ballon-Kyphoplastie
 Ja
 zur Behandlung von
 Wirbelkörperfrakturen
+
+46
 
 Voraussetzungen
 
@@ -3041,79 +3153,55 @@ Gesellschaft für Spinale Chirurgie, die
 schweizerische Gesellschaft für Orthopädie und die Schweizerische Gesellschaft
 für Neurochirurgie.
 
-1.4
-Urologie und Proktologie
-Uroflowmetrie
-Ja
-Bei Erwachsenen.
-(Messung des
-Urinflusses mit
-kurvenmässiger
-Registrierung)
-
 gültig ab
-
-1.1.2002/
-1.1.2004
-1.7.2002/
-1.1.2003/
-1.1.2004
-bis
-31.12.2006
 
 1.1.2004/
 1.1.2005
 bis
 31.12.2007
 
-3.12.1981
-
-45
-
 832.112.31
+
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
-Krankenversicherung
-
 Leistungspflicht
-
-Extrakorporale
-Ja
-Stosswellenlithotripsie
-(ESWL), Nierensteinzertrümmerung
-
-Operative
-Behandlung bei
-Erektionsstörungen
-– Penisprothese
-– Revaskularisationschirurgie
-Implantation
-eines künstlichen
-Sphinkters
-Laser bei Tumoren
-der Blase und
-des Penis
-Embolisationsbehandlung bei
-Varikozele testis
-– mittels Verödungsoder Coilmethode
-– mittels Balloons
-oder Mikrocoils
-Transurethrale
-ultraschallgesteuerte
-laserinduzierte
-Prostatektomie
-Hochenergie Transurethrale Mikrowellentherapie
-(HE-TUMT)
-
-46
 
 Voraussetzungen
 
+gültig ab
+
+Plättchen-Gel bei
+Knie-Totalprothese
+Laser-Meniscectomie
+
+Nein
+
+1.1.2006
+
+Nein
+
+1.1.2006
+
+1.4
+Urologie und Proktologie
+Uroflowmetrie
+Ja
+Bei Erwachsenen.
+3.12.1981
+(Messung des
+Urinflusses mit
+kurvenmässiger
+Registrierung)
+Extrakorporale
+Ja
 Indikationen:
 22.8.1985
+Stosswellenlithotripsie
 ESWL eignet sich:
-a. bei Harnsteinen des Nierenbeckens,
+(ESWL), Nierensteina. bei Harnsteinen des Nierenbeckens,
+zertrümmerung
 b. bei Harnsteinen des Nierenkelches,
 c. bei Harnsteinen des proximalen
 Ureters,
@@ -3130,32 +3218,60 @@ und apparative Betreuung während der
 Narkose (spezielle Ausbildung der Ärzte
 und Ärztinnen sowie der Narkosegehilfen
 und -gehilfinnen und adäquate Überwachungsgeräte).
-
+Operative
+Behandlung bei
+Erektionsstörungen
+– Penisprothese
 Nein
-Nein
+1.1.1993/
+1.4.1994
+– RevaskulariNein
+1.1.1993/
+sationschirurgie
+1.4.1994
+Implantation
 Ja
-
-gültig ab
-
 Bei schwerer Harninkontinenz.
-
-1.1.1993/
-1.4.1994
-1.1.1993/
-1.4.1994
 31.8.1989
-
+eines künstlichen
+Sphinkters
+Laser bei Tumoren
 Ja
-
 1.1.1993
-
-Ja
-
+der Blase und
+des Penis
+Embolisationsbehandlung bei
+Varikozele testis
+– mittels Verödungs- Ja
 1.3.1995
-
+oder Coilmethode
+– mittels Balloons
 Nein
-
 1.3.1995
+oder Mikrocoils
+
+47
+
+832.112.31
+
+Krankenversicherung
+
+Massnahmen
+
+Leistungspflicht
+
+Transurethrale
+ultraschallgesteuerte
+laserinduzierte
+Prostatektomie
+Hochenergie Transurethrale Mikrowellentherapie
+(HE-TUMT)
+Elektrische Neuromodulation der
+sakralen Spinalnerven
+mit einem implantierbaren Gerät zur
+Behandlung von
+Harninkontinenz
+oder Blasenentleerungsstörungen
 
 Nein
 
@@ -3165,26 +3281,17 @@ Nein
 
 1.1.2004
 
-832.112.31
+Ja
 
-Krankenpflege-Leistungsverordnung
+Elektrische NeuroJa
+modulation der sakralen Spinalnerven mit
+einem implantierbaren
+Gerät zur Behandlung
+der Stuhlinkontinenz
 
-Massnahmen
-
-Leistungspflicht
+48
 
 Voraussetzungen
-
-gültig ab
-
-Elektrische Neuromodulation der
-sakralen Spinalnerven
-mit einem implantierbaren Gerät zur
-Behandlung von
-Harninkontinenz
-oder Blasenentleerungsstörungen
-
-Ja
 
 In Evaluation
 Kostenübernahme nur auf vorgängige
@@ -3212,6 +3319,8 @@ chirurgischer Behandlung (inklusive Rehabilitation). Nach einem positiven periph
 Einheitliches Evaluationsdesign mit
 Mengen- und Kostenstatistik.
 
+gültig ab
+
 1.7.2000/
 1.7.2002/
 1.1.2005
@@ -3219,17 +3328,23 @@ bis
 31.12.2004/
 31.12.2007
 
-Elektrische NeuroJa
-modulation der sakralen Spinalnerven mit
-einem implantierbaren
-Gerät zur Behandlung
-der Stuhlinkontinenz
-
-2
-
 1.1.2003
 bis
 31.12.2007
+
+832.112.31
+
+Krankenpflege-Leistungsverordnung
+
+Massnahmen
+
+2
+
+Leistungspflicht
+
+Voraussetzungen
+
+gültig ab
 
 Innere Medizin
 
@@ -3238,15 +3353,6 @@ Allgemein
 Ozon-Injektionstherapie
 Hyperbare Sauerstofftherapie
 
-Frischzellentherapie
-Serocytotherapie
-Impfung gegen
-Tollwut
-
-Nein
-Ja
-
-Nein
 Nein
 Ja
 
@@ -3256,28 +3362,21 @@ Bei
 und Bestrahlungsspätschäden
 – Osteomyelitis am Kiefer
 – chronischer Osteomyelitis
-
-Bei Behandlung von bereits von einem
-tollwütigen oder der Tollwut verdächtigen
-Tier gebissenen Patienten oder Patientinnen.
+– Dekompressionskrankheit, sofern der
+Unfallbegriff nicht erfüllt ist
 
 1.4.1994
 1.9.1988
-1.1.1976
-3.12.1981
-19.3.1970
+1.1.2006
 
-47
+Frischzellentherapie
+Serocytotherapie
+Impfung gegen
+Tollwut
 
-832.112.31
-
-Krankenversicherung
-
-Massnahmen
-
-Leistungspflicht
-
-Voraussetzungen
+Nein
+Nein
+Ja
 
 Behandlung der
 Adipositas
@@ -3304,6 +3403,9 @@ einer Infusionspumpe
 
 Nein
 
+Bei Behandlung von bereits von einem
+tollwütigen oder der Tollwut verdächtigen
+Tier gebissenen Patienten oder Patientinnen.
 – bei Übergewicht von 20 Prozent oder
 7.3.1974
 mehr
@@ -3333,6 +3435,12 @@ Ja
 Ja
 Ja
 
+1.1.1976
+3.12.1981
+19.3.1970
+
+Wenn eine ausreichende perorale sondenfreie Ernährung ausgeschlossen ist.
+
 1.9.1967
 1.3.1995
 
@@ -3346,54 +3454,43 @@ Ja
 
 Ja
 
-Ambulante parenterale Ja
-antibiotische Gabe mit
-Infusionspumpe
-Plasmapherese
-Ja
-
-48
-
-Wenn eine ausreichende perorale sondenfreie Ernährung ausgeschlossen ist.
-
-gültig ab
-
 Unter folgenden Voraussetzungen:
-27.8.1987/
 – Die zu behandelnde Person ist eine
-1.1.2000
 extrem labile Diabetikerin.
 – Sie kann auch mit der Methode der
 Mehrfachinjektion nicht befriedigend
 eingestellt werden.
+
+27.8.1987/
+1.1.2000
+
+49
+
+832.112.31
+
+Massnahmen
+
+Krankenversicherung
+
+Leistungspflicht
+
+Voraussetzungen
+
+gültig ab
+
 – Die Indikation des Pumpeneinsatzes
 und die Betreuung der zu behandelnden
 Person erfolgen durch ein qualifiziertes
 Zentrum oder, nach Rücksprache mit
 dem Vertrauensarzt oder der Vertrauensärztin, durch einen frei praktizierenden Facharzt oder eine frei praktizierende Fachärztin mit entsprechender
 Erfahrung.
-1.1.1997
-Indikationen:
-– Hyperviskositätssyndrom
-– Krankheiten des Immunsystems, bei
-denen die Plasmapherese sich als wirksam erwiesen hat, wie insbesondere:
-– myastenia gravis
-– trombotisch trombozytopenische
-Purpura
-– immunhämolytische Anämie
-– Leukämie
-
-25.8.1988
-
-832.112.31
-
-Krankenpflege-Leistungsverordnung
-
-Massnahmen
+Ambulante parenterale Ja
+antibiotische Gabe mit
+Infusionspumpe
+Plasmapherese
+Ja
 
 LDL-Apherese
-
-Leistungspflicht
 
 Ja
 
@@ -3405,14 +3502,19 @@ Stammzell-Transplantation
 
 Ja
 Ja
-Ja
 
-Nein
+50
 
-Voraussetzungen
-
-gültig ab
-
+1.1.1997
+Indikationen:
+– Hyperviskositätssyndrom
+– Krankheiten des Immunsystems, bei
+denen die Plasmapherese sich als wirksam erwiesen hat, wie insbesondere:
+– myastenia gravis
+– trombotisch trombozytopenische
+Purpura
+– immunhämolytische Anämie
+– Leukämie
 – Goodpasture-Syndrom
 – Guillain-Barré-Syndrom.
 – akute Vergiftungen
@@ -3424,7 +3526,13 @@ die nötige Infrastruktur und Erfahrung
 verfügt.
 Bei heterozygoter familiärer Hypercholesterinämie.
 
+25.8.1988
+
 25.8.1988/
+1.1.2005
+
+1.1.1993/
+1.3.1995/
 1.1.2005
 
 In den durch die Zertifizierungsstelle der
@@ -3438,9 +3546,26 @@ Progenitor Cell Processing, Collection and
 Transplantation» von Mai 1999.
 Die Leistungserbringer müssen ein einheitliches Evaluationsdesign mit Mengenund Kostenstatistik führen.
 – bei Lymphomen
+1.1.1997
 – bei akuter lymphatischer Leukämie
 – bei akuter myeloischer Leukämie
 Beim multiplen Myelom.
+1.1.2002
+
+832.112.31
+
+Krankenpflege-Leistungsverordnung
+
+Massnahmen
+
+Leistungspflicht
+
+Voraussetzungen
+
+gültig ab
+
+Ja
+
 In Evaluation
 – bei myelodysplastischen Syndromen
 – beim Neuroblastom
@@ -3463,37 +3588,6 @@ Leukämie
 Leukämie
 – beim Mammakarzinom mit fortgeschrittenen Knochenmetastasen
 – bei kongenitalen Erkrankungen.
-
-1.1.1993/
-1.3.1995/
-1.1.2005
-
-1.1.1997
-1.1.2002
-1.1.2002
-bis
-31.12.2006
-
-1.1.1997
-
-49
-
-832.112.31
-
-Massnahmen
-
-– allogen
-
-Krankenversicherung
-
-Leistungspflicht
-
-Voraussetzungen
-
-gültig ab
-
-Nein
-
 In Evaluation
 Bei Autoimmunerkrankungen
 – bei akuter myeloischer Leukämie
@@ -3505,9 +3599,6 @@ Leukämie
 – bei Immundefekten und Inborn errors
 – bei der Thalassämie und der Sichelzellanämie (HLA-identisches Geschwister
 als Spender)
-
-1.1.2002
-
 In Evaluation
 – beim multiplen Myelom
 – bei lymphatischen Krankheiten
@@ -3525,42 +3616,42 @@ eine Haftung des Versicherers des
 Empfängers beim allfälligen Tod des
 Spenders oder der Spenderin.
 Bei soliden Tumoren.
-In Evaluation
-– bei Autoimmunkrankheiten
-– beim Mammakarzinom.
-Intrahepatische Gallensteine; extrahepatische Gallensteine im Bereich des Pankreas
-und des Choledochus.
-Gallenblasensteine bei inoperablen Patienten und Patientinnen (auch laparoskopische Cholezystektomie ausgeschlossen).
 
 1.1.2002
 bis
 31.12.2006
 
+Nein
+
+Nein
+– allogen
+
 Ja
 
 Ja
 
 Nein
-Nein
-Gallensteinzertrümmerung
-
-50
-
-Ja
 
 1.1.1997
 
-1.1.1997
-
-1.1.1997
 1.1.2002
-1.4.1994
+1.1.1997
+
+1.1.2002
+bis
+31.12.2006
+
+1.1.1997
+
+1.1.1997
+
+51
 
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -3568,11 +3659,14 @@ Voraussetzungen
 
 gültig ab
 
-Polysomnographie
-Polygraphie
+Nein
 
-Ja
-
+In Evaluation
+– bei Autoimmunkrankheiten
+– beim Mammakarzinom.
+Intrahepatische Gallensteine; extrahepatische Gallensteine im Bereich des Pankreas
+und des Choledochus.
+Gallenblasensteine bei inoperablen Patienten und Patientinnen (auch laparoskopische Cholezystektomie ausgeschlossen).
 Bei dringender Verdachtsdiagnose auf:
 – Schlafapnoesyndrom
 – periodische Beinbewegungen im Schlaf
@@ -3589,22 +3683,79 @@ Chronobiologie von 6.9.2001.
 Routineabklärung der vorübergehenden
 und der chronischen Insomnie, der Fibrositis und des Chronic fatigue syndrome
 In Evaluation
+Bei dringender Verdachtsdiagnose auf:
+– eine Ein- und Durchschlafstörung, wenn
+die initiale Diagnose unsicher ist und
+die Behandlung, ob verhaltensmässig
+oder medikamentös, nicht erfolgreich
+ist;
+– persistierende zirkadiane Rhythmusstörung, wenn die klinische Diagnose
+unsicher ist.
+Bei dringender Verdachtsdiagnose auf
+Schlafapnoe-Syndrom.
+Durchführung durch Facharzt oder Fachärztin Pneumologie FMH mit Ausbildung
+in und praktischer Erfahrung mit Respiratorischer Polygraphie gemäss den Richtlinien der Schweizerischen Gesellschaft
+für Schlafforschung, Schlafmedizin und
+Chronobiologie von 6.9.2001.
 
-1.3.1995/
-1.1.1997/
 1.1.2002
 
+Gallensteinzertrümmerung
+
+Ja
+
+Polysomnographie
+Polygraphie
+
+Ja
+
 Nein
 Nein
+
 Polygraphie
 
 Ja
 
 Messung des Melatoninspiegels im Serum
+
+Nein
+
+52
+
+1.4.1994
+
+1.3.1995/
+1.1.1997/
+1.1.2002
+
+1.1.1997
+1.1.1997/
+1.1.2002/
+1.4.2003
+
+1.7.2002/
+1.1.2006
+
+1.1.1997
+
+832.112.31
+
+Krankenpflege-Leistungsverordnung
+
+Massnahmen
+
+Leistungspflicht
+
+Voraussetzungen
+
+gültig ab
+
 Multiple-Sleep
 Latency-Test
 
-Nein
+Ja
+
+1.1.2000
 
 Maintenance-ofWakefulness-Test
 
@@ -3614,52 +3765,18 @@ Aktigraphie
 
 Ja
 
-Ja
-
-In Evaluation
-Bei dringender Verdachtsdiagnose auf
-Schlafapnoe-Syndrom.
-Durchführung durch Facharzt oder Fachärztin Pneumologie FMH mit Ausbildung
-in und praktischer Erfahrung mit Respiratorischer Polygraphie gemäss den Richtlinien der Schweizerischen Gesellschaft
-für Schlafforschung, Schlafmedizin und
-Chronobiologie von 6.9.2001.
-Einheitliches Evaluationsdesign mit
-Mengen- und Kostenstatistik.
-
-1.1.1997
-1.1.1997/
-1.1.2002/
-1.4.2003
-1.7.2002
-bis
-31.12.2005
-
-1.1.1997
 Indikationsstellung und Durchführung in
-1.1.2000
-qualifizierten Zentren, gemäss den Richtlinien der Schweizerischen Gesellschaft für
-Schlafforschung, Schlafmedizin und
-Chronobiologie von 1999.
-Indikationsstellung und Durchführung in
-1.1.2000
 qualifizierten Zentren, gemäss den Richtlinien der Schweizerischen Gesellschaft
 für Schlafforschung, Schlafmedizin und
 Chronobiologie von 1999.
 Indikationsstellung und Durchführung in
-1.1.2000
 qualifizierten Zentren, gemäss den Richtlinien der Schweizerischen Gesellschaft
 für Schlafforschung, Schlafmedizin und
 Chronobiologie von 1999.
-
-51
-
-832.112.31
-
-Krankenversicherung
-
-Massnahmen
-
-Leistungspflicht
+Indikationsstellung und Durchführung in
+qualifizierten Zentren, gemäss den Richtlinien der Schweizerischen Gesellschaft
+für Schlafforschung, Schlafmedizin und
+Chronobiologie von 1999.
 
 Atemtest mit
 Harnstoff 13C zum
@@ -3678,15 +3795,12 @@ Ganzkörpermessung
 im Rahmen der
 Adipositasbehandlung
 Kapselendoskopie
-zur Abklärung von
-Blutungen unbekannter Ursache des
-Dünndarms vom
-Ligamentum Treitz bis
-zur Ileozökalklappe
 
 Ja
 
-Voraussetzungen
+1.1.2000
+
+1.1.2000
 
 16.9.1998/
 1.1.2001
@@ -3706,81 +3820,81 @@ Nein
 
 Ja
 
-Kostenübernahme nur auf vorgängige
-besondere Gutsprache des Versicherers
-und mit ausdrücklicher Bewilligung des
-Vertrauensarztes oder der Vertrauensärztin.
-Nach vorgängig durchgeführter negativer
-Gastroskopie und Kolonoskopie.
+Zur Abklärung des Dünndarms vom
+Ligamentum Treitz bis zur Ileozökalklappe bei
+– Blutungen unbekannter Ursache
+– chronisch entzündlichen Erkrankungen
+des Dünndarms
+– nach vorgängig durchgeführter
+negativer Gastroskopie und
+Kolonoskopie.
+Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers und
+mit ausdrücklicher Bewilligung des Vertrauensarztes oder der Vertrauensärztin.
 
 2.2
 Herz- und Kreislauferkrankungen, Intensivmedizin
 Sauerstoff-Insufflation Nein
 Sequentielle peristalti- Ja
 sche Druckmassage
-EKGJa
-Als Indikationen kommen vor allem
-Langzeitregistrierung
-Rhythmus- und Überleitungsstörungen,
-Durchblutungsstörungen des Myokards
-(Koronarerkrankungen) in Frage. Das
-Gerät kann auch der Überwachung der
-Behandlungseffizienz dienen.
-Implantierbares
-Ja
-Gemäss den Richtlinien der Arbeitsgruppe
-EreignisrekorderHerzschrittmacher und Elektrophysiologie
-system zur Erstellung
-der Schweizerischen Gesellschaft für
-eines subkutanen
-Kardiologie vom 26. Mai 2000.
-Elektrokardiogramms
-Telefonische ÜberNein
-wachung von
-Pacemaker-Patienten
-und -Patientinnen
-Implantation eines
-Ja
-Defibrillators
-Intraaortale BallonJa
-pumpe in der interventionellen Kardiologie
-
-52
-
-gültig ab
 
 1.7.2002
 
-1.1.2004
+1.1.2004/
+1.1.2006
 
 27.6.1968
 27.3.1969/
 1.1.1996
-13.5.1976
 
-1.1.2001
-
-12.05.1977
-
-31.8.1989
-1.1.1997
+53
 
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
 Leistungspflicht
 
+Voraussetzungen
+
+gültig ab
+
+EKGLangzeitregistrierung
+
+Ja
+
+13.5.1976
+
+Implantierbares
+Ereignisrekordersystem zur Erstellung
+eines subkutanen
+Elektrokardiogramms
+Telefonische Überwachung von
+Pacemaker-Patienten
+und -Patientinnen
+Implantation eines
+Defibrillators
+Intraaortale Ballonpumpe in der interventionellen Kardiologie
 Transmyokardiale
-Nein
 LaserRevaskularisation
-Kardiale Resynchroni- Ja
-sationstherapie
+Kardiale Resynchronisationstherapie
 auf Basis eines
 Dreikammer-Schrittmachers, Implantation
 und Aggregatwechsel
+
+Ja
+
+Als Indikationen kommen vor allem
+Rhythmus- und Überleitungsstörungen,
+Durchblutungsstörungen des Myokards
+(Koronarerkrankungen) in Frage. Das
+Gerät kann auch der Überwachung der
+Behandlungseffizienz dienen.
+Gemäss den Richtlinien der Arbeitsgruppe
+Herzschrittmacher und Elektrophysiologie
+der Schweizerischen Gesellschaft für
+Kardiologie vom 26. Mai 2000.
 
 Intrakoronare
 Brachytherapie
@@ -3788,15 +3902,27 @@ Implantation
 von beschichteten
 Koronarstents
 
+54
+
+1.1.2001
+
 Nein
 
-Voraussetzungen
+12.05.1977
 
-gültig ab
+Ja
+
+31.8.1989
+
+Ja
+
+1.1.1997
+
+Nein
 
 In Evaluation
 
-1.1.2000
+Ja
 
 Bei schwerer, therapierefraktärer chro1.1.2003/
 nischer Herzinsuffizienz mit ventrikulärer 1.1.2004
@@ -3813,7 +3939,22 @@ und der notwendigen Infrastruktur (Echokardiographie, Programmierkonsole, Herzka
 In Evaluation
 1.1.2003
 
+Nein
 Ja
+
+1.1.2000
+
+1.1.2005
+
+832.112.31
+
+Krankenpflege-Leistungsverordnung
+
+Massnahmen
+
+Leistungspflicht
+
+Voraussetzungen
 
 2.3
 Neurologie inkl. Schmerztherapie
@@ -3839,8 +3980,49 @@ Kausalgie, vor allem auch Plexusfibrosen
 nach Bestrahlung (Mammakarzinom),
 wenn eine strenge Indikation erstellt wurde
 und ein Test mit perkutaner Elektrode stattgefunden hat. Der Wechsel des Pulsgenerators gehört zur Pflichtleistung.
+Elektrostimulation
+Ja
+Behandlung schwerer chronischer
+tiefer Hirnstrukturen
+Schmerzen vom Typ der Deafferentation
+durch Implantation
+zentraler Ursache (z. B. Hirn-/Rückeneines Neuromarksläsionen, intraduraler Nervenausriss),
+stimulationssystems
+wenn eine strenge Indikation erstellt wurde
+und ein Test mit perkutaner Elektrode stattgefunden hat. Der Wechsel des Pulsgenerators gehört zur Pflichtleistung.
+Stereotaktische
+Ja
+Etablierte Diagnose einer idiopathischen
+Operationen zur
+parkinsonschen Krankheit.
+Behandlung der
+Progredienz der Krankheitssymptome
+chronischen therapieüber mindestens 2 Jahre.
+resistenten parkinsonUngenügende Symptomkontrolle durch
+schen Krankheit
+Dopamin-Behandlung (off-Phänomen,
+(Radiofrequenzon/off-Fluktuationen, on-Dyskinesien).
+läsionen
+Abklärung und Durchführung in speziaund chronische Stimulisierten Zentren, welche über die notlationen im Pallidum,
+wendigen Infrastrukturen verfügen (funkThalamus und Subthationelle Neurochirurgie, Neurologie,
+lamus)
+Neuroradiologie).
+Stereotaktische
+Ja
+Etablierte Diagnose eines nicht parkinsonOperation (Radioschen Tremors, Progredienz der Symptome
+frequenzläsionen und
+über mindestens 2 Jahre; ungenügende
+chronische StimulaSymptomkontrolle durch medikamentöse
+tion des Thalamus) zur
+Behandlung. Abklärung und Durchführung
+Behandlung des chroin spezialisierten Zentren, die über die nötinischen, therapiegen Infrastrukturen verfügen (funktionelle
+resistenten, nicht
+Neurochirurgie, Neurologie, neurologische
+parkinsonschen
+Elektrophysiologie, Neuroradiologie).
+Tremors
 
-1.1.2005
+gültig ab
 
 23.3.1972
 
@@ -3849,7 +4031,13 @@ und ein Test mit perkutaner Elektrode stattgefunden hat. Der Wechsel des Pulsgen
 21.4.1983/
 1.3.1995
 
-53
+1.3.1995
+
+1.7.2000
+
+1.7.2002
+
+55
 
 832.112.31
 
@@ -3861,59 +4049,22 @@ Leistungspflicht
 
 Voraussetzungen
 
-Elektrostimulation
-tiefer Hirnstrukturen
-durch Implantation
-eines Neurostimulationssystems
-
-Ja
-
-Behandlung schwerer chronischer
-1.3.1995
-Schmerzen vom Typ der Deafferentation
-zentraler Ursache (z. B. Hirn-/Rückenmarksläsionen, intraduraler Nervenausriss),
-wenn eine strenge Indikation erstellt wurde
-und ein Test mit perkutaner Elektrode stattgefunden hat. Der Wechsel des Pulsgenerators gehört zur Pflichtleistung.
-Etablierte Diagnose einer idiopathischen
-1.7.2000
-parkinsonschen Krankheit.
-Progredienz der Krankheitssymptome
-über mindestens 2 Jahre.
-Ungenügende Symptomkontrolle durch
-Dopamin-Behandlung (off-Phänomen,
-on/off-Fluktuationen, on-Dyskinesien).
-Abklärung und Durchführung in spezialisierten Zentren, welche über die notwendigen Infrastrukturen verfügen (funktionelle Neurochirurgie, Neurologie, Neuroradiologie).
-Etablierte Diagnose eines nicht parkinson- 1.7.2002
-schen Tremors, Progredienz der Symptome
-über mindestens 2 Jahre; ungenügende
-Symptomkontrolle durch medikamentöse
-Behandlung. Abklärung und Durchführung
-in spezialisierten Zentren, die über die nötigen Infrastrukturen verfügen (funktionelle
-Neurochirurgie, Neurologie, neurologische
-Elektrophysiologie, Neuroradiologie).
-
-Stereotaktische
-Ja
-Operationen zur
-Behandlung der
-chronischen therapieresistenten parkinsonschen Krankheit
-(Radiofrequenzläsionen
-und chronische Stimulationen im Pallidum,
-Thalamus und Subthalamus)
-Stereotaktische
-Ja
-Operation (Radiofrequenzläsionen und
-chronische Stimulation des Thalamus) zur
-Behandlung des chronischen, therapieresistenten, nicht
-parkinsonschen
-Tremors
 Transkutane
-Ja
 elektrische Nervenstimulation (TENS)
 
-54
+Ja
 
-gültig ab
+Baclofen-Therapie
+mit Hilfe eines
+implantierten Medikamenten-Dosierers
+Intrathekale Behandlung chronischer
+somatogener Schmerzen mit Hilfe eines
+implantierten Medikamenten-Dosierers
+Motorisch evozierte
+Potenziale als Gegenstand neurologischer
+Spezialuntersuchungen
+
+Ja
 
 Wendet der Patient oder die Patientin
 23.8.1984
@@ -3931,31 +4082,6 @@ gegeben bei:
 – Schmerzen, die von einem Neurom
 ausgehen, wie z. B. durch Druck auslösbare lokalisierte Schmerzen im
 Bereiche von Amputationsstümpfen
-
-832.112.31
-
-Krankenpflege-Leistungsverordnung
-
-Massnahmen
-
-Leistungspflicht
-
-Voraussetzungen
-
-gültig ab
-
-Baclofen-Therapie
-mit Hilfe eines
-implantierten Medikamenten-Dosierers
-Intrathekale Behandlung chronischer
-somatogener Schmerzen mit Hilfe eines
-implantierten Medikamenten-Dosierers
-Motorisch evozierte
-Potenziale als Gegenstand neurologischer
-Spezialuntersuchungen
-
-Ja
-
 – Schmerzen, die von einem neuralgischen Punkt aus durch Stimulation
 (Druck, Zug oder elektrische Reizung) ausgelöst oder verstärkt werden
 können, wie z. B. ischialgieforme
@@ -3975,10 +4101,7 @@ der Epilepsie
 
 Ja
 
-Palliative Chirurgie
-der Epilepsie durch:
-
-Ja
+56
 
 Ja
 
@@ -3989,6 +4112,36 @@ oder Elektroneuromyographie der Schweizerischen Gesellschaft für
 klinische Neurophysiologie.
 Indikation:
 – Nachweis des Vorliegens einer «Herdepilepsie»
+
+gültig ab
+
+1.1.1999
+
+1.1.1996
+
+832.112.31
+
+Krankenpflege-Leistungsverordnung
+
+Massnahmen
+
+Palliative Chirurgie
+der Epilepsie durch:
+
+Leistungspflicht
+
+Ja
+
+– Balkendurchtrennung
+– Selektive
+Amygdalohippokampektomie
+– Multiple subapiale
+Operation nach
+Morell-Whisler
+– Vagusstimulation
+
+Voraussetzungen
+
 – Schwere Beeinträchtigung des Patienten
 oder der Patientin durch das Anfallsleiden
 – Nachgewiesene Pharmakotherapieresistenz
@@ -4001,42 +4154,18 @@ und adäquate Nachbehandlungsmöglichkeiten verfügt
 In Evaluation
 Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers und
 mit ausdrücklicher Bewilligung des Vertrauensarztes oder der Vertrauensärztin.
+Sofern die Abklärung ergibt, dass eine
+kurative «Herdchirurgie» nicht indiziert ist
+und mit einem palliativen Verfahren eine
+verbesserte Anfallskontrolle und Lebensqualität ermöglicht wird.
 
-1.1.1999
-
-1.1.1996
+gültig ab
 
 1.1.1996/
 1.1.1996/
 1.7.2002/
 1.1.2005
 
-55
-
-832.112.31
-
-Massnahmen
-
-Krankenversicherung
-
-Leistungspflicht
-
-– Balkendurchtrennung
-– Selektive
-Amygdalohippokampektomie
-– Multiple subapiale
-Operation nach
-Morell-Whisler
-– Vagusstimulation
-
-Voraussetzungen
-
-gültig ab
-
-Sofern die Abklärung ergibt, dass eine
-kurative «Herdchirurgie» nicht indiziert ist
-und mit einem palliativen Verfahren eine
-verbesserte Anfallskontrolle und Lebensqualität ermöglicht wird.
 Abklärung und Durchführung an einem
 Epilepsiezentrum, das über die nötige diagnostische Infrastruktur, insbesondere Elektrophysiologie, MRI, PET, über Neuropsychologie sowie über die chirurgischtherapeutische Erfahrung und adäquate
 Nachbehandlungsmöglichkeiten verfügt.
@@ -4058,17 +4187,10 @@ Nein
 Denervation der
 Facettengelenke
 mittels Radiofrequenztherapie
-Spondylodese mittels
-Diskuskäfigen
-oder Knochentransplantat
 
 Nein
 
-56
-
 Nein
-
-Ja
 
 Bei der Behandlung von Schmerzen der
 lumbalen intervertebralen Gelenke.
@@ -4077,25 +4199,11 @@ lumbalen intervertebralen Gelenke.
 1.1.2004/
 1.1.2005
 
-Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers und
-mit ausdrücklicher Bewilligung des Vertrauensarztes oder der Vertrauensärztin.
-– Instabilität der Wirbelsäule mit Diskushernie, Diskushernienrezidiv oder
-Stenose bei Patienten oder Patientinnen
-mit therapieresistenten invalidisierenden
-spondylogenen oder radikulären
-Schmerzen, bedingt durch klinisch und
-radiologisch nachgewiesene instabile,
-degenerative Pathologien der Wirbelsäule
-– nach Misserfolg einer hinteren Spondylodese mit Pedikelschraubensystem
-
-1.1.1999
-1.1.2002/
-1.7.2002/
-1.1.2004
+57
 
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -4105,10 +4213,32 @@ Voraussetzungen
 
 gültig ab
 
+Spondylodese mittels
+Diskuskäfigen
+oder Knochentransplantat
+
+Ja
+
+1.1.1999
+1.1.2002/
+1.7.2002/
+1.1.2004
+
 BandscheibenProthesen
 
 Ja
 
+Kostenübernahme nur auf vorgängige
+besondere Gutsprache des Versicherers und
+mit ausdrücklicher Bewilligung des Vertrauensarztes oder der Vertrauensärztin.
+– Instabilität der Wirbelsäule mit Diskushernie, Diskushernienrezidiv oder
+Stenose bei Patienten oder Patientinnen
+mit therapieresistenten invalidisierenden
+spondylogenen oder radikulären
+Schmerzen, bedingt durch klinisch und
+radiologisch nachgewiesene instabile,
+degenerative Pathologien der Wirbelsäule
+– nach Misserfolg einer hinteren Spondylodese mit Pedikelschraubensystem
 Symptomatische degenerative Erkrankung
 der Bandscheiben der Hals- und Lendenwirbelsäule.
 Eine 3-monatige (HWS) beziehungsweise
@@ -4136,10 +4266,22 @@ schweizerische Gesellschaft für Orthopädie
 und die Schweizerische Gesellschaft für
 Neurochirurgie.
 
+58
+
 1.1.2004/
 1.1.2005
 bis
 31.12.2007
+
+832.112.31
+
+Krankenpflege-Leistungsverordnung
+
+Massnahmen
+
+Leistungspflicht
+
+Voraussetzungen
 
 2.4
 Physikalische Medizin, Rheumatologie
@@ -4157,24 +4299,6 @@ Synoviorthese
 Ja
 Low-Level-LaserNein
 Therapie
-
-25.3.1971
-
-12.5.1977
-
-12.5.1977
-1.1.2001
-
-57
-
-832.112.31
-
-Massnahmen
-
-Krankenversicherung
-
-Leistungspflicht
-
 2.5
 Krebsbehandlung
 Krebsbehandlung mit Ja
@@ -4190,19 +4314,17 @@ Nein
 
 Extrakorporelle
 Photochemotherapie
-Brachytherapie mit
-Jod-125-seeds zur
-Behandlung des
-Prostatakarzinoms
-
-58
 
 Ja
-Ja
-
-Voraussetzungen
 
 gültig ab
+
+25.3.1971
+
+12.5.1977
+
+12.5.1977
+1.1.2001
 
 27.8.1987
 1.1.1993
@@ -4222,6 +4344,35 @@ Bei Melanomen und Sarkomen mit
 – Befall oder Infiltration der Extremitäten-Wurzel (z. B. Inguinalbefall);
 – Fernmetastasen
 Beim kutanen T-Zell-Lymphom (SézarySyndrom).
+
+1.1.1997/
+1.1.2001
+
+1.1.2001
+
+1.1.1997
+
+59
+
+832.112.31
+
+Krankenversicherung
+
+Massnahmen
+
+Leistungspflicht
+
+Voraussetzungen
+
+gültig ab
+
+Brachytherapie mit
+Jod-125-seeds zur
+Behandlung des
+Prostatakarzinoms
+
+Ja
+
 In Evaluation
 Lokalisiertes Prostatakarzinom mit niedrigem oder mittlerem Rezidivrisiko und
 – einer Lebenserwartung > 5 Jahre
@@ -4237,26 +4388,10 @@ Form
 Einheitliches Evaluationsdesign mit
 Mengen- und Kostenstatistik.
 
-1.1.1997/
-1.1.2001
-
-1.1.2001
-
-1.1.1997
 1.7.2002/
 1.1.2005
 bis
 31.12.2008
-
-832.112.31
-
-Krankenpflege-Leistungsverordnung
-
-Massnahmen
-
-Leistungspflicht
-
-Voraussetzungen
 
 3
 Gynäkologie, Geburtshilfe
@@ -4287,11 +4422,10 @@ einer Frau in gebärfähigem Alter ist die
 Sterilisation eine Pflichtleistung, wenn
 eine Schwangerschaft wegen eines voraussichtlich bleibenden krankhaften Zustandes
 oder einer körperlichen Anomalie zu einer
-Gefährdung des Lebens oder zu einer
-voraussichtlich dauernden gesundheitlichen Schädigung der Patientin führen
-müsste, und andere Methoden der
-Schwangerschaftsverhütung aus medizinischen Gründen (im Sinne weitherziger
-Interpretation) nicht in Betracht kommen.
+Gefährdung des Lebens oder zu einer voraussichtlich dauernden gesundheitlichen
+Schädigung der Patientin führen müsste
+und andere Methoden der Schwangerschaftsverhütung aus medizinischen Gründen (im Sinne weitherziger Interpretation)
+nicht in Betracht kommen.
 – beim Ehemann
 Ja
 Wo die zu vergütende Sterilisation der
@@ -4301,29 +4435,8 @@ Frau für die Kosten der Sterilisation des
 Ehemannes aufzukommen.
 Laser bei CervixJa
 Carcinom in situ
-Nicht chirurgische
-Ja
-Bei therapieresistenten funktionellen
-Ablation des
-Menorrhagien in der Prämenopause.
-Endometriums
-Embolisation von
-Nein
-Gebärmuttermyomen
-Papanicolau-Test zur Ja
-Früherkennung des
-Zervixkarzinoms
-(Art. 12 Bst. c KLV)
-DünnschichtJa
-Zytologie zur Früherkennung des
-Zervixkarzinoms mit
-den Methoden
-ThinPrep oder
-Autocyte Prep /
-SurePath
-(Art. 12 Bst. c KLV)
 
-gültig ab
+60
 
 23.3.1972/
 1.1.1997
@@ -4336,30 +4449,39 @@ gültig ab
 1.1.1993
 
 1.1.1993
-1.1.1998
-1.1.2004/
-1.1.2005
-1.1.1996
-
-1.4.2003/
-1.7.2005
-
-59
 
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
-Nachweis des Human- Nein
-Papilloma-Virus beim
+Voraussetzungen
+
+gültig ab
+
+Nicht chirurgische
+Ablation des
+Endometriums
+Embolisation von
+Gebärmuttermyomen
+Papanicolau-Test zur
+Früherkennung des
+Zervixkarzinoms
+(Art. 12 Bst. c KLV)
+DünnschichtZytologie zur Früherkennung des
+Zervixkarzinoms mit
+den Methoden
+ThinPrep oder
+Autocyte Prep /
+SurePath
+(Art. 12 Bst. c KLV)
+Nachweis des HumanPapilloma-Virus beim
 Cervix-Screening
 (Art. 12 Bst.c KLV)
 Radiologisch und
-Ja
 ultraschallgesteuerte
 minimal invasive
 Mammaeingriffe
@@ -4367,18 +4489,37 @@ Mammaeingriffe
 Mammatome, ABBI,
 Siteselect)
 Schlingenoperation
-Ja
 zur Behandlung der
 Stressinkontinenz bei
 der Frau
 
-Voraussetzungen
+Ja
 
-gültig ab
+Bei therapieresistenten funktionellen
+Menorrhagien in der Prämenopause.
+
+1.1.1998
+
+Nein
+
+1.1.2004/
+1.1.2005
+1.1.1996
+
+Ja
+
+Ja
+
+1.4.2003/
+1.7.2005
+
+Nein
 
 In Evaluation
 
 1.7.2002
+
+Ja
 
 In Evaluation
 Gemäss den Richtlinien der Schweizerischen Gesellschaft für Senologie vom
@@ -4389,6 +4530,8 @@ Kosten- und Mengenstatistik.
 1.7.2002
 bis
 31.12.2007
+
+Ja
 
 – Gemäss den Empfehlungen der Arbeits- 1.1.2004/
 gemeinschaft für Urogynäkologie und
@@ -4419,41 +4562,48 @@ Gruppenturnen für
 Nein
 übergewichtige
 Kinder
-Atemmonitoring;
-Ja
-Bei Risikosäuglingen auf Anordnung
-Atem- und Herzeines Arztes oder einer Ärztin einer
-frequenzmonitoring
-regionalen SIDS-Abklärungsstelle.
-Hüftsonographie
-Ja
-Im Alter von 0–6 Wochen, durch speziell
-nach Graf bei
-in dieser Methode ausgebildete Ärzte
-Neugeborenen
-und Ärztinnen.
-Stationäre wohnortNein
-ferne Behandlung bei
-schwerem Übergewicht
-
-60
 
 7.3.1974
 1.1.1993
 16.2.1978
 18.1.1979
-25.8.1988/
-1.1.1996
-1.7.2004
-1.1.2005
+
+61
 
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
 Leistungspflicht
+
+Voraussetzungen
+
+gültig ab
+
+Atemmonitoring;
+Atem- und Herzfrequenzmonitoring
+Hüftsonographie
+nach Graf bei
+Neugeborenen
+Stationäre wohnortferne Behandlung bei
+schwerem Übergewicht
+
+Ja
+
+Bei Risikosäuglingen auf Anordnung
+eines Arztes oder einer Ärztin einer
+regionalen SIDS-Abklärungsstelle.
+Im Alter von 0–6 Wochen, durch speziell
+in dieser Methode ausgebildete Ärzte
+und Ärztinnen.
+
+25.8.1988/
+1.1.1996
+
+Ja
+Nein
 
 5
 Dermatologie
@@ -4479,7 +4629,9 @@ Ambulante BalneoPhototherapie
 
 Ja
 
-gültig ab
+62
+
+1.1.2005
 
 15.11.1979
 Sofern unter verantwortlicher Aufsicht
@@ -4519,15 +4671,8 @@ Potenziale als Gegenstand ophthalmologischer Spezialuntersuchungen
 Ultraschallbiometrie
 des Auges vor
 Staroperationen
-Laser bei:
-– diabetischer
-Retinopathie
-– Retinaleiden (inkl.
-Apoplexia retinae)
-– Kapsulotomie
-– Trabekulotomie
 
-Voraussetzungen
+1.7.2004
 
 Sofern vom Arzt oder der Ärztin selbst
 oder unter unmittelbarer ärztlicher Aufsicht durchgeführt.
@@ -4548,6 +4693,27 @@ Ja
 
 8.12.1983
 
+832.112.31
+
+Krankenpflege-Leistungsverordnung
+
+Massnahmen
+
+Laser bei:
+– diabetischer
+Retinopathie
+– Retinaleiden (inkl.
+Apoplexia retinae)
+– Kapsulotomie
+– Trabekulotomie
+Refraktive Chirurgie
+(Keratotomie mittels
+Laser oder chirurgisch)
+
+Leistungspflicht
+
+gültig ab
+
 Ja
 
 1.1.1993
@@ -4558,11 +4724,92 @@ Ja
 
 Ja
 Ja
+Ja
 
 1.1.1993
 1.1.1993
+1.1.1995/
+1.1.1997/
+1.1.2005
 
-61
+Refraktive Korrektur
+mittels Intraokularlinse
+
+Ja
+
+Deckung von CorneaDefekten mittels
+Amnionmembran
+Photodynamische
+Therapie der
+Makuladegeneration
+mit Verteporfin
+
+Ja
+
+Dilatation bei Tränenkanalstenose
+mit Lacri-Cath
+Dilatation von
+Tränengangsstenosen
+mittels Ballonkatheter
+
+Voraussetzungen
+
+Leistungspflicht ausschliesslich wenn eine
+durch Brillengläser nicht korrigierbare
+Anisometropie von mehr als 3 Dioptrien
+und eine dauerhafte Kontaktlinsenunverträglichkeit vorliegt; zur Korrektur
+eines Auges auf durch Brillen korrigierbare Werte.
+Kostenübernahme nur auf vorgängige
+besondere Gutsprache des Versicherers
+und mit ausdrücklicher Bewilligung des
+Vertrauensarztes oder der Vertrauensärztin.
+Leistungspflicht ausschliesslich bei Aniso- 1.1.2000/
+metropie von mehr als 10 Dioptrien in
+1.1.2005
+Kombination mit Keratotomie.
+Kostenübernahme nur auf vorgängige
+besondere Gutsprache des Versicherers
+und mit ausdrücklicher Bewilligung des
+Vertrauensarztes oder der Vertrauensärztin.
+1.1.2001
+
+Ja
+
+Exudative, prädominant klassische Form
+der altersbedingten Makuladegeneration
+
+1.1.2006
+
+Ja
+
+In Evaluation
+– Andere Formen der altersbedingten
+Makuladegeneration
+– Pathologische Myopie
+Führung eines einheitlichen Evaluationsregisters mit Mengen- und Kostenstatistik.
+
+1.7.2000/
+1.7.2002/
+1.1.2004/
+1.1.2005/
+1.1.2006
+bis
+31.12.2008
+1.1.2003/
+1.1.2005
+
+– Mit oder ohne Stent-Einlage
+– Ausführung durch interventionelle
+Radiologen und Radiologinnen mit entsprechender Erfahrung
+
+1.1.2006
+bis
+31.12.2006
+
+Nein
+Ja
+
+63
 
 832.112.31
 
@@ -4576,79 +4823,10 @@ Voraussetzungen
 
 gültig ab
 
-Refraktive Chirurgie
-(Keratotomie mittels
-Laser oder chirurgisch)
-
-Ja
-
-1.1.1995/
-1.1.1997/
-1.1.2005
-
-Refraktive Korrektur
-mittels Intraokularlinse
-
-Ja
-
-Leistungspflicht ausschliesslich wenn eine
-durch Brillengläser nicht korrigierbare
-Anisometropie von mehr als 3 Dioptrien
-und eine dauerhafte Kontaktlinsenunverträglichkeit vorliegt; zur Korrektur
-eines Auges auf durch Brillen korrigierbare Werte.
-Kostenübernahme nur auf vorgängige
-besondere Gutsprache des Versicherers
-und mit ausdrücklicher Bewilligung des
-Vertrauensarztes oder der Vertrauensärztin.
-Leistungspflicht ausschliesslich bei Anisometropie von mehr als 10 Dioptrien in
-Kombination mit Keratotomie.
-Kostenübernahme nur auf vorgängige
-besondere Gutsprache des Versicherers
-und mit ausdrücklicher Bewilligung des
-Vertrauensarztes oder der Vertrauensärztin.
-
-Deckung von CorneaDefekten mittels
-Amnionmembran
-Photodynamische
-Therapie der
-Makuladegeneration
-mit Verteporfin
-
-Ja
-
-Dilatation bei Tränenkanalstenose
-mit Lacri-Cath
 Scanning-LaserOphthalmoskopie
 
-Nein
-
-62
-
 Ja
 
-Ja
-
-1.1.2000/
-1.1.2005
-
-1.1.2001
-In Evaluation
-Kostenübernahme nur auf vorgängige
-besondere Gutsprache des Versicherers
-und mit ausdrücklicher Bewilligung des
-Vertrauensarztes oder der Vertrauensärztin.
-Maximal vier Behandlungen pro Jahr.
-Führung eines einheitlichen Evaluationsregisters mit Mengen- und Kostenstatistik.
-
-1.7.2000/
-1.7.2002/
-1.1.2004/
-1.1.2005
-bis
-31.12.2005
-
-1.1.2003/
-1.1.2005
 Indikationen:
 – zur Therapiekontrolle bei schwer
 behandelbarem Glaukom, zur Evaluation vor chirurgischem Eingriff
@@ -4657,16 +4835,6 @@ Untersuchung am Zentrum, an dem der
 Eingriff durchgeführt werden soll
 
 1.1.2004
-
-832.112.31
-
-Krankenpflege-Leistungsverordnung
-
-Massnahmen
-
-Leistungspflicht
-
-Voraussetzungen
 
 7
 Oto-Rhino-Laryngologie
@@ -4684,57 +4852,49 @@ nach Methode
 Tomatis (sog. AudioPsychophonologie)
 Stimmprothese
 Ja
-
-Laseranwendung bei:
-– Papillomatose der
-Atemwege
-– Zungenresektion
-Cochlea-Implantat
-zur Behandlung beidseitiger Taubheit ohne
-nutzbare Hörreste
-
-Implantation eines
-Ja
-knochenverankerten
-perkutanen Hörgerätes
-
-23.3.1972
-
-7.3.1974
-18.1.1979
-
 Implantation anlässlich einer totalen
 Laryngektomie oder nach erfolgter totaler
 Laryngektomie. Der Wechsel einer
 implantierten Stimmprothese gehört zur
 Pflichtleistung.
-
+Laseranwendung bei:
+– Papillomatose der
 Ja
+Atemwege
+– Zungenresektion
 Ja
+Cochlea-Implantat
 Ja
-
-gültig ab
-
-1.3.1995
-
-1.1.1993
-Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers und
-mit ausdrücklicher Bewilligung des Vertrauensarztes oder der Vertrauensärztin.
+Kostenübernahme nur auf vorgängige bezur Behandlung beidsondere Gutsprache des Versicherers und
+seitiger Taubheit ohne
+mit ausdrücklicher Bewilligung des Vernutzbare Hörreste
+trauensarztes oder der Vertrauensärztin.
 Bei peri- und postlingual ertaubten
 Kindern und spät ertaubten Erwachsenen.
 In folgenden Zentren: Hôpital cantonal
 universitaire de Genève, Universitätsspitäler Basel, Bern und Zürich, Kantonsspital Luzern.
 Das Hörtraining im Zentrum ist als
 Bestandteil der Therapie zu übernehmen.
+Implantation eines
+Ja
 Indikationen:
-– chirurgisch nicht korrigierbare Erkrankungen und Missbildungen von Mittelohr und äusserem Gehörgang
+knochenverankerten
+– chirurgisch nicht korrigierbare Erkranperkutanen Hörgerätes
+kungen und Missbildungen von Mittelohr und äusserem Gehörgang
 – Umgehung eines riskanten chirurgischen Eingriffes am einzig hörenden
 Ohr
 – Intoleranz eines Luftleitungsgerätes
-– Ersatz eines konventionellen Knochenleitungsgerätes bei Auftreten von
-Beschwerden, ungenügendem Halt oder
-ungenügender Funktion.
 
+64
+
+23.3.1972
+
+7.3.1974
+18.1.1979
+
+1.3.1995
+
+1.1.1993
 1.1.1993
 1.4.1994/
 1.7.2002/
@@ -4742,17 +4902,11 @@ ungenügender Funktion.
 
 1.1.1996
 
-63
-
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
-
-Leistungspflicht
-
-Voraussetzungen
 
 Implantation des
 Mittel-Ohrimplantatsystems Typ «Vibrant
@@ -4763,8 +4917,15 @@ Laser-Vaporisierte
 Palatoplastik
 Speichelsteinlithotripsie
 
+Leistungspflicht
+
+Voraussetzungen
+
 Ja
 
+– Ersatz eines konventionellen Knochenleitungsgerätes bei Auftreten von
+Beschwerden, ungenügendem Halt oder
+ungenügender Funktion.
 Einsatz bei Patienten und Patientinnen, die 1.1.2005
 aus medizinischen oder audiologischen
 Gründen kein konventionelles Hörgerät
@@ -4784,8 +4945,6 @@ Ja
 Substitutionsbehandlung bei
 Opiatabhängigkeit
 
-64
-
 Ja
 Ja
 
@@ -4801,46 +4960,41 @@ die entsprechende Erfahrung verfügt
 1.1.2000/
 1.1.2001/
 1.1.2004
-25.3.1971
 
+25.3.1971
 Leistungskürzungen zulässig bei nachgewiesenem schweren Selbstverschulden.
 1. Einhaltung folgender Bestimmungen,
 1.1.2001
 Richtlinien und Empfehlungen:
-a. Bei der methadongestützten
-Behandlung: Methadonbericht
-«Suchtmittelersatz in der Behandlung Heroinabhängiger in der
-Schweiz» Dezember 1995 (dritte
-Auflage);
+a. Bei der methadongestützten Behandlung: Methadonbericht «Suchtmittelersatz in der Behandlung Heroinabhängiger in der Schweiz» Dezember
+1995 (dritte Auflage);
 b. Bei der buprenorphingestützten
 Behandlung: Empfehlungen des
 BAG an die kantonalen Gesundheitsbehörden für die Anwendung von
-Buprenorphin (Subutex) zur Behandlung von Opioidabhängigen, Januar
-2000;
-c. Bei der heroingestützten Behandlung: Die Bestimmungen der
-Verordnung über die ärztliche Verschreibung von Heroin vom 8. März
-1999 (SR 812.121.6) sowie die
-Richtlinien und Empfehlungen des
-Handbuches des BAG zur heroingestützten Behandlung «Richtlinien,
-Empfehlungen, Information»,
-September 2000.
-2. Die verwendete Substanz oder das
-verwendete Präparat muss in der Arzneimittelliste mit Tarif (ALT) oder in
-der Spezialitätenliste (SL) in der von
-Swissmedic genehmigten therapeutischen Gruppe (IT) aufgeführt sein.
+Buprenorphin (Subutex) zur
+Behandlung von Opioidabhängigen,
+Januar 2000;
+c. Bei der heroingestützten Behandlung: Die Bestimmungen der Verordnung über die ärztliche Verschreibung von Heroin vom 8. März 1999
+(SR 812.121.6) sowie die Richtlinien
+und Empfehlungen des Handbuches
+des BAG zur heroingestützten Behandlung «Richtlinien, Empfehlungen, Information», September 2000.
+
+65
 
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
 Voraussetzungen
 
-gültig ab
-
+2. Die verwendete Substanz oder das
+verwendete Präparat muss in der Arzneimittelliste mit Tarif (ALT) oder in
+der Spezialitätenliste (SL) in der von
+Swissmedic genehmigten therapeutischen Gruppe (IT) aufgeführt sein.
 3. Die Substitutionsbehandlung umfasst
 die folgenden Leistungen:
 a. ärztliche Leistungen:
@@ -4878,19 +5032,16 @@ oder des Präparates
 – Buchhaltung über den Wirkstoff
 und Berichterstattung an die
 Behörde
-– Berichterstattung an den verantwortlichen Arzt oder die verantwortliche Ärztin
-– Beratung
-4. Die Leistung muss von der nach
-Ziffer 1 zuständigen Einrichtung
-erbracht werden.
 
-65
+66
+
+gültig ab
 
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -4898,6 +5049,10 @@ Voraussetzungen
 
 gültig ab
 
+– Berichterstattung an den verantwortlichen Arzt oder die verantwortliche Ärztin
+– Beratung
+4. Die Leistung muss von der nach Ziffer 1
+zuständigen Einrichtung erbracht werden.
 5. Für die Substitutionsbehandlung wird
 eine pauschale Vergütung vereinbart.
 Opiatentzugseilverfahren (UROD)
@@ -4978,28 +5133,17 @@ Knochendensitometrie
 RöntgenAbsorptiometrie
 (DEXA)
 
-66
-
 Keine Routineuntersuchungen (Screening). 15.11.1979
-– bei einer klinisch manifesten Osteo1.3.1995
-porose und nach einem Knochenbruch
+– bei einer klinisch manifesten Osteoporose und nach einem Knochenbruch
 bei inadäquatem Trauma
 – bei Langzeit-Cortisontherapie oder
 Hypogonadismus
-– gastrointestinale Erkrankungen
-1.1.1999
-(Malabsorption, Morbus Crohn, Colitis
-ulcerosa)
-– primärer Hyperparathyreoïdismus
-(sofern keine klare Operationsindikation
-besteht)
-– Osteogenesis imperfecta
-Die DEXA-Untersuchungskosten werden 1.3.1995
-nur in einer Körperregion übernommen.
+
+1.3.1995
+
+67
 
 832.112.31
-
-Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -5015,23 +5159,33 @@ Methoden:
 – Knochenresorptionsmarker
 – Knochenformationsmarker
 
+Krankenversicherung
+
 Leistungspflicht
 
 Nein
 
 Voraussetzungen
 
+– gastrointestinale Erkrankungen
+1.1.1999
+(Malabsorption, Morbus Crohn, Colitis
+ulcerosa)
+– primärer Hyperparathyreoïdismus
+(sofern keine klare Operationsindikation
+besteht)
+– Osteogenesis imperfecta
+Die DEXA-Untersuchungskosten werden 1.3.1995
+nur in einer Körperregion übernommen.
 Spätere DEXA-Untersuchungen werden
 nur übernommen, wenn eine medikamentöse Behandlung erfolgt, und höchstens
 jedes zweite Jahr.
-
-gültig ab
-
 1.3.1995
 
 Nein
 
-1.1.2003
+1.1.2003/
+1.1.2006
 
 Nein
 
@@ -5047,8 +5201,8 @@ Nein
 
 9.2
 Andere bildgebende Verfahren
-Magnetische KernJa
-resonanz (MRI)
+Ja
+Magnetische Kernresonanz (MRI)
 Positron-EmissionsJa
 1. Durchführung in Zentren, welche die
 Tomographie (PET)
@@ -5062,8 +5216,7 @@ a. in der Kardiologie:
 – bei einem dokumentierten Status
 nach Infarkt und Verdacht auf
 «hibernating myocardium» vor
-einer Intervention (PTCA/
-CABG)
+einer Intervention (PTCA/CABG)
 – zum Nachweis oder Ausschluss
 einer Ischämie bei angiographisch
 dokumentierter Mehrgefässerkrankung oder bei komplexer
@@ -5071,12 +5224,10 @@ Koronaranatomie wie z.B. nach
 einer Revaskularisation, oder bei
 Verdacht auf Mirkrozirkulationsstörung
 – präoperativ vor einer Herztransplantation.
-b. in der Onkologie:
-– bei malignen Lymphomen:
-Staging, Resttumordiagnostik,
-Rezidivdiagnostik
-– Tumorstaging von nicht kleinzelligen Lungenkarzinomen und vom
-malignen Melanom
+
+68
+
+gültig ab
 
 1.1.1999
 1.1.1994/
@@ -5085,19 +5236,18 @@ malignen Melanom
 1.1.1999/
 1.1.2001/
 1.1.2004/
-1.1.2005
+1.1.2005/
+1.1.2006
 bis
-31.12.2005
-
-67
+30.6.2006
 
 832.112.31
+
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
 MagnetEnzephalographie
-
-Krankenversicherung
 
 Leistungspflicht
 
@@ -5105,18 +5255,27 @@ Nein
 
 Voraussetzungen
 
+gültig ab
+
+b. in der Onkologie:
+– bei malignen Lymphomen:
+Staging, Resttumordiagnostik,
+Rezidivdiagnostik
+– Tumorstaging von nicht kleinzelligen Lungenkarzinomen und vom
+malignen Melanom
 – beim Keimzellentumor des
 Mannes: Staging, Resttumordiagnostik nach Therapie
 – beim kolorektalen Karzinom:
 Restaging auf Lokalrezidiv,
 Lymphknotenmetastasen oder
 Fernmetastasen bei begründetem
-Verdacht (z. B. Tumormarkererhöhung); Diagnostik zur Differenzierung einer Narbe gegenüber einem Tumor. Resttumordiagnostik nach Therapie
+Verdacht (z. B. Tumormarkererhöhung); Diagnostik zur Differenzierung einer Narbe gegenüber
+einem Tumor. Resttumordiagnostik nach Therapie
 – beim Mammakarzinom: Lymphknotenstaging; Diagnostik von
 Fernmetastasen bei Hochrisikopatientinnen
-– bei Gastro-oesophagealen
+– bei gastro-oesophagealen
 Tumoren: Staging, Resttumordiagnostik, Rezidivdiagnostik
-– bei HNO Tumoren: Staging, Resttumordiagnostik, Rezidivdiagnostik
+– bei HNO-Tumoren: Staging, Resttumordiagnostik, Rezidivdiagnostik
 c. in der Neurologie:
 – präoperativ bei Hirntumoren.
 – präoperativ vor einer aufwendigen
@@ -5141,40 +5300,41 @@ Strahlentherapie
 ProtonenJa
 Bei intraokulären Melanomen.
 Strahlentherapie
-ProtonenJa
-In Evaluation
-Strahlentherapie
-Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers und
-mit ausdrücklicher Bewilligung des Vertrauensarztes oder der Vertrauensärztin.
-
-68
-
-gültig ab
 
 1.1.1993
 28.8.1986
+
+69
+
+832.112.31
+
+Krankenversicherung
+
+Massnahmen
+
+Leistungspflicht
+
+Voraussetzungen
+
+gültig ab
+
+ProtonenStrahlentherapie
+
+Ja
+
 1.1.2002/
 1.7.2002
 bis
 31.12.2006
 
-832.112.31
-
-Krankenpflege-Leistungsverordnung
-
-Massnahmen
-
 Radiochirurgie
 (LINAC, GammaKnife)
 
-Leistungspflicht
-
 Ja
 
-Nein
-
-Voraussetzungen
-
+In Evaluation
+Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers und
+mit ausdrücklicher Bewilligung des Vertrauensarztes oder der Vertrauensärztin.
 Indikationen:
 – Tumore im Bereich des Schädels:
 Chordome, Chondrosarkome, ORLTumoren (z.B. Plattenepithel-karzinome, Adenokarzinome, Adenoidcystische Karzinome, Mukoepidermoidkarzinome, Esthesioneuroblastome,
@@ -5212,17 +5372,17 @@ oder Kraniopharyngeomen
 In Evaluation
 – bei funktionellen Störungen
 
-gültig ab
+Nein
+
+70
 
 1.1.1996
 
 1.1.1996
-
-69
 
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -5297,14 +5457,12 @@ Phytotherapie
 
 Nein
 
-70
-
 1.1.1999/
 1.1.2000/
 1.4.2003
 
-1.7.1999
 Durch Ärztinnen oder Ärzte, deren
+1.7.1999
 Weiterbildung in dieser Disziplin durch die
 Verbindung der Schweizer Ärztinnen und
 Ärzte (FMH) anerkannt ist.
@@ -5324,11 +5482,13 @@ Verbindung der Schweizer Ärztinnen und
 1.1.2005/
 1.7.2005
 
+71
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -5340,6 +5500,8 @@ Rehabilitation
 Rehabilitation für
 Ja
 Patienten und Patientinnen mit Herz-Kreislauferkrankungen
+
+72
 
 Voraussetzungen
 
@@ -5389,17 +5551,17 @@ bis drei Wochen verkürzt werden.
 1.1.2000/
 1.1.2003
 
-71
-
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
 Leistungspflicht
 
 Voraussetzungen
+
+gültig ab
 
 Pulmonale
 Rehabilitation
@@ -5419,45 +5581,39 @@ Der Leiter oder die Leiterin des Programms muss durch die Schweizerische
 Gesellschaft für Pneumologie, Kommission für Pulmonale Rehabilitation und
 Patientenschulung, zertifiziert sein.
 Kostenübernahme maximal 1 mal pro Jahr.
-Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers und
-mit ausdrücklicher Bewilligung des
+Kostenübernahme nur auf vorgängige
+besondere Gutsprache des Versicherers
+und mit ausdrücklicher Bewilligung des
 Vertrauensarztes oder der Vertrauensärztin.
-
-72
-
-gültig ab
-
-Krankenpflege-Leistungsverordnung
-
-832.112.31
-Anhang 2142
-(Art. 20)
-
-Mittel- und Gegenstände-Liste
-
-Anhang 3143
-(Art. 28)
-
-Analysenliste
-
-Anhang 4144
-(Art. 29)
-
-Arzneimittelliste mit Tarif
-
-142
-
-In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Jan. 2005
-(siehe AS 2004 5401 Ziff. II Abs. 2).
-143 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Juli 2005
-(siehe AS 2005 2879 Ziff. I).
-144 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Juli 2005
-(siehe AS 2005 2875 Ziff. II Abs. 2).
 
 73
 
 832.112.31
 
-74
-
 Krankenversicherung
+
+Anhang 2153
+(Art. 20)
+
+Mittel- und Gegenstände-Liste
+
+Anhang 3154
+(Art. 28)
+
+Analysenliste
+
+Anhang 4155
+(Art. 29)
+
+Arzneimittelliste mit Tarif
+
+153
+
+In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Jan. 2006
+(siehe AS 2006 23 Ziff. II Abs. 2).
+154 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Jan. 2006
+(siehe AS 2006 23 Ziff. II Abs. 3).
+155 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Juli 2005
+(siehe AS 2005 2875 Ziff. II Abs. 2).
+
+74
