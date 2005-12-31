@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.100"
 title: "Personalgesetz"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/15244/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/15245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3603"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Subsidiäre Anwendung des Obligationenrechts
 § 4. Soweit dieses Gesetz nichts anderes bestimmt, gelten für das Arbeitsverhältnis die Artikel 319–362 des schweizerischen Obligationenrechts als kantonales öffentliches Recht.
 
 1
-1. 9. 2000 56
+1. 1. 2006 72
 
 162.100
 
@@ -121,7 +121,7 @@ Woche gekündigt werden. Danach beträgt die Kündigungsfrist 30 Tage
 jeweils auf das Ende eines Monats.
 
 3
-1. 9. 2000 56
+1. 1. 2006 72
 
 162.100
 
@@ -129,16 +129,13 @@ Staatspersonal: Dienstverhältnis
 
 iv. rechte und pflichten aus dem arbeitsverhältnis
 Arbeitsleistung
-§ 12. Die Mitarbeiterinnen und Mitarbeiter sind zur persönlichen
-Arbeitsleistung entsprechend den gesetzlichen Bestimmungen, ihrem
-Arbeitsvertrag und gemäss den Weisungen des Arbeitgebers verpflichtet.
+§ 12. Die Mitarbeiterinnen und Mitarbeiter sind zur persönlichen Arbeitsleistung entsprechend den gesetzlichen Bestimmungen, ihrem Arbeitsvertrag und gemäss den Weisungen des Arbeitgebers verpflichtet.
 2
 Sie haben die ihnen übertragenen Aufgaben sorgfältig, gewissenhaft
 und wirtschaftlich auszuführen und dabei die Interessen des Arbeitgebers zu wahren.
 3
 Sofern erforderlich haben die Mitarbeiterinnen und Mitarbeiter
-neue Aufgaben bzw. ein der Ausbildung und den Fähigkeiten entsprechendes anderes Aufgabengebiet am selben oder an einem anderen
-Arbeitsort zu übernehmen.
+neue Aufgaben bzw. ein der Ausbildung und den Fähigkeiten entsprechendes anderes Aufgabengebiet am selben oder an einem anderen Arbeitsort zu übernehmen.
 Ferien und Urlaub
 § 13. Die Mitarbeiterinnen und Mitarbeiter haben jährlich mindestens 4 Wochen Ferien. Vom Kalenderjahr an, in dem das 50. bzw.
 60. Altersjahr vollendet wird, beträgt der Anspruch fünf bzw. sechs Wochen. Der Regierungsrat kann für bestimmte Berufsgruppen weitergehende Ferienansprüche festsetzen.
@@ -187,8 +184,7 @@ Wohnsitz
 § 17. Wenn die Tätigkeit es erfordert, kann die Mitarbeiterin oder
 der Mitarbeiter für die Dauer des Arbeitsverhältnisses verpflichtet
 werden,
-a) den Wohnsitz im Kanton oder in einem bestimmten Gebiet zu
-nehmen oder;
+a) den Wohnsitz im Kanton oder in einem bestimmten Gebiet zu nehmen oder;
 b) eine Dienstwohnung zu beziehen.
 Ablehnung von Vorteilen
 § 18. Mitarbeiterinnen und Mitarbeitern ist es verboten, Geschenke
@@ -204,7 +200,7 @@ Diese Verpflichtung bleibt auch nach Beendigung des Arbeitsverhältnisses besteh
 Keine Geheimhaltungspflicht besteht in Fällen, in denen die Gesetzgebung die Aussage- oder Publikationspflicht vorsieht.
 
 5
-1. 9. 2000 56
+1. 1. 2006 72
 
 162.100
 
@@ -255,9 +251,8 @@ Personalgesetz
 
 Vorsorgliche Massnahmen
 § 25. Wenn der geordnete Vollzug der Aufgaben gefährdet ist, kann
-die Anstellungsbehörde vorsorgliche Massnahmen anordnen. Namentlich kann sie unter Beibehaltung des bisherigen Lohnanspruches
-die Änderung des Aufgabengebietes am selben oder an einem anderen
-Arbeitsplatz oder die Freistellung verfügen.
+die Anstellungsbehörde vorsorgliche Massnahmen anordnen. Namentlich kann sie unter Beibehaltung des bisherigen Lohnanspruches die
+Änderung des Aufgabengebietes am selben oder an einem anderen Arbeitsplatz oder die Freistellung verfügen.
 2
 Für die Anordnung unaufschiebbarer vorsorglicher Massnahmen
 sind alle Vorgesetzten zuständig. Die Anordnung ist unverzüglich der
@@ -289,7 +284,7 @@ g) Tod
 h) Ablauf der Amtsdauer oder vorzeitige Auflösung des Arbeitsverhältnisses während der Amtsperiode.
 
 7
-1. 9. 2000 56
+1. 1. 2006 72
 
 162.100
 
@@ -373,7 +368,7 @@ Erfolgt die vorzeitige Pensionierung im gegenseitigen Einvernehmen, so kann der 
 gegenüber der Pensionskasse eine Einmaleinlage zugunsten der versicherten Person leisten. Die Zuständigkeit liegt beim Regierungsrat.
 
 9
-1. 9. 2000 56
+1. 1. 2006 72
 
 162.100
 
@@ -419,18 +414,18 @@ Personalgesetz
 
 vii. rechtsmittel, instanzen und verfahren
 Allgemeine Vorschriften
-§ 40. Verfügungen gemäss den §§ 24 und 25 sowie betreffend Kündigung und fristlose Auflösung des Arbeitsverhältnisses können mittels
-Rekurs bei der Personalrekurskommission und deren Entscheid beim
-Regierungsrat angefochten werden. Entscheidet der Regierungsrat
-nicht endgültig, steht der Rekurs an das Verwaltungsgericht offen. Der
-Rekurs ist vor allen Rekursinstanzen jeweils innert 10 Tagen nach der
-Zustellung der Verfügung oder des Entscheids schriftlich anzumelden.
-Binnen 30 Tagen, vom gleichen Zeitpunkt an gerechnet, ist eine schriftliche Rekursbegründung einzureichen. Diese Fristen sind nicht erstreckbar.
+§ 40.1) Verfügungen gemäss den §§ 24 und 25 sowie betreffend Kündigung, fristlose Auflösung des Arbeitsverhältnisses und Abfindungen
+nach § 36 Abs. 1 können mittels Rekurs bei der Personalrekurskommission und deren Entscheid nach den §§ 42 und 43 beim Regierungsrat
+oder beim Verwaltungsgericht angefochten werden. Der Rekurs ist vor
+allen Rekursinstanzen jeweils innert 10 Tagen nach der Zustellung der
+Verfügung oder des Entscheids schriftlich anzumelden. Wird bei der
+Personalrekurskommission Rekurs erhoben, ist binnen 30 Tagen, vom
+gleichen Zeitpunkt an gerechnet, eine schriftliche Rekursbegründung
+einzureichen. Diese Fristen sind nicht erstreckbar.
 2
 Ein Entscheid über den Entzug oder die Wiederherstellung der aufschiebenden Wirkung auf Antrag einer Partei kann nicht mittels Rekurses selbständig angefochten werden.
 3
-Die Anstellungsbehörde kann mit Genehmigung des Regierungsrates gegen einen Entscheid der Personalrekurskommission selbständig
-Rekurs an das Verwaltungsgericht erheben.
+Die Anstellungsbehörde kann gegen einen Entscheid der Personalrekurskommission selbständig Rekurs beim Verwaltungsgericht erheben.
 4
 Der Rechtsschutz vor allen Rekursinstanzen soll den Grundsatz
 eines raschen und einfachen Verfahrens befolgen. Das Verfahren ist
@@ -438,26 +433,35 @@ kostenlos, ausser bei Mutwilligkeit.
 5
 Unter Vorbehalt der Regelungen in diesem Gesetz finden die Bestimmungen des Organisationsgesetzes und des Verwaltungsrechtspflegegesetzes Anwendung.
 Personalrekurskommission
-§ 41. Der Regierungsrat wählt auf seine Amtszeit eine weisungsunabhängige, paritätisch aus Vertreterinnen und Vertretern der Arbeitgeber- sowie der Arbeitnehmerschaft bestehende Personalrekurskommission, deren Präsidentin oder Präsidenten sowie mindestens zwei
+§ 41.2) Der Regierungsrat wählt auf seine Amtszeit eine weisungsunabhängige, paritätisch aus Vertreterinnen und Vertretern der Arbeitgeber- sowie der Arbeitnehmerschaft bestehende Personalrekurskommission, deren Präsidentin oder Präsidenten sowie mindestens zwei
 weitere Mitglieder als Stellvertretung. Die Mitglieder des Präsidiums
 verfügen über eine juristische Ausbildung.
 2
 Die Präsidentin oder der Präsident der Personalrekurskommission
 trifft ohne Verzug die erforderlichen Anordnungen für die Durchführung des Verfahrens und stellt den Rekurs der Behörde, welche die angefochtene Verfügung erlassen hat, zur Stellungnahme zu. Bei komplizierten Sachverhalten kann ein weiterer Schriftenwechsel angeordnet
 werden.
-3
-Zur Verhandlung haben die Parteien in der Regel persönlich zu erscheinen. Die Verhandlung ist nicht öffentlich. Die rekurrierende Partei kann sich jedoch von einer Person ihres Vertrauens zur Verhandlung begleiten lassen. Eine Partei kann sich auf begründetes Gesuch
-vor der Personalrekurskommission vertreten lassen, wenn sie nachweisbar aus entschuldbaren Gründen am persönlichen Erscheinen verhindert oder die Streitsache kompliziert ist.
+
+1)
+
+2)
+
+§ 40 Abs. 1 und 3 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1.
+2006, publiziert am 21. 1. 2006; Ratschlag Nr. 04.0683.01).
+§ 41 Abs. 5 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 21. 1. 2006; Ratschlag Nr. 04.0683.01); Abs. 6 und 7 beigefügt durch
+denselben GRB; dadurch wurden die bisherigen Abs. 6 und 7 zu Abs. 8 und 9.
 
 11
-1. 9. 2000 56
+1. 1. 2006 72
 
 162.100
 
 Staatspersonal: Dienstverhältnis
 
-4
+3
 
+Zur Verhandlung haben die Parteien in der Regel persönlich zu erscheinen. Die Verhandlung ist nicht öffentlich. Die rekurrierende Partei kann sich jedoch von einer Person ihres Vertrauens zur Verhandlung begleiten lassen. Eine Partei kann sich auf begründetes Gesuch
+vor der Personalrekurskommission vertreten lassen, wenn sie nachweisbar aus entschuldbaren Gründen am persönlichen Erscheinen verhindert oder die Streitsache kompliziert ist.
+4
 Die Personalrekurskommission stellt den Sachverhalt von Amtes
 wegen fest. Sie entscheidet mit freier Kognition unter Einschluss der
 Angemessenheit jeweils mit drei Mitgliedern. Die Präsidentin oder der
@@ -466,37 +470,27 @@ die Arbeitgeber- und die Arbeitnehmerschaft.
 5
 Die Personalrekurskommission trifft ihren Entscheid nach geheimer
 Beratung. Beurteilt sie eine Kündigung oder eine fristlose Auflösung
-des Arbeitsverhältnisses als widerrechtlich, so ordnet sie die Weiterbeschäftigung an. Der Entscheid wird den Parteien mündlich eröffnet. Es
-wird ein schriftlich begründeter Entscheid ausgefertigt und den Parteien möglichst innert 14 Tagen nach der Verhandlung zugestellt.
+des Arbeitsverhältnisses als widerrechtlich, so ordnet sie die Weiterbeschäftigung an. Der Entscheid wird unter kurzer Begründung den Parteien mündlich eröffnet.
 6
+Nach der Verhandlung wird den Parteien ein Dispositiv des Entscheids zugestellt. Wird beim Regierungsrat bzw. beim Verwaltungsgericht gegen den Entscheid Rekurs erhoben, wird die schriftliche Begründung des mündlichen Entscheids nachgeholt.
+7
+Nach Erhalt des begründeten Entscheids, welcher von der Personalrekurskommission zugestellt wird, hat die bzw. der Rekurrierende innert 30 Tagen beim Regierungsrat bzw. beim Verwaltungsgericht die
+Rekursbegründung einzureichen. Diese Frist ist nicht erstreckbar.
+8
 Erscheint die Partei, welche Rekurs erhoben hat, unentschuldigt
 nicht zur Verhandlung, so wird das Verfahren als erledigt abgeschrieben.
-7
+9
 Im Beschwerdeverfahren wegen sexueller Belästigung gemäss § 16
 Abs. 2 ist die Personalrekurskommission untersuchende Behörde.
 Nach Abschluss der Untersuchung erstattet sie der vorgesetzten Behörde der beschwerdeführenden Person Bericht und empfiehlt allfällige Massnahmen. Im Untersuchungsverfahren haben sowohl die beschwerdeführende Person wie auch diejenige Person, gegen welche
 sich die Beschwerde richtet, Parteistellung.
 Regierungsrat
-§ 42. Der Rekursentscheid des Regierungsrates ist endgültig, falls
-Verfügungen gemäss den §§ 24 und 25 Anfechtungsobjekte sind, sowie
-im Beschwerdeverfahren gemäss § 16 Abs. 1 und 2. Vorbehalten bleiben Streitigkeiten im Sinne von Art. 6 Abs. 1 EMRK.
-2
-Ist der Regierungsrat Rekursinstanz ohne endgültige Entscheidungsbefugnis, so kann er oder das von ihm mit der Behandlung des Rekurses beauftragte Departement die Streitsache ohne eigenen Entscheid
-innerhalb von 10 Tagen nach Eingang der Rekursbegründung direkt
-dem Verwaltungsgericht zur Beurteilung überweisen. Der Verzicht auf
-einen eigenen Entscheid kann auch im Voraus im Verfahren vor der
-Personalrekurskommission erklärt werden. Diesfalls ist ein Rekurs
-gegen den Entscheid der Personalrekurskommission direkt beim Verwaltungsgericht einzureichen.
-Verwaltungsgericht
-§ 43. Das Verwaltungsgericht ist zuständig zur Beurteilung von Rekursen gegen Entscheide des Regierungsrates und gegen Entscheide
-der Personalrekurskommission in den Fällen von § 40 Abs. 3 und § 42
-Abs. 2.
-2
-Das Verwaltungsgericht entscheidet mit drei Mitgliedern in einem
-einfachen und raschen Verfahren über den Rekurs. In der Regel findet
-bloss ein einfacher Schriftenwechsel statt. In einfachen Fällen kann das
-instruierende Mitglied des Gerichts die Parteien nach Eingang des Rekurses direkt in eine Verhandlung laden. Die Parteien können in jedem
-Fall auf eine Verhandlung verzichten.
+§ 42.3) Entscheide der Personalrekurskommission betreffend Verfügungen gemäss den §§ 24 und 25 sowie Entscheide im Beschwerdeverfahren gemäss § 16 Abs. 1 und 2 können mittels Rekurs beim Regierungsrat angefochten werden. Dessen Entscheid ist endgültig. Vorbehalten bleiben Streitigkeiten im Sinne von Art. 6 Ziff. 1 EMRK.
+
+3)
+
+§ 42 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006, publiziert
+am 21. 1. 2006; Ratschlag Nr. 04.0683.01).
 
 12
 
@@ -504,9 +498,19 @@ Personalgesetz
 
 162.100
 
+Verwaltungsgericht
+§ 43.4) Das Verwaltungsgericht ist zuständig zur Beurteilung von Rekursen gegen Entscheide der Personalrekurskommission betreffend
+Kündigung, fristlose Auflösung des Anstellungsverhältnisses und Abfindung.
+2
+Das Verwaltungsgericht entscheidet mit drei Mitgliedern in einem
+einfachen und raschen Verfahren über den Rekurs. In der Regel findet
+bloss ein einfacher Schriftenwechsel statt. In einfachen Fällen kann das
+instruierende Mitglied des Gerichts die Parteien nach Eingang des Rekurses direkt in eine Verhandlung laden. Die Parteien können in jedem
+Fall auf eine Verhandlung verzichten.
+
 viii. änderungsbestimmungen
 Aufhebung und Änderung bisherigen Rechts
-§ 44.1)
+§ 44.5)
 a) Das Gesetz betreffend die Dienstverhältnisse der Beamten und
 Angestellten des Kantons Basel-Stadt sowie betreffend die Haftbarkeit von Behörden und Staat (Beamtengesetz) vom 25. April
 1968 wird aufgehoben.
@@ -524,15 +528,17 @@ Die Mitarbeiterinnen und Mitarbeiter erhalten öffentlich-rechtliche
 Arbeitsverträge. Der Regierungsrat kann eine Übergangsfrist vorsehen.
 Wirksamkeit
 § 47. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
-Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.2)
+Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.6)
 
 2
 
-1)
+4)
 
+§ 43 Abs. 1 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 21. 1. 2006; Ratschlag Nr. 04.0683.01).
 § 44 lit. b–p enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen und Ergänzungen anderer Erlasse.
-2)
+6)
 Wirksam seit 1. 7. 2000.
+5)
 
 13
-1. 9. 2000 56
+1. 1. 2006 72
