@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft (FLG)"
 short: "FLG"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20050701-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 836.1
 
 (FLG)1
-vom 20. Juni 1952 (Stand am 22. März 2005)
+vom 20. Juni 1952 (Stand am 29. November 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 3 Buchstabe b und 64bis
@@ -120,7 +120,7 @@ Gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980 wurden die
 in Sachüberschriften umgewandelt (AS 1980 276 279; BBl 1979 II 769).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1973, in Kraft seit 1. April 1975
 (AS 1974 689; BBl 1973 I 1426).
-Heute: 170 und 190 bzw. 175 und 195 Franken (Art. 2 der V vom 26. Nov. 2003 –
+Heute: 175 und 195 bzw. 180 und 200 Franken (Art. 2 der V vom 9. Nov. 2005 –
 SR 836.13).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. April 1984
 (AS 1984 350 352; BBl 1983 IV 205).
@@ -250,8 +250,8 @@ Ausdruck gemäss Ziff. II des BG vom 16. März 1962 (AS 1962 761; BBl 1961 II 46
 Diese Änderung ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
 (AS 1980 276 279; BBl 1979 II 769).
-Heute: 30 000 Franken (Art. 1 der V vom 26. Nov. 2003 – SR 836.13).
-Heute: 5000 Franken (Art. 1 der V vom 26. Nov. 2003 – SR 836.13).
+Heute: 30 000 Franken (Art. 1 der V vom 9. Nov. 2005 – SR 836.13).
+Heute: 5000 Franken (Art. 1 der V vom 9. Nov. 2005 – SR 836.13).
 Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. April 1984
 (AS 1984 350 352; BBl 1983 IV 205).
 Ausdruck gemäss Ziff. I des BG vom 14. Dez. 1979 (AS 1980 276; BBl 1979 II 769).
@@ -267,7 +267,8 @@ Art. 725
 
 Art und Höhe der Zulage
 
-Die Familienzulage für die Kleinbauern besteht in der Kinderzulage für jedes Kind
+1 Die Familienzulage für die Kleinbauern besteht in der Kinderzulage für jedes Kind
+
 im Sinne von Artikel 9. Sie beträgt für die ersten beiden Kinder im Talgebiet
 80 Franken und im Berggebiet 100 Franken, für das dritte und jedes weitere Kind im
 Talgebiet 90 Franken und im Berggebiet 110 Franken im Monat.26 Für die Abstufung ist die Zahl der Kinder massgebend, für die der Kleinbauer Anspruch auf Kinderzulagen hat.
@@ -325,7 +326,7 @@ dem Inhaber der elterlichen Gewalt;
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. April 1984
 (AS 1984 350 352; BBl 1983 IV 205).
-Heute: 170 und 190 bzw. 175 und 195 Franken (Art. 2 der V vom 26. Nov. 2003 –
+Heute: 175 und 195 bzw. 180 und 200 Franken (Art. 2 der V vom 9. Nov. 2005 –
 SR 836.13).
 SR 831.10
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
@@ -637,13 +638,10 @@ Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
 kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dezember 1996,
 ABl Nr. L 28 vom 30. Januar 1997, S. 1); zuletzt geändert durch Verordnung (EG)
 Nr. 307/1999 des Rates vom 8. Februar 1999, ABl Nr. L 38 vom 12. Februar 1999, S. 1.
-SR 0.831.109.268.1/.11. SR 0.831.109.268.11 ist in der AS noch nicht veröffentlicht.
-Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG)
-Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG) des Rates
-Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherung,
-3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG
-publizierte Fassung.
-SR 0.632.31; BBl 2001 5028
+SR 0.831.109.268.1/.11. Eine provisorische, konsolidierte Fassung des Textes der
+Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung
+(EG) des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherung, 3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG publizierte Fassung.
+SR 0.632.31
 SR 0.831.106.1/.11; in der AS noch nicht veröffentlicht.
 
 In der Landwirtschaft – BG
