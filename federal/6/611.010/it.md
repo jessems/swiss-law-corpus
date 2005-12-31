@@ -4,8 +4,8 @@ sr: "611.010"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/65_65_65"
 title: "Legge federale del 4 ottobre 1974 a sostegno di provvedimenti per migliorare le finanze federali"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20050101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ per migliorare le finanze federali
 
 611.010
 
-del 4 ottobre 1974 (Stato 6 aprile 2004)
+del 4 ottobre 1974 (Stato 13 dicembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 42bis della Costituzione federale1,2
@@ -69,10 +69,9 @@ Gestione finanziaria
 Art. 48
 Art. 4a9
 
-Mandato di risparmio
+Mandati di risparmio10
 
 1 Il Consiglio federale prevede i seguenti risparmi rispetto al piano finanziario del
-
 30 settembre 2002:
 2004
 
@@ -108,10 +107,11 @@ abitazioni
 16. Costruzione delle strade nazionali
 17. Manutenzione delle strade nazionali
 18. Strade principali
-19. Altri contributi vincolati per opere stradali
-20. Contributi generali a favore delle strade
+
 8
 9
+
+10
 
 2
 
@@ -174,18 +174,12 @@ abitazioni
 20,0
 18,0
 
-20,0
-
-20,0
-
 0,5
 
 15,0
 
 20,0
 5,0
-7,5
-20,0
 
 Abrogato dal n. I 7 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto
 dal 1° gen. 2005 (RU 2004 1633 1647; FF 2003 4857).
@@ -193,10 +187,12 @@ Introdotto dal n. I 4 della LF del 19 mar. 1999 sul programma di stabilizzazione
 (RU 1999 2374 2385; FF 1999 3). Nuovo testo giusta il n. I 7 della LF del 19 dic. 2003
 sul programma di sgravio 2003, in vigore dal 1° apr. 2004 (RU 2004 1633 1647;
 FF 2003 4857).
+Nuovo testo giusta il n. I 3 della LF del 17 giu. 2005 sul programma di sgravio 2004,
+in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
 
 611.010
 
-Provvedimenti
+Provvedimenti per migliorare le finanze federali
 
 2004
 
@@ -206,13 +202,11 @@ Provvedimenti
 
 in milioni di franchi
 
+19. Altri contributi vincolati per opere stradali 7,5
+20. Contributi generali a favore delle strade
+20,0
 21. Separazione del traffico, miglioramenti
 tecnici e conversioni dell’esercizio
-
-15,0
-
-25,0
-
 22. Conferimenti al Fondo per i grandi
 50,0
 progetti ferroviari
@@ -246,11 +240,22 @@ delle esportazioni
 36. Provvedimenti diversi concernenti
 32,7
 l’amministrazione generale
-37. Compiti funzionali dell’UFPAP
+37. Compiti funzionali dell’Ufficio federale
 1,0
+dell’ambiente11
 38. Istruzione di volo impartita a terzi
 4,0
-(integrazione nel DDPS)
+(integrazione nel Dipartimento federale
+della difesa, della protezione della
+popolazione e dello sport)
+
+11
+
+20,0
+15,0
+
+20,0
+25,0
 
 125,0
 
@@ -296,21 +301,14 @@ l’amministrazione generale
 50,5
 
 4,0
-3,0
 
 6,0
+
 3,0
 
-2 Il Consiglio federale può, nel quadro dell’elaborazione del preventivo, proporre
+3,0
 
-spostamenti di crediti tra le categorie di spesa toccate dalle misure di sgravio, purché
-questi spostamenti non comportino riduzioni dei tagli previsti.
-3 Il Consiglio federale può effettuare spostamenti tra i tagli previsti nel capoverso 1
-numero 6, purché non venga superato il limite di spesa di 15,938 miliardi per gli
-anni 2004–2007.
-4 Nell’ambito del preventivo i contributi di cui al capoverso 1 numero 22 sono
-
-accreditati al Fondo per i grandi progetti ferroviari sino al 2009.
+Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997.
 
 3
 
@@ -318,6 +316,203 @@ accreditati al Fondo per i grandi progetti ferroviari sino al 2009.
 
 Gestione finanziaria
 
+1bis Il Consiglio federale prevede i seguenti risparmi rispetto al piano finanziario del
+24 settembre 2004:
+2006
+
+2007
+
+2008
+
+in milioni di franchi
+
+1.
+
+Aiuto allo sviluppo e aiuto ai Paesi dell’Est
+
+67
+
+127
+
+102
+
+2.
+
+Settore «Esercito»
+
+117
+
+165
+
+165
+
+3.
+
+Scuole universitarie
+
+30
+
+60
+
+120
+
+4.
+
+Fondo nazionale svizzero
+
+80
+
+100
+
+5.
+
+Ricerca
+
+20
+
+20
+
+20
+
+6.
+
+Settore dell’asilo e dei rifugiati
+
+31
+
+80
+
+102
+
+7.
+
+Costruzione delle strade nazionali
+
+88
+
+100
+
+8.
+
+Manutenzione delle strade nazionali
+
+65
+
+75
+
+40
+
+9.
+
+Convenzione sulle prestazioni
+Confederazione-FFS SA
+
+25
+
+25
+
+25
+
+10.
+
+Traffico viaggiatori regionale
+
+10
+
+20
+
+11.
+
+Agricoltura
+
+95
+
+60
+
+60
+
+12.
+
+Personale
+
+50
+
+50
+
+50
+
+13.
+
+Mediante la riforma dell’amministrazione
+
+30
+
+40
+
+14.
+
+Beni e servizi
+
+25
+
+25
+
+25
+
+15.
+
+Ufficio federale della protezione della
+popolazione
+
+5
+
+5
+
+5
+
+16.
+
+Ufficio federale delle costruzioni e della
+logistica
+
+10
+
+15
+
+20 12
+
+2 Il Consiglio federale può, nel quadro dell’elaborazione del preventivo, proporre
+
+spostamenti di crediti tra le categorie di spesa toccate dalle misure di sgravio, purché
+questi spostamenti non comportino riduzioni dei tagli previsti.
+3 Il Consiglio federale può prevedere una diversa ripartizione tra i tagli previsti nei
+
+capoversi 1 numero 6 (programma di sgravio 2003) e 1bis numero 2 (programma di
+sgravio 2004), purché non venga superato il limite di spesa di 15,398 miliardi di
+franchi per gli anni 2005–2008.13
+
+12
+13
+
+4
+
+Intrototto dal n. I 3 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore
+dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+Nuovo testo giusta il n. I 3 della LF del 17 giu. 2005 sul programma di sgravio 2004,
+in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+
+Provvedimenti per migliorare le finanze federali
+
+611.010
+
+3bis Il taglio di cui al capoverso 1bis numero 2 nel 2008 è subordinato alla riserva che
+
+entro il 2006 l’Assemblea federale possa decidere in merito a eventuali modifiche
+delle basi giuridiche concernenti l’organizzazione, l’impiego e l’istruzione militari.14
+3ter Il taglio di cui al capoverso 1bis numero 12 va attuato includendovi gli adegua-
+
+menti delle basi giuridiche esistenti.15
+4 ...16
 5 È fatta salva la competenza dell’Assemblea federale di stabilire i crediti di paga-
 
 mento nel preventivo e nelle sue aggiunte.
@@ -328,4 +523,22 @@ Entrata in vigore
 1 La presente legge soggiace al referendum facoltativo.
 2 Essa entra in vigore il 1° gennaio 1975.
 
-4
+14
+15
+16
+
+Intrototto dal n. I 3 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore
+dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+Intrototto dal n. I 3 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore
+dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+Abrogato dal n. II della LF del 17 giu. 2005 che modifica il decreto federale
+concernente il progetto FERROVIA 2000, con effetto dal 1° gen. 2005
+(RU 2005 4773; FF 2004 4695).
+
+5
+
+611.010
+
+6
+
+Gestione finanziaria

@@ -4,8 +4,8 @@ sr: "611.010"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/65_65_65"
 title: "Loi fédérale du 4 octobre 1974 instituant des mesures destinées à améliorer les finances fédérales"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20050101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ les finances fédérales
 
 611.010
 
-du 4 octobre 1974 (Etat le 6 avril 2004)
+du 4 octobre 1974 (Etat le 13 décembre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 42bis de la constitution1;2
+vu l’art. 42bis de la constitution1,2
 vu le message du Conseil fédéral du 3 avril 19743,
 arrête:
 Art. 1
@@ -41,7 +41,7 @@ Le Conseil fédéral prend, dans le cadre de la planification des dépenses, les
 RO 1975 65
 1
 [RS 1 3; RO 1958 371]. A la disposition mentionnée correspond actuellement l’art. 126
-de la cst. du 18 avril 1999 (RS 101).
+de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon l’art. 40 ch. 4 de la loi du 24 mars 2000 sur le personnel de la
 Confédération, en vigueur depuis le 1er janv. 2001 pour la CFF et depuis le 1er janv. 2002
@@ -57,8 +57,8 @@ Abrogés par le ch. I de la LF du 24 juin 1983 (RO 1983 1382; FF 1981 II 662, II
 Abrogé par l’art. 40 ch. 4 de la loi du 24 mars 2000 sur le personnel de la Confédération
 (RS 172.220.1).
 7
-Introduit par le ch. I de la LF du 20 juin 1986 (RO 1987 1717 1718; FF 1986 I 1). Abrogé
-par l’art. 40 ch. 4 de la loi du 24 mars 2000 sur le personnel de la Confédération
+Introduit par le ch. I de la LF du 20 juin 1986 (RO 1987 1717 1718; FF 1986 I 1).
+Abrogé par l’art. 40 ch. 4 de la loi du 24 mars 2000 sur le personnel de la Confédération
 (RS 172.220.1).
 
 1
@@ -114,56 +114,57 @@ logements
 
 2
 
+0,5
+
 13,0
+4,0
+2,7
 
 28,0
+4,0
+4,0
 
 62,0
 
-4,0
-2,7
 135,0
 
-4,0
-4,0
 180,0
 
 1,4
+60,0
 
 6,2
+90,0
 
 12,5
-
-60,0
-5,0
-
-90,0
-10,6
-
 240,0
-13,0
 
+5,0
 33,0
-7,0
 
+10,6
 134,0
-15,5
 
+13,0
 211,0
-17,5
 
+7,0
 4,0
 2,0
 6,8
 
+15,5
 7,3
 5,2
 10,1
-41,0
 
+17,5
 11,5
 15,2
 12,5
+
+41,0
+
 81,0
 
 2,5
@@ -175,8 +176,6 @@ logements
 120,0
 20,0
 18,0
-
-0,5
 
 15,0
 
@@ -203,19 +202,19 @@ Mesures destinées à améliorer les finances fédérales
 en millions de francs
 
 19. autres contributions au financement de
-7,5
 mesures techniques en matière routière
+7,5
 20. contributions générales pour les routes
 20,0
 21. séparation du trafic ferroviaire et du trafic
 routier, améliorations techniques et
 adoption d’un autre mode de transport
 22. attributions au Fonds pour les grands
-50,0
 projets ferroviaires
+50,0
 23. convention sur les prestations passée
-15,0
 entre la Confédération et les CFF SA
+15,0
 24. transfert du trafic poids lourds de la route
 au rail
 25. transports publics; mesures à prendre selon
@@ -223,8 +222,8 @@ la loi sur l’égalité pour les handicapés
 26. installations pour les eaux usées et les
 déchets
 27. mesures diverses dans le domaine de
-6,0
 l’environnement
+6,0
 28. agriculture
 10,0
 29. sylviculture
@@ -241,19 +240,27 @@ exportations
 35. publications et relations publiques
 6,0
 36. autres domaines de l’administration
-32,7
 générale
-37. OFEFP: réductions dans les dépenses de
+32,7
+10
+37. Office fédéral de l’environnement :
+réductions dans les dépenses de
 1,0
 fonctionnement
 38. cours de formation aéronautique confiés
+à des tiers (intégration au Département
 4,0
-à des tiers (intégration au DDPS)
+fédéral de la défense, de la protection de la
+population et des sports)
+
+10
 
 20,0
+
+20,0
+
 15,0
 
-20,0
 25,0
 
 125,0
@@ -274,29 +281,29 @@ fonctionnement
 39,0
 
 14,6
-
-19,0
-
 60,0
 12,0
 10,0
 14,0
-3,0
 
+19,0
 103,0
 17,0
 10,0
 16,0
-5,0
 
+3,0
 186,5
 80,0
 9,0
-41,8
 
+5,0
 382,1
 80,0
 20,0
+
+41,8
+
 50,5
 
 4,0
@@ -307,11 +314,7 @@ fonctionnement
 
 3,0
 
-2 Le Conseil fédéral peut, dans le cadre de l’élaboration du budget, proposer de
-
-transférer des crédits entre les catégories de dépenses touchées par les mesures
-d’allégement budgétaire, pour autant que ces transferts n’entraînent pas de réduction
-du total des coupes visées.
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
 3
 
@@ -319,13 +322,122 @@ du total des coupes visées.
 
 Gestion financière
 
+1bis Le Conseil fédéral prévoit, par rapport au plan financier du 24 septembre 2004,
+les coupes budgétaires suivantes:
+2006
+
+2007
+
+2008
+
+en millions de francs
+
+1. aide au développement et aide aux pays
+de l’Est
+67
+2. armée
+117
+3. hautes écoles universitaires
+30
+4. Fonds national suisse
+80
+5. recherche
+20
+6. domaine de l’asile et des réfugiés
+31
+7. construction de routes nationales
+88
+8. entretien des routes nationales
+65
+9. convention sur les prestations passée
+entre la Confédération et les CFF SA
+25
+10. trafic régional des voyageurs
+10
+11. agriculture
+95
+12. personnel
+50
+13. réforme de l’administration
+14. biens et services
+25
+15. Office fédéral de la protection
+de la population
+5
+16. Office fédéral des constructions
+et de la logistique
+10
+
+127
+165
+60
+100
+20
+80
+100
+75
+
+102
+165
+120
+
+25
+20
+60
+50
+30
+25
+
+25
+60
+50
+40
+25
+
+5
+
+5
+
+15
+
+20.11
+
+20
+102
+40
+
+2 Le Conseil fédéral peut, dans le cadre de l’élaboration du budget, proposer de
+
+transférer des crédits entre les catégories de dépenses touchées par les mesures
+d’allégement budgétaire, pour autant que ces transferts n’entraînent pas de réduction
+du total des coupes visées.
 3 Le Conseil fédéral peut transférer des crédits entre les catégories de dépenses tou-
 
-chées par les coupes prévues à l’al. 1, ch. 6, pour autant que le plafonds des dépenses
-de 15,938 milliards de francs pour les années 2004 à 2007 ne soit pas dépassé.
-4 Les montants selon l’al. 1, ch. 22, sont à nouveau crédités au Fonds pour les grands
+chées par les coupes prévues aux al. 1, ch. 6 (programme d’allégement 2003), et 1bis,
+ch. 2 (programme d’allégement 2004), pour autant que le plafond des dépenses de
+15,398 milliards de francs pour les années 2005 à 2008 ne soit pas dépassé.12
 
-projets ferroviaires jusqu’en 2009.
+11
+12
+
+4
+
+Introduit par le ch. I 3 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
+2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
+Nouvelle teneur selon le ch. I 3 de la LF du 17 juin 2005 sur le programme d’allégement
+budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
+
+Mesures destinées à améliorer les finances fédérales
+
+611.010
+
+3bis Les coupes prévues à l’al. 1bis, ch. 2, pour l’année 2008 sont acceptées sous
+
+réserve que l’Assemblée fédérale puisse se prononcer jusqu’en 2006 sur les modifications éventuelles des bases légales concernant l’organisation, l’engagement et la
+formation de l’armée. 13
+3ter Les coupes prévues à l’al. 1bis, ch. 12, doivent être réalisées en tenant compte de
+l’adaptation des dispositions légales en vigueur. 14
+4 ...15
 5 La compétence de l’Assemblée fédérale de fixer les crédits de paiement dans le
 
 budget et ses suppléments est réservée.
@@ -336,4 +448,22 @@ Entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Elle entre en vigueur le 1er janvier 1975.
 
-4
+13
+14
+15
+
+Introduit par le ch. I 3 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
+2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
+Introduit par le ch. I 3 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
+2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
+Abrogé par le ch. II de la LF du 17 juin 2005 portant modification de l’arrêté fédéral
+concernant le projet RAIL 2000, avec effet au 1er janv. 2005 (RO 2005 4773;
+FF 2004 4977).
+
+5
+
+611.010
+
+6
+
+Gestion financière
