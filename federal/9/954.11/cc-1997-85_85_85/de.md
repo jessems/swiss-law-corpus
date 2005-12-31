@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Verordnung vom 2. Dezember 1996 über die Börsen und den Effektenhandel (Börsenverordnung, BEHV)"
 short: "BEHV"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20040701-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 954.11
 
 (Börsenverordnung, BEHV)
-vom 2. Dezember 1996 (Stand am 8. Juni 2004)
+vom 2. Dezember 1996 (Stand am 1. November 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 24. März 19951 über die Börsen
@@ -122,7 +122,8 @@ Händlerkategorien
 fristig mit Effekten handeln.
 2 Emissionshäuser sind Effektenhändler, die gewerbsmässig Effekten, die von Dritt-
 
-personen ausgegeben worden sind, fest oder in Kommission übernehmen und öffentlich auf dem Primärmarkt anbieten.
+personen ausgegeben worden sind, fest oder in Kommission übernehmen und
+öffentlich auf dem Primärmarkt anbieten.
 3 Derivathäuser sind Effektenhändler, die gewerbsmässig selbst Derivate schaffen,
 
 die sie für eigene oder fremde Rechnung öffentlich auf dem Primärmarkt anbieten.
@@ -133,8 +134,8 @@ kurzfristig mit Effekten handeln und öffentlich dauernd oder auf Anfrage Kurse 
 einzelne Effekten stellen.
 
 5 Kundenhändler sind Effektenhändler, die gewerbsmässig in eigenem Namen für
-Rechnung von Kunden mit Effekten handeln und:
 
+Rechnung von Kunden mit Effekten handeln und:
 a.
 
 selber oder bei Dritten für diese Kunden Konten zur Abwicklung des Effektenhandels führen; oder
@@ -147,7 +148,8 @@ Effekten dieser Kunden bei sich oder in eigenem Namen bei Dritten aufbewahren.
 
 a.
 
-in- und ausländische Banken und Effektenhändler oder andere staatlich beaufsichtigte Unternehmen;
+in- und ausländische Banken und Effektenhändler oder andere staatlich
+beaufsichtigte Unternehmen;
 
 b.
 
@@ -158,9 +160,9 @@ c.
 
 institutionelle Anleger mit professioneller Tresorerie.
 
-7 Angebote an Personen nach Absatz 6 gelten nicht als öffentlich im Sinne der Ab-
+7 Angebote an Personen nach Absatz 6 gelten nicht als öffentlich im Sinne der
 
-sätze 2, 3 und 4.
+Absätze 2, 3 und 4.
 2
 3
 4
@@ -180,7 +182,8 @@ Art. 4
 Vereinheitlichung und Eignung zum massenweisen Handel
 (Art. 2 Bst. a BEHG)
 
-Wertpapiere, Wertrechte und Derivate, die in gleicher Struktur und Stückelung öffentlich angeboten oder bei mehr als 20 Kunden plaziert werden, gelten als vereinheitlichte und zum massenweisen Handel geeignete Effekten, sofern sie nicht für
+Wertpapiere, Wertrechte und Derivate, die in gleicher Struktur und Stückelung
+öffentlich angeboten oder bei mehr als 20 Kunden plaziert werden, gelten als vereinheitlichte und zum massenweisen Handel geeignete Effekten, sofern sie nicht für
 einzelne Gegenparteien besonders geschaffen werden.
 Art. 5
 
@@ -285,9 +288,10 @@ Zweigniederlassung oder eine Vertretung errichtet.
 2. Abschnitt: Genehmigung der Börsenreglemente
 Art. 13
 (Art. 4 Abs. 2 BEHG)
-1 Bei der Genehmigung von Börsenreglementen prüft die Bankenkommission na-
+1 Bei
 
-mentlich, ob diese:
+der Genehmigung von Börsenreglementen prüft die Bankenkommission
+namentlich, ob diese:
 a.
 
 die Transparenz und die Gleichbehandlung für die Anleger sicherstellen; und
@@ -296,9 +300,9 @@ b.
 
 die Funktionsfähigkeit der Effektenmärkte gewährleisten.
 
-2 Sie kann vor ihrem Entscheid die Wettbewerbskommission konsultieren. Diese äu-
+2 Sie kann vor ihrem Entscheid die Wettbewerbskommission konsultieren. Diese
 
-ssert sich dazu, ob die Reglemente wettbewerbsneutral sind und wettbewerbsbehindernde Absprachen nicht begünstigen.
+äussert sich dazu, ob die Reglemente wettbewerbsneutral sind und wettbewerbsbehindernde Absprachen nicht begünstigen.
 
 4
 
@@ -355,8 +359,8 @@ die Unterstellung.
 Art. 16
 (Art. 3 Abs. 4 BEHG)
 
-Die Bankenkommission entscheidet über die ganze oder teilweise Unterstellung einer börsenähnlichen Einrichtung unter das Gesetz.
-
+Die Bankenkommission entscheidet über die ganze oder teilweise Unterstellung
+einer börsenähnlichen Einrichtung unter das Gesetz.
 5
 
 954.11
@@ -372,7 +376,8 @@ Bewilligungsgesuch
 
 1 Der Effektenhändler reicht der Bankenkommission ein Bewilligungsgesuch ein.
 
-Dieses enthält alle Angaben, die zur Beurteilung erforderlich sind, namentlich Angaben über:
+Dieses enthält alle Angaben, die zur Beurteilung erforderlich sind, namentlich
+Angaben über:
 a.
 
 den Geschäftsbereich (Art. 18);
@@ -440,7 +445,8 @@ und der Betriebsorganisation entsprechen.
 schen Börsen er Mitglied werden will.
 5 Will der Effektenhändler im Ausland eine Tochtergesellschaft, eine Zweignieder-
 
-lassung oder eine Vertretung betreiben, so liefert er der Bankenkommission alle Angaben, die sie zur Beurteilung der Tätigkeit im Ausland benötigt, namentlich:
+lassung oder eine Vertretung betreiben, so liefert er der Bankenkommission alle
+Angaben, die sie zur Beurteilung der Tätigkeit im Ausland benötigt, namentlich:
 a.
 
 6
@@ -478,14 +484,13 @@ Organisation
 zwischen Handel, Vermögensverwaltung und Abwicklung. Die Bankenkommission
 kann in begründeten Einzelfällen Ausnahmen gestatten oder die Trennung weiterer
 Funktionen anordnen.
-2 Market
+2 Market Maker und Kundenhändler im Sinne von Artikel 2 Absatz 2, die nicht
 
-Maker und Kundenhändler im Sinne von Artikel 2 Absatz 2, die nicht
 hauptsächlich im Finanzbereich tätig sind, müssen das Effektenhandelsgeschäft
 rechtlich verselbständigen.
+3 Der Effektenhändler legt zur Erfassung, Begrenzung und Überwachung der Risi-
 
-3 Der Effektenhändler legt zur Erfassung, Begrenzung und Überwachung der Risiken nach Artikel 26 Absatz 1 in einem Reglement oder in internen Richtlinien fest:
-
+ken nach Artikel 26 Absatz 1 in einem Reglement oder in internen Richtlinien fest:
 a.
 
 die Grundzüge des Risikomanagements;
@@ -512,10 +517,10 @@ Art. 21
 Ort der Leitung
 (Art. 10 Abs. 2 Bst. a, Abs. 3 und Abs. 5 BEHG)
 
-1 Der Effektenhändler muss tatsächlich von der Schweiz aus geleitet werden. Vorbe-
+1 Der Effektenhändler muss tatsächlich von der Schweiz aus geleitet werden. Vor-
 
-halten bleiben allgemeine Weisungen und Entscheide im Rahmen der Konzernüberwachung, sofern der Effektenhändler Teil einer im Finanzbereich tätigen Gruppe
-bildet, welche einer angemessenen konsolidierten Aufsicht durch ausländische Aufsichtsbehörden untersteht.
+behalten bleiben allgemeine Weisungen und Entscheide im Rahmen der Konzernüberwachung, sofern der Effektenhändler Teil einer im Finanzbereich tätigen Gruppe bildet, welche einer angemessenen konsolidierten Aufsicht durch ausländische
+Aufsichtsbehörden untersteht.
 2 Die mit der Geschäftsführung des Effektenhändlers betrauten Personen müssen an
 
 einem Ort Wohnsitz haben, wo sie die Geschäftsführung tatsächlich und verantwortlich ausüben können.
@@ -533,7 +538,8 @@ Mindestkapital und Sicherheitsleistung
 1 Der Effektenhändler muss über ein Mindestkapital von 1,5 Millionen Franken ver-
 
 fügen. Es muss voll eingezahlt sein. Bei Sacheinlagegründungen ist der Wert der
-eingebrachten Aktiven und der Umfang der Passiven durch eine von der Bankenkommission anerkannte Revisionsstelle zu überprüfen; das gilt auch bei der Umwandlung eines bestehenden Unternehmens in einen Effektenhändler.
+eingebrachten Aktiven und der Umfang der Passiven durch eine von der Bankenkommission anerkannte Revisionsstelle zu überprüfen; das gilt auch bei der
+Umwandlung eines bestehenden Unternehmens in einen Effektenhändler.
 2 Bei natürlichen Personen und Personengesellschaften gelten als Kapital:
 
 a.
@@ -550,13 +556,15 @@ Effektenhändlers sichergestellt werden.
 
 3 Die Guthaben nach Absatz 2 können nur angerechnet werden, wenn aus einer bei
 
-der Revisionsstelle hinterlegten schriftlichen Erklärung die Verpflichtung des Effektenhändlers hervorgeht, keinen der zwei Kapitalbestandteile ohne vorgängige Zustimmung der Revisionsstelle so weit herabzusetzen, dass der Mindestkapitalbetrag
-unterschritten wird.
-4 Die Bankenkommission kann natürlichen Personen und Personengesellschaften ge-
+der Revisionsstelle hinterlegten schriftlichen Erklärung die Verpflichtung des Effektenhändlers hervorgeht, keinen der zwei Kapitalbestandteile ohne vorgängige
+Zustimmung der Revisionsstelle so weit herabzusetzen, dass der Mindestkapitalbetrag unterschritten wird.
+4 Die
 
-statten, anstelle eines Mindestkapitals nach den Absätzen 2 und 3 eine Sicherheit
+Bankenkommission kann natürlichen Personen und Personengesellschaften
+gestatten, anstelle eines Mindestkapitals nach den Absätzen 2 und 3 eine Sicherheit
 von mindestens 1,5 Millionen Franken zu hinterlegen, zum Beispiel in Form einer
 Bankgarantie oder einer Bareinlage auf einem Sperrkonto bei einer Bank.
+
 5 In begründeten Einzelfällen kann die Bankenkommission einen anderen Mindest-
 
 ansatz festlegen.
@@ -594,8 +602,9 @@ b.
 954.11
 
 bei Gesellschaften: die Statuten oder Gesellschaftsverträge, einen Auszug
-aus dem Handelsregister oder eine entsprechende Bestätigung, einen Beschrieb der Geschäftstätigkeiten, der finanziellen Situation und, gegebenenfalls, der Gruppenstruktur sowie Angaben über abgeschlossene oder hängige
-Gerichts- und Verwaltungsverfahren.
+aus dem Handelsregister oder eine entsprechende Bestätigung, einen
+Beschrieb der Geschäftstätigkeiten, der finanziellen Situation und, gegebenenfalls, der Gruppenstruktur sowie Angaben über abgeschlossene oder
+hängige Gerichts- und Verwaltungsverfahren.
 
 2 Das Bewilligungsgesuch enthält für die massgebend Beteiligten zusätzlich:
 
@@ -619,11 +628,11 @@ b.
 
 die Leiterin oder der Leiter der internen Revisionsstelle.
 
-4 Massgebend (qualifiziert) beteiligt nach Artikel 10 Absatz 2 Buchstabe d des Ge-
+4 Massgebend
 
-setzes sind natürliche und juristische Personen, die direkt oder indirekt mindestens
-10 Prozent des Kapitals oder der Stimmrechte eines Effektenhändlers halten oder
-dessen Geschäftstätigkeit auf andere Weise massgebend beeinflussen können.
+(qualifiziert) beteiligt nach Artikel 10 Absatz 2 Buchstabe d des
+Gesetzes sind natürliche und juristische Personen, die direkt oder indirekt mindestens 10 Prozent des Kapitals oder der Stimmrechte eines Effektenhändlers halten
+oder dessen Geschäftstätigkeit auf andere Weise massgebend beeinflussen können.
 Art. 24
 
 Eintragung ins Handelsregister
@@ -638,8 +647,9 @@ Art. 25
 Änderung der Bewilligungsvoraussetzungen
 (Art. 10 Abs. 6 und Art. 35 Abs. 2 BEHG)
 
-1 Der Effektenhändler meldet der Bankenkommission jede Änderung der Bewilligungsvoraussetzungen, insbesondere:
+1 Der Effektenhändler meldet der Bankenkommission jede Änderung der Bewilli-
 
+gungsvoraussetzungen, insbesondere:
 a.
 
 jede Änderung der Statuten oder Gesellschaftsverträge und Reglemente;
@@ -647,7 +657,8 @@ jede Änderung der Statuten oder Gesellschaftsverträge und Reglemente;
 b.
 
 die Absicht, im Ausland eine Tochtergesellschaft, eine Zweigniederlassung
-oder eine Vertretung zu errichten, mit den Angaben nach Artikel 18 Absatz 5;
+oder eine Vertretung zu errichten, mit den Angaben nach Artikel 18
+Absatz 5;
 
 c.
 
@@ -668,9 +679,9 @@ Kredit
 2 Ein Wechsel der verantwortlichen Mitarbeiterinnen und Mitarbeiter muss nur der
 
 Revisionsstelle gemeldet werden.
-3 Der Effektenhändler darf erst Statutenänderungen zur Eintragung ins Handelsregi-
+3 Der Effektenhändler darf erst Statutenänderungen zur Eintragung ins Handelsregis-
 
-ster anmelden und Reglementsänderungen in Kraft setzen, wenn die Bankenkommission die entsprechenden Änderungen genehmigt hat.
+ter anmelden und Reglementsänderungen in Kraft setzen, wenn die Bankenkommission die entsprechenden Änderungen genehmigt hat.
 Art. 26
 
 Risikoüberwachung
@@ -680,9 +691,11 @@ Risikoüberwachung
 
 Liquiditäts- und Imagerisiken sowie operationelle und rechtliche Risiken erfassen,
 begrenzen und überwachen.
-2 Die Geschäftsführung stellt in bezug auf die mit Risiko verbundenen Geschäfte alle
-Unterlagen zusammen, die für die Beschlussfassung und die Überwachung erforderlich sind. Diese Unterlagen müssen auch der Revisionsstelle erlauben, sich ein zuverlässiges Urteil über die Geschäftstätigkeit zu bilden.
+2 Die Geschäftsführung stellt in bezug auf die mit Risiko verbundenen Geschäfte
 
+alle Unterlagen zusammen, die für die Beschlussfassung und die Überwachung
+erforderlich sind. Diese Unterlagen müssen auch der Revisionsstelle erlauben, sich
+ein zuverlässiges Urteil über die Geschäftstätigkeit zu bilden.
 Art. 27
 
 Börsenmitgliedschaft
@@ -696,9 +709,9 @@ Art. 28
 Erwerb und Veräusserung massgebender Beteiligungen
 (Art. 10 Abs. 2 Bst. d, Abs. 6, und Art. 35 Abs. 2 BEHG)
 
-1 Jede natürliche oder juristische Person hat der Bankenkommission Meldung zu er-
+1 Jede natürliche oder juristische Person hat der Bankenkommission Meldung zu
 
-statten, bevor sie direkt oder indirekt eine massgebende Beteiligung an einem nach
+erstatten, bevor sie direkt oder indirekt eine massgebende Beteiligung an einem nach
 schweizerischem Recht organisierten Effektenhändler erwirbt oder veräussert. Diese
 Meldepflicht besteht auch, wenn eine massgebende Beteiligung in solcher Weise
 vergrössert oder verkleinert wird, dass die Schwellen von 20, 33 oder 50 Prozent des
@@ -711,10 +724,11 @@ sion eine Erklärung abgeben, ob sie die Beteiligung für eigene Rechnung oder t
 aussetzungen nach Absatz 1 erfüllen, sobald er davon Kenntnis erhält.
 4 Der
 
-Effektenhändler reicht der Bankenkommission innert 60 Tagen nach Abschluss des Geschäftsjahres eine Aufstellung der an ihm massgebend Beteiligten ein.
-Die Aufstellung enthält Angaben über die Identität und die Beteiligungsquote aller
-am Abschlusstag massgebend Beteiligten sowie allfällige Veränderungen gegenüber
-dem Vorjahr.
+Effektenhändler reicht der Bankenkommission innert 60 Tagen nach
+Abschluss des Geschäftsjahres eine Aufstellung der an ihm massgebend Beteiligten
+ein. Die Aufstellung enthält Angaben über die Identität und die Beteiligungsquote
+aller am Abschlusstag massgebend Beteiligten sowie allfällige Veränderungen
+gegenüber dem Vorjahr.
 
 10
 
@@ -723,17 +737,17 @@ Börsenverordnung
 954.11
 
 5 Die Meldungen nach den Absätzen 3 und 4 enthalten zusätzlich die Angaben und
-
 Unterlagen nach Absatz 2 und Artikel 23 Absatz 1, soweit die Bankenkommission
 darüber nicht bereits aufgrund einer früheren Meldung verfügt.
 
 3. Abschnitt:
 Eigenmittel-, Risikoverteilungs- und Rechnungslegungsvorschriften
 Art. 29
-(Art. 12–14, und Art. 16 BEHG)
-1 Die Bestimmungen der Bankenverordnung vom 17. Mai 19727 über die Eigenmit-
 
-tel (Art. 11 ff.), die Risikoverteilung (Art. 21 ff.) und die Jahresrechnung
+Eigenmittel, Risikoverteilung und Rechnungslegung7
+(Art. 12–14 und Art. 16 BEHG)
+
+1 Die Bestimmungen der Bankenverordnung vom 17. Mai 19728 über die Eigenmittel (Art. 11 ff.), die Risikoverteilung (Art. 21 ff.) und die Jahresrechnung
 (Art. 23 ff.) gelten auch für Effektenhändler.
 2 In begründeten Einzelfällen kann die Bankenkommission ausnahmsweise:
 
@@ -746,7 +760,7 @@ b.
 Verschärfungen in bezug auf die Eigenmittel- und die Risikoverteilungsvorschriften anordnen, insbesondere kann sie verlangen, dass der Effektenhändler Eigenmittelausweise nach Artikel 13b der Bankenverordnung vom
 17. Mai 1972 in kürzeren zeitlichen Abständen erstellt.
 
-3 Bei nicht dem Bankengesetz vom 8. November 19348 unterstellten Effektenhändlern müssen die eigenen Mittel bloss mindestens einen Viertel der jährlichen Vollkosten betragen, wenn:
+3 Bei nicht dem Bankengesetz vom 8. November 19349 unterstellten Effektenhändlern müssen die eigenen Mittel bloss mindestens einen Viertel der jährlichen Vollkosten betragen, wenn:
 
 a.
 
@@ -756,17 +770,20 @@ die Anforderungen nach Artikel 12 der Bankenverordnung vom 17. Mai
 b.
 
 das Kernkapital nach Artikel 11a der Bankenverordnung vom 17. Mai 1972
-10 Millionen Franken nicht erreicht.9
+10 Millionen Franken nicht erreicht.10
 
 4 Als Vollkosten gelten die Aufwendungen, die in der Erfolgsrechnung des letzten
 
-Jahresabschlusses unter den Positionen 1.5.1 (Personalaufwand), 1.5.2 (Sachaufwand), 2.2 (Abschreibungen auf dem Anlagevermögen) und 2.3 (Wertberichtigungen, Rückstellungen und Verluste) nach Artikel 25a Absatz 1 der Bankenverordnung ausgewiesen sind.10
+Jahresabschlusses unter den Positionen 1.5.1 (Personalaufwand), 1.5.2 (Sachaufwand), 2.2 (Abschreibungen auf dem Anlagevermögen) und 2.3 (Wertberichtigungen, Rückstellungen und Verluste) nach Artikel 25a Absatz 1 der Bankenverordnung ausgewiesen sind.11
 
 7
 8
 9
 10
+11
 
+Eingefügt durch Ziff. III der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4849).
 SR 952.02
 SR 952.0
 Eingefügt durch Ziff. II der V vom 8. Dez. 1997 (AS 1998 16). Fassung gemäss Ziff. I der
@@ -776,8 +793,20 @@ Eingefügt durch Ziff. II der V vom 8. Dez. 1997 (AS 1998 16).
 11
 
 954.11
+Art. 29a12
 
 Kredit
+
+Einlagensicherung
+(Art. 17, Art. 19 und 36a BEHG)
+
+1 Für Effektenhändler, die Zusatzliquidität nach Artikel 37h Absatz 3 des Bankenge-
+
+setzes vom 8. November 193413 sicherzustellen haben, gilt Artikel 19 der Bankenverordnung vom 17. Mai 197214.
+2 Die Revisionsstelle prüft im Rahmen ihrer Revisionstätigkeit, ob die notwendige
+
+Zusatzliquidität vorhanden ist, und hält das Prüfergebnis in ihrem Revisionsbericht
+fest.
 
 4. Abschnitt: Externe Revision
 Art. 30
@@ -793,6 +822,7 @@ kannte Revisionsstelle mit der Prüfung seiner Geschäftstätigkeit und der Jahr
 erstmals eine Revisionsstelle bezeichnet oder eine neue Revisionsstelle beauftragt.
 Die Bankenkommission verweigert die Zustimmung, wenn die vorgesehene Revisionsstelle unter den gegebenen Verhältnissen nicht Gewähr für eine ordnungsgemässe Revision bietet.
 3 Beabsichtigt der Effektenhändler, seine Revisionsstelle zu wechseln, so teilt er der
+
 Bankenkommission die Gründe mit.
 4 Bei einem Wechsel der Revisionsstelle stellt der Effektenhändler der neu gewähl-
 
@@ -808,7 +838,23 @@ Ausserordentliche Revisionen
 
 Die Bankenkommission kann ausserordentliche Revisionen anordnen. Bezeichnet
 sie die Revisionsstelle, die diese durchführen soll, selbst, so kann sie die Revisionsstelle ermächtigen, vom Effektenhändler einen Kostenvorschuss zu verlangen.
+
+12
+13
+14
+
+12
+
+Eingefügt durch Ziff. III der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4849).
+SR 952.0
+SR 952.02
+
+Börsenverordnung
+
 Art. 32
+
+954.11
 
 Voraussetzungen der Anerkennung
 (Art. 18 Abs. 1 und 2 sowie Art. 25 Abs. 1 BEHG)
@@ -832,14 +878,8 @@ schafter zählen.
 gende Voraussetzungen erfüllt:
 a.
 
-12
-
 Die Revisionsstelle widmet sich ausschliesslich der Revisionstätigkeit und
 den damit unmittelbar im Zusammenhang stehenden Geschäften wie Kontrollen, Liquidationen und Sanierungen. Sie besorgt weder eigentliche Banknoch Effektenhandelsgeschäfte noch verwaltet sie Vermögen.
-
-Börsenverordnung
-
-954.11
 
 b.
 
@@ -878,26 +918,31 @@ Berufshaftpflichtversicherung.
 4 Die Bankenkommission kann zusätzliche fachliche Anforderungen an die Revisi-
 
 onsstelle stellen, wenn die Geschäftstätigkeit des Effektenhändlers es erfordert.
-5 Sie legt ein Verzeichnis der anerkannten Revisionsstellen an und stellt es den In-
+5 Sie legt ein Verzeichnis der anerkannten Revisionsstellen an und stellt es den
 
-teressenten zur Verfügung.
+Interessenten zur Verfügung.
+
+13
+
+954.11
 Art. 33
+
+Kredit
 
 Unabhängigkeit der Revisionsstelle
 (Art. 18 Abs. 3 BEHG)
 
-1 Die Mitglieder der Verwaltung und der Geschäftsführung und die Angestellten ei-
+1 Die Mitglieder der Verwaltung und der Geschäftsführung und die Angestellten
 
-ner Revisionsstelle müssen von dem zu prüfenden Effektenhändler und den mit ihm
-verbundenen Gesellschaften unabhängig sein.
-2 Die
+einer Revisionsstelle müssen von dem zu prüfenden Effektenhändler und den mit
+ihm verbundenen Gesellschaften unabhängig sein.
+2 Die Revisionsstelle darf weder Verwaltungs- und Buchführungsaufträge des zu
 
-Revisionsstelle darf weder Verwaltungs- und Buchführungsaufträge des zu
 prüfenden Effektenhändlers noch sonstige Aufgaben übernehmen, die mit dem Prüfungsauftrag unvereinbar sind.
+3 Die
 
-3 Die aus den Aufträgen eines Effektenhändlers und der mit ihm verbundenen Un-
-
-ternehmungen unter normalen Verhältnissen zu erwartenden jährlichen Honorareinnahmen dürfen nicht mehr als 10 Prozent der gesamten jährlichen Honorareinnahmen der Revisionsstelle ausmachen; die Bankenkommission kann in begründeten
+aus den Aufträgen eines Effektenhändlers und der mit ihm verbundenen
+Unternehmungen unter normalen Verhältnissen zu erwartenden jährlichen Honorareinnahmen dürfen nicht mehr als 10 Prozent der gesamten jährlichen Honorareinnahmen der Revisionsstelle ausmachen; die Bankenkommission kann in begründeten
 Einzelfällen Ausnahmen bewilligen.
 Art. 34
 
@@ -906,12 +951,6 @@ Pflichten der Revisionsstellen
 
 1 Die anerkannten Revisionsstellen sind verpflichtet:
 
-13
-
-954.11
-
-Kredit
-
 a.
 
 die Revision mit der Sorgfalt eines ordentlichen und sachkundigen Revisors
@@ -919,8 +958,8 @@ durchzuführen;
 
 b.
 
-der Bankenkommission jede Änderung der Statuten und Organisationsreglemente sowie jede personelle Änderung in der Zusammensetzung ihrer Organe und im Stab ihrer leitenden Revisorinnen und Revisoren unverzüglich
-zu melden;
+der Bankenkommission jede Änderung der Statuten und Organisationsreglemente sowie jede personelle Änderung in der Zusammensetzung ihrer Organe und im Stab ihrer leitenden Revisorinnen und Revisoren unverzüglich zu
+melden;
 
 c.
 
@@ -950,11 +989,16 @@ ssen Zustandes eine Frist gesetzt, so muss sie unmittelbar nach deren Ablauf ein
 entsprechende Nachrevision durchführen. Ergibt sich, dass Auflagen nicht erfüllt
 wurden, so stellt sie der Bankenkommission unverzüglich einen Sonderbericht über
 die Nachrevision zu.
-2 Meldungen
+2 Meldungen der Revisionsstelle im Sinne von Artikel 19 Absatz 5 des Gesetzes
 
-der Revisionsstelle im Sinne von Artikel 19 Absatz 5 des Gesetzes
 müssen schriftlich erfolgen.
+14
+
+Börsenverordnung
+
 Art. 36
+
+954.11
 
 Verhältnis zur internen Revisionsstelle
 (Art. 17 BEHG)
@@ -974,12 +1018,6 @@ Erfüllt eine Revisionsstelle die Voraussetzungen für eine Anerkennung nicht me
 oder verletzt sie ihre gesetzlichen Pflichten oder die betriebsinternen Vorschriften
 grob, so entzieht ihr die Bankenkommission die Anerkennung.
 
-14
-
-Börsenverordnung
-
-954.11
-
 4. Kapitel: Ausländische Effektenhändler
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 38
@@ -987,9 +1025,9 @@ Art. 38
 Ausländische Effektenhändler
 (Art. 10 Abs. 3 und 4 BEHG)
 
-1 Als
+1 Als ausländischer Effektenhändler gilt jedes nach ausländischem Recht organi-
 
-ausländischer Effektenhändler gilt jedes nach ausländischem Recht organisierte Unternehmen, das:
+sierte Unternehmen, das:
 a.
 
 im Ausland eine Bewilligung als Effektenhändler besitzt;
@@ -1000,12 +1038,14 @@ in der Firma, in der Bezeichnung des Geschäftszweckes oder in Geschäftsunterla
 
 c.
 
-den Effektenhandel im Sinne von Artikel 2 Buchstabe d des Gesetzes betreibt.
+den Effektenhandel im Sinne von Artikel 2 Buchstabe d des Gesetzes
+betreibt.
 
 2 Wird der ausländische Effektenhändler tatsächlich in der Schweiz geleitet oder
 
 wickelt er seine Geschäfte ausschliesslich oder überwiegend in oder von der
-Schweiz aus ab, so muss er sich nach schweizerischem Recht organisieren und untersteht den Bestimmungen über die inländischen Effektenhändler.
+Schweiz aus ab, so muss er sich nach schweizerischem Recht organisieren und
+untersteht den Bestimmungen über die inländischen Effektenhändler.
 Art. 39
 
 Bewilligungspflicht
@@ -1020,9 +1060,18 @@ in der Schweiz Personen beschäftigt, die für ihn dauernd und gewerbsmässig
 in der Schweiz oder von der Schweiz aus:
 1. Effekten handeln, Kundenkonten führen oder ihn rechtlich verpflichten
 (Zweigniederlassung);
-2. in anderer Weise als nach Ziffer 1 tätig sind, namentlich indem sie Kundenaufträge an ihn weiterleiten oder ihn zu Werbe- oder anderen Zwecken vertreten (Vertretung);
+
+15
+
+954.11
+
+Kredit
+
+2.
 
 b.
+
+in anderer Weise als nach Ziffer 1 tätig sind, namentlich indem sie Kundenaufträge an ihn weiterleiten oder ihn zu Werbe- oder anderen Zwecken vertreten (Vertretung);
 
 Mitglied einer Börse mit Sitz in der Schweiz werden will (ausländisches
 Börsenmitglied).
@@ -1038,16 +1087,12 @@ Anwendbares Recht
 1 Für die Tätigkeit ausländischer Effektenhändler in der Schweiz gelten die Vor-
 
 schriften des Gesetzes und dieser Verordnung über die inländischen Effektenhändler, soweit diese Verordnung keine besonderen Bestimmungen vorsieht.
-2 Die Bankenkommission kann ausländische Effektenhändler vollständig den Be-
+2 Die
 
-stimmungen für inländische Effektenhändler unterstellen, sofern das Recht am Ort
-15
-
-954.11
-
-Kredit
-
-des Hauptsitzes des ausländischen Effektenhändlers den schweizerischen Effektenhändlern keine gleichwertigen Erleichterungen gewährt und kein Staatsvertrag entgegensteht.
+Bankenkommission kann ausländische Effektenhändler vollständig den
+Bestimmungen für inländische Effektenhändler unterstellen, sofern das Recht am
+Ort des Hauptsitzes des ausländischen Effektenhändlers den schweizerischen Effektenhändlern keine gleichwertigen Erleichterungen gewährt und kein Staatsvertrag
+entgegensteht.
 
 2. Abschnitt: Zweigniederlassungen
 Art. 41
@@ -1058,6 +1103,9 @@ Bewilligungsvoraussetzungen
 1 Die Bankenkommission erteilt dem ausländischen Effektenhändler die Bewilligung
 
 zur Errichtung einer Zweigniederlassung, wenn:
+
+16
+
 a.
 
 der ausländische Effektenhändler hinreichend organisiert ist und über genügend finanzielle Mittel und qualifiziertes Personal verfügt, um in der
@@ -1082,6 +1130,10 @@ e.
 
 die zuständigen ausländischen Aufsichtsbehörden in der Lage sind, der Bankenkommission Amtshilfe zu leisten;
 
+Börsenverordnung
+
+954.11
+
 f.
 
 die Zweigniederlassung ihrer Geschäftstätigkeit entsprechend organisiert ist
@@ -1105,17 +1157,11 @@ weigern.
 
 pe, so kann die Bankenkommission die Bewilligung von der Voraussetzung abhängig machen, dass er einer angemessenen konsolidierten Aufsicht durch ausländische
 Aufsichtsbehörden untersteht.
-4 Die Artikel 12–14 des Gesetzes sind auf Zweigniederlassungen ausländischer Ef-
+4 Die
 
-fektenhändler nicht anwendbar.
-
-16
-
-Börsenverordnung
-
+Artikel 12–14 des Gesetzes sind auf Zweigniederlassungen ausländischer
+Effektenhändler nicht anwendbar.
 Art. 42
-
-954.11
 
 Eintragung ins Handelsregister
 (Art. 10 Abs. 3 und 4 BEHG)
@@ -1149,16 +1195,23 @@ Sicherheiten
 
 Die Bankenkommission kann die Zweigniederlassung zur Leistung einer Sicherheit
 verpflichten, wenn der Schutz der Anleger es erfordert.
+
+17
+
+954.11
 Art. 45
+
+Kredit
 
 Erstellen der Jahresrechnung und der Zwischenabschlüsse der
 Zweigniederlassung
 (Art. 10 Abs. 3 und 4 BEHG)
 
-1 Die Zweigniederlassung kann ihre Jahresrechnungen und Zwischenabschlüsse nach
+1 Die
 
-den Vorschriften erstellen, die auf den ausländischen Effektenhändler Anwendung
-finden, soweit sie den internationalen Standards zur Rechnungslegung genügen.
+Zweigniederlassung kann ihre Jahresrechnungen und Zwischenabschlüsse
+nach den Vorschriften erstellen, die auf den ausländischen Effektenhändler Anwendung finden, soweit sie den internationalen Standards zur Rechnungslegung genügen.
+
 2 Separat auszuweisen sind die Forderungen und Verpflichtungen:
 
 a.
@@ -1176,13 +1229,6 @@ bildet, oder
 4 Die Zweigniederlassung übergibt ihre Jahresrechnungen und Zwischenabschlüsse
 
 der Bankenkommission in drei Exemplaren. Eine Veröffentlichung ist nicht erforderlich.
-
-17
-
-954.11
-
-Kredit
-
 Art. 46
 
 Publikation des Geschäftsberichtes des ausländischen
@@ -1191,7 +1237,8 @@ Effektenhändlers
 
 1 Die Zweigniederlassung stellt innert vier Monaten nach Abschluss des Geschäfts-
 
-jahres den Geschäftsbericht des ausländischen Effektenhändlers der Presse und allen, die es verlangen, zur Verfügung und sendet der Bankenkommission ein Exemplar.
+jahres den Geschäftsbericht des ausländischen Effektenhändlers der Presse und
+allen, die es verlangen, zur Verfügung und sendet der Bankenkommission ein Exemplar.
 2 Der Geschäftsbericht des ausländischen Effektenhändlers muss in einer schweizeri-
 
 schen Amtssprache oder in Englisch verfasst sein.
@@ -1208,7 +1255,14 @@ Zweigniederlassung und der Bankenkommission zu.
 
 Zweigniederlassung übermittelt den Revisionsbericht derjenigen Stelle des
 ausländischen Effektenhändlers, die für die Geschäftstätigkeit der Zweigniederlassung zuständig ist.
+
+18
+
+Börsenverordnung
+
 Art. 48
+
+954.11
 
 Aufhebung einer Zweigniederlassung
 (Art. 10 Abs. 3 und 4 BEHG)
@@ -1244,14 +1298,7 @@ weigern.
 3 Die Artikel 12–14, 16 und 17 des Gesetzes sind auf Vertretungen ausländischer
 
 Effektenhändler nicht anwendbar.
-
-18
-
-Börsenverordnung
-
 Art. 50
-
-954.11
 
 Mehrere Vertretungen
 (Art. 10 Abs. 4 BEHG)
@@ -1281,6 +1328,12 @@ Aufhebung einer Vertretung
 Der ausländische Effektenhändler teilt der Bankenkommission die Aufhebung einer
 Vertretung mit.
 
+19
+
+954.11
+
+Kredit
+
 4. Abschnitt: Ausländische Börsenmitglieder
 Art. 53
 (Art. 10 Abs. 4 und Art. 37 BEHG)
@@ -1307,12 +1360,6 @@ weigern.
 
 nicht anwendbar.
 
-19
-
-954.11
-
-Kredit
-
 5. Kapitel:
 Öffentliche Kaufangebote: Kraftloserklärung der restlichen
 Beteiligungspapiere
@@ -1321,8 +1368,9 @@ Art. 54
 Berechnung der Stimmrechte
 (Art. 33 Abs. 1 BEHG)
 
-Zur Feststellung, ob der Grenzwert von 98 Prozent nach Artikel 33 Absatz 1 des Gesetzes überschritten ist oder nicht, werden neben den direkt gehaltenen Aktien auch
-die Aktien berücksichtigt:
+Zur Feststellung, ob der Grenzwert von 98 Prozent nach Artikel 33 Absatz 1 des
+Gesetzes überschritten ist oder nicht, werden neben den direkt gehaltenen Aktien
+auch die Aktien berücksichtigt:
 a.
 
 deren Stimmrechte ruhen;
@@ -1345,12 +1393,20 @@ beitreten können. Die Richterin oder der Richter setzt dafür eine Frist von mi
 
 blatt zu veröffentlichen. In besonderen Fällen kann die Richterin oder der Richter
 noch in anderer Weise für angemessene Veröffentlichung sorgen.
+
+20
+
+Börsenverordnung
+
+954.11
+
 3 Treten Aktionäre dem Verfahren bei, so sind sie in ihren Prozesshandlungen von
 
 der beklagten Gesellschaft unabhängig.
-4 Die Kraftloserklärung ist sofort im Schweizerischen Handelsamtsblatt, nach Er-
+4 Die
 
-messen der Richterin oder des Richters auch anderweitig, zu veröffentlichen.
+Kraftloserklärung ist sofort im Schweizerischen Handelsamtsblatt, nach
+Ermessen der Richterin oder des Richters auch anderweitig, zu veröffentlichen.
 
 6. Kapitel: Verhältnis zum Ausland
 Art. 56
@@ -1366,15 +1422,9 @@ oder auf sie in anderer Weise einen beherrschenden Einfluss ausüben.
 
 a.
 
-20
-
 natürliche Personen, die weder das Schweizer Bürgerrecht noch eine Niederlassungsbewilligung in der Schweiz besitzen;
 
-Börsenverordnung
-
 b.
-
-954.11
 
 juristische Personen und Personengesellschaften, die ihren Sitz im Ausland
 haben oder, wenn sie ihren Sitz im Inland haben, von Personen gemäss
@@ -1385,35 +1435,27 @@ Buchstabe a beherrscht sind.
 sen die Genehmigung der Bankenkommission einholen. Das Gleiche gilt, wenn bei
 ausländisch beherrschten Börsen oder Effektenhändlern ausländische Personen mit
 massgebenden Beteiligungen wechseln.
-4 Die Mitglieder der Verwaltung und der Geschäftsführung der Börse oder des Ef-
+4 Die
 
-fektenhändlers melden der Bankenkommission alle Tatsachen, die auf eine ausländische Beherrschung der Börse oder des Effektenhändlers oder auf einen Wechsel von
-ausländischen Personen mit massgebenden Beteiligungen schliessen lassen.
-5 Für
+Mitglieder der Verwaltung und der Geschäftsführung der Börse oder des
+Effektenhändlers melden der Bankenkommission alle Tatsachen, die auf eine ausländische Beherrschung der Börse oder des Effektenhändlers oder auf einen Wechsel
+von ausländischen Personen mit massgebenden Beteiligungen schliessen lassen.
 
-ausländisch beherrschte Banken gelten ausschliesslich die Vorschriften des
-Bankengesetz vom 8. November 193411.
+5 Für ausländisch beherrschte Banken gelten ausschliesslich die Vorschriften des
+
+Bankengesetz vom 8. November 193415.
 
 7. Kapitel: Schlussbestimmungen
 Art. 57
 
 Änderung bisherigen Rechts
 
-1. Die Bankenverordnung vom 17. Mai 197212 wird wie folgt geändert:
+1. Die Bankenverordnung vom 17. Mai 197216 wird wie folgt geändert:
 Art. 2a Bst. c
 Aufgehoben
-Art. 7 Abs. 1
-...
-Art. 7 Abs. 2
-Aufgehoben
-Art. 9
-...
-Art. 40
-...
-Art. 40a
-...
-11
-12
+
+15
+16
 
 SR 952.0
 SR 952.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
@@ -1424,11 +1466,22 @@ SR 952.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Kredit
 
+Art. 7 Abs. 1
+...
+Art. 7 Abs. 2
+Aufgehoben
+Art. 9
+...
+Art. 40
+...
+Art. 40a
+...
 Art. 50a Abs. 1
 ...
 Art. 51a Abs. 3
 ...
-2. Die Verordnung vom 19. Oktober 199413 über die Anlagefonds wird wie folgt geändert:
+2. Die Verordnung vom 19. Oktober 199417 über die Anlagefonds wird wie folgt
+geändert:
 Art. 23
 ...
 Art. 56 Abs. 4
@@ -1437,19 +1490,30 @@ Art. 58
 
 Übergangsbestimmungen
 
-1 Bestehende
+1 Bestehende Effektenhändler und alle Banken im Sinne des Bankengesetz vom
 
-Effektenhändler und alle Banken im Sinne des Bankengesetz vom
-8. November 193414 müssen sich innerhalb von drei Monaten nach Inkrafttreten des
+8. November 193418 müssen sich innerhalb von drei Monaten nach Inkrafttreten des
 Gesetzes bei der Bankenkommission melden. In dieser Meldung müssen sie erklären, ob sie nach Ablauf der Übergangsfrist von zwei Jahren nach Artikel 50 Absatz 1
 des Gesetzes das Effektenhandelsgeschäft beibehalten wollen.
-
 2 Die bankengesetzlichen Revisionsstellen von bestehenden Banken im Sinne des
 
 Bankengesetz vom 8. November 1934, die das Effektenhandelsgeschäft im Sinne
 des Gesetzes beibehalten wollen, müssen der Bankenkommission innerhalb von
 sechs Monaten nach Inkrafttreten des Gesetzes erklären, ob die Bank die Bewilligungsvoraussetzungen für Effektenhändler nach dem Gesetz und dieser Verordnung
 erfüllt.
+
+17
+18
+
+22
+
+SR 951.311. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 952.0
+
+Börsenverordnung
+
+954.11
+
 3 Die bankengesetzlichen Revisionsstellen von bestehenden Banken im Sinne des
 
 Bankengesetz vom 8. November 1934, die das Effektenhandelsgeschäft im Sinne
@@ -1465,22 +1529,11 @@ Bankenkommission eröffnet Bewilligungsverfügungen für Effektenhändler,
 die bei Inkrafttreten des Gesetzes durch einen Kanton beaufsichtigt werden, auch der
 zuständigen kantonalen Aufsichtsbehörde.
 
-13
-14
-
-22
-
-SR 951.311. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 952.0
-
-Börsenverordnung
-
-954.11
-
 6 Jede natürliche oder juristische Person, welche bei Inkrafttreten des Gesetzes an
 
 einem bestehenden Effektenhändler eine massgebende Beteiligung nach Artikel 23
-Absatz 4 hält, muss diese der Bankenkommission spätestens ein Jahr nach Inkrafttreten des Gesetzes melden und die Angaben nach Artikel 28 Absätze 1 und 2 machen.
+Absatz 4 hält, muss diese der Bankenkommission spätestens ein Jahr nach Inkrafttreten des Gesetzes melden und die Angaben nach Artikel 28 Absätze 1 und 2
+machen.
 7 Die bei Inkrafttreten des Gesetzes nach dem Bankengesetz vom 8. November 1934
 
 anerkannten Revisionsstellen und leitenden Revisorinnen und Revisoren gelten auch
@@ -1493,20 +1546,21 @@ zes einen Prospekt veröffentlicht hat, ist nur Artikel 54 des Gesetzes anwendba
 des Gesetzes veröffentlicht und löst dieses erste Angebot konkurrierende Angebote
 aus, für die wenigstens in einem Fall der Prospekt erst nach Inkrafttreten des Gesetzes veröffentlicht wird, so sind die Artikel 22–33 sowie die Artikel 42 und 52 des
 Gesetzes auf keines der öffentlichen Kaufangebote anwendbar.
-10 Die Kraftloserklärung der restlichen Beteiligungspapiere nach Artikel 54 des Gesetzes kann auch verlangen, wer die von einem Anbieter gestützt auf ein öffentliches
-Angebot erworbenen Beteiligungspapiere einer Gesellschaft übernommen hat und
-über mehr als 98 Prozent der Stimmrechte dieser Gesellschaft verfügt.
+10 Die Kraftloserklärung der restlichen Beteiligungspapiere nach Artikel 54 des
+Gesetzes kann auch verlangen, wer die von einem Anbieter gestützt auf ein öffentliches Angebot erworbenen Beteiligungspapiere einer Gesellschaft übernommen hat
+und über mehr als 98 Prozent der Stimmrechte dieser Gesellschaft verfügt.
 11 Wird die Kraftloserklärung der restlichen Beteiligungspapiere nach Artikel 54 des
-Gesetzes verlangt, so sind die Artikel 54 und 55 dieser Verordnung ebenfalls anwendbar.
+Gesetzes verlangt, so sind die Artikel 54 und 55 dieser Verordnung ebenfalls
+anwendbar.
 
 Art. 59
 
 Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Februar 1997 in Kraft.
-2 Das Inkrafttreten der Artikel 54, 55 und 58 Absätze 8–11 wird später festgelegt.15
+2 Das Inkrafttreten der Artikel 54, 55 und 58 Absätze 8–11 wird später festgelegt.19
 
-15
+19
 
 Diese Bestimmungen wurden durch Art. 2 der V vom 13. Aug. 1997 (AS 1997 2044) auf
 den 1. Jan. 1998 in Kraft gesetzt.

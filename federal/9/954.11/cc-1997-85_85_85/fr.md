@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordonnance du 2 décembre 1996 sur les bourses et le commerce des valeurs mobilières (Ordonnance sur les bourses, OBVM)"
 short: "OBVM"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20040701-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,11 @@ sur les bourses et le commerce des valeurs mobilières
 954.11
 
 (Ordonnance sur les bourses, OBVM)
-du 2 décembre 1996 (Etat le 8 juin 2004)
+du 2 décembre 1996 (Etat le 1er novembre 2005)
 
 Le Conseil fédéral suisse,
-vu la loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs mobilières (LBVM, loi)1,
+vu la loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs
+mobilières (LBVM, loi)1,
 arrête:
 
 Chapitre 1
@@ -98,9 +99,9 @@ Négociants en valeurs mobilières
 
 seurs de dérivés sont réputés négociants en valeurs mobilières (négociants) au sens
 de la loi lorsqu’ils exercent une activité principalement dans le domaine financier.
-2 Les teneurs de marché et les négociants agissant pour le compte de clients sont ré-
+2 Les teneurs de marché et les négociants agissant pour le compte de clients sont
 
-putés négociants au sens de la loi même s’ils n’exercent pas d’activités principalement dans le domaine financier.
+réputés négociants au sens de la loi même s’ils n’exercent pas d’activités principalement dans le domaine financier.
 3 Ne sont pas considérées comme négociants:
 
 a.
@@ -130,6 +131,7 @@ Catégories de négociants
 1 Est réputé opérer pour son compte tout négociant qui fait le commerce de valeurs
 mobilières à court terme, à titre professionnel.
 2 Sont réputés maisons d’émission les négociants qui, à titre professionnel, prennent
+
 ferme ou à la commission des valeurs mobilières émises par des tiers et les offrent
 au public sur le marché primaire.
 3 Sont réputés fournisseurs de dérivés les négociants qui, à titre professionnel, créent
@@ -138,7 +140,8 @@ eux-mêmes des dérivés et les offrent au public sur le marché primaire, pour 
 compte ou pour le compte de tiers.
 4 Sont réputés teneurs de marché les négociants qui, à titre professionnel, font le
 
-commerce de valeurs mobilières à court terme pour leur compte et proposent au public, en permanence ou sur demande, un cours pour certaines valeurs mobilières.
+commerce de valeurs mobilières à court terme pour leur compte et proposent au
+public, en permanence ou sur demande, un cours pour certaines valeurs mobilières.
 5 Sont réputés agir pour le compte de clients les négociants qui, à titre professionnel,
 
 font le commerce de valeurs mobilières en leur nom propre mais pour le compte de
@@ -157,7 +160,8 @@ comptes servant à exécuter des transactions de valeurs mobilières, ou
 
 b.
 
-conservent chez eux ou auprès de tiers, en leur nom propre, des valeurs mobilières de ces clients.
+conservent chez eux ou auprès de tiers, en leur nom propre, des valeurs
+mobilières de ces clients.
 
 RS 951.31
 RS 961.01
@@ -182,8 +186,8 @@ c.
 les investisseurs institutionnels dont la trésorerie est gérée à titre professionnel.
 
 7 Les offres à des personnes mentionnées à l’al. 6 ne sont pas considérées comme
-publiques au sens des al. 2 à 4.
 
+publiques au sens des al. 2 à 4.
 Art. 4
 
 Valeurs mobilières standardisées et susceptibles d’être diffusées en
@@ -215,8 +219,7 @@ Art. 6
 Bourses
 Organisation
 Organe chargé de l’admission des valeurs mobilières
-
-(art. 3, 2e al., let a et c, et 4, 1er al., LBVM)
+(art. 3, al. 2, let a et c, et 4, al. 1, LBVM)
 
 1 Les émetteurs et les investisseurs doivent être représentés de manière équitable
 
@@ -234,15 +237,14 @@ Crédits
 Art. 7
 
 Direction
+(art. 3, al. 2, let. a et c, et 4, al. 1, LBVM)
 
-(art. 3, 2e al., let. a et c, et 4, 1er al., LBVM)
-
-La direction ne doit pas comprendre de membre de l’organe chargé de la haute direction, de la surveillance et du contrôle.
+La direction ne doit pas comprendre de membre de l’organe chargé de la haute
+direction, de la surveillance et du contrôle.
 Art. 8
 
 Organe interne de surveillance
-
-(art. 3, 2e al., let. a et c, 4, 1er al., et 6, LBVM)
+(art. 3, al. 2, let. a et c, 4, al. 1, et 6, LBVM)
 
 1 L’organe chargé de la haute direction, de la surveillance et du contrôle institue un
 
@@ -260,7 +262,7 @@ voie de règlement.
 Art. 9
 
 Collaborateurs responsables
-(art. 3, 2e al., let. b, LBVM)
+(art. 3, al. 2, let. b, LBVM)
 
 Les collaborateurs responsables de la bourse au sens de l’art. 3, al. 2, let. b, de la loi
 sont:
@@ -276,8 +278,7 @@ le chef de l’organe interne de surveillance.
 Art. 10
 
 Organe de révision
-
-(art. 3, 2e al., let. a, et 4, 1er al., LBVM)
+(art. 3, al. 2, let. a, et 4, al. 1, LBVM)
 
 1 La bourse charge un organe de révision reconnu en matière de révision des négo-
 
@@ -290,8 +291,7 @@ des banques.
 Art. 11
 
 Enquêtes
-
-(art. 3, 2e al., let. a et c, 4, 1er al., et 6, 2e al., LBVM)
+(art. 3, al. 2, let. a et c, 4, al. 1, et 6, al. 2, LBVM)
 
 En cas de soupçon d’infraction à la loi ou d’autres irrégularités, la commission des
 banques peut ordonner à la bourse, à un organe de révision ou à d’autres experts de
@@ -306,8 +306,7 @@ Art. 12
 954.11
 
 Activités à l’étranger
-
-(art. 3, 2e al., let. a, et 35, 2e al., LBVM)
+(art. 3, al. 2, let. a, et 35, al. 2, LBVM)
 
 La bourse prévient la commission des banques avant d’admettre des négociants
 étrangers parmi ses membres ou de créer une filiale, une succursale ou une représentation à l’étranger.
@@ -317,9 +316,7 @@ Section 2
 Approbation des règlements des bourses
 
 Art. 13
-
 (art. 4, al. 2, LBVM)
-
 1 La commission des banques vérifie notamment si les règlements des bourses sou-
 
 mis à son approbation:
@@ -339,9 +336,7 @@ ne favorisent pas des accords entravant la concurrence.
 Section 3
 Conditions d’octroi de l’autorisation aux bourses étrangères
 Art. 14
-
 (art. 3, al. 3, et 37, LBVM)
-
 1 Les bourses organisées selon un droit étranger doivent obtenir l’autorisation de la
 
 commission des banques avant d’accorder à des négociants, en Suisse, l’accès à
@@ -360,7 +355,8 @@ les autorités de surveillance étrangères compétentes:
 2. garantissent qu’elles informeront la commission des banques si elles
 constatent des infractions à la loi ou d’autres irrégularités commises par
 des négociants suisses, et
-3. sont en mesure de fournir à la commission des banques l’assistance administrative requise.
+3. sont en mesure de fournir à la commission des banques l’assistance
+administrative requise.
 
 3 Elle peut refuser l’autorisation en vertu de l’art. 37 de la loi.
 
@@ -375,16 +371,15 @@ Section 4
 Exclusion du champ d’application de la loi
 
 Art. 15
-
-(art. 3, 4e al., LBVM)
-
+(art. 3, al. 4, LBVM)
 1 Une bourse est exclue entièrement ou partiellement du champ d’application de la
-
 loi si:
+
 a.
 
 le négoce réalisé dans cette bourse est insignifiant par rapport au chiffre
-d’affaires total réalisé sur toutes les valeurs mobilières ou catégories de valeurs mobilières traitées dans les bourses suisses, et si
+d’affaires total réalisé sur toutes les valeurs mobilières ou catégories de
+valeurs mobilières traitées dans les bourses suisses, et si
 
 b.
 
@@ -398,8 +393,7 @@ d’application de la loi.
 Section 5
 Soumission à la loi d’organisations analogues à des bourses
 Art. 16
-
-(art. 3, 4e al., LBVM)
+(art. 3, al. 4, LBVM)
 
 La commission des banques statue au sujet de la soumission totale ou partielle à la
 loi d’une organisation analogue à une bourse.
@@ -413,12 +407,12 @@ Conditions d’octroi de l’autorisation
 Art. 17
 
 Demande d’autorisation
-
-(art. 10, 2e et 5e al., 12 à 14, et 17, 1er al., LBVM)
+(art. 10, al. 2 et 5, 12 à 14, et 17, al. 1, LBVM)
 
 1 Le négociant dépose auprès de la commission des banques une demande d’autori-
 
-sation. Celle-ci contient toutes les informations nécessaires au traitement de la demande et concernant notamment:
+sation. Celle-ci contient toutes les informations nécessaires au traitement de la
+demande et concernant notamment:
 
 6
 
@@ -447,6 +441,8 @@ f.
 les collaborateurs responsables et les personnes détenant une participation
 prépondérante (art. 23);
 
+Ordonnance sur les bourses
+
 g.
 
 les fonds propres et la répartition des risques (art. 29);
@@ -454,8 +450,6 @@ les fonds propres et la répartition des risques (art. 29);
 h.
 
 la révision externe (art. 30).
-
-Ordonnance sur les bourses
 
 954.11
 
@@ -465,8 +459,7 @@ ment ses statuts ou ses contrats de société et ses règlements.
 Art. 18
 
 Définition du champ d’activité
-
-(art. 10, 2e al., let a et 3e al., LBVM)
+(art. 10, al. 2, let a et al. 3, LBVM)
 
 1 Le négociant doit définir de façon précise le champ et le rayon géographique de ses
 
@@ -519,8 +512,7 @@ l’autorité de surveillance du pays d’accueil.
 Art. 19
 
 Organisation
-
-(art. 10, 2e al., let. a, et 3e al., LBVM)
+(art. 10, al. 2, let. a, et al. 3, LBVM)
 
 1 Le négociant veille sur le plan interne à une séparation efficace des fonctions entre
 
@@ -534,50 +526,53 @@ financier, le commerce des valeurs mobilières doit être juridiquement autonome
 3 Afin de déterminer, limiter et contrôler les risques énumérés à l’art. 26, al. 1, le
 
 négociant fixe dans un règlement ou des directives internes:
+
+7
+
+954.11
+
+Crédits
+
 a.
 
 les principes de gestion des risques,
 
 b.
+
 les compétences et la procédure en matière d’octroi de l’autorisation
 d’effectuer des opérations à risques.
-7
 
-954.11
 Art. 20
 
-Crédits
-
 Système de contrôle et révision interne
-(art. 10, 2e al., let. a, et 3e al., LBVM)
+(art. 10, al. 2, let. a, et al. 3, LBVM)
 
 1 Le négociant veille à ce qu’il y ait un système de contrôle interne efficace.
 2 Il confie notamment la révision interne à un organe indépendant de la direction
 
 (organe interne de révision ou inspectorat). Celui-ci vérifie également le respect des
 devoirs d’information, de diligence et de loyauté au sens de l’art. 11 de la loi.
-3 La commission des banques peut, si les circonstances le justifient, exempter un né-
+3 La commission des banques peut, si les circonstances le justifient, exempter un
 
-gociant de l’obligation d’instituer un organe interne de révision.
+négociant de l’obligation d’instituer un organe interne de révision.
 Art. 21
 
 Lieu de la direction effective
+(art. 10, al. 2, let. a, al. 3 et 5, LBVM)
 
-(art. 10, 2e al., let. a, 3e et 5e al., LBVM)
+1 La direction effective du négociant doit se situer en Suisse. Sont réservées les
 
-1 La direction effective du négociant doit se situer en Suisse. Sont réservées les di-
-
-rectives générales et les décisions relatives à la surveillance d’un groupe, lorsque le
-groupe dont le négociant fait partie exerce une activité dans le domaine financier et
-est soumis à une surveillance des autorités étrangères sur une base consolidée appropriée.
+directives générales et les décisions relatives à la surveillance d’un groupe, lorsque
+le groupe dont le négociant fait partie exerce une activité dans le domaine financier
+et est soumis à une surveillance des autorités étrangères sur une base consolidée
+appropriée.
 2 Les membres de la direction du négociant doivent avoir leur domicile en un lieu
 
 qui leur permet d’exercer la gestion effective des affaires et d’en assumer la responsabilité.
 Art. 22
 
 Capital minimum et garantie
-
-(art. 10, 2e al., let. b, et 3e al., LBVM)
+(art. 10, al. 2, let. b, et al. 3, LBVM)
 
 1 Le négociant doit disposer d’un capital minimum s’élevant à 1,5 million de francs.
 
@@ -595,13 +590,6 @@ il ressort d’une déclaration écrite qu’ils prennent irrévocablement rang 
 les créances de tous les autres créanciers en cas de liquidation, de faillite ou
 de procédure d’assainissement et ne peuvent être ni compensés avec des
 créances du négociant ni garantis par des actifs du négociant.
-3 Les avoirs cités à l’al. 2 ne peuvent être pris en compte que si le négociant a pris
-
-l’engagement, par une déclaration écrite déposée auprès de l’organe de révision, de
-ne réduire, sans l’accord préalable de l’organe de révision, aucun des deux éléments
-du capital d’une manière telle que celui-ci tombe au-dessous du montant minimum.
-4 La commission des banques peut autoriser les personnes physiques et les sociétés
-de personnes à fournir, au lieu du capital minimum au sens des al. 2 et 3, une garan-
 
 5
 
@@ -614,26 +602,35 @@ Ordonnance sur les bourses
 
 954.11
 
-tie s’élevant à 1,5 million de francs au moins, par exemple sous la forme d’une garantie bancaire ou d’un versement en espèces sur un compte bancaire bloqué.
-5 Si les circonstances le justifient, la commission des banques peut fixer un autre
+3 Les avoirs cités à l’al. 2 ne peuvent être pris en compte que si le négociant a pris
 
+l’engagement, par une déclaration écrite déposée auprès de l’organe de révision, de
+ne réduire, sans l’accord préalable de l’organe de révision, aucun des deux éléments
+du capital d’une manière telle que celui-ci tombe au-dessous du montant minimum.
+4 La commission des banques peut autoriser les personnes physiques et les sociétés
+
+de personnes à fournir, au lieu du capital minimum au sens des al. 2 et 3, une garantie s’élevant à 1,5 million de francs au moins, par exemple sous la forme d’une
+garantie bancaire ou d’un versement en espèces sur un compte bancaire bloqué.
+5 Si les circonstances le justifient, la commission des banques peut fixer un autre
 seuil de garantie.
 6 Les banques sont soumises aux dispositions de l’ordonnance du 17 mai 1972 sur
 
 les banques6.
 Art. 23
 
-Informations sur les collaborateurs responsables et les personnes détenant une participation prépondérante
-
-(art. 10, 2e al., let. d, 3e al., et 35, 2e al., LBVM)
+Informations sur les collaborateurs responsables et les personnes
+détenant une participation prépondérante
+(art. 10, al. 2, let. d, al. 3, et 35, al. 2, LBVM)
 
 1 Dans la demande d’autorisation, le négociant doit fournir des informations sur les
 
 collaborateurs responsables et sur les personnes détenant une participation prépondérante. La demande doit notamment contenir:
 a.
 
-pour les personnes physiques: des informations sur la nationalité, sur le domicile, sur les participations prépondérantes détenues dans le capital d’autres
-sociétés et sur d’éventuelles procédures judiciaires et administratives pendantes, ainsi qu’un curriculum vitae signé, des références et un extrait du casier judiciaire;
+pour les personnes physiques: des informations sur la nationalité, sur le
+domicile, sur les participations prépondérantes détenues dans le capital
+d’autres sociétés et sur d’éventuelles procédures judiciaires et administratives pendantes, ainsi qu’un curriculum vitae signé, des références et un
+extrait du casier judiciaire;
 
 b.
 
@@ -665,11 +662,10 @@ b.
 
 le chef de l’organe interne de révision.
 
-4 Sont réputés détenir une participation prépondérante (qualifiée), au sens de l’art.
+4 Sont
 
-10, al. 2, let. d, de la loi, les personnes physiques et morales qui détiennent, directement ou indirectement, au moins 10 pour cent du capital ou des droits de vote d’un
-négociant ou qui, de toute autre manière, peuvent exercer une influence notable sur
-sa gestion.
+réputés détenir une participation prépondérante (qualifiée), au sens de
+l’art. 10, al. 2, let. d, de la loi, les personnes physiques et morales qui détiennent,
 
 6
 
@@ -681,10 +677,13 @@ RS 952.02
 
 Crédits
 
+directement ou indirectement, au moins 10 pour cent du capital ou des droits de vote
+d’un négociant ou qui, de toute autre manière, peuvent exercer une influence notable
+sur sa gestion.
 Art. 24
 
 Inscription au registre du commerce
-(art. 10, 2e al., let. a, et 3e al., LBVM)
+(art. 10, al. 2, let. a, et al. 3, LBVM)
 
 Un nouveau négociant ne peut demander son inscription au registre du commerce
 avant d’avoir reçu de la commission des banques l’autorisation d’exercer son activité.
@@ -696,7 +695,7 @@ Direction
 Art. 25
 
 Modification des conditions d’autorisation
-(art. 10, 6e al., et 35, 2e al., LBVM)
+(art. 10, al. 6, et 35, al. 2, LBVM)
 
 1 Le négociant communique à la commission des banques toute modification des
 
@@ -721,14 +720,14 @@ compétente concernant la filiale, la succursale ou la représentation à l’é
 2 Un changement des collaborateurs responsables doit être communiqué uniquement
 
 à l’organe de révision.
-3 Le négociant ne peut demander l’inscription des modifications de statuts au registre
+3 Le négociant ne peut demander l’inscription des modifications de statuts au regis-
 
-du commerce ou mettre des modifications de règlement en vigueur avant que lesdites modifications n’aient été approuvées par la commission des banques.
+tre du commerce ou mettre des modifications de règlement en vigueur avant que
+lesdites modifications n’aient été approuvées par la commission des banques.
 Art. 26
 
 Contrôle des risques
-
-(art. 10, 2e al., let. a, LBVM)
+(art. 10, al. 2, let. a, LBVM)
 
 1 Le négociant doit notamment déterminer, limiter et contrôler les risques de crédit,
 
@@ -747,54 +746,51 @@ Art. 27
 954.11
 
 Affiliation à une bourse
-
-(art. 10, 2e al., let. a, et 6e al., et 35, 2e al., LBVM)
+(art. 10, al. 2, let. a, et al. 6, et 35, al. 2, LBVM)
 
 Le négociant communique à la commission des banques dans les 60 jours qui suivent la date de clôture des comptes annuels les noms des bourses suisses et étrangères auxquelles il est affilié.
 Art. 28
 
 Acquisition et aliénation de participations prépondérantes
-
-(art. 10, 2e al., let. d, et 6e al., et 35, 2e al., LBVM)
+(art. 10, al. 2, let. d, et al. 6, et 35, al. 2, LBVM)
 
 1 Toute personne physique ou morale qui envisage d’acquérir ou d’aliéner, directe-
 
 ment ou indirectement, une participation prépondérante dans le capital d’un négociant organisé selon le droit suisse est tenue d’en informer préalablement la commission des banques. Ce devoir d’information vaut également lorsqu’elle envisage
 d’augmenter ou de diminuer une telle participation et que ladite participation atteint
-ou dépasse les seuils de 20, 33 ou 50 pour cent du capital ou des droits de vote, ou
-descend en dessous de ces seuils.
+ou dépasse les seuils de 20, 33 ou 50 % du capital ou des droits de vote, ou descend
+en dessous de ces seuils.
 2 Les personnes détenant une participation prépondérante doivent déclarer à la com-
 
 mission des banques si elles acquièrent la participation pour leur propre compte ou à
 titre fiduciaire pour le compte de tiers et si elles ont accordé sur celle-ci des options
 ou d’autres droits de même nature.
-3 Le négociant annonce à la commission des banques le nom des personnes qui rem-
-
-plissent les conditions énumérées à l’al. 1 dès qu’il en a connaissance.
+3 Le négociant annonce à la commission des banques le nom des personnes qui remplissent les conditions énumérées à l’al. 1 dès qu’il en a connaissance.
 4 Le négociant annonce l’état des participations prépondérantes à la commission des
 
 banques dans les 60 jours qui suivent la date de clôture des comptes annuels. L’annonce contient des informations sur l’identité et les quotes-parts de toutes les personnes détenant des participations prépondérantes à la date de clôture ainsi que les
 éventuelles modifications par rapport à l’année précédente.
-5 Les annonces au sens des al. 3 et 4 contiennent en outre les informations et les do-
+5 Les annonces au sens des al. 3 et 4 contiennent en outre les informations et les
 
-cuments cités à l’al. 2 et à l’art. 23, al. 1, si celles-ci n’ont pas encore été communiquées à la commission des banques.
+documents cités à l’al. 2 et à l’art. 23, al. 1, si celles-ci n’ont pas encore été communiquées à la commission des banques.
 
 Section 3
 Prescriptions applicables aux fonds propres, à la répartition des risques
 et à l’établissement des comptes
 Art. 29
 
-(art. 12 à 14 et 16, LBVM)
+Fonds propres, répartition des risques et établissement des comptes7
+(art. 12 à 14 et 16 LBVM)
 
-1 Les dispositions de l’ordonnance du 17 mai 1972 sur les banques7 qui régissent les
+1 Les dispositions de l’ordonnance du 17 mai 1972 sur les banques8 qui régissent les
 
 fonds propres (art. 11 ss), la répartition des risques (art. 21 ss) et les comptes annuels
 (art. 23 ss) s’appliquent également aux négociants.
-2 Si les circonstances le justifient, la commission des banques peut exceptionnelle-
-
-ment:
 7
+8
 
+Introduit par le ch. III de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 4849).
 RS 952.02
 
 11
@@ -803,6 +799,9 @@ RS 952.02
 
 Crédits
 
+2 Si les circonstances le justifient, la commission des banques peut exceptionnelle-
+
+ment:
 a.
 
 assouplir les prescriptions;
@@ -815,7 +814,7 @@ dans des délais plus courts que ceux prévus à l’art. 13b de l’ordonnance 
 
 3 Les fonds propres des négociants en valeurs mobilières qui ne sont pas soumis à la
 
-loi du 8 novembre 1934 sur les banques et les caisses d’épargne (loi sur les banques)8 ne doivent s’élever qu’ à un quart des coûts complets annuels au moins lorsque:
+loi du 8 novembre 1934 sur les banques et les caisses d’épargne (loi sur les banques)9 ne doivent s’élever qu’ à un quart des coûts complets annuels au moins lorsque:
 a.
 
 les exigences en matière de fonds propres selon l’art. 12 de l’ordonnance du
@@ -824,22 +823,54 @@ les exigences en matière de fonds propres selon l’art. 12 de l’ordonnance d
 b.
 
 les fonds propres de base selon l’art. 11a de l’ordonnance du 17 mai 1972
-sur les banques représentent moins de 10 millions de francs.9
+sur les banques représentent moins de 10 millions de francs.10
 
-4
+4 Les coûts complets comportent toutes les charges qui ont été portées au compte de
 
-Les coûts complets comportent toutes les charges qui ont été portées au compte de
 résultat du dernier exercice sous les rubriques 1.5.1 (charges de personnel), 1.5.2
 (autres charges d’exploitation), 2.2 (amortissements sur l’actif immobilisé) et 2.3
 (correctifs de valeurs, provisions et pertes) selon l’art. 25, al. 1, de l’ordonnance sur
-les banques.10
+les banques.11
+Art. 29a12
+
+Garantie des dépôts
+(art. 17, 19 et 36a LBVM)
+
+1 L’art. 19 de l’ordonnance du 17 mai 1972 sur les banques13 est applicable aux
+
+négociants en valeurs mobilières qui doivent garantir des liquidités complémentaires
+selon l’art. 37h al. 3 de la loi sur les banques14.
+2 La société d’audit examine, dans le cadre de son activité de révision, si les liquidi-
+
+tés complémentaires nécessaires sont disponibles et elle expose le résultat de cet
+examen dans son rapport d’audit.
+
+9
+10
+11
+12
+13
+14
+
+12
+
+RS 952.0
+Introduit par le ch. II de l’O du 8 déc. 1997 (RO 1998 16). Nouvelle teneur selon le ch. I
+de l’O du 27 oct. 1999, en vigueur depuis le 31 déc. 1999 (RO 1999 3670).
+Introduit par le ch. II de l’O du 8 déc. 1997 (RO 1998 16).
+Introduit par le ch. III de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 4849).
+RS 952.02
+RS 952.0
+
+Ordonnance sur les bourses
 
 Section 4
-
-Révision externe
-
 Art. 30
 
+954.11
+
+Révision externe
 Organe de révision
 (art. 17 LBVM)
 
@@ -860,23 +891,7 @@ motifs à la commission des banques.
 5 Si la révision d’un négociant n’a pas été faite dans les règles, la commission des
 
 banques peut obliger l’établissement contrôlé à confier, au début de l’exercice suivant, l’examen de ses comptes annuels à un autre organe de révision.
-
-8
-9
-10
-
-12
-
-RS 952.0
-Introduit par le ch. II de l’O du 8 déc. 1997 (RO 1998 16). Nouvelle teneur selon le ch. I
-de l’O du 27 oct. 1999, en vigueur depuis le 31 déc. 1999 (RO 1999 3670).
-Introduit par le ch. II de l’O du 8 déc. 1997 (RO 1998 16).
-
-Ordonnance sur les bourses
-
 Art. 31
-
-954.11
 
 Révisions extraordinaires
 (art. 17 LBVM)
@@ -887,8 +902,7 @@ avance de frais au négociant.
 Art. 32
 
 Conditions de la reconnaissance
-
-(art. 18, 1er et 2e al., et 25, 1er al., LBVM)
+(art. 18, al. 1 et 2, et 25, al. 1, LBVM)
 
 1 Ne peuvent être organes de révision au sens de la loi que les organes de révision
 
@@ -918,7 +932,13 @@ la gestion de fortunes;
 b.
 
 son organisation garantit l’exécution experte et régulière des mandats qui lui
-sont confiés; elle est décrite en détail dans les statuts, dans le contrat de société ou dans un règlement;
+sont confiés; elle est décrite en détail dans les statuts, dans le contrat de
+société ou dans un règlement;
+13
+
+954.11
+
+Crédits
 
 c.
 
@@ -946,13 +966,10 @@ l’organe de révision apporte la preuve qu’il recevra les mandats de révisi
 de cinq négociants au minimum; la commission des banques fixe un délai
 approprié pour apporter cette preuve;
 
-g. l’organe de révision dispose d’une assurance responsabilité professionnelle
+g.
+
+l’organe de révision dispose d’une assurance responsabilité professionnelle
 adaptée à ses activités.
-13
-
-954.11
-
-Crédits
 
 4 La commission des banques peut édicter des exigences techniques supplémentaires
 
@@ -963,19 +980,19 @@ des intéressés.
 Art. 33
 
 Indépendance de l’organe de révision
+(art. 18, al. 3, LBVM)
 
-(art. 18, 3e al., LBVM)
+1 Les membres de l’administration et de la direction ainsi que les employés d’un
 
-1 Les membres de l’administration et de la direction ainsi que les employés d’un or-
-
-gane de révision ne doivent avoir aucune attache avec le négociant dont ils assurent
-la révision ni avec les sociétés qui lui sont liées.
+organe de révision ne doivent avoir aucune attache avec le négociant dont ils assurent la révision ni avec les sociétés qui lui sont liées.
 2 L’organe de révision ne doit pas se charger de travaux d’administration ou de
 
 comptabilité pour le négociant dont il assure la révision ni accepter d’autres fonctions incompatibles avec le mandat qui lui a été confié.
 3 Les honoraires annuels que l’organe de révision doit normalement toucher en vertu
 
-de mandats qui lui sont confiés par un négociant et par les entreprises liées à ce négociant ne doivent pas dépasser 10 pour cent de l’ensemble de ses honoraires annuels; la commission des banques peut autoriser des exceptions à cette règle si les
+de mandats qui lui sont confiés par un négociant et par les entreprises liées à ce
+négociant ne doivent pas dépasser 10 pour cent de l’ensemble de ses honoraires
+annuels; la commission des banques peut autoriser des exceptions à cette règle si les
 circonstances le justifient.
 Art. 34
 
@@ -986,8 +1003,14 @@ Devoirs des organes de révision
 
 a.
 
+14
+
 de procéder à la révision avec toute la diligence requise d’un réviseur sérieux
 et qualifié;
+
+Ordonnance sur les bourses
+
+954.11
 
 b.
 
@@ -1014,17 +1037,10 @@ de remettre chaque année leur rapport d’activité à la commission des banque
 2 La commission des banques peut demander qu’on lui indique les raisons qui ont
 
 amené le départ de membres de la direction et de réviseurs responsables.
-
-14
-
-Ordonnance sur les bourses
-
 Art. 35
 
-954.11
-
 Devoirs en cas d’événements particuliers
-(art. 19, 4e et 5e al., LBVM)
+(art. 19, al. 4 et 5, LBVM)
 
 1 Si l’organe de révision a imparti à un négociant un délai pour régulariser sa situa-
 
@@ -1032,9 +1048,9 @@ tion, il doit procéder à une nouvelle révision sitôt après l’expiration d
 Lorsqu’il s’avère que le négociant ne remplit toujours pas ses obligations, l’organe
 de révision adresse sans retard à la commission des banques un rapport spécial sur la
 nouvelle révision en question.
-2 L’organe de révision doit faire par écrit les communications prévues à l’art. 19, al.
+2 L’organe de révision doit faire par écrit les communications prévues à l’art. 19,
 
-5, de la loi.
+al. 5, de la loi.
 Art. 36
 
 Rapports avec l’organe interne de révision
@@ -1042,27 +1058,34 @@ Rapports avec l’organe interne de révision
 
 1 L’organe interne de révision du négociant remet ses rapports à l’organe externe de
 
-révision et il lui fournit tous les renseignements dont ce dernier a besoin pour accomplir sa tâche.
-2 Les organes interne et externe de révision coordonnent leur activité et évitent au-
+révision et il lui fournit tous les renseignements dont ce dernier a besoin pour
+accomplir sa tâche.
+2 Les organes interne et externe de révision coordonnent leur activité et évitent
 
-tant que possible un double contrôle.
+autant que possible un double contrôle.
 Art. 37
 
 Retrait de la reconnaissance
-
-(art. 18, 1er al., et 35, 1er al., LBVM)
+(art. 18, al. 1, et 35, al. 1, LBVM)
 
 Lorsqu’un organe de révision ne remplit plus les conditions requises ou viole gravement ses obligations légales ou les prescriptions internes, la commission des banques lui retire sa reconnaissance.
 
+15
+
+954.11
+
+Crédits
+
 Chapitre 4
 Section 1
-Art. 38
 
 Négociants étrangers
 Dispositions générales
-Négociants étrangers
 
-(art. 10, 3e et 4e al., LBVM)
+Art. 38
+
+Négociants étrangers
+(art. 10, al. 3 et 4, LBVM)
 
 1 On entend par négociant étranger toute entreprise organisée selon le droit étranger,
 
@@ -1086,17 +1109,10 @@ exerce une activité de négociant au sens de l’art. 2, let. d, de la loi.
 exerce son activité exclusivement ou de manière prépondérante en Suisse ou depuis
 la Suisse, il doit être organisé selon le droit suisse et il est soumis aux dispositions
 légales applicables aux négociants suisses.
-
-15
-
-954.11
-
-Crédits
-
 Art. 39
 
 Activités soumises à une autorisation
-(art. 10, 3e et 4e al., et 38, LBVM)
+(art. 10, al. 3 et 4, et 38, LBVM)
 
 1 Un négociant étranger doit requérir l’autorisation de la commission des banques:
 
@@ -1120,8 +1136,7 @@ lières, elle peut en informer, aux conditions de l’art. 38 de la loi, les aut
 Art. 40
 
 Droit applicable
-
-(art. 10, 3e et 4e al., LBVM)
+(art. 10, al. 3 et 4, LBVM)
 
 1 Sauf dispositions particulières de la présente ordonnance, les prescriptions de la loi
 
@@ -1132,25 +1147,26 @@ activités exercées en Suisse par les négociants étrangers.
 aux dispositions applicables aux négociants suisses lorsque le droit en vigueur au
 lieu du siège du négociant étranger ne prévoit pas d’assouplissements équivalents
 pour les négociants suisses et qu’aucun traité international ne s’y oppose.
+16
+
+Ordonnance sur les bourses
 
 Section 2
-
-Succursales
-
 Art. 41
 
+954.11
+
+Succursales
 Conditions d’octroi de l’autorisation
-(art. 10, 3e et 4e al., et 37, LBVM)
+(art. 10, al. 3 et 4, et 37, LBVM)
 
 1 La commission des banques autorise le négociant étranger à ouvrir une succursale
 
 lorsque:
-
-16
-
 a.
 
-le négociant étranger dispose d’une organisation adéquate, de ressources financières suffisantes et du personnel qualifié nécessaire pour exploiter une
+le négociant étranger dispose d’une organisation adéquate, de ressources
+financières suffisantes et du personnel qualifié nécessaire pour exploiter une
 succursale en Suisse;
 
 b.
@@ -1160,19 +1176,16 @@ succursale;
 
 c.
 
-les autorités de surveillance étrangères compétentes ne formulent aucune objection à l’ouverture d’une succursale;
+les autorités de surveillance étrangères compétentes ne formulent aucune
+objection à l’ouverture d’une succursale;
 
 d.
 
 les autorités de surveillance étrangères compétentes s’engagent à informer
 immédiatement la commission des banques s’il survient des événements de
-
-Ordonnance sur les bourses
-
-954.11
-
 nature à mettre sérieusement en danger les avoirs des clients auprès de la
 succursale;
+
 e.
 
 les autorités de surveillance étrangères compétentes sont en mesure de fournir à la commission des banques l’assistance administrative requise;
@@ -1204,17 +1217,21 @@ domaine financier, la commission des banques peut subordonner l’octroi de l’
 Art. 42
 
 Inscription au registre du commerce
-
-(art. 10, 3e et 4e al., LBVM)
+(art. 10, al. 3 et 4, LBVM)
 
 Le négociant étranger ne peut pas requérir l’inscription de la succursale au registre
 du commerce avant que la commission des banques ne l’ait autorisé à ouvrir ladite
 succursale.
+
+17
+
+954.11
 Art. 43
 
-Succursales multiples
+Crédits
 
-(art. 10, 3e et 4e al., LBVM)
+Succursales multiples
+(art. 10, al. 3 et 4, LBVM)
 
 1 Lorsqu’un négociant étranger ouvre plusieurs succursales en Suisse, il doit:
 
@@ -1227,30 +1244,25 @@ b.
 désigner la succursale responsable des contacts avec la commission des banques.
 
 2 Les succursales doivent respecter collectivement les prescriptions de la loi et de la
-
 présente ordonnance. Un seul rapport de révision suffit.
+
 Art. 44
 
 Sûretés
-
-(art. 10, 3e et 4e al., LBVM)
+(art. 10, al. 3 et 4, LBVM)
 
 La commission des banques peut exiger d’une succursale qu’elle fournisse des sûretés lorsque la protection des investisseurs l’exige.
-
-17
-
-954.11
 Art. 45
 
-Crédits
+Etablissement des comptes annuels de la succursale et clôtures
+intermédiaires
+(art. 10, al. 3 et 4, LBVM)
 
-Etablissement des comptes annuels de la succursale et clôtures intermédiaires
-(art. 10, 3e et 4e al., LBVM)
+1 La succursale peut établir ses comptes annuels et procéder à ses clôtures inter-
 
-1 La succursale peut établir ses comptes annuels et procéder à ses clôtures intermé-
-
-diaires selon les prescriptions du droit applicable au négociant étranger, pour autant
-que ces prescriptions soient conformes aux normes internationales en matière d’établissement des comptes.
+médiaires selon les prescriptions du droit applicable au négociant étranger, pour
+autant que ces prescriptions soient conformes aux normes internationales en matière
+d’établissement des comptes.
 2 Le négociant doit faire figurer séparément ses créances et ses engagements:
 
 a.
@@ -1259,7 +1271,8 @@ envers le négociant étranger;
 
 b.
 
-envers les entreprises actives dans le domaine financier ou les sociétés immobilières:
+envers les entreprises actives dans le domaine financier ou les sociétés
+immobilières:
 1. lorsque le négociant étranger forme avec elles une unité économique,
 ou
 2. lorsqu’il y a lieu de supposer qu’il est de droit ou de fait tenu d’apporter
@@ -1267,55 +1280,52 @@ son soutien à une telle entreprise.
 
 3 L’al. 2 est aussi applicable aux opérations hors bilan.
 4 La succursale remet trois exemplaires de ses comptes annuels et de ses clôtures
-
 intermédiaires à la commission des banques. Elle n’est pas tenue de les publier.
+
 Art. 46
 
 Publication du rapport de gestion du négociant étranger
-
-(art. 10, 3e et 4e al., LBVM)
+(art. 10, al. 3 et 4, LBVM)
 
 1 Dans un délai de quatre mois à compter de la date de clôture des comptes annuels,
 
 la succursale met à la disposition de la presse et de quiconque le demande le rapport
 de gestion du négociant étranger et en remet un exemplaire à la commission des
 banques.
-2 Le rapport de gestion du négociant étranger doit être rédigé dans une langue officielle suisse ou en anglais.
+2 Le rapport de gestion du négociant étranger doit être rédigé dans une langue offi-
+
+cielle suisse ou en anglais.
+18
+
+Ordonnance sur les bourses
 
 Art. 47
 
+954.11
+
 Rapport de révision
+(art. 10, al. 3 et 4, LBVM)
 
-(art. 10, 3e et 4e al., LBVM)
+1 L’organe de révision rédige son rapport dans une langue officielle suisse et le
 
-1 L’organe de révision rédige son rapport dans une langue officielle suisse et le re-
-
-met au responsable de la succursale et à la commission des banques.
+remet au responsable de la succursale et à la commission des banques.
 2 La succursale transmet le rapport de révision à l’organe du négociant étranger res-
 
 ponsable de l’activité de la succursale.
 Art. 48
 
 Dissolution d’une succursale
-
-(art. 10, 3e et 4e al., LBVM)
+(art. 10, al. 3 et 4, LBVM)
 
 Le négociant étranger qui souhaite dissoudre une succursale demande préalablement
 l’autorisation de la commission des banques.
 
-18
-
-Ordonnance sur les bourses
-
 Section 3
 Art. 49
 
-954.11
-
 Représentations
 Conditions d’octroi de l’autorisation
-
-(art. 10, 4e al., et 37, LBVM)
+(art. 10, al. 4, et 37, LBVM)
 
 1 La commission des banques autorise le négociant étranger à ouvrir une représen-
 
@@ -1326,7 +1336,8 @@ le négociant étranger est soumis dans son pays à une surveillance appropriée
 
 b.
 
-les autorités de surveillance étrangères compétentes ne formulent aucune objection à l’ouverture d’une représentation, et que
+les autorités de surveillance étrangères compétentes ne formulent aucune
+objection à l’ouverture d’une représentation, et que
 
 c.
 
@@ -1342,8 +1353,7 @@ négociants étrangers.
 Art. 50
 
 Représentations multiples
-
-(art. 10, 4e al., LBVM)
+(art. 10, al. 4, LBVM)
 
 Lorsqu’un négociant étranger ouvre plusieurs représentations en Suisse, il doit:
 a.
@@ -1355,11 +1365,16 @@ b.
 désigner la représentation responsable des contacts avec la commission des
 banques.
 
+19
+
+954.11
+
+Crédits
+
 Art. 51
 
 Rapport de gestion
-
-(art. 10, 4e al., LBVM)
+(art. 10, al. 4, LBVM)
 
 Dans un délai de quatre mois à compter de la date de clôture des comptes annuels, la
 représentation remet à la commission des banques le rapport de gestion du négociant
@@ -1367,36 +1382,28 @@ représentation remet à la commission des banques le rapport de gestion du nég
 Art. 52
 
 Dissolution d’une représentation
-
-(art. 10, 4e al., LBVM)
+(art. 10, al. 4, LBVM)
 
 Le négociant étranger qui dissout une représentation le notifie à la commission des
 banques.
-
-19
-
-954.11
-
-Crédits
 
 Section 4
 
 Membres étrangers d’une bourse
 
 Art. 53
-
-(art. 10, 4e al., et 37, LBVM)
-
+(art. 10, al. 4, et 37, LBVM)
 1 La commission des banques autorise un négociant étranger à s’affilier à une bourse
-
 ayant son siège en Suisse lorsque:
+
 a.
 
 le négociant étranger est soumis à une surveillance appropriée;
 
 b.
 
-les autorités de surveillance étrangères compétentes ne formulent aucune objection aux activités du négociant étranger en Suisse, et que
+les autorités de surveillance étrangères compétentes ne formulent aucune
+objection aux activités du négociant étranger en Suisse, et que
 
 c.
 
@@ -1414,10 +1421,13 @@ Offres publiques d’acquisition: annulation des titres restants
 Art. 54
 
 Calcul des droits de vote
-(art. 33, 1er al., LBVM)
+(art. 33, al. 1, LBVM)
 
 Afin de déterminer si le seuil de 98 pour cent mentionné à l’art. 33, al. 1, de la loi est
 dépassé, il est tenu compte, en plus des actions détenues directement, des actions:
+
+20
+
 a.
 
 dont les droits de vote sont suspendus;
@@ -1427,7 +1437,11 @@ b.
 que l’offrant détient, au moment de la demande d’annulation, indirectement
 ou de concert avec des tiers.
 
+Ordonnance sur les bourses
+
 Art. 55
+
+954.11
 
 Procédure
 (art. 33 LBVM)
@@ -1440,22 +1454,19 @@ trois mois au minimum. Le délai court à compter du jour de la première public
 
 commerce. Le juge peut exceptionnellement prescrire d’autres formes de publication
 qui lui paraissent adéquates.
-3 Lorsque d’autres actionnaires participent à la procédure, ils sont libres d’agir indépendamment de la société défenderesse.
-4 L’annulation est immédiatement publiée dans la Feuille officielle suisse du commerce et par d’autres voies qui paraissent adéquates au juge.
+3 Lorsque d’autres actionnaires participent à la procédure, ils sont libres d’agir indé-
 
-20
+pendamment de la société défenderesse.
+4 L’annulation est immédiatement publiée dans la Feuille officielle suisse du com-
 
-Ordonnance sur les bourses
+merce et par d’autres voies qui paraissent adéquates au juge.
 
 Chapitre 6
 Art. 56
 
-954.11
-
 Relations internationales
 Domination étrangère
-
-(art. 37, 10, 6e al., et 35, 2e al., LBVM)
+(art. 37, 10, al. 6, et 35, al. 2, LBVM)
 
 1 Sont réputés être sous domination étrangère les bourses et les négociants organisés
 
@@ -1474,14 +1485,27 @@ les personnes morales et les sociétés de personnes qui ont leur siège à
 l’étranger ou qui, si elles ont leur siège en Suisse, sont dans les mains de ressortissants étrangers au sens de la let. a.
 
 3 Les bourses et les négociants qui passent en mains étrangères doivent solliciter
-l’autorisation de la commission des banques. Il en va de même en cas de changement des personnes étrangères détenant une participation prépondérante dans le capital d’une bourse ou d’un négociant sous domination étrangère.
+
+l’autorisation de la commission des banques. Il en va de même en cas de changement des personnes étrangères détenant une participation prépondérante dans le
+capital d’une bourse ou d’un négociant sous domination étrangère.
 4 Les membres de l’administration et de la direction de la bourse ou du négociant
+
 communiquent à la commission des banques tout fait permettant de conclure que le
 négociant ou la bourse sont sous domination étrangère ou qu’un changement des
 personnes étrangères détenant une participation prépondérante s’est produit.
 5 Les banques sous domination étrangère sont régies exclusivement par les prescrip-
 
-tions de la loi sur les banques11.
+tions de la loi sur les banques15.
+
+15
+
+RS 952.0
+
+21
+
+954.11
+
+Crédits
 
 Chapitre 7
 
@@ -1491,26 +1515,12 @@ Art. 57
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 17 mai 197212 sur les banques est modifiée comme suit:
+1. L’ordonnance du 17 mai 197216 sur les banques est modifiée comme suit:
 Art. 2a, let. c
 Abrogée
 Art. 7, al. 1
 ...
-
-11
-12
-
-RS 952.0
-RS 952.02. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-21
-
-954.11
-
-Crédits
-
-Art. 7, 2 al.
+Art. 7, al. 2
 Abrogé
 Art. 9
 ...
@@ -1518,23 +1528,39 @@ Art. 40
 ...
 Art. 40a
 ...
-Art. 50a, 1er al.
+Art. 50a, al. 1
 ...
-Art. 51a, 3e al.
+Art. 51a, al. 3
 ...
-2. L’ordonnance du 19 octobre 199413 sur les fonds de placement est modifiée
+2. L’ordonnance du 19 octobre 199417 sur les fonds de placement est modifiée
 comme suit:
-Art. 2314
+Art. 2318
 ...
-Art. 56, 4e al.
+Art. 56, al. 4
 ...
 Art. 58
 
 Dispositions transitoires
 
-1 Les négociants en exercice et toutes les banques au sens de la loi sur les banques15
+1 Les négociants en exercice et toutes les banques au sens de la loi sur les banques19
 
 doivent s’annoncer à la commission des banques dans les trois mois qui suivent
+16
+17
+18
+
+22
+
+RS 952.02. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+RS 951.311. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+Cet art. a actuellement une nouvelle teneur.
+
+Ordonnance sur les bourses
+
+954.11
+
 l’entrée en vigueur de la loi. Ce faisant, ils doivent déclarer s’ils entendent continuer
 d’exercer le commerce de valeurs mobilières au-delà du délai transitoire de deux ans
 prévu par l’art. 50, al. 1, de la loi.
@@ -1543,22 +1569,8 @@ prévu par l’art. 50, al. 1, de la loi.
 banques et les caisses d’épargne doivent, pour toute banque qui entend continuer
 d’exercer le commerce de valeurs mobilières au sens de la loi, communiquer à la
 commission des banques, dans les six mois qui suivent l’entrée en vigueur de la loi,
-13
-14
-15
-
-22
-
-RS 951.311. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-Cet art. a actuellement une nouvelle teneur.
-RS 952.0
-
-Ordonnance sur les bourses
-
-954.11
-
-si ladite banque remplit les conditions d’octroi de l’autorisation applicables aux négociants telles qu’elles sont définies dans la loi et dans la présente ordonnance.
+si ladite banque remplit les conditions d’octroi de l’autorisation applicables aux
+négociants telles qu’elles sont définies dans la loi et dans la présente ordonnance.
 3 Les organes de révision de banques en exercice prévus par la loi fédérale sur les
 
 banques et les caisses d’épargne doivent, pour toute banque qui entend cesser
@@ -1577,10 +1589,13 @@ la loi une participation prépondérante, au sens de l’art. 23, al. 4, dans le
 négociant en exercice, doit déclarer cette participation à la commission des banques
 et fournir les informations définies à l’art. 28, al. 1 et 2, dans un délai d’une année à
 compter de l’entrée en vigueur de la loi.
-7 Les organes de révision et les réviseurs responsables qui, lors de l’entrée en vi-
+7 Les
 
-gueur de la loi, étaient reconnus au sens de la loi fédérale sur les banques et les caisses d’épargne sont également considérés comme reconnus au sens de la loi et de la
-présente ordonnance.
+organes de révision et les réviseurs responsables qui, lors de l’entrée en
+vigueur de la loi, étaient reconnus au sens de la loi fédérale sur les banques et les
+caisses d’épargne sont également considérés comme reconnus au sens de la loi et de
+la présente ordonnance.
+
 8 Lorsque l’offrant a publié un prospectus relatif à une offre publique d’acquisition
 
 avant l’entrée en vigueur de la loi, seul l’art. 54 de cette dernière est applicable à
@@ -1593,24 +1608,28 @@ publiques d’acquisition si au moins un des prospectus relatifs à une offre co
 cadre d’une offre publique d’acquisition et dispose de plus de 98 pour cent des droits
 de vote de cette société peut demander l’annulation des titres restants au sens de
 l’art. 54 de la loi.
-11 Lorsque l’annulation des titres restants au sens de l’art. 54 de la loi est demandée,
-les art. 54 et 55 de la présente ordonnance sont également applicables.
+
+19
+
+RS 952.0
 
 23
 
 954.11
-Art. 59
 
 Crédits
+
+11 Lorsque l’annulation des titres restants au sens de l’art. 54 de la loi est demandée,
+les art. 54 et 55 de la présente ordonnance sont également applicables.
+
+Art. 59
 
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er février 1997, sous réserve de l’al. 2.
-2 La date de l’entrée en vigueur des art. 54, 55 et 58, al. 8 à 11, sera fixée ultérieure-
+2 La date de l’entrée en vigueur des art. 54, 55 et 58, al. 8 à 11, sera fixée ultérieurement.20
 
-ment.16
-
-16
+20
 
 24
 
