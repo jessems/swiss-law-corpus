@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture (LFA)"
 short: "LFA"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20050701-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations familiales dans l’agriculture
 836.1
 
 (LFA)1
-du 20 juin 1952 (Etat le 22 mars 2005)
+du 20 juin 1952 (Etat le 29 novembre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 3, let. b, et 64bis de la constitution fédérale2;3
@@ -122,7 +122,7 @@ Allocation de ménage
 
 1 Peuvent prétendre une allocation de ménage:
 
-a.14 Les travailleurs qui font ménage commun avec leur conjoint ou avec leurs
+a.14 les travailleurs qui font ménage commun avec leur conjoint ou avec leurs
 enfants;
 
 9
@@ -137,8 +137,8 @@ enfants;
 RS 830.1
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1973, en vigueur depuis
 le 1er avril 1974 (RO 1974 689; FF 1973 I 1370).
-Les allocations pour enfants sont respectivement fixées à 170, 190, 175 et 195 fr.
-(art. 2 de l’O du 26 nov. 2003 – RS 836.13).
+Les allocations pour enfants sont respectivement fixées à 175, 195, 180 et 200 fr.
+(art. 2 de l’O du 9 nov. 2005 – RS 836.13).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis
 le 1er avril 1984 (RO 1984 350 352; FF 1983 IV 213).
 Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er avril 1984
@@ -152,13 +152,13 @@ Dans l'agriculture – LF
 
 b.
 
-Les travailleurs qui vivent en communauté domestique avec l’employeur et
+les travailleurs qui vivent en communauté domestique avec l’employeur et
 dont le conjoint ou les enfants ont leur propre ménage, aux frais duquel le
 travailleur doit pourvoir;
 
 c.
 
-Les travailleurs qui, avec leur conjoint ou leurs enfants, vivent en communauté domestique avec l’employeur.
+les travailleurs qui, avec leur conjoint ou leurs enfants, vivent en communauté domestique avec l’employeur.
 
 2 Si les deux conjoints ont la qualité de travailleurs agricoles, il n’est accordé qu’une
 seule allocation de ménage qui revient, par moitié, à chacun d’eux. Les deux montants sont, en règle générale, versés simultanément. L’absence momentanée du conjoint ou des enfants est sans influence sur le droit à l’allocation.15
@@ -208,8 +208,8 @@ Nouvelle dénomination selon le ch. II de la LF du 16 mars 1962 (RO 1962 795;
 FF 1961 II 457). Il a été tenu compte de cette modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis
 le 1er avril 1980 (RO 1980 276 280; FF 1979 II 737).
-Actuellement «30 000 fr.» (art. 1 de l’O du 26 nov. 2003 – RS 836.13).
-Actuellement «5000 fr.» (art. 1 de l’O du 26 nov. 2003 – RS 836.13).
+Actuellement «30 000 fr.» (art. 1 de l’O du 9 nov. 2005 – RS 836.13).
+Actuellement «5000 fr.» (art. 1 de l’O du 9 nov. 2005 – RS 836.13).
 
 3
 
@@ -274,8 +274,8 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis
 le 1er avril 1984 (RO 1984 350 352; FF 1983 IV 213).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis
 le 1er avril 1984 (RO 1984 350 352; FF 1983 IV 213).
-Les allocations pour enfants sont respectivement fixées à 170, 190, 175 et 195 fr.
-(art. 2 de l’O du 26 nov. 2003 – RS 836.13).
+Les allocations pour enfants sont respectivement fixées à 175, 195, 180 et 200 fr.
+(art. 2 de l’O du 9 nov. 2005 – RS 836.13).
 
 Dans l'agriculture – LF
 
@@ -306,11 +306,11 @@ maladie ou d’une infirmité et ne bénéficie pas d’une rente entière de l�
 
 a.
 
-Les enfants recueillis;
+les enfants recueillis;
 
 b.
 
-Les frères et sœurs de l’allocataire à l’entretien desquels il pourvoit en
+les frères et sœurs de l’allocataire à l’entretien desquels il pourvoit en
 majeure partie.
 
 3 Le même enfant ne donne droit qu’à une seule allocation.
@@ -320,15 +320,15 @@ plusieurs personnes peuvent prétendre des allocations pour le même
 enfant, en vertu de la présente loi et d’autres prescriptions légales, le droit aux prestations appartient dans l’ordre suivant:
 a.
 
-A la personne qui a la garde de l’enfant;
+à la personne qui a la garde de l’enfant;
 
 b.
 
-Au détenteur de l’autorité parentale;
+au détenteur de l’autorité parentale;
 
 c.
 
-A la personne qui subvient en majeure partie à l’entretien de l’enfant.
+à la personne qui subvient en majeure partie à l’entretien de l’enfant.
 
 5 Lorsque des conjoints, vivant en ménage commun, peuvent l’un et l’autre bénéfi-
 
@@ -640,13 +640,13 @@ Relation avec le droit cantonal
 
 a.
 
-Fixer des allocations plus élevées, ainsi que des allocations familiales
+fixer des allocations plus élevées, ainsi que des allocations familiales
 d’autres genres, et percevoir des contributions spéciales en vue de leur
 financement;
 
 b.
 
-Après avoir entendu les organisations agricoles, faire dépendre le droit des
+après avoir entendu les organisations agricoles, faire dépendre le droit des
 petits paysans aux allocations familiales de conditions relatives à l’amélioration de la productivité de leur exploitation.
 
 2 Le Conseil fédéral peut, sur la proposition du gouvernement d’un canton, déclarer
@@ -654,13 +654,7 @@ petits paysans aux allocations familiales de conditions relatives à l’amélio
 la présente loi non applicable dans ce canton si les travailleurs agricoles et les petits
 paysans reçoivent, en vertu des prescriptions cantonales, des allocations familiales
 au moins aussi élevées que celles qui sont fixées par la présente loi.
-Art. 2562
 
-Application de la LAVS
-
-1 Si la présente loi et la LPGA63 ne règlent pas l’exécution de manière exhaustive,
-
-les dispositions de la LAVS64 s’appliquent par analogie.
 55
 56
 
@@ -670,37 +664,36 @@ les dispositions de la LAVS64 s’appliquent par analogie.
 59
 60
 61
-62
-63
-64
 
 10
 
 RS 0.142.112.681
 Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
 Règlement (CEE) 1408/71 (JO no L 74 du 27 mars 1972) (également codifié par le
-Règlement (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du
-30 janv. 1997); modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du
-8 fév. 1999 (JO no L 38 du 12 fév. 1999).
-RS 0.831.109.268.1/.11, pas encore publié au RO. Une version consolidée provisoire des
-Règlements (CEE) nos 1408/71 et 574/72, y compris les modifications introduites par le
-Règlement (CE) no 307/1999 du Conseil, peut être obtenue à l’Office fédéral des
-assurances sociales, 3003 Berne. Seule fait foi la version publiée dans le Journal Officel
-des CE.
+Règlement (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du 30 janv. 1997);
+modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999
+(JO no L 38 du 12 fév. 1999).
+RS 0.831.109.268.1/.11. Une version consolidée provisoire des Règlements (CEE)
+nos 1408/71 et 574/72, y compris les modifications introduites par le Règlement (CE)
+no 307/1999 du Conseil, peut être obtenue à l’Office fédéral des assurances sociales,
+3003 Berne. Seule fait foi la version publiée dans le Journal Officiel des CE.
 RS 0.632.31
 RS 0.831.106.1/.11, pas encore publiés au RO.
 Anciennement V.
 Nouvelle teneur selon le ch. I de la LF du 16 mars 1962, en vigueur depuis
 le 1er juillet 1962 (RO 1962 795 798; FF 1961 II 457).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-RS 830.1
-RS 831.10
 
 Dans l'agriculture – LF
 
+Art. 2562
+
 836.1
 
+Application de la LAVS
+
+1 Si la présente loi et la LPGA63 ne règlent pas l’exécution de manière exhaustive,
+
+les dispositions de la LAVS64 s’appliquent par analogie.
 2 L’art. 49a LAVS s’applique par analogie au traitement de données personnelles;
 l’art. 50a LAVS, y compris ses dérogations à la LPGA, s’applique par analogie à la
 communication de données.
@@ -715,6 +708,15 @@ Entrée en vigueur et exécution
 2 Le Conseil fédéral est chargé de son exécution; il édicte les dispositions d’appli-
 
 cation.
+
+62
+63
+64
+
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+RS 830.1
+RS 831.10
 
 11
 
