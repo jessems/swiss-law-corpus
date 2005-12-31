@@ -4,8 +4,8 @@ sr: "916.404.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/185"
 title: "Verordnung vom 28. März 2001 über die Gebühren für den Tierverkehr"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/185/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-185-20040101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/185/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-185-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 916.404.2
 
-vom 28. März 2001 (Stand am 22. Dezember 2003)
+vom 28. März 2001 (Stand am 13. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15b des Tierseuchengesetzes vom 1. Juli 19661,
@@ -36,10 +36,12 @@ Art. 23
 
 Gebührenerhebung
 
-1 Die Gebühren werden auf den Ohrmarken und bei Tieren der Rindergattung zu-
+1 Die
 
-sätzlich aufgrund der Meldungen über die Schlachtung nach den Ansätzen des
+Gebühren werden auf den Ohrmarken und bei Tieren der Rindergattung
+zusätzlich aufgrund der Meldungen über die Schlachtung nach den Ansätzen des
 Anhanges erhoben.
+
 2 Eine Bearbeitungsgebühr wird erhoben für:
 
 a.
@@ -50,13 +52,15 @@ b.
 
 Mahnungen für ausstehende Rechnungen.
 
-3 Die Kosten für den Versand der Ohrmarken werden gesondert in Rechnung ge-
+3 Die
 
-stellt.
-4 Der Betreiber der zentralen Datenbank (Betreiber) nach Artikel 4 der Verordnung
+Kosten für den Versand der Ohrmarken werden gesondert in Rechnung
+gestellt.
 
-vom 18. August 19994 über die Tierverkehr-Datenbank stellt den Tierhaltern im
-Auftrag des Bundesamtes für Landwirtschaft die Gebühren in Rechnung.
+4 Der Betreiber der Tierverkehr-Datenbank (Betreiber) nach der Verordnung vom
+
+23. November 20054 über die Tierverkehr-Datenbank stellt den Tierhaltern im
+Auftrag des Bundesamtes für Landwirtschaft die Gebühren in Rechnung.5
 
 AS 2001 1349
 1
@@ -69,6 +73,9 @@ Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4323).
 4
 SR 916.404
+5
+Fassung gemäss Art. 19 der TVD-Verordnung vom 23. Nov. 2005, in Kraft seit
+1. Jan. 2006 (SR 916.404).
 
 1
 
@@ -81,7 +88,7 @@ Rechtsmittel
 
 1 Wer mit der Rechnung nicht einverstanden ist, kann innert 30 Tagen beim Bundes-
 
-amt für Landwirtschaft eine Gebührenverfügung verlangen. 5
+amt für Landwirtschaft eine Gebührenverfügung verlangen.6
 2 Gegen die Gebührenverfügung kann innert 30 Tagen Beschwerde bei der Rekurs-
 
 kommission des Eidgenössischen Volkswirtschaftsdepartements erhoben werden.
@@ -126,21 +133,21 @@ Art. 7
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 18. August 19996 über die Tierverkehr-Datenbank wird wie
+Die Verordnung vom 18. August 19997 über die Tierverkehr-Datenbank wird wie
 folgt geändert:
 Art. 2 Abs. 1 Bst. m und Abs. 3 Bst. b
 ...
 Art. 7
 ...
 
-5
 6
+7
 
 2
 
 Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4323).
-SR 916.404. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[AS 1999 2622, 2002 4321. AS 2005 5573 Art. 18]
 
 Gebühren für den Tierverkehr
 
@@ -158,7 +165,7 @@ Diese Verordnung tritt am 15. April 2001 in Kraft.
 
 Landwirtschaft
 
-Anhang7
+Anhang8
 (Art. 2)
 
 Gebühren für Tierverkehr
@@ -199,12 +206,11 @@ a.
 
 5 Arbeitstagen
 
-5.—
-
 b.
 
 24 Stunden
 
+5.—
 7.50
 
 3. Gebühr für den Ersatz von verlorenen Ohrmarken pro Stück
@@ -232,19 +238,28 @@ zusätzlich Porto nach Posttarif
 
 1.50
 
-5. Gebühr für Auskunft nach Artikel 7
-der Verordnung vom 18. August 19998
-über die Tierverkehr- Datenbank
+5. Gebühr für Auskünfte nach Artikel 6 der Verordnung
+vom 23. November 20059 über die Tierverkehr-Datenbank
 
 nach Aufwand
 
-* Doppelohrmarke
+6. Für nicht ab Internet abrufbare Datenauszüge oder
+deren Auswertung zu Handen der berechtigten Amtsstellen,
+sofern der Aufwand pro Anfrage 500 Franken übersteigt
 
-7
+75.– pro Stunde
+
+*
+
+Doppelohrmarke
+
 8
 
-4
-
-Bereinigt durch Ziff. II der V vom 20. Nov. 2002 (AS 2002 4323) und Ziff. I der V vom
-26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4953).
+Bereinigt gemäss Ziff. II der V vom 20. Nov. 2002 (AS 2002 4323), Ziff. I der V vom
+26. Nov. 2003 (AS 2003 4953) und Art. 19 der TVD-Verordnung vom 23. Nov. 2005,
+in Kraft seit 1. Jan. 2006 (SR 916.404).
 SR 916.404
+
+9
+
+4
