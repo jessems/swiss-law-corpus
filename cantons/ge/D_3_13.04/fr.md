@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 13.04"
 title: "Règlement d'application de l'article 16 de la loi sur l'imposition des personnes physiques (LIPP- III) - Impôt sur la fortune"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/177140/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/177141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31575"
 format: "pdf"
 ---
@@ -33,10 +33,10 @@ Art. 2 Indexation des barèmes
 2 L'indexation porte sur les limites supérieures des tranches des barèmes figurant à l'article 16 de la loi. Les tranches indexées sont arrondies au franc.
 
 Chapitre II Adaptation périodique des barèmes
-Art. 3 Calcul de l'impôt pour l'année 2005
-1 L'indice de renchérissement It selon l'article 1, est, pour l'année 2005, de 111,5. (4)
+Art. 3 Calcul de l'impôt pour l'année 2006
+1 L'indice de renchérissement It selon l'article 1, est, pour l'année 2006, de 113,2. (5)
 2 Les barèmes figurant à l'article 16 de la loi sont adaptés comme suit :
-a) Impôt sur la fortune pour l'année 2005 (indice 111,5) (4)
+Impôt sur la fortune pour l'année 2006 (indice 113,2) (5)
 Tranches
 F
 
@@ -51,93 +51,93 @@ F
 
 1 à
 
-105 388
+106 994
 
 1,75
 
-184,45
+187,25
 
-184,45
+187,25
 
-105 389 à
+106 995 à
 
-210 775
+213 989
 
 2,25
 
-237,10
+240,75
 
-421,55
+428,--
 
-210 776 à
+213 990 à
 
-316 163
+320 983
 
 2,75
 
-289,80
+294,25
 
-711,35
+722,25
 
-316 164 à
+320 984 à
 
-421 550
+427 977
 
 3,--
 
-316,15
+321,--
 
-1 027,50
+1 043,25
 
-421 551 à
+427 978 à
 
-632 325
+641 966
 
 3,25
 
-685,--
+695,45
 
-1 712,50
+1 738,70
 
-632 326 à
+641 967 à
 
-843 100
+855 955
 
 3,50
 
-737,70
+748,95
 
-2 450,20
+2 487,65
 
-843 101 à 1 053 875
+855 956 à 1 069 943
 
 3,75
 
-790,40
+802,45
 
-3 240,60
+3 290,10
 
-1 053 876 à 1 264 650
+1 069 944 à 1 283 932
 
 4,--
 
-843,10
+855,95
 
-4 083,70
+4 146,05
 
-1 264 651 à 1 580 813
+1 283 933 à 1 604 915
 
 4,25
 
-1 343,70
+1 364,20
 
-5 427,40
+5 510,25
 
-plus de 1 580 813
+plus de 1 604 915
 
 4,50
 
-b) Impôt supplémentaire sur la fortune pour l'année 2005 (indice 111,5) (4)
+Impôt supplémentaire sur la fortune pour l'année 2006 (indice 113,2) (5)
 Tranches
 F
 
@@ -154,7 +154,7 @@ F
 
 1 à
 
-105 388
+106 994
 
 0, ---
 
@@ -164,101 +164,101 @@ F
 
 0,----
 
-105 389 à
+106 995 à
 
-210 775
+213 989
 
-11,85
+12,05
 
-11,85
+12,05
 
 0,1125
 
-0,0562
+0,0563
 
-210 776 à
+213 990 à
 
-316 163
+320 983
 
-14,50
+14,70
 
-26,35
+26,75
 
 0,1375
 
 0,0833
 
-316 164 à
+320 984 à
 
-421 550
+427 977
 
-31,60
+32,10
 
-57,95
+58,85
 
 0,3000
 
 0,1375
 
-421 551 à
+427 978 à
 
-632 325
+641 966
 
-68,50
+69,55
 
-126,45
+128,40
 
 0,3250
 
 0,2000
 
-632 236 à
+641 967 à
 
-843 100
+855 955
 
-110,65
+112,35
 
-237,10
+240,75
 
 0,5250
 
-0,2812
+0,2813
 
-843 101 à 1 053 875
+855 956 à 1 069 943
 
-118,55
+120,35
 
-355,65
+361,10
 
 0,5625
 
 0,3375
 
-1 053 876 à 1 264 650
+1 069 944 à 1 283 932
 
-168,60
+171,20
 
-524,25
+532,30
 
 0,8000
 
-0,4145
+0,4146
 
-1 264 651 à 1 580 813
+1 283 933 à 1 604 915
 
-268,75
+272,85
 
-793,--
+805,15
 
 0,8500
 
-0,5016
+0,5017
 
-1 580 814 à 3 161 626
+1 604 916 à 3 209 830
 
-1 778,40
+1 805,55
 
-2 571,40
+2 610,70
 
 1,1250
 
@@ -268,7 +268,7 @@ F
 
 tendant vers 1,3500
 
-plus de 3 161 626
+plus de 3 209 830
 
 3 L'impôt sur la fortune déterminé conformément au premier barème illustré à l'alinéa 2 sert de base au calcul des centimes additionnels cantonaux et communaux.
 
@@ -299,16 +299,17 @@ Entrée en vigueur
 11.12.2002
 26.11.2003
 05.01.2005
+28.11.2005
 
 01.01.2002
 01.01.2003
 01.01.2004
 01.01.2005
+01.01.2006
 
 Modifications :
 1. n.t. : 3 (note), 3/1-2
 2. n.t. : 3/1-2
 3. n.t. : 3/1-2
 4. n.t. : 3/1-2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+5. n.t. : 3/1-2
