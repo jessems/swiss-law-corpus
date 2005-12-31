@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Règlement du 17 janvier 1961 sur l'assurance-invalidité (RAI)"
 short: "RAI"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20050101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-invalidité
 831.201
 
 (RAI)1
-du 17 janvier 1961 (Etat le 19 octobre 2004)
+du 17 janvier 1961 (Etat le 20 décembre 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -278,8 +278,8 @@ celle qu’on se propose de lui donner.22
 4
 
 Abrogé par le ch. I de l’O du 21 mai 2003, avec effet le 1er janv. 2004 (RO 2003 3859).
-Introduit par le ch. I de l’O du 7 juillet 1982 (RO 1982 1284). Nouvelle teneur selon le ch.
-I de l’O du 21 janv. 1987, en vigueur depuis le 1er juillet 1987 (RO 1987 456).
+Introduit par le ch. I de l’O du 7 juillet 1982 (RO 1982 1284). Nouvelle teneur selon
+le ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juillet 1987 (RO 1987 456).
 Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 691).
 Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43).
@@ -616,16 +616,17 @@ Art. 9bis 38
 
 Indemnités particulières pour les transports
 
-1 L’assurance prend à sa charge les frais de transport nécessaires pour:
+1 L’assurance prend à sa charge
 
 a.
 
-permettre l’exécution des mesures selon l’art. 9, al. 2;
+aux tarifs usuels du marché les frais de transport nécessaires à l’exécution
+des mesures selon l’art. 9, al. 2;
 
 b.
 
-permettre aux assurés, handicapés physiques ou de la vue, de participer à
-l’enseignement de l’école publique.
+les frais de transport supplémentaires que l’assuré doit supporter, en raison
+de son invalidité, pour pouvoir fréquenter l’école publique.39
 
 2 L’art. 8quater est applicable par analogie.
 
@@ -635,26 +636,34 @@ Contributions aux frais de pension
 
 1 Si le transport de l’assuré jusqu’à l’école publique appropriée la plus proche n’est
 
-pas possible en raison d’un handicap physique ou d’un handicap de la vue, l’assurance octroie pour l’hébergement ou les repas à l’extérieur une contribution aux frais
-de pension selon l’art. 8bis.
-2 Si, pour garantir le passage de l’école spéciale à l’école publique, il s’avère néces-
+pas possible en raison de son invalidité, l’assurance octroie pour l’hébergement ou
+les repas à l’extérieur une contribution aux frais de pension selon l’art. 8bis.40
 
-saire que l’assuré poursuive son séjour dans l’internat d’une école spéciale, tout en
-fréquentant l’école publique, l’assurance octroie pour une année au maximum une
-contribution aux frais de pension selon l’art. 8bis, al. 2, let. a.
 37
 38
+39
+40
 
 Nouvelle teneur selon le ch. I de l’O du 12 fév. 2003, en vigueur depuis le 1er avril 2003
 (RO 2003 383).
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 743).
+Nouvelle teneur selon le ch. I de l'O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5635).
+Nouvelle teneur selon le ch. I de l'O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5635).
 
 9
 
 831.201
 
 Assurance-invalidité
+
+2 Si, pour garantir le passage de l’école spéciale à l’école publique, il s’avère néces-
+
+saire que l’assuré poursuive son séjour dans l’internat d’une école spéciale, tout en
+fréquentant l’école publique, l’assurance octroie pour une année au maximum une
+contribution aux frais de pension selon l’art. 8bis, al. 2, let. a.
 
 III. Mesures de préparation à l’enseignement spécialisé et à l’école
 publique
@@ -703,27 +712,23 @@ les art. 65 à 67 auprès de l’office de l’assurance-invalidité (dénommé 
 «office AI») compétent. S’il s’avère qu’il a droit aux prestations, l’indemnisation
 s’effectue selon la convention entre l’office fédéral et le canton de domicile.
 
-...
-Art. 1339
-
-39
-
 10
-
-Abrogé par le ch. I de l’O du 21 mai 2003, avec effet le 1er janv. 2004 (RO 2003 3859).
 
 831.201
 
 RAI
 
+...
+Art. 1341
+
 D. Les moyens auxiliaires
-Art. 1440
+Art. 1442
 
 Liste des moyens auxiliaires
 
 La liste des moyens auxiliaires visée à l’art. 21 LAI fait l’objet d’une ordonnance du
 département fédéral de l’intérieur (le département), où sont également édictées des
-dispositions complémentaires concernant:41
+dispositions complémentaires concernant:43
 a.
 
 la remise des moyens auxiliaires;
@@ -736,29 +741,30 @@ c.
 
 les contributions aux frais causés par les services spéciaux de tiers dont l’assuré a besoin en lieu et place d’un moyen auxiliaire;
 
-d.42 les indemnités d’amortissement en faveur des assurés qui ont acquis à leurs
+d.44 les indemnités d’amortissement en faveur des assurés qui ont acquis à leurs
 frais un moyen auxiliaire auquel ils ont droit;
-e.43 la somme prêtée en cas de prêt auto-amortissable octroyé aux assurés qui ont
+e.45 la somme prêtée en cas de prêt auto-amortissable octroyé aux assurés qui ont
 droit à un moyen auxiliaire coûteux pour exercer leur activité lucrative dans
 une entreprise agricole ou dans une autre entreprise, lorsque ce moyen auxiliaire ne peut être repris par l’assurance ou ne peut que difficilement être
 réutilisé.
-Art. 15 et 1644
+Art. 15 et 1646
 
 E. Les indemnités journalières
-Art. 1745
+Art. 1747
 
 Durée de l’instruction
 
 L’assuré qui se soumet pendant deux jours consécutifs au moins à un examen
 ordonné par l’office AI pour juger du bien-fondé de sa demande a droit à une indemnité journalière pour chaque jour d’examen.
-
-40
 41
 42
 43
 44
 45
+46
+47
 
+Abrogé par le ch. I de l’O du 21 mai 2003, avec effet le 1er janv. 2004 (RO 2003 3859).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977
 (RO 1976 2650).
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
@@ -773,7 +779,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 juin 1992 (RO 1992 1251).
 11
 
 831.201
-Art. 17bis 46
+Art. 17bis 48
 
 Assurance-invalidité
 
@@ -798,16 +804,16 @@ Délai d’attente, en général
 1 L’assuré qui présente une incapacité de travail de 50 % au moins et qui doit atten-
 
 dre le début de prochaines mesures de réadaptation, a droit, durant le délai d’attente,
-à une indemnité journalière.47
+à une indemnité journalière.49
 2 Le droit à l’indemnité s’ouvre au moment où l’office AI constate, sur la base de
 
 l’instruction, que des mesures de réadaptation sont indiquées, mais en tout cas quatre
-mois après le dépôt de la demande.48
+mois après le dépôt de la demande.50
 3 Les bénéficiaires de rentes qui se soumettent à des mesures de réadaptation n’ont
 pas droit aux indemnités journalières pendant le délai d’attente.
 4 Tant que l’assuré a droit à une indemnité journalière de l’assurance-chômage, il ne
 
-peut faire valoir aucun droit à une indemnité journalière de l’assurance-invalidité.49
+peut faire valoir aucun droit à une indemnité journalière de l’assurance-invalidité.51
 Art. 19
 
 Délai d’attente pendant la recherche d’un emploi
@@ -816,15 +822,15 @@ Délai d’attente pendant la recherche d’un emploi
 
 attend qu’un emploi convenable lui soit trouvé. Si toutefois la recherche d’un emploi
 est précédée d’une formation professionnelle initiale ou d’un reclassement professionnel, l’assuré conserve le bénéfice de l’indemnité journalière pendant soixante
-jours au plus.50
-2 ...51
+jours au plus.52
+2 ...53
 
-46
-47
 48
 49
 50
 51
+52
+53
 
 12
 
@@ -844,7 +850,7 @@ Introduit par le ch. I de l’O du 29 juin 1983 (RO 1983 912). Abrogé par le ch
 
 RAI
 
-Art. 2052
+Art. 2054
 
 Mise au courant
 
@@ -852,7 +858,7 @@ Si l’assuré a dû abandonner son activité lucrative en raison de son invalid
 l’office AI lui procure un emploi exigeant une mise au courant pendant laquelle son
 gain n’est pas encore ce qu’on doit attendre après celle-ci, il a droit aux indemnités
 journalières pendant sa mise au courant, mais pour cent huitante jours au maximum.
-Art. 20bis 53
+Art. 20bis 55
 
 Personnes sans activité lucrative ayant une capacité de travail
 restreinte
@@ -861,7 +867,7 @@ Les assurés sans activité lucrative qui, pendant la période de réadaptation,
 encore accomplir leurs travaux habituels ont droit à la moitié de l’indemnité journalière si l’incapacité de travail est au moins de la moitié mais inférieure aux deux
 tiers; ils ont droit à l’indemnité journalière entière, lorsque l’incapacité de travail est
 au moins des deux tiers.
-Art. 20ter 54
+Art. 20ter 56
 
 Indemnité journalière et rente d’invalidité
 
@@ -874,7 +880,7 @@ rente continue d’être allouée au lieu de l’indemnité journalière.
 inférieure à la rente versée jusqu’ici, la rente est remplacée à l’expiration du délai
 mentionné à l’art. 47, al. 1, LAI par une indemnité journalière correspondant à un
 trentième du montant de la rente.
-Art. 20quater 55 Interruptions des mesures de réadaptation
+Art. 20quater 57 Interruptions des mesures de réadaptation
 1 L’indemnité journalière continue d’être versée aux assurés qui doivent interrompre
 
 une mesure de réadaptation pour cause de maladie, d’accident ou de maternité s’ils
@@ -890,10 +896,10 @@ maladie. L’al. 3 est réservé.
 
 indemnités journalières supplémentaires. La limitation annuelle de la durée du droit
 à la prestation ne vaut pas ici.
-52
-53
 54
 55
+56
+57
 
 Nouvelle teneur selon le ch. I de l’O du 15 juin 1992 (RO 1992 1251).
 Introduit par le ch. II 1 de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979
@@ -914,13 +920,13 @@ Assurance-invalidité
 de réadaptation n’est plus poursuivie.
 5 Le droit à des indemnités journalières au sens de l’art. 23, al. 6, est réservé.
 
-Art. 20quinquies 56 Indemnité journalière et allocations aux militaires
+Art. 20quinquies 58 Indemnité journalière et allocations aux militaires
 pour perte de gain
 Les assurés qui sont au bénéfice d’une allocation en vertu de la loi fédérale du
-25 septembre 195257 sur le régime des allocations pour perte de gain en faveur des
-personnes servant dans l’armée ou dans la protection civile (LAPG)58 n’ont pas droit
+25 septembre 195259 sur le régime des allocations pour perte de gain en faveur des
+personnes servant dans l’armée ou dans la protection civile (LAPG)60 n’ont pas droit
 à une indemnité journalière de l’assurance-invalidité.
-Art. 2159
+Art. 2161
 
 Base de calcul
 
@@ -960,7 +966,7 @@ d’une période de chômage;
 
 d.
 
-d’une période de service au sens de l’art. 1 LAPG60;
+d’une période de service au sens de l’art. 1 LAPG62;
 
 e.
 
@@ -974,11 +980,11 @@ d’autres motifs n’impliquant pas une faute de sa part.
 
 ans, il y a lieu de se fonder sur le revenu que l’assuré aurait tiré de la même activité,
 immédiatement avant la réadaptation, s’il n’était pas devenu invalide.
-56
-57
 58
 59
 60
+61
+62
 
 14
 
@@ -996,7 +1002,7 @@ RS 834.1
 
 RAI
 
-Art. 21bis 61
+Art. 21bis 63
 
 Assurés ayant un revenu régulier
 
@@ -1038,7 +1044,7 @@ déterminé selon l’al. 3.
 pris durant la période de réadaptation une autre activité lucrative que celle exercée
 en plein en dernier lieu, l’indemnité journalière est calculée d’après le revenu qu’il
 aurait pu obtenir avec cette nouvelle activité.
-Art. 21ter 62
+Art. 21ter 64
 
 Assurés ayant un revenu irrégulier
 
@@ -1050,8 +1056,8 @@ raison de santé et converti en revenu journalier.
 
 du revenu obtenu sur une plus longue durée, mais pas supérieure à douze mois.
 
-61
-62
+63
+64
 
 Introduit par le ch. I de l’O du 21 janv. 1987 (RO 1987 456). Nouvelle teneur selon le
 ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
@@ -1064,41 +1070,41 @@ ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859
 
 Assurance-invalidité
 
-Art. 21quater 63 Personnes de condition indépendante
+Art. 21quater 65 Personnes de condition indépendante
 1 L’indemnité journalière pour les personnes de condition indépendante est calculée
 
 d’après le dernier revenu obtenu sans diminution due à la maladie, ramené au gain
 journalier, soumis au prélèvement des cotisations conformément à la loi fédérale du
-20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)64.
+20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)66.
 2 L’indemnité journalière pour les assurés qui rendent vraisemblable que, durant la
 
 période de réadaptation, ils auraient entrepris une activité lucrative indépendante
 d’une assez longue durée est calculée d’après le revenu qu’ils auraient pu en obtenir.
-Art. 21quinquies 65 Assurés exerçant à la fois une activité salariée et indépendante
+Art. 21quinquies 67 Assurés exerçant à la fois une activité salariée et indépendante
 Le revenu déterminant d’assurés exerçant à la fois une activité salariée et indépendante est composé des revenus des deux activités selon les art. 21 à 21quater, convertis en gain journalier.
-Art. 21sexies 66 Modification du revenu déterminant
+Art. 21sexies 68 Modification du revenu déterminant
 Durant la réadaptation, un examen a lieu d’office tous les deux ans pour établir si le
 revenu déterminant pour le calcul de l’indemnité journalière s’est modifié.
-Art. 21septies 67 Réduction de l’indemnité journalière
+Art. 21septies 69 Réduction de l’indemnité journalière
 1 Si l’assuré exerce une activité lucrative pendant sa réadaptation, l’indemnité jour-
 
 nalière est réduite dans la mesure où, ajoutée au revenu de cette activité, elle dépasse
 le gain déterminant selon les art. 21 à 21quinquies. L’art. 22, al. 5, est réservé.
 2 Pour la réduction de l’indemnité journalière, c’est le salaire déterminant selon
 
-l’art. 5 LAVS68, soit le salaire obtenu par l’assuré pour l’activité déployée durant la
+l’art. 5 LAVS70, soit le salaire obtenu par l’assuré pour l’activité déployée durant la
 réadaptation, qui doit être pris en compte.
 3 Des prestations financières accordées par l’employeur durant la réadaptation sans
 
 activité correspondante particulière de l’assuré n’interviennent pas dans le calcul de
 la réduction (salaire social).
 
-63
-64
 65
 66
 67
 68
+69
+70
 
 16
 
@@ -1117,16 +1123,16 @@ RS 831.10
 
 RAI
 
-Art. 21octies 69 Déduction en cas de prise en charge du logement et de la nourriture
+Art. 21octies 71 Déduction en cas de prise en charge du logement et de la nourriture
 par l’assurance-invalidité
 1 Si l’assurance-invalidité supporte pendant la réadaptation les frais de nourriture et
 
 de logement, le montant maximum de l’indemnité journalière selon l’art. 24, al. 1,
 LAI est réduit de 6 %.
-2 Si l’indemnité journalière est en outre réduite selon l’art. 21septies, la déduction se-
+2 Si l’indemnité journalière est en outre réduite selon l’art. 21septies, la déduction
 
-lon l’al. 1 intervient après cette réduction.
-Art. 2270
+selon l’al. 1 intervient après cette réduction.
+Art. 2272
 
 Calcul de l’indemnité journalière dans la formation professionnelle
 initiale et dans les cas qui lui sont assimilés
@@ -1152,8 +1158,8 @@ prestation pour enfant selon l’art. 23bis LAI.
 5 De l’indemnité journalière calculée conformément aux al. 1 à 4 ou selon l’art. 20ter,
 al. 2, sont déduits:
 
-69
-70
+71
+72
 
 a.
 
@@ -1175,29 +1181,29 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er
 
 Assurance-invalidité
 
-Art. 22bis 71
-Art. 22ter 72
+Art. 22bis 73
+Art. 22ter 74
 
-F. Dispositions diverses73
-Art. 22quater 74 Droit aux mesures de réadaptation
+F. Dispositions diverses75
+Art. 22quater 76 Droit aux mesures de réadaptation
 1 Le droit aux mesures de réadaptation naît au plus tôt au moment de l’assujettis-
 
 sement à l’assurance obligatoire ou facultative et s’éteint au plus tard à la fin de cet
 assujettissement.
 2 Les personnes qui ne sont pas ou plus assujetties à l’assurance obligatoire ou facultative ont toutefois droit aux mesures de réadaptation jusqu’à l’âge de 20 ans au
-plus, pour autant que l’un de leurs parents soit assuré facultativement ou obligatoirement au sens de l’art. 1a, al. 1, let. c, ou al. 3, LAVS75, ou qu’il soit assujetti à
+plus, pour autant que l’un de leurs parents soit assuré facultativement ou obligatoirement au sens de l’art. 1a, al. 1, let. c, ou al. 3, LAVS77, ou qu’il soit assujetti à
 l’assurance obligatoire en vertu d’une convention internationale pour une activité
-professionnelle exercée à l’étranger.76
+professionnelle exercée à l’étranger.78
 3 Les art. 6, al. 2 et 9, al. 3 LAI sont réservés.
 
-Art. 2377
+Art. 2379
 
 Risques de la réadaptation
 
 1 L’assuré a droit au remboursement des frais de guérison résultant de maladies et
 
 d’accidents qui lui sont causés par des mesures de réadaptation et d’instruction, lorsque celles-ci ont été ordonnées par l’office AI ou que, pour des motifs valables, elles
-ont été exécutées avant le prononcé.78
+ont été exécutées avant le prononcé.80
 2 L’assuré a droit au remboursement des frais de guérison en cas d’accidents qui se
 
 produisent au cours d’une mesure de réadaptation ou d’instruction exécutée dans un
@@ -1207,14 +1213,14 @@ chemin parcouru pour se rendre directement du domicile dans l’un de ces établ
 
 ou d’instruction, exécutée dans un hôpital ou dans un centre professionnel et entièrement prise en charge par l’AI, a droit au remboursement des frais de guérison pen-
 
-71
-72
 73
 74
 75
 76
 77
 78
+79
+80
 
 18
 
@@ -1240,15 +1246,15 @@ l’un ou l’autre de ces établissements.
 4 Lorsqu’un assuré demande une mesure de réadaptation dont l’exécution implique
 
 des dangers spéciaux, l’assurance peut exclure tout droit futur au remboursement des
-frais de guérison visés à l’al. 1. L’art. 64, al. 4, LPGA est réservé.79
-5 ...80
+frais de guérison visés à l’al. 1. L’art. 64, al. 4, LPGA est réservé.81
+5 ...82
 6 Lorsque l’assuré a droit au remboursement des frais de guérison selon les al. 1, 2 et
 
 3, une indemnité journalière lui est accordée pendant le traitement curatif aux
 mêmes conditions que pendant la réadaptation.
-7 ...81
+7 ...83
 
-Art. 23bis 82
+Art. 23bis 84
 
 Mesures de réadaptation à l’étranger prises en charge par l’assurance
 obligatoire
@@ -1263,7 +1269,7 @@ simple et adéquate à l’étranger consécutivement à un état de nécessité
 3 Si une mesure de réadaptation est effectuée à l’étranger pour d’autres raisons
 
 méritant d’être prises en considération, l’assurance en assume le coût jusqu’à concurrence du montant des prestations qui serait dû si la même mesure avait été effectuée en Suisse.
-Art. 23ter 83
+Art. 23ter 85
 
 Mesures de réadaptation à l’étranger prises en charge
 par l’assurance facultative
@@ -1272,18 +1278,18 @@ par l’assurance facultative
 
 prend en charge le coût de mesures de réadaptation effectuées à
 l’étranger si des circonstances particulières le justifient et s’il apparaît, selon toute
-vraisemblance, qu’après ces mesures la personne concernée pourra à nouveau exercer une activité lucrative ou accomplir des travaux habituels.84
+vraisemblance, qu’après ces mesures la personne concernée pourra à nouveau exercer une activité lucrative ou accomplir des travaux habituels.86
 
 2 Pour les personnes n’ayant pas 20 ans révolus, l’assurance prend en charge le coût
 
 d’une mesure effectuée à l’étranger si les chances de succès de la mesure et la situation personnelle de la personne concernée le justifient.
 
-79
-80
 81
 82
 83
 84
+85
+86
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3721).
@@ -1306,24 +1312,24 @@ Libre choix et conventions
 
 1 La compétence d’établir des prescriptions sur l’autorisation d’exercer une activité à
 
-charge de l’assurance, conformément à l’art. 26bis, al. 2, LAI, est déléguée au département.85
+charge de l’assurance, conformément à l’art. 26bis, al. 2, LAI, est déléguée au département.87
 2 Les conventions prévues à l’art. 27 LAI seront conclues par l’office fédéral.
 3 Pour les personnes et institutions qui appliquent des mesures de réadaptation sans
 
 avoir adhéré à une convention, les qualifications professionnelles fixées contractuellement valent comme exigences minimales de l’assurance au sens de l’art. 26bis,
 al. 1, LAI, et les tarifs établis par convention comme montants maximums au sens de
-l’art. 27, al. 3, LAI.86
+l’art. 27, al. 3, LAI.88
 
 Chapitre III. Les rentes et l’allocation pour impotent
 A. Le droit à la rente
 I. Evaluation de l’invalidité
 Art. 25
 
-Principes87
+Principes89
 
 1 Est réputé revenu au sens de l’art. 16 LPGA le revenu annuel présumable sur
 
-lequel les cotisations seraient perçues en vertu de la LAVS88, à l’exclusion toutefois:89
+lequel les cotisations seraient perçues en vertu de la LAVS90, à l’exclusion toutefois:91
 a.
 
 des prestations accordées par l’employeur pour compenser des pertes de
@@ -1335,14 +1341,12 @@ b.
 des éléments de salaire dont il est prouvé que l’assuré ne peut fournir la
 contrepartie, parce que sa capacité de travail limitée ne le lui permet pas;
 
-c.90 des indemnités de chômage, des allocations pour perte de gain au sens de la
-LAPG91 et des indemnités journalières de l’assurance-invalidité.92
+c.92 des indemnités de chômage, des allocations pour perte de gain au sens de la
+LAPG93 et des indemnités journalières de l’assurance-invalidité.94
 2 Les revenus déterminants pour l’évaluation de l’invalidité d’un indépendant qui
 exploite une entreprise en commun avec des membres de sa famille seront fixés
-d’après l’importance de sa collaboration.93
+d’après l’importance de sa collaboration.95
 
-85
-86
 87
 88
 89
@@ -1350,6 +1354,8 @@ d’après l’importance de sa collaboration.93
 91
 92
 93
+94
+95
 
 20
 
@@ -1380,7 +1386,7 @@ Absence de formation professionnelle
 
 fisantes à cause de son invalidité, le revenu qu’elle pourrait obtenir si elle n’était pas
 invalide correspond en pour-cent, selon son âge, aux fractions suivantes de la
-médiane, actualisée chaque année, telle qu’elle ressort de l’enquête de l’Office fédéral de la statistique sur la structure des salaires:94
+médiane, actualisée chaque année, telle qu’elle ressort de l’enquête de l’Office fédéral de la statistique sur la structure des salaires:96
 Après ... ans révolus
 
 21
@@ -1398,24 +1404,24 @@ Taux en pour-cent
 70
 80
 90
-10095
+10097
 
 2 Lorsque l’assuré a été empêché par son invalidité d’achever sa formation profes-
 
 sionnelle, le revenu qu’il pourrait obtenir s’il n’était pas invalide est le revenu
 moyen d’un travailleur de la profession à laquelle il se préparait.
-Art. 26bis 96
+Art. 26bis 98
 
 Assurés ayant commencé leur formation professionnelle
 
 L’invalidité des assurés qui ont commencé leur formation professionnelle est évaluée selon l’art. 28, al. 2bis, LAI, si l’on ne peut raisonnablement exiger d’eux qu’ils
 entreprennent une activité lucrative.
-Art. 2797
+Art. 2799
 
 Personnes sans activité lucrative
 
 Par travaux habituels des assurés travaillant dans le ménage, il faut entendre notamment l’activité usuelle dans le ménage, l’éducation des enfants ainsi que toute activité artistique ou d’utilité publique. Par travaux habituels des religieux ou religieuses, il faut entendre l’ensemble de l’activité à laquelle se consacre la communauté.
-Art. 27bis 98
+Art. 27bis 100
 
 Assurés exerçant une activité lucrative à temps partiel ou travaillant
 dans l’entreprise de leur conjoint sans être rémunérés
@@ -1425,20 +1431,19 @@ temps partiel ou qui travaillent dans l’entreprise de leur conjoint sans être
 de l’examen de leur droit à la rente, une activité lucrative à temps complet,
 l’invalidité est évaluée exclusivement selon les principes applicables aux personnes
 exerçant une activité lucrative.
-94
-95
 96
 97
-98
 
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 60).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977
 (RO 1976 2650).
+98
 Introduit par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Nouvelle teneur selon le
 ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+99
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3859).
-Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le
+100 Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le
 ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
 
 21
@@ -1455,22 +1460,22 @@ Rente et réadaptation
 1 Le droit à la rente ne prend pas naissance aussi longtemps que l’assuré est en stage
 
 de réadaptation ou doit attendre le début de prochaines mesures de réadaptation et
-peut, durant le délai d’attente, prétendre une indemnité journalière.99
-2 ...100
+peut, durant le délai d’attente, prétendre une indemnité journalière.101
+2 ...102
 3 La prise en charge des frais de nourriture et de logement est considérée comme
 
 prépondérante pour la suppression de la rente d’invalidité au sens de l’art. 43, al. 2,
 LAI, lorsque l’assurance subvient entièrement aux frais de nourriture et de logement
-pendant au moins cinq jours par semaine.101
-Art. 28bis 102
-Art. 29103
+pendant au moins cinq jours par semaine.103
+Art. 28bis 104
+Art. 29105
 
 Incapacité de gain permanente
 
 Les conditions de l’incapacité permanente de gain sont réalisées lorsqu’on ne doit
 pas s’attendre, selon toute vraisemblance, à une amélioration non plus qu’à une
 aggravation de l’état de santé de l’assuré.
-Art. 29bis 104
+Art. 29bis 106
 
 Reprise de l’invalidité après suppression de la rente
 
@@ -1478,7 +1483,7 @@ Si la rente a été supprimée du fait de l’abaissement du degré d’invalidi
 le droit à la rente en raison d’une incapacité de travail de même origine, on déduira
 de la période d’attente que lui imposerait l’art. 29, al. 1, LAI, celle qui a précédé le
 premier octroi.
-Art. 29ter 105
+Art. 29ter 107
 
 Interruption de l’incapacité de travail
 
@@ -1486,13 +1491,13 @@ Il y a interruption notable de l’incapacité de travail au sens de l’art. 29
 lorsque l’assuré a été entièrement apte au travail pendant trente jours consécutifs au
 moins.
 
-99
-100
 101
 102
 103
 104
 105
+106
+107
 
 22
 
@@ -1514,23 +1519,23 @@ Anciennement art. 29. Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968
 
 RAI
 
-Art. 30106
-Art. 30bis 107
-Art. 31108
+Art. 30108
+Art. 30bis 109
+Art. 31110
 
 B. Les rentes ordinaires
-Art. 32109
+Art. 32111
 
 Mode de calcul
 
-1 Les art. 50 à 53bis RAVS110 sont applicables par analogie aux rentes ordinaires de
+1 Les art. 50 à 53bis RAVS112 sont applicables par analogie aux rentes ordinaires de
 
 l’assurance-invalidité.
 2 La réduction des deux rentes d’un couple en vertu de l’art. 37, al. 1bis, LAI,
 
 s’effectue en fonction de la rente du conjoint qui présente le degré d’invalidité le
 plus élevé.
-Art. 32bis 111
+Art. 32bis 113
 
 Bases de calcul en cas de renaissance de l’invalidité
 
@@ -1539,8 +1544,8 @@ de l’invalidité a, dans les trois ans qui suivent, de nouveau droit à une re
 LAI) en raison de la même atteinte à la santé, les bases de calcul de l’ancienne rente
 restent déterminantes si cela est plus avantageux pour l’ayant droit. Si, durant cette
 période, son conjoint a été mis au bénéfice d’une rente de vieillesse ou d’invalidité
-ou s’il est décédé, l’art. 29quinquies LAVS112 est applicable.
-Art. 33113
+ou s’il est décédé, l’art. 29quinquies LAVS114 est applicable.
+Art. 33115
 
 Supplément au revenu annuel moyen
 
@@ -1551,14 +1556,14 @@ Pour-cent
 moins de 23
 23
 24
-106
-107
 108
 109
 110
 111
 112
 113
+114
+115
 
 100
 90
@@ -1594,7 +1599,7 @@ Pour-cent
 35–38
 39–45
 plus de 45
-Art. 33bis 114
+Art. 33bis 116
 
 70
 60
@@ -1608,26 +1613,26 @@ Art. 33bis 114
 Réductions des rentes pour enfants
 
 La réduction des rentes pour enfants, conformément à l’art. 38bis LAI, s’effectue
-selon les règles prévues à l’art. 54bis RAVS115.
-Art. 33ter 116
+selon les règles prévues à l’art. 54bis RAVS117.
+Art. 33ter 118
 
 Calcul anticipé de la rente
 
 1 Une personne qui est ou était assurée peut demander gratuitement un calcul anti-
 
 cipé de la rente d’invalidité.
-2 Les art. 59 et 60 RAVS117 sont applicables.
+2 Les art. 59 et 60 RAVS119 sont applicables.
 
 C. Les rentes extraordinaires
-Art. 34118
-L’art. 54bis RAVS119, s’applique par analogie en cas de réduction des rentes extraordinaires pour enfants en vertu de l’art. 40, al. 2, LAI.
+Art. 34120
+L’art. 54bis RAVS121, s’applique par analogie en cas de réduction des rentes extraordinaires pour enfants en vertu de l’art. 40, al. 2, LAI.
 
-114
-115
 116
 117
 118
 119
+120
+121
 
 24
 
@@ -1646,9 +1651,9 @@ RS 831.101
 RAI
 
 D. L’allocation pour impotent
-Art. 35120
+Art. 35122
 
-Naissance et extinction du droit121
+Naissance et extinction du droit123
 
 1 Le droit à l’allocation pour impotent prend naissance le premier jour du mois au
 
@@ -1657,10 +1662,10 @@ cours duquel toutes les conditions de ce droit sont réalisées.
 
 art. 87 à 88bis sont applicables. Le droit à l’allocation s’éteint à la fin du mois au
 cours duquel l’une des autres conditions de ce droit n’est plus remplie ou au cours
-duquel le bénéficiaire du droit est décédé.122
-3 ...123
+duquel le bénéficiaire du droit est décédé.124
+3 ...125
 
-Art. 35bis 124
+Art. 35bis 126
 
 Exclusion du droit
 
@@ -1685,7 +1690,7 @@ une impotence au sens de l’art. 37, al. 3, let. d.
 
 LPGA exclut le droit à une allocation pour impotent, sont déterminantes les journées
 dont les frais sont pris en charge par un autre assureur social.
-Art. 36125
+Art. 36127
 
 Prestations particulières en faveur des mineurs
 
@@ -1693,12 +1698,12 @@ Prestations particulières en faveur des mineurs
 
 mineurs qui ne séjournent pas dans un home pour l’exécution de mesures de réadaptation, s’élève à 56 francs par nuitée.
 
-120
-121
 122
 123
 124
 125
+126
+127
 
 Abrogé par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Nouvelle teneur selon le
 ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 2650).
@@ -1724,7 +1729,7 @@ un home, mais qui ont besoin de soins intenses, ont droit à un supplément pour
 intenses au sens de l’art. 39.
 3 Le placement dans une famille d’accueil est assimilé à un séjour en internat.
 
-Art. 37126
+Art. 37128
 
 Evaluation de l’impotence
 
@@ -1784,7 +1789,7 @@ sens de l’art. 38.
 veillance que le mineur handicapé nécessite par rapport à un mineur du même âge et
 en bonne santé.
 
-126
+128
 
 26
 
@@ -1795,7 +1800,7 @@ ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859
 
 RAI
 
-Art. 38127
+Art. 38129
 
 Accompagnement pour faire face aux nécessités de la vie
 
@@ -1822,8 +1827,8 @@ pour être considérée comme impotente, avoir droit au moins à un quart de ren
 3 N’est pris en considération que l’accompagnement qui est régulièrement nécessaire
 
 et lié aux situations mentionnées à l’al. 1. En particulier, les activités de représentation et d’administration dans le cadre des mesures tutélaires au sens des art. 398 à
-419 du code civil128 ne sont pas prises en compte.
-Art. 39129
+419 du code civil130 ne sont pas prises en compte.
+Art. 39131
 
 Supplément pour soins intenses
 
@@ -1843,12 +1848,12 @@ surveillance permanente, celle-ci correspond à un surcroît d’aide de deux he
 Une surveillance particulièrement intense liée à l’atteinte à la santé est équivalente à
 quatre heures.
 
-127
+129
 
 Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3721). Nouvelle teneur selon le
 ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-128 RS 210
-129 Abrogé par le ch. I de l’O du 4 déc. 2000 (RO 2001 89). Nouvelle teneur selon le ch. I de
+130 RS 210
+131 Abrogé par le ch. I de l’O du 4 déc. 2000 (RO 2001 89). Nouvelle teneur selon le ch. I de
 l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
 
 27
@@ -1857,35 +1862,35 @@ l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
 
 Assurance-invalidité
 
-E.130 Le rapport avec l’assurance-accidents et l’assurance militaire131
-Art. 39bis 132
+E.132 Le rapport avec l’assurance-accidents et l’assurance militaire133
+Art. 39bis 134
 1 Si l’assuré a droit à une allocation pour impotent de l’AI et s’il peut prétendre par
 
 la suite une allocation pour impotent de l’assurance-accidents, la caisse de compensation verse l’allocation pour impotent de l’AI à l’assureur-accidents tenu de verser
 les prestations. Les allocations pour impotent destinées aux mineurs sont versées par
-la Centrale de compensation.133
+la Centrale de compensation.135
 2 Si l’assuré a droit à une allocation pour impotent de l’assurance-accidents et que le
 montant de celle-ci est augmenté pour une cause étrangère à un accident, la caisse de
 compensation verse à l’assureur-accidents tenu de verser les prestations le montant
 que l’AI aurait dû allouer à l’assuré s’il n’avait pas été victime d’un accident. Les
 allocations pour impotent destinées aux mineurs sont versées par la Centrale de
-compensation.134
+compensation.136
 3 L’assuré qui, pour la durée de l’exécution de mesures de réadaptation, bénéficie
 
 d’indemnités journalières ou d’une rente de l’assurance militaire, n’a pas droit à l’indemnité journalière de l’AI.
 
-...135
-Art. 39ter 136
-
-130
-131
+...137
+Art. 39ter 138
 
 132
-
 133
+
 134
+
 135
 136
+137
+138
 
 28
 
@@ -1910,7 +1915,7 @@ Introduit par le ch. II de l’O du 5 avril 1978 (RO 1978 420). Abrogé par le c
 RAI
 
 Chapitre IV. L’organisation
-A.137 Les offices AI
+A.139 Les offices AI
 I. Compétence
 Art. 40
 1 Est compétent pour enregistrer et examiner les demandes:
@@ -1950,22 +1955,22 @@ b.
 recevoir les communications des assurés, des autorités ou des tiers, relatives
 au droit aux prestations (art. 77);
 
-c.138 transmettre immédiatement les communications concernant le droit aux
+c.140 transmettre immédiatement les communications concernant le droit aux
 indemnités journalières, aux rentes et aux allocations pour impotent pour les
 assurés majeurs en cours à la caisse de compensation compétente;
-d.139 notifier les communications, les décisions et les décisions sur opposition,
+d.141 notifier les communications, les décisions et les décisions sur opposition,
 ainsi que la correspondance y relative;
 e.
 
 contrôler l’exécution des mesures de réadaptation ordonnées;
 
-137
-138
+139
+140
 
 Nouvelle teneur selon le ch. I de l’O du 15 juin 1992 (RO 1992 1251).
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 743).
-139 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+141 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3721).
 
 29
@@ -1974,7 +1979,7 @@ Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1
 
 Assurance-invalidité
 
-f.140 donner aux employeurs, en rapport avec le placement, les conseils et informations nécessaires relatifs à la réadaptation des assurés intéressés et aux
+f.142 donner aux employeurs, en rapport avec le placement, les conseils et informations nécessaires relatifs à la réadaptation des assurés intéressés et aux
 questions de droit des assurances sociales qui y sont liées;
 g.
 
@@ -1988,8 +1993,8 @@ i.
 
 rédiger les avis en cas de recours et interjeter les recours de droit administratif;
 
-k.141 évaluer l’invalidité des personnes qui sollicitent l’octroi d’une prestation
-complémentaire au sens de l’art. 2c, let. b, LPC142.
+k.143 évaluer l’invalidité des personnes qui sollicitent l’octroi d’une prestation
+complémentaire au sens de l’art. 2c, let. b, LPC144.
 2 Les offices AI cantonaux et communs tiennent, en collaboration avec les offices du
 
 travail, une liste des places vacantes de leur secteur d’activité.
@@ -2011,13 +2016,13 @@ tué un office AI particulier auprès de la Centrale de compensation.
 ment fédéral des affaires étrangères, édicte les prescriptions nécessaires en matière
 d’organisation.
 
-140
+142
 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3859).
-141 Introduite par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
+143 Introduite par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 691).
-142 RS 831.30
+144 RS 831.30
 
 30
 
@@ -2025,22 +2030,22 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er
 
 RAI
 
-B.143 Les caisses de compensation
-Art. 44144
+B.145 Les caisses de compensation
+Art. 44146
 
 Compétence
 
-Les art. 122 à 125bis RAVS145 sont applicables par analogie lorsqu’il s’agit de
+Les art. 122 à 125bis RAVS147 sont applicables par analogie lorsqu’il s’agit de
 déterminer la caisse de compensation compétente pour calculer et verser les rentes,
 les indemnités journalières et les allocations pour impotent pour les assurés majeurs.
 Art. 45
 
 Changement de caisse
 
-1 L’art. 125 RAVS146 est applicable par analogie en cas de changement de la caisse
+1 L’art. 125 RAVS148 est applicable par analogie en cas de changement de la caisse
 
 de compensation compétente pour calculer et verser les indemnités journalières, les
-rentes et les allocations pour impotent pour les assurés majeurs.147
+rentes et les allocations pour impotent pour les assurés majeurs.149
 2 Si une rente de l’assurance-invalidité est remplacée par une rente de l’assurance-
 
 vieillesse et survivants, la compétence pour fixer les prestations et notifier les décisions passe de l’office AI à la caisse de compensation qui était déjà compétente pour
@@ -2052,8 +2057,8 @@ Conflit de compétence
 En cas de conflit de compétence, l’office fédéral désigne la caisse de compensation
 compétente.
 
-C. Services médicaux régionaux148
-Art. 47149
+C. Services médicaux régionaux150
+Art. 47151
 
 Régions
 
@@ -2066,13 +2071,13 @@ régions, qui sont définies par l’office fédéral.
 3 Les offices AI de chaque région mettent en place et exploitent conjointement les
 
 services médicaux régionaux. Le personnel de ces derniers doit être séparé des offices AI.
-143
-144
 145
 146
 147
 148
 149
+150
+151
 
 Anciennement avant l’art. 43. Nouvelle teneur selon le ch. I de l’O du 15 juin 1992
 (RO 1992 1251).
@@ -2090,7 +2095,7 @@ de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
 31
 
 831.201
-Art. 48150
+Art. 48152
 
 Assurance-invalidité
 
@@ -2099,7 +2104,7 @@ Disciplines médicales
 Dans les services médicaux régionaux, les disciplines suivantes sont notamment
 représentées: médecine interne ou générale, orthopédie, rhumatologie, pédiatrie et
 psychiatrie.
-Art. 49151
+Art. 49153
 
 Tâches
 
@@ -2121,7 +2126,7 @@ prestations.
 4 Les services médicaux régionaux se tiennent à la disposition des offices AI de leur
 
 région pour les conseiller.
-Art. 50152
+Art. 50154
 
 Surveillance matérielle
 
@@ -2132,7 +2137,7 @@ caux régionaux. Il édicte pour les services médicaux régionaux des directive
 
 offices AI, des directives de portée générale concernant notamment:
 
-150
+152
 
 a.
 
@@ -2146,9 +2151,9 @@ le recours à des spécialistes extérieurs et la prescription d’examens suppl
 
 Abrogé par le ch. I de l’O du 15 juin 1992 (RO 1992 1251). Nouvelle teneur selon le ch. I
 de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-151 Abrogé par le ch. I de l’O du 15 juin 1992 (RO 1992 1251). Nouvelle teneur selon le ch. I
+153 Abrogé par le ch. I de l’O du 15 juin 1992 (RO 1992 1251). Nouvelle teneur selon le ch. I
 de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-152 Abrogé par le ch. I de l’O du 15 juin 1992 (RO 1992 1251). Nouvelle teneur selon le ch. I
+154 Abrogé par le ch. I de l’O du 15 juin 1992 (RO 1992 1251). Nouvelle teneur selon le ch. I
 de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
 
 32
@@ -2173,7 +2178,7 @@ tent les tâches qui leur sont attribuées et veille au redressement des erreurs
 services médicaux régionaux établissent périodiquement à l’intention de
 l’office fédéral, selon ses instructions, un rapport concernant l’exécution des tâches
 qui leur sont attribuées.
-Art. 51 à 64153
+Art. 51 à 64155
 
 Chapitre V. La procédure
 A. La demande
@@ -2184,14 +2189,14 @@ Formule de demande et autres documents
 1 Celui qui veut exercer son droit aux prestations de l’assurance doit présenter sa
 
 demande sur formule officielle et autoriser les organes de l’assurance à prendre
-d’autres renseignements.154
+d’autres renseignements.156
 2 La formule de demande peut être retirée gratuitement auprès des organismes dési-
 
 gnés par l’office fédéral.
 3 Le requérant, ou celui qui agit en son nom, joindra à sa demande son certificat
 
-d’assurance et, le cas échéant, celui de son conjoint, les carnets de timbres-cotisations, s’il y en a, et une pièce d’identité.155
-Art. 66156
+d’assurance et, le cas échéant, celui de son conjoint, les carnets de timbres-cotisations, s’il y en a, et une pièce d’identité.157
+Art. 66158
 
 Qualité pour agir
 
@@ -2205,15 +2210,15 @@ tres personnes de l’obligation de garder le secret envers les organes de l’a
 dans la mesure où l’examen du droit aux prestations ou l’exercice du droit de recours
 contre un tiers responsable l’exigent. S’il n’a pas été désigné de représentant légal,
 
-153
-154
+155
+156
 
 Abrogés par le ch. I de l’O du 15 juin 1992 (RO 1992 1251).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977
 (RO 1976 2650).
-155 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977
+157 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977
 (RO 1976 2650).
-156 Nouvelle teneur selon le ch. I de l’O du 29 juin 1983, en vigueur depuis le 1er janv. 1984
+158 Nouvelle teneur selon le ch. I de l’O du 29 juin 1983, en vigueur depuis le 1er janv. 1984
 (RO 1983 912). Cette modification remplace celle qui résulte de l’art. 144 de l’O du
 20 déc. 1982 sur l’assurance-accidents (RS 832.202).
 
@@ -2225,7 +2230,7 @@ Assurance-invalidité
 
 ce droit appartient aussi à la personne, prenant soin de l’assuré, qui fait valoir un
 droit aux prestations.
-Art. 67157
+Art. 67159
 
 Dépôt de la demande
 
@@ -2240,7 +2245,7 @@ attester la date du dépôt et transmettre immédiatement la demande à l’offi
 3 La demande peut être remise à des services sociaux de l’aide publique ou privée
 
 aux invalides, aux fins de transmission à l’office AI compétent.
-Art. 68158
+Art. 68160
 
 Publications
 
@@ -2250,7 +2255,7 @@ assurés sur les prestations de l’assurance et leurs conditions, ainsi que sur
 du droit aux prestations.
 
 B. L’instruction de la demande
-Art. 69159
+Art. 69161
 
 Généralités
 
@@ -2261,7 +2266,7 @@ tente en vertu de l’art. 44, si l’assuré remplit les conditions.
 
 culier sur l’état de santé du requérant, son activité, sa capacité de travail et son aptitude à être réadapté, ainsi que sur l’indication de mesures déterminées de réadaptation. Des rapports ou des renseignements, des expertises ou une enquête sur place
 peuvent être exigés ou effectués; il peut être fait appel aux spécialistes de l’aide
-publique ou privée aux invalides. ...160
+publique ou privée aux invalides. ...162
 3 Les offices AI peuvent convoquer les assurés à un entretien. La convocation y rela-
 
 tive doit être notifiée aux assurés au moins dix jours avant.
@@ -2269,13 +2274,13 @@ tive doit être notifiée aux assurés au moins dix jours avant.
 
 pétent aux fins de vérifier les conditions médicales du droit aux prestations. L’office
 fédéral peut prévoir des exceptions à la règle de l’examen par le service médical
-régional.161
+régional.163
 
-157
-158
 159
 160
 161
+162
+163
 
 34
 
@@ -2290,10 +2295,10 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er
 
 RAI
 
-Art. 70162
-Art. 71163
-Art. 72164
-Art. 72bis 165
+Art. 70164
+Art. 71165
+Art. 72166
+Art. 72bis 167
 
 Centres d’observation médicale
 
@@ -2301,20 +2306,20 @@ L’office fédéral conclut, avec les hôpitaux ou d’autres institutions appr
 conventions prévoyant la création de centres d’observation médicale, qui seront
 chargés de procéder aux examens médicaux permettant d’apprécier le droit aux
 prestations. Il règle l’organisation et les tâches de ces centres, ainsi que le remboursement des frais.
-Art. 73166
+Art. 73168
 
 Refus de coopérer
 
 Si l’assuré ne donne pas suite, sans excuse valable, à la convocation à un examen
-médical (art. 48, al. 2)167, à une expertise (art. 69, al. 2), à une audition devant
-l’office AI (art. 69, al. 3) ou à une demande de renseignements (art. 71, al. 1)168,
+médical (art. 48, al. 2)169, à une expertise (art. 69, al. 2), à une audition devant
+l’office AI (art. 69, al. 3) ou à une demande de renseignements (art. 71, al. 1)170,
 l’office AI peut soit se prononcer en l’état du dossier, après avoir imparti à l’assuré
 un délai raisonnable avec indication des conséquences du défaut de collaboration,
 soit suspendre les éclaircissements et renoncer à entrer en matière.
-Art. 73bis 169
+Art. 73bis 171
 
 C. La décision
-Art. 74170
+Art. 74172
 
 Prononcé de l’office AI
 
@@ -2322,8 +2327,6 @@ L’instruction de la demande achevée, l’office AI se prononce sur la demande
 prestations.
 Art. 74bis
 ...
-162
-163
 164
 165
 166
@@ -2331,6 +2334,8 @@ Art. 74bis
 168
 169
 170
+171
+172
 
 Abrogé par le ch. I de l’O du 15 juin 1992 (RO 1992 1251).
 Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3721).
@@ -2348,7 +2353,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 juin 1992 (RO 1992 1251).
 35
 
 831.201
-Art. 74ter 171
+Art. 74ter 173
 
 Assurance-invalidité
 
@@ -2365,7 +2370,7 @@ b.
 
 les mesures d’ordre professionnel;
 
-c.172 les mesures de formation scolaire spéciale (art. 19 LAI);
+c.174 les mesures de formation scolaire spéciale (art. 19 LAI);
 d.
 
 les moyens auxiliaires;
@@ -2379,33 +2384,36 @@ f.
 les rentes et les allocations pour impotent à la suite d’une révision effectuée
 d’office, pour autant qu’aucune modification de la situation propre à influencer le droit aux prestations n’ait été constatée.
 
-Art. 74quater 173 Communication des prononcés
+Art. 74quater 175
+
+Communication des prononcés
+
 L’office AI communique par écrit à l’assuré les prononcés rendus selon l’art. 74ter et lui
 signale qu’il peut, s’il conteste le prononcé, exiger la notification d’une décision.
-Art. 75174
-Art. 76175
+Art. 75176
+Art. 76177
 
 Notification de la décision
 
-1 La décision sera notifiée en particulier:176
+1 La décision sera notifiée en particulier:178
 
 a.
 
 à l’assuré personnellement ou à son représentant légal;
 
-b.177 à la personne ou à l’autorité qui a exercé le droit aux prestations ou à
+b.179 à la personne ou à l’autorité qui a exercé le droit aux prestations ou à
 laquelle une prestation en espèces est versée;
-c.178 à la caisse de compensation compétente, lorsqu’il s’agit d’une décision portant sur une rente, une indemnité journalière ou une allocation pour impotent
+c.180 à la caisse de compensation compétente, lorsqu’il s’agit d’une décision portant sur une rente, une indemnité journalière ou une allocation pour impotent
 pour les assurés majeurs;
 
-171
-172
 173
 174
 175
 176
 177
 178
+179
+180
 
 36
 
@@ -2428,8 +2436,8 @@ Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1
 
 RAI
 
-d.179 à la Centrale de compensation, lorsqu’il ne s’agit pas de décisions concernant des rentes ou des allocations pour impotent pour les assurés majeurs;
-e.180 à l’assureur-accidents concerné ou à l’assurance militaire, si leur obligation
+d.181 à la Centrale de compensation, lorsqu’il ne s’agit pas de décisions concernant des rentes ou des allocations pour impotent pour les assurés majeurs;
+e.182 à l’assureur-accidents concerné ou à l’assurance militaire, si leur obligation
 d’allouer des prestations est touchée;
 f.
 
@@ -2441,15 +2449,15 @@ au médecin qui, sans être agent d’exécution, a établi un rapport médical 
 effectué une expertise sur mandat de l’assurance, s’il demande expressément
 communication de la décision et pour autant que l’assuré y consente;
 
-h.181 à l’assureur-maladie concerné, si son obligation d’allouer des prestations est
+h.183 à l’assureur-maladie concerné, si son obligation d’allouer des prestations est
 touchée;
-i.182 à l’institution de prévoyance professionnelle compétente si la décision concerne son obligation d’allouer des prestations conformément aux art. 66,
+i.184 à l’institution de prévoyance professionnelle compétente si la décision concerne son obligation d’allouer des prestations conformément aux art. 66,
 al. 2, et 70 LPGA. Si la compétence de l’institution n’est pas établie, la décision sera notifiée à la dernière institution à laquelle la personne assurée était
 affiliée ou à l’institution à laquelle un droit à des prestations avait été annoncé.
 2 S’il s’agit d’une décision de rente ou d’allocation pour impotent pour les assurés
 
-majeurs, l’art. 70 RAVS183 est applicable par analogie.184
-Art. 77185
+majeurs, l’art. 70 RAVS185 est applicable par analogie.186
+Art. 77187
 
 Avis obligatoire
 
@@ -2457,13 +2465,13 @@ L’ayant droit ou son représentant légal, ainsi que toute personne ou autorit
 prestation est payée, doit communiquer immédiatement à l’office AI tout changement important qui peut avoir des répercussions sur le droit aux prestations, en particulier les changements qui concernent l’état de santé, la capacité de gain ou de travail, l’impotence ou le besoin de soins découlant de l’invalidité, le lieu de séjour
 déterminant pour fixer le montant de l’allocation pour impotent, la situation personnelle et éventuellement économique de l’assuré.
 
-179
-180
 181
 182
 183
 184
 185
+186
+187
 
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 743).
@@ -2485,9 +2493,9 @@ Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1
 
 Assurance-invalidité
 
-D. Le versement des prestations186
+D. Le versement des prestations188
 I. Mesures de réadaptation et d’instruction, frais de voyage
-Art. 78187
+Art. 78189
 
 Paiement
 
@@ -2495,15 +2503,15 @@ Paiement
 
 de réadaptation préalablement déterminées par cet office. Elle prend en outre à sa
 charge, aux conditions fixées à l’art. 48, al. 2, LAI, les mesures de réadaptation déjà
-exécutées.188
-2 ...189
+exécutées.190
+2 ...191
 3 Les mesures d’instruction sont prises en charge par l’assurance quand elles ont été
 
 ordonnées par l’office AI ou, à défaut, en tant qu’elles étaient indispensables à l’octroi de prestations ou faisaient partie intégrante de mesures de réadaptation octroyées
-après coup. ...190.191
+après coup. ...192.193
 4 Sauf les indemnités journalières, les mesures de réadaptation sont payées par la
 Centrale de compensation, de même que les mesures d’instruction et les frais de
-voyage. Les art. 79bis, 94 et 95 sont réservés.192
+voyage. Les art. 79bis, 94 et 95 sont réservés.194
 5 En règle générale, le paiement est fait à la personne ou à l’institution qui a exécuté
 
 la mesure de réadaptation ou d’instruction.
@@ -2512,8 +2520,8 @@ la mesure de réadaptation ou d’instruction.
 d’admettre que la somme payée ne sera pas utilisée aux fins auxquelles elle est destinée, l’assurance prendra les mesures propres à en garantir l’emploi conforme.
 7 Les factures des agents d’exécution et des personnes en contact permanent avec
 
-l’assurance sont payées par virement sur compte postal ou bancaire.193
-Art. 79194
+l’assurance sont payées par virement sur compte postal ou bancaire.195
+Art. 79196
 
 Factures
 
@@ -2521,13 +2529,13 @@ Factures
 
 ment à l’art. 78:
 
-186
-187
 188
 189
 190
 191
 192
+193
+194
 
 a.
 
@@ -2546,9 +2554,9 @@ Phrase abrogée par le ch. I de l’O du 11 sept. 2002 (RO 2002 3721).
 Nouvelle teneur selon le ch. I de l’O du 15 juin 1992 (RO 1992 1251).
 Nouvelle teneur de la dernière phrase selon le ch. 2 de l’O du 18 oct. 1974, en vigueur
 depuis le 1er janv. 1975 (RO 1974 1594).
-193 Introduit par le ch. I de l’O du 29 juin 1983, en vigueur depuis le 1er janv. 1984
+195 Introduit par le ch. I de l’O du 29 juin 1983, en vigueur depuis le 1er janv. 1984
 (RO 1983 912).
-194 Nouvelle teneur selon le ch. I de l’O du 1er juillet 1998, en vigueur depuis le
+196 Nouvelle teneur selon le ch. I de l’O du 1er juillet 1998, en vigueur depuis le
 15 août 1998 (RO 1998 1839).
 
 38
@@ -2559,7 +2567,7 @@ RAI
 
 2 L’office AI et au besoin le service médical régional vérifient le bien-fondé des
 
-factures; la Centrale de compensation leur concordance avec des conventions éventuelles. La Centrale de compensation procède au paiement des factures.195
+factures; la Centrale de compensation leur concordance avec des conventions éventuelles. La Centrale de compensation procède au paiement des factures.197
 3 Les données nécessaires à la vérification des factures sont transmises électroni-
 
 quement par l’office AI à la Centrale de compensation ou par la Centrale de compensation à l’office AI.
@@ -2569,7 +2577,7 @@ AI compétent rend les décisions nécessaires.
 5 L’office fédéral publie des directives concernant l’établissement, la transmission,
 
 la vérification et le paiement des factures.
-Art. 79bis 196
+Art. 79bis 198
 
 Règles de compétences particulières
 
@@ -2585,19 +2593,19 @@ Paiement
 1 Les caisses de compensation ou les employeurs paient les indemnités journalières
 
 chaque mois à terme échu ou les compensent avec des créances conformément à
-l’art. 19, al. 2, LPGA ou à l’art 20, al. 2, LAVS197.198 L’office fédéral peut, dans certains cas, confier le paiement des indemnités journalières aux centres de réadaptation.199
+l’art. 19, al. 2, LPGA ou à l’art 20, al. 2, LAVS199.200 L’office fédéral peut, dans certains cas, confier le paiement des indemnités journalières aux centres de réadaptation.201
 2 Si l’assuré ou ses proches ont besoin des indemnités journalières à des intervalles
 
-plus rapprochés, des acomptes sont versés sur demande.200
-3 ...201
+plus rapprochés, des acomptes sont versés sur demande.202
+3 ...203
 
-195
-196
 197
 198
 199
 200
 201
+202
+203
 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3859).
@@ -2615,7 +2623,7 @@ Abrogé par le ch. I de l’O du 29 nov. 1995 (RO 1996 691).
 39
 
 831.201
-Art. 81202
+Art. 81204
 
 Assurance-invalidité
 
@@ -2629,25 +2637,26 @@ dépend du degré de l’incapacité de travail, l’office AI compétent se pro
 2 L’attestation doit être délivrée à l’office AI avant le terme de paiement. Elle doit
 
 l’être en outre immédiatement après l’achèvement des mesures ordonnées ou à l’expiration du temps donnant droit à l’indemnité journalière.
-Art. 81bis 203
+Art. 81bis 205
 
 Décompte des cotisations
 
-Les art. 21a et 21b du règlement du 24 décembre 1959 sur les allocations pour perte
-de gain (RAPG)204 sont applicables par analogie au prélèvement des cotisations sur
-les indemnités journalières considérées comme un revenu de travail au sens de
-l’AVS et à l’inscription de ces indemnités dans le compte individuel de la personne
-assurée. L’art. 21a, al. 1 et 2, RAPG est également applicable par analogie aux centres de réadaptation auxquels le paiement des indemnités journalières a été confié
-(art. 80, al. 1).
+Les art. 37 et 38 du règlement du 24 novembre 2004 sur les allocations pour perte de
+gain (RAPG)206 sont applicables par analogie au prélèvement des cotisations sur les
+indemnités journalières considérées comme un revenu de travail au sens de l’AVS et
+à l’inscription de ces indemnités dans le compte individuel de la personne assurée.
+L’art. 37, al. 1 et 2, RAPG est également applicable par analogie aux centres de
+réadaptation auxquels le paiement des indemnités journalières a été confié (art. 80,
+al. 1).
 
-III. Rentes et allocations pour impotent205
-Art. 82206
+III. Rentes et allocations pour impotent207
+Art. 82208
 
 Paiement
 
-1 Pour le versement des rentes et des allocations pour impotent pour les assurés ma-
+1 Pour le versement des rentes et des allocations pour impotent pour les assurés
 
-jeurs, les art. 71, 71ter, 72, 73 et 75 RAVS207 s’appliquent par analogie.
+majeurs, les art. 71, 71ter, 72, 73 et 75 RAVS209 s’appliquent par analogie.
 2 Dans le cas des assurés majeurs qui changent de lieu de séjour déterminant pour
 
 fixer le montant de l’allocation pour impotent, le nouveau montant est pris en
@@ -2656,18 +2665,18 @@ compte à partir du mois suivant.
 
 et 79 s’appliquent par analogie.
 
-202
-203
 204
 205
 206
 207
+208
+209
 
 40
 
 Nouvelle teneur selon le ch. I de l’O du 15 juin 1992 (RO 1992 1251).
 Introduit par le ch. III de l’O du 27 oct. 1987 (RO 1987 1397). Nouvelle teneur selon le
-ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999 (RO 1999 1851).
+ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5635).
 RS 834.11
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3859).
@@ -2683,30 +2692,30 @@ Art. 83
 
 Mesures de précaution
 
-1 L’art. 74 RAVS208 est applicable par analogie aux rentes et aux allocations pour
+1 L’art. 74 RAVS210 est applicable par analogie aux rentes et aux allocations pour
 
-impotent pour les assurés majeurs.209
-2 ...210
+impotent pour les assurés majeurs.211
+2 ...212
 
 IV. Dispositions communes
-Art. 84211
+Art. 84213
 Art. 85
 
 Paiement après coup et restitution
 
 1 L’art.
 
-77 RAVS212 est applicable par analogie au paiement après coup
+77 RAVS214 est applicable par analogie au paiement après coup
 d’indemnités journalières, de rentes et d’allocations pour impotent. Les offices AI
 sont compétents pour le paiement après coup des allocations destinées aux mineurs
-non touchées. Les forclusions prévues à l’art. 48 LAI sont réservées.213
+non touchées. Les forclusions prévues à l’art. 48 LAI sont réservées.215
 2 Lorsqu’il s’avère qu’une prestation doit être diminuée ou supprimée à la suite d’un
 
-nouvel examen de l’invalidité de l’assuré, cette modification ne prend effet qu’à partir du mois qui suit la nouvelle décision. Pour les rentes et les allocations pour impotent, l’art. 88bis, al. 2, est applicable.214
+nouvel examen de l’invalidité de l’assuré, cette modification ne prend effet qu’à partir du mois qui suit la nouvelle décision. Pour les rentes et les allocations pour impotent, l’art. 88bis, al. 2, est applicable.216
 3 Pour les créances en restitution non remises et irrécouvrables, l’art. 79bis RAVS
-s’applique par analogie.215
+s’applique par analogie.217
 
-Art. 85bis 216
+Art. 85bis 218
 
 Versement de l’arriéré d’une rente au tiers ayant fait une avance
 
@@ -2714,11 +2723,9 @@ Versement de l’arriéré d’une rente au tiers ayant fait une avance
 
 maladie, les organismes d’assistance publics ou privés ou les assurances en responsabilité civile ayant leur siège en Suisse qui, en vue de l’octroi d’une rente de l’assurance-invalidité, ont fait une avance peuvent exiger qu’on leur verse l’arriéré de
 cette rente en compensation de leur avance et jusqu’à concurrence de celle-ci. Est
-cependant réservée la compensation prévue à l’art. 20 LAVS217. Les organismes
+cependant réservée la compensation prévue à l’art. 20 LAVS219. Les organismes
 ayant consenti une avance doivent faire valoir leurs droits au moyen d’un formulaire
 
-208
-209
 210
 211
 212
@@ -2727,6 +2734,8 @@ ayant consenti une avance doivent faire valoir leurs droits au moyen d’un form
 215
 216
 217
+218
+219
 
 RS 831.101
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004
@@ -2737,8 +2746,8 @@ RS 831.101
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 743).
 Nouvelle teneur selon le ch. I de l’O du 15 juin 1992 (RO 1992 1251).
-Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch.
-I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3721).
+Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon
+le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3721).
 Introduit par le ch. I de l’O du 27 sept. 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 2925).
 RS 831.10
@@ -2768,35 +2777,35 @@ jusqu’à concurrence, au plus, du montant de celle-ci et pour la période à l
 rapportent les rentes.
 
 E. La révision de la rente et de l’allocation pour impotent
-Art. 86218
+Art. 86220
 Art. 87
 
 Motifs de révision
 
-1 ...219
+1 ...221
 2 La révision a lieu d’office lorsqu’en prévision d’une modification importante pos-
 
 sible du taux d’invalidité, du degré d’impotence ou du besoin de soins découlant de
 l’invalidité, un terme a été fixé au moment de l’octroi de la rente ou de l’allocation
 pour impotent, ou lorsque des organes de l’assurance ont connaissance de faits ou
 ordonnent des mesures qui peuvent entraîner une modification importante du taux
-d’invalidité, du degré d’impotence ou du besoin de soins découlant de l’invalidité.220
+d’invalidité, du degré d’impotence ou du besoin de soins découlant de l’invalidité.222
 3 Lorsqu’une demande de révision est déposée, celle-ci doit établir de façon plausi-
 
 ble que l’invalidité, l’impotence ou l’étendue du besoin de soins découlant de
-l’invalidité de l’assuré s’est modifiée de manière à influencer ses droits.221
+l’invalidité de l’assuré s’est modifiée de manière à influencer ses droits.223
 4 Lorsque la rente ou l’allocation pour impotent a été refusée parce que le degré d’invalidité était insuffisant ou parce qu’il n’y avait pas d’impotence, la nouvelle
 demande ne peut être examinée que si les conditions prévues à l’al. 3 sont remplies.
 
-218
-219
 220
+221
+222
 
 Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3721).
 Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3721).
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 743).
-221 Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004
+223 Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 743).
 
 42
@@ -2812,19 +2821,19 @@ Procédure
 1 La procédure en révision est menée par l’office AI qui, à la date du dépôt de la
 
 demande en révision ou à celle du réexamen du cas, est compétent au sens de
-l’art. 40.222
-2 ...223
+l’art. 40.224
+2 ...225
 3 L’office
 
 AI communique le résultat du réexamen du cas de rente ou du cas
 d’allocation pour impotent pour les assurés majeurs à la caisse de compensation
 compétente. Lorsqu’il s’agit d’allocations pour impotent destinées aux mineurs, il
 communique le résultat à la Centrale de compensation. L’office AI rend une décision en conséquence, lorsque la prestation de l’assurance est modifiée ou si l’assuré
-a demandé une modification.224
+a demandé une modification.226
 
 4 Les art. 66 et 69 à 76 sont applicables par analogie.
 
-Art. 88a225
+Art. 88a227
 
 Modification du droit
 
@@ -2833,14 +2842,14 @@ Modification du droit
 s’améliore ou que son impotence ou le besoin de soins découlant de l’invalidité
 s’atténue, il y a lieu de considérer que ce changement supprime, le cas échéant, tout
 ou partie de son droit aux prestations dès qu’on peut s’attendre à ce que
-l’amélioration constatée se maintienne durant une assez longue période.226 Il en va
+l’amélioration constatée se maintienne durant une assez longue période.228 Il en va
 de même lorsqu’un tel changement déterminant a duré trois mois déjà, sans interruption notable et sans qu’une complication prochaine soit à craindre.
 2 Si
 
 l’incapacité de gain ou la capacité d’accomplir les travaux habituels ou
 l’impotence ou le besoin de soins découlant de l’invalidité d’un assuré s’aggrave, il
-y a lieu de considérer que ce changement accroît, le cas échéant, son droit aux prestations dès qu’il a duré trois mois sans interruption notable.227 L’art. 29bis est toutefois applicable par analogie.
-Art. 88bis 228
+y a lieu de considérer que ce changement accroît, le cas échéant, son droit aux prestations dès qu’il a duré trois mois sans interruption notable.229 L’art. 29bis est toutefois applicable par analogie.
+Art. 88bis 230
 
 Effet
 
@@ -2848,13 +2857,13 @@ Effet
 
 tôt:
 
-222
-223
 224
 225
 226
 227
 228
+229
+230
 
 Nouvelle teneur selon le ch. I de l’O du 15 juin 1992 (RO 1992 1251).
 Abrogé par le ch. I de l’O du 15 juin 1992 (RO 1992 1251).
@@ -2887,12 +2896,12 @@ si la révision a lieu d’office, dès le mois pour lequel on l’avait prévue
 c.
 
 s’il est constaté que la décision de l’office AI désavantageant l’assuré était
-manifestement erronée, dès le mois où ce vice a été découvert.229
+manifestement erronée, dès le mois où ce vice a été découvert.231
 
 2 La diminution ou la suppression de la rente ou de l’allocation pour impotent prend
 effet:
 
-a.230 au plus tôt le premier jour du deuxième mois qui suit la notification de la
+a.232 au plus tôt le premier jour du deuxième mois qui suit la notification de la
 décision;
 b.
 
@@ -2900,34 +2909,33 @@ rétroactivement à la date où elle a cessé de correspondre aux droits de l’
 donné, à l’obligation de renseigner qui lui incombe raisonnablement selon
 l’art. 77.
 
-Chapitre VI.231 Les rapports avec l’assurance-maladie
-Art. 88ter 232
+Chapitre VI.233 Les rapports avec l’assurance-maladie
+Art. 88ter 234
 
 Avis aux assureurs-maladie selon l’art. 11 LAMal
 
 Si l’assuré d’un assureur-maladie visé à l’art. 11 de la loi fédérale du 18 mars 1994
-sur l’assurance-maladie (LAMal)233 (assureur-maladie) requiert de l’assurance des
+sur l’assurance-maladie (LAMal)235 (assureur-maladie) requiert de l’assurance des
 mesures médicales, l’office AI compétent en avisera l’assureur-maladie intéressé ou
 un bureau de liaison.
-Art. 88quater 234
-
-Notification des décisions des offices AI et droit de recours
+Art. 88quater 236
+Notification des décisions des offices AI et droit de
+recours
 des assureurs-maladie
-
 1 Si un assureur-maladie a avisé l’office AI ou la caisse de compensation compétents
 
 qu’il a fourni une garantie de paiement ou effectué un paiement pour un assuré qui
 lui avait été annoncé, la décision allouant ou refusant les prestations doit lui être
 notifiée.
-2 et 3 ...235
+2 et 3 ...237
 
-229
-230
 231
 232
 233
 234
 235
+236
+237
 
 44
 
@@ -2946,17 +2954,17 @@ Abrogés par le ch. I de l’O du 11 sept. 2002 (RO 2002 3721).
 
 RAI
 
-Art. 88quinquies 236
+Art. 88quinquies 238
 
-Chapitre VII.237 Dispositions diverses
-Art. 89238
+Chapitre VII.239 Dispositions diverses
+Art. 89240
 
 Dispositions du RAVS applicables
 
 Sauf dispositions contraires de la LAI ou du présent règlement, les dispositions des
-chap. IV et VI, ainsi que les art. 205 à 214 RAVS239 sont applicables par analogie.
-Art. 89bis 240
-Art. 89ter 241
+chap. IV et VI, ainsi que les art. 205 à 214 RAVS241 sont applicables par analogie.
+Art. 89bis 242
+Art. 89ter 243
 
 Légitimation des recours de droit administratif de l’office fédéral
 contre les décisions des tribunaux arbitraux cantonaux
@@ -2967,8 +2975,8 @@ fiées à l’office fédéral.
 2 L’office fédéral peut former un recours de droit administratif au Tribunal fédéral
 
 des assurances contre ces décisions (art. 103 de la LF d’organisation judiciaire, du
-16 déc. 1943242).
-Art. 90243
+16 déc. 1943244).
+Art. 90245
 
 Frais de voyage en Suisse
 
@@ -2984,18 +2992,18 @@ les frais supplémentaires qui en résultent.
 des transports en commun par l’itinéraire le plus direct. Si l’assuré doit toutefois, par
 suite de son invalidité, utiliser un autre moyen de transport, on lui remboursera les
 frais ainsi encourus. Les dépenses minimes pour un déplacement dans le rayon local
-ne sont pas remboursées.244
+ne sont pas remboursées.246
 
-236
-237
 238
 239
 240
 241
-
 242
 243
+
 244
+245
+246
 
 Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3721).
 Nouvelle numérotation selon le ch. II de l’ACF du 15 janv. 1968 (RO 1968 43).
@@ -3021,7 +3029,7 @@ Assurance-invalidité
 
 res indispensables, notamment les frais de transport et le viatique pour la personne
 qui doit nécessairement accompagner l’invalide. En cas de voyages de congé ou de
-visite, aucun viatique n’est accordé.245
+visite, aucun viatique n’est accordé.247
 4 Le montant du viatique est fixé comme il suit:
 Fr.
 
@@ -3041,18 +3049,18 @@ dure plus de huit heures
 
 pour le gîte à l’extérieur
 
-37.50 par nuit.246
+37.50 par nuit.248
 
 5 Des bons sont remis aux assurés qui utilisent les moyens de transport des entreprises publiques. L’office fédéral désigne les services habilités à délivrer les bons. Au
 surplus, les art. 78 et 79 sont applicables.
 
-Art. 90bis 247
+Art. 90bis 249
 
 Frais de voyage à l’étranger
 
 Les contributions aux frais de voyage de Suisse à l’étranger, de l’étranger en Suisse
 et à l’étranger sont fixées dans chaque cas par l’office fédéral.
-Art. 91248
+Art. 91250
 
 Perte de gain consécutive à des mesures d’instruction
 
@@ -3061,7 +3069,7 @@ Perte de gain consécutive à des mesures d’instruction
 l’assurance, l’assuré subit une perte de gain en raison de l’instruction de la demande
 de prestation, l’assurance lui verse, en cas de perte de gain démontrée, une indemnité
 journalière d’un montant de 30 pour cent du montant maximal du gain journalier
-assuré selon la loi fédérale du 20 mars 1981 sur l’assurance-accidents249.
+assuré selon la loi fédérale du 20 mars 1981 sur l’assurance-accidents251.
 2 Si des personnes auxquelles il est demandé des renseignements subissent une perte
 
 de gain en raison de l’instruction de la demande de prestations, l’assurance les
@@ -3070,11 +3078,11 @@ Les frais de voyage en Suisse sont indemnisés conformément aux taux indiqués 
 l’art. 90. Les contributions aux frais de voyage à l’étranger sont fixées dans chaque
 cas par l’office fédéral.
 
-245
-246
 247
 248
 249
+250
+251
 
 46
 
@@ -3110,7 +3118,7 @@ d.
 
 de l’assurance-chômage.
 
-Art. 92250
+Art. 92252
 
 Surveillance matérielle
 
@@ -3128,7 +3136,7 @@ buées par l’art. 57 LAI et veille au redressement des erreurs constatées.
 4 Les offices AI font rapport au besoin plusieurs fois par an sur leur gestion à l’office
 
 fédéral, selon ses instructions.
-Art. 92bis 251
+Art. 92bis 253
 
 Surveillance administrative et financière
 
@@ -3154,21 +3162,21 @@ l’office AI, au sens de l’al. 1, let. b.
 3 En ce qui concerne la surveillance administrative et financière de l’office AI pour
 
 les assurés résidant à l’étranger, l’art. 43, al. 2, est applicable.
-250
+252
 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3859).
-251 Introduit par le ch. I de l’O du 15 juin 1992 (RO 1992 1251). Nouvelle teneur selon le
+253 Introduit par le ch. I de l’O du 15 juin 1992 (RO 1992 1251). Nouvelle teneur selon le
 ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
 
 47
 
 831.201
-Art. 93252
+Art. 93254
 
 Assurance-invalidité
 
-Tenue des comptes et révision253
+Tenue des comptes et révision255
 
 1 Les comptes de l’office AI sont tenus par la caisse de compensation du canton où il
 
@@ -3178,13 +3186,13 @@ résidant à l’étranger.
 
 ment comptabilisés séparément les cotisations et les prestations de l’assurance d’une
 part et les frais de gestion de l’office AI au sens de l’art. 93bis, al. 1, d’autre part.
-L’office fédéral édicte des directives à ce sujet.254
+L’office fédéral édicte des directives à ce sujet.256
 3 La révision de la tenue des comptes de l’office AI est effectuée, conformément à
 l’art. 64, al. 3 et 4, LAI, par un bureau de révision externe, dans le cadre de la révision de la caisse de compensation compétente pour l’office AI. Les art. 159, 160 et
-164 à 170 RAVS255 sont applicables par analogie. En dérogation à l’art. 160, al. 2,
-RAVS, la révision de l’application quant au fond des dispositions légales est effectuée par l’office fédéral, dans le cadre de l’art. 92, al. 3.256
+164 à 170 RAVS257 sont applicables par analogie. En dérogation à l’art. 160, al. 2,
+RAVS, la révision de l’application quant au fond des dispositions légales est effectuée par l’office fédéral, dans le cadre de l’art. 92, al. 3.258
 
-Art. 93bis 257
+Art. 93bis 259
 
 Remboursement des frais
 
@@ -3198,18 +3206,16 @@ L’office fédéral décide dans les cas particuliers sur les frais remboursabl
 l’assurance-invalidité.
 3 L’assurance rembourse aux offices AI les frais du service médical régional, pour
 
-autant que celui-ci soit géré de façon rationnelle.258
-Art. 93ter 259
+autant que celui-ci soit géré de façon rationnelle.260
+Art. 93ter 261
 
 Locaux pour les organes d’exécution
 
 1 La Confédération peut acquérir ou construire, au nom de l’assurance-invalidité et à
 
 charge des comptes ordinaires de l’AI, les locaux nécessaires aux organes d’exécution de l’assurance, lorsqu’il en résulte à long terme des économies pour les comptes
-d’exploitation.260
+d’exploitation.262
 
-252
-253
 254
 255
 256
@@ -3217,6 +3223,8 @@ d’exploitation.260
 258
 259
 260
+261
+262
 
 48
 
@@ -3242,12 +3250,12 @@ RAI
 2 La comptabilisation de l’opération et l’inscription des locaux à l’actif des comptes
 
 ordinaires de l’AI incombent à l’office fédéral et à l’Administration fédérale des
-finances (Centrale de compensation).261
+finances (Centrale de compensation).263
 3 Au surplus, pour l’acquisition ou la construction de locaux par la Confédération,
 
 les prescriptions générales s’appliquent, en particulier celles de l’ordonnance du
-28 mars 1990262 sur la délégation de compétences et de l’ordonnance du 18 décembre 1991263 sur les constructions fédérales.
-Art. 94264
+28 mars 1990264 sur la délégation de compétences et de l’ordonnance du 18 décembre 1991265 sur les constructions fédérales.
+Art. 94266
 
 Frais d’administration des caisses de compensation
 
@@ -3264,23 +3272,23 @@ Frais des services sociaux
 1 Les spécialistes (art. 59, al. 2, LAI), auxquels un office AI fait appel, présentent à
 
 celui-ci, à l’intention de l’office fédéral, une attestation concernant l’exécution du
-mandat.265
-2 ...266
+mandat.267
+2 ...268
 3 L’office fédéral fixe le montant qui sera remboursé. Celui-ci est payé par la Cen-
 
-trale de compensation sous réserve de l’al. 4.267
+trale de compensation sous réserve de l’al. 4.269
 4 L’office fédéral peut charger les offices AI de contrôler les attestations et de payer
-l’indemnité.268
+l’indemnité.270
 
-261
-262
 263
-
 264
 265
+
 266
 267
 268
+269
+270
 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 3038).
@@ -3300,7 +3308,7 @@ ch. I de l’O du 15 juin 1992 (RO 1992 1251).
 49
 
 831.201
-Art. 96269
+Art. 96271
 
 Assurance-invalidité
 
@@ -3313,7 +3321,7 @@ de la loi. Il adapte en permanence le programme dont il établit le budget.
 2 L’office fédéral est chargé de l’exécution du programme. Il peut confier sa réalisa-
 
 tion en totalité ou en partie à des tiers.
-Art. 97270
+Art. 97272
 
 Information concernant les prestations et la procédure
 
@@ -3337,16 +3345,16 @@ fournir des renseignements destinés à des groupes de risques et à des groupes
 3 L’office fédéral est chargé de l’exécution du programme et veille à la coordination
 
 des tâches d’information du public dévolues aux offices AI. La réalisation du programme d’information peut être en totalité ou en partie confiée à des tiers.
-Art. 98271
+Art. 98273
 
 Projets pilotes
 
 1 Les demandes relatives à l’exécution de projets pilotes selon l’art. 68quater LAI ou
 
-la let. b des dispositions finales relatives à la modification du 21 mars 2003272
+la let. b des dispositions finales relatives à la modification du 21 mars 2003274
 (4e révision de l’AI) doivent être soumises à l’office fédéral. Elles doivent en particulier donner des informations sur les points suivants:
 
-269
+271
 
 a.
 
@@ -3359,13 +3367,13 @@ l’effet escompté du projet pilote;
 Anciennement sous Chap. VIII. Abrogé par le ch. I de l’O du 1er juillet 1987
 (RO 1987 1088). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis
 le 1er janv. 2004 (RO 2003 3859).
-270 Anciennement sous Chap. VIII. Abrogé par le ch. I de l’O du 1er juillet 1987
+272 Anciennement sous Chap. VIII. Abrogé par le ch. I de l’O du 1er juillet 1987
 (RO 1987 1088). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis
 le 1er janv. 2004 (RO 2003 3859).
-271 Anciennement sous Chap. VIII. Abrogé par le ch. I de l’O du 1er juillet 1987
+273 Anciennement sous Chap. VIII. Abrogé par le ch. I de l’O du 1er juillet 1987
 (RO 1987 1088). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis
 le 1er janv. 2004 (RO 2003 3859).
-272 RO 2003 3837
+274 RO 2003 3837
 
 50
 
@@ -3411,14 +3419,14 @@ soumet à la Commission fédérale AVS/AI avec sa prise de position sur les poin
 de l’al. 1 ainsi que sur une estimation des coûts supportés par l’assurance. Il veille à
 la coordination avec d’autres demandes, avec des projets pilotes déjà autorisés ainsi
 qu’avec des projets pilotes dans le domaine de la loi fédérale du 13 décembre 2002
-sur l’élimination des inégalités frappant les personnes handicapées273 ou de la loi
-fédérale du 25 juin 1982 sur l’assurance-chômage274.
+sur l’élimination des inégalités frappant les personnes handicapées275 ou de la loi
+fédérale du 25 juin 1982 sur l’assurance-chômage276.
 3 Le Conseil fédéral examine et approuve les demandes en se fondant sur la prise de
 
 position de la Commission fédérale AVS/AI. Les règles dérogatoires applicables aux
 projets pilotes sont édictées dans des ordonnances particulières.
 
-Chapitre VIII.275 L’encouragement de l’aide aux invalides
+Chapitre VIII.277 L’encouragement de l’aide aux invalides
 A. Les subventions aux institutions d’aide aux invalides
 I. ...
 ...
@@ -3431,11 +3439,11 @@ Centres de réadaptation et établissements
 1 Des subventions sont accordées pour la construction, l’agrandissement et la réno-
 
 vation d’établissements et d’ateliers publics ou reconnus d’utilité publique, à la condition:
-a.276 qu’ils appliquent des mesures de réadaptation prévues par l’assurance au
-moins dans la moitié des cas ou pendant la moitié de l’ensemble des journées de séjour. Les écoles spéciales doivent appliquer des mesures de for273
-274
-275
+a.278 qu’ils appliquent des mesures de réadaptation prévues par l’assurance au
+moins dans la moitié des cas ou pendant la moitié de l’ensemble des journées de séjour. Les écoles spéciales doivent appliquer des mesures de for275
 276
+277
+278
 
 RS 151.3
 RS 837.0
@@ -3449,7 +3457,7 @@ Nouvelle teneur selon le ch. I de l’O du 8 déc. 1980 (RO 1980 1972).
 Assurance-invalidité
 
 mation scolaire spéciale prévues par l’assurance dans le tiers des cas ou pendant le tiers de l’ensemble des journées de séjour;
-b.277 qu’ils répondent en général à un besoin pour l’application des mesures de
+b.279 qu’ils répondent en général à un besoin pour l’application des mesures de
 réadaptation prévues par l’assurance;
 c.
 
@@ -3463,35 +3471,35 @@ qu’ils soient dirigés par des personnes compétentes.
 2 Des subventions sont aussi allouées lorsque l’établissement ou l’atelier en question
 
 n’applique des mesures de réadaptation que dans l’une de ses divisions, à condition
-que celle-ci satisfasse aux exigences prévues à l’al. 1.278
-3 Les subventions s’élèvent au maximum au tiers des frais considérés.279
+que celle-ci satisfasse aux exigences prévues à l’al. 1.280
+3 Les subventions s’élèvent au maximum au tiers des frais considérés.281
 
-Art. 100280
+Art. 100282
 
-Ateliers d’occupation permanente, homes et centres de jour281
+Ateliers d’occupation permanente, homes et centres de jour283
 
 1 Des subventions sont allouées pour la construction, l’agrandissement et la rénova-
 
 tion:
-a.282 d’ateliers publics ou reconnus d’utilité publique qui occupent en permanence
+a.284 d’ateliers publics ou reconnus d’utilité publique qui occupent en permanence
 dans leurs locaux ou dans les lieux de travail décentralisés en majorité des
 invalides ne pouvant exercer aucune activité lucrative dans des conditions
 normales ni être réadaptés sur le plan professionnel. L’agencement et la
 situation de ces ateliers quant aux moyens de communication devront répondre aux besoins des invalides et leur permettre d’exercer une activité judicieuse. Les ateliers qui ne sont pas principalement destinés à occuper des invalides peuvent exceptionnellement bénéficier de subventions si leur concept
 d’occupation s’applique également dans une large mesure aux invalides;
-b.283 de homes publics ou reconnus d’utilité publique destinés principalement à
+b.285 de homes publics ou reconnus d’utilité publique destinés principalement à
 héberger des invalides. L’agencement et la situation de ces homes quant aux
 moyens de communication devront répondre aux besoins des invalides et
 rendre possibles ou plus aisés leur réadaptation, l’exercice de leur profession, ou leur occupation, ainsi qu’une organisation judicieuse de leurs loisirs.
 Les homes qui ne sont pas principalement destinés à héberger des invalides
 peuvent exceptionnellement bénéficier de subventions lorsque leur conception d’encadrement s’applique dans une large mesure aux personnes handicapées également;
-277
-278
 279
 280
 281
 282
 283
+284
+285
 
 52
 
@@ -3512,20 +3520,20 @@ Nouvelle teneur selon le ch. I de l’O du 30 oct. 1996, en vigueur depuis le 1e
 
 RAI
 
-c.284 de homes publics ou reconnus d’utilité publique destinés principalement à
+c.286 de homes publics ou reconnus d’utilité publique destinés principalement à
 héberger de manière occasionnelle des invalides à des fins de loisirs, et dont
 l’agencement et la situation quant aux moyens de communication répondent
 à leurs besoins;
-d.285 d’autres formes de logement collectif destinées principalement à héberger
+d.287 d’autres formes de logement collectif destinées principalement à héberger
 des invalides, et gérées par le support juridique d’une institution selon la
 let. b;
-e.286 de centres de jour, publics ou reconnus d’utilité publique, qui accueillent
+e.288 de centres de jour, publics ou reconnus d’utilité publique, qui accueillent
 principalement des invalides et qui leur permettent de se rencontrer et de
 participer à des programmes d’occupation ou de loisirs organisés à leur
 intention.
 1bis Des subventions peuvent également être allouées aux institutions visées à l’al. 1,
 let. a, b, d et e, qui ne prennent pas principalement en charge des invalides, pour
-autant qu’elles soient octroyées conformément à l’art. 104ter.287
+autant qu’elles soient octroyées conformément à l’art. 104ter.289
 2 Les subventions s’élèvent au maximum:
 
 a.
@@ -3535,12 +3543,12 @@ de logement collectif gérées par des homes mentionnés à l’al. 1, let. a, b
 
 b.
 
-au quart des frais considérés pour les homes et les centres de jour mentionnés à l’al. 1, let. c et e.288
+au quart des frais considérés pour les homes et les centres de jour mentionnés à l’al. 1, let. c et e.290
 
 3 Les subventions ne sont allouées que si une planification cantonale ou intercanto-
 
 nale prouve que les ateliers, les homes, les autres formes de logement collectif et les
-centres de jour mentionnés à l’al. 1 répondent à un besoin spécifique. Le département édicte des directives à ce sujet.289
+centres de jour mentionnés à l’al. 1 répondent à un besoin spécifique. Le département édicte des directives à ce sujet.291
 Art. 101
 
 Dépenses considérées
@@ -3549,12 +3557,12 @@ Dépenses considérées
 
 dépenses:
 
-284
-285
 286
 287
 288
 289
+290
+291
 
 a.
 
@@ -3585,18 +3593,18 @@ c.
 Assurance-invalidité
 
 d’acquisition des agencements indispensables en vue de la création, conformément à la planification des besoins, de places nouvelles, supplémentaires
-ou correspondant à une conception nouvelle.290
+ou correspondant à une conception nouvelle.292
 
 1bis Pour les institutions existantes visées aux art. 99 et 100, al. 1, let. a, les dépenses
 devant permettre de renouveler ou de compléter les agencements sont également prises en considération. Ces dépenses n’entrent toutefois en ligne de compte que dans
-la mesure où le coût à l’unité atteint la limite fixée par le département.291
+la mesure où le coût à l’unité atteint la limite fixée par le département.293
 2 Les dépenses qui ne servent qu’en partie aux fins visées par les art. 99 et 100
 
 seront considérées à juste proportion.
 3 Les dépenses résultant de la création de lieux de travail décentralisés d’ateliers au
 
-sens de l’art. 100, al. 1, let. a, ne sont pas prises en considération.292
-Art. 102293
+sens de l’art. 100, al. 1, let. a, ne sont pas prises en considération.294
+Art. 102295
 
 Dépôt et examen des demandes
 
@@ -3605,13 +3613,13 @@ Dépôt et examen des demandes
 vent être adressées à l’autorité compétente du canton sur le territoire duquel se
 situent les institutions concernées. Cette autorité examine si les demandes répondent
 aux besoins et les transmet, accompagnées d’une requête motivée, à l’office fédéral.
-L’office fédéral édicte des directives concernant les documents nécessaires à l’examen des demandes.294
+L’office fédéral édicte des directives concernant les documents nécessaires à l’examen des demandes.296
 2 L’office fédéral examine la demande; il détermine en particulier si le projet répond
 à un besoin, s’il est adapté à sa destination et si son exécution est urgente; il considère aussi l’importance des dépenses envisagées. L’examen des problèmes techniques et d’organisation posés par la construction est confié à l’Office fédéral des
-constructions et de la logistique295. L’office fédéral peut en outre demander l’avis
+constructions et de la logistique297. L’office fédéral peut en outre demander l’avis
 d’autres spécialistes en la matière.
 
-Art. 103296
+Art. 103298
 
 Décision
 
@@ -3620,13 +3628,13 @@ Décision
 fédéral, par écrit, avant l’acquisition d’immeubles, avant la construction, l’agrandissement et la rénovation de bâtiments ou avant l’acquisition d’agencements. Aucune
 décision préalable n’est nécessaire lorsque l’attente de ladite décision risque
 
-290
-291
 292
 293
 294
 295
 296
+297
+298
 
 54
 
@@ -3648,16 +3656,16 @@ Nouvelle teneur selon le ch. 2 de l’O du 18 oct. 1974, en vigueur depuis le 1e
 RAI
 
 d’entraîner des désavantages majeurs ou que les investissements prévus sont de
-moindre importance.297
+moindre importance.299
 2 La subvention n’est allouée que si le projet satisfait aux exigences prescrites et si
 
-les dépenses sont prévues avec mesure.298
+les dépenses sont prévues avec mesure.300
 3 La décision d’accorder la subvention est prise par l’office fédéral, sous réserve du
 
 compte final. Dans des cas particuliers, le montant de la subvention peut, moyennant
 accord préalable des parties intéressées, être fixé dans la décision déjà. En pareil cas,
-l’évolution de l’indice du coût de la construction, ainsi que des modifications indispensables du projet au cours des travaux, peuvent être réservées.299
-4 L’octroi de la subvention peut être subordonné à des conditions et à des charges.300
+l’évolution de l’indice du coût de la construction, ainsi que des modifications indispensables du projet au cours des travaux, peuvent être réservées.301
+4 L’octroi de la subvention peut être subordonné à des conditions et à des charges.302
 
 Art. 104
 
@@ -3665,29 +3673,29 @@ Compte et paiement
 
 1 Après exécution du projet, un compte détaillé doit être présenté à l’office fédéral,
 
-accompagné des factures et des justificatifs de paiement.301
+accompagné des factures et des justificatifs de paiement.303
 2 La subvention est fixée définitivement d’après les dépenses prouvées et admises,
 
 puis elle est payée.
-Art. 104bis 302 Remboursement de la subvention
+Art. 104bis 304 Remboursement de la subvention
 1 Si, avant l’expiration d’un délai de vingt-cinq ans à compter du paiement final,
 
 l’établissement est détourné de son but ou transféré à un organisme responsable dont
 le caractère d’utilité publique n’est pas reconnu, la subvention doit être remboursée.
-Le montant à rembourser est diminué de 4 % pour chaque année d’utilisation conforme à l’affectation prévue.303
+Le montant à rembourser est diminué de 4 % pour chaque année d’utilisation conforme à l’affectation prévue.305
 2 Le remboursement sera exigé par l’office fédéral dans un délai de cinq ans à comp-
 
 ter du moment où la subvention a été détournée de son but.
-3 ...304
+3 ...306
 
-297
-298
 299
 300
 301
 302
 303
 304
+305
+306
 
 Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 3038).
@@ -3708,14 +3716,14 @@ Abrogé par le ch. I de l’O du 26 nov. 1997 (RO 1997 3038).
 
 Assurance-invalidité
 
-Art. 104ter 305 Contrat de prestations
+Art. 104ter 307 Contrat de prestations
 1 L’office fédéral peut accorder aux institutions visées à l’art. 100, al. 1, let. a, b, d et
 
 e, et al. 1bis des subventions sur la base d’un contrat d’une durée limitée à trois ans
-au plus portant sur les prestations considérées.306
+au plus portant sur les prestations considérées.308
 2 L’office fédéral peut verser les subventions au canton pour autant que:
 
-a.307 le canton concerné, les institutions qui y ont droit et toutes les autres institutions de ce canton faisant partie de la même catégorie qui sont visées à
+a.309 le canton concerné, les institutions qui y ont droit et toutes les autres institutions de ce canton faisant partie de la même catégorie qui sont visées à
 l’art. 100, al. 1, let. a, b, d ou e et prennent en charge le même groupe
 d’invalides acceptent cette manière de procéder; et que
 b.
@@ -3728,10 +3736,10 @@ subvention effectivement accordée à l’institution.
 3 Pour les institutions qui ne prennent pas principalement en charge des invalides, la
 
 subvention est impérativement versée selon les modalités prévues à l’al. 2.
-4 ...308
+4 ...310
 
 III. Subventions pour frais d’exploitation
-Art. 105309
+Art. 105311
 
 Centres de réadaptation et établissements
 
@@ -3741,21 +3749,21 @@ ateliers qui satisfont aux exigences prescrites à l’art. 99 dans la mesure o�
 d’exploitation afférents aux mesures de réadaptation accordées par l’assurance ne
 sont pas couverts par les prestations prévues aux art. 12 à 19 LAI et, s’il s’agit de
 mesures touchant la formation scolaire spéciale, par les participations attendues des
-cantons, des communes et des parents.310
+cantons, des communes et des parents.312
 2 Les frais non couverts donnent lieu à des subventions pour chaque journée de
 
 séjour, d’école ou de formation et par assuré, de 30 francs au plus pour les écoles
-spéciales et de 15 francs au plus pour les autres centres de réadaptation.311 S’il
+spéciales et de 15 francs au plus pour les autres centres de réadaptation.313 S’il
 subsiste un déficit, l’assurance accorde une subvention supplémentaire jusqu’à
-concurrence de la moitié de celui-ci, mais de 10 francs au plus par jour.312
-305
-306
+concurrence de la moitié de celui-ci, mais de 10 francs au plus par jour.314
 307
 308
 309
 310
 311
 312
+313
+314
 
 56
 
@@ -3784,11 +3792,11 @@ réduit pour des raisons d’ordre pédagogique ou en vue du versement d’indem
 pour des mesures de nature pédago-thérapeutique selon l’art. 8ter, al. 2, ainsi que
 pour les mesures de conseil, de soutien pédagogique et d’encouragement en faveur
 des assurés selon l’art. 8, al. 4, let. b, c et d, qui fréquentent l’école publique.
-L’office fédéral édicte des directives à ce sujet.313
-Art. 106314
+L’office fédéral édicte des directives à ce sujet.315
+Art. 106316
 
 Ateliers d’occupation permanente, homes et centres de jour:
-droit aux subventions315
+droit aux subventions317
 
 1 Des subventions sont accordées aux ateliers qui satisfont aux exigences prescrites à
 
@@ -3798,24 +3806,24 @@ d’invalides.
 
 l’art. 100, al. 1, let. b, pour les frais supplémentaires d’exploitation qui découlent de
 l’hébergement d’invalides mais ne peuvent être couverts par des prestations individuelles de l’assurance ou par des prestations des pouvoirs publics destinées à ces
-fins.316
+fins.318
 2bis Des subventions sont accordées à d’autres formes de logement collectif satisfaisant aux exigences prescrites à l’art. 100, al. 1, let. d, pour les frais supplémentaires
-d’exploitation qui découlent de l’hébergement de personnes invalides mais ne peuvent être couverts par des prestations individuelles de l’assurance ou par des prestations des pouvoirs publics destinées à ces fins.317
+d’exploitation qui découlent de l’hébergement de personnes invalides mais ne peuvent être couverts par des prestations individuelles de l’assurance ou par des prestations des pouvoirs publics destinées à ces fins.319
 3 Des subventions sont accordées aux centres de jour satisfaisant aux exigences de
 
 l’art. 100, al. 1, let. e, pour les frais supplémentaires d’exploitation qui découlent de
-l’organisation des loisirs d’invalides.318
+l’organisation des loisirs d’invalides.320
 3bis Des subventions pour frais d’exploitation peuvent également être allouées aux
 institutions visées à l’art. 100, al. 1, let. a, b, d et e, qui ne prennent pas principalement en charge des invalides, pour autant qu’elles soient octroyées conformément à
-l’art. 107bis.319
+l’art. 107bis.321
 
-313
-314
 315
 316
 317
 318
 319
+320
+321
 
 Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3133).
@@ -3838,10 +3846,10 @@ Assurance-invalidité
 
 4 Les subventions pour frais d’exploitation ne sont allouées que si une planification
 
-cantonale ou intercantonale prouve qu’il existe un besoin spécifique.320
-5 ...321
+cantonale ou intercantonale prouve qu’il existe un besoin spécifique.322
+5 ...323
 
-Art. 106bis 322 Ateliers d’occupation permanente, homes et centres de jour:
+Art. 106bis 324 Ateliers d’occupation permanente, homes et centres de jour:
 montant des subventions
 1 La subvention pour frais d’exploitation allouée à une institution est égale aux frais
 
@@ -3855,7 +3863,7 @@ supplément pour l’encadrement. Le supplément pour les places est alloué pou
 nouvelles places pour autant que le besoin de ces dernières soit prouvé sur la base de
 la planification des besoins selon l’art. 106, al. 4. Le supplément pour l’encadrement
 est alloué aux institutions qui fournissent leurs prestations de manière appropriée et
-économique et qui prennent en charge des invalides dont l’état de santé s’est incontestablement modifié depuis 2000 de telle manière qu’ils aient besoin d’un encadrement considérablement plus intense.323
+économique et qui prennent en charge des invalides dont l’état de santé s’est incontestablement modifié depuis 2000 de telle manière qu’ils aient besoin d’un encadrement considérablement plus intense.325
 3 Le département fixe la limite maximale des subventions en fonction du handicap et
 
 de l’intensité requise de l’encadrement des invalides. La limite supérieure des subventions est la suivante:
@@ -3877,12 +3885,12 @@ dans le centre de jour.
 4 Les subventions pour les places de travail décentralisées des ateliers au sens de
 
 l’art. 100, al. 1, let. a, ne doivent pas dépasser les subventions qui seraient allouées
-pour des places de travail internes. Elles sont convenues dans des contrats de prestations au sens de l’art. 107bis, al. 1.324
-320
-321
+pour des places de travail internes. Elles sont convenues dans des contrats de prestations au sens de l’art. 107bis, al. 1.326
 322
 323
 324
+325
+326
 
 58
 
@@ -3901,7 +3909,7 @@ Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1
 
 RAI
 
-Art. 107325
+Art. 107327
 
 Décision
 
@@ -3926,26 +3934,26 @@ territoire duquel se situe l’institution concernée. Cette autorité examine s
 demandes répondent aux besoins et les transmet, accompagnées d’une requête
 motivée, à l’office fédéral. Les demandes de supplément pour l’encadrement et les
 propositions correspondantes du canton où se situe l’institution concernée doivent
-parvenir à l’office fédéral avant la fin septembre de l’année précédente.326
+parvenir à l’office fédéral avant la fin septembre de l’année précédente.328
 5 Les
 
 bénéficiaires sont tenus de renseigner en tout temps l’office fédéral sur
-l’emploi des subventions et d’autoriser les organes de contrôle à visiter l’exploitation et à prendre connaissance de la comptabilité.327
+l’emploi des subventions et d’autoriser les organes de contrôle à visiter l’exploitation et à prendre connaissance de la comptabilité.329
 
-Art. 107bis 328 Contrat de prestations
+Art. 107bis 330 Contrat de prestations
 1 L’office fédéral peut accorder aux institutions visées à l’art. 100, al. 1, let. a, b, d
 
 et e, et al. 1bis des subventions pour frais d’exploitation sur la base d’un contrat
-d’une durée limitée à trois ans au plus portant sur les prestations considérées.329
+d’une durée limitée à trois ans au plus portant sur les prestations considérées.331
 2 L’office fédéral peut verser les subventions pour frais d’exploitation au canton
 
 pour autant que:
 
-325
-326
 327
 328
 329
+330
+331
 
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1374).
@@ -3963,7 +3971,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er
 
 Assurance-invalidité
 
-a.330 le canton concerné, les institutions qui y ont droit et toutes les autres institutions de ce canton faisant partie de la même catégorie qui sont visées à
+a.332 le canton concerné, les institutions qui y ont droit et toutes les autres institutions de ce canton faisant partie de la même catégorie qui sont visées à
 l’art. 100, al. 1, let. a, b, d ou e et prennent en charge le même groupe
 d’invalides acceptent cette manière de procéder; et que
 b.
@@ -3976,12 +3984,12 @@ effectivement accordée à l’institution.
 3 Pour les institutions qui ne prennent pas principalement en charge des invalides, la
 
 subvention est impérativement versée selon les modalités prévues à l’al. 2.
-4 ...331
+4 ...333
 
 B. Les subventions aux organisations faîtières
-et aux organismes formant des spécialistes332
-I. Organisations faîtières333
-Art. 108334
+et aux organismes formant des spécialistes334
+I. Organisations faîtières335
+Art. 108336
 
 Bénéficiaires de subventions
 
@@ -3990,17 +3998,17 @@ Bénéficiaires de subventions
 privée aux invalides – aide spécialisée et entraide – pour les prestations qu’elles
 fournissent dans l’intérêt des invalides à l’échelle nationale ou dans une région linguistique. Les organisations doivent se consacrer entièrement ou dans une large
 mesure à l’aide aux invalides et peuvent déléguer à des tiers une partie des prestations à fournir. En cas de prestations similaires, elles sont tenues de conclure des
-arrangements entre elles afin d’harmoniser leurs offres respectives.335
+arrangements entre elles afin d’harmoniser leurs offres respectives.337
 2 L’office fédéral conclut avec les organisations au sens de l’al. 1 des contrats de
 
 prestations d’une durée maximale de trois ans, portant sur les prestations considérées. S’il s’avère impossible de conclure un contrat, l’office fédéral rend une décision susceptible de recours sur le droit aux subventions.
 
-330
-331
 332
 333
 334
 335
+336
+337
 
 60
 
@@ -4020,7 +4028,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er
 
 RAI
 
-Art. 108bis 336 Prestations considérées
+Art. 108bis 338 Prestations considérées
 1 Des subventions sont accordées pour financer les prestations suivantes, à condition
 
 qu’elles soient fournies en Suisse, de manière appropriée et économique:
@@ -4045,7 +4053,7 @@ prestations visant à soutenir et encourager l’intégration des invalides.
 
 celle des assemblées générales ou des délégués, ni les dépenses occasionnées par des
 collectes ne donnent droit à des subventions.
-Art. 108ter 337 Conditions
+Art. 108ter 339 Conditions
 1 Des subventions ne sont accordées que si le besoin en prestations au sens de
 
 l’art. 108bis est prouvé. L’office fédéral édicte des directives à cet effet.
@@ -4053,10 +4061,7 @@ l’art. 108bis est prouvé. L’office fédéral édicte des directives à cet 
 
 ciaires, remplissent les conditions relatives à la comptabilité et assurent la qualité
 des prestations fournies. L’office fédéral édicte des directives à cet effet.
-Art. 108quater 338
-
-Calcul et montant des subventions
-
+Art. 108quater 340 Calcul et montant des subventions
 1 La subvention versée au partenaire contractuel pour une année déterminée corres-
 
 pond au maximum à la subvention accordée pour l’année précédente, adaptée au
@@ -4070,13 +4075,13 @@ majoration. Ce taux correspond au taux d’augmentation moyenne du nombre de
 bénéficiaires de prestations individuelles de l’assurance-invalidité durant les trois
 années précédant l’année de négociation. L’année de négociation est celle qui précède une période contractuelle.
 
-336
+338
 
 Introduit par le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 1199). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
-337 Introduit par le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
+339 Introduit par le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 1199). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
-338 Introduit par le ch. I de l’O du 2 fév. 2000 (RO 2000 1199). Nouvelle teneur selon le ch. I
+340 Introduit par le ch. I de l’O du 2 fév. 2000 (RO 2000 1199). Nouvelle teneur selon le ch. I
 de l’O du 12 fév. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 383). Voir aussi les
 disp. fin. de cette modification à la fin du présent texte.
 
@@ -4089,19 +4094,22 @@ Assurance-invalidité
 3 Le taux de majoration s’applique à chacune des années de la période contractuelle
 
 et ne doit pas dépasser la croissance potentielle du produit intérieur brut réel.
-4 ...339
+4 L’office fédéral peut octroyer un supplément pour l’embauche d’invalides dans les
 
-Art. 109340
+organisations. Le supplément annuel correspond à 2 % au maximum du montant
+total des subventions versées pour la dernière année de la période contractuelle
+précédente.341
+Art. 109342
 
-Subventions pour l’accompagnement à domicile341
+Subventions pour l’accompagnement à domicile343
 
-1 ...342
+1 ...344
 2 Des subventions peuvent être accordées à des organisations actives au niveau local,
 
 régional, cantonal, dans une région linguistique ou à l’échelon suisse, pour les frais
 de personnel relatifs à l’aide aux personnes invalides dans le cadre de l’accompagnement à domicile. Le maximum pris en considération est de quatre heures
-d’aide par personne handicapée et par semaine.343
-3 Les subventions s’élèvent au plus aux quatre cinquièmes des frais considérés.344
+d’aide par personne handicapée et par semaine.345
+3 Les subventions s’élèvent au plus aux quatre cinquièmes des frais considérés.346
 4 Les subventions ne sont accordées que pour des prestations fournies en Suisse de
 
 manière appropriée et économique. L’office fédéral définit les prestations dans le
@@ -4109,8 +4117,8 @@ détail. Ni l’activité des comités, ni celle des assemblées générales ou 
 ni les dépenses occasionnées par des collectes ne donnent droit à des subventions.
 5 Les art. 108ter et 110, al. 1, 2 et 5, RAI sont applicables par analogie.
 
-Art. 109bis 345
-Art. 110346
+Art. 109bis 347
+Art. 110348
 
 Procédure
 
@@ -4123,20 +4131,19 @@ avec la conclusion d’un contrat de prestations, quels sont les documents à re
 durée du contrat de prestations au plus tard dans les six mois à compter de la fin de
 l’exercice annuel. Ce délai peut être prolongé sur demande écrite avant son
 échéance, pour des raisons suffisantes. L’inobservation sans raison plausible du délai
-ordinaire ou du délai prolongé entraîne une réduction de la subvention d’un cin-
-
-339
-340
 341
 342
 343
 344
 345
 346
+347
+348
 
 62
 
-Abrogé par le ch. I de l’O du 28 janv. 2004, avec effet au 1er mars 2004 (RO 2004 743).
+Abrogé par le ch. I de l’O du 28 janv. 2004 (RO 2004 743). Nouvelle teneur selon le ch. I
+de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2007 (RO 2005 5635).
 Nouvelle teneur selon le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 1199). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004
@@ -4154,8 +4161,8 @@ Nouvelle teneur selon le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1e
 
 RAI
 
-quième en cas de retard allant jusqu’à un mois, et d’un autre cinquième pour chaque
-mois de retard supplémentaire.347
+ordinaire ou du délai prolongé entraîne une réduction de la subvention d’un cinquième en cas de retard allant jusqu’à un mois, et d’un autre cinquième pour chaque
+mois de retard supplémentaire.349
 3 Les versements de subventions se font en deux tranches par an.
 4 Le versement d’une subvention plus élevée, en échange de prestations élargies
 
@@ -4167,7 +4174,7 @@ des subventions et d’autoriser les organes de contrôle à prendre connaissanc
 comptabilité.
 
 II. Organismes formant des spécialistes
-Art. 111348
+Art. 111350
 
 Bénéficiaires
 
@@ -4177,7 +4184,7 @@ ou d’utilité publique, qui assurent la formation ou le perfectionnement des a
 des spécialistes en matière de réadaptation professionnelle et qui sont ouverts à toutes les personnes remplissant les conditions d’âge et de formation préalable.
 2 Sont réputées spécialistes en matière de réadaptation professionnelle:
 
-a.349 les personnes assurant la formation scolaire spéciale et l’éducation des assurés invalides âgés de moins de 20 ans ou chargées de l’assistance aux
+a.351 les personnes assurant la formation scolaire spéciale et l’éducation des assurés invalides âgés de moins de 20 ans ou chargées de l’assistance aux
 mineurs impotents;
 b.
 
@@ -4194,16 +4201,16 @@ Art. 112
 
 Frais considérés
 
-1 Sont pris en compte les salaires déterminants au sens de la LAVS350 et les charges
+1 Sont pris en compte les salaires déterminants au sens de la LAVS352 et les charges
 
 sociales, dans la mesure où ces dépenses sont nécessaires à la formation et au perfectionnement judicieux de spécialistes en matière de réadaptation professionnelle.
-L’office fédéral fixe le montant des frais à prendre en considération.351
+L’office fédéral fixe le montant des frais à prendre en considération.353
 
-347
-348
 349
 350
 351
+352
+353
 
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1374).
@@ -4226,7 +4233,7 @@ mais qui ne sont qu’en partie destinés à la formation et au perfectionnement
 3 Les subventions ne seront accordées en raison de cours occasionnels que si le pro-
 
 gramme et le budget sont approuvés par l’office fédéral avant le début de ces cours.
-Art. 113352
+Art. 113354
 
 Montant des subventions
 
@@ -4235,32 +4242,32 @@ Montant des subventions
 considération selon l’art. 112.
 2 Les subventions aux cours occasionnels ne doivent pas dépasser l’excédent de
 
-dépenses pris en considération.353
+dépenses pris en considération.355
 
-...354
-Art. 114355
+...356
+Art. 114357
 1 Les organismes formant des spécialistes de la réadaptation professionnelle, s’ils
 
-veulent obtenir des subventions, doivent présenter à l’office fédéral, avec la première demande de subventions, une requête en reconnaissance de leur droit aux subventions. Ils donneront notamment des indications sur leur organisation, leur programme d’activité et leur situation financière.356
+veulent obtenir des subventions, doivent présenter à l’office fédéral, avec la première demande de subventions, une requête en reconnaissance de leur droit aux subventions. Ils donneront notamment des indications sur leur organisation, leur programme d’activité et leur situation financière.358
 2 Si le droit aux subventions est en principe reconnu, les subventions prévues à
 
 l’art. 113 sont versées sur la base du décompte du cours ou du compte annuel arrêté
-et contrôlé.357
+et contrôlé.359
 3 Le décompte du cours doit être présenté à l’office fédéral dans les trois mois sui-
 
 vant la clôture du cours et le compte annuel dans les six mois à compter de la fin de
 l’exercice annuel. Ces délais peuvent être prolongés sur demande écrite avant leur
 échéance, pour des raisons suffisantes. L’inobservation sans raison plausible des
 délais ordinaires ou prolongés entraîne une réduction de la subvention d’un cinquième en cas de retard allant jusqu’à un mois, et d’un autre cinquième pour chaque
-mois de retard supplémentaire.358
+mois de retard supplémentaire.360
 
-352
-353
 354
 355
 356
 357
 358
+359
+360
 
 64
 
@@ -4284,15 +4291,15 @@ RAI
 
 dépenses urgentes peuvent donner lieu à des avances et exceptionnellement à des
 prêts à titre gratuit. L’octroi de subventions et de prêts peut être subordonné à des
-conditions et à des charges.359
+conditions et à des charges.361
 5 Les bénéficiaires sont tenus de renseigner en tout temps l’office fédéral sur l’em-
 
 ploi des subventions et d’autoriser les organes de contrôle à prendre connaissance de
-la comptabilité.360
+la comptabilité.362
 
-Chapitre IX.361 Dispositions finales et transitoires
-Art. 115362
-Art. 116363
+Chapitre IX.363 Dispositions finales et transitoires
+Art. 115364
+Art. 116365
 Art. 117
 
 Entrée en vigueur et exécution
@@ -4301,11 +4308,11 @@ Entrée en vigueur et exécution
 
 aux demandes de prestations déposées en 1960 mais non encore liquidées à la date
 de son entrée en vigueur.
-2 ...364
+2 ...366
 3 Le département est chargé de l’exécution.
-4 L’office fédéral édicte les dispositions d’exécution relatives aux art. 99 à 114.365
+4 L’office fédéral édicte les dispositions d’exécution relatives aux art. 99 à 114.367
 
-Dispositions finales de la modification du 21 janvier 1987366
+Dispositions finales de la modification du 21 janvier 1987368
 1 Si le droit à une indemnité journalière au sens de l’art. 21bis prend naissance à
 l’entrée en vigueur de la présente modification, une rente en cours à ce moment-là
 est supprimée à la même date. L’art. 20ter, al. 2, est applicable.
@@ -4313,15 +4320,15 @@ est supprimée à la même date. L’art. 20ter, al. 2, est applicable.
 subventions fixées d’après un compte d’exploitation ou de construction arrêté au
 31 décembre 1986 ou à une date ultérieure.
 
-359
-360
-
 361
 362
+
 363
 364
 365
 366
+367
+368
 
 Anciennement al. 3.
 Introduit par le ch. II 1 de l’O du 11 oct. 1972 (RO 1972 2507). Abrogé par le ch. I de l’O
@@ -4345,38 +4352,39 @@ Assurance-invalidité
 
 qui appliquent des mesures médicales en milieu hospitalier sont versées pour la dernière fois pour l’exercice d’exploitation de l’année 1987.
 
-Dispositions finales de la modification du 1er juillet 1987367
+Dispositions finales de la modification du 1er juillet 1987369
 1 La nouvelle teneur de l’art. 28 LAI vaut également, dès son entrée en vigueur, pour
 
 les rentes versées à des personnes résidant à l’étranger. La Caisse suisse de compensation examine d’office si elle peut octroyer une prestation de secours au sens de
-l’art. 76 LAI368 aux ressortissants suisses dont le degré de l’invalidité est inférieur à
+l’art. 76 LAI370 aux ressortissants suisses dont le degré de l’invalidité est inférieur à
 50 %. Jusqu’au moment où cet examen est terminé, ces personnes touchent la rente
 qu’elles recevaient jusqu’ici.
-2 Les subventions allouées selon l’art. 72 LAI369 sont versées pour la dernière fois
+2 Les subventions allouées selon l’art. 72 LAI371 sont versées pour la dernière fois
 pour l’exercice 1987.
 
-Dispositions finales de la modification du 15 juin 1992370
+Dispositions finales de la modification du 15 juin 1992372
 La modification du règlement s’applique à chaque office AI et à chaque caisse de
 compensation concernés, dès l’entrée en vigueur de la loi cantonale d’introduction
 ou dès l’entrée en activité de l’office AI pour les assurés résidant à l’étranger.
 
-Dispositions finales de la modification du 27 septembre 1993371
-Les nouvelle dispositions de l’art. 21bis, al. 1372 et 4, let. a, s’appliquent à la fixation
+Dispositions finales de la modification du 27 septembre 1993373
+Les nouvelle dispositions de l’art. 21bis, al. 1374 et 4, let. a, s’appliquent à la fixation
 d’indemnités journalières lorsque le droit à celles-ci naît après l’entrée en vigueur de
 la présente modification.
 
-Dispositions finales de la modification du 29 novembre 1995373
+Dispositions finales de la modification du 29 novembre 1995375
 Les annonces de projet complètes et correctement formulées qui ont été déposées
 auprès de l’office fédéral jusqu’au 31 décembre 1995 pourront, selon la pratique en
 vigueur jusqu’au 31 décembre 1995 pour les cas où il existe un intérêt majeur, bénéficier d’une subvention d’un montant correspondant à la moitié des frais pris en
 considération.
-367
-368
+
 369
 370
 371
 372
 373
+374
+375
 
 66
 
@@ -4392,27 +4400,27 @@ RO 1995 5518
 
 RAI
 
-Dispositions finales de la modification du 28 février 1996374
-Dès le 1er juillet 1996, la preuve du besoin au sens de l’art. 106, al. 5,375 devra être
+Dispositions finales de la modification du 28 février 1996376
+Dès le 1er juillet 1996, la preuve du besoin au sens de l’art. 106, al. 5,377 devra être
 fournie pour les subventions aux frais d’exploitation des nouvelles institutions ou
 des institutions pour lesquelles des modifications d’ordre conceptuel ou quantitatif
 ont été prévues.
 Dès le 1er janvier 1998, la preuve du besoin sera requise pour chaque institution qui
 déposé une demande.
 
-Dispositions finales de la modification du 30 octobre 1996376
+Dispositions finales de la modification du 30 octobre 1996378
 1 Dès l’entrée en vigueur de la présente modification, la preuve du besoin au sens de
 
-l’art. 108377 doit être fournie pour toute nouvelle offre de prestations de services.
-2 A partir du 1er janvier 2000, la preuve du besoin au sens de l’art. 108378 sera
+l’art. 108379 doit être fournie pour toute nouvelle offre de prestations de services.
+2 A partir du 1er janvier 2000, la preuve du besoin au sens de l’art. 108380 sera
 
 requise pour toutes les offres de prestations de services.
 
-Dispositions finales de la modification du 25 novembre 1996379
+Dispositions finales de la modification du 25 novembre 1996381
 Les coûts des prestations octroyées selon les art. 8 à 12 ne seront assumés par
 l’assurance que jusqu’à l’expiration de la garantie de paiement.
 
-Dispositions finales de la modification du 2 février 2000380
+Dispositions finales de la modification du 2 février 2000382
 1 La subvention versée en vertu de l’art. 108quater RAI au partenaire contractuel cor-
 
 respond pour les années 2001 à 2003 au maximum de la subvention versée pour
@@ -4424,13 +4432,13 @@ prestations nouvelles ou élargies dont un besoin est prouvé, au sens de l’ar
 organisations. Le département détermine les conditions pour l’octroi de ce supplément et son montant. Pour les années 2001 à 2003, un supplément annuel de 2 % au
 maximum, calculé sur l’ensemble des subventions pour l’année comptable 1998 versées pour les prestations au sens de l’art. 108bis, est à disposition.
 
-374
-375
 376
 377
 378
 379
 380
+381
+382
 
 RO 1996 1005
 Cette disposition est abrogée.
@@ -4459,12 +4467,12 @@ de 3 % au maximum et, pour les années 2002 et 2003, un supplément annuel de 1 
 au maximum, calculés sur le montant total des subventions versées pour l’année
 comptable 1998 et correspondant à ce type de prestations.
 
-Dispositions finales de la modification du 4 décembre 2000381
+Dispositions finales de la modification du 4 décembre 2000383
 1 Les mesures de réadaptation qui ont été entamées au moment de la présente modi-
 
 fication sont régies par les dispositions du présent règlement et de l’ordonnance du
 26 mai 1961 concernant l’assurance-vieillesse, survivants et invalidité facultative
-des ressortissants suisses résidant à l’étranger382, dans leur teneur valable jusqu’au
+des ressortissants suisses résidant à l’étranger384, dans leur teneur valable jusqu’au
 31 décembre 2000, pour autant qu’elles soient plus favorables aux personnes concernées.
 2 Les nouvelles dispositions sur les mesures de réadaptation sont également appli-
 
@@ -4474,22 +4482,22 @@ prestations ne peut toutefois prendre effet avant l’entrée en vigueur de la p
 modification.
 3 La durée de validité de l’art. 69, al. 4, deuxième phrase, est limitée à trois ans.
 
-Dispositions finales de la modification du 12 février 2003383
+Dispositions finales de la modification du 12 février 2003385
 1 L’office fédéral peut octroyer un supplément pour l’embauche d’invalides dans les
 
-organisations. Le département détermine les conditions pour l’octroi de ce supplément et son montant. ...384
+organisations. Le département détermine les conditions pour l’octroi de ce supplément et son montant. ...386
 2 L’office fédéral peut octroyer un supplément pour les prestations nouvelles ou
 
 élargies au sens de l’art. 109. Pour 2004, un supplément de 3 % au maximum, calculé sur le total des subventions versées pour l’année comptable 2003 et correspondant à ce type de prestations, est à disposition.
 
-381
-382
+383
+384
 
 RO 2001 89
 RS 831.111. Actuellement «O concernant l’assurance-vieillesse, survivants et invalidité
 facultative».
-383 RO 2003 383
-384 Phrase abrogée par le ch. III de l’O du 28 janv. 2004, avec effet au 1er mars 2004
+385 RO 2003 383
+386 Phrase abrogée par le ch. III de l’O du 28 janv. 2004, avec effet au 1er mars 2004
 (RO 2004 743).
 
 68
@@ -4498,7 +4506,7 @@ RAI
 
 831.201
 
-Dispositions finales de la modification du 2 juillet 2003385
+Dispositions finales de la modification du 2 juillet 2003387
 1 Le supplément dû au renchérissement par rapport à 2000 s’élève au maximum à
 
 3 % pour 2004, au maximum à 4,5 % pour 2005 et au maximum à 6 % pour 2006.
@@ -4509,7 +4517,7 @@ l’encadrement s’élève à 230 millions de francs au plus. Sur ce montant, 9
 de francs au maximum peuvent être utilisés pour les places déjà créées après 2000
 ou à créer en 2004. Le montant disponible en 2005 et en 2006 pour les suppléments
 pour les places et pour l’encadrement est de 45 millions de francs par an au maximum. Sur ce montant, 24 millions de francs au plus peuvent être utilisés pour la
-création de nouvelles places. ...386
+création de nouvelles places. ...388
 
 3 L’art. 106bis,
 
@@ -4524,11 +4532,11 @@ al. 4, concernant l’exercice 2004 doivent être présentées à l’office fé
 droit actuel reste applicable aux demandes de subvention pour les frais
 d’exploitation allant jusqu’au 31 décembre 2003.
 
-Dispositions finales de la modification du 21 mai 2003387
+Dispositions finales de la modification du 21 mai 2003389
 1 Lorsqu’une rente pour cas pénible octroyée en application de l’art. 28 LAI selon sa
 
 précédente version est supprimée avec l’entrée en vigueur de la modification du
-21 mars 2003 de la LAI388 (4e révision AI), l’autorité cantonale compétente réexamine le montant de la prestation complémentaire précédemment accordée et élève ce
+21 mars 2003 de la LAI390 (4e révision AI), l’autorité cantonale compétente réexamine le montant de la prestation complémentaire précédemment accordée et élève ce
 montant le cas échéant à partir de l’entrée en vigueur de la modification de la LAI.
 2 La caisse de compensation du canton de domicile du bénéficiaire de rente est, dès
 
@@ -4541,14 +4549,14 @@ au moins tout les quatre ans, les conditions économiques des cas pénibles selo
 l’ancien droit dans le sens de la let. d, al. 2, des dispositions finales de la loi. Elle
 examine annuellement si le quart de rente et les prestations complémentaires annuelles additionnées sont plus basses que la demie rente.
 
-385
-386
+387
+388
 
 RO 2003 2181
 Phrase abrogée par le ch. III de l’O du 28 janv. 2004, avec effet au 1er mars 2004
 (RO 2004 743).
-387 RO 2003 3859
-388 RO 2003 3837
+389 RO 2003 3859
+390 RO 2003 3837
 
 69
 
@@ -4567,7 +4575,7 @@ de la création des régions, conformément à l’art. 47, al. 2, du règlement
 
 ans après l’entrée en vigueur de la présente modification.
 
-Dispositions finales de la modification du 28 janvier 2004389
+Dispositions finales de la modification du 28 janvier 2004391
 1 La subvention selon l’art. 109, al. 2, à une organisation correspond au plus, pour
 
 les années 2005 et 2006, à la subvention allouée pour l’exercice annuel 2002.
@@ -4587,7 +4595,7 @@ premier recours à l’accompagnement à domicile. La subvention selon l’art. 
 al. 2, est allouée jusqu’au début du droit individuel à une allocation pour impotent
 pour faire face aux nécessités de la vie.
 
-389
+391
 
 70
 
