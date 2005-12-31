@@ -4,8 +4,8 @@ sr: "122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
 title: "Ordonnance du 7 novembre 2001 interdisant le groupe «Al-Qaïda» et les organisations apparentées"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20040101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et les organisations apparentées1
 
 122
 
-du 7 novembre 2001 (Etat le 22 décembre 2003)
+du 7 novembre 2001 (Etat le 13 décembre 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 184, al. 3, et 185, al. 3, de la Constitution2,
@@ -38,7 +38,6 @@ Dispositions pénales
 met à sa disposition des ressources humaines ou matérielles, organise des actions de
 propagande en faveur du groupe ou de ses objectifs, recrute des adeptes ou encourage ses activités de toute autre manière sera puni de l’emprisonnement ou de
 l’amende, sous réserve de dispositions pénales plus sévères.4
-
 2 Est aussi punissable quiconque commet l’infraction à l’étranger, s’il est arrêté en
 
 Suisse et n’est pas extradé. L’art. 6, ch. 2, du code pénal5 est applicable.
@@ -83,11 +82,14 @@ Entrée en vigueur et durée de validité
 1 La présente ordonnance entre en vigueur le 8 novembre 2001 et a effet jusqu’au
 
 31 décembre 2003.
-
 2 Sa durée de validité est prorogée jusqu’au 31 décembre 2005.7
+3 Sa durée de validité est prorogée jusqu’au 31 décembre 2008.8
 
 7
+8
 
 2
 
-Introduit par le ch. I de l'O du 5 déc. 2003 (RO 2003 4485).
+Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 4485).
+Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5425).
