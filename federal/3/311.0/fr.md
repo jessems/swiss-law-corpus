@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20050201-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Code pénal suisse
 
 311.0
 
-du 21 décembre 1937 (Etat le 28 décembre 2004)
+du 21 décembre 1937 (Etat le 27 décembre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 64bis de la constitution1, 2,
@@ -7568,7 +7568,7 @@ d’origine. S’il n’a en Suisse ni résidence ni lieu d’origine, l’autor
 compétente est celle du lieu où il a été arrêté.
 2 Si la compétence ne peut être fondée sur aucun de ces fors, l’autorité
 
-compétente est celle du canton qui a provoque l’extradition. En pareil
+compétente est celle du canton qui a provoqué l’extradition. En pareil
 cas, le gouvernement du canton désigne l’autorité à laquelle appartient
 la compétence locale.
 Art. 349
@@ -8989,6 +8989,11 @@ Le Conseil fédéral veille à l’observation des dispositions du présent
 code, ainsi que des lois et règlements destinés à en assurer l’application (art. 102, ch. 2 cst.349).
 Art. 393350
 
+Titre dixième: Grâce. Révision
+Art. 394
+1. Grâce.
+Compétence
+
 346
 347
 
@@ -8998,11 +9003,15 @@ Art. 393350
 
 144
 
+Pour les jugements rendus en vertu du présent code ou d’une autre loi
+fédérale, le droit de grâce sera exercé:
+
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le
 1er janv. 1974 (RO 1971 777 807, 1973 1840; FF 1965 I 569).
 Abrogés par l’art. 7 al. 2 de la LF du 6 oct. 1966 sur les subventions de la Confédération
 aux établissements servant à l’exécution des peines et mesures et aux maisons d’éducation
-[RO 1967 31].
+[RO 1967 31]. Voir cependant l'art. 386 dans la version de la modification du 13 déc.
+2002 à la fin du présent texte.
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le
 1er janv. 1974 (RO 1971 777 807, 1973 1840; FF 1965 I 569).
 [RS 1 3]. Actuellement «art. 49 et 186 de la Constitution du 18 avril 1999» (RS 101).
@@ -9012,13 +9021,6 @@ Abrogé par le ch. I de la LF du 18 mars 1971 (RO 1971 777; FF 1965 I 569).
 
 Code pénal suisse
 
-Titre dixième: Grâce. Révision
-Art. 394
-1. Grâce.
-Compétence
-
-Pour les jugements rendus en vertu du présent code ou d’une autre loi
-fédérale, le droit de grâce sera exercé:
 a.351 par l’Assemblée fédérale, dans les causes jugées par la cour
 des affaires pénales du Tribunal pénal fédéral ou une autorité
 administrative fédérale;
@@ -9260,6 +9262,25 @@ la loi fédérale du 19 décembre 1924 concernant l’emploi délictueux d’exp
 
 m. la loi fédérale du 30 septembre 1925 concernant la répression
 de la traite des femmes et des enfants et la répression de la circulation et du trafic des publications obscènes370;
+n.
+
+les art. 13 à 18, 23 à 25 et 27 de la loi fédérale du 3 juin 1931
+sur la monnaie371;
+
+o.
+
+les art. 9, 10, ch. 1 et 4, 19, 20, 21, 27372, al. 2 71, 72, 260,
+261, 262, al. 1 et 2, 263, al. 1, 2 et 4, 327 à 330, 335 à 338 de
+la loi fédérale du 15 juin 1934 sur la procédure pénale373;
+
+p.
+
+les art. 1 à 7 de l’arrêté fédéral du 21 juin 1935 tendant à
+garantir la sûreté de la Confédération374.
+
+Art. 399
+Révision de
+lois fédérales
 
 364
 365
@@ -9276,21 +9297,8 @@ de la traite des femmes et des enfants et la répression de la circulation et du
 
 148
 
-n.
-
-les art. 13 à 18, 23 à 25 et 27 de la loi fédérale du 3 juin 1931
-sur la monnaie371;
-
-o.
-
-les art. 9, 10, ch. 1 et 4, 19, 20, 21, 27372, al. 2 71, 72, 260,
-261, 262, al. 1 et 2, 263, al. 1, 2 et 4, 327 à 330, 335 à 338 de
-la loi fédérale du 15 juin 1934 sur la procédure pénale373;
-
-p.
-
-les art. 1 à 7 de l’arrêté fédéral du 21 juin 1935 tendant à
-garantir la sûreté de la Confédération374.
+Dès l’entrée en vigueur du présent code, les dispositions ci-après de la
+législation fédérale sont modifiées comme il suit:
 
 [RS 4 475; RO 1979 1758, 1985 1992 ch. I 1,1991 362 ch. II 404. RO 1995 1469
 art. 58 let. a]
@@ -9312,17 +9320,10 @@ RS 312.0. Les art. 71 et 72 ont actuellement une nouvelle teneur.
 
 Code pénal suisse
 
-Art. 399
-Révision de
-lois fédérales
-
-Dès l’entrée en vigueur du présent code, les dispositions ci-après de la
-législation fédérale sont modifiées comme il suit:
 a.
 
 l’art. 3, ch. 15, de la loi fédérale du 22 janvier 1892 sur
 l’extradition aux Etats375 étrangers aura la teneur suivante:
-...;
 
 b.
 
@@ -9334,13 +9335,16 @@ c.
 
 l’art. 11, dernier alinéa, de la loi fédérale du 2 octobre 1924
 sur les stupéfiants377 aura la teneur suivante:
-...;
 
 d.
 
 l’art. 262, al. 3, de la loi fédérale du 15 juin 1934 sur la procédure pénale378 aura la teneur suivante:
-...
 
+...;
+
+...;
+
+...
 e.
 
 l’art. 263, al. 3, de la loi fédérale du 15 juin 1934 sur la procédure pénale379 aura la teneur suivante:
@@ -9412,7 +9416,9 @@ et des cantons à la privation des droits civiques ne valent pas pour
 l’inéligibilité (art. 51).
 L’art. 1, al. 3, de la loi fédérale du 29 avril 1920 sur les conséquences
 de droit public de la saisie infructueuse et de la faillite384 est abrogé.
-
+Les privations des droits civiques prononcées dans des jugements
+antérieurs cessent leurs effets avec l’entrée en vigueur de la présente
+loi en tant qu’elles ne concernent pas l’éligibilité à la charge de membre d’une autorité ou à une fonction.
 381
 
 LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807;
@@ -9431,16 +9437,35 @@ Code pénal suisse
 
 311.0
 
-Les privations des droits civiques prononcées dans des jugements
-antérieurs cessent leurs effets avec l’entrée en vigueur de la présente
-loi en tant qu’elles ne concernent pas l’éligibilité à la charge de membre d’une autorité ou à une fonction.
 4. L’art. 241, al. 1, de la loi fédérale du 15 juin 1934 sur la procédure
 pénale385 est modifié comme il suit:
 ...
 
+Article 386 dans la teneur de la modification du
+13 décembre 2002386
+Art. 386387
+1 La Confédération peut prendre des mesures d’information et d’édu-
+
+1. Mesures
+préventives
+
+cation ou d’autres mesures visant à éviter les infractions et à prévenir
+la délinquance.
+2 Elle peut soutenir des projets visant le but mentionné à l’al. 1.
+3 Elle peut s’engager auprès d’organisations qui mettent en œuvre des
+
+mesures prévues par l’al. 1 et soutenir ou créer de telles organisations.
+4 Le Conseil fédéral arrête le contenu, les objectifs et les modalités des
+
+mesures préventives.
+
 385
+386
+387
 
 RS 312.0. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
+FF 2002 7658
+En vigueur depuis le 1er janv. 2006 (RO 2005 5723).
 
 151
 
@@ -9494,6 +9519,7 @@ Complicité
 Circonstances personnelles
 6. Punissabilité des médias
 Protection des sources
+
 152
 
 Art. 9
@@ -10657,8 +10683,10 @@ Etablissements privés
 Art. 384
 2. Locaux et établissements pour la détention d’adolescents
 Art. 385
+1. Mesurs préventives
+Art. 386
 3, 4....
-Art. 386 à 390
+Art. 387 à 390
 5. Surveillance cantonale
 Art. 391
 6. Haute surveillance de la Confédération
@@ -10686,13 +10714,18 @@ Révision de lois fédérales
 Abrogation de lois cantonales
 Entrée en vigueur du présent code
 
-Dispositions finales de la modification du 18 mars 1971
-
-168
-
 Art. 397bis
 Art. 398
 Art. 399
 Art. 400
 Art. 400bis
 Art. 401
+
+Dispositions finales de la modification du 18 mars 1971
+Article 386 dans la teneur de la modification du
+13 décembre 2002
+1. Mesures préventives
+
+168
+
+Art. 386
