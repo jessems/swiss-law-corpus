@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Zivilstandsverordnung vom 28. April 2004 (ZStV)"
 short: "ZStV"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20050701-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zivilstandsverordnung
 211.112.2
 
 (ZStV)
-vom 28. April 2004 (Stand am 26. April 2005)
+vom 28. April 2004 (Stand am 27. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 40, 43a, 44 Absatz 2, 45a Absatz 3, 48, 103 und Schlusstitel
@@ -25,7 +25,7 @@ verordnet:
 1. Kapitel: Allgemeine Bestimmungen
 Art. 1
 
-Zivilstandskreis und Amtssitz
+Zivilstandskreis und Beschäftigungsgrad2
 
 1 Die Zivilstandskreise werden von den Kantonen so festgelegt, dass sich für die
 
@@ -36,7 +36,10 @@ Tätigkeiten berechnet.
 2 Das Eidgenössische Justiz- und Polizeidepartement (Departement) kann in beson-
 
 ders begründeten Fällen auf Gesuch der kantonalen Aufsichtsbehörde im Zivilstandswesen (Aufsichtsbehörde) Ausnahmen vom minimalen Beschäftigungsgrad
-bewilligen, wenn der fachlich zuverlässige Vollzug gewährleistet ist.
+bewilligen. Die Aufsichtsbehörde entscheidet in eigener Verantwortung, wenn sich
+die Ausnahme nur auf den Beschäftigungsgrad der Zivilstandsbeamtin oder des
+Zivilstandsbeamten bezieht und die Grösse eines Zivilstandskreises nicht verändert
+wird. Der fachlich zuverlässige Vollzug ist in jedem Fall zu gewährleisten.3
 3 Zivilstandskreise können Gemeinden mehrerer Kantone umfassen. Die beteiligten
 
 Kantone treffen im Einvernehmen mit dem Eidgenössischen Amt für das Zivilstandswesen die nötigen Vereinbarungen.
@@ -55,23 +58,25 @@ ganze Kantonsgebiet umfasst.
 
 2 Sie können den Sonderzivilstandsämtern folgende Aufgaben zuteilen:
 
-a.
-
-Erfassen ausländischer Entscheidungen oder Urkunden über den Zivilstand
-auf Grund von Verfügungen der eigenen Aufsichtsbehörde (Art. 32 des BG
-vom 18. Dez. 19872 über das Internationale Privatrecht, IPRG);
-
 AS 2004 2915
 1
 SR 210
 2
-SR 291
+Fassung gemäss Ziff. I der V vom 9. Dez. 2005 (AS 2005 5679).
+3
+Fassung gemäss Ziff. I der V vom 9. Dez. 2005 (AS 2005 5679).
 
 1
 
 211.112.2
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+a.
+
+Erfassen ausländischer Entscheidungen oder Urkunden über den Zivilstand
+auf Grund von Verfügungen der eigenen Aufsichtsbehörde (Art. 32 des BG
+vom 18. Dez. 19874 über das Internationale Privatrecht, IPRG);
 
 b.
 
@@ -125,6 +130,8 @@ kreise zuständig sein.
 
 setzt voraus:
 
+4
+
 2
 
 a.
@@ -135,13 +142,15 @@ b.
 
 die Handlungsfähigkeit;
 
-c.
-
-den eidgenössischen Fachausweis für Zivilstandsbeamtinnen und Zivilstandsbeamte nach dem Reglement über die Berufsprüfung für Zivilstandsbeamtinnen und Zivilstandsbeamte oder einen Ausweis, der vom Eidgenössischen Amt für das Zivilstandswesen als gleichwertig anerkannt ist.
+SR 291
 
 Zivilstandsverordnung
 
+c.
+
 211.112.2
+
+den eidgenössischen Fachausweis für Zivilstandsbeamtinnen und Zivilstandsbeamte nach dem Reglement über die Berufsprüfung für Zivilstandsbeamtinnen und Zivilstandsbeamte oder einen Ausweis, der vom Eidgenössischen Amt für das Zivilstandswesen als gleichwertig anerkannt ist.
 
 4 Der Ausweis nach Absatz 3 Buchstabe c kann auch nach der Ernennung oder Wahl
 
@@ -201,20 +210,12 @@ Erhebung von Gebühren.
 2 Das Departement kann ausnahmsweise eine Vertreterin oder einen Vertreter der
 
 Schweiz im Ausland mit den Aufgaben einer Zivilstandsbeamtin oder eines Zivilstandsbeamten betrauen. Der Rechtsschutz richtet sich nach dem Bundesgesetz vom
-20. Dezember 19683 über das Verwaltungsverfahren und nach dem Bundesrechtspflegegesetz vom 16. Dezember 19434.
+20. Dezember 19685 über das Verwaltungsverfahren und nach dem Bundesrechtspflegegesetz vom 16. Dezember 19436.
 3 Das Eidgenössische Amt für das Zivilstandswesen erteilt die nötigen Weisungen
 und übt die Aufsicht aus.
 
-Art. 6
-
-Zivilstandsformulare und ihre Beschriftung
-
-1 Das Eidgenössische Amt für das Zivilstandswesen legt die im Zivilstandswesen zu
-
-verwendenden Formulare fest.
-
-3
-4
+5
+6
 
 SR 172.021
 SR 173.110
@@ -222,9 +223,15 @@ SR 173.110
 3
 
 211.112.2
+Art. 6
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+Zivilstandsformulare und ihre Beschriftung
+
+1 Das Eidgenössische Amt für das Zivilstandswesen legt die im Zivilstandswesen zu
+
+verwendenden Formulare fest.
 2 Es
 
 erlässt Weisungen über die Papierqualität und die Anforderungen an die
@@ -495,7 +502,7 @@ Erklärung über die Unterstellung des Namens unter das Heimatrecht
 1 Im Zusammenhang mit einem sie oder ihn persönlich betreffenden Zivilstandsfall
 
 kann die Schweizerin oder der Schweizer mit Wohnsitz im Ausland oder die Ausländerin oder der Ausländer gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten schriftlich erklären, ihren oder seinen Namen dem Heimatrecht
-unterstellen zu wollen (Art. 37 Abs. 2 IPRG5).
+unterstellen zu wollen (Art. 37 Abs. 2 IPRG7).
 2 Im
 
 Zusammenhang mit einem ausländischen Zivilstandsfall kann eine solche
@@ -507,7 +514,7 @@ Schweiz abgegeben werden.
 oder 13 abgibt, so gilt dies als Erklärung, den Namen dem Heimatrecht unterstellen
 zu wollen.
 
-5
+7
 
 SR 291
 
@@ -633,12 +640,12 @@ Zivilstandskreis beurkundet, in dem die Leiche gefunden wird.
 5 Die Zuständigkeiten für die Beurkundung von Geburten und Todesfällen, die sich
 
 an Bord eines Luftfahrzeuges oder eines Seeschiffes ereignen, richten sich nach den
-Artikeln 18–20 der Verordnung vom 22. Januar 19606 über die Rechte und Pflichten
+Artikeln 18–20 der Verordnung vom 22. Januar 19608 über die Rechte und Pflichten
 des Kommandanten eines Luftfahrzeuges und nach Artikel 56 des Bundesgesetzes
-vom 23. September 19537 über die Seeschifffahrt unter der Schweizer Flagge.
+vom 23. September 19539 über die Seeschifffahrt unter der Schweizer Flagge.
 
-6
-7
+8
+9
 
 SR 748.225.1
 SR 747.30
@@ -1179,12 +1186,18 @@ Art. 49
 
 An die Gemeindeverwaltung des Wohnsitzes oder Aufenthaltes
 
-1 Das für die Beurkundung zuständige Zivilstandsamt meldet die Erfassung und
+1 Das für die Beurkundung zuständige Zivilstandsamt meldet sämtliche Änderungen
 
-Bereinigung von Personenstandsdaten der Gemeindeverwaltung des Wohnsitzes
-oder Aufenthaltsortes der betroffenen Personen.
+des Personenstandes und des Bürgerrechts sowie die Berichtigung von Daten einer
+Person der Gemeindeverwaltung ihres Wohnsitzes oder Aufenthaltsortes.10
 2 Die Meldung dient der Führung der Einwohnerregister.
 
+Art. 49a11
+
+An das Zivilstandsamt des Heimatortes
+
+Das für die Beurkundung zuständige Zivilstandsamt meldet im Hinblick auf die
+Erfüllung der kantonalen Meldepflichten sämtliche Änderungen des Personenstandes und des Bürgerrechts sowie die Berichtigung von Daten einer Person mit Burger- oder Korporationsrecht dem Zivilstandsamt ihres Heimatortes.
 Art. 50
 
 An die Vormundschaftsbehörde
@@ -1216,6 +1229,9 @@ das Auffinden eines Findelkindes.
 
 2 Die Meldung erfolgt an die Vormundschaftsbehörde:
 
+10
+11
+
 a.
 
 des Wohnsitzes der Mutter zur Zeit der Geburt des Kindes (Abs. 1 Bst. a
@@ -1229,7 +1245,15 @@ c.
 
 des Auffindungsortes (Abs. 1 Bst. e).
 
+Fassung gemäss Ziff. I der V vom 9. Dez. 2005 (AS 2005 5679).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2005 (AS 2005 5679).
+
+17
+
+211.112.2
 Art. 51
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 An das Bundesamt für Flüchtlinge
 
@@ -1250,17 +1274,13 @@ Trauungen;
 d.
 
 Todesfälle.
-17
 
-211.112.2
 Art. 52
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 An das Bundesamt für Statistik
 
 Das Bundesamt für Statistik erhält die statistischen Angaben nach der Verordnung
-vom 30. Juni 19938 über die Durchführung von statistischen Erhebungen des Bundes.
+vom 30. Juni 199312 über die Durchführung von statistischen Erhebungen des Bundes.
 Art. 53
 
 An die AHV-Behörde
@@ -1290,13 +1310,21 @@ Todesmeldungen an ausländische Vertretungen
 1 Das Zivilstandsamt des Todesortes meldet alle von ihm zu beurkundenden Todes-
 
 fälle von ausländischen Staatsangehörigen der Vertretung des Heimatstaates, in
-deren Konsularkreis der Todesfall eingetreten ist (Art. 37 Bst. a des Wiener Übereink. vom 24. April 19639 über konsularische Beziehungen).
+deren Konsularkreis der Todesfall eingetreten ist (Art. 37 Bst. a des Wiener Übereink. vom 24. April 196313 über konsularische Beziehungen).
 2 Die Meldung erfolgt unverzüglich und enthält die folgenden Angaben, soweit sie
 
 verfügbar sind:
 a.
+12
+13
+
+18
 
 Familiennamen;
+SR 431.012.1
+SR 0.191.02
+
+Zivilstandsverordnung
 
 b.
 
@@ -1316,27 +1344,19 @@ Ort und Datum des Todes.
 
 Art. 56
 
+211.112.2
+
 An andere Stellen
 
 1 Vorbehalten bleiben weitere Mitteilungs- und Meldepflichten der Zivilstandsämter
 
 auf Grund des Rechts des Bundes oder der Kantone.
+2 Personen mit einem Burger- oder Korporationsrecht werden im Register auf Grund
 
-8
-9
+der Angaben der zuständigen kantonalen Stellen als solche gekennzeichnet.14
+3 Für die Behörden, welche die Mitteilungen oder Meldungen erhalten, gelten die
 
-18
-
-SR 431.012.1
-SR 0.191.02
-
-Zivilstandsverordnung
-
-211.112.2
-
-2 Für die Behörden, welche die Mitteilungen oder Meldungen erhalten, gelten die
-
-Grundsätze der Geheimhaltung ebenfalls (Art. 44).
+Grundsätze der Geheimhaltung ebenfalls (Art. 44).15
 Art. 57
 
 Veröffentlichung von Zivilstandsfällen
@@ -1370,7 +1390,19 @@ An Private
 
 Privaten, die ein unmittelbares und schutzwürdiges Interesse nachweisen, werden
 Personenstandsdaten bekannt gegeben, wenn die Beschaffung bei den direkt betroffenen Personen nicht möglich oder offensichtlich nicht zumutbar ist.
+
+14
+15
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 2005 (AS 2005 5679).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2005 (AS 2005 5679).
+
+19
+
+211.112.2
 Art. 60
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 An Forschende
 
@@ -1401,12 +1433,6 @@ a.
 sie die gewünschte Information trotz zureichender Bemühungen von der
 berechtigten Person (Art. 59) nicht erhalten konnte;
 
-19
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 b.
 
 die berechtigte Person die Bekanntgabe ohne zureichenden Grund verweigert, namentlich um sich einer schweizerischen oder ausländischen gesetzlichen Bestimmung zu entziehen;
@@ -1423,7 +1449,7 @@ sie den Grundsatz der Gegenseitigkeit beachtet.
 4 Ist der Nachweis erbracht oder handelt es sich um eine Todesurkunde, die von
 
 einer Behörde eines Vertragsstaates des Wiener Übereinkommens vom 24. April
-196310 über die konsularischen Beziehungen für einen eigenen Staatsangehörigen
+196316 über die konsularischen Beziehungen für einen eigenen Staatsangehörigen
 verlangt wird, so bestellt das Eidgenössische Amt für das Zivilstandswesen den
 entsprechenden Auszug direkt beim Zivilstandsamt. Dieses übermittelt das Dokument direkt dem Eidgenössischen Amt zuhanden der ausländischen Vertretung.
 5 Es werden keine Gebühren erhoben.
@@ -1438,10 +1464,20 @@ Zuständigkeit
 
 a.
 
+16
+
+20
+
 das Zivilstandsamt des schweizerischen Wohnsitzes der Braut oder des
 Bräutigams;
 
+SR 0.191.02
+
+Zivilstandsverordnung
+
 b.
+
+211.112.2
 
 das Zivilstandsamt, das die Trauung durchführen soll, wenn beide Verlobten
 im Ausland wohnen.
@@ -1460,18 +1496,7 @@ beim zuständigen Zivilstandsamt ein.
 2 Verlobte, die sich im Ausland aufhalten, können das Gesuch durch Vermittlung der
 
 zuständigen Vertretung der Schweiz einreichen.
-
-10
-
-20
-
-SR 0.191.02
-
-Zivilstandsverordnung
-
 Art. 64
-
-211.112.2
 
 Dokumente
 
@@ -1514,11 +1539,10 @@ b.
 
 sie nicht unter Vormundschaft stehen;
 
-c.
+c.17
 
 sie weder durch leibliche Abstammung noch durch Adoption miteinander in
-gerader Linie verwandt, Geschwister oder Halbgeschwister sind und sie
-zueinander nicht in einem Stiefkindverhältnis stehen;
+gerader Linie verwandt und nicht Geschwister oder Halbgeschwister sind;
 
 d.
 
@@ -1529,7 +1553,17 @@ sie keine bestehende Ehe verschwiegen haben.
 Zivilstandsbeamtin oder der Zivilstandsbeamte ermahnt die Verlobten zur
 Wahrheit, weist sie auf die Straffolgen einer falschen Erklärung hin und beglaubigt
 ihre Unterschriften.
+
+17
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 2005 (AS 2005 5679).
+
+21
+
+211.112.2
 Art. 66
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Prüfung des Gesuchs
 
@@ -1552,12 +1586,7 @@ d.
 
 keine Ehehindernisse vorliegen (Art. 95 und 96 ZGB).
 
-21
-
-211.112.2
 Art. 67
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 Abschluss des Vorbereitungsverfahrens
 
@@ -1602,6 +1631,12 @@ die schriftliche Durchführung des Vorbereitungsverfahrens bewilligt, so
 können Verlobte, die sich im Ausland aufhalten, die Erklärungen nach Artikel 65
 vor der zuständigen Vertretung der Schweiz im Ausland abgeben.
 
+22
+
+Zivilstandsverordnung
+
+211.112.2
+
 2. Abschnitt: Trauung
 Art. 70
 
@@ -1613,13 +1648,7 @@ ten gewählt haben (Art. 67 Abs. 2).
 2 Weisen die Verlobten nach, dass es für sie offensichtlich unzumutbar ist, sich in
 
 das Trauungslokal zu begeben, so kann die Zivilstandsbeamtin oder der Zivilstandsbeamte die Trauung in einem andern Lokal durchführen.
-22
-
-Zivilstandsverordnung
-
 Art. 71
-
-211.112.2
 
 Form der Trauung
 
@@ -1656,6 +1685,12 @@ ten damit einverstanden sind.
 
 nen Feiertagen dürfen keine Trauungen stattfinden.
 
+23
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 3. Abschnitt: Eheschliessung von ausländischen Staatsangehörigen
 Art. 73
 
@@ -1664,13 +1699,10 @@ Wohnsitz im Ausland
 1 Die Aufsichtsbehörde entscheidet über Gesuche um Bewilligung der Eheschlies-
 
 sung zwischen ausländischen Verlobten, die beide nicht in der Schweiz wohnen
-(Art. 43 Abs. 2 IPRG11).
+(Art. 43 Abs. 2 IPRG18).
 2 Das Gesuch ist beim Zivilstandsamt einzureichen, das die Trauung durchführen
 
 soll. Beizulegen sind:
-
-11
-
 a.
 
 die Eheanerkennungserklärung des Heimat- oder Wohnsitzstaates beider
@@ -1679,14 +1711,6 @@ Verlobten (Art. 43 Abs. 2 IPRG);
 b.
 
 die Dokumente nach Artikel 64 ausser der Bewilligung nach Artikel 74.
-
-SR 291
-
-23
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 3 Gleichzeitig mit dem Entscheid über das Gesuch entscheidet die Aufsichtsbehörde
 
@@ -1698,7 +1722,7 @@ Ehevoraussetzungen nach ausländischem Recht
 
 Sind die Voraussetzungen einer Eheschliessung zwischen ausländischen Staatsangehörigen nach schweizerischem Recht (Art. 94–96 ZGB) nicht gegeben, so bewilligt
 die Aufsichtsbehörde die Eheschliessung, wenn diese nach den Voraussetzungen des
-Heimatrechts der oder des Verlobten stattfinden kann (Art. 44 Abs. 2 IPRG12) und
+Heimatrechts der oder des Verlobten stattfinden kann (Art. 44 Abs. 2 IPRG19) und
 die Ehe mit dem schweizerischen Ordre public vereinbar ist.
 
 4. Abschnitt: Ehefähigkeitszeugnisse
@@ -1711,6 +1735,18 @@ ausgestellt.
 
 das Vorbereitungsverfahren für eine Eheschliessung in der Schweiz (Art. 62–67 und
 69). Besteht kein Wohnsitz in der Schweiz, so ist das Zivilstandsamt des Heimatortes der Braut oder des Bräutigams zuständig.
+
+18
+19
+
+24
+
+SR 291
+SR 291
+
+Zivilstandsverordnung
+
+211.112.2
 
 8. Kapitel: Zentrale Datenbank Infostar
 Art. 76
@@ -1737,16 +1773,6 @@ Finanzierung, Bedarfsermittlung und Abrechnung
 2 Das Bundesamt für Justiz rechnet den Betrieb und allfällige Neuinvestitionen über
 
 ein Abrechnungskonto ausserhalb der Finanzrechnung ab.
-12
-
-24
-
-SR 291
-
-Zivilstandsverordnung
-
-211.112.2
-
 3 Es ermittelt den jährlichen Bedarf und erstellt die Abrechnung über die tatsäch-
 
 lichen Kosten.
@@ -1800,6 +1826,12 @@ Zugriffsrechte
 1 Die Zugriffsrechte auf die zentrale Datenbank Infostar richten sich nach den in
 
 dieser Verordnung festgelegten Rechten und Pflichten der beteiligten Behörden.
+25
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 2 Sie sind im Anhang tabellarisch dargestellt.
 3 Sie werden ausschliesslich auf Veranlassung des Eidgenössischen Amtes für das
 
@@ -1818,16 +1850,9 @@ Auskunftsrecht
 1 Jede Person kann beim Zivilstandsamt des Ereignis- oder Heimatortes Auskunft
 
 über die Daten verlangen, die über sie geführt werden.
-
-25
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 2 Die Auskunft wird in der Form eines Registerauszuges oder einer Bestätigung
 
-erteilt. Die Kosten richten sich nach der Verordnung vom 27. Oktober 199913 über
+erteilt. Die Kosten richten sich nach der Verordnung vom 27. Oktober 199920 über
 die Gebühren im Zivilstandswesen.
 Art. 82
 
@@ -1862,6 +1887,16 @@ als möglich behoben werden.
 Eidgenössische Amt für das Zivilstandswesen zieht den Eidgenössischen
 Datenschutzbeauftragten sowie das Informatikstrategieorgan des Bundes bei.
 
+20
+
+26
+
+SR 172.042.110
+
+Zivilstandsverordnung
+
+211.112.2
+
 10. Kapitel: Aufsicht
 Art. 84
 
@@ -1874,16 +1909,6 @@ aus.
 
 Aufsichtsbehörden sind für den fachlich zuverlässigen Vollzug des Zivilstandswesens in ihrem Kanton besorgt. Mehrere Kantone können eine Aufgabenteilung vorsehen oder ihre Aufsichtsbehörden zusammenlegen. Sie treffen im Einvernehmen mit dem Eidgenössischen Amt für das Zivilstandswesen die nötigen
 Vereinbarungen.
-
-13
-
-26
-
-SR 172.042.110
-
-Zivilstandsverordnung
-
-211.112.2
 
 3 Das Eidgenössische Amt für das Zivilstandswesen ist zur selbstständigen Erledi-
 
@@ -1920,6 +1945,9 @@ dem Ziel, die Mängel umgehend zu beheben.
 2 Die Aufsichtsbehörden berichten dem Departement mindestens alle zwei Jahre
 
 über:
+
+21
+
 a.
 
 die Erfüllung ihrer Aufgaben (Art. 45 Abs. 2 ZGB);
@@ -1940,9 +1968,15 @@ e.
 
 die Erfüllung von Aufgaben, für die eine besondere Pflicht zur Berichterstattung besteht, wie die Einhaltung des Datenschutzes, die Gewährleistung der
 Datensicherheit sowie Massnahmen zur Integration Behinderter (Art. 18 des
-Behindertengleichstellungsgesetzes vom 13. Dez. 200214);
+Behindertengleichstellungsgesetzes vom 13. Dez. 200221);
+SR 151.3
 
+27
+
+211.112.2
 f.
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Erkenntnisse zur Optimierung der Aufgabenerledigung.
 
@@ -1960,16 +1994,6 @@ des Kantons.
 2 Die gleichen Befugnisse stehen dem Departement zu, wenn die kantonale Auf-
 
 sichtsbehörde trotz Aufforderung keine oder ungenügende Massnahmen trifft.
-14
-
-SR 151.3
-
-27
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 3 Das Verfahren und die Rechtsmittel richten sich nach den Artikeln 89 und 90.
 
 Art. 87
@@ -2013,6 +2037,8 @@ Einheiten der zentralen Datenbank.
 
 3 Die Kommission besteht aus:
 
+28
+
 a.
 
 der Chefin oder dem Chef des Eidgenössischen Amtes für das Zivilstandswesen;
@@ -2025,6 +2051,10 @@ c.
 
 drei bis fünf Vertreterinnen oder Vertretern der Zivilstandsämter.
 
+Zivilstandsverordnung
+
+211.112.2
+
 4 Die Vertreterinnen und Vertreter der Aufsichtsbehörden werden auf Vorschlag der
 
 Konferenz der kantonalen Aufsichtsbehörden im Zivilstandsdienst, die Vertreterinnen und Vertreter der Zivilstandsämter auf Vorschlag des Schweizerischen Verbandes für Zivilstandswesen durch das Departement gewählt. Dieses achtet auf eine
@@ -2032,12 +2062,6 @@ möglichst repräsentative regionale und sprachliche Vertretung.
 5 Den Vorsitz hat die Chefin oder der Chef des Eidgenössischen Amtes für das
 
 Zivilstandswesen. Dieses führt das Sekretariat.
-
-28
-
-Zivilstandsverordnung
-
-211.112.2
 
 11. Kapitel: Verfahren und Rechtsmittel
 Art. 89
@@ -2049,12 +2073,38 @@ Verfahrensgrundsätze
 ren vor den Zivilstandsämtern und den kantonalen Aufsichtsbehörden nach kantonalem Recht.
 2 Das Verfahren vor den Bundesbehörden richtet sich nach dem Bundesgesetz vom
 
-20. Dezember 196815 über das Verwaltungsverfahren und nach dem Bundesrechtspflegegesetz vom 16. Dezember 194316.
-3 Das für den Ausstand anwendbare Recht der Kantone oder des Bundes ist auf
+20. Dezember 196822 über das Verwaltungsverfahren und nach dem Bundesrechtspflegegesetz vom 16. Dezember 194323.
+3 Mitarbeiterinnen
 
-sprachlich vermittelnde Personen, die bei Amtshandlungen der Zivilstandsbehörden
-mitwirken oder vorzulegende Dokumente übersetzen (Art. 3 Abs. 2–6), sowie auf
-Ärztinnen und Ärzte, die Bescheinigungen über den Tod oder die Totgeburt ausstellen (Art. 35 Abs. 5), sinngemäss anwendbar.
+und Mitarbeiter der Zivilstandsämter und ihre Hilfspersonen,
+insbesondere sprachlich vermittelnde Personen, die bei Amtshandlungen mitwirken
+oder vorzulegende Dokumente übersetzen (Art. 3 Abs. 2–6), oder Ärztinnen und
+Ärzte, die Bescheinigungen über den Tod oder die Totgeburt ausstellen (Art. 35
+Abs. 5), treten in den Ausstand, wenn:
+a.
+
+sie persönlich betroffen sind;
+
+b.
+
+ihr Ehegatte oder eine Person betroffen ist, mit der sie eine faktische
+Lebensgemeinschaft führen;
+
+c.
+
+Verwandte und Verschwägerte in gerader Linie oder bis zum dritten Grade
+in der Seitenlinie betroffen sind;
+
+d.
+
+eine Person betroffen ist, die sie als gesetzliche Vertreterin oder gesetzlicher
+Vertreter oder ihm Rahmen eines privatrechtlichen Auftragsverhältnisses
+vertreten oder unterstützt haben;
+
+e.
+
+sie aus anderen Gründen Unabhängigkeit und Unparteilichkeit nicht gewährleisten können, namentlich im Fall einer engen Freundschaft oder persönlichen Feindschaft.24
+
 Art. 90
 
 Rechtsmittel
@@ -2062,6 +2112,21 @@ Rechtsmittel
 1 Gegen Verfügungen der Zivilstandsbeamtin oder des Zivilstandsbeamten kann bei
 
 der Aufsichtsbehörde Beschwerde geführt werden.
+
+22
+23
+24
+
+SR 172.021
+SR 173.110
+Fassung gemäss Ziff. I der V vom 9. Dez. 2005 (AS 2005 5679).
+
+29
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 2 Gegen Verfügungen und Beschwerdeentscheide der Aufsichtsbehörde kann bei
 
 den zuständigen kantonalen Behörden Beschwerde geführt werden, in letzter Instanz
@@ -2085,19 +2150,6 @@ dieser Behörden sind auch andere Entscheide zu eröffnen.
 Art. 91
 1 Mit Busse bis zu 500 Franken wird bestraft, wer gegen die in den Artikeln 34–39
 genannten Meldepflichten vorsätzlich oder fahrlässig verstösst.
-
-15
-16
-
-SR 172.021
-SR 173.110
-
-29
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 2 Die Zivilstandsämter zeigen die Verstösse der Aufsichtsbehörde an.
 3 Die Kantone bestimmen die für die Beurteilung der Verstösse zuständigen Behörden.
 
@@ -2131,6 +2183,12 @@ die personenstandsrechtliche Erfassung inländischer Gerichtsurteile, Verwaltung
 3 Die Bekanntgabe von Personenstandsdaten aus den Registern und Belegen erfolgt
 
 in der Form nach Artikel 47. Die Aufsichtsbehörde kann ausnahmsweise die Einsichtnahme in Zivilstandsregister schriftlich bewilligen, wenn eine Bekanntgabe in
+30
+
+Zivilstandsverordnung
+
+211.112.2
+
 dieser Form offensichtlich nicht zumutbar ist. Sie erlässt die nötigen Auflagen zur
 Sicherung des Datenschutzes.
 4 Die Kantone sorgen dafür, dass die Zivilstandsämter im Besitz der Originale oder
@@ -2143,7 +2201,7 @@ geeigneten Ort sicher aufbewahrt werden und Interessierte schonend darin Einsich
 nehmen können.
 6 Nach der Inbetriebnahme der zentralen Datenbank Infostar dürfen mit den bisheri-
 
-gen Informatikmitteln zur elektronischen Verarbeitung von Personenstandsdaten17
+gen Informatikmitteln zur elektronischen Verarbeitung von Personenstandsdaten25
 grundsätzlich keine Geschäftsfälle mehr bearbeitet werden. Das Eidgenössische Amt
 für das Zivilstandswesen legt die Ausnahmen fest und erlässt Weisungen für die
 Ablösung dieser Informatikmittel.
@@ -2152,19 +2210,7 @@ Ablösung dieser Informatikmittel.
 und 43 Absätze 1–3 hin (Art. 100 Abs. 3) geschlossen. Das Eidgenössische Amt für
 das Zivilstandswesen regelt in seinen Weisungen namentlich die Bekanntgabe von
 Personenstandsdaten aus diesem Verzeichnis.
-
-17
-
-30
-
-Art. 177e ff. alt Zivilstandsverordnung in der Fassung vom 13. Aug. 1997
-(AS 1997 2006).
-
-Zivilstandsverordnung
-
 Art. 93
-
-211.112.2
 
 Rückerfassung von Personenstandsdaten
 
@@ -2177,8 +2223,7 @@ bei aktuellen Ereignissen, Erklärungen und Entscheidungen, die den Personenstan
 
 b.
 
-bei der Bestellung eines Personenstandsausweises, eines Heimatscheins
-oder, wenn die Titularin oder der Titular nach dem 31. Dezember 1967
+bei der Bestellung eines Personenstandsausweises, eines Heimatscheins oder, wenn die Titularin oder der Titular nach dem 31. Dezember 1967
 geboren wurde, eines Familienscheines;
 
 c.
@@ -2201,6 +2246,18 @@ Eidgenössischer Fachausweis oder gleichwertiger Ausweis
 
 nung ernannt oder gewählt worden sind, müssen den eidgenössischen Fachausweis
 oder einen vom Eidgenössischen Amt für das Zivilstandswesen als gleichwertig
+
+25
+
+Art. 177e ff. alt Zivilstandsverordnung in der Fassung vom 13. Aug. 1997
+(AS 1997 2006).
+
+31
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 anerkannten Ausweis nur dann erwerben (Art. 4 Abs. 3 Bst. c), wenn sie bei Inkrafttreten dieser Verordnung weniger als drei Jahre im Amt sind.
 2 Die Frist für den Erwerb beträgt drei Jahre ab Inkrafttreten dieser Verordnung.
 3 In begründeten Ausnahmefällen kann die Aufsichtsbehörde die Frist nach Absatz 2
@@ -2231,12 +2288,7 @@ Art. 97
 Nachweis von Personenstandsdaten
 
 Die zuständige Zivilstandsbehörde kann verlangen, dass Personen, die zur Mitwirkung verpflichtet sind, ihre vor Inkrafttreten dieser Verordnung beurkundeten Personenstandsdaten in Abweichung von Artikel 16 Absatz 4 nachweisen.
-31
-
-211.112.2
 Art. 98
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 Anmerkung von Geschlechtsänderungen
 
@@ -2252,19 +2304,33 @@ Aufhebung und Änderung bisherigen Rechts
 
 1 Folgende Erlasse werden aufgehoben:
 
+26
+27
+
+32
+
 1.
 
-Verordnung vom 22. Dezember 198018 über den Heimatschein;
+Verordnung vom 22. Dezember 198026 über den Heimatschein;
 
 2.
 
-Zivilstandsverordnung vom 1. Juni 195319 mit Ausnahme der Artikel 130–
+Zivilstandsverordnung vom 1. Juni 195327 mit Ausnahme der Artikel 130–
 132. Die Artikel 130–132 der Zivilstandsverordnung vom 1. Juni 1953 werden mit der Inkraftsetzung der Artikel 22 und 43 Absätze 1–3 der
 Zivilstandsverordnung vom 28. April 2004 durch das Departement aufgehoben (Art. 100 Abs. 3).
 
+[AS 1981 34, 2000 2028]
+[AS 1953 797, 1977 265, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006,
+1999 3028 3480 Art. 17 Ziff. 3, 2001 3068, 2004 2915 Art. 99 Abs. 1 Ziff. 2.
+AS 2005 1823]
+
+Zivilstandsverordnung
+
+211.112.2
+
 2 Das Reglement des schweizerischen diplomatischen und konsularischen Dienstes
 
-vom 24. November 196720 wird wie folgt geändert:
+vom 24. November 196728 wird wie folgt geändert:
 Art. 15, 23–25
 Aufgehoben
 Art. 100
@@ -2277,27 +2343,20 @@ Kraft.
 2 Artikel 9 Absatz 2 tritt am 1. Januar 2005 in Kraft.
 3 Das Departement bestimmt das Datum des Inkrafttretens der Artikel 22 und 43
 
-Absätze 1–3.21
+Absätze 1–3.29
 
-18
-19
+28
+29
 
-20
-21
-
-32
-
-[AS 1981 34, 2000 2028]
-[AS 1953 797, 1977 265, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006,
-1999 3028 3480 Art. 17 Ziff. 3, 2001 3068, 2004 2915 Art. 99 Abs. 1 Ziff. 2.
-AS 2005 1823]
 SR 191.1
-Die Art. 22 und 43 Abs. 1–3 treten am 1. Juli 2005 in Kraft (V des EJPD vom
+Die Art. 22 und 43 Abs. 1–3 traten am 1. Juli 2005 in Kraft (V des EJPD vom
 11. April 2005 – AS 2005 1823).
+
+33
 
 211.112.2
 
-Zivilstandsverordnung
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Anhang
 (Art. 79)
@@ -2351,17 +2410,17 @@ Staaten, Adressen)
 A
 U
 U
-A22
+A30
 
 A
 E
 E
-A23
+A31
 
 A
 A
 A
-A24
+A32
 
 A
 A
@@ -2476,19 +2535,19 @@ A
 A
 A
 
-22
-23
-24
+30
+31
+32
+
+34
 
 E für Adressen auf Stufe ZA
 E für Adressen auf Stufe ZA
 E für Adressen auf Stufe KAB
 
-33
-
 211.112.2
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+Zivilstandsverordnung
 
 Datenfeldnamen
 
@@ -2739,4 +2798,10 @@ A
 A
 A
 
-34
+35
+
+211.112.2
+
+36
+
+Ergänzungs- und Ausführungserlasse zum ZGB
