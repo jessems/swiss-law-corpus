@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.110"
 title: "Verordnung zum Gesetz über die direkten Steuern"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/12021/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/12022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3056"
 format: "pdf"
 ---
@@ -114,7 +114,9 @@ k) Gelegentlicher Nebenerwerb . . . . . . . . . . . . . . . . . . . . . . . . . 
 16
 
 1
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -307,7 +309,9 @@ in der Schweiz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 40
 
 3
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -519,7 +523,9 @@ b) Gebühren für Fristerstreckungen . . . . . . . . . . . . . . . . . . . . . .
 58
 
 5
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -603,7 +609,9 @@ bleiben vorbehalten.
 SG 640.100.
 
 7
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -685,7 +693,9 @@ Die mit der Diensttätigkeit im Zusammenhang stehenden Gewinnungskosten können 
 Franken abgezogen werden. Der Nachweis höherer Kosten bleibt vorbehalten.
 
 9
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -756,7 +766,9 @@ Veräusserungen, bei denen die wirtschaftliche Verfügungsgewalt direkt oder ind
 beweglichem Vermögen.
 
 11
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -851,7 +863,9 @@ kürzen.
 1. 1. 2005).
 
 13
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -954,7 +968,9 @@ an den steuerlichen Wohnsitz sowie die Fahrkosten zwischen auswärtiger Unterkun
 § 25 Abs. 5 in der Fassung des RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
 
 15
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -1040,7 +1056,9 @@ Grundstücken des Geschäftsvermögens richtet sich die zeitliche Zuteilung der 
 Wechsel der Methode ist zulässig, soweit sachliche Gründe dafür bestehen.
 
 17
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -1106,7 +1124,9 @@ Art. 5 bis 8 der Verordnung des Schweizerischen Bundesrates vom 24. August
 Nutzung erneuerbarer Energien, SR 642.116.1.
 
 19
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -1209,7 +1229,9 @@ dem Kind alleine lebt und dessen notwendigen Unterhalt zur Hauptsache bestreitet
 Der Abzug steht Personen, die im Konkubinat oder in anderen Formen häuslicher Gemeinschaft zusammen mit Erwachsenen leben,
 nicht zu.
 21
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -1286,7 +1308,9 @@ Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und
 buchmässig realisierte Wertvermehrungen) werden für die Satzbestimmung nie umgerechnet.
 
 23
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -1369,9 +1393,6 @@ Monate umgerechnet.
 
 b) Selbstgenutzte Grundstücke
 § 51. Selbstgenutzte Grundstücke des Privat- oder des Geschäftsvermögens werden zum Realwert bewertet. Der Realwert setzt sich zusammen aus dem Gebäudewert und dem Landwert.
-2
-Als Gebäudewert gilt der (indexierte) Gebäudeversicherungswert
-unter angemessener Berücksichtigung der zustandsabhängigen Altersentwertung gemäss Gebäudeversicherung. Die Altersentwertung beträgt maximal 50 Prozent des Gebäudeversicherungswerts.7)
 
 6)
 
@@ -1380,21 +1401,28 @@ unter angemessener Berücksichtigung der zustandsabhängigen Altersentwertung ge
 31. 12. 2004); Abs. 5 aufgehoben durch den vorgenannten RRB vom 12. 10.
 2004; Abs. 6 und 7 beigefügt durch den erstgenannten RRB vom 11. 11. 2003.
 6a)
-§ 50 Abs. 4: Für die Steuerperiode 2004 wird der Kapitalisierungssatz zur Bestimmung des Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten Grundstücken auf 7,75% festgelegt (RRB vom 12. 10. 2004, KtBl
-2004 II 1425).
-7)
-§ 51 Abs. 2 in der Fassung des RRB vom 23. 10. 2001 (wirksam seit 31. 12.
-2001).
+§ 50 Abs. 4:
+– Für die Steuerperiode 2004 wird der Kapitalisierungssatz zur Bestimmung
+des Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten Grundstücken auf 7,75% festgelegt (RRB vom 12. 10. 2004, KtBl 2004 II
+1425);
+– für die Steuerperiode 2005 wird der Kapitalisierungssatz zur Bestimmung
+des Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten Grundstücken auf 7,5% festgelegt (RRB vom 18. 10. 2005, KtBl 2005 II
+1542).
 
 25
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
 Allgemeine Steuern
 
-3
+2
 
+Als Gebäudewert gilt der (indexierte) Gebäudeversicherungswert
+unter angemessener Berücksichtigung der zustandsabhängigen Altersentwertung gemäss Gebäudeversicherung. Die Altersentwertung beträgt maximal 50 Prozent des Gebäudeversicherungswerts.7)
+3
 Der Landwert entspricht dem relativen Landwert. Der relative
 Landwert leitet sich aus dem absoluten Landwert gemäss Bodenwertkatalog ab und berücksichtigt die altersabhängige Nutzungsintensität
 des Grundstücks durch einen prozentualen Einschlag. Der Bodenwertkatalog enthält die auf den Erhebungen des kantonalen Grundbuchund Vermessungsamts basierenden absoluten Landwerte. Diese richten sich nach dem Durchschnitt der Immobilienpreise, welche bei vergleichbaren Verhältnissen in der selben Gegend und Bauzone in den
@@ -1427,12 +1455,14 @@ Kulturland und Waldparzellen, die keinen oder nur einen offensichtlich untersetz
 3
 Als Verkehrswert gilt der absolute Landwert gemäss § 51 Abs. 3.
 
-8)
+7)
 
+§ 51 Abs. 2 in der Fassung des RRB vom 23. 10. 2001 (wirksam seit 31. 12. 2001).
 § 52a samt Titel eingefügt duch RRB vom 11. 11. 2003 (wirksam seit 31. 12.
 2003); dadurch wurden die Titel d, e und f zu Titel e, f und g.
 9)
 § 53, Titel: Siehe Fussnote 8.
+8)
 
 26
 
@@ -1476,7 +1506,9 @@ Noch nicht fällige Steuerschulden sind nicht abziehbar.
 § 55, Titel: Siehe Fussnote 8.
 
 27
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -1529,9 +1561,18 @@ c) die Anlage oder Verwaltung des Vermögens von oder die Leistung
 von Beiträgen an Einrichtungen der beruflichen Vorsorge.
 2
 Weitere Zwecke sind ausgeschlossen.
+3
+Massgebend sind die Vorschriften des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni
+1982 und der dazugehörigen Bundesverordnungen.11a)
+
+11a)
+
+§ 61 Abs. 3 beigefügt durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
 
 29
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -1547,36 +1588,16 @@ Schliesst eine Vorsorgeeinrichtung Versicherungsverträge ab oder
 tritt sie in solche ein, muss sie sowohl Versicherungsnehmerin als auch
 Begünstigte sein.
 d) Kollektivität der Vorsorge
-§ 63. Die Rechte und Pflichten der Vorsorgenehmer und Vorsorgenehmerinnen und der begünstigten Personen müssen statutarisch oder
-reglementarisch festgelegt sein.
-2
-Statuten und Reglemente müssen für alle betroffenen vorsorgeberechtigten und begünstigten Personen in gleicher Weise Gültigkeit
-haben. Insbesondere dürfen nicht für einzelne Personen sachlich nicht
-begründete Sonderregelungen getroffen werden.
-3
-Ein Unternehmen kann je für bestimmte Gruppen seines Personals
-besondere Vorsorgeeinrichtungen begründen oder für solche Gruppen
-innerhalb einer Einrichtung besondere Vorsorgepläne mit unterschiedlichem Leistungssystem vorsehen.
-4
-Die Aufteilung des Personals in verschiedene Gruppen hat nach objektiven Kriterien zu erfolgen.
+§ 63.11b)
 e) Planmässigkeit und Angemessenheit der Vorsorge
-§ 64. Die Vorsorge gemäss § 61 Abs. 1 lit. a hat planmässig zu erfolgen
-und muss angemessen sein.
-2
-Die Alters-, Hinterlassenen- und Invalidenleistungen der beruflichen Vorsorge dürfen zusammen mit den übrigen Leistungen aus bundesrechtlich geordneten Sozialversicherungen 100 Prozent des durchschnittlichen Erwerbseinkommens der letzten fünf Erwerbsjahre nicht
-übersteigen. Sind Vorsorgenehmer und Vorsorgenehmerinnen in verschiedenen Einrichtungen der beruflichen Vorsorge versichert, sind die
-Leistungen gesamthaft zu würdigen.
-3
-Kapitalleistungen dürfen den entsprechenden Barwert der Renten
-nicht übersteigen.
-4
-Das beitragspflichtige Einkommen darf das Erwerbseinkommen
-nicht übersteigen. Sind Vorsorgenehmer und Vorsorgenehmerinnen in
-verschiedenen Einrichtungen der beruflichen Vorsorge versichert, ist
-das beitragspflichtige Einkommen gesamthaft zu würdigen.
-5
-Leistungen nach Ermessen der Organe der Vorsorgeeinrichtung sind
-nur für Unterstützungen im Sinne von § 61 Abs. 1 lit. b zulässig. Unterstützungsleistungen sind Zuwendungen, die der Bestreitung des notwendigen Lebensunterhaltes dienen.
+§ 64.11c)
+
+11b)
+
+§§ 63, 64, 65 und 66 aufgehoben durch RRB vom 18. 10. 2005 (wirksam seit
+1. 1. 2006).
+11c)
+§ 64: Siehe Fussnote 11b.
 
 30
 
@@ -1585,14 +1606,9 @@ Steuerverordnung
 640.110
 
 f) Begünstigtenordnung
-§ 65. Als Begünstigte sind folgende Personen zugelassen:
-a) im Erlebensfall der Vorsorgenehmer oder die Vorsorgenehmerin;
-b) nach dessen oder deren Ableben die gesetzlichen Erben und Erbinnen (unter Ausschluss des Gemeinwesens) und der geschiedene Ehegatte sowie Personen, die der Vorsorgenehmer oder die
-Vorsorgenehmerin unterhalten oder in erheblichem Masse unterstützt hat.
+§ 65.11d)
 g) Selbständigerwerbende
-§ 66. Selbständigerwerbende können sich bei der Vorsorgeeinrichtung ihres Personals, bei der von ihrem Verband errichteten Vorsorgeeinrichtung oder bei der Auffangeinrichtung versichern lassen.
-2
-Nicht als Personal gelten der Ehegatte oder nahestehende Angehörige.
+§ 66.11e)
 
 ii. berechnung des reingewinns
 1. Gewinnausschüttungen
@@ -1616,8 +1632,16 @@ Offene Gewinnausschüttungen sind gemäss § 69 Abs. 1 lit. b Ziff. 5
 StG zum steuerbaren Gewinn hinzu zu zählen, wenn sie in Missachtung
 handelsrechtlicher Grundsätze der Erfolgsrechnung als Aufwand belastet worden sind.
 
+11d)
+11e)
+
+§ 65: Siehe Fussnote 11b.
+§ 66: Siehe Fussnote 11b.
+
 31
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -1627,11 +1651,11 @@ Allgemeine Steuern
 § 68. Die Bestimmungen über die Abschreibungen für natürliche
 Personen (§ 30) gelten sinngemäss auch für die juristischen Personen.
 3. Unternehmensumstrukturierungen
-§ 69.11a)
+§ 69.11f)
 4. Mitgliederbeiträge
 § 70. Als Mitgliederbeiträge an Vereine gelten Beiträge der Aktivund Passivmitglieder, die statutarisch festgelegt sind.
 
-11a)
+11f)
 
 32
 
@@ -1677,7 +1701,9 @@ verrichtet wird.
 2003).
 
 33
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -1758,7 +1784,9 @@ Schweiz erwirtschafteten Umsätze wie auch der damit verbundene
 Aufwand nicht mehr als 20 Prozent des gesamten Umsatzes bzw. Aufwands der steuerpflichtigen Gesellschaft ausmachen.
 
 35
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -1818,7 +1846,9 @@ Bestimmend für das Verhältniskapital ist das gesamte steuerbare
 Eigenkapital zu Beginn der Steuerperiode.
 
 37
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -1899,7 +1929,9 @@ Scheidung oder Trennung vorzunehmen und wird an die ordentlich veranlagte Einkom
 In allen Fällen bleibt § 119 vorbehalten.
 
 39
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -1948,8 +1980,8 @@ zu Buchwerten bewerteten Aktiven zur Hauptsache aus unbeweglichem Vermögen best
 
 iii. steueraufschub
 1. Ersatzbeschaffung von Wohneigentum
-§ 87. Als dauernd selbstgenutzt gilt eine Wohnliegenschaft, wenn sie
-den steuerrechtlichen Wohnsitz der steuerpflichtigen Person bestimmt.
+§ 87.12a) Als dauernd selbstgenutzt gilt eine Wohnliegenschaft, wenn
+sie den steuerrechtlichen Wohnsitz der steuerpflichtigen Person bestimmt.
 2
 Als angemessene Frist für den Erwerb einer gleichgenutzten Ersatzliegenschaft gilt ein Zeitraum von zwei Jahren seit der Veräusserung
 des dauernd selbstgenutzten Grundstücks. Diese Frist kann erstreckt
@@ -1960,16 +1992,19 @@ der Veräusserung des dauernd selbstgenutzten Grundstücks. Wird die
 Selbstnutzung des Ersatzgrundstücks innert sechs Jahren seit Erwerb
 aufgegeben, so wird die Grundstückgewinnsteuer nachträglich im Verfahren nach § 177 StG erhoben.
 3
-Wird der Veräusserungserlös nur zum Teil für den Erwerb eines Ersatzgrundstücks verwendet, so wird der Einstandswert verhältnismässig auf das Ersatzgrundstück übertragen und der auf dem ersetzten
-Grundstück erzielte Veräusserungsgewinn anteilmässig in einen
-steueraufgeschobenen und einen steuerbaren Teil im Verhältnis des
-reinvestierten zum nicht reinvestierten Erlös aufgeteilt.
 4
+
 Als Ersatzbeschaffung gilt auch die Ersatzbeschaffung der selbstgenutzten Wohnung im eigenen Mehrfamilienhaus. Der Steueraufschub
 ist anteilmässig zu bewilligen.
 
+12a)
+
+§ 87 Abs. 3 aufgehoben durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
+
 41
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -2047,7 +2082,9 @@ mehrere Grundstückgewinne erzielt worden sind, zunächst mit den in
 diesem Jahr zuerst entstandenen Gewinnen verrechnet.
 
 43
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -2130,7 +2167,9 @@ in der eine Scheidung oder eine Trennung erfolgte, werden den Ehegatten im folge
 § 103 Abs. 1 in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001).
 
 45
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -2170,7 +2209,7 @@ werden.
 2
 Wird die Steuererklärung nicht rechtzeitig eingereicht oder läuft eine
 erstreckte Frist unbenutzt ab, erfolgt eine Mahnung. Pro Mahnung
-wird eine Mahngebühr von 30 Franken erhoben.
+wird eine Mahngebühr von 40 Franken erhoben.
 3
 Wird nach einer zweiten Mahnung die Steuererklärung nicht eingereicht, wird die Steuer von Amtes wegen festgesetzt. An die Kosten
 einer solchen Einschätzung ist eine Einschätzungsgebühr von 100 bis
@@ -2180,8 +2219,8 @@ einer solchen Einschätzung ist eine Einschätzungsgebühr von 100 bis
 
 46
 
-§ 107 Abs. 1 und 2 in der Fassung des RRB vom 12. 10. 2004 (wirksam seit 1. 1.
-2005).
+§ 107 Abs. 1 in der Fassung des RRB vom 12. 10. 2004 (wirksam seit 1. 1. 2005);
+Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
 
 Steuerverordnung
 
@@ -2190,7 +2229,7 @@ Steuerverordnung
 ii. Gebühren für Fristerstreckungen
 
 § 108. Für Gesuche um Erstreckung der Frist für die Abgabe der
-Steuererklärung wird eine Fristerstreckungsgebühr von 30 Franken erhoben.
+Steuererklärung wird eine Fristerstreckungsgebühr von 40 Franken erhoben.14b)
 2
 Das erste Gesuch um Erstreckung der Frist für die Abgabe der Steuererklärung ist gebührenfrei,
 a) bei den auf den allgemeinen Fälligkeitstermin fällig werdenden
@@ -2209,18 +2248,27 @@ Bei Beendigung der Steuerpflicht wegen Sitzverlegung ins Ausland
 haben juristische Personen die Steuererklärung für das laufende Kalenderjahr unverzüglich abzugeben und sämtliche ausstehenden Steuerschulden zu bezahlen, bevor sie beim Handelsregisteramt Löschung
 beantragen.
 d) Steuerformulare und Steuerausweise
-§ 110. Die Steuererklärung und die dazu gehörenden Formulare werden kostenlos abgegeben. Bei Bestellung zusätzlicher Formulare kann
-die Steuerverwaltung nebst den Formularkosten eine Gebühr bis
-30 Franken erheben.
+§ 110.14c) Die Steuererklärung und die dazu gehörenden Formulare
+werden kostenlos abgegeben. Bei Bestellung zusätzlicher Formulare
+kann die Steuerverwaltung nebst den Formularkosten eine Gebühr bis
+40 Franken erheben.
 2
 Für die Ausstellung von Steuerausweisen wird eine Gebühr von
-30 Franken erhoben.
+40 Franken erhoben.
 3. Veranlagungsperiode
 § 111. Die Veranlagung ist von der Steuerverwaltung grundsätzlich
 innert eines Jahres seit Abgabe der vollständig ausgefüllten Steuererklärung vorzunehmen.
 
+14b)
+14c)
+
+§ 108 Abs. 1 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
+§ 110 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
+
 47
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -2315,7 +2363,9 @@ Tarif des für die Besteuerung zuständigen Kantons erheben und sie direkt diese
 17a)
 
 49
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -2411,7 +2461,9 @@ im Sinne von § 76 mittels einer gemäss Weisungen der Steuerverwaltung aufgegli
 § 121, Titel: Siehe Fussnote 16.
 
 51
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -2496,7 +2548,9 @@ Die Kommissionssekretäre und Kommissionssekretärinnen haben in
 den Verhandlungen beratende Stimme.
 
 53
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -2574,7 +2628,9 @@ sie verpflichtet, dem Kanton die Verfahrens- und Anwaltskosten zu
 vergüten.
 
 55
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -2603,12 +2659,12 @@ periodischen Steuern (Grundstückgewinn-, Erbschafts- und Schenkungssteuer) frü
 22)
 
 § 137 Abs. 1: Der Satz für den Zinsausgleich ist wie folgt festgelegt worden:
-– für das Kalenderjahr 2003 bei den natürlichen und juristischen Personen auf
-1,5% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 22. 10. 2002, KtBl 2002 II 1449);
 – für das Kalenderjahr 2004 bei den natürlichen und juristischen Personen auf
 1,5% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 14. 10. 2003, KtBl 2003 II 1465);
 – für das Kalenderjahr 2005 bei den natürlichen und juristischen Personen auf
-1,5% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 19. 10. 2004, KtBl 2004 II 1457).
+1,5% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 19. 10. 2004, KtBl 2004 II 1457);
+– für das Kalenderjahr 2006 bei den natürlichen und juristischen Personen auf
+1% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 18. 10. 2005, KtBl 2005 II 1542).
 23)
 § 138: Abs. 2 in der Fassung des RRB vom 11. 11. 2003 (wirksam seit 31. 12.
 2003); Abs. 3 aufgehoben durch RRB vom 12. 10. 2004 (wirksam seit 1. 1.
@@ -2656,7 +2712,9 @@ Gesuche um Zahlungserleichterungen sind grundsätzlich schriftlich
 und begründet einzureichen.
 
 57
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -2667,17 +2725,16 @@ a) Mahngebühren
 § 144. Wer ohne rechtzeitiges Fristerstreckungsgesuch die Steuern,
 Zinsen, Bussen oder Gebühren nicht auf den vorgeschriebenen Zahlungstermin entrichtet, wird an den Ablauf der Frist erinnert. Diese Erinnerung ist gebührenfrei.
 2
-Bleibt die Zahlungserinnerung ohne Wirkung oder läuft eine erstreckte Frist unbenutzt ab, so wird die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von 30 Franken erhoben.
+Bleibt die Zahlungserinnerung ohne Wirkung oder läuft eine erstreckte Frist unbenutzt ab, so wird die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von 40 Franken erhoben.23a)
 b) Gebühren für Fristerstreckungen
-§ 145. Für Gesuche um Erstreckung der Frist für die Zahlung der
-Steuer wird eine Fristerstreckungsgebühr von 30 Franken erhoben.
+§ 145.24) Für Gesuche um Erstreckung der Frist für die Zahlung der
+Steuer wird eine Fristerstreckungsgebühr von 40 Franken erhoben.
 2
 Das erste Gesuch um Erstreckung der Frist für die Zahlung der
 Steuer ist gebührenfrei:
 a) bei den auf den allgemeinen Fälligkeitstermin fällig werdenden
 periodischen Steuern soweit die Fristerstreckung nicht länger als
 bis zum 31. Dezember des Fälligkeitsjahres beantragt wird;
-24) 24)
 b) bei den auf einen besonderen Fälligkeitstermin fällig werdenden
 periodischen Steuern, bei der Grundstückgewinnsteuer sowie bei
 der Erbschafts- und Schenkungssteuer soweit die Fristerstreckung
@@ -2696,12 +2753,15 @@ Notlage vor bei Einkommens- und Vermögenslosigkeit oder wenn die
 öffentliche Hand für die Lebenshaltungskosten der steuerpflichtigen
 Person und deren Familie aufkommen muss.
 
+23a)
 24)
 
 58
 
-§ 145 Abs. 2 lit. b in der Fassung des RRB vom 23. 10. 2001 (wirksam seit 31. 12.
-2001).
+§ 144 Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
+§ 145: Abs. 1 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1.
+2006); Abs. 2 lit. b in der Fassung des RRB vom 23. 10. 2001 (wirksam seit 31.
+12. 2001).
 
 Steuerverordnung
 
@@ -2734,7 +2794,9 @@ Der Erlassentscheid wird der gesuchstellenden Person schriftlich
 mitgeteilt. Er kann eine kurze Begründung enthalten. Gegen einen Erlassentscheid ist kein Rechtsmittel möglich.
 
 59
-1. 1. 2005 69
+1. 1. 2006
+
+72
 
 640.110
 
@@ -2807,4 +2869,6 @@ Gesetz über die direkten Steuern vom 30. Januar 1990 aufgehoben.
 Titel 9. Teil: Siehe Fussnote 28.
 
 61
-1. 1. 2005 69
+1. 1. 2006
+
+72
