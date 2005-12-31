@@ -1,0 +1,76 @@
+---
+jurisdiction: "FR"
+number: "411.0.5"
+title: "Dekret über die Finanzierung und den Betrieb der Anschlussklassen und der schulinternen Massnahmen"
+lang: "fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/18356/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4293"
+format: "pdf"
+---
+
+411.0.5
+Décret
+du 13 décembre 2005
+
+relatif au fonctionnement et au financement des classes
+relais et des mesures internes aux établissements scolaires
+
+Le Grand Conseil du canton de Fribourg
+Vu le message du Conseil d’Etat du 31 octobre 2005 ;
+Sur la proposition de cette autorité,
+
+Décrète :
+Art. 1
+1
+Les classes relais accueillent des élèves présentant des difficultés de
+comportement et devant être momentanément éloignés de leur école.
+2
+Le programme des classes relais, fondé sur une double approche
+pédagogique et éducative, permet aux élèves de poursuivre les
+apprentissages scolaires, tout en les amenant à conduire un travail de
+réflexion sur eux-mêmes. Une fois qu'ils ont acquis une plus grande
+maîtrise de leurs attitudes et comportements, ils réintègrent la formation
+régulière.
+3
+Les élèves sont épaulés par une équipe pluridisciplinaire engagée au sein
+des classes relais.
+Art. 2
+1 Les frais liés à l’engagement du personnel des classes relais, à la location,
+
+à l’équipement et aux charges de fonctionnement des locaux ainsi qu’aux
+fournitures et activités scolaires font partie des frais répartis entre l’Etat et
+les communes, au sens de l’article 94 de la loi du 23 mai 1985 sur l'école
+enfantine, l'école primaire et l'école du cycle d'orientation (loi scolaire).
+2 Pour les actions conduites en leur sein, les établissements scolaires
+peuvent, en lieu et place d’une décharge d’enseignement, augmenter la
+dotation horaire du personnel socio-éducatif engagé pour eux par les
+communes. Les coûts supplémentaires qui en découlent font partie des
+
+1
+
+411.0.5
+frais répartis entre l’Etat et les communes, au sens de l’article 94 de la loi
+scolaire.
+Art. 3
+L’Etat paie les frais mentionnés à l’article 2 et récupère les montants dus
+par l’ensemble des communes de chaque cercle scolaire.
+Art. 4
+Le personnel des classes relais est engagé par la Direction chargée de
+l'enseignement obligatoire 1) (ci-après : la Direction), aux conditions
+contractuelles du personnel enseignant pour ce qui est du droit aux
+vacances et du délai de résiliation des rapports de service. Il est en outre
+soumis à la législation sur le personnel de l’Etat.
+1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
+
+Art. 5
+Le placement d’un élève dans une classe relais relève de la compétence de
+l’inspection des écoles du cycle d’orientation. La décision est sujette à
+recours, conformément à l’article 113 de la loi scolaire.
+Art. 6
+La surveillance des classes relais est confiée à la Direction, qui l’exerce
+par l’intermédiaire de l’inspection des écoles du cycle d’orientation.
+Art. 7
+Ce décret entre en vigueur le 1er janvier 2006 et expire le 31 août 2008.
+
+2
