@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.340"
 title: "Verordnung über die Ausrichtung von Unterhaltszulagen an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/11685/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/11687/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3005"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Ist das Kind über 16 Jahre alt, erfolgt dieser Nachweis jährlich. Änderungen 
 § 2 Abs. 2 in der Fassung des RRB vom 20. 3. 2001 (wirksam seit 1. 3. 2001, publiziert am 24. 3. 2001).
 
 1
-1. 1. 2005 69
+1. 1. 2006 72
 
 164.340
 
@@ -116,7 +116,7 @@ wirksam.
 Verordnung betreffend die Ausrichtung von Kinderzulagen an die Mitarbeiter des Kantons Basel-Stadt vom 8. März 1971 aufgehoben.
 
 3
-1. 1. 2005 69
+1. 1. 2006 72
 
 164.340
 
@@ -153,25 +153,25 @@ pro Jahr
 Fr. 2040.–
 Fr. 2280.–
 
-Fr. 389.25
+Fr. 394.00
 
-Fr. 4671.–
+Fr. 4'728.00
 
-Fr. 475.75
+Fr. 481.50
 
-Fr. 5709.–
+Fr. 5'778.00
 
-Fr. 509.50
+Fr. 515.50
 
-Fr. 6114.–
+Fr. 6'186.00
 
-Fr. 536.––
+Fr. 542.50
 
-Fr. 6432.–
+Fr. 6'510.00
 
 Fr. 20 400.–
 
 Anhang in der Fassung des RRB vom 13. 11. 2001 (wirksam seit 1. 1. 2002) und
-geändert (betr. Unterhaltszulage) durch RRB vom 4. 1. 2005 (wirksam seit 1. 1.
-2005, publiziert am 8. 1. 2005) sowie (betr. Kinderzulage) durch RRB vom 13. 5.
-2003 (wirksam seit 1. 7. 2003).
+geändert (betr. Unterhaltszulage) durch RRB vom 3. 1. 2006 (wirksam seit 1. 1.
+2006, publiziert am 18. 1. 2006) sowie (betr. Kinderzulage) durch RRB vom
+13. 5. 2003 (wirksam seit 1. 7. 2003).
