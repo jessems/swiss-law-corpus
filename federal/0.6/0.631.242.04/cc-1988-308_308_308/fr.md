@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convention du 20 mai 1987 relative à un régime de transit commun (avec appendices et prot. add.)"
 lang: "fr"
-version: "2005-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20050815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20050815-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 8 octobre 19872
 Instrument de ratification déposé par la Suisse le 28 octobre 1987
 Entrée en vigueur le 1er janvier 1988
 
-(Etat le 1er novembre 2005)
+(Etat le 1er janvier 2006)
 
 La République d’Autriche, la République de Finlande, la République d’Islande,
 le Royaume de Norvège, le Royaume de Suède, la Confédération suisse (ci-après
@@ -709,7 +709,6 @@ Définitions
 Au sens de la présente convention, on entend par:
 (a) «autorités compétentes»:
 l’autorité douanière ou toute autre autorité chargée de l’application de la présente convention;
-
 47
 
 14
@@ -719,8 +718,9 @@ Nouvelle teneur selon l’art. 2 de la D no 1/2000 de la Commission mixte CEE-AE
 les art. 1 de la D no 1/2001 de la Commission mixte CE/AELE du 7 juin 2001
 (RO 2002 3505), de la D no 2/2002 de la Commission mixte CE/AELE du 27 nov. 2002
 (RO 2005 2623), de la D no 4/2005 de la Commission mixte CE/AELE du 15 août 2005
-(RO 2005 4855) et l'art. 1 ch. 1 de la D no 1/2005 de la Commission mixte CE/AELE du
-17 juin 2005 (RO 2005 4859).
+(RO 2005 4855), les art. 1 ch. 1 de la D no 1/2005 de la Commission mixte CE/AELE du
+17 juin 2005 (RO 2005 4859) et de la D no 6/2005 de la Commission mixte CE/AELE du
+4 oct. 2005, en vigueur depuis le 1er janv. 2006 (RO 2007 3859).
 
 Régime de transit commun
 
@@ -818,8 +818,6 @@ destination dans le délai prescrit et en ayant respecté les mesures d’identi
 (c) de fournir aux autorités compétentes chargées du contrôle, à leur demande et
 dans les délais éventuellement fixés, tous documents et informations quel
 qu’en soit le support ainsi que toute assistance nécessaires.
-2. Sans préjudice des obligations du principal obligé visées au par. 1, le transporteur
-ou le destinataire des marchandises qui accepte les marchandises en sachant qu’elles
 
 16
 
@@ -827,6 +825,8 @@ Régime de transit commun
 
 0.631.242.04
 
+2. Sans préjudice des obligations du principal obligé visées au par. 1, le transporteur
+ou le destinataire des marchandises qui accepte les marchandises en sachant qu’elles
 sont placées sous le régime de transit commun est également tenu de présenter les
 marchandises intactes et les documents requis au bureau de destination dans le délai
 prescrit et en ayant respecté les mesures d’identification prises par les autorités compétentes.
@@ -874,18 +874,17 @@ parties contractantes, la caution doit élire domicile ou désigner un mandatair
 chacun de ses Etats membres.
 Les autorités compétentes refusent d’agréer la caution lorsque celle-ci ne leur semble pas assurer d’une manière certaine le paiement dans les délais prévus de toute
 dette susceptible de naître, dans la limite du montant garanti.
-Art. 7
-
-Dispense de garantie
-
-1. Sauf cas à déterminer en tant que de besoin, il n’y a pas lieu de fournir une garantie pour couvrir:
 
 17
 
 0.631.242.04
+Art. 7
 
 Régime général
 
+Dispense de garantie
+
+1. Sauf cas à déterminer en tant que de besoin, il n’y a pas lieu de fournir une garantie pour couvrir:
 (a) les parcours aériens;
 (b) les transports de marchandises sur le Rhin et les voies rhénanes;
 (c) les transports par canalisation;
@@ -924,7 +923,14 @@ Infractions et sanctions
 
 Les pays prennent les dispositions nécessaires pour lutter contre toute infraction ou
 toute irrégularité et les sanctionner efficacement.
+
+18
+
+Régime de transit commun
+
 Art. 11
+
+0.631.242.04
 
 Formalités par des procédés informatiques
 
@@ -932,15 +938,9 @@ Les autorités compétentes peuvent prévoir, aux conditions et selon les modali
 qu’elles déterminent et dans le respect des principes établis par la réglementation
 douanière, que des formalités soient accomplies par des procédés informatiques.
 
-18
-
-Régime de transit commun
-
 Titre II
 Chapitre I
 Art. 12
-
-0.631.242.04
 
 Fonctionnement du régime
 Garantie isolée
@@ -975,20 +975,18 @@ de départ.
 2. Lorsque les dispositions législatives, réglementaires et administratives nationales
 ou les usages le requièrent, chaque pays peut faire souscrire l’acte de cautionnement
 visé au par. 1 sous une forme différente, pour autant qu’il comporte des effets identiques à ceux de l’acte prévu dans le modèle.
+19
+
+0.631.242.04
 Art. 14
+
+Régime général
 
 Modalités de la garantie isolée par titres
 
 1. Dans le cas visé à l’art. 12, par. 3, la garantie isolée doit faire l’objet d’un acte de
 cautionnement conforme au modèle figurant à l’annexe B2 de l’appendice III.
 L’art. 13, par. 2, s’applique mutatis mutandis.
-
-19
-
-0.631.242.04
-
-Régime général
-
 2. Le titre de garantie isolée est établi conformément à l’appendice III. La caution
 indique sur le titre sa date limite d’utilisation qui ne peut être fixée au delà d’un délai
 d’un an à compter de son émission.
@@ -996,6 +994,9 @@ d’un an à compter de son émission.
 l’annexe I.
 A cet effet, la caution fait figurer, en diagonale, sur le ou les titres de garantie isolée
 qu’elle délivre, une des mentions suivantes:
+
+20
+
 –
 
 CS
@@ -1128,17 +1129,21 @@ NO
 
 Begrenset gyldighet
 
-3bis. Lorsque le bureau de garantie échange des informations concernant la garantie
-avec les bureaux de départ par le biais de l’utilisation de technologies de l’information et de réseaux informatiques, la caution lui fournit, selon les modalités décidées par les autorités compétentes, tous les détails requis concernant les titres de
-garantie isolée qu’elle a émis,
-4. Le principal obligé doit remettre au bureau de départ le nombre de titres de
-garantie isolée correspondant au multiple de 7000 euros nécessaire pour couvrir
-20
+–
+
+RO
+
+Validitate limitată
 
 Régime de transit commun
 
 0.631.242.04
 
+3bis. Lorsque le bureau de garantie échange des informations concernant la garantie
+avec les bureaux de départ par le biais de l’utilisation de technologies de l’information et de réseaux informatiques, la caution lui fournit, selon les modalités décidées par les autorités compétentes, tous les détails requis concernant les titres de
+garantie isolée qu’elle a émis,
+4. Le principal obligé doit remettre au bureau de départ le nombre de titres de
+garantie isolée correspondant au multiple de 7000 euros nécessaire pour couvrir
 l’intégralité du montant de la dette susceptible de naître. Ces titres sont conservés
 par le bureau de départ.
 Art. 15
@@ -1186,15 +1191,14 @@ d)
 les conteneurs chargés sur un moyen de transport unique au sens du présent
 article.
 
-2. Un moyen de transport unique peut être utilisé pour le chargement de marchandises auprès de plusieurs bureaux de départ comme pour le déchargement auprès de
-plusieurs bureaux de destination.
-
 21
 
 0.631.242.04
 
 Régime général
 
+2. Un moyen de transport unique peut être utilisé pour le chargement de marchandises auprès de plusieurs bureaux de départ comme pour le déchargement auprès de
+plusieurs bureaux de destination.
 Art. 1748
 1. Les déclarations de transit doivent être déposées au bureau de départ au moyen
 des technologies de traitement des données.
@@ -1221,10 +1225,6 @@ formes correspondant à l’un des modèles figurant à l’appendice III et con
 (a) lorsque le système informatique des autorités compétentes ne fonctionne
 pas;
 (b) lorsque l’application du principal obligé ne fonctionne pas;
-2. L’utilisation de la déclaration de transit par écrit visée au par. 1, point b) doit être
-soumise à l’approbation des autorités compétentes.
-3. Les dispositions du par. 1 s’appliquent également:
-(a) lorsqu’une Partie contractante le décide;
 
 48
 
@@ -1232,7 +1232,7 @@ soumise à l’approbation des autorités compétentes.
 
 22
 
-Voir aussi l'art. 2 ch. 2 et 3 de la de la D no 4/2005 de la Commission mixte CE/AELE
+Voir aussi l’art. 2 ch. 2 et 3 de la de la D no 4/2005 de la Commission mixte CE/AELE
 (RO 2005 4855):
 2. Toutefois, les autorités compétentes peuvent continuer d’accepter les déclarations de
 transit par écrit jusqu’au 31 décembre 2006 au plus tard.
@@ -1240,12 +1240,16 @@ transit par écrit jusqu’au 31 décembre 2006 au plus tard.
 écrit après le 1er juillet 2005, la décision est communiquée au préalable, par écrit, à la
 Commission. Dans ce cas, les autorités compétentes des pays concernés s’assurent que les
 données de transit sont échangées entre les autorités compétentes au moyen de technologies de l’information et de réseaux informatiques.
-Voir la note de l'art. 17.
+Voir la note de l’art. 17.
 
 Régime de transit commun
 
 0.631.242.04
 
+2. L’utilisation de la déclaration de transit par écrit visée au par. 1, point b) doit être
+soumise à l’approbation des autorités compétentes.
+3. Les dispositions du par. 1 s’appliquent également:
+(a) lorsqu’une Partie contractante le décide;
 (b) lorsque les marchandises sont transportées par des voyageurs qui n’ont pas
 un accès direct au système informatique douanier et n’ont ainsi aucun moyen
 de déposer la déclaration de transit en utilisant la technique de traitement des
@@ -1279,7 +1283,12 @@ b)
 soit par des listes de chargement portant respectivement les sigles «T1»,
 «T2» ou «T2F».
 
+23
+
+0.631.242.04
 Art. 20
+
+Régime général
 
 Procédure T1 par défaut
 
@@ -1287,13 +1296,7 @@ Dans le cas où le sigle «T1», «T2» ou «T2F» n’a pas été apposé dans 
 droite de la case no 1 de la déclaration de transit ou lorsque, dans le cas d’envois
 comprenant à la fois des marchandises circulant sous la procédure T1 et des marchandises circulant sous la procédure T2, les dispositions de l’art. 19 n’ont pas été
 respectées, les marchandises sont réputées circuler sous la procédure T1.
-
-23
-
-0.631.242.04
 Art. 21
-
-Régime général
 
 Signature de la déclaration de transit et engagement du principal
 obligé
@@ -1340,6 +1343,13 @@ Acceptation et enregistrement de la déclaration de transit
 
 La déclaration de transit est acceptée et enregistrée par le bureau de départ pour
 autant:
+
+24
+
+Régime de transit commun
+
+0.631.242.04
+
 a)
 
 qu’elle comporte toutes les énonciations nécessaires à l’application de la
@@ -1352,17 +1362,10 @@ et
 
 c)
 
-24
+Art. 25
 
 que les marchandises auxquelles elle se rapporte soient présentées en
 douane.
-
-Régime de transit commun
-
-Art. 25
-
-0.631.242.04
-
 Rectification de la déclaration de transit
 
 1. Le principal obligé est autorisé, à sa demande, à rectifier une ou plusieurs des
@@ -1411,17 +1414,16 @@ b)
 
 à l’examen des marchandises accompagné d’un éventuel prélèvement
 d’échantillons en vue de leur analyse ou d’un contrôle approfondi.
+25
+
+0.631.242.04
+
+Régime général
 
 2. Les marchandises sont examinées dans les lieux et aux heures prévus à cet effet.
 Toutefois, les autorités compétentes peuvent, à la demande et aux frais du principal
 obligé, procéder à l’examen des marchandises dans d’autres lieux ou à d’autres heures.
-
-25
-
-0.631.242.04
 Art. 28
-
-Régime général
 
 Mesures d’identification
 
@@ -1443,9 +1445,10 @@ permettre une reconnaissance facile de leur quantité et de leur nature.
 En cas d’application de l’art. 11, par. 4, de la convention, le bureau de départ indique
 dans la case «D. Contrôle par le bureau de départ» de la déclaration de transit, au
 regard de la rubrique relative aux «Scellés apposés», une des mentions suivantes:
-–
 
 26
+
+–
 
 CS
 
@@ -1523,6 +1526,8 @@ NL
 
 Vrijstelling
 
+Régime de transit commun
+
 –
 
 PL
@@ -1540,8 +1545,6 @@ Dispensa
 SL
 
 Opustitev
-
-Régime de transit commun
 
 –
 
@@ -1578,6 +1581,12 @@ Undanþegið
 NO
 
 Fritak
+
+–
+
+RO
+
+Dispensa
 
 Art. 29
 
@@ -1801,17 +1810,17 @@ SK
 
 Alternatívny dôkaz
 
-29
-
-0.631.242.04
-
-Régime général
-
 –
 
 FI
 
 Vaihtoehtoinen todiste
+
+29
+
+0.631.242.04
+
+Régime général
 
 –
 
@@ -1836,6 +1845,12 @@ IS
 NO
 
 Alternativt bevis
+
+–
+
+RO
+
+Probă alternativă
 
 4. L’opération de transit peut être terminée dans un bureau autre que celui prévu
 dans la déclaration de transit. Ce bureau devient alors le bureau de destination.
@@ -1946,17 +1961,17 @@ PT
 
 Diferenças: mercadorias apresentadas na estãncia …… (nome e país)
 
+Régime de transit commun
+
+0.631.242.04
+
 –
 
 SL
 
 Razlike: urad, pri katerem je bilo blago predloženo … (naziv in
-
-Régime de transit commun
-
-0.631.242.04
-
 država)
+
 –
 
 SK
@@ -1995,6 +2010,12 @@ og land)
 NO
 
 Forskjell: det tollsted hvor varene ble fremlagt …… (navn og land)
+
+–
+
+RO
+
+Diferenţe: mărfuri prezentate la biroul vamal …… (nume şi ţara)
 
 5. Dans le cas visé au par. 4, deuxième alinéa, si la déclaration de transit porte l’une
 des mentions suivantes, le nouveau bureau de destination doit garder la marchandise
@@ -2066,6 +2087,12 @@ LT
 
 Išvežimui iš ................. taikomi apribojimai arba mokesčiai, nustatytiReglamentu/Direktyva/Sprendimu Nr.…,
 
+31
+
+0.631.242.04
+
+Régime général
+
 –
 
 HU
@@ -2078,14 +2105,8 @@ korlátozás vagy teher megfizetésének kötelezettsége alá esik
 MT
 
 Ħruġ mill-................... suġġett għall-restrizzjonijiet jew ħlasijiet taħt
-
-31
-
-0.631.242.04
-
-Régime général
-
 Regola/Direttiva/Deċiżjoni Nru…
+
 –
 
 NL
@@ -2154,6 +2175,12 @@ NO
 
 Utførsel fra …………. underlagt restriksjoner eller avgifter i henhold til forordning/direktiv/vedtak nr. …";
 
+–
+
+RO
+
+Ieşire din …… supusă restricţiilor sau impozitelor prin Reglementarea/Directiva/Decizia nr ……
+
 6. L’indication du nom de la Partie contractante de la présente convention et le
 numéro de l’acte légal en question doivent être insérés dans la phrase du par. 5, dans
 la langue de la déclaration.
@@ -2169,21 +2196,20 @@ bas du verso de l’exemplaire no 5 de la déclaration de transit.
 dehors du cadre réservé au bureau de destination, d’autres indications relatives à
 l’envoi. Le récépissé ne peut servir de preuve de la fin du régime au sens du par. 2
 de l’art. 39.
+32
+
+Régime de transit commun
+
 Art. 36
+
+0.631.242.04
 
 Renvoi de l’exemplaire no 5
 
 Les autorités compétentes du pays de destination renvoient l’exemplaire no 5 de la
 déclaration de transit aux autorités compétentes du pays de départ sans tarder et dans
 un délai maximal d’un mois à compter de la fin du régime.
-
-32
-
-Régime de transit commun
-
 Art. 37
-
-0.631.242.04
 
 Bureau centralisateur
 
@@ -2222,16 +2248,16 @@ de l’art. 72, auprès du destinataire agréé.
 principal obligé produit, à la satisfaction des autorités compétentes, un document
 douanier de placement sous une destination douanière dans un pays tiers ou sa copie
 ou photocopie, comportant l’identification des marchandises en cause. La copie ou
-photocopie doit être certifiée conforme, soit par l’organisme qui a visé le document
-original, soit par les services officiels du pays tiers concerné, soit par les services
-officiels d’un des pays.
-
 33
 
 0.631.242.04
-Art. 40
 
 Régime général
+
+photocopie doit être certifiée conforme, soit par l’organisme qui a visé le document
+original, soit par les services officiels du pays tiers concerné, soit par les services
+officiels d’un des pays.
+Art. 40
 
 Procédure de recherche
 
@@ -2278,10 +2304,6 @@ Contrôle a posteriori
 des annotations et empreintes des cachets apposées. Ces contrôles sont effectués en
 cas de doute ou de soupçon de fraude. Ils peuvent également être effectués sur la
 base d’une analyse des risques ou par sondage.
-2. Un contrôle a posteriori peut également porter sur des documents, formulaires,
-autorisations ou données en relation avec le régime de transit commun.
-3. Les autorités compétentes qui reçoivent une demande de contrôle a posteriori y
-répondent sans tarder.
 
 34
 
@@ -2289,6 +2311,10 @@ Régime de transit commun
 
 0.631.242.04
 
+2. Un contrôle a posteriori peut également porter sur des documents, formulaires,
+autorisations ou données en relation avec le régime de transit commun.
+3. Les autorités compétentes qui reçoivent une demande de contrôle a posteriori y
+répondent sans tarder.
 4. Lorsque les autorités compétentes du pays de départ demandent le contrôle a
 posteriori de l’exemplaire no 5 d’une déclaration de transit en cas de doute ou de
 soupçon de fraude, les conditions de l’art. 38, par. 2, ne sont pas considérées comme
@@ -2319,17 +2345,16 @@ source des données, ainsi que de protection des données contre la destruction 
 2. Outre les besoins de sécurité présentés au par. 1, les autorités compétentes définissent et maintiennent des modalités de sécurité appropriées concernant le fonctionnement efficace, fiable et sûr du système complet de transit.
 3. Pour garantir le niveau de sécurité susmentionné, chaque introduction, modification et effacement de données est enregistré avec l’indication de la finalité de ce
 traitement, de son moment précis et de la personne qui procède au traitement. En
-outre, la donnée originelle ou toute donnée qui a fait l’objet de ce traitement est conservée pendant une période de trois années civiles au moins à partir de la fin de
-l’année à laquelle cette donnée se rapporte ou pendant une période plus longue si
-cela est prévu par d’autres dispositions.
-4. Les autorités compétentes contrôlent périodiquement la sécurité.
-
-35
+outre, la donnée originelle ou toute donnée qui a fait l’objet de ce traitement est con35
 
 0.631.242.04
 
 Régime général
 
+servée pendant une période de trois années civiles au moins à partir de la fin de
+l’année à laquelle cette donnée se rapporte ou pendant une période plus longue si
+cela est prévu par d’autres dispositions.
+4. Les autorités compétentes contrôlent périodiquement la sécurité.
 5. Les autorités compétentes concernées s’informent mutuellement de tout soupçon
 de violation de la sécurité.
 Art. 44
@@ -2373,17 +2398,16 @@ Avis de passage de frontière
 Le bureau de passage enregistre le passage dont il a été prévenu par l’envoi d’un
 message avis anticipé de passage par le bureau de départ. Le contrôle éventuel des
 marchandises est effectué sur la base de ce message. Le bureau de départ est informé
-du passage de la frontière au moyen du message ‹avis de passage de frontière›. Ce
-message est conforme à la structure et aux caractéristiques définies d’un commun
-accord par les parties contractantes.
-
 36
 
 Régime de transit commun
 
-Art. 46
-
 0.631.242.04
+
+du passage de la frontière au moyen du message ‹avis de passage de frontière›. Ce
+message est conforme à la structure et aux caractéristiques définies d’un commun
+accord par les parties contractantes.
+Art. 46
 
 Avis d’arrivée et contrôle des résultats
 
@@ -2445,17 +2469,16 @@ conteneurs,
 h)
 
 l’application d’autres procédures simplifiées fondées sur l’art. 6 de la convention.
-
-2. Sauf dispositions contraires dans le présent appendice ou dans l’autorisation,
-lorsque les simplifications visées au par. 1, points (a), (b) et (g), sont accordées, elles
-sont applicables dans tous les pays. Lorsque les simplifications visées aux points (c),
-(d) et (e) sont accordées, elles ne sont applicables qu’aux opérations de transit com37
+37
 
 0.631.242.04
 
 Régime général
 
-mun commençant dans le pays où l’autorisation a été accordée. Lorsque la simplification visée au point (f) est accordée, elle n’est applicable que dans le pays où
+2. Sauf dispositions contraires dans le présent appendice ou dans l’autorisation,
+lorsque les simplifications visées au par. 1, points (a), (b) et (g), sont accordées, elles
+sont applicables dans tous les pays. Lorsque les simplifications visées aux points (c),
+(d) et (e) sont accordées, elles ne sont applicables qu’aux opérations de transit commun commençant dans le pays où l’autorisation a été accordée. Lorsque la simplification visée au point (f) est accordée, elle n’est applicable que dans le pays où
 l’autorisation a été accordée.
 Art. 49
 
@@ -2507,6 +2530,9 @@ Responsabilité du demandeur
 La personne qui sollicite l’utilisation des simplifications est responsable, en vertu
 des dispositions en vigueur dans les parties contractantes et sans préjudice de
 l’application éventuelle de dispositions pénales,
+
+38
+
 a)
 
 de l’exactitude des informations fournies;
@@ -2515,19 +2541,16 @@ b)
 
 de l’authenticité des documents joints.
 
+Régime de transit commun
+
 Art. 52
+
+0.631.242.04
 
 Autorités compétentes
 
 1. La demande est déposée auprès des autorités compétentes du pays dans lequel le
 demandeur est établi.
-
-38
-
-Régime de transit commun
-
-0.631.242.04
-
 2. L’autorisation est délivrée ou la demande est rejetée conformément aux dispositions en vigueur dans les parties contractantes.
 3. La décision comportant le rejet de la demande est établie par écrit. Elle doit être
 motivée.
@@ -2571,7 +2594,13 @@ est communiquée au titulaire de l’autorisation.
 légitimes du destinataire de la décision l’exigent, les autorités compétentes peuvent
 reporter cette prise d’effet à une date ultérieure. La date d’effet est indiquée sur la
 décision.
+
+39
+
+0.631.242.04
 Art. 55
+
+Régime général
 
 Conservation des dossiers par les autorités compétentes
 
@@ -2579,12 +2608,6 @@ Conservation des dossiers par les autorités compétentes
 jointes ainsi qu’une copie des autorisations délivrées.
 2. Lorsqu’une demande est rejetée ou qu’une autorisation est révoquée, la demande
 et, selon le cas, la décision de rejet de la demande ou de révocation et les différentes
-39
-
-0.631.242.04
-
-Régime général
-
 pièces qui leur sont jointes sont conservées pendant une durée d’au moins trois ans à
 compter de la fin de l’année civile au cours de laquelle la demande a été rejetée ou
 l’autorisation a été révoquée.
@@ -2610,13 +2633,12 @@ a)
 
 sur la base des données relatives aux marchandises transportées dans le passé et d’une estimation du volume des opérations de transit commun à effectuer, résultant notamment de la documentation commerciale et comptable de
 l’intéressé,
+et
 
 b)
 
 en tenant compte des taux les plus élevés afférents aux marchandises dans le
 pays du bureau de garantie.
-
-et
 
 3. Le bureau de garantie procède à un examen annuel du montant de référence,
 notamment en fonction des renseignements obtenus auprès du ou des bureaux de
@@ -2624,7 +2646,14 @@ départ et, le cas échéant, réajuste ce montant.
 4. Le principal obligé s’assure que les montants engagés, compte tenu des opérations pour lesquelles le régime n’a pas pris fin, n’excèdent pas le montant de référence.
 Lorsque le montant de référence s’avère insuffisant pour couvrir ses opérations de
 transit commun, le principal obligé est tenu de le signaler au bureau de garantie.
+
+40
+
+Régime de transit commun
+
 Art. 57
+
+0.631.242.04
 
 Montant de la garantie globale et dispense de garantie
 
@@ -2634,12 +2663,6 @@ Montant de la garantie globale et dispense de garantie
 d’une situation financière saine et qu’elles observent les normes de fiabilité décrites
 aux par. 3 et 4 peuvent être autorisées à fournir une garantie globale d’un montant
 réduit ou à bénéficier d’une dispense de garantie.
-40
-
-Régime de transit commun
-
-0.631.242.04
-
 3. Le montant de la garantie globale peut être réduit:
 a)
 
@@ -2682,6 +2705,13 @@ la maîtrise du transport et qu’il jouit d’une bonne capacité financière, 
 
 3. Pour l’application des par. 1 et 2, les pays tiennent compte des dispositions de
 l’annexe III.
+
+41
+
+0.631.242.04
+
+Régime général
+
 4. La dispense de garantie n’est pas applicable aux opérations de transit commun
 portant sur les marchandises visées à l’annexe I.
 5. En tenant compte des principes qui gouvernent l’octroi de la garantie globale et la
@@ -2689,12 +2719,6 @@ réduction du montant de la garantie, le recours à la garantie globale d’un m
 réduit peut être interdit temporairement, par mesure d’exception, dans des circonstances particulières.
 6. En tenant compte des principes qui gouvernent l’octroi de la garantie globale et la
 réduction du montant de la garantie, le recours à la garantie globale peut être interdit
-41
-
-0.631.242.04
-
-Régime général
-
 temporairement pour les marchandises qui ont fait l’objet, dans le cadre de la garantie globale, de fraudes avérées en grande quantité.
 7. Les conditions d’application des par. 5 et 6 sont décrites en annexe IV.
 Art. 59
@@ -2729,19 +2753,20 @@ Révocation et résiliation
 ou de dispense de garantie par les autorités compétentes ou de la révocation de la
 décision par laquelle le bureau de garantie a accepté l’engagement de la caution ou
 de la résiliation de son engagement par la caution, les certificats émis antérieurement
+
+42
+
+Régime de transit commun
+
+0.631.242.04
+
 ne peuvent plus être utilisés pour le placement de marchandises sous le régime de
 transit commun et doivent être restitués sans délai au bureau de garantie par le principal obligé.
 3. Chaque pays communique à la Commission les éléments d’identification des certificats en cours de validité qui n’ont pas été restitués. La Commission en informe
 les autres pays.
 4. Le par. 3 est également applicable aux certificats qui ont été déclarés volés, perdus ou falsifiés.
 
-42
-
-Régime de transit commun
-
 Chapitre III
-
-0.631.242.04
 
 Listes de chargement spéciales
 
@@ -2775,7 +2800,13 @@ autorisées à faire usage de listes d’un modèle spécial, peuvent être auto
 seule espèce de marchandises, dans la mesure où cette facilité est rendue nécessaire
 compte tenu des programmes informatiques des entreprises concernées.
 
+43
+
+0.631.242.04
+
 Chapitre IV
+
+Régime général
 
 Utilisation de scellés d’un modèle spécial
 
@@ -2789,13 +2820,7 @@ la déclaration de transit, en regard de la rubrique «Scellés apposés», la n
 nombre et les marques des scellés apposés.
 Il appose les scellés au plus tard lors de la mainlevée de la marchandise.
 
-43
-
-0.631.242.04
-
 Chapitre V
-
-Régime général
 
 Dispense d’itinéraire contraignant
 
@@ -2908,6 +2933,8 @@ SK
 
 Oslobodenie od predpísanej trasy
 
+Régime de transit commun
+
 –
 
 FI
@@ -2938,7 +2965,11 @@ NO
 
 Fritak for bindende reiserute
 
-Régime de transit commun
+–
+
+RO
+
+Dispensa de la itinerariul obligatoriu
 
 Chapitre VI
 Art. 65
@@ -2989,7 +3020,12 @@ a)
 munie au préalable de l’empreinte du cachet du bureau de départ et de la
 signature d’un fonctionnaire dudit bureau ou
 
+45
+
+0.631.242.04
 b)
+
+Régime général
 
 revêtue par l’expéditeur agréé de l’empreinte d’un cachet spécial en métal
 admis par les autorités compétentes et conforme au modèle figurant à
@@ -3000,13 +3036,7 @@ l’expédition des marchandises et d’attribuer à la déclaration de transit 
 conformément aux règles prévues à cet effet dans l’autorisation.
 2. Les autorités compétentes peuvent prescrire l’utilisation de formulaires revêtus
 d’un signe distinctif destiné à les individualiser.
-
-45
-
-0.631.242.04
 Art. 68
-
-Régime général
 
 Mesures de garde du cachet
 
@@ -3086,6 +3116,8 @@ LV
 
 Atzītais nosūtītājs
 
+Régime de transit commun
+
 –
 
 LT
@@ -3134,8 +3166,6 @@ SK
 
 Schválený odosielateľ
 
-Régime de transit commun
-
 –
 
 FI
@@ -3159,6 +3189,12 @@ Authorised consignor
 IS
 
 Viðurkenndur sendandi
+
+–
+
+RO
+
+Expeditor agreat
 
 –
 
@@ -3210,6 +3246,11 @@ Freistellung von der Unterschriftsleistung
 ET
 
 Allkirjanõudest loobutud
+47
+
+0.631.242.04
+
+Régime général
 
 –
 
@@ -3264,11 +3305,6 @@ Firma mhux meħtieġa
 NL
 
 Van ondertekening vrijgesteld
-47
-
-0.631.242.04
-
-Régime général
 
 –
 
@@ -3324,6 +3360,12 @@ NO
 
 Fritatt for underskrift
 
+–
+
+RO
+
+Dispensa de semnătură
+
 Art. 71
 
 Expéditeur agréé en cas d’application des dispositions du Chap. VII
@@ -3336,8 +3378,14 @@ la mainlevée prévue des marchandises.
 3. L’autorisation détermine notamment le délai dans lequel l’expéditeur agréé présente une déclaration de transit afin que les autorités compétentes puissent procéder
 éventuellement à un contrôle avant la mainlevée prévue des marchandises.
 
+48
+
+Régime de transit commun
+
 Chapitre VII
 Art. 72
+
+0.631.242.04
 
 Statut de destinataire agréé
 Destinataire agréé
@@ -3350,14 +3398,7 @@ ont accompagné l’envoi ainsi que les marchandises intactes sont remis au dest
 d’identification prises ayant été respectées.
 3. Pour chaque envoi qui lui est remis dans les conditions prévues au par. 2, le destinataire agréé délivre, à la demande du transporteur, le récépissé visé à l’art. 35, qui
 s’applique mutatis mutandis.
-
-48
-
-Régime de transit commun
-
 Art. 73
-
-0.631.242.04
 
 Contenu de l’autorisation
 
@@ -3399,6 +3440,12 @@ d’envoyer sans tarder au bureau de destination les exemplaires nos 4 et 5 de
 la déclaration de transit qui ont accompagné les marchandises en signalant,
 sauf si ces informations sont communiquées à l’aide de procédés informatiques, la date de l’arrivée ainsi que l’état des scellés éventuellement apposés.
 
+49
+
+0.631.242.04
+
+Régime général
+
 2. Le bureau de destination appose sur les exemplaires no 4 et 5 de la déclaration de
 transit les annotations prévues à l’art. 34.
 Art. 74bis
@@ -3414,12 +3461,6 @@ utilisant des procédés informatiques.
 3. L’autorisation indique notamment selon quelles modalités et dans quel délai le
 destinataire agréé reçoit du bureau de destination les données du message ‹avis
 anticipé d’arrivée› aux fins de l’application, mutatis mutandis, de l’art. 47.
-
-49
-
-0.631.242.04
-
-Régime général
 
 Chapitre VIII
 Procédures simplifiées propres aux marchandises transportées par
@@ -3452,6 +3493,13 @@ Principal obligé
 
 1. La société des chemins de fer qui accepte au transport la marchandise accompagnée d’une lettre de voiture CIM valant déclaration de transit commun devient, pour
 cette opération, le principal obligé.
+
+50
+
+Régime de transit commun
+
+0.631.242.04
+
 2. La société des chemins de fer du pays à travers le territoire duquel le transport
 pénètre dans les parties contractantes devient le principal obligé pour les opérations
 relatives à des marchandises acceptées au transport par les chemins de fer d’un pays
@@ -3473,12 +3521,6 @@ Art. 80
 Modification du contrat de transport
 
 En cas de modification du contrat de transport ayant pour effet de faire terminer:
-50
-
-Régime de transit commun
-
-0.631.242.04
-
 –
 
 à l’intérieur d’une partie contractante un transport qui devait se terminer à
@@ -3507,6 +3549,13 @@ présentée au bureau de départ.
 emprunt du territoire d’un ou de plusieurs pays de l’AELE, le bureau de départ
 appose, de façon apparente, dans la case réservée à la douane des exemplaires no 1,
 no 2 et no 3 de la lettre de voiture CIM:
+
+51
+
+0.631.242.04
+
+Régime général
+
 –
 
 le sigle «T1», si les marchandises circulent sous la procédure T1,
@@ -3531,13 +3580,6 @@ la gare de départ jusqu’à la gare de destination, sous la procédure T2 sans
 lieu de présenter au bureau de départ la lettre de voiture CIM relative à ces marchandises.
 S’agissant des marchandises circulant d’un point à un autre de la Communauté avec
 emprunt d’un ou de plusieurs pays de l’AELE, il n’y a pas lieu d’apposer les étiquettes visées à l’art. 79.
-
-51
-
-0.631.242.04
-
-Régime général
-
 5. Les marchandises dont le transport débute dans un pays de l’AELE sont considérées comme circulant sous la procédure T1. Toutefois, si les marchandises doivent
 circuler sous la procédure T2, conformément aux dispositions de l’art. 2, par. 3,
 point b), de la convention, le bureau de départ indique sur l’exemplaire 3 de la lettre
@@ -3557,7 +3599,14 @@ rôle de bureau de destination. En ce qui concerne les marchandises qui circulen
 d’un point à un autre de la Communauté, avec emprunt du territoire d’un ou de
 plusieurs pays de l’AELE, dans les conditions visées au par. 4, aucune formalité
 n’est à accomplir au bureau de destination.
+
+52
+
+Régime de transit commun
+
 Art. 82
+
+0.631.242.04
 
 Mesures d’identification
 
@@ -3579,13 +3628,6 @@ Art. 84
 Transports à destination de pays tiers
 
 1. Lorsqu’un transport débute à l’intérieur des parties contractantes et doit se terminer à l’extérieur de ces dernières, les dispositions des art. 81 et 82 sont applicables.
-
-52
-
-Régime de transit commun
-
-0.631.242.04
-
 2. Le bureau de douane auquel ressortit la gare frontière par laquelle le transport
 quitte le territoire des parties contractantes assume le rôle de bureau de destination.
 3. Aucune formalité n’est à accomplir au bureau de destination.
@@ -3607,7 +3649,13 @@ Transports traversant le territoire des parties contractantes
 1. Lorsqu’un transport débute et doit se terminer à l’extérieur des parties contractantes, les bureaux de douane assumant le rôle de bureau de départ et celui de bureau
 de destination sont ceux visés respectivement à l’art. 85, par. 1, et à l’art. 84, par. 2.
 2. Aucune formalité n’est à accomplir aux bureaux de départ et de destination.
+
+53
+
+0.631.242.04
 Art. 87
+
+Régime général
 
 Statut douanier des marchandises
 
@@ -3629,13 +3677,6 @@ du présent appendice, «bulletin de remise TR». Lesdits transports comprennent
 cas échéant, l’acheminement de ces envois, par les entreprises de transport, au
 moyen d’autres modes de transport que le chemin de fer, dans le pays d’expédition
 jusqu’à la gare de départ située dans ce pays et dans le pays de destination depuis la
-
-53
-
-0.631.242.04
-
-Régime général
-
 gare destinataire située dans ce pays, ainsi que le transport maritime qui serait effectué au cours du trajet entre ces deux gares.
 Art. 89
 
@@ -3672,6 +3713,13 @@ soit d’au moins 7 mètres carrés;
 
 3. «bulletin de remise TR», le document matérialisant le contrat de transport par
 lequel l’entreprise de transport fait acheminer, au départ d’un expéditeur et à destination d’un réceptionnaire, un ou plusieurs grands conteneurs en trafic international.
+
+54
+
+Régime de transit commun
+
+0.631.242.04
+
 Le bulletin de remise TR est muni, dans le coin supérieur droit, d’un numéro de série
 permettant son identification. Ce numéro est composé de huit chiffres précédés des
 lettres TR.
@@ -3688,13 +3736,6 @@ gare de départ;
 no 6: exemplaire pour l’expéditeur.
 Chaque exemplaire du bulletin de remise TR, à l’exception de l’exemplaire no 3A,
 est bordé sur le côté droit d’une bande verte dont la largeur est d’environ 4 centimètres;
-
-54
-
-Régime de transit commun
-
-0.631.242.04
-
 4. «relevé des grands conteneurs», ci-après dénommé «relevé», le document joint à
 un bulletin de remise TR dont il fait partie intégrante et qui est destiné à couvrir
 l’expédition de plusieurs grands conteneurs d’une même gare de départ vers une
@@ -3719,6 +3760,13 @@ Contrôle des écritures – Informations à fournir
 ses représentants nationaux, à la disposition des autorités compétentes dans son ou
 ses centres comptables ou dans ceux de son ou de ses représentants nationaux, les
 écritures desdits centres afin qu’un contrôle puisse y être exercé.
+
+55
+
+0.631.242.04
+
+Régime général
+
 2. A la demande des autorités compétentes, l’entreprise de transport ou son ou ses
 représentants nationaux leur communiquent, dans les meilleurs délais, tous les
 documents, écritures comptables ou renseignements relatifs aux expéditions effectuées ou en cours et dont ces autorités estimeraient devoir prendre connaissance.
@@ -3744,12 +3792,7 @@ un pays, la société des chemins de fer de ce pays devient le principal obligé
 2. Pour les transports visés à l’art. 88 et acceptés par l’entreprise de transport dans
 un pays tiers, la société des chemins de fer du pays à travers le territoire duquel le
 transport pénètre sur le territoire des parties contractantes devient le principal obligé.
-55
-
-0.631.242.04
 Art. 93
-
-Régime général
 
 Formalités douanières au cours d’un transport autre que ferroviaire
 
@@ -3773,10 +3816,16 @@ Modification du contrat de transport
 En cas de modification du contrat de transport, ayant pour effet de faire terminer:
 –
 
+56
+
 à l’intérieur d’une partie contractante un transport qui devait se terminer à
 l’extérieur de ladite partie contractante,
 
+Régime de transit commun
+
 –
+
+0.631.242.04
 
 à l’extérieur d’une partie contractante un transport qui devait se terminer à
 l’intérieur de ladite partie contractante,
@@ -3801,15 +3850,9 @@ appose, de façon apparente dans la case réservée à la douane des exemplaires
 no 2, no 3A et no 3B du bulletin de remise TR:
 –
 
-56
-
 le sigle «T1», si les marchandises circulent sous la procédure T 1,
 
-Régime de transit commun
-
 –
-
-0.631.242.04
 
 le sigle «T2» ou «T2F», selon le cas, si les marchandises circulent sous la
 procédure T2 dans les cas où, conformément aux dispositions communautaires, l’apposition de ce sigle est obligatoire.
@@ -3832,7 +3875,13 @@ l’AELE, il n’y a pas lieu d’apposer les étiquettes visées à l’art. 94
 5. Les marchandises dont le transport débute dans un pays de l’AELE sont considérées comme circulant sous la procédure T1. Toutefois, si elles doivent circuler sous
 la procédure T2 conformément aux dispositions de l’art. 2, par. 3, point b), de la
 convention, le bureau de départ indique sur l’exemplaire n°3A du bulletin de remise
-TR que les marchandises auxquelles ce document se rapporte circulent sous la procédure T2; à cette fin, il appose dans la case réservée à la douane de l’exemplaire
+TR que les marchandises auxquelles ce document se rapporte circulent sous la pro57
+
+0.631.242.04
+
+Régime général
+
+cédure T2; à cette fin, il appose dans la case réservée à la douane de l’exemplaire
 no 3A du bulletin de remise TR le sigle «T2» ou «T2F», selon le cas, ainsi que le
 visa du bureau de départ et la signature du fonctionnaire compétent. Dans le cas des
 marchandises circulant sous la procédure T1, le sigle «T1» ne doit pas être apposé
@@ -3850,13 +3899,6 @@ no 3B du bulletin de remise TR, du ou des numéro(s) d’ordre du (ou des) relev
 grands conteneurs. Le sigle «T1» est apposé en regard du (ou des) numéro(s) d’ordre
 du (ou des) relevés auxquels il(s) se rapporte(nt).
 8. Tous les exemplaires du bulletin de remise TR sont restitués à l’intéressé.
-
-57
-
-0.631.242.04
-
-Régime général
-
 9. Chaque pays de l’AELE a la faculté de prévoir que les marchandises circulant
 sous la procédure T1 peuvent être transportées sous la procédure T1 sans exiger la
 présentation du bulletin de remise TR au bureau de départ.
@@ -3874,7 +3916,14 @@ L’identification des marchandises se fait selon les dispositions de l’art. 1
 sociétés des chemins de fer. En cas d’apposition de scellés, ceux-ci sont mentionnés
 dans la case réservée à la douane des exemplaires no 3A et no 3B du bulletin de
 remise TR.
+
+58
+
+Régime de transit commun
+
 Art. 98
+
+0.631.242.04
 
 Utilisation des différents exemplaires du bulletin de remise TR
 
@@ -3896,14 +3945,7 @@ l’art. 96, par. 1 à 9, et de l’art. 97 sont applicables.
 2. Le bureau de douane auquel ressortit la gare frontière par laquelle le transport
 quitte le territoire des parties contractantes assume le rôle de bureau de destination.
 3. Aucune formalité n’est à accomplir au bureau de destination.
-
-58
-
-Régime de transit commun
-
 Art. 100
-
-0.631.242.04
 
 Transports en provenance de pays tiers
 
@@ -3922,7 +3964,13 @@ Transports traversant le territoire des parties contractantes
 celui de bureau de destination sont ceux visés respectivement à l’art. 100, par. 1, et à
 l’art. 99, par. 2.
 2. Aucune formalité n’est à accomplir aux bureaux de départ et de destination.
+
+59
+
+0.631.242.04
 Art. 102
+
+Régime général
 
 Statut douanier des marchandises
 
@@ -3948,13 +3996,6 @@ portant à la fois sur des marchandises circulant sous la procédure T1 et sur d
 être établies; pour les transports au moyen de grands conteneurs sous le couvert de
 bulletins de remise TR, ces listes de chargement distinctes doivent être établies pour
 chacun des grands conteneurs renfermant à la fois les deux catégories de marchandises.
-
-59
-
-0.631.242.04
-
-Régime général
-
 Les numéros d’ordre des listes de chargement se rapportant à chacune des deux
 catégories de marchandises doivent être indiqués dans la case réservée à la désignation des marchandises, selon le cas, de la lettre de voiture CIM ou du bulletin de
 remise TR.
@@ -3968,6 +4009,12 @@ Champ d’application des procédures normales et des procédures
 simplifiées – transport combiné rail-route
 Art. 104
 1. Les dispositions des art. 75 à 103 n’excluent pas la possibilité d’utiliser les procédures définies au titre II, les dispositions des art. 77 et 79 ou 91 et 94 étant néanmoins applicables.
+60
+
+Régime de transit commun
+
+0.631.242.04
+
 2. Dans le cas visé au par. 1, une référence à la (aux) déclaration(s) de transit utilisée(s) doit, au moment de l’établissement de la lettre de voiture CIM ou du bulletin
 de remise TR, être portée, de façon apparente, dans la case réservée à la désignation
 des annexes de ces documents.
@@ -3987,13 +4034,6 @@ les) document(s) de transit au(x)quel(s) il est fait référence.
 utilisée dans le cadre de cette opération est exclue du champ d’application des art. 75
 à 87 et de l’art. 104, par. 1 et 2. La lettre de voiture CIM doit être revêtue, dans la
 case réservée à la désignation des annexes et de façon apparente, d’une référence au
-
-60
-
-Régime de transit commun
-
-0.631.242.04
-
 bulletin de remise TR. Cette référence doit comporter la mention «Bulletin de remise
 TR» suivie du numéro de série.
 4. Lorsqu’un transport combiné rail-route de marchandises circulant sous le couvert
@@ -4015,6 +4055,13 @@ d’une lettre de voiture CIM ou d’un bulletin de remise TR, selon les disposi
 prévues aux art. 75 à 104, les autorités compétentes déterminent les mesures nécessaires à garantir que les exemplaires no 1, no 2, et no 3 de la lettre de voiture CIM ou
 les exemplaires no 1, no 2, no 3A et no 3B du bulletin de remise TR soient munis
 selon le cas du sigle «T1» ou «T2» ou «T2F».
+
+61
+
+0.631.242.04
+
+Régime général
+
 2. Lorsque les marchandises transportées selon les dispositions des art. 75 à 104
 sont destinées à un destinataire agréé, les autorités compétentes peuvent prévoir que,
 par dérogation aux art. 72, par. 2, et 74, par. 1, point b), les exemplaires no 2 et no 3
@@ -4037,12 +4084,6 @@ La forme du manifeste, ainsi que les aéroports de départ et de destination des
 compétentes de chacun des aéroports concernés.
 2. Lorsque le transport concerne à la fois des marchandises devant circuler sous la
 procédure T1 et des marchandises devant circuler sous la procédure T2, ces marchandises doivent être reprises sur des manifestes séparés.
-61
-
-0.631.242.04
-
-Régime général
-
 3. Le manifeste doit porter une mention datée et signée par la compagnie aérienne,
 l’identifiant:
 –
@@ -4074,6 +4115,9 @@ le nom de l’aéroport de chargement (aéroport de départ) et de déchargement
 (aéroport de destination)
 
 et, pour chaque envoi repris dans le manifeste:
+
+62
+
 –
 
 le numéro de la lettre de transport aérien,
@@ -4081,6 +4125,10 @@ le numéro de la lettre de transport aérien,
 –
 
 le nombre de colis,
+
+Régime de transit commun
+
+0.631.242.04
 
 –
 
@@ -4111,13 +4159,7 @@ La désignation de chacun des manifestes dans cette liste doit se faire au moyen
 indications suivantes:
 –
 
-62
-
 le numéro de référence du manifeste,
-
-Régime de transit commun
-
-0.631.242.04
 
 –
 
@@ -4142,7 +4184,13 @@ figurant dans cette liste, les autorités compétentes de l’aéroport de desti
 informent les autorités compétentes de l’aéroport de départ, ainsi que l’autorité de
 délivrance de l’autorisation, en se référant notamment aux lettres de transport aérien
 se rapportant aux marchandises ayant donné lieu à ces constatations.
+
+63
+
+0.631.242.04
 Art. 112
+
+Régime général
 
 Procédure simplifiée (niveau 2)
 
@@ -4174,22 +4222,17 @@ régime de transit. Dans de tels cas, la compagnie aérienne appose aussi
 le sigle «TD» sur la lettre de transport aérien correspondante, ainsi
 qu’une référence à la procédure suivie, le numéro de référence, la date
 et le bureau d’émission de la déclaration de transit,
-
-63
-
-0.631.242.04
-
-Régime général
-
-–
-
-le sigle «C» (équivalant à «T2L») ou «F» (équivalant à «T2LF»), selon
+– le sigle «C» (équivalant à «T2L») ou «F» (équivalant à «T2LF»), selon
 le cas, pour les marchandises communautaires qui ne sont pas placées
 sous un régime de transit,
 – le sigle "X" pour les marchandises communautaires à exporter qui ne
 sont pas placées sous un régime de transit
 en regard des articles concernés du manifeste.
+
 Le manifeste doit également reprendre les mentions prévues à l’art. 111, par. 4.
+
+64
+
 c)
 
 le régime de transit commun est considéré comme ayant pris fin dès que le
@@ -4201,6 +4244,10 @@ d)
 une édition du manifeste transmis par système d’échange électronique de
 données est présentée sur demande aux autorités compétentes des aéroports
 de départ et de destination,
+
+Régime de transit commun
+
+0.631.242.04
 
 e)
 
@@ -4239,16 +4286,10 @@ selon les dispositions des par. 2 à 5.
 régime de transit commun:
 –
 
-64
-
 dès leur entrée dans le territoire douanier d’une partie contractante, s’il s’agit
 de marchandises qui pénètrent par canalisations dans ce territoire,
 
-Régime de transit commun
-
 –
-
-0.631.242.04
 
 dès leur introduction dans les canalisations s’il s’agit de marchandises se
 trouvant déjà dans le territoire douanier d’une partie contractante.
@@ -4262,6 +4303,13 @@ transport débute, devient le principal obligé.
 4. Pour l’application de l’art. 4, par. 2, l’exploitant de la canalisation établi dans un
 pays à travers le territoire duquel les marchandises circulent par canalisations est
 réputé transporteur.
+
+65
+
+0.631.242.04
+
+Régime général
+
 5. Sans préjudice des dispositions visées au par. 8, le régime de transit commun
 prend fin au moment où les marchandises transportées par canalisations parviennent
 dans les installations de leurs destinataires ou dans le réseau de distribution du destinataire et sont prises en charge dans les écritures de celui-ci.
@@ -4294,12 +4342,7 @@ a)
 la soustraction des marchandises au régime de transit commun;
 ou
 
-65
-
-0.631.242.04
 b)
-
-Régime général
 
 à défaut d’une telle soustraction, l’inexécution d’une des obligations qu’entraîne l’utilisation du régime de transit commun ou l’inobservation d’une des
 conditions fixées pour le placement d’une marchandise sous le régime de
@@ -4311,6 +4354,12 @@ au régime de transit commun,
 ii) qu’ils n’impliquent pas de négligence manifeste de la part de l’intéressé,
 iii) que toutes les formalités nécessaires pour régulariser la situation de la
 marchandise soient accomplies a posteriori.
+
+66
+
+Régime de transit commun
+
+0.631.242.04
 
 Les parties contractantes peuvent identifier les situations auxquelles l’al. 2 est susceptible de s’appliquer.
 2. La dette naît:
@@ -4338,9 +4387,6 @@ Art. 115
 Identification du débiteur
 
 1. Dans le cas visé à l’art. 114, par. 1, point a), le débiteur est:
-
-66
-
 a)
 
 la personne qui a soustrait la marchandise au régime de transit commun,
@@ -4357,11 +4403,7 @@ celles qui ont acquis ou détenu la marchandise en cause et qui savaient ou
 devaient raisonnablement savoir au moment où elles ont acquis ou reçu cette
 marchandise qu’il s’agissait d’une marchandise soustraite au régime de transit commun,
 
-Régime de transit commun
-
 d)
-
-0.631.242.04
 
 ainsi que le principal obligé.
 
@@ -4370,7 +4412,13 @@ selon le cas, soit exécuter les obligations qu’entraîne le placement sous le
 transit commun, soit respecter les conditions fixées pour le placement des marchandises sous ce régime.
 3. Lorsque plusieurs débiteurs sont redevables d’une même dette, ils sont tenus au
 paiement de cette dette à titre solidaire.
+
+67
+
+0.631.242.04
 Art. 116
+
+Régime général
 
 Détermination du lieu de naissance de la dette
 
@@ -4421,12 +4469,6 @@ se sont produits les faits ayant fait naître la dette est apportée, par tout m
 autorités compétentes déterminées conformément à l’art. 116 (autorités requérantes),
 et pour autant que ce lieu soit situé dans une autre partie contractante, elles adressent
 sans délai aux autorités compétentes pour ce lieu (autorités requises) tous les documents utiles, y compris une copie certifiée des éléments de preuve.
-67
-
-0.631.242.04
-
-Régime général
-
 Les autorités requises en accusent réception en indiquant si elles sont compétentes
 pour le recouvrement. En l’absence de réponse dans les trois mois, les autorités
 requérantes reprennent immédiatement l’action en recouvrement qu’elles avaient
@@ -4434,6 +4476,13 @@ engagée.
 5. Si les autorités requises sont compétentes, elles engagent, le cas échéant après
 l’expiration du délai de trois mois visé au par. précédent et moyennant une information immédiate des autorités requérantes, une nouvelle action en recouvrement de la
 dette.
+
+68
+
+Régime de transit commun
+
+0.631.242.04
+
 Toute procédure non accomplie de recouvrement engagée par les autorités requérantes, est suspendue dès que les autorités requises les informent de leur décision de
 procéder au recouvrement.
 Dès que la preuve du recouvrement est fournie par les autorités requises, les autorités requérantes soit remboursent les sommes déjà perçues, soit annulent l’action en
@@ -4471,11 +4520,11 @@ application de l’art. 116.
 Celles-ci informent le bureau de départ et le bureau de garantie de tous les cas de
 naissance d’une dette en relation avec des déclarations de transit qui ont été acceptées par le bureau de départ, ainsi que des actions entreprises en vue du recouvrement auprès du débiteur.
 
-68
+69
 
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Annexe I
 
@@ -4595,6 +4644,8 @@ ex 2208.90
 
 50
 
+70
+
 3000 kg
 
 8000 kg
@@ -4626,12 +4677,9 @@ sensibles indiqué dans la colonne 4 est à utiliser en complément du code SH i
 dans la colonne 1 lorsque celui-ci ne permet pas d’identifier d’une manière univoque
 les marchandises sensibles mentionnées dans la colonne 2.
 
-69
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
-
 Annexe II
 
 Caractéristiques des scellés
@@ -4651,8 +4699,6 @@ par une indication unique,
 
 b)
 
-70
-
 Spécifications techniques:
 1) la forme et les dimensions des scellés peuvent varier en fonction du
 type de scellement utilisé, mais les dimensions doivent être conçues de
@@ -4660,9 +4706,11 @@ façon à ce que les marques d’identification soient facilement lisibles,
 2) les marques d’identification du scellé doivent être infalsifiables et difficilement reproductibles,
 3) la matière utilisée doit permettre à la fois d’éviter des cassures accidentelles et d’empêcher une falsification ou une réutilisation indécelables.
 
+71
+
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Annexe III
 
@@ -4707,11 +4755,11 @@ ou
 placement sous le régime (en particulier la présentation de la déclaration auprès d’un seul bureau de
 douane).
 
-71
+72
 
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Critères
 
@@ -4742,11 +4790,12 @@ présentant aux autorités compétentes les éléments attestant qu’il dispose
 montant de la dette susceptible de naître à l’égard des
 marchandises en cause.
 
-72
-
-Régime de transit commun
+73
 
 0.631.242.04
+
+Régime général
+
 Annexe IV
 
 Modalités d’application de l’art. 58, par. 7
@@ -4786,11 +4835,11 @@ projet de décision est soumis à la commission mixte pour adoption par la voie 
 procédure écrite décrite au point 2.5.
 2.5. Le Secrétariat général de la Commission adresse aux parties contractantes
 autres que la Communauté un projet de décision.
-73
+74
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 La décision est adoptée si dans un délai de trente jours à compter de la date
 d’expédition du projet de décision, le Secrétariat général de la Commission n’a reçu
@@ -4806,9 +4855,6 @@ examen par les parties contractantes.
 2.8. Pour les opérations de transit concernant des marchandises visées dans une
 décision d’interdiction de recourir à la garantie globale, les mesures suivantes
 s’appliquent:
-
-74
-
 –
 
 une des mentions suivantes, d’un format minimal de 100 × 10 mm, est apposée en diagonale et en lettres majuscules, de couleur rouge, sur les exemplaires de la déclaration de transit:
@@ -4882,11 +4928,18 @@ COMPREHENSIVE GUARANTEE PROHIBITED
 ALLSHERJARTRYGGING BÖNNUÐ
 FORBUD MOT BRUK AV UNIVERSALGARANTI
 
-Régime de transit commun
-
 –
 
+RO
+
+GARANTIE GLOBALĂ INTERZISA
+
+75
+
 0.631.242.04
+–
+
+Régime général
 
 par dérogation à l’art. 36, l’exemplaire no 5 d’une déclaration de transit portant cette mention doit être renvoyé par le bureau de destination au plus tard
 le jour ouvrable suivant celui au cours duquel l’envoi et les exemplaires
@@ -4937,17 +4990,14 @@ décision ou, si des dettes sont nées pendant cette période, s’il démontre 
 Pour pouvoir recourir à la garantie globale temporairement interdite, le principal
 obligé doit en outre satisfaire aux conditions définies à l’art. 58, par. 2, point b).
 4.2. Les dispositions des art. 50 à 55 sont applicables mutatis mutandis aux demandes et aux autorisations relatives aux dérogations visées au point 4.1.
-75
+76
+
+Régime de transit commun
 
 0.631.242.04
 
-Régime général
-
 4.3. Lorsque les autorités compétentes accordent la dérogation, elles apposent en
 case 8 du certificat de garantie globale une des mentions suivantes:
-
-76
-
 –
 
 CS
@@ -5080,9 +5130,17 @@ NO
 
 UBEGRENSET BRUK
 
+–
+
+RO
+
+UTILIZARE NELIMITATĂ
+
+77
+
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Appendice II51
 
@@ -5130,21 +5188,24 @@ les marchandises devant être déchargées sur le territoire d’une partie cont
 tiers
 ou
 
-–
-
 51
 
-les marchandises soient transportées du territoire d’une partie contractante à
-celui d’une autre en passant par un pays tiers.
-Nouvelle teneur selon l’art. 3 de la D no 1/2000 de la Commission mixte CEE-AELE du
-20 déc. 2000 (RS 0.631.242.049). Mise à jour selon l'art. 1 ch. 2 de la D no 1/2005 de la
-Commission mixte CE/AELE du 17 juin 2005 (RO 2005 4859).
+78
 
-77
+Nouvelle teneur selon l’art. 3 de la D no 1/2000 de la Commission mixte CEE-AELE du
+20 déc. 2000 (RS 0.631.242.049). Mise à jour selon les art. 1 ch. 2 de la D no 1/2005 de la
+Commission mixte CE/AELE du 17 juin 2005 (RO 2005 4859) et de la D no 6/2005 de la
+Commission mixte CE/AELE du 4 oct. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2007 3859).
+
+Régime de transit commun
+
+–
 
 0.631.242.04
 
-Régime général
+les marchandises soient transportées du territoire d’une partie contractante à
+celui d’une autre en passant par un pays tiers.
 
 3. Le présent titre est applicable aux envois par la poste (y compris les colis postaux) expédiés d’un bureau de poste d’une partie contractante à un bureau de poste
 d’une autre partie contractante.
@@ -5167,8 +5228,6 @@ chapitre.
 utilisé aux fins de justifier le caractère communautaire des marchandises peut être
 délivré a posteriori. Dans ce cas, il est revêtu d’une des mentions suivantes en rouge:
 –
-
-78
 
 CS
 
@@ -5275,14 +5334,17 @@ Vyhotovené dodatočne
 FI
 
 Annettu jälkikäteen
+79
+
+0.631.242.04
+
+Régime général
 
 –
 
 SV
 
 Utfärdat i efterhand
-
-Régime de transit commun
 
 –
 
@@ -5302,10 +5364,14 @@ NO
 
 Utstedt i etterhånd
 
+–
+
+RO
+
+Eliberat ulterior
+
 Section 1
 Art. 5
-
-0.631.242.04
 
 Document T2L
 Définition
@@ -5340,15 +5406,13 @@ Etablissement du T2L
 1. Sous réserve des dispositions de l’art. 19, le document T2L est établi en un seul
 exemplaire.
 2. Le document T2L et, le cas échéant, le ou les formulaires complémentaires utilisés ou la ou les listes de chargement utilisés sont, à la demande de l’intéressé, visés
-par le bureau compétent. Le visa doit comporter les mentions suivantes à faire figu-
+80
 
-79
+Régime de transit commun
 
 0.631.242.04
 
-Régime général
-
-rer, dans la mesure du possible, dans la case «C. Bureau de départ» de ces documents:
+par le bureau compétent. Le visa doit comporter les mentions suivantes à faire figurer, dans la mesure du possible, dans la case «C. Bureau de départ» de ces documents:
 a)
 
 pour le document T2L, le nom et le cachet du bureau compétent, la signature
@@ -5392,11 +5456,11 @@ la date du visa et soit un numéro d’enregistrement, soit le numéro de la dé
 d’expédition ou d’exportation, si une telle déclaration est nécessaire.
 5. Les dispositions du présent article ne s’appliquent que si la facture ou le document de transport concerne uniquement des marchandises communautaires.
 
-80
-
-Régime de transit commun
+81
 
 0.631.242.04
+
+Régime général
 
 6. Pour l’application de la présente convention, la facture ou le document de transport répondant aux conditions et aux formalités visées aux par. 2 à 5 vaut document
 T2L.
@@ -5468,14 +5532,14 @@ Lorsque la procédure simplifiée de transit commun prévue à l’art. 112 de
 l’appendice I est utilisée, la preuve du caractère communautaire des marchandises
 est apportée par l’apposition du sigle «C» (équivalant à «T2L») ou du sigle «F»
 (équivalant à «T2LF») sur le manifeste, en regard des articles concernés.
-81
+82
 
-0.631.242.04
+Régime de transit commun
 
 Section 3
 Art. 12
 
-Régime général
+0.631.242.04
 
 Autres preuves propres à certaines opérations
 Transport sous couvert de carnets TIR ou de carnets ATA
@@ -5524,13 +5588,12 @@ utiliser ces documents sans devoir les présenter au visa du bureau compétent.
 2. Les dispositions des art. 50 à 55 de l’appendice I s’appliquent mutatis mutandis à
 l’autorisation visée au par. 1.
 
-82
-
-Régime de transit commun
-
-Art. 15
+83
 
 0.631.242.04
+Art. 15
+
+Régime général
 
 Contenu de l’autorisation
 
@@ -5580,6 +5643,9 @@ Les dispositions de l’art. 68 de l’appendice I s’appliquent mutatis mutand
 tenu de remplir le formulaire et de le signer. Il doit en outre indiquer dans la case
 «D. Contrôle par le bureau de départ» du document T2L ou dans un endroit apparent
 du document commercial utilisé, le nom du bureau compétent, la date d’établissement du document ainsi que l’une des mentions suivantes:
+
+84
+
 –
 
 CS
@@ -5628,11 +5694,7 @@ IT
 
 Speditore autorizzato
 
-83
-
-0.631.242.04
-
-Régime général
+Régime de transit commun
 
 –
 
@@ -5718,7 +5780,15 @@ NO
 
 Autorisert avsender
 
+–
+
+RO
+
+Expeditor agreat
+
 Art. 17
+
+0.631.242.04
 
 Dispense de signature
 
@@ -5729,9 +5799,6 @@ commerciaux munis de l’empreinte du cachet spécial.
 2. Les documents T2L ou les documents commerciaux établis selon les dispositions
 du par. 1 doivent porter, au lieu de la signature de l’expéditeur agréé, l’une des
 mentions suivantes:
-
-84
-
 –
 
 CS
@@ -5785,14 +5852,17 @@ Dispensa dalla firma
 LV
 
 Derīgs bez paraksta
+85
+
+0.631.242.04
+
+Régime général
 
 –
 
 LT
 
 Leista nepasirašyti
-
-Régime de transit commun
 
 –
 
@@ -5866,9 +5936,13 @@ NO
 
 Fritatt for underskrift
 
-Art. 18
+–
 
-0.631.242.04
+RO
+
+Dispensa de semnătură
+
+Art. 18
 
 Manifeste maritime établi a posteriori
 
@@ -5901,13 +5975,13 @@ maritime est établie notifient cette demande aux autres pays sur le territoire 
 desquels sont situés les ports de départ et de destination prévus.
 Si aucune objection n’est reçue dans les soixante jours de la date de la notification,
 les autorités compétentes accordent, la procédure simplifiée décrite au par. 4.
-Cette autorisation est valable dans les pays concernés et ne s’applique qu’aux opérations effectuées entre les ports visés par ladite autorisation.
-85
+86
+
+Régime de transit commun
 
 0.631.242.04
 
-Régime général
-
+Cette autorisation est valable dans les pays concernés et ne s’applique qu’aux opérations effectuées entre les ports visés par ladite autorisation.
 4. La simplification s’applique comme suit:
 a)
 
@@ -5967,18 +6041,18 @@ Contrôles auprès de l’expéditeur agréé
 Les autorités compétentes peuvent effectuer auprès des expéditeurs agréés tout contrôle qu’elles estiment utile. Ceux-ci sont tenus de prêter leur assistance à cet effet et
 de fournir les renseignements nécessaires.
 
+87
+
+0.631.242.04
+
 Chapitre III
+
+Régime général
 
 Assistance mutuelle
 
 Art. 21
 Les autorités compétentes des pays se prêtent mutuellement assistance pour le contrôle de l’authenticité et de l’exactitude des documents, ainsi que de la régularité des
-86
-
-Régime de transit commun
-
-0.631.242.04
-
 modalités qui, conformément aux dispositions du présent chapitre, sont utilisés aux
 fins de la preuve du caractère communautaire des marchandises.
 
@@ -5996,12 +6070,11 @@ est celle applicable à la date de l’enregistrement de la déclaration de tran
 couverte par le ou les titres de garantie isolée, conformément au par. 4 de l’art. 14 de
 l’appendice I.
 
-87
+88
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
-
 Appendice III52
 
 Déclarations de transit et autres documents
@@ -6017,6 +6090,9 @@ Art. 2
 1. Les formulaires sur lesquels sont établies les déclarations de transit ou le document attestant le caractère communautaire des marchandises sont conformes aux
 modèles figurant aux annexes A 1 à A 4 du présent appendice.
 2. Les données figurant dans les formulaires doivent apparaître par un procédé autocopiant:
+
+52
+
 a)
 
 dans le cas des annexes A 1 et A 3, sur les exemplaires indiqués à l’annexe
@@ -6026,6 +6102,25 @@ b)
 
 dans le cas des annexes A 2 et A 4, sur les exemplaires indiqués à l’annexe
 A 6.
+
+Mis à jour selon l’art. 4 de la D n° 1/89 de la Commission mixte du 3 mai 1989
+(RO 1989 1591), n° 2/95 de la Commission mixte du 26 oct. 1995 (RO 1996 1068),
+no 4/96 de la Commission mixte du 5 déc. 1996 (RO 1997 1492), les art. 4 et 5 de la
+D no 1/2000 de la Commission mixte CEE-AELE du 20 déc. 2000 (RS 0.631.242.049)
+Voir aussi l’art. 7 de la D no 1/ 2000, Mise à jour selon les art. 2 de la D no 1/2001 de la
+Commission mixte CE/AELE du 7 juin 2001 (RO 2002 3505), de la D no 2/2002 de la
+Commission mixte CE/AELE du 27 nov. 2002 (RO 2005 2623), l’art. 1 ch. 3 de la
+D no 1/2005 de la Commission mixte CE/AELE du 17 juin 2005 (RO 2005 4859),
+les art. 1 des D no 2/2005 de la Commission mixte CE/AELE du 17 juin 2005
+(RO 2005 4891), no 3/2005 de la Commission mixte CE/AELE du 17 juin 2005
+(RO 2005 4895) et l'art. 1 ch. 3 de la D no 6/2005 de la Commission mixte CE/AELE
+du 4 oct. 2005, en vigueur depuis le 1er janv. 2006 (RO 2007 3859).
+
+89
+
+0.631.242.04
+
+Régime général
 
 3. Les formulaires sont remplis et utilisés:
 a)
@@ -6039,27 +6134,6 @@ comme document attestant le caractère communautaire des marchandises,
 conformément à la notice figurant à l’annexe A 8.
 
 Dans les deux cas, il convient d’utiliser, le cas échéant, les codes de l’annexe A 9.
-
-52
-
-88
-
-Mis à jour selon l’art. 4 de la D n° 1/89 de la Commission mixte du 3 mai 1989
-(RO 1989 1591), n° 2/95 de la Commission mixte du 26 oct. 1995 (RO 1996 1068),
-no 4/96 de la Commission mixte du 5 déc. 1996 (RO 1997 1492), les art. 4 et 5 de la
-D no 1/2000 de la Commission mixte CEE-AELE du 20 déc. 2000 (RS 0.631.242.049)
-Voir aussi l’art. 7 de la D no 1/ 2000, Mise à jour selon les art. 2 de la D no 1/2001 de la
-Commission mixte CE/AELE du 7 juin 2001 (RO 2002 3505), de la D no 2/2002 de la
-Commission mixte CE/AELE du 27 nov. 2002 (RO 2005 2623), l'art. 1 ch. 3 de la
-D no 1/2005 de la Commission mixte CE/AELE du 17 juin 2005 (RO 2005 4859),
-les art. 1 des D no 2/2005 de la Commission mixte CE/AELE du 17 juin 2005
-(RO 2005 4891) et no 3/2005 de la Commission mixte CE/AELE du 17 juin 2005
-(RO 2005 4895)
-
-Régime de transit commun
-
-0.631.242.04
-
 Art. 3
 1. Les formulaires sont imprimés sur papier autocopiant, collé pour écritures et
 pesant au moins 40 grammes au mètre carré. Ce papier doit être suffisamment opaque pour que les indications figurant sur une face n’affectent pas la lisibilité des
@@ -6093,15 +6167,15 @@ de 5 millimètres en moins et de 8 millimètres en plus étant admise en ce qui 
 4. Les parties contractantes peuvent exiger que les formulaires soient revêtus également d’une mention indiquant le nom et l’adresse de l’imprimeur ou d’un signe
 permettant son identification.
 5. Les parties contractantes peuvent imprimer dans le coin supérieur gauche du formulaire une marque d’identification de la partie contractante concernée. Elles peuvent également imprimer les mots «TRANSIT COMMUN» à la place des mots
-«TRANSIT COMMUNAUTAIRE». La présence de cette indication ou de cette
-impression ne doit pas empêcher l’acceptation de la déclaration, lorsque ce formulaire est présenté dans une autre partie contractante.
 
-89
+90
+
+Régime de transit commun
 
 0.631.242.04
 
-Régime général
-
+«TRANSIT COMMUNAUTAIRE». La présence de cette indication ou de cette
+impression ne doit pas empêcher l’acceptation de la déclaration, lorsque ce formulaire est présenté dans une autre partie contractante.
 Art. 4
 1. Lorsque les formalités sont accomplies au moyen de systèmes informatisés
 publics ou privés, les autorités compétentes autorisent les intéressés qui le demandent à remplacer la signature manuscrite par une autre technique d’identification
@@ -6139,13 +6213,12 @@ telle que, à l’usage normal, il n’accuse ni déchirures ni chiffonnage. Le 
 couleur blanche.
 3. Le format est de 210 sur 148 millimètres.
 
-90
-
-Régime de transit commun
-
-Art. 7
+91
 
 0.631.242.04
+Art. 7
+
+Régime général
 
 Récépissés
 
@@ -6196,12 +6269,13 @@ de couleur bleu pâle pour les certificats de dispense de garantie.
 l’impression des formulaires de certificat. Chaque certificat doit porter un numéro
 d’ordre permettant son identification.
 
-91
+92
 
-0.631.242.04
+Régime de transit commun
+
 Art. 10
 
-Régime général
+0.631.242.04
 
 Dispositions communes au titre II
 
@@ -6247,11 +6321,12 @@ Liste d’articles
 La liste d’articles est conforme au modèle et aux indications figurant à l’annexe D 5.
 Elle est établie et utilisée conformément aux notes explicatives de l’annexe D 6.
 
-92
-
-Régime de transit commun
+93
 
 0.631.242.04
+
+Régime général
+
 Annexe A 153
 
 Modèle de formulaire pour les déclarations de transit
@@ -6261,15 +6336,14 @@ traduction finnoise, islandaise, norvégienne et suédoise des mots «Renvoyer �
 
 53
 
+94
+
 Les modèles, publiés au RO 1989 1591, 1996 1068, ne sont pas reproduits dans le présent
 recueil.
 
-93
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
-
 Annexe A 254
 
 Modèle de formulaire optionnel pour les déclarations de transit
@@ -6279,23 +6353,8 @@ traduction finnoise, islandaise, norvégienne et suédoise des mots «Renvoyer �
 
 54
 
-94
-
 Les modèles, publiés au RO 1989 1591, 1996 1068, ne sont pas reproduits dans le présent
 recueil.
-
-Régime de transit commun
-
-0.631.242.04
-Annexe A 355
-
-Modèle de formulaire complémentaire à utiliser conjointement
-avec le modèle de formulaire figurant à l’annexe A 1
-
-55
-
-Les modèles, publiés au RO 1989 1591, 1996 1068, ne sont pas reproduits dans le
-présent recueil.
 
 95
 
@@ -6303,6 +6362,21 @@ présent recueil.
 
 Régime général
 
+Annexe A 355
+
+Modèle de formulaire complémentaire à utiliser conjointement
+avec le modèle de formulaire figurant à l’annexe A 1
+
+55
+
+96
+
+Les modèles, publiés au RO 1989 1591, 1996 1068, ne sont pas reproduits dans le
+présent recueil.
+
+Régime de transit commun
+
+0.631.242.04
 Annexe A 456
 
 Modèle de formulaire complémentaire à utiliser conjointement
@@ -6310,14 +6384,14 @@ avec le modèle de formulaire figurant à l’annexe A 2
 
 56
 
-96
-
 Les modèles, publiés au RO 1989 1591, 1996 1068, ne sont pas reproduits dans
 le présent recueil.
 
+97
+
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Annexe A 5
 
@@ -6435,16 +6509,16 @@ I
 a
 b
 
+98
+
 En aucun cas, il ne peut être exigé des usagers qu’ils remplissent ces cases aux fins
 du transit sur l’exemplaire 5.
 Ces données apparaissent ou non sur les exemplaires spécifiés, au choix du pays
 de départ.
 
-97
-
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Annexe A 6
 
@@ -6559,11 +6633,12 @@ I
 ––
 ––
 
-98
-
-Régime de transit commun
+99
 
 0.631.242.04
+
+Régime général
+
 Annexe A 7
 
 Notice d’utilisation des formulaires servant à l’établissement
@@ -6609,11 +6684,11 @@ Les formulaires en cause contiennent l’ensemble des données susceptibles d’
 exigées par les différents pays. Certaines cases doivent être obligatoirement remplies
 alors que d’autres ne devront l’être que si le pays dans lequel les formalités sont
 accomplies l’exige. Il convient à cet égard de se conformer à la partie de la présente
-99
+100
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 notice relative à l’utilisation des différentes cases. En tout état de cause, la liste
 maximale des cases susceptibles d’être remplies est la suivante:
@@ -6651,13 +6726,13 @@ particulières prévues par la réglementation, ils sont identifiés comme des �
 sont acceptés par les autorités compétentes au même titre que les documents originaux dés lors que leur qualité et leur lisibilité sont jugées satisfaisantes par lesdites
 autorités.
 
-100
+101
 
-Régime de transit commun
+0.631.242.04
 
 Titre II
 
-0.631.242.04
+Régime général
 
 Indications à porter dans les différentes cases
 
@@ -6783,11 +6858,9 @@ SL
 
 Razno
 
-101
+102
 
-0.631.242.04
-
-Régime général
+Régime de transit commun
 
 –
 
@@ -6825,6 +6898,14 @@ NO
 
 Diverse
 
+–
+
+RO
+
+Diverşi
+
+0.631.242.04
+
 soit indiquée dans cette case et que la liste des expéditeurs soit jointe à la déclaration
 de transit.
 Case 3: Formulaires
@@ -6853,11 +6934,11 @@ mentions prévues sous la case 2 soit indiquée dans cette case et que la liste 
 Les parties contractantes peuvent permettre que cette case ne soit pas remplie lorsque le destinataire est établi en dehors du territoire des parties contractantes.
 L’indication du numéro d’identification n’est pas obligatoire à ce stade.
 
-102
-
-Régime de transit commun
+103
 
 0.631.242.04
+
+Régime général
 
 Case 15: Pays d’expédition/d’exportation
 Indiquer le nom du pays d’où les marchandises sont expédiées/exportées.
@@ -6897,11 +6978,11 @@ en ce qui concerne le numéro d’immatriculation ou la nationalité.
 Indiquer le genre (camion, navire, wagon de chemin de fer, avion, etc.), suivi de
 l’identité, par exemple le numéro d’immatriculation ou le nom du moyen de transport actif (c’est-à-dire, moyen de transport assurant la propulsion) présumé utilisé au
 passage de la frontière à la sortie de la partie contractante où se situe le bureau de
-103
+104
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 départ, puis le code correspondant à sa nationalité telle qu’elle est connue au
 moment du placement des marchandises sous le régime de transit commun, en
@@ -7008,9 +7089,11 @@ PL
 
 Luzem
 
-104
+105
 
-Régime de transit commun
+0.631.242.04
+
+Régime général
 
 –
 
@@ -7060,7 +7143,11 @@ NO
 
 Bulk
 
-0.631.242.04
+–
+
+RO
+
+Vrac
 
 Indiquer dans tous les cas l’appellation commerciale usuelle des marchandises; cette
 appellation doit comprendre les énonciations nécessaires à l’identification des marchandises; lorsque la case 33 «Code marchandises» doit être remplie, cette appellation doit être exprimée dans des termes suffisamment précis pour permettre le classement des marchandises. Cette case doit également contenir les indications requises
@@ -7077,12 +7164,13 @@ Cette case doit être complétée lorsque:
 
 la déclaration de transit est établie, par la même personne, simultanément ou
 suite à une déclaration en douane comportant l’indication du code «marchandise»,
-ou
 
 –
 
 lorsque la déclaration de transit porte sur des marchandises figurant à
 l’annexe I de l’appendice I.
+
+ou
 
 Indiquer le code correspondant aux marchandises en cause.
 Cette case doit également être remplie sur les déclarations de transit T2 et T2F établies dans un pays de l’AELE uniquement si la déclaration de transit précédente
@@ -7090,11 +7178,11 @@ contient l’indication du code «marchandises».
 Indiquer alors le code figurant sur les exemplaires de cette déclaration.
 Dans les autres cas, cette case est à usage facultatif.
 
-105
+106
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 Case 35: Masse brute
 Indiquer la masse brute, exprimée en kilogrammes des marchandises décrites dans la
@@ -7230,10 +7318,11 @@ Flera
 EN
 
 Various
+107
 
-106
+0.631.242.04
 
-Régime de transit commun
+Régime général
 
 –
 
@@ -7247,7 +7336,11 @@ NO
 
 Diverse
 
-0.631.242.04
+–
+
+RO
+
+Diverşi
 
 soit indiquée dans cette case et que la liste des références en cause soit jointe à la
 déclaration de transit.
@@ -7281,11 +7374,11 @@ pas valable pour toutes les parties contractantes, ajouter après «non valable 
 la ou les partie(s) contractante(s) concernée(s) conformément aux codes prévus à cet
 effet.
 
-107
+108
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 Case 53: Bureau de destination (et pays)
 Mentionner le nom du bureau où les marchandises doivent être représentées pour
@@ -7331,11 +7424,11 @@ Remarques relatives aux formulaires complémentaires
 
 A. Les formulaires complémentaires ne peuvent être utilisés qu’en cas de déclaration comprenant plusieurs articles (voir case No 5). Ils doivent être présentés
 conjointement avec un formulaire visé à l’annexe A 1 ou A 2.
-108
-
-Régime de transit commun
+109
 
 0.631.242.04
+
+Régime général
 
 B. Les remarques visées aux titres I et II ci-avant s’appliquent également aux formulaires complémentaires.
 Toutefois:
@@ -7367,12 +7460,11 @@ des marchandises. Une référence au numéro d’ordre et au sigle des différen
 formulaires complémentaires est apposée dans la case no 31 «Colis et désignation des marchandises» du formulaire de déclaration de transit ou de
 document T2L utilisé.
 
-109
+110
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
-
 Annexe A 8
 
 Notice d’utilisation des formulaires à employer
@@ -7408,9 +7500,11 @@ ou la raison sociale ainsi que l’adresse complète de l’intéressé. En ce q
 numéro d’identification, la notice peut être complétée par les pays concernés (numéro d’identification attribué à l’intéressé par les autorités compétentes pour des raisons fiscales, statistiques ou autres). En cas de groupage, les parties contractantes
 peuvent prévoir qu’une des mentions suivantes:
 
-110
+111
 
-Régime de transit commun
+0.631.242.04
+
+Régime général
 
 –
 
@@ -7544,7 +7638,11 @@ NO
 
 Diverse
 
-0.631.242.04
+–
+
+RO
+
+Diverşi
 
 soit indiquée dans cette case et que la liste des expéditeurs soit jointe à la déclaration.
 Case 3: Formulaires
@@ -7557,11 +7655,11 @@ comporte deux formulaires complémentaires T2Lbis, indiquer sur le document T2L:
 Case 4: Listes de chargement
 Indiquer le nombre de listes de chargement jointes.
 
-111
+112
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 Case 5: Articles
 Indiquer le nombre total des articles mentionnés sur le document T2L.
@@ -7700,18 +7798,27 @@ NO
 
 Avsender
 
+–
+
+RO
+
+Expeditor
+
 En ce qui concerne le numéro d’identification, la notice pourra être complétée par
 les pays concernés (numéro d’identification attribué à l’intéressé par les autorités
 compétentes pour des raisons fiscales, statistiques ou autres).
+
+113
+
+0.631.242.04
+
+Régime général
+
 Case 31: Colis et désignation des marchandises – marques et numéros –
 numéro du conteneur
 Indiquer les marques, numéros, nombre et nature des colis ou bien, dans le cas de
 marchandises non emballées, le nombre de ces marchandises faisant l’objet du
 document, ou selon le cas, une des mentions suivantes:
-112
-
-Régime de transit commun
-
 –
 
 CS
@@ -7844,24 +7951,29 @@ NO
 
 Bulk
 
-0.631.242.04
+–
+
+RO
+
+Vrac
 
 Indiquer dans tous les cas l’appellation commerciale usuelle des marchandises; cette
 appellation doit comprendre les énonciations nécessaires à l’identification des marchandises; lorsque la case 33 «Code marchandises» doit être remplie, cette appellation doit être exprimée dans des termes suffisamment précis pour permettre le classement des marchandises. Cette case doit également contenir les indications requises
 par des réglementations spécifiques éventuelles (accises, etc.). En cas d’utilisation
 de conteneurs, les marques d’identification de ces derniers doivent en outre être
 indiquées dans cette case.
+
+114
+
+Régime de transit commun
+
+0.631.242.04
+
 Case 32: Article No
 Indiquer le numéro d’ordre de l’article en cause par rapport au nombre total des articles figurant sur le document T2L et sur les formulaires complémentaires ou les listes de chargement joints, tel que défini à la case No 5.
 Lorsque le document T2L ne porte que sur un seul article, les parties contractantes
 peuvent ne pas exiger que cette case soit remplie, le chiffre 1 ayant dû être indiqué
 dans la case 5.
-113
-
-0.631.242.04
-
-Régime général
-
 Case 33: Code marchandises
 Cette case doit être remplie sur les documents T2L établis dans un pays de l’AELE
 uniquement si la déclaration de transit ou le document précédent contient
@@ -7891,11 +8003,12 @@ suivie de ses nom et prénom, doit figurer sur le document T2L. Lorsque l’int�
 est une personne morale, le signataire doit faire suivre sa signature et son nom de
 l’indication de sa qualité.
 
-114
-
-Régime de transit commun
+115
 
 0.631.242.04
+
+Régime général
+
 Annexe A 9
 
 Codes à utiliser sur les formulaires servant à l’établissement
@@ -7957,11 +8070,11 @@ Propulsion propre
 Case 27: Lieu de chargement/déchargement
 Codes à arrêter par les parties contractantes.
 
-115
+116
 
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Case 33: Code marchandise
 Première subdivision
@@ -8003,9 +8116,8 @@ Suède
 Royaume-Uni
 Islande
 Norvège
+Roumanie
 Suisse
-
-116
 
 BE
 CZ
@@ -8034,11 +8146,14 @@ SE
 GB
 IS
 NO
+RO
 CH
+
+117
 
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Case 52: Garantie
 Indication du type de la garantie
@@ -8108,11 +8223,11 @@ Les codes retenus pour la case 51 sont applicables.
 Case 53: Bureau de destination (et pays)
 Les codes retenus pour la case 51 sont applicables.
 
-117
+118
 
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Annexe A 10
 
@@ -8135,11 +8250,12 @@ l’administration
 
 (Signature)
 
-118
-
-Régime de transit commun
+119
 
 0.631.242.04
+
+Régime général
+
 Annexe A 11
 
 Notice relative à la liste de chargement
@@ -8187,11 +8303,11 @@ Lorsque la liste de chargement est jointe à une déclaration de transit, le pri
 obligé appose dans la partie supérieure le sigle «T1», «T2» ou «T2F»
 Lorsque la liste de chargement est jointe à un document T2L, l’intéressé appose dans
 la partie supérieure le sigle «T2L» ou le sigle «T2LF».
-119
+120
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 1.2. Partie inférieure
 Les éléments repris au par. 4 du titre III ci-dessous doivent figurer dans cette partie
@@ -8231,11 +8347,11 @@ et désignation des marchandises» du formulaire de déclaration de transit util
 3. La liste de chargement est produite dans le même nombre d’exemplaires que le
 formulaire auquel elle se rapporte.
 
-120
-
-Régime de transit commun
+121
 
 0.631.242.04
+
+Régime général
 
 4. Lors de l’enregistrement de la déclaration de transit, la liste de chargement est
 munie du même numéro d’enregistrement que le formulaire auquel elle se rapporte.
@@ -8249,11 +8365,11 @@ case 4 «Listes de chargement» dudit formulaire.
 6. Les dispositions des par. 1 à 5 s’appliquent mutatis mutandis lorsque la liste de
 chargement est jointe à un document T2L.
 
-121
+122
 
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Annexe A 12
 TC 10 – AVIS DE PASSAGE
@@ -8276,13 +8392,13 @@ Cachet
 du
 service
 
-122
-
-Régime de transit commun
+123
 
 0.631.242.04
-Annexe A 13
 
+Régime général
+
+Annexe A 13
 TC 11 – RÉCÉPISSÉ
 Le bureau de destination de ..................................................................................
 certifie que la déclaration T1, T2, T2F (1)
@@ -8300,12 +8416,11 @@ A..... ..................................., le .................................
 
 1 Biffer les mentions inutiles
 
-123
+124
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
-
 Annexe B 1
 
 Régime de transit commun/transit communautaire
@@ -8316,17 +8431,15 @@ I. Engagement de la caution
 domicilié(e) à58 .............................................................................................................
 se rend caution solidaire au bureau de garantie de .......................................................
 à concurrence d’un montant maximal de ......................................................................
-envers la Communauté européenne constituée du Royaume de Belgique, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne,
-de la République d’Estonie, de la République hellénique, du Royaume d’Espagne, de
-la République française, de l’Irlande, de la République italienne, de la République de
-Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché
-de Luxembourg, de la République de Hongrie, de la République de Malte, du
-Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne,
-de la République portugaise, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède, du Royaume-Uni de
-Grande-Bretagne et d’Irlande du Nord et la République d’Islande, le Royaume de
-Norvège, la Confédération suisse, la Principauté d’Andorre et la République de
-Saint-Marin59, pour tout ce dont60 ................................................................................
-.......................................................................................................................................
+envers la Communauté européenne constituée du Royaume de Belgique, de la
+République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de la République hellénique, du Royaume
+d’Espagne, de la République française, de l’Irlande, de la République italienne, de la
+République de Chypre, de la République de Lettonie, de la République de Lituanie,
+du Grand-duché de Luxembourg, de la République de Hongrie, de la République de
+Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de
+Pologne, de la République portugaise, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède, du RoyaumeUni de Grande-Bretagne et d’Irlande du Nord et la République d’Islande, le
+Royaume de Norvège, la Roumanie, la Confédération suisse, la Principauté
+d’Andorre et la République de Saint-Marin59, pour tout ce dont60 ..............................
 est ou deviendrait débiteur envers les pays précités tant en principal et additionnel
 que pour frais et accessoires, à l’exclusion des pénalités, au titre de la dette constituée des droits et des autres impositions applicables aux marchandises décrites
 ci-dessous, placées sous le régime de transit communautaire ou commun auprès du
@@ -8341,20 +8454,23 @@ bureau de départ de ...........................................................
 
 60
 
-124
-
 Nom et prénom ou raison sociale.
 Adresse complète.
-Biffer le nom de la ou des Parties contractantes ou des Etats (Andorre et Saint-Marin)
-dont le territoire ne sera pas emprunté. Les références à la Principauté d’Andorre
-et à la République de Saint-Marin ne valent qu’à l’égard des opérations de transit communautaire.
+Biffer le nom de la ou des parties contractantes ou des Etats (Andorre et Saint-Marin)
+dont le territoire ne sera pas emprunté. Les références à la Principauté d’Andorre et à
+la République de Saint-Marin ne valent qu’à l’égard des opérations de transit
+communautaire.
 Nom et prénom ou raison sociale et adresse complète du principal obligé.
+
+125
 
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
-Description des marchandises: .....................................................................................
+Description des marchandises: ......................................................................................
+.......................................................................................................................................
+.......................................................................................................................................
 2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des autorités compétentes des pays visés au point 1, le paiement des sommes demandées, sans
 pouvoir le différer au-delà d’un délai de trente jours à compter de la date de la demande, à moins qu’il (elle) ou toute autre personne intéressée n’établisse avant
 l’expiration de ce délai, à la satisfaction des autorités compétentes, que le régime a
@@ -8397,94 +8513,48 @@ Nom et prénom ou raison sociale et adresse complète
 
 ..................................................................................
 
+61
+
+126
+
+Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation d’un de
+ces pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toutes
+communications qui lui sont destinées et les engagements prévus au par. 4 deuxième et
+quatrième alinéas doivent être stipulés mutatis mutandis. Les juridictions respectives des
+lieux de domicile de la caution et des mandataires sont compétentes pour connaître des
+litiges concernant le présent cautionnement.
+
+Régime de transit commun
+
+0.631.242.04
+
 Le (la) soussigné(e) reconnaît que toutes correspondances, significations et plus
 généralement toutes formalités ou procédures relatives au présent engagement
 adressées ou accomplies par écrit à l’un des domiciles élus, seront acceptées et
 dûment remises à lui même (elle-même).
 Le (la) soussigné(e) reconnaît la compétence des juridictions respectives des lieux
 où il (elle) a fait élection de domicile.
-61
-
-Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation d’un de
-ces pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toutes communications qui lui sont destinées et les engagements prévus au par. 4 deuxième et quatrième alinéas doivent être stipulés mutatis mutandis. Les juridictions respectives des
-lieux de domicile de la caution et des mandataires sont compétentes pour connaître des
-litiges concernant le présent cautionnement.
-
-125
-
-0.631.242.04
-
-Régime général
-
 Le (la) soussigné(e) s’engage à maintenir les élections de domicile ou, s’il (elle) est
 conduit(e) à modifier l’un ou plusieurs des domiciles élus, à en informer au préalable
 le bureau de garantie.
 Fait à ...................................................... ,
 
-le ............................................................
+le .............................................................
 
 (Signature)62 .................................................................................................................
 II. Acceptation du bureau de garantie
 Bureau de garantie ........................................................................................................
-Engagement de la caution accepté le ..................................... pour couvrir l’opération
-de transit communautaire/commun ayant donné lieu à la déclaration de transit
-n° ........................................ du ................................................................................. 63
+Engagement de la caution accepté le ............................... pour couvrir l’opération de
+transit communautaire/commun ayant donné lieu à la déclaration de transit no ...........
+du. ....................................... 63.
 (Cachet et signature) .....................................................................................................
 
 62
-
 63
 
-126
-
-Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à
-titre de caution pour le montant de …………………», en indiquant le montant en toutes
-lettres.
+Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon
+à titre de caution pour le montant de ……», en indiquant le montant en toutes lettres.
 A compléter par le bureau de départ.
-
-Régime de transit commun
-
-0.631.242.04
-Annexe B 2
-
-Régime de transit commun/transit communautaire
-Acte de cautionnement
-Garantie isolée par titres
-1. Le (la) soussigné(e)64 ...............................................................................................
-domicilié(e) à65 .............................................................................................................
-se rend caution solidaire au bureau de garantie de .......................................................
-envers la Communauté européenne constituée du Royaume de Belgique, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne,
-de la République d’Estonie, de la République hellénique, du Royaume d’Espagne, de
-la République française, de l’Irlande, de la République italienne, de la République de
-Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché
-de Luxembourg, de la République de Hongrie, de la République de Malte, du
-Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne,
-de la République portugaise, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède, du Royaume-Uni de
-Grande-Bretagne et d’Irlande du Nord et la République d’Islande, le Royaume de
-Norvège, la Confédération suisse, la Principauté d’Andorre66 et la République de
-Saint-Marin67 .................................................................................................................
-.......................................................................................................................................
-pour tout ce dont un principal obligé est ou deviendrait débiteur envers les pays
-précités, tant en principal et additionnel que pour frais et accessoires, à l’exclusion
-des pénalités, au titre de la dette constituée des droits et des autres impositions
-applicables aux marchandises placées sous le régime de transit communautaire ou
-commun, à l’égard de laquelle le (la) soussigné(e) a consenti à engager sa responsabilité par la délivrance de titres de garantie isolée et ce à concurrence d’un montant
-maximal de 7000 euros par titre.
-2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des autorités compétentes des pays visés au paragraphe 1, le paiement des sommes demandées, jusqu’à concurrence de 7000 euros par titre de garantie isolée et sans pouvoir
-le différer au-delà d’un délai de trente jours à compter de la date de la demande, à
-moins qu’il (elle) ou toute autre personne intéressée n’établisse avant l’expiration de
-ce délai, à la satisfaction des autorités compétentes, que pour l’opération de transit
-considérée, le régime a pris fin.
-Les autorités compétentes peuvent, à la demande du (de la) soussigné(e) et pour
-toutes raisons reconnues valables, proroger au-delà du délai de trente jours à comp64
-65
-66
-67
-
-Nom et prénom ou raison sociale.
-Adresse complète.
-Uniquement pour les opérations de transit communautaire.
-Uniquement pour les opérations de transit communautaire.
 
 127
 
@@ -8492,7 +8562,55 @@ Uniquement pour les opérations de transit communautaire.
 
 Régime général
 
-ter de la date de la demande de paiement, le délai dans lequel le (la) soussigné(e) est
+Annexe B 2
+
+Régime de transit commun/transit communautaire
+Acte de cautionnement
+Garantie isolée par titres
+I. Engagement de la caution
+1. Le (la) soussigné(e)64 ...............................................................................................
+domicilié(e) à65 .............................................................................................................
+se rend caution solidaire au bureau de garantie de .......................................................
+envers la Communauté européenne constituée du Royaume de Belgique, de la
+République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de la République hellénique, du Royaume
+d’Espagne, de la République française, de l’Irlande, de la République italienne, de la
+République de Chypre, de la République de Lettonie, de la République de Lituanie,
+du Grand-duché de Luxembourg, de la République de Hongrie, de la République de
+Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de
+Pologne, de la République portugaise, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède, du RoyaumeUni de Grande-Bretagne et d’Irlande du Nord et la République d’Islande, le
+Royaume de Norvège, la Roumanie, la Confédération suisse, la Principauté
+d’Andorre66 et la République de Saint-Marin67 ............................................................
+.......................................................................................................................................
+pour tout ce dont un principal obligé est ou deviendrait débiteur envers les pays
+précités, tant en principal et additionnel que pour frais et accessoires, à l’exclusion
+des pénalités, au titre de la dette constituée des droits et des autres impositions
+applicables aux marchandises placées sous le régime de transit communautaire ou
+commun, à l’égard de laquelle le (la) soussigné(e) a consenti à engager sa responsabilité par la délivrance de titres de garantie isolée et ce à concurrence d’un montant
+maximal de 7000 euros par titre.
+2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des autorités compétentes des pays visés au par. 1, le paiement des sommes demandées,
+jusqu’à concurrence de 7000 euros par titre de garantie isolée et sans pouvoir le
+différer au-delà d’un délai de trente jours à compter de la date de la demande, à
+moins qu’il (elle) ou toute autre personne intéressée n’établisse avant l’expiration de
+ce délai, à la satisfaction des autorités compétentes, que pour l’opération de transit
+considérée, le régime a pris fin.
+64
+65
+66
+67
+
+128
+
+Nom et prénom ou raison sociale.
+Adresse complète.
+Uniquement pour les opérations de transit communautaire.
+Uniquement pour les opérations de transit communautaire.
+
+0.631.242.04
+
+Régime de transit commun
+
+Les autorités compétentes peuvent, à la demande du (de la) soussigné(e) et pour
+toutes raisons reconnues valables, proroger au-delà du délai de trente jours à compter de la date de la demande de paiement, le délai dans lequel le (la) soussigné(e) est
 tenu(e) d’effectuer le paiement des sommes demandées. Les frais résultant de
 l’octroi de ce délai supplémentaire, notamment les intérêts, doivent être calculés de
 telle façon que leur montant soit équivalent à celui qui serait exigé à cet effet sur le
@@ -8531,31 +8649,34 @@ Nom et prénom ou raison sociale et adresse complète
 
 Le (la) soussigné(e) reconnaît que toutes correspondances, significations et, plus
 généralement, toutes formalités ou procédures relatives au présent engagement
-adressées ou accomplies par écrit à l’un des domiciles élus seront acceptées et dûment remises à lui-même (elle-même).
+adressées ou accomplies par écrit à l’un des domiciles élus seront acceptées et
+dûment remises à lui-même (elle-même).
 Le (la) soussigné(e) reconnaît la compétence des juridictions respectives des lieux
 où il (elle) a fait élection de domicile.
 
 68
 
-128
-
 Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation d’un de
-ces pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toutes communications qui lui sont destinées et les engagements prévus au par. 4 al. 2 et 4 doivent
-être stipulés mutatis mutandis. Les juridictions respectives des lieux de domicile de la
-caution et des mandataires sont compétentes pour connaître des litiges concernant le présent cautionnement.
+ces pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toutes
+communications qui lui sont destinées et les engagements prévus au par. 4 deuxième et
+quatrième alinéas doivent être stipulés mutatis mutandis. Les juridictions respectives des
+lieux de domicile de la caution et des mandataires sont compétentes pour connaître des
+litiges concernant le présent cautionnement.
 
-Régime de transit commun
+129
 
 0.631.242.04
+
+Régime général
 
 Le (la) soussigné(e) s’engage à maintenir les élections de domicile ou, s’il (elle) est
 conduit(e) à modifier l’un ou plusieurs des domiciles élus, à en informer au préalable
 le bureau de garantie.
 Fait à ...................................................... ,
 
-le .............................................................
+le ............................................................
 
-(Signature)69 ..................................................................................................................
+(Signature)69 .................................................................................................................
 II. Acceptation du bureau de garantie
 Bureau de garantie ........................................................................................................
 Engagement de la caution accepté le ............................................................................
@@ -8563,14 +8684,14 @@ Engagement de la caution accepté le ...........................................
 
 69
 
-Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à
-titre de caution».
+130
 
-129
+Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon
+à titre de caution».
 
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Annexe B 3
 (recto)
@@ -8588,7 +8709,7 @@ Le présent titre, émis le ..........................., est valable jusqu’à 
 7000 euros pour une opération de transit communautaire/commun débutant au
 plus tard le...................................... et vis-à-vis de laquelle agit en tant que
 principal obligé .....................................................................................................
-................................................................................................................................
+...............................................................................................................................
 (nom ou raison sociale et adresse)
 
 .............................................................
@@ -8620,11 +8741,12 @@ Signature
 
 1 Biffer les mentions inutiles
 
-130
-
-Régime de transit commun
+131
 
 0.631.242.04
+
+Régime général
+
 Annexe B 4
 
 Régime de transit commun/transit communautaire
@@ -8636,14 +8758,15 @@ domicilié(e) à71 .............................................................
 se rend caution solidaire au bureau de garantie de .......................................................
 à concurrence d’un montant maximal de ......................................................................
 représentant 100/50/30 %72 du montant de référence ...................................................
-envers la Communauté européenne constituée du Royaume de Belgique, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne,
-de la République d’Estonie, de la République hellénique, du Royaume d’Espagne, de
-la République française, de l’Irlande, de la République italienne, de la République de
-Chypre, de la République de Lettonie, de la République de Lituanie, du
-Grand-Duché de Luxembourg, de la République de Hongrie, de la République de
+envers la Communauté européenne constituée du Royaume de Belgique, de la
+République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de la République hellénique, du Royaume
+d’Espagne, de la République française, de l’Irlande, de la République italienne, de la
+République de Chypre, de la République de Lettonie, de la République de Lituanie,
+du Grand-duché de Luxembourg, de la République de Hongrie, de la République de
 Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de
 Pologne, de la République portugaise, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède, du RoyaumeUni de Grande-Bretagne et d’Irlande du Nord et la République d’Islande, le
-Royaume de Norvège, la Confédération suisse, la Principauté d’Andorre et la République de Saint-Marin73, pour tout ce dont74 ................................................................
+Royaume de Norvège, la Roumanie, la Confédération suisse, la Principauté
+d’Andorre et la République de Saint-Marin73 pour tout ce dont74 ...............................
 .......................................................................................................................................
 est ou deviendrait débiteur envers les pays précités tant en principal et additionnel
 que pour frais et accessoires, à l’exclusion des pénalités, au titre de la dette constituée des droits et des autres impositions applicables aux marchandises placées sous
@@ -8651,28 +8774,30 @@ le régime de transit communautaire ou commun.
 2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des autorités compétentes des pays visés au point 1, le paiement des sommes demandées,
 jusqu’à concurrence du montant maximal précité et sans pouvoir le différer au-delà
 d’un délai de trente jours à compter de la date de la demande, à moins qu’il (elle) ou
-toute autre personne intéressée n’établisse, avant l’expiration de ce délai, à la satis70
+
+70
 71
 72
 73
 
 74
 
+132
+
 Nom et prénom ou raison sociale.
 Adresse complète.
 Biffer les mentions inutiles.
-Biffer le nom de la ou des Parties contractantes ou des Etats (Andorre et Saint-Marin)
-dont le territoire ne sera pas emprunté. Les références à la Principauté d’Andorre et
-à la République de Saint-Marin ne valent qu’à l’égard des opérations de transit communautaire.
+Biffer le nom de la ou des parties contractantes ou des Etats (Andorre et Saint-Marin)
+dont le territoire ne sera pas emprunté. Les références à la Principauté d’Andorre et à
+la République de Saint-Marin ne valent qu’à l’égard des opérations de transit
+communautaire.
 Nom et prénom ou raison sociale et adresse complète du principal obligé.
-
-131
 
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
-faction des autorités compétentes, que pour l’opération de transit considérée, le
+toute autre personne intéressée n’établisse, avant l’expiration de ce délai, à la satisfaction des autorités compétentes, que pour l’opération de transit considérée, le
 régime a pris fin.
 Les autorités compétentes peuvent, à la demande du (de la) soussigné(e) et pour
 toutes raisons reconnues valables, proroger au-delà du délai de trente jours à compter de la date de la demande de paiement, le délai dans lequel le (la) soussigné(e) est
@@ -8716,48 +8841,50 @@ Nom et prénom ou raison sociale et adresse complète
 
 ..................................................................................
 
-Le (la) soussigné(e) reconnaît que toutes correspondances, significations et plus
-généralement toutes formalités ou procédures relatives au présent engagement
-adressées ou accomplies par écrit à l’un des domiciles élus seront acceptées et dûment remises à lui-même (elle-même).
-Le (la) soussigné(e) reconnaît la compétence des juridictions respectives des lieux
-où il (elle) a fait élection de domicile.
 75
 
-132
-
 Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation d’un de
-ces pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toutes communications qui lui sont destinées et les engagements prévus au par. 4 deuxième et quatrième alinéas doivent être stipulés mutatis mutandis. Les juridictions respectives des
+ces pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toutes
+communications qui lui sont destinées et les engagements prévus au par. 4 deuxième et
+quatrième alinéas doivent être stipulés mutatis mutandis. Les juridictions respectives des
 lieux de domicile de la caution et des mandataires sont compétentes pour connaître des
 litiges concernant le présent cautionnement.
-
-Régime de transit commun
-
-0.631.242.04
-
-Le (la) soussigné(e) s’engage à maintenir les élections de domicile ou, s’il (elle) est
-conduit(e) à modifier l’un ou plusieurs des domiciles élus, à en informer au préalable
-le bureau de garantie.
-Fait à ...................................................... ,
-
-le .............................................................
-
-(Signature)76 ..................................................................................................................
-II. Acceptation du bureau de garantie
-Bureau de garantie ........................................................................................................
-Engagement de la caution accepté le ............................................................................
-(Cachet et signature)»....................................................................................................
-
-76
-
-Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à
-titre de caution pour le montant de ....................................», en indiquant le montant en
-toutes lettres.
 
 133
 
 0.631.242.04
 
 Régime général
+
+Le (la) soussigné(e) reconnaît que toutes correspondances, significations et plus
+généralement toutes formalités ou procédures relatives au présent engagement
+adressées ou accomplies par écrit à l’un des domiciles élus seront acceptées et
+dûment remises à lui-même (elle-même).
+Le (la) soussigné(e) reconnaît la compétence des juridictions respectives des lieux
+où il (elle) a fait élection de domicile.
+Le (la) soussigné(e) s’engage à maintenir les élections de domicile ou, s’il (elle) est
+conduit(e) à modifier l’un ou plusieurs des domiciles élus, à en informer au préalable
+le bureau de garantie.
+Fait à ...................................................... ,
+
+le ............................................................
+
+(Signature)76 .................................................................................................................
+II. Acceptation du bureau de garantie
+Bureau de garantie ........................................................................................................
+Engagement de la caution accepté le ............................................................................
+(Cachet et signature) .....................................................................................................
+
+76
+
+134
+
+Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon
+à titre de caution pour le montant de ……… », en indiquant le montant en toutes lettres.
+
+0.631.242.04
+
+Régime de transit commun
 
 Annexe B 5
 TC 31 – Certificat de garantie globale
@@ -8784,8 +8911,8 @@ Code monnaie:
 7. Le bureau de garantie certifie que le principal obligé désigné ci-dessus a constitué une
 garantie globale valable pour les opérations de transit communautaire/commun empruntant
 les territoires douaniers indiqués ci-après dont le nom n’est pas biffé:
-COMMUNAUTÉ EUROPÉENNE, ISLANDE, NORVÈGE, SUISSE, ANDORRE (*),
-SAINT-MARIN (*)
+COMMUNAUTÉ EUROPÉENNE, ISLANDE, NORVÈGE, ROUMANIE, SUISSE,
+ANDORRE (*), SAINT-MARIN (*)
 8. Mentions particulières
 9. Délai de validité prolongé jusqu’au
 Jour
@@ -8809,18 +8936,18 @@ A...................................., le .........................
 (signature d’un fonctionnaire et cachet du
 bureau de garantie)
 
+(date)
+
 (signature d’un fonctionnaire et cachet du
 bureau de garantie)
 
 (*) uniquement pour les opérations de transit communautaire
 
-134
-
-(date)
+135
 
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Annexe B 5
 (verso)
@@ -8832,6 +8959,8 @@ signature de la
 personne habilitée
 
 1
+
+136
 
 12. Signature du
 principal obligé1
@@ -8847,11 +8976,9 @@ principal obligé1
 Lorsque le principal obligé est une personne morale, le signataire dans la case 12 doit
 faire suivre sa signature de l’indication de ses nom, prénom et qualité
 
-135
-
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Annexe B 6
 TC 33 – Certificat de dispense de garantie
@@ -8873,10 +9000,10 @@ adresse complète et pays)
 en chiffres:
 en lettres:
 Code monnaie:
-7. Le bureau de garantie certifie que le principal obligé désigné ci-dessus bénéficie d’une
+6. Le bureau de garantie certifie que le principal obligé désigné ci-dessus bénéficie d’une
 dispense de garantie pour couvrir ses opérations de transit communautaire/commun empruntant les territoires douaniers indiqués ci-après dont le nom n’est pas biffé:
-COMMUNAUTÉ EUROPÉENNE, ISLANDE, NORVÈGE, SUISSE, ANDORRE (*),
-SAINT-MARIN (*)
+COMMUNAUTÉ EUROPÉENNE, ISLANDE, NORVÈGE, ROUMANIE, SUISSE,
+ANDORRE (*), SAINT-MARIN (*)
 7. Mentions particulières
 8. Délai de validité prolongé jusqu’au
 Jour
@@ -8900,18 +9027,18 @@ A...................................., le .........................
 (signature d’un fonctionnaire et cachet du
 bureau de garantie)
 
+(date)
+
 (signature d’un fonctionnaire et cachet du
 bureau de garantie)
 
 (*) uniquement pour les opérations de transit communautaire
 
-136
-
-(date)
+137
 
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Annexe B 6
 (verso)
@@ -8923,6 +9050,8 @@ signature de la
 personne habilitée
 
 1
+
+138
 
 11. Signature du
 principal obligé1
@@ -8938,12 +9067,9 @@ principal obligé1
 Lorsque le principal obligé est une personne morale, le signataire dans la case 11 doit
 faire suivre sa signature de l’indication de ses nom, prénom et qualité
 
-137
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
-
 Annexe B 7
 
 Notice relative aux certificats de garantie globale et
@@ -9078,10 +9204,11 @@ Begränsad giltighet
 EN
 
 Limited validity
+139
 
-138
+0.631.242.04
 
-Régime de transit commun
+Régime général
 
 –
 
@@ -9095,7 +9222,11 @@ NO
 
 Begrenset gyldighet
 
-0.631.242.04
+–
+
+RO
+
+Validitate limitată
 
 1.2.2. Lorsque le principal obligé s’est engagé à ne déposer la déclaration de transit
 qu’auprès d’un seul bureau de départ, le nom de ce bureau est porté en lettres majuscules en case 8 du certificat de garantie globale ou en case 7 du certificat de dispense
@@ -9118,11 +9249,11 @@ est le représentant habilité du principal obligé.
 de garantie globale
 Les modalités et mentions figurent au point 4 de l’annexe IV de l’appendice I.
 
-139
+140
 
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Annexe C 1
 
@@ -9146,11 +9277,12 @@ Cachet spécial
 5. Expéditeur agrée
 6. Autorisation
 
-140
-
-Régime de transit commun
+141
 
 0.631.242.04
+
+Régime général
+
 Annexe C 2
 
 Etiquette
@@ -9158,12 +9290,11 @@ Etiquette
 
 Couleurs: noir sur vert.
 
-141
+142
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
-
 Annexe D 1
 
 Note explicative relative à l’utilisation des déclarations de transit
@@ -9207,13 +9338,13 @@ caractères indiqué. Une virgule dans la longueur du champ indique que l’attr
 peut contenir des décimaux; dans ce cas, le chiffre précédant la virgule indique la
 longueur totale de l’attribut et le chiffre qui suit la virgule indique le nombre maximal de décimaux.
 
-142
+143
 
-Régime de transit commun
+0.631.242.04
 
 Titre II
 
-0.631.242.04
+Régime général
 
 Structure de la déclaration de transit EDI
 
@@ -9269,15 +9400,15 @@ Marques de scellés
 Garantie
 –
 
+144
+
 Référence de la garantie
 – Limite de validité CE
 – Limite de validité non CE
 
-143
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 B. Eléments d’information figurant sur la déclaration de transit
 Opération de transit
@@ -9344,11 +9475,11 @@ Type/longueur:
 (case no 17a)
 a2
 
-Cet attribut est utilisé si un seul pays de destination est déclaré. Le code pays figurant dans l’annexe D 2 doit alors être utilisé. Dans ce cas, l’attribut «Pays de desti144
-
-Régime de transit commun
+Cet attribut est utilisé si un seul pays de destination est déclaré. Le code pays figurant dans l’annexe D 2 doit alors être utilisé. Dans ce cas, l’attribut «Pays de desti145
 
 0.631.242.04
+
+Régime général
 
 nation» du groupe de données «ARTICLE DE MARCHANDISES» ne peut pas être
 utilisé. Si plusieurs pays de destination sont déclarés, l’attribut correspondant du
@@ -9420,11 +9551,11 @@ n ..2
 
 L’utilisation de cet attribut est facultative pour les parties contractantes conformément à l’annexe A 7.
 
-145
+146
 
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Mode de transport à la frontière
 Type/longueur:
@@ -9491,11 +9622,11 @@ an ..17
 
 L’utilisation de cet attribut est facultative si le groupe de données «RÉSULTAT DU
 CONTRÔLE» est utilisé. Si l’attribut est utilisé, il convient d’indiquer avec précision l’endroit où les marchandises peuvent être examinées. Si le groupe de données
-146
-
-Régime de transit commun
+147
 
 0.631.242.04
+
+Régime général
 
 «RÉSULTAT DU CONTRÔLE» n’est pas utilisé, l’attribut ne peut pas l’être non
 plus. Les attributs «Localisation agréée des marchandises»/«Code de localisation
@@ -9555,16 +9686,15 @@ a2
 Le code langue figurant dans l’annexe D 2 est utilisé pour définir la langue (LNG)
 du champ à contenu libre correspondant.
 Opérateur expéditeur
+Nombre: 1
+
+148
 
 (case no 2)
 
-Nombre: 1
-
-147
-
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Ce groupe de données est utilisé lorsqu’un seul expéditeur est déclaré. Dans ce cas,
 le groupe de données «OPÉRATEUR EXPÉDITEUR» du groupe de données
@@ -9634,14 +9764,14 @@ DESTINATAIRE» du groupe «ARTICLE DE MARCHANDISES» ne peut pas être
 utilisé.
 Nom
 Type/longueur:
-148
 
 (case no 8)
 an ..35
+149
 
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Cet attribut doit être utilisé.
 (case no 8)
@@ -9713,11 +9843,11 @@ figurant dans l’annexe D 2 doivent être utilisés. L’attribut «Pays d’ex
 groupe de données «OPÉRATION DE TRANSIT» ne peut pas être utilisé. Si un
 seul pays d’expédition est déclaré, l’attribut correspondant du groupe de données
 «OPÉRATION DE TRANSIT» doit être utilisé.
-149
+150
 
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Pays de destination
 Type/longueur:
@@ -9781,15 +9911,16 @@ n ..11,3
 
 L’utilisation de cet attribut est facultative pour les parties contractantes.
 – Opérateur expéditeur
-Nombre: 1
-
-150
 
 (ex case no 2)
 
+Nombre: 1
+
+151
+
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Ce groupe de données ne peut pas être utilisé lorsqu’un seul expéditeur est déclaré.
 Dans ce cas, c’est le groupe de données «OPÉRATEUR EXPÉDITEUR» apparaissant dans la partie «OPÉRATION DE TRANSIT» qui est utilisé.
@@ -9857,14 +9988,14 @@ commun. Lorsqu’un seul destinataire est déclaré, le groupe de données «OP�
 pas être utilisé.
 Nom
 Type/longueur:
+152
 
 (ex case no 8)
 an ..35
-151
 
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Cet attribut doit être utilisé.
 (ex case no 8)
@@ -9936,15 +10067,15 @@ Ce groupe de données est utilisé lorsque la déclaration de transit concerne d
 Code produits sensibles
 Type/longueur:
 
-152
+(case no 31)
 
 n ..2
 
-(case no 31)
-
-Régime de transit commun
+153
 
 0.631.242.04
+
+Régime général
 
 Le code figurant dans l’annexe D 2 doit être utilisé si le code des marchandises ne
 suffit pas à identifier d’une façon univoque une marchandise couverte par l’annexe I
@@ -10009,15 +10140,14 @@ n ..5
 Cet attribut est utilisé lorsque l’attribut «Nature des colis» contient un code figurant
 dans l’annexe D 2 signifiant «Marchandises non emballées» (NE). Dans le cas contraire, il ne peut pas être utilisé.
 – Références administratives antérieures
+Nombre: 9
+154
 
 (case no 40)
 
-Nombre: 9
-153
-
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Ce groupe de données est utilisé lorsque l’attribut «Type de déclaration» des parties
 «OPÉRATION DE TRANSIT» ou «ARTICLE DE MARCHANDISES» contient les
@@ -10090,14 +10220,14 @@ a2
 
 Le code langue figurant dans l’annexe D 2 est utilisé pour définir la langue (LNG)
 lorsque le champ à contenu libre correspondant est utilisé.
-154
+155
 
-Régime de transit commun
+0.631.242.04
+
+Régime général
 
 Informations complémentaires
 Type/longueur:
-
-0.631.242.04
 
 (case no 44)
 
@@ -10163,13 +10293,13 @@ a2
 Le code langue figurant dans l’annexe D 2 est utilisé pour définir la langue (LNG)
 lorsque le champ à contenu libre est utilisé.
 
-155
+156
 
-0.631.242.04
-
-Régime général
+Régime de transit commun
 
 Bureau de douane de départ
+
+0.631.242.04
 
 (case C)
 
@@ -10197,7 +10327,7 @@ Type/longueur:
 an ..17
 
 Cet attribut est utilisé lorsque le groupe de données «Contrôle du résultat» contient
-le code A 3 ou lorsque l'attribut «NRG est utilisé».
+le code A 3 ou lorsque l’attribut «NRG est utilisé».
 Nom
 Type/longueur:
 
@@ -10241,11 +10371,11 @@ an ..35
 Cet attribut est utilisé lorsque l’attribut «Numéro d’identification» est utilisé et que
 les autres attributs de ce groupe de données ne sont pas déjà connus par le système.
 
-156
-
-Régime de transit commun
+157
 
 0.631.242.04
+
+Régime général
 
 NAD LNG
 Type/longueur:
@@ -10305,19 +10435,19 @@ Ce groupe de données doit être utilisé.
 Numéro de référence
 Type/longueur:
 
-(case no 53)
-
 an ..8
 
 Le code figurant dans l’annexe D 2 doit être utilisé.
 
-157
+158
 
-0.631.242.04
+(case no 53)
 
-Régime général
+Régime de transit commun
 
 Opérateur destinataire agréé
+
+0.631.242.04
 
 (case no 53)
 
@@ -10376,6 +10506,8 @@ Ce groupe de données est utilisé.
 Marques des scellés
 Type/longueur:
 
+(case D)
+
 an ..20
 
 Cet attribut doit être utilisé.
@@ -10385,13 +10517,11 @@ Type/longueur:
 a2
 
 Le code langue (LNG) figurant dans l’annexe D 2 doit être utilisé.
-158
-
-(case D)
+159
 
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Garantie
 Nombre: 9
@@ -10476,11 +10606,11 @@ nationales qui souhaitent inclure le numéro de référence du bureau de garanti
 le NRG peuvent utiliser jusqu’aux six premiers caractères du code pour introduire le
 code national du bureau de garantie.
 
-159
+160
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 Le champ 4 doit être rempli avec une valeur servant de chiffre de contrôle pour les
 champs 1 à 3 du NRG. Il permet de déceler une erreur lors de la saisie des premiers
@@ -10530,11 +10660,11 @@ a2
 Ce groupe de données est utilisé lorsque la case ‹Type de garantie› contient le code
 ‹0›, ‹1›, ‹2›, ‹4› ou ‹9›.»
 
-160
+161
 
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Annexe D 2
 
@@ -10596,6 +10726,7 @@ Bac en acier
 Bac isotherme
 Bâche
 Bague
+162
 
 AE
 AM
@@ -10608,9 +10739,9 @@ SS
 EI
 CZ
 RG
-161
 
-0.631.242.04
+Régime de transit commun
+
 Balle comprimée
 Balle non comprimée
 Ballon non protégé
@@ -10659,10 +10790,7 @@ Caisse en bois naturel
 Caisse en bois naturel, à panneaux étanches aux pulvérulents
 Caisse en bois naturel, ordinaire
 
-162
-
-Régime général
-
+0.631.242.04
 BL
 BN
 BF
@@ -10711,8 +10839,9 @@ DH
 QQ
 QP
 
-Régime de transit commun
+163
 
+0.631.242.04
 Caisse en bois reconstitué
 Caisse en carton, à plusieurs niveaux
 Caisse en contreplaqué
@@ -10761,7 +10890,10 @@ Cuvette
 Cylindre
 Dame-jeanne non protégée
 
-0.631.242.04
+164
+
+Régime général
+
 4F
 DC
 4D
@@ -10810,11 +10942,9 @@ BM
 CY
 DJ
 
-163
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 Dame-jeanne protégée
 Définition commune
@@ -10859,8 +10989,6 @@ Emballage de présentation, en métal
 Emballage de présentation, en plastique
 Emballage en carton, avec trous de préhension
 
-164
-
 DP
 ZZ
 SD
@@ -10896,9 +11024,11 @@ ID
 IC
 IK
 
-Régime de transit commun
+165
 
 0.631.242.04
+
+Régime général
 
 Emballage, enrobé dans du papier
 Emballage sous vide
@@ -10948,6 +11078,8 @@ Grand récipient pour vrac liquide, en matériau composite, avec récipient
 intérieur en plastique rigide
 Grand récipient pour vrac liquide, en matériau composite, avec récipient
 
+166
+
 IG
 VP
 SW
@@ -10994,11 +11126,9 @@ WL
 ZQ
 ZR
 
-165
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 intérieur en plastique souple
 Grand récipient pour vrac liquide, en plastique rigide, autoportant
@@ -11048,8 +11178,6 @@ Grand récipient pour vrac, en tissu de plastique, avec doublure
 Grand récipient pour vrac, en tissu de plastique, avec revêtement intérieur
 Grand récipient pour vrac, en tissu de plastique, avec revêtement intérieur
 
-166
-
 ZK
 ZJ
 WM
@@ -11086,9 +11214,11 @@ WQ
 WP
 WR
 
-Régime de transit commun
+167
 
 0.631.242.04
+
+Régime général
 
 et doublure
 Grand récipient pour vrac, en tissu de plastique, sans revêtement intérieur
@@ -11138,6 +11268,8 @@ Planche («board»)
 Planche («plank»)
 Planches («boards») en ballot, botte, faisceau
 
+168
+
 WN
 WF
 WJ
@@ -11183,9 +11315,8 @@ BD
 PN
 BY
 
-167
+Régime de transit commun
 
-0.631.242.04
 Planches («planks») en ballot, botte, faisceau
 Plaque
 Plaques en ballot, botte, faisceau
@@ -11234,10 +11365,7 @@ Sachet («pouch»)
 Sachet («sachet»)
 Sans objet
 
-168
-
-Régime général
-
+0.631.242.04
 PZ
 PG
 PY
@@ -11286,7 +11414,11 @@ PO
 SH
 NA
 
-Régime de transit commun
+169
+
+0.631.242.04
+
+Régime général
 
 Seau
 Tige
@@ -11315,7 +11447,6 @@ Vrac, solide, particules fines («poudres»)
 Vrac, solide, particules granuleuses («grains»)
 Vrac, solide, particules grosses («nodules»)
 
-0.631.242.04
 PL
 RD
 RZ
@@ -11389,15 +11520,15 @@ T2L
 
 Document administratif unique certifiant le caractère communautaire des marchandises.
 
-169
+170
 
-0.631.242.04
+Régime de transit commun
 
 T2LF
 
 =
 
-Régime général
+0.631.242.04
 
 Document administratif unique certifiant le caractère communautaire des marchandises dans les échanges entre parties du territoire
 douanier de la Communauté qui appliquent les règles communautaires relatives à la taxe sur la valeur ajoutée et parties dudit territoire qui ne les appliquent pas.
@@ -11437,8 +11568,6 @@ Certificat vétérinaire
 Certificat d’origine (terme générique)
 Déclaration d’origine
 
-170
-
 2
 3
 18
@@ -11470,9 +11599,11 @@ Déclaration d’origine
 861
 862
 
+171
+
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Certificat d’origine préférentiel
 Certificat d’origine SPG
@@ -11550,11 +11681,11 @@ Le champ 2 doit être rempli librement avec un code alphanumérique composé de 
 caractères. Ces six caractères permettent aux administrations nationales de définir
 une hiérarchie entre les bureaux de douane, s’il y a lieu.
 
-171
+172
 
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Annexe D 3
 
@@ -11694,13 +11825,13 @@ Remarques:
 No.
 Signature:
 
-172
-
 Cachet:
+
+173
 
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 1
 
@@ -11768,8 +11899,6 @@ Ident. et nat. nouv. moyen transport:
 (1) Ident. nouveau conteneur:
 
 Ctr.
-
-(1) Indiquer 1 si OUI ou 0 si NON.
 F VISA DES
 AUTORITES
 COMPETENTES
@@ -11794,6 +11923,8 @@ Information déjà saisie dans le système
 (1) Ident. nouveau conteneur:
 
 Ctr.
+
+(1) Indiquer 1 si OUI ou 0 si NON.
 
 Cachet:
 
@@ -11839,13 +11970,13 @@ Remarques:
 No.
 Signature:
 
-Cachet:
+174
 
-173
+Cachet:
 
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Annexe D 4
 
@@ -11921,11 +12052,11 @@ listes d’articles),
 
 ne doit pas être utilisée lors de la présence d’un seul article,
 
-174
-
-Régime de transit commun
+175
 
 0.631.242.04
+
+Régime général
 
 3. dans l’espace situé à droite de la case no 8:
 le nom et l’adresse du bureau de douane auquel l’exemplaire de renvoi du document
@@ -11981,16 +12112,15 @@ moyen de l’exemplaire de renvoi B du document d’accompagnement transit (comp
 informatisé mais le bureau de destination réel ne l’est pas (en cas de
 changement du bureau de destination):
 
-175
+176
+
+Régime de transit commun
 
 0.631.242.04
+
 –
 
 4.
-
-176
-
-Régime général
 
 les résultats du contrôle sont envoyés au bureau de départ au
 moyen d’une photocopie du document d’accompagnement transit,
@@ -11998,9 +12128,11 @@ exemplaire A (comportant éventuellement une liste d’articles).
 Le bureau de destination déclaré n’est pas raccordé au système de transit informatisé mais le bureau de destination réel l’est (en cas de changement du bureau de destination):
 – les résultats du contrôle sont envoyés au bureau de départ par liaison électronique.
 
+177
+
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Annexe D 5
 Liste d’articles
@@ -12069,6 +12201,8 @@ Masse nette
 Expéditeur / Exportateur
 (2)
 
+178
+
 Désignation
 des marchandises
 (31.4)
@@ -12083,11 +12217,9 @@ Certificats et autorisations
 Destinataire
 (8)
 
-177
-
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Liste d’articles
 
@@ -12156,8 +12288,6 @@ Masse nette
 Expéditeur / Exportateur
 (2)
 
-178
-
 Désignation
 des marchandises
 (31.4)
@@ -12172,9 +12302,12 @@ Certificats et autorisations
 Destinataire
 (8)
 
-Régime de transit commun
+179
 
 0.631.242.04
+
+Régime général
+
 Annexe D 6
 
 Notes explicatives et éléments d’information (données)
@@ -12223,11 +12356,11 @@ d)
 les cases restantes sont remplies comme indiqué dans l’annexe A 7, sous
 forme codée s’il y a lieu.
 
-179
+180
 
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Appendice IV77
 
@@ -12254,6 +12387,9 @@ d’assistance est adressée.
 Champ d’application
 Art. 3
 Le présent appendice s’applique:
+
+77
+
 a)
 
 à toutes les créances se rapportant à une dette visée à l’art. 3, point l) de
@@ -12264,18 +12400,16 @@ b)
 
 aux frais et intérêts relatifs au recouvrement des créances visées ci-dessus.
 
-77
-
-180
-
 Introduit par l’ac. du 22 nov. 1996, approuvé par l’Ass. féd. le 7 déc. 1995 et en vigueur
 depuis le 1er juillet 1996 (RO 1997 1055 1054; FF 1995 III 325). Mis à jour selon l’art. 6
 de la D no 1/2000 de la Commission mixte CEE-AELE du 20 déc. 2000
 (RS 0.631.242.049).
 
-Régime de transit commun
+181
 
 0.631.242.04
+
+Régime général
 
 Communication et utilisation des renseignements
 Art. 4
@@ -12322,11 +12456,11 @@ l’autorité requérante a son siège.
 et l’objet de l’acte ou de la décision à notifier et, le cas échéant, le nom et l’adresse
 du débiteur et la créance visée dans l’acte ou la décision, ainsi que tout autre renseignement utile.
 
-181
+182
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 3. L’autorité requise informe sans délai l’autorité requérante de la suite donnée à la
 demande de notification et plus particulièrement de la date à laquelle la décision ou
@@ -12369,11 +12503,11 @@ requérante précisant la date à partir de laquelle l’exécution est possible
 règles de droit en vigueur dans le pays où elle a son siège et confirmant que les
 conditions prévues au par. 2 sont réunies.
 
-182
-
-Régime de transit commun
+183
 
 0.631.242.04
+
+Régime général
 
 5. L’autorité requérante adresse à l’autorité requise, dès qu’elle en a connaissance,
 tous renseignements utiles se rapportant à l’affaire qui a motivé la demande de
@@ -12403,11 +12537,11 @@ requise a son siège.
 Art. 11
 L’autorité requise informe sans délai l’autorité requérante des suites qu’elle a données à la demande de recouvrement.
 
-183
+184
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 Actions en contestation
 Art. 12
@@ -12441,11 +12575,11 @@ siège le permettent.
 et 14 s’appliquent mutatis mutandis.
 3. La demande de prise de mesures conservatoires est établie selon le modèle figurant à l’annexe IV du présent appendice.
 
-184
-
-Régime de transit commun
+185
 
 0.631.242.04
+
+Régime général
 
 Exceptions
 Art. 14
@@ -12497,11 +12631,11 @@ c)
 qu’aux autorités judiciaires saisies des affaires concernant le recouvrement
 des créances.
 
-185
+186
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 Langues
 Art. 17
@@ -12530,11 +12664,12 @@ actes judiciaires ou extrajudiciaires.
 Art. 24 à 26
 (Le présent appendice ne contient pas d’art. 24 à 26)
 
-186
-
-Régime de transit commun
+187
 
 0.631.242.04
+
+Régime général
+
 Annexe I
 
 Dispositions d’application
@@ -12570,11 +12705,11 @@ L’autorité requise accuse réception par écrit (par exemple par télex ou pa
 de la demande de renseignements dans les plus brefs délais et en tout état de cause,
 dans les sept jours suivant celui de cette réception.
 
-187
+188
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 Art. 5
 1. L’autorité requise transmet à l’autorité requérante les renseignements demandés
@@ -12611,11 +12746,11 @@ autorisé à formuler une telle demande.
 A la demande visée au premier alinéa doit être joint en double exemplaire l’acte (ou
 la décision) dont la notification est demandée.
 
-188
-
-Régime de transit commun
+189
 
 0.631.242.04
+
+Régime général
 
 Art. 9
 La demande de notification peut viser toute personne physique ou morale qui, conformément aux dispositions en vigueur dans le pays où l’autorité requérante a son
@@ -12654,11 +12789,11 @@ dispositions en vigueur dans le pays où l’autorité requérante a son siège.
 
 2. Le cas échéant, l’autorité requérante indique à l’autorité requise les biens des personnes visées au par. 1 qui, à sa connaissance, sont détenus par une tierce personne.
 
-189
+190
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 Art. 13
 1. L’autorité requérante indique les montants de la créance à recouvrer à la fois dans
@@ -12692,11 +12827,11 @@ recouvrement qui est intentée dans le pays où l’autorité requérante a son 
 notifiée par écrit (par exemple par télex ou par télécopie) par l’autorité requérante à
 l’autorité requise immédiatement après qu’elle a été informée de cette action.
 
-190
-
-Régime de transit commun
+191
 
 0.631.242.04
+
+Régime général
 
 Art. 17
 1. Si la demande de recouvrement et/ou de prise de mesures conservatoires devient
@@ -12734,11 +12869,11 @@ des intérêts visés à l’art. 9, par. 2, de l’appendice IV, la créance es
 du pays où l’autorité requise a son siège sur la base du taux de change visé à
 l’art. 13, par. 2.
 
-191
+192
+
+Régime de transit commun
 
 0.631.242.04
-
-Régime général
 
 Titre V: Dispositions générales et finales
 Art. 20
@@ -12752,21 +12887,21 @@ Art. 21
 Les renseignements et autres éléments communiqués par l’autorité requise à
 l’autorité requérante sont établis dans la langue officielle ou l’une des langues officielles du pays où l’autorité requise a son siège.»
 
-192
+193
 
 0.631.242.04
 
-Régime de transit commun
-
-Convention du 20 mai 1987
-relative à un régime de transit commun
+Régime général
 
 Annexe II de l’Appendice IV
 (art. 4 de l’appendice IV)
 
+Convention du 20 mai 1987
+relative à un régime de transit commun
 (Désignation de l’autorité requérante,
 adresse, numéro de téléphone, télex,
 comptes bancaires, etc.)
+
 (Lieu et date d’envoi de la demande)
 (No du dossier de l’autorité requérante)
 
@@ -12823,14 +12958,14 @@ Autres autorités requises
 1
 2
 
+194
+
 Personne physique ou morale
 Biffer la mention inutile
 
-193
-
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Convention du 20 mai 1987
 relative à un régime de transit commun
@@ -12903,14 +13038,14 @@ créances
 1
 2
 
-194
-
 Biffer la mention inutile
 Personne physique ou morale
 
+195
+
 0.631.242.04
 
-Régime de transit commun
+Régime général
 
 Annexe III de l’Appendice IV
 (Verso)
@@ -12931,16 +13066,16 @@ destinataire visé dans ladite demande pour les motifs suivants:
 79
 80
 
+196
+
 Biffer la mention inutile
 Indiquer avec précision si la notification a été faite au destinataire en personne ou selon
 une autre procédure.
 Biffer la mention inutile
 
-195
-
 0.631.242.04
 
-Régime général
+Régime de transit commun
 
 Annexe IV de l’Appendice IV
 (art. 6 à 13 de l’appendice IV)
@@ -12982,10 +13117,9 @@ Informations relatives à la ou aux créances
 Nature exacte de
 la ou des
 créances
-
-connus1
-{ présumés
 1
+{ connus
+présumés1
 
 Montant exprimé dans
 la monnaie du pays où
@@ -12996,6 +13130,11 @@ Montant exprimé dans
 la monnaie
 du pays où l’autorité
 requise a son siège
+
+Autres
+renseignements
+
+Montant du principal3
 
 Date à partir de
 laquelle
@@ -13026,22 +13165,14 @@ Total
 
 (Signature)1
 
+a)
+
 Nome et
 adresse
 
 b)
 
 Détail des documents joints
-
-196
-
-Autres
-renseignements
-
-Montant du principal3
-
-a)
-
 1
 2
 3
@@ -13050,8 +13181,16 @@ Taux
 de change
 utilisé
 
+(Cachet officiel)
+
 Biffer la mention inutile
 Personne physique ou morale
 En cas de titre exécutoire global, indiquer le montant des créances de nature différente.
 
-(Cachet officiel)
+197
+
+0.631.242.04
+
+198
+
+Régime général
