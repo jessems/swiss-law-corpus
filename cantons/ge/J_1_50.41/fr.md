@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.41"
 title: "Convention collective cadre dans le commerce de détail"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/169675/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/169676/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30876"
 format: "pdf"
 ---
@@ -265,12 +265,12 @@ La paix du travail sera maintenue pendant la durée de validité de la présente
 
 15.
 
-Rémunération
+Rémunération(1)
 La fixation des salaires individuels tiendra compte des capacités particulières, du poste occupé et de l'engagement personnel du collaborateur.
 Les salaires annuels suivants sont des minimums et comprennent les gratifications, primes et commissions prévues contractuellement. Ils sont divisés par 12 ou 13 selon la
 politique salariale de l'entreprise.
 
-15.1. Apprentis
+15.1. Apprentis (1)
 - Employé(e) en 1 re année d'apprentissage
 
 8 400.- F
@@ -283,32 +283,31 @@ politique salariale de l'entreprise.
 
 13 200.- F
 
-15.2. Personnel fixe
+15.2. Personnel fixe(1)
 - Employé(e) sans CFC :
 
-40 800.- F
+42 000.- F
 
 - Employé(e) avec CFC :
 
-43 200.- F
+43 800.- F
 
 dès 5 ans de pratique professionnelle
 15.3
 
-44 400.- F
+45 000.- F
 
-Personnel temporaire
+Personnel temporaire (1)
 - Employé(e) sans CFC
 
-17.40 F à l'heure
+17.65 F à l'heure
 
-En dessous de 18 ans le salaire
-peut être de 10 % inférieur
+En dessous de 18 ans le salaire peut être de 10 % inférieur
 - Employé(e) avec CFC
 
-18.40 F à l'heure
+18.65 F à l'heure
 
-Ces salaires sont réputés indexés à l'indice des prix suisses à la consommation de juin 2004.
+Ces salaires sont réputés indexés à l'indice des prix suisses à la consommation de juin 2005. (1)
 16.
 
 Adaptation des salaires
@@ -380,7 +379,7 @@ Durée de la convention collective de travail
 L'échéance de la convention collective de travail est fixée au 31 décembre 2006.
 
 Signataires :
-Actions-Unia, syndicat des employé(e)s du tertiaire (Unia, Le Syndicat, dès le 1 er janvier 2005)
+Unia, Le Syndicat
 Syndicat interprofessionnel de travailleuses et travailleurs
 Fédération des artisans et des commerçants
 Association genevoise des détaillants en textiles
@@ -397,7 +396,7 @@ Baumann-Jeanneret SA
 FNAC (Suisse) SA
 Magazine zum Globus (Grands Magasins Globus)
 Papeterie Brachard & Cie SNC
-Association genevoise des exploitants de magasins de stations service
+Association genevoise des exploitants de magasins de stations service (AGEMS)
 
 RSG
 
@@ -407,12 +406,17 @@ J 1 50.41
 
 Convention collective cadre dans le commerce de détail
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-16.11.2004
 
 Entrée en vigueur
+
+16.11.2004
+
 01.08.2005
+
+01.09.2005
+
+01.01.2006
+
+Modifications :
+1. n.t. : 15, 15.1, 15.2, 15.3
