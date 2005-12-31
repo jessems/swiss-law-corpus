@@ -4,8 +4,8 @@ sr: "824.014"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/771"
 title: "Verordnung des EVD vom 22. Dezember 2003 über die Entschädigungen der Mitglieder der Kommissionen des Zivildienstes"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/771/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-771-20040101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/771/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-771-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Kommissionen des Zivildienstes
 
 824.014
 
-vom 22. Dezember 2003 (Stand am 30. Dezember 2003)
+vom 22. Dezember 2003 (Stand am 9. Mai 2006)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 17 Absatz 2 der Kommissionenverordnung vom 3. Juni 19961
@@ -99,12 +99,7 @@ a.
 Arbeiten von Mitgliedern im Auftrag der Kommission (insbesondere spezielles Aktenstudium, das Vorbereiten und Halten von Referaten, das Verfassen von Berichten und Protokollen und Aussprachen mit Mitgliedern des
 Präsidiums);
 
-b.
-
-die Erfüllung der Aufgaben als Präsidentin oder Präsident, als für eine
-Regionalgruppe verantwortliche Person und als Vertreterin oder Vertreter
-der Kommission im Qualitätsregelkreis.
-
+b.4 die Erfüllung der Aufgaben als für eine Regionalgruppe verantwortliche Person und als Vertreterin oder Vertreter der Kommission im Qualitätsregelkreis.
 2 Wer an einem Tag mehr als sieben Stunden Arbeiten gemäss Absatz 1 verrichtet
 
 hat, erhält ein Taggeld nach Artikel 1.
@@ -121,7 +116,7 @@ b.
 4 Die Mitglieder erhalten pro Stellungnahme zur Frage, ob von der persönlichen
 
 Anhörung einer gesuchstellenden Person abgesehen werden könne (Art. 18a Abs. 2
-Zivildienstgesetz vom 6. Okt. 19954), eine Entschädigung im Umfang eines halben
+Zivildienstgesetz vom 6. Okt. 19955), eine Entschädigung im Umfang eines halben
 Stundenansatzes.
 5 Für die Vorbereitung der Anhörung eines Gesuchstellers, der bereits einmal ange-
 
@@ -141,24 +136,20 @@ Weitere Entschädigungen
 1 Die Mitglieder erhalten pro Kalenderjahr für die Benützung der privaten EDV-
 
 Infrastruktur, welche sie für die Erfüllung ihrer Aufgaben benötigen, eine Pauschalentschädigung von 150 Franken.
-2 Die
+2 Die Mitglieder des Präsidiums, ausgenommen die Präsidentin oder der Präsident,
 
-Mitglieder des Präsidiums erhalten zusätzlich pro Kalenderjahr folgende
-Pauschalentschädigungen:
-
+erhalten zusätzlich pro Kalenderjahr eine Pauschalentschädigung von 500 Franken.6
 4
+5
+6
 
 2
 
-a.
-
-die Präsidentin oder der Präsident 800 Franken;
-
-b.
-
-die andern Mitglieder des Präsidiums 500 Franken.
-
+Fassung gemäss Ziff. I der V des EVD vom 20. April 2006, in Kraft seit 1. Jan. 2006
+(AS 2006 1715).
 SR 824.0
+Fassung gemäss Ziff. I der V des EVD vom 20. April 2006, in Kraft seit 1. Jan. 2006
+(AS 2006 1715).
 
 Entschädigungen der Mitglieder der Kommissionen des Zivildienstes
 
@@ -167,17 +158,34 @@ Entschädigungen der Mitglieder der Kommissionen des Zivildienstes
 3 Für Mitglieder, die auf Grund der Kommissionsarbeit besondere, mit zusätzlichem
 
 finanziellem Aufwand verbundene organisatorische Vorkehren für die Betreuung
-von Kindern bis zum vollendeten zwölften Altersjahr oder von pflegebedürftigen
-nahen Angehörigen treffen müssen, erhöht sich das Taggeld nach Artikel 1 um den
-nachgewiesenen finanziellen Mehraufwand, höchstens jedoch um 70 Franken je
-betreute Person und Tag, wenn die Mitglieder:
+von Kindern bis zum vollendeten 12. Altersjahr oder von pflegebedürftigen nahen
+Angehörigen treffen müssen, erhöht sich das Taggeld nach Artikel 1 um den nachgewiesenen finanziellen Mehraufwand, höchstens jedoch um 70 Franken je betreute
+Person.7
+Art. 4a8
+
+Entschädigung der Präsidentin oder des Präsidenten
+
+1 Die Präsidentin oder der Präsident erhält für die Erfüllung der Aufgabe eine Ent-
+
+schädigung von 80 000 Franken pro Kalenderjahr.
+2 Zusätzlich entschädigt werden:
+
 a.
 
-nicht erwerbstätig sind; oder
+die Teilnahme an Anhörungstagen (Art. 1 Abs. 1 Bst. a);
 
 b.
 
-mit einem Beschäftigungsgrad von insgesamt weniger als 50 Prozent ausschliesslich unselbständig erwerbstätig sind.
+die Stellungnahme zur Frage, ob von der persönlichen Anhörung einer gesuchstellenden Person abgesehen werden könne (Art. 2 Abs. 4);
+
+c.
+
+die Vorbereitung der Anhörung einer gesuchstellenden Person, die bereits
+einmal angehört wurde (Art. 2 Abs. 5);
+
+d.
+
+die Mitwirkung im Beschwerdeverfahren (Art. 3).
 
 Art. 5
 
@@ -188,11 +196,12 @@ Abrechnungen
 Zivildienst (Vollzugsstelle) ein, soweit die Vollzugsstelle sie nicht selbst erstellt.
 2 Folgende Stellen visieren die Abrechnungen vor der Auszahlung:
 
+7
+8
+
 a.
 
-Die Regionalzentren des Zivildienstes visieren die Abrechnungen im
-Zusammenhang mit persönlichen Anhörungen und Stellungnahmen zu
-Beschwerden.
+Die Regionalzentren des Zivildienstes visieren die Abrechnungen im Zusammenhang mit persönlichen Anhörungen und Stellungnahmen zu Beschwerden.
 
 b.
 
@@ -205,9 +214,20 @@ c.
 Die Präsidentin oder der Präsident visiert die Abrechnungen der Mitglieder
 des Präsidiums.
 
+Fassung gemäss Ziff. I der V des EVD vom 20. April 2006, in Kraft seit 1. Jan. 2006
+(AS 2006 1715).
+Eingefügt durch Ziff. I der V des EVD vom 20. April 2006, in Kraft seit 1. Jan. 2006
+(AS 2006 1715).
+
+3
+
+824.014
+
+Arbeitsleistungen im öffentlichen Interesse
+
 2. Abschnitt:
 Entschädigungen der Mitglieder der Anerkennungskommission
-(Art. 43 Zivildienstgesetz vom 6. Okt. 19955)
+(Art. 43 Zivildienstgesetz vom 6. Okt. 19959)
 
 Art. 6
 
@@ -223,17 +243,7 @@ Sitzungen nach Absprache mit der Vollzugsstelle Taggelder je nach Aufwand.
 
 stelle, ob Mitgliedern zusätzliche Taggelder für spezielles Aktenstudium, die Vorbereitung von Referaten und die Verfassung von Berichten ausgerichtet werden, und
 visiert die entsprechenden Abrechnungen.
-
-5
-
-SR 824.0
-
-3
-
-824.014
 Art. 7
-
-Arbeitsleistungen im öffentlichen Interesse
 
 Weitere Entschädigungen
 
@@ -263,12 +273,22 @@ Entschädigungen der Präsidentin oder des Präsidenten
 
 Die Entschädigungen der Präsidentin oder des Präsidenten jeder Kommission entsprechen den für freierwerbende Mitglieder geltenden Ansätzen.
 
+9
+
+4
+
+SR 824.0
+
+Entschädigungen der Mitglieder der Kommissionen des Zivildienstes
+
+824.014
+
 4. Abschnitt: Schlussbestimmungen
 Art. 12
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Juni 19966 über die Entschädigungen der Mitglieder der
+Die Verordnung vom 18. Juni 199610 über die Entschädigungen der Mitglieder der
 Kommissionen des Zivildienstes wird aufgehoben.
 Art. 13
 
@@ -276,8 +296,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-6
-
-4
+10
 
 [AS 1996 2114, 1998 2632, 1999 1107]
+
+5
+
+824.014
+
+6
+
+Arbeitsleistungen im öffentlichen Interesse
