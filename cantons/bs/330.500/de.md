@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "330.500"
 title: "Regierungsratsbeschluss betreffend gemeinsame Spitalliste für die Kantone Basel-Stadt und Basel-Landschaft (somatische Akutmedizin) Spitalliste für den Kanton Basel-Stadt (Rehabilitation, Geriatrie, Psychiatrie, Spezialangebote)"
 lang: "de"
-version: "2004-06-24"
-source: "https://www.lexfind.ch/tolv/11046/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/11048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2920"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ SG 834.410.
 2)
 
 1
-1. 10. 2004 68
+1. 1. 2006 72
 
 2
 
@@ -83,8 +83,8 @@ Bemerkungen
 
 6)
 
-Titel: Datum geändert durch RRB vom 27. 1. 2004 (wirksam seit 1. 1. 2004, publiziert am 31. 1. 2004).
-Ziff. 3 geändert durch RRB vom 4. 2. 2003 (wirksam seit 1. 1. 2003, publiziert am 12. 2. 2003) sowie durch RRB vom 27. 1. 2004 (wirksam seit 1. 1. 2004, publiziert am 31. 1. 2004).
+Titel: Datum geändert durch RRB vom 3. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 7. 1. 2006).
+Ziff. 3 geändert durch RRB vom 4. 2. 2003 (wirksam seit 1. 1. 2003, publiziert am 12. 2. 2003), durch RRB vom 27. 1. 2004 (wirksam seit 1. 1. 2004, publiziert am 31. 1. 2004) sowie durch RRB vom 3. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 7. 1. 2006).
 6a)
 Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6. 2004 (wirksam seit 24. 6. 2004).
 
@@ -111,7 +111,7 @@ Universitätsspital6a) öffentlich
 
 Institution
 
-3. Gemeinsame Spitalliste für die Kantone Basel-Stadt und Basel-Landschaft per 1. Januar 20045) – Somatische Akutmedizin:6)
+3. Gemeinsame Spitalliste für die Kantone Basel-Stadt und Basel-Landschaft per 1. Januar 20065) – Somatische Akutmedizin:6)
 
 330.500
 Spitäler / Sanitätsdienst
@@ -129,7 +129,7 @@ beider Basel
 Kantonsspital
 4101 Bruderholz
 
-1. 10. 2004 68
+1. 1. 2006 72
 
 Kantonsspital
 4410 Liestal
@@ -266,6 +266,7 @@ Spitalliste Kanton Basel-Landschaft
 > Chirurgie
 > Gynäkologie
 (nur Grundversorgung)
+> invasive Kardiologie
 
 Leistungsauftrag
 gemäss Art. 39
@@ -278,27 +279,10 @@ Spitäler / Sanitätsdienst
 
 s4
 
-1. 10. 2004 68
-
 Kanton Basel-Landschaft:
 nicht subventioniert
 Kanton Basel-Stadt:
 nicht subventioniert
-Kanton Basel-Landschaft:
-nicht subventioniert
-Kanton Basel-Stadt:
-nicht subventioniert
-
-Praxis-Klinik
-privat
-Birshof
-4142 Münchenstein
-
-Praxisklinik
-Rennbahn
-4132 Muttenz
-
-privat
 
 Kanton Basel-Landschaft:
 nicht subventioniert
@@ -310,6 +294,11 @@ privat
 Lukas-Klinik
 4144 Arlesheim
 
+Praxis-Klinik
+privat
+Birshof
+4142 Münchenstein
+
 Kanton Basel-Landschaft:
 nicht subventioniert
 Kanton Basel-Stadt:
@@ -320,7 +309,7 @@ privat
 Ita-WegmanKlinik
 4144 Arlesheim
 
-G
+1. 1. 2006 72
 
 G
 
@@ -330,17 +319,18 @@ G
 
 63
 
-> Chirurgie
+46
 
 > Chirurgie
+43
+> Allgemeine Innere Medizin
+und Rheumatologie
+ausschliesslich in Verbindung
+mit einem Patientenfall
+mit einer orthopädischen/
+chirurgischen Hauptdiagnose
 
 > Medizin
-
-10
-
-43
-
-46
 
 Psychiatrie, Geriatrie
 gemäss Spitalliste Kanton BaselLandschaft
@@ -365,6 +355,12 @@ privat
 
 privat
 
+privat
+
+Praxisklinik
+Rennbahn
+4132 Muttenz
+
 Merian-IselinSpital
 4009 Basel
 
@@ -374,6 +370,8 @@ Bethesda-Spital
 Schmerzklinik
 Kirschgarten
 4010 Basel
+
+G
 
 Kategorie
 
@@ -396,6 +394,11 @@ subventioniert gem. Vertrag
 Kanton Basel-Landschaft:
 nicht subventioniert
 
+Kanton Basel-Landschaft:
+nicht subventioniert
+Kanton Basel-Stadt:
+nicht subventioniert
+
 Rechtsträger Status/Finanzierung
 
 Institution
@@ -411,6 +414,8 @@ Spezialklinik
 > Medizin
 > Chirurgie
 
+> Chirurgie
+
 Leistungsauftrag
 gemäss Art. 39
 Abs. 1 e KVG
@@ -420,6 +425,8 @@ Abs. 1 e KVG
 80
 
 120
+
+10
 
 Planbetten
 
@@ -454,36 +461,39 @@ Spitalplanung statt.
 Die Zuständigkeiten für die Erstellung der Spitalplanung und für
 den Erlass der Spitalliste im Kanton Basel-Stadt sind im Spitalgesetz10) und in der Verordnung über die Krankenversicherung
 (KVO)11) geregelt. § 2 des Spitalgesetzes erwähnt als Kantonsaufgabe die kantonale Spitalplanung und die allfällige Beteiligung an
-einer regionalen Spitalplanung. In der geltenden KVO ist in § 5 festgehalten, dass das Sanitätsdepartement die Grundlagen zur Festlegung einer bedarfsgerechten Spitalversorgung ermittelt. In § 6 der
-KVO wird statuiert, dass der Regierungsrat die nach Leistungsaufträgen in Kategorien gegliederte Liste erlässt.
-Im Kanton Basel-Landschaft wird die Pflicht zur Erstellung einer
-bedarfsgerechten Spitalplanung und einer Spitalliste im Spitalgesetz12), § 2 Abs. 3 dem Regierungsrat auferlegt.
+einer regionalen Spitalplanung. In der geltenden KVO ist in § 5 festgehalten, dass das Gesundheitsdepartement11a) die Grundlagen zur
+Festlegung einer bedarfsgerechten Spitalversorgung ermittelt. In
+§ 6 der KVO wird statuiert, dass der Regierungsrat die nach Leistungsaufträgen in Kategorien gegliederte Liste erlässt.
 7)
 
 Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 [SR
 832.10].
-8)
 Unter dem Begriff Leistungsauftrag ist an dieser Stelle nicht ein Auftrag des
 Kantons an ein bestimmtes Spital zu verstehen, sondern die Zuordnung eines
 bestimmten Leistungsspektrums, das dem Bedarf entspricht.
 9)
-Verordnung über die Inkraftsetzung und Einführung des Bundesgesetzes vom
-18. März 1994 über die Krankenversicherung vom 12. April 1995 [SR 832.101].
+Verordnung über die Inkraftsetzung und Einführung des Bundesgesetzes
+vom 18. März 1994 über die Krankenversicherung vom 12. April 1995 [SR
+832.101].
 10)
 Spitalgesetz des Kantons Basel-Stadt vom 26. März 1981 [SG 330.100].
 11)
 Verordnung über die Krankenversicherung im Kanton Basel-Stadt vom
 7. Nov. 1995 [SG 834.410].
-12)
-Spitalgesetz des Kantons Basel-Landschaft vom 24. Juni 1976 [SGS 930].
+11a)
+Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005
+(wirksam seit 1. 7. 2005).
+8)
 
 7
-1. 10. 2004 68
+1. 1. 2006 72
 
 330.500
 
 Spitäler / Sanitätsdienst
 
+Im Kanton Basel-Landschaft wird die Pflicht zur Erstellung einer
+bedarfsgerechten Spitalplanung und einer Spitalliste im Spitalgesetz12), § 2 Abs. 3 dem Regierungsrat auferlegt.
 3.3 Definition des Begriffs «Somatische Akutmedizin»
 Unter dem Begriff «Somatische Akutmedizin» ist die Versorgung
 von Personen, die einer kurzfristigen, intensiven ärztlichen und
@@ -513,10 +523,12 @@ Bezüglich Trägerschaft wird zwischen öffentlich – von einem der
 beiden Kantone bzw. der Gemeinde Riehen – betriebenen Spitälern/Kliniken und Institutionen, die privatrechtlich organisiert sind,
 unterschieden.
 
+12)
 13)
 
 8
 
+Spitalgesetz des Kantons Basel-Landschaft vom 24. Juni 1976 [SGS 930].
 Ziff. 3.4 in der Fassung des RRB vom 4. 2. 2003 (wirksam seit 1. 1. 2003, publiziert am 12. 2. 2003).
 
 Spitalliste BS und BL: RRB
@@ -548,7 +560,7 @@ Basler Kantonen regeln. (Fussnote ist Bestandteil des Erlasses.)
 Siehe Fussnote 6a.
 
 9
-1. 10. 2004 68
+1. 1. 2006 72
 
 330.500
 
@@ -624,7 +636,7 @@ zum Zeitpunkt des Erlasses einer neu festgesetzten Spitalliste.
 Die gemeinsame Spitalliste für die Kantone Basel-Stadt und BaselLandschaft tritt per 1. Januar 1998 in Kraft.
 
 11
-1. 10. 2004 68
+1. 1. 2006 72
 
 12
 
@@ -680,7 +692,7 @@ A. Rehabilitation
 330.500
 Spitäler / Sanitätsdienst
 
-1. 10. 2004 68
+1. 1. 2006 72
 
 subventioniert
 gemäss Vertrag
@@ -810,7 +822,7 @@ Spitäler / Sanitätsdienst
 
 s14
 
-1. 10. 2004 68
+1. 1. 2006 72
 
 16b)
 
@@ -966,31 +978,35 @@ Die Spitalliste für den Kanton Basel-Stadt wird gemäss Verordnung
 über die Inkraftsetzung und Einführung des KVG19) per 1. Januar
 1998 erlassen. Es ist vorgesehen, die Liste in regelmässigen Abständen zu überprüfen, gegebenenfalls neu festzulegen und allenfalls
 Verträge/Abkommen entsprechend zu modifizieren. Die Überprüfung findet auf der Grundlage der rollenden, bedarfsgerechten Spitalplanung statt.
+Die Zuständigkeiten für die Erstellung der Spitalplanung und für
+den Erlass der Spitalliste im Kanton Basel-Stadt sind im Spital-
 
 17)
 
 Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 [SR
 832.10].
+18)
 Unter dem Begriff Leistungsauftrag ist an dieser Stelle nicht ein Auftrag des
 Kantons an ein bestimmtes Spital zu verstehen, sondern die Zuordnung eines
 bestimmten Leistungsspektrums, das dem Bedarf entspricht.
 19)
 Verordnung über die Inkraftsetzung und Einführung des Bundesgesetzes vom
 18. März 1994 über die Krankenversicherung vom 12. April 1995 [SR 832.101].
-18)
 
 17
-1. 10. 2004 68
+1. 1. 2006 72
 
 330.500
 
 Spitäler / Sanitätsdienst
 
-Die Zuständigkeiten für die Erstellung der Spitalplanung und für
-den Erlass der Spitalliste im Kanton Basel-Stadt sind im Spitalgesetz20) und in der Verordnung über die Krankenversicherung
+gesetz20) und in der Verordnung über die Krankenversicherung
 (KVO)21) geregelt. § 2 des Spitalgesetzes erwähnt als Kantonsaufgabe die kantonale Spitalplanung und die allfällige Beteiligung an
-einer regionalen Spitalplanung. In der geltenden KVO ist in § 5 festgehalten, dass das Sanitätsdepartement die Grundlagen zur Festlegung einer bedarfsgerechten Spitalversorgung ermittelt. In § 6 der
-KVO wird statuiert, dass der Regierungsrat die nach Leistungsaufträgen in Kategorien gegliederte Liste erlässt.
+einer regionalen Spitalplanung. In der geltenden KVO ist in § 5
+festgehalten, dass das Gesundheitsdepartement21a) die Grundlagen
+zur Festlegung einer bedarfsgerechten Spitalversorgung ermittelt.
+In § 6 der KVO wird statuiert, dass der Regierungsrat die nach
+Leistungsaufträgen in Kategorien gegliederte Liste erlässt.
 4.3 Aufbau der Basler Spitalliste
 Die Spitalliste des Kantons Basel-Stadt ist in die Fachbereiche Rehabilitation, Geriatrie, Psychiatrie und Spezialangebote gegliedert.
 Sie bezeichnet für jede Institution den entsprechenden Rechtsträger, liefert Angaben zu deren Finanzierung und ordnet ihr jeweils
@@ -1013,12 +1029,14 @@ zugelassen ist.
 – Allgemeine Psychiatrie
 – Alterspsychiatrie
 – Kinder- und Jugendpsychiatrie
-
 20)
 
 Spitalgesetz des Kantons Basel-Stadt vom 26. März 1981 [SG 330.100].
 Verordnung über die Krankenversicherung im Kanton Basel-Stadt vom
 7. Nov. 1995 [SG 834.410]. Geriatrie A: Aufnahme, Abklärung, Kurzbehandlung.
+21a)
+Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005
+(wirksam seit 1. 7. 2005).
 22)
 Geriatrie A: Aufnahme, Abklärung, Kurzbehandlung, Kurzrehabilitation,
 Psychogeriatrie.
@@ -1052,4 +1070,4 @@ Die Spitalliste für den Kanton Basel-Stadt tritt per 1. Januar 1998 in
 Kraft.
 
 19
-1. 10. 2004 68
+1. 1. 2006 72
