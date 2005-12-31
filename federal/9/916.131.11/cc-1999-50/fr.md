@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/50"
 title: "Ordonnance du 7 décembre 1998 sur les mesures en faveur du marché des fruits et des légumes (Ordonnance sur les fruits et les légumes)"
 lang: "fr"
-version: "2005-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20051207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20051207-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -226,7 +226,8 @@ plantations au sein de groupes de producteurs; et
 b.
 
 s’engagent individuellement, lorsqu’il s’agit d’une reconversion, à ne pas
-augmenter la surface de cultures de pommiers et de poiriers de leur exploitation durant les trois années suivant la reconversion; ils peuvent toutefois reprendre des cultures existantes.
+augmenter la surface de cultures de pommiers et de poiriers de leur exploitation durant les trois années suivant la reconversion; ils peuvent toutefois
+reprendre des cultures existantes.
 
 2 L’exploitant qui dépose une requête portant sur des surfaces plus grandes que les
 
@@ -263,7 +264,8 @@ qui comprennent au moins 300 pruniers ou 500 cerisiers par ha;
 
 b.
 
-dont la période de récolte se situe en grande majorité avant ou après la période pendant laquelle la moyenne quadriennale du taux d’approvisionnement du marché suisse par les produits indigènes excède 80 %;
+dont la période de récolte se situe en grande majorité avant ou après la
+période pendant laquelle la moyenne quadriennale du taux d’approvisionnement du marché suisse par les produits indigènes excède 80 %;
 
 c.
 
@@ -352,7 +354,7 @@ Cultures d’asperges
 14 000
 22 000
 37 000
-12 000. 15
+12 000.15
 
 2 Pour les cultures novatrices au sens de l’art. 9c, al. 2, let d, le montant des contri-
 
@@ -443,8 +445,9 @@ Art. 11
 
 Relevés statistiques
 
-L’office alloue des contributions pour les relevés statistiques réalisés dans le domaine des fruits au sens de l’ordonnance du 30 juin 1993 concernant l’exécution des
-relevés statistiques fédéraux16.
+L’office alloue des contributions pour les relevés statistiques réalisés dans le
+domaine des fruits au sens de l’ordonnance du 30 juin 1993 concernant l’exécution
+des relevés statistiques fédéraux16.
 
 Section 5
 
