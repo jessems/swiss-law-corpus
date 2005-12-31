@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.422.1"
 title: "Verordnung über die Organisation und den Betrieb des kantonalen Bildungszentrums für Gesundheitsberufe (BZG Kanton Solothurn)"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/76057/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/76060/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15198"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation und
 den Betrieb des kantonalen Bildungszentrums für Gesundheitsberufe
 (BZG Kanton Solothurn)
-RRB vom 27. März 2001
+RRB vom 27. März 2001 (Stand 1. Januar 2006)
 
 Der Regierungsrat des Kantons Solothurn
 1
@@ -42,31 +42,41 @@ A. Strategische und operative Führung
 § 2.
 I. Aufsicht und strategische Führung
 1
-Das Departement des Innern übt die Aufsicht über das Bildungswesen im
-Gesundheitsbereich aus. In dieser Funktion legt es unter anderem den
-konzeptionellen Rahmen für die Ausbildungsgänge und die Ausbildungspläne fest. Es kann ein Pflichtpensum für Lehrkräfte bestimmen.
+3
+Das Departement ) übt die Aufsicht über das Bildungswesen im Gesundheitsbereich aus. In dieser Funktion legt es unter anderem den konzeptionellen Rahmen für die Ausbildungsgänge und die Ausbildungspläne fest.
+Es kann ein Pflichtpensum für Lehrkräfte bestimmen.
 2
 Die strategische Führung und die direkte Beaufsichtigung des BZG ist
-dem Gesundheitsamt übertragen.
-3
-Das Departement des Innern kann den Bereich der Aus- und Weiterbildung der Lehrkräfte an den Rektor oder die Rektorin übertragen.
+4
+dem Departement ) übertragen.
 ________________
 1
 
 )
 )
-
+)
+4
+)
 2
+3
 
 BGS 811.11.
 BGS 416.111.
+Bezeichnung vom 12. Juli 2005.
+Zuständigkeit vom 12. Juli 2005.
 
 1
 
 811.422.1
+3
+
+1
+
+Das Departement ) kann den Bereich der Aus- und Weiterbildung der
+Lehrkräfte an den Rektor oder die Rektorin übertragen.
+
 § 3.
 II. Operative Führung
-1
 Die operative Führung obliegt dem BZG mit seinen Organen.
 2
 Darunter fallen insbesondere:
@@ -75,6 +85,7 @@ a) Personelle Führung;
 b) Schulentwicklung;
 c) Personal-, Leistungs- und Finanzcontrolling;
 d) Öffentlichkeitsarbeit.
+1
 
 B. Organe der Schule
 § 4.
@@ -107,16 +118,20 @@ III. Lehrkräfte
 A. Lehrer und Lehrerinnen
 § 7.
 Dienstverhältnis
-Die Lehrer und Lehrerinnen stehen im öffentlich-rechtlichen Anstellungs1
+Die Lehrer und Lehrerinnen stehen im öffentlich-rechtlichen Anstellungs2
 verhältnis. Massgebend sind die Erlasse über das Staatspersonal. )
 
 ________________
 1
 
 )
+)
 
 2
 
+2
+
+Bezeichnung vom 12. Juli 2005.
 BGS 126.1 ff.
 
 811.422.1
@@ -130,8 +145,7 @@ Entschädigung
 1
 Arbeitgeber von Dozenten oder Dozentinnen erhalten für jede Unterrichtslektion (60 Minuten) eine Entschädigung entsprechend der 1Tarifstufen der verrechenbaren Verwaltungskosten des Kantons Solothurn ).
 2
-Werden selbständigerwerbende Dozenten oder Dozentinnen AHVrechtlich als Lohnbezüger bzw. Lohnbezügerinnen des BZG betrachtet,
-verringert sich die Entschädigung gemäss Absatz 1 um die Arbeitnehmerbeiträge an die Sozialversicherung.
+Werden selbständigerwerbende Dozenten oder Dozentinnen AHV-rechtlich als Lohnbezüger bzw. Lohnbezügerinnen des BZG betrachtet, verringert sich die Entschädigung gemäss Absatz 1 um die Arbeitnehmerbeiträge an die Sozialversicherung.
 
 IV. Bildungsangebote und Dienstleistungen
 § 10.
@@ -140,9 +154,8 @@ I. Ausbildungsarten
 1. Lehrverhältnis
 a) Allgemeines
 Die Ausbildung in Gesundheits- und Krankenpflege wird vermittelt:
-durch ein Lehrverhältnis beim BZG selbst oder
-durch ein Lehrverhältnis bei einem Lehrbetrieb mit gleichzeitigem
-Besuch des beruflichen Unterrichts am BZG.
+- durch ein Lehrverhältnis beim BZG selbst oder
+- durch ein Lehrverhältnis bei einem Lehrbetrieb mit gleichzeitigem Besuch des beruflichen Unterrichts am BZG.
 § 11. b) Lehrvertrag mit BZG
 1
 Die Auszubildenden stehen mit dem BZG in einem privatrechtlichen Lehrverhältnis und sind beim BZG angestellt. Die praktische Ausbildung erfolgt
@@ -154,7 +167,9 @@ Kanton Solothurn) und bei den öffentlichen solo2
 thurnischen Spitälern ) geregelt.
 3
 Die Besoldung richtet sich nach der Verordnung über die Besoldungen
-der Lehrverhältnisse am kantonalen Bildungszentrum für Gesundheitsberufe (BZG3 Kanton Solothurn) und bei den öffentlichen solothurnischen
+der Lehrverhältnisse am kantonalen Bildungszentrum für Gesundheitsberufe (BZG
+Kanton Solothurn) und bei den öffentlichen solothurnischen
+3
 Spitälern ).
 § 12. c) Lehrvertrag mit Lehrbetrieb
 1
@@ -175,8 +190,7 @@ ________________
 3
 
 vgl. Verfügung des Finanz-Departementes gestützt auf § 3 Abs. 2 der Weisung
-des Regierungsrates über den
-Vollzug des Gebührentarifs v. 29.06.1993.
+des Regierungsrates über den Vollzug des Gebührentarifs v. 29.06.1993.
 BGS 811.422.2.
 BGS 811.422.3.
 
@@ -213,7 +227,8 @@ schutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) ), soweit
 die vorliegende Verordnung nichts anderes bestimmt.
 2
 Beschwerden gegen Verfügungen der Schulleitung beurteilt die Schulkommission. Die Entscheide der Schulkommission können unter Vorbehalt
-des Absatzes 3 an das Departement des Innern weitergezogen werden.
+4
+des Absatzes 3 an das Departement ) weitergezogen werden.
 3
 Entscheide der Schulkommission über Verfügungen, die Leistungen der
 Auszubildenden zum Gegenstand haben, wie Entscheide über Aufnahme,
@@ -221,7 +236,7 @@ Promotion und Prüfungen, sind endgültig und können nicht an eine höhere kant
 § 16. Zivilrechtliche Streitigkeiten
 1
 Soweit diese Verordnung nichts
-anderes bestimmt, gilt für das Lehrver4
+anderes bestimmt, gilt für das Lehrver5
 hältnis das Obligationenrecht ).
 2
 Gerichtsstand ist der Standort der Anstellungsinstitution.
@@ -234,6 +249,8 @@ ________________
 )
 4
 )
+5
+)
 2
 3
 
@@ -242,6 +259,7 @@ ________________
 BGS 811.422.2.
 BGS 811.422.3.
 BGS 124.1
+Bezeichnung vom 12. Juli 2005.
 SR 220.
 
 811.422.1
@@ -251,22 +269,25 @@ VI. Schlussbestimmungen
 Für die Organisation der Ausbildung wie Aufnahme, Promotion sowie
 Abschlussprüfung sind die Richtlinien der für die Überwachung der Ausbildungsstätten zuständigen Stellen der Kantone oder des Bundes massgebend.
 2
-Das Departement des Innern erlässt die zum Vollzug dieser Verordnung
-notwendigen Weisungen.
-§ 18. II. Aufhebung bisherigen Rechts
 1
+Das Departement ) erlässt die zum Vollzug dieser Verordnung notwendigen Weisungen.
+§ 18. II. Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieser Verordnung treten alle damit in Widerspruch stehenden früheren Erlasse ausser Kraft.
 2
 Insbesondere werden die Verordnung über die Organisation und den
 Betrieb des kantonalen
 Bildungszentrum für Gesundheitsberufe (BZG) vom
-1
+2
 22. September 1998 ) sowie die Verordnung über die Entschädigung der
 Dozenten und Dozentinnen
 an den Schulen für Pflegeberufe vom
-2
+3
 15. Oktober 1991 ) aufgehoben.
-§ 19. III. Inkrafttreten
+1
+
+4
+
+§ 19. III. Inkrafttreten )
 Diese Verordnung tritt am 1. Juli 2001 in Kraft. Vorbehalten bleibt das
 Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 31. Mai 2001 unbenutzt abgelaufen.
@@ -277,10 +298,16 @@ ________________
 
 )
 )
-
+)
+4
+)
 2
+3
 
+Bezeichnung vom 12. Juli 2005.
 BGS 811.422.1.
 BGS 811.424.31.
+Inkrafttreten der Änderungen vom:
+- 12. Juli 2005 am 1. Januar 2006.
 
 5
