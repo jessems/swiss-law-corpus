@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "411.214"
 title: "Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe"
 lang: "de"
-version: "1999-08-01"
-source: "https://www.lexfind.ch/tolv/107757/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/107760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20373"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Art. 1
 Grundsatz
 Kantonale oder kantonal anerkannte Hochschuldiplome für Lehrkräfte
 der Vorschul- und/oder Primarstufe werden von der EDK anerkannt, wenn sie
-die in diesem Reglement festgelegten Mindesanforderungen erfüllen.
+die in diesem Reglement festgelegten Mindestanforderungen erfüllen.
 Art. 2
 Geltungsbereich
 Dieses Reglement bezieht sich auf Lehrdiplome, die
@@ -39,7 +39,7 @@ Generalist) oder in einem breiten Spektrum der Fachbereiche (Fächergruppenlehre
 BGS 411.2
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2010 – 9
 
 411.214
 2. Kapitel
@@ -74,52 +74,72 @@ b) die schulischen Fähigkeiten und Leistungen der Kinder zu beurteilen.
 5
 Die Ausbildung verbindet Theorie und Praxis sowie Lehre und Forschung.
 6
-Die Ausbildung erfolgt aufgrund eines Studienplans, der vom Kanton
-oder von mehreren Kantonen erlassen oder genehmigt wird. Sie umfasst insbesondere die Bereiche Erziehungswissenschaften (einschliesslich Aspekte
-der Sonderpädagogik und der interkulturellen Pädagogik), Stufen- und Fachdidaktik, Fachausbildung und berufspraktische Ausbildung.
+Das Studium erfolgt aufgrund eines Studienplans, der vom Kanton oder
+von mehreren Kantonen erlassen oder genehmigt wird. Es umfasst insbesondere die Bereiche Erziehungswissenschaften (einschliesslich Aspekte der
+Sonderpädagogik und der interkulturellen Pädagogik), Stufen- und Fachdidaktik, Fachausbildung und berufspraktische Ausbildung.1)
+1)
+
 2
 
+Fassung gemäss Änderung vom 28. Okt. 2005 (GS 30, 279); in Kraft am 1. Jan. 2006.
+
 411.214
-Art. 4
-Dauer
+Art. 41)
+Studienumfang
 1
-Die Ausbildung dauert im Vollzeitstudium drei Jahre.
+Das Studium umfasst 180 Kreditpunkte nach dem European Credit
+Transfer and Accumulation System (ECTS).2) Bei einem Vollzeitstudium entspricht dies einer Dauer von drei Jahren.
 2
-20 bis 30 % der gesamten Ausbildungszeit kommen der berufspraktischen Ausbildung zu.
+36 – 54 Kreditpunkte kommen der berufspraktischen Ausbildung zu.
 3
 Bereits absolvierte, für die Erlangung des Diploms relevante Studienleistungen, insbesondere eine Ausbildung als Lehrkraft einer anderen Stufe,
 werden angemessen angerechnet.
 4
 Wenn auf der Sekundarstufe II zusätzlich zur Maturitätsausbildung für
-die Erlangung des Diploms relevante Studienleistungen im Umfang von mindestens einem Jahr erbracht werden, kann die Studiendauer um höchstens ein
-Jahr reduziert werden.
-
+die Erlangung des Diploms relevante Studienleistungen im Umfang von mindestens einem Jahr erbracht werden, kann der Studienumfang um höchstens
+60 Kreditpunkte reduziert werden.
 Art. 5
 Zulassungsvoraussetzungen
 1
-Die Zulassung zur Ausbildung erfordert eine gymnasiale Maturität oder
-ein von der EDK anerkanntes Lehrdiplom.
+Die Zulassung zum Studium erfordert eine gymnasiale Maturität, ein
+von der EDK anerkanntes Lehrdiplom oder den Abschluss einer Fachhochschule. Berufsmaturandinnen und Berufsmaturanden, welche die Ergänzungsprüfung gemäss dem Passerellenreglement3) bestanden haben, sind wie
+gymnasiale Maturandinnen und Maturanden zugelassen.
 2
-Führt die Ausbildung ausschliesslich zum Diplom für die Vorschulstufe,
-berechtigt auch das Diplom einer dreijährigen anerkannten Diplommittelschule (DMS) zur Zulassung.
+Zum Studium zugelassen werden können auch:
+a) Inhaberinnen und Inhaber einer anerkannten Fachmaturität für das Berufsfeld Pädagogik und
+b) Inhaberinnen und Inhaber eines anerkannten Fachmittelschulausweises,
+eines Diploms einer dreijährigen anerkannten Diplommittelschule (DMS)
+oder einer anerkannten Handelsmittelschule und Berufsleute, die über
+eine Berufsmaturität oder einen Abschluss einer mindestens dreijährigen,
+anerkannten Berufsausbildung mit einer mehrjährigen Berufserfahrung
+verfügen. Diese Kandidatinnen und Kandidaten haben vor Studienbeginn
+im Rahmen einer Ergänzungsprüfung den Äquivalenznachweis zur Fachmaturität für das Berufsfeld Pädagogik zu erbringen.
+
+Fassung gemäss Änderung vom 28. Okt. 2005 (GS 30, 279); in Kraft am 1. Jan. 2006.
+Massgeblich sind die Richtlinien für die Umsetzung der Erklärung von Bologna an den Fachhochschulen
+und den Pädagogischen Hochschulen des Fachhochschulrates vom 5. Dez. 2002 sowie die Richtlinien für
+die koordinierte Erneuerung der Lehre an den universitären Hochschulen der Schweiz im Rahmen des
+Bologna-Prozesses (Bologna-Richtlinien) der Schweizerischen Universitätskonferenz vom 4. Dez. 2003.
+3)
+Reglement über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären
+Hochschulen (Passerellenreglement) vom 4. März 2004.
+1)
+2)
+
 3
-Inhaberinnen und Inhaber eines Diploms einer dreijährigen, anerkannten
-Diplommittelschule (DMS), einer anerkannten Handelsmittelschule (HMS)
-und Berufsleute, die über eine Berufsmaturität oder einen Abschluss einer
-mindestens dreijährigen, anerkannten Berufsausbildung mit einer mehrjährigen Berufserfahrung verfügen, können zur Ausbildung zugelassen werden.
-Allfällige Mängel an Allgemeinbildung müssen behoben werden.
+2. A. – 1. 1. 2010 – 9
+
+411.214
+3
+Führt die Ausbildung ausschliesslich zum Diplom für die Vorschulstufe,
+können auch Inhaberinnen und Inhaber eines Diploms einer dreijährigen anerkannten Diplommittelschule (DMS) oder eines anerkannten Fachmittelschulausweises zugelassen werden.
 
 Art. 6
 Qualifikation der Dozentinnen und Dozenten
 1
-Die Dozentinnen und Dozenten verfügen über einen Hochschulabschluss im zu unterrichtenden Fachgebiet, über erwachsenendidaktische
-Qualifikationen sowie in der Regel über ein Lehrdiplom und Unterrichtserfahrung.
+Die Dozentinnen und Dozenten verfügen über einen Hochschulabschluss im zu unterrichtenden Fachgebiet, über hochschuldidaktische Qualifikationen sowie in der Regel über ein Lehrdiplom und Unterrichtserfahrung.1)
 2
 Vom Hochschulabschluss kann im Einzelfall insbesondere in den Bereichen Stufen- und Fachdidaktik abgewichen werden, sofern die fachliche Eignung auf andere Art nachgewiesen wird.
-3
-2. A. – 1. 1. 2007 – 0
-
-411.214
 Art. 7
 Qualifikation der Praxislehrkräfte
 Die Praxislehrkräfte verfügen über ein Lehrdiplom für die Vorschulstufe
@@ -137,6 +157,13 @@ b) Stufen- und Fachdidaktik;
 c) Fachausbildung;
 d) berufspraktische Ausbildung;
 e) Diplomarbeit.
+1)
+
+4
+
+Fassung gemäss Änderung vom 28. Okt. 2005 (GS 30, 279); in Kraft am 1. Jan. 2006.
+
+411.214
 Art. 10
 Diplomurkunde
 1
@@ -156,9 +183,7 @@ g) den Ort und das Datum.
 2
 Das anerkannte Diplom trägt zusätzlich den Vermerk: «Das Diplom ist
 schweizerisch anerkannt (Entscheid der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom …)».
-4
 
-411.214
 Art. 11
 Titel
 1
@@ -167,12 +192,22 @@ a) sich «diplomierte Lehrerin für die Vorschulstufe (EDK)» oder «diplomierte
 Ausbildung als Generalistin/Generalist mit Lehrberechtigung auf der Vorschulstufe ausgewiesen wird;
 b) sich als «diplomierte Lehrerin für die Primarstufe (EDK)» oder «diplomierter Lehrer für die Primarstufe (EDK)» zu bezeichnen, wenn eine Ausbildung als Generalistin/Generalist mit Lehrberechtigung auf der Primarstufe ausgewiesen wird;
 c) sich als «diplomierte Lehrerin für die Vorschul- und Primarstufe (EDK)»
-oder «diplomierter Lehrer für die Vorschul- und Primarstufe (EDK)» zu
-bezeichnen, wenn eine Ausbildung als Generalistin/Generalist mit Lehrberechtigung auf der Vorschul- und der Primarstufe ausgewiesen wird.
+oder «diplomierter Lehrer für die Vorschul- und Primarstufe (EDK)»
+zu bezeichnen, wenn eine Ausbildung als Generalistin/Generalist mit
+Lehrberechtigung auf der Vorschul- und der Primarstufe ausgewiesen
+wird.
 2
 Wenn eine Ausbildung als Fächergruppenlehrkraft ausgewiesen wird, so
 ist die Inhaberin oder der Inhaber eines anerkannten Diploms berechtigt, sich
 als «diplomierte Fächergruppenlehrerin für die …stufe (EDK)», «diplomierter Fächergruppenlehrer für die …stufe (EDK)», zu bezeichnen.
+5
+2. A. – 1. 1. 2010 – 9
+
+411.214
+3
+Die Titelbezeichnungen im Rahmen der Bologna-Reform richten sich
+nach dem Titelreglement der EDK1).2)
+
 3. Kapitel
 
 Anerkennungsverfahren
@@ -192,22 +227,26 @@ Anerkennungsgesuch
 1
 Das Anerkennungsgesuch wird vom Kanton oder von mehreren Kantonen an die EDK gerichtet. Dem Gesuch sind alle zur Überprüfung nötigen
 Unterlagen beizulegen.
-5
-2. A. – 1. 1. 2007 – 0
-
-411.214
 2
 Die Anerkennungskommission prüft das Gesuch und stellt der EDK den
 Antrag.
 3
 Sie kann dem Unterricht und den Prüfungen beiwohnen und ergänzende
 Unterlagen anfordern.
-
 Art. 14
 Entscheid
 1
 Der Entscheid über die Anerkennung, die Ablehnung oder eine allfällige
 Aberkennung obliegt dem Vorstand der EDK.
+
+Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnenund Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005.
+2)
+Fassung gemäss Änderung vom 28. Okt. 2005 (GS 30, 279); in Kraft am 1. Jan. 2006.
+1)
+
+6
+
+411.214
 2
 Wird die Anerkennung abgelehnt oder aberkannt, sind im Entscheid die
 Gründe dafür darzulegen. Ausserdem sind jene Massnahmen festzuhalten, die
@@ -216,6 +255,7 @@ zu einer späteren Anerkennung führen könnten.
 Erfüllt ein Diplom die Anerkennungsvoraussetzungen dieses Reglementes nicht mehr, stellt der Vorstand der EDK dem betreffenden Kanton
 oder den betreffenden Kantonen eine angemessene Frist zur Behebung der
 Mängel. Die Trägerschaft der Hochschule wird darüber orientiert.
+
 Art. 15
 Verzeichnis
 Die EDK führt ein Verzeichnis der anerkannten Diplome.
@@ -234,16 +274,16 @@ Für das Verfahren gilt sinngemäss das 3. Kapitel dieses Reglementes.
 Der Vorstand der EDK kann einzelne Kompetenzen an die Anerkennungskommission oder an deren Geschäftsstelle delegieren.
 1
 
-6
-
-411.214
 5. Kapitel
 
 Rechtsmittel
 Art. 17
 Gegen Entscheide der Anerkennungsbehörde stehen als Rechtsmittel die
 staatsrechtliche Klage bzw. die staatsrechtliche Beschwerde an das Bundesgericht zur Verfügung (Art. 10 Diplomvereinbarung).
+7
+2. A. – 1. 1. 2010 – 9
 
+411.214
 6. Kapitel
 
 Schlussbestimmungen
@@ -259,8 +299,9 @@ Reglementes ausgestellt werden;
 gelten nach der Anerkennung der ersten Lehrdiplome gemäss diesem
 Reglement ebenfalls als anerkannt.
 2
-Die Inhaberinnen und Inhaber eines anerkannten Diploms gemäss Absatz 1 sind berechtigt, den entsprechenden, in Artikel 11 bezeichneten Titel zu
-führen.
+Die Inhaberinnen und Inhaber eines anerkannten Diploms gemäss
+Absatz 1 sind berechtigt, den entsprechenden, in Artikel 11 Absatz 1 und 2
+bezeichneten Titel zu führen.1)
 3
 Die Geschäftsstelle der Anerkennungskommission stellt auf Verlangen
 eine Bescheinigung über die Anerkennung aus.
@@ -268,16 +309,65 @@ Art. 19
 Qualifikation der Dozentinnen und Dozenten
 Artikel 6 Absatz 1 gilt nur für Dozentinnen und Dozenten, die nach einer
 Frist von fünf Jahren ab Inkrafttreten dieses Reglementes angestellt werden.
-7
-2. A. – 1. 1. 2007 – 0
+
+2. Abschnitt1)
+Übergangsbestimmungen zu den Änderungen
+vom 28. Oktober 2005
+Art. 201)
+Diplomstudien nach bisherigem Recht
+1
+Die Hochschulen dürfen bis spätestens zwei Jahre nach In-Kraft-Treten
+der Änderungen vom 28. Oktober 2005 mit Diplomstudien nach bisherigem
+Recht beginnen.
+2
+Sofern die hochschulinternen Regelungen dies vorsehen, können Studierende, die ihr Studium nach bisherigem Recht begonnen haben, dieses
+1)
+
+8
+
+Fassung gemäss Änderung vom 28. Okt. 2005 (GS 30, 279); in Kraft am 1. Jan. 2006.
 
 411.214
-2. Abschnitt
+nach bisherigem Recht beenden. Die Hochschulen können eine Überführung
+in Studiengänge nach neuem Recht vorsehen, wobei den Studierenden, die
+nach bisherigem Recht begonnen haben, aus einem Wechsel keine Nachteile
+erwachsen dürfen.
+Art. 211)
+Anerkennungsverfahren gemäss bisherigem Recht
+1
+Anerkennungsgesuche, die gemäss bisherigem Recht eingereicht wurden, werden gestützt auf bisheriges Recht beurteilt.
+2
+Anerkennungsgesuche, die bis spätestens zwei Jahre nach dem In-KraftTreten der Änderungen vom 28. Oktober 2005 eingereicht werden, werden
+auf Antrag nach bisherigem Recht beurteilt.
+3
+Die Entscheide gemäss Absatz 1 und 2 enthalten Hinweise bezüglich der
+im Hinblick auf eine Anpassung an das neue Recht zu vollziehenden Änderungen.
+4
+Anerkennungsgesuche, die mehr als zwei Jahre nach In-Kraft-Treten der
+Änderungen vom 28. Oktober 2005 eingereicht werden, werden nach neuem
+Recht beurteilt.
+Art. 221)
+Überprüfung der Anerkennungsentscheide
+1
+Studiengänge, deren Diplome der EDK-Vorstand gemäss bisherigem
+Recht anerkannt hat, sind innert fünf Jahren seit In-Kraft-Treten der Änderungen vom 28. Oktober 2005 an das neue Recht anzupassen. Die vorgenommenen Anpassungen sind bei der Anerkennungskommission zur Überprüfung
+einzureichen.
+2
+Ergibt die Überprüfung, dass die geänderten Studiengänge dem neuen
+Recht entsprechen, beantragt die Anerkennungskommission beim Vorstand
+die Bestätigung des Anerkennungsentscheids. Ergibt die Überprüfung, dass
+die Anpassungen ungenügend sind, wird der Bestätigungsentscheid mit Auflagen verknüpft.
+3. Abschnitt
 Inkrafttreten
-Art. 20
+Art. 23
 Dieses Reglement tritt am 1. August 1999 in Kraft.
 2
 Es ist auf alle Kantone anwendbar, die der Diplomvereinbarung beigetreten sind.
 1
 
-8
+1)
+
+Fassung gemäss Änderung vom 28. Okt. 2005 (GS 30, 279); in Kraft am 1. Jan. 2006.
+
+9
+2. A. – 1. 1. 2010 – 9
