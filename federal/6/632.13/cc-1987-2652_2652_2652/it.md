@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordinanza del 4 novembre 1987 sulla tara"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20050201-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza
 sulla tara
-del 4 novembre 1987 (Stato 1° febbraio 2005)
+del 4 novembre 1987 (Stato 13 dicembre 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 capoverso 2 della legge del 9 ottobre 19861
@@ -27,9 +27,10 @@ Definizioni
 
 e da quello degli imballaggi, della riempitura e dei supporti sui quali la merce è
 presentata.2
-2 Il peso netto risulta dal peso effettivo (massa netta) della merce, dal peso dei
+2 Il peso netto risulta dal peso effettivo (massa netta) della merce, dal peso dei sup-
 
-supporti e da quello degli involucri immediati. Non è compreso il peso degli imballaggi il cui unico o precipuo scopo è di proteggere la merce durante il trasporto.3
+porti e da quello degli involucri immediati. Non è compreso il peso degli imballaggi
+il cui unico o precipuo scopo è di proteggere la merce durante il trasporto.3
 3 È reputata tara la differenza tra il peso lordo e il peso netto.
 4 La tara addizionale è il supplemento di peso in per cento del peso netto (aliquota di
 
@@ -49,7 +50,6 @@ computo della tara addizionale sono desumibili dall’allegato.
 
 bisogna fondarsi sulle esigenze del rispettivo genere di trasporto.4
 
-AS 1987 2652
 RU 1987 2652
 1
 RS 632.10
@@ -132,8 +132,7 @@ Aliquote di tara
 nell’allegato.
 2 Il Dipartimento federale delle finanze può modificare le aliquote di tara o comple-
 
-tare l’allegato qualora si rivelasse necessario in seguito a cambiamenti nel modo
-dell’imballaggio delle merci oppure per evitare abusi e ingiustizie.
+tare l’allegato qualora si rivelasse necessario in seguito a cambiamenti nel modo dell’imballaggio delle merci oppure per evitare abusi e ingiustizie.
 
 5
 6
@@ -158,8 +157,8 @@ Abrogazione del diritto vigente e entrata in vigore
 
 7
 
-[RU 1959 1663, 1960 601, 1961 272 426, 1963 158, 1965 15, 1968 890, 1969 1284, 1972
-133 n. I b, 1975 914, 1976 1121, 1977 2325 n. I 11, 1979 2633 art. 2 n. 1,
+[RU 1959 1663, 1960 601, 1961 272 426, 1963 158, 1965 15, 1968 890, 1969 1284,
+1972 133 n. I b, 1975 914, 1976 1121, 1977 2325 n. I 11, 1979 2633 art. 2 n. 1,
 1981 335 n. II 4 340 n. II 4, 1985 870 n. I 3, 1986 2131 n. II 3].
 
 3
@@ -175,20 +174,22 @@ Allegato8
 4
 
 Nuovo testo giusta il n. II dell’O del 17 ott. 2001 (RU 2001 2981). Aggiornato dal n. 2
-dell’all. all’O del 26 feb. 2003 (RU 2003 529) e dal n. 4 dell’all. dell’O del 22 dic. 2004
+dell’all. all’O del 26 feb. 2003 (RU 2003 529) dal n. 4 dell’all. dell’O del 22 dic. 2004
 concernente la modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e
 altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti
-i prodotti agricoli trasformati, in vigore dal 1° feb. 2005 (RU 2005 503).
+i prodotti agricoli trasformati (RU 2005 503) ed il n. 1 dell'all. all'O del 23 nov. 2005 che
+modifica la tariffa doganale allegata alla legge sulla tariffa delle dogane e altri atti
+normativi in relazione allo zucchero candito, in vigore dal 1° gen. 2006 (RU 2005 5447).
 
 632.13
 
 Ordinanza sulla tara
 
-Tarifnummer
+Voce di tariffa
 
-Tarasatz
-
-Tarifnummer
+AliVoce di tariffa
+quota
+di tara
 
 0105.1100/0105.9900
 0106.2000, 3910
@@ -257,7 +258,7 @@ Tarifnummer
 5
 10
 159
-201
+209
 10
 20
 10
@@ -291,6 +292,16 @@ Tarifnummer
 10
 10
 10
+5
+5
+10
+10
+
+10
+5
+10
+5
+5
 5
 5
 10
@@ -352,18 +363,9 @@ Tarifnummer
 1602.1010/9089
 1603.0000/1605.9000
 
-10
-
-10
-5
-10
-5
-5
-5
-5
-10
-
-Tarasatz
+AliVoce di tariffa
+quota
+di tara
 
 5
 10
@@ -404,16 +406,16 @@ Tarasatz
 11
 
 10
-3
+11
 
 10
-3
+11
 
 10
-3
+11
 
 10
-3
+11
 
 10
 10
@@ -427,10 +429,8 @@ Tarasatz
 10
 5
 
-Tarifnummer
-
 1701.1100/1200
-1701.9100
+1701.9110/9190
 1701.9991/9999
 1702.1100/1900
 1702.2010
@@ -486,7 +486,8 @@ Tarifnummer
 2106.9030/9040
 2106.9050
 
-Tarasatz
+Aliquota
+di tara
 
 1
 5
@@ -551,7 +552,7 @@ Tarasatz
 
 632.13
 
-Tarifnummer
+Voce di tariffa
 
 2106.9060/9099
 2201.1000
@@ -614,7 +615,9 @@ Tarifnummer
 
 Tariffe doganali
 
-Tarasatz
+AliVoce di tariffa
+quota
+di tara
 
 5
 10
@@ -655,12 +658,12 @@ Tarasatz
 3
 3
 3015
-107
+1015
 16
 
-157
-37
-157
+1515
+315
+1515
 3
 10
 17
@@ -677,12 +680,6 @@ Tarasatz
 15
 10
 100
-
-Tarifnummer
-
-Tarasatz
-
-Tarifnummer
 
 2801.2000/3000
 2802.0000
@@ -741,6 +738,10 @@ Tarifnummer
 2909.5010
 2909.5091/5099
 
+AliVoce di tariffa
+quota
+di tara
+
 10 2909.6010
 19 2909.6090
 10 2910.1000
@@ -798,7 +799,8 @@ Tarifnummer
 10 3215.9000
 13 3301.1100/3000
 
-Tarasatz
+Aliquota
+di tara
 
 10
 13
@@ -863,7 +865,7 @@ Tarasatz
 
 Ordinanza sulla tara
 
-Tarifnummer
+Voce di tariffa
 
 3301.9010/3402.1390
 3402.1900
@@ -922,9 +924,9 @@ Tarifnummer
 4202.2210/2900
 4202.3100
 
-Tarasatz
-
-Tarifnummer
+AliVoce di tariffa
+quota
+di tara
 
 10 4202.3210/3900
 5 4202.9100
@@ -983,7 +985,9 @@ Tarifnummer
 10 5211.2100/5900
 15 5212.1200/2500
 
-Tarasatz
+AliVoce di tariffa
+quota
+di tara
 
 10
 15
@@ -1042,8 +1046,6 @@ Tarasatz
 5
 5
 
-Tarifnummer
-
 5306.1090
 5306.2010/2090
 5307.2000
@@ -1101,7 +1103,8 @@ Tarifnummer
 5607.9010/5608.1100
 5608.1900/5609.0000
 
-Tarasatz
+Aliquota
+di tara
 
 5
 10
@@ -1204,7 +1207,7 @@ Tarasatz
 
 632.13
 
-Tarifnummer
+Voce di tariffa
 
 5701.1000/5702.1000
 5702.3100/5801.2600
@@ -1267,7 +1270,9 @@ Tarifnummer
 
 Tariffe doganali
 
-Tarasatz
+AliVoce di tariffa
+quota
+di tara
 
 5
 5
@@ -1328,12 +1333,6 @@ Tarasatz
 20
 1529
 
-Tarifnummer
-
-Tarasatz
-
-Tarifnummer
-
 7010.9092/9099
 7011.1000/7012.0000
 7013.1000/9900
@@ -1390,6 +1389,10 @@ Tarifnummer
 7324.9033/9039
 7326.2031
 7326.2032/2034
+
+AliVoce di tariffa
+quota
+di tara
 
 1521
 15
@@ -1505,7 +1508,8 @@ Tarifnummer
 7907.0010/0020
 8005.0010
 
-Tarasatz
+Aliquota
+di tara
 
 15
 10
@@ -1571,7 +1575,7 @@ Tarasatz
 
 Ordinanza sulla tara
 
-Tarifnummer
+Voce di tariffa
 
 8007.0010/0020
 8101.9500/9600
@@ -1630,7 +1634,9 @@ Tarifnummer
 8481.2010
 8481.2090
 
-Tarasatz
+AliVoce di tariffa
+quota
+di tara
 
 10
 15
@@ -1690,8 +1696,6 @@ Tarasatz
 15
 10
 15
-
-Tarifnummer
 
 8481.3010
 8481.3090
@@ -1750,7 +1754,9 @@ Tarifnummer
 8608.0090
 8707.1000
 
-Tarasatz
+AliVoce di tariffa
+quota
+di tara
 
 10
 15
@@ -1808,8 +1814,6 @@ Tarasatz
 20
 20
 10
-
-Tarifnummer
 
 8707.9090/8708.9999
 8709.1100/9000
@@ -1868,7 +1872,8 @@ Tarifnummer
 9031.8000
 9031.9010/9032.1000
 
-Tarasatz
+Aliquota
+di tara
 
 10
 26
@@ -1933,7 +1938,7 @@ Tarasatz
 
 632.13
 
-Tarifnummer
+Voce di tariffa
 
 9032.2000
 9032.8100
@@ -1989,13 +1994,14 @@ Tarifnummer
 20
 21
 22
-23
 
 10
 
 Tariffe doganali
 
-Tarasatz
+AliVoce di tariffa
+quota
+di tara
 
 15
 20
@@ -2039,8 +2045,6 @@ Tarasatz
 15
 20
 
-Tarifnummer
-
 9401.1010/2090
 9401.3010
 9401.3091
@@ -2082,7 +2086,9 @@ Tarifnummer
 9507.1000/9000
 9601.1000/9602.0090
 
-Tarasatz
+AliVoce di tariffa
+quota
+di tara
 
 15
 20
@@ -2121,8 +2127,6 @@ Tarasatz
 10
 15
 10
-
-Tarifnummer
 
 9603.2100
 9603.2911/2919
@@ -2165,7 +2169,8 @@ Tarifnummer
 10
 15
 
-Tarasatz
+Aliquota
+di tara
 
 15
 10
@@ -2220,10 +2225,10 @@ Zolfo precipitato e zolfo colloidale = 10 %; altri 0 %
 Cloruro di idrogeno liquido o in forma di gas = 100 %; acido cloridrico = 10 %
 Gas compressi, liquefatti o disciolti sotto pressione = 100 %; altri 10 %
 Aria liquida o compressa = 100 %; altri = 10 %
-In polvere = 1 %; altri = 10 %
 
 Ordinanza sulla tara
 
+23
 24
 25
 26
@@ -2243,17 +2248,18 @@ Ordinanza sulla tara
 
 632.13
 
+In polvere = 1 %; altri = 10 %
 Confezionati per la vendita al minuto = 15 %; altri = 10 %
-Greggi = 0%; imbianchiti = 5 %
+Greggi = 0 %; imbianchiti = 5 %
 Con asfalto, catrame o materie simili = 0 %; altri =5 %
-Di pietre naturali = 0%; altri = 5 %
+Di pietre naturali = 0 %; altri = 5 %
 Prodotti delle voci 6911.1010 – 6914.9099, in carri completi, in compartimenti di carri,
 in contenitori, impacchettati, collocati alla rinfusa nella paglia o in lana di legno oppure
 imballati in scatole di 12: tara add. 5 % della massa lorda.
 Prodotti delle voci 7010.1000/9030, 7010.9092/9099, 7013.1000/9900, 7014.0000 e
 7017.1000/9000, in carri completi, in compartimenti di carri, in contenitori, impacchettati,
-collocati alla rinfusa nella paglia o in lana di legno oppure imballati in scatole di 12: tara
-add. 5 % della massa lorda.
+collocati alla rinfusa nella paglia o in lana di legno oppure imballati in scatole di 12:
+tara add. 5 % della massa lorda.
 Filo leoniano = 20 %; altro 0 %
 Profilati cavi = 5 %; altri = 0 %
 Tine, cisterne ed altri recipienti per usi tecnici o per veicoli = 0 %; altri = 5 %

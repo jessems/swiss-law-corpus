@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Taraverordnung vom 4. November 1987"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20050201-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Taraverordnung
 
 632.13
 
-vom 4. November 1987 (Stand am 1. Februar 2005)
+vom 4. November 1987 (Stand am 13. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 Absatz 2 des Zolltarifgesetzes vom 9. Oktober 19861,
@@ -40,9 +40,10 @@ Bruttoverzollung
 1 Waren, die durch ihre Verpackung genügend gegen Transportschäden geschützt
 
 sind, werden nach dem Bruttogewicht verzollt.
-2 Waren, die unverpackt sind oder deren Verpackung keinen genügenden Schutz ge-
+2 Waren, die unverpackt sind oder deren Verpackung keinen genügenden Schutz
 
-gen Transportschäden bietet, unterliegen einem Tarazuschlag. Die Sätze für die Berechnung des Tarazuschlages sind im Anhang aufgeführt.
+gegen Transportschäden bietet, unterliegen einem Tarazuschlag. Die Sätze für die
+Berechnung des Tarazuschlages sind im Anhang aufgeführt.
 3 Ob eine Verpackung einen genügenden Schutz gegen Transportschäden bietet,
 
 wird nach den Anforderungen der betreffenden Transportart beurteilt.4
@@ -104,7 +105,8 @@ Wiederverwendung ihrer Natur nach nicht ausgeschlossen erscheint; oder
 
 b.
 
-aus den Umständen eindeutig hervorgeht, dass der höhere Zoll für sie umgangen werden soll.
+aus den Umständen eindeutig hervorgeht, dass der höhere Zoll für sie
+umgangen werden soll.
 
 Art. 56
 
@@ -117,7 +119,8 @@ Nettogewichts mit Tarazuschlag verzollt.
 
 einem eidgenössischen Niederlagshaus oder einem offenen Zolllager ausgepackt und
 alsdann unverpackt zur Verzollung angemeldet werden, im Anhang kein Tarasatz
-vorgesehen, so wird auf ihrem Nettogewicht ein Tarazuschlag von 10 Prozent berechnet.
+vorgesehen, so wird auf ihrem Nettogewicht ein Tarazuschlag von 10 Prozent
+berechnet.
 Art. 6
 
 Tarasätze
@@ -125,9 +128,10 @@ Tarasätze
 1 Die Tarasätze sind im Anhang aufgeführt. Sie sind in Prozent des Nettogewichts
 
 angegeben.
-2 Das Eidgenössische Finanzdepartement kann die Tarasätze ändern oder den An-
+2 Das
 
-hang ergänzen, wenn dies wegen veränderter Verhältnisse in bezug auf die Verpackungen nötig ist oder Missbräuche und Unbilligkeiten vermieden werden sollen.
+Eidgenössische Finanzdepartement kann die Tarasätze ändern oder den
+Anhang ergänzen, wenn dies wegen veränderter Verhältnisse in bezug auf die Verpackungen nötig ist oder Missbräuche und Unbilligkeiten vermieden werden sollen.
 
 5
 6
@@ -169,11 +173,13 @@ Anhang8
 4
 
 Fassung gemäss Ziff. II der V vom 17. Okt. 2001 (AS 2001 2981). Bereinigt durch
-Anhang Ziff. 2 der V vom 26. Febr. 2003 (AS 2003 529) und Anhang Ziff. 4 der V vom
+Anhang Ziff. 2 der V vom 26. Febr. 2003 (AS 2003 529), Anhang Ziff. 4 der V vom
 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und
 weitere Erlasse im Zusammenhang mit Abkommen vom 26. Oktober 2004 zwischen der
-Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in Kraft seit
-1. Febr. 2005 (AS 2005 503).
+Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503)
+sowie Anhang Ziff. 1 der V vom 23. Nov. 2005 über die Änderung des Zolltarifs
+im Anhang zum Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit
+Kandiszucker, in Kraft seit 1. Jan. 2006 (AS 2005 5447).
 
 632.13
 
@@ -252,7 +258,7 @@ Tarifnummer
 5
 10
 159
-201
+209
 10
 20
 10
@@ -399,16 +405,16 @@ Tarasatz
 11
 
 10
-3
+11
 
 10
-3
+11
 
 10
-3
+11
 
 10
-3
+11
 
 10
 10
@@ -425,7 +431,7 @@ Tarasatz
 Tarifnummer
 
 1701.1100/1200
-1701.9100
+1701.9110/9190
 1701.9991/9999
 1702.1100/1900
 1702.2010
@@ -650,12 +656,12 @@ Tarasatz
 3
 3
 3015
-107
+1015
 16
 
-157
-37
-157
+1515
+315
+1515
 3
 10
 17
