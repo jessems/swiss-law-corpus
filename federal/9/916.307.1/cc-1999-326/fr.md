@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/326"
 title: "Ordonnance du DFE du 10 juin 1999 sur la production et la mise en circulation des aliments pour animaux, des additifs destinés à l'alimentation animale, des agents d'ensilage et des aliments diététiques pour animaux (Ordonnance sur le Livre des aliments pour animaux, OLAlA)"
 short: "OLAlA"
 lang: "fr"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20050301-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,12 +18,12 @@ sur la production et la mise en circulation des aliments pour animaux,
 des additifs destinés à l’alimentation animale, des agents d’ensilage et
 des aliments diététiques pour animaux
 (Ordonnance sur le Livre des aliments pour animaux, OLAlA)
-du 10 juin 1999 (Etat le 15 février 2005)
+du 10 juin 1999 (Etat le 27 décembre 2005)
 
 Le Département fédéral de l’économie,
 vu les art. 4a, al. 1, 5, al. 3, 6, al. 4, 7, al. 2, 12, al. 5, 13, al. 3 et 4, 14, al. 2 et 3,
-17, al. 4, 20a, al. 2, 20c, al. 3, 22, al. 4, 23a, al. 1, et 24 de l’ordonnance du
-26 mai 1999 sur les aliments pour animaux1,2
+17, al. 4, 20g, 22, al. 4, 23a, al. 1, et 24 de l’ordonnance du 26 mai 1999 sur
+les aliments pour animaux1,2
 arrête:
 
 Chapitre 1
@@ -59,8 +59,8 @@ RO 1999 2084
 1
 RS 916.307
 2
-Nouvelle teneur selon le ch. I de l’O du DFE du 26 janv. 2005, en vigueur depuis le
-1er mars 2005 (RO 2005 981).
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 nov. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 6655).
 3
 Abrogées par le ch. I de l’O du DFE du 17 oct. 2002 (RO 2002 4313).
 
@@ -424,9 +424,6 @@ animaux figurent dans l’annexe 10, partie 2.
 3 Les substances mentionnées dans l’annexe 10, partie 1, ne sont tolérées dans les
 
 aliments pour animaux qu’aux conditions qui sont fixées dans ladite annexe.
-4 Une matière première contenant une substance indésirable dans des proportions
-
-dépassant la teneur maximale prévue à l’annexe 10, partie 1:
 
 14
 15
@@ -448,14 +445,16 @@ Livre des aliments pour animaux - OLAIA
 
 916.307.1
 
+4 Une matière première contenant une substance indésirable dans des proportions
+
+dépassant la teneur maximale prévue à l’annexe 10, partie 1:
 a.
 
 ne peut pas être diluée avec des produits identiques ou d’autres produits;
 
 b.
 
-peut être mise en circulation après détoxication, au moyen d’un procédé
-validé, par un producteur agréé.
+peut être mise en circulation après détoxication, au moyen d’un procédé validé, par un producteur agréé.
 
 Art. 1618
 
@@ -490,6 +489,9 @@ et les aliments simples
 
 à l’art. 22 de l’ordonnance du 26 mai 1999 sur les aliments pour animaux, les indications complémentaires ci-après doivent être portées sur l’emballage ou sur une
 étiquette fixée à celui-ci ou, lors de livraisons en vrac, sur les documents d’accompagnement ou sur la facture:
+
+18
+
 a.
 
 la dénomination au sens de l’annexe 1, colonne 3; le type du traitement
@@ -508,11 +510,6 @@ d.
 
 les remarques éventuelles mentionnées dans l’annexe 1, colonne 8.
 
-2 Le terme «aliment simple» et les indications selon let. b, al. 1 ne doivent pas être
-
-mentionnés lorsqu’il s’agit d’une matière première et s’il est fait mention que le produit ne peut être utilisé que pour la fabrication d’aliments composés.
-18
-
 Nouvelle teneur selon le ch. I de l’O du DFE du 17 oct. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 4313).
 
@@ -522,6 +519,8 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 17 oct. 2002, en vigueur depui
 
 Agriculture
 
+2 Le terme «aliment simple» et les indications selon let. b, al. 1 ne doivent pas être
+mentionnés lorsqu’il s’agit d’une matière première et s’il est fait mention que le produit ne peut être utilisé que pour la fabrication d’aliments composés.
 3 Pour les aliments simples, en plus des indications prescrites, seules les indications
 
 énumérées ci-après peuvent être portées sur l’emballage, sur une étiquette fixée à
@@ -552,8 +551,7 @@ le prix;
 
 g.
 
-tout ou partie des teneurs en constituants mentionnés dans l’annexe 1,
-colonne 6;
+tout ou partie des teneurs en constituants mentionnés dans l’annexe 1, colonne 6;
 
 h.
 
@@ -589,8 +587,7 @@ b.
 le mode d’emploi indiquant la destination précise de l’aliment composé et
 permettant un usage approprié de celui-ci;
 
-c.21 toutes les matières premières utilisées, dans l’ordre décroissant de leur
-importance pondérale;
+c.21 toutes les matières premières utilisées, dans l’ordre décroissant de leur importance pondérale;
 
 19
 20
@@ -598,15 +595,6 @@ importance pondérale;
 
 8
 
-d.
-
-les teneurs en eau et en cendres insolubles dans l’acide chlorhydrique pour
-les cas prévus à l’art. 6, al. 1 et 3;
-
-e.
-
-le cas échéant, les teneurs en constituants mentionnées dans l’annexe 8,
-colonnes 1 à 3;
 Abrogé par le ch. I de l’O du DFE du 17 oct. 2002 (RO 2002 4313).
 Nouvelle teneur selon le ch. I de l’O du DFE du 17 oct. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 4313).
@@ -617,16 +605,22 @@ Livre des aliments pour animaux - OLAIA
 
 916.307.1
 
+d.
+
+les teneurs en eau et en cendres insolubles dans l’acide chlorhydrique pour
+les cas prévus à l’art. 6, al. 1 et 3;
+
+e.
+
+le cas échéant, les teneurs en constituants mentionnées dans l’annexe 8, colonnes 1 à 3;
+
 f.
 
 le poids net; pour les produits liquides, le volume net ou le poids net;
 
 g.
 
-la date limite de conservation, formulée comme suit: pour les aliments
-microbiologiquement très périssables, «à utiliser avant le... (jour, mois,
-année)», pour les autres aliments «à utiliser de préférence avant... (mois,
-année)»;
+la date limite de conservation, formulée comme suit: pour les aliments microbiologiquement très périssables, «à utiliser avant le... (jour, mois, année)», pour les autres aliments «à utiliser de préférence avant... (mois, année)»;
 
 h
 
@@ -700,15 +694,6 @@ g.
 
 le prix;
 
-h.
-
-les indications concernant l’état physique de l’aliment et le traitement spécifique qu’il a subi;
-
-i.
-
-le cas échéant, les déclarations des teneurs ou des constituants analytiques
-selon l’annexe 8, colonnes 1, 2 et 4;
-
 Introduite par le ch. I de l’O du DFE du 15 déc. 2003 (RO 2003 5467). Nouvelle teneur
 selon le ch. I de l’O du DFE du 26 janv. 2005, en vigueur depuis le 1er mars 2005
 (RO 2005 981).
@@ -718,6 +703,15 @@ selon le ch. I de l’O du DFE du 26 janv. 2005, en vigueur depuis le 1er mars 2
 916.307.1
 
 Agriculture
+
+h.
+
+les indications concernant l’état physique de l’aliment et le traitement spécifique qu’il a subi;
+
+i.
+
+le cas échéant, les déclarations des teneurs ou des constituants analytiques
+selon l’annexe 8, colonnes 1, 2 et 4;
 
 j.
 
@@ -768,15 +762,7 @@ Valeur nutritive des aliments composés
 
 La valeur nutritive des aliments est calculée selon les méthodes figurant dans
 l’annexe 8.
-Art. 22
 
-Prescriptions de déclaration pour les additifs
-
-1 Pour les additifs, en plus des indications prévues à l’art. 22 de l’ordonnance du
-
-26 mai 1999 sur les aliments pour animaux, les indications complémentaires ci-après
-doivent être portées sur l’emballage ou sur une étiquette fixée à celui-ci ou, lors de
-livraisons en vrac, sur les documents d’accompagnement:
 23
 
 24
@@ -790,16 +776,25 @@ Abrogé par le ch. I de l’O du DFE du 17 oct. 2002 (RO 2002 4313).
 
 Livre des aliments pour animaux - OLAIA
 
-*
-25
+Art. 22
 
 916.307.1
+
+Prescriptions de déclaration pour les additifs
+
+1 Pour les additifs, en plus des indications prévues à l’art. 22 de l’ordonnance du
+
+26 mai 1999 sur les aliments pour animaux, les indications complémentaires ci-après
+doivent être portées sur l’emballage ou sur une étiquette fixée à celui-ci ou, lors de
+livraisons en vrac, sur les documents d’accompagnement:
+
+*
+25
 
 a.
 
 la dénomination spécifique de l’additif; pour les enzymes et leurs préparations: la dénomination spécifique du (des) composant(s) actif(s) en fonction
-de sa (leur) activité enzymatique et le numéro d’identification de l’International Union of Biochemistry; pour les micro-organismes et leurs préparations: indication de la (des) souche(s) selon les codes de nomenclature
-reconnus, et du (des) numéro(s) de dépôt de la (des) souche(s).
+de sa (leur) activité enzymatique et le numéro d’identification de l’International Union of Biochemistry; pour les micro-organismes et leurs préparations: indication de la (des) souche(s) selon les codes de nomenclature reconnus, et du (des) numéro(s) de dépôt de la (des) souche(s).
 
 b.
 
@@ -834,14 +829,8 @@ d.
 en plus, pour les vitamines, les provitamines et les autres substances à effets
 analogues clairement décrites chimiquement:
 1. la teneur en substances actives (pour la vitamine E: la teneur en α-tocophérylacétate),
-2. la date limite de garantie de la teneur ou la durée de conservation à partir de la date de fabrication;
 
-e.
-
-pour les oligo-éléments, les matières colorantes y compris les pigments, les
-agents conservateurs et autres additifs: la teneur en substance active;
-
-Unités de l’activité exprimée en µmol de substance libérée par minute et par gramme de
+Unités de l’activité exprimée en μmol de substance libérée par minute et par gramme de
 préparation enzymatique
 Nouvelle teneur selon le ch. I de l’O du DFE du 17 oct. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 4313).
@@ -852,12 +841,21 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 17 oct. 2002, en vigueur depui
 
 Agriculture
 
+2.
+
+la date limite de garantie de la teneur ou la durée de conservation à partir de la date de fabrication;
+
+e.
+
+pour les oligo-éléments, les matières colorantes y compris les pigments, les
+agents conservateurs et autres additifs: la teneur en substance active;
+
 f.26 pour les vitamines A et D ainsi que pour les oligo-éléments cuivre et sélénium, la mention complémentaire «réservé exclusivement aux producteurs
 agréés de prémélanges pour les aliments composés pour animaux»;
 g.27 pour les vitamines autres que les vitamines A et D, les provitamines et les
 substances à effets analogues clairement décrites chimiquement, pour les
-oligo-éléments autres que le cuivre et le sélénium, les antioxydants, les caroténoïdes et les xantophylles, ainsi que pour les autres additifs avec une
-teneur maximale ou d’autres limitations, la mention complémentaire «réservé exclusivement aux producteurs agréés ou enregistrés de prémélanges et
+oligo-éléments autres que le cuivre et le sélénium, les antioxydants, les caroténoïdes et les xantophylles, ainsi que pour les autres additifs avec une teneur maximale ou d’autres limitations, la mention complémentaire «réservé
+exclusivement aux producteurs agréés ou enregistrés de prémélanges et
 d’aliments composés pour animaux»;
 h.
 
@@ -876,8 +874,7 @@ le numéro CE;
 
 c.
 
-si ceux-ci n’y figurent pas déjà, le mode d’emploi et éventuellement des
-recommandations concernant la sécurité d’emploi;
+si ceux-ci n’y figurent pas déjà, le mode d’emploi et éventuellement des recommandations concernant la sécurité d’emploi;
 
 d.
 
@@ -908,8 +905,6 @@ b.
 
 la dénomination spécifique des additifs; pour les enzymes: la dénomination
 spécifique du (des) composant(s) actif(s) en fonction de son (leur) activité
-enzymatique et le numéro d’identification de l’International Union of Biochemistry; pour les micro-organismes: l’indication de la (des) souche(s)
-selon les codes internationaux de nomenclature reconnus, et le (les) numéro(s) de dépôt de la (des) souche(s);
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 17 oct. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 4313).
@@ -920,6 +915,8 @@ Livre des aliments pour animaux - OLAIA
 
 916.307.1
 
+enzymatique et le numéro d’identification de l’International Union of Biochemistry; pour les micro-organismes: l’indication de la (des) souche(s) selon les codes internationaux de nomenclature reconnus, et le (les) numéro(s)
+de dépôt de la (des) souche(s);
 c.
 
 la (les) espèce(s) animale(s) ou la (les) catégorie(s) animale(s) à laquelle
@@ -931,8 +928,7 @@ le mode d’emploi;
 
 e.
 
-des recommandations concernant la sécurité d’emploi lorsque de telles
-recommandations sont prévues pour un additif sur la liste des additifs autorisés, colonne: «autres dispositions»;
+des recommandations concernant la sécurité d’emploi lorsque de telles recommandations sont prévues pour un additif sur la liste des additifs autorisés, colonne: «autres dispositions»;
 
 f.
 
@@ -949,12 +945,10 @@ mg/kg ou de ml/l ainsi que le nom de la marque sont également autorisés);
 
 h.28 pour les prémélanges comprenant des additifs destinés à la prévention de la
 coccidiose et de l’histomonose, la mention «réservé exclusivement aux producteurs agréés d’aliments composés pour animaux»;
-hbis.29 pour les prémélanges comprenant des caroténoïdes et xantophylles, des
-vitamines, provitamines et substances à effets analogues, des oligo-éléments,
-des micro-organismes, des enzymes, des antioxydants, ainsi que d’autres
-additifs avec une teneur maximale ou d’autres limitations, la mention
-«réservé exclusivement aux producteurs agréés ou enregistrés d’aliments
-composés pour animaux»;
+hbis.29 pour les prémélanges comprenant des caroténoïdes et xantophylles, des vitamines, provitamines et substances à effets analogues, des oligo-éléments,
+des micro-organismes, des enzymes, des antioxydants, ainsi que d’autres additifs avec une teneur maximale ou d’autres limitations, la mention «réservé
+exclusivement aux producteurs agréés ou enregistrés d’aliments composés
+pour animaux»;
 i.30 pour les prémélanges contenant uniquement des additifs ne figurant pas aux
 let. h ou hbis, la mention «réservé exclusivement à la fabrication d’aliments
 pour animaux»;
@@ -970,10 +964,7 @@ d’enzymes, des micro-organismes et des préparations de micro-organismes,
 ainsi que des additifs destinés à la prévention de la coccidiose et de l’histomonose:
 1. le nom et l’adresse du producteur, lorsque celui-ci n’est pas responsable
 de la mise en circulation,
-2. la date limite de garantie de la teneur ou la durée de conservation à partir de la date de fabrication; pour les enzymes et leurs préparations ainsi
-que pour les micro-organismes: en plus, la température d’entreposage et
-la stabilité à la granulation;
-Unités de l’activité exprimée en µmol de substance libérée par minute et par gramme de
+Unités de l’activité exprimée en μmol de substance libérée par minute et par gramme de
 préparation enzymatique
 Nouvelle teneur selon le ch. I de l’O du DFE du 17 oct. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 4313).
@@ -985,9 +976,16 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 17 oct. 2002, en vigueur depui
 13
 
 916.307.1
-k.
 
 Agriculture
+
+2.
+
+la date limite de garantie de la teneur ou la durée de conservation à partir de la date de fabrication; pour les enzymes et leurs préparations ainsi
+que pour les micro-organismes: en plus, la température d’entreposage et
+la stabilité à la granulation;
+
+k.
 
 en plus, pour les vitamines, les provitamines et les substances à effet analogue: la date limite de garantie de la teneur ou la durée de conservation à partir de la date de fabrication.
 
@@ -1023,8 +1021,6 @@ pour animaux, les indications complémentaires ci-après doivent être portées 
 l’emballage ou sur une étiquette fixée à celui-ci ou, lors de livraisons en vrac, sur les
 documents d’accompagnement:
 
-*
-
 14
 
 a.
@@ -1041,22 +1037,20 @@ activité enzymatique et le numéro d’identification de l’International
 Union of Biochemistry; pour les micro-organismes: indication de la
 (des) souche(s) selon les codes de nomenclature reconnus, et du (des)
 numéro(s) de dépôt de la (des) souche(s),
-2. pour les enzymes et les micro-organismes: le nom de la marque peut
-figurer comme dénomination au lieu des indications prévues sous le
+2. pour les enzymes et les micro-organismes: le nom de la marque peut figurer comme dénomination au lieu des indications prévues sous le
 ch. 1,
-3. la teneur en substances actives; pour la vitamine E, la teneur en α-tocophérylacétate, pour les enzymes: les unités de l’activité* (ou mg) par kg
-ou par l; pour les micro-organismes: le nombre d’UFC (ou mg) par kg
-ou par l,
-
-Unités de l’activité exprimée en µmol de substance libérée par minute et par gramme de
-préparation enzymatique
 
 Livre des aliments pour animaux - OLAIA
+
+3.
 
 4.
 
 916.307.1
 
+la teneur en substances actives; pour la vitamine E, la teneur en α-tocophérylacétate, pour les enzymes: les unités de l’activité* (ou mg) par kg
+ou par l; pour les micro-organismes: le nombre d’UFC (ou mg) par kg
+ou par l,
 la date limite de garantie de la teneur ou la durée de conservation à partir de la date de fabrication;
 
 c.
@@ -1101,11 +1095,11 @@ emballages ne dépassant pas 10 kg et contenant des additifs des groupes des ant
 avec», «avec agent(s) conservateur(s)», «coloré avec», «avec colorant(s)» ou «avec
 antioxydant(s)», suivie des mots «additif(s) CE», à condition qu’un numéro de
 contrôle relatif à la désignation spécifique de l’aliment figure sur l’emballage et que,
-sur demande, le fabricant communique le nom spécifique du ou des additifs utilisés.31
 
-31
+*
 
-Introduit par le ch. I de l’O du DFE du 15 déc. 2003 (RO 2003 5467).
+Unités de l’activité exprimée en μmol de substance libérée par minute et par gramme de
+préparation enzymatique
 
 15
 
@@ -1113,11 +1107,12 @@ Introduit par le ch. I de l’O du DFE du 15 déc. 2003 (RO 2003 5467).
 
 Agriculture
 
+sur demande, le fabricant communique le nom spécifique du ou des additifs utilisés.31
 6 Pour autant qu’il n’y ait pas d’autres prescriptions, les teneurs en additifs doivent
 
 être exprimées en mg/kg d’aliment, par rapport à la substance originale. Pour les
 vitamines, les provitamines et autres substances à effet analogue, l’indication en
-unités internationales (UI/kg) ou en µg/kg est également admise.
+unités internationales (UI/kg) ou en μg/kg est également admise.
 7 Lorsque la teneur en additifs dans un aliment complémentaire dépasse la teneur
 
 maximale autorisée pour un aliment complet, la quantité maximale d’aliment complémentaire par animal et par jour doit être indiquée.
@@ -1167,6 +1162,7 @@ aliments composés (art. 20).
 portées sur l’emballage, sur une étiquette fixée à celui-ci ou, lors de livraisons en
 vrac, sur les documents d’accompagnement:
 
+31
 32
 
 16
@@ -1182,6 +1178,12 @@ le but exact;
 c.
 
 les caractéristiques majeures de l’aliment au plan de la physiologie alimentaire;
+Introduit par le ch. I de l’O du DFE du 15 déc. 2003 (RO 2003 5467).
+Nouvelle teneur selon le ch. I de l’O du DFE du 15 déc. 2003 (RO 2003 5467).
+
+Livre des aliments pour animaux - OLAIA
+
+916.307.1
 
 d.
 
@@ -1191,11 +1193,6 @@ spécial;
 e.
 
 la durée d’utilisation recommandée pour cet aliment.
-Nouvelle teneur selon le ch. I de l’O du DFE du 15 déc. 2003 (RO 2003 5467).
-
-Livre des aliments pour animaux - OLAIA
-
-916.307.1
 
 3 Nonobstant les dispositions de l’art. 20, al. 7, let. b, la désignation de l’aliment dié-
 
@@ -1214,56 +1211,22 @@ animaux de compagnie dont les matières premières sont indiquées, regrouper pl
 certaines matières premières est exigée comme preuve des propriétés de l’aliment au
 plan de la physiologie alimentaire.33
 
-Chapitre 4
-
-Production d’aliments pour animaux
-
-Art. 2734
-
-Exigences posées aux producteurs et aux intermédiaires
-
-Un producteur ou un intermédiaire qui, conformément à l’art. 20c de l’ordonnance
-du 26 mai 1999 sur les aliments pour animaux, a besoin d’un agrément ou d’un
-enregistrement, est autorisé à produire ou à mettre en circulation s’il satisfait aux
-exigences prévues à l’annexe 11, relatives aux domaines suivants:35
+Chapitre 434
+Production et commercialisation d’aliments pour animaux
+Art. 27
+L’annexe 11 fixe les exigences auxquelles doivent satisfaire les entreprises qui
+produisent en vue de la commercialisation et commercialisent des aliments pour
+animaux. Ces exigences s’appliquent également à la production d’aliments composés dans une exploitation agricole en vue de leur utilisation dans cette dernière
+lorsque des additifs ou des prémélanges d’additifs sont utilisés pour la préparation
+des mélanges, à l’exception des opérations d’ensilage.
 
 33
 34
-35
-
-a.
-
-installations et matériel;
-
-b.
-
-personnel;
-
-c.
-
-fabrication;
-
-d.
-
-contrôle de la qualité;
-
-e.
-
-stockage;
-
-f.
-
-documents;
-
-g.
-
-réclamations et rappels de produits.
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 26 janv. 2005, en vigueur depuis le
 1er mars 2005 (RO 2005 981).
-Nouvelle teneur selon le ch. I de l’O du DFE du 15 déc. 2003 (RO 2003 5467).
-Nouvelle teneur selon le ch. I de l’O du DFE du 26 janv. 2005, en vigueur depuis le
-1er mars 2005 (RO 2005 981).
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 nov. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 6655).
 
 17
 
@@ -1271,14 +1234,14 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 26 janv. 2005, en vigueur depu
 
 Agriculture
 
-Chapitre 4a Transport d’aliments pour animaux de rente36
-Art. 2837
+Chapitre 4a Transport d’aliments pour animaux de rente35
+Art. 2836
 Il est interdit de transporter des aliments non emballés destinés à des animaux de
 rente dans des véhicules ou des récipients utilisés pour le transport de:
 a.
 
 déchets animaux dangereux, au sens de l’art. 3, al. 6, de l’ordonnance du
-3 février 1993 concernant l’élimination des déchets animaux38;
+3 février 1993 concernant l’élimination des déchets animaux37;
 
 b.
 
@@ -1310,18 +1273,18 @@ Art. 31
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 1er mars 1995 sur le Livre des aliments pour animaux39 est abrogée.
+L’ordonnance du 1er mars 1995 sur le Livre des aliments pour animaux38 est abrogée.
 Art. 32
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1999.
 
+35
 36
 37
-38
 
-39
+38
 
 18
 
@@ -1338,7 +1301,7 @@ Livre des aliments pour animaux - OLAIA
 
 916.307.1
 
-Dispositions finales de la modification du 15 décembre 200340
+Dispositions finales de la modification du 15 décembre 200339
 1 Les
 
 aliments pour animaux peuvent encore être fabriqués selon l’ancien droit
@@ -1350,21 +1313,20 @@ de la période de transition peuvent encore être importés ou mis en circulatio
 3 Jusqu’au 31 décembre 2004, il est possible, pour les aliments composés, d’indiquer
 
 sur l’emballage, sur une étiquette fixée à celui-ci ou, lors de livraisons en vrac, sur
-les documents d’accompagnement, toutes les matières premières dans l’ordre
-décroissant de leur importance pondérale au lieu des données mentionnées à
-l’art. 20, al. 1, let. c41. Il n’est pas nécessaire de mentionner les matières premières
-contenues à raison de moins de 1 % de l’aliment composé (88 % MS).
+les documents d’accompagnement, toutes les matières premières dans l’ordre décroissant de leur importance pondérale au lieu des données mentionnées à l’art. 20,
+al. 1, let. c40. Il n’est pas nécessaire de mentionner les matières premières contenues
+à raison de moins de 1 % de l’aliment composé (88 % MS).
 
-Dispositions finales de la modification du 26 janvier 200542
+Dispositions finales de la modification du 26 janvier 200541
 1 Certains produits visés à l’annexe 2, partie 2, peuvent être désignés selon le droit
 actuel jusqu’au 31 décembre 2005.
 2 Les aliments pour animaux qui ont été fabriqués selon le droit actuel peuvent être
 
 importés ou mis en circulation jusqu’à la date limite de consommation.
 
+39
 40
 41
-42
 
 RO 2003 5467
 Cette disposition a actuellement une nouvelle teneur.
@@ -1376,13 +1338,13 @@ RO 2005 981
 
 Agriculture
 
-Annexes 1 à 1143
+Annexes 1 à 1142
 Annexe 1:
 
 Liste des matières premières et des aliments simples homologués
 (liste des aliments pour animaux)
 
-Annexe 2:44 Liste des additifs et de certains produits autorisés (liste des additifs)
+Annexe 2:43 Liste des additifs et de certains produits autorisés (liste des additifs)
 Annexe 3:
 
 Liste des aliments diététiques autorisés (liste des aliments diététiques)
@@ -1422,16 +1384,17 @@ Annexe 11:
 
 Conditions requises pour l’agrément des producteurs d’aliments
 
-43
+42
 
-44
+43
 
 20
 
-Le texte de ces annexes et leurs modifications n’est pas publié dans le RO. Des tirés à part
-peuvent être obtenus à l’Office fédéral des constructions et de la logistique (OFCL),
-Vente des publications fédérales, 3003 Berne. Les annexes sont également accessibles sur
-Internet: http://www.blw.admin.ch ou http://www.alp.admin.ch.
-Sont déterminantes les versions imprimées des annexes (voir RO 2002 4313, 2003 5467,
-2005 981).
+Le texte de ces annexes et leurs modifications n’est pas publié dans le RO. Des tirés
+à part de l’ordonnance comprenant les annexes peuvent être obtenus à l’Office fédéral
+des constructions et de la logistique (OFCL), Vente des publications fédérales,
+3003 Berne. Les annexes sont également accessibles sur Internet:
+http://www.blw.admin.ch ou http://www.alp.admin.ch.
+Seules sont déterminantes les versions imprimées des annexes (voir RO 2002 4313,
+2003 5467, 2005 981 6655).
 Voir aussi les disp. fin. mod. 26.1.2005, ci-devant.
