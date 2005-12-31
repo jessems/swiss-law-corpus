@@ -1,0 +1,280 @@
+---
+jurisdiction: "AG"
+number: "361.111"
+title: "Verordnung über den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände"
+lang: "de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/1731/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/677"
+format: "pdf"
+---
+
+361.111
+
+Verordnung
+über den Vollzug der Bundesgesetzgebung über
+Lebensmittel und Gebrauchsgegenstände
+(Lebensmittelverordnung)
+Vom 21. Juni 1995 1)
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf Art. 39 ff. des Bundesgesetzes über Lebensmittel und
+Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom 9. Oktober
+1992 2), §§ 16 und 48 des Gesundheitsgesetzes des Kantons Aargau
+(GesG) vom 10. November 1987 3),
+beschliesst:
+
+A. Allgemeines
+§ 1
+1
+Diese Verordnung regelt den Vollzug des Bundesgesetzes über Zweck
+Lebensmittel und Gebrauchsgegenstände sowie dessen Ausführungserlasse.
+2
+Ausgenommen sind die Bereiche Tierhaltung und Tierschlachtung sowie
+Zerlegebetriebe, die einer Schlachtanlage angegliedert sind.
+
+1) Berichtigung: AGS 1995 S. 166
+2) SR 817.0
+3) SAR 301.100
+
+1
+
+361.111
+
+Lebensmittelverordnung
+
+B. Aufgaben des Kantons
+
+Departement
+Gesundheit und
+Soziales
+
+§ 2 1)
+Das Departement Gesundheit und Soziales überwacht den Vollzug der
+Gesetzgebung über Lebensmittel und Gebrauchsgegenstände.
+§ 3
+
+Amt für
+Verbraucherschutz 2)
+
+Das Amt für Verbraucherschutz führt die Lebensmittelkontrolle durch. 3)
+2
+In die Zuständigkeit des Amts für Verbraucherschutz fallen insbesondere 4)
+a) Erhebung und Untersuchung von Proben (Art. 24 LMG);
+b) Überprüfung der Selbstkontrolle und Durchführung von Kontrollen
+(Art. 23 ff. LMG);
+c) Entscheide über Bewilligungen und deren Entzug;
+d) Beurteilung von Bauplänen für Räumlichkeiten;
+e) 5) Aus- und Weiterbildung der Kontrollorgane (Art. 41 LMG);
+f) Anordnung von Betriebsschliessungen sowie Erlass von Verfügungen
+über andere Massnahmen und über Gebühren (Art. 28–30, 45 LMG);
+g) Information der Öffentlichkeit insbesondere über den Zustand der
+Lebensmittel und über allfällige Gesundheitsgefährdungen durch
+Lebensmittel, Zusatzstoffe und Gebrauchsgegenstände (Art. 43 Abs.
+1 LMG);
+h) Erstattung von Strafanzeigen bei Widerhandlungen bzw. Verwarnung
+der Verantwortlichen in besonders leichten Fällen (Art. 31 LMG);
+i) Ausstellung von Export- oder Gesundheitszertifikaten für Produkte,
+die der Lebensmittelkontrolle unterstehen (Art. 6, 27 Abs. 4 LMG);
+1
+
+1) Fassung
+
+gemäss Ziff. 46 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 398).
+2) Fassung gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
+2005 S. 751).
+3) Fassung gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
+2005 S. 751).
+4) Fassung des Einleitungssatzes gemäss Ziffer 12 der Verordnung 2 über die
+Umsetzung der Regierungsreform vom 23. November 2005, in Kraft seit 1.
+Januar 2006 (AGS 2005 S. 751).
+5) Fassung gemäss Verordnung vom 25. September 2002, in Kraft seit 1. Juli 2003
+(AGS 2002 S. 415).
+
+2
+
+Lebensmittelverordnung
+
+361.111
+
+k) 1) Durchführung der vom kantonalen Veterinärdienst beantragten
+chemischen und mikrobiologischen Untersuchungen;
+l) 2) Wahl der Prüfungskommission.
+3
+Das Amt für Verbraucherschutz kann, soweit erforderlich, weitere
+kantonale Fachstellen für besondere Aufgaben beiziehen. 3)
+
+C. Lebensmittelkontrolle
+§ 4
+Kontrollorgane
+Kontrollorgane im Sinne der Lebensmittelgesetzgebung sind 4)
+a) die Kantonschemikerin oder der Kantonschemiker;
+b) die Lebensmittelinspektorinnen und Lebensmittelinspektoren;
+c) die Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure.
+2
+und 3 ... 5)
+4
+Die Kantonschemikerin oder der Kantonschemiker kann weitere unterstellte Personen mit Kontrollaufgaben betrauen. 6)
+5
+Den Kontrollorganen stehen die Befugnisse gemäss Art. 24 und Art. 30
+i.V.m. Art. 50 Abs. 4 LMG zu. Werden Herausgabe, Zutritt oder Einsichtnahme verweigert, so finden die Bestimmungen der Strafprozessordnung vom 11. November 1958 7) über die Beschlagnahme (§§
+85 ff.), die Hausdurchsuchung (§ 89), die Durchsuchung von Papieren (§
+90) und die körperlichen Untersuchungen und Eingriffe (§§ 91 und 92)
+Anwendung.
+1
+
+1) Fassung
+
+gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
+2005 S. 751).
+2) Eingefügt durch Verordnung vom 25. September 2002, in Kraft seit 1. Juli 2003
+(AGS 2002 S. 415).
+3) Fassung gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
+2005 S. 751).
+4) Fassung gemäss Verordnung vom 25. September 2002, in Kraft seit 1. Juli 2003
+(AGS 2002 S. 415).
+5) Aufgehoben durch Verordnung vom 25. September 2002, in Kraft seit 1. Juli
+2003 (AGS 2002 S. 415).
+6) Fassung gemäss Verordnung vom 25. September 2002, in Kraft seit 1. Juli 2003
+(AGS 2002 S. 415).
+7) SAR 251.100
+
+3
+
+361.111
+
+Aus- und Weiterbildung der
+Lebensmittelkontrolleurinnen
+und -kontrolleure
+
+Mitwirkung der
+Gemeinden
+
+Lebensmittelverordnung
+
+§ 5 1)
+Für die Prüfung der Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure wählt das Amt für Verbraucherschutz eine Prüfungskommission.
+§ 5bis 2)
+Die Gemeinden unterstützen das Amt für Verbraucherschutz bei der
+Erstellung und Aktualisierung des Verzeichnisses der kontrollpflichtigen
+Betriebe.
+
+D. … 3)
+§§ 6–9 4)
+
+E. Gebühren
+§ 10 5)
+Gebühren
+
+Die Gebührenerhebung richtet sich nach der Verordnung über die Gebühren auf dem Gebiete des Gesundheits- und Zivilschutzwesens vom
+10. Juni 1991 6) sowie nach Art. 15 der bundesrätlichen Verordnung über
+die Gebühren für die Lebensmittelkontrolle (VGLek) vom 1. März
+1995 7).
+
+1) Fassung
+
+gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
+2005 S. 751).
+2) Fassung gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
+2005 S. 752).
+3) Aufgehoben durch Verordnung vom 25. September 2002, in Kraft seit 1. Juli
+2003 (AGS 2002 S. 415).
+4) Aufgehoben durch Verordnung vom 25. September 2002, in Kraft seit 1. Juli
+2003 (AGS 2002 S. 415).
+5) Fassung gemäss Verordnung vom 25. September 2002, in Kraft seit 1. Juli 2003
+(AGS 2002 S. 415).
+6) SAR 301.151
+7) SR 817.51
+
+4
+
+Lebensmittelverordnung
+
+361.111
+
+F. Rechtsschutz
+§ 11
+Rechtsmittel
+... 1)
+2
+Gegen die gestützt auf die Lebensmittelgesetzgebung ergangenen Verfügungen kann innert 5 Tagen beim Amt für Verbraucherschutz Einsprache
+erhoben werden (Art. 52, 55 Abs. 1 LMG). 2)
+3
+Gegen Einspracheentscheide des Amts für Verbraucherschutz kann
+Beschwerde beim Departement Gesundheit und Soziales erhoben werden,
+soweit dessen Entscheid nach § 52 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 3)
+beim Verwaltungsgericht angefochten werden kann. Die Beschwerdefrist
+beträgt 10 Tage (Art. 55 Abs. 2 LMG). 4)
+4
+Soweit die Lebensmittelgesetzgebung nichts anderes bestimmt, sind die
+Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli
+1968 5) anwendbar.
+5
+Gegen Entscheide der Prüfungskommission gemäss § 5 dieser Verordnung kann innert 20 Tagen Beschwerde an das Departement Gesundheit
+und Soziales erhoben werden, das abschliessend entscheidet. 6)
+1
+
+§ 12 7)
+Von allen Urteilen oder Einstellungsbeschlüssen, welche auf Grund der Mitteilung von
+Strafbestimmungen in den Art. 47 ff. LMG erlassen werden, haben die Gerichtsurteilen
+zuständigen Justizorgane eine Ausfertigung dem Amt für Verbraucherschutz zu übersenden.
+
+1) Aufgehoben durch Verordnung vom 25. September 2002, in Kraft seit 1. Juli
+
+2003 (AGS 2002 S. 415).
+gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
+2005 S. 752).
+3) SAR 271.100
+4) Fassung gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
+2005 S. 752).
+5) SAR 271.100
+6) Fassung gemäss Ziff. 46 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 398).
+7) Fassung gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
+2005 S. 752).
+2) Fassung
+
+5
+
+361.111
+
+Lebensmittelverordnung
+
+G. Schlussbestimmungen
+
+Änderung
+bisherigen Rechts
+
+§ 13
+Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom 8. November 1982 1) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+§ 14
+
+Aufhebung
+bisheriger
+Bestimmungen
+
+Inkrafttreten
+
+Die Lebensmittelverordnung vom 29. August 1939 2) ist aufgehoben.
+
+§ 15
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
+am 1. August 1995 in Kraft.
+
+1) SAR 153.111
+2) AGS Bd. 3 S. 6; Bd. 7 S. 444
+
+6
