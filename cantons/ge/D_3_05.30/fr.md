@@ -1,28 +1,28 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.30"
-title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2005 par les communes du canton de Genève à l'exception de la commune de Carouge"
+title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2006 par les communes du canton de Genève à l'exception de la commune de Carouge"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/171286/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/171288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31022"
 format: "pdf"
 ---
 
 Arrêté approuvant le nombre des centimes
-additionnels à percevoir pour l'année 2005 par les
+additionnels à percevoir pour l'année 2006 par les
 communes du canton de Genève
 
 D 3 05.30
 
 Tableau historique
-du 12 janvier 2005
-(Entrée en vigueur : 1 er janvier 2005)
+du 18 janvier 2006
+(Entrée en vigueur : 1 er janvier 2006)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
 vu l'article 74 de la loi sur l'administration des communes, du 13 avril 1984,
 arrête :
-Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l'année 2005, sont
+Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l'année 2006, sont
 approuvées :
 Communes
 
@@ -38,7 +38,7 @@ Aire-la-Ville
 
 Anières
 
-35
+34
 
 Avully
 
@@ -50,7 +50,7 @@ Avusy
 
 Bardonnex
 
-43
+42
 
 Bellevue
 
@@ -92,10 +92,7 @@ Collex-Bossy
 
 46
 
-Collonge-Bellerive
-
-30
-
+Collonge-Bellerive 30
 Cologny
 
 31
@@ -106,7 +103,7 @@ Confignon
 
 Corsier
 
-37
+36
 
 Dardagny
 
@@ -154,16 +151,13 @@ Onex
 
 Perly-Certoux
 
-45
+43
 
 Plan-les-Ouates
 
 44
 
-Pregny-Chambésy
-
-32
-
+Pregny-Chambésy 32
 Presinge
 
 41
@@ -216,16 +210,16 @@ Date d'adoption Entrée en vigueur
 
 D 3 05.30
 
-ACE approuvant le nombre des centimes additionnels à percevoir pour l'année 2005 par les
+ACE approuvant le nombre des centimes additionnels à percevoir pour l'année 2006 par les
 communes du canton de Genève
 
-12.01.200547
+18.01.200651
 
-01.01.2005
+01.01.2006
 
-16.02.2005
+08.02.2006
 
-01.01.2005
+01.01.2006
 
 Modification et arrêté ultérieur :
 1. Ville de Genève
