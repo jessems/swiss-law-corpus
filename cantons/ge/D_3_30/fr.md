@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 30"
 title: "Loi sur les droits d'enregistrement"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/175212/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/175213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31401"
 format: "pdf"
 ---
@@ -402,7 +402,7 @@ Art. 27A(43) Exonération totale
 a) à son conjoint;
 b) à ses parents en ligne directe; l'enfant adopté au sens du code civil suisse a le statut d'un enfant de l'adoptant.
 2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au moment de la donation, le donateur était au bénéfice d'une
-imposition d'après la dépense au sens de l'article 14 de la loi sur l'imposition des personnes physiques (Objet de l'impôt - Assujettissement à l'impôt - LIPP-I), du 22 septembre
+imposition d'après la dépense au sens de l'article 14 de la loi sur l'imposition des personnes physiques (Objet de l'impôt – Assujettissement à l'impôt – LIPP-I), du 22 septembre
 2000.
 Art. 28 Exemptions
 1 Sont exemptes de tous droits, les donations faites :
@@ -501,7 +501,7 @@ Estimation des actions des sociétés immobilières
 
 4 Le transfert d'actions de sociétés anonymes immobilières est régi par les dispositions ci-dessus, en prenant pour base la valeur vénale des biens immobiliers et autres actifs de ces
 sociétés.
-Art. 35A(24) Exception - Immeubles ruraux
+Art. 35A(24) Exception – Immeubles ruraux
 1 En cas de vente d'un immeuble rural, la valeur déterminante est la valeur de rendement, pour autant que l'acquéreur continue à exploiter ou à le faire exploiter à des fins
 exclusivement agricoles durant dix ans, au moins, dès l'acte de vente.
 2 Si, dans cette période, l'acquéreur cesse partiellement ou totalement l'exploitation, sauf pour cause de décès, l'administration perçoit les droits d'enregistrement tels qu'ils auraient été
@@ -570,8 +570,7 @@ Obligations des parties
 6 Les parties sont tenues de donner dans l'acte ou dans une annexe toutes les précisions nécessaires à la perception des droits.
 Art. 48 Fonds d'équipement communal
 1 Dans tous les cas où le droit de vente de 3% est perçu, le tiers de ce droit est affecté au fonds d'équipement communal : ce dernier en est crédité à la fin de chaque trimestre civil. (a)
-2 Pour la période du 1 er janvier au 31 décembre 2005, la dotation est au maximum de 13 000 000 F. (45)
-3 Les décaissements sont à fixer d'entente avec le conseil du fonds d'équipement communal. (41)
+2 La dotation est supprimée pour la période du 1 er janvier 2006 au 31 décembre 2007.(46)
 Art. 49 Non-perception de centimes additionnels
 Il n'est perçu aucun centime additionnel sur les droits de vente de biens immobiliers de 3% et de 1% prévus au présent titre.
 Art. 50 Promesses de vente et pactes d'emption
@@ -592,8 +591,8 @@ la propriété mobilière.
 3 Toutefois, le transfert de biens mobiliers résultant d'une fusion ou de l'absorption de patrimoines n'est soumis à aucun droit. (26)
 Art. 53 Estimation des biens mobiliers
 1 La valeur de la propriété, de la nue-propriété et de l'usufruit de biens mobiliers est déterminée pour les actes visés à l'article 52, par le prix net résultant de l'acte, en y ajoutant la
-
 valeur des prestations imposées à l'acquéreur, mais en déduisant seulement les dettes qui les grèvent, sauf ce qui est dit à l'article 35, alinéa 4. Les nantissements ne sont déduits que
+
 s'ils ont été constitués depuis plus d'une année. Les parties doivent fournir toutes justifications utiles à la déduction des dettes.
 Transferts de la nue-propriété ou de l'usufruit
 
@@ -684,8 +683,8 @@ matrimonial. La reprise est calculée sur la différence entre la valeur de rend
 mémoire, au jour du partage successoral, du changement ou de la liquidation du régime matrimonial.
 Actions de sociétés anonymes immobilières
 3 Les règles prévues à l'article 11 de la loi sur les droits de succession sont applicables à l'estimation des actions de sociétés anonymes immobilières.
-
 Art. 64 1er partage
+
 Le droit de partage n'est applicable qu'une seule fois sur les biens faisant l'objet des opérations prévues aux articles 62 et 63, qu'il s'agisse d'un partage total ou de partages partiels et
 à condition que tous les ayants droit participent à l'opération ou y soient représentés.
 Art. 65 Partage avec constitution de rente viagère
@@ -712,7 +711,7 @@ Dissolution d'une indivision de famille
 
 2 En cas de dissolution d'une indivision de famille, le droit de partage est seul perçu, à condition que les parts attribuées aux membres de l'indivision soient conformes aux droits que
 ces derniers ou ceux qu'ils représentent avaient au moment de la création de cette indivision.
-Art. 69(43) Régime matrimonial - Modification dans l'attribution des biens
+Art. 69(43) Régime matrimonial – Modification dans l'attribution des biens
 Lorsque le changement ou la liquidation du régime matrimonial attribue à l'un des époux des biens pour une valeur dépassant la quotité à laquelle il avait droit en application du régime
 matrimonial dissous, la différence de valeur est soumise au droit de donation à moins que l'époux ne bénéficie de l'exemption selon l'article 27A, alinéa 1.
 Art. 70 Transfert aux associés d'une société en nom collectif ou en commandite
@@ -852,8 +851,8 @@ fédéral.
 4 Les pensions alimentaires et les rentes payées en vertu d'une obligation légale ou naturelle ou d'un jugement, n'excédant pas 2 400 F par an et par ayant droit, ne sont soumises qu'à
 un droit fixe de 2 F.
 Art. 98 Rentes perpétuelles
-
 Quelles que soient les énonciations de l'acte constitutif d'une rente perpétuelle, les droits sont perçus sur un capital qui ne peut être inférieur à 30 fois la rente stipulée pour une année.
+
 Art. 99 Contrats d'entretien viager
 1 Les contrats d'entretien viager sont taxés sur la valeur du capital aliéné; toutefois, si la valeur capitalisée de l'entretien viager est inférieure ou supérieure au capital aliéné, le droit de
 donation est perçu sur la différence.
@@ -938,8 +937,8 @@ contenues;
 b) les contrats de mariage, sans préjudice des droits auxquels peuvent donner lieu les stipulations qui y sont contenues; (19)
 c) les pactes de préemption et de réméré.
 Art. 114 Droit fixe de 10 francs
-
 Sont soumis au droit fixe de 10 F :
+
 a) les testaments et les codicilles;
 b) les actes de constitution et de dissolution de sociétés et de fondations et ceux par lesquels leurs statuts sont modifiés, sans préjudice des droits proportionnels auxquels
 peuvent donner lieu les stipulations qui y sont contenues;
@@ -1032,8 +1031,8 @@ b) 2 F sur tout extrait, copie certifiée conforme ou expédition de commission 
 c) 2 F sur toute attestation ou tout certificat délivré par le greffe;
 d) 5 F sur tout extrait, copie certifiée conforme ou expédition de tout autre jugement.
 Art. 124 Compromis et jugements arbitraux
-
 1 Est obligatoirement soumise à l'enregistrement, toute convention valant compromis d'arbitrage donnant lieu à un jugement arbitral rendu exécutoire par l'autorité genevoise
+
 compétente, si aucune des parties n'est effectivement domiciliée dans le canton, le jour de la signature de ce compromis d'arbitrage.
 2 Cette convention est assujettie :
 a) à un droit fixe de 5 F;
@@ -1124,8 +1123,8 @@ Art. 132 Dispositions relatives aux notaires
 Les notaires sont tenus de faire enregistrer, sous réserve des exceptions prévues par la présente loi, tous les actes authentiques ainsi que les vidimus dressés par eux.
 Art. 133 Dispositions relatives aux huissiers judiciaires
 Les huissiers judiciaires sont tenus de faire enregistrer tous les actes de leur ministère, y compris les constats, mais à l'exception des exploits.
-
 Art. 134 Dispositions relatives aux greffiers
+
 1 Le greffier de la Justice de paix et du Tribunal tutélaire (31) est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 118, 120, 129 et 130.
 2 Le greffier du Tribunal de première instance est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 122, 124, 129 et 130.
 3 Le greffier de la Cour de justice est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 126, 129 et 130.
@@ -1209,8 +1208,8 @@ tout renseignement utile à leurs services, à condition qu'une disposition lég
 a) sur leur demande et à condition qu'ils justifient de leurs qualités, aux parties à l'acte ou à l'opération, ou à leurs ayants cause;
 b) en vertu d'une ordonnance motivée, aux juges de paix, aux présidents du Tribunal tutélaire, (31) du Tribunal de première instance et de la Cour de justice du canton de
 Genève, pour les causes portées devant eux.
-
 Art. 150 Renseignements à fournir par les administrations et par les autorités judiciaires
+
 1 Les administrations publiques cantonales et communales, les institutions dépendant de l'Etat, les greffes des tribunaux et, sur demande, les autorités judiciaires, sont tenus de fournir
 gratuitement à l'administration de l'enregistrement et du timbre tous les renseignements dont ils disposent, utiles au contrôle des actes et opérations soumis obligatoirement ou
 facultativement à l'enregistrement.
@@ -1297,14 +1296,13 @@ En général
 par les nouveaux propriétaires ou titulaires. Les droits afférents à une soulte dans les actes d'échange sont à la charge du débiteur de celle-ci.
 2 Les droits afférents à tous les autres actes et opérations sont supportés par les parties auxquelles ces actes et opérations profitent.
 3 Aucune stipulation contraire n'est opposable à l'administration de l'enregistrement et du timbre.
-Cas particuliers - Actes judiciaires
+Cas particuliers – Actes judiciaires
 4 Les droits afférents aux actes judiciaires énoncés aux articles 118, 119, 122, 123, 126, 127, 129 et 130 sont supportés par les parties qui ont demandé les expéditions, les copies
 certifiées conformes, les attestations, les certificats et les extraits de jugement, de décisions, d'arrêts ou d'ordonnances.
 5 Dans les cas autres que ceux visés à l'alinéa 4, notamment pour les actes établis par la Justice de paix et le Tribunal tutélaire, (31) ainsi que pour les actes et opérations mentionnés
-à l'article 117 et les jugements, arrêts, ordonnances, décisions et expéditions qualifiés à l'article 129, les droits sont supportés par les personnes mentionnées aux alinéas 1 et 2 ci-
-
-dessus.
+à l'article 117 et les jugements, arrêts, ordonnances, décisions et expéditions qualifiés à l'article 129, les droits sont supportés par les personnes mentionnées aux alinéas 1 et 2 cidessus.
 6 Est réservée l'application de l'article 181, lettre a, de la loi de procédure civile. (17)
+
 Compromis et jugements arbitraux
 
 7 Les droits afférents à toute convention valant compromis d'arbitrage défini à l'article 124, alinéa 1, sont supportés par les parties signataires de la convention.
@@ -1388,9 +1386,9 @@ b) indique une dette ou une charge inexistante;
 c) établit ou utilise une contre-lettre mentionnant une valeur ou un prix différent de celui indiqué dans l'acte ou dans la déclaration d'opération;
 d) fait enregistrer un acte ou une opération en induisant l'administration de l'enregistrement et du timbre en erreur sur la nature réelle de l'acte ou de l'opération, ou contenant
 simulation;
-
 e) afin de bénéficier des taux réduits prévus aux articles 43 et 73, divise une parcelle pour en vendre successivement différents lots au même acquéreur;
 f) élude les obligations qui lui incombent dans la procédure de mainmise;
+
 g) indique sciemment un régime matrimonial ou des reprises non conformes au droit applicable ou déclare sciemment d'une manière inexacte, incomplète ou fausse les qualités
 et degrés de parenté des parties à l'acte ou à l'opération;
 h) appose une fausse mention d'enregistrement soit sur l'acte original, soit sur un certificat, extrait, copie, expédition ou répertoire;
@@ -1483,9 +1481,9 @@ Art. 183 Computation des délais
 1 Le délai fixé par jours ne comprend pas le jour à partir duquel il court; il expire à la fin du dernier jour.
 2 Le délai fixé par mois ou années expire à la fin du jour qui correspond par son quantième à celui à partir duquel il court.
 3 S'il n'y a pas de jour correspondant dans le dernier mois, le délai expire le dernier jour dudit mois.
-
 4 Lorsque le dernier jour du délai tombe sur un samedi, un dimanche ou un jour légalement férié, le délai expire à la fin du premier jour ouvrable suivant.
 5 Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 161, alinéa 5, et 184 de la présente loi et 478 de la loi de procédure civile.
+
 Art. 184 Prolongation de délais
 1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de
 présenter sa réclamation ou son recours en temps utile et qu'il l'a présenté dans les 10 jours après la disparition de l'empêchement.
@@ -1553,6 +1551,10 @@ Entrée en vigueur
 21.09.1973
 
 21.06.1971
+—
+03.04.1971
+01.01.1973
+03.11.1973
 
 01.10.1975
 10.11.1978
@@ -1584,6 +1586,7 @@ Entrée en vigueur
 02.03.1990
 09.11.1990
 19.09.1991
+—
 12.02.1993
 
 01.01.1986
@@ -1645,9 +1648,11 @@ Entrée en vigueur
 
 26.06.2004
 17.12.2004
+08.06.2006
 
 01.01.2004
 01.01.2005
+01.01.2006
 
 Modifications et commentaires :
 1. n.t. : 180/1; a. : 179/6-7
@@ -1712,9 +1717,4 @@ n.t. : 6/t, 19/2, 19/4, 19/5, 24-25, 27/1a, 29/3, 30/1, 36, 62/4, 69;
 a. : 20
 44. n.t. : 48/2
 45. n.t. : 48/2
-
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
-
-03.04.1971
-01.01.1973
-03.11.1973
+46. n.t. : 48/2; a. : 48/3
