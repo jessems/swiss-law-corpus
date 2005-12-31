@@ -3,14 +3,14 @@ jurisdiction: "UR"
 number: "40.3215"
 title: "FISCHEREIREGLEMENT"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/86991/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/86992/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17663"
 format: "pdf"
 ---
 
 40. 3215
-(Mai 2004)
+(Mai 2006)
 
 FISCHEREIREGLEMENT
 (vom 1. Dezember 1998)1)
@@ -31,37 +31,43 @@ e) im Urnersee vom 1. Januar bis 31. Dezember
 Artikel 2
 Schleikverbot
 Das Schleiken mit Tiefseeschleike, Seehund, Downrigger, Angelrute oder
-anderen Fanggeräten ist in der Zeit vom 1. November bis 25. Dezember verboten.
+anderen Fanggeräten ist in der Zeit vom 1. November bis 25. Dezember
+verboten.
 Artikel 3
 Schongebiete
 Als Schongebiete gelten:
 a) Urnersee: Südlich der Linie Bootsbetrieb Kaufmann (Flüelen) in gerader
 Richtung bis zum Einlauf des Gigenbaches (Bolzbach), in der Zeit vom
 1. März bis 15. Mai;
-b) Urnersee: Das Befahren mit Fischerbooten und das Fischen hinter der
-Vogelinsel und den drei Naturschutzinseln vor dem Gebiet Mississippi im
-Reussdeltagebiet ist verboten;4)
-1) AB vom 18. Dezember 1998
+b) Urnersee: Das Befahren mit Fischerbooten und das Fischen südlich der
+Vogelinsel, der drei Naturschutzinseln und der drei Badeinseln vor dem
+Gebiet «Mississippi» im Reussdeltagebiet ist verboten;4)
+1) AB vom 18. Dezember 1998.
 2) RB 40.3211
 3) RB 40.3231
-4) Fassung gemäss RRB vom 5. November 2002, in Kraft gesetzt auf den 1. Januar 2003
+4) Fassung gemäss RRB vom 20. Dezember 2005, in Kraft gesetzt auf den 1. Januar 2006
 
-(AB vom 15. November 2002).
+(AB vom 6. Januar 2006).
 
 1
 
 40. 3215
-(Mai 2004)
+(Mai 2006)
 
-c) Urnersee: Vor den drei Mündungsbereichen der Reuss und vor dem
+c)
+
+Urnersee: Vor den drei Mündungsbereichen der Reuss und vor dem
 Gebiet «Mississippi» im Reussdeltagebiet ist mit den Fischerbooten ein
 Mindestabstand von 50 Metern gegenüber dem Ufer, den natürlich entstandenen Inseln und Kiesbänken sowie den künstlich geschaffenen
-Naturschutzinseln einzuhalten, in der Zeit vom 16. Mai bis 31. Juli;1)
-d) alle Fliessgewässer und Gräben in den Zonen I (Naturschutzzone) und II
-(Naturschutzumgebungszone) im Reussdeltagebiet gemäss dem Reglement vom 19. August 1985 über den Schutz des Südufers des Urnersees2) sowie in der Reuss nördlich der Holzbrücke des Weges der
+Naturschutzinseln und Badeinseln einzuhalten, in der Zeit vom 16. Mai
+bis 31. Juli;1)
+d) alle Fliessgewässer und Gräben in den Zonen I (Naturschutzzone) und
+II (Naturschutzumgebungszone) im Reussdeltagebiet gemäss dem Reglement vom 19. August 1985 über den Schutz des Südufers des
+Urnersees2) sowie in der Reuss nördlich der Holzbrücke des Weges der
 Schweiz;
 e) Dorfbach: Nördlich der Seilbahntalstation Eggberge;
-f) Giessen, Altdorf: Nördlich der Unterquerung der Bahnhofstrasse, Flüelen;
+f) Giessen, Altdorf: Nördlich der Unterquerung der Bahnhofstrasse,
+Flüelen;
 g) Klostergraben, Seedorf: Vom Abwasserpumpwerk Seedorf bis zur Einmündung in den Urnersee;
 h) Stille Reuss, Rynächt, Schattdorf: Von der Quelle im eingefriedeten Gebiet der eidgenössischen Magazine bis zur Gotthardstrasse;
 i) Schützenbrunnen, Silenen: Von der Quelle bis Einlauf in die Reuss;
@@ -72,45 +78,45 @@ n) Dürstelenbach: Vom Geschiebesammler bis zur Einmündung in die
 Reuss;
 o) Fleischackergraben: Tristelböden bis Einlauf in die Furkareuss bei Andermatt;
 p) Fischgraben, Zumdorf: Zwischen Wyden und Schmidigen.
-Artikel 43)
-
-Schonzeiten
-
+Artikel 43) Schonzeiten
 1 Die Schonzeiten für die nachstehend aufgeführten Fische dauern:
-
-a) Forelle in Fliessgewässern
+a) Forelle in Fliessgewässern,
+ausser im Fätschbach
+1. Oktober bis 14. April1)
+abis) Forelle im Fätschbach
+1. Oktober bis 30. April4)
 b) Forelle im Urnersee
+1. Oktober bis 25. Dezember
 c) Forelle in Bergseen
+1. Oktober bis 31. Mai
 d) Namaycush-Forelle
+1. Oktober bis 31. Mai
 e) Bachsaibling
-f) Seesaibling im Urnersee
-g) Seesaibling in Bergseen
-h) Äsche
-i) Hecht
-
 1. Oktober bis 14. April
-1. Oktober bis 25. Dezember
-1. Oktober bis 31. Mai
-1. Oktober bis 31. Mai
-1. Oktober bis 14. April
-1. Oktober bis 25. Dezember
-1. Oktober bis 31. Mai
-1. November bis 15. Juni
-1. März bis 15. Mai
+1) Fassung gemäss RRB vom 20. Dezember 2005, in Kraft gesetzt auf den 1. Januar 2006
 
-1) Fassung gemäss RRB vom 5. November 2002, in Kraft gesetzt auf den 1. Januar 2003
-
-(AB vom 15. November 2002).
+(AB vom 6. Januar 2006).
 2) RB 10.5110
-3) Fassung gemäss RRB vom 18. November 2003, in Kraft gesetzt auf den
+3) Fassung gemäss RRB vom 18. November 2003, in Kraft gesetzt auf den 1. Dezem-
 
-1. Dezember 2003 (AB vom 28. November 2003).
+ber 2003 (AB vom 28. November 2003).
+4) Eingefügt durch RRB vom 20. Dezember 2005, in Kraft gesetzt auf den 1. Januar 2006
+
+(AB vom 6. Januar 2006).
 
 2
 
 40. 3215
-(Mai 2004)
+(Mai 2006)
 
+f) Seesaibling im Urnersee
+1. Oktober bis 25. Dezember
+g) Seesaibling in Bergseen
+1. Oktober bis 31. Mai
+h) Äsche
+1. Januar bis 31. Dezember1)
+i) Hecht
+1. März bis 15. Mai
 k) Albeli
 1. Oktober bis 25. Dezember
 l) Balchen
@@ -119,10 +125,17 @@ m) Blaufelchen
 15. Oktober bis 25. Dezember
 2 Für den einheimischen Krebs gilt ein uneingeschränktes ganzjähriges
 Fangverbot.
-Artikel 51) Fangmindestmasse
+Artikel 52) Fangmindestmasse
 Die nachstehend aufgeführten Fische müssen, gemessen von der Kopfspitze bis zu den Spitzen der natürlich ausgebreiteten Schwanzflosse, mindestens folgende Länge aufweisen:
-a) Bachforelle in Fliessgewässern
-24 cm
+a) Bachforelle, in den folgenden Fliessgewässern:
+24 cm1)
+Reuss vom Urnersee bis Göschenen, Dorfbach, Giessen,
+Stille Reuss, Walenbrunnen, Gangbach Schattdorf,
+Palanggenbach, Bockibach, Göscheneralpreuss
+25 cm3)
+abis) Bachforelle, im Fätschbach
+ater) Bachforelle, in allen übrigen Fliessgewässern
+22 cm3)
 b) Regenbogenforelle in Fliessgewässern
 24 cm
 c) Seeforelle in Fliessgewässern
@@ -132,7 +145,7 @@ d) Bach-, Regenbogen- und Seeforelle im Urnersee
 e) Bach- und Regenbogenforelle in Bergseen
 24 cm
 f) Namaycush-Forelle
-34 cm
+30 cm1)
 g) Bachsaibling
 24 cm
 h) Seesaibling im Urnersee
@@ -155,6 +168,21 @@ q) Zander
 40 cm
 r) Aal
 50 cm
+1) Fassung gemäss RRB vom 20. Dezember 2005, in Kraft gesetzt auf den 1. Januar 2006
+
+(AB vom 6. Januar 2006).
+2) Fassung gemäss RRB vom 5. November 2002, in Kraft gesetzt auf den 1. Januar 2003
+
+(AB vom 15. November 2002).
+3) Eingefügt durch RRB vom 20. Dezember 2005, in Kraft gesetzt auf den 1. Januar 2006
+
+(AB vom 6. Januar 2006).
+
+3
+
+40. 3215
+(Mai 2006)
+
 Artikel 61) Tagesfangbeschränkung
 Von den nachstehend aufgeführten Fischarten dürfen im Tag insgesamt
 nicht mehr als sechs Fische gefangen werden:
@@ -164,16 +192,7 @@ c) Forelle in Bergseen;
 d) Namaycush-Forelle;
 e) Bachsaibling;
 f) Seesaibling in Bergseen;
-g) Äsche.
-1) Fassung gemäss RRB vom 5. November 2002, in Kraft gesetzt auf den 1. Januar 2003
-
-(AB vom 15. November 2002).
-
-3
-
-40. 3215
-(Mai 2004)
-
+g) ...2)
 2. Abschnitt: Fanggeräte und Fangmethoden
 Artikel 7
 
@@ -181,8 +200,8 @@ Gemeinsame Bestimmungen für die Fliessgewässer,
 Berg- und Stauseen und den Seelisbergersee
 1 Erlaubt ist das Fischen vom Ufer aus mit einer von der Hand geführten Angelrute je Patentinhaberin oder Patentinhaber unter Verwendung eines
 natürlichen oder künstlichen Köders, nämlich
-a)
-das Fliegenfischen mit maximal drei Fliegen, Nymphen oder Streamer, mit oder ohne Schwimmkörper;
+a) das Fliegenfischen mit maximal drei Fliegen, Nymphen oder Streamer,
+mit oder ohne Schwimmkörper;
 b) das Grund- oder Zapfenfischen;
 c) das Spinnfischen.
 2 Für das Grund- und Zapfenfischen ist nur die einfache Angel erlaubt.
@@ -201,63 +220,79 @@ h) das absichtliche Fangen des Fisches an einem anderen Körperteil als
 dem Maul;
 i) die Verwendung von lebenden oder toten Köderfischen;
 k) die Verwendung von Quadratnetzen (Senknetzen).
-Artikel 81)
+1) Fassung gemäss RRB vom 5. November 2002, in Kraft gesetzt auf den 1. Januar 2003
 
-Spezielle Bestimmungen für einzelne Gewässer
+(AB vom 15. November 2002).
+2) Aufgehoben durch RRB vom 20. Dezember 2005, in Kraft gesetzt auf den 1. Januar 2006
 
-1 In den Fliessgewässern, Berg- und Stauseen, ausgenommen dem Alpler-
-
-see im Riemenstaldertal, sind Angeln mit Widerhaken verboten. Ganz angedrückte Widerhaken sind den widerhakenlosen Angeln gleichgestellt.
-2 In den Berg- und Stauseen sowie im Seelisbergersee ist das Fischen mit
-Seehunden verboten.
-3 Im Seelisbergersee ist das Fischen von einem immatrikulierten Boot aus
-erlaubt. Zusätzlich erlaubte Angelgeräte sind die Hegene mit maximal fünf
-Seitenangeln und der Jucker.
-4 Im Urnersee verboten ist die Verwendung von Quadratnetzen (Senknetzen).
-1) Fassung gemäss RRB vom 19. Dezember 2000, in Kraft gesetzt auf den 1. Januar 2001
-
-(AB vom 22. Dezember 2000).
+(AB vom 6. Januar 2006).
 
 4
 
 40. 3215
-(Mai 2003)
+(Mai 2006)
+
+Artikel 81) Spezielle Bestimmungen für einzelne Gewässer
+1 In den Fliessgewässern, Berg- und Stauseen, ausgenommen dem Alplersee im Riemenstaldertal, sind Angeln mit Widerhaken verboten. Ganz angedrückte Widerhaken sind den widerhakenlosen Angeln gleichgestellt.
+2 In den Berg- und Stauseen sowie im Seelisbergersee ist das Fischen mit
+
+Seehunden verboten.
+3 Im Seelisbergersee ist das Fischen von einem immatrikulierten Boot aus
+
+erlaubt. Zusätzlich erlaubte Angelgeräte sind die Hegene. Die Hegene darf
+höchstens sechs an der Leitschnur angebrachte Seitenschnüre mit je einer
+einfachen Angel aufweisen. An Stelle der Hegene ist der Jucker erlaubt.2)
+4 Im
+
+Urnersee verboten ist die Verwendung von Quadratnetzen (Senknetzen).
+
 5 Im Urnersee erlaubt ist das Fischen vom Ufer aus mit höchstens zwei An-
 
 gelruten je Patentinhaberin oder Patentinhaber, unter Verwendung eines
 natürlichen oder künstlichen Köders. Zusätzlich darf eine einfache Angelrute
-vom öffentlichen Ufer des Urnersees aus verwendet werden. Für die einfache Angelrute darf nur ein natürlicher Köder, unter Ausschluss lebender
-oder toter Fische, verwendet werden und die Verwendung von künstlichen
+vom öffentlichen Ufer des Urnersees aus verwendet werden. Für die einfache Angelrute darf nur ein natürlicher Köder, unter Ausschluss lebender oder
+toter Fische, verwendet werden und die Verwendung von künstlichen
 Lockfischen sowie von Löffeln und Spinnern ist verboten. Die Angelrute ist
 dauernd zu beaufsichtigen.
-6 Im Seelisbergersee erlaubt ist das Fischen vom Ufer aus mit höchstens einer von der Hand geführten Angelrute je Patentinhaberin oder Patentinhaber, unter Verwendung eines natürlichen oder künstlichen Köders. Zusätzlich
-darf eine einfache Angelrute vom öffentlichen Ufer des Seelisbergersees
+6 Im Seelisbergersee erlaubt ist das Fischen vom Ufer aus mit höchstens ei-
+
+ner von der Hand geführten Angelrute je Patentinhaberin oder Patentinhaber, unter Verwendung eines natürlichen oder künstlichen Köders. Zusätzlich darf eine einfache Angelrute vom öffentlichen Ufer des Seelisbergersees
 aus verwendet werden. Für die einfache Angelrute darf nur ein natürlicher
 Köder, unter Ausschluss lebender oder toter Fische, verwendet werden und
 die Verwendung von künstlichen Lockfischen sowie von Löffeln und Spinnern ist verboten. Die Angelrute ist dauernd zu beaufsichtigen.
-7 Im Urnersee erlaubt ist die Schleppfischerei mit Seehunden, mit Tiefseeschleike oder mit maximal zehn Einzelschnüren. Dabei dürfen maximal zehn
+7 Im Urnersee erlaubt ist die Schleppfischerei mit Seehunden, mit Tiefsee-
+
+schleike oder mit maximal zehn Einzelschnüren. Dabei dürfen maximal zehn
 Köder verwendet werden. Bei Verwendung nur eines Seehundes sind maximal sechs Köderschnüre zwischen Boot und Seehund erlaubt. Die Verwendung von Seehund oder Tiefseeschleike bedarf eines Zusatzpatentes zum
 Jahrespatent. Erlaubt ist auch der Downrigger. Er gilt als Tiefseeschleike
 und erfordert ebenfalls ein Zusatzpatent zum Jahrespatent.
-8 Im vorderen und hinteren Gwüest-Seelein, Göscheneralp und im dazwischen liegenden Bachlauf ist ausschliesslich das Fliegenfischen mit maximal drei Fliegen, Nymphen oder Streamer, mit oder ohne Schwimmkörper,
-erlaubt.
-9 In der Zeit vom 1. August bis zum 30. September ist es in den folgenden Gewässern verboten, bei der Sportfischerei die benetzte Kiessohle zu betreten:
+8 Im vorderen und hinteren Gwüest-Seelein, Göscheneralp, und im dazwi-
+
+schen liegenden Bachlauf ist ausschliesslich das Fliegenfischen mit maximal einer Fliege, einer Nymphe oder einem Streamer, ohne Schwimmkörper, erlaubt.2)
+1) Fassung gemäss RRB vom 19. Dezember 2000, in Kraft gesetzt auf den 1. Januar 2001
+
+(AB vom 22. Dezember 2000).
+2) Fassung gemäss RRB vom 20. Dezember 2005, in Kraft gesetzt auf den 1. Januar 2006
+
+(AB vom 6. Januar 2006).
+
+5
+
+40. 3215
+(Mai 2006)
+9 In der Zeit vom 1. August bis zum 30. September ist es in den folgenden Ge-
+
+wässern verboten, bei der Sportfischerei die benetzte Kiessohle zu betreten:
 Dorfbach, Giessen, Klosterbach, Stille Reuss, Walenbrunnen.
 10 In den Berg- und Stauseen, im Seelisbergersee sowie im vorderen und
 hinteren Gwüestseelein, Göscheneralp, ist das Fischen mit Wathosen verboten.
-11 Erlaubt ist das Fischen auf Äschen vom 1. Oktober bis 31. Oktober ausschliesslich in der Reuss, nördlich der Kettenbrücke in Amsteg und südlich
-der Holzbrücke des Weges der Schweiz im dazwischenliegenden Flusslauf
-als Fliegenfischerei, mit maximal einer Fliege oder Nymphe, ohne Endbeschwerung, mit oder ohne Schwimmkörper.
+11 ...1)
+
 3. Abschnitt: Weitere Bestimmungen
 Artikel 9
 Private Fischgewässer
 In nachstehenden Privatgewässern darf nur mit Erlaubnis der Eigentümerin
 oder des Eigentümers oder der Pächterin oder des Pächters gefischt werden:
-5
-
-40. 3215
-(Mai 2003)
-
 a) Oberalpsee, Andermatt;
 b) Arnisee, Gurtnellen;
 c) Schweigmatt, Isenthal (Bach und Seelein).
@@ -279,77 +314,44 @@ zugunsten des Fischereifonds.
 eingereicht worden ist.
 4 Die Patentinhaberin oder der Patentinhaber ist verpflichtet, die Fischfangstatistik auf der Patentrückseite auszufüllen. Dabei ist jeder gefangene Fisch
 sofort mit einem Strich in der Tabelle einzutragen, zusammen mit dem Fangdatum und der Nummer des Fanggewässers. Die Einträge sind ausschliesslich mit Filz- oder Kugelschreiber vorzunehmen.
-Artikel 12
+1) Aufgehoben durch RRB vom 20. Dezember 2005, in Kraft gesetzt auf den 1. Januar 2006
 
-Zuschläge zur Patentgebühr
-
-1 Der Beitrag an den Fischbesatz nach Artikel 32 der Verordnung über die
-Fischerei1) beträgt:
-
-a) für das Berufsfischerpatent
-
-Fr. 150.—
-
-b) für das Jahrespatent für Erwachsene
-
-Fr. 85.—
-
-c) für das Jahrespatent für Jugendliche
-
-Fr. 25.—
-
-d) für das Monatspatent für Erwachsene
-
-Fr. 70.—
-
-e) für das Halbmonatspatent für Erwachsene
-
-Fr. 60.—
-
-f) für das Wochenpatent für Erwachsene
-
-Fr. 50.—
-
-g) für das 2-Tagespatent für Erwachsene
-
-Fr.
-
-1) RB 40.3211
+(AB vom 6. Januar 2006).
 
 6
 
-0.—
-
 40. 3215
-(Mai 2003)
+(Mai 2006)
 
+Artikel 12 Zuschläge zur Patentgebühr
+1 Der Beitrag an den Fischbesatz nach Artikel 32 der Verordnung über die
+Fischerei1) beträgt:
+a) für das Berufsfischerpatent
+b) für das Jahrespatent für Erwachsene
+c) für das Jahrespatent für Jugendliche
+d) für das Monatspatent für Erwachsene
+e) für das Halbmonatspatent für Erwachsene
+f) für das Wochenpatent für Erwachsene
+g) für das 2-Tagespatent für Erwachsene
 h) für das 1-Tagespatent für Erwachsene
-
-Fr.
-
 i) für das Monatspatent für Jugendliche (Jugendpatent 1)
-
-Fr. 10.—
-
 k) für das Monatspatent für Jugendliche (Jugendpatent 2)
-
-Fr. 15.—
-
 l) für das 2-Tagespatent für Jugendliche
-
-Fr.
-
-0.—
-
 m) für das 1-Tagespatent für Jugendliche
-
-Fr.
-
-0.—
-
 2
 
-0.—
+Fr. 150.—
+Fr. 85.—
+Fr. 25.—
+Fr. 70.—
+Fr. 60.—
+Fr. 50.—
+Fr. 0.—
+Fr. 0.—
+Fr. 10.—
+Fr. 15.—
+Fr. 0.—
+Fr. 0.—
 
 Die Kanzleigebühr beträgt:
 
@@ -365,15 +367,15 @@ Fr. 5.—
 
 4. Abschnitt: Schlussbestimmungen
 Artikel 13 Aufhebung bisherigen Rechts
-Das Fischereireglement vom 4. Februar 19851) wird aufgehoben.
+Das Fischereireglement vom 4. Februar 19852) wird aufgehoben.
 Artikel 14 Inkrafttreten
 Dieses Reglement tritt am 1. Januar 1999 in Kraft. Es unterliegt der Genehmigung des Eidgenössischen Departementes für Umwelt, Verkehr, Energie
-und Kommunikation2).
+und Kommunikation3).
 Im Namen des Regierungsrates
 Der Landammann: Peter Mattli
 Der Kanzleidirektor: Dr. Peter Huber
-
-1) RB 40.3215
-2) Vom UVEK genehmigt am 20. Juli 1999.
+1) RB 40.3211
+2) RB 40.3215
+3) Vom UVEK genehmigt am 20. Juli 1999.
 
 7
