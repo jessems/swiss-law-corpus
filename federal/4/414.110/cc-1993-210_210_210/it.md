@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Legge federale del 4 ottobre 1991 sui politecnici federali (Legge sui PF)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20040101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sui politecnici federali
 414.110
 
 (Legge sui PF)
-del 4 ottobre 1991 (Stato 9 dicembre 2003)
+del 4 ottobre 1991 (Stato 13 dicembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 27 e 27sexies della Costituzione federale1;2
@@ -49,7 +49,8 @@ Scopo
 
 a.
 
-formare studenti e personale qualificato nei campi scientifico e tecnico e garantirne il perfezionamento permanente;
+formare studenti e personale qualificato nei campi scientifico e tecnico e
+garantirne il perfezionamento permanente;
 
 b.
 
@@ -64,29 +65,27 @@ d.
 
 fornire servizi di carattere scientifico e tecnico;
 
-e.5 curare le pubbliche relazioni;
 RU 1993 210
 1
 [CS 1 3; RU 1973 1051, 1985 1648]. A queste disposizioni corrispondono ora gli art. 63 e
 64 della Cost. federale del 18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 3
 FF 1988 I 565
 4
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-5
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 
 1
 
 414.110
-f.6
 
 Scuola universitaria
+
+e.5 curare le pubbliche relazioni;
+f.6
 
 valorizzare i risultati delle loro ricerche.
 
@@ -97,26 +96,27 @@ curano di favorire la cooperazione internazionale.
 4 Il
 
 rispetto della dignità umana, la responsabilità rispetto alle basi esistenziali
-dell’uomo e all’ambiente nonché la valutazione delle ripercussioni tecnologiche improntano l’insegnamento e la ricerca.
+dell’uomo e all’ambiente nonché la valutazione delle ripercussioni tecnologiche
+improntano l’insegnamento e la ricerca.
 Art. 3
 
 Collaborazione e coordinamento
 
-1 I PF e gli istituti di ricerca collaborano con altre istituzioni di formazione e di ri-
+1 I PF e gli istituti di ricerca collaborano con altre istituzioni di formazione e di
 
-cerca in Svizzera o all’estero. Promuovono gli scambi di studenti e di personale
+ricerca in Svizzera o all’estero. Promuovono gli scambi di studenti e di personale
 scientifico come pure il mutuo riconoscimento dei periodi di studi e dei diplomi.
 2 A tal fine, stipulano convenzioni di diritto pubblico o privato.
 3 Coordinano le loro attività e partecipano agli sforzi nazionali di coordinamento e
-
 pianificazione secondo i dettami della legislazione sull’aiuto alle università e sulla
 ricerca.
+
 Art. 3a7
 
-Partecipazione ad imprese
+Collaborazione con terzi
 
-Al fine di sfruttare i diritti su beni immateriali, i PF e gli istituti di ricerca possono,
-nell’ambito dei loro compiti legali, partecipare a persone giuridiche di diritto pubblico o privato.
+Nell’ambito del mandato di prestazioni e delle istruzioni del Consiglio dei PF, i PF e
+gli istituti di ricerca possono costituire società, partecipare a società oppure collaborare in altro modo con terzi al fine di adempiere i propri compiti.
 Art. 48
 
 Organizzazione e autonomia del settore dei PF
@@ -128,18 +128,24 @@ terno (Dipartimento). Nel quadro della legge, organizza le proprie attività aut
 3 I PF e gli istituti di ricerca esercitano le competenze che non sono espressamente
 assegnate al Consiglio dei PF.
 
+5
 6
 7
+
 8
 
 2
 
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276 4276; FF 2002 3125).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276 4276; FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125). Nuovo testo giusta il n. I 2 della LF del
+17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006
+(RU 2005 5427 5431; FF 2005 659).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 
 Politecnici federali - LF
 
@@ -158,7 +164,7 @@ personalità giuridica.
 
 pur mantenendo caratteristiche proprie.
 3 Nei PF è garantita la libertà di insegnamento, di ricerca e di studio.
-4 ... 9
+4 ...9
 
 Art. 6
 
@@ -207,12 +213,12 @@ insegnante.11
 10
 11
 
-Abrogato dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
+Abrogato dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 
 3
 
@@ -261,7 +267,6 @@ Servizi sociali e culturali
 pano a servizi esistenti. Prendono provvedimenti volti a facilitare la custodia dei
 bambini.13
 2 Essi possono accordare borse di studio e prestiti.
-
 3 Essi promuovono lo sport universitario.14
 
 Art. 12
@@ -273,7 +278,6 @@ Lingue
 secondo le consuetudini dell’insegnamento e della ricerca, l’inglese.15
 2 La Direzione della scuola può autorizzare l’uso di altre lingue d’insegnamento.
 3 I PF curano le lingue nazionali e promuovono la comprensione dei rispettivi valori
-
 culturali.
 
 12
@@ -283,14 +287,14 @@ culturali.
 
 4
 
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 
 Politecnici federali - LF
 
@@ -345,8 +349,9 @@ Assistenti19
 
 1 La Direzione della scuola assume assistenti per attività di insegnamento e di ricerca
 
-di durata limitata. Essi hanno la possibilità di perfezionarsi svolgendo ricerche o seguendo corsi.
-2
+di durata limitata. Essi hanno la possibilità di perfezionarsi svolgendo ricerche o
+seguendo corsi.
+2 e 3 ...20
 
 16
 17
@@ -354,18 +359,16 @@ di durata limitata. Essi hanno la possibilità di perfezionarsi svolgendo ricerc
 19
 20
 
-e 3 ... 20
-
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-Abrogati dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Abrogati dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 
 5
 
@@ -400,7 +403,8 @@ chi ha superato un esame d’ammissione.
 
 a.
 
-accedere a un semestre superiore, in particolare se si tratta di titolari di un diploma di una scuola universitaria professionale svizzera;
+accedere a un semestre superiore, in particolare se si tratta di titolari di un
+diploma di una scuola universitaria professionale svizzera;
 
 b.
 
@@ -446,10 +450,10 @@ legge federale del 20 dicembre 194625 sull’assicurazione per la vecchiaia e i 
 
 6
 
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 RS 172.220.1
 RS 172.222.0
 RS 831.10
@@ -520,12 +524,12 @@ per attività d’insegnamento o ricerca.
 27
 28
 
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 
 7
 
@@ -612,10 +616,10 @@ f.
 
 esercita la sorveglianza sul settore dei PF;
 
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 
 Politecnici federali - LF
 
@@ -637,9 +641,9 @@ adempie gli altri compiti assegnatigli dalla presente legge.31
 
 tore dei PF. Il Dipartimento, qualora non intenda seguire il preavviso del Consiglio
 dei PF oppure abbia proposte proprie, consulta in merito il Consiglio stesso.
-3 Il Consiglio dei PF informa i membri dei PF e degli istituti di ricerca su tutti gli af-
+3 Il Consiglio dei PF informa i membri dei PF e degli istituti di ricerca su tutti gli
 
-fari che li concernono.
+affari che li concernono.
 Art. 2632
 
 Presidente del Consiglio dei PF
@@ -676,16 +680,16 @@ d’insegnamento e di ricerca.
 34
 35
 
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 
 9
 
@@ -711,9 +715,9 @@ Art. 3038
 
 Conferenza dei membri del corpo insegnante
 
-1 La Conferenza è composta di rappresentanti del corpo insegnante. Essa dà un pa-
+1 La Conferenza è composta di rappresentanti del corpo insegnante. Essa dà un
 
-rere alla Direzione della scuola su tutti i problemi riguardanti l’insieme del corpo
+parere alla Direzione della scuola su tutti i problemi riguardanti l’insieme del corpo
 insegnante.
 2 I membri del corpo insegnante stabiliscono la procedura di nomina e il regolamento
 
@@ -744,9 +748,6 @@ in materia di strutture e di cogestione.
 
 del presidente della scuola, sorveglia la cogestione ed emana il proprio regolamento
 interno. Mediante ordinanza, il Consiglio dei PF può attribuirle altri compiti.39
-4 Le proposte assembleari che implicano competenze decisionali di organi superiori
-
-sono comunicate a questi ultimi tramite la Direzione della scuola. Per motivare le
 
 36
 37
@@ -756,12 +757,12 @@ sono comunicate a questi ultimi tramite la Direzione della scuola. Per motivare 
 
 10
 
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 Testo rettificato dalla Commissione di redazione dell’Ass. fed. (art. 58 cpv. 1 RS 171.10). Abrogato dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 Nuovo testo del per. giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 
@@ -769,6 +770,9 @@ Politecnici federali - LF
 
 414.110
 
+4 Le proposte assembleari che implicano competenze decisionali di organi superiori
+
+sono comunicate a questi ultimi tramite la Direzione della scuola. Per motivare le
 proprie proposte in seno al Consiglio dei PF, l’assemblea può delegarvi un rappresentante.
 5 Prima di adottare decisioni di interesse generale per la scuola, la Direzione della
 
@@ -792,11 +796,12 @@ alle decisioni su tali questioni nelle loro unità d’insegnamento e di ricerca
 
 necessarie; questi ultimi, nonché le organizzazioni di ex studenti, possono sottoporre
 proposte a tutti gli organi.
-3 Le unità d’insegnamento e di ricerca sono dirette da organi composti di rappresentanti di tutti i gruppi interessati di membri dei PF.
+3 Le unità d’insegnamento e di ricerca sono dirette da organi composti di rappresen-
 
-4 Per il rimanente, il Consiglio dei PF disciplina l’estensione e le modalità della co-
+tanti di tutti i gruppi interessati di membri dei PF.
+4 Per il rimanente, il Consiglio dei PF disciplina l’estensione e le modalità della
 
-gestione.40
+cogestione.40
 
 Capitolo 5:41 Mandato di prestazioni e finanze
 Art. 33
@@ -818,24 +823,26 @@ spesa della Confederazione.
 
 obiettivi sono stati raggiunti, nonché i principi secondo cui i mezzi finanziari sono
 assegnati ai PF e agli istituti di ricerca.
-5 Se motivi gravi e non prevedibili lo richiedono, il Consiglio federale può modifi-
 
-care il mandato di prestazioni durante il periodo di validità. Consulta previamente le
-commissioni legislative competenti.
 40
 41
 
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 
 11
 
 414.110
-Art. 33a
 
 Scuola universitaria
+
+5 Se motivi gravi e non prevedibili lo richiedono, il Consiglio federale può modifi-
+
+care il mandato di prestazioni durante il periodo di validità. Consulta previamente le
+commissioni legislative competenti.
+Art. 33a
 
 Attuazione
 
@@ -858,14 +865,15 @@ Art. 34a
 Valutazione e misure
 
 Il Dipartimento valuta la realizzazione del mandato e propone al Consiglio federale
-le misure eventualmente necessarie. Unitamente alla proposta relativa al nuovo mandato di prestazioni, presenta all’Assemblea federale un rapporto intermedio sulla realizzazione degli obiettivi.
+le misure eventualmente necessarie. Unitamente alla proposta relativa al nuovo mandato di prestazioni, presenta all’Assemblea federale un rapporto intermedio sulla
+realizzazione degli obiettivi.
 Art. 34b
 
 Contributo finanziario della Confederazione
 
-1 Il Consiglio federale propone all’Assemblea federale il limite di spesa per la co-
+1 Il Consiglio federale propone all’Assemblea federale il limite di spesa per la coper-
 
-pertura del fabbisogno finanziario del settore dei PF per l’esercizio e gli investimenti.
+tura del fabbisogno finanziario del settore dei PF per l’esercizio e gli investimenti.
 2 L’Assemblea federale stabilisce di volta in volta il limite di spesa per un periodo di
 
 quattro anni.
@@ -887,16 +895,17 @@ Tasse
 
 1 I PF e gli istituti di ricerca riscuotono tasse per le loro prestazioni.
 2 L’importo delle tasse d’iscrizione deve essere socialmente sopportabile.
-3 Il Consiglio dei PF emana il regolamento delle tasse.
-4 I PF e gli istituti di ricerca forniscono le loro prestazioni a prezzi di mercato.
 
 12
 
 Politecnici federali - LF
 
-Art. 34e
-
 414.110
+
+3 Il Consiglio dei PF emana il regolamento delle tasse.
+4 I PF e gli istituti di ricerca forniscono le loro prestazioni a prezzi di mercato.
+
+Art. 34e
 
 Altri tributi
 
@@ -937,10 +946,24 @@ Fondi
 1 Il Consiglio federale disciplina l’utilizzazione dei fondi di proprietà della Confede-
 
 razione.
-2 Il Consiglio dei PF coordina la gestione dei fondi e provvede a conservarne il va-
+2 Il Consiglio dei PF coordina la gestione dei fondi e provvede a conservarne il
 
-lore e la funzione.
+valore e la funzione.
+
+42
+43
+
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+
+13
+
+414.110
 Art. 3644
+
+Scuola universitaria
 
 Diritti su beni immateriali
 
@@ -949,34 +972,17 @@ Diritti su beni immateriali
 eccezione dei diritti d’autore, tutti i diritti sui beni immateriali prodotti
 nell’esercizio dell’attività di servizio da persone legate da un rapporto di lavoro ai
 sensi dell’articolo 17 appartengono ai PF e agli istituti di ricerca.
-42
-43
-44
-
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-
-13
-
-414.110
-
-Scuola universitaria
-
 2 I diritti esclusivi di uso di programmi per computer prodotti nell’esercizio dell’at-
 
 tività di servizio da persone legate da un rapporto di lavoro ai sensi dell’articolo 17
 appartengono ai PF e agli istituti di ricerca. I PF e gli istituti di ricerca possono pattuire con gli aventi diritto la cessione dei diritti d’autore su altre categorie d’opere.
-3 Le persone che producono beni immateriali ai sensi dei capoversi 1 e 2 devono ot-
+3 Le persone che producono beni immateriali ai sensi dei capoversi 1 e 2 devono
 
-tenere un’adeguata partecipazione agli eventuali utili realizzati con lo sfruttamento di
-tali beni.
-4 Il Consiglio dei PF disciplina le disposizioni esecutive in un’ordinanza; questa or-
+ottenere un’adeguata partecipazione agli eventuali utili realizzati con lo sfruttamento
+di tali beni.
+4 Il Consiglio dei PF disciplina le disposizioni esecutive in un’ordinanza; questa
 
-dinanza sottostà all’approvazione del Consiglio federale.
+ordinanza sottostà all’approvazione del Consiglio federale.
 
 Capitolo 7: Protezione giuridica e disposizioni penali45
 Art. 3746
@@ -1008,7 +1014,25 @@ guatezza.
 5 Per il rimanente, si applicano le prescrizioni della procedura amministrativa fede-
 
 rale.
+
+44
+45
+46
+
+14
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+
+Politecnici federali - LF
+
 Art. 37a47
+
+414.110
 
 Commissione di ricorso dei PF
 
@@ -1019,23 +1043,6 @@ Almeno quattro di questi membri devono far parte del settore dei PF.
 3 Nell’esercizio della loro attività i membri sono indipendenti e sottostanno soltanto
 
 alla legge.
-45
-46
-47
-
-14
-
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-
-Politecnici federali - LF
-
-414.110
-
 4 La Commissione dipende amministrativamente dal Consiglio dei PF. Essa dispone
 
 di una propria segreteria.
@@ -1067,7 +1074,7 @@ Capitolo 8:48 Disposizioni finali
 Sezione 1: Alta sorveglianza, norme d’esecuzione49
 Art. 39
 
-... 50
+...50
 
 1 Il Consiglio federale esercita l’alta sorveglianza sui PF e sugli istituti di ricerca.
 2 Esso emana le norme d’esecuzione. Può delegare il disciplinamento di dettaglio al
@@ -1080,16 +1087,18 @@ dei crediti stanziati.
 
 dere accordi internazionali. Le associazioni del personale vanno consultate prima di
 emanare norme relative ai rapporti di servizio.
-
+47
 48
 49
 50
 
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 Originario capitolo 6.
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 
 15
 
@@ -1110,23 +1119,26 @@ la legge federale del 7 febbraio 185453 sull’istituzione di una Scuola politec
 
 2.
 
-la legge federale dell’11 dicembre 196454 concernente la competenza di stabilire le prestazioni della Confederazione agli ex-professori della Scuola politecnica federale e ai loro superstiti;
+la legge federale dell’11 dicembre 196454 concernente la competenza di stabilire le prestazioni della Confederazione agli ex-professori della Scuola
+politecnica federale e ai loro superstiti;
 
 3.
 
 i decreti federali del 24 giugno 197055, 20 giugno 197556, 21 marzo 198057 e
 26 giugno 198558 sui politecnici federali (disciplinamento transitorio).
 
-2 Le seguenti leggi sono modificate come segue: 59
+2 Le seguenti leggi sono modificate come segue:59
 
 1. Legge federale del 6 ottobre 198960 sulle finanze della Confederazione
 Art. 1 cpv. 3
 Abrogato
 Art. 35 cpv. 2, primo periodo
 ...
-
 2. Legge federale del 7 ottobre 198361 sulla ricerca
 Art. 16 cpv. 1
+...
+3. Legge federale del 20 dicembre 196862 sulla procedura amministrativa
+Art. 71d lett. i
 ...
 
 51
@@ -1140,33 +1152,31 @@ Art. 16 cpv. 1
 59
 60
 61
+62
 
 16
 
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 [CS 4 105; RU 1959 533, 1970 1085 art. 17 cpv. 1 e 3, 1979 114 art. 70]
 [RU 1965 415]
 [RU 1970 1085, 1975 1759, 1980 886, 1991 2276]
 [RU 1975 1759]
 [RU 1980 886]
 [RU 1985 1452]
-Cpv. 2 introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4265 4276; FF 2002 3125).
+Cpv. 2 introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 RS 611.0. Le modificazioni qui appresso sono state inserite nella LF menzionata.
 RS 420.1. La modificazione qui appresso è stata inserita nella LF menzionata.
+RS 172.021. La modificazione qui appresso è stata inserita nella LF menzionata.
 
 Politecnici federali - LF
 
 414.110
 
-3. Legge federale del 20 dicembre 196862 sulla procedura amministrativa
-Art. 71d lett. i
-...
-
-Sezione 3: 63
+Sezione 3:63
 Disposizioni transitorie relative alla modifica del 21 marzo 2003
 Art. 40a
 
@@ -1185,12 +1195,12 @@ quelli pensionati, e i loro superstiti sono assicurati presso la Cassa pensioni 
 Confederazione dall’entrata in vigore della presente legge.
 2 Le pensioni e le rendite per superstiti correnti rimangono invariate. La determinazione delle rendite future per superstiti e l’adeguamento al rincaro sono retti dalle
 disposizioni in vigore per la Cassa pensioni della Confederazione.
-3 La Confederazione si assume la riserva matematica necessaria al trasferimento de-
+3 La Confederazione si assume la riserva matematica necessaria al trasferimento
 
-gli assicurati alla Cassa pensioni della Confederazione.
-4 Il Consiglio federale disciplina le modalità del trasferimento e l’importo della ri-
+degli assicurati alla Cassa pensioni della Confederazione.
+4 Il Consiglio federale disciplina le modalità del trasferimento e l’importo della
 
-serva matematica necessaria.
+riserva matematica necessaria.
 Art. 40c
 
 Trasferimento di beni mobili
@@ -1210,12 +1220,11 @@ tente a statuire sui ricorsi di cui all’articolo 37 capoverso 1.
 3 Dall’entrata in vigore di detto regolamento, la Commissione di ricorso dei PF è
 
 competente a statuire sui ricorsi pendenti presso il Consiglio dei PF.
-62
+
 63
 
-RS 172.021. La modificazione qui appresso è stata inserita nella LF menzionata.
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 
 17
 
@@ -1226,7 +1235,7 @@ Scuola universitaria
 Sezione 4: Referendum ed entrata in vigore64
 Art. 41
 
-... 65
+...65
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
@@ -1239,8 +1248,8 @@ Data dell’entrata in vigore: 1° febbraio 199366
 
 18
 
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
-Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265
-4276; FF 2002 3125).
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
+Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004
+(RU 2003 4265 4276; FF 2002 3125).
 DCF del 13 gen. 1993 (RU 1993 221).
