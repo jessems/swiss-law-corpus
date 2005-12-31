@@ -3,19 +3,19 @@ jurisdiction: "LU"
 number: "845"
 title: "Vollzugsverordnung zum Bundesgesetz über Tierseuchen"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/58573/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/58575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11077"
 format: "pdf"
 ---
 
 Vollzugsverordnung
 zum Bundesgesetz über Tierseuchen (Kantonale Tierseuchenverordnung)
-vom1 4. Dezember 1999*
+vom 14. Dezember 1999 *
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 196 6 1 , § 32 des Viehhandelskonkordats vom
-13. September 1943 2 und auf die §§ 4–6 des Gesetzes über die Tierseuchenkasse vom 26. November 196 8 3
+gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 1966 1 , § 32 des Viehhandelskonkordats vom
+13. September 1943 2 und auf die §§ 4–6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968 3
 ,
 auf Antrag des Gesundheits- und Sozialdepartementes,
 
@@ -65,7 +65,7 @@ Das Kantonale Veterinäramt vollzieht die eidgenössische und die kantonale Tier
 soweit Gesetz oder Verordnung nicht eine andere Stelle als zuständig erklären.
 1
 
-Nebst den in Artikel 301 Absatz 1 der Tierseuchenverordnung vom 27. Juni 199 5 4 dem Kantonstierarzt
+Nebst den in Artikel 301 Absatz 1 der Tierseuchenverordnung vom 27. Juni 1995 4 dem Kantonstierarzt
 übertragenen Pflichten hat es insbesondere folgende Aufgaben: Es
 2
 
@@ -93,9 +93,9 @@ k. entscheidet über die Entschädigungen bei Tierverlusten und Seuchenbekämpfu
 l. erteilt die Bewilligung zum Besamen gemäss Artikel 51 Absatz 2 der Tierseuchenverordnung und
 vollzieht sämtliche Vorschriften über die künstliche Besamung und den Embryotransfer 5 .
 
-Das Kantonale Veterinäramt kann im Einvernehmen mit dem Kantonalen Laboratorium die Organe der
-Lebensmittelkontrolle bei der Kontrolle tierseuchenpolizeilicher Massnahmen im Verkehr mit Lebensmitteln
-zur Mitwirkung einbeziehen.
+Das Kantonale Veterinäramt kann im Einvernehmen mit dem Kantonalen Amt für Lebensmittelkontrolle
+und Verbraucherschutz 5a die Organe der Lebensmittelkontrolle bei der Kontrolle tierseuchenpolizeilicher
+Massnahmen im Verkehr mit Lebensmitteln zur Mitwirkung einbeziehen.
 3
 
 §4
@@ -627,3 +627,107 @@ Luzern, 14. Dezember 1999
 Im Namen des Regierungsrates
 Der Schultheiss: Kurt Meyer
 Der Staatsschreiber: Viktor Baumeler
+
+* G 1999 354
+1 SR 916.40
+2 SRL Nr. 933. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+3 SRL Nr. 847.
+4 SR 916.401. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+5 Eingefügt durch Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 534).
+5a Gemäss Änderung vom 17. Februar 2006 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2006 (G 2006 37), wurde die Bezeichnung «Kantonales
+Laboratorium» durch «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+6 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Landwirtschaftsamt»
+durch «Dienststelle Landwirtschaft und Wald» ersetzt.
+7 SR 916.441.22. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+8 SRL Nr. 735
+9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 216).
+10 SRL Nr. 847
+11 Fassung gemäss Änderung vom 29. Juni 2004, in Kraft seit dem 1. Januar 2006 (G 2004 361).
+12 Gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 534), wurde Absatz 1 neu gefasst und Absatz 4
+eingefügt.
+13 Fassung gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 534).
+14 Gemäss Änderung vom 3. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 205), wurde ein neuer Unterabsatz b eingefügt. Der
+bisherige Unterabsatz b wird zu Unterabsatz c.
+15 V XVII 958 (SRL Nr. 845)
+
+Tabelle der Änderungen der Vollzugsverordnung zum Bundesgesetz über Tierseuchen (Kantonale
+Tierseuchenverordnung) vom 14. Dezember 1999 (G 1999 354)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+1.
+
+Änderung
+
+19. 11. 02
+
+—
+
+2.
+
+Änderung
+
+3. 6. 03
+
+—
+
+3.
+
+Änderung
+
+23. 3. 04
+
+—
+
+4.
+
+Änderung
+
+29. 6. 04
+
+—
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+1
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+G 2002 534
+
+§§ 3, 22, 25
+
+geändert
+
+G 2003 205
+
+§ 25
+
+geändert
+
+G 2004 216
+
+§ 18
+
+geändert
+
+G 2004 361
+
+§ 22
+
+geändert
