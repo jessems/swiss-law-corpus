@@ -1,0 +1,447 @@
+---
+jurisdiction: "BL"
+number: "930.133"
+title: "Vertrag für die stationäre Behandlung von grundversicherten Patienten"
+lang: "de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/13683/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/3313"
+format: "pdf"
+---
+
+930.133
+
+1
+
+Vertrag
+für die stationäre Behandlung von grundversicherten
+Patienten (Spitaltaxvertrag stationär)
+Vom 24. November 2003 1
+GS 35.0017
+
+Zwischen dem Kantonsspital Bruderholz, dem Kantonsspital Laufen, dem Kantonsspital Liestal, den Kantonalen Psychiatrischen Diensten, im folgenden
+"Spitäler" genannt, und santésuisse, Solothurn, wird folgender Vertrag abgeschlossen:
+1.
+
+930.133
+
+2
+
+Abteilung eintreten oder durch eine Gerichts- oder Administrativbehörde ausschliesslich zur Begutachtung oder Verwahrung eingewiesen werden.
+3
+Für Versicherte eines Versicherers, der diesem Vertrag nicht beigetreten ist, gilt
+die regierungsrätliche Taxfestsetzung.
+4
+Für die stationäre Behandlung aller übrigen Patientinnen und Patienten der
+Allgemeinen Abteilung gelten die in der jeweiligen Spitaltaxverordnung1 des
+Kantons Basel-Landschaft enthaltenen Taxen.
+5
+Als stationäre Behandlung nach Artikel 49.1 KVG gelten Aufenthalte im Spital
+von mindestens 24 Stunden zur Untersuchung, Behandlung und Pflege. Aufenthalte im Spital von weniger als 24 Stunden, bei denen während einer Nacht
+ein Bett belegt wird, sowie Aufenthalte im Spital bei Überweisung in ein anderes
+Spital und bei Todesfällen gelten ebenfalls als stationäre Behandlung.2
+1.3
+Beitrittsverfahren
+Santésuisse fordert die Versicherer dokumentiert und begründet zum Beitritt zu
+diesem Vertrag auf.
+
+Allgem eine Bestimmungen
+
+1.0
+Vertragsparteien
+Vertragsparteien einerseits sind das Kantonsspital Bruderholz, das Kantonsspital
+Laufen, das Kantonsspital Liestal, die Kantonalen Psychiatrischen Dienste (im
+folgenden Spitäler genannt), vertreten durch die Spitalverwalter, und andererseits
+santésuisse, gestützt auf Artikel 43 Absatz 4, Artikel 46 und Artikel 49 Absatz 1
+des Bundesgesetzes vom 18. März 1994 2 über die Krankenversicherung (KVG).
+1.1
+Zweck
+Dieser Vertrag regelt für die Vertragspartner verpflichtend den Beitritt beziehungsweise den Rücktritt vom Vertrag, das Kostengutspracheverfahren, die
+Garantie und die Leistungen der Versicherer, den Rechnungs- und Zahlungsmodus, die Bekanntgabe der notwendigen medizinischen Angaben, das Verfahren bei der Festsetzung der Tagesvollpauschale und deren Inhalt.
+
+1.4
+Bestandteile des Vertrages, Verzeichnis Krankenversicherer
+Die Anhänge 1 - 6 bilden integrierende Bestandteile dieses Vertrages
+a. Anhang 1: Tagesvollpauschale, inbegriffene Leistungen;
+b. Anhang 2: Zusätzlich garantierte Leistungen, in der Tagesvollpauschale nicht
+inbegriffene Leistungen
+c. Anhang 3: Diagnose-Code
+d. Anhang 4: Ärztliche Zeugnisse somatische Spitäler (inkl. Rehabilitation/Akutgeriatrie)
+e. Anhang 5: Ärztliche Zeugnisse KPD
+f. Anhang 6: Verzeichnis der dem Vertrag beigetretenen Versicherer
+
+1
+
+2
+
+Die Anhänge 1 - 5 können ohne Kündigung des Vertrages einzeln neu verhandelt werden.
+3
+Die Anhänge 1 und 2 bedürfen bei einer Änderung der Genehmigung durch den
+Regierungsrat.
+
+1.2
+Geltungsbereich
+1
+Der Vertrag hat Gültigkeit für Personen, die bei einem vom Bund anerkannten,
+dem Vertrag beigetretenen Versicherer für Krankenpflege versichert sind (KVG
+Artikel 13). Der Vertrag gilt für stationäre Behandlungen von Patientinnen und
+Patienten mit Wohnsitz im Kanton Basel-Landschaft, die in die Allgemeine
+Abteilung eintreten (inkl. KVG Artikel 41 Abs.3).
+2
+Nicht unter den Vertrag fallen Personen, die in eine andere als die Allgemeine
+
+1.5
+EDV / Datenaustausch
+Die Vertragspartner bekunden ihre Bereitschaft, den Datenaustausch mittels
+elektronischer Datenübermittlung zu fördern. Dabei ist es das Ziel der Spitäler
+wie auch der Versicherer, eine möglichst optimale Wirtschaftlichkeit der eingesetzten Verwaltungstechniken zu erreichen. Die Partner sind gehalten, ihre
+Lösungen so aufeinander abzustimmen, dass jeder mit minimalem Kosten-
+
+1
+2
+
+1
+2
+
+Vom Regierungsrat am 13. Januar 2004 genehmigt.
+SR 832.10
+
+76 - 1.1.2006
+
+GS 34.361, SGS 930.11
+Fassung vom 1. November 2005 (GS 35.711), in Kraft seit 1. Januar 2006.
+
+930.133
+
+3
+
+4
+
+930.133
+
+aufwand seinen zwingenden Bedürfnissen entsprechende EDV-Lösungen realisieren kann.
+
+Für die Leistungen gemäss Anhang 2 Ziffer 2 wird der Patientin / dem Patienten
+oder seinen Angehörigen vom Spital direkt Rechnung gestellt.
+
+1.6
+Wirtschaftlichkeit
+Bei der Abklärung der Diagnose und den Behandlungen, der Pflege und Verordnung von Massnahmen sowie dem Einsatz von Mitteln und Gegenständen
+beachten die Spitäler das Wirtschaftlichkeitsgebot gemäss KVG Artikel 56.
+
+2.5
+Kostengutspracheverfahren
+1
+Das Spital stellt innert 3 Arbeitstagen nach Eintritt der Patientin / des Patienten
+dem Versicherer ein Kostengutsprachegesuch zu. Das Kostengutsprache-Formular muss enthalten: Daten der versicherten Person: Name, Vorname, Adresse,
+Geburtsdatum, Versicherten-Nr. (sofern bekannt), ZSR-Nr, ICD-10-Kapitel-Nr.
+(z.B. XII), Name des einweisenden Arztes (sofern bekannt).
+2
+Das Spital kann vor Eintritt der Patientin / des Patienten mit Angaben der
+Einweisungs-Diagnose ein Kostengutsprache-Gesuch stellen (im Maximum vier
+Wochen im Voraus).
+3
+Die Versicherer garantieren innert fünf Arbeitstagen nach Erhalt des Kostengutsprachegesuches die Übernahme der Kosten im Rahmen dieser Vereinbarung,
+bzw. lehnen die Kostenübernahme unter Angabe der Gründe ab. Nach Ablauf
+dieser Frist haften sie für die Kosten, wie wenn sie Gutsprache erteilt hätten.
+Ausgenommen bleiben Nichtpflichtleistungen, die den Versicherten direkt verrechnet werden.
+4
+Die Kostengutsprache gilt unter Vorbehalt von Ziffer 2.6 bei den Kantonalen
+Psychiatrischen Diensten für 30 Tage und bei den somatischen Spitälern für 21
+Tage (für akutgeriatrische Fälle für 30 Tage).
+5
+Die Kostengutsprache schafft für den Versicherer eine selbständige, unbedingte
+Zahlungspflicht, sofern der Kostengutsprache nicht falsche oder unvollständige,
+die Leistungspflicht beeinflussende Angaben des Spitals zugrunde liegen. Der
+Versicherer kann sich insbesondere dem Spital gegenüber nicht darauf berufen,
+dass er sich über die Leistungspflicht der Patientin / dem Patienten gegenüber
+geirrt hat.
+6
+Die Kostengutsprache gilt nur für Akut- und Rehabilitationsaufenthalte.
+
+1.7
+Qualitätssicherung
+Die Spitäler verpflichten sich, im Rahmen des gesamtschweizerischen Konzeptes
+von "H+, die Spitäler der Schweiz" ein institutionalisiertes Qualitätsmanagement
+einzuführen.
+
+2.
+
+Kostengutsprache, Tarifierung, Abrechnung und Zahlung
+
+2.1
+Patientenaufnahme
+Die Spitäler (gemäss KVG Artikel 39 Absatz 1 und 2) nehmen Versicherte der
+Versicherer nach Massgabe der verfügbaren Betten zur Behandlung oder Begutachtung auf. Hierfür ist eine schriftliche Einweisung der behandelnden Ärztin /
+des behandelnden Arztes erforderlich. In Notfällen werden die Versicherten auch
+ohne schriftliche Einweisung aufgenommen.
+2.2
+Kostengutsprache: Tagesvollpauschale
+1
+Die Versicherer leisten für Pflichtleistungen gemäss KVG unter Berücksichtigung von Artikel 9 KVV bei Akutspitalbedürftigkeit für die Tagesvollpauschale
+gemäss Anhang 1 und weitere Leistungen gemäss Anhang 2 die volle Garantie.
+2
+Ferner wird bestimmt:
+a. Für die Eintritts- und Austrittstage gilt die ganze Tagesvollpauschale.
+b. Der Spitalaufenthalt von gesunden Säuglingen ist mit der Tagesvollpauschale der Mutter abgegolten. Bei kranken Säuglingen kommt für diese eine
+Tagesvollpauschale zusätzlich zur Anwendung.
+3
+
+Bei befristeten Entlassungen gilt folgende Regelung:
+Für den Austrittstag und für den Rückkehrtag ist die volle Taxe zu berechnen.
+2.3
+Kostengutsprache: zusätzliche Leistungen
+Die Versicherer übernehmen zu den garantierten Leistungen der Tagesvollpauschale die zusätzlichen Leistungen gemäss Anhang 2 Ziffer 1.
+2.4
+
+Nicht in der Vollpauschale enthaltene Leistungen
+
+76 - 1.1.2006
+
+2.6
+Medizinische Abklärung
+1
+Die Spitäler erteilen an die Vertrauensärzte der Versicherer Auskunft über den
+Zustand der Patientinnen / der Patienten in Hinblick auf KVG Artikel 49 Absatz 3.
+Strittige Fälle werden im direkten Kontakt zwischen der behandelnden Ärztin /
+dem behandelnden Arzt und der Vertrauensärztin / dem Vertrauensarzt des
+vertrauensärztlichen Dienstes geregelt.
+2
+Die Krankenversicherer und die Spitäler verwenden für die Auskunft das Formular "Ärztliches Zeugnis" gemäss Anhang 4 und 5. Dieses ist bezüglich der Spitalbedürftigkeit verbindlich.
+3
+Bei nicht spitalbedürftigen Fällen kommt - unter Vorbehalt von Absatz 5 - die
+Pflegeheimtaxe (KVG Artikel 50) zur Anwendung. Die Leistungen der Versicherer
+richten sich ab diesem Zeitpunkt nach der Pflegeeinstufung gemäss Alters- und
+Pflegeheimvertrag. Die Versicherer teilen den Spitälern die Leistungen mit, die
+
+930.133
+
+6
+
+direkt in Rechnung gestellt werden können.
+Der Arzt / die Ärztin, respektive das Spital ist verpflichtet, rechtzeitig, sowohl die
+Versicherer wie auch die Patientin / den Patienten über die Änderung der Spitalbedürftigkeit zu informieren. Dem Spital obliegt die generelle Aufklärungspflicht
+gegenüber der Patientin / dem Patienten, dass nach Wegfall der Spitalbedürftigkeit keine volle Kostendeckung mehr für den Aufenthalt auf der Akutabteilung
+durch die Versicherer besteht.
+5
+Ändert sich bei noch hospitalisierten nicht spitalbedürftigen Patientinnen und
+Patienten die Pflegebedürftigkeit entscheidend in Richtung Spitalbedürftigkeit,
+leitet das Spital ein neues Kostengutspracheverfahren ein.
+
+2
+
+5
+
+4
+
+2.7
+Staffeltaxen
+Für die KPD gilt das bestehende Reglement über die Anwendung von Staffeltaxen1 .
+2.8
+Rechnung, Zahlung und Austrittsdiagnose
+Das Spital stellt dem Versicherer in der Regel innert 30 Tagen nach Entlassung
+der Patientin / des Patienten Rechnung. Bei längerem Aufenthalt erfolgt die
+Rechnungstellung mindestens quartalsweise. Zwischenrechnungen sind als
+solche deutlich zu kennzeichnen.
+2
+Kosten, die nach erfolgter Rechnungstellung bekannt werden, können nachbelastet werden (sofern sie nicht in der Vollpauschale enthalten sind).
+3
+Die Zahlungsfrist beträgt 30 Tage. Davon ausgenommen sind Beanstandungen,
+welche einen Zahlungsaufschub ausschliesslich für die beanstandeten Leistungen bewirken.
+4
+Die Zahlung erfolgt mit ESR oder mit einem gleichwertigen elektronischen
+Verfahren.
+5
+Der Versicherer hat Anspruch auf die Austrittsdiagnose gemäss Ziffer 2.9,
+vorbehalten bleiben erhärtete datenschutzrechtliche Bestimmungen.
+1
+
+2.9
+Diagnosebekanntgabe
+1
+Die somatischen Spitäler geben auf den stationären Schlussrechnungen vorbehältlich anderer Entscheide des Bundes oder von Datenschutzbeauftragten
+folgende Diagnosen bekannt:
+- 1 Hauptdiagnose nach ICD 10
+- 1 Nebendiagnose nach ICD 10
+- 1 Haupteingriff nach ICD 9 CM
+- 1 Nebeneingriff nach ICD 9 CM
+Mindestens muss eine Hauptdiagnose nach ICD 10 aufgeführt sein.
+1
+
+SGS 930.111 vom 22. Dezember 1987
+
+76 - 1.1.2006
+
+930.133
+
+Bei kurzfristig erstellten Zwischen- und Schlussrechnungen (Jahresabschluss)
+stehen die Diagnosen zum Teil für den Ausdruck auf den Rechnungen nicht zur
+Verfügung.
+3
+Aus Gründen des Datenschutzes erfolgt in den Psychiatrischen Diensten nur
+die Bekanntgabe der Kapitelüberschrift nach ICD 10.
+4
+In begründeten Fällen kann die Diagnose nur an den Vertrauensarzt des Versicherers abgegeben werden (KVG Artikel 42 Absatz 5).
+2.10
+Festsetzen der Tagesvollpauschale
+1
+Die Spitäler stellen santésuisse jährlich die offiziellen Jahresberichte zur Verfügung. Für Betriebsvergleiche gemäss Art. 49, Absatz 7 KVG dienen die Unterlagen der Kantone respektive des Bundes.
+2
+Die Basis für die Verhandlung bilden die nach KVG anrechenbaren Kosten, die
+anhand des im Voraus von den Vertragspartnern vereinbarten Taxmodells
+errechnet werden. Bis die gesamtschweizerischen Berechnungsgrundlagen
+durch den Bundesrat festgelegt sind, wird auf den Bundesrat-Entscheid vom 14.
+April 1999 abgestellt.
+3
+Können sich die Vertragspartner nicht einigen, wird nach KVG verfahren.
+4
+Die Tagesvollpauschalen für die beiden Jahre 2004 und 2005 sind im Vertragsanhang 1 festgehalten. Die nächste Kalkulation und entsprechende Neufestsetzung erfolgt per 1.1.2006. Vorbehalten bleibt eine vorzeitige Neufestsetzung
+gestützt auf allfällige neue gesetzliche Bestimmungen (2. KVG-Revision).
+5
+Versicherer, die dem Vertrag beigetreten sind, werden durch santésuisse über
+den Genehmigungsbeschluss orientiert. Die sechsmonatige Frist für den Rücktritt
+vom Vertrag (KVG Artikel 46) beginnt 20 Tage nach Erhalt dieser Orientierung.
+Innert diesen 20 Tagen ist der Rücktritt gegenüber santésuisse, welche die
+Volkswirtschafts- und Sanitätsdirektion verständigt, schriftlich und eingeschrieben
+zu erklären.
+
+3.
+
+Schlussbestimmungen
+
+3.1
+Schlichtungsstelle
+1
+Vor Beschreitung des ordentlichen Rechtsweges gemäss Ziffer 3.2 sind allfällige, grundsätzliche Streitigkeiten über Bestand, Auslegung und Anwendung des
+Vertrages einer vertraglichen Schlichtungsstelle vorzulegen.
+2
+Die vertragliche Schlichtungsstelle setzt sich paritätisch aus den Vertragsparteien zusammen. Sie versucht, eine Einigung herbeizuführen. Die Schlichtungsstelle konstituiert sich selbst und erlässt ein Reglement. Die Volkswirtschafts- und Sanitätsdirektion führt das Sekretariat.
+
+930.133
+
+7
+
+3.2
+Rechtspflege
+Kann keine Schlichtung herbeigeführt werden, so steht den Streitparteien die
+Anrufung des Schiedsgerichtes nach Artikel 89 KVG offen.
+3.3
+Kündigung / Vertragsdauer
+1
+Der Vertrag wird auf unbestimmte Dauer abgeschlossen. Er kann mit einer
+Kündigungsfrist von 6 Monaten jeweils auf den 31. Dezember gekündigt werden.
+Für den Rücktritt gelten dieselben Fristen (vorbehalten bleiben die Vorschriften
+über den Rücktritt bei neuen Tagesvollpauschalen gemäss Ziffer 2.10).
+2
+Die Vertragsparteien verpflichten sich, innert nützlicher Frist seit der Kündigung
+Verhandlungen aufzunehmen.
+3.4
+Inkrafttreten
+Dieser Vertrag tritt, vorbehältlich der Genehmigung durch den Regierungsrat, am
+1. Januar 2004 in Kraft1 . Er ersetzt den Spitaltaxvertrag stationär vom 17. Dezember 1999 2 .
+3.5
+Vertragsunterzeichnung
+Dieser Vertrag wird sechsfach ausgefertigt und unterzeichnet3 .
+
+1
+2
+3
+
+Vom Regierungsrat am 13. Januar 2004 genehmigt.
+GS 33.1003, SGS 930.133
+Unterzeichnet von santésuisse, Kantonsspital Liestal und KIP, Kantonsspital Laufen, Kantonsspital Bruderholz, Kantonale
+Psychiatrische Dienste am 24. bzw. 25. bzw. 28. November 2003.
+
+76 - 1.1.2006
+
+930.133
+
+8
+Anhang 11 : Tagesvollpauschale, inbegriffene Leistungen
+A. Tagesvollpauschale
+2006
+Kantonsspital Bruderholz
+383 Fr.
+Kantonsspital Laufen
+300 Fr.
+Kantonsspital Liestal
+415 Fr.
+Kantonale Psychiatrische Dienste 310 Fr.
+203 Fr.
+175 Fr.*
+
+2007
+395 Fr.
+310 Fr.
+430 Fr.
+322 Fr. (Akuttaxe: 1. - 60. Tag)
+211 Fr. (Langzeittaxe: ab 61. Tag)
+175 Fr.* (Tagespatienten und -patientinnen)
+
+* Für den Bereich Tagesklinik ist für das Jahr 2008 fortfolgend ein Kostendeckungsgrad von
+100% anzustreben. Für das Jahr 2006 & 2007 beträgt der Kostendeckungsgrad 86% (Grundlage
+Taxberechnung 2004).
+
+B. In der Tagesvollpauschale inbegriffene Leistungen
+In der Tagesvollpauschale sind alle Leistungen, die nicht im Anhang 2 Ziffer 1
+ausdrücklich aufgeführt sind, inbegriffen, so unter anderem:
+a. gesamte ärztliche Behandlung und Krankenpflege
+b. Unterkunft und Verpflegung
+c. Medikamente
+d. Benützung des Operations- und Gebärsaals
+e. Medizin-Technische Leistungen inkl. Röntgen und Labor
+f. Benützung der Intensivbehandlungsstation
+g. Verbandmaterialien und Arzneien (gemäss SL + MiGeL), die den Patienten
+beim Austritt mitgegeben werden (Tagesportion)
+h. Ergotherapie, Logopädie, Physikalische Therapie
+i. die im Anhang 4 und 5 aufgeführten, standardisierten Zeugnisse, die zur
+Feststellung der Leistungspflicht dienen.
+k. vom Spital angeordnete Verlegungstransporte
+l. Kosten für Herzschrittmacher, Endoprothesen, Implantate
+m. Herz-/Lungenmaschine (HLM), Nierensteinzertrümmerer
+n. prophylaktische Massnahmen (Pflichtleistungen gemäss KVG)
+
+1
+
+Fassung vom 1. November 2005 (GS 35.711), in Kraft seit 1. Januar 2006.
+
+930.133
+
+9
+Anhang 21 : Zusätzlich garantierte Leistungen, die in der
+Tagesvollpauschale nicht inbegriffen sind:
+1. Zusätzlich garantierte Leistungen
+a. Haemodialyse gemäss Taxe und Bedingungen,
+die zwischen "H+" und dem Schweizerischen Verband für Gemeinschaftsaufgaben der Krankenkassen (SVK) vereinbart sind,
+b. Verlangte, zusätzliche Berichte, sofern sie nicht
+zur Abklärung der KVG-Leistungspflicht dienen.
+
+50% des vereinbarten
+Betrages
+
+gemäss TARMEDPositionen
+
+2. In der Tagesvollpauschale nicht inbegriffene Leistungen***
+a. Nicht kassenpflichtige Leistungen (gemäss KVG),
+b. Kosten der persönlichen Bedürfnisse der Patientinnen und Patienten (Anschaffungen und Reparaturen persönlicher Effekten, Reinigung und Pflege
+der persönlichen Wäsche, Telefonspesen, Taschengeld usw.),
+c. Transportkosten und Auslagen für Begleitungen,
+d. Unkosten bei Todesfällen,
+e. Kosten der auf Wunsch der Patientinnen und Patienten oder der Angehörigen zugezogenen spitalfremden Ärztinnen und Ärzte,
+f. Reparaturkosten bei Sachbeschädigung,
+g. zahnärztliche Leistungen (ausgenommen Pflichtleistungen gemäss KVG),
+h. Kosten für Sitzwachen, die auf Wunsch der Patientinnen und Patienten oder
+Angehörigen veranlasst werden,
+i. Primär-, Kranken- und Unfalltransporte.
+*** Den Patientinnen und Patienten oder den Angehörigen vom Spital direkt in Rechnung zu
+stellen.
+
+Anhang 3-6: 2
+
+1
+2
+
+Fassung vom 1. November 2005 (GS 35.711), in Kraft seit 1. Januar 2006.
+Die Anhaänge können bei den Vertragspartnern bezogen werden.
+
+76 - 1.1.2006
