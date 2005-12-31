@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l'Etat de Genève"
 lang: "fr"
-version: "2005-08-04"
-source: "https://www.lexfind.ch/tolv/178456/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/178457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31707"
 format: "pdf"
 ---
@@ -58,7 +58,16 @@ Art. 6 Emploi judicieux et économique des moyens
 1 Les dépenses doivent être nécessaires et supportables.
 2 Toute autorité qui élabore un projet de loi doit en apprécier l'incidence et la portée financières selon un ordre de priorité.
 Art. 7 Equilibre budgétaire
-Le compte de fonctionnement doit être équilibré à moyen terme.
+1 Le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève doit être équilibré. (14)
+2 Toutefois, le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève peut présenter un excédent de charges à concurrence maximale de la somme des
+amortissements du patrimoine administratif et de la variation nette des provisions.(14)
+3 Lorsque le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève prévoit un excédent de charges dans les limites prévues à l'alinéa 2, le Conseil d'Etat doit
+soumettre simultanément au Grand Conseil un plan financier démontrant le retour à l'équilibre dans un délai de quatre ans au maximum. Le plan financier doit prévoir un excédent de
+charges en diminution régulière chaque année.(14)
+4 Lorsque le compte de fonctionnement relatif aux opérations courantes de l'Etat de Genève affiche un excédent de charges supérieur à la limite prévue à l'alinéa 2, le prochain budget
+de fonctionnement en cours d'élaboration (année N+1) doit inclure l'amortissement du découvert du bilan correspondant à la différence entre l'excédent de charges observé lors des
+comptes de l'exercice N-1 et la limite prévue à l'alinéa 2. Par ailleurs, le Conseil d'Etat doit soumettre simultanément au Grand Conseil un plan financier démontrant le retour à l'équilibre
+dans un délai de quatre ans au maximum tel que prévu à l'alinéa 3.(14)
 Art. 8 Non-affectation des impôts
 Les impôts ne peuvent pas en règle générale être attribués à la couverture d'un type particulier de tâches.
 Art. 9 Paiement par l'utilisateur
@@ -80,6 +89,7 @@ situation financière, afin de faciliter la prise de décision.
 pertinence, la comparabilité et la fiabilité qui se basent sur les principes de l'image fidèle, de la prééminence de la substance sur la forme, de la neutralité, de la prudence et de
 l'exhaustivité.
 5 Pour le surplus, les principes de l'annualité, de l'antériorité du vote, de la publicité, des spécialités qualitatives, quantitatives et temporelles et de l'échéance sont applicables.
+
 Art. 12 Annualité
 Le budget et les comptes sont établis pour l'année civile.
 Art. 13 Antériorité
@@ -87,14 +97,9 @@ Art. 13 Antériorité
 2 L'article 45, alinéa 2, demeure réservé.
 Art. 14 Publicité
 1 Le budget, les crédits supplémentaires, complémentaires et extraordinaires ainsi que les comptes doivent être publiés et examinés en séance publique.
-
 2 La règle de l'alinéa 1 ne s'applique pas aux organes des établissements cantonaux et des fondations cantonales de droit public.
 3 Les budget et compte des établissements et fondations peuvent être consultés par les contribuables genevois sur simple demande.
-Art. 15(13)
-Art. 16(13)
-Art. 17(13)
-Art. 18(13)
-Art. 19(13)
+[Art. 15, 16, 17, 18, 19] (13)
 Art. 20 Spécialité qualitative
 Une dépense autorisée ne peut être attribuée que pour l'objectif visé par la rubrique budgétaire.
 Art. 21 Spécialité quantitative
@@ -162,37 +167,34 @@ Art. 34 Remboursement des dettes
 2 La trésorerie qu'elles dégagent doit être utilisée au remboursement de la dette.
 
 Section 3 Les subventions
-
 Art. 35 Définition
 1 Les subventions sont des aides financières, des indemnités, des allocations accordées à des tiers.
-2 Elles prennent notamment les formes suivantes : prestations pécuniaires à fonds perdu, conditions préférentielles accordées lors de prêts, cautionnements, prestations en nature,
-services accordés à titre gracieux ou à des conditions avantageuses.
-Art. 36 Conditions
-1 Les subventions versées par l'Etat sont subordonnées à l'existence d'une base légale.
-2 Les aides financières et les indemnités sont en outre subordonnées aux conditions suivantes :
-a) la base légale détermine une durée de validité limitée dans le temps;
-b) les objectifs visés correspondent à des buts d'utilité publique;
-c) la tâche est effectuée de manière économique et efficace;
-d) l'ayant droit tire pleinement parti de ses propres ressources et des autres sources de financement à sa disposition.
-3 L'inscription d'un montant au budget ne donne pas un droit automatique au versement d'une subvention si les conditions fixées à son octroi ne sont pas réalisées.
-4 Les montants non dépensés après détermination du résultat comptable établi selon les normes fixées à l'article 1 ne peuvent pas être thésaurisés par l'entité. Ils sont restituables à
+2 Les allocations à des tiers sont soumises à la présente loi. Les indemnités et les aides financières sont régies par la loi sur les indemnités et les aides financières, du 15 décembre
+2005, ainsi que par la présente loi, à l'exception de ses articles 36 à 42 et, en ce qui concerne les aides financières, à l'exception de ses articles 49 et 55.(15)
+3 Les allocations à des tiers prennent notamment les formes suivantes: prestations pécuniaires à fonds perdu, conditions préférentielles accordées lors de prêts, cautionnements,
+prestations en nature, services accordés à titre gracieux ou à des conditions avantageuses.(15)
+Art. 36(15) Conditions
+1 Les allocations à des tiers versées par l'Etat sont subordonnées à l'existence d'une base légale.
+2 L'inscription d'un montant au budget ne donne pas un droit automatique au versement d'une allocation à des tiers si les conditions fixées à son octroi ne sont pas réalisées.
+3 Les montants non dépensés après détermination du résultat comptable établi selon les normes fixées à l'article 1 ne peuvent pas être thésaurisés par l'entité. Ils sont restituables à
 l'Etat selon des modalités à définir. Restent réservées des dispositions du droit cantonal ou un accord spécifique (contrat de prestations ou analogue) visant notamment à encourager la
-recherche de fonds privés, une répartition du résultat entre l'entité et l'Etat, la constitution d'une réserve pour déficits futurs.(4)
-Art. 37 Montant de la subvention
-A moins qu'une loi spécifique n'en dispose autrement, le montant de toute subvention peut être augmenté, diminué ou supprimé à l'occasion du vote du budget annuel.
+recherche de fonds privés, une répartition du résultat entre l'entité et l'Etat, la constitution d'une réserve pour déficits futurs.
+Art. 37(15) Montant de l'allocation à des tiers
+A moins qu'une loi spécifique n'en dispose autrement, le montant de toute allocation à des tiers peut être augmenté, diminué ou supprimé à l'occasion du vote du budget annuel.
 Art. 38(5) Contrôle
 1 L'autorité compétente au niveau du département concerné s'assure que le bénéficiaire exécute la tâche conformément aux dispositions en la matière et que les conditions légales
 sont bien réunies.
 2 Le Conseil d'Etat et le Grand Conseil peuvent en tout temps faire procéder à des vérifications et des contrôles de gestion.
-Art. 39(5) Modifications
-Des modifications importantes ou génératrices de frais supplémentaires ne peuvent être apportées aux projets subventionnés qu'avec l'accord de l'autorité compétente au niveau du
-département concerné.
-Art. 40 Prescription
-Les créances afférentes à des subventions se prescrivent par cinq ans.
-Art. 41 Intérêts
-Les subventions décalées dans le temps ne bénéficient pas d'intérêts moratoires.
-Art. 42 Remboursement
-Lorsque l'objectif visé par l'octroi d'une subvention est modifié, l'Etat peut demander la rétrocession de tout ou partie de la subvention versée.
+Art. 39(15) Modifications
+Des modifications importantes ou génératrices de frais supplémentaires ne peuvent être apportées aux projets d'allocations accordées à des tiers qu'avec l'accord de l'autorité
+compétente au niveau du département concerné.
+Art. 40(15) Prescription
+1 Les créances afférentes à des allocations à des tiers se prescrivent par cinq ans.
+2 La prescription est interrompue par toute sommation de paiement formulée par écrit.
+Art. 41(15) Intérêts
+Les allocations à des tiers décalées dans le temps ne bénéficient pas d'intérêts moratoires.
+Art. 42(15) Remboursement
+Lorsque l'objectif visé par l'octroi d'une allocation à des tiers est modifié, l'Etat peut demander la rétrocession de tout ou partie de l'allocation versée.
 
 Section 4 L'établissement du budget
 Art. 43 Justification
@@ -240,6 +242,7 @@ pluriannuel.
 a) impôt sur le revenu de la personne physique;
 b) impôt sur la fortune de la personne physique;
 c) impôt sur le bénéfice des personnes morales;
+
 d) impôt sur le capital des personnes morales.
 
 Section 3 Le budget d'investissement
@@ -325,6 +328,7 @@ b) compte d'investissement :
 2° besoin ou excédent de financement,
 3° variation de la fortune nette ou du découvert.
 Art. 60 Délai
+
 1 Les comptes, accompagnés du rapport de gestion, sont présentés par les départements au Conseil d'Etat au plus tard le 31 mars de l'année suivante.
 2 Le Conseil d'Etat transmet ces documents au Grand Conseil au plus tard le 30 avril.
 
@@ -410,6 +414,7 @@ b) la réunion des informations relatives à l'élaboration du plan financier gl
 des comptes;
 c) la rédaction d'avis au Conseil d'Etat sur les affaires ayant une incidence financière;
 d) l'organisation de la comptabilité de l'Etat, les opérations de comptabilité et de trésorerie générale.
+
 e) l'instauration d'un contrôle interne transversal des flux financiers et de la gestion des ressources humaines. Il lui incombe d'édicter des normes et des procédures de contrôle
 interne et de coordonner les systèmes de contrôle interne mis en place par les différents services de l'Etat, conformément à l'article 2, alinéa 2, de la loi sur la surveillance de la
 gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995.(12)
@@ -433,7 +438,7 @@ Intitulé
 
 D 1 05
 
-L sur la gestion administrative et financière de l’Etat de Genève
+L sur la gestion administrative et financière de l'Etat de Genève
 
 Date d'adoption
 
@@ -475,6 +480,12 @@ Entrée en vigueur
 17.11.2001
 04.08.2005
 
+16.09.2005
+15.12.2005
+
+22.11.2005
+01.01.2006
+
 Modifications :
 1. n.t. : dénomination du département (44/1-2, 71 note, 71 phr. 1)
 2. a. : 72
@@ -494,5 +505,6 @@ n.t. : 1/2, 32/1-2, titre VI
 23/2-3) 23/1;
 n.t. : 1, 1A, 11, 32/1-2, 43/1, 58, 66/1, 67A, 72;
 a. : 15-19, 33
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+14. n.t. : 7/1-4
+15. n. : 35/3;
+n.t. : 35/2, 36, 37, 39, 40, 41, 42
