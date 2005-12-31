@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)"
 short: "GSchV"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20050801-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Gewässerschutzverordnung
 814.201
 
 (GSchV)
-vom 28. Oktober 1998 (Stand am 12. Juli 2005)
+vom 28. Oktober 1998 (Stand am 23. August 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9, 14 Absatz 7, 16, 19 Absatz 1, 27 Absatz 2, 46 Absatz 2,
@@ -723,8 +723,7 @@ von Klärschlamm, die abgegebene Menge, die angegebene Entsorgung und den
 Zeitpunkt der Abgabe Buch führen, diese Angaben während mindestens zehn Jahren
 aufbewahren und der Behörde auf Verlangen zur Verfügung stellen.
 2 Geben sie Klärschlamm als Dünger ab, so gilt Anhang 2.6 ChemRRV11.12
-3 Geben sie Klärschlamm ab, der nach der Verordnung vom 12. November 198613
-über den Verkehr mit Sonderabfällen (VVS) Sonderabfall ist, gilt die VVS.
+3 ...13
 
 9
 10
@@ -744,7 +743,8 @@ SR 814.81
 Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
 in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-SR 814.610
+Aufgehoben durch Anhang 3 Ziff. II 4 der V vom 22. Juni 2005 über den Verkehr mit
+Abfällen, mit Wirkung seit 1. Jan. 2006 (SR 814.610).
 
 Gewässerschutzverordnung
 
@@ -1973,7 +1973,7 @@ a.
 sich in der Gewässersohle keine von blossem Auge sichtbaren Eisensulfidflecken bilden; besondere natürliche Verhältnisse bleiben vorbehalten;
 
 Bereinigt gemäss Anhang 2 Ziff. 4 der Pflanzenschutzmittel-Verordnung vom
-23. Juni 1999 (SR 916.161) und Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung
+23. Juni 1999 (AS 1999 2045) und Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung
 und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des
 Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
@@ -2367,9 +2367,9 @@ Für Abwasser aus Anlagen mit weniger als 10 000 EW gilt:
 – Abflusskonzentration: 20 mg/l (Membranfilter 0,45 µm)
 Für Abwasser aus Anlagen ab 10 000 EW gilt:
 – Abflusskonzentration: 15 mg/l (Membranfilter 0,45 µm)
-Für Abwasser aus Anlagen mit weniger als 10 000 EW gilt:
-Biochemischer Sauer– Abflusskonzentration: 20 mg/l O2
+Biochemischer SauerFür Abwasser aus Anlagen mit weniger als 10 000 EW gilt:
 stoffbedarf (BSB5, mit
+– Abflusskonzentration: 20 mg/l O2
 Nitrifikationshemmung) und
 – Reinigungseffekt, bezogen auf Rohabwasser: 90 %
 Für Abwasser aus Anlagen ab 10 000 EW gilt:
@@ -2383,8 +2383,8 @@ Kohlenstoff (DOC)
 und
 – Reinigungseffekt: 85 %, ausgedrückt in
 mg DOC im gereinigten Abwasser
-)
 100 • (1 –
+)
 mg Totaler organischer Kohlenstoff
 im Rohabwasser
 Ist der Wert nicht eingehalten, bewertet die Behörde die
@@ -2492,23 +2492,25 @@ Im ersten Jahr nach der Inbetriebnahme
 oder einer Erweiterung der Anlage mindestens zwölf Proben. In den nachfolgenden
 Jahren mindestens vier Proben, wenn das
 Abwasser im ersten Jahr die Anforderungen
-eingehalten hat; wird ein Wert überschritten, sind im folgenden Jahr wieder
-mindestens zwölf Proben zu untersuchen.
+
 35
 
 814.201
+
 c.
 d.
 
 Schutz des ökologischen Gleichgewichts
 
+eingehalten hat; wird ein Wert überschritten, sind im folgenden Jahr wieder
+mindestens zwölf Proben zu untersuchen.
+Mindestens zwölf Proben pro Jahr.
+Mindestens 24 Proben pro Jahr.
+
 Anlagen ab 10 000 EW
 Anlagen ab 50 000 EW
 
 42
-
-Mindestens zwölf Proben pro Jahr.
-Mindestens 24 Proben pro Jahr.
 
 Zulässige Abweichungen
 
@@ -3025,21 +3027,28 @@ Silber (Ag):
 – 0,1 mg/l Ag im Tagesmittel
 Zinn (Sn):
 – 2 mg/l Sn im Tagesmittel
+
+41
+
+814.201
+
+Nr.
+
+Schutz des ökologischen Gleichgewichts
+
+Branche/Prozess
+
+Parameter/Anforderungen an die Einleitung in Gewässer und in die
+öffentliche Kanalisation
 1
+
+34
 
 Für Betriebe der Oberflächenbehandlung, die kleine
 Metallfrachten ableiten (weniger als 200 g der Summe
 Gesamtchrom, Blei, Kupfer, Nickel und Zink pro Tag),
 kann die Behörde höchstens 2 mg/l im Monatsmittel
 zulassen.
-
-41
-
-814.201
-
-34
-
-Schutz des ökologischen Gleichgewichts
 
 Chemische Industrie
 
@@ -3098,14 +3107,6 @@ Chemischer Sauerstoffbedarf
 – je nach Papiertyp: 2,5–5 Kilogramm CSB pro Tonne Produktion an Papier oder Karton im
 Tagesmittel oder 1,5–2,5 Kilogramm DOC pro Tonne Produktion an Papier oder Karton
 im Tagesmittel
-Biochemischer Sauerstoffbedarf
-(BSB5):
-– je nach Papiertyp: 0,5–1 Kilogramm pro Tonne Produktion
-an Papier oder Karton im
-Tagesmittel; in begründeten
-Fällen kann die Behörde an
-Stelle der vorgenannten Anforderung einen Wert von 25 mg/l
-BSB5 im Tagesmittel zulassen.
 
 42
 
@@ -3117,6 +3118,14 @@ an die Einleitung in die
 
 Gewässerschutzverordnung
 
+Biochemischer Sauerstoffbedarf
+(BSB5):
+– je nach Papiertyp: 0,5–1 Kilogramm pro Tonne Produktion
+an Papier oder Karton im
+Tagesmittel; in begründeten
+Fällen kann die Behörde an
+Stelle der vorgenannten Anforderung einen Wert von 25 mg/l
+BSB5 im Tagesmittel zulassen.
 Nr.
 
 Branche/Prozess
@@ -3156,7 +3165,13 @@ lufttrockenem Zellstoff im Monatsmittel
 Molekulares Chlorverhältnis:
 – weniger als 0,05 bis 0,1, je nach Zellstoffsorte
 
+43
+
+814.201
+
 36
+
+Schutz des ökologischen Gleichgewichts
 
 Versorgungs- und Entsorgungsbetriebe
 
@@ -3207,21 +3222,6 @@ Nickel (Ni):
 Zink (Zn):
 – 0,1 mg/l Zn1
 
-43
-
-814.201
-
-Nr.
-
-Schutz des ökologischen Gleichgewichts
-
-Branche/Prozess
-
-Kolonne 1: Anforderungen an die Kolonne 2: Anforderungen
-Einleitung in Gewässer
-an die Einleitung in die öffentliche
-Kanalisation
-
 Quecksilber (Hg):
 – 0,001 mg/l Hg1
 Gelöster organischer
@@ -3265,22 +3265,37 @@ derungen im Einzelfall fest.
 Entsilberung von
 Bleichfixierbädern
 
-1
-
-Richtwert für die Festlegung der Anforderungen an die Einleitung durch die Behörde
-auf Grund der Verhältnisse im Einzelfall.
-
-37
+44
 
 Silber (Ag) und BleichSilber (Ag) und Bleichmittelkomponenten:
 mittelkomponenten:
-Die Behörde legt die Anfor- – 5 mg/l Ag
-derungen im Einzelfall fest. Biologisch schwer abbaubare Bleichmittelkomponenten (insbesondere
+Die Behörde legt die Anforderungen im Einzelfall fest. – 5 mg/l Ag
+Biologisch schwer abbaubare Bleichmittelkomponenten (insbesondere
 Fe-EDTA-Komplex und
 EDTA-Überschuss):
+
+814.201
+
+Gewässerschutzverordnung
+
+Nr.
+
+Branche/Prozess
+
+Kolonne 1: Anforderungen an die Kolonne 2: Anforderungen
+Einleitung in Gewässer
+an die Einleitung in die öffentliche
+Kanalisation
+
 – Die Behörde legt die
 Anforderungen im
 Einzelfall fest.
+1
+
+37
+
+Richtwert für die Festlegung der Anforderungen an die Einleitung durch die Behörde
+auf Grund der Verhältnisse im Einzelfall.
 
 Weitere Branchen
 
@@ -3290,6 +3305,10 @@ Branche/Prozess
 
 Kolonne 1: Anforderungen
 an die Einleitung in Gewässer
+
+Kolonne 2: Anforderungen
+an die Einleitung in die öffentliche
+Kanalisation
 
 1
 
@@ -3309,62 +3328,44 @@ einem Fixierbadverbrauch
 Herstellung von quecksil- Quecksilber (Hg):
 berhaltigen Primärbatterien – 0,05 mg/l Hg im Monatsmittel
 – 0,1 mg/l Hg im Tagesmittel
-
-44
-
-Kolonne 2: Anforderungen
-an die Einleitung in die öffentliche
-Kanalisation
-
-814.201
-
-Gewässerschutzverordnung
-
-Nr.
-
-Branche/Prozess
-
-Kolonne 1: Anforderungen
-an die Einleitung in Gewässer
-
-Kolonne 2: Anforderungen
-an die Einleitung in die öffentliche
-Kanalisation
-
 – 0,03 g/kg Hg pro Kilogramm verwendetes Quecksilber
 im Monatsmittel
 – 0,06 g/kg Hg pro Kilogramm verwendetes Quecksilber
 im Tagesmittel
+
 3
 
 Herstellung von anderen
 Primärbatterien und von
 Sekundärbatterien
 
-Cadmium (Cd):
-– 0,2 mg/l Cd im Monatsmittel
-– 0,4 mg/l Cd im Tagesmittel
-
 4
 
 Prozesse, bei denen gezielt –
 mit pathogenen Mikroorganismen umgegangen wird
 
-5
-
-Zahnarztpraxen und Zahnkliniken
-
 Pathogene
 Mikroorganismen:
 Inaktivierung
 
+5
+
+Zahnarztpraxen und Zahnkliniken
+
 Amalgam:
-Amalgam:
-Die Behörde legt die Anfor- Behandlungseinheiten, an
-derungen im Einzelfall fest. welchen Amalgam verarbeitet wird, sind mit einem
+Behandlungseinheiten, an
+welchen Amalgam verarbeitet wird, sind mit einem
 Amalgamabscheider mit
 einem Wirkungsgrad von
 mindestens 95 % auszurüsten.
+
+Cadmium (Cd):
+– 0,2 mg/l Cd im Monatsmittel
+– 0,4 mg/l Cd im Tagesmittel
+
+Amalgam:
+Die Behörde legt die
+Anforderungen im Einzelfall fest.
 
 45
 
@@ -3628,7 +3629,7 @@ Aufwand bestimmt werden, umfasst der Zuströmbereich Zu das gesamte Einzugsgebie
 32
 
 Bereinigt gemäss Anhang 2 Ziff. 4 der Pflanzenschutzmittel-Verordnung vom
-23. Juni 1999 (SR 916.161) und Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung
+23. Juni 1999 (AS 1999 2045) und Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung
 und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des
 Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
@@ -3958,10 +3959,9 @@ bekannt, so gelten für die entsprechenden Flächen die Anforderungen nach Ziffe
 
 54
 
-814.201
-
 Gewässerschutzverordnung
 
+814.201
 Anhang 5
 (Art. 62)
 
@@ -3996,7 +3996,6 @@ Art. 2 Abs. 3 letzter Teilsatz
 ...
 Art. 21 Abs. 1 Bst. c Einleitung und Pos. «Meldestelle»
 ...
-
 36
 37
 38
@@ -4010,7 +4009,11 @@ Art. 21 Abs. 1 Bst. c Einleitung und Pos. «Meldestelle»
 [AS 1981 1738]
 [AS 1972 1708]
 SR 721.100.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 814.013. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+[AS 1986 1254, 1988 911, 1989 270 2420, 1991 169 Art. 47 Ziff. 2 1981, 1992 1749,
+1994 678, 1995 1491 Art. 440 Ziff. 2 4425 Anhang 1 Ziff. II 14 5505, 1997 697 Ziff. II 1,
+1998 2009 2863 Anhang 5 Ziff. 3, 1999 39 1362 2045 Anhang 2 Ziff. 3,
+2000 703 Ziff. II 9 1949 Art. 22 Abs. 2, 2001 522 Anhang Ziff. 2 1758 3294 Ziff. II 6,
+2003 940 Ziff. I, II 1345 5421 Ziff. II 2, 2004 3209 4037 Ziff I 7. AS 2005 2695 Ziff. I 1]
 
 55
 
