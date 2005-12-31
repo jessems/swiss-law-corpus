@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/760"
 title: "Verordnung vom 5. Dezember 2003 über die Warnung, Alarmierung und Verbreitung von Verhaltensanweisungen an die Bevölkerung (Alarmierungsverordnung, AV)"
 short: "AV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/760/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-760-20040101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/760/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-760-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,8 +20,8 @@ von Verhaltensanweisungen an die Bevölkerung
 vom 5. Dezember 2003 (Stand am 30. Dezember 2003)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021 über den
-Bevölkerungsschutz und den Zivilschutz (BZG),
+gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021
+über den Bevölkerungsschutz und den Zivilschutz (BZG),
 verordnet:
 
 1. Abschnitt: Gegenstand
@@ -364,6 +364,7 @@ entgegenzunehmen und diese an die zuständigen Stellen weiterzuleiten.
 
 Fernsteuerung gesamthaft und in der Zone 2 sektorweise zentral ausgelöst werden
 können.
+
 5
 
 520.12
@@ -525,14 +526,16 @@ Inkrafttreten
 
 in Kraft.
 2 Artikel 16 Absatz 4 tritt am 1. Januar 2006 in Kraft.
-3 Artikel 15 Absatz 1 und Artikel 24 der Notfallschutzverordnung werden auf den
+3 Artikel 15 Absatz 1 und Artikel 24 der Notfallschutzverordnung vom 28. Novem-
 
-1. Januar 2006 aufgehoben.
+ber 19839 werden auf den 1. Januar 2006 aufgehoben.
+
+8
+9
 
 8
 
-8
-
+SR 732.33
 SR 732.33
 
 Alarmierungsverordnung

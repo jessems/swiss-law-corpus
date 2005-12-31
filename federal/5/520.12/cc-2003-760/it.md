@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/760"
 title: "Ordinanza del 5 dicembre 2003 concernente il preallarme, l'allarme e la diffusione di istruzioni di comportamento presso la popolazione (Ordinanza sull'allarme, OAll)"
 short: "OAll"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/760/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-760-20040101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/760/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-760-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -90,9 +90,7 @@ Art. 3
 Preallarme
 
 Il preallarme è un annuncio trasmesso con sufficiente anticipo agli organi federali,
-cantonali e comunali competenti per avvisarli di possibili pericoli o minacce.
-Permette di realizzare la prontezza d’intervento degli organi federali, cantonali e
-comunali prima che venga dato l’allarme vero e proprio.
+cantonali e comunali competenti per avvisarli di possibili pericoli o minacce. Permette di realizzare la prontezza d’intervento degli organi federali, cantonali e comunali prima che venga dato l’allarme vero e proprio.
 Art. 4
 
 Prontezza d’allarme
@@ -166,8 +164,8 @@ in casi urgenti, autonomamente, la CENAL incarica:
 
 a.
 
-i Comuni di diffondere il segnale d’allarme generale per mezzo di sirene
-fisse e mobili nonché di dare l’allarme tramite telefono agli occupanti di edifici isolati;
+i Comuni di diffondere il segnale d’allarme generale per mezzo di sirene fisse e mobili nonché di dare l’allarme tramite telefono agli occupanti di edifici
+isolati;
 
 b.
 
@@ -519,14 +517,17 @@ Entrata in vigore
 
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1°gennaio 2004.
 2 L’articolo 16 capoverso 4 entra in vigore il 1°gennaio 2006.
-3 L’articolo 15 capoverso 1 e l’articolo 24 dell’ordinanza sulla protezione d’emer-
+3 L’articolo 15 capoverso 1 e l’articolo 24 dell’ordinanza del 28 novembre 19839
 
-genza in prossimità degli impianti nucleari sono abrogati il 1°gennaio 2006.
+sulla protezione d’emergenza in prossimità degli impianti nucleari sono abrogati il
+1°gennaio 2006.
+
+8
+9
 
 8
 
-8
-
+RS 732.33
 RS 732.33
 
 Ordinanza sull’allarme

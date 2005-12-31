@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/760"
 title: "Ordonnance du 5 décembre 2003 sur l'alerte, la transmission de l'alarme à la population et la diffusion de consignes de comportement (Ordonnance sur l'alarme, OAL)"
 short: "OAL"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/760/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-760-20040101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/760/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-760-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -134,7 +134,8 @@ Ordre d’alarme et de diffusion des consignes de comportement
 
 1 Une fois la préparation de l’alarme effectuée, la population peut être avertie au
 
-moyen de sirènes fixes et de sirènes mobiles ou par téléphone et recevoir, par la radio ou d’autres médias, les consignes sur le comportement qu’elle doit adopter.
+moyen de sirènes fixes et de sirènes mobiles ou par téléphone et recevoir, par la
+radio ou d’autres médias, les consignes sur le comportement qu’elle doit adopter.
 2 L’alarme et la diffusion des consignes de comportement sont ordonnées:
 
 a.
@@ -360,16 +361,15 @@ Cantons
 1 Les cantons sont chargés de la planification et de la mise à disposition des systè-
 
 mes techniques destinés à alerter les autorités et à transmettre l’alarme à la population conformément aux instructions de la Confédération.
+2 Ils définissent les mesures à prendre pour que l’alerte et l’alarme soient transmises
 
+à temps aux autorités comme à la population.
 5
 
 520.12
 
 Protection de la population et protection civile
 
-2 Ils définissent les mesures à prendre pour que l’alerte et l’alarme soient transmises
-
-à temps aux autorités comme à la population.
 3 Ils doivent veiller à pouvoir recevoir des annonces et des mandats et les transmettre
 
 en tout temps aux organes compétents.
@@ -454,7 +454,8 @@ Prise en charge des frais
 Art. 20
 1 La Confédération prend en charge les frais de projet, d’acquisition du matériel,
 
-d’installation et de remplacement des systèmes de transmission de l’alarme à la population.
+d’installation et de remplacement des systèmes de transmission de l’alarme à la
+population.
 2 Les
 
 cantons et les communes prennent en charge les frais d’exploitation et
@@ -538,14 +539,17 @@ Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er janvier 2004, sous réserve de l’al. 2.
 2 L’art. 16, al. 4, entre en vigueur le 1er janvier 2006.
-3 L’art. 15, al. 1, et l’art. 24 de l’ordonnance sur la protection en cas d’urgence au
+3 L’art. 15, al. 1, et l’art. 24 de l’ordonnance du 28 novembre 1983 sur la protection
 
-voisinage des installations nucléaires sont abrogés avec effet le 1er janvier 2006.
+en cas d’urgence au voisinage des installations nucléaires9 sont abrogés avec effet le
+1er janvier 2006.
+
+8
+9
 
 8
 
-8
-
+RS 732.33
 RS 732.33
 
 Ordonnance sur l'alarme
