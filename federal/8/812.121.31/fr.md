@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/211_211_211"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 8 novembre 1996 sur les précurseurs et autres produits chimiques utilisés pour la fabrication de stupéfiants et de substances psychotropes (Ordonnance de Swissmedic sur les précurseurs, OPrec-Swissmedic)"
 short: "OPrec-Swissmedic"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/211_211_211/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-211_211_211-20020101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/211_211_211/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-211_211_211-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,11 @@ des produits thérapeutiques sur les précurseurs
 et autres produits chimiques utilisés pour la fabrication
 de stupéfiants et de substances psychotropes
 (Ordonnance de Swissmedic sur les précurseurs, O Prec-Swissmedic)1
-du 8 novembre 1996 (Etat le 18 décembre 2001)
+du 8 novembre 1996 (Etat le 1er novembre 2005)
 
-L’Institut suisse des produits thérapeutiques (institut), 2
+L’Institut suisse des produits thérapeutiques (institut),2
 vu l’art. 4 de l’ordonnance du 29 mai 19963 sur les précurseurs (OPrec),4
 arrête:
-
 Art. 1
 
 Précurseurs
@@ -41,13 +40,6 @@ Autres produits chimiques
 
 Sont d’autres produits chimiques au sens de l’art. 3, al. 1, LStup7, et de l’art. 4,
 let. b, de l’OPrec, les substances qui figurent à l’appendice 2.
-Art. 38
-
-Pays cibles
-
-1 L’appendice 3 dresse la liste des pays cibles au sens de l’art. 3 OPrec et désigne
-
-pour les autres produits chimiques les pays cibles pour lesquels l’exportation requiert une autorisation selon l’art. 23 OPrec.
 
 RO 1997 211
 1
@@ -68,19 +60,21 @@ Nouvelle teneur selon le ch. I de l’O de l’OFSP du 15 nov. 2001, en vigueur 
 31 déc. 2001 (RO 2001 3160).
 7
 RS 812.121
-8
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 15 nov. 2001, en vigueur depuis le
-31 déc. 2001 (RO 2001 3160).
 
 1
 
 812.121.31
+Art. 38
 
 Substances thérapeutiques
 
-2 Les pays cibles pour lesquels une autorisation unique est requise lors de
-l’exportation d’autres produits chimiques sont munis d’un astérisque dans l’annexe
-3.
+Pays cibles
+
+1 L’appendice 3 dresse la liste des pays cibles au sens de l’art. 3 OPrec et désigne
+
+pour les autres produits chimiques les pays cibles pour lesquels l’exportation
+requiert une autorisation selon l’art. 23 OPrec.
+2 ...9
 
 Art. 4
 
@@ -88,13 +82,20 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 1997.
 
+8
+9
+
 2
 
-Ordonnance de Swissmedic sur les précurseurs
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 15 nov. 2001, en vigueur depuis le
+31 déc. 2001 (RO 2001 3160).
+Abrogé par le ch. I de l’O de l’institut du 22 sept. 2005, avec effet au 1er janv. 2006
+(RO 2005 4839).
+
+Précurseurs - O de l’OFSP
 
 812.121.31
-
-Appendice 19
+Appendice 110
 (art. 1)
 
 Précurseurs
@@ -116,7 +117,7 @@ pseudoéphédrine
 safrole
 sassafras, sous forme d’huile
 
-9
+10
 
 Mis à jour selon le ch. II de l’O de l’OFSP du 15 nov. 2001, en vigueur depuis le
 31 déc. 2001 (RO 2001 3160).
@@ -144,188 +145,82 @@ toluène
 
 812.121.31
 
-Ordonnance de Swissmedic sur les précurseurs
+Précurseurs - O de l’OFSP
 
-Appendice 310
+Appendice 311
 (art. 3)
 
 Pays cibles
-(* désigne les pays cibles pour lesquels une autorisation unique est requise selon
-l’art. 23 OPrec)
-acétone
+Substances: acétone, diéthyléther, méthyléthylcétone et toluène
+Les pays cibles sont:
+Antigua et Barbuda
+Arabie Saoudite
 Argentine
-Bolivie*
+Bénin
+Bolivie
 Brésil
-Chili*
-Colombie*
+Chili
+Colombie
 Costa Rica
-Emirats arabes unis*
-Equateur*
-Guatemala
-Honduras
-Hong Kong
-Iran
-Liban
+Egypte
+Emirats arabes unis
+Equateur
+Ethiopie
 
-Mexique*
-Myanmar
+Guatemala
+Haïti
+Honduras
+Iles Caïmans
+Inde
+Jordanie
+Kazakhastan
+Liban
+Madagascar
+Malaisie
+Nigéria
+Pakistan
 Panama
+
 Paraguay
-Pérou*
+Pérou
+Philippines
+République Dominicaine
+République de Moldavie
+République de Tanzanie
+Roumanie
+Russie
 Salvador
-Singapour
-Syrie
-Thaïlande
-Turquie*
+Tadjikistan
+Turquie
 Uruguay
 Venezuela
 
-acide chlorhydrique
-Argentine
-Bolivie*
-Brésil
-Chili*
-Colombie*
-Costa Rica
-Equateur*
-Guatemala
-Emirats arabes unis*
-Honduras
-Hong Kong
-Iran
+Substances: acide chlorhydrique et acide sulfurique
+Les pays cibles sont:
+Bolivie
+Chili
+Colombie
 
-10
+Equateur
+Mexique
+Pérou
 
-Liban
-Myanmar
-Panama
-Paraguay
-Pérou*
-Salvador
-Singapour
-Syrie
-Thaïlande
-Turquie*
-Uruguay
-Venezuela*
+Turquie
+Venezuela
 
-Nouvelle teneur selon le ch. II de l’O de l’OFSP du 15 nov. 2001, en vigueur depuis le
-31 déc. 2001 (RO 2001 3160).
+Substances: anhydride acétique et permanganate de potassium
+Les pays cibles sont:
+tous les pays
+
+11
+
+Nouvelle teneur selon le ch. II de l’O de l’institut du 22 sept. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2006 4839).
 
 5
 
 812.121.31
 
-Substances thérapeutiques
-
-acide sulfurique
-Argentine
-Bolivie*
-Brésil
-Chili*
-Colombie*
-Costa Rica
-Emirats arabes unis*
-Equateur*
-Guatemala
-Honduras
-
-Hong Kong
-Panama
-Paraguay
-Pérou*
-Salvador
-Syrie
-Thaïlande
-Uruguay
-Venezuela*
-
-anhydride acétique
-tous
-diéthyléther
-Argentine
-Bolivie*
-Brésil
-Chili*
-Colombie*
-Costa Rica
-Emirats arabes unis*
-Equateur*
-Guatemala
-Honduras
-Hong Kong
-Iran
-Liban
-
-Mexique*
-Myanmar
-Panama
-Paraguay
-Pérou*
-Salvador
-Singapour
-Syrie
-Thaïlande
-Turquie*
-Uruguay
-Venezuela
-
-méthyléthylcétone
-Argentine
-Bolivie*
-Brésil
-Chili*
-Colombie*
-Costa Rica
-Emirats arabes unis*
-Equateur*
-Guatemala
-Honduras
-permanganate de potassium
-tous
-
 6
-
-Hong Kong
-Panama
-Paraguay
-Pérou*
-Salvador
-Syrie
-Thaïlande
-Uruguay
-Venezuela*
-
-812.121.31
-
-Précurseurs - O de l'OFSP
-
-toluène
-Argentine
-Bolivie*
-Brésil
-Chili*
-Colombie*
-Costa Rica
-Emirats arabes unis*
-Equateur*
-Guatemala
-Honduras
-
-Hong Kong
-Panama
-Paraguay
-Pérou*
-Salvador
-Syrie
-Thaïlande
-Uruguay
-Venezuela*
-
-7
-
-812.121.31
-
-8
 
 Substances thérapeutiques
