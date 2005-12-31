@@ -4,8 +4,8 @@ sr: "915.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/721"
 title: "Ordinanza del 26 novembre 2003 concernente la consulenza agricola e in economia domestica rurale (Ordinanza sulla consulenza agricola)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/721/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-721-20040101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/721/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-721-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e in economia domestica rurale
 915.1
 
 (Ordinanza sulla consulenza agricola)
-del 26 novembre 2003 (Stato 22 dicembre 2003)
+del 26 novembre 2003 (Stato 27 giugno 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 138 capoverso 3 e 177 della legge del 29 aprile 19981
@@ -223,8 +223,7 @@ Calcolo
 
 1 L’aiuto finanziario è calcolato in percentuale delle spese computabili per le presta-
 
-zioni riconosciute. Esso non può superare i costi delle prestazioni, decurtati di
-eventuali entrate.
+zioni riconosciute. Esso non può superare i costi delle prestazioni, decurtati di eventuali entrate.
 
 3
 
@@ -259,6 +258,9 @@ motivata l’Ufficio federale può prorogare i termini.
 
 rale può concedere anticipi fino all’80 per cento dell’aiuto finanziario prospettato o
 garantito.
+5 L’aiuto finanziario accordato ai servizi di consulenza dei Cantoni e delle organiz-
+
+zazioni ai sensi dell’articolo 12 è versato l’anno successivo (pagamento posticipato).4
 Art. 10
 
 Revoca della decisione di concessione di un aiuto finanziario
@@ -272,8 +274,7 @@ nonostante diffida, le prescrizioni federali non sono rispettate;
 
 b.
 
-le autorità federali sono state indotte in errore con false indicazioni o
-dissimulazione di fatti.
+le autorità federali sono state indotte in errore con false indicazioni o dissimulazione di fatti.
 
 Art. 11
 
@@ -283,11 +284,14 @@ L’Ufficio federale decide in merito alle domande per l’ottenimento di aiuti 
 
 2
 3
+4
 
 4
 
 RS 613.1
 RS 916.013
+Introdotto dal n. I dell'O del 9 giu. 2006, in vigore dal 1° gen. 2006
+(RU 2006 2497).
 
 Consulenza agricola
 
@@ -298,28 +302,29 @@ Art. 12
 
 Servizi di consulenza
 
-1 Per i servizi di consulenza l’aliquota del contributo espressa in percentuale delle
+1 Per i servizi di consulenza l’aliquota del contributo ammonta al massimo alle
 
-spese computabili ammonta al:
+seguenti percentuali delle spese computabili:
 a.
 
-22–38 per cento per le prestazioni dei servizi di consulenza cantonali nella
-regione di pianura;
+per le prestazioni dei servizi di consulenza cantonali nella regione di pianura: al 22 per cento per i Cantoni finanziariamente più forti, al 38 per cento
+per i Cantoni finanziariamente più deboli;
 
 b.
 
-40–65 per cento per le prestazioni dei servizi di consulenza cantonali nella
-regione di montagna giusta l’ordinanza del 7 dicembre 19984 sulle zone
-agricole;
+per le prestazioni dei servizi di consulenza cantonali nella regione di montagna giusta l’ordinanza del 7 dicembre 19985 sulle zone agricole: al 40 per
+cento per i Cantoni finanziariamente più forti, al 65 per cento per i Cantoni
+finanziariamente più deboli;
 
 c.
 
-23–43 per cento per le prestazioni dei servizi di consulenza cantonali in economia domestica rurale;
+per le prestazioni dei servizi di consulenza cantonali in economia domestica
+rurale: al 23 per cento per i Cantoni finanziariamente più forti, al 43 per cento per i Cantoni finanziariamente più deboli;
 
 d.
 
-43 per cento per le prestazioni dei servizi di consulenza cantonali attivi a
-livello sovraregionale o nazionale.
+per le prestazioni dei servizi di consulenza attivi a livello sovraregionale o
+nazionale: al 43 percento.6
 
 2 Sono computabili gli stipendi e gli onorari delle persone che offrono consulenza,
 
@@ -349,19 +354,31 @@ Formazione e perfezionamento dei consulenti
 
 1 Per la formazione e il perfezionamento dei consulenti l’aliquota di contribuzione
 
-ammonta in percentuale delle spese computabili al:
+ammonta al massimo alle seguenti percentuali delle spese computabili:
 a.
 
-22–38 per cento per i Cantoni;
+5
+6
+
+per i Cantoni: al 22 per cento per i Cantoni finanziariamente più forti, al 38
+per cento per i Cantoni finanziariamente più deboli;
+
+RS 912.1
+Nuovo testo giusta il n. I dell'O del 9 giu. 2006, in vigore dal 1° gen. 2006
+(RU 2006 2497).
+
+5
+
+915.1
+
+Agricoltura
 
 b.
 
-43 per cento per i servizi di consulenza attivi a livello sovraregionale o
-cantonale.
+per i servizi di consulenza attivi a livello sovraregionale o nazionale: al 43
+per cento.7
 
 2 Sono computabili:
-
-4
 
 a.
 
@@ -370,14 +387,6 @@ gli onorari delle persone che impartiscono corsi e tengono conferenze;
 b.
 
 il rimborso delle spese dei partecipanti;
-
-RS 912.1
-
-5
-
-915.1
-
-Agricoltura
 
 c.
 
@@ -396,12 +405,12 @@ Diritto previgente: abrogazione
 Sono abrogate:
 1.
 
-l’ordinanza del 13 dicembre 19935 concernente la formazione professionale
+l’ordinanza del 13 dicembre 19938 concernente la formazione professionale
 agricola;
 
 2.
 
-l’ordinanza del 27 novembre 19896 sulla formazione in economia domestica.
+l’ordinanza del 27 novembre 19899 sulla formazione in economia domestica.
 
 Art. 16
 
@@ -409,10 +418,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-5
-6
+7
+8
+9
 
 6
 
+Nuovo testo giusta il n. I dell'O del 9 giu. 2006, in vigore dal 1° gen. 2006
+(RU 2006 2497).
 [RU 1994 38, 1995 5519, 1999 303 n. I 11]
 [RU 1989 2425, 1998 1822 art. 28]

@@ -4,8 +4,8 @@ sr: "915.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/721"
 title: "Verordnung vom 26. November 2003 über die landwirtschaftliche und die bäuerlich-hauswirtschaftliche Beratung (Landwirtschaftsberatungsverordnung)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/721/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-721-20040101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/721/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-721-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ und die bäuerlich-hauswirtschaftliche Beratung
 915.1
 
 (Landwirtschaftsberatungsverordnung)
-vom 26. November 2003 (Stand am 22. Dezember 2003)
+vom 26. November 2003 (Stand am 27. Juni 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 138 Absatz 3 und 177 des Landwirtschaftsgesetzes
@@ -271,6 +271,9 @@ Bundesamt kann auf begründetes Gesuch hin die Fristen verlängern.
 4 Das Bundesamt kann bei nachgewiesenem Bedarf und je nach verfügbarem Kredit
 
 Vorschüsse bis zu 80 Prozent der voraussichtlichen oder der zugesicherten Finanzhilfe gewähren.
+5 Die Finanzhilfe für die Beratungsdienste der Kantone und Organisationen nach
+Artikel 12 wird jeweils im Folgejahr entrichtet (Nachschüssigkeit).4
+
 Art. 10
 
 Widerruf der Finanzhilfevergütung und Rückforderung
@@ -292,14 +295,16 @@ Art. 11
 Zuständigkeit
 
 Das Bundesamt entscheidet über die Gesuche um Finanzhilfen.
-
 2
 3
+4
 
 4
 
 SR 613.1
 SR 916.013
+Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2006
+(AS 2006 2497).
 
 Landwirtschaftsberatungsverordnung
 
@@ -310,27 +315,26 @@ Art. 12
 
 Beratungsdienste
 
-1 Für
+1 Für Beratungsdienste beläuft sich der Beitragssatz höchstens auf folgende Prozent-
 
-Beratungsdienste beträgt der Beitragssatz in Prozenten der anrechenbaren
-Kosten:
+sätze der anrechenbaren Kosten:
 a.
 
-für Leistungen der kantonalen Beratungsdienste im Talgebiet: 22–38 Prozent;
+für Leistungen der kantonalen Beratungsdienste im Talgebiet: 22 Prozent für
+die finanzstärksten, 38 Prozent für die finanzschwächsten Kantone;
 
 b.
 
 für Leistungen der kantonalen Beratungsdienste im Berggebiet nach der
-Landwirtschaftlichen Zonen-Verordnung vom 7. Dezember 19984: 40–65
-Prozent;
+Landwirtschaftlichen Zonen-Verordnung vom 7. Dezember 19985: 40 Prozent für die finanzstärksten, 65 Prozent für die finanzschwächsten Kantone;
 
 c.
 
-für Leistungen der kantonalen Beratungsdienste für die bäuerliche Hauswirtschaft: 23–43 Prozent;
+für Leistungen der kantonalen Beratungsdienste für die bäuerliche Hauswirtschaft: 23 Prozent für die finanzstärksten, 43 Prozent für die finanzschwächsten Kantone;
 
 d.
 
-für Leistungen der überregional oder gesamtschweizerisch tätigen Beratungsdienste: 43 Prozent.
+für Leistungen der überregional oder gesamtschweizerisch tätigen Beratungsdienste: 43 Prozent.6
 
 2 Anrechenbar sind Besoldungen und Honorare von Personen, die beraten, Kurse
 
@@ -359,20 +363,31 @@ Art. 14
 
 Aus- und Weiterbildung der Berater und Beraterinnen
 
-1 Für die Aus- und Weiterbildung der Berater und Beraterinnen beträgt der Beitrags-
+1 Für die Aus- und Weiterbildung der Berater und Beraterinnen beläuft sich der
 
-satz in Prozenten der anrechenbaren Kosten:
+Beitragssatz höchstens auf folgende Prozentsätze der anrechenbaren Kosten:
 a.
 
-für Kantone: 22–38 Prozent;
+5
+6
+
+für Kantone: 22 Prozent für die finanzstärksten, 38 Prozent für die finanzschwächsten Kantone;
+
+SR 912.1
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2006
+(AS 2006 2497).
+
+5
+
+915.1
+
+Landwirtschaft
 
 b.
 
-für überregional oder gesamtschweizerisch tätige Beratungsdienste: 43 Prozent.
+für überregional oder gesamtschweizerisch tätige Beratungsdienste: 43 Prozent.7
 
 2 Anrechenbar sind:
-
-4
 
 a.
 
@@ -381,14 +396,6 @@ Honorare für Personen, die Kurse leiten und Referate halten;
 b.
 
 Ersatz von Auslagen der Teilnehmer und Teilnehmerinnen;
-
-SR 912.1
-
-5
-
-915.1
-
-Landwirtschaft
 
 c.
 
@@ -407,11 +414,11 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 13. Dezember 19935 über die landwirtschaftliche Berufsbildung;
+Verordnung vom 13. Dezember 19938 über die landwirtschaftliche Berufsbildung;
 
 2.
 
-Verordnung vom 27. November 19896 über die hauswirtschaftliche Ausbildung.
+Verordnung vom 27. November 19899 über die hauswirtschaftliche Ausbildung.
 
 Art. 16
 
@@ -419,10 +426,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-5
-6
+7
+8
+9
 
 6
 
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2006
+(AS 2006 2497).
 [AS 1994 38, 1995 5519, 1999 303 Ziff. I 11]
 [AS 1989 2425, 1998 1822 Art. 28]
