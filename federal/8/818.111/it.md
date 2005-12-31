@@ -4,8 +4,8 @@ sr: "818.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2296_2296_2296"
 title: "Decreto federale del 22 marzo 1996 concernente il controllo degli espianti"
 lang: "it"
-version: "2002-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2296_2296_2296/20021018/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2296_2296_2296-20021018-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2296_2296_2296/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2296_2296_2296-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente il controllo degli espianti1
 
 818.111
 
-del 22 marzo 1996 (Stato 29 ottobre 2002)
+del 22 marzo 1996 (Stato 25 ottobre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2 e 69 della Costituzione federale2;3
@@ -51,8 +51,8 @@ eccettuato il trapianto su pazienti.
 
 RU 1996 2296
 1
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in
-vigore dal 1° gen. 2002 (RS 812.21).
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
+in vigore dal 1° gen. 2002 (RS 812.21).
 2
 [CS 1 3]. A queste disposizioni corrispondono gli art. 95 e 118 della Cost. del
 18 apr. 1999 (RS 101).
@@ -62,25 +62,25 @@ Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° lug. 2
 4
 FF 1995 II 821
 5
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in
-vigore dal 1° gen. 2002 (RS 812.21).
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
+in vigore dal 1° gen. 2002 (RS 812.21).
 6
 Abrogato dal n. 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici (RS 812.21).
 7
-Nuovo testo giusta il II n. 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in
-vigore dal 1° gen. 2002 (RS 812.21).
+Nuovo testo giusta il II n. 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
+in vigore dal 1° gen. 2002 (RS 812.21).
 
 1
 
 818.111
-
 Art. 3a8
 
 Lotta contro le malattie
 
 Disposizioni speciali applicabili alle cellule staminali
 
-Per il trattamento con cellule staminali sono applicabili per analogia, oltre alle disposizioni del presente decreto, gli articoli 37, 39 capoversi 1, 2, 4 e 5 nonché 40
+Per il trattamento con cellule staminali sono applicabili per analogia, oltre alle
+disposizioni del presente decreto, gli articoli 37, 39 capoversi 1, 2, 4 e 5 nonché 40
 della legge del 15 dicembre 20009 sugli agenti terapeutici.
 Art. 410
 
@@ -90,7 +90,7 @@ Chi tratta espianti deve prendere tutte le misure necessarie secondo lo stato de
 scienza, affinché la salute delle persone, in particolare di quelle che donano o ricevono espianti, non sia messa in pericolo.
 
 Capitolo 2:11 ...
-Art. 5–16
+Art. 5 a 16
 
 Capitolo 3: Trattamento degli espianti
 Art. 17
@@ -117,9 +117,9 @@ Obbligo di notifica e di autorizzazione per espianti umani
 1 Chiunque preleva, conserva, mette in commercio o trapianta espianti umani deve
 
 informarne il servizio federale competente.
-2 Chiunque importa o esporta espianti umani o, dalla Svizzera, li mette in commer-
+2 Chiunque importa o esporta espianti umani o, dalla Svizzera, li mette in commercio
 
-cio all’estero, necessita di un’autorizzazione d’esercizio del servizio federale competente.
+all’estero, necessita di un’autorizzazione d’esercizio del servizio federale competente.
 
 8
 9
@@ -129,8 +129,8 @@ cio all’estero, necessita di un’autorizzazione d’esercizio del servizio fe
 
 2
 
-Introdotto dal n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in vigore
-dal 1° gen. 2002 (RS 812.21).
+Introdotto dal n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in vigore dal
+1° gen. 2002 (RS 812.21).
 RS 812.21
 Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
 in vigore dal 1° gen. 2002 (RS 812.21).
@@ -149,9 +149,10 @@ Espianti animali
 1 Il trapianto sull’essere umano di espianti animali necessita di un’autorizzazione del
 
 servizio federale competente.
-2 Gli espianti animali possono essere trapiantati sull’essere umano nell’ambito di
-una sperimentazione clinica se, con un’elevata probabilità, si può escludere un rischio d’infezione per la popolazione e se v’è d’attendersi un’utilità terapeutica del
-trattamento.
+2 Gli espianti animali possono essere trapiantati sull’essere umano nell’ambito di una
+
+sperimentazione clinica se, con un’elevata probabilità, si può escludere un rischio
+d’infezione per la popolazione e se v’è d’attendersi un’utilità terapeutica del trattamento.
 3 Gli espianti animali possono essere trapiantati sull’essere umano nell’ambito di un
 
 trattamento standard se, secondo lo stato della scienza e della tecnica, si può escludere un rischio d’infezione per la popolazione e se l’utilità terapeutica del trattamento è dimostrata sulla base di sperimentazioni cliniche.
@@ -190,19 +191,14 @@ notifica (art. 18) e all’esame obbligatorio (art. 19).
 3 Il Consiglio federale disciplina gli obblighi del titolare dell’autorizzazione per il
 
 trapianto sull’essere umano di espianti animali. Stabilisce segnatamente:
+a.
 
 13
 14
 15
 
-a.
-
 l’obbligo di effettuare controlli medici costanti del ricevente di un espianto
 animale;
-
-b.
-
-l’obbligo di informare immediatamente le autorità competenti qualora accerti fatti rilevanti per la protezione della salute;
 
 Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° lug. 2001
 (RU 2001 1505 1507; FF 1998 2887).
@@ -216,6 +212,10 @@ Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° lug. 2
 818.111
 
 Lotta contro le malattie
+
+b.
+
+l’obbligo di informare immediatamente le autorità competenti qualora accerti fatti rilevanti per la protezione della salute;
 
 c.
 
@@ -247,8 +247,8 @@ Organi d’esecuzione
 relative ordinanze sono rispettate.
 2 A tal fine dispone di un ispettorato.19
 3 Può far capo ai Cantoni o a terzi per eseguire controlli oppure conferir loro tale
-
 mandato.
+
 Art. 22
 
 Ispezione e prelievo di campioni
@@ -257,8 +257,6 @@ Ispezione e prelievo di campioni
 
 bricazione, il sistema di garanzia della qualità nonché i locali, le installazioni e i veicoli.20 Di regola i controlli avvengono per prove saltuarie.
 2 Gli organi d’esecuzione possono prelevare campioni gratuitamente. Possono incaricare gli organi doganali di procedere a prelievi di campioni.
-3 Nell’ambito dei loro compiti gli organi d’esecuzione possono accedere a fondi,
-aziende, locali e veicoli.
 
 16
 17
@@ -269,22 +267,26 @@ aziende, locali e veicoli.
 
 4
 
-Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 18 ott. 2002 (RU 2002 3335
-3336; FF 2002 3899, 4936).
-Originario cpv. 3. Introdotto dal n. I della LF dell’8 ott. 1999 (RU 2001 1505 1507; FF
-1998 2887). Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in vigore dal 1° gen. 2002 (RS 812.21).
+Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 18 ott. 2002
+(RU 2002 3335 3336; FF 2002 3899, 4936).
+Originario cpv. 3. Introdotto dal n. I della LF dell’8 ott. 1999 (RU 2001 1505 1507;
+FF 1998 2887). Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti
+terapeutici, in vigore dal 1° gen. 2002 (RS 812.21).
 Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° lug. 2001
 (RU 2001 1505 1507; FF 1998 2887).
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in
-vigore dal 1° gen. 2002 (RS 812.21).
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in
-vigore dal 1° gen. 2002 (RS 812.21).
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
+in vigore dal 1° gen. 2002 (RS 812.21).
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
+in vigore dal 1° gen. 2002 (RS 812.21).
 
 Controllo degli espianti – DF
 
-Art. 2321
-
 818.111
+
+3 Nell’ambito dei loro compiti gli organi d’esecuzione possono accedere a fondi,
+aziende, locali e veicoli.
+
+Art. 2321
 
 Obbligo di prestare aiuto
 
@@ -294,8 +296,9 @@ Art. 2422
 
 Contestazione
 
-Se gli espianti, la procedura di prelievo o quella di fabbricazione, il sistema di garanzia della qualità nonché i locali, le installazioni o i veicoli non corrispondono alle
-prescrizioni del presente decreto, gli organi d’esecuzione li contestano.
+Se gli espianti, la procedura di prelievo o quella di fabbricazione, il sistema di
+garanzia della qualità nonché i locali, le installazioni o i veicoli non corrispondono
+alle prescrizioni del presente decreto, gli organi d’esecuzione li contestano.
 Art. 25
 
 Provvedimenti
@@ -315,13 +318,14 @@ c.
 
 devono essere confiscati ed eliminati a spese degli interessati.
 
-2 Il servizio federale competente può proibire permanentemente o per un determi-
+2 Il servizio federale competente può proibire permanentemente o per un determinato
 
-nato periodo la procedura di prelievo o di fabbricazione, l’uso dei locali, installazioni o veicoli.24
-3 Se le condizioni in un’azienda mettono direttamente in pericolo la salute pubblica
-e la minacciano in misura rilevante, il servizio federale competente può ordinarne la
+periodo la procedura di prelievo o di fabbricazione, l’uso dei locali, installazioni o
+veicoli.24
+3 Se le condizioni in un’azienda mettono direttamente in pericolo la salute pubblica e
+
+la minacciano in misura rilevante, il servizio federale competente può ordinarne la
 chiusura immediata.
-
 Art. 2625
 
 Provvedimenti cautelari
@@ -333,28 +337,26 @@ mento risulta necessario per tutelare la salute.
 3 Ordina la custodia ufficiale degli espianti sequestrati qualora rischi particolari ren-
 
 dano necessario tale provvedimento.
-
 21
 22
 23
 24
 25
 
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in
-vigore dal 1° gen. 2002 (RS 812.21).
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in
-vigore dal 1° gen. 2002 (RS 812.21).
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in
-vigore dal 1° gen. 2002 (RS 812.21).
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in
-vigore dal 1° gen. 2002 (RS 812.21).
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in
-vigore dal 1° gen. 2002 (RS 812.21).
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
+in vigore dal 1° gen. 2002 (RS 812.21).
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
+in vigore dal 1° gen. 2002 (RS 812.21).
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
+in vigore dal 1° gen. 2002 (RS 812.21).
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
+in vigore dal 1° gen. 2002 (RS 812.21).
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
+in vigore dal 1° gen. 2002 (RS 812.21).
 
 5
 
 818.111
-
 Art. 27
 
 Lotta contro le malattie
@@ -405,12 +407,11 @@ federale competente stabilisce i singoli importi.
 
 Sezione 4: Procedura e protezione giuridica
 Art. 31
-La procedura e la protezione giuridica sono rette dalle leggi federali sulla procedura
-amministrativa28 e sull’organizzazione giudiziaria29.
+La procedura e la protezione giuridica sono rette dalle leggi federali del 20 dicembre
+196828 sulla procedura amministrativae e del 16 dicembre 194329 sull’organizzazione giudiziaria.
 26
 27
 28
-29
 
 6
 
@@ -419,7 +420,6 @@ in vigore dal 1° gen. 2002 (RS 812.21).
 Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
 in vigore dal 1° gen. 2002 (RS 812.21).
 RS 172.021
-RS 173.110
 
 Controllo degli espianti – DF
 
@@ -443,9 +443,8 @@ Svizzera all’estero, o trapianta espianti umani ottenuti contro rimunerazione,
 
 è punito con la detenzione o con la multa fino a 200 000 franchi, sempre che non sia
 stato commesso un reato più grave giusta il Codice penale svizzero32.
-2 Se il colpevole ha agito per mestiere o a scopo di lucro, la pena è la detenzione fi-
-
-no a cinque anni e la multa fino a 200 000 franchi.
+2 Se il colpevole ha agito per mestiere o a scopo di lucro, la pena è la detenzione fino
+a cinque anni e la multa fino a 200 000 franchi.
 3 Se il colpevole ha agito per negligenza, la pena è la detenzione fino a sei mesi o la
 
 multa fino a 100 000 franchi.
@@ -474,21 +473,22 @@ punibile dal Consiglio federale, o contravviene ad una decisione a lui intimata 
 
 è punito con l’arresto o con la multa fino a 50 000 franchi.
 2 Il tentativo e la complicità sono punibili.
-3 La contravvenzione e la relativa pena si prescrivono in cinque anni.
 
+29
 30
 31
 32
 33
 34
 
+RS 173.110
 Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
 in vigore dal 1° gen. 2002 (RS 812.21).
 Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
 in vigore dal 1° gen. 2002 (RS 812.21).
 RS 311.0
-Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 18 ott. 2002 (RU 2002
-3335 3336; FF 2002 3899, 4936).
+Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 18 ott. 2002
+(RU 2002 3335 3336; FF 2002 3899, 4936).
 Abrogate dal n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici (RS 812.21).
 
 7
@@ -497,6 +497,7 @@ Abrogate dal n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeuti
 
 Lotta contro le malattie
 
+3 La contravvenzione e la relativa pena si prescrivono in cinque anni.
 4 In casi di esigua gravità si può rinunciare alla denuncia penale, al procedimento
 
 penale e alla punizione.
@@ -504,7 +505,8 @@ Art. 34
 
 Diritto penale amministrativo
 
-Gli articoli 6, 7 (infrazioni in aziende) e 15 (falsità in atti, conseguimento fraudolento di una falsa attestazione) della legge federale sul diritto penale amministrativo35 sono applicabili anche alle autorità cantonali.
+Gli articoli 6, 7 (infrazioni in aziende) e 15 (falsità in atti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 197435 sul diritto
+penale amministrativo sono applicabili anche alle autorità cantonali.
 Art. 35
 
 Competenza
@@ -520,14 +522,19 @@ Referendum, entrata in vigore e durata
 1 Il presente decreto, di obbligatorietà generale, sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 3 Il presente decreto ha effetto fino all’entrata in vigore di una legge sui trapianti, ma
-al massimo fino al 31 dicembre 2005.37
 
-Data dell’entrata in vigore: 1° agosto 199638
+al massimo fino al 31 dicembre 2005.37
+4 La durata di validità del presente decreto è prorogata sino all’entrata in vigore della
+
+legge dell’8 ottobre 200438 sui trapianti, ma al massimo sino al 31 dicembre 2007.39
+Data dell’entrata in vigore: 1° agosto 199640
 
 35
 36
 37
 38
+39
+40
 
 8
 
@@ -535,15 +542,17 @@ RS 313.0
 Abrogato dal n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici (RS 812.21).
 Nuovo testo giusta il n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
 in vigore dal 1° gen. 2002 (RS 812.21).
+RS 810.21; FF 2004 5937
+Introdotto dal n. I della LF del 17 giu. 2005 che proroga il decreto federale concernente
+il controllo degli espianti, in vigore dal 1° gen. 2006 (RU 2005 4779; FF 2004 5937).
 DCF del 26 giu. 1996 (RU 1996 2305).
 
 Controllo degli espianti – DF
 
 818.111
+Allegato41
 
-Allegato39
-
-39
+41
 
 Abrogato dal n. II 7 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici (RS 812.21).
 
