@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Loi fédérale du 10 octobre 1997 concernant la lutte contre le blanchiment d'argent et le financement du terrorisme (Loi sur le blanchiment d'argent, LBA)"
 short: "LBA"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20000401-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,32 +17,30 @@ dans le secteur financier
 955.0
 
 (Loi sur le blanchiment d’argent, LBA)
-du 10 octobre 1997 (Etat le 21 mars 2000)
+du 10 octobre 1997 (Etat le 6 décembre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les articles 31bis, 2e alinéa, 31quater, 34, 2e alinéa, et 64bis
-de la constitution fédérale1;
+vu les art. 31bis, al. 2, 31quater, 34, al. 2, et 64bis de la constitution1,
 vu le message du Conseil fédéral du 17 juin 19962,
 arrête:
 
-Chapitre premier: Dispositions générales
+Chapitre 1
+
+Dispositions générales
+
 Art. 1
 
 Objet
 
-La présente loi régit la lutte contre le blanchiment d’argent au sens de l’article 305bis
-du code pénal3 (CP) et la vigilance requise en matière d’opérations financières.
+La présente loi régit la lutte contre le blanchiment d’argent au sens de l’art. 305bis du
+code pénal3 (CP) et la vigilance requise en matière d’opérations financières.
 Art. 2
 
 Champ d’application
 
-1
+1 La présente loi s’applique aux intermédiaires financiers.
+2 Sont réputés intermédiaires financiers:
 
-La présente loi s’applique aux intermédiaires financiers.
-
-2
-
-Sont réputés intermédiaires financiers:
 a.
 
 les banques au sens de la loi fédérale sur les banques et les caisses
@@ -59,15 +57,10 @@ c.
 les institutions d’assurance au sens de la loi sur la surveillance des assurances6 si elles exercent une activité en matière d’assurance directe sur la vie ou
 si elles proposent ou distribuent des parts de fonds de placement;
 
-d.
-
-les négociants en valeurs mobilières au sens de la loi du 24 mars 19957 sur
-les bourses;
-
 RO 1998 892
 1
 [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 95, 98, 103 et
-123 de la cst. du 18 avril 1999 (RS 101).
+123 de la Constitution du 18 avril 1999 (RS 101).
 2
 FF 1996 III 1057
 3
@@ -77,9 +70,10 @@ RS 952.0
 5
 RS 951.31
 6
-RS 961.01
-7
-RS 954.1
+[RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
+ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe ch. 28,
+29, 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3].
+Voir actuellement la loi du 17 déc. 2004 (RS 961.01).
 
 1
 
@@ -87,19 +81,17 @@ RS 954.1
 
 Blanchiment d’argent
 
+d.
+
+les négociants en valeurs mobilières au sens de la loi du 24 mars 19957 sur
+les bourses;
+
 e.8 les maisons de jeu au sens de la loi du 18 décembre 1998 sur les maisons de
 jeu9.
-3
-Sont en outre réputées intermédiaires financiers les personnes qui, à titre professionnel, acceptent, gardent en dépôt ou aident à placer ou à transférer des valeurs
+3 Sont en outre réputées intermédiaires financiers les personnes qui, à titre profes-
+
+sionnel, acceptent, gardent en dépôt ou aident à placer ou à transférer des valeurs
 patrimoniales appartenant à des tiers, en particulier les personnes qui:
-
-4
-
-8
-9
-
-2
-
 a.
 
 effectuent des opérations de crédits (portant notamment sur des crédits à la
@@ -120,10 +112,7 @@ de métaux précieux, de matières premières ou de valeurs mobilières (papiers
 
 d.
 
-proposent ou distribuent des parts de fonds, en qualité de distributeurs d’un
-fonds de placement suisse ou étranger au sens de la loi fédérale du 18 mars
-1994 sur les fonds de placement ou en qualité de représentants d’un fonds de
-placement étranger, pour autant qu’elles ne soient pas soumises à une autorité de surveillance instituée par une loi spéciale;
+...10
 
 e.
 
@@ -137,7 +126,15 @@ g.
 
 conservent ou gèrent des valeurs mobilières.
 
-Ne sont pas visés par la présente loi:
+4 Ne sont pas visés par la présente loi:
+
+7
+8
+9
+10
+
+2
+
 a.
 
 la Banque nationale suisse;
@@ -153,55 +150,58 @@ prévoyance professionnelle exemptées d’impôts;
 
 d.
 
-les intermédiaires financiers visés au 3e alinéa qui fournissent des services
-exclusivement aux intermédiaires financiers énumérés au 2e alinéa ou à des
-intermédiaires financiers étrangers soumis à une surveillance équivalente.
+les intermédiaires financiers visés à l’al. 3 qui fournissent des services exclusivement aux intermédiaires financiers énumérés à l’al. 2 ou à des intermédiaires financiers étrangers soumis à une surveillance équivalente.
 
-Introduite par le ch. 4 de l'annexe à la loi du 18 déc. 1998 sur les maisons de jeu, en
-vigueur depuis le 1er avril 2000 (RS 935.52).
+RS 954.1
+Introduite par le ch. 4 de l’annexe à la loi du 18 déc. 1998 sur les maisons de jeu,
+en vigueur depuis le 1er avril 2000 (RS 935.52).
 RS 935.52
+Abrogée par le ch. II 8 de l'annexe à la loi du 17 déc. 2004 sur la surveillance des
+assurances, avec effet au 1er janv. 2006 (RS 961.01).
 
 Loi sur le blanchiment d’argent
 
-955.0
+Chapitre 2
+Section 1
 
-Chapitre 2: Obligations des intermédiaires financiers
-Section 1: Obligations de diligence
+Obligations des intermédiaires financiers
+Obligations de diligence
+
 Art. 3
 
 Vérification de l’identité du cocontractant
 
-1
+955.0
 
-Lors de l’établissement de relations d’affaires, l’intermédiaire financier doit vérifier
-l’identité du cocontractant sur la base d’une pièce justificative.
-2
+1 Lors de l’établissement de relations d’affaires, l’intermédiaire financier doit véri-
 
-L’intermédiaire qui effectue une opération de caisse n’est tenu de vérifier l’identité
-du cocontractant que si une transaction ou plusieurs transactions paraissant liées entre elles atteignent une somme importante.
-3
-Les institutions d’assurance doivent vérifier l’identité du cocontractant lorsque la
+fier l’identité du cocontractant sur la base d’une pièce justificative.
+2 L’intermédiaire qui effectue une opération de caisse n’est tenu de vérifier l’identité
+
+du cocontractant que si une transaction ou plusieurs transactions paraissant liées
+entre elles atteignent une somme importante.
+3 Les institutions d’assurance doivent vérifier l’identité du cocontractant lorsque la
+
 prime unique, la prime périodique ou le total des primes atteint une somme importante.
-4
+4 Lorsqu’il y a des indices de blanchiment d’argent dans les cas prévus aux al. 2 et 3,
 
-Lorsqu’il y a des indices de blanchiment d’argent dans les cas prévus aux 2e et
-3e alinéas, l’identité du cocontractant doit être vérifiée même si les sommes déterminantes ne sont pas atteintes.
-5
-Les autorités de surveillance (art. 16 et 17) et les organismes d’autorégulation
+l’identité du cocontractant doit être vérifiée même si les sommes déterminantes ne
+sont pas atteintes.
+5 Les autorités de surveillance (art. 16 et 17) et les organismes d’autorégulation
+
 (art. 24) fixent dans leur domaine les sommes considérées comme importantes au
-sens des 2e et 3e alinéas et, au besoin, les adaptent.
-
+sens des al. 2 et 3 et, au besoin, les adaptent.
 Art. 4
 
 Identification de l’ayant droit économique
 
-1
+1 L’intermédiaire financier doit requérir du cocontractant une déclaration écrite indi-
 
-L’intermédiaire financier doit requérir du cocontractant une déclaration écrite indiquant qui est l’ayant droit économique, si:
+quant qui est l’ayant droit économique, si:
 a.
 
-le cocontractant n’est pas l’ayant droit économique ou qu’il y a un doute à
-ce sujet;
+le cocontractant n’est pas l’ayant droit économique ou qu’il y a un doute à ce
+sujet;
 
 b.
 
@@ -209,12 +209,11 @@ le cocontractant est une société de domicile;
 
 c.
 
-une opération de caisse d’une somme importante au sens de l’article 3,
-2e alinéa, est effectuée.
+une opération de caisse d’une somme importante au sens de l’art. 3, al. 2, est
+effectuée.
 
-2
+2 En ce qui concerne les comptes globaux ou les dépôts globaux, il doit exiger que le
 
-En ce qui concerne les comptes globaux ou les dépôts globaux, il doit exiger que le
 cocontractant lui fournisse une liste complète des ayants droit économiques et lui
 communique immédiatement toute modification de cette liste.
 Art. 5
@@ -222,12 +221,11 @@ Art. 5
 Renouvellement de la vérification de l’identité du cocontractant ou
 de l’identification de l’ayant droit économique
 
-1
+1 Lorsque, au cours de la relation d’affaires, des doutes surviennent quant à l’identité
 
-Lorsque, au cours de la relation d’affaires, des doutes surviennent quant à l’identité
-du cocontractant ou de l’ayant droit économique, la vérification d’identité ou l’identification prévues aux articles 3 et 4 doivent être renouvelées.
-2
-Dans le cas d’une assurance susceptible de rachat, l’institution d’assurance doit renouveler l’identification de l’ayant droit économique lorsque, en cas de sinistre ou
+du cocontractant ou de l’ayant droit économique, la vérification d’identité ou l’identification prévues aux art. 3 et 4 doivent être renouvelées.
+2 Dans le cas d’une assurance susceptible de rachat, l’institution d’assurance doit
+renouveler l’identification de l’ayant droit économique lorsque, en cas de sinistre ou
 de rachat, l’ayant droit n’est pas la personne qui a été mentionnée lors de la conclusion du contrat.
 
 3
@@ -250,8 +248,8 @@ légalité est manifeste;
 b.
 
 des indices laissent supposer que des valeurs patrimoniales proviennent d’un
-crime ou qu’une organisation criminelle exerce un pouvoir de disposition
-sur ces valeurs (art. 260ter, ch. 1, CP10).
+crime ou qu’une organisation criminelle exerce un pouvoir de disposition sur
+ces valeurs (art. 260ter, ch. 1, CP11).
 
 Art. 7
 
@@ -261,12 +259,12 @@ Obligation d’établir et de conserver des documents
 
 tuées ainsi qu’aux clarifications requises en vertu de la présente loi de manière à ce
 que des tiers experts en la matière puissent se faire une idée objective sur les transactions et les relations d’affaires ainsi que sur le respect des dispositions de la présente loi.
-2
-Il conserve les documents de manière à pouvoir satisfaire, dans un délai raisonnable, aux éventuelles demandes d’informations ou de séquestre présentées par les
-autorités de poursuite pénale.
-3
+2 Il conserve les documents de manière à pouvoir satisfaire, dans un délai raisonna-
 
-Il conserve les documents dix ans après la cessation de la relation d’affaires ou
+ble, aux éventuelles demandes d’informations ou de séquestre présentées par les
+autorités de poursuite pénale.
+3 Il conserve les documents dix ans après la cessation de la relation d’affaires ou
+
 après la fin de la transaction.
 Art. 8
 
@@ -275,25 +273,26 @@ Mesures organisationnelles
 Les intermédiaires financiers prennent dans leur domaine les mesures nécessaires
 pour empêcher le blanchiment d’argent. Ils veillent notamment à ce que leur personnel reçoive une formation suffisante et à ce que des contrôles soient effectués.
 
-Section 2: Obligations en cas de soupçon de blanchiment d’argent
+Section 2
+
+Obligations en cas de soupçon de blanchiment d’argent
+
 Art. 9
 
 Obligation de communiquer
 
-1
+1 L’intermédiaire financier qui sait ou qui présume, sur la base de soupçons fondés,
 
-L’intermédiaire financier qui sait ou qui présume, sur la base de soupçons fondés,
 que les valeurs patrimoniales impliquées dans la relation d’affaires ont un rapport
-avec une infraction au sens de l’article 305bis du code pénal11, qu’elles proviennent
+avec une infraction au sens de l’art. 305bis du code pénal12, qu’elles proviennent
 d’un crime ou qu’une organisation criminelle exerce un pouvoir de disposition sur
-ces valeurs (art. 260ter, ch. 1, CP), doit en informer sans délai le Bureau de communication en matière de blanchiment d’argent au sens de l’article 23 (bureau de communication).
-2
-Les avocats et les notaires ne sont pas soumis à l’obligation de communiquer leurs
-soupçons dans la mesure où ils sont astreints au secret professionnel en vertu de
-l’article 321 du code pénal.
+ces valeurs (art. 260ter, ch. 1, CP), doit en informer sans délai le Bureau de communication en matière de blanchiment d’argent au sens de l’art. 23 (bureau de communication).
+2 Les avocats et les notaires ne sont pas soumis à l’obligation de communiquer leurs
 
-10
+soupçons dans la mesure où ils sont astreints au secret professionnel en vertu de
+l’art. 321 du code pénal.
 11
+12
 
 4
 
@@ -308,44 +307,45 @@ Art. 10
 
 Blocage des avoirs
 
-1
+1 L’intermédiaire financier doit bloquer immédiatement les valeurs patrimoniales qui
 
-L’intermédiaire financier doit bloquer immédiatement les valeurs patrimoniales qui
 lui sont confiées si elles ont un lien avec les informations communiquées.
-2
+2 Il maintient le blocage des avoirs jusqu’à la réception d’une décision de l’autorité
 
-Il maintient le blocage des avoirs jusqu’à la réception d’une décision de l’autorité
 de poursuite pénale compétente, mais au maximum durant cinq jours ouvrables à
 compter du moment où il a informé le bureau de communication.
-3
+3 Tant que dure le blocage des avoirs décidé par lui-même, il ne doit informer ni les
 
-Tant que dure le blocage des avoirs décidé par lui-même, il ne doit informer ni les
 personnes concernées ni des tiers de la communication qu’il a faite.
-
 Art. 11
 
 Exclusion de la responsabilité pénale et civile
 
-L’intermédiaire financier qui procède à une communication au sens de l’article 9 de
-la présente loi ou de l’article 305ter, 2e alinéa, du code pénal12 et à un blocage des
-avoirs y relatif ne peut être poursuivi pour violation du secret de fonction, du secret
-professionnel ou du secret d’affaires ni être rendu responsable de violation de contrat s’il a fait preuve de la diligence requise par les circonstances.
+L’intermédiaire financier qui procède à une communication au sens de l’art. 9 de la
+présente loi ou de l’art. 305ter, al. 2, du code pénal13 et à un blocage des avoirs y
+relatif ne peut être poursuivi pour violation du secret de fonction, du secret professionnel ou du secret d’affaires ni être rendu responsable de violation de contrat s’il a
+fait preuve de la diligence requise par les circonstances.
 
-Chapitre 3: Surveillance
-Section 1: Dispositions générales
-Intermédiaires financiers visés à l’article 2, 2e alinéa
+Chapitre 3
+Section 1
+
+Surveillance
+Dispositions générales
 
 Art. 12
 
-Les autorités de surveillance instituées par des lois spéciales exercent la surveillance
-sur les intermédiaires financiers visés à l’article 2, 2e alinéa, et veillent à ce qu’ils
-respectent les obligations définies au chapitre 2.
-Intermédiaires financiers visés à l’article 2, 3e alinéa
+Intermédiaires financiers visés à l’art. 2, al. 2
 
+Les autorités de surveillance instituées par des lois spéciales exercent la surveillance
+sur les intermédiaires financiers visés à l’art. 2, al. 2, et veillent à ce qu’ils respectent
+les obligations définies au chap. 2.
 Art. 13
 
-Les organes suivants veillent à ce que les intermédiaires financiers visés à l’article 2,
-3e alinéa, respectent les obligations définies au chapitre 2:
+Intermédiaires financiers visés à l’art. 2, al. 3
+
+1 Les organes suivants veillent à ce que les intermédiaires financiers visés à l’art. 2,
+
+al. 3, respectent les obligations définies au chap. 2:
 a.
 
 les organismes d’autorégulation reconnus (art. 24);
@@ -353,20 +353,23 @@ les organismes d’autorégulation reconnus (art. 24);
 b.
 
 l’Autorité de contrôle en matière de lutte contre le blanchiment d’argent au
-sens de l’article 17 (autorité de contrôle) lorsque les intermédiaires financiers ne sont pas affiliés à un organisme d’autorégulation reconnu.
+sens de l’art. 17 (autorité de contrôle) lorsque les intermédiaires financiers
+ne sont pas affiliés à un organisme d’autorégulation reconnu.
 
-Art. 14
+2 La surveillance peut être exercée par une autorité de surveillance instituée par une
 
-Obligation d’obtenir une autorisation et de s’affilier
+loi spéciale lorsque:
 
-1
+13
 
-Tout intermédiaire financier visé à l’article 2, 3e alinéa, qui n’est pas affilié à un organisme d’autorégulation reconnu doit demander à l’autorité de contrôle l’autorisation d’exercer son activité.
-2
+a.
 
-L’autorisation lui est accordée s’il remplit les conditions suivantes:
+l’intermédiaire financier appartient à un groupe qui est soumis à une surveillance instituée par une loi spéciale au sens de l’art. 12, laquelle comprend la
+surveillance relative au respect des obligations instituées par cette loi;
 
-12
+b.
+
+l’intermédiaire financier satisfait aux conditions de l’art. 14, al. 2;
 
 RS 311.0
 
@@ -375,6 +378,27 @@ RS 311.0
 955.0
 
 Blanchiment d’argent
+
+c.
+
+l’intermédiaire financier met à la disposition de l’autorité de surveillance
+instituée par une loi spéciale tous les renseignements et documents dont elle
+a besoin pour accomplir sa tâche;
+
+d.
+
+le groupe garantit qu’il contrôle le respect, par l’intermédiaire financier, des
+obligations instituées par cette loi et veille à leur application.14
+
+Art. 14
+
+Obligation d’obtenir une autorisation et de s’affilier
+
+1 Tout intermédiaire financier visé à l’art. 2, al. 3, qui n’est pas affilié à un orga-
+
+nisme d’autorégulation reconnu ou soumis à une surveillance exercée par une autorité de surveillance instituée par une loi spéciale conformément à l’art. 13, al. 2, doit
+demander à l’autorité de contrôle l’autorisation d’exercer son activité.15
+2 L’autorisation lui est accordée s’il remplit les conditions suivantes:
 
 a.
 
@@ -391,10 +415,9 @@ jouir d’une bonne réputation et présenter toutes garanties de respecter les
 obligations découlant de la présente loi, cette disposition s’appliquant aussi
 aux personnes chargées de l’administration ou de la direction de ses affaires.
 
-3
-Les avocats et les notaires agissant en qualité d’intermédiaires financiers doivent
-s’affilier à un organisme d’autorégulation.
+3 Les avocats et les notaires agissant en qualité d’intermédiaires financiers doivent
 
+s’affilier à un organisme d’autorégulation.
 Art. 15
 
 Coordination
@@ -403,22 +426,36 @@ Les autorités de surveillance instituées par des lois spéciales et l’autori
 veillent à ce que les dispositions applicables dans leurs domaines de surveillance
 soient équivalentes.
 
-Section 2: Autorités de surveillance instituées par des lois spéciales
+Section 2
+
+Autorités de surveillance instituées par des lois spéciales
+
 Art. 16
-1
+1 Les autorités de surveillance instituées par des lois spéciales précisent à l’intention
 
-Les autorités de surveillance instituées par des lois spéciales précisent à l’intention
-des intermédiaires financiers qui leur sont soumis les obligations de diligence définies au chapitre 2 et en règlent les modalités d’application, pour autant qu’aucun
-autre organisme d’autorégulation ne le fasse lui-même.
-2
+des intermédiaires financiers qui leur sont soumis les obligations de diligence définies au chap. 2 et en règlent les modalités d’application, pour autant qu’aucun autre
+organisme d’autorégulation ne le fasse lui-même.
 
-Les autorités de surveillance peuvent appliquer des mesures au sens de l’article 20
-en plus de celles qu’elles sont autorisées à prendre du fait de la législation sur la surveillance.
-3
+14
+15
 
-Elles procèdent à des dénonciations conformément à l’article 21.
+6
 
-Section 3:
+Introduit par le ch. II 8 de l'annexe à la loi du 17 déc. 2004 sur la surveillance des
+assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
+Nouvelle teneur selon le ch. II 8 de l'annexe à la loi du 17 déc. 2004 sur la surveillance
+des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
+
+Loi sur le blanchiment d’argent
+
+955.0
+
+2 Les autorités de surveillance peuvent appliquer des mesures au sens de l’art. 20 en
+
+plus de celles qu’elles sont autorisées à prendre du fait de la législation sur la surveillance.
+3 Elles procèdent à des dénonciations conformément à l’art. 21.
+
+Section 3
 Autorité de contrôle en matière de lutte contre le blanchiment d’argent
 Art. 17
 
@@ -426,13 +463,11 @@ Subordination
 
 L’autorité de contrôle est rattachée à l’Administration fédérale des finances.
 Art. 18
-1
-
-6
 
 Tâches
 
-L’autorité de contrôle assume les tâches suivantes:
+1 L’autorité de contrôle assume les tâches suivantes:
+
 a.
 
 elle octroie ou retire la reconnaissance aux organismes d’autorégulation;
@@ -447,17 +482,13 @@ c.
 elle approuve les règlements édictés par les organismes d’autorégulation
 (art. 25) et les modifications qui y sont apportées;
 
-Loi sur le blanchiment d’argent
-
-955.0
-
 d.
 
 elle veille à ce que les organismes d’autorégulation fassent appliquer ces règlements;
 
 e.
 
-elle précise à l’intention des intermédiaires financiers qui lui sont directement soumis les obligations de diligence définies au chapitre 2 et en règle les
+elle précise à l’intention des intermédiaires financiers qui lui sont directement soumis les obligations de diligence définies au chap. 2 et en règle les
 modalités d’application;
 
 f.
@@ -466,29 +497,32 @@ elle tient un registre des intermédiaires financiers qui lui sont directement
 soumis et des personnes auxquelles elle a refusé l’autorisation d’exercer
 l’activité d’intermédiaire financier.
 
-2
+2 Elle peut effectuer des contrôles sur place. Elle peut charger un organe de révision
 
-Elle peut effectuer des contrôles sur place. Elle peut charger un organe de révision
 qu’elle désigne elle-même d’effectuer ces contrôles.
+3 En ce qui concerne les organismes d’autorégulation des avocats et des notaires, elle
 
-3
-
-En ce qui concerne les organismes d’autorégulation des avocats et des notaires, elle
 doit confier les contrôles à un organe de révision. Ce dernier est soumis au secret
 professionnel comme les avocats et les notaires.
 Art. 19
 
 Droit d’être renseigné
 
-L’autorité de contrôle peut obtenir des organismes d’autorégulation, des intermédiaires financiers qui lui sont directement soumis et de leurs organes de révision tous
-les renseignements et documents dont elle a besoin pour accomplir sa tâche.
+L’autorité de contrôle peut obtenir des organismes d’autorégulation, des intermédiaires financiers qui lui sont directement soumis et de leurs organes de révision
+tous les renseignements et documents dont elle a besoin pour accomplir sa tâche.
+
+7
+
+955.0
+
+Blanchiment d’argent
+
 Art. 20
 
 Mesures
 
-1
+1 Lorsque l’autorité de contrôle apprend que des violations à la présente loi ont été
 
-Lorsque l’autorité de contrôle apprend que des violations à la présente loi ont été
 commises par des intermédiaires financiers qui lui sont directement soumis, elle
 prend les mesures nécessaires au rétablissement de la légalité. Elle peut notamment:
 a.
@@ -499,122 +533,149 @@ connaissance du public, à condition d’avoir préalablement menacé les intér
 
 b.
 
-leur retirer l’autorisation d’exercer l’activité d’intermédiaire financier (art.
-14), si eux-mêmes ou des personnes chargées de l’administration ou de la direction de leurs affaires ne remplissent plus les conditions requises ou violent gravement ou de façon répétée leurs obligations légales.
+leur retirer l’autorisation d’exercer l’activité d’intermédiaire financier
+(art. 14), si eux-mêmes ou des personnes chargées de l’administration ou de
+la direction de leurs affaires ne remplissent plus les conditions requises ou
+violent gravement ou de façon répétée leurs obligations légales.
 
-2
-Lorsque l’autorisation est retirée à une personne morale, à une société en nom collectif, à une société en commandite ou à une raison individuelle, active principalement en qualité d’intermédiaire financier, l’autorité de contrôle ordonne sa dissolution et, dans le cas d’une raison individuelle, sa radiation du registre du commerce.
+2 Lorsque l’autorisation est retirée à une personne morale, à une société en nom col-
 
+lectif, à une société en commandite ou à une raison individuelle, active principalement en qualité d’intermédiaire financier, l’autorité de contrôle ordonne sa dissolution et, dans le cas d’une raison individuelle, sa radiation du registre du commerce.
 Art. 21
 
 Obligation de dénoncer
 
 Lorsque l’autorité de contrôle présume, sur la base de soupçons fondés, qu’une des
-infractions mentionnées aux articles 260ter, chiffre 1, 305ter ou 305ter du code pénal13, a été commise, que des valeurs patrimoniales proviennent d’un crime ou
-13
+infractions mentionnées aux art. 260ter, ch. 1, 305bis ou 305ter du code pénal16, a été
+commise, que des valeurs patrimoniales proviennent d’un crime ou qu’une organisation criminelle exerce un pouvoir de disposition sur ces valeurs, elle dénonce le
+cas au bureau de communication pour autant que l’intermédiaire financier qui lui est
+directement soumis ou l’organisme d’autorégulation ne l’en ait pas déjà informé.
+Art. 2217
+
+Emoluments et taxe de surveillance
+
+1 L’autorité de contrôle perçoit des émoluments pour les décisions qu’elle prend et
+
+les prestations qu’elle fournit. Elle perçoit en outre chaque année une taxe de surveillance auprès des organismes d’autorégulation et des intermédiaires financiers qui
+lui sont directement soumis.
+2 La taxe de surveillance couvre les frais de surveillance dans la mesure où le produit
+
+des émoluments n’y suffit pas. Elle est fixée sur la base des frais encourus l’année
+précédente par l’autorité de contrôle.
+3 Pour les organismes d’autorégulation, la taxe de surveillance est calculée en fonc-
+
+tion du rendement brut et du nombre d’affiliés, et pour les intermédiaires directement soumis à l’autorité de contrôle, en fonction du rendement brut et de la taille de
+l’entreprise.
+
+16
+17
+
+8
 
 RS 311.0
+Nouvelle teneur selon le ch. I 17 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003, en vigueur depuis le 1er janv. 2006 (RO 2004 1633 1647;
+FF 2003 5091).
 
-7
+Loi sur le blanchiment d’argent
+
+955.0
+
+4 Le Conseil fédéral règle les modalités, en particulier le tarif des émoluments, les
+
+frais de surveillance à prendre en compte et la répartition de la taxe de surveillance
+entre les organismes d’autorégulation et les intermédiaires financiers directement
+soumis à l’autorité de contrôle.
+
+Section 4
+Bureau de communication en matière de blanchiment d’argent
+Art. 23
+1 L’Office fédéral de la police18 gère le Bureau de communication en matière de
+blanchiment d’argent.
+2 Le bureau de communication vérifie les informations qui lui sont communiquées et
+
+prend les mesures prévues dans la loi fédérale du 7 octobre 199419 sur les Offices
+centraux de police criminelle de la Confédération.
+3 Il gère son propre système de traitement des données relatives au blanchiment
+
+d’argent.
+4 Lorsqu’il présume, sur la base de soupçons fondés, qu’une des infractions men-
+
+tionnées à l’art. 260ter, ch. 1, 305bis ou 305ter du code pénal20 a été commise, que des
+valeurs patrimoniales proviennent d’un crime ou qu’une organisation criminelle
+exerce un pouvoir de disposition sur ces valeurs, il dénonce immédiatement le cas à
+l’autorité de poursuite pénale compétente.
+
+Section 5
+
+Organismes d’autorégulation
+
+Art. 24
+
+Reconnaissance
+
+1 Les organismes d’autorégulation doivent satisfaire aux exigences suivantes pour
+
+être reconnues comme tels:
+
+18
+
+19
+20
+
+a.
+
+disposer d’un règlement au sens de l’art. 25;
+
+b.
+
+veiller à ce que les intermédiaires financiers qui leur sont affiliés respectent
+les obligations définies au chap. 2;
+
+c.
+
+garantir que les personnes et les organes de révision chargés du contrôle:
+1. disposent des connaissances professionnelles requises,
+2. présentent toutes garanties quant à une activité de contrôle irréprochable,
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
+RS 360
+RS 311.0
+
+9
 
 955.0
 
 Blanchiment d’argent
 
-qu’une organisation criminelle exerce un pouvoir de disposition sur ces valeurs, elle
-dénonce le cas au bureau de communication pour autant que l’intermédiaire financier qui lui est directement soumis ou l’organisme d’autorégulation ne l’en ait pas
-déjà informé.
-Art. 22
-
-Emoluments
-
-1
-
-L’autorité de contrôle peut percevoir auprès des intermédiaires financiers qui lui
-sont directement soumis et des organismes d’autorégulation des émoluments pour
-son activité.
-2
-
-Le Conseil fédéral édicte le tarif des émoluments.
-
-Section 4:
-Bureau de communication en matière de blanchiment d’argent
-Art. 23
-1
-L’Office central de lutte contre le crime organisé gère le Bureau de communication
-en matière de blanchiment d’argent.
-2
-Le bureau de communication vérifie les informations qui lui sont communiquées et
-prend les mesures prévues dans la loi fédérale du 7 octobre 199414 sur les Offices
-centraux de police criminelle de la Confédération.
-3
-
-Il gère son propre système de traitement des données relatives au blanchiment
-d’argent.
-4
-
-Lorsqu’il présume, sur la base de soupçons fondés, qu’une des infractions mentionnées à l’article 260ter, chiffre 1, 305bis ou 305ter du code pénal15 a été commise,
-que des valeurs patrimoniales proviennent d’un crime ou qu’une organisation criminelle exerce un pouvoir de disposition sur ces valeurs, il dénonce immédiatement le
-cas à l’autorité de poursuite pénale compétente.
-
-Section 5: Organismes d’autorégulation
-Art. 24
-
-Reconnaissance
-
-1
-
-Les organismes d’autorégulation doivent satisfaire aux exigences suivantes pour
-être reconnues comme tels:
-a. disposer d’un règlement au sens de l’article 25;
-b. veiller à ce que les intermédiaires financiers qui leur sont affiliés respectent
-les obligations définies au chapitre 2;
-c. garantir que les personnes et les organes de révision chargés du contrôle:
-1. disposent des connaissances professionnelles requises,
-14
-15
-
-8
-
-RS 172.213.71
-RS 311.0
-
-Loi sur le blanchiment d’argent
-
-2.
 3.
 
-955.0
-
-présentent toutes garanties quant à une activité de contrôle irréprochable,
 sont indépendantes de la direction et de l’administration des intermédiaires financiers qu’ils doivent contrôler.
 
-2
-Les organismes d’autorégulation de l’Entreprise des PTT16 telle qu’elle est définie
-dans la loi du 6 octobre 196017 sur l’organisation des PTT et des Chemins de fer
-fédéraux tels qu’ils sont définis dans la loi fédérale du 23 juin 194418 sur les Chemins de fer fédéraux doivent être indépendants de la direction.
+2 Les organismes d’autorégulation de l’Entreprise des PTT21 telle qu’elle est définie
 
+dans la loi du 6 octobre 196022 sur l’organisation des PTT et des Chemins de fer
+fédéraux tels qu’ils sont définis dans la loi fédérale du 23 juin 194423 sur les Chemins de fer fédéraux doivent être indépendants de la direction.
 Art. 25
-1
 
 Règlement
 
-Les organismes d’autorégulation édictent un règlement.
+1 Les organismes d’autorégulation édictent un règlement.
+2 Dans ce règlement, ils précisent à l’intention des intermédiaires financiers qui leur
 
-2
+sont affiliés les obligations de diligence définies au chap. 2 et règlent les modalités
+d’application.
+3 Ils définissent en outre dans ce règlement:
 
-Dans ce règlement, ils précisent à l’intention des intermédiaires financiers qui leur
-sont affiliés les obligations de diligence définies au chapitre 2 et règlent les modalités d’application.
-3
-
-Ils définissent en outre dans ce règlement:
 a.
 
 les conditions relatives à l’affiliation et à l’exclusion d’intermédiaires financiers;
 
 b.
 
-la manière de contrôler si les obligations définies au chapitre 2 sont respectées;
+la manière de contrôler si les obligations définies au chap. 2 sont respectées;
 
 c.
 
@@ -624,125 +685,123 @@ Art. 26
 
 Listes
 
-1
+1 Les organismes d’autorégulation tiennent la liste des intermédiaires financiers affi-
 
-Les organismes d’autorégulation tiennent la liste des intermédiaires financiers affiliés et celle des personnes auxquelles ils refusent l’affiliation.
-2
+liés et celle des personnes auxquelles ils refusent l’affiliation.
+2 Ils communiquent à l’autorité de contrôle ces listes et toutes les modifications qui y
 
-Ils communiquent à l’autorité de contrôle ces listes et toutes les modifications qui y
 sont apportées.
 Art. 27
 
 Obligation d’informer et de dénoncer
 
-1
+1 Les organismes d’autorégulation signalent à l’autorité de contrôle les intermédiai-
 
-Les organismes d’autorégulation signalent à l’autorité de contrôle les intermédiaires financiers auxquels ils ont refusé l’affiliation ou qu’ils ont exclus.
-2
+res financiers auxquels ils ont refusé l’affiliation ou qu’ils ont exclus.
+2 Ils lui remettent au moins une fois par année un rapport sur leurs activités telles
 
-Ils lui remettent au moins une fois par année un rapport sur leurs activités telles
 qu’elles sont définies par la présente loi.
+3 Ils consignent de manière appropriée, dans des documents destinés à l’autorité de
 
-3
-
-Ils consignent de manière appropriée, dans des documents destinés à l’autorité de
 contrôle, les contrôles effectués et les procédures appliquées en matière de sanction.
+4 Lorsqu’ils présument, sur la base de soupçons fondés, qu’une des infractions men-
 
-16
-17
+tionnées à l’art. 260ter, ch. 1, ou 305bis du code pénal24 a été commise, que des
+21
+22
 
-18
+23
 
-Actuellement «La Poste suisse»
-[RO 1961 17, 1970 706 1623, 1977 2117, 1979 114 art. 68 679, 1987 600 art. 17 ch. 4,
-1992 288 annexe ch. 31 581 appendice ch. 3, 1993 901 annexe ch. 16, 1995 3680 ch. II 4
-5489 ch. II. RO 1997 2465 appendice ch. 1]. Voir actuellement la loi du 30 avril 1997
-sur l’organisation de La Poste (RS 783.1).
-[RS 7 195; RO 1962 365, 1968 1265 ch. II al. 1, 1977 2249 ch. I 813, 1979 114 art. 69,
-1982 1225, 1986 1974 art. 53 ch. 6, 1987 263, 1997 3017. RO 1998 2847 annexe ch. 1].
-Voir actuellement la loi du 20 mars 1998 sur les chemins de fer fédéraux (RS 742.31).
-
-9
-
-955.0
-
-Blanchiment d’argent
-
-4
-Lorsqu’ils présument, sur la base de soupçons fondés, qu’une des infractions mentionnées à l’article 260ter, chiffre 1, ou 305bis du code pénal19 a été commise, que des
-valeurs patrimoniales proviennent d’un crime ou qu’une organisation criminelle
-exerce un pouvoir de disposition sur ces valeurs, ils dénoncent immédiatement le cas
-au bureau de communication, à moins qu’un intermédiaire financier qui leur est affilié ne l’ait déjà fait.
-
-Art. 28
-
-Retrait de la reconnaissance
-
-1
-
-Si un organisme d’autorégulation ne remplit plus les conditions d’octroi ou qu’il
-viole ses obligations légales, l’autorité de contrôle peut lui retirer la reconnaissance.
-Elle doit préalablement menacer l’organisme de recourir à cette mesure.
-2
-
-Lorsque la reconnaissance est retirée à un organisme d’autorégulation, les intermédiaires financiers qui lui sont affiliés tombent sous la surveillance directe de
-l’autorité de contrôle, à laquelle ils doivent demander l’autorisation (art. 14) d’exercer leur activité, s’ils ne s’affilient pas à un autre organisme d’autorégulation dans
-les deux mois.
-3
-
-Les avocats et les notaires agissant en qualité d’intermédiaires financiers doivent
-s’affilier dans les deux mois à un autre organisme d’autorégulation lorsque la reconnaissance est retirée à celui dont ils font partie.
-
-Chapitre 4: Entraide administrative
-Section 1: Collaboration entre les autorités suisses
-Art. 29
-1
-
-Les autorités de surveillance instituées par des lois spéciales, l’autorité de contrôle
-et le bureau de communication peuvent échanger toutes les informations et tous les
-documents nécessaires à l’application de la présente loi.
-
-2
-
-Les autorités cantonales de poursuite pénale annoncent au bureau de communication toutes les procédures pendantes en rapport avec les articles 260ter, chiffre 1,
-305bis et 305ter du code pénal20 de même que les jugements et les décisions de nonlieu.
-3
-
-Le bureau de communication informe l’autorité de contrôle ou l’autorité de surveillance instituée par une loi spéciale des décisions rendues par les autorités cantonales
-de poursuite pénale.
-
-19
-20
+24
 
 10
 
-RS 311.0
+Actuellement «La Poste suisse».
+[RO 1961 17, 1970 706 1623, 1977 2117, 1979 114 art. 68 679, 1987 600 art. 17 ch. 4,
+1992 288 annexe ch. 31 581 appendice ch. 3, 1993 901 annexe ch. 16, 1995 3680 ch. II 4
+5489 ch. II. RO 1997 2465 appendice ch. 1]. Voir actuellement la loi du 30 avril 1997 sur
+l’organisation de La Poste (RS 783.1).
+[RS 7 195; RO 1962 365, 1968 1265 ch. II al. 1, 1977 2249 ch. I 813, 1979 114 art. 69,
+1982 1225, 1986 1974 art. 53 ch. 6, 1987 263, 1997 3017. RO 1998 2847 annexe ch. 1].
+Voir actuellement la loi du 20 mars 1998 sur les chemins de fer fédéraux (RS 742.31).
 RS 311.0
 
 Loi sur le blanchiment d’argent
 
 955.0
 
-Section 2: Collaboration avec les autorités étrangères
+valeurs patrimoniales proviennent d’un crime ou qu’une organisation criminelle
+exerce un pouvoir de disposition sur ces valeurs, ils dénoncent immédiatement le cas
+au bureau de communication, à moins qu’un intermédiaire financier qui leur est affilié ne l’ait déjà fait.
+Art. 28
+
+Retrait de la reconnaissance
+
+1 Si un organisme d’autorégulation ne remplit plus les conditions d’octroi ou qu’il
+
+viole ses obligations légales, l’autorité de contrôle peut lui retirer la reconnaissance.
+Elle doit préalablement menacer l’organisme de recourir à cette mesure.
+2 Lorsque la reconnaissance est retirée à un organisme d’autorégulation, les inter-
+
+médiaires financiers qui lui sont affiliés tombent sous la surveillance directe de
+l’autorité de contrôle, à laquelle ils doivent demander l’autorisation (art. 14) d’exercer leur activité, s’ils ne s’affilient pas à un autre organisme d’autorégulation dans
+les deux mois.
+3 Les avocats et les notaires agissant en qualité d’intermédiaires financiers doivent
+
+s’affilier dans les deux mois à un autre organisme d’autorégulation lorsque la reconnaissance est retirée à celui dont ils font partie.
+
+Chapitre 4
+Section 1
+
+Entraide administrative
+Collaboration entre les autorités suisses
+
+Art. 29
+1 Les autorités de surveillance instituées par des lois spéciales, l’autorité de contrôle
+
+et le bureau de communication peuvent échanger toutes les informations et tous les
+documents nécessaires à l’application de la présente loi.
+2 Les autorités cantonales de poursuite pénale annoncent au bureau de communica-
+
+tion toutes les procédures pendantes en rapport avec les art. 260ter, ch. 1, 305bis et
+305ter du code pénal25 de même que les jugements et les décisions de non-lieu.
+3 Le bureau de communication informe l’autorité de contrôle ou l’autorité de surveil-
+
+lance instituée par une loi spéciale des décisions rendues par les autorités cantonales
+de poursuite pénale.
+
+Section 2
+
+Collaboration avec les autorités étrangères
+
 Art. 30
 
 Autorités de surveillance instituées par des lois spéciales
 
-Les lois fédérales applicables aux autorités de surveillance mentionnées à l’article 12
+Les lois fédérales applicables aux autorités de surveillance mentionnées à l’art. 12
 régissent la collaboration entre ces dernières et les autorités étrangères.
+
+25
+
+RS 311.0
+
+11
+
+955.0
+
+Blanchiment d’argent
+
 Art. 31
 
 Autorité de contrôle
 
-1
+1 L’autorité de contrôle peut demander aux autorités étrangères de surveillance des
 
-L’autorité de contrôle peut demander aux autorités étrangères de surveillance des
 marchés financiers de lui transmettre les informations et les documents nécessaires à
 l’accomplissement de sa tâche.
+2 Elle ne peut transmettre aux autorités étrangères de surveillance des marchés finan-
 
-2
-
-Elle ne peut transmettre aux autorités étrangères de surveillance des marchés financiers des informations et des documents non accessibles au public que si ces autorités:
+ciers des informations et des documents non accessibles au public que si ces autorités:
 a.
 
 utilisent ces informations exclusivement à des fins de surveillance directe
@@ -756,29 +815,31 @@ c.
 
 ne transmettent ces informations à des autorités compétentes et à des organismes ayant des fonctions de surveillance dictées par l’intérêt public
 qu’avec l’autorisation préalable de l’autorité de contrôle ou une autorisation
-générale contenue dans un traité international. Lorsque l’entraide internationale en matière pénale est exclue, aucune information ne peut être transmise à des autorités pénales. L’autorité de contrôle décide en accord avec
-l’Office fédéral de la police.
+générale contenue dans un traité international. Lorsque l’entraide internationale en matière pénale est exclue, aucune information ne peut être
+transmise à des autorités pénales. L’autorité de contrôle décide en accord
+avec l’Office fédéral de la police.
 
-3
-La loi fédérale sur la procédure administrative21 est applicable lorsque les informations à transmettre par l’autorité de contrôle concernent des clients individuels
-d’intermédiaires financiers.
+3 La loi fédérale du 20 décembre 1968 sur la procédure administrative26 est applica-
 
+ble lorsque les informations à transmettre par l’autorité de contrôle concernent des
+clients individuels d’intermédiaires financiers.
 Art. 32
 
 Bureau de communication
 
-1
+1 La collaboration du bureau de communication avec les autorités étrangères de
 
-La collaboration du bureau de communication avec les autorités étrangères de
-poursuite pénale est régie par l’article 13, 2e alinéa, de la loi fédérale du 7 octobre
-199422 sur les Offices centraux de police criminelle de la Confédération.
-2
-Le bureau de communication peut en outre transmettre des données personnelles à
+poursuite pénale est régie par l’art. 13, al. 2, de la loi fédérale du 7 octobre 199427
+sur les Offices centraux de police criminelle de la Confédération.
+2 Le bureau de communication peut en outre transmettre des données personnelles à
+
 des autorités étrangères analogues lorsqu’une loi ou un traité international le prévoit
 ou:
 
-21
-22
+26
+27
+
+12
 
 a.
 
@@ -788,94 +849,91 @@ b.
 
 qu’une demande suisse de renseignement doit être motivée;
 
-RS 172.021
-RS 172.213.71
-
-11
-
-955.0
-
-Blanchiment d’argent
-
 c.
 
 que la communication est dans l’intérêt de la personne concernée et que
 celle-ci y a consenti ou que les circonstances permettent de présumer son
 consentement.
 
-Chapitre 5: Traitement des données personnelles
+RS 172.021
+RS 360
+
+Loi sur le blanchiment d’argent
+
+Chapitre 5
+
+Traitement des données personnelles
+
 Art. 33
 
 Principe
 
-Le traitement des données personnelles est régi par la loi fédérale du 19 juin 199223
+955.0
+
+Le traitement des données personnelles est régi par la loi fédérale du 19 juin 199228
 sur la protection des données.
 Art. 34
 
 Fichiers en rapport avec l’obligation de communiquer
 
-1
+1 Les intermédiaires financiers gèrent des fichiers séparés contenant tous les docu-
 
-Les intermédiaires financiers gèrent des fichiers séparés contenant tous les documents se rapportant aux communications.
+ments se rapportant aux communications.
+2 Ils ne peuvent transmettre des données de ces fichiers qu’aux autorités de surveil-
 
-2
-Ils ne peuvent transmettre des données de ces fichiers qu’aux autorités de surveillance, aux organismes d’autorégulation, au bureau de communication et aux autorités de poursuite pénale.
-3
+lance, aux organismes d’autorégulation, au bureau de communication et aux autorités de poursuite pénale.
+3 Tant que dure le blocage des avoirs prévu à l’art. 10, al. 1 et 2, les personnes
 
-Tant que dure le blocage des avoirs prévu à l’article 10, 1er et 2e alinéas, les personnes concernées n’ont pas de droit d’accès au sens de l’article 8 de la loi fédérale du
-19 juin 199224 sur la protection des données.
-4
-Les données doivent être détruites cinq ans après avoir été communiquées aux autorités compétentes.
+concernées n’ont pas de droit d’accès au sens de l’art. 8 de la loi fédérale du 19 juin
+199229 sur la protection des données.
+4 Les données doivent être détruites cinq ans après avoir été communiquées aux
 
+autorités compétentes.
 Art. 35
 
 Traitement des données par le bureau de communication
 
-1
+1 Le traitement des données personnelles par le bureau de communication est régi
 
-Le traitement des données personnelles par le bureau de communication est régi
-par la loi fédérale du 7 octobre 199425 sur les Offices centraux de police criminelle
+par la loi fédérale du 7 octobre 199430 sur les Offices centraux de police criminelle
 de la Confédération.
-2
+2 Le bureau de communication, les autorités de surveillance instituées par des lois
 
-Le bureau de communication, les autorités de surveillance instituées par des lois
 spéciales, l’autorité de contrôle et les autorités de poursuite pénale peuvent échanger
 des informations au moyen d’une procédure d’appel informatique (en ligne).
 
-Chapitre 6: Dispositions pénales et voies de droit
+Chapitre 6
+
+Dispositions pénales et voies de droit
+
 Art. 36
 
 Exercice d’une activité sans autorisation
 
-1
+1 Quiconque aura agi en qualité d’intermédiaire financier au sens de l’art. 2, al. 3,
 
-Quiconque aura agi en qualité d’intermédiaire financier au sens de l’article 2,
-3e alinéa, sans avoir d’autorisation (art. 14) ou sans être affilié à un organisme
-d’autorégulation sera puni d’une amende de 200 000 francs au plus. En cas de récidive, l’amende s’élève au minimum à 50 000 francs.
+sans avoir d’autorisation (art. 14) ou sans être affilié à un organisme d’autorégulation sera puni d’une amende de 200 000 francs au plus. En cas de récidive,
+l’amende s’élève au minimum à 50 000 francs.
+2 La négligence est également punissable.
 
-23
-24
-25
-
-12
+28
+29
+30
 
 RS 235.1
 RS 235.1
-RS 172.213.71
+RS 360
 
-Loi sur le blanchiment d’argent
-
-2
+13
 
 955.0
-
-La négligence est également punissable.
-
 Art. 37
+
+Blanchiment d’argent
 
 Violation de l’obligation de communiquer
 
-Quiconque aura enfreint l’obligation de communiquer prévue à l’article 9 sera puni
+Quiconque aura enfreint l’obligation de communiquer prévue à l’art. 9 sera puni
 d’une amende de 200 000 francs au plus.
 Art. 38
 
@@ -888,28 +946,26 @@ Art. 39
 
 Poursuite pénale et prescription
 
-1
+1 La loi fédérale sur le droit pénal administratif31 est applicable aux infractions men-
 
-La loi fédérale sur le droit pénal administratif26 est applicable aux infractions mentionnées aux articles 36 à 38. Le Département fédéral des finances est chargé de la
-poursuite et du jugement.
+tionnées aux art. 36 à 38. Le Département fédéral des finances est chargé de la poursuite et du jugement.
+2 En matière de contraventions, l’action pénale se prescrit par cinq ans. En cas
 
-2
-
-En matière de contraventions, l’action pénale se prescrit par cinq ans. En cas
 d’interruption de la prescription, cette dernière est acquise au plus tard lorsque le
 délai ordinaire est dépassé de moitié.
 Art. 40
 
 Voies de droit
 
-1
+1 En ce qui concerne les décisions des autorités de surveillance, la procédure est
 
-En ce qui concerne les décisions des autorités de surveillance, la procédure est définie par les lois spéciales concernées.
-2
+définie par les lois spéciales concernées.
+2 Au demeurant, les dispositions générales sur la procédure fédérale sont applicables.
 
-Au demeurant, les dispositions générales sur la procédure fédérale sont applicables.
+Chapitre 7
 
-Chapitre 7: Dispositions finales
+Dispositions finales
+
 Art. 41
 
 Exécution
@@ -921,60 +977,59 @@ Art. 42
 
 Dispositions transitoires
 
-1
+1 La présente loi est applicable dès son entrée en vigueur aux intermédiaires finan-
 
-La présente loi est applicable dès son entrée en vigueur aux intermédiaires financiers visés à l’article 2, 2e alinéa. L’obligation de communiquer (art. 9) s’applique
-dès ce moment à tous les intermédiaires financiers.
+ciers visés à l’art. 2, al. 2. L’obligation de communiquer (art. 9) s’applique dès ce
+moment à tous les intermédiaires financiers.
+2 Les organismes d’autorégulation doivent, dans un délai d’un an, présenter une
 
-26
+demande de reconnaissance et soumettre leur règlement à l’autorité de contrôle pour
+approbation.
+31
+
+14
 
 RS 313.0
 
-13
+Loi sur le blanchiment d’argent
 
 955.0
 
-Blanchiment d’argent
+3 Deux ans après l’entrée en vigueur de la présente loi, les intermédiaires financiers
 
-2
-Les organismes d’autorégulation doivent, dans un délai d’un an, présenter une demande de reconnaissance et soumettre leur règlement à l’autorité de contrôle pour
-approbation.
-3
+visés à l’art. 2, al. 3, seront, s’ils ne sont pas affiliés à un organisme d’autorégulation
+reconnu, soumis à la surveillance directe de l’autorité de contrôle, auprès de laquelle
+ils devront déposer une demande d’autorisation (art. 14).
+4 Les avocats et les notaires agissant en qualité d’intermédiaires financiers doivent
 
-Deux ans après l’entrée en vigueur de la présente loi, les intermédiaires financiers
-visés à l’article 2, 3e alinéa, seront, s’ils ne sont pas affiliés à un organisme d’autorégulation reconnu, soumis à la surveillance directe de l’autorité de contrôle, auprès
-de laquelle ils devront déposer une demande d’autorisation (art. 14).
-4
-Les avocats et les notaires agissant en qualité d’intermédiaires financiers doivent
 s’affilier à un organisme d’autorégulation dans les deux ans qui suivent l’entrée en
 vigueur de la présente loi.
-
 Art. 43
 
 Modification du droit en vigueur
 
-Le code pénal27 est modifié comme suit:
+Le code pénal32 est modifié comme suit:
 Art. 305bis, titre marginal
 ...
-
 Art. 44
 
 Référendum et entrée en vigueur
 
-1
+1 La présente loi est sujette au référendum facultatif.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-La présente loi est sujette au référendum facultatif.
+Date de l’entrée en vigueur: 1er avril 199833
 
-2
-
-Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er avril 199828
-
-27
-28
-
-14
+32
+33
 
 RS 311.0. La modification mentionnée ci-dessous est insérée dans ledit code.
 ACF du 16 mars 1998 (RO 1998 904)
+
+15
+
+955.0
+
+16
+
+Blanchiment d’argent
