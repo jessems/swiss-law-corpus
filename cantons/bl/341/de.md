@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "341"
 title: "Gesetz über die Verkehrsabgaben"
 lang: "de"
-version: "1992-09-28"
-source: "https://www.lexfind.ch/tolv/9769/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/9772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2730"
 format: "pdf"
 ---
@@ -74,7 +74,7 @@ Der Landrat gleicht allfällige Ertragsüberschüsse durch Herabsetzung der Verk
 Fassung vom 19. September 1985 (GS 29.148), in Kraft seit 1. Januar 1986.
 In der Volksabstimmung vom 27. September 1981 angenommen.
 
-49 - 1.1.1993
+78 - 1.1.2007
 
 §6
 Bemessungsgrundlage
@@ -204,7 +204,7 @@ Fassung vom 19. September 1985 (GS 29.148), in Kraft seit 1. Januar 1986.
 Ergänzung vom 27. September 1992 (GS 31.131), in Kraft seit 28. September 1992.
 Die Volksabstimmung fand am 27. September 1992 statt.
 
-49 - 1.1.1993
+78 - 1.1.2007
 
 341
 
@@ -271,6 +271,11 @@ vor 1991 erhoben werden.
 
 d.
 
+341
+
+6
+Der Regierungsrat beschliesst das Inkrafttreten1 dieses Gesetzes.
+
 2
 
 Der Regierungsrat ist zuständig für:
@@ -278,21 +283,39 @@ a. den Abschluss von Vereinbarungen mit dem Kanton Basel-Stadt über die
 Festsetzung der Gebühren für die amtliche Führerprüfung, die Motorfahrzeugprüfungen sowie die Fahrzeug-, Führer- und Lernfahrausweise;
 b. die Festsetzung der Gebühren für Fahrräder, Motorfahrräder und Motorhandwagen;
 c. den Erlass von Ausführungsbestimmungen.
+§ 15a 1
+Zeitlich befristete Aufhebung des Verkehrssteuer Rabattes
+1
+§ 10a wird per 1. Januar 2007 für die Dauer von 5 Jahren ausser Kraft gesetzt.
+2
+Von der Ausser-Kraft-Setzung des Verkehrssteuer Rabattes gemäss Absatz 1
+ausgenommen sind alle Motorfahrzeuge, die der leistungsabhängigen Schwerverkehrsabgabe des Bundes unterliegen.
+3
+Reichen nach Ablauf der Frist gemäss Absatz 1 die Fondsmittel für die Fertigstellung der H2 Pratteln-Liestal gemäss § 1 des Gesetzes über den unverzüglichen Bau der H2 zwischen Pratteln und Liestal nicht aus und kann zu diesem
+Zeitpunkt der Fehlbetrag nicht durch rechtskräftig zugesicherte Beiträge des
+Bundes gedeckt werden, so verlängert sich die befristete Ausser-Kraft-Setzung
+des Verkehrssteuer-Rabattes so lange, bis die Finanzierung gemäss § 2 dieses
+Gesetzes (Fonds zum Bau der H2 Pratteln-Liestal) gesichert ist, im Maximum
+jedoch um weitere 5 Jahre.
 § 16
 Aufhebung bisherigen Rechts
 Es werden aufgehoben:
-a. das Gesetz vom 19. Mai 1910 1 betreffend den Motorwagen- und Fahrradverkehr,
-b. die §§ 26, 31, 32 und 34–36 der Verordnung vom 4. April 1968 2 zum Bundesgesetz über den Strassenverkehr.
+a. das Gesetz vom 19. Mai 1910 2 betreffend den Motorwagen- und Fahrradverkehr,
+b. die §§ 26, 31, 32 und 34–36 der Verordnung vom 4. April 1968 3 zum Bundesgesetz über den Strassenverkehr.
 § 17
-Inkrafttreten
-Der Regierungsrat beschliesst das Inkrafttreten3 dieses Gesetzes.
 
 1
 2
 3
 
+Inkrafttreten
+
+Fassung vom 18. Mai 2006 (GS 35.1007), in Kraft seit 1. Januar 2006.
 GS 16.71
 SGS 481.1, GS 23.665 und 688, GS 26.60 und 586, GS 27.495
-Durch RRB vom 13. Oktober 1981 auf den 1. Januar 1982 in Kraft gesetzt.
 
-49 - 1.1.1993
+78 - 1.1.2007
+
+1
+
+Durch RRB vom 13. Oktober 1981 auf den 1. Januar 1982 in Kraft gesetzt.
