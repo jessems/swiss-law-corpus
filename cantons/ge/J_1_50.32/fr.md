@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.32"
 title: "Arrêté étendant le champ d'application de la convention collective de travail du second œuvre conclue à Genève le 27 janvier 2003"
 lang: "fr"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/169565/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/169566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30867"
 format: "pdf"
 ---
@@ -192,6 +192,58 @@ porte effet jusqu'au 31 décembre 2006.
 
 Approuvé par le Département fédéral de l'économie le 17 janvier 2005.
 
+Arrêté étendant le champ d'application de diverses modifications à la convention collective de travail du second œuvre conclue à Genève le 27 janvier 2003
+du 23 novembre 2005 (3)
+(Entrée en vigueur : 1 er janvier 2006)
+
+LE CONSEIL D'ÉTAT,
+vu la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956, notamment son article 7, alinéa 2;
+vu la loi d'application du 24 mai 1957 de la loi précitée;
+vu son arrêté du 3 décembre 2003 étendant le champ d'application de la convention collective de travail du second œuvre et ses arrêtés ultérieurs du 8 mars 2004 et 22 décembre
+2004 en portant extension de diverses modifications apportées à la convention précitée;
+vu la requête présentée le 7 octobre 2005 par la Commission paritaire du second œuvre, au nom des parties contractantes, et sollicitant l'extension du champ d'application de diverses
+modifications à ladite convention;
+vu la publication de la requête dans la Feuille d'avis officielle du canton de Genève N o 125 du 31 octobre 2005, publication signalée dans la Feuille officielle suisse du commerce N o
+216 du 7 novembre 2005;
+considérant qu'aucune opposition n'a été formée contre cette demande dans le délai de 15 jours à dater de la publication susmentionnée;
+considérant que les conditions de la loi fédérale précitée sont remplies;
+sur la proposition du département de l'économie, de l'emploi et des affaires extérieures,
+arrête :
+Art. 1
+Le champ d'application des clauses reproduites en annexe, qui modifient la convention collective de travail du second oeuvre est étendu, à l'exception des passages imprimés en
+caractères italiques.
+Art. 2
+Le présent arrêté s'applique à tout le territoire du canton de Genève.
+Art. 3
+Les clauses étendues s'appliquent aux rapports de travail entre
+d'une part :
+tous les employeurs, toutes les entreprises et secteurs d'entreprises qui exécutent des travaux dans les métiers suivants :
+- gypserie-peinture et décoration,
+- charpente, menuiserie, ébénisterie,
+- étanchéité, couverture, toiture et façade,
+- vitrerie, encadrement, miroiterie, réparation de stores,
+- revêtement d'intérieurs,
+- marbrerie,
+- décoration d'intérieur et courtepointière,
+ayant leur siège, une succursale ou un établissement dans le canton de Genève;
+et, d'autre part :tous les travailleurs du personnel d'exploitation occupé par les employeurs ou les entreprises mentionnées ci-dessus y compris les chefs d'équipe et les contremaîtres,
+indépendamment du mode de rémunération.
+Sont exclus les employés travaillant de manière exclusive dans les parties technique et commerciale de l'entreprise.
+La modification ci-dessous ne s'applique pas aux apprentis.
+Art. 4
+Les dispositions étendues de l'avenant reproduit en annexe, relatives aux conditions minimales de travail et de salaire, au sens de l'article 2 alinéa 1er de la Loi fédérale sur les
+travailleurs détachés (Ldét - RS 823.20) et des articles 1er et 2 de son ordonnance (Odét - RS 823.201) sont également applicables aux employeurs ayant leur siège en Suisse, mais à
+l'extérieur du canton de Genève, ainsi qu'à leur employés, pour autant qu'ils exécutent un travail dans le canton de Genève. La commission paritaire de la CCT du second œuvre
+genevois est compétente pour effectuer le contrôle de ces dispositions étendues.
+Art. 5
+Les employeurs qui ont accordé à leurs travailleurs depuis le 1 er janvier 2006 une augmentation de salaire générale peuvent en tenir compte dans l'augmentation de salaire selon les
+clauses énumérées ci-après.
+Art. 6
+1 Après approbation par le Département fédéral de l'économie, le présent arrêté entre en vigueur dès le premier jour du mois qui suit sa publication dans la Feuille d'avis officielle. Il
+porte effet jusqu'au 31 décembre 2006.
+2 Il est publié dans la Feuille d'avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
+Approuvé par le Département fédéral de l'économie le 20 décembre 2005.
+
 RSG
 
 Intitulé
@@ -207,11 +259,11 @@ d'adoption vigueur
 03.12.2003 01.02.2004
 
 Modifications :
-1. arrêté étendant le champ d’application de diverses modifications à la convention collective de travail du second œuvre conclue à Genève le 27 janvier 2003 et modifiant
+1. arrêté étendant le champ d'application de diverses modifications à la convention collective de travail du second œuvre conclue à Genève le 27 janvier 2003 et modifiant
 l'arrêté du 3 décembre 2003 étendant le champ d'application de la convention collective de travail du second œuvre
-2. arrêté étendant le champ d’application de diverses modifications à la convention collective de travail du second œuvre conclue à Genève le 27 janvier 2003
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. arrêté étendant le champ d'application de diverses modifications à la convention collective de travail du second œuvre conclue à Genève le 27 janvier 2003
+3. arrêté étendant le champ d'application de diverses modifications à la convention collective de travail du second œuvre conclue à Genève le 27 janvier 2003
 
 08.03.2004 01.04.2004
 22.12.2004 01.02.2005
+23.11.2005 01.01.2006
