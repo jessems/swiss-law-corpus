@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2005-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20051201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20051201-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 27. Dezember 2005)
+vom 20. September 1999 (Stand am 24. Januar 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -161,8 +161,9 @@ Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 20
 28. Febr. 2005 (AS 2005 1247), vom 6. April 2005 (AS 2005 1827), vom 29. April 2005
 (AS 2005 2125), Ziff. II der V des EFD vom 21. Juni 2005 (AS 2005 2509), Ziff. I der V
 des EFD vom 18. Aug. 2005 (AS 2005 4237), vom 31. Aug. 2005 (AS 2005 4567), vom
-28. Sept. 2005 (AS 2005 4729), vom 31. Okt. 2005 (AS 2005 4955) und vom
-30. Nov. 2005 (AS 2005 5733).
+28. Sept. 2005 (AS 2005 4729), vom 31. Okt. 2005 (AS 2005 4955), vom 30. Nov. 2005
+(AS 2005 5733), vom 30. Nov. 2005 (AS 2005 5731) und vom 30. Dez. 2005
+(AS 2006 75) .
 SR 632.10 Anhang
 
 631.146.31
@@ -195,6 +196,8 @@ Molke in Pulverform, demineralisiert
 
 0511.
 
+0601.
+
 10 19
 00 10
 00 10
@@ -205,6 +208,8 @@ Molke in Pulverform, demineralisiert
 91 10
 99 19
 
+10 10
+
 Ziegenbutter
 Bruteier
 Vogeleier in der Schale, frisch
@@ -213,6 +218,8 @@ Vogeleier in der Schale, frisch
 Flüssigeigelb
 
 Waren dieser Nummern
+
+Tulpenzwiebeln, ruhend
 
 Verwendung
 
@@ -265,6 +272,8 @@ Schweine-, Schaf- und
 Ziegengattung sowie
 Kaninchen und das
 Hausgeflügel)
+zum Austreiben, für
+die Schnittblumenproduktion
 
 50.—
 
@@ -278,6 +287,8 @@ Hausgeflügel)
 1.—
 
 —.10
+
+––.10
 
 3
 
@@ -530,12 +541,12 @@ brutto
 
 3.—
 
-24.––
+23.––
 2.—
 –.10
 
 28.—
-24.––
+23.––
 frei
 2.—
 28.—
@@ -632,50 +643,52 @@ nicht denaturiert
 
 6
 
-zu technischen
-Zwecken
-zu Futterzwecken in
-Biobetrieben
-
-zu technischen Zwecken
-zu technischen Zwecken
-zu Futterzwecken in
-Biobetrieben
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen Zwecken
-zu Futterzwecken in
-Biobetrieben
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen Zwecken
-
 Zollansatz
 Fr. je 100 kg
 brutto
 
 1.50
 8.—
-12.––
-25.––
+11.––
+23.––
 12.50
 —.60
 
+zu technischen
+Zwecken
+zu Futterzwecken in
+Biobetrieben
+
 40.—
-26.––
+
+zu technischen Zwecken
+zu technischen Zwecken
+zu Futterzwecken in
+Biobetrieben
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen Zwecken
+zu Futterzwecken in
+Biobetrieben
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen Zwecken
 
 10.—
+
+26.––
+
 40.—
 26.––
 20.—
 20.—
 40.—
-29.––
+27.––
 20.—
 19.50
 
@@ -969,8 +982,8 @@ brutto
 
 1.50
 10.—
-8.50
-9.55
+9.70
+10.75
 
 9
 
@@ -1803,6 +1816,9 @@ Fraktionen verschiedener Fette oder Öle
 1518.
 Nicht geniessbare Mischungen
 00 19 pflanzlicher Öle
+1518.
+Nichtgeniessbare Mischungen
+00 97 von tierischen Fetten
 1701.
 Kristallzucker, fest, unbearbeitet, ohne
 11 00 Zusatz von Aroma- oder Farbstoffen
@@ -1836,11 +1852,14 @@ Zwecken
 
 zu technischen
 Zwecken
+zu technischen
+Zwecken
 zur Herstellung von
 Mannit, Sorbit, deren
 Ester und Gluconsäure
 
 1.—
+1.––
 31.58
 
 zur Raffinierung
@@ -1994,18 +2013,6 @@ Weiterverarbeitung
 
 10.––
 
-zur Herstellung von
-Produkten der
-Tarifnummer 2007
-zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
-zur Weiterverarbeitung
-zu Extrakten, Pulver
-und Flocken für die
-Lebensmittelindustrie
-zur Weiterverarbeitung
-
-–.10
-
 2008.
 2009.
 
@@ -2064,6 +2071,16 @@ Ethylalkohol, nicht denaturiert, mit
 10 00 einem Alkoholgehalt von 80 % Vol
 oder mehr
 
+zur Herstellung von
+Produkten der
+Tarifnummer 2007
+zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
+zur Weiterverarbeitung
+zu Extrakten, Pulver
+und Flocken für die
+Lebensmittelindustrie
+zur Weiterverarbeitung
+
 Zollansatz
 Fr. je 100 kg
 brutto
@@ -2071,7 +2088,7 @@ brutto
 15.—
 
 –.10
-
+–.10
 1.—
 
 1.—
@@ -2499,7 +2516,7 @@ Synthetische Filamentgarne (Elastomer49 00 fäden) aus Polyurethan, roh, gebleic
 texturiert, nicht in Aufmachung für den
 Einzelverkauf
 5404.
-Monofile (Elastomerfäden) aus Polyuret10 00 han, roh, gebleicht oder weiss mattiert
+Monofile (Elastomerfäden) aus Polyu10 00 rethan, roh, gebleicht oder weiss mattiert
 5404.
 Synthetische Monofile in Längen von
 10 00 höchstens 1,5 m, auch in Bündeln mit
@@ -2580,8 +2597,8 @@ Gewebe aus Filamentgarnen aus
 91 00
 92 00
 5408.
-Gewebe aus künstlichen Filamentgar21 00 nen, einschliesslich Gewebe aus Erzeug31 00 nissen der Nr. 5405, roh, gebleicht oder
-weiss mattiert
+Gewebe aus künstlichen Filamentgar21 00 nen, einschliesslich Gewebe aus Er31 00 zeugnissen der Nr. 5405, roh, gebleicht
+oder weiss mattiert
 
 Ausbrennstoff für die
 Stickerei
