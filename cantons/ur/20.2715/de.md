@@ -1,65 +1,52 @@
 ---
 jurisdiction: "UR"
 number: "20.2715"
-title: "REGLEMENT über die provisorische Einführung des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge"
+title: "Reglement zum Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "1995-06-01"
-source: "https://www.lexfind.ch/tolv/89037/de"
+version: "2006-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.2715/versions/511/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18000"
-format: "pdf"
+format: "lexwork"
 ---
 
-20. 2715
-(Juni 1995)
+20.2715
 
-REGLEMENT
-über die provisorische Einführung des Bundesgesetzes
-über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-(vom 12. September 1983)
+Reglement<br>zum Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenversicherung
+
+Vom 06.12.2005 (Stand 01.01.2006)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 97 Absatz 2 des Bundesgesetzes vom 25. Juni 1982
-über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)1),
+
+gestützt auf das Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht (RB 9.3102), auf die Ausführungsbestimmungen vom 16. September 2005 dazu (RB 9.3103) und auf Artikel 94 Absatz. 1 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
 
-Artikel 1
-Aufsichtsbehörde
-1 Die Volkswirtschaftsdirektion ist kantonale Aufsichtsbehörde nach Artikel
-61 BVG1).
-2 Die Volkswirtschaftsdirektion ist befugt, für die Erfüllung ihrer Aufgaben als
-Aufsichtsbehörde Fachkräfte der Finanzdirektion beizuziehen.
+###### Artikel 1 Rechtspflege
 
-Artikel 2
-Register
-Die Volkswirtschaftsdirektion führt das Register für die berufliche Vorsorge
-nach Artikel 48 BVG1).
-Artikel 32) Gericht
-1 Das Obergericht beurteilt als erste und einzige kantonale Instanz Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Anspruchsberechtigten.
-2 Soweit das Bundesrecht nichts anderes vorschreibt, richtet sich das Verfahren nach den Bestimmungen, die die Verordnung über die Verwaltungsrechtspflege3) für die verwaltungsrechtliche Klage enthält. Das Verfahren ist
-in der Regel kostenlos.
+<sup>1</sup> Das Obergericht beurteilt als erste und einzige kantonale Instanz Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Anspruchsberechtigten.
 
-1) SR 831.40
-2) Fassung gemäss LRB vom 23. März 1994, in Kraft seit 1. Juni 1995
-3) RB 2.2345
+<sup>2</sup> Soweit das Bundesrecht nichts anderes vorschreibt, richtet sich das Verfahren nach den Bestimmungen, die die Verordnung über die Verwaltungsrechtspflege (RB 2.2345) für die verwaltungsrechtliche Klage enthält. Das Verfahren ist in der Regel kostenlos.
 
-1
+<sup>3</sup> Im Übrigen gilt Artikel 25 des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht (RB 9.3102) und Artikel 14 der Ausführungsbestimmungen dazu (RB 9.3103).
 
-20. 2715
-(Juni 1995)
+###### Artikel 2 Aufhebung bisherigen Rechts
 
-Artikel 4
-Änderung bisherigen Rechts
-Das Reglement vom 28. Februar 1983 über die Organisation der Regierungs- und Verwaltungstätigkeit1) wird wie folgt geändert:
-...2)
-Artikel 5
-Inkrafttreten
-Dieses Reglement tritt nach Genehmigung durch den Bundesrat3) am 1. Januar 1984 in Kraft.
-Im Namen des Regierungsrates
-Der Landammann: Hansheiri Dahinden
-Der Kanzleidirektor: Dr. Peter Huber
+<sup>1</sup> Das Reglement vom 12. September 1983 über die provisorische Einführung des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge wird aufgehoben.
 
-1) RB 2.3322
-2) Die Änderungen wurden im entsprechenden Erlass eingefügt.
-3) Vom Bundesrat genehmigt am 18. November 1983
+###### Artikel 3 Inkrafttreten und Kenntnisgabe
 
-2
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2006 in Kraft. Es ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.
+
+AB 16.12.2005
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 06.12.2005 | 01.01.2006 | Erlass | Erstfassung | AB 16.12.2005 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.12.2005 | 01.01.2006 | Erstfassung | AB 16.12.2005 |
