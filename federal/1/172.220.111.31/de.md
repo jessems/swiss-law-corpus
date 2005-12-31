@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV)"
 short: "VBPV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20020101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Bundespersonalverordnung
 172.220.111.31
 
 (VBPV)
-vom 6. Dezember 2001 (Stand am 28. Dezember 2001)
+vom 6. Dezember 2001 (Stand am 17. Januar 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 116 Absatz 1 der Bundespersonalverordnung
@@ -73,7 +73,6 @@ SR 172.220.111.3
 1
 
 172.220.111.31
-
 Art. 3
 
 Bundespersonal
@@ -83,11 +82,12 @@ Leistungs- und Verhaltensziele
 
 1 Die Leistungsziele beziehen sich auf die Arbeits- und Projektergebnisse.
 2 Die Verhaltensziele beziehen sich auf die Fachkompetenz, die Selbstkompetenz,
+
 die Sozialkompetenz und die Führungskompetenz. Ein weiteres Verhaltensziel kann
 frei gewählt werden.
 3 Die vereinbarten Leistungs- und Verhaltensziele werden in Worten oder Prozenten
-gewichtet.
 
+gewichtet.
 Art. 4
 
 Durchführung
@@ -103,11 +103,13 @@ Kenntnisnahme und Auswertung
 
 1 Der oder die nächsthöhere Vorgesetzte nimmt von der Zusammenfassung und dem
 
-Gesamtbild der Personalbeurteilung Kenntnis. Er oder sie kann Einsicht in das ganze Beurteilungsdossier nehmen.
+Gesamtbild der Personalbeurteilung Kenntnis. Er oder sie kann Einsicht in das ganze
+Beurteilungsdossier nehmen.
 2 Die Personalverantwortlichen werten die Gesamtergebnisse zur Unterstützung des
-Controllings aus und erstellen eine Statistik. Diese gibt Auskunft über die Verteilung des Personals auf die fünf Beurteilungsstufen nach Artikel 17 Absatz 1 BPV
-und ist namentlich nach Sprache, Alter und Geschlecht der Angestellten aufgeschlüsselt.
 
+Controllings aus und erstellen eine Statistik. Diese gibt Auskunft über die Verteilung
+des Personals auf die fünf Beurteilungsstufen nach Artikel 17 Absatz 1 BPV und ist
+namentlich nach Sprache, Alter und Geschlecht der Angestellten aufgeschlüsselt.
 Art. 6
 
 Differenzbereinigung
@@ -122,6 +124,7 @@ schriftlich eine Überprüfung verlangen. Diese führt mit beiden am strittigen 
 
 Stelle innerhalb des Amtes vor, bei der schriftlich eine weitere gesprächsweise Überprüfung verlangt werden kann. Es gelten die gleichen Fristen.
 3 Im Differenzbereinigungsverfahren kann die Mitarbeiterin oder der Mitarbeiter
+
 eine Person ihres Vertrauens beiziehen und dieser Einsicht in die Unterlagen gewähren.
 
 2
@@ -161,8 +164,8 @@ um höchstens drei Jahre verlängert werden.
 
 der angestellten Person oder in betrieblich begründeten Fällen mit ihrer Zustimmung
 das Arbeitsverhältnis bis längstens zum vollendeten 65. Altersjahr um jeweils ein
-Jahr verlängert werden, sofern die Funktion weiterhin ausgeübt werden muss und
-die angestellte Person deren Anforderungen genügt.
+Jahr verlängert werden, sofern die Funktion weiterhin ausgeübt werden muss und die
+angestellte Person deren Anforderungen genügt.
 
 4. Kapitel: Leistungen des Arbeitgebers
 1. Abschnitt: Lohn
@@ -171,9 +174,9 @@ Art. 9
 Lohnentwicklung
 (Art. 39 BPV)
 
-1 Lohnerhöhungen, die gestützt auf die Personalbeurteilung erfolgen, werden auf
+1 Lohnerhöhungen, die gestützt auf die Personalbeurteilung erfolgen, werden auf den
 
-den 1. Januar des folgenden Jahres wirksam.
+1. Januar des folgenden Jahres wirksam.
 2 Wenn das Arbeitsverhältnis während des Jahres beginnt, wird eine Lohnerhöhung
 
 für das Folgejahr in der Regel anteilsmässig berechnet.
@@ -215,6 +218,7 @@ e.
 der auf dem Lohn und den Zulagen zum Lohn nach den Buchstaben a–d entrichtete Teuerungsausgleich (Art. 44 BPV).
 
 3 Der Ortszuschlag (Art. 43 BPV) und die Betreuungszulage (Art. 51 BPV) werden
+
 in zwölf Teilen ausbezahlt.
 4 Der 13. Teil der Leistungen nach Absatz 2 wird wie folgt ausbezahlt:
 
@@ -245,8 +249,11 @@ Vergütung für Sonntags- und Nachtarbeit
 1 Für an Sonn- und Feiertagen geleistete angeordnete Arbeitsstunden wird eine Ver-
 
 gütung in der Höhe von 33 Prozent des Stundenlohnes ausgerichtet.
-2 Als vergütungsberechtigte Feiertage gelten die in Artikel 66 Absatz 3 BPV genannten sowie vier weitere vom EPA bezeichnete Feiertage.
+2 Als vergütungsberechtigte Feiertage gelten die in Artikel 66 Absatz 3 BPV ge-
+
+nannten sowie vier weitere vom EPA bezeichnete Feiertage.
 3 Für jede angeordnete Stunde Nachtarbeit zwischen 20 und 6 Uhr beziehungsweise
+
 am Samstag ab 18 Uhr werden 6 Franken vergütet.
 4 Für die Angestellten der industriellen Betriebe richten sich die Vergütungen ge-
 
@@ -348,6 +355,7 @@ Stundenlohn und Zuschläge auf dem Stundenlohn
 aus Jahreslohn, Ortszuschlag und Betreuungszulage. Der 13. Monatslohn ist im
 Stundenlohn inbegriffen.
 2 Angestellte im Stundenlohn erhalten anstelle der Lohnfortzahlung bei Krankheit
+
 einen Zuschlag von 2,5 Prozent.
 3 Der Zuschlag anstelle des Ferienanspruchs beträgt:
 
@@ -416,8 +424,8 @@ HRK angehören.
 2 Der Antrag auf Höhereinreihung kann sich auf eine Einzelstelle oder eine Funkti-
 
 onsgruppe beziehen. Bei einer Funktionsgruppe oder bei allfälligen Auswirkungen
-einer Höhereinreihung auf das Einreihungsgefüge berücksichtigt die HRK neben
-den Bewertungsvorschriften die finanziellen Folgen.
+einer Höhereinreihung auf das Einreihungsgefüge berücksichtigt die HRK neben den
+Bewertungsvorschriften die finanziellen Folgen.
 3 Der Antrag eines Departements ist angenommen, wenn ihm vier andere Departe-
 
 mente zustimmen.
@@ -500,8 +508,7 @@ b.
 für überlebende Ehegattinnen, Ehegatten, Lebenspartner oder Lebenspartnerinnen:
 1. mit Anspruch auf Hinterlassenenrenten nach dem Bundesgesetz vom
 20. Dezember 19466 über die Alters- und Hinterlassenenversicherung
-(AHVG) und SUVA, mit Kindern: 100 Prozent des massgebenden
-Verdienstes nach Buchstabe a,
+(AHVG) und SUVA, mit Kindern: 100 Prozent des massgebenden Verdienstes nach Buchstabe a,
 2. mit Anspruch auf Hinterlassenenrenten nach AHVG und SUVA, ohne
 Kinder: 85 Prozent des massgebenden Verdienstes nach Buchstabe a,
 3. ohne Anspruch auf Hinterlassenenrenten nach AHVG und SUVA, ohne
@@ -583,7 +590,6 @@ SR 832.20
 9
 
 172.220.111.31
-
 Art. 29
 
 Bundespersonal
@@ -612,6 +618,7 @@ und die Telearbeit.
 
 stellten Person schriftlich vereinbart, sofern es betrieblich und finanziell möglich ist.
 3 Die Bestimmungen über die gleitende Arbeitszeit (Art. 28 und 29) sind auch bei
+
 der flexiblen Arbeitszeit gültig. Bei der Jahresarbeitszeit (Art. 32) ist die Regelung
 des Zeitsaldos nicht anwendbar.
 4 Für die Behandlung von Zeitguthaben werden die Bestimmungen über die Ferien
@@ -634,9 +641,7 @@ duktion ist auf zwei zusätzliche Ferienwochen oder zusätzliche 4 Prozent Lohn 
 4 In der 32. oder einer höheren Lohnklasse eingereihte Angestellte können Varianten
 
 nicht vereinbaren, die eine längere Wochenarbeitszeit mit mehr Lohn kombinieren.
-5 Die vom Beschäftigungsgrad abhängigen Zulagen zum Lohn
-
-(Art. 43 ff. BPV)
+5 Die vom Beschäftigungsgrad abhängigen Zulagen zum Lohn (Art. 43 ff. BPV)
 
 dürfen 100 Prozent nicht übersteigen.
 Art. 32
@@ -722,7 +727,6 @@ SR 822.111
 11
 
 172.220.111.31
-
 Art. 38
 
 Bundespersonal
@@ -783,7 +787,8 @@ aktive Teilnahme oder Mitwirkung an bedeutenden Kultur- oder Sportanlässen: die
 b.
 
 Tätigkeit in Berufsverbänden des Bundespersonals:
-1. für den Zentralpräsidenten oder die Zentralpräsidentin: die erforderliche Zeit, bis 40 Arbeitstage pro Jahr,
+1. für den Zentralpräsidenten oder die Zentralpräsidentin: die erforderliche
+Zeit, bis 40 Arbeitstage pro Jahr,
 2. für die Mitglieder der Geschäftsleitung oder des Zentralvorstandes: die
 erforderliche Zeit, bis 20 Arbeitstage pro Jahr,
 3. für übrige Funktionäre und Funktionärinnen: die für die Tätigkeit in
@@ -828,8 +833,7 @@ für die Pflege von unerwartet schwer erkrankten oder verunfallten Familienmitgl
 
 d.
 
-beim Tod des Ehegatten oder der Ehegattin, des Lebenspartners oder der
-Lebenspartnerin, eines Elternteils oder Kindes: 3 Arbeitstage;
+beim Tod des Ehegatten oder der Ehegattin, des Lebenspartners oder der Lebenspartnerin, eines Elternteils oder Kindes: 3 Arbeitstage;
 
 e.
 
@@ -884,7 +888,6 @@ oder eine andere Abrechnungsstelle des Bundes dafür aufkommen.
 13
 
 172.220.111.31
-
 Art. 42
 
 Bundespersonal
@@ -947,42 +950,46 @@ Vergütung bei Benützung privater Motorfahrzeuge
 Bei bewilligter Benützung eines privaten Motorfahrzeuges auf Dienstreisen beträgt
 die Kilometerentschädigung für ein Auto 60 Rappen, für ein Motorrad oder einen
 Roller 25 Rappen.
+Art. 47
 
+Flugreisen
+(Art. 72 Abs. 2 Bst. a und b BPV)
+
+1 Für Flugreisen von der Schweiz ins Ausland, vom Ausland ins Ausland oder vom
+
+Ausland in die Schweiz gelten folgende Bedingungen:
 14
 
 Verordnung des EFD zur Bundespersonalverordnung
 
-Art. 47
-
 172.220.111.31
-
-Flugreisen
-(Art. 72 Abs. 2 Bst. a und b)
-
-1 Für Flugreisen gelten folgende Bedingungen:
 
 a.
 
-Flüge innerhalb der IATA-Zone Europa für:
-1. Angestellte nach Artikel 2 Absatz 1 BPV: kostengünstigstes Arrangement der Business-Klasse einer IATA-Fluggesellschaft,
-2. übrige Angestellte: kostengünstigstes Arrangement der EconomyKlasse einer IATA-Fluggesellschaft;
+bis zu einer Reisedauer von 3 Stunden (ab Abflug bis zur Landung an der
+Enddestination): kostengünstigstes Arrangement der Economy-Klasse einer
+IATA-Fluggesellschaft für alle Angestellten;
 
 b.
 
-Flüge ausserhalb der IATA-Zone Europa für sämtliche Angestellten: kostengünstigstes Arrangement der Business-Klasse einer IATA-Fluggesellschaft;
+bei einer Reisedauer von mehr als 3 Stunden (ab Abflug bis zur Landung an
+der Enddestination): kostengünstigstes Arrangement der Business-Klasse
+einer IATA-Fluggesellschaft für alle Angestellten;
 
 c.
 
-Flüge in der 1. Klasse: wenn zwingende Gründe dies erfordern, nach Rücksprache mit dem EPA.
+eine höhere Klasse kann durch die zuständige Stelle bewilligt werden, wenn
+zwingende Gründe dies erfordern.10
 
 2 Mit Bewilligung des zuständigen Generalsekretariates können Angestellte anstelle
 
 des von der Bundesreisezentrale ausgewählten Fluges ein eigenes Flugarrangement
 auf dieser Route wählen, sofern dem Bund dadurch keine Mehrkosten entstehen.
 3 Ist das von den Angestellten gewählte Flugarrangement an die Bedingung eines
+
 ein- oder mehrtägigen Aufenthaltes am Bestimmungsort geknüpft (Spezialarrangement) und gelten diese Tage nicht als Arbeitszeit, so können den Angestellten die
-Übernachtungskosten für den ersten freien Tag am Bestimmungsort vergütet werden.
-Die Gesamtkosten für Flug und Übernachtung dürfen die Kosten des von der Bundesreisezentrale vorgeschlagenen Flugarrangements nicht übersteigen.
+Übernachtungskosten für den ersten freien Tag am Bestimmungsort vergütet werden. Die Gesamtkosten für Flug und Übernachtung dürfen die Kosten des von der
+Bundesreisezentrale vorgeschlagenen Flugarrangements nicht übersteigen.
 4 Die Bundesreisezentrale kann ein durch die Angestellten vorgeschlagenes Spezial-
 
 arrangement aus Gründen der Sicherheit oder wegen ungenügenden Versicherungsschutzes verweigern.
@@ -997,7 +1004,7 @@ und Teilnahme an internationalen Konferenzen
 üblichen, vertretbaren Kosten.
 2 Vorbehalten bleiben die Kostenregelungen nach den Richtlinien des Bundesrates
 
-vom 24. November 199910 für die Entsendung von Delegationen an internationale
+vom 24. November 199911 für die Entsendung von Delegationen an internationale
 Konferenzen sowie für deren Vorbereitung und Folgearbeiten.
 Art. 49
 
@@ -1007,6 +1014,7 @@ Vergütung bei Umzug aus dienstlichen Gründen
 1 Den Angestellten werden die Umzugskosten vergütet, wenn:
 
 10
+11
 
 a.
 
@@ -1016,6 +1024,7 @@ b.
 
 der Arbeitgeber den Bezug oder das Verlassen einer Dienstwohnung veranlasst.
 
+Fassung gemäss Ziff. I der V des EFD vom 8. Dez. 2005 (AS 2006 17).
 BBl 2000 222
 
 15
@@ -1024,7 +1033,9 @@ BBl 2000 222
 
 Bundespersonal
 
-2 Erfolgt der Auszug aus einer Dienstwohnung wegen Beendigung des Arbeitsverhältnisses, so werden keine Umzugskosten vergütet.
+2 Erfolgt der Auszug aus einer Dienstwohnung wegen Beendigung des Arbeitsver-
+
+hältnisses, so werden keine Umzugskosten vergütet.
 3 Die Departemente regeln die Einzelheiten in ihrem Bereich.
 
 Art. 50
@@ -1040,6 +1051,7 @@ Jahr ausrichten.
 
 tationspflichten sowie der Einbezug des Ehegatten oder der Ehegattin beziehungsweise des Lebenspartners oder der Lebenspartnerin angemessen berücksichtigt.
 3 Die Departementsvorsteher und -vorsteherinnen sowie der Bundeskanzler oder die
+
 Bundeskanzlerin können weiteren Angestellten aus ihrem Zuständigkeitsbereich die
 Ausrichtung von Pauschalen bewilligen, sofern diese mit wiederkehrenden Repräsentationspflichten betraut sind.
 4 In begründeten Einzelfällen können im Einvernehmen mit dem EPA Repräsenta-
@@ -1077,6 +1089,7 @@ Treueprämie
 
 angestellten Person unter Einschluss der versicherten Zulagen bezogen wird.
 4 Bei unregelmässiger Arbeit oder unterschiedlichem Beschäftigungsgrad wird die
+
 Treueprämie entsprechend dem durchschnittlichen Beschäftigungsgrad der letzten
 fünf Jahre ausgerichtet. Basis für die Berechnung des Barbetrages ist der im Zeitpunkt der Fälligkeit auf 100 Prozent aufgerechnete Jahreslohn.
 
@@ -1210,13 +1223,12 @@ satz 1 BPV zusammen mit dem Erwerbseinkommen, das eine Person nach dem Ausscheid
 den Lohn, den Ortszuschlag und die versicherten Zulagen einer vergleichbaren angestellten Person, so werden die Pensionskassenleistungen gekürzt.
 2 Das Erwerbseinkommen nach Absatz 1 wird um die Abzüge vermindert, die nach
 
-der Verordnung des EFD vom 10. Februar 199311 über den Abzug von Berufskosten
+der Verordnung des EFD vom 10. Februar 199312 über den Abzug von Berufskosten
 der unselbstständigen Erwerbstätigkeit bei der direkten Bundessteuer zulässig sind.
 Eine Pauschalisierung, namentlich bei einer selbstständigen Erwerbstätigkeit, ist
 möglich.
-3 Von einer Anrechnung kann ganz oder teilweise abgesehen werden, wenn sie eine
-soziale Härte darstellen würde oder aus andern Gründen als unbillig erscheint.
-11
+
+12
 
 18
 
@@ -1224,9 +1236,12 @@ SR 642.118.1
 
 Verordnung des EFD zur Bundespersonalverordnung
 
-Art. 59
-
 172.220.111.31
+
+3 Von einer Anrechnung kann ganz oder teilweise abgesehen werden, wenn sie eine
+
+soziale Härte darstellen würde oder aus andern Gründen als unbillig erscheint.
+Art. 59
 
 Dienstwohnung
 (Art. 90 BPV)
@@ -1264,6 +1279,7 @@ oder Unfall der Arbeit fernbleiben müssen.
 
 digen Stelle ein ärztliches Zeugnis ein. Bei wiederholten krankheitsbedingten Abwesenheiten kann diese Frist verkürzt werden.
 3 Verunmöglichen Krankheit oder Unfall im Ausland die Rückreise, so hat ein Arzt
+
 oder eine Ärztin zu bescheinigen, wie lange die Reiseunfähigkeit dauert.
 4 Wird ein Kur- oder Erholungsaufenthalt verordnet, so reicht die angestellte Person
 
@@ -1275,19 +1291,19 @@ Meldepflicht
 1 Die angestellte Person macht ihrer Organisationseinheit wahrheitsgetreu die für die
 
 Festlegung und Ausrichtung von Leistungen des Arbeitgebers erforderlichen Angaben, namentlich den Wohnort, das Alter der Kinder und allfällige bezahlte Tätigkeiten zu Gunsten Dritter.
-2 Ist die angestellte Person aus dem Arbeitsverhältnis ausgeschieden und bezieht sie
-
-Leistungen nach den Artikeln 33 Absatz 5, 34 Absatz 2, 63 und 79 Absatz 6 BPV,
-
 19
 
 172.220.111.31
 
 Bundespersonal
 
-so meldet sie anderweitige Renten- oder Erwerbseinkommen wahrheitsgetreu der
+2 Ist die angestellte Person aus dem Arbeitsverhältnis ausgeschieden und bezieht sie
+
+Leistungen nach den Artikeln 33 Absatz 5, 34 Absatz 2, 63 und 79 Absatz 6 BPV, so
+meldet sie anderweitige Renten- oder Erwerbseinkommen wahrheitsgetreu der
 Organisationseinheit, bei der sie zuletzt angestellt war.
 3 Die Angestellten sind in geeigneter Form auf die Meldepflichten nach Absatz 1
+
 und 2 aufmerksam zu machen.
 
 6. Kapitel: Mitwirkung und Sozialpartnerschaft
@@ -1327,29 +1343,29 @@ Aufhebung bisherigen Rechts
 
 Die folgenden Erlasse werden aufgehoben:
 
-12
 13
 14
 15
+16
 
 20
 
 1.
 
-Verordnung des EFD vom 5. Dezember 198612 über die Anrechnung von
+Verordnung des EFD vom 5. Dezember 198613 über die Anrechnung von
 Reisezeiten;
 
 2.
 
-Verordnung des EFD vom 18. Dezember 198713 über Ruhetage für das Personal der allgemeinen Bundesverwaltung;
+Verordnung des EFD vom 18. Dezember 198714 über Ruhetage für das Personal der allgemeinen Bundesverwaltung;
 
 3.
 
-Verordnung des EFD vom 30. Juni 198714 über das anrechenbare Einkommen und die Ablieferung bei Nebenbeschäftigungen;
+Verordnung des EFD vom 30. Juni 198715 über das anrechenbare Einkommen und die Ablieferung bei Nebenbeschäftigungen;
 
 4.
 
-Verordnung des EFD vom 21. Dezember 197215 über den Ortszuschlag des
+Verordnung des EFD vom 21. Dezember 197216 über den Ortszuschlag des
 Beamtengesetzes;
 
 [AS 1987 25, 1995 5128]
@@ -1363,41 +1379,40 @@ Verordnung des EFD zur Bundespersonalverordnung
 
 5.
 
-Verordnung des EFD vom 5. Mai 198916 für die begutachtende Kommission
+Verordnung des EFD vom 5. Mai 198917 für die begutachtende Kommission
 für Stellenbewertung in der allgemeinen Bundesverwaltung (V BeKo I);
 
 6.
 
-Verordnung des EFD vom 1. September 198917 der begutachtenden Kommission für die Bewertung höherer Stellen (V BeKo II);
+Verordnung des EFD vom 1. September 198918 der begutachtenden Kommission für die Bewertung höherer Stellen (V BeKo II);
 
 7.
 
-Verordnung des EFD vom 18. Dezember 198718 über die Vergütung von
+Verordnung des EFD vom 18. Dezember 198719 über die Vergütung von
 Sonntagsdienst an Feiertagen;
 
 8.
 
-Verordnung des EFD vom 4. November 199119 über den Pikettdienst in der
+Verordnung des EFD vom 4. November 199120 über den Pikettdienst in der
 allgemeinen Bundesverwaltung;
 
 9.
 
-Verordnung des EFD vom 30. Juni 198720 über das Dienstaltersgeschenk;
+Verordnung des EFD vom 30. Juni 198721 über das Dienstaltersgeschenk;
 
-10. Verordnung des EFD vom 18. Dezember 198721 über Ferien für das Personal der allgemeinen Bundesverwaltung;
-11. Geschäftsordnung des EFD vom 3. Februar 199722 der paritätischen Beschwerdeinstanz nach dem Beamtengesetz;
-12. Verordnung des EFD vom 13. September 199323 über die befristete Anstellung arbeitsloser Lehrabgänger und Lehrabgängerinnen;
-13. Verordnung des EFD vom 17. Februar 196024 über den ärztlichen Dienst der
+10. Verordnung des EFD vom 18. Dezember 198722 über Ferien für das Personal der allgemeinen Bundesverwaltung;
+11. Geschäftsordnung des EFD vom 3. Februar 199723 der paritätischen Beschwerdeinstanz nach dem Beamtengesetz;
+12. Verordnung des EFD vom 13. September 199324 über die befristete Anstellung arbeitsloser Lehrabgänger und Lehrabgängerinnen;
+13. Verordnung des EFD vom 17. Februar 196025 über den ärztlichen Dienst der
 allgemeinen Bundesverwaltung;
-14. Verordnung des EFD vom 14. November 198925 über die Arbeit an Bildschirmgeräten;
-15. Verordnung des EFD vom 5. Juni 199126 über die Reallohnerhöhung 1991;
-16. Verordnung des EFD vom 20. Dezember 199527 über die flexible Arbeitszeit
+14. Verordnung des EFD vom 14. November 198926 über die Arbeit an Bildschirmgeräten;
+15. Verordnung des EFD vom 5. Juni 199127 über die Reallohnerhöhung 1991;
+16. Verordnung des EFD vom 20. Dezember 199528 über die flexible Arbeitszeit
 in der allgemeinen Bundesverwaltung (FLAZV);
-17. Verordnung des EFD vom 18. April 199128 über die Spesenvergütung bei
+17. Verordnung des EFD vom 18. April 199129 über die Spesenvergütung bei
 dienstlicher Abwesenheit;
-18. Verfügung des EFD vom 26. August 196829 betreffend massgebender Verdienst für die Berechnung der Fürsorgeleistungen des Bundes bei Betriebsunfällen.
+18. Verfügung des EFD vom 26. August 196830 betreffend massgebender Verdienst für die Berechnung der Fürsorgeleistungen des Bundes bei Betriebsunfällen.
 
-16
 17
 18
 19
@@ -1411,6 +1426,7 @@ dienstlicher Abwesenheit;
 27
 28
 29
+30
 
 [AS 1990 927]
 [AS 1989 2344]
@@ -1430,7 +1446,6 @@ dienstlicher Abwesenheit;
 21
 
 172.220.111.31
-
 Art. 65
 
 Bundespersonal
@@ -1443,7 +1458,7 @@ Die Bewertung der Funktionen nach Artikel 52 Absatz 4 BPV richtet sich sinngemä
 Art. 66
 
 Übergangsbestimmung für die Auszahlung von Fürsorgeleistungen
-nach Artikel 62 der Beamtenordnung 1 vom 10. November 195930
+nach Artikel 62 der Beamtenordnung 1 vom 10. November 195931
 und von Leistungen des Arbeitgebers nach Artikel 63 BPV
 
 1 Bis zur Überführung der Angestellten in die Pensionskasse des Bundes PUBLICA
@@ -1464,30 +1479,28 @@ der Treueprämie
 15 und weniger als 20 Anstellungsjahre aufweisen und bis zur Pensionierung keine
 Treueprämie erhalten haben, erhalten in Abweichung von Artikel 52 Absatz 1 die
 Treueprämie anteilsmässig ausgerichtet.
-2 Für jeden ganzen Monat nach Vollendung des 15. Anstellungsjahres wird ein
-Sechzigstel der Treueprämie ausgerichtet.
+2 Für
 
+jeden ganzen Monat nach Vollendung des 15. Anstellungsjahres wird ein
+Sechzigstel der Treueprämie ausgerichtet.
 Art. 68
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-30
+31
 
 22
 
 [AS 1959 1103, 1962 279 1229, 1964 595, 1968 111 1655, 1971 70, 1973 133, 1974 1,
-1976 2699, 1977 1413, 1979 1287, 1982 938, 1984 394, 1986 193 2091, 1987 941,
-1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642, 1992 3, 1993
-820 Anhang Ziff. 1 1565Art. 13 Abs. 1 2812, 1994 2 269 364, 1995 3 3867Anhang Ziff.
-8 5067, 1997 230 299, 1998 726, 2000 419 Anhang Ziff. I 2953. AS 2001 2197 Anhang
-Ziff. I 2]
+1976 2699, 1977 1413, 1979 1287, 1982 938, 1984 394, 1986 193 2091, 1987 941, 1988
+7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642, 1992 3, 1993 820 Anhang Ziff. 1 1565Art. 13 Abs. 1 2812, 1994 2 269 364, 1995 3 3867Anhang Ziff. 8 5067,
+1997 230 299, 1998 726, 2000 419 Anhang Ziff. I 2953. AS 2001 2197 Anhang Ziff. I 2]
 
 Verordnung des EFD zur Bundespersonalverordnung
 
 172.220.111.31
-
 Anhang 1
 (Art. 11)
 
@@ -1530,7 +1543,8 @@ für die Abgelegenheit erhalten oder wegen ihrer Lage oberhalb von 1200 m ü.M. 
 die Stufe 2 eingereiht sind. Allfällige Zuschläge für die Höhe sind in der Einstufung
 eingeschlossen.
 Teil 2 enthält die Betriebe und Betriebsteile, die mit dem Stammbetrieb weiterhin
-eine Einheit bilden, jedoch aus örtlichen oder betrieblichen Gründen an einen andern Ort verlegt wurden.
+eine Einheit bilden, jedoch aus örtlichen oder betrieblichen Gründen an einen andern
+Ort verlegt wurden.
 4. Auslandzulagen in den Gemeinden der ausländischen Grenzzone
 1.
 
@@ -1546,7 +1560,6 @@ Die Höhe des Zuschlags ist in Teil 3 aufgeführt.
 23
 
 172.220.111.31
-
 c.
 
 24
@@ -1829,18 +1842,30 @@ Arnex-sur-Orbe
 
 172.220.111.31
 
+Bundespersonal
+
 Gemeinde
 Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
 
 4061
 602
 5144
-5144
+5144 A*
 3921
 5145
 1362
 3801
-3801
+3801 A*
 5702
 5241
 5091
@@ -1854,38 +1879,32 @@ Nr.
 2822
 2001
 6191
-6051
-3702
+6051 *
+3702 *
 322
 2173
 6401
 4223
 5302
 5451
-3681
-3681
+3681 *
+3681 A*
 2122
 2174
 6603
 6604
 6082
-6231
-1701
-51
-
-26
-
-Arbeitsort
+6231 *
 
 Arni (AG)
 Arni (BE)
 Arogno
-A* Arogno-Valmara/Pugera
+Arogno-Valmara/Pugera
 Arosa
 Arosio
 Arth
 Arvigo
-A* Arvigo/Landarenca
+Arvigo/Landarenca
 Arzier
 Arzo
 Ascona
@@ -1899,9 +1918,7 @@ Auenstein
 Augst
 Aumont
 Ausserberg
-*
 Ausserbinn
-*
 Ausserferrera
 Auswil
 Autigny
@@ -1909,28 +1926,14 @@ Auvernier
 Auw
 Avegno
 Avenches
-*
 Avers
-A* Avers-am Bach/Juf
+Avers-am Bach/Juf
 Avry-devant-Pont
 Avry-sur-Matran
 Avully
 Avusy
 Ayent
-*
 Ayer
-Baar
-Bachenbülach
-
-Bundespersonal
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
 
 2
 2
@@ -1971,14 +1974,23 @@ Arbeitsort
 1
 3
 
+1701
+51
+
+Baar
+Bachenbülach
+
+4
+4
+
 81
 3291
 4021
 6031
-6031
-6031
-6031
-6031
+6031 A
+6031 B
+6031 C
+6031 D
 5242
 3232
 5744
@@ -2011,7 +2023,7 @@ Arbeitsort
 1501
 5148
 5149
-5063
+5063 *
 
 Bachs
 0
@@ -2094,15 +2106,7 @@ Bedigliora
 Bedretto
 3
 
-4
-4
-
-A
-B
-C
-D
-
-*
+26
 
 Stufe
 1989
@@ -2959,52 +2963,6 @@ Stufe
 Gemeinde
 Nr.
 
-6233
-5882
-2127
-6779
-6132
-5841
-2325
-2067
-6704
-2068
-6421
-6435
-5707
-5708
-2069
-5627
-5749
-6612
-6613
-2177
-5872
-5872
-6234
-6234
-5909
-5582
-5709
-6780
-5601
-2010
-6473
-5250
-5069
-5628
-6235
-5070
-6614
-3901
-3911
-5174
-5175
-
-30
-
-*
-
 Arbeitsort
 
 Bundespersonal
@@ -3012,85 +2970,125 @@ Bundespersonal
 Stufe
 1989
 
+6233 *
 Chandolin
 3
+5882
 Chardonne
 4
+2127
 Charmey
 0
+6779
 Charmoille
 0
+6132
 Charrat
 0
+5841
 Château-d’Oex
 6
+2325
 Châtel-St-Denis
 3
+2067
 Le Châtelard
 1
+6704
 Châtillon (JU)
 0
+2068
 Châtonnaye
 2
+6421
 La Chaux-de-Fonds
 8
+6435
 La Chaux-du-Milieu
 0
+5707
 Chavannes-de-Bogis
 2
+5708
 Chavannes-des-Bois
 2
+2069
 Chavannes-les-Forts
 0
+5627
 Chavannes-près-Renens 13
+5749
 Chavornay
 2
+6612
 Chêne-Bougeries
 13
+6613
 Chêne-Bourg
 13
+2177
 Chénens
 0
+5872
 Le Chenit
 2
-A * Le Chenit/Le Brassus-D. 3
+5872 A * Le Chenit/Le Brassus-D. 3
+6234
 Chermignon
 1
-A Chermignon/Crans-Sierre 6
+6234 A Chermignon/Crans-Sierre 6
+5909
 Cheseaux-Noréaz
 1
+5582
 Cheseaux-sur-Lausanne 4
+5709
 Chéserex
 0
+6780
 Chevenez
 0
+5601
 Chexbres
 4
+2010
 Cheyres
 0
+6473
 Chézard-St-Martin
 0
+5250
 Chiasso
 5
+5069
 Chiggiogna
 0
+5628
 Chigny
 1
+6235
 Chippis
 1
+5070
 Chironico
 0
+6614
 Choulex
 9
+3901
 Chur
 6
+3911
 Churwalden
 2
-*
+5174 *
 Cimadera
 1
+5175
 Cimo
 1
+
+30
 
 Gemeinde
 Nr.
@@ -4053,9 +4051,6 @@ Nr.
 
 Arbeitsort
 
-Stufe
-1989
-
 5105
 4402
 538
@@ -4206,87 +4201,85 @@ Gelterfingen
 3334
 
 Gelterkinden
+3
 Gempen
+1
 Genestrerio
+1
 Genève
-Les Geneveys-sur-Coffr.
-Les Genevez (JU)
-Genolier
-Genthod
-Gentilino
-Gerlafingen
-Geroldswil
-Gerra (Verzasca)
-Gersau
-Gerzensee
-Geschinen
-Gettnau
-Geuensee
-Ghirone
-Giebenach
-Giez
-Giffers
-Gilly
-Gimel
-Gingins
-Giornico
-Gipf-Oberfrick
-Gisikon
-Giswil
-Giubiasco
-Givisiez
-Givrins
-Gland
-Glarus
-Glattfelden
-Glovelier
-Gluringen
-Gnosca
-Goldach
-Goldingen
-Gollion
-Gommiswald
-
-3
-1
-1
 13
+Les Geneveys-sur-Coffr. 0
+Les Genevez (JU)
 0
+Genolier
 0
-0
+Genthod
 8
+Gentilino
 3
+Gerlafingen
 4
+Geroldswil
 6
+Gerra (Verzasca)
 0
+Gersau
 0
+Gerzensee
 1
+Geschinen
 2
+Gettnau
 0
+Geuensee
 1
+Ghirone
 2
+Giebenach
 2
+Giez
 0
+Giffers
 0
+Gilly
 0
+Gimel
 1
+Gingins
 0
+Giornico
 0
+Gipf-Oberfrick
 0
+Gisikon
 1
+Giswil
 1
+Giubiasco
 4
+Givisiez
 5
+Givrins
 0
+Gland
 6
+Glarus
 1
+Glattfelden
 1
+Glovelier
 0
+Gluringen
 2
+Gnosca
 1
+Goldach
 3
+Goldingen
 0
+Gollion
 1
+Gommiswald
 0
 
 *
@@ -4316,6 +4309,9 @@ Gommiswald
 865
 
 34
+
+Stufe
+1989
 
 172.220.111.31
 
@@ -4534,7 +4530,7 @@ Gündlischwand
 1
 Günsberg
 1
-Guntershausen bei Aadorf3
+Guntershausen bei Aadorf 3
 Gunzgen
 0
 Gunzwil
@@ -6128,20 +6124,20 @@ Stufe
 5678
 700
 6718
-5259
+5259 *
 4009
 4235
-6062
+6062 *
 668
 1618
 4278
 876
-3534
+3534 *
 4831
 4107
 2428
 4255
-546
+546 A
 
 Mosnang
 Môtiers (NE)
@@ -6204,14 +6200,6 @@ Murten
 0
 0
 12
-
-*
-
-*
-
-*
-
-A
 
 546
 2810
@@ -6329,75 +6317,77 @@ Muzzano
 2495
 
 Näfels
-0
 Naters
-4
 Nax
-2
 Nebikon
-1
 Neerach
-1
 Neftenbach
-3
 Neggio
-1
 Neirivue
-0
 Nendaz
-1
 Nendaz/(Basse)
-2
 Nendaz/(Haute)
-3
 Nennigkofen
-0
 Nesslau
-1
 Netstal
-0
 Neuchâtel
-7
 Neudorf
-0
 Neuendorf
-0
 Neuenegg
-3
 Neuenegg-Thörishaus
-5
 Neuenhof
-6
 Neuenkirch
-0
-Neuhausen am Rheinfall 5
+Neuhausen am Rheinfall
 Neuheim
-3
 Neukirch an der Thur
-0
 Neunkirch
-0
 La Neuveville
-3
 Neyruz (FR)
-2
 Nidau
-8
 Niederbipp
-2
 Niederbuchsiten
-0
 Niederbüren
-0
 Niederdorf
-0
 Niedererlinsbach
-2
 Niedergesteln
-0
 Niederglatt
-4
 Niedergösgen
+
+0
+4
+2
+1
+1
+3
+1
+0
+1
+2
+3
+0
+1
+0
+7
+0
+0
+3
+5
+6
+0
+5
+3
+0
+0
+3
+2
+8
+2
+0
+0
+0
+2
+0
+4
 2
 
 90
@@ -7633,134 +7623,128 @@ Verordnung des EFD zur Bundespersonalverordnung
 Gemeinde
 Nr.
 
-843
-3883
-6288
-6289
-6290
-6291
-1406
-4283
-3651
-746
-6423
-3581
-706
-6757
-6140
-5568
-5568
-5220
-4851
-2152
-6113
-6264
-4441
-5265
-3538
-6218
-3786
-3752
-5127
-3835
-5017
-5018
-3296
-4076
-1407
-5498
-6638
-1371
-6484
-6265
-5611
-
 Arbeitsort
 
 Stufe
 1989
 
-A * Saanen-Abländschen
+843 A * Saanen-Abländschen
 7
+3883
 Saas
 0
+6288
 Saas Almagell
 4
+6289
 Saas Balen
 2
+6290
 Saas Fee
 5
+6291
 Saas Grund
 3
+1406
 Sachseln
 1
+4283
 Safenwil
 0
+3651
 Safien
 3
+746
 Safnern
 4
+6423
 La Sagne
 0
+3581
 Sagogn
 0
+706
 Saicourt
 1
+6757
 Saignelégier
 2
+6140
 Saillon
 0
+5568
 Sainte-Croix
 4
-A * Sainte-Croix/L’Auberson 5
+5568 A * Sainte-Croix/L’Auberson 5
+5220
 Sala Capriasca
 1
+4851
 Salenstein
 0
+2152
 Sâle (Gruyère)
 0
+6113
 Salgesch
 0
+6264
 Salins
 2
+4441
 Salmsach
 1
+5265
 Salorino
 0
-*
+3538 *
 Salouf
 2
+6218
 Salvan
 1
+3786
 Samedan
 8
-*
+3752 *
 Samnaun
 4
+5127
 San Nazzaro
 0
+3835
 San Vittore
 0
+5017
 Sant’Antonino
 1
-A * Sant’Antonio/Carena
+5018 A * Sant’Antonio/Carena
 1
+3296
 Sargans
 2
+4076
 Sarmenstorf
 0
+1407
 Sarnen
 1
+5498
 La Sarraz
 0
+6638
 Satigny
 6
+1371
 Sattel
 1
+6484
 Savagnier
 0
+6265
 Savièse
 2
+5611
 Savigny
 3
 
@@ -9458,10 +9442,10 @@ Wil (ZH)
 72
 2866
 230
-230
-230
-230
-230
+230 A
+230 B
+230 C
+230 D
 2501
 2502
 4322
@@ -9478,7 +9462,7 @@ Wil (ZH)
 1107
 1323
 627
-627
+627 A
 755
 2309
 4791
@@ -9568,13 +9552,6 @@ Würenlingen
 0
 3
 
-A
-B
-C
-D
-
-A
-
 53
 
 172.220.111.31
@@ -9625,6 +9602,46 @@ Yvorne
 1
 6
 1
+0
+
+628
+Zäziwil
+2868
+Zeglingen
+4183
+Zeihen
+4263
+Zeiningen
+1150
+Zell (LU)
+231
+Zell (ZH)
+6299 *
+Zeneggen
+6300
+Zermatt
+3746
+Zernez
+3746 A * Zernez-la Drossa
+4147
+Zetzwil
+2834
+Ziefen
+4518
+Zihlschlacht
+
+2
+0
+0
+0
+0
+2
+2
+6
+4
+5
+0
+0
 0
 
 887
@@ -9693,47 +9710,7 @@ Zwischbergen
 1
 5
 
-628
-Zäziwil
-2868
-Zeglingen
-4183
-Zeihen
-4263
-Zeiningen
-1150
-Zell (LU)
-231
-Zell (ZH)
-6299 *
-Zeneggen
-6300
-Zermatt
-3746
-Zernez
-3746 A * Zernez-la Drossa
-4147
-Zetzwil
-2834
-Ziefen
-4518
-Zihlschlacht
-
 54
-
-2
-0
-0
-0
-0
-2
-2
-6
-4
-5
-0
-0
-0
 
 172.220.111.31
 
@@ -9741,8 +9718,8 @@ Verordnung des EFD zur Bundespersonalverordnung
 
 Teil 2
 Ortszuschlag für verlegte Betriebe oder Betriebsteile
-Aus örtlichen oder betrieblichen Gründen an einen andern Ort verlegte Betriebe
-oder Betriebsteile, die mit dem Stammbetrieb weiterhin eine betriebliche oder funktionelle Einheit bilden oder denen regionale oder überregionale Funktionen übertragen sind, werden unter Berücksichtigung ihrer besonderen Verhältnisse eingereiht.
+Aus örtlichen oder betrieblichen Gründen an einen andern Ort verlegte Betriebe oder
+Betriebsteile, die mit dem Stammbetrieb weiterhin eine betriebliche oder funktionelle Einheit bilden oder denen regionale oder überregionale Funktionen übertragen sind, werden unter Berücksichtigung ihrer besonderen Verhältnisse eingereiht.
 Betriebe oder Betriebsteile in diesem Sinne sind:
 Betrieb/Betriebsteil
 
