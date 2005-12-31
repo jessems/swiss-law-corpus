@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordonnance du 27 février 1991 sur la protection contre les accidents majeurs (Ordonnance sur les accidents majeurs, OPAM)"
 short: "OPAM"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20050801-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection contre les accidents majeurs
 814.012
 
 (Ordonnance sur les accidents majeurs, OPAM)
-du 27 février 1991 (Etat le 12 juillet 2005)
+du 27 février 1991 (Etat le 23 août 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 10, al. 4, et 39, al. 1, de la loi du 7 octobre 1983 sur la protection
@@ -39,7 +39,7 @@ des graves dommages résultant d’accidents majeurs.
 2 Elle s’applique:
 
 a.4 aux entreprises dépassant les seuils quantitatifs des substances, des préparations ou des déchets spéciaux au sens de l’annexe 1.1;
-b.5 Aux entreprises utilisant des micro-organismes génétiquement modifiés ou
+b.5 aux entreprises utilisant des micro-organismes génétiquement modifiés ou
 pathogènes pour des activités des classes 3 ou 4 au sens de l’ordonnance du
 25 août 1999 sur l’utilisation confinée6;
 c.7 aux installations ferroviaires servant au transport ou au transbordement de
@@ -77,14 +77,14 @@ Protection de l'équilibre écologique
 
 d.
 
-Aux routes de grand transit au sens de l’ordonnance du 6 juin 19839 concernant les routes de grand transit, lorsqu’elles sont utilisées pour le transport
+aux routes de grand transit au sens de l’ordonnance du 6 juin 19839 concernant les routes de grand transit, lorsqu’elles sont utilisées pour le transport
 ou le transbordement de marchandises dangereuses au sens de l’ordonnance
 du 17 avril 198510 relative au transport des marchandises dangereuses par
 route (SDR) ou au sens des accords internationaux en la matière;
 
 e.
 
-Au Rhin, lorsqu’il est utilisé pour transporter ou transborder des marchandises dangereuses au sens du règlement du 29 avril 197011 pour le transport de
+au Rhin, lorsqu’il est utilisé pour transporter ou transborder des marchandises dangereuses au sens du règlement du 29 avril 197011 pour le transport de
 matières dangereuses sur le Rhin (ADNR).
 
 3 L’autorité d’exécution est habilitée à appliquer de cas en cas la présente ordon-
@@ -117,12 +117,12 @@ les voies de communication en dehors des entreprises sur lesquels des matières 
 
 a.
 
-Aux installations de transport par conduites soumises à la loi du 4 octobre
+aux installations de transport par conduites soumises à la loi du 4 octobre
 196314 sur les installations de transport par conduites;
 
 b.
 
-Aux installations et aux moyens de transport soumis à la législation sur
+aux installations et aux moyens de transport soumis à la législation sur
 l’énergie nucléaire et sur la protection contre les radiations, dans la mesure
 où leurs radiations pourraient causer des dommages à la population ou à
 l’environnement.
@@ -172,11 +172,11 @@ déchets spéciaux, les micro-organismes ou les marchandises dangereuses.16
 entreprise ou sur une voie de communication et qui a des conséquences graves:
 a.
 
-Hors de l’aire de l’entreprise;
+hors de l’aire de l’entreprise;
 
 b.
 
-Sur la voie de communication elle-même ou en dehors de celle-ci.
+sur la voie de communication elle-même ou en dehors de celle-ci.
 
 5 Le risque est déterminé par l’ampleur des dommages que subirait la population ou
 
@@ -237,25 +237,26 @@ Rapport succinct du détenteur
 rapport succinct qui comprendra:
 a.
 
-Une brève description de l’entreprise, un plan de situation et des informations sur le voisinage;
+une brève description de l’entreprise, un plan de situation et des informations
+sur le voisinage;
 
 b.17 une liste indiquant les quantités maximales de substances, de préparations ou
 de déchets spéciaux présents dans l’entreprise et qui dépassent les seuils
 quantitatifs fixés à l’annexe 1.1, ainsi que les seuils quantitatifs applicables;
-c.18 L’évaluation du risque au sens de l’art. 8 de l’ordonnance du 25 août 1999
+c.18 l’évaluation du risque au sens de l’art. 8 de l’ordonnance du 25 août 1999
 sur l’utilisation confinée19;
 d.
 
-Les informations ayant servi de base à la conclusion éventuelle de contrats
+les informations ayant servi de base à la conclusion éventuelle de contrats
 d’assurance de chose et de responsabilité civile;
 
 e.
 
-Des indications sur les mesures de sécurité;
+des indications sur les mesures de sécurité;
 
 f.
 
-Une estimation de l’ampleur des dommages que pourrait subir la population
+une estimation de l’ampleur des dommages que pourrait subir la population
 ou l’environnement à la suite d’accidents majeurs.
 
 2 Le détenteur d’une voie de communication est tenu de remettre à l’autorité d’exé-
@@ -271,16 +272,16 @@ cution un rapport succinct qui comprendra:
 
 a.
 
-Une brève description de la construction et de l’équipement de la voie de
+une brève description de la construction et de l’équipement de la voie de
 communication, un plan de situation et des informations sur le voisinage;
 
 b.
 
-Des indications sur le volume et la structure du trafic, sur le type et la fréquence des accidents survenus sur la voie de communication;
+des indications sur le volume et la structure du trafic, sur le type et la fréquence des accidents survenus sur la voie de communication;
 
 c.
 
-Des indications sur les mesures de sécurité;
+des indications sur les mesures de sécurité;
 
 Nouvelle teneur selon le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et la modification
 du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
@@ -295,7 +296,7 @@ d.
 
 814.012
 
-Une estimation de la probabilité d’occurrence d’un accident majeur entraînant de graves dommages pour la population ou l’environnement.
+une estimation de la probabilité d’occurrence d’un accident majeur entraînant de graves dommages pour la population ou l’environnement.
 
 3 En cas de modification sensible des conditions d’exploitation ou si des faits nou-
 
@@ -309,12 +310,12 @@ Examen du rapport succinct, étude de risque
 
 a.
 
-Pour les entreprises, si l’estimation de l’ampleur des dommages que pourrait
+pour les entreprises, si l’estimation de l’ampleur des dommages que pourrait
 subir la population ou l’environnement (art. 5, al. 1, let. f) est plausible;
 
 b.
 
-Pour les voies de communication, si l’estimation de la probabilité d’occurrence d’un accident majeur entraînant de graves dommages (art. 5, al. 2,
+pour les voies de communication, si l’estimation de la probabilité d’occurrence d’un accident majeur entraînant de graves dommages (art. 5, al. 2,
 let. d) est plausible.
 
 3 Après une éventuelle visite des lieux, elle détermine s’il est possible d’admettre
@@ -322,12 +323,12 @@ let. d) est plausible.
 que:
 a.
 
-L’entreprise ne risque pas de causer de graves dommages à la population ou
-à l’environnement à la suite d’accidents majeurs;
+l’entreprise ne risque pas de causer de graves dommages à la population ou à
+l’environnement à la suite d’accidents majeurs;
 
 b.
 
-La voie de communication présente une probabilité d’accident majeur entraînant de graves dommages suffisamment faible.
+la voie de communication présente une probabilité d’accident majeur entraînant de graves dommages suffisamment faible.
 
 4 Si cela n’est pas possible, elle ordonne au détenteur de procéder à une étude de ris-
 
@@ -344,13 +345,13 @@ acceptable. Elle consigne sa décision dans un rapport de contrôle.
 risques existant dans le voisinage et veillera notamment à ce que la probabilité d’occurrence d’un accident majeur soit d’autant plus faible que:
 a.
 
-Les besoins de protection de la population ou de l’environnement contre de
+les besoins de protection de la population ou de l’environnement contre de
 graves dommages résultant d’accidents majeurs prévalent sur l’intérêt,
 public ou privé, représenté par une entreprise ou une voie de communication;
 
 b.
 
-L’ampleur des dommages susceptibles d’être infligés à la population ou à
+l’ampleur des dommages susceptibles d’être infligés à la population ou à
 l’environnement est importante.
 
 Art. 8
@@ -393,13 +394,13 @@ se trouve le siège de son entreprise:
 
 a.
 
-Son nom et son adresse;
+son nom et son adresse;
 
 b.
 
-Sur demande et pour chaque transport effectué, toutes les indications permettant de déterminer et d’apprécier le risque, telles que la date du transport,
-la classification des marchandises transportées et leur volume, ainsi que le
-lieu de départ et le lieu de destination.
+sur demande et pour chaque transport effectué, toutes les indications permettant de déterminer et d’apprécier le risque, telles que la date du transport, la
+classification des marchandises transportées et leur volume, ainsi que le lieu
+de départ et le lieu de destination.
 
 3 La direction de l’administration fédérale militaire, à la demande de l’Office fédéral
 
@@ -435,13 +436,13 @@ Accidents majeurs
 
 a.
 
-Son nom et son adresse;
+son nom et son adresse;
 
 b.
 
-Sur demande et pour chaque transport effectué, toutes les indications permettant de déterminer et d’apprécier le risque, telles que la date du transport,
-la classification des marchandises transportées et leur volume, ainsi que le
-lieu de départ et le lieu de destination.
+sur demande et pour chaque transport effectué, toutes les indications permettant de déterminer et d’apprécier le risque, telles que la date du transport, la
+classification des marchandises transportées et leur volume, ainsi que le lieu
+de départ et le lieu de destination.
 
 Section 3
 
@@ -455,32 +456,32 @@ un accident majeur.
 
 a.
 
-Combattre immédiatement l’accident majeur et l’annoncer à l’organe
+combattre immédiatement l’accident majeur et l’annoncer à l’organe
 d’alerte;
 
 b.
 
-Evacuer immédiatement le lieu de l’événement, en interdire l’accès et empêcher toute nouvelle atteinte;
+évacuer immédiatement le lieu de l’événement, en interdire l’accès et empêcher toute nouvelle atteinte;
 
 c.
 
-Remédier aux atteintes le plus rapidement possible.
+remédier aux atteintes le plus rapidement possible.
 
 3 Dans un délai de trois mois après l’accident majeur, il remettra à l’autorité d’exé-
 
 cution un rapport comprenant:
 a.
 
-Une description du déroulement de l’accident majeur, des atteintes causées
+une description du déroulement de l’accident majeur, des atteintes causées
 par lui et de la manière dont il a été maîtrisé;
 
 b.
 
-Des informations sur l’efficacité des mesures de sécurité qui ont été prises;
+des informations sur l’efficacité des mesures de sécurité qui ont été prises;
 
 c.
 
-Une évaluation de l’accident majeur.
+une évaluation de l’accident majeur.
 
 4 Si le détenteur ne peut remettre ce rapport dans les délais, il adressera à l’autorité
 
@@ -647,7 +648,8 @@ Modification du droit en vigueur
 modifiée comme il suit:
 Art. 101, al. 2, let. e
 ...
-2. L’ordonnance du 11 septembre 196830 sur les installations de transport par conduites est modifiée comme il suit:
+2. L’ordonnance du 11 septembre 196830 sur les installations de transport
+par conduites est modifiée comme il suit:
 Art. 14, ch. 16
 ...
 Art. 26, al. 1, ch. 9 et al 3.
@@ -660,24 +662,24 @@ Dispositions transitoires
 
 a.
 
-Pour les entreprises, avant le 1er avril 1993;
+pour les entreprises, avant le 1er avril 1993;
 
 b.
 
-Pour les installations ferroviaires servant au transit national ou international,
+pour les installations ferroviaires servant au transit national ou international,
 telles que les chemins de fer principaux au sens de l’art. 2 de la loi fédérale
 du 20 décembre 195731 sur les chemins de fer, avant le 1er avril 1993; pour
 les autres installations ferroviaires, avant le 1er avril 1994;
 
 c.
 
-Pour les routes européennes, les autoroutes et les semi-autoroutes au sens de
+pour les routes européennes, les autoroutes et les semi-autoroutes au sens de
 l’ordonnance du 6 juin 198332 concernant les routes de grand transit, avant le
 1er avril 1993; pour les autres routes de grand transit, avant le 1er avril 1994;
 
 d.
 
-Pour le Rhin, avant le 1er avril 1993.
+pour le Rhin, avant le 1er avril 1993.
 
 2 Les
 
@@ -744,33 +746,41 @@ ainsi établi sera le seuil quantitatif.
 
 domaine lorsqu’il établira de manière crédible que l’acquisition des données requerrait un investissement démesuré.
 
-22
-
-Déchets spéciaux
-
-1 Sont applicables, pour les déchets spéciaux du tableau figurant au ch. 5, les seuils
-
-quantitatifs figurant audit tableau.
-2 Les codes utilisés dans le tableau sont les codes figurant à l’annexe 3 de l’ordon-
-
-nance du 12 novembre 198634 sur les mouvements de déchets spéciaux.
-
 33
 
-34
-
 Mise à jour par le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et la modification du
-droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
-1er août 2005 (RO 2005 2695).
-RS 814.610
+droit en vigueur du fait de la loi sur les produits chimiques (RO 2005 2695) et le ch. II 2
+de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de déchets, en vigueur depuis le
+1er janv. 2006 (RS 814.610).
 
 11
 
 814.012
 
-3
-
 Protection de l'équilibre écologique
+
+22
+
+Déchets spéciaux
+
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+communication (DETEC) fixe les seuils quantitatifs pour les déchets spéciaux
+désignés comme tels dans la liste des déchets établie en vertu de l’art. 2 de
+l’ordonnance du 22 juin 2005 sur les mouvements de déchets34. Il prend en compte
+notamment:
+a.
+
+leur toxicité;
+
+b.
+
+leur inflammabilité et leur explosibilité;
+
+c.
+
+leur écotoxicité.
+
+3
 
 Substances et préparations et leur seuil quantitatif
 (exceptions)
@@ -786,16 +796,6 @@ SQ (kg)2
 1
 2
 3
-
-74-86-2
-
-5 000
-1
-100
-
-22
-23
-24
 
 Acétylène
 4-aminodiphényle et ses sels
@@ -821,20 +821,12 @@ inhalable (monoxyde de nickel, dioxyde de
 nickel, sulfure de nickel, disulfure de trinickel,
 trioxyde de dinickel)
 4-nitrodiphényle
-Isocyanate de méthyle
-Polychlorodibenzofuranes, calculées en
-équivalent TCDD
-Polychlorodibenzodioxines (y compris
-TCDD), calculées en équivalent TCDD
-1,3-propanesultone
-Dichlorure de soufre
-Hydrogène
 
+74-86-2
+
+5 000
 1
-2
-
-Numéro d’identification d’après le Chemical Abstract System
-SQ(kg) = seuil quantitatif en kg
+100
 
 4
 5
@@ -852,11 +844,11 @@ SQ(kg) = seuil quantitatif en kg
 17
 
 18
-19
-20
-21
+34
 
 12
+
+RS 814.610
 
 1 000
 
@@ -882,9 +874,40 @@ SQ(kg) = seuil quantitatif en kg
 1 000
 
 92-93-3
-624-83-9
 
 1
+
+814.012
+
+Accidents majeurs
+
+N°
+
+Substances
+
+19
+20
+
+Isocyanate de méthyle
+Polychlorodibenzofuranes, calculées en
+équivalent TCDD
+Polychlorodibenzodioxines (y compris
+TCDD), calculées en équivalent TCDD
+1,3-propanesultone
+Dichlorure de soufre
+Hydrogène
+
+21
+22
+23
+24
+1
+2
+
+SQ (kg)2
+
+624-83-9
+
 150
 1
 1
@@ -897,9 +920,8 @@ SQ(kg) = seuil quantitatif en kg
 1 000
 5 000
 
-814.012
-
-Accidents majeurs
+Numéro d’identification d’après le Chemical Abstract System
+SQ(kg) = seuil quantitatif en kg
 
 4
 41
@@ -930,6 +952,10 @@ VG3 I
 1
 2
 3
+
+No CAS1
+
+SQ1 = 2000 kg
 
 SQ1 = 20 000 kg
 
@@ -964,7 +990,13 @@ SQ = seuil quantitatif
 RS 741.621
 Groupe d’emballages
 
+13
+
+814.012
+
 42
+
+Protection de l'équilibre écologique
 
 Inflammabilité et explosibilité
 
@@ -984,8 +1016,6 @@ SDR3
 2
 3
 4
-
-SQ1 = 2000 kg
 
 SQ1 = 2000 kg
 
@@ -1015,13 +1045,7 @@ Institut de Sécurité
 RS 741.621
 Groupe d’emballages
 
-13
-
-814.012
-
 43
-
-Protection de l'équilibre écologique
 
 Ecotoxicité
 
@@ -1039,8 +1063,6 @@ les poissons37: LC5038
 (mg/l) après deux à quatre
 jours
 
-5
-
 SQ = 2000 kg
 
 SQ = 20 000 kg
@@ -1051,435 +1073,44 @@ SQ = 200 000 kg
 
 ≤ 10
 
-Seuils quantitatifs des déchets spéciaux
+5
 
-Code
+...
 
-Description du type
-
-SQ(kg39)
-
-a. Déchets inorganiques avec métaux dissous
-1010
-1011
-1012
-1013
-
-Eaux résiduaires, bains et boues, acides non chromiques
-Acides exempts de métaux ou ne contenant que du fer
-Acides dus à l’anodisation des alliages de métaux légers
-Acides avec du magnésium
-
-1014
-
-Acides avec des métaux non ferreux, à l’exception du
-chrome VI
-Acides d’accumulateurs
-Bains de décapage acides, contenant du cuivre
-Eaux résiduaires, bains et boues, alcalins non chromiques et
-non cyanurés
-Bains d’anodisation alcalins
-Bains alcalins avec métaux non ferreux, non cyanurés
-Bains ammoniacaux de cuivre
-Eaux résiduaires, bains et boues, cadmiés cyanurés
-Eaux résiduaires, bains et boues, cadmiés non cyanurés
-Eaux résiduaires, bains et boues, chromiques acides
-Bains du nettoyage des appareils de développement, avec
-dichromate
-Acides avec chrome VI
-Eaux résiduaires, bains et boues, chromiques non acides
-Boues d’hydroxydes métalliques avec chrome VI
-Boues chromiques de tannage
-
-1015
-1016
-1020
-1021
-1022
-1023
-1030
-1040
-1050
-1051
-1052
-1060
-1061
-1062
 35
 36
 37
-38
-39
-
-14
 
 SQ = seuil quantitatif
 Concentration capable d’immobiliser 50% des daphnies
 Les prescriptions de la législation relative à la protection des animaux doivent être
 observées
 Concentration létale moyenne
-SQ(kg) = seuil quantitatif
 
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-2 000
-200
-200
-2 000
-20 000
-200
-2 000
-200
-2 000
+38
+
+14
 
 Accidents majeurs
 
 814.012
+Annexe 1.239
 
-Code
+39
 
-Description du type
-
-SQ(kg39)
-
-1070
-1071
-1081
-1082
-1083
-
-Eaux résiduaires, bains et boues, cyanurés
-Boues d’hydroxydes métalliques cyanurées
-Eaux résiduaires, bains et boues, mercuriels
-Eaux résiduaires, bains et boues, arséniés
-Eaux résiduaires, bains et boues, séléniés
-
-200
-200
-20 000
-20 000
-20 000
-
-b. Solvants et déchets contenant des solvants
-1210
-1211
-1212
-1220
-1221
-1222
-1230
-1250
-1260
-
-Solvants halogénés (teneur en chlore > 2 %).
-Mélanges de solvants chlorés facilement inflammables,
-y compris les solvants très souillés
-Mélanges de solvants chlorés difficilement inflammables,
-y compris les solvants très souillés
-Solvants faiblement halogénés (teneur en chlore ≤ 2 %)
-Solvants non ou faiblement halogénés (teneur en chlore ≤
-1 %)
-Mélanges de solvants non chlorés, y compris les solvants
-très souillés
-Déchets aqueux souillés de solvants halogénés
-Résidus de distillation non aqueux, halogénés, provenant de
-la régénération des solvants
-Résidus de distillation non aqueux et non halogénés,
-provenant de la régénération des solvants
-
-2 000
-2 000
-2 000
-20 000
-20 000
-20 000
-20 000
-2 000
-20 000
-
-c. Déchets liquides huileux
-1410
-1412
-1430
-1432
-1440
-1450
-1460
-1470
-1471
-1472
-1473
-1480
-1491
-1510
-1511
-
-40
-41
-
-Emulsions huileuses provenant d’huiles minérales
-Emulsions huileuses nitreuses
-Huiles d’usinage non miscibles à l’eau
-Huiles de coupe et huiles d’usinage, chlorées
-Huiles hydrauliques
-Huiles isolantes chlorées
-Huiles isolantes non chlorées
-Huiles de moteur et d’engrenage, contenant moins de
-50 ppm PCB40
-Huiles de graissage contenant au maximum 10 ppm PCB,
-0.5 % Cl et 1.0 % H2O
-Résidus de séparateurs d’huiles ou d’essence
-Boues du nettoyage des réservoirs et boues huileuses
-Mélanges d’huiles minérales
-Bains de dégraissage alcalins
-Huiles avec du PCB ou du PCT41 (contenant plus de 50 ppm
-PCB)
-Huiles isolantes avec du PCB ou du PCT (contenant plus de
-50 ppm PCB)
-
-200 000
-20 000
-200 000
-2 000
-200 000
-2 000
-200 000
-20 000
-20 000
-20 000
-20 000
-200 000
-200 000
-200
-200
-
-biphényles polychlorés
-terphényles polychlorés
+Abrogée par le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée
+(RS 814.912).
 
 15
 
 814.012
 
-Code
-
 Protection de l'équilibre écologique
 
-Description du type
-
-SQ(kg39)
-
-d. Déchets de peinture, vernis, colle, mastic et déchets d’imprimerie
-1620
-1640
-
-Déchets de peinture, vernis et colle avec phase organique
-(solvants)
-Déchets d’encre d’impression ou de colorants avec phase
-organique (solvants)
-
-20 000
-20 000
-
-e. Déchets et boues de fabrication, de préparation et du traitement des matériaux
-(métaux, verre, etc.)
-1711
-1730
-1740
-1741
-
-Boues avec chrome, cobalt, cuivre, molybdène, nickel et
-autres métaux lourds ou béryllium
-20 000
-Graisses, corps gras, huiles de graissage ou filmants,
-d’origine inorganique
-20 000
-Savons, corps gras, huiles de graissage ou filmants d’origine
-végétale ou animale
-200 000
-Déchets contenant de l’huile ou de la graisse comestible et
-boues de déshuileurs
-200 000
-
-f. Déchets inorganiques solides d’usinage ou de traitements mécaniques
-ou thermiques
-1810
-1830
-1832
-1840
-1841
-1842
-1843
-1844
-
-Copeaux et particules contenant du magnésium
-Sels de trempe et autres déchets solides de trempage,
-cyanurés
-Boues de trempe cyanurées
-Sels de trempe et autres déchets solides de trempage,
-non cyanurés
-Sels de trempe de traitement thermique, nitreux non
-cyanurés
-Boues de trempe nitreuses non cyanurées
-Bains nitreux
-Déchets de sels de brunissage
-
-2 000
-200
-200
-2 000
-2 000
-2 000
-2 000
-2 000
-
-g. Résidus de cuisson, fusion, incinération
-2031
-2033
-
-Réfractaires de creusets, cyanurés ou nitreux
-Crasses de métaux légers contenant du magnésium
-
-2 000
-2 000
-
-h. Déchets de synthèses et autres procédés de la chimie organique
-2230
-2231
-
-Résidus de distillation liquides provenant de la synthèse de
-produits organiques
-Résidus de distillation solides
-
-2 000
-2 000
-
-i. Déchets inorganiques solides de traitements chimiques
-2630
-2650
-2660
-
-16
-
-Résidus solides de sels inorganiques cyanurés
-Catalyseurs usés provenant de procédés chimiques
-Résidus de soufre
-
-200
-200
-200 000
-
-Accidents majeurs
-
-Code
-
-Description du type
-
-814.012
-
-SQ(kg39)
-
-k. Déchets de l’épuration des eaux usées et du traitement de l’eau
-2810
-2811
-2820
-2821
-2871
-2880
-2890
-
-Boues d’hydroxydes métalliques, déshydratées
-(avec cyanure ou chrome VI)
-Boues d’hydroxydes métalliques, solides, sans cyanure ni
-chrome VI
-Boues d’hydroxydes métalliques, non déshydratées
-(avec cyanure ou chrome VI)
-Boues d’hydroxydes métalliques, non solides, sans cyanure
-ni chrome VI
-Goudrons acides
-Boues du lavage des gaz
-Boues de décarbonatation
-
-200
-20 000
-200
-20 000
-20 000
-20 000
-20 000
-
-l. Matériaux et appareils souillés
-3061
-3063
-
-Appareils contenant des PCB
-Boues contenant des PCB
-
-200
-200
-
-m. Refus de fabrication et déchets ainsi que objets, appareils et substances, usés
-3230
-3240
-3241
-3251
-3252
-3253
-3262
-
-Déchets d’explosifs et déchets à caractère explosif
-Résidus de pesticides
-Produits pour le traitement des plantes, y compris herbicides
-et régulateurs de croissance
-Déchets de produits pour la conservation du bois,
-pour autant qu’ils contiennent des crésols ou du
-pentachlorophénol
-Boues contenant des produits organiques pour la
-conservation du bois, pour autant qu’ils contiennent des
-crésols ou du pentachlorophénol
-Boues contenant des produits inorganiques pour la
-conservation du bois
-Déchets de produits chimiques dont la composition n’est
-pas connue
-
-200
-200
-200
-200
-
-200
-2 000
-200
-
-17
-
-814.012
-
-Protection de l'équilibre écologique
-
-Annexe 1.242
-
-42
-
-18
-
-Abrogée par le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée
-(RS 814.912).
-
-Accidents majeurs
-
-814.012
 Annexe 2
 
 Mesures de sécurité générales: principes à respecter
-Annexe 2.143
+Annexe 2.140
 (art. 3)
 
 Entreprises utilisant des substances, des préparations ou des
@@ -1488,11 +1119,13 @@ Le détenteur d’une entreprise utilisant des substances, des préparations ou 
 déchets spéciaux doit, lorsqu’il prend les mesures de sécurité générales, tenir compte
 en particulier des principes ci-après. Il doit:
 
-43
+40
+
+16
 
 a.
 
-Choisir un site approprié et respecter les distances de sécurité nécessaires;
+choisir un site approprié et respecter les distances de sécurité nécessaires;
 
 b.
 
@@ -1501,11 +1134,11 @@ par d’autres, moins dangereuses, ou en limiter les quantités;
 
 c.
 
-Eviter autant que possible les procédés, les méthodes ou les étapes de fabrication dangereux;
+éviter autant que possible les procédés, les méthodes ou les étapes de fabrication dangereux;
 
 d.
 
-Construire des murs porteurs de manière à prévenir les atteintes graves supplémentaires qui pourraient résulter des sollicitations prévisibles en cas d’accident majeur;
+construire des murs porteurs de manière à prévenir les atteintes graves supplémentaires qui pourraient résulter des sollicitations prévisibles en cas d’accident majeur;
 
 e.
 
@@ -1514,68 +1147,68 @@ compte de leurs propriétés et les consigner dans un registre;
 
 f.
 
-Equiper les installations des dispositifs de sécurité nécessaires et prendre les
+équiper les installations des dispositifs de sécurité nécessaires et prendre les
 mesures de protection qui s’imposent en matière de construction, de technique et d’organisation;
 
 g.
 
-Equiper les installations, dans la mesure où les techniques de sécurité le
+équiper les installations, dans la mesure où les techniques de sécurité le
 demandent, de plusieurs dispositifs de mesure, de commande ou de réglage
 fiables de type diffèrent et indépendants les uns des autres;
 
 h.
 
-Munir les installations de suffisamment de dispositifs d’alerte et d’alarme;
+munir les installations de suffisamment de dispositifs d’alerte et d’alarme;
 
 i.
 
-Surveiller les installations et vérifier le bon fonctionnement des éléments des
+surveiller les installations et vérifier le bon fonctionnement des éléments des
 installations importants du point de vue de la sécurité, et les entretenir régulièrement;
 
 k.
 
-Etablir les compétences au sein de l’entreprise pour la mise en oeuvre et le
+établir les compétences au sein de l’entreprise pour la mise en oeuvre et le
 contrôle des mesures de sécurité;
 
 l.
 
-Rassembler toutes les informations disponibles sur les méthodes et les procédés à risques utilisés dans l’entreprise, les évaluer et les communiquer au
+rassembler toutes les informations disponibles sur les méthodes et les procédés à risques utilisés dans l’entreprise, les évaluer et les communiquer au
 personnel concerné;
 Mise à jour par le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et la modification du
 droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 
-19
+Accidents majeurs
+
+814.012
+
+m. engager suffisamment de personnel qualifié et le former afin qu’il soit en
+mesure d’éviter, de limiter et de maîtriser les accidents majeurs;
+n.
+
+réglementer l’accès à l’entreprise;
+
+o.
+
+mettre à disposition les moyens d’intervention permettant de maîtriser un
+accident majeur et s’être entendu avec les services d’intervention.
+
+17
 
 814.012
 
 Protection de l'équilibre écologique
 
-m. Engager suffisamment de personnel qualifié et le former afin qu’il soit en
-mesure d’éviter, de limiter et de maîtriser les accidents majeurs;
-
-20
-
-n.
-
-Réglementer l’accès à l’entreprise;
-
-o.
-
-Mettre à disposition les moyens d’intervention permettant de maîtriser un
-accident majeur et s’être entendu avec les services d’intervention.
-
-Accidents majeurs
-
-814.012
-Annexe 2.244
+Annexe 2.241
 (art. 3)
 
 Entreprises utilisant des microorganismes
 Le détenteur d’une entreprise qui effectue une activité impliquant des microorganismes génétiquement modifiés ou pathogènes doit:
 
-44
-45
+41
+42
+
+18
 
 a.
 
@@ -1589,7 +1222,7 @@ moins dangereux;
 c.
 
 prendre les mesures de sécurité prévues à l’annexe 4 de l’ordonnance du
-25 août 1999 sur l’utilisation confinée45;
+25 août 1999 sur l’utilisation confinée42;
 
 d.
 
@@ -1611,70 +1244,65 @@ Nouvelle teneur selon le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l�
 confinée, en vigueur depuis le 1er nov. 1999 (RS 814.912).
 RS 814.912
 
-21
+Accidents majeurs
 
 814.012
-
-Protection de l'équilibre écologique
-
 Annexe 2.3
 (art. 3)
 
 Voies de communication
 Le détenteur d’une voie de communication doit, lorsqu’il prend les mesures de
 sécurité générales, tenir compte en particulier des principes ci-après. Il doit:
-
-22
-
 a.
 
-Choisir un tracé et des normes de construction appropriés et respecter les
-distances de sécurité nécessaires;
+choisir un tracé et des normes de construction appropriés et respecter les distances de sécurité nécessaires;
 
 b.
 
-Construire la voie de communication de façon à prévenir des atteintes graves
+construire la voie de communication de façon à prévenir des atteintes graves
 supplémentaires qui pourraient résulter des sollicitations prévisibles en cas
 d’accident majeur;
 
 c.
 
-Equiper la voie de communication des dispositifs de sécurité nécessaires et
+équiper la voie de communication des dispositifs de sécurité nécessaires et
 prendre les mesures de protection qui s’imposent en matière de construction,
 de technique et d’organisation;
 
 d.
 
-Equiper la voie de communication de suffisamment de dispositifs d’alerte et
+équiper la voie de communication de suffisamment de dispositifs d’alerte et
 d’alarme;
 
 e.
 
-Surveiller les installations et vérifier le bon fonctionnement des éléments
+surveiller les installations et vérifier le bon fonctionnement des éléments
 importants de la voie de communication du point de vue de la sécurité, et les
 entretenir régulièrement;
 
 f.
 
-Prendre les mesures de déviation ou de limitation du trafic qui s’imposent
+prendre les mesures de déviation ou de limitation du trafic qui s’imposent
 lors du transport de marchandises dangereuses;
 
 g.
 
-Rassembler toutes les informations disponibles sur le transport de marchandises dangereuses, les évaluer et les communiquer au personnel concerné;
+rassembler toutes les informations disponibles sur le transport de marchandises dangereuses, les évaluer et les communiquer au personnel concerné;
 
 h.
 
-Etablir, en collaboration avec les services d’intervention, un plan d’intervention en cas d’accident majeur et procéder à des exercices périodiques.
+établir, en collaboration avec les services d’intervention, un plan d’intervention en cas d’accident majeur et procéder à des exercices périodiques.
+
+19
 
 814.012
 
-Accidents majeurs
+Protection de l'équilibre écologique
 
 Annexe 3
 
 Mesures de sécurité particulières
-Annexe 3.146
+Annexe 3.143
 (art. 4)
 
 Entreprises utilisant des substances, des préparations ou
@@ -1682,7 +1310,9 @@ des déchets spéciaux
 Le détenteur d’une entreprise utilisant des substances, des préparations ou des
 déchets spéciaux doit:
 
-46
+43
+
+20
 
 a.
 
@@ -1698,89 +1328,85 @@ let. a posant problème du point de vue de la sécurité;
 
 c.
 
-Conserver pendant cinq ans les documents faisant état des résultats des contrôles de sécurité opérés à intervalles réguliers, sous réserve de prescriptions
+conserver pendant cinq ans les documents faisant état des résultats des contrôles de sécurité opérés à intervalles réguliers, sous réserve de prescriptions
 particulières;
 
 d.
 
-Etablir un dossier sur tout dérangement important qui s’est produit dans l’entreprise, sur ses causes et sur la manière dont on y a remédié; ces dossiers
+établir un dossier sur tout dérangement important qui s’est produit dans l’entreprise, sur ses causes et sur la manière dont on y a remédié; ces dossiers
 seront conservés pendant la durée d’exploitation de l’entreprise, mais au
 maximum pendant dix ans;
 
 e.
 
-Conserver en lieu sûr les documents cités aux let. a à d, et renseigner l’autorité d’exécution sur leur état actuel si elle en fait la demande;
+conserver en lieu sûr les documents cités aux let. a à d, et renseigner l’autorité d’exécution sur leur état actuel si elle en fait la demande;
 
 f.
 
-Etablir, en collaboration avec les services d’intervention, un plan d’intervention en cas d’accident majeur et procéder à des exercices périodiques;
+établir, en collaboration avec les services d’intervention, un plan d’intervention en cas d’accident majeur et procéder à des exercices périodiques;
 
 g.
 
-Informer le personnel des résultats de l’étude de risque.
+informer le personnel des résultats de l’étude de risque.
 
 Mise à jour par le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et la modification du
 droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 
-23
+Accidents majeurs
 
 814.012
-
-Protection de l'équilibre écologique
-
-Annexe 3.247
+Annexe 3.244
 (art. 4)
 
 Entreprises utilisant des micro-organismes
 Le détenteur d’une entreprise qui effectue une activité impliquant des microorganismes génétiquement modifiés ou pathogènes doit:
 
-47
-
-24
+44
 
 a.
 
-Dresser une liste des micro-organismes utilisés par l’entreprise, liste qui
-indiquera les endroits où ils sont conservés et manipulés;
+dresser une liste des micro-organismes utilisés par l’entreprise, liste qui indiquera les endroits où ils sont conservés et manipulés;
 
 b.
 
-Etablir un dossier sur tout dérangement important qui s’est produit dans l’entreprise, sur ses causes et sur la manière dont on y a remédié; ces dossiers
+établir un dossier sur tout dérangement important qui s’est produit dans l’entreprise, sur ses causes et sur la manière dont on y a remédié; ces dossiers
 seront conservés pendant la durée d’exploitation de l’entreprise, mais au
 maximum pendant dix ans;
 
 c.
 
-Conserver en lieu sûr la liste des données et les dossiers cités aux let. a et b,
+conserver en lieu sûr la liste des données et les dossiers cités aux let. a et b,
 et renseigner l’autorité d’exécution sur leur état actuel si elle en fait la
 demande;
 
 d.
 
-Etablir, en collaboration avec les services d’intervention, un plan d’intervention en cas d’accident majeur et procéder à des exercices;
+établir, en collaboration avec les services d’intervention, un plan d’intervention en cas d’accident majeur et procéder à des exercices;
 
 e.
 
-Informer le personnel des résultats de l’évaluation du risque et du plan d’intervention en cas d’accident majeur;
+informer le personnel des résultats de l’évaluation du risque et du plan d’intervention en cas d’accident majeur;
 
 f.
 
-Informer périodiquement et de manière appropriée la population qui pourrait
+informer périodiquement et de manière appropriée la population qui pourrait
 être touchée par un accident majeur du plan d’intervention et de la conduite à
 adopter.
 
 Mise à jour selon le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée,
 en vigueur depuis le 1er nov. 1999 (RS 814.912).
 
+21
+
 814.012
 
-Accidents majeurs
+Protection de l'équilibre écologique
 
 Annexe 4
 
 Etude de risque
-Annexe 4.148
+Annexe 4.145
 (art. 6)
 
 Entreprises utilisant des substances, des préparations ou
@@ -1808,7 +1434,9 @@ calculs et d’analyses détaillées, seront tenues à la disposition de l’aut
 2
 21
 
-48
+45
+
+22
 
 Données de base
 Entreprise et voisinage
@@ -1835,11 +1463,11 @@ Mise à jour par le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et la mo
 droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 
-25
-
-814.012
+Accidents majeurs
 
 22
+
+814.012
 
 Liste des substances, préparations et déchets spéciaux
 présents par unité d’investigation
@@ -1920,18 +1548,16 @@ Description des méthodes utilisées.
 Dangers potentiels
 –
 
-26
-
-Protection de l'équilibre écologique
-
 Vue d’ensemble et caractéristiques des principaux dangers potentiels.
 
-Accidents majeurs
+23
+
+814.012
 
 33
 331
 
-814.012
+Protection de l'équilibre écologique
 
 Principaux scénarios d’accidents majeurs
 Modes de libération
@@ -1986,6 +1612,8 @@ estimation du risque que constitue l’ensemble de l’entreprise.
 
 5
 
+24
+
 Récapitulation de l’étude de risque
 –
 
@@ -2003,13 +1631,10 @@ description des principaux scénarios d’accidents majeurs,
 
 estimation du risque que constitue l’ensemble de l’entreprise.
 
-27
+Accidents majeurs
 
 814.012
-
-Protection de l'équilibre écologique
-
-Annexe 4.249
+Annexe 4.246
 (art. 6)
 
 Entreprises utilisant des micro-organismes
@@ -2037,9 +1662,7 @@ calculs et d’analyses détaillées, seront tenues à la disposition de l’aut
 2
 21
 
-49
-
-28
+46
 
 Données de base
 Entreprise et voisinage
@@ -2062,7 +1685,9 @@ informations sur le voisinage avec plan de situation.
 Mise à jour selon le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée,
 en vigueur depuis le 1er nov. 1999 (RS 814.912).
 
-Accidents majeurs
+25
+
+814.012
 
 22
 
@@ -2070,11 +1695,10 @@ Activités impliquant des microorganismes
 –
 
 Evaluation du risque au sens de l’art. 8 de l’ordonnance du 25 août 1999 sur
-l’utilisation confinée50, en particulier identité et caractéristiques des microorganismes ainsi que nature et ampleur de l’activité.:
-a. Les organismes parentaux ou, le cas échéant, le système hôte-vecteur
+l’utilisation confinée47, en particulier identité et caractéristiques des microorganismes ainsi que nature et ampleur de l’activité:
+a. les organismes parentaux ou, le cas échéant, le système hôte-vecteur
 utilisé;
-b. L’origine du matériel génétique servant aux modifications et sa/ses
-fonction(s) prévue(s),
+b. l’origine du matériel génétique servant aux modifications et sa/ses fonction(s) prévue(s),
 
 –
 
@@ -2105,7 +1729,7 @@ travaillant directement avec les micro-organismes.
 Déchets, eaux usées et air vicié
 –
 
-nature et quantité de déchets et d’eaux usées résultant de l’utilisation des
+Nature et quantité de déchets et d’eaux usées résultant de l’utilisation des
 micro-organismes,
 
 –
@@ -2114,38 +1738,40 @@ forme finale et destination des déchets inactivés.
 
 25
 
-50
-51
+47
+48
 
-814.012
+26
+
+Protection de l'équilibre écologique
 
 Mesures de sécurité
 –
 
 Classe de l’activité au sens de l’ordonnance du 25 août 1999 sur l’utilisation
-confinée51,
+confinée48,
 
 –
 
-Mesures au sens de l’ordonnance sur l’utilisation confinée,
+mesures au sens de l’ordonnance sur l’utilisation confinée,
 
 –
 
-Mesures pour éviter les accidents majeurs,
+mesures pour éviter les accidents majeurs,
 
 –
 
-Mesures pour limiter les effets des accidents majeurs.
+mesures pour limiter les effets des accidents majeurs.
 
 RS 814.912
 RS 814.912
 
-29
-
-814.012
+Accidents majeurs
 
 3
 31
+
+814.012
 
 Analyse
 Méthodes
@@ -2193,10 +1819,6 @@ estimation du risque que constitue l’ensemble de l’entreprise.
 
 5
 
-30
-
-Protection de l'équilibre écologique
-
 Récapitulation de l’étude de risque
 –
 
@@ -2214,9 +1836,11 @@ description des principaux scénarios d’accidents majeurs,
 
 estimation du risque que constitue l’ensemble de l’entreprise.
 
+27
+
 814.012
 
-Accidents majeurs
+Protection de l'équilibre écologique
 
 Annexe 4.3
 (art. 6)
@@ -2265,6 +1889,8 @@ informations sur le voisinage avec plan de situation.
 
 22
 
+28
+
 Volume et structure du trafic, nature et fréquence
 des accidents
 –
@@ -2280,11 +1906,11 @@ informations sur la part de marchandises dangereuses au trafic lourd de marchand
 informations sur le taux d’accidents, les endroits les plus critiques, la nature
 et la fréquence des accidents.
 
-31
-
-814.012
+Accidents majeurs
 
 23
+
+814.012
 
 Mesures de sécurité
 –
@@ -2347,10 +1973,6 @@ description de l’ampleur des dommages possibles pour la population ou l’envi
 
 4
 
-32
-
-Protection de l'équilibre écologique
-
 Conclusions
 –
 
@@ -2360,11 +1982,15 @@ Exposé du risque, compte tenu des mesures de sécurité,
 
 estimation du risque présenté par la voie de communication.
 
-Accidents majeurs
+29
+
+814.012
 
 5
 
-814.012
+30
+
+Protection de l'équilibre écologique
 
 Récapitulation de l’étude de risque
 –
@@ -2383,11 +2009,3 @@ description des principaux scénarios d’accidents majeurs,
 –
 
 estimation du risque que constitue la voie de communication.
-
-33
-
-814.012
-
-34
-
-Protection de l'équilibre écologique
