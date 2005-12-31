@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.26"
 title: "Convention collective de travail pour le métier de monteur électricien dans le canton de Genève"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/170316/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/170317/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30930"
 format: "pdf"
 ---
@@ -200,33 +200,33 @@ Une pause de 10 minutes est accordée le matin à 9 h sur le lieu de travail.
 III. SALAIRES ET INDEMNITES DIVERSES
 Art. 3.01
 
-Salaires
+Salaires(1)
 
 Le salaire est payé à l'heure. Il est fixé, au plus tard, après un mois d'essai. Si un accord n'intervient pas, les salaires minimaux indiqués ci-après sont obligatoirement applicables.
 Les salaires minimaux sont fixés comme suit :
 a) Monteurs électriciens qualifiés
 
-26,65 F
+27,07 F
 
 b) Réassujettis (détenteur du diplôme de monteur électricien) :
 pendant la 1 re année qui suit l'apprentissage
 
-24,80 F
+25,22 F
 
 pendant la 2 e année qui suit l'apprentissage
 
-25,32 F
+25,74 F
 
 dès la fin de la période de réassujettissement
 
-26,65 F
+27,07 F
 
 c) Aide-monteurs
 
-22,63 F
+23,05 F
 
-(Valeur au 01.01.2005)
-Les salaires effectifs sont augmentés de 50 F par mois dès le 1 er janvier 2005.
+(Valeur au 01.01.2006)
+Les salaires effectifs sont augmentés de 72 F par mois dès le 1 er janvier 2006.
 Si pour une raison valable un monteur ne pouvait exécuter un travail suffisant, le salaire serait établi par la Commission paritaire prévue à l'article 6.01.
 Le travail à la tâche est interdit. Des dérogations à ce principe peuvent être admises par la Commission paritaire.
 Aucune dérogation de salaire ne peut intervenir si les travailleurs au montage doivent occasionnellement travailler à l'atelier ou au magasin.
@@ -642,11 +642,12 @@ dès
 
 69 jours
 
+8
+
 dès
 
 79 jours
 
-8
 9
 
 dès
@@ -985,8 +986,8 @@ Le manque à gagner résultant pour le travailleur de l'arrêt du travail pendan
 - 1 er Janvier (Nouvel-An)
 - Vendredi-Saint
 - Lundi de Pâques
-
 - Ascension
+
 - Lundi de Pentecôte
 - 1 er Août
 - Jeûne Genevois
@@ -1090,8 +1091,8 @@ Pour avoir droit aux indemnités complémentaires, les intéressés doivent remp
 1. totaliser trois mois d'activité au moins en qualité de salarié dans l'industrie du bâtiment à Genève avant l'entrée au service militaire ou être appelé à un service de plus de trois
 mois ;
 2. remettre une attestation d'un employeur lié à la présente convention justifiant la reprise immédiate du travail après le service militaire ;
-
 3. remettre à la Caisse de compensation intéressée la carte-avis des jours soldés.
+
 Les indemnités complémentaires sont versées par la Caisse de compensation à laquelle se rattache l'employeur ayant fourni l'attestation de la reprise régulière du travail après le
 service militaire.
 Art. 4.11
@@ -1333,12 +1334,17 @@ J 1 50.26
 
 Convention collective de travail pour le métier de monteur électricien dans le canton de Genève
 
-Modifications : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-15.06.2004
 
 Entrée en vigueur
+
+15.06.2004
+
 01.01.2005
+
+22.03.2006
+
+01.01.2006
+
+Modification :
+1. n.t. : 3.01
