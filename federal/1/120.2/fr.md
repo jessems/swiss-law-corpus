@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/284"
 title: "Ordonnance du 27 juin 2001 sur les mesures visant au maintien de la sûreté intérieure (OMSI)"
 short: "OMSI"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20050101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les mesures visant au maintien de la sûreté intérieure
 (OMSI)
-du 27 juin 2001 (Etat le 7 décembre 2004)
+du 27 juin 2001 (Etat le 20 décembre 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 2, 11, al. 1, 17, al. 1, 26, al. 3, et 30, de la loi fédérale du
@@ -387,8 +387,7 @@ normal d’une investigation de service de renseignements par son importance, so
 2 Pour détecter des faits intéressant la sécurité dans un domaine délimité, il peut
 
 organiser, notamment en collaboration avec les autorités cantonales de poursuite
-pénale, des opérations de police de longue haleine, au titre de programmes de
-recherche préventifs.
+pénale, des opérations de police de longue haleine, au titre de programmes de recherche préventifs.
 3 Il décide de la mise en œuvre d’opérations et de programmes de recherche préventifs. Il fixe par écrit le but, la durée et les moyens à engager, ainsi que la périodicité
 et la forme des comptes rendus.
 
@@ -594,17 +593,24 @@ et au fait que le SAP se réserve le droit de se renseigner sur l’utilisation 
 5 Les communications, leurs destinataires, leurs objets et leurs motifs sont enregis-
 
 trés.
-Art. 21
+Art. 20a7
 
-Obligation de proposer les documents aux Archives fédérales
+Protection des sources
 
-1 Le SAP propose aux Archives fédérales, aux fins d’archivage, les données et
+1 Dans les relations avec l’étranger, la protection des sources de services de rensei-
 
-documents dont il n’a plus besoin.
+gnements doit dans tous les cas être assurée par le SAP.
+2 Les
+
+sources de services de renseignements sont notamment les personnes qui
+transmettent des informations sensibles, les organes de sûreté avec lesquels le SAP
+collabore et l’exploration radio.
 
 6
+7
 
 RS 351.1
+Introduit par le ch. I de l’O du 2 déc. 2005 (RO 2005 5601).
 
 9
 
@@ -612,6 +618,21 @@ RS 351.1
 
 Sécurité de la Confédération
 
+3 La protection des sources doit être adaptée aux différents besoins. Les sources sen-
+
+sibles que sont par exemple les personnes qui transmettent des informations intéressant la protection de l’Etat doivent être parfaitement protégées pour ce qui est de
+l’identité, des emplacements, de l’infrastructure, des accès et des missions.
+4 Outre les source des services de renseignements elles-mêmes, il faut protéger la
+
+nature et l’intensité des relations entretenues avec elles, les moyens de liaison engagés, les méthodes, les moyens et les résultats de la recherche d’informations ainsi
+que les intermédiaires.
+Art. 21
+
+Obligation de proposer les documents aux Archives fédérales
+
+1 Le SAP propose aux Archives fédérales, aux fins d’archivage, les données et
+
+documents dont il n’a plus besoin.
 2 Les données classifiées émanant des relations directes avec les autorités de sécurité
 
 étrangères ne sont pas proposées aux fins d’archivage.
@@ -655,7 +676,7 @@ La présente ordonnance entre en vigueur le 1er août 2001.
 
 Mesures visant au maintien de la sûreté intérieure - Ordonnance
 
-Annexe 17
+Annexe 18
 (art. 8, al. 2, let. c)
 
 Liste des faits et des constatations que les autorités fédérales et
@@ -678,21 +699,21 @@ intérieure,
 – la nature et les dates des élections et votations étrangères en Suisse,
 – les demandes d’accréditation ou d’octroi d’autorisations d’établissement émanant de ressortissants étrangers ou d’organisations internationales, et
 – les demandes devant être transmises au SAP pour consultation conformément à l’art. 25, al. 2, let. a, de l’ordonnance du 14 janvier 1998
-concernant l’entrée et la déclaration d’arrivée des étrangers8;
+concernant l’entrée et la déclaration d’arrivée des étrangers9;
 
 3.
 
 Département fédéral de l’intérieur:
 Office fédéral de la santé publique:
-– les violations de la loi du 22 mars 1991 sur la radioprotection9 qui
+– les violations de la loi du 22 mars 1991 sur la radioprotection10 qui
 représentent potentiellement une menace à l’échelon national;
 
 4.
 
-7
 8
 9
 10
+11
 
 Département fédéral de justice et police:
 a. Office fédéral de la justice:
@@ -700,7 +721,7 @@ a. Office fédéral de la justice:
 délinquants présumés en cas de lien avec des aspects de sûreté,
 b. Office fédéral des migrations:
 – les demandes de naturalisation pour consultation au sens de
-l’art. 14, let. d, de la loi du 29 septembre 1952 sur la nationalité10,
+l’art. 14, let. d, de la loi du 29 septembre 1952 sur la nationalité11,
 
 Mise à jour selon le ch. 1 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4813).
@@ -721,29 +742,29 @@ c.
 d.
 5.
 
-11
 12
 13
 14
+15
 
 12
 
 les demandes devant être transmises à l’Office fédéral de la police
 pour consultation conformément à l’art. 25, al. 2, let. b, de l’ordonnance du 14 janvier 1998 concernant l’entrée et la déclaration
-d’arrivée des étrangers11,
+d’arrivée des étrangers12,
 – les rapports concernant la migration et l’immigration clandestine,
 – les renseignements sur les développements pouvant avoir une
 importance pour la sûreté intérieure et extérieure de la Suisse,
 – les rapports de situation, les rapports sur les pays et les évaluations
 sur les pays, et
 – les demandes d’asile, à fin de consultation, conformément aux
-art. 53 et 73 de la loi du 26 juin 1998 sur l’asile12, limitées aux
+art. 53 et 73 de la loi du 26 juin 1998 sur l’asile13, limitées aux
 pays désignés par le SAP;
 Ministère public de la Confédération:
 – les jugements et les décisions de non-lieu dans les affaires pénales
 où la poursuite et le jugement relèvent de la juridiction fédérale, et
 les affaires devant être communiquées à cette autorité en vertu de
-l’ordonnance du 1er décembre 1999 sur la communication13, pour
+l’ordonnance du 1er décembre 1999 sur la communication14, pour
 autant qu’elles relèvent du champ d’application de la loi,
 – l’importation, l’exportation et le transit illégaux de biens soumis à
 la législation sur le matériel de guerre, l’énergie atomique et le
@@ -758,7 +779,7 @@ une importance pour la sûreté intérieure et extérieure de la Suisse,
 – les renseignements et les rapports sur la situation de la menace,
 – les mesures prises dans le domaine de la sécurité AC, et
 – les renseignements acquis en application de l’ordonnance du
-20 janvier 1999 sur les contrôles de sécurité relatifs aux personnes14 qui peuvent avoir une importance pour la sûreté intérieure et
+20 janvier 1999 sur les contrôles de sécurité relatifs aux personnes15 qui peuvent avoir une importance pour la sûreté intérieure et
 extérieure de la Suisse,
 b. Service de renseignements stratégique:
 – les informations prévues par les directives communes du département et du Département fédéral de la défense, de la protection de
@@ -833,18 +854,19 @@ c.
 
 9.
 
-15
 16
+17
+18
 
 14
 
-les violations de la loi du 22 mars 1991 sur la radioprotection15
+les violations de la loi du 22 mars 1991 sur la radioprotection16
 dans le domaine des installations nucléaires, et
 – les mesures prises dans le domaine de la sûreté nucléaire,
-Office fédéral de l’environnement, des forêts et du paysage:
+Office fédéral de l’environnement17:
 – les accidents majeurs ayant un potentiel de danger national,
 conformément à l’ordonnance du 27 février 1991 sur les accidents
-majeurs16;
+majeurs18;
 
 Autorités cantonales de police:
 – les situations et événements prévisibles ou survenus, pour lesquels une
@@ -856,13 +878,15 @@ personnes désignés par le SAP qui proviennent de certains pays,
 – la découverte de propagande à contenu raciste ou de violence extrémiste.
 
 RS 814.50
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
+cette modification dans tout le présent texte.
 RS 814.012
 
 120.2
 
 Mesures visant au maintien de la sûreté intérieure - Ordonnance
 
-Annexe 217
+Annexe 219
 (art. 18, al. 1)
 
 Liste des autorités et offices auxquels des données personnelles
@@ -870,7 +894,7 @@ peuvent être communiquées
 Des données personnelles peuvent être communiquées aux autorités et aux offices
 suivants, eu égard aux buts et conditions ci-dessous:
 
-17
+19
 
 1.
 
@@ -945,7 +969,7 @@ fédéral, le chancelier de la Confédération et d’autres personnes;
 défense, de la protection de la population et des sports, s’agissant d’informations significatives sur l’étranger en matière de politique de sécurité et sur
 des sources étrangères;
 13. la Centrale nationale d’alarme, dans la perspective de l’obtention, de l’analyse et de la communication d’informations conformément à l’ordonnance
-du 3 décembre 1990 sur la Centrale nationale d’alarme18;
+du 3 décembre 1990 sur la Centrale nationale d’alarme20;
 14. la Division de la protection des informations et des objets du Département
 fédéral de la défense, de la protection de la population et des sports, pour
 l’exécution de contrôles de sécurité relatifs aux personnes;
@@ -957,16 +981,16 @@ procédures d’enquête de police judiciaire;
 frontières, ainsi que d’enquêtes pénales administratives;
 17. le seco:
 – pour l’exécution de la loi fédérale du 13 décembre 1996 sur le matériel
-de guerre19 et de la loi du 13 décembre 1996 sur le contrôle des biens20,
+de guerre21 et de la loi du 13 décembre 1996 sur le contrôle des biens22,
 – pour la prise de mesures dans le domaine du droit du commerce extérieur, et
 – pour la préparation ou l’exécution de procédures d’enquête de police
 judiciaire;
 18. l’Office fédéral de la formation professionnelle et de la technologie, pour
 l’octroi de permis d’emploi de substances explosibles;
 
-18
-19
 20
+21
+22
 
 16
 
@@ -989,14 +1013,12 @@ pour les mesures de police de sécurité;
 – dans le cadre de l’exécution de la législation sur l’énergie atomique et
 la radioprotection, et
 – dans le cadre de ses droits de participation relevant du droit du commerce extérieur;
-22. l’Office fédéral de l’environnement, des forêts et du paysage, dans le cadre
-de l’exécution de la législation sur la radioprotection et la protection de
-l’environnement;
+22. l’Office fédéral de l’environnement, dans le cadre de l’exécution de la législation sur la radioprotection et la protection de l’environnement;
 23. les organes administratifs concernés, pour assurer leur sécurité;
 24. les services de l’office:
 – pour la préparation ou l’exécution de procédures d’enquête de police
 judiciaire,
-– pour l’accomplissement de tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération21,
+– pour l’accomplissement de tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération23,
 – dans le cadre d’affaires pénales internationales (INTERPOL),
 – pour le traitement de demandes d’entraide policière,
 – pour la saisie dans le répertoire de recherches automatisé (RIPOL),
@@ -1007,7 +1029,7 @@ exposés à des risques,
 – pour l’exécution de mesures de protection des objets, des informations
 et des valeurs en Suisse et à l’étranger.
 
-21
+23
 
 RS 360
 
