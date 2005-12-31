@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Verordnung vom 28. Mai 1997 über die Ausstellung von Ursprungsnachweisen"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20050601-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 632.411.3
 
-vom 28. Mai 1997 (Stand am 7. Juni 2005)
+vom 28. Mai 1997 (Stand am 4. April 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 Absatz 2 des Zollgesetzes1
@@ -25,13 +25,12 @@ Art. 1
 
 Grundsatz und Geltungsbereich
 
-1 Ursprungsnachweise sind im Inland nach den Bestimmungen der internationalen
+1 Ursprungsnachweise
 
-Verträge, die in Artikel 1 der Freihandelsverordnung vom 8. März 20023 in
-Anhang 1 der Verordnung vom 27. Juni 19954 über die Zollansätze für Waren im
-Verkehr mit Staaten, mit denen Freihandelsabkommen bestehen (ausgenommen EG
-und EFTA) erwähnt sind, sowie der Ursprungsregelnverordnung vom 17. April
-19965 auszustellen.6
+und Lieferantenerklärungen sind im Inland nach den
+Bestimmungen der internationalen Verträge, die in Artikel 1 der Freihandelsverordnung vom 8. März 20023 und in Anhang 1 der Verordnung vom 27. Juni 19954 über
+die Zollansätze für Waren im Verkehr mit Staaten, mit denen Freihandelsabkommen
+bestehen (ausgenommen EG und EFTA), aufgeführt sind, sowie der Ursprungsregelnverordnung vom 17. April 19965 auszustellen.6
 2 Als Inland gelten das schweizerische Staatsgebiet und die Zollanschlussgebiete.
 
 Art. 2
@@ -44,22 +43,12 @@ Art. 3
 Ursprungsnachweise
 
 Als Ursprungsnachweise im Sinne dieser Verordnung gelten:
-a.
-
-Warenverkehrsbescheinigungen EUR.1;
-
-b.
-
-Erklärungen auf der Rechnung;
-
+a.7 Warenverkehrsbescheinigungen EUR.1 und EUR-MED;
+b.8 Erklärungen auf der Rechnung und Erklärungen auf der Rechnung
+EUR-MED;
 c.
 
 Ersatzursprungszeugnisse nach Formular A;
-
-d.
-
-Erklärungen, die inländische Lieferanten ihren inländischen Abnehmern
-über die Ursprungseigenschaft von Waren abgeben (Lieferantenerklärungen).
 
 AS 1997 1382
 1
@@ -73,14 +62,30 @@ SR 632.319
 5
 SR 946.39
 6
-Fassung gemäss Ziff. I der V vom 11. Mai 2005 (AS 2005 2289).
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 1. Jan. 2006
+(AS 2006 1079).
+7
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 1. Jan. 2006
+(AS 2006 1079).
+8
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 1. Jan. 2006
+(AS 2006 1079).
 
 1
 
 632.411.3
-Art. 4
+d.
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+
+Erklärungen, die inländische Lieferanten ihren inländischen Abnehmern
+über die Ursprungseigenschaft von Waren abgeben (Lieferantenerklärungen);
+
+e.9 Lieferantenerklärungen und Langzeit-Lieferantenerklärungen im Sinne von
+Artikel 27a des Protokolls B über die Bestimmung des Begriffs «Erzeugnisse mit Ursprung» oder «Ursprungserzeugnisse» und über die Methoden der
+Zusammenarbeit der Verwaltungen10 zum Freihandelsabkommen vom
+17. Dezember 200411 zwischen den EFTA-Staaten und der Republik Tunesien.
+Art. 4
 
 Pflichten der Antragsteller, Auftraggeber und Aussteller
 
@@ -99,7 +104,8 @@ Vorprüfung
 
 1 Der Exporteur kann den Antrag auf Erteilung einer Warenverkehrsbescheinigung
 
-EUR.1 der zuständigen Zollkreisdirektion, einem von der Oberzolldirektion bezeichneten Zollinspektorat, der zuständigen Handelskammer oder der liechtensteinischen Industrie- und Handelskammer zur Vorprüfung unterbreiten.
+EUR.1 oder EUR-MED der zuständigen Zollkreisdirektion, einem von der Oberzolldirektion bezeichneten Zollinspektorat, der zuständigen Handelskammer oder
+der liechtensteinischen Industrie- und Handelskammer zur Vorprüfung unterbreiten.12
 2 Die betreffende Stelle überprüft die massgeblichen Tatsachen.
 3 Sie bringt auf dem Antragsformular ein Visum an, wenn die Voraussetzungen für
 
@@ -115,7 +121,28 @@ prüfen.
 
 kann sie von der Zollverwaltung bei der Nachprüfung zur Mitwirkung herangezogen
 werden.
+
+9
+10
+
+11
+12
+
+2
+
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 1. Jan. 2006
+(AS 2006 1079).
+In der AS nicht veröffentlicht; das Protokoll kann auf den Internetseiten des EFTASekretariats http://secretariat.efta.int in französischer oder englischer Sprache oder der
+Zollverwaltung http://www.ezv.admin.ch konsultiert werden.
+SR 0.632.317.581
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 1. Jan. 2006
+(AS 2006 1079).
+
+Ausstellung von Ursprungsnachweisen
+
 Art. 7
+
+632.411.3
 
 Erhebungen
 
@@ -142,13 +169,6 @@ Artikel 4 Absatz 3 des Bundesgesetzes vom 25. Juni 1982 über aussenwirtschaftli
 
 auftragten vorsätzlich oder wiederholt fahrlässig eine strafbare Handlung begangen
 haben, ihrer Funktionen entheben.
-
-2
-
-Ausstellung von Ursprungsnachweisen
-
-632.411.3
-
 3 Stellen die Handelskammern fest, dass eine Widerhandlung gegen diese Verord-
 
 nung vorliegt, oder haben sie Gründe für einen entsprechenden Verdacht, so benachrichtigen sie unverzüglich die zuständige Zollkreisdirektion.
@@ -171,25 +191,29 @@ Gebühren
 
 1 Die Zollverwaltung erhebt für Verrichtungen im Rahmen des Vollzugs dieser Ver-
 
-ordnung Gebühren nach der Verordnung vom 22. August 19847 über die Gebühren
+ordnung Gebühren nach der Verordnung vom 22. August 198413 über die Gebühren
 der Zollverwaltung.
 2 Die Handelskammern erheben für Leistungen im Rahmen des Vollzugs dieser
 
 Verordnung Gebühren nach der Verordnung vom 22. August 1984 über die Gebühren der Zollverwaltung.
+
+13
+
+SR 631.152.1
+
+3
+
+632.411.3
 Art. 11
+
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Widerhandlungen
 
 1 Mit Busse bis zu 40 000 Franken wird bestraft, wer:
 
-7
-
-a.
-
-vorsätzlich oder fahrlässig in einem Verfahren zur Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder eines Ersatzursprungszeugnisses nach
-Formular A oder im Vor- oder Nachprüfungsverfahren unrichtige Angaben
-macht, erhebliche Tatsachen verschweigt oder unrichtige Belege über erhebliche Tatsachen vorlegt;
-
+a.14 vorsätzlich oder fahrlässig in einem Verfahren zur Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder EUR-MED oder eines Ersatzursprungszeugnisses nach Formular A oder im Vor- oder Nachprüfungsverfahren
+unrichtige Angaben macht, erhebliche Tatsachen verschweigt oder unrichtige Belege über erhebliche Tatsachen vorlegt;
 b.
 
 vorsätzlich oder fahrlässig unrichtige Ursprungsnachweise ausstellt oder verwendet;
@@ -215,17 +239,9 @@ vorsätzlich als Organ, Angestellter oder Beauftragter einer Handelskammer
 im Vorprüfungsverfahren auf dem Antragsformular zu Unrecht ein Visum
 anbringt oder im Nachprüfungsverfahren einen unrichtigen Befund abgibt.
 
-SR 631.152.1
-
-3
-
-632.411.3
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
 2 Widerhandlungen
 
-werden von der Zollverwaltung nach dem Verwaltungsstrafrechtsgesetz vom 22. März 19748 verfolgt und beurteilt.
+werden von der Zollverwaltung nach dem Verwaltungsstrafrechtsgesetz vom 22. März 197415 verfolgt und beurteilt.
 
 3 Die Verfolgungsverjährung richtet sich nach Artikel 11 Absatz 2 des Verwaltungs-
 
@@ -239,12 +255,30 @@ Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. April 19739 über die Ausstellung von Ursprungsnachweisen wird aufgehoben.
+Die Verordnung vom 18. April 197316 über die Ausstellung von Ursprungsnachweisen wird aufgehoben.
+
+14
+15
+16
+
+4
+
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 1. Jan. 2006
+(AS 2006 1079).
+SR 313.0
+[AS 1973 703, 1974 1954, 1987 2665, 1992 823 Art. 5 Ziff. 1 1315 Art. 5 Ziff. 1,
+1993 18 Art. 5 Ziff. 1 1319 Art. 5 1482 Art. 5 Ziff. 1 2272 Art. 5 Ziff. 1 2773
+Art. 5 2970 Art. 5, 1994 670 Art. 3]
+
+Ausstellung von Ursprungsnachweisen
+
 Art. 14
+
+632.411.3
 
 Änderung bisherigen Rechts
 
-Der Anhang (Gebührentarif) zur Verordnung vom 22. August 198410 über die
+Der Anhang (Gebührentarif) zur Verordnung vom 22. August 198417 über die
 Gebühren der Zollverwaltung wird wie folgt geändert:
 Ziff. 103 und 104
 ...
@@ -254,32 +288,20 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 
-8
-9
+17
 
-10
-
-4
-
-SR 313.0
-[AS 1973 703, 1974 1954, 1987 2665, 1992 823 Art. 5 Ziff. 1 1315 Art. 5 Ziff. 1,
-1993 18 Art. 5 Ziff. 1 1319 Art. 5 1482 Art. 5 Ziff. 1 2272 Art. 5 Ziff. 1 2773
-Art. 5 2970 Art. 5, 1994 670 Art. 3]
 SR 631.152.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Ausstellung von Ursprungsnachweisen
-
-632.411.3
-Anhang11
-
-11
-
-Aufgehoben durch Ziff. II der V vom 11. Mai 2005 (AS 2005 2289).
 
 5
 
 632.411.3
 
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+
+Anhang18
+
+18
+
 6
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Aufgehoben durch Ziff. II der V vom 11. Mai 2005 (AS 2005 2289).

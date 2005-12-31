@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Ordonnance du 28 mai 1997 sur l'établissement des preuves d'origine"
 lang: "fr"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20050601-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’établissement des preuves d’origine
 
 632.411.3
 
-du 28 mai 1997 (Etat le 7 juin 2005)
+du 28 mai 1997 (Etat le 4 avril 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 7, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes1,
@@ -25,12 +25,14 @@ Art. 1
 
 Principe et champ d’application
 
-1 Sur territoire suisse, les preuves d’origine doivent être établies conformément aux
+1 Sur territoire suisse, les preuves d’origine et les déclarations du fournisseur doivent
 
-dispositions des accords internationaux cités à l’art. 1 de l’ordonnance du 8 mars
-2002 sur le libre-échange3, à l’annexe 1 de l’ordonnance du 27 juin 1995 sur les
-droits de douane applicables aux marchandises dans le trafic avec les Etats ayant
-conclu des accords de libre-échange (excepté la CE et l’AELE)4 et dans l’ordonnance du 17 avril 1996 relative aux règles d’origine5.6
+être établies conformément aux dispositions des accords internationaux cités à
+l’art. 1 de l’ordonnance du 8 mars 2002 sur le libre-échange3, à l’annexe 1 de
+l’ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises
+dans le trafic avec les Etats ayant conclu des accords de libre-échange (excepté la
+CE et l’AELE)4 et dans l’ordonnance du 17 avril 1996 relative aux règles
+d’origine5.6
 2 Le territoire suisse comprend le territoire de la Confédération et les enclaves doua-
 
 nières étrangères.
@@ -39,27 +41,6 @@ Art. 2
 Droit applicable
 
 La législation douanière est applicable sauf dispositions contraires des accords internationaux mentionnés en annexe ou de la présente ordonnance.
-Art. 3
-
-Preuves d’origine
-
-Sont réputés preuves d’origine au sens de la présente ordonnance:
-a.
-
-les certificats de circulation des marchandises EUR.1;
-
-b.
-
-les déclarations sur facture;
-
-c.
-
-les certificats d’origine de remplacement, formule A;
-
-d.
-
-les déclarations concernant le caractère originaire des marchandises que les
-fournisseurs suisses remettent à leurs clients suisses (déclarations du fournisseur).
 
 RO 1997 1382
 1
@@ -73,14 +54,36 @@ RS 632.319
 5
 RS 946.39
 6
-Nouvelle teneur selon le ch. I de l'O du 11 mai 2005 (RO 2005 2289).
+Nouvelle teneur selon le ch. I de l'O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
+(RO 2006 1079).
 
 1
 
 632.411.3
-Art. 4
+Art. 3
 
 Régime tarifaire selon les accords avec la CEE et la CECA
+
+Preuves d’origine
+
+Sont réputés preuves d’origine au sens de la présente ordonnance:
+a.7 les certificats de circulation des marchandises EUR.1 et EUR-MED;
+b.8 les déclarations sur facture et les déclarations sur facture EUR-MED;
+c.
+
+les certificats d’origine de remplacement, formule A;
+
+d.
+
+les déclarations concernant le caractère originaire des marchandises que les
+fournisseurs suisses remettent à leurs clients suisses (déclarations du fournisseur);
+
+e.9 les déclarations du fournisseur et les déclarations à long terme du fournisseur
+au sens de l’art. 27a du protocole B10 relatif à la définition de la notion de
+«produits originaires» et aux méthodes de coopération administrative de
+l’accord de libre-échange du 17 décembre 2004 entre les Etats de l’AELE et
+la République Tunisienne11.
+Art. 4
 
 Obligations du requérant, du mandant et de l’émetteur
 
@@ -100,9 +103,38 @@ Examen préalable
 
 1 L’exportateur peut soumettre, pour examen préalable, sa demande de délivrance
 
-d’un certificat de circulation des marchandises EUR.1 à la direction d’arrondissement des douanes compétente, à une inspection de douane désignée par la Direction
-générale des douanes, à la chambre de commerce compétente ou à la Chambre de
-commerce et de l’industrie du Liechtenstein.
+d’un certificat de circulation des marchandises EUR.1 ou EUR-MED à la direction
+d’arrondissement des douanes compétente, à une inspection de douane désignée par
+la Direction générale des douanes, à la chambre de commerce compétente ou à la
+chambre de commerce et de l’industrie du Liechtenstein.12
+
+7
+8
+9
+10
+
+11
+12
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
+(RO 2006 1079).
+Nouvelle teneur selon le ch. I de l'O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
+(RO 2006 1079).
+Introduite par le ch. I de l'O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
+(RO 2006 1079).
+Pas publié dans le RO; Le protocole peut être consulté, en français ou en anglais, sur le
+site internet du secrétariat de l’AELE http://secretariat.efta.int ou sur le site internet de
+l’administration des douanes http://www.ezv.admin.ch
+RS 0.632.317.581
+Nouvelle teneur selon le ch. I de l'O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
+(RO 2006 1079).
+
+Etablissement des preuves d'origine
+
+632.411.3
+
 2 L’organe consulté examine les faits déterminants.
 3 Lorsque les conditions de délivrance du certificat de circulation des marchandises
 
@@ -142,13 +174,6 @@ Responsabilité et obligations des chambres de commerce
 selon l’art. 4, al. 3, de la loi fédérale du 25 juin 1982 sur les mesures économiques
 extérieures, aux prescriptions régissant la responsabilité pénale et financière et le
 secret de fonction des fonctionnaires fédéraux.
-
-2
-
-Etablissement des preuves d'origine
-
-632.411.3
-
 2 Les chambres de commerce sont tenues de relever de leurs fonctions les personnes
 
 qui, en qualité d’organes, d’employés ou de mandataires de ces chambres, ont commis une infraction intentionnellement ou par négligence réitérée.
@@ -169,13 +194,19 @@ cerne les activités qui relèvent de ces dernières en vertu de la présente or
 3 Elle peut autoriser les exportateurs qui exportent régulièrement des marchandises à
 
 établir des preuves d’origine selon une procédure simplifiée.
+
+3
+
+632.411.3
 Art. 10
+
+Régime tarifaire selon les accords avec la CEE et la CECA
 
 Emoluments
 
 1 L’administration des douanes perçoit, pour les tâches effectuées en exécution de la
 
-présente ordonnance, les taxes prévues par l’ordonnance du 22 août 19847 sur les
+présente ordonnance, les taxes prévues par l’ordonnance du 22 août 198413 sur les
 taxes de l’administration des douanes.
 2 Les chambres de commerce perçoivent, pour les prestations fournies en exécution
 
@@ -187,15 +218,11 @@ Infractions
 
 1 Est puni d’une amende de 40 000 francs au plus celui qui:
 
-7
-
-a.
-
-intentionnellement ou par négligence, donne des indications inexactes, passe
+a.14 intentionnellement ou par négligence, donne des indications inexactes, passe
 sous silence des éléments de faits importants ou présente des pièces inexactes concernant des éléments de faits importants lors de la procédure
 d’établissement d’un certificat de circulation des marchandises EUR.1 ou
-d’un certificat d’origine de remplacement, formule A, lors de l’examen préalable ou du contrôle subséquent;
-
+EUR-MED ou d’un certificat d’origine de remplacement, formule A, lors de
+l’examen préalable ou du contrôle subséquent;
 b.
 
 intentionnellement ou par négligence, établit ou utilise des preuves d’origine
@@ -210,14 +237,6 @@ d.
 intentionnellement ou par négligence, ne se conforme pas à l’obligation de
 conserver les pièces selon l’art. 4, let. b;
 
-RS 631.152.1
-
-3
-
-632.411.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
 e.
 
 intentionnellement, complique, entrave ou empêche l’exécution réglementaire d’un contrôle ou d’une inspection;
@@ -230,11 +249,27 @@ subséquent.
 
 2 Les infractions sont poursuivies et jugées par l’administration des douanes confor-
 
-mément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif8.
+mément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif15.
 3 La prescription de la poursuite est régie par l’art. 11, al. 2, de la loi fédérale
 
 du 22 mars 1974 sur le droit pénal administratif.
+
+13
+14
+15
+
+4
+
+RS 631.152.1
+Nouvelle teneur selon le ch. I de l'O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
+(RO 2006 1079).
+RS 313.0
+
+Etablissement des preuves d'origine
+
 Art. 12
+
+632.411.3
 
 Exécution
 
@@ -243,13 +278,13 @@ Art. 13
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 18 avril 19739 sur l’établissement des preuves d’origine est abrogée.
+L’ordonnance du 18 avril 197316 sur l’établissement des preuves d’origine est abrogée.
 Art. 14
 
 Modification du droit en vigueur
 
-L’annexe (tarif des taxes) de l’ordonnance du 22 août 198410 sur les taxes de l’administration des douanes est modifiée comme suit:
-Chiffres 103 et 104
+L’annexe (tarif des taxes) de l’ordonnance du 22 août 198417 sur les taxes de l’administration des douanes est modifiée comme suit:
+Ch. 103 et 104
 ...
 Art. 15
 
@@ -257,32 +292,25 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1997.
 
-8
-9
+16
 
-10
+17
 
-4
-
-RS 313.0
 [RO 1973 703, 1974 1954, 1987 2665, 1992 823 art. 5 ch. 1 1315 art. 5 ch. 1, 1993 18
 art. 5 ch. 1 1319 art. 5 1482 art. 5 ch. 1 2272 art. 5 ch. 1 2773 art. 5 2970 art. 5,
 1994 670 art. 3]
 RS 631.152.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
-Etablissement des preuves d'origine
-
-632.411.3
-Annexe11
-
-11
-
-Abrogée par le ch. II de l'O du 11 mai 2005 (RO 2005 2289).
-
 5
 
 632.411.3
 
+Régime tarifaire selon les accords avec la CEE et la CECA
+
+Annexe18
+
+18
+
 6
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Abrogée par le ch. II de l’O du 11 mai 2005 (RO 2005 2289).
