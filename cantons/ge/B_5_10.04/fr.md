@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant"
 lang: "fr"
-version: "2005-05-26"
-source: "https://www.lexfind.ch/tolv/173777/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/173780/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -298,7 +298,7 @@ travail.
 2 Il peut recourir contre les décisions relatives à un certificat de travail le concernant, conformément aux articles 65, 80, 97 et 111, alinéas 1 à 4, du présent règlement.
 
 Chapitre VII Traitements
-Art. 36 Compensation - créance
+Art. 36 Compensation – créance
 L'Etat ne peut compenser le traitement avec une créance contre le membre du personnel enseignant que dans la mesure où le traitement est saisissable; toutefois, les créances
 dérivant d'un dommage causé intentionnellement peuvent être compensées sans restriction.
 Art. 37 Service obligatoire
@@ -311,9 +311,7 @@ ou si l'Etat devait être mis abusivement à contribution en payant le traitemen
 deux ans après cette période.
 
 Chapitre VIII Assurances
-Art. 38 Assurance-maladie
-1 L'Etat participe au paiement de la prime de l'assurance-maladie obligatoire versée par le membre du personnel enseignant dont l'engagement porte sur une année ou plus.
-2 Le personnel remplaçant fait l'objet de dispositions particulières.
+Art. 38(4)
 Art. 39 Assurance-accidents
 1 L'Etat pourvoit à l'assurance des membres du personnel enseignant contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur
 l'assurance-accidents, du 20 mars 1981.
@@ -365,9 +363,9 @@ un autre ordre d'enseignement que celui pour lequel il a été nommé ou, le cas
 2 Tout fonctionnaire peut demander son changement d'affectation.
 
 Chapitre II Mise au concours des fonctions permanentes
-
 Art. 50 Enseignement primaire
 1 Dans l'enseignement primaire, lorsqu'un poste est vacant, le département ouvre pendant 2 semaines au moins une inscription entre les membres du corps enseignant. Si aucune
+
 candidature n'est enregistrée, le département peut désigner d'office le titulaire.
 2 Une commission nommée par le département lui présente un préavis motivé sur les candidates et candidats. Elle comprend :
 a) la directrice ou le directeur de l'enseignement primaire, qui la préside;
@@ -458,6 +456,7 @@ dispositions des articles 56 à 58, sans préjudice de la décision de l'autorit
 
 Chapitre VI Fin des rapports de service
 Art. 60 Démission
+
 Le fonctionnaire peut résilier les rapports de service sous préavis donné 6 mois à l'avance pour la fin d'une année scolaire.
 Art. 61 Mise à la retraite
 1 La limite d'âge est fixée :
@@ -539,10 +538,10 @@ f) la charge de l'enseignement et la répartition des heures hebdomadaires;
 g) l'affiliation à la caisse de prévoyance du personnel enseignant.
 Art. 71 Affectation
 La lettre d'engagement de la chargée ou du chargé d'enseignement ne limite pas le droit du département de lui confier une fonction ou un enseignement dans une autre école ou, le
-
 cas échéant, un autre ordre d'enseignement que celui pour lequel il a été engagé.
 
 Chapitre II Traitement, absence pour cause de maladie et d'accident
+
 Art. 72 Principe
 Le traitement est fixé par la loi sur le traitement.
 Art. 73 Absence pour cause de maladie ou d'accident
@@ -626,11 +625,11 @@ Titre IV Dispositions générales relatives à la formation professionnelle init
 professionnel des maîtresses et maîtres
 Art. 81 Enseignement primaire
 1 La direction générale de l'enseignement primaire institue une commission paritaire sous la dénomination « commission paritaire de la formation ».
-
 2 La commission paritaire de la formation délibère et se prononce sur les questions concernant la formation initiale du personnel enseignant; toute question importante traitée entre
 l'enseignement primaire et la section des sciences de l'éducation de l'université de Genève fait l'objet d'une concertation préalable entre la direction générale de l'enseignement
 primaire et l'association professionnelle représentative du personnel enseignant.
 3 La commission paritaire de formation garantit la continuité et la cohérence entre la formation initiale et le perfectionnement professionnel des membres du corps enseignant primaire.
+
 Art. 82 Enseignement secondaire
 1 Les buts, l'orientation, les principes généraux ainsi que la coordination des modalités financières et d'organisation de la formation professionnelle initiale et du perfectionnement
 professionnel des maîtresses et maîtres sont étudiés paritairement dans le cadre de la commission définie aux articles 121 à 125.
@@ -713,11 +712,11 @@ Art. 94 Non-renouvellement
 1 Les maîtresses et maîtres en formation sont en principe engagés pour la durée de l'année scolaire ou pour une période inférieure dûment précisée. Le renouvellement éventuel de
 leur engagement n'implique pas la nécessité de leur confier le même nombre d'heures que précédemment.
 2 Le non-renouvellement de l'engagement d'une maîtresse ou d'un maître en formation n'est cependant possible que dans les cas suivants :
-
 a) si l'activité exercée par la maîtresse ou le maître en formation est supprimée;
 b) si la maîtresse ou le maître en formation cesse de remplir les conditions d'engagement.
 3 Dans les cas cités à l'alinéa 2 le non-renouvellement de l'engagement entraîne la fin de la formation. Dans ces cas, l'avis doit en être donné par lettre remise en main propre ou par
 lettre recommandée, au plus tard le 15 mai pour le début de l'année scolaire suivante.(1)
+
 4 La fin des rapports de service en cas d'interruption définitive de la formation notamment en tenant compte des prestations jugées insuffisantes ou inadéquates à la fin de l'année
 scolaire, est régie par le chapitre V du règlement concernant la formation professionnelle initiale en emploi des maîtresses et maîtres de l'enseignement secondaire, du 30 août 2000,
 sous réserve de l'alinéa 5. (1)
@@ -800,10 +799,10 @@ a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de ma
 b) supprimé après 3 mois d'absence continue ou discontinue.
 2 Le département peut, sur proposition du supérieur direct, réduire ou supprimer le traitement en cas d'abus ou lorsque la maladie est due à une faute grave du membre du personnel
 enseignant.
-
 3 En cas d'accident ou lorsque les rapports de service ont duré plus d'une année, les dispositions de l'article 54 sont applicables.
 
 Chapitre III Responsabilité disciplinaire et sanctions
+
 Art. 105 Responsabilité disciplinaire pour faute de service
 1 Les suppléantes et les suppléants qui enfreignent leurs devoirs de service, soit intentionnellement, soit par négligence, peuvent faire l'objet d'une sanction disciplinaire.
 2 L'action disciplinaire est sans effet sur l'action civile pour les dommages causés par les suppléantes et les suppléants, et sur les poursuites pénales dont ils peuvent être l'objet.
@@ -889,6 +888,7 @@ indications relatives à sa rémunération.
 Chapitre II Rémunération, absences
 Art. 116 Rémunération
 La rémunération de la remplaçante ou du remplaçant est fixée à la journée ou à l'heure. Toutefois, lorsque le remplacement porte sur une période dépassant 3 mois, la rémunération
+
 est fixée sur une base mensuelle.
 Art. 117 Absences
 1 En cas d'absence pour cause de maladie ou d'accident, attestée par certificat médical, ou pour cause de service obligatoire, seul la remplaçante ou le remplaçant faisant l'objet d'une
@@ -896,8 +896,7 @@ rétribution mensuelle ont droit à une indemnité se substituant au salaire.
 2 Dans ce cas, les articles 37 et 73 s'appliquent.
 
 Chapitre III Assurance
-Art. 118 Assurance-maladie
-L'Etat participe au paiement de la prime d'assurance-maladie obligatoire versée par la remplaçante ou le remplaçant exerçant une activité faisant l'objet d'une rétribution mensuelle.
+Art. 118 (4)
 
 Chapitre IV Fin des rapports de service
 Art. 119 Fin des rapports de service
@@ -975,9 +974,11 @@ R fixant le statut des membres du corps enseignant
 
 11.05.2005
 18.05.2005
+23.11.2005
 
 01.07.2005
 26.05.2005
+01.01.2006
 
 a. ad 28/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -988,6 +989,7 @@ n.t. : 94/3;
 a. : 94/2c
 2. n.t. : 30/2a
 3. n.t. : 1/2
+4. a. : 38, 118
 
 94/5) 94/4;
 
