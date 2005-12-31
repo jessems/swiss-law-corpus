@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.110"
 title: "Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2004-02-01"
-source: "https://www.lexfind.ch/tolv/11785/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/11786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3023"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ V vom 13. 4. 1922.
 2)
 
 1
-1. 1. 2006 72
+1. 5. 2006 73
 
 211.110
 
@@ -165,7 +165,7 @@ seit 1. 1. 2000); Ziff. 4, 5 und 6 in der Fassung des RRB vom 17. 10. 1995 (wirk
 11)
 
 3
-1. 1. 2006 72
+1. 5. 2006 73
 
 211.110
 
@@ -313,7 +313,7 @@ aufgehoben durch § 10 der V über die Stiftungsaufsicht vom 3. 2. 2004 (wirksam
 § 38 Abschn. II Ziff. 1: Laut Bundesgerichtsurteil vom 2. 2. 2000 darf für Namensänderungen gemäss Art. 30 Abs. 2 ZGB keine Gebühr erhoben werden.
 
 5
-1. 1. 2006 72
+1. 5. 2006 73
 
 211.110
 
@@ -424,7 +424,7 @@ Titel in der Fassung der V vom 22. 12. 1980.
 17)
 
 7
-1. 1. 2006 72
+1. 5. 2006 73
 
 211.110
 
@@ -510,7 +510,7 @@ Sonderrechtsänderung: Fr. 100.–.
 Aufhebung des Stockwerkeigentums: Fr. 200.–.
 
 9
-1. 1. 2006 72
+1. 5. 2006 73
 
 211.110
 
@@ -579,7 +579,7 @@ weitere eine Gebühr von Fr. 50.– erhoben werden.
 § 51a aufgehoben durch RRB vom 12. 5. 1992 (wirksam seit 17. 5. 1992).
 
 11
-1. 1. 2006 72
+1. 5. 2006 73
 
 211.110
 
@@ -587,105 +587,117 @@ Ergänzungserlasse zum Bundeszivilrecht
 
 e. vermessungsgebühren23)
 § 52.23) Das Grundbuch- und Vermessungsamt bezieht folgende Gebühren:
-1. Absteckungen und Stein- und Bolzensetzungen
+1. Absteckung und Stein- und Bolzensetzungen
 a) Absteckung von Bau- und Strassenlinien, Baufluchten, Grenzen
-für die erste Linie, pro Auftrag . . . . . . . . . . . . . . . . . . . . Fr. 320.–
-für jede weitere Linie, Flucht . . . . . . . . . . . . . . . . . . . . . . Fr. 190.–
-für zusätzliche Axen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 120.–
+für die erste Linie, pro Auftrag . . . . . . . . . . . . . . . .
+Fr. 331.–
+für jede weitere Linie, Flucht . . . . . . . . . . . . . . . . . .
+Fr. 197.–
+für zusätzliche Axen . . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 124.–
 b) Absteckung von Grenz- bzw. Servitutpunkten
-für den ersten Punkt pro Auftrag . . . . . . . . . . . . . . . . . . Fr. 320.–
-für jeden weiteren Punkt . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 190.–
-für Punkte bei Neubautennachführung . . . . . . . . . . . . . Fr. 190.–
-für weitere Hilfs- und Zwischenpunkte . . . . . . . . . . . . . Fr. 80.–
-c) Absteckung von Bauhöhen, für die erste Kote . . . . . . . Fr. 320.–
-für jede weitere Kote . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 80.–
-d) Setzen und Einbetonieren eines Grenzsteine . . . . . . . . Fr. 120.–
-e) Setzen eines Grenzbolzens . . . . . . . . . . . . . . . . . . . . . . . Fr. 90.–
-f) Entheben eines Grenzsteines oder Grenzbolzens . . . . Fr. 50.–
-Für Projektberechnungen, Abklärungen und Besprechungen
-sowie bei schwer zugänglichen Baustellen oder anderen erschwerten Arbeitsbedingungen werden die Ansätze entsprechend dem
-grösseren Zeitaufwand gemäss Ziff. 7 lit. b berechnet.
+für den ersten Punkt, pro Auftrag . . . . . . . . . . . . . .
+Fr. 331.–
+für jeden weiteren Punkt . . . . . . . . . . . . . . . . . . . . .
+Fr. 197.–
+für Punkte bei Neubautennachführung . . . . . . . . .
+Fr. 197.–
+für weitere Hilfs- und Zwischenpunkte . . . . . . . . .
+Fr. 83.–
+c) Absteckung von Bauhöhen, für die erste Kote . . .
+Fr. 331.–
+für jede weitere Kote . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 83.–
+d) Setzen und Einbetonieren eines Grenzsteins . . . .
+Fr. 124.–
+e) Setzen eines Grenzbolzens . . . . . . . . . . . . . . . . . . .
+Fr. 93.–
+f) Entheben eines Grenzsteins oder Grenzbolzens .
+Fr. 52.–
+Für Projektberechnungen, Abklärungen und Besprechungen sowie
+bei schwer zugänglichen Baustellen oder anderen erschwerten Arbeitsbedingungen werden die Ansätze entsprechend dem grösseren
+Zeitaufwand gemäss Ziff. 7 lit. b berechnet.
 Grenzsteine, Grenzbolzen und Pfähle werden zum Selbstkostenpreis, unter Berechnung der Transportkosten, an Ort und Stelle geliefert.
 2. Abgabe von Koordinaten/Höhen, Massberechnungen und georeferenzierten Gebäudeadressen
-Für die Angabe von Projekthöhen, die erste Höhenkote . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 70.–
-für jede weitere Höhenkote . . . . . . . . . . . . . . . . . . . . . Fr. 50.–
-für Massberechnungen, das erste Mass . . . . . . . . . . . . Fr. 70.–
-für jedes weitere Mass . . . . . . . . . . . . . . . . . . . . . . . . . . Fr.
-–– 25.–
-Abgabe Vermessungsfixpunkte/Höhen pro Anzahl=k √––
-k × Fr. 50.–
-Abgabe von einzelnen Koordinaten pro Anzahl=k . . √––
-k × Fr. 25.–
+Für die Angabe von Projekthöhen, die erste Höhenkote . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 72.–
+für jede weitere Höhenkote . . . . . . . . . . . . . . . . . . . . . .
+Fr. 52.–
+für Massberechnungen, das erste Mass . . . . . . . . . . . . .
+Fr. 72.–
+für jedes weitere Mass . . . . . . . . . . . . . . . . . . . . . . . . . . . –– Fr. 26.–
+Abgabe Vermessungsfixpunkte /Höhen pro Anzahl=k √––
+k × Fr. 52.–
+Abgabe von einzelnen Koordinaten pro Anzahl=k . . . √––
+k × Fr. 26.–
 Abgabe von georeferenzierten Gebäudeadressen . . . √k × Fr. 10.–
-Die Grundgebühr pro Auftrag beträgt Fr. 80.–.
+Die Grundgebühr pro Auftrag beträgt Fr. 83.–.
+3. Aus- und Weitergabe von Plänen und Geodaten im Rasterformat
+Die Gebühr für die Abgabe von Plan- und Rasterdatenauszügen sowie
+Auswertungen der amtlichen Vermessung, des Leitungskatasters sowie
+weiterer Geodaten richtet sich nach unten stehenden Tarifen.
 
 23)
 
 12
 
-Abschn. E sowie § 52 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit
-19. 1. 2003).
+Abschn. E sowie § 52 Ziff. 7 in der Fassung des RRB vom 7. 1. 2003 (wirksam
+seit 19. 1. 2003); Ziff. 1–6 in der Fassung des Beschlusses des Justizdepartementes vom 19. 4. 2006 (wirksam seit 1. 1. 2006, publiziert am 13. 5. 2006).
 
 Einführungsgesetz zum ZGB: V
 
 211.110
 
-3. Aus- und Weitergabe von Plänen und Geodaten im Rasterformat
-Die Gebühr für die Abgabe von Plan- und Rasterdatenauszügen sowie
-Auswertungen der amtlichen Vermessung, des Leitungskataster sowie
-weiterer Geodaten richtet sich nach untenstehenden Tarifen.
 Für Dauerbenutzer wird eine jährliche Benutzungsgebühr erhoben,
 welche durch Vertrag zu regeln ist. Für Schulen aller Stufen kann die
 Gebühr herabgesetzt werden. Für den Bezug über das Internet kann
 die Grundgebühr angemessen herabgesetzt werden. Für Spezialausgaben wird ein Zuschlag entsprechend dem Mehraufwand verrechnet.
-Die Grundgebühr pro Auftrag beträgt Fr. 50.–.
-a) Plantarif für Plotausgaben
-Plangrösse
-DIN A4 Minimalformat . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 15.–
-A3-Format . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30.–
-A2-Format . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 80.–
-A1-Format . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 120.–
-A0-Format . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 180.–
-pro Dezimeter über DIN-Format . . . . . . . . . . . . . . . . . Fr. 20.–
-Für separate Beglaubigungen von Planauszügen wird eine Gebühr
-von Fr. 20.– erhoben. Plankopien zu Auskunftszwecken werden
-bis zum A3-Format für Fr. 20.– und beglaubigte Situationspläne
-für Fr. 75.– ohne Berechnung einer Grundgebühr an Direktabholer bzw. Barzahler abgegeben.
+Die Grundgebühr pro Auftrag beträgt Fr. 52.–.
+a) Plantarif für Plotausgaben Plangrösse
+DIN A4 Minimalformat . . . . . . . . . . . . . . . . . . . . . .
+Fr. 16.–
+A3-Format . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 31.–
+A2-Format . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 83.–
+A1-Format . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 124.–
+A0-Format . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 186.–
+pro Dezimeter über DIN-Format . . . . . . . . . . . . . .
+Fr. 21.–
+Für separate Beglaubigungen von Planauszügen wird eine Gebühr von Fr. 21.– erhoben. Plankopien zu Auskunftszwecken
+werden bis zum A3-Format für Fr. 21.– und beglaubigte Situationspläne für Fr. 78.– ohne Berechnung einer Grundgebühr an
+Direktabholer bzw. Barzahler abgegeben.
 b) Rasterdatenauszüge
-Die Grundgebühr pro Auftrag beträgt Fr. 100.–. Die Benützungsgebühr wird nach der Datenart und nach der Gebietsfläche erhoben; sie beträgt pro km2 Gebietsfläche höchstens:
+Die Grundgebühr pro Auftrag beträgt Fr. 104.–. Die Benützungsgebühr wird nach der Datenart und nach der Gebietsfläche erhoben; sie beträgt pro km2 Gebietsfläche höchstens:
 für Stadt- und Ortspläne in den Massstäben
-1:5000–1:50 000 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 7.–
-für Orthophotos u. historische Planwerke (grossmassstäblich)
-sowie Pläne der amtlichen Vermessung 1:2000, 1:500 . . Fr. 320.–
-c) Gebühren für Reproduktion und Veröffentlichung zu gewerblichen Zwecken und Abgeltung der kantonalen Urheberrechte
-Gestützt auf die Verordnung des Bundesrates über die Reproduktion von Daten der Amtlichen Vermessung vom 9. September
-199824) und die Verordnung des EJPD über die Reproduktion von
-Daten der Amtlichen Vermessung vom 9. September 199825) werden für Reproduktion von Auszügen und Auswertungen zu gewerblichen Zwecken sowie Veröffentlichungen, die auf der
-Grundlage der amtlichen Vermessung erstellt werden, Gebühren
-erhoben.
-
-24)
-25)
-
-SR 510.622.
-SR 510.622.2.
+1:5 000–1:50 000 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 7.–
+für Orthofotos und historische Planwerke (grossmassstäblich) sowie Pläne der amtlichen Vermessung 1:2 000, 1:500 . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 331.–
+c) Gebühren für Reproduktion und Veröffentlichung zu gewerblichen Zwecken und Abgeltung der kantonalen Urheberrechte gestützt auf die Verordnung des Bundesrates über die Reproduktion von Daten der Amtlichen Vermessung vom 9. September
+1998 und die Verordnung des EJPD über die Reproduktion von
+Daten der amtlichen Vermessung vom 9. September 1998 werden für Reproduktion von Auszügen und Auswertungen zu gewerblichen Zwecken sowie Veröffentlichungen, die auf der
+Grundlage der amtlichen Vermessung erstellt werden, Gebühren erhoben.
+Für direkte Reproduktionen, Vergrösserungen, Verkleinerungen oder Nachahmungen des Offiziellen Stadtplanes «Basel und
+Umgebung», der Stadt- und Ortspläne TAB und daraus abgeleiteter Produkte sowie von Orthofotos aus Luftbildern, werden
+zur Gebührenbemessung die Bundesverordnungen angewendet.
+Es wird dabei von der gesamten benützten Fläche (inkl. Ausland
+und Kanton Basel-Landschaft) ausgegangen. Für die Abgeltung
+der kantonalen Urheberrechte und für die bewilligte Auflage
+wird ein Zuschlag von höchstens 100% der auf Grund des Bundestarifes ermittelten Gebühr erhoben.
 
 13
-1. 1. 2006 72
+1. 5. 2006 73
 
 211.110
 
 Ergänzungserlasse zum Bundeszivilrecht
 
-Für direkte Reproduktionen, Vergrösserungen, Verkleinerungen
-oder Nachahmungen des Offiziellen Stadtplanes «Basel und Umgebung», der Stadt- und Ortpläne TAB und daraus abgeleiteter
-Produkte sowie von Orthofotos aus Luftbildern, werden zur Gebührenbemessung die Bundesverordnungen angewendet. Es wird
-dabei von der gesamten benützten Fläche (inkl. Ausland und Kanton Basel-Landschaft) ausgegangen. Für die Abgeltung der kantonalen Urheberrechte für die bewilligte Auflage wird ein Zuschlag
-von höchstens 100% der auf Grund des Bundestarifes ermittelten
-Gebühr erhoben.
 4. Aus- und Weitergabe von Geodaten im Vektorformat
-Die Gebühr für die Abgabe von Auszügen und Auswertungen der
-Amtlichen Vermessung, dem Leitungskataster sowie weiterer Geodaten im Vektorformat richtet sich nach den beanspruchten Flächenausschnitten und Informationsebenen26).
+Die Gebühr für die Abgabe von Auszügen und Auswertungen der amtlichen Vermessung, dem Leitungskataster sowie weiterer Geodaten im
+Vektorformat richtet sich nach den beanspruchten Flächenausschnitten und Informationsebenen.
 Für Dauerbenutzer wird eine jährliche Gebühr gemäss Benutzungsvertrag erhoben.
 Für Benutzer von Flächen über 100 Hektar werden Gebühren und Benutzungsbedingungen vertraglich festgelegt.
 Für Schulzwecke kann die Gebühr herabgesetzt werden.
@@ -693,29 +705,24 @@ Für den Bezug über das Internet kann die Grundgebühr herabgesetzt
 werden.
 Die Gebühr wird als Summe der folgenden Faktoren berechnet:
 a) Grundgebühr für Datenbezug pro Auftrag
-für Datenbezug ohne Liegenschaften . . . . . . . . . . . . . Fr. 280.–
-für Datenbezug mit Liegenschaften . . . . . . . . . . . . . . . Fr. 380.–
+für Datenbezug ohne Liegenschaften . . . . . . . . . .
+Fr. 290.–
+für Datenbezug mit Liegenschaften . . . . . . . . . . . .
+Fr. 393.–
 b) Datenbereitstellung und Datenaufbereitung
-für die Datenbereitstellung gemäss Bundesmodell = 100%-Anteil,
-der %-Satz richtet sich nach der Aufteilung des GVA und kann
-100% übersteigen,
-pro Hektar Fläche und 100%-Anteil . . . . . . . Fr.
-13.–
-––––––
-für die Datenaufbereitung pro Hektar Fläche √ Fläche × Fr. 22.–
-Dieser Ansatz kann für komplexe Datenebenen auf höchstens das
-Vierfache erhöht werden und für Auszüge lediglich einzelner Objektklassen reduziert werden.
+Für die Datenbereitstellung gemäss Bundesmodell = 100%-Anteil, der %-Satz richtet sich nach der Aufteilung des GVA und
+kann 100% übersteigen,
+pro Hektar Fläche und 100%-Anteil . . . . . . . . .––––––
+..
+Fr. 14.–
+für die Datenaufbereitung pro Hektar Fläche √ Fläche × Fr. 23.–
+Dieser Ansatz kann für komplexe Datenebenen auf höchstens
+das Vierfache erhöht werden und für Auszüge lediglich einzelner
+Objektklassen reduziert werden.
 c) Zuschläge
-für jede zusätzliche Datenebene der Kant. Mehranforderungen27)
-werden Fr. 50.– zusätzlich verrechnet
-für besondere Auswertungen erhöht sich die Gebühr um den zusätzlichen Aufwand.
-
-26)
-
-Die nachgeführte Aufteilung der Informationsebenen mit den anzuwendenden %-Anteilen liegt beim Grundbuch- und Vermessungsamt auf und kann
-eingesehen werden.
-27)
-SR 742.101.
+Für jede zusätzliche Datenebene der Kant. Mehranforderungen
+werden Fr. 52.– zusätzlich verrechnet.
+Für besondere Auswertungen erhöht sich die Gebühr um den zusätzlichen Aufwand.
 
 14
 
@@ -726,36 +733,46 @@ Einführungsgesetz zum ZGB: V
 5. Berechnen und Erstellen von Mutationsplänen, von Servitut- und
 Parzellenvereinigungsplänen sowie deren Eintragung in die Datenbestände
 a) Festlegen und Berechnen der Grenzen und Flächenabschnitte
-für die erste Linie . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 400.–
-jede weitere Linie . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 300.–
-für den ersten Flächenabschnitt . . . . . . . . . . . . . . . . . . . Fr. 400.–
-jeden weiteren Flächenabschnitt . . . . . . . . . . . . . . . . . . Fr. 300.–
+für die erste Linie . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 414.–
+jede weitere Linie . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 311.–
+für den ersten Flächenabschnitt . . . . . . . . . . . . . . .
+Fr. 414.–
+jeden weiteren Flächenabschnitt . . . . . . . . . . . . . .
+Fr. 311.–
 b) Festlegen und Berechnen von Servitutlinien und Flächenabschnitten
-für die erste Linie . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 300.–
-für jede weitere Linie . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 200.–
-für den ersten Flächenabschnitt . . . . . . . . . . . . . . . . . . . Fr. 300.–
-jeden weiteren Flächenabschnitt . . . . . . . . . . . . . . . . . . Fr. 200.–
+für die erste Linie . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 311.–
+für jede weitere Linie . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 207.–
+für den ersten Flächenabschnitt . . . . . . . . . . . . . . .
+Fr. 311.–
+jeden weiteren Flächenabschnitt . . . . . . . . . . . . . .
+Fr. 207.–
 c) Löschen von Grenzen und Servitutlinien bzw. Servitutflächen
-für die erste Linie bzw. Fläche . . . . . . . . . . . . . . . . . . . . . Fr. 100.–
-für jede weitere Linie . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 50.–
-d) Für das Anfertigen von Mutationsplänen wird eine Grundgebühr
-von Fr. 700.–, für Servitut- und Parzellenvereinigungspläne eine
-solche von Fr. 350.– sowie der doppelte Plantarif nach Ziff. 3a verrechnet.
+für die erste Linie bzw. Fläche . . . . . . . . . . . . . . . . .
+Fr. 104.–
+für jede weitere Linie . . . . . . . . . . . . . . . . . . . . . . . .
+Fr. 52.–
+d) Für das Anfertigen von Mutationsplänen wird eine Grundgebühr von Fr. 725.–, für Servitut- und Parzellenvereinigungspläne eine solche von Fr. 362.– sowie der doppelte Plantarif nach
+Ziff. 3a verrechnet.
 Für die erschwerte Festlegung der Linien und Flächen erfolgt ein
 Zuschlag, der nach dem Zeitaufwand berechnet wird.
 e) Eintragen bzw. Löschen der rechtsgültigen Linien und Flächen in
 der amtlichen Vermessung
-für die erste Linie bzw. Fläche . . . . . . . . . . . . . . . . . . . . . Fr. 100.–
-für jede weitere Linie bzw. Fläche . . . . . . . . . . . . . . . . . . Fr. 30.–
+für die erste Linie bzw. Fläche . . . . . . . . . . . . . . . . .
+Fr. 104.–
+für jede weitere Linie bzw. Fläche . . . . . . . . . . . . . .
+Fr. 31.–
 f) Gebührenreduktion
-Bei der Änderung von Grenzen und Servitutlinien zur Anpassung
-an bestehende Bauten oder Nutzungen sowie bei geringfügigen
-Flächen- oder Linienänderungen kann eine angemessene Reduktion der Gebühr gewährt werden.
-Bei Nichtvollziehbarkeit eines Mutations- oder Servitutsplanes infolge öffentlich-rechtlicher Hindernisse können die vorstehenden
-Gebühren ebenfalls angemessen reduziert werden.
+Bei der Änderung von Grenzen und Servitutlinien zur Anpassung an bestehende Bauten oder Nutzungen sowie bei geringfügigen Flächen- oder Linienänderungen kann eine angemessene
+Reduktion der Gebühr gewährt werden.
+Bei Nichtvollziehbarkeit eines Mutations- oder Servitutplanes
+infolge öffentlich-rechtlicher Hindernisse können die vorstehenden Gebühren ebenfalls angemessen reduziert werden.
 
 15
-1. 1. 2006 72
+1. 5. 2006 73
 
 211.110
 
@@ -763,60 +780,50 @@ Ergänzungserlasse zum Bundeszivilrecht
 
 6. Nachführungsvermessung von Neubauten und von Um- und Anbauten
 a) Neubauten
-Für die Feldaufnahme, die Eintragungen in der Amtlichen Vermessung und in die Register werden folgende Gebühren nach dem
-Gebäudewert erhoben:
+Für die Feldaufnahme, die Eintragungen in der amtlichen Vermessung und in die Register, werden folgende Gebühren nach
+dem Gebäudewert erhoben:
 Gebäudeversicherungswert
 Gebühr
 Stabilisierter Wert
-vom 1. 10. 1988 = 100%
-bis Fr. 10 000.–
-Fr.
-204.–
+vom 1. Oktober 1988 = 100%
+bis Fr.
+10 000.–
+Fr. 211.–
 Fr.
 20 000.–
-Fr.
-301.–
+Fr. 312.–
 Fr.
 50 000.–
-Fr.
-484.–
+Fr. 501.–
 Fr.
 70 000.–
-Fr.
-581.–
-Fr.
-100 000.–
-Fr.
-710.–
-Fr.
-150 000.–
-Fr.
-903.–
-Fr.
-200 000.–
-Fr. 1 054.–
-Fr.
-500 000.–
-Fr. 1 871.–
-Fr.
-860 000.–
-Fr. 2 796.–
+Fr. 601.–
+Fr. 100 000.–
+Fr. 735.–
+Fr. 150 000.–
+Fr. 935.–
+Fr. 200 000.–
+Fr. 1 091.–
+Fr. 500 000.–
+Fr. 1 937.–
+Fr. 860 000.–
+Fr. 2 894.–
 Fr. 1 000 000.–
-Fr. 3 065.–
+Fr. 3 172.–
 Fr. 2 000 000.–
-Fr. 4 624.–
+Fr. 4 786.–
 Fr. 5 000 000.–
-Fr. 7 205.–
+Fr. 7 458.–
 Fr. 10 000 000.–
-Fr. 10 109.–
-je Fr. 100 000.– mehr Fr. 43.–; die Gebühr beträgt höchstens
-Fr. 50 000.–
+Fr. 10 463.–
+je Fr. 100 000.– mehr Fr. 45.–; die Gebühr beträgt höchstens
+Fr. 50 000.–.
 Wenn die definitive Schatzung der Gebäudeversicherung bei
-Rechnungstellung noch nicht vorliegt, kann für die Gebührenberechnung von den Baukosten ausgegangen werden.
-Bei schwer zugänglichen Bauten oder anderen erschwerten Aufnahmebedingungen können die Ansätze, entsprechend dem grösseren Zeitaufwand, gemäss Ziff. 7b erhöht werden.
-Für Strasseneinbauten, Plätze, Brücken sowie für Bauten, die
-nicht der kantonalen Gebäudeversicherung unterliegen, gilt der
-effektive Zeitaufwand gemäss Ziff. 7b.
+Rechnungsstellung noch nicht vorliegt, kann für die Gebührenberechnung von den Baukosten ausgegangen werden. Bei
+schwer zugänglichen Bauten oder anderen erschwerten Aufnahmebedingungen können die Ansätze, entsprechend dem
+grösseren Zeitaufwand, gemäss Ziff. 7b erhöht werden. Für
+Strasseneinbauten, Plätze, Brücken sowie für Bauten, die nicht
+der kantonalen Gebäudeversicherung unterliegen, gilt der effektive Zeitaufwand gemäss Ziff. 7b.
 b) Nachführung von Um- und Anbauten
 Die Gebühren für die Nachführung von Um- und Anbauten werden nach den Baukosten berechnet.
 Bei Um- und Anbauten können die vorstehenden Ansätze angemessen reduziert werden, sofern sich der zugrundegelegte bauliche Mehrwert nicht ausschliesslich auf die vom Grundbuch- und
@@ -829,7 +836,8 @@ Einführungsgesetz zum ZGB: V
 211.110
 
 7. Gebührenberechnung
-a) Die Gebühren, welche nicht nach der Zeit berechnet werden, beziehen sich auf den Stand vom 1. Januar 2002. Sie werden erhöht
+a) 24) Die Gebühren, welche nicht nach der Zeit berechnet werden,
+beziehen sich auf den Stand vom 1. Januar 2002. Sie werden erhöht
 um einen Teuerungszuschlag, der sich nach der Vereinbarung über
 die «Honorarordnungen für Arbeiten in der amtlichen Vermessung, Ausgabe 1966» zwischen der Konferenz der kantonalen Vermessungsämter (KKVA) der IGS (Ingenieur-Geometer Schweiz –
 Gruppe der Freierwerbenden des Schweizerischen Vereins für
@@ -837,7 +845,7 @@ Vermessung und Kulturtechnik) mit Stand vom 1. Januar 2002
 (Anwendungsfaktor 428) richtet. Die aktuellen Tarife werden mit
 Kreisschreiben von der Eidg. Vermessungsdirektion den Kantonen mitgeteilt.
 Bei Änderungen des Anwendungsfaktors bestimmt das Justizdepartement den Zeitpunkt seines Inkrafttretens.
-b) Für in dieser Gebührenordnung nicht besonders aufgeführte Arbeiten wird die Gebühr nach der Zeit gemäss der von der Koordination der Bau- und Liegenschaftsorgane des Bundes (KBOB) erarbeiteten und vom Bund anerkannten Regieansätze28) berechnet.
+b) 25) Für in dieser Gebührenordnung nicht besonders aufgeführte Arbeiten wird die Gebühr nach der Zeit gemäss der von der Koordination der Bau- und Liegenschaftsorgane des Bundes (KBOB) erarbeiteten und vom Bund anerkannten Regieansätze berechnet.
 Bei Änderungen der Stundenansätze bestimmt das Justizdepartement den Zeitpunkt ihres Inkrafttretens.
 c) Die Gebührensätze berücksichtigen keine Mehrwertsteuer. Untersteht eine Leistung der Mehrwertsteuer, so wird diese zum
 massgebenden Rechnungsbetrag hinzugezählt. Ebenso werden
@@ -850,21 +858,28 @@ Inhaber der Allmend gilt in dieser Hinsicht als Eigentümer. Wird die
 gebührenpflichtige Verrichtung durch das Verhalten eines einzelnen
 Grundeigentümers bzw. Baurechtsberechtigten, oder durch den Zustand einer Liegenschaft veranlasst, so hat der betreffende Eigentümer
 bzw. Baurechtsberechtigte die Gebühr allein zu tragen.
-10. Zahlungsfristen
-Die Zahlungsfrist für die Gebühren beträgt 30 Tage ab Rechnungsstellung. Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
-Für die erste Mahnung kann eine Gebühr von Fr. 30.– erhoben werden,
-für jede weitere Mahnung eine Gebühr von Fr. 50.–.
 
-28)
+24)
 
-§ 52 Ziff. 7 lit. b: Die jeweils geltende Honorartabelle liegt beim Grundbuchund Vermessungsamt auf und kann dort eingesehen werden.
+§ 52 Ziff. 7 lit. a: Massgeblich ist seit 1. 1. 2006 der durch das Eidgenössische Justiz- und Polizeidepartement (Kreisschreiben Nr. 2005/05 vom 19. 12. 2005 der
+Eidgenössischen Vermessungsdirektion) genehmigte Anwendungsfaktor 443.
+25)
+§ 52 Ziff. 7 lit. b: Massgeblich sind seit 1. 1. 2006 die durch das Eidgenössische
+Justiz- und Polizeidepartement (Kreisschreiben Nr. 2005/05 vom 19. 12. 2005
+der Eidgenössischen Vermessungsdirektion) genehmigten Ansätze. Die jeweils geltende Honorartabelle liegt beim Grundbuch- und Vermessungsamt
+auf und kann dort eingesehen werden.
 
 17
-1. 1. 2006 72
+1. 5. 2006 73
 
 211.110
 
 Ergänzungserlasse zum Bundeszivilrecht
+
+10. Zahlungsfristen
+Die Zahlungsfrist für die Gebühren beträgt 30 Tage ab Rechnungsstellung. Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
+Für die erste Mahnung kann eine Gebühr von Fr. 30.– erhoben werden,
+für jede weitere Mahnung eine Gebühr von Fr. 50.–.
 
 V. Obligationenrecht
 Viehwährschaft
@@ -876,24 +891,24 @@ Zivilprozesse über Viehwährschaft sind als dringliche im Sinne der
 Zivilprozessordnung zu behandeln. Sie sollen binnen sechs Monaten
 seit Anhebung der Klage durch Haupturteil der letzten kantonalen Instanz erledigt werden.
 Zuständige Behörde für die Bewilligung berufsmässiger Ehe- oder Partnerschaftsvermittlung gemäss Art. 406c Abs. 1 OR (EG § 215a)
-§ 53a.29) Das Wirtschafts- und Sozialdepartement ist das für die Bewilligung und Aufsicht über die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland
+§ 53a.26) Das Wirtschafts- und Sozialdepartement ist das für die Bewilligung und Aufsicht über die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland
 zuständige Departement. Ihm steht zur Erfüllung der Aufgaben das
-Amt für Wirtschaft und Arbeit30) zur Verfügung.
+Amt für Wirtschaft und Arbeit27) zur Verfügung.
 
 VI. Schlusstitel des ZGB
 Gebühren für Beglaubigungen (EG 230)
-§ 54.31) Die Gebühr für notarialische Beglaubigungen wird durch das
+§ 54.28) Die Gebühr für notarialische Beglaubigungen wird durch das
 Notariatsgesetz bestimmt.
 
-29)
+26)
 
 § 53a eingefügt durch RRB vom 31. 8. 1999 (wirksam seit 1. 1. 2000).
 Umbenennung «Kantonales Amt für Industrie, Gewerbe und Arbeit
 (KIGA)» in «Amt für Wirtschaft und Arbeit (AWA)» durch RRB vom 4. 11.
 2003 (wirksam seit 1. 1. 2004).
-31)
+28)
 § 54 teilweise gestrichen durch V betreffend die Gebühren der Staatskanzlei
 vom 13. 12. 1935.
-30)
+27)
 
 18
