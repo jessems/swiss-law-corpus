@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV)"
 short: "AHVV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.101
 
 (AHVV)1
-vom 31. Oktober 1947 (Stand am 19. Oktober 2004)
+vom 31. Oktober 1947 (Stand am 20. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -86,9 +86,7 @@ Als Ausländer, die Privilegien und Immunitäten im Sinne von Artikel 1a Absatz 
 Buchstabe a AHVG geniessen, gelten:11
 a.
 
-die Mitglieder des Personals von diplomatischen Missionen, ständigen Vertretungen, Spezialmissionen und Beobachterbüros sowie deren nichterwerbstätige Familienangehörige, die Mitglieder des Personals von diplomatischen
-Missionen, ständigen Vertretungen, Spezialmissionen und Beobachterbüros
-sowie deren nichterwerbstätige Familienangehörige;
+die Mitglieder des Personals von diplomatischen Missionen, ständigen Vertretungen, Spezialmissionen und Beobachterbüros sowie deren nichterwerbstätige Familienangehörige;
 
 b.
 
@@ -107,7 +105,6 @@ Erfüllung der Voraussetzungen für eine verhältnismässig kurze Zeit
 1 Als Personen, welche die Voraussetzungen von Artikel 1a Absatz 1 AHVG nur für
 
 eine verhältnismässig kurze Zeit erfüllen, gelten solche, die:14
-a.
 
 8
 9
@@ -119,9 +116,16 @@ a.
 
 2
 
+a.
+
 sich ausschliesslich zu Besuchs-, Kur-, Ferien- oder Studienzwecken in der
 Schweiz aufhalten, sofern sie in der Schweiz keine Erwerbstätigkeit ausüben
 und keinen Wohnsitz begründen;
+
+b.
+
+in der Schweiz während längstens drei aufeinanderfolgenden Monaten im
+Kalenderjahr eine Erwerbstätigkeit ausüben und dafür von einem Arbeitgeber im Ausland entlöhnt werden;
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3710).
@@ -140,11 +144,6 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 831.101
 
 AHVV
-
-b.
-
-in der Schweiz während längstens drei aufeinanderfolgenden Monaten im
-Kalenderjahr eine Erwerbstätigkeit ausüben und dafür von einem Arbeitgeber im Ausland entlöhnt werden;
 
 c.
 
@@ -183,11 +182,6 @@ Berechtigung zur Weiterführung der Versicherung
 Personen, die im Ausland für einen Arbeitgeber in der Schweiz tätig sind, können die
 Versicherung weiterführen, falls sie während mindestens fünf aufeinanderfolgenden
 Jahren versichert waren und dies unmittelbar vor:
-
-15
-16
-17
-
 a.
 
 Aufnahme der Tätigkeit im Ausland; oder
@@ -195,6 +189,16 @@ Aufnahme der Tätigkeit im Ausland; oder
 b.
 
 Ablauf der nach einer zwischenstaatlichen Vereinbarung zulässigen Entsendedauer.
+
+Art. 5a
+
+Gesuch
+
+Zur Weiterführung der Versicherung haben Arbeitnehmer und Arbeitgeber der
+zuständigen Ausgleichskasse ein gemeinsames schriftliches Gesuch einzureichen.
+15
+16
+17
 
 Aufgehoben durch Ziff. I des BRB vom 30. Dez. 1953 (AS 1954 219).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
@@ -205,15 +209,9 @@ Ursprünglich Bst. B. Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft 
 3
 
 831.101
-Art. 5a
+Art. 5b
 
 Alters- und Hinterlassenenversicherung
-
-Gesuch
-
-Zur Weiterführung der Versicherung haben Arbeitnehmer und Arbeitgeber der
-zuständigen Ausgleichskasse ein gemeinsames schriftliches Gesuch einzureichen.
-Art. 5b
 
 Versicherungsbeginn
 
@@ -254,6 +252,13 @@ die Versicherung mit dem Tag, an dem die zwischenstaatliche Vereinbarung wirksam
 2 Wird die Beitrittserklärung später eingereicht, beginnt die Versicherung am ersten
 
 Tag des der Beitrittserklärung folgenden Monats.
+Art. 5f
+
+Versicherungsende
+
+1 Die Versicherten können von der Versicherung unter Einhaltung einer Frist von
+
+30 Tagen auf Ende eines Kalendermonats zurücktreten.
 
 18
 19
@@ -269,13 +274,6 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
 
 AHVV
 
-Art. 5f
-
-Versicherungsende
-
-1 Die Versicherten können von der Versicherung unter Einhaltung einer Frist von
-
-30 Tagen auf Ende eines Kalendermonats zurücktreten.
 2 Kommt eine versicherte Person ihren Verpflichtungen trotz Mahnung nicht nach,
 
 stellt ihr die Ausgleichskasse eine zweite Mahnung zu und setzt ihr unter Androhung
@@ -451,18 +449,16 @@ SR 642.11
 7
 
 831.101
-Art. 6quater 39
 
 Alters- und Hinterlassenenversicherung
 
-Beiträge der erwerbstätigen Versicherten
-nach dem 63. bzw. 65. Altersjahr
-
-1 Frauen, die das 63., und Männer, die das 65. Altersjahr vollendet haben, entrichten
+Art. 6quater 39 Beiträge der erwerbstätigen Versicherten nach dem 64. bzw.
+65. Altersjahr
+1 Frauen, die das 64., und Männer, die das 65. Altersjahr vollendet haben, entrichten
 
 vom Einkommen aus unselbständiger Erwerbstätigkeit nur für den Teil Beiträge, der
 je Arbeitgeber 1400 Franken im Monat bzw. 16 800 Franken im Jahr übersteigt.
-2 Frauen, die das 63., und Männer, die das 65. Altersjahr vollendet haben, entrichten
+2 Frauen, die das 64., und Männer, die das 65. Altersjahr vollendet haben, entrichten
 
 vom Einkommen aus selbständiger Erwerbstätigkeit nur für den Teil Beiträge, der
 16 800 Franken im Jahr übersteigt.
@@ -514,8 +510,8 @@ Tantiemen, feste Entschädigungen und Sitzungsgelder an die Mitglieder der
 Verwaltung und der geschäftsführenden Organe;
 
 Ursprünglich Art. 6ter. Eingefügt durch Ziff. I der V vom 5. April 1978 (AS 1978 420).
-Fassung gemäss Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2629).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5631).
 Fassung gemäss Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 2758).
 Fassung gemäss Ziff. I 1 der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
@@ -1138,22 +1134,12 @@ Fr.
 
 Fr.
 
-Zuschlag für je weitere 50 000 Franken
-Vermögen bzw. mit 20 multipliziertes
-jährliches Renteneinkommen
-Fr.
-
-353
-420
-2856
-8400
-
-–
-84
-126
-–.92
-
 weniger als
+
+300 000
+300 000
+1 750 000
+4 000 000 und mehr
 
 88
 89
@@ -1161,10 +1147,22 @@ weniger als
 91
 92
 
-300 000
-300 000
-1 750 000
-4 000 000 und mehr
+Zuschlag für je weitere 50 000 Franken
+Vermögen bzw. mit 20 multipliziertes
+jährliches Renteneinkommen
+Fr.
+
+353
+
+–
+
+420
+2856
+8400
+
+84
+126
+–.92
 
 Titel aufgehoben durch Ziff. I der V vom 1. März 2000 (AS 2000 1441).
 Aufgehoben durch Ziff. I des BRB vom 20. April 1951 (AS 1951 394). Fassung gemäss
@@ -1199,12 +1197,12 @@ Art. 28bis 96
 
 Personen, die nicht dauernd voll erwerbstätig sind
 
-1 Personen, die nicht dauernd voll erwerbstätig sind, leisten die Beiträge wie Nichter-
+1 Personen, die nicht dauernd voll erwerbstätig sind, leisten die Beiträge wie Nicht-
 
-werbstätige, wenn ihre Beiträge vom Erwerbseinkommen zusammen mit denen ihres
-Arbeitgebers in einem Kalenderjahr nicht mindestens der Hälfte des Beitrages nach
-Artikel 28 entsprechen. Ihre Beiträge vom Erwerbseinkommen müssen auf jeden Fall
-den Mindestbeitrag nach Artikel 28 erreichen.
+erwerbstätige, wenn ihre Beiträge vom Erwerbseinkommen zusammen mit denen
+ihres Arbeitgebers in einem Kalenderjahr nicht mindestens der Hälfte des Beitrages
+nach Artikel 28 entsprechen. Ihre Beiträge vom Erwerbseinkommen müssen auf
+jeden Fall den Mindestbeitrag nach Artikel 28 erreichen.
 2 Besteht eine Beitragspflicht wie für Nichterwerbstätige, so ist Artikel 30 anwend-
 
 bar.
@@ -2106,7 +2104,10 @@ Alters- und Hinterlassenenversicherung
 Kommission stellt unter Berücksichtigung von Artikel 212 allenfalls Antrag auf
 Änderung des Verhältnisses der beiden Indexwerte gemäss Artikel 33ter Absatz 2
 AHVG.
-Art. 51quater 166 Mitteilung der Rentenanpassung
+Art. 51quater 166
+
+Mitteilung der Rentenanpassung
+
 Die Anpassung der Rente an den Rentenindex gemäss Artikel 33ter Absatz 1 AHVG
 wird dem Berechtigten nur auf schriftliches Verlangen durch eine Verfügung
 bekanntgegeben.
@@ -2716,12 +2717,6 @@ AHVV
 
 Jahren
 
-1
-2
-3
-4
-5
-
 und 0–2 Monaten
 
 und 3–5 Monaten
@@ -2751,6 +2746,11 @@ und 9–11 Monaten
 22.2
 29.6
 
+1
+2
+3
+4
+5
 2 Der
 
 Zuschlag wird ermittelt, indem die Summe der aufgeschobenen Monatsbetreffnisse durch die entsprechende Anzahl Monate dividiert wird. Dieser Betrag
@@ -2773,7 +2773,10 @@ bei Waisenrenten 40 Prozent des bisherigen Zuschlages.
 übersteigen.
 5 Der Betrag des Zuschlages wird der Lohn- und Preisentwicklung angepasst.
 
-Art. 55quater 199 Aufschubserklärung und Abruf
+Art. 55quater 199
+
+Aufschubserklärung und Abruf
+
 1 Die Aufschubsdauer beginnt vom ersten Tag an zu laufen, der dem Monat folgt, in
 
 welchem das Rentenalter nach Artikel 21 Absatz 1 AHVG erreicht wurde.200 Der
@@ -2987,7 +2990,8 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3710).
 Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
 Ursprünglich Bst. E, danach Bst. F. Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969
-(AS 1969 125). Fassung gemäss Art. 143 der V vom 20. Dez. 1982 über die Unfallversicherung, in Kraft seit 1. Jan. 1984 (SR 832.202).
+(AS 1969 125). Fassung gemäss Art. 143 der V vom 20. Dez. 1982 über die
+Unfallversicherung, in Kraft seit 1. Jan. 1984 (SR 832.202).
 Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125). Fassung gemäss
 Art. 143 der V vom 20. Dez. 1982 über die Unfallversicherung, in Kraft seit 1. Jan. 1984
 (SR 832.202).
@@ -3093,10 +3097,7 @@ Art. 69ter 238
 Abklärung der Hilflosigkeit
 
 Die Artikel 69–72bis IVV239 sind sinngemäss anwendbar.
-Art. 69quater 240
-
-Beschluss
-
+Art. 69quater 240 Beschluss
 1 Ist die Abklärung der Verhältnisse abgeschlossen, so entscheidet die IV-Stelle über
 
 den Anspruch. Sie fertigt den Beschluss unverzüglich aus und stellt ihn der nach
@@ -3203,7 +3204,7 @@ Alters- und Hinterlassenenversicherung
 gleichskasse abzurechnen hat, können die Renten und Hilflosenentschädigungen mit
 den geschuldeten Beiträgen verrechnet werden.
 Art. 71bis 249
-Art. 71ter250
+Art. 71ter 250
 
 Auszahlung der Kinderrente bei getrennt lebenden Eltern
 
@@ -3330,7 +3331,7 @@ von Hilflosenentschädigungen
 Für die Hilflosenentschädigungen sind die Artikel 77 und 79bis sinngemäss anwendbar.
 
 VII. ...
-Art. 79quater264
+Art. 79quater 264
 
 Vierter Abschnitt: Die Organisation
 A. ...
@@ -3934,9 +3935,10 @@ Zweigstellen der Verbandsausgleichskassen haben in allen Fällen die in
 Absatz 1 Buchstaben a–d genannten Aufgaben durchzuführen. Es können ihnen
 durch das Kassenreglement weitere Aufgaben übertragen werden.
 
-3 Wird einer Zweigstelle die Befugnis zum Erlass von Kassenverfügungen übert-
+3 Wird einer Zweigstelle die Befugnis zum Erlass von Kassenverfügungen über-
 
-ragen, so kann die Ausgleichskasse die Zustellung eines Doppels verlangen, die Verfügungen überprüfen und nötigenfalls berichtigen.
+tragen, so kann die Ausgleichskasse die Zustellung eines Doppels verlangen, die
+Verfügungen überprüfen und nötigenfalls berichtigen.
 
 F. Kassenzugehörigkeit
 I. Zuständigkeit zum Beitragsbezug
@@ -4583,10 +4585,10 @@ Art. 148357
 
 Geldablieferung
 
-Die Ausgleichskassen liefern die vereinnahmten bundesrechtlich begründeten Sozialbeiträge der Zentralen Ausgleichsstelle wöchentlich in runden Beträgen ab, soweit
-sie nicht für die Auszahlung von bundesrechtlich begründeten Leistungen benötigt
-werden. Das Bundesamt erlässt nach Anhören der Zentralen Ausgleichsstelle die
-näheren Weisungen.
+Die Ausgleichskassen liefern die vereinnahmten bundesrechtlich begründeten
+Sozialbeiträge der Zentralen Ausgleichsstelle täglich in runden Beträgen ab. Das
+Bundesamt erlässt nach Anhören der Zentralen Ausgleichsstelle die Weisungen über
+die Abwicklung des Geldverkehrs.
 Art. 148bis 358 Geldausweis
 Die Ausgleichskassen reichen der Zentralen Ausgleichsstelle am 15. jeden Monats
 eine Meldung über die ihnen zur Verfügung stehenden Geldmittel ein.
@@ -4610,8 +4612,8 @@ Ausgleichsstelle an.
 Aufgehoben durch Ziff. I der V vom 16. Sept. 1998 (AS 1998 2579).
 Fassung gemäss Ziff. II 58 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2779).
-357 Fassung gemäss Ziff. I der V vom 11. Aug. 1976, in Kraft seit 1. Jan. 1977
-(AS 1976 1720).
+357 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5631).
 358 Eingefügt durch Ziff. I der V vom 11. Aug. 1976, in Kraft seit 1. Jan. 1977
 (AS 1976 1720).
 359 Fassung gemäss Ziff. I der V vom 11. Aug. 1976, in Kraft seit 1. Jan. 1977
