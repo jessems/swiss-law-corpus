@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2005-08-15"
-source: "https://www.lexfind.ch/tolv/9808/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/9809/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2736"
 format: "pdf"
 ---
@@ -87,7 +87,7 @@ Schulgebet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 14
 15
 15
-16
+15
 16
 17
 17
@@ -105,7 +105,7 @@ Schulgebet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 21
 
 1
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -270,7 +270,7 @@ Einführungs- und Übergangsbestimmungen . . . . . . . . . . . . . . . . . . . .
 42
 
 3
-1. 10. 2005 71
+1. 1. 2006 72
 
 Schulgesetz
 
@@ -328,7 +328,7 @@ Diese Übergangsregelung bezieht sich auf folgende Bestimmungen des Schulgesetze
 3 und 7.
 
 5
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -421,7 +421,7 @@ Abs. 1 geändert durch GRB vom 20. 10. 1004 (wirksam seit 5. 12. 2004; Ratschlag
 § 9: Siehe Fussnote 6. Verweise in Abs. 2 geändert durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 
 7
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -511,7 +511,7 @@ Abs. 2 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
 17)
 
 9
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -611,7 +611,7 @@ Ratschlag Nr. 9374, ist Bestandteil des Erlasses.)
 Abschn. F (§§ 31–33): Siehe Fussnote 28.
 
 11
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -709,7 +709,9 @@ der Erziehungsdirektorenkonferenz.
 33)
 
 Abschn. I (§ 41): Siehe Fussnote 28.
-Abschn. J (§§ 42, 43): Siehe Fussnote 28.
+Abschn. J (§§ 42, 43): Siehe Fussnote 28. Name der Schule gemäss Beschluss
+des Erziehungsdepartements vom 14. 1. 2004 jetzt: Diplommittelschule/Fachmaturitätsschule Basel-Stadt.
+35)
 §§ 44–51d bzw. alte Abschnitte III–VII aufgehoben durch GRB vom 18. 2.
 1988 (wirksam seit 1. 8. 1994).
 36)
@@ -717,10 +719,9 @@ Titel 1, 2 und 3 umnummeriert zu 2, 3 und 4 durch GRB vom 20. 10. 2004 (wirksam 
 37)
 Jetzt: Pädagogisches Institut Basel-Stadt.
 34)
-35)
 
 13
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -803,6 +804,8 @@ Dispens vom Schulbesuch
 a) Auf das Gutachten des Schularztes Kinder, die mit einem geistigen
 oder schweren körperlichen Gebrechen behaftet sind, das sie hindert, die Schule zu besuchen oder den Erfolg des Unterrichts beeinträchtigt.
 b) Kinder, welche zu Hause oder in einer staatlich bewilligten Privatschule unterrichtet werden.
+Ausschluss vom Schulbesuch
+§ 60. Die öffentlichen Schulen sind nicht verpflichtet, folgende Schüler oder Schülerinnen aufzunehmen:
 
 42)
 
@@ -813,14 +816,12 @@ Ratschlag Nr. 9354).
 seit 1. 8. 1994).
 
 15
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
 Schulen
 
-Ausschluss vom Schulbesuch
-§ 60. Die öffentlichen Schulen sind nicht verpflichtet, folgende Schüler oder Schülerinnen aufzunehmen:
 a) Schüler, die der deutschen Sprache so wenig mächtig sind, dass sie
 dem Unterricht durchaus nicht zu folgen vermögen.
 Im Bedarfsfalle kann jedoch der Erziehungsrat besondere Klassen
@@ -830,9 +831,9 @@ grober Vergehen oder fortgesetzter Übertretung der Disziplinarvorschriften entl
 2
 In Streitfällen entscheidet das Erziehungsdepartement endgültig.
 § 61. Schüler und Schülerinnen, die durch ihr Betragen, durch andauernde Widersetzlichkeit oder durch sonstige Vergehen den Unterricht
-oder die Mitschüler gefährden, können durch die Inspektion ihrer
-Schule aus der Schule ausgewiesen werden. Vor Erlass dieser Verfügung ist der Vormundschaftsbehörde Gelegenheit zur Vernehmlassung
-zu geben.44)
+oder die Mitschüler und Mitschülerinnen gefährden, können durch die
+Inspektion ihrer Schule aus der Schule ausgewiesen werden. Nicht
+mehr schulpflichtige Schüler und Schülerinnen können auch bei andauerndem Verstoss gegen das Absenzenreglement aus der Schule ausgewiesen werden. Bei unmündigen Schülern und Schülerinnen ist vor Erlass der Verfügung der Vormundschaftsbehörde Gelegenheit zur Vernehmlassung zu geben.44)
 2
 In dringenden Fällen ist der Schulvorsteher berechtigt, vorsorglich
 von sich aus den auszuweisenden Schüler, unter Anzeige an die Vormundschaftsbehörde und die Inspektion, vorläufig vom Schulbesuch
@@ -853,11 +854,13 @@ Vorbehalten bleibt die Möglichkeit besonderer Vereinbarungen mit
 andern Kantonen oder Gemeinden.
 
 44)
+
 45)
 
 16
 
-§ 61 Abs. 1 teilweise gestrichen durch G vom 16. 10. 1980.
+§ 61 Abs. 1 in der Fassung des GRB vom 14. 9. 2005 (wirksam seit 1. 1. 2006;
+Ratschlag Nr. 05.1079.01/027250.03).
 § 62: Abs. 1 Satz 1 und 2 in der Fassung von § 44 lit. l des Personalgesetzes vom
 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); Abs. 2 geändert durch denselben GRB.
 
@@ -903,7 +906,7 @@ oder -stunden kann nur bei Vorhandensein bestimmter Voraussetzungen erteilt werd
 1978.
 
 17
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -995,7 +998,7 @@ Ratschlag Nr. 9375, Kommissionsbericht Nr. 9410); dadurch wurde der bisherige Ab
 51)
 
 19
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -1076,7 +1079,7 @@ alle öffentlichen und privaten Schulen liegen dem Erziehungsdepartement ob.
 § 77a eingefügt durch G vom 15. 3. 1934.
 
 21
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -1184,7 +1187,7 @@ c) Die verschiedenen politischen Parteien sind angemessen zu berücksichtigen.
 § 84: Siehe Fussnote 61.
 
 23
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -1276,7 +1279,7 @@ seit 1. 1. 1993).
 66)
 
 25
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -1386,7 +1389,7 @@ von § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000,
 71)
 
 27
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -1480,7 +1483,7 @@ durch § 51 Abs. 3 des HPSA-BB vom 25. 2. 2003 (wirksam seit 1. 1. 2004,
 SG 428.700).
 
 29
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -1578,7 +1581,7 @@ der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit
 90)
 
 31
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -1679,7 +1682,7 @@ vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 96)
 
 33
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -1774,7 +1777,7 @@ An den ordentlichen Sitzungstagen der Schulsynode wird kein Schulunterricht erte
 Zur Abhaltung ausserordentlicher Versammlungen kann der Schulunterricht nur mit Einwilligung des Vorstehers des Erziehungsdepartements eingestellt werden.
 
 35
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -1871,7 +1874,7 @@ durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 200
 SG 162.100).
 
 37
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -1962,7 +1965,7 @@ dasselbe G; Abs. 7 aufgehoben durch § 37 Ziff. 11 des Lohngesetzes vom
 12. 11. 1970.
 
 39
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -2039,7 +2042,7 @@ die Krankenversicherung vom 15. 11. 1989 (wirksam seit 1. 1. 1991).
 § 148 samt Titel: Siehe Fussnote 105.
 
 41
-1. 10. 2005 71
+1. 1. 2006 72
 
 410.100
 
@@ -2097,4 +2100,4 @@ Schulgesetz
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
 
 43
-1. 10. 2005 71
+1. 1. 2006 72
