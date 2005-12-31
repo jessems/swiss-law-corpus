@@ -1,0 +1,74 @@
+---
+jurisdiction: "AG"
+number: "837.112"
+title: "Verordnung über den Vollzug des Unfallversicherungsgesetzes"
+lang: "de"
+version: "2006-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.112/versions/1392/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/894"
+format: "lexwork"
+---
+
+837.112
+
+Verordnung<br>über den Vollzug des Unfallversicherungsgesetzes
+
+Vom 17.09.1984 (Stand 01.01.2006)
+
+Der Regierungsrat des Kantons Aargau,
+
+gestützt auf Art. 80 und Art. 86 des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981[^1] sowie Art. 106 und Art. 107 der bundesrätlichen Verordnung über die Unfallversicherung (UVV) vom 20. Dezember 1982[^2],
+
+beschliesst:
+
+###### § 1
+
+<sup>1</sup> Die kantonale Ausgleichskasse sorgt für die Orientierung der Arbeitgeber über ihre Versicherungspflicht und die Erfassungskontrolle.
+
+###### § 2 \*
+
+<sup>1</sup> Begehren um Rechtshilfe im Sinne von Art. 86 UVG[^3] sind an das Departement Volkswirtschaft und Inneres zu richten.
+
+###### § 3 \*
+
+<sup>1</sup> Im Bereiche der Landwirtschaft wird die Kontrolltätigkeit dem Departement Finanzen und Ressourcen übertragen.
+
+###### § 4
+
+<sup>1</sup> Diese Verordnung tritt 8 Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
+
+Aarau, den 17. September 1984
+
+Regierungsrat Aargau
+
+Landammann
+
+Lareida
+
+Staatsschreiber
+
+Sieber
+
+*Veröffentlichung: 17. November 1984*
+
+Bd. 11 S. 377
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 17.09.1984 | 25.11.1984 | Erlass | Erstfassung | Bd. 11 S. 377 |
+| 23.11.2005 | 01.01.2006 | § 2 | totalrevidiert | 2005 S. 766 |
+| 23.11.2005 | 01.01.2006 | § 3 | totalrevidiert | 2005 S. 766 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.09.1984 | 25.11.1984 | Erstfassung | Bd. 11 S. 377 |
+| § 2 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 766 |
+| § 3 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 766 |
+
+[^1]: SR 832.20
+[^2]: SR 832.202
+[^3]: SR 832.20
