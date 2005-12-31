@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.28"
 title: "Convention collective de travail pour le métier de ferblantier et installateur sanitaire dans le canton de Genève"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/170563/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/170564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30959"
 format: "pdf"
 ---
@@ -228,29 +228,29 @@ Une pause de 10 minutes est accordée le matin à 9 h sur le lieu de travail.
 III. SALAIRES ET INDEMNITES DIVERSES
 Art. 3.01
 
-Salaires
+Salaires(1)
 
 Le salaire est payé à l'heure. Il est fixé, au plus tard, après un mois d'essai. Si un accord n'intervient pas, les salaires minimaux indiqués ci-après sont obligatoirement applicables.
 Les salaires minimaux sont fixés comme suit :
 ferblantiers, installateurs sanitaires, ou ferblantiers et installateurs sanitaires titulaires du certificat de capacité professionnelle :
 pendant la 1 re année après la fin de l'apprentissage
 
-24,80 F
+25,22 F
 
 pendant la 2 e année après la fin de l'apprentissage
 
-25,32 F
+25,74 F
 
 dès la 3 e année après la fin de l'apprentissage
 
-26,65 F
+27,07 F
 
 Aide monteur
 
-22,63 F
+23,05 F
 
-(Valeur au 01.01.2005)
-Les salaires effectifs sont augmentés de 50 F par mois dès le 1 er janvier 2005.
+(Valeur au 01.01.2006)
+Les salaires effectifs sont augmentés de 72 F par mois dès le 1 er janvier 2006.
 Si pour une raison valable un monteur ne pouvait exécuter un travail suffisant, le salaire serait établi par la Commission paritaire prévue à l'article 6.01 .
 Le travail à la tâche est interdit. Des dérogations à ce principe peuvent être admises par la Commission paritaire.
 Aucune dérogation de salaire ne peut intervenir si les travailleurs au montage doivent occasionnellement travailler à l'atelier ou au magasin.
@@ -1394,9 +1394,13 @@ de Genève
 
 15.06.2004
 
-Modifications : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+01.01.2005
 
 Entrée en vigueur
-01.01.2005
+
+22.03.2006
+
+01.01.2006
+
+Modification :
+1. n.t. : 3.01
