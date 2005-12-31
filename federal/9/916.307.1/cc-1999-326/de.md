@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/326"
 title: "Verordnung des EVD vom 10. Juni 1999 über die Produktion und das Inverkehrbringen von Futtermitteln, Zusatzstoffen für die Tierernährung, Silierungszusätzen und Diätfuttermitteln (Futtermittelbuch-Verordnung, FMBV)"
 short: "FMBV"
 lang: "de"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20050301-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ Verordnung des EVD
 von Futtermitteln, Zusatzstoffen für die Tierernährung,
 Silierungszusätzen und Diätfuttermitteln
 (Futtermittelbuch-Verordnung, FMBV)
-vom 10. Juni 1999 (Stand am 15. Februar 2005)
+vom 10. Juni 1999 (Stand am 27. Dezember 2005)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 4a Absatz 1, 5 Absatz 3, 6 Absatz 4, 7 Absatz 2,
-12 Absatz 5, 13 Absätze 3 und 4, 14 Absätze 2 und 3, 17 Absatz 4, 20a Absatz 2,
-20c Absatz 3, 22 Absatz 4, 23a Absatz 1 und 24 der Futtermittel-Verordnung
-vom 26. Mai 19991,2
+12 Absatz 5, 13 Absätze 3 und 4, 14 Absätze 2 und 3, 17 Absatz 4, 20g,
+22 Absatz 4, 23a Absatz 1 und 24 der Futtermittel-Verordnung vom 26. Mai 19991,2
 verordnet:
 
 1. Kapitel: Definitionen
@@ -44,28 +43,28 @@ Futtermittelliste
 
 Die zugelassenen Ausgangsprodukte und Einzelfuttermittel mit den entsprechenden
 Gehaltsanforderungen und Bezeichnungen sind in Anhang 1 (Futtermittelliste) aufgeführt.
+Art. 3
 
-AS 1999 2084
+Gehaltsanforderungen
+
+1 Von den Gehaltsanforderungen für Ausgangsprodukte und Einzelfuttermittel nach
+
+Anhang 1, Spalte 7, kann abgewichen werden, wenn zwischen den Parteien andersAS 1999 2084
 1
 SR 916.307
 2
-Fassung gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
-(AS 2005 981).
+Fassung gemäss Ziff. I der V des EVD vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 6655).
 3
 Aufgehoben durch Ziff. I der V des EVD vom 17. Okt. 2002 (AS 2002 4313).
 
 1
 
 916.307.1
-Art. 3
 
 Landwirtschaft
 
-Gehaltsanforderungen
-
-1 Von den Gehaltsanforderungen für Ausgangsprodukte und Einzelfuttermittel nach
-
-Anhang 1, Spalte 7, kann abgewichen werden, wenn zwischen den Parteien anderslautende vertragliche Abmachungen vereinbart werden und die abweichenden
+lautende vertragliche Abmachungen vereinbart werden und die abweichenden
 Gehalte deklariert werden.
 2 Falls im Anhang 1, Spalte 7, nicht anders vermerkt, darf der Gehalt an salzsäure-
 
@@ -106,11 +105,6 @@ Gehaltsanforderungen
 1 In Mischfuttermitteln darf der Wassergehalt bezogen auf die Originalsubstanz die
 
 folgenden Werte nicht übersteigen, ausser wenn der Wassergehalt deklariert wird:
-
-4
-
-2
-
 a.
 
 bei Milchaustauschfuttermitteln sowie anderen Mischfuttermitteln, die mehr
@@ -128,21 +122,23 @@ d.
 
 bei den übrigen Mischfuttermitteln: 13 Prozent.
 
+2 In Mischfuttermitteln darf der Gehalt an salzsäureunlöslicher Asche bezogen auf
+
+die TS die folgenden Werte nicht übersteigen:
+a.
+4
+
+2
+
+bei Mischfuttermitteln, die überwiegend aus Nebenprodukten der Reisverarbeitung bestehen: 3,3 Prozent;
 Fassung gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
 (AS 2005 981).
 
 Futtermittelbuch-Verordnung - FMBV
 
-916.307.1
-
-2 In Mischfuttermitteln darf der Gehalt an salzsäureunlöslicher Asche bezogen auf
-
-die TS die folgenden Werte nicht übersteigen:
-a.
-
-bei Mischfuttermitteln, die überwiegend aus Nebenprodukten der Reisverarbeitung bestehen: 3,3 Prozent;
-
 b.
+
+916.307.1
 
 bei den übrigen Mischfuttermitteln: 2,2 Prozent.
 
@@ -194,12 +190,19 @@ nung keine höheren Gehalte an Zusatzstoffen aufweisen, als sie für Alleinfutte
 lichem Zustand vor, so darf die Summe der hinzugefügten Menge und der natürlich
 vorkommenden Menge den in der Bewilligung vorgesehenen Höchstgehalt nicht
 überschreiten. Ausgenommen sind Enzyme und Enzymmischungen.
+3 Zusatzstoffe zur Verhütung der Kokzidiose und der Histomoniasis, die Spuren-
+
+elemente Kupfer und Selen und die Vitamine A und D dürfen Mischfuttermitteln nur
+beigegeben werden, wenn sie zuvor als Vormischungen mit einem Trägerstoff
+zubereitet wurden.7 Diese Vormischungen dürfen nicht mit einem Mischungsanteil,
 5
 6
+7
 
 Aufgehoben durch Ziff. I der V des EVD vom 17. Okt. 2002 (AS 2002 4313).
 Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4313).
+Fassung gemäss Ziff. I der V des EVD vom 15. Dez. 2003 (AS 2003 5467).
 
 3
 
@@ -207,11 +210,6 @@ Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2
 
 Landwirtschaft
 
-3 Zusatzstoffe zur Verhütung der Kokzidiose und der Histomoniasis, die Spuren-
-
-elemente Kupfer und Selen und die Vitamine A und D dürfen Mischfuttermitteln nur
-beigegeben werden, wenn sie zuvor als Vormischungen mit einem Trägerstoff
-zubereitet wurden.7 Diese Vormischungen dürfen nicht mit einem Mischungsanteil,
 der kleiner ist als 0,2 Gewichtsprozent, in Mischfuttermittel eingemischt werden.
 Für Vormischungen, die nur Spurenelemente und Vitamine als Zusatzstoffe enthalten, beträgt der Mindestanteil in Mischfuttermitteln 0,05 Gewichtsprozent.
 4 Ergänzungsfuttermittel und Einzelfuttermittel, die an jedermann verkauft werden,
@@ -256,23 +254,11 @@ Anmeldung
 hergestellten Vormischungen unter Beilage von Etiketten sowie von Prospekten und
 anderem Werbematerial zu machen:
 
-7
 8
 9
 10
 
 4
-
-Fassung gemäss Ziff. I der V des EVD vom 15. Dez. 2003 (AS 2003 5467).
-Eingefügt durch Ziff. I der V des EVD vom 15. Dez. 2003 (AS 2003 5467).
-Fassung gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
-(AS 2005 981).
-Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4313).
-
-Futtermittelbuch-Verordnung - FMBV
-
-916.307.1
 
 a.
 
@@ -286,7 +272,17 @@ c.
 
 der Gehalt an wertbestimmenden Bestandteilen und, falls spezielle Anpreisungen gemacht werden, die vollständige Zusammensetzung;
 
+Eingefügt durch Ziff. I der V des EVD vom 15. Dez. 2003 (AS 2003 5467).
+Fassung gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
+(AS 2005 981).
+Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4313).
+
+Futtermittelbuch-Verordnung - FMBV
+
 d.
+
+916.307.1
 
 der Anwendungsbereich und die Anwendungsweise des Produktes.
 
@@ -333,6 +329,14 @@ e.
 Vormischungen mit Zusatzstoffen der Gruppen Carotinoide und Xanthophylle, Vitamine, Provitamine und ähnlich wirkende Stoffe, Spurenelemente, Mikroorganismen, Enzyme, Antioxidantien, andere Zusatzstoffe mit
 einem festgelegtem Höchstgehalt: an zugelassene oder registrierte Produzenten von Mischfuttermitteln;
 
+f.
+
+andere Vormischungen als jene nach den Buchstaben d und e: an alle Produzenten von Mischfuttermitteln;
+
+g.
+
+andere Futtermittel als nach den Buchstaben a bis f: an Endverbraucher.
+
 Fassung gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
 (AS 2005 981).
 Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
@@ -343,14 +347,6 @@ Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2
 916.307.1
 
 Landwirtschaft
-
-f.
-
-andere Vormischungen als jene nach den Buchstaben d und e: an alle Produzenten von Mischfuttermitteln;
-
-g.
-
-andere Futtermittel als nach den Buchstaben a bis f: an Endverbraucher.
 
 4. Abschnitt: Diätfuttermittel
 Art. 1413
@@ -382,14 +378,6 @@ dort aufgeführten Bedingungen vorhanden sein.
 4 Ein Ausgangsprodukt mit einem Gehalt an einem unerwünschten Stoff, der den
 
 Höchstgehalt nach Anhang 10 Teil 1 überschreitet, darf:
-
-13
-14
-15
-16
-
-6
-
 a.
 
 nicht zu Verdünnungszwecken mit gleichen oder anderen Produkten
@@ -399,6 +387,21 @@ b.
 
 nach der Entgiftung mittels eines validierten Verfahrens durch einen zugelassenen Produzenten in Verkehr gebracht werden.
 
+Art. 1617
+
+Ursachensuche
+
+Falls der Höchstgehalt oder der Aktionsgrenzwert für einen unerwünschten Stoff
+überschritten wird, ermittelt das Bundesamt für Landwirtschaft (Bundesamt) in
+Zusammenarbeit mit den Wirtschaftsbeteiligten die Ursache für das Vorhandensein
+13
+14
+15
+16
+17
+
+6
+
 Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4313).
 Eingefügt durch Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
@@ -407,18 +410,13 @@ Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2
 (AS 2002 4313).
 Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4313).
+Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4313).
 
 Futtermittelbuch-Verordnung - FMBV
 
-Art. 1617
-
 916.307.1
 
-Ursachensuche
-
-Falls der Höchstgehalt oder der Aktionsgrenzwert für einen unerwünschten Stoff
-überschritten wird, ermittelt das Bundesamt für Landwirtschaft (Bundesamt) in
-Zusammenarbeit mit den Wirtschaftsbeteiligten die Ursache für das Vorhandensein
 des unerwünschten Stoffes, um die Ursache solcher Verunreinigungen zu verringern
 oder zu beseitigen.
 Art. 17
@@ -469,24 +467,13 @@ allfällige Bemerkungen in Spalte 8 von Anhang 1.
 müssen nicht angegeben werden, falls es sich um ein Ausgangsprodukt handelt und
 falls angegeben wird, dass das Produkt nur zur Herstellung von Mischfuttermitteln
 verwendet werden darf.
-
-17
-18
-
-Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4313).
-SR 916.307
-
-7
-
-916.307.1
-
-Landwirtschaft
-
 3 Zusätzlich zu den vorgeschriebenen Angaben dürfen für Einzelfuttermittel nur die
 
 folgenden Angaben auf der Verpackung oder einer daran angebrachten Etikette, bei
 Loselieferungen auf den Begleitpapieren zur Lieferung, gemacht werden:
+
+18
+
 a.
 
 das Kennzeichen oder die Handelsmarke der für das Inverkehrbringen verantwortlichen Firma;
@@ -494,6 +481,14 @@ das Kennzeichen oder die Handelsmarke der für das Inverkehrbringen verantwortli
 b.
 
 die Bezugsnummer der Partie;
+
+SR 916.307
+
+7
+
+916.307.1
+
+Landwirtschaft
 
 c.
 
@@ -544,7 +539,8 @@ einer daran angebrachten Etikette, bei Loselieferungen auf den Begleitpapieren z
 Lieferung, die folgenden Angaben gemacht werden:
 a.
 
-die Tierart(en) oder die Tierkategorie(n), für die das Mischfuttermittel bestimmt ist;
+die Tierart(en) oder die Tierkategorie(n), für die das Mischfuttermittel
+bestimmt ist;
 
 b.
 
@@ -568,14 +564,6 @@ e.
 
 gegebenenfalls die im Anhang 8, Spalten 1 bis 3, aufgeführten Gehalte an
 Inhaltsstoffen;
-Aufgehoben durch Ziff. I der V des EVD vom 17. Okt. 2002 (AS 2002 4313).
-SR 916.307
-Fassung gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
-(AS 2005 981).
-
-Futtermittelbuch-Verordnung - FMBV
-
-916.307.1
 
 f.
 
@@ -586,6 +574,15 @@ g.
 das Mindesthaltbarkeitsdatum wie folgt: Bei mikrobiologisch leicht verderblichen Mischfuttermitteln «zu verbrauchen bis spätestens... (Tag, Monat,
 Jahr)», bei den übrigen Mischfuttermitteln «mindestens haltbar bis... (Monat,
 Jahr)»;
+
+Aufgehoben durch Ziff. I der V des EVD vom 17. Okt. 2002 (AS 2002 4313).
+SR 916.307
+Fassung gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
+(AS 2005 981).
+
+Futtermittelbuch-Verordnung - FMBV
+
+916.307.1
 
 h.
 
@@ -661,16 +658,6 @@ h.
 
 Hinweise auf die physikalische Beschaffenheit sowie die Be- und Verarbeitung;
 
-Eingefügt durch Ziff. I der V des EVD vom 15. Dez. 2003 (AS 2003 5467). Fassung
-gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
-(AS 2005 981).
-
-9
-
-916.307.1
-
-Landwirtschaft
-
 i.
 
 je nach Fall die in Anhang 8, Spalten 1, 2 und 4, aufgeführten Gehalte an
@@ -684,6 +671,16 @@ Methoden nachgewiesen werden können;
 k.
 
 der Nährwert.
+
+Eingefügt durch Ziff. I der V des EVD vom 15. Dez. 2003 (AS 2003 5467). Fassung
+gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
+(AS 2005 981).
+
+9
+
+916.307.1
+
+Landwirtschaft
 
 5 Bei Mischfuttermitteln aus höchstens drei Ausgangsprodukten sind die Angaben
 
@@ -724,23 +721,7 @@ Art. 21
 Nährwert von Mischfuttermitteln
 
 Der Nährwert von Futtermitteln wird nach den Methoden in Anhang 8 berechnet.
-
-23
-
-24
-
-10
-
-Eingefügt durch Ziff. I der V des EVD vom 17. Okt. 2002 (AS 2002 4313). Fassung
-gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
-(AS 2005 981).
-Aufgehoben durch Ziff. I der V des EVD vom 17. Okt. 2002 (AS 2002 4313).
-
-Futtermittelbuch-Verordnung - FMBV
-
 Art. 22
-
-916.307.1
 
 Deklarationsvorschriften für Zusatzstoffe
 
@@ -749,18 +730,33 @@ Deklarationsvorschriften für Zusatzstoffe
 vorgeschriebenen Angaben müssen die folgenden Angaben für Zusatzstoffe auf der
 Verpackung oder einer daran angebrachten Etikette, bei Loselieferungen auf den
 Begleitpapieren zur Lieferung, gemacht werden:
-
-25
-26
-27
-
 a.
+
+23
+
+24
+25
+
+10
 
 die spezifische Bezeichnung des Zusatzstoffes; bei Enzymen und deren
 Zubereitungen: spezifische Bezeichnung des oder der aktiven Bestandteils(e)
+Eingefügt durch Ziff. I der V des EVD vom 17. Okt. 2002 (AS 2002 4313). Fassung
+gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
+(AS 2005 981).
+Aufgehoben durch Ziff. I der V des EVD vom 17. Okt. 2002 (AS 2002 4313).
+SR 916.307
+
+Futtermittelbuch-Verordnung - FMBV
+
+916.307.1
+
 nach Massgabe seiner oder ihrer Enzymaktivität und Identifikationsnummer
 der International Union of Biochemistry; bei Mikroorganismen und deren
 Zubereitungen: Angabe des Stammes oder der Stämme gemäss den anerkannten internationalen Nomenklaturcodices sowie Stammhinterlegungsnummer(n);
+
+26
+27
 
 b.
 
@@ -789,9 +785,16 @@ d.
 
 zusätzlich bei Vitaminen, Provitaminen und ähnlich wirkenden Stoffen, die
 chemisch eindeutig beschrieben sind:
+1. der Gehalt an Wirksubstanz (bei Vitamin E: der Gehalt an α-Tocopherylacetat),
+2. der Endtermin der Garantie des Gehaltes oder die Haltbarkeitsdauer
+vom Herstellungsdatum an;
 
-SR 916.307
-Einheiten der Aktivität, ausgedrückt als µmol freigesetzter Substanz pro Minute und pro
+e.
+
+zusätzlich bei Spurenelementen, färbenden Stoffen einschliesslich Pigmenten, konservierenden Stoffen und anderen Zusatzstoffen: der Gehalt an
+Wirksubstanz;
+
+Einheiten der Aktivität, ausgedrückt als μmol freigesetzter Substanz pro Minute und pro
 Gramm Enzympräparat
 Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4313).
@@ -801,18 +804,6 @@ Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2
 916.307.1
 
 Landwirtschaft
-
-1.
-
-der Gehalt an Wirksubstanz (bei Vitamin E: der Gehalt an α-Tocopherylacetat),
-der Endtermin der Garantie des Gehaltes oder die Haltbarkeitsdauer
-vom Herstellungsdatum an;
-
-2.
-e.
-
-zusätzlich bei Spurenelementen, färbenden Stoffen einschliesslich Pigmenten, konservierenden Stoffen und anderen Zusatzstoffen: der Gehalt an
-Wirksubstanz;
 
 f.28 bei den Vitaminen A und D, sowie bei den Spurenelementen Kupfer und
 Selen zusätzlich der Vermerk «ausschliesslich für zugelassene Produzenten
@@ -866,16 +857,6 @@ Begleitpapieren zur Lieferung, die folgenden Angaben gemacht werden:
 
 12
 
-Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4313).
-Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4313).
-SR 916.307
-
-Futtermittelbuch-Verordnung - FMBV
-
-916.307.1
-
 a.
 
 die Bezeichnung «Vormischung»;
@@ -887,6 +868,16 @@ Bezeichnung des oder der aktiven Bestandteils(e) gemäss seiner oder ihrer
 Enzymaktivität und Identifikationsnummer der Internationalen Union of
 Biochemistry; bei Mikroorganismen: Angabe des Stammes oder der Stämme
 gemäss den anerkannten internationalen Nomenklaturcodices und Stammhinterlegungsnummer(n);
+
+Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4313).
+Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4313).
+SR 916.307
+
+Futtermittelbuch-Verordnung - FMBV
+
+916.307.1
 
 c.
 
@@ -932,7 +923,13 @@ j.
 zusätzlich bei Vormischungen, die Enzyme und deren Zubereitungen,
 Mikroorganismen und deren Zubereitungen oder Zusatzstoffe zur Verhütung
 der Kokzidiose und der Histomoniasis enthalten:
-Einheiten der Aktivität, ausgedrückt als µmol freigesetzter Substanz pro Minute und pro
+1. der Name und die Adresse des Herstellers, wenn dieser für das Inverkehrbringen nicht verantwortlich ist,
+2. der Endtermin der Garantie des Gehaltes oder die Haltbarkeitsdauer
+vom Herstellungsdatum an; bei Enzymen und deren Zubereitungen
+sowie bei Mikroorganismen: zusätzlich die Lagertemperatur und die
+Pelletierstabilität;
+
+Einheiten der Aktivität, ausgedrückt als μmol freigesetzter Substanz pro Minute und pro
 Gramm Enzympräparat
 Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4313).
@@ -944,20 +941,9 @@ Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2
 13
 
 916.307.1
+k.
 
 Landwirtschaft
-
-1.
-
-der Name und die Adresse des Herstellers, wenn dieser für das Inverkehrbringen nicht verantwortlich ist,
-der Endtermin der Garantie des Gehaltes oder die Haltbarkeitsdauer
-vom Herstellungsdatum an; bei Enzymen und deren Zubereitungen
-sowie bei Mikroorganismen: zusätzlich die Lagertemperatur und die
-Pelletierstabilität;
-
-2.
-
-k.
 
 zusätzlich bei Vitaminen, Provitaminen und ähnlich wirkenden Stoffen: der
 Endtermin der Garantie des Gehaltes oder die Haltbarkeitsdauer vom Herstellungsdatum an.
@@ -994,6 +980,7 @@ Loselieferungen auf den Begleitpapieren zur Lieferung, zusätzlich zu den in der
 Angaben gemacht werden:
 
 35
+36
 
 14
 
@@ -1008,22 +995,19 @@ Enzyme und deren Zubereitungen, Mikroorganismen und deren Zubereitungen, Zusatzs
 oder ihrer Enzymaktivität und Identifikationsnummer der Internationalen Union of Biochemistry; bei Mikroorganismen: Angabe des Stammes oder der Stämme gemäss den anerkannten internationalen Nomenklaturcodices und Stammhinterlegungsnummer(n),
 2. bei Enzymen und Mikroorganismen: als Bezeichnung kann alternativ
 zu Ziffer 1 der Markenname aufgeführt werden,
+3. der Gehalt an Wirksubstanz, für Vitamin E der Gehalt an α-Tocopherylacetat, bei Enzymen: Einheiten der Aktivität36 (oder mg) pro kg
+oder pro l; bei Mikroorganismen: Anzahl koloniebildender Einheiten
+(KBE) (oder mg) pro kg oder pro l,
+4. der Endtermin der Garantie des Gehaltes oder die Haltbarkeitsdauer
+vom Herstellungsdatum an;
 
 SR 916.307
+Einheiten der Aktivität, ausgedrückt als μmol freigesetzter Substanz pro Minute und pro
+Gramm Enzympräparat
 
 Futtermittelbuch-Verordnung - FMBV
 
-3.
-
-4.
-
 916.307.1
-
-der Gehalt an Wirksubstanz, für Vitamin E der Gehalt an α-Tocopherylacetat, bei Enzymen: Einheiten der Aktivität36 (oder mg) pro kg
-oder pro l; bei Mikroorganismen: Anzahl koloniebildender Einheiten
-(KBE) (oder mg) pro kg oder pro l,
-der Endtermin der Garantie des Gehaltes oder die Haltbarkeitsdauer
-vom Herstellungsdatum an;
 
 c.
 
@@ -1073,10 +1057,14 @@ Farbstoffe einschliesslich Pigmente enthalten, kann anstelle der spezifischen
 Bezeichnung des Zusatzstoffes auf der Verpackung die Kennzeichnung «konserviert
 mit» «mit Konservierungsstoff(en)», «gefärbt mit» «mit Farbstoff(en)» oder «mit
 Antioxidanz(ien)» vor den Worten «EG-Zusatzstoff(en)» verwendet werden; Vorraussetzung in diesem Fall ist, dass auf der Verpackung eine Kontrollnummer zur
-36
+spezifischen Kennzeichnung des Futtermittels aufgeführt ist und der Hersteller auf
+Anfrage die spezifische Bezeichnung des oder der verwendeten Zusatzstoffe mitteilt.37
+6 Die Gehalte an Zusatzstoffen sind, wo nichts anderes vorgeschrieben, in mg/kg
 
-Einheiten der Aktivität, ausgedrückt als µmol freigesetzter Substanz pro Minute und pro
-Gramm Enzympräparat
+Futtermittel, bezogen auf die Originalsubstanz, anzugeben. Bei Vitaminen, Provitaminen und anderen ähnlich wirkenden Substanzen ist auch die Angabe in Internationalen Einheiten (IE/kg) oder in μg /kg zulässig.
+37
+
+Eingefügt durch Ziff. I der V des EVD vom 15. Dez. 2003 (AS 2003 5467).
 
 15
 
@@ -1084,11 +1072,6 @@ Gramm Enzympräparat
 
 Landwirtschaft
 
-spezifischen Kennzeichnung des Futtermittels aufgeführt ist und der Hersteller auf
-Anfrage die spezifische Bezeichnung des oder der verwendeten Zusatzstoffe mitteilt.37
-6 Die Gehalte an Zusatzstoffen sind, wo nichts anderes vorgeschrieben, in mg/kg
-
-Futtermittel, bezogen auf die Originalsubstanz, anzugeben. Bei Vitaminen, Provitaminen und anderen ähnlich wirkenden Substanzen ist auch die Angabe in Internationalen Einheiten (IE/kg) oder in µg /kg zulässig.
 7 Falls der Gehalt an Zusatzstoffen in einem Ergänzungsfuttermittel den für Allein-
 
 futter zulässigen Gehalt überschreitet, muss die Höchstmenge an Ergänzungsfuttermittel je Tier und Tag angegeben werden.
@@ -1135,13 +1118,6 @@ deklariert werden.
 
 oder einer daran angebrachten Etikette bei Loselieferungen auf den Begleitpapieren
 zur Lieferung gemacht werden:
-
-37
-38
-39
-
-16
-
 a.
 
 das Bestimmungswort «Diät-» in Verbindung mit der Futtermittelbezeichnung;
@@ -1149,14 +1125,6 @@ das Bestimmungswort «Diät-» in Verbindung mit der Futtermittelbezeichnung;
 b.
 
 die genaue Zweckbestimmung;
-
-Eingefügt durch Ziff. I der V des EVD vom 15. Dez. 2003 (AS 2003 5467).
-Fassung gemäss Ziff. I der V des EVD vom 15. Dez. 2003 (AS 2003 5467).
-SR 916.307
-
-Futtermittelbuch-Verordnung - FMBV
-
-916.307.1
 
 c.
 
@@ -1175,6 +1143,19 @@ die für dieses Futtermittel empfohlene Fütterungsdauer.
 
 der Diätfuttermittel auf einen spezifischen pathologischen Zustand hingewiesen
 werden, sofern dieser dem in der Zulassung definierten Ernährungszweck entspricht.
+
+38
+39
+
+16
+
+Fassung gemäss Ziff. I der V des EVD vom 15. Dez. 2003 (AS 2003 5467).
+SR 916.307
+
+Futtermittelbuch-Verordnung - FMBV
+
+916.307.1
+
 4 Auf der Etikette oder der Gebrauchsanweisung von Diätfuttermitteln ist folgende
 
 Angabe anzubringen: «Es wird empfohlen, vor der Verwendung den Rat einer Fachperson einzuholen».
@@ -1187,70 +1168,47 @@ werden. In diesem Fall muss der Mindest- oder Höchstgehalt des oder der analyti
 teln, bei denen die Ausgangsprodukte angegeben werden, jeweils mehrere Ausgangsprodukte in Kategorien zusammengefasst werden, auch wenn die Angabe der
 spezifischen Namen bestimmter Ausgangsprodukte als Nachweis der ernährungsphysiologischen Eigenschaften des Futtermittels erforderlich ist.40
 
-4. Kapitel: Produktion von Futtermitteln
-Art. 2741
+4. Kapitel:41 Produktion und Vermarktung von Futtermitteln
+Art. 27
+Im Anhang 11 sind die Anforderungen festgelegt, denen die Betriebe entsprechen
+müssen, die Futtermittel zur Vermarktung produzieren und vermarkten. Diese
+Anforderungen gelten auch für die Produktion von Mischfuttermitteln in einem
+Landwirtschaftsbetrieb für den Eigenbedarf, wenn bei der Aufbereitung der
+Mischungen Zusatzstoffe oder Vormischungen von Zusatzstoffen verwendet werden, mit Ausnahme der Silage.
 
-Anforderungen an Produzenten und zwischengeschaltete Personen
-
-Ein Produzent oder eine zwischengeschaltete Person, der oder die nach Artikel 20c
-der Futtermittel-Verordnung vom 26. Mai 1999 einer Zulassung oder Registrierung
-bedarf, wird zur Produktion oder zum Inverkehrbringen zugelassen, wenn er oder sie
-die in Anhang 11 festgelegten Anforderungen für die folgenden Bereiche erfüllt:42
-
-40
-41
-42
-
-a.
-
-Räumlichkeiten und Ausrüstung;
-
-b.
-
-Personal;
-
-c.
-
-Herstellung;
-
-d.
-
-Qualitätskontrolle;
-
-e.
-
-Lagerung;
-
-f.
-
-Dokumentation;
-
-g.
-
-Beanstandungen und Produktrückruf.
-
-Fassung gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
-(AS 2005 981).
-Fassung gemäss Ziff. I der V des EVD vom 15. Dez. 2003 (AS 2003 5467).
-Fassung gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
-(AS 2005 981).
-
-17
-
-916.307.1
-
-Landwirtschaft
-
-4a Kapitel: Transport von Futtermitteln für Nutztiere43
-Art. 2844
+4a Kapitel: Transport von Futtermitteln für Nutztiere42
+Art. 2843
 Unverpackte Futtermittel für Nutztiere dürfen nicht in Fahrzeugen und Behältern
 befördert werden, die zum Transport verwendet werden von:
 a.
 
-gefährlichen tierischen Abfällen nach Artikel 3 Absatz 6 der Verordnung
-vom 3. Februar 199345 über die Entsorgung tierischer Abfälle;
+40
+41
+42
+43
+44
 
+gefährlichen tierischen Abfällen nach Artikel 3 Absatz 6 der Verordnung
+vom 3. Februar 199344 über die Entsorgung tierischer Abfälle;
+Fassung gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
+(AS 2005 981).
+Fassung gemäss Ziff. I der V des EVD vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 6655).
+Eingefügt durch Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4313).
+Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4313).
+[AS 1993 920, 1996 1215 Ziff. II, 1998 1575 Anhang Ziff. 2, 1999 1523 Anhang Ziff. 2,
+2001 259 1337 Anhang Ziff. 4, 2002 4325 Art. 5. AS 2004 3079 Art .43]. Siehe heute:
+die V vom 23. Juni 2004 über die Entsorgung von tierischen Nebenprodukten
+(SR 916.441.22).
+
+17
+
+916.307.1
 b.
+
+Landwirtschaft
 
 Stoffen nach Anhang 4 Teil 2.
 
@@ -1271,36 +1229,14 @@ Art. 31
 
 Aufhebung bisherigen Rechts
 
-Die Futtermittelbuch-Verordnung vom 1. März 199546 wird aufgehoben.
+Die Futtermittelbuch-Verordnung vom 1. März 199545 wird aufgehoben.
 Art. 32
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-43
-44
-45
-
-46
-
-18
-
-Eingefügt durch Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4313).
-Fassung gemäss Ziff. I der V des EVD vom 17. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4313).
-[AS 1993 920, 1996 1215 Ziff. II, 1998 1575 Anhang Ziff. 2, 1999 1523 Anhang Ziff. 2,
-2001 259 1337 Anhang Ziff. 4, 2002 4325 Art. 5. AS 2004 3079 Art .43]. Siehe heute:
-die V vom 23. Juni 2004 über die Entsorgung von tierischen Nebenprodukten
-(SR 916.441.22).
-[AS 1995 1065]
-
-Futtermittelbuch-Verordnung - FMBV
-
-916.307.1
-
-Schlussbestimmungen zur Änderung vom 15. Dezember 200347
+Schlussbestimmungen zur Änderung vom 15. Dezember 200346
 1 Futtermittel können noch bis zum 30. Juni 2004 nach bisherigem Recht hergestellt
 
 werden.
@@ -1308,13 +1244,27 @@ werden.
 
 gestellt worden sind, können noch bis zum Ablauf des Mindesthaltbarkeitsdatums
 eingeführt oder in Verkehr gebracht werden.
-3 Anstelle der Angaben nach Artikel 20 Absatz 1 Buchstabe c48 können bis zum
+3 Anstelle der Angaben nach Artikel 20 Absatz 1 Buchstabe c47 können bis zum
 
 31. Dezember 2004 bei Mischfuttermitteln auf der Verpackung, daran angebrachten
 Etiketten oder bei Loselieferungen auf den Begleitpapieren alle verwendeten Ausgangsprodukte in absteigender Reihenfolge ihres Gewichtsanteils angegeben werden. Ausgangsprodukte mit einem Anteil unter 1 Prozent im Mischfutter (88 % TS)
 müssen nicht aufgeführt werden.
 
-Schlussbestimmungen zur Änderung vom 26. Januar 200549
+45
+46
+47
+
+18
+
+[AS 1995 1065]
+AS 2003 5467
+Diese Bestimmung hat heute eine neue Fassung.
+
+Futtermittelbuch-Verordnung - FMBV
+
+916.307.1
+
+Schlussbestimmungen zur Änderung vom 26. Januar 200548
 1 Bestimmte
 
 Produkte gemäss Teil 2 des Anhangs 2 können noch bis zum
@@ -1325,12 +1275,8 @@ Produkte gemäss Teil 2 des Anhangs 2 können noch bis zum
 zum Ablauf des Mindesthaltbarkeitsdatums eingeführt oder in Verkehr gebracht
 werden.
 
-47
 48
-49
 
-AS 2003 5467
-Diese Bestimmung hat heute eine neue Fassung.
 AS 2005 981
 
 19
@@ -1339,13 +1285,13 @@ AS 2005 981
 
 Landwirtschaft
 
-Anhänge 1–1150
+Anhänge 1–1149
 Anhang 1:
 
 Liste der zugelassenen Ausgangsprodukte und Einzelfuttermittel
 (Futtermittelliste)
 
-Anhang 2:51 Liste der zugelassenen Zusatzstoffe und bestimmten Produkte
+Anhang 2:50 Liste der zugelassenen Zusatzstoffe und bestimmten Produkte
 (Zusatzstoffliste)
 Anhang 3:
 
@@ -1378,11 +1324,12 @@ Anhang 9:
 Probenahmeverfahren im Rahmen der amtlichen Futtermittelkontrolle
 
 Anhang 10: Unerwünschte Stoffe und Produkte in Futtermitteln
-Anhang 11: Voraussetzungen für die Zulassung von Futtermittelherstellern
+Anhang 11: Anforderungen an Betriebe, die Futtermittel produzieren und
+vermarkten
+
+49
 
 50
-
-51
 
 20
 
@@ -1391,5 +1338,5 @@ Separatdrucke der V mit Einschluss der dazugehörigen Anhänge sind beim Bundesa
 für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern erhältlich.
 Die Anhänge sind auch im Internet über folgenden Adressen abrufbar:
 http://www.blw.admin.ch. oder http://www.alp.admin.ch. Massgebend sind die
-gedruckten Fassungen der Anhänge (siehe AS 2002 4313, 2003 5467, 2005 981).
+gedruckten Fassungen der Anhänge (siehe AS 2002 4313, 2003 5467, 2005 981 6655).
 Siehe auch die SchlB der Änd. vom 26. Jan. 2005 hievor.
