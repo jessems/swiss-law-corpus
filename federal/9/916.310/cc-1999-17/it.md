@@ -4,8 +4,8 @@ sr: "916.310"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/17"
 title: "Ordinanza del 7 dicembre 1998 concernente l'allevamento di animali"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/17/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-17-20040101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/17/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-17-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente l’allevamento di animali
 
 916.310
 
-del 7 dicembre 1998 (Stato 22 dicembre 2003)
+del 7 dicembre 1998 (Stato 13 dicembre 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 24 capoverso 1, 144 capoverso 2, 145 capoverso 2, 146 e 177
@@ -167,8 +167,7 @@ Allevamento di animali
 e.
 
 l’analisi delle annotazioni nel libro genealogico, degli apprezzamenti, dei
-risultati degli esami funzionali e delle prestazioni zootecniche, nonché la
-stima dei valori genetici;
+risultati degli esami funzionali e delle prestazioni zootecniche, nonché la stima dei valori genetici;
 
 f.
 
@@ -248,8 +247,8 @@ genetici e le altre analisi statistiche dei dati rilevanti dal profilo zootecnic
 pubblicati regolarmente e resi accessibili a tutti gli allevatori. Gli animali maschi
 riconosciuti come portatori di tare ereditarie devono essere dichiarati in quanto tali.
 4 Le organizzazioni di allevamento devono stabilire le procedure di valutazione in un
-
 regolamento.
+
 3
 
 916.310
@@ -530,8 +529,7 @@ Art. 13
 
 Altri provvedimenti di promozione
 
-La Confederazione, tenendo conto dei fondi a disposizione, può partecipare finanziariamente alla realizzazione di altri provvedimenti che contribuiscono al miglioramento della qualità dei prodotti dell’economia animale, sempre che siano di
-interesse generale.
+La Confederazione, tenendo conto dei fondi a disposizione, può partecipare finanziariamente alla realizzazione di altri provvedimenti che contribuiscono al miglioramento della qualità dei prodotti dell’economia animale, sempre che siano di interesse generale.
 
 Capitolo 2: Istituto federale di allevamento equino
 Art. 14
@@ -591,11 +589,9 @@ Art. 15
 
 Condizioni per l’autorizzazione
 
-1 Chi
+1 Chi preleva, conserva o vende sperma di toro necessita dell’autorizzazione dell’Uf-
 
-preleva, conserva o vende sperma di toro necessita dell’autorizzazione
-dell’Ufficio federale.
-
+ficio federale.
 2 L’autorizzazione è rilasciata previa consultazione dei Cantoni se il richiedente:
 
 a.
@@ -632,7 +628,8 @@ sari per la valutazione nonché una copia dell’autorizzazione delle competenti
 
 8
 
-RS 910.11
+[RU 1998 3088. RU 2000 2698 art. 14 n. 2]. Vedi ora l’O. del 18 ott. 2000 concernente le
+tasse dell’Ufficio federale dell’agricoltura (RS 910.11).
 
 Allevamento di animali
 
@@ -647,8 +644,7 @@ Art. 17
 
 Donatori di sperma
 
-Per l’inseminazione artificiale dei bovini può essere commerciato e trapiantato
-soltanto lo sperma di donatori iscritti nel libro genealogico di un’organizzazione di
+Per l’inseminazione artificiale dei bovini può essere commerciato e trapiantato soltanto lo sperma di donatori iscritti nel libro genealogico di un’organizzazione di
 allevamento svizzera o estera.
 Art. 18
 
@@ -666,9 +662,7 @@ Art. 19
 
 Campo d’applicazione
 
-Gli animali da allevamento delle specie bovina, equina, suina, ovina e caprina
-nonché il loro sperma e i loro ovuli non fecondati e embrioni devono essere accompagnati da un certificato di ascendenza e genealogico al momento della messa in
-commercio.
+Gli animali da allevamento delle specie bovina, equina, suina, ovina e caprina nonché il loro sperma e i loro ovuli non fecondati e embrioni devono essere accompagnati da un certificato di ascendenza e genealogico al momento della messa in commercio.
 Art. 20
 
 Certificato di ascendenza e genealogico per gli animali
@@ -791,8 +785,8 @@ b.
 le informazioni necessarie per identificare i prodotti, la data dell’inseminazione, la data del prelievo, il nome e indirizzo della stazione di inseminazione o del centro di trasferimento degli embrioni nonché dell’acquirente.
 
 2 Se negli stessi contenitori vi sono più embrioni, questo deve risultare chiaramente
-
 nel certificato. Inoltre tutti gli embrioni devono provenire dagli stessi genitori.
+
 10
 
 Allevamento di animali
@@ -816,8 +810,8 @@ Permesso generale d’importazione
 
 1 Per l’importazione di animali nonché di sperma di toro delle voci di tariffa 0101,
 
-0102, 0103, 0104 e 0511 della tariffa doganale7 è necessario un permesso generale
-d’importazione
+0102, 0103, 0104 e 0511 della tariffa doganale del 9 ottobre 19967 è necessario un
+permesso generale d’importazione
 2 L’importazione di animali considerati come masserizie in trasloco, dote o patrimo-
 
 nio ereditario è esente da permesso.
@@ -966,7 +960,7 @@ Contributi all’esportazione
 
 limiti dei crediti autorizzati, possono essere versati contributi limitati nel
 tempo per l’esportazione di animali da allevamento di tutte le specie di certificata
-ascendenza.
+ascendenza e per l’esportazione di animali da reddito della specie bovina.19
 2 Il Dipartimento federale dell’economia (Dipartimento) fissa periodicamente l’am-
 
 montare massimo dei contributi all’esportazione in base alla situazione del mercato
@@ -993,15 +987,17 @@ base ai criteri stabiliti dall’Ufficio federale per le manifestazioni pubblich
 5 Per coprire i loro costi, le organizzazioni di allevamento possono, per ogni animale
 
 esportato, riscuotere tasse che siano state autorizzate dal Dipartimento.
-
 16
 17
 18
+19
 
 Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1°gen. 2001 (RU 2000 2639).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4931).
 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4931).
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5565).
 
 13
 
@@ -1031,7 +1027,7 @@ Art. 32
 
 Disposizioni transitorie
 
-1 Conformemente all’ordinanza del 28 gennaio 199819 concernente l’allevamento del
+1 Conformemente all’ordinanza del 28 gennaio 199820 concernente l’allevamento del
 
 bestiame bovino e del bestiame minuto, i contributi destinati al Centro sperimentale
 per gli esami dell’attitudine all’ingrasso e al macello dei suini di Sempach vengono
@@ -1041,7 +1037,7 @@ versati fino alla loro abrogazione, al massimo però fino al 31 dicembre 2000.
 bestiame bovino e del bestiame minuto, i contributi destinati alla costituzione del
 libro genealogico per quanto concerne i suini, gli ovini e i caprini vengono versati
 fino al 31 dicembre 2000.
-3 Conformemente all’ordinanza del 18 giugno 197920 sulla vendita di bestiame i
+3 Conformemente all’ordinanza del 18 giugno 197921 sulla vendita di bestiame i
 
 contributi concessi alle organizzazioni di allevamento per le spese di propaganda
 vengono versati fino al 31 dicembre 1999.
@@ -1051,8 +1047,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-19
 20
+21
 
 14
 
