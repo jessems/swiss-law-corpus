@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20050701-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 12. Juli 2005)
+vom 25. November 1998 (Stand am 13. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
@@ -40,8 +40,10 @@ gesamthaft verabschiedet oder in einem schriftlichen Beschlussverfahren erledigt
 werden. Präsidialentscheide nach Artikel 26 Absatz 4 RVOG bleiben vorbehalten.2
 4 Wenn es die Umstände erfordern und keine Zeit für die Durchführung einer Sit-
 
-zung zur Verfügung steht, kann der Bundesrat auch einzelne Geschäfte nach Absatz 2 schriftlich oder mit anderen Mitteln verhandeln. Diese Beschlüsse sind denjenigen in den Sitzungen gleichgestellt. Präsidialentscheide nach Artikel 26 Absätze
-1–3 RVOG bleiben vorbehalten.3
+zung zur Verfügung steht, kann der Bundesrat auch einzelne Geschäfte nach
+Absatz 2 schriftlich oder mit anderen Mitteln verhandeln. Diese Beschlüsse sind
+denjenigen in den Sitzungen gleichgestellt. Präsidialentscheide nach Artikel 26
+Absätze 1–3 RVOG bleiben vorbehalten.3
 5 Die Beschlüsse werden für jedes Geschäft schriftlich festgehalten.
 
 Art. 2
@@ -189,7 +191,8 @@ den Ämtern sowie deren weiteren Untergliederungen;
 e.
 
 den Behördenkommissionen (ohne die Rekurskommissionen nach den Artikeln 71a–71d des Verwaltungsverfahrensgesetzes vom 20. Dez. 19686 bzw.
-nach der V vom 3. Febr. 19937 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen) sowie anderen administrativ zugewiesenen Einheiten;
+nach der V vom 3. Febr. 19937 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen) sowie anderen administrativ
+zugewiesenen Einheiten;
 
 f.
 
@@ -262,7 +265,7 @@ Art. 9–1010
 
 4
 
-Ursprünglich Abs. 4.
+Ursprünglich Abs. 4
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 2827).
 Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
@@ -435,7 +438,6 @@ der Departemente verbindlich.
 Art. 18
 
 Richtlinien der Regierungspolitik
-
 (Art. 45bis GVG13)
 
 1 Die Richtlinien der Regierungspolitik geben einen umfassenden politischen Orien-
@@ -641,12 +643,13 @@ Art. 27b
 
 Parallel laufende Verfahren
 
-1 Eine Administrativuntersuchung darf weder Strafuntersuchungen noch Untersu-
+1 Eine
 
-chungen der parlamentarischen Aufsichtsorgane behindern.
-2 Ist ein Verfahrenskonflikt absehbar, so sistiert die anordnende Stelle die Administ-
+Administrativuntersuchung darf weder Strafuntersuchungen noch Untersuchungen der parlamentarischen Aufsichtsorgane behindern.
 
-rativuntersuchung oder bricht sie ab.
+2 Ist ein Verfahrenskonflikt absehbar, so sistiert die anordnende Stelle die Adminis-
+
+trativuntersuchung oder bricht sie ab.
 Art. 27c
 
 Anordnende Stelle
@@ -995,7 +998,8 @@ Handlungen für einen fremden Staat.
 14
 
 Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
-SR 172.062
+[AS 1991 1632, 1996 1651 Art. 22. AS 2005 4103 Art. 22]. Siehe heute die
+Vernehmlassungsverordnung vom 17. Aug. 2005 (SR 172.061.1).
 Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
 (AS 2004 433).
 SR 311.0
@@ -1132,8 +1136,9 @@ Schweizerische Heilmittelinstitut vom 28. Sept. 2001 (SR 812.216), Ziff. II der 
 7. März 2003 (SR 172.214.1), Art. 2 der V vom 19. Dez. 2003 (AS 2004 301), Anhang
 Ziff. 1 der Verordnung ETH-Bereich vom 19. Nov. 2003 (SR 414.110.3), Ziff. II der
 V vom 18. Aug. 2004 (AS 2004 4123), Anhang Ziff. 7 der V vom 3. Nov. 2004
-(AS 2004 4813), Ziff. II 1 der V vom 10. Dez. 2004 (AS 2004 5257) und Anhang Ziff. 2
-der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
+(AS 2004 4813), Ziff. II 1 der V vom 10. Dez. 2004 (AS 2004 5257), Anhang Ziff. 2 der
+V vom 27. April 2005 (AS 2005 2885) sowie Ziff. II 1 der V vom 26. Okt. 2005, in Kraft
+seit 1. Jan. 2006 (AS 2005 5441).
 
 17
 
@@ -1571,10 +1576,6 @@ Bundesamt für Zivilluftfahrt
 Office fédéral de l’aviation civile
 Ufficio federale dell’aviazione civile
 Uffizi federal d’aviatica civila
-Bundesamt für Wasser und Geologie
-Office fédéral des eaux et de la géologie
-Ufficio federale delle acque e della geologia
-Uffizi federal per aua e geologia
 Bundesamt für Energie
 Office fédéral de l’énergie
 Ufficio federale dell’energia
@@ -1587,10 +1588,14 @@ Bundesamt für Kommunikation
 Office fédéral de la communication
 Ufficio federale delle comunicazioni
 Uffizi federal da communicaziun
-Bundesamt für Umwelt, Wald und Landschaft
-Office fédéral de l’environnement, des forêts et du paysage
-Ufficio federale dell’ambiente, delle foreste e del paesaggio
-Uffizi federal d’ambient, guaud e cuntrada
+Bundesamt für Umwelt
+Office fédéral de l’environnement
+Ufficio federale dell’ambiente
+Uffizi federal d’ambient
+Bundesamt für Raumentwicklung
+Office fédéral du développement territorial
+Ufficio federale dello sviluppo territoriale
+Uffizi federal da svilup dal territori
 
 28
 
@@ -1598,10 +1603,6 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-Bundesamt für Raumentwicklung
-Office fédéral du développement territorial
-Ufficio federale dello sviluppo territoriale
-Uffizi federal da svilup dal territori
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Darunter fallen insbesondere:
 Büro für Flugunfalluntersuchungen und
