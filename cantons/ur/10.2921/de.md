@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2921"
 title: "PRÜFUNGSREGLEMENT der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/87480/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/87483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17748"
 format: "pdf"
 ---
@@ -46,12 +46,8 @@ kennung bereits erbrachter Studienleistungen an anderen in- und ausländischen H
 Rechts.
 2 Die Direktionskonferenz erlässt entsprechende Richtlinien.
 Artikel 3
-
 Leistungsbeurteilungen und -bewertungen
-
-1 Die Studienleistungen werden unter Vorbehalt von Absatz 2 mit den Quali-
-
-fikationen «bestanden» oder «nicht bestanden» beurteilt. Sie können nach
+1 Die Studienleistungen werden unter Vorbehalt von Absatz 2 mit den Qualifikationen «bestanden» oder «nicht bestanden» beurteilt. Sie können nach
 1) AB vom 26. März 2004.
 2) RB 10.2917
 3) RB 10.2918
@@ -66,8 +62,7 @@ werden.
 2 Die Zwischenprüfung, die Diplomprüfung und die Diplomarbeit sind in jedem Fall nach der Bewertungsskala im ECTS zu bewerten.
 3 Die Bewertung nach der Bewertungsskala im ECTS bemisst sich nach folgenden Standards:
 A Hervorragend:
-ausgezeichnete Leistungen, nur wenig unbedeutende
-Fehler
+ausgezeichnete Leistungen, nur wenig unbedeutende Fehler
 B Sehr gut:
 überdurchschnittliche Leistungen, aber einige Fehler
 C Gut:
@@ -87,7 +82,8 @@ im jeweiligen Studienplan festgelegt.
 II. ORGANE
 Artikel 5
 Direktionskonferenz
-Die Direktionskonferenz ist als Koordinationsorgan verantwortlich für die einheitliche Anwendung des Prüfungsreglements durch die Teilschulen. Insbesondere
+Die Direktionskonferenz ist als Koordinationsorgan verantwortlich für die
+einheitliche Anwendung des Prüfungsreglements durch die Teilschulen. Insbesondere
 a) erlässt sie für jede Ausbildung einen Studienplan und legt diesen dem
 Konkordatsrat zur Genehmigung vor,
 b) legt sie das bei einer Ausbildung geltende Beurteilungs- und Bewertungssystem fest und sorgt für eine einheitliche Anwendung der Beurteilungskriterien,
@@ -143,7 +139,8 @@ Artikel 10 Examinierende
 1 Die Dozentinnen und Dozenten nehmen als Examinierende die Zwischenprüfungen und die Diplomprüfungen ab.
 2 Sie beurteilen oder bewerten im Einvernehmen mit den externen Fachexpertinnen und -experten die von den Studierenden erbrachten Leistungen.
 Bei Uneinigkeit entscheiden die Fachexpertinnen und -experten.
-Artikel 11 Fachexpertinnen und -experten
+Artikel 11
+Fachexpertinnen und -experten
 Die jeweilige Prüfungskommission setzt externe Fachexpertinnen und -experten ein, die bei den Diplomprüfungen mitwirken und den ordnungsgemässen Verlauf der mündlichen Prüfungen überwachen.
 III. AUSBILDUNGEN
 1. Allgemeine Bestimmungen
@@ -178,10 +175,8 @@ sind.
 4
 
 10. 2921
-(Mai 2004)
-2 Wer ein oder mehrere Module nicht besteht, muss das Grundstudium wie-
-
-derholen. Liegen besondere Gründe vor, kann die Prüfungskommission auf
+(Mai 2006)
+2 Wer ein oder mehrere Module nicht besteht, muss das Grundstudium wiederholen. Liegen besondere Gründe vor, kann die Prüfungskommission auf
 Antrag der oder des Studierenden das Weiterstudium im Hauptstudium zulassen.
 3 Ein Weiterstudium gemäss Absatz 2 erfolgt in jedem Fall mit der Auflage,
 das nicht bestandene Modul oder die nicht bestandenen Module beziehungsweise die allenfalls nicht vollständig durchgeführte Eignungsabklärung
@@ -202,25 +197,30 @@ schriftlichen und/oder mündlichen Teilprüfungen in den vier Fächern des
 Studienbereichs «Fach und Unterricht» und in zwei Fächern des Studienbereichs «Kinder, Jugend und Erziehung» besteht.
 2 Das Bestehen der Zwischenprüfung ist Voraussetzung für den Übertritt in
 den letzten Studienabschnitt.
-Artikel 16 Zulassung zur Zwischenprüfung
-Zur Zwischenprüfung wird zugelassen, wer sämtliche Module des ersten
-und zweiten Studienjahrs im Hauptstudium erfolgreich bestanden hat.
+Artikel 161)
 Artikel 17 Bestehen der Zwischenprüfung
 Die Zwischenprüfung ist bestanden, wenn sämtliche Teilprüfungen mindestens mit dem Leistungswert E gemäss der ECTS-Skala bewertet werden.
 Bei der Bewertung werden die Leistungen in den einzelnen Modulen
 während der Ausbildung miteinbezogen.
-
 4. Diplomprüfung
-Artikel 18 Zulassung zur Diplomprüfung
-Zur Diplomprüfung wird zugelassen,
-a) wer die vorgeschriebenen Module im Rahmen der Ausbildung erfolgreich
-absolviert hat und
-b) wessen Diplomarbeit angenommen wurde.
+Artikel 182) Zulassung zur Diplomprüfung
+Zur Diplomprüfung wird zugelassen
+a) wer die bis zum Zeitpunkt der Anmeldung vorgeschriebenen Module im
+Rahmen der Ausbildung erfolgreich absolviert,
+1) Aufgehoben durch Beschluss des Konkordatsrates der PHZ vom 17. November 2005,
+
+in Kraft gesetzt auf den 1. Januar 2006 (AB vom 6. Januar 2006).
+2) Fassung gemäss Beschluss des Konkordatsrates der PHZ vom 17. November 2005,
+
+in Kraft gesetzt auf den 1. Januar 2006 (AB vom 6. Januar 2006).
+
 5
 
 10. 2921
-(Mai 2004)
+(Mai 2006)
 
+b) sich fristgerecht angemeldet und
+c) die festgelegte Prüfungsgebühr bezahlt hat.
 Artikel 19 Diplomarbeit
 1 Mit der Diplomarbeit zeigen Studierende, dass sie eine Fragestellung eigenständig und nach wissenschaftlichen Regeln bearbeiten, in schriftlicher
 Form dokumentieren sowie die Ergebnisse präsentieren und in einem kritischen Diskurs begründen können.
@@ -228,14 +228,10 @@ Form dokumentieren sowie die Ergebnisse präsentieren und in einem kritischen Di
 Bei einer Gruppenarbeit muss die Leistung der einzelnen Gruppenmitglieder
 erkennbar sein.
 3 Die Diplomarbeit wird von den betreuenden Dozierenden und einer weiteren Fachexpertin oder einem weiteren Fachexperten bewertet.
-4 Eine nicht bestandene Diplomarbeit kann einmal überarbeitet oder neu erarbeitet werden. Studierende, deren Diplomarbeit ein zweites Mal nicht angenommen wird, werden definitiv nicht zur Diplomprüfung zugelassen. Eine
-nicht fristgerecht eingereichte Diplomarbeit gilt als nicht bestanden.
-Artikel 20
-
-Diplomprüfung
-
+4 Eine nicht bestandene Diplomarbeit kann einmal überarbeitet oder neu erarbeitet werden. Eine nicht fristgerecht eingereichte Diplomarbeit gilt als
+nicht bestanden.1)
+Artikel 20 Diplomprüfung
 1 Die Diplomprüfung besteht aus schriftlichen, mündlichen oder praktischen
-
 Teilprüfungen
 a) in denjenigen Fächern, in denen die Unterrichtsberechtigung erworben
 wird,
@@ -256,30 +252,42 @@ Diplom, Diplomzusatz und Diplomzeugnis
 gang der Pädagogischen Hochschule Zentralschweiz. Die Urkunde wird von
 der PHZ ausgestellt und von der Präsidentin oder dem Präsidenten des
 Konkordatsrats, der Direktorin oder dem Direktor der PHZ und von der Rektorin oder dem Rektor der Teilschule unterzeichnet.
+1) Fassung gemäss Beschluss des Konkordatsrates der PHZ vom 17. November 2005,
+
+in Kraft gesetzt auf den 1. Januar 2006 (AB vom 6. Januar 2006).
+
+6
+
+10. 2921
+(Mai 2006)
 2 Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden
+
 Anerkennungsreglementen der Schweizerischen Konferenz der kantonalen
 Erziehungsdirektoren (EDK).
 3 Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
 a) ein Diplomzeugnis, welches die Prüfungsleistungen der Diplomprüfung,
 das Thema und die Bewertung der Diplomarbeit enthält,
-6
-
-10. 2921
-(Mai 2004)
-
 b) ein Diplomzusatz, welcher den absolvierten Studiengang näher beschreibt und mit Bezug auf die Lern- und Leistungsdokumentation eine
 Fremd- und Selbstevaluation im Hinblick auf die Ausbildungsziele enthält
 und
 c) eine Bescheinigung über das absolvierte Spezialisierungsstudium.
 
 IV. SCHLUSSBESTIMMUNGEN
-Artikel 23 Wiederholung
+Artikel 23
+
+Wiederholung
+
 1 Das Grundstudium, jedes Modul des Hauptstudiums, die Zwischenprüfung
+
 bei der Ausbildung zur Lehrperson der Sekundarstufe I sowie die Diplomprüfung können in der Regel innerhalb eines Jahres an einem nächsten ordentlichen Prüfungstermin einmal wiederholt werden.
 2 Die Prüfungskommission kann die Wiederholung auf einzelne Elemente
 beschränken.
-Artikel 24 Ausschluss
+Artikel 24
+
+Ausschluss
+
 1 Die Rektorin oder der Rektor einer Teilschule kann Studierende, bei denen
+
 sich während der Ausbildung herausstellt, dass die persönliche Eignung für
 die Berufsausübung fehlt, von der Ausbildung ausschliessen.
 2 Der Ausschluss ist mündlich zu eröffnen und zu begründen und im Sinn eines Entscheids schriftlich zu bestätigen.
@@ -288,24 +296,24 @@ Bei Unredlichkeiten, insbesondere bei Gebrauch unerlaubter Hilfsmittel bei
 Qualifikationsschritten, Zwischenprüfungen und Diplomprüfungen sowie bei
 Diplomarbeiten können Qualifikationsschritte, Prüfungen und Arbeiten ganz
 oder teilweise für «nicht bestanden» erklärt werden.
-Artikel 26 Verhinderung
+Artikel 26
+
+Verhinderung
+
 1 Wer die Eignungsabklärung, die Zwischenprüfung, die Diplomarbeit oder
+
 die Diplomprüfung aus wichtigen Gründen nicht antreten oder vollenden
 kann, hat die Prüfungskommission umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen.
 2 Wer eine andere Prüfung, einen Qualifikationsschritt oder ein Praktikum
-aus wichtigen Gründen nicht antreten oder vollenden kann, hat die verantwortliche Dozentin oder den verantwortlichen Dozenten des Moduls umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen.
-Artikel 27
-
-Rechtsmittel
-
-1 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach
-
-den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli
-7
+aus wichtigen Gründen nicht antreten oder vollenden kann, hat die verant7
 
 10. 2921
-(Mai 2004)
+(Mai 2006)
 
+wortliche Dozentin oder den verantwortlichen Dozenten des Moduls umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen.
+Artikel 27 Rechtsmittel
+1 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach
+den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli
 1972 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich
 und begründet Verwaltungsbeschwerde geführt werden.
 2 Die Beschwerdefrist beträgt 20 Tage.
