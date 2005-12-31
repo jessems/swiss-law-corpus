@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/688"
 title: "Verordnung vom 27. Oktober 2004 über Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen (Tabakverordnung, TabV)"
 short: "TabV"
 lang: "de"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20041101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20041101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Tabakersatzstoffen
 817.06
 
 (Tabakverordnung, TabV)
-vom 27. Oktober 2004 (Stand am 9. November 2004)
+vom 27. Oktober 2004 (Stand am 13. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 Absatz 2 und 37 des Lebensmittelgesetzes
@@ -25,11 +25,13 @@ vom 9. Oktober 19921,
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+Art. 12
 
 Gegenstand
 
-Diese Verordnung regelt für Tabakerzeugnisse und für Raucherwaren mit Tabakersatzstoffen:
+1 Diese Verordnung regelt für Tabakerzeugnisse und für Raucherwaren mit Tabak-
+
+ersatzstoffen:
 a.
 
 die Herstellung;
@@ -42,6 +44,12 @@ c.
 
 die Werbung und die Abgabe.
 
+2 Die
+
+Kapitel 5–7 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
+23. November 20053 (LGV) und die darauf gestützten Verordnungen des EDI sind
+auf Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen sinngemäss
+anwendbar.
 Art. 2
 
 Begriffe
@@ -61,11 +69,14 @@ c.
 rekonstituierter Tabak (homogenisierter Tabak): Folien, folienartige Gebilde
 oder Flocken, die aus fein gemahlenem und wieder gebundenem Rohtabak
 oder aus ebenso behandelten, sauberen Fabrikationsabfällen hergestellt sind;
-in ihnen sind die einzelnen Pflanzenteile makroskopisch nicht mehr erkennbar; rekonstituierter Tabak muss, bezogen auf die Trockensubstanz, mindestens 70 Massenprozent Rohtabak enthalten;
 
 AS 2004 4533
 1
 SR 817.0
+2
+Fassung gemäss Anhang 2 Ziff. II 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 817.02).
+3
+SR 817.02
 
 1
 
@@ -73,6 +84,7 @@ SR 817.0
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
+in ihnen sind die einzelnen Pflanzenteile makroskopisch nicht mehr erkennbar; rekonstituierter Tabak muss, bezogen auf die Trockensubstanz, mindestens 70 Massenprozent Rohtabak enthalten;
 d.
 
 Tabakerzeugnis: Erzeugnis, das ganz oder teilweise aus Tabak besteht und
@@ -146,16 +158,15 @@ der Vorschriften übernehmen muss.
 5 Das BAG setzt mit der Bewilligung die Sachbezeichnung und die für das Erzeug-
 
 nis geeigneten Warnhinweise fest.
-6 Die Bewilligung ist auf höchstens 10 Jahre zu befristen. Sie erlischt, wenn nicht
-
-vor Ablauf der Bewilligungsfrist ein Gesuch um Erneuerung eingereicht wird.
-
 2
 
 Tabakverordnung
 
 817.06
 
+6 Die Bewilligung ist auf höchstens 10 Jahre zu befristen. Sie erlischt, wenn nicht
+
+vor Ablauf der Bewilligungsfrist ein Gesuch um Erneuerung eingereicht wird.
 7 Das BAG kann die Bewilligung widerrufen, namentlich wenn auf Grund neuer
 
 wissenschaftlicher Erkenntnisse die Voraussetzungen nach Artikel 3 Absatz 2 nicht
@@ -185,20 +196,34 @@ Stoffe zur Herstellung von Tabakerzeugnissen
 Rohtabak nur die folgenden Stoffe enthalten, und zwar bis zu den angegebenen
 Massenanteilen (bezogen auf die Trockensubstanz des Endproduktes, ohne allfällige
 Umhüllungen aus tabakfremden Materialien):
-
-2
-
 a.
+
+4
+5
+6
+7
 
 Geschmackgebende Zutaten: gesamthaft bis zu 15 Massenprozent, in
 Schnitt- und Rollentabak bis zu 20 Massenprozent; als geschmackgebende
 Zutaten gelten:
-1. Aromen nach Anhang 6 Ziffer 24 der Zusatzstoffverordnung vom
-27. März 20022 (ZuV),
+1. Aromen nach Anhang 3 Ziffer 24 der Verordnung des EDI vom
+23. November 20054 über die Kennzeichnung und Anpreisung von
+Lebensmitteln (LKV),5
 2. Folia liatris; der Gesamtgehalt an Cumarin darf 0,1 Massenprozent
 nicht übersteigen,
 3. Zuckerarten, Honig und Gewürze sowie andere unschädliche Pflanzenbestandteile und deren Extrakte,
-4. Süssungsmittel nach Anhang 1 Abschnitt c Ziffer 1 ZuV (nicht kalorigene Süssungsmittel);
+4. Süssungsmittel nach Anhang 1 Abschnitt c Ziffer 1 der Zusatzstoffverordnung vom 23. November 20056 (ZuV) mit Ausnahme von E955
+Sucralose und E962 Aspartam-Acesulfamsalz;7
+SR 817.022.21
+Fassung gemäss Anhang 2 Ziff. II 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 817.02).
+SR 817.022.31
+Fassung gemäss Anhang 2 Ziff. II 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 817.02).
+
+3
+
+817.06
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 b.
 
@@ -211,17 +236,10 @@ c.
 Weissbrand- und Flottbrandmittel: zulässig sind Aluminiumhydroxid,
 Aluminiumoxid, Aluminiumsilikate, Aluminiumsulfat, Alaun, Kieselsäure,
 Talkum, Magnesiumoxid, Titandioxid, Kohlen-, Essig-, Apfel-, Zitronen-,
-Wein-, Milch- und Ameisensäure und deren Natrium-, Kalium-, CalciumSR 817.021.22
-
-3
-
-817.06
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
-und Magnesiumsalze sowie Ammonium-, Natrium-, Kalium-, Calcium- und
+Wein-, Milch- und Ameisensäure und deren Natrium-, Kalium-, Calciumund Magnesiumsalze sowie Ammonium-, Natrium-, Kalium-, Calcium- und
 Magnesiumphosphate, Ammoniumchlorid und Ammoniumsulfat; zusätzlich
 Kaliumnitrat für Zigarren und Schnitttabak;
+
 d.
 
 Konservierungsmittel, wobei bei einer kombinierten Anwendung die Summe
@@ -251,7 +269,14 @@ werden nicht mitgerechnet.
 
 BAG kann auf begründetes Gesuch hin weitere Stoffe zulassen. Die
 Bewilligung ist zu befristen und im Schweizerischen Handelsamtsblatt zu publizieren.
+
+4
+
+Tabakverordnung
+
 Art. 7
+
+817.06
 
 Mattierung von Zigarren
 
@@ -260,21 +285,11 @@ Mattierung von Zigarren
 zur Egalisierung und Betonung der Farbrichtung sind gestattet mit Tabakstaub und
 mit geringen Mengen Blauholzextrakt, Gelbholzextrakt, Kreuzbeerenextrakt,
 Lakritzensaft, Natriumhumat und Nussschalenextrakt.
-2 Zur Mattierung können zudem die nach Anhang 1 Abschnitt a ZuV3 für Lebens-
+2 Zur Mattierung können zudem die nach Anhang 1 Abschnitt a der Zusatzstoffver-
 
-mittel zugelassenen Farbstoffe verwendet werden.
-
-3
-
-4
-
-SR 817.021.22
-
-Tabakverordnung
-
+ordnung vom 27. März 20028 (ZuV) für Lebensmittel zugelassenen Farbstoffe
+verwendet werden.
 Art. 8
-
-817.06
 
 Teer-, Nikotin- und Kohlenmonoxid-Höchstgehalt von Zigaretten
 
@@ -302,7 +317,7 @@ Teer-, Nikotin- und Kohlenmonoxidgehalt der Zigaretten muss von einer
 Prüfstelle gemessen werden, welche für den Fachbereich:
 a.
 
-in der Schweiz nach den Bestimmungen der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19964 akkreditiert ist;
+in der Schweiz nach den Bestimmungen der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19969 akkreditiert ist;
 
 b.
 
@@ -333,6 +348,19 @@ durchgeführt werden.
 4 Das BAG veröffentlicht im Bundesblatt und im Lebensmittelbuch ein Verzeichnis
 
 der technischen Normen, welche geeignet sind, die Anforderungen an das Messverfahren zu konkretisieren, mit Titel sowie Fundstelle oder Bezugsquelle.
+8
+9
+
+[AS 2002 1201, 2004 1843 3039, 2005 1065. AS 2005 ... Art. 7]. Siehe heute die
+Zusatzstoffverordnung vom 23 Nov. 2005 (SR 817.022.31).
+SR 946.512
+
+5
+
+817.06
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 Art. 10
 
 Meldepflicht
@@ -342,20 +370,10 @@ Meldepflicht
 über seine in der Schweiz abgegebenen Tabakerzeugnisse zustellen:
 a.
 
-4
-
 Liste 1 der markenspezifisch dem Rohtabak hinzugefügten Stoffe: Die Liste
 ist nach Erzeugnisart, Marke und eingesetzter Menge (absteigend) geordnet
 und enthält die Stoffe mit einem Anteil von über 0,1 Prozent des verwendeten Rohtabaks; Stoffe mit einem kleineren Anteil dürfen in einer einzigen
 Kategorie (z. B. Aromen) zusammengefasst werden;
-
-SR 946.512
-
-5
-
-817.06
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 b.
 
@@ -394,21 +412,25 @@ Kennzeichnungspflicht
 
 Packungen von Tabakerzeugnissen müssen bei der Abgabe an Konsumentinnen und
 Konsumenten folgende Angaben aufweisen:
-
-5
-6
-
-6
-
-a.
-
-die Sachbezeichnung nach den Artikeln 20 und 22 Absatz 1 Buchstabe a der
-Lebensmittelverordnung vom 1. März 19955;
-
+a.10 die Sachbezeichnung nach Artikel 2 Absatz 1 Buchstabe a der LKV11;
 b.
 
-die Firmenbezeichnung nach Artikel 16 Absatz 1 Buchstabe b des Bundesgesetzes vom 21. März 19696 über die Tabakbesteuerung oder die von der
+10
+11
+12
+
+6
+
+die Firmenbezeichnung nach Artikel 16 Absatz 1 Buchstabe b des Bundesgesetzes vom 21. März 196912 über die Tabakbesteuerung oder die von der
 Oberzolldirektion zugeteilte Reversnummer;
+
+Fassung gemäss Anhang 2 Ziff. II 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 817.02).
+SR 817.022.21
+SR 641.31
+
+Tabakverordnung
+
+817.06
 
 c.
 
@@ -427,14 +449,7 @@ f.
 
 die allgemeinen und die ergänzenden Warnhinweise.
 
-SR 817.02
-SR 641.31
-
-Tabakverordnung
-
 Art. 12
-
-817.06
 
 Warnhinweise
 
@@ -487,8 +502,7 @@ g.
 
 h.
 
-«Wer das Rauchen aufgibt, verringert das Risiko tödlicher Herz- und
-Lungenerkrankungen.»;
+«Wer das Rauchen aufgibt, verringert das Risiko tödlicher Herz- und Lungenerkrankungen.»;
 
 i.
 
@@ -519,6 +533,12 @@ den Packungen erscheinen.
 
 dungen kombiniert werden, welche die gesundheitlichen Folgen des Rauchens
 darstellen und erklären. Das Eidgenössische Departement des Innern (EDI) legt in
+7
+
+817.06
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 einer Verordnung die Abbildungen und ihre Kombination mit den ergänzenden
 Warnhinweisen fest. Es kann bestimmen, dass zusätzliche visuelle Hinweise zur
 Tabakprävention (z. B. Logos, Telefonnummer, Internetseite) angebracht werden
@@ -527,13 +547,7 @@ müssen.
 
 folgenden Warnhinweis tragen: «Dieses Tabakerzeugnis kann Ihre Gesundheit
 schädigen und macht abhängig.».
-
-7
-
-817.06
 Art. 13
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 Ort, Form und Sprache der Angaben
 
@@ -591,6 +605,10 @@ gehalt und der Wortlaut der Warnhinweise müssen wie folgt angebracht werden:
 
 8
 
+Tabakverordnung
+
+817.06
+
 a.
 
 in Helvetica, fett, schwarz auf weissem Hintergrund und in Kleinbuchstaben,
@@ -609,10 +627,6 @@ d.
 
 umrandet mit einem schwarzen Rahmen von mindestens 3 mm und höchstens 4 mm Breite, der in keiner Weise die Lesbarkeit des Warnhinweises
 oder sonstiger Angaben beeinträchtigt.
-
-Tabakverordnung
-
-817.06
 
 2 Das EDI kann für die Kombinationen der ergänzenden Warnhinweise mit Abbil-
 
@@ -669,32 +683,29 @@ f.
 
 durch unentgeltliche Abgabe von Tabakerzeugnissen und Raucherwaren mit
 Tabakersatzstoffen an Jugendliche;
+9
 
+817.06
 g.
-
-an Kultur-, Sport- oder anderen Veranstaltungen, die hauptsächlich von
-Jugendlichen besucht werden.
 
 Art. 19
 
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+an Kultur-, Sport- oder anderen Veranstaltungen, die hauptsächlich von
+Jugendlichen besucht werden.
 Abgabe von Zigaretten
 
 Zigaretten müssen vorverpackt sein und dürfen nur in Packungen von mindestens
 20 Stück an Konsumentinnen und Konsumenten abgegeben werden.
-
-9
-
-817.06
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 6. Abschnitt: Schlussbestimmungen
 Art. 20
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Tabakverordnung vom 1. März 19957 wird aufgehoben.
-2 Die Verordnung vom 1. März 19958 über die Gebühren für die Lebensmittel-
+1 Die Tabakverordnung vom 1. März 199513 wird aufgehoben.
+2 Die Verordnung vom 1. März 199514 über die Gebühren für die Lebensmittel-
 
 kontrolle wird wie folgt geändert:
 Anhang Bst. B Ziff. 4
@@ -728,10 +739,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2004 in Kraft.
 
-7
-8
+13
+14
 
 10
 
 [AS 1995 1659, 1998 148]
-SR 817.51. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 1995 1759, 2002 679 Ziff. I und II, 2004 1115. AS 2005 5451 Anhang 2 Ziff. I 8]
