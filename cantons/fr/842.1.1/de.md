@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/19415/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/19417/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4504"
 format: "pdf"
 ---
@@ -89,10 +89,6 @@ zur Prämienverbilligung abgeschlossen sind und ein Verlustschein auf
 Kosten des Versicherers vorgelegt wurde.
 2 Bestreitet die Gemeinde den Anspruch des Versicherers, so fällt sie einen
 Entscheid.
-Art. 8
-c) Verjährung
-Die Verpflichtung der Gemeinde erlischt, wenn der Versicherer die
-Verfahren zur Einziehung der Prämien und zur Prämienverbilligung nicht
 
 2
 
@@ -100,9 +96,33 @@ Krankenversicherung – G
 
 842.1.1
 
+Art. 7a
+c) Verpflichtung des Sozialdienstes
+1 Für Versicherte, die Sozialhilfe beziehen, erfolgt die Zahlung der
+Prämien,
+Kostenbeteiligungen,
+Franchisen,
+Verzugszinsen
+und
+Betreibungskosten im Rahmen der Sozialhilfegesetzgebung.
+2 Artikel 7 Abs. 2 und 3 und Artikel 8 dieses Gesetzes gelten sinngemäss.
+Art. 8
+d) Verjährung
+Die Verpflichtung der Gemeinde erlischt, wenn der Versicherer die
+Verfahren zur Einziehung der Prämien und zur Prämienverbilligung nicht
 innert vier Monaten seit Fälligkeit der Prämien oder Kostenbeteiligungen
 eingeleitet oder wenn er den Verlustschein nicht innert einem Jahr seit
 dessen Ausstellung vorgelegt hat.
+Art. 8a
+
+e) Verwendung der Beiträge
+zur Prämienverbilligung (Art. 66 KVG)
+1 In den nach dem Bundesrecht zulässigen Grenzen werden die für
+Versicherte bezahlten uneinbringlichen Ausstände aus den Beiträgen zur
+Prämienverbilligung nach Artikel 66 KVG finanziert. Die Gemeinde kann
+die Vergütung dieser Beträge bei der kantonalen AHV-Ausgleichskasse
+beantragen.
+2 Die Direktion regelt das Vergütungsverfahren mit Verordnung.
 Art. 9
 Regelung der Streitfälle durch Vereinbarung
 Eine Gemeinde oder eine Organisation von Gemeinden einerseits und ein
@@ -119,7 +139,15 @@ bescheidenen Verhältnissen Prämienverbilligungen.
 2 Der jährliche Betrag der Prämienverbilligungen wird in den Voranschlag
 des Staates eingetragen. Er besteht aus dem Beitrag des Bundes (Art. 66
 KVG) und dem ergänzenden Beitrag des Kantons.
+
+3
+
+Krankenversicherung – G
+
+842.1.1
+
 3 Die Gemeinden erstatten dem Staat 55 % des Kantonsbeitrags und der
+
 Verwaltungskosten, die der kantonalen AHV-Ausgleichskasse entstehen.
 Der Anteil der Gemeinden wird zur einen Hälfte im Verhältnis ihrer
 zivilrechtlichen Bevölkerung und zur anderen Hälfte in umgekehrtem
@@ -139,12 +167,6 @@ Vertreters unterbreitet.
 Ordensgemeinschaft usw.), werden das Einkommen und das Vermögen
 jedes Mitglieds der Gemeinschaft und gegebenenfalls das Einkommen und
 das Vermögen der Gemeinschaft berücksichtigt.
-3
-
-Krankenversicherung – G
-
-842.1.1
-
 Art. 12
 b) Anspruchsberechtigte
 Als Versicherte in wirtschaftlich bescheidenen Verhältnissen gelten
@@ -164,6 +186,12 @@ berücksichtigt werden.
 3 Die Personen, die in den Genuss einer Prämienverbilligung kommen,
 müssen eine erhebliche Veränderung ihrer Einkommensgrundlage
 unverzüglich der AHV-Kasse melden.
+4
+
+Krankenversicherung – G
+
+842.1.1
+
 Art. 15
 c) Höhe der Prämienverbilligung
 1 Die Prämienverbilligung wird in Prozenten einer von den Versicherern im
@@ -182,16 +210,12 @@ Staatsrat kann eine andere Zahlungsart vorsehen.
 2 Führt die Anwendung der Steuerkriterien zu offensichtlich ungerechten
 oder stossenden Ergebnissen, so kann die AHV-Kasse, nach Anhören der
 Gemeinde, in Abweichung von den Steuerkriterien entscheiden.
-
-4
-
-Krankenversicherung – G
-
-842.1.1
-
 Art. 17
+
 Beginn und Ende der Anspruchsberechtigung
+
 1 Der Anspruch auf die Prämienverbilligung besteht ab dem ersten Tag des
+
 Monats, in dem die Voraussetzungen für die Prämienverbilligung zum
 ersten Mal erfüllt werden, frühestens jedoch ab dem ersten Tag des Jahres,
 in dem das Gesuch beim Gemeinderat eingereicht wird. Er erlischt am
@@ -209,6 +233,13 @@ Verwaltungskosten
 Die mit der Prämienverbilligung verbundenen Verwaltungskosten werden
 vom Staatsrat festgesetzt und in den Voranschlag der Direktion
 eingetragen.
+
+5
+
+Krankenversicherung – G
+
+842.1.1
+
 Art. 19
 Überprüfung
 Der Anspruch auf Prämienverbilligung wird in jeder Steuerperiode
@@ -229,12 +260,6 @@ Steuerverwaltung die zur Berechnung des massgeblichen Einkommens
 erforderlichen Daten über die Einkommens- und Vermögensverhältnisse
 der Gesuchsteller einholen. Dabei müssen die Vorschriften aus der
 Gesetzgebung über den Datenschutz eingehalten werden.
-5
-
-Krankenversicherung – G
-
-842.1.1
-
 3. KAPITEL
 Rechtsmittel
 Art. 22
@@ -255,6 +280,12 @@ Entscheide
 a) der AHV-Kasse
 1 Wer von einem Entscheid der AHV-Kasse betroffen ist, kann dagegen
 innert dreissig Tagen nach Mitteilung Einsprache erheben. Die Einsprache
+6
+
+Krankenversicherung – G
+
+842.1.1
+
 muss schriftlich erfolgen und eine kurze Begründung und die Begehren des
 Einsprechers enthalten.
 2
@@ -284,13 +315,6 @@ Zusammensetzung
 
 a) dem Präsidenten, den das Verwaltungsgericht bei jeder Erneuerung der
 Gerichtsbehörden aus seiner Mitte bezeichnet;
-
-6
-
-Krankenversicherung – G
-
-842.1.1
-
 b) zwei Schiedsrichtern, von denen der eine die Versicherer, der andere
 die Leistungserbringer vertritt und die von Fall zu Fall von den
 Parteien bezeichnet werden;
@@ -310,6 +334,12 @@ Verfahren
 angerufen.
 2 Das Verfahren richtet sich, unter Vorbehalt der nachfolgenden
 Bestimmungen, nach dem Gesetz über die Verwaltungsrechtspflege.
+7
+
+Krankenversicherung – G
+
+842.1.1
+
 Art. 29
 a) Schlichtungsbegehren
 1 Das Begehren samt den nötigen Schriftstücken ist in zwei Exemplaren bei
@@ -324,13 +354,6 @@ worden ist.
 4 Der Präsident stellt der Gegenpartei sofort ein Exemplar des Begehrens
 zu und setzt ihr eine kurze Frist zur Einreichung der Antwort und der
 Schriftstücke, auf die sie sich stützen will.
-
-7
-
-Krankenversicherung – G
-
-842.1.1
-
 Art. 30
 b) Bezeichnung des Schiedsrichters
 1 Sobald der Austausch der Schriften abgeschlossen ist, fordert der
@@ -354,6 +377,13 @@ Art. 32
 d) Schlichtung
 Wurde kein Schlichtungsversuch unternommen, so lädt der Präsident beide
 Parteien zu einem Schlichtungsversuch vor.
+
+8
+
+Krankenversicherung – G
+
+842.1.1
+
 Art. 33
 e) Verhandlung
 1 Ist der Schlichtungsversuch gescheitert, so instruiert das Schiedsgericht
@@ -369,13 +399,6 @@ Art. 35
 g) Säumnis
 Bleibt eine Partei oder bleiben beide Parteien aus, so instruiert das
 Schiedsgericht das Begehren.
-
-8
-
-Krankenversicherung – G
-
-842.1.1
-
 Art. 36
 h) Wiedereinsetzung
 Ein Wiedereinsetzungsbegehren ist nicht zulässig.
@@ -400,3 +423,9 @@ Datum des Inkrafttretens fest. 1)
 1) Datum des Inkrafttretens: 1. Januar 1997 (StRB 19.3.1996).
 
 9
+
+Krankenversicherung – G
+
+842.1.1
+
+10

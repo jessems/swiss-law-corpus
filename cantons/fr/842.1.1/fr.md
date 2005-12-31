@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/19415/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/19417/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4504"
 format: "pdf"
 ---
@@ -85,11 +85,11 @@ réduction de primes ont été menées à terme et sur présentation, aux frais 
 l’assureur, d’un acte de défaut de biens.
 2 Si la commune conteste le bien-fondé de la prétention de l’assureur, elle
 rend une décision.
-Art. 8
-c) Prescription
-L’obligation de la commune est prescrite si l’assureur n’a pas introduit les
-procédures d’encaissement et de réduction de primes dans les quatre mois
-à compter de l’échéance des primes ou des participations et s’il n’a pas
+Art. 7a
+c) Obligation du service social
+1 Pour les assurés au bénéfice de l’aide sociale, le paiement des primes, des
+participations aux coûts, franchises, intérêts moratoires et frais de
+poursuite est assumé conformément à la législation sur l’aide sociale.
 
 2
 
@@ -97,8 +97,25 @@ Assurance-maladie – L
 
 842.1.1
 
+2 L’article 7 al. 2 et 3 et l’article 8 de la présente loi s’appliquent par
+
+analogie.
+Art. 8
+d) Prescription
+L’obligation de la commune est prescrite si l’assureur n’a pas introduit les
+procédures d’encaissement et de réduction de primes dans les quatre mois
+à compter de l’échéance des primes ou des participations et s’il n’a pas
 produit l’acte de défaut de biens dans l’année qui suit la date de son
 établissement.
+Art. 8a
+e) Utilisation des subsides (art. 66 LAMal)
+1 Dans les limites autorisées par le droit fédéral, les créances
+irrécouvrables payées en faveur des assurés sont imputées sur les subsides
+au sens de l’article 66 LAMal. La commune peut demander le
+remboursement de ces montants auprès de la Caisse cantonale de
+compensation AVS.
+2 La Direction règle, par voie d’ordonnance, la procédure de
+remboursement.
 Art. 9
 Règlement conventionnel du contentieux
 Une commune ou une organisation de communes, d’une part, et un
@@ -119,6 +136,12 @@ complément cantonal.
 frais de gestion occasionnés à la Caisse de compensation AVS (ci-après :
 la Caisse AVS). La part des communes est calculée, pour la moitié, au
 prorata de leur population dite légale et, pour l’autre moitié, en proportion
+3
+
+Assurance-maladie – L
+
+842.1.1
+
 inverse de leur classification, le coefficient étant fourni par la population
 dite légale.
 Art. 11
@@ -133,13 +156,6 @@ la demande est présentée au nom des parents ou du représentant légal.
 3 Pour les personnes vivant en communauté (domestiques, religieuses,
 etc.), il est tenu compte des revenus et de la fortune de chacun de ses
 membres et, le cas échéant, des revenus et de la fortune de la communauté.
-
-3
-
-Assurance-maladie – L
-
-842.1.1
-
 Art. 12
 b) Ayants droit
 Sont considérés comme assurés de condition économiquement modeste les
@@ -150,8 +166,11 @@ c) Exception
 N’ont pas droit à une réduction des primes les personnes dont le revenu
 brut ou les actifs bruts excèdent les montants fixés par le Conseil d’Etat.
 Art. 14
+
 d) Calcul des revenus
+
 1 Le calcul du revenu déterminant, du revenu brut et des actifs bruts est
+
 effectué sur la base des critères ressortant de la taxation de la dernière
 période fiscale ou du revenu soumis à l’impôt à la source.
 2 Le Conseil d’Etat fixe les éléments de revenu et de fortune qui sont pris
@@ -165,11 +184,18 @@ La réduction est calculée en pour-cent d’une moyenne des primes
 retenues par les assureurs et selon un échelonnement fixé par le Conseil
 d’Etat. La réduction ne peut pas dépasser 100 % de la prime nette due par
 l’assuré pour l’assurance de base.
-2 Les bénéficiaires de prestations complémentaires à l’AVS et à l’AI ont
-droit à une réduction correspondant à la totalité de la prime nette due pour
-l’assurance de base.
 1
 
+4
+
+Assurance-maladie – L
+
+842.1.1
+
+2 Les bénéficiaires de prestations complémentaires à l’AVS et à l’AI ont
+
+droit à une réduction correspondant à la totalité de la prime nette due pour
+l’assurance de base.
 Art. 16
 
 Décision et paiement
@@ -182,16 +208,12 @@ mode de paiement.
 2 Si l’application des critères fiscaux conduit à des résultats manifestement
 inéquitables ou choquants, la Caisse AVS peut statuer en dérogeant aux
 critères fiscaux après avoir consulté la commune.
-
-4
-
-Assurance-maladie – L
-
-842.1.1
-
 Art. 17
+
 Début et fin du droit
+
 1 Le droit à la réduction naît le premier jour du mois au cours duquel les
+
 conditions d’octroi sont remplies pour la première fois, mais au plus tôt le
 premier jour de l’année du dépôt de la demande auprès du conseil
 communal. Il s’éteint le dernier jour du mois au cours duquel les
@@ -216,6 +238,12 @@ Lorsque la réduction a été accordée sans droit, le montant correspondant à
 celle-ci doit être restitué par le bénéficiaire ou ses héritiers, sous réserve
 d’un remise. La prescription est de cinq ans à compter de la date du
 versement.
+5
+
+Assurance-maladie – L
+
+842.1.1
+
 Art. 21
 Renseignements
 1 Les communes et les services de l’administration cantonale fournissent
@@ -224,13 +252,6 @@ gratuitement les informations nécessaires.
 Service cantonal des contributions relatives aux conditions de revenu et de
 fortune nécessaires au calcul du revenu déterminant des requérants, dans le
 respect des règles découlant de la protection des données.
-
-5
-
-Assurance-maladie – L
-
-842.1.1
-
 CHAPITRE 3
 Voies de droit
 Art. 22
@@ -258,6 +279,13 @@ b) des communes
 1 Les décisions des communes visées à l’article 7 de la présente loi sont
 sujettes à recours au préfet.
 2 Les communes ont qualité pour recourir contre la décision du préfet.
+
+6
+
+Assurance-maladie – L
+
+842.1.1
+
 CHAPITRE 4
 Tribunal arbitral cantonal
 Art. 26
@@ -267,13 +295,6 @@ a) du président désigné en son sein par le Tribunal administratif à chaque
 renouvellement des autorités judiciaires ;
 b) de deux arbitres représentant l’un les assureurs et l’autre les
 fournisseurs de soins désignés de cas en cas par les parties ;
-
-6
-
-Assurance-maladie – L
-
-842.1.1
-
 c) du greffier désigné par son président.
 2 Le président a pour suppléants les autres membres du Tribunal
 administratif.
@@ -299,11 +320,18 @@ b) un bref exposé des faits ;
 c) l’indication des moyens de preuve.
 3 Le demandeur indique en outre si une conciliation préalable a été tentée
 par un organisme de conciliation prévu par une convention.
-4 Le président communique immédiatement un exemplaire de la demande à
-la partie adverse et lui fixe un délai pour répondre et déposer les pièces
-dont elle entend se prévaloir.
 1 La
 
+7
+
+Assurance-maladie – L
+
+842.1.1
+
+4 Le président communique immédiatement un exemplaire de la demande à
+
+la partie adverse et lui fixe un délai pour répondre et déposer les pièces
+dont elle entend se prévaloir.
 Art. 30
 
 b) Désignation des arbitres
@@ -312,12 +340,6 @@ b) Désignation des arbitres
 
 à désigner leurs arbitres dans un délai péremptoire.
 2 Si l’une des parties ne s’exécute pas, le président désigne l’arbitre.
-
-7
-
-Assurance-maladie – L
-
-842.1.1
 
 Art. 31
 c) Organisme de conciliation conventionnel
@@ -352,13 +374,6 @@ jours avec l’indication du délai et de la voie de recours.
 Art. 35
 g) Défaut
 Lorsqu’une ou les deux parties font défaut, le tribunal instruit la cause.
-Art. 36
-h) Relief
-Une demande de relief d’un jugement arbitral n’est pas recevable.
-Art. 37
-Indemnités
-Les membres du tribunal arbitral sont indemnisés conformément à l’arrêté
-fixant les indemnités des membres des autorités judiciaires.
 
 8
 
@@ -366,6 +381,13 @@ Assurance-maladie – L
 
 842.1.1
 
+Art. 36
+h) Relief
+Une demande de relief d’un jugement arbitral n’est pas recevable.
+Art. 37
+Indemnités
+Les membres du tribunal arbitral sont indemnisés conformément à l’arrêté
+fixant les indemnités des membres des autorités judiciaires.
 CHAPITRE 5
 Dispositions finales
 Art. 38
