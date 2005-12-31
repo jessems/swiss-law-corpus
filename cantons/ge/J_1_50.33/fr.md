@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.33"
 title: "Convention collective de travail des métiers du bâtiment (second oeuvre) Genève 2004-2006"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/178195/fr"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/178196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31681"
 format: "pdf"
 ---
@@ -299,9 +299,13 @@ identique malgré la diminution d'horaire.
 - pour les métiers de décorateur d'intérieur et courtepointière : augmentation de 30 centimes par demi-heure de réduction par rapport à l'horaire 2003, pour autant que le salaire
 n'excède pas 30 F/h, au-delà, cette compensation est recommandée par la CPSO . Pour les travailleurs mensualisés, le salaire reste identique malgré la diminution d'horaire.
 Salaires 2005(2)
-Selon l'article 48, alinéa 6 de la convention collective de travail, les salaires réels sont augmentés dès le 1 er janvier 2005 de :
+Selon l'article 48, alinéa 6, de la convention collective de travail, les salaires réels sont augmentés dès le 1 er janvier 2005 de :
 30 centimes pour les salaires horaires et
-50 F pour les salaires mensuels
+50 F pour les salaires mensuels.
+Salaires 2006(3)
+Selon l'article 48, alinéa 6, de la convention collective de travail, les salaires réels sont augmentés dès le 1 er janvier 2006 de :
+35 centimes pour les salaires horaires et
+64 F pour les salaires mensuels.
 Art. 17
 
 Allocation spéciale
@@ -408,7 +412,6 @@ Nationale), Jeûne Genevois, Noël et 31 décembre.
 2. Pour tous les travailleurs payés à l'heure, la perte de salaire résultant de l'arrêt de travail pendant les jours fériés légaux, soit les 1 er janvier, Vendredi-Saint, Lundi de Pâques,
 Ascension, Lundi de Pentecôte, Jeûne Genevois, Noël et 31 décembre, est compensée par une indemnité correspondant au salaire horaire effectivement perdu. Il en est de même
 pour le 2 janvier. La perte de salaire résultant de l'arrêt de travail le 1 er août est également payée.
-
 3. Sauf pour le 1 er août, lorsqu'un jour férié coïncide avec un samedi ou un dimanche, les travailleurs et les employeurs font en sorte de remplacer ce jour férié par un autre jour de
 congé indemnisé.
 4. Sauf pour le 1 er janvier et le 1 er août, l'indemnité est due lorsque le travailleur travaille soit la veille, soit le lendemain du jour férié. Si le travailleur quitte son employeur la veille du
@@ -533,12 +536,12 @@ Art. Respect de l'horaire de travail
 1. Le travailleur observe strictement l'horaire de travail. Il se trouve à l'heure sur le lieu de travail indiqué par l'employeur afin d'accomplir sa journée complète de travail.
 2. Il ne peut pas s'absenter de son lieu de travail sans autorisation préalable de l'employeur ou de son représentant.
 3. Il n'a pas droit à son salaire pour la durée des absences ou des retards non justifiés.
+
 Art. Conscience professionnelle
 28
 1. Le travailleur exécute le travail qui lui est confié selon les règles du métier et conformément aux instructions de l'employeur ou de son représentant.
 2. Il est tenu de réparer par une indemnité ou de tout autre manière le dommage qu'il cause à l'employeur, intentionnellement ou par négligence, voire par imprudence (art. 321e
 CO).
-
 Art. Information et consultation des travailleurs dans les entreprises
 29
 1. L'employeur se conforme aux dispositions de la Loi fédérale du 17 décembre 1993 sur l'information et la consultation des travailleurs dans les entreprises.
@@ -636,7 +639,6 @@ trois mois, la perte de salaire subie est compensée comme suit :
 a) Ecole de recrues
 - 80 % de la perte nette de salaire s'il est marié ou célibataire avec obligation légale d'entretien ;
 - 50 % de la perte nette de salaire s'il est célibataire sans obligation légale d'entretien.
-
 b) Autres services
 - 100 % de la perte nette de salaire pendant quatre semaines de service ;
 - 80 % de la perte nette de salaire à partir de la cinquième semaine de service jusqu'à la 21ème semaine de service s'il est marié ou célibataire avec obligation légale
@@ -752,11 +754,11 @@ Une commission paritaire est instituée pour instruire les cas individuels d'app
 1. Composition
 Elle est composée d'un nombre égal de représentants patronaux et travailleurs, accompagnés des secrétaires des parties contractantes.
 2. Compétences et tâches
+
 La commission paritaire a les compétences et remplit les tâches suivantes :
 a) Elle garantit l'application uniforme de la présente convention.
 b) Elle rend une décision concernant les différends collectifs qui lui sont soumis (art. 43).
 c) Elle décide de l'interprétation de la présente convention à la demande de l'une des parties signataires.
-
 d) Elle exécute des contrôles dans les entreprises liées par la présente convention afin de veiller à son application et prononce des amendes conventionnelles et la mise à charge
 des frais de contrôle.
 Elle peut :
@@ -851,7 +853,7 @@ Intitulé
 
 J 1 50.33
 
-Convention collective de travail des métiers du bâtiment (second oeuvre) Genève 2004‑2006
+Convention collective de travail des métiers du bâtiment (second oeuvre) Genève 2004-2006
 
 Date d'adoption
 
@@ -863,12 +865,13 @@ Entrée en vigueur
 
 08.03.2004
 22.12.2004
+23.11.2005
 
 01.04.2004
 01.01.2005
+01.01.2006
 
 Modifications :
 1. n.t. : 16, 34
 2. n.t. : 16
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : 16
