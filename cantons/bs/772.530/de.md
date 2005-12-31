@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.530"
 title: "Verordnung betreffend Gastarife"
 lang: "de"
-version: "2005-10-01"
-source: "https://www.lexfind.ch/tolv/15465/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/15466/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3635"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Energiepreis
 1.2.2.
 
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem festen Grundpreis pro Zähler.
-Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . . 17,50 Rp./kWh
+Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . . 18,40 Rp./kWh
 Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 48.–/Jahr
 
 1.3.
@@ -56,7 +56,7 @@ Zusätzlich sind Akontozahlungen zu leisten.
 2)
 
 SG 772.300.
-§ 1: Ziff. 1.2.1 in der Fassung des RRB vom 27. 9. 2005 (wirksam seit 1. 10. 2005);
+§ 1: Ziff. 1.2.1 in der Fassung des RRB vom 20. 12. 2005 (wirksam seit 1. 1. 2006);
 1.2.2 in der Fassung des RRB vom 22. 4. 1997 (wirksam seit 1. 5. 1997, publiziert
 am 5. 7. 1997); Abschn. II des letztgenannten RRB enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und nach dem Zeitpunkt
 der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt. Ziff. 1.3.2
@@ -64,7 +64,7 @@ in der Fassung des RRB vom 13. 2. 1996 (wirksam seit 1. 1. 1996, publiziert am
 24. 2. 1996).
 
 1
-1. 10. 2005 71
+1. 1. 2006 72
 
 772.530
 
@@ -89,7 +89,7 @@ Dieser Tarif gilt für alle Benützer der Gasversorgung, die Geräte für die Ra
 Energiepreis
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem Grundpreis, der sich nach der
 Netzbelastung der angeschlossenen Apparate richtet.
-Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . 5,65 Rp./kWh
+Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . 6,55 Rp./kWh
 Grundpreis: . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 12.–/kW/Jahr
 im Minimum . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 144.–/Jahr
 
@@ -119,7 +119,7 @@ Der Vertrag unterliegt der Genehmigung durch das für die Industriellen Werke Ba
 3)
 
 § 2: Ziff. 2.1 in der Fassung des RRB vom 13. 8. 1991 (wirksam seit 1. 10. 1991);
-Ziff. 2.2 in der Fassung des RRB vom 13. 2. 1996 (wirksam seit 1. 1. 1996, publiziert am 24. 2. 1996); Ziff. 2.2.1. in der Fassung des RRB vom 27. 9. 2005 (wirksam seit 1. 10. 2005); Ziff. 2.3.1. und 2.3.2. in der Fassung des vorgenannten
+Ziff. 2.2 in der Fassung des RRB vom 13. 2. 1996 (wirksam seit 1. 1. 1996, publiziert am 24. 2. 1996); Ziff. 2.2.1. in der Fassung des RRB vom 20. 12. 2005 (wirksam seit 1. 1. 2006); Ziff. 2.3.1. und 2.3.2. in der Fassung des vorgenannten
 RRB vom 13. 2. 1996; Ziff. 2.3.3 aufgehoben durch denselben RRB vom 13. 2.
 1996. Abschn. II dieses letztgenannten RRB enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und nach dem Zeitpunkt
 der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt.
@@ -168,4 +168,4 @@ Mehrwertsteuer für Abrechnungsperioden, die früher begonnen haben, werden ermi
 einem Anteil vor dem 1. Januar 1995 und in einen Anteil nach dem 31. Dezember 1994 aufgeteilt wird.
 
 3
-1. 10. 2005 71
+1. 1. 2006 72
