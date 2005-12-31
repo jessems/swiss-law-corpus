@@ -4,8 +4,8 @@ sr: "172.220.111.310.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/46"
 title: "Verordnung des EFD vom 10. Dezember 2001 über Hypothekardarlehen aus Mitteln von PUBLICA (Hypothekardarlehensverordnung EFD)"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/46/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-46-20050701-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/46/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-46-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -43,7 +43,7 @@ bewohnt werden (Eigenbedarf) und in der Schweiz gelegen sein.
 
 hen werden, namentlich wenn die Darlehensnehmerin oder der Darlehensnehmer
 vorübergehend im Inland oder ins Ausland versetzt wird.
-Art. 3–54
+Art. 3-54
 
 AS 2002 218
 1
@@ -98,10 +98,10 @@ Höhe der Darlehen
 
 gekosten oder des Kaufpreises unter Ausschluss der Handänderungskosten gewährt
 werden. Liegt der Verkehrswert tiefer, so bildet dieser die Berechnungsgrundlage.
-2 Können die Anlagekosten nicht festgelegt werden, namentlich weil das Wohnei-
+2 Können die Anlagekosten nicht festgelegt werden, namentlich weil das Wohn-
 
-gentum geschenkt oder vererbt wurde, oder bestehen auf Grund der Erfahrungswerte
-Zweifel bezüglich der angegebenen Anlagekosten, so sind diese durch eine Verkehrswertschatzung nach den Vorgaben der EFV und auf Kosten der Darlehensnehmerinnen und Darlehensnehmer festzulegen.
+eigentum geschenkt oder vererbt wurde, oder bestehen auf Grund der Erfahrungswerte Zweifel bezüglich der angegebenen Anlagekosten, so sind diese durch eine
+Verkehrswertschatzung nach den Vorgaben der EFV und auf Kosten der Darlehensnehmerinnen und Darlehensnehmer festzulegen.
 3 Bei Bauten, deren Grösse oder Ausbau den Rahmen des Üblichen sprengt, werden
 
 nur Darlehen für die Finanzierung des normalen Standards gewährt.
@@ -170,8 +170,7 @@ II. Rang gewährt werden.
 
 die Zinsbelastung und die jährliche Amortisation der fremden Mittel
 25 Prozent des Bruttoeinkommens oder mehr beträgt (Art. 9 Abs. 2), oder bei einem
-Vorbezug aus der 2. Säule, kann die EFV die Verpfändung von Forderungen gegenüber Vorsorgeeinrichtungen und Lebensversicherungen oder andere zusätzliche
-Sicherheiten verlangen.
+Vorbezug aus der 2. Säule, kann die EFV die Verpfändung von Forderungen gegenüber Vorsorgeeinrichtungen und Lebensversicherungen oder andere zusätzliche Sicherheiten verlangen.
 
 Art. 12
 
@@ -181,7 +180,7 @@ Verzinsung
 2 Referenzzinssatz ist der untere Rand des Zinsbandes der Berner Kantonalbank für
 
 variable Hypotheken im I. Rang, erhöht um 0,25 Prozentpunkte.10
-
+3 Darlehen im I. Rang sind höchstens zum Referenzzinssatz zu verzinsen.11
 9
 10
 
@@ -195,14 +194,11 @@ Fassung gemäss Ziff. I der V des EFD vom 19. Mai 2004 (AS 2004 2615).
 
 Bundespersonal
 
-3 Beträgt der Referenzzinssatz weniger als 5,75 Prozent, so sind die Darlehen im
-
-I. Rang um 0,5 und diejenigen im II. Rang um 0,25 Prozentpunkte unter diesem Satz
-zu verzinsen. Beträgt der Referenzzinssatz 5,75 Prozent oder mehr, so sind die Darlehen im I. Rang um 0,75 und diejenigen im II. Rang um 0,5 Prozentpunkte unter
-diesem Satz zu verzinsen.
+3bis Darlehen im II. Rang sind zum Zinssatz der Darlehen im I. Rang, erhöht um
+0,25 Prozentpunkte, zu verzinsen.12
 4 Änderungen der Zinssätze erfolgen auf Monatsbeginn und werden von der EFV
 
-zwei Monate im Voraus schriftlich bekanntgegeben.11
+zwei Monate im Voraus schriftlich bekanntgegeben.13
 Art. 13
 
 Amortisation
@@ -244,9 +240,15 @@ digungsfrist von drei Monaten auf Ende eines Monats kündigen.
 die EFV auf begründetes Gesuch hin eine kürzere Kündigungsfrist festlegen.
 
 11
+12
+13
 
 4
 
+Fassung gemäss Ziff. I der V des EFD vom 18. Mai 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 2321).
+Eingefügt durch Ziff. I der V des EFD vom 18. Mai 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 2321).
 Fassung gemäss Ziff. I der V des EFD vom 19. Mai 2004 (AS 2004 2615).
 
 Hypothekardarlehensverordnung-EFD
@@ -278,7 +280,7 @@ wirksam wird.
 2 Wird das Darlehen bei Fälligkeit nicht zurückbezahlt, so gilt ab diesem Zeitpunkt
 
 für Darlehen im I. Rang der untere Rand des Zinsbandes der Berner Kantonalbank
-für variable Hypotheken im I. Rang, erhöht um 0,25 Prozentpunkte.12 Für Darlehen
+für variable Hypotheken im I. Rang, erhöht um 0,25 Prozentpunkte.14 Für Darlehen
 im II. Rang gilt der Zinssatz der Berner Kantonalbank für Hypotheken im II. Rang.
 Art. 18
 
@@ -295,14 +297,14 @@ zug über die erfolgte Auflösung des Arbeitsverhältnisses.
 
 Rückzahlung fällig. Wird das Darlehen bei Fälligkeit nicht zurückbezahlt, so gilt ab
 diesem Zeitpunkt für Darlehen im I. Rang der untere Rand des Zinsbandes der
-Berner Kantonalbank für variable Hypotheken im I. Rang, erhöht um 0,25 Prozentpunkte.13 Für Darlehen im II. Rang gilt der Zinssatz der Berner Kantonalbank für
+Berner Kantonalbank für variable Hypotheken im I. Rang, erhöht um 0,25 Prozentpunkte.15 Für Darlehen im II. Rang gilt der Zinssatz der Berner Kantonalbank für
 Hypotheken im II. Rang.
 4 Bei sozialen Härten kann die EFV auf begründetes Gesuch hin ausnahmsweise die
 
 Frist für die Rückzahlung des Darlehens verlängern.
 
-12
-13
+14
+15
 
 Fassung gemäss Ziff. I der V des EFD vom 19. Mai 2004 (AS 2004 2615).
 Fassung des zweiten Satzes gemäss Ziff. I der V des EFD vom 19. Mai 2004
@@ -318,8 +320,8 @@ Bundespersonal
 Tod einer Darlehensnehmerin oder eines Darlehensnehmers
 
 Stirbt eine Darlehensnehmerin oder ein Darlehensnehmer, so kann das Darlehensverhältnis auf Gesuch hin auf Hinterlassene übertragen werden, die das belehnte
-Eigentum bewohnen und Anspruch auf eine Hinterlassenenleistung von PUBLICA
-haben.14
+Eigentum bewohnen und Anspruch auf eine Hinterlassenenleistung von PUBLICA16
+haben.
 
 5. Abschnitt: Vollzug und Rechtspflege
 Art. 20
@@ -329,10 +331,10 @@ PUBLICA für die Gewährung von zinsvergünstigten Darlehen zur Verfügung
 gestellten Mittel und verwaltet sie im Rahmen dieser Vereinbarung.
 2 Sie ist zuständig für die Verwaltung der Darlehen. Sie erlässt im Einvernehmen mit
 
-PUBLICA die dazu erforderlichen Richtlinien und vollzieht diese Verordnung.15
+PUBLICA die dazu erforderlichen Richtlinien und vollzieht diese Verordnung.17
 2bis Sie kann mit der Verwaltung der Darlehen einen ausserhalb der Verwaltung
 
-stehenden Dritten beauftragen, bleibt jedoch bei Streitigkeiten aus dem Darlehensverhältnis zuständig zum Erlass von Verfügungen.16
+stehenden Dritten beauftragen, bleibt jedoch bei Streitigkeiten aus dem Darlehensverhältnis zuständig zum Erlass von Verfügungen.18
 3 Auf Verfügungen der EFV sind die allgemeinen Bestimmungen der Bundesrechts-
 
 pflege anwendbar.
@@ -343,19 +345,16 @@ Art. 21
 Darlehen nach der Verordnung über Hypothekardarlehen der
 Eidgenössischen Versicherungskasse
 
-1 Die gestützt auf die Verordnung vom 28. Juni 198917 über Hypothekardarlehen der
+1 Die gestützt auf die Verordnung vom 28. Juni 198919 über Hypothekardarlehen der
 
-Eidgenössischen
-Versicherungskasse
-(EVK-Hypothekardarlehensverordnung)
-gewährten Darlehen werden in der bestehenden Rangaufteilung übernommen und
+Eidgenössischen Versicherungskasse (EVK-Hypothekardarlehensverordnung) gewährten Darlehen werden in der bestehenden Rangaufteilung übernommen und
 unterstehen mit folgenden Ausnahmen den Bestimmungen dieser Verordnung:
 a.
 
-14
-15
 16
 17
+18
+19
 
 6
 
@@ -363,8 +362,8 @@ Während einer Frist von drei Jahren ab Inkrafttreten dieser Verordnung kann
 das Darlehen durch die Darlehensgeberin nur unter folgenden Voraussetzungen gekündigt werden:
 1. die Darlehensnehmerinnen und Darlehensnehmer sind ohne Anspruch
 auf Versicherungsleistungen (Alters-, Hinterlassenen- oder Invalidenleistungen) aus PUBLICA ausgeschieden,
-Neuer Ausdruck gemäss Ziff. I der V des EFD vom 19. Mai 2004 (AS 2004 2615).
-Diese Änd. ist im ganzen Erlass berücksichtigt.
+Neuer Ausdruck gemäss Ziff. I der V des EFD vom 19. Mai 2004 (AS 2004 2615). Diese
+Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V des EFD vom 18. Mai 2005, in Kraft seit 1. Juli 2005
 (AS 2005 2321).
 Eingefügt durch Ziff. I der V des EFD vom 18. Mai 2005, in Kraft seit 1. Juli 2005
@@ -394,24 +393,24 @@ oder
 4. die Darlehensnehmerinnen und Darlehensnehmer oder deren Hinterlassene haben die mit der Gewährung von Darlehen verbundenen Pflichten
 verletzt.
 
-2 ...18
+2 ...20
 3 Bestehende Darlehen an freiwillig versicherte Personen und Personal der ange-
 
 schlossenen Organisationen können noch während längstens drei Jahren ab Inkrafttreten nach den Bestimmungen dieser Verordnung weitergeführt werden, sofern sie
 nicht von den Arbeitgebern oder deren Pensionskassen übernommen werden. Mit
 dem Ablauf dieser Frist endet das Darlehensverhältnis ohne Kündigung. Für die
 Rückzahlung gelten die Bestimmungen von Artikel 18 Absätze 3 und 4 sinngemäss.
-Art. 2219
-Art. 2320
+Art. 2221
+Art. 2322
 
 Inkrafttreten und Geltungsdauer
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft und gilt bis zum 31. Dezember
 2006.
 
-18
-19
 20
+21
+22
 
 Aufgehoben durch Ziff. I der V des EFD vom 19. Mai 2004 (AS 2004 2615).
 Aufgehoben durch Ziff. I der V des EFD vom 19. Mai 2004 (AS 2004 2615).
