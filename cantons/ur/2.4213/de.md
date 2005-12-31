@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.4213"
 title: "PERSONALREGLEMENT"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/88862/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/88864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17969"
 format: "pdf"
 ---
@@ -77,8 +77,7 @@ g) den Hinweis auf das Personalrecht als Bestandteil des Arbeitsvertrages.
 den Lehrvertrag und des Bundesrechts über die Berufsbildung.
 Artikel 5
 Höheres Kader
-Zum höheren Kader gehören der Vorsteher oder die Vorsteherin der Kanzleidirektion, der Direktionssekretariate und der Ämter sowie der Stellvertreter
-oder die Stellvertreterin der Kanzleidirektion.
+Zum höheren Kader gehören der Vorsteher oder die Vorsteherin der Kanzleidirektion, der Direktionssekretariate und der Ämter sowie der Stellvertreter oder die Stellvertreterin der Kanzleidirektion.
 Artikel 6
 
 Entschädigung bei einer Kündigung
@@ -98,8 +97,7 @@ RB 2.4211
 2. 4213
 (Mai 2001)
 
-a) Der Ehegatte oder die Ehegattin, Blutsverwandte in auf- oder absteigender Linie, Adoptiveltern und Adoptivkinder, Stiefeltern und Stiefkinder sowie Personen, die mit der verstorbenen Person durch ein Pflegeverhältnis
-verbunden waren;
+a) Der Ehegatte oder die Ehegattin, Blutsverwandte in auf- oder absteigender Linie, Adoptiveltern und Adoptivkinder, Stiefeltern und Stiefkinder sowie Personen, die mit der verstorbenen Person durch ein Pflegeverhältnis verbunden waren;
 b) Konkubinatspartner, sofern das Zusammenleben mit der verstorbenen
 Person mindestens fünf Jahre gedauert hat, die Unterstützung durch die
 verstorbene Person regelmässig erfolgt ist, die verstorbene Person mehr
@@ -144,7 +142,8 @@ Die Erreichbarkeit der Amtsstelle für die Öffentlichkeit ist grundsätzlich vo
 Montag bis Freitag wie folgt sicherzustellen:
 a) von 08.00 Uhr bis 12.00 Uhr;
 b) von 13.30 Uhr bis 17.00 Uhr.
-Artikel 11 Öffnungszeiten
+Artikel 11
+Öffnungszeiten
 1 Amtsstellen mit regelmässigem unangemeldetem Publikumsverkehr sind
 von Montag bis Freitag von 08.30 Uhr bis 11.30 Uhr und von 14.00 Uhr bis
 17.00 Uhr, am Donnerstag zudem bis 18.00 Uhr offenzuhalten.
@@ -163,8 +162,8 @@ c) Jahresarbeitszeit.
 Bedürfnisse zu berücksichtigen. Es besteht kein Rechtsanspruch auf eine
 bestimmte Arbeitszeitform. Zuständig für die Bewilligung einer bestimmten
 Arbeitszeitform ist die Direktion.
-3 Die Blockzeiten sind grundsätzlich einzuhalten. Die Vorgesetzten können in
-begründeten Fällen Ausnahmen bewilligen.
+3 Die Blockzeiten sind grundsätzlich einzuhalten. Die Vorgesetzten können
+in begründeten Fällen Ausnahmen bewilligen.
 4 Die Angestellten erfassen ihre Arbeitszeit täglich. Die vorgesetzte Person
 kann die Zeiterfassung jederzeit einsehen.
 1
@@ -176,11 +175,11 @@ b) von 14.00 Uhr bis 16.30 Uhr.
 4
 
 2. 4213
-(Mai 2001)
+(Mai 2006)
 
 Artikel 14 Gleitzeiten
-1 Während der Gleitzeit können die Angestellten ihren Arbeitsbeginn, die
-Mittagspause und das Arbeitsende frei wählen, sofern die vorgesetzte Person keine Einschränkungen aus betrieblichen Gründen angeordnet hat.
+1 Während der Gleitzeit können die Angestellten ihren Arbeitsbeginn, die Mittagspause und das Arbeitsende frei wählen, sofern die vorgesetzte Person
+keine Einschränkungen aus betrieblichen Gründen angeordnet hat.
 2 Die Gleitzeit ist wie folgt festgelegt:
 a) von 06.00 Uhr bis 08.30 Uhr;
 b) von 11.30 Uhr bis 14.00 Uhr;
@@ -210,10 +209,9 @@ zum Austrittstag auszugleichen. Gelingt das aus beachtenswerten Gründen
 5
 
 2. 4213
-(Mai 2001)
+(Mai 2006)
 
 nicht, sind Zeitguthaben finanziell abzugelten, während Zeitschulden zu einer entsprechenden Lohnreduktion führen.
-
 3. Unterabschnitt: B a n d b r e i t e n m o d e l l
 Artikel 19
 1 Sofern es der Dienstbetrieb zulässt, können Vollzeitbeschäftigte mit Einwilligung der vorgesetzten Person die ihnen zusagende Variante des folgenden
@@ -296,32 +294,33 @@ Ferientage
 5 Ausgleichstage
 = 2.0 % Lohnreduktion
 1 Wochenarbeitsstunde = 2.4 % Lohnreduktion
-Angestellte, die nach einer Variante 2 bis 11 arbeiten möchten, haben das
+2 Angestellte, die nach einer Variante 2 bis 11 arbeiten möchten, haben das
 ihrer vorgesetzten Person zum Voraus schriftlich zu beantragen. Der Entscheid ist dem Amt für Personal schriftlich mitzuteilen. Eine vereinbarte Variante gilt in der Regel während eines Jahres; sie kann im gleichen Verfahren
 verlängert oder geändert werden.
-
-2
-
 2. Abschnitt: Überstundenarbeit
 Artikel 20 Grundsatz
-Als Überstundenarbeit gelten die von der vorgesetzten Personen angeordneten Arbeitsstunden, welche die vereinbarte Arbeitszeit übersteigen. Die
-angeordnete Überstundenarbeit ist dem Amt für Personal zu melden.
+Als Überstundenarbeit gelten die vom Direktionsvorsteher oder von der Direktionsvorsteherin angeordneten Arbeitsstunden, welche die vereinbarte
+Arbeitszeit übersteigen. Gleichzeitig ist die angeordnete Überstundenarbeit
+dem Amt für Personal zu melden.1)
 2 Die Überstundenarbeit wird bei der Zeiterfassung separat und unabhängig
 vom Gleitzeitsaldo ausgewiesen.
 1
 
+1)
+
 6
 
+Fassung gemäss RRB vom 10. Januar 2006, in Kraft gesetzt auf den 1. Januar 2006
+(AB vom 27. Januar 2006).
+
 2. 4213
-(Mai 2001)
+(Mai 2006)
 
 Artikel 21 Abgeltung
 1 Die angeordnete Überstundenarbeit wird im Einvernehmen mit der vorgesetzten Person mit Freizeit kompensiert. Der Ausgleich hat grundsätzlich
 binnen eines Kalenderjahres zu erfolgen.
-2 Ist ein Zeitausgleich aus betrieblichen Gründen nicht möglich, kann der
-Regierungsrat die Überstundenarbeit ausnahmsweise bar vergüten, sofern
-und soweit die Überstundenarbeit zum Voraus angeordnet worden ist.
-
+2 Ist ein Zeitausgleich aus betrieblichen Gründen nicht möglich, vergütet der
+Regierungsrat die Überstundenarbeit bar, sofern und soweit die Überstundenarbeit zum Voraus angeordnet worden ist.1)
 3. Abschnitt: Absenzen
 Artikel 22
 
@@ -342,7 +341,7 @@ Artikel 24 Bezahlte Absenzen
 Die angestellte Person hat in folgenden Fällen Anspruch auf bezahlte Absenz:
 a) eigene Vermählung einschliesslich Ab- und Anmeldung bei Amtsstellen:
 5 Tage;
-b) Geburt eigener Kinder: 2 Tage; für Frauen bleibt der Schwangerschaftsurlaub nach Artikel 59 der Personalverordnung1) vorbehalten.
+b) Geburt eigener Kinder: 2 Tage; für Frauen bleibt der Schwangerschaftsurlaub nach Artikel 59 der Personalverordnung2) vorbehalten.
 Fällt diese bezahlte Absenz in die Ferien oder auf Feiertage (ausgenommen
 Sonntage und Samstage), kann sie nachbezogen werden.
 2 Die angestellte Person hat in folgenden Fällen Anspruch auf bezahlte Absenz, sofern diese unvermeidlicherweise in die Arbeitszeit fällt:
@@ -351,14 +350,15 @@ b) Todesfall des Ehegatten oder der Ehegattin, eigener Kinder oder Eltern:
 bis 3 Tage;
 1
 
+Fassung gemäss RRB vom 10. Januar 2006, in Kraft gesetzt auf den 1. Januar 2006
+(AB vom 27. Januar 2006).
+2) RB 2.4211
 1)
-
-RB 2.4211
 
 7
 
 2. 4213
-(Mai 2001)
+(Mai 2006)
 
 c) Todesfall der Schwiegereltern, Grosseltern oder Geschwister: 1 Tag;
 d) Beerdigung von Mitarbeiterinnen oder Mitarbeitern: 1/2 Tag;
@@ -480,15 +480,13 @@ RB 2.4211
 
 2. 4213
 (Mai 2001)
-
-Die Vergütung beträgt pro Arbeitstag höchstens 1/260 der Verbesserung, die
+3 Die Vergütung beträgt pro Arbeitstag höchstens 1/
+260 der Verbesserung, die
 für die höher eingestufte Aufgabe in Frage kommt.
-
-3
 
 2. Unterabschnitt: S p e s e n
 Artikel 35 Verpflegung und Übernachtung
-Die angestellte Person hat für Amtsverrichtungen ausserhalb des Arbeitsortes Anspruch auf folgende Entschädigungen:
+1 Die angestellte Person hat für Amtsverrichtungen ausserhalb des Arbeitsortes Anspruch auf folgende Entschädigungen:
 a) für jede Hauptmahlzeit
 Fr. 22.—
 b) für das Frühstück
@@ -506,8 +504,6 @@ wenn und soweit tatsächlich Auslagen entstanden sind.
 3 Sofern die Vergütung die tatsächlichen Auslagen der angestellten Person
 nicht deckt, hat sie Anspruch auf Ersatz der tatsächlichen Auslagen, wenn
 der Mehraufwand ausgewiesen und begründet ist.
-1
-
 Artikel 36 Reisespesen
 Für Dienstfahrten sind in der Regel die öffentlichen Verkehrsmittel zu
 benützen.
@@ -535,7 +531,8 @@ a) mit Personenwagen Fr. –.70;
 b) mit Motorrädern Fr. –.35;
 c) Parkgebühren nach Aufwand.
 2 Massgebend für die zu entschädigende Kilometerzahl ist die kürzeste
-Fahrstrecke vom Arbeitsplatz an den auswärtigen Ort oder direkt vom Wohnsitz an diesen Ort.
+Fahrstrecke vom Arbeitsplatz an den auswärtigen Ort oder direkt vom
+Wohnsitz an diesen Ort.
 3 Mit dem Spesenersatz sind sämtliche Ansprüche für die Benützung des
 Privatfahrzeuges abgegolten.
 Artikel 39 c) besondere Verhältnisse
@@ -689,10 +686,10 @@ Im Rahmen der bewilligten Kredite können die Direktionen den Angestellten Koste
 2. 4213
 (Mai 2001)
 
-Die Dauer eines bezahlten oder unbezahlten Weiterbildungsurlaubes sowie die Höhe eines Kostenbeitrages hängen von der zu erwartenden Auswirkung des Weiterbildungskurses auf die berufliche Funktion der angestellten
-Person ab.
-3 Der volle Lohn wird nur ausgerichtet, wenn die Weiterbildung der angestellten Person der beruflichen Funktion unmittelbar zugute kommt. Hat der Kanton nur ein teilweises oder mittelbares Interesse an der Weiterbildung, ist der
-Lohn angemessen zu kürzen oder es ist nach Artikel 25 Urlaub zu gewähren.
+Die Dauer eines bezahlten oder unbezahlten Weiterbildungsurlaubes sowie die Höhe eines Kostenbeitrages hängen von der zu erwartenden Auswirkung des Weiterbildungskurses auf die berufliche Funktion der angestellten Person ab.
+3 Der volle Lohn wird nur ausgerichtet, wenn die Weiterbildung der angestellten Person der beruflichen Funktion unmittelbar zugute kommt. Hat der
+Kanton nur ein teilweises oder mittelbares Interesse an der Weiterbildung,
+ist der Lohn angemessen zu kürzen oder es ist nach Artikel 25 Urlaub zu gewähren.
 4 Bei freiwilligem Austritt aus dem Staatsdienst oder bei selbstverschuldeter
 Entlassung innert fünf Jahren nach Kursabschluss hat die angestellte Person den gewährten Kantonsbeitrag wie folgt zurückzubezahlen:
 a) im 1. Jahr nach Kursabschluss
