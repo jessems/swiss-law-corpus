@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20050801-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro l’inquinamento atmosferico
 814.318.142.1
 
 (OIAt)1
-del 16 dicembre 1985 (Stato 12 luglio 2005)
+del 16 dicembre 1985 (Stato 23 agosto 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 13, 16 e 39 della legge del 7 ottobre 19832 sulla protezione
@@ -2878,9 +2878,9 @@ Impianti per la zincatura
 32
 
 Aggiornato giusta il n. II dell’O del 20 nov. 1991 (RU 1992 124), il n. II dell’O
-del 15 dic. 1997 (RU 1998 223), giusta il n. 5 dell’all. dell’O del 23 giu. 1999
-(RS 916.161) e giusta il n. II dell’O del 30 apr. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1345).
+del 15 dic. 1997 (RU 1998 223), il n. 5 dell’all. dell’O del 23 giu. 1999 [RU 1999 2045],
+il n. II dell’O del 30 apr. 2003 (RU 2003 1345), e il n. II 5 dell’all. 3 all’O del
+22 giu. 2005 sul traffico di rifiuti, in vigore dal 1° gen. 2006 (RS 814.610).
 
 Inquinamento atmosferico
 
@@ -4094,9 +4094,10 @@ i.
 
 rifiuti ai sensi dell’allegato 5 cifra 3 capoverso 2 lettera b.
 
-3 Sono considerati rifiuti speciali quelli che sono menzionati nell’ordinanza del 12
+3 Sono considerati rifiuti speciali quelli designati come tali nell’elenco dei rifiuti
 
-novembre 198649 sul traffico dei rifiuti speciali (OTRS).
+emanato secondo l’articolo 2 dell’ordinanza del 22 giugno 200549 sul traffico di
+rifiuti (OTRif).
 
 712
 
@@ -4710,14 +4711,15 @@ dell’esercizio e sopportabile sotto il profilo economico mediante provvediment
 come l’incapsulamento, la chiusura ermetica, la separazione dall’aria di scarico
 dell’impianto, camere di separazione o l’aspirazione.
 
-88
 58
-
-Cantieri edili
 
 Inquinamento atmosferico
 
+88
+
 814.318.142.1
+
+Cantieri edili
 
 1 Le emissioni provenienti da cantieri edili devono essere limitate nella maggior
 

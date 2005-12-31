@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)"
 short: "OPair"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20050801-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,17 @@ sur la protection de l’air
 814.318.142.1
 
 (OPair)
-du 16 décembre 1985 (Etat le 12 juillet 2005)
+du 16 décembre 1985 (Etat le 23 août 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 12, 13, 16 et 39 de la loi du 7 octobre 1983 sur la protection
 de l’environnement (loi)1,
 arrête:
 
-Chapitre premier Dispositions générales
+Chapitre 1
+
+Dispositions générales
+
 Art. 1
 
 But et champ d’application
@@ -155,7 +158,13 @@ b.
 installations de combustion: les exigences selon l’annexe 3;
 
 c.4 installations de combustion selon l’art. 20: les exigences selon l’annexe 4.
+Art. 4
 
+Limitation préventive des émissions par l’autorité
+
+1 Lorsqu’il s’agit d’émissions pour lesquelles la présente ordonnance ne contient
+
+aucune limitation ou pour lesquelles une limitation déterminée n’est pas applicable,
 3
 4
 
@@ -165,17 +174,10 @@ Abrogé par le ch. I de l’O du 25 août 1999 (RO 1999 2498).
 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 3561).
 
+Protection de l’air
+
 814.318.142.1
 
-OPair
-
-Art. 4
-
-Limitation préventive des émissions par l’autorité
-
-1 Lorsqu’il s’agit d’émissions pour lesquelles la présente ordonnance ne contient
-
-aucune limitation ou pour lesquelles une limitation déterminée n’est pas applicable,
 l’autorité fixe une limitation préventive dans la mesure où cela est réalisable sur le
 plan de la technique et de l’exploitation, et économiquement supportable.
 2 Sont réalisables sur le plan de la technique et de l’exploitation, les mesures permet-
@@ -221,6 +223,13 @@ duit d’évacuation.
 peut être réalisée ou si le paramètre Ho dépasse 100 m, l’autorité renforce, en guise
 de remplacement, les limitations des émissions prévues aux annexes 1 à 3.
 
+Section 2
+Limitation des émissions des installations stationnaires existantes
+Art. 7
+
+Limitation préventive des émissions
+
+Les dispositions sur la limitation préventive des émissions pour les installations stationnaires nouvelles (art. 3, 4 et 6) sont également applicables aux installations stationnaires existantes.
 5
 6
 
@@ -232,17 +241,9 @@ Nouvelle teneur selon le ch. I de l’O du 20 nov. 1991, en vigueur depuis le 1e
 3
 
 814.318.142.1
+Art. 8
 
 Protection de l'équilibre écologique
-
-Section 2
-Limitation des émissions des installations stationnaires existantes
-Art. 7
-
-Limitation préventive des émissions
-
-Les dispositions sur la limitation préventive des émissions pour les installations stationnaires nouvelles (art. 3, 4 et 6) sont également applicables aux installations stationnaires existantes.
-Art. 8
 
 Obligation d’assainir
 
@@ -280,11 +281,6 @@ Délais d’assainissement
 1 Le délai ordinaire d’assainissement est de cinq ans.
 2 Des délais plus courts, mais d’au moins 30 jours, sont fixés lorsque:
 
-7
-8
-
-4
-
 a.
 
 l’assainissement peut être exécuté sans investissements importants;
@@ -292,15 +288,6 @@ l’assainissement peut être exécuté sans investissements importants;
 b.
 
 les émissions sont plus de trois fois supérieures à la valeur fixée pour la limitation préventive des émissions;
-
-2e phrase introduite par le ch. I de l’O du 20 nov. 1991, en vigueur depuis le 1er fév. 1992
-(RO 1992 124).
-Voir aussi les disp. fin. mod. 20 nov. 1991, 15 déc. 1997 et 23 juin 2004, à la fin de la
-présente ordonnance.
-
-814.318.142.1
-
-OPair
 
 c.
 
@@ -320,7 +307,21 @@ il n’est pas satisfait à la let. a ou à la let. c de l’al. 2.
 4 Réserve est faite de l’obligation d’assainir dans des délais plus courts au sens de
 
 l’art. 32.
+7
+8
+
+4
+
+2e phrase introduite par le ch. I de l’O du 20 nov. 1991, en vigueur depuis le 1er fév. 1992
+(RO 1992 124).
+Voir aussi les disp. fin. mod. 20 nov. 1991, 15 déc. 1997 et 23 juin 2004, à la fin de la
+présente ordonnance.
+
+Protection de l’air
+
 Art. 11
+
+814.318.142.1
 
 Allégements
 
@@ -373,13 +374,6 @@ tiers.
 
 trois mois, au plus tard toutefois dans les douze mois qui suivent la mise en service
 de l’installation, nouvelle ou assainie.
-
-5
-
-814.318.142.1
-
-Protection de l'équilibre écologique
-
 3 En règle générale, pour les installations de combustion, la mesure ou le contrôle
 
 sera renouvelé tous les deux ans, pour les autres installations, tous les trois ans.9 Les
@@ -388,7 +382,21 @@ dispositions divergentes des annexes 2 et 3 sont réservées.10
 
 les installations dont les émissions peuvent être importantes, l’autorité
 ordonne que ces émissions, ou une autre grandeur d’exploitation permettant de contrôler les émissions, soient mesurées et enregistrées en permanence.
+
+9
+10
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998
+(RO 1998 223).
+Nouvelle teneur de la 2e phrase selon le ch. I de l’O du 20 nov. 1991, en vigueur depuis le
+1er fév. 1992 (RO 1992 124).
+
+5
+
+814.318.142.1
 Art. 14
+
+Protection de l'équilibre écologique
 
 Exécution des mesures
 
@@ -425,13 +433,6 @@ moyennes déterminées au sens de l’al. 2 ne dépasse la valeur limite.
 4 Dans le cas de mesures permanentes des émissions, les valeurs limites sont consi-
 
 dérées comme respectées, si au cours d’une année civile:
-
-9
-10
-11
-
-6
-
 a.
 
 aucune moyenne journalière n’est supérieure à la valeur limite;
@@ -444,17 +445,6 @@ et
 c.
 
 aucune des moyennes horaires ne dépasse le double de la valeur limite.
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998
-(RO 1998 223).
-Nouvelle teneur de la 2e phrase selon le ch. I de l’O du 20 nov. 1991, en vigueur depuis le
-1er fév. 1992 (RO 1992 124).
-Nouvelle teneur de la 2e phrase selon le ch. I de l’O du 20 nov. 1991, en vigueur depuis le
-1er fév. 1992 (RO 1992 124).
-
-814.318.142.1
-
-OPair
 
 5 Pendant le temps de la phase de mise en route et de la phase d’arrêt de l’installa-
 
@@ -469,6 +459,17 @@ effluents gazeux ne peut être utilisée qu’avec l’assentiment de l’autori
 2 Si l’utilisation d’une conduite d’évitement ou une panne d’exploitation entraîne des
 
 émissions importantes, l’autorité décide des mesures à prendre.
+
+11
+
+6
+
+Nouvelle teneur de la 2e phrase selon le ch. I de l’O du 20 nov. 1991, en vigueur depuis le
+1er fév. 1992 (RO 1992 124).
+
+Protection de l’air
+
+814.318.142.1
 
 Section 4
 Emissions dues aux véhicules et aux infrastructures destinées
@@ -495,12 +496,6 @@ S’il est établi ou à prévoir que des véhicules ou des infrastructures dest
 transports provoquent des immissions excessives, on procédera conformément aux
 art. 31 à 34.
 
-7
-
-814.318.142.1
-
-Protection de l'équilibre écologique
-
 Section 512
 
 Mise dans le commerce d’installations de combustion
@@ -512,6 +507,10 @@ Conditions de mise dans le commerce
 1 Les installations de combustion suivantes ne seront mises dans le commerce que si
 
 leur conformité aux exigences selon l’annexe 4 est prouvée (art. 20a):
+
+12
+13
+
 a.
 
 les brûleurs à air pulsé alimentés à l’huile «extra-légère» ou au gaz, d’une
@@ -532,6 +531,16 @@ d.
 les chaudières et les générateurs de chaleur à circulation fonctionnant avec
 des brûleurs atmosphériques au gaz, d’une puissance calorifique maximale
 de 350 kW, pour autant que le fluide caloporteur soit de l’eau et que sa température ne dépasse pas 110 °C;
+
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 3561).
+Voir aussi les disp. fin. mod. du 23 juin 2004, à la fin de la présente ordonnance.
+
+7
+
+814.318.142.1
+
+Protection de l'équilibre écologique
 
 e.
 
@@ -557,20 +566,6 @@ service par l’utilisateur final.
 deux ans, d’un nombre limité d’installations non encore au bénéfice d’une déclaration de conformité. Les installations qui, à l’échéance de ce délai, n’auront pas de
 déclaration de conformité dans leur forme existante, seront à nouveau mises hors
 service.
-
-12
-13
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 3561).
-Voir aussi les disp. fin. mod. du 23 juin 2004, à la fin de la présente ordonnance.
-
-814.318.142.1
-
-OPair
-
 Art. 20a
 
 Preuve de conformité
@@ -602,6 +597,14 @@ pour le fabricant ou l’importateur.
 
 dant dix ans après la mise dans le commerce de l’installation.
 
+14
+
+8
+
+RS 946.51
+
+Protection de l’air
+
 Section 6
 
 Combustibles
@@ -609,6 +612,8 @@ Combustibles
 Art. 21
 
 Exigences
+
+814.318.142.1
 
 Pour les combustibles, on appliquera les normes de l’annexe 5.
 Art. 22
@@ -626,8 +631,6 @@ Obligation de notifier
 tionner une installation de combustion ou en livre à l’exploitant d’une telle installation devra le notifier à l’autorité du canton où se trouve l’installation de combustion.
 2 Seront indiqués:
 
-14
-
 a.
 
 la quantité de combustible;
@@ -639,13 +642,6 @@ le nom et l’adresse du fournisseur;
 c.
 
 le nom et l’adresse de l’acquéreur.
-RS 946.51
-
-9
-
-814.318.142.1
-
-Protection de l'équilibre écologique
 
 Section 7
 
@@ -674,7 +670,13 @@ d’entrepôt et les conteneurs servant au transport, les véhicules-citernes et
 de l’essence avec plomb, le détenteur devra préalablement la nettoyer à fond ou
 veiller, par d’autres mesures, qu’il ne reste pas de résidus excessifs de plomb.
 
+9
+
+814.318.142.1
+
 Section 815
+
+Protection de l'équilibre écologique
 
 Incinération de déchets
 
@@ -683,10 +685,6 @@ Art. 26a
 
 des installations au sens de l’annexe 2, ch. 7.
 2 Font exception:
-
-15
-
-10
 
 a.
 
@@ -698,13 +696,6 @@ les déchets secs naturels provenant des forêts, des champs et des jardins. Ces
 derniers peuvent être incinérés en plein air si le procédé ne dégage que peu
 de fumée. Les cantons peuvent limiter ou interdire l’incinération en plein air
 dans certaines zones si l’on peut s’attendre à des immissions excessives.
-
-Introduite par le ch. I de l’O du 20 nov. 1991 (RO 1992 124). Nouvelle teneur selon
-le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998 (RO 1998 223).
-
-814.318.142.1
-
-OPair
 
 Chapitre 3
 Section 1
@@ -745,6 +736,16 @@ Art. 30
 Appréciation des immissions
 
 L’autorité apprécie si les immissions mesurées sont excessives (art. 2, al. 5).
+15
+
+10
+
+Introduite par le ch. I de l’O du 20 nov. 1991 (RO 1992 124). Nouvelle teneur selon
+le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998 (RO 1998 223).
+
+814.318.142.1
+
+Protection de l’air
 
 Section 2
 
@@ -757,9 +758,6 @@ Elaboration d’un plan des mesures
 L’autorité élabore un plan de mesures au sens de l’art. 44a de la loi, s’il est établi ou
 à prévoir que, en dépit de limitations préventives des émissions, des immissions
 excessives sont ou seront occasionnées par:
-
-16
-
 a.
 
 une infrastructure destinée aux transports;
@@ -768,15 +766,7 @@ b.
 
 plusieurs installations stationnaires
 
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998
-(RO 1998 223).
-
-11
-
-814.318.142.1
 Art. 3217
-
-Protection de l'équilibre écologique
 
 Contenu du plan de mesures
 
@@ -833,6 +823,24 @@ cinq ans.
 2 L’autorité arrête en priorité les mesures pour les installations qui engendrent plus
 
 de 10 pour cent de la charge polluante totale.
+
+16
+17
+18
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998
+(RO 1998 223).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998
+(RO 1998 223).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998
+(RO 1998 223).
+
+11
+
+814.318.142.1
+
+Protection de l'équilibre écologique
+
 3 Les cantons contrôlent régulièrement l’efficacité des mesures et adaptent les plans
 
 en cas de besoin. Ils en informent le public.
@@ -847,20 +855,6 @@ ration, le canton soumet le plan au Conseil fédéral et formule les demandes n�
 
 canton concerné et formule les demandes nécessaires. Au besoin, le Conseil fédéral
 coordonne les plans cantonaux.
-
-17
-18
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998
-(RO 1998 223).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998
-(RO 1998 223).
-
-814.318.142.1
-
-OPair
 
 Chapitre 4
 Section 1
@@ -889,6 +883,13 @@ dispositions légales sur l’obligation de garder le secret sont réservées.20
 
 communication21 peut édicter des dispositions exécutives et complémentaires,
 notamment sur:
+
+19
+20
+21
+
+12
+
 a.
 
 les méthodes de contrôle, de mesure et de calcul;
@@ -901,7 +902,18 @@ c.
 
 les cheminées.
 
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 3561).
+Nouvelle teneur selon le ch. II 13 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
+coordination et la simplification des procédures de décision (RO 2000 703).
+La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+Protection de l’air
+
 Art. 3722
+
+814.318.142.1
 
 Contrôle des installations de combustion (surveillance du marché)
 
@@ -913,27 +925,7 @@ sur la déclaration de conformité. Il peut confier des tâches de contrôle à 
 
 les mesures nécessaires. Dans des cas graves, il peut interdire le maintien sur le marché ou la mise dans le commerce ou exiger la mise aux normes des installations
 commercialisées.
-
-19
-20
-21
-22
-
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 3561).
-Nouvelle teneur selon le ch. II 13 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 3561).
-
-13
-
-814.318.142.1
 Art. 38
-
-Protection de l'équilibre écologique
 
 Combustibles et carburants
 
@@ -970,6 +962,28 @@ Modification du droit en vigueur
 
 L’ordonnance du 23 décembre 197126 sur l’interdiction de substances toxiques est
 modifiée comme il suit:
+22
+23
+24
+25
+26
+
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 3561).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 3561).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 3561).
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 1991, en vigueur depuis le 1er fév. 1992
+(RO 1992 124).
+RS 813.39. Les dispositions mentionnées ci-dessous sont insérées dans ladite ordonnance.
+
+13
+
+814.318.142.1
+
+Protection de l'équilibre écologique
+
 Art. 2a, al. 2 et 3
 2 ...
 3 Abrogé
@@ -978,27 +992,6 @@ Art. 4, al. 2, let. a
 ...
 Ch. II (Dispositions transitoires concernant la modification du 10 décembre 198427)
 Abrogé
-23
-24
-25
-26
-27
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 3561).
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 3561).
-Nouvelle teneur selon le ch. I de l’O du 20 nov. 1991, en vigueur depuis le 1er fév. 1992
-(RO 1992 124).
-RS 813.39. Les dispositions mentionnées ci-dessous sont insérées dans ladite ordonnance.
-[RO 1984 1521]
-
-814.318.142.1
-
-OPair
-
 Art. 41
 
 Abrogation du droit en vigueur
@@ -1031,6 +1024,18 @@ Entrée en vigueur
 Art. 43
 La présente ordonnance entre en vigueur le 1er mars 1986.
 
+27
+28
+
+14
+
+[RO 1984 1521]
+[RO 1984 1516]
+
+Protection de l’air
+
+814.318.142.1
+
 Dispositions finales de la modification du 20 novembre 199129
 1 Les installations exigeant un permis de construire ou une approbation des plans, et
 pour lesquelles les procédures requises n’ont pas encore force de chose jugée au
@@ -1041,21 +1046,6 @@ exigences du nouveau droit.
 dix ans aux installations qui doivent être assainies au terme de la présente modification du 20 novembre 1991, mais qui satisfont déjà aux limitations préventives des
 émissions au sens des dispositions actuelles de l’ordonnance30. Les dispositions de
 l’art. 10, al. 2, let. a et c, sont réservées.
-
-28
-29
-30
-
-[RO 1984 1516]
-RO 1992 124
-RO 1986 208
-
-15
-
-814.318.142.1
-
-Protection de l'équilibre écologique
-
 3 Les installations selon l’art. 20 qui ont satisfait aux exigences de l’expertise-type au
 
 sens des dispositions actuelles de l’ordonnance31, peuvent être mises dans le commerce jusqu’au 31 décembre 1992.
@@ -1081,6 +1071,24 @@ commerce jusqu’au 30 juin 2000.
 l’ordonnance peuvent être mises dans le commerce jusqu’au 31 décembre 2004 à
 partir d’entrepôts agréés, de réserves obligatoires ou d’entrepôts de l’armée.
 
+29
+30
+31
+32
+33
+
+RO 1992 124
+RO 1986 208
+RO 1986 208
+RO 1998 223
+RO 1999 2498
+
+15
+
+814.318.142.1
+
+Protection de l'équilibre écologique
+
 Dispositions finales de la modification du 30 avril 200334
 1 Les installations exigeant un permis de construire ou une approbation des plans, et
 pour lesquelles il n’a pas encore été pris de décision juridiquement contraignante au
@@ -1091,22 +1099,6 @@ exigences du nouveau droit.
 ans pour les installations qui doivent être assainies après le 1er juillet 2003, mais qui
 satisfont déjà aux limitations préventives des émissions au sens des dispositions
 actuelles de l’ordonnance. Les dispositions de l’art. 10, al. 2, let. a et c, sont réservées.
-
-31
-32
-33
-34
-
-16
-
-RO 1986 208
-RO 1998 223
-RO 1999 2498
-RO 2003 1345
-
-OPair
-
-814.318.142.1
 
 Dispositions finales de la modification du 23 juin 200435
 1 En dérogation à l’art. 10, l’autorité accorde des délais d’assainissement de six à dix
@@ -1124,20 +1116,21 @@ selon l’annexe 5 de la présente ordonnance37, peuvent être mises dans le com
 partir d’entrepôts agréés, de réserves obligatoires ou d’entrepôts de l’armée jusqu’au
 31 décembre 2008.
 
+34
 35
 36
 37
 
+16
+
+RO 2003 1345
 RO 2004 3561
 RO 1998 223
 RO 1999 2498
 
-17
+Protection de l’air
 
 814.318.142.1
-
-Protection de l'équilibre écologique
-
 Annexe 138
 (art. 3, al. 1)
 
@@ -1196,18 +1189,17 @@ rapport entre la masse des substances émises et la masse des produits fabriqué
 
 38
 
-18
-
 Mise à jour selon le ch. II des O du 20 nov. 1991 (RO 1992 124), du 15 déc. 1997
 (RO 1998 223), du 23 juin 2004 (RO 2004 3561) et le ch. II 10 de l’O du 18 mai 2005
 sur l’abrogation et la modification du droit en vigueur du fait de la loi sur les produits
 chimiques, en vigueur depuis le 1er août 2005 (RO 2005 2695).
 
+17
+
 814.318.142.1
-
-OPair
-
 d.
+
+Protection de l'équilibre écologique
 
 taux d’émission:
 rapport entre la masse émise d’un polluant atmosphérique donné et la masse
@@ -1253,6 +1245,8 @@ Limitation des émissions
 
 1 On appliquera les limitations des émissions suivantes:
 
+18
+
 a.
 
 pour les poussières: ch. 4;
@@ -1274,11 +1268,9 @@ e.
 
 pour les substances cancérigènes: ch. 8.
 
-19
+Protection de l’air
 
 814.318.142.1
-
-Protection de l'équilibre écologique
 
 2 Les substances non mentionnées aux ch. 5 à 8 seront attribuées aux classes aux-
 
@@ -1343,13 +1335,13 @@ dans les poussières
 
 Pour la limitation des diverses substances contenues dans les poussières, on appliquera les ch. 5, 7 et 8.
 
-20
+19
 
 814.318.142.1
 
-OPair
-
 43
+
+Protection de l'équilibre écologique
 
 Mesures relatives aux procédés de traitement,
 d’entreposage, de transbordement et de transport
@@ -1437,12 +1429,11 @@ Cr
 3
 
 Chrome1
-
-21
+20
 
 814.318.142.1
 
-Protection de l'équilibre écologique
+Protection de l’air
 
 Substance
 
@@ -1607,8 +1598,6 @@ b.
 c.
 d.
 
-22
-
 substances de la classe 1
 pour un débit massique égal ou supérieur à 10 g/h:
 
@@ -1628,12 +1617,13 @@ substances de la classe 4
 pour un débit massique égal ou supérieur à 2500 g/h:
 
 250 mg/m3
+21
 
 814.318.142.1
 
-OPair
-
 62
+
+Protection de l'équilibre écologique
 
 Tableau des substances inorganiques sous forme de gaz
 ou de vapeur
@@ -1715,6 +1705,8 @@ a.
 b.
 c.
 
+22
+
 substances de la classe 1
 pour un débit massique égal ou supérieur à 0,1 kg/h:
 
@@ -1730,11 +1722,9 @@ pour un débit massique égal ou supérieur à 3,0 kg/h:
 
 150 mg/m3
 
-23
-
 814.318.142.1
 
-Protection de l'équilibre écologique
+Protection de l’air
 
 2 Pour les substances organiques des classes 2 et 3 se présentant sous forme de par-
 
@@ -1831,8 +1821,6 @@ Acroléine (v. 2-Propénal)
 
 40
 
-24
-
 Par substances dont on a de bonnes raisons de croire qu’elles peuvent être cancérigènes,
 on entend notamment les substances énumérées à la section III (Stoffe, die wegen
 möglicher krebserzeugender Wirkung beim Menschen Anlass zu Besorgnis geben,
@@ -1841,9 +1829,11 @@ de la liste «MAK- und BAT-Werte-Liste» de la «Deutsche Forschungsgemeinschaft
 Source: VCH Verlags-AG, case postale, 4020 Bâle.
 RS 814.81
 
+23
+
 814.318.142.1
 
-OPair
+Protection de l'équilibre écologique
 
 Substance
 
@@ -1983,11 +1973,11 @@ C3H7Cl
 2-Chloroprène
 2-Chloropropane
 Chlorure d’éthyle (v. Chloréthane)
-25
+24
 
 814.318.142.1
 
-Protection de l'équilibre écologique
+Protection de l’air
 
 Substance
 
@@ -2102,11 +2092,11 @@ Ester méthylacrylique (v. Acrylate de méthyle)
 Ester méthylformique (v. Formiate de méthyle)
 Ester méthylméthacrylique (v. Méthacrylate de méthyle)
 Ester vinylacétique (v. Acétate de vinyle)
-26
+25
 
 814.318.142.1
 
-OPair
+Protection de l'équilibre écologique
 
 Substance
 
@@ -2236,11 +2226,11 @@ C9H12
 
 Isobutylméthylcétone (v. 4-Méthyl-2-pentanone)
 
-27
+26
 
 814.318.142.1
 
-Protection de l'équilibre écologique
+Protection de l’air
 
 Substance
 
@@ -2376,11 +2366,11 @@ Propionaldéhyde (v. Aldéhyde propionique)
 
 Sulfure de carbone (v. Disulfure de carbone)
 
-28
+27
 
 814.318.142.1
 
-OPair
+Protection de l'équilibre écologique
 
 Substance
 
@@ -2493,13 +2483,13 @@ et l’exploitation, et où cela est économiquement supportable.
 
 41
 
-Source: CNA, Case postale, 6002 Lucerne
+28
 
-29
+Source: CNA, Case postale, 6002 Lucerne
 
 814.318.142.1
 
-Protection de l'équilibre écologique
+Protection de l’air
 
 2 Les émissions de substances cancérigènes mentionnées au ch. 83 seront limitées de
 
@@ -2616,12 +2606,11 @@ chromate de strontium et chromate de zinc, exprimés en Cr
 Cr
 
 2
-
-30
+29
 
 814.318.142.1
 
-OPair
+Protection de l'équilibre écologique
 
 Substance
 
@@ -2702,9 +2691,10 @@ C10H9N
 
 1
 
-Nickel (sous forme de poussières ou aérosols respirables de nickel métallique, sulfure de nickel et de minerais
-sulfurés, oxyde de nickel et carbonate de
-nickel, tétracarbonyle de nickel), exprimés en Ni
+Nickel (sous forme de poussières ou aérosols respirables de
+nickel métallique, sulfure de nickel et de minerais sulfurés,
+oxyde de nickel et carbonate de nickel, tétracarbonyle de
+nickel), exprimés en Ni
 
 Ni
 
@@ -2722,8 +2712,7 @@ C7H7NO2
 
 3
 
-Poussière de bois, sous forme respirable (hêtre
-et chêne)
+Poussière de bois, sous forme respirable (hêtre et chêne)
 
 3
 
@@ -2760,12 +2749,11 @@ C6H9NO
 
 3
 
-31
+30
+
+Protection de l’air
 
 814.318.142.1
-
-Protection de l'équilibre écologique
-
 Annexe 242
 (art. 3, al. 2, let. a)
 
@@ -2866,15 +2854,16 @@ Installations de zingage
 
 42
 
-32
-
 Mise à jour selon le ch. II des O du 20 nov. 1991 (RO 1992 124) et du 15 déc. 1997
-(RO 1998 223), le ch. 5 de l’annexe 2 à l’O du 23 juin 1999 sur les produits phytosanitaires (RS 916.161) et le ch. II de l’O du 30 avril 2003, en vigueur depuis le
-1er juillet 2003 (RO 2003 1345).
+(RO 1998 223), le ch. 5 de l’annexe 2 à l’O du 23 juin 1999 sur les produits phytosanitaires [RO 1999 2045], le ch. II de l’O du 30 avril 2003 (RO 2003 1345) et le ch. II 5
+de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de déchets, en vigueur depuis le
+1er janv. 2006 (RS 814.610).
+
+31
 
 814.318.142.1
 
-OPair
+Protection de l'équilibre écologique
 
 46
 
@@ -2980,15 +2969,15 @@ Chantiers
 
 Engins de travail équipés d’un moteur à combustion
 
-33
+32
 
-814.318.142.1
+Protection de l’air
 
 1
 11
 111
 
-Protection de l'équilibre écologique
+814.318.142.1
 
 Roches et terres
 Fours à ciment et fours à chaux hydraulique
@@ -3042,13 +3031,13 @@ Oxydes d’azote
 Les émissions d’oxydes d’azote (monoxyde et dioxyde), exprimées en dioxyde
 d’azote, doivent être limitées dans la mesure où le permettent la technique et l’exploitation et où cela est économiquement supportable; lorsque le débit massique est
 égal ou supérieur à 2000 g/h, elles ne dépasseront en aucun cas 150 mg/m3.
-34
+33
 
 814.318.142.1
 
-OPair
-
 124
+
+Protection de l'équilibre écologique
 
 Substances organiques
 
@@ -3101,6 +3090,9 @@ pas applicable.
 
 d’azote, doivent être limitées dans la mesure où le permettent la technique et l’exploitation et où cela est économiquement supportable; elles ne dépasseront en aucun
 cas les valeurs suivantes:
+
+34
+
 a.
 
 verre creux:
@@ -3111,13 +3103,11 @@ autres verres: 6,5 kg par tonne de verre produit
 
 2,5 kg par tonne de verre produit
 
-35
-
-814.318.142.1
+Protection de l’air
 
 134
 
-Protection de l'équilibre écologique
+814.318.142.1
 
 Poussières
 
@@ -3168,14 +3158,14 @@ Les émissions d’anhydride sulfurique ne doivent pas dépasser 60 mg/m3 lorsqu
 conditions de gaz sont constantes; pour tous les autres cas, cette limite est fixée à
 120 mg/m3.
 
-36
+35
 
 814.318.142.1
 
-OPair
-
 22
 221
+
+Protection de l'équilibre écologique
 
 Installations Claus
 Soufre
@@ -3236,11 +3226,11 @@ et de chlorure de vinyle
 
 de l’annexe 1 sont valables indépendamment des débits massiques qui y sont fixes.
 
-37
+36
+
+Protection de l’air
 
 814.318.142.1
-
-Protection de l'équilibre écologique
 
 25
 
@@ -3294,13 +3284,13 @@ ou plusieurs chambres et des fours-tunnels, ne doivent pas dépasser 50 mg/m3.
 fours de cuisson pour la fabrication d’électrodes de graphite, d’électrodes de carbone
 amorphe et de briques en carbone, ne doivent pas dépasser 200 mg/m3.
 
-38
+37
 
 814.318.142.1
 
-OPair
-
 284
+
+Protection de l'équilibre écologique
 
 Imprégnation
 
@@ -3364,13 +3354,13 @@ Oxydes d’azote
 Les émissions d’oxydes d’azote (monoxyde et dioxyde), exprimées en dioxyde
 d’azote, ne dépasseront pas 300 mg/m3.
 
-39
+38
 
-814.318.142.1
+Protection de l’air
 
 313
 
-Protection de l'équilibre écologique
+814.318.142.1
 
 Entreposage
 
@@ -3431,13 +3421,13 @@ qui présentent une pression de vapeur supérieure à 13 mbar à une températur
 
 pas être raccordés à un système de récupération des gaz.
 
-40
+39
 
 814.318.142.1
 
-OPair
-
 315
+
+Protection de l'équilibre écologique
 
 Sulfure d’hydrogène
 
@@ -3500,12 +3490,13 @@ bles aux postes de distribution d’essence.
 
 a.
 
+40
+
 les émissions de gaz ou de vapeurs organiques produites lors de leur approvisionnement soient confinées et refoulées dans les conteneurs de transport
-41
 
 814.318.142.1
 
-Protection de l'équilibre écologique
+Protection de l’air
 
 (récupération des vapeurs). Le système de récupération des vapeurs et les
 installations qui lui sont raccordées ne doivent pas présenter d’ouverture à
@@ -3571,17 +3562,17 @@ plus de 8 t/h
 
 43
 
-42
-
 Norme US SAE 1140
 Source: SAE European Office, 27-29 Knowl Piece, Wilbury Way, Hitchin, Herts SG4
 OSX, Grande-Bretagne.
 
+41
+
 814.318.142.1
 
-OPair
-
 422
+
+Protection de l'équilibre écologique
 
 Monoxyde de carbone
 
@@ -3636,14 +3627,14 @@ Applicabilité du ch. 81
 Lorsqu’il s’agit d’une installation dans laquelle des produits sont traités directement
 au moyen des effluents gazeux de la combustion, on appliquera en outre le ch. 81.
 
-43
+42
 
-814.318.142.1
+Protection de l’air
 
 45
 451
 
-Protection de l'équilibre écologique
+814.318.142.1
 
 Installations de zingage
 Poussières
@@ -3696,14 +3687,14 @@ Applicabilité du ch. 81
 Lorsqu’il s’agit d’une installation dans laquelle des produits sont traités directement
 au moyen des effluents gazeux de la combustion, on appliquera en outre le ch. 81.
 
-44
+43
 
 814.318.142.1
 
-OPair
-
 47
 471
+
+Protection de l'équilibre écologique
 
 Fours pour le traitement chimique
 Champ d’application
@@ -3726,13 +3717,13 @@ Oxydes d’azote
 Les émissions d’oxydes d’azote, exprimées en dioxyde d’azote, ne dépasseront pas
 les valeurs qui ressortent du diagramme ci-après.
 
-45
+44
 
-814.318.142.1
+Protection de l’air
 
 474
 
-Protection de l'équilibre écologique
+814.318.142.1
 
 Mesures
 
@@ -3784,16 +3775,16 @@ Le présent chiffre s’applique aux fumoirs pour la viande, la charcuterie et l
 44
 45
 
-46
-
 Source: Institut fédéral de recherches en économie et technologie agricoles, 8355 Tänikon.
 Source: Institut für Nutzierwissenschaften, ETH-Zentrum, 8092 Zürich.
 
+45
+
 814.318.142.1
 
-OPair
-
 522
+
+Protection de l'équilibre écologique
 
 Production de la fumée
 
@@ -3872,13 +3863,13 @@ vers une installation d’épuration des gaz.
 
 neurs fermés.
 
-47
+46
 
-814.318.142.1
+Protection de l’air
 
 533
 
-Protection de l'équilibre écologique
+814.318.142.1
 
 Applicabilité du ch. 81
 
@@ -3923,9 +3914,6 @@ Substances organiques
 2 Les émissions de substances organiques sous forme de gaz ou de vapeur sont
 
 exprimées en carbone total. Pour les installations d’une capacité de torréfaction supérieure à 100 kg de matière brute par heure, elles ne dépasseront pas les valeurs suivantes:
-
-48
-
 a.
 
 installations d’une capacité de torréfaction jusqu’à 750 kg/h:
@@ -3936,11 +3924,13 @@ b.
 
 installations d’une capacité de torréfaction supérieure à 750 kg/h: 50 mg/m3
 
+47
+
 814.318.142.1
 
-OPair
-
 562
+
+Protection de l'équilibre écologique
 
 Applicabilité du ch. 81
 
@@ -4005,13 +3995,13 @@ aux classes 2 ou 3 au sens de l’annexe 1, ch. 72.
 l’éthanol jusqu’à 15 % (% masse), les émissions d’éthanol ne dépasseront pas
 300 mg/m3 pour un débit massique de 3 kg/h ou plus.
 
-49
+48
 
 814.318.142.1
 
-614
+Protection de l’air
 
-Protection de l'équilibre écologique
+614
 
 Effluents gazeux des installations de séchage et
 installations de cuisson
@@ -4060,9 +4050,6 @@ fabrication de cellulose (ch. 73), ainsi que les fours à ciment (ch. 11).
 2 Sont réputés déchets urbains les déchets provenant des ménages ainsi que d’autres
 
 déchets de composition similaire, notamment:
-
-50
-
 a.
 
 les déchets de jardin;
@@ -4099,13 +4086,15 @@ i.
 
 les déchets selon l’annexe 5, ch. 3, al. 2, let. b.
 
+49
+
 814.318.142.1
 
-OPair
+Protection de l'équilibre écologique
 
-3 Sont réputés déchets spéciaux les déchets mentionnés dans l’ordonnance du 12 no-
+3 Sont réputés déchets spéciaux les déchets désignés comme tels dans la liste des
 
-vembre 198646 sur les mouvements de déchets spéciaux (ODS).
+déchets établie en vertu de l’art. 2 de l’ordonnance du 22 juin 2005 sur les mouvements de déchets (OMD)46.
 
 712
 
@@ -4154,6 +4143,8 @@ Valeurs limites d’émission
 1 Les émissions ne dépasseront pas les valeurs suivantes:
 
 46
+
+50
 
 a.
 
@@ -4204,11 +4195,9 @@ exprimés en acide fluorhydrique:
 
 RS 814.610
 
-51
+Protection de l’air
 
 814.318.142.1
-
-Protection de l'équilibre écologique
 
 h.
 
@@ -4286,13 +4275,13 @@ tallations d’une puissance calorifique inférieure à 350 kW.
 qui, de par leur composition, ne peuvent pas être éliminés en tant que déchets
 urbains.
 
-52
+51
 
 814.318.142.1
 
-OPair
-
 719
+
+Protection de l'équilibre écologique
 
 Incinération de déchets particulièrement dangereux
 pour l’environnement
@@ -4353,13 +4342,13 @@ Plomb et zinc
 
 Les émissions de plomb et de zinc ne dépasseront pas au total 5 mg/m3.
 
-53
+52
 
-814.318.142.1
+Protection de l’air
 
 725
 
-Protection de l'équilibre écologique
+814.318.142.1
 
 Substances organiques
 
@@ -4409,14 +4398,14 @@ Appréciation des émissions
 Pour apprécier si les valeurs limites d’émission sont respectées, on calculera la
 moyenne des émissions mesurées pendant 24 heures d’exploitation.
 
-54
+53
 
 814.318.142.1
 
-OPair
-
 8
 81
+
+Protection de l'équilibre écologique
 
 Autres installations
 Installations dans lesquelles des produits sont directement
@@ -4460,6 +4449,9 @@ Oxydes d’azote et monoxyde de carbone
 1 Les émissions des moteurs à combustion stationnaires d’une puissance calorifique
 
 supérieure à 100 kW ne dépasseront pas les valeurs limites suivantes:
+
+54
+
 a.
 
 monoxyde de carbone
@@ -4479,11 +4471,9 @@ avec des carburants
 400 mg/m3
 250 mg/m3
 
-55
-
 814.318.142.1
 
-Protection de l'équilibre écologique
+Protection de l’air
 
 2 Pour les moteurs à combustion des groupes électrogènes de secours qui sont utilisés
 tout au plus pendant 50 heures par année, l’autorité fixe la limitation préventive des
@@ -4551,13 +4541,13 @@ Oxydes de soufre
 Les émissions d’oxydes de soufre, exprimées en anhydride sulfureux, ne dépasseront
 pas 120 mg/m3 pour un débit massique supérieur ou égal à 2,5 kg/h.
 
-56
+55
 
 814.318.142.1
 
-OPair
-
 836
+
+Protection de l'équilibre écologique
 
 Oxydes d’azote
 
@@ -4612,6 +4602,9 @@ d’aggloméré.
 Poussières
 
 Les émissions sous forme de poussières ne dépasseront pas les valeurs suivantes:
+
+56
+
 a.
 
 dans les effluents gazeux des séchoirs à copeaux:
@@ -4624,13 +4617,11 @@ dans les effluents gazeux des ponceuses:
 
 10 mg/m3
 
-57
-
-814.318.142.1
+Protection de l’air
 
 843
 
-Protection de l'équilibre écologique
+814.318.142.1
 
 Substances organiques
 
@@ -4686,13 +4677,13 @@ Matières organiques
 
 en carbone total, ne dépasseront pas 20 mg/m3.
 
-58
+57
 
 814.318.142.1
 
-OPair
-
 862
+
+Protection de l'équilibre écologique
 
 Monoxyde de carbone
 
@@ -4750,13 +4741,13 @@ compte. L’office fédéral édicte des directives à ce sujet.
 2 Les valeurs limites des émissions au sens de l’annexe 1 ne sont pas applicables aux
 
 engins de chantier ni aux chantiers.
-59
+58
 
-814.318.142.1
+Protection de l’air
 
 89
 
-Protection de l'équilibre écologique
+814.318.142.1
 
 Engins de travail équipés d’un moteur à combustion
 
@@ -4768,11 +4759,11 @@ cela est réalisable sur le plan de la technique et de l’exploitation et écon
 supportable. L’office fédéral édicte des directives à ce sujet.
 2 La limitation des émissions selon l’annexe 1 n’est pas applicable.
 
-60
+59
 
 814.318.142.1
 
-OPair
+Protection de l'équilibre écologique
 
 Annexe 347
 (art. 3, al. 2, let. b)
@@ -4824,6 +4815,8 @@ pas être mesurées périodiquement:
 
 47
 
+60
+
 a.
 
 les installations de combustion fonctionnant moins de 100 heures pendant
@@ -4848,11 +4841,9 @@ Nouvelle teneur selon le ch. II de l’O du 20 nov. 1991 (RO 1992 124). Mise à 
 ch. II des O du 15 déc. 1997 (RO 1998 223) et du 23 juin 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 3561).
 
-61
+Protection de l’air
 
 814.318.142.1
-
-Protection de l'équilibre écologique
 
 e.
 
@@ -4921,13 +4912,14 @@ totale) est déterminante pour la limitation des émissions de chacune des insta
 2 La puissance calorifique totale est la somme des puissances calorifiques de chacune
 
 des installations de combustion composant l’unité d’exploitation.
-3 Les dispositions des al. 1 et 2 ne s’appliquent pas:
 
-62
-
-OPair
+61
 
 814.318.142.1
+
+Protection de l'équilibre écologique
+
+3 Les dispositions des al. 1 et 2 ne s’appliquent pas:
 
 a.
 
@@ -4990,13 +4982,13 @@ Remarque: Cette limite d’émission n’a de sens que pour les installations de
 
 teneur en soufre à l’annexe 5, ch. 11. La limitation des émissions au sens de l’annexe 1, ch. 6, pour les oxydes de soufre n’est pas applicable.
 
-63
+62
 
-814.318.142.1
+Protection de l’air
 
 412
 
-Protection de l'équilibre écologique
+814.318.142.1
 
 Dispositions complémentaires relatives aux émissions
 d’oxyde d’azote
@@ -5042,8 +5034,6 @@ Normes énergétiques
 
 1 Les pertes par les effluents gazeux ne dépasseront pas les valeurs suivantes:
 
-64
-
 a.
 
 chaudières équipées d’un brûleur à air pulsé
@@ -5057,9 +5047,11 @@ allures:
 1. pendant le fonctionnement de la première allure 6 %
 2. pendant le fonctionnement de la seconde allure 8 %
 
+63
+
 814.318.142.1
 
-OPair
+Protection de l'équilibre écologique
 
 2 Lorsqu’il n’est pas possible, sur le plan technique et sur le plan de l’exploitation, ni
 
@@ -5166,15 +5158,15 @@ Utilisation d’huile de chauffage «moyenne» ou «lourde»
 L’huile de chauffage «moyenne» ou «lourde» ne doit pas être utilisée dans les installations ni dans les unités d’exploitation dont la puissance calorifique est inférieure à
 5 MW.
 
-65
+64
 
 814.318.142.1
+
+Protection de l’air
 
 5
 51
 511
-
-Protection de l'équilibre écologique
 
 Installations de combustion alimentées au charbon
 et installations alimentées au bois
@@ -5339,11 +5331,11 @@ et du fluor conformément à l’art. 4; l’annexe 1, ch. 5, ainsi que la limit
 émissions fixée pour les composés du chlore et du fluor à l’annexe 1, ch. 6, ne sont
 pas applicables.
 
-66
+65
 
 814.318.142.1
 
-OPair
+Protection de l'équilibre écologique
 
 3 La valeur limite d’émission pour les oxydes de soufre, fixée à 2000 mg/m3 , est
 
@@ -5384,13 +5376,13 @@ ou égale à 40 kW et alimentées manuellement, ainsi que dans les cheminées, o
 n’utilisera que du bois à l’état naturel et en morceaux, des brindilles et des pives au
 sens de l’annexe 5, ch. 3, al. 1, let. a.
 
-67
+66
 
 814.318.142.1
 
-522
+Protection de l’air
 
-Protection de l'équilibre écologique
+522
 
 Valeurs limites d’émission
 
@@ -5551,13 +5543,13 @@ et pour les substances organiques sous forme de gaz, de vapeur ou de particules
 conformément à l’art. 4; la limitation des émissions fixée pour les composés du
 chlore à l’annexe 1, ch. 6, ainsi que la limitation des émissions fixée pour les substances organiques à l’annexe 1, ch. 7, ne sont pas applicables.
 
-68
+67
 
 814.318.142.1
 
-OPair
-
 523
+
+Protection de l'équilibre écologique
 
 Exigences spéciales pour les installations de combustion
 chargées manuellement
@@ -5599,14 +5591,14 @@ permettant l’embrasement du bois.
 
 une période d’une demi-heure.
 
-69
+68
 
-814.318.142.1
+Protection de l’air
 
 6
 61
 
-Protection de l'équilibre écologique
+814.318.142.1
 
 Installations de combustion alimentées au gaz
 Valeurs limites d’émission
@@ -5670,13 +5662,13 @@ l’annexe 5, ch. 41, let. b, d et e.
 l’annexe 3, ch. 61, ne s’applique pas aux installations selon l’art. 20, al. 1, let. f et g;
 aucune limitation préventive des émissions conformément à l’art. 4 n’est arrêtée.
 
-70
+69
 
 814.318.142.1
 
-OPair
-
 63
+
+Protection de l'équilibre écologique
 
 Normes énergétiques
 
@@ -5737,6 +5729,8 @@ valeur limite pondérée.
 
 Gm = G1 ×
 
+70
+
 E1
 E ( 21 − B1 )
 E ( 21 − B1 )
@@ -5746,11 +5740,9 @@ Etot
 Etot ( 21 − B2 )
 Etot ( 21 − Bn )
 
-71
+Protection de l’air
 
 814.318.142.1
-
-Protection de l'équilibre écologique
 
 Signification:
 = valeur limite pondérée du mélange de combustibles, rapportée à
@@ -5776,8 +5768,6 @@ soufre.
 
 48
 
-72
-
 Remarque: pour les oxydes de soufre, on utilisera les valeurs limites d’émission suivantes:
 a. Pour l’huile «extra-légère»:
 G = 330 mg/m3, rapporté à une teneur en oxygène des effluents gazeux de 3 %
@@ -5785,9 +5775,11 @@ G = 330 mg/m3, rapporté à une teneur en oxygène des effluents gazeux de 3 %
 b. Pour le gaz:
 G = 38 mg/m3, rapporté à une teneur en oxygène des effluents gazeux de 3 % (% vol)
 
+71
+
 814.318.142.1
 
-OPair
+Protection de l'équilibre écologique
 
 Annexe 449
 (art. 3, al. 2, let. c)
@@ -5838,6 +5830,8 @@ EN 677
 49
 50
 
+72
+
 EN 303 et 304
 
 Exigences spéciales (valeurs limites
@@ -5873,11 +5867,9 @@ Nouvelle teneur selon le ch. II de l’O du 23 juin 2004, en vigueur depuis le 1
 (RO 2004 3561).
 Source: Association Suisse de Normalisation (SNV), Bürglistrasse 29, 8400 Winterthour
 
-73
-
 814.318.142.1
 
-Protection de l'équilibre écologique
+Protection de l’air
 
 Type d’installation
 
@@ -5926,8 +5918,6 @@ a.
 
 b.
 
-74
-
 brûleurs à air pulsé fonctionnant à deux allures:
 1. pendant le fonctionnement de la première allure
 2. pendant le fonctionnement de la seconde allure
@@ -5939,9 +5929,11 @@ autres chaudières
 
 93 %
 
+73
+
 814.318.142.1
 
-OPair
+Protection de l'équilibre écologique
 
 Annexe 551
 (art. 21 et 24)
@@ -5990,18 +5982,18 @@ ch. 15252.
 
 52
 
+74
+
 Mise à jour selon le ch. II de l’O du 20 nov. 1991 (RO 1992 124), le ch. I de l’O du
 25 août 1999 (RO 1999 2498) et le ch. II de l’O du 23 juin 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 3561).
 Actuellement: ch. 132.
 
-75
-
 814.318.142.1
 
-132
+Protection de l’air
 
-Protection de l'équilibre écologique
+132
 
 Normes
 
@@ -6058,8 +6050,6 @@ Bois de chauffage
 
 53
 
-76
-
 a.
 
 le bois à l’état naturel et en morceaux, y compris son écorce, par exemple les
@@ -6073,11 +6063,12 @@ bois déchiqueté, les copeaux, la sciure, la poussière d’une ponceuse, les �
 
 Actuellement: ch. 132.
 
-OPair
+75
 
 814.318.142.1
-
 c.
+
+Protection de l'équilibre écologique
 
 les résidus de l’industrie du bois, de son artisanat et des chantiers, dans la
 mesure où le bois n’est pas imprégné d’un enduit ni recouvert d’un revêtement renfermant des composés organo-halogénés.
@@ -6142,13 +6133,13 @@ Normes
 
 La teneur en soufre des gaz selon le ch. 41, let. a et b, ne dépassera pas 190 mg/kg.
 
-77
+76
 
 814.318.142.1
 
-5
+Protection de l’air
 
-Protection de l'équilibre écologique
+5
 
 Essence
 
@@ -6291,11 +6282,11 @@ Applicable à l’essence utilisée du 1er mai au 30 septembre
 Autres mono-alcools dont le point final de distillation n’est pas supérieur au point final de
 distillation de la norme SN EN 228
 
-78
+77
 
 814.318.142.1
 
-OPair
+Protection de l'équilibre écologique
 
 2 A partir du 1er janvier 2009, l’essence pour moteurs ne peut être importée à des fins
 commerciales ou mise dans le commerce que si sa teneur en soufre ne dépasse pas
@@ -6371,12 +6362,11 @@ Pour les qualités hivernales et en dérogation au tableau, l’indice de cétan
 au moins aux exigences des normes EN 590 et SN 181 160-1.
 2 A partir du 1er janvier 2009, l’huile diesel ne peut être importée à des fins commerciales ou mise dans le commerce que si sa teneur en soufre ne dépasse pas 10 mg/kg.
 
-79
+78
+
+Protection de l’air
 
 814.318.142.1
-
-Protection de l'équilibre écologique
-
 Annexe 654
 (art. 6, al. 3)
 
@@ -6417,16 +6407,16 @@ S selon le ch. 9.
 
 54
 
-80
-
 Mise à jour selon le ch. II de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998
 (RO 1998 223).
 
+79
+
 814.318.142.1
 
-OPair
-
 32
+
+Protection de l'équilibre écologique
 
 Détermination de Ho dans chaque cas
 
@@ -6484,13 +6474,13 @@ Hauteur de construction des cheminées
 
 La hauteur de construction H des cheminées sera calculée à l’aide de la formule ciaprès:
 H = H 1 + I1
-81
+80
 
 814.318.142.1
 
-7
+Protection de l’air
 
-Protection de l'équilibre écologique
+7
 
 Normes supplémentaires
 
@@ -6581,14 +6571,13 @@ Monoxyde de carbone
 Oxydes de soufre, exprimés en dioxyde de soufre
 
 100
-
-82
+81
 
 814.318.142.1
 
-OPair
-
 Polluant
+
+Protection de l'équilibre écologique
 
 S (µg/m3)
 
@@ -6639,20 +6628,20 @@ Substances selon l’annexe 1, ch. 8:
 
 1
 
+82
+
 Poussières fines en suspension dont le diamètre aérodynomique est
 inférieur à 10μm).
+
+Protection de l’air
+
+814.318.142.1
 
 83
 
 814.318.142.1
 
-84
-
 Protection de l'équilibre écologique
-
-OPair
-
-814.318.142.1
 
 Détermination du facteur de correction g pour les zones
 de construction et de végétation
@@ -6664,11 +6653,11 @@ I
 
 H1 = hauteur minimale de la cheminée en terrain plat sans obstacles (ch. 4)
 
-85
+84
 
 814.318.142.1
 
-Protection de l'équilibre écologique
+Protection de l’air
 
 Annexe 755
 (art. 2, al. 5)
@@ -6728,12 +6717,7 @@ Poussières en suspension
 20 µg/m3
 50 µg/m3
 
-Plomb (Pb) dans les poussières 500 ng/m3
-en suspension
-
 55
-
-86
 
 Moyenne annuelle (moyenne
 arithmétique)
@@ -6748,25 +6732,31 @@ Moyenne annuelle
 Moyenne sur 24 h; ne doit pas
 être dépassée plus d’une fois
 par année
-Moyenne annuelle
-(moyenne arithmétique)
 
 Mise à jour selon le ch. II de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998
 (RO 1998 223).
 
-814.318.142.1
+85
 
-OPair
+814.318.142.1
 
 Substance
 
-Cadmium (Cd) dans poussières
-en suspension
+Protection de l'équilibre écologique
 
 Valeur limite
 d’immission
 
 Définition statistique
+
+Plomb (Pb) dans les poussières 500 ng/m3
+en suspension
+
+Moyenne annuelle
+(moyenne arithmétique)
+
+Cadmium (Cd) dans poussières
+en suspension
 
 1,5 ng/m3
 
@@ -6821,10 +6811,4 @@ ng = nanogramme;
 1
 Poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 µm.
 
-87
-
-814.318.142.1
-
-88
-
-Protection de l'équilibre écologique
+86
