@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/746"
 title: "Verordnung vom 17. November 2004 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsverordnung, PublV)"
 short: "PublV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/746/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-746-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/746/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-746-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und das Bundesblatt
 170.512.1
 
 (Publikationsverordnung, PublV)
-vom 17. November 2004 (Stand am 14. Dezember 2004)
+vom 17. November 2004 (Stand am 13. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Publikationsgesetz vom 18. Juni 20041 (PublG),
@@ -684,8 +684,9 @@ Bezug von Daten zu Verwertungszwecken
 
 Texte (Daten) verwerten will, kann sich diese Daten in elektronisch aufbereiteter
 und strukturierter Form von der Bundeskanzlei gegen Gebühr liefern lassen. Die
-Gebührenerhebung richtet sich nach der Verordnung der Bundeskanzlei vom
-24. Juni 19999 über die Gebühren für die Abgabe von Rechtsdaten. Auf eine Aufbereitung der Daten für besondere Bedürfnisse besteht kein Anspruch.
+Gebührenerhebung richtet sich nach der Gebührenverordnung Publikationen vom
+23. November 20059.10 Auf eine Aufbereitung der Daten für besondere Bedürfnisse
+besteht kein Anspruch.
 2 Das Herunterladen von Daten zu Verwertungszwecken im Online-Verfahren ist
 
 unentgeltlich.
@@ -698,6 +699,7 @@ Auflagen für die Verwertung von Daten
 gen:
 
 9
+10
 
 a.
 
@@ -717,19 +719,20 @@ d.
 Angaben, welche die Bundeskanzlei zur Qualität der gelieferten Daten
 macht, sind ebenfalls zu veröffentlichen.
 
-e.
-
-Weder in der Werbung noch auf der Verpackung, dem Datenträger oder dem
-elektronischen Medium darf der Eindruck erweckt werden, es handle sich
-um eine amtliche Veröffentlichung.
-
-SR 172.041.12
+SR 172.041.11
+Fassung des Satzes gemäss Art. 8 Abs. 2 der Gebührenverordnung Publikationen vom
+23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 172.041.11).
 
 11
 
 170.512.1
+e.
 
 Amtliche Veröffentlichungen
+
+Weder in der Werbung noch auf der Verpackung, dem Datenträger oder dem
+elektronischen Medium darf der Eindruck erweckt werden, es handle sich
+um eine amtliche Veröffentlichung.
 
 2 Wer Daten nach Artikel 36 bezogen hat, darf diese nur in veredelter Form gegen
 
@@ -788,24 +791,20 @@ Abonnemente
 
 getrennt beim BBL erhältlich. Die Abonnentinnen und Abonnenten erhalten auch
 die Nachträge.
+
+12
+
+Publikationsverordnung
+
 Art. 41
+
+170.512.1
 
 Gebühren
 
 Für die Abonnementsgebühren der gedruckten Ausgabe von AS, SR und Bundesblatt sowie für den Verkauf von Einzelausgaben gilt die Gebührenverordnung
-EDMZ vom 21. Dezember 199410.
-
-10
-
-12
-
-SR 172.041.11
-
-Publikationsverordnung
-
+EDMZ vom 21. Dezember 199411.
 Art. 42
-
-170.512.1
 
 Gratisabgabe
 
@@ -874,6 +873,17 @@ und stückweise unentgeltlich abgeben.
 
 Absätzen 1–3.
 
+11
+
+[AS 1995 153. AS 2005 5433 Art. 8 Abs. 1 Bst. a]. Siehe heute die Gebührenverordnung
+Publikationen vom 23 Nov. 2005 (SR 172.041.11).
+
+13
+
+170.512.1
+
+Amtliche Veröffentlichungen
+
 6. Kapitel: Schlussbestimmungen
 Art. 43
 
@@ -888,12 +898,6 @@ die rechtzeitige Veröffentlichung des Verweises; und
 b.
 
 die Einhaltung der Grundsätze nach den Artikeln 9 und 10.
-
-13
-
-170.512.1
-
-Amtliche Veröffentlichungen
 
 2 Sie bezeichnet die für die Veröffentlichung nach dem PublG zuständige Stelle und
 
@@ -941,29 +945,29 @@ I
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 15. Juni 199811 über die amtlichen Veröffentlichungen;
+Verordnung vom 15. Juni 199812 über die amtlichen Veröffentlichungen;
 
 2.
 
-Verordnung vom 8. April 199812 über die elektronische Publikation von
+Verordnung vom 8. April 199813 über die elektronische Publikation von
 Rechtsdaten.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Handelsregisterverordnung vom 7. Juni 193713
+1. Handelsregisterverordnung vom 7. Juni 193714
 Art. 119
 ...
 
-2. Verordnung vom 3. Dezember 195414
+2. Verordnung vom 3. Dezember 195415
 über die Gebühren für das Handelsregister
 Art. 15 Abs. 1 Ziff. 6 und 7 sowie Abs. 3
 ...
 
-11
 12
 13
 14
+15
 
 [AS 1998 1526, 2000 1294]
 [AS 1998 1492]
