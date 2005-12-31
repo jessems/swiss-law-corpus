@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20050701-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernant l’édiction de la pharmacopée
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 14 juin 2005)
+du 9 novembre 2001 (Etat le 11 octobre 2005)
 
 L’Institut suisse des produits thérapeutiques (institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -29,7 +29,8 @@ Sont reconnues au titre de pharmacopée les éditions suivantes:
 a.
 
 Pharmacopoea Europaea, 5e édition (Ph. Eur. 5), de novembre 20033,
-Addendum 5.1 à la Pharmacopoea Europaea de mars 20043 et Addendum 5.2 à la Pharmacopoea Europaea de mars 20043;
+Addendum 5.1 à la Pharmacopoea Europaea de mars 20043, Addendum 5.2
+à la Pharmacopoea Europaea de mars 20043 et Addendum 5.3 à la Pharmacopoea Europaea de mars 20043;
 
 b.
 
@@ -46,8 +47,8 @@ RO 2001 3008
 1
 RS 812.21
 2
-Nouvelle teneur selon le ch. I de l’O de l’institut du 12 mai 2005, en vigueur depuis le
-1er juillet 2005 (RO 2005 2329).
+Nouvelle teneur selon le ch. I de l’O de l’institut du 22 sept. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 4693).
 3
 Original publié par le Conseil de l’Europe. On peut obtenir l’édition originale française
 à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées par l’O du
