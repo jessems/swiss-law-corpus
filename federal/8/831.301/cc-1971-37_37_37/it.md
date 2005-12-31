@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Ordinanza del 15 gennaio 1971 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (OPC-AVS/AI)"
 short: "OPC-AVS/AI"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20050101-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.301
 
 (OPC-AVS/AI)1 2
-del 15 gennaio 1971 (Stato 23 novembre 2004)
+del 15 gennaio 1971 (Stato 20 dicembre 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20003 sulla parte generale
@@ -203,8 +203,7 @@ complementare è calcolata globalmente;
 
 b.
 
-per gli aventi diritto che vivono separati, la prestazione complementare è
-calcolata individualmente;
+per gli aventi diritto che vivono separati, la prestazione complementare è calcolata individualmente;
 
 2 In caso di calcolo proprio per orfani, è tenuto conto, oltre che di eventuali presta-
 
@@ -327,9 +326,8 @@ Valutazione del reddito in natura
 
 1 Il reddito in natura è valutato secondo le prescrizioni valide per l’assicurazione per
 
-la vecchiaia e i superstiti. Per i figli che non sottostanno all’obbligo di pagare i
-contributi previsti dalla LAVS, il valore del vitto e dell’alloggio è pari alla metà
-delle aliquote previste nell’articolo 11 OAVS32.33
+la vecchiaia e i superstiti. Per i figli che non sottostanno all’obbligo di pagare i contributi previsti dalla LAVS, il valore del vitto e dell’alloggio è pari alla metà delle
+aliquote previste nell’articolo 11 OAVS32.33
 2 ...34
 
 Art. 11a35
@@ -421,9 +419,8 @@ corrisponde almeno:
 
 a.
 
-all’ammontare massimo destinato alla copertura dei bisogni vitali delle
-persone sole secondo l’articolo 3b capoverso 1 lettera a LPC, aumentato di
-un terzo, per un grado di invalidità fra il 40 e meno del 50 per cento;
+all’ammontare massimo destinato alla copertura dei bisogni vitali delle persone sole secondo l’articolo 3b capoverso 1 lettera a LPC, aumentato di un
+terzo, per un grado di invalidità fra il 40 e meno del 50 per cento;
 
 b.
 
@@ -481,17 +478,16 @@ che lavorano nei laboratori di occupazione permanente ai sensi dell’assicurazi
 per l’invalidità, è tenuto in conto come reddito di una attività lucrativa per quanto
 esso fa parte del reddito determinante sottoposto alla contribuzione nell’AVS o ne
 farebbe parte se l’invalido era ancora obbligato alla contribuzione.
-2 Se
+2 Se un assicurato lavora nell’economia domestica o nell’azienda di un parente con-
 
-un assicurato lavora nell’economia domestica o nell’azienda di un parente
-consanguineo, le prestazioni in denaro e in natura che quest’ultimo gli versa sono
-tenute in conto come reddito di un’attività lucrativa per quanto l’assicurato sostituisce un altro salariato.
+sanguineo, le prestazioni in denaro e in natura che quest’ultimo gli versa sono tenute
+in conto come reddito di un’attività lucrativa per quanto l’assicurato sostituisce un
+altro salariato.
 Art. 15a42
 
 Rendita anticipata
 
-In caso di rendita anticipata secondo l’articolo 40 LAVS43, per il calcolo della
-prestazione complementare annua la rendita ridotta è computata come reddito.
+In caso di rendita anticipata secondo l’articolo 40 LAVS43, per il calcolo della prestazione complementare annua la rendita ridotta è computata come reddito.
 
 39
 40
@@ -580,7 +576,7 @@ accessorie è previsto soltanto un forfait.
 Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
 RS 831.20
 Introdotto dal n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2582).
-Introdotto dal n. 1 dell'all. all'O del 27 ott. 2004, in vigore dal 1° gen. 2005
+Introdotto dal n. 1 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4643).
 RS 831.40
 Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992
@@ -713,11 +709,9 @@ f.
 la partecipazione ai costi secondo l’articolo 64 della legge federale del
 18 marzo 199466 sull’assicurazione malattie (LAMal).
 
-2 Il
+2 Il Dipartimento può disciplinare l’ammontare della franchigia da prendere in con-
 
-Dipartimento può disciplinare l’ammontare della franchigia da prendere in
-considerazione nel quadro della partecipazione ai costi.
-
+siderazione nel quadro della partecipazione ai costi.
 59
 60
 61
@@ -1330,8 +1324,8 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 (RU 2002 3726).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3726).
-Introdotto dal n. 3 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594,
-1975 900).
+Introdotto dal n. 3 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1594, 1975 900).
 Nuovo testo giusta l’art. 5 n. 6 dell’O del 21 dic. 1973 che disciplina la graduazione dei
 contributi federali secondo la capacità finanziaria dei Cantoni (RS 613.12).
 Abrogato dal n. I dell’O del 2 dic. 1985 (RU 1985 2019).
@@ -1384,10 +1378,10 @@ alla Fondazione Pro Juventute.
 
 devono preparare un bilancio preventivo annuo sull’uso dei sussidi federali. Sui sussidi e le prestazioni concesse con essi, deve essere tenuta una contabilità separata.
 Eventuali interessi devono essere usati per gli stessi scopi dei sussidi.117
-3 Non più del 10 per cento dei sussidi può servire a compensare le spese d’applica-
+3 Non più del 10 per cento dei sussidi può servire a compensare le spese di appli-
 
-zione comprovate. Per quelle che superano i due milioni di franchi, la percentuale
-massima è del 5 per cento. Sono considerate spese d’applicazione i salari e gli oneri
+cazione comprovate, nella misura in cui questi costi non siano già compensati
+nell’ambito di un contratto di prestazioni con l’AVS o l’AI. Per quelle che superano
 115
 
 Nuovo testo giusta il n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 1994
@@ -1403,8 +1397,11 @@ Nuovo testo giusta il n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 199
 
 OPC-AVS/AI
 
-sociali, le spese per i locali, il segretariato e i trasporti. L’Ufficio federale può stabilire le spese da prendere in considerazione e autorizzare una partecipazione più
-elevata alle spese, quando le prove corrispondenti sono prodotte.118
+i due milioni di franchi la percentuale massima è del 5 per cento. Sono considerate
+spese d’applicazione i salari e gli oneri sociali, le spese per i locali, il segretariato e i
+trasporti. L’Ufficio federale può stabilire le spese da prendere in considerazione e
+autorizzare una partecipazione più elevata alle spese, quando le prove corrispondenti
+sono prodotte.118
 4 L’articolo 42 è applicabile per analogia.
 
 Art. 44
@@ -1449,8 +1446,8 @@ orfani, in quanto queste persone non siano invalide.
 
 118
 
-Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1204).
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5637).
 119 Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
 (RU 1986 1204).
 120 Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
@@ -1558,8 +1555,7 @@ legge federale. Esso può fare controlli complementari presso gli organi cantona
 istituzioni di utilità pubblica.
 3 Se appare che prescrizioni applicabili non sono state osservate, o lo furono erro-
 
-neamente, l’Ufficio federale deve esigere che i difetti siano soppressi entro un
-congruo termine.
+neamente, l’Ufficio federale deve esigere che i difetti siano soppressi entro un congruo termine.
 Art. 51
 
 Rapporti e conti annuali
@@ -1657,8 +1653,7 @@ Art. 55131
 
 Ufficio federale delle assicurazioni sociali
 
-La vigilanza prescritta all’articolo 14 LPC è esercitata dall’Ufficio federale, che
-sorveglia l’applicazione uniforme delle prescrizioni legali e può, a tale scopo e con
+La vigilanza prescritta all’articolo 14 LPC è esercitata dall’Ufficio federale, che sorveglia l’applicazione uniforme delle prescrizioni legali e può, a tale scopo e con
 riserva della giurisprudenza, dare agli organi di esecuzione le istruzioni necessarie
 per l’applicazione delle disposizioni in generale ed in casi particolari.
 Art. 56132
