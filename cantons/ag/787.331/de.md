@@ -1,0 +1,483 @@
+---
+jurisdiction: "AG"
+number: "787.331"
+title: "Verordnung zum Dekret über den Schutz der Landschaft und die Nutzung im Gebiet der Reusstalsanierung"
+lang: "de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/3774/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/1113"
+format: "pdf"
+---
+
+787.331
+
+Verordnung
+zum Dekret über den Schutz der Landschaft und die
+Nutzung im Gebiet der Reusstalsanierung *
+(Reusstalverordnung, RTV)
+Vom 9. Mai 1983 (Stand 1. Januar 2006)
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf die §§ 3 Abs. 2, 5 Abs. 2 und 3 sowie §§ 6–8 des Dekrets über den
+Schutz der Landschaft und die Nutzung im Gebiet der Reusstalsanierung (Reusstaldekret, RTD) vom 19. Januar 1982 1) und die §§ 22 und 23 des Dekrets über den
+Natur- und Landschaftsschutz (NLD) vom 26. Februar 1985 2), *
+beschliesst:
+§ 1
+
+Naturschutzzonen
+a) Verbot von Beeinträchtigungen
+1
+In den Naturschutzzonen ist alles zu unterlassen, was die Pflanzen- und Tierwelt
+beeinträchtigen kann. Verboten ist insbesondere das Verlassen der Wege, das Anzünden von Feuern ausserhalb der hiefür vorgesehenen Stellen, die Durchführung
+von Festen und sportlichen Veranstaltungen sowie in und entlang der Naturschutzzonen das Laufen lassen von Hunden ausserhalb des Jagdbetriebs. *
+2
+In den Stillgewässern ist das Baden und jeder andere Wassersport untersagt.
+3
+…*
+§ 2*
+b) Ausnahmen
+Naturschutzzonen dürfen betreten werden für Unterhaltsarbeiten, für die Überwachung, für wissenschaftliche Untersuchungen und geführte Exkursionen im Einvernehmen mit dem Departement Bau, Verkehr und Umwelt.
+
+1
+
+1)
+2)
+
+SAR 787.330
+SAR 785.110
+
+* Änderungstabellen am Schluss des Erlasses
+AGS Bd. 11 S. 45
+
+1
+
+787.331
+2
+
+Die Ausübung privater Fischereirechte bleibt im Rahmen der gesetzlichen Bestimmungen gestattet, soweit die übrige Pflanzen- und Tierwelt nicht gestört wird.
+Das Departement Bau, Verkehr und Umwelt kann hiefür mit den Fischenzinhabern
+Vereinbarungen abschliessen.
+
+§ 3
+c) Nutzung und Unterhalt
+Im Streuland (Flachmoore) ist mit dem traditionellen Streuschnitt das Fortbestehen
+der schützenswerten Vegetation, Flora und Fauna sicherzustellen; dieser erfolgt in
+der Regel nach Mitte September. Für andere Bewirtschaftungsformen wie zum Beispiel die extensive Beweidung, für die Nutzung der übrigen Flächen in den Naturschutzzonen sowie für Eingriffe, die über den Unterhalt hinausgehen, ist die Zustimmung des Departements Bau, Verkehr und Umwelt einzuholen. *
+2
+Der Wald in den Naturschutzzonen dient der Erhaltung natürlicher Bestockungen.
+Entwicklungen und Veränderungen im Bestandesgefüge sollen möglichst naturnah
+ablaufen können.
+3
+Die forstlichen Eingriffe in den Wäldern des Kantons Aargau und der Stiftung
+Reusstal konzentrieren sich auf Massnahmen mit den folgenden Zwecken: *
+a)
+Abwehr von Schäden an Ufern und benachbarten Waldbeständen;
+b)
+Sicherstellen der natürlichen Verjüngung;
+c)
+Fördern von auentypischen Pflanzen- und Tierarten, Strukturen und Prozessen.
+4
+Die übrigen Wälder unterstehen den Bestimmungen über die naturschützerisch
+besonders wertvollen Flächen des Waldgesetzes des Kantons Aargau (AWaG) vom
+1. Juli 1997 1). *
+5
+Für sämtliche Holzschläge innerhalb der Naturschutzzonen ist eine Bewilligung
+des Kreisforstamts erforderlich. *
+1
+
+§ 4*
+d) Organisation der Arbeiten
+Die notwendigen Nutzungs- und Unterhaltsarbeiten werden jährlich durch das
+Departement Bau, Verkehr und Umwelt angeordnet, soweit hierüber nicht bereits
+Verträge mit Dritten abgeschlossen sind. Die Arbeiten sind nach Möglichkeit ansässigen Landwirten zu übertragen.
+2
+Das Departement Bau, Verkehr und Umwelt kann private Organisationen mit der
+Planung und Durchführung beauftragen.
+1
+
+§ 5
+
+Staustrecke der Reuss
+a) Wasservogelschutzgebiet
+1
+Die Staustrecke der Reuss zwischen dem Kraftwerk Bremgarten-Zufikon und der
+Brücke Rottenschwil mit dem Flachsee Unterlunkhofen ist Wasservogelschutzgebiet. Massgebend für die Abgrenzungen ist der Plan 1:18'750.
+1)
+
+2
+
+SAR 931.100
+
+787.331
+2
+
+Störungen, welche die Brut-, Rast-, Mauser- und Überwinterungsfunktion des Gebietes für Wat- und Wasservögel beeinträchtigen, sind nicht gestattet.
+3
+Für Jagd und Hege gelten die nachfolgenden Sondervorschriften, welche durch
+eine Vereinbarung zwischen den beteiligten Gemeinden und Jagdgesellschaften
+sowie der Stiftung Reusstal durch zusätzliche, strengere Bestimmungen ergänzt
+werden können. Eine solche Vereinbarung bedarf nach Anhörung der Kommission
+gemäss § 9 dieser Verordnung der Genehmigung durch die zuständigen Departemente.
+4
+Im Wasservogelschutzgebiet beschränkt sich die Jagd hinsichtlich sämtlichem
+jagdbaren und nicht jagdbaren Wild auf Hegemassnahmen sowie auf jagd- und seuchenpolizeiliche Aufgaben. Das Departement Bau, Verkehr und Umwelt kann regulierende jagdliche Massnahmen nach Anhörung der Stiftung Reusstal anordnen. *
+5
+Das Wasservogelschutzgebiet ist Teil des betreffenden Jagdrevieres. Hegemassnahmen sowie jagd- und seuchenpolizeiliche Aufgaben werden durch die zuständige
+Jagdgesellschaft ausgeübt. Die Jagdgesellschaft ist berechtigt, die für den Schutz der
+Wasservögel notwendigen Einrichtungen aufzustellen und zu unterhalten. Hinsichtlich Wildschadenverhütung und -vergütung gelten die ordentlichen jagdrechtlichen
+Bestimmungen.
+§ 6
+b) Flachsee
+Jedes Betreten des Gebietes des Flachsees Unterlunkhofen ist, vorbehältlich der
+Absätze 2 und 3, untersagt. Das gilt insbesondere für den Bootsverkehr, das Baden
+und das Fischen.
+2
+Die 25 Meter breite Fahrrinne am linken Damm ist für die Durchfahrt von Booten
+zwischen dem 16. März und dem 31. Oktober offen; dabei gelten die Bestimmungen
+der Verordnung über die Schifffahrt vom 26. Januar 1981 1).
+3
+Das Departement Bau, Verkehr und Umwelt kann das Befischen des Flachsees
+nach Anhörung der Fischereikommission Bremgarten und der Stiftung Reusstal
+ausnahmsweise bewilligen, wenn aussergewöhnliche Umstände dies erfordern. *
+1
+
+§ 7
+Naturobjekte
+Als Naturobjekte im Sinne von § 3 des Dekretes gelten ausserhalb der Naturschutzzonen stehende Einzelbäume, Baumgruppen und Hecken, die mit dem auf
+Grund der Neuzuteilung erlassenen Landschaftsgestaltungsplan als geschützt bezeichnet worden sind. Sie werden im Grundbuch angemerkt und sind vom Grundeigentümer zu dulden.
+2
+Die Objekte gemäss Absatz 1 erfüllen die Voraussetzungen für die Aufnahme in
+Vereinbarungen gemäss § 3 der Verordnung über die Abgeltung ökologischer Leistungen (Öko-Verordnung, ÖkoV) vom 26. Mai 1999 2). *
+3
+…*
+1
+
+1)
+2)
+
+SAR 997.111
+SAR 910.131
+
+3
+
+787.331
+4
+
+Pflanzungen für den Ersatz abgehender geschützter Einzelbäume sind unter der
+Aufsicht der Kommission nach § 9 dieser Verordnung vorzunehmen.
+
+§ 8*
+Vollzug
+Der Vollzug dieser Verordnung ist Sache des Departements Bau, Verkehr und
+Umwelt, soweit keine anderen Zuständigkeiten bestehen.
+2
+Das Departement Bau, Verkehr und Umwelt kann für Informations- und Aufsichtsaufgaben Hilfskräfte beiziehen. Diese haben in Zusammenarbeit mit den Gemeindebehörden und der Kantonspolizei dafür zu sorgen, dass die Bestimmungen
+des Reusstaldekrets und weitere umweltrechtliche Bestimmungen im Dekretsperimeter eingehalten werden. Sie erhalten einen Ausweis und können Übertretungen
+zur Anzeige bringen.
+1
+
+§ 9
+Beratende Kommission
+Die beratende Kommission nach § 8 des Dekrets besteht aus neun Mitgliedern,
+nämlich *
+a)
+zwei oder drei Personen, welche die Gemeinderäte des Dekretsperimeters
+vertreten,
+b)
+einer Person, welche die Landwirtschaft des Dekretsperimeters vertritt,
+c)
+einer Person, welche die Abteilung Landwirtschaft des Departements Finanzen und Ressourcen vertritt,
+d) * einer Person, welche die Abteilung Wald des Departements Bau, Verkehr und
+Umwelt vertritt,
+e)
+einer Person, welche die Stiftung Reusstal vertritt; ist sie Mitglied der Geschäftsleitung, so ist eine Wiederwahl unabhängig von der Dauer ihrer Kommissionszugehörigkeit möglich;
+f)
+einer Person, welche die Jägerschaft vertritt, und
+g)
+zwei Personen, welche das Departement Bau, Verkehr und Umwelt vertreten.
+Den Vorsitz führt eine Person aus der Vertretung des Departements Bau, Verkehr
+und Umwelt.
+2
+Die Kommissionsmitglieder werden vom Regierungsrat auf die ordentliche Amtsperiode von vier Jahren gewählt. Die Perimetergemeinden haben ein Vorschlagsrecht für ihre Vertreter und den Vertreter der Landwirtschaft des Gebietes. Der aargauische Jagdschutzverein schlägt den Vertreter der Jägerschaft vor.
+1
+
+§ 10
+1
+Die Kommission wird vom Vorsitzenden einberufen.
+2
+Sie berät insbesondere folgende Fragen: *
+a)
+Veränderungen und Eingriffe in den Wasserhaushalt der Reussebene;
+b)
+Hochwassersicherheit;
+c)
+Nutzungskonflikte und Erholungslenkung;
+d)
+weitere Themen von regionaler Bedeutung.
+4
+
+787.331
+3
+
+Regierungsrat und Departement Bau, Verkehr und Umwelt können die Stellungnahme zu weiteren Gegenständen einholen, ebenso kann die Kommission von sich
+aus offene Fragen aufgreifen. *
+§ 11
+Inkrafttreten
+1
+Diese Verordnung tritt am 9. Mai 1983 in Kraft. Sie ist in der Gesetzessammlung
+zu publizieren.
+2
+Die Sondervorschriften gemäss § 5 Abs. 3–5 dieser Verordnung treten vorbehältlich § 11 Abs. 3 am 1. April 1986 in Kraft.
+3
+Für das Wasservogelschutzgebiet im Umfang des Flachsees setzt der Regierungsrat
+die Sondervorschriften gemäss § 5 Abs. 3–5 dieser Verordnung in Kraft, sobald die
+Zustimmungen der betroffenen Jagdgesellschaften (§ 5 Abs. 2 des aargauischen
+Jagdgesetzes 1)) vorliegen.
+
+Aarau, den 9. Mai 1983
+
+Regierungsrat Aargau
+Landammann
+SCHMID
+Staatsschreiber
+SIEBER
+
+1)
+
+SAR 933.100
+
+5
+
+787.331
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+12.03.2003
+12.03.2003
+12.03.2003
+12.03.2003
+12.03.2003
+12.03.2003
+12.03.2003
+12.03.2003
+12.03.2003
+12.03.2003
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+23.11.2005
+
+6
+
+Inkrafttreten
+27.04.2003
+27.04.2003
+27.04.2003
+27.04.2003
+27.04.2003
+27.04.2003
+27.04.2003
+27.04.2003
+27.04.2003
+27.04.2003
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.01.2006
+
+Element
+Erlasstitel
+Ingress
+§ 1 Abs. 1
+§ 1 Abs. 3
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 3 Abs. 5
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 10 Abs. 2
+§2
+§ 3 Abs. 1
+§4
+§ 5 Abs. 4
+§ 6 Abs. 3
+§8
+§ 9 Abs. 1
+§ 10 Abs. 3
+§ 9 Abs. 1, lit. d)
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2005 S. 441
+AGS 2005 S. 441
+AGS 2005 S. 441
+AGS 2005 S. 441
+AGS 2005 S. 442
+AGS 2005 S. 442
+AGS 2005 S. 442
+AGS 2005 S. 442
+AGS 2005 S. 764
+
+787.331
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlasstitel
+Ingress
+§ 1 Abs. 1
+§ 1 Abs. 3
+§2
+§ 3 Abs. 1
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 3 Abs. 5
+§4
+§ 5 Abs. 4
+§ 6 Abs. 3
+§ 7 Abs. 2
+§ 7 Abs. 3
+§8
+§ 9 Abs. 1
+§ 9 Abs. 1, lit. d)
+§ 10 Abs. 2
+§ 10 Abs. 3
+
+Beschluss
+12.03.2003
+12.03.2003
+12.03.2003
+12.03.2003
+10.08.2005
+10.08.2005
+12.03.2003
+12.03.2003
+12.03.2003
+10.08.2005
+10.08.2005
+10.08.2005
+12.03.2003
+12.03.2003
+10.08.2005
+10.08.2005
+23.11.2005
+12.03.2003
+10.08.2005
+
+Inkrafttreten
+27.04.2003
+27.04.2003
+27.04.2003
+27.04.2003
+01.09.2005
+01.09.2005
+27.04.2003
+27.04.2003
+27.04.2003
+01.09.2005
+01.09.2005
+01.09.2005
+27.04.2003
+27.04.2003
+01.09.2005
+01.09.2005
+01.01.2006
+27.04.2003
+01.09.2005
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2005 S. 441
+AGS 2005 S. 441
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2005 S. 441
+AGS 2005 S. 441
+AGS 2005 S. 442
+AGS 2003 S. 105
+AGS 2003 S. 105
+AGS 2005 S. 442
+AGS 2005 S. 442
+AGS 2005 S. 764
+AGS 2003 S. 105
+AGS 2005 S. 442
+
+7
+
+Anhang
+
+787.331
+
+Anhang
+
+1
+
+787.331
+
+2
+
+Anhang
