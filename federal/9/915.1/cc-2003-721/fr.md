@@ -4,8 +4,8 @@ sr: "915.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/721"
 title: "Ordonnance du 26 novembre 2003 sur la vulgarisation agricole et la vulgarisation en économie familiale rurale (Ordonnance sur la vulgarisation agricole)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/721/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-721-20040101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/721/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-721-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en économie familiale rurale
 915.1
 
 (Ordonnance sur la vulgarisation agricole)
-du 26 novembre 2003 (Etat le 22 décembre 2003)
+du 26 novembre 2003 (Etat le 27 juin 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 138, al. 3, et 177 de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -271,14 +271,20 @@ pour autant qu’elle soit fondée, l’office peut prolonger le délai.
 4 En cas de besoin dûment établi et en fonction du crédit disponible, l’office peut
 
 accorder des avances allant jusqu’à 80 % de l’aide financière prévisible ou garantie.
+5 L’aide financière accordée aux services de vulgarisation des cantons et aux orga-
+
+nisations en vertu de l’art. 12 est versée l’année suivante (versement après coup).4
 
 2
 3
+4
 
 4
 
 RS 613.1
 RS 916.013
+Introduit par le ch. I de l'O du 9 juin 2006, en vigueur depuis le 1er janv. 2006
+(RO 2006 2497).
 
 Vulgarisation agricole
 
@@ -313,26 +319,31 @@ Art. 12
 
 Services de vulgarisation
 
-1 Pour les services de vulgarisation, le taux de contribution, exprimé en % des frais
+1 Pour les services de vulgarisation, le taux de contribution s’élève au maximum aux
 
-imputables, est de:
+pourcentages suivants des frais imputables:
 a.
 
-22 à 38 % pour les prestations des services cantonaux de vulgarisation en région de plaine;
+pour les prestations des services cantonaux de vulgarisation en région de
+plaine: 22 % aux cantons à la capacité financière la plus élevée et 38 % aux
+cantons à la capacité financière la plus faible;
 
 b.
 
-40 à 65 % pour les prestations des services cantonaux de vulgarisation en région de montagne selon l’ordonnance du 7 décembre 1998 sur les zones
-agricoles4;
+pour les prestations des services cantonaux de vulgarisation en région de
+montagne selon l’ordonnance du 7 décembre 1998 sur les zones agricoles5:
+40 % aux cantons à la capacité financière la plus élevée et 65 % aux cantons
+à la capacité financière la plus faible;
 
 c.
 
-23 à 43 % pour les prestations fournies par les services cantonaux de vulgarisation pour l’économie familiale rurale;
+pour les prestations des services cantonaux de vulgarisation pour l’économie
+familiale rurale: 23 % aux cantons à la capacité financière la plus élevée et
+43 % aux cantons à la capacité financière la plus faible;
 
 d.
 
-43 % pour les prestations des services de vulgarisation opérant au niveau
-interrégional ou à l’échelle nationale.
+pour les prestations des services de vulgarisation opérant au niveau interrégional ou à l’échelle nationale: 43 %.6
 
 2 Sont imputables les traitements et les honoraires des personnes chargées de la vul-
 
@@ -346,9 +357,12 @@ Centrales de vulgarisation
 fait en fonction des frais imputables pour les prestations reconnues et des dépenses
 faisant l’objet d’un règlement contractuel.
 
-4
+5
+6
 
 RS 912.1
+Nouvelle teneur selon le ch. I de l'O du 9 juin 2006, en vigueur depuis le 1er janv. 2006
+(RO 2006 2497).
 
 5
 
@@ -372,17 +386,18 @@ Art. 14
 
 Formation et perfectionnement des vulgarisateurs
 
-1 Pour la formation et le perfectionnement des vulgarisateurs, le taux de contribu-
+1 Pour la formation et le perfectionnement des vulgarisateurs, le taux de contribution
 
-tion, exprimé en % des frais imputables, est de:
+s’élève au maximum aux pourcentages suivants des frais imputables:
 a.
 
-22 à 38 % pour les cantons;
+pour les cantons: 22 % aux cantons à la capacité financière la plus élevée et
+38 % aux cantons à la capacité financière la plus faible;
 
 b.
 
-43 % pour les services de vulgarisation opérant au niveau interrégional ou à
-l’échelle nationale.
+pour les services de vulgarisation opérant au niveau interrégional ou à
+l’échelle nationale: 43 %.7
 
 2 Sont imputables:
 
@@ -414,11 +429,11 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-l’ordonnance du 13 décembre 1993 sur la formation professionnelle agricole5;
+l’ordonnance du 13 décembre 1993 sur la formation professionnelle agricole8;
 
 2.
 
-l’ordonnance du 27 novembre 1989 sur la formation en économie familiale6.
+l’ordonnance du 27 novembre 1989 sur la formation en économie familiale9.
 
 Art. 16
 
@@ -426,10 +441,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-5
-6
+7
+8
+9
 
 6
 
+Nouvelle teneur selon le ch. I de l'O du 9 juin 2006, en vigueur depuis le 1er janv. 2006
+(RO 2006 2497).
 [RO 1994 38 802, 1995 5519, 1999 303 ch. I 11]
 [RO 1989 2425, 1998 1822 art. 28]
