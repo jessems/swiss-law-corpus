@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Legge federale del 20 giugno 1952 sugli assegni familiari nell'agricoltura (LAF)"
 short: "LAF"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20050701-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli assegni familiari nell’agricoltura (LAF)1
 
 836.1
 
-del 20 giugno 1952 (Stato 22 marzo 2005)
+del 20 giugno 1952 (Stato 29 novembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 3 lettera b e 64bis della Costituzione federale2;3
@@ -130,10 +130,10 @@ i figli;
 RS 830.1
 Nuovo testo giusta il n. I della LF del 14 dic. 1973, in vigore dal 1° apr. 1974
 (RU 1974 689; FF 1973 I 1151).
-Ora: l’assegno mensile per i figli è portato, per i primi due figli a 170 franchi nelle regioni
-di pianura e a 190 franchi nelle regioni di montagna; per il terzo figlio e ogni figlio
-seguente, l’assegno è portato a 175 franchi nelle regioni di pianura e a 195 franchi nelle
-regioni di montagna (art. 2 dell’O del 26 nov. 2003 – RS 836.13).
+Ora: l’assegno mensile per i figli è portato, per i primi due figli a 175 franchi nelle regioni
+di pianura e a 195 franchi nelle regioni di montagna; per il terzo figlio e ogni figlio
+seguente, l’assegno è portato a 180 franchi nelle regioni di pianura e a 200 franchi nelle
+regioni di montagna (art. 2 dell’O del 9 nov. 2005 – RS 836.13).
 Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
 (RU 1984 350 352; FF 1983 IV 205).
 Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
@@ -205,8 +205,8 @@ Nuova denominazione giusta il n. II della LF del 16 mar. 1962 (RU 1962 815).
 Di tale modificazione è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 1980
 (RU 1980 276 280; FF 1979 II 693).
-Ora: 30 000 fr. (art. 1 dell’O del 26 nov. 2003 – RS 836.13).
-Ora: 5 000 fr. (art. 1 dell’O del 26 nov. 2003 – RS 836.13).
+Ora: 30 000 fr. (art. 1 dell’O del 9 nov. 2005 – RS 836.13).
+Ora: 5 000 fr. (art. 1 dell’O del 9 nov. 2005 – RS 836.13).
 
 3
 
@@ -228,8 +228,11 @@ minanti per la delimitazione delle regioni di montagna.
 2 Le aziende separate, cioè quelle situate in parte in regioni di pianura e in parte in
 
 regioni di montagna, devono essere considerate aziende di montagna se la parte economicamente più rilevante dell’azienda si trova in regione montana.
-3 Le aziende separate sono classificate dall’Ufficio federale delle assicurazioni sociali, d’intesa con l’Ufficio federale dell’agricoltura21 e dopo aver sentito i Cantoni
-interessati.
+3 Le
+
+aziende separate sono classificate dall’Ufficio federale delle assicurazioni
+sociali, d’intesa con l’Ufficio federale dell’agricoltura21 e dopo aver sentito i Cantoni interessati.
+
 4 Contro le decisioni concernenti la classificazione delle aziende separate, pronun-
 
 ciate dall’Ufficio federale delle assicurazioni sociali, gli interessati possono ricorrere, entro trenta giorni dalla notificazione, alla Commissione federale di ricorso per
@@ -244,7 +247,8 @@ Specie e ammontare degli assegni
 di ogni figlio secondo l’articolo 9. Esso ammonta, per i primi due figli, a 80 franchi
 il mese nelle regioni di pianura e a 100 franchi il mese nelle regioni di montagna e,
 per il terzo figlio e ogni figlio seguente, a 90 franchi nelle regioni di pianura e a
-110 franchi nelle regioni di montagna24. Per la graduazione delle prestazioni, è determinante il numero dei figli per i quali il piccolo contadino ha diritto agli assegni.
+110 franchi nelle regioni di montagna24. Per la graduazione delle prestazioni, è
+determinante il numero dei figli per i quali il piccolo contadino ha diritto agli assegni.
 2 Il Consiglio federale adatta periodicamente gli ammontari degli assegni per i figli,
 
 tenendo conto dell’evoluzione economica e di quella degli ammontari previsti nelle
@@ -266,10 +270,10 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 198
 (RU 1984 350 352; FF 1983 IV 205).
 Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
 (RU 1984 350 352; FF 1983 IV 205).
-Ora: l’assegno mensile per i figli è portato, per i primi due figli a 170 franchi nelle regioni
-di pianura e a 190 franchi nelle regioni di montagna; per il terzo figlio e ogni figlio
-seguente, l’assegno è portato a 175 franchi nelle regioni di pianura e a 195 franchi nelle
-regioni di montagna (art. 2 dell’O del 26 nov. 2003 – RS 836.13).
+Ora: l’assegno mensile per i figli è portato, per i primi due figli a 175 franchi nelle regioni
+di pianura e a 195 franchi nelle regioni di montagna; per il terzo figlio e ogni figlio
+seguente, l’assegno è portato a 180 franchi nelle regioni di pianura e a 200 franchi nelle
+regioni di montagna (art. 2 dell’O del 9 nov. 2005 – RS 836.13).
 
 Assegni familiari nell'agricoltura – LF
 
@@ -665,7 +669,7 @@ di applicazione del regolamento (CEE) n. 1408/71 (GU L 74 del 27 mar. 1972)
 (consolidato dal regolamento (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del
 30 gen. 1997); modificato l’ultima volta dal regolamento (CE) n. 307/1999 del Consiglio,
 dell’8 feb. 1999, GU L 38 del 12 feb. 1999.
-RS 0.831.109.268.1/.11. Non ancora pubblicato nella RU.
+RS 0.831.109.268.1/.11
 La versione provvisoria e consolidata del testo dei regolamenti n. 1408/71 e n. 574/72,
 con le modifiche introdotte dal regolamento (CE) n. 307/1999 del Consiglio, è ottenibile
 presso l’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa tuttavia fede
