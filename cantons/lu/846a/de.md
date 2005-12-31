@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "846a"
 title: "Beschluss über die Bekämpfung der Rinderseuche IBR-IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse Vulvovaginitis)"
 lang: "de"
-version: "1983-01-01"
-source: "https://www.lexfind.ch/tolv/58565/de"
+version: "2006-01-01"
+source: "https://www.lexfind.ch/tolv/58568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11076"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Beschluss
 über die Bekämpfung der Rinderseuche IBR-IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse
 Vulvovaginitis)
 vom 27. Dezember 1982 *
-Der Regierungsrat des Kantons Luzern,
-gestützt auf Art. 9 des Tierseuchengesetzes vom 1. Juli 1966 1 und Art. 42a und 62.3 der Tierseuchenverordnung vom 15.
 
-Dezember 1967, in der Fassung vom 7. Juli 1982 2,
+Der Regierungsrat des Kantons Luzern,
+gestützt auf Art. 9 des Tierseuchengesetzes vom 1. Juli 1966 1 und Art. 42a und 62.3 der
+Tierseuchenverordnung vom 15. Dezember 1967, in der Fassung vom 7. Juli 1982 2 ,
 auf Antrag des Sanitätsdepartementes,
 
 beschliesst:
@@ -29,8 +29,9 @@ Die Milchviehbestände sind jährlich zweimal durch serologische Untersuchung vo
 IBR-IPV-Infektionen zu kontrollieren.
 1
 
-Das Kantonale Laboratorium untersucht die Kannenmilchproben, die durch die Ortsexperten in den
-Milchannahmestellen erhoben werden, und meldet die Befunde dem Kantonstierarzt.
+Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz 2a untersucht die
+Kannenmilchproben, die durch die Ortsexperten in den Milchannahmestellen erhoben werden, und meldet
+die Befunde dem Kantonstierarzt.
 2
 
 Der Kantonstierarzt beauftragt den Kontrolltierarzt, verdächtige und verseuchte Bestände blutserologisch zu
@@ -66,8 +67,6 @@ grünen tierärztlichen Zeugnis begleitet sind, das bestätigt, dass eine blutse
 länger als sechs Wochen zurückliegt, einen negativen Befund ergeben hat und der Herkunftsbestand
 anerkannt frei ist von IBR-IPV.
 1
-
-2
 
 2
 
@@ -115,9 +114,8 @@ Tierseuchenkasse übernommen.
 
 Strafbestimmungen
 
-Wer den Vorschriften dieses Beschlusses zuwiderhandelt, wird gemäss den Strafbestimmungen der Art. 47, 48 und 50 des Tierseuchengesetzes
-4 bestraft.
-
+Wer den Vorschriften dieses Beschlusses zuwiderhandelt, wird gemäss den Strafbestimmungen der Art. 47,
+48 und 50 des Tierseuchengesetzes 4 bestraft.
 §8
 
 Inkrafttreten
@@ -129,3 +127,12 @@ Luzern, 27. Dezember 1982
 Im Namen des Regierungsrates
 Der Schultheiss: Gut
 Der Staatsschreiber: Schwegler
+
+* G 1983 44. Vom Bundesrat am 3. Februar 1983 genehmigt.
+1 SR 916.40
+2 SR 916.401
+2a Gemäss Änderung vom 17. Februar 2006 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2006 (G 2006 37), wurde die Bezeichnung «Kantonales
+Laboratorium» durch «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+3 SR 916.401
+4 SR 916.40
