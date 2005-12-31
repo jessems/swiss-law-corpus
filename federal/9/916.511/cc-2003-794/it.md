@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordinanza dell'UFAG del 2 dicembre 2003 concernente i Paesi esentati dall'obbligo di dichiarazione in virtù dell'ordinanza sulle dichiarazioni agricole (Elenco dei Paesi ODAgr)"
 lang: "it"
-version: "2005-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20051201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20051201-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’UFAG
 concernente i Paesi esentati dall’obbligo di dichiarazione
 in virtù dell’ordinanza sulle dichiarazioni agricole
 (Elenco dei Paesi ODAgr)
-del 2 dicembre 2003 (Stato 20 dicembre 2005)
+del 2 dicembre 2003 (Stato 17 gennaio 2006)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 7 capoverso 1 dell’ordinanza del 26 novembre 20031 sulle
@@ -74,50 +74,51 @@ Paese
 
 Base legale
 
+Categoria di animali
+
+Divieto
+equiparabile per
+
 Austria
-Direttiva 70/524/CEE del
+Regolamento (CE) n. 1831/2003 Bovini, equini, ovini, Ormoni e ASAM
 Belgio
-Consiglio, del 23 novembre
+del Parlamento europeo e del
+caprini, suini, pollame
 Cipro
-1970
+Consiglio, del 22 settembre 2003, domestico, conigli
 Danimarca
+sugli additivi destinati
+domestici, selvaggina
 Estonia
-Direttiva 96/22/CE del ConsiFinlandia
-glio, del 29 aprile 1996 concerFrancia
-nente il divieto d’utilizzazione
+all’alimentazione animale
+da allevamento biunguFinlandia
+lata
+Francia
 Germania
-di talune sostanze ad azione
+Direttiva 96/22/CEE del
 Gran Bretagna
-ormonale, tireostatica e delle
+Consiglio, del 29 aprile 1996
 Grecia
-sostanze β-agoniste nelle
+concernente il divieto
 Irlanda
-produzioni animali e che
-Italia
-abroga le direttive 81/602/CEE,
-Lettonia
-88/146/CEE e 88/299/CEE
+d’utilizzazione di talune sostanItalia
+ze ad azione ormonale, tireostaLettonia
+tica e delle sostanze β-agoniste
 Lituania
+nelle produzioni animali e che
 Lussemburgo
-Direttiva 96/22/CE del ConsiMalta
-glio del 29 aprile 1996 concerPaesi Bassi
-nente il divieto d’utilizzazione
-Polonia
-di talune sostanze ad azione
-Portogallo
-ormonale, tireostatica e delle
-Repubblica Ceca sostanze β-agoniste nelle
-Slovacchia
-produzioni animali e che
-Slovenia
 abroga le direttive 81/602/CEE,
-Spagna
+Malta
 88/146/CEE e 88/299/CEE
+Paesi Bassi
+Polonia
+Portogallo
+Repubblica Ceca
+Slovacchia
+Slovenia
+Spagna
 Svezia
 Ungheria
-Regolamento (CEE) 2092/91
-del Consiglio, del 24 giugno
-1991
 Argentina
 
 Resolución N° 345/1994
@@ -128,22 +129,6 @@ Australia
 National Registration
 Authority (NRA)
 
-Categoria di animali
-
-Bovini, equini, ovini, Ormoni e ASAM
-caprini, selvaggina da
-allevamento biungulata,
-faraone, oche, anatre,
-piccioni e quaglie da
-allevamento
-
-Suini, polli da ingrasso, Ormoni
-tacchini da ingrasso,
-conigli domestici
-
-Suini, polli da ingrasso, Ormoni e ASAM
-tacchini da ingrasso di
-produzione biologica
 Equini, selvaggina da Ormoni e ASAM
 allevamento biungulata
 Bovini, ovini, caprini, Ormoni
@@ -158,14 +143,11 @@ Pollame domestico
 
 2
 
-Divieto
-equiparabile per
-
 Ormoni
 
 Aggiornato giusta i n. I delle O dell’UFAG del 1° giu. 2004 (RU 2004 2977),
 del 1° lug. 2004 (RU 2004 3533), del 29 lug. 2004 (RU 2004 3647), del 29 ott. 2004
-(RU 2004 4547) e del 1° dic. 2005 (RU 2005 5653).
+(RU 2004 4547), del 1° dic. 2005 (RU 2005 5653) e del 20 dic. 2005 (RU 2006 65).
 
 916.511
 
