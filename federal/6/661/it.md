@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
 title: "Legge federale del 12 giugno 1959 sulla tassa d'esenzione dall'obbligo militare (LTEO)"
 short: "LTEO"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2035_2097_2125-20050701-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2035_2097_2125-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla tassa d’esenzione dall’obbligo militare (LTEO)1
 
 661
 
-del 12 giugno 1959 (Stato 12 luglio 2005)
+del 12 giugno 1959 (Stato 9 agosto 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 18 capoverso 4 e 45bis capoverso 2 della Costituzione federale2;3
@@ -379,19 +379,18 @@ Deduzioni
 
 1 Sono dedotti dal reddito netto:
 
+a.52 5500 franchi per gli assoggettati coniugati che vivono in comunione domestica, nonché per gli assoggettati vedovi, separati legalmente o di fatto,
+divorziati e celibi, che vivono nella medesima economia domestica con figli
+o persone bisognose al cui sostentamento provvedono in modo essenziale;
+
 47
 48
 49
 50
 51
+52
 
 6
-
-a.
-
-5000 franchi per gli assoggettati coniugati che vivono in comunione domestica, nonché per gli assoggettati vedovi, separati legalmente o di fatto,
-divorziati e celibi, che vivono nella medesima economia domestica con figli
-o persone bisognose al cui sostentamento provvedono in modo essenziale;
 
 b.
 
@@ -403,11 +402,6 @@ c.
 le prestazioni imponibili che l’assoggettato riceve dall’assicurazione militare, dall’assicurazione per l’invalidità, dall’Istituto nazionale svizzero d’assicurazione contro gli infortuni o da un altro istituto d’assicurazione infortuni,
 malattie o invalidità di diritto pubblico o privato;
 
-d.
-
-le spese di sostentamento provate causate da invalidità, qualora l’assoggettato non benefici per le medesime di alcuna prestazione di assicurazioni di
-diritto pubblico o privato.
-
 Abrogato dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
@@ -416,10 +410,19 @@ Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 199
 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
+Nuovo testo giusta l’art. 1 dell’O del DFF del 14 lug. 2005 concernente l’adeguamento
+della deduzione per i coniugati e per gli assoggettati ad essi equiparati in ambito di tassa
+d’esenzione dell’obbligo militare, in vigore dal 1° gen. 2006 (RU 2005 3585).
+È applicabile per la prima volta all’anno di assoggettamento 2006 (art. 2 di detta O).
 
 661
 
 Legge federale
+
+d.
+
+le spese di sostentamento provate causate da invalidità, qualora l’assoggettato non benefici per le medesime di alcuna prestazione di assicurazioni di
+diritto pubblico o privato.
 
 2 È determinante la situazione dell’assoggettato nel periodo di tassazione dell’impo-
 
@@ -427,18 +430,17 @@ sta su cui si fonda il calcolo della tassa. Se la tassa è fissata su dichiarazi
 assoggettamento.
 
 Capoverso terzo: Calcolo della tassa
-Art. 1352
+Art. 1353
 
 Aliquota
 
 1 La tassa ammonta a 3 franchi per ogni 100 franchi di reddito soggetto alla tassa,
 
-ma almeno a 200 franchi.53
-2 Per gli invalidi che non sono esentati dalla tassa militare54 giusta l’articolo 4 capo-
+ma almeno a 200 franchi.54
+2 Per gli invalidi che non sono esentati dalla tassa militare55 giusta l’articolo 4 capoverso 1 lettera a, la tassa è dimezzata.
 
-verso 1 lettera a, la tassa è dimezzata.
-Art. 1455
-Art. 1556
+Art. 1456
+Art. 1557
 
 Graduazione in caso di prestazione parziale del servizio
 
@@ -450,11 +452,9 @@ metà della tassa.
 
 to meno di 30 giorni, ma almeno 5 giorni computabili di servizio, deve la metà della
 tassa.
-Art. 1657
-Art. 1758
-Art. 1859
+Art. 1658
+Art. 1759
 
-52
 53
 54
 55
@@ -473,7 +473,6 @@ Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civil
 1° gen. 1997 (RS 824.0).
 Abrogato dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913).
 Abrogato dal n. 8 dell’all. della LF del 22 giu. 1990 (RU 1990 1882: FF 1989 II 942).
-Abrogato dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913).
 
 7
 
@@ -481,7 +480,8 @@ Abrogato dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913).
 
 Tassa d'esenzione dall'obbligo militare
 
-Art. 1960
+Art. 1860
+Art. 1961
 
 Graduazione in funzione dei giorni di servizio
 
@@ -491,15 +491,15 @@ tato ha prestato sino alle fine dell’anno di assoggettamento.
 2 La riduzione è di un decimo per 50–99 giorni di servizio militare (75–149 giorni di
 
 servizio civile) e di un altro decimo per ogni 50 giorni di servizio militare (75 giorni
-di servizio civile) in più o per una frazione degli stessi.61
-Art. 2062
+di servizio civile) in più o per una frazione degli stessi.62
+Art. 2063
 Art. 21
 
 Aumento della tassa per gli anni di servizio attivo
 
 1 L’Assemblea federale può aumentare fino al doppio l’ammontare della tassa per gli
 
-anni nei quali la maggior parte delle truppe è chiamata a prestare servizio attivo.63
+anni nei quali la maggior parte delle truppe è chiamata a prestare servizio attivo.64
 2 Se l’Assemblea federale fa uso di siffatta facoltà, gli assoggettati di cui all’articolo
 
 4 capoverso 2 devono pagare soltanto il supplemento di tassa.
@@ -510,17 +510,13 @@ Art. 22
 Organizzazione
 
 1 La tassa è riscossa dai Cantoni, sotto la vigilanza della Confederazione.
-2 ...64
+2 ...65
 3 Ogni Cantone istituisce una commissione di ricorso, indipendente dall’amministra-
 
 zione.
 4 L’organizzazione e la gestione delle autorità cantonali sono disciplinate dal diritto
 
 cantonale, riservato il diritto federale. Qualora un Cantone non possa prendere tempestivamente le disposizioni indispensabili, il Consiglio federale emana provvisoriamente le ordinanze necessarie.
-5 Più Cantoni possono convenire di riscuotere la tassa in comune. Essi disciplinano
-
-la procedura e l’organizzazione della riscossione della tassa nonché la composizione
-della commissione di ricorso. In mancanza di un simile disciplinamento, è applicabile la procedura del Cantone competente ai sensi dell’articolo 23.65
 
 60
 61
@@ -531,6 +527,7 @@ della commissione di ricorso. In mancanza di un simile disciplinamento, è appli
 
 8
 
+Abrogato dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913).
 Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980
 (RU 1979 1733 1739; FF 1978 II 913).
 Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
@@ -540,14 +537,16 @@ Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 199
 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
 Abrogato dal n. I della LF del 4 ott. 2003, con effetto dal 1° gen. 2004
 (RU 2003 3707 3712; FF 2002 768).
-Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3707 3712; FF 2002 768).
 
 661
 
 Legge federale
 
-Art. 2366
+5 Più Cantoni possono convenire di riscuotere la tassa in comune. Essi disciplinano
+
+la procedura e l’organizzazione della riscossione della tassa nonché la composizione
+della commissione di ricorso. In mancanza di un simile disciplinamento, è applicabile la procedura del Cantone competente ai sensi dell’articolo 23.66
+Art. 2367
 
 Competenza
 
@@ -567,6 +566,14 @@ assistenza.
 2 Le seguenti autorità e i seguenti uffici trasmettono le notifiche opportune, comuni-
 
 cano le informazioni necessarie e garantiscono la consultazione degli atti alle autorità incaricate dell’esecuzione della presente legge:
+
+66
+67
+68
+
+69
+70
+
 a.
 
 le autorità militari della Confederazione e dei Cantoni;
@@ -590,12 +597,12 @@ gli uffici dell’AI cantonali;
 
 f.
 
-l’assicurazione militare67;
+l’assicurazione militare68;
 
 g.
 
 i rappresentanti dell’assicurazione obbligatoria contro gli infortuni secondo
-la legge del 20 marzo 198168 sull’assicurazione contro gli infortuni;
+la legge del 20 marzo 198169 sull’assicurazione contro gli infortuni;
 
 h.
 
@@ -607,31 +614,17 @@ le istanze cantonali, regionali e comunali dei vigili del fuoco;
 
 j.
 
-gli uffici cantonali delle esecuzioni e dei fallimenti.69
-
-3 Il Consiglio federale può vincolare altri uffici a fornire l’assistenza amministrativa
-
-di cui al capoverso 2.70
-
-66
-67
-
-68
-69
-
-70
-
+gli uffici cantonali delle esecuzioni e dei fallimenti.70
+Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3707 3712; FF 2002 768).
 Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3707 3712; FF 2002 768).
 Nuova espr. giusta in n. II cpv. 1 lett. d della LF del 18 mar. 2005 sul trasferimento della
-gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881
-2883; FF 2004 2493).
+gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005
+(RU 2005 2881 2883; FF 2004 2493).
 RS 832.20
 Nuovo testo giusta il n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e
 l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
-(RU 2000 1891 1913; FF 1999 7979).
-Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento
-di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
 (RU 2000 1891 1913; FF 1999 7979).
 
 9
@@ -640,20 +633,24 @@ di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
 
 Tassa d'esenzione dall'obbligo militare
 
+3 Il Consiglio federale può vincolare altri uffici a fornire l’assistenza amministrativa
+
+di cui al capoverso 2.71
 4 Devono essere trasmessi tutti i dati necessari a stabilire l’assoggettamento alla
+
 tassa, l’esenzione dalla tassa, la riscossione, l’esazione e il rimborso della tassa, in
 particolare l’identità, le indicazioni dei controlli militari e del servizio civile, i dati
-fiscali, le indicazioni per la riduzione della tassa e le indicazioni sulla salute.71
+fiscali, le indicazioni per la riduzione della tassa e le indicazioni sulla salute.72
 5 I dati possono essere trasmessi singolarmente, mediante liste o su supporti elettro-
 
-nici di dati.72
+nici di dati.73
 6 I dati personali e i dispositivi utilizzati per il loro trattamento, quali i supporti di
 
 dati, i programmi informatici e la relativa documentazione devono essere protetti da
-qualsiasi manipolazione, modifica e distruzione non autorizzata nonché dal furto.73
+qualsiasi manipolazione, modifica e distruzione non autorizzata nonché dal furto.74
 
 Capoverso quinto: Tassazione e rimedi giuridici
-Art. 2574
+Art. 2575
 
 Anno di tassazione
 
@@ -663,7 +660,7 @@ a.
 
 per gli assoggettati domiciliati in Svizzera;
 
-b.75 per le persone soggette all’obbligo militare domiciliate all’estero ma che
+b.76 per le persone soggette all’obbligo militare domiciliate all’estero ma che
 sono tenute a notificarsi in Svizzera conformemente alle prescrizioni militari
 o a quelle che reggono il servizio civile e che devono adempiervi i loro
 obblighi di servizio.
@@ -672,11 +669,10 @@ obblighi di servizio.
 mento.
 3 La tassa delle persone soggette all’obbligo militare che intendono partire all’estero
 
-è stabilita prima che abbia effetto il loro congedo per l’estero.76
+è stabilita prima che abbia effetto il loro congedo per l’estero.77
 4 La tassa delle persone soggette all’obbligo militare domiciliate all’estero è stabilita
 
 al loro rientro in Svizzera. È applicabile l’articolo 38.
-
 71
 
 72
@@ -684,11 +680,16 @@ al loro rientro in Svizzera. È applicabile l’articolo 38.
 73
 
 74
+
 75
 76
+77
 
 10
 
+Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento
+di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891 1913; FF 1999 7979).
 Introdotto dal n. VI 5 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento
 di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
 (RU 2000 1891 1913; FF 1999 7979).
@@ -721,20 +722,20 @@ dell’obbligo di assoggettamento e delle basi di calcolo della tassa.
 2 Se, per l’anno di assoggettamento, l’assoggettato deve pagare l’imposta federale
 
 diretta sul reddito totale, la tassa d’esenzione è stabilita secondo le basi determinanti
-di tale imposta.77
+di tale imposta.78
 3 La tassa d’esenzione degli altri assoggettati è stabilita secondo le basi determinanti
 
-delle imposte cantonali.78
+delle imposte cantonali.79
 4 Qualora non possa essere calcolata né giusta il capoverso 2 né giusta il capoverso
 
-3, la tassa è stabilita in base ad una dichiarazione speciale.79
+3, la tassa è stabilita in base ad una dichiarazione speciale.80
 Art. 27
 
 Doveri dell’assoggettato
 
 1 A richiesta dell’autorità di tassazione, l’assoggettato deve indicare alla medesima,
 
-coscienziosamente, i fatti che possono essere importanti nell’accertamento dell’obbligo di assoggettamento e delle basi di calcolo della tassa.80
+coscienziosamente, i fatti che possono essere importanti nell’accertamento dell’obbligo di assoggettamento e delle basi di calcolo della tassa.81
 2 A richiesta dell’assoggettato, sono tenuti a dargli attestazioni:
 
 a.
@@ -750,18 +751,13 @@ le persone giuridiche: sulle loro prestazioni all’assoggettato, in quanto memb
 
 Art. 28
 
-Notificazione della decisione di tassazione81
+Notificazione della decisione di tassazione82
 
 1 La decisione di tassazione è notificata per iscritto all’assoggettato. Questa deve
 
 indicare il titolo della assoggettamento alla tassa, le basi di calcolo, l’ammontare
 della tassa, il termine di pagamento e i rimedi giuridici.
-2 Se l’assoggettato è d’ignota dimora o se egli dimora all’estero e non ha un rappre-
 
-sentante in Svizzera, la decisione può essergli notificata validamente mediante
-pubblicazione nel Foglio ufficiale del Cantone.82
-
-77
 78
 79
 80
@@ -778,8 +774,6 @@ Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3707 3712; FF 2002 768).
 Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3707 3712; FF 2002 768).
-Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3707 3712; FF 2002 768).
 
 11
 
@@ -787,7 +781,11 @@ Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
 
 Tassa d'esenzione dall'obbligo militare
 
-3 ...83
+2 Se l’assoggettato è d’ignota dimora o se egli dimora all’estero e non ha un rappre-
+
+sentante in Svizzera, la decisione può essergli notificata validamente mediante
+pubblicazione nel Foglio ufficiale del Cantone.83
+3 ...84
 
 Art. 29
 
@@ -795,13 +793,13 @@ Decisione d’esenzione o di riduzione della tassa
 
 1 L’autorità di tassazione, quando deve determinare se un assoggettato ha diritto
 
-all’esenzione o alla riduzione della tassa per una durata superiore all’anno di assoggettamento, prende una decisione speciale.84
+all’esenzione o alla riduzione della tassa per una durata superiore all’anno di assoggettamento, prende una decisione speciale.85
 2 Tale decisione, passata che sia in giudicato, rimane valida fintanto che non soprav-
 
 vengono nuovi fatti decisivi.
 Art. 30
 
-Reclamo85
+Reclamo86
 
 1 Contro la decisione di tassazione o la decisione d’esenzione o di riduzione della
 
@@ -832,9 +830,7 @@ dalla notificazione, mediante ricorso alla commissione cantonale di ricorso. È 
 della parte soccombente; se il ricorso è parzialmente ammesso, le spese di procedura
 sono ridotte, o, in via eccezionale, condonate. Esse sono nondimeno addossate al
 ricorrente ancorché abbia vinto il ricorso, se, con l’adempiere i suoi obblighi, fosse
-stato in facoltà sua di conseguire il medesimo risultato nell’istanza precedente.86
-2bis L’ammontare delle tasse di decisione e di cancelleria e delle spese ripetibili è stabilito secondo il diritto cantonale.87
-
+stato in facoltà sua di conseguire il medesimo risultato nell’istanza precedente.87
 83
 84
 85
@@ -843,6 +839,8 @@ stato in facoltà sua di conseguire il medesimo risultato nell’istanza precede
 
 12
 
+Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3707 3712; FF 2002 768).
 Abrogato dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913).
 Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980
 (RU 1979 1733 1739; FF 1978 II 913).
@@ -850,24 +848,23 @@ Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 198
 (RU 1979 1733 1739; FF 1978 II 913).
 Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980
 (RU 1979 1733 1739; FF 1978 II 913).
-Introdotto dal n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980
-(RU 1979 1733 1739; FF 1978 II 913).
 
 661
 
 Legge federale
 
+2bis L’ammontare delle tasse di decisione e di cancelleria e delle spese ripetibili è stabilito secondo il diritto cantonale.88
 3 Contro la decisione della commissione di ricorso è ammissibile, nel termine di
 
 30 giorni dalla notificazione, il ricorso di diritto amministrativo al Tribunale federale
-conformemente alla legge federale del 16 dicembre 194388 sull’organizzazione giudiziaria.
+conformemente alla legge federale del 16 dicembre 194389 sull’organizzazione giudiziaria.
 
 Capoverso sesto: Esazione della tassa
-Art. 3289
+Art. 3290
 
 Scadenza
 
-1 La tassa scade, di regola, il 1º maggio dell’anno civile successivo all’anno di
+1 La tassa scade, di regola, il 1° maggio dell’anno civile successivo all’anno di
 
 assoggettamento (termine generale di scadenza).
 2 Con la notificazione della decisione di tassazione scadono:
@@ -899,7 +896,7 @@ alla morte dell’assoggettato.
 
 calcolo provvisorio della tassa oppure se ha presentato un reclamo o un ricorso
 contro la tassazione.
-Art. 32a90
+Art. 32a91
 
 Riscossione provvisoria e riscossione definitiva
 
@@ -912,15 +909,14 @@ d’esenzione o l’importo presumibilmente dovuto.
 2 Le tasse riscosse provvisoriamente sono conteggiate in quelle dovute conforme-
 
 mente alla tassazione definitiva.
-3 Se l’importo riscosso è insufficiente, è chiesta la differenza; le somme eccedenti
-
-sono restituite. Per gli interessi si applicano le disposizioni sull’imposta federale
-diretta.
 
 88
 89
 90
+91
 
+Introdotto dal n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980
+(RU 1979 1733 1739; FF 1978 II 913).
 RS 173.110
 Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3707 3712; FF 2002 768).
@@ -933,7 +929,12 @@ Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
 
 Tassa d'esenzione dall'obbligo militare
 
-Art. 32b91
+3 Se l’importo riscosso è insufficiente, è chiesta la differenza; le somme eccedenti
+
+sono restituite. Per gli interessi si applicano le disposizioni sull’imposta federale
+diretta.
+
+Art. 32b92
 
 Pagamento
 
@@ -941,7 +942,7 @@ Pagamento
 2 Per i pagamenti anticipati effettuati prima della scadenza è versato un interesse
 
 rimunerativo conformemente alle disposizioni sull’imposta federale diretta.
-Art. 32c92
+Art. 32c93
 
 Interesse di mora
 
@@ -952,7 +953,7 @@ termine stabilito, un interesse di mora. L’interesse è determinato in base al
 
 ricevuto il conteggio al momento della scadenza, l’interesse decorre dopo trenta
 giorni dalla sua notificazione.
-Art. 3393
+Art. 3394
 
 Richiamo e diffida
 
@@ -962,7 +963,7 @@ un richiamo che gli assegna un termine suppletivo di 15 giorni. Se non vi ottemp
 gli viene intimata una diffida.
 2 Per la diffida l’autorità può percepire un emolumento.
 
-Art. 3494
+Art. 3495
 
 Esecuzione forzata
 
@@ -975,16 +976,13 @@ che gli appartengono, l’esecuzione può essere promossa senza precedente diffi
 3 Le decisioni di tassazione nonché le decisioni su reclamo e su ricorso, divenute
 
 esecutorie, sono equiparate alle sentenze esecutive di cui all’articolo 80 della legge
-federale dell’11 aprile 188995 sulla esecuzione e sul fallimento.
-4 Non è necessario indicare i crediti di tassa negli inventari pubblici, né insinuarli in
+federale dell’11 aprile 188996 sulla esecuzione e sul fallimento.
 
-caso di diffida pubblica ai creditori.
-
-91
 92
 93
 94
 95
+96
 
 14
 
@@ -1002,7 +1000,10 @@ RS 281.1
 
 Legge federale
 
-Art. 34a96
+4 Non è necessario indicare i crediti di tassa negli inventari pubblici, né insinuarli in
+
+caso di diffida pubblica ai creditori.
+Art. 34a97
 
 Restituzione delle tasse pagate per errore
 
@@ -1021,58 +1022,41 @@ ammessi contro una decisione di tassazione. Il diritto alla restituzione si esti
 dieci anni dopo la fine dell’anno del versamento.
 Art. 35
 
-Garanzie97
+Garanzie98
 
 1 Per le persone soggette all’obbligo militare, la concessione o la proroga di un
 
 congedo per l’estero dal servizio o dal servizio civile e il rilascio o la proroga di un
 passaporto svizzero possono essere vincolati al pagamento della tassa dovuta o alla
-costituzione di garanzie.98
+costituzione di garanzie.99
 2 Il Consiglio federale emana le norme che devono disciplinare l’applicazione dei
 
 provvedimenti di garanzia. Esso vigila affinché gli interessi degli assoggettati non
-subiscano un pregiudizio sproporzionato.99
+subiscano un pregiudizio sproporzionato.100
 Art. 36
 
-Costituzione di garanzie100
+Costituzione di garanzie101
 
 1 L’autorità
 
 incaricata dell’esazione può esigere garanzie per le tasse dell’anno
 corrente e degli anni anteriori, anche se non siano fissate con decisione passata in
 giudicato, né scadute:
-a.
 
-quando l’esazione sembri pregiudicata;
-
-b.101
-
-quando l’assoggettato non ha domicilio in Svizzera e contravviene alle prescrizioni militari e a quelle che reggono il servizio civile o alle disposizioni
-sulla tassa d’esenzione applicabili agli assenti dalla Svizzera;
-
-c.
-
-quando l’assoggettato si appresta ad abbandonare il domicilio in Svizzera.
-
-2 La richiesta di garanzie deve indicarne la causa giuridica, l’ammontare da garantire
-
-e l’ufficio incaricato di riceverle. Essa vale come decreto di sequestro, di cui all’arti96
+97
 
 Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3707 3712; FF 2002 768).
-97
+98
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
-98
-Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3707 3712; FF 2002 768).
 99
 Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3707 3712; FF 2002 768).
 100 Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3707 3712; FF 2002 768).
-101 Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
-1° gen. 1997 (RS 824.0).
+101 Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3707 3712; FF 2002 768).
 
 15
 
@@ -1080,14 +1064,26 @@ Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
 
 Tassa d'esenzione dall'obbligo militare
 
-colo 274 della legge federale dell’11 aprile 1889102 sulla esecuzione e sul fallimento,
+a.
+
+quando l’esazione sembri pregiudicata;
+
+b.102 quando l’assoggettato non ha domicilio in Svizzera e contravviene alle prescrizioni militari e a quelle che reggono il servizio civile o alle disposizioni
+sulla tassa d’esenzione applicabili agli assenti dalla Svizzera;
+c.
+
+quando l’assoggettato si appresta ad abbandonare il domicilio in Svizzera.
+
+2 La richiesta di garanzie deve indicarne la causa giuridica, l’ammontare da garantire
+
+e l’ufficio incaricato di riceverle. Essa vale come decreto di sequestro, di cui all’articolo 274 della legge federale dell’11 aprile 1889103 sulla esecuzione e sul fallimento,
 ed è parificata a una sentenza esecutiva, di cui all’articolo 80 della medesima legge.
 L’azione intesa a revocare il sequestro non è ammessa.
 3 Contro la richiesta di garanzie è ammissibile, nel termine di 30 giorni dalla notifi-
 
 cazione, il ricorso di diritto amministrativo al Tribunale federale. Il ricorso non
 sospende l’esecuzione della richiesta.
-Art. 37103
+Art. 37104
 
 Proroga e condono
 
@@ -1095,16 +1091,16 @@ Proroga e condono
 
 essere particolarmente gravoso per l’assoggettato, può essere concessa una proroga
 del termine oppure la possibilità di pagare a rate. In tali casi si può rinunciare alla
-riscossione degli interessi.104
-2 A istanza scritta dell’interessato, la tassa militare105 e le spese possono essere
+riscossione degli interessi.105
+2 A istanza scritta dell’interessato, la tassa militare106 e le spese possono essere
 condonate, del tutto o in parte, qualora il pagamento avesse conseguenze eccessivamente gravose per l’interessato, in particolare se questi si trova nel bisogno o se
 possa occorrere che pagando vi abbia a cadere.
 
 Art. 38
 
-Prescrizione106
+Prescrizione107
 
-1 Le tasse militari107 si prescrivono in cinque anni, a contare dalla fine dell’anno di
+1 Le tasse militari108 si prescrivono in cinque anni, a contare dalla fine dell’anno di
 
 tassazione. Una tassa sottratta non si prescrive fintanto che non sia prescritta
 l’azione penale o l’esecuzione della pena.
@@ -1112,9 +1108,36 @@ l’azione penale o l’esecuzione della pena.
 
 ricorso, e fintanto che nessuna delle persone tenute al pagamento ha il domicilio in
 Svizzera.
+
+102
+103
+104
+105
+106
+107
+108
+
+16
+
+Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
+1° gen. 1997 (RS 824.0).
+RS 281.1
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
+(RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
+Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3707 3712; FF 2002 768).
+Ora: «tassa».
+Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980
+(RU 1979 1733 1739; FF 1978 II 913).
+Ora: «tassa».
+
+Legge federale
+
+661
+
 3 La prescrizione è interrotta:
 
-a.108 ogni volta che sia ordinata la ricerca dell’assoggettato che ha violato l’obbligo di notificazione militare o del servizio civile;
+a.109 ogni volta che sia ordinata la ricerca dell’assoggettato che ha violato l’obbligo di notificazione militare o del servizio civile;
 b.
 
 ogni volta che un atto ufficiale inteso ad accertare, o a esigere, la tassa sia
@@ -1126,32 +1149,6 @@ ogni volta che una persona tenuta a pagare la tassa riconosca espressamente
 il debito.
 
 In ogni caso d’interruzione, incomincia a decorrere una nuova prescrizione.
-102
-103
-104
-105
-106
-107
-108
-
-16
-
-RS 281.1
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
-Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3707 3712; FF 2002 768).
-Ora: «tassa».
-Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980
-(RU 1979 1733 1739; FF 1978 II 913).
-Ora: «tassa».
-Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
-1° gen. 1997 (RS 824.0).
-
-661
-
-Legge federale
-
 4 La sospensione e l’interruzione non possono differire la prescrizione oltre cinque
 
 anni.
@@ -1164,35 +1161,26 @@ Art. 39
 stato tenuto durante l’anno di assoggettamento nella classe corrispondente alla sua
 età, ha diritto al rimborso della tassa pagata per quell’anno. Chiunque compensa il
 servizio civile cui sarebbe stato tenuto durante l’anno di assoggettamento ha pure
-diritto, dopo aver prestato tutti i servizi regolamentari, al rimborso della tassa corrispondente.109
+diritto, dopo aver prestato tutti i servizi regolamentari, al rimborso della tassa corrispondente.110
 2 La tassa dovuta per compimento tardivo della scuola reclute è rimborsata non
 
-appena l’obbligo regolamentare di prestare servizio è stato adempiuto.110
+appena l’obbligo regolamentare di prestare servizio è stato adempiuto.111
 3 La domanda di rimborso dev’essere presentata all’autorità della tassa del Cantone
 
-per conto del quale la tassa è stata riscossa. La decisione di detta autorità è impugnabile conformemente agli articoli 30 e 31.111
-4 Il diritto al rimborso si prescrive in cinque anni dalla fine dell’obbligo militare.112
-5 Nessun interesse è corrisposto per le somme rimborsate.113
-
-Capoverso ottavo: Disposizioni penali
-Art. 40
-
-Frode114
-
-Chiunque, al fine di sottrarsi al pagamento di una tassa o di procacciare a sé o a un
-terzo un altro indebito profitto pecuniario, forma un documento falso od altera un
-documento vero o forma un documento suppositizio, o fa uso, a scopo d’inganno, di
-un tale documento formato od alterato da un terzo, è punito con la detenzione o la
-multa.
+per conto del quale la tassa è stata riscossa. La decisione di detta autorità è impugnabile conformemente agli articoli 30 e 31.112
+4 Il diritto al rimborso si prescrive in cinque anni dalla fine dell’obbligo militare.113
+5 Nessun interesse è corrisposto per le somme rimborsate.114
 
 109
 110
-
 111
+
 112
 113
 114
 
+Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
+1° gen. 1997 (RS 824.0).
 Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
 1° gen. 1997 (RS 824.0).
 Abrogato dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913). Nuovo testo
@@ -1204,15 +1192,24 @@ Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 199
 (RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
 Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3707 3712; FF 2002 768).
-Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980
-(RU 1979 1733 1739; FF 1978 II 913).
 
 17
 
 661
-Art. 41
 
 Tassa d'esenzione dall'obbligo militare
+
+Capoverso ottavo: Disposizioni penali
+Art. 40
+
+Frode115
+
+Chiunque, al fine di sottrarsi al pagamento di una tassa o di procacciare a sé o a un
+terzo un altro indebito profitto pecuniario, forma un documento falso od altera un
+documento vero o forma un documento suppositizio, o fa uso, a scopo d’inganno, di
+un tale documento formato od alterato da un terzo, è punito con la detenzione o la
+multa.
+Art. 41
 
 Sottrazione
 
@@ -1231,7 +1228,7 @@ anni.
 
 pagare o a restituire la tassa non riscossa o rimborsata o condonata a torto. L’esazione complementare è fatta valere mediante decisione di tassazione, con riserva del
 reclamo e del ricorso.
-Art. 42115
+Art. 42116
 Art. 43
 
 Inosservanza di prescrizioni d’ordine
@@ -1247,70 +1244,55 @@ Azione penale e giudizio
 1 L’azione penale e il giudizio delle infrazioni alla presente legge spettano alle auto-
 
 rità del Cantone di tassazione; sono disciplinati dagli articoli 247–253 e 258–278bis
-della legge federale del 15 giugno 1934116 sulla procedura penale.117
+della legge federale del 15 giugno 1934117 sulla procedura penale.118
+
+115
+
+Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980
+(RU 1979 1733 1739; FF 1978 II 913).
+116 Abrogato dal n. I della LF del 17 giu. 1994 (RU 1994 2777; FF 1993 II 639).
+117 RS 312.0
+118 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
+(RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
+
+18
+
+Legge federale
+
+661
+
 2 L’amministrazione cantonale della tassa d’esenzione è competente a giudicare le
 infrazioni, quando non sono adempiute le condizioni richieste per l’inflizione di una
-pena privativa della libertà.118 Ove quell’amministrazione reputi che tali condizioni
+pena privativa della libertà.119 Ove quell’amministrazione reputi che tali condizioni
 sono adempiute, essa trasmette gli atti all’autorità cui spetta l’azione penale ordinaria.
 3 L’amministrazione deve notificare per iscritto la decisione amministrativa all’in-
 
 colpato e informarlo che ha la facoltà di rivolgersi ad essa, nel termine di 30 giorni
 dalla notificazione, per chiedere una decisione giudiziaria.
-
-115
-116
-117
-
-Abrogato dal n. I della LF del 17 giu. 1994 (RU 1994 2777; FF 1993 II 639).
-RS 312.0
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
-118 Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
-1° gen. 1997 (RS 824.0).
-
-18
-
-661
-
-Legge federale
-
 4 Se la decisione giudiziaria è chiesta tempestivamente, l’amministrazione trasmette
-gli atti al giudice penale. Qualora la decisione giudiziaria non sia chiesta tempestivamente, la decisione amministrativa è equiparata a una sentenza passata in giudicato.119
+gli atti al giudice penale. Qualora la decisione giudiziaria non sia chiesta tempestivamente, la decisione amministrativa è equiparata a una sentenza passata in giudicato.120
 
 Capoverso nono: Regolamento dei conti con la Confederazione
 Art. 45
 1 I Cantoni versano alla Confederazione il gettito lordo della tassa d’esenzione,
 
 detratto un emolumento di riscossione, nel termine di 30 giorni dalla fine dell’anno
-civile di riscossione.120
+civile di riscossione.121
 2 Per gettito lordo, s’intende l’ammontare delle tasse e degli interessi riscossi dai
 
 Cantoni in virtù delle loro competenze in materia di tassazione, detratto quello delle
-tasse che fossero state rimborsate ai sensi dell’articolo 39.121
+tasse che fossero state rimborsate ai sensi dell’articolo 39.122
 3 L’emolumento di riscossione ammonta al 20 per cento del gettito lordo della tassa
-d’esenzione.122
-
-Capoverso decimo: Disposizioni finali e transitorie
-Art. 46123
-L’uso di documenti nella procedura d’applicazione della presente legge non comporta l’obbligo di pagare tasse di bollo cantonali.
-Art. 47
-
-Competenze del Consiglio federale124
-
-1 Il Consiglio federale emana le disposizioni d’esecuzione. Disciplina in particolare
-
-la tassazione e la riscossione della tassa militare125 degli assoggettati con congedo
-per l’estero, nonché la revisione delle decisioni e sentenze passate in giudicato.126
+d’esenzione.123
 
 119
 120
 121
 122
 123
-124
-125
-126
 
+Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
+1° gen. 1997 (RS 824.0).
 Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3707 3712; FF 2002 768).
 Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
@@ -1319,13 +1301,6 @@ Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3707 3712; FF 2002 768).
 Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
 (RU 2000 327; FF 1999 6784).
-Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3707 3712; FF 2002 768).
-Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980
-(RU 1979 1733 1739; FF 1978 II 913).
-Ora: «tassa».
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
 
 19
 
@@ -1333,14 +1308,25 @@ Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 199
 
 Tassa d'esenzione dall'obbligo militare
 
+Capoverso decimo: Disposizioni finali e transitorie
+Art. 46124
+L’uso di documenti nella procedura d’applicazione della presente legge non comporta l’obbligo di pagare tasse di bollo cantonali.
+Art. 47
+
+Competenze del Consiglio federale125
+
+1 Il Consiglio federale emana le disposizioni d’esecuzione. Disciplina in particolare
+
+la tassazione e la riscossione della tassa militare126 degli assoggettati con congedo
+per l’estero, nonché la revisione delle decisioni e sentenze passate in giudicato.127
 2 Il Consiglio federale può estendere l’applicazione della presente legge ai cittadini
 
 di uno Stato straniero, domiciliati in Svizzera, qualora quello Stato sottoponga i
 cittadini svizzeri a un servizio militare o civile personale o al pagamento di una tassa
-d’esenzione.127
+d’esenzione.128
 3 Il Consiglio federale adegua di volta in volta la deduzione per assoggettati coniu-
 
-gati di cui all’articolo 12 capoverso 1 lettera a ai principi vigenti in materia di rincaro per l’imposta federale diretta.128
+gati di cui all’articolo 12 capoverso 1 lettera a ai principi vigenti in materia di rincaro per l’imposta federale diretta.129
 Art. 48
 
 Abrogazioni
@@ -1350,24 +1336,55 @@ Abrogazioni
 zioni sulla tassa d’esenzione dal servizio militare, a essa contrarie.
 2 Sono segnatamente abrogate:
 
+124
+125
+126
+127
+128
+129
+
+130
+131
+
+20
+
 a.
 
-la legge federale del 28 giugno 1878129 sulla tassa d’esenzione dal servizio
+la legge federale del 28 giugno 1878130 sulla tassa d’esenzione dal servizio
 militare;
 
 b.
 
-la legge federale del 29 marzo 1901130 che completa quella del 28 giugno
+la legge federale del 29 marzo 1901131 che completa quella del 28 giugno
 1878 sulla tassa d’esenzione dal servizio militare;
+
+Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3707 3712; FF 2002 768).
+Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980
+(RU 1979 1733 1739; FF 1978 II 913).
+Ora: «tassa».
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
+(RU 1994 2777; RS 661.0 art. 1; FF 1993 II 639).
+Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
+1° gen. 1997 (RS 824.0).
+Introdotto dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913). Nuovo testo
+giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777;
+RS 661.0 art. 1; FF 1993 II 6399).
+[CS 5 151]
+[CS 5 155]
+
+661
+
+Legge federale
 
 c.
 
-il decreto federale del 4 aprile 1946131 concernente il computo del servizio
+il decreto federale del 4 aprile 1946132 concernente il computo del servizio
 militare prestato pel calcolo della tassa militare;
 
 d.
 
-l’articolo 166 dell’Organizzazione militare.132
+l’articolo 166 dell’Organizzazione militare del 12 aprile 1907133.
 
 Art. 49
 
@@ -1381,47 +1398,48 @@ data, ed il loro rimborso, come anche le pene e le multe incorse per infrazioni 
 legge, in tutti i casi in cui il procedimento sia iniziato più di un anno dopo l’entrata
 in vigore della medesima.
 
-Data dell’entrata in vigore: 1° gennaio 1960133
-127
-128
+Data dell’entrata in vigore: 1° gennaio 1960134
 
-129
-130
-131
+Disposizioni finali della modificazione del 22 giugno 1979135
+II
+1 Il decreto federale del 9 ottobre 1964136 sulla tassa d’esenzione dal servizio militare per le classi di landsturm è abrogato.
+2 ...137
+
+III
+1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore e l’anno di assoggettamento a
+
+cui essa è applicabile per la prima volta.138
+
 132
+133
 
-20
+134
+135
+136
+137
+138
 
-Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
-1° gen. 1997 (RS 824.0).
-Introdotto dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913). Nuovo testo
-giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777;
-RS 661.0 art. 1; FF 1993 II 6399).
-[CS 5 151]
-[CS 5 155]
 [CS 5 184]
 [CS 5 3; RU 1948 365, 1949 1525 art. 1 a 3, 5 lett. a a d, 1952 339 346 art. 2,
 1959 2125 art. 48 cpv. 2 lett. d, 1961 241, 1968 74 n. I, III, 1970 46,
 1972 1069 art. 15 n. 3, 1975 11, 1984 1324, 1990 1882, 1991 857 all. n. 10 1412,
 1992 288 all. n. 20 2521 art. 55 n. 3 2392 n. I 2, 1993 901 all. n. 5 3043 all. n. 2,
 1994 1622 art. 22 cpv. 2, 1997 2022 art. 72 lett. e. RU 1995 4093 all. n. 7]
+DCF del 14 dic. 1959 (RU 1959 2142).
+RU 1979 1733; FF 1978 II 913.
+[RU 1964 914]
+Abrogato dal n. 8 dell’all. alla LF del 22 giu. 1990 (RU 1990 1882; FF 1989 II 942).
+Essa si applica per la prima volta per l’anno 1979 (cpv. 2 del DCF del 7 nov. 1979 –
+RU 1979 1739).
 
-Legge federale
+21
 
 661
 
-Disposizioni finali della modificazione del 22 giugno 1979134
-II
-1 Il decreto federale del 9 ottobre 1964135 sulla tassa d’esenzione dal servizio militare per le classi di landsturm è abrogato.
-2 ...136
+Tassa d'esenzione dall'obbligo militare
 
-III
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore e l’anno di assoggettamento a
-
-cui essa è applicabile per la prima volta.137
-
-Disposizioni finali della modificazione del 17 giugno 1994138
+Disposizioni finali della modificazione del 17 giugno 1994139
 III
 1 Non vi è alcun diritto al rimborso di tasse per le quali il diritto al rimborso era già
 
@@ -1433,28 +1451,13 @@ IV
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale determina l’entrata in vigore della presente legge e l’anno di
 
-assoggettamento cui essa si applica per la prima volta.139
+assoggettamento cui essa si applica per la prima volta.140
 
-133
-134
-135
-136
-137
-
-DCF del 14 dic. 1959 (RU 1959 2142).
-RU 1979 1733; FF 1978 II 913.
-[RU 1964 914]
-Abrogato dal n. 8 dell’all. alla LF del 22 giu. 1990 (RU 1990 1882; FF 1989 II 942).
-Essa si applica per la prima volta per l’anno 1979 (cpv. 2 del DCF del 7 nov. 1979 –
-RU 1979 1739).
-138 RU 1994 2777; FF 1993 II 639
-139 Essa si applica per la prima volta per l’anno 1995 (art. 1 dell’O del 9 nov. 1994 –
-RS 661.0).
-
-21
-
-661
+139
+140
 
 22
 
-Tassa d'esenzione dall'obbligo militare
+RU 1994 2777; FF 1993 II 639
+Essa si applica per la prima volta per l’anno 1995 (art. 1 dell’O del 9 nov. 1994 –
+RS 661.0).

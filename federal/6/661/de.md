@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
 title: "Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG)"
 short: "WPEG"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2035_2097_2125-20050701-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2035_2097_2125-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 661
 
 (WPEG)1
-vom 12. Juni 1959 (Stand am 12. Juli 2005)
+vom 12. Juni 1959 (Stand am 9. August 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 18 Absatz 4 und 45bis Absatz 2 der Bundesverfassung2,3
@@ -361,12 +361,10 @@ Abzüge
 
 1 Vom Reineinkommen werden abgezogen:
 
-a.
-
-5000 Franken für Ersatzpflichtige, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt
-lebende, geschiedene und ledige Ersatzpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und
-deren Unterhalt zur Hauptsache bestreiten;
-
+a.48 5500 Franken für Ersatzpflichtige, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt
+lebende, geschiedene und ledige Ersatzpflichtige, die mit Kindern oder
+unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben
+und deren Unterhalt zur Hauptsache bestreiten;
 b.
 
 die Sozialabzüge nach den für das Ersatzjahr geltenden Bestimmungen für
@@ -391,6 +389,7 @@ die Verhältnisse des Ersatzpflichtigen am Ende des Ersatzjahres massgebend.
 45
 46
 47
+48
 
 6
 
@@ -401,25 +400,28 @@ Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+Fassung gemäss Art. 1 der V des EFD vom 14. Juli 2005 über die Anpassung
+des Abzugs für verheiratete und ihnen gleichgestellte Ersatzpflichtige bei der
+Wehrpflichtersatzabgabe, in Kraft seit 1. Jan. 2006 (AS 2005 3585). Sie ist erstmals
+anwendbar auf das Ersatzjahr 2006 (Art. 2 der genannten V).
 
 661
 
 Bundesgesetz
 
 Dritter Abschnitt: Berechnung der Ersatzabgabe
-Art. 1348
+Art. 1349
 
 Ansatz
 
-1 Die
+1 Die Ersatzabgabe beträgt 3 Franken je 100 Franken des taxpflichtigen Einkom-
 
-Ersatzabgabe beträgt 3 Franken je 100 Franken des taxpflichtigen Einkommens, mindestens aber 200 Franken.49
-
+mens, mindestens aber 200 Franken.50
 2 Für ersatzpflichtige Behinderte, die nach Artikel 4 Absatz 1 Buchstabe a nicht von
 
 der Ersatzpflicht befreit sind, wird die Ersatzabgabe um die Hälfte herabgesetzt.
-Art. 1450
-Art. 1551
+Art. 1451
+Art. 1552
 
 Abstufung bei teilweiser Dienstleistung
 
@@ -429,10 +431,10 @@ aber drei Tage seines Militärdienstes geleistet hat, schuldet die halbe Ersatza
 2 Wer im Ersatzjahr als Zivildienstpflichtiger weniger als 30, mindestens aber fünf
 
 anrechenbare Diensttage geleistet hat, schuldet die halbe Ersatzabgabe.
-Art. 1652
-Art. 1753
-Art. 1854
-Art. 1955
+Art. 1653
+Art. 1754
+Art. 1855
+Art. 1956
 
 Abstufung nach Diensttagen
 
@@ -441,9 +443,8 @@ Abstufung nach Diensttagen
 der Ersatzpflichtige bis zum Ende des Ersatzjahres bestanden hat.
 2 Die Ermässigung beträgt einen Zehntel für 50–99 Militärdiensttage (75–149 Zivil-
 
-diensttage) und einen weiteren Zehntel für je 50 weitere Militärdiensttage (75 Zivildiensttage) oder Bruchteile davon.56
+diensttage) und einen weiteren Zehntel für je 50 weitere Militärdiensttage (75 Zivildiensttage) oder Bruchteile davon.57
 
-48
 49
 50
 51
@@ -452,6 +453,7 @@ diensttage) und einen weiteren Zehntel für je 50 weitere Militärdiensttage (75
 54
 55
 56
+57
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
@@ -475,18 +477,18 @@ Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraf
 
 Wehrpflichtersatz
 
-Art. 2057
+Art. 2058
 Art. 21
 
 Erhöhung der Ersatzabgabe für Jahre aktiven Dienstes
 
 1 Die Bundesversammlung kann die Ersatzabgabe für Jahre, in denen der grössere
 
-Teil der Truppen durch Aktivdienst beansprucht wird, bis auf das Doppelte erhöhen.58
+Teil der Truppen durch Aktivdienst beansprucht wird, bis auf das Doppelte erhöhen.59
 2 Macht die Bundesversammlung von dieser Ermächtigung Gebrauch, so schulden
 
 die Wehrpflichtigen nach Artikel 4 Absatz 2 die Ersatzabgabe nur im Ausmass der
-verfügten Erhöhung.59
+verfügten Erhöhung.60
 
 Vierter Abschnitt: Behörden
 Art. 22
@@ -494,7 +496,7 @@ Art. 22
 Organisation
 
 1 Die Ersatzabgabe wird unter Aufsicht des Bundes von den Kantonen erhoben.
-2 ...60
+2 ...61
 3 Jeder Kanton bestellt eine von der Verwaltung unabhängige Rekurskommission.
 4 Organisation und Amtsführung der kantonalen Behörden werden, soweit das Bun-
 
@@ -504,24 +506,26 @@ erlässt der Bundesrat vorläufig die erforderlichen Bestimmungen.
 5 Mehrere Kantone können vereinbaren, die Abgabe gemeinsam zu erheben. Sie
 
 regeln Verfahren und Organisation der Abgabeerhebung sowie die Zusammensetzung der Rekurskommission. Fehlt eine solche Regelung, so gilt das Verfahren des
-Kantons, der nach Artikel 23 zuständig ist.61
-Art. 2362
+Kantons, der nach Artikel 23 zuständig ist.62
+Art. 2363
 
 Zuständigkeit
 
-1 Zuständig
+1 Zuständig für die Abgabeerhebung ist die Behörde für die Wehrpflichtersatzabgabe
 
-für die Abgabeerhebung ist die Behörde für die Wehrpflichtersatzabgabe des Kantons, in welchem der Ersatzpflichtige am 31. Dezember des Ersatzjahres militärisch oder zivildienstlich angemeldet ist oder wohnt.
+des Kantons, in welchem der Ersatzpflichtige am 31. Dezember des Ersatzjahres
+militärisch oder zivildienstlich angemeldet ist oder wohnt.
+2 Der
 
-2 Der Bundesrat kann die Zuständigkeit für besondere Fälle abweichend von Ab-
+Bundesrat kann die Zuständigkeit für besondere Fälle abweichend von
+Absatz 1 ordnen, sofern dadurch die Erhebung der Ersatzabgabe vereinfacht wird.
 
-satz 1 ordnen, sofern dadurch die Erhebung der Ersatzabgabe vereinfacht wird.
-57
 58
 59
 60
 61
 62
+63
 
 8
 
@@ -543,7 +547,7 @@ Bundesgesetz
 
 Art. 24
 
-Amtshilfepflicht63
+Amtshilfepflicht64
 
 1 Die mit dem Vollzug dieses Gesetzes betrauten Behörden haben einander kostenlos
 
@@ -574,12 +578,12 @@ die kantonalen IV-Stellen;
 
 f.
 
-die Militärversicherung64;
+die Militärversicherung65;
 
 g.
 
 die Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz
-vom 20. März 198165 über die Unfallversicherung;
+vom 20. März 198166 über die Unfallversicherung;
 
 h.
 
@@ -591,26 +595,26 @@ die kantonalen, regionalen und kommunalen Feuerwehrinstanzen;
 
 j.
 
-die Betreibungs- und Konkursämter der Kantone.66
+die Betreibungs- und Konkursämter der Kantone.67
 
 3 Der Bundesrat kann weitere Amtsstellen zur Amtshilfe nach Absatz 2 verpflich-
 
-ten.67
-Es sind alle Daten weiterzugeben, die zur Feststellung der Ersatzpflicht, zur
+ten.68
+4 Es
+
+sind alle Daten weiterzugeben, die zur Feststellung der Ersatzpflicht, zur
 Ersatzbefreiung, zur Erhebung, zum Bezug und zur Rückerstattung der Ersatzabgaben notwendig sind, namentlich Personalien, Angaben des militärischen und
-zivildienstlichen Kontrollwesens, Steuerfaktoren, Angaben für die Ersatzermässigung und Angaben über die Gesundheit.68
+zivildienstlichen Kontrollwesens, Steuerfaktoren, Angaben für die Ersatzermässigung und Angaben über die Gesundheit.69
 
-4
-
-63
 64
-
 65
-66
 
+66
 67
 
 68
+
+69
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980
 (AS 1979 1733 1739; BBl 1978 II 913).
@@ -636,15 +640,15 @@ Wehrpflichtersatz
 
 5 Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern über-
 
-mittelt.69
+mittelt.70
 6 Personendaten
 
 und die zu ihrer Bearbeitung verwendeten Einrichtungen wie
 Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem
-Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.70
+Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.71
 
 Fünfter Abschnitt: Veranlagung und Rechtsmittel
-Art. 2571
+Art. 2572
 
 Veranlagungsjahr
 
@@ -654,12 +658,12 @@ a.
 
 bei im Inland wohnhaften Ersatzpflichtigen;
 
-b.72 bei Wehrpflichtigen, die im Ausland wohnen, sich jedoch militärisch oder
+b.73 bei Wehrpflichtigen, die im Ausland wohnen, sich jedoch militärisch oder
 zivildienstlich in der Schweiz anzumelden und ihre dienstlichen Obliegenheiten zu erfüllen haben.
 2 Veranlagungsjahr ist in der Regel das auf das Ersatzjahr folgende Kalenderjahr.
 3 Die Ersatzabgabe von Wehrpflichtigen, die ins Ausland verreisen wollen, wird vor
 
-Antritt des Auslandurlaubes veranlagt.73
+Antritt des Auslandurlaubes veranlagt.74
 4 Die Ersatzabgabe von Wehrpflichtigen, die im Ausland Wohnsitz haben, wird bei
 
 der Rückkehr in die Schweiz veranlagt. Artikel 38 ist anwendbar.
@@ -672,16 +676,16 @@ Veranlagungsgrundlagen
 Bemessung der Ersatzabgabe nötigen Massnahmen.
 2 Die Ersatzabgabe wird nach den Grundlagen der direkten Bundessteuer veranlagt,
 
-wenn der Ersatzpflichtige diese Steuer für das ganze Ersatzjahr vom Gesamteinkommen zu bezahlen hat.74
-
-69
+wenn der Ersatzpflichtige diese Steuer für das ganze Ersatzjahr vom Gesamteinkommen zu bezahlen hat.75
 
 70
 
 71
+
 72
 73
 74
+75
 
 10
 
@@ -706,10 +710,10 @@ Bundesgesetz
 
 3 Die Ersatzabgabe der übrigen Ersatzpflichtigen wird auf den Grundlagen der kan-
 
-tonalen Steuern veranlagt.75
+tonalen Steuern veranlagt.76
 4 Lässt sich die Ersatzabgabe nicht nach den Absätzen 2 oder 3 festsetzen, so wird
 
-sie aufgrund einer besonderen Ersatzabgabe-Erklärung veranlagt.76
+sie aufgrund einer besonderen Ersatzabgabe-Erklärung veranlagt.77
 Art. 27
 
 Veranlagungspflichten
@@ -724,7 +728,8 @@ a.
 
 natürliche und juristische Personen und Personengesamtheiten, die mit ihm
 in einem Vertragsverhältnis stehen oder standen (Arbeitgeber, Gläubiger und
-Schuldner, Vermögensverwalter, Mitgesellschafter u. dgl.): über das gemeinsame Vertragsverhältnis und die beidseitigen geldwerten Ansprüche
+Schuldner, Vermögensverwalter, Mitgesellschafter u. dgl.): über das
+gemeinsame Vertragsverhältnis und die beidseitigen geldwerten Ansprüche
 und Leistungen;
 
 b.
@@ -733,7 +738,7 @@ juristische Personen: über ihre Leistungen an den Ersatzpflichtigen als Mitglie
 
 Art. 28
 
-Eröffnung der Veranlagungsverfügung77
+Eröffnung der Veranlagungsverfügung78
 
 1 Die Veranlagungsverfügung ist dem Ersatzpflichtigen schriftlich zu eröffnen. Sie
 
@@ -741,14 +746,14 @@ hat den Rechtsgrund der Ersatzpflicht, die Bemessungsgrundlagen, den Abgabebetra
 2 Ist der Aufenthalt eines Ersatzpflichtigen unbekannt oder befindet er sich im Aus-
 
 land, ohne in der Schweiz einen Vertreter zu haben, so kann ihm eine Verfügung
-oder ein Entscheid rechtswirksam durch Publikation im kantonalen Amtsblatt eröffnet werden.78
-3 ...79
+oder ein Entscheid rechtswirksam durch Publikation im kantonalen Amtsblatt eröffnet werden.79
+3 ...80
 
-75
 76
 77
 78
 79
+80
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
@@ -773,13 +778,13 @@ Verfügungen über Ersatzbefreiung oder Ermässigung
 1 Hat die Veranlagungsbehörde festzustellen, ob einem Ersatzpflichtigen ein das
 
 Ersatzjahr überdauernder Anspruch auf Befreiung von der Ersatzpflicht oder auf
-Ermässigung der Ersatzabgabe zusteht, so trifft sie eine besondere Verfügung.80
+Ermässigung der Ersatzabgabe zusteht, so trifft sie eine besondere Verfügung.81
 2 Erwächst eine solche Verfügung in Rechtskraft, so bleibt sie gültig, solange keine
 
 neuen wesentlichen Tatsachen eintreten.
 Art. 30
 
-Einsprache81
+Einsprache82
 
 1 Veranlagungsverfügungen und Verfügungen über Ersatzbefreiung oder Ermässi-
 
@@ -806,17 +811,17 @@ Beschwerde
 
 che Beschwerde bei der kantonalen Rekurskommission angefochten werden. Die
 Bestimmungen von Artikel 30 Absätze 2–4 gelten sinngemäss.
-2 Unterliegt der Beschwerdeführer, so trägt er in der Regel die Kosten des Ver-
+2 Unterliegt der Beschwerdeführer, so trägt er in der Regel die Kosten des Verfah-
 
-fahrens vor der Rekurskommission; unterliegt er nur teilweise, so werden die Verfahrenskosten ermässigt oder ausnahmsweise erlassen. Wird die Beschwerde gutgeheissen, werden ihm die Kosten dann auferlegt, wenn er bei pflichtgemässem
-Verhalten schon in der Vorinstanz zu seinem Recht hätte kommen können.82
+rens vor der Rekurskommission; unterliegt er nur teilweise, so werden die Verfahrenskosten ermässigt oder ausnahmsweise erlassen. Wird die Beschwerde gutgeheissen, werden ihm die Kosten dann auferlegt, wenn er bei pflichtgemässem Verhalten
+schon in der Vorinstanz zu seinem Recht hätte kommen können.83
 2bis Spruch- und Kanzleigebühren sowie Parteientschädigungen richten sich nach
-kantonalem Recht.83
+kantonalem Recht.84
 
-80
 81
 82
 83
+84
 
 12
 
@@ -835,10 +840,10 @@ Bundesgesetz
 
 3 Die Entscheidungen der kantonalen Rekurskommissionen können gemäss Bundes-
 
-rechtspflegegesetz84 innert 30 Tagen nach der Eröffnung durch Verwaltungsgerichtsbeschwerde beim Bundesgericht angefochten werden.
+rechtspflegegesetz85 innert 30 Tagen nach der Eröffnung durch Verwaltungsgerichtsbeschwerde beim Bundesgericht angefochten werden.
 
 Sechster Abschnitt: Bezug der Ersatzabgabe
-Art. 3285
+Art. 3286
 
 Fälligkeit
 
@@ -874,7 +879,7 @@ beim Tode des Ersatzpflichtigen.
 
 Ersatzpflichtigen lediglich eine provisorische Rechnung zugestellt worden ist oder
 wenn er gegen die Veranlagung Einsprache oder Beschwerde erhoben hat.
-Art. 32a86
+Art. 32a87
 
 Provisorischer und definitiver Bezug
 
@@ -890,9 +895,9 @@ geschuldeten Abgaben angerechnet.
 
 bezahlt. Für die Verzinsung gelten die Bestimmungen über die direkte Bundessteuer.
 
-84
 85
 86
+87
 
 SR 173.110
 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
@@ -906,7 +911,7 @@ Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
 
 Wehrpflichtersatz
 
-Art. 32b87
+Art. 32b88
 
 Zahlung
 
@@ -914,7 +919,7 @@ Zahlung
 2 Auf Vorauszahlungen, die vor Eintritt der Fälligkeit geleistet werden, wird ein
 
 Vergütungszins nach den Bestimmungen über die direkte Bundessteuer entrichtet.
-Art. 32c88
+Art. 32c89
 
 Verzugszins
 
@@ -926,7 +931,7 @@ einen Verzugszins bezahlen. Die Verzinsung richtet sich nach den Bestimmungen
 
 vertreten hat, noch keine Rechnung erhalten, so beginnt die Zinspflicht 30 Tage nach
 deren Zustellung.
-Art. 3389
+Art. 3390
 
 Mahnung
 
@@ -937,7 +942,7 @@ gemahnt. Hält er die Nachfrist nicht ein, so erfolgt eine zweite Mahnung.
 2 Die Behörde für die Wehrpflichtersatzabgabe kann für die zweite Mahnung eine
 
 Gebühr erheben.
-Art. 3490
+Art. 3491
 
 Zwangsvollstreckung
 
@@ -951,16 +956,16 @@ Mahnung eingeleitet werden.
 3 Rechtskräftige Veranlagungsverfügungen, Einspracheentscheide und Beschwerde-
 
 entscheide sind vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des
-Bundesgesetzes vom 11. April 188991 über Schuldbetreibung und Konkurs gleichgestellt.
+Bundesgesetzes vom 11. April 188992 über Schuldbetreibung und Konkurs gleichgestellt.
 4 Eine Eingabe der Abgabeforderung in öffentliche Inventare und auf Rechnungsrufe
 
 ist nicht erforderlich.
 
-87
 88
 89
 90
 91
+92
 
 14
 
@@ -978,7 +983,7 @@ SR 281.1
 
 Bundesgesetz
 
-Art. 34a92
+Art. 34a93
 
 Rückforderung irrtümlich bezahlter Ersatzabgaben
 
@@ -997,14 +1002,14 @@ Wehrpflichtersatzabgabe geltend gemacht werden. Weist diese den Antrag ab, so
 stehen dem Betroffenen die gleichen Rechtsmittel zu wie gegen eine Veranlagungsverfügung. Der Anspruch erlischt zehn Jahre nach Ablauf des Zahlungsjahres.
 Art. 35
 
-Sicherung der Ersatzabgabe93
+Sicherung der Ersatzabgabe94
 
 1 Die Erteilung oder Verlängerung eines militärischen oder zivildienstlichen Aus-
 
 landurlaubes und die Ausstellung oder Verlängerung eines Schweizerpasses können
 bei Wehrpflichtigen, die ins Ausland verreisen wollen, von der Bedingung abhängig
 gemacht werden, dass die geschuldeten Ersatzabgaben bezahlt oder sichergestellt
-werden.94
+werden.95
 2 Der Bundesrat stellt die Grundsätze auf, nach welchen die Sicherungsmassnahmen
 
 zu treffen sind. Er sorgt dafür, dass die persönlichen Interessen der Ersatzpflichtigen
@@ -1020,7 +1025,7 @@ a.
 
 wenn der Bezug als gefährdet erscheint;
 
-b.95
+b.96
 
 wenn der Ersatzpflichtige keinen Wohnsitz im Inland hat und den militärischen und zivildienstlichen oder ersatzrechtlichen Vorschriften für Landesabwesende zuwiderhandelt;
 
@@ -1030,10 +1035,10 @@ wenn der Ersatzpflichtige Anstalten trifft, seinen Wohnsitz im Inland aufzugeben
 
 2 Die Sicherstellungsverfügung hat anzugeben: den Rechtsgrund der Sicherstellung,
 
-den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegen92
-93
+den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegen93
 94
 95
+96
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
 (AS 2003 3707 3713; BBl 2002 858).
@@ -1051,12 +1056,12 @@ Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraf
 Wehrpflichtersatz
 
 nimmt. Sie gilt als Arrestbefehl im Sinne von Artikel 274 und steht einem vollstreckbaren gerichtlichen Urteil im Sinne von Artikel 80 des Schuldbetreibungs- und
-Konkursgesetzes96 gleich. Die Arrestaufhebungsklage ist nicht gegeben.
+Konkursgesetzes97 gleich. Die Arrestaufhebungsklage ist nicht gegeben.
 3 Die Sicherstellungsverfügung kann innert 30 Tagen nach der Eröffnung mit der
 
 Verwaltungsgerichtsbeschwerde an das Bundesgericht weitergezogen werden. Die
 Beschwerde hemmt die Vollstreckung nicht.
-Art. 3797
+Art. 3798
 
 Stundung und Erlass
 
@@ -1064,14 +1069,14 @@ Stundung und Erlass
 
 Frist für den Zahlungspflichtigen mit einer erheblichen Härte verbunden, so kann die
 Zahlungsfrist verlängert oder eine Zahlung in Raten bewilligt werden. In solchen
-Fällen kann auf die Erhebung von Zinsen verzichtet werden.98
+Fällen kann auf die Erhebung von Zinsen verzichtet werden.99
 2 Ersatzabgaben und Kosten können auf schriftliches Gesuch hin ganz oder teilweise
 
 erlassen werden, wenn sich ihr Bezug als stossende Härte auswirken würde, insbesondere wenn der Zahlungspflichtige sich in einer Notlage befindet oder durch die
 Zahlung in eine solche geriete.
 Art. 38
 
-Verjährung99
+Verjährung100
 
 1 Die Ersatzabgaben verjähren fünf Jahre nach Ablauf des Veranlagungsjahres. Eine
 
@@ -1082,7 +1087,7 @@ oder Beschwerdeverfahrens und solange keiner der Zahlungspflichtigen im Inland
 Wohnsitz hat.
 3 Die Verjährung wird unterbrochen:
 
-a.100 durch Nachforschungen nach dem Ersatzpflichtigen, der die militärische
+a.101 durch Nachforschungen nach dem Ersatzpflichtigen, der die militärische
 oder zivildienstliche Meldepflicht verletzt hat;
 b.
 
@@ -1096,19 +1101,18 @@ Zahlungspflichtigen.
 
 Mit der Unterbrechung beginnt die Frist von neuem.
 
-96
 97
+98
 
 SR 281.1
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-98
+99
 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
 (AS 2003 3707 3713; BBl 2002 858).
-99
-Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980
+100 Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980
 (AS 1979 1733 1739; BBl 1978 II 913).
-100 Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
+101 Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Jan. 1997 (SR 824.0).
 
 16
@@ -1127,33 +1131,34 @@ Art. 39
 1 Wer den Militärdienst nachholt, den er im Ersatzjahr bei altersgemässer Einteilung
 
 hätte leisten müssen, hat Anspruch auf Rückerstattung der für das Ersatzjahr bezahlten Ersatzabgabe. Wer den Zivildienst nachholt, den er im Ersatzjahr hätte leisten
-müssen, hat ebenfalls Anspruch auf Rückerstattung der entsprechenden Ersatzabgabe, nachdem er sämtliche ordentlichen Einsätze geleistet hat.101
+müssen, hat ebenfalls Anspruch auf Rückerstattung der entsprechenden Ersatzabgabe, nachdem er sämtliche ordentlichen Einsätze geleistet hat.102
 2 Die Ersatzabgabe wegen verspätet geleisteter Rekrutenschule wird zurückerstattet,
 
-sobald die inzwischen aufgelaufene ordentliche Dienstleistungspflicht erfüllt ist.102
+sobald die inzwischen aufgelaufene ordentliche Dienstleistungspflicht erfüllt ist.103
 3 Der Anspruch ist bei der Behörde für die Wehrpflichtersatzabgabe des Kantons
 
 geltend zu machen, für welchen die Ersatzabgabe erhoben wurde. Der Entscheid
-dieser Behörde kann nach den Artikeln 30 und 31 angefochten werden.103
-4 Der Anspruch verjährt fünf Jahre nach Ablauf der Wehrpflicht.104
-5 Auf Rückerstattungsbeträgen wird kein Zins vergütet.105
+dieser Behörde kann nach den Artikeln 30 und 31 angefochten werden.104
+4 Der Anspruch verjährt fünf Jahre nach Ablauf der Wehrpflicht.105
+5 Auf Rückerstattungsbeträgen wird kein Zins vergütet.106
 
 Achter Abschnitt: Strafbestimmungen
 Art. 40
 
-Abgabebetrug106
+Abgabebetrug107
 
 Wer eine Urkunde fälscht oder verfälscht oder eine inhaltlich unwahre Urkunde herstellt oder eine von einem andern hergestellte Urkunde dieser Art zur Täuschung
-gebraucht, um eine Ersatzabgabe hinterziehen oder sich oder einem andern sonst einen unrechtmässigen geldwerten Vorteil verschaffen zu können, wird mit Gefängnis
-oder mit Busse bestraft.
+gebraucht, um eine Ersatzabgabe hinterziehen oder sich oder einem andern sonst
+einen unrechtmässigen geldwerten Vorteil verschaffen zu können, wird mit
+Gefängnis oder mit Busse bestraft.
 
-101
 102
-
 103
+
 104
 105
 106
+107
 
 Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Jan. 1997 (SR 824.0).
@@ -1192,7 +1197,7 @@ Ersatzabgabe.
 
 erstattete oder erlassene Ersatzabgabe ohne Rücksicht auf die Strafbarkeit einer
 bestimmten Person nachzubezahlen. Die Nachforderung wird durch Veranlagungsverfügung geltend gemacht, unter Vorbehalt von Einsprache und Beschwerde.
-Art. 42107
+Art. 42108
 Art. 43
 
 Ordnungswidrigkeiten
@@ -1206,12 +1211,12 @@ Verfolgung und Beurteilung
 1 Verfolgung und Beurteilung der Widerhandlungen gegen dieses Gesetz obliegen
 
 den Behörden des Veranlagungskantones; sie richten sich nach den Artikeln 247–
-253 und 258–278bis des Bundesstrafrechtspflegegesetzes vom 15. Juni 1934108.109
+253 und 258–278bis des Bundesstrafrechtspflegegesetzes vom 15. Juni 1934109.110
 2 Für die Beurteilung ist die kantonale Behörde für die Wehrpflichtersatzabgabe
 
 zuständig, wenn die Voraussetzungen für die Verhängung einer Freiheitsstrafe nicht
 erfüllt sind. Hält sie diese Voraussetzungen für gegeben, so überweist sie die Akten
-der ordentlichen Strafverfolgungsbehörde.110
+der ordentlichen Strafverfolgungsbehörde.111
 3 Die Verwaltung hat die Strafverfügung dem Beschuldigten schriftlich zu eröffnen
 
 und ihn darauf hinzuweisen, dass er innert 30 Tagen nach der Eröffnung bei ihr die
@@ -1220,15 +1225,15 @@ gerichtliche Beurteilung verlangen kann.
 
 die Akten dem Strafrichter. Wird die gerichtliche Beurteilung nicht rechtzeitig
 verlangt, so steht die Strafverfügung einem rechtskräftigen Urteil gleich.
-107
 108
 109
+110
 
 Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730).
 SR 312.0
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-110 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+111 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
 (AS 2003 3707 3713; BBl 2002 858).
 
 18
@@ -1242,11 +1247,11 @@ Art. 45
 1 Die Kantone liefern dem Bund den Rohertrag der Wehrpflichtersatzabgabe nach
 
 Abzug einer Bezugsprovision innert 30 Tagen nach Ablauf des Kalenderjahres ab, in
-dem die Ersatzabgaben eingegangen sind.111
+dem die Ersatzabgaben eingegangen sind.112
 2 Als Rohertrag gilt die Summe der von den Kantonen kraft eigener Veranlagungs-
 
-zuständigkeit vereinnahmten Ersatzabgaben sowie Zinsen, nach Abzug der Rückerstattungen im Sinne von Artikel 39.112
-3 Die Bezugsprovision beträgt 20 Prozent des Rohertrages.113
+zuständigkeit vereinnahmten Ersatzabgaben sowie Zinsen, nach Abzug der Rückerstattungen im Sinne von Artikel 39.113
+3 Die Bezugsprovision beträgt 20 Prozent des Rohertrages.114
 
 Zehnter Abschnitt: Schluss- und Übergangsbestimmungen
 Art. 46
@@ -1258,27 +1263,27 @@ Gesetzes durchgeführt wird, begründet nicht die Pflicht zur Entrichtung kanton
 Stempelabgaben.
 Art. 47
 
-Zuständigkeiten des Bundesrates114
+Zuständigkeiten des Bundesrates115
 
 1 Der Bundesrat erlässt die Ausführungsbestimmungen. Er ordnet insbesondere Ver-
 
 anlagung und Bezug der Ersatzabgabe für Auslandurlauber sowie die Revision
-rechtskräftiger Verfügungen und Entscheide.115
+rechtskräftiger Verfügungen und Entscheide.116
 2 Der Bundesrat ist ermächtigt, diesem Gesetz im Inland wohnhafte Ausländer zu
 
 unterstellen, wenn ihr Heimatstaat Schweizer Bürger zur Leistung persönlichen
-Militär- oder Zivildienstes oder zu einer Ersatzabgabe heranzieht.116
+Militär- oder Zivildienstes oder zu einer Ersatzabgabe heranzieht.117
 3 Der Bundesrat passt den Abzug für verheiratete Ersatzpflichtige nach Artikel 12
 
 Absatz 1 Buchstabe a jeweils nach den für die direkte Bundessteuer geltenden
-Grundsätzen der Teuerung an.117
-111
+Grundsätzen der Teuerung an.118
 112
 113
 114
 115
 116
 117
+118
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
 (AS 2003 3707 3713; BBl 2002 858).
@@ -1312,19 +1317,19 @@ Bestimmungen über die Ersatzabgabe aufgehoben.
 
 a.
 
-das Bundesgesetz vom 28. Juni 1878118 betreffend den Militärpflichtersatz;
+das Bundesgesetz vom 28. Juni 1878119 betreffend den Militärpflichtersatz;
 
 b.
 
-das Bundesgesetz vom 29. März 1901119 betreffend die Ergänzung des Bundesgesetzes vom 28. Juni 1878 über den Militärpflichtersatz;
+das Bundesgesetz vom 29. März 1901120 betreffend die Ergänzung des Bundesgesetzes vom 28. Juni 1878 über den Militärpflichtersatz;
 
 c.
 
-der Bundesbeschluss vom 4. April 1946120 über die Anrechnung von geleistetem Militärdienst bei der Bemessung des Militärpflichtersatzes;
+der Bundesbeschluss vom 4. April 1946121 über die Anrechnung von geleistetem Militärdienst bei der Bemessung des Militärpflichtersatzes;
 
 d.
 
-Artikel 166 der Militärorganisation121.
+Artikel 166 der Militärorganisation vom 12. April 1907122.
 
 Art. 49
 
@@ -1338,12 +1343,12 @@ auf Strafen und Bussen, die wegen einer vor dessen Inkrafttreten begangenen Wide
 3 Zuständigkeit, Verfahren und Rechtsmittel richten sich nach diesem Gesetz in allen
 Fällen, wo ein Verfahren ein Jahr nach Inkrafttreten eingeleitet wird.
 
-Datum des Inkrafttretens: 1. Januar 1960122
+Datum des Inkrafttretens: 1. Januar 1960123
 
-118
 119
 120
 121
+122
 
 [BS 5 157]
 [BS 5 162]
@@ -1353,7 +1358,7 @@ Datum des Inkrafttretens: 1. Januar 1960122
 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10 1412, 1992 288 Anhang Ziff. 20 2392
 Ziff. I 2 2521 Art. 55 Ziff. 3, 1993 501 Anhang Ziff. 5 3043 Anhang Ziff. 2,
 1994 1622 Art. 22 Abs. 2. AS 1995 4093 Anhang Ziff. 7]
-122 BRB vom 14. Dez. 1959 (AS 1959 2051)
+123 BRB vom 14. Dez. 1959 (AS 1959 2051)
 
 20
 
@@ -1361,20 +1366,20 @@ Bundesgesetz
 
 661
 
-Schlussbestimmungen der Änderung vom 22. Juni 1979123
+Schlussbestimmungen der Änderung vom 22. Juni 1979124
 II
-1 Der Bundesbeschluss vom 9. Oktober 1964124 über den Militärpflichtersatz der
+1 Der Bundesbeschluss vom 9. Oktober 1964125 über den Militärpflichtersatz der
 
 Wehrpflichtigen im Landsturmalter wird aufgehoben.
-2 ...125
+2 ...126
 
 III
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes und das Ersatzjahr, auf
 
-das es erstmals anzuwenden126 ist.
+das es erstmals anzuwenden127 ist.
 
-Schlussbestimmungen der Änderung vom 17. Juni 1994127
+Schlussbestimmungen der Änderung vom 17. Juni 1994128
 III
 1 Es besteht kein Anspruch auf Rückerstattung von Ersatzabgaben, für die der Rück-
 
@@ -1386,20 +1391,20 @@ IV
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes und das Ersatzjahr, auf
 
-das es erstmals anzuwenden128 ist.
+das es erstmals anzuwenden129 ist.
 
-123
 124
 125
+126
 
 AS 1979 1733; BBl 1978 II 913
 [AS 1964 898]
 Aufgehoben durch Ziff. 8 des Anhangs zum BG vom 22. Juni 1990 (AS 1990 1882;
 BBl 1989 II 1194).
-126 Anwendbar erstmals auf das Jahr 1979 (Abs. 2 des BRB vom 7. Nov. 1979 –
+127 Anwendbar erstmals auf das Jahr 1979 (Abs. 2 des BRB vom 7. Nov. 1979 –
 AS 1979 1739).
-127 AS 1994 2777; BBl 1993 II 730
-128 Anwendbar erstmals auf das Jahr 1995 (Art. 1 der V vom 9. Nov. 1994 – SR 661.0).
+128 AS 1994 2777; BBl 1993 II 730
+129 Anwendbar erstmals auf das Jahr 1995 (Art. 1 der V vom 9. Nov. 1994 – SR 661.0).
 
 21
 
