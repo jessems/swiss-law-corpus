@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20050101-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 15. Februar 2005)
+(Stand am 11. April 2006)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -54,7 +54,7 @@ AS 1993 1237
 3
 SR 0.440.1
 4
-Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur
+Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur.
 
 1
 
@@ -90,6 +90,9 @@ Art. 2
 Begriffsbestimmung und Geltungsbereich des Übereinkommens
 
 (1) Im Sinne diese Übereinkommens
+
+2
+
 a)
 
 bedeutet «Doping im Sport» die Verabreichung pharmakologischer Gruppen
@@ -108,13 +111,11 @@ c)
 bedeutet «Sportler und Sportlerinnen» die Personen, die regelmässig an
 Sportveranstaltungen teilnehmen.
 
-(2) Bis eine Liste der verbotenen pharmakologischen Gruppen von Dopingwirkstoffen und Dopingmethoden von der beobachtenden Begleitgruppe nach Artikel 11
-2
-
 Übereinkommen gegen Doping
 
 0.812.122.1
 
+(2) Bis eine Liste der verbotenen pharmakologischen Gruppen von Dopingwirkstoffen und Dopingmethoden von der beobachtenden Begleitgruppe nach Artikel 11
 Absatz 1 Buchstabe b bestätigt wird, gilt die Bezugsliste im Anhang zu diesem
 Übereinkommen.
 Art. 3
@@ -157,17 +158,16 @@ c)
 
 die Durchführung von Dopingkontrollen durch ihre nationalen Sportorganisationen, die von den betreffenden internationalen Sportorganisationen sowohl während als auch ausserhalb der Wettkämpfe gefordert werden, fördern und, soweit angebracht, erleichtern;
 
+3
+
+0.812.122.1
 d)
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 den Abschluss von Vereinbarungen durch die Sportorganisationen fördern
 und erleichtern, wonach es erlaubt ist, ihre Mitglieder einem Test durch ordnungsgemäss befugte Dopingkontrollgruppen anderer Länder unterziehen zu
 lassen.
-
-3
-
-0.812.122.1
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 (4) Die Vertragsparteien behalten sich das Recht vor, von sich aus in einer Verantwortung Vorschriften gegen Doping zu erlassen und Dopingkontrollen durchzuführen, sofern diese mit den einschlägigen Grundsätzen dieses Übereinkommens vereinbar sind.
 Art. 5
@@ -177,7 +177,7 @@ Laboratorien
 (1) Jede Vertragspartei verpflichtet sich,
 a)
 
-in ihrem Hoheitsgebiet mindestens ein Dopingkontrollaboratorium einzurichten oder dessen Einrichtung zu erleichtern, das geeignet ist, nach den
+in ihrem Hoheitsgebiet mindestens ein Dopingkontrolllaboratorium einzurichten oder dessen Einrichtung zu erleichtern, das geeignet ist, nach den
 Kriterien anerkannt zu werden, die von den betreffenden internationalen
 Sportorganisationen angenommen und von der beobachtenden Begleitgruppe
 nach Artikel 11 Absatz 1 Buchstabe b bestätigt wurden, oder
@@ -186,7 +186,7 @@ b)
 
 den Sportorganisationen dabei behilflich zu sein, zu einem solchen Laboratorium im Hoheitsgebiet einer anderen Vertragspartei Zugang zu erhalten.
 
-(2) Diesen Laboratorien wird nahegelegt,
+(2) Diesen Laboratorien wird nahe gelegt,
 a)
 
 geeignete Massnahmen zu ergreifen, um befähigte Mitarbeiter einzustellen,
@@ -215,16 +215,17 @@ Sportlerinnen, an Sportverantwortliche und -betreuer sowie an Trainer. Für die 
 medizinischen Bereich Tätigen wird in diesen Erziehungsprogrammen die Bedeutung hervorgehoben, die der Beachtung der medizinischen Ethik zukommt.
 (2) Die Vertragsparteien verpflichten sich, in Zusammenarbeit mit den betreffenden
 regionalen, nationalen und internationalen Sportorganisationen Forschungsarbeiten
-zur Aufstellung physiologischer und psychologischer Lehrprogramme auf wissenschaftlicher Grundlage anzuregen und zu fördern, welche die Unversehrtheit des
-menschlichen Körpers achten.
+zur Aufstellung physiologischer und psychologischer Lehrprogramme auf wissen-
 
 4
 
 Übereinkommen gegen Doping
 
-Art. 7
-
 0.812.122.1
+
+schaftlicher Grundlage anzuregen und zu fördern, welche die Unversehrtheit des
+menschlichen Körpers achten.
+Art. 7
 
 Zusammenarbeit mit den Sportorganisationen bei den von ihnen
 zu ergreifenden Massnahmen
@@ -326,7 +327,7 @@ vorliegt;
 b)
 
 die Zusammenarbeit zwischen den Mitarbeitern ihrer aufgrund des Artikels 5
-eingerichteten oder betriebenen Dopingkontrollaboratorien zu fördern;
+eingerichteten oder betriebenen Dopingkontrolllaboratorien zu fördern;
 
 c)
 
@@ -399,7 +400,7 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 e)
 
-geeignete Massnahmen empfehlen, um die betreffenden internationalen Organisationen und die Öffentlichkeit über die im Rahmen dieses Übereinkommens durchgeführten Schritte auf dem laufenden zu halten;
+geeignete Massnahmen empfehlen, um die betreffenden internationalen Organisationen und die Öffentlichkeit über die im Rahmen dieses Übereinkommens durchgeführten Schritte auf dem Laufenden zu halten;
 
 f)
 
@@ -434,16 +435,16 @@ vor.
 Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt, an dem alle
 Vertragsparteien dem Generalsekretär ihre Annahme der Änderung mitgeteilt haben.
 
-Schlussklauseln
-Art. 14
-(1) Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats, für andere
-Vertragsstaaten des Europäischen Kulturabkommens sowie für Nichtmitglied8
+8
 
 Übereinkommen gegen Doping
 
 0.812.122.1
 
-staaten, die an der Ausarbeitung des Übereinkommens beteiligt waren, zur Unterzeichnung auf; sie können ihre Zustimmung, gebunden zu sein, ausdrücken,
+Schlussklauseln
+Art. 14
+(1) Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats, für andere
+Vertragsstaaten des Europäischen Kulturabkommens sowie für Nichtmitgliedstaaten, die an der Ausarbeitung des Übereinkommens beteiligt waren, zur Unterzeichnung auf; sie können ihre Zustimmung, gebunden zu sein, ausdrücken,
 a)
 
 indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
@@ -470,10 +471,6 @@ in Kraft, der auf einen Zeitabschnitt von einem Monat nach Hinterlegung der Beit
 Art. 17
 (1) Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
 Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
-(2) Jeder Staat kann jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung dieses Übereinkommens auf jedes weitere
-in der Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Übereinkommen tritt für
-dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt
-von einem Monat nach Eingang der Erklärung beim Generalsekretär folgt.
 
 5
 
@@ -485,7 +482,11 @@ SR 0.192.030
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-(3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in bezug auf jedes
+(2) Jeder Staat kann jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung dieses Übereinkommens auf jedes weitere
+in der Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Übereinkommen tritt für
+dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt
+von einem Monat nach Eingang der Erklärung beim Generalsekretär folgt.
+(3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats
 wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
 Art. 18
@@ -498,6 +499,9 @@ Der Generalsekretär des Europarats notifiziert den Vertragsparteien, den andere
 Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen
 Kulturabkommens den Nichtmitgliedstaaten, die an der Ausarbeitung des Übereinkommens, beteiligt waren, und jedem Staat, der diesem Übereinkommen beigetreten
 ist oder zum Beitritt eingeladen wurde,
+
+10
+
 a)
 
 jede Unterzeichnung nach Artikel 14;
@@ -536,16 +540,15 @@ i)
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Übereinkommen.
 
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
-Geschehen zu Strassburg am 16. November 1989 in englischer und französischer
-Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
-im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über10
-
 Übereinkommen gegen Doping
 
 0.812.122.1
 
-mittelt allen Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen Kulturabkommens, den Nichtmitgliedstaaten, die an der Ausarbeitung dieses Übereinkommens beteiligt waren, und allen zum Beitritt zu dem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
+Geschehen zu Strassburg am 16. November 1989 in englischer und französischer
+Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
+im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen Kulturabkommens, den Nichtmitgliedstaaten, die an der Ausarbeitung
+dieses Übereinkommens beteiligt waren, und allen zum Beitritt zu dem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
 11
@@ -556,7 +559,7 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Anhang6
 
-Liste der Verbote 2005: ständig verbotene Wirkstoffe und
+Liste der Verbote 2006: ständig verbotene Wirkstoffe und
 Methoden (im Wettkampf und ausserhalb davon)
 
 6
@@ -565,223 +568,204 @@ Methoden (im Wettkampf und ausserhalb davon)
 
 Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
 Sammlung nicht enthalten. Separatdrucke sind beim Bundesamt für Sport,
-2532 Magglingen erhältlich (siehe AS 2005 1007).
+2532 Magglingen erhältlich (siehe AS 2006 1195).
 
 0.812.122.1
 
 Übereinkommen gegen Doping
 
-Geltungsbereich des Übereinkommens am 14. Januar 2005
+Geltungsbereich am 14. Januar 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+
+Albanien
+15. November 2004
+Armenien
+23. März
+2004
+Aserbaidschan
+4. November 2003
+Australien
+5. Oktober
+1994 B
+Belgien
+30. November 2001
+Bosnien und Herzegowina
+29. Dezember 1994 B
+Bulgarien
+1. Juni
+1992
+Dänemark*
+16. November 1989 U
+Deutschland
+28. April
+1994
+Estland
+20. November 1997
+Finnland
+26. April
+1990
+Frankreich
+21. Januar
+1991
+Europäische Departemente, Überseeische Departemente und
+Überseeische Gebiete
+21. Januar
+1991
+Georgien
+22. Mai
+2003
+Griechenland
+6. März
+1996
+Irland
+29. Januar
+2003
+Island
+25. März
+1991 U
+Italien
+12. Februar
+1996
+Kanada
+6. März
+1996 U
+Kroatien
+27. Januar
+1993 B
+Lettland
+23. Januar
+1997
+Liechtenstein
+22. Mai
+2000
+Litauen
+17. Mai
+1996
+Luxemburg
+21. Juni
+1996
+Mazedonien
+30. März
+1994 B
+Monaco
+28. November 2003
+Niederlande*
+11. April
+1995
+Norwegen
+16. November 1989 U
+Österreich
+10. Juli
+1991
+Polen
+7. September 1990
+Portugal
+17. März
+1994
+Rumänien
+7. Dezember 1998
+Russland
+12. Februar
+1991 B
+San Marino
+31. Januar
+1990
+Schweden
+29. Juni
+1990
+Schweiz
+5. November 1992
+Serbien und Montenegro
+28. Februar
+2001 B
+Slowakei
+6. Mai
+1993 U
+Slowenien
+2. Juli
+1992 B
 
 In-Kraft-Treten
 
-Albanien
-Armenien
-Aserbaidschan
-Australien
-Belgien
-Bosnien und Herzegowina
-Bulgarien
-Dänemark*
-Deutschland
-Estland
-Finnland
-Frankreich
-Europäische Departemente,
-Überseeische
-Departemente und Überseeische Gebiete
-Georgien
-Griechenland
-Irland
-Island
-Italien
-Kanada
-Kroatien
-Lettland
-Liechtenstein
-Litauen
-Luxemburg
-Mazedonien
-Monaco
-Niederlande*
-Norwegen
-Österreich
-Polen
-Portugal
-Rumänien
-Russland
-San Marino
-Schweden
-Schweiz
-Serbien und Montenegro
-Slowakei
-
-15. November
-23. März
-4. November
-5. Oktober
-30. November
-29. Dezember
-1. Juni
-16. November
-28. April
-20. November
-26. April
-21. Januar
-
-2004
-2004
-2003
-1994 B
-2001
-1994 B
-1992
-1989 U
-1994
-1997
-1990
-1991
-
 1. Januar
-1. Mai
-1. Januar
-1. Dezember
-1. Januar
-1. Februar
-1. August
-1. März
-1. Juni
-1. Januar
-1. Juni
-1. März
-
 2005
+1. Mai
 2004
+1. Januar
 2004
-1994
+1. Dezember 1994
+1. Januar
 2002
-1995
-1992
-1990
-1994
-1998
-1990
-1991
-
-21. Januar
-22. Mai
-6. März
-29. Januar
-25. März
-12. Februar
-6. März
-27. Januar
-23. Januar
-22. Mai
-17. Mai
-21. Juni
-30. März
-28. November
-11. April
-16. November
-10. Juli
-7. September
-17. März
-7. Dezember
-12. Februar
-31. Januar
-29. Juni
-5. November
-28. Februar
-6. Mai
-
-1991
-2003
-1996
-2003
-1991 U
-1996
-1996 U
-1993 B
-1997
-2000
-1996
-1996
-1994 B
-2003
-1995
-1989 U
-1991
-1990
-1994
-1998
-1991 B
-1990
-1990
-1992
-2001 B
-1993 U
-
-1. März
-1. Juli
-1. Mai
-1. März
-1. Mai
-1. April
-1. Mai
-1. März
-1. März
-01. Juli
-1. Juli
-1. August
-1. Mai
-1. Januar
-1. Juni
-1. März
-1. September
-1. November
-1. Mai
 1. Februar
-1. April
-1. März
-1. August
-1. Januar
-1. April
-1. Juli
-
-1991
-0200
-1996
-2003
-1991
-1996
-1996
-1993
-1997
-2000
-1996
-1996
-1994
-2004
 1995
+1. August
+1992
+1. März
 1990
-1991
-1990
+1. Juni
 1994
-1999
+1. Januar
+1998
+1. Juni
+1990
+1. März
 1991
-1990
-1990
+1. März
+1991
+1. Juli
+0200
+1. Mai
+1996
+1. März
+2003
+1. Mai
+1991
+1. April
+1996
+1. Mai
+1996
+1. März
 1993
+1. März
+1997
+01. Juli
+2000
+1. Juli
+1996
+1. August
+1996
+1. Mai
+1994
+1. Januar
+2004
+1. Juni
+1995
+1. März
+1990
+1. September 1991
+1. November 1990
+1. Mai
+1994
+1. Februar
+1999
+1. April
+1991
+1. März
+1990
+1. August
+1990
+1. Januar
+1993
+1. April
 2001
+1. Juli
 1993
+1. September 1992
 13
 
 0.812.122.1
@@ -793,10 +777,10 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
-Slowenien
+In-Kraft-Treten
+
 Spanien
 Tschechische Republik
 Tunesien
@@ -807,42 +791,41 @@ Vereinigtes Königreich
 Insel Man
 Zypern
 
-2. Juli
 20. Mai
-28. April
-26. Februar
-22. November
-29. November
-29. Januar
-16. November
-1. Oktober
-2. Februar
-
-*
-
-In-Kraft-Treten
-
-1992 B
 1992
+28. April
 1995 U
+26. Februar
 2004 B
-1993
-2001
+22. November 1993
+29. November 2001
+29. Januar
 1990 U
-1989 U
+16. November 1989 U
+1. Oktober
 1993
+2. Februar
 1994
 
-1. September
 1. Juli
+1992
 1. Juni
+1995
 1. April
+2004
 1. Januar
+1994
 1. Januar
+2002
 1. März
+1990
 1. März
-1. Dezember
+1990
+1. Dezember 1993
 1. April
+1994
+
+*
 
 Vorbehalte und Erklärungen siehe hiernach.
 
@@ -853,14 +836,3 @@ Niederlande
 Das Übereinkommen gilt für das Königreich in Europa.
 
 14
-
-1992
-1992
-1995
-2004
-1994
-2002
-1990
-1990
-1993
-1994
