@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 short: "LRV"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20050801-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Luftreinhalte-Verordnung
 814.318.142.1
 
 (LRV)
-vom 16. Dezember 1985 (Stand am 12. Juli 2005)
+vom 16. Dezember 1985 (Stand am 23. August 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12, 13, 16 und 39 des Bundesgesetzes vom 7. Oktober 19831
@@ -37,7 +37,7 @@ a.
 
 die vorsorgliche Emissionsbegrenzung bei Anlagen nach Artikel 7 des Gesetzes, welche die Luft verunreinigen;
 
-a.bis2 die Abfallverbrennung im Freien;
+a.bis 2 die Abfallverbrennung im Freien;
 b.
 
 die Anforderungen an Brenn- und Treibstoffe;
@@ -963,6 +963,7 @@ beim Inkrafttreten dieser Verordnung noch nicht rechtskräftig entschieden wurde
 2 Die Behörde erlässt die Sanierungsverfügung nach den Artikeln 8 und 9 innert
 
 zweier Jahre nach dem Inkrafttreten dieser Verordnung wenn möglich für alle, mindestens aber für die dringlichsten Sanierungsfälle.
+
 26
 27
 28
@@ -2586,16 +2587,16 @@ Stoff
 
 Summenformel
 
+Klasse
+
 Chrom(VI)verbindungen (in atembarer Form) soweit Calciumchromat, Chrom(III)chromat, Strontiumchromat und Zinkchromat, angegeben als Cr
 Cr
-
-Klasse
 
 2
 
 Cobalt (in Form atembarer Stäube oder Aerosole von
-Cobaltmetall und schwerlöslichen Cobaltsalzen), ange
-geben als Co
+Cobaltmetall und schwerlöslichen Cobaltsalzen),
+angegeben als Co
 
 Co
 
@@ -2810,22 +2811,23 @@ Aluminiumhütten
 
 Umschmelzanlagen für Nichteisenmetalle
 
-45
-
-Verzinkungsanlagen
-
 43
 
 Bereinigt gemäss Ziff. II der V vom 20. Nov. 1991 (AS 1992 124), vom 15. Dez. 1997
 (AS 1998 223), Anhang 2 Ziff. 5 der Pflanzenschutzmittel-V vom 23. Juni 1999
-(SR 916.161) und Ziff. II der V vom 30. April 2003, in Kraft seit 1. Juli 2003
-(AS 2003 1345).
+(AS 1999 2045), Ziff. II der V vom 30. April 2003 (AS 2003 1345) und Anhang 3 Ziff. II
+5 der V vom 22. Juni 2005 über den Verkehr mit Abfällen, in Kraft seit 1. Jan. 2006
+(SR 814.610).
 
 31
 
 814.318.142.1
 
 Schutz des ökologischen Gleichgewichts
+
+45
+
+Verzinkungsanlagen
 
 46
 
@@ -4011,9 +4013,9 @@ i.
 
 Abfälle nach Anhang 5 Ziffer 3 Absatz 2 Buchstabe b.
 
-3 Sonderabfälle sind die in der Verordnung vom 12. November 198647 über den
+3 Sonderabfälle sind Abfälle, die im Abfallverzeichnis, das nach Artikel 2 der Ver-
 
-Verkehr mit Sonderabfällen (VVS) aufgeführten Abfälle.
+ordnung vom 22. Juni 200547 über den Verkehr mit Abfällen (VeVA) erlassen wurde, als Sonderabfälle bezeichnet sind.
 
 712
 
