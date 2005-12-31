@@ -4,8 +4,8 @@ sr: "732.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1877_1877_1877"
 title: "Ordonnance du 28 novembre 1983 sur la protection en cas d'urgence au voisinage des installations nucléaires"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1877_1877_1877/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1877_1877_1877-20040101-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1877_1877_1877/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1877_1877_1877-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -52,9 +52,11 @@ RO 1983 1877
 1
 RS 732.0
 2
-[RO 1962 1127, 1964 483 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III, 1971
-751 1461 disp. fin. et trans. tit. X art. 6 ch. 10, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71].
-Voir actuellement la LF du 4 oct. 2002 sur la protection de la population et sur la protection civile (RS 520.1).
+[RO 1962 1127, 1964 483 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III,
+1971 751 1461 disp. fin. et trans. tit. X art. 6 ch. 10, 1978 50 570, 1985 1649, 1990 1882
+appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71].
+Voir actuellement la LF du 4 oct. 2002 sur la protection de la population et sur
+la protection civile (RS 520.1).
 3
 Abrogée par l’art. 22 al. 2 ch. 2 de l’O du 5 déc. 2003 sur l’alarme (RS 520.12).
 
@@ -122,15 +124,7 @@ Protection en cas d’urgence au voisinage des installations nucléaires
 732.33
 
 Art. 1412
-Art. 15
-
-Déclenchement, diffusion et transmission
-de l’alerte et des alarmes
-
-1 L’exploitant d’une installation nucléaire est responsable du déclenchement et de la
-
-diffusion, en temps utile, de l’alerte et des alarmes en zone 1.
-2 ... 13
+Art. 1513
 
 Section 5
 
@@ -174,7 +168,8 @@ dérangement et de ses conséquences prévisibles.
 19
 
 Abrogé par l’art. 22 al. 2 ch. 2 de l’O du 5 déc. 2003 sur l’alarme (RS 520.12).
-Abrogé par l’art. 22 al. 2 ch. 2 de l’O du 5 déc. 2003 sur l’alarme (RS 520.12).
+Abrogé par l’art. 22 al. 2 ch. 2 de l’O du 5 déc. 2003 sur l’alarme, l’al. 1 avec effet au
+1er janv. 2006 (RS 520.12).
 Nouvelle teneur selon l’art. 22 ch. 1 de l’O du 26 juin 1991 relative à l’organisation
 d’intervention en cas d’augmentation de la radioactivité (RS 732.32).
 RS 732.34
@@ -215,13 +210,7 @@ Section 7
 Tâches des communes
 
 Art. 21 à 2322
-Art. 24
-
-Alarme de la population en zone 2
-
-Lorsque les communes de la zone 2 reçoivent du canton un avis d’alarme, elles sont
-tenues d’alarmer immédiatement la population et de mettre en ∝uvre les mesures de
-protection requises.
+Art. 2423
 
 Section 8
 
@@ -243,12 +232,15 @@ sur la protection civile.
 20
 21
 22
+23
 
 4
 
 Abrogés par l’art. 22 al. 2 ch. 2 de l’O du 5 déc. 2003 sur l’alarme (RS 520.12).
 Abrogé par l’art. 22 al. 2 ch. 2 de l’O du 5 déc. 2003 sur l’alarme (RS 520.12).
 Abrogés par l’art. 22 al. 2 ch. 2 de l’O du 5 déc. 2003 sur l’alarme (RS 520.12).
+Abrogé par l’art. 22 al. 2 ch. 2 de l’O du 5 déc. 2003 sur l’alarme, avec effet au
+1er janv. 2006 (RS 520.12).
 
 Protection en cas d’urgence au voisinage des installations nucléaires
 
@@ -262,12 +254,12 @@ Coûts imputables aux exploitants d’installations nucléaires
 
 732.33
 
-1 Les exploitants d’installations nucléaires supportent les coûts suivants:23
+1 Les exploitants d’installations nucléaires supportent les coûts suivants:24
 
-a. et b. ...24
-c.25 Acquisition et installation des équipements de télécommunication avec les
+a. et b. ...25
+c.26 Acquisition et installation des équipements de télécommunication avec les
 communes de la zone 2, la DSN et la CENAL;
-d. et e. ...26
+d. et e. ...27
 f.
 
 Acquisition et distribution des avis et notices explicatives destinés aux autorités et à la population des zones 1 et 2;
@@ -279,12 +271,12 @@ la périphérie;
 
 h.
 
-...27
+...28
 
-2 et 3 ......28
+2 et 3 ......29
 4 Les exploitants de centrales nucléaires participent à la couverture des frais d’exploitation de la CENAL et de l’OIR dans la mesure où ceux-ci sont imputables aux
 installations nucléaires. Le département fixe la clé de répartition après consultation
-du Département fédéral de l’intérieur.29
+du Département fédéral de l’intérieur.30
 
 Art. 27
 
@@ -307,9 +299,8 @@ c.
 Assurance-accidents et responsabilité civile des directeurs d’exercice et des
 participants, lorsque ces personnes ne sont pas suffisamment assurées par ailleurs.
 
-2 et 3 ...30
+2 et 3 ...31
 
-23
 24
 25
 26
@@ -317,6 +308,7 @@ participants, lorsque ces personnes ne sont pas suffisamment assurées par aille
 28
 29
 30
+31
 
 Nouvelle teneur selon l’art. 22 ch. 1 de l’O du 26 juin 1991 relative à l’organisation
 d’intervention en cas d’augmentation de la radioactivité (RS 732.32).
@@ -336,9 +328,9 @@ Abrogés par l’art. 22 al. 2 ch. 2 de l’O du 5 déc. 2003 sur l’alarme (RS
 
 Energie
 
-Art. 2831
+Art. 2832
 
-Section 1032 ...
+Section 1033 ...
 Art. 29
 
 Section 11
@@ -348,8 +340,8 @@ Entrée en vigueur
 Art. 30
 La présente ordonnance entre en vigueur le 1er janvier 1984.
 
-31
 32
+33
 
 6
 
