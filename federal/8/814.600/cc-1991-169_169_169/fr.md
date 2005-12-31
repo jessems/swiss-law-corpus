@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/169_169_169"
 title: "Ordonnance du 10 décembre 1990 sur le traitement des déchets (OTD)"
 short: "OTD"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20050801-fr-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20060101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le traitement des déchets
 814.600
 
 (OTD)
-du 10 décembre 1990 (Etat le 12 juillet 2005)
+du 10 décembre 1990 (Etat le 23 août 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 29, 30b, 30c, 30d, 30h, al. 1, 39, al. 1, 45 et 46, al. 2, de la loi
@@ -57,9 +57,6 @@ Définitions
 1 On entend par déchets urbains les déchets produits par les ménages, ainsi que les
 
 autres déchets de composition analogue.
-2 On entend par déchets spéciaux les déchets visés expressément par l’ordonnance du
-
-12 novembre 1986 sur les mouvements de déchets spéciaux (ODS)5.
 
 RO 1991 169
 1
@@ -72,8 +69,6 @@ RS 814.20
 4
 Nouvelle teneur de la 2e partie du préambule selon le ch. IV 4 de l’O du 27 oct. 1993,
 en vigueur depuis le 1er déc. 1993 (RO 1993 3022).
-5
-RS 814.610
 
 1
 
@@ -81,6 +76,9 @@ RS 814.610
 
 Protection de l'équilibre écologique
 
+2 On entend par déchets spéciaux les déchets désignés comme tels dans la liste des
+
+déchets établie en vertu de l’art. 2 de l’ordonnance du 22 juin 2005 sur les mouvements de déchets (OMD)5.6
 3 On entend par traitement des déchets leur valorisation, leur neutralisation ou leur
 élimination. Le stockage provisoire est assimilé au traitement; ne sont pas considérés
 comme traitements la collecte et le transport.
@@ -109,7 +107,7 @@ Art. 5
 
 Formation
 
-Les cantons veillent à ce que le personnel des décharges contrôlées et des installations de traitement des déchets urbains reçoive une formation professionnelle adéquate. Le Département fédéral de l’intérieur6 (département) a compétence d’édicter
+Les cantons veillent à ce que le personnel des décharges contrôlées et des installations de traitement des déchets urbains reçoive une formation professionnelle adéquate. Le Département fédéral de l’intérieur7 (département) a compétence d’édicter
 des prescriptions en la matière.
 
 Section 2
@@ -123,25 +121,29 @@ Déchets urbains
 Les cantons veillent à ce que les déchets urbains valorisables, tels le verre, le papier,
 les métaux et les textiles, soient dans la mesure du possible collectés séparément et
 valorisés.
+5
+6
+7
+
+2
+
+RS 814.610
+Nouvelle teneur selon le ch. II 6 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements
+de déchets, en vigueur depuis le 1er janv. 2006 (RS 814.610).
+Actuellement le Département fédéral de l’environnement, des transports, de l’énergie et de
+la communication est compétent.
+
+Traitement des déchets
+
 Art. 7
+
+814.600
 
 Déchets compostables
 
 1 Les cantons encouragent la valorisation des déchets compostables par les particu-
 
 liers eux-mêmes, notamment par le biais d’informations et de conseils.
-
-6
-
-2
-
-Actuellement le Département fédéral de l’environnement, des transports, de l’énergie et de
-la communication est compétent.
-
-Traitement des déchets
-
-814.600
-
 2 Si les particuliers n’ont pas la possibilité de valoriser eux-mêmes leurs déchets
 
 compostables, les cantons veillent à ce que les déchets soient dans la mesure du possible collectés séparément et valorisés.
@@ -162,7 +164,7 @@ Déchets de chantier
 1 Quiconque effectue des travaux de construction ou de démolition doit séparer les
 
 déchets spéciaux des autres déchets et trier ces derniers sur place afin de les répartir
-comme il suit:7
+comme il suit:8
 a.
 
 matériaux d’excavation et déblais non pollués;
@@ -171,12 +173,12 @@ b.
 
 déchets stockables définitivement en décharge contrôlée pour matériaux inertes sans devoir subir un traitement préalable;
 
-c.8 déchets combustibles, tels que le bois, le papier, le carton et les matières
+c.9 déchets combustibles, tels que le bois, le papier, le carton et les matières
 plastiques;
-d.9 autres déchets.
+d.10 autres déchets.
 1bis Si les conditions d’exploitation ne permettent pas de trier les autres déchets sur
 
-place, cette opération peut être effectuée ailleurs.10
+place, cette opération peut être effectuée ailleurs.11
 2 L’autorité peut exiger un tri plus poussé si cette opération permet la valorisation
 
 d’une partie des déchets.
@@ -188,11 +190,10 @@ Il est interdit aux détenteurs de déchets de mélanger avec ces derniers d’a
 déchets ou quelque substance que ce soit si cette opération vise avant tout à réduire
 par dilution leur teneur en polluants afin de les rendre conformes aux dispositions
 relatives à la remise, à la valorisation ou au stockage définitif.
-
-7
 8
 9
 10
+11
 
 Nouvelle teneur selon le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
 (RO 1996 905).
@@ -206,7 +207,7 @@ Introduit par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril
 3
 
 814.600
-Art. 1111
+Art. 1112
 
 Protection de l'équilibre écologique
 
@@ -274,7 +275,7 @@ n’être utilisés qu’à l’extérieur des zones de protection des eaux sout
 
 sée que si:
 
-11
+12
 
 4
 
@@ -424,14 +425,14 @@ prolongée;
 l.
 
 les priorités arrêtées, les mesures mises en œuvre et les délais retenus pour la
-réalisation du plan de gestion des déchets.12
+réalisation du plan de gestion des déchets.13
 
 3 Le plan de gestion des déchets est établi compte tenu notamment des principes sui-
 
-vants:13
+vants:14
 
-12
 13
+14
 
 6
 
@@ -455,7 +456,7 @@ Traitement des déchets
 
 814.600
 
-c.14 les déchets urbains, les boues d’épuration, les déchets de chantier combustibles et les autres types de déchets combustibles doivent être incinérés s’il
+c.15 les déchets urbains, les boues d’épuration, les déchets de chantier combustibles et les autres types de déchets combustibles doivent être incinérés s’il
 n’est pas possible de les valoriser (art. 11);
 d.
 
@@ -497,7 +498,7 @@ Bases d’évaluation
 
 ment des déchets doit fournir à l’autorité des indications sur:
 
-14
+15
 
 a.
 
@@ -546,14 +547,14 @@ soumet à aucune disposition particulière, l’autorité se fonde sur l’état
 
 requérant communique les indications au sens de l’al. 1 dans le cadre de la procédure
 décisive.
-Art. 20
+Art. 2016
 
 Coordination des procédures d’autorisation
 
 Dans les limites de leurs compétences, les cantons coordonnent les différentes procédures d’autorisation nécessaires à la construction ou à l’exploitation des installations de traitement des déchets, notamment en ce qui concerne les autorisations en
 matière d’aménagement du territoire, de défrichement et de protection des eaux, les
-autorisations au sens de la loi du 13 mars 1964 sur le travail (LTr)15 et de l’ODS16 et,
-pour les décharges contrôlées, les autorisations d’aménager et d’exploiter.
+autorisations au sens de la loi du 13 mars 1964 sur le travail17 et de l’OMD18 et, pour
+les décharges contrôlées, les autorisations d’aménager et d’exploiter.
 
 Chapitre 3
 Section 1
@@ -579,8 +580,9 @@ Types de décharges contrôlées
 
 décharges contrôlées suivants:
 
-15
 16
+17
+18
 
 8
 
@@ -592,15 +594,18 @@ b.
 
 décharges contrôlées pour résidus stabilisés;
 
-c.
-
-décharges contrôlées bioactives.
+Nouvelle teneur selon le ch. II 6 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements
+de déchets, en vigueur depuis le 1er janv. 2006 (RS 814.610).
 RS 822.11
 RS 814.610
 
 Traitement des déchets
 
+c.
+
 814.600
+
+décharges contrôlées bioactives.
 
 2 Le type de la décharge contrôlée est défini en fonction du type des déchets qu’il est
 
@@ -612,8 +617,8 @@ Inventaire des décharges contrôlées
 1 Les cantons établissent un inventaire des décharges contrôlées en exploitation sur
 
 leur territoire, où figureront également les décharges contrôlées qui ne sont plus en
-service et qui font l’objet d’une surveillance selon la présente ordonnance.17
-2 L’inventaire indique au moins:18
+service et qui font l’objet d’une surveillance selon la présente ordonnance.19
+2 L’inventaire indique au moins:20
 
 a.
 
@@ -632,7 +637,7 @@ d.
 
 l’emplacement des points de prélèvement des échantillons d’eaux souterraines.
 
-3 ...19
+3 ...21
 4 L’inventaire est accessible au public. Le canton en communique une copie à l’of-
 
 fice dès qu’il est établi et chaque fois qu’il est remis à jour.
@@ -664,9 +669,9 @@ eaux usées et de dégazage, sur l’aménagement s’il est prévu en plusieurs
 
 2 L’autorité peut demander des informations supplémentaires.
 
-17
-18
 19
+20
+21
 
 Nouvelle teneur de la phrase selon l’art. 26 de l’O du 26 août 1998 sur les sites
 contaminés, en vigueur depuis le 1er oct. 1998 (RS 814.680).
@@ -749,7 +754,7 @@ e.
 de la preuve que les restrictions d’utilisation au sens de l’art. 25, al. 2, let. c,
 ont été mentionnées au registre foncier;
 
-f.20 de la preuve relative à la couverture intégrale des coûts engendrés par la fermeture définitive de la décharge et par les interventions ultérieures.
+f.22 de la preuve relative à la couverture intégrale des coûts engendrés par la fermeture définitive de la décharge et par les interventions ultérieures.
 2 L’autorité peut demander des informations supplémentaires.
 
 Art. 27
@@ -761,7 +766,7 @@ Délivrance de l’autorisation d’exploiter
 de délivrer l’autorisation d’exploiter, l’autorité contrôle les installations
 d’étanchéification, d’évacuation des eaux usées et de dégazage obligatoires.
 
-20
+22
 
 10
 
@@ -782,7 +787,7 @@ b.
 
 elle a la garantie que les déchets feront l’objet d’un stockage définitif conforme aux dispositions en vigueur;
 
-c.21 la preuve relative à la couverture intégrale des coûts engendrés par la fermeture définitive de la décharge et par les interventions ultérieures est fournie.
+c.23 la preuve relative à la couverture intégrale des coûts engendrés par la fermeture définitive de la décharge et par les interventions ultérieures est fournie.
 3 Sur l’autorisation qu’elle délivre, l’autorité indique:
 
 a.
@@ -833,7 +838,7 @@ installations obligatoires, les eaux souterraines, les eaux usées et les gaz de
 soient contrôlés jusqu’à ce qu’elle estime qu’il est improbable que la décharge contrôlée puisse encore porter à l’environnement des atteintes nuisibles ou incommodantes; à compter de la date de la fermeture définitive, ce contrôle aura toutefois lieu
 en tout état de cause:
 
-21
+23
 
 a.
 
@@ -879,10 +884,10 @@ Section 2
 
 Aménagement et exploitation
 
-Art. 3022
+Art. 3024
 Le site, l’aménagement et la fermeture définitive sont soumis aux dispositions de
 l’annexe 2. Les prescriptions sur l’enfouissement selon l’ordonnance du 23 juin 2004
-concernant l’élimination des sous-produits animaux23 sont réservées.
+concernant l’élimination des sous-produits animaux25 sont réservées.
 Art. 31
 
 Volume utile minimal
@@ -915,8 +920,8 @@ Admissibilité des déchets
 
 dispositions de l’annexe 1. Les restrictions figurant dans l’autorisation d’aménager
 ou dans l’autorisation d’exploiter sont réservées.
-22
-23
+24
+25
 
 12
 
@@ -942,16 +947,16 @@ c.
 
 déchets infectieux;
 
-d.24
+d.26
 
 sous-produits animaux devant être éliminés conformément à l’ordonnance du
-23 juin 2004 concernant l’élimination des sous-produits animaux25;
+23 juin 2004 concernant l’élimination des sous-produits animaux27;
 
 e.
 
 déchets devant être traités conformément à la législation relative à la protection contre les radiations;
 
-f.26 déchets urbains, boues d’épuration, déchets de chantier combustibles et
+f.28 déchets urbains, boues d’épuration, déchets de chantier combustibles et
 autres déchets combustibles.
 Art. 33
 
@@ -975,9 +980,9 @@ Exploitation
 
 Le détenteur d’une décharge contrôlée doit:
 
-24
-25
 26
+27
+28
 
 a.
 
@@ -1212,13 +1217,13 @@ des déchets urbains
 
 de déchets spéciaux en installation d’incinération des déchets
 urbains n’est autorisée que si:
-a.27 leur teneur en l’un ou plusieurs des composés organiques halogénés visés par
+a.29 leur teneur en l’un ou plusieurs des composés organiques halogénés visés par
 l’annexe 1.1 de l’ordonnance du 18 mai 2005 sur la réduction des risques liés
-aux produits chimiques (ORRChim)28 est inférieure à 50 ppm;
+aux produits chimiques (ORRChim)30 est inférieure à 50 ppm;
 
-27
+29
 
-28
+30
 
 16
 
@@ -1408,8 +1413,8 @@ c.
 faire analyser au moins une fois par an la teneur du compost en métaux
 lourds et en nutriments.
 
-2 Si la remise du compost est interdite par l’annexe 2.6 de l’ORRChim29, le détenteur
-doit en informer l’autorité.30
+2 Si la remise du compost est interdite par l’annexe 2.6 de l’ORRChim31, le détenteur
+doit en informer l’autorité.32
 3 Si des circonstances particulières l’exigent, l’autorité demande que les analyses au
 
 sens de l’al. 1, let. c, soient effectuées plus fréquemment.
@@ -1434,7 +1439,7 @@ Section 1
 Dispositions finales
 Exécution
 
-Art. 4631
+Art. 4633
 1 Les
 
 cantons exécutent la présente ordonnance, à moins que celle-ci ne confie
@@ -1445,18 +1450,10 @@ l’exécution à la Confédération.
 nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’office et des cantons est régie par l’art. 41, al. 2 et 4, LPE; les dispositions
 légales sur l’obligation de garder le secret sont réservées.
 
-Section 2
-
-Modification du droit en vigueur
-
-Art. 47
-1. L’ordonnance du 12 novembre 1986 sur les mouvements de déchets spéciaux
-(ODS)32 est modifiée comme il suit:
-29
-30
-
 31
 32
+
+33
 
 RS 814.81
 Nouvelle teneur selon le ch. II 11 de l’O du 18 mai 2005 sur l’abrogation et la
@@ -1464,15 +1461,20 @@ modification du droit en vigueur du fait de la loi sur les produits chimiques, e
 depuis le 1er août 2005 (RO 2005 2695).
 Nouvelle teneur selon le ch. II 15 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
 coordination et la simplification des procédures de décision (RO 2000 703).
-RS 814.610. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
 
 19
 
 814.600
 
+Section 2
+
 Protection de l'équilibre écologique
 
+Modification du droit en vigueur
+
+Art. 47
+1. L’ordonnance du 12 novembre 1986 sur les mouvements de déchets spéciaux
+(ODS)34 est modifiée comme il suit:
 Modification d’une expression
 Aux art. 1, al. 1, 3 et 30, al. 1, «annexe 3» est remplacé par «annexe 2».
 Art. 1, al. 4
@@ -1497,26 +1499,31 @@ Annexe 3, ch. 21, catégorie 8, code 2240
 ...
 Annexe 3, ch. 21, catégorie 11, code 2850
 ...
+Annexe 3, ch. 21, catégorie 12, codes 3020
+...
+34
 
 20
+
+[RO 1987 55, 1991 169 art. 47 ch. 1 1981 ch. II 1, 1992 1749 ch. II 5, 1995 5505 ch. II 1,
+1996 903, 2005 2695 ch. II 12. RO 2005 4199 annexe 3 ch. I]
 
 Traitement des déchets
 
 814.600
 
-Annexe 3, ch. 21, catégorie 12, codes 3020
-...
 Annexe 3, ch. 21, catégorie 12, code 3043
 Abrogé
 Annexe 3, ch. 22, catégorie 13, codes 3210, 3212 et 3250
 ...
 L’annexe 3 devient l’annexe 2
-2. L’ordonnance du 9 juin 1986 sur les substances33 est modifiée comme il suit:
+2. L’ordonnance du 9 juin 1986 sur les substances35 est modifiée comme il suit:
 Annexe 4.3, ch. 3, al. 2, let. c
 ...
 Annexe 4.10, ch. 32, al. 2 et 3
 ...
-3. L’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement (OEIE)34 est modifiée comme il suit:
+3. L’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur
+l’environnement (OEIE)36 est modifiée comme il suit:
 Annexe, nos 40.4, 40.5 et 40.6
 ...
 
@@ -1531,12 +1538,21 @@ des déchets urbains
 
 1 Les mâchefers provenant d’installations d’incinération des déchets urbains qui ne
 sont pas conformes aux dispositions de l’art. 38, al. 1, let. c, peuvent encore être
-remis pour être utilisés comme matériau de construction ou utilisés au sens de l’art.
-13 jusqu’au 1er août 1991.
+remis pour être utilisés comme matériau de construction ou utilisés au sens de
+l’art. 13 jusqu’au 1er août 1991.
+2 Les mâchefers qui ne sont pas conformes aux dispositions des art. 38, al. 1, let. b, et
 
-33
+39, let. b et c, peuvent encore être remis pour être utilisés comme matériau de construction ou utilisés au sens de l’art. 13 jusqu’au 1er février 1994.
+Art. 49
 
-34
+Déchets urbains triés après la collecte
+
+La remise de produits ou objets fabriqués à partir de déchets urbains non conformes
+aux dispositions de l’art. 14, est encore autorisée jusqu’au 1er février 1992.
+
+35
+
+36
 
 [RO 1986 1254, 1988 911, 1989 270 1214 2420, 1991 1981 2106, 1992 1749, 1994 678,
 1995 1491 art. 440 ch. 2 4425 annexe 1 ch. II 14 5505, 1997 697, 1998 2009 2863
@@ -1549,19 +1565,9 @@ ordonnance.
 21
 
 814.600
+Art. 50
 
 Protection de l'équilibre écologique
-
-2 Les mâchefers qui ne sont pas conformes aux dispositions des art. 38, al. 1, let. b, et
-
-39, let. b et c, peuvent encore être remis pour être utilisés comme matériau de construction ou utilisés au sens de l’art. 13 jusqu’au 1er février 1994.
-Art. 49
-
-Déchets urbains triés après la collecte
-
-La remise de produits ou objets fabriqués à partir de déchets urbains non conformes
-aux dispositions de l’art. 14, est encore autorisée jusqu’au 1er février 1992.
-Art. 50
 
 Informations
 
@@ -1615,18 +1621,14 @@ de la demande au sens de l’al. 1, mais au plus tard jusqu’au 1er février 19
 de décider de la demande au sens de l’al. 1 sont réservées.
 3 L’autorité décide des demandes au sens de l’al. 1 avant le 1er février 1996.
 
-22
-
-Traitement des déchets
-
 Art. 53
-
-814.600
 
 Autorisation d’exploiter délivrée pour une décharge
 contrôlée existante
 
 1 L’autorité délivre une autorisation d’exploiter au sens de l’art. 27 si:
+
+22
 
 a.
 
@@ -1635,6 +1637,10 @@ la demande présentée contient toutes les indications demandées;
 b.
 
 la preuve du besoin a été faite;
+
+Traitement des déchets
+
+814.600
 
 c.
 
@@ -1658,7 +1664,7 @@ la partie existante de la décharge contrôlée répond aux dispositions de l’
 
 l’autorisation d’exploiter, mais en imposant au détenteur un délai de trois ans au plus
 pour remplir les conditions au sens de l’al. 1, let. f.
-Art. 53a35
+Art. 53a37
 
 Stockage définitif de déchets urbains, de boues d’épuration et
 d’autres déchets combustibles
@@ -1680,9 +1686,6 @@ déchets en décharge contrôlée bioactive.
 2 Elle peut autoriser le stockage de résidus du traitement biologique des déchets
 
 urbains jusqu’au 31 mars 2006 si:
-
-35
-
 a.
 
 les conditions de l’al. 1 sont remplies;
@@ -1700,22 +1703,25 @@ d.
 les parties organiques et le volume des résidus sont en grande partie réduits
 par le traitement.
 
-Introduit par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
-(RO 1996 905).
-
-23
-
-814.600
 Art. 54
-
-Protection de l'équilibre écologique
 
 Dépôts provisoires existants
 
 Le détenteur d’un dépôt provisoire existant au moment de l’entrée en vigueur de la
 présente ordonnance doit le rendre conforme aux dispositions de l’art. 37 avant le
 1er février 1993.
+
+37
+
+Introduit par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
+(RO 1996 905).
+
+23
+
+814.600
 Art. 55
+
+Protection de l'équilibre écologique
 
 Installations d’incinération des déchets urbains existantes
 
@@ -1750,7 +1756,7 @@ vigueur de la présente ordonnance doit la rendre conforme aux dispositions de
 l’art. 43, let. b et c, avant le 1er février 1993.
 2 Il est encore autorisé à exploiter une installation de compostage située en zone
 
-S 336 de protection des eaux souterraines jusqu’au 1er février 1996.
+S 338 de protection des eaux souterraines jusqu’au 1er février 1996.
 
 Section 4
 
@@ -1759,7 +1765,7 @@ Entrée en vigueur
 Art. 58
 La présente ordonnance entre en vigueur le 1er février 1991.
 
-36
+38
 
 24
 
@@ -1769,7 +1775,7 @@ RO 1991 628
 
 Traitement des déchets
 
-Annexe 137
+Annexe 139
 (art. 32)
 
 Déchets admissibles en décharge contrôlée
@@ -1794,8 +1800,8 @@ Matériaux inertes
 Sont considérés comme des matériaux inertes les déchets dont il a été prouvé à l’aide
 d’analyses chimiques que:
 
-37
-38
+39
+40
 
 a.
 
@@ -1835,7 +1841,7 @@ d.
 l’analyse du lixiviat des déchets révèle que les valeurs limites applicables
 aux substances figurant dans les tableaux suivants ne sont pas dépassées.
 Cette analyse consiste en deux tests distincts. Pour effectuer le test no 1, on
-utilise comme agent de lixiviation de l’eau saturée en continu de gaz carbonique, pour le test no 2, de l’eau distillée.38 Il n’est pas nécessaire de vérifier
+utilise comme agent de lixiviation de l’eau saturée en continu de gaz carbonique, pour le test no 2, de l’eau distillée.40 Il n’est pas nécessaire de vérifier
 que sont respectées les valeurs limites pour lesquelles il a pu être prouvé, au
 vu de la composition et de l’origine des déchets, que leur dépassement est
 impossible. L’office édicte des directives sur la manière d’effectuer les tests.
@@ -2114,7 +2120,7 @@ Décharges contrôlées bioactives
 
 a.
 
-déchets admissibles en décharge contrôlée pour matériaux inertes39 (ch. 1);
+déchets admissibles en décharge contrôlée pour matériaux inertes41 (ch. 1);
 
 b.
 
@@ -2146,7 +2152,7 @@ résidus stabilisés vers d’autres déchets et inversement.
 
 bioactive à stocker définitivement une quantité limitée d’un déchet spécial donné, si:
 
-39
+41
 
 a.
 

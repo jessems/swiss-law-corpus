@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/169_169_169"
 title: "Technische Verordnung vom 10. Dezember 1990 über Abfälle (TVA)"
 short: "TVA"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20050801-de-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20060101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Technische Verordnung
 814.600
 
 (TVA)
-vom 10. Dezember 1990 (Stand am 12. Juli 2005)
+vom 10. Dezember 1990 (Stand am 23. August 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29, 30b, 30c, 30d, 30h Absatz 1, 39 Absatz 1, 45 und 46
@@ -53,9 +53,6 @@ Begriffe
 1 Siedlungsabfälle sind die aus Haushalten stammenden Abfälle sowie andere Abfäl-
 
 le vergleichbarer Zusammensetzung.
-2 Sonderabfälle sind die in der Verordnung vom 12. November 19865 über den Ver-
-
-kehr mit Sonderabfällen (VVS) aufgeführten Abfälle.
 
 AS 1991 169
 1
@@ -68,8 +65,6 @@ SR 814.20
 4
 Fassung des zweiten Teiles gemäss Ziff. IV 4 der V vom 27. Okt. 1993, in Kraft seit
 1. Dez. 1993 (AS 1993 3022).
-5
-SR 814.610
 
 1
 
@@ -77,6 +72,10 @@ SR 814.610
 
 Schutz des ökologischen Gleichgewichts
 
+2 Sonderabfälle sind Abfälle, die im Abfallverzeichnis, das nach Artikel 2 der Ver-
+
+ordnung vom 22. Juni 20055 über den Verkehr mit Abfällen (VeVA) erlassen wurde,
+als Sonderabfälle bezeichnet sind.6
 3 Als Behandeln von Abfällen gilt deren Verwerten, Unschädlichmachen oder Besei-
 
 tigen. Dem Behandeln gleichgestellt ist das Zwischenlagern; nicht als Behandeln
@@ -101,7 +100,8 @@ Art. 5
 Ausbildung
 
 Die Kantone sorgen für die nötige fachliche Ausbildung des Personals von Deponien
-und von Anlagen zur Behandlung von Siedlungsabfällen. Das Eidgenössische Departement des Innern6 (Departement) kann dazu Vorschriften erlassen.
+und von Anlagen zur Behandlung von Siedlungsabfällen. Das Eidgenössische
+Departement des Innern7 (Departement) kann dazu Vorschriften erlassen.
 
 2. Abschnitt: Behandeln bestimmter Abfälle
 Art. 6
@@ -111,7 +111,23 @@ Siedlungsabfälle
 Die Kantone sorgen dafür, dass verwertbare Anteile von Siedlungsabfällen wie Glas,
 Papier, Metalle und Textilien soweit wie möglich getrennt gesammelt und verwertet
 werden.
+
+5
+6
+7
+
+2
+
+SR 814.610
+Fassung gemäss Anhang 3 Ziff. II 6 der V vom 22. Juni 2005 über den Verkehr mit
+Abfällen, in Kraft seit 1. Jan. 2006 (SR 814.610).
+Heute ist das Departement für Umwelt, Verkehr, Energie und Kommunikation zuständig.
+
+Technische Verordnung über Abfälle
+
 Art. 7
+
+814.600
 
 Kompostierbare Abfälle
 
@@ -122,18 +138,7 @@ ten von kompostierbaren Abfällen in Garten, Hof oder Quartier.
 
 sorgen die Kantone dafür, dass die Abfälle soweit wie möglich getrennt gesammelt
 und verwertet werden.
-
-6
-
-2
-
-Heute ist das Departement für Umwelt, Verkehr, Energie und Kommunikation zuständig.
-
-Technische Verordnung über Abfälle
-
 Art. 8
-
-814.600
 
 Sonderabfälle
 
@@ -150,7 +155,7 @@ Bauabfälle
 1 Wer Bau- oder Abbrucharbeiten durchführt, darf Sonderabfälle nicht mit den übri-
 
 gen Abfällen vermischen und muss die übrigen Abfälle auf der Baustelle wie folgt
-trennen:7
+trennen:8
 a.
 
 unverschmutztes Aushub- und Abraummaterial;
@@ -159,10 +164,11 @@ b.
 
 Abfälle, die ohne weitere Behandlung auf Inertstoffdeponien abgelagert werden dürfen;
 
-c.8 brennbare Abfälle wie Holz, Papier, Karton und Kunststoffe;
-d.9 andere Abfälle.
+c.9 brennbare Abfälle wie Holz, Papier, Karton und Kunststoffe;
+d.10 andere Abfälle.
 1bis Soweit die Trennung der übrigen Abfälle auf der Baustelle betrieblich nicht
-möglich ist, darf er sie anderswo trennen.10
+
+möglich ist, darf er sie anderswo trennen.11
 2 Die Behörde kann eine weitergehende Trennung verlangen, wenn dadurch Teile
 
 der Abfälle verwertet werden können.
@@ -172,15 +178,7 @@ Vermischungsverbot
 
 Inhaber von Abfällen dürfen diese nicht mit andern Abfällen oder mit Zuschlagstoffen vermischen, wenn dies in erster Linie dazu dient, den Schadstoffgehalt der
 Abfälle durch Verdünnen herabzusetzen, um Vorschriften über die Abgabe, die Verwertung oder die Ablagerung einzuhalten.
-Art. 1111
 
-Verbrennungspflicht
-
-Die Kantone sorgen dafür, dass Siedlungsabfälle, Klärschlamm, brennbare Anteile
-von Bauabfällen und andere brennbare Abfälle, soweit sie nicht verwertet werden
-können, in geeigneten Anlagen verbrannt werden. Zulässig ist auch eine umweltverträgliche Behandlung mit anderen thermischen Verfahren.
-
-7
 8
 9
 10
@@ -194,14 +192,19 @@ Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
 (AS 1996 905).
 Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
 (AS 1996 905).
-Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
-(AS 1996 905).
 
 3
 
 814.600
+Art. 1112
 
 Schutz des ökologischen Gleichgewichts
+
+Verbrennungspflicht
+
+Die Kantone sorgen dafür, dass Siedlungsabfälle, Klärschlamm, brennbare Anteile
+von Bauabfällen und andere brennbare Abfälle, soweit sie nicht verwertet werden
+können, in geeigneten Anlagen verbrannt werden. Zulässig ist auch eine umweltverträgliche Behandlung mit anderen thermischen Verfahren.
 
 3. Abschnitt: Verwerten bestimmter Abfälle
 Art. 12
@@ -254,6 +257,10 @@ Grundwasserschutzarealen verwertet werden.
 
 2 Wird die Schlacke beim Bau von Strassen und Plätzen verwertet, so:
 
+12
+
+4
+
 a.
 
 müssen diese mit einer Deckschicht versehen sein, welche die Durchsickerung von Niederschlagswasser möglichst gering hält;
@@ -266,6 +273,13 @@ c.
 
 muss im Gewässerschutzbereich A ein Sicherheitsabstand von der Schlacke
 zum höchstmöglichen Grundwasserstand von mindestens 3 m, im Gewässerschutzbereich B von mindestens 2 m eingehalten werden.
+
+Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
+
+Technische Verordnung über Abfälle
+
+814.600
 
 3 Wird die Schlacke beim Bau von Dämmen verwertet, so:
 
@@ -286,13 +300,6 @@ ist das Abwasser zu sammeln und abzuleiten.
 
 dies aufgrund besonderer örtlicher Verhältnisse zum Schutze der Gewässer oder zur
 Erhaltung der Fruchtbarkeit des Bodens notwendig ist.
-
-4
-
-Technische Verordnung über Abfälle
-
-814.600
-
 5 Die Anforderungen nach den Absätzen 1–4 gelten nicht, wenn nachgewiesen wird,
 
 dass die Schlacke die Anforderungen an Inertstoffe (Anhang 1 Ziff. 11) sowie diejenigen nach Artikel 39 Buchstaben a und c erfüllt.
@@ -337,6 +344,13 @@ Abfallplanung
 1 Die Kantone erstellen bis spätestens am 1. Februar 1996 eine Abfallplanung und
 
 führen diese periodisch nach.
+
+5
+
+814.600
+
+Schutz des ökologischen Gleichgewichts
+
 2 Die Abfallplanung umfasst insbesondere folgende Bereiche:
 
 a.
@@ -366,12 +380,6 @@ f.
 
 Verwertung von Aushub- und Abraummaterial;
 
-5
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
-
 g.
 
 Behandlung von Abfällen aus Entsorgungsanlagen für tierische Nebenprodukte;
@@ -391,7 +399,7 @@ für Siedlungsabfälle;
 
 l.
 
-Prioritäten, Massnahmen und Fristen für die Verwirklichung der Abfallplanung.12
+Prioritäten, Massnahmen und Fristen für die Verwirklichung der Abfallplanung.13
 
 3 Für die Abfallplanung gelten insbesondere folgende Grundsätze:
 
@@ -405,7 +413,7 @@ b.
 Nicht verwertete Abfälle sollen soweit wie möglich so behandelt werden,
 dass sie auf Inert- oder Reststoffdeponien abgelagert werden dürfen.
 
-c.13 Siedlungsabfälle, Klärschlamm, brennbare Anteile von Bauabfällen und
+c.14 Siedlungsabfälle, Klärschlamm, brennbare Anteile von Bauabfällen und
 andere brennbare Abfälle, die nicht verwertet werden, sollen verbrannt werden (Art. 11).
 d.
 
@@ -419,7 +427,21 @@ andere Transportmittel.
 
 4 Die Kantone unterbreiten die Abfallplanung dem Departement.
 
+13
+14
+
+6
+
+Fassung gemäss Art. 43 Abs. 2 Ziff. 2 der V vom 23. Juni 2004 über die Entsorgung von
+tierischen Nebenprodukten (SR 916.441.22).
+Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
+
+Technische Verordnung über Abfälle
+
 Art. 17
+
+814.600
 
 Standorte von Abfallanlagen
 
@@ -437,19 +459,6 @@ ist.
 2 Sie sorgen dafür, dass die Abfälle in den ihnen zugeordneten Abfallanlagen behan-
 
 delt werden.
-12
-13
-
-6
-
-Fassung gemäss Art. 43 Abs. 2 Ziff. 2 der V vom 23. Juni 2004 über die Entsorgung von
-tierischen Nebenprodukten (SR 916.441.22).
-Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
-(AS 1996 905).
-
-Technische Verordnung über Abfälle
-
-814.600
 
 5. Abschnitt:
 Beurteilungsgrundlagen und Koordination der Bewilligungsverfahren
@@ -497,27 +506,20 @@ derungen enthält, ist der Stand der Technik massgebend.
 4 Wenn die Anlage der Umweltverträglichkeitsprüfung (UVP) unterliegt, macht der
 
 Gesuchsteller die Angaben nach Absatz 1 im Verfahren, das für die UVP massgeblich ist.
-Art. 20
+
+7
+
+814.600
+Art. 2015
+
+Schutz des ökologischen Gleichgewichts
 
 Koordination der Bewilligungsverfahren
 
 Die Kantone koordinieren in ihrem Zuständigkeitsbereich sämtliche für Bau oder
 Betrieb von Abfallanlagen erforderlichen Bewilligungsverfahren, insbesondere für
-die Raumplanungs-, Rodungs- und Gewässerschutzbewilligung, die Bewilligungen
-nach dem Arbeitsgesetz vom 13. März 196414 und der VVS15 und bei Deponien die
-Errichtungs- und Betriebsbewilligungen.
-
-14
-15
-
-SR 822.11
-SR 814.610
-
-7
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
+die Raumplanungs-, Rodungs- und Gewässerschutzbewilligungen, die Bewilligungen nach dem Arbeitsgesetz vom 13. März 196416 und nach der VeVA17 und bei
+Deponien die Errichtungs- und Betriebsbewilligungen.
 
 3. Kapitel: Deponien
 1. Abschnitt: Bewilligungen und Überwachung
@@ -559,8 +561,16 @@ Deponieverzeichnis
 1 Die Kantone führen ein Verzeichnis der auf ihrem Gebiet betriebenen Deponien.
 
 Sie nehmen auch nicht mehr betriebene Deponien, die nach dieser Verordnung
-überwacht werden, in das Verzeichnis auf.16
-2 Das Verzeichnis enthält mindestens Angaben über:17
+überwacht werden, in das Verzeichnis auf.18
+2 Das Verzeichnis enthält mindestens Angaben über:19
+
+15
+16
+17
+18
+19
+
+8
 
 a.
 
@@ -570,6 +580,19 @@ b.
 
 die abgelagerten Abfälle und deren Menge;
 
+Fassung gemäss Anhang 3 Ziff. II 6 der V vom 22. Juni 2005 über den Verkehr mit
+Abfällen, in Kraft seit 1. Jan. 2006 (SR 814.610).
+SR 822.11
+SR 814.610
+Fassung des Satzes gemäss Art. 26 der V vom 26. Aug. 1998 über die Sanierung von
+belasteten Standorten, in Kraft seit 1. Okt. 1998 (SR 814.680).
+Fassung gemäss Art. 26 der V vom 26. Aug. 1998 über die Sanierung von belasteten
+Standorten, in Kraft seit 1. Okt. 1998 (SR 814.680).
+
+Technische Verordnung über Abfälle
+
+814.600
+
 c.
 
 die wichtigen Anlagen, insbesondere diejenigen zur Abdichtung, Entwässerung und Entgasung;
@@ -578,29 +601,11 @@ d.
 
 Lage der Entnahmestellen für Grundwasserproben.
 
-3 ...18
+3 ...20
 4 Das Verzeichnis kann von jedermann eingesehen werden. Der Kanton stellt dem
 
 Bundesamt eine Kopie der jeweils gültigen Fassung zu.
-
-16
-17
-18
-
-8
-
-Fassung des Satzes gemäss Art. 26 der V vom 26. Aug. 1998 über die Sanierung von
-belasteten Standorten, in Kraft seit 1. Okt. 1998 (SR 814.680).
-Fassung gemäss Art. 26 der V vom 26. Aug. 1998 über die Sanierung von belasteten
-Standorten, in Kraft seit 1. Okt. 1998 (SR 814.680).
-Aufgehoben durch Art. 26 der V vom 26. Aug. 1998 über die Sanierung von belasteten
-Standorten (SR 814.680).
-
-Technische Verordnung über Abfälle
-
 Art. 24
-
-814.600
 
 Gesuch für die Errichtungsbewilligung
 
@@ -646,6 +651,8 @@ die nach Anhang 2 für den vorgesehenen Deponietyp geltenden Anforderungen erfü
 
 2 Die Behörde legt in der Bewilligung fest:
 
+20
+
 a.
 
 den Deponietyp;
@@ -663,7 +670,15 @@ d.
 
 nötigenfalls weitere Auflagen oder Bedingungen zum Schutz der Umwelt.
 
+Aufgehoben durch Art. 26 der V vom 26. Aug. 1998 über die Sanierung von belasteten
+Standorten (SR 814.680).
+
+9
+
+814.600
 Art. 26
+
+Schutz des ökologischen Gleichgewichts
 
 Gesuch für die Betriebsbewilligung
 
@@ -691,13 +706,7 @@ e.
 den Nachweis, dass Nutzungsbeschränkungen nach Artikel 25 Absatz 2
 Buchstabe c im Grundbuch angemerkt sind.
 
-9
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
-
-f.19 den Nachweis über die volle Deckung der Kosten für die Abschlussarbeiten
+f.21 den Nachweis über die volle Deckung der Kosten für die Abschlussarbeiten
 und die erforderliche Nachsorge.
 2 Die Behörde kann weitere Angaben verlangen.
 
@@ -719,9 +728,14 @@ b.
 
 Gewähr besteht, dass die Abfälle vorschriftsgemäss abgelagert werden.
 
-c.20 der Nachweis über die volle Deckung der Kosten für die Abschlussarbeiten
+c.22 der Nachweis über die volle Deckung der Kosten für die Abschlussarbeiten
 und die erforderliche Nachsorge erbracht ist.
 3 Sie legt in der Betriebsbewilligung fest:
+
+21
+22
+
+10
 
 a.
 
@@ -748,7 +762,16 @@ f.
 
 nötigenfalls weitere Auflagen oder Bedingungen zum Schutz der Umwelt.
 
+Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
+Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
+
+Technische Verordnung über Abfälle
+
 Art. 28
+
+814.600
 
 Überwachung
 
@@ -767,19 +790,6 @@ die vorgeschriebenen Anlagen (Anhang 2).
 benen Anlagen und das Grundwasser, das Abwasser und die Deponiegase so lange
 kontrolliert werden, bis schädliche oder lästige Einwirkungen auf die Umwelt
 unwahrscheinlich erscheinen, mindestens aber während:
-
-19
-20
-
-10
-
-Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
-(AS 1996 905).
-Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
-(AS 1996 905).
-
-Technische Verordnung über Abfälle
-
 a.
 
 5 Jahren bei Inertstoffdeponien;
@@ -791,8 +801,6 @@ b.
 c.
 
 15 Jahren bei Reaktordeponien.
-
-814.600
 
 3 Nach dem Abschluss von Deponien sorgt die Behörde überdies dafür, dass die
 
@@ -813,11 +821,24 @@ sofort an.
 die Betriebsbewilligung auf.
 
 2. Abschnitt: Errichtung und Betrieb
-Art. 3021
+Art. 3023
 Für Standort, Errichtung und Abschluss von Deponien gelten die Anforderungen
 nach Anhang 2. Vorbehalten bleiben die Vorschriften über das Vergraben nach der
-Verordnung vom 23. Juni 200422 über die Entsorgung von tierischen Nebenprodukten.
+Verordnung vom 23. Juni 200424 über die Entsorgung von tierischen Nebenprodukten.
+
+23
+24
+
+Fassung gemäss Art. 43 Abs. 2 Ziff. 2 der V vom 23. Juni 2004 über die Entsorgung von
+tierischen Nebenprodukten (SR 916.441.22).
+SR 916.441.22
+
+11
+
+814.600
 Art. 31
+
+Schutz des ökologischen Gleichgewichts
 
 Mindestgrösse
 
@@ -839,20 +860,7 @@ geringeren Volumen bewilligen, wenn dies aufgrund der geografischen Gegebenheite
 3 Sie können die Errichtung von Reststoffdeponien mit geringeren Volumen bewilli-
 
 gen, wenn darauf nur ein bestimmter Abfall abgelagert wird.
-
-21
-22
-
-Fassung gemäss Art. 43 Abs. 2 Ziff. 2 der V vom 23. Juni 2004 über die Entsorgung von
-tierischen Nebenprodukten (SR 916.441.22).
-SR 916.441.22
-
-11
-
-814.600
 Art. 32
-
-Schutz des ökologischen Gleichgewichts
 
 Zulassung von Abfällen
 
@@ -874,16 +882,16 @@ c.
 
 infektiöse Abfälle;
 
-d.23
+d.25
 
-Tierische Nebenprodukte, die nach der Verordnung vom 23. Juni 200424
+Tierische Nebenprodukte, die nach der Verordnung vom 23. Juni 200426
 über die Entsorgung von tierischen Nebenprodukten entsorgt werden müssen;
 
 e.
 
 Abfälle, die nach der Strahlenschutzgesetzgebung behandelt werden müssen.
 
-f.25
+f.27
 
 Siedlungsabfälle, Klärschlamm, brennbare Bauabfälle und andere brennbare
 Abfälle.
@@ -901,6 +909,23 @@ Anhang 1 abzustützen.
 
 dabei den Nachweis nach Absatz 1 erbringen und Abfallproben zur Verfügung
 stellen.
+
+25
+26
+27
+
+12
+
+Fassung gemäss Art. 43 Abs. 2 Ziff. 2 der V vom 23. Juni 2004 über die Entsorgung von
+tierischen Nebenprodukten (SR 916.441.22).
+SR 916.441.22
+Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
+(AS 1996 905).
+
+Technische Verordnung über Abfälle
+
+814.600
+
 3 Ein Inhaber, der regelmässig gleiche Abfälle abgibt, kann mit dem Inhaber der
 
 Deponie vereinbaren, wie häufig er den Nachweis, die Untersuchungen, die Voranmeldung und die Abfallproben nach den Absätzen 1 und 2 vorlegt. Vorbehalten
@@ -910,13 +935,6 @@ Art. 34
 Betrieb
 
 Der Inhaber einer Deponie muss:
-
-23
-24
-25
-
-12
-
 a.
 
 über das nötige qualifizierte Personal verfügen;
@@ -933,16 +951,6 @@ d.
 
 ein Verzeichnis über das Gewicht der verschiedenen abgelagerten Abfälle
 führen und der Behörde mindestens einmal jährlich eine Kopie zustellen;
-
-Fassung gemäss Art. 43 Abs. 2 Ziff. 2 der V vom 23. Juni 2004 über die Entsorgung von
-tierischen Nebenprodukten (SR 916.441.22).
-SR 916.441.22
-Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
-(AS 1996 905).
-
-Technische Verordnung über Abfälle
-
-814.600
 
 e.
 
@@ -991,7 +999,13 @@ genügen regelmässige Stichproben.
 3 Er muss die Abfälle sachgemäss einbauen und die Einbauzone der einzelnen Liefe-
 
 rungen dokumentierten.
+
+13
+
+814.600
 Art. 36
+
+Schutz des ökologischen Gleichgewichts
 
 Zusätzliche Anforderungen an den Betrieb von Reaktordeponien
 
@@ -1006,12 +1020,6 @@ ein Stoffaustausch mit anderen Abfällen ausgeschlossen ist.
 5 Wenn er Reststoffe oder Sonderabfälle ablagert (Anhang 1 Ziff. 3 Abs. 2 und 3), so
 
 gelten zusätzlich die Anforderungen nach Artikel 35.
-
-13
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
 
 4. Kapitel: Zwischenlager
 Art. 37
@@ -1052,6 +1060,9 @@ für Siedlungsabfälle
 1 Der Inhaber einer Verbrennungsanlage für Siedlungsabfälle muss die Anlage so
 
 errichten und betreiben, dass:
+
+14
+
 a.
 
 die bei der Verbrennung anfallende Wärme genutzt wird;
@@ -1061,14 +1072,16 @@ b.
 die Schlacke höchstens drei Gewichtsprozent unverbrannte Anteile, gemessen als Glühverlust bei 550 °C oder als totaler organischer Kohlenstoff
 (TOC), enthält;
 
+Technische Verordnung über Abfälle
+
 c.
+
+814.600
 
 die Schlacke nicht mit Kesselstaub, Filterstaub und Rauchgasreinigungsrückständen vermischt wird; die Behörde kann Ausnahmen gestatten, wenn
 der Inhaber nachweist, dass die in Kesselstaub, Filterstaub und Rauchgasreinigungsrückständen enthaltenen Schadstoffe weitgehend entfernt werden.
 
 2 Er muss überdies:
-
-14
 
 a.
 
@@ -1082,10 +1095,6 @@ c.
 
 ein Verzeichnis über das Gewicht der verschiedenen angenommenen, verbrannten und anders behandelten Abfälle sowie der Schlacke, des Kesselstaubs, des Filterstaubs und der Rauchgasreinigungsrückstände führen; er
 muss der Behörde mindestens einmal jährlich eine Kopie zustellen;
-
-Technische Verordnung über Abfälle
-
-814.600
 
 d.
 
@@ -1123,8 +1132,13 @@ für Siedlungsabfälle
 1 Sonderabfälle dürfen in Verbrennungsanlagen für Siedlungsabfälle nur verbrannt
 
 werden, wenn sie:
-a.26 weniger als 50 ppm der in Anhang 1.1 der Chemikalien-RisikoreduktionsVerordnung vom 18. Mai 200527 (ChemRRV) genannten halogenierten
+a.28 weniger als 50 ppm der in Anhang 1.1 der Chemikalien-RisikoreduktionsVerordnung vom 18. Mai 200529 (ChemRRV) genannten halogenierten
 organischen Verbindungen enthalten;
+
+28
+
+29
+
 b.
 
 weniger als 1 Gewichtsprozent an organisch gebundenen Halogenen enthalten, wobei halogenierte organische Polymere nicht berücksichtigt werden;
@@ -1133,6 +1147,16 @@ c.
 
 die Rauchgasreinigung sowie die Aufbereitung von Kesselstaub, Filterstaub
 und Rauchgasreinigungsrückständen nicht wesentlich erschweren.
+Fassung gemäss Ziff. II 11 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+SR 814.81
+
+15
+
+814.600
+
+Schutz des ökologischen Gleichgewichts
 
 2 Flüssige Sonderabfälle, die nicht mittels spezieller technischer Einrichtungen (z. B.
 
@@ -1147,21 +1171,6 @@ b.
 ihr Gewichtsanteil höchstens 5 Gewichtsprozent der gesamthaft pro Tag verbrannten Abfälle ausmacht.
 
 3 Für die Annahme von Sonderabfällen gilt Artikel 41 Absatz 3.
-
-26
-
-27
-
-Fassung gemäss Ziff. II 11 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-SR 814.81
-
-15
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
 
 Art. 41
 
@@ -1227,7 +1236,13 @@ dafür sorgen, dass die bei der Verbrennung und Rauchgasreinigung entstehen, den
 
 a.
 
+16
+
 der Abgeber sie vorgängig angemeldet hat und dabei aufgrund von Untersuchungen und Abfallproben nachgewiesen hat, dass sie zugelassen sind;
+
+Technische Verordnung über Abfälle
+
+814.600
 
 b.
 
@@ -1245,12 +1260,6 @@ Art. 42
 1 Die Behörde kontrolliert mindestens zweimal jährlich die Abfallverbrennungsanla-
 
 gen und deren Betrieb.
-16
-
-Technische Verordnung über Abfälle
-
-814.600
-
 2 Stellt sie Mängel fest, fordert sie den Inhaber auf, diese innert angemessener Frist
 
 zu beheben.
@@ -1300,8 +1309,19 @@ c.
 mindestens einmal jährlich den Gehalt des Kompostes an Schwermetallen
 und an Nährstoffen feststellen lassen.
 
-2 Darf der Kompost nach Anhang 2.6 der ChemRRV28 nicht abgegeben werden, so
-muss der Inhaber die Behörde informieren.29
+2 Darf der Kompost nach Anhang 2.6 der ChemRRV30 nicht abgegeben werden, so
+muss der Inhaber die Behörde informieren.31
+
+30
+
+SR 814.81
+
+17
+
+814.600
+
+Schutz des ökologischen Gleichgewichts
+
 3 Bei Vorliegen besonderer Umstände verlangt die Behörde häufigere Untersuchun-
 
 gen nach Absatz 1 Buchstabe c.
@@ -1314,20 +1334,6 @@ Art. 45
 Behörde kontrolliert regelmässig die Kompostierungsanlagen und deren
 Betrieb.
 
-28
-29
-
-SR 814.81
-Fassung gemäss Ziff. II 11 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-
-17
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
-
 2 Stellt sie Mängel fest, fordert sie den Inhaber auf, diese innert angemessener Frist
 
 zu beheben.
@@ -1338,7 +1344,7 @@ Schliessung sofort.
 
 7. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
-Art. 4630
+Art. 4632
 1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
 
 Bund überträgt.
@@ -1349,30 +1355,37 @@ der Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspfli
 
 2. Abschnitt: Änderung bisherigen Rechts
 Art. 47
-1. Die Verordnung vom 12. November 198631 über den Verkehr mit Sonderabfällen
+1. Die Verordnung vom 12. November 198633 über den Verkehr mit Sonderabfällen
 (VVS) wird wie folgt geändert:
 Ersatz eines Ausdrucks
 In den Artikeln 1 Absätze 1 und 3 sowie 30 Absatz 1 wird «Anhang 3» durch ...2)
 ersetzt.
+
+31
+
+32
+33
+
+18
+
+Fassung gemäss Ziff. II 11 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+Fassung gemäss Ziff. II 15 der V vom 2. Febr. 2000 zum BG über die Koordination und
+Vereinfachung von Entscheidverfahren (AS 2000 703).
+[AS 1987 55, 1991 169 Art. 47 Ziff. 1 1981 Ziff. II 1, 1992 1749 Ziff. II 5,
+1995 5505 Ziff. II 1, 1996 903, 2005 2695 Ziff. II 12. AS 2005 4199 Anhang 3 Ziff. I]
+
+Technische Verordnung über Abfälle
+
+814.600
+
 Art. 1 Abs. 4
 ...
 Art. 2 Abs. 1 Bst. a und g
 ...
 Art. 6 Abs. 2 Bst. c
 ...
-30
-31
-
-18
-
-Fassung gemäss Ziff. II 15 der V vom 2. Febr. 2000 zum BG über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 814.610. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Technische Verordnung über Abfälle
-
-814.600
-
 Art. 23
 ...
 Art. 30 Abs. 4 und 5
@@ -1405,12 +1418,13 @@ Anhang 3 wird zu Anhang 2
 
 Schutz des ökologischen Gleichgewichts
 
-2. Die Stoffverordnung vom 9. Juni 198632 wird wie folgt geändert:
+2. Die Stoffverordnung vom 9. Juni 198634 wird wie folgt geändert:
 Anhang 4.3 Ziff. 3 Abs. 2 Bst. c
 Betrifft nur den französischen Text.
 Anhang 4.10 Ziff. 32 Abs. 2 und 3
 ...
-3. Die Verordnung vom 19. Oktober 198833 über die Umweltverträglichkeitsprüfung (UVPV) wird wie folgt geändert:
+3. Die Verordnung vom 19. Oktober 198835 über die Umweltverträglichkeitsprüfung
+(UVPV) wird wie folgt geändert:
 Anhang Nr. 40.4, 40.5 und 40.6
 ...
 
@@ -1439,10 +1453,16 @@ Meldungen
 
 Inhaber von Abfallanlagen müssen die nach dieser Verordnung vorgeschriebenen
 Meldungen an die Behörden erstmals für das Jahr 1991 machen.
+Art. 51
 
-32
+Neue Deponien
 
-33
+Sobald eine Abfallplanung besteht, spätestens aber ab 1. Februar 1996, dürfen die
+Kantone die Errichtung neuer Deponien nur noch bewilligen, wenn diese in der
+Abfallplanung ausgewiesen sind.
+34
+
+35
 
 20
 
@@ -1455,16 +1475,9 @@ SR 814.011. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass
 
 Technische Verordnung über Abfälle
 
-Art. 51
+Art. 52
 
 814.600
-
-Neue Deponien
-
-Sobald eine Abfallplanung besteht, spätestens aber ab 1. Februar 1996, dürfen die
-Kantone die Errichtung neuer Deponien nur noch bewilligen, wenn diese in der
-Abfallplanung ausgewiesen sind.
-Art. 52
 
 Weiterbetrieb bestehender Deponien
 
@@ -1539,10 +1552,11 @@ für den bestehenden Deponieteil die Anforderungen nach Anhang 2 Ziffer
 2 Sind lediglich die Anforderungen nach Absatz 1 Buchstaben a–e erfüllt, kann sie
 
 die Betriebsbewilligung erteilen und setzt dem Inhaber für die Erfüllung der Anforderungen nach Absatz 1 Buchstabe f eine Frist von längstens drei Jahren.
+
 21
 
 814.600
-Art. 53a34
+Art. 53a36
 
 Schutz des ökologischen Gleichgewichts
 
@@ -1611,7 +1625,7 @@ Bestehende Verbrennungsanlagen für Sonderabfälle
 Der Inhaber einer bei Inkrafttreten dieser Verordnung bestehenden Verbrennungsanlage für Sonderabfälle muss diese, soweit dafür wesentliche technische Änderungen
 erforderlich sind, bis spätestens am 1. Februar 1994 an die Anforderungen nach
 Artikel 41 anpassen.
-34
+36
 
 22
 
@@ -1630,14 +1644,14 @@ Bestehende Kompostierungsanlagen
 
 rungsanlage muss diese bis spätestens am 1. Februar 1993 an die Anforderungen
 nach Artikel 43 Buchstaben b und c anpassen.
-2 Er darf eine Kompostierungsanlage, die sich in der Grundwasserschutzzone S 335
+2 Er darf eine Kompostierungsanlage, die sich in der Grundwasserschutzzone S 337
 befindet, noch bis am 1. Februar 1996 betreiben.
 
 4. Abschnitt: Inkrafttreten
 Art. 58
 Diese Verordnung tritt am 1. Februar 1991 in Kraft.
 
-35
+37
 
 AS 1991 628
 
@@ -1647,7 +1661,7 @@ AS 1991 628
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 136
+Anhang 138
 (Art. 32)
 
 Auf Deponien zugelassene Abfälle
@@ -1670,11 +1684,6 @@ Inertstoffe
 
 Abfälle gelten als Inertstoffe, wenn mit chemischen Analysen nachgewiesen wird,
 dass:
-
-36
-
-24
-
 a.
 
 die Abfälle zu mehr als 95 Gewichtsprozent, bezogen auf die Trockensubstanz, aus gesteinsähnlichen Bestandteilen wie Silikaten, Carbonaten oder
@@ -1683,6 +1692,13 @@ Aluminaten bestehen;
 b.
 
 die Schwermetallgrenzwerte der Tabelle nicht überschritten werden;
+
+c.
+
+38
+
+24
+
 Schwermetall
 
 mg/kg
@@ -1703,18 +1719,8 @@ Zink
 2
 1000
 
-c.
-
 sich beim Extrahieren einer zerkleinerten Abfallprobe (maximale Korngrösse 5 mm) mit der zehnfachen Gewichtsmenge an destilliertem Wasser
 nicht mehr als 5 g Abfallanteile pro kg Trockensubstanz auflösen.
-
-d.
-
-die Grenzwerte der in den Tabellen aufgeführten Stoffe im Eluat der Abfälle
-nicht überschritten werden. Dazu sind zwei Tests durchzuführen. Für Test 1
-ist als Elutionsmittel kontinuierlich mit Kohlendioxid gesättigtes Wasser, für
-Test 2 destilliertes Wasser zu verwenden. Die Einhaltung einzelner Grenzwerte muss nicht geprüft werden, wenn aufgrund der Zusammensetzung und
-Herkunft der Abfälle nachgewiesen ist, dass diese nicht überschritten werden
 
 Bereinigt gemäss Ziff. II der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
 (AS 1996 905).
@@ -1723,8 +1729,16 @@ Bereinigt gemäss Ziff. II der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
 
 Technische Verordnung über Abfälle
 
+d.
+
+die Grenzwerte der in den Tabellen aufgeführten Stoffe im Eluat der Abfälle
+nicht überschritten werden. Dazu sind zwei Tests durchzuführen. Für Test 1
+ist als Elutionsmittel kontinuierlich mit Kohlendioxid gesättigtes Wasser, für
+Test 2 destilliertes Wasser zu verwenden. Die Einhaltung einzelner Grenzwerte muss nicht geprüft werden, wenn aufgrund der Zusammensetzung und
+Herkunft der Abfälle nachgewiesen ist, dass diese nicht überschritten werden
 können. Das Bundesamt erlässt Richtlinien über die Durchführung der Eluattests.
 Test 1
+
 Stoff
 
 Grenzwert
@@ -1785,12 +1799,17 @@ pH-Wert
 1,0 mg P/l
 20,0 mg C/l
 0,5 mg/l
-
-12
-
 0,01 mg C1/l
 0,01 mg C1/l
 6–12
+
+25
+
+814.600
+
+12
+
+Schutz des ökologischen Gleichgewichts
 
 Bauabfälle
 
@@ -1798,13 +1817,6 @@ Bauabfälle
 
 Inertstoffdeponien dürfen Bauabfälle abgelagert werden, wenn folgende
 Anforderungen erfüllt sind:
-
-25
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
 Die Abfälle dürfen nicht mit Sonderabfällen vermischt sein.
