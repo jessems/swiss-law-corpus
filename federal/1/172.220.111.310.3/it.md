@@ -4,8 +4,8 @@ sr: "172.220.111.310.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/46"
 title: "Ordinanza del DFF del 10 dicembre 2001 concernente i mutui ipotecari agevolati tramite il patrimonio di PUBLICA (Ordinanza sui mutui ipotecari DFF)"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/46/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-46-20050701-it-pdf-a.pdf"
+version: "2006-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/46/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-46-20060101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,8 +17,8 @@ il patrimonio di PUBLICA1
 del 10 dicembre 2001 (Stato 14 giugno 2005)
 
 Il Dipartimento federale delle finanze,
-visto l’articolo 116 capoverso 1 dell’ordinanza del 3 luglio 20012 sul personale
-federale (OPers),
+visto l’articolo 116 capoverso 1 dell’ordinanza del 3 luglio 20012
+sul personale federale (OPers),
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -45,15 +45,15 @@ Art. 3 a 54
 
 RU 2002 218
 1
-Nuovo testo giusta il n. I dell'O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
+Nuovo testo giusta il n. I dell’O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2321).
 2
 RS 172.220.111.3
 3
-Nuovo testo giusta il n. I dell'O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
+Nuovo testo giusta il n. I dell’O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2321).
 4
-Abrogati dal n. I dell'O del DFF del 18 mag. 2005, con effetto dal 1° lug. 2005
+Abrogati dal n. I dell’O del DFF del 18 mag. 2005, con effetto dal 1° lug. 2005
 (RU 2005 2321).
 
 1
@@ -79,7 +79,7 @@ Art. 78
 
 Obbligo di collaborare
 
-1 I mutuatari devono fornire all'Amministrazione federale delle finanze (AFF) tutte
+1 I mutuatari devono fornire all’Amministrazione federale delle finanze (AFF) tutte
 
 le informazioni necessarie per l’esame della richiesta, come pure i documenti. Essi
 devono inoltre permetterle di consultare i documenti e di accedere ai luoghi.
@@ -118,12 +118,12 @@ della costruzione o del prezzo di acquisto.
 
 2
 
-Nuovo testo giusta il n. I dell'O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
+Nuovo testo giusta il n. I dell’O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2321).
 RS 172.222.0
-Abrogati dal n. I dell'O del DFF del 18 mag. 2005, con effetto dal 1° lug. 2005
+Abrogati dal n. I dell’O del DFF del 18 mag. 2005, con effetto dal 1° lug. 2005
 (RU 2005 2321).
-Nuovo testo giusta il n. I dell'O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
+Nuovo testo giusta il n. I dell’O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2321).
 
 Mutui ipotecari DFF
@@ -179,14 +179,11 @@ Interessi
 
 tassi d’interesse della Banca cantonale bernese per le ipoteche variabili di primo
 grado, aumentato di 0,25 punti percentuali.10
-3 Se il tasso d’interesse di riferimento è inferiore al 5,75 per cento, il tasso del mutuo
 
-di primo grado si situa a 0,5 punti percentuali al di sotto di tale tasso d’interesse e
-quello di secondo grado a 0,25 punti percentuali al di sotto del medesimo. Se il tasso
 9
 10
 
-Nuovo testo giusta il n. I dell'O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
+Nuovo testo giusta il n. I dell’O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2321).
 Nuovo testo giusta il n. I dell’O del DFF del 19 mag. 2004 (RU 2004 2615).
 
@@ -196,11 +193,14 @@ Nuovo testo giusta il n. I dell’O del DFF del 19 mag. 2004 (RU 2004 2615).
 
 Personale federale
 
-d’interesse di riferimento è pari o superiore al 5,75 per cento, il tasso del mutuo di
-primo grado si situa a 0,75 punti percentuali al di sotto di tale tasso d’interesse e
-quello di secondo grado a 0,5 punti percentuali al di sotto del medesimo.
+3 Il mutuo di primo grado deve essere rimunerato al massimo al tasso d’interesse di
+
+riferimento.11
+3bis Il mutuo di secondo grado deve essere rimunerato al tasso d’interesse del mutuo
+
+di primo grado maggiorato di 0,25 punti percentuali.12
 4 Le modificazioni dei tassi d’interesse avvengono per l’inizio del mese e vengono
-notificate per scritto dall’AFF con due mesi d’anticipo.11
+notificate per scritto dall’AFF con due mesi d’anticipo.13
 
 Art. 13
 
@@ -245,23 +245,30 @@ mesi.
 
 filo sociale, l’AFF può, su richiesta motivata, stabilire un termine di disdetta più
 breve.
+
+11
+12
+13
+
+4
+
+Nuovo testo giusta il n. I dell’O del DFF del 18 mag. 2005, in vigore dal 1° gen. 2006
+(RU 2005 2321).
+Introdotto dal n. I dell’O del DFF del 18 mag. 2005, in vigore dal 1° gen. 2006
+(RU 2005 2321).
+Nuovo testo giusta il n. I dell’O del DFF del 19 mag. 2004 (RU 2004 2615).
+
+Mutui ipotecari DFF
+
 Art. 16
+
+172.220.111.310.3
 
 Disdetta da parte del mutuante
 
 1 Il mutuante può disdire il mutuo per la fine di un mese con un preavviso di sei
 
 mesi.
-11
-
-4
-
-Nuovo testo giusta il n. I dell’O del DFF del 19 mag. 2004 (RU 2004 2615).
-
-Mutui ipotecari DFF
-
-172.220.111.310.3
-
 2 Qualora i mutuatari siano da oltre 90 giorni in mora di pagamento oppure siano
 
 state avviate nei loro confronti misure di esecuzione forzata che pregiudicano il rimborso o il pagamento degli interessi del mutuo, il mutuante può disdire il mutuo
@@ -278,7 +285,7 @@ Rimborso in caso di disdetta
 
 momento ai mutui di primo grado è applicabile il limite inferiore della fascia dei
 tassi d’interesse della Banca cantonale bernese per le ipoteche variabili di primo
-grado, aumentato di 0,25 punti percentuali.12Ai mutui di secondo grado è applicabile
+grado, aumentato di 0,25 punti percentuali.14Ai mutui di secondo grado è applicabile
 il tasso d’interesse della Banca cantonale bernese per le ipoteche di secondo grado.
 Art. 18
 
@@ -295,7 +302,7 @@ del rapporto di lavoro.
 Qualora il mutuo non venga rimborsato entro la sua esigibilità, a partire da tale
 momento ai mutui di primo grado è applicabile il limite inferiore della fascia dei
 tassi d’interesse della Banca cantonale bernese per le ipoteche variabili di primo
-grado, aumentato di 0,25 punti percentuali.13 Ai mutui di secondo grado è applicabile il tasso d’interesse della Banca cantonale bernese per le ipoteche di secondo
+grado, aumentato di 0,25 punti percentuali.15 Ai mutui di secondo grado è applicabile il tasso d’interesse della Banca cantonale bernese per le ipoteche di secondo
 grado.
 4 Nei casi di rigore dal profilo sociale l’AFF può, su richiesta motivata, prorogare in
 
@@ -306,11 +313,10 @@ Decesso del mutuatario
 
 In caso di decesso del mutuatario, il rapporto di mutuo può essere trasferito, su
 richiesta, ai superstiti che occupano l’abitazione ipotecata e che hanno diritto a una
-prestazione per superstiti di PUBLICA14.
-
-12
-13
+prestazione per superstiti di PUBLICA16.
 14
+15
+16
 
 Nuovo testo giusta il n. I dell’O del DFF del 19 mag. 2004 (RU 2004 2615).
 Nuovo testo del per. giusta il n. I dell’O del DFF del 19 mag. 2004 (RU 2004 2615).
@@ -331,11 +337,11 @@ messi a disposizione da PUBLICA per la concessione di mutui agevolati e li ammin
 2 Essa
 
 è competente per l’amministrazione dei mutui. Essa emana le pertinenti
-direttive d’intesa con PUBLICA ed esegue la presente ordinanza.15
+direttive d’intesa con PUBLICA ed esegue la presente ordinanza.17
 
 2bis Essa può incaricare terzi, esterni all’Amministrazione, di amministrare i mutui,
 ma rimane tuttavia competente per emanare le decisioni in caso di controversie
-concernenti il rapporto di mutuo.16
+concernenti il rapporto di mutuo.18
 3 Le decisioni dell’AFF sono rette dalle disposizioni generali della procedura fede-
 
 rale.
@@ -346,15 +352,15 @@ Art. 21
 Mutui ai sensi dell’ordinanza sui mutui ipotecari
 della Cassa federale di assicurazione
 
-1 I mutui concessi in virtù dell’ordinanza del 28 giugno 198917 concernente i mutui
+1 I mutui concessi in virtù dell’ordinanza del 28 giugno 198919 concernente i mutui
 
 ipotecari della Cassa federale di assicurazione (Ordinanza sui mutui ipotecari della
 CFA) vengono assunti secondo la ripartizione dei gradi esistente e sottostanno alle
 disposizioni della presente ordinanza con le seguenti eccezioni:
 
-15
-16
 17
+18
+19
 
 6
 
@@ -376,9 +382,9 @@ esclusivamente alle seguenti condizioni:
 definitivamente estinto,
 2. i superstiti hanno alienato l’abitazione,
 
-Nuovo testo giusta il n. I dell'O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
+Nuovo testo giusta il n. I dell’O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2321).
-Introdotto dal n. I dell'O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
+Introdotto dal n. I dell’O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2321).
 [RU 1989 1484, 1990 1486, 1994 2366. RU 2001 3067]
 
@@ -393,7 +399,7 @@ l’abitazione non è più occupata dai superstiti, oppure
 il mutuatario o i suoi superstiti hanno violato gli obblighi legati alla
 concessione di mutui.
 
-2 ...18
+2 ...20
 3 I mutui esistenti concessi a persone assicurate volontariamente e al personale delle
 
 organizzazioni affiliate possono essere mantenuti secondo le disposizioni della
@@ -401,21 +407,21 @@ presente ordinanza per un periodo massimo di tre anni dalla sua entrata in vigor
 sempre che non vengano assunti dai datori di lavoro o dalle loro casse pensioni. Il
 rapporto di mutuo cessa senza disdetta allo spirare di questo termine. Per il rimborso
 sono applicabili per analogia le disposizioni dell’articolo 18 capoversi 3 e 4.
-Art. 2219
-Art. 2320
+Art. 2221
+Art. 2322
 
 Entrata in vigore e validità
 
 La presente ordinanza entra in vigore il 1° gennaio 2002 e ha validità sino al
 31 dicembre 2006.
 
-18
-19
 20
+21
+22
 
 Abrogato dal n. I dell’O del DFF del 19 mag. 2004 (RU 2004 2615).
 Abrogato dal n. I dell’O del DFF del 19 mag. 2004 (RU 2004 2615).
-Nuovo testo giusta il n. I dell'O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
+Nuovo testo giusta il n. I dell’O del DFF del 18 mag. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2321).
 
 7
