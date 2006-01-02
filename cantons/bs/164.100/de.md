@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/180594/de"
+version: "2006-01-03"
+source: "https://www.lexfind.ch/tolv/180595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Richtpositionen.
 §§ 1 Abs. 3, 6 Abs. 2 und 3, 24 Abs. 1 sowie 25 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
 
 1
-1. 1. 2005 69
+1. 1. 2006 72
 
 164.100
 
@@ -128,7 +128,7 @@ und Mitarbeiter, kann der Regierungsrat ausserordentliche Einreihungen ad person
 Das Verfahren regelt der Regierungsrat in einer Verordnung.
 
 3
-1. 1. 2005 69
+1. 1. 2006 72
 
 164.100
 
@@ -218,7 +218,7 @@ Rückerstattung von Kinderzulagen.
 § 15a: Siehe Fussnote 7.
 
 5
-1. 1. 2005 69
+1. 1. 2006 72
 
 164.100
 
@@ -293,7 +293,7 @@ an deren Lebensunterhalt nicht beigetragen hat.
 § 24 Abs. 1: Siehe Fussnote 2.
 
 7
-1. 1. 2005 69
+1. 1. 2006 72
 
 164.100
 
@@ -379,7 +379,7 @@ vom 28. September 1972.
 § 32: Diese Änderungen werden hier nicht abgedruckt.
 
 9
-1. 1. 2005 69
+1. 1. 2006 72
 
 164.100
 
@@ -397,9 +397,9 @@ und wird nach Eintritt der Rechtskraft vom Regierungsrat auf den
 Lohngesetz
 
 Anhang 118)
-Lohntabelle 200419)
-(Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. –.25;
-Basis: Index der Basler Konsumentenpreise; Stand: 102,7 Punkte)
+Lohntabelle 2006
+(Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. –.25
+Basis: Index der Basler Konsumentenpreise; Stand: 105,6 Punkte)
 Lohnklasse
 
 Jahreslohn
@@ -440,103 +440,100 @@ Stufe 31
 27
 28
 
-36 351.25
-37 670.75
-39 058.50
-40 563.25
-42 214.25
-44 060.25
-46 130.50
-48 464.––
-51 096.50
-54 057.25
-57 378.75
-61 100.––
-65 240.50
-69 839.25
-74 922.25
-80 512.25
-86 641.75
-93 327.––
-100 594.––
-108 462.25
-116 944.75
-126 067.50
-135 837.––
-146 259.75
-157 358.50
-169 136.50
-181 597.––
-194 746.50
+36'643.75
+37'969.75
+39'367.25
+40'888.25
+42'552.25
+44'411.25
+46'497.75
+48'854.00
+51'506.00
+54'486.25
+57'833.75
+61'581.00
+65'750.75
+70'378.75
+75'494.25
+81'120.00
+87'285.25
+94'006.25
+101'309.00
+109'213.00
+117'737.75
+126'899.50
+136'701.50
+147'163.25
+158'291.25
+170'098.50
+182'588.25
+195'760.50
 
-41 310.75
-42 805.75
-44 382.––
-46 094.75
-47 970.––
-50 066.25
-52 419.25
-55 074.50
-58 064.50
-61 428.25
-65 201.50
-69 433.––
-74 139.––
-79 361.75
-85 140.25
-91 494.––
-98 458.75
-106 054.––
-114 312.25
-123 249.75
-132 892.50
-143 260.––
-154 358.75
-166 205.––
-178 815.––
-192 198.50
-206 362.––
-221 305.50
+41'642.25
+43'147.00
+44'736.25
+46'462.00
+48'353.50
+50'466.00
+52'838.50
+55'516.50
+58'529.25
+61'919.00
+65'718.25
+69'979.00
+74'717.50
+79'976.00
+85'790.25
+92'183.00
+99'186.75
+106'824.25
+115'124.75
+124'107.75
+133'792.75
+144'202.50
+155'343.50
+167'228.75
+179'877.75
+193'293.75
+207'489.75
+222'456.00
 
-59 484.75
-61 642.75
-63 911.25
-66 374.75
-69 075.50
-72 098.––
-75 484.50
-79 306.50
-83 612.75
-88 455.25
-93 892.50
-99 983.––
-106 759.25
-114 279.75
-122 599.75
-131 748.50
-141 778.––
-152 717.50
-164 609.25
-177 482.50
-191 366.50
-206 293.75
-222 277.25
-239 336.50
-257 494.25
-276 766.75
-297 160.50
-318 678.75
+59'962.50
+62'133.50
+64'421.50
+66'907.75
+69'628.00
+72'673.25
+76'089.00
+79'940.25
+84'282.25
+89'160.50
+94'633.50
+100'772.75
+107'594.50
+115'163.75
+123'539.00
+132'743.00
+142'831.00
+153'829.00
+165'782.50
+178'714.25
+192'660.00
+207'652.25
+223'694.25
+240'812.00
+259'025.00
+278'346.25
+298'782.25
+320'336.25
 
 18)
 
 Anhang 1: Lohnansätze um real 0,5% erhöht gemäss GRB vom 12. 12. 2001
-(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 6. 1. 2004.
-19)
-Lohntabelle 2004 gilt auch für 2005, da der Teuerungsausgleich nicht gewährt
-wird (RRB vom 4. 1. 2005).
+(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 3. 1. 2006.
 
 11
-1. 1. 2005 69
+1. 1. 2006 72
 
 164.100
 
@@ -570,4 +567,4 @@ A– 1
 * alle 2 Jahre
 
 13
-1. 1. 2005 69
+1. 1. 2006 72
