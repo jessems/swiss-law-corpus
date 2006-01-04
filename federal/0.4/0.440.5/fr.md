@@ -4,8 +4,8 @@ sr: "0.440.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965"
 title: "Convention européenne du 16 janvier 1992 pour la protection du patrimoine archéologique (révisée)"
 lang: "fr"
-version: "2003-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20030728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20030728-fr-pdf-a.pdf"
+version: "2006-01-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20060105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20060105-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 6 décembre 19951
 Instrument de ratification déposé par la Suisse le 27 mars 1996
 Entrée en vigueur pour la Suisse le 28 septembre 1996
 
-(Etat le 5 août 2003)
+(Etat le 28 février 2006)
 
 Préambule
 Les Etats membres du Conseil de l’Europe et les autres Etats parties à la Convention
@@ -29,9 +29,9 @@ culturelle européenne, signataires de la présente Convention (révisée).
 Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres afin notamment de sauvegarder et de promouvoir les idéaux et les
 principes qui sont leur patrimoine commun;
-Vu la Convention culturelle européenne, signée à Paris le 19 décembre 19542, et
-notamment ses articles 1 et 5;
-Vu la Convention pour la sauvegarde du patrimoine architectural de l’Europe, signée à Grenade le 3 octobre 19853;
+Vu la Convention culturelle européenne, signée à Paris le 19 décembre 19542, et notamment ses articles 1 et 5;
+Vu la Convention pour la sauvegarde du patrimoine architectural de l’Europe, signée
+à Grenade le 3 octobre 19853;
 Vu la Convention européenne sur les infractions visant des biens culturels, signée à
 Delphes le 23 juin 1985;
 Vu les recommandations de l’Assemblée parlementaire relatives à l’archéologie, et
@@ -179,8 +179,8 @@ b) l’octroi du temps et des moyens suffisants pour effectuer une étude
 scientifique convenable du site avec publication des résultats;
 
 iii) à veiller à ce que les études d’impact sur l’environnement et les décisions
-qui en résultent prennent complètement en compte les sites archéologiques
-et leur contexte;
+qui en résultent prennent complètement en compte les sites archéologiques et
+leur contexte;
 iv) à prévoir, lorsque des éléments du patrimoine archéologique ont été trouvés
 à l’occasion de travaux d’aménagement et quand cela s’avère faisable, la
 conservation in situ de ces éléments;
@@ -252,7 +252,8 @@ Art. 9
 Chaque Partie s’engage:
 i)
 
-à entreprendre une action éducative en vue d’éveiller et de développer auprès de l’opinion publique une conscience de la valeur du patrimoine archéologique pour la connaissance du passé et des périls qui menacent ce patrimoine;
+à entreprendre une action éducative en vue d’éveiller et de développer auprès
+de l’opinion publique une conscience de la valeur du patrimoine archéologique pour la connaissance du passé et des périls qui menacent ce patrimoine;
 
 ii)
 
@@ -271,8 +272,8 @@ et les institutions scientifiques sur les fouilles illicites constatées;
 
 ii)
 
-à porter à la connaissance des instances compétentes de l’Etat d’origine partie à cette Convention (révisée) toute offre suspecte de provenance de
-fouilles illicites ou de détournement de fouilles officielles, et toutes précisions nécessaires à ce sujet;
+à porter à la connaissance des instances compétentes de l’Etat d’origine partie à cette Convention (révisée) toute offre suspecte de provenance de fouilles illicites ou de détournement de fouilles officielles, et toutes précisions
+nécessaires à ce sujet;
 
 iii) en ce qui concerne les musées et les autres institutions similaires dont la politique d’achat est soumise au contrôle de l’Etat, à prendre les mesures nécessaires afin que ceux-ci n’acquièrent pas des éléments du patrimoine archéologique suspects de provenir de découvertes incontrôlées, de fouilles illicites ou de détournements de fouilles officielles;
 iv) pour les musées et autres institutions similaires, situés sur le territoire d’une
@@ -285,8 +286,8 @@ v)
 6
 
 à restreindre, autant que possible, par une action d’éducation, d’information,
-de vigilance et de coopération, le mouvement des éléments du patrimoine archéologique provenant de découvertes incontrôlées, de fouilles illicites ou
-de détournements de fouilles officielles.
+de vigilance et de coopération, le mouvement des éléments du patrimoine archéologique provenant de découvertes incontrôlées, de fouilles illicites ou de
+détournements de fouilles officielles.
 
 Protection du patrimoine archéologique – conv.
 
@@ -294,8 +295,8 @@ Protection du patrimoine archéologique – conv.
 
 Art. 11
 Aucune disposition de la présente Convention (révisée) ne porte atteinte aux traités
-bilatéraux ou multilatéraux qui existent ou qui pourront exister entre des Parties,
-visant la circulation illicite d’éléments du patrimoine archéologique ou leur restitution au propriétaire légitime.
+bilatéraux ou multilatéraux qui existent ou qui pourront exister entre des Parties, visant la circulation illicite d’éléments du patrimoine archéologique ou leur restitution
+au propriétaire légitime.
 
 Assistance technique et scientifique mutuelle
 Art. 12
@@ -328,9 +329,8 @@ ii)
 
 de proposer au Comité des Ministres du Conseil de l’Europe toute mesure
 tendant à la mise en œuvre des dispositions de la Convention (révisée), y
-compris dans le domaine des activités multilatérales et en matière de révision
-ou d’amendement de la Convention (révisée), ainsi que d’information du
-public sur les objectifs de la Convention (révisée);
+compris dans le domaine des activités multilatérales et en matière de révision ou d’amendement de la Convention (révisée), ainsi que d’information
+du public sur les objectifs de la Convention (révisée);
 
 iii) de faire des recommandations au Comité des Ministres du Conseil de
 l’Europe, relatives à l’invitation d’Etats non membres du Conseil de
@@ -351,13 +351,15 @@ Art. 14
 1 La présente Convention (révisée) est ouverte à la signature des Etats membres du
 
 Conseil de l’Europe et des autres Etats parties à la Convention culturelle européenne.
-Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général
-du Conseil de l’Europe.
+Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du
+Conseil de l’Europe.
 2 Un Etat partie à la Convention européenne pour la protection du patrimoine ar-
 
 chéologique, signée à Londres le 6 mai 19696, ne peut déposer son instrument de
 ratification, d’acceptation ou d’approbation s’il n’a pas déjà dénoncé ladite Convention ou s’il ne la dénonce pas simultanément.
-3 La présente Convention (révisée) entrera en vigueur six mois après la date à laquelle quatre Etats, dont au moins trois Etats membres du Conseil de l’Europe, auront exprimé leur consentement à être liés par la Convention (révisée) conformément
+3 La présente Convention (révisée) entrera en vigueur six mois après la date à la-
+
+quelle quatre Etats, dont au moins trois Etats membres du Conseil de l’Europe, auront exprimé leur consentement à être liés par la Convention (révisée) conformément
 aux dispositions des paragraphes précédents.
 4 Dans le cas où, en application des deux paragraphes précédents, la prise d’effet de
 
@@ -399,6 +401,7 @@ Art. 16
 ment de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les
 territoires auxquels s’appliquera la présente Convention (révisée).
 2 Tout Etat peut, à tout autre moment par la suite, par une déclaration adressée au
+
 Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Convention (révisée) à tout autre territoire désigné dans la déclaration. La Convention
 (révisée) entrera en vigueur à l’égard de ce territoire six mois après la date de réception de la déclaration par le Secrétaire Général.
 3 Toute déclaration faite en vertu des deux paragraphes précédents pourra être reti-
@@ -444,23 +447,35 @@ Etats parties à la Convention culturelle européenne, ainsi qu’à tout Etat n
 ou à la Communauté économique européenne invités à adhérer à la présente Convention (révisée).
 (Suivent les signatures)
 
-Champ d’application de la convention le 28 juillet 2003
+10
+
+0.440.5
+
+Protection du patrimoine archéologique – conv.
+
+Champ d'application le 5 janvier 20068
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
 Allemagne
 Andorre
+Arménie
 Azerbaïdjan
 Bulgarie
 Chypre
+Croatie
+Danemark a
 Estonie
 Finlande
 France
 Géorgie
 Hongrie
 Irlande
+Lettonie
 Liechtenstein
 Lituanie
 Malte
@@ -471,91 +486,90 @@ Pologne
 Portugal
 République tchèque
 Roumanie
-Royaume-Uni*
+Royaume-Uni
+Ile de Man
+Jersey
 Saint-Siège
 Slovaquie
 Slovénie
 Suède
 Suisse
 Turquie
+Ukraine
 
 22 janvier
-26 juin
-28 mars
-2 juin
-26 avril
-15 novembre
-15 septembre
-10 juillet
-13 avril
-9 février
-18 mars
-1er juillet
-7 décembre
-24 novembre
-21 décembre
-21 octobre
-20 septembre
-30 janvier
-5 août
-22 mars
-20 novembre
-19 septembre
-7 mai
-31 octobre
-7 mai
-11 octobre
-27 mars
-29 novembre
-
-*
-
-10
-
-Déclaration, voir ci-après.
-
-Entrée en vigueur
-
 2003
+26 juin
 1998
+17 décembre 2004
+28 mars
 2000 A
+2 juin
 1993
+26 avril
 2000
-1996
-1994
+6 août
+2004
+16 novembre 2005
+15 novembre 1996
+15 septembre 1994
+10 juillet
 1995
+13 avril
 2000
+9 février
 1993
+18 mars
 1997
+29 juillet
+2003
+1er juillet
 1996
-1999
-1994
-2001
+7 décembre 1999
+24 novembre 1994
+21 décembre 2001
+21 octobre
 1998
-1995
+20 septembre 1995
+30 janvier
 1996
+5 août
 1998
+22 mars
 2000
-1997
-2000
+20 novembre 1997
+19 septembre 2000
+19 septembre 2000
+19 septembre 2000
+7 mai
 1999
+31 octobre
 2000
+7 mai
 1999
+11 octobre
 1995
+27 mars
 1996
-1999
+29 novembre 1999
+26 février
+2004
 
 23 juillet
 27 décembre
+18 juin
 29 septembre
 25 mai
 27 octobre
+7 février
+17 mai
 16 mai
 25 mai
 11 janvier
 14 octobre
 25 mai
 19 septembre
+30 janvier
 2 janvier
 8 juin
 25 mai
@@ -567,24 +581,35 @@ Entrée en vigueur
 23 septembre
 21 mai
 20 mars
+20 mars
+20 mars
 8 novembre
 1er mai
 8 novembre
 12 avril
 28 septembre
 30 mai
+27 août
+
+a
+
+8
 
 2003
 1998
+2005
 2000
 1995
 2000
+2005
+2006
 1997
 1995
 1996
 2000
 1995
 1997
+2004
 1997
 2000
 1995
@@ -596,22 +621,20 @@ Entrée en vigueur
 2000
 1998
 2001
+2001
+2001
 1999
 2001
 1999
 1996
 1996
 2000
+2004
 
-Protection du patrimoine archéologique – conv.
+La convention ne s'applique pas aux Iles Féroé ni au Groenland.
 
-0.440.5
-
-Déclaration
-Royaume-Uni
-Le Royaume-Uni ratifie la convention pour le Royaume-Uni de Grande Bretagne et
-d’Irlande du Nord, le Bailliage de Jersey et l’île de Man, territoires dont le
-Royaume-Uni assure les relations internationales.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html.)
 
 11
 
