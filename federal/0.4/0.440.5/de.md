@@ -4,30 +4,30 @@ sr: "0.440.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965"
 title: "Europäisches Übereinkommen vom 16. Januar 1992 zum Schutz des archäologischen Erbes (revidierte Fassung)"
 lang: "de"
-version: "2003-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20030728/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20030728-de-pdf-a.pdf"
+version: "2006-01-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20060105/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20060105-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
+0.440.5
+
 Europäisches Übereinkommen
 zum Schutz des archäologischen Erbes
 (revidierte Fassung)
-
-0.440.5
-
 Abgeschlossen in Valletta am 16. Januar 1992
 Von der Bundesversammlung genehmigt am 6. Dezember 19952
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1996
 Für die Schweiz in Kraft getreten am 28. September 1996
 
-(Stand am 5. August 2003)
+(Stand am 28. Februar 2006)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die anderen Staaten, Vertragsparteien des
 Europäischen Kulturabkommens, die dieses Übereinkommen unterzeichnen –
-von der Erwägung geleitet, dass es das Ziel des Europarats ist, eine enge Verbindung zwischen seinen Mitgliedern herbeizuführen, um insbesondere die Ideale und
+von der Erwägung geleitet, dass es das Ziel des Europarats ist, eine enge Verbindung
+zwischen seinen Mitgliedern herbeizuführen, um insbesondere die Ideale und
 Grundsätze, die ihr gemeinsames Erbe bilden, zu wahren und zu fördern;
 im Hinblick auf das am 19. Dezember 19543 in Paris unterzeichnete Europäische
 Kulturabkommen, insbesondere auf dessen Artikel 1 und 5;
@@ -43,9 +43,7 @@ in der Erkenntnis, dass das europäische archäologische Erbe, das von der früh
 Geschichte Zeugnis ablegt, durch die wachsende Zahl grossangelegter Planungsvorhaben, natürliche Gefahren, heimliche oder unwissenschaftliche Ausgrabungen und
 unzulängliches öffentliches Bewusstsein ernsthaft von Zerstörung bedroht ist;
 in Bekräftigung der Tatsache, dass es wichtig ist, geeignete verwaltungsmässige und
-wissenschaftliche Überwachungsverfahren einzuführen, soweit sie noch nicht vorhanden sind, und dass es notwendig ist, den Schutz des archäologischen Erbes in
-
-AS 1996 2965; BBl 1995 III 445
+wissenschaftliche Überwachungsverfahren einzuführen, soweit sie noch nicht vorAS 1996 2965; BBl 1995 III 445
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
@@ -62,6 +60,7 @@ SR 0.440.4
 
 Kunst, Kultur
 
+handen sind, und dass es notwendig ist, den Schutz des archäologischen Erbes in
 Städtebau und Raumordnung sowie in der Kulturentwicklungspolitik fest zu verankern;
 unter Hinweis darauf, dass die Verantwortung für den Schutz des archäologischen
 Erbes nicht nur dem unmittelbar betroffenen Staat, sondern gemeinsam allen europäischen Staaten obliegen soll, damit die Gefahr der Zerstörung verringert und die
@@ -126,7 +125,8 @@ Zur Bewahrung des archäologischen Erbes und um die wissenschaftliche Bedeutung
 archäologischer Forschungsarbeit zu gewährleisten, verpflichtet sich jede Vertragspartei,
 i)
 
-Verfahren zur Genehmigung und Überwachung von Ausgrabungen und sonstigen archäologischen Tätigkeiten so anzuwenden,
+Verfahren zur Genehmigung und Überwachung von Ausgrabungen und
+sonstigen archäologischen Tätigkeiten so anzuwenden,
 a. dass jede unerlaubte Ausgrabung oder Beseitigung von Elementen des
 archäologischen Erbes verhindert wird;
 b. dass archäologische Ausgrabungen und Erkundungen in wissenschaftlicher Weise und mit der Massgabe vorgenommen werden,
@@ -214,7 +214,7 @@ die materiellen Mittel für archäologische Rettungsmassnahmen zu erhöhen,
 a. indem sie geeignete Massnahmen trifft, um sicherzustellen, dass die
 Deckung der Gesamtkosten etwaiger notwendiger archäologischer Arbeiten im Zusammenhang mit grossangelegten öffentlichen oder privaten Erschliessungsvorhaben aus Mitteln der öffentlichen Hand beziehungsweise der Privatwirtschaft vorgesehen ist;
 b. indem sie im Voranschlag dieser Vorhaben eine vorausgehende archäologische Untersuchung und Erkundung, eine wissenschaftliche Zusammenfassung sowie die vollständige Veröffentlichung und Aufzeichnung
-der Ergebnisse ebenso vorsieht wie die als Vorsorgemassnahmen in bezug auf Umwelt und Regionalplanung erforderlichen Verträglichkeitsprüfungen.
+der Ergebnisse ebenso vorsieht wie die als Vorsorgemassnahmen in Bezug auf Umwelt und Regionalplanung erforderlichen Verträglichkeitsprüfungen.
 
 Sammlung und Verbreitung wissenschaftlicher Informationen
 Art. 7
@@ -241,7 +241,6 @@ beeinträchtigt wird;
 5
 
 0.440.5
-
 ii)
 
 Kunst, Kultur
@@ -278,7 +277,7 @@ iii) die notwendigen Schritte zu unternehmen, um zu verhindern, dass Museen
 und ähnliche Einrichtungen, deren Ankäufe staatlicher Aufsicht unterstehen,
 Elemente des archäologischen Erbes erwerben, bei denen der Verdacht besteht, dass sie aus unüberwachten Funden oder unerlaubten Ausgrabungen
 stammen oder bei amtlichen Ausgrabungen entwendet wurden;
-iv) in bezug auf Museen und ähnliche Einrichtungen, die sich im Hoheitsgebiet
+iv) in Bezug auf Museen und ähnliche Einrichtungen, die sich im Hoheitsgebiet
 einer Vertragspartei befinden, deren Ankäufe jedoch nicht staatlicher Aufsicht unterstehen,
 a. diesen Museen und Einrichtungen den Wortlaut dieses (revidierten)
 Übereinkommens zu übermitteln;
@@ -354,21 +353,22 @@ und die anderen Staaten, die Vertragsparteien des Europäischen Kulturabkommens
 sind, zur Unterzeichnung auf.
 Es bedarf der Ratifikation, Annahme oder Genehmigung. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarates
 hinterlegt.
-2) Ein Staat, der Vertragspartei des am 6. Mai 19697 in London beschlossenen Europäischen Übereinkommens über den Schutz des archäologischen Kulturgutes ist,
-kann seine Ratifikations-, Annahme- oder Genehmigungsurkunde nur hinterlegen,
-wenn er das genannte Übereinkommen bereits gekündigt hat oder gleichzeitig kündigt.
+2) Ein Staat, der Vertragspartei des am 6. Mai 19697 in London beschlossenen
+Europäischen Übereinkommens über den Schutz des archäologischen Kulturgutes
+ist, kann seine Ratifikations-, Annahme- oder Genehmigungsurkunde nur hinterlegen, wenn er das genannte Übereinkommen bereits gekündigt hat oder gleichzeitig
+kündigt.
 3) Dieses (revidierte) Übereinkommen tritt sechs Monate nach dem Tag in Kraft, an
 dem vier Staaten, darunter mindestens drei Mitgliedstaaten des Europarates, nach
 den Absätzen 1 und 2 ihre Zustimmung ausgedrückt haben, durch das (revidierte)
 Übereinkommen gebunden zu sein.
-4) Wird im Einzelfall in Anwendung der Absätze 2 und 3 die Kündigung des Übereinkommens vom 6. Mai 1969 nicht gleichzeitig mit dem Inkrafttreten des vorliegenden (revidierten) Übereinkommens wirksam, so kann der Vertragsstaat bei Hinterlegung seiner Ratifikations-, Annahme- oder Genehmigungsurkunde erklären,
+4) Wird im Einzelfall in Anwendung der Absätze 2 und 3 die Kündigung des Übereinkommens vom 6. Mai 1969 nicht gleichzeitig mit dem Inkrafttreten des vorliegenden (revidierten) Übereinkommens wirksam, so kann der Vertragsstaat bei
+Hinterlegung seiner Ratifikations-, Annahme- oder Genehmigungsurkunde erklären,
 dass er das Übereinkommen vom 6. Mai 1969 bis zum Inkrafttreten dieses (revidierten) Übereinkommens anwenden wird.
 5) Für jeden Unterzeichnerstaat, der später seine Zustimmung ausdrückt, durch dieses (revidierte) Übereinkommen gebunden zu sein, tritt es sechs Monate nach Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft.
 Art. 15
 1) Nach Inkrafttreten dieses (revidierten) Übereinkommens kann das Ministerkomitee des Europarates durch einen mit der in Artikel 20 Buchstabe d der Satzung des
 Europarates8 vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter
 der Vertragsstaaten, die Anspruch auf einen Sitz im Komitee haben, gefassten
-
 7
 8
 
@@ -391,7 +391,7 @@ findet.
 2) Jeder Staat kann jederzeit danach durch eine an den Generalsekretär des Europarates gerichtete Erklärung die Anwendung dieses (revidierten) Übereinkommens auf
 jedes weitere in der Erklärung bezeichnete Hoheitsgebiet ausdehnen. Das (revidierte) Übereinkommen tritt für dieses Hoheitsgebiet sechs Monate nach Eingang der
 Erklärung beim Generalsekretär in Kraft.
-3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in bezug auf jedes
+3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird sechs Monate nach Eingang der Notifikation beim Generalsekretär wirksam.
 Art. 17
 1) Jede Vertragspartei kann dieses (revidierte) Übereinkommen jederzeit durch eine
@@ -420,8 +420,7 @@ diesem (revidierten) Übereinkommen.
 
 Kunst, Kultur
 
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses
-(revidierte) Übereinkommen unterschrieben.
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses (revidierte) Übereinkommen unterschrieben.
 Geschehen zu Valletta am 16. Januar 1992 in englischer und französischer Sprache,
 wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
 Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen Kulturabkommens sowie jedem Nichtmitgliedstaat und der Europäischen
@@ -435,15 +434,19 @@ eingeladen werden, beglaubigte Abschriften.
 
 Schutz des archäologischen Erbes
 
-Geltungsbereich des Übereinkommens am 28. Juli 2003
+Geltungsbereich am 5. Januar 20069
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
 Andorra
+Armenien
 Aserbaidschan
 Bulgarien
+Dänemarka
 Deutschland
 Estland
 Finnland
@@ -451,6 +454,8 @@ Frankreich
 Georgien
 Heiliger Stuhl
 Irland
+Kroatien
+Lettland
 Liechtenstein
 Litauen
 Malta
@@ -466,141 +471,148 @@ Slowakei
 Slowenien
 Tschechische Republik
 Türkei
+Ukraine
 Ungarn
-Vereinigtes Königreich*
+Vereinigtes Königreich
+Insel Man
+Jersey
 Zypern
 
 26. Juni
+1998
+17. Dezember 2004
 28. März
-2. Juni
-22. Januar
-15. November
-15. September
-10. Juli
-13. April
-7. Mai
-18. März
-1. Juli
-7. Dezember
-24. November
-21. Dezember
-21. Oktober
-20. September
-30. Januar
-5. August
-20. November
-11. Oktober
-27. März
-31. Oktober
-7. Mai
-22. März
-29. November
-9. Februar
-19. September
-26. April
-
-*
-
-In-Kraft-Treten
-
-1998
 2000 B
+2. Juni
 1993
+16. November 2005
+22. Januar
 2003
-1996
-1994
+15. November 1996
+15. September 1994
+10. Juli
 1995
+13. April
 2000
+7. Mai
 1999
+18. März
 1997
+6. August
+2004
+29. Juli
+2003
+1. Juli
 1996
-1999
-1994
-2001
+7. Dezember 1999
+24. November 1994
+21. Dezember 2001
+21. Oktober
 1998
-1995
+20. September 1995
+30. Januar
 1996
+5. August
 1998
-1997
+20. November 1997
+11. Oktober
 1995
+27. März
 1996
+31. Oktober
 2000
+7. Mai
 1999
+22. März
 2000
-1999
+29. November 1999
+26. Februar
+2004
+9. Februar
 1993
-2000
+19. September 2000
+19. September 2000
+19. September 2000
+26. April
 2000
 
-27. Dezember
-29. September
+27. Dezember 1998
+18. Juni
+2005
+29. September 2000
 25. Mai
+1995
+17. Mai
+2006
 23. Juli
-16. Mai
-25. Mai
-11. Januar
-14. Oktober
-8. November
-19. September
-2. Januar
-8. Juni
-25. Mai
-22. Juni
-22. April
-21. März
-31. Juli
-6. Februar
-21. Mai
-12. April
-28. September
-1. Mai
-8. November
-23. September
-30. Mai
-25. Mai
-20. März
-27. Oktober
-
-1998
-2000
-1995
 2003
+16. Mai
 1997
+25. Mai
 1995
+11. Januar
 1996
+14. Oktober
 2000
-1999
+8. November 1999
+19. September 1997
+7. Februar
+2005
+30. Januar
+2004
+2. Januar
 1997
-1997
+8. Juni
 2000
+25. Mai
 1995
+22. Juni
 2002
+22. April
 1999
+21. März
 1996
+31. Juli
 1996
+6. Februar
 1999
+21. Mai
 1998
+12. April
 1996
-1996
+28. September 1996
+1. Mai
 2001
-1999
+8. November 1999
+23. September 2000
+30. Mai
 2000
-2000
+27. August
+2004
+25. Mai
 1995
+20. März
 2001
+20. März
+2001
+20. März
+2001
+27. Oktober
 2000
 
-Erklärung siehe hiernach.
+a
+
+Das Übereink. gilt nicht für die Färöer-Inseln und Grönland.
+
+9
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 11
 
 0.440.5
 
-Kunst, Kultur
-
-Erklärung
-Vereinigtes Königreich
-Das Vereinigte Königreich ratifiziert das Übereinkommen für folgende Hoheitsgebiete deren internationale Beziehungen in seiner Zuständigkeit liegen: das Vereinigte Königreich von Grossbritannien und Nordirland, die Vogtei Guernsey und die
-Insel Man.
-
 12
+
+Kunst, Kultur
