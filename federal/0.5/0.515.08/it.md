@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/335_335_335"
 title: "Convenzione del 13 gennaio 1993 sulla proibizione dello sviluppo, produzione, immagazzinaggio ed uso di armi chimiche e sulla loro distruzione (Convenzione sulle armi chimiche, CAC) (con allegati)"
 short: "CAC"
 lang: "it"
-version: "2005-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20050928/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20050928-it-pdf-a.pdf"
+version: "2006-01-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20060105/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20060105-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvata dall’Assemblea federale il 7 ottobre 19942
 Ratificata dalla Svizzera con strumento depositato il 10 marzo 1995
 Entrata in vigore per la Svizzera il 29 aprile 1997
 
-(Stato 15 novembre 2005)
+(Stato 7 marzo 2006)
 
 Preambolo
 Gli Stati Parti alla presente Convenzione,
@@ -2773,6 +2773,7 @@ ispettiva sarà istruita dai rappresentanti dell’impianto con l’aiuto di car
 documentazione, come appropriato, riguardo all’impianto e alle attività ivi svolte,
 alle misure di sicurezza ed amministrative ed alle intese logistiche necessarie per
 l’ispezione. La durata del colloquio informativo non sarà superiore al minimo necessario e non dovrà in ogni caso superare tre ore.
+
 51
 
 0.515.08
@@ -7197,7 +7198,7 @@ sessione.
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Campo d’applicazione il 28 settembre 2005
+Campo d’applicazione il 5 gennaio 200610
 Stati partecipanti
 
 Ratifica
@@ -7208,7 +7209,7 @@ Algeria
 Andorra
 Antigua e Barbuda
 Arabia Saudita
-Argentina
+Argentina*
 Armenia
 Australia
 Austria*
@@ -7237,13 +7238,9 @@ Cile
 Cina*
 Cipro
 Colombia
+Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d’Ivoire
-Croazia
-Cuba*
-Danimarca
-Dominica
 
 11 maggio
 14 agosto
@@ -7279,13 +7276,11 @@ Dominica
 25 aprile
 28 agosto
 5 aprile
+12 ottobre
 28 aprile
 31 maggio
-18 dicembre
-23 maggio
-29 aprile
-13 luglio
-12 febbraio
+
+10
 
 134
 
@@ -7325,13 +7320,9 @@ Entrata in vigore
 1997
 1998
 2000
+2005
 1997
 1996
-1995
-1995
-1997
-1995
-2001
 
 29 aprile
 29 aprile
@@ -7367,13 +7358,9 @@ Entrata in vigore
 29 aprile
 27 settembre
 5 maggio
+11 novembre
 29 aprile
 29 aprile
-29 aprile
-29 aprile
-29 maggio
-29 aprile
-14 marzo
 
 1997
 1997
@@ -7409,13 +7396,12 @@ Entrata in vigore
 1997
 1998
 2000
+2005
 1997
 1997
-1997
-1997
-1997
-1997
-2001
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.515.08
 
@@ -7427,6 +7413,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Côte d’Ivoire
+Croazia
+Cuba*
+Danimarca
+Dominica
 Ecuador
 El Salvador
 Emirati Arabi Uniti
@@ -7463,13 +7454,12 @@ Kazakistan
 Kenya
 Kirghizistan
 Kiribati
-Kuwait
-Laos
-Lesotho
-Lettonia
-Libia
-Liechtenstein
 
+18 dicembre
+23 maggio
+29 aprile
+13 luglio
+12 febbraio
 6 settembre
 30 ottobre
 28 novembre
@@ -7506,15 +7496,14 @@ Liechtenstein
 25 aprile
 29 settembre
 7 settembre
-29 maggio
-25 febbraio
-7 dicembre
-23 luglio
-6 gennaio
-24 novembre
 
 Entrata in vigore
 
+1995
+1995
+1997
+1995
+2001
 1995
 1995
 2000
@@ -7551,13 +7540,12 @@ Entrata in vigore
 1997
 2003
 2000 A
-1997
-1997
-1994
-1996
-2004 A
-1999
 
+29 aprile
+29 aprile
+29 maggio
+29 aprile
+14 marzo
 29 aprile
 29 aprile
 28 dicembre
@@ -7594,15 +7582,14 @@ Entrata in vigore
 29 aprile
 29 ottobre
 7 ottobre
-28 giugno
-29 aprile
-29 aprile
-29 aprile
-5 febbraio
-24 dicembre
 
 1997
 1997
+1997
+1997
+2001
+1997
+1997
 2000
 2000
 1999
@@ -7637,12 +7624,6 @@ Entrata in vigore
 1997
 2003
 2000
-1997
-1997
-1997
-1997
-2004
-1999
 
 135
 
@@ -7655,6 +7636,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Kuwait
+Laos
+Lesotho
+Lettonia
+Libia
+Liechtenstein
 Lituania
 Lussemburgo*
 Macedonia
@@ -7691,14 +7678,13 @@ Pakistan*
 Palau
 Panama
 Papua Nuova Guinea
-Paraguay
-Perù
-Polonia
-Portogallo*
-Qatar
-Regno Unito
-Repubblica Ceca
 
+29 maggio
+25 febbraio
+7 dicembre
+23 luglio
+6 gennaio
+24 novembre
 15 aprile
 15 aprile
 20 giugno
@@ -7735,18 +7721,17 @@ Repubblica Ceca
 3 febbraio
 7 ottobre
 17 aprile
-1° dicembre
-20 luglio
-23 agosto
-10 settembre
-3 settembre
-13 maggio
-6 marzo
 
 136
 
 Entrata in vigore
 
+1997
+1997
+1994
+1996
+2004 A
+1999
 1998
 1997
 1997 A
@@ -7783,14 +7768,13 @@ Entrata in vigore
 2003 A
 1998
 1996
-1994
-1995
-1995
-1996
-1997
-1996
-1996
 
+28 giugno
+29 aprile
+29 aprile
+29 aprile
+5 febbraio
+24 dicembre
 15 maggio
 29 aprile
 20 luglio
@@ -7827,14 +7811,13 @@ Entrata in vigore
 5 marzo
 6 novembre
 29 aprile
-29 aprile
-29 aprile
-29 aprile
-29 aprile
-3 ottobre
-29 aprile
-29 aprile
 
+1997
+1997
+1997
+1997
+2004
+1999
 1998
 1997
 1997
@@ -7871,13 +7854,6 @@ Entrata in vigore
 2003
 1998
 1997
-1997
-1997
-1997
-1997
-1997
-1997
-1997
 
 0.515.08
 
@@ -7889,6 +7865,36 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Paraguay
+Perù
+Polonia
+Portogallo*
+Qatar
+Regno Unito
+Akrotiri e Dhekelia
+Anguilla
+Bermuda
+Georgia del Sud e Isole
+Sandwich del Sud
+gruppo Pitcairn (Ducie,
+Oeno, Henderson e
+Pitcairn)
+Guernesey
+Isole Caimane
+Isole Falkland
+Isole Turche e Caicos
+Isole Vergini britanniche
+Jersey
+Montserrat
+Sant’Elena e dipendenze
+(Ascension e Tristan da
+Cunha)
+Terra antartica britannica
+Territorio britannico
+dell’Oceano Indiano
+Repubblica Ceca
 Romania
 Ruanda
 Russia
@@ -7902,6 +7908,178 @@ Santa Sede*
 São Tomé e Príncipe
 Seicelle
 Senegal
+
+1° dicembre
+20 luglio
+23 agosto
+10 settembre
+3 settembre
+13 maggio
+26 ottobre
+26 ottobre
+26 ottobre
+
+1994
+1995
+1995
+1996
+1997
+1996
+2005
+2005
+2005
+
+29 aprile
+29 aprile
+29 aprile
+29 aprile
+3 ottobre
+29 aprile
+26 ottobre
+26 ottobre
+26 ottobre
+
+1997
+1997
+1997
+1997
+1997
+1997
+2005
+2005
+2005
+
+26 ottobre
+
+2005
+
+26 ottobre
+
+2005
+
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+
+26 ottobre
+26 ottobre
+
+2005
+2005
+
+26 ottobre
+26 ottobre
+
+2005
+2005
+
+26 ottobre
+6 marzo
+15 febbraio
+31 marzo
+5 novembre
+21 maggio
+9 aprile
+18 settembre
+23 settembre
+27 settembre
+10 dicembre
+12 maggio
+9 settembre
+7 aprile
+20 luglio
+
+2005
+1996
+1995
+2004
+1997
+2004
+1997
+2002
+2004
+2002
+1999
+1999
+2003
+1993
+1998
+
+26 ottobre
+29 aprile
+29 aprile
+30 aprile
+5 dicembre
+20 giugno
+29 aprile
+18 ottobre
+23 ottobre
+27 ottobre
+9 gennaio
+11 giugno
+9 ottobre
+29 aprile
+19 agosto
+
+2005
+1997
+1997
+2004
+1997
+2004
+1997
+2002
+2004
+2002
+2000
+1999
+2003
+1997
+1998
+
+137
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
 Serbia e Montenegro
 Sierra Leone
 Singapore
@@ -7931,20 +8109,13 @@ Ucraina
 Uganda
 Ungheria
 Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Yemen
+Zambia
+Zimbabwe
 
-15 febbraio
-31 marzo
-5 novembre
-21 maggio
-9 aprile
-18 settembre
-23 settembre
-27 settembre
-10 dicembre
-12 maggio
-9 settembre
-7 aprile
-20 luglio
 20 aprile
 30 settembre
 21 maggio
@@ -7974,22 +8145,19 @@ Uruguay
 30 novembre
 31 ottobre
 6 ottobre
+23 luglio
+16 settembre
+3 dicembre
+2 ottobre
+9 febbraio
+25 aprile
+
+*
+
+138
 
 Entrata in vigore
 
-1995
-2004
-1997
-2004
-1997
-2002
-2004
-2002
-1999
-1999
-2003
-1993
-1998
 2000 A
 2004
 1997
@@ -8019,20 +8187,13 @@ Entrata in vigore
 2001
 1996
 1994
+1996
+2005 A
+1997
+2000
+2001
+1997
 
-29 aprile
-30 aprile
-5 dicembre
-20 giugno
-29 aprile
-18 ottobre
-23 ottobre
-27 ottobre
-9 gennaio
-11 giugno
-9 ottobre
-29 aprile
-19 agosto
 20 maggio
 30 ottobre
 20 giugno
@@ -8062,86 +8223,6 @@ Entrata in vigore
 30 dicembre
 29 aprile
 29 aprile
-
-1997
-2004
-1997
-2004
-1997
-2002
-2004
-2002
-2000
-1999
-2003
-1997
-1998
-2000
-2004
-1997
-1997
-1997
-1997
-1997
-1997
-1997
-1999
-1997
-1997
-1997
-1997
-1997
-1998
-2003
-2003
-1997
-2003
-1997
-1997
-1997
-1997
-2004
-1998
-2001
-1997
-1997
-
-137
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Uzbekistan
-Vanuatu
-Venezuela
-Yemen
-Zambia
-Zimbabwe
-
-23 luglio
-16 settembre
-3 dicembre
-2 ottobre
-9 febbraio
-25 aprile
-
-*
-
-Entrata in vigore
-
-1996
-2005 A
-1997
-2000
-2001
-1997
-
 29 aprile
 16 ottobre
 2 gennaio
@@ -8149,6 +8230,35 @@ Entrata in vigore
 11 marzo
 29 aprile
 
+2000
+2004
+1997
+1997
+1997
+1997
+1997
+1997
+1997
+1999
+1997
+1997
+1997
+1997
+1997
+1998
+2003
+2003
+1997
+2003
+1997
+1997
+1997
+1997
+2004
+1998
+2001
+1997
+1997
 1997
 2005
 1998
@@ -8156,200 +8266,7 @@ Entrata in vigore
 2001
 1997
 
-Riserve e dichiarazioni, vedi qui appresso.
-
-Riserve e dichiarazioni
-Austria
-L’Austria, in quanto Stato membro delle Comunità europee dichiara che per quanto
-la concerne le disposizioni della presente Convenzione saranno applicate secondo le
-regole stabilite dai Trattati istitutivi delle Comunità europee, alla condizione che tali
-regole siano applicabili.
-Belgio
-Stessa dichiarazione dell’Austria.
-Cina
-1. La Cina preconizza da sempre la proibizione totale e la distruzione totale delle
-armi chimiche. Siccome la Convenzione getta le basi giuridiche internazionali per
-l’attuazione di questo obiettivo, la Cina appoggia gli scopi, le finalità e i principi ivi
-enunciati.
-2. La Cina chiede ai Paesi dotati dei più importanti arsenali di armi chimiche di
-ratificare senza indugio la Convenzione onde realizzare rapidamente gli scopi e le
-finalità.
-3. Gli scopi, le finalità e i principi della Convenzione devono essere scrupolosamente rispettati. Le disposizioni relative all’ispezione sospetta non devono essere
-invocati abusivamente e non devono pregiudicare gli interessi della sicurezza nazionale degli Stati senza rapporto con le armi chimiche. La Cina si oppone tassativamente a qualsiasi atto che, abusando delle disposizioni sulla verifica, pregiudicherebbe la sua sovranità e sicurezza.
-4. Ogni Stato che ha abbandonato le armi chimiche sul territorio di una altro Stato
-dovrebbe applicare effettivamente le pertinenti disposizioni della Convenzione,
-distruggere le proprie armi chimiche e vigilare affinché tutte le armi chimiche che ha
-abbandonato sul territorio di un altro Stato siano totalmente distrutte il più presto
-possibile.
-5. La Convenzione dovrebbe svolgere un ruolo utile nella promozione del commercio internazionale, degli scambi scientifici e tecnologici e della cooperazione a fini
-pacifici nel settore dell’industria chimica. Dovrebbe fungere da fondamento giuri-
-
-138
-
-Proibizione dello sviluppo, produzione, immagazzinaggio,
-distruzione ed uso di armi chimiche
-
-0.515.08
-
-dico effettivo della regolamentazione del commercio, della cooperazione e degli
-scambi tra Stati parte nell’ambito dell’industria chimica.
-Cuba
-In conformità del capoverso 1 a) iii) dell’articolo III della Convenzione, il Governo
-della Repubblica di Cuba dichiara che sul proprio territorio esiste un’enclave coloniale – la base navale di Guantanamo – sulla quale lo Stato di Cuba non può esercitare la propria giurisdizione essendo occupata illegalmente dagli Stati Uniti
-d’America in virtù di un trattato fallace e fraudolento.
-Di conseguenza, il Governo della Repubblica di Cuba declina qualsiasi responsabilità in merito a detto territorio per quanto concerne l’applicazione della Convenzione, nella misura in cui ignora se gli Stati Uniti hanno istallato, detengono, immagazzinano o hanno l’intenzione di detenere armi chimiche sul territorio cubano illegalmente occupato.
-Peraltro il Governo della Repubblica di Cuba è certo di aver diritto di esigere che
-ogni gruppo d’ispettori, incaricati dall’organizzazione per la proibizione delle armi
-chimiche di effettuare le operazioni di verifica lungo il perimetro della base navale
-di Guantanamo come stabilito dalla Convenzione, abbia a penetrare in territorio
-nazionale cubano attraverso un punto di entrata da esso scelto.
-In virtù delle disposizioni enunciate all’articolo XI della Convenzione, il Governo
-della Repubblica di Cuba ritiene che l’applicazione unilaterale di qualsiasi restrizione che imporrebbe limiti o solleverebbe ostacoli al commercio o allo sviluppo e
-alla promozione delle conoscenze scientifiche e tecniche nel settore della chimica a
-fini industriali, agricoli, di ricerca, medici, farmaceutici o altri fini pacifici, ad opera
-di uno Stato parte della Convenzione nei confronti di un altro Stato parte, sarebbe
-incompatibile con l’obiettivo e il dettato della Convenzione.
-Il Governo della Repubblica di Cuba designa il Ministero della scienza, della tecnica
-e dell’ambiente come autorità nazionale della Repubblica di Cuba per l’applicazione
-della Convenzione sulla proibizione dello sviluppo, produzione, immagazzinaggio
-ed uso di armi chimiche e sulla loro distruzione, che diverrà l’organismo dell’amministrazione centrale dello Stato incaricato di organizzare, dirigere, controllare e
-supervisionare le attività affinché la Repubblica di Cuba possa onorare gli impegni
-assunti in quanto Stato parte alla Convenzione.
-Germania
-Stessa dichiarazione dell’Austria.
-Grecia
-Stessa dichiarazione dell’Austria.
-Iran
-La Repubblica Islamica d’Iran, basandosi sui principi e sulle dottrine dell’Islam,
-considera disumane le armi chimiche ed è sempre stata all’avanguardia degli sforzi
-
-139
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
-della comunità internazionale per eliminare questo tipo di armi e prevenirne
-l’utilizzazione.
-1. Il 27 luglio 1997, l’Assemblea islamica consultiva (Parlamento) ha approvato il
-progetto di legge presentato dal Governo, relativo all’adesione della Repubblica
-Islamica d’Iran a detta Convenzione e il 30 luglio il Consiglio di tutela ha ritenuto la
-legislazione in questione compatibile con la Costituzione e i principi dell’Islam,
-conformemente alle formalità costituzionali richieste. L’Assemblea islamica consultiva ha deciso quanto segue:
-Il Governo è abilitato con la presente ad aderire, in data adeguata, a detta Convenzione, il cui testo è allegato al presente testo legislativo, e a depositare i pertinenti
-strumenti.
-Il Ministero degli affari esteri deve perseguire, in tutti i negoziati e nell’ambito
-organizzativo previsto dalla Convenzione, l’attuazione completa e non selettiva della
-Convenzione, segnatamente nei campi relativi alle ispezioni e al trasferimento di
-tecnologia e di prodotti chimici a scopi pacifici. Se i criteri surriferiti non sono
-rispettati, saranno prese misure in vista del ritiro della Convenzione, su raccomandazione del Gabinetto e previa approvazione da parte del Consiglio nazionale supremo
-di sicurezza.
-2. La Repubblica Islamica d’Iran attribuisce la più grande importanza
-all’applicazione integrale, incondizionata e non selettiva di tutte le disposizioni della
-Convenzione. Essa si riserva il diritto di denunciare detto strumento nelle circostanze seguenti:
-–
-
-non rispetto del principio della parità di trattamento di tutti gli Stati Parte per
-quanto concerne l’applicazione di tutte le pertinenti disposizioni della Convenzione;
-
-–
-
-divulgazione d’informazioni confidenziali che la concernano, in violazione
-di disposizioni della Convenzione,
-
-–
-
-imposizione di restrizioni incompatibili con gli obblighi scatenti dalla Convenzione.
-
-3. Come è convenuto nell’articolo XI, le forme di applicazione della Convenzione
-selettive e non trasparenti che ostacolano la libertà del commercio internazionale per
-quanto concerne i prodotti chimici e le tecnologie chimiche a scopi pacifici dovrebbero essere eliminate. La Repubblica Islamica d’Iran respinge qualsiasi meccanismo
-di controllo delle esportazioni chimiche non previsto dalla Convenzione.
-4. L’Organizzazione per il divieto delle armi chimiche è la sola autorità internazionale competente per definire in che cosa consiste il rispetto delle disposizioni relative alle armi chimiche da parte degli Stati che hanno aderito alla Convenzione. Qualsiasi accusa mossa da Stati Parte contro altri Stati Parte, in assenza di una determinazione di non rispetto stabilita dall’Organizzazione, nuocerà gravemente alla
-Convenzione e continue asserzioni gratuite possono svuotarla di senso.
-5. Uno degli obiettivi della Convenzione, come prevede il preambolo, è «promuovere il libero scambio dei composti chimici nonché la cooperazione internazionale e lo
-scambio d’informazioni scientifiche e tecniche nel campo delle attività chimiche per
-
-140
-
-Proibizione dello sviluppo, produzione, immagazzinaggio,
-distruzione ed uso di armi chimiche
-
-0.515.08
-
-scopi non proibiti dalla Convenzione, al fine di potenziare lo sviluppo economico e
-tecnologico di tutti gli altri Stati Parti». Questo obiettivo fondamentale deve essere
-rispettato e approvato da tutti gli Stati Parte. Qualsiasi tentativo di minarlo, con
-parole o con atti, sarà considerato dalla Repubblica Islamica d’Iran una grave violazione delle disposizioni della Convenzione.
-6. Conformemente alle disposizioni della Convenzione concernenti il trattamento
-non discriminatorio degli Stati Parte:
-–
-
-materiale d’ispezione dovrebbe essere messo a disposizione di tutti gli Stati
-Parte, su base commerciale, senza condizioni né limitazioni;
-
-–
-
-l’Organizzazione per il divieto delle armi chimiche deve mantenere il suo
-carattere internazionale assicurando un’equa ed equilibrata ripartizione geografica del personale della sua segreteria tecnica, fornendo un’assistenza agli
-Stati Parte e cooperando con essi e assicurando a questi ultimi una rappresentanza equa negli organi sussidiari dell’Organizzazione.
-
-7. L’applicazione della Convenzione dovrebbe contribuire al rafforzamento della
-pace e della sicurezza internazionali senza diminuire né pregiudicare in alcun modo
-la sicurezza nazionale o l’integrità territoriale degli Stati Parte.
-Irlanda
-Stessa dichiarazione dell’Austria.
-Italia
-Stessa dichiarazione dell’Austria.
-Lussemburgo
-Stessa dichiarazione dell’Austria.
-Pakistan
-1. Il Pakistan raccomanda da sempre il divieto completo e la distruzione totale di
-tutte le armi chimiche e degli impianti destinati alla loro fabbricazione. La Convenzione ha gettato le basi giuridiche internazionali per la realizzazione di questo obiettivo. Di conseguenza, il Pakistan sostiene gli scopi e gli obiettivi enunciati nella
-Convenzione.
-2. Gli scopi e gli obiettivi della Convenzione devono essere rispettati scrupolosamente da tutti gli Stati Parti. Quanto convenuto in materia di ispezione basata su
-sospetti non deve essere invocato in modo abusivo né pregiudicare gli interessi dei
-Paesi contraenti nei campi dell’economia e della sicurezza nazionale che non abbiano rapporto con le armi chimiche. Altrimenti, il sostegno generale che la Convenzione ha ottenuto risulterà compromesso.
-3. Le disposizioni della Convenzione in materia di verifica non devono essere
-invocate in modo abusivo per conseguire obiettivi senza rapporto con la Convenzione. Il Pakistan non permetterà mai che la sua sovranità e la sua sicurezza nazionale
-siano minacciate.
-141
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
-4. La Convenzione deve servire realmente a promuovere il commercio, gli scambi
-tecnico-scientifici e la cooperazione nel campo dell’industria chimica a scopi pacifici. Occorre eliminare qualsiasi controllo delle esportazioni incompatibile con siffatto
-obiettivo.
-Portogallo
-Stessa dichiarazione dell’Austria.
-Santa Sede
-(…) Tenuto conto della natura e della particolare situazione dello Stato della Città
-del Vaticano, la Santa Sede tiene a esortare nuovamente la comunità internazionale a
-continuare il compito intrapreso in vista di un disarmo generale e completo, atto a
-promuovere la pace e la cooperazione mondiali.
-La concertazione e il negoziato multilaterali svolgono un ruolo essenziale a tal fine.
-Per il tramite degli strumenti del diritto internazionale, essi facilitano la composizione pacifica delle controversie e la reciproca comprensione. Essi contribuiscono così
-all’affermazione concreta di una cultura di vita e di pace.
-Benché non possieda alcuna specie di armi chimiche, la Santa Sede ratifica solennemente la Convenzione per dare il proprio sostegno morale alle attività svolte in
-questo settore importante delle relazioni internazionali e il cui scopo è di vietare le
-armi particolarmente crudeli e inumane intese a produrre effetti traumatici a lungo
-termine su una popolazione civile inerme.
-Spagna
-Stessa dichiarazione dell’Austria.
-Stati Uniti
-La ratifica della Convenzione e degli allegati alla condizione che per quanto concerne l’Allegato sull’applicazione della Convenzione e la verifica, nessun campione
-prelevato negli Stati Uniti nel quadro della Convenzione sia trasferito a fini di analisi
-in un laboratorio situato fuori dal territorio degli Stati Uniti.
-Sudan
-Dichiarazione interpretativa:
-Anzitutto, l’applicazione unilaterale della Convenzione da parte di uno Stato che vi
-ha aderito è contraria agli obiettivi e agli scopi della stessa.
-In secondo luogo, la Convenzione deve essere applicata integralmente e senza
-discriminazione, segnatamente per quanto concerne le ispezioni e il trasferimento di
-tecnologia che persegua scopi pacifici.
-In terzo luogo, non devono essere imposte restrizioni incompatibili con gli obblighi
-assunti in virtù della Convenzione.
-
-142
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
