@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/335_335_335"
 title: "Convention du 13 janvier 1993 sur l'interdiction de la mise au point, de la fabrication, du stockage et de l'emploi des armes chimiques et sur leur destruction (Convention sur les armes chimiques, CAC) (avec annexes)"
 short: "CAC"
 lang: "fr"
-version: "2005-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20050928/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20050928-fr-pdf-a.pdf"
+version: "2006-01-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20060105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20060105-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 7 octobre 19941
 Instrument de ratification déposé par la Suisse le 10 mars 1995
 Entrée en vigueur pour la Suisse le 29 avril 1997
 
-(Etat le 15 novembre 2005)
+(Etat le 7 mars 2006)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -6995,7 +6995,7 @@ arrêtées par la Conférence à sa première session.
 
 Convention sur les armes chimiques
 
-Champ d’application le 28 septembre 2005
+Champ d’application le 5 janvier 20069
 Etats parties
 
 Ratification
@@ -7008,7 +7008,7 @@ Allemagne*
 Andorre
 Antigua-et-Barbuda
 Arabie Saoudite
-Argentine
+Argentine*
 Arménie
 Australie
 Autriche*
@@ -7036,14 +7036,11 @@ Chili
 Chine*
 Chypre
 Colombie
+Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
-Cuba*
-Danemark
-Dominique
-El Salvador
 
 13 septembre
 11 mai
@@ -7080,14 +7077,13 @@ El Salvador
 25 avril
 28 août
 5 avril
+12 octobre
 28 avril
 31 mai
 18 décembre
 23 mai
-29 avril
-13 juillet
-12 février
-30 octobre
+
+9
 
 Entrée en vigueur
 
@@ -7126,13 +7122,10 @@ Entrée en vigueur
 1997
 1998
 2000
+2005
 1997
 1996
 1995
-1995
-1997
-1995
-2001
 1995
 
 29 avril
@@ -7170,13 +7163,10 @@ Entrée en vigueur
 29 avril
 27 septembre
 5 mai
+11 novembre
 29 avril
 29 avril
 29 avril
-29 avril
-29 mai
-29 avril
-14 mars
 29 avril
 
 1997
@@ -7214,14 +7204,15 @@ Entrée en vigueur
 1997
 1998
 2000
+2005
 1997
 1997
 1997
 1997
-1997
-1997
-2001
-1997
+
+Une version du champ d’application mise à jour est publiée sur le site web
+du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 133
 
 0.515.08
@@ -7233,6 +7224,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Cuba*
+Danemark
+Dominique
+El Salvador
 Emirats arabes unis
 Equateur
 Erythrée
@@ -7274,11 +7269,11 @@ Laos
 Lesotho
 Lettonie
 Libye
-Liechtenstein
-Lituanie
-Luxembourg*
-Macédoine
 
+29 avril
+13 juillet
+12 février
+30 octobre
 28 novembre
 6 septembre
 14 février
@@ -7320,15 +7315,15 @@ Macédoine
 7 décembre
 23 juillet
 6 janvier
-24 novembre
-15 avril
-15 avril
-20 juin
 
 134
 
 Entrée en vigueur
 
+1997
+1995
+2001
+1995
 2000
 1995
 2000 A
@@ -7370,11 +7365,11 @@ Entrée en vigueur
 1994
 1996
 2004 A
-1999
-1998
-1997
-1997 A
 
+29 mai
+29 avril
+14 mars
+29 avril
 28 décembre
 29 avril
 15 mars
@@ -7416,11 +7411,11 @@ Entrée en vigueur
 29 avril
 29 avril
 5 février
-24 décembre
-15 mai
-29 avril
-20 juillet
 
+1997
+1997
+2001
+1997
 2000
 1997
 2000
@@ -7462,10 +7457,6 @@ Entrée en vigueur
 1997
 1997
 2004
-1999
-1998
-1997
-1997
 
 0.515.08
 
@@ -7476,6 +7467,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Liechtenstein
+Lituanie
+Luxembourg*
+Macédoine
 Madagascar
 Malaisie
 Malawi
@@ -7517,11 +7512,11 @@ Philippines
 Pologne
 Portugal*
 Qatar
-République tchèque
-Roumanie
-Royaume-Uni
-Russie
 
+24 novembre
+15 avril
+15 avril
+20 juin
 20 octobre
 20 avril
 11 juin
@@ -7563,13 +7558,13 @@ Russie
 23 août
 10 septembre
 3 septembre
-6 mars
-15 février
-13 mai
-5 novembre
 
 Entrée en vigueur
 
+1999
+1998
+1997
+1997 A
 2004
 2000
 1998
@@ -7611,11 +7606,11 @@ Entrée en vigueur
 1995
 1996
 1997
-1996
-1995
-1996
-1997
 
+24 décembre
+15 mai
+29 avril
+20 juillet
 19 novembre
 20 mai
 11 juillet
@@ -7657,11 +7652,11 @@ Entrée en vigueur
 29 avril
 29 avril
 3 octobre
-29 avril
-29 avril
-29 avril
-5 décembre
 
+1999
+1998
+1997
+1997
 2004
 2000
 1998
@@ -7703,10 +7698,6 @@ Entrée en vigueur
 1997
 1997
 1997
-1997
-1997
-1997
-1997
 135
 
 0.515.08
@@ -7718,6 +7709,31 @@ Etats parties
 Ratification
 Adhésion (A)
 
+République tchèque
+Roumanie
+Royaume-Uni
+Akrotiri et Dhekelia
+Anguilla
+Bermudes
+Géorgie du Sud et Iles
+Sandwich du Sud
+Guernesey
+Iles Cayman
+Iles Falkland
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+Iles Turques et Caïques
+Iles Vierges britanniques
+Jersey
+Montserrat
+Sainte-Hélène et
+dépendances (Ascension
+et Tristan da Cunha)
+Territoire antarctique
+britannique
+Territoire britannique de
+l’Océan Indien
+Russie
 Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
@@ -7737,6 +7753,200 @@ Slovénie
 Soudan*
 Sri Lanka
 Suède
+
+6 mars
+15 février
+13 mai
+26 octobre
+26 octobre
+26 octobre
+
+1996
+1995
+1996
+2005
+2005
+2005
+
+29 avril
+29 avril
+29 avril
+26 octobre
+26 octobre
+26 octobre
+
+1997
+1997
+1997
+2005
+2005
+2005
+
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+
+2005
+2005
+2005
+2005
+
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+
+2005
+2005
+2005
+2005
+
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+
+2005
+2005
+2005
+2005
+2005
+
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+
+2005
+2005
+2005
+2005
+2005
+
+26 octobre
+
+2005
+
+26 octobre
+
+2005
+
+26 octobre
+
+2005
+
+26 octobre
+
+2005
+
+26 octobre
+5 novembre
+31 mars
+9 avril
+21 mai
+10 décembre
+12 mai
+
+2005
+1997
+2004
+1997
+2004
+1999
+1999
+
+26 octobre
+5 décembre
+30 avril
+29 avril
+20 juin
+9 janvier
+11 juin
+
+2005
+1997
+2004
+1997
+2004
+2000
+1999
+
+18 septembre
+23 septembre
+27 septembre
+9 septembre
+20 juillet
+20 avril
+7 avril
+30 septembre
+21 mai
+27 octobre
+11 juin
+24 mai
+19 août
+17 juin
+
+2002
+2004
+2002
+2003
+1998
+2000 A
+1993
+2004
+1997
+1995
+1997
+1999 A
+1994
+1993
+
+18 octobre
+23 octobre
+27 octobre
+9 octobre
+19 août
+20 mai
+29 avril
+30 octobre
+20 juin
+29 avril
+11 juillet
+23 juin
+29 avril
+29 avril
+
+2002
+2004
+2002
+2003
+1998
+2000
+1997
+2004
+1997
+1997
+1997
+1999
+1997
+1997
+
+136
+
+Entrée en vigueur
+
+0.515.08
+
+Convention sur les armes chimiques
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
 Suisse
 Suriname
 Swaziland
@@ -7760,44 +7970,6 @@ Yémen
 Zambie
 Zimbabwe
 
-31 mars
-9 avril
-21 mai
-10 décembre
-12 mai
-
-2004
-1997
-2004
-1999
-1999
-
-30 avril
-29 avril
-20 juin
-9 janvier
-11 juin
-
-2004
-1997
-2004
-2000
-1999
-
-18 septembre
-23 septembre
-27 septembre
-9 septembre
-20 juillet
-20 avril
-7 avril
-30 septembre
-21 mai
-27 octobre
-11 juin
-24 mai
-19 août
-17 juin
 10 mars
 28 avril
 20 novembre
@@ -7821,20 +7993,10 @@ Zimbabwe
 9 février
 25 avril
 
-2002
-2004
-2002
-2003
-1998
-2000 A
-1993
-2004
-1997
-1995
-1997
-1999 A
-1994
-1993
+*
+
+Entrée en vigueur
+
 1995
 1997
 1996
@@ -7858,20 +8020,6 @@ Zimbabwe
 2001
 1997
 
-18 octobre
-23 octobre
-27 octobre
-9 octobre
-19 août
-20 mai
-29 avril
-30 octobre
-20 juin
-29 avril
-11 juillet
-23 juin
-29 avril
-29 avril
 29 avril
 29 avril
 29 avril
@@ -7895,20 +8043,6 @@ Zimbabwe
 11 mars
 29 avril
 
-2002
-2004
-2002
-2003
-1998
-2000
-1997
-2004
-1997
-1997
-1997
-1999
-1997
-1997
 1997
 1997
 1997
@@ -7932,226 +8066,16 @@ Zimbabwe
 2001
 1997
 
-*
-
-136
-
-Réserves et déclarations, voir ci-après.
-
-Entrée en vigueur
-
-Convention sur les armes chimiques
-
-0.515.08
-
 Réserves et déclarations
-Allemagne
-En tant qu’Etat membre des Communautés européennes, l’Allemagne déclare que
-les dispositions de la présente Convention seront exécutées, en ce qui la concerne,
-selon ses obligations découlant des règles des Traités instituant les Communautés
-européennes dans la mesure où de telles règles sont d’application.
-Autriche
-Même déclaration que l’Allemagne.
-Belgique
-Même déclaration que l’Allemagne.
-Chine
-1. La Chine préconise depuis toujours l’interdiction complète et la destruction totale
-des armes chimiques. La Convention ayant posé les fondements juridiques internationaux pour la réalisation de cet objectif, la Chine soutient les buts, objectifs et
-principes énoncés dans la Convention.
-2. La Chine demande aux pays dotés des plus gros arsenaux d’armes chimiques de
-ratifier la Convention sans délai en vue de la réalisation rapide de ses buts et objectifs.
-3. Les buts, objectifs et principes de la Convention doivent être scrupuleusement
-respectés. Les dispositions relatives à l’inspection par défi ne doivent pas être invoquées de façon abusive et ne doivent pas porter atteinte aux intérêts de sécurité
-nationale des Etats parties sans rapport avec les armes chimiques. La Chine s’oppose
-vigoureusement à tout acte qui, par l’abus des dispositions relatives à la vérification,
-compromettrait sa souveraineté et sa sécurité.
-4. Tout Etat qui a abandonné des armes chimiques sur le territoire d’un autre Etat
-devrait appliquer effectivement les dispositions pertinentes de la Convention, s’acquitter de ses obligations de détruire ses armes chimiques et veiller à ce que toutes
-les armes chimiques qu’il a abandonnées sur le territoire d’un autre Etat soient complètement détruites le plus tôt possible.
-5. La Convention devrait jouer un rôle utile dans la promotion du commerce international, des échanges scientifiques et technologiques et de la coopération à des fins
-pacifiques dans le domaine de l’industrie chimique. Elle devrait devenir le fondement juridique effectif de la réglementation du commerce, de la coopération et des
-échanges entre les Etats parties dans le domaine de l’industrie chimique.
-Cuba
-Le Gouvernement de la République de Cuba déclare, conformément à l’al. 1) a) iii)
-de l’art. III de la Convention, qu’il existe une enclave coloniale sur son territoire – la
-base navale de Guantánamo – portion du territoire national cubain sur laquelle l’Etat
-cubain ne peut exercer sa juridiction, étant donné que les Etats-Unis d’Amérique
-l’occupent illégalement en vertu d’un traité fallacieux et frauduleux.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+
 137
 
 0.515.08
 
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
-En conséquence, le Gouvernement de la République de Cuba décline toute responsabilité au sujet de ce territoire en ce qui concerne l’application de la Convention,
-dans la mesure où il ignore si les Etats-Unis ont installé, détiennent, stockent ou ont
-l’intention de détenir des armes chimiques sur le territoire cubain illégalement
-occupé.
-Par ailleurs, le Gouvernement de la République de Cuba estime avoir le droit
-d’exiger que toute équipe d’inspection chargée par l’organisation pour l’interdiction
-des armes chimiques de procéder sur le périmètre de la base navale de Guantánamo
-aux opérations de vérification prévues par la Convention, pénètre en territoire national cubain par un point d’entrée choisi par lui.
-Le Gouvernement de la République de Cuba considère qu’en vertu des dispositions
-énoncées à l’art. XI de la Convention, l’application unilatérale, par un Etat partie à la
-Convention à l’encontre d’un autre Etat partie, de toute restriction qui imposerait des
-limites ou ferait obstacle au commerce ou au développement et à la promotion des
-connaissances scientifiques et techniques dans le domaine de la chimie à des fins
-industrielles, agricoles, de recherche, médicales, pharmaceutiques ou d’autres fins
-pacifiques, serait incompatible avec l’objet et les buts de la Convention.
-Le Gouvernement de la République de Cuba désigne le Ministère de la science, de la
-technique et de l’environnement comme autorité nationale de la République de Cuba
-pour l’application de la Convention sur l’interdiction de la mise au point, de la
-fabrication, du stockage et de l’emploi des armes chimiques et sur leur destruction,
-qui sera l’organisme de l’administration centrale de l’Etat chargé d’organiser, de
-diriger, de contrôler et de superviser les activités visant à préparer la République de
-Cuba à honorer les engagements contractés en tant qu’Etat partie à la Convention.
-Espagne
-Même déclaration que l’Allemagne.
-Etats-Unis
-La ratification de la Convention et de ses annexes est sous condition qu’en ce qui
-concerne l’Annexe sur l’application de la Convention et la vérification, aucun échantillon prélevé aux Etats-Unis dans le cadre de la Convention ne soit transféré à des
-fins d’analyse dans un laboratoire situé hors du territoire des Etats-Unis.
-Grèce
-Même déclaration que l’Allemagne.
-Iran
-La République islamique d’Iran, se fondant sur les principes et doctrines de l’islam,
-considère les armes chimiques comme inhumaines et a toujours été à l’avant-garde
-des efforts déployés par la communauté internationale pour éliminer ce type d’armes
-et en prévenir l’utilisation.
-1. L’Assemblée islamique consultative (Parlement) a approuvé le projet de loi présenté par le Gouvernement relatif à l’adhésion de la République islamique d’Iran à
-ladite convention, le 27 juillet 1997, et le Conseil de tutelle a jugé la législation
 138
-
-Convention sur les armes chimiques
-
-0.515.08
-
-compatible avec la Constitution et les principes de l’islam le 30 juillet, conformément aux formalités constitutionnelles requises. L’Assemblée islamique consultative
-a décidé ce qui suit:
-Le Gouvernement est habilité par la présente, à adhérer, à une date appropriée, à
-ladite convention – et dont le texte est annexé au présent texte législatif, et à déposer
-les instruments pertinents.
-Le Ministère des affaires étrangères doit viser, dans toutes les négociations et dans le
-cadre de l’organisation de la convention, la mise en oeuvre complète et non sélective
-de la convention, notamment dans les domaines relatifs aux inspections et au transfert de technologie et de produits chimiques à des fins pacifiques. Si les critères
-susmentionnés ne sont pas respectés, sur recommandation du Cabinet et approbation
-du Conseil national suprême de sécurité, des mesures seront prises en vue d’un retrait de la convention.
-2. La République islamique d’Iran attache la plus haute importance à l’application
-intégrale, inconditionnelle et non sélective de toutes les dispositions de la convention. Elle se réserve le droit de se retirer de la convention dans les circonstances suivantes:
-–
-
-non-respect du principe de l’égalité de traitement de tous les Etats parties en
-ce qui concerne l’application de toutes les dispositions pertinentes de la
-convention;
-
-–
-
-divulgation d’informations confidentielles la concernant, en contravention
-des dispositions de la convention;
-
-–
-
-imposition de restrictions incompatibles avec les obligations découlant de la
-convention.
-
-3. Comme il est stipulé à l’art. XI, les régimes sélectifs et non transparents entravant
-la liberté du commerce international en ce qui concerne les produits chimiques et
-technologies chimiques à des fins pacifiques devraient être éliminés. La République
-islamique d’Iran rejette tout mécanisme de contrôle des exportations chimiques non
-prévu par la convention.
-4. L’Organisation pour l’interdiction des armes chimiques est la seule instance
-internationale habilitée à déterminer le respect par les Etats parties des dispositions
-relatives aux armes chimiques. Toutes accusations portées par des Etats parties contre d’autres Etats parties, en l’absence d’une détermination de non-respect par
-l’Organisation, portera gravement atteinte à la convention et la réitération de telles
-allégations peut la vider de tout son sens.
-5. L’un des objectifs de la convention, tel que stipulé au préambule, est de «faciliter
-la liberté du commerce des produits chimiques, ainsi que la coopération entre pays et
-l’échange international d’informations scientifiques et techniques dans le domaine
-des activités chimiques à des fins non interdites par la convention, dans le but de
-renforcer le développement économique et technologique de tous les Etats parties».
-Cet objectif fondamental doit être respecté et approuvé par tous les Etats parties à la
-convention. Toute tentative visant à saper, soit en paroles soit par des actes, cet
-objectif primordial sera considérée par la République islamique d’Iran comme une
-grave violation des dispositions de la convention.
-139
-
-0.515.08
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
-6. Conformément aux dispositions de la convention concernant le traitement non
-discriminatoire des Etats parties:
-–
-
-du matériel d’inspection devrait être mise à la dispositions de tous les Etats
-parties, sur une base commerciale, sans conditions ni limitations;
-
-–
-
-l’Organisation pour l’interdiction des armes chimiques doit maintenir son
-caractère international en assurant une répartition géographique équitable et
-équilibrée du personnel de son secrétariat technique, en fournissant une assistance au Etats parties et en coopération avec eux et en assurant une représentation équitable des Etats parties dans les organes subsidiaires de
-l’Organisation.
-
-7. L’application de la convention devrait contribuer au renforcement de la paix et de
-la sécurité internationales sans diminuer ni affecter en aucune manière la sécurité
-nationale ou l’intégrité territoriale des Etats parties.
-Irlande
-Même déclaration que l’Allemagne.
-Italie
-Même déclaration que l’Allemagne.
-Luxembourg
-Même déclaration que l’Allemagne.
-Pakistan
-1. Le Pakistan préconise depuis toujours l’interdiction complète et la destruction
-totale de toutes les armes chimiques et des installations destinées à leur fabrication.
-La convention a jeté les fondements juridiques internationaux pour la réalisation de
-cet objectif. Par conséquent, le Pakistan soutient les buts et objectifs énoncés dans la
-convention.
-2. Les buts et objectifs de la convention doivent être respectés scrupuleusement par
-tous les Etats. Les stipulations relatives à l’inspection par défi ne doivent pas être
-invoquées de façon abusive, ni porter atteinte aux intérêts des pays contractants dans
-les domaines de l’économie et de la sécurité nationale qui n’ont pas rapport avec les
-armes chimiques. Autrement, l’appui général acquis à la convention s’en trouvera
-compromis.
-3. Les dispositions de vérification de la convention ne doivent pas être invoquées de
-façon abusive pour atteindre des objectifs sans rapport avec la convention. Le Pakistan ne permettra jamais que sa souveraineté et sa sécurité nationale soient menacées.
-4. La convention doit servir réellement à promouvoir le commerce, les échanges
-technico-scientifiques et la coopération dans le domaine de l’industrie chimique à
-des fins pacifiques. Il faut lever tout contrôle d’exportation incompatible avec cet
-objectif.
-
-140
-
-Convention sur les armes chimiques
-
-0.515.08
-
-Portugal
-Même déclaration que l’Allemagne.
-Saint-Siège
-(...) Le Saint-Siège, compte tenu de sa nature propre et de la situation particulière de
-l’Etat de la Cité du Vatican, tient à inciter de nouveau la communauté internationale
-à poursuivre la tâche qu’elle a entreprise en vue d’un désarmement général et complet, susceptible de promouvoir la paix et la coopération mondiales.
-La concertation et la négociation multilatérale jouent un rôle essentiel à cet égard.
-Par le biais des instruments du droit international, elles facilitent le règlement pacifique des différends et la compréhension mutuelle. Elles contribuent ainsi à
-l’affirmation concrète d’une culture de vie et de paix.
-Bien qu’il ne possède d’armes chimiques d’aucune sorte, le Saint-Siège ratifie
-solennellement la convention pour prêter son appui moral aux activités menées dans
-ce secteur important des relations internationales et dont le but est d’interdire les
-armes particulièrement cruelles et inhumaines visant à produire des effets traumatiques à long terme sur une population civile sans défense.
-Soudan
-Déclaration interprétative:
-Premièrement, l’application unilatérale par un Etat partie à la convention est contraire aux objectifs et aux buts de la convention.
-Deuxièmement, la convention doit être appliquée intégralement et sans discrimination, notamment en ce qui concerne les inspections et le transfert de technologie
-poursuivant des buts pacifiques.
-Troisièmement, il ne doit pas être imposé de restrictions incompatibles avec les
-obligations assumées en vertu de la convention.
-
-141
-
-0.515.08
-
-142
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
