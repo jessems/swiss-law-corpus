@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.120"
 title: "Verordnung zur Solarstrombörse"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/14253/de"
+version: "2006-01-08"
+source: "https://www.lexfind.ch/tolv/14254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3430"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Die Leistung der so in die Börse integrierten Anlagen ist nicht Bestandteil des
 SG 772.100.
 
 1
-1. 1. 2000 54
+1. 5. 2006 73
 
 772.120
 
@@ -62,6 +62,10 @@ Energie- und Wasserversorgung
 § 6. Anlagen ausserhalb des Kantons können in die Börse integriert
 werden, sofern sich eine längerfristige Unterversorgung mit Solarstrom aus kantonalen Neuanlagen abzeichnet und der durchschnittliche Ertrag um mindestens 20% höher liegt als bei einer vergleichbaren
 Anlage im Kantonsgebiet.
+2
+Im Rahmen des vom Regierungsrat bewilligten jährlichen Ausbaukontingentes können maximal 10% des Ausbaukontingentes für den
+Bau von Solaranlagen als Entwicklungsprojekte in Entwicklungsländern realisiert werden. Die Kosten für die Realisierung dieser Projekte
+gehen zulasten der IWB-Jahresrechnung.2)
 b) Solarstromvermarktung
 § 7. Die IWB vermarkten den im Rahmen der kostendeckenden Vergütung eingekauften Solarstrom an interessierte Kundinnen und Kunden.
 2
@@ -75,7 +79,6 @@ Die Abgeltung der Kosten der IWB darf die durchschnittliche
 Bruttomarge (Rp. pro kWh) der eigenen Stromverkäufe nicht übersteigen.
 § 8. Die IWB können eine private Trägerschaft mit dem Einkauf und
 der Vermarktung des Solarstromes beauftragen.
-
 c) Berichterstattung
 § 9. Die Börse untersteht der Aufsicht des Baudepartementes.
 Das Baudepartement berichtet im Rahmen der Energiestatistik jährlich über den an die Solarstrombörse gelieferten und verkauften Solarstrom und über die geographische Verteilung der Produktionsanlagen.
@@ -85,21 +88,23 @@ fest, bis zu welchem Jahreskontingent die kostendeckende Vergütung
 gewährt wird.
 2
 
+2)
+
+2
+
+§ 6 Abs. 2 beigefügt durch RRB vom 3. 1. 2006 (wirksam seit 8. 1. 2006).
+
+Solarstrombörse: V
+
+772.120
+
 ii. kostendeckende vergütung
 a) Grundsätze
 § 10. Die kostendeckende Vergütung für Solarstrom ermittelt sich
 aufgrund einer Vollkostenrechnung und dem neusten Stand der Technik. Dabei sind alle Kosten für den Bau und den Betrieb, insbesondere
 marktübliche Kosten für Kapital, Wartung und Versicherung für einen
 Zeitraum von 20 Jahren zu berücksichtigen.
-
 2
-
-Solarstrombörse: V
-
-772.120
-
-2
-
 Das Baudepartement legt aufgrund einer Musterrechnung die preisliche Obergrenze für die kostendeckende Vergütung fest. Alle zwei
 Jahre wird diese Musterrechnung auf Empfehlung der Fachkommission (§ 30 EnG) auf Grundlage einer fachgerechten Marktbeobachtung
 der kostenmässigen und technologischen Entwicklung angepasst. Die
@@ -114,7 +119,6 @@ der Investition von Solaranlagen führen zu einer entsprechenden Reduktion der E
 3
 Das Baudepartement kann ausnahmsweise in begründeten Einzelfällen für besonders innovative Anlagen (z. B. gebäude- oder fassadenintegrierte Anlagen) eine Vergütung festsetzen, welche die in § 10
 Abs. 2 festgelegte Höhe übersteigt.
-
 b) Ausschreibung und Vertragswesen
 § 12. Aufgrund der Ausschreibung bei neuen Grossanlagen und aufgrund der eingereichten Anmeldung für neue Kleinanlagen verpflichten sich die IWB mit einer Absichtserklärung zu einem Vertragsabschluss für eine Laufzeit von 20 Jahren. Die Verpflichtung zum
 Abschluss des Vertrages besteht während zwei Jahren ab Abgabe der
@@ -130,6 +134,5 @@ die Vorschriften des Submissionsrechts anwendbar.
 Die Ergebnisse der Ausschreibung für Grossanlagen, die Einspeisekonditionen für Kleinanlagen und ein Muster des Einspeisevertrages
 werden im Kantonsblatt publiziert.
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2000 wirksam.
-
 3
-1. 1. 2000 54
+1. 5. 2006 73
