@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Convenzione del 18 ottobre 1907 per la risoluzione pacifica dei conflitti internazionali (con Atto finale)"
 lang: "it"
-version: "2003-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20031204/it/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20031204-it-pdf-a.pdf"
+version: "2006-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20060109/it/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20060109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 4 aprile 19102
 Istrumento di ratificazione depositato dalla Svizzera il 12 maggio 1910
 Entrata in vigore per la Svizzera l’11 luglio 1910
 
-(Stato 13 aprile 2004)
+(Stato 28 febbraio 2006)
 
 Sua Maestà l’Imperatore di Germania, Re di Prussia; il Presidente degli Stati Uniti
 d’America; il Presidente della Repubblica Argentina; Sua Maestà l’Imperatore
@@ -72,8 +72,7 @@ arbitrale;
 stimando con l’Augusto Iniziatore della Conferenza internazionale per la Pace, che è
 necessario di consacrare in un accordo internazionale i principi di equità e di diritto
 sui quali riposano la sicurezza degli Stati e il benessere dei popoli;
-desiderosi con tale intento di meglio assicurare il funzionamento pratico delle
-Commissioni d’inchiesta e dei tribunali arbitrali e di facilitare il ricorso alla giustizia
+desiderosi con tale intento di meglio assicurare il funzionamento pratico delle Commissioni d’inchiesta e dei tribunali arbitrali e di facilitare il ricorso alla giustizia
 arbitrale quando si tratti di controversie che per loro natura consentano una procedura sommaria;
 hanno giudicato necessario di rivedere in certi punti e di completare l’opera della
 Prima Conferenza della Pace per la risoluzione pacifica dei conflitti internazionali;
@@ -148,8 +147,7 @@ Commissioni internazionali d’inchiesta
 Art. 9
 Nei litigi d’ordine internazionale che non toccano né l’onore né interessi essenziali e
 che derivano da una differenza d’apprezzamento sopra punti di fatto, le Potenze
-contraenti giudicano utile e desiderabile che le Parti che non avessero potuto mettersi d’accordo per le vie diplomatiche, istituiscano, per quanto le circostanze lo
-permettano, una Commissione internazionale d’inchiesta incaricata di facilitare la
+contraenti giudicano utile e desiderabile che le Parti che non avessero potuto mettersi d’accordo per le vie diplomatiche, istituiscano, per quanto le circostanze lo permettano, una Commissione internazionale d’inchiesta incaricata di facilitare la
 soluzione di tali litigi chiarendo, con un esame imparziale e coscienzioso, le questioni di fatto.
 Art. 10
 Le Commissioni internazionali d’inchiesta sono costituite mediante Convenzione
@@ -183,8 +181,7 @@ Convenzione dell’Aja del 1907
 
 Art. 14
 Le Parti hanno il diritto di nominare presso la Commissione d’inchiesta degli agenti
-speciali coll’incarico di rappresentarle e di servire da mediatori fra Esse e la
-Commissione.
+speciali coll’incarico di rappresentarle e di servire da mediatori fra Esse e la Commissione.
 Esse sono altresì autorizzate ad affidare l’incarico di esporre e di sostenere i loro
 interessi dinanzi la commissione, a procuratori o ad avvocati da esse a tale scopo
 nominati.
@@ -203,8 +200,7 @@ Per facilitare l’istituzione e il funzionamento delle Commissioni d’inchiest
 Potenze contraenti raccomandano le seguenti regole che saranno applicabili alla
 procedura d’inchiesta, in quanto le Parti non adottino altre regole.
 Art. 18
-La Commissione regolerà le particolarità della procedura non previste nella convenzione speciale d’inchiesta o nella presente Convenzione, e procederà a tutte le
-formalità richieste per l’esecuzione delle prove.
+La Commissione regolerà le particolarità della procedura non previste nella convenzione speciale d’inchiesta o nella presente Convenzione, e procederà a tutte le formalità richieste per l’esecuzione delle prove.
 Art. 19
 L’inchiesta ha luogo in contraddittorio.
 Alle date previste, ciascuna Parte comunica alla Commissione e all’altra Parte
@@ -310,8 +306,7 @@ Il rapporto della Commissione, limitato all’accertamento dei fatti, non ha pun
 carattere di una sentenza arbitrale. Esso lascia alle Parti intera libertà per il seguito
 da dare a questo accertamento.
 Art. 36
-Ciascuna Parte sostiene le proprie spese ed una parte uguale delle spese della
-Commissione.
+Ciascuna Parte sostiene le proprie spese ed una parte uguale delle spese della Commissione.
 
 Titolo IV
 Dell’arbitrato internazionale
@@ -502,9 +497,8 @@ Tribunale arbitrale il potere di decidere tale questione pregiudiziale;
 quale sia stata accettata l’offerta d’arbitrato. Tale disposizione non è applicabile se l’accettazione è stata subordinata alla condizione che il compromesso sia stabilito secondo un altro modo.
 
 Art. 54
-Nei casi previsti all’articolo precedente, il compromesso sarà stabilito da una
-Commissione composta di cinque membri designati nel modo previsto all’articolo
-45 capoversi 3 a 6.
+Nei casi previsti all’articolo precedente, il compromesso sarà stabilito da una Commissione composta di cinque membri designati nel modo previsto all’articolo 45
+capoversi 3 a 6.
 Il quinto membro è di diritto Presidente della Commissione.
 Art. 55
 Le funzioni arbitrali possono essere conferite ad un arbitro unico o a più arbitri
@@ -575,8 +569,7 @@ Art. 65
 Salvo circostanze speciali, il Tribunale non si riunirà se non dopo chiusa l’istruzione.
 Art. 66
 I dibattimenti sono diretti dal Presidente.
-Essi non sono pubblici che in virtù di una risoluzione del Tribunale, presa col
-concorso delle Parti.
+Essi non sono pubblici che in virtù di una risoluzione del Tribunale, presa col concorso delle Parti.
 Essi sono consegnati in processi verbali redatti da segretari nominati dal Presidente.
 Questi processi verbali sono firmati dal Presidente e da uno dei segretari; essi soli
 hanno carattere autentico.
@@ -664,8 +657,6 @@ La procedura di revisione non può essere aperta che con decisione del Tribunale
 accerti espressamente l’esistenza del fatto nuovo, gli riconosca i caratteri previsti dal
 paragrafo precedente e dichiari per questo titolo ricevibile la domanda.
 Il compromesso stabilisce il termine entro il quale la domanda di revisione dev’essere proposta.
-Art. 84
-La sentenza arbitrale non è obbligatoria che per le Parti in lite.
 
 17
 
@@ -673,6 +664,8 @@ La sentenza arbitrale non è obbligatoria che per le Parti in lite.
 
 Componimento dei conflitti internazionale
 
+Art. 84
+La sentenza arbitrale non è obbligatoria che per le Parti in lite.
 Quando si tratti dell’interpretazione d’una convenzione, alla quale hanno partecipato
 altre Potenze oltre le Parti in lite, queste avvertono in tempo utile tutte le Potenze
 firmatarie. Ciascuna di queste Potenze ha il diritto d’intervenire al processo.
@@ -700,9 +693,6 @@ termine entro cui le due Parti dovranno sottoporgli i memoriali rispettivi.
 Art. 89
 Ciascuna Parte è rappresentata dinanzi al Tribunale da un agente che serve
 d’intermediario fra il Tribunale e il Governo che l’ha designato.
-Art. 90
-La procedura ha luogo esclusivamente per iscritto. Ciascuna Parte ha però il diritto
-di domandare la comparsa di testimoni e di periti. Il Tribunale ha, dal canto suo, la
 
 18
 
@@ -710,6 +700,9 @@ Convenzione dell’Aja del 1907
 
 0.193.212
 
+Art. 90
+La procedura ha luogo esclusivamente per iscritto. Ciascuna Parte ha però il diritto
+di domandare la comparsa di testimoni e di periti. Il Tribunale ha, dal canto suo, la
 facoltà di domandare spiegazioni orali agli agenti delle due Parti, come pure ai periti
 e testimoni di cui giudica utile la comparsa.
 
@@ -740,8 +733,6 @@ Pace, potranno accedere alla presente Convenzione.
 La Potenza che desidera accedere notifica per iscritto5 la sua intenzione al Governo
 dei Paesi Bassi, inviandogli l’atto d’adesione che sarà depositato nell’archivio del
 detto Governo.
-Quest’ultimo manderà subito a tutte le altre Potenze, invitate alla Seconda Conferenza per la Pace, copia conforme della notificazione e dell’atto d’adesione, indicando il
-giorno in cui ha ricevuto la notificazione.
 
 4
 5
@@ -755,6 +746,8 @@ Rettificazione della traduzione italiana pubblicata nella RU.
 
 Componimento dei conflitti internazionale
 
+Quest’ultimo manderà subito a tutte le altre Potenze, invitate alla Seconda Conferenza per la Pace, copia conforme della notificazione e dell’atto d’adesione, indicando il
+giorno in cui ha ricevuto la notificazione.
 Art. 94
 Le condizioni alle quali le Potenze, che non sono state rappresentate alla Seconda
 Conferenza per la Pace, potranno accedere alla presente Convenzione, formeranno
@@ -775,19 +768,26 @@ in cui saranno state ricevute le notificazioni d’adesione (articolo 93 capover
 di denunzia (articolo 96 capoverso 1).
 Ciascuna Potenza contraente è ammessa ad esaminare tale registro e a domandarne
 degli estratti certificati conformi.
+
+20
+
+Convenzione dell’Aja del 1907
+
+0.193.212
+
 In fede di che, i Plenipotenziari hanno munito la presente Convenzione delle loro
 firme.
 Fatto all’Aja, il diciotto ottobre millenovecentosette, in un solo esemplare che resterà depositato nell’archivio del Governo dei Paesi Bassi e di cui copie certificate
 conformi saranno rimesse nelle vie diplomatiche alle Potenze contraenti.
 (Seguono le firme)
 
-20
+21
 
 0.193.212
 
-Convenzione dell’Aja del 1907
+Componimento dei conflitti internazionale
 
-Campo d’applicazione della convenzione il 4 dicembre 2003
+Campo d’applicazione il 9 gennaio 20066
 Stati partecipanti
 
 Ratifica
@@ -832,10 +832,6 @@ Haiti
 Honduras
 Iraq*
 Irlanda*
-Islanda
-Israele
-Kuwait
-Laos
 
 21 novembre
 23 dicembre
@@ -874,10 +870,10 @@ Laos
 1° dicembre
 31 agosto
 7 maggio
-8 dicembre
-18 aprile
-16 luglio
-18 luglio
+
+6
+
+22
 
 Entrata in vigore
 
@@ -918,10 +914,6 @@ Entrata in vigore
 1961 A
 1970 A
 2002 A
-1955
-1962 A
-2003 A
-1955
 
 20 gennaio
 21 febbraio
@@ -960,10 +952,9 @@ Entrata in vigore
 30 gennaio
 30 ottobre
 6 luglio
-8 dicembre
-17 giugno
-14 settembre
-18 luglio
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet
+del DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 2002
 1997
@@ -1002,15 +993,10 @@ Entrata in vigore
 1962
 1970
 2002
-1955
-1962
-2003
-1955
-21
 
 0.193.212
 
-Componimento dei conflitti internazionale
+Convenzione dell’Aja del 1907
 
 Stati partecipanti
 
@@ -1019,10 +1005,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Islanda
+Israele
+Kirghizistan
+Kuwait
+Laos
 Lettonia
 Libano
 Libia
 Liechtenstein*
+Lituania*
 Lussemburgo
 Macedonia
 Malaysia
@@ -1037,17 +1029,8 @@ Panama
 Paraguay
 Polonia
 Portogallo
-Regno Unito
-Anguilla
-Antigua e Barbuda
-Brunei
-Dominica
-Grenada
-Isole Salomone britanniche
-San Cristoforo e Nevis
-(Saint-Kitts e Nevis)
-San Vincenzo e Grenadine
-Santa-Lucia
+Qatar
+Regno Unito*
 Repubblica Ceca
 Repubblica Dominicana
 Romania*
@@ -1055,6 +1038,7 @@ Russia
 Senegal
 Singapore
 Slovacchia
+Slovenia
 Spagna
 Stati Uniti*
 Sudafrica
@@ -1064,10 +1048,16 @@ Svezia
 Svizzera*
 Swaziland
 
+8 dicembre
+18 aprile
+4 giugno
+16 luglio
+18 luglio
 13 giugno
 14 febbraio
 4 luglio
 25 luglio
+10 novembre
 5 settembre
 19 dicembre
 7 marzo
@@ -1082,18 +1072,37 @@ Swaziland
 25 aprile
 27 marzo
 13 aprile
+3 ottobre
 13 agosto
-13 agosto
-13 agosto
-13 agosto
-13 agosto
-13 agosto
-13 agosto
+11 ottobre
+9 luglio
+1° marzo
+27 novembre
+1° agosto
+13 luglio
+26 aprile
+23 gennaio
+18 marzo
+27 novembre
+22 ottobre
+3 ottobre
+28 ottobre
+27 novembre
+12 maggio
+26 ottobre
 
+Entrata in vigore
+
+1955
+1962 A
+1992 S
+2003 A
+1955
 2001 A
 1968 A
 1996 A
 1994 A
+2004 A
 1912
 2000 A
 2002 A
@@ -1108,18 +1117,35 @@ Swaziland
 1933
 1922 A
 1911
+2005 A
 1970
-1970
-1970
-1970
-1970
-1970
-1970
+1993 S
+1958
+1912
+1909
+1977 A
+1993 A
+1993 S
+2004 A
+1913
+1909
+1998 A
+1966 A
+1992 A
+1909
+1910
+1970 A
 
+8 dicembre
+17 giugno
+31 agosto
+14 settembre
+18 luglio
 12 agosto
 14 aprile
 2 settembre
 23 settembre
+9 gennaio
 4 novembre
 17 febbraio
 6 maggio
@@ -1134,18 +1160,35 @@ Swaziland
 24 giugno
 26 maggio
 12 giugno
+2 dicembre
 12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
+1° gennaio
+7 settembre
+30 aprile
+26 gennaio
+30 settembre
+11 settembre
+1° gennaio
+29 marzo
+17 maggio
+26 gennaio
+21 dicembre
+2 dicembre
+27 dicembre
+26 gennaio
+11 luglio
+25 dicembre
 
+1955
+1962
+1991
+2003
+1955
 2001
 1968
 1996
 1994
+2005
 1912
 2001
 2002
@@ -1160,73 +1203,7 @@ Swaziland
 1933
 1922
 1911
-1970
-1970
-1970
-1970
-1970
-1970
-1970
-
-13 agosto
-13 agosto
-13 agosto
-11 ottobre
-9 luglio
-1° marzo
-27 novembre
-1° agosto
-13 luglio
-26 aprile
-18 marzo
-27 novembre
-22 ottobre
-3 ottobre
-28 ottobre
-27 novembre
-12 maggio
-26 ottobre
-
-1970
-1970
-1970
-1993 S
-1958
-1912
-1909
-1977 A
-1993 A
-1993 S
-1913
-1909
-1998 A
-1966 A
-1992 A
-1909
-1910
-1970 A
-
-12 ottobre
-12 ottobre
-12 ottobre
-1° gennaio
-7 settembre
-30 aprile
-26 gennaio
-30 settembre
-11 settembre
-1° gennaio
-17 maggio
-26 gennaio
-21 dicembre
-2 dicembre
-27 dicembre
-26 gennaio
-11 luglio
-25 dicembre
-
-1970
-1970
+2005
 1970
 1993
 1958
@@ -1235,6 +1212,7 @@ Swaziland
 1977
 1993
 1993
+2004
 1913
 1910
 1998
@@ -1244,13 +1222,11 @@ Swaziland
 1910
 1970
 
-22
-
-Entrata in vigore
+23
 
 0.193.212
 
-Convenzione dell’Aja del 1907
+Componimento dei conflitti internazionale
 
 Stati partecipanti
 
@@ -1260,54 +1236,58 @@ Dichiarazione di
 successione (S)
 
 Thailandia
+Togo
 Ucraina
 Uganda
 Zambia
 
 12 marzo
+18 ottobre
 4 aprile
 1° marzo
 1° novembre
 
 *
 
-Entrata in vigore
+Svizzera7
+Con riserva dell’articolo 53 numero 2.
+
+24
 
 1910
+2004 A
 1962 A
 1966 A
 1999 A
 
 11 maggio
+17 dicembre
 4 aprile
 30 aprile
 31 dicembre
 
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, ad eccezione della riserva della Svizzera, non sono
+pubblicate nella RU. I testi si possono ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+
+Riserva
+
+7
+
+Entrata in vigore
+
+N. I del DF del 4 apr. 1910 (CS 11 217).
+
 1910
+2004
 1962
 1966
 1999
 
-Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e le dichiarazioni, ad eccezione della riserva della Svizzera, non sono pubblicate
-nella RU. I testi si possono ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna..
-
-Riserva
-Svizzera6
-Con riserva dell’articolo 53 numero 2.
-
-6
-
-N. I del DF del 4 apr. 1910 (CS 11 217).
-
-23
+Convenzione dell’Aja del 1907
 
 0.193.212
-
-Componimento dei conflitti internazionale
-
-Traduzione7
 
 Atto finale
 della Seconda Conferenza internazionale per la Pace
@@ -1354,7 +1334,11 @@ VII.
 Convenzione concernente la trasformazione delle navi di commercio in
 bastimenti da guerra14.
 
-7
+VIII.
+
+Convenzione concernente il collocamento di mine sottomarine automatiche
+di contatto15.
+
 8
 9
 10
@@ -1362,11 +1346,8 @@ bastimenti da guerra14.
 12
 13
 14
+15
 
-24
-
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
 Vedi qui avanti.
 Questa Conv. non è stata firmata dalla Svizzera.
 RS 0.515.10
@@ -1374,15 +1355,13 @@ RS 0.515.112
 RS 0.515.21
 RS 0.515.122
 RS 0.515.123
+RS 0.515.124
 
-Convenzione dell’Aja del 1907
+25
 
 0.193.212
 
-VIII.
-
-Convenzione concernente il collocamento di mine sottomarine automatiche
-di contatto15.
+Componimento dei conflitti internazionale
 
 IX.
 
@@ -1436,9 +1415,10 @@ restrizione.
 Essa è infine unanime nel proclamare, che se non è stato concesso di concludere già
 fin d’ora una Convenzione in questo senso, le differenze di opinione che si sono
 manifestate non hanno sorpassato il limite di una controversia giuridica, e che lavorando insieme durante quattro mesi, tutte le Potenze dei mondo non solo hanno
-imparato a comprendersi e a ravvicinarsi sempre più, ma hanno saputo altresì, duran-
+imparato a comprendersi e a ravvicinarsi sempre più, ma hanno saputo altresì, durante la loro lunga collaborazione, sviluppare un sentimento altissimo del bene comune
+dell’umanità.
+Inoltre, la Conferenza ha accettato all’unanimità la seguente Risoluzione:
 
-15
 16
 17
 18
@@ -1446,7 +1426,8 @@ imparato a comprendersi e a ravvicinarsi sempre più, ma hanno saputo altresì, 
 20
 21
 
-RS 0.515.124
+26
+
 RS 0.515.125
 [CS 11 495. RU 1951 215 art. 58].
 RS 0.515.126
@@ -1454,15 +1435,10 @@ Questa Conv. è stata ratificata solamente dal Nicaragua e non è mai entrata in
 RS 0.515.22
 RS 0.515.104
 
-25
+Convenzione dell’Aja del 1907
 
 0.193.212
 
-Componimento dei conflitti internazionale
-
-te la loro lunga collaborazione, sviluppare un sentimento altissimo del bene comune
-dell’umanità.
-Inoltre, la Conferenza ha accettato all’unanimità la seguente Risoluzione:
 La Seconda Conferenza per la Pace conferma la Risoluzione accettata dalla Conferenza del 1899 circa la limitazione delle spese militari22; e considerando che le spese
 militari si sono considerevolmente accresciute dopo il detto anno in quasi tutti i
 paesi, la Conferenza dichiara che è grandemente desiderabile che i Governi riprendano lo studio serio di tale questione. Essa ha inoltre espresso i seguenti Voti:
@@ -1506,27 +1482,20 @@ procedura per la Conferenza stessa.
 23
 24
 
-26
-
 RS 0.193.211 Atto finale.
 Il Consiglio federale svizzero non ha accettato questa raccomandazione.
 RS 0.515.112
-
-Convenzione dell’Aja del 1907
-
-0.193.212
-
-In fede di che, i Plenipotenziari hanno sottoscritto il presente atto e vi hanno apposto
-i loro sigilli.
-Fatto all’Aja, il diciotto ottobre millenovecentosette, in un solo esemplare che sarà
-depositato nell’archivio del Governo dei Paesi Bassi e di cui copie, certificate
-conformi, saranno rilasciate a tutte le Potenze rappresentate alla Conferenza.
-(Seguono le firme)
 
 27
 
 0.193.212
 
-28
-
 Componimento dei conflitti internazionale
+
+In fede di che, i Plenipotenziari hanno sottoscritto il presente atto e vi hanno apposto
+i loro sigilli.
+Fatto all’Aja, il diciotto ottobre millenovecentosette, in un solo esemplare che sarà
+depositato nell’archivio del Governo dei Paesi Bassi e di cui copie, certificate conformi, saranno rilasciate a tutte le Potenze rappresentate alla Conferenza.
+(Seguono le firme)
+
+28

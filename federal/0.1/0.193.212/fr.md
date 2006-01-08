@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Convention du 18 octobre 1907 pour le règlement pacifique des conflits internationaux (avec acte final)"
 lang: "fr"
-version: "2003-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20031204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20031204-fr-pdf-a.pdf"
+version: "2006-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20060109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20060109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 4 avril 19101
 Instrument de ratification déposé par la Suisse le 12 mai 1910
 Entrée en vigueur pour la Suisse le 11 juillet 1910
 
-(Etat le 13 avril 2004)
+(Etat le 28 février 2006)
 
 Sa Majesté l’Empereur d’Allemagne, Roi de Prusse; le Président des Etats-Unis
 d’Amérique; le Président de la République Argentine; Sa Majesté l’Empereur
@@ -32,8 +32,9 @@ République de Colombie; le Gouverneur Provisoire de la République de Cuba;
 Sa Majesté Je Roi de Danemark; le Président de la République Dominicaine;
 le Président de la République de l’Equateur; Sa Majesté le Roi d’Espagne;
 le Président de la République Française; Sa Majesté le Roi du Royaume-Uni de
-Grande-Bretagne et d’Irlande et des Territoires Britanniques au delà des Mers, Empereur des Indes; Sa Majesté le Roi des Hellènes; le Président de la République de
-Guatémala; le Président de la République d’Haïti; Sa Majesté le Roi d’Italie;
+Grande-Bretagne et d’Irlande et des Territoires Britanniques au delà des Mers,
+Empereur des Indes; Sa Majesté le Roi des Hellènes; le Président de la République
+de Guatemala; le Président de la République d’Haïti; Sa Majesté le Roi d’Italie;
 Sa Majesté l’Empereur du Japon; Son Altesse Royale le Grand-Duc
 de Luxembourg, Duc de Nassau; le Président des Etats-Unis Mexicains; Son Altesse
 Royale le Prince de Monténégro; Sa Majesté le Roi de Norvège; le Président de la
@@ -41,8 +42,9 @@ République de Panama; le Président de la République du Paraguay: Sa Majesté 
 Reine des Pays-Bas; le Président de la République du Pérou; Sa Majesté Impériale
 le Schah de Perse; Sa Majesté le Roi de Portugal et des Algarves, etc.; Sa Majesté le
 Roi de Roumanie; Sa Majesté l’Empereur de Toutes les Russies; le Président de la
-République du Salvador, Sa Majesté le Roi de Serbie; Sa Majesté le Roi de Siam; Sa
-Majesté le Roi de Suède; le Conseil Fédéral Suisse; Sa Majesté l’Empereur des Ottomans; le Président de la République Orientale de l’Uruguay; le Président des
+République du Salvador, Sa Majesté le Roi de Serbie; Sa Majesté le Roi de Siam;
+Sa Majesté le Roi de Suède; le Conseil Fédéral Suisse; Sa Majesté l’Empereur des
+Ottomans; le Président de la République Orientale de l’Uruguay; le Président des
 Etats-Unis de Venezuela,
 Animés de la ferme volonté de concourir au maintien de la paix générale;
 Résolus à favoriser de tous leurs efforts le règlement amiable des conflits internationaux;
@@ -66,7 +68,8 @@ arbitrale;
 Estimant avec l’Auguste Initiateur de la Conférence internationale de la Paix qu’il
 importe de consacrer dans un accord international les principes d’équité et de droit
 sur lesquels reposent la sécurité des Etats et le bien-être des peuples;
-Désireux, dans ce but, de mieux assurer le fonctionnement pratique des Commissions d’enquête et des tribunaux d’arbitrage et de faciliter le recours à la justice arbitrale lorsqu’il s’agit de litiges de nature à comporter une procédure sommaire;
+Désireux, dans ce but, de mieux assurer le fonctionnement pratique des Commissions d’enquête et des tribunaux d’arbitrage et de faciliter le recours à la justice
+arbitrale lorsqu’il s’agit de litiges de nature à comporter une procédure sommaire;
 Ont jugé nécessaire de reviser sur certains points et de compléter l’œuvre de la Première Conférence de la Paix pour le règlement pacifique des conflits internationaux;
 Les Hautes Parties contractantes ont résolu de conclure une nouvelle Convention à
 cet effet et ont nommé pour Leurs Plénipotentiaires, savoir:
@@ -118,8 +121,10 @@ Si elle intervient après l’ouverture des hostilités, elle n’interrompt pas
 Art. 8
 Les Puissances contractantes sont d’accord pour recommander l’application, dans les
 circonstances qui le permettent, d’une médiation spéciale sous la forme suivante.
-En cas de différend grave compromettant la paix, les Etats en conflit choisissent respectivement une Puissance à laquelle ils confient la mission d’entrer en rapport direct avec la Puissance choisie d’autre part, à l’effet de prévenir la rupture des relations pacifiques.
-Pendant la durée de ce mandat dont le terme, sauf stipulation contraire, ne petit excéder trente jours, les Etats en litige cessent tout rapport direct au sujet du conflit,
+En cas de différend grave compromettant la paix, les Etats en conflit choisissent respectivement une Puissance à laquelle ils confient la mission d’entrer en rapport
+direct avec la Puissance choisie d’autre part, à l’effet de prévenir la rupture des relations pacifiques.
+Pendant la durée de ce mandat dont le terme, sauf stipulation contraire, ne peut
+excéder trente jours, les Etats en litige cessent tout rapport direct au sujet du conflit,
 lequel est considéré comme déféré exclusivement aux Puissances médiatrices. Celles-ci doivent appliquer tous leurs efforts à régler le différend.
 En cas de rupture effective des relations pacifiques, ces Puissances demeurent chargées de la mission commune de profiter de toute occasion pour rétablir la paix.
 
@@ -138,7 +143,7 @@ de ces litiges en éclaircissant, par un examen impartial et consciencieux, les 
 Art. 10
 Les Commissions internationales d’enquête sont constituées par convention spéciale
 entre les Parties en litige.
-La convention d’enquête précise les faits à examiner-, elle détermine le mode et le
+La convention d’enquête précise les faits à examiner, elle détermine le mode et le
 délai de formation de la Commission et l’étendue des pouvoirs des commissaires.
 Elle détermine également, s’il y a lieu, le siège de la Commission et la faculté de se
 déplacer, la langue dont la Commission fera usage et celles dont l’emploi sera autorisé devant elle, ainsi que la date à laquelle chaque Partie devra déposer son exposé
@@ -147,7 +152,7 @@ Si les Parties jugent nécessaire de nommer des assesseurs, la convention d’en
 détermine le mode de leur désignation et l’étendue de leurs pouvoirs.
 Art. 11
 Si la convention d’enquête n’a pas désigné le siège de la Commission, celle-ci siégera à La Haye.
-Le siège une fois fixé ne peut être changé par la Commission qu’avec J’assentiment
+Le siège une fois fixé ne peut être changé par la Commission qu’avec l’assentiment
 des Parties.
 Si la convention d’enquête n’a pas déterminé les langues à employer, il en est décidé
 par la Commission.
@@ -210,7 +215,8 @@ Art. 22
 La Commission a le droit de solliciter de l’une ou l’autre Partie telles explications ou
 informations qu’elle juge utiles.
 Art. 23
-Les Parties s’engagent à fournir à la Commission d’enquête, dans la plus large mesure qu’elles jugeront possible, tous les moyens et toutes les facilités nécessaires
+Les Parties s’engagent à fournir à la Commission d’enquête, dans la plus large
+mesure qu’elles jugeront possible, tous les moyens et toutes les facilités nécessaires
 pour la connaissance complète et l’appréciation exacte des faits en question.
 Elles s’engagent à user des moyens dont Elles disposent d’après leur législation intérieure, pour assurer la comparution des témoins ou des experts se trouvant sur leur
 territoire et cités devant la Commission.
@@ -251,10 +257,12 @@ Art. 28
 Procès-verbal de la déposition du témoin est dressé séance tenante et lecture en est
 donnée au témoin. Le témoin peut y faire tels changements et additions que bon lui
 semble et qui seront consignés à la suite de sa déposition.
-Lecture faite au témoin de l’ensemble de sa déposition, le témoin est requis de signer.
+Lecture faite au témoin de l’ensemble de sa déposition, le témoin est requis de
+signer.
 Art. 29
 Les agents sont autorisés, au cours ou à la fin de l’enquête, à présenter par écrit à la
-Commission et à l’autre Partie tels dires, réquisitions ou résumés de fait, qu’ils jugent utiles à la découverte de la vérité.
+Commission et à l’autre Partie tels dires, réquisitions ou résumés de fait, qu’ils
+jugent utiles à la découverte de la vérité.
 Art. 30
 Les délibérations de la Commission ont lieu à huis clos et restent secrètes.
 Toute décision est prise à la majorité des membres de la Commission.
@@ -283,8 +291,9 @@ Le rapport de la Commission est lu en séance publique, les agents et les consei
 Parties présent ou dûment appelés.
 Un exemplaire du rapport est remis à chaque Partie.
 Art. 35
-Le rapport de la Commission, limité à la constatation des faits, n’a nullement le caractère d’une sentence arbitrale. Il laisse aux Parties une entière liberté pour la suite
-à donner à cette constatation.
+Le rapport de la Commission, limité à la constatation des faits, n’a nullement le
+caractère d’une sentence arbitrale. Il laisse aux Parties une entière liberté pour la
+suite à donner à cette constatation.
 Art. 36
 Chaque Partie supporte ses propres frais et une part égale des frais de la Commission.
 
@@ -299,7 +308,8 @@ Le recours à l’arbitrage implique l’engagement de se soumettre de bonne foi
 sentence.
 Art. 38
 Dans les questions d’ordre juridique, et en premier lieu, dans les questions
-d’interprétation ou d’application des Conventions internationales, l’arbitrage est reconnu par les Puissances contractantes comme le moyen le plus efficace et en même
+d’interprétation ou d’application des Conventions internationales, l’arbitrage est
+reconnu par les Puissances contractantes comme le moyen le plus efficace et en
 
 8
 
@@ -307,8 +317,8 @@ Convention de La Haye de 1907
 
 0.193.212
 
-temps le plus équitable de régler les litiges qui n’ont pas été résolus par les voles
-diplomatiques.
+même temps le plus équitable de régler les litiges qui n’ont pas été résolus par les
+voies diplomatiques.
 En conséquence, il serait désirable que, dans les litiges sur les questions susmentionnées, les Puissances contractantes eussent, le cas échéant, recours à l’arbitrage, en
 tant que les circonstances le permettraient.
 Art. 39
@@ -323,8 +333,8 @@ d’étendre l’arbitrage obligatoire à tous les cas qu’Elles jugeront possi
 Chapitre II
 De la Cour permanente d’arbitrage
 Art. 41
-Dans le but de faciliter le recours immédiat à l’arbitrage pour les différends internationaux qui n’ont pu être réglés par la voie diplomatique, les Puissances contractantes s’engagent à maintenir, telle qu’elle a été établie par la Première Conférence de
-la Paix, la Cour permanente d’arbitrage, accessible en tout temps et fonctionnant,
+Dans le but de faciliter le recours immédiat à l’arbitrage pour les différends internationaux qui n’ont pu être réglés par la voie diplomatique, les Puissances contractantes s’engagent à maintenir, telle qu’elle a été établie par la Première Conférence
+de la Paix, la Cour permanente d’arbitrage, accessible en tout temps et fonctionnant,
 sauf stipulation contraire des Parties, conformément aux règles de procédure insérées dans la présente Convention.
 Art. 42
 La Cour permanente est compétente pour tous les cas d’arbitrage, à moins qu’il n’y
@@ -333,8 +343,6 @@ Art. 43
 La Cour permanente a son siège à La Haye.
 Un Bureau international sert de greffe à la Cour; il est l’intermédiaire des communications relatives aux réunions de celle-ci; il a la garde des archives et la gestion de
 toutes les affaires administratives.
-Les Puissances contractantes s’engagent à communiquer au Bureau, aussitôt que
-possible, une copie certifiée conforme de toute stipulation d’arbitrage intervenue
 
 9
 
@@ -342,6 +350,8 @@ possible, une copie certifiée conforme de toute stipulation d’arbitrage inter
 
 Règlements des conflits internationaux
 
+Les Puissances contractantes s’engagent à communiquer au Bureau, aussitôt que
+possible, une copie certifiée conforme de toute stipulation d’arbitrage intervenue
 entre Elles et de toute sentence arbitrale Les concernant et rendue par des juridictions spéciales.
 Elles s’engagent à communiquer de même au Bureau les lois, règlements et documents constatant éventuellement l’exécution des sentences rendues par la Cour.
 Art. 44
@@ -371,20 +381,20 @@ désignée de commun accord par des Parties.
 Si l’accord ne s’établit pas à ce sujet, chaque Partie désigne une Puissance différente
 et le choix du sur-arbitre est fait de concert par les Puissances ainsi désignées.
 Si, dans un délai de deux mois, ces deux Puissances n’ont pu tomber d’accord, chacune d’Elles présente deux candidats pris sur la liste des membres de la Cour permanente, en dehors des membres désignés par les Parties et n’étant les nationaux
-d’aucune d’Elles. Le sort détermine lequel des candidats ainsi présentés sera le surarbitre.
 10
 
 Convention de La Haye de 1907
 
 0.193.212
 
+d’aucune d’Elles. Le sort détermine lequel des candidats ainsi présentés sera le surarbitre.
 Art. 46
 Dès que le Tribunal est composé, les Parties notifient au Bureau leur décision de
 s’adresser à la Cour, le texte de leur compromis, et les noms des arbitres.
 Le Bureau communique sans délai à chaque arbitre le compromis et les noms des
 autres membres du Tribunal.
 Le Tribunal se réunit à la date fixée par les Parties. Le Bureau pourvoit à son installation.
-Les membres du Tribunal, dans J’exercice de leurs fonctions et en dehors de leur
+Les membres du Tribunal, dans l’exercice de leurs fonctions et en dehors de leur
 pays, jouissent des privilèges et immunités diplomatiques.
 Art. 47
 Le Bureau est autorisé à mettre ses locaux et son organisation à la disposition des
@@ -407,17 +417,16 @@ Puissances contractantes accrédités à La Haye et du Ministre des Affaires Etr
 des Pays-Bas, qui remplit les fonctions de Président, a la direction et le contrôle du
 Bureau international.
 Le Conseil arrête son règlement d’ordre ainsi que tous autres règlements nécessaires.
-Il décide toutes les questions administratives qui pourraient surgir touchant le fonctionnement de la Cour.
-
 11
 
 0.193.212
 
 Règlements des conflits internationaux
 
+Il décide toutes les questions administratives qui pourraient surgir touchant le fonctionnement de la Cour.
 Il a tout pouvoir quant à la nomination, la suspension ou la révocation des fonctionnaires et employés du Bureau.
 Il fixe les traitements et salaires et contrôle la dépense générale.
-La présence de neuf membres dans les réunions dûment convoquées suffit pour permettre au Conseil de délibérer valablement. Les décisions sont prises a la majorité
+La présence de neuf membres dans les réunions dûment convoquées suffit pour permettre au Conseil de délibérer valablement. Les décisions sont prises à la majorité
 des voix.
 Le Conseil communique sans délai aux Puissances contractantes les règlements
 adoptés par lui. Il Leur présente chaque année un rapport sur les travaux de la Cour,
@@ -444,8 +453,6 @@ frais.
 Le compromis détermine également, s’il y a lieu, le mode de nomination des arbitres, tous pouvoirs spéciaux éventuels du Tribunal, son siège, la langue dont il fera
 usage et celles dont l’emploi sera autorisé devant lui, et généralement toutes les
 conditions dont les Parties sont convenues.
-Art. 53
-La Cour permanente est compétente pour l’établissement du compromis, si les Parties sont d’accord pour s’en remettre à elle.
 
 12
 
@@ -453,6 +460,8 @@ Convention de La Haye de 1907
 
 0.193.212
 
+Art. 53
+La Cour permanente est compétente pour l’établissement du compromis, si les Parties sont d’accord pour s’en remettre à elle.
 Elle est également compétente, même si la demande est faite seulement par l’une des
 Parties, après qu’un accord par la voie diplomatique a été vainement essayé, quand il
 s’agit:
@@ -469,11 +478,12 @@ par une autre Puissance comme dues à ses nationaux, et pour la solution duquel 
 si l’acceptation a été subordonnée à la condition que le compromis soit établi
 selon un autre mode.
 Art. 54
-Dans les cas prévus par J’article précédent, le compromis sera établi par une commission composée de cinq membres désignés de la manière prévue à l’art. 45, al. 3 à
+Dans les cas prévus par l’article précédent, le compromis sera établi par une commission composée de cinq membres désignés de la manière prévue à l’art. 45, al. 3 à
 6.
 Le cinquième membre est de droit Président de la commission.
 Art. 55
-Les fonctions arbitrales peuvent être conférées à un arbitre unique ou à plusieurs arbitres désignés par les Parties à leur gré, ou choisis par Elles parmi les membres de
+Les fonctions arbitrales peuvent être conférées à un arbitre unique ou à plusieurs
+arbitres désignés par les Parties à leur gré, ou choisis par Elles parmi les membres de
 la Cour permanente d’arbitrage établie par la présente Convention.
 A défaut de constitution du Tribunal par l’accord des Parties, il est procédé de la
 manière indiquée à l’art. 45, al. 3 à 6.
@@ -482,7 +492,6 @@ Lorsqu’un Souverain ou un chef d’Etat est choisi pour arbitre, la procédure
 est réglée par Lui.
 Art. 57
 Le sur-arbitre est de droit Président du Tribunal.
-Lorsque le Tribunal ne comprend pas de sur-arbitre, il nomme lui-même son Président.
 
 2
 
@@ -494,6 +503,7 @@ La Suisse n’a pas adhéré à l’art. 53 ch. 2.
 
 Règlements des conflits internationaux
 
+Lorsque le Tribunal ne comprend pas de sur-arbitre, il nomme lui-même son Président.
 Art. 58
 En cas d’établissement du compromis par une commission, telle qu’elle est visée à
 l’art. 54, et sauf stipulation contraire, la commission elle-même formera le Tribunal
@@ -521,15 +531,18 @@ Art. 63
 La procédure arbitrale comprend en règle générale deux phases distinctes: l’instruction écrite et les débats.
 L’instruction écrite consiste dans la communication faite par les agents respectifs,
 aux membres du Tribunal et à la Partie adverse, des mémoires, des contre-mémoires
-et, au besoin, des répliques; les Parties y joignent toutes pièces et documents invoqués dans la cause. Cette communication aura lieu, directement ou par l’intermédiaire du Bureau international, dans l’ordre et dans les délais déterminés par le compromis.
-Les délais fixés par le compromis pourront être prolongés de commun accord par les
-Parties, ou par le Tribunal quand il juge nécessaire pour arriver à une décision juste.
+et, au besoin, des répliques; les Parties y joignent toutes pièces et documents invoqués dans la cause. Cette communication aura lieu, directement ou par l’inter-
+
 14
 
 Convention de La Haye de 1907
 
 0.193.212
 
+médiaire du Bureau international, dans l’ordre et dans les délais déterminés par le
+compromis.
+Les délais fixés par le compromis pourront être prolongés de commun accord par les
+Parties, ou par le Tribunal quand il juge nécessaire pour arriver à une décision juste.
 Les débats consistent dans le développement oral des moyens des Parties devant le
 Tribunal.
 Art. 64
@@ -546,8 +559,9 @@ Ils sont consignés dans des procès-verbaux rédigés par des secrétaires que 
 Président. Ces procès-verbaux sont signés par le Président et par l’un des secrétaires;
 ils ont seuls caractère authentique.
 Art. 67
-L’instruction étant close, le Tribunal a le droit d’écarter du débat tous actes ou documents nouveaux qu’une des Parties voudrait lui soumettre sans le consentement de
-l’autre.
+L’instruction étant close, le Tribunal a le droit d’écarter du débat tous actes ou
+documents nouveaux qu’une des Parties voudrait lui soumettre sans le consentement
+de l’autre.
 Art. 68
 Le Tribunal demeure libre de prendre en considération les actes ou documents nouveaux sur lesquels les agents ou conseils des Parties appelleraient son attention.
 En ce cas, le Tribunal a le droit de requérir la production de ces actes ou documents,
@@ -556,8 +570,6 @@ Art. 69
 Le Tribunal peut, en outre, requérir des agents des Parties la production de tous actes
 et demander toutes explications nécessaires. En cas de refus, le Tribunal en prend
 acte.
-Art. 70
-Les agents et les conseils des Parties sont autorisés à présenter oralement au Tribunal tous les moyens qu’ils jugent utiles à la défense de leur cause.
 
 15
 
@@ -565,6 +577,8 @@ Les agents et les conseils des Parties sont autorisés à présenter oralement a
 
 Règlements des conflits internationaux
 
+Art. 70
+Les agents et les conseils des Parties sont autorisés à présenter oralement au Tribunal tous les moyens qu’ils jugent utiles à la défense de leur cause.
 Art. 71
 Ils ont le droit de soulever des exceptions et des incidents. Les décisions du Tribunal
 sur ces points sont définitives et ne peuvent donner lieu à aucune discussion ultérieure.
@@ -582,7 +596,8 @@ Le Tribunal a le droit de rendre des ordonnances de procédure pour la direction
 procès, de déterminer les formes, l’ordre et les délais dans lesquels chaque Partie
 devra prendre ses conclusions finales, et de procéder à toutes les formalités que comporte l’administration des preuves.
 Art. 75
-Les Parties s’engagent à fournir au Tribunal, dans la plus large mesure qu’Elles jugeront possible, tous les moyens nécessaires pour la décision du litige.
+Les Parties s’engagent à fournir au Tribunal, dans la plus large mesure qu’Elles
+jugeront possible, tous les moyens nécessaires pour la décision du litige.
 Art. 76
 Pour toutes les notifications que le Tribunal aurait à faire sur le territoire d’une tierce
 Puissance contractante, le Tribunal s’adressera directement au Gouvernement de
@@ -590,7 +605,6 @@ cette Puissance. Il en sera de même s’il s’agit de faire procéder sur plac
 Les requêtes adressées à cet effet seront exécutées suivant les moyens dont la Puissance requise dispose d’après sa législation intérieure. Elles ne peuvent être refusées
 que si cette Puissance les juge de nature à porter atteinte à sa souveraineté ou à sa
 sécurité.
-Le Tribunal aura aussi toujours la faculté de recouvrir à l’intermédiaire de la Puissance sur le territoire de laquelle il a son siège.
 
 16
 
@@ -598,6 +612,7 @@ Convention de La Haye de 1907
 
 0.193.212
 
+Le Tribunal aura aussi toujours la faculté de recouvrir à l’intermédiaire de la Puissance sur le territoire de laquelle il a son siège.
 Art. 77
 Les agents et les conseils des Parties ayant présenté tous les éclaircissements et
 preuves à l’appui de leur cause, le Président prononce la clôture des débats.
@@ -605,7 +620,8 @@ Art. 78
 Les délibérations du Tribunal ont lieu à huis clos et restent secrètes.
 Toute décision est prise à la majorité de ses membres.
 Art. 79
-La sentence arbitrale est motivée. Elle mentionne les noms des arbitres; elle est signée par le Président et par le greffier ou le secrétaire faisant fonctions de greffier.
+La sentence arbitrale est motivée. Elle mentionne les noms des arbitres; elle est
+signée par le Président et par le greffier ou le secrétaire faisant fonctions de greffier.
 Art. 80
 La sentence est lue en séance publique, les agents et les conseils des Parties présents
 ou dûment appelés.
@@ -626,7 +642,6 @@ demandé la révision.
 La procédure de révision ne peut être ouverte que par une décision du Tribunal
 constatant expressément l’existence du fait nouveau, lui reconnaissant les caractères
 prévus par le paragraphe précédent et déclarant à ce titre la demande recevable.
-Le compromis détermine le délai dans lequel la demande de révision doit être formée.
 
 17
 
@@ -634,6 +649,7 @@ Le compromis détermine le délai dans lequel la demande de révision doit être
 
 Règlements des conflits internationaux
 
+Le compromis détermine le délai dans lequel la demande de révision doit être formée.
 Art. 84
 La sentence arbitrale n’est obligatoire que pour les Parties en litige.
 Lorsqu’il s’agit de l’interprétation d’une convention à laquelle ont participé d’autres
@@ -653,8 +669,10 @@ réserve, le cas échéant, de l’application des dispositions du chapitre III 
 Art. 87
 Chacune des Parties en litige nomme un arbitre. Les deux arbitres ainsi désignés
 choisissent un sur-arbitre. S’ils ne tombent pas d’accord à ce sujet, chacun présente
-deux candidats pris sur la liste générale des membres de la Cour permanente en dehors des membres indiqués par chacune des Parties Elles-mêmes et n’étant les nationaux d’aucune d’Elles; le sort détermine lequel des candidats ainsi présentés sera le
-sur-arbitre.
+deux candidats pris sur la liste générale des membres de la Cour permanente en
+dehors des membres indiqués par chacune des Parties Elles-mêmes et n’étant les
+nationaux d’aucune d’Elles; le sort détermine lequel des candidats ainsi présentés
+sera le sur-arbitre.
 Le sur-arbitre préside le Tribunal, qui rend ses décisions à la majorité des voix.
 Art. 88
 A défaut d’accord préalable, le Tribunal fixe, dès qu’il est constitué, le délai dans
@@ -670,8 +688,9 @@ Convention de La Haye de 1907
 
 Art. 90
 La procédure a lieu exclusivement par écrit. Toutefois, chaque Partie a le droit de
-demander la comparution de témoins et d’experts. Le Tribunal a, de son côté, la faculté de demander des explications orales aux agents des deux Parties, ainsi qu’aux
-experts et aux témoins dont il juge la comparution utile.
+demander la comparution de témoins et d’experts. Le Tribunal a, de son côté, la
+faculté de demander des explications orales aux agents des deux Parties, ainsi
+qu’aux experts et aux témoins dont il juge la comparution utile.
 
 Titre V
 Dispositions finales
@@ -680,7 +699,9 @@ La présente Convention dûment ratifiée remplacera, dans les rapports entre le
 Art. 92
 La présente Convention sera ratifiée aussitôt que possible.
 Les ratifications seront déposées à La Haye.
-Le premier dépôt de ratifications sera constaté par un procès-verbal signé par les représentants des Puissances qui y prennent part et par le Ministre des Affaires Etrangères des Pays-Bas.
+Le premier dépôt de ratifications sera constaté par un procès-verbal signé par les
+représentants des Puissances qui y prennent part et par le Ministre des Affaires
+Etrangères des Pays-Bas.
 Les dépôts ultérieurs de ratifications se feront au moyen d’une notification écrite,
 adressée au Gouvernement des Pays-Bas et accompagnée de l’instrument de ratification.
 Copie certifiée conforme du procès-verbal relatif au premier dépôt de ratifications,
@@ -693,7 +714,8 @@ Art. 93
 Les Puissances non signataires qui ont été conviées à la Deuxième Conférence de la
 Paix pourront adhérer à la présente Convention.
 La Puissance qui désire adhérer notifie par écrit son intention au Gouvernement des
-Pays-Bas en lui transmettant l’acte d’adhésion qui sera déposé dans les archives dudit Gouvernement.
+Pays-Bas en lui transmettant l’acte d’adhésion qui sera déposé dans les archives
+dudit Gouvernement.
 
 3
 
@@ -729,7 +751,6 @@ date du dépôt de ratifications effectué en vertu de l’art. 92, al. 3 et 4, 
 date à laquelle auront été reçues les notifications d’adhésion (art. 93, al. 2) ou de dénonciation (art. 96, al. 1).
 Chaque Puissance contractante est admise à prendre connaissance de ce registre et à
 en demander des extraits certifiés conformes.
-En foi de quoi, les Plénipotentiaires ont revêtu la présente Convention de leurs signatures.
 
 20
 
@@ -737,6 +758,8 @@ Convention de La Haye de 1907
 
 0.193.212
 
+En foi de quoi, les Plénipotentiaires ont revêtu la présente Convention de leurs
+signatures.
 Fait à La Haye, le dix-huit octobre mil neuf cent sept, en un seul exemplaire qui
 restera déposé, dans les archives du Gouvernement des Pays-Bas et dont des copies
 certifiées conformes, seront remises par la voie diplomatique aux Puissances
@@ -749,7 +772,7 @@ contractantes.
 
 Règlements des conflits internationaux
 
-Champ d’application de la convention le 4 décembre 2003
+Champ d’application le 9 janvier 20064
 Etats parties
 
 Ratification
@@ -796,8 +819,6 @@ Honduras
 Iraq*
 Irlande*
 Islande
-Israël
-Japon*
 
 22 octobre
 27 novembre
@@ -838,8 +859,8 @@ Japon*
 31 août
 7 mai
 8 décembre
-18 avril
-13 décembre
+
+4
 
 22
 
@@ -884,8 +905,6 @@ Entrée en vigueur
 1970 A
 2002 A
 1955
-1962 A
-1911
 
 21 décembre
 26 janvier
@@ -926,8 +945,6 @@ Entrée en vigueur
 30 octobre
 6 juillet
 8 décembre
-17 juin
-11 février
 
 1998
 1910
@@ -968,8 +985,9 @@ Entrée en vigueur
 1970
 2002
 1955
-1962
-1912
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 0.193.212
 
@@ -982,15 +1000,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Israël
+Japon*
 Jordanie
+Kirghizistan
 Koweït
 Laos
 Lettonie
 Liban
 Libye
 Liechtenstein*
+Lituanie*
 Luxembourg
 Macédoine
 Malaisie
@@ -1006,36 +1026,36 @@ Paraguay
 Pays-Bas
 Pologne
 Portugal
+Qatar
 Roumanie*
-Royaume-Uni
-Anguilla
-Antigua-et-Barbuda
-Brunéi
-Dominique
-Grenade
-Iles Salomon britanniques
-Saint-Christophe-et-Nevis
-(Saint-Kitts et Nevis)
-Saint-Vincent-et-les
-Grenadines
-Sainte-Lucie
+Royaume-Uni*
 République dominicaine
 République tchèque
 Russie
 Sénégal
 Singapour
 Slovaquie
+Slovénie
 Soudan
 Suède
 Suisse*
+Suriname
+Swaziland
+Thaïlande
+Togo
+Ukraine
 
+18 avril
+13 décembre
 28 novembre
+4 juin
 16 juillet
 18 juillet
 13 juin
 14 février
 4 juillet
 25 juillet
+10 novembre
 5 septembre
 19 décembre
 7 mars
@@ -1051,22 +1071,38 @@ Suisse*
 27 novembre
 27 mars
 13 avril
+3 octobre
 1er mars
 13 août
-13 août
-13 août
-13 août
-13 août
-13 août
-13 août
+9 juillet
+11 octobre
+7 mars
+1er août
+13 juillet
+26 avril
+23 janvier
+3 octobre
+27 novembre
+12 mai
+28 octobre
+26 octobre
+12 mars
+18 octobre
+4 avril
 
+Entrée en vigueur
+
+1962 A
+1911
 1991 A
+1992 S
 2003 A
 1955
 2001 A
 1968 A
 1996 A
 1994 A
+2004 A
 1912
 2000 A
 2002 A
@@ -1082,22 +1118,36 @@ Suisse*
 1909
 1922 A
 1911
+2005 A
 1912
 1970
-1970
-1970
-1970
-1970
-1970
-1970
+1958
+1993 S
+1955 A
+1977 A
+1993 A
+1993 S
+2004 A
+1966 A
+1909
+1910
+1992 A
+1970 A
+1910
+2004 A
+1962 A
 
+17 juin
+11 février
 27 janvier
+31 août
 14 septembre
 18 juillet
 12 août
 14 avril
 2 septembre
 23 septembre
+9 janvier
 4 novembre
 17 février
 6 mai
@@ -1113,22 +1163,36 @@ Suisse*
 26 janvier
 26 mai
 12 juin
+2 décembre
 30 avril
 12 octobre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
+7 septembre
+1er janvier
+7 mars
+30 septembre
+11 septembre
+1er janvier
+29 mars
+2 décembre
+26 janvier
+11 juillet
+27 décembre
+25 décembre
+11 mai
+17 décembre
+4 avril
 
+1962
+1912
 1992
+1991
 2003
 1955
 2001
 1968
 1996
 1994
+2005
 1912
 2001
 2002
@@ -1144,60 +1208,8 @@ Suisse*
 1910
 1922
 1911
+2005
 1912
-1970
-1970
-1970
-1970
-1970
-1970
-1970
-
-13 août
-
-1970
-
-12 octobre
-
-1970
-
-13 août
-13 août
-9 juillet
-11 octobre
-7 mars
-1er août
-13 juillet
-26 avril
-3 octobre
-27 novembre
-12 mai
-
-1970
-1970
-1958
-1993 S
-1955 A
-1977 A
-1993 A
-1993 S
-1966 A
-1909
-1910
-
-12 octobre
-12 octobre
-7 septembre
-1er janvier
-7 mars
-30 septembre
-11 septembre
-1er janvier
-2 décembre
-26 janvier
-11 juillet
-
-1970
 1970
 1958
 1993
@@ -1205,9 +1217,15 @@ Suisse*
 1977
 1993
 1993
+2004
 1966
 1910
 1910
+1992
+1970
+1910
+2004
+1962
 23
 
 0.193.212
@@ -1221,51 +1239,31 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Suriname
-Swaziland
-Thaïlande
-Ukraine
 Zambie
 
-28 octobre
-26 octobre
-12 mars
-4 avril
 1er novembre
 
 *
 
-Suisse4
+Suisse5
 Sous réserve de l’art. 53, ch. 2.
 
 24
 
-1992 A
-1970 A
-1910
-1962 A
 1999 A
 
-27 décembre
-25 décembre
-11 mai
-4 avril
 31 décembre
 
-1992
-1970
-1910
-1962
 1999
 
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations, à l'exception de la réserve de la Suisse, ne sont pas publiées
-au RO. Les textes pourront être obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+Réserves et déclarations
+Les réserves et déclarations, à l’exception de la réserve de la Suisse, ne sont pas publiées
+au RO. Les textes pourront être obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 
 Réserve
 
-4
+5
 
 Entrée en vigueur
 
@@ -1282,9 +1280,10 @@ de la Deuxième Conférence internationale de la Paix
 Signé à La Haye le 18 octobre 1907
 La Deuxième Conférence Internationale de la Paix, proposée d’abord par Monsieur
 le Président des Etats-Unis d’Amérique, ayant été, sur l’invitation de Sa Majesté
-l’Empereur de Toutes les Russies, convoquées par Sa Majesté la Reine des PaysBas, s’est réunie le 15 juin 1907 à La Haye, dans la Salle des Chevaliers, avec la
-mission de donner un développement nouveau aux principes humanitaires qui ont
-servi de base à l’œuvre de la Première Conférence de 1899.
+l’Empereur de Toutes les Russies, convoquée par Sa Majesté la Reine des Pays-Bas,
+s’est réunie le 15 juin 1907 à La Haye, dans la Salle des Chevaliers, avec la mission
+de donner un développement nouveau aux principes humanitaires qui ont servi de
+base à l’œuvre de la Première Conférence de 1899.
 Les Puissances, dont l’énumération suit, ont pris part à la Conférence, pour laquelle
 elles avaient désigné les Délégués nommés ci-après:
 (Suivent les noms des délégués)
@@ -1294,11 +1293,11 @@ possible, les vues généreuses de l’Auguste Initiateur de la Conférence et l
 des Plénipotentiaires, le texte des Conventions et de la Déclaration énumérées ciaprès et annexées au présent Acte:
 I.
 
-Convention pour le règlement pacifique des conflits internationaux5.
+Convention pour le règlement pacifique des conflits internationaux6.
 
 II.
 
-Convention concernant la limitation de l’emploi de la force pour le recouvrement de dettes contractuelles6.
+Convention concernant la limitation de l’emploi de la force pour le recouvrement de dettes contractuelles7.
 
 III.
 
@@ -1332,8 +1331,8 @@ IX.
 Convention concernant le bombardement par des forces navales en temps de
 guerre.
 
-5
 6
+7
 
 Voir ci-devant.
 La Suisse n’a pas signé cette convention.
@@ -1347,7 +1346,7 @@ Règlements des conflits internationaux
 X.
 
 Convention pour l’adaptation, à la guerre maritime, des principes de la
-Convention de Genève7.
+Convention de Genève8.
 
 XI.
 
@@ -1356,7 +1355,7 @@ dans la guerre maritime.
 
 XII.
 
-Convention relative à l’établissement d’une Cour internationale des prises8.
+Convention relative à l’établissement d’une Cour internationale des prises9.
 
 XIII.
 
@@ -1393,12 +1392,12 @@ appris à se comprendre et à se rapprocher davantage, mais ont su dégager, au 
 de cette longue collaboration, un sentiment très élevé du bien commun de
 l’humanité.
 En outre, la Conférence a adopté à l’unanimité la Résolution suivante:
-La Deuxième Conférence de la Paix confirme la Résolution adoptée par la Conférence de 1899 à l’égard de la limitation des charges militaires9; et, vu que les charges militaires se sont considérablement accrues dans presque tous les pays depuis
+La Deuxième Conférence de la Paix confirme la Résolution adoptée par la Conférence de 1899 à l’égard de la limitation des charges militaires10; et, vu que les charges militaires se sont considérablement accrues dans presque tous les pays depuis
 ladite année, la Conférence déclare qu’il est hautement désirable de voir les Gouvernements reprendre l’étude sérieuse de cette question.
 
-7
 8
 9
+10
 
 26
 
@@ -1415,7 +1414,7 @@ Elle a, de plus, émis les Vœux suivants:
 
 La Conférence recommande aux Puissances signataires l’adoption du projet
 ci-annexé de Convention pour l’établissement d’une Cour de Justice arbitrale, et sa mise en vigueur dès qu’un accord sera intervenu sur le choix des
-juges et la constitution de la Cour.10
+juges et la constitution de la Cour.11
 
 2.
 
@@ -1435,7 +1434,7 @@ La Conférence émet le vœu que l’élaboration d’un règlement relatif aux 
 et coutumes de la guerre-maritime figure au programme de la prochaine
 Conférence et que, dans tous les cas, les Puissances appliquent, autant que
 possible, à la guerre sur mer, les principes de la Convention relative aux lois
-et coutumes de la guerre sur terre11.
+et coutumes de la guerre sur terre12.
 
 Enfin, la Conférence recommande aux Puissances la réunion d’une troisième Conférence de la Paix qui pourrait avoir lieu, dans une période analogue à celle qui s’est
 écoulée depuis la précédente Conférence, à une date à fixer d’un commun accord
@@ -1446,13 +1445,9 @@ par les Gouvernements de recueillir les diverses propositions à soumettre à la
 et de préparer un programme que les Gouvernements arrêteraient assez tôt pour qu’il
 pût être sérieusement étudié dans chaque pays. Ce Comité serait, en outre, chargé de
 proposer un mode d’organisation et de procédure pour la Conférence elle-même.
-En foi de quoi, les Plénipotentiaires ont signé le présent acte et y ont apposé leurs
-cachets.
-Fait à La Haye, le dix-huit octobre mil neuf cent sept, en un seul exemplaire qui sera
-déposé dans les archives du Gouvernement des Pays-Bas et dont les copies, certifiées conformes, seront délivrées à toutes les Puissances représentées à la Conférence.
-(Suivent les signatures)
-10
+
 11
+12
 
 Le Conseil fédéral n’a pas accepté ce vœu.
 RS 0.515.112
@@ -1461,6 +1456,12 @@ RS 0.515.112
 
 0.193.212
 
-28
-
 Règlements des conflits internationaux
+
+En foi de quoi, les Plénipotentiaires ont signé le présent acte et y ont apposé leurs
+cachets.
+Fait à La Haye, le dix-huit octobre mil neuf cent sept, en un seul exemplaire qui sera
+déposé dans les archives du Gouvernement des Pays-Bas et dont les copies, certifiées conformes, seront délivrées à toutes les Puissances représentées à la Conférence.
+(Suivent les signatures)
+
+28
