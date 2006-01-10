@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes)"
 lang: "fr"
-version: "2005-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20051130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20051130-fr-pdf-a.pdf"
+version: "2006-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20060111/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20060111-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 26 septembre 20011
 Instrument de ratification déposé par la Suisse le 10 janvier 2002
 Entrée en vigueur pour la Suisse le 24 février 2004
 
-(Etat le 14 mars 2006)
+(Etat le 29 août 2006)
 
 Les Parties à la Convention,
 conscientes des incidences néfastes qu’ont sur la santé des personnes et sur
@@ -1233,166 +1233,19 @@ tient compte du fait qu’un abus intentionnel ne constitue pas en soi une raiso
 
 Agriculture
 
-Annexe III
+Annexe III2
 
-Produits chimiques soumis à la procédure de consentement
-préalable en connaissance de cause
-Nom du produit chimique
-
-Numéro du Service Catégorie
-des résumés analytiques de chimie
-
-2,4,5-T
-Aldrine
-Captafol
-Chlordane
-Chlordiméforme
-Chlorobenzilate
-DDT
-Dieldrine
-Dinoseb et sels de dinoseb
-Dibromo-1,2-éthane (EDB)
-Fluoroacétamide
-HCH (mélanges d’isomères)
-Heptachlore
-Hexachlorobenzène
-Lindane
-Composés du mercure, y compris
-composés inorganiques et composés du
-type alkylmercure, alkyloxyalkyle et
-arylmercure
-Pentachlorophénol
-Monocrotophos
-(Formulations liquides solubles de
-la substance qui contiennent plus de
-600 g de principe actif par litre)
-Methamidophos
-(Formulations liquides solubles de
-la substance qui contiennent plus de
-600 g de principe actif par litre)
-Phosphamidon
-(Formulations liquides solubles de
-la substance qui contiennent plus de
-1000 g de principe actif par litre)
-
-93-76-5
-309-00-2
-2425-06-1
-57-74-9
-6164-98-3
-510-15-6
-50-29-3
-60-57-1
-88-85-7
-106-93-4
-640-19-7
-608-73-1
-76-44-8
-118-74-1
-58-89-9
-
-Pesticide
-Pesticide
-Pesticide
-Pesticide
-Pesticide
-Pesticide
-Pesticide
-Pesticide
-Pesticide
-Pesticide
-Pesticide
-Pesticide
-Pesticide
-Pesticide
-Pesticide
-Pesticide
-
-87-86-5
-6923-22-4
-
-Pesticide
-Préparation pesticide extrêmement
-dangereuse
-
-10265-92-6
-
-Préparation pesticide extrêmement
-dangereuse
-
-13171-21-6
-(Mélange,
-isomères (E)
-et (Z))
-23783-98-4
-(isomère (Z))
-297-99-4
-(isomère (E))
-
-Préparation pesticide extrêmement
-dangereuse
+2
 
 22
+
+Ne paraîtra pas dans le RS (RO 2006 3451). Voir l’annexe 2 de l’ordonnance PIC
+(OPICChim), RS 814.82.
 
 Produits chimiques et pesticides dangereux qui font l’objet du commerce
 international. Procédure de consentement préalable
 
 0.916.21
-
-Nom du produit chimique
-
-Numéro du Service Catégorie
-des résumés analytiques de chimie
-
-Méthyle parathion
-(concentrés émulsifiables comprenant
-19,5 %, 40 %, 50 % et 60 % de principe
-actif et poussières contenant 1,5 %, 2 %
-et 3 % de principe actif)
-Parathion
-(toutes les préparations – aérosols, poudres, concentrés émulsifiables, granulés
-et poudres tensioactives à l’exception
-des suspensions en capsules)
-Crocidolite
-Biphényles polybromés (PBB)
-
-298-00-0
-
-Préparation pesticide extrêmement
-dangereuse
-
-56-38-2
-
-Préparation pesticide extrêmement
-dangereuse
-
-12001-28-4
-36355-01-8
-(hexa-)
-27858-07-7
-(octa-)
-13654-09-6
-(deca-)
-1336-36-3
-61788-33-8
-126-72-7
-
-Produit à usage industriel
-Produit à usage industriel
-
-Biphényles polychlorés (PCB)
-Terphényles polychlorés (PCT)
-Phosphate de tri-2,3-dibromopropyle
-
-Produit à usage industriel
-Produit à usage industriel
-Produit à usage industriel
-
-23
-
-0.916.21
-
-Agriculture
 
 Annexe IV
 
@@ -1440,9 +1293,6 @@ prise, à la suite de ces incidents par la Partie présentant la proposition.
 Deuxième partie:
 Renseignements à réunir par le Secrétariat
 En application du paragraphe 3 de l’article 6, le Secrétariat rassemble les renseignements ci-après concernant la préparation:
-
-24
-
 a.
 
 propriétés physico-chimiques, toxicologiques et écotoxicologiques de la
@@ -1465,16 +1315,17 @@ e.
 
 évaluations des risques et/ou des dangers, si possible;
 
+23
+
+0.916.21
+
+Agriculture
+
 f.
 
 indications, si possible, concernant l’étendue de l’emploi de la préparation,
 par exemple le nombre d’homologations ou le volume de la production ou
 des ventes;
-
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
-
-0.916.21
 
 g.
 
@@ -1495,6 +1346,9 @@ dangereuses à l’annexe III
 Lorsqu’il examine les propositions qui lui sont communiquées par le Secrétariat en
 application du par. 5 de l’art. 6, le Comité d’étude des produits chimiques tient
 compte des éléments suivants:
+
+24
+
 a.
 
 fiabilité des données tendant à prouver que l’emploi de la préparation
@@ -1520,11 +1374,10 @@ e.
 un usage abusif intentionnel ne constitue pas en soi une raison suffisante
 pour inscrire une préparation à l’annexe III.
 
-25
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
 
 0.916.21
-
-Agriculture
 
 Annexe V
 
@@ -1572,14 +1425,199 @@ tout renseignement supplémentaire dont dispose l’Autorité nationale désign�
 fournira tout autre renseignement complémentaire spécifié à l’annexe I que la Partie
 importatrice pourrait lui demander.
 
+25
+
+0.916.21
+
+Agriculture
+
+Annexe VI3
+
+Règlement des différends
+A. Règlement d’arbitrage
+Aux fins du par. 2 a) de l’art. 20 de la Convention de Rotterdam sur la procédure de
+consentement préalable en connaissance de cause applicable à certains produits
+chimiques et pesticides dangereux qui font l’objet d’un commerce international, la
+procédure d’arbitrage est la suivante:
+Art. 1
+1. Toute Partie peut prendre l’initiative de recourir à l’arbitrage, conformément à
+l’art. 20 de la Convention, par notification écrite adressée à l’autre Partie au différend. La notification est accompagnée de l’exposé des conclusions, ainsi que de
+toutes pièces justificatives, et indique l’objet de l’arbitrage, notamment les articles
+de la Convention dont l’interprétation ou l’application font l’objet de litige.
+2. La Partie requérante notifie au secrétariat que les Parties renvoient un différend à
+l’arbitrage conformément à l’art. 20. La notification est accompagnée de la notification écrite de la Partie requérante, de l’exposé des conclusions et des pièces justificatives visés au par. 1. Le secrétariat communique les informations ainsi reçues à
+toutes les Parties.
+Art. 2
+1. En cas de différend entre deux Parties, un tribunal arbitral composé de trois
+membres est établi.
+2. Chacune des parties au différend nomme un arbitre et les deux arbitres ainsi
+nommés désignent d’un commun accord le troisième arbitre, qui assume la présidence du tribunal. Ce dernier ne doit pas être ressortissant de l’une des parties au
+différend, ni avoir sa résidence habituelle sur le territoire de l’une de ces Parties, ni
+se trouver au service de l’une d’elles, ou s’être déjà occupé de l’affaire à aucun titre.
+3. En cas de différend entre plus de deux Parties, les Parties qui font cause commune désignent un arbitre d’un commun accord.
+4. Il est pourvu à tout siège vacant de la manière prévue pour la nomination initiale.
+5. Si les parties ne s’accordent pas sur l’objet du litige avant la désignation du
+Président du tribunal arbitral, c’est ce tribunal qui le détermine.
+
+3
+
 26
+
+Introduite par la D RC-1/11 de la Conférence des Parties du 24 sept. 2004, en vigueur
+pour la Suisse depuis le 11 janv. 2006 (RO 2006 3445).
 
 Produits chimiques et pesticides dangereux qui font l’objet du commerce
 international. Procédure de consentement préalable
 
 0.916.21
 
-Champ d’application le 30 novembre 20052
+Art. 3
+1. Si, dans un délai de deux mois après la date de réception de la notification
+d’arbitrage par la partie défenderesse, l’une des parties au différend ne procède pas à
+la nomination d’un arbitre, l’autre partie peut saisir le Secrétaire général de
+l’Organisation des Nations Unies, qui procède à cette désignation dans un nouveau
+délai de deux mois.
+2. Si, dans un délai de deux mois après la nomination du deuxième arbitre, le Président du tribunal arbitral n’est pas désigné, le Secrétaire général de l’Organisation des
+Nations Unies procède, à la requête d’une partie, à sa désignation dans un nouveau
+délai de deux mois.
+Art. 4
+Le tribunal arbitral rend ses décisions conformément aux dispositions de la Convention et au droit international.
+Art. 5
+Sauf si les parties au différend en décident autrement, le tribunal arbitral établit ses
+propres règles de procédure.
+Art. 6
+A la demande de l’une des parties, le tribunal arbitral peut recommander les mesures
+conservatoires indispensables.
+Art. 7
+Les parties au différend facilitent la tâche du tribunal arbitral et, en particulier,
+utilisent tous les moyens à leur disposition pour:
+a)
+
+Fournir au tribunal tous les documents, renseignements et facilités nécessaires;
+
+b)
+
+Permettre au tribunal, en cas de besoin, de citer des témoins ou des experts
+et d’enregistrer leur déposition.
+
+Art. 8
+Les parties et les arbitres sont tenus de protéger le caractère confidentiel de tout
+renseignement qu’ils obtiennent à titre confidentiel au cours de la procédure du
+tribunal arbitral.
+
+27
+
+0.916.21
+
+Agriculture
+
+Art. 9
+A moins que le tribunal arbitral n’en décide autrement en raison des circonstances
+particulières de l’affaire, les frais du tribunal sont supportés à parts égales par les
+parties au différend. Le tribunal tient un relevé de tous ses frais et en fournit un état
+final aux parties.
+Art. 10
+Toute Partie ayant, en ce qui concerne l’objet du différend, un intérêt d’ordre juridique susceptible d’être affecté par la décision peut intervenir dans la procédure avec
+le consentement du tribunal.
+Art. 11
+Le tribunal peut connaître et décider des demandes reconventionnelles directement
+liées à l’objet du différend.
+Art. 12
+Les décisions du tribunal arbitral, tant sur la procédure que sur le fond, sont prises à
+la majorité de ses membres.
+Art. 13
+1. Si l’une des parties au différend ne se présente pas devant le tribunal arbitral ou
+ne fait pas valoir ses moyens, l’autre partie peut demander au tribunal de poursuivre
+la procédure et de rendre sa sentence. L’absence d’une partie ou le fait pour une
+partie de ne pas faire valoir ses moyens ne fait pas obstacle au déroulement de la
+procédure.
+2. Avant de prononcer sa sentence définitive, le tribunal arbitral doit s’assurer que
+la demande est fondée en fait et en droit.
+Art. 14
+Le tribunal prononce sa sentence définitive au plus tard cinq mois à partir de la date
+à laquelle il a été créé, à moins qu’il estime nécessaire de prolonger ce délai pour
+une période qui ne devrait pas excéder cinq mois.
+Art. 15
+La sentence définitive du tribunal arbitral est limitée à l’objet du différend et est
+motivée. Elle contient le nom des membres qui y ont pris part et la date à laquelle
+elle a été prononcée. Tout membre du tribunal peut joindre à la sentence l’exposé de
+son opinion individuelle ou dissidente.
+
+28
+
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
+
+0.916.21
+
+Art. 16
+La sentence est obligatoire pour les parties au différend. Elle lie également toute
+Partie intervenant conformément à l’art. 10 dans la mesure où elle a trait à des
+questions au sujet desquelles cette Partie est intervenue. Elle est sans appel, à moins
+que les parties ne soient convenues à l’avance d’une procédure d’appel.
+Art. 17
+Toute contestation pouvant surgir entre les parties liées par la sentence définitive en
+application de l’art. 16 concernant l’interprétation ou l’exécution de la sentence peut
+être soumise par l’une ou l’autre des parties à la décision du tribunal arbitral qui a
+prononcé la sentence.
+B. Règlement de conciliation
+Aux fins du par. 6 de l’art. 20 de la Convention, la procédure de conciliation est la
+suivante:
+Art. 1
+1. Toute demande d’une partie à un différend visant à créer une commission de
+conciliation en application du par. 6 de l’art. 20 est adressée par écrit au secrétariat.
+Le secrétariat en informe immédiatement toutes les Parties.
+2. La commission de conciliation se compose, à moins que les parties n’en décident
+autrement, de cinq membres, chaque partie concernée en désignant deux et le Président étant choisi d’un commun accord par les membres ainsi désignés.
+Art. 2
+En cas de différend entre plus de deux parties, les parties faisant cause commune
+désignent les membres de la commission d’un commun accord.
+Art. 3
+Si, dans un délai de deux mois après la date de réception par le secrétariat de la
+demande écrite visée à l’art. 1, tous les membres n’ont pas été nommés par les
+parties, le Secrétaire général de l’Organisation des Nations Unies procède, à la
+requête d’une partie, aux désignations nécessaires dans un nouveau délai de deux
+mois.
+Art. 4
+Si, dans un délai de deux mois après la nomination du quatrième membre de la
+commission, celle-ci n’a pas choisi son Président, le Secrétaire général de l’Organisation des Nations Unies procède, à la requête d’une partie, à sa désignation dans un
+nouveau délai de deux mois.
+
+29
+
+0.916.21
+
+Agriculture
+
+Art. 5
+1. A moins que les parties au différend n’en décident autrement, la commission de
+conciliation établit ses propres règles de procédure.
+2. Les parties et les membres de la commission sont tenus de protéger le caractère
+confidentiel de tout renseignement qu’ils obtiennent à titre confidentiel au cours de
+la procédure de conciliation.
+Art. 6
+La commission de conciliation prend ses décisions à la majorité des voix de ses
+membres.
+Art. 7
+La commission de conciliation présente, dans les douze mois suivant sa création, un
+rapport contenant ses recommandations de règlement du différend, que les parties
+examinent de bonne foi.
+Art. 8
+En cas de désaccord au sujet de la compétence de la commission de conciliation,
+celle-ci décide si elle est ou non compétente.
+Art. 9
+Les frais de la commission sont supportés par les parties au différend dans des
+proportions dont elles conviennent. La commission tient un relevé de tous ses frais
+et en fournit un état final aux parties.
+
+30
+
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
+
+0.916.21
+
+Champ d’application le 30 novembre 20054
 Etats parties
 
 Ratification
@@ -1785,14 +1823,14 @@ Gambie
 2004
 2004
 
-2
+4
 
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html
 
-27
+31
 
 0.916.21
 
@@ -1895,7 +1933,7 @@ Roumanie
 12 juin
 2 septembre
 
-28
+32
 
 Entrée en vigueur
 
@@ -2160,10 +2198,10 @@ Exclusion territoriale; la présente ratification ne visera pas les Tokélaou ta
 Gouvernement néo-zélandais n’aura pas déposé une déclaration à cet effet.
 Pour le Royaume en Europe
 
-29
+33
 
 0.916.21
 
-30
+34
 
 Agriculture
