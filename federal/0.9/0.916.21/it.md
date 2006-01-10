@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convenzione di Rotterdam del 10 settembre 1998 concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e pesticidi nel commercio internazionale (con all.)"
 lang: "it"
-version: "2005-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20051130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20051130-it-pdf-a.pdf"
+version: "2006-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20060111/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20060111-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea nazionale svizzera il 26 settembre 20012
 Ratificata con strumenti depositati dalla Svizzera il 10 gennaio 2002
 Entrata in vigore per la Svizzera il 24 febbraio 2004
 
-(Stato 14 marzo 2006)
+(Stato 29 agosto 2006)
 
 Le Parti alla presente Convenzione,
 consapevoli degli effetti nocivi che hanno sulla salute umana e sull’ambiente taluni
@@ -1221,166 +1221,18 @@ non rappresenta di per sé motivo sufficiente per includere il prodotto nell’a
 Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
 
 0.916.21
-Allegato III
+Allegato III3
 
-Prodotti chimici soggetti alla procedura di assenso preliminare
-con conoscenza di causa
-Prodotto chimico
+3
 
-Numero CAS
-
-Categoria
-
-2,4,5-T
-Aldrin
-Captafol
-Clordano
-Chlordimeform
-Clorobenzilato
-DDT
-Dieldrin
-Dinoseb e suoi sali
-1,2-dibromoetano (EDB)
-Fluoroacetamide
-HCH (isomeri misti)
-Eptacloro
-Esaclorobenzene
-Lindano
-Composti del mercurio, compresi
-i composti inorganici di mercurio,
-i composti alchilmercurici,
-i composti alchilossiachilici e
-arilmercurici
-Pentaclorofenolo
-Monocrotophos
-(Formulati liquidi solubili della
-sostanza con oltre 600 g di ingrediente attivo/l)
-Methamidophos
-(Formulati liquidi solubili della
-sostanza con oltre 600 g di ingrediente attivo/l)
-Phosphamidon
-(Formulati liquidi solubili della
-sostanza con oltre 1000 g di ingrediente attivo/l)
-
-93-76-5
-309-00-2
-2425-06-1
-57-74-9
-6164-98-3
-510-15-6
-50-29-3
-60-57-1
-88-85-7
-106-93-4
-640-19-7
-608-73-1
-76-44-8
-118-74-1
-58-89-9
-–
-
-Antiparassitario
-Antiparassitario
-Antiparassitario
-Antiparassitario
-Antiparassitario
-Antiparassitario
-Antiparassitario
-Antiparassitario
-Antiparassitario
-Antiparassitario
-Antiparassitario
-Antiparassitario
-Antiparassitario
-Antiparassitario
-Antiparassitario
-Antiparassitario
-
-87-86-5
-6923-22-4
-
-Antiparassitario
-Formulato antiparassitario
-altamente pericoloso
-
-10265-92-6
-
-Formulato antiparassitario
-altamente pericoloso
-
-13171-21-6
-(miscela, (E)&
-(Z) isomeri)
-23783-98-4
-((Z)-isomero)
-297-99-4
-((E)-isomero)
-
-Formulato antiparassitario
-altamente pericoloso
+Non viene pubblicato nella RS (RU 2006 3451). Vedi all. 2 dell'O PIC (OPICChim) del
+10 nov. 2004 (RS 814.82).
 
 21
 
 0.916.21
 
 Agricoltura
-
-Prodotto chimico
-
-Numero CAS
-
-Categoria
-
-Methil-parathion
-(alcuni formulati di concentrati
-emulsionabili di methil-parathion
-(EC) con 19.5 %, 40 %, 50 %, 60 %
-di ingrediente attivo e polveri contenenti 1.5 %, 2 % e 3 % di ingrediente
-attivo)
-Parathion
-(sono inclusi tutti i formulati della
-sostanza – aerosol, polvere per
-aspersione(DP), concentrato
-emulsionabile (EC), granuli (GR)
-e polveri bagnabili (WP) –, escluse
-le sospensioni in capsule (CS))
-Crocidolite
-Bifenili polibromurati (PBB)
-
-298-00-0
-
-Formulato antiparassitario
-altamente pericoloso
-
-56-38-2
-
-Formulato antiparassitario
-altamente pericoloso
-
-12001-28-4
-59080-40-9 (esa-)
-27858-07-7 (otta-)
-13654-09-6 (deca-)
-1336-36-3
-61788-33-8
-126-72-7
-
-Industriale
-Industriale
-
-Bifenili policlorurati (PCB)
-Trifenili policlorurati (PCT)
-Fosfato Tris (2,3-dibromopropil)
-
-22
-
-Industriale
-Industriale
-Industriale
-
-0.916.21
-
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
 
 Allegato IV
 
@@ -1428,6 +1280,9 @@ eventuali misure normative, amministrative o di altro tipo che la Parte proponen
 Parte 2: Informazioni da raccogliere a cura del Segretariato
 Conformemente all’articolo 6 paragrafo 3, il Segretariato assume informazioni utili
 in merito al formulato, tra cui:
+
+22
+
 a.
 
 le caratteristiche fisico-chimiche, tossicologiche ed ecotossicologiche del
@@ -1459,11 +1314,10 @@ ove disponibili, indicazioni sull’entità dell’uso del formulato, quali il n
 g.
 
 altri formulati dell’antiparassitario considerato e gli incidenti da essi occasionati;
-23
+
+Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
 
 0.916.21
-
-Agricoltura
 
 h.
 
@@ -1478,9 +1332,6 @@ Criteri per l’elencazione dei formulati antiparassitari altamente
 pericolosi nell’allegato III
 Nell’esaminare le proposte presentate dal Segretariato in applicazione dell’articolo 6, paragrafo 5, il Comitato di esame dei prodotti chimici terrà conto di quanto
 segue:
-
-24
-
 a.
 
 l’attendibilità delle prove che indicano come l’uso del formulato secondo le
@@ -1507,9 +1358,12 @@ e.
 l’uso illecito intenzionale di un prodotto chimico non rappresenta di per sé
 un motivo sufficiente per includere il prodotto nell’allegato III.
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+23
 
 0.916.21
+
+Agricoltura
+
 Allegato V
 
 Informazioni richieste per la notifica di esportazione
@@ -1556,13 +1410,185 @@ all’autorità nazionale designata della Parte importatrice.
 2. Oltre alle informazioni di cui al paragrafo 1, la Parte esportatrice fornisce i complementi di informazione di cui all’allegato I eventualmente richiesti dalla Parte
 importatrice.
 
+24
+
+Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+
+0.916.21
+Allegato VI4
+
+Composizione delle controversie
+A. Regolamento di arbitrato
+La procedura di arbitrato di cui all’articolo 20 paragrafo 2 (a) della Convenzione di
+Rotterdam concernente la procedura di assenso preliminare con conoscenza di causa
+per taluni prodotti chimici e pesticidi pericolosi nel commercio internazionale si
+svolge nel seguente modo:
+Art. 1
+1. Qualsiasi Parte può ricorrere all’arbitrato conformemente all’articolo 20 della
+Convenzione mediante notifica scritta indirizzata all’altra Parte in causa. La notifica
+è accompagnata dalla domanda corredata dai documenti giustificativi e indica
+l’oggetto dell’arbitrato, in particolare gli articoli della Convenzione la cui interpretazione o applicazione è controversa.
+2. La Parte richiedente notifica al Segretariato che le Parti in causa sottopongono la
+controversia ad arbitrato ai sensi dell’articolo 20. La notifica scritta della Parte
+richiedente è accompagnata dalla domanda e dai documenti giustificativi di cui al
+paragrafo 1. Il Segretariato comunica le informazioni così ricevute a tutte le Parti.
+Art. 2
+1. In caso di controversie fra due Parti viene istituito un tribunale arbitrale composto
+di tre membri.
+2. Ciascuna Parte in causa nomina un arbitro e i due arbitri così nominati designano
+a loro volta di comune accordo il terzo arbitro, il quale assume la presidenza del
+tribunale. Il presidente del tribunale non deve essere cittadino di una delle Parti in
+causa, né avere la sua dimora abituale sul territorio di una di tali Parti, né trovarsi al
+servizio di una di esse, né essersi già occupato della causa ad altro titolo.
+3. In caso di controversie tra più di due Parti, le Parti aventi lo stesso interesse
+nominano un arbitro di comune accordo.
+4. I posti vacanti sono coperti secondo le modalità previste per la nomina iniziale.
+5. Qualora le Parti non si accordino sull’oggetto della controversia prima che venga
+designato il presidente del tribunale arbitrale, sarà quest’ultimo a determinarlo.
+Art. 3
+1. Se entro due mesi dalla data in cui la Parte convenuta ha ricevuto la notifica
+dell’arbitrato una delle Parti in causa non ha nominato un arbitro, l’altra Parte può
+informare il Segretario generale delle Nazioni Unite, che designerà un arbitro entro
+un nuovo termine di due mesi.
+4
+
+Introdotto dalla Dec. n. RC-1/11 della Conferenza delle Parti del 24 set. 2004, in vigore
+per la Svizzera dall'11 gen. 2006 (RU 2006 3445).
+
 25
 
 0.916.21
 
 Agricoltura
 
-Campo d'applicazione il 30 novembre 20053
+2. Se entro due mesi dalla nomina del secondo arbitro non è stato designato il presidente del tribunale arbitrale, il Segretario generale delle Nazioni Unite procede, su
+richiesta di una delle Parti, alla designazione del presidente entro un nuovo termine
+di due mesi.
+Art. 4
+Il tribunale arbitrale pronuncia le proprie decisioni conformemente alle disposizioni
+della presente Convenzione e al diritto internazionale.
+Art. 5
+A meno che le Parti non convengano diversamente, il tribunale arbitrale stabilisce le
+proprie norme di procedura.
+Art. 6
+Su richiesta di una delle Parti, il tribunale arbitrale può raccomandare le misure
+conservative indispensabili.
+Art. 7
+Le Parti in causa agevolano il compito del tribunale arbitrale e in particolare, con
+tutti i mezzi a loro disposizione, esse:
+a)
+
+forniscono al tribunale tutti i documenti, le agevolazioni e le informazioni
+pertinenti; e
+
+b)
+
+lo mettono in grado, ove necessario, di citare testimoni o esperti e di raccogliere la loro testimonianza.
+
+Art. 8
+Le Parti e gli arbitri hanno l’obbligo di salvaguardare il carattere riservato di ogni
+informazione ottenuta in via confidenziale nel corso dei procedimenti del tribunale
+arbitrale.
+Art. 9
+Salvo che il tribunale arbitrale decida diversamente a causa delle particolari circostanze del caso, le spese del tribunale sono suddivise in parti uguali tra le Parti. Il
+tribunale tiene un registro di tutte le proprie spese e ne fornisce un estratto finale alle
+Parti.
+Art. 10
+Ogni Parte avente, per quanto concerne l’oggetto della controversia, un interesse
+d’ordine giuridico suscettibile di essere leso, può intervenire nel procedimento
+previo consenso del tribunale.
+
+26
+
+Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+
+0.916.21
+
+Art. 11
+Il tribunale arbitrale può ascoltare e decidere delle domande riconvenzionali direttamente legate all’oggetto della controversia.
+Art. 12
+Le decisioni procedurali e di merito del tribunale arbitrale sono prese a maggioranza
+dei suoi membri.
+Art. 13
+1. Qualora una delle Parti non si presenti dinanzi al tribunale arbitrale o non difenda
+la sua causa, l’altra Parte può chiedere al tribunale di continuare il procedimento e di
+pronunciare la sua decisione. Il fatto che una delle Parti non sia presente dinanzi al
+tribunale o si astenga dal far valere i propri diritti non costituisce ostacolo al procedimento.
+2. Prima di pronunciare la sentenza definitiva, il tribunale arbitrale accerta che la
+domanda sia fondata in fatto e in diritto.
+Art. 14
+Il tribunale arbitrale pronuncia la sua decisione definitiva entro cinque mesi dalla
+data in cui è stato costituito, salvo che ritenga necessario prolungare tale termine per
+una durata non superiore a cinque mesi.
+Art. 15
+La decisione definitiva del tribunale arbitrale deve limitarsi all’oggetto della controversia e deve essere motivata. Essa contiene i nomi dei membri che hanno partecipato alla deliberazione e la data in cui è stata pronunciata. Ogni membro del tribunale
+può aggiungervi un parere distinto o un’opinione divergente.
+Art. 16
+La sentenza è vincolante per le Parti in causa. L’interpretazione della Convenzione
+data nella sentenza è vincolante anche per ogni Parte interveniente ai sensi
+dell’articolo 10, nella misura in cui la decisione riguarda questioni per le quali
+interviene la Parte. La sentenza è inappellabile, salvo che le Parti in causa abbiano
+previamente convenuto una procedura d’appello.
+Art. 17
+Qualsiasi controversia che potrebbe sorgere fra le Parti vincolate dalla decisione
+definitiva ai sensi dell’articolo 16 per quanto concerne l’interpretazione o l’esecuzione di detta decisione può essere sottoposta da una di tali Parti al tribunale arbitrale che ha pronunciato la decisione definitiva.
+
+27
+
+0.916.21
+
+Agricoltura
+
+B. Regolamento di conciliazione
+La procedura di conciliazione ai sensi dell’articolo 20 paragrafo 6 della Convenzione si svolge nel seguente modo:
+Art. 1
+1. Qualsiasi domanda di una Parte in causa di istituire una commissione di conciliazione conformemente all’articolo 20 paragrafo 6 deve essere indirizzata per iscritto
+al Segretariato, il quale provvederà di conseguenza a informare tutte le Parti.
+2. Salvo che le Parti convengano diversamente, la commissione di conciliazione è
+composta da cinque membri, di cui due nominati da ciascuna Parte coinvolta e un
+presidente nominato congiuntamente da tali membri.
+Art. 2
+In caso di controversie tra più di due Parti, le Parti aventi lo stesso interesse nominano i propri membri della commissione di comune accordo.
+Art. 3
+Se entro due mesi dalla ricezione da parte del Segretariato della richiesta scritta di
+cui all’articolo 1 le Parti non hanno nominato nessun membro, il Segretario generale
+delle Nazioni Unite procede, su richiesta di una Parte, alla nomina dei membri entro
+un nuovo termine di due mesi.
+Art. 4
+Se entro due mesi dalla nomina del quarto membro della commissione di conciliazione non è stato designato il presidente della commissione, il Segretario generale
+delle Nazioni Unite procede, su richiesta di una delle Parti, alla nomina del presidente entro un nuovo termine di due mesi.
+Art. 5
+1. Salvo che le Parti in causa convengano diversamente, la commissione di conciliazione stabilisce le proprie norme di procedura.
+2. Le Parti e i membri della commissione di conciliazione hanno l’obbligo di salvaguardare il carattere riservato di ogni informazione ottenuta in via confidenziale nel
+corso dei procedimenti della commissione.
+Art. 6
+Le decisioni della commissione di conciliazione sono prese a maggioranza dei suoi
+membri.
+
+28
+
+Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+
+0.916.21
+
+Art. 7
+Entro dodici mesi dalla sua istituzione, la commissione di conciliazione presenta un
+rapporto con le sue raccomandazioni per la composizione della controversia, che le
+Parti esaminano in buona fede.
+Art. 8
+In caso di disaccordo sulla competenza della commissione di conciliazione, è la
+stessa commissione a decidere se è competente o meno.
+Art. 9
+Le spese della commissione sono sostenute dalle Parti in causa secondo le proporzioni da esse convenute. La commissione tiene un registro di tutte le proprie spese e
+ne fornisce un estratto finale alle Parti.
+
+29
+
+0.916.21
+
+Agricoltura
+
+Campo d’applicazione il 30 novembre 20055
 Stati partecipanti
 
 Ratifica
@@ -1650,9 +1676,9 @@ Gibuti
 15 giugno
 10 novembre
 
-3
+5
 
-26
+30
 
 Entrata in vigore
 
@@ -2022,7 +2048,7 @@ Entrata in vigore
 2004
 2004
 2004
-27
+31
 
 0.916.21
 
@@ -2076,7 +2102,7 @@ a
 b
 b
 
-28
+32
 
 Entrata in vigore
 
