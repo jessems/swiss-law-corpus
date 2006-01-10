@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Rotterdamer Übereinkommen vom 10. September 1998 über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pestizide im internationalen Handel (mit Anlagen)"
 lang: "de"
-version: "2005-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20051130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20051130-de-pdf-a.pdf"
+version: "2006-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20060111/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20060111-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 26. September 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 2002
 In Kraft getreten für die Schweiz am 24. Februar 2004
 
-(Stand am 14. März 2006)
+(Stand am 29. August 2006)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Bewusstsein der schädlichen Wirkungen bestimmter gefährlicher Chemikalien
@@ -1260,112 +1260,15 @@ d.
 
 berücksichtigen, dass ein absichtlicher Missbrauch für sich allein kein ausreichender Grund für die Aufnahme einer Chemikalie in Anlage III ist.
 
-0.916.21
-
 Rotterdamer Übereinkommen
 
-Anlage III
+0.916.21
+Anlage III3
 
-Dem Verfahren der vorherigen Zustimmung
-nach Inkenntnissetzung unterliegende Chemikalien
-Chemikalie
+3
 
-CAS-Nummer(n)
-
-Kategorie
-
-2,4,5-T
-
-93-76-5
-
-Aldrin
-
-309-00-2
-
-Captafol
-
-2425-06-1
-
-Chlordan
-
-57-74-9
-
-Chlordimeform
-
-6164-98-3
-
-Chlorbenzilat
-
-510-15-6
-
-DDT
-
-50-29-3
-
-Dieldrin
-
-60-57-1
-
-Dinoseb und Dinoseb-Salze
-
-88-85-7
-
-1,2-Dibromethan (EDB)
-
-106-93-4
-
-Fluoracetamid
-
-640-19-7
-
-HCH (gemischte Isomere)
-
-608-73-1
-
-Heptachlor
-
-76-44-8
-
-Hexachlorbenzol
-
-118-74-1
-
-Lindan
-
-58-89-9
-
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-
-Quecksilberverbindungen, einschliesslich
-anorganischer Quecksilberverbindungen,
-Alkyl-Quecksilberverbindungen und
-Alkyloxyalkyl- und Arylquecksilberverbindungen
-Pentachlorphenol
-87-86-5
-Monocrotophos
-(lösliche flüssige Formulierungen des
-Stoffes, deren Wirkstoffgehalt 600 g/l
-übersteigt)
-
-6923-22-4
-
-Pflanzenschutz- und Schädlingsbekämpfungsmittel
-Sehr gefährliche Pflanzenschutzund SchädlingsbekämpfungsmittelFormulierung
+Wird nicht in der SR publiziert (AS 2006 3451). Siehe Anhang 2 der PIC-Verordnung
+vom 10. Nov. 2004 (SR 814.82).
 
 23
 
@@ -1373,73 +1276,6 @@ Sehr gefährliche Pflanzenschutzund SchädlingsbekämpfungsmittelFormulierung
 
 Landwirtschaft
 
-Chemikalie
-
-CAS-Nummer(n)
-
-Kategorie
-
-Methamidophos
-(lösliche flüssige Formulierungen des
-Stoffes, deren Wirkstoffgehalt 600 g/l
-übersteigt)
-Phosphamidon
-(lösliche flüssige Formulierungen des
-Stoffes, deren Wirkstoffgehalt 1000 g/l
-übersteigt)
-
-10265-92-6
-
-Sehr gefährliche Pflanzenschutzund SchädlingsbekämpfungsmittelFormulierung
-
-13171-21-6
-Sehr gefährliche Pflanzenschutz(Gemisch, [E] & und Schädlingsbekämpfungsmittel[Z]-Isomere)
-Formulierung
-23783-98-4
-([Z]-Isomer)
-97-99-4
-([E]-Isomer)
-Methylparathion
-298-00-0
-Sehr gefährliche Pflanzenschutz(bestimmte Formulierungen emulgierund Schädlingsbekämpfungsmittelbarer Parathion-methyl-Konzentrate mit
-Formulierung
-einem Wirkstoffgehalt von 19,5 %, 40 %,
-50 %, 60 % und Stäuben mit einem
-Wirkstoffgehalt von 1,5 %, 2 % und 3 %)
-Parathion
-56-38-2
-Sehr gefährliche Pflanzenschutz(alle Formulierungen – Aerosole,
-und Schädlingsbekämpfungsmittelverstäubbares Pulver, emulgierbares
-Formulierung
-Konzentrat, Granulat und Spritzpulver –
-dieses Stoffes sind eingeschlossen, jedoch
-keine Kapselsuspensionen)
-Krokydolith
-12001-28-4
-Industriechemikalie
-Polybromierte Biphenyle (PBB)
-36355-01-8
-Industriechemikalie
-(hexa-)
-27858-07-7
-(octa-)
-13654-09-6
-(deca-)
-Polychlorierte Biphenyle (PCB)
-1336-36-3
-Industriechemikalie
-Polychlorierte Terphenyle (PCT)
-61788-33-8
-Industriechemikalie
-Tris(2,3-dibrompropyl)phosphat
-126-72-7
-Industriechemikalie
-
-24
-
-Rotterdamer Übereinkommen
-
-0.916.21
 Anlage IV
 
 Informationen und Kriterien für die Aufnahme
@@ -1487,6 +1323,9 @@ Teil 2:
 Vom Sekretariat zu sammelnde Informationen
 Nach Artikel 6 Absatz 3 hat das Sekretariat zweckdienliche Informationen über die
 Formulierung zu sammeln, unter anderem:
+
+24
+
 a.
 
 über die physikalisch-chemischen, toxikologischen und ökotoxikologischen
@@ -1510,11 +1349,10 @@ oder internationalen Quellen stammende Informationen;
 e.
 
 Bewertungen der Risiken und/oder der Gefährlichkeit, soweit vorhanden;
-25
+
+Rotterdamer Übereinkommen
 
 0.916.21
-
-Landwirtschaft
 
 f.
 
@@ -1540,9 +1378,6 @@ Kriterien für die Aufnahme sehr gefährlicher Pflanzenschutz- und
 Schädlingsbekämpfungsmittel-Formulierungen in Anlage III
 Bei der Prüfung der vom Sekretariat übermittelten Vorschläge nach Artikel 6
 Absatz 5 hat der Chemikalienprüfungsausschuss Folgendes zu berücksichtigen:
-
-26
-
 a.
 
 die Zuverlässigkeit der Nachweise dafür, dass die gemeldeten Vorfälle durch
@@ -1568,9 +1403,12 @@ e.
 dass ein absichtlicher Missbrauch für sich allein kein ausreichender Grund
 für die Aufnahme einer Formulierung in Anlage III ist.
 
-Rotterdamer Übereinkommen
+25
 
 0.916.21
+
+Landwirtschaft
+
 Anlage V
 
 Erforderliche Informationen für Ausfuhrnotifikationen
@@ -1615,13 +1453,191 @@ der zuständigen bezeichneten nationalen Behörde der ausführenden Vertragspart
 2. Neben den in Absatz 1 bezeichneten Informationen hat die ausführende Vertragspartei auf Ersuchen der einführenden Vertragspartei auch die in Anlage I genannten
 weiteren Informationen bereitzustellen.
 
+26
+
+Rotterdamer Übereinkommen
+
+0.916.21
+Anlage VI4
+
+Beilegung von Streitigkeiten
+A. Schiedsverfahren
+Für die Zwecke des Artikels 20 Absatz 2 (a) des Rotterdamer Übereinkommens über
+das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
+gefährliche Chemikalien sowie Pestizide im internationalen Handel wird folgendes
+Schiedsverfahren beschlossen:
+Art. 1
+1. Gemäss Artikel 20 des Übereinkommens kann eine Vertragspartei durch schriftliche Notifikation an die andere Streitpartei das Schiedsverfahren in Anspruch
+nehmen. Die Notifikation ist durch eine Klageschrift sowie durch sachdienliche
+Unterlagen zu ergänzen und hat den Streitgegenstand einschliesslich und insbesondere der Artikel des Übereinkommens, deren Auslegung oder Anwendung strittig
+ist, zu bezeichnen.
+2. Die Antrag stellende Vertragspartei notifiziert dem Sekretariat, dass die Vertragsparteien sich darauf geeinigt haben, die Streitigkeit nach Artikel 20 einem
+Schiedsverfahren zu unterwerfen. Die schriftliche Notifikation der Antrag stellenden
+Vertragspartei ist durch die Klageschrift sowie durch die sachdienlichen Unterlagen
+im Sinne von Absatz 1 zu ergänzen. Das Sekretariat leitet die auf diesem Weg
+erhaltenen Informationen an alle Vertragsparteien des Übereinkommens weiter.
+Art. 2
+1. Bei Streitigkeiten zwischen zwei Vertragsparteien wird ein Schiedsgericht
+bestellt. Das Schiedsgericht besteht aus drei Mitgliedern.
+2. Jede an der Streitigkeit beteiligte Vertragspartei bestellt einen Schiedsrichter, und
+die beiden so bestellten Schiedsrichter ernennen einvernehmlich den dritten Schiedsrichter zum Vorsitzenden des Gerichts. Dieser darf nicht Staatsangehöriger einer der
+Streitparteien sein, nicht seinen ständigen Aufenthalt im Hoheitsgebiet einer dieser
+Parteien haben, nicht bei einer von ihnen im Dienst stehen und sich in keiner anderen Eigenschaft mit der Streitigkeit befasst haben.
+3. Bei Streitigkeiten zwischen mehr als zwei Vertragsparteien bestellen die Parteien
+derselben Interessensgruppe einvernehmlich einen Schiedsrichter.
+4. Vakanzen werden entsprechend dem Verfahren für die erste Bestellung neu
+besetzt.
+
+4
+
+Eingefügt durch den Beschluss Nr. RC-1/11 der Vertragsparteienkonferenz vom
+24. Sept. 2004, in Kraft getreten für die Schweiz am 11. Januar 2006 (AS 2006 3445).
+
 27
 
 0.916.21
 
 Landwirtschaft
 
-Geltungsbereich am 30. November 20053
+5. Ergibt sich zwischen den Parteien vor der Ernennung des Vorsitzenden des
+Schiedsgerichts keine Einigung über den Streitgegenstand, so wird der Streitgegenstand durch das Schiedsgericht festgelegt.
+Art. 3
+1. Hat eine der Streitparteien nicht binnen zwei Monaten, nachdem die Gegenpartei
+die Notifikation über das Schiedsverfahren erhalten hat, einen Schiedsrichter
+bestellt, so kann die andere Partei den Generalsekretär der Vereinten Nationen
+davon in Kenntnis setzen, der die Ernennung binnen einer weiteren Frist von zwei
+Monaten vornimmt.
+2. Ist der Vorsitzende des Schiedsgerichts nicht binnen zwei Monaten nach der
+Bestellung des zweiten Schiedsrichters ernannt, so ernennt der Generalsekretär der
+Vereinten Nationen auf Ersuchen einer der Parteien den Vorsitzenden binnen einer
+weiteren Frist von zwei Monaten.
+Art. 4
+Das Schiedsgericht trifft seine Entscheidungen in Übereinstimmung mit dem Übereinkommen und nach Massgabe des Völkerrechts.
+Art. 5
+Sofern die Streitparteien nichts anderes vereinbaren, legt das Schiedsgericht seine
+Verfahrensordnung selbst fest.
+Art. 6
+Auf Ersuchen einer der Streitparteien kann das Schiedsgericht dringende einstweilige Schutzmassnahmen empfehlen.
+Art. 7
+Die Streitparteien erleichtern die Arbeit des Schiedsgerichts und werden insbesondere mit allen ihnen zur Verfügung stehenden Mitteln:
+(a) dem Schiedsgericht alle sachdienlichen Dokumente vorlegen, Auskünfte
+erteilen und Erleichterungen einräumen; und
+(b) dem Schiedsgericht die Möglichkeit geben, soweit nötig Zeugen oder Sachverständige zu laden und ihre Aussagen einzuholen.
+Art. 8
+Die Streitparteien und Schiedsrichter sind verpflichtet, vertrauliche Informationen,
+von denen sie im Laufe des Schiedsverfahrens Kenntnis erhalten, vertraulich zu
+behandeln.
+
+28
+
+Rotterdamer Übereinkommen
+
+0.916.21
+
+Art. 9
+Sofern das Schiedsgericht nicht wegen der besonderen Umstände des Einzelfalls
+etwas anderes beschliesst, werden die Kosten des Gerichts von den Streitparteien zu
+gleichen Teilen getragen. Das Gericht verzeichnet alle seine Kosten und legt den
+Streitparteien eine Schlussabrechnung vor.
+Art. 10
+Hat eine Vertragspartei ein rechtliches Interesse an dem Streitgegenstand, das durch
+die Entscheidung des Falles berührt werden könnte, so kann sie mit Zustimmung des
+Schiedsgerichts dem Verfahren beitreten.
+Art. 11
+Das Schiedsgericht kann über Gegenklagen, die mit dem Streitgegenstand unmittelbar in Zusammenhang stehen, verhandeln und entscheiden.
+Art. 12
+Das Schiedsgericht entscheidet über Verfahren und Inhalt mit der Mehrheit seiner
+Mitglieder.
+Art. 13
+1. Versäumt es eine der Streitparteien, vor dem Schiedsgericht zu erscheinen oder
+sich in der Sache zu äussern, so kann die andere Streitpartei das Gericht ersuchen,
+das Verfahren fortzusetzen und seinen Schiedsspruch zu fällen. Die Abwesenheit
+oder das Versäumnis einer Partei, sich zu der Sache zu äussern, stellt kein Hindernis
+für das Verfahren dar.
+2. Bevor der Schiedsspruch gefällt wird, hat sich das Schiedsgericht davon zu
+überzeugen, dass die Klage inhaltlich und rechtlich wohl begründet ist.
+Art. 14
+Das Schiedsgericht fällt seinen Schiedsspruch binnen fünf Monaten nach dem Zeitpunkt, in dem es gebildet wurde; hält es jedoch eine Verlängerung dieser Frist für
+notwendig, so darf diese fünf Monate nicht überschreiten.
+Art. 15
+Der Schiedsspruch des Schiedsgerichts hat sich auf den Streitgegenstand zu
+beschränken und ist mit einer Begründung zu versehen. Die Namen der Mitglieder
+des Schiedsgerichts sowie das Datum, an dem der Schiedsspruch gefällt wurde, sind
+anzugeben. Jedes Mitglied des Schiedsgerichts kann dem Schiedsspruch eine eigene
+oder abweichende Stellungnahme beifügen.
+
+29
+
+0.916.21
+
+Landwirtschaft
+
+Art. 16
+Der Schiedsspruch ist für die Streitparteien bindend. Die im Schiedsspruch dargelegte Auslegung des Übereinkommens ist auch für Vertragsparteien bindend, die
+gemäss Artikel 10 dem Verfahren beigetreten sind, soweit der Schiedsspruch sich
+auf Interessen bezieht, derentwegen sich die betreffenden Vertragsparteien am
+Verfahren beteiligt haben. Der Schiedsspruch ist unanfechtbar, es sei denn, die
+Streitparteien haben sich vorgängig auf ein Berufungsverfahren geeinigt.
+Art. 17
+Streitigkeiten zwischen den gemäss Artikel 16 an den Schiedsspruch gebundenen
+Parteien über die Auslegung oder die Vollstreckung des Schiedsspruchs können von
+jeder Partei dem Schiedsgericht, das den Spruch gefällt hat, unterbreitet werden.
+
+B. Vergleichsverfahren
+Für die Zwecke des Artikels 20 Absatz 6 des Übereinkommens wird folgendes
+Vergleichsverfahren beschlossen:
+Art. 1
+1. Das Ersuchen einer Streitpartei um Einsetzung einer Vergleichskommission im
+Sinne von Artikel 20 Absatz 6 ist schriftlich an das Sekretariat zu richten. Das
+Sekretariat setzt alle anderen Vertragsparteien unverzüglich davon in Kenntnis.
+2. Sofern zwischen den Parteien nichts anderes vereinbart wurde, setzt sich die
+Vergleichskommission aus fünf Mitgliedern zusammen. Jede Partei bestellt je zwei
+Mitglieder der Kommission, und die so bestellten Mitglieder ernennen einvernehmlich den Vorsitzenden der Kommission.
+Art. 2
+Bei Streitigkeiten zwischen mehr als zwei Vertragsparteien bestellen die Parteien
+derselben Interessensgruppe einvernehmlich die sie vertretenden Kommissionsmitglieder.
+Art. 3
+Hat eine der Parteien nicht binnen zwei Monaten, nachdem das Sekretariat das
+schriftliche Ersuchen gemäss Artikel 1 erhalten hat, ihre Kommissionsmitglieder
+bestellt, so nimmt der Generalsekretär der Vereinten Nationen auf Ersuchen einer
+der Parteien binnen einer weiteren Frist von zwei Monaten deren Ernennung vor.
+Art. 4
+Ist der Vorsitzende der Vergleichskommission nicht binnen zwei Monaten nach der
+Bestellung des vierten Mitglieds der Kommission ernannt, so ernennt der General-
+
+30
+
+Rotterdamer Übereinkommen
+
+0.916.21
+
+sekretär der Vereinten Nationen auf Ersuchen einer der Parteien den Vorsitzenden
+binnen einer weiteren Frist von zwei Monaten.
+Art. 5
+1. Sofern die Streitparteien nichts anderes vereinbaren, legt die Vergleichskommission ihre Verfahrensordnung selbst fest.
+2. Die Streitparteien und Mitglieder der Vergleichskommission sind verpflichtet,
+vertrauliche Informationen, von denen sie im Laufe des Vergleichsverfahrens
+Kenntnis erhalten, vertraulich zu behandeln.
+Art. 6
+Die Vergleichskommission entscheidet mit der Mehrheit ihrer Mitglieder.
+Art. 7
+Innerhalb von zwölf Monaten nach ihrer Einsetzung erstellt die Vergleichskommission einen Bericht mit Empfehlungen zur Beilegung der Streitigkeit, die von den
+Parteien nach Treu und Glauben in Erwägung zu ziehen sind.
+Art. 8
+Bei Meinungsverschiedenheiten über die Zuständigkeit der Vergleichskommission
+in einer Sache, die ihr vorgelegt wurde, entscheidet die Kommission.
+Art. 9
+Die Kosten der Vergleichskommission werden von den Streitparteien zu zwischen
+ihnen vereinbarten Teilen getragen. Die Kommission verzeichnet alle ihre Kosten
+und legt den Streitparteien eine Schlussabrechnung vor.
+
+31
+
+0.916.21
+
+Landwirtschaft
+
+Geltungsbereich am 30. November 20055
 Vertragsstaaten
 
 Ratifikation
@@ -1646,7 +1662,7 @@ Chile
 China
 Macau
 Cook-Inseln
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemarka
 Deutschland
 Dschibuti
@@ -1812,9 +1828,9 @@ Jordanien
 24. Februar
 2004
 
-3
+5
 
-28
+32
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
@@ -2040,7 +2056,7 @@ Slowenien
 2005
 24. Februar
 2004
-29
+33
 
 0.916.21
 
@@ -2140,7 +2156,7 @@ a
 b
 c
 
-30
+34
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
