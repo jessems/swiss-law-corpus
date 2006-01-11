@@ -4,49 +4,49 @@ sr: "0.401"
 eli: "https://fedlex.data.admin.ch/eli/cc/1949/334_334_338"
 title: "Verfassung der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur vom 16. November 1945"
 lang: "de"
-version: "2002-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/334_334_338/20020920/de/pdf-a/fedlex-data-admin-ch-eli-cc-1949-334_334_338-20020920-de-pdf-a.pdf"
+version: "2006-01-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/334_334_338/20060112/de/pdf-a/fedlex-data-admin-ch-eli-cc-1949-334_334_338-20060112-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung 1
 
+0.401
+
 Verfassung
 der Organisation der Vereinten Nationen
 für Erziehung, Wissenschaft und Kultur
-
-0.401
-
 Unterzeichnet in London am 16. November 1945
 Von der Bundesversammlung genehmigt am 8. Dezember 19482
 Schweizerische Annahmeurkunde hinterlegt am 28. Januar 1949
 In Kraft getreten für die Schweiz am 28. Januar 1949
 
-(Stand am 22. Oktober 2002)
+(Stand am 28. Februar 2006)
 
 Die Regierungen der an dieser Verfassung beteiligten Staaten erklären im Namen
 ihrer Völker:
 dass Kriege ihren Ursprung in der Seele des Menschen haben und daher die Schutzwehr des Friedens gleichfalls in der Seele des Menschen errichtet werden muss;
 dass das mangelnde gegenseitige Verstehen der Völker im Laufe der Geschichte
-stets Argwohn und Misstrauen zwischen den Nationen hervorgerufen hat, so dass ihre Meinungsverschiedenheiten allzu oft zu Kriegen geführt haben;
-dass der grosse und schreckliche Krieg, der soeben zu Ende gegangen ist, nur dadurch möglich wurde, dass das demokratische Ideal der Würde, der Gleichheit und
-der gegenseitigen Achtung des Menschen verleugnet wurde, um an seine Stelle, unter Ausbeutung von Unwissenheit und Vorurteilen, die Lehre von der Ungleichheit
-der Rassen und der Menschen zu setzen;
+stets Argwohn und Misstrauen zwischen den Nationen hervorgerufen hat, so dass
+ihre Meinungsverschiedenheiten allzu oft zu Kriegen geführt haben;
+dass der grosse und schreckliche Krieg, der soeben zu Ende gegangen ist, nur
+dadurch möglich wurde, dass das demokratische Ideal der Würde, der Gleichheit
+und der gegenseitigen Achtung des Menschen verleugnet wurde, um an seine Stelle,
+unter Ausbeutung von Unwissenheit und Vorurteilen, die Lehre von der Ungleichheit der Rassen und der Menschen zu setzen;
 dass weite Ausbreitung der Kultur und Erziehung aller zu Gerechtigkeit, Freiheit
 und Friedfertigkeit für die Würde des Menschen unerlässlich sind und eine heilige
 Verpflichtung bedeuten, die alle Völker im Geiste gegenseitiger Hilfeleistung und
 eines gemeinsamen Anliegens zu erfüllen haben;
 dass ein Frieden, der nur auf wirtschaftlichen und politischen Vereinbarungen der
-Regierungen beruht, sich nicht der einstimmigen, dauernden und aufrichtigen Zustimmung der Völker zu erfreuen vermag, vielmehr der Frieden auf der geistigen
+Regierungen beruht, sich nicht der einstimmigen, dauernden und aufrichtigen
+Zustimmung der Völker zu erfreuen vermag, vielmehr der Frieden auf der geistigen
 und moralischen Solidarität der Menschheit aufgebaut werden muss.
-Aus diesen Überlegungen und im Glauben an den Wert ungeschmälerter und gleicher Bildungsmöglichkeit für alle, uneingeschränkter Erforschung objektiver Wahrheit und des freien Austausches von Ideen und Kenntnissen, sind die an dieser Verfassung beteiligten Staaten übereingekommen und entschlossen, die Beziehungen
-zwischen ihren Völkern zu entwickeln und zu vermehren zum Zwecke grösseren
+Aus diesen Überlegungen und im Glauben an den Wert ungeschmälerter und gleicher Bildungsmöglichkeit für alle, uneingeschränkter Erforschung objektiver Wahrheit und des freien Austausches von Ideen und Kenntnissen, sind die an dieser
+Verfassung beteiligten Staaten übereingekommen und entschlossen, die Beziehungen zwischen ihren Völkern zu entwickeln und zu vermehren zum Zwecke grösseren
 wechselseitigen Verstehens und tieferen und vollständigeren Kennenlernens des
 Völkerlebens.
 Infolgedessen begründen sie hiermit die Organisation der Vereinten Nationen für
-Erziehung, Wissenschaft und Kultur, um auf diese Weise, durch die Zusammenarbeit der Völker der Welt auf den Gebieten der Erziehung, der Wissenschaft und der
-Kultur, schrittweise die Ziele des internationalen Friedens und der gemeinsamen
-AS 1949 I 334; BBl 1948 II 1223
+Erziehung, Wissenschaft und Kultur, um auf diese Weise, durch die ZusammenAS 1949 I 334; BBl 1948 II 1223
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
@@ -59,8 +59,11 @@ AS 1949 I 333
 
 Schule – Wissenschaft – Kultur
 
+arbeit der Völker der Welt auf den Gebieten der Erziehung, der Wissenschaft und
+der Kultur, schrittweise die Ziele des internationalen Friedens und der gemeinsamen
 Wohlfahrt der Menschheit zu verwirklichen, um deretwillen die Organisation der
-Vereinten Nationen, wie in deren Satzung ausdrücklich hervorgehoben ist, ins Leben gerufen wurde.
+Vereinten Nationen, wie in deren Satzung3 ausdrücklich hervorgehoben ist, ins
+Leben gerufen wurde.
 Art. I
 
 Zweck und Aufgaben
@@ -69,10 +72,10 @@ Zweck und Aufgaben
 Sicherheit zu leisten, und zwar durch die Förderung der Zusammenarbeit zwischen
 den Völkern auf dem Wege der Erziehung, der Wissenschaft und Kultur, um auf
 diese Weise in der ganzen Welt die Beachtung der Gerechtigkeit, des Gesetzes, der
-Menschenrechte und der grundlegenden Freiheiten für alle zu sichern, ohne
-Rücksicht auf Rasse, Geschlecht, Sprache oder Religion, wie dies die Satzung der
-Vereinten Nationen für alle Völker vorsieht.
+Menschenrechte und der grundlegenden Freiheiten für alle zu sichern, ohne Rücksicht auf Rasse, Geschlecht, Sprache oder Religion, wie dies die Satzung der Vereinten Nationen für alle Völker vorsieht.
 2. Zu diesem Zwecke will die Organisation:
+
+3
 
 2
 
@@ -91,8 +94,8 @@ werden;
 durch Förderung der Zusammenarbeit unter den Nationen zum Zwecke
 der schrittweisen Verwirklichung des Ideals gleicher Erziehungsmöglichkeiten für alle, ohne Unterschied der Rasse, des Geschlechtes oder
 irgendwelcher wirtschaftlicher oder sozialer Umstände;
-durch Anregung von Erziehungsmethoden, die am besten dazu geeignetsind, die Kinder in der ganzen Welt auf die Verantwortlichkeit des
-freien Menschen vorzubereiten;
+durch Anregung von Erziehungsmethoden, die am besten dazu geeignet
+sind, die Kinder in der ganzen Welt auf die Verantwortlichkeit des freien Menschen vorzubereiten;
 
 c.
 
@@ -104,17 +107,20 @@ Nationen abzuschliessenden internationalen Abkommen;
 durch Förderung der Zusammenarbeit zwischen den Nationen auf allen
 Gebieten geistiger Tätigkeit, darunter auch des internationalen Austausches von Vertretern der Erziehung, der Wissenschaft und der Kultur
 sowie des Austausches von Veröffentlichungen und Gegenständen von
-künstlerischem oder wissenschaftlichem Interesse und anderem nützlichem Informationsmaterial;
+
+SR 0.120
 
 Verfassung der Unesco
 
 0.401
 
+künstlerischem oder wissenschaftlichem Interesse und anderem nützlichem Informationsmaterial;
 durch Einführung von Methoden internationaler Zusammenarbeit, die
 den Völkern aller Länder das von jedem von ihnen gedruckte und veröffentlichte Material zugänglich machen.
-3. Um den Mitgliedstaaten der Organisation die Unabhängigkeit, Unversehrtheit und
-schöpferische Mannigfaltigkeit ihrer Kulturen und Erziehungssysteme zu sichern, ist
-es der Organisation untersagt, sich in Angelegenheiten einzumischen, die im wesentlichen zur inneren Zuständigkeit der Mitgliedstaaten gehören.
+3. Um den Mitgliedstaaten der Organisation die Unabhängigkeit, Unversehrtheit
+und schöpferische Mannigfaltigkeit ihrer Kulturen und Erziehungssysteme zu
+sichern, ist es der Organisation untersagt, sich in Angelegenheiten einzumischen, die
+im wesentlichen zur inneren Zuständigkeit der Mitgliedstaaten gehören.
 Art. II
 
 Mitgliedschaft
@@ -122,27 +128,28 @@ Mitgliedschaft
 1. Die Mitgliedschaft der Organisation der Vereinten Nationen bringt das Recht auf
 Mitgliedschaft der Organisation der Vereinten Nationen für Erziehung, Wissenschaft
 und Kultur mit sich.
-2. Vorbehaltlich der Bestimmungen des zwischen dieser Organisation und der Organisation der Vereinten Nationen abzuschliessenden Abkommens, dessen Genehmigung entsprechend Artikel X dieser Verfassung zu erfolgen hat, können Staaten, die
-nicht Mitglieder der Vereinten Nationen sind, als Mitglieder der Organisation aufgenommen werden, und zwar auf Empfehlung des Exekutivrates durch eine Zweidrittelmehrheit der Generalkonferenz.
-3.3 Gebiete oder Gebietsgruppen, die für ihre auswärtigen Beziehungen nicht selber
+2. Vorbehaltlich der Bestimmungen des zwischen dieser Organisation und der
+Organisation der Vereinten Nationen abzuschliessenden Abkommens, dessen
+Genehmigung entsprechend Artikel X dieser Verfassung zu erfolgen hat, können
+Staaten, die nicht Mitglieder der Vereinten Nationen sind, als Mitglieder der Organisation aufgenommen werden, und zwar auf Empfehlung des Exekutivrates durch
+eine Zweidrittelmehrheit der Generalkonferenz.
+3.4 Gebiete oder Gebietsgruppen, die für ihre auswärtigen Beziehungen nicht selber
 verantwortlich sind, können mit Zweidrittelmehrheit der an der Generalkonferenz
-anwesenden und an der Abstimmung teilnehmenden Mitglieder als assoziierte Mitglieder aufgenommen werden, sofern die Beitrittsgesuche im Namen dieser Gebiete
-oder Gebietsgruppen von den für ihre auswärtigen Beziehungen verantwortlichen
-Mitgliedstaaten oder Behörden gestellt werden. Die Generalkonferenz bestimmt Art
-und Umfang der Rechte und Pflichten der assoziierten Mitglieder.
-4.4 Die von der Ausübung ihrer Rechte und Privilegien als Mitglieder der Organisation der Vereinten Nationen suspendierten Mitgliedstaaten werden auf Ansuchen der
+anwesenden und an der Abstimmung teilnehmenden Mitglieder als assoziierte
+Mitglieder aufgenommen werden, sofern die Beitrittsgesuche im Namen dieser
+Gebiete oder Gebietsgruppen von den für ihre auswärtigen Beziehungen verantwortlichen Mitgliedstaaten oder Behörden gestellt werden. Die Generalkonferenz
+bestimmt Art und Umfang der Rechte und Pflichten der assoziierten Mitglieder.
+4.5 Die von der Ausübung ihrer Rechte und Privilegien als Mitglieder der Organisation der Vereinten Nationen suspendierten Mitgliedstaaten werden auf Ansuchen der
 Organisation in ihren Rechten und Privilegien in der Organisation eingestellt.
-5.5 Mitgliedstaaten der Organisation, die aus der Organisation der Vereinten Nationen ausgeschlossen werden, verlieren ohne weiteres die Mitgliedschaft der Organisation.
-6.6 Jeder Mitgliedstaat oder jedes assoziierte Mitglied kann nach erfolgter Mitteilung an den Generaldirektor aus der Organisation austreten. Der Austritt wird auf
+5.6 Mitgliedstaaten der Organisation, die aus der Organisation der Vereinten Nationen ausgeschlossen werden, verlieren ohne weiteres die Mitgliedschaft der Organisation.
+6.7 Jeder Mitgliedstaat oder jedes assoziierte Mitglied kann nach erfolgter Mitteilung an den Generaldirektor aus der Organisation austreten. Der Austritt wird auf
 den 31. Dezember des Jahres wirksam, das auf das Jahr folgt, in dessen Verlauf die
-Mitteilung erfolgte. Er berührt die im Zeitpunkt der Wirksamkeit des Austritts gegenüber der Organisation bestehenden finanziellen Verpflichtungen des betreffenden
-Staates nicht. Beim Austritt assoziierter Mitglieder hat die Mitteilung in ihrem Namen durch die für ihre auswärtigen Beziehungen verantwortlichen Mitgliedstaaten
-oder Behörden zu erfolgen.
-
-3
+Mitteilung erfolgte. Er berührt die im Zeitpunkt der Wirksamkeit des Austritts
+gegenüber der Organisation bestehenden finanziellen Verpflichtungen des betreffenden Staates nicht. Beim Austritt assoziierter Mitglieder hat die Mitteilung in ihrem
 4
 5
 6
+7
 
 Geändert durch die Generalkonferenz der Unesco (AS 1956 117).
 Ursprünglich Ziff. 3.
@@ -153,9 +160,10 @@ Eingefügt durch die Generalkonferenz der Unesco (AS 1956 117).
 
 0.401
 
-Art. III
-
 Schule – Wissenschaft – Kultur
+
+Namen durch die für ihre auswärtigen Beziehungen verantwortlichen Mitgliedstaaten oder Behörden zu erfolgen.
+Art. III
 
 Organe
 
@@ -169,28 +177,28 @@ A. Zusammensetzung
 Befragung des Nationalen Ausschusses, wenn ein solcher besteht, oder der Anstalten
 und Körperschaften für Erziehung, Wissenschaft und Kultur.
 B. Aufgaben
-2.7 Die Generalkonferenz bestimmt die Politik und die allgemeinen Richtlinien für
+2.8 Die Generalkonferenz bestimmt die Politik und die allgemeinen Richtlinien für
 die Tätigkeit der Organisation. Sie entscheidet über die vom Exekutivrat unterbreiteten Pläne.
-3.8 Die Generalkonferenz bringt nötigenfalls gemäss dem von ihr aufgestellten Reglement zwischenstaatliche Konferenzen über Fragen der Erziehung, der Naturund
-Geisteswissenschaften oder über die Verbreitung des Wissens ein. Die Generalkonferenz oder der Exekutivrat können über die gleichen Fragen gemäss dem von der Generalkonferenz aufgestellten Reglement auch Konferenzen ohne zwischenstaatlichen
-Charakter einberufen.
-4. Die Generalkonferenz soll, bei Annahme der den Mitgliedstaaten zu unterbreitenden Vorschläge, zwischen Empfehlungen an die Mitgliedstaaten und von den Mitgliedstaaten zu ratifizierenden internationalen Abkommen unterscheiden. Im ersteren
-Falle genügt einfache Stimmenmehrheit, im letzteren Falle ist eine Zweidrittelmehrheit erforderlich. Jeder der Mitgliedstaaten hat die Empfehlungen oder Abkommen
-binnen einem Jahre nach Schluss der Tagung der Generalkonferenz, an der sie angenommen worden sind, den zuständigen nationalen Stellen vorzulegen.
-5.9 Unter Vorbehalt der Bestimmung von Artikel V 5 c berät die Generalkonferenz
+3.9 Die Generalkonferenz bringt nötigenfalls gemäss dem von ihr aufgestellten
+Reglement zwischenstaatliche Konferenzen über Fragen der Erziehung, der Naturund Geisteswissenschaften oder über die Verbreitung des Wissens ein. Die Generalkonferenz oder der Exekutivrat können über die gleichen Fragen gemäss dem von
+der Generalkonferenz aufgestellten Reglement auch Konferenzen ohne zwischenstaatlichen Charakter einberufen.
+4. Die Generalkonferenz soll, bei Annahme der den Mitgliedstaaten zu unterbreitenden Vorschläge, zwischen Empfehlungen an die Mitgliedstaaten und von den
+Mitgliedstaaten zu ratifizierenden internationalen Abkommen unterscheiden. Im
+ersteren Falle genügt einfache Stimmenmehrheit, im letzteren Falle ist eine Zweidrittelmehrheit erforderlich. Jeder der Mitgliedstaaten hat die Empfehlungen oder
+Abkommen binnen einem Jahre nach Schluss der Tagung der Generalkonferenz, an
+der sie angenommen worden sind, den zuständigen nationalen Stellen vorzulegen.
+5.10 Unter Vorbehalt der Bestimmung von Artikel V 5 c berät die Generalkonferenz
 die Organisation der Vereinten Nationen über die erzieherischen, wissenschaftlichen
 und kulturellen Gesichtspunkte der die Vereinten Nationen interessierenden Fragen
 auf Grund der von den zuständigen Stellen der beiden Organisationen vereinbarten
 Bestimmungen und Verfahrensvorschriften.
-6.10 Die Generalkonferenz nimmt die der Organisation von den Mitgliedstaaten
-übermittelten Berichte über die Massnahmen, die sie auf Grund der in Absatz 4 erwähnten Empfehlungen und Übereinkommen getroffen haben, oder, sofern sie dies
-beschliesst, zusammenfassende Analysen dieser Berichte zur Prüfung entgegen.
-7. Die Generalkonferenz wählt die Mitglieder des Exekutivrates und ernennt, auf
-Empfehlung des Rates, den Generaldirektor.
-7
+6.11 Die Generalkonferenz nimmt die der Organisation von den Mitgliedstaaten
+übermittelten Berichte über die Massnahmen, die sie auf Grund der in Absatz 4
+
 8
 9
 10
+11
 
 4
 
@@ -203,15 +211,20 @@ Verfassung der Unesco
 
 0.401
 
-C.11 Abstimmung
-8. a.12 Jeder Mitgliedstaat verfügt in der Generalkonferenz über eine Stimme. Die
-Beschlüsse werden mit einfacher Mehrheit gefasst, abgesehen von den Fällen, in denen nach den Bestimmungen dieser Verfassung oder nach dem Geschäftsreglement der Generalkonferenz eine Zweidrittelmehrheit erforderlich
-ist. Die Mehrheit wird nach der Zahl der anwesenden und an der Abstimmung teilnehmenden Mitglieder berechnet.
+erwähnten Empfehlungen und Übereinkommen getroffen haben, oder, sofern sie
+dies beschliesst, zusammenfassende Analysen dieser Berichte zur Prüfung entgegen.
+7. Die Generalkonferenz wählt die Mitglieder des Exekutivrates und ernennt, auf
+Empfehlung des Rates, den Generaldirektor.
+C.12 Abstimmung
+8. a.13 Jeder Mitgliedstaat verfügt in der Generalkonferenz über eine Stimme. Die
+Beschlüsse werden mit einfacher Mehrheit gefasst, abgesehen von den Fällen, in denen nach den Bestimmungen dieser Verfassung oder nach dem
+Geschäftsreglement der Generalkonferenz eine Zweidrittelmehrheit erforderlich ist. Die Mehrheit wird nach der Zahl der anwesenden und an der
+Abstimmung teilnehmenden Mitglieder berechnet.
 b.
 
 Ein Mitgliedstaat darf an den Abstimmungen der Generalkonferenz nicht
-teilnehmen, wenn er mit der Zahlung seiner Beiträge an die Kosten der Organisation im Rückstande ist und wenn dieser Rückstand die Summe seines
-Beitrages für das laufende und für das vorangegangene Jahr übersteigt.
+teilnehmen, wenn er mit der Zahlung seiner Beiträge an die Kosten der
+Organisation im Rückstande ist und wenn dieser Rückstand die Summe seines Beitrages für das laufende und für das vorangegangene Jahr übersteigt.
 
 c.
 
@@ -219,17 +232,19 @@ Die Generalkonferenz kann jedoch diesem Mitgliedstaat erlauben, an den
 Abstimmungen teilzunehmen, wenn sie feststellt, dass der Verzug Umständen zuzuschreiben ist, die vom Willen des betreffenden Staates unabhängig
 sind.
 
-D.13 Verfahren
+D.14 Verfahren
 9. a.
 
-Die Generalkonferenz tritt alle zwei Jahre zu einer ordentlichen Tagung zusammen. Sie kann zu einer ausserordentlichen Tagung zusammentreten,
+Die Generalkonferenz tritt alle zwei Jahre zu einer ordentlichen Tagung
+zusammen. Sie kann zu einer ausserordentlichen Tagung zusammentreten,
 wenn sie es selbst beschliesst, wenn der Exekutivrat sie einberuft oder auf
 Verlangen von mindestens einem Drittel der Mitgliedstaaten.
 
 b.
 
 An jeder Tagung soll die Generalkonferenz den Sitz der nächsten ordentlichen Tagung bestimmen. Der Ort jeder ausserordentlichen Tagung wird
-durch die Generalkonferenz bestimmt, wenn diese Tagung auf ihren Beschluss zurückgeht, und in allen andern Fällen durch den Exekutivrat.
+durch die Generalkonferenz bestimmt, wenn diese Tagung auf ihren
+Beschluss zurückgeht, und in allen andern Fällen durch den Exekutivrat.
 
 10. Die Generalkonferenz stellt ihre Verfahrensvorschriften selbst auf. Sie wählt an
 jeder Tagung ihren Präsidenten und ihr Büro.
@@ -238,13 +253,9 @@ jeder Tagung ihren Präsidenten und ihr Büro.
 Verhandlungen zu ermöglichen, vorbehaltlich der Bestimmungen ihrer Verfahrensvorschriften.
 E. Beobachter
 13. Die Generalkonferenz kann, auf Empfehlung des Exekutivrates, mit Zweidrittelmehrheit und vorbehaltlich ihrer Verfahrensvorschriften, Vertreter internationaler
-Organisationen, vor allem der in Artikel XI Ziffer 4 vorgesehenen, zu bestimmten
-Tagungen der Konferenz oder ihrer Ausschüsse als Beobachter einladen.
-14. Wenn der Exekutivrat solche private oder halbgouvernementale internationale
-Organisationen gemäss dem Verfahren von Artikel XI Ziffer 4 in den Genuss von
-Übereinkommen zwecks Konsultation gesetzt hat, werden diese Organisationen ein11
 12
 13
+14
 
 Geändert durch die Generalkonferenz der Unesco (AS 1950 I 91, 1956 117).
 Geändert durch die Generalkonferenz der Unesco am 3. Dez. 1958 (AS 1970 1180).
@@ -256,46 +267,51 @@ Geändert durch die Generalkonferenz der Unesco (AS 1950 I 91, 1956 117).
 
 Schule – Wissenschaft – Kultur
 
-geladen, Beobachter an die Tagung der Generalkonferenz und ihrer Ausschüsse zu
-schicken.
-F.14 Übergangsbestimmung
+Organisationen, vor allem der in Artikel XI Ziffer 4 vorgesehenen, zu bestimmten
+Tagungen der Konferenz oder ihrer Ausschüsse als Beobachter einladen.
+14. Wenn der Exekutivrat solche private oder halbgouvernementale internationale
+Organisationen gemäss dem Verfahren von Artikel XI Ziffer 4 in den Genuss von
+Übereinkommen zwecks Konsultation gesetzt hat, werden diese Organisationen
+eingeladen, Beobachter an die Tagung der Generalkonferenz und ihrer Ausschüsse
+zu schicken.
+F.15 Übergangsbestimmung
 15. Ungeachtet des Absatzes 9 Buchstabe a hält die Generalkonferenz ihre 22. Tagung im dritten Jahr nach ihrer 21. Tagung ab.
 Art. V
 
 Der Exekutivrat
 
 A. Zusammensetzung
-1.15 Der Exekutivrat wird von der Generalkonferenz aus den von den Mitgliedsstaaten ernannten Delegierten gewählt; er besteht aus einundfünfzig Mitgliedern, von denen jedes die Regierung des Staates vertritt, dessen Staatsangehörigkeit es besitzt.
-Der Präsident der Generalkonferenz gehört dem Exekutivrat von Amts wegen in beratender Eigenschaft an.
+1.16 Der Exekutivrat wird von der Generalkonferenz aus den von den Mitgliedsstaaten ernannten Delegierten gewählt; er besteht aus einundfünfzig Mitgliedern, von
+denen jedes die Regierung des Staates vertritt, dessen Staatsangehörigkeit es besitzt.
+Der Präsident der Generalkonferenz gehört dem Exekutivrat von Amts wegen in
+beratender Eigenschaft an.
 2. Bei der Wahl der Mitglieder des Exekutivrates soll die Generalkonferenz darauf
 bedacht sein, solchen Personen ihre Stimme zu geben, die auf dem Gebiete der
-Kunst, der Literatur, der Wissenschaft, der Erziehung und der Ideenverbreitung zuständig sind und über die erforderliche Erfahrung und Sachkunde verfügen, um die
-dem Rat obliegenden administrativen und exekutiven Aufgaben erfüllen zu können.
-Sie soll auch auf die Verschiedenheit der Kulturen und eine angemessene geographische Verteilung Rücksicht nehmen. Für denselben Zeitraum kann nicht mehr als ein
-Staatsbürger desselben Mitgliedstaates dem Rate angehören, abgesehen vom Präsidenten der Konferenz.
-3.16 Die Amtszeit der Mitglieder des Exekutivrats läuft vom Ende der Tagung der
-Generalkonferenz, auf der sie gewählt wurden, bis zum Ende der auf diese Wahl folgenden zweiten ordentlichen Tagung. Sie können anschliessend nicht wiedergewählt
-werden. Die Generalkonferenz wählt während jeder ordentlichen Tagung so viele
-Mitglieder, wie nötig sind, um die am Ende der Tagung frei werdenden Sitze neu zu
-besetzen.
-4.17 a. Im Falle des Todes oder Rücktritts eines Mitglieds des Exekutivrats ernennt
+Kunst, der Literatur, der Wissenschaft, der Erziehung und der Ideenverbreitung
+zuständig sind und über die erforderliche Erfahrung und Sachkunde verfügen, um
+die dem Rat obliegenden administrativen und exekutiven Aufgaben erfüllen zu
+können. Sie soll auch auf die Verschiedenheit der Kulturen und eine angemessene
+geographische Verteilung Rücksicht nehmen. Für denselben Zeitraum kann nicht
+mehr als ein Staatsbürger desselben Mitgliedstaates dem Rate angehören, abgesehen
+vom Präsidenten der Konferenz.
+3.17 Die Amtszeit der Mitglieder des Exekutivrats läuft vom Ende der Tagung der
+Generalkonferenz, auf der sie gewählt wurden, bis zum Ende der auf diese Wahl
+folgenden zweiten ordentlichen Tagung. Sie können anschliessend nicht wiedergewählt werden. Die Generalkonferenz wählt während jeder ordentlichen Tagung so
+viele Mitglieder, wie nötig sind, um die am Ende der Tagung frei werdenden Sitze
+neu zu besetzen.
+4.18 a. Im Falle des Todes oder Rücktritts eines Mitglieds des Exekutivrats ernennt
 der Exekutivrat für die verbleibende Amtszeit einen Nachfolger auf Vorschlag der Regierung des Staates, den das frühere Mitglied vertreten hat.
+b.
 
-14
 15
 16
 17
+18
 
 6
 
-b.
-
-Die vorschlagende Regierung und der Exekutivrat haben die in Absatz 2 erwähnten Gesichtspunkte zu berücksichtigen.
-
-c.
-
-Treten aussergewöhnliche Umstände ein, die nach Auffassung des vertretenen Staates die Ablösung eines Vertreters unerlässlich machen, so wird nach
-Buchstabe a verfahren, auch wenn der Vertreter nicht seinen Rücktritt einreicht.
+Die vorschlagende Regierung und der Exekutivrat haben die in Absatz 2
+erwähnten Gesichtspunkte zu berücksichtigen.
 
 Eingefügt durch die Generalkonferenz der Unesco am 27. Nov. 1978 (AS 1989 1210).
 Geändert durch die Generalkonferenz der Unesco am 4. Okt. 1980 (AS 1983 1194).
@@ -304,21 +320,29 @@ Geändert durch die Generalkonferenz der Unesco am 8. Nov. 1976 (AS 1989 1210).
 
 Verfassung der Unesco
 
+c.
+
 0.401
 
+Treten aussergewöhnliche Umstände ein, die nach Auffassung des vertretenen Staates die Ablösung eines Vertreters unerlässlich machen, so wird nach
+Buchstabe a verfahren, auch wenn der Vertreter nicht seinen Rücktritt einreicht.
+
 B. Aufgaben
-5.18 a. Der Exekutivrat stellt die Geschäftsordnung für die Tagungen der Generalkonferenz auf. Er prüft das gemäss Artikel VI Ziffer 3 durch den Generaldirektor unterbreitete Arbeitsprogramm der Organisation sowie die entsprechenden Posten der Voranschläge und leitet sie mit den ihm zweckmässig
+5.19 a. Der Exekutivrat stellt die Geschäftsordnung für die Tagungen der Generalkonferenz auf. Er prüft das gemäss Artikel VI Ziffer 3 durch den Generaldirektor unterbreitete Arbeitsprogramm der Organisation sowie die entsprechenden Posten der Voranschläge und leitet sie mit den ihm zweckmässig
 scheinenden Empfehlungen an die Generalkonferenz weiter.
 b.
 
 Der Exekutivrat ist unter der Aufsicht der Generalkonferenz für die Durchführung des von ihr angenommenen Programms verantwortlich. Entsprechend den Beschlüssen der Generalkonferenz und unter Berücksichtigung
-der zwischen zwei ihrer ordentlichen Tagungen allenfalls eintretenden Ereignisse trifft der Exekutivrat alle notwendigen Vorkehrungen, um die wirksame und zweckmässige Ausführung des Programms durch den Generaldirektor sicherzustellen.
+der zwischen zwei ihrer ordentlichen Tagungen allenfalls eintretenden
+Ereignisse trifft der Exekutivrat alle notwendigen Vorkehrungen, um die
+wirksame und zweckmässige Ausführung des Programms durch den Generaldirektor sicherzustellen.
 
 c.
 
 In der Zeit zwischen zwei ordentlichen Tagungen der Generalkonferenz
 kann der Rat bei den Vereinten Nationen die in Artikel IV Ziffer 5 vorgesehene beratende Funktion übernehmen, sofern die Frage, die Gegenstand der
-Beratung bildet, durch die Konferenz bereits grundsätzlich behandelt worden ist oder auf Grund von Beschlüssen der Konferenz gelöst werden kann.
+Beratung bildet, durch die Konferenz bereits grundsätzlich behandelt worden
+ist oder auf Grund von Beschlüssen der Konferenz gelöst werden kann.
 
 6. Der Exekutivrat empfiehlt der Generalkonferenz die Aufnahme neuer Mitglieder
 in die Organisation.
@@ -328,16 +352,12 @@ Geschäftsordnung auf. Er wählt sein Büro aus der Zahl seiner Mitglieder.
 zusammen. Er kann zu einer ausserordentlichen Tagung zusammentreten, wenn ihn
 der Vorsitzende aus eigener Initiative oder auf Ersuchen von sechs Mitgliedern des
 Rates einberuft.
-9.19 Der Vorsitzende unterbreitet im Namen des Exekutivrates jeder ordentlichen
+9.20 Der Vorsitzende unterbreitet im Namen des Exekutivrates jeder ordentlichen
 Tagung der Generalkonferenz mit oder ohne seinen Kommentar die auf Grund der
 Bestimmungen von Artikel VI 3 b vom Generaldirektor ausgearbeiteten Tätigkeitsberichte der Organisation.
 10. Der Exekutivrat trifft alle geeigneten Massnahmen, um die Vertreter internationaler Organisationen oder geeignete Personen über die in seine Zuständigkeit fallenden Fragen zu konsultieren.
-11.20 In der Zeit zwischen den Tagungen der Generalkonferenz kann der Exekutivrat
-Gutachten des Internationalen Gerichtshofes über Rechtsfragen einholen, die sich
+11.21 In der Zeit zwischen den Tagungen der Generalkonferenz kann der Exekutivrat Gutachten des Internationalen Gerichtshofes über Rechtsfragen einholen, die sich
 allenfalls im Zusammenhang mit der Tätigkeit der Organisation stellen.
-12.21 Obwohl die Mitglieder des Exekutivrates Vertreter der Regierungen ihres Landes sind, üben sie die ihnen von der Generalkonferenz übertragenen Befugnisse im
-Namen der gesamten Konferenz aus.
-18
 19
 20
 21
@@ -345,7 +365,6 @@ Namen der gesamten Konferenz aus.
 Geändert durch die Generalkonferenz der Unesco (AS 1956 117).
 Geändert durch die Generalkonferenz der Unesco (AS 1956 117).
 Geändert durch die Generalkonferenz der Unesco (AS 1956 117).
-Eingefügt durch die Generalkonferenz der Unesco (AS 1956 117).
 
 7
 
@@ -353,8 +372,11 @@ Eingefügt durch die Generalkonferenz der Unesco (AS 1956 117).
 
 Schule – Wissenschaft – Kultur
 
+12.22 Obwohl die Mitglieder des Exekutivrates Vertreter der Regierungen ihres
+Landes sind, üben sie die ihnen von der Generalkonferenz übertragenen Befugnisse
+im Namen der gesamten Konferenz aus.
 C. Übergangsbestimmungen
-13.22 Ungeachtet des Absatzes 3
+13.23 Ungeachtet des Absatzes 3
 a.
 
 nehmen die vor der siebzehnten Tagung der Generalkonferenz gewählten
@@ -373,9 +395,10 @@ Das Sekretariat
 
 1. Das Sekretariat besteht aus einem Generaldirektor und dem erforderlichen Personal.
 2. Der Generaldirektor wird vorn Exekutivrat vorgeschlagen und für einen Zeitraum
-von sechs Jahren von der Generalkonferenz unter den von ihr festzusetzenden Bedingungen ernannt. Seine Ernennung kann erneuert werden. Er ist der höchste Beamte
-der Organisation.
-3.23 a. Der Generaldirektor oder ein von ihm ernannter Stellvertreter nimmt ohne
+von sechs Jahren von der Generalkonferenz unter den von ihr festzusetzenden
+Bedingungen ernannt. Seine Ernennung kann erneuert werden. Er ist der höchste
+Beamte der Organisation.
+3.24 a. Der Generaldirektor oder ein von ihm ernannter Stellvertreter nimmt ohne
 Stimmrecht an allen Tagungen der Generalkonferenz des Exekutivrates und
 der Ausschüsse der Organisation teil. Er macht Vorschläge über die von der
 Konferenz und vom Rate zu treffenden Massnahmen und bereitet zuhanden
@@ -389,19 +412,15 @@ Tätigkeit der Organisation und bringt sie den Mitgliedstaaten und dem Exekutivr
 4. Der Generaldirektor ernennt das Personal des Sekretariates im Einklang mit dem
 Personalstatut, das von der Generalkonferenz zu genehmigen ist. Unter der Bedingung, dass in erster Linie auf höchste Zuverlässigkeit des Charakters, auf Leistungsfähigkeit und Sachkenntnis Wert gelegt wird, soll die Auswahl des Personals auf
 möglichst breiter geographischer Grundlage erfolgen.
-5. Die Verantwortlichkeit des Generaldirektors und des Personals trägt ausschliesslich internationalen Charakter. Bei Erfüllung ihrer Pflichten dürfen sie keine Instruktionen von irgendeiner Regierung oder von einer andern, ausserhalb der Organisation
-stehenden Autorität einholen oder entgegennehmen. Sie haben jede Handlung zu
+5. Die Verantwortlichkeit des Generaldirektors und des Personals trägt ausschliesslich internationalen Charakter. Bei Erfüllung ihrer Pflichten dürfen sie keine Instruktionen von irgendeiner Regierung oder von einer andern, ausserhalb der Organisation stehenden Autorität einholen oder entgegennehmen. Sie haben jede Handlung zu
 unterlassen, die mit ihrer Stellung als internationale Beamte unvereinbar ist. Alle
-Mitgliedstaaten der Organisation verpflichten sich, dem internationalen Charakter
-der Befugnisse des Generaldirektors und des Personals Rechnung zu tragen und nicht
-den Versuch zu machen, sie bei der Erfüllung ihrer Aufgaben zu beeinflussen.
-6. Keine Bestimmung dieses Artikels soll die Organisation daran hindern, mit der
-Organisation der Vereinten Nationen besondere Übereinkommen über die Schaffung
 22
 23
+24
 
 8
 
+Eingefügt durch die Generalkonferenz der Unesco (AS 1956 117).
 Eingefügt durch die Generalkonferenz der Unesco (AS 1956 117)
 und geändert am 24. Okt. 1972 (AS 1989 1210).
 Geändert durch die Generalkonferenz der Unesco (AS 1956 117).
@@ -410,21 +429,30 @@ Verfassung der Unesco
 
 0.401
 
+Mitgliedstaaten der Organisation verpflichten sich, dem internationalen Charakter
+der Befugnisse des Generaldirektors und des Personals Rechnung zu tragen und
+nicht den Versuch zu machen, sie bei der Erfüllung ihrer Aufgaben zu beeinflussen.
+6. Keine Bestimmung dieses Artikels soll die Organisation daran hindern, mit der
+Organisation der Vereinten Nationen besondere Übereinkommen über die Schaffung
 gemeinsamer Dienststellen, die Anstellung gemeinsamen Personals und den Austausch von Personal zu treffen.
 Übergangsbestimmung
-7.24 Ungeachtet des Absatzes 2 bleibt der 1980 vom Exekutivrat vorgeschlagene und
-von der Generalkonferenz ernannte Generaldirektor sieben Jahre im Amt.
+7.25 Ungeachtet des Absatzes 2 bleibt der 1980 vom Exekutivrat vorgeschlagene
+und von der Generalkonferenz ernannte Generaldirektor sieben Jahre im Amt.
 Art. VII
 
 Nationale Ausschüsse für Zusammenarbeit
 
 1. Jeder Mitgliedstaat trifft die seinen besonderen Bedingungen entsprechenden
 Vorkehrungen, um die hauptsächlichsten nationalen Gruppen, die sich für die Probleme der Erziehung, Wissenschaft und Kultur interessieren, mit den Arbeiten der
-Organisation in Verbindung zu bringen, und zwar vorzugsweise durch Errichtung eines Nationalen Ausschusses, dem Vertreter sowohl der Regierung wie dieser verschiedenen Gruppen angehören.
-2. In den Ländern, in denen Nationale Ausschüsse oder nationale Organe für Zusammenarbeit bestehen, sollen diese in beratender Eigenschaft bei den betreffenden
-Delegationen zur Generalkonferenz und bei ihren Regierungen in allen die Organisation betreffenden Angelegenheiten mitwirken. Sie sollen ferner als Verbindungsorgane bei allen die Organisation interessierenden Fragen dienen.
-3. Auf Verlangen eines Mitgliedstaates kann die Organisation ein Mitglied des Sekretariates, vorübergehend oder dauernd, in den Nationalen Ausschuss des betreffenden Staates zwecks Mitwirkung an den Arbeiten des Ausschusses abordnen.
-Art. VIII 25
+Organisation in Verbindung zu bringen, und zwar vorzugsweise durch Errichtung
+eines Nationalen Ausschusses, dem Vertreter sowohl der Regierung wie dieser
+verschiedenen Gruppen angehören.
+2. In den Ländern, in denen Nationale Ausschüsse oder nationale Organe für
+Zusammenarbeit bestehen, sollen diese in beratender Eigenschaft bei den betreffenden Delegationen zur Generalkonferenz und bei ihren Regierungen in allen die
+Organisation betreffenden Angelegenheiten mitwirken. Sie sollen ferner als Verbindungsorgane bei allen die Organisation interessierenden Fragen dienen.
+3. Auf Verlangen eines Mitgliedstaates kann die Organisation ein Mitglied des
+Sekretariates, vorübergehend oder dauernd, in den Nationalen Ausschuss des betreffenden Staates zwecks Mitwirkung an den Arbeiten des Ausschusses abordnen.
+Art. VIII 26
 
 Berichte der Mitgliedstaaten
 
@@ -440,13 +468,8 @@ Budget
 1. Das Budget wird von der Organisation geregelt.
 2. Die Generalkonferenz genehmigt endgültig das Budget und regelt die finanzielle
 Beteiligung jedes einzelnen Mitgliedstaates, unter Vorbehalt der Bestimmungen, die
-in dieser Hinsicht in dem mit der Organisation der Vereinten Nationen auf Grund des
-Artikels X abgeschlossenen Abkommens getroffen werden.
-3. Der Generaldirektor kann, mit Zustimmung des Exekutivrates, Schenkungen, Legate und Subventionen von Regierungen, öffentlichen und privaten Institutionen,
-Vereinigungen und privaten Personen annehmen.
-
-24
 25
+26
 
 Eingefügt durch die Generalkonferenz der Unesco am 27. Nov. 1978 (AS 1989 1210).
 Geändert durch die Generalkonferenz der Unesco am 30. Okt. 1972 (AS 1989 1210).
@@ -455,45 +478,56 @@ Geändert durch die Generalkonferenz der Unesco am 30. Okt. 1972 (AS 1989 1210).
 
 0.401
 
-Art. X
-
 Schule – Wissenschaft – Kultur
+
+in dieser Hinsicht in dem mit der Organisation der Vereinten Nationen auf Grund
+des Artikels X abgeschlossenen Abkommens getroffen werden.
+3. Der Generaldirektor kann, mit Zustimmung des Exekutivrates, Schenkungen,
+Legate und Subventionen von Regierungen, öffentlichen und privaten Institutionen,
+Vereinigungen und privaten Personen annehmen.
+Art. X
 
 Beziehungen zur Organisation der Vereinten Nationen
 
 Die Organisation soll sobald als möglich mit der Organisation der Vereinten Nationen in Verbindung gebracht werden, und zwar als eine Spezialorganisation gemäss
 Artikel 57 der Satzung der Vereinten Nationen. Diese Verbindung soll auf dem
-Wege eines Abkommens mit der Organisation der Vereinten Nationen gemäss Artikel 63 der Satzung erfolgen, vorbehaltlich der Genehmigung durch die Generalkonferenz dieser Organisation. Das Abkommen soll die Mittel wirksamer
-Zusammenarbeit zwischen den beiden Organisationen bei der Verfolgung ihrer gemeinsamen Ziele vorsehen. Es soll gleichzeitig die Autonomie dieser Organisation
-im Bereiche ihrer Zuständigkeit, wie sie in dieser Verfassung geregelt ist, anerkennen. Es kann namentlich auch Bestimmungen über die Genehmigung des
-Budgets und die Finanzierung der Organisation durch die Generalversammlung der
-Vereinten Nationen enthalten.
+Wege eines Abkommens mit der Organisation der Vereinten Nationen gemäss
+Artikel 63 der Satzung erfolgen, vorbehaltlich der Genehmigung durch die Generalkonferenz dieser Organisation. Das Abkommen soll die Mittel wirksamer Zusammenarbeit zwischen den beiden Organisationen bei der Verfolgung ihrer gemeinsamen Ziele vorsehen. Es soll gleichzeitig die Autonomie dieser Organisation im
+Bereiche ihrer Zuständigkeit, wie sie in dieser Verfassung geregelt ist, anerkennen.
+Es kann namentlich auch Bestimmungen über die Genehmigung des Budgets und
+die Finanzierung der Organisation durch die Generalversammlung der Vereinten
+Nationen enthalten.
 Art. XI
 
 Beziehungen zu andern internationalen Spezialorganisationen
 und Spezialinstitutionen
 
 1. Die Organisation kann mit andern intergouvernementalen Spezialorganisationen
-und Spezialinstitutionen zusammenwirken, deren Aufgaben und Tätigkeit mit der ihrigen in Einklang stehen. Zu diesem Zweck kann der Generaldirektor, unter der hohen Autorität des Exekutivrates, eine wirksame Zusammenarbeit mit solchen Organisationen und Institutionen anbahnen und gemischte Ausschüsse ins Leben rufen, die
-für notwendig erachtet werden, um eine wirkliche Zusammenarbeit zu ermöglichen.
-Jedes mit einer Spezialorganisation oder Spezialinstitution getroffene Übereinkommen muss vom Exekutivrat genehmigt werden.
-2. Wann immer die Generalkonferenz dieser Organisation und die zuständigen Organe irgendeiner andern intergouvernementalen Spezialorganisation oder Spezialinstitution, die ähnliche Ziele und Aufgaben verfolgen, es für wünschenswert halten,
+und Spezialinstitutionen zusammenwirken, deren Aufgaben und Tätigkeit mit der
+ihrigen in Einklang stehen. Zu diesem Zweck kann der Generaldirektor, unter der
+hohen Autorität des Exekutivrates, eine wirksame Zusammenarbeit mit solchen
+Organisationen und Institutionen anbahnen und gemischte Ausschüsse ins Leben
+rufen, die für notwendig erachtet werden, um eine wirkliche Zusammenarbeit zu
+ermöglichen. Jedes mit einer Spezialorganisation oder Spezialinstitution getroffene
+Übereinkommen muss vom Exekutivrat genehmigt werden.
+2. Wann immer die Generalkonferenz dieser Organisation und die zuständigen
+Organe irgendeiner andern intergouvernementalen Spezialorganisation oder Spezialinstitution, die ähnliche Ziele und Aufgaben verfolgen, es für wünschenswert halten,
 die Hilfsquellen und Aufgaben der betreffenden Organisation oder Institution auf
 diese Organisation zu übertragen, kann der Generaldirektor, vorbehaltlich der Genehmigung von seiten der Konferenz, zu diesem Zweck die erforderlichen Übereinkommen treffen, die für beide Teile annehmbar sind.
-3. Die Organisation kann mit andern intergouvernementalen Organisationen geeignete Übereinkommen treffen, um eine gegenseitige Vertretung auf den beiderseitigen
-Tagungen zu ermöglichen.
+3. Die Organisation kann mit andern intergouvernementalen Organisationen geeignete Übereinkommen treffen, um eine gegenseitige Vertretung auf den beiderseitigen Tagungen zu ermöglichen.
 4. Die Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur
 kann geeignete Übereinkommen treffen zwecks Konsultation und Zusammenarbeit
 mit internationalen privaten Organisationen, deren Arbeitsgebiet in ihre Zuständigkeit fällt, und kann sie einladen, besondere Aufgaben zu übernehmen. Eine solche
-Zusammenarbeit kann auch in einer angemessenen Beteiligung von Vertretern solcher Organisationen an den Arbeiten der von der Generalkonferenz ins Leben gerufenen beratenden Ausschüsse bestehen.
-
 10
 
 Verfassung der Unesco
 
-Art. XII
-
 0.401
+
+Zusammenarbeit kann auch in einer angemessenen Beteiligung von Vertretern
+solcher Organisationen an den Arbeiten der von der Generalkonferenz ins Leben
+gerufenen beratenden Ausschüsse bestehen.
+Art. XII
 
 Die rechtliche Stellung der Organisation
 
@@ -518,7 +552,9 @@ Auslegung
 1. Der englische und der französische Text dieser Verfassung sind in gleicher Weise
 massgebend.
 2. Jede Frage und jeder Streitfall betreffend die Auslegung dieser Verfassung sollen
-der Entscheidung des Internationalen Gerichtshofes oder eines Schiedsgerichtes unterbreitet werden, je nachdem, welche Entscheidung die Generalkonferenz im Einklang mit ihrer Geschäftsordnung trifft.
+der Entscheidung des Internationalen Gerichtshofes oder eines Schiedsgerichtes
+unterbreitet werden, je nachdem, welche Entscheidung die Generalkonferenz im
+Einklang mit ihrer Geschäftsordnung trifft.
 Art. XV
 
 Inkrafttreten
@@ -528,27 +564,37 @@ Regierung des Vereinigten Königreichs hinterlegt werden.
 2. Diese Verfassung soll zur Unterzeichnung im Archiv der Regierung des Vereinigten Königreichs hinterlegt werden. Die Unterzeichnung kann entweder vor oder
 nach der Hinterlegung der Annahmeurkunde erfolgen. Keine Annahme ist gültig,
 wenn nicht vorher oder nachher die Unterzeichnung erfolgt ist.
-3. Diese Verfassung tritt in Kraft, wenn zwanzig der Unterzeichner sie angenommen
-haben. Nachträgliche Annahmen werden unmittelbar wirksam.
-4. Die Regierung des Vereinigten Königreiches unterrichtet alle Mitglieder der Vereinten Nationen über die Hinterlegung jeder Annahmeurkunde und über den Zeitpunkt des Inkrafttretens der Verfassung auf Grund der vorhergehenden Ziffer.
-Zu Urkund dessen haben die Unterzeichner, zu diesem Zwecke ordnungsmässig bevollmächtigt, diese Verfassung in englischer und französischer Sprache unterzeichnet, deren beide Texte in gleicher Weise massgebend sind.
-
+3. Diese Verfassung tritt in Kraft, wenn zwanzig der Unterzeichner sie angenommen haben. Nachträgliche Annahmen werden unmittelbar wirksam.
+4. Die Regierung des Vereinigten Königreiches unterrichtet alle Mitglieder der
+Vereinten Nationen über die Hinterlegung jeder Annahmeurkunde und über den
+Zeitpunkt des Inkrafttretens der Verfassung auf Grund der vorhergehenden Ziffer.
 11
 
 0.401
 
 Schule – Wissenschaft – Kultur
 
+Zu Urkund dessen haben die Unterzeichner, zu diesem Zwecke ordnungsmässig
+bevollmächtigt, diese Verfassung in englischer und französischer Sprache unterzeichnet, deren beide Texte in gleicher Weise massgebend sind.
 Geschehen zu London, am sechzehnten November 1945, in einem einzigen Exemplar, in englischer und französischer Sprache. Beglaubigte Abschriften sollen den
 Regierungen aller Mitgliedstaaten der Vereinten Nationen von der Regierung des
 Vereinigten Königreiches übermittelt werden.
 (Es folgen die Unterschriften)
 
-Geltungsbereich der Verfassung am 20. September 2002
+12
+
+0.401
+
+Verfassung der Unesco
+
+Geltungsbereich am 12. Januar 200627
 Vertragsstaaten
 
 Ratifikation
-Unterzeichnet ohne Ratifikationsvorbehalt (U)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -574,145 +620,12 @@ Benin
 Bhutan
 Bolivien
 Bosnien und Herzegowina
-Botswana
+Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
-
-4. Mai
-16. Juli
-16. Oktober
-15. Oktober
-20. Oktober
-9. November
-15. Juli
-29. November
-15. September
-9. Juni
-3. Juni
-1. Juli
-11. Juni
-23. April
-18. Januar
-27. Oktober
-24. Oktober
-12. Mai
-29. November
-10. Mai
-18. Oktober
-13. April
-13. November
-2. Juni
-16. Januar
-14. Oktober
-17. Mai
-14. November
-12. November
-
-12
-
-In-Kraft-Treten
-
-1948
-1946
-1958
-1962
-1993
-1976
-1982
-1979
-1948
-1992
-1992
-1955
-1946
-1981
-1972
-1972
-1968
-1954
-1946
-1982
-1960
-1982
-1946
-1993
-1980 U
-1946
-1956
-1960
-1962
-
-4. Mai
-4. November
-16. Oktober
-15. Oktober
-20. Oktober
-11. März
-15. Juli
-29. November
-15. September
-9. Juni
-3. Juni
-1. Juli
-4. November
-23. April
-18. Januar
-27. Oktober
-24. Oktober
-12. Mai
-29. November
-10. Mai
-18. Oktober
-13. April
-13. November
-2. Juni
-16. Januar
-4. November
-17. Mai
-14. November
-16. November
-
-1948
-1946
-1958
-1962
-1993
-1977
-1982
-1979
-1948
-1992
-1992
-1955
-1946
-1981
-1972
-1972
-1968
-1954
-1946
-1982
-1960
-1982
-1946
-1993
-1980
-1946
-1956
-1960
-1962
-
-0.401
-
-Verfassung der Unesco
-
-Vertragsstaaten
-
-Ratifikation
-Unterzeichnet ohne Ratifikationsvorbehalt (U)
-
 Chile
 China
 Cook-Inseln
@@ -722,6 +635,163 @@ Dänemark
 Deutschland
 Dominica
 Dominikanische Republik
+
+4. Mai
+1948
+16. Juli
+1946
+16. Oktober
+1958
+15. Oktober
+1962
+20. Oktober
+1993
+9. November 1976
+15. Juli
+1982
+29. November 1979
+15. September 1948
+9. Juni
+1992
+3. Juni
+1992
+1. Juli
+1955
+11. Juni
+1946
+23. April
+1981
+18. Januar
+1972
+27. Oktober
+1972
+24. Oktober
+1968
+12. Mai
+1954
+29. November 1946
+10. Mai
+1982
+18. Oktober
+1960
+13. April
+1982
+13. November 1946
+2. Juni
+1993
+16. Januar
+1980 U
+14. Oktober
+1946
+15. März
+2005
+17. Mai
+1956
+14. November 1960
+12. November 1962
+7. Juli
+1953
+13. September 1946
+25. Oktober
+1989
+19. Mai
+1950
+27. Oktober
+1960
+20. September 1946
+11. Juli
+1951
+9. Januar
+1979
+2. Juli
+1946
+
+4. Mai
+1948
+4. November 1946
+16. Oktober
+1958
+15. Oktober
+1962
+20. Oktober
+1993
+11. März
+1977
+15. Juli
+1982
+29. November 1979
+15. September 1948
+9. Juni
+1992
+3. Juni
+1992
+1. Juli
+1955
+4. November 1946
+23. April
+1981
+18. Januar
+1972
+27. Oktober
+1972
+24. Oktober
+1968
+12. Mai
+1954
+29. November 1946
+10. Mai
+1982
+18. Oktober
+1960
+13. April
+1982
+13. November 1946
+2. Juni
+1993
+16. Januar
+1980
+4. November 1946
+17. März
+2005
+17. Mai
+1956
+14. November 1960
+16. November 1962
+7. Juli
+1953
+4. November 1946
+25. Oktober
+1989
+19. Mai
+1950
+27. Oktober
+1960
+4. November 1946
+11. Juli
+1951
+9. Januar
+1979
+4. November 1946
+
+27
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
+13
+
+0.401
+
+Schule – Wissenschaft – Kultur
+
+Vertragsstaaten
+
+Ratifikation
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
 Dschibuti
 Ecuador
 El Salvador
@@ -754,205 +824,10 @@ Jamaika
 Japan
 Jemen
 Jordanien
-Jugoslawien
 Kambodscha
 Kamerun
-
-7. Juli
-13. September
-25. Oktober
-19. Mai
-27. Oktober
-20. September
-11. Juli
-9. Januar
-2. Juli
-31. August
-22. Januar
-28. April
-2. September
-14. Oktober
-14. Juli
-10. Oktober
-29. Juni
-16. November
-1. August
-7. Oktober
-29. Oktober
-29. November
-4. November
-2. Januar
-26. November
-1. November
-21. März
-18. November
-16. Dezember
-12. Juni
-27. Mai
-21. Oktober
-6. September
-3. Oktober
-8. Juni
-14. September
-27. Januar
-7. November
-2. Juli
-2. April
-14. Juni
-31. März
-3. Juli
-11. November
-
-In-Kraft-Treten
-
-1953
-1946
-1989
-1950
-1960
-1946
-1951
-1979
-1946
-1989
-1947
-1948
-1993
-1991
-1983
-1956
-1946
-1960
-1973
-1992
-1957
-1974
-1946
-1950
-1959
-1974
-1967
-1946
-1947
-1946
-1950
-1948
-1948
-1961
-1964
-1949
-1948
-1962
-1951
-1962
-1950
-1950
-1951
-1960
-
-7. Juli
-4. November
-25. Oktober
-19. Mai
-27. Oktober
-4. November
-11. Juli
-9. Januar
-4. November
-31. August
-22. Januar
-28. April
-2. September
-14. Oktober
-14. Juli
-10. Oktober
-4. November
-16. November
-1. August
-7. Oktober
-11. April
-17. Februar
-4. November
-2. Januar
-2. Februar
-1. November
-21. März
-18. November
-16. Dezember
-4. November
-27. Mai
-21. Oktober
-6. September
-3. Oktober
-8. Juni
-16. September
-27. Januar
-7. November
-2. Juli
-2. April
-14. Juni
-31. März
-3. Juli
-11. November
-
-1953
-1946
-1989
-1950
-1960
-1946
-1951
-1979
-1946
-1989
-1947
-1948
-1993
-1991
-1983
-1956
-1946
-1960
-1973
-1992
-1958
-1975
-1946
-1950
-1960
-1974
-1967
-1946
-1947
-1946
-1950
-1948
-1948
-1961
-1964
-1949
-1948
-1962
-1951
-1962
-1950
-1950
-1951
-1960
-
-13
-
-0.401
-
-Schule – Wissenschaft – Kultur
-
-Vertragsstaaten
-
-Ratifikation
-Unterzeichnet ohne Ratifikationsvorbehalt (U)
-
 Kanada
-Kapverden
+Kap Verde
 Kasachstan
 Katar
 Kenia
@@ -961,6 +836,172 @@ Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
+
+31. August
+1989
+22. Januar
+1947
+28. April
+1948
+2. September 1993
+14. Oktober
+1991
+14. Juli
+1983
+10. Oktober
+1956
+29. Juni
+1946
+16. November 1960
+1. August
+1973
+7. Oktober
+1992
+29. Oktober
+1957
+29. November 1974
+4. November 1946
+2. Januar
+1950
+26. November 1959
+1. November 1974
+21. März
+1967
+18. November 1946
+16. Dezember 1947
+12. Juni
+1946
+27. Mai
+1950
+21. Oktober
+1948
+6. September 1948
+3. Oktober
+1961
+8. Juni
+1964
+14. September 1949
+27. Januar
+1948
+7. November 1962
+2. Juli
+1951
+2. April
+1962
+14. Juni
+1950
+3. Juli
+1951
+11. November 1960
+6. September 1946
+14. November 1977
+22. Mai
+1992
+27. Januar
+1972
+7. April
+1964
+2. Juni
+1992
+24. Oktober
+1989
+31. Oktober
+1947
+22. März
+1977
+24. Oktober
+1960
+
+31. August
+1989
+22. Januar
+1947
+28. April
+1948
+2. September 1993
+14. Oktober
+1991
+14. Juli
+1983
+10. Oktober
+1956
+4. November 1946
+16. November 1960
+1. August
+1973
+7. Oktober
+1992
+11. April
+1958
+17. Februar
+1975
+4. November 1946
+2. Januar
+1950
+2. Februar
+1960
+1. November 1974
+21. März
+1967
+18. November 1946
+16. Dezember 1947
+4. November 1946
+27. Mai
+1950
+21. Oktober
+1948
+6. September 1948
+3. Oktober
+1961
+8. Juni
+1964
+16. September 1949
+27. Januar
+1948
+7. November 1962
+2. Juli
+1951
+2. April
+1962
+14. Juni
+1950
+3. Juli
+1951
+11. November 1960
+4. November 1946
+15. Februar
+1978
+22. Mai
+1992
+27. Januar
+1972
+7. April
+1964
+2. Juni
+1992
+24. Oktober
+1989
+31. Oktober
+1947
+22. März
+1977
+24. Oktober
+1960
+
+14
+
+0.401
+
+Verfassung der Unesco
+
+Vertragsstaaten
+
+Ratifikation
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
@@ -982,12 +1023,13 @@ Malediven
 Mali
 Malta
 Marokko
+Marshallinseln
 Mauretanien
 Mauritius
 Mazedonien
 Mexiko
 Mikronesien
-Moldova
+Moldau
 Monaco
 Mongolei
 Mosambik
@@ -995,425 +1037,169 @@ Myanmar
 Namibia
 Nauru
 Nepal
-
-6. September
-14. November
-22. Mai
-27. Januar
-7. April
-2. Juni
-24. Oktober
-31. Oktober
-22. März
-24. Oktober
-25. November
-18. Oktober
-14. Juni
-1. Juni
-29. August
-18. November
-9. Juli
-29. September
-14. Oktober
-28. Oktober
-6. März
-9. März
-7. Oktober
-27. Oktober
-10. November
-27. Oktober
-16. Juni
-26. März
-7. November
-20. Januar
-7. November
-10. Januar
-25. Oktober
-28. Juni
-12. Juni
-19. Oktober
-27. Mai
-6. Juli
-4. Oktober
-16. August
-31. Mai
-2. November
-25. Juli
-1. Mai
-
-14
-
-In-Kraft-Treten
-
-1946
-1977
-1992
-1972
-1964
-1992
-1989
-1947
-1977
-1960
-1960
-1974
-1950
-1992
-1947
-1960
-1951
-1967
-1991
-1946
-1947
-1953
-1991
-1947
-1960
-1964
-1958
-1979
-1960
-1965
-1956
-1962
-1968
-1993
-1946
-1999
-1992
-1949
-1962
-1976
-1949
-1978
-1996
-1953
-
-4. November
-15. Februar
-22. Mai
-27. Januar
-7. April
-2. Juni
-24. Oktober
-31. Oktober
-22. März
-24. Oktober
-25. November
-18. Oktober
-14. Juni
-1. Juni
-29. August
-18. November
-9. Juli
-29. September
-14. Oktober
-4. November
-6. März
-27. Juni
-7. Oktober
-27. Oktober
-10. November
-27. Oktober
-16. Juni
-18. Juli
-7. November
-10. Februar
-7. November
-10. Januar
-25. Oktober
-28. Juni
-4. November
-19. Oktober
-27. Mai
-6. Juli
-1. November
-11. Oktober
-27. Juni
-2. November
-17. Oktober
-1. Mai
-
-1946
-1978
-1992
-1972
-1964
-1992
-1989
-1947
-1977
-1960
-1960
-1974
-1950
-1992
-1947
-1960
-1951
-1967
-1991
-1946
-1947
-1953
-1991
-1947
-1960
-1964
-1958
-1980
-1960
-1965
-1956
-1962
-1968
-1993
-1946
-1999
-1992
-1949
-1962
-1976
-1949
-1978
-1996
-1953
-
-0.401
-
-Verfassung der Unesco
-
-Vertragsstaaten
-
-Ratifikation
-Unterzeichnet ohne Ratifikationsvorbehalt (U)
-
 Neuseeland
-6. März
 Nicaragua
-22. Februar
 Niederlande
-1. Januar
 Niger
-10. November
 Nigeria
-14. November
 Niue
-26. Oktober
 Norwegen
-8. August
 Oman
-16. Dezember
 Österreich
-13. August
-Pakistan
-14. September
-Palau
-20. September
-Panama
-10. Januar
-Papua-Neuguinea
-4. Oktober
-Paraguay
-20. Juni
-Peru
-21. November
-Philippinen
-21. November
-Polen
-6. November
-Portugal
-11. September
-Ruanda
-7. November
-Rumänien
-27. Juli
-Russland*
-21. April
-Salomon-Inseln
-7. September
-Sambia
-9. November
-Samoa
-3. April
-San Marino
-12. November
-Sao Tome und Principe
-22. Januar
-Saudi-Arabien
-30. April
-Schweden
-23. Januar
-Schweiz
-28. Januar
-Senegal
-10. November
-Seychellen
+
+25. November 1960
 18. Oktober
-Sierra Leone
-28. März
-Simbabwe
-22. September
-Slowakei
-9. Februar
-Slowenien
-27. Mai
-Somalia
-15. November
-Spanien
-30. Januar
-Sri Lanka
-14. November
-St. Kitts und Nevis
-26. Oktober
-St. Lucia
-6. März
-St. Vincent und die Grenadinen 14. Januar
-Sudan
-26. November
-Suriname
-8. April
-Swasiland
-25. Januar
-
-In-Kraft-Treten
-
-1946
-1952
-1947
-1960
-1960
-1993
-1946
-1971
-1948
-1949
-1999
-1950
-1976
-1955
-1946
-1946
-1946
 1974
-1962
-1956
-1954
-1993
-1964
-1981
-1974
-1980
-1946
+14. Juni
 1950
-1949
-1960
-1976
-1962
-1980
-1993
+1. Juni
 1992
-1960
+29. August
+1947
+18. November 1960
+9. Juli
+1951
+29. September 1967
+14. Oktober
+1991
+28. Oktober
+1946
+6. März
+1947
+9. März
 1953
+7. Oktober
+1991
+27. Oktober
+1947
+10. November 1960
+27. Oktober
+1964
+16. Juni
+1958
+26. März
+1979
+7. November 1960
+20. Januar
+1965
+7. November 1956
+30. Juni
+1995
+10. Januar
+1962
+25. Oktober
+1968
+28. Juni
+1993
+12. Juni
+1946
+19. Oktober
+1999
+27. Mai
+1992
+6. Juli
 1949
-1983
-1980
-1983
-1956
+4. Oktober
+1962
+16. August
 1976
-1978
-
-4. November
+31. Mai
+1949
+2. November 1978
+25. Juli
+1996
+1. Mai
+1953
+6. März
+1946
 22. Februar
-1. Januar
-10. November
-14. November
-26. Oktober
-4. November
-10. Februar
-13. August
-14. September
-20. September
-10. Januar
-4. Oktober
-20. Juni
-21. November
-21. November
-6. November
-11. September
-7. November
-27. Juli
-21. April
-7. September
-9. November
-3. April
-12. November
-22. Januar
-4. November
-23. Januar
-28. Januar
-10. November
-18. Oktober
-28. März
-22. September
-9. Februar
-27. Mai
-15. November
-30. Januar
-14. November
-26. Oktober
-6. März
-14. Januar
-26. November
-16. Juli
-25. Januar
-
-1946
 1952
+1. Januar
 1947
-1960
-1960
+10. November 1960
+14. November 1960
+26. Oktober
 1993
+8. August
 1946
-1972
+16. Dezember 1971
+13. August
 1948
-1949
-1999
-1950
-1976
-1955
-1946
-1946
-1946
-1974
-1962
-1956
-1954
-1993
-1964
-1981
-1974
-1980
-1946
-1950
-1949
-1960
-1976
-1962
-1980
-1993
-1992
-1960
-1953
-1949
-1983
-1980
-1983
-1956
-1976
-1978
 
+25. November 1960
+18. Oktober
+1974
+14. Juni
+1950
+1. Juni
+1992
+29. August
+1947
+18. November 1960
+9. Juli
+1951
+29. September 1967
+14. Oktober
+1991
+4. November 1946
+6. März
+1947
+27. Juni
+1953
+7. Oktober
+1991
+27. Oktober
+1947
+10. November 1960
+27. Oktober
+1964
+16. Juni
+1958
+18. Juli
+1980
+7. November 1960
+10. Februar
+1965
+7. November 1956
+30. Juni
+0995
+10. Januar
+1962
+25. Oktober
+1968
+28. Juni
+1993
+4. November 1946
+19. Oktober
+1999
+27. Mai
+1992
+6. Juli
+1949
+1. November 1962
+11. Oktober
+1976
+27. Juni
+1949
+2. November 1978
+17. Oktober
+1996
+1. Mai
+1953
+4. November 1946
+22. Februar
+1952
+1. Januar
+1947
+10. November 1960
+14. November 1960
+26. Oktober
+1993
+4. November 1946
+10. Februar
+1972
+13. August
+1948
 15
 
 0.401
@@ -1423,135 +1209,300 @@ Schule – Wissenschaft – Kultur
 Vertragsstaaten
 
 Ratifikation
-Unterzeichnet ohne Ratifikationsvorbehalt (U)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
+Pakistan
+Palau
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Salomoninseln
+Sambia
+Samoa
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien und Montenegro
+Seychellen
+Sierra Leone
+Simbabwe
+Slowakei
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+Südafrikaa
+Sudan
+Suriname
+Swasiland
 Syrien
 Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Tonga
+
+14. September 1949
+20. September 1999
+10. Januar
+1950
+4. Oktober
+1976
+20. Juni
+1955
+21. November 1946
+21. November 1946
+6. November 1946
+11. September 1974
+7. November 1962
+27. Juli
+1956
+21. April
+1954
+26. Oktober
+1983
+6. März
+1980
+14. Januar
+1983
+7. September 1993
+9. November 1964
+3. April
+1981
+12. November 1974
+22. Januar
+1980
+30. April
+1946
+23. Januar
+1950
+28. Januar
+1949
+10. November 1960
+20. Dezember 2000
+18. Oktober
+1976
+28. März
+1962
+22. September 1980
+9. Februar
+1993
+27. Mai
+1992
+15. November 1960
+30. Januar
+1953
+14. November 1949
+12. Dezember 1994
+26. November 1956
+8. April
+1976
+25. Januar
+1978
+16. November 1946
+6. April
+1993
+6. März
+1962
+29. Dezember 1948
+5. Juni
+2003
+17. November 1960
+29. September 1980
+
+14. September 1949
+20. September 1999
+10. Januar
+1950
+4. Oktober
+1976
+20. Juni
+1955
+21. November 1946
+21. November 1946
+6. November 1946
+11. September 1974
+7. November 1962
+27. Juli
+1956
+21. April
+1954
+26. Oktober
+1983
+6. März
+1980
+14. Januar
+1983
+7. September 1993
+9. November 1964
+3. April
+1981
+12. November 1974
+22. Januar
+1980
+4. November 1946
+23. Januar
+1950
+28. Januar
+1949
+10. November 1960
+20. Dezember 2000
+18. Oktober
+1976
+28. März
+1962
+22. September 1980
+9. Februar
+1993
+27. Mai
+1992
+15. November 1960
+30. Januar
+1953
+14. November 1949
+12. Dezember 1994
+26. November 1956
+16. Juli
+1976
+25. Januar
+1978
+16. November 1946
+6. April
+1993
+6. März
+1962
+1. Januar
+1949
+5. Juni
+2003
+17. November 1960
+29. September 1980
+
+16
+
+0.401
+
+Verfassung der Unesco
+
+Vertragsstaaten
+
+Ratifikation
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
 Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
+Türkei
 Turkmenistan
 Tuvalu
-Türkei
 Uganda
 Ukraine
 Ungarn
 Uruguay
 Usbekistan
+Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
-Vereinigtes Königreich*
+Vereinigte Staatena
+Vereinigtes Königreich
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
-16. November
-6. April
-6. März
-29. Dezember
-17. November
-29. September
-2. November
-19. Dezember
+2. November 1962
+19. Dezember 1960
 22. Februar
-8. November
+1993
+8. November 1956
+6. Juli
+1946
 17. August
+1993
 21. Oktober
-6. Juli
-4. November
-12. Mai
-14. September
-8. November
-26. Oktober
-25. November
-20. April
-1. Juli
-6. Juli
-11. November
-6. Februar
-
-* Wiederannahme
-
-16
-
-In-Kraft-Treten
-
-1946
-1993
-1962
-1948
-1960
-1980
-1962
-1960
-1993
-1956
-1993
 1991
-1946
-1962
+4. November 1962
+12. Mai
 1954
-1948
-1947
+14. September 1948
+8. November 1947
+26. Oktober
 1993
-1946
+10. Februar
+1994
+25. November 1946
+20. April
 1972
+1. Oktober
+2003
+1. Juli
 1997
+6. Juli
 1951
-1960
+11. November 1960
+6. Februar
 1961
 
-16. November
-6. April
-6. März
-1. Januar
-17. November
-29. September
-2. November
-19. Dezember
+2. November 1962
+19. Dezember 1960
 22. Februar
-8. November
+1993
+8. November 1956
+4. November 1946
 17. August
+1993
 21. Oktober
-4. November
-9. November
-12. Mai
-14. September
-8. November
-26. Oktober
-25. November
-20. April
-1. Juli
-6. Juli
-11. November
-6. Februar
-
-1946
-1993
-1962
-1949
-1960
-1980
-1962
-1960
-1993
-1956
-1993
 1991
-1946
-1962
+9. November 1962
+12. Mai
 1954
-1948
-1947
+14. September 1948
+8. November 1947
+26. Oktober
 1993
-1946
+10. Februar
+1994
+25. November 1946
+20. April
 1972
+1. Oktober
+2003
+1. Juli
 1997
+6. Juli
 1951
-1960
+11. November 1960
+6. Februar
 1961
+
+a
+
+Wiederannahme.
+
+17
+
+0.401
+
+18
+
+Schule – Wissenschaft – Kultur
