@@ -4,25 +4,24 @@ sr: "0.401"
 eli: "https://fedlex.data.admin.ch/eli/cc/1949/334_334_338"
 title: "Costituzione della Organizzazione delle Nazioni Unite per l'Educazione, le Scienze e la Cultura del 16 novembre 1945"
 lang: "it"
-version: "2002-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/334_334_338/20020920/it/pdf-a/fedlex-data-admin-ch-eli-cc-1949-334_334_338-20020920-it-pdf-a.pdf"
+version: "2006-01-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/334_334_338/20060112/it/pdf-a/fedlex-data-admin-ch-eli-cc-1949-334_334_338-20060112-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione 1
 
+0.401
+
 Costituzione
 della Organizzazione delle Nazioni Unite
 per l’Educazione, le Scienze e la Cultura
-
-0.401
-
 Firmata a Londra il 16 novembre 1945
 Approvata dall’Assemblea federale l’8 dicembre 19482
 Istrumento d’accettazione depositato dalla Svizzera il 28 gennaio 1949
 Entrata in vigore per la Svizzera il 28 gennaio 1949
 
-(Stato 22 ottobre 2002)
+(Stato 28 febbraio 2006)
 
 I Governi degli Stati membri della presente Convenzione, in nome dei loro popoli,
 dichiarano:
@@ -32,24 +31,27 @@ che la reciproca incomprensione dei popoli è sempre stata, nel corso della stor
 l’origine dei sospetti e della diffidenza tra le nazioni, per cui i dissensi hanno troppo
 spesso degenerato nella guerra;
 che il grande e terribile conflitto testè terminato è stato generato dalla negazione
-dell’ideale democratico di dignità, d’eguaglianza e di rispetto della personalità umana e dalla volontà di sostituirgli, sfruttando l’ignoranza e i pregiudizi, il dogma delle
-diversità razziali ed umane;
+dell’ideale democratico di dignità, d’eguaglianza e di rispetto della personalità
+umana e dalla volontà di sostituirgli, sfruttando l’ignoranza e i pregiudizi, il dogma
+delle diversità razziali ed umane;
 che la dignità dell’uomo esige la diffusione della cultura e l’educazione generale in
-un intento di giustizia, di libertà e di pace, per cui a tutte le nazioni incombono sacrosanti doveri da compiere in uno spirito di mutua assistenza;
+un intento di giustizia, di libertà e di pace, per cui a tutte le nazioni incombono
+sacrosanti doveri da compiere in uno spirito di mutua assistenza;
 che una pace basata esclusivamente su accordi economici e politici tra i Governi non
 raccoglierebbe il consenso unanime, duraturo e sincero dei popoli e che, per conseguenza, detta pace deve essere fondata sulla solidarietà intellettuale e morale
 dell’umanità.
-Per tali motivi, gli Stati che hanno firmato la presente Convenzione, risoluti a garantire a tutti il completo ed identico diritto all’educazione, la libera ricerca della verità oggettiva ed il libero scambio delle idee e delle cognizioni, decidono di sviluppare e moltiplicare le relazioni tra i loro popoli, ai fini di una miglior comprensione e di una più precisa e più reale conoscenza dei loro rispettivi costumi.
+Per tali motivi, gli Stati che hanno firmato la presente Convenzione, risoluti a garantire a tutti il completo ed identico diritto all’educazione, la libera ricerca della verità
+oggettiva ed il libero scambio delle idee e delle cognizioni, decidono di sviluppare e
+moltiplicare le relazioni tra i loro popoli, ai fini di una miglior comprensione e di
+una più precisa e più reale conoscenza dei loro rispettivi costumi.
 Per conseguenza, essi istituiscono con la presente l’Organizzazione delle Nazioni
 Unite per l’educazione, le scienze e la cultura, allo scopo di poter conseguire gradatamente, mediante la cooperazione delle nazioni del mondo intero nel campo
 dell’educazione, delle scienze e della cultura, gli scopi di pace internazionale e di
-prosperità comune dell’umanità, scopi per i quali l’Organizzazione delle Nazioni
-Unite si è costituita e che la sua Carta proclama.
 
 RU 1949 I 338; FF 1948 II 1223 ediz. ted. 1948 II 1158 ediz. franc.
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 1949 I 337
 
@@ -57,9 +59,11 @@ RU 1949 I 337
 
 0.401
 
-Art. I
-
 Scuola – Scienza – Cultura
+
+prosperità comune dell’umanità, scopi per i quali l’Organizzazione delle Nazioni
+Unite si è costituita e che la sua Carta3 proclama.
+Art. I
 
 Scopi e funzioni
 
@@ -69,18 +73,25 @@ le nazioni, allo scopo di garantire il rispetto universale della giustizia, dell
 dei diritti dell’uomo e delle libertà fondamentali, a profitto di tutti, senza distinzioni
 di razza, di sesso, di lingua o di religione, e che la Carta delle Nazioni Unite riconosce a tutti i popoli.
 2. A tali fini, l’Organizzazione:
+
+3
+
+2
+
 a.
 
 favorisce la conoscenza e la comprensione mutua delle nazioni prestando il
-suo concorso agli organismi d’informazione delle masse; raccomanda gli accordi internazionali che giudica utili per facilitare la libera circolazione delle
-idee col mezzo della parola e dell’immagine;
+suo concorso agli organismi d’informazione delle masse; raccomanda gli
+accordi internazionali che giudica utili per facilitare la libera circolazione
+delle idee col mezzo della parola e dell’immagine;
 
 b.
 
 imprime vigoroso impulso all’educazione popolare e alla diffusione della
 cultura:
 collaborando con gli Stati Membri che lo desiderano, per aiutarli a sviluppare la loro azione educatrice;
-istituendo la collaborazione delle nazioni allo scopo di attuare gradualmente l’ideale della possibilità di educazione eguale per tutti, senza distinzione di razza, di sesso o di condizioni economiche e sociali;
+istituendo la collaborazione delle nazioni allo scopo di attuare gradualmente l’ideale della possibilità di educazione eguale per tutti, senza
+distinzione di razza, di sesso o di condizioni economiche e sociali;
 suggerendo metodi educativi idonei a preparare la gioventù del mondo
 intero alle responsabilità dell’uomo libero;
 
@@ -98,56 +109,50 @@ intellettuale, lo scambio tra le nazioni dei rappresentanti dell’educazione, d
 Preoccupata di garantire agli Stati Membri della presente Organizzazione
 l’indipendenza, l’integrità e la feconda diversità delle loro culture e dei loro
 sistemi d’educazione, l’Organizzazione s’inibisce d’intervenire in qualsiasi
-modo nelle materie dipendenti essenzialmente dalla loro giurisdizione interna.
+modo nelle materie dipendenti essenzialmente dalla loro giurisdizione
+interna.
+
+RS 0.120
+
+Costituzione dell’UNESCO
 
 Art. II
+
+0.401
 
 Membri
 
 1. Gli Stati Membri dell’Organizzazione delle Nazioni Unite hanno il diritto di far
 parte dell’Organizzazione delle Nazioni Unite per l’Educazione, le Scienze e la Cultura.
-
-2
-
-Costituzione dell’UNESCO
-
-0.401
-
-2. Con riserva dei termini dell’accordo da conchiudersi tra la presente Organizzazione e l’Organizzazione delle Nazioni Unite, approvato conformemente all’articolo X della presente Convenzione, gli Stati che non sono membri dell’Organizzazione delle Nazioni Unite possono essere ammessi come membri dell’Organizzazione, su raccomandazione del Consiglio esecutivo, dalla Conferenza generale che
+2. Con riserva dei termini dell’accordo da conchiudersi tra la presente Organizzazione e l’Organizzazione delle Nazioni Unite, approvato conformemente
+all’articolo X della presente Convenzione, gli Stati che non sono membri dell’Organizzazione delle Nazioni Unite possono essere ammessi come membri dell’Organizzazione, su raccomandazione del Consiglio esecutivo, dalla Conferenza generale che
 vota alla maggioranza dei due terzi.
-3.3 I territori o gruppi di territori che non assumono essi stessi la responsabilità
-delle loro relazioni con l’estero possono essere ammessi come Membri associati
-dalla Conferenza generale alla maggioranza dei due terzi dei membri presenti e votanti, in quanto la domanda d’ammissione sia stata presentata dallo Stato Membro o
-da qualsiasi autorità che assume la responsabilità delle loro relazioni con l’estero. La
+3.4 I territori o gruppi di territori che non assumono essi stessi la responsabilità delle
+loro relazioni con l’estero possono essere ammessi come Membri associati dalla
+Conferenza generale alla maggioranza dei due terzi dei membri presenti e votanti, in
+quanto la domanda d’ammissione sia stata presentata dallo Stato Membro o da
+qualsiasi autorità che assume la responsabilità delle loro relazioni con l’estero. La
 natura e l’estensione dei diritti e degli obblighi dei Membri associati saranno determinate dalla Conferenza generale.
-4.4 Gli Stati Membri dell’Organizzazione sospesi dall’esercizio dei loro diritti e privilegi di membri dell’Organizzazione delle Nazioni Unite, saranno, su domanda di
+4.5 Gli Stati Membri dell’Organizzazione sospesi dall’esercizio dei loro diritti e privilegi di membri dell’Organizzazione delle Nazioni Unite, saranno, su domanda di
 quest’ultima, sospesi dai diritti e dai privilegi derivanti dalla loro qualità di membri.
-5.5 Gli Stati Membri dell’Organizzazione cessano ipso facto di essere membri qualora siano esclusi dell’Organizzazione delle Nazioni Unite.
-6.6 Ogni Stato Membro o Membro associato può ritirarsi dall’Organizzazione dopo
+5.6 Gli Stati Membri dell’Organizzazione cessano ipso facto di essere membri qualora siano esclusi dell’Organizzazione delle Nazioni Unite.
+6.7 Ogni Stato Membro o Membro associato può ritirarsi dall’Organizzazione dopo
 averne dato avviso al Direttore generale. Il ritiro ha effetto il 31 dicembre dell’anno
-che segue quello nel corso del quale è stato dato l’avviso. Esso non modifica gli obblighi finanziari dello Stato interessato verso l’Organizzazione esistenti al momento
-in cui il ritiro ha effetto. In caso di ritiro di un Membro associato, l’avviso è dato in
-suo nome dallo Stato Membro o da qualsiasi autorità che assume la responsabilità
-delle sue relazioni internazionali.
+che segue quello nel corso del quale è stato dato l’avviso. Esso non modifica gli
+obblighi finanziari dello Stato interessato verso l’Organizzazione esistenti al
+momento in cui il ritiro ha effetto. In caso di ritiro di un Membro associato, l’avviso
+è dato in suo nome dallo Stato Membro o da qualsiasi autorità che assume la responsabilità delle sue relazioni internazionali.
 Art. III
 
 Organi
 
 L’Organizzazione comprende una Conferenza generale, un Consiglio esecutivo e un
 Segretariato.
-Art. IV
 
-La Conferenza generale
-
-A. Composizione
-1. La Conferenza generale si compone di rappresentanti degli Stati Membri
-dell’Organizzazione. Il Governo di ciascuno Stato Membro nomina cinque rappresentanti al massimo, scelti dopo aver sentito il Comitato Nazionale, laddove esiste, o
-le istituzioni ed i corpi insegnanti, scientifici e culturali.
-
-3
 4
 5
 6
+7
 
 Modificato dalla Conferenza generale dell’UNESCO (RU 1956 123).
 Originario n. 3.
@@ -157,44 +162,46 @@ Introdotto dalla Conferenza generale dell’UNESCO (RU 1956 123).
 3
 
 0.401
+Art. IV
 
 Scuola – Scienza – Cultura
 
+La Conferenza generale
+
+A. Composizione
+1. La Conferenza generale si compone di rappresentanti degli Stati Membri
+dell’Organizzazione. Il Governo di ciascuno Stato Membro nomina cinque rappresentanti al massimo, scelti dopo aver sentito il Comitato Nazionale, laddove esiste, o
+le istituzioni ed i corpi insegnanti, scientifici e culturali.
 B. Funzioni
-2.7 La conferenza generale determina l’orientamento e la condotta generale dell’Organizzazione. Essa si pronuncia sui programmi sottoposti dal Consiglio esecutivo.
-3.8 La Conferenza generale convoca, ove sia il caso, conformemente al regolamento
+2.8 La conferenza generale determina l’orientamento e la condotta generale dell’Organizzazione. Essa si pronuncia sui programmi sottoposti dal Consiglio esecutivo.
+3.9 La Conferenza generale convoca, ove sia il caso, conformemente al regolamento
 da essa stabilito, conferenze internazionali di Stati sull’educazione, le scienze, gli
-studi umanisti o la diffusione del sapere; conferenze non governative sugli stessi argomenti possono essere convocate dalla Conferenza generale o dal Consiglio esecutivo conformemente al regolamento stabilito dalla Conferenza.
+studi umanisti o la diffusione del sapere; conferenze non governative sugli stessi
+argomenti possono essere convocate dalla Conferenza generale o dal Consiglio esecutivo conformemente al regolamento stabilito dalla Conferenza.
 4. Qualora si pronunci sull’adozione di progetti da sottoporre agli Stati Membri, la
 Conferenza generale deve distinguere tra le raccomandazioni agli Stati Membri e le
 convenzioni internazionali da ratificare da detti Stati. Nel primo caso, basta la semplice maggioranza; nel secondo, è richiesta la maggioranza di due terzi. Ciascuno
-degli Stati Membri sottoporrà le raccomandazioni o le convenzioni alle autorità nazionali competenti entro un anno dalla chiusura della sessione della Conferenza generale durante la quale sono state adottate.
-5.9 Con riserva delle disposizioni dell’articolo V 5 c, la Conferenza generale consiglia l’Organizzazione delle Nazioni Unite per quanto concerne gli aspetti educativi,
+degli Stati Membri sottoporrà le raccomandazioni o le convenzioni alle autorità
+nazionali competenti entro un anno dalla chiusura della sessione della Conferenza
+generale durante la quale sono state adottate.
+5.10 Con riserva delle disposizioni dell’articolo V 5 c, la Conferenza generale consiglia l’Organizzazione delle Nazioni Unite per quanto concerne gli aspetti educativi,
 scientifici e culturali delle questioni che interessano le Nazioni Unite, nelle condizioni e secondo la procedura stabilite dalle autorità competenti delle due Organizzazioni.
-6.10 La Conferenza generale riceve ed esamina i rapporti, sottoposti dagli Stati
+6.11 La Conferenza generale riceve ed esamina i rapporti, sottoposti dagli Stati
 Membri all’Organizzazione, sul seguito dato alle raccomandazioni e convenzioni di
 cui al paragrafo 4 qui appresso oppure, ove lo decidesse, una sintesi analitica di detti
 rapporti.
 7. La Conferenza generale elegge i membri del Consiglio esecutivo; essa nomina il
 Direttore Generale su presentazione del Consiglio esecutivo.
-C.11 Voto
-8. a.12 Ogni Stato Membro dispone di un voto nella Conferenza generale. Le decisioni sono prese a maggioranza semplice, purché le disposizioni della presente Convenzione o del regolamento interno della Conferenza generale non
-esigano la maggioranza dei due terzi. Per maggioranza, si deve intendere la
-maggioranza dei membri presenti e votanti.
-b.
-
-7
+C.12 Voto
+8. a.13 Ogni Stato Membro dispone di un voto nella Conferenza generale. Le decisioni sono prese a maggioranza semplice, purché le disposizioni della presente Convenzione o del regolamento interno della Conferenza generale non
 8
 9
 10
 11
 12
+13
 
 4
-
-Uno Stato Membro non può partecipare alle votazioni della Conferenza generale se l’importo delle somme dovute da esso a titolo dei suoi contributi è
-superiore all’importo della partecipazione finanziaria messa a suo carico per
-l’anno in corso e per l’anno civile che l’ha immediatamente preceduto.
 
 Modificato (a) dalla Conferenza generale dell’UNESCO (RU 1956 123).
 Modificato (a) dalla Conferenza generale dell’UNESCO (RU 1956 123).
@@ -205,14 +212,23 @@ Modificata dalla Conferenza generale dell’UNESCO il 3 dic. 1958 (RU 1970 1177)
 
 Costituzione dell’UNESCO
 
-c.
-
 0.401
 
-La Conferenza generale può tuttavia autorizzare questo Stato Membro a
-partecipare alle votazioni, se essa costata che il ritardo è dovuto a circostanze indipendenti dalla volontà di detto Stato.
+esigano la maggioranza dei due terzi. Per maggioranza, si deve intendere la
+maggioranza dei membri presenti e votanti.
+b.
 
-D.13 Procedura
+Uno Stato Membro non può partecipare alle votazioni della Conferenza
+generale se l’importo delle somme dovute da esso a titolo dei suoi contributi
+è superiore all’importo della partecipazione finanziaria messa a suo carico
+per l’anno in corso e per l’anno civile che l’ha immediatamente preceduto.
+
+c.
+
+La Conferenza generale può tuttavia autorizzare questo Stato Membro a partecipare alle votazioni, se essa costata che il ritardo è dovuto a circostanze
+indipendenti dalla volontà di detto Stato.
+
+D.14 Procedura
 9. a.
 
 La Conferenza generale si riunisce ogni due anni in sessione ordinaria. Essa
@@ -239,10 +255,9 @@ nell’articolo XI, paragrafo 4.
 non governamentali o semigovernamentali al beneficio di accordi allo scopo di facilitare le consultazioni conformemente alla procedura indicata nell’articolo XI, paragrafo 4, dette organizzazioni sono invitate ad inviare degli osservatori alle sessioni
 della Conferenza generale e delle sue commissioni.
 F. Disposizione transitoria
-15.14 Nonostante le disposizioni del paragrafo 9 a del presente articolo la Conferenza generale terrà la sua ventiduesima sessione nel corso del terzo anno che seguirà la ventunesima sessione.
-
-13
+15.15 Nonostante le disposizioni del paragrafo 9 a del presente articolo la Conferenza generale terrà la sua ventiduesima sessione nel corso del terzo anno che seguirà la ventunesima sessione.
 14
+15
 
 Modificata dalla Conferenza generale dell’UNESCO (RU 1950 I 91, 1956 123).
 Introdotto dalla Conferenza generale dell’UNESCO il 27 nov. 1978 (RU 1989 1210).
@@ -258,19 +273,21 @@ Art. V
 Consiglio esecutivo
 
 A. Composizione
-1.15 Il Consiglio esecutivo è composto di cinquantuno membri eletti dalla Conferenza generale tra i delegati nominati dagli Stati Membri; ogni membro rappresenta
+1.16 Il Consiglio esecutivo è composto di cinquantuno membri eletti dalla Conferenza generale tra i delegati nominati dagli Stati Membri; ogni membro rappresenta
 il Governo del suo Paese. Il Presidente della Conferenza partecipa ai lavori del Consiglio esecutivo, nella sua qualità, con voto consultivo.
-2. Procedendo all’elezione dei membri del Consiglio esecutivo, la Conferenza generale farà tutto il possibile per ammettervi personalità competenti nel campo delle arti, delle lettere, delle scienze, dell’educazione e della diffusione del pensiero, che
+2. Procedendo all’elezione dei membri del Consiglio esecutivo, la Conferenza generale farà tutto il possibile per ammettervi personalità competenti nel campo delle
+arti, delle lettere, delle scienze, dell’educazione e della diffusione del pensiero, che
 abbiano l’esperienza e la competenza necessaria per adempiere le funzioni amministrative ed esecutive che incombono al Consiglio. Essa terrà parimente conto della
 diversità delle culture e di un’equa ripartizione geografica. Nel Consiglio esecutivo
 non potrà sedere più di un membro alla volta di uno stesso Stato Membro; il Presidente della Conferenza fa tuttavia eccezione.
-3.16 I membri del Consiglio esecutivo esercitano le loro funzioni dalla fine della
+3.17 I membri del Consiglio esecutivo esercitano le loro funzioni dalla fine della
 sessione della Conferenza generale che li ha eletti sino alla fine della susseguente
-seconda sessione ordinaria della Conferenza generale. Essi non sono immediatamente rieleggibili per un secondo mandato. La Conferenza generale procede, durante ogni sessione ordinaria, all’elezione del numero di membri richiesti per ricoprire i seggi vacanti alla fine della sessione.
-4.17 a) In caso di morte di uno dei membri o di dimissioni presentate da uno dei
+seconda sessione ordinaria della Conferenza generale. Essi non sono immediatamente rieleggibili per un secondo mandato. La Conferenza generale procede, durante
+ogni sessione ordinaria, all’elezione del numero di membri richiesti per ricoprire i
+seggi vacanti alla fine della sessione.
+4.18 a) In caso di morte di uno dei membri o di dimissioni presentate da uno dei
 membri, il Consiglio esecutivo procederà alla sostituzione per il rimanente
-del mandato in corso, su proposta di candidatura formulata dal Governo
-dello Stato che detto membro rappresentava.
+del mandato in corso, su proposta di candidatura formulata dal Governo dello Stato che detto membro rappresentava.
 b)
 
 Il Governo che presenta la candidatura e il Consiglio esecutivo devono tener
@@ -283,16 +300,18 @@ proprio rappresentante, e anche se quest’ultimo non dovesse rassegnare le
 dimissioni, si procederà come stabilito nel capoverso a).
 
 B. Funzioni
-5.18 a. Il Consiglio esecutivo prepara l’ordine del giorno delle riunioni della Conferenza generale. Esso studia il programma di lavoro dell’Organizzazione,
-come pure le corrispondenti voci del bilancio di previsione che gli sono
-sottoposti dal Direttore generale, conformemente al paragrafo 3 dell’articolo IV, e li presenta alla Conferenza generale accompagnandoli delle raccomandazioni che ritiene opportune.
-
-15
+5.19 a. Il Consiglio esecutivo prepara l’ordine del giorno delle riunioni della Conferenza generale. Esso studia il programma di lavoro dell’Organizzazione,
+come pure le corrispondenti voci del bilancio di previsione che gli sono sottoposti dal Direttore generale, conformemente al paragrafo 3 dell’articolo IV, e li presenta alla Conferenza generale accompagnandoli delle
+raccomandazioni che ritiene opportune.
+b.
 16
 17
 18
+19
 
 6
+
+Il Consiglio esecutivo, il quale agisce sotto l’autorità della Conferenza generale, è responsabile di fronte a quest’ultima dell’esecuzione del programma
 
 Modificato dalla Conferenza generale dell’UNESCO il 4 ott. 1980 (RU 1983 1194).
 Modificato dalla Conferenza generale dell’UNESCO il 24 ott. 1972 (RU 1989 1210).
@@ -303,13 +322,9 @@ Costituzione dell’UNESCO
 
 0.401
 
-b.
-
-Il Consiglio esecutivo, il quale agisce sotto l’autorità della Conferenza generale, è responsabile di fronte a quest’ultima dell’esecuzione del programma
 approvato dalla Conferenza. Conformemente alle decisioni della Conferenza
 generale e tenuto conto delle circostanze che potrebbero sorgere fra due sessioni ordinarie di quest’ultima, il Consiglio esecutivo prende tutte le disposizioni utili per garantire l’esecuzione efficace e razionale del programma da
 parte del Direttore generale.
-
 c.
 
 Fra due sessioni ordinarie della Conferenza generale, il Consiglio può esercitare le funzioni consultive presso le Nazioni Unite, previste dall’articolo
@@ -324,20 +339,22 @@ il suo regolamento interno. Esso elegge, tra i suoi membri, l’ufficio.
 8. Il Consiglio esecutivo si riunisce in sessione ordinaria almeno due volte all’anno;
 esso può riunirsi in sessione straordinaria su convocazione del suo Presidente, ad
 iniziativa di quest’ultimo, o su domanda di sei membri del Consiglio.
-9.19 Il presidente del Consiglio esecutivo presenta in nome del Consiglio esecutivo,
+9.20 Il presidente del Consiglio esecutivo presenta in nome del Consiglio esecutivo,
 a ogni sessione ordinaria della Conferenza generale, con o senza commenti, i rapporti sull’attività dell’Organizzazione che il Direttore generale deve compilare conformemente alle disposizioni dell’articolo VI, 3 b.
 10. Il Consiglio esecutivo prende tutte le disposizioni utili per consultare i rappresentanti delle organizzazioni internazionali o le personalità qualificate che si occupano di questioni di sua competenza.
-11.20 Nell’intervallo fra le sessioni della Conferenza generale, il Consiglio esecutivo può domandare pareri alla Corte internazionale di giustizia su questioni giuridiche che potrebbero sorgere nell’ambito dell’attività dell’Organizzazione.
-12.21 Per quanto i membri del Consiglio esecutivo siano i rappresentanti dei loro
+11.21 Nell’intervallo fra le sessioni della Conferenza generale, il Consiglio esecutivo
+può domandare pareri alla Corte internazionale di giustizia su questioni giuridiche
+che potrebbero sorgere nell’ambito dell’attività dell’Organizzazione.
+12.22 Per quanto i membri del Consiglio esecutivo siano i rappresentanti dei loro
 Governi rispettivi, essi esercitano i poteri, che sono stati loro delegati dalla Conferenza generale, in nome della Conferenza intera.
 C. Disposizioni transitorie
-13.22 Nonostante le disposizioni del paragrafo 3 del presente articolo:
+13.23 Nonostante le disposizioni del paragrafo 3 del presente articolo:
 a)
 
-19
 20
 21
 22
+23
 
 I membri del Consiglio esecutivo eletti prima della diciasettesima sessione
 della Conferenza generale rimarranno in carica sino alla scadenza del mandato per il quale sono stati eletti.
@@ -368,7 +385,7 @@ Segretariato
 2. Il Direttore generale è proposto dal Consiglio esecutivo ed è nominato dalla
 Conferenza generale per un periodo di sei anni, alle condizioni che saranno approvate dalla Conferenza. La sua nomina è rinnovabile. Il Direttore generale è il più alto
 funzionario dell’Organizzazione.
-3.23 a. Il Direttore generale o, in sua mancanza, il sostituto da esso designato,
+3.24 a. Il Direttore generale o, in sua mancanza, il sostituto da esso designato,
 prende parte, senza diritto di voto, a tutte le riunioni della Conferenza
 generale, del Consiglio esecutivo e delle commissioni dell’Organizzazione.
 Egli formula proposte sui provvedimenti da prendere dalla Conferenza e dal
@@ -385,13 +402,13 @@ generale determina i periodi cui devono riferirsi detti rapporti.
 statuti del personale, che dovranno essere sottoposti all’approvazione della Conferenza generale. A condizione che riunisca le più alte qualità morali, intellettuali e di
 competenza tecnica, il personale dovrà essere assunto su la base geografica più vasta
 che sia possibile.
-5. Le responsabilità del Direttore generale e del personale hanno carattere esclusivamente internazionale. Nell’adempimento del loro dovere, essi non chiederanno nè
+5. Le responsabilità del Direttore generale e del personale hanno carattere esclusivamente internazionale. Nell’adempimento del loro dovere, essi non chiederanno né
 riceveranno istruzioni da nessun Governo e da nessuna autorità estranea all’Organizzazione. Essi si asterranno da qualsiasi atto tale da compromettere la loro situazione di funzionari internazionali. Tutti gli Stati Membri dell’Organizzazione s’impegnano a rispettare il carattere internazionale delle funzioni del Direttore generale e
 del personale e a non tentare di influenzarli nel compimento delle loro funzioni.
 6. Nessuna disposizione del presente articolo si oppone alla conclusione, nell’ambito dell’Organizzazione delle Nazioni Unite, di accordi speciali da parte dell’Organizzazione per la costituzione di servizi comuni e per il reclutamento del personale
 comune, come pure per lo scambio di personale.
 
-23
+24
 
 8
 
@@ -402,7 +419,8 @@ Costituzione dell’UNESCO
 0.401
 
 Disposizione transitoria
-7.24 Nonostante le disposizioni del paragrafo 2 del presente articolo il Direttore generale, proposto dal Consiglio esecutivo ed eletto dalla Conferenza generale nel
+7.25 Nonostante le disposizioni del paragrafo 2 del presente articolo il Direttore
+generale, proposto dal Consiglio esecutivo ed eletto dalla Conferenza generale nel
 1980, eserciterà le proprie funzioni per un periodo di sette anni.
 Art. VII
 
@@ -419,7 +437,7 @@ si riferiscono all’Organizzazione. Essi funzionano da organo di collegamento p
 tutte le questioni che interessano l’Organizzazione.
 3. A domanda di uno Stato Membro, l’Organizzazione può delegare, a titolo temporaneo o permanente, presso la Commissione nazionale di questo Stato, un membro
 del suo Segretariato per collaborare ai lavori di detta Commissione.
-Art. VIII 25
+Art. VIII 26
 
 Presentazione di rapporti da parte degli Stati Membri
 
@@ -432,17 +450,13 @@ Art. IX
 Bilancio
 
 1. Il bilancio è amministrato dall’Organizzazione.
-2. La Conferenza generale approva definitivamente il bilancio e fissa la partecipazione finanziaria di ciascuno Stato Membro, con riserva delle disposizioni che potessero essere previste in materia della convenzione conchiusa con l’Organizzazione
-delle Nazioni Unite, conformemente all’articolo X della presente Convenzione.
+2. La Conferenza generale approva definitivamente il bilancio e fissa la partecipazione finanziaria di ciascuno Stato Membro, con riserva delle disposizioni che
+potessero essere previste in materia della convenzione conchiusa con l’Organizzazione delle Nazioni Unite, conformemente all’articolo X della presente Convenzione.
 3. Il Direttore generale può, con l’approvazione del Consiglio esecutivo, accettare
 direttamente qualsiasi dono, legato e sussidio da parte di Governi, istituzioni pubbliche o private, associazioni o persone private.
-Art. X
 
-Relazioni con l’Organizzazione delle Nazioni Unite
-
-L’Organizzazione sarà messa, non appena possibile, in diretta relazione con l’Organizzazione delle Nazioni Unite, di cui costituirà una delle istituzioni speciali previste
-24
 25
+26
 
 Introdotto dalla Conferenza generale dell’UNESCO il 27 nov. 1978 (RU 1989 1210).
 Modificato dalla Conferenza generale dell’UNESCO il 30 ott. 1972 (RU 1989 1210).
@@ -450,22 +464,27 @@ Modificato dalla Conferenza generale dell’UNESCO il 30 ott. 1972 (RU 1989 1210
 9
 
 0.401
+Art. X
 
 Scuola – Scienza – Cultura
 
-dall’articolo 57 della Carta delle Nazioni Unite. Queste relazioni formeranno oggetto di un accordo con l’Organizzazione delle Nazioni Unite, conformemente alle
-disposizioni dell’articolo 63 della Carta. L’accordo sarà poi sottoposto, per approvazione, alla Conferenza generale della presente Organizzazione. Esso fornirà i mezzi
-per un’effettiva collaborazione tra le due Organizzazioni, intesa a conseguire gli
-scopi comuni. In pari tempo, esso consacrerà l’autonomia dell’Organizzazione
-nell’ambito della sua competenza particolare, così come è stato definito dalla presente Convenzione. Tale accordo potrà segnatamente contenere tutte le disposizioni
-concernenti l’approvazione del bilancio e il finanziamento dell’Organizzazione da
-parte dell’Assemblea generale delle Nazioni Unite.
+Relazioni con l’Organizzazione delle Nazioni Unite
+
+L’Organizzazione sarà messa, non appena possibile, in diretta relazione con l’Organizzazione delle Nazioni Unite, di cui costituirà una delle istituzioni speciali previste
+dall’articolo 57 della Carta delle Nazioni Unite. Queste relazioni formeranno oggetto
+di un accordo con l’Organizzazione delle Nazioni Unite, conformemente alle disposizioni dell’articolo 63 della Carta. L’accordo sarà poi sottoposto, per approvazione,
+alla Conferenza generale della presente Organizzazione. Esso fornirà i mezzi per
+un’effettiva collaborazione tra le due Organizzazioni, intesa a conseguire gli scopi
+comuni. In pari tempo, esso consacrerà l’autonomia dell’Organizzazione nell’ambito
+della sua competenza particolare, così come è stato definito dalla presente Convenzione. Tale accordo potrà segnatamente contenere tutte le disposizioni concernenti
+l’approvazione del bilancio e il finanziamento dell’Organizzazione da parte dell’Assemblea generale delle Nazioni Unite.
 Art. XI
 
 Relazioni con altre organizzazioni e istituzioni internazionali
 specializzate
 
-1. L’Organizzazione può cooperare con altre organizzazioni e istituzioni intergovernamentali specializzate, di cui scopi ed attività sono in armonia con i suoi. Il Direttore generale può, a tal fine, e sotto l’alta autorità del Consiglio esecutivo, stringere relazioni effettive tra queste organizzazioni e istituzioni e costituire le commissioni miste che fossero necessarie per una cooperazione efficace. Qualsiasi accordo
+1. L’Organizzazione può cooperare con altre organizzazioni e istituzioni intergovernamentali specializzate, di cui scopi ed attività sono in armonia con i suoi. Il
+Direttore generale può, a tal fine, e sotto l’alta autorità del Consiglio esecutivo, stringere relazioni effettive tra queste organizzazioni e istituzioni e costituire le commissioni miste che fossero necessarie per una cooperazione efficace. Qualsiasi accordo
 conchiuso con queste organizzazioni o istituzioni specializzate sarà sottoposto
 all’approvazione del Consiglio esecutivo.
 2. Ogni volta che la Conferenza generale e le autorità competenti di qualsiasi altra
@@ -476,13 +495,15 @@ loro riunioni rispettive.
 4. L’Organizzazione delle Nazioni Unite per l’Educazione, le Scienze e la Cultura,
 può prendere tutte le disposizioni necessarie per facilitare le consultazioni e assicurare la cooperazione con le organizzazioni internazionali private che si occupano di
 questioni attinenti al suo campo d’azione. Essa può invitarle a intraprendere certi
-compiti determinati di loro dominio. Tale cooperazione può anche consistere nell’adeguata partecipazione di rappresentanti di dette organizzazioni ai lavori di comitati consultivi creati dalla Conferenza generale.
+compiti determinati di loro dominio. Tale cooperazione può anche consistere
+nell’adeguata partecipazione di rappresentanti di dette organizzazioni ai lavori di
+comitati consultivi creati dalla Conferenza generale.
 Art. XII
 
 Posizione giuridica dell’Organizzazione
 
-Le disposizioni degli articoli 104 e 105 della Carta dell’Organizzazione delle Nazioni Unite concernenti la posizione giuridica di detta Organizzazione, i suoi privilegi e le sue immunità, si applicano parimente alla presente Organizzazione.
-
+Le disposizioni degli articoli 104 e 105 della Carta dell’Organizzazione delle Nazioni Unite concernenti la posizione giuridica di detta Organizzazione, i suoi privilegi e
+le sue immunità, si applicano parimente alla presente Organizzazione.
 10
 
 Costituzione dell’UNESCO
@@ -498,7 +519,8 @@ in cui la Conferenza generale li avrà adottati a maggioranza dei due terzi; tut
 quelli che comportano modificazioni fondamentali degli scopi dell’Organizzazione o
 nuovi obblighi per gli Stati Membri, entrano in vigore soltanto dopo che anche i due
 terzi degli Stati Membri li avranno accettati. Il testo dei disegni d’emendamenti sarà
-comunicato agli Stati Membri dal Direttore generale almeno sei mesi prima della loro presentazione all’esame della Conferenza generale.
+comunicato agli Stati Membri dal Direttore generale almeno sei mesi prima della
+loro presentazione all’esame della Conferenza generale.
 2. La Conferenza generale avrà facoltà di adottare alla maggioranza dei due terzi un
 regolamento per l’applicazione delle disposizioni del presente articolo.
 Art. XIV
@@ -515,9 +537,10 @@ Entrata in vigore
 
 1. La presente Convenzione sarà sottoposta ad accettazione. Gli strumenti d’accettazione saranno depositati presso il Governo del Regno Unito.
 2. La presente Convenzione sarà depositata negli archivi del Governo del Regno
-Unito, in cui resterà aperta alla firma. Le firme potranno essere apposte prima o dopo il deposito degli strumenti d’accettazione. L’accettazione sarà valida soltanto se
-preceduta o seguita da una firma.
-3. La presente Convenzione entrerà in vigore dopo accettazione da parte di venti de’
+Unito, in cui resterà aperta alla firma. Le firme potranno essere apposte prima o
+dopo il deposito degli strumenti d’accettazione. L’accettazione sarà valida soltanto
+se preceduta o seguita da una firma.
+3. La presente Convenzione entrerà in vigore dopo accettazione da parte di venti de
 suoi firmatari. Le accettazioni ulteriori avranno effetto immediato.
 4. Il Governo del Regno Unito notificherà a tutti i Membri dell’Organizzazione
 delle Nazioni Unite il ricevimento di tutti gli strumenti di accettazione e la data
@@ -534,14 +557,14 @@ del Regno Unito ai Governi di tutti gli Stati Membri delle Nazioni Unite.
 
 Scuola – Scienza – Cultura
 
-Campo d’applicazione della costituzione il 20 settembre 2002
+Campo d'applicazione il 12 gennaio 200627
 Stati partecipanti
 
 Ratifica
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
-Afganistan
+Afghanistan
 Albania
 Algeria
 Andorra
@@ -566,6 +589,7 @@ Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
 Burundi
@@ -579,10 +603,6 @@ Cina
 Cipro
 Colombia
 Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Nord)
-Corea (Sud)
 
 4 maggio
 16 ottobre
@@ -609,6 +629,7 @@ Corea (Sud)
 2 giugno
 16 gennaio
 14 ottobre
+15 marzo
 17 maggio
 14 novembre
 12 novembre
@@ -622,10 +643,8 @@ Corea (Sud)
 6 febbraio
 31 ottobre
 22 marzo
-24 ottobre
-25 novembre
-18 ottobre
-14 giugno
+
+27
 
 12
 
@@ -656,6 +675,7 @@ Entrata in vigore
 1993
 1980 F
 1946
+2005
 1956
 1960
 1962
@@ -669,10 +689,6 @@ Entrata in vigore
 1961
 1947
 1977
-1960
-1960
-1974
-1950
 
 4 maggio
 16 ottobre
@@ -699,6 +715,7 @@ Entrata in vigore
 2 giugno
 16 gennaio
 4 novembre
+17 marzo
 17 maggio
 14 novembre
 16 novembre
@@ -712,10 +729,6 @@ Entrata in vigore
 6 febbraio
 31 ottobre
 22 marzo
-24 ottobre
-25 novembre
-18 ottobre
-14 giugno
 
 1948
 1958
@@ -742,6 +755,7 @@ Entrata in vigore
 1993
 1980
 1946
+2005
 1956
 1960
 1962
@@ -755,10 +769,9 @@ Entrata in vigore
 1961
 1947
 1977
-1960
-1960
-1974
-1950
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.401
 
@@ -767,13 +780,19 @@ Costituzione dell’UNESCO
 Stati partecipanti
 
 Ratifica
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Entrata in vigore
+
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Nord)
+Corea (Sud)
 Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba
-Côte d'Ivoire
 Danimarca
 Dominica
 Ecuador
@@ -810,193 +829,155 @@ Indonesia
 Iran
 Iraq
 Irlanda
-Islanda
-Isole Cook
-Israele
-Italia
 
+24 ottobre
+1960
+25 novembre 1960
+18 ottobre
+1974
+14 giugno
+1950
 19 maggio
-1° giugno
-29 agosto
+1950
 27 ottobre
-20 settembre
+1960
+1° giugno
+1992
+29 agosto
+1947
+20 settembre 1946
 9 gennaio
+1979
 22 gennaio
+1947
 16 luglio
+1946
 28 aprile
+1948
 20 aprile
-2 settembre
+1972
+2 settembre 1993
 14 ottobre
+1991
 1° luglio
+1955
 14 luglio
-21 novembre
+1983
+21 novembre 1946
 10 ottobre
+1956
 29 giugno
-16 novembre
+1946
+16 novembre 1960
 1° agosto
+1973
 7 ottobre
+1992
 11 luglio
+1951
 29 ottobre
-7 novembre
-2 luglio
-31 agosto
-14 giugno
-4 novembre
-29 novembre
-2 gennaio
-26 novembre
-29 novembre
-1° novembre
-21 marzo
-18 novembre
-16 dicembre
-12 giugno
-27 maggio
-6 settembre
-21 ottobre
-3 ottobre
-8 giugno
-25 ottobre
-14 settembre
-27 gennaio
-
-Entrata in vigore
-
-1950
-1992
-1947
-1960
-1946
-1979
-1947
-1946
-1948
-1972
-1993
-1991
-1955
-1983
-1946
-1956
-1946
-1960
-1973
-1992
-1951
 1957
-1962
-1951
-1989
-1950
-1946
-1974
-1950
-1959
-1979
-1974
-1967
-1946
-1947
-1946
-1950
-1948
-1948
-1961
-1964
-1989
-1949
-1948
-
-19 maggio
-1° giugno
-29 agosto
-27 ottobre
-4 novembre
-9 gennaio
-22 gennaio
-4 novembre
-28 aprile
-20 aprile
-2 settembre
-14 ottobre
-1° luglio
-14 luglio
-21 novembre
-10 ottobre
-4 novembre
-16 novembre
-1° agosto
-7 ottobre
-11 luglio
-11 aprile
-7 novembre
+7 novembre 1962
 2 luglio
+1951
 31 agosto
+1989
 14 giugno
-4 novembre
-17 febbraio
+1950
+4 novembre 1946
+29 novembre 1974
 2 gennaio
-2 febbraio
-29 novembre
-1° novembre
+1950
+26 novembre 1959
+29 novembre 1979
+1° novembre 1974
 21 marzo
-18 novembre
-16 dicembre
-4 novembre
-27 maggio
-6 settembre
-21 ottobre
-3 ottobre
-8 giugno
-25 ottobre
-16 settembre
-27 gennaio
-
-1950
-1992
-1947
-1960
-1946
-1979
-1947
-1946
-1948
-1972
-1993
-1991
-1955
-1983
-1946
-1956
-1946
-1960
-1973
-1992
-1951
-1958
-1962
-1951
-1989
-1950
-1946
-1975
-1950
-1960
-1979
-1974
 1967
+18 novembre 1946
+16 dicembre 1947
+12 giugno
 1946
-1947
-1946
+27 maggio
 1950
+6 settembre 1948
+21 ottobre
 1948
-1948
+3 ottobre
 1961
-1964
-1989
-1949
-1948
 
+24 ottobre
+1960
+25 novembre 1960
+18 ottobre
+1974
+14 giugno
+1950
+19 maggio
+1950
+27 ottobre
+1960
+1° giugno
+1992
+29 agosto
+1947
+4 novembre 1946
+9 gennaio
+1979
+22 gennaio
+1947
+4 novembre 1946
+28 aprile
+1948
+20 aprile
+1972
+2 settembre 1993
+14 ottobre
+1991
+1° luglio
+1955
+14 luglio
+1983
+21 novembre 1946
+10 ottobre
+1956
+4 novembre 1946
+16 novembre 1960
+1° agosto
+1973
+7 ottobre
+1992
+11 luglio
+1951
+11 aprile
+1958
+7 novembre 1962
+2 luglio
+1951
+31 agosto
+1989
+14 giugno
+1950
+4 novembre 1946
+17 febbraio
+1975
+2 gennaio
+1950
+2 febbraio
+1960
+29 novembre 1979
+1° novembre 1974
+21 marzo
+1967
+18 novembre 1946
+16 dicembre 1947
+4 novembre 1946
+27 maggio
+1950
+6 settembre 1948
+21 ottobre
+1948
+3 ottobre
+1961
 13
 
 0.401
@@ -1006,11 +987,15 @@ Scuola – Scienza – Cultura
 Stati partecipanti
 
 Ratifica
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
-Jugoslavia
-Kasakstan
+Islanda
+Isole Cook
+Isole Marshall
+Israele
+Italia
+Kazakstan
 Kenya
 Kirghizistan
 Kiribati
@@ -1049,12 +1034,12 @@ Nigeria
 Niue
 Norvegia
 Nuova Zelanda
-Oman
-Paesi Bassi
-Pakistan
-Palau
 
-31 marzo
+8 giugno
+25 ottobre
+30 giugno
+14 settembre
+27 gennaio
 22 maggio
 7 aprile
 2 giugno
@@ -1094,16 +1079,16 @@ Palau
 26 ottobre
 8 agosto
 6 marzo
-16 dicembre
-1° gennaio
-14 settembre
-20 settembre
 
 14
 
 Entrata in vigore
 
-1950
+1964
+1989
+1995
+1949
+1948
 1992
 1964
 1992
@@ -1143,100 +1128,81 @@ Entrata in vigore
 1993
 1946
 1946
-1971
-1947
-1949
-1999
 
-31 marzo
-22 maggio
-7 aprile
-2 giugno
-24 ottobre
-18 novembre
-9 luglio
-29 settembre
-14 ottobre
-4 novembre
-6 marzo
-27 giugno
-7 ottobre
-27 ottobre
-28 giugno
-10 novembre
-27 ottobre
-16 giugno
-18 luglio
-7 novembre
-10 febbraio
-7 novembre
-10 gennaio
+8 giugno
+1964
 25 ottobre
-4 novembre
-19 ottobre
-27 maggio
-6 luglio
-1° novembre
-11 ottobre
-27 giugno
-2 novembre
-17 ottobre
-1° maggio
-22 febbraio
-10 novembre
-14 novembre
-26 ottobre
-4 novembre
-4 novembre
-10 febbraio
-1° gennaio
-14 settembre
-20 settembre
-
-1950
-1992
-1964
-1992
 1989
-1960
-1951
-1967
-1991
-1946
-1947
-1953
-1991
-1947
-1993
-1960
-1964
-1958
-1980
-1960
-1965
-1956
-1962
-1968
-1946
-1999
+30 giugno
+0995
+16 settembre 1949
+27 gennaio
+1948
+22 maggio
 1992
-1949
-1962
-1976
-1949
-1978
-1996
-1953
-1952
-1960
-1960
-1993
-1946
-1946
-1972
+7 aprile
+1964
+2 giugno
+1992
+24 ottobre
+1989
+18 novembre 1960
+9 luglio
+1951
+29 settembre 1967
+14 ottobre
+1991
+4 novembre 1946
+6 marzo
 1947
-1949
+27 giugno
+1953
+7 ottobre
+1991
+27 ottobre
+1947
+28 giugno
+1993
+10 novembre 1960
+27 ottobre
+1964
+16 giugno
+1958
+18 luglio
+1980
+7 novembre 1960
+10 febbraio
+1965
+7 novembre 1956
+10 gennaio
+1962
+25 ottobre
+1968
+4 novembre 1946
+19 ottobre
 1999
+27 maggio
+1992
+6 luglio
+1949
+1° novembre 1962
+11 ottobre
+1976
+27 giugno
+1949
+2 novembre 1978
+17 ottobre
+1996
+1° maggio
+1953
+22 febbraio
+1952
+10 novembre 1960
+14 novembre 1960
+26 ottobre
+1993
+4 novembre 1946
+4 novembre 1946
 
 0.401
 
@@ -1245,32 +1211,37 @@ Costituzione dell’UNESCO
 Stati partecipanti
 
 Ratifica
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Oman
+Paesi Bassi
+Pakistan
+Palau
 Panama
-Papua-Nuova Guinea
+Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
 Portogallo
 Qatar
-Regno Unito*
+Regno Unito
 Rep. Centrafricana
 Repubblica Ceca
 Repubblica Dominicana
 Romania
 Ruanda
-Russia*
+Russia
 Saint Kitts e Nevis
-Salomon, Isole
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
 Samoa
 San Marino
-San Vincenzo e Grenadine
-Santa-Lucia
-Sao Tomé e Principe
+São Tomé e Príncipe
 Seicelle
 Senegal
+Serbia e Montenegro
 Sierra Leone
 Siria
 Slovacchia
@@ -1278,6 +1249,8 @@ Slovenia
 Somalia
 Spagna
 Sri Lanka
+Stati Unitia
+Sudafricaa
 Sudan
 Suriname
 Svezia
@@ -1285,14 +1258,11 @@ Svizzera
 Swaziland
 Tagikistan
 Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
 
+16 dicembre
+1° gennaio
+14 settembre
+20 settembre
 10 gennaio
 4 ottobre
 20 giugno
@@ -1308,14 +1278,15 @@ Turkmenistan
 7 novembre
 21 aprile
 26 ottobre
+6 marzo
+14 gennaio
 7 settembre
 3 aprile
 12 novembre
-14 gennaio
-6 marzo
 22 gennaio
 18 ottobre
 10 novembre
+20 dicembre
 28 marzo
 16 novembre
 9 febbraio
@@ -1323,6 +1294,8 @@ Turkmenistan
 15 novembre
 30 gennaio
 14 novembre
+1° ottobre
+12 dicembre
 26 novembre
 8 aprile
 23 gennaio
@@ -1330,16 +1303,13 @@ Turkmenistan
 25 gennaio
 6 aprile
 6 marzo
-29 dicembre
-17 novembre
-29 settembre
-2 novembre
-8 novembre
-6 luglio
-17 agosto
 
 Entrata in vigore
 
+1971
+1947
+1949
+1999
 1950
 1976
 1955
@@ -1355,14 +1325,15 @@ Entrata in vigore
 1962
 1954
 1983
+1980
+1983
 1993
 1981
 1974
-1983
-1980
 1980
 1976
 1960
+2000
 1962
 1946
 1993
@@ -1370,6 +1341,8 @@ Entrata in vigore
 1960
 1953
 1949
+2003
+1994
 1956
 1976
 1950
@@ -1377,14 +1350,11 @@ Entrata in vigore
 1978
 1993
 1962
-1948
-1960
-1980
-1962
-1956
-1946
-1993
 
+10 febbraio
+1° gennaio
+14 settembre
+20 settembre
 10 gennaio
 4 ottobre
 20 giugno
@@ -1400,14 +1370,15 @@ Entrata in vigore
 7 novembre
 21 aprile
 26 ottobre
+6 marzo
+14 gennaio
 7 settembre
 3 aprile
 12 novembre
-14 gennaio
-6 marzo
 22 gennaio
 18 ottobre
 10 novembre
+20 dicembre
 28 marzo
 16 novembre
 9 febbraio
@@ -1415,6 +1386,8 @@ Entrata in vigore
 15 novembre
 30 gennaio
 14 novembre
+1° ottobre
+12 dicembre
 26 novembre
 16 luglio
 23 gennaio
@@ -1422,14 +1395,11 @@ Entrata in vigore
 25 gennaio
 6 aprile
 6 marzo
-1° gennaio
-17 novembre
-29 settembre
-2 novembre
-8 novembre
-4 novembre
-17 agosto
 
+1972
+1947
+1949
+1999
 1950
 1976
 1955
@@ -1445,14 +1415,15 @@ Entrata in vigore
 1962
 1954
 1983
+1980
+1983
 1993
 1981
 1974
-1983
-1980
 1980
 1976
 1960
+2000
 1962
 1946
 1993
@@ -1460,6 +1431,8 @@ Entrata in vigore
 1960
 1953
 1949
+2003
+1994
 1956
 1976
 1950
@@ -1467,14 +1440,6 @@ Entrata in vigore
 1978
 1993
 1962
-1949
-1960
-1980
-1962
-1956
-1946
-1993
-
 15
 
 0.401
@@ -1484,71 +1449,116 @@ Scuola – Scienza – Cultura
 Stati partecipanti
 
 Ratifica
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Thailandia
+Timor-Leste
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
 Tuvalu
 Ucraina
 Uganda
 Ungheria
 Uruguay
 Uzbekistan
+Vanuatu
 Venezuela
 Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+29 dicembre
+5 giugno
+17 novembre
+29 settembre
+2 novembre
+8 novembre
+6 luglio
+17 agosto
 21 ottobre
 12 maggio
 4 novembre
 14 settembre
 8 novembre
 26 ottobre
+10 ottobre
 25 novembre
 6 luglio
 2 aprile
 9 novembre
 22 settembre
 
-*
+a
 
 16
 
-Riaccettazione
+Riaccettazione.
 
 Entrata in vigore
 
+1948
+2003
+1960
+1980
+1962
+1956
+1946
+1993
 1991
 1954
 1962
 1948
 1947
 1993
+1994
 1946
 1951
 1962
 1964
 1980
 
+1° gennaio
+5 giugno
+17 novembre
+29 settembre
+2 novembre
+8 novembre
+4 novembre
+17 agosto
 21 ottobre
 12 maggio
 9 novembre
 14 settembre
 8 novembre
 26 ottobre
+10 ottobre
 25 novembre
 6 luglio
 2 aprile
 9 novembre
 22 settembre
 
+1949
+2003
+1960
+1980
+1962
+1956
+1946
+1993
 1991
 1954
 1962
 1948
 1947
 1993
+1994
 1946
 1951
 1962
