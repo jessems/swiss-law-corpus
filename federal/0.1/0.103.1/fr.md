@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Pacte international du 16 décembre 1966 relatif aux droits économiques, sociaux et culturels"
 lang: "fr"
-version: "2004-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20040528/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20040528-fr-pdf-a.pdf"
+version: "2006-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20060113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20060113-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19911
 Instrument d’adhésion déposé par la Suisse le 18 juin 1992
 Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 24 août 2004)
+(Etat le 21 février 2006)
 
 Les Etats parties au présent Pacte,
 considérant que, conformément aux principes énoncés dans la Charte des Nations
@@ -42,8 +42,8 @@ Art. 1
 1. Tous les peuples ont le droit de disposer d’eux-mêmes. En vertu de ce droit, ils
 déterminent librement leur statut politique et assurent librement leur développement
 économique, social et culturel.
-2. Pour atteindre leurs fins, tous les peuples peuvent disposer librement de leurs richesses et de leurs ressources naturelles, sans préjudice des obligations qui découlent
-de la coopération économique internationale, fondée sur le principe de l’intérêt mu-
+2. Pour atteindre leurs fins, tous les peuples peuvent disposer librement de leurs
+richesses et de leurs ressources naturelles, sans préjudice des obligations qui découlent de la coopération économique internationale, fondée sur le principe de l’intérêt
 
 RO 1993 725; FF 1991 I 1129
 1
@@ -57,7 +57,7 @@ RS 0.120
 
 Droits de l’homme et libertés fondamentales
 
-tuel, et du droit international. En aucun cas, un peuple ne pourra être privé de ses
+mutuel, et du droit international. En aucun cas, un peuple ne pourra être privé de ses
 propres moyens de subsistance.
 3. Les Etats parties au présent Pacte, y compris ceux qui ont la responsabilité
 d’administrer des territoires non autonomes et des territoires sous tutelle, sont tenus
@@ -70,7 +70,8 @@ Art. 2
 tous les moyens appropriés, y compris en particulier l’adoption de mesures législatives.
 2. Les Etats parties au présent Pacte s’engagent à garantir que les droits qui y sont
 énoncés seront exercés sans discrimination aucune fondée sur la race, la couleur, le
-sexe, la langue, la religion, l’opinion politique ou toute autre opinion, l’origine nationale ou sociale, la fortune, la naissance ou toute autre situation.
+sexe, la langue, la religion, l’opinion politique ou toute autre opinion, l’origine
+nationale ou sociale, la fortune, la naissance ou toute autre situation.
 3. Les pays en voie de développement, compte dûment tenu des droits de l’homme
 et de leur économie nationale, peuvent déterminer dans quelle mesure ils garantiront
 les droits économiques reconnus dans le présent Pacte à des non-ressortissants.
@@ -82,7 +83,8 @@ Art. 4
 Les Etats parties au présent Pacte reconnaissent que, dans la jouissance des droits
 assurés par l’Etat conformément au présent Pacte, l’Etat ne peut soumettre ces droits
 qu’aux limitations établies par la loi, dans la seule mesure compatible avec la nature
-de ces droits et exclusivement en vue de favoriser le bien-être général dans une société démocratique.
+de ces droits et exclusivement en vue de favoriser le bien-être général dans une
+société démocratique.
 Art. 5
 1. Aucune disposition du présent Pacte ne peut être interprétée comme impliquant
 pour un Etat, un groupement ou un individu un droit quelconque de se livrer à une
@@ -131,8 +133,7 @@ La sécurité et l’hygiène du travail;
 c)
 
 La même possibilité pour tous d’être promus, dans leur travail, à la catégorie
-supérieure appropriée, sans autre considération que la durée des services
-accomplis et les aptitudes;
+supérieure appropriée, sans autre considération que la durée des services accomplis et les aptitudes;
 
 d)
 
@@ -172,7 +173,8 @@ d)
 Le droit de grève, exercé conformément aux lois de chaque pays.
 
 2. Le présent article n’empêche pas de soumettre à des restrictions légales l’exercice
-de ces droits par les membres des forces armées, de la police ou de la fonction publique.
+de ces droits par les membres des forces armées, de la police ou de la fonction
+publique.
 3. Aucune disposition du présent article ne permet aux Etats parties à la Convention
 de 19483 de l’Organisation internationale du Travail concernant la liberté syndicale
 et la protection du droit syndical de prendre des mesures législatives portant atteinte
@@ -188,10 +190,9 @@ Les Etats parties au présent Pacte reconnaissent que:
 
 4
 
-Une protection et une assistance aussi larges que possible doivent être
-accordées à la famille, qui est l’élément naturel et fondamental de la société,
-en particulier pour sa formation et aussi longtemps qu’elle a la responsabilité
-de l’entretien et de l’éducation d’enfants à charge. Le mariage doit être librement consenti par les futurs époux.
+Une protection et une assistance aussi larges que possible doivent être accordées à la famille, qui est l’élément naturel et fondamental de la société, en
+particulier pour sa formation et aussi longtemps qu’elle a la responsabilité de
+l’entretien et de l’éducation d’enfants à charge. Le mariage doit être librement consenti par les futurs époux.
 
 RS 0.822.719.7
 
@@ -207,12 +208,13 @@ d’un congé accompagné de prestations de sécurité sociale adéquates.
 
 3.
 
-Des mesures spéciales de protection et d’assistance doivent être prises en faveur de tous les enfants et adolescents, sans discrimination aucune pour des
-raisons de filiation ou autres. Les enfants et adolescents doivent être protégés
-contre l’exploitation économique et sociale. Le fait de les employer à des
-travaux de nature à compromettre leur moralité ou leur santé, à mettre leur
-vie en danger ou à nuire à leur développement normal doit être sanctionné
-par la loi. Les Etats doivent aussi fixer des limites d’âge au-dessous desquelles l’emploi salarié de la main-d’œuvre enfantine sera interdit et sanctionné par la loi.
+Des mesures spéciales de protection et d’assistance doivent être prises en
+faveur de tous les enfants et adolescents, sans discrimination aucune pour
+des raisons de filiation ou autres. Les enfants et adolescents doivent être protégés contre l’exploitation économique et sociale. Le fait de les employer à
+des travaux de nature à compromettre leur moralité ou leur santé, à mettre
+leur vie en danger ou à nuire à leur développement normal doit être sanctionné par la loi. Les Etats doivent aussi fixer des limites d’âge au-dessous
+desquelles l’emploi salarié de la main-d’œuvre enfantine sera interdit et
+sanctionné par la loi.
 
 Art. 11
 1. Les Etats parties au présent Pacte reconnaissent le droit de toute personne à un
@@ -227,9 +229,7 @@ concrets:
 a)
 
 Pour améliorer les méthodes de production, de conservation et de distribution des denrées alimentaires par la pleine utilisation des connaissances
-techniques et scientifiques, par la diffusion de principes d’éducation nutritionnelle et par le développement ou la réforme des régimes agraires, de
-manière à assurer au mieux la mise en valeur et l’utilisation des ressources
-naturelles;
+techniques et scientifiques, par la diffusion de principes d’éducation nutritionnelle et par le développement ou la réforme des régimes agraires, de manière à assurer au mieux la mise en valeur et l’utilisation des ressources naturelles;
 
 b)
 
@@ -254,8 +254,7 @@ Droits de l’homme et libertés fondamentales
 
 b)
 
-L’amélioration de tous les aspects de l’hygiène du milieu et de l’hygiène
-industrielle;
+L’amélioration de tous les aspects de l’hygiène du milieu et de l’hygiène industrielle;
 
 c)
 
@@ -290,8 +289,7 @@ l’instauration progressive de la gratuité;
 c)
 
 L’enseignement supérieur doit être rendu accessible à tous en pleine égalité,
-en fonction des capacités de chacun, par tous les moyens appropriés et
-notamment par l’instauration progressive de la gratuité;
+en fonction des capacités de chacun, par tous les moyens appropriés et notamment par l’instauration progressive de la gratuité;
 
 d)
 
@@ -317,13 +315,15 @@ Droits économiques, sociaux et culturels
 
 0.103.1
 
-4. Aucune disposition du présent article ne doit être interprétée comme portant atteinte à la liberté des individus et des personnes morales de créer et de diriger des
+4. Aucune disposition du présent article ne doit être interprétée comme portant
+atteinte à la liberté des individus et des personnes morales de créer et de diriger des
 établissements d’enseignement, sous réserve que les principes énoncés au par. 1 du
 présent article soient observés et que l’éducation donnée dans ces établissements soit
 conforme aux normes minimales qui peuvent être prescrites par l’Etat.
 Art. 14
 Tout Etat partie au présent Pacte qui, au moment où il devient partie, n’a pas encore
-pu assurer dans sa métropole ou dans les territoires placés sous sa juridiction le caractère obligatoire et la gratuité de l’enseignement primaire s’engage à établir et à
+pu assurer dans sa métropole ou dans les territoires placés sous sa juridiction le
+caractère obligatoire et la gratuité de l’enseignement primaire s’engage à établir et à
 adopter, dans un délai de deux ans, un plan détaillé des mesures nécessaires pour
 réaliser progressivement, dans un nombre raisonnable d’années fixé par ce plan, la
 pleine application du principe de l’enseignement primaire obligatoire et gratuit pour
@@ -409,7 +409,8 @@ Droits économiques, sociaux et culturels
 
 Art. 21
 Le Conseil économique et social peut présenter de temps en temps à l’Assemblée
-générale des rapports contenant des recommandations de caractère général et un résumé des renseignements reçus des Etats parties au présent Pacte et des institutions
+générale des rapports contenant des recommandations de caractère général et un
+résumé des renseignements reçus des Etats parties au présent Pacte et des institutions
 spécialisées sur les mesures prises et les progrès accomplis en vue d’assurer le respect général des droits reconnus dans le présent Pacte.
 Art. 22
 Le Conseil économique et social peut porter à l’attention des autres organes de
@@ -460,8 +461,10 @@ ratification ou d’adhésion.
 Art. 27
 1. Le présent Pacte entrera en vigueur trois mois après la date du dépôt auprès du
 Secrétaire général de l’Organisation des Nations Unies du trente-cinquième instrument de ratification ou d’adhésion.
-2. Pour chacun des Etats qui ratifieront le présent Pacte ou y adhéreront après le dépôt du trente-cinquième instrument de ratification ou d’adhésion, ledit Pacte entrera
-en vigueur trois mois après la date du dépôt par cet Etat de son instrument de ratification ou d’adhésion.
+2. Pour chacun des Etats qui ratifieront le présent Pacte ou y adhéreront après le
+dépôt du trente-cinquième instrument de ratification ou d’adhésion, ledit Pacte
+entrera en vigueur trois mois après la date du dépôt par cet Etat de son instrument de
+ratification ou d’adhésion.
 Art. 28
 Les dispositions du présent Pacte s’appliquent, sans limitation ni exception aucune, à
 toutes les unités constitutives des Etats fédératifs.
@@ -520,7 +523,7 @@ certifiée conforme du présent Pacte à tous les Etats visés à l’art. 26.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application du pacte le 28 mai 2004
+Champ d’application le 13 janvier 20065
 Etats parties
 
 Ratification
@@ -536,7 +539,7 @@ Angola
 Argentine
 Arménie
 Australie
-Autriche
+Autriche**
 Azerbaïdjan
 Bangladesh*
 Barbade*
@@ -556,7 +559,7 @@ Cap-Vert
 Chili
 Chine*
 Hong Kong
-Macao*
+Macao
 Chypre**
 Colombie
 Congo (Brazzaville)
@@ -564,11 +567,7 @@ Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
-Croatie
-Danemark*
-Djibouti
-Dominique
+Côte d’Ivoire
 
 24 janvier
 4 octobre
@@ -607,10 +606,8 @@ Dominique
 10 avril
 29 novembre
 26 mars
-12 octobre
-6 janvier
-5 novembre
-17 juin
+
+5
 
 12
 
@@ -653,10 +650,6 @@ Entrée en vigueur
 1990 A
 1968
 1992 A
-1992 S
-1972
-2002 A
-1993 A
 
 24 avril
 4 janvier
@@ -695,10 +688,6 @@ Entrée en vigueur
 10 juillet
 3 janvier
 26 juin
-8 octobre
-3 janvier
-5 février
-17 septembre
 
 1983
 1992
@@ -737,10 +726,9 @@ Entrée en vigueur
 1990
 1976
 1992
-1991
-1976
-2003
-1993
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 0.103.1
 
@@ -753,6 +741,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Croatie
+Danemark* **
+Djibouti
+Dominique
 Egypte*
 El Salvador
 Equateur
@@ -760,13 +752,13 @@ Erythrée
 Espagne
 Estonie
 Ethiopie
-Finlande**
+Finlande*
 France* **
 Gabon
 Gambie
 Géorgie
 Ghana
-Grèce
+Grèce**
 Grenade
 Guatemala
 Guinée*
@@ -789,15 +781,13 @@ Kenya*
 Kirghizistan
 Koweït*
 Lesotho
-Lettonie
+Lettonie**
 Liban
-Libye*
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Madagascar*
 
+12 octobre
+6 janvier
+5 novembre
+17 juin
 14 janvier
 30 novembre
 6 mars
@@ -836,15 +826,13 @@ Madagascar*
 9 septembre
 14 avril
 3 novembre
-15 mai
-10 décembre
-20 novembre
-18 août
-18 janvier
-22 septembre
 
 Entrée en vigueur
 
+1992 S
+1972
+2002 A
+1993 A
 1982
 1979
 1969
@@ -883,13 +871,11 @@ Entrée en vigueur
 1992 A
 1992 A
 1972 A
-1970 A
-1998 A
-1991 A
-1983
-1994 S
-1971
 
+8 octobre
+3 janvier
+5 février
+17 septembre
 14 avril
 29 février
 3 janvier
@@ -928,13 +914,11 @@ Entrée en vigueur
 9 décembre
 14 juillet
 3 janvier
-3 janvier
-10 mars
-20 février
-18 novembre
-17 septembre
-3 janvier
 
+1991
+1976
+2003
+1993
 1982
 1980
 1976
@@ -973,12 +957,7 @@ Entrée en vigueur
 1992
 1992
 1976
-1976
-1999
-1992
-1983
-1991
-1976
+
 13
 
 0.103.1
@@ -992,11 +971,19 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Libéria
+Libye*
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Madagascar*
 Malawi
 Mali
 Malte*
 Maroc
 Maurice
+Mauritanie
 Mexique*
 Moldova
 Monaco*
@@ -1022,25 +1009,24 @@ République centrafricaine
 République dominicaine
 République tchèque
 Roumanie*
-Royaume-Uni*
-Bermudes*
-Gibraltar*
-Guernesey*
-Ile de Man*
-Iles Cayman*
-Iles Falkland*
-Iles Pitcairn (Ducie, Oeno,
-Henderson et Pitcairn)*
-Iles Turques et Caïques*
-Iles Vierges britanniques*
-Jersey*
-Montserrat*
+Royaume-Uni* **
+Bermudes
+Gibraltar
+Guernesey
 
+22 septembre
+15 mai
+10 décembre
+20 novembre
+18 août
+18 janvier
+22 septembre
 22 décembre
 16 juillet
 13 septembre
 3 mai
 12 décembre
+17 novembre
 23 mars
 26 janvier
 28 août
@@ -1070,15 +1056,24 @@ Montserrat*
 20 mai
 20 mai
 20 mai
-20 mai
-20 mai
-20 mai
 
+14
+
+Entrée en vigueur
+
+2004
+1970 A
+1998 A
+1991 A
+1983
+1994 S
+1971
 1993 A
 1974 A
 1990
 1979
 1973 A
+2004 A
 1981 A
 1993 A
 1997
@@ -1108,15 +1103,20 @@ Montserrat*
 1976
 1976
 1976
-1976
-1976
-1976
 
+22 décembre
+3 janvier
+10 mars
+20 février
+18 novembre
+17 septembre
+3 janvier
 22 mars
 3 janvier
 13 décembre
 3 août
 3 janvier
+17 février
 23 juin
 26 avril
 28 novembre
@@ -1146,15 +1146,20 @@ Montserrat*
 20 août
 20 août
 20 août
-20 août
-20 août
-20 août
 
+2004
+1976
+1999
+1992
+1983
+1991
+1976
 1994
 1976
 1990
 1979
 1976
+2005
 1981
 1993
 1997
@@ -1184,37 +1189,6 @@ Montserrat*
 1976
 1976
 1976
-1976
-1976
-1976
-
-20 mai
-20 mai
-20 mai
-20 mai
-20 mai
-
-1976
-1976
-1976
-1976
-1976
-
-20 août
-20 août
-20 août
-20 août
-20 août
-
-1976
-1976
-1976
-1976
-1976
-
-14
-
-Entrée en vigueur
 
 0.103.1
 
@@ -1227,81 +1201,138 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Sainte-Hélène et dépendances (Ascension et Tristan
-da Cunha)*
-20 mai
+Entrée en vigueur
+
+Ile de Man
+Iles Cayman
+Iles Falkland
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+Iles Turques et Caïques
+Iles Vierges britanniques*
+Jersey
+Montserrat
+Sainte-Hélène et
+dépendances (Ascension
+et Tristan da Cunha)
 Russie
-16 octobre
-16 avril
 Rwanda*
 Saint-Marin
-18 octobre
-Saint-Vincent-et-les Grenadines 9 novembre
+Saint-Vincent-et-les
+Grenadines
 Salomon, Iles
-17 mars
 Sénégal
-13 février
 Serbie-et-Monténégro
-12 mars
 Seychelles
-5 mai
 Sierra Leone
-23 août
 Slovaquie
-28 mai
 Slovénie
-6 juillet
 Somalie
-24 janvier
 Soudan
-18 mars
 Sri Lanka
-11 juin
 Suède**
-6 décembre
 Suisse
-18 juin
 Suriname
-28 décembre
 Swaziland
-26 mars
 Syrie*
-21 avril
 Tadjikistan
-4 janvier
 Tanzanie
-11 juin
 Tchad
-9 juin
 Thaïlande*
-5 septembre
 Timor-Leste
-16 avril
 Togo
-24 mai
 Trinité-et-Tobago*
-8 décembre
 Tunisie
-18 mars
 Turkménistan
-1er mai
 Turquie*
-23 septembre
-Ukraine*
-12 novembre
-Uruguay
-1er avril
-Venezuela
-10 mai
-Vietnam*
-24 septembre
 
-Entrée en vigueur
+20 mai
+20 mai
+20 mai
+
+1976
+1976
+1976
+
+20 août
+20 août
+20 août
+
+1976
+1976
+1976
+
+20 mai
+20 mai
+20 mai
+20 mai
+20 mai
+
+1976
+1976
+1976
+1976
+1976
+
+20 août
+20 août
+20 août
+20 août
+20 août
+
+1976
+1976
+1976
+1976
+1976
+
+20 mai
+16 octobre
+16 avril
+18 octobre
 
 1976
 1973
 1975 A
 1985 A
+
+20 août
+3 janvier
+3 janvier
+18 janvier
+
+1976
+1976
+1976
+1986
+
+9 novembre
+17 mars
+13 février
+12 mars
+5 mai
+23 août
+28 mai
+6 juillet
+24 janvier
+18 mars
+11 juin
+6 décembre
+18 juin
+28 décembre
+26 mars
+21 avril
+4 janvier
+11 juin
+9 juin
+5 septembre
+16 avril
+24 mai
+8 décembre
+18 mars
+1er mai
+23 septembre
+
 1981 A
 1982 S
 1978
@@ -1328,15 +1359,7 @@ Entrée en vigueur
 1969
 1997 A
 2003
-1973
-1970
-1978
-1982 A
 
-20 août
-3 janvier
-3 janvier
-18 janvier
 9 février
 7 juillet
 13 mai
@@ -1363,15 +1386,7 @@ Entrée en vigueur
 3 janvier
 1er août
 23 décembre
-3 janvier
-3 janvier
-10 août
-24 décembre
 
-1976
-1976
-1976
-1986
 1982
 1978
 1978
@@ -1398,10 +1413,6 @@ Entrée en vigueur
 1976
 1997
 2003
-1976
-1976
-1978
-1982
 
 15
 
@@ -1416,10 +1427,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Ukraine*
+Uruguay
+Venezuela
+Vietnam*
 Yémen*
 Zambie*
 Zimbabwe
 
+12 novembre
+1er avril
+10 mai
+24 septembre
 9 février
 10 avril
 13 mai
@@ -1431,20 +1450,32 @@ Zimbabwe
 
 Entrée en vigueur
 
+1973
+1970
+1978
+1982 A
 1987 A
 1984 A
 1991 A
 
+3 janvier
+3 janvier
+10 août
+24 décembre
 9 mai
 10 juillet
 13 août
 
+1976
+1976
+1978
+1982
 1987
 1984
 1991
 
-Réserves et déclarations, voir ci-après.
-Objections, voir ci-après.
+Réserves et déclarations.
+Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
 et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
