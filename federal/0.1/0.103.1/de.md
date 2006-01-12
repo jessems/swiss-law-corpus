@@ -4,12 +4,12 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Internationaler Pakt vom 16. Dezember 1966 über wirtschaftliche, soziale und kulturelle Rechte"
 lang: "de"
-version: "2004-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20040528/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20040528-de-pdf-a.pdf"
+version: "2006-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20060113/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20060113-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung 1
+Übersetzung1
 
 0.103.1
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 24. August 2004)
+(Stand am 21. Februar 2006)
 
 Die Vertragsstaaten dieses Paktes
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -30,8 +30,7 @@ Grundlage von Freiheit, Gerechtigkeit und Frieden in der Welt bildet,
 in der Erkenntnis, dass sich diese Rechte aus der dem Menschen innewohnenden
 Würde herleiten,
 in der Erkenntnis, dass nach der Allgemeinen Erklärung der Menschenrechte das
-Ideal vom freien Menschen, der frei von Furcht und Not lebt, nur verwirklicht werden kann, wenn Verhältnisse geschaffen werden, in denen jeder seine wirtschaftlichen, sozialen und kulturellen Rechte ebenso wie seine bürgerlichen und politischen
-Rechte geniessen kann,
+Ideal vom freien Menschen, der frei von Furcht und Not lebt, nur verwirklicht werden kann, wenn Verhältnisse geschaffen werden, in denen jeder seine wirtschaftlichen, sozialen und kulturellen Rechte ebenso wie seine bürgerlichen und politischen Rechte geniessen kann,
 in der Erwägung, dass die Charta der Vereinten Nationen die Staaten verpflichtet,
 die allgemeine und wirksame Achtung der Rechte und Freiheiten des Menschen zu
 fördern,
@@ -41,8 +40,7 @@ der in diesem Pakt anerkannten Rechte einzutreten – vereinbaren folgende Artik
 Teil I
 Art. 1
 (1) Alle Völker haben das Recht auf Selbstbestimmung. Kraft dieses Rechts entscheiden sie frei über ihren politischen Status und gestalten in Freiheit ihre wirtschaftliche, soziale und kulturelle Entwicklung.
-(2) Alle Völker können für ihre eigenen Zwecke frei über ihre natürlichen Reichtümer und Mittel verfügen, unbeschadet aller Verpflichtungen, die aus der internationalen wirtschaftlichen Zusammenarbeit auf der Grundlage des gegenseitigen
-AS 1993 725; BBl 1991 I 189
+(2) Alle Völker können für ihre eigenen Zwecke frei über ihre natürlichen Reichtümer und Mittel verfügen, unbeschadet aller Verpflichtungen, die aus der interAS 1993 725; BBl 1991 I 189
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
@@ -57,6 +55,7 @@ SR 0.120
 
 Menschenrechte und Grundfreiheiten
 
+nationalen wirtschaftlichen Zusammenarbeit auf der Grundlage des gegenseitigen
 Wohles sowie aus dem Völkerrecht erwachsen. In keinem Fall darf ein Volk seiner
 eigenen Existenzmittel beraubt werden.
 (3) Die Vertragsstaaten, einschliesslich der Staaten, die für die Verwaltung von
@@ -88,9 +87,7 @@ ausschliesslicher Zweck es ist, das allgemeine Wohl in einer demokratischen Gese
 Art. 5
 (l) Keine Bestimmung dieses Paktes darf dahin ausgelegt werden, dass sie für einen
 Staat, eine Gruppe oder eine Person das Recht begründet, eine Tätigkeit auszuüben
-oder eine Handlung zu begehen, die auf die Abschaffung der in diesem Pakt aner-
-
-2
+oder eine Handlung zu begehen, die auf die Abschaffung der in diesem Pakt aner2
 
 Wirtschaftliche, soziale und kulturelle Rechte
 
@@ -120,7 +117,8 @@ a)
 
 ein Arbeitsentgelt, das allen Arbeitnehmern mindestens sichert
 i) angemessenen Lohn und gleiches Entgelt für gleichwertige Arbeit ohne
-Unterschied; insbesondere wird gewährleistet, dass Frauen keine ungünstigeren Arbeitsbedingungen als Männer haben und dass sie für
+Unterschied; insbesondere wird gewährleistet, dass Frauen keine
+ungünstigeren Arbeitsbedingungen als Männer haben und dass sie für
 gleiche Arbeit gleiches Entgelt erhalten,
 ii) einen angemessenen Lebensunterhalt für sie und ihre Familien in Übereinstimmung mit diesem Pakt;
 
@@ -134,10 +132,8 @@ gleiche Möglichkeiten für jedermann, in seiner beruflichen Tätigkeit entsprec
 
 d)
 
-Arbeitspausen, Freizeit, eine angemessene Begrenzung der Arbeitszeit, regelmässiger bezahlter Urlaub sowie Vergütung gesetzlicher Feiertage.
-
-Art. 8
-(1) Die Vertragsstaaten verpflichten sich, folgende Rechte zu gewährleisten:
+Arbeitspausen, Freizeit, eine angemessene Begrenzung der Arbeitszeit,
+regelmässiger bezahlter Urlaub sowie Vergütung gesetzlicher Feiertage.
 
 3
 
@@ -145,6 +141,8 @@ Art. 8
 
 Menschenrechte und Grundfreiheiten
 
+Art. 8
+(1) Die Vertragsstaaten verpflichten sich, folgende Rechte zu gewährleisten:
 a)
 
 das Recht eines jeden, zur Förderung und zum Schutz seiner wirtschaftlichen
@@ -172,21 +170,26 @@ Rechtsordnung ausgeübt wird.
 (2) Dieser Artikel schliesst nicht aus, dass die Ausübung dieser Rechte durch Angehörige der Streitkräfte, der Polizei oder der öffentlichen Verwaltung rechtlichen
 Einschränkungen unterworfen wird.
 (3) Keine Bestimmung dieses Artikels ermächtigt die Vertragsstaaten des Übereinkommens der Internationalen Arbeitsorganisation von 19484 über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechts, gesetzgeberische Massnahmen zu
-treffen oder Gesetze so anzuwenden, dass die Garantien des obengenannten Übereinkommens beeinträchtigt werden.
+treffen oder Gesetze so anzuwenden, dass die Garantien des oben genannten Übereinkommens beeinträchtigt werden.
 Art. 9
 Die Vertragsstaaten erkennen das Recht eines jeden auf Soziale Sicherheit an; diese
 schliesst die Sozialversicherung ein.
 Art. 10
 Die Vertragsstaaten erkennen an,
-
-4
-
-4
-
 1.
+
+4
+
+4
 
 dass die Familie als die natürliche Kernzelle der Gesellschaft grösstmöglichen Schutz und Beistand geniessen soll, insbesondere im Hinblick auf ihre
 Gründung und solange sie für die Betreuung und Erziehung unterhaltsberechtigter Kinder verantwortlich ist. Eine Ehe darf nur im freien Einverständnis der künftigen Ehegatten geschlossen werden;
+
+SR 0.822.719.7
+
+Wirtschaftliche, soziale und kulturelle Rechte
+
+0.103.1
 
 2.
 
@@ -195,17 +198,16 @@ besonderen Schutz geniessen sollen. Während dieser Zeit sollen berufstätige
 Mütter bezahlten Urlaub oder Urlaub mit angemessenen Leistungen aus der
 Sozialen Sicherheit erhalten;
 
-SR 0.822.719.7
-
-Wirtschaftliche, soziale und kulturelle Rechte
-
 3.
 
-0.103.1
-
-dass Sondermassnahmen zum Schutz und Beistand für alle Kinder und Jugendlichen ohne Diskriminierung aufgrund der Abstammung oder aus sonstigen Gründen getroffen werden sollen. Kinder und Jugendliche sollen vor
-wirtschaftlicher und sozialer Ausbeutung geschützt werden. Ihre Beschäftigung mit Arbeiten, die ihrer Moral oder Gesundheit schaden, ihr Leben gefährden oder voraussichtlich ihre normale Entwicklung behindern, soll gesetzlich strafbar sein. Die Staaten sollen ferner Altersgrenzen festsetzen,
-unterhalb derer die entgeltliche Beschäftigung von Kindern gesetzlich verboten und strafbar ist.
+dass Sondermassnahmen zum Schutz und Beistand für alle Kinder und
+Jugendlichen ohne Diskriminierung aufgrund der Abstammung oder aus
+sonstigen Gründen getroffen werden sollen. Kinder und Jugendliche sollen
+vor wirtschaftlicher und sozialer Ausbeutung geschützt werden. Ihre
+Beschäftigung mit Arbeiten, die ihrer Moral oder Gesundheit schaden, ihr
+Leben gefährden oder voraussichtlich ihre normale Entwicklung behindern,
+soll gesetzlich strafbar sein. Die Staaten sollen ferner Altersgrenzen festsetzen, unterhalb derer die entgeltliche Beschäftigung von Kindern gesetzlich
+verboten und strafbar ist.
 
 Art. 11
 (l) Die Vertragsstaaten erkennen das Recht eines jeden auf einen angemessenen
@@ -215,11 +217,13 @@ Verwirklichung dieses Rechts zu gewährleisten, und erkennen zu diesem Zweck die
 entscheidende Bedeutung einer internationalen, auf freier Zustimmung beruhenden
 Zusammenarbeit an.
 (2) In Anerkennung des grundlegenden Rechts eines jeden, vor Hunger geschützt zu
-sein, werden die Vertragsstaaten einzeln und im Wege internationaler Zusammenarbeit die erforderlichen Massnahmen, einschliesslich besonderer Programme, durchführen
+sein, werden die Vertragsstaaten einzeln und im Wege internationaler Zusammenarbeit die erforderlichen Massnahmen, einschliesslich besonderer Programme,
+durchführen
 a)
 
 zur Verbesserung der Methoden der Erzeugung, Haltbarmachung und Verteilung von Nahrungsmitteln durch volle Nutzung der technischen und wissenschaftlichen Erkenntnisse, durch Verbreitung der ernährungswissenschaftlichen Grundsätze sowie durch die Entwicklung oder Reform
-landwirtschaftlicher Systeme mit dem Ziel einer möglichst wirksamen Erschliessung und Nutzung der natürlichen Hilfsquellen;
+landwirtschaftlicher Systeme mit dem Ziel einer möglichst wirksamen
+Erschliessung und Nutzung der natürlichen Hilfsquellen;
 
 b)
 
@@ -235,6 +239,11 @@ a)
 
 zur Senkung der Zahl der Totgeburten und der Kindersterblichkeit sowie zur
 gesunden Entwicklung des Kindes;
+5
+
+0.103.1
+
+Menschenrechte und Grundfreiheiten
 
 b)
 
@@ -245,12 +254,7 @@ c)
 zur Vorbeugung, Behandlung und Bekämpfung epidemischer, endemischer,
 Berufs- und sonstiger Krankheiten;
 
-5
-
-0.103.1
 d)
-
-Menschenrechte und Grundfreiheiten
 
 zur Schaffung der Voraussetzungen, die für jedermann im Krankheitsfall
 den Genuss medizinischer Einrichtungen und ärztlicher Betreuung sicherstellen.
@@ -267,13 +271,13 @@ Tätigkeit der Vereinten Nationen zur Erhaltung des Friedens unterstützen muss.
 dieses Rechts
 a)
 
-der Grundschulunterricht für jedermann Pflicht und allen unentgeltlich zugänglich sein muss;
+der Grundschulunterricht für jedermann Pflicht und allen unentgeltlich
+zugänglich sein muss;
 
 b)
 
-die verschiedenen Formen des höheren Schulwesens einschliesslich des höheren Fach- und Berufsschulwesens auf jede geeignete Weise, insbesondere
-durch allmähliche Einführung der Unentgeltlichkeit, allgemein verfügbar
-und jedermann zugänglich gemacht werden müssen;
+die verschiedenen Formen des höheren Schulwesens einschliesslich des
+höheren Fach- und Berufsschulwesens auf jede geeignete Weise, insbesondere durch allmähliche Einführung der Unentgeltlichkeit, allgemein verfügbar und jedermann zugänglich gemacht werden müssen;
 
 c)
 
@@ -288,7 +292,8 @@ ist;
 e)
 
 die Entwicklung eines Schulsystems auf allen Stufen aktiv voranzutreiben,
-ein angemessenes Stipendiensystem einzurichten und die wirtschaftliche Lage der Lehrerschaft fortlaufend zu verbessern ist.
+ein angemessenes Stipendiensystem einzurichten und die wirtschaftliche
+Lage der Lehrerschaft fortlaufend zu verbessern ist.
 
 (3) Die Vertragsstaaten verpflichten sich, die Freiheit der Eltern und gegebenenfalls
 des Vormunds oder Pflegers zu achten, für ihre Kinder andere als öffentliche Schulen zu wählen, die den vom Staat gegebenenfalls festgesetzten oder gebilligten
@@ -298,7 +303,6 @@ sicherzustellen.
 (4) Keine Bestimmung dieses Artikels darf dahin ausgelegt werden, dass sie die
 Freiheit natürlicher oder juristischer Personen beeinträchtigt, Bildungseinrichtungen
 zu schaffen und zu leiten, sofern die in Absatz 1 niedergelegten Grundsätze beachtet
-werden und die in solchen Einrichtungen vermittelte Bildung den vom Staat gegebenenfalls festgesetzten Mindestnormen entspricht.
 
 6
 
@@ -306,6 +310,7 @@ Wirtschaftliche, soziale und kulturelle Rechte
 
 0.103.1
 
+werden und die in solchen Einrichtungen vermittelte Bildung den vom Staat gegebenenfalls festgesetzten Mindestnormen entspricht.
 Art. 14
 Jeder Vertragsstaat, der zu dem Zeitpunkt, da er Vertragspartei wird, im Mutterland
 oder in sonstigen seiner Hoheitsgewalt unterstehenden Gebieten noch nicht die
@@ -320,15 +325,16 @@ am kulturellen Leben teilzunehmen;
 
 b)
 
-an den Errungenschaften des wissenschaftlichen Fortschritts und seiner Anwendung teilzuhaben;
+an den Errungenschaften des wissenschaftlichen Fortschritts und seiner
+Anwendung teilzuhaben;
 
 c)
 
 den Schutz der geistigen und materiellen Interessen zu geniessen, die ihm als
 Urheber von Werken der Wissenschaft, Literatur oder Kunst erwachsen.
 
-(2) Die von den Vertragsstaaten zu unternehmenden Schritte zur vollen Verwirklichung dieses Rechts umfassen die zur Erhaltung, Entwicklung und Verbreitung von
-Wissenschaft und Kultur erforderlichen Massnahmen.
+(2) Die von den Vertragsstaaten zu unternehmenden Schritte zur vollen Verwirklichung dieses Rechts umfassen die zur Erhaltung, Entwicklung und Verbreitung
+von Wissenschaft und Kultur erforderlichen Massnahmen.
 (3) Die Vertragsstaaten verpflichten sich, die zu wissenschaftlicher Forschung und
 schöpferischer Tätigkeit unerlässliche Freiheit zu achten.
 (4) Die Vertragsstaaten erkennen die Vorteile an, die sich aus der Förderung und
@@ -347,18 +353,17 @@ b)
 Sind Vertragsstaaten gleichzeitig Mitglieder von Sonderorganisationen, so
 übermittelt der Generalsekretär der Vereinten Nationen ihre Berichte oder
 einschlägige Teile solcher Berichte abschriftlich auch den Sonderorganisationen, soweit diese Berichte oder Teile sich auf Angelegenheiten beziehen,
-die nach den Satzungen dieser Organisationen in deren Aufgabenbereich fallen.
-
 7
 
 0.103.1
 
 Menschenrechte und Grundfreiheiten
 
+die nach den Satzungen dieser Organisationen in deren Aufgabenbereich fallen.
 Art. 17
 (l) Die Vertragsstaaten legen ihre Berichte abschnittsweise nach Massgabe eines
-Programms vor, das vom Wirtschafts- und Sozialrat binnen eines Jahres nach Inkrafttreten dieses Paktes nach Konsultation der Vertragsstaaten und der betroffenen
-Sonderorganisationen aufzustellen ist.
+Programms vor, das vom Wirtschafts- und Sozialrat binnen eines Jahres nach
+Inkrafttreten dieses Paktes nach Konsultation der Vertragsstaaten und der betroffenen Sonderorganisationen aufzustellen ist.
 (2) Die Berichte können Hinweise auf Umstände und Schwierigkeiten enthalten, die
 das Ausmass der Erfüllung der Verpflichtungen aus diesem Pakt beeinflussen.
 (3) Hat ein Vertragsstaat den Vereinten Nationen oder einer Sonderorganisation
@@ -385,7 +390,6 @@ Der Wirtschafts- und Sozialrat kann der Generalversammlung von Zeit zu Zeit
 Berichte mit Empfehlungen allgemeiner Art und einer Zusammenfassung der Angaben vorlegen, die er von den Vertragsstaaten und den Sonderorganisationen über
 Massnahmen und Fortschritte hinsichtlich der allgemeinen Beachtung der in diesem
 Pakt anerkannten Rechte erhalten hat.
-
 8
 
 Wirtschaftliche, soziale und kulturelle Rechte
@@ -404,9 +408,8 @@ Abschluss von Übereinkommen, die Annahme von Empfehlungen, die Gewährung
 technischer Hilfe sowie die Abhaltung von regionalen und Fachtagungen zu Konsultations- und Studienzwecken in Verbindung mit den betroffenen Regierungen.
 Art. 24
 Keine Bestimmung dieses Paktes ist so auszulegen, dass sie die Bestimmungen der
-Charta der Vereinten Nationen und der Satzungen der Sonderorganisationen beschränkt, in denen die jeweiligen Aufgaben der verschiedenen Organe der Vereinten
-Nationen und der Sonderorganisationen hinsichtlich der in diesem Pakt behandelten
-Fragen geregelt sind.
+Charta der Vereinten Nationen und der Satzungen der Sonderorganisationen
+beschränkt, in denen die jeweiligen Aufgaben der verschiedenen Organe der Vereinten Nationen und der Sonderorganisationen hinsichtlich der in diesem Pakt behandelten Fragen geregelt sind.
 Art. 25
 Keine Bestimmung dieses Paktes ist so auszulegen, dass sie das allen Völkern innewohnende Recht auf den Genuss und die volle und freie Nutzung ihrer natürlichen
 Reichtümer und Mittel beeinträchtigt.
@@ -418,7 +421,7 @@ Internationalen Gerichtshofs5 und für jeden anderen Staat. den die Generalversa
 Unterzeichnung auf.
 (2) Dieser Pakt bedarf der Ratifikation. Die Ratifikationsurkunden sind beim Generalsekretär der Vereinten Nationen zu hinterlegen.
 (3) Dieser Pakt liegt für jeden in Absatz 1 bezeichneten Staat zum Beitritt auf.
-(4) Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Generalsekretär der Vereinten Nationen.
+
 5
 
 SR 0.193.501
@@ -429,6 +432,7 @@ SR 0.193.501
 
 Menschenrechte und Grundfreiheiten
 
+(4) Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Generalsekretär der Vereinten Nationen.
 (5) Der Generalsekretär der Vereinten Nationen unterrichtet alle Staaten, die diesen
 Pakt unterzeichnet haben oder ihm beigetreten sind, von der Hinterlegung jeder
 Ratifikations- oder Beitrittsurkunde.
@@ -457,17 +461,18 @@ die Bestimmungen dieses Paktes und alle früher von ihnen angenommenen Änderung
 Art. 30
 Unabhängig von den Notifikationen nach Artikel 26 Absatz 5 unterrichtet der Generalsekretär der Vereinten Nationen alle in Absatz 1 jenes Artikels bezeichneten
 Staaten
-a)
 
 10
 
-von den Unterzeichnungen, Ratifikationen und Beitritten nach Artikel 26;
-
 Wirtschaftliche, soziale und kulturelle Rechte
 
-b)
-
 0.103.1
+
+a)
+
+von den Unterzeichnungen, Ratifikationen und Beitritten nach Artikel 26;
+
+b)
 
 vom Zeitpunkt des Inkrafttretens dieses Paktes nach Artikel 27 und vom
 Zeitpunkt des Inkrafttretens von Änderungen nach Artikel 29.
@@ -484,12 +489,15 @@ bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich des Paktes am 28. Mai 2004
+Geltungsbereich am 13. Januar 20066
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Afghanistan*
 Ägypten*
@@ -516,10 +524,10 @@ Burundi
 Chile
 China*
 Hongkong
-Macau*
+Macau
 Costa Rica
-Côte d’Ivoire
-Dänemark*
+Côte d'Ivoire
+Dänemark* **
 Deutschland**
 Dominica
 Dominikanische Republik
@@ -529,186 +537,146 @@ El Salvador
 Eritrea
 Estland
 Finnland**
-Frankreich* **
-Gabun
-Gambia
-Georgien
 
 24. Januar
+1983 B
 14. Januar
+1982
 4. Oktober
-12. September
+1991 B
+12. September 1989
 10. Januar
-25. September
+1992 B
+25. September 1987 B
 8. August
-13. September
+1986
+13. September 1993 B
 13. August
+1992 B
 11. Juni
-10. Dezember
+1993 B
+10. Dezember 1975
 5. Oktober
+1998 B
 5. Januar
-12. November
+1973 B
+12. November 1973
 21. April
+1983
 12. März
+1992 B
 12. August
-1. September
+1982 B
+1. September 1993 N
 24. Januar
-21. September
+1992 B
+21. September 1970
 4. Januar
+1999 B
 9. Mai
+1990 B
 10. Februar
+1972
 27. März
+2001
 20. Juni
-3. Dezember
-29. November
+1997
+3. Dezember 1999
+29. November 1968
 26. März
+1992 B
 6. Januar
-17. Dezember
+1972
+17. Dezember 1973
 17. Juni
+1993 B
 4. Januar
-5. November
+1978 B
+5. November 2002 B
 6. März
-30. November
+1969
+30. November 1979
 17. April
+2001 B
 21. Oktober
+1991 B
 19. August
-4. November
+1975
+
+24. April
+1983
+14. April
+1982
+4. Januar
+1992
+12. Dezember 1989
+10. April
+1992
+25. Dezember 1987
+8. November 1986
+13. Dezember 1993
+13. November 1992
+11. September 1993
+10. März
+1976
+5. Januar
+1999
+3. Januar
+1976
+3. Januar
+1976
+21. Juli
+1983
+12. Juni
+1992
+12. November 1982
+6. März
+1992
+24. April
+1992
+3. Januar
+1976
+4. April
+1999
+9. August
+1990
+3. Januar
+1976
+27. Juni
+2001
+1. Juli
+1997
+20. Dezember 1999
+3. Januar
+1976
+26. Juni
+1992
+3. Januar
+1976
+3. Januar
+1976
+17. September 1993
+4. April
+1978
+5. Februar
+2003
+3. Januar
+1976
+29. Februar
+1980
+17. Juli
+2001
 21. Januar
-29. Dezember
-3. Mai
+1992
+3. Januar
+1976
+
+6
 
 12
 
-In-Kraft-Treten
-
-1983 B
-1982
-1991 B
-1989
-1992 B
-1987 B
-1986
-1993 B
-1992 B
-1993 B
-1975
-1998 B
-1973 B
-1973
-1983
-1992 B
-1982 B
-1993 N
-1992 B
-1970
-1999 B
-1990 B
-1972
-2001
-1997
-1999
-1968
-1992 B
-1972
-1973
-1993 B
-1978 B
-2002 B
-1969
-1979
-2001 B
-1991 B
-1975
-1980 B
-1983 B
-1978 B
-1994 B
-
-24. April
-14. April
-4. Januar
-12. Dezember
-10. April
-25. Dezember
-8. November
-13. Dezember
-13. November
-11. September
-10. März
-5. Januar
-3. Januar
-3. Januar
-21. Juli
-12. Juni
-12. November
-6. März
-24. April
-3. Januar
-4. April
-9. August
-3. Januar
-27. Juni
-1. Juli
-20. Dezember
-3. Januar
-26. Juni
-3. Januar
-3. Januar
-17. September
-4. April
-5. Februar
-3. Januar
-29. Februar
-17. Juli
-21. Januar
-3. Januar
-4. Februar
-21. April
-29. März
-3. August
-
-1983
-1982
-1992
-1989
-1992
-1987
-1986
-1993
-1992
-1993
-1976
-1999
-1976
-1976
-1983
-1992
-1982
-1992
-1992
-1976
-1999
-1990
-1976
-2001
-1997
-1999
-1976
-1992
-1976
-1976
-1993
-1978
-2003
-1976
-1980
-2001
-1992
-1976
-1981
-1983
-1979
-1994
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 0.103.1
 
@@ -718,11 +686,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Frankreich* **
+Gabun
+Gambia
+Georgien
 Ghana
 Grenada
-Griechenland
+Griechenland**
 Guatemala
 Guinea*
 Guinea-Bissau
@@ -753,436 +728,376 @@ Korea (Süd-)
 Kroatien
 Kuwait*
 Lesotho
-Lettland
+Lettland**
 Libanon
+Liberia
 Libyen*
 Liechtenstein
 Litauen
+
+4. November 1980 B
+21. Januar
+1983 B
+29. Dezember 1978 B
+3. Mai
+1994 B
+7. September 2000
+6. September 1991 B
+16. Mai
+1985 B
+19. Mai
+1988 B
+24. Januar
+1978
+2. Juli
+1992 B
+15. Februar
+1977
+17. Februar
+1981
+10. April
+1979 B
+25. Januar
+1971
+24. Juni
+1975
+8. Dezember 1989
+22. August
+1979
+3. Oktober
+1991
+15. September 1978
+3. Oktober
+1975
+21. Juni
+1979
+9. Februar
+1987 B
+28. Mai
+1975
+26. Mai
+1992 B
+27. Juni
+1984 B
+19. Mai
+1976 B
+6. August
+1993 B
+1. Mai
+1972 B
+7. Oktober
+1994 B
+29. Oktober
+1969
+5. Oktober
+1983 B
+1. November 1976 B
+14. September 1981 B
+10. April
+1990 B
+12. Oktober
+1992 N
+21. Mai
+1996 B
+9. September 1992 B
+14. April
+1992 B
+3. November 1972 B
+22. September 2004
+15. Mai
+1970 B
+10. Dezember 1998 B
+20. November 1991 B
+
+4. Februar
+1981
+21. April
+1983
+29. März
+1979
+3. August
+1994
+7. Dezember 2000
+6. Dezember 1991
+16. August
+1985
+19. August
+1988
+24. April
+1978
+2. Oktober
+1992
+15. Mai
+1977
+17. Mai
+1981
+10. Juli
+1979
+3. Januar
+1976
+3. Januar
+1976
+8. März
+1990
+22. November 1979
+3. Januar
+1992
+15. Dezember 1978
+3. Januar
+1976
+21. September 1979
+9. Mai
+1987
+3. Januar
+1976
+26. August
+1992
+27. September 1984
+19. August
+1976
+6. November 1993
+3. Januar
+1976
+7. Januar
+1995
+3. Januar
+1976
+5. Januar
+1984
+1. Februar
+1977
+14. Dezember 1981
+10. Juli
+1990
+8. Oktober
+1991
+21. August
+1996
+9. Dezember 1992
+14. Juli
+1992
+3. Januar
+1976
+22. Dezember 2004
+3. Januar
+1976
+10. März
+1999
+20. Februar
+1992
+
+13
+
+0.103.1
+
+Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
 Luxemburg
 Madagaskar*
 Malawi
 Mali
 Malta*
 Marokko
-
-7. September
-6. September
-16. Mai
-19. Mai
-24. Januar
-2. Juli
-15. Februar
-17. Februar
-10. April
-25. Januar
-24. Juni
-8. Dezember
-22. August
-3. Oktober
-15. September
-3. Oktober
-21. Juni
-9. Februar
-28. Mai
-26. Mai
-27. Juni
-19. Mai
-6. August
-1. Mai
-7. Oktober
-29. Oktober
-5. Oktober
-1. November
-14. September
-10. April
-12. Oktober
-21. Mai
-9. September
-14. April
-3. November
-15. Mai
-10. Dezember
-20. November
-18. August
-22. September
-22. Dezember
-16. Juli
-13. September
-3. Mai
-
-In-Kraft-Treten
-
-2000
-1991 B
-1985 B
-1988 B
-1978
-1992 B
-1977
-1981
-1979 B
-1971
-1975
-1989
-1979
-1991
-1978
-1975
-1979
-1987 B
-1975
-1992 B
-1984 B
-1976 B
-1993 B
-1972 B
-1994 B
-1969
-1983 B
-1976 B
-1981 B
-1990 B
-1992 N
-1996 B
-1992 B
-1992 B
-1972 B
-1970 B
-1998 B
-1991 B
-1983
-1971
-1993 B
-1974 B
-1990
-1979
-
-7. Dezember
-6. Dezember
-16. August
-19. August
-24. April
-2. Oktober
-15. Mai
-17. Mai
-10. Juli
-3. Januar
-3. Januar
-8. März
-22. November
-3. Januar
-15. Dezember
-3. Januar
-21. September
-9. Mai
-3. Januar
-26. August
-27. September
-19. August
-6. November
-3. Januar
-7. Januar
-3. Januar
-5. Januar
-1. Februar
-14. Dezember
-10. Juli
-8. Oktober
-21. August
-9. Dezember
-14. Juli
-3. Januar
-3. Januar
-10. März
-20. Februar
-18. November
-3. Januar
-22. März
-3. Januar
-13. Dezember
-3. August
-
-2000
-1991
-1985
-1988
-1978
-1992
-1977
-1981
-1979
-1976
-1976
-1990
-1979
-1992
-1978
-1976
-1979
-1987
-1976
-1992
-1984
-1976
-1993
-1976
-1995
-1976
-1984
-1977
-1981
-1990
-1991
-1996
-1992
-1992
-1976
-1976
-1999
-1992
-1983
-1976
-1994
-1976
-1990
-1979
-13
-
-0.103.1
-
-Vertragsstaaten
-
-Menschenrechte und Grundfreiheiten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
+Mauretanien
 Mauritius
-12. Dezember
 Mazedonien
-18. Januar
 Mexiko*
-23. März
 Moldau
-26. Januar
 Monaco*
-28. August
-18. November
 Mongolei*
 Namibia
-28. November
 Nepal
-14. Mai
-Neuseeland*
-28. Dezember
+Neuseeland* a
 Nicaragua
-12. März
 Niederlande* **
-11. Dezember
 Niederländische Antillen
-11. Dezember
 Niger
-7. März
 Nigeria
-29. Juli
 Norwegen* **
-13. September
-Österreich
-10. September
+Österreich**
 Panama
-8. März
 Paraguay
-10. Juni
 Peru
-28. April
 Philippinen
-7. Juni
 Polen
-18. März
 Portugal* **
-31. Juli
 Ruanda*
-16. April
-9. Dezember
 Rumänien*
 Russland
-16. Oktober
 Salomoninseln
-17. März
 Sambia*
-10. April
 San Marino
-18. Oktober
 Schweden**
-6. Dezember
 Schweiz
-18. Juni
 Senegal
-13. Februar
 Serbien und Montenegro
-12. März
 Seychellen
-5. Mai
 Sierra Leone
-23. August
 Simbabwe
-13. Mai
 Slowakei
-28. Mai
-Slowenien
-6. Juli
-Somalia
-24. Januar
-Spanien
-27. April
-Sri Lanka
-11. Juni
-St. Vincent und die Grenadinen 9. November
-Sudan
-18. März
-Suriname
-28. Dezember
-Swasiland
-26. März
-14
 
-In-Kraft-Treten
-
-1973 B
-1994 N
-1981 B
-1993 B
-1997
-1974
-1994 B
-1991 B
-1978
-1980 B
-1978
-1978
-1986 B
-1993 B
-1972
-1978
-1977
-1992 B
-1978
-1974
-1977
-1978
-1975 B
-1974
-1973
-1982 N
-1984 B
-1985 B
-1971
-1992 B
-1978
-2001 N
-1992 B
-1996 B
-1991 B
-1993 N
-1992 N
-1990 B
-1977
-1980 B
-1981 B
-1986 B
-1976 B
-2004 B
-
-3. Januar
-17. September
-23. Juni
-26. April
-28. November
-3. Januar
-28. Februar
-14. August
-28. März
-12. Juni
-11. März
-11. März
-7. Juni
-29. Oktober
-3. Januar
-10. Dezember
-8. Juni
-10. September
-28. Juli
-3. Januar
-18. Juni
-31. Oktober
-3. Januar
-3. Januar
-3. Januar
-7. Juli
-10. Juli
+18. August
+1983
+22. September 1971
+22. Dezember 1993 B
+16. Juli
+1974 B
+13. September 1990
+3. Mai
+1979
+17. November 2004 B
+12. Dezember 1973 B
 18. Januar
-3. Januar
-18. September
-13. Mai
-27. April
-5. August
-23. November
-13. August
-1. Januar
-25. Juni
-24. April
-27. Juli
-11. September
-9. Februar
-18. Juni
-28. März
-26. Juni
-
-1976
-1991
-1981
-1993
+1994 N
+23. März
+1981 B
+26. Januar
+1993 B
+28. August
 1997
+18. November 1974
+28. November 1994 B
+14. Mai
+1991 B
+28. Dezember 1978
+12. März
+1980 B
+11. Dezember 1978
+11. Dezember 1978
+7. März
+1986 B
+29. Juli
+1993 B
+13. September 1972
+10. September 1978
+8. März
+1977
+10. Juni
+1992 B
+28. April
+1978
+7. Juni
+1974
+18. März
+1977
+31. Juli
+1978
+16. April
+1975 B
+9. Dezember 1974
+16. Oktober
+1973
+17. März
+1982 N
+10. April
+1984 B
+18. Oktober
+1985 B
+6. Dezember 1971
+18. Juni
+1992 B
+13. Februar
+1978
+12. März
+2001 N
+5. Mai
+1992 B
+23. August
+1996 B
+13. Mai
+1991 B
+28. Mai
+1993 N
+
+18. November 1983
+3. Januar
 1976
+22. März
+1994
+3. Januar
+1976
+13. Dezember 1990
+3. August
+1979
+17. Februar
+2005
+3. Januar
+1976
+17. September 1991
+23. Juni
+1981
+26. April
+1993
+28. November 1997
+3. Januar
+1976
+28. Februar
 1995
+14. August
 1991
+28. März
 1979
+12. Juni
 1980
+11. März
 1979
+11. März
 1979
+7. Juni
 1986
+29. Oktober
 1993
+3. Januar
 1976
-1978
+10. Dezember 1978
+8. Juni
 1977
-1992
+10. September 1992
+28. Juli
 1978
+3. Januar
 1976
+18. Juni
 1977
+31. Oktober
 1978
+3. Januar
 1976
+3. Januar
 1976
+3. Januar
 1976
+7. Juli
 1978
+10. Juli
 1984
+18. Januar
 1986
+3. Januar
 1976
-1992
+18. September 1992
+13. Mai
 1978
+27. April
 1992
+5. August
 1992
-1996
+23. November 1996
+13. August
 1991
+1. Januar
 1993
-1991
-1990
-1977
-1980
-1982
-1986
-1977
-2004
+
+14
 
 0.103.1
 
@@ -1192,205 +1107,235 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Slowenien
+6. Juli
+1992 N
+Somalia
+24. Januar
+1990 B
+Spanien**
+27. April
+1977
+Sri Lanka
+11. Juni
+1980 B
+St. Vincent und die Grenadinen
+9. November 1981 B
+Sudan
+18. März
+1986 B
+Suriname
+28. Dezember 1976 B
+Swasiland
+26. März
+2004 B
 Syrien*
 21. April
+1969 B
 Tadschikistan
 4. Januar
+1999 B
 Tansania
 11. Juni
+1976 B
 Thailand*
-5. September
+5. September 1999 B
 Timor-Leste
 16. April
+2003 B
 Togo
 24. Mai
+1984 B
 Trinidad und Tobago*
-8. Dezember
+8. Dezember 1978 B
 Tschad
 9. Juni
+1995 B
 Tschechische Republik
 22. Februar
+1993 N
 Tunesien
 18. März
+1969
 Türkei*
-23. September
+23. September 2003
 Turkmenistan
 1. Mai
+1997 B
 Uganda
 21. Januar
+1987 B
 Ukraine*
-12. November
-17. Januar
+12. November 1973
 Ungarn*
+17. Januar
+1974
 Uruguay
 1. April
+1970
 Usbekistan
-28. September
+28. September 1995 B
 Venezuela
 10. Mai
-Vereinigtes Königreich*
+1978
+Vereinigtes Königreich* **
 20. Mai
-Bermudas*
+1976
+Bermudas
 20. Mai
-20. Mai
+1976
 Britische Jungferninseln*
-Falklandinseln*
 20. Mai
-Gibraltar*
+1976
+Falklandinseln
 20. Mai
+1976
+Gibraltar
 20. Mai
-Guernsey*
-Insel Man*
+1976
+Guernsey
 20. Mai
-Jersey*
+1976
+Insel Man
 20. Mai
-Kaimaninseln*
+1976
+Jersey
 20. Mai
-Montserrat*
+1976
+Kaimaninseln
 20. Mai
+1976
+Montserrat
+20. Mai
+1976
 Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)* 20. Mai
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)*
+Henderson und Pitcairn)
 20. Mai
-Turks- und Caicosinseln*
+1976
+St. Helena und Nebengebiete (Ascension und Tristan da Cunha) 20. Mai
+1976
+Turks- und Caicosinseln
 20. Mai
+1976
 Vietnam*
-24. September
+24. September 1982 B
 Zentralafrikanische Republik
 8. Mai
-Zypern**
-2. April
-*
-**
-
-In-Kraft-Treten
-
-1969 B
-1999 B
-1976 B
-1999 B
-2003 B
-1984 B
-1978 B
-1995 B
-1993 N
-1969
-2003
-1997 B
-1987 B
-1973
-1974
-1970
-1995 B
-1978
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-
-3. Januar
-4. April
-11. September
-5. Dezember
-16. Juli
-24. August
-8. März
-9. September
-1. Januar
-3. Januar
-23. Dezember
-1. August
-21. April
-3. Januar
-3. Januar
-3. Januar
-28. Dezember
-10. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-
-1976
-1999
-1976
-1999
-2003
-1984
-1979
-1995
-1993
-1976
-2003
-1997
-1987
-1976
-1976
-1976
-1995
-1978
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-
-1976
-
-20. August
-
-1976
-
-1976
-1976
-1982 B
 1981 B
-1969
 
-20. August
-20. August
-24. Dezember
-8. August
-3. Januar
+Inkrafttreten
 
-1976
-1976
+25. Juni
+1991
+24. April
+1990
+27. Juli
+1977
+11. September 1980
+9. Februar
 1982
-1981
+18. Juni
+1986
+28. März
+1977
+26. Juni
+2004
+3. Januar
+1976
+4. April
+1999
+11. September 1976
+5. Dezember 1999
+16. Juli
+2003
+24. August
+1984
+8. März
+1979
+9. September 1995
+1. Januar
+1993
+3. Januar
+1976
+23. Dezember 2003
+1. August
+1997
+21. April
+1987
+3. Januar
+1976
+3. Januar
+1976
+3. Januar
+1976
+28. Dezember 1995
+10. August
+1978
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+
 1976
 
-Vorbehalte und Erklärungen
-Einwendungen
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+20. August
+1976
+20. August
+1976
+24. Dezember 1982
+8. August
+1981
 
 15
 
 0.103.1
 
-16
-
 Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Zypern**
+
+2. April
+
+* Vorbehalte und Erklärungen
+** Einwendungen
+
+Inkrafttreten
+
+1969
+
+3. Januar
+
+1976
+
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme jener der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/
+eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+16
