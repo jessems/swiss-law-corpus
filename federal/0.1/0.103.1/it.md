@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti economici, sociali e culturali"
 lang: "it"
-version: "2004-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20040528/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20040528-it-pdf-a.pdf"
+version: "2006-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20060113/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20060113-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 24 agosto 2004)
+(Stato 21 febbraio 2006)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni Unite3,
@@ -33,8 +33,7 @@ l’ideale dell’essere umano libero, che goda della libertà dal timore e dall
 essere conseguito soltanto se vengono create condizioni le quali permettano ad
 ognuno di godere dei propri diritti economici, sociali e culturali, nonché dei propri
 diritti civili e politici;
-considerato che lo Statuto delle Nazioni Unite impone agli Stati l’obbligo di
-promuovere il rispetto e l’osservanza universale dei diritti e delle libertà dell’uomo;
+considerato che lo Statuto delle Nazioni Unite impone agli Stati l’obbligo di promuovere il rispetto e l’osservanza universale dei diritti e delle libertà dell’uomo;
 considerato infine che l’individuo, in quanto ha dei doveri verso gli altri e verso la
 collettività alla quale appartiene, è tenuto a sforzarsi di promuovere e di rispettare i
 diritti riconosciuti nel presente Patto;
@@ -194,12 +193,11 @@ Gli Stati parti del presente Patto riconoscono il diritto di ogni individuo alla
 sociale, ivi comprese le assicurazioni sociali.
 Art. 10
 Gli Stati parti del presente Patto riconoscono che:
-
-4
-
-4
-
 1.
+
+4
+
+4
 
 La protezione e l’assistenza più ampia che sia possibile devono essere
 accordate alla famiglia, che è il nucleo naturale e fondamentale della società,
@@ -207,19 +205,19 @@ in particolare per la sua costituzione e fin quando essa abbia la responsabilit�
 dei mantenimento e dell’educazione di figli a suo carico. Il matrimonio deve
 essere celebrato con il libero consenso dei futuri coniugi.
 
-2.
-
-Una protezione speciale deve essere accordata alle madri per un periodo di
-tempo ragionevole prima e dopo il parto. Le lavoratrici madri dovranno
-
 RS 0.822.719.7
 
 Diritti economici, sociali e culturale
 
 0.103.1
 
+2.
+
+Una protezione speciale deve essere accordata alle madri per un periodo di
+tempo ragionevole prima e dopo il parto. Le lavoratrici madri dovranno
 beneficiare, durante tale periodo, di un congedo retribuito o di un congedo
 accompagnato da adeguate prestazioni di sicurezza sociale.
+
 3.
 
 Speciali misure di protezione e di assistenza devono essere prese in favore di
@@ -274,8 +272,7 @@ Diritti dell’uomo e libertà fondamentali
 
 c)
 
-la profilassi, la cura e il controllo delle malattie epidemiche, endemiche,
-professionali e d’altro genere;
+la profilassi, la cura e il controllo delle malattie epidemiche, endemiche, professionali e d’altro genere;
 
 d)
 
@@ -311,8 +308,7 @@ particolare mediante l’instaurazione progressiva dell’istruzione gratuita;
 d)
 
 l’istruzione di base deve essere incoraggiata o intensificata nella misura del
-possibile, a beneficio degli individui che non hanno ricevuto istruzione
-primaria o non ne hanno completato il corso;
+possibile, a beneficio degli individui che non hanno ricevuto istruzione primaria o non ne hanno completato il corso;
 
 e)
 
@@ -379,9 +375,10 @@ alle disposizioni del presente Patto.
 
 b)
 
-Il Segretario generale delle Nazioni Unite trasmette altresì agli istituti
-specializzati copia dei rapporti, o delle parti pertinenti di questi, inviati dagli
-Stati parti del presente Patto che siano anche membri di detti istituti specializzati, in quanto tali rapporti, o parti di rapporti, riguardino questioni rientranti nella competenza di quegli istituti ai sensi dei rispettivi statuti.
+Il Segretario generale delle Nazioni Unite trasmette altresì agli istituti specializzati copia dei rapporti, o delle parti pertinenti di questi, inviati dagli Stati
+parti del presente Patto che siano anche membri di detti istituti specializzati, in
+quanto tali rapporti, o parti di rapporti, riguardino questioni rientranti nella
+competenza di quegli istituti ai sensi dei rispettivi statuti.
 
 7
 
@@ -413,9 +410,8 @@ eventualmente, per informazione, i rapporti relativi ai diritti dell’uomo pres
 dagli Stati in conformità agli articoli 16 e 17 e i rapporti concernenti i diritti
 dell’uomo, presentati dagli istituti specializzati in conformità all’articolo 18.
 Art. 20
-Gli Stati parti del presente Patto e gli istituti specializzati interessati possono
-presentare al Consiglio economico e sociale osservazioni su qualunque raccomandazione d’ordine generale fatta in base all’articolo 19 o su qualunque menzione di una
-raccomandazione d’ordine generale che figuri in un rapporto della Commissione dei
+Gli Stati parti del presente Patto e gli istituti specializzati interessati possono presentare al Consiglio economico e sociale osservazioni su qualunque raccomandazione
+d’ordine generale fatta in base all’articolo 19 o su qualunque menzione di una raccomandazione d’ordine generale che figuri in un rapporto della Commissione dei
 diritti dell’uomo o in qualsiasi altro documento menzionato in tale rapporto.
 Art. 21
 Il Consiglio economico e sociale può presentare di quando in quando all’Assemblea
@@ -488,13 +484,10 @@ Le disposizioni del presente Patto si applicano, senza limitazione o eccezione a
 a tutte le unità costitutive degli Stati federali.
 Art. 29
 1. Ogni Stato parte del presente Patto potrà proporre un emendamento e depositarne il
-testo presso il Segretario generale delle Nazioni Unite. Il Segretario generale comunicherà quindi le proposte di emendamento agli Stati parti del presente Patto,
-chiedendo loro di informarlo se sono favorevoli alla convocazione di una conferenza
-degli Stati parti per esaminare dette proposte e metterle ai voti. Se almeno un terzo
-degli Stati parti si dichiarerà a favore di tale convocazione, il Segretario generale
-convocherà la conferenza sotto gli auspici delle Nazioni Unite. Ogni emendamento
-approvato dalla maggioranza degli Stati presenti e votanti alla conferenza sarà
-sottoposto all’approvazione dell’Assemblea generale delle Nazioni Unite.
+testo presso il Segretario generale delle Nazioni Unite. Il Segretario generale comunicherà quindi le proposte di emendamento agli Stati parti del presente Patto, chiedendo loro di informarlo se sono favorevoli alla convocazione di una conferenza degli
+Stati parti per esaminare dette proposte e metterle ai voti. Se almeno un terzo degli
+Stati parti si dichiarerà a favore di tale convocazione, il Segretario generale convocherà la conferenza sotto gli auspici delle Nazioni Unite. Ogni emendamento approvato dalla maggioranza degli Stati presenti e votanti alla conferenza sarà sottoposto
+all’approvazione dell’Assemblea generale delle Nazioni Unite.
 2. Gli emendamenti entreranno in vigore dopo essere stati approvati dall’Assemblea
 generale delle Nazioni Unite e accettati, in conformità alle rispettive procedure
 costituzionali, da una maggioranza di due terzi degli Stati parti del presente Patto.
@@ -534,13 +527,15 @@ egualmente fede, sarà depositato negli archivi delle Nazioni Unite.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione del patto il 28 maggio 2004
+Campo d'applicazione il 13 gennaio 20066
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
+
+Entrata in vigore
 
 Afghanistan*
 Albania
@@ -549,7 +544,7 @@ Angola
 Argentina
 Armenia
 Australia
-Austria
+Austria**
 Azerbaigian
 Bangladesh*
 Barbados*
@@ -570,101 +565,74 @@ Ciad
 Cile
 Cina*
 Hong Kong
-Macao*
+Macao
 Cipro**
 Colombia
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
-Costa Rica
-Croazia
-Côte d'Ivoire
-Danimarca*
 
 24 gennaio
+1983 A
 4 ottobre
-12 settembre
-10 gennaio
-8 agosto
-13 settembre
-10 dicembre
-10 settembre
-13 agosto
-5 ottobre
-5 gennaio
-12 novembre
-21 aprile
-12 marzo
-12 agosto
-1° settembre
-24 gennaio
-21 settembre
-4 gennaio
-9 maggio
-26 maggio
-27 giugno
-19 maggio
-6 agosto
-9 giugno
-10 febbraio
-27 marzo
-20 giugno
-3 dicembre
-2 aprile
-29 ottobre
-5 ottobre
-1° novembre
-14 settembre
-10 aprile
-29 novembre
-12 ottobre
-26 marzo
-6 gennaio
-
-12
-
-Entrata in vigore
-
-1983 A
 1991 A
-1989
+12 settembre 1989
+10 gennaio
 1992 A
+8 agosto
 1986
-1993 A
-1975
-1978
+13 settembre 1993 A
+10 dicembre 1975
+10 settembre 1978
+13 agosto
 1992 A
+5 ottobre
 1998 A
+5 gennaio
 1973 A
-1973
+12 novembre 1973
+21 aprile
 1983
+12 marzo
 1992 A
+12 agosto
 1982 A
-1993 S
+1° settembre 1993 S
+24 gennaio
 1992 A
-1970
+21 settembre 1970
+4 gennaio
 1999 A
+9 maggio
 1990 A
+26 maggio
 1992 A
+27 giugno
 1984 A
+19 maggio
 1976 A
+6 agosto
 1993 A
+9 giugno
 1995 A
+10 febbraio
 1972
+27 marzo
 2001
+20 giugno
 1997
-1999
+3 dicembre 1999
+2 aprile
 1969
+29 ottobre
 1969
+5 ottobre
 1983 A
-1976 A
-1981 A
+1° novembre 1976 A
+14 settembre 1981 A
+10 aprile
 1990 A
-1968
-1992 S
-1992 A
-1972
 
 24 aprile
 4 gennaio
@@ -701,10 +669,10 @@ Entrata in vigore
 1° febbraio
 14 dicembre
 10 luglio
-3 gennaio
-8 ottobre
-26 giugno
-3 gennaio
+
+6
+
+12
 
 1983
 1992
@@ -741,10 +709,9 @@ Entrata in vigore
 1977
 1981
 1990
-1976
-1991
-1992
-1976
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.103.1
 
@@ -757,6 +724,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Costa Rica
+Côte d'Ivoire
+Croazia
+Danimarca* **
 Dominica
 Ecuador
 Egitto*
@@ -776,7 +747,7 @@ Giamaica
 Giappone*
 Gibuti
 Giordania
-Grecia
+Grecia**
 Grenada
 Guatemala
 Guinea*
@@ -794,12 +765,11 @@ Italia**
 Kenya*
 Kirghizistan
 Kuwait*
-Lesotho
-Lettonia
-Libano
-Libia*
-Liechtenstein
 
+29 novembre
+26 marzo
+12 ottobre
+6 gennaio
 17 giugno
 6 marzo
 14 gennaio
@@ -837,14 +807,13 @@ Liechtenstein
 1° maggio
 7 ottobre
 21 maggio
-9 settembre
-14 aprile
-3 novembre
-15 maggio
-10 dicembre
 
 Entrata in vigore
 
+1968
+1992 A
+1992 S
+1972
 1993 A
 1969
 1982
@@ -882,12 +851,11 @@ Entrata in vigore
 1972 A
 1994 A
 1996 A
-1992 A
-1992 A
-1972 A
-1970 A
-1998 A
 
+3 gennaio
+26 giugno
+8 ottobre
+3 gennaio
 17 settembre
 3 gennaio
 14 aprile
@@ -925,12 +893,11 @@ Entrata in vigore
 3 gennaio
 7 gennaio
 21 agosto
-9 dicembre
-14 luglio
-3 gennaio
-3 gennaio
-10 marzo
 
+1976
+1992
+1991
+1976
 1993
 1976
 1982
@@ -968,110 +935,106 @@ Entrata in vigore
 1976
 1995
 1996
-1992
-1992
-1976
-1976
-1999
 
 13
 
 0.103.1
 
-Stati partecipanti
-
 Diritti dell’uomo e libertà fondamentali
+
+Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lesotho
+Lettonia**
+Libano
+Liberia
+Libia*
+Liechtenstein
 Lituania
-20 novembre
 Lussemburgo
-18 agosto
 Macedonia
-18 gennaio
 Madagascar*
-22 settembre
 Malawi
-22 dicembre
 Mali
-16 luglio
 Malta*
-13 settembre
 Marocco
-3 maggio
+Mauritania
 Maurizio
-12 dicembre
 Messico*
-23 marzo
 Moldova
-26 gennaio
 Monaco*
-28 agosto
 Mongolia*
-18 novembre
 Namibia
-28 novembre
 Nepal
-14 maggio
 Nicaragua
-12 marzo
 Niger
-7 marzo
 Nigeria
-29 luglio
 Norvegia* **
-13 settembre
 Nuova Zelanda*
-28 dicembre
 Paesi Bassi* **
-11 dicembre
 Antille olandesi
-11 dicembre
 Panama
-8 marzo
 Paraguay
-10 giugno
 Perù
-28 aprile
 Polonia
+Portogallo**
+Regno Unito* **
+Bermuda
+Gibilterra
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
+Guernesey
+Isola di Man
+
+9 settembre
+14 aprile
+3 novembre
+22 settembre
+15 maggio
+10 dicembre
+20 novembre
+18 agosto
+18 gennaio
+22 settembre
+22 dicembre
+16 luglio
+13 settembre
+3 maggio
+17 novembre
+12 dicembre
+23 marzo
+26 gennaio
+28 agosto
+18 novembre
+28 novembre
+14 maggio
+12 marzo
+7 marzo
+29 luglio
+13 settembre
+28 dicembre
+11 dicembre
+11 dicembre
+8 marzo
+10 giugno
+28 aprile
 18 marzo
-Portogallo* **
 31 luglio
-Regno Unito*
 20 maggio
-Bermuda*
 20 maggio
-Gibilterra*
 20 maggio
-Guernesey*
-20 maggio
-Isola di Man*
-20 maggio
-Isole Caimane*
-20 maggio
-Isole Falkland*
-20 maggio
-Isole Turche e Caicos*
-20 maggio
-Isole Vergini britanniche* 20 maggio
-Jersey*
-20 maggio
-Montserrat*
-20 maggio
-Sant'Elena e dipendenze
-(Ascension e Tristan da
-Cunha) *
-20 maggio
-gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn)* 20 maggio
 
-14
-
-Entrata in vigore
-
+1992 A
+1992 A
+1972 A
+2004
+1970 A
+1998 A
 1991 A
 1983
 1994 S
@@ -1080,6 +1043,7 @@ Entrata in vigore
 1974 A
 1990
 1979
+2004 A
 1973 A
 1981 A
 1993 A
@@ -1102,15 +1066,13 @@ Entrata in vigore
 1976
 1976
 1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
 
+9 dicembre
+14 luglio
+3 gennaio
+22 dicembre
+3 gennaio
+10 marzo
 20 febbraio
 18 novembre
 17 settembre
@@ -1119,6 +1081,7 @@ Entrata in vigore
 3 gennaio
 13 dicembre
 3 agosto
+17 febbraio
 3 gennaio
 23 giugno
 26 aprile
@@ -1141,15 +1104,13 @@ Entrata in vigore
 20 agosto
 20 agosto
 20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
 
+1992
+1992
+1976
+2004
+1976
+1999
 1992
 1983
 1991
@@ -1158,6 +1119,7 @@ Entrata in vigore
 1976
 1990
 1979
+2005
 1976
 1981
 1993
@@ -1180,26 +1142,26 @@ Entrata in vigore
 1976
 1976
 1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
 
+20 maggio
+20 maggio
+20 maggio
+
+1976
+1976
 1976
 
 20 agosto
-
-1976
-
-1976
-
+20 agosto
 20 agosto
 
 1976
+1976
+1976
+
+14
+
+Entrata in vigore
 
 0.103.1
 
@@ -1212,92 +1174,111 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Isole Caimane
+20 maggio
+Isole Falkland
+20 maggio
+Isole Turche e Caicos
+20 maggio
+Isole Vergini britanniche*
+20 maggio
+Jersey
+20 maggio
+Montserrat
+20 maggio
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+20 maggio
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
-Romania*
-Ruanda*
-Russia
-Saint Vincent e Grenadine
-Salomone, Isole
-San Marino
-Seicelle
-Senegal
-Serbia e Montenegro
-Sierra Leone
-Siria*
-Slovacchia
-Slovenia
-Somalia
-Spagna
-Sri Lanka
-Sudan
-Suriname
-Svezia**
-Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Thailandia*
-Timor-Leste
-Togo
-Trinidad e Tobago*
-Tunisia
-Turchia*
-Turkmenistan
-Ucraina*
-Uganda
-Ungheria*
-Uruguay
-Uzbekistan
-Venezuela
-Vietnam*
-Yemen*
-
 8 maggio
+Repubblica Ceca
 22 febbraio
+Repubblica Dominicana
 4 gennaio
+Romania*
 9 dicembre
 16 aprile
+Ruanda*
+Russia
 16 ottobre
+Saint Vincent e Grenadine
 9 novembre
+Salomone, Isole
 17 marzo
+San Marino
 18 ottobre
+Seicelle
 5 maggio
+Senegal
 13 febbraio
+Serbia e Montenegro
 12 marzo
+Sierra Leone
 23 agosto
+Siria*
 21 aprile
+Slovacchia
 28 maggio
+Slovenia
 6 luglio
+Somalia
 24 gennaio
+Spagna**
 27 aprile
+Sri Lanka
 11 giugno
+Sudan
 18 marzo
+Suriname
 28 dicembre
+Svezia* **
 6 dicembre
+Svizzera
 18 giugno
+Swaziland
 26 marzo
+Tagikistan
 4 gennaio
+Tanzania
 11 giugno
+Thailandia*
 5 settembre
+Timor-Leste
 16 aprile
+Togo
 24 maggio
+Trinidad e Tobago*
 8 dicembre
+Tunisia
 18 marzo
+Turchia*
 23 settembre
+Turkmenistan
 1° maggio
-12 novembre
-21 gennaio
-17 gennaio
-1° aprile
-28 settembre
-10 maggio
-24 settembre
-9 febbraio
 
 Entrata in vigore
 
+1976
+1976
+1976
+1976
+1976
+1976
+
+20 agosto
+20 agosto
+20 agosto
+20 agosto
+20 agosto
+20 agosto
+
+1976
+1976
+1976
+1976
+1976
+1976
+
+1976
 1981 A
 1993 S
 1978 A
@@ -1331,15 +1312,8 @@ Entrata in vigore
 1969
 2003
 1997 A
-1973
-1987 A
-1974
-1970
-1995 A
-1978
-1982 A
-1987 A
 
+20 agosto
 8 agosto
 1° gennaio
 4 aprile
@@ -1373,15 +1347,8 @@ Entrata in vigore
 3 gennaio
 23 dicembre
 1° agosto
-3 gennaio
-21 aprile
-3 gennaio
-3 gennaio
-28 dicembre
-10 agosto
-24 dicembre
-9 maggio
 
+1976
 1981
 1993
 1978
@@ -1415,14 +1382,6 @@ Entrata in vigore
 1976
 2003
 1997
-1976
-1987
-1976
-1976
-1995
-1978
-1982
-1987
 
 15
 
@@ -1437,9 +1396,25 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ucraina*
+Uganda
+Ungheria*
+Uruguay
+Uzbekistan
+Venezuela
+Vietnam*
+Yemen*
 Zambia*
 Zimbabwe
 
+12 novembre
+21 gennaio
+17 gennaio
+1° aprile
+28 settembre
+10 maggio
+24 settembre
+9 febbraio
 10 aprile
 13 maggio
 
@@ -1450,18 +1425,42 @@ Zimbabwe
 
 Entrata in vigore
 
+1973
+1987 A
+1974
+1970
+1995 A
+1978
+1982 A
+1987 A
 1984 A
 1991 A
 
+3 gennaio
+21 aprile
+3 gennaio
+3 gennaio
+28 dicembre
+10 agosto
+24 dicembre
+9 maggio
 10 luglio
 13 agosto
 
+1976
+1987
+1976
+1976
+1995
+1978
+1982
+1987
 1984
 1991
 
-Riserve e dichiarazioni, vedi qui appresso.
-Obiezioni, vedi qui appresso.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi francese e inglese
-possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi francese e
+inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
