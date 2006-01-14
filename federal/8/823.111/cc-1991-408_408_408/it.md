@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordinanza del 16 gennaio 1991 sul collocamento e il personale a prestito (Ordinanza sul collocamento, OC)"
 short: "OC"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20010101-it-pdf-a.pdf"
+version: "2006-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul collocamento e il personale a prestito
 823.111
 
 (Ordinanza sul collocamento; OC)
-del 16 gennaio 1991 (Stato 19 dicembre 2000)
+del 16 gennaio 1991 (Stato 10 gennaio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 capoverso 1 della legge federale del 6 ottobre 19891
@@ -64,7 +64,6 @@ Introdotta dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1
 1
 
 823.111
-
 Art. 1a4
 
 Mercato del lavoro e occasioni di lavoro
@@ -72,9 +71,9 @@ Mercato del lavoro e occasioni di lavoro
 Canali di collocamento
 (art. 2 cpv. 1 LC)
 
-1 I collocamenti possono essere effettuati e le pubblicazioni specializzate essere di-
+1 I collocamenti possono essere effettuati e le pubblicazioni specializzate essere
 
-vulgate per il tramite dei seguenti canali:
+divulgate per il tramite dei seguenti canali:
 a.
 
 stampa scritta;
@@ -171,7 +170,8 @@ Attività di collocamento non sottoposte ad autorizzazione
 Non sono sottoposte ad autorizzazione le attività di collocamento:
 a.
 
-degli istituti scolastici che si limitano esclusivamente a collocare i propri allievi che hanno concluso la formazione con un diploma riconosciuto dallo
+degli istituti scolastici che si limitano esclusivamente a collocare i propri
+allievi che hanno concluso la formazione con un diploma riconosciuto dallo
 Stato o da un’associazione professionale rappresentativa;
 
 b.
@@ -192,8 +192,9 @@ Art. 8
 Condizioni cui deve adempiere l’impresa
 (art. 3 cpv. 1 lett. c LC)
 
-1 Non è accordata un’autorizzazione se l’attività di collocamento potrebbe essere legata ad altri affari:
+1 Non è accordata un’autorizzazione se l’attività di collocamento potrebbe essere
 
+legata ad altri affari:
 a.
 
 che ostacolano la libertà di decisione delle persone in cerca d’impiego o dei
@@ -228,16 +229,18 @@ Introdotta dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1
 
 823.111
 
-Art. 96
-
 Mercato del lavoro e occasioni di lavoro
 
 Condizioni alle quali devono adempiere le persone responsabili
+
+Art. 96
+
 (art. 3 cpv. 2 lett. b LC)
 
 Le persone titolari di un attestato di fine tirocinio o di una formazione equivalente e
 con una pluriennale esperienza professionale sono considerate in possesso delle
-competenze professionali necessarie per dirigere un ufficio di collocamento se dispongono segnatamente di:
+competenze professionali necessarie per dirigere un ufficio di collocamento se
+dispongono segnatamente di:
 a.
 
 una formazione riconosciuta di collocatore o prestatore; o
@@ -275,9 +278,10 @@ gnata dal Cantone.
 2 IL Segretariato di Stato d’economia (Seco)7 mette a disposizione dei Cantoni i
 
 formulari per la domanda d’autorizzazione.
-3 La competente autorità cantonale trasmette al Seco, con il proprio parere, le do-
+3 La
 
-mande d’autorizzazione per esercitare un’attività di collocamento in relazione con
+competente autorità cantonale trasmette al Seco, con il proprio parere, le
+domande d’autorizzazione per esercitare un’attività di collocamento in relazione con
 l’estero.
 Art. 12
 
@@ -291,7 +295,6 @@ stesso Cantone.
 
 quelli presentati nella propria domanda d’autorizzazione.
 3 L’articolo 11 è applicabile per analogia.
-
 6
 7
 
@@ -300,7 +303,8 @@ quelli presentati nella propria domanda d’autorizzazione.
 Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
 (RU 1999 2711).
 Nuova denominazione giusta l’art. 22 cpv. 1 n. 13 dell’O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il
+presente testo.
 
 Collocamento e personale a prestito – O
 
@@ -356,10 +360,11 @@ disporre nella decisione di revoca che l’impresa potrà inoltrare una nuova
 domanda d’autorizzazione solo dopo la scadenza di un periodo d’attesa di
 due anni al massimo.
 
-2 La competente autorità cantonale comunica al Seco tutte le sanzioni prese in applicazione dell’articolo 5 LC. Essa gli comunica in particolare i nomi delle persone che
+2 La competente autorità cantonale comunica al Seco tutte le sanzioni prese in appli-
+
+cazione dell’articolo 5 LC. Essa gli comunica in particolare i nomi delle persone che
 hanno dimostrato di non essere in grado di esercitare adeguatamente l’attività di
 collocatore.
-
 Art. 16
 
 Soppressione dell’autorizzazione
@@ -395,7 +400,11 @@ Art. 18
 Osservazione del mercato del lavoro
 (art. 7 cpv. 2 LC)
 
-1 Il collocatore la cui attività è sottoposta ad autorizzazione comunica alla competente autorità cantonale, all’inizio di ogni anno, il numero di persone collocate durante l’anno civile trascorso, suddivise secondo il sesso e l’origine (svizzera o estera).
+1 Il collocatore la cui attività è sottoposta ad autorizzazione comunica alla compe-
+
+tente autorità cantonale, all’inizio di ogni anno, il numero di persone collocate
+durante l’anno civile trascorso, suddivise secondo il sesso e l’origine (svizzera o
+estera).
 2 Il Seco assicura una procedura di notificazione uniforme.
 3 Il collocatore la cui attività è sottoposta ad autorizzazione può essere obbligato a
 
@@ -420,9 +429,10 @@ c.
 
 trasmettere questi dati oltre le frontiere del Paese.
 
-2 Il collocatore non ha bisogno del consenso degli interessati per trasmettere, nel-
+2 Il
 
-l’ambito della sua attività di collocamento, dati sulle persone in cerca d’impiego e
+collocatore non ha bisogno del consenso degli interessati per trasmettere,
+nell’ambito della sua attività di collocamento, dati sulle persone in cerca d’impiego e
 sui posti vacanti:
 a.
 
@@ -466,8 +476,8 @@ convenuto con il lavoratore collocato.
 determinata che non superi i dodici mesi è calcolata in percentuale del salario lordo
 complessivo convenuto.
 3 L’indennità richiesta per prestazioni di servizio oggetto di un accordo speciale non
-può essere fissata sotto forma di somma forfettaria o in percentuale del salario.
 
+può essere fissata sotto forma di somma forfettaria o in percentuale del salario.
 Art. 21
 
 Indennizzo in caso d’insuccesso del collocamento all’estero
@@ -518,7 +528,6 @@ l’importo della provvigione di collocamento riscossa dal collocatore.
 7
 
 823.111
-
 Art. 23
 
 Mercato del lavoro e occasioni di lavoro
@@ -553,11 +562,14 @@ Spese d’esercizio computabili
 (art. 11 cpv. 2 LC)
 
 1 Le spese d’esercizio computabili sono costituite dalle spese per il personale e dalle
+
 spese materiali.
 2 Allorché il disavanzo d’esercizio supera il 30 per cento delle spese d’esercizio, il
+
 disavanzo complessivo può essere eccezionalmente coperto se nessun altra soluzione
 è possibile e se l’esistenza stessa dell’istituzione è seriamente minacciata. Si dovrà
-tenere in considerazione la forza economica dell’organo che assume la responsabilità finanziaria dell’istituzione avente diritto a contributi.
+tenere in considerazione la forza economica dell’organo che assume la responsabilità
+finanziaria dell’istituzione avente diritto a contributi.
 
 Capitolo 2: Personale a prestito
 Sezione 1: Principi
@@ -595,7 +607,8 @@ un’impresa acquisitrice.
 
 a.
 
-lo scopo del contratto di lavoro concluso fra il datore di lavoro e il lavoratore consiste principalmente nel cedere i servizi del lavoratore a imprese acquisitrici, e
+lo scopo del contratto di lavoro concluso fra il datore di lavoro e il lavoratore
+consiste principalmente nel cedere i servizi del lavoratore a imprese acquisitrici, e
 
 b.
 
@@ -606,8 +619,9 @@ presso imprese acquisitrici.
 
 a.
 
-lo scopo del contratto di lavoro concluso fra il datore di lavoro e il lavoratore consiste essenzialmente nel porre il lavoratore sotto gli ordini del datore
-di lavoro;
+lo scopo del contratto di lavoro concluso fra il datore di lavoro e il lavoratore
+consiste essenzialmente nel porre il lavoratore sotto gli ordini del datore di
+lavoro;
 
 b.
 
@@ -675,8 +689,7 @@ autorità;
 
 b.
 
-la cauzione richiesta per la succursale è stata depositata presso l’organo
-competente designato dal Cantone.
+la cauzione richiesta per la succursale è stata depositata presso l’organo competente designato dal Cantone.
 
 Sezione 3: Condizioni per il rilascio dell’autorizzazione
 Art. 32
@@ -704,13 +717,12 @@ Condizioni alle quali devono rispondere le persone responsabili
 Le persone titolari di un attestato di fine tirocinio o di una formazione equivalente e
 con un’esperienza professionale pluriennale sono considerate in possesso delle
 competenze professionali necessarie per dirigere un’impresa per la fornitura di personale a prestito, se dispongono segnatamente di:
-a.
+
 10
 11
 
 10
 
-una formazione riconosciuta di collocatore o prestatore; o
 Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
 (RU 1999 2711).
 Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
@@ -718,16 +730,21 @@ Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 199
 
 Collocamento e personale a prestito – O
 
-b.
-
-Art. 34
-
 823.111
+
+a.
+
+una formazione riconosciuta di collocatore o prestatore; o
+
+b.
 
 un’esperienza professionale pluriennale nel settore del collocamento, della
 fornitura di personale a prestito, della consulenza in materia di personale,
 organizzazione o conduzione aziendale oppure nel campo della gestione del
 personale.
+
+Art. 34
+
 Condizioni per il rilascio di un’autorizzazione per fornire personale
 a prestito all’estero
 (art. 13 cpv. 3 LC)
@@ -781,6 +798,12 @@ b.
 di assicurazione cauzionale, a condizione che la fornitura delle prestazioni
 assicurative non dipenda dal versamento dei premi;
 
+11
+
+823.111
+
+Mercato del lavoro e occasioni di lavoro
+
 c.
 
 di obbligazioni di cassa, i cui redditi spettano al depositario.
@@ -789,13 +812,7 @@ d.
 
 di deposito in contanti.
 
-11
-
-823.111
-
 Art. 38
-
-Mercato del lavoro e occasioni di lavoro
 
 Liberazione della cauzione
 (art. 14 cpv. 2 LC)
@@ -810,6 +827,7 @@ Impiego della cauzione
 (art. 14 cpv. 2 LC)
 
 1 In caso di fallimento del prestatore la cauzione è riservata al rimborso dei crediti
+
 salariali dei lavoratori forniti a prestito.
 2 L’assicurazione contro la disoccupazione può far valere i suoi diritti di regresso
 
@@ -818,7 +836,9 @@ prestito che non sono coperti dall’indennità per insolvenza dell’assicurazi
 la disoccupazione.
 3 L’ufficio dei fallimenti è competente per determinare l’impiego delle cauzioni ai
 sensi dell’articolo 37 lettere b-d fornite dal prestatore stesso.12
-4 L’ufficio cantonale del lavoro è competente per determinare l’impiego delle cauzioni ai sensi dell’articolo 37 lettera a, come pure delle cauzioni ai sensi dell’articolo
+4 L’ufficio cantonale del lavoro è competente per
+
+determinare l’impiego delle cauzioni ai sensi dell’articolo 37 lettera a, come pure delle cauzioni ai sensi dell’articolo
 37 lettere b-d fornite da terzi per il prestatore.13
 
 Art. 40
@@ -832,10 +852,10 @@ gnata dal Cantone.
 2 Il Seco mette a disposizione dei Cantoni i formulari per le domande d’autoriz-
 
 zazione.
-3 La competente autorità cantonale trasmette al Seco, con il proprio parere, le do-
+3 La
 
-mande d’autorizzazione per esercitare un’attività di fornitura di personale a prestito
-all’estero.
+competente autorità cantonale trasmette al Seco, con il proprio parere, le
+domande d’autorizzazione per esercitare un’attività di fornitura di personale a prestito all’estero.
 Art. 41
 
 Obbligo di annunciare le succursali
@@ -844,10 +864,6 @@ Obbligo di annunciare le succursali
 1 Spetta alla sede principale annunciare l’apertura di una succursale con sede nello
 
 stesso Cantone.
-2 La sede principale fornisce unicamente i dati e i documenti che differiscono da
-
-quelli presentati nella propria domanda d’autorizzazione.
-3 L’articolo 40 è applicabile per analogia.
 
 12
 13
@@ -860,6 +876,11 @@ Introdotto dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1
 Collocamento e personale a prestito – O
 
 823.111
+
+2 La sede principale fornisce unicamente i dati e i documenti che differiscono da
+
+quelli presentati nella propria domanda d’autorizzazione.
+3 L’articolo 40 è applicabile per analogia.
 
 Sezione 4: Rilascio, revoca e soppressione dell’autorizzazione
 Art. 42
@@ -911,11 +932,18 @@ disporre nella decisione di revoca che l’impresa potrà inoltrare una nuova
 domanda d’autorizzazione solo dopo la scadenza di un periodo d’attesa di
 due anni al massimo.
 
-2 La competente autorità cantonale comunica al Seco tutte le sanzioni prese in applicazione dell’articolo 16 LC. Essa gli comunica in particolare i nomi delle persone
+2 La competente autorità cantonale comunica al Seco tutte le sanzioni prese in appli-
+
+cazione dell’articolo 16 LC. Essa gli comunica in particolare i nomi delle persone
 che hanno dimostrato di non essere in grado di esercitare adeguatamente la fornitura
 di personale a prestito.
 
+13
+
+823.111
 Art. 45
+
+Mercato del lavoro e occasioni di lavoro
 
 Soppressione dell’autorizzazione
 
@@ -929,15 +957,9 @@ b.
 
 ha sospeso l’attività di fornitura di personale a prestito.
 
-2 Si può presumere che l’attività sia stata sospesa se l’impresa non ha più fornito
+2 Si può presumere che l’attività sia stata sospesa se l’impresa non ha più fornito per-
 
-personale a prestito durante un intero anno civile.
-
-13
-
-823.111
-
-Mercato del lavoro e occasioni di lavoro
+sonale a prestito durante un intero anno civile.
 
 Sezione 5: Diritti e obblighi del prestatore
 Art. 46
@@ -946,6 +968,7 @@ Osservazione del mercato del lavoro
 (art. 18 cpv. 2 LC)
 
 1 Il prestatore la cui attività è sottoposta ad autorizzazione tiene la contabilità delle
+
 prestazioni effettuate dai lavoratori forniti a prestito.
 2 Alla fine di ogni anno civile comunica alla competente autorità cantonale:
 
@@ -959,8 +982,8 @@ il numero, il sesso e l’origine (svizzera o estera) dei lavoratori forniti a p
 
 3 Il Seco assicura una procedura di notificazione uniforme.
 4 Il prestatore la cui attività è sottoposta ad autorizzazione può essere obbligato a
-
 fornire al Seco, nell’ambito di rilevamenti parziali e in forma anonima, ulteriori particolari personali delle persone in cerca d’impiego o loro caratteristiche che interessano il mercato del lavoro.
+
 Art. 47
 
 Protezione dei dati
@@ -976,7 +999,8 @@ trasmettere questi dati ad altre succursali o a partner commerciali giuridicamen
 
 b.
 
-chiedere pareri e referenze in merito alle persone in cerca d’impiego e ai lavoratori;
+chiedere pareri e referenze in merito alle persone in cerca d’impiego e ai
+lavoratori;
 
 c.
 
@@ -986,6 +1010,9 @@ trasmettere questi dati oltre le frontiere del Paese.
 
 bito della sua attività di fornitura di personale a prestito, dati sulle persone in cerca
 d’impiego e sui lavoratori:
+
+14
+
 a.
 
 a impiegati della propria succursale;
@@ -995,7 +1022,11 @@ b.
 alle imprese acquisitrici interessate, purché possano far valere un interesse
 particolare;
 
+Collocamento e personale a prestito – O
+
 c.
+
+823.111
 
 a una più vasta cerchia di potenziali clienti, purché i dati non permettano di
 identificare la persona in cerca d’impiego o il lavoratore.
@@ -1007,19 +1038,14 @@ relative alla conservazione di singoli dati.
 4 Gli interessati devono dare il loro consenso per scritto e possono revocarlo in qual-
 
 siasi momento. La persona interessata deve essere informata di questo diritto.
-
-14
-
-Collocamento e personale a prestito – O
-
 Art. 48
-
-823.111
 
 Forma e contenuto del contratto di lavoro
 (art. 19 cpv. 1 LC)
 
-1 Il contratto di lavoro deve essere generalmente concluso prima dell’entrata in funzione, salvo se l’urgenza della situazione non permette più di concludere un contratto scritto. In simili casi il contratto dovrà essere redatto per scritto nel più breve
+1 Il contratto di lavoro deve essere generalmente concluso prima dell’entrata in fun-
+
+zione, salvo se l’urgenza della situazione non permette più di concludere un contratto scritto. In simili casi il contratto dovrà essere redatto per scritto nel più breve
 tempo possibile.
 2 In caso d’urgenza le parti possono rinunciare definitivamente a concludere un con-
 
@@ -1080,6 +1106,14 @@ la settimana di cinque giorni;
 c.
 
 le ore straordinarie, il lavoro a turni, il lavoro notturno e domenicale;
+Introdotto dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
+RS 220
+
+15
+
+823.111
+
+Mercato del lavoro e occasioni di lavoro
 
 d.
 
@@ -1097,16 +1131,7 @@ g.
 
 i tempi di spostamento e di attesa.
 
-Introdotto dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
-RS 220
-
-15
-
-823.111
-
 Art. 49
-
-Mercato del lavoro e occasioni di lavoro
 
 Periodo di disdetta
 (art. 19 cpv. 4 LC)
@@ -1141,6 +1166,11 @@ Consulenza delle persone in cerca d’impiego
 (art. 24 LC)
 
 I servizi pubblici competenti si assicurano che, in caso di necessità:16
+
+16
+
+16
+
 a.
 
 si accertino le attitudini e le inclinazioni delle persone in cerca d’impiego;
@@ -1149,7 +1179,14 @@ b.
 
 si informino le persone in cerca d’impiego in merito alle possibilità di perfezionamento e di riqualificazione.
 
+Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
+(RU 1999 2711).
+
+Collocamento e personale a prestito – O
+
 Art. 53
+
+823.111
 
 Obbligo dei datori di lavoro di annunciare i licenziamenti
 e le chiusure d’impresa
@@ -1158,25 +1195,13 @@ e le chiusure d’impresa
 1 Il datore di lavoro ha l’obbligo di dichiarare i licenziamenti e le chiusure d’impresa
 
 che riguardano almeno dieci lavoratori.
-
-16
-
-16
-
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
-
-Collocamento e personale a prestito – O
-
-823.111
-
 2 Laddove la dimensione e le strutture del mercato del lavoro locale lo richiedano, i
 
 Cantoni possono diminuire a sei il numero dei lavoratori per cui è richiesto l’obbligo
 di annunciare i licenziamenti o le chiusure d’impresa.17
 3 Il datore di lavoro sottoposto a tale obbligo deve comunicare al servizio pubblico
-competente le seguenti indicazioni:
 
+competente le seguenti indicazioni:
 a.
 
 il numero, il sesso e l’origine (svizzera o estera) dei lavoratori interessati;
@@ -1200,7 +1225,6 @@ Formazione
 (art. 31 capoverso 4 LC)
 
 1 I corsi di formazione e di perfezionamento sovvenzionati dal Seco e destinati al
-
 personale delle autorità preposte al mercato del lavoro, nei limiti del possibile, sono
 aperti anche ai collocatori privati e ai prestatori.
 2 Il Seco può finanziare in parte o interamente questi corsi. Le spese per i progetti
@@ -1211,7 +1235,8 @@ Art. 5519
 Collaborazione con i collocatori privati
 (art. 35a cpv. 2 LC)
 
-I dati del sistema d’informazione di cui all’articolo 33a capoverso 2 LC non possono essere comunicati ai collocatori privati.
+I dati del sistema d’informazione di cui all’articolo 33a capoverso 2 LC non possono
+essere comunicati ai collocatori privati.
 Art. 56
 
 Collaborazione delle autorità preposte al mercato del lavoro
@@ -1220,25 +1245,19 @@ con altri servizi pubblici
 
 1 Tutti i servizi pubblici attivi nell’ambito del collocamento coordinano le loro atti-
 
-vità con quelle delle autorità preposte al mercato del lavoro. In particolare, essi fanno in modo di iscrivere anche presso il servizio pubblico competente, come persone
-in cerca d’impiego, tutti i disoccupati atti al collocamento e che desiderano essere
-collocati.20
-2 Il servizio pubblico competente stabilisce, in collaborazione con gli altri servizi
-pubblici interessati, se il disoccupato è collocabile. I conflitti relativi alla compe-
+vità con quelle delle autorità preposte al mercato del lavoro. In particolare, essi
+fanno in modo di iscrivere anche presso il servizio pubblico competente, come per-
 
 17
 18
 19
-20
 
 Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
 (RU 1999 2711).
 Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
 (RU 1999 2711).
-Nuovo testo giusta il n. I dell'O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000
-2903).
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2903).
 
 17
 
@@ -1246,7 +1265,10 @@ Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 199
 
 Mercato del lavoro e occasioni di lavoro
 
-tenza delle autorità preposte al mercato del lavoro o degli organi dell’assicurazione
+sone in cerca d’impiego, tutti i disoccupati atti al collocamento e che desiderano
+essere collocati.20
+2 Il servizio pubblico competente stabilisce, in collaborazione con gli altri servizi
+pubblici interessati, se il disoccupato è collocabile. I conflitti relativi alla competenza delle autorità preposte al mercato del lavoro o degli organi dell’assicurazione
 invalidità sono sottoposti per decisione ai competenti uffici federali.21
 3 I servizi pubblici cantonali che si occupano di collocamento organizzano la propria
 
@@ -1268,9 +1290,12 @@ Spese di comunicazione e di pubblicazione dei dati
 comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli
 14 e 16 dell’ordinanza del 10 settembre 196924 sulle tasse e spese nella procedura
 amministrativa.
-2 Per le pubblicazioni di cui all’articolo 34a capoverso 3 LC, è riscosso un emolumento a copertura delle spese.
-3 L’emolumento può essere ridotto o condonato in caso di indigenza dell’assoggettato o per altri gravi motivi.
+2 Per le pubblicazioni di cui all’articolo 34a capoverso 3 LC, è riscosso un emolu-
 
+mento a copertura delle spese.
+3 L’emolumento può essere ridotto o condonato in caso di indigenza dell’assogget-
+
+tato o per altri gravi motivi.
 Art. 5825
 
 Diritto della persona interessata a essere informata
@@ -1279,6 +1304,29 @@ Diritto della persona interessata a essere informata
 1 Le persone in cerca di lavoro e i datori di lavoro che si annunciano alle autorità
 
 preposte al mercato del lavoro sono informati su:
+
+20
+21
+22
+23
+24
+25
+
+18
+
+Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
+(RU 1999 2711).
+Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
+(RU 1999 2711).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2903).
+Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
+RS 172.041.0
+Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2903).
+
+Collocamento e personale a prestito – O
+
 a.
 
 lo scopo dei sistemi d’informazione,
@@ -1291,15 +1339,9 @@ c.
 
 i loro diritti.
 
+823.111
+
 2 La persona interessata può esigere dai servizi che trattano i dati che:
-
-21
-22
-23
-24
-25
-
-18
 
 a.
 
@@ -1310,20 +1352,7 @@ b.
 
 correggano o completino i dati inesatti o incompleti,
 
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
-Nuovo testo giusta il n. I dell'O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000
-2903).
-Introdotto dal n. I dell'O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
-RS 172.041.0
-Nuovo testo giusta il n. I dell'O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000
-2903).
-
-Collocamento e personale a prestito – O
-
 c.
-
-823.111
 
 distruggano i dati di cui non hanno più bisogno.
 
@@ -1340,6 +1369,7 @@ Osservazione statistica del mercato del lavoro
 (art. 36 LC)
 
 1 Le competenti autorità cantonali rilevano i dati menzionati negli articoli 18 e 46 e
+
 allestiscono la statistica prevista nell’articolo 53.
 2 Gli uffici del lavoro trasmettono i risultati delle loro rilevazioni al Seco, il quale si
 
@@ -1369,39 +1399,18 @@ ogni anno sul collocamento privato e sulla fornitura di personale a prestito.
 
 2 Il Seco pubblica direttive riguardanti la presentazione di questi rapporti.
 
-Art. 61
-
-Commissione federale per le questioni del mercato del lavoro
-(art. 37 LC)
-
-1 Il Dipartimento federale dell’economia27 nomina i membri della commissione.
-2 La commissione è composta da 18 membri:
-
 26
-27
-
-a.
-
-cinque rappresentanti delle organizzazioni padronali;
-
-b.
-
-cinque rappresentanti delle associazioni dei lavoratori;
-
-c.
-
-otto rappresentanti della Confederazione, dei Cantoni, delle organizzazioni
-femminili e delle cerchie scientifiche.
 
 Introdotto dal n. I dell’O del 20 ott. 1999 (RU 1999 2711). Nuovo testo giusta il n. I
-dell'O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
 
 19
 
 823.111
 
 Mercato del lavoro e occasioni di lavoro
+
+Art. 6127
 
 Capitolo 4: Disposizioni finali
 Art. 62
@@ -1435,12 +1444,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1991.
 
+27
 28
 29
 30
 
 20
 
+Abrogato dal n. I dell'O del 9 dic. 2005, con effetto dal 15 gen. 2006 (RU 2006 5).
 [RU 1951 1257]
 [RU 1959 1013]
 [CS 10 237]
