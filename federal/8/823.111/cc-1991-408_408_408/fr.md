@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordonnance du 16 janvier 1991 sur le service de l'emploi et la location de services (Ordonnance sur le service de l'emploi, OSE)"
 short: "OSE"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20010101-fr-pdf-a.pdf"
+version: "2006-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,35 +16,37 @@ sur le service de l’emploi et la location de services
 823.111
 
 (Ordonnance sur le service de l’emploi, OSE)
-du 16 janvier 1991 (Etat le 19 décembre 2000)
+du 16 janvier 1991 (Etat le 10 janvier 2006)
 
 Le Conseil fédéral suisse,
-vu l’article 41, 1er alinéa, de la loi fédérale du 6 octobre 19891 sur le service
-de l’emploi et la location de services (LSE),
+vu l’art. 41, al. 1, de la loi fédérale du 6 octobre 1989 sur le service de l’emploi
+et la location de services (LSE) 1,
 arrête:
 
-Chapitre premier: Le placement privé
-Section 1: Délimitation des activités soumises à autorisation
+Chapitre 1
+Section 1
 Art. 1
 
+Le placement privé
+Délimitation des activités soumises à autorisation
 Activité de placement
 (art. 2, al. 1, LSE)
 
 Est réputé placeur, celui qui
 a.
 
-Entretient des contacts avec des demandeurs d’emploi et des employeurs et
+entretient des contacts avec des demandeurs d’emploi et des employeurs et
 met les deux parties en relation après une opération de sélection;
 
 b.
 
-Entretient des contacts avec des demandeurs d’emploi et des employeurs et
+entretient des contacts avec des demandeurs d’emploi et des employeurs et
 met en relation les deux parties en fournissant à l’une des listes d’adresses de
 l’autre;
 
 c.
 
-N’entretient des contacts qu’avec les demandeurs d’emploi et leur transmet,
+n’entretient des contacts qu’avec les demandeurs d’emploi et leur transmet,
 après avoir effectué une sélection, des adresses d’employeurs qu’il s’est procurées sans avoir de contacts avec ces derniers;
 
 d.2 édite des organes de publication spécialisés qui ne sont pas liés à une partie
@@ -67,7 +69,6 @@ Introduite par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc.
 1
 
 823.111
-
 Art. 1a4
 
 Marché du travail et possibilités de travail
@@ -118,11 +119,11 @@ Notion de régularité
 L’activité de placement est considérée comme régulière lorsque le placeur:
 a.
 
-Offre d’exercer la fonction de placeur dans une majorité de cas ou
+offre d’exercer la fonction de placeur dans une majorité de cas ou
 
 b.
 
-L’exerce à dix reprises au moins en l’espace de douze mois.
+l’exerce à dix reprises au moins en l’espace de douze mois.
 
 Art. 3
 
@@ -159,14 +160,14 @@ Service de l'emploi – O
 
 a.
 
-Place des demandeurs d’emploi domiciliés à l’étranger dans un pays tiers,
+place des demandeurs d’emploi domiciliés à l’étranger dans un pays tiers,
 pour autant qu’une partie au moins de l’activité de placement s’effectue en
 Suisse ou que les relations contractuelles entre le placeur et les demandeurs
 d’emploi ou les employeurs soient régies par le droit suisse ou
 
 b.
 
-Collabore avec des placeurs étrangers tout en entretenant lui-même des contacts uniquement avec les demandeurs d’emploi ou avec les employeurs.
+collabore avec des placeurs étrangers tout en entretenant lui-même des contacts uniquement avec les demandeurs d’emploi ou avec les employeurs.
 
 Art. 6
 
@@ -176,13 +177,12 @@ Activités de placement non soumises à autorisation
 Ne sont pas soumises à autorisation les activités de placement:
 a.
 
-Des institutions de formation qui se bornent exclusivement à placer leurs
-élèves après que ceux-ci ont obtenu un diplôme final reconnu par l’Etat ou
-par une organisation professionnelle représentative;
+des institutions de formation qui se bornent exclusivement à placer leurs élèves après que ceux-ci ont obtenu un diplôme final reconnu par l’Etat ou par
+une organisation professionnelle représentative;
 
 b.
 
-Des employeurs qui placent leurs employés.
+des employeurs qui placent leurs employés.
 
 Art. 7
 
@@ -192,42 +192,41 @@ Succursales
 Une succursale sise dans le même canton que la maison mère est autorisée à exercer
 des activités de placement dès que la maison mère en a déclaré l’ouverture a l’autorité compétente.
 
-Section 2: Conditions d’octroi de l’autorisation
+Section 2
 Art. 8
 
+Conditions d’octroi de l’autorisation
 Conditions auxquelles doit répondre l’entreprise
 (art. 3, al. 1, let. c, LSE)
 
-1 Une autorisation ne sera pas accordée lorsque l’activité de placement est susceptible d’être liée à d’autres affaires:
+1 Une autorisation ne sera pas accordée lorsque l’activité de placement est suscepti-
 
+ble d’être liée à d’autres affaires:
 a.
 
-Qui entravent la liberté de décision des demandeurs d’emploi ou des employeurs ou
+qui entravent la liberté de décision des demandeurs d’emploi ou des employeurs ou
 
 b.
 
-Qui accroissent, en leur imposant des obligations supplémentaires, leur dépendance à l’égard du placeur.
+qui accroissent, en leur imposant des obligations supplémentaires, leur dépendance à l’égard du placeur.
 
 2 Ne peuvent obtenir d’autorisation notamment:5
 
-5
-6
-
 a.
 
-Les entreprises de divertissement;
+les entreprises de divertissement;
 
 b.
 
-Les agences matrimoniales;
+les agences matrimoniales;
 
 c.
 
-Les établissements de crédit;
+les établissements de crédit;
 
-d.6
-
-Les personnes qui dirigent un établissement de ce genre ou y travaillent.
+d.6 les personnes qui dirigent un établissement de ce genre ou y travaillent.
+5
+6
 
 Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
 (RO 1999 2711).
@@ -237,7 +236,6 @@ Introduite par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc.
 3
 
 823.111
-
 Art. 97
 
 Marché du travail et possibilités de travail
@@ -266,12 +264,12 @@ placement intéressant l’étranger
 Les entreprises exerçant des activités de placement intéressant l’étranger doivent disposer de personnel connaissant notamment:
 a.
 
-Les dispositions en matière d’émigration et de prise d’emploi dans les pays
+les dispositions en matière d’émigration et de prise d’emploi dans les pays
 concernés;
 
 b.
 
-La législation en matière de placement en vigueur dans les pays concernés.
+la législation en matière de placement en vigueur dans les pays concernés.
 
 Art. 11
 
@@ -281,10 +279,12 @@ Demande d’autorisation
 1 La demande d’autorisation est présentée par écrit auprès de l’organe désigné par le
 
 canton.
-2 Le Secrétariat d’Etat à l’Economie8 (seco) met à disposition des cantons des formulaires de demande d’autorisation.
-3 L’autorité cantonale compétente transmet au seco, avec son préavis, les demandes
-d’autorisation d’exercer une activité de placement intéressant l’étranger.
+2 Le Secrétariat d’Etat à l’Economie8 (seco) met à disposition des cantons des for-
 
+mulaires de demande d’autorisation.
+3 L’autorité cantonale compétente transmet au seco, avec son préavis, les demandes
+
+d’autorisation d’exercer une activité de placement intéressant l’étranger.
 Art. 12
 
 Obligation de déclarer les succursales
@@ -296,7 +296,7 @@ a elle-même son siège.
 2 La maison mère ne fournit que les données et documents qui ne figuraient pas dans
 
 le dossier de sa propre demande d’autorisation.
-3 L’article 11 est applicable par analogie.
+3 L’art. 11 est applicable par analogie.
 
 7
 8
@@ -311,11 +311,12 @@ tout le présent texte.
 
 Service de l'emploi – O
 
-823.111
-
-Section 3: Octroi, retrait et suppression de l’autorisation
+Section 3
 Art. 13
 
+823.111
+
+Octroi, retrait et suppression de l’autorisation
 Autorisation
 (art. 4, LSE)
 
@@ -324,19 +325,19 @@ Autorisation
 
 a.
 
-Le nom et l’adresse de l’entreprise;
+le nom et l’adresse de l’entreprise;
 
 b.
 
-Les noms des responsables du placement;
+les noms des responsables du placement;
 
 c.
 
-L’adresse des locaux commerciaux qui ne sont pas situés au siège de l’entreprise;
+l’adresse des locaux commerciaux qui ne sont pas situés au siège de l’entreprise;
 
 d.
 
-Le champ d’application géographique et matériel de l’autorisation.
+le champ d’application géographique et matériel de l’autorisation.
 
 Art. 14
 
@@ -351,22 +352,24 @@ Art. 15
 Retrait de l’autorisation
 (art. 5, LSE)
 
-1 Si le placeur se trouve dans l’une des situations d’infraction prévues à l’article 5,
+1 Si le placeur se trouve dans l’une des situations d’infraction prévues à l’art. 5, al. 1,
 
-1er alinéa, lettres a ou b, LSE, l’autorité compétente peut:
+let. a ou b, LSE, l’autorité compétente peut:
 a.
 
-Lui retirer l’autorisation sans lui impartir de délai pour régulariser sa situation;
+lui retirer l’autorisation sans lui impartir de délai pour régulariser sa situation;
 
 b.
 
-Arrêter dans la décision de retrait que l’entreprise n’aura le droit de déposer
+arrêter dans la décision de retrait que l’entreprise n’aura le droit de déposer
 une nouvelle demande d’autorisation qu’après échéance d’un délai d’attente
 de deux ans au plus.
 
-2 L’autorité cantonale compétente annonce au seco toutes les sanctions prises en application de l’article 5, LSE. Elle lui communique en particulier les noms des personnes dont il s’est avéré qu’elles n’étaient pas en mesure d’exercer correctement
-l’activité de placeur.
+2 L’autorité cantonale compétente annonce au seco toutes les sanctions prises en ap-
 
+plication de l’art. 5, LSE. Elle lui communique en particulier les noms des personnes
+dont il s’est avéré qu’elles n’étaient pas en mesure d’exercer correctement l’activité
+de placeur.
 Art. 16
 
 Suppression de l’autorisation
@@ -375,11 +378,11 @@ Suppression de l’autorisation
 
 a.
 
-En fait la demande;
+en fait la demande;
 
 b.
 
-A cessé toute activité de placement.
+a cessé toute activité de placement.
 
 2 Il y a présomption de cessation d’activité lorsque l’entreprise n’a plus effectué de
 
@@ -391,7 +394,10 @@ placements durant toute une année civile.
 
 Marché du travail et possibilités de travail
 
-Section 4: Droits et obligations du placeur
+Section 4
+
+Droits et obligations du placeur
+
 Art. 17
 
 Comptabilité
@@ -402,32 +408,36 @@ Art. 18
 Observation du marché du travail
 (art. 7, al. 2, LSE)
 
-1 Le placeur dont l’activité est soumise à autorisation communique à l’autorité cantonale compétente, au début de chaque année, le nombre de personnes placées durant l’année civile écoulée; il classe les placements selon le sexe et la nationalité
-(suisse, étrangère) de ces personnes.
+1 Le placeur dont l’activité est soumise à autorisation communique à l’autorité can-
+
+tonale compétente, au début de chaque année, le nombre de personnes placées durant
+l’année civile écoulée; il classe les placements selon le sexe et la nationalité (suisse,
+étrangère) de ces personnes.
 2 Le seco veille à ce que les modalités d’annonce soient uniformes.
 3 Le placeur soumis à autorisation peut être tenu de fournir au seco, dans le cadre
-
 d’enquêtes partielles, d’autres données, sous une forme anonyme, relatives à la personne des demandeurs d’emploi et à leurs caractéristiques intéressant le marché du
 travail.
+
 Art. 19
 
 Protection des données
 (art. 7, al. 3, LSE)
 
-1 Le placeur n’est en principe autorisé à traiter les données sur les demandeurs d’emploi et les emplois vacants qu’avec l’assentiment des personnes concernées. Il doit
-notamment avoir obtenu leur assentiment pour:
+1 Le placeur n’est en principe autorisé à traiter les données sur les demandeurs d’em-
 
+ploi et les emplois vacants qu’avec l’assentiment des personnes concernées. Il doit
+notamment avoir obtenu leur assentiment pour:
 a.
 
-Transmettre ces données à d’autres agences ou à des partenaires commerciaux juridiquement indépendants de sa propre entreprise;
+transmettre ces données à d’autres agences ou à des partenaires commerciaux juridiquement indépendants de sa propre entreprise;
 
 b.
 
-Demander des avis et des références sur les demandeurs d’emploi;
+demander des avis et des références sur les demandeurs d’emploi;
 
 c.
 
-Transmettre ces données au-delà des frontières du pays.
+transmettre ces données au-delà des frontières du pays.
 
 2 Le placeur n’a pas besoin de l’assentiment des personnes concernées pour trans-
 
@@ -435,18 +445,18 @@ mettre, dans le cadre de ses activités de placement, des données sur les deman
 d’emploi et les emplois vacants à:
 a.
 
-Des employés de sa propre agence;
+des employés de sa propre agence;
 
 b.
 
-Un client en vue de la conclusion d’un contrat;
+un client en vue de la conclusion d’un contrat;
 
 c.
 
-Un cercle plus large de clients potentiels, pour autant que les données ne
-permettent pas d’identifier le demandeur d’emploi ou l’employeur.
+un cercle plus large de clients potentiels, pour autant que les données ne permettent pas d’identifier le demandeur d’emploi ou l’employeur.
 
 3 Le placeur n’est autorisé à utiliser des données, une fois le placement effectué ou
+
 après résiliation du mandat de placement, qu’avec l’assentiment de la personne concernée. Sont réservées les obligations découlant d’autres normes relatives à l’archivage de certaines données.
 4 Les intéressés doivent avoir donné leur assentiment par écrit et peuvent le retirer en
 
@@ -471,8 +481,8 @@ venu avec le travailleur placé.
 déterminée ne dépassant pas douze mois est calculée en pour-cent du salaire brut
 global convenu.
 3 L’indemnité exigée pour les prestations de services spéciales convenues ne peut
-pas être fixée sous forme de somme forfaitaire ni en pour-cent du salaire.
 
+pas être fixée sous forme de somme forfaitaire ni en pour-cent du salaire.
 Art. 21
 
 Dédommagement en cas d’échec du placement à l’étranger
@@ -485,11 +495,11 @@ l’autorisation de travailler dans le pays où il a été placé ne doit au pla
 commission de placement; il lui doit en revanche:
 a.
 
-La moitié des dépenses et des frais effectifs du placeur ainsi que
+la moitié des dépenses et des frais effectifs du placeur ainsi que
 
 b.
 
-La totalité de l’indemnité fixée pour des prestations de services spéciales.
+la totalité de l’indemnité fixée pour des prestations de services spéciales.
 
 2 Dans des cas particuliers, le demandeur d’emploi peut s’engager, par un accord
 
@@ -497,7 +507,7 @@ La totalité de l’indemnité fixée pour des prestations de services spéciale
 montant facturé à ce titre au demandeur d’emploi ne peut cependant dépasser celui
 de la commission de placement autorisée.
 
-Section 5:
+Section 5
 Prescriptions concernant le placement de personnes pour
 des représentations artistiques ou manifestations semblables
 Art. 22
@@ -508,16 +518,16 @@ Contrat de placement
 Le placeur doit établir le contrat de façon à permettre à la personne placée de connaître clairement:
 a.
 
-Le cachet brut que l’organisateur lui versera pour sa prestation artistique ou
+le cachet brut que l’organisateur lui versera pour sa prestation artistique ou
 toute autre prestation semblable;
 
 b.
 
-Le cachet net sur lequel elle peut compter;
+le cachet net sur lequel elle peut compter;
 
 c.
 
-Le taux de la commission de placement perçue par le placeur.
+le taux de la commission de placement perçue par le placeur.
 
 Art. 23
 
@@ -533,7 +543,7 @@ brut effectivement dû.
 
 Marché du travail et possibilités de travail
 
-Section 6:
+Section 6
 Aides financières accordées à des services de placement privés
 Art. 24
 
@@ -541,14 +551,14 @@ Institutions ayant droit à des aides financières
 (art. 11, LSE)
 
 Les institutions suivantes ont droit à des aides financières:
-a.9 Le Service suisse de placement pour les musiciennes et musiciens (SFM);
+a.9 le Service suisse de placement pour les musiciennes et musiciens (SFM);
 b.
 
-Le Cercle commercial suisse de Paris;
+le Cercle commercial suisse de Paris;
 
 c.
 
-La Commission suisse pour l’échange de stagiaires.
+la Commission suisse pour l’échange de stagiaires.
 
 Art. 25
 
@@ -556,15 +566,18 @@ Frais d’exploitation à prendre en compte
 (art. 11, al. 2, LSE)
 
 1 Les frais de personnel et les frais d’exploitation proprement dits sont pris en
-compte à titre de frais d’exploitation.
-2 Lorsque le déficit d’exploitation dépasse 30 pour cent des frais d’exploitation, la
-Confédération peut exceptionnellement couvrir la totalité de ce déficit, si aucune
-autre solution n’est envisageable et que l’existence même de l’institution est de ce
-fait sérieusement menacée. On tiendra compte en l’occurrence de la force économique de l’organe qui assume la responsabilité financière de l’institution ayant droit à
-des contributions.
 
-Chapitre 2: La location de services
-Section 1: Principes
+compte à titre de frais d’exploitation.
+2 Lorsque le déficit d’exploitation dépasse 30 % des frais d’exploitation, la Confédé-
+
+ration peut exceptionnellement couvrir la totalité de ce déficit, si aucune autre solution n’est envisageable et que l’existence même de l’institution est de ce fait sérieusement menacée. On tiendra compte en l’occurrence de la force économique de l’organe qui assume la responsabilité financière de l’institution ayant droit à des contributions.
+
+Chapitre 2
+Section 1
+
+La location de services
+Principes
+
 Art. 26
 
 Activité de location de services
@@ -584,7 +597,6 @@ de travailleurs.
 2 Il y a travail temporaire lorsque le but et la durée du contrat de travail conclu entre
 
 le bailleur de services et le travailleur sont limités à une seule mission dans une entreprise locataire.
-
 9
 
 8
@@ -600,34 +612,33 @@ Service de l'emploi – O
 
 a.
 
-Lorsque le but du contrat de travail conclu entre l’employeur et le travailleur
+lorsque le but du contrat de travail conclu entre l’employeur et le travailleur
 consiste principalement à louer les services du travailleur à des entreprises
 locataires et que
 
 b.
 
-La durée du contrat de travail est en principe indépendante des missions effectuées dans les entreprises locataires.
+la durée du contrat de travail est en principe indépendante des missions effectuées dans les entreprises locataires.
 
 4 Il y a mise à disposition occasionnelle de travailleurs:
 
 a.
 
-Lorsque le but du contrat de travail conclu entre l’employeur et le travailleur
+lorsque le but du contrat de travail conclu entre l’employeur et le travailleur
 consiste à placer le travailleur principalement sous les ordres de l’employeur;
 
 b.
 
-Que les services du travailleur ne sont loués qu’exceptionnellement à une
-entreprise locataire et
+que les services du travailleur ne sont loués qu’exceptionnellement à une entreprise locataire et
 
 c.
 
-Que la durée du contrat de travail est indépendante d’éventuelles missions
-effectuées dans des entreprises locataires.
+que la durée du contrat de travail est indépendante d’éventuelles missions effectuées dans des entreprises locataires.
 
-Section 2: Délimitation des activités soumises à autorisation
+Section 2
 Art. 28
 
+Délimitation des activités soumises à autorisation
 Formes de location de services soumises à autorisation
 (art. 12, al. 1, LSE)
 
@@ -640,10 +651,12 @@ Définitions
 
 1 Fait commerce de location de services celui qui loue les services de travailleurs à
 
-des entreprises locataires de manière régulière et dans l’intention de réaliser un profit ou qui réalise par son activité de location de services un chiffre d’affaires annuel
-de 100 000 francs au moins.10
+des entreprises locataires de manière régulière et dans l’intention de réaliser un profit
+ou qui réalise par son activité de location de services un chiffre d’affaires annuel de
+100 000 francs au moins.10
 2 Exerce régulièrement celui qui conclut avec les entreprises locataires, en l’espace
-de douze mois, plus de dix contrats de locations de services portant sur l’engagement ininterrompu d’un travailleur individuel ou d’un groupe de travailleurs.
+de douze mois, plus de dix contrats de locations de services portant sur l’engagement
+ininterrompu d’un travailleur individuel ou d’un groupe de travailleurs.
 
 10
 
@@ -653,7 +666,6 @@ Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1e
 9
 
 823.111
-
 Art. 3011
 
 Marché du travail et possibilités de travail
@@ -672,13 +684,17 @@ Succursales
 Une succursale sise dans le même canton que la maison mère est autorisée à pratiquer la location de services dès que:
 a.
 
-La maison mère a déclaré l’ouverture de la succursale à l’autorité compétente et que
+la maison mère a déclaré l’ouverture de la succursale à l’autorité compétente
+et que
 
 b.
 
-La caution requise pour la succursale a été déposée auprès de l’organe compétent désigné par le canton.
+la caution requise pour la succursale a été déposée auprès de l’organe compétent désigné par le canton.
 
-Section 3: Conditions d’octroi de l’autorisation
+Section 3
+
+Conditions d’octroi de l’autorisation
+
 Art. 32
 
 Conditions auxquelles doit répondre l’entreprise
@@ -688,16 +704,16 @@ Une autorisation ne sera pas accordée lorsque l’activité de location de serv
 susceptible d’être liée à d’autres affaires:
 a.
 
-Qui entravent la liberté de décision des demandeurs d’emploi ou des employeurs ou
+qui entravent la liberté de décision des demandeurs d’emploi ou des employeurs ou
 
 b.
 
-Qui accroissent, en leur imposant des obligations supplémentaires, leur dépendance à l’égard du bailleur de services.
+qui accroissent, en leur imposant des obligations supplémentaires, leur dépendance à l’égard du bailleur de services.
 
 Art. 3312
 
 Conditions auxquelles doivent répondre les personnes responsables
-(art. 13, aé. 1, let. c, LSE)
+(art. 13, al. 1, let. c, LSE)
 
 Les personnes titulaires d’un certificat de fin d’apprentissage ou d’une formation
 équivalente et pouvant se prévaloir d’une expérience professionnelle de plusieurs
@@ -736,12 +752,12 @@ Les entreprises qui louent les services de travailleurs vers l’étranger doive
 de personnel connaissant notamment:
 a.
 
-Les dispositions régissant l’immigration et la prise d’emploi dans les pays
+les dispositions régissant l’immigration et la prise d’emploi dans les pays
 concernés;
 
 b.
 
-La législation en matière de location de services en vigueur dans les pays
+la législation en matière de location de services en vigueur dans les pays
 concernés.
 
 Art. 35
@@ -778,33 +794,31 @@ Forme des sûretés
 Les sûretés peuvent être versées sous forme:
 a.
 
-De cautionnement ou de déclaration de garantie d’une banque ou d’un établissement d’assurance;
+de cautionnement ou de déclaration de garantie d’une banque ou d’un établissement d’assurance;
 
 b.
 
-D’assurance de garantie, pour autant que la fourniture des prestations
-d’assurance ne dépende pas du versement des primes;
+d’assurance de garantie, pour autant que la fourniture des prestations d’assurance ne dépende pas du versement des primes;
 
 c.
 
-D’obligations de caisse, dont les revenus reviennent au dépositaire;
+d’obligations de caisse, dont les revenus reviennent au dépositaire;
 
 d.
 
-De dépôt en espèces.
+de dépôt en espèces.
 
+11
+
+823.111
 Art. 38
+
+Marché du travail et possibilités de travail
 
 Libération des sûretés
 (art. 14, al. 2, LSE)
 
 Les sûretés sont libérées au plus tôt un an après le retrait ou la suppression de l’autorisation. Si, à cette échéance, des travailleurs dont les services ont été loués ont
-11
-
-823.111
-
-Marché du travail et possibilités de travail
-
 encore des créances de salaire à faire valoir contre le bailleur de services, une part
 équivalente des sûretés sera bloquée jusqu’à ce que ces créances aient été honorées
 ou éteintes.
@@ -817,14 +831,15 @@ Emploi des sûretés
 
 ment des créances de salaire des travailleurs dont les services ont été loués.
 2 L’assurance-chômage ne peut faire valoir ses droits de recours sur les sûretés
-qu’une fois remboursées toutes les créances de salaire des travailleurs dont les services ont été loués, non couvertes par l’indemnité en cas d’insolvabilité de l’assurance-chômage.
 
-3 L’office des faillites est compétent pour l’utilisation des sûretés selon l’art. 37, let.
-b à d, fournies par le bailleur de services lui-même.13
+qu’une fois remboursées toutes les créances de salaire des travailleurs dont les services ont été loués, non couvertes par l’indemnité en cas d’insolvabilité de l’assurance-chômage.
+3 L’office des faillites est compétent pour l’utilisation des sûretés selon l’art. 37,
+
+let. b à d, fournies par le bailleur de services lui-même.13
 4 L’office cantonal est compétent pour l’utilisation des sûretés selon l’art. 37, let. a,
+
 de même que pour les sûretés selon l’art. 37, let. b à d, fournies par des tiers pour le
 bailleur de services.14
-
 Art. 40
 
 Demande d’autorisation
@@ -837,8 +852,8 @@ par le canton.
 
 tons.
 3 L’autorité cantonale compétente transmet au seco, avec son préavis, les demandes
-d’autorisation d’exercer une activité de location de services vers l’étranger.
 
+d’autorisation d’exercer une activité de location de services vers l’étranger.
 Art. 41
 
 Obligation de déclarer les succursales
@@ -850,8 +865,7 @@ a elle-même son siège.
 2 La maison mère ne fournit que les données et documents qui ne figuraient pas dans
 
 le dossier de sa propre demande d’autorisation.
-3 L’article 40 est applicable par analogie.
-
+3 L’art. 40 est applicable par analogie.
 13
 14
 
@@ -864,11 +878,12 @@ Introduit par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 
 
 Service de l'emploi – O
 
-823.111
-
-Section 4: Octroi, retrait et suppression de l’autorisation
+Section 4
 Art. 42
 
+823.111
+
+Octroi, retrait et suppression de l’autorisation
 Autorisation
 (art. 15, LSE)
 
@@ -877,19 +892,19 @@ Autorisation
 
 a.
 
-Le nom et l’adresse de l’entreprise;
+le nom et l’adresse de l’entreprise;
 
 b.
 
-Les noms des responsables de la location de services;
+les noms des responsables de la location de services;
 
 c.
 
-L’adresse des locaux commerciaux qui ne sont pas situés au siège de l’entreprise;
+l’adresse des locaux commerciaux qui ne sont pas situés au siège de l’entreprise;
 
 d.
 
-Le champ d’application géographique et matériel de l’autorisation.
+le champ d’application géographique et matériel de l’autorisation.
 
 Art. 43
 
@@ -905,19 +920,20 @@ Retrait de l’autorisation
 
 1 Si le bailleur de services se trouve dans l’une des situations d’infraction prévues à
 
-l’article 16, 1er alinéa, lettres a ou b, LSE, l’autorité compétente peut:
+l’art. 16, al. 1, let. a ou b, LSE, l’autorité compétente peut:
 a.
 
-Lui retirer l’autorisation sans lui impartir de délai pour régulariser sa situation;
+lui retirer l’autorisation sans lui impartir de délai pour régulariser sa situation;
 
 b.
 
-Arrêter, dans la décision de retrait, que l’entreprise n’aura le droit de déposer une nouvelle demande d’autorisation qu’après échéance d’un délai
-d’attente de deux ans au plus.
+arrêter, dans la décision de retrait, que l’entreprise n’aura le droit de déposer
+une nouvelle demande d’autorisation qu’après échéance d’un délai d’attente
+de deux ans au plus.
 
-2 L’autorité cantonale compétente annonce au seco toutes les sanctions prises en application de l’article 16, LSE. Elle lui communique en particulier les noms des personnes dont il s’est avéré qu’elles n’étaient pas en mesure d’exercer correctement la
-location de services.
+2 L’autorité cantonale compétente annonce au seco toutes les sanctions prises en ap-
 
+plication de l’art. 16, LSE. Elle lui communique en particulier les noms des personnes dont il s’est avéré qu’elles n’étaient pas en mesure d’exercer correctement la location de services.
 Art. 45
 
 Suppression de l’autorisation
@@ -926,13 +942,13 @@ Suppression de l’autorisation
 
 a.
 
-En fait la demande;
+en fait la demande;
 
 b.
 
-A cessé toute activité de placement.
+a cessé toute activité de placement.
 
-2 II y a présomption de cessation d’activité lorsque l’entreprise n’a plus loué les ser-
+2 Il y a présomption de cessation d’activité lorsque l’entreprise n’a plus loué les ser-
 
 vices de travailleurs durant toute une année civile.
 
@@ -942,30 +958,34 @@ vices de travailleurs durant toute une année civile.
 
 Marché du travail et possibilités de travail
 
-Section 5: Droits et obligations du bailleur de services
+Section 5
+
+Droits et obligations du bailleur de services
+
 Art. 46
 
 Observation du marché du travail
 (art. 18, al. 2, LSE)
 
 1 Le bailleur de services dont l’activité est soumise à autorisation tient le décompte
+
 des missions effectuées par les travailleurs dont il loue les services.
 2 Il communique à l’autorité cantonale compétente, à la fin de chaque année civile:
 
 a.
 
-Le total des heures de missions;
+le total des heures de missions;
 
 b.
 
-Le nombre, le sexe et la nationalité (suisse, étrangère) des travailleurs dont il
+le nombre, le sexe et la nationalité (suisse, étrangère) des travailleurs dont il
 a loué les services.
 
 3 Le seco veille à ce que les modalités d’annonce soient uniformes.
 4 Le bailleur de services soumis à autorisation peut être tenu de fournir au seco, dans
-
 le cadre d’enquêtes partielles, d’autres données, sous une forme anonyme, relatives à
 la personne des travailleurs dont il a loué les services et à leurs caractéristiques intéressant le marché du travail.
+
 Art. 47
 
 Protection des données
@@ -976,16 +996,16 @@ Protection des données
 mandeurs d’emploi et les travailleurs qu’avec l’assentiment des personnes concernées. Il doit notamment avoir obtenu leur assentiment pour:
 a.
 
-Transmettre ces données à d’autres agences ou à des partenaires commerciaux juridiquement indépendants de sa propre entreprise;
+transmettre ces données à d’autres agences ou à des partenaires commerciaux juridiquement indépendants de sa propre entreprise;
 
 b.
 
-Demander des avis et des références sur les demandeurs d’emploi et sur les
+demander des avis et des références sur les demandeurs d’emploi et sur les
 travailleurs;
 
 c.
 
-Transmettre ces données au-delà des frontières du pays.
+transmettre ces données au-delà des frontières du pays.
 
 2 Le bailleur de services n’a pas besoin de l’assentiment de la personne concernée
 
@@ -993,22 +1013,21 @@ pour transmettre, dans le cadre de ses activités de location de services, des d
 sur les demandeurs d’emploi et les travailleurs:
 a.
 
-A des employés de sa propre agence;
+à des employés de sa propre agence;
 
 b.
 
-Aux entreprises locataires intéressées, pour autant qu’elles puissent faire valoir un intérêt particulier;
+aux entreprises locataires intéressées, pour autant qu’elles puissent faire valoir un intérêt particulier;
 
 c.
 
-A un cercle plus large de clients potentiels, pour autant que les données ne
+à un cercle plus large de clients potentiels, pour autant que les données ne
 permettent pas d’identifier le demandeur d’emploi ou le travailleur.
 
 3 Le bailleur de services n’est autorisé à utiliser des données, après résiliation des
 
 rapports de travail, qu’avec l’assentiment de la personne concernée. Sont réservées
-les obligations découlant d’autres normes relatives à l’archivage de certaines
-données.
+les obligations découlant d’autres normes relatives à l’archivage de certaines données.
 4 Les intéressés doivent avoir donné leur assentiment par écrit et peuvent le retirer en
 
 tout temps. La personne concernée doit être informée de ce droit.
@@ -1025,11 +1044,12 @@ Forme et contenu du contrat de travail
 (art. 19, al. 1, LSE)
 
 1 Le contrat de travail écrit doit en principe être conclu avant l’entrée en fonctions, à
+
 moins que l’urgence de la situation ne permette plus la conclusion d’un contrat écrit.
 Dans un tel cas, le contrat devra être rédigé par écrit dans les plus brefs délais.
 2 En cas d’urgence, les parties peuvent renoncer définitivement à conclure un contrat
-écrit si la durée de la mission n’excède pas six heures.
 
+écrit si la durée de la mission n’excède pas six heures.
 Art. 48a15
 
 Dispositions concernant le salaire et la durée du travail
@@ -1062,8 +1082,7 @@ les jours fériés et les jours de repos payés;
 f.
 
 le salaire en cas d’empêchement du travailleur sans faute de sa part selon
-l’art. 324a du code des obligations16 (CO), notamment pour cause de maladie, accident, invalidité, service militaire, service de la protection civile, mariage, naissance, décès, déménagement, soins à un membre de la famille
-malade;
+l’art. 324a du code des obligations16 (CO), notamment pour cause de maladie, accident, invalidité, service militaire, service de la protection civile, mariage, naissance, décès, déménagement, soins à un membre de la famille malade;
 
 g.
 
@@ -1110,7 +1129,6 @@ RS 220
 15
 
 823.111
-
 Art. 49
 
 Marché du travail et possibilités de travail
@@ -1118,8 +1136,8 @@ Marché du travail et possibilités de travail
 Délais de congé
 (art. 19, al. 4, LSE)
 
-Les délais de congé figurant à l’article 19, 4e alinéa, LSE ne s’appliquent qu’à la
-cession des services de travailleurs à des entreprises locataires sous la forme de travail temporaire.
+Les délais de congé figurant à l’art. 19, al. 4, LSE ne s’appliquent qu’à la cession des
+services de travailleurs à des entreprises locataires sous la forme de travail temporaire.
 Art. 50
 
 Contrat de location de services
@@ -1128,18 +1146,24 @@ Contrat de location de services
 Le contrat de location de services doit en principe être conclu avant l’entrée en fonctions, à moins que l’urgence de la situation ne permette plus la conclusion d’un contrat écrit. Dans de tels cas, le contrat devra être rédigé par écrit dans les plus brefs
 délais.
 
-Chapitre 3: Le service public de l’emploi
+Chapitre 3
+
+Le service public de l’emploi
+
 Art. 51
 
 Enregistrement des demandeurs d’emploi et des emplois vacants
 (art. 24, LSE)
 
-1 Les autorités dont relève le marché du travail enregistrent selon des critères uniformes les demandeurs d’emploi qui se présentent et les emplois vacants annoncés.
+1 Les autorités dont relève le marché du travail enregistrent selon des critères unifor-
+
+mes les demandeurs d’emploi qui se présentent et les emplois vacants annoncés.
 2 Le seco fixe ces critères d’entente avec les autorités cantonales compétentes.
-3 Les autorités dont relève le marché du travail rédigent les offres d’emploi de manière à ce que celles-ci s’adressent aux personnes des deux sexes. Des dérogations
+3 Les autorités dont relève le marché du travail rédigent les offres d’emploi de ma-
+
+nière à ce que celles-ci s’adressent aux personnes des deux sexes. Des dérogations
 ne sont possibles que dans les cas où la loi le prévoit ou lorsque l’activité concernée
 ne peut être exercée que par une personne d’un sexe donné.
-
 Art. 52
 
 Orientation des demandeurs d’emploi
@@ -1148,15 +1172,16 @@ Orientation des demandeurs d’emploi
 Les autorités compétentes veillent à ce qu’il soit procédé si nécessaire:17
 a.
 
-A une clarification des dispositions et des goûts des demandeurs d’emploi;
+à une clarification des dispositions et des goûts des demandeurs d’emploi;
 
 b.
 
-A une information des demandeurs d’emploi sur les possibilités de perfectionnement et de recyclage.
+à une information des demandeurs d’emploi sur les possibilités de perfectionnement et de recyclage.
 
 Art. 53
 
-Obligation des employeurs de déclarer les licenciements et les fermetures d’entreprises
+Obligation des employeurs de déclarer les licenciements et
+les fermetures d’entreprises
 (art. 29, LSE)
 
 1 L’employeur a l’obligation de déclarer les licenciements et les fermetures d’entre-
@@ -1175,11 +1200,12 @@ Service de l'emploi – O
 823.111
 
 2 Là où la dimension et les structures du marché du travail local le requièrent, les
+
 cantons peuvent abaisser à six le nombre des travailleurs déterminant l’obligation de
 déclarer les licenciements et les fermetures d’entreprises.18
 3 L’employeur soumis à cette obligation doit communiquer à l’autorité compétente
-les indications suivantes:
 
+les indications suivantes:
 a.
 
 nombre, sexe et nationalité (suisse ou étrangère) des travailleurs touchés;
@@ -1227,9 +1253,8 @@ d’autres services publics
 1 Tous les services publics actifs dans le domaine coordonnent leurs activités avec
 
 celles des autorités dont relève le marché du travail. Ils s’efforcent notamment d’inscrire auprès de l’autorité compétente comme demandeurs d’emploi tous les chômeurs aptes au placement et désirant être placés.21
-2 L’autorité compétente détermine, en collaboration avec les autres services publics
 
-concernés, si le chômeur est apte au placement. Les conflits portant sur la compé18
+18
 19
 20
 21
@@ -1249,9 +1274,12 @@ Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1e
 
 Marché du travail et possibilités de travail
 
-tence des autorités dont relève le marché du travail ou des organes de l’assuranceinvalidité sont soumis aux offices fédéraux compétents, qui statuent.22
-3 Les services publics cantonaux s’occupant de placement organisent leur collaboration d’entente avec les offices fédéraux compétents.
+2 L’autorité compétente détermine, en collaboration avec les autres services publics
 
+concernés, si le chômeur est apte au placement. Les conflits portant sur la compétence des autorités dont relève le marché du travail ou des organes de l’assuranceinvalidité sont soumis aux offices fédéraux compétents, qui statuent.22
+3 Les services publics cantonaux s’occupant de placement organisent leur collabora-
+
+tion d’entente avec les offices fédéraux compétents.
 Art. 5723
 
 Communication de données
@@ -1270,11 +1298,14 @@ munication de données nécessite de nombreuses copies ou autres reproductions o
 des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
 procédure administrative25.
-2 Un émolument couvrant les frais est perçu pour les publications au sens de l’art.
-34a, al. 3, LSE.
-3 L'émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
+2 Un
 
-pour d'autres justes motifs.
+émolument couvrant les frais est perçu pour les publications au sens de
+l’art. 34a, al. 3, LSE.
+
+3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
+
+pour d’autres justes motifs.
 Art. 5826
 
 Droit de la personne concernée à être renseignée
@@ -1283,6 +1314,15 @@ Droit de la personne concernée à être renseignée
 1 Les demandeurs d’emploi et les employeurs qui s’annoncent aux autorités dont
 
 relève le marché du travail sont informés:
+
+22
+23
+24
+25
+26
+
+18
+
 a.
 
 du but des systèmes d’information;
@@ -1295,15 +1335,21 @@ c.
 
 de leurs droits.
 
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2903).
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2903).
+RS 172.041.0
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2903).
+
+Service de l'emploi – O
+
+823.111
+
 2 La personne concernée peut exiger des services qui traitent les données qu’ils:
-
-22
-23
-24
-25
-26
-
-18
 
 a.
 
@@ -1314,38 +1360,27 @@ b.
 
 corrigent et complètent les données inexactes ou incomplètes;
 
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2903).
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2903).
-RS 172.041.0
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2903).
-
-Service de l'emploi – O
-
 c.
-
-823.111
 
 détruisent les données dont ils n’ont plus besoin.
 
-3 Si ni l’exactitude ni l’inexactitude d'une donnée ne peut être prouvée, le service qui
+3 Si ni l’exactitude ni l’inexactitude d’une donnée ne peut être prouvée, le service
 
-traite les données doit y ajouter la mention de son caractère litigieux.
-4 Toute correction, adjonction ou destruction de données doit être annoncée aux services auxquels ces données sont normalement communiquées ainsi qu’à d’autres
+qui traite les données doit y ajouter la mention de son caractère litigieux.
+4 Toute correction, adjonction ou destruction de données doit être annoncée aux ser-
+
+vices auxquels ces données sont normalement communiquées ainsi qu’à d’autres
 services si la personne concernée le souhaite.
-
 Art. 59
 
 Observation statistique du marché du travail
 (art. 36, LSE)
 
-1 Les autorités cantonales compétentes collectent les données mentionnées aux arti-
+1 Les
 
-cles 18 et 46 et dressent la statistique prescrite à l’article 53.
+autorités cantonales compétentes collectent les données mentionnées aux
+art. 18 et 46 et dressent la statistique prescrite à l’art. 53.
+
 2 Les offices du travail transmettent au seco les résultats obtenus. Celui-ci veille à ce
 
 que cette opération se fasse selon un mode uniforme et publie les résultats.
@@ -1366,41 +1401,22 @@ Rapports des cantons sur le marché du travail
 
 a.
 
-Tous les mois, sur la situation et l’évolution du marché du travail cantonal;
+tous les mois, sur la situation et l’évolution du marché du travail cantonal;
 
 b.
 
-Chaque année, sur le placement privé et la location de services.
+chaque année, sur le placement privé et la location de services.
 
 2 Le seco édicte des directives concernant la présentation de ces rapports.
 
-Art. 61
-
-Commission fédérale pour les questions intéressant le marché de
-l’emploi
-(art. 37, LSE)
-
-1 Le Département fédéral de l’économie28 nomme les membres de la commission.
-2 La commission se compose de 18 membres, à savoir:
+Art. 6128
 
 27
 28
 
-a.
-
-Cinq représentants des organisations patronales;
-
-b.
-
-Cinq représentants des organisations ouvrières;
-
-c.
-
-Huit représentants de la Confédération, des cantons, des organisations féminines et des milieux scientifiques.
-
-Introduit par le ch. I de l’O du 20 oct. 1999 (RO 1999 2711). Nouvelle teneur selon le ch.
-I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2903).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Introduit par le ch. I de l’O du 20 oct. 1999 (RO 1999 2711). Nouvelle teneur selon le
+ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2903).
+Abrogé par le ch. I de l'O du 9 déc. 2005, avec effet au 15 janv. 2006 (RO 2006 5).
 
 19
 
@@ -1408,7 +1424,10 @@ Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
 Marché du travail et possibilités de travail
 
-Chapitre 4: Dispositions finales
+Chapitre 4
+
+Dispositions finales
+
 Art. 62
 
 Organe de contrôle
@@ -1423,18 +1442,16 @@ Abrogation du droit en vigueur
 Sont abrogés:
 a.
 
-Le règlement d’exécution I du 21 décembre 195129 de la loi fédérale sur le
-service de l’emploi;
+le règlement d’exécution I du 21 décembre 1951 de la loi fédérale sur le service de l’emploi29;
 
 b.
 
-Le règlement d’exécution II du 6 novembre 195930 de la loi fédérale sur le
-service de l’emploi;
+le règlement d’exécution II du 6 novembre 1959 de la loi fédérale sur le service de l’emploi30;
 
 c.
 
-Le règlement d’exécution du 10 juillet 188831 pour la loi fédérale du 22
-mars 1888 concernant les opérations des agences d’émigration.
+le règlement d’exécution du 10 juillet 1888 pour la loi fédérale du 22 mars
+1888 concernant les opérations des agences d’émigration31.
 
 Art. 64
 
