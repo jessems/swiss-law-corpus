@@ -4,8 +4,8 @@ sr: "0.784.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284"
 title: "Convention de l'Union internationale des télécommunications, du 22 décembre 1992 (avec annexe)"
 lang: "fr"
-version: "2004-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20041110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20041110-fr-pdf-a.pdf"
+version: "2006-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20060117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20060117-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ format: "pdf"
 Texte original
 
 Convention
-de l’Union internationale des télécommunications
+de l’Union internationale des télécommunications1
 Conclue à Genève le 22 décembre 1992
-Approuvée par l’Assemblée fédérale le 14 juin 19941
+Approuvée par l’Assemblée fédérale le 14 juin 19942
 Instrument de ratification déposé par la Suisse le 15 septembre 1994
 Entrée en vigueur pour la Suisse le 15 septembre 1994
 
-(Etat le 5 avril 2005)
+(Etat le 3 octobre 2006)
 
 Chapitre I
 Fonctionnement de l’Union
@@ -32,7 +32,7 @@ La Conférence de plénipotentiaires
 1
 
 1. (1) La Conférence de plénipotentiaires se réunit conformément aux dispositions
-pertinentes de l’article 8 de la Constitution de l’Union internationale des télécommunications2 (ci-après désignée «la Constitution»).
+pertinentes de l’article 8 de la Constitution de l’Union internationale des télécommunications3 (ci-après désignée «la Constitution»).
 
 2
 
@@ -68,8 +68,11 @@ leur mandat jusqu’à la date à laquelle un nouveau Conseil est élu. Ils sont
 
 RO 1996 1284; FF 1994 I 1154
 1
-RO 1996 1254
+Modifiée par l'Instrument d'amendement adopté le 18 oct. 2002 et en vigueur pour la
+Suisse depuis le 17 janv. 2006 (RS 0.784.021).
 2
+RO 1996 1254
+3
 RS 0.784.01
 
 1
@@ -383,7 +386,7 @@ Art. 4
 
 Le Conseil
 
-503 1. Le Conseil est composé de quarante-trois Membres de l’Union élus par la Conférence de plénipotentiaires.
+504 1. Le Conseil est composé de quarante-trois Membres de l’Union élus par la Conférence de plénipotentiaires.
 51
 
 2. (1) Le Conseil se réunit une fois par an en session ordinaire au siège de l’Union.
@@ -397,7 +400,7 @@ session additionnelle.
 
 (3) Dans l’intervalle des sessions ordinaires, il peut être convoqué, en principe
 au siège de l’Union, par son président, à la demande de la majorité de ses
-3
+4
 
 Amendé à Kyoto le 14 oct. 1994; entré en vigueur pour la Suisse le 14 mars 1996.
 Le texte de ces amendements n’est pas publié dans le RO.
@@ -588,7 +591,7 @@ la Constitution, la présente Convention, les Règlements administratifs et
 leurs annexes, pour la solution desquels il n’est plus possible d’attendre la
 prochaine conférence compétente;
 
-804
+805
 
 (14) est chargé d’assurer la coordination avec toutes les organisations internationales visées aux articles 49 et 50 de la Constitution. A cet effet, il conclut au
 nom de l’Union des accords provisoires avec les organisations internationales visées à l’article 50 de la Constitution et avec les Nations Unies en application de l’Accord entre l’Organisation des Nations Unies et l’Union internationale des télécommunications; ces accords provisoires doivent être
@@ -616,7 +619,7 @@ Secrétariat général
 
 a)
 
-4
+5
 
 8
 
@@ -896,7 +899,7 @@ l’adoption des questions que l’assemblée des radiocommunications doit
 étudier, ainsi que celles que cette assemblée devra examiner concernant
 les futures conférences des radiocommunications.
 
-1185
+1186
 
 (2) Le cadre général de cet ordre du jour devrait être fixé quatre ans à l’avance,
 et l’ordre du jour définitif est fixé par le Conseil de préférence deux ans
@@ -956,7 +959,7 @@ aux questions qu’elle a adoptées conformément à ses propres procédures ou 
 
 Art. 8
 
-5
+6
 
 12
 
@@ -1437,8 +1440,7 @@ en vue d’arrêter d’un commun accord les modifications à apporter à la ré
 des questions étudiées par les deux Secteurs. Ces Secteurs travaillent en étroite
 collaboration et adoptent des procédures qui permettent d’effectuer cette révision et
 de conclure ces accords en temps voulu et de manière efficace. Si un accord n’a pu
-être obtenu, cette question peut être soumise pour décision à la Conférence de
-plénipotentiaires par l’intermédiaire du Conseil.
+être obtenu, cette question peut être soumise pour décision à la Conférence de plénipotentiaires par l’intermédiaire du Conseil.
 
 196
 
@@ -1518,20 +1520,19 @@ rend compte, dans un rapport présenté à la conférence mondiale de normalisat
 conférence et soumet au Conseil ainsi qu’aux Membres de l’Union un rapport sur l’activité de ce Secteur pendant la période de deux ans suivant la
 dernière conférence, sauf si une deuxième conférence est convoquée;
 
-205
-
-f)
-
-établit un budget estimatif fondé sur les coûts correspondant aux besoins du
-Secteur de la normalisation des télécommunications et le transmet au Secré-
-
 20
 
 Union internationale des télécommunications
 
+205
+
+f)
+
 0.784.02
 
-taire général, afin qu’il soit examiné par le Comité de coordination et incorporé dans le budget de l’Union.
+établit un budget estimatif fondé sur les coûts correspondant aux besoins du
+Secteur de la normalisation des télécommunications et le transmet au Secrétaire général, afin qu’il soit examiné par le Comité de coordination et incorporé dans le budget de l’Union.
+
 206
 
 3. Le directeur choisit le personnel technique et administratif du Bureau de la normalisation des télécommunications dans le cadre du budget approuvé par le Conseil.
@@ -1585,14 +1586,14 @@ financement et leur mise en œuvre;
 d)
 
 les conférences mondiales et régionales de développement des télécommunications, dans leur domaine de compétence respectif, examinent les rapports qui leur sont soumis et évaluent les activités du Secteur; elles peuvent
-aussi examiner les questions de développement des télécommunications relatives aux activités des autres Secteurs de l’Union.
 21
 
 0.784.02
 
-213
-
 Télécommunications
+
+aussi examiner les questions de développement des télécommunications relatives aux activités des autres Secteurs de l’Union.
+213
 
 2. Le projet d’ordre du jour des conférences de développement des télécommunications est établi par le directeur du Bureau de développement des télécommunications; il est soumis par le Secrétaire général à l’approbation du Conseil avec
 l’assentiment d’une majorité des Membres de l’Union dans le cas d’une conférence
@@ -1652,22 +1653,21 @@ traite les informations communiquées par les administrations en application
 des résolutions et des décisions pertinentes de la Conférence de plénipotentiaires et des conférences de développement des télécommunications et les
 prépare, le cas échéant, aux fins de publication sous une forme appropriée;
 
-220
-
-c)
-
-échange avec les membres des données sous une forme accessible en lecture
-automatique et sous d’autres formes, établit et, au besoin, tient à jour les do-
-
 22
 
 Union internationale des télécommunications
 
 0.784.02
 
-cuments et les bases de données du Secteur du développement des télécommunications et prend les mesures voulues avec le Secrétaire général, le cas
+220
+
+c)
+
+échange avec les membres des données sous une forme accessible en lecture
+automatique et sous d’autres formes, établit et, au besoin, tient à jour les documents et les bases de données du Secteur du développement des télécommunications et prend les mesures voulues avec le Secrétaire général, le cas
 échéant, pour qu’ils soient publiés dans les langues de travail de l’Union,
 conformément au numéro 172 de la Constitution;
+
 221
 
 d)
@@ -1719,12 +1719,13 @@ ses membres sont nommés par le directeur après consultation du Secrétaire gé
 Le Comité est composé de personnalités correspondant à une répartition large et
 équitable d’intérêts et de compétences en matière de développement des télécommunications; il élit son président parmi ses membres. Le Comité conseille le directeur, qui participe à ses réunions, sur les priorités et les stratégies à mettre en œuvre
 dans le cadre des activités de développement des télécommunications de l’Union. Il
-recommande notamment des mesures visant à encourager la coopération et la coordination avec d’autres organisations qui s’occupent du développement des télécommunications.
 23
 
 0.784.02
 
 Télécommunications
+
+recommande notamment des mesures visant à encourager la coopération et la coordination avec d’autres organisations qui s’occupent du développement des télécommunications.
 
 Section 8
 Dispositions communes aux trois Secteurs
@@ -1791,23 +1792,23 @@ au Secrétaire général, et l’organisation intéressée est inscrite sur les 
 7. Le Secrétaire général établit et tient à jour, pour chaque Secteur, des listes de
 toutes les entités et organisations visées aux numéros 229 à 231 ainsi qu’aux numéros 260 à 262 de la présente Convention qui sont admises à participer aux travaux
 des Secteurs. Il publie chacune de ces listes à des intervalles appropriés, et les porte
-à la connaissance de tous les Membres et du directeur du Bureau intéressé. Ce directeur fait connaître aux entités et organisations concernées la suite qui a été donnée à
-leur demande.
-
-238
-
-8. Les entités et organisations figurant sur les listes visées au numéro 237 ci-dessus
-sont également dénommées «membres» des Secteurs de l’Union; les conditions de
-leur participation aux travaux des Secteurs sont énoncées dans le présent article,
-24
+à la connaissance de tous les Membres et du directeur du Bureau intéressé. Ce direc24
 
 Union internationale des télécommunications
 
 0.784.02
 
+teur fait connaître aux entités et organisations concernées la suite qui a été donnée à
+leur demande.
+238
+
+8. Les entités et organisations figurant sur les listes visées au numéro 237 ci-dessus
+sont également dénommées «membres» des Secteurs de l’Union; les conditions de
+leur participation aux travaux des Secteurs sont énoncées dans le présent article,
 dans l’article 33 et dans d’autres dispositions pertinentes de la présente Convention.
 Les dispositions de l’article 3 de la Constitution ne leur sont pas applicables.
-2396 9. Une exploitation reconnue peut agir au nom du Membre qui l’a reconnue si celui-ci fait savoir au directeur du Bureau intéressé qu’il l’a autorisée à cet effet.
+
+2397 9. Une exploitation reconnue peut agir au nom du Membre qui l’a reconnue si celui-ci fait savoir au directeur du Bureau intéressé qu’il l’a autorisée à cet effet.
 240
 
 10. Toute entité ou organisation admise à participer aux travaux d’un Secteur a le
@@ -1820,9 +1821,6 @@ année à partir du jour de réception de la notification par le Secrétaire gé
 
 11. Le Secrétaire général supprime de la liste des entités et organisations le nom de
 celles qui ne sont plus autorisées à participer aux travaux d’un Secteur, en se conformant aux critères et aux procédures définis par le Conseil.
-Art. 20
-
-Conduite des travaux des commissions d’études
 
 242
 
@@ -1846,19 +1844,11 @@ nouveau président et, si nécessaire, un nouveau vice-président parmi ses memb
 Elle élit de même un nouveau vice-président au cas où l’un de ses vice-présidents
 serait empêché d’exercer ses fonctions au cours de la période concernée.
 
-245
+Art. 20
 
-4. Les travaux confiés aux commissions d’études sont, dans la mesure du possible,
-traités par correspondance, à l’aide de moyens de communication modernes.
+7
 
-246
-
-5. Après avoir consulté le Secrétaire général et après coordination comme prescrit
-dans la Constitution et la Convention, le directeur du Bureau de chaque Secteur,
-compte tenu des décisions de la conférence ou de l’assemblée compétente, établit le
-plan général des réunions des commissions d’études.
-
-6
+Conduite des travaux des commissions d’études
 
 Amendé à Kyoto le 14 oct. 1994; entré en vigueur pour la Suisse le 14 mars 1996.
 Le texte de ces amendements n’est pas publié dans le RO.
@@ -1870,6 +1860,18 @@ Rue de l’Avenir 44, case postale, 2501 Bienne.
 0.784.02
 
 Télécommunications
+
+245
+
+4. Les travaux confiés aux commissions d’études sont, dans la mesure du possible,
+traités par correspondance, à l’aide de moyens de communication modernes.
+
+246
+
+5. Après avoir consulté le Secrétaire général et après coordination comme prescrit
+dans la Constitution et la Convention, le directeur du Bureau de chaque Secteur,
+compte tenu des décisions de la conférence ou de l’assemblée compétente, établit le
+plan général des réunions des commissions d’études.
 
 247
 
@@ -1924,19 +1926,18 @@ d’effectuer des études et de préparer des projets de recommandations sur des
 2. Aux conférences ou réunions d’un Secteur peuvent assister, à titre consultatif, le
 Secrétaire général, le Vice-Secrétaire général, les directeurs des Bureaux des autres
 Secteurs, ou leurs représentants, ainsi que les membres du Comité du Règlement des
-radiocommunications. En cas de besoin, ces conférences ou réunions peuvent inviter, à titre consultatif, des représentants du Secrétariat général ou de tout autre Secteur qui n’a pas jugé nécessaire de se faire représenter.
-
-254
-
-3. Lorsqu’un Secteur est invité à participer à une réunion d’une organisation internationale, son directeur est autorisé, en tenant compte des dispositions du numéro 107
-de la présente Convention, à prendre des dispositions pour assurer sa représentation
-à titre consultatif.
-
 26
 
 Union internationale des télécommunications
 
 0.784.02
+
+radiocommunications. En cas de besoin, ces conférences ou réunions peuvent inviter, à titre consultatif, des représentants du Secrétariat général ou de tout autre Secteur qui n’a pas jugé nécessaire de se faire représenter.
+254
+
+3. Lorsqu’un Secteur est invité à participer à une réunion d’une organisation internationale, son directeur est autorisé, en tenant compte des dispositions du numéro 107
+de la présente Convention, à prendre des dispositions pour assurer sa représentation
+à titre consultatif.
 
 Chapitre II
 Dispositions générales concernant les conférences
@@ -1960,7 +1961,7 @@ envoie une invitation au gouvernement de chaque Membre de l’Union.
 (2) Ces invitations peuvent être adressées soit directement, soit par l’entremise
 du Secrétaire général, soit par l’intermédiaire d’un autre gouvernement.
 
-2587 3. Le Secrétaire général invite les organisations suivantes à envoyer des observateurs:
+2588 3. Le Secrétaire général invite les organisations suivantes à envoyer des observateurs:
 259
 
 a)
@@ -1980,7 +1981,7 @@ c)
 
 les organisations intergouvernementales exploitant des systèmes à satellites;
 
-2628
+2629
 
 d)
 
@@ -1997,19 +1998,9 @@ possible, donner toutes indications sur la composition de la délégation.
 (2) Ces réponses peuvent être adressées au gouvernement invitant soit directement, soit par l’entremise du Secrétaire général, soit par l’intermédiaire d’un
 autre gouvernement.
 
-265
-
-(3) Les réponses des organisations et des institutions visées aux numéros 259 à
-262 ci-dessus doivent parvenir au Secrétaire général un mois avant la date
-d’ouverture de la Conférence.
-
-266
-
-5. Le Secrétariat général et les trois Bureaux de l’Union sont représentés à la Conférence à titre consultatif.
-
-7
-
 8
+
+9
 
 Amendé à Kyoto le 14 oct. 1994; entré en vigueur pour la Suisse le 14 mars 1996.
 Le texte de ces amendements n’est pas publié dans le RO.
@@ -2024,9 +2015,19 @@ Rue de l’Avenir 44, case postale, 2501 Bienne.
 
 0.784.02
 
-267
-
 Télécommunications
+
+265
+
+(3) Les réponses des organisations et des institutions visées aux numéros 259 à
+262 ci-dessus doivent parvenir au Secrétaire général un mois avant la date
+d’ouverture de la Conférence.
+
+266
+
+5. Le Secrétariat général et les trois Bureaux de l’Union sont représentés à la Conférence à titre consultatif.
+
+267
 
 6. Sont admis aux Conférences de plénipotentiaires:
 
@@ -2036,7 +2037,7 @@ a)
 
 les délégations;
 
-2699
+26910
 
 b)
 
@@ -2052,7 +2053,7 @@ lorsqu’il y a un gouvernement invitant
 1. Le lieu précis et les dates exactes de la conférence sont fixés conformément aux
 dispositions de l’article 3 de la présente Convention, après consultation du gouvernement invitant.
 
-27110 2. (1) Les dispositions des numéros 256 à 265 de la présente Convention sont
+27111 2. (1) Les dispositions des numéros 256 à 265 de la présente Convention sont
 applicables aux conférences des radiocommunications.
 272
 
@@ -2094,16 +2095,9 @@ b)
 les observateurs des organisations et des institutions visées aux numéros 259
 à 262 de la présente Convention;
 
-279
-
-c)
-
-les observateurs des organisations internationales admises conformément
-aux dispositions des numéros 273 à 275 ci-dessus;
-
-9
-
 10
+
+11
 
 28
 
@@ -2119,6 +2113,13 @@ Rue de l’Avenir 44, case postale, 2501 Bienne.
 Union internationale des télécommunications
 
 0.784.02
+
+279
+
+c)
+
+les observateurs des organisations internationales admises conformément
+aux dispositions des numéros 273 à 275 ci-dessus;
 
 280
 
@@ -2219,7 +2220,6 @@ donner toutes indications sur la composition de la délégation ou de la représ
 
 5. Le Secrétariat général et les fonctionnaires élus de l’Union sont représentés à
 l’assemblée ou à la conférence à titre consultatif
-
 29
 
 0.784.02
@@ -2851,7 +2851,7 @@ l’objet d’une communication verbale ou s’il doit être remis aux fins de
 publication et de distribution dans les conditions prévues au numéro 374
 ci-dessus.
 
-37911
+37912
 
 (2) En général, le texte de toute proposition importante qui doit faire l’objet
 d’un vote doit être distribué dans les langues de travail de la conférence suffisamment tôt pour permettre son étude avant la discussion.
@@ -2873,7 +2873,7 @@ une proposition ou un amendement
 1. Aucune proposition ou aucun amendement ne peut être mis en discussion si, au
 moment de son examen, il n’est pas appuyé par au moins une autre délégation.
 
-11
+12
 
 38
 
@@ -3570,7 +3570,7 @@ Télécommunications
 
 476
 
-512. Les organisations visées aux numéros 259 à 262 de la présente Convention et
+513. Les organisations visées aux numéros 259 à 262 de la présente Convention et
 d’autres organisations internationales qui participent à une Conférence de plénipotentiaires, à un Secteur de l’Union ou à une conférence mondiale des télécommunications internationales contribuent aux dépenses de cette conférence ou de ce
 Secteur conformément aux numéros 479 à 481 ci-dessous, selon le cas, sauf quand
 elles ont été exonérées par le Conseil, sous réserve de réciprocité.
@@ -3626,7 +3626,7 @@ mis fin à cette participation (voir le numéro 240 de la présente Convention),
 contribution doit être acquittée jusqu’au dernier jour du mois où la dénonciation
 prend effet ou du mois où il est mis fin à la participation.
 
-12
+13
 
 48
 
@@ -3866,7 +3866,7 @@ provoqué le différend.
 511
 
 5. Dans le délai de trois mois à compter de la date de réception de la notification de
-la demande d’arbitrage, chacune des deux parties en cause désigne un arbitre.13
+la demande d’arbitrage, chacune des deux parties en cause désigne un arbitre.14
 
 512
 
@@ -3917,7 +3917,7 @@ Art. 42
 Dispositions pour amender la présente Convention
 
 1. Tout Membre de l’Union peut proposer tout amendement à la présente Convention. Une telle proposition doit, pour pouvoir être transmise à tous les Membres de
-13
+14
 
 52
 
@@ -3985,9 +3985,9 @@ Constitution s’applique à la Convention amendée.
 
 528
 
-10. Après l’entrée en vigueur d’un tel instrument d’amendement, le Secrétaire général l’enregistre auprès du Secrétariat de l’Organisation des Nations Unies, conformément aux dispositions de l’article 102 de la Charte des Nations Unies14. Le numéro 241 de la Constitution s’applique également à tout instrument d’amendement.
+10. Après l’entrée en vigueur d’un tel instrument d’amendement, le Secrétaire général l’enregistre auprès du Secrétariat de l’Organisation des Nations Unies, conformément aux dispositions de l’article 102 de la Charte des Nations Unies15. Le numéro 241 de la Constitution s’applique également à tout instrument d’amendement.
 
-14
+15
 
 RS 0.120
 
@@ -4021,7 +4021,7 @@ c)
 une organisation internationale,
 
 pour participer aux tâches de l’Union relevant de son domaine de compétence professionnelle.
-100215 Observateur: Personne envoyée par:
+100216 Observateur: Personne envoyée par:
 –
 
 l’Organisation des Nations Unies, une institution spécialisée des Nations
@@ -4050,7 +4050,7 @@ Organisme scientifique ou industriel: Tout organisme, autre qu’une institution
 agence gouvernementale, qui s’occupe de l’étude de problèmes de télécommunication et de la conception ou de la fabrication d’équipements destinés à des services de
 télécommunications.
 
-15
+16
 
 54
 
