@@ -4,8 +4,8 @@ sr: "0.784.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284"
 title: "Convenzione dell'Unione internazionale delle telecomunicazioni, del 22 dicembre 1992 (con All.)"
 lang: "it"
-version: "2004-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20041110/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20041110-it-pdf-a.pdf"
+version: "2006-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20060117/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20060117-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ format: "pdf"
 Traduzione1
 
 Convenzione
-dell’Unione internazionale delle telecomunicazioni
+dell’Unione internazionale delle telecomunicazioni2
 Conclusa a Ginevra il 22 dicembre 1992
-Approvata dall’Assemblea federale il 14 giugno 19942
+Approvata dall’Assemblea federale il 14 giugno 19943
 Ratificata dalla Svizzera con strumento depositato il 15 settembre 1994
 Entrata in vigore per la Svizzera il 15 settembre 1994
 
-(Stato 5 aprile 2005)
+(Stato 3 ottobre 2006)
 
 Capitolo I
 Funzionamento dell’Unione
@@ -32,7 +32,7 @@ Conferenza di plenipotenziari
 1
 
 1. (1) La Conferenza di plenipotenziari si riunisce in conformità con le disposizioni pertinenti dell’articolo 8 della Costituzione dell’Unione internazionale
-delle telecomunicazioni3 (in appresso designata «la Costituzione»).
+delle telecomunicazioni4 (in appresso designata «la Costituzione»).
 
 2
 
@@ -69,8 +69,11 @@ RU 1996 1284; FF 1994 I 982
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-RU 1996 1254
+Emendata dallo Strumento di emendamento adottato a Marrakech il 18 ott. 2002 ed in
+vigore per la Svizzera dal 17 gen. 2006 (RS 0.784.021).
 3
+RU 1996 1254
+4
 RS 0.784.01
 
 1
@@ -362,7 +365,7 @@ Art. 4
 
 Il Consiglio
 
-504 1. Il Consiglio è composto da quarantatre Membri dell’Unione eletti dalla Conferenza di plenipotenziari.
+505 1. Il Consiglio è composto da quarantatre Membri dell’Unione eletti dalla Conferenza di plenipotenziari.
 51
 
 2. (1) Il Consiglio si riunisce una volta l’anno in sessione ordinaria presso la sede
@@ -373,7 +376,7 @@ dell’Unione.
 (2) Durante tale sessione può decidere di svolgere eccezionalmente una sessione
 addizionale.
 
-4
+5
 
 Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996. Il
 testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
@@ -545,7 +548,7 @@ Regolamenti amministrativi, adotta ogni altro provvedimento ritenuto necessario 
 Membri dell’Unione, per risolvere a titolo provvisorio i casi non previsti
 nella Costituzione, nella presente Convenzione, nei Regolamenti amministrativi e loro annessi, per risolvere i quali non è possibile attendere la successiva conferenza competente;
 
-805
+806
 
 (14) è incaricato di assicurare il coordinamento con tutte le organizzazioni internazionali di cui agli articoli 49 e 50 della Costituzione. A tal fine esso conclude, a nome dell’Unione, accordi provvisori con le organizzazioni internazionali di cui all’articolo 50 della Costituzione e con le Nazioni Unite in
 attuazione dell’Accordo tra l’Organizzazione delle Nazioni Unite e l’Unione
@@ -562,7 +565,7 @@ sottoposti alla successiva Conferenza di plenipotenziari secondo la disposizione
 dell’Unione a far data dall’ultima Conferenza di plenipotenziari nonché le
 raccomandazioni che ritiene appropriate.
 
-5
+6
 
 8
 
@@ -629,8 +632,8 @@ Segretario generale la decisione definitiva di nomina o di licenziamento;
 
 f)
 
-sottopone alla conoscenza del Consiglio ogni decisione adottata dall’Organizzazione delle Nazioni Unite e dalle istituzioni specializzate relativa
-alle condizioni di servizio, di indennità e di pensioni del regime comune;
+sottopone alla conoscenza del Consiglio ogni decisione adottata
+dall’Organizzazione delle Nazioni Unite e dalle istituzioni specializzate relativa alle condizioni di servizio, di indennità e di pensioni del regime comune;
 
 90
 
@@ -842,7 +845,7 @@ future conferenze di radiocomunicazioni.
 116
 117
 
-1186
+1187
 
 (2) Il quadro generale dell’ordine del giorno deve essere stabilito con un anticipo di quattro anni, e l’ordine del giorno definitivo è stabilito dal Consiglio di
 preferenza due anni prima della conferenza, con l’accordo della maggioranza
@@ -878,7 +881,7 @@ del numero 47 della presente Convenzione.
 
 (1) esamina ed approva il rapporto del direttore dell’Ufficio sulle attività del
 Settore a decorrere dall’ultima conferenza;
-6
+7
 
 12
 
@@ -1051,8 +1054,7 @@ Commissioni di studio delle radiocomunicazioni
 2. (1) Le commissioni di studio delle radiocomunicazioni studiano i problemi che
 sono loro presentati secondo le disposizioni dell’articolo 7 della presente
 Convenzione ed elaborano progetti di raccomandazioni. Tali progetti di
-raccomandazioni sono sottoposti per approvazione o all’assemblea delle
-radiocomunicazioni o, nell’intervallo tra due assemblee, per corrispondenza
+raccomandazioni sono sottoposti per approvazione o all’assemblea delle radiocomunicazioni o, nell’intervallo tra due assemblee, per corrispondenza
 alle amministrazioni, in conformità con le procedure adottate
 dall’assemblea. Le raccomandazioni approvate secondo l’una o l’altra di
 queste modalità hanno lo stesso statuto.
@@ -1193,7 +1195,7 @@ c) tratta le informazioni comunicate dalle amministrazioni in conformità
 con le disposizioni pertinenti del Regolamento delle radiocomunicazioni e degli accordi regionali, e le prepara, se del caso, per la pubblicazione sotto forma appropriata;
 d) applica le regole procedurali approvate dal Comitato, elabora e pubblica
 conclusioni in base a tali regole e fornisce al Comitato il riesame di
-ogni conclusione richiesto da un’amministrazione e che non puo essere
+ogni conclusione richiesto da un’amministrazione e che non può essere
 attuato per via di tali regole di procedura;
 e) procede metodicamente, in conformità con le disposizioni pertinenti del
 Regolamento delle radiocomunicazioni, all’iscrizione ed alla registrazione delle assegnazioni di frequenza e se del caso delle caratteristiche
@@ -1427,7 +1429,8 @@ b)
 partecipa di diritto, ma a titolo consultivo, alle deliberazioni delle Conferenze mondiali per la normalizzazione delle telecomunicazioni e delle commissioni di studio per la normalizzazione delle telecomunicazioni. Il direttore
 adotta tutti i provvedimenti necessari per la preparazione delle conferenze e
 delle riunioni del Settore di normalizzazione delle telecomunicazioni consultando il Segretariato generale in conformità con le disposizioni del numero
-94 della presente Convenzione e, se necessario, con gli altri Settori dell’Unione, tenendo debitamente conto delle direttive del Consiglio relative
+94 della presente Convenzione e, se necessario, con gli altri Settori
+dell’Unione, tenendo debitamente conto delle direttive del Consiglio relative
 all’esecuzione di tale preparazione;
 
 20
@@ -1459,8 +1462,8 @@ conformità con il numero 172 della Costituzione;
 e)
 
 rende conto, in un rapporto presentato alla conferenza mondiale per la normalizzazione delle telecomunicazioni, sull’attività del Settore a decorrere
-dall’ultima conferenza e sottopone al Consiglio, nonché ai Membri dell’Unione, un rapporto sull’attività di questo settore durante il biennio susseguente all’ultima conferenza, a meno che non venga convocata una seconda
-conferenza;
+dall’ultima conferenza e sottopone al Consiglio, nonché ai Membri
+dell’Unione, un rapporto sull’attività di questo settore durante il biennio susseguente all’ultima conferenza, a meno che non venga convocata una seconda conferenza;
 
 205
 
@@ -1760,7 +1763,7 @@ della loro partecipazione ai lavori dei Settori sono enunciate nel presente arti
 all’articolo 33 ed in altre disposizioni pertinenti della presente Convenzione. Le
 disposizioni dell’articolo 3 della Costituzione non sono loro applicabili.
 
-2397 9. Una gestione riconosciuta può agire a nome del Membro che l’ha riconosciuta, a
+2398 9. Una gestione riconosciuta può agire a nome del Membro che l’ha riconosciuta, a
 condizione che quest’ultimo informi il direttore dell’Ufficio interessato che ha
 debitamente autorizzato detta gestione.
 240
@@ -1783,7 +1786,7 @@ telecomunicazioni nominano un presidente per ciascuna commissione di studio ed i
 
 Art. 20
 
-7
+8
 
 Svolgimento dei lavori delle commissioni di studio
 
@@ -1920,8 +1923,8 @@ invia un invito al governo di ciascun Membro dell’Unione.
 
 (2) Questi inviti possono essere indirizzati sia direttamente sia tramite un Segretario generale, sia attraverso un altro governo.
 
-2588 3. Il Segretario generale invita le seguenti organizzazioni ad inviare degli osservatori:
-8
+2589 3. Il Segretario generale invita le seguenti organizzazioni ad inviare degli osservatori:
+9
 
 Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
 Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
@@ -1952,7 +1955,7 @@ c)
 
 le organizzazioni intergovernative che utilizzano sistemi a satelliti;
 
-2629
+26210
 
 d)
 
@@ -1987,7 +1990,7 @@ a)
 
 le delegazioni;
 
-26910
+26911
 
 b)
 
@@ -2005,18 +2008,18 @@ l. Il luogo preciso e le date esatte della conferenza sono fissati in conformit�
 disposizioni dell’articolo 3 della presente Convenzione, previa consultazione del
 governo invitante.
 
-27111 2. (1) Le disposizioni dei numeri 256 a 265 della presente Convenzione sono
+27112 2. (1) Le disposizioni dei numeri 256 a 265 della presente Convenzione sono
 applicabili alle conferenze delle radiocomunicazioni.
 272
 
 (2) I Membri dell’Unione devono informare le gestioni riconosciute dell’invito a
 partecipare ad una conferenza di radiocomunicazioni che è stato loro indirizzato.
 
-9
-
 10
 
 11
+
+12
 
 28
 
@@ -2176,7 +2179,7 @@ alle istituzioni specializzate delle Nazioni Unite ed all’Agenzia internaziona
 293
 
 4. Le risposte debbono pervenire al Segretario generale almeno un mese prima
-del-l’apertura dell’assemblea o della conferenza; esse debbono, per quanto possibile,
+dell’apertura dell’assemblea o della conferenza; esse debbono, per quanto possibile,
 fornire indicazioni sulla composizione della delegazione o della rappresentanza.
 
 294
@@ -2250,8 +2253,7 @@ della proposta, vale a dire accetta sia il luogo sia le date proposte, il Segret
 
 (4) Se la proposta accettata mira a riunire la conferenza in un luogo diverso
 dalla sede dell’Unione, il Segretario generale, in accordo con il governo
-invitante, adotta le disposizioni necessarie per la convocazione della
-conferenza.
+invitante, adotta le disposizioni necessarie per la convocazione della conferenza.
 
 304
 
@@ -2356,8 +2358,7 @@ alle conferenze
 
 316
 
-2. Immediatamente dopo l’invio degli inviti, il Segretario generale chiede ai Membri di fargli pervenire, almeno quattro mesi prima della data di apertura della
-conferenza, le loro proposte per i lavori della conferenza.
+2. Immediatamente dopo l’invio degli inviti, il Segretario generale chiede ai Membri di fargli pervenire, almeno quattro mesi prima della data di apertura della conferenza, le loro proposte per i lavori della conferenza.
 
 32
 
@@ -2387,7 +2388,7 @@ riceve.
 
 6. Il Segretario generale riunisce e coordina le proposte dei Membri e le fa pervenire ai Membri mano a mano che le riceve ed in ogni caso almeno due mesi prima
 della data di apertura della conferenza. I funzionari eletti ed i funzionari
-del-l’Unione, nonché gli osservatori e rappresentanti che possono assistere a conferenze, in conformità con le disposizioni pertinenti della presente Convenzione, non
+dell’Unione, nonché gli osservatori e rappresentanti che possono assistere a conferenze, in conformità con le disposizioni pertinenti della presente Convenzione, non
 sono abilitati a presentare proposte.
 
 321
@@ -2825,7 +2826,7 @@ oggetto di una comunicazione verbale o se deve essere depositato a fini di
 pubblicazione e di distribuzione alle condizioni previste al numero 374
 precedente.
 
-37912
+37913
 
 (2) In generale, il testo di ogni proposta importante che deve essere oggetto di
 una votazione deve essere tempestivamente distribuito nelle lingue di lavoro
@@ -2875,7 +2876,7 @@ alla conferenza ed aventi diritto di voto.
 ottenuto il consenso del presidente. In linea di massima, esse debbono innanzitutto
 indicare a che titolo esse parlano.
 
-12
+13
 
 Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
 Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
@@ -2955,7 +2956,7 @@ ogni altra mozione o ogni altro punto d’ordine che potrebbe essere presentato 
 
 Durante la discussione di ogni argomento, una delegazione può proporre di sospendere o di togliere la seduta, indicando i motivi della sua proposta. Se tale proposta è
 appoggiata, la parola viene data a due oratori che si esprimono contro la mozione ed
-unicamente su questo argomento, dopodiché la mozione è messa ai voti.
+unicamente su questo argomento, dopodichè la mozione è messa ai voti.
 12.6 Mozione di rinvio del dibattito
 
 398
@@ -2963,14 +2964,14 @@ unicamente su questo argomento, dopodiché la mozione è messa ai voti.
 Durante la discussione di ogni argomento, una delegazione può proporre il rinvio del
 dibattito per un periodo determinato. Nel caso in cui la mozione è oggetto di una
 discussione, vi possono prendere parte solo tre oratori oltre all’autore della mozione,
-uno a favore della mozione e due contro, dopodiché la mozione è messa ai voti.
+uno a favore della mozione e due contro, dopodichè la mozione è messa ai voti.
 12.7 Mozione di chiusura del dibattito
 
 399
 
 In qualunque momento, una delegazione può proporre che il dibattito sull’argomento
 dibattuto sia chiuso. In tal caso, la parola sarà concessa solo a due oratori sfavorevoli
-alla chiusura, dopodiché tale mozione sarà messa ai voti. Se la mozione è adottata, il
+alla chiusura, dopodichè tale mozione sarà messa ai voti. Se la mozione è adottata, il
 presidente chiede immediatamente che si voti sull’argomento che è oggetto del
 dibattito.
 40
@@ -3446,37 +3447,37 @@ riconosciute interessate.
 Capitolo IV
 Altre disposizioni
 Art. 33
-468
 
 Finanze
 
+468
+
 1. (1) La scala secondo la quale ciascun Membro sceglie la sua classe di contribuzione, in conformità con le disposizioni pertinenti dell’articolo 28 della Costituzione, è la seguente:
+– classe di 4 unità,
 – classe di 40 unità,
+– classe di 3 unità,
 – classe di 35 unità,
+– classe di 2 unità,
 – classe di 30 unità,
+– classe di 1½ unità,
 – classe di 28 unità,
+– classe di 1 unità,
 – classe di 25 unità,
+– classe di ½ unità,
 – classe di 23 unità,
+– classe di ¼ unità,
 – classe di 20 unità,
+– classe di 1/8 unità*,
 – classe di 18 unità,
 – classe di 15 unità,
-– classe di 13 unità,
-– classe di 10 unità,
-– classe di 8 unità,
-– classe di 5 unità,
-
-– classe di 4 unità,
-– classe di 3 unità,
-– classe di 2 unità,
-– classe di 1½ unità,
-– classe di 1 unità,
-– classe di ½ unità,
-– classe di ¼ unità,
-– classe di 1/8 unità*,
 – classe di 1/16 unità*.
+– classe di 13 unità,
 * Per i Paesi meno avanzati come recensiti
+– classe di 10 unità,
 dall’Organizzazione delle Nazioni Unite e da
+– classe di 8 unità,
 altri Membri determinati dal Consiglio.
+– classe di 5 unità,
 
 469
 
@@ -3523,7 +3524,7 @@ numeri 259 a 262 ed agli enti ammessi a partecipare alle attività dell’Unione
 
 476
 
-5.13 Le organizzazioni di cui ai numeri 259 a 262 della presente Convenzione e di
+5.14 Le organizzazioni di cui ai numeri 259 a 262 della presente Convenzione e di
 altre organizzazioni internazionali che partecipano ad una Conferenza di plenipotenziari, ad un Settore dell’Unione o ad una conferenza mondiale delle telecomunicazioni internazionali contribuiscono alle spese di questa conferenza o di questo Settore secondo i numeri 479 a 481 di cui sopra, a seconda dei casi, salvo se sono stati
 esonerati dal Consiglio con riserva di reciprocità.
 
@@ -3557,7 +3558,7 @@ stabilito ad 1/5 dell’unità contributiva dei Membri dell’Unione. Tali contr
 considerati come proventi dell’Unione e maturano interessi in conformità con le
 disposizioni del numero 474 di cui sopra.
 
-13
+14
 
 48
 
@@ -3715,16 +3716,14 @@ debiti e crediti.
 
 3. I conti inerenti ai debiti e crediti di cui al numero 498 di cui sopra sono elaborati
 in base alle disposizioni dei Regolamenti amministrativi, a meno che intese particolari non siano state stipulate tra le parti interessate.
+Art. 38
 
 500
 
-In mancanza di intese particolari concluse tra i Membri, l’unità monetaria utilizzata
-per la composizione delle tasse di ripartizione per i servizi internazionali di telecomunicazione e per l’elaborazione dei conti internazionali è:
-
-Art. 38
-
 Unità monetaria
 
+In mancanza di intese particolari concluse tra i Membri, l’unità monetaria utilizzata
+per la composizione delle tasse di ripartizione per i servizi internazionali di telecomunicazione e per l’elaborazione dei conti internazionali è:
 –
 
 sia l’unità monetaria del Fondo monetario internazionale,
@@ -3757,9 +3756,6 @@ solo fine di impedire l’intercomunicazione.
 3. Nonostante le disposizioni del numero 501 di cui sopra, una stazione può essere
 abilitata ad un servizio internazionale ristretto di telecomunicazione, determinato
 dalle finalità di detto servizio o da altre circostanze indipendenti dal sistema utilizzato.
-Art. 40
-
-Linguaggio segreto
 
 504
 
@@ -3776,6 +3772,10 @@ generale, che non ammettono questo linguaggio per tale categoria di corrisponden
 
 3. I Membri che non autorizzano i telegrammi privati in linguaggio segreto provenienti dal loro territorio o a destinazione di esso devono accettarli in transito, salvo
 nel caso di sospensione di servizio di cui all’articolo 35 della Costituzione.
+
+Art. 40
+
+Linguaggio segreto
 
 51
 
@@ -3815,7 +3815,7 @@ sono parti all’accordo la cui attuazione ha dato luogo alla controversia.
 511
 
 5. Entro un termine di tre mesi a decorrere dalla data di ricevimento della notifica,
-ciascuna delle due parti in causa nomina un arbitro14.
+ciascuna delle due parti in causa nomina un arbitro15.
 
 512
 
@@ -3849,11 +3849,7 @@ regole di procedura da applicare per tale arbitrato.
 Se l’arbitrato è affidato a più arbitri, la decisione intervenuta a maggioranza di voti
 degli arbitri è definitiva e vincola le parti.
 
-517
-
-11. Ciascuna parte prende a carico le spese che ha sostenuto in occasione
-del-l’istruttoria e della presentazione dell’arbitrato. Le spese di arbitrato, diverse da
-14
+15
 
 52
 
@@ -3864,8 +3860,13 @@ Unione internazionale delle telecomunicazioni – Conv.
 
 0.784.02
 
+517
+
+11. Ciascuna parte prende a carico le spese che ha sostenuto in occasione
+dell’istruttoria e della presentazione dell’arbitrato. Le spese di arbitrato, diverse da
 quelle rappresentate dalle parti stesse, sono ripartite in maniera uguale tra le parti
 alla controversia.
+
 518
 
 12. L’Unione fornisce tutte le informazioni relative alla controversia di cui l’arbitro
@@ -3924,16 +3925,16 @@ decidere che un emendamento alla presente Convenzione è necessario per la corre
 applicazione di un emendamento alla Costituzione. In tal caso, l’emendamento alla
 presente Convenzione non entra in vigore prima dell’entrata in vigore dell’emendamento alla Costituzione.
 
-526
-
-8. Il Segretario generale notifica a tutti i Membri il deposito di ciascun strumento di
-ratifica, di accettazione, di approvazione o di adesione.
-
 53
 
 0.784.02
 
 Telecomunicazioni
+
+526
+
+8. Il Segretario generale notifica a tutti i Membri il deposito di ciascun strumento di
+ratifica, di accettazione, di approvazione o di adesione.
 
 527
 
@@ -3974,7 +3975,7 @@ c)
 un’organizzazione internazionale,
 
 per partecipare alle mansioni dell’Unione che rientrano nell’ambito della sua competenza professionale.
-100215 Osservatore: Persona inviata da:
+100216 Osservatore: Persona inviata da:
 –
 
 l’Organizzazione delle Nazioni Unite, un’istituzione specializzata delle
@@ -4010,7 +4011,7 @@ Nota 2: Ai fini delle esigenze dei numeri 149 a 154 della presente Convenzione, 
 «radiocomunicazione» include altresì le telecomunicazioni attraverso onde elettromagnetiche
 la cui frequenza è superiore a 3000 GHz e che si propagano nello spazio senza guida artificiale.
 
-15
+16
 
 Emendato a Kyoto il 14 ott. 94; entrato in vigore per la Svizzera il 14 mar. 96.
 Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
@@ -4041,7 +4042,7 @@ le gestioni riconosciute,
 
 il presidente del Consiglio, il Segretario generale, il Vice-Segretario generale, i direttori degli Uffici, i membri del Comitato del Regolamento delle
 radiocomunicazioni o altri rappresentanti o funzionari autorizzati
-del-l’Unione, compresi quelli incaricati di funzioni ufficiali fuori dalla sede
+dell’Unione, compresi quelli incaricati di funzioni ufficiali fuori dalla sede
 dell’Unione.
 
 0.784.02
@@ -4096,7 +4097,6 @@ Congo (Brazzaville)
 Corea (Nord)*
 Corea (Sud)*
 Costa d’Avorio*
-Costa Rica
 
 15 ottobre
 13 agosto
@@ -4140,7 +4140,6 @@ Costa Rica
 9 agosto
 5 agosto
 22 marzo
-20 agosto
 
 Entrata in vigore
 
@@ -4186,7 +4185,6 @@ Entrata in vigore
 1994
 1994
 1996
-2002 A
 
 15 ottobre
 13 agosto
@@ -4230,7 +4228,6 @@ Entrata in vigore
 9 agosto
 5 agosto
 22 marzo
-20 agosto
 
 1999
 1996
@@ -4274,7 +4271,7 @@ Entrata in vigore
 1994
 1994
 1996
-2002
+
 57
 
 0.784.02
@@ -4286,6 +4283,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Costa Rica
 Croazia
 Cuba*
 Danimarca*
@@ -4329,9 +4327,8 @@ Italia*
 Kazakistan
 Kenya*
 Kirghizistan
-Kuwait*
-Laos
 
+20 agosto
 3 giugno
 25 novembre
 18 giugno
@@ -4375,13 +4372,12 @@ Laos
 5 settembre
 25 agosto
 29 giugno
-6 giugno
-24 gennaio
 
 58
 
 Entrata in vigore
 
+2002 A
 1994
 1996
 1993
@@ -4425,9 +4421,8 @@ Entrata in vigore
 1994 A
 1994
 1994 A
-1997
-1994 A
 
+20 agosto
 1° luglio
 25 novembre
 1° luglio
@@ -4471,9 +4466,8 @@ Entrata in vigore
 5 settembre
 25 agosto
 1° luglio
-6 giugno
-1° luglio
 
+2002
 1994
 1996
 1994
@@ -4516,8 +4510,6 @@ Entrata in vigore
 1996
 1994
 1994
-1994
-1997
 1994
 
 0.784.02
@@ -4529,6 +4521,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Kuwait*
+Laos
 Lesotho*
 Lettonia*
 Libano*
@@ -4571,10 +4565,9 @@ Perù*
 Polonia
 Portogallo*
 Qatar*
-Regno Unito*
-Rep. Centrafricana
-Repubblica Ceca
 
+6 giugno
+24 gennaio
 22 marzo
 1° giugno
 3 agosto
@@ -4617,12 +4610,11 @@ Repubblica Ceca
 17 ottobre
 30 novembre
 13 ottobre
-27 giugno
-11 maggio
-29 agosto
 
 Entrata in vigore
 
+1997
+1994 A
 2002
 2001
 1998
@@ -4665,10 +4657,9 @@ Entrata in vigore
 1995
 1995
 1998
-1994
-1995
-1994 A
 
+6 giugno
+1° luglio
 22 marzo
 1° giugno
 3 agosto
@@ -4711,10 +4702,9 @@ Entrata in vigore
 17 ottobre
 30 novembre
 13 ottobre
-1° luglio
-11 maggio
-29 agosto
 
+1997
+1994
 2002
 2001
 1998
@@ -4757,9 +4747,7 @@ Entrata in vigore
 1995
 1995
 1998
-1994
-1995
-1994
+
 59
 
 0.784.02
@@ -4771,6 +4759,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Regno Unito*
+Rep. Centrafricana
+Repubblica Ceca
 Repubblica Dominicana
 Romania*
 Ruanda
@@ -4812,11 +4803,10 @@ Uganda
 Ungheria*
 Uruguay*
 Uzbekistan
-Vanuatu
-Venezuela*
-Vietnam*
-Yemen*
 
+27 giugno
+11 maggio
+29 agosto
 23 aprile
 29 novembre
 27 giugno
@@ -4858,15 +4848,14 @@ Yemen*
 14 novembre
 1° ottobre
 22 settembre
-13 ottobre
-17 settembre
-19 giugno
-5 ottobre
 
 60
 
 Entrata in vigore
 
+1994
+1995
+1994 A
 2002 A
 1993
 2002 A
@@ -4908,11 +4897,10 @@ Entrata in vigore
 1997
 1998
 1994 A
-1998 A
-1996
-1996
-1998
 
+1° luglio
+11 maggio
+29 agosto
 23 aprile
 1° luglio
 27 giugno
@@ -4954,11 +4942,10 @@ Entrata in vigore
 14 novembre
 1° ottobre
 22 settembre
-13 ottobre
-17 settembre
-19 giugno
-5 ottobre
 
+1994
+1995
+1994
 2002
 1994
 2002
@@ -5000,10 +4987,6 @@ Entrata in vigore
 1997
 1998
 1994
-1998
-1996
-1996
-1998
 
 0.784.02
 
@@ -5014,9 +4997,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Vanuatu
+Venezuela*
+Vietnam*
+Yemen*
 Zambia*
 Zimbabwe
 
+13 ottobre
+17 settembre
+19 giugno
+5 ottobre
 12 ottobre
 5 dicembre
 
@@ -5024,12 +5015,24 @@ Zimbabwe
 
 Entrata in vigore
 
+1998 A
+1996
+1996
+1998
 1998
 1994
 
+13 ottobre
+17 settembre
+19 giugno
+5 ottobre
 12 ottobre
 5 dicembre
 
+1998
+1996
+1996
+1998
 1998
 1994
 
