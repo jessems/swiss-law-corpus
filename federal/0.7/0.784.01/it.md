@@ -4,8 +4,8 @@ sr: "0.784.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255"
 title: "Costituzione dell'Unione internazionale delle telecomunicazioni del 22 dicembre 1992 (con All.)"
 lang: "it"
-version: "2004-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20041112/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20041112-it-pdf-a.pdf"
+version: "2006-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20060117/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20060117-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ format: "pdf"
 Traduzione1
 
 Costituzione
-dell’Unione internazionale delle telecomunicazioni
+dell’Unione internazionale delle telecomunicazioni2
 Conclusa a Ginevra il 22 dicembre 1992
-Approvata dall’Assemblea federale il 14 giugno 19942
+Approvata dall’Assemblea federale il 14 giugno 19943
 Ratificata dalla Svizzera con strumento depositato il 15 settembre 1994
 Entrata in vigore per la Svizzera il 15 settembre 1994
 
-(Stato 5 aprile 2005)
+(Stato 3 ottobre 2006)
 
 Preambolo
 1
@@ -29,7 +29,7 @@ Nel riconoscere pienamente a ciascun Stato il diritto sovrano di regolamentare l
 telecomunicazioni e tenuto conto dell’importanza crescente delle telecomunicazioni
 per la salvaguardia della pace e lo sviluppo economico e sociale di tutti gli Stati, gli
 Stati Parti alla presente Costituzione, strumento fondamentale dell’Unione internazionale delle telecomunicazioni, ed alla Convenzione dell’Unione internazionale
-delle telecomunicazioni3 (in appresso designata «La Convenzione») che la completa,
+delle telecomunicazioni4 (in appresso designata «La Convenzione») che la completa,
 ai fini di agevolare le relazioni pacifiche e la cooperazione internazionale tra i popoli
 nonché lo sviluppo economico e sociale mediante il buon funzionamento delle
 telecomunicazioni, hanno convenuto quanto segue:
@@ -70,8 +70,11 @@ RU 1996 1255; FF 1994 I 982
 Il testo originale franc. è pubblicato sotto lo stesso numeo nell’ediz. franc. della presente
 Raccolta.
 2
-RU 1996 1254
+Emendata dallo Strumento di emendamento adottato a Marrakech il 18 ott. 2002 ed in
+vigore per la Svizzera dal 17 gen. 2006 (RS 0.784.011).
 3
+RU 1996 1254
+4
 RS 0.784.02
 
 1
@@ -117,8 +120,7 @@ a)
 provvede ad assegnare le bande di frequenze dello spettro radioelettrico, ad
 effettuare la ripartizione delle frequenze radioelettriche e la registrazione
 delle assegnazioni di frequenze e di ogni posizione orbitale associata
-sull’orbita dei satelliti geostazionari al fine di evitare interferenze
-pregiudizievoli tra le stazioni di radiocomunicazione dei vari Paesi;
+sull’orbita dei satelliti geostazionari al fine di evitare interferenze pregiudizievoli tra le stazioni di radiocomunicazione dei vari Paesi;
 
 12
 
@@ -267,7 +269,6 @@ Telecomunicazioni
 
 ogni Membro ha inoltre diritto, sotto riserva delle disposizioni dei numeri
 169 e 210 della presente Costituzione, ad un voto in ogni consultazione effettuata per corrispondenza. Nel caso di consultazioni concernenti conferenze regionali, solo i Membri della regione interessata hanno diritto di voto.
-
 Strumenti dell’Unione
 
 1. Gli strumenti dell’Unione sono:
@@ -337,24 +338,22 @@ c)
 gli altri termini definiti nei Regolamenti amministrativi hanno il significato
 loro attribuito in questi Regolamenti.
 
-4
-
-Unione internazionale delle telecomunicazioni - Costituzione
-
 Art. 6
-
-0.784.01
+37
 
 Attuazione degli strumenti dell’Unione
-
-37
 
 1. I Membri sono tenuti a conformarsi alle disposizioni della presente Costituzione,
 della Convenzione e dei Regolamenti amministrativi in tutti gli Uffici ed in tutte le
 stazioni di telecomunicazione da essi stabiliti o utilizzati e che assicurano servizi
 internazionali o che possono causare interferenze pregiudizievoli ai servizi di radiocommunicazione di altri Paesi, salvo per quanto concerne i servizi che sfuggono a
-tali obblighi in virtù delle disposizioni dell’articolo 48 della presente Costituzione.
+4
 
+Unione internazionale delle telecomunicazioni - Costituzione
+
+0.784.01
+
+tali obblighi in virtù delle disposizioni dell’articolo 48 della presente Costituzione.
 38
 
 2. I Membri sono inoltre tenuti ad adottare i provvedimenti necessari per imporre il
@@ -432,13 +431,7 @@ a)
 determina i principi generali atti a realizzare lo scopo dell’Unione enunciato
 all’articolo 1 della presente Costituzione;
 
-5
-
-0.784.01
-
-Telecomunicazioni
-
-504
+505
 
 b)
 
@@ -453,6 +446,18 @@ c)
 stabilisce le basi dei bilancio preventivo dell’Unione e stabilisce, in considerazione delle decisioni adottate sulla base dei rapporti menzionati al numero
 di cui sopra, il tetto delle sue spese per il periodo intercorrente fino alla successiva Conferenza di plenipotenziari, dopo aver esaminato tutti gli aspetti
 pertinenti dell’attività dell’Unione durante detto periodo;
+
+5
+
+Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
+Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
+inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+
+5
+
+0.784.01
+
+Telecomunicazioni
 
 52
 
@@ -486,7 +491,7 @@ h)
 
 elegge i membri del Comitato del Regolamento delle radiocomunicazioni;
 
-575
+576
 
 i)
 
@@ -498,7 +503,7 @@ j)
 
 conclude o rivede, se del caso, gli accordi tra l’Unione ed altre organizzazioni internazionali, esamina ogni accordo provvisorio concluso dal Consiglio a nome dell’Unione con tali organizzazioni e da loro il seguito che ritiene appropriato;
 
-596
+597
 
 k)
 
@@ -517,32 +522,10 @@ Conferenza dei plenipotenziari vigila affinché:
 
 a)
 
-4
-
-5
-
-6
-
-6
-
 i Membri dei Consiglio siano eletti tenendo debitamente conto della necessità di un’equa ripartizione dei seggi del Consiglio tra tutte le regioni del
 mondo;
 
-Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
-Emendato a Kyoto il 14 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
-Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
-
-Unione internazionale delle telecomunicazioni - Costituzione
-
-0.784.01
-
-627
+628
 
 b)
 
@@ -551,7 +534,7 @@ membri del Comitato dei Regolamento delle radiocomunicazioni siano tutti
 cittadini di Membri diversi e che, all’atto della loro elezione, si tenga debitamente conto di un’equa ripartizione geografica tra le regioni del mondo;
 per quanto concerne i funzionari eletti, occorrerebbe inoltre tener debitamente conto dei principi enunciati al numero 154 della presente Costituzione;
 
-638
+639
 
 c)
 
@@ -559,7 +542,29 @@ i membri dei Comitato dei Regolamento delle radiocomunicazioni siano eletti a ti
 ciascun Membro può proporre un solo candidato che deve essere uno dei
 suoi cittadini.
 
+6
+
+7
+
+8
+
+6
+
+Emendato a Kyoto il 14 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
+Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
+inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
+Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
+inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
+Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
+inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+
+Unione internazionale delle telecomunicazioni - Costituzione
+
 64
+
+0.784.01
 
 2. Le procedure da seguire per queste elezioni sono stabilite dalla Conferenza di
 plenipotenziari. Le disposizioni relative all’entrata in funzione, ai posti vacanti ed
@@ -609,23 +614,6 @@ effettivo controllo finanziario sul Segretariato generale ed i tre settori.
 72
 
 (4) Contribuisce, in conformità con lo scopo dell’Unione, allo sviluppo delle
-7
-
-8
-
-Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
-Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
-
-7
-
-0.784.01
-
-Telecomunicazioni
-
 telecomunicazioni nei Paesi in via di sviluppo con tutti i mezzi a sua disposizione, ivi compreso con la partecipazione dell’Unione ai programmi pertinenti delle Nazioni Unite.
 Art. 11
 
@@ -640,7 +628,19 @@ Vice-Segretario generale.
 
 (2) Il Segretario generale elabora, con la partecipazione del Comitato di coordinamento, le politiche ed i piani strategici dell’Unione e coordina le sue attività.
 
+9
+
+Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
+Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
+inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+
+7
+
+0.784.01
+
 75
+
+Telecomunicazioni
 
 (3) Il Segretario generale adotta tutti i provvedimenti necessari per fare in modo
 che le risorse dell’Unione siano utilizzate in base a criteri economici ed è responsabile dinnanzi al Consiglio per la totalità degli aspetti amministrativi e
@@ -679,13 +679,7 @@ di normalizzazione delle telecomunicazioni devono essere costantemente
 riesaminate in stretta collaborazione per quanto concerne i problemi concernenti i due Settori, secondo le norme pertinenti della Convenzione. Uno
 stretto coordinamento deve essere assicurato tra il Settore delle radiocomunicazioni, di normalizzazione delle telecomunicazioni e di sviluppo delle telecomunicazioni.
 
-8
-
-Unione internazionale delle telecomunicazioni - Costituzione
-
 80
-
-0.784.01
 
 2. Il funzionamento del Settore delle radiocomunicazioni è assicurato per mezzo:
 
@@ -726,18 +720,22 @@ dell’Ufficio delle radiocomunicazioni diretto da un direttore designato.
 87
 
 a)
+8
 
 di diritto, le amministrazioni di tutti i Membri dell’Unione;
+
+Unione internazionale delle telecomunicazioni - Costituzione
 
 88
 
 b)
 
-ogni entità o organizzazione approvata secondo le disposizioni pertinenti
-della Convenzione.
-
 Art. 13
 
+0.784.01
+
+ogni entità o organizzazione approvata secondo le disposizioni pertinenti
+della Convenzione.
 Conferenza delle radiocomunicazioni e assemblee delle
 radiocomunicazioni
 
@@ -772,15 +770,6 @@ risoluzioni e decisioni, le conferenze debbono tener conto di prevedibili riperc
 comportare il superamento dei limiti massimi di credito stabiliti dalla Conferenza di
 plenipotenziari.
 
-9
-
-0.784.01
-Art. 14
-
-Telecomunicazioni
-
-Comitato dei Regolamento delle radiocomunicazioni
-
 93
 
 1. Il Comitato del Regolamento delle radiocomunicazioni è composto da membri
@@ -794,16 +783,27 @@ funzioni al servizio dell’Unione in maniera indipendente ed a tempo parziale.
 
 2. Le funzioni del Comitato dei Regolamento delle radiocomunicazioni consistono:
 
+Art. 14
+
 95
 
 a)
 
+Comitato dei Regolamento delle radiocomunicazioni
+
 nell’approvare regole di procedura che comportino criteri tecnici, conformi
 al Regolamento delle radiocomunicazioni ed alle decisioni delle Conferenze
-delle radiocomunicazioni competenti. Tali regole di procedura sono utilizzate dal direttore e dall’Ufficio, ai fini dell’applicazione dei Regolamento delle
+delle radiocomunicazioni competenti. Tali regole di procedura sono utilizza-
+
+9
+
+0.784.01
+
+Telecomunicazioni
+
+te dal direttore e dall’Ufficio, ai fini dell’applicazione dei Regolamento delle
 radiocomunicazioni, per registrare le assegnazioni di frequenza effettuate dai
 Membri. Tali regole possono essere oggetto di commenti da parte delle amministrazioni in caso di disaccordo persistente ed il problema essere sottoposto ad una successiva conferenza mondiale delle radiocomunicazioni;
-
 96
 
 b)
@@ -840,14 +840,7 @@ delle funzioni dei membri dei Comitato ed astenersi dal cercare di influenzarli 
 
 4. I metodi di lavoro del Comitato per il Regolamento delle radiocomunicazioni
 sono definiti nella Convenzione.
-
-10
-
-Unione internazionale delle telecomunicazioni - Costituzione
-
 Art. 15
-
-0.784.01
 
 Commissioni di studio delle radiocomunicazioni
 
@@ -863,7 +856,13 @@ Convenzione.
 
 Art. 16
 
+10
+
 Ufficio delle radiocomunicazioni
+
+Unione internazionale delle telecomunicazioni - Costituzione
+
+0.784.01
 
 Capitolo III
 Settore di normalizzazione delle telecomunicazioni
@@ -926,18 +925,14 @@ da ogni entità o organizzazione approvata in conformità con le disposizioni
 pertinenti della Convenzione.
 
 Art. 18
-113
 
 Conferenze mondiali per la normalizzazione delle
 telecomunicazioni
 
+113
+
 1. Il ruolo delle conferenze mondiali per la normalizzazione delle telecomunicazioni
 è definito nella Convenzione.
-11
-
-0.784.01
-
-Telecomunicazioni
 
 114
 
@@ -952,23 +947,26 @@ risoluzioni e decisioni, le Conferenze devono tener conto di ripercussioni finan
 prevedibili e dovrebbero evitare di adottare risoluzioni e decisioni suscettibili di
 comportare il superamento dei limiti massimi di credito stabiliti dalla Conferenza dei
 plenipotenziari.
+11
+
+0.784.01
 Art. 19
+116
 
 Commissioni di studio per la normalizzazione delle
 telecomunicazioni
 
-116
-
 Le funzioni delle commissioni di studio per la normalizzazione delle telecomunicazioni sono enunciate nella Convenzione.
+Art. 20
 
 117
 
-Le funzioni del direttore dell’Ufficio di normalizzazione delle telecomunicazioni
-sono enunciate nella Convenzione.
-
-Art. 20
+Telecomunicazioni
 
 Ufficio di normalizzazione delle telecomunicazioni
+
+Le funzioni del direttore dell’Ufficio di normalizzazione delle telecomunicazioni
+sono enunciate nella Convenzione.
 
 Capitolo IV
 Settore di sviluppo delle telecomunicazioni
@@ -991,13 +989,7 @@ di cooperazione e d’assistenza tecniche.
 stretta cooperazione per quanto concerne le questioni relative allo sviluppo,
 in conformità con le disposizioni pertinenti della presente Costituzione.
 
-12
-
-Unione internazionale delle telecomunicazioni - Costituzione
-
 120
-
-0.784.01
 
 2. Nel summenzionato quadro, le specifiche funzioni dei Settore di sviluppo delle
 telecomunicazioni sono:
@@ -1029,6 +1021,12 @@ con le organizzazioni regionali di telecomunicazione e con le istituzioni
 mondiali e regionali di finanziamento dello sviluppo, seguendo lo stato di
 avanzamento dei progetti selezionati nel programma di sviluppo al fine di
 vigilare sulla loro corretta attuazione;
+
+12
+
+Unione internazionale delle telecomunicazioni - Costituzione
+
+0.784.01
 
 124
 
@@ -1095,13 +1093,8 @@ c)
 
 Ufficio di normalizzazione delle telecomunicazioni, diretto da un direttore
 designato.
-13
-
-0.784.01
 
 134
-
-Telecomunicazioni
 
 4. Il Settore di sviluppo delle telecomunicazioni è composto:
 
@@ -1138,8 +1131,13 @@ per lo sviluppo delle telecomunicazioni.
 
 3. Tra due Conferenze di plenipotenziari verrà indetta una conferenza mondiale per
 lo sviluppo delle telecomunicazioni e, in base alle risorse ed alle priorità, conferenze
-regionali per lo sviluppo delle telecomunicazioni.
+13
 
+0.784.01
+
+Telecomunicazioni
+
+regionali per lo sviluppo delle telecomunicazioni.
 142
 
 4. Le conferenze per lo sviluppo delle telecomunicazioni non elaborano Atti finali.
@@ -1153,14 +1151,15 @@ stabiliti dalla Conferenza di plenipotenziari.
 
 5. Il ruolo delle conferenze di sviluppo delle telecomunicazioni è definito nella
 Convenzione.
-Art. 23
 
 144
 
 Le funzioni delle commissioni di studio per lo sviluppo delle telecomunicazioni
 sono enunciate nella Convenzione.
-Art. 24
 
+Art. 23
+
+Art. 24
 145
 
 Commissioni di studio per lo sviluppo delle telecomunicazioni
@@ -1169,12 +1168,6 @@ Ufficio di sviluppo delle telecomunicazioni
 
 Le funzioni del direttore dell’Ufficio di sviluppo delle telecomunicazioni sono
 enunciate nella Convenzione.
-
-14
-
-Unione internazionale delle telecomunicazioni - Costituzione
-
-0.784.01
 
 Capitolo V
 Altre disposizioni relative al funzionamento dell’Unione
@@ -1207,6 +1200,13 @@ Comitato di coordinamento
 
 2. Il Comitato di coordinamento svolge le funzioni di un gruppo di gestione interno
 che consiglia il Segretario generale e gli fornisce assistenza pratica per tutte le
+
+14
+
+Unione internazionale delle telecomunicazioni - Costituzione
+
+0.784.01
+
 questioni relative all’amministrazione, alle finanze, ai sistemi d’informazione ed alla
 cooperazione tecnica che non sono di esclusiva competenza di un dato Settore o dei
 Segretariato generale, nonché nei settori delle relazioni esterne dell’informazione
@@ -1232,12 +1232,6 @@ dell’Unione non devono sollecitare o accettare istruzioni da qualsivoglia gove
 dell’Unione non devono avere alcun tipo di partecipazione o interesse finanziario in qualunque impresa che si occupa di telecomunicazioni. Tuttavia,
 l’espressione «interessi finanziari» non deve essere interpretata nel senso di
 un’opposizione al proseguimento di versamenti a fini pensionistici in ragione di un impiego o di servizi precedenti.
-
-15
-
-0.784.01
-
-Telecomunicazioni
 
 153
 
@@ -1284,9 +1278,14 @@ alle Conferenze di plenipotenziari ed alle Conferenze mondiali di telecomunicazi
 
 2. I contributi dei Paesi membri dell’Unione e delle entità ed organizzazioni ammesse a partecipare alle attività dell’Unione secondo le disposizioni pertinenti della
 Convenzione servono a far fronte alle spese dell’Unione. Tali contributi sono determinati in funzione del numero di unità corrispondenti alla classe di contribuzione
+15
+
+0.784.01
+
+Telecomunicazioni
+
 prescelta da ogni Membro ed ente o organizzazione abilitata, secondo le disposizioni
 pertinenti della Convenzione.
-
 160
 
 3. (1) I Membri scelgono liberamente la classe di contributi in base alla quale
@@ -1306,24 +1305,12 @@ Generale informa ciascun Membro della data di entrata in vigore di tale emendame
 che seguono la data di questa comunicazione, della classe di contribuzione
 che ha scelto in conformità con la Tabella modificata in vigore.
 
-1639
+16310
 
 (4) La classe di contribuzione scelta da ciascun Membro secondo i I numero 161
 o il numero 162 di cui sopra è applicabile solo con decorrenza dalla data del
 1o gennaio, allo scadere dei termine di un anno dopo la scadenza del periodo
 di sei mesi di cui al numero 161 e 162 di cui sopra.
-
-9
-
-16
-
-Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
-
-Unione internazionale delle telecomunicazioni - Costituzione
-
-0.784.01
 
 164
 
@@ -1358,6 +1345,17 @@ hanno eventualmente partecipato a tali conferenze.
 anticipo la loro quota contributiva annuale, calcolata in base al bilancio preventivo
 biennale stabilito dal Consiglio tenendo conto degli adeguamenti eventualmente
 apportati da quest’ultimo.
+10
+
+16
+
+Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
+Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
+inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+
+Unione internazionale delle telecomunicazioni - Costituzione
+
+0.784.01
 
 169
 
@@ -1395,29 +1393,18 @@ Lingue
 2. Sempre che tutti i partecipanti ad una conferenza o ad una riunione convengano
 della seguente procedura, i dibattiti potranno aver luogo in un numero di lingue
 inferiore a quello menzionato sopra.
-
-17
-
-0.784.01
 Art. 30
-175
 
 Sede dell’Unione
 
+175
+
 La sede dell’Unione è a Ginevra.
-Art. 31
 
 176
 
-Telecomunicazioni
-
-Capacità giuridica dell’Unione
-
 L’Unione gode, sul territorio di ciascuno dei suoi Membri, della capacità giuridica
 che le è necessaria per esercitare le sue funzioni e raggiungere i suoi scopi.
-Art. 32
-
-Regolamento interno delle conferenze e di altre riunioni
 
 177
 
@@ -1431,20 +1418,32 @@ regole complementari devono essere compatibili con le disposizioni della present
 Costituzione e della Convenzione; qualora si tratti di regole complementari adottate
 da conferenze, esse sono pubblicate da queste ultime alla stregua di documenti.
 
+Art. 31
+
+Art. 32
+
+Capacità giuridica dell’Unione
+
+Regolamento interno delle conferenze e di altre riunioni
+
+17
+
+0.784.01
+
+Telecomunicazioni
+
 Capitolo VI
 Disposizioni generali relative alle telecomunicazioni
 Art. 33
-179
 
 Diritto dei pubblico di utilizzare il servizio internazionale
 di telecomunicazione
 
+179
+
 I Membri riconoscono al pubblico il diritto di corrispondere per mezzo del servizio
 internazionale di corrispondenza pubblica. I servizi, le tasse e le garanzie sono le
 stesse per tutti gli utenti in ciascuna categoria di corrispondenza, senza alcuna priorità o preferenza.
-Art. 34
-
-Interruzione delle telecomunicazioni
 
 180
 
@@ -1459,32 +1458,27 @@ per la sicurezza dello Stato.
 2. I Membri si riservano inoltre il diritto di interrompere ogni altra telecomunicazione privata che può sembrare pericolosa per la sicurezza dello Stato o contraria alle
 sue leggi, all’ordine pubblico o alla moralità pubblica.
 
-18
-
-Unione internazionale delle telecomunicazioni - Costituzione
+Art. 34
 
 Art. 35
-
-0.784.01
+182
 
 Sospensione del servizio
 
-182
-
 Ciascun Membro si riserva il diritto di sospendere il servizio internazionale di telecomunicazione sia in linea generale, sia solo per alcuni collegamenti o per alcuni tipi
 di corrispondenze in partenza, in arrivo o in transito, e si incarica di avvisarne immediatamente ciascuno dei Membri tramite il Segretario generale.
+Art. 36
 
 183
+
+Interruzione delle telecomunicazioni
+
+Responsabilità
 
 I Membri non accettano alcuna responsabilità nei confronti degli utenti dei servizi
 internazionali di telecomunicazione, in particolare per quanto concerne i reclami
 volti ad ottenere un risarcimento di danni.
-
-Art. 36
-
 Art. 37
-
-Responsabilità
 
 Segreto delle telecomunicazioni
 
@@ -1498,7 +1492,14 @@ il sistema di telecomunicazioni utilizzato, per assicurare il segreto delle corr
 2. Tuttavia, si riservano il diritto di comunicare tali corrispondenze alle autorità
 competenti al fine di garantire l’applicazione della loro legislazione nazionale o
 l’attuazione delle convenzioni internazionali cui sono parti.
+
+18
+
+Unione internazionale delle telecomunicazioni - Costituzione
+
 Art. 38
+
+0.784.01
 
 Installazione, utilizzazione e salvaguardia dei canali e degli impianti
 di telecomunicazione
@@ -1524,25 +1525,35 @@ della loro giurisdizione.
 
 4. Salvo intese particolari che stabiliscano altre condizioni, tutti i Membri debbono
 adottare misure atte ad assicurare la manutenzione delle parti dei circuiti internazionali di telecomunicazione compresi nei limiti dei loro controllo.
+Art. 39
 
 190
+
+Notifica delle trasgressioni
 
 Al fine di agevolare l’applicazione delle disposizioni dell’articolo 6 della presente
 Costituzione, i Membri s’impegnano ad informarsi reciprocamente riguardo alle
 trasgressioni delle norme della presente Costituzione, della Convenzione e dei
 Regolamenti amministrativi.
-
-Art. 39
-
-Notifica delle trasgressioni
-
-19
-
-0.784.01
 Art. 40
+
+Priorità delle telecomunicazioni relative alla sicurezza della
+vita umana
+
 191
 
-Intese particolari
+I servizi internazionali di telecomunicazione devono concedere un’assoluta priorità a
+tutte le telecomunicazioni relative alla sicurezza della vita umana in mare, su terra,
+in aria e nello spazio extra-atmosferico, nonché alle telecomunicazioni epidemiologiche di eccezionale urgenza dell’Organizzazione mondiale della sanità.
+
+192
+
+Sotto riserva delle disposizioni degli articoli 40 e 46 della presente Costituzione, le
+telecomunicazioni di Stato (vedere annesso alla presente Costituzione, numero
+1014) godono di un diritto di priorità sulle altre telecomunicazioni, nella misura del
+possibile, qualora l’interessato ne faccia specificamente richiesta.
+
+193
 
 I Membri riservano a sé stessi, alle gestioni riconosciute e ad altre gestioni debitamente autorizzate a tal fine, la facoltà di concludere intese particolari su questioni di
 telecomunicazioni che non interessano l’insieme dei Membri. Tuttavia queste intese
@@ -1551,29 +1562,20 @@ Convenzione o dei Regolamenti amministrativi, per quanto riguarda le interferenz
 pregiudizievoli che potrebbero derivarne ai servizi di radiocomunicazione degli altri
 Membri, ed in generale il danno tecnico che potrebbe derivare dall’applicazione di
 tali intese alla gestione di altri servizi di telecomunicazione degli altri Membri.
-Art. 43
 
-194
+Art. 41
+
+Art. 42
 
 Priorità delle telecomunicazioni di Stato
 
-Sotto riserva delle disposizioni degli articoli 40 e 46 della presente Costituzione, le
-telecomunicazioni di Stato (vedere annesso alla presente Costituzione, numero
-1014) godono di un diritto di priorità sulle altre telecomunicazioni, nella misura del
-possibile, qualora l’interessato ne faccia specificamente richiesta.
-Art. 42
+Intese particolari
 
-193
+19
 
-Priorità delle telecomunicazioni relative alla sicurezza della
-vita umana
-
-I servizi internazionali di telecomunicazione devono concedere un’assoluta priorità a
-tutte le telecomunicazioni relative alla sicurezza della vita umana in mare, su terra,
-in aria e nello spazio extra-atmosferico, nonché alle telecomunicazioni epidemiologiche di eccezionale urgenza dell’Organizzazione mondiale della sanità.
-Art. 41
-
-192
+0.784.01
+Art. 43
+194
 
 Telecomunicazioni
 
@@ -1602,12 +1604,6 @@ funzionamento dei servizi necessari. A tal fine si sforzano di applicare, il pi�
 conto del fatto che le frequenze e l’orbita dei satelliti geostazionari sono risorse
 naturali limitate che debbono essere utilizzate in maniera razionale, efficace ed
 economica, in conformità con le norme dei Regolamento delle radiocomunicazioni
-20
-
-Unione internazionale delle telecomunicazioni - Costituzione
-
-0.784.01
-
 al fine di consentire ai vari Paesi, o gruppi di Paesi, un equo accesso a quest’orbita
 ed a tali frequenze, tenendo conto delle particolari esigenze dei Paesi in via di sviluppo e della situazione geografica di alcuni Paesi.
 Art. 45
@@ -1630,19 +1626,23 @@ numero 197 di cui sopra.
 
 3. Inoltre, i Membri riconoscono la necessità di adottare tutte le misure possibili dal
 punto di vista pratico per impedire che il funzionamento degli apparati e degli impianti elettrici di qualunque tipo causi interferenze pregiudizievoli alle comunicazioni o ai servizi radioelettrici di cui al numero 197 di cui sopra.
+Art. 46
 
 200
+
+Chiamate e messaggi di soccorso
 
 Le stazioni di radiocomunicazione sono tenute ad accettare, a titolo prioritario
 assoluto, le chiamate ed i messaggi di soccorso a prescindere dalla loro provenienza,
 a rispondere allo stesso modo a questi messaggi ed a darvi immediatamente il seguito necessario.
+20
 
-Art. 46
+Unione internazionale delle telecomunicazioni - Costituzione
 
 Art. 47
 201
 
-Chiamate e messaggi di soccorso
+0.784.01
 
 Segnali di soccorso, di urgenza, di sicurezza o d’identificazione
 falsi o ingannatori
@@ -1671,33 +1671,29 @@ secondo la natura dei servizio che assicurano.
 3. Inoltre, quando questi impianti partecipano al servizio di corrispondenza pubblico
 o agli altri servizi regolati dai Regolamenti amministrativi, essi debbono conformarsi, in linea di massima, alle prescrizioni regolamentari applicabili a questi servizi.
 
-21
-
-0.784.01
-
-Telecomunicazioni
-
 Capitolo VIII
 Relazioni con l’Organizzazione delle Nazioni Unite, altre organizzazioni
 internazionali e Stati non-Membri
 Art. 49
-205
-
-Art. 50
-206
-
-Relazioni con le altre organizzazioni internazionali
-
-Al fine di dare un aiuto alla realizzazione di un completo coordinamento internazionale nel settore delle telecomunicazioni, l’Unione collabora con le organizzazioni
-internazionali che hanno interessi ed attività connesse.
-Art. 51
-
-207
 
 Relazioni con l’Organizzazione delle Nazioni Unite
 
+205
+
 Le relazioni tra l’Organizzazione delle Nazioni Unite e l’Unione internazionale delle
 telecomunicazioni sono definite nell’Accordo stipulato tra queste due organizzazioni.
+
+206
+
+Al fine di dare un aiuto alla realizzazione di un completo coordinamento internazionale nel settore delle telecomunicazioni, l’Unione collabora con le organizzazioni
+internazionali che hanno interessi ed attività connesse.
+
+Art. 50
+
+Art. 51
+207
+
+Relazioni con le altre organizzazioni internazionali
 
 Relazioni con Stati non-membri
 
@@ -1706,6 +1702,12 @@ uno Stato che non è Membro dell’Unione. Se una telecomunicazione proveniente 
 tale Stato è accettata da un Membro, essa dovrà essere trasmessa e, nella misura in
 cui utilizza i canali di telecomunicazione di un Membro, le saranno applicate le
 dìsposizioni obbligatorie della presente Costituzione, della Convenzione e dei Regolamenti amministrativi come anche le tasse normali.
+
+21
+
+0.784.01
+
+Telecomunicazioni
 
 Capitolo IX
 Disposizioni finali
@@ -1732,21 +1734,19 @@ Costituzione, anche se non ha depositato strumenti di ratifica, di accettazione 
 (2) Allo scadere di un periodo di due anni a decorrere dalla data di entrata in vigore della presente Costituzione e della Convenzione, un Membro firmatario
 che non ha depositato lo strumento di ratifica, di accettazione o di approvazione ai sensi del numero 208 di cui sopra non è più qualificato a votare in
 alcuna conferenza dell’Unione, sessione del Consiglio, o altra riunione dei
-22
-
-Unione internazionale delle telecomunicazioni - Costituzione
-
-0.784.01
-
 Settori dell’Unione, né in qualunque consultazione per corrispondenza svolta
 in conformità con le disposizioni della presente Costituzione e della
 Convenzione, fino a quando tale strumento non sarà depositato. 1 diritti dì
 questo Membro diversi dai diritti di voto, non sono pregiudicati.
+
 211
 
 3. Dopo l’entrata in vigore della presente Costituzione e della Convenzione secondo
 l’articolo 58 della presente Costituzione, lo strumento di ratifica, di accettazione o di
 approvazione ha effetto alla data di deposito presso il Segretario generale.
+Art. 53
+
+Adesione
 
 212
 
@@ -1767,11 +1767,13 @@ Membri, non appena lo riceve, il deposito di ciascun strumento di adesione, e tr
 effetto alla data di deposito presso il Segretario generale, a meno che tale strumento
 non disponga diversamente.
 
-Art. 53
+22
+
+Unione internazionale delle telecomunicazioni - Costituzione
 
 Art. 54
 
-Adesione
+0.784.01
 
 Regolamenti amministrativi
 
@@ -1798,13 +1800,7 @@ adesione.
 data summenzionata, si applicano provvisoriamente nei confronti di tutti i Membri
 che hanno firmato queste revisioni, nella misura autorizzata dal loro diritto nazionale. Tale applicazione provvisoria ha effetto alla data o alle date che vi sono menzionate, fatte salve eventuali riserve formulate all’atto della firma di queste revisioni.
 
-23
-
-0.784.01
-
 218
-
-Telecomunicazioni
 
 4. Tale applicazione provvisoria continua:
 
@@ -1847,7 +1843,13 @@ tale revisione.
 
 7. Il Segretario generale informa sollecitamente i Membri di ogni notifica ricevuta ai
 sensi dei presente articolo.
+
+23
+
+0.784.01
 Art. 55
+
+Telecomunicazioni
 
 Disposizioni per emendare la presente Costituzione
 
@@ -1878,12 +1880,6 @@ nonché la proposta di emendamento nella sua integralità, modificata o meno, de
 essere approvata in seduta plenaria da almeno due terzi delle delegazioni accreditate
 alla Conferenza di plenipotenziari aventi diritto di voto.
 
-24
-
-Unione internazionale delle telecomunicazioni - Costituzione
-
-0.784.01
-
 228
 
 5. Sono applicabili le disposizioni generati concernenti le conferenze ed il Regolamento interno delle conferenze e di altre riunioni previste nella Convenzione, a
@@ -1912,9 +1908,20 @@ Costituzione emendata la ratifica, l’accettazione, l’approvazione o l’ades
 232
 
 9. Dopo che tale strumento di emendamento è entrato in vigore, il Segretario generale lo registra presso il Segretariato dell’Organizzazione delle Nazioni Unite, secondo
-le disposizioni dell’articolo 102 della Carta delle Nazioni Unite10. Il numero 241
+le disposizioni dell’articolo 102 della Carta delle Nazioni Unite11. Il numero 241
 della presente Costituzione si applica inoltre ad ogni strumento di emendamento.
+
+11
+
+24
+
+RS 0.120
+
+Unione internazionale delle telecomunicazioni - Costituzione
+
 Art. 56
+
+0.784.01
 
 Soluzione delle controversie
 
@@ -1935,30 +1942,23 @@ la procedura definita nella Convenzione.
 
 3. Il Protocollo facoltativo relativo alla soluzione obbligatoria delle controversie
 relative alla presente Costituzione, alla Convenzione ed ai Regolamenti amministrativi è applicabile tra i Membri parti a questo Protocollo.
-Art. 57
 
 236
-
-Denuncia della presente Costituzione e della Convenzione
 
 1. Ogni Membro che ha ratificato, accettato o approvato la presente Costituzione e la
 Convenzione, o vi ha aderito, ha diritto di denunciarle. In tal caso, la presente Costituzione e la Convenzione sono denunciate contestualmente mediante uno strumento
 unico e con una notifica indirizzata al Segretario generale. Non appena riceve questa
 notifica, il Segretario generale informa gli altri Membri.
-10
-
-RS 0.120
-
-25
-
-0.784.01
 
 237
 
-Telecomunicazioni
-
 2. Tale denuncia produce i suoi effetti allo scadere di un periodo di un anno a decorrere dalla data alla quale il Segretario generale ne ha ricevuto notifica.
+
+Art. 57
+
 Art. 58
+
+Denuncia della presente Costituzione e della Convenzione
 
 Entrata in vigore e questioni connesse
 
@@ -1971,12 +1971,12 @@ accettazione, di approvazione o di adesione.
 239
 
 2. Alla data di entrata in vigore specificata al numero 238 di cui sopra, la presente
-Costituzione e la Convenzione abrogheranno e sostituiranno, tra le parti, la Convenzione internazionale delle telecomunicazioni di Nairobi (1982)11.
+Costituzione e la Convenzione abrogheranno e sostituiranno, tra le parti, la Convenzione internazionale delle telecomunicazioni di Nairobi (1982)12.
 
 240
 
 3. In conformità con le disposizioni dell’articolo 102 della Carta delle Nazioni
-Unite12, il Segretario generale dell’Unione registrerà la presente Costituzione e la
+Unite13, il Segretario generale dell’Unione registrerà la presente Costituzione e la
 Convenzione presso il Segretariato dell’Organizzazione delle Nazioni Unite.
 
 241
@@ -1990,19 +1990,26 @@ conforme a ciascun Membro firmatario.
 
 5. In caso di divergenze tra i testi della presente Costituzione e della Convenzione
 nelle diverse lingue, fa fede il testo francese.
+
+12
+13
+
+RS 0.784.16
+RS 0.120
+
+25
+
+0.784.01
+
+Telecomunicazioni
+
 In fede di che, i Plenipotenziari sottoscritti hanno firmato l’originale della presente
 Costituzione dell’Unione internazionale delle telecomunicazioni e l’originale della
 Convenzione dell’Unione internazionale delle telecomunicazioni.
 Fatto a Ginevra il 22 dicembre 1992.
 (Seguono le firme)
 
-11
-12
-
 26
-
-RS 0.784.16
-RS 0.120
 
 Unione internazionale delle telecomunicazioni - Costituzione
 
@@ -2019,8 +2026,8 @@ Ai fini dei summenzionati strumenti dell’Unione, i termini seguenti hanno il s
 1002
 
 Amministrazione: Ogni servizio o dipartimento governativo responsabile delle
-misure da adottare per adempiere agli obblighi della Costituzione dell’Unione
-internazionale delle telecomunicazioni, della Convenzione dell’Unione internazionale delle telecomunicazioni e dei Regolamenti amministrativi.
+misure da adottare per adempiere agli obblighi della Costituzione dell’Unione internazionale delle telecomunicazioni, della Convenzione dell’Unione internazionale
+delle telecomunicazioni e dei Regolamenti amministrativi.
 
 1003
 
@@ -3134,11 +3141,10 @@ Entrata in vigore
 1994
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni fatte al termine della Conferenza addizionale dei
-plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte integrante
-degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. I testi francese,
-tedesco ed inglese possono essere ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni fatte al termine della Conferenza addizionale dei plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte integrante degli Atti
+finali della Conferenza. Esse non sono pubblicate nella RU. I testi francese, tedesco ed
+inglese possono essere ottenuti presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 33
 

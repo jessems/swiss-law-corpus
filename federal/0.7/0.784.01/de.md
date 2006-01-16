@@ -4,8 +4,8 @@ sr: "0.784.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255"
 title: "Konstitution der Internationalen Fernmeldeunion vom 22. Dezember 1992 (mit Anlage)"
 lang: "de"
-version: "2004-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20041112/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20041112-de-pdf-a.pdf"
+version: "2006-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20060117/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20060117-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,20 +14,20 @@ format: "pdf"
 Übersetzung1
 
 Konstitution
-der Internationalen Fernmeldeunion
+der Internationalen Fernmeldeunion2
 Abgeschlossen in Genf am 22. Dezember 1992
-Von der Bundesversammlung genehmigt am 14. Juni 19942
+Von der Bundesversammlung genehmigt am 14. Juni 19943
 Schweizerische Ratifikationsurkunde hinterlegt am 15. September 1994
 In Kraft getreten für die Schweiz am 15. September 1994
 
-(Stand am 5. April 2005)
+(Stand am 3. Oktober 2006)
 
 Präambel
 1
 
 In voller Anerkennung des uneingeschränkten Rechts jedes Staats, sein Fernmeldewesen zu regeln, und angesichts der wachsenden Bedeutung des Fernmeldewesens
 für die Wahrung des Friedens und die wirtschaftliche und soziale Entwicklung aller
-Staaten haben die Staaten, die Vertragspartei dieser Konstitution als der grundlegenden Urkunde der Internationalen Fernmeldeunion und der die Konstitution ergänzenden Konvention der Internationalen Fernmeldeunion3 (nachstehend «die Konvention» genannt) sind, mit dem Ziel, die friedlichen Beziehungen und die
+Staaten haben die Staaten, die Vertragspartei dieser Konstitution als der grundlegenden Urkunde der Internationalen Fernmeldeunion und der die Konstitution ergänzenden Konvention der Internationalen Fernmeldeunion4 (nachstehend «die Konvention» genannt) sind, mit dem Ziel, die friedlichen Beziehungen und die
 internationale Zusammenarbeit zwischen den Völkern sowie die wirtschaftliche und
 soziale Entwicklung durch leistungsfähige Fernmeldedienste zu erleichtern, folgendes vereinbart:
 
@@ -53,20 +53,15 @@ b)
 
 die technische Hilfe auf dem Gebiet des Fernmeldewesens für die Entwicklungsländer zu fördern und sie ihnen anzubieten sowie ferner die Mobilisierung der für die Durchführung dieser Hilfe notwendigen materiellen und finanziellen Ressourcen zu fördern;
 
-5
-
-c)
-
-die Entwicklung technischer Mittel und ihre wirksamste betriebliche Nutzung zu fördern, um die Wirtschaftlichkeit der Fernmeldedienste zu steigern,
-ihren Nutzen zu vergrössern und diese Dienste soweit wie möglich der
-Öffentlichkeit zugänglich zu machen;
-
 AS 1996 1255; BBl 1994 I 1171
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
-AS 1996 1254
+Angepasst durch die Änderungsurkunde, angenommen am 18. Okt. 2002 und für die
+Schweiz in Kraft getreten am 17. Jan. 2006 (SR 0.784.011).
 3
+AS 1996 1254
+4
 SR 0.784.02
 
 1
@@ -74,6 +69,14 @@ SR 0.784.02
 0.784.01
 
 Fernmeldeverkehr
+
+5
+
+c)
+
+die Entwicklung technischer Mittel und ihre wirksamste betriebliche Nutzung zu fördern, um die Wirtschaftlichkeit der Fernmeldedienste zu steigern,
+ihren Nutzen zu vergrössern und diese Dienste soweit wie möglich der
+Öffentlichkeit zugänglich zu machen;
 
 6
 
@@ -129,7 +132,7 @@ die Funkdienste zu verbessern;
 c)
 
 sie erleichtert die weltweite Standardisierung im Fernmeldewesen, mit einer
-zufriedenstellenden Dienstqualität;
+zufrieden stellenden Dienstqualität;
 
 14
 
@@ -159,17 +162,17 @@ möglichst niedriger Gebühren, soweit diese mit einem Dienst hoher Güte
 und einer gesunden und unabhängigen Finanzwirtschaft im Fernmeldewesen
 vereinbar sind;
 
-17
-
-g)
-
-sie veranlasst die Annahme von Massnahmen, die durch die Zusammenarbeit der Fernmeldedienste die Sicherheit des menschlichen Lebens gewährleisten;
-
 2
 
 Internationale Fernmeldeunion – Konstitution
 
 0.784.01
+
+17
+
+g)
+
+sie veranlasst die Annahme von Massnahmen, die durch die Zusammenarbeit der Fernmeldedienste die Sicherheit des menschlichen Lebens gewährleisten;
 
 18
 
@@ -238,28 +241,30 @@ a)
 Jedes Mitglied hat das Recht, an den Konferenzen teilzunehmen; es kann in
 den Rat gewählt werden und hat das Recht, Kandidaten für die Wahl der Beamten der Union oder der Mitglieder des Funkregulierungsausschusses vorzuschlagen;
 
-27
-
-b)
-
-vorbehaltlich der Nummern 169 und 210 dieser Konstitution hat jedes Mitglied das Recht auf eine Stimme bei allen Konferenzen der Regierungsbevollmächtigten, bei allen weltweiten Konferenzen und bei allen Funkversammlungen sowie bei allen Tagungen der Studienkommissionen und, wenn
-es Mitglied des Rats ist, bei allen Tagungen dieses Rats. Bei den regionalen
 3
 
 0.784.01
 
 Fernmeldeverkehr
 
+27
+
+b)
+
+vorbehaltlich der Nummern 169 und 210 dieser Konstitution hat jedes Mitglied das Recht auf eine Stimme bei allen Konferenzen der Regierungsbevollmächtigten, bei allen weltweiten Konferenzen und bei allen Funkversammlungen sowie bei allen Tagungen der Studienkommissionen und, wenn
+es Mitglied des Rats ist, bei allen Tagungen dieses Rats. Bei den regionalen
 Konferenzen sind nur die Mitglieder der betreffenden Region stimmberechtigt;
+
 28
 
 c)
 
+vorbehaltlich der Nummern 169 und 210 dieser Konstitution hat jedes Mitglied auch bei allen schriftlichen Befragungen das Recht auf eine Stimme.
+Bei Befragungen, die regionale Konferenzen betreffen, sind nur die Mitglieder der betreffenden Region stimmberechtigt.
+
 Art. 4
 29
 
-vorbehaltlich der Nummern 169 und 210 dieser Konstitution hat jedes Mitglied auch bei allen schriftlichen Befragungen das Recht auf eine Stimme.
-Bei Befragungen, die regionale Konferenzen betreffen, sind nur die Mitglieder der betreffenden Region stimmberechtigt.
 Grundsatzdokumente der Union
 
 1. Die Grundsatzdokumente der Union sind
@@ -434,7 +439,7 @@ dieser Konstitution genannten Zweck der Union zu entsprechen;
 
 Fernmeldeverkehr
 
-504
+505
 
 b)
 
@@ -483,7 +488,7 @@ h)
 
 wählt die Mitglieder des Funkregulierungsausschusses;
 
-575
+576
 
 i)
 
@@ -499,44 +504,45 @@ und anderen internationalen Organisationen, prüft jedes vom Rat im Namen
 der Union mit solchen Organisationen geschlossene vorläufige Abkommen
 und entscheidet darüber nach ihrem Ermessen;
 
-596
+597
 
 k)
 
 behandelt alle anderen für notwendig erachteten Fragen des Fernmeldewesens.
 
-Art. 9
-60
-
-Grundsätze für die Wahlen und damit verbundene Fragen
-
-1. Bei den in den Nummern 54 bis 56 dieser Konstitution genannten Wahlen achtet
-4
-
 5
 
 6
 
+7
+
 6
 
-Geändert in Kyoto am 14. Oktober 1994; in Kraft getreten für die Schweiz am 14. März
-1996. Der Text dieser Änderungen wird in der Amtlichen Sammlung des Bundesrechts
-nicht veröffentlicht. Er ist in Französisch und Englisch beim BAKOM, Zukunftstrasse 44,
-Postfach, 2501 Biel, erhältlich.
-Geändert in Kyoto am 14. Oktober 1994; in Kraft getreten für die Schweiz am 14. März
-1996. Der Text dieser Änderungen wird in der Amtlichen Sammlung des Bundesrechts
-nicht veröffentlicht. Er ist in Französisch und Englisch beim BAKOM, Zukunftstrasse 44,
-Postfach, 2501 Biel, erhältlich.
-Geändert in Kyoto am 14. Oktober 1994; in Kraft getreten für die Schweiz am 14. März
-1996. Der Text dieser Änderungen wird in der Amtlichen Sammlung des Bundesrechts
-nicht veröffentlicht. Er ist in Französisch und Englisch beim BAKOM, Zukunftstrasse 44,
-Postfach, 2501 Biel, erhältlich.
+Geändert in Kyoto am 14. Oktober 1994; in Kraft getreten für die Schweiz am
+14. März 1996. Der Text dieser Änderungen wird in der Amtlichen Sammlung des
+Bundesrechts nicht veröffentlicht. Er ist in Französisch und Englisch beim BAKOM,
+Zukunftstrasse 44, Postfach, 2501 Biel, erhältlich.
+Geändert in Kyoto am 14. Oktober 1994; in Kraft getreten für die Schweiz am
+14. März 1996. Der Text dieser Änderungen wird in der Amtlichen Sammlung des
+Bundesrechts nicht veröffentlicht. Er ist in Französisch und Englisch beim BAKOM,
+Zukunftstrasse 44, Postfach, 2501 Biel, erhältlich.
+Geändert in Kyoto am 14. Oktober 1994; in Kraft getreten für die Schweiz am
+14. März 1996. Der Text dieser Änderungen wird in der Amtlichen Sammlung des
+Bundesrechts nicht veröffentlicht. Er ist in Französisch und Englisch beim BAKOM,
+Zukunftstrasse 44, Postfach, 2501 Biel, erhältlich.
 
 Internationale Fernmeldeunion – Konstitution
 
+Art. 9
+60
+
 0.784.01
 
+Grundsätze für die Wahlen und damit verbundene Fragen
+
+1. Bei den in den Nummern 54 bis 56 dieser Konstitution genannten Wahlen achtet
 die Konferenz der Regierungsbevollmächtigten darauf,
+
 61
 
 a)
@@ -544,7 +550,7 @@ a)
 dass die Mitglieder des Rats unter gebührender Berücksichtigung der Notwendigkeit einer gerechten Verteilung der Sitze des Rats auf alle Regionen
 der Erde gewählt werden;
 
-627
+628
 
 b)
 
@@ -552,7 +558,7 @@ dass der Generalsekretär, der Vizegeneralsekretär, die Direktoren der Büros
 und die Mitglieder des Funkregulierungsausschusses Staatsangehörige verschiedener Mitglieder der Union sind und dass bei ihrer Wahl eine ausgewogene geographische Verteilung auf die Regionen der Erde gebührend berücksichtigt wird; was die gewählten Beamten betrifft, so sollten darüber
 hinaus die in Nummer 154 dieser Konstitution dargelegten Grundsätze gebührend berücksichtigt werden;
 
-638
+639
 
 c)
 
@@ -592,19 +598,18 @@ Vollmachten.
 69
 
 4. (1) Der Rat trifft alle Massnahmen, welche die Durchführung der Bestimmungen dieser Konstitution, der Konvention und der Vollzugsordnungen sowie
-die Durchführung der Beschlüsse der Konferenz der Regierungsbevollmächtigten und gegebenenfalls der Beschlüsse der anderen Konferenzen und Tagungen der Union durch die Mitglieder der Union erleichtern können, und
-7
-
 8
 
-Geändert in Kyoto am 14. Oktober 1994; in Kraft getreten für die Schweiz am 14. März
-1996. Der Text dieser Änderungen wird in der Amtlichen Sammlung des Bundesrechts
-nicht veröffentlicht. Er ist in Französisch und Englisch beim BAKOM, Zukunftstrasse 44,
-Postfach, 2501 Biel, erhältlich.
-Geändert in Kyoto am 14. Oktober 1994; in Kraft getreten für die Schweiz am 14. März
-1996. Der Text dieser Änderungen wird in der Amtlichen Sammlung des Bundesrechts
-nicht veröffentlicht. Er ist in Französisch und Englisch beim BAKOM, Zukunftstrasse 44,
-Postfach, 2501 Biel, erhältlich.
+9
+
+Geändert in Kyoto am 14. Oktober 1994; in Kraft getreten für die Schweiz am
+14. März 1996. Der Text dieser Änderungen wird in der Amtlichen Sammlung des
+Bundesrechts nicht veröffentlicht. Er ist in Französisch und Englisch beim BAKOM,
+Zukunftstrasse 44, Postfach, 2501 Biel, erhältlich.
+Geändert in Kyoto am 14. Oktober 1994; in Kraft getreten für die Schweiz am
+14. März 1996. Der Text dieser Änderungen wird in der Amtlichen Sammlung des
+Bundesrechts nicht veröffentlicht. Er ist in Französisch und Englisch beim BAKOM,
+Zukunftstrasse 44, Postfach, 2501 Biel, erhältlich.
 
 7
 
@@ -612,6 +617,7 @@ Postfach, 2501 Biel, erhältlich.
 
 Fernmeldeverkehr
 
+die Durchführung der Beschlüsse der Konferenz der Regierungsbevollmächtigten und gegebenenfalls der Beschlüsse der anderen Konferenzen und Tagungen der Union durch die Mitglieder der Union erleichtern können, und
 erfüllt alle anderen Aufgaben, die ihm von der Konferenz der Regierungsbevollmächtigten zugewiesen werden.
 70
 
@@ -629,9 +635,6 @@ Sektoren aus.
 72
 
 (4) Er trägt, entsprechend dem Zweck der Union, zur Entwicklung des Fernmeldewesens in den Entwicklungsländern mit allen ihm zur Verfügung stehenden Mitteln bei, einschliesslich der Teilnahme der Union an den entsprechenden Programmen der Vereinten Nationen.
-Art. 11
-
-Generalsekretariat
 
 73
 
@@ -648,12 +651,14 @@ Tätigkeiten.
 (3) Der Generalsekretär trifft alle für eine wirtschaftliche Verwendung der Mittel der Union erforderlichen Massnahmen und ist dem Rat in allen Verwaltungs- und Finanzfragen verantwortlich, die mit den Tätigkeiten der Union
 zusammenhängen.
 
+Art. 11
+
 76
-
-(4) Der Generalsekretär handelt als rechtmässiger Vertreter der Union.
-
 77
 
+Generalsekretariat
+
+(4) Der Generalsekretär handelt als rechtmässiger Vertreter der Union.
 2. Der Vizegeneralsekretär ist dem Generalsekretär verantwortlich; er unterstützt
 den Generalsekretär bei der Ausübung seines Amtes und übernimmt die besonderen
 Aufgaben, die ihm der Generalsekretär überträgt. Er übt das Amt des Generalsekretärs während dessen Abwesenheit aus.
@@ -666,10 +671,8 @@ Art. 12
 Aufgaben und Aufbau
 
 1. (1) Die Aufgaben des Sektors für das Funkwesen bestehen darin, dem in Artikel
-1 dieser Konstitution genannten Zweck der Union in bezug auf das Funkwesen zu entsprechen und dabei
+1 dieser Konstitution genannten Zweck der Union in Bezug auf das Funkwesen zu entsprechen und dabei
 – die rationelle, gerechte, wirksame und wirtschaftliche Nutzung des
-Funkfrequenzspektrums durch alle Funkdienste einschliesslich derer,
-welche die Umlaufbahn der geostationären Satelliten nutzen, vorbehaltlich des Artikels 44 dieser Konstitution zu gewährleisten und
 8
 
 Internationale Fernmeldeunion – Konstitution
@@ -678,9 +681,12 @@ Internationale Fernmeldeunion – Konstitution
 79
 
 80
+81
 
 0.784.01
 
+Funkfrequenzspektrums durch alle Funkdienste einschliesslich derer,
+welche die Umlaufbahn der geostationären Satelliten nutzen, vorbehaltlich des Artikels 44 dieser Konstitution zu gewährleisten und
 Studien ohne Beschränkung hinsichtlich der Frequenzbereiche durchzuführen und Empfehlungen über Funkangelegenheiten anzunehmen.
 
 (2) Die Aufgaben, für die der Sektor für das Funkwesen und der Sektor für die
@@ -689,9 +695,6 @@ hinsichtlich der beide Sektoren betreffenden Angelegenheiten ständig in enger Z
 überprüft werden. Zwischen dem Sektor für das Funkwesen, dem Sektor für
 die Standardisierung im Fernmeldewesen und dem Sektor für die Entwicklung des Fernmeldewesens ist eine optimale Koordinierung sicherzustellen.
 2. Der Sektor für das Funkwesen übt seine Tätigkeit aus durch
-
-81
-
 a)
 
 weltweite und regionale Funkkonferenzen;
@@ -715,12 +718,11 @@ d)
 
 Studienkommissionen;
 
-85
-
 e)
 
 das von einem gewählten Direktor geleitete Büro für das Funkwesen.
 
+85
 86
 
 3. Mitglieder des Sektors für das Funkwesen sind
@@ -764,19 +766,18 @@ Funkwesen verbessert werden. Die Funkversammlungen schaffen die für die Arbeite
 erledigen alle Aufträge dieser Konferenzen; ihre Aufgaben sind in der Konvention
 enthalten.
 
-92
-
-4. Die Beschlüsse der weltweiten Funkkonferenzen, der Funkversammlungen und
-der regionalen Funkkonferenzen müssen in jedem Fall den Bestimmungen dieser
-Konstitution und der Konvention entsprechen. Die Beschlüsse der Funkversamm-
-
 9
 
 0.784.01
 
+92
+
 Fernmeldeverkehr
 
-lungen oder der regionalen Funkkonferenzen müssen in jedem Fall auch den Bestimmungen der Vollzugsordnung für den Funkdienst entsprechen. Wenn die Konferenzen Entschliessungen annehmen und Beschlüsse fassen, müssen sie die voraussehbaren finanziellen Auswirkungen berücksichtigen und sollen vermeiden,
+4. Die Beschlüsse der weltweiten Funkkonferenzen, der Funkversammlungen und
+der regionalen Funkkonferenzen müssen in jedem Fall den Bestimmungen dieser
+Konstitution und der Konvention entsprechen. Die Beschlüsse der Funkversammlungen oder der regionalen Funkkonferenzen müssen in jedem Fall auch den Bestimmungen der Vollzugsordnung für den Funkdienst entsprechen. Wenn die Konferenzen Entschliessungen annehmen und Beschlüsse fassen, müssen sie die
+voraussehbaren finanziellen Auswirkungen berücksichtigen und sollen vermeiden,
 Entschliessungen anzunehmen und Beschlüsse zu fassen, welche die Überschreitung
 der von der Konferenz der Regierungsbevollmächtigten festgesetzten Höchstgrenzen
 der Mittel zur Folge haben können.
@@ -833,13 +834,13 @@ muss jedes Mitglied des Ausschusses davon Abstand nehmen, sich an Beschlüssen z
 
 (2) Die Mitglieder des Ausschusses dürfen für die Ausübung ihres Amtes im
 Dienst der Union von keiner Regierung, keinem Mitglied irgendeiner Regierung, keiner privaten oder öffentlichen Organisation und keiner Privat- oder
-Amtsperson Weisungen erbitten oder entgegennehmen. Die Mitglieder müssen davon Abstand nehmen, Massnahmen zu treffen oder Beschlüsse mitzutragen, die mit ihrer in Nummer 98 beschriebenen Stellung unvereinbar sein
 10
 
 Internationale Fernmeldeunion – Konstitution
 
 0.784.01
 
+Amtsperson Weisungen erbitten oder entgegennehmen. Die Mitglieder müssen davon Abstand nehmen, Massnahmen zu treffen oder Beschlüsse mitzutragen, die mit ihrer in Nummer 98 beschriebenen Stellung unvereinbar sein
 können.
 100
 
@@ -851,21 +852,20 @@ zu beeinflussen.
 4. Die Arbeitsweise des Funkregulierungsausschusses ist in der Konvention festgelegt.
 Art. 15
 
-Studienkommissionen für das Funkwesen
-
 102
 
 Die Aufgaben der Studienkommissionen für das Funkwesen sind in der Konvention
 enthalten.
+Art. 16
 
 103
 
-Die Aufgaben des Direktors des Büros für das Funkwesen sind in der Konvention
-enthalten.
-
-Art. 16
+Studienkommissionen für das Funkwesen
 
 Büro für das Funkwesen
+
+Die Aufgaben des Direktors des Büros für das Funkwesen sind in der Konvention
+enthalten.
 
 Kapitel III
 Sektor für die Standardisierung im Fernmeldewesen
@@ -877,7 +877,7 @@ Aufgaben und Aufbau
 
 1. (1) Die Aufgaben des Sektors für die Standardisierung im Fernmeldewesen
 bestehen darin, dem in Artikel 1 dieser Konstitution genannten Zweck der
-Union in bezug auf die Standardisierung im Fernmeldewesen voll zu entsprechen und dabei Studien über technische, betriebliche und tarifliche Fragen durchzuführen und im Hinblick auf die weltweite Standardisierung im
+Union in Bezug auf die Standardisierung im Fernmeldewesen voll zu entsprechen und dabei Studien über technische, betriebliche und tarifliche Fragen durchzuführen und im Hinblick auf die weltweite Standardisierung im
 Fernmeldewesen Empfehlungen zu diesen Fragen anzunehmen.
 
 105
@@ -904,22 +904,21 @@ b)
 
 Studienkommissionen für die Standardisierung im Fernmeldewesen;
 
-109
-
-c)
-
-das von einem gewählten Direktor geleitete Büro für die Standardisierung
-im Fernmeldewesen.
-
-110
-
-3. Mitglieder des Sektors für die Standardisierung im Fernmeldewesen sind
-
 11
 
 0.784.01
 
+109
+110
+
+c)
+
 Fernmeldeverkehr
+
+das von einem gewählten Direktor geleitete Büro für die Standardisierung
+im Fernmeldewesen.
+
+3. Mitglieder des Sektors für die Standardisierung im Fernmeldewesen sind
 
 111
 
@@ -955,14 +954,13 @@ finanziellen Auswirkungen berücksichtigen und sollen vermeiden, Entschliessunge
 anzunehmen und Beschlüsse zu fassen, welche die Überschreitung der von der
 Konferenz der Regierungsbevollmächtigten festgesetzten Höchstgrenzen der Mittel
 zur Folge haben können.
+Art. 19
 
 116
 
 Die Aufgaben der Studienkommissionen für die Standardisierung im Fernmeldewesen sind in der Konvention enthalten.
-
-Art. 19
-
 Art. 20
+
 117
 
 Studienkommissionen für die Standardisierung im Fernmeldewesen
@@ -983,15 +981,14 @@ Aufgaben und Aufbau
 zu entsprechen und im Rahmen seiner besonderen Zuständigkeiten der doppelten Verantwortung der Union als Sonderorganisation der Organisation
 der Vereinten Nationen und als ausführendes Organ bei der Durchführung
 von Projekten im Rahmen des Entwicklungssystems der Vereinten Nationen
-oder anderer Finanzierungsvereinbarungen nachzukommen, d. h. die Entwicklung des Fernmeldewesens dadurch zu erleichtern und zu verbessern,
-dass er Tätigkeiten auf dem Gebiet der technischen Zusammenarbeit und der
-
 12
 
 Internationale Fernmeldeunion – Konstitution
 
 0.784.01
 
+oder anderer Finanzierungsvereinbarungen nachzukommen, d. h. die Entwicklung des Fernmeldewesens dadurch zu erleichtern und zu verbessern,
+dass er Tätigkeiten auf dem Gebiet der technischen Zusammenarbeit und der
 technischen Hilfe bereitstellt, organisiert und koordiniert.
 119
 
@@ -1065,19 +1062,19 @@ zu spezifischen Fernmeldeprojekten;
 h)
 
 er arbeitet mit den anderen Sektoren, dem Generalsekretariat und den anderen zuständigen Gremien zusammen, um für internationale und regionale
-Fernmeldenetze einen allgemeinen Plan auszuarbeiten und so eine koordinierte Entwicklung dieser Netze im Hinblick auf die Bereitstellung von
-Fernmeldediensten zu erleichtern;
 
 13
 
 0.784.01
 
+Fernmeldeverkehr
+
+Fernmeldenetze einen allgemeinen Plan auszuarbeiten und so eine koordinierte Entwicklung dieser Netze im Hinblick auf die Bereitstellung von
+Fernmeldediensten zu erleichtern;
 129
 130
 
 i)
-
-Fernmeldeverkehr
 
 bei der Wahrnehmung der vorgenannten Aufgaben berücksichtigt er besonders die Bedürfnisse der am wenigsten entwickelten Länder.
 
@@ -1135,12 +1132,11 @@ erörtert und behandelt und Leitlinien für das Büro für die Entwicklung des F
 2. Konferenzen für die Entwicklung des Fernmeldewesens sind
 
 139
+140
 
 a)
 
 weltweite Konferenzen für die Entwicklung des Fernmeldewesens,
-
-140
 
 b)
 
@@ -1169,23 +1165,22 @@ festgesetzten Höchstgrenzen der Mittel zur Folge haben können.
 5. Die Aufgaben der Konferenzen für die Entwicklung des Fernmeldewesens sind in
 der Konvention festgelegt.
 
-144
-
-Die Aufgaben der Studienkommissionen für die Entwicklung des Fernmeldewesens
-
-Art. 23
-
 14
-
-Studienkommissionen für die Entwicklung des Fernmeldewesens
 
 Internationale Fernmeldeunion – Konstitution
 
-0.784.01
+Art. 23
+144
 
+Studienkommissionen für die Entwicklung des Fernmeldewesens
+
+Die Aufgaben der Studienkommissionen für die Entwicklung des Fernmeldewesens
 sind in der Konvention enthalten.
 Art. 24
+
 145
+
+0.784.01
 
 Büro für die Entwicklung des Fernmeldewesens
 
@@ -1238,14 +1233,13 @@ Koordinierungsausschuss
 
 Die gewählten Beamten und das Personal der Union
 
-1. (1) Die gewählten Beamten sowie das Personal der Union dürfen bei der Ausübung ihres Amtes Weisungen irgendeiner Regierung oder irgendeiner unionsfremden Stelle weder erbitten noch entgegennehmen. Sie müssen von jeder Handlung Abstand nehmen, die mit ihrer Stellung als internationale
-Beamte unvereinbar ist.
-15
+1. (1) Die gewählten Beamten sowie das Personal der Union dürfen bei der Ausübung ihres Amtes Weisungen irgendeiner Regierung oder irgendeiner unionsfremden Stelle weder erbitten noch entgegennehmen. Sie müssen von je15
 
 0.784.01
 
 Fernmeldeverkehr
 
+der Handlung Abstand nehmen, die mit ihrer Stellung als internationale Beamte unvereinbar ist.
 151
 
 (2) Alle Mitglieder der Union müssen den ausschliesslich internationalen Charakter der Tätigkeit dieser gewählten Beamten und des Personals der Union
@@ -1315,20 +1309,21 @@ sich an den Ausgaben der Union beteiligen wollen.
 (2) Diese Wahl erfolgt binnen sechs Monaten nach Beendigung einer Konferenz
 der Regierungsbevollmächtigten entsprechend der in der Konvention enthaltenen Tabelle der Beitragsklassen.
 
-162
-
-(3) Wenn eine Konferenz der Regierungsbevollmächtigten eine Änderung der in
-der Konvention enthaltenen Tabelle der Beitragsklassen annimmt, teilt der
-Generalsekretär jedem Mitglied den Zeitpunkt mit, zu dem die Änderung in
 16
 
 Internationale Fernmeldeunion – Konstitution
 
 0.784.01
 
+162
+
+(3) Wenn eine Konferenz der Regierungsbevollmächtigten eine Änderung der in
+der Konvention enthaltenen Tabelle der Beitragsklassen annimmt, teilt der
+Generalsekretär jedem Mitglied den Zeitpunkt mit, zu dem die Änderung in
 Kraft tritt. Jedes Mitglied unterrichtet den Generalsekretär innerhalb von
 sechs Monaten, vom Zeitpunkt dieser Mitteilung an gerechnet, über die Beitragsklasse, die es nach der geltenden geänderten Tabelle gewählt hat.
-1639
+
+16310
 
 (4) Die von einem Mitglied nach Nummer 161 oder 162 gewählte Beitragsklasse gilt erst von dem 1. Januar an, der dem Ablauf eines Jahres folgt, das nach
 der in Nummer 161 oder 162 genannten Frist von sechs Monaten beginnt.
@@ -1372,24 +1367,24 @@ in den Nummern 27 und 28 dieser Konstitution festgelegtes Stimmrecht so lange,
 wie der Betrag seiner Rückstände dem Betrag der von diesem Mitglied für die
 beiden vorausgehenden Jahre zu zahlenden Beiträge gleichkommt oder ihn übersteigt.
 
-170
+10
 
-10. Die besonderen Bestimmungen über die finanziellen Beiträge der in Nummer
-159 genannten Gremien und Organisationen und anderer internationaler Organisationen sind in der Konvention enthalten.
-
-9
-
-Geändert in Kyoto am 14. Oktober 1994; in Kraft getreten für die Schweiz am 14. März
-1996. Der Text dieser Änderungen wird in der Amtlichen Sammlung des Bundesrechts
-nicht veröffentlicht. Er ist in Französisch und Englisch beim BAKOM, Zukunftstrasse 44,
-Postfach, 2501 Biel, erhältlich.
+Geändert in Kyoto am 14. Oktober 1994; in Kraft getreten für die Schweiz am
+14. März 1996. Der Text dieser Änderungen wird in der Amtlichen Sammlung des
+Bundesrechts nicht veröffentlicht. Er ist in Französisch und Englisch beim BAKOM,
+Zukunftstrasse 44, Postfach, 2501 Biel, erhältlich.
 
 17
 
 0.784.01
-Art. 29
+
+170
 
 Fernmeldeverkehr
+
+10. Die besonderen Bestimmungen über die finanziellen Beiträge der in Nummer
+159 genannten Gremien und Organisationen und anderer internationaler Organisationen sind in der Konvention enthalten.
+Art. 29
 
 Sprachen
 
@@ -1412,7 +1407,7 @@ Konferenzen und Tagungen der Union.
 174
 
 2. Wenn alle Teilnehmer einer Konferenz oder einer Tagung dies vereinbaren,
-können die Verhandlungen in weniger als den obengenannten Sprachen geführt
+können die Verhandlungen in weniger als den oben genannten Sprachen geführt
 werden.
 Art. 30
 
@@ -1447,27 +1442,25 @@ ergänzenden Vorschriften müssen jedoch mit den Bestimmungen dieser Konstitutio
 und der Konvention vereinbar sein; werden die ergänzenden Vorschriften von den
 Konferenzen angenommen, so werden sie als Dokumente dieser Konferenzen veröffentlicht.
 
+18
+
+Internationale Fernmeldeunion – Konstitution
+
+0.784.01
+
 Kapitel VI
 Allgemeine Bestimmungen über den Fernmeldedienst
 Art. 33
-179
 
 Recht der Öffentlichkeit auf Benutzung des internationalen
 Fernmeldedienstes
+
+179
 
 Die Mitglieder gestehen jedermann das Recht zu, den internationalen Dienst für den
 öffentlichen Nachrichtenaustausch zu benützen. Die Dienstleistungen, die Gebühren
 und die Gewährleistung sind in den einzelnen Verkehrsarten für alle Benutzer
 gleich, ohne irgendwelchen Vorrang oder Vorzug.
-18
-
-Internationale Fernmeldeunion – Konstitution
-
-Art. 34
-
-0.784.01
-
-Anhalten von Fernmeldenachrichten
 
 180
 
@@ -1489,10 +1482,14 @@ entweder vollständig oder nur für bestimmte Verkehrsbeziehungen oder aber für
 bestimmte Arten von abgehenden, ankommenden oder durchgehenden Nachrichten
 einzustellen, wobei es verpflichtet ist, jedes andere Mitglied über den Generalsekretär sofort davon in Kenntnis zu setzen.
 
+Art. 34
+
 Art. 35
 
 Art. 36
 183
+
+Anhalten von Fernmeldenachrichten
 
 Einstellung des Dienstes
 
@@ -1515,7 +1512,13 @@ Nachrichten im internationalen Verkehr zu gewährleisten.
 Nachrichtenverkehr Kenntnis zu geben, um die Anwendung ihrer innerstaatlichen
 Rechtsvorschriften oder die Ausführung internationaler Übereinkommen, deren
 Vertragspartei sie sind, zu sichern.
+
+19
+
+0.784.01
 Art. 38
+
+Fernmeldeverkehr
 
 Errichtung, Betrieb und Schutz der Fernmeldeübertragungswege
 und Fernmeldeeinrichtungen
@@ -1530,11 +1533,6 @@ in der technisch besten Weise zu erstellen.
 2. Soweit wie möglich müssen diese Übertragungswege und Einrichtungen nach den
 Methoden und Verfahren betrieben werden, die sich nach den praktischen Betriebserfahrungen als die besten erwiesen haben, sowie in gutem Betriebszustand und auf
 dem Stand des wissenschaftlichen und technischen Fortschritts gehalten werden.
-19
-
-0.784.01
-
-Fernmeldeverkehr
 
 188
 
@@ -1577,15 +1575,22 @@ treffen, welche für die Mitglieder in ihrer Gesamtheit nicht von Interesse sind
 Vereinbarungen dürfen jedoch hinsichtlich der schädlichen Störungen, die durch
 ihre Anwendung bei den Funkdiensten der anderen Mitglieder verursacht werden
 könnten, und ganz allgemein hinsichtlich der technischen Beeinträchtigungen, die
-durch diese Anwendung beim Betrieb anderer Fernmeldedienste der anderen Mitglieder verursacht werden könnten, nicht den Bestimmungen dieser Konstitution, der
-Konvention oder der Vollzugsordnungen zuwiderlaufen.
+durch diese Anwendung beim Betrieb anderer Fernmeldedienste der anderen Mit-
 
 Art. 42
 
-Art. 43
-194
+20
 
 Besondere Vereinbarungen
+
+Internationale Fernmeldeunion – Konstitution
+
+0.784.01
+
+glieder verursacht werden könnten, nicht den Bestimmungen dieser Konstitution, der
+Konvention oder der Vollzugsordnungen zuwiderlaufen.
+Art. 43
+194
 
 Regionale Konferenzen, regionale Vereinbarungen,
 regionale Organisationen
@@ -1595,11 +1600,6 @@ regionale Vereinbarungen zu schliessen und regionale Organisationen zu bilden. u
 Fragen des Fernmeldewesens zu regeln, die zur Behandlung auf regionaler Ebene
 geeignet sind. Die regionalen Vereinbarungen dürfen nicht im Widerspruch zu
 dieser Konstitution oder der Konvention stehen.
-20
-
-Internationale Fernmeldeunion – Konstitution
-
-0.784.01
 
 Kapitel VII
 Besondere Bestimmungen über den Funkdienst
@@ -1611,7 +1611,7 @@ geostationären Satelliten
 195
 
 1. Die Mitglieder bemühen sich, die Zahl der benutzten Frequenzen und den Umfang des benutzten Funkfrequenzspektrums so weit zu beschränken, als es für die
-zufriedenstellende Wahrnehmung der erforderlichen Dienste unerlässlich ist. Zu
+zufrieden stellende Wahrnehmung der erforderlichen Dienste unerlässlich ist. Zu
 diesem Zweck bemühen sie sich, die neuesten technischen Errungenschaften unverzüglich anzuwenden.
 
 196
@@ -1621,9 +1621,6 @@ die Mitglieder, dass die Frequenzen und die Umlaufbahn der geostationären Satel
 wirtschaftliche Weise genutzt werden, damit der Zugang zu dieser Umlaufbahn und
 zu diesen Frequenzen den einzelnen Ländern oder Ländergruppen in gerechter
 Weise möglich ist; dabei werden die besonderen Bedürfnisse der Entwicklungsländer und die geographische Lage bestimmter Länder berücksichtigt.
-Art. 45
-
-Schädliche Störungen
 
 197
 
@@ -1638,6 +1635,14 @@ Bestimmungen der Vollzugsordnung für den Funkdienst ausüben.
 2. Jedes Mitglied verpflichtet sich, von den von ihm anerkannten Betriebsunternehmen und den anderen hierzu ordnungsgemäss ermächtigten Betriebsunternehmen die
 Beachtung der Bestimmungen der Nummer 197 zu verlangen.
 
+Art. 45
+
+Schädliche Störungen
+
+21
+
+0.784.01
+
 199
 
 3. Darüber hinaus halten es die Mitglieder für erforderlich, dass alle nur möglichen
@@ -1648,33 +1653,27 @@ Art. 46
 
 200
 
-Art. 47
-201
+Fernmeldeverkehr
 
 Notrufe und Notmeldungen
 
 Die Funkstellen sind verpflichtet, Notrufe und Notmeldungen, woher sie auch kommen mögen, mit unbedingtem Vorrang aufzunehmen, diese Meldungen ebenso zu
 beantworten und das Erforderliche sofort zu veranlassen.
+Art. 47
+
 Falsche oder irreführende Notzeichen, Dringlichkeitszeichen,
 Sicherheitszeichen oder Kennungen
 
+201
+
 Die Mitglieder verpflichten sich, die erforderlichen Massnahmen zu treffen, um die
-Aussendung oder Verbreitung von falschen oder irreführenden Notzeichen, Dring21
-
-0.784.01
-
-Fernmeldeverkehr
-
-lichkeitszeichen, Sicherheitszeichen oder Kennungen zu verhindern; sie verpflichten
+Aussendung oder Verbreitung von falschen oder irreführenden Notzeichen, Dringlichkeitszeichen, Sicherheitszeichen oder Kennungen zu verhindern; sie verpflichten
 sich ferner, bei der Ortung und Identifizierung der Funkstellen, für die sie zuständig
 sind und die solche Zeichen aussenden, mitzuarbeiten.
-Art. 48
-
-Funkanlagen für die nationale Verteidigung
 
 202
 
-1. Die Mitglieder behalten ihre volle Freiheit in bezug auf militärische Funkanlagen.
+1. Die Mitglieder behalten ihre volle Freiheit in Bezug auf militärische Funkanlagen.
 
 203
 
@@ -1690,31 +1689,39 @@ an anderen Diensten teil, die durch die Vollzugsordnungen geregelt werden, so
 müssen sie im Allgemeinen nach den für diese Dienste geltenden Bestimmungen
 betrieben werden.
 
+Art. 48
+
+Funkanlagen für die nationale Verteidigung
+
 Kapitel VIII
 Beziehungen zur Organisation der Vereinten Nationen,
 zu anderen internationalen Organisationen und zu
 Nichtmitgliedstaaten
 Art. 49
+205
 
 Beziehungen zur Organisation der Vereinten Nationen
-
-205
 
 Die Beziehungen zwischen der Organisation der Vereinten Nationen und der Internationalen Fernmeldeunion sind in dem zwischen diesen beiden Organisationen
 geschlossenen Abkommen geregelt.
 
+22
+
+Internationale Fernmeldeunion – Konstitution
+
+Art. 50
 206
+
+Beziehungen zu anderen internationalen Organisationen
 
 Um auf internationaler Ebene zu einer vollständigen Koordinierung auf dem Gebiet
 des Fernmeldewesens beizutragen, arbeitet die Union mit denjenigen internationalen
 Organisationen zusammen, die gleichartige Interessen und Tätigkeitsbereiche haben.
-
-Art. 50
-
 Art. 51
+
 207
 
-Beziehungen zu anderen internationalen Organisationen
+0.784.01
 
 Beziehungen zu Nichtmitgliedstaaten
 
@@ -1723,12 +1730,6 @@ einem solchen Staat ausgehende Nachricht von einem Mitglied angenommen wird,
 muss sie weitergeleitet werden; soweit dafür Fernmeldeübertragungswege eines
 Mitglieds in Anspruch genommen werden, gelten für diesen Verkehr die zwingenden Bestimmungen dieser Konstitution, der Konvention und der Vollzugsordnungen
 sowie die normalen Gebührensätze.
-
-22
-
-Internationale Fernmeldeunion – Konstitution
-
-0.784.01
 
 Kapitel IX
 Schlussbestimmungen
@@ -1763,7 +1764,13 @@ nicht, bis die betreffende Urkunde hinterlegt worden ist. Ausser dem Stimmrecht 
 3. Nach Inkrafttreten dieser Konstitution und der Konvention nach Artikel 58 dieser
 Konstitution wird eine Ratifikations-, Annahme- oder Genehmigungsurkunde mit
 dem Tag ihrer Hinterlegung beim Generalsekretär wirksam.
+
+23
+
+0.784.01
 Art. 53
+
+Fernmeldeverkehr
 
 Beitritt
 
@@ -1778,20 +1785,14 @@ Konstitution und die Konvention umfasst.
 213
 
 2. Die Beitrittsurkunde wird beim Generalsekretär hinterlegt, der den Mitgliedern
-jedesmal, wenn er eine solche Urkunde erhält, die Hinterlegung notifiziert und
+jedes Mal, wenn er eine solche Urkunde erhält, die Hinterlegung notifiziert und
 jedem von ihnen eine beglaubigte Abschrift dieser Urkunde übermittelt.
 
 214
 
 3. Nach Inkrafttreten dieser Konstitution und der Konvention nach Artikel 58 dieser
 Konstitution wird eine Beitrittsurkunde mit dem Tag ihrer Hinterlegung beim Generalsekretär wirksam, vorausgesetzt, dass in der Urkunde nichts anderes festgelegt ist.
-
-23
-
-0.784.01
 Art. 54
-
-Fernmeldeverkehr
 
 Vollzugsordnungen
 
@@ -1813,8 +1814,8 @@ der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde aufrechterhalt
 
 217
 
-3. Die nach dem obengenannten Zeitpunkt angenommenen teilweisen oder vollständigen Revisionen der Vollzugsordnungen gelten vorläufig für alle Mitglieder, die
-diese Revisionen unterzeichnet haben, in dem Mass, in dem ihre innerstaatlichen
+3. Die nach dem oben genannten Zeitpunkt angenommenen teilweisen oder vollständigen Revisionen der Vollzugsordnungen gelten vorläufig für alle Mitglieder,
+die diese Revisionen unterzeichnet haben, in dem Mass, in dem ihre innerstaatlichen
 Rechtsvorschriften dies zulassen. Diese vorläufige Anwendung wird unter Berücksichtigung der Vorbehalte, die bei der Unterzeichnung der Revisionen gegebenenfalls gemacht wurden, zu dem oder den in den Revisionen genannten Zeitpunkten
 wirksam.
 
@@ -1835,6 +1836,12 @@ b)
 60 Tage lang, vom Eingang einer Notifikation des Mitglieds beim Generalsekretär an gerechnet, in der es dem Generalsekretär mitteilt, dass es eine
 solche Revision nicht als für sich verbindlich anerkennt.
 
+24
+
+Internationale Fernmeldeunion – Konstitution
+
+0.784.01
+
 221
 
 5. Wenn der Generalsekretär vor Ablauf einer Frist von 36 Monaten, von dem Zeitpunkt oder den Zeitpunkten an gerechnet, die in einer solchen Revision für den
@@ -1853,13 +1860,7 @@ Wenn der Generalsekretär vor Ablauf der in Nummer 221 festgesetzten Frist von
 diesem Mitglied keine Notifikation erhält, gilt dieses Mitglied, als habe es eine
 solche Revision als für sich verbindlich anerkannt.
 
-24
-
-Internationale Fernmeldeunion – Konstitution
-
 223
-
-0.784.01
 
 7. Der Generalsekretär unterrichtet die Mitglieder umgehend über jede aufgrund
 dieses Artikels eingegangene Notifikation.
@@ -1896,9 +1897,17 @@ nichts anderes bestimmt ist, gelten die in der Konvention enthaltenen allgemeine
 Bestimmungen über Konferenzen und die Geschäftsordnung der Konferenzen und
 der anderen Tagungen.
 
+25
+
+0.784.01
+
+Fernmeldeverkehr
+
 229
 
-6. Alle von einer Konferenz der Regierungsbevollmächtigten angenommenen Änderungen dieser Konstitution treten insgesamt und in Form einer einzigen Änderungsurkunde zu einem von der Konferenz festgelegten Zeitpunkt zwischen den Mitgliedern in Kraft, die, bis zu diesem Zeitpunkt ihre Ratifikations-, Annahme-,
+6. Alle von einer Konferenz der Regierungsbevollmächtigten angenommenen
+Änderungen dieser Konstitution treten insgesamt und in Form einer einzigen Änderungsurkunde zu einem von der Konferenz festgelegten Zeitpunkt zwischen den
+Mitgliedern in Kraft, die, bis zu diesem Zeitpunkt ihre Ratifikations-, Annahme-,
 Genehmigungs- oder Beitrittsurkunde zu dieser Konstitution und zur Änderungsurkunde hinterlegt haben. Die Ratifikation, die Annahme, die Genehmigung oder der
 Beitritt zu nur einem Teil dieser Änderungsurkunde ist ausgeschlossen.
 
@@ -1912,17 +1921,11 @@ Beitritt zu nur einem Teil dieser Änderungsurkunde ist ausgeschlossen.
 Annahme, die Genehmigung oder der Beitritt nach den Artikeln 52 und 53 dieser
 Konstitution für die geänderte Konstitution.
 
-25
-
-0.784.01
-
 232
-
-Fernmeldeverkehr
 
 9. Der Generalsekretär lässt eine solche Änderungsurkunde nach ihrem Inkrafttreten
 beim Sekretariat der Organisation der Vereinten Nationen nach Artikel 102 der
-Charta der Vereinten Nationen10 registrieren. Nummer 241 dieser Konstitution gilt
+Charta der Vereinten Nationen11 registrieren. Nummer 241 dieser Konstitution gilt
 auch für jede Änderungsurkunde.
 Art. 56
 
@@ -1959,7 +1962,18 @@ Form einer einzigen Urkunde durch eine an den Generalsekretär zu richtende Noti
 
 2. Eine solche Kündigung wird nach Ablauf eines Jahres wirksam, vom Zeitpunkt
 des Eingangs der Notifikation beim Generalsekretär an gerechnet.
+
+11
+
+26
+
+SR 0.120
+
+Internationale Fernmeldeunion – Konstitution
+
 Art. 58
+
+0.784.01
 
 Inkrafttreten und damit verbundene Fragen
 
@@ -1972,24 +1986,12 @@ Mitgliedern in Kraft, die bis zu diesem Tag ihre Ratifikations-, Annahme-, Geneh
 
 2. Zu dem in Nummer 238 bezeichneten Zeitpunkt des Inkrafttretens heben diese
 Konstitution und die Konvention den Internationalen Fernmeldevertrag (Nairobi
-l982)11 in den Beziehungen zwischen den Vertragsparteien auf und treten an seine
+l982)12 in den Beziehungen zwischen den Vertragsparteien auf und treten an seine
 Stelle.
-
-10
-11
-
-26
-
-SR 0.120
-SR 0.784.16
-
-Internationale Fernmeldeunion – Konstitution
-
-0.784.01
 
 240
 
-3. Nach Artikel 102 der Charta der Vereinten Nationen12 lässt der Generalsekretär
+3. Nach Artikel 102 der Charta der Vereinten Nationen13 lässt der Generalsekretär
 der Union diese Konstitution und die Konvention beim Sekretariat der Organisation
 der Vereinten Nationen registrieren.
 
@@ -2008,7 +2010,9 @@ Geschehen zu Genf am 22. Dezember 1992.
 (Es folgen die Unterschriften)
 
 12
+13
 
+SR 0.784.16
 SR 0.120
 
 27
@@ -2024,7 +2028,7 @@ in den Vollzugsordnungen der Internationalen Fernmeldeunion
 verwendeter Begriffe
 1001
 
-Für die Zwecke der obengenannten Grundsatzdokumente der Union haben die
+Für die Zwecke der oben genannten Grundsatzdokumente der Union haben die
 folgenden Begriffe die ihnen nachstehend beigegebene Bedeutung.
 
 1002
@@ -2137,7 +2141,7 @@ Chefs ihrer Hauptorgane;
 
 dem Internationalen Gerichtshof-,
 
-oder eine Antwort auf die obengenannte Staatsfernmeldeverbindung.
+oder eine Antwort auf die oben genannte Staatsfernmeldeverbindung.
 1015
 
 Privattelegramme: Telegramme, die weder Staats- noch Diensttelegramme sind.

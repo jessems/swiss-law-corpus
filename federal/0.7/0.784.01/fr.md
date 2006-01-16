@@ -4,8 +4,8 @@ sr: "0.784.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255"
 title: "Constitution de l'Union internationale des télécommunications du 22 décembre 1992 (avec annexe)"
 lang: "fr"
-version: "2004-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20041112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20041112-fr-pdf-a.pdf"
+version: "2006-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20060117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20060117-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ format: "pdf"
 Texte original
 
 Constitution
-de l’Union internationale des télécommunications
+de l’Union internationale des télécommunications1
 Conclue à Genève le 22 décembre 1992
-Approuvée par l’Assemblée fédérale le 14 juin 19941
+Approuvée par l’Assemblée fédérale le 14 juin 19942
 Instrument de ratification déposé par la Suisse le 15 septembre 1994
 Entrée en vigueur pour la Suisse le 15 septembre 1994
 
-(Etat le 5 avril 2005)
+(Etat le 3 octobre 2006)
 
 Préambule
 1
@@ -28,7 +28,7 @@ Préambule
 En reconnaissant pleinement à chaque Etat le droit souverain de réglementer ses
 télécommunications et compte tenu de l’importance croissante des télécommunications pour la sauvegarde de la paix et le développement économique et social de tous
 les Etats, les Etats parties à la présente Constitution, instrument fondamental de
-l’Union internationale des télécommunications, et à la Convention de l’Union internationale des télécommunications2 (ci-après désignée «la Convention») qui la complète, aux fins de faciliter les relations pacifiques et la coopération internationale
+l’Union internationale des télécommunications, et à la Convention de l’Union internationale des télécommunications3 (ci-après désignée «la Convention») qui la complète, aux fins de faciliter les relations pacifiques et la coopération internationale
 entre les peuples ainsi que le développement économique et social par le bon fonctionnement des télécommunications, sont convenus de ce qui suit:
 
 Chapitre I
@@ -62,27 +62,30 @@ c)
 de favoriser le développement de moyens techniques et leur exploitation la
 plus efficace, en vue d’augmenter le rendement des services de télécommunication, d’accroître leur utilité et de généraliser le plus possible leur utilisation par le public;
 
-6
-
-d)
-
-de s’efforcer d’étendre les avantages des nouvelles technologies de télécommunication à tous les habitants de la planète;
-
 RO 1996 1255; FF 1994 I 1154
 1
-RO 1996 1254
+Modifiée par l'Instrument d'amendement adopté le 18 oct. 2002 et en vigueur pour la
+Suisse depuis le 17 janv. 2006 (RS 0.784.011).
 2
+RO 1996 1254
+3
 RS 0.784.02
 
 1
 
 0.784.01
 
+Télécommunications
+
+6
+
+d)
+
+de s’efforcer d’étendre les avantages des nouvelles technologies de télécommunication à tous les habitants de la planète;
+
 7
 
 e)
-
-Télécommunications
 
 de promouvoir l’utilisation des services de télécommunication en vue de faciliter les relations pacifiques;
 
@@ -327,14 +330,15 @@ Exécution des instruments de l’Union
 
 1. Les Membres sont tenus de se conformer aux dispositions de la présente Constitution, de la Convention et des Règlements administratifs dans tous les bureaux et
 dans toutes les stations de télécommunication établis ou exploités par eux et qui
-assurent des services internationaux ou qui peuvent causer des brouillages préjudiciables aux services de radiocommunication d’autres pays, sauf en ce qui concerne
-les services qui échappent à ces obligations en vertu des dispositions de l’article 48
+
 4
 
 Union internationale des télécommunications - Constitution
 
 0.784.01
 
+assurent des services internationaux ou qui peuvent causer des brouillages préjudiciables aux services de radiocommunication d’autres pays, sauf en ce qui concerne
+les services qui échappent à ces obligations en vertu des dispositions de l’article 48
 de la présente Constitution.
 38
 
@@ -344,14 +348,13 @@ et des Règlements administratifs aux exploitations autorisées par eux à étab
 exploiter des télécommunications et qui assurent des services internationaux ou
 exploitent des stations pouvant causer des brouillages préjudiciables aux services de
 radiocommunication d’autres pays.
+Art. 7
 
 39
 
-L’Union comprend:
-
-Art. 7
-
 Structure de l’Union
+
+L’Union comprend:
 
 40
 
@@ -416,22 +419,14 @@ a)
 détermine les principes généraux permettant de satisfaire l’objet de l’Union
 énoncé à l’article 1 de la présente Constitution;
 
-503
+504
 
 b)
 
 après examen des rapports établis par le Conseil sur l’activité de l’Union depuis la dernière Conférence de plénipotentiaires ainsi que sur la politique et
 la planification stratégiques recommandées pour l’Union, adopte toutes décisions qu’elle considère appropriées;
 
-51
-
-c)
-
-établit les bases du budget de l’Union et fixe, compte tenu des décisions prises sur la base des rapports mentionnés au numéro 50 ci-dessus, le plafond
-de ses dépenses pour la période allant jusqu’à la prochaine Conférence de
-plénipotentiaires, après avoir examiné tous les aspects pertinents de l’activité
-
-3
+4
 
 Amendé à Kyoto le 14 oct. 1994; entré en vigueur pour la Suisse le 14 mars 1996.
 Le texte de ces amendements n’est pas publié dans le RO.
@@ -444,7 +439,15 @@ Rue de l’Avenir 44, case postale, 2501 Bienne.
 
 Télécommunications
 
+51
+
+c)
+
+établit les bases du budget de l’Union et fixe, compte tenu des décisions prises sur la base des rapports mentionnés au numéro 50 ci-dessus, le plafond
+de ses dépenses pour la période allant jusqu’à la prochaine Conférence de
+plénipotentiaires, après avoir examiné tous les aspects pertinents de l’activité
 de l’Union durant cette période;
+
 52
 
 d)
@@ -476,7 +479,7 @@ h)
 
 élit les membres du Comité du Règlement des radiocommunications;
 
-574
+575
 
 i)
 
@@ -491,7 +494,7 @@ j)
 conclut ou révise, le cas échéant, les accords entre l’Union et d’autres organisations internationales, examine tout accord provisoire conclu par le Conseil au nom de l’Union avec de telles organisations et lui donne la suite
 qu’elle juge appropriée;
 
-595
+596
 
 k)
 
@@ -509,9 +512,9 @@ Conférence de plénipotentiaires veille à ce que:
 
 a)
 
-4
-
 5
+
+6
 
 6
 
@@ -532,7 +535,7 @@ Union internationale des télécommunications - Constitution
 
 0.784.01
 
-626
+627
 
 b)
 
@@ -542,7 +545,7 @@ tous ressortissants de Membres différents et que, lors de leur élection, il so
 dûment tenu compte d’une répartition géographique équitable entre les régions du monde; en ce qui concerne les fonctionnaires élus, il faudrait en outre tenir dûment compte des principes énoncés au numéro 154 de la présente
 Constitution;
 
-637
+638
 
 c)
 
@@ -591,9 +594,9 @@ qui lui sont assignées par la Conférence de plénipotentiaires.
 
 (2) Il examine les grandes questions de politique des télécommunications conformément aux directives générales de la Conférence de plénipotentiaires
 afin que les orientations politiques et la stratégie de l’Union soient parfaitement adaptées à l’évolution constante de l’environnement des télécommunications.
-6
-
 7
+
+8
 
 Amendé à Kyoto le 14 oct. 1994; entré en vigueur pour la Suisse le 14 mars 1996.
 Le texte de ces amendements n’est pas publié dans le RO.
@@ -1314,7 +1317,7 @@ Union internationale des télécommunications - Constitution
 
 0.784.01
 
-1638
+1639
 
 (4) La classe de contribution choisie par chaque Membre, conformément au
 numéro 161 ou au numéro 162 ci-dessus, est applicable seulement à partir du
@@ -1368,19 +1371,14 @@ années précédentes.
 et organisations visées au numéro 159 ci-dessus et d’autres organisations internationales figurent dans la Convention.
 Art. 29
 
-Langues
-
 171
+
+Langues
 
 1. (1) L’Union a pour langues officielles et de travail: l’anglais, l’arabe, le chinois,
 l’espagnol, le français et le russe.
 
-172
-
-(2) Ces langues sont utilisées, conformément aux décisions pertinentes de la
-Conférence de plénipotentiaires, pour l’établissement et la publication de
-documents et de textes de l’Union, dans des versions équivalentes par leur
-8
+9
 
 Amendé à Kyoto le 14 oct. 1994; entré en vigueur pour la Suisse le 14 mars 1996.
 Le texte de ces amendements n’est pas publié dans le RO.
@@ -1393,27 +1391,42 @@ Rue de l’Avenir 44, case postale, 2501 Bienne.
 
 Télécommunications
 
+172
+
+(2) Ces langues sont utilisées, conformément aux décisions pertinentes de la
+Conférence de plénipotentiaires, pour l’établissement et la publication de
+documents et de textes de l’Union, dans des versions équivalentes par leur
 forme et leur teneur, ainsi que pour l’interprétation réciproque pendant les
 conférences et réunions de l’Union.
+
 173
-174
 
 (3) En cas de divergence ou de contestation, le texte français fait foi.
+
+174
+
 2. Lorsque tous les participants à une conférence ou à une réunion conviennent de
 cette procédure, les débats peuvent avoir lieu dans un nombre de langues inférieur à
 celui mentionné ci-dessus.
-Art. 30
-
-Siège de l’Union
 
 175
 
 L’Union a son siège à Genève.
 
+Art. 30
+
+Art. 31
 176
+
+Siège de l’Union
+
+Capacité juridique de l’Union
 
 L’Union jouit, sur le territoire de chacun de ses Membres, de la capacité juridique
 qui lui est nécessaire pour exercer ses fonctions et atteindre ses objectifs.
+Art. 32
+
+Règlement intérieur des conférences et autres réunions
 
 177
 
@@ -1425,41 +1438,36 @@ et réunions de l’Union appliquent le règlement intérieur figurant dans la C
 2. Les conférences et le Conseil peuvent adopter les règles qu’ils jugent indispensables en complément de celles du règlement intérieur. Toutefois, ces règles complémentaires doivent être compatibles avec les dispositions de la présente Constitution
 et de la Convention; s’il s’agit de règles complémentaires adoptées par des conférences, elles sont publiées comme documents de ces dernières.
 
-Art. 31
-
-Art. 32
-
-Capacité juridique de l’Union
-
-Règlement intérieur des conférences et autres réunions
-
 Chapitre VI
 Dispositions générales relatives aux télécommunications
 Art. 33
 179
 
+Droit du public à utiliser le service international
+de télécommunication
+
 Les Membres reconnaissent au public le droit de correspondre au moyen du service
 international de correspondance publique. Les services, les taxes et les garanties sont
 les mêmes pour tous les usagers, dans chaque catégorie de correspondance, sans
 priorité ni préférence quelconque.
+
+18
+
+Union internationale des télécommunications - Constitution
+
 Art. 34
 
-180
-
-Droit du public à utiliser le service international
-de télécommunication
+0.784.01
 
 Arrêt des télécommunications
+
+180
 
 1. Les Membres se réservent le droit d’arrêter la transmission de tout télégramme
 privé qui paraîtrait dangereux pour la sûreté de l’Etat ou contraire à ses lois, à
 l’ordre public ou aux bonnes mœurs, à charge d’aviser immédiatement le bureau
 d’origine de l’arrêt total du télégramme ou d’une partie quelconque de celui-ci, sauf
 dans le cas où cette notification paraîtrait dangereuse pour la sûreté de l’Etat.
-
-18
-
-Union internationale des télécommunications - Constitution
 
 181
 
@@ -1469,18 +1477,15 @@ Art. 35
 
 182
 
+Art. 36
+183
+
 Suspension du service
 
 Chaque Membre se réserve le droit de suspendre le service international de télécommunication, soit d’une manière générale, soit seulement pour certaines relations
 ou pour certaines natures de correspondances de départ, d’arrivée ou de transit, à
 charge pour lui d’en aviser immédiatement chacun des autres Membres par
 l’intermédiaire du Secrétaire général.
-Art. 36
-
-183
-
-0.784.01
-
 Responsabilité
 
 Les Membres n’acceptent aucune responsabilité à l’égard des usagers des services
@@ -1522,43 +1527,50 @@ scientifiques et techniques.
 3. Les Membres assurent la sauvegarde de ces voies et installations dans les limites
 de leur juridiction.
 
+19
+
+0.784.01
+
 189
 
 4. A moins d’arrangements particuliers fixant d’autres conditions, tous les Membres
 prennent les mesures utiles pour assurer la maintenance de celles des sections de
 circuits internationaux de télécommunication qui sont comprises dans les limites de
 leur contrôle.
-
-19
-
-0.784.01
 Art. 39
+
 190
 
-Télécommunications
+Priorité des télécommunications d’Etat
+
+Sous réserve des dispositions des articles 40 et 46 de la présente Constitution, les
+télécommunications d’Etat (voir l’annexe à la présente Constitution, numéro 1014)
+jouissent d’un droit de priorité sur les autres télécommunications, dans la mesure du
+possible, lorsque la demande en est faite spécifiquement par l’intéressé.
+Art. 42
+
+193
+
+Priorité des télécommunications relatives à la sécurité
+de la vie humaine
+
+Les services internationaux de télécommunication doivent accorder la priorité absolue à toutes les télécommunications relatives à la sécurité de la vie humaine en mer,
+sur terre, dans les airs et dans l’espace extra-atmosphérique, ainsi qu’aux télécommunications épidémiologiques d’urgence exceptionnelle de l’Organisation mondiale
+de la santé.
+Art. 41
+
+192
 
 Notification des contraventions
 
 Afin de faciliter l’application des dispositions de l’article 6 de la présente Constitution, les Membres s’engagent à se renseigner mutuellement au sujet des contraventions aux dispositions de la présente Constitution, de la Convention et des Règlements administratifs.
 Art. 40
 
-Priorité des télécommunications relatives à la sécurité
-de la vie humaine
-
 191
 
-Les services internationaux de télécommunication doivent accorder la priorité absolue à toutes les télécommunications relatives à la sécurité de la vie humaine en mer,
-sur terre, dans les airs et dans l’espace extra-atmosphérique, ainsi qu’aux télécommunications épidémiologiques d’urgence exceptionnelle de l’Organisation mondiale
-de la santé.
+Télécommunications
 
-192
-
-Sous réserve des dispositions des articles 40 et 46 de la présente Constitution, les
-télécommunications d’Etat (voir l’annexe à la présente Constitution, numéro 1014)
-jouissent d’un droit de priorité sur les autres télécommunications, dans la mesure du
-possible, lorsque la demande en est faite spécifiquement par l’intéressé.
-
-193
+Arrangements particuliers
 
 Les Membres se réservent, pour eux-mêmes, pour les exploitations reconnues par
 eux et pour d’autres exploitations dûment autorisées à cet effet, la faculté de conclure des arrangements particuliers sur des questions de télécommunication qui
@@ -1568,16 +1580,14 @@ ou des Règlements administratifs, en ce qui concerne les brouillages préjudici
 que leur mise à exécution serait susceptible de causer aux services de radiocommunication des autres Membres, et en général en ce qui concerne les préjudices techniques que cette mise à exécution pourrait causer à l’exploitation d’autres services de
 télécommunication des autres Membres.
 
-Art. 41
+20
 
-Art. 42
+Union internationale des télécommunications - Constitution
 
 Art. 43
 194
 
-Priorité des télécommunications d’Etat
-
-Arrangements particuliers
+0.784.01
 
 Conférences régionales, arrangements régionaux,
 organisations régionales
@@ -1587,12 +1597,6 @@ des arrangements régionaux et de créer des organisations régionales, en vue d
 régler des questions de télécommunication susceptibles d’être traitées sur un plan
 régional. Les arrangements régionaux ne doivent pas être en contradiction avec la
 présente Constitution ou la Convention.
-
-20
-
-Union internationale des télécommunications - Constitution
-
-0.784.01
 
 Chapitre VII
 Dispositions spéciales relatives aux radiocommunications
@@ -1636,35 +1640,32 @@ numéro 197 ci-dessus.
 
 Art. 45
 
+Brouillages préjudiciables
+
+21
+
+0.784.01
 Art. 46
 200
 
-Brouillages préjudiciables
+Télécommunications
 
 Appels et messages de détresse
 
 Les stations de radiocommunication sont obligées d’accepter en priorité absolue les
 appels et messages de détresse quelle qu’en soit la provenance, de répondre de
 même a ces messages et d’y donner immédiatement la suite qu’ils requièrent.
-
-21
-
-0.784.01
 Art. 47
-201
-
-Télécommunications
 
 Signaux de détresse, d’urgence, de sécurité ou d’identification
 faux ou trompeurs
+
+201
 
 Les Membres s’engagent à prendre les mesures utiles pour réprimer la transmission
 ou la mise en circulation de signaux de détresse, d’urgence, de sécurité ou
 d’identification faux ou trompeurs, et à collaborer en vue de localiser et d’identifier
 les stations sous leur juridiction qui émettent de tels signaux.
-Art. 48
-
-Installations des services de défense nationale
 
 202
 
@@ -1684,28 +1685,36 @@ Règlements administratifs concernant les types d’émission et les fréquences
 publique ou aux autres services régis par les Règlements administratifs, elles doivent
 se conformer, en général, aux prescriptions réglementaires applicables à ces services.
 
+Art. 48
+
+Installations des services de défense nationale
+
 Chapitre VIII
 Relations avec l’Organisation des Nations Unies, les autres
 organisations internationales et les Etats non-Membres
 Art. 49
-
-Relations avec l’Organisation des Nations Unies
-
 205
 
 Les relations entre l’Organisation des Nations Unies et l’Union internationale des
 télécommunications sont définies dans l’Accord conclu entre ces deux organisations.
+Art. 50
 
 206
 
+Relations avec l’Organisation des Nations Unies
+
+Relations avec les autres organisations internationales
+
 Afin d’aider à la réalisation d’une entière coordination internationale dans le domaine des télécommunications, l’Union collabore avec les organisations internationales qui ont des intérêts et des activités connexes.
 
-Art. 50
+22
+
+Union internationale des télécommunications - Constitution
 
 Art. 51
 207
 
-Relations avec les autres organisations internationales
+0.784.01
 
 Relations avec des Etats non-Membres
 
@@ -1713,12 +1722,6 @@ Tous les Membres se réservent, pour eux-mêmes et pour les exploitations reconn
 la faculté de fixer les conditions dans lesquelles ils admettent les télécommunications échangées avec un Etat qui n’est pas Membre de l’Union. Si une télécommunication originaire d’un tel Etat est acceptée par un Membre, elle doit être transmise
 et, pour autant qu’elle emprunte les voies de télécommunication d’un Membre, les
 dispositions obligatoires de la présente Constitution, de la Convention et des Règlements administratifs ainsi que les taxes normales lui sont appliquées.
-
-22
-
-Union internationale des télécommunications - Constitution
-
-0.784.01
 
 Chapitre IX
 Dispositions finales
@@ -1754,7 +1757,13 @@ affectés.
 3. Après l’entrée en vigueur de la présente Constitution et de la Convention conformément à l’article 58 de la présente Constitution, un instrument de ratification,
 d’acceptation ou d’approbation prend effet à la date de dépôt auprès du Secrétaire
 général.
+
+23
+
+0.784.01
 Art. 53
+
+Télécommunications
 
 Adhésion
 
@@ -1776,13 +1785,7 @@ chacun d’eux une copie authentifiée de celui-ci.
 3. Après l’entrée en vigueur de la présente Constitution et de la Convention conformément à l’article 58 de la présente Constitution, un instrument d’adhésion prend
 effet à la date de dépôt auprès du Secrétaire général, à moins que ledit instrument
 n’en dispose autrement.
-
-23
-
-0.784.01
 Art. 54
-
-Télécommunications
 
 Règlements administratifs
 
@@ -1829,6 +1832,12 @@ b)
 
 pendant soixante jours après réception par le Secrétaire général de la notification du Membre l’informant qu’il ne consent pas à être lié par une telle révision.
 
+24
+
+Union internationale des télécommunications - Constitution
+
+0.784.01
+
 221
 
 5. Si le Secrétaire général n’a reçu, en vertu des numéros 219 ou 220 ci-dessus,
@@ -1851,16 +1860,6 @@ révision.
 
 7. Le Secrétaire général informe promptement les Membres de toute notification
 reçue en vertu du présent article.
-
-24
-
-Union internationale des télécommunications - Constitution
-
-Art. 55
-
-0.784.01
-
-Dispositions pour amender la présente Constitution
 
 224
 
@@ -1899,10 +1898,20 @@ les paragraphes précédents du présent article, qui prévalent, n’en dispose
 6. Tous les amendements à la présente Constitution adoptés par une Conférence de
 plénipotentiaires entrent en vigueur, à une date fixée par la Conférence, dans leur
 totalité et sous la forme d’un instrument d’amendement unique, entre les Membres
+
+Art. 55
+
+Dispositions pour amender la présente Constitution
+
+25
+
+0.784.01
+
+Télécommunications
+
 qui auront déposé avant cette date leur instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion à la présente Constitution et à l’instrument d’amendement. La ratification, l’acceptation, l’approbation ou l’adhésion à une partie
 seulement de cet instrument d’amendement est exclue.
-
 230
 
 7. Le Secrétaire général notifie à tous les Membres le dépôt de chaque instrument de
@@ -1917,19 +1926,9 @@ présente Constitution, s’applique à la Constitution amendée.
 232
 
 9. Après l’entrée en vigueur d’un tel instrument d’amendement, le Secrétaire général
-l’enregistre auprès du Secrétariat de l’Organisation des Nations Unies, conformément aux dispositions de l’article 102 de la Charte des Nations Unies9. Le numéro
+l’enregistre auprès du Secrétariat de l’Organisation des Nations Unies, conformément aux dispositions de l’article 102 de la Charte des Nations Unies10. Le numéro
 241 de la présente Constitution s’applique également à tout instrument d’amendement.
-
-9
-
-RS 0.120
-
-25
-
-0.784.01
 Art. 56
-
-Télécommunications
 
 Règlement des différends
 
@@ -1951,6 +1950,9 @@ partie dans un différend, peut avoir recours à l’arbitrage, conformément à
 3. Le Protocole facultatif concernant le règlement obligatoire des différends relatifs
 à la présente Constitution, à la Convention et aux Règlements administratifs est
 applicable entre les Membres parties à ce Protocole.
+Art. 57
+
+Dénonciation de la présente Constitution et de la Convention
 
 236
 
@@ -1965,11 +1967,17 @@ de cette notification, le Secrétaire général en avise les autres Membres.
 2. Une telle dénonciation produit son effet à l’expiration d’une période d’une année
 à partir de la date à laquelle le Secrétaire général en a reçu notification.
 
-Art. 57
+10
+
+26
+
+RS 0.120
+
+Union internationale des télécommunications - Constitution
 
 Art. 58
 
-Dénonciation de la présente Constitution et de la Convention
+0.784.01
 
 Entrée en vigueur et questions connexes
 
@@ -1982,11 +1990,11 @@ d’acceptation, d’approbation ou d’adhésion.
 239
 
 2. A la date d’entrée en vigueur spécifiée au numéro 238 ci-dessus, la présente
-Constitution et la Convention abrogeront et remplaceront, entre les parties, la Convention internationale des télécommunications de Nairobi (1982)10.
+Constitution et la Convention abrogeront et remplaceront, entre les parties, la Convention internationale des télécommunications de Nairobi (1982)11.
 
 240
 
-3. Conformément aux dispositions de l’article 102 de la Charte des Nations Unies11,
+3. Conformément aux dispositions de l’article 102 de la Charte des Nations Unies12,
 le Secrétaire général de l’Union enregistrera la présente Constitution et la Convention auprès du Secrétariat de l’Organisation des Nations Unies.
 
 241
@@ -1999,24 +2007,17 @@ copie certifiée conforme à chacun des Membres signataires.
 242
 
 5. En cas de divergence entre les textes de la présente Constitution et de la Convention dans les différentes langues, le texte français fait foi.
-
-10
-11
-
-26
-
-RS 0.784.16
-RS 0.120
-
-Union internationale des télécommunications - Constitution
-
-0.784.01
-
 En foi de quoi, les Plénipotentiaires soussignés ont signé l’original de la présente
 Constitution de l’Union internationale des télécommunications et l’original de la
 Convention de l’Union internationale des télécommunications.
 Fait à Genève, le 22 décembre 1992.
 (Suivent les signatures)
+
+11
+12
+
+RS 0.784.16
+RS 0.120
 
 27
 
@@ -3144,6 +3145,6 @@ Entrée en vigueur
 Réserves et déclarations.
 Les déclarations et les réserves faites à la fin de la Conférence de plénipotentiaires
 additionnelle de l’Union internationale des télécommunications font partie des Actes
-finals de la Conférence. Elles ne sont pas publiées au RO.Les textes en français, en
+finals de la Conférence. Elles ne sont pas publiées au RO. Les textes en français, en
 allemand et en anglais pourront être obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
