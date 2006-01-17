@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Deuxième protocole facultatif du 15 décembre 1989 se rapportant au Pacte international relatif aux droits civils et politiques, visant à abolir la peine de mort"
 lang: "fr"
-version: "2003-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20030821/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20030821-fr-pdf-a.pdf"
+version: "2006-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20060118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20060118-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,13 +22,14 @@ Approuvé par l’Assemblée fédérale le 17 décembre 19931
 Instrument d’adhésion déposé par la Suisse le 16 juin 1994
 Entré en vigueur pour la Suisse le 16 septembre 1994
 
-(Etat le 11 novembre 2003)
+(Etat le 2 mai 2006)
 
 Les Etats parties au présent Protocole,
 Convaincus que l’abolition de la peine de mort contribue à promouvoir la dignité
 humaine et le développement progressif des droits de l’homme,
 Rappelant l’article 3 de la Déclaration universelle des droits de l’homme adoptée le
-10 décembre 1948,, ainsi que l’article 6 du Pacte international relatif aux droits civils et politiques adopté le 16 décembre 19662,
+10 décembre 1948, ainsi que l’article 6 du Pacte international relatif aux droits civils
+et politiques adopté le 16 décembre 19662,
 Notant que l’article 6 du Pacte international relatif aux droits civils et politiques se
 réfère à l’abolition de la peine de mort en des termes qui suggèrent sans ambiguïté
 que l’abolition de cette peine est souhaitable,
@@ -107,10 +108,9 @@ Art. 8
 1. Le présent Protocole entrera en vigueur trois mois après la date du dépôt auprès
 du Secrétaire général de l’Organisation des Nations Unies du dixième instrument de
 ratification ou d’adhésion.
-2. Pour chacun des Etats qui ratifieront le présent Protocole ou y adhéreront après
-le dépôt du dixième instrument de ratification ou d’adhésion, ledit Protocole entrera
-en vigueur trois mois après la date du dépôt par cet Etat de son instrument de
-ratification ou d’adhésion.
+2. Pour chacun des Etats qui ratifieront le présent Protocole ou y adhéreront après le
+dépôt du dixième instrument de ratification ou d’adhésion, ledit Protocole entrera en
+vigueur trois mois après la date du dépôt par cet Etat de son instrument de ratification ou d’adhésion.
 Art. 9
 Les dispositions du présent Protocole s’appliquent, sans limitation ni exception aucune, à toutes les unités constitutives de Etats fédératifs.
 Art. 10
@@ -147,20 +147,21 @@ certifiée conforme du présent Protocole à tous les Etats visés à l’articl
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application du protocole le 21 août 2003
+Champ d’application le 18 janvier 20063
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Afrique du Sud
-Allemagne*
+Allemagne**
 Australie
 Autriche
 Azerbaïdjan*
 Belgique
 Bosnie et Herzégovine
 Bulgarie
+Canada
 Cap-Vert
 Chypre
 Colombie
@@ -170,13 +171,15 @@ Danemark
 Djibouti
 Equateur
 Espagne
-Finlande*
+Estonie
+Finlande**
 Géorgie
 Grèce*
 Hongrie
 Irlande
 Islande
 Italie
+Libéria
 Liechtenstein
 Lituanie
 Luxembourg
@@ -190,12 +193,6 @@ Norvège
 Nouvelle-Zélande
 Panama
 Paraguay
-Pays-Bas*
-Antilles néerlandaises
-Aruba
-Portugal
-Roumanie
-Royaume-Uni
 
 28 août
 18 août
@@ -205,6 +202,7 @@ Royaume-Uni
 8 décembre
 16 mars
 10 août
+25 novembre
 19 mai
 10 septembre
 5 août
@@ -214,6 +212,7 @@ Royaume-Uni
 5 novembre
 23 février
 11 avril
+30 janvier
 4 avril
 22 mars
 5 mai
@@ -221,6 +220,7 @@ Royaume-Uni
 18 juin
 2 avril
 14 février
+16 septembre
 10 décembre
 27 mars
 12 février
@@ -234,12 +234,8 @@ Royaume-Uni
 22 février
 21 janvier
 18 août
-26 mars
-26 mars
-26 mars
-17 octobre
-27 février
-10 décembre
+
+3
 
 4
 
@@ -253,6 +249,7 @@ Entrée en vigueur
 1998
 2001
 1999
+2005 A
 2000 A
 1999 A
 1997 A
@@ -262,6 +259,7 @@ Entrée en vigueur
 2002 A
 1993 A
 1991
+2004 A
 1991
 1999 A
 1997 A
@@ -269,11 +267,12 @@ Entrée en vigueur
 1993 A
 1991
 1995
+2005 A
 1998 A
 2002
 1992
 1995 A
-1994
+1994 A
 2000 A
 1993 A
 1994 A
@@ -282,12 +281,6 @@ Entrée en vigueur
 1990
 1993 A
 2003 A
-1991
-1991
-1991
-1990
-1991
-1999
 
 28 novembre
 18 novembre
@@ -297,6 +290,7 @@ Entrée en vigueur
 8 mars
 16 juin
 10 novembre
+25 février
 19 août
 10 décembre
 5 novembre
@@ -306,6 +300,7 @@ Entrée en vigueur
 5 février
 23 mai
 11 juillet
+30 avril
 11 juillet
 22 juin
 5 août
@@ -313,6 +308,7 @@ Entrée en vigueur
 18 septembre
 11 juillet
 14 mai
+16 décembre
 10 mars
 27 juin
 12 mai
@@ -326,12 +322,9 @@ Entrée en vigueur
 11 juillet
 21 avril
 18 novembre
-11 juillet
-11 juillet
-11 juillet
-11 juillet
-11 juillet
-10 mars
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 2002
 1992
@@ -341,6 +334,7 @@ Entrée en vigueur
 1999
 2001
 1999
+2006
 2000
 1999
 1997
@@ -350,6 +344,7 @@ Entrée en vigueur
 2003
 1993
 1991
+2004
 1991
 1999
 1997
@@ -357,6 +352,7 @@ Entrée en vigueur
 1993
 1991
 1995
+2005
 1999
 2002
 1992
@@ -370,12 +366,6 @@ Entrée en vigueur
 1991
 1993
 2003
-1991
-1991
-1991
-1991
-1991
-2000
 
 0.103.22
 
@@ -386,74 +376,120 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pays-Bas**
+Antilles néerlandaises
+Aruba
+Portugal
+République tchèque
+Roumanie
+Royaume-Uni
 Guernesey
 Ile de Man
 Jersey
+Saint-Marin
 Serbie-et-Monténégro
 Seychelles
 Slovaquie
 Slovénie
-Suède*
+Suède**
 Suisse
+Timor-Leste
 Turkménistan
 Uruguay
 Venezuela
 
+26 mars
+26 mars
+26 mars
+17 octobre
+15 juin
+27 février
 10 décembre
 10 décembre
 10 décembre
+10 décembre
+17 août
 6 septembre
 15 décembre
 22 juin
 10 mars
 11 mai
 16 juin
+18 septembre
 11 janvier
 21 janvier
 22 février
 
-*
-
 Entrée en vigueur
 
+1991
+1991
+1991
+1990
+2004 A
+1991
 1999
 1999
 1999
+1999
+2004
 2001 A
 1994 A
 1999
 1994
 1990
 1994 A
+2003 A
 2000 A
 1993
 1993
 
+11 juillet
+11 juillet
+11 juillet
+11 juillet
+15 septembre
+11 juillet
 10 mars
 10 mars
 10 mars
+10 mars
+17 novembre
 6 décembre
 15 mars
 22 septembre
 10 juin
 11 juillet
 16 septembre
+18 décembre
 11 avril
 21 avril
 22 mai
 
+1991
+1991
+1991
+1991
+2004
+1991
 2000
 2000
 2000
+2000
+2004
 2001
 1995
 1999
 1994
 1991
 1994
+2003
 2000
 1993
 1993
+
+* Réserves et déclarations.
+** Objections.
 
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
 en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:

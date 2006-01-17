@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Zweites Fakultativprotokoll vom 15. Dezember 1989 zum Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe"
 lang: "de"
-version: "2003-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20030821/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20030821-de-pdf-a.pdf"
+version: "2006-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20060118/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20060118-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19932
 Schweizerische Beitrittsurkunde hinterlegt am 16. Juni 1994
 In Kraft getreten für die Schweiz am 16. September 1994
 
-(Stand am 11. November 2003)
+(Stand am 2. Mai 2006)
 
 Die Vertragsstaaten dieses Protokolls,
 im Vertrauen darauf, dass die Abschaffung der Todesstrafe zur Förderung der Menschenwürde und zur fortschreitenden Entwicklung der Menschenrechte beiträgt,
@@ -46,7 +46,8 @@ Art. 2
 
 AS 1994 2202; BBl 1993 I 995
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1994 2201
 3
@@ -102,7 +103,7 @@ werden kann, die den Pakt ratifiziert haben oder ihm beigetreten sind. Die Ratif
 Protokoll unterzeichnet haben oder ihm beigetreten sind, von der Hinterlegung jeder
 Ratifikations- oder Beitrittsurkunde.
 Art. 8
-1. Dieses Protokoll tritt drei Monate nach Hinterlegung der zehnten Ratifikationsoder Beitrittsurkunde beim Generalsektretär der Vereinten Nationen in Kraft.
+1. Dieses Protokoll tritt drei Monate nach Hinterlegung der zehnten Ratifikationsoder Beitrittsurkunde beim Generalsekretär der Vereinten Nationen in Kraft.
 2. Für jeden Staat, der nach Hinterlegung der zehnten Ratifikations- oder Beitrittsurkunde dieses Protokoll ratifiziert oder ihm beitritt, tritt es drei Monate nach Hinterlegung seiner eigenen Ratifikations- oder Beitrittsurkunde in Kraft.
 Art. 9
 Die Bestimmungen dieses Protokolls gelten ohne Einschränkung oder Ausnahme für
@@ -147,7 +148,7 @@ Paktes bezeichneten Staaten beglaubigte Abschriften dieses Protokolls.
 
 Abschaffung der Todesstrafe
 
-Geltungsbereich des Protokolls am 21. August 2003
+Geltungsbereich am 18. Januar 20064
 Vertragsstaaten
 
 Ratifikation
@@ -160,18 +161,21 @@ Bosnien und Herzegowina
 Bulgarien
 Costa Rica
 Dänemark
-Deutschland*
+Deutschland**
 Dschibuti
 Ecuador
-Finnland*
+Estland
+Finnland**
 Georgien
 Griechenland*
 Irland
 Island
 Italien
+Kanada
 Kap Verde
 Kolumbien
 Kroatien
+Liberia
 Liechtenstein
 Litauen
 Luxemburg
@@ -182,7 +186,7 @@ Mosambik
 Namibia
 Nepal
 Neuseeland
-Niederlande*
+Niederlande**
 Aruba
 Niederländische Antillen
 Norwegen
@@ -190,12 +194,6 @@ Norwegen
 Panama
 Paraguay
 Portugal
-Rumänien
-Schweiz
-Schweden*
-Serbien und Montenegro
-Seychellen
-Slowakei
 
 22. Januar
 2. Oktober
@@ -207,15 +205,18 @@ Slowakei
 18. August
 5. November
 23. Februar
+30. Januar
 4. April
 22. März
 5. Mai
 18. Juni
 2. April
 14. Februar
+25. November
 19. Mai
 5. August
 12. Oktober
+16. September
 10. Dezember
 27. März
 12. Februar
@@ -234,14 +235,10 @@ Slowakei
 21. Januar
 18. August
 17. Oktober
-27. Februar
-16. Juni
-11. Mai
-6. September
-15. Dezember
-22. Juni
 
-In-Kraft-Treten
+4
+
+Inkrafttreten
 
 1999 B
 1990 B
@@ -253,15 +250,18 @@ In-Kraft-Treten
 1992
 2002 B
 1993 B
+2004 B
 1991
 1999 B
 1997 B
 1993 B
 1991
 1995
+2005 B
 2000 B
 1997 B
 1995 B
+2005 B
 1998 B
 2002
 1992
@@ -280,12 +280,6 @@ In-Kraft-Treten
 1993 B
 2003 B
 1990
-1991
-1994 B
-1990
-2001 B
-1994 B
-1999
 
 22. April
 11. Juli
@@ -297,19 +291,22 @@ In-Kraft-Treten
 18. November
 5. Februar
 23. Mai
+30. April
 11. Juli
 22. Juni
 5. August
 18. September
 11. Juli
 14. Mai
+25. Februar
 19. August
 5. November
 12. Januar
+16. Dezember
 10. März
 27. Juni
 12. Mai
-29. April
+29. März
 26. April
 28. Juni
 21. Oktober
@@ -324,12 +321,6 @@ In-Kraft-Treten
 21. April
 18. November
 11. Juli
-11. Juli
-16. September
-11. Juli
-6. Dezember
-15. März
-22. September
 
 1999
 1991
@@ -341,15 +332,18 @@ In-Kraft-Treten
 1992
 2003
 1993
+2004
 1991
 1999
 1997
 1993
 1991
 1995
+2006
 2000
 1997
 1996
+2005
 1999
 2002
 1992
@@ -368,12 +362,10 @@ In-Kraft-Treten
 1993
 2003
 1991
-1991
-1994
-1991
-2001
-1995
-1999
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 5
 
 0.103.22
@@ -385,9 +377,18 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Rumänien
+San Marino
+Schweden**
+Schweiz
+Serbien und Montenegro
+Seychellen
+Slowakei
 Slowenien
 Spanien
 Südafrika
+Timor-Leste
+Tschechische Republik
 Turkmenistan
 Ungarn
 Uruguay
@@ -398,9 +399,18 @@ Insel Man
 Jersey
 Zypern
 
+27. Februar
+17. August
+11. Mai
+16. Juni
+6. September
+15. Dezember
+22. Juni
 10. März
 11. April
 28. August
+18. September
+15. Juni
 11. Januar
 24. Februar
 21. Januar
@@ -412,14 +422,24 @@ Zypern
 10. September
 
 *
+**
 
 6
 
-In-Kraft-Treten
+Inkrafttreten
 
+1991
+2004
+1990
+1994 B
+2001 B
+1994 B
+1999
 1994
 1991
 2002 B
+2003 B
+2004 B
 2000 B
 1994 B
 1993
@@ -430,9 +450,18 @@ In-Kraft-Treten
 1999
 1999 B
 
+11. Juli
+17. November
+11. Juli
+16. September
+6. Dezember
+15. März
+22. September
 10. Juni
 11. Juli
 28. November
+18. Dezember
+15. September
 11. April
 24. Mai
 21. April
@@ -443,9 +472,18 @@ In-Kraft-Treten
 10. März
 10. Dezember
 
+1991
+2004
+1991
+1994
+2001
+1995
+1999
 1994
 1991
 2002
+2003
+2004
 2000
 1994
 1993
@@ -456,6 +494,8 @@ In-Kraft-Treten
 2000
 1999
 
+Vorbehalte und Erklärungen.
+Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
