@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Secondo protocollo facoltativo al Patto internazionale relativo ai diritti civili e politici, volto ad abolire la pena di morte, del 15 dicembre 1989"
 lang: "it"
-version: "2003-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20030821/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20030821-it-pdf-a.pdf"
+version: "2006-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20060118/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20060118-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 17 dicembre 19932
 Istrumento di adesione depositato dalla Svizzera il 16 giugno 1994
 Entrato in vigore per la Svizzera il 16 settembre 1994
 
-(Stato 11 novembre 2003)
+(Stato 2 maggio 2006)
 
 Gli Stati parte al presente Protocollo,
 Persuasi che l’abolizione della pena di morte contribuisca a promuovere la dignità
@@ -37,11 +37,12 @@ Animati dal desiderio d’assumere, con il presente Protocollo, l’impegno inte
 Hanno convenuto quanto segue:
 Art. 1
 1. Nessuna persona soggetta alla giurisdizione di uno Stato parte al presente Protocollo può essere giustiziata.
-2. Ogni Stato parte adotta tutte le misure necessarie ai fini dell’abolizione della
-pena di morte nella sua giurisdizione.
+2. Ogni Stato parte adotta tutte le misure necessarie ai fini dell’abolizione della pena
+di morte nella sua giurisdizione.
 Art. 2
-1. Non è ammessa alcuna riserva al presente Protocollo, fatta salva quella formulata in occasione della ratifica o dell’adesione, che prevede l’applicazione della pena
-di morte in tempo di guerra a seguito di una condanna per un crimine di carattere
+1. Non è ammessa alcuna riserva al presente Protocollo, fatta salva quella formulata
+in occasione della ratifica o dell’adesione, che prevede l’applicazione della pena di
+morte in tempo di guerra a seguito di una condanna per un crimine di carattere
 militare, di estrema gravità, commesso in tempo di guerra.
 RU 1994 2202; FF 1993 I 787
 1
@@ -100,23 +101,20 @@ Diritti civili e politici
 0.103.22
 
 Art. 7
-1.
-
-Il presente Protocollo è aperto alla firma di ogni Stato firmatario del Patto7.
-
+1. Il presente Protocollo è aperto alla firma di ogni Stato firmatario del Patto7.
 2. Il presente Protocollo è soggetto alla ratifica di ogni Stato fra quelli che abbiano
 ratificato o aderito al Patto. Gli strumenti di ratifica saranno depositati presso il
 Segretario generale delle Nazioni Unite.
-3. Il presente Protocollo sarà aperto all’adesione di ogni Stato che abbia ratificato
-il Patto o che vi abbia aderito.
+3. Il presente Protocollo sarà aperto all’adesione di ogni Stato che abbia ratificato il
+Patto o che vi abbia aderito.
 4. L’adesione si effettuerà mediante deposito di uno strumento d’adesione presso il
 Segretario generale delle Nazioni Unite.
 5. Il Segretario generale delle Nazioni Unite informerà tutti gli Stati che hanno
 firmato o aderito al presente Protocollo del deposito di ogni strumento di ratifica o
 d’adesione.
 Art. 8
-1. li presente Protocollo entrerà in vigore tre mesi dopo la data dei deposito presso
-il Segretario generale delle Nazioni Unite del secondo strumento di ratifica o
+1. li presente Protocollo entrerà in vigore tre mesi dopo la data dei deposito presso il
+Segretario generale delle Nazioni Unite del secondo strumento di ratifica o
 d’adesione.
 2. Per ogni Stato che procederà alla ratifica o adesione successivamente al deposito
 del secondo strumento di ratifica o d’adesione, il presente Protocollo entrerà in
@@ -176,7 +174,7 @@ RS 0.103.2
 
 Diritti civili e politici
 
-Campo d'applicazione del protocollo il 21 agosto 2003
+Campo d’applicazione il 18 gennaio 200610
 Stati partecipanti
 
 Ratifica
@@ -186,8 +184,9 @@ Australia
 Austria
 Azerbaigian*
 Belgio
-Bosnia e Erzegovina
+Bosnia ed Erzegovina
 Bulgaria
+Canada
 Capo Verde
 Cipro
 Colombia
@@ -195,14 +194,16 @@ Costa Rica
 Croazia
 Danimarca
 Ecuador
-Finlandia*
+Estonia
+Finlandia**
 Georgia
-Germania*
+Germania**
 Gibuti
 Grecia*
 Irlanda
 Islanda
 Italia
+Liberia
 Liechtenstein
 Lituania
 Lussemburgo
@@ -214,17 +215,11 @@ Namibia
 Nepal
 Norvegia
 Nuova Zelanda
-Paesi Bassi*
-Antille olandesi
+Paesi Bassi**
+Antille Olandesi
 Aruba
 Panama
 Paraguay
-Portogallo
-Regno Unito
-Guernesey
-Isola di Man
-Jersey
-Romania
 
 2 ottobre
 2 marzo
@@ -232,6 +227,7 @@ Romania
 8 dicembre
 16 marzo
 10 agosto
+25 novembre
 19 maggio
 10 settembre
 5 agosto
@@ -239,6 +235,7 @@ Romania
 12 ottobre
 24 febbraio
 23 febbraio
+30 gennaio
 4 aprile
 22 marzo
 18 agosto
@@ -247,6 +244,7 @@ Romania
 18 giugno
 2 aprile
 14 febbraio
+16 settembre
 10 dicembre
 27 marzo
 12 febbraio
@@ -263,12 +261,8 @@ Romania
 26 marzo
 21 gennaio
 18 agosto
-17 ottobre
-10 dicembre
-10 dicembre
-10 dicembre
-10 dicembre
-27 febbraio
+
+10
 
 Entrata in vigore
 
@@ -278,6 +272,7 @@ Entrata in vigore
 1998
 2001
 1999
+2005 A
 2000 A
 1999 A
 1997 A
@@ -285,6 +280,7 @@ Entrata in vigore
 1995 A
 1994
 1993 A
+2004 A
 1991
 1999 A
 1992
@@ -293,6 +289,7 @@ Entrata in vigore
 1993 A
 1991
 1995
+2005 A
 1998 A
 2002
 1992
@@ -309,12 +306,6 @@ Entrata in vigore
 1991
 1993 A
 2003 A
-1990
-1999
-1999
-1999
-1999
-1991
 
 11 luglio
 2 giugno
@@ -322,6 +313,7 @@ Entrata in vigore
 8 marzo
 16 giugno
 10 novembre
+25 febbraio
 19 agosto
 10 dicembre
 5 novembre
@@ -329,6 +321,7 @@ Entrata in vigore
 12 gennaio
 24 maggio
 23 maggio
+30 aprile
 11 luglio
 22 giugno
 18 novembre
@@ -337,6 +330,7 @@ Entrata in vigore
 18 settembre
 11 luglio
 14 maggio
+16 dicembre
 10 marzo
 27 giugno
 12 maggio
@@ -353,12 +347,6 @@ Entrata in vigore
 11 luglio
 21 aprile
 18 novembre
-11 luglio
-10 marzo
-10 marzo
-10 marzo
-10 marzo
-11 luglio
 
 1991
 1993
@@ -366,6 +354,7 @@ Entrata in vigore
 1999
 2001
 1999
+2006
 2000
 1999
 1997
@@ -373,6 +362,7 @@ Entrata in vigore
 1996
 1994
 1993
+2004
 1991
 1999
 1992
@@ -381,6 +371,7 @@ Entrata in vigore
 1993
 1991
 1995
+2005
 1999
 2002
 1992
@@ -397,12 +388,10 @@ Entrata in vigore
 1991
 1993
 2003
-1991
-2000
-2000
-2000
-2000
-1991
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 5
 
 0.103.22
@@ -414,19 +403,36 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Seychelles
+Portogallo
+Regno Unito
+Guernesey
+Man, Isola di
+Jersey
+Repubblica Ceca
+Romania
+San Marino
+Seicelle
 Serbia e Montenegro
 Slovacchia
 Slovenia
 Spagna
 Sudafrica
-Svezia*
+Svezia**
 Svizzera
+Timor Est
 Turkmenistan
 Ungheria
 Uruguay
 Venezuela
 
+17 ottobre
+10 dicembre
+10 dicembre
+10 dicembre
+10 dicembre
+15 giugno
+27 febbraio
+17 agosto
 15 dicembre
 6 settembre
 22 giugno
@@ -435,17 +441,25 @@ Venezuela
 28 agosto
 11 maggio
 16 giugno
+18 settembre
 11 gennaio
 24 febbraio
 21 gennaio
 22 febbraio
 
-*
-
-6
+* Riserve e dichiarazioni.
+** Obiezioni.
 
 Entrata in vigore
 
+1990
+1999
+1999
+1999
+1999
+2004 A
+1991
+2004
 1994 A
 2001 A
 1999
@@ -454,11 +468,20 @@ Entrata in vigore
 2002 A
 1990
 1994 A
+2003 A
 2000 A
 1994 A
 1993
 1993
 
+11 luglio
+10 marzo
+10 marzo
+10 marzo
+10 marzo
+15 settembre
+11 luglio
+17 novembre
 15 marzo
 6 dicembre
 22 settembre
@@ -467,11 +490,20 @@ Entrata in vigore
 28 novembre
 11 luglio
 16 settembre
+18 dicembre
 11 aprile
 24 maggio
 21 aprile
 22 maggio
 
+1991
+2000
+2000
+2000
+2000
+2004
+1991
+2004
 1995
 2001
 1999
@@ -480,12 +512,15 @@ Entrata in vigore
 2002
 1991
 1994
+2003
 2000
 1994
 1993
 1993
 
-Le riserve, dichiarazioni e obbiezioni non sono pubblicate nella RU. I testi francese e
-inglese, possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ o ottenuti presso la Direzione del diritto internazionale pubblico
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francesi e inglesi
+possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+6
