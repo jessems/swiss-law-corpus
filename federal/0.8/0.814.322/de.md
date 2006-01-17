@@ -4,8 +4,8 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protokoll vom 28. September 1984 zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die langfristige Finanzierung des Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von luftverunreinigenden Stoffen in Europa (EMEP) (mit Anhang)"
 lang: "de"
-version: "2003-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20031024/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20031024-de-pdf-a.pdf"
+version: "2006-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20060118/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20060118-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Abgeschlossen in Genf am 28. September 1984
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juli 1985
 In Kraft getreten für die Schweiz am 28. Januar 1988
 
-(Stand am 13. Januar 2004)
+(Stand am 14. März 2006)
 
 Die Vertragsparteien
 unter Hinweis darauf, dass das Übereinkommen2 über weiträumige grenzüberschreitende Luftverunreinigung (im folgenden als «Übereinkommen» bezeichnet) am 16.
@@ -46,7 +46,8 @@ benötigt,
 in der Erkenntnis, dass das Übereinkommen keine Bestimmungen über die Finanzierung des EMEP enthält und dass es daher erforderlich ist, diesbezüglich angemessene Vorkehrungen zu treffen,
 AS 1988 867
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 SR 0.814.32
 
@@ -98,7 +99,8 @@ Lenkungsorgans des EMEP und vorbehaltlich der Zustimmung des Exekutivorgans
 2
 
 Diese internationalen Zentren sind zurzeit das Koordinierungszentrum für chemische
-Fragen, das Zentrum für meteorologische Synthesen Ost und das Zentrum für meteorologische Synthesen West.
+Fragen, das Zentrum für meteorologische Synthesen Ost und das Zentrum für
+meteorologische Synthesen West.
 
 Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1984
 
@@ -347,12 +349,15 @@ Bestandteil des Protokolls über die Finanzierung des EMEP.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich des Protokolls am 24. Oktober 2003
+Geltungsbereich am 18. Januar 20064
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Belarus
 Belgien
@@ -372,6 +377,7 @@ Kanada
 Kroatien
 Lettland
 Liechtenstein
+Litauen
 Luxemburg
 Malta
 Monaco
@@ -392,25 +398,18 @@ Tschechische Republik
 Türkei
 Ukraine
 Ungarn
-Vereinigte Staaten
-Vereinigtes Königreich
-Zypern
 
 4. Oktober
-5. August
-1. September
-26. September
-29. April
-7. Oktober
-7. Dezember
-
 1985
+5. August
 1987
-1993 N
+1. September 1993 N
+26. September 1986
+29. April
 1986
+7. Oktober
 1986
-1986
-2001 B
+7. Dezember 2001 B
 
 28. Januar
 28. Januar
@@ -420,6 +419,127 @@ Zypern
 28. Januar
 7. März
 
+17. Juli
+1986
+24. Juni
+1986
+30. Oktober
+1987
+24. Juni
+1988 B
+26. Juni
+1987
+12. Januar
+1989
+4. Dezember 1985
+21. September 1992 N
+18. Februar
+1997 B
+1. Mai
+1985 B
+7. November 2003 B
+24. August
+1987
+14. März
+1997 B
+27. August
+1999 B
+22. Oktober
+1985
+12. März
+1985
+4. Juni
+1987 B
+14. September 1988 B
+19. Januar
+1989 B
+28. April
+2003 B
+21. August
+1985
+12. August
+1985
+26. Juli
+1985
+12. März
+2001 N
+28. Mai
+1993 N
+6. Juli
+1992 N
+11. August
+1987 B
+30. September 1993 N
+20. Dezember 1985
+30. August
+1985
+8. Mai
+1985
+
+28. Januar
+1988
+28. Januar
+1988
+28. Januar
+1988
+22. September 1988
+28. Januar
+1988
+12. April
+1989
+28. Januar
+1988
+8. Oktober
+1991
+19. Mai
+1997
+28. Januar
+1988
+5. Februar
+2004
+28. Januar
+1988
+12. Juni
+1997
+25. November 1999
+28. Januar
+1988
+28. Januar
+1988
+28. Januar
+1988
+13. Dezember 1988
+19. April
+1989
+27. Juli
+2003
+28. Januar
+1988
+28. Januar
+1988
+28. Januar
+1988
+27. April
+1992
+1. Januar
+1993
+25. Juni
+1991
+28. Januar
+1988
+1. Januar
+1993
+28. Januar
+1988
+28. Januar
+1988
+28. Januar
+1988
+
+4
+
+8
+
 1988
 1988
 1992
@@ -428,142 +548,44 @@ Zypern
 1988
 2002
 
-17. Juli
-24. Juni
-30. Oktober
-24. Juni
-26. Juni
-12. Januar
-4. Dezember
-21. September
-18. Februar
-1. Mai
-24. August
-14. März
-27. August
-22. Oktober
-12. März
-4. Juni
-14. September
-19. Januar
-28. April
-21. August
-12. August
-26. Juli
-12. März
-28. Mai
-6. Juli
-11. August
-30. September
-20. Dezember
-30. August
-8. Mai
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
+Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1984
+
+0.814.322
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Vereinigte Staaten
+Vereinigtes Königreich
+Zypern
+
 29. Oktober
-12. August
-20. November
-
-1986
-1986
-1987
-1988 B
-1987
-1989
-1985
-1992 N
-1997 B
-1985 B
-1987
-1997 B
-1999 B
-1985
-1985
-1987 B
-1988 B
-1989 B
-2003 B
-1985
-1985
-1985
-2001 N
-1993 N
-1992 N
-1987 B
-1993 N
-1985
-1985
-1985
 1984
+12. August
 1985
-1991 B
+20. November 1991 B
 
-28. Januar
-28. Januar
-28. Januar
-22. September
-28. Januar
-12. April
-28. Januar
-8. Oktober
-19. Mai
-28. Januar
-28. Januar
-12. Juni
-25. November
-28. Januar
-28. Januar
-28. Januar
-13. Dezember
-19. April
-27. Juli
-28. Januar
-28. Januar
-28. Januar
-27. April
-1. Januar
-25. Juni
-28. Januar
-1. Januar
-28. Januar
-28. Januar
-28. Januar
 28. Januar
 28. Januar
 18. Februar
 
 1988
 1988
-1988
-1988
-1988
-1989
-1988
-1991
-1997
-1988
-1988
-1997
-1999
-1988
-1988
-1988
-1988
-1989
-2003
-1988
-1988
-1988
-1992
-1993
-1991
-1988
-1993
-1988
-1988
-1988
-1988
-1988
 1992
 
-8
+9
 
-In-Kraft-Treten
+0.814.322
+
+10
+
+Schutz des ökologischen Gleichgewichts
