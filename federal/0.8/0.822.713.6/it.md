@@ -4,14 +4,15 @@ sr: "0.822.713.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/428_430_432"
 title: "Convenzione n. 26 del 16 giugno 1928 concernente l'introduzione di metodi per la fissazione dei salari minimi"
 lang: "it"
-version: "2002-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/428_430_432/20020114/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-428_430_432-20020114-it-pdf-a.pdf"
+version: "2006-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/428_430_432/20060118/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-428_430_432-20060118-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
 0.822.713.6
+
 Convenzione n. 26
 concernente l’introduzione di metodi per la fissazione
 dei salari minimi
@@ -21,7 +22,7 @@ Ratificazione depositata dalla Svizzera il 7 maggio 19474
 Entrata in vigore per la Svizzera il 7 maggio 1948
 Emendata dalle Convenzioni n. 805 e 1166
 
-(Stato 2 aprile 2002)
+(Stato 14 marzo 2006)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal consiglio d’amministrazione dell’Ufficio internazionale del
@@ -32,32 +33,35 @@ sessione, e
 dopo aver deciso che queste proposte sarebbero state concretate in una Convenzione
 internazionale,
 adotta, in questo sedicesimo giorno del mese di giugno millenovecentoventotto, la
-Convenzione qui appresso che sarà denominata Convenzione sui metodi per la fissazione dei salari minimi, 1928, da sottoporre alla ratificazione dei membri dell’Organizzazione internazionale del Lavoro, conformemente alle disposizioni della
-Costituzione dell’Organizzazione internazionale del Lavoro:7
+Convenzione qui appresso che sarà denominata Convenzione sui metodi per la
+fissazione dei salari minimi, 1928, da sottoporre alla ratificazione dei membri
+dell’Organizzazione internazionale del Lavoro, conformemente alle disposizioni
+della Costituzione dell’Organizzazione internazionale del Lavoro:7
 
 CS 14 23; FF 1928 II 1146, 1938 II 197 ediz. ted. e 1928 II 1227, 1938 II 201 ediz. franc.
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
-La Convenzione è stata adottata nell’undicesima sessione della Conferenza generale dell’Organizzazione del Lavoro e firmata dal Presidente di questa sessione e dal Direttore
+La Conv. è stata adottata nell’undicesima sessione della Conferenza generale
+dell’Organizzazione del Lavoro e firmata dal Presidente di questa sessione e dal Direttore
 generale dell’Ufficio internazionale del Lavoro. I singoli Stati sono divenuti parte di
-questa Convenzione solo con il deposito del rispettivo strumento di ratificazione (art. 7).
-In seguito allo scioglimento della Socièta delle Nazioni e all’emendamente della Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute neccessarie alcune
-modificazioni alla presente Convenzione allo scopo di garantire l’esercizio delle funzioni
+questa Conv. solo con il deposito del rispettivo strumento di ratificazione (art. 7).
+In seguito allo scioglimento della Socièta delle Nazioni e all’emendamente della
+Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute neccessarie
+alcune modificazioni alla presente Conv. allo scopo di garantire l’esercizio delle funzioni
 di cancelleria affidate in precedenza al Segretario generale della Società delle Nazioni.
-Nel presente testo si è tenuto conto il queste modificazioni, introdotte alla Convenzione 9
-ottobre 1946 (RS 0.822.719.0)
+Nel presente testo si è tenuto conto il queste modificazioni, introdotte alla Conv. 9 ott.
+1946 (RS 0.822.719.0)
 3
 RU 63 431
 4
-Conformemente al DF d’approvazione, il Consiglio federale ha depositato lo strumento di
-ratificazione solo dopo l’entrata in vigore della LF 12 dic. 1940 sul lavoro a domicilio
-[CS 2 193, 8 223; RU 1951 1273 art. 14 cpv. 2; 1966 57 art. 58; 1971 1461; RS 822.31,
-art. 21 n.3]
+Conformemente al DF d’approvazione, il CF ha depositato lo strumento di ratificazione
+solo dopo l’entrata in vigore della LF 12 dic. 1940 sul lavoro a domicilio [CS 8 223].
 5
 RS 0.822.719.0
 6
-RS 0.822.721.6 art. 1
+RS 0.822.721.6, art. 1
 7
 RS 0.820.1
 
@@ -65,7 +69,7 @@ RS 0.820.1
 
 0.822.713.6
 
-Tutela dei Lavoratori
+Tutela dei lavoratori
 
 Art. 1
 1. Ciascun membro dell’Organizzazione internazionale del Lavoro che ratifica la
@@ -79,8 +83,8 @@ Art. 2
 Ciascun membro che ratifica la presento Convenzione ha la facoltà di decidere, dopo
 aver sentito le organizzazioni padronali ed operaie, laddove esistano per l’industria o
 ramo dell’industria di cui si tratta, a quale industria o rami d’industria, ed in modo
-speciale, a quali industrie a domicilio o rami di questo industrie, saranno applicabili
-i metodi per la fissazione dei salari minimi previsti nell’art. 19.
+speciale, a quali industrie a domicilio o rami di questo industrie, saranno applicabili i
+metodi per la fissazione dei salari minimi previsti nell’art. 19.
 Art. 3
 l. Ciascun membro che ratifica la presente Convenzione ha la facoltà di scegliere i
 metodi per la fissazione dei salari minimi, come pure le modalità, per la loro applicazione.
@@ -112,12 +116,12 @@ le aliquote minime dei salari in tal modo fissato avranno carattere obbligatorio
 ridotte da essi né mediante accordo individuale né, salvo autorizzazione
 generale o speciale dell’autorità competente, mediante contratto collettivo.
 
-Vedi l’art. 4 della LF del 20 marzo 1981 sul lavoro a domicilio (RS 822.31) e gli art. 2 a
-10 della sua O del 20 dic. 1982 (RS 822.311).
-Vedi gli. art. 1 e 2 della LF del 20 marzo 1981 sul lavoro a domicilio (RS 822.31) e l’art.
-5 della sua O del 20 dic. 1982 (RS 822.311).
+Vedi l’art. 4 della LF del 20 mar. 1981 sul lavoro a domicilio (RS 822.31) e gli art. 2 a 10
+della sua O del 20 dic. 1982 (RS 822.311).
+Vedi gli. art. 1 e 2 della LF del 20 mar. 1981 sul lavoro a domicilio (RS 822.31) e l’art. 5
+della sua O del 20 dic. 1982 (RS 822.311).
 
-Introduzione di metodi per la fissazione dei salari minima Convenzione
+Introduzione di metodi per la fissazione dei salari minima Conv.
 
 0.822.713.6
 
@@ -134,8 +138,8 @@ Art. 5
 Ciascun membro che ratifica la presente Convenzione deve presentare ogni anno
 all’Ufficio internazionale del Lavoro un rapporto generale con l’elenco delle industrie o dei rami di industrie in cui sono applicati i metodi per la fissazione dei salari
 minimi, e che esponga le modalità d’applicazione di tali metodi ed i loro risultati. Il
-rapporto comprenderà le indicazioni succinte sul numero approssimativo dei lavoratori sottoposti a questa regolamentazione, le aliquote dei salari minimi fissate e,
-dato il caso, gli altri più importanti provvedimenti concernenti i salari minimi.
+rapporto comprenderà le indicazioni succinte sul numero approssimativo dei lavoratori sottoposti a questa regolamentazione, le aliquote dei salari minimi fissate e, dato
+il caso, gli altri più importanti provvedimenti concernenti i salari minimi.
 Art. 6
 Le ratificazioni ufficiali della presente Convenzione, alle condizioni stabilite dalla
 Costituzione dell’Organizzazione internazionale del Lavoro, saranno comunicate al
@@ -152,23 +156,25 @@ Non appena le ratificazioni di due membri dell’Organizzazione internazionale d
 Lavoro saranno state registrate presso l’Ufficio internazionale del Lavoro, il Direttore generale dell’Ufficio internazionale del Lavoro lo notificherà a tutti i membri
 10
 
-Vedi l’art. 3 della LF del 20 marzo 1981 sul lavoro a domicilio e l’art. 2 della sua O del
+Vedi l’art. 3 della LF del 20 mar. 1981 sul lavoro a domicilio e l’art. 2 della sua O del
 20 dic. 1982 (RS 822.311).
 
 3
 
 0.822.713.6
 
-Tutela dei Lavoratori
+Tutela dei lavoratori
 
 dell’Organizzazione internazionale del Lavoro. Egli notificherà loro egualmente la
 registrazione delle ratificazioni che gli saranno ulteriormente comunicate da tutti gli
 altri membri dell’Organizzazione.
 Art 9
-l. Qualsiasi membro che ha ratificato la presento Convenzione ha la facoltà di disdirla allo spirare di un periodo di dieci anni dalla data dell’entrata in vigore iniziale
-della Convenzione, mediante un atto comunicato al Direttore generale dell’Ufficio
-internazionale del Lavoro e da questi registrato. La disdetta avrà effetto un anno dopo la sua registrazione presso l’Ufficio internazionale del Lavoro.
-2. Qualsiasi membro che ha ratificato la presente Convenzione e che, entro il termine di un anno dopo spirato il periodo di dieci anni menzionato nel capoverso precedente, non farà uso della facoltà di disdetta prevista dal presente articolo, potrà disdire la presente Convenzione allo spirare di ciascun periodo di cinque anni, alle
+l. Qualsiasi membro che ha ratificato la presento Convenzione ha la facoltà di
+disdirla allo spirare di un periodo di dieci anni dalla data dell’entrata in vigore iniziale della Convenzione, mediante un atto comunicato al Direttore generale dell’Ufficio
+internazionale del Lavoro e da questi registrato. La disdetta avrà effetto un anno
+dopo la sua registrazione presso l’Ufficio internazionale del Lavoro.
+2. Qualsiasi membro che ha ratificato la presente Convenzione e che, entro il termine di un anno dopo spirato il periodo di dieci anni menzionato nel capoverso precedente, non farà uso della facoltà di disdetta prevista dal presente articolo, potrà
+disdire la presente Convenzione allo spirare di ciascun periodo di cinque anni, alle
 condizioni previste nel presente articolo.
 Art. 1011
 Il Consiglio d’amministrazione dell’Ufficio internazionale del lavoro presenta alla
@@ -182,19 +188,21 @@ Il testo francese ed inglese della presente Convenzione fanno parimente stato.
 
 4
 
-Nuovo testo giusta l’art 1 della Convenzione n. 116 del 26 giugno 1961, approvato
-dall’Assemblea federale il 2 ott. 1962 (RS 0.822.721.6).
-
-Introduzione di metodi per la fissazione dei salari minima Convenzione
+Nuovo testo giusta l’art 1 della Conv. n. 116 del 26 giu. 1961, approvato dall’AF il
+2 ott. 1962 (RS 0.822.721.6).
 
 0.822.713.6
 
-Campo di applicazione della convenzione il 14 gennaio 2002
+Introduzione di metodi per la fissazione dei salari minima Conv.
+
+Campo d'applicazione il 18 gennaio 200612
 Stati partecipanti
 
 Ratifica
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
+Albania
 Angola
 Argentina
 Australia
@@ -214,15 +222,16 @@ Camerun
 Canada
 Ciad
 Cile
-Cina*
-Macao
+Cina
+Macaoa
 Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corea (Sud)
 Costa Rica
-Cuba
 Côte d'Ivoire
+Cuba
 Dominica
 Ecuador
 Egitto
@@ -231,12 +240,8 @@ Francia
 Nuova Caledonia
 Polinesia francese
 St. Pierre e Miquelon
-Gabon
-Germania
-Ghana
-Giamaica
-Giappone
 
+2 agosto
 4 giugno
 14 marzo
 9 marzo
@@ -262,9 +267,10 @@ Giappone
 23 ottobre
 10 novembre
 20 settembre
+27 dicembre
 16 marzo
-24 febbraio
 21 novembre
+24 febbraio
 28 febbraio
 6 luglio
 10 maggio
@@ -273,14 +279,12 @@ Giappone
 19 marzo
 19 marzo
 19 marzo
-14 ottobre
-30 maggio
-2 luglio
-8 luglio
-29 aprile
+
+12
 
 Entrata in vigore
 
+2001
 1976 S
 1950
 1931
@@ -306,9 +310,10 @@ Entrata in vigore
 1978 S
 1960 S
 1960 S
+2001
 1972
-1936
 1960 S
+1936
 1983 S
 1954
 1960
@@ -317,12 +322,8 @@ Entrata in vigore
 1954
 1954
 1954
-1960 S
-1929
-1959
-1963
-1971
 
+2 agosto
 4 giugno
 14 marzo
 9 marzo
@@ -348,9 +349,10 @@ Entrata in vigore
 23 ottobre
 10 novembre
 20 settembre
+27 dicembre
 16 marzo
-24 febbraio
 21 novembre
+24 febbraio
 28 febbraio
 6 luglio
 10 maggio
@@ -359,12 +361,8 @@ Entrata in vigore
 19 marzo
 19 marzo
 19 marzo
-14 ottobre
-14 giugno
-2 luglio
-8 luglio
-29 aprile
 
+2002
 1976
 1951
 1932
@@ -390,9 +388,10 @@ Entrata in vigore
 1978
 1960
 1960
+2002
 1973
-1937
 1960
+1937
 1983
 1955
 1961
@@ -401,22 +400,29 @@ Entrata in vigore
 1954
 1954
 1954
-1960
-1930
-1960
-1964
-1972
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 5
 
 0.822.713.6
 
-Tutela dei Lavoratori
+Tutela dei lavoratori
 
 Stati partecipanti
 
 Ratifica
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
+Entrata in vigore
+
+Gabon
+Germania
+Ghana
+Giamaica
+Giappone
 Gibuti
 Grenada
 Guatemala
@@ -426,7 +432,6 @@ Guyana
 India
 Iraq
 Irlanda
-Isole Salomon
 Italia
 Kenya
 Lesotho
@@ -449,215 +454,192 @@ Norvegia
 Nuova Zelanda
 Paesi Bassi
 Panama
-Papua-Nuova Guinea
+Papua Nuova Guinea
 Paraguay
 Perù
+Portogallo
 Rep. Centrafricana
 Repubblica Ceca
 Repubblica Dominicana
 Ruanda
-San Vincenzo e Grenadine
-Santa-Lucia
-Seicelle
-Senegal
-Sierra Leone
-Siria
 
+14 ottobre
+1960 S
+30 maggio
+1929
+2 luglio
+1959
+8 luglio
+1963
+29 aprile
+1971
 3 agosto
+1978 S
 9 luglio
+1979 S
 4 maggio
+1961
 21 gennaio
+1959 S
 21 febbraio
+1977
 8 giugno
+1966 S
 10 gennaio
-26 novembre
+1955
+26 novembre 1962
 3 giugno
-6 agosto
-9 settembre
+1930
+9 settembre 1930
 13 gennaio
+1964 S
 31 ottobre
+1966 S
 26 luglio
+1962
 27 maggio
+1971
 3 marzo
-1° novembre
+1958
+1° novembre 1960 S
 22 marzo
-22 settembre
+1965 S
+22 settembre 1960 S
 4 gennaio
+1965 S
 14 marzo
+1958
 20 giugno
-2 dicembre
+1961 S
+2 dicembre 1969 S
 12 maggio
+1934
 21 maggio
+1954
 12 aprile
+1934
 27 febbraio
+1961 S
 16 giugno
+1961
 7 luglio
+1933
 29 marzo
-10 novembre
+1938
+10 novembre 1936
 19 giugno
+1970
 1° maggio
+1976 S
 24 giugno
+1964
 4 aprile
+1962
+10 novembre 1959
 27 ottobre
-1° gennaio
-5 dicembre
-18 settembre
-21 ottobre
-14 maggio
-6 febbraio
-4 novembre
-15 giugno
-30 ottobre
+1960 S
+1° gennaio 1993 S
+5 dicembre 1956
+18 settembre 1962 S
+
+14 ottobre
+1960
+14 giugno
+1930
+2 luglio
+1960
+8 luglio
+1964
+29 aprile
+1972
+3 agosto
+1978
+9 luglio
+1979
+4 maggio
+1962
+22 gennaio
+1959
+21 febbraio
+1977
+8 giugno
+1966
+10 gennaio
+1956
+26 novembre 1963
+3 giugno
+1931
+9 settembre 1931
+13 gennaio
+1964
+31 ottobre
+1966
+26 luglio
+1963
+27 maggio
+1972
+3 marzo
+1959
+1° novembre 1960
+22 marzo
+1965
+22 settembre 1960
+4 gennaio
+1965
+14 marzo
+1959
+20 giugno
+1961
+2 dicembre 1969
+12 maggio
+1935
+21 maggio
+1955
+12 aprile
+1935
+27 febbraio
+1961
+16 giugno
+1962
+7 luglio
+1934
+29 marzo
+1939
+10 novembre 1937
+19 giugno
+1971
+1° maggio
+1976
+24 giugno
+1965
+4 aprile
+1963
+10 novembre 1960
+27 ottobre
+1960
+1° gennaio 1993
+5 dicembre 1957
+18 settembre 1962
 
 6
 
-Entrata in vigore
+0.822.713.6
 
-1978 S
-1979 S
-1961
-1959 S
-1977
-1966 S
-1955
-1962
-1930
-1985 S
-1930
-1964 S
-1966 S
-1962
-1971
-1958
-1960 S
-1965 S
-1960 S
-1965 S
-1958
-1961 S
-1969 S
-1934
-1954
-1934
-1961 S
-1961
-1933
-1938
-1936
-1970
-1976 S
-1964
-1962
-1960 S
-1993 S
-1956
-1962 S
-1998 S
-1980 S
-1978 S
-1960 S
-1961
-1961 S
-
-3 agosto
-9 luglio
-4 maggio
-22 gennaio
-21 febbraio
-8 giugno
-10 gennaio
-26 novembre
-3 giugno
-6 agosto
-9 settembre
-13 gennaio
-31 ottobre
-26 luglio
-27 maggio
-3 marzo
-1° novembre
-22 marzo
-22 settembre
-4 gennaio
-14 marzo
-20 giugno
-2 dicembre
-12 maggio
-21 maggio
-12 aprile
-27 febbraio
-16 giugno
-7 luglio
-29 marzo
-10 novembre
-19 giugno
-1° maggio
-24 giugno
-4 aprile
-27 ottobre
-1° gennaio
-5 dicembre
-18 settembre
-31 maggio
-14 maggio
-6 febbraio
-4 novembre
-15 giugno
-30 ottobre
-
-1978
-1979
-1962
-1959
-1977
-1966
-1956
-1963
-1931
-1985
-1931
-1964
-1966
-1963
-1972
-1959
-1960
-1965
-1960
-1965
-1959
-1961
-1969
-1935
-1955
-1935
-1961
-1962
-1934
-1939
-1937
-1971
-1976
-1965
-1963
-1960
-1993
-1957
-1962
-1995
-1980
-1978
-1960
-1962
-1961
-
-Introduzione di metodi per la fissazione dei salari minima Convenzione
+Introduzione di metodi per la fissazione dei salari minima Conv.
 
 Stati partecipanti
 
 Ratifica
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+Seicelle
+Senegal
+Sierra Leone
+Siria
 Slovacchia
 Spagna
 Sri Lanka
@@ -677,6 +659,13 @@ Vietnam
 Zambia
 Zimbabwe
 
+14 maggio
+21 ottobre
+6 agosto
+6 febbraio
+4 novembre
+15 giugno
+30 ottobre
 1° gennaio
 8 aprile
 9 giugno
@@ -697,11 +686,17 @@ Zimbabwe
 16 settembre
 
 *
-
-0.822.713.6
+a
 
 Entrata in vigore
 
+1980 S
+1998 S
+1985 S
+1978 S
+1960 S
+1961
+1961 S
 1993 S
 1930
 1971
@@ -721,6 +716,13 @@ Entrata in vigore
 1964 S
 1993
 
+14 maggio
+31 maggio
+6 agosto
+6 febbraio
+4 novembre
+15 giugno
+30 ottobre
 1° gennaio
 8 aprile
 9 giugno
@@ -740,6 +742,13 @@ Entrata in vigore
 2 dicembre
 16 settembre
 
+1980
+1995
+1985
+1978
+1960
+1962
+1961
 1993
 1931
 1972
@@ -759,14 +768,11 @@ Entrata in vigore
 1964
 1994
 
-Riserve e dichiarazioni vedi qui appresso
-
-Dichiarazione
-Cina
-Dal 4 ottobre 1999 al 19 dicembre 1999, la convenzione era applicabile a Macao in
-base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dicembre
-1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare di Cina. In virtù della dichiarazione cinese del 13 luglio 1999, la
-convenzione è applicabile anche alla RAS Macao dal 20 dicembre 1999.
+Riserve e dichiarazioni, vedi qui appresso.
+Dal 4 ott. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione
+d'estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione
+amministrata speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
+cinese del 13 lug. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
 
 7
 
@@ -774,4 +780,4 @@ convenzione è applicabile anche alla RAS Macao dal 20 dicembre 1999.
 
 8
 
-Tutela dei Lavoratori
+Tutela dei lavoratori
