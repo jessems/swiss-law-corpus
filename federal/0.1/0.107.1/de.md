@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2005-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20050624/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20050624-de-pdf-a.pdf"
+version: "2006-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20060118/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20060118-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 2. August 2005)
+(Stand am 21. Februar 2006)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
@@ -289,17 +289,18 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 24. Juni 2005
+Geltungsbereich am 18. Januar 20068
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan*
 Andorra*
 Argentinien*
+Armenien*
 Aserbaidschan*
 Bahrain*
 Bangladesch*
@@ -316,34 +317,32 @@ Costa Rica*
 Dänemark*
 Färöer
 Grönland
-Deutschland*
+Deutschland* **
 Dominica*
 Ecuador*
 El Salvador*
 Eritrea*
-Finnland*
+Finnland* **
 Frankreich*
 Griechenland*
 Guatemala*
 Heiliger Stuhl*
 Honduras*
+Indien*
 Irland*
 Island*
+Israel*
 Italien*
 Jamaika*
 Japan*
 Kambodscha*
 Kanada*
-Kap Verde*
-Kasachstan*
-Katar*
-Kenia*
-Kirgisistan*
 
 24. September 2003 B
 30. April
 2001
 10. September 2002
+30. September 2005
 3. Juli
 2002
 21. September 2004 B
@@ -392,9 +391,12 @@ Kirgisistan*
 2001
 14. August
 2002 B
+30. November 2005
 18. November 2002
 1. Oktober
 2001
+18. Juli
+2005
 9. Mai
 2002
 9. Mai
@@ -405,16 +407,6 @@ Kirgisistan*
 2004
 7. Juli
 2000
-10. Mai
-2002 B
-10. April
-2003
-25. Juli
-2002 B
-28. Januar
-2002
-13. August
-2003 B
 
 24. Oktober
 2003
@@ -422,6 +414,8 @@ Kirgisistan*
 2002
 10. Oktober
 2002
+30. Oktober
+2005
 3. August
 2002
 21. Oktober
@@ -469,9 +463,12 @@ Kirgisistan*
 12. Februar
 2002
 14. September 2002
+30. Dezember 2005
 18. Dezember 2002
 12. Februar
 2002
+18. August
+2005
 9. Juni
 2002
 9. Juni
@@ -481,17 +478,13 @@ Kirgisistan*
 2004
 12. Februar
 2002
-10. Juni
-2002
-10. Mai
-2003
-25. August
-2002
-12. Februar
-2002
-13. September 2003
 
 8
+
+8
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 0.107.1
 
@@ -503,14 +496,20 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kap Verde*
+Kasachstan*
+Katar*
+Kenia*
+Kirgisistan*
 Kolumbien*
 Kongo (Kinshasa)*
 Korea (Süd-)*
 Kroatien*
 Kuwait*
 Lesotho*
+Lettland*
 Libyen*
 Liechtenstein*
 Litauen*
@@ -529,27 +528,31 @@ Mosambik*
 Namibia*
 Neuseeland* b
 Nicaragua*
-Norwegen*
+Norwegen* **
 Oman*
 Österreich*
 Panama*
 Paraguay*
 Peru*
 Philippinen*
-Polen*
+Polen* **
 Portugal*
 Ruanda*
 Rumänien*
-Schweden*
+Schweden* **
 Schweiz*
 Senegal*
-Serbien und Montenegro*
-Sierra Leone*
-Slowenien*
-Spanien*
-Sri Lanka*
-Syrien*
 
+10. Mai
+2002 B
+10. April
+2003
+25. Juli
+2002 B
+28. Januar
+2002
+13. August
+2003 B
 25. Mai
 2005
 11. November 2001
@@ -559,6 +562,7 @@ Syrien*
 26. August
 2004 B
 24. September 2003
+19. Dezember 2005
 29. Oktober
 2004 B
 4. Februar
@@ -615,17 +619,16 @@ Syrien*
 2002
 3. März
 2004
-31. Januar
-2003
-15. Mai
-2002
-23. September 2004
-8. März
-2002
-8. September 2000
-17. Oktober
-2003 B
 
+10. Juni
+2002
+10. Mai
+2003
+25. August
+2002
+12. Februar
+2002
+13. September 2003
 25. Juni
 2005
 12. Februar
@@ -637,6 +640,8 @@ Syrien*
 26. September 2004
 24. Oktober
 2003
+19. Januar
+2006
 28. November 2004
 4. März
 2005
@@ -695,17 +700,6 @@ Syrien*
 2002
 3. April
 2004
-28. Februar
-2003
-5. Juni
-2002
-23. Oktober
-2004
-8. April
-2002
-12. Februar
-2002
-17. November 2003
 9
 
 0.107.1
@@ -717,28 +711,50 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Serbien und Montenegro*
+Sierra Leone*
+Slowenien*
+Spanien* **
+Sri Lanka*
+Sudan*
+Syrien*
 Tadschikistan*
 Tansania*
 Timor-Leste*
+Togo*
 Tschad*
 Tschechische Republik*
 Tunesien*
 Türkei*
 Turkmenistan*
 Uganda*
+Ukraine*
 Uruguay*
 Venezuela*
-Vereinigtes Königreich*
 Vereinigte Staaten*
+Vereinigtes Königreich* **
 Vietnam*
 
+31. Januar
+2003
+15. Mai
+2002
+23. September 2004
+8. März
+2002
+8. September 2000
+26. Juli
+2005
+17. Oktober
+2003 B
 5. August
 2002 B
 11. November 2004 B
 2. August
 2004 B
+28. November 2005
 28. August
 2002
 30. November 2001
@@ -750,16 +766,32 @@ Vietnam*
 2005 B
 6. Mai
 2002 B
+11. Juli
+2005
 9. September 2003
 23. September 2003
+23. Dezember 2002
 24. Juni
 2003
-23. Dezember 2002
 20. Dezember 2001
 
+28. Februar
+2003
+5. Juni
+2002
+23. Oktober
+2004
+8. April
+2002
+12. Februar
+2002
+26. August
+2005
+17. November 2003
 5. September 2002
 11. Dezember 2004
 2. September 2004
+28. Dezember 2005
 28. September 2002
 12. Februar
 2002
@@ -771,34 +803,37 @@ Vietnam*
 2005
 6. Juni
 2002
+11. August
+2005
 9. Oktober
 2003
 23. Oktober
 2003
-24. Juli
-2003
 23. Januar
+2003
+24. Juli
 2003
 12. Februar
 2002
 
 * Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
-der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite der
-Belgischen Regierung: http://www.diplobel.fgov.be/fr/treaties/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+** Einwendungen
+
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme jener der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/
+eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige Gemeinschaft.
 b Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung
 beim Depositar eine diesbezügliche Erklärung hinterlegt hat.
 
 Vorbehalte und Erklärungen
-Schweiz8
+Schweiz9
 Die schweizerische Regierung erklärt in Übereinstimmung mit Art. 3 Abs. 2 des
 Fakultativprotokolls, dass das Mindestalter für die Rekrutierung von Freiwilligen in
 ihre nationalen Streitkräfte 18 Jahre beträgt. Die schweizerische Rechtsordnung
 sieht dieses Alter vor.
 
-8
+9
 
 10
 
