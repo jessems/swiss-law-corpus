@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés"
 lang: "fr"
-version: "2005-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20050624/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20050624-fr-pdf-a.pdf"
+version: "2006-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20060118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20060118-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 12 juin 20021
 Instrument de ratification déposé par la Suisse le 26 juin 2002
 Entré en vigueur pour la Suisse le 26 juillet 2002
 
-(Etat le 2 août 2005)
+(Etat le 21 février 2006)
 
 Les Etats Parties au présent Protocole,
 encouragés par l’appui considérable recueilli par la Convention relative aux droits de
@@ -36,8 +36,7 @@ les écoles et les hôpitaux,
 prenant acte de l’adoption du Statut de la Cour pénale internationale3, qui inclut en
 particulier parmi les crimes de guerre, dans les conflits armés tant internationaux que
 non internationaux, le fait de procéder à la conscription ou à l’enrôlement d’enfants
-de moins de 15 ans dans les forces armées nationales ou de les faire participer
-activement à des hostilités,
+de moins de 15 ans dans les forces armées nationales ou de les faire participer activement à des hostilités,
 considérant par conséquent que, pour renforcer davantage les droits reconnus dans la
 Convention relative aux droits de l’enfant, il importe d’accroître la protection des
 enfants contre toute implication dans les conflits armés,
@@ -64,8 +63,7 @@ convaincus que l’adoption d’un protocole facultatif se rapportant à la Conv
 qui relèverait l’âge minimum de l’enrôlement éventuel dans les forces armées et de
 la participation aux hostilités contribuera effectivement à la mise en œuvre du principe selon lequel l’intérêt supérieur de l’enfant doit être une considération primordiale dans toutes les décisions le concernant,
 notant que la vingt-sixième Conférence internationale de la Croix-Rouge et du
-Croissant-Rouge tenue en décembre 1995 a recommandé, notamment, que les parties
-à un conflit prennent toutes les mesures possibles pour éviter que des enfants de
+Croissant-Rouge tenue en décembre 1995 a recommandé, notamment, que les parties à un conflit prennent toutes les mesures possibles pour éviter que des enfants de
 moins de 18 ans ne prennent part aux hostilités,
 se félicitant de l’adoption par consensus, en juin 1999, de la Convention no 182
 (1999) de l’Organisation internationale du Travail concernant l’interdiction des pires
@@ -265,16 +263,17 @@ tous les Etats qui ont signé la Convention.
 
 Implication d'enfants dans les conflits armés Prot. facultatif à la conv. relative aux droits de l'enfant
 
-Champ d’application le 24 juin 2005
+Champ d’application le 18 janvier 20066
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Afghanistan*
-Allemagne*
+Allemagne* **
 Andorre*
 Argentine*
+Arménie
 Autriche*
 Azerbaïdjan*
 Bahreïn*
@@ -303,21 +302,18 @@ Dominique*
 El Salvador*
 Equateur*
 Erythrée*
-Espagne*
+Espagne* **
 Etats-Unis*
-Finlande*
+Finlande* **
 France*
 Grèce*
 Guatemala*
-Honduras*
-Irlande*
-Islande*
-Italie*
 
 24 septembre
 13 décembre
 30 avril
 10 septembre
+30 septembre
 1er février
 3 juillet
 21 septembre
@@ -352,10 +348,8 @@ Italie*
 5 février
 22 octobre
 9 mai
-14 août
-18 novembre
-1er octobre
-9 mai
+
+6
 
 Entrée en vigueur
 
@@ -363,6 +357,7 @@ Entrée en vigueur
 2004
 2001
 2002
+2005
 2002
 2002
 2004 A
@@ -397,15 +392,12 @@ Entrée en vigueur
 2003
 2003
 2002
-2002 A
-2002
-2001
-2002
 
 24 octobre
 13 janvier
 12 février
 10 octobre
+30 octobre
 12 février
 3 août
 21 octobre
@@ -440,15 +432,12 @@ Entrée en vigueur
 5 mars
 22 novembre
 9 juin
-14 septembre
-18 décembre
-12 février
-9 juin
 
 2003
 2005
 2002
 2002
+2005
 2002
 2002
 2004
@@ -483,10 +472,10 @@ Entrée en vigueur
 2003
 2003
 2002
-2002
-2002
-2002
-2002
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 7
 
 0.107.1
@@ -498,6 +487,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Honduras*
+Inde*
+Irlande*
+Islande*
+Israël*
+Italie*
 Jamaïque*
 Japon*
 Kazakhstan*
@@ -505,6 +500,7 @@ Kenya*
 Kirghizistan*
 Koweït*
 Lesotho*
+Lettonie*
 Libye*
 Liechtenstein*
 Lituanie*
@@ -522,7 +518,7 @@ Mongolie*
 Mozambique*
 Namibie*
 Nicaragua*
-Norvège*
+Norvège* **
 Nouvelle-Zélande* b
 Oman*
 Ouganda*
@@ -530,20 +526,19 @@ Panama*
 Paraguay*
 Pérou*
 Philippines*
-Pologne*
+Pologne* **
 Portugal*
 Qatar*
 République tchèque*
 Roumanie*
-Royaume-Uni*
-Rwanda*
-Saint-Siège*
-Sénégal*
-Serbie-et-Monténégro*
-Sierra Leone*
-Slovénie*
-Sri Lanka*
+Royaume-Uni* **
 
+14 août
+30 novembre
+18 novembre
+1er octobre
+18 juillet
+9 mai
 9 mai
 2 août
 10 avril
@@ -551,6 +546,7 @@ Sri Lanka*
 13 août
 26 août
 24 septembre
+19 décembre
 29 octobre
 4 février
 20 février
@@ -582,18 +578,17 @@ Sri Lanka*
 30 novembre
 10 novembre
 24 juin
-23 avril
-24 octobre
-3 mars
-31 janvier
-15 mai
-23 septembre
-8 septembre
 
 8
 
 Entrée en vigueur
 
+2002 A
+2005
+2002
+2001
+2005
+2002
 2002
 2004
 2003
@@ -601,6 +596,7 @@ Entrée en vigueur
 2003 A
 2004 A
 2003
+2005
 2004 A
 2005
 2003
@@ -632,14 +628,13 @@ Entrée en vigueur
 2001
 2001
 2003
-2002 A
-2001
-2004
-2003
-2002
-2004
-2000
 
+14 septembre
+30 décembre
+18 décembre
+12 février
+18 août
+9 juin
 9 juin
 2 septembre
 10 mai
@@ -647,6 +642,7 @@ Entrée en vigueur
 13 septembre
 26 septembre
 24 octobre
+19 janvier
 28 novembre
 4 mars
 20 mars
@@ -678,21 +674,21 @@ Entrée en vigueur
 12 février
 12 février
 24 juillet
-23 mai
-12 février
-3 avril
-28 février
-5 juin
-23 octobre
-12 février
 
 2002
+2005
+2002
+2002
+2005
+2002
+2002
 2004
 2003
 2002
 2003
 2004
 2003
+2006
 2004
 2005
 2003
@@ -724,13 +720,6 @@ Entrée en vigueur
 2002
 2002
 2003
-2002
-2002
-2004
-2003
-2002
-2004
-2002
 
 0.107.1
 
@@ -741,20 +730,38 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Suède*
+Rwanda*
+Saint-Siège*
+Sénégal*
+Serbie-et-Monténégro*
+Sierra Leone*
+Slovénie*
+Soudan*
+Sri Lanka*
+Suède* **
 Suisse*
 Syrie*
 Tadjikistan*
 Tanzanie*
 Tchad*
 Timor-Leste*
+Togo*
 Tunisie*
 Turkménistan*
 Turquie*
+Ukraine*
 Uruguay*
 Venezuela*
 Vietnam*
 
+23 avril
+24 octobre
+3 mars
+31 janvier
+15 mai
+23 septembre
+26 juillet
+8 septembre
 20 février
 26 juin
 17 octobre
@@ -762,20 +769,25 @@ Vietnam*
 11 novembre
 28 août
 2 août
+28 novembre
 2 janvier
 29 avril
 4 mai
+11 juillet
 9 septembre
 23 septembre
 20 décembre
 
-*
-
-a
-b
-
 Entrée en vigueur
 
+2002 A
+2001
+2004
+2003
+2002
+2004
+2005
+2000
 2003
 2002
 2003 A
@@ -783,13 +795,23 @@ Entrée en vigueur
 2004 A
 2002
 2004 A
+2005
 2003
 2005 A
 2004
+2005
 2003
 2003
 2001
 
+23 mai
+12 février
+3 avril
+28 février
+5 juin
+23 octobre
+26 août
+12 février
 20 mars
 26 juillet
 17 novembre
@@ -797,13 +819,23 @@ Entrée en vigueur
 11 décembre
 28 septembre
 2 septembre
+28 décembre
 2 février
 29 mai
 4 juin
+11 août
 9 octobre
 23 octobre
 12 février
 
+2002
+2002
+2004
+2003
+2002
+2004
+2005
+2002
 2003
 2002
 2003
@@ -811,28 +843,34 @@ Entrée en vigueur
 2004
 2002
 2004
+2005
 2003
 2005
 2004
+2005
 2003
 2003
 2002
 
-Réserves et déclarations.
-Les réserves et déclarations, à l'exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections, à l'exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+a
 Cette signature est effectuée pour le Royaume de Belgique; elle engage également la
 Communauté française, la Communauté flamande et la Communauté germanophone.
-La présente acceptation ne s'appliquera aux Tokélaou que lorsque le Gouvernement néozélandais aura déposé une déclaration à ce sujet auprès du dépositaire.
+b
+La présente acceptation ne s'appliquera aux Tokélaou que lorsque le Gouvernement
+néo-zélandais aura déposé une déclaration à ce sujet auprès du dépositaire.
 
 Réserves et déclarations
-Suisse6
+Suisse7
 Le Gouvernement suisse déclare en accord avec l’art. 3 al. 2 du Protocole facultatif
 que l’âge minimum pour l’engagement des volontaires dans ses forces armées nationales est 18 ans. Cet âge est prévu par l’ordre juridique suisse.
 
-6
+7
 
 Art. 1 al. 3 de l'AF du 12 juin 2002 (RO 2002 3578)
 
