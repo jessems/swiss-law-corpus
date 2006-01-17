@@ -4,8 +4,8 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protocollo del 28 settembre 1984 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanziamento a lungo termine del Programma concertato di sorveglianza continua e valutazione del trasporto a lunga distanza di inquinanti atmosferici in Europa (EMEP) (con All.)"
 lang: "it"
-version: "2003-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20031024/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20031024-it-pdf-a.pdf"
+version: "2006-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20060118/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20060118-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Concluso a Ginevra il 28 settembre 1984
 Ratificato dalla Svizzera con strumento depositato il 26 luglio 1985
 Entrato in vigore per la Svizzera il 28 gennaio 1988
 
-(Stato 13 febbraio 2004)
+(Stato 14 marzo 2006)
 
 Le Parti contraenti,
 richiamata la Convenzione2 sull’inquinamento atmosferico attraverso le frontiere a
@@ -365,7 +365,7 @@ finanziamento dell’EMEP.
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione del protocollo il 24 ottobre 2003
+Campo di applicazione il 18 gennaio 20064
 Stati partecipanti
 
 Ratifica
@@ -379,9 +379,8 @@ Belgio
 Bosnia e Erzegovina
 Bulgaria
 Canada
-Comunità europea
-(CE/UE/CEE)
 Cipro
+Comunità europea (CE/UE/CEE)
 Croazia
 Danimarca
 Estonia
@@ -393,6 +392,7 @@ Irlanda
 Italia
 Lettonia
 Liechtenstein
+Lituania
 Lussemburgo
 Malta
 Monaco
@@ -410,9 +410,6 @@ Slovenia
 Spagna
 Stati Uniti
 Svezia
-Svizzera
-Turchia
-Ucraina
 
 4 giugno
 4 ottobre
@@ -420,33 +417,8 @@ Ucraina
 1° settembre
 26 settembre
 4 dicembre
-17 luglio
-
-1987 A
-1985
-1987
-1993 S
-1986
-1985
-1986
-
-28 gennaio
-28 gennaio
-28 gennaio
-6 marzo
-28 gennaio
-28 gennaio
-28 gennaio
-
-1988
-1988
-1988
-1992
-1988
-1988
-1988
-
 20 novembre
+17 luglio
 21 settembre
 29 aprile
 7 dicembre
@@ -458,6 +430,7 @@ Ucraina
 12 gennaio
 18 febbraio
 1° maggio
+7 novembre
 24 agosto
 14 marzo
 27 agosto
@@ -475,11 +448,21 @@ Ucraina
 11 agosto
 29 ottobre
 12 agosto
-26 luglio
-20 dicembre
-30 agosto
 
+4
+
+8
+
+Entrata in vigore
+
+1987 A
+1985
+1987
+1993 S
+1986
+1985
 1991 A
+1986
 1992 S
 1986
 2001 A
@@ -491,6 +474,7 @@ Ucraina
 1989
 1997 A
 1985 A
+2003 A
 1987
 1997 A
 1999 A
@@ -508,11 +492,15 @@ Ucraina
 1987 A
 1984
 1985
-1985
-1985
-1985
 
+28 gennaio
+28 gennaio
+28 gennaio
+6 marzo
+28 gennaio
+28 gennaio
 18 febbraio
+28 gennaio
 8 ottobre
 28 gennaio
 7 marzo
@@ -524,6 +512,7 @@ Ucraina
 12 aprile
 19 maggio
 28 gennaio
+5 febbraio
 28 gennaio
 12 giugno
 25 novembre
@@ -541,11 +530,15 @@ Ucraina
 28 gennaio
 28 gennaio
 28 gennaio
-28 gennaio
-28 gennaio
-28 gennaio
 
+1988
+1988
+1988
 1992
+1988
+1988
+1992
+1988
 1991
 1988
 2002
@@ -557,6 +550,7 @@ Ucraina
 1989
 1997
 1988
+2004
 1988
 1997
 1999
@@ -574,13 +568,9 @@ Ucraina
 1988
 1988
 1988
-1988
-1988
-1988
 
-8
-
-Entrata in vigore
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.814.322
 
@@ -594,16 +584,31 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svizzera
+Turchia
+Ucraina
 Ungheria
 
+26 luglio
+20 dicembre
+30 agosto
 8 maggio
 
 Entrata in vigore
 
 1985
+1985
+1985
+1985
 
 28 gennaio
+28 gennaio
+28 gennaio
+28 gennaio
 
+1988
+1988
+1988
 1988
 
 9

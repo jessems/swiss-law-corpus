@@ -4,8 +4,8 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protocole du 28 septembre 1984 à la convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif au financement à long terme du programme concerté de surveillance continue et d'évaluation du transport à longue distance des polluants atmosphériques en Europe (EMEP) (avec annexe)"
 lang: "fr"
-version: "2003-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20031024/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20031024-fr-pdf-a.pdf"
+version: "2006-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20060118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20060118-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclu à Genève le 28 septembre 1984
 Instrument de ratification déposé par la Suisse le 26 juillet 1985
 Entré en vigueur pour la Suisse le 28 janvier 1988
 
-(Etat le 13 janvier 2004)
+(Etat le 14 mars 2006)
 
 Les Parties contractantes,
 rappelant que la Convention1 sur la pollution atmosphérique transfrontière à longue
@@ -353,7 +353,7 @@ Protocole sur le financement de l’EMEP.
 
 Protection de l’équilibre écologique
 
-Champ d’application du protocole le 24 octobre 2003
+Champ d’application le 18 janvier 20063
 Etats parties
 
 Ratification
@@ -384,6 +384,7 @@ Irlande
 Italie
 Lettonie
 Liechtenstein
+Lituanie
 Luxembourg
 Malte
 Monaco
@@ -449,6 +450,7 @@ Slovénie
 12 janvier
 18 février
 1er mai
+7 novembre
 24 août
 14 mars
 27 août
@@ -478,6 +480,7 @@ Slovénie
 1989
 1997 A
 1985 A
+2003 A
 1987
 1997 A
 1999 A
@@ -507,6 +510,7 @@ Slovénie
 12 avril
 19 mai
 28 janvier
+5 février
 28 janvier
 12 juin
 25 novembre
@@ -536,6 +540,7 @@ Slovénie
 1989
 1997
 1988
+2004
 1988
 1997
 1999
@@ -551,9 +556,14 @@ Slovénie
 1993
 1991
 
+3
+
 8
 
 Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web
+du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html.)
 
 Pollution atmosphérique transfrontière à longue distance – Prot. du 1984
 
