@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/9809/de"
+version: "2006-01-19"
+source: "https://www.lexfind.ch/tolv/9812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2736"
 format: "pdf"
 ---
@@ -105,7 +105,7 @@ Schulgebet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 21
 
 1
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -270,17 +270,16 @@ Einführungs- und Übergangsbestimmungen . . . . . . . . . . . . . . . . . . . .
 42
 
 3
-1. 1. 2006 72
+1. 10. 2006 74
 
 Schulgesetz
 
 410.100
 
-Schulgesetz
 leer
+Schulgesetz
 
 Vom 4. April 1929
-
 Der Grosse Rat des Kantons Basel-Stadt beschliesst in Ausführung
 der §§ 12 und 13 der Kantonsverfassung vom 2. Dezember 18891) was
 folgt:
@@ -328,7 +327,7 @@ Diese Übergangsregelung bezieht sich auf folgende Bestimmungen des Schulgesetze
 3 und 7.
 
 5
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -421,7 +420,7 @@ Abs. 1 geändert durch GRB vom 20. 10. 1004 (wirksam seit 5. 12. 2004; Ratschlag
 § 9: Siehe Fussnote 6. Verweise in Abs. 2 geändert durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 
 7
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -511,7 +510,7 @@ Abs. 2 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
 17)
 
 9
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -611,7 +610,7 @@ Ratschlag Nr. 9374, ist Bestandteil des Erlasses.)
 Abschn. F (§§ 31–33): Siehe Fussnote 28.
 
 11
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -721,7 +720,7 @@ Jetzt: Pädagogisches Institut Basel-Stadt.
 34)
 
 13
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -754,18 +753,13 @@ sowie die Bestimmungen betreffend die Fortbildungskurse.
 § 56.41) Mit dem Beginn jedes Schuljahres werden die Kinder schulpflichtig, die vor dem vorangegangenen 1. Mai das vierte Altersjahr zurückgelegt haben.
 2
 Bei Kindern, deren Entwicklungsstand noch nicht den Anforderungen des Kindergartens entspricht, kann der Besuch des Kindergartens
-auf Gesuch der Eltern und Empfehlung des Schulärztlichen Dienstes
-durch die Schulleitung der Kindergärten hinausgeschoben werden.
-Gegen Entscheide der Schulleitung der Kindergärten Basel-Stadt und
-letztinstanzliche Entscheide der Behörden der Landgemeinden in dieser Angelegenheit kann an die zuständige Departementsvorsteherin
-bzw. den zuständigen Departementsvorsteher rekurriert werden; diese
-bzw. dieser entscheidet endgültig.
+auf Gesuch der Eltern und Empfehlung des Kinder- und Jugendgesundheitsdienstes41a) durch die Schulleitung der Kindergärten hinausgeschoben werden. Gegen Entscheide der Schulleitung der Kindergärten
+Basel-Stadt und letztinstanzliche Entscheide der Behörden der Landgemeinden in dieser Angelegenheit kann an die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden; diese bzw. dieser entscheidet endgültig.
 
 38)
 
 Titel: Siehe Fussnote 36.
 Titel: Siehe Fussnote 36.
-40)
 § 55 in der Fassung des GRB vom 20. 10. 2004 (wirksam seit 5. 12. 2004; Ratschlag Nr. 9354).
 41)
 § 56: Abs. 1 in der Fassung des G betreffend Einführung eines obligatorischen
@@ -773,7 +767,11 @@ Titel: Siehe Fussnote 36.
 geändert durch GRB vom 20. 10. 2004 (wirksam seit 5. 12. 2004); Abs. 2 und 3
 in der Fassung des vorgenannten GRB vom 20. 10. 2004; Abs. 4 aufgehoben
 durch denselben GRB.
+41a)
+§ 56 Abs. 2: Umbenennung «Schulärztlicher Dienst» in «Kinder- und Jugendgesundheitsdienst (KID)» durch RRB vom 20. 12. 2005 (wirksam seit 19. 1.
+2006).
 39)
+40)
 
 14
 
@@ -816,7 +814,7 @@ Ratschlag Nr. 9354).
 seit 1. 8. 1994).
 
 15
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -898,6 +896,7 @@ Dispensation vom Unterricht oder von einzelnen Unterrichtsfächern
 oder -stunden kann nur bei Vorhandensein bestimmter Voraussetzungen erteilt werden, worüber eine besondere Ordnung erlassen wird
 (§ 74).
 
+Schuljahr
 46)
 47)
 
@@ -906,13 +905,12 @@ oder -stunden kann nur bei Vorhandensein bestimmter Voraussetzungen erteilt werd
 1978.
 
 17
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
 Schulen
 
-Schuljahr
 § 67.48) Das Schuljahr beginnt um Mitte August an dem vom Erziehungsrat alljährlich festzusetzenden Tage.
 Unterrichtslektionen
 § 67a.49) Jeder einzelnen Schule steht eine bestimmte Anzahl Unterrichtslektionen zur Verfügung. Die Unterrichtslektionen werden von
@@ -998,7 +996,7 @@ Ratschlag Nr. 9375, Kommissionsbericht Nr. 9410); dadurch wurde der bisherige Ab
 51)
 
 19
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -1079,7 +1077,7 @@ alle öffentlichen und privaten Schulen liegen dem Erziehungsdepartement ob.
 § 77a eingefügt durch G vom 15. 3. 1934.
 
 21
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -1123,7 +1121,6 @@ aufgelöst werden.
 Er übt überhaupt alle ihm gesetzlich zugewiesenen Befugnisse aus.
 13
 Die vom Grossen Rat gewählten Mitglieder des Erziehungsrates erhalten für die Teilnahme an den Sitzungen ein Sitzungsgeld.
-
 57)
 
 § 79: Abs. 1–4 in der Fassung des G vom 20. 2. 1958; Abs. 5 in der Fassung des G
@@ -1134,8 +1131,10 @@ Abs. 9–14 zu Abs. 8–13; Abs. 10 und 11 (ursprünglich Abs. 11 und 12) eingef
 durch G vom 20. 10. 1977 (mit hier nicht mehr abgedruckter Übergangsbestimmung); dadurch hat sich die Absatznumerierung mehrfach verschoben.
 58)
 § 79 Abs. 5: Gemäss den durch das Wahlgesetz vom 21. 4. 1994 (wirksam seit
-30. 12. 1994) geänderten §§ 10 und 12 der Geschäftsordnung des Grossen Rates beginnen die Legislaturperiode des Grossen Rates bzw. die Amtsperiode
-des Regierungsrates nunmehr am 1. Februar. Dementsprechend hat sich die
+30. 12. 1994) geänderten §§ 10 und 12 der Geschäftsordnung des Grossen
+Rates vom 24. 3. 1988 (jetzt § 15 der neuen Geschäftsordnung vom 29. 6. 2006)
+beginnen die Legislaturperiode des Grossen Rates bzw. die Amtsperiode des
+Regierungsrates nunmehr am 1. Februar. Dementsprechend hat sich die
 Amtsdauer des Erziehungsrates verschoben auf 1. April bis 31. März.
 
 22
@@ -1187,7 +1186,7 @@ c) Die verschiedenen politischen Parteien sind angemessen zu berücksichtigen.
 § 84: Siehe Fussnote 61.
 
 23
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -1279,7 +1278,7 @@ seit 1. 1. 1993).
 66)
 
 25
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -1389,7 +1388,7 @@ von § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000,
 71)
 
 27
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -1483,7 +1482,7 @@ durch § 51 Abs. 3 des HPSA-BB vom 25. 2. 2003 (wirksam seit 1. 1. 2004,
 SG 428.700).
 
 29
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -1581,7 +1580,7 @@ der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit
 90)
 
 31
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -1682,7 +1681,7 @@ vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 96)
 
 33
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -1720,6 +1719,7 @@ Es wählen die Konferenzen
 der Orientierungsschule,
 der Weiterbildungsschule,
 der Schulen von Riehen und Bettingen,
+der Kindergärten und
 98)
 
 § 121: Die hier nicht abgedruckte Allgemeine Geschäftsordnung für die Lehrkräftekonferenzen der Schulen des Kantons Basel-Stadt vom 28. 4. 2003 kann
@@ -1737,7 +1737,6 @@ Schulgesetz
 
 410.100
 
-der Kindergärten und
 der Allgemeinen Gewerbeschule
 je zwei Vorstandsmitglieder;
 die Konferenz der übrigen Schulen, des Pädagogischen Instituts
@@ -1777,7 +1776,7 @@ An den ordentlichen Sitzungstagen der Schulsynode wird kein Schulunterricht erte
 Zur Abhaltung ausserordentlicher Versammlungen kann der Schulunterricht nur mit Einwilligung des Vorstehers des Erziehungsdepartements eingestellt werden.
 
 35
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -1874,7 +1873,7 @@ durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 200
 SG 162.100).
 
 37
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -1894,7 +1893,6 @@ werden vom Erziehungsdepartement durch eine Dienstordnung geregelt, die der Gene
 Lokalbenützung
 § 138. Bewilligungen zur Benützung von Schulräumlichkeiten und
 Schulplätzen durch Private, Vereine und Gesellschaften erteilt das Erziehungsdepartement aufgrund besonderer Vorschriften.
-
 IX. Schulgesundheitspflege, Jugendfürsorge
 
 Körperübung, Schulausflüge
@@ -1958,14 +1956,14 @@ machen.
 106)
 107)
 
-§ 140, Titel: Jetzt Gesundheitsdienste, schulärztlicher Dienst.
+§ 140, Titel: Jetzt Kinder- und Jugendgesundheitsdienst (KID).
 § 140: Abs. 2, 3, 5 und 6 in der Fassung von § 44 lit. l des Personalgesetzes vom
 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); Abs. 4 lit. a geändert durch
 dasselbe G; Abs. 7 aufgehoben durch § 37 Ziff. 11 des Lohngesetzes vom
 12. 11. 1970.
 
 39
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -2042,7 +2040,7 @@ die Krankenversicherung vom 15. 11. 1989 (wirksam seit 1. 1. 1991).
 § 148 samt Titel: Siehe Fussnote 105.
 
 41
-1. 1. 2006 72
+1. 10. 2006 74
 
 410.100
 
@@ -2086,18 +2084,9 @@ Frage der Organisation der Realschule und der zur Maturität führenden Schulen 
 
 § 149 in der Fassung von § 23 des G betreffend Ausbildungsbeiträge vom
 12. 10. 1967; § 150 durch dasselbe G aufgehoben.
-115)
 § 150 aufgehoben; siehe Fussnote 114.
 116)
 Wirksam seit 1. 10. 1929 bzw. 15. 4. 1930.
+115)
 
 42
-
-Schulgesetz
-
-410.100
-
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
-
-43
-1. 1. 2006 72
