@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "420.200"
 title: "Kantonales Gesetz über die Berufsbildung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/15404/de"
+version: "2006-01-19"
+source: "https://www.lexfind.ch/tolv/15405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3626"
 format: "pdf"
 ---
@@ -69,7 +69,7 @@ Lehrvertrag . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Kostenregelung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Probezeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Änderung der Lehrzeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Schulärztlicher Dienst . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Kinder- und Jugendgesundheitsdienst (KID) . . . . . . . . . . . . . . . . . . . . . . . . .
 Unfallversicherung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Lehraufsicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Zwischenprüfungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -78,12 +78,12 @@ Lehrvertragsauflösungen . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 8
 8
 8
-8
 9
 9
 9
 9
 9
+10
 10
 
 3. Beruflicher Unterricht und Lehrwerkstätten . . . . . . . . . . . . . . . . . . . . . . .
@@ -101,7 +101,7 @@ Auswärtige Fachklassen . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 11
 
 1
-1. 1. 2004 66
+1. 5. 2006 73
 
 420.200
 
@@ -222,7 +222,7 @@ e) die Aufsicht über private Fachschulen, deren Schüler zur Lehrabschlussprüf
 SR 412.10.
 
 3
-1. 1. 2004 66
+1. 5. 2006 73
 
 420.200
 
@@ -302,7 +302,7 @@ die Anlehre Anwendung.
 § 5 Abs. 1 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
 
 5
-1. 1. 2004 66
+1. 5. 2006 73
 
 420.200
 
@@ -383,18 +383,20 @@ vom Lehrbetrieb oder gesetzlichen Vertreter umgehend der zuständigen Verwaltung
 oder Anlehre im Sinne des Gesetzes vorliegt. Sie arbeitet mit den regionalen Eingliederungsstellen der Invalidenversicherung zusammen und
 hilft dem Behinderten durch angemessene Massnahmen, sein Lernziel
 zu erreichen.
-2
-Über Gesuche gemäss Art. 19 Abs. 2 des Bundesgesetzes entscheidet
-die zuständige Verwaltungsabteilung, nach Anhören der Berufsschule
-und im Einvernehmen mit dem schulärztlichen Dienst.
 
 7
-1. 1. 2004 66
+1. 5. 2006 73
 
 420.200
 
 Berufsbildung / Berufsschulen
 
+2
+
+Über Gesuche gemäss Art. 19 Abs. 2 des Bundesgesetzes entscheidet
+die zuständige Verwaltungsabteilung, nach Anhören der Berufsschule
+und im Einvernehmen mit dem Kinder- und Jugendgesundheitsdienst
+(KID)4a).
 Information und Mitsprache
 § 16. Die zuständige Verwaltungsabteilung orientiert die Lehrvertragsparteien über die Grundlagen der Berufsbildung und die Ausbildungsvorschriften.
 2
@@ -428,22 +430,27 @@ Lehrbetrieb zur Verfügung. Die Kosten für obligatorische Lehrmittel
 übernimmt der Lehrbetrieb. Kollektive Regelungen im Bereiche von
 Lehrmitteln und Schulmaterialien durch Berufsgruppierungen bleiben
 vorbehalten.
-Probezeit
-§ 19. Eine über die normale Probezeit von drei Monaten hinausgehende Verlängerung bis zur gesetzlichen Höchstdauer von sechs Monaten wird in begründeten Fällen vor deren Ablauf durch die zuständige
-Verwaltungsabteilung bewilligt.
-2
-Die Vertragsauflösung innerhalb der Probezeit ist ihr und der Berufsschule sofort schriftlich zu melden.
+
+4a)
 
 8
+
+§ 15 Abs. 2 und § 21 Titel: Umbenennung «Schulärztlicher Dienst» in «Kinderund Jugendgesundheitsdienst (KID)» durch RRB vom 20. 12. 2005 (wirksam
+seit 19. 1. 2006).
 
 Berufsbildungsgesetz
 
 420.200
 
+Probezeit
+§ 19. Eine über die normale Probezeit von drei Monaten hinausgehende Verlängerung bis zur gesetzlichen Höchstdauer von sechs Monaten wird in begründeten Fällen vor deren Ablauf durch die zuständige
+Verwaltungsabteilung bewilligt.
+2
+Die Vertragsauflösung innerhalb der Probezeit ist ihr und der Berufsschule sofort schriftlich zu melden.
 Änderung der Lehrzeit
 § 20. Über eine Verkürzung oder Verlängerung der Lehrzeit entscheidet die zuständige Verwaltungsabteilung im Einvernehmen mit
 der Berufsschule und den Lehrvertragsparteien.
-Schulärztlicher Dienst
+Kinder- und Jugendgesundheitsdienst (KID)4b)
 § 21. Vor Antritt der Lehre oder spätestens während der Probezeit ist
 für sämtliche Lehrlinge und Anlehrlinge eine ärztliche Untersuchung
 mit besonderer Berücksichtigung arbeitsmedizinischer Aspekte durchzuführen.
@@ -466,6 +473,18 @@ Experten.
 2
 Sie steht beiden Vertragsparteien zur Auskunftserteilung, Beratung
 und Vermittlung bei Differenzen zur Verfügung und kann bei Schlichtungsverhandlungen Vertreter der Berufsverbände zur Beratung beiziehen.
+
+4b)
+
+§ 21 Titel: Siehe Fussnote 4a.
+
+9
+1. 5. 2006 73
+
+420.200
+
+Berufsbildung / Berufsschulen
+
 Zwischenprüfungen
 § 24. Das zuständige Departement kann Zwischenprüfungen für alle
 Lehrlinge eines Berufes vorschreiben und deren Durchführung einem
@@ -473,18 +492,6 @@ Berufsverband übertragen.5)
 2
 Die Anordnung von Zwischenprüfungen im Einzelfall ist Sache der
 zuständigen Verwaltungsabteilung.
-
-5)
-
-§ 24 Abs. 1 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
-
-9
-1. 1. 2004 66
-
-420.200
-
-Berufsbildung / Berufsschulen
-
 Lehrvertragsauflösungen
 § 25. Die Auflösung des Lehrverhältnisses gemäss Bundesgesetz
 Art. 24 Abs. 3, Art. 25 Abs. 2 und Art. 31 erfolgt durch die zuständige
@@ -512,8 +519,10 @@ Befreiung vom Unterricht
 entscheidet die zuständige Verwaltungsabteilung nach Anhören der
 Berufsschule.
 
-6)
+5)
 
+§ 24 Abs. 1 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
+6)
 § 26 Abs. 3 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
 
 10
@@ -550,7 +559,7 @@ zur Leistung eines angemessenen Kostenbeitrages verpflichten.
 § 28 Abs. 1 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
 
 11
-1. 1. 2004 66
+1. 5. 2006 73
 
 420.200
 
@@ -630,7 +639,7 @@ Kursen, die der Einführung von Angelernten in eine berufliche Tätigkeit, der V
 oder der Erweiterung ihrer Allgemeinbildung dienen.
 
 13
-1. 1. 2004 66
+1. 5. 2006 73
 
 420.200
 
@@ -708,7 +717,7 @@ Die Einsprache ist vor dem in § 48 vorgesehenen Rekurs zu erheben.
 § 47a eingefügt durch GRB vom 5. 1. 1989 (wirksam seit 19. 2. 1989).
 
 15
-1. 1. 2004 66
+1. 5. 2006 73
 
 420.200
 
@@ -766,4 +775,4 @@ und wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt.15)
 Wirksam seit 15. 4. 1985.
 
 17
-1. 1. 2004 66
+1. 5. 2006 73
