@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "420.210"
 title: "Verordnung über den Vollzug des Kantonalen Gesetzes über die Berufsbildung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/18531/de"
+version: "2006-01-19"
+source: "https://www.lexfind.ch/tolv/18533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4332"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ am 17. 1. 1998).
 2)
 
 1
-1. 1. 2004 66
+1. 10. 2007 77
 
 420.210
 
@@ -88,7 +88,7 @@ f) Beantragung eines allfälligen Prüfungskostenbeitrages für ausserhalb eines
 § 3: Abs. 2 in der Fassung des RRB vom 13. 1. 1998 (wirksam seit 1. 1. 1998, publiziert am 17. 1. 1998); Abs. 3 und 4: Siehe Fussnote 2; Abs. 5 in der Fassung
 des RRB vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
 4a)
-§ 3 Abs. 2: Jetzt Gesundheitsdienste, schulärztlicher Dienst.
+§ 3 Abs. 2: Jetzt Kinder- und Jugendgesundheitsdienst (KID).
 5)
 § 4 in der Fassung des RRB vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
 
@@ -133,7 +133,7 @@ Abs. 2 aufgehoben durch denselben RRB.
 § 7: Siehe Fussnote 2.
 
 3
-1. 1. 2004 66
+1. 10. 2007 77
 
 420.210
 
@@ -226,7 +226,7 @@ Regelt eine Berufsgruppe die Bezahlung der Lehrmittel und Schulmaterialien für 
 12)
 
 5
-1. 1. 2004 66
+1. 10. 2007 77
 
 420.210
 
@@ -239,7 +239,7 @@ der Lehrbetrieb die Lehrmittel und Schulmaterialien durch kostendekkende Pauscha
 4
 Die abgegebenen Lehrmittel werden in der Regel Eigentum des
 Lehrlings.
-Schulärztlicher Dienst
+Kinder- und Jugendgesundheitsdienst (KID)13a)
 § 15.14) Die Aufforderung zur ersten ärztlichen Untersuchung erfolgt
 durch die Zentralstelle für ärztliche Lehrlingsuntersuchungen.
 2
@@ -249,7 +249,7 @@ und von Amtsärzten besorgt. Ärzte des öffentlichen Gesundheitswesens und der 
 Vor der Untersuchung ist ein von der Zentralstelle für ärztliche Lehrlingsuntersuchungen abgegebener Fragebogen auszufüllen.
 4
 Das Amt für Berufsbildung und Berufsberatung kann im Einzelfall
-eine weitere ärztliche Untersuchung eines Lehrlings verlangen. Zu besonderen Abklärungen können auch Stellen des schulärztlichen Dienstes beigezogen werden.
+eine weitere ärztliche Untersuchung eines Lehrlings verlangen. Zu besonderen Abklärungen können auch Stellen des Kinder- und Jugendgesundheitsdienstes (KID)13a) beigezogen werden.
 5
 Ergibt der ärztliche Befund, dass der Lehrling den gesundheitlichen
 Anforderungen des Berufs nicht gewachsen ist, so hat die Zentralstelle
@@ -262,7 +262,7 @@ mehr als ein Jahr zurückliegen.
 3. beruflicher unterricht
 
 Berufsschulen
-§ 16. Der obligatorische Unterricht für Lehrlinge wird an der Allgemeinen Gewerbeschule, der Berufs- und Frauenfachschule und der
+§ 16. Der obligatorische Unterricht für Lehrlinge wird an der Allgemeinen Gewerbeschule, der Berufs- und Frauenfachschule14a) und der
 Handelsschule des Kaufmännischen Vereins erteilt.
 2
 Das Erziehungsdepartement weist nach Anhören der interessierten
@@ -273,13 +273,19 @@ Anlehrlinge den einzelnen Berufsschulen zu.15)
 Die Berufsschulen fördern und koordinieren geeignete Formen der
 schulinternen Mitsprache.
 
+13a)
+
+§ 15 Titel und Abs. 4: Umbenennung «Schulärztlicher Dienst» in «Kinder- und
+Jugendgesundheitsdienst (KID)» durch RRB vom 20. 12. 2005 (wirksam seit
+19. 1. 2006).
 14)
+§ 15 Abs. 4 und 5: Siehe Fussnote 2.
+14a)
+§ 16 Abs. 1: Seit 12. 10. 2005: Berufsfachschule Basel (BFS Basel).
 15)
+§ 16 Abs. 2: Siehe Fussnote 2.
 
 6
-
-§ 15 Abs. 4 und 5: Siehe Fussnote 2.
-§ 16 Abs. 2: Siehe Fussnote 2.
 
 Berufsbildungsverordnung
 
@@ -328,7 +334,7 @@ Richtlinien liegen beim Amt für Berufsbildung und Berufsberatung zur Einsicht a
 18)
 
 7
-1. 1. 2004 66
+1. 10. 2007 77
 
 420.210
 
@@ -418,7 +424,7 @@ Berufsbildung und Berufsberatung setzt nötigenfalls die Verlängerungsdauer fes
 26)
 
 9
-1. 1. 2004 66
+1. 10. 2007 77
 
 420.210
 
@@ -481,4 +487,4 @@ Diese Verordnung ersetzt die Verordnung vom 3. Mai 1972 über den
 Vollzug des Kantonalen Gesetzes über die Berufsbildung vom 24. September 1970.
 
 11
-1. 1. 2004 66
+1. 10. 2007 77
