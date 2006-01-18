@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "415.820"
 title: "Verordnung betreffend Abklärung und Behandlung von Sprachgebrechen bei Kindern und Jugendlichen bis zum vollendeten 18. Lebensjahr"
 lang: "de"
-version: "1998-12-31"
-source: "https://www.lexfind.ch/tolv/11299/de"
+version: "2006-01-19"
+source: "https://www.lexfind.ch/tolv/11300/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2951"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ Die abklärende Stelle verfasst zuhanden des LPD einen Abklärungsbericht, beurt
 § 3. Falls die Logopädinnen und Logopäden zusätzliche medizinische
 Abklärungen als nötig erachten, können diese von den entsprechenden
 Abteilungen der kantonalen Spitäler und von frei praktizierenden
-Fachärztinnen oder Fachärzten FMH für das entsprechende Spezialgebiet sowie vom Schulärztlichen Dienst durchgeführt werden.
+Fachärztinnen oder Fachärzten FMH für das entsprechende Spezialgebiet sowie vom Kinder- und Jugendgesundheitsdienst (KID)1a) durchgeführt werden.
 2
 Falls Logopädinnen und Logopäden zusätzliche psychologische oder
 kinder- bzw. jugendpsychiatrische Abklärungen als nötig erachten,
@@ -43,22 +43,23 @@ werden dürfen.
 2
 Die Abgeltung der Abklärungskosten erfolgt gemäss Richtlinien des
 Erziehungsdepartements.
-3
-Die entsprechenden Rechnungen sind dem LPD als Koordinationsstelle zuzustellen.
-
 1)
+1a)
 
 SG 415.100.
+§ 3 Abs. 1: Umbenennung «Schulärztlicher Dienst» in «Kinder- und Jugendgesundheitsdienst (KID)» durch RRB vom 20. 12. 2005 (wirksam seit 19. 1. 2006).
 
 1
-1. 1. 2000 S 27
+1. 5. 2006 73
 
 415.820
 
 Jugendhilfe / Schulfürsorge
 
-4
+3
 
+Die entsprechenden Rechnungen sind dem LPD als Koordinationsstelle zuzustellen.
+4
 Die Kosten der medizinischen Abklärung werden von der medizinischen Abklärungsstelle zu Lasten der Krankenkasse in Rechnung gestellt.
 III. Logopädische Behandlung und Legasthenietherapie
 § 5. Anträge betreffend Kostengutsprache für logopädische Behandlungen und Legasthenietherapien sind dem LPD einzureichen.
@@ -124,13 +125,12 @@ die Dauer von zwei Jahren ab Inkrafttreten der vorliegenden Verordnung.
 
 2)
 
-§§ 11 Abs. 1 und 12: Begriff «elterliche Gewalt» ersetzt durch «elterliche
-Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
+§§ 11 Abs. 1 und 12: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
 3)
 § 12: Siehe Fussnote 2.
 
 3
-1. 1. 2000 S 27
+1. 5. 2006 73
 
 415.820
 
