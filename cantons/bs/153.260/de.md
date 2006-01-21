@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.260"
 title: "Gesetz über den Schutz von Personendaten"
 lang: "de"
-version: "2005-08-14"
-source: "https://www.lexfind.ch/tolv/180712/de"
+version: "2006-01-22"
+source: "https://www.lexfind.ch/tolv/180714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32090"
 format: "pdf"
 ---
@@ -41,9 +41,9 @@ betroffenen Personen erschliessbar ist.
 gleichgestellt, soweit ihnen öffentliche Aufgaben übertragen sind.
 
 1
-1. 10. 2005
+1. 5. 2006
 
-71
+73
 
 153.260
 
@@ -132,9 +132,9 @@ sechs Monaten seit Wirksamwerden dieser Bestimmung bei der Datenschutzkommission
 2005 (wirksam seit 14. 8. 2005; Ratschlag Nr. 04.1808.01 [9398], Kommissionsbericht Nr. 04.1808.02).
 
 3
-1. 10. 2005
+1. 5. 2006
 
-71
+73
 
 153.260
 
@@ -213,9 +213,9 @@ Stehen Personendaten unter dem Schutz besonderer Geheimhaltungsvorschriften, so 
 Einwilligung der betroffenen Personen bleibt vorbehalten.
 
 5
-1. 10. 2005
+1. 5. 2006
 
-71
+73
 
 153.260
 
@@ -303,9 +303,9 @@ einer Gegendarstellung verlangen.
 Ratschlag Nr. 04.1808.01 [9398], Kommissionsbericht Nr. 04.1808.02).
 
 7
-1. 10. 2005
+1. 5. 2006
 
-71
+73
 
 153.260
 
@@ -387,9 +387,9 @@ g) Sie führt das zentrale Register der Datensammlungen gemäss § 8.
 § 28: Siehe Fussnote 4.
 
 9
-1. 10. 2005
+1. 5. 2006
 
-71
+73
 
 153.260
 
@@ -450,9 +450,9 @@ wird nach Eintritt der Rechtskraft wirksam.10)
 Wirksam seit 3. 5. 1992.
 
 11
-1. 10. 2005
+1. 5. 2006
 
-71
+73
 
 153.260
 
@@ -542,9 +542,9 @@ a) Schulsynode
 b) Börsenkammer
 
 13
-1. 10. 2005
+1. 5. 2006
 
-71
+73
 
 153.260
 II.
@@ -586,18 +586,21 @@ Landpfrundhaus Riehen/Bettingen
 4.17. Viehversicherungskasse Basel-Stadt
 4.18.12) Gemeindespital Riehen
 4.19.13) Öffentliche Krankenkasse Basel
-12)13)
+4.20.14) Basler Verkehrs-Betriebe
+12)13)14)
 
 Diese Liste wird als Anhang zum Datenschutzgesetz publiziert; sie
-wird sofort wirksam.14)
+wird sofort wirksam.15)
 
 12)
 
 Ziff. 4.18. und 4.19. beigefügt durch RRB vom 1. 9. 1998 (wirksam seit 6. 9.
 1998).
-13)
 Ziff. 4.19.: Siehe Fussnote 12.
 14)
+Ziff. 4.20. beigefügt durch RRB vom 17. 1. 2006 (wirksam seit 22. 1. 2006).
+15)
 Wirksam seit 2. 6. 1994.
+13)
 
 14
