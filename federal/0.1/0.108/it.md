@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convenzione del 18 dicembre 1979 sull'eliminazione di ogni forma di discriminazione nei confronti della donna"
 lang: "it"
-version: "2003-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20031120/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20031120-it-pdf-a.pdf"
+version: "2006-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20060125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20060125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 4 ottobre 19962
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 1997
 Entrata in vigore per la Svizzera il 26 aprile 1997
 
-(Stato 1° giugno 2004)
+(Stato 11 aprile 2006)
 
 Gli Stati parte della presente Convenzione,
 Visto lo Statuto delle Nazioni Unite3 che riafferma la fede nei diritti fondamentali
@@ -658,7 +658,7 @@ Fatto a New York il 18 dicembre 1979.
 
 Diritti dell'uomo e libertà fondamentali
 
-Campo di applicazione della convenzione il 20 novembre 2003
+Campo di applicazione il 25 gennaio 20065
 Stati partecipanti
 
 Ratifica
@@ -705,9 +705,6 @@ Hong Konga
 Macao* b
 Cipro
 Colombia
-Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 5 marzo
 11 maggio
@@ -748,9 +745,8 @@ Congo (Kinshasa)
 19 ottobre
 23 luglio
 19 gennaio
-31 ottobre
-26 luglio
-17 ottobre
+
+5
 
 14
 
@@ -795,9 +791,6 @@ Entrata in vigore
 1999
 1985 A
 1982
-1994 A
-1982
-1986
 
 4 aprile
 10 giugno
@@ -838,9 +831,6 @@ Entrata in vigore
 20 dicembre
 22 agosto
 18 febbraio
-30 novembre
-25 agosto
-16 novembre
 
 2003
 1994
@@ -881,9 +871,9 @@ Entrata in vigore
 1999
 1985
 1982
-1994
-1982
-1986
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
 
@@ -894,6 +884,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Nord)*
 Corea (Sud)*
 Costa Rica
@@ -905,8 +898,9 @@ Dominica
 Ecuador
 Egitto*
 El Salvador*
+Emirati Arabi Uniti*
 Eritrea
-Estonia
+Estonia**
 Etiopia*
 Figi
 Filippine
@@ -934,11 +928,10 @@ India*
 Indonesia*
 Iraq*
 Irlanda* **
-Islanda
-Israele* **
-Italia**
-Kazakistan
 
+31 ottobre
+26 luglio
+17 ottobre
 27 febbraio
 27 dicembre
 4 aprile
@@ -950,6 +943,7 @@ Kazakistan
 9 novembre
 18 settembre
 19 agosto
+6 ottobre
 5 settembre
 21 ottobre
 10 settembre
@@ -979,15 +973,14 @@ Kazakistan
 13 settembre
 13 agosto
 23 dicembre
-18 giugno
-3 ottobre
-10 giugno
-26 agosto
 
 0.108
 
 Entrata in vigore
 
+1994 A
+1982
+1986
 2001 A
 1984
 1986
@@ -999,6 +992,7 @@ Entrata in vigore
 1981
 1981
 1981
+2004 A
 1995 A
 1991 A
 1981
@@ -1028,11 +1022,10 @@ Entrata in vigore
 1984
 1986 A
 1985 A
-1985
-1991
-1985
-1998 A
 
+30 novembre
+25 agosto
+16 novembre
 29 marzo
 26 gennaio
 4 maggio
@@ -1044,6 +1037,7 @@ Entrata in vigore
 9 dicembre
 18 ottobre
 18 settembre
+5 novembre
 5 ottobre
 20 novembre
 10 ottobre
@@ -1073,11 +1067,10 @@ Entrata in vigore
 13 ottobre
 12 settembre
 22 gennaio
-18 luglio
-2 novembre
-10 luglio
-25 settembre
 
+1994
+1982
+1986
 2001
 1985
 1986
@@ -1089,6 +1082,7 @@ Entrata in vigore
 1981
 1981
 1981
+2004
 1995
 1991
 1981
@@ -1118,10 +1112,6 @@ Entrata in vigore
 1984
 1986
 1986
-1985
-1991
-1985
-1998
 15
 
 0.108
@@ -1135,12 +1125,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Islanda
+Israele* **
+Italia**
+Kazakistan
 Kenya
 Kirghizistan
+Kiribati
 Kuwait*
 Laos
 Lesotho*
-Lettonia
+Lettonia**
 Libano*
 Liberia
 Libia*
@@ -1158,7 +1153,9 @@ Marocco*
 Mauritania*
 Mauritius*
 Messico* **
+Micronesia*
 Moldavia
+Monaco*
 Mongolia
 Mozambico
 Myanmar*
@@ -1171,17 +1168,14 @@ Norvegia**
 Nuova Zelanda*
 Isole Cook*
 Niue*
-Paesi Bassi* **
-Antille olandesi
-Aruba
-Pakistan*
-Panama
-Papua Nuova Guinea
-Paraguay
-Perù
 
+18 giugno
+3 ottobre
+10 giugno
+26 agosto
 9 marzo
 10 febbraio
+17 marzo
 2 settembre
 14 agosto
 22 agosto
@@ -1203,7 +1197,9 @@ Perù
 10 maggio
 9 luglio
 23 marzo
+1° settembre
 1° luglio
+18 marzo
 20 luglio
 21 aprile
 22 luglio
@@ -1216,21 +1212,18 @@ Perù
 10 gennaio
 10 gennaio
 10 gennaio
-23 luglio
-23 luglio
-23 luglio
-12 marzo
-29 ottobre
-12 gennaio
-6 aprile
-13 settembre
 
 16
 
 Entrata in vigore
 
+1985
+1991
+1985
+1998 A
 1984 A
 1997 A
+2004 A
 1994 A
 1981
 1995
@@ -1252,7 +1245,9 @@ Entrata in vigore
 2001 A
 1984 A
 1981
+2004 A
 1994 A
+2005 A
 1981
 1997 A
 1997 A
@@ -1265,17 +1260,14 @@ Entrata in vigore
 1985
 1985
 1985
-1991
-1991
-1991
-1996 A
-1981
-1995 A
-1987 A
-1982
 
+18 luglio
+2 novembre
+10 luglio
+25 settembre
 8 aprile
 12 marzo
+16 aprile
 2 ottobre
 13 settembre
 21 settembre
@@ -1297,7 +1289,9 @@ Entrata in vigore
 9 giugno
 8 agosto
 3 settembre
+1° ottobre
 31 luglio
+17 aprile
 3 settembre
 16 maggio
 21 agosto
@@ -1310,17 +1304,14 @@ Entrata in vigore
 9 febbraio
 9 febbraio
 9 febbraio
-22 agosto
-22 agosto
-22 agosto
-11 aprile
-28 novembre
-11 febbraio
-6 maggio
-13 ottobre
 
+1985
+1991
+1985
+1998
 1984
 1997
+2004
 1994
 1981
 1995
@@ -1342,7 +1333,9 @@ Entrata in vigore
 2001
 1984
 1981
+2004
 1994
+2005
 1981
 1997
 1997
@@ -1355,14 +1348,6 @@ Entrata in vigore
 1985
 1985
 1985
-1991
-1991
-1991
-1996
-1981
-1995
-1987
-1982
 
 Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
 
@@ -1377,7 +1362,15 @@ successione (S)
 
 Entrata in vigore
 
-Polonia
+Paesi Bassi* **
+Antille olandesi
+Aruba
+Pakistan*
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia**
 Portogallo**
 Regno Unito* **
 Georgia del Sud e
@@ -1389,7 +1382,7 @@ Isole Vergini britanniche*
 Rep. Centrafricana
 Repubblica Ceca
 Repubblica Dominicana
-Romania
+Romania**
 Ruanda
 Russia
 Saint Kitts e Nevis
@@ -1412,31 +1405,55 @@ Sudafrica
 Suriname
 Svezia**
 Svizzera*
-Tagikistan
-Tanzania
-Thailandia*
-Timor Est
-Togo
-Trinidad e Tobago*
-Tunisia*
-Turchia*
-Turkmenistan
+Swaziland
 
+23 luglio
+23 luglio
+23 luglio
+12 marzo
+29 ottobre
+12 gennaio
+6 aprile
+13 settembre
 30 luglio
 30 luglio
 7 aprile
 7 aprile
 
+1991
+1991
+1991
+1996 A
+1981
+1995 A
+1987 A
+1982
 1980
 1980
 1986
 1986
 
+22 agosto
+22 agosto
+22 agosto
+11 aprile
+28 novembre
+11 febbraio
+6 maggio
+13 ottobre
 3 settembre
 3 settembre
 7 maggio
 7 maggio
 
+1991
+1991
+1991
+1996
+1981
+1995
+1987
+1982
 1981
 1981
 1986
@@ -1472,15 +1489,7 @@ Turkmenistan
 1° marzo
 2 luglio
 27 marzo
-26 ottobre
-20 agosto
-9 agosto
-16 aprile
-26 settembre
-12 gennaio
-20 settembre
-20 dicembre
-1° maggio
+26 marzo
 
 1986
 1986
@@ -1512,15 +1521,7 @@ Turkmenistan
 1993 A
 1980
 1997
-1993 A
-1985
-1985 A
-2003 A
-1983 A
-1990
-1985
-1985 A
-1997 A
+2004 A
 
 7 maggio
 7 maggio
@@ -1552,15 +1553,7 @@ Turkmenistan
 31 marzo
 3 settembre
 26 aprile
-25 novembre
-19 settembre
-8 settembre
-16 maggio
-26 ottobre
-11 febbraio
-20 ottobre
-19 gennaio
-31 maggio
+25 aprile
 
 1986
 1986
@@ -1592,15 +1585,7 @@ Turkmenistan
 1993
 1981
 1997
-1993
-1985
-1985
-2003
-1983
-1990
-1985
-1986
-1997
+2004
 17
 
 0.108
@@ -1614,6 +1599,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Tagikistan
+Tanzania
+Thailandia*
+Timor Est
+Togo
+Trinidad e Tobago*
+Tunisia*
+Turchia*
+Turkmenistan
 Tuvalu
 Ucraina
 Uganda
@@ -1627,6 +1621,15 @@ Yemen*
 Zambia
 Zimbabwe
 
+26 ottobre
+20 agosto
+9 agosto
+16 aprile
+26 settembre
+12 gennaio
+20 settembre
+20 dicembre
+1° maggio
 6 ottobre
 12 marzo
 22 luglio
@@ -1647,8 +1650,19 @@ a
 
 b
 
+18
+
 Entrata in vigore
 
+1993 A
+1985
+1985 A
+2003 A
+1983 A
+1990
+1985
+1985 A
+1997 A
 1999 A
 1981
 1985
@@ -1662,6 +1676,15 @@ Entrata in vigore
 1985
 1991 A
 
+25 novembre
+19 settembre
+8 settembre
+16 maggio
+26 ottobre
+11 febbraio
+20 ottobre
+19 gennaio
+31 maggio
 5 novembre
 3 settembre
 21 agosto
@@ -1675,6 +1698,15 @@ Entrata in vigore
 21 luglio
 12 giugno
 
+1993
+1985
+1985
+2003
+1983
+1990
+1985
+1986
+1997
 1999
 1981
 1985
@@ -1700,34 +1732,32 @@ dichiarazione d’estensione territoriale del Regno Unito. A partire dal 1° lug
 Hong Kong è divenuta una Regione amministrativa speciale (RAS) della Repubblica
 popolare di Cina. In virtù della dichiarazione sino-britannica del 19 dicembre 1984, gli
 accordi che sono stati applicati a Hong Kong prima della sua retrocessione alla Repubblica popolare di Cina rimangono applicabili anche nella RAS.
-Dal 27 aprile 1999 al 19 dicembre 1999, la Convenzione era applicabile a Macao in base
-a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dicembre 1999, Macao
-è divenuta una Regione amministrativa speciale (RAS) della Repubblica Popolare di
-Cina. In virtù della dichiarazione cinese del 19 ottobre 1999, la Convenzione è applicabile
+Dal 27 aprile 1999 al 19 dicembre 1999, la Convenzione era applicabile a Macao in base a
+una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dicembre 1999, Macao è
+divenuta una Regione amministrativa speciale (RAS) della Repubblica Popolare di Cina.
+In virtù della dichiarazione cinese del 19 ottobre 1999, la Convenzione è applicabile
 anche alla RAS Macao dal 20 dicembre 1999.
-
-Riserva
-Svizzera5
-a. Riserva relativa all’articolo 7 lettera b:
-È fatta salva la legislazione militare svizzera, secondo la quale le donne non possono
-esercitare nessuna funzione che implichi l’impiego delle armi, se non per l’autodifesa.
-
-5
-
-18
-
-Art. 1 cpv. 1 del DF del 4 ott. 1996 (RU 1999 1577).
 
 Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
 
 0.108
 
+Riserva
+Svizzera6
+a. Riserva relativa all’articolo 7 lettera b:7
+...
 b. Riserva relativa all’articolo 16 paragrafo 1 lettera g:
 La disposizione si applica facendo salva la regolamentazione concernente il cognome coniugale (art. 160 e 8a tit. fin. CC).
 c. Riserva relativa all’articolo 15 paragrafo 2 e all’articolo 16 paragrafo 1
 lettera h:
 Le disposizioni si applicano facendo salve determinate disposizioni transitorie del
 regime dei beni matrimoniali (art. 9e e 10 tit. fin. CC).
+
+6
+7
+
+Art. 1 cpv. 1 del DF del 4 ott. 1996 (RU 1999 1577).
+RU 2004 3651
 
 19
 
