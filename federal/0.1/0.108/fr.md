@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convention du 18 décembre 1979 sur l'élimination de toutes les formes de discrimination à l'égard des femmes"
 lang: "fr"
-version: "2003-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20031120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20031120-fr-pdf-a.pdf"
+version: "2006-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20060125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20060125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 4 octobre 19961
 Instrument de ratification déposé par la Suisse le 27 mars 1997
 Entrée en vigueur pour la Suisse le 26 avril 1997
 
-(Etat le 1er juin 2004)
+(Etat le 11 avril 2006)
 
 Les Etats parties à la présente Convention,
 Notant que la Charte des Nations Unies2 réaffirme la foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine et dans
@@ -656,7 +656,7 @@ En foi de quoi, les soussignés, à ce dûment habilités, ont signé la présen
 Fait à New York le 18 décembre 1979.
 (Suivent les signatures)
 
-Champ d’application de la convention le 20 novembre 2003
+Champ d’application le 25 janvier 20064
 Etats parties
 
 Ratification
@@ -688,9 +688,6 @@ Belize
 Bénin
 Bhoutan
 Bolivie
-Bosnie et Herzégovine
-Botswana
-Brésil*
 
 5 mars
 15 décembre
@@ -716,9 +713,8 @@ Brésil*
 12 mars
 31 août
 8 juin
-1er septembre
-13 août
-1er février
+
+4
 
 14
 
@@ -748,9 +744,6 @@ Entrée en vigueur
 1992
 1981
 1990
-1993 S
-1996 A
-1984
 
 4 avril
 14 janvier
@@ -776,9 +769,6 @@ Entrée en vigueur
 11 avril
 30 septembre
 8 juillet
-6 mars
-12 septembre
-2 mars
 
 2003
 1996
@@ -804,9 +794,9 @@ Entrée en vigueur
 1992
 1981
 1990
-1992
-1996
-1984
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
 
@@ -817,6 +807,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Bosnie et Herzégovine
+Botswana
+Brésil*
 Bulgarie
 Burkina Faso
 Burundi
@@ -844,10 +837,11 @@ Djibouti
 Dominique
 Egypte*
 El Salvador*
+Emirats arabes unis*
 Equateur
 Erythrée
 Espagne* **
-Estonie
+Estonie**
 Ethiopie*
 Fidji
 Finlande**
@@ -857,11 +851,10 @@ Gambie
 Géorgie
 Ghana
 Grèce**
-Grenade
-Guatemala
-Guinée
-Guinée équatoriale
 
+1er septembre
+13 août
+1er février
 8 février
 14 octobre
 8 janvier
@@ -889,6 +882,7 @@ Guinée équatoriale
 15 septembre
 18 septembre
 19 août
+6 octobre
 9 novembre
 5 septembre
 5 janvier
@@ -902,15 +896,14 @@ Guinée équatoriale
 26 octobre
 2 janvier
 7 juin
-30 août
-12 août
-9 août
-23 octobre
 
 0.108
 
 Entrée en vigueur
 
+1993 S
+1996 A
+1984
 1982
 1987 A
 1992
@@ -938,6 +931,7 @@ Entrée en vigueur
 1980
 1981
 1981
+2004 A
 1981
 1995 A
 1984
@@ -951,11 +945,10 @@ Entrée en vigueur
 1994 A
 1986
 1983
-1990
-1982
-1982
-1984 A
 
+6 mars
+12 septembre
+2 mars
 10 mars
 13 novembre
 7 février
@@ -983,6 +976,7 @@ Entrée en vigueur
 3 septembre
 18 octobre
 18 septembre
+5 novembre
 9 décembre
 5 octobre
 4 février
@@ -996,11 +990,10 @@ Entrée en vigueur
 25 novembre
 1er février
 7 juillet
-29 septembre
-11 septembre
-8 septembre
-22 novembre
 
+1992
+1996
+1984
 1982
 1987
 1992
@@ -1028,6 +1021,7 @@ Entrée en vigueur
 1981
 1981
 1981
+2004
 1981
 1995
 1984
@@ -1041,10 +1035,6 @@ Entrée en vigueur
 1994
 1986
 1983
-1990
-1982
-1982
-1984
 15
 
 0.108
@@ -1058,6 +1048,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Grenade
+Guatemala
+Guinée
+Guinée équatoriale
 Guinée-Bissau
 Guyana
 Haïti
@@ -1076,10 +1070,11 @@ Jordanie*
 Kazakhstan
 Kenya
 Kirghizistan
+Kiribati
 Koweït*
 Laos
 Lesotho*
-Lettonie
+Lettonie**
 Liban*
 Libéria
 Libye*
@@ -1097,12 +1092,11 @@ Maroc*
 Maurice*
 Mauritanie*
 Mexique* **
-Moldova
-Mongolie
-Mozambique
-Myanmar*
-Namibie
 
+30 août
+12 août
+9 août
+23 octobre
 23 août
 17 juillet
 20 juillet
@@ -1121,6 +1115,7 @@ Namibie
 26 août
 9 mars
 10 février
+17 mars
 2 septembre
 14 août
 22 août
@@ -1142,16 +1137,15 @@ Namibie
 9 juillet
 10 mai
 23 mars
-1er juillet
-20 juillet
-21 avril
-22 juillet
-23 novembre
 
 16
 
 Entrée en vigueur
 
+1990
+1982
+1982
+1984 A
 1985
 1980
 1981
@@ -1170,6 +1164,7 @@ Entrée en vigueur
 1998 A
 1984 A
 1997 A
+2004 A
 1994 A
 1981
 1995
@@ -1191,12 +1186,11 @@ Entrée en vigueur
 1984 A
 2001 A
 1981
-1994 A
-1981
-1997 A
-1997 A
-1992 A
 
+29 septembre
+11 septembre
+8 septembre
+22 novembre
 22 septembre
 3 septembre
 3 septembre
@@ -1215,6 +1209,7 @@ Entrée en vigueur
 25 septembre
 8 avril
 12 mars
+16 avril
 2 octobre
 13 septembre
 21 septembre
@@ -1236,12 +1231,11 @@ Entrée en vigueur
 8 août
 9 juin
 3 septembre
-31 juillet
-3 septembre
-16 mai
-21 août
-23 décembre
 
+1990
+1982
+1982
+1984
 1985
 1981
 1981
@@ -1260,6 +1254,7 @@ Entrée en vigueur
 1998
 1984
 1997
+2004
 1994
 1981
 1995
@@ -1281,11 +1276,6 @@ Entrée en vigueur
 1984
 2001
 1981
-1994
-1981
-1997
-1997
-1992
 
 Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
 
@@ -1296,6 +1286,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Micronésie*
+1er septembre
+Moldova
+1er juillet
+Monaco*
+18 mars
+Mongolie
+20 juillet
+Mozambique
+21 avril
+Myanmar*
+22 juillet
+Namibie
+23 novembre
 Népal
 22 avril
 Nicaragua
@@ -1306,12 +1310,12 @@ Nigéria
 13 juin
 Norvège**
 21 mai
-10 janvier
 Nouvelle-Zélande*
+10 janvier
 Iles Cook*
 10 janvier
-Nioué*
 10 janvier
+Nioué*
 Ouganda
 22 juillet
 Ouzbékistan
@@ -1334,7 +1338,7 @@ Pérou
 13 septembre
 Philippines
 5 août
-Pologne
+Pologne**
 30 juillet
 Portugal**
 30 juillet
@@ -1344,7 +1348,7 @@ République dominicaine
 2 septembre
 République tchèque
 22 février
-Roumanie
+Roumanie**
 7 janvier
 Royaume-Uni* **
 7 avril
@@ -1352,8 +1356,8 @@ Géorgie du Sud et Iles Sandwich 7 avril
 du Sud*
 Ile de Man*
 7 avril
-Iles Falkland*
 7 avril
+Iles Falkland*
 Iles Turques et Caïques*
 7 avril
 Iles Vierges britanniques*
@@ -1368,25 +1372,18 @@ Saint-Kitts-et-Nevis
 25 avril
 Saint-Vincent-et-les Grenadines
 4 août
-Salomon, Iles
-6 mai
-Samoa
-25 septembre
-Sao Tomé-et-Principe
-3 juin
-Sénégal
-5 février
-Serbie-et-Monténégro
-12 mars
-Seychelles
-5 mai
-Sierra Leone
-11 novembre
 
 0.108
 
 Entrée en vigueur
 
+2004 A
+1994 A
+2005 A
+1981
+1997 A
+1997 A
+1992 A
 1991
 1981
 1999 A
@@ -1415,6 +1412,13 @@ Entrée en vigueur
 1986
 1986
 
+1er octobre
+31 juillet
+17 avril
+3 septembre
+16 mai
+21 août
+23 décembre
 22 mai
 26 novembre
 7 novembre
@@ -1443,6 +1447,13 @@ Entrée en vigueur
 7 mai
 7 mai
 
+2004
+1994
+2005
+1981
+1997
+1997
+1992
 1991
 1981
 1999
@@ -1480,13 +1491,6 @@ Entrée en vigueur
 1982 A
 1985 A
 1981 A
-2002 A
-1992 A
-2003
-1985
-2001 S
-1992
-1988
 
 7 mai
 7 mai
@@ -1497,13 +1501,6 @@ Entrée en vigueur
 7 novembre
 25 mai
 3 septembre
-5 juin
-25 octobre
-3 juillet
-7 mars
-27 avril
-4 juin
-11 décembre
 
 1986
 1986
@@ -1514,13 +1511,6 @@ Entrée en vigueur
 1982
 1985
 1981
-2002
-1992
-2003
-1985
-1992
-1992
-1988
 17
 
 0.108
@@ -1534,6 +1524,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Salomon, Iles
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie-et-Monténégro
+Seychelles
+Sierra Leone
 Singapour*
 Slovaquie
 Slovénie
@@ -1541,6 +1538,7 @@ Sri Lanka
 Suède**
 Suisse*
 Suriname
+Swaziland
 Syrie*
 Tadjikistan
 Tanzanie
@@ -1559,9 +1557,14 @@ Vanuatu
 Venezuela*
 Vietnam*
 Yémen*
-Zambie
-Zimbabwe
 
+6 mai
+25 septembre
+3 juin
+5 février
+12 mars
+5 mai
+11 novembre
 5 octobre
 28 mai
 6 juillet
@@ -1569,6 +1572,7 @@ Zimbabwe
 2 juillet
 27 mars
 1er mars
+26 mars
 28 mars
 26 octobre
 20 août
@@ -1587,20 +1591,18 @@ Zimbabwe
 2 mai
 17 février
 30 mai
-21 juin
-13 mai
-
-*
-**
-
-a
-
-b
 
 18
 
 Entrée en vigueur
 
+2002 A
+1992 A
+2003
+1985
+2001 S
+1992
+1988
 1995 A
 1993 S
 1992 S
@@ -1608,6 +1610,7 @@ Entrée en vigueur
 1980
 1997
 1993 A
+2004 A
 2003 A
 1993 A
 1985
@@ -1626,9 +1629,14 @@ Entrée en vigueur
 1983
 1982
 1984 A
-1985
-1991 A
 
+5 juin
+25 octobre
+3 juillet
+7 mars
+27 avril
+4 juin
+11 décembre
 4 novembre
 1er janvier
 25 juin
@@ -1636,6 +1644,7 @@ Entrée en vigueur
 3 septembre
 26 avril
 31 mars
+25 avril
 27 avril
 25 novembre
 19 septembre
@@ -1654,9 +1663,14 @@ Entrée en vigueur
 1er juin
 19 mars
 29 juin
-21 juillet
-12 juin
 
+2002
+1992
+2003
+1985
+1992
+1992
+1988
 1995
 1993
 1991
@@ -1664,6 +1678,7 @@ Entrée en vigueur
 1981
 1997
 1993
+2004
 2003
 1993
 1985
@@ -1682,11 +1697,44 @@ Entrée en vigueur
 1983
 1982
 1984
+
+Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Zambie
+Zimbabwe
+
+21 juin
+13 mai
+
+*
+**
+
+a
+
+b
+
+0.108
+
+Entrée en vigueur
+
+1985
+1991 A
+
+21 juillet
+12 juin
+
 1985
 1991
 
-Réserves et déclarations, voir ci-après.
-Objections, voir ci-après.
+Réserves et déclarations.
+Objections.
 Les réserves, déclarations et objections, à l’exception des réserves de la Suisse, ne sont
 pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse
 du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du
@@ -1703,26 +1751,23 @@ est devenue une Région administrative spéciale (RAS) de la République populai
 Chine. En vertu de la déclaration chinoise du 19 oct. 1999, la convention est également
 applicable à la RAS Macao à partir du 20 déc. 1999.
 
-Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
-
-0.108
-
 Réserves
-Suisse4
-Réserve portant sur l’art. 7, let. b
-Est réservée la législation militaire suisse, qui prescrit que les femmes ne peuvent
-exercer des fonctions impliquant un engagement armé allant au-delà de l’auto-défense.
+Suisse5
+Réserve portant sur l’art. 7, let. b6
+...
 Réserve portant sur l’art. 16, par. 1, let. g
 Cette disposition est appliquée sous réserve de la réglementation relative au nom de
-famille (art. 160 CC5 et art. 8a, tit. fin., CC).
+famille (art. 160 CC7 et art. 8a, tit. fin., CC).
 Réserve portant sur l’art. 15, par. 2, et sur l’art. 16, par. 1, let. h
 Ces dispositions sont appliquées sous réserve de diverses dispositions transitoires du
 régime matrimonial (art. 9e et 10, tit. fin., CC).
 
-4
 5
+6
+7
 
 Art. 1 al. 1 de l’AF du 4 oct. 1996 (RO 1999 1577).
+RO 2004 3651
 RS 210
 
 19
