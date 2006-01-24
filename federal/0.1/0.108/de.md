@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Übereinkommen vom 18. Dezember 1979 zur Beseitigung jeder Form von Diskriminierung der Frau"
 lang: "de"
-version: "2003-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20031120/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20031120-de-pdf-a.pdf"
+version: "2006-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20060125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20060125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1997
 In Kraft getreten für die Schweiz am 26. April 1997
 
-(Stand am 1. Juni 2004)
+(Stand am 11. April 2006)
 
 Die Vertragsstaaten dieses Übereinkommens –
 im Hinblick darauf, dass die Charta der Vereinten Nationen3 den Glauben an die
@@ -47,7 +47,7 @@ wirtschaftlichen und kulturellen Leben ihres Landes teilzunehmen, das Wachstum
 AS 1999 1579; BBl 1995 IV 901
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechen-den Ausgabe dieser Sammlung.
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1999 1577
 3
@@ -225,7 +225,7 @@ und Frau insbesondere folgendes sicherzustellen:
 a)
 
 gleiche Bedingungen bei der Berufsberatung, bei der Zulassung zum Unterricht und beim Erwerb von Zeugnissen an Bildungseinrichtungen jeder Art
-sowohl in ländlichen als auch in städtischen Gebieten; diese Gleichberechtigung gilt im Hinblick auf Vorschulen, allgemeinbildende Schulen, Fachschulen, allgemeine und technische Bildungseinrichtungen im tertiären Bereich sowie für jede Art der Berufsausbildung;
+sowohl in ländlichen als auch in städtischen Gebieten; diese Gleichberechtigung gilt im Hinblick auf Vorschulen, allgemein bildende Schulen, Fachschulen, allgemeine und technische Bildungseinrichtungen im tertiären Bereich sowie für jede Art der Berufsausbildung;
 
 b)
 
@@ -239,7 +239,7 @@ Menschenrechte und Grundfreiheiten
 
 c)
 
-Beseitigung jeder stereotypen Auffassung in bezug auf die Rolle von Mann
+Beseitigung jeder stereotypen Auffassung in Bezug auf die Rolle von Mann
 und Frau auf allen Bildungsebenen und in allen Unterrichtsformen durch
 Förderung der Koedukation und sonstiger Erziehungsformen, die zur Erreichung dieses Zieles beitragen, insbesondere auch durch Überarbeitung von
 Lehrbüchern und Lehrplänen und durch Anpassung der Lehrmethoden;
@@ -266,7 +266,7 @@ h)
 
 Zugang zu spezifischen Bildungsinformationen, die zur Gesunderhaltung
 und zum Wohlergehen der Familie beitragen, einschliesslich Aufklärung und
-Beratung in bezug auf die Familienplanung.
+Beratung in Bezug auf die Familienplanung.
 
 Art. 11
 (1) Die Vertragsstaaten treffen alle geeigneten Massnahmen zur Beseitigung der
@@ -412,7 +412,7 @@ Art. 15
 (1) Die Vertragsstaaten stellen die Frau dem Mann vor dem Gesetz gleich.
 (2) Die Vertragsstaaten gewähren der Frau in zivilrechtlichen Fragen dieselbe
 Rechtsfähigkeit wie dem Mann und dieselben Möglichkeiten zur Ausübung dieser
-Rechtsfähigkeit. Insbesondere räumen sie der Frau gleiche Rechte in bezug auf den
+Rechtsfähigkeit. Insbesondere räumen sie der Frau gleiche Rechte in Bezug auf den
 Abschluss von Verträgen und die Verwaltung von Vermögen ein und gewähren ihr
 Gleichbehandlung in allen Stadien gerichtlicher Verfahren.
 
@@ -642,12 +642,15 @@ Geschehen in New York am 18. Dezember 1979.
 
 Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
 
-Geltungsbereich des Übereinkommens am 20. November 2003
+Geltungsbereich am 25. Januar 20065
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten*
@@ -688,183 +691,147 @@ Dänemark* **
 Deutschland* **
 Dominica
 Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador*
 
 5. März
-18. September
+2003
+18. September 1981
 11. Mai
-22. Mai
-15. Januar
-17. September
-1. August
-23. Oktober
-15. Juli
-13. September
-10. Juli
-10. September
-28. Juli
-6. Oktober
-18. Juni
-6. November
-16. Oktober
-4. Februar
-10. Juli
-16. Mai
-12. März
-31. August
-8. Juni
-1. September
-13. August
-1. Februar
-8. Februar
-14. Oktober
-8. Januar
-7. Dezember
-4. November
-14. Oktober
-19. Oktober
-4. April
-18. Dezember
-21. April
-10. Juli
-15. September
-2. September
-2. Dezember
-9. November
-19. August
-
-In-Kraft-Treten
-
-2003
-1981
 1994 B
+22. Mai
 1996 B
+15. Januar
 1997 B
-1986 B
+17. September 1986 B
+1. August
 1989 B
+23. Oktober
 1984 B
+15. Juli
 1985
-1993 B
+13. September 1993 B
+10. Juli
 1995 B
-1981
+10. September 1981
+28. Juli
 1983
+6. Oktober
 1993 B
+18. Juni
 2002 B
-1984 B
+6. November 1984 B
+16. Oktober
 1980
+4. Februar
 1981
+10. Juli
 1985
+16. Mai
 1990
+12. März
 1992
+31. August
 1981
+8. Juni
 1990
-1993 N
+1. September 1993 N
+13. August
 1996 B
+1. Februar
 1984
+8. Februar
 1982
+14. Oktober
 1987 B
+8. Januar
 1992
-1989
-1980
+7. Dezember 1989
+4. November 1980
+14. Oktober
 1996
+19. Oktober
 1999
+4. April
 1986
-1995
+18. Dezember 1995
+21. April
 1983
+10. Juli
 1985
-1980
-1982
-1998 B
-1981
-1981
+15. September 1980
+2. September 1982
 
 4. April
-18. Oktober
-10. Juni
-21. Juni
-14. Februar
-17. Oktober
-31. August
-22. November
-14. August
-13. Oktober
-9. August
-10. Oktober
-27. August
-5. November
-18. Juli
-6. Dezember
-3. September
-3. September
-9. August
-15. Juni
-11. April
-30. September
-8. Juli
-6. März
-12. September
-2. März
-10. März
-13. November
-7. Februar
-6. Januar
-3. September
-13. November
-20. Dezember
-4. Mai
-17. Januar
-21. Mai
-9. August
-3. September
-2. Oktober
-1. Januar
-9. Dezember
-18. September
-
 2003
+18. Oktober
 1981
+10. Juni
 1994
+21. Juni
 1996
+14. Februar
 1997
+17. Oktober
 1986
+31. August
 1989
-1984
+22. November 1984
+14. August
 1985
+13. Oktober
 1993
+9. August
 1995
+10. Oktober
 1981
+27. August
 1983
-1993
+5. November 1993
+18. Juli
 2002
-1984
-1981
-1981
+6. Dezember 1984
+3. September 1981
+3. September 1981
+9. August
 1985
+15. Juni
 1990
+11. April
 1992
-1981
+30. September 1981
+8. Juli
 1990
+6. März
 1992
-1996
+12. September 1996
+2. März
 1984
+10. März
 1982
-1987
+13. November 1987
+7. Februar
 1992
+6. Januar
 1990
-1981
-1996
-1999
+3. September 1981
+13. November 1996
+20. Dezember 1999
+4. Mai
 1986
+17. Januar
 1996
+21. Mai
 1983
+9. August
 1985
-1981
+3. September 1981
+2. Oktober
 1982
-1999
-1981
-1981
+
+5
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 15
 
 0.108
@@ -875,10 +842,16 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Dschibuti
+Ecuador
+El Salvador*
 Eritrea
-Estland
+Estland**
 Fidschi
 Finnland**
 Frankreich* **
@@ -912,199 +885,163 @@ Kap Verde
 Kasachstan
 Kenia
 Kirgisistan
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)*
-Korea (Süd-)*
-Kroatien
-Kuba*
-Kuwait*
 
-5. September
+2. Dezember 1998 B
+9. November 1981
+19. August
+1981
+5. September 1995 B
 21. Oktober
+1991 B
 28. August
-4. September
-14. Dezember
+1995 B
+4. September 1986
+14. Dezember 1983
 21. Januar
+1983
 16. April
+1993
 26. Oktober
+1994 B
 2. Januar
+1986
 30. August
+1990
 7. Juni
+1983
 12. August
+1982
 9. August
+1982
 23. August
+1985
 17. Juli
+1980
 20. Juli
+1981
 3. März
+1983
 9. Juli
-13. September
+1993
+13. September 1984
 13. August
-23. Dezember
+1986 B
+23. Dezember 1985 B
 18. Juni
+1985
 3. Oktober
+1991
 10. Juni
+1985
 19. Oktober
+1984
 25. Juni
+1985
 30. Mai
+1984 B
 1. Juli
+1992
 15. Oktober
+1992 B
 23. August
-10. Dezember
-5. Dezember
+1994
+10. Dezember 1981
+5. Dezember 1980 B
 26. August
+1998 B
 9. März
+1984 B
 10. Februar
+1997 B
+17. März
+2004 B
 19. Januar
+1982
 31. Oktober
+1994 B
 26. Juli
+1982
 17. Oktober
+1986
 27. Februar
-27. Dezember
-9. September
-17. Juli
-2. September
+2001 B
+
+1. Januar
+1999
+9. Dezember 1981
+18. September 1981
+5. Oktober
+1995
+20. November 1991
+27. September 1995
+4. Oktober
+1986
+13. Januar
+1984
+20. Februar
+1983
+16. Mai
+1993
+25. November 1994
+1. Februar
+1986
+29. September 1990
+7. Juli
+1983
+11. September 1982
+8. September 1982
+22. September 1985
+3. September 1981
+3. September 1981
+2. April
+1983
+8. August
+1993
+13. Oktober
+1984
+12. September 1986
+22. Januar
+1986
+18. Juli
+1985
+2. November 1991
+10. Juli
+1985
+18. November 1984
+25. Juli
+1985
+29. Juni
+1984
+31. Juli
+1992
+14. November 1992
+22. September 1994
+9. Januar
+1982
+3. September 1981
+25. September 1998
+8. April
+1984
+12. März
+1997
+16. April
+2004
+18. Februar
+1982
+30. November 1994
+25. August
+1982
+16. November 1986
+29. März
+2001
 
 16
-
-In-Kraft-Treten
-
-1995 B
-1991 B
-1995 B
-1986
-1983
-1983
-1993
-1994 B
-1986
-1990
-1983
-1982
-1982
-1985
-1980
-1981
-1983
-1993
-1984
-1986 B
-1985 B
-1985
-1991
-1985
-1984
-1985
-1984 B
-1992
-1992 B
-1994
-1981
-1980 B
-1998 B
-1984 B
-1997 B
-1982
-1994 B
-1982
-1986
-2001 B
-1984
-1992 N
-1980
-1994 B
-
-5. Oktober
-20. November
-27. September
-4. Oktober
-13. Januar
-20. Februar
-16. Mai
-25. November
-1. Februar
-29. September
-7. Juli
-11. September
-8. September
-22. September
-3. September
-3. September
-2. April
-8. August
-13. Oktober
-12. September
-22. Januar
-18. Juli
-2. November
-10. Juli
-18. November
-25. Juli
-29. Juni
-31. Juli
-14. November
-22. September
-9. Januar
-3. September
-25. September
-8. April
-12. März
-18. Februar
-30. November
-25. August
-16. November
-29. März
-26. Januar
-8. Oktober
-3. September
-2. Oktober
-
-1995
-1991
-1995
-1986
-1984
-1983
-1993
-1994
-1986
-1990
-1983
-1982
-1982
-1985
-1981
-1981
-1983
-1993
-1984
-1986
-1986
-1985
-1991
-1985
-1984
-1985
-1984
-1992
-1992
-1994
-1982
-1981
-1998
-1984
-1997
-1982
-1994
-1982
-1986
-2001
-1985
-1991
-1981
-1994
 
 0.108
 
@@ -1114,11 +1051,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Korea (Süd-)*
+Kroatien
+Kuba*
+Kuwait*
 Laos
 Lesotho*
-Lettland
+Lettland**
 Libanon*
 Liberia
 Libyen*
@@ -1136,13 +1080,15 @@ Mauretanien*
 Mauritius*
 Mazedonien
 Mexiko* **
-Moldova
+Mikronesien*
+Moldau
+Monaco*
 Mongolei
 Mosambik
 Myanmar*
 Namibia
 Nepal
-Neuseeland* c
+Neuseeland*
 Cook-Inseln*
 Niue*
 Nicaragua
@@ -1154,431 +1100,383 @@ Nigeria
 Norwegen**
 Österreich* **
 Pakistan*
+
+27. Dezember 1984
+9. September 1992 N
+17. Juli
+1980
+2. September 1994 B
+14. August
+1981
+22. August
+1995
+14. April
+1992 B
+16. April
+1997 B
+17. Juli
+1984 B
+16. Mai
+1989 B
+22. Dezember 1995 B
+18. Januar
+1994 B
+2. Februar
+1989
+17. März
+1989
+12. März
+1987 B
+5. Juli
+1995 B
+1. Juli
+1993 B
+10. September 1985
+8. März
+1991 B
+21. Juni
+1993 B
+10. Mai
+2001 B
+9. Juli
+1984 B
+18. Januar
+1994 N
+23. März
+1981
+1. September 2004 B
+1. Juli
+1994 B
+18. März
+2005 B
+20. Juli
+1981
+21. April
+1997 B
+22. Juli
+1997 B
+23. November 1992 B
+22. April
+1991
+10. Januar
+1985
+10. Januar
+1985
+10. Januar
+1985
+27. Oktober
+1981
+23. Juli
+1991
+23. Juli
+1991
+23. Juli
+1991
+8. Oktober
+1999 B
+13. Juni
+1985
+21. Mai
+1981
+31. März
+1982
+12. März
+1996 B
+
+26. Januar
+1985
+8. Oktober
+1991
+3. September 1981
+2. Oktober
+1994
+13. September 1981
+21. September 1995
+14. Mai
+1992
+21. Mai
+1997
+16. August
+1984
+15. Juni
+1989
+21. Januar
+1996
+17. Februar
+1994
+4. März
+1989
+16. April
+1989
+11. April
+1987
+4. August
+1995
+31. Juli
+1993
+10. Oktober
+1985
+7. April
+1991
+21. Juli
+1993
+9. Juni
+2001
+8. August
+1984
+17. September 1991
+3. September 1981
+1. Oktober
+2004
+31. Juli
+1994
+17. April
+2005
+3. September 1981
+16. Mai
+1997
+21. August
+1997
+23. Dezember 1992
+22. Mai
+1991
+9. Februar
+1985
+9. Februar
+1985
+9. Februar
+1985
+26. November 1981
+22. August
+1991
+22. August
+1991
+22. August
+1991
+7. November 1999
+13. Juli
+1985
+3. September 1981
+30. April
+1982
+11. April
+1996
+17
+
+0.108
+
+Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
 Panama
 Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
-Polen
-
-14. August
-22. August
-14. April
-16. April
-17. Juli
-16. Mai
-22. Dezember
-18. Januar
-2. Februar
-17. März
-12. März
-5. Juli
-1. Juli
-10. September
-8. März
-21. Juni
-10. Mai
-9. Juli
-18. Januar
-23. März
-1. Juli
-20. Juli
-21. April
-22. Juli
-23. November
-22. April
-10. Januar
-10. Januar
-10. Januar
-27. Oktober
-23. Juli
-23. Juli
-23. Juli
-8. Oktober
-13. Juni
-21. Mai
-31. März
-12. März
-29. Oktober
-12. Januar
-6. April
-13. September
-5. August
-30. Juli
-
-In-Kraft-Treten
-
-1981
-1995
-1992 B
-1997 B
-1984 B
-1989 B
-1995 B
-1994 B
-1989
-1989
-1987 B
-1995 B
-1993 B
-1985
-1991 B
-1993 B
-2001 B
-1984 B
-1994 N
-1981
-1994 B
-1981
-1997 B
-1997 B
-1992 B
-1991
-1985
-1985
-1985
-1981
-1991
-1991
-1991
-1999 B
-1985
-1981
-1982
-1996 B
-1981
-1995 B
-1987 B
-1982
-1981
-1980
-
-13. September
-21. September
-14. Mai
-21. Mai
-16. August
-15. Juni
-21. Januar
-17. Februar
-4. März
-16. April
-11. April
-4. August
-31. Juli
-10. Oktober
-7. April
-21. Juli
-9. Juni
-8. August
-17. September
-3. September
-31. Juli
-3. September
-16. Mai
-21. August
-23. Dezember
-22. Mai
-9. Februar
-9. Februar
-9. Februar
-26. November
-22. August
-22. August
-22. August
-7. November
-13. Juli
-3. September
-30. April
-11. April
-28. November
-11. Februar
-6. Mai
-13. Oktober
-4. September
-3. September
-
-1981
-1995
-1992
-1997
-1984
-1989
-1996
-1994
-1989
-1989
-1987
-1995
-1993
-1985
-1991
-1993
-2001
-1984
-1991
-1981
-1994
-1981
-1997
-1997
-1992
-1991
-1985
-1985
-1985
-1981
-1991
-1991
-1991
-1999
-1985
-1981
-1982
-1996
-1981
-1995
-1987
-1982
-1981
-1981
-17
-
-0.108
-
-Vertragsstaaten
-
-Menschenrechte und Grundfreiheiten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
+Polen**
 Portugal**
-30. Juli
 Ruanda
-2. März
 Rumänien
-7. Januar
 Russland
-23. Januar
-Salomoninseln
-6. Mai
-Sambia
-21. Juni
-Samoa
-25. September
 St. Kitts und Nevis
-25. April
 St. Lucia
-8. Oktober
-St. Vincent und die Grenadinen 4. August
+St. Vincent und die Grenadinen
+Salomoninseln
+Sambia
+Samoa
 São Tomé und Príncipe
-3. Juni
 Saudi-Arabien*
-7. September
 Schweden**
-2. Juli
 Schweiz*
-27. März
 Senegal
-5. Februar
 Serbien und Montenegro
-12. März
 Seychellen
-5. Mai
 Sierra Leone
-11. November
 Simbabwe
-13. Mai
 Singapur*
-5. Oktober
 Slowakei
-28. Mai
 Slowenien
-6. Juli
 Spanien* **
-5. Januar
 Sri Lanka
-5. Oktober
 Südafrika
-15. Dezember
 Suriname
-1. März
+Swasiland
 Syrien*
-28. März
 Tadschikistan
-26. Oktober
 Tansania
-20. August
 Thailand*
-9. August
 Timor-Leste
-16. April
 Togo
-26. September
 Trinidad und Tobago*
-12. Januar
 Tschad
-9. Juni
 Tschechische Republik
-22. Februar
 Tunesien*
-20. September
 Türkei*
-20. Dezember
-Turkmenistan
-1. Mai
-Tuvalu
-6. Oktober
-Uganda
-22. Juli
-Ukraine
-12. März
-Ungarn
-22. Dezember
-Uruguay
-9. Oktober
-Usbekistan
-19. Juli
-18
 
-In-Kraft-Treten
-
+29. Oktober
+1981
+12. Januar
+1995 B
+6. April
+1987 B
+13. September 1982
+5. August
+1981
+30. Juli
 1980
+30. Juli
+1980
+2. März
 1981
+7. Januar
 1982
+23. Januar
 1981
-2002 B
-1985
-1992 B
+25. April
 1985 B
+8. Oktober
 1982 B
+4. August
 1981 B
-2003
-2000
-1980
-1997
+6. Mai
+2002 B
+21. Juni
 1985
+25. September 1992 B
+3. Juni
+2003
+7. September 2000
+2. Juli
+1980
+27. März
+1997
+5. Februar
+1985
+12. März
 2001 N
+5. Mai
 1992
-1988
+11. November 1988
+13. Mai
 1991 B
+5. Oktober
 1995 B
+28. Mai
 1993 N
+6. Juli
 1992 N
+5. Januar
 1984
+5. Oktober
 1981
-1995
+15. Dezember 1995
+1. März
 1993 B
+26. März
+2004 B
+28. März
 2003 B
-1993 B
-1985
-1985 B
-2003 B
-1983 B
-1990
-1995 B
-1993 N
-1985
-1985 B
-1997 B
-1999 B
-1985
-1981
-1980
-1981
-1995 B
-
-3. September
-3. September
-6. Februar
-3. September
-5. Juni
-21. Juli
-25. Oktober
-25. Mai
-7. November
-3. September
-3. Juli
-7. Oktober
-3. September
-26. April
-7. März
-27. April
-4. Juni
-11. Dezember
-12. Juni
-4. November
-1. Januar
-25. Juni
-4. Februar
-4. November
-14. Januar
-31. März
-27. April
-25. November
-19. September
-8. September
-16. Mai
 26. Oktober
-11. Februar
-9. Juli
-1. Januar
-20. Oktober
-19. Januar
-31. Mai
-5. November
-21. August
-3. September
-3. September
-8. November
-18. August
-
-1981
-1981
-1982
-1981
-2002
+1993 B
+20. August
 1985
-1992
-1985
-1982
-1981
-2003
-2000
-1981
-1997
-1985
-1992
-1992
-1988
-1991
-1995
-1993
-1991
-1984
-1981
-1996
-1993
-2003
-1993
-1985
-1985
-2003
-1983
+9. August
+1985 B
+16. April
+2003 B
+26. September 1983 B
+12. Januar
 1990
+9. Juni
+1995 B
+22. Februar
+1993 N
+20. September 1985
+20. Dezember 1985 B
+
+28. November 1981
+11. Februar
 1995
-1993
+6. Mai
+1987
+13. Oktober
+1982
+4. September 1981
+3. September 1981
+3. September 1981
+3. September 1981
+6. Februar
+1982
+3. September 1981
+25. Mai
 1985
-1986
+7. November 1982
+3. September 1981
+5. Juni
+2002
+21. Juli
+1985
+25. Oktober
+1992
+3. Juli
+2003
+7. Oktober
+2000
+3. September 1981
+26. April
 1997
-1999
+7. März
 1985
-1981
-1981
-1981
+27. April
+1992
+4. Juni
+1992
+11. Dezember 1988
+12. Juni
+1991
+4. November 1995
+1. Januar
+1993
+25. Juni
+1991
+4. Februar
+1984
+4. November 1981
+14. Januar
+1996
+31. März
+1993
+25. April
+2004
+27. April
+2003
+25. November 1993
+19. September 1985
+8. September 1985
+16. Mai
+2003
+26. Oktober
+1983
+11. Februar
+1990
+9. Juli
 1995
+1. Januar
+1993
+20. Oktober
+1985
+19. Januar
+1986
+
+18
 
 0.108
 
@@ -1588,10 +1486,21 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
 Vanuatu
 Venezuela*
+Vereinigte Arabische Emirate*
 Vereinigtes Königreich* **
 Britische Jungferninseln*
 Falklandinseln*
@@ -1603,32 +1512,55 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
-8. September
-2. Mai
-7. April
-7. April
-7. April
-7. April
-
+1. Mai
+1997 B
+6. Oktober
+1999 B
+22. Juli
+1985
+12. März
+1981
+22. Dezember 1980
+9. Oktober
+1981
+19. Juli
 1995 B
+8. September 1995 B
+2. Mai
 1983
+6. Oktober
+2004 B
+7. April
 1986
+7. April
 1986
+7. April
 1986
+7. April
 1986
 
-8. Oktober
-1. Juni
-7. Mai
-7. Mai
-7. Mai
-7. Mai
-
+31. Mai
+1997
+5. November 1999
+21. August
+1985
+3. September 1981
+3. September 1981
+8. November 1981
+18. August
 1995
+8. Oktober
+1995
+1. Juni
 1983
+5. November 2004
+7. Mai
 1986
+7. Mai
 1986
+7. Mai
 1986
+7. Mai
 1986
 
 7. April
@@ -1637,23 +1569,11 @@ Zypern
 21. Juni
 23. Juli
 
-1986
-1986
-1982
-1991 B
-1985 B
-
 7. Mai
 7. Mai
 19. März
 21. Juli
 22. August
-
-1986
-1986
-1982
-1991
-1985
 
 *
 **
@@ -1662,36 +1582,34 @@ a
 
 b
 
-In-Kraft-Treten
+1986
+1986
+1982
+1991 B
+1985 B
 
-Vorbehalte und Erklärungen siehe hiernach.
-Einwendungen siehe hiernach.
-Die Vorbehalte, Erklärungen und Einwendungen, ausgenommen die Vorbehalte der
-Schweiz, werden in der AS nicht veröffentlicht. Die französischen und englischen Texte
-können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
-Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung
+1986
+1986
+1982
+1991
+1985
+
+Vorbehalte und Erklärungen.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
+Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Bis zum 30. Juni 1997 war das Übereink. aufgrund einer Ausdehnungserklärung
 Grossbritanniens in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet Hong Kong eine
-Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesisch-britischen Erklärung vom 19. Dezember 1984 bleiben diejenigen Abkommen,
-welche vor der Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren,
-auch in der SAR anwendbar.
-Vom 27. April 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
-einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember
-1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
-Auf Grund der chinesischen Erklärung vom 19. Oktober 1999 ist das Übereinkommen
-seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
-
-Vorbehalte
-Schweiz5
-a. Vorbehalt zu Artikel 7 Buchstabe b:
-Die schweizerische Militärgesetzgebung, die vorsieht, dass Frauen keine Funktionen
-ausüben können, die den persönlichen Waffeneinsatz über den Selbstschutz hinaus
-bedingen, bleibt vorbehalten.
-
-5
-
-Art. 1 Abs. 1 des BB vom 4. Okt. 1996 (AS 1999 1577)
+Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesischbritischen Erklärung vom 19. Dez. 1984 bleiben diejenigen Abk., welche vor der
+Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren, auch in der SAR
+anwendbar.
+Vom 27. April 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
+Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
+Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
+der chinesischen Erklärung vom 19. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999
+auch in der SAR Macau anwendbar.
 
 19
 
@@ -1699,14 +1617,22 @@ Art. 1 Abs. 1 des BB vom 4. Okt. 1996 (AS 1999 1577)
 
 Menschenrechte und Grundfreiheiten
 
+Vorbehalte
+Schweiz6
+a. Vorbehalt zu Artikel 7 Buchstabe b:7
+...
 b. Vorbehalt zu Artikel 16 Absatz 1 Buchstabe g:
 Die Anwendung der Bestimmung erfolgt unter Vorbehalt der Regelung betreffend
-den Familiennamen (Art. 160 ZGB6 und Art. 8a SchlT ZGB).
+den Familiennamen (Art. 160 ZGB8 und Art. 8a SchlT ZGB).
 c. Vorbehalt zu Artikel 15 Absatz 2 und zu Artikel 16 Absatz 1 Buchstabe h:
 Die Anwendung der Bestimmungen erfolgt unter Vorbehalt gewisser Übergangsbestimmungen des Ehegüterrechts (Art. 9e und 10 SchlT ZGB).
 
 6
+7
+8
 
 20
 
+Art. 1 Abs. 1 des BB vom 4. Okt. 1996 (AS 1999 1577)
+AS 2004 3651
 SR 210
