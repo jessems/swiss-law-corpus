@@ -4,8 +4,8 @@ sr: "0.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/523"
 title: "Zusatzprotokoll vom 9. November 1995 zum Europäischen Rahmenübereinkommen über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften"
 lang: "de"
-version: "1998-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/523/19981201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-523-19981201-de-pdf-a.pdf"
+version: "2006-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/523/20060126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-523-20060126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,22 +22,21 @@ Von der Bundesversammlung genehmigt am 9. Juni 19983
 Schweizerische Ratifikationsurkunde hinterlegt am 1. September 1998
 In Kraft getreten für die Schweiz am 1. Dezember 1998
 
-(Stand am 12. November 2002)
+(Stand am 11. April 2006)
 
 Die Mitgliedstaaten des Europarats,
 die dieses Protokoll zum Europäischen Rahmenübereinkommen über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften4 (im Folgenden als
 «Rahmenübereinkommen» bezeichnet) unterzeichnen,
 in Bestätigung der Bedeutung der grenzüberschreitenden Zusammenarbeit zwischen
 Gebietskörperschaften in Grenzgebieten,
-entschlossen, weitere Massnahmen zu ergreifen, um die grenzüberschreitende
-Zusammenarbeit zwischen Gebietskörperschaften zu gewährleisten,
+entschlossen, weitere Massnahmen zu ergreifen, um die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften zu gewährleisten,
 in dem Wunsch, die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften in Grenzgebieten zu erleichtern und weiterzuentwickeln,
 in Anerkennung der Notwendigkeit, das Rahmenübereinkommen mit der derzeitigen
 Situation in Europa in Einklang zu bringen,
 in der Erwägung, dass es angebracht wäre, das Rahmenübereinkommen zu ergänzen,
 um die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften zu
 stärken,
-eingedenk der Europäischen Charta der kommunalen Selbstverwaltung,
+eingedenk der Europäischen Charta der kommunalen Selbstverwaltung5,
 in Anbetracht der anlässlich des 40. Jahrestags des Europarats vom Ministerkomitee
 abgegebenen Erklärung über die grenzüberschreitende Zusammenarbeit in Europa,
 in der unter anderem zu weiteren Massnahmen zum allmählichen Abbau der Schranken jeder Art – seien es administrative, rechtliche, politische oder psychologische –
@@ -55,6 +54,8 @@ Für die Schweiz: oder Behörden. Diese Terminologie wird im ganzen Text eingeha
 Art. 1 Abs. 1 des BB vom 9. Juni 1998 (AS 2002 3496)
 4
 SR 0.131.1
+5
+SR 0.102
 
 1
 
@@ -73,14 +74,17 @@ Verantwortlichkeit nur derjenigen Gebietskörperschaften, die sie geschlossen ha
 Art. 2
 Die im Rahmen einer Vereinbarung über grenzüberschreitende Zusammenarbeit
 gemeinsam gefassten Beschlüsse werden von den Gebietskörperschaften innerhalb
-ihrer innerstaatlichen Rechtsordnung in Übereinstimmung mit ihrem innerstaatlichen Recht umgesetzt. Die auf diese Weise umgesetzten Beschlüsse werden angesehen, als hätten sie dieselbe Rechtskraft und die gleichen rechtlichen Auswirkungen
-wie Massnahmen, die von diesen Körperschaften im Rahmen ihrer innerstaatlichen
+ihrer innerstaatlichen Rechtsordnung in Übereinstimmung mit ihrem innerstaatlichen
+Recht umgesetzt. Die auf diese Weise umgesetzten Beschlüsse werden angesehen,
+als hätten sie dieselbe Rechtskraft und die gleichen rechtlichen Auswirkungen wie
+Massnahmen, die von diesen Körperschaften im Rahmen ihrer innerstaatlichen
 Rechtsordnung getroffen werden.
 Art. 3
 Von Gebietskörperschaften geschlossene Vereinbarungen über grenzüberschreitende
 Zusammenarbeit können eine für die grenzüberschreitende Zusammenarbeit zuständige Einrichtung mit oder ohne Rechtspersönlichkeit einsetzen. Unter Beachtung der
 innerstaatlichen Gesetzgebung wird in der Vereinbarung festgelegt, ob diese Einrichtung unter Berücksichtigung der ihr übertragenen Aufgaben innerhalb der
-Rechtsordnung des Staates, dem die Gebietskörperschaften, welche die Vereinbarung geschlossen haben, angehören, als Einrichtung des öffentlichen oder des privaten Rechts angesehen werden soll.
+Rechtsordnung des Staates, dem die Gebietskörperschaften, welche die Vereinbarung geschlossen haben, angehören, als Einrichtung des öffentlichen oder des
+privaten Rechts angesehen werden soll.
 Art. 4
 1. Ist die Einrichtung für die grenzüberschreitende Zusammenarbeit mit Rechtspersönlichkeit ausgestattet, so wird diese nach dem Recht der Vertragspartei bestimmt,
 in der sie ihren Sitz hat. Die anderen Vertragsparteien, denen die an der Vereinbarung beteiligten Gebietskörperschaften angehören, erkennen die Rechtspersönlichkeit der Einrichtung in Übereinstimmung mit ihrem innerstaatlichen Recht an.
@@ -106,8 +110,7 @@ die Rechte und Freiheiten Einzelner berühren könnten, zu treffen;
 c.
 
 die Einrichtung für die grenzüberschreitende Zusammenarbeit wird aus dem
-Haushalt der betreffenden Gebietskörperschaften finanziert. Sie ist nicht
-befugt, Abgaben steuerlicher Art zu erheben. Gegebenenfalls kann sie Einnahmen in Bezug auf Dienstleistungen erhalten, die sie für Gebietskörperschaften, Nutzer oder Dritte erbringt;
+Haushalt der betreffenden Gebietskörperschaften finanziert. Sie ist nicht befugt, Abgaben steuerlicher Art zu erheben. Gegebenenfalls kann sie Einnahmen in Bezug auf Dienstleistungen erhalten, die sie für Gebietskörperschaften, Nutzer oder Dritte erbringt;
 
 d.
 
@@ -116,9 +119,10 @@ jährlichen Haushaltsvoranschlag sowie eine Schlussabrechnung auf, die von
 Rechnungsprüfern bestätigt wird, die von den an der Vereinbarung beteiligten Gebietskörperschaften unabhängig sind.
 
 Art. 5
-1. Die Vertragsparteien können, falls ihr innerstaatliches Recht dies zulässt,
-beschliessen, dass die Einrichtung für die grenzüberschreitende Zusammenarbeit eine Einrichtung des öffentlichen Rechts ist und dass ihre Massnahmen innerhalb der
-Rechtsordnung jeder Vertragspartei dieselbe Rechtskraft und die gleichen rechtlichen Auswirkungen haben wie die von den Gebietskörperschaften, welche die Vereinbarung geschlossen haben, getroffenen Massnahmen.
+1. Die Vertragsparteien können, falls ihr innerstaatliches Recht dies zulässt, beschliessen, dass die Einrichtung für die grenzüberschreitende Zusammenarbeit eine
+Einrichtung des öffentlichen Rechts ist und dass ihre Massnahmen innerhalb der
+Rechtsordnung jeder Vertragspartei dieselbe Rechtskraft und die gleichen rechtlichen Auswirkungen haben wie die von den Gebietskörperschaften, welche die
+Vereinbarung geschlossen haben, getroffenen Massnahmen.
 2. Die Vereinbarung kann jedoch vorsehen, dass es Sache der Gebietskörperschaften ist, welche die Vereinbarung geschlossen haben, solche Massnahmen durchzuführen, insbesondere dann, wenn sie die Rechte, Freiheiten und Interessen Einzelner
 berühren könnten. Darüber hinaus kann jede Vertragspartei bestimmen, dass der
 Einrichtung für die grenzüberschreitende Zusammenarbeit keine allgemeinen Aufgaben übertragen werden können und dass eine solche Einrichtung nicht befugt ist,
@@ -175,13 +179,14 @@ hinterlegt hat oder gleichzeitig hinterlegt.
 Art. 11
 1. Dieses Protokoll tritt drei Monate nach dem Tag in Kraft, an dem vier Mitgliedstaaten des Europarats nach Artikel 10 ihre Zustimmung ausgedrückt haben, durch
 das Protokoll gebunden zu sein.
-2. Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch das Protokoll gebunden zu sein, tritt es drei Monate nach dem Tag der Unterzeichnung oder
+
 4
 
 Gebietskörperschaften - Zusatzprot.
 
 0.131.11
 
+2. Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch das Protokoll gebunden zu sein, tritt es drei Monate nach dem Tag der Unterzeichnung oder
 der Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde in
 Kraft.
 Art. 12
@@ -215,104 +220,127 @@ e.
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Protokoll.
 
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
-Geschehen zu Strassburg am 9. November 1995 in französischer und englischer
-Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
-im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt jedem Mitgliedstaat des Europarats und jedem Staat, der zum Beitritt zu diesem Protokoll eingeladen worden ist, beglaubigte Abschriften.
-
-(Es folgen die Unterschriften)
-
 5
 
 0.131.11
 
 Grenzüberschreitende Zusammenarbeit
 
-Geltungsbereich des Protokolls am 30. Juni 2002
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
+Geschehen zu Strassburg am 9. November 1995 in französischer und englischer
+Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
+im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt jedem Mitgliedstaat des Europarats und jedem Staat, der zum Beitritt zu diesem Protokoll eingeladen worden ist, beglaubigte Abschriften.
+(Es folgen die Unterschriften)
+
+6
+
+0.131.11
+
+Gebietskörperschaften - Zusatzprot.
+
+Geltungsbereich am 26. Januar 20066
 Vertragsstaaten
 
 Ratifikation
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Albanien1
-Deutschland2
-Frankreich2
-Lettland2
-Luxemburg1
+Albaniena
+Armeniena
+Aserbaidschan* b
+Bulgarienb
+Deutschlandb
+Frankreichb
+Lettlandb
+Litauena
+Luxemburga
 Moldau
-Niederlande1, 3
-Schweden2
-Schweiz2
-Slowakei2
+Niederlandea c
+Österreichb
+Schwedenb
+Schweizb
+Slowakeib
+Sloweniena
+Ukrainea
 
 11. Dezember 2001
+31. Oktober
+2003
+30. März
+2004
+30. Juni
+2005
 16. September 1998
 4. Oktober
 1999
 1. Dezember 1998
+26. November 2002
 25. Februar
 1997
 27. Juni
 2001 U
 9. Mai
 1997
+17. März
+2004
 9. November 1995
 1. September 1998
 1. Februar
 2000
+17. September 2003
+4. November 2004
 
 12. März
 2002
+1. Februar
+2004
+1. Juli
+2004
+1. Oktober
+2005
 17. Dezember 1998
 5. Januar
 2000
 2. März
 1999
+27. Februar
+2003
 1. Dezember 1998
 28. September 2001
 1. Dezember 1998
+18. Juni
+2004
 1. Dezember 1998
 1. Dezember 1998
 2. Mai
 2000
+18. Dezember 2003
+5. Februar
+2005
 
 *
 
-Vorbehalte und Erklärungen siehe hiernach.
-
-Vorbehalte und Erklärungen
-Albanien
-Gemäss Artikel 8 Absatz 1 des Zusatzprotokolls hat diese Vertragspartei erklärt,
-dass sie die Bestimmungen der Artikel 4 und 5 anwenden wird.
-Deutschland
-Gemäss Artikel 8 Absatz 1 des Zusatzprotokolls hat diese Vertragspartei erklärt,
-dass sie nur die Bestimmungen des Artikels 4 anwenden wird.
-Frankreich
-Gleiche Erklärung wie Deutschland.
-Lettland
-Gleiche Erklärung wie Deutschland.
-Luxemburg
-Gleiche Erklärung wie Albanien.
-Niederlande
-Gemäss Artikel 8 Absatz 1 des Zusatzprotokolls hat diese Vertragspartei erklärt,
-dass sie die Bestimmungen der Artikel 4 und 5 anwenden wird. Das Zusatzprotokoll
-gilt für das Königreich in Europa.
+a
+b
+c
 
 6
 
-Gebietskörperschaften - Zusatzprot.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite des Europarates:
+http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Gemäss Art. 8 Abs. 1 des Zusatzprot. hat diese Vertragspartei erklärt, dass sie die
+Bestimmungen der Artikel 4 und 5 anwenden wird.
+Gemäss Art. 8 Abs. 1 des Zusatzprot. hat diese Vertragspartei erklärt, dass sie nur die
+Bestimmungen des Artikels 4 anwenden wird.
+Das Zusatzprot. gilt für das Königreich in Europa.
 
-0.131.11
-
-Schweden
-Gleiche Erklärung wie Deutschland.
-Schweiz
-Gleiche Erklärung wie Deutschland.
-Slowakei
-Gleiche Erklärung wie Deutschland.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 7
 
