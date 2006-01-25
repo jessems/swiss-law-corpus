@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2005-06-02"
-source: "https://www.lexfind.ch/tolv/176698/fr"
+version: "2006-01-26"
+source: "https://www.lexfind.ch/tolv/176699/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -103,7 +103,7 @@ Art. 16(75) Autorités compétentes pour le décerner
 1 Sont compétents pour décerner des mandats d'amener contre celui qui est soupçonné d'un crime ou d'un délit :
 a) le procureur général;
 b) le juge d'instruction;
-c) le conseiller d'Etat chargé du département de justice, police et sécurité;
+c) le conseiller d'Etat chargé du département des institutions;
 d) le chef de la police et les officiers de police désignés par la loi.
 2 En cas de flagrant délit, les autres officiers de police et les maires peuvent également décerner des mandats d'amener.
 Art. 17(75) Mandat d'arrêt
@@ -255,7 +255,7 @@ Titre V Conseil général
 Art. 46 Conseil général
 Le corps électoral, agissant collectivement, forme le Conseil général; il ne délibère pas.
 Art. 47 Compétences
-1 Le Conseil général nomme directement le pouvoir exécutif.
+1 Le Conseil général élit directement le pouvoir législatif, le pouvoir exécutif, le pouvoir judiciaire et la Cour des comptes. (114)
 2 Il vote sur tous les changements et additions à la constitution, ainsi que sur les changements à la constitution fédérale.
 Art. 48 Votations et élections
 1 Dans toutes les votations et élections, l'électeur exerce son droit de vote dans la commune sur les registres électoraux de laquelle il est inscrit.
@@ -264,8 +264,9 @@ Art. 48 Votations et élections
 choisis par le Conseil d'Etat dans des partis ou groupements différents.
 4 Le résultat des opérations électorales est constaté par le Conseil d'Etat qui, dans la mesure de sa compétence, en prononce la validité.
 Art. 49(56) Entrée en fonctions
-1 Les députés au Grand Conseil, les membres du Conseil d'Etat, les magistrats du pouvoir judiciaire, les conseillers municipaux et les magistrats communaux entrent en fonctions
-après avoir prêté serment. La prestation de serment a lieu au plus tard dans les 30 jours qui suivent la date de leur élection, sauf en cas d'impossibilité justifiée.
+1 Les députés au Grand Conseil, les membres du Conseil d'Etat, les magistrats du pouvoir judiciaire, les magistrats de la Cour des comptes, les conseillers municipaux et les
+magistrats communaux entrent en fonctions après avoir prêté serment. La prestation de serment a lieu au plus tard dans les 30 jours qui suivent la date de leur élection, sauf en cas
+d'impossibilité justifiée.(114)
 Elections complémentaires
 
 2 Les élections complémentaires doivent avoir lieu dans le plus bref délai.
@@ -286,6 +287,8 @@ Election tacite
 4 Si, dans une élection complémentaire, le nombre des candidats est égal à celui des sièges à pourvoir, le Conseil d'Etat proclame tous les candidats élus sans scrutin.
 5 Lors des élections générales des magistrats du pouvoir judiciaire ou des tribunaux de prud'hommes, si le nombre de candidats inscrits pour une juridiction ou dans une catégorie d'un
 groupe ne dépasse pas celui des sièges à pourvoir, le Conseil d'Etat proclame tous ces candidats élus sans scrutin. (63)
+6 Lors de l'élection de la Cour des comptes, si le nombre des candidats inscrits ne dépasse pas celui des magistrats à élire, l'élection est tacite. Le Conseil d'Etat proclame tous ces
+candidats élus sans scrutin. En cas de vacance dans l'intervalle de la prochaine élection, il est procédé dans les trois mois à une élection partielle. (114)
 Art. 51 Election des députés au Conseil des Etats
 1 Les députés de Genève au Conseil des Etats sont élus par l'ensemble des électeurs jouissant dans le canton du droit de vote en matière cantonale et suivant le mode prévu pour
 l'élection du Conseil d'Etat.(53)
@@ -322,11 +325,11 @@ Art. 58(52) Votation
 Chapitre II Référendum municipal
 Art. 59(56) Généralités
 1 Les délibérations des conseils municipaux sont soumises à la sanction des électeurs de la commune lorsque le référendum est demandé par :
+
 a) 30% des électeurs dans les communes de 500 électeurs au plus;
 b) 20% des électeurs dans les communes de 501 à 5 000 électeurs, mais au moins par 150 électeurs;
 c) 10% des électeurs dans les communes de 5 001 à 30 000 électeurs, mais au moins par 1 000 électeurs;
 d) 3 000 électeurs dans les communes de plus de 30 000 électeurs, à l'exception de la Ville de Genève;
-
 e) 4 000 électeurs dans la Ville de Genève.
 2 Le référendum doit être demandé dans un délai de :
 a) 21 jours après l'affichage de la délibération dans les communes de 1 000 électeurs ou moins;
@@ -403,9 +406,9 @@ Art. 68E (95) Procédure et délais
 a) 9 mois au plus pour décider son invalidation éventuelle;
 b) 18 mois au plus pour statuer sur sa prise en considération;
 c) 24 mois au plus pour l'ensemble de la procédure d'examen si le conseil municipal a approuvé l'initiative ou décidé d'opposer un contreprojet à une initiative.
+
 2 Ces délais sont impératifs; en cas de recours au Tribunal fédéral, ils sont suspendus jusqu'à droit jugé.
 Art. 68F(95) Vote des électeurs
-
 1 L'initiative refusée par le conseil municipal est soumise à la votation populaire, pour autant qu'elle ne soit pas retirée. Il en va de même de l'initiative non encore traitée après
 l'écoulement du délai prescrit à l'article 68E, lettre b ou c.
 2 Le contreprojet du conseil municipal à l'initiative est soumis à la votation populaire, pour autant que l'initiative ne soit pas retirée. Les électeurs se prononcent indépendamment sur
@@ -431,7 +434,8 @@ a) de conseiller d'Etat et de chancelier d'Etat;
 b) de collaborateur de l'entourage immédiat des conseillers d'Etat et du chancelier d'Etat;
 c) de collaborateur du service du Grand Conseil;
 d) de cadre supérieur de la fonction publique;
-e) de magistrat du pouvoir judiciaire, à l'exception des juges suppléants et des juges prud'hommes.
+e) de magistrat du pouvoir judiciaire, à l'exception des juges suppléants et des juges prud'hommes;
+f) de magistrat de la Cour des comptes. (114)
 2 Les personnes concernées par l'alinéa 1 sont néanmoins éligibles mais doivent, après les élections, opter entre les deux mandats.
 Art. 75 Validation de l'élection
 Le Grand Conseil statue sur la validité de l'élection de ses membres.
@@ -478,12 +482,12 @@ Le Grand Conseil s'assemble sur le territoire de la République.
 Art. 85A(89) Séances ordinaires
 1 La première séance de la législature a lieu dans un délai de 30 jours à compter de la date de l'élection du Grand Conseil.
 2 Pour les années suivantes, le Grand Conseil se réunit au moins 2 fois par année, en janvier et en septembre.
+
 Art. 86(64) Séances extraordinaires
 1 Le Grand Conseil est convoqué en séance extraordinaire par son président :
 a) soit après consultation du bureau;
 b) soit sur la demande écrite de 30 députés;
 c) soit sur la demande du Conseil d'Etat. (89)
-
 2 Dans les séances extraordinaires, le Grand Conseil ne peut s'occuper que des objets pour lesquels il a été convoqué.
 Art. 87(102) Bureau
 Le Grand Conseil nomme parmi ses membres, pour une durée fixée par la loi, un président, deux vice-présidents et des secrétaires, de manière à ce que chaque groupe parlementaire
@@ -554,12 +558,12 @@ d'affaires, directes ou indirectes, avec l'Etat.
 3 Les conseillers d'Etat peuvent cependant appartenir, à titre de délégués des pouvoirs publics, aux conseils d'institutions de droit public, de sociétés ou de fondations auxquelles la
 Confédération, l'Etat ou les communes sont intéressés, au sens de l'article 762 du code des obligations.
 4 Ils peuvent être également conseiller national ou conseiller aux Etats. Toutefois, seuls deux d'entre eux au plus peuvent être conseiller national ou conseiller aux Etats.
+
 5 Si le nombre fixé à l'alinéa 4 est dépassé et à défaut de renonciation volontaire à l'un ou l'autre des mandats, la priorité appartient, lors d'une élection au Conseil d'Etat, aux plus
 anciens conseillers d'Etat, et lors d'une élection à l'Assemblée fédérale, aux conseillers nationaux ou aux Etats sortants, puis aux plus anciens conseillers d'Etat. A ancienneté égale, le
 plus âgé a la préséance.
 6 Les conseillers d'Etat doivent, dans les 6 mois qui suivent la proclamation de leur élection, renoncer à toute activité incompatible avec les prescriptions du présent article.
 7 Les fonctionnaires cantonaux ou municipaux élus conseillers d'Etat doivent être mis au bénéfice d'un congé pendant la durée de leur mandat.
-
 Art. 107 Décorations et pensions étrangères
 Aucun conseiller d'Etat ne peut porter de décoration, ni recevoir de pension, conférées par une puissance étrangère, lors même qu'il les aurait acceptées avant sa nomination.
 Art. 108 (56)
@@ -631,11 +635,11 @@ Art. 126 Force armée
 Art. 127 Service actif extraordinaire
 Lorsque le Conseil d'Etat appelle à un service actif extraordinaire de plus de quatre jours un corps de troupes supérieur à 300 hommes, il est tenu d'en rendre compte au Grand Conseil
 dans le terme de huit jours, à dater de celui où les troupes ont été appelées.
+
 Art. 128 Relations extérieures
 1 Le Conseil d'Etat est chargé des relations extérieures dans les limites de la constitution fédérale.
 2 Dans tous les cas où le Grand Conseil est appelé à statuer sur les relations extérieures et les affaires fédérales, le préavis du Conseil d'Etat est nécessaire.
 Art. 129 Responsabilité
-
 1 Le Conseil d'Etat est responsable de ses actes.
 2 La loi règle ce qui concerne cette responsabilité.
 
@@ -700,7 +704,23 @@ canton. Sont également éligibles les employeurs et les salariés étrangers ay
 moins dans le canton.
 6 La loi règle les modalités d'élection ainsi que les conditions à remplir pour être élu comme juge employeur ou salarié. Elle fixe également l'organisation de la juridiction des
 prud'hommes (juridiction du travail).
-[Art. 141, 142, 143] (107)
+
+Titre IXA(114) Cour des comptes
+Art. 141 (114) Cour des comptes
+1 Un contrôle indépendant et autonome de l'administration cantonale, des institutions cantonales de droit public et des organismes subventionnés est confié à une Cour des comptes.
+Les contrôles qu'elle opère relèvent du libre choix de la Cour et font l'objet de rapports rendus publics, pouvant comporter des recommandations, qui sont communiqués au Conseil
+d'Etat, au Grand Conseil ainsi qu'à l'entité contrôlée.
+2 La Cour des comptes est élue par le Conseil général en un seul collège, selon le système majoritaire.
+3 Sont éligibles à la Cour des comptes les électeurs laïques, jouissant de leurs droits civiques et âgés de 27 ans accomplis. Les autres conditions d'éligibilité sont fixées dans la loi.
+4 La Cour des comptes est renouvelée intégralement tous les 6 ans. Les magistrats sortant de charge sont immédiatement rééligibles. Ils entrent en fonctions sitôt après avoir prêté
+serment devant le Grand Conseil.
+
+5 La Cour des comptes établit chaque année son budget de fonctionnement, inscrit au budget de l'Etat dans une rubrique spécifique à cet effet, ainsi que ses comptes et un rapport de
+gestion qui sont soumis à l'approbation du Grand Conseil.
+6 Le Grand Conseil exerce la haute surveillance de la Cour des comptes.
+7 La loi fixe les compétences et le nombre des membres de la Cour des comptes, qui est composée d'au moins trois magistrats à plein temps et d'au moins un suppléant. Elle règle
+l'exécution du présent article.
+[Art. 142, 143] (107)
 
 Titre X Organisation des communes
 Chapitre I Communes et autorités communales
@@ -711,7 +731,6 @@ Art. 145 Electeurs
 Nul ne peut être électeur dans plus d'une commune ou plus d'un arrondissement.
 Art. 146 Administration
 1 Dans les communes de plus de 3 000 habitants autres que la Ville de Genève, l'administration municipale est confiée à un conseil administratif de trois membres élus par l'ensemble
-
 des électeurs de la commune.
 2 Dans les autres communes, l'administration municipale est confiée à un maire et à deux adjoints.
 3 Les attributions de l'administration municipale sont déterminées par la loi.
@@ -774,6 +793,7 @@ dispositions constitutionnelles et de la loi qui en détermine le statut, ont po
 traiter des déchets. Les Services industriels ont également pour tâches d'évacuer et de traiter les eaux polluées dans le cadre fixé par la loi: cette activité ne peut pas être sous-traitée à
 des tiers. Ils peuvent en outre développer des activités dans des domaines liés au but décrit ci-dessus, exercer leurs activités à l'extérieur du canton et fournir des prestations et des
 services en matière de télécommunications.(111)
+
 2 Leur siège est à Genève.
 3 Ils sont placés sous la surveillance du Conseil d'Etat.
 Art. 158A(68) Capital de dotation
@@ -791,7 +811,6 @@ traitement des eaux polluées qui restent propriétés de l'Etat. Ils répondent
 communes genevoises en proportion de leur participation au capital de dotation.
 Art. 158C(68) Utilisation du domaine public et redevances
 1 Les Services industriels peuvent utiliser le domaine public genevois pour l'installation de leurs réseaux de transport et de distribution contre redevances annuelles.
-
 2 La loi précise les conditions de cette utilisation ainsi que le mode de calcul des redevances.
 Art. 159 (103) Organisation
 L'organisation des Services industriels est réglée dans la loi.
@@ -866,6 +885,7 @@ Moyens
 a) à la coordination des activités des services chargés de la protection de l'eau, de l'air, du sol et du sous-sol contre les pollutions, de la gestion des déchets, de la lutte contre le
 bruit, le gaspillage d'énergie et des ressources;(109)
 b) à l'évaluation de la conformité des projets de construction et d'installations avec les exigences de la protection de l'environnement, de l'aménagement rationnel du territoire et
+
 de la conservation de l'énergie.
 Participation
 
@@ -888,7 +908,6 @@ individuel de chauffage et d'eau chaude pour les bâtiments neufs ou soumis à u
 6° par des exigences quant à la rationalité de l'utilisation de l'énergie primaire, notamment par la soumission du chauffage « tout électrique » par résistance à un régime
 d'autorisation exceptionnelle ou d'interdiction,
 7° par l'encouragement de recherches et d'expériences dans le domaine de l'économie d'énergie dans le bâtiment;
-
 b) dans le secteur des transports, en favorisant les déplacements en transports publics, à vélo et à pied, notamment sur le plan des investissements et des équipements;
 c) dans le secteur industriel :
 1° par la collaboration entre autorités publiques, services publics et industries en vue d'une utilisation optimale de l'énergie primaire, notamment par l'installation de production
@@ -955,6 +974,7 @@ personnels indispensables.
 Art. 169 (80) Organismes
 Les organismes chargés de l'assistance publique sont :
 a) l'hospice général, institution genevoise d'action sociale;
+
 b) les autres organismes publics ou privés auxquels la loi attribue de telles tâches.
 Art. 170 (80) Hospice général
 1 L'hospice général est géré par une commission administrative.
@@ -971,7 +991,6 @@ Art. 171 (80) Principe et autorité responsable
 2 L'activité de chacun de ces secteurs médicaux et les modalités de leur collaboration sont définies par la loi.
 3 Les établissements publics médicaux sont placés sous la direction générale et la surveillance du Conseil d'Etat et plus spécialement sous le contrôle des départements qu'il en
 charge.
-
 Art. 172 (80) Institutions
 Les établissements publics médicaux sont ceux définis par la loi.
 Art. 173 (80) Administration
@@ -1035,6 +1054,7 @@ f) modifiant l'organisation de l'assistance publique, du 29 octobre 1898;
 g) sur les incompatibilités, du 31 mars 1901;
 h) abrogeant et remplaçant la loi constitutionnelle du 6 juin 1891 sur le droit d'initiative, du 17 juin 1905;
 i) supprimant le budget des cultes, du 15 juin 1907;
+
 j) décrétant l'incompatibilité des fonctions de conseiller d'Etat et de celles des magistrats de l'ordre judiciaire (à l'exception des juges à la Cour de cassation, des juges
 suppléants, des juges assesseurs et des juges de conseils de prud'hommes) avec le mandat de député au Grand Conseil et abrogeant l'article 69 de la constitution du 24 mai
 1847, du 13 mars 1926;
@@ -1135,7 +1155,97 @@ Constitution de la République et canton de Genève
 07.10.1905
 01.01.1909
 
+Modifications et commentaires :
+Les modifications apportées à la Constitution de 1847 sont signalées par des chiffres arabes.
+L'adoption, la modification et l'abrogation de lois constitutionnelles (LC) sont signalées par des lettres.
+a. n. : LC sur la liberté individuelle et sur l'inviolabilité du domicile
+1. n. : LC pour la création d'un hospice général;
+a. : 10, 128-129, 131-132, 134, 145-148, 150-151
+2. n. : LC sur le culte catholique;
+a. : 130, 133
+3. n.t. : 105
+4. n.t. : 109
+5. n.t. : 21
+6. n.t. : 114-123, 126; a. : 124-125, 127
+7. n. : 30bis; a. : 28
+b. n. : LC sur le référendum facultatif en matière cantonale
+c. n. : LC instituant des conseils de prud'hommes
+8. n.t. : 32-33
+9. n.t. : 27, 30, 30bis
+d. n.t. : 4-5 LC pour la création d'un hospice général
+e. n.t. : 1 LC instituant des conseils de prud'hommes
+10. n. : LC sur le droit d'initiative en matière cantonale;
+a. : 49, 81
+11. n.t. : 39, 45, 66, 68
+12. n. : LC concernant l'élection des députés au Grand Conseil
+a. : 37-38
+13. n.t. : 117
+f. n. : LC pour l'élection, par le peuple, des députés au Conseil des Etats
+g. n. : LC introduisant le référendum facultatif dans le domaine municipal
+14. n.t. : 46
+h. n. : LC modifiant l'organisation de l'assistance publique
+i. n. : LC concernant l'initiative populaire sur les incompatibilités
+15. n.t. : 19
+16. n.t. : 117, 123
+17. n.t. : 99
+j. n.t. : 1, 4 LC sur le référendum facultatif en matière cantonale
+18. n.t. : 18-20
+19. n.t. : LC sur le droit d'initiative en matière cantonale
+20. n.t. : 27, 66
+21. n. : LC supprimant le budget des cultes;
+a. : titre X (114-134), 138;
+a. : 2-3 LC pour la création d'un hospice général;
+a. : LC sur le culte catholique
+22. n.t. : 152
+
 27.10.1909
+
+04.01.1910
+
+23. n.t. : 80
+24. n.t. : 96/1, 101
+k. n.t. : 4 LC instituant des conseils de prud'hommes
+25. n.t. : 104
+l. n.t. : LC concernant l'élection des députés au Grand Conseil
+m. n.t. : 4 LC instituant des conseils de prud'hommes
+n. n. : LC prorogeant les fonctions des magistrats de l'ordre judiciaire
+26. n.t. : 109-110, 112
+o. n.t. : LC pour l'élection, par le peuple, des députés au Conseil des Etats
+27. n.t. : 39, 45
+28. n.t. : 104
+29. n. : LC décrétant l'incompatibilité des fonctions de conseillers d'Etat et de celles de magistrats de l'ordre judiciaire avec le mandat de député au Grand Conseil;
+a. : 69
+30. n. : LC concernant l'époque de l'élection ordinaire des membres du Grand Conseil et du Conseil d'Etat;
+a. : 45, 68
+31. n.t. : 108, 110
+p. n.t. : 4, 14/2 LC sur la liberté individuelle et sur l'inviolabilité du domicile
+q. n. : LC sur le référendum obligatoire en matière financière
+32. n.t. : 108, 110
+33. n. : 27bis;
+a. : 75/2, 109/4, 152;
+a. : 4 LC sur le référendum facultatif en matière cantonale;
+a. : 5 LC sur le droit d'initiative en matière cantonale;
+a. : 4 LC sur le référendum facultatif dans le domaine municipal
+34. n.t. : titre IX (102-120);
+n.t. : 7 LC modifiant l'organisation de l'assistance publique;
+n.t. : 1 LC introduisant le référendum facultatif dans le domaine municipal
+r. n.t. : 4 LC instituant des conseils de prud'hommes
+s. n.t. : LC sur le référendum obligatoire en matière financière
+35. n.t. : 106
+t. n.t. : LC pour l'élection, par le peuple, des députés au Conseil des Etats
+36. n. : LC concernant l'élection des membres du Grand Conseil et du Conseil d'Etat;
+a. : 31-38
+37. n. : 97bis
+38. n. : 98/3
+u. n.t. : 19/3 LC sur la liberté individuelle et sur l'inviolabilité du domicile
+v. n.t. : 1, 4 LC sur le référendum facultatif cantonal;
+n.t. : 2 LC sur le droit d'initiative
+39. n. : 61bis-61quinto
+40. n. : 14bis, 23/4
+w. n.t. : 2 LC concernant l'élection des membres du Grand Conseil et du Conseil d'Etat
+41. n. : 99bis; n.t. : 85
+42. a. : 14bis, 23/4
+
 27.10.1909
 26.01.1910
 26.01.1910
@@ -1146,8 +1256,9 @@ Constitution de la République et canton de Genève
 24.02.1917
 13.09.1919
 13.09.1919
+25.02.1922
+13.03.1926
 
-04.01.1910
 04.01.1910
 26.07.1910
 26.07.1910
@@ -1158,10 +1269,6 @@ Constitution de la République et canton de Genève
 28.03.1917
 15.10.1919
 15.10.1919
-
-25.02.1922
-13.03.1926
-
 27.03.1922
 12.04.1926
 
@@ -1212,114 +1319,30 @@ Constitution de la République et canton de Genève
 16.12.1938
 27.06.1942
 29.12.1945
-22.03.1947
-09.04.1949
 
 30.06.1937
 30.06.1937
 24.05.1939
 30.11.1942
 22.02.1946
-20.07.1947
-03.06.1949
 
-Modifications et commentaires :
-Les modifications apportées à la Constitution de 1847 sont signalées par des chiffres arabes.
-L’adoption, la modification et l’abrogation de lois constitutionnelles (LC) sont signalées par des lettres.
-a. n. : LC sur la liberté individuelle et sur l’inviolabilité du domicile
-1. n. : LC pour la création d’un hospice général;
-a. : 10, 128-129, 131-132, 134, 145-148, 150-151
-2. n. : LC sur le culte catholique;
-a. : 130, 133
-3. n.t. : 105
-4. n.t. : 109
-5. n.t. : 21
-6. n.t. : 114-123, 126; a. : 124-125, 127
-7. n. : 30bis; a. : 28
-b. n. : LC sur le référendum facultatif en matière cantonale
-c. n. : LC instituant des conseils de prud’hommes
-8. n.t. : 32-33
-9. n.t. : 27, 30, 30bis
-d. n.t. : 4-5 LC pour la création d’un hospice général
-e. n.t. : 1 LC instituant des conseils de prud’hommes
-10. n. : LC sur le droit d’initiative en matière cantonale;
-a. : 49, 81
-11. n.t. : 39, 45, 66, 68
-12. n. : LC concernant l’élection des députés au Grand Conseil
-a. : 37-38
-13. n.t. : 117
-f. n. : LC pour l’élection, par le peuple, des députés au Conseil des Etats
-g. n. : LC introduisant le référendum facultatif dans le domaine municipal
-14. n.t. : 46
-h. n. : LC modifiant l’organisation de l’assistance publique
-i. n. : LC concernant l’initiative populaire sur les incompatibilités
-15. n.t. : 19
-16. n.t. : 117, 123
-17. n.t. : 99
-j. n.t. : 1, 4 LC sur le référendum facultatif en matière cantonale
-18. n.t. : 18-20
-19. n.t. : LC sur le droit d’initiative en matière cantonale
-20. n.t. : 27, 66
-21. n. : LC supprimant le budget des cultes;
-a. : titre X (114-134), 138;
-a. : 2-3 LC pour la création d’un hospice général;
-a. : LC sur le culte catholique
-22. n.t. : 152
-23. n.t. : 80
-24. n.t. : 96/1, 101
-k. n.t. : 4 LC instituant des conseils de prud’hommes
-25. n.t. : 104
-l. n.t. : LC concernant l’élection des députés au Grand Conseil
-m. n.t. : 4 LC instituant des conseils de prud’hommes
-n. n. : LC prorogeant les fonctions des magistrats de l’ordre judiciaire
-26. n.t. : 109-110, 112
-o. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats
-27. n.t. : 39, 45
-28. n.t. : 104
-29. n. : LC décrétant l’incompatibilité des fonctions de conseillers d’Etat et de celles de magistrats de l’ordre judiciaire avec le mandat de député au Grand Conseil;
-a. : 69
-30. n. : LC concernant l’époque de l’élection ordinaire des membres du Grand Conseil et du Conseil d’Etat;
-a. : 45, 68
-31. n.t. : 108, 110
-p. n.t. : 4, 14/2 LC sur la liberté individuelle et sur l’inviolabilité du domicile
-q. n. : LC sur le référendum obligatoire en matière financière
-32. n.t. : 108, 110
-33. n. : 27bis;
-a. : 75/2, 109/4, 152;
-a. : 4 LC sur le référendum facultatif en matière cantonale;
-a. : 5 LC sur le droit d’initiative en matière cantonale;
-a. : 4 LC sur le référendum facultatif dans le domaine municipal
-34. n.t. : titre IX (102-120);
-n.t. : 7 LC modifiant l’organisation de l’assistance publique;
-n.t. : 1 LC introduisant le référendum facultatif dans le domaine municipal
-r. n.t. : 4 LC instituant des conseils de prud’hommes
-s. n.t. : LC sur le référendum obligatoire en matière financière
-35. n.t. : 106
-t. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats
-36. n. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat;
-a. : 31-38
-37. n. : 97bis
-38. n. : 98/3
-u. n.t. : 19/3 LC sur la liberté individuelle et sur l’inviolabilité du domicile
-v. n.t. : 1, 4 LC sur le référendum facultatif cantonal;
-n.t. : 2 LC sur le droit d’initiative
-39. n. : 61bis-61quinto
-40. n. : 14bis, 23/4
-w. n.t. : 2 LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat
-41. n. : 99bis; n.t. : 85
-42. a. : 14bis, 23/4
 43. n.t. : 120/2
 44. n.t. : 46
+
+22.03.1947
+09.04.1949
+
+20.07.1947
+03.06.1949
 
 45. n.t. : 27
 x. n.t. : 4 LC sur le référendum facultatif cantonal;
 n.t. : 4 LC introduisant le référendum facultatif dans le domaine municipal
 46. n.t. : 29
-47. n. : (d. : 96/2
-96/3) 96/2
-y. n. : 1/2 LC instituant des conseils de prud’hommes
+47. n. : (d. : 96/296/3) 96/2
+y. n. : 1/2 LC instituant des conseils de prud'hommes
 48. n.t. : 58
-49. a. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat;
+49. a. : LC concernant l'élection des membres du Grand Conseil et du Conseil d'Etat;
 n. : 31, 68;
 n.t. : 39, 66
 50. n.t. : 106, 115; a. : 114
@@ -1343,13 +1366,9 @@ a. : 103, 108
 62. n. : 85A; n.t. : 85
 63. n.t. : 50/5
 64. n.t. : 85A, 86
-65. n. : (d. : 131/2
+65. n. : (d. : 131/2131/4) 131/2-3
 66. n.t. : 159/1 phr. 1, 159/3
-
-131/4) 131/2-3
-
-67. n. : (d. : 40/e-f
-40/f-g) 40/e; n.t. : 40/d
+67. n. : (d. : 40/e-f40/f-g) 40/e; n.t. : 40/d
 68. n. : titre XA (158, 158A-158C, 159-160)
 69. n. : 178A
 70. n. : 155/4-9; n.t. : 155/3
@@ -1377,8 +1396,7 @@ n.t. : chap. III du titre VI
 88. n.t. : 40/b, 40/d-e
 89. n.t. : 56/1, 85A, 86/1, 96 (note), 96/2, 97/1
 90. n. : titre XD, 160C
-91. n. : (d. : 2A
-2B) 2A
+91. n. : (d. : 2A2B) 2A
 92. n. : 10A
 93. n.t. : 133, 136
 94. n.t. : 40
@@ -1409,8 +1427,8 @@ n.t. : titre XB
 z. ad 160B/3a-b : lettres déclarées invalides par décision du Grand Conseil du 17.03.2000, le recours interjeté contre cette décision a été rejeté par arrêt du Tribunal
 fédéral du 26.01.01
 113. n. : 42
-
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
+114. n. : 50/6, titre IXA, 141;
+n.t. : 47/1, 49/1, 74/1
 
 09.04.1949
 10.09.1949
@@ -1420,14 +1438,12 @@ LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrog
 
 15.10.1949
 03.05.1952
-
-23.12.1949
-20.07.1952
-
 17.03.1956
 07.07.1956
 25.01.1957
 
+23.12.1949
+20.07.1952
 25.05.1956
 06.03.1957
 01.11.1957
@@ -1461,23 +1477,8 @@ LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrog
 20.06.1969
 09.10.1969
 27.02.1970
-
-30.12.1962
-29.03.1963
-09.06.1963
-31.12.1966
-31.12.1968
-21.05.1970
-21.05.1970
-21.05.1970
-21.05.1970
-
 19.12.1970
 23.02.1973
-
-20.02.1971
-06.10.1973
-
 22.06.1973
 19.05.1974
 25.04.1974
@@ -1488,6 +1489,17 @@ LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrog
 21.05.1976
 17.06.1977
 
+30.12.1962
+29.03.1963
+09.06.1963
+31.12.1966
+31.12.1968
+21.05.1970
+21.05.1970
+21.05.1970
+21.05.1970
+20.02.1971
+06.10.1973
 27.09.1973
 01.06.1974
 17.06.1975
@@ -1519,6 +1531,10 @@ LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrog
 13.09.1985
 07.12.1986
 18.09.1987
+11.05.1989
+03.05.1991
+13.03.1992
+25.09.1992
 
 27.03.1982
 27.03.1982
@@ -1529,12 +1545,6 @@ LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrog
 08.03.1986
 25.12.1986
 24.12.1987
-
-11.05.1989
-03.05.1991
-13.03.1992
-25.09.1992
-
 07.03.1992
 25.01.1992
 17.10.1992
@@ -1583,8 +1593,10 @@ LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrog
 —
 
 24.04.2005
+27.11.2005
 
 02.06.2005
+26.01.2006
 
 19.12.1977
 15.03.1975
