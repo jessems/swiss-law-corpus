@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2005-05-15"
-source: "https://www.lexfind.ch/tolv/174625/fr"
+version: "2006-01-26"
+source: "https://www.lexfind.ch/tolv/174626/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31348"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ de la population et des personnes de passage.
 Art. 2 Champ d'application
 1 Est soumis à la loi le transport professionnel de personnes au moyen de voitures automobiles sur le territoire du canton de Genève.
 2 Le service de transport est exercé par des voitures désignées comme taxis et à défaut comme limousines dont l'activité est soumise à l'autorisation préalable du département de
-justice, police et sécurité (ci-après le département).
+l'économie et de la santé(2) (ci-après le département).
 3 Le transport est réputé professionnel et soumis à la loi, notamment lorsque :
 a) le transporteur ou son auxiliaire reçoit ou sollicite une rémunération pour l'activité de conduite du véhicule;
 b) le détenteur du véhicule servant au transport loue le véhicule à d'autres fins que d'être conduit par le locataire ou son employé, pour l'usage personnel de ces derniers ou de
@@ -99,8 +99,8 @@ a) a l'exercice des droits civils;
 b) est Suisse ou est au bénéfice d'une autorisation lui permettant de travailler en Suisse comme indépendant ou comme employé;
 c) offre des garanties de moralité et de comportement suffisantes;
 d) a réussi les examens prévus à l'article 27;
-e) est détenteur du permis de conduire et de transporter professionnellement des personnes et, pour la conduite des minibus, des autorisations et certificat fédéral de capacité
 
+e) est détenteur du permis de conduire et de transporter professionnellement des personnes et, pour la conduite des minibus, des autorisations et certificat fédéral de capacité
 prévus par le droit fédéral.
 3 La carte mentionne si le chauffeur qui ne possède pas la nationalité suisse a qualité pour travailler en tant qu'indépendant également, selon l'autorisation de séjour ou de travail qui lui
 a été délivrée, et si le chauffeur est autorisé à conduire des minibus.
@@ -289,8 +289,8 @@ véhicules de l'entreprise, d'un permis de service public.
 intransmissible sous réserve des dérogations de la loi.
 5 Le Conseil d'Etat détermine dans quelle mesure les titulaires des autorisations d'exploiter un taxi de service privé au sens de l'article 10 ou une limousine ou une entreprise de
 limousines au sens des articles 14 et 15 peuvent disposer de l'accès à des zones ou des rues dans lesquelles la circulation est restreinte ou d'emplacements pour déposer leurs clients
-et prendre en charge des clients préalablement commandés, en des lieux d'accès fréquents.
 
+et prendre en charge des clients préalablement commandés, en des lieux d'accès fréquents.
 Art. 20 Limitation des permis de service public
 1 Le nombre de permis de service public est limité en vue d'assurer une utilisation optimale du domaine public, notamment des stations de taxis et des voies réservées aux transports
 en commun et un bon fonctionnement des services de taxis.
@@ -327,8 +327,7 @@ permis de service public. Dès l'annulation du permis et le paiement du montant 
 d'autres permis de service public.
 7 Le titulaire inscrit sur la liste d'attente au sens de l'alinéa 5 peut renoncer à l'annulation du permis de service public lorsque le versement du montant compensatoire lui est proposé,
 au profit des viennent ensuite. Il conserve son rang sur la liste pour une durée et selon des modalités fixées par le Conseil d'Etat.
-8 Le montant compensatoire d'annulation d'un permis de service public n'est pas dû en cas de révocation en vertu de l'article 31 ou de retrait de l'autorisation d'exploiter en vertu des
-articles 46 ou 47.
+8 (1)
 Art. 23 Usage des permis de service public
 1 Le titulaire d'une autorisation d'exploiter délivrée en vertu de l'article 11 est tenu de faire un usage personnel et intransmissible du permis de service public.
 2 Sous réserve des cas admis par la loi, la mise à disposition d'un véhicule bénéficiant du permis de service public ou de l'immatriculation liée au permis de service public à un tiers
@@ -339,9 +338,9 @@ détenteur, à disposition d'un titulaire de la carte professionnelle de chauffe
 à disposition d'un titulaire de la carte professionnelle de chauffeur de taxi dans le cadre d'un bail à ferme dans le respect des conditions de l'article 41.
 5 La mise à disposition d'un véhicule bénéficiant du permis de service public ou de l'immatriculation liée au permis de service public à un tiers pour l'exercice d'une activité
 professionnelle en violation des articles 40 ou 41 est strictement interdite.
-6 En cas de violation des dispositions des alinéas 1 à 5, le permis de service public est annulé sans droit au versement du montant compensatoire et l'autorisation d'exploiter est
-révoquée. Si la violation est le fait d'une entreprise titulaire de plusieurs permis de service public, tous les permis de service public sont annulés et l'autorisation d'exploiter révoquée. Si
-le titulaire prouve que l'exploitation des autres véhicules l'a été en respect des articles 40 ou 41, seul le permis de service public dont il a été fait un usage abusif est annulé.
+6 En cas de violation des dispositions des alinéas 1 à 5, le permis de service public est annulé (1) et l'autorisation d'exploiter est révoquée. Si la violation est le fait d'une entreprise
+titulaire de plusieurs permis de service public, tous les permis de service public sont annulés et l'autorisation d'exploiter révoquée. Si le titulaire prouve que l'exploitation des autres
+véhicules l'a été en respect des articles 40 ou 41, seul le permis de service public dont il a été fait un usage abusif est annulé.
 Art. 24 Dévolution et annulation des permis de service public suite au décès du titulaire ou en cas d'incapacité permanente de travail
 1 Le conjoint survivant ou un héritier de la première parentèle d'une personne physique titulaire d'un ou plusieurs permis de service public devient titulaire de ces permis, s'il le requiert,
 pour autant qu'il dispose d'une carte professionnelle au sens des articles 6 ou 8 ou qu'il soit titulaire d'une autorisation d'exploiter un taxi ou une entreprise de taxis au sens des articles
@@ -561,8 +560,7 @@ de l'infraction ou de sa réitération, prononcer les sanctions suivantes à l'e
 a) la suspension de la carte professionnelle pour une durée de dix jours à six mois;
 b) le retrait de la carte professionnelle.
 2 La suspension ou le retrait de la carte professionnelle d'un chauffeur exploitant un taxi ou une limousine a pour effet de suspendre ou d'annuler l'autorisation d'exploiter délivrée en
-vertu des articles 10, 11 ou 14. Le retrait de l'autorisation d'exploiter délivrée en vertu de l'article 11 entraîne celle du permis de service public, sans droit à l'indemnité de l'article 22,
-alinéa 3.
+vertu des articles 10, 11 ou 14. Le retrait de l'autorisation d'exploiter délivrée en vertu de l'article 11 entraîne celle du permis de service public. (1)
 3 Lorsqu'il a prononcé le retrait d'une carte professionnelle et d'une autorisation d'exploiter, le département ne peut entrer en matière sur une nouvelle demande pendant un délai de
 deux ans à compter du jour où la décision est entrée en force.
 Art. 47 Suspension et retrait de la carte professionnelle de dirigeant d'une entreprise
@@ -577,7 +575,7 @@ le titulaire de l'autorisation d'exploiter l'entreprise à rétablir immédiatem
 applicable s'agissant de la détention du capital social. A défaut, l'autorisation d'exploiter est suspendue pour la même durée.
 4 En cas de retrait de la carte professionnelle d'un dirigeant d'une entreprise exploitée par une personne morale et si l'infraction est le seul fait dudit dirigeant, le département impartit un
 délai au titulaire de l'autorisation d'exploiter pour rétablir les conditions d'exploitation par le remplacement de la personne dirigeante en respect des conditions de l'article 16.
-5 Le retrait de l'autorisation d'exploiter délivrée en vertu de l'article 12 entraîne celle des permis de service public, sans droit au montant compensatoire de l'article 22, alinéa 3.
+5 Le retrait de l'autorisation d'exploiter délivrée en vertu de l'article 12 entraîne celle des permis de service public. (1)
 6 Lorsqu'il a prononcé le retrait d'une carte professionnelle et d'une autorisation d'exploiter, le département ne peut entrer en matière sur une nouvelle demande pendant un délai de
 deux ans à compter du jour où la décision est entrée en force.
 Art. 48 Commission de discipline
@@ -690,9 +688,19 @@ automobiles) (LTaxis)
 
 21.01.2005
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+15.05.2005
 
 Entrée en vigueur
-15.05.2005
+
+26.01.2006
+
+26.01.2006
+
+30.05.2006
+
+30.05.2006
+
+Modifications :
+1. n.t. : 23/6, 46/2 phr. 2, 47/5;
+a. : 22/8 (ATF du 26.01.2006)
+2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2)
