@@ -4,8 +4,8 @@ sr: "0.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112"
 title: "Convention de Vienne du 23 mai 1969 sur le droit des traités (avec annexe)"
 lang: "fr"
-version: "2003-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20030918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20030918-fr-pdf-a.pdf"
+version: "2006-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20060126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20060126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 15 décembre 19891
 Instrument d’adhésion déposé par la Suisse le 7 mai 1990
 Entrée en vigueur pour la Suisse le 6 juin 1990
 
-(Etat le 25 novembre 2003)
+(Etat le 11 avril 2006)
 
 Les Etats Parties à la présente Convention,
 Considérant le rôle fondamental des traités dans l’histoire des relations internationales,
@@ -65,11 +65,10 @@ Portée de la présente Convention
 
 La présente Convention s’applique aux traités entre Etats.
 Art. 2
-1.
 
 Expressions employées
 
-Aux fins de la présente Convention:
+1. Aux fins de la présente Convention:
 a)
 
 l’expression «traité» s’entend d’un accord international conclu par écrit entre
@@ -264,11 +263,7 @@ Art. 12
 
 Expression, par la signature, du consentement à être lié par un traité
 
-1. Le consentement d’un Etat à être lié par un traité s’exprime par la signature du
-représentant de cet Etat:
-
-2.
-
+1. Le consentement d’un Etat à être lié par un traité s’exprime par la signature du représentant de cet Etat:
 a)
 
 lorsque le traité prévoit que la signature aura cet effet;
@@ -283,7 +278,7 @@ c)
 lorsque l’intention de l’Etat de donner cet effet à la signature ressort des
 pleins pouvoirs de son représentant ou a été exprimée au cours de la négociation.
 
-Aux fins du par. 1:
+2. Aux fins du par. 1:
 a)
 
 le paraphe d’un texte vaut signature du traité lorsqu’il est établi que les Etats
@@ -315,9 +310,7 @@ Art. 14
 Expression, par la ratification, l’acceptation ou l’approbation,
 du consentement à être lié par un traité
 
-1.
-
-Le consentement d’un Etat à être lié par un traité s’exprime par la ratification:
+1. Le consentement d’un Etat à être lié par un traité s’exprime par la ratification:
 a)
 
 lorsque le traité prévoit que ce consentement s’exprime par la ratification;
@@ -391,9 +384,9 @@ Art. 17
 Consentement à être lié par une partie d’un traité et choix entre des
 dispositions différentes
 
-1. Sans préjudice des art. 19 à 23, le consentement d’un Etat à être lié par une
-partie d’un traité ne produit effet que si le traité le permet ou si les autres Etats
-contractants y consentent.
+1. Sans préjudice des art. 19 à 23, le consentement d’un Etat à être lié par une partie
+d’un traité ne produit effet que si le traité le permet ou si les autres Etats contractants
+y consentent.
 2. Le consentement d’un Etat à être lié par un traité qui permet de choisir entre des
 dispositions différentes ne produit effet que si les dispositions sur lesquelles il porte
 sont clairement indiquées.
@@ -497,8 +490,8 @@ b)
 modifie ces dispositions dans la même mesure pour cette autre partie dans
 ses relations avec l’Etat auteur de la réserve.
 
-2. La réserve ne modifie pas les dispositions du traité pour les autres parties au
-traité dans leurs rapports inter se.
+2. La réserve ne modifie pas les dispositions du traité pour les autres parties au traité
+dans leurs rapports inter se.
 3. Lorsqu’un Etat qui a formulé une objection à une réserve ne s’est pas opposé à
 l’entrée en vigueur du traité entre lui-même et l’Etat auteur de la réserve, les dispositions sur lesquelles porte la réserve ne s’appliquent pas entre les deux Etats, dans la
 mesure prévue par la réserve.
@@ -506,14 +499,12 @@ Art. 22
 
 Retrait des réserves et des objections aux réserves
 
-1. A moins que le traité n’en dispose autrement, une réserve peut à tout moment
-être retirée sans que le consentement de l’Etat qui a accepté la réserve soit nécessaire
+1. A moins que le traité n’en dispose autrement, une réserve peut à tout moment être
+retirée sans que le consentement de l’Etat qui a accepté la réserve soit nécessaire
 pour son retrait.
 2. A moins que le traité n’en dispose autrement, une objection à une réserve peut à
 tout moment être retirée.
-3.
-
-A moins que le traité n’en dispose ou qu’il n’en soit convenu autrement:
+3. A moins que le traité n’en dispose ou qu’il n’en soit convenu autrement:
 a)
 
 le retrait d’une réserve ne prend effet à l’égard d’un autre Etat contractant
@@ -530,10 +521,11 @@ Procédure relative aux réserves
 
 1. La réserve, l’acceptation expresse d’une réserve et l’objection à une réserve doivent être formulées par écrit et communiquées aux Etats contractants et aux autres
 Etats ayant qualité pour devenir parties au traité.
-2. Lorsqu’elle est formulée lors de la signature du traité sous réserve de ratification, d’acceptation ou d’approbation, une réserve doit être confirmée formellement
-par l’Etat qui en est l’auteur, au moment où il exprime son consentement à être lié
-par le traité. En pareil cas, la réserve sera réputée avoir été faite à la date à laquelle
-elle a été confirmée.
+2. Lorsqu’elle est formulée lors de la signature du traité sous réserve de ratification,
+d’acceptation ou d’approbation, une réserve doit être confirmée formellement par
+l’Etat qui en est l’auteur, au moment où il exprime son consentement à être lié par le
+traité. En pareil cas, la réserve sera réputée avoir été faite à la date à laquelle elle a
+été confirmée.
 3. Une acceptation expresse d’une réserve ou une objection faite à une réserve, si
 elles sont antérieures à la confirmation de cette dernière, n’ont pas besoin d’être elles-mêmes confirmées.
 4. Le retrait d’une réserve ou d’une objection à une réserve doit être formulé par
@@ -620,9 +612,8 @@ Application de traités successifs portant sur la même matière
 1. Sous réserve des dispositions de l’art. 103 de la Charte des Nations Unies, les
 droits et obligations des Etats parties à des traités successifs portant sur la même
 matière sont déterminés conformément aux paragraphes suivants.
-2. Lorsqu’un traité précise qu’il est subordonné à un traité antérieur ou postérieur
-ou qu’il ne doit pas être considéré comme incompatible avec cet autre traité, les
-dispositions de celui-ci l’emportent.
+2. Lorsqu’un traité précise qu’il est subordonné à un traité antérieur ou postérieur ou
+qu’il ne doit pas être considéré comme incompatible avec cet autre traité, les dispositions de celui-ci l’emportent.
 3. Lorsque toutes les parties au traité antérieur sont également parties au traité postérieur, sans que le traité antérieur ait pris fin ou que son application ait été suspendue en vertu de l’art. 59, le traité antérieur ne s’applique que dans la mesure où ses
 dispositions sont compatibles avec celles du traité postérieur.
 4. Lorsque les parties au traité antérieur ne sont pas toutes parties au traité postérieur:
@@ -637,10 +628,10 @@ dans les relations entre un Etat partie aux deux traités et un Etat partie à l
 de ces traités seulement, le traité auquel les deux Etats sont parties régit leurs
 droits et obligations réciproques.
 
-5. Le paragraphe 4 s’applique sans préjudice de l’art. 41, de toute question
-d’extinction ou de suspension de l’application d’un traité aux termes de l’art. 60 ou
-de toute question de responsabilité qui peut naître pour un Etat de la conclusion ou
-de l’application d’un traité dont les dispositions sont incompatibles avec les obligations qui lui incombent à l’égard d’un autre Etat en vertu d’un autre traité.
+5. Le paragraphe 4 s’applique sans préjudice de l’art. 41, de toute question d’extinction ou de suspension de l’application d’un traité aux termes de l’art. 60 ou de toute
+question de responsabilité qui peut naître pour un Etat de la conclusion ou de
+l’application d’un traité dont les dispositions sont incompatibles avec les obligations
+qui lui incombent à l’égard d’un autre Etat en vertu d’un autre traité.
 
 10
 
@@ -653,12 +644,9 @@ Art. 31
 
 Règle générale d’interprétation
 
-1. Un traité doit être interprété de bonne foi suivant le sens ordinaire à attribuer
-aux termes du traité dans leur contexte et à la lumière de son objet et de son but.
+1. Un traité doit être interprété de bonne foi suivant le sens ordinaire à attribuer aux
+termes du traité dans leur contexte et à la lumière de son objet et de son but.
 2. Aux fins de l’interprétation d’un traité, le contexte comprend, outre le texte, préambule et annexes inclus:
-
-3.
-
 a)
 
 tout accord ayant rapport au traité et qui est intervenu entre toutes les parties
@@ -669,7 +657,7 @@ b)
 tout instrument établi par une ou plusieurs parties à l’occasion de la conclusion du traité et accepté par les autres parties en tant qu’instrument ayant
 rapport au traité.
 
-Il sera tenu compte, en même temps que du contexte:
+3. Il sera tenu compte, en même temps que du contexte:
 a)
 
 de tout accord ultérieur intervenu entre les parties au sujet de l’interprétation
@@ -708,9 +696,9 @@ Interprétation de traités authentifiés en deux ou plusieurs langues
 1. Lorsqu’un traité a été authentifié en deux ou plusieurs langues, son texte fait foi
 dans chacune de ces langues, à moins que le traité ne dispose ou que les parties ne
 conviennent qu’en cas de divergence un texte déterminé l’emportera.
-2. Une version du traité dans une langue autre que l’une de celles dans lesquelles
-le texte a été authentifié ne sera considérée comme texte authentique que si le traité
-le prévoit ou si les parties en sont convenues.
+2. Une version du traité dans une langue autre que l’une de celles dans lesquelles le
+texte a été authentifié ne sera considérée comme texte authentique que si le traité le
+prévoit ou si les parties en sont convenues.
 3. Les termes d’un traité sont présumés avoir le même sens dans les divers textes
 authentiques.
 
@@ -753,9 +741,9 @@ Art. 37
 
 Révocation ou modification d’obligations ou de droits d’Etats tiers
 
-1. Au cas où une obligation est née pour un Etat tiers conformément à l’art. 35,
-cette obligation ne peut être révoquée ou modifiée que par le consentement des
-parties au traité et de l’Etat tiers, à moins qu’il ne soit établi qu’ils en étaient convenus autrement.
+1. Au cas où une obligation est née pour un Etat tiers conformément à l’art. 35, cette
+obligation ne peut être révoquée ou modifiée que par le consentement des parties au
+traité et de l’Etat tiers, à moins qu’il ne soit établi qu’ils en étaient convenus autrement.
 2. Au cas où un droit est né pour un Etat tiers conformément à l’art. 36, ce droit ne
 peut pas être révoqué ou modifié par les parties s’il est établi qu’il était destiné à ne
 pas être révocable ou modifiable sans le consentement de l’Etat tiers.
@@ -788,9 +776,9 @@ Art. 40
 Amendement des traités multilatéraux
 
 1. A moins que le traité n’en dispose autrement, l’amendement des traités multilatéraux est régi par les paragraphes suivants.
-2. Toute proposition tendant à amender un traité multilatéral dans les relations
-entre toutes les parties doit être notifiée à tous les Etats contractants, et chacun d’eux
-est en droit de prendre part:
+2. Toute proposition tendant à amender un traité multilatéral dans les relations entre
+toutes les parties doit être notifiée à tous les Etats contractants, et chacun d’eux est
+en droit de prendre part:
 a)
 
 à la décision sur la suite à donner à cette proposition;
@@ -801,11 +789,12 @@ b)
 le traité.
 
 3. Tout Etat ayant qualité pour devenir partie au traité a également qualité pour devenir partie au traité tel qu’il est amendé.
-4. L’accord portant amendement ne lie pas les Etats qui sont déjà parties au traité
-et qui ne deviennent pas parties à cet accord; l’al. b) du par. 4 de l’art. 30 s’applique
-à l’égard de ces Etats.
-5. Tout Etat qui devient partie au traité après l’entrée en vigueur de l’accord portant amendement est, faute d’avoir exprimé une intention différente, considéré
-comme étant:
+4. L’accord portant amendement ne lie pas les Etats qui sont déjà parties au traité et
+qui ne deviennent pas parties à cet accord; l’al. b) du par. 4 de l’art. 30 s’applique à
+l’égard de ces Etats.
+5. Tout Etat qui devient partie au traité après l’entrée en vigueur de l’accord portant
+amendement est, faute d’avoir exprimé une intention différente, considéré comme
+étant:
 a)
 
 partie au traité tel qu’il est amendé; et
@@ -870,10 +859,12 @@ Divisibilité des dispositions d’un traité
 
 1. Le droit pour une partie, prévu dans un traité ou résultant de l’art. 56, de dénoncer le traité, de s’en retirer ou d’en suspendre l’application ne peut être exercé qu’à
 l’égard de l’ensemble du traité, à moins que ce dernier n’en dispose ou que les parties n’en conviennent autrement.
-2. Une cause de nullité ou d’extinction d’un traité, de retrait d’une des parties ou
-de suspension de l’application du traité reconnue aux termes de la présente Convention ne peut être invoquée qu’à l’égard de l’ensemble du traité, sauf dans les conditions prévues aux paragraphes suivants ou à l’art. 60.
-3. Si la cause en question ne vise que certaines clauses déterminées, elle ne peut
-être invoquée qu’à l’égard de ces seules clauses lorsque:
+2. Une cause de nullité ou d’extinction d’un traité, de retrait d’une des parties ou de
+suspension de l’application du traité reconnue aux termes de la présente Convention
+ne peut être invoquée qu’à l’égard de l’ensemble du traité, sauf dans les conditions
+prévues aux paragraphes suivants ou à l’art. 60.
+3. Si la cause en question ne vise que certaines clauses déterminées, elle ne peut être
+invoquée qu’à l’égard de ces seules clauses lorsque:
 
 14
 
@@ -896,9 +887,9 @@ Convention de Vienne
 
 0.111
 
-4. Dans les cas relevant des art. 49 et 50, l’Etat qui a le droit d’invoquer le dol ou
-la corruption peut le faire soit à l’égard de l’ensemble du traité soit, dans le cas visé
-au par. 3, à l’égard seulement de certaines clauses déterminées.
+4. Dans les cas relevant des art. 49 et 50, l’Etat qui a le droit d’invoquer le dol ou la
+corruption peut le faire soit à l’égard de l’ensemble du traité soit, dans le cas visé au
+par. 3, à l’égard seulement de certaines clauses déterminées.
 5. Dans les cas prévus aux art. 51, 52 et 53, la division des dispositions d’un traité
 n’est pas admise.
 Art. 45
@@ -944,9 +935,9 @@ Art. 48
 
 Erreur
 
-1. Un Etat peut invoquer une erreur dans un traité comme viciant son consentement à être lié par le traité si l’erreur porte sur un fait ou une situation que cet Etat
-supposait exister au moment où le traité a été conclu et qui constituait une base
-essentielle du consentement de cet Etat à être lié par le traité.
+1. Un Etat peut invoquer une erreur dans un traité comme viciant son consentement
+à être lié par le traité si l’erreur porte sur un fait ou une situation que cet Etat supposait exister au moment où le traité a été conclu et qui constituait une base essentielle
+du consentement de cet Etat à être lié par le traité.
 
 15
 
@@ -1043,7 +1034,8 @@ b)
 que le droit de dénonciation ou de retrait ne puisse être déduit de la nature du
 traité.
 
-2. Une partie doit notifier au moins douze mois à l’avance son intention de dénoncer un traité ou de s’en retirer conformément aux dispositions du par. 1.
+2. Une partie doit notifier au moins douze mois à l’avance son intention de dénoncer
+un traité ou de s’en retirer conformément aux dispositions du par. 1.
 Art. 57
 
 Suspension de l’application d’un traité en vertu de ses dispositions
@@ -1117,11 +1109,10 @@ comme conséquence de sa violation
 
 1. Une violation substantielle d’un traité bilatéral par l’une des parties autorise
 l’autre partie à invoquer la violation comme motif pour mettre fin au traité ou suspendre son application en totalité ou en partie.
-2.
+2. Une violation substantielle d’un traité multilatéral par l’une des parties autorise:
 
 18
 
-Une violation substantielle d’un traité multilatéral par l’une des parties autorise:
 a)
 
 les autres parties, agissant par accord unanime, à suspendre l’application du
@@ -1167,8 +1158,8 @@ Art. 61
 
 Survenance d’une situation rendant l’exécution impossible
 
-1. Une partie peut invoquer l’impossibilité d’exécuter un traité comme motif pour
-y mettre fin ou pour s’en retirer si cette impossibilité résulte de la disparition ou destruction définitives d’un objet indispensable à l’exécution de ce traité. Si l’impossibilité est temporaire, elle peut être invoquée seulement comme motif pour suspendre l’application du traité.
+1. Une partie peut invoquer l’impossibilité d’exécuter un traité comme motif pour y
+mettre fin ou pour s’en retirer si cette impossibilité résulte de la disparition ou destruction définitives d’un objet indispensable à l’exécution de ce traité. Si l’impossibilité est temporaire, elle peut être invoquée seulement comme motif pour suspendre l’application du traité.
 2. L’impossibilité d’exécution ne peut être invoquée par une partie comme motif
 pour mettre fin au traité, pour s’en retirer ou pour en suspendre l’application si cette
 impossibilité résulte d’une violation, par la partie qui l’invoque, soit d’une obligation du traité, soit de toute autre obligation internationale à l’égard de toute autre
@@ -1227,13 +1218,11 @@ existant qui est en conflit avec cette norme devient nul et prend fin.
 
 Section 4: Procédure
 Art. 65
-1.
 
 Procédure à suivre concernant la nullité d’un traité, son extinction,
 le retrait d’une partie ou la suspension de l’application du traité
 
-La partie qui, sur la base des dispositions de la présente Convention, invoque
-
+1. La partie qui, sur la base des dispositions de la présente Convention, invoque
 soit un vice de son consentement à être liée par un traité, soit un motif de contester la
 validité d’un traité, d’y mettre fin, de s’en retirer ou d’en suspendre l’application,
 doit notifier sa prétention aux autres parties. La notification doit indiquer la mesure
@@ -1247,9 +1236,8 @@ rechercher une solution par les moyens indiqués à l’art. 33 de la Charte des
 Unies.
 4. Rien dans les paragraphes qui précèdent ne porte atteinte aux droits ou obligations des parties découlant de toute disposition en vigueur entre elles concernant le
 règlement des différends.
-5. Sans préjudice de l’art. 45, le fait qu’un Etat n’ait pas adressé la notification
-prescrite au paragraphe 1 ne l’empêche pas de faire cette notification en réponse à
-une autre partie qui demande l’exécution du traité ou qui allègue sa violation.
+5. Sans préjudice de l’art. 45, le fait qu’un Etat n’ait pas adressé la notification prescrite au paragraphe 1 ne l’empêche pas de faire cette notification en réponse à une
+autre partie qui demande l’exécution du traité ou qui allègue sa violation.
 
 20
 
@@ -1281,10 +1269,7 @@ Instruments ayant pour objet de déclarer la nullité d’un traité,
 d’y mettre fin, de réaliser le retrait ou de suspendre l’application
 du traité
 
-1.
-
-La notification prévue au par. 1 de l’art. 65 doit être faite par écrit.
-
+1. La notification prévue au par. 1 de l’art. 65 doit être faite par écrit.
 2. Tout acte déclarant la nullité d’un traité, y mettant fin ou réalisant le retrait ou la
 suspension de l’application du traité sur la base de ses dispositions ou des par. 2 ou 3
 de l’art. 65 doit être consigné dans un instrument communiqué aux autres parties. Si
@@ -1305,11 +1290,9 @@ Art. 69
 
 Conséquences de la nullité d’un traité
 
-1. Est nul un traité dont la nullité est établie en vertu de la présente Convention.
-Les dispositions d’un traité nul n’ont pas de force juridique.
-2.
-
-Si des actes ont néanmoins été accomplis sur la base d’un tel traité:
+1. Est nul un traité dont la nullité est établie en vertu de la présente Convention. Les
+dispositions d’un traité nul n’ont pas de force juridique.
+2. Si des actes ont néanmoins été accomplis sur la base d’un tel traité:
 a)
 
 toute partie peut demander à toute autre partie d’établir pour autant que possible dans leurs relations mutuelles la situation qui aurait existé si ces actes
@@ -1334,8 +1317,8 @@ Art. 70
 
 Conséquences de l’extinction d’un traité
 
-1. A moins que le traité n’en dispose ou que les parties n’en conviennent autrement, le fait qu’un traité a pris fin en vertu de ses dispositions ou conformément à la
-présente Convention:
+1. A moins que le traité n’en dispose ou que les parties n’en conviennent autrement,
+le fait qu’un traité a pris fin en vertu de ses dispositions ou conformément à la présente Convention:
 a)
 
 libère les parties de l’obligation de continuer d’exécuter le traité;
@@ -1348,12 +1331,11 @@ ne porte atteinte à aucun droit, aucune obligation ni aucune situation juridiqu
 dans les relations entre cet Etat et chacune des autres parties au traité à partir de la
 date à laquelle cette dénonciation ou ce retrait prend effet.
 Art. 71
-1.
 
 Conséquences de la nullité d’un traité en conflit avec une norme
 impérative du droit international général
 
-Dans le cas d’un traité qui est nul en vertu de l’art. 53, les parties sont tenues:
+1. Dans le cas d’un traité qui est nul en vertu de l’art. 53, les parties sont tenues:
 a)
 
 d’éliminer, dans la mesure du possible, les conséquences de tout acte accompli sur la base d’une disposition qui est en conflit avec la norme impérative
@@ -1387,8 +1369,8 @@ Art. 72
 
 Conséquences de la suspension de l’application d’un traité
 
-1. A moins que le traité n’en dispose ou que les parties n’en conviennent autrement, la suspension de l’application d’un traité sur la base de ses dispositions ou
-conformément à la présente Convention:
+1. A moins que le traité n’en dispose ou que les parties n’en conviennent autrement,
+la suspension de l’application d’un traité sur la base de ses dispositions ou conformément à la présente Convention:
 a)
 
 libère les parties entres lesquelles l’application du traité est suspendue de
@@ -1399,8 +1381,7 @@ b)
 n’affecte pas par ailleurs les relations juridiques établies par le traité entre les
 parties.
 
-2. Pendant la période de suspension, les parties doivent s’abstenir de tous actes
-tendant à faire obstacle à la reprise de l’application du traité.
+2. Pendant la période de suspension, les parties doivent s’abstenir de tous actes tendant à faire obstacle à la reprise de l’application du traité.
 
 Partie VI
 Dispositions diverses
@@ -1452,7 +1433,8 @@ Art. 77
 
 Fonctions des dépositaires
 
-1. A moins que le traité n’en dispose ou que les Etats contractants n’en conviennent autrement, les fonctions du dépositaire sont notamment les suivantes:
+1. A moins que le traité n’en dispose ou que les Etats contractants n’en conviennent
+autrement, les fonctions du dépositaire sont notamment les suivantes:
 a)
 
 assurer la garde du texte original du traité et des pleins pouvoirs qui lui seraient remis;
@@ -1545,9 +1527,9 @@ c)
 établissement d’un texte corrigé de l’ensemble du traité suivant la procédure
 utilisée pour le texte originaire.
 
-2. Lorsqu’il s’agit d’un traité pour lequel il existe un dépositaire, celui-ci notifie
-aux Etats signataires et aux Etats contractants l’erreur et la proposition de la corriger
-et spécifie un délai approprié dans lequel objection peut être faite à la correction proposée. Si, à l’expiration du délai:
+2. Lorsqu’il s’agit d’un traité pour lequel il existe un dépositaire, celui-ci notifie aux
+Etats signataires et aux Etats contractants l’erreur et la proposition de la corriger et
+spécifie un délai approprié dans lequel objection peut être faite à la correction proposée. Si, à l’expiration du délai:
 a)
 
 aucune objection n’a été faite, le dépositaire effectue et paraphe la correction
@@ -1561,8 +1543,8 @@ une objection a été faite, le dépositaire communique l’objection aux Etats 
 authentifié en deux ou plusieurs langues et qu’apparaît un défaut de concordance
 qui, de l’accord des Etats signataires et des Etats contractants, doit être corrigé.
 4. Le texte corrigé remplace ab initio le texte défectueux, à moins que les Etats signataires et les Etats contractants n’en décident autrement.
-5. La correction du texte d’un traité qui a été enregistré est notifiée au Secrétariat
-de l’Organisation des Nations Unies.
+5. La correction du texte d’un traité qui a été enregistré est notifiée au Secrétariat de
+l’Organisation des Nations Unies.
 
 25
 
@@ -1613,10 +1595,9 @@ Entrée en vigueur
 
 1. La présente Convention entrera en vigueur le trentième jour qui suivra la date du
 dépôt du trente-cinquième instrument de ratification ou d’adhésion.
-2. Pour chacun des Etats qui ratifieront la Convention ou y adhéreront après le
-dépôt du trente-cinquième instrument de ratification ou d’adhésion, la Convention
-entrera en vigueur le trentième jour après le dépôt par cet Etat de son instrument de
-ratification ou d’adhésion.
+2. Pour chacun des Etats qui ratifieront la Convention ou y adhéreront après le dépôt
+du trente-cinquième instrument de ratification ou d’adhésion, la Convention entrera
+en vigueur le trentième jour après le dépôt par cet Etat de son instrument de ratification ou d’adhésion.
 
 26
 
@@ -1646,9 +1627,8 @@ composée de juristes qualifiés. A cette fin, tout Etat Membre de l’Organisat
 Nations Unies ou partie à la présente Convention est invité à désigner deux conciliateurs et les noms des personnes ainsi désignées composeront la liste. La désignation des conciliateurs, y compris ceux qui sont désignés pour remplir une vacance
 fortuite, est faite pour une période de cinq ans renouvelable. A l’expiration de la période pour laquelle ils auront été désignés, les conciliateurs continueront à exercer
 les fonctions pour lesquelles ils auront été choisis conformément au paragraphe suivant.
-2. Lorsqu’une demande est soumise au Secrétaire général conformément à l’art.
-66, le Secrétaire général porte le différend devant une commission de conciliation
-composée comme suit.
+2. Lorsqu’une demande est soumise au Secrétaire général conformément à l’art. 66,
+le Secrétaire général porte le différend devant une commission de conciliation composée comme suit.
 L’Etat ou les Etats constituant une des parties au différend nomment:
 a)
 
@@ -1676,8 +1656,9 @@ soumettre ses vues oralement ou par écrit. Les décisions et les recommandation
 la Commission sont adoptées à la majorité des voix de ses cinq membres.
 4. La Commission peut signaler à l’attention des parties au différend toute mesure
 susceptible de faciliter un règlement amiable.
-5. La Commission entend les parties, examine les prétentions et les objections et
-fait des propositions aux parties en vue de les aider à parvenir à un règlement amiable du différend.
+5. La Commission entend les parties, examine les prétentions et les objections et fait
+des propositions aux parties en vue de les aider à parvenir à un règlement amiable du
+différend.
 28
 
 0.111
@@ -1688,10 +1669,10 @@ Convention de Vienne
 rapport est déposé auprès du Secrétaire général et communiqué aux parties au différend. Le rapport de la Commission, y compris toutes conclusions y figurant sur les
 faits ou sur les points de droit, ne lie pas les parties et n’est rien de plus que l’énoncé
 de recommandations soumises à l’examen des parties en vue de faciliter un règlement amiable du différend.
-7. Le Secrétaire général fournit à la Commission l’assistance et les facilités dont
-elle peut avoir besoin. Les dépenses de la Commission sont supportées par l’Organisation des Nations Unies.
+7. Le Secrétaire général fournit à la Commission l’assistance et les facilités dont elle
+peut avoir besoin. Les dépenses de la Commission sont supportées par l’Organisation des Nations Unies.
 
-Champ d’application de la Convention le 18 septembre 2003
+Champ d'application le 26 janvier 20063
 Etats parties
 
 Ratification
@@ -1699,20 +1680,25 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
 Albanie
-Algérie*
-Allemagne*
+Algérie* **
+Allemagne* **
+Andorre
 Arabie Saoudite*
 Argentine*
+Arménie
 Australie
-Autriche*
+Autriche**
 Barbade
 Bélarus*
+Belgique*
 Bosnie et Herzégovine
-Bulgarie*
+Bulgarie
 Cameroun
-Canada*
-Chili*
+Canada* **
+Chili* **
 Chine*
 Chypre
 Colombie*
@@ -1722,84 +1708,64 @@ Corée (Sud)
 Costa Rica*
 Croatie
 Cuba*
-Danemark*
-Egypte*
-Espagne*
-Estonie
-Finlande*
-Géorgie
 
 27 juin
-8 novembre
-21 juillet
-14 avril
-5 décembre
-13 juin
-30 avril
-24 juin
-1er mai
-1er septembre
-21 avril
-23 octobre
-14 octobre
-9 avril
-3 septembre
-28 décembre
-10 avril
-12 avril
-25 juillet
-27 avril
-22 novembre
-12 octobre
-9 septembre
-1er juin
-11 février
-16 mai
-21 octobre
-19 août
-8 juin
-
-Entrée en vigueur
-
 2001 A
-1988 A
+8 novembre 1988 A
+21 juillet
 1987
+5 avril
+2004 A
+14 avril
 2003 A
-1972
+5 décembre 1972
+17 mai
+2005 A
+13 juin
 1974 A
+30 avril
 1979 A
+24 juin
 1971
+1er mai
 1986 A
-1993 S
+1er septembre 1992 A
+1er septembre 1993 S
+21 avril
 1987 A
+23 octobre
 1991 A
+14 octobre
 1970 A
+9 avril
 1981
-1997 A
-1976 A
+3 septembre 1997 A
+28 décembre 1976 A
+10 avril
 1985
+12 avril
 1982
+25 juillet
 1977 A
+27 avril
 1977
-1996
+22 novembre 1996
+12 octobre
 1992 S
-1998 A
-1976
-1982 A
-1972 A
-1991 A
-1977
-1995 A
+9 septembre 1998 A
 
 27 juillet
 8 décembre
 20 août
+5 mai
 14 mai
 27 janvier
+16 juin
 27 janvier
 27 janvier
 27 janvier
 31 mai
+1er octobre
 6 mars
 21 mai
 22 novembre
@@ -1814,22 +1780,21 @@ Entrée en vigueur
 22 décembre
 8 octobre
 9 octobre
-27 janvier
-13 mars
-27 janvier
-20 novembre
-27 janvier
-8 juillet
+
+3
 
 2001
 1988
 1987
+2004
 2003
 1980
+2005
 1980
 1980
 1980
 1986
+1992
 1992
 1987
 1991
@@ -1844,12 +1809,10 @@ Entrée en vigueur
 1996
 1991
 1998
-1980
-1982
-1980
-1991
-1980
-1995
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 29
 
 0.111
@@ -1863,16 +1826,27 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Danemark* **
+Egypte**
+Equateur*
+Espagne*
+Estonie
+Finlande* **
+Gabon
+Géorgie
 Grèce
 Guatemala*
+Guinée
+Guyana
 Haïti
 Honduras
 Hongrie*
 Italie
 Jamaïque
-Japon*
+Japon**
 Kazakhstan
 Kirghizistan
+Kiribati
 Koweït
 Laos
 Lesotho
@@ -1884,6 +1858,7 @@ Luxembourg
 Macédoine
 Malaisie
 Malawi
+Maldives
 Mali
 Maroc*
 Maurice
@@ -1895,21 +1870,19 @@ Myanmar
 Nauru
 Niger
 Nigéria
-Nouvelle-Zélande*
-Oman*
-Ouzbékistan
-Panama
-Paraguay
-Pays-Bas*
-Pérou*
-Philippines
-Pologne
-République centrafricaine
-République tchèque
-Royaume-Uni*
 
+1er juin
+11 février
+11 février
+16 mai
+21 octobre
+19 août
+5 novembre
+8 juin
 30 octobre
 21 juillet
+16 septembre
+15 septembre
 25 août
 20 septembre
 19 juin
@@ -1918,6 +1891,7 @@ Royaume-Uni*
 2 juillet
 5 janvier
 11 mai
+15 septembre
 11 novembre
 31 mars
 3 mars
@@ -1929,6 +1903,7 @@ Royaume-Uni*
 8 juillet
 27 juillet
 23 août
+14 septembre
 31 août
 26 septembre
 18 janvier
@@ -1940,25 +1915,23 @@ Royaume-Uni*
 5 mai
 27 octobre
 31 juillet
-4 août
-18 octobre
-12 juillet
-28 juillet
-3 février
-9 avril
-14 septembre
-15 novembre
-2 juillet
-10 décembre
-22 février
-25 juin
 
 30
 
 Entrée en vigueur
 
+1976
+1982 A
+2005
+1972 A
+1991 A
+1977
+2004 A
+1995 A
 1974 A
 1997
+2005 A
+2005
 1980 A
 1979
 1987 A
@@ -1967,6 +1940,7 @@ Entrée en vigueur
 1981 A
 1994 A
 1999 A
+2005 A
 1975 A
 1998 A
 1972 A
@@ -1978,6 +1952,7 @@ Entrée en vigueur
 1999 S
 1994 A
 1983 A
+2005 A
 1998 A
 1972
 1973 A
@@ -1989,30 +1964,28 @@ Entrée en vigueur
 1978 A
 1971 A
 1969
-1971
-1990 A
-1995 A
-1980 A
-1972 A
-1985 A
-2000
-1972
-1990 A
-1971 A
-1993 S
-1971
 
 27 janvier
+13 mars
+13 mars
+27 janvier
+20 novembre
+27 janvier
+5 décembre
+8 juillet
+27 janvier
 20 août
+16 octobre
+15 octobre
 24 septembre
 27 janvier
 19 juillet
 27 janvier
 27 janvier
-er
-1 août
+1er août
 4 février
 10 juin
+15 octobre
 27 janvier
 30 avril
 27 janvier
@@ -2024,6 +1997,7 @@ er
 17 novembre
 26 août
 22 septembre
+14 octobre
 30 septembre
 27 janvier
 27 janvier
@@ -2035,21 +2009,19 @@ er
 27 janvier
 27 janvier
 27 janvier
-27 janvier
-17 novembre
-11 août
-27 août
-27 janvier
-9 mai
-14 octobre
-27 janvier
-1er août
-27 janvier
-1er janvier
-27 janvier
 
 1980
+1982
+2005
+1980
+1991
+1980
+2004
+1995
+1980
 1997
+2005
+2005
 1980
 1980
 1987
@@ -2058,6 +2030,7 @@ er
 1981
 1994
 1999
+2005
 1980
 1998
 1980
@@ -2069,6 +2042,7 @@ er
 1991
 1994
 1983
+2005
 1998
 1980
 1980
@@ -2079,18 +2053,6 @@ er
 1998
 1980
 1980
-1980
-1980
-1990
-1995
-1980
-1980
-1985
-2000
-1980
-1990
-1980
-1993
 1980
 
 0.111
@@ -2104,53 +2066,93 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Nouvelle-Zélande**
+Oman*
+Ouzbékistan
+Panama
+Paraguay
+Pays-Bas* **
+Pérou*
+Philippines
+Pologne
+Portugal*
+République centrafricaine
+République tchèque
+Royaume-Uni* **
 Russie*
-29 avril
 Rwanda
-3 janvier
 Saint-Siège
-25 février
-Saint-Vincent-et-les Grenadines 27 avril
+Saint-Vincent-et-les Grenadines
 Salomon, Iles
-9 août
 Sénégal
-11 avril
 Serbie-et-Monténégro
-12 mars
 Slovaquie
-28 mai
 Slovénie
-6 juillet
 Soudan
-18 avril
-Suède*
-4 février
+Suède**
 Suisse
-7 mai
 Suriname
-31 janvier
 Syrie*
-2 octobre
 Tadjikistan
-6 mai
 Tanzanie*
-12 avril
 Togo
-28 décembre
 Tunisie*
-23 juin
 Turkménistan
-4 janvier
-14 mai
 Ukraine*
 Uruguay
-5 mars
 Vietnam*
+
+4 août
+18 octobre
+12 juillet
+28 juillet
+3 février
+9 avril
+14 septembre
+15 novembre
+2 juillet
+6 février
+10 décembre
+22 février
+25 juin
+29 avril
+3 janvier
+25 février
+27 avril
+9 août
+11 avril
+12 mars
+28 mai
+6 juillet
+18 avril
+4 février
+7 mai
+31 janvier
+2 octobre
+6 mai
+12 avril
+28 décembre
+23 juin
+4 janvier
+14 mai
+5 mars
 10 octobre
-*
 
 Entrée en vigueur
 
+1971
+1990 A
+1995 A
+1980 A
+1972 A
+1985 A
+2000
+1972
+1990 A
+2004 A
+1971 A
+1993 S
+1971
 1986 A
 1980 A
 1977
@@ -2174,6 +2176,19 @@ Entrée en vigueur
 1982
 2001 A
 
+27 janvier
+17 novembre
+11 août
+27 août
+27 janvier
+9 mai
+14 octobre
+27 janvier
+1er août
+7 mars
+27 janvier
+1er janvier
+27 janvier
 29 mai
 2 février
 27 janvier
@@ -2197,6 +2212,19 @@ Entrée en vigueur
 4 avril
 9 novembre
 
+1980
+1990
+1995
+1980
+1980
+1985
+2000
+1980
+1990
+2004
+1980
+1993
+1980
 1986
 1980
 1980
@@ -2219,6 +2247,9 @@ Entrée en vigueur
 1986
 1982
 2001
+
+* Réserves et déclarations.
+** Objections.
 
 Les réserves, les déclarations et les objections ne sont pas publiées au RO. Les textes en
 français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
