@@ -4,8 +4,8 @@ sr: "0.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/523"
 title: "Protocole additionnel du 9 novembre 1995 à la Convention-cadre européenne sur la coopération transfrontalière des collectivités ou autorités territoriales"
 lang: "fr"
-version: "1998-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/523/19981201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-523-19981201-fr-pdf-a.pdf"
+version: "2006-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/523/20060126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-523-20060126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 9 juin 19981
 Instrument de ratification déposé par la Suisse le 1er septembre 1998
 Entré en vigueur pour la Suisse le 1er décembre 1998
 
-(Etat le 12 novembre 2002)
+(Etat le 11 avril 2006)
 
 Les Etats membres du Conseil de l’Europe
 signataires du présent Protocole additionnel à la Convention-cadre européenne sur la
@@ -34,7 +34,7 @@ ou autorités territoriales des régions frontalières;
 reconnaissant la nécessité d’adapter la Convention-cadre à la réalité européenne;
 considérant qu’il est opportun de compléter la Convention-cadre en vue de renforcer
 la coopération transfrontalière entre collectivités ou autorités territoriales;
-rappelant la Charte européenne de l’autonomie locale;
+rappelant la Charte européenne de l’autonomie locale3;
 ayant à l’esprit la Déclaration du Comité des Ministres sur la coopération transfrontalière en Europe à l’occasion du 40e anniversaire du Conseil de l’Europe, qui encourageait, entre autres, à poursuivre l’action tendant à lever progressivement les
 obstacles de tous ordres – administratifs, juridiques, politiques ou psychologiques –
 qui pourraient freiner le développement des projets transfrontaliers;
@@ -45,6 +45,8 @@ RO 2002 3497; FF 1997 IV 539
 Art. 1 al. 1 de l’AF du 9 juin 1998 (RO 2002 3496).
 2
 RS 0.131.1
+3
+RS 0.102
 
 1
 
@@ -58,8 +60,9 @@ selon les procédures prévues par leurs statuts, conformément à la législati
 2. Un accord de coopération transfrontalière engage la seule responsabilité des collectivités ou autorités territoriales qui l’ont conclu.
 Art. 2
 Les décisions convenues dans le cadre d’un accord de coopération transfrontalière
-sont mises en œuvre par les collectivités ou autorités territoriales dans leur ordre juridique national en conformité avec leur droit national. Les décisions ainsi mises en
-œuvre sont considérées comme ayant la valeur juridique et les effets qui se rattachent aux actes de ces collectivités ou autorités dans leur ordre juridique national.
+sont mises en œuvre par les collectivités ou autorités territoriales dans leur ordre
+juridique national en conformité avec leur droit national. Les décisions ainsi mises
+en œuvre sont considérées comme ayant la valeur juridique et les effets qui se rattachent aux actes de ces collectivités ou autorités dans leur ordre juridique national.
 Art. 3
 Les accords de coopération transfrontalière conclus par les collectivités ou autorités
 territoriales peuvent créer un organisme de coopération transfrontalière, ayant ou
@@ -100,8 +103,7 @@ des recettes au titre des services qu’il rend aux collectivités ou autorités
 
 d.
 
-l’organisme de coopération transfrontalière établit un budget annuel prévisionnel et un compte de clôture certifié par des experts indépendants des
-collectivités ou autorités territoriales parties à l’accord.
+l’organisme de coopération transfrontalière établit un budget annuel prévisionnel et un compte de clôture certifié par des experts indépendants des collectivités ou autorités territoriales parties à l’accord.
 
 Art. 5
 1. Les Parties contractantes peuvent, si leur législation nationale le permet, décider
@@ -136,8 +138,8 @@ national ou en vertu d’un accord international.
 Coopération transfrontalière
 
 Art. 8
-1. Chaque Partie contractante indique, au moment de la signature du présent Protocole ou du dépôt de son instrument de ratification, d’acceptation ou d’approbation,
-si elle applique les dispositions des art. 4 et 5 ou d’un seul de ces articles.
+1. Chaque Partie contractante indique, au moment de la signature du présent Protocole ou du dépôt de son instrument de ratification, d’acceptation ou d’approbation, si
+elle applique les dispositions des art. 4 et 5 ou d’un seul de ces articles.
 2. Cette déclaration pourra être modifiée à tout moment par la suite.
 Art. 9
 Aucune réserve n’est admise aux dispositions du présent Protocole.
@@ -149,7 +151,8 @@ signature sans réserve de ratification, d’acceptation ou d’approbation; ou
 
 b.
 
-signature, sous réserve de ratification, d’acceptation ou d’approbation, suivie de ratification, d’acceptation ou d’approbation.
+signature, sous réserve de ratification, d’acceptation ou d’approbation, suivie
+de ratification, d’acceptation ou d’approbation.
 
 2. Un Etat membre du Conseil de l’Europe ne peut signer le présent Protocole sans
 réserve de ratification, d’acceptation ou d’approbation, ou déposer un instrument de
@@ -209,7 +212,6 @@ Protocole.
 Fait à Strasbourg, le 9 novembre 1995, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera
 copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe et à
 tout Etat invité à adhérer au présent Protocole.
-
 (Suivent les signatures)
 
 5
@@ -218,106 +220,104 @@ tout Etat invité à adhérer au présent Protocole.
 
 Coopération transfrontalière
 
-Champ d’application du protocole le 30 juin 2002
+Champ d'application le 26 janvier 20064
 Etats parties
 
 Ratification
-Signature sans réserve de ratification
-(Si)
-
-Albanie*
-Allemagne*
-France*
-Lettonie*
-Luxembourg*
-Moldova
-Pays-Bas*
-Slovaquie*
-Suède*
-Suisse*
-
-11 décembre
-16 septembre
-4 octobre
-1er décembre
-25 février
-27 juin
-9 mai
-1er février
-9 novembre
-1er septembre
+Signature sans
+réserve de ratification (Si)
 
 Entrée en vigueur
 
-2001
-1998
+Albaniea
+Allemagneb
+Arméniea
+Autricheb
+Azerbaïdjan* b
+Bulgarieb
+Franceb
+Lettonieb
+Lituaniea
+Luxembourga
+Moldova
+Pays-Basa c
+Slovaquieb
+Slovéniea
+Suèdeb
+Suisseb
+Ukrainea
+
+11 décembre 2001
+16 septembre 1998
+31 octobre
+2003
+17 mars
+2004
+30 mars
+2004
+30 juin
+2005
+4 octobre
 1999
-1998
+1er décembre 1998
+26 novembre 2002
+25 février
 1997
+27 juin
 2001 Si
+9 mai
 1997
+1er février
 2000
-1995
-1998
+17 septembre 2003
+9 novembre 1995
+1er septembre 1998
+4 novembre 2004
 
 12 mars
-17 décembre
-5 janvier
-2 mars
-1er décembre
-28 septembre
-1er décembre
-2 mai
-1er décembre
-1er décembre
-
 2002
-1998
+17 décembre 1998
+1er février
+2004
+18 juin
+2004
+1er juillet
+2004
+1er octobre 2005
+5 janvier
 2000
+2 mars
 1999
-1998
-2001
-1998
+27 février
+2003
+1er décembre 1998
+28 septembre 2001
+1er décembre 1998
+2 mai
 2000
-1998
-1998
+18 décembre 2003
+1er décembre 1998
+1er décembre 1998
+5 février
+2005
 
-* Déclarations, voir ci-après.
+*
 
-Déclarations
-Albanie
-Conformément à l’art. 8, par. 1, du Protocole additionnel, l'Albanie a déclaré qu’elle
-appliquera les dispositions des art. 4 et 5.
-Allemagne
-Conformément à l’art. 8, par. 1, du Protocole additionnel, l'Allemagne a déclaré
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
+http://conventions.coe.int/treaty/FR/cadreprincipal.htm
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+a Conformément à l’art. 8, par. 1, du Protocole additionnel, cette Partie contractante a déclaré
 qu’elle appliquera les dispositions des art. 4 et 5.
-France
-Même déclaration que l'Allemagne.
-Lettonie
-Même déclaration que l'Allemagne.
-Luxembourg
-Même déclaration que l'Albanie.
-Pays-Bas
-Conformément à l’art. 8, par. 1, du Protocole additionnel, l'Albanie a déclaré qu’elle
-appliquera les dispositions des art. 4 et 5.
-Le Protocole additionnel s'applique au Royaume en Europe.
-Slovaquie
-Même déclaration que l'Allemagne.
+b Conformément à l’art. 8, par. 1, du Protocole additionnel, cette Partie contractante a déclaré
+qu’elle appliquera les seules dispositions de l’art. 4.
+c Le Protocole additionnel s'applique au Royaume en Europe.
+
+4
+
 6
 
-Des collectivités ou autorités territoriales - Prot. add.
-
-0.131.11
-
-Suède
-Même déclaration que l'Allemagne.
-Suisse
-Même déclaration que l'Allemagne.
-
-7
-
-0.131.11
-
-8
-
-Coopération transfrontalière
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
