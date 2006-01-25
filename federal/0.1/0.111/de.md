@@ -4,8 +4,8 @@ sr: "0.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112"
 title: "Wiener Übereinkommen vom 23. Mai 1969 über das Recht der Verträge (mit Anhang)"
 lang: "de"
-version: "2003-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20030918/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20030918-de-pdf-a.pdf"
+version: "2006-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20060126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20060126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19892
 Schweizerische Beitrittsurkunde hinterlegt am 7. Mai 1990
 In Kraft getreten für die Schweiz am 6. Juni 1990
 
-(Stand am 25. November 2003)
+(Stand am 11. April 2006)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht der grundlegenden Rolle der Verträge in der Geschichte der internationalen Beziehungen,
@@ -66,11 +66,10 @@ Geltungsbereich dieses Übereinkommens
 
 Dieses Übereinkommen findet auf Verträge zwischen Staaten Anwendung.
 Art. 2
-(1)
 
 Begriffsbestimmungen
 
-Im Sinne dieses Übereinkommens
+(1) Im Sinne dieses Übereinkommens
 a)
 
 bedeutet «Vertrag» eine in Schriftform geschlossene und vom Völkerrecht
@@ -87,7 +86,7 @@ c)
 
 bedeutet «Vollmacht» eine vom zuständigen Organ eines Staates errichtete
 Urkunde, durch die einzelne oder mehrere Personen benannt werden, um in
-Vertretung des Staates den Text eines Vertrags auszuhandeln oder als authentisch festzulegen, die Zustimmung des Staates auszudrücken, durch einen Vertrag gebunden zu sein, oder sonstige Handlungen in bezug auf einen
+Vertretung des Staates den Text eines Vertrags auszuhandeln oder als authentisch festzulegen, die Zustimmung des Staates auszudrücken, durch einen Vertrag gebunden zu sein, oder sonstige Handlungen in Bezug auf einen
 Vertrag vorzunehmen;
 
 d)
@@ -178,8 +177,8 @@ Art. 7
 
 Vollmacht
 
-(1) Eine Person gilt hinsichtlich des Annehmens des Textes eines Vertrags oder
-der Festlegung seines authentischen Textes oder der Abgabe der Zustimmung eines
+(1) Eine Person gilt hinsichtlich des Annehmens des Textes eines Vertrags oder der
+Festlegung seines authentischen Textes oder der Abgabe der Zustimmung eines
 Staates, durch einen Vertrag gebunden zu sein, als Vertreter eines Staates,
 
 3
@@ -279,9 +278,7 @@ c)
 
 wenn die Absicht des Staates, der Unterzeichnung diese Wirkung beizulegen, aus der Vollmacht seines Vertreters hervorgeht oder während der Verhandlung zum Ausdruck gebracht wurde.
 
-(2)
-
-Im Sinne des Absatzes 1
+(2) Im Sinne des Absatzes 1
 a)
 
 gilt die Paraphierung des Textes als Unterzeichnung des Vertrags, wenn
@@ -391,9 +388,9 @@ Art. 17
 Zustimmung, durch einen Teil eines Vertrags gebunden zu sein,
 sowie Wahl zwischen unterschiedlichen Bestimmungen
 
-(1) Unbeschadet der Artikel 19 bis 23 ist die Zustimmung eines Staates, durch
-einen Teil eines Vertrags gebunden zu sein, nur wirksam, wenn der Vertrag dies
-zulässt oder die anderen Vertragsstaaten dem zustimmen.
+(1) Unbeschadet der Artikel 19 bis 23 ist die Zustimmung eines Staates, durch einen
+Teil eines Vertrags gebunden zu sein, nur wirksam, wenn der Vertrag dies zulässt
+oder die anderen Vertragsstaaten dem zustimmen.
 (2) Die Zustimmung eines Staates, durch einen Vertrag gebunden zu sein, der eine
 Wahl zwischen unterschiedlichen Bestimmungen zulässt, ist nur wirksam, wenn
 klargestellt wird, auf welche Bestimmungen sich die Zustimmung bezieht.
@@ -452,10 +449,10 @@ vorsieht.
 (2) Geht aus der begrenzten Zahl der Verhandlungsstaaten sowie aus Ziel und
 Zweck eines Vertrags hervor, dass die Anwendung des Vertrags in seiner Gesamtheit zwischen allen Vertragsparteien eine wesentliche Voraussetzung für die Zustimmung jeder Vertragspartei ist, durch den Vertrag gebunden zu sein, so bedarf ein
 Vorbehalt der Annahme durch alle Vertragsparteien.
-(3) Bildet ein Vertrag die Gründungsurkunde einer internationalen Organisation
-und sieht er nichts anderes vor, so bedarf ein Vorbehalt der Annahme durch das
-zuständige Organ der Organisation.
-(4) In den nicht in den Absätzen 1 bis 3 bezeichneten Fällen und sofern der Vertrag nichts anderes vorsieht,
+(3) Bildet ein Vertrag die Gründungsurkunde einer internationalen Organisation und
+sieht er nichts anderes vor, so bedarf ein Vorbehalt der Annahme durch das zuständige Organ der Organisation.
+(4) In den nicht in den Absätzen 1 bis 3 bezeichneten Fällen und sofern der Vertrag
+nichts anderes vorsieht,
 a)
 
 macht die Annahme eines Vorbehalts durch einen anderen Vertragsstaat den
@@ -504,18 +501,16 @@ b)
 dem den Vorbehalt anbringenden Staat in demselben Ausmass.
 
 (2) Der Vorbehalt ändert die Vertragsbestimmungen für die anderen Vertragsparteien untereinander nicht.
-(3) Hat ein Staat, der einen Einspruch gegen einen Vorbehalt erhoben hat, dem
-Inkrafttreten des Vertrags zwischen sich und dem den Vorbehalt anbringenden Staat
+(3) Hat ein Staat, der einen Einspruch gegen einen Vorbehalt erhoben hat, dem Inkrafttreten des Vertrags zwischen sich und dem den Vorbehalt anbringenden Staat
 nicht widersprochen, so finden die Bestimmungen, auf die sich der Vorbehalt bezieht,
 in dem darin vorgesehenen Ausmass zwischen den beiden Staaten keine Anwendung.
 Art. 22
 
 Zurückziehen von Vorbehalten und von Einsprüchen gegen Vorbehalte
 
-(1) Sofern der Vertrag nichts anderes vorsieht, kann ein Vorbehalt jederzeit zurückgezogen werden; das Zurückziehen bedarf nicht der Zustimmung eines Staates,
-der den Vorbehalt angenommen hat.
-(2) Sofern der Vertrag nichts anderes vorsieht, kann ein Einspruch gegen einen
-Vorbehalt jederzeit zurückgezogen werden.
+(1) Sofern der Vertrag nichts anderes vorsieht, kann ein Vorbehalt jederzeit zurückgezogen werden; das Zurückziehen bedarf nicht der Zustimmung eines Staates, der
+den Vorbehalt angenommen hat.
+(2) Sofern der Vertrag nichts anderes vorsieht, kann ein Einspruch gegen einen Vorbehalt jederzeit zurückgezogen werden.
 (3) Sofern der Vertrag nichts anderes vorsieht oder sofern nichts anderes vereinbart
 ist,
 8
@@ -558,17 +553,15 @@ Art. 24
 
 Inkrafttreten
 
-(1) Ein Vertrag tritt in der Weise und zu dem Zeitpunkt in Kraft, die er vorsieht
-oder die von den Verhandlungsstaaten vereinbart werden.
+(1) Ein Vertrag tritt in der Weise und zu dem Zeitpunkt in Kraft, die er vorsieht oder
+die von den Verhandlungsstaaten vereinbart werden.
 (2) In Ermangelung einer solchen Bestimmung oder Vereinbarung tritt ein Vertrag
 in Kraft, sobald die Zustimmung aller Verhandlungsstaaten vorliegt, durch den
 Vertrag gebunden zu sein.
 (3) Wird die Zustimmung, durch einen Vertrag gebunden zu sein, von einem Staat
 erst nach dem Zeitpunkt des Inkrafttretens erteilt, so tritt der Vertrag für diesen Staat
 zu diesem Zeitpunkt in Kraft, sofern er nichts anderes vorsieht.
-(4) Vertragsbestimmungen über die Festlegung des authentischen Textes, die
-Zustimmung von Staaten, durch den Vertrag gebunden zu sein, die Art und den
-Zeitpunkt seines Inkrafttretens sowie über Vorbehalte, die Aufgaben des Verwahrers
+(4) Vertragsbestimmungen über die Festlegung des authentischen Textes, die Zustimmung von Staaten, durch den Vertrag gebunden zu sein, die Art und den Zeitpunkt seines Inkrafttretens sowie über Vorbehalte, die Aufgaben des Verwahrers
 und sonstige sich notwendigerweise vor dem Inkrafttreten des Vertrags ergebende
 Fragen gelten von dem Zeitpunkt an, zu dem sein Text angenommen wird.
 
@@ -621,10 +614,10 @@ Art. 28
 Nichtrückwirkung von Verträgen
 
 Sofern keine abweichende Absicht aus dem Vertrag hervorgeht oder anderweitig
-festgestellt ist, binden seine Bestimmungen eine Vertragspartei nicht in bezug auf
+festgestellt ist, binden seine Bestimmungen eine Vertragspartei nicht in Bezug auf
 eine Handlung oder Tatsache, die vor dem Inkrafttreten des Vertrags hinsichtlich der
 betreffenden Vertragspartei vorgenommen wurde oder eingetreten ist, sowie in
-bezug auf eine Lage, die vor dem genannten Zeitpunkt zu bestehen aufgehört hat.
+Bezug auf eine Lage, die vor dem genannten Zeitpunkt zu bestehen aufgehört hat.
 Art. 29
 
 Räumlicher Geltungsbereich von Verträgen
@@ -641,11 +634,11 @@ Art. 30
 
 0.111
 
-Anwendung aufeinanderfolgender Verträge über denselben
+Anwendung aufeinander folgender Verträge über denselben
 Gegenstand
 
 (1) Vorbehaltlich des Artikels 103 der Charta der Vereinten Nationen bestimmen
-sich die Rechte und Pflichten von Staaten, die Vertragsparteien aufeinanderfolgender Verträge über denselben Gegenstand sind, nach den folgenden Absätzen.
+sich die Rechte und Pflichten von Staaten, die Vertragsparteien aufeinander folgender Verträge über denselben Gegenstand sind, nach den folgenden Absätzen.
 (2) Bestimmt ein Vertrag, dass er einem früher oder später geschlossenen Vertrag
 untergeordnet ist oder nicht als mit diesem unvereinbar anzusehen ist, so hat der
 andere Vertrag Vorrang.
@@ -691,11 +684,10 @@ sich auf den Vertrag beziehende Urkunde angenommen wurde.
 11
 
 0.111
-(3)
 
 Recht der Verträge
 
-Ausser dem Zusammenhang sind in gleicher Weise zu berücksichtigen
+(3) Ausser dem Zusammenhang sind in gleicher Weise zu berücksichtigen
 a)
 
 jede spätere Übereinkunft zwischen den Vertragsparteien über die Auslegung des Vertrags oder die Anwendung seiner Bestimmungen;
@@ -731,15 +723,14 @@ Art. 33
 Auslegung von Verträgen mit zwei oder mehr authentischen
 Sprachen
 
-(1) Ist ein Vertrag in zwei oder mehr Sprachen als authentisch festgelegt worden,
-so ist der Text in jeder Sprache in gleicher Weise massgebend, sofern nicht der
-Vertrag vorsieht oder die Vertragsparteien vereinbaren, dass bei Abweichungen ein
-bestimmter Text vorgehen soll.
+(1) Ist ein Vertrag in zwei oder mehr Sprachen als authentisch festgelegt worden, so
+ist der Text in jeder Sprache in gleicher Weise massgebend, sofern nicht der Vertrag
+vorsieht oder die Vertragsparteien vereinbaren, dass bei Abweichungen ein bestimmter Text vorgehen soll.
 (2) Eine Vertragsfassung in einer anderen Sprache als einer der Sprachen, deren
 Text als authentisch festgelegt wurde, gilt nur dann als authentischer Wortlaut, wenn
 der Vertrag dies vorsieht oder die Vertragsparteien dies vereinbaren.
-(3) Es wird vermutet, dass die Ausdrücke des Vertrags in jedem authentischen
-Text dieselbe Bedeutung haben.
+(3) Es wird vermutet, dass die Ausdrücke des Vertrags in jedem authentischen Text
+dieselbe Bedeutung haben.
 (4) Ausser in Fällen, in denen ein bestimmter Text nach Absatz 1 vorgeht, wird,
 wenn ein Vergleich der authentischen Texte einen Bedeutungsunterschied aufdeckt,
 der durch die Anwendung der Artikel 31 und 32 nicht ausgeräumt werden kann,
@@ -778,13 +769,12 @@ Art. 37
 
 Aufhebung oder Änderung der Pflichten oder Rechte von Drittstaaten
 
-(1) Ist nach Artikel 35 einem Drittstaat eine Verpflichtung erwachsen, so kann
-diese nur mit Zustimmung der Vertragsparteien und des Drittstaats aufgehoben oder
+(1) Ist nach Artikel 35 einem Drittstaat eine Verpflichtung erwachsen, so kann diese
+nur mit Zustimmung der Vertragsparteien und des Drittstaats aufgehoben oder
 geändert werden, sofern nicht feststeht, dass sie etwas anderes vereinbart hatten.
-(2) Ist nach Artikel 36 einem Drittstaat ein Recht erwachsen, so kann dieses von
-den Vertragsparteien nicht aufgehoben oder geändert werden, wenn feststeht, dass
-beabsichtigt war, dass das Recht nur mit Zustimmung des Drittstaats aufgehoben
-oder geändert werden kann.
+(2) Ist nach Artikel 36 einem Drittstaat ein Recht erwachsen, so kann dieses von den
+Vertragsparteien nicht aufgehoben oder geändert werden, wenn feststeht, dass beabsichtigt war, dass das Recht nur mit Zustimmung des Drittstaats aufgehoben oder
+geändert werden kann.
 Art. 38
 
 Vertragsbestimmungen, die kraft internationaler Gewohnheit für
@@ -991,8 +981,7 @@ Irrtum
 gebunden zu sein, wegen eines Irrtums im Vertrag ungültig sei, wenn sich der Irrtum
 auf eine Tatsache oder Lage bezieht, deren Bestehen der Staat im Zeitpunkt des
 Vertragsabschlusses annahm und die eine wesentliche Grundlage für seine Zustimmung bildete.
-(2) Absatz 1 findet keine Anwendung, wenn der betreffende Staat durch sein
-eigenes Verhalten zu dem Irrtum beigetragen hat oder nach den Umständen mit der
+(2) Absatz 1 findet keine Anwendung, wenn der betreffende Staat durch sein eigenes Verhalten zu dem Irrtum beigetragen hat oder nach den Umständen mit der
 Möglichkeit eines Irrtums rechnen musste.
 (3) Ein ausschliesslich redaktioneller Irrtum berührt die Gültigkeit eines Vertrags
 nicht; in diesem Fall findet Artikel 79 Anwendung.
@@ -1086,7 +1075,7 @@ ein Kündigungs- oder Rücktrittsrecht sich nicht aus der Natur des Vertrags
 herleiten lässt.
 
 (2) Eine Vertragspartei hat ihre Absicht, nach Absatz 1 einen Vertrag zu kündigen
-oder von einem Vertrag zurückzutreten, mindestens zwölf Monate im voraus zu
+oder von einem Vertrag zurückzutreten, mindestens zwölf Monate im Voraus zu
 notifizieren.
 
 18
@@ -1150,8 +1139,7 @@ die Bestimmungen des späteren Vertrags mit denen des früheren Vertrags in
 solchem Masse unvereinbar sind, dass die beiden Verträge eine gleichzeitige
 Anwendung nicht zulassen.
 
-(2) Der frühere Vertrag gilt als nur suspendiert, wenn eine solche Absicht der
-Vertragsparteien aus dem späteren Vertrag hervorgeht oder anderweitig feststeht.
+(2) Der frühere Vertrag gilt als nur suspendiert, wenn eine solche Absicht der Vertragsparteien aus dem späteren Vertrag hervorgeht oder anderweitig feststeht.
 Art. 60
 
 Beendigung oder Suspendierung eines Vertrags
@@ -1184,14 +1172,11 @@ Staat geltend zu machen;
 c)
 
 berechtigt jede Vertragspartei ausser dem vertragsbrüchigen Staat, die Vertragsverletzung als Grund für die gänzliche oder teilweise Suspendierung
-des Vertrags in bezug auf sich selbst geltend zu machen, wenn der Vertrag
+des Vertrags in Bezug auf sich selbst geltend zu machen, wenn der Vertrag
 so beschaffen ist, dass eine erhebliche Verletzung seiner Bestimmungen
 durch eine Vertragspartei die Lage jeder Vertragspartei hinsichtlich der weiteren Erfüllung ihrer Vertragsverpflichtungen grundlegend ändert.
 
-(3)
-
-Eine erhebliche Verletzung im Sinne dieses Artikels liegt
-
+(3) Eine erhebliche Verletzung im Sinne dieses Artikels liegt
 a)
 
 in einer nach diesem Übereinkommen nicht zulässigen Ablehnung des Vertrags oder
@@ -1210,11 +1195,11 @@ Art. 61
 
 Nachträgliche Unmöglichkeit der Erfüllung
 
-(1) Eine Vertragspartei kann die Unmöglichkeit der Vertragserfüllung als Grund
-für die Beendigung des Vertrags oder den Rücktritt vom Vertrag geltend machen,
-wenn sich die Unmöglichkeit aus dem endgültigen Verschwinden oder der Vernichtung eines zur Ausführung des Vertrags unerlässlichen Gegenstandes ergibt. Eine
-vorübergehende Unmöglichkeit kann nur als Grund für die Suspendierung des
-Vertrags geltend gemacht werden.
+(1) Eine Vertragspartei kann die Unmöglichkeit der Vertragserfüllung als Grund für
+die Beendigung des Vertrags oder den Rücktritt vom Vertrag geltend machen, wenn
+sich die Unmöglichkeit aus dem endgültigen Verschwinden oder der Vernichtung
+eines zur Ausführung des Vertrags unerlässlichen Gegenstandes ergibt. Eine vorübergehende Unmöglichkeit kann nur als Grund für die Suspendierung des Vertrags
+geltend gemacht werden.
 (2) Eine Vertragspartei kann die Unmöglichkeit der Vertragserfüllung nicht als
 Grund für die Beendigung des Vertrags, den Rücktritt vom Vertrag oder seine Suspendierung geltend machen, wenn sie die Unmöglichkeit durch die Verletzung einer
 
@@ -1230,8 +1215,10 @@ Art. 62
 
 Grundlegende Änderung der Umstände
 
-(1) Eine grundlegende Änderung der beim Vertragsabschluss gegebenen Umstände, die von den Vertragsparteien nicht vorausgesehen wurde, kann nicht als Grund
-für die Beendigung des Vertrags oder den Rücktritt von ihm geltend gemacht werden, es sei denn
+(1) Eine grundlegende Änderung der beim Vertragsabschluss gegebenen Umstände,
+die von den Vertragsparteien nicht vorausgesehen wurde, kann nicht als Grund für
+die Beendigung des Vertrags oder den Rücktritt von ihm geltend gemacht werden, es
+sei denn
 a)
 
 das Vorhandensein jener Umstände bildete eine wesentliche Grundlage für
@@ -1241,10 +1228,9 @@ und
 b)
 
 die Änderung der Umstände würde das Ausmass der auf Grund des Vertrags
-noch zu erfüllenden Verpflichtungen tiefgreifend umgestalten.
+noch zu erfüllenden Verpflichtungen tief greifend umgestalten.
 
-(2) Eine grundlegende Änderung der Umstände kann nicht als Grund für die
-Beendigung des Vertrags oder den Rücktritt von ihm geltend gemacht werden,
+(2) Eine grundlegende Änderung der Umstände kann nicht als Grund für die Beendigung des Vertrags oder den Rücktritt von ihm geltend gemacht werden,
 a)
 
 wenn der Vertrag eine Grenze festlegt oder
@@ -1254,9 +1240,10 @@ b)
 wenn die Vertragspartei, welche die grundlegende Änderung der Umstände
 geltend macht, diese durch Verletzung einer Vertragsverpflichtung oder einer sonstigen, gegenüber einer anderen Vertragspartei bestehenden internationalen Verpflichtung selbst herbeigeführt hat.
 
-(3) Kann eine Vertragspartei nach Absatz 1 oder 2 eine grundlegende Änderung
-der Umstände als Grund für die Beendigung des Vertrags oder den Rücktritt von
-ihm geltend machen, so kann sie die Änderung auch als Grund für die Suspendierung des Vertrags geltend machen.
+(3) Kann eine Vertragspartei nach Absatz 1 oder 2 eine grundlegende Änderung der
+Umstände als Grund für die Beendigung des Vertrags oder den Rücktritt von ihm
+geltend machen, so kann sie die Änderung auch als Grund für die Suspendierung des
+Vertrags geltend machen.
 Art. 63
 
 Abbruch der diplomatischen oder konsularischen Beziehungen
@@ -1288,17 +1275,15 @@ Mangel in ihrer Zustimmung, durch einen Vertrag gebunden zu sein, oder einen
 Grund zur Anfechtung der Gültigkeit eines Vertrags, zu seiner Beendigung, zum
 Rücktritt vom Vertrag oder zu seiner Suspendierung geltend, so hat sie den anderen
 Vertragsparteien ihren Anspruch zu notifizieren. In der Notifikation sind die in
-bezug auf den Vertrag beabsichtigte Massnahme und die Gründe dafür anzugeben.
-(2) Erhebt innerhalb einer Frist, die – ausser in besonders dringenden Fällen –
-nicht weniger als drei Monate nach Empfang der Notifikation beträgt, keine Vertragspartei Einspruch, so kann die notifizierende Vertragspartei in der in Artikel 67
+Bezug auf den Vertrag beabsichtigte Massnahme und die Gründe dafür anzugeben.
+(2) Erhebt innerhalb einer Frist, die – ausser in besonders dringenden Fällen – nicht
+weniger als drei Monate nach Empfang der Notifikation beträgt, keine Vertragspartei Einspruch, so kann die notifizierende Vertragspartei in der in Artikel 67
 vorgesehenen Form die angekündigte Massnahme durchführen.
 (3) Hat jedoch eine andere Vertragspartei Einspruch erhoben, so bemühen sich die
 Vertragsparteien um eine Lösung durch die in Artikel 33 der Charta der Vereinten
 Nationen genannten Mittel.
-(4) Die Absätze 1 bis 3 berühren nicht die Rechte oder Pflichten der Vertragsparteien auf Grund in Kraft befindlicher und für die Vertragsparteien verbindlicher
-Bestimmungen über die Beilegung von Streitigkeiten.
-(5) Unbeschadet des Artikels 45 hindert der Umstand, dass ein Staat die nach
-Absatz 1 vorgeschriebene Notifikation noch nicht abgegeben hat, diesen nicht daran,
+(4) Die Absätze 1 bis 3 berühren nicht die Rechte oder Pflichten der Vertragsparteien auf Grund in Kraft befindlicher und für die Vertragsparteien verbindlicher Bestimmungen über die Beilegung von Streitigkeiten.
+(5) Unbeschadet des Artikels 45 hindert der Umstand, dass ein Staat die nach Absatz 1 vorgeschriebene Notifikation noch nicht abgegeben hat, diesen nicht daran,
 eine solche Notifikation als Antwort gegenüber einer anderen Vertragspartei abzugeben, die Vertragserfüllung fordert oder eine Vertragsverletzung behauptet.
 Art. 66
 
@@ -1307,6 +1292,9 @@ oder zum Vergleich
 
 Ist innerhalb von zwölf Monaten nach Erhebung eines Einspruchs keine Lösung
 nach Artikel 65 Absatz 3 erzielt worden, so sind folgende Verfahren anzuwenden:
+
+22
+
 a)
 
 jede Partei einer Streitigkeit über die Anwendung oder Auslegung des Artikels 53 oder 64 kann die Streitigkeit durch eine Klageschrift dem Internationalen Gerichtshof zur Entscheidung unterbreiten, sofern die Parteien nicht
@@ -1317,21 +1305,17 @@ b)
 jede Partei einer Streitigkeit über die Anwendung oder Auslegung eines
 sonstigen Artikels des Teiles V dieses Übereinkommens kann das im Anhang zu dem Übereinkommen bezeichnete Verfahren durch einen diesbezüglichen Antrag an den Generalsekretär der Vereinten Nationen einleiten.
 
+Wiener Übereink.
+
 Art. 67
+
+0.111
 
 Urkunden zur Ungültigerklärung oder Beendigung eines Vertrags,
 zum Rücktritt von einem Vertrag oder zur Suspendierung eines
 Vertrags
 
-(1)
-22
-
-Die Notifikation nach Artikel 65 Absatz 1 bedarf der Schriftform.
-
-Wiener Übereink.
-
-0.111
-
+(1) Die Notifikation nach Artikel 65 Absatz 1 bedarf der Schriftform.
 (2) Eine Handlung, durch die ein Vertrag auf Grund seiner Bestimmungen oder
 nach Artikel 65 Absatz 2 oder 3 dieses Übereinkommens für ungültig erklärt oder
 beendet wird, durch die der Rücktritt vom Vertrag erklärt oder dieser suspendiert
@@ -1352,8 +1336,9 @@ Art. 69
 
 Folgen der Ungültigkeit eines Vertrags
 
-(1) Ein Vertrag, dessen Ungültigkeit auf Grund dieses Übereinkommens festgestellt wird, ist nichtig. Die Bestimmungen eines nichtigen Vertrags haben keine
-rechtliche Gültigkeit.
+(1) Ein Vertrag, dessen Ungültigkeit auf Grund dieses Übereinkommens festgestellt
+wird, ist nichtig. Die Bestimmungen eines nichtigen Vertrags haben keine rechtliche
+Gültigkeit.
 (2) Sind jedoch, gestützt auf einen solchen Vertrag, Handlungen vorgenommen
 worden,
 a)
@@ -1368,24 +1353,24 @@ so werden Handlungen, die vor Geltendmachung der Ungültigkeit in gutem
 Glauben vorgenommen wurden, nicht schon durch die Ungültigkeit des Vertrags rechtswidrig.
 
 (3) In den Fällen des Artikels 49, 50, 51 oder 52 findet Absatz 2 keine Anwendung
-in bezug auf die Vertragspartei, welcher der Betrug, die Bestechung oder der Zwang
+in Bezug auf die Vertragspartei, welcher der Betrug, die Bestechung oder der Zwang
 zuzurechnen ist.
-(4) Ist die Zustimmung eines bestimmten Staates, durch einen mehrseitigen Vertrag gebunden zu sein, mit einem Mangel behaftet, so finden die Absätze 1 bis 3 im
+(4) Ist die Zustimmung eines bestimmten Staates, durch einen mehrseitigen Vertrag
+gebunden zu sein, mit einem Mangel behaftet, so finden die Absätze 1 bis 3 im
 Verhältnis zwischen diesem Staat und den Vertragsparteien Anwendung.
+
+23
+
+0.111
 Art. 70
+
+Recht der Verträge
 
 Folgen der Beendigung eines Vertrags
 
 (1) Sofern der Vertrag nichts anderes vorsieht oder die Vertragsparteien nichts
 anderes vereinbaren, hat die nach den Bestimmungen des Vertrags oder nach diesem
 Übereinkommen eingetretene Beendigung des Vertrags folgende Wirkungen:
-
-23
-
-0.111
-
-Recht der Verträge
-
 a)
 
 sie befreit die Vertragsparteien von der Verpflichtung, den Vertrag weiterhin
@@ -1398,12 +1383,11 @@ sie berührt nicht die vor Beendigung des Vertrags durch dessen Durchführung be
 (2) Kündigt ein Staat einen mehrseitigen Vertrag oder tritt er von ihm zurück, so
 gilt Absatz 1 in den Beziehungen zwischen diesem Staat und jeder anderen Vertragspartei vom Zeitpunkt des Wirksamwerdens der Kündigung oder des Rücktritts an.
 Art. 71
-(1)
 
 Folgen der Ungültigkeit eines Vertrags, der im Widerspruch
 zu einer zwingenden Norm des allgemeinen Völkerrechts steht
 
-Im Fall eines nach Artikel 53 nichtigen Vertrags haben die Vertragsparteien
+(1) Im Fall eines nach Artikel 53 nichtigen Vertrags haben die Vertragsparteien
 a)
 
 soweit wie möglich die Folgen von Handlungen zu beseitigen, die, gestützt
@@ -1437,23 +1421,23 @@ anderes vereinbaren, hat die nach den Bestimmungen des Vertrags oder nach diesem
 Übereinkommen erfolgte Suspendierung des Vertrags folgende Wirkungen:
 a)
 
+24
+
 sie befreit die Vertragsparteien, zwischen denen der Vertrag suspendiert ist,
 in ihren gegenseitigen Beziehungen während der Suspendierung von der
 Verpflichtung, den Vertrag zu erfüllen;
 
+Wiener Übereink.
+
 b)
+
+0.111
 
 sie berührt anderweitig die durch den Vertrag zwischen den Vertragsparteien
 begründeten Rechtsbeziehungen nicht.
 
 (2) Während der Suspendierung haben sich die Vertragsparteien aller Handlungen
 zu enthalten, die der Wiederanwendung des Vertrags entgegenstehen könnten.
-
-24
-
-Wiener Übereink.
-
-0.111
 
 Teil VI
 Verschiedene Bestimmungen
@@ -1473,7 +1457,7 @@ von Verträgen
 Der Abbruch oder das Fehlen diplomatischer oder konsularischer Beziehungen
 zwischen zwei oder mehr Staaten steht dem Abschluss von Verträgen zwischen
 diesen Staaten nicht entgegen. Der Abschluss eines Vertrags ist als solcher ohne
-Wirkung in bezug auf diplomatische oder konsularische Beziehungen.
+Wirkung in Bezug auf diplomatische oder konsularische Beziehungen.
 Art. 75
 
 Fall eines Angreiferstaats
@@ -1497,19 +1481,16 @@ ist verpflichtet, diese Aufgaben unparteiisch wahrzunehmen. Insbesondere wird
 diese Verpflichtung nicht davon berührt, dass ein Vertrag zwischen einzelnen Vertragsparteien nicht in Kraft getreten ist oder dass zwischen einem Staat und einem
 Verwahrer über die Erfüllung von dessen Aufgaben Meinungsverschiedenheiten
 aufgetreten sind.
-Art. 77
-
-Aufgaben des Verwahrers
-
-(1) Sofern der Vertrag nichts anderes vorsieht oder die Vertragsstaaten nichts
-anderes vereinbaren, hat ein Verwahrer insbesondere folgende Aufgaben:
-
 25
 
 0.111
+Art. 77
 
 Recht der Verträge
 
+Aufgaben des Verwahrers
+
+(1) Sofern der Vertrag nichts anderes vorsieht oder die Vertragsstaaten nichts anderes vereinbaren, hat ein Verwahrer insbesondere folgende Aufgaben:
 a)
 
 Die Urschrift des Vertrags und die dem Verwahrer übergebenen Vollmachten zu verwahren;
@@ -1549,9 +1530,9 @@ h)
 
 die in anderen Bestimmungen dieses Übereinkommens bezeichneten Aufgaben zu erfüllen.
 
-(2) Treten zwischen einem Staat und dem Verwahrer über die Erfüllung von
-dessen Aufgaben Meinungsverschiedenheiten auf, so macht dieser die Unterzeichnerstaaten und die Vertragsstaaten oder, wenn angebracht, das zuständige Organ der
-internationalen Organisation darauf aufmerksam.
+(2) Treten zwischen einem Staat und dem Verwahrer über die Erfüllung von dessen
+Aufgaben Meinungsverschiedenheiten auf, so macht dieser die Unterzeichnerstaaten
+und die Vertragsstaaten oder, wenn angebracht, das zuständige Organ der internationalen Organisation darauf aufmerksam.
 Art. 78
 
 Notifikationen und Mitteilungen
@@ -1572,25 +1553,24 @@ b)
 sie gelten erst dann als von dem betreffenden Staat abgegeben, wenn sie – je
 nach Lage des Falles – der Staat, dem sie übermittelt werden, oder der Verwahrer empfangen hat;
 
+Wiener Übereink.
+
+0.111
+
 c)
 
 werden sie einem Verwahrer übermittelt, so gelten sie erst in dem Zeitpunkt
 als von dem Staat, für den sie bestimmt sind, empfangen, zu dem dieser nach
 Artikel 77 Absatz 1 Buchstabe e von dem Verwahrer unterrichtet wurde.
 
-Wiener Übereink.
-
 Art. 79
-
-0.111
 
 Berichtigung von Fehlern im Text oder in den beglaubigten
 Abschriften von Verträgen
 
-(1) Kommen die Unterzeichnerstaaten und die Vertragsstaaten nach Festlegung
-des authentischen Textes eines Vertrags übereinstimmend zu der Ansicht, dass er
-einen Fehler enthält, so wird dieser, sofern die genannten Staaten nicht ein anderes
-Verfahren zur Berichtigung beschliessen, wie folgt berichtigt:
+(1) Kommen die Unterzeichnerstaaten und die Vertragsstaaten nach Festlegung des
+authentischen Textes eines Vertrags übereinstimmend zu der Ansicht, dass er einen
+Fehler enthält, so wird dieser, sofern die genannten Staaten nicht ein anderes Verfahren zur Berichtigung beschliessen, wie folgt berichtigt:
 a)
 
 Der Text wird entsprechend berichtigt und die Berichtigung von gehörig ermächtigten Vertretern paraphiert;
@@ -1618,9 +1598,10 @@ b)
 Einspruch erhoben worden, so teilt der Verwahrer den Unterzeichnerstaaten
 und den Vertragsstaaten den Einspruch mit.
 
-(3) Die Absätze 1 und 2 finden auch Anwendung, wenn der Text in zwei oder
-mehr Sprachen als authentisch festgelegt wurde und sich ein Mangel an Übereinstimmung herausstellt, der nach einhelliger Auffassung der Unterzeichnerstaaten
-und der Vertragsstaaten behoben werden soll.
+(3) Die Absätze 1 und 2 finden auch Anwendung, wenn der Text in zwei oder mehr
+Sprachen als authentisch festgelegt wurde und sich ein Mangel an Übereinstimmung
+herausstellt, der nach einhelliger Auffassung der Unterzeichnerstaaten und der
+Vertragsstaaten behoben werden soll.
 (4) Der berichtigte Text tritt ab initio an die Stelle des mangelhaften Textes, sofern
 die Unterzeichnerstaaten und die Vertragsstaaten nichts anderes beschliessen.
 (5) Die Berichtigung des Textes eines registrierten Vertrags ist dem Sekretariat der
@@ -1633,14 +1614,14 @@ Art. 80
 Registrierung und Veröffentlichung von Verträgen
 
 (1) Verträge werden nach ihrem Inkrafttreten dem Sekretariat der Vereinten Nationen zur Registrierung beziehungsweise Aufnahme in die Akten (filing and recording) und zur Veröffentlichung übermittelt.
-(2) Ist ein Verwahrer bestimmt, so gilt er als befugt, die in Absatz 1 genannten
-Handlungen vorzunehmen.
-
 27
 
 0.111
 
 Recht der Verträge
+
+(2) Ist ein Verwahrer bestimmt, so gilt er als befugt, die in Absatz 1 genannten
+Handlungen vorzunehmen.
 
 Teil VIII
 Schlussbestimmungen
@@ -1673,8 +1654,7 @@ Art. 84
 Inkrafttreten
 
 (1) Dieses Übereinkommen tritt am dreissigsten Tag nach Hinterlegung der fünfunddreissigsten Ratifikations- oder Beitrittsurkunde in Kraft.
-(2) Für jeden Staat, der nach Hinterlegung der fünfunddreissigsten Ratifikations
-oder Beitrittsurkunde das Übereinkommen ratifiziert oder ihm beitritt, tritt es am
+(2) Für jeden Staat, der nach Hinterlegung der fünfunddreissigsten Ratifikationsoder Beitrittsurkunde das Übereinkommen ratifiziert oder ihm beitritt, tritt es am
 dreissigsten Tag nach Hinterlegung seiner eigenen Ratifikations- oder Beitrittsurkunde in Kraft.
 Art. 85
 
@@ -1682,17 +1662,25 @@ Authentische Texte
 
 Die Urschrift dieses Übereinkommens, dessen chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim
 Generalsekretär der Vereinten Nationen hinterlegt.
-Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
-befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
-Geschehen zu Wien am 23. Mai 1969.
-(Es folgen die Unterschriften)
+
 28
 
 Wiener Übereink.
 
 0.111
-Anhang
 
+Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
+befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
+Geschehen zu Wien am 23. Mai 1969.
+(Es folgen die Unterschriften)
+
+29
+
+0.111
+
+Recht der Verträge
+
+Anhang
 (1) Der Generalsekretär der Vereinten Nationen erstellt und führt ein Verzeichnis
 qualifizierter Juristen als Vermittler. Zu diesem Zweck wird jeder Staat, der Mitglied
 der Vereinten Nationen oder Vertragspartei dieses Übereinkommens ist, ersucht,
@@ -1733,15 +1721,14 @@ Kommission bedürfen der Mehrheit der fünf Mitglieder.
 (4) Die Kommission kann den Streitparteien Massnahmen aufzeigen, die eine
 gütliche Beilegung erleichtern könnten.
 
-29
+30
+
+Wiener Übereink.
 
 0.111
 
-Recht der Verträge
-
-(5) Die Kommission hört die Parteien, prüft die Ansprüche und Einwendungen
-und macht den Parteien Vorschläge mit dem Ziel einer gütlichen Beilegung der
-Streitigkeit.
+(5) Die Kommission hört die Parteien, prüft die Ansprüche und Einwendungen und
+macht den Parteien Vorschläge mit dem Ziel einer gütlichen Beilegung der Streitigkeit.
 (6) Die Kommission erstattet innerhalb von zwölf Monaten nach ihrer Einsetzung
 Bericht. Der Bericht wird an den Generalsekretär gerichtet und den Streitparteien
 übermittelt. Der Bericht der Kommission, einschliesslich der darin niedergelegten
@@ -1751,50 +1738,223 @@ und hat nur den Charakter von Empfehlungen, die den Parteien zur Prüfung vorgel
 alle Einrichtungen zur Verfügung, deren sie bedarf. Die Kosten der Kommission
 werden von den Vereinten Nationen getragen.
 
-30
+31
 
 0.111
 
-Wiener Übereink.
+Recht der Verträge
 
-Geltungsbereich des Übereinkommens am 18. September 2003
+Geltungsbereich am 26. Januar 20064
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-Ägypten*
+Inkrafttreten
+
+Ägypten**
 Albanien
-Algerien*
+Algerien* **
+Andorra
 Argentinien*
+Armenien
 Australien
 Barbados
 Belarus*
+Belgien*
 Bosnien und Herzegowina
-Bulgarien*
-Chile*
+Bulgarien
+Chile* **
 China*
 Costa Rica*
-Dänemark*
-Deutschland*
+Dänemark* **
+Deutschland* **
+Ecuador*
 Estland
-Finnland*
+Finnland* **
+Gabun
 Georgien
 Griechenland
 Guatemala*
+Guinea
+Guyana
 Haiti
 Heiliger Stuhl
 Honduras
 Italien
 Jamaika
-Japan*
+Japan**
 Kamerun
-Kanada*
+Kanada* **
 Kasachstan
 Kirgisistan
+Kiribati
 Kolumbien*
 Kongo (Brazzaville)
+
+11. Februar
+1982 B
+27. Juni
+2001 B
+8. November 1988 B
+5. April
+2004 B
+5. Dezember 1972
+17. Mai
+2005 B
+13. Juni
+1974 B
+24. Juni
+1971
+1. Mai
+1986 B
+1. September 1992 B
+1. September 1993 N
+21. April
+1987 B
+9. April
+1981
+3. September 1997 B
+22. November 1996
+1. Juni
+1976
+21. Juli
+1987
+11. Februar
+2005
+21. Oktober
+1991 B
+19. August
+1977
+5. November 2004 B
+8. Juni
+1995 B
+30. Oktober
+1974 B
+21. Juli
+1997
+16. September 2005 B
+15. September 2005
+25. August
+1980 B
+25. Februar
+1977
+20. September 1979
+25. Juli
+1974
+28. Juli
+1970
+2. Juli
+1981 B
+23. Oktober
+1991 B
+14. Oktober
+1970 B
+5. Januar
+1994 B
+11. Mai
+1999 B
+15. September 2005 B
+10. April
+1985
+12. April
+1982
+
+13. März
+1982
+27. Juli
+2001
+8. Dezember 1988
+5. Mai
+2004
+27. Januar
+1980
+16. Juni
+2005
+27. Januar
+1980
+27. Januar
+1980
+31. Mai
+1986
+1. Oktober
+1992
+6. März
+1992
+21. Mai
+1987
+9. Mai
+1981
+3. Oktober
+1997
+22. Dezember 1996
+27. Januar
+1980
+20. August
+1987
+13. März
+2005
+20. November 1991
+27. Januar
+1980
+5. Dezember 2004
+8. Juli
+1995
+27. Januar
+1980
+20. August
+1997
+16. Oktober
+2005
+15. Oktober
+2005
+24. September 1980
+27. Januar
+1980
+27. Januar
+1980
+27. Januar
+1980
+27. Januar
+1980
+1. August
+1981
+22. November 1991
+27. Januar
+1980
+4. Februar
+1994
+10. Juni
+1999
+15. Oktober
+2005
+10. Mai
+1985
+12. Mai
+1982
+
+4
+
+32
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
+0.111
+
+Wiener Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
@@ -1806,491 +1966,335 @@ Lettland
 Liberia
 Liechtenstein
 Litauen
+Luxemburg
+Malawi
+Malaysia
+Malediven
+Mali
+Marokko*
+Mauritius
+Mazedonien
+Mexiko
+Moldau
+Mongolei*
+Mosambik
+Myanmar
+Nauru
+Neuseeland**
+Niederlande* **
+Niger
+Nigeria
+Oman*
+Österreich**
+Panama
+Paraguay
+Peru*
+Philippinen
+Polen
+Portugal*
+Ruanda
+Russland*
+Salomoninseln
+Saudi-Arabien*
+Schweden**
+Schweiz
+Senegal
 
-11. Februar
-27. Juni
-8. November
-5. Dezember
-13. Juni
-24. Juni
-1. Mai
-1. September
-21. April
-9. April
-3. September
-22. November
-1. Juni
-21. Juli
-21. Oktober
-19. August
-8. Juni
-30. Oktober
-21. Juli
-25. August
-25. Februar
-20. September
 25. Juli
-28. Juli
-2. Juli
-23. Oktober
-14. Oktober
-5. Januar
-11. Mai
-10. April
-12. April
-25. Juli
-27. April
-12. Oktober
-9. September
-11. November
-31. März
-3. März
-4. Mai
-29. August
-8. Februar
-15. Januar
-
-In-Kraft-Treten
-
-1982 B
-2001 B
-1988 B
-1972
-1974 B
-1971
-1986 B
-1993 N
-1987 B
-1981
-1997 B
-1996
-1976
-1987
-1991 B
-1977
-1995 B
-1974 B
-1997
-1980 B
-1977
-1979
-1974
-1970
-1981 B
-1991 B
-1970 B
-1994 B
-1999 B
-1985
-1982
 1977 B
+27. April
 1977
+12. Oktober
 1992 N
+9. September 1998 B
+11. November 1975 B
+31. März
 1998 B
-1975 B
-1998 B
+3. März
 1972 B
+4. Mai
 1993 B
+29. August
 1985
+8. Februar
 1990 B
+15. Januar
 1992 B
-
-13. März
+25. Mai
+2003
+23. August
+1983 B
 27. Juli
-8. Dezember
-27. Januar
-27. Januar
-27. Januar
-31. Mai
-6. März
-21. Mai
-9. Mai
-3. Oktober
-22. Dezember
-27. Januar
-20. August
-20. November
-27. Januar
+1994 B
+14. September 2005 B
+31. August
+1998 B
+26. September 1972
+18. Januar
+1973 B
 8. Juli
-27. Januar
-20. August
-24. September
-27. Januar
-27. Januar
-27. Januar
-27. Januar
-1. August
-22. November
-27. Januar
-4. Februar
-10. Juni
-10. Mai
-12. Mai
-27. Januar
-27. Januar
-8. Oktober
-9. Oktober
-27. Januar
+1999 N
+25. September 1974
+26. Januar
+1993 B
+16. Mai
+1988 B
+8. Mai
+2001 B
+16. September 1998 B
+5. Mai
+1978 B
+4. August
+1971
+9. April
+1985 B
+27. Oktober
+1971 B
+31. Juli
+1969
+18. Oktober
+1990 B
 30. April
-27. Januar
-3. Juni
-28. September
-10. März
-14. Februar
+1979 B
+28. Juli
+1980 B
+3. Februar
+1972 B
+14. September 2000
+15. November 1972
+2. Juli
+1990 B
+6. Februar
+2004 B
+3. Januar
+1980 B
+29. April
+1986 B
+9. August
+1989 B
+14. April
+2003 B
+4. Februar
+1975
+7. Mai
+1990 B
+11. April
+1986 B
 
-1982
-2001
-1988
+27. Januar
 1980
+27. Januar
 1980
-1980
-1986
-1992
-1987
-1981
-1997
-1996
-1980
-1987
+8. Oktober
 1991
-1980
-1995
-1980
-1997
-1980
-1980
-1980
-1980
-1980
-1981
-1991
-1980
-1994
-1999
-1985
-1982
-1980
-1980
-1991
+9. Oktober
 1998
+27. Januar
 1980
+30. April
 1998
+27. Januar
 1980
+3. Juni
 1993
-1985
+28. September 1985
+10. März
 1990
+14. Februar
 1992
-31
+22. Juni
+2003
+22. September 1983
+26. August
+1994
+14. Oktober
+2005
+30. September 1998
+27. Januar
+1980
+27. Januar
+1980
+17. November 1991
+27. Januar
+1980
+25. Februar
+1993
+15. Juni
+1988
+7. Juni
+2001
+16. Oktober
+1998
+27. Januar
+1980
+27. Januar
+1980
+9. Mai
+1985
+27. Januar
+1980
+27. Januar
+1980
+17. November 1990
+27. Januar
+1980
+27. August
+1980
+27. Januar
+1980
+14. Oktober
+2000
+27. Januar
+1980
+1. August
+1990
+7. März
+2004
+2. Februar
+1980
+29. Mai
+1986
+8. September 1989
+14. Mai
+2003
+27. Januar
+1980
+6. Juni
+1990
+11. Mai
+1986
+33
 
 0.111
-
-Vertragsstaaten
 
 Recht der Verträge
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Luxemburg
-25. Mai
-Malawi
-23. August
-Malaysia
-27. Juli
-Mali
-31. August
-Marokko*
-26. September
-Mauritius
-18. Januar
-Mazedonien
-8. Juli
-Mexiko
-25. September
-Moldau
-26. Januar
-Mongolei*
-16. Mai
-Mosambik
-8. Mai
-Myanmar
-16. September
-Nauru
-5. Mai
-Neuseeland*
-4. August
-9. April
-Niederlande*
-Niger
-27. Oktober
-Nigeria
-31. Juli
-Oman*
-18. Oktober
-Österreich*
-30. April
-Panama
-28. Juli
-Paraguay
-3. Februar
-Peru*
-14. September
-Philippinen
-15. November
-Polen
-2. Juli
-Ruanda
-3. Januar
-Russland*
-29. April
-Salomoninseln
-9. August
-Saudi-Arabien*
-14. April
-Schweden*
-4. Februar
-Schweiz
-7. Mai
-Senegal
-11. April
-Serbien und Montenegro
-12. März
-Slowakei
-28. Mai
-Slowenien
-6. Juli
-Spanien*
-16. Mai
-St. Vincent und die Grenadinen 27. April
-Sudan
-18. April
-Suriname
-31. Januar
-Syrien*
-2. Oktober
-Tadschikistan
-6. Mai
-Tansania*
-12. April
-Togo
-28. Dezember
-Tschechische Republik
-22. Februar
-Tunesien*
-23. Juni
-32
-
-In-Kraft-Treten
-
-2003
-1983 B
-1994 B
-1998 B
-1972
-1973 B
-1999 N
-1974
-1993 B
-1988 B
-2001 B
-1998 B
-1978 B
-1971
-1985 B
-1971 B
-1969
-1990 B
-1979 B
-1980 B
-1972 B
-2000
-1972
-1990 B
-1980 B
-1986 B
-1989 B
-2003 B
-1975
-1990 B
-1986 B
-2001 N
-1993 N
-1992 N
-1972 B
-1999 B
-1990
-1991 B
-1970 B
-1996 B
-1976 B
-1979 B
-1993 N
-1971 B
-
-22. Juni
-22. September
-26. August
-30. September
-27. Januar
-27. Januar
-17. November
-27. Januar
-25. Februar
-15. Juni
-7. Juni
-16. Oktober
-27. Januar
-27. Januar
-9. Mai
-27. Januar
-27. Januar
-17. November
-27. Januar
-27. August
-27. Januar
-14. Oktober
-27. Januar
-1. August
-2. Februar
-29. Mai
-8. September
-14. Mai
-27. Januar
-6. Juni
-11. Mai
-27. April
-1. Januar
-25. Juni
-27. Januar
-27. Mai
-18. Mai
-2. März
-27. Januar
-5. Juni
-27. Januar
-27. Januar
-1. Januar
-27. Januar
-
-2003
-1983
-1994
-1998
-1980
-1980
-1991
-1980
-1993
-1988
-2001
-1998
-1980
-1980
-1985
-1980
-1980
-1990
-1980
-1980
-1980
-2000
-1980
-1990
-1980
-1986
-1989
-2003
-1980
-1990
-1986
-1992
-1993
-1991
-1980
-1999
-1990
-1991
-1980
-1996
-1980
-1980
-1993
-1980
-
-0.111
-
-Wiener Übereink.
-
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Serbien und Montenegro
+Slowakei
+Slowenien
+Spanien*
+St. Vincent und die Grenadinen
+Sudan
+Suriname
+Syrien*
+Tadschikistan
+Tansania*
+Togo
+Tschechische Republik
+Tunesien*
 Turkmenistan
 Ukraine*
 Ungarn*
 Uruguay
 Usbekistan
-Vereinigtes Königreich*
+Vereinigtes Königreich* **
 Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+12. März
+2001 N
+28. Mai
+1993 N
+6. Juli
+1992 N
+16. Mai
+1972 B
+27. April
+1999 B
+18. April
+1990
+31. Januar
+1991 B
+2. Oktober
+1970 B
+6. Mai
+1996 B
+12. April
+1976 B
+28. Dezember 1979 B
+22. Februar
+1993 N
+23. Juni
+1971 B
 4. Januar
+1996 B
 14. Mai
+1986 B
 19. Juni
+1987 B
 5. März
+1982
 12. Juli
+1995 B
 25. Juni
+1971
 10. Oktober
-10. Dezember
-28. Dezember
+2001 B
+10. Dezember 1971 B
+28. Dezember 1976 B
+
+27. April
+1992
+1. Januar
+1993
+25. Juni
+1991
+27. Januar
+1980
+27. Mai
+1999
+18. Mai
+1990
+2. März
+1991
+27. Januar
+1980
+5. Juni
+1996
+27. Januar
+1980
+27. Januar
+1980
+1. Januar
+1993
+27. Januar
+1980
+3. Februar
+1996
+13. Juni
+1986
+19. Juli
+1987
+4. April
+1982
+11. August
+1995
+27. Januar
+1980
+9. November 2001
+27. Januar
+1980
+27. Januar
+1980
 
 *
+**
 
-In-Kraft-Treten
+34
 
-1996 B
-1986 B
-1987 B
-1982
-1995 B
-1971
-2001 B
-1971 B
-1976 B
-
-3. Februar
-13. Juni
-19. Juli
-4. April
-11. August
-27. Januar
-9. November
-27. Januar
-27. Januar
-
-1996
-1986
-1987
-1982
-1995
-1980
-2001
-1980
-1980
-
+Vorbehalte und Erklärungen.
+Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-33
-
-0.111
-
-34
-
-Recht der Verträge
