@@ -4,8 +4,8 @@ sr: "0.131.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/96"
 title: "Protocollo n. 2 del 5 maggio 1998 alla Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali relativo alla cooperazione interterritoriale"
 lang: "it"
-version: "2003-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20030527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20030527-it-pdf-a.pdf"
+version: "2006-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20060130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20060130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 4 ottobre 20022
 Strumento di ratifica depositato dalla Svizzera il 26 febbraio 2003
 Entrato in vigore per la Svizzera il 27 maggio 2003
 
-(Stato 17 febbraio 2004)
+(Stato 11 aprile 2006)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa firmatari del presente Protocollo n. 2 alla
@@ -45,7 +45,7 @@ hanno concordato le seguenti disposizioni:
 
 RU 2004 833; FF 2002 2829
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell'ediz. franc. della
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
 RU 2004 831
@@ -177,58 +177,79 @@ Stato invitato ad aderire al presente Protocollo.
 
 Collettività o autorità territoriali – Prot. agg. n. 2
 
-Campo d’applicazione del protocollo il 10 settembre 2003
-Stati contraenti
+Campo di applicazione il 30 gennaio 20065
+Stati partecipanti
 
 Ratifica
-Firma senza riserva di
-ratifica (F)
+Firmato senza riserva
+di ratificazione (F)
 
 Albaniaa
-Germaniab c
+Armeniaa
+Azerbaigianb
+Bulgariab
+Germaniab
 Lituaniaa
 Lussemburgoa
-Moldaviab
-Paesi Bassid
-Sveziab c
-Svizzerac
-Slovacchiac
+Moldova
+Paesi Bassic
+Slovacchiab
+Sloveniaa
+Sveziab
+Svizzerab
+Ucrainaa
 
 11 dicembre
+31 ottobre
+30 marzo
+30 giugno
 2 ottobre
 26 novembre
 2 luglio
 27 giugno
 11 agosto
+31 ottobre
+17 settembre
 5 maggio
 26 febbraio
-31 ottobre
-
-a
+4 novembre
 
 Entrata in vigore
 
 2001
+2003
+2004
+2005
 2001 F
 2002
 1999
 2001 F
 1999
+2000
+2003
 1998 F
 2003
-2000
+2004
 
 12 marzo
+1° febbraio
+1° luglio
+1° ottobre
 3 gennaio
 27 febbraio
 1° febbraio
 28 settembre
 1° febbraio
 1° febbraio
-27 maggio
+18 dicembre
 1° febbraio
+27 maggio
+5 febbraio
 
 2002
+2004
+2004
+2005
 2002
 2003
 2001
@@ -237,33 +258,25 @@ Entrata in vigore
 2001
 2003
 2001
+2003
+2005
 
-Dichiarazioni, vedi qui appresso.
+a
 
-Dichiarazioni
-Albania
-Conformemente all’articolo 6 paragrafo 1 del Protocollo n. 2, tale Parte contraente
-ha dichiarato che essa applicherà le disposizioni degli articoli 4 e 5 del Protocollo
-aggiuntivo.
-Germania
-Conformemente all’articolo 6 paragrafo 1 del Protocollo n. 2, tale Parte contraente
-ha dichiarato che essa applicherà soltanto le disposizioni dell’articolo 4 del Protocollo aggiuntivo.
-Lituania
-Stessa dichiarazione dell'Albania.
-Lussemburgo
-Stessa dichiarazione dell'Albania.
-Moldavia
-Paesi Bassi
-Il Protocollo n. 2 si applica al Regno in Europa.
-Svezia
-Stessa dichiarazione della Germania.
-Svizzera
-Stessa dichiarazione della Germania.
+Conformemente all’art. 6 par. 1 del Protocollo n. 2, questa Parte contraente ha dichiarato
+che applicherà le disposizioni degli art. 4 e 5.
+b Conformemente all’art. 6 par. 1 del Protocollo n. 2, questa Parte contraente ha dichiarato
+che applicherà le sole disposizioni dell’art. 4.
+c Il Protocollo n. 2 si applica al Regno in Europa.
+
+5
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 5
 
 0.131.12
-Slovacchia
-Stessa dichiarazione della Germania.
 
 6
 
