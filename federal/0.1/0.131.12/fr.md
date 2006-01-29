@@ -4,8 +4,8 @@ sr: "0.131.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/96"
 title: "Protocole n<sup>o</sup> 2 du 5 mai 1998 à la Convention-cadre européenne sur la coopération transfrontalière des collectivités ou autorités territoriales relatif à la coopération interterritoriale"
 lang: "fr"
-version: "2003-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20030527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20030527-fr-pdf-a.pdf"
+version: "2006-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20060130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20060130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 4 octobre 20021
 Instrument de ratification déposé par la Suisse le 26 février 2003
 Entré en vigueur pour la Suisse le 27 mai 2003
 
-(Etat le 17 février 2004)
+(Etat le 11 avril 2006)
 
 Préambule
 Les Etats membres du Conseil de l’Europe signataires du présent Protocole no 2 à la
@@ -109,8 +109,7 @@ de ratification, d’acceptation ou d’approbation.
 
 (2) Un Etat membre du Conseil de l’Europe ne peut signer le présent Protocole sans
 réserve de ratification, d’acceptation ou d’approbation, ou déposer un instrument de
-ratification, d’acceptation ou d’approbation, s’il n’a pas déjà déposé ou s’il ne
-dépose pas simultanément un instrument de ratification, d’acceptation ou d’approbation de la Convention-cadre.
+ratification, d’acceptation ou d’approbation, s’il n’a pas déjà déposé ou s’il ne dépose pas simultanément un instrument de ratification, d’acceptation ou d’approbation de la Convention-cadre.
 (3) Les instruments de ratification, d’acceptation ou d’approbation seront déposés
 près le Secrétaire Général du Conseil de l’Europe.
 Art. 9
@@ -168,94 +167,110 @@ certifiée conforme à chacun des Etats membres du Conseil de l’Europe et à t
 invité à adhérer au présent Protocole.
 (Suivent les signatures)
 
-Champ d’application du protocole le 10 septembre 2003
+4
+
+0.131.12
+
+des collectivités ou autorités territoriales - Prot. N°2
+
+Champ d'application le 30 janvier 20064
 Etats parties
 
 Ratification
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
-Albanie*
-Allemagne*
-Lituanie*
-Luxembourg*
+Entrée en vigueur
+
+Albanie a
+Allemagne b
+Arménie a
+Azerbaïdjan b
+Bulgarie b
+Lituanie a
+Luxembourg a
 Moldova
-Pays-Bas*
-Slovaquie*
-Suède*
-Suisse*
+Pays-Bas c
+Slovaquie b
+Slovénie a
+Suède b
+Suisse b
+Ukraine a
 
 11 décembre
 2 octobre
+31 octobre
+30 mars
+30 juin
 26 novembre
 2 juillet
 27 juin
 11 août
 31 octobre
+17 septembre
 5 mai
 26 février
-
-*
-
-4
-
-Déclarations, voir ci-après.
-
-Entrée en vigueur
-
-2001
-2001 Si
-2002
-1999
-2001 Si
-1999
-2000
-1998 Si
-2003
+4 novembre
 
 12 mars
 3 janvier
+1er février
+1er juillet
+1er octobre
 27 février
 1er février
 28 septembre
 1er février
 1er février
+18 décembre
 1er février
 27 mai
+5 février
+
+2001
+2001 Si
+2003
+2004
+2005
+2002
+1999
+2001 Si
+1999
+2000
+2003
+1998 Si
+2003
+2004
 
 2002
 2002
+2004
+2004
+2005
 2003
 2001
 2001
 2001
 2001
+2003
 2001
 2003
+2005
 
-des collectivités ou autorités territoriales - Prot. N°2
+a
 
-0.131.12
+Conformément à l’art. 6, par. 1, du Protocole n° 2, cette Partie contractante a déclaré qu’elle
+appliquera les dispositions des art. 4 et 5.
+Conformément à l’art. 6, par. 1, du Protocole n° 2, cette Partie contractante a déclaré qu’elle
+appliquera les seules dispositions de l’art. 4.
+c Le Protocole n° 2 s'applique au Royaume en Europe.
+b
 
-Déclarations
-Albanie
-Conformément à l’art. 6, par. 1, du Protocole no 2, cette Partie contractante a déclaré
-qu’elle appliquera les dispositions des art. 4 et 5 du Protocole additionnel.
-Allemagne
-Conformément à l’art. 6, par. 1, du Protocole no 2, cette Partie contractante a déclaré
-qu’elle appliquera les seules dispositions de l’art. 4 du Protocole additionnel
-Lituanie
-Même déclaration que l'Albanie.
-Luxembourg
-Même déclaration que l'Albanie.
-Pays-Bas
-Le Protocole no 2 s’applique au Royaume en Europe.
-Slovaquie
-Même déclaration que l'Allemagne.
-Suède
-Même déclaration que l'Allemagne.
-Suisse
-Même déclaration que l'Allemagne.
+4
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 5
 
