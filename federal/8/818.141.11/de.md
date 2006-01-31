@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Verordnung des EDI vom 13. Januar 1999 über Arzt- und Labormeldungen"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20040101-de-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20060201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 818.141.11
 
-vom 13. Januar 1999 (Stand am 30. Dezember 2003)
+vom 13. Januar 1999 (Stand am 31. Januar 2006)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 3 Absatz 3 der Melde-Verordnung vom 13. Januar 19992,
@@ -46,17 +46,25 @@ Ergänzungsmeldungen
 
 Die Ergänzungsmeldungen, welche die Kantonsärztinnen oder Kantonsärzte nach
 einer Erst- oder Labormeldung bei den Ärztinnen oder Ärzten einholen, sind in Anhang 4 aufgeführt.
+Art. 4a3
+
+Übergangsbestimmung zur Änderung vom 16. Januar 2006
+
+Für alle Ärztinnen und Ärzte sowie die Laboratorien gilt bis zum 30. September
+2006 hinsichtlich derjenigen Beobachtungen, die gemäss den Anhängen 2 und 3
+innert zwei Stunden zu melden sind, eine Meldefrist von einem Tag.
 Art. 5
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 1999 in Kraft.
-
 AS 1999 1100
 1
 Fassung gemäss Ziff. I der V des EDI vom 15. Dez. 2003 (AS 2003 5205).
 2
 SR 818.141.1
+3
+Eingefügt durch Ziff. I der V des EDI vom 16. Jan. 2006 (AS 2006 105).
 
 1
 
@@ -64,11 +72,11 @@ SR 818.141.1
 
 Krankheitsbekämpfung
 
-Anhang 13
+Anhang 14
 (Art. 1)
 
 Personenidentifizierende Meldungen
-(Stand Januar 2004)
+(Stand Februar 2006)
 Liste der Meldungen, bei denen Ärztinnen oder Ärzte und Laboratorien immer personenidentifizierende Angaben (mit Name und Vorname der betroffenen Person)
 machen müssen.
 Arzt-Erstmeldung
@@ -78,6 +86,10 @@ Labormeldung
 – Anthrax
 
 – Bacillus anthracis
+
+– Botulismus
+
+– Clostridium botulinum
 
 – Creutzfeldt-Jakob-Krankheit
 
@@ -91,32 +103,45 @@ Labormeldung
 
 – Haemophilus influenzae
 
-– Invasive Meningokokkenerkrankung
+– Gonorrhoe
 
-– Neisseria meningitidis
+– Neisseria gonorrhoeae
 
-– Klinischer Verdacht auf
-– Botulismus
-– Poliomyelitis
-– Tollwut
+– Invasive Meningokokken-Erkrankung – Neisseria meningitidis
+– Influenza A HxNy (neuer Subtyp)
 
-– Clostridium botulinum
-– Poliovirus
-– Rabiesvirus
+– Influenza A-Virus (neuer Subtyp,
+HxNy)
 
 – Masern
 
 – Masernvirus
 
+– Pest
+
+– Yersinia pestis
+
 – Pocken (Variola/Vaccinia)
 
 – Pockenviren (Variola/Vaccinia)
 
-– SARS (Schweres Akutes Respiratori- – SARS-Coronavirus
-sches Syndrom)
+– Poliomyelitis
+
+– Poliovirus
+
+– SARS (Schweres Akutes Respiratoris- – SARS-Coronavirus
+ches Syndrom)
+– Syphilis
+
+– Treponema pallidum
+
+– Tollwut
+
+– Rabiesvirus
+
 – Tuberkulose
 
-– Mycobacterium tuberculosisKomplex
+– Mycobacterium tuberculosis-Komplex
 
 – Tularämie
 
@@ -126,42 +151,105 @@ sches Syndrom)
 Fieber/Gelbfieber
 
 – Hämorrhagische Fieberviren
+
+4
+
+2
+
+Fassung gemäss Ziff. II der V des EDI vom 16. Jan. 2006 (AS 2006 105).
+
+818.141.11
+
+Arzt- und Labormeldungen
+
+Arzt-Erstmeldung
+
+Labormeldung
+
 – Hepatitis-A-Virus
 – Hepatitis-B-Virus
 – Hepatitis-C-Virus
 – Legionella
 – Salmonella
+– West-Nile-Virus
 
 3
 
-2
-
-Fassung gemäss Ziff. II der V des EDI vom 15. Dez. 2003 (AS 2003 5205).
-
-Arzt- und Labormeldungen
-
 818.141.11
-Anhang 24
+
+Krankheitsbekämpfung
+
+Anhang 25
 (Art. 2)
 
 Erstmeldungen durch Ärztinnen und Ärzte
-(Stand Januar 2004)
-Liste der Beobachtungen, die Ärztinnen oder Ärzte von sich aus an die zuständigen
-Kantonsärztinnen oder Kantonsärzte melden müssen.
+(Stand Februar 2006)
+Liste der Beobachtungen, welche die in Spitälern tätigen Ärztinnen oder Ärzte von
+sich aus den zuständigen Kantonsärztinnen oder Kantonsärzten melden müssen.
+Was
+
+Meldekriterien und benötigte Zusatzangaben
+
+Innert zwei Stunden melden; telefonisch
+Anthrax
+
+Klinischer Verdacht nach Rücksprache* und Veranlassung einer erregerspezifischen Labordiagnostik.
+
+Botulismus
+
+Klinischer Verdacht mit Veranlassung einer Labordiagnostik bei hospitalisierten Patienten.
+
+Influenza A HxNy
+(neuer Subtyp)
+
+Klinischer Verdacht nach Rücksprache* und Veranlassung einer erregerspezifischen Labordiagnostik;
+Epidemiologischer Link.
+
+Pest
+
+Klinischer Verdacht nach Rücksprache* und Veranlassung einer erregerspezifischen Labordiagnostik.
+
+Pocken
+
+Klinischer Verdacht nach Rücksprache* und Veranlassung einer erregerspezifischen Labordiagnostik.
+
+SARS (Schweres
+Akutes Respiratorisches
+Syndrom)
+
+Klinischer Verdacht nach Rücksprache* und Veranlassung einer erregerspezifischen Labordiagnostik;
+Epidemiologischer Link.
+
+Virale hämorrhagische
+Fieber: Ebola, Marburg,
+Krim-Kongo-Fieber,
+Lassa- und andere
+Arenaviren
+
+Klinischer Verdacht nach Rücksprache* und Veranlassung einer erregerspezifischen Labordiagnostik.
+
+*
+
+mit einer Kollegin/einem Kollegen mit einem FMH Facharzt-Titel in Infektiologie
+(oder Tropen- und Reisemedizin)
+
+5
+
+Fassung gemäss Ziff. II der V des EDI vom 16. Jan. 2006 (AS 2006 105).
+
+4
+
+818.141.11
+
+Arzt- und Labormeldungen
+
+Liste der Beobachtungen, die Ärztinnen oder Ärzte von sich aus den zuständigen
+Kantonsärztinnen oder Kantonsärzten melden müssen.
 Was
 
 Meldekriterien und benötigte Zusatzangaben
 
 Innerhalb eines Tages melden
-Anthrax
-
-Klinischer Verdacht: Symptome (Haut, respiratorisch,
-gastrointestinal), Hinweis auf Exposition.
-
-Botulismus
-
-Klinischer Verdacht.
-
 Diphtherie
 
 Antitoxingabe.
@@ -174,76 +262,56 @@ Trias: 1. Fieber, 2. Halsweh, 3. inspiratorischer Stridor
 Häufung
 
 ≥ 2 unerwartete (wegen Saison, Person u.a.) oder
-bedrohliche Fälle vom gleichen Ort, auch wenn der Erreger
-nicht meldepflichtig ist.
+bedrohliche Fälle vom gleichen Ort, auch wenn der
+Erreger nicht meldepflichtig ist.
 
-Pocken
-(Variola/Vaccinia)
+Masern
 
-Klinischer Verdacht.
+Trias: 1. Fieber, 2. makulopapulöses Exanthem,
+3. Husten, Rhinitis oder Konjunktivitis.
 
 Poliomyelitis
 
 Klinischer Verdacht.
 
-Rabies
+Tollwut
 
 Klinischer Verdacht.
-
-SARS (Schweres
-Akutes Respiratorisches Syndrom)
-
-Klinischer Verdacht; Symptome (Fieber, Atembeschwerden).
 
 Tularämie
 
 Klinischer Verdacht.
 
-Verdacht auf invasive Meningismus oder Störung der Gerinnung (insbesondere
-Hautblutungen) oder anderer Organsysteme
-Meningokokken(z. B. Bewusstseinstrübung, Blutdruckabfall).
-erkrankung
-Virale hämorrhagische Trias: 1. Aufenthalt in Endemiegebiet vor ≤ 3 Wochen oder
-Fieber/Gelbfieber
-bioterroristischer Verdacht, 2. Fieber ohne Malaria,
-3. Petechien oder Hauteruptionen oder Zeichen eines
-schweren Verlaufs. Diagnose und besuchte Länder angeben.
+Verdacht auf invasive
+MeningokokkenErkrankung
 
-4
+Meningismus oder Störung der Gerinnung
+(insbesondere Hautblutungen) oder anderer Organsysteme (z.B. Bewusstseinstrübung, Blutdruckabfall).
 
-Fassung gemäss Ziff. II der V des EDI vom 15. Dez. 2003 (AS 2003 5205).
+Gelbfieber- und andere
+(als oben erwähnte)
+Hämorrhagische
+Fieberviren
 
-3
-
-818.141.11
-
-Was
-
-Krankheitsbekämpfung
-
-Meldekriterien und benötigte Zusatzangaben
+Klinischer Verdacht. Diagnose und besuchte Länder
+angeben.
 
 Innerhalb einer Woche melden
 AIDS
 
-Pos. HIV-Test und erste AIDS-definierende Krankheit nach
-Eurokriterien, sowie jeden AIDS-Todesfall.
+Pos. HIV-Test und erste AIDS-definierende Krankheit
+nach Eurokriterien, sowie jeden AIDS-Todesfall.
 
 Creutzfeldt-JakobKrankheit
 
-Stationär-neurologisch abgeklärt
-und nach Eurokriterien für sporadische CJD: 1. progressive
-Demenz, 2. EEG-Befund, 3. ≥ 2 von 4 klinischen Zeichen.
+Stationär-neurologisch abgeklärt und nach Eurokriterien
+für sporadische CJD: 1. progressive Demenz,
+2. EEG-Befund, 3. ≥ 2 von 4 klinischen Zeichen.
 
 Malaria
 
-Fieber und pos. Malariatest
-(mikroskopisch oder Schnelltest).
-
-Masern
-
-Trias: 1. Fieber, 2. makulopapulöses
-Exanthem, 3. Husten, Rhinitis oder Konjunktivitis.
+Fieber und pos. Malariatest (mikroskopisch oder
+Schnelltest).
 
 Röteln
 
@@ -256,69 +324,141 @@ Klinische Diagnose.
 
 Tuberkulose
 
-Beginn einer Behandlung mit
-≥ 3 verschiedenen Antituberkulotika oder kultureller Nachweis von Mykobakterien des M. tuberculosis-Komplexes
-(präventive Chemotherapie oder pos. Tuberkulinreaktion
-nicht melden).
-
-4
+Beginn einer Behandlung mit ≥ 3 verschiedenen Antituberkulotika oder kultureller Nachweis von Mykobakterien des M. tuberculosis-Komplexes (präventive
+Chemotherapie oder pos. Tuberkulinreaktion nicht
+melden).
+5
 
 818.141.11
 
-Arzt- und Labormeldungen
+Krankheitsbekämpfung
 
-Anhang 35
+Anhang 36
 (Art. 3)
 
 Labormeldungen
-(Stand Januar 2004)
+(Stand Februar 2006)
 Liste der Beobachtungen, die Laboratorien von sich aus den zuständigen Kantonsärztinnen oder Kantonsärzten und dem BAG melden müssen.
 Methodea
 
 Kommentar und benötigte Zusatzangaben
 
-Innerhalb eines Tages melden
+Innert zwei Stunden melden; telefonisch
 B. anthracis
 
-C
+C GA
 
-Entnahmedatum, Material, PCR.
+S
 
 C. botulinum
 
 C
 
+Hämorrhagische Fieberviren (Ebola, Marburg,
+Krim-Kongo-Fieber,
+Lassa- und andere
+Arenaviren)
+
+C GA
+
+Influenza-A-Virus
+(neuer Subtyp mit
+pandemischem
+Potential, HxNy)
+
+C GA
+
+Pockenviren
+(Variola/Vaccinia)
+
+C G
+
+E S
+
+Entnahmedatum, Material, Titeranstieg.
+
+SARS-Coronavirus
+
+C G
+
+S
+
+Entnahmedatum, Material; sowohl
+positive (innert 2 Std.) wie auch negative Laborresultate (innerhalb eines
+Tages) sind zu melden; Proben sind an
+das vom BAG bezeichnete Referenzzentrum zu senden.
+
+Y. pestis
+
+C GA
+
+S
+
+Serologische Methode, IgM, Titeranstieg IgG > 4× oder Serokonversion,
+Entnahmedatum, Material.
+
+A
+
+Entnahmedatum, Material.
 Entnahmedatum, Material, Typ,
 Toxin-Nachweis.
 
+S
+
+IgM oder Serokonversion; Erreger,
+Entnahmedatum.
+
+Entnahmedatum, Material, Typ; Proben
+sind an das vom BAG bezeichnete
+Referenzzentrum zu senden.
+
+Innerhalb eines Tages melden
 C. diphtheriae
 
 C
-
-Entnahmedatum, Material, Methode, Typ,
-Toxinnachweis.
 
 F. tularensis
 
 C G
 
+6
+
+6
+
+Entnahmedatum, Material, Methode,
+Typ, Toxinnachweis.
 S
 
 Entnahmedatum, Material, serologische
 Methode, Resultat.
 
+Fassung gemäss Ziff. II der V des EDI vom 16. Jan. 2006 (AS 2006 105).
+
+818.141.11
+
+Arzt- und Labormeldungen
+
+Methodea
+
+Gelbfieber- und andere
+(als oben erwähnte)
 Hämorrhagische
 Fieberviren
 
 C G
 
+Kommentar und benötigte Zusatzangaben
+
 S
+
+Häufungb
 
 IgM oder Serokonversion, Erreger,
 Entnahmedatum.
-Einzelheiten: was, wer, wieviel, seit wann.
 
-Häufungb
+Einzelheiten: was, wer, wieviel, seit
+wann.
+
 H. influenzae
 
 C
@@ -333,54 +473,77 @@ C G
 Nur von normalerweise sterilem Ort;
 Entnahmedatum, Material, Serogruppe.
 
-Pockenviren
-(Variola/
-Vaccinia)
+Masernvirus
 
-G
+C GA
+
+S
+
+IgM, Titeranstieg > 4×, Serokonversion;
+Entnahmedatum, serologische Methode.
 
 Poliovirus
 
 C G
 
+S
+
+Titeranstieg > 4×, Serokonversion;
+Entnahmedatum.
+
 Rabiesvirus
 
 C
-
-SARS-Coronavirus
-
-C G
 
 V. cholerae
 
 C
 
-Y. pestis
+Innerhalb einer Woche melden
+Brucella
 
 C
 
-5
+Entnahmedatum, Species, Material,
+Resultat.
 
-E
+Campylobacter
 
-Entnahmedatum, Material, Titeranstieg;
-Proben sind an das vom BAG bezeichnete
-Referenzzentrum zu senden.
+C
+
+Entnahmedatum, Species.
+
+C. trachomatis
+
+C GA
+
+Nur von Genitaltrakt; Entnahmedatum,
+Material, Methode.
+
+Hepatitis-A-Virus
+
 S
 
-Titeranstieg > 4x, Serokonversion,
+Anti-HAV-IgM; Entnahmedatum.
+
+Hepatitis-B-Virus
+
+A
+
+S
+
+HBsAg und/oder anti-HBc-IgM;
 Entnahmedatum.
 
+Hepatitis-C-Virus
+
+GA
+
 S
 
-Entnahmedatum, Material; sowohl positive
-wie auch negative Laborresultate sind zu
-melden; Proben sind an eines der vom BAG
-bezeichneten Referenzzentren zu senden.
+Anti-HCV mit positivem Bestätigungstest und/oder PCR und/oder CoreAntigen; Entnahmedatum, Methode.
 
-Fassung gemäss Ziff. II der V des EDI vom 15. Dez. 2003 (AS 2003 5205).
-
-5
+7
 
 818.141.11
 
@@ -388,64 +551,31 @@ Krankheitsbekämpfung
 
 Methodea
 
-Kommentar und benötigte Zusatzangaben
-
-Innerhalb einer Woche melden
-Brucella
-
-C
-
-Entnahmedatum, Species, Material, Resultat.
-
-Campylobacter
-C. trachomatis
-
-C
-C G A
-
-Entnahmedatum, Species.
-Nur von Genitaltrakt. Entnahmedatum,
-Material, Methode.
-
-Hepatitis-A-Virus
-
-S
-
-Anti-HAV-IgM, Entnahmedatum.
-
-S
-
-HBsAg und/oder anti-HBc-IgM,
-Entnahmedatum.
-
-G
-
-S
-
-anti-HCV und positiver Bestätigungstest.
-Entnahmedatum, Methode.
-
 HIV
 
-C G A
+Kommentar und benötigte Zusatzangaben
+
+C GA
 
 S
 
-Gemäss Testkonzept (Bulletin BAG 1998,
-Nr. 18: 7–11 und 1999, Nr. 48: 890–892),
-Typ.
+Bestätigungslabors: Gemäss Testkonzept (Bulletin BAG 1998, Nr. 18: 7–11;
+1999, Nr. 48: 890–892 und 2004, Nr.
+10: 168-170), Typ.
+Screeninglabors: Auf den 31. Januar des
+Folgejahres dem BAG melden: Anzahl
+aller während des Jahres durchgeführten
+Tests, davon Anzahl reaktiver Tests,
+davon Anzahl bestätigt positiver Tests.
+Statistik über diagnostische Tests (ohne
+Blutspende) und Tests im Rahmen der
+Blutspende getrennt aufführen.
 
-Influenzavirus
+Influenzaviren (saisonale, C G A
+nicht-pandemische Typen
+und Subtypen)
 
-C
-
-Hepatitis-B-Virus
-
-A
-
-Hepatitis-C-Virus
-
-A
+S
 
 Entnahmedatum, Material, Typ.
 
@@ -462,26 +592,28 @@ Liquor bei Verdacht auf CJD.
 
 Legionella
 
-C G A
+C GA
 
-S
-
-L. monocytogenes C
-
-Entnahmedatum, Material, serologische
-Methode, Antikörper-Titer, Species, PCR.
-Entnahmedatum, Material.
-
-Masernvirus
-
-C G A
-
-M. tuberculosisKomplex
+L. monocytogenes
 
 C
 
-Entnahmedatum, Material, Species, Nachweis
-säurefester Stäbchen im Sputum, Resistenzprüfung.
+S
+
+Entnahmedatum, Material, serologische
+Methode, Antikörper-Titer, Species,
+PCR.
+Auf den 31. Januar des Folgejahres dem
+BAG melden: Anzahl aller während des
+Jahres durchgeführten Tests (nach
+Methode und Entnahmematerial), davon
+Anzahl positiver Tests.
+Entnahmedatum, Material.
+
+M. tuberculosis-Komplex C
+
+Nachweis säurefester Stäbchen im
+Sputum, Resistenzprüfung; Entnahmedatum, Material, Species.
 
 N. gonorrhoeae
 
@@ -493,7 +625,8 @@ Salmonella
 
 C
 
-Entnahmedatum, Material, Species, Typ.
+Entnahmedatum, Material, Species,
+Typ.
 
 Shigella
 
@@ -505,63 +638,82 @@ S. pneumoniae
 
 C G
 
-Nur von normalerweise sterilem Ort; Entnahmedatum, Material, Typ.
+Nur von normalerweise sterilem Ort;
+Entnahmedatum, Material, Typ.
 
-6
+T. pallidum
+
+G
+
+8
 
 S
 
-Entnahmedatum, serologische Methode, IgM,
-Titeranstieg > 4x, Serokonversion.
+Entnahmedatum, Material, serologische
+Methode, Antikörper-Titer
 
 818.141.11
 
 Arzt- und Labormeldungen
 
-Verotoxin-pos.
-EHEC
-Zeckenenzephalitisvirus
-a
-b
-
 Methodea
 
 Kommentar und benötigte Zusatzangaben
+
+Verotoxin-pos. EHEC
 
 C G
 
 Entnahmedatum, Methode, Serotyp,
 Toxintyp.
+
+West-Nile-Virus (WNV)
+
+G
+
+Zeckenenzephalitisvirus
+a
+b
+
 S
 
-Entnahmedatum, Methode, Resultat, IgM,
-Titeranstieg > 4x, Serokonversion.
+PCR; Gegebenenfalls: Unterscheidung
+WNV/Kunjiin, Angabe zur Abstammungslinie (I oder II) falls WNV.
+
+S
+
+IgM, Titeranstieg > 4×, Serokonversion;
+Entnahmedatum, Methode, Resultat.
 
 C=Kultur/Isolat; G=Genom (DNA/RNA); A=Antigen; E=Elektronenmikroskopie;
 S=Serologie.
 > 2 unerwartete (wegen Saison, Person u.a.) oder bedrohliche Fälle vom gleichen Ort,
 auch wenn der Erreger nicht meldepflichtig ist.
 
-7
+9
 
 818.141.11
 
 Krankheitsbekämpfung
 
-Anhang 46
+Anhang 47
 (Art. 4)
 
 Ergänzungsmeldungen durch Ärztinnen und Ärzte
-(Stand Januar 2004)
+(Stand Februar 2006)
 Liste der Ergänzungsmeldungen, die Kantonsärztinnen oder Kantonsärzte bei Ärztinnen oder Ärzten einholena.
 Nach Arzt-Erstmeldung
 
 Nach Labormeldung
 
-Innerhalb eines Tages
+Innerhalb eines Tages melden
 – Anthrax
 
 – Bacillus anthracis
+
+– Botulismus
+
+– Clostridium botulinum
 
 – Diphtherie
 
@@ -575,25 +727,33 @@ Innerhalb eines Tages
 
 – Häufung (wenn Abklärungsbedarf)
 
-– Invasive Meningokokkenerkrankung
+– Influenza A HxNy (neuer Subtyp)
 
-– Neisseria meningitidis
+– Influenza A-Virus (neuer Subtyp,
+HxNy)
 
-– Klinischer Verdacht auf
-– Botulismus
-– Poliomyelitis
-– Rabies
+– Invasive Meningokokken-Erkrankung – Neisseria meningitidis
+– Pest
 
-– Clostridium botulinum
-– Poliovirus
-– Rabiesvirus
+– Yersinia pestis
 
 – Pocken (Variola/Vaccinia)
 
 – Pockenviren (Variola/Vaccinia)
 
-– SARS (Schweres Akutes Respiratori- – SARS-Coronavirus
-sches Syndrom)
+– Poliomyelitis
+
+– Poliovirus
+
+– Rabies
+
+– Rabiesvirus
+
+– SARS (Schweres Akutes
+Respiratorisches Syndrom)
+
+– SARS-Coronavirus
+
 – Tularämie
 
 – Francisella tularensis
@@ -603,9 +763,8 @@ Fieber/Gelbfieber
 
 – Hämorrhagische Fieberviren
 – Vibrio cholerae
-– Yersinia pestis
 
-Innerhalb einer Woche
+Innerhalb einer Woche melden
 – AIDS
 
 – HI-Virus
@@ -618,21 +777,11 @@ Innerhalb einer Woche
 
 – Plasmodium
 
-– Masern
+7
 
-– Masernvirus
+10
 
-– Neurosyndrom mit Verdacht
-auf Tetanus
-– Tuberkulose
-
-6
-
-8
-
-– Mycobacterium tuberculosis-Komplex
-
-Fassung gemäss Ziff. II der V des EDI vom 15. Dez. 2003 (AS 2003 5205).
+Fassung gemäss Ziff. II der V des EDI vom 16. Jan. 2006 (AS 2006 105).
 
 818.141.11
 
@@ -642,24 +791,37 @@ Nach Arzt-Erstmeldung
 
 Nach Labormeldung
 
+– Masern
+
+– Masernvirus
+
+– Neurosyndrom mit Verdacht
+auf Tetanus
+– Tuberkulose
 – Röteln
+
+– Mycobacterium tuberculosis-Komplex
 – enterohämorrhagische Escherichia coli
 – Hepatitis-A-Virus
 – Hepatitis-B-Virus
 – Hepatitis-C-Virus
 – Legionella
+– Neisseria gonorrhoeae
 – Salmonella (para)typhi
 – Streptococcus pneumoniae
+– Treponema pallidum
+– West-Nile-Virus
 – Zeckenenzephalitisvirus
+
 a
 
 Im Fall von HIV schicken die Bestätigungslaboratorien das Ergänzungsformular an den
 auftraggebenden Arzt oder die auftraggebende Ärztin.
 
-9
+11
 
 818.141.11
 
-10
+12
 
 Krankheitsbekämpfung
