@@ -4,8 +4,8 @@ sr: "415.052.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/495"
 title: "Ordonnance du DDPS du 31 octobre 2001 concernant les produits et méthodes de dopage (Ordonnance sur les produits dopants)"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20050201-fr-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20060201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20060201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernant les produits et méthodes de dopage
 415.052.1
 
 (Ordonnance sur les produits dopants)
-du 31 octobre 2001 (Etat le 25 janvier 2005)
+du 31 octobre 2001 (Etat le 31 janvier 2006)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -124,66 +124,59 @@ I. Produits interdits dans tous les sports
 1. Agents anabolisants
 a. Stéroïdes anabolisants androgènes
 aa. Stéroïdes anabolisants exogènes
-18α-homo-17β-hydoxyestr-4ène-3-one
+1-androstènediol
+(5α-androst-1-ène-3β,17β-diol)
+1-androstènedione
+(5α-androst-1-ène-3,17-dione)
+bolandiol
+(19-norandrostènediol)
 bolastérone
 boldénone
 boldione
+(androsta-1,4-diène-3,17-dione)
 calustérone
 clostébol
 danazol
-déhydrochlorométhyltestostérone
-delta1-androstène-3,17-dione
-delta1-androstènediol
-delta1-dihydro-testostérone
+(17α-ethynyl-17β-hydroxyandrost-4eno[2,3-d]isoxazole)
+déhydrochlorméthyltestostérone
+(4-chloro-17β-hydroxy-17αmethylandrosta-1,4-dien-3-one)
+désoxyméthyltestostérone
+(17α-methyl-5α-androst-2-en-17β-ol)
 drostanolone
 éthylestrénol
+(19-nor-17α-pregn-4-en-17-ol)
 fluoxymestérone
-
 formébolone
 furazabol
+(17β-hydroxy-17α-methyl-5αandrostano[2,3-c]-furazan)
 gestrinone
-4-hydroxytestostérone
-4-hydroxy-19nortestostérone
+6
+
 mestanolone
 mestérolone
 méténolone
-methandiénone
+méthandiénone
+(17β-hydroxy-17α-methylandrosta-1,4diène-3-one)
 méthandriol
+méthastérone
+(2α,17α-dimethyl-5α-androstane-3-one17β-ol)
 méthyldiénolone
-méthyltrienolone
+(17β-hydroxy-17α-methylestra-4,9diène-3-one)
+méthyl-1-testostérone
+(17β-hydroxy-17α-methyl-5α-androst-1en-3-one)
+méthylnortestostérone
+(17β-hydroxy-17α-methylestr-4-en-3one)
+méthyltriénolone
+(17β-hydroxy-17α-methylestra-4,9,11triène-3-one)
 méthyltestostérone
 mibolérone
-
 nandrolone
 19-norandrostènedione
-19-norandrostènediol
-norboléthone
-norclostébol
-noréthandrolone
-oxabolone
-oxandrolone
-oxymestérone
-oxymétholone
-quinbolone
-stanozolol
-stenbolone
-tétrahydrogestrinone
-trenbolone
+(estr-4-ène-3,17-dione)
+norbolétone
 
-ab. Stéroïdes anabolisants endogènes
-androstènediol (androst-5-ène-3β,17β-diol)
-
-dihydrotestostérone
-
-androstènedione (androst-4-ène-3,17-dione)
-
-testostérone
-
-déhydroépiandrostérone (DHEA)
-
-6
-
-Nouvelle teneur selon le ch. II de l’O du DDPS du 11 janv. 2005 (RO 2005 259).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 21 déc. 2005, en vigueur depuis le
+1er fév. 2006 (RO 2006 69 199).
 
 3
 
@@ -191,7 +184,40 @@ Nouvelle teneur selon le ch. II de l’O du DDPS du 11 janv. 2005 (RO 2005 259).
 
 Gymnastique et sports
 
-ac. Les métabolites ou isomères suivants
+4-hydroxytestostérone
+(4,17β-dihydroxyandrost-4-en-3-one)
+
+norclostébol
+
+noréthandrolone
+oxabolone
+stenbolone
+oxandrolone
+1-testostérone
+oxymestérone
+(17β-hydroxy-5α-androst-1-ène-3-one)
+oxymétholone
+tétrahydrogestrinone
+prostanozol
+([3,2-c]pyrazole-5α-etioallocholane-17β- (18a-homo-pregna-4,9,11-triène-17β-ol3-one)
+tetrahydropyranol)
+trenbolone
+quinbolone
+stanozolol
+ab. Stéroïdes anabolisants endogènes
+androstènediol
+(androst-5-ène-3β,17β-diol)
+androstènedione
+(androst-4-ène-3,17-dione)
+
+dihydrotestostérone
+(17β-hydroxy-5α-androstan-3-one)
+prastérone
+(déhydroépiandrostérone, DHEA)
+
+testostérone
+
+ac. Les métabolites et isomères suivants
 5α-androstane-3α,17α-diol
 5α-androstane-3α,17β-diol
 5α-androstane-3β,17α-diol
@@ -203,24 +229,33 @@ androst-5-ène-3α,17α-diol
 androst-5-ène-3α,17β-diol
 
 androst-5-ène-3β,17α-diol
-4-androstènediol (androst-4-ène-3β,17β-diol)
-5-androstènedione (androst-5-ène-3,17-dione)
+4-androstènediol
+(androst-4-ène-3β,17β-diol)
+5-androstènedione
+(androst-5-ène-3,17-dione)
 epi-dihydrotestostérone
 3α-hydroxy-5α-androstane-17-one
-3β-Hydroxy-5α-androstane-17-one
+3β-hydroxy-5α-androstane-17-one
 19-norandrostérone
 19-norétiocholanolone
 
-Substance exogène: substance qui ne peut pas être produite naturellement par
-l’organisme humain.
+Substance exogène: substance qui ne peut pas être habituellement produite naturellement par l’organisme humain.
 Substance endogène: substance qui peut être produite naturellement par
 l’organisme humain.
 b. Autres agents anabolisants
 clenbutérol
 
+4
+
+tibolone
+
 zéranol
 
 zilpatérol
+
+415.052.1
+
+Ordonnance sur les produits dopants
 
 2. Hormones et substances apparentées
 Les substances qui suivent sont interdites, y compris d’autres substances possédant
@@ -228,20 +263,22 @@ une structure chimique similaire ou un effet biologique similaire, et leurs fact
 libération:
 érythropoïétine (EPO)
 hormone de croissance (hGH)
-facteur de croissance analogue à l’insuline (IGF-1)
-facteur de croissance mécanique (MGFs)
+facteurs de croissance analogues
+à l’insuline (par ex. IGF-1)
+facteurs de croissance mécaniques (MGFs)
 
-gonadotrophines (LH, hCG)
+gonadotrophines (LH, hCG), interdites
+chez les hommes seulement
 insuline
 corticotrophines
 
 3. Bêta-2 agonistes
 Tous les bêta-2 agonistes, y compris leurs isomères D- et L-, sont interdits. A titre
-d’exception, le formotérol, le salbutamol, le salmétérol et la terbutaline sont autorisés par inhalation pour prévenir ou traiter l’asthme et l’asthme ou bronchoconstriction d’effort.
+d’exception, le formotérol, le salbutamol, le salmétérol et la terbutaline sont autorisés par inhalation.
 4. Agents avec activité anti-œstrogène
-Les classes suivantes de substances anti-oestogéniques sont interdites:
+Les classes suivantes de substances anti-œstrogéniques sont interdites:
 a. Inhibiteurs d’aromatase
-aminogluthémide
+aminoglutéthimide
 
 exémestane
 
@@ -253,19 +290,14 @@ formestane
 
 testolactone
 
-b. Modulateurs sélectifs des récepteurs aux oestrogènes
+b. Modulateurs sélectifs des récepteurs aux œstrogènes
 raloxifène
-4
 
 tamoxifène
 
 torémifène
 
-415.052.1
-
-Ordonnance sur les produits dopants
-
-c. Autres substances anti-oestrogéniques
+c. Autres substances anti-œstrogéniques
 clomifène
 
 cyclofénil
@@ -312,71 +344,88 @@ métolazone
 spironolactone
 triamtérène
 
-6. Stimulants
-Les stimulants qui suivent sont interdits, y compris leurs isomères optiques (D- et
-L-) lorsqu’ils s’appliquent:
-méthylènedioxyméthamphétamine
-adrafinil
-famprofazone
-amfépramone
-amiphénazole
-amphétamine
-amphétaminil
-benzphétamine
-bromantan
-carphédon
-cathine*
-clobenzorex
-diméthylamphétamine
-éphédrine**
-étilamphétamine
-étiléfrine
-*
-**
-
-fencamfamine
-fencamine
-fénétylline
-fenfluramine
-fenproporex
-furfénorex
-cocaïne
-méfénorex
-méphentermine
-mésocarbe
-méthamphétamine
-méthylamphétamine
-méthylènedioxyamphétamine
-
-méthyléphédrine**
-méthylphénidate
-modafinil
-nicéthamide
-norfenfluramine
-parahydroxyamphétamine
-pémoline
-phendimétrazine
-phenmétrazine
-phentermine
-prolintane
-sélégiline
-strychnine
-
-La cathine est interdite lorsque sa concentration dans l’urine dépasse 5 µg/ml.
-L’éphédrine et la méthyléphédrine sont interdites lorsque leurs concentrations respectives
-dans l’urine dépassent 10 µg/ml.
-
 5
 
 415.052.1
 
 Gymnastique et sports
 
+6. Stimulants
+Les stimulants qui suivent sont interdits, y compris leurs isomères optiques (D- et
+L-) lorsqu’ils s’appliquent:
+adrafinil
+famprofazone
+méthylphenidate
+adrénaline*
+fenbutrazate
+modafinil
+amfépramone
+fencamfamine
+nicéthamide
+amiphénazole
+fencamine
+norfénefrine
+amphétamine
+fenétylline
+norfenfluramine
+amphétaminil
+fenfluramine
+octopamine
+benzphétamine
+fenproporex
+ortétamine
+bromantan
+furfénorex
+oxilofrine
+carphédon
+heptaminol
+parahydroxyamphétamine
+cathine**
+isométheptène
+pémoline
+clobenzorex
+levméthamfétamine
+pentétrazole
+cocaïne
+méclofenoxate
+phendimétrazine
+cropropamide
+méfénorex
+phenmétrazine
+crotétamide
+méphentermine
+phenprométhamine
+cyclazodone
+mésocarbe
+phentermine
+diméthylamphétamine méthamphétamine (D-)
+prolintane
+éphédrine***
+méthylènedioxyamphétamine
+propylhexédrine
+étamivan
+méthylènedioxyméthamphétamine sélégiline
+étilamphétamine
+p-méthylamphétamine
+sibutramine
+étiléfrine
+méthyléphedrine***
+strychnine
+*
+
+L’adrénaline, associée à des agents anesthésiques locaux, ou en préparation à usage local
+(par ex. par voie nasale ou ophtalmologique), n’est pas interdite.
+** La cathine est interdite lorsque sa concentration dans l’urine dépasse 5 μg/ml.
+*** L’éphédrine et la méthyléphédrine sont interdites lorsque leurs concentrations respectives
+dans l’urine dépassent 10 μg/ml.
+
 7. Narcotiques
 buprénorphine
 dextromoramide
 diamorphine (héroïne)
 fentanyl et ses dérivés
+
+6
 
 hydromorphone
 méthadone
@@ -387,60 +436,61 @@ oxymorphone
 pentazocine
 péthidine
 
-II. Méthodes interdites dans tous les sports
-1. Augmentation du transfert d’oxygène
-a.
-
-Le dopage sanguin y compris l’utilisation de produits sanguins autologues,
-homologues ou hétérologues ou de globules rouges de toute origine, dans un
-autre but que pour un traitement médical justifié.
-
-b.
-
-L’amélioration artificielle de la consommation, du transport ou de la libération de l’oxygène, notamment par les produits chimiques perfluorés,
-l’éfaproxiral (RSR13) et les produits d’hémoglobine modifiée (par ex. les
-substituts de sang à base d’hémoglobine, les produits à base d’hémoglobines
-réticulées).
-
-2. Manipulation chimique et physique
-La falsification, ou la tentative de falsification, dans le but d’altérer l’intégrité et la
-validité des échantillons recueillis lors des contrôles de dopage. Cette catégorie
-comprend notamment les perfusions intraveineuses sauf dans le cadre légitime d’un
-traitement médical aigu, la cathétérisation, la substitution et l’altération de l’urine.
-3. Dopage génétique
-L’utilisation non thérapeutique de cellules, de gènes, d’éléments génétiques ou de la
-modulation de l’expression génique, ayant la capacité d’améliorer la performance
-sportive.
-
-III. Produits interdits dans certains sports
-Les bêtabloquants sont interdits en compétition dans les sports suivants, qui requièrent concentration et maîtrise psychique: aéronautique (FAI), automobile (FIA), tir à
-l’arc (FITA) [aussi interdits hors compétition], billard (WCBS), bobsleigh (FIBT),
-boules (CMSB), bridge (FMB), curling (WCF), gymnastique (FIG), quilles (FIQ),
-pentathlon moderne (UIPM) [pour les épreuves comprenant du tir], motocyclisme
-(FIM), lutte (FILA), échecs (FIDE), voile (ISAF) [pour les barreurs seulement], tir
-(ISSF) [aussi interdits hors compétition], ski (FIS) [pour le saut à skis et le snowboard free style], natation (FINA) [plongeon et natation synchronisée].
-
-6
-
 415.052.1
 
 Ordonnance sur les produits dopants
 
+II. Méthodes interdites dans tous les sports
+1. Augmentation du transfert d’oxygène
+a.
+
+Le dopage sanguin, y compris l’utilisation de produits sanguins autologues,
+homologues ou hétérologues ou de globules rouges de toute origine.
+
+b.
+
+L’amélioration artificielle de la consommation, du transport ou de la libération de l’oxygène, notamment par les produits chimiques perfluorés, l’éfaproxiral (RSR13) et les produits d’hémoglobine modifiée (par ex. les substituts de sang à base d’hémoglobine, les produits à base d’hémoglobines
+réticulées).
+
+2. Manipulation chimique et physique
+a.
+
+La falsification, ou la tentative de falsification, dans le but d’altérer l’intégrité et la validité des échantillons recueillis lors de contrôles du dopage.
+Cette catégorie comprend notamment la cathétérisation, la substitution et
+l’altération de l’urine.
+
+b.
+
+Les perfusions intraveineuses, excepté dans le cadre légitime d’un traitement
+médical aigu.
+
+3. Dopage génétique
+L’utilisation non thérapeutique de cellules, de gènes, d’éléments génétiques ou de la
+modulation de l’expression génique, ayant la capacité d’augmenter la performance
+sportive.
+
+III. Produits interdits dans certains sports
+Les bêtabloquants sont interdits en compétition dans les sports suivants, qui requièrent concentration et maîtrise psychique: aéronautiques (FAI), automobile (FIA),
+billard (WCBS), bobsleigh (FIBT), boules (CMSB, IPC boules), bridge (FMB),
+curling (WCF), échecs (FIDE), gymnastique (FIG), lutte (FILA), motocyclisme
+(FIM), pentathlon moderne (UIPM) [pour les épreuves comprenant du tir], quilles
+(FIQ), ski/snowboard (FIS) [pour le saut à skis, freestyle saut/halfpipe et le snowboard halfpipe/Big Air], tir (ISSF, IPC) [aussi interdits hors compétition], tir à l’arc
+(FITA, IPC) [aussi interdits hors compétition], voile (ISAF) [pour les barreurs en
+match racing seulement].
 Les bêtabloquants incluent:
 acébutolol
-alprénolol
-aténolol
-bétaxolol
-bisoprolol
-bunolol
-cartéolol
-
 carvédilol
+alprénolol
 céliprolol
+aténolol
 esmolol
+bétaxolol
 labétalol
+bisoprolol
 lévobunolol
+bunolol
 métipranolol
+cartéolol
 métoprolol
 
 nadolol
