@@ -4,8 +4,8 @@ sr: "414.205.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/382"
 title: "Directives de la Conférence universitaire suisse du 4 décembre 2003 pour le renouvellement coordonné de l'enseignement des hautes écoles universitaires suisses dans le cadre du processus de Bologne (Directives de Bologne)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/382/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-382-20040101-fr-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/382/20060201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-382-20060201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,11 @@ pour le renouvellement coordonné
 de l’enseignement des hautes écoles universitaires suisses
 dans le cadre du processus de Bologne
 (Directives de Bologne)
-du 4 décembre 2003 (Etat le 29 juin 2004)
+du 4 décembre 2003 (Etat le 4 avril 2006)
 
 Préambule
 La Conférence universitaire suisse (CUS),
-désireuse de contribuer au processus de renouvellement coordonné de l’enseignement qui a été introduit au niveau européen par la «Joint Declaration of the European Ministers of Education Convened in Bologna on the 19th of June 1999»
-(«Déclaration de Bologne»),
+désireuse de contribuer au processus de renouvellement coordonné de l’enseignement qui a été introduit au niveau européen par la «Joint Declaration of the European Ministers of Education Convened in Bologna on the 19th of June 1999» («Déclaration de Bologne»),
 dans le but, à travers ce processus de réforme, de mieux assurer la qualité des études,
 d’élargir la mobilité des étudiants à tous les degrés, de développer l’interdisciplinarité des filières d’études et de garantir l’égalité des chances par la possibilité
 d’étudier à temps partiel ainsi que par des aides à la formation suffisantes,
@@ -70,7 +69,6 @@ Crédits
 1 Les universités attribuent des crédits conformément au système européen de trans-
 
 fert de crédits d’études (ECTS), sur la base de prestations d’études contrôlées.
-
 2 Un crédit correspond à une prestation d’études exigeant entre 25 et 30 heures de
 
 travail.
@@ -81,20 +79,16 @@ Accès aux études de master
 1 L’admission aux études de master requiert en principe un diplôme de bachelor
 
 d’une haute école ou un diplôme équivalent délivré par une haute école.
-
 2 Les titulaires d’un diplôme de bachelor délivré par une université suisse doivent
 
 être admis sans autres conditions dans les filières d’études de master universitaires
 de la branche d’études correspondante.
-
 3 Pour l’admission aux filières d’études de master spécialisées, les universités peu-
 
 vent fixer des conditions supplémentaires, identiques pour tout candidat.
-
 4 L’examen de l’équivalence des diplômes de bachelor obtenus dans d’autres hautes
 
 écoles respecte le principe de l’égalité de traitement.
-
 5 Les
 
 universités peuvent faire dépendre l’obtention du diplôme de master de
@@ -115,15 +109,12 @@ Exécution
 2 La réglementation commune relative à la dénomination des diplômes conformé-
 
 ment à l’art. 4 sera convenue également avant la fin 2005.
-
 3 La mise en œuvre des nouvelles structures pour l’ensemble des filières d’études de
 
 toutes les universités sera achevée au plus tard avant la fin 2010.
-
 4 Dans les filières de médecine, l’application suit le calendrier de la révision de la
 
 législation fédérale relative aux professions médicales universitaires.
-
 5 La CRUS est responsable de la coordination de l’application des présentes direc-
 
 tives, pour autant que celle-ci relève de la compétence de ses membres. Elle coordonne notamment la définition des branches d’études ainsi que les dispositions relatives à l’admission aux filières d’études de master spécialisées des universités et
@@ -140,11 +131,25 @@ Art. 6
 Surveillance
 
 La CUS exerce la surveillance sur la mise en œuvre des présentes directives.
+Art. 6a2
+
+Disposition transitoire
+sur l’équivalence de la licence et du diplôme de master
+
+1 Les licences et les diplômes sont équivalents à un diplôme de master. L’équivalence sera certifiée sur demande par l’université qui a délivré la licence ou le
+diplôme.
+2 Les titulaires d’une licence ou d’un diplôme sont autorisés à porter le titre de
+
+master en lieu et place de leur ancien titre.
 Art. 7
 
 Entrée en vigueur
 
 Ces directives entrent en vigueur le 1er janvier 2004.
+
+2
+
+Introduit par le ch. I des Directives de la CUS du 1er fév. 2006 (RO 2006 1071).
 
 3
 
