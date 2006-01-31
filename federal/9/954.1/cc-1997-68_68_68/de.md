@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Bundesgesetz vom 24. März 1995 über die Börsen und den Effektenhandel (Börsengesetz, BEHG)"
 short: "BEHG"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20060101-de-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20060201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 954.1
 
 (Börsengesetz, BEHG)
-vom 24. März 1995 (Stand am 6. Dezember 2005)
+vom 24. März 1995 (Stand am 31. Januar 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis, 31quater, 64 und 64bis der Bundesverfassung1,
@@ -258,7 +258,7 @@ Fassung gemäss Anhang Ziff. II 7 des Versicherungsaufsichtsgesetzes vom
 
 Börsengesetz
 
-Art. 10bis 6
+Art. 10bis6
 
 Zahlungs- und Effektenabwicklungssysteme
 
@@ -782,7 +782,7 @@ Organisation
 Aufsichtsbehörde ist die Eidgenössische Bankenkommission (Aufsichtsbehörde).
 Ihre Organisation richtet sich nach Artikel 23 des Bankengesetzes vom 8. November
 193413.
-Art 34bis 14
+Art 34bis14
 
 Zusammenarbeit mit anderen Aufsichtsbehörden
 und der Schweizerischen Nationalbank
@@ -913,55 +913,69 @@ Zulassung ausländischer Börsen und Effektenhändler
 Einer ausländischen oder von ausländischen Personen beherrschten Börse kann die
 Erteilung der Bewilligung verweigert werden, wenn die Staaten, in denen die ausländische Börse ihren Sitz hat oder die beherrschenden Personen domiziliert sind,
 den schweizerischen Börsen keinen tatsächlichen Zugang zu ihren Märkten gewähren und nicht die gleichen Wettbewerbsmöglichkeiten bieten wie inländischen Börsen. Die gleiche Regelung gilt für die Erteilung von Bewilligungen an Effektenhändler.
-Art. 38
+Art. 3818
 
 Amtshilfe
 
-1 Die Aufsichtsbehörde kann zur Durchsetzung dieses Gesetzes ausländische Auf-
+1 Die Aufsichtsbehörde kann zur Durchsetzung dieses Gesetzes ausländische Finanz-
 
-sichtsbehörden über Börsen und Effektenhändler um Auskünfte und Unterlagen
-ersuchen.
-2 Sie darf ausländischen Aufsichtsbehörden über Börsen und Effektenhändler nicht
+marktaufsichtsbehörden um Auskünfte und Unterlagen ersuchen.
+2 Sie darf ausländischen Finanzmarktaufsichtsbehörden nicht öffentlich zugängliche
 
-öffentlich zugängliche Auskünfte und sachbezogene Unterlagen nur übermitteln,
-sofern diese Behörden:
+Auskünfte und sachbezogene Unterlagen nur übermitteln, sofern:
+a.
+
+diese Informationen ausschliesslich zur Durchsetzung von Regulierungen
+über Börsen, Effektenhandel und Effektenhändler verwendet oder zu diesem
+Zweck an andere Behörden, Gerichte oder Organe weitergeleitet werden;
+
+b.
+
+die ersuchenden Behörden an ein Amts- oder Berufsgeheimnis gebunden
+sind, wobei Vorschriften über die Öffentlichkeit von Verfahren und die
+Orientierung der Öffentlichkeit über solche Verfahren vorbehalten bleiben.
+
+3 Betreffen die von der Aufsichtsbehörde zu übermittelnden Informationen einzelne
+
+Kundinnen oder Kunden von Effektenhändlern, so ist das Bundesgesetz vom
+20. Dezember 196819 über das Verwaltungsverfahren unter Vorbehalt der Absätze 4
+und 5 anwendbar.
+4 Das Amtshilfeverfahren wird zügig durchgeführt. Die Aufsichtsbehörde berück-
+
+sichtigt den Grundsatz der Verhältnismässigkeit. Die Übermittlung von Informatio-
 
 16
 17
 18
+19
 
 14
-
-a.
-
-solche Informationen ausschliesslich zur direkten Beaufsichtigung der Börsen und des Effektenhandels verwenden;
-
-b.
-
-an das Amts- oder Berufsgeheimnis gebunden sind; und
-
-c.
-
-diese Informationen nicht ohne vorgängige Zustimmung der schweizerischen Aufsichtsbehörde oder aufgrund einer generellen Ermächtigung in
-einem Staatsvertrag an zuständige Behörden und an Organe, die mit im
-öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind, weiterleiten. Die Weiterleitung von Informationen an Strafbehörden ist unzulässig,
-wenn die Rechtshilfe in Strafsachen ausgeschlossen wäre. Die Aufsichtsbehörde entscheidet im Einvernehmen mit dem Bundesamt für Justiz18.
 
 Eingefügt durch Ziff. II 2 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
 (AS 2004 2767 2776; BBl 2002 8060).
 SR 952.0
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Febr. 2006
+(AS 2006 197 198, BBl 2004 6747).
+SR 172.021
 
 954.1
 
 Börsengesetz
 
-3 Soweit die von der Aufsichtsbehörde zu übermittelnden Informationen einzelne
+nen über Personen, die offensichtlich nicht in die zu untersuchende Angelegenheit
+verwickelt sind, ist unzulässig.
+5 Der Entscheid der Aufsichtsbehörde über die Übermittlung der Informationen an
 
-Kunden von Effektenhändlern betreffen, ist das Verwaltungsverfahrensgesetz vom
-20. Dezember 196819 anwendbar. Die Übermittlung von Informationen über Personen, die offensichtlich nicht in die zu untersuchende Angelegenheit verwickelt sind,
-ist unzulässig.
+die ausländische Finanzmarktaufsichtsbehörde kann von der Kundin oder dem Kunden innert zehn Tagen mit Verwaltungsgerichtsbeschwerde angefochten werden.
+Gesetzliche Bestimmungen über den Stillstand der Fristen sind auf diese Frist nicht
+anwendbar.
+6 Die
+
+Aufsichtsbehörde kann im Einvernehmen mit dem Bundesamt für Justiz
+zustimmen, dass übermittelte Informationen zu einem anderen als dem in Absatz 2
+Buchstabe a genannten Zweck an Strafbehörden weitergeleitet werden, sofern die
+Rechtshilfe in Strafsachen nicht ausgeschlossen ist. Das Bundesgesetz vom
+20. Dezember 1968 über das Verwaltungsverfahren ist anwendbar.
 Art. 38a20
 
 Grenzüberschreitende Prüfungen
@@ -1001,7 +1015,6 @@ Rechtshilfe in Strafsachen ausgeschlossen wäre. Die Aufsichtsbehörde entscheid
 den, welche für eine konsolidierte Aufsicht über Börsen oder Effektenhändler notwendig sind. Dazu gehören in Bezug auf Effektenhändler insbesondere Angaben
 darüber, ob ein Effektenhändler konzernweit:
 
-19
 20
 
 a.
@@ -1012,6 +1025,15 @@ b.
 
 die in seiner Geschäftstätigkeit enthaltenen Risiken angemessen erfasst,
 begrenzt und überwacht;
+
+Eingefügt durch Anhang des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
+(AS 1999 2405 2408; BBl 1998 3847).
+
+15
+
+954.1
+
+Kredit
 
 c.
 
@@ -1027,16 +1049,6 @@ e.
 
 seinen Berichterstattungspflichten gegenüber den Aufsichtsbehörden korrekt
 nachkommt.
-
-SR 172.021
-Eingefügt durch Anhang des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
-(AS 1999 2405 2408; BBl 1998 3847).
-
-15
-
-954.1
-
-Kredit
 
 4 Soweit die ausländischen Aufsichtsbehörden über Börsen und Effektenhändler bei
 
@@ -1072,17 +1084,22 @@ zu gewähren.
 Art. 39
 Verfügungen der Aufsichtsbehörde unterliegen unmittelbar der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
 
+21
+
+16
+
+SR 172.021
+
+954.1
+
+Börsengesetz
+
 9. Abschnitt: Strafbestimmungen
 Art. 40
 
 Geschäftsführung ohne Bewilligung
 
 Mit Busse bis zu 200 000 Franken wird bestraft, wer vorsätzlich:
-
-21
-
-16
-
 a.
 
 ohne Bewilligung eine Börse betreibt;
@@ -1090,12 +1107,6 @@ ohne Bewilligung eine Börse betreibt;
 b.
 
 ohne Bewilligung als Effektenhändler tätig ist.
-
-SR 172.021
-
-954.1
-
-Börsengesetz
 
 Art. 41
 
@@ -1157,7 +1168,13 @@ hältnisses verletzt.
 3 Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die
 
 Zeugnispflicht und die Auskunftspflicht gegenüber einer Behörde.
+
+17
+
+954.1
 Art. 44
+
+Kredit
 
 Strafverfolgung
 
@@ -1165,17 +1182,6 @@ Strafverfolgung
 
 des zweiten Titels des Verwaltungsstrafrechtsgesetzes vom 22. März 197422
 anwendbar.
-
-22
-
-SR 313.0
-
-17
-
-954.1
-
-Kredit
-
 2 Verfolgung
 
 und Beurteilung obliegen dem Eidgenössischen Finanzdepartement
@@ -1220,6 +1226,21 @@ erhalten haben.
 3 Die kantonalen Bestimmungen über die Börsen werden ein Jahr, diejenigen über
 
 die Effektenhändler drei Jahre nach Inkrafttreten dieses Gesetzes aufgehoben.
+
+22
+23
+24
+
+18
+
+SR 313.0
+SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Gesetz.
+SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Gesetz.
+
+954.1
+
+Börsengesetz
+
 Art. 49
 
 Übergangsbestimmungen für Börsen
@@ -1230,19 +1251,6 @@ bei der Aufsichtsbehörde zu melden und ihre Reglemente einzureichen.
 2 Die Aufsichtsbehörde entscheidet über die Bewilligung grundsätzlich innert eines
 
 Jahres nach Inkrafttreten des Gesetzes.
-
-23
-24
-
-18
-
-SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Gesetz.
-SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Gesetz.
-
-954.1
-
-Börsengesetz
-
 Art. 50
 
 Übergangsbestimmungen für Effektenhändler
@@ -1287,18 +1295,19 @@ Kraftloserklärung der restlichen Beteiligungspapiere
 1 Wer bei Inkrafttreten des Gesetzes aufgrund eines früheren öffentlichen Kaufange-
 
 botes über mehr als 98 Prozent der Stimmrechte einer Gesellschaft verfügt, kann
+19
+
+954.1
+
+Kredit
+
 binnen einer Frist von sechs Monaten ab Inkrafttreten eine Kraftloserklärung der
 restlichen Beteiligungspapiere nach Artikel 33 verlangen.
 2 Der Eigentümer der kraftlos erklärten Beteiligungspapiere hat Anspruch auf einen
 
 angemessenen Preis, der sich aufgrund eines Berichts der Revisionsstelle errechnet.
 
-19
-
-954.1
 Art. 55
-
-Kredit
 
 Referendum und Inkrafttreten
 
