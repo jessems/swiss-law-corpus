@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20060101-it-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20060201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 27 dicembre 2005)
+del 27 gennaio 2005 (Stato 21 febbraio 2006)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -145,7 +145,7 @@ altri Paesi
 (fr./100 kg)
 
 Aiuto interno
-(fr./100 kg)8
+(fr./100 kg)
 
 Differenza di prezzo
 tra la Svizzera e l’UE
@@ -161,45 +161,42 @@ MMP
 VMP
 BUT
 
-135.60
-195.00
-449.00
+141,20
+212,40
+463,70
 
-0.00
-67.00
-209.00
+0,00
+67,00
+209,00
 
-135.60
-262.00
-658.00
+141,20
+279,40
+672,70
 
-175.90
-368.30
-849.50
+175,95
+368,25
+849,45
 
 4
 5
 6
 7
 
-8
-
 2
 
-175.90
-301.30
-640.50
+175,95
+301,25
+640,45
 
-Aggiornato dal n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255) del 28 set. 2005
-(RU 2005 4685) e del 30 nov. 2005 (RU 2005 5735).
+Aggiornato dal n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255), del 28 set. 2005
+(RU 2005 4685) e del 31 gen. 2006 (RU 2006 585).
 RS 632 916.10, Allegato
 N. 1 dell’all. all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti per i latticini
 e le prescrizioni relative all’importazione di latte intero in polvere (RS 916.350.21).
 Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo per
 il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 riguardante
 taluni prodotti agricoli trasformati dell’Acc. di libero scambio del 22 lug. 1972 tra la
-Confederazione Svizzera e la Comunità economica europea (RS 0.632.401.2)
-Le aliquote corrispondono al valore medio degli aiuti del periodo aprile – giugno 2005
+Confederazione Svizzera e la Comunità economica europea (RS 0.632.401.2).
 
 Contributi all’esportazione dei prodotti agricoli di base
 
@@ -234,11 +231,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-632.70
+684,40
 
 =
 
-390.00
+405,90
 
 Altre esportazioni
 
@@ -269,11 +266,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-931.20
+930,80
 
 =
 
-504.80
+504,90
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso.
 Esportazioni verso gli Stati membri dell’UE
@@ -302,11 +299,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-799.80
+817,10
 
 =
 
-216.20
+267,80
 Aliquota
 (fr./100 kg)
 
@@ -334,11 +331,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-1031.10
+1031,00
 
 =
 
-400.90
+400,70
 
 3
 

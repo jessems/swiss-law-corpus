@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20060101-de-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20060201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 27. Dezember 2005)
+vom 27. Januar 2005 (Stand am 21. Februar 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -126,11 +126,16 @@ und Inlandbeihilfen6:
 
 Kurzbezeichnung
 
-Preisunterschied Preisunterschied Inlandbeihilfe
-Fr./100 kg8
-Schweiz – EU Schweiz –
-andere Länder
+Preisunterschied
+Schweiz – EU
 Fr./100 kg7
+
+Preisunterschied
+Schweiz –
+andere Länder
+Fr./100 kg
+
+Inlandbeihilfe
 Fr./100 kg
 
 Summe
@@ -150,47 +155,43 @@ MMP
 VMP
 BUT
 
-135.60
-195.00
-449.00
+141.20
+212.40
+463.70
 
-135.60
-262.00
-658.00
-
-175.90
-368.30
-849.50
-
-EU
-
-4
-
-5
-6
-7
-
-8
-
-2
-
-175.90
-301.30
-640.50
+175.95
+301.25
+640.45
 
 0.00
 67.00
 209.00
 
+141.20
+279.40
+672.70
+
+175.95
+368.25
+849.45
+
+EU
+
+4
+5
+6
+7
+
+2
+
 Bereinigt durch Ziff. I der V des EFD vom 9. Mai 2005 (AS 2005 2255), vom
-28. Sept. 2005 (AS 2005 4685) und vom 30. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5735).
+28. Sept. 2005 (AS 2005 4685) und 31. Jan. 2006 (AS 2006 585).
 SR 632.10 Anhang
 Ziff. 1 des Anhangs zur V des EVD vom 7. Dez. 1998 über die Höhe der Beihilfen für
 Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver (SR 916.350.21).
-Die Preisunterschiede Schweiz – EU entsprechen den Preisdifferenzen für Magermilchpulver, Vollmilchpulver und Butter gemäss Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse des Abk. vom 22. Juli 1972 zwischen der Schweizerischen
-Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft (SR 0.632.401.2).
-Die Ansätze entsprechen dem Mittelwert der Beihilfen April bis Juni 2005.
+Die Preisunterschiede Schweiz – EU entsprechen den Preisdifferenzen für Magermilchpulver, Vollmilchpulver und Butter gemäss Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse des Abk. vom 22. Juli 1972 zwischen der
+Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft
+(SR 0.632.401.2).
 
 632.111.723.1
 
@@ -227,11 +228,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-632.70
+684.40
 
 =
 
-390.00
+405.90
 
 Andere Ausfuhren
 
@@ -261,11 +262,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-931.20
+930.80
 
 =
 
-504.80
+504.90
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -298,11 +299,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-799.80
+817.10
 
 =
 
-216.20
+267.80
 
 Andere Ausfuhren
 
@@ -330,11 +331,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-1031.10
+1031.00
 
 =
 
-400.90
+400.70
 
 3
 
