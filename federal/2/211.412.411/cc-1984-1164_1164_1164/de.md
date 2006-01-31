@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Verordnung vom 1. Oktober 1984 über den Erwerb von Grundstücken durch Personen im Ausland (BewV)"
 short: "BewV"
 lang: "de"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20050401-de-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20060201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ durch Personen im Ausland
 211.412.411
 
 (BewV)
-vom 1. Oktober 1984 (Stand am 22. März 2005)
+vom 1. Oktober 1984 (Stand am 31. Januar 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 36 Absatz 1 des Bundesgesetzes vom 16. Dezember 19831
@@ -46,22 +46,18 @@ die dem Erwerber der Anteile als Haupt-, Zweit- oder Ferienwohnung dient.
 2 Als andere Rechte, die dem Erwerber eine ähnliche Stellung wie dem Eigentümer
 
 eines Grundstückes verschaffen (Art. 4 Abs. 1 Bst. g BewG), gelten insbesondere:
-a.
 
+AS 1984 1164
 1
-2
-3
-4
-5
-
-die langfristige Miete oder Pacht eines Grundstückes, wenn die Abreden den
-Rahmen des gewöhnlichen oder kaufmännischen Geschäftsverkehrs sprengen und den Vermieter oder Verpächter in eine besondere Abhängigkeit vom
-Mieter oder Pächter bringen;
 SR 211.412.41
+2
 Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
+3
 Fassung gemäss Anhang Ziff. 3 der Handelsregisterverordnung vom 21. April 2004, in
 Kraft seit 1. Juli 2004 (AS 2004 2669).
+4
 SR 220
+5
 SR 221.301
 
 1
@@ -69,6 +65,12 @@ SR 221.301
 211.412.411
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+a.
+
+die langfristige Miete oder Pacht eines Grundstückes, wenn die Abreden den
+Rahmen des gewöhnlichen oder kaufmännischen Geschäftsverkehrs sprengen und den Vermieter oder Verpächter in eine besondere Abhängigkeit vom
+Mieter oder Pächter bringen;
 
 b.
 
@@ -114,7 +116,6 @@ Erstellung und gewerbsmässige Vermietung von Wohnraum
 
 Die Verwendung des Grundstückes für die Erstellung oder gewerbsmässige Vermietung von Wohnraum, der nicht zu einem Hotel oder Apparthotel gehört, begründet
 keine Betriebsstätte im Sinne von Artikel 2 Absatz 2 Buchstabe a BewG.
-
 6
 7
 8
@@ -741,7 +742,7 @@ Anhang 153
 Bewilligungskontingente
 1 Die jährliche gesamtschweizerische Höchstzahl an Bewilligungen für Ferienwoh-
 
-nungen und Wohneinheiten in Apparthotels wird auf 1400 festgesetzt.
+nungen und Wohneinheiten in Apparthotels wird auf 1420 festgesetzt.
 2 Die jährlichen kantonalen Bewilligungskontingente werden wie folgt festgesetzt:
 
 Bern
@@ -752,6 +753,7 @@ Obwalden
 Nidwalden
 Glarus
 Freiburg
+Schaffhausen
 
 53
 
@@ -765,8 +767,9 @@ Freiburg
 20
 20
 50
+20
 
-Schaffhausen
+Appenzell Ausserrhoden
 St.Gallen
 Graubünden
 Tessin
@@ -774,6 +777,8 @@ Waadt
 Wallis
 Neuenburg
 Jura
+
+Fassung gemäss Ziff. I der V vom 11. Jan. 2006 (AS 2006 93).
 
 20
 45
@@ -783,9 +788,6 @@ Jura
 310
 35
 20
-
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Sept. 2002
-(AS 2002 2469).
 
 Erwerb von Grundstücken durch Personen im Ausland – Verordnung
 
